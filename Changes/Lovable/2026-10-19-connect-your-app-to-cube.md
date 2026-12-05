@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 0a7016075e7eb6f793c9b6c1b2585160bb92f6902fd28a15206eccc20aab17e6
+machine_hash: 780cbf52384256c42b49c08f779acb8a04364db003428630cd402366a21733a5
 product: lovable
 product_name: Lovable
 record:
@@ -66,6 +66,8 @@ type: change
 # Connect your app to Cube
 
 **Lovable** · 2026-10-19 · [[Themes/apps-integrations|Apps and Integrations]] · Launch · [Official source](https://docs.lovable.dev/changelog) · from [[Releases/Lovable/lovable-2026-10-19-2026-10-19-dd219c14|Lovable updates — 2026-10-19]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -90,7 +92,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

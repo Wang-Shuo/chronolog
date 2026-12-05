@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: dc6035a3bebabb43f97e9ad6ad131e621d422b7b767c4709d4e9b9b4d3193540
+machine_hash: 8d1a46f8cae832d7f78dcd989ab04893e1d96ec6d952a4d6fe2e316fafde1510
 product: raycast
 product_name: Raycast
 record:
@@ -56,6 +56,8 @@ type: change
 # Calendar: Improve auto-join scheduler reliability during sleep/wake cycles
 
 **Raycast** · 2026-04-03 · [[Themes/automation-scheduling|Automation and Scheduling]] · [Official source](https://www.raycast.com/changelog/macos/0-52) · from [[Releases/Raycast/raycast-2026-04-03-macos-0-52-8ea2f3fb|Raycast macos 0.52]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -82,7 +84,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-change-gain-with-volume-automation|Change gain, with volume automation]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-change-gain-with-volume-automation|Change gain, with volume automation]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

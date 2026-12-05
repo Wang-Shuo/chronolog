@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 6312c87eb2db05f18aafdaaaf81077184c6cf6e2b8b86eac6888c22dfbbced0f
+machine_hash: 824a2fe75bfd532c83c597b1dc17b90c6f48ed05a6b9b6b4b901fc8ef76b7613
 product: open-webui
 product_name: Open WebUI
 record:
@@ -62,6 +62,8 @@ type: change
 # 2 Safety and Privacy changes in v0.3.6
 
 **Open WebUI** · 2024-06-27 · [[Themes/safety-privacy|Safety and Privacy]] · Digest · [Official source](https://github.com/open-webui/open-webui/releases/tag/v0.3.6) · from [[Releases/Open WebUI/open-webui-2024-06-27-v0-3-6-github-162865914-133d7851|v0.3.6]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -97,7 +99,7 @@ Source: https://github.com/open-webui/open-webui/releases/tag/v0.3.6
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

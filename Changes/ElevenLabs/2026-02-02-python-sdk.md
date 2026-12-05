@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: launch
-machine_hash: efdd1397417a2798a8979b14a16f727ac7978fe396b0e3ec15936b076c41caa5
+machine_hash: 80f47c1f42961dfd86b6b834cce915bb7569621a3660b3a2db2b0f7fc9de8c9d
 product: elevenlabs
 product_name: ElevenLabs
 record:
@@ -70,6 +70,8 @@ type: change
 # Python SDK
 
 **ElevenLabs** · 2026-02-02 · [[Themes/agent-mode|Agent Mode]] · Launch · [Official source](https://elevenlabs.io/docs/changelog/2026/2/2) · from [[Releases/ElevenLabs/elevenlabs-2026-02-02-2026-02-02-2180766f|ElevenLabs updates — 2026-02-02]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,7 +89,6 @@ type: change
 
 - [[Changes/ElevenLabs/2026-02-02-workspaces|Workspaces]] · Safety and Privacy
 - [[Changes/ElevenLabs/2026-02-02-new-schemas|New Schemas]] · Voice and Audio
-- [[Changes/ElevenLabs/2026-02-02-sdk-releases|SDK Releases]] · Apps and Integrations
 - [[Changes/ElevenLabs/2026-02-02-eleven-v3|Eleven v3]] · Reliability and Performance
 - [[Changes/ElevenLabs/2026-02-02-text-to-dialogue|Text-to-Dialogue]] · Model Support
 - [[Changes/ElevenLabs/2026-02-02-widget-packages|Widget Packages]] · Voice and Audio
@@ -108,7 +109,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

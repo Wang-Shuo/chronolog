@@ -1,0 +1,20 @@
+{
+  "complete": true,
+  "protocol_sha256": "4b6f4d5c505248d9fb69b7788007008ce39ff423383004997643f96ed6597e63",
+  "rows": 820,
+  "chunks": 822,
+  "max_projected_text_tokens": 840,
+  "projected_title_and_evidence_token_coverage": true,
+  "vectors_sha256": "dd04eae7c69c0d00518c37aa82d979bd15d87353b54ad5a53c325217669d3f1f",
+  "retrieved_examples_sha256": "a4ab23e328f4163fa2f6c4dbe968c494a087dfc70083360284d1828f123b774f",
+  "elapsed_s": 14.988,
+  "all_model_files_verified_before_and_after": true,
+  "ranking_uses_no_query_labels": true,
+  "new_independent_samples_selected": false,
+  "supervisor": {
+    "exit_code": 0,
+    "watchdog_stop": null,
+    "elapsed_s": 19.457,
+    "free_disk_bytes": 7901917184
+  }
+}

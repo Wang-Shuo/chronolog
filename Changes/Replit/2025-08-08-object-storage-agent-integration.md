@@ -19,7 +19,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: launch
-machine_hash: 90844c6c473eef761ccaf9ca2a3a770bb9e4f2db006c5e7c99deeab5deb546c8
+machine_hash: 347824ca347297b56faa866edf61c6a2a24ad2b4efb55a9ff5a9a05bdeadacb5
 product: replit
 product_name: Replit
 record:
@@ -87,6 +87,8 @@ type: change
 # Object Storage Agent integration
 
 **Replit** · 2025-08-08 · [[Themes/account-access|Account and Access]] · Launch · [Official source](https://docs.replit.com/updates/2025/08/08/changelog) · from [[Releases/Replit/replit-2025-08-08-2025-08-08-cb053c3d|Replit updates — 2025-08-08]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -100,7 +102,7 @@ type: change
 
 - [[Changes/Replit/2025-08-08-improved-filesystem-search|Improved filesystem search]] · Context Window
 - [[Changes/Replit/2025-08-08-image-generation-full-rollout|Image generation full rollout]] · Image Generation
-- [[Changes/Replit/2025-08-08-streamline-your-team-management-with-enhanced-scim-https-docs-replit-com-teams-i|Streamline your team management with enhanced…]] · Collaboration
+- [[Changes/Replit/2025-08-08-streamline-your-team-management-with-enhanced-scim-https-docs-replit-com-teams-i|Streamline your team management with enhanced…]] · Enterprise and Administration
 - [[Changes/Replit/2025-08-08-enterprise|Enterprise]] · Enterprise and Administration
 - [[Changes/Replit/2025-08-08-replit-app-to-organization-transfer|Replit App to Organization transfer]] · Collaboration
 - [[Changes/Replit/2025-08-08-live-activities-on-ios|Live activities on iOS]] · Mobile and Desktop
@@ -118,7 +120,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

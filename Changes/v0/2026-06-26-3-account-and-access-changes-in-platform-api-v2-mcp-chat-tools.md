@@ -19,7 +19,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: c56c963181b5f9b136a34b45e531b3251c5bc772ba7fa6c8f6cb2b86d96f6b8e
+machine_hash: fb2f513d03ba73d82d01ba7656ef06e748e5ba2b2ed8dbc1fa0285ff565a0e35
 product: v0
 product_name: v0
 record:
@@ -50,12 +50,12 @@ record:
   title: 3 Account and Access changes in Platform API v2, MCP chat tools…
   type: change
 related_changes:
-- '[[Changes/Google Antigravity/2026-06-25-enabled-automatic-saving-of-refreshed-oauth-tokens-to-the-os-keyring-to-reduce-a|Enabled
-  automatic saving of refreshed OAuth tokens to the OS keyring to reduce…]]'
 - '[[Changes/OpenCode/2026-06-25-core-always-print-the-mcp-oauth-url-so-manual-sign-in-still-works-when-opening-t|Core
   Always print the MCP OAuth URL so manual sign-in still works when opening…]]'
 - '[[Changes/Kimi Code/2026-06-26-add-shell-mode-to-the-tui-type-in-the-input-box-to-enable-it-for-long-running-co|Add
   shell mode to the TUI]]'
+- '[[Changes/Lovable/2026-06-26-8-hour-session-option-for-enforced-sso|8-hour session
+  option for enforced SSO]]'
 source_release: '[[Releases/v0/v0-2026-06-26-2026-06-26-0ee85750|v0-2026-06-26-2026-06-26-0ee85750]]'
 source_type: v0_changelog
 theme: account-access
@@ -67,6 +67,8 @@ type: change
 # 3 Account and Access changes in Platform API v2, MCP chat tools…
 
 **v0** · 2026-06-26 · [[Themes/account-access|Account and Access]] · Digest · [Official source](https://v0.app/changelog#2026-06-26) · from [[Releases/v0/v0-2026-06-26-2026-06-26-0ee85750|Platform API v2, MCP chat tools, and Office file attachments]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -97,14 +99,14 @@ Source: https://v0.app/changelog#2026-06-26
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Account and Access
 
-- Earlier: 2026-06-26 · Kimi Code · [[Changes/Kimi Code/2026-06-26-add-shell-mode-to-the-tui-type-in-the-input-box-to-enable-it-for-long-running-co|Add shell mode to the TUI]]
+- Earlier: 2026-06-26 · Lovable · [[Changes/Lovable/2026-06-26-8-hour-session-option-for-enforced-sso|8-hour session option for enforced SSO]]
 - Later: 2026-06-29 · Open WebUI · [[Changes/Open WebUI/2026-06-29-shared-folder-read-only-chats-no-longer-sign-users-out-opening-or-reading-chats|🤝 Shared folder read-only chats no longer sign users out. Opening or reading…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

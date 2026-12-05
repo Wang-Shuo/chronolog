@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 179f564c277a51e3ab05315259903e6be0f307233bfee6fa98106104d7bac68e
+machine_hash: 93a56eff5409138e732396334707fce251288f410069051c3a1bd2fc0a142862
 product: cursor
 product_name: Cursor
 record:
@@ -64,6 +64,8 @@ type: change
 # Autofix runs cloud agents on their own machines to test changes and propose fixes…
 
 **Cursor** · 2026-02-26 · [[Themes/agent-mode|Agent Mode]] · [Official source](https://cursor.com/changelog/02-26-26) · from [[Releases/Cursor/cursor-2026-02-26-bugbot-autofix-https-cursor-com-changelog-02-26-26-22c9cc48|Bugbot Autofix]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -89,7 +91,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

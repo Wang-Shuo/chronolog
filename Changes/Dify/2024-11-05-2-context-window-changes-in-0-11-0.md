@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 972fb573e9b666e272e27a5f3b8e486cb4b4d534fc623bec6f3f7b5299d1a2fa
+machine_hash: a09c45d990cd0e38feeb29fc08ddb6d9e92e1c9760239b30bf3b5588fed2c404
 product: dify
 product_name: Dify
 record:
@@ -61,6 +61,8 @@ type: change
 # 2 Context Window changes in 0.11.0
 
 **Dify** · 2024-11-05 · [[Themes/context-window|Context Window]] · Digest · [Official source](https://github.com/langgenius/dify/releases/tag/0.11.0) · from [[Releases/Dify/dify-2024-11-05-0-11-0-github-183549613-86c3ffa3|v0.11.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -98,7 +100,7 @@ Source: https://github.com/langgenius/dify/releases/tag/0.11.0
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

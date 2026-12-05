@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: b96f8edec08325e0440f75c6f022aa942f8e9fa7b5daa0df377799dcd950719c
+machine_hash: e87a945d9b34d9f494e270cd2247707d7945c4ff27ebe530776e31298efa624b
 product: midjourney
 product_name: Midjourney
 record:
@@ -85,6 +85,8 @@ type: change
 # A new Rerun as HD button makes it easy to rerun any V8.1 image generated in Standard…
 
 **Midjourney** · 2026-05-27 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://updates.midjourney.com/web-updates-5/) · from [[Releases/Midjourney/midjourney-2026-05-27-https-updates-midjourney-com-web-updates-5-254c7143|Web Updates]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -125,7 +127,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

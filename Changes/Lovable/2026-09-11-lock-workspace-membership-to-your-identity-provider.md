@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 6c4e002e0e90c6aa64685a2a1b656fb1090991f36407fa147d9beb0f48262606
+machine_hash: 6aca30a789f1ace2eb62b42312e9dc191fc92e48e2e8527751c2e1e4ae0a698f
 product: lovable
 product_name: Lovable
 record:
@@ -65,6 +65,8 @@ type: change
 # Lock workspace membership to your identity provider
 
 **Lovable** · 2026-09-11 · [[Themes/enterprise-admin|Enterprise and Administration]] · Launch · [Official source](https://docs.lovable.dev/changelog) · from [[Releases/Lovable/lovable-2026-09-11-2026-09-11-fe1ab3d8|Lovable updates — 2026-09-11]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -81,7 +83,7 @@ type: change
 - [[Changes/Lovable/2026-09-11-require-two-factor-authentication-for-your-workspace|Require two-factor authentication for your workspace]] · Account and Access
 - [[Changes/Lovable/2026-09-11-preview-pdf-attachments-in-chat|Preview PDF attachments in chat]] · Context Window
 - [[Changes/Lovable/2026-09-11-edit-an-sso-provider-s-connection-settings|Edit an SSO provider's connection settings]] · Enterprise and Administration
-- [[Changes/Lovable/2026-09-11-connect-other-mcp-clients-to-the-lovable-mcp-server|Connect other MCP clients to the Lovable MCP server]] · Apps and Integrations
+- [[Changes/Lovable/2026-09-11-connect-other-mcp-clients-to-the-lovable-mcp-server|Connect other MCP clients to the Lovable MCP server]] · Account and Access
 - [[Changes/Lovable/2026-09-11-clearer-sharing-settings-for-connections|Clearer sharing settings for connections]] · Collaboration
 <!-- chronolog:end -->
 
@@ -95,7 +97,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
+- Earliest classified record in the tracked set (unreviewed): 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

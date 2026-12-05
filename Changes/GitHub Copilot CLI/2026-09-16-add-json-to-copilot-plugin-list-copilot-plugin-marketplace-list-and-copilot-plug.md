@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 117a4791d38cf546ac4f4f80226377428b7c6b1fbf6243855f75afe062943673
+machine_hash: 92b1b3ffcd0653973a7caf2fa30e623b9cb09fb6c688164c3e10dc98eb61c6e5
 product: github-copilot-cli
 product_name: GitHub Copilot CLI
 record:
@@ -53,10 +53,10 @@ record:
   title: Add `--json` to `copilot plugin list`, `copilot plugin marketplace list`…
   type: change
 related_changes:
-- '[[Changes/ChatGPT/2026-09-10-box-dropbox-and-sharepoint-now-join-google-drive-in-chatgpt-library-once-connect|Box,
-  Dropbox, and SharePoint now join Google Drive in ChatGPT Library]]'
 - '[[Changes/OpenClaw/2026-09-11-3-search-and-browsing-changes-in-v2026-9-4|3 Search
   and Browsing changes in v2026.9.4]]'
+- '[[Changes/Notion/2026-09-15-every-ai-skill-your-team-needs-in-one-library|Every
+  AI skill your team needs, in one library]]'
 - '[[Changes/Devin/2026-09-16-read-only-customize-view|Read-only Customize View]]'
 source_release: '[[Releases/GitHub Copilot CLI/github-copilot-cli-2026-09-16-v1-0-85-github-389603482-889a46d9|github-copilot-cli-2026-09-16-v1-0-85-github-389603482-889a46d9]]'
 source_type: github_releases
@@ -69,6 +69,8 @@ type: change
 # Add `--json` to `copilot plugin list`, `copilot plugin marketplace list`…
 
 **GitHub Copilot CLI** · 2026-09-16 · [[Themes/search-browsing|Search and Browsing]] · [Official source](https://github.com/github/copilot-cli/releases/tag/v1.0.85) · from [[Releases/GitHub Copilot CLI/github-copilot-cli-2026-09-16-v1-0-85-github-389603482-889a46d9|1.0.85]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -109,7 +111,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-05-28 · Descript · [[Changes/Descript/2020-05-28-added-ability-to-batch-delete-ignore-search-results|Added ability to batch delete/ignore search results]]
+- Earliest classified record in the tracked set (unreviewed): 2020-05-28 · Descript · [[Changes/Descript/2020-05-28-added-ability-to-batch-delete-ignore-search-results|Added ability to batch delete/ignore search results]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: f7498911ab0bda4ed88a5ca83dfe01fe0051d129f2a1e5278b9e95fda82a7059
+machine_hash: 97b527dcd9ca3f4938cb0168bf687f19486233cf8a75b299705ee6583e206fb8
 product: opencode
 product_name: OpenCode
 record:
@@ -65,6 +65,8 @@ type: change
 # 6 Interface Experience changes in v1.2.26
 
 **OpenCode** · 2026-03-13 · [[Themes/interface-experience|Interface Experience]] · Digest · [Official source](https://opencode.ai/changelog/v1.2.26) · from [[Releases/OpenCode/opencode-2026-03-13-v1-2-26-936b97fb|v1.2.26]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -101,13 +103,13 @@ Source: https://opencode.ai/changelog/v1.2.26
 ## Nearby in Interface Experience
 
 - Earlier: 2026-03-13 · Devin · [[Changes/Devin/2026-03-13-structured-output-modal|Structured Output Modal]]
-- Later: 2026-03-14 · Ollama · [[Changes/Ollama/2026-03-14-or-using-openclaw-s-onboarding|Or using OpenClaw’s onboarding]]
+- Later: 2026-03-16 · Codex CLI · [[Changes/Codex CLI/2026-03-16-14410-make-collab-model-metadata-accurate-on-completion-aibrahim-oai|♯14410 Make collab model metadata accurate on completion @aibrahim-oai]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

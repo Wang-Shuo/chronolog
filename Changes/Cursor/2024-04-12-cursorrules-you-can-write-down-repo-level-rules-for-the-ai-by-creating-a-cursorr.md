@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: f041190c5cd690cc7230a1a20c3f20ca003072968f51c8792a12db3a814dca00
+machine_hash: cb77b74ecff6f736172d27b375acf78abe284df3e6588462d49770cf88dce74e
 product: cursor
 product_name: Cursor
 record:
@@ -62,6 +62,8 @@ type: change
 # .cursorrules: You can write down repo-level rules for the AI by creating…
 
 **Cursor** · 2024-04-12 · [[Themes/context-window|Context Window]] · [Official source](https://cursor.com/changelog/0-32-x) · from [[Releases/Cursor/cursor-2024-04-12-0-32-x-https-cursor-com-changelog-0-32-x-ce3690fc|Improved Copilot++ UX, New GPT-4 Model]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -88,7 +90,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

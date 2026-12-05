@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: launch
-machine_hash: ca074bed307e30d18c9bb6a985af10dea6aadc86d4c51d6c1d82df1f67e6f98e
+machine_hash: 5a64ac48a3619fb8bbd4da7d5c2d4a1a1b7519b0e15939f2f430b9b1d10b7ef3
 product: lovable
 product_name: Lovable
 record:
@@ -53,12 +53,12 @@ record:
   title: See images, videos, and files the agent works with in chat
   type: change
 related_changes:
+- '[[Changes/OpenClaw/2026-07-13-132-agent-mode-changes-in-v2026-7-1|132 Agent Mode
+  changes in v2026.7.1]]'
 - '[[Changes/Claude Code/2026-07-14-4-agent-mode-changes-in-v2-1-208|4 Agent Mode
   changes in v2.1.208]]'
 - '[[Changes/Claude Code/2026-07-14-3-agent-mode-changes-in-v2-1-210|3 Agent Mode
   changes in v2.1.210]]'
-- '[[Changes/Kimi Code/2026-07-14-4-agent-mode-changes-in-kimi-code-0-24-0|4 Agent
-  Mode changes in Kimi Code 0.24.0]]'
 source_release: '[[Releases/Lovable/lovable-2026-07-14-2026-07-14-0c63f428|lovable-2026-07-14-2026-07-14-0c63f428]]'
 source_type: lovable_changelog
 theme: agent-mode
@@ -70,6 +70,8 @@ type: change
 # See images, videos, and files the agent works with in chat
 
 **Lovable** · 2026-07-14 · [[Themes/agent-mode|Agent Mode]] · Launch · [Official source](https://docs.lovable.dev/changelog) · from [[Releases/Lovable/lovable-2026-07-14-2026-07-14-0c63f428|Lovable updates — 2026-07-14]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -90,14 +92,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Agent Mode
 
-- Earlier: 2026-07-14 · Kimi Code · [[Changes/Kimi Code/2026-07-14-4-agent-mode-changes-in-kimi-code-0-24-0|4 Agent Mode changes in Kimi Code 0.24.0]]
+- Earlier: 2026-07-14 · Claude Code · [[Changes/Claude Code/2026-07-14-3-agent-mode-changes-in-v2-1-210|3 Agent Mode changes in v2.1.210]]
 - Later: 2026-07-15 · Claude Code · [[Changes/Claude Code/2026-07-15-2-agent-mode-changes-in-v2-1-211|2 Agent Mode changes in v2.1.211]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

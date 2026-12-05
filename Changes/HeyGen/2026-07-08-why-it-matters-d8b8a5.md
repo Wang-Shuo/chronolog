@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: e6ec6a8bec8fd749c887cfade335f0ef11b2cccf5a649ff4e03d260b4d380dc1
+machine_hash: ac01ecaf9448dbb516405082b32976813605615470ce2c4634c476ff94466177
 product: heygen
 product_name: HeyGen
 record:
@@ -75,6 +75,8 @@ type: change
 # Why it matters
 
 **HeyGen** · 2026-07-08 · [[Themes/safety-privacy|Safety and Privacy]] · Launch · [Official source](https://heygen.noticeable.news/publications/july-2026-enterprise-releases) · from [[Releases/HeyGen/heygen-2026-07-08-https-heygen-noticeable-news-publications-july-2026-enterprise-r-27a9b7ed|July 2026 Enterprise Releases]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -111,7 +113,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

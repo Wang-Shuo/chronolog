@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: aca8b16265617f3dcf4afe1579e984be552201b74c18ddcb9adb5d627dbc55fb
+machine_hash: 4166264ac1b3181a58ac0f1da8d09a4e66e8dba9e0f67075e53091759b543a8e
 product: open-webui
 product_name: Open WebUI
 record:
@@ -63,6 +63,8 @@ type: change
 # **📝 Markdown Support in Model Descriptions**
 
 **Open WebUI** · 2024-06-17 · [[Themes/model-support|Model Support]] · [Official source](https://github.com/open-webui/open-webui/releases/tag/v0.3.5) · from [[Releases/Open WebUI/open-webui-2024-06-17-v0-3-5-github-160767704-89fd917e|v0.3.5]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -92,7 +94,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

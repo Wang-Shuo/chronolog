@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: pricing
-machine_hash: fdd3d5c087413255b938c6dc086a1f7348e3979f52df1b80e666488a9902f829
+machine_hash: e6026b6ed7b5b6b1f6dd8e40a4b07fde9cde1420a6074fb3e83c6105ff0b4b9d
 product: midjourney
 product_name: Midjourney
 record:
@@ -67,6 +67,8 @@ type: change
 # This first survey is also a little weird but it's focused on helping us figure out…
 
 **Midjourney** · 2025-06-16 · [[Themes/pricing-model|Pricing Model]] · Pricing · [Official source](https://updates.midjourney.com/real-video-ranking/) · from [[Releases/Midjourney/midjourney-2025-06-16-https-updates-midjourney-com-real-video-ranking-17b59fd1|Real video ranking]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -82,7 +84,6 @@ type: change
 <!-- chronolog:begin region="context" -->
 ## Also in this release
 
-- [[Changes/Midjourney/2025-06-16-please-go-there-and-pick-which-video-you-like-better-midjourney-com-rank-real|Please go there and pick which video you like better: midjourney.com/rank-real]] · Multimodal Input
 - [[Changes/Midjourney/2025-06-16-hi-everybody-we-re-getting-closer-to-a-video-model-release-but-we-still-need-you|Hi everybody]] · Model Support
 - [[Changes/Midjourney/2025-06-16-we-also-need-your-help-figuring-out-how-to-price-this-release-we-are-extremely-c|We also need your help figuring out how to price this release!]] · Pricing Model
 - [[Changes/Midjourney/2025-06-16-this-will-help-teach-our-model-what-combinations-of-motion-and-compositions-peop|This will help teach our model what combinations of motion and compositions people…]] · Model Support
@@ -99,7 +100,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

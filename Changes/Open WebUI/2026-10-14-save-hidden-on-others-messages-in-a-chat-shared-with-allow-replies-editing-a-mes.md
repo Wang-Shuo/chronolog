@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 92d6590d6b2282b8549405364fd462cac91a9b96e079f0d1fa01963a8449df5d
+machine_hash: 2c2929acba1fdd40c455ba6d2e695b35200a065d59102a3956d6ed8018ef913f
 product: open-webui
 product_name: Open WebUI
 record:
@@ -50,11 +50,11 @@ record:
     replies, editing…"
   type: change
 related_changes:
+- '[[Changes/HeyGen/2026-10-13-brand-glossary-rebuilt|Brand Glossary, rebuilt]]'
 - '[[Changes/Synthesia/2026-10-13-make-refine-and-share-syren-videos-without-leaving-chatgpt-or-claude-using-the-d|Create
   Syren videos in ChatGPT and Claude]]'
 - '[[Changes/Claude Code/2026-10-14-changed-local-session-transcripts-to-also-record-each-api-request-s-system-promp|Changed
   local session transcripts to also record each API request''s system prompt…]]'
-- '[[Changes/Devin/2026-10-14-microsoft-teams|Microsoft Teams]]'
 source_release: '[[Releases/Open WebUI/open-webui-2026-10-14-v0-12-1-github-412917560-ae297772|open-webui-2026-10-14-v0-12-1-github-412917560-ae297772]]'
 source_type: github_releases
 theme: collaboration
@@ -67,6 +67,8 @@ type: change
 # 💾 **Save hidden on others' messages.** In a chat shared with Allow replies, editing…
 
 **Open WebUI** · 2026-10-14 · [[Themes/collaboration|Collaboration]] · [Official source](https://github.com/open-webui/open-webui/releases/tag/v0.12.1) · from [[Releases/Open WebUI/open-webui-2026-10-14-v0-12-1-github-412917560-ae297772|v0.12.1]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -98,14 +100,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Collaboration
 
-- Earlier: 2026-10-14 · Devin · [[Changes/Devin/2026-10-14-microsoft-teams|Microsoft Teams]]
+- Earlier: 2026-10-14 · Claude Code · [[Changes/Claude Code/2026-10-14-changed-local-session-transcripts-to-also-record-each-api-request-s-system-promp|Changed local session transcripts to also record each API request's system prompt…]]
 - Later: 2026-10-14 · Qoder · [[Changes/Qoder/2026-10-14-collaboration-through-conversation-accounts-with-collaboration-access-can-query|Collaboration through conversation]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
+- Earliest classified record in the tracked set (unreviewed): 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 6f935e3720ba320253f57e964b7a8d987c136b0096289e0fe85d0bb3ffdb9683
+machine_hash: ae8907d9ad895bb0883b3b1ae29e097082f55f9d6373072d0372605a2daf99e2
 product: opencode
 product_name: OpenCode
 record:
@@ -61,6 +61,8 @@ type: change
 # Core Extract external directory validation to shared utility to reduce code…
 
 **OpenCode** · 2026-01-11 · [[Themes/collaboration|Collaboration]] · [Official source](https://opencode.ai/changelog/v1.1.13) · from [[Releases/OpenCode/opencode-2026-01-11-v1-1-13-e568b96d|v1.1.13]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -90,7 +92,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
+- Earliest classified record in the tracked set (unreviewed): 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

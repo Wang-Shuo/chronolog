@@ -1,23 +1,23 @@
 ---
 card_id: elevenlabs-2026-04-27-a00b08
 date: '2026-04-27'
-description: 'ElevenLabs · 2026-04-27 · Voice and Audio: **Realtime keyterms and verbatim
+description: 'ElevenLabs · 2026-04-27 · Model Support: **Realtime keyterms and verbatim
   mode**: The [Scribe realtime…'
 diffusion:
-  first_in_tracked: '[[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support
-    for Inline Notes]]'
+  first_in_tracked: '[[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We
+    made more improvements to the ChatGPT model!]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 2849
+  lag_days: 1204
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
-  theme: voice
+  theme: model-support
   tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: d86a3aee130909f979a66180dc35a691986b2314335a36d2bcb2dd17fbaeb919
+machine_hash: 0be2910e0797c8ea3823d606e1f95d3dc3a0a3b790beec08a22d1b422fc912a1
 product: elevenlabs
 product_name: ElevenLabs
 record:
@@ -53,16 +53,20 @@ record:
   slug: speech-to-text
   source_release: elevenlabs-2026-04-27-2026-04-27-7b6333fc
   source_type: elevenlabs_changelog
-  theme: voice
+  theme: model-support
+  theme_resolution: semantic-boundary-review-v1
   title: Speech to Text
   type: change
 related_changes:
-- '[[Changes/ElevenLabs/2026-04-27-audio-isolation|Audio Isolation]]'
-- '[[Changes/ElevenLabs/2026-04-27-new-endpoints|New Endpoints]]'
-- '[[Changes/ElevenLabs/2026-04-27-elevenagents|ElevenAgents]]'
+- '[[Changes/Replit/2026-04-24-security-agent-reviews-your-whole-codebase|Security
+  Agent reviews your whole codebase]]'
+- '[[Changes/OpenCode/2026-04-25-core-gpt-5-5-with-openai-oauth-now-uses-the-correct-context-limits-to-avoid-comp|Core
+  GPT-5.5 with OpenAI OAuth now uses the correct context limits to avoid…]]'
+- '[[Changes/OpenCode/2026-04-26-core-fixed-openrouter-deepseek-reasoning-output-handling|Core
+  Fixed OpenRouter DeepSeek reasoning output handling]]'
 source_release: '[[Releases/ElevenLabs/elevenlabs-2026-04-27-2026-04-27-7b6333fc|elevenlabs-2026-04-27-2026-04-27-7b6333fc]]'
 source_type: elevenlabs_changelog
-theme: voice
+theme: model-support
 title: Speech to Text
 type: change
 ---
@@ -70,7 +74,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # Speech to Text
 
-**ElevenLabs** · 2026-04-27 · [[Themes/voice|Voice and Audio]] · Launch · [Official source](https://elevenlabs.io/docs/changelog/2026/4/27) · from [[Releases/ElevenLabs/elevenlabs-2026-04-27-2026-04-27-7b6333fc|ElevenLabs updates — 2026-04-27]]
+**ElevenLabs** · 2026-04-27 · [[Themes/model-support|Model Support]] · Launch · [Official source](https://elevenlabs.io/docs/changelog/2026/4/27) · from [[Releases/ElevenLabs/elevenlabs-2026-04-27-2026-04-27-7b6333fc|ElevenLabs updates — 2026-04-27]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -83,7 +89,6 @@ type: change
 ## Also in this release
 
 - [[Changes/ElevenLabs/2026-04-27-python-sdk|Python SDK]] · Voice and Audio
-- [[Changes/ElevenLabs/2026-04-27-sdk-releases|SDK Releases]] · Apps and Integrations
 - [[Changes/ElevenLabs/2026-04-27-audio-isolation|Audio Isolation]] · Voice and Audio
 - [[Changes/ElevenLabs/2026-04-27-other|Other]] · Collaboration
 - [[Changes/ElevenLabs/2026-04-27-swift-sdk|Swift SDK]] · Agent Mode
@@ -95,16 +100,16 @@ type: change
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Voice and Audio
+## Nearby in Model Support
 
-- Earlier: 2026-04-24 · Wispr Flow · [[Changes/Wispr Flow/2026-04-24-copy-button-after-dictation-android|Copy button after dictation (Android)]]
-- Later: 2026-04-28 · Claude Code · [[Changes/Claude Code/2026-04-28-vscode-voice-dictation-now-respects-the-accessibility-voice-speechlanguage-setti|VSCode Voice dictation now respects the accessibility.voice.speechLanguage…]]
+- Earlier: 2026-04-26 · OpenCode · [[Changes/OpenCode/2026-04-26-core-fixed-openrouter-deepseek-reasoning-output-handling|Core Fixed OpenRouter DeepSeek reasoning output handling]]
+- Later: 2026-04-27 · GitHub Copilot CLI · [[Changes/GitHub Copilot CLI/2026-04-27-2-model-support-changes-in-v1-0-37|2 Model Support changes in v1.0.37]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

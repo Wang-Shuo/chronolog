@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: a12798bfeba950bd951d94e702e011b0cf1df13fdc26cc637bb411ab4b319bf2
+machine_hash: 9d89fa09c65893d093ab0a40a1fe51335d9d4a44b1bd6dbcda8d2cb2a23136cc
 product: notion
 product_name: Notion
 record:
@@ -78,6 +78,8 @@ type: change
 # New tools and controls for admins ENTERPRISE
 
 **Notion** · 2022-08-29 · [[Themes/enterprise-admin|Enterprise and Administration]] · Launch · [Official source](https://www.notion.com/releases/2022-08-29) · from [[Releases/Notion/notion-2022-08-29-https-www-notion-com-releases-2022-08-29-2326b51c|Notion 2.18, now with teamspaces]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -114,7 +116,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
+- Earliest classified record in the tracked set (unreviewed): 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

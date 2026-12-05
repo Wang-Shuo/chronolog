@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: c6cc595913683928f2d87e77f6b9eeb5234caec1f0256dbc1c1dd9f8289597e3
+machine_hash: b6eb8d9faa11977c9c17a522c600d696e33178f1609852ca9fdb51ae8fe9368b
 product: gemini-cli
 product_name: Gemini CLI
 record:
@@ -68,6 +68,8 @@ type: change
 # feat(core): Implement JIT context memory loading and UI sync
 
 **Gemini CLI** · 2026-01-07 · [[Themes/memory|Memory and Personalization]] · [Official source](https://github.com/google-gemini/gemini-cli/releases/tag/v0.23.0) · from [[Releases/Gemini CLI/gemini-cli-2026-01-07-v0-23-0-github-274690353-5e923999|Release v0.23.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -99,7 +101,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-20 · ChatGPT · [[Changes/ChatGPT/2023-07-20-we-re-starting-to-roll-out-custom-instructions-giving-you-more-control-over-chat-37833c|Custom instructions are rolling out in beta]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-20 · ChatGPT · [[Changes/ChatGPT/2023-07-20-we-re-starting-to-roll-out-custom-instructions-giving-you-more-control-over-chat-37833c|Custom instructions are rolling out in beta]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

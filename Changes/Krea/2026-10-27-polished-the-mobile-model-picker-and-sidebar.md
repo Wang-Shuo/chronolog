@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 10a81376e65e9c0741d7c1b3bd33aea17a6a308b58ffc9b10277b67d8a9212d1
+machine_hash: c80d815fdb87b88b19e963477e6a55cf6ec778a3c63a3ecefda7e76b5635e976
 product: krea
 product_name: Krea
 record:
@@ -72,6 +72,8 @@ type: change
 # Polished the mobile model picker and sidebar
 
 **Krea** · 2026-10-27 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://www.krea.ai/docs/changelog) · from [[Releases/Krea/krea-2026-10-27-2026-10-27-agent-builds-custom-nodes-gpt-6-1-terra-in-agent-node-195cc82a|Agent builds custom nodes, GPT-6.1 Terra in Agent, Nodes projects shared with your organization, 4K Krea 3 output in the API, personal and service API tokens, API errors reference, searchable Nodes chats, and fixes]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -104,7 +106,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

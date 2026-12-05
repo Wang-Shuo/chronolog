@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: e9ddd10b4b48f79e8cd9741641f54331e232fdfece3bc085f77625a9ad937fba
+machine_hash: 92652ed99fbb28ce84ffebc5cc40c32e636968cec6df806766cc26fe7a20bcfb
 product: lovable
 product_name: Lovable
 record:
@@ -62,6 +62,8 @@ type: change
 # Browser performance tools
 
 **Lovable** · 2026-04-02 · [[Themes/reliability-performance|Reliability and Performance]] · Launch · [Official source](https://docs.lovable.dev/changelog) · from [[Releases/Lovable/lovable-2026-04-02-2026-04-02-7ad85f39|Lovable updates — 2026-04-02]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -100,7 +102,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

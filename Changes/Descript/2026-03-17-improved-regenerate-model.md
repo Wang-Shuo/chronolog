@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 2480dcedd887cd140b48d99dcfe65e059faf28083b1163b6bda9ec07bf3f40cd
+machine_hash: 9a140e49b10008ffd12c36a23c4f92ea6d6d48f1652b9c522edee4a067a20f2b
 product: descript
 product_name: Descript
 record:
@@ -65,6 +65,8 @@ type: change
 # Improved Regenerate model
 
 **Descript** · 2026-03-17 · [[Themes/model-support|Model Support]] · [Official source](https://feedback.descript.com/changelog/release-roundupmarch-17th-2026) · from [[Releases/Descript/descript-2026-03-17-69b3257b60b225e10f6a3a28-246aeffc|Release roundup—March 17th, 2026]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -82,7 +84,6 @@ type: change
 - [[Changes/Descript/2026-03-17-generated-avatar-images-are-now-saved-in-your-project-files|Generated avatar images are now saved in your project files]] · Image Generation
 - [[Changes/Descript/2026-03-17-editor|Editor]] · Editor Experience
 - [[Changes/Descript/2026-03-17-translation-and-regenerate|Translation and regenerate]] · Interface Experience
-- [[Changes/Descript/2026-03-17-improved-contrast-in-dark-mode|Improved contrast in Dark mode]] · Editor Experience
 - [[Changes/Descript/2026-03-17-underlord-links-now-take-you-to-the-right-spot-in-your-project|Underlord links now take you to the right spot in your project]] · Editor Experience
 - [[Changes/Descript/2026-03-17-media-library-files-now-transcribe-automatically|Media Library files now transcribe automatically]] · Voice and Audio
 - [[Changes/Descript/2026-03-17-export-scenes|Export Scenes]] · Multimodal Input
@@ -94,6 +95,7 @@ type: change
 - [[Changes/Descript/2026-03-17-pacing-and-intonation-are-better-preserved-so-regenerated-audio-blends-more-smoo|Pacing and intonation are better preserved, so regenerated audio blends more…]] · Voice and Audio
 - [[Changes/Descript/2026-03-17-media-generation-a-single-place-to-generate-images-and-video|Media generation: a single place to generate images and video]] · Video Generation
 - [[Changes/Descript/2026-03-17-5-other-changes-in-release-roundup-march-17th-2026|5 other changes in Release roundup—March 17th, 2026]] · Other changes
+- [[Changes/Descript/2026-03-17-improved-contrast-in-dark-mode|Improved contrast in Dark mode]] · Other changes
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
@@ -106,7 +108,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

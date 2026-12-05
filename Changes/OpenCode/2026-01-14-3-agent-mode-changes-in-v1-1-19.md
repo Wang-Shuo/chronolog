@@ -1,30 +1,20 @@
 ---
 card_id: opencode-2026-01-14-c49c6c
 date: '2026-01-14'
-description: 'OpenCode · 2026-01-14 · Agent Mode: 3 changes in v1.1.19 — Core Improve
+description: 'OpenCode · 2026-01-14 · Other changes: 3 changes in v1.1.19 — Core Improve
   prompt for explore agent'
-diffusion:
-  first_in_tracked: '[[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents,
-    new docs]]'
-  inference: No adoption, equivalence, or causation claim.
-  lag_days: 923
-  relation: same-theme-chronology
-  role: later-observed
-  scope: tracked-products-only
-  theme: agent-mode
-  tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 8b9b3a7cb835a3f4ea89c919f31ff61131a99f91342eb0da148b8e22aff0f953
+machine_hash: 9cb1a702ad18d31ed0fb6120793634e4be878e533b598759bdf419f444a04986
 product: opencode
 product_name: OpenCode
 record:
   card_id: opencode-2026-01-14-c49c6c
   comparison: ''
   date: '2026-01-14'
-  description: 'OpenCode — v1.1.19: 3 Agent Mode changes'
+  description: 'OpenCode — v1.1.19: 3 other changes'
   evidence:
   - quote: Core Improve prompt for explore agent
     source_release: https://opencode.ai/changelog/v1.1.19
@@ -40,27 +30,22 @@ record:
   slug: 3-agent-mode-changes-in-v1-1-19
   source_release: opencode-2026-01-14-v1-1-19-fb9c869d
   source_type: opencode_changelog
-  theme: agent-mode
-  title: 3 Agent Mode changes in v1.1.19
+  theme: uncategorized
+  theme_resolution: semantic-boundary-review-v1
+  theme_review_reason: semantic boundary requires source-context review
+  title: 3 other changes in v1.1.19
   type: change
-related_changes:
-- '[[Changes/Codex CLI/2026-01-14-2-agent-mode-changes-in-rust-v0-81-0|2 Agent Mode
-  changes in rust-v0.81.0]]'
-- '[[Changes/Gemini CLI/2026-01-14-10-agent-mode-changes-in-v0-24-0|10 Agent Mode
-  changes in v0.24.0]]'
-- '[[Changes/OpenCode/2026-01-14-do-not-allow-agent-to-ask-custom-less-questions|Do
-  not allow agent to ask custom-less questions]]'
 source_release: '[[Releases/OpenCode/opencode-2026-01-14-v1-1-19-fb9c869d|opencode-2026-01-14-v1-1-19-fb9c869d]]'
 source_type: opencode_changelog
-theme: agent-mode
-title: 3 Agent Mode changes in v1.1.19
+theme: uncategorized
+title: 3 other changes in v1.1.19
 type: change
 ---
 
 <!-- chronolog:begin region="header" -->
-# 3 Agent Mode changes in v1.1.19
+# 3 other changes in v1.1.19
 
-**OpenCode** · 2026-01-14 · [[Themes/agent-mode|Agent Mode]] · Digest · [Official source](https://opencode.ai/changelog/v1.1.19) · from [[Releases/OpenCode/opencode-2026-01-14-v1-1-19-fb9c869d|v1.1.19]]
+**OpenCode** · 2026-01-14 · Other changes · Digest · [Official source](https://opencode.ai/changelog/v1.1.19) · from [[Releases/OpenCode/opencode-2026-01-14-v1-1-19-fb9c869d|v1.1.19]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -88,16 +73,11 @@ Source: https://opencode.ai/changelog/v1.1.19
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Agent Mode
 
-- Earlier: 2026-01-14 · Gemini CLI · [[Changes/Gemini CLI/2026-01-14-10-agent-mode-changes-in-v0-24-0|10 Agent Mode changes in v0.24.0]]
-- Later: 2026-01-14 · v0 · [[Changes/v0/2026-01-14-improved-agent-error-handling|Improved agent error handling]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
-## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

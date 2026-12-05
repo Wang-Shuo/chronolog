@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 5a181c6e6d5151e312767bd1268f288cf5fe31672441fced3864e64875ea397f
+machine_hash: 237a57a9bb8d4131a24be935c5a5e36b236cd55adae00d4fe9543fb6510caa00
 product: devin
 product_name: Devin
 record:
@@ -65,6 +65,8 @@ type: change
 # Git Tools for Issues, Labels, Assignees and Branch Protection
 
 **Devin** · 2026-10-16 · [[Themes/editor-experience|Editor Experience]] · Launch · [Official source](https://docs.devin.ai/release-notes/2026) · from [[Releases/Devin/devin-2026-10-16-2026-10-16-3443a38d|Devin updates — 2026-10-16]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -76,7 +78,7 @@ type: change
 <!-- chronolog:begin region="context" -->
 ## Also in this release
 
-- [[Changes/Devin/2026-10-16-microsoft-teams-separate-direct-messages-and-group-chats-access-settings|Microsoft Teams: Separate Direct Messages and Group Chats Access Settings]] · Collaboration
+- [[Changes/Devin/2026-10-16-microsoft-teams-separate-direct-messages-and-group-chats-access-settings|Microsoft Teams: Separate Direct Messages and Group Chats Access Settings]] · Enterprise and Administration
 - [[Changes/Devin/2026-10-16-google-calendar-suggest-meeting-times|Google Calendar: Suggest Meeting Times]] · Apps and Integrations
 - [[Changes/Devin/2026-10-16-saml-single-logout-on-sign-out|SAML Single Logout on Sign-out]] · Account and Access
 - [[Changes/Devin/2026-10-16-command-palette-finds-archived-sessions|Command Palette Finds Archived Sessions]] · Editor Experience
@@ -99,7 +101,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

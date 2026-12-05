@@ -7,7 +7,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 5d9f9e66e41a20f89b280266c6bdfb406cd62557d8d8d66069a69b474cbafbb9
+machine_hash: 6548892cd33b992404392c77dbc61b70e35671faeef047aaa7a071146bfcfb60
 product: raycast
 product_name: Raycast
 record:
@@ -62,7 +62,7 @@ type: change
 
 - [[Changes/Raycast/2026-03-27-clipboard-history-you-can-now-drag-and-drop-items-files-images-text-from-clipboa|Clipboard History: You can now drag and drop items (files, images, text)…]] · Apps and Integrations
 - [[Changes/Raycast/2026-03-27-translator-use-selected-text-as-source-setting-when-enabled-triggering-the-trans|Translator: "Use Selected Text as Source" setting]] · Interface Experience
-- [[Changes/Raycast/2026-03-27-keep-your-workspace-tidy-with-custom-window-management-commands-to-resize-and-po|Keep your workspace tidy with custom window management commands to resize…]] · Developer Workflow
+- [[Changes/Raycast/2026-03-27-keep-your-workspace-tidy-with-custom-window-management-commands-to-resize-and-po|Keep your workspace tidy with custom window management commands to resize…]] · Interface Experience
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->

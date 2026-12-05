@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: cb580f2883cb3e5a64c337063966f16587fa0af5f3ac535f363fd4d1c880abc4
+machine_hash: d26261d40e1bc95ac63d76f06d64ac1988e5bcc72f3dc1c908cc8480f5adc232
 product: devin
 product_name: Devin
 record:
@@ -58,6 +58,8 @@ type: change
 # CI Failure Shortcuts
 
 **Devin** · 2026-08-19 · [[Themes/editor-experience|Editor Experience]] · Launch · [Official source](https://docs.devin.ai/release-notes/2026) · from [[Releases/Devin/devin-2026-08-19-2026-08-19-776e1b54|Devin updates — 2026-08-19]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -88,7 +90,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

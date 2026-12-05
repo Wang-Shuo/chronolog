@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 88cb2c2489081a083e13c5b2fd91624be372e933a0fd57776080734864af2944
+machine_hash: 55541b8708ccaffca5acc408294f45300f61a1f51ba61726d723f657de5a9030
 product: github-copilot-cli
 product_name: GitHub Copilot CLI
 record:
@@ -61,6 +61,8 @@ type: change
 # copilot config supports sandbox credential injectHosts keys, with key completion…
 
 **GitHub Copilot CLI** · 2026-10-09 · [[Themes/safety-privacy|Safety and Privacy]] · [Official source](https://github.com/github/copilot-cli/releases/tag/v1.0.95) · from [[Releases/GitHub Copilot CLI/github-copilot-cli-2026-10-09-v1-0-95-github-408085682-4bdfce3d|1.0.95]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -81,13 +83,13 @@ type: change
 ## Nearby in Safety and Privacy
 
 - Earlier: 2026-10-09 · Devin · [[Changes/Devin/2026-10-09-manage-findings-permission|Manage findings permission]]
-- Later: 2026-10-10 · Open WebUI · [[Changes/Open WebUI/2026-10-10-6-safety-and-privacy-changes-in-v0-12-0|6 Safety and Privacy changes in v0.12.0]]
+- Later: 2026-10-09 · Replit · [[Changes/Replit/2026-10-09-replit-desktop-windows-preview-with-microsoft-and-nvidia|Replit Desktop Windows preview with Microsoft and NVIDIA]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

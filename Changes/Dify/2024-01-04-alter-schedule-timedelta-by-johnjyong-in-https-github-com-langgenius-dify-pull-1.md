@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 573f20512c48700773bccd7ba4de37b77b4f045c6db904377251c8bcad467ac1
+machine_hash: cdc207e38233773ecf587688231196717781d7bf786a8cc5728b8ae308292bfa
 product: dify
 product_name: Dify
 record:
@@ -58,6 +58,8 @@ type: change
 # alter schedule timedelta
 
 **Dify** · 2024-01-04 · [[Themes/automation-scheduling|Automation and Scheduling]] · [Official source](https://github.com/langgenius/dify/releases/tag/0.4.3) · from [[Releases/Dify/dify-2024-01-04-0-4-3-github-135822451-ebe2cf30|v0.4.3]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -84,7 +86,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-change-gain-with-volume-automation|Change gain, with volume automation]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-change-gain-with-volume-automation|Change gain, with volume automation]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

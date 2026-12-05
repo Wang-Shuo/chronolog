@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 8ecd0056de6cd8e7eb1576c8f5a5450c4a5e5795f5a1a7f0a762fe3f68cd88d5
+machine_hash: b8b54cee2f74bb4d83c82097c71b6542dcc23d772d58a2b2f7f7d01cb7cd34a5
 product: openclaw
 product_name: OpenClaw
 record:
@@ -70,6 +70,8 @@ type: change
 # Administrators can opt into heap snapshots to investigate memory growth
 
 **OpenClaw** · 2026-09-30 · [[Themes/reliability-performance|Reliability and Performance]] · [Official source](https://docs.openclaw.ai/releases/2026.9.7) · from [[Releases/OpenClaw/openclaw-2026-09-30-v2026-9-7-3d25d2bd|v2026.9.7]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -114,7 +116,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

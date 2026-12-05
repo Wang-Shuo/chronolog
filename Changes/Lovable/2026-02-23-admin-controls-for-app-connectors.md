@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: e6bc1d3caee72be19c3156e03801251854b9859259e28c23fdb4a852e5077b77
+machine_hash: 1a1af6966107a49ef16e56494120e0a96c9df830653939ef8225c7871f63b64e
 product: lovable
 product_name: Lovable
 record:
@@ -59,8 +59,7 @@ record:
   title: Admin controls for app connectors
   type: change
 related_changes:
-- '[[Changes/Devin/2026-02-20-devin-review-for-github-enterprise-server|Devin Review
-  for GitHub Enterprise Server]]'
+- '[[Changes/Replit/2026-02-13-user-group-level-budgets|User/group level budgets]]'
 - '[[Changes/Replit/2026-02-20-deployment-visibility-settings|Deployment visibility
   settings]]'
 - '[[Changes/Replit/2026-02-20-teams-and-enterprise|Teams and Enterprise]]'
@@ -75,6 +74,8 @@ type: change
 # Admin controls for app connectors
 
 **Lovable** · 2026-02-23 · [[Themes/enterprise-admin|Enterprise and Administration]] · Launch · [Official source](https://docs.lovable.dev/changelog) · from [[Releases/Lovable/lovable-2026-02-23-2026-02-23-19067983|Lovable updates — 2026-02-23]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -113,7 +114,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
+- Earliest classified record in the tracked set (unreviewed): 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

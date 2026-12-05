@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: d22721211291f64a7a94a1a71a96e332d5503eb400062615bafd1dd3e7b3aebd
+machine_hash: bc9ed9c6a05783c236a05483ad1b70ad32b54c08fa852800d170ab0f93fe0da8
 product: opencode
 product_name: OpenCode
 record:
@@ -58,6 +58,8 @@ type: change
 # Sync the embedded terminal theme with the app theme
 
 **OpenCode** · 2026-07-20 · [[Themes/developer-workflow|Developer Workflow]] · Launch · [Official source](https://opencode.ai/changelog/v1.18.4) · from [[Releases/OpenCode/opencode-2026-07-20-v1-18-4-528cd10f|v1.18.4]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,7 +89,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
+- Earliest classified record in the tracked set (unreviewed): 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

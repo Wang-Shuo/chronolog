@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 178066d00e07fbead83e890e7c6580a76243a56bf82f57427c070b5733decb55
+machine_hash: 256226d2afea471d7a65daa5464325c69952f3fd12101f024b108e19fc996207
 product: raycast
 product_name: Raycast
 record:
@@ -44,11 +44,11 @@ record:
   title: 3 Collaboration changes in Raycast ios 1.3.0
   type: change
 related_changes:
+- '[[Changes/Devin/2026-06-19-improved-feedback-controls|Improved Feedback Controls]]'
 - '[[Changes/v0/2026-06-19-4-collaboration-changes-in-annotations-mode-in-form-questions|4
   Collaboration changes in Annotations mode, in-form questions…]]'
 - '[[Changes/Codex CLI/2026-06-22-26707-pac-2-add-shared-auth-system-proxy-contract-canvrno-oai|♯26707
   PAC 2 - Add shared auth system proxy contract @canvrno-oai]]'
-- '[[Changes/Cursor/2026-06-22-new-team-marketplaces|New Team Marketplaces]]'
 source_release: '[[Releases/Raycast/raycast-2026-06-22-ios-1-3-0-c09bfcce|raycast-2026-06-22-ios-1-3-0-c09bfcce]]'
 source_type: raycast_changelog
 theme: collaboration
@@ -60,6 +60,8 @@ type: change
 # 3 Collaboration changes in Raycast ios 1.3.0
 
 **Raycast** · 2026-06-22 · [[Themes/collaboration|Collaboration]] · Digest · [Official source](https://www.raycast.com/changelog/ios/1-3-0) · from [[Releases/Raycast/raycast-2026-06-22-ios-1-3-0-c09bfcce|Raycast ios 1.3.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,14 +89,14 @@ Source: https://www.raycast.com/changelog/ios/1-3-0
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Collaboration
 
-- Earlier: 2026-06-22 · Cursor · [[Changes/Cursor/2026-06-22-new-team-marketplaces|New Team Marketplaces]]
+- Earlier: 2026-06-22 · Codex CLI · [[Changes/Codex CLI/2026-06-22-26707-pac-2-add-shared-auth-system-proxy-contract-canvrno-oai|♯26707 PAC 2 - Add shared auth system proxy contract @canvrno-oai]]
 - Later: 2026-06-23 · GitHub Copilot CLI · [[Changes/GitHub Copilot CLI/2026-06-23-preserve-markdown-blockquotes-in-share-exports|Preserve Markdown blockquotes in /share exports]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
+- Earliest classified record in the tracked set (unreviewed): 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

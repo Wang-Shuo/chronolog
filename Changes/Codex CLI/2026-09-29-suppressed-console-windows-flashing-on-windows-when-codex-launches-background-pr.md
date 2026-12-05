@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 419e3012677a36d8a81bd15dceeb598888e383e9fce260d52c4c97b81e57889d
+machine_hash: 5bbe94fb7d8f01873fce022b1c2652b86a588d4357987a50551474b3d029a324
 product: codex-cli
 product_name: Codex CLI
 record:
@@ -61,6 +61,8 @@ type: change
 # Suppressed console windows flashing on Windows when Codex launches background…
 
 **Codex CLI** · 2026-09-29 · [[Themes/mobile-desktop|Mobile and Desktop]] · [Official source](https://github.com/openai/codex/releases/tag/rust-v0.159.2) · from [[Releases/Codex CLI/codex-cli-2026-09-29-rust-v0-159-2-github-399607589-f1d09aab|0.159.2]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -79,13 +81,13 @@ type: change
 ## Nearby in Mobile and Desktop
 
 - Earlier: 2026-09-29 · Codex CLI · [[Changes/Codex CLI/2026-09-29-4-mobile-and-desktop-changes-in-rust-v0-159-0|4 Mobile and Desktop changes in rust-v0.159.0]]
-- Later: 2026-09-29 · Windsurf · [[Changes/Windsurf/2026-09-29-devin-desktop|Devin Desktop]]
+- Later: 2026-09-30 · Google Antigravity · [[Changes/Google Antigravity/2026-09-30-on-windows-and-linux-a-left-click-on-the-tray-icon-now-reopens-or-focuses-the-an|On Windows and Linux, a left-click on the tray icon now reopens or focuses…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

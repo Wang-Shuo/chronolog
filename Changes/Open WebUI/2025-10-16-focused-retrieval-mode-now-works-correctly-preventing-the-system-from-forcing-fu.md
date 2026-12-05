@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: ba791fe52c4fc12874b320a8ef515273de68adc5e6d2760b9cf1c801739691f2
+machine_hash: 61ddf5cb2d5c4e5cd985d08fb0c2979fbd346312ebdef7434f45558e7b83da37
 product: open-webui
 product_name: Open WebUI
 record:
@@ -56,10 +56,10 @@ record:
     from forcing…"
   type: change
 related_changes:
-- '[[Changes/AnythingLLM/2025-10-09-agent-system-prompt-passthrough-user-context-awareness|Agent
-  system prompt passthrough + user context awareness]]'
 - '[[Changes/Codex CLI/2025-10-09-make-context-line-permanent-by-dedrisian-oai-in-https-github-com-openai-codex-pu|Make
   context line permanent]]'
+- '[[Changes/Devin/2025-10-10-enterprise-knowledge-management|Enterprise Knowledge
+  Management]]'
 - '[[Changes/Cline/2025-10-16-fixing-issue-where-checkpoint-restore-doesn-t-work-with-auto-compact-by-0xtoshii|fixing
   issue where checkpoint restore doesn''t work with auto-compact]]'
 source_release: '[[Releases/Open WebUI/open-webui-2025-10-16-v0-6-34-github-255079204-e6050e3c|open-webui-2025-10-16-v0-6-34-github-255079204-e6050e3c]]'
@@ -74,6 +74,8 @@ type: change
 # 📚 Focused retrieval mode now works correctly, preventing the system from forcing…
 
 **Open WebUI** · 2025-10-16 · [[Themes/context-window|Context Window]] · [Official source](https://github.com/open-webui/open-webui/releases/tag/v0.6.34) · from [[Releases/Open WebUI/open-webui-2025-10-16-v0-6-34-github-255079204-e6050e3c|v0.6.34]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -104,7 +106,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

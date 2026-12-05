@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 961897c3dbf5ece466e7b8aa5459d575aa6a819536fca767f9c9b9566f7e84f0
+machine_hash: e83628c4fb2314d661329e4caa44328ae69a9b47d93311641c3d23408352d1fa
 product: ollama
 product_name: Ollama
 record:
@@ -63,6 +63,8 @@ type: change
 # 2 Model Support changes in v0.14.3
 
 **Ollama** · 2026-01-16 · [[Themes/model-support|Model Support]] · Digest · [Official source](https://github.com/ollama/ollama/releases/tag/v0.14.3) · from [[Releases/Ollama/ollama-2026-01-16-v0-14-3-github-277461374-7553d9fc|v0.14.3]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -80,7 +82,6 @@ Source: https://github.com/ollama/ollama/releases/tag/v0.14.3
 
 - [[Changes/Ollama/2026-01-16-2-image-generation-changes-in-v0-14-3|2 Image Generation changes in v0.14.3]] · Image Generation
 - [[Changes/Ollama/2026-01-16-glm-4-7-flash-https-ollama-com-library-glm-4-7-flash-as-the-strongest-model-in-t|GLM-4.7-Flash((source link) As the strongest model…]] · Reliability and Performance
-- [[Changes/Ollama/2026-01-16-img-width-2904-height-1420-alt-ollama-screenshot-2026-01-20-at-23-41-54-2x-src-h|img…]] · Other changes
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
@@ -93,7 +94,7 @@ Source: https://github.com/ollama/ollama/releases/tag/v0.14.3
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 0310adc3414fe7a60fa2e0acce223fb2d6766d9e4cf8f2db4d4ae4577bf45f11
+machine_hash: d2dfebad98ee249871195389323e872baf163372bba32ee58ae0418086340ef0
 product: devin
 product_name: Devin
 record:
@@ -64,6 +64,8 @@ type: change
 # Slack Trigger Message in Sessions List
 
 **Devin** · 2026-04-29 · [[Themes/apps-integrations|Apps and Integrations]] · Launch · [Official source](https://docs.devin.ai/release-notes/2026) · from [[Releases/Devin/devin-2026-04-29-2026-04-29-dd302129|Devin updates — 2026-04-29]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -93,7 +95,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: d05a3cd55dc198715188ce4c01da2a634f7ac38286ccf53b156a88ed5808aa98
+machine_hash: 0f5e800ab3d95b8f8b872ddd7c9bc54a5549c59798c61d2413d419a7d7a632ae
 product: opencode
 product_name: OpenCode
 record:
@@ -56,6 +56,8 @@ type: change
 # Desktop Kept draft prompt state per tab
 
 **OpenCode** · 2026-06-24 · [[Themes/editor-experience|Editor Experience]] · [Official source](https://opencode.ai/changelog/v1.17.10) · from [[Releases/OpenCode/opencode-2026-06-24-v1-17-10-f309a338|v1.17.10]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -88,7 +90,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

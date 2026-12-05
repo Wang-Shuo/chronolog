@@ -3,8 +3,8 @@ changes_count: 4
 date: '2023-05-24'
 description: 'ChatGPT release iOS app available in more countries, shared links in
   alpha, Bing Plugin, disable history on iOS on 2023-05-24: 4 tracked changes across
-  Mobile…'
-machine_hash: bcbabfa9186761a99e2023c8b1c6d3b9c4f027e7364d914befa027e6a063b6d1
+  Apps…'
+machine_hash: c557ea0f2bccbe5cdcdb17d5548821ff889134b195463fa284aaddfd760da39c
 product: chatgpt
 product_name: ChatGPT
 record:
@@ -51,6 +51,6 @@ Tracked 4 cards from 7 candidate lines.
 <!-- chronolog:begin region="cards" -->
 - [[Changes/ChatGPT/2023-05-24-good-news-we-re-expanding-availability-of-the-chatgpt-app-for-ios-to-more-countr-1a3e7f|ChatGPT app for iOS in more countries]] · Mobile and Desktop · Launch
 - [[Changes/ChatGPT/2023-05-24-shared-links|Shared Links]] · Collaboration · Launch
-- [[Changes/ChatGPT/2023-05-24-you-can-now-disable-your-chat-history-on-ios-conversations-started-on-your-devic|Disable chat history on iOS]] · Mobile and Desktop · Launch
+- [[Changes/ChatGPT/2023-05-24-you-can-now-disable-your-chat-history-on-ios-conversations-started-on-your-devic|Disable chat history on iOS]] · Model Support · Launch
 - [[Changes/ChatGPT/2023-05-24-browse-with-bing-we-ve-integrated-the-browsing-feature-currently-in-beta-for-pai|Bing Plugin]] · Apps and Integrations · Launch
 <!-- chronolog:end -->

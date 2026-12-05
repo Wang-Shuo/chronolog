@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 0d819efc9d0f7f5f1b76686e32648607176d4173679371b36f7a1ca8b9ee8d9e
+machine_hash: 04637e40136018e3ffa9c90bc7fb12b8ed081f01672d47c70e3e558316ec48fb
 product: lovable
 product_name: Lovable
 record:
@@ -59,6 +59,8 @@ type: change
 # Refactor of diff creation which handles multiple edits to the same file
 
 **Lovable** · 2025-04-04 · [[Themes/editor-experience|Editor Experience]] · [Official source](https://docs.lovable.dev/changelog) · from [[Releases/Lovable/lovable-2025-04-04-2025-04-04-fa12a476|Lovable updates — 2025-04-04]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -85,7 +87,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

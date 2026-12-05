@@ -7,7 +7,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 5dd3064ae3b7adf6f44622ff706842b9f0f0c2a98246fe947ad43e8eb70b3188
+machine_hash: 552fa3d9a9d348ebfb2ddaaec2e5ab0f9cc39305db7dfa6a2ad5cefb80547161
 product: lovable
 product_name: Lovable
 record:
@@ -63,7 +63,6 @@ type: change
 - [[Changes/Lovable/2025-11-26-design-view|Design view]] · Image Generation
 - [[Changes/Lovable/2025-11-26-low-credit-alert|Low credit alert]] · Pricing Model
 - [[Changes/Lovable/2025-11-26-ai-powered-image-generation-in-visual-edits|AI-powered image generation in Visual edits]] · Image Generation
-- [[Changes/Lovable/2025-11-26-temporary-education-logins|Temporary education logins]] · Account and Access
 - [[Changes/Lovable/2025-11-26-chat-suggestions|Chat suggestions]] · Context Window
 - [[Changes/Lovable/2025-11-26-better-reverts-and-ability-to-edit-and-revert-your-messages|Better reverts and ability to edit and revert your messages]] · Interface Experience
 - [[Changes/Lovable/2025-11-26-improved-share-invite-experience|Improved share & invite experience]] · Safety and Privacy
@@ -74,6 +73,7 @@ type: change
 - [[Changes/Lovable/2025-11-26-all-new-visual-edits|All new Visual edits]] · Image Generation
 - [[Changes/Lovable/2025-11-26-mcp-servers|MCP servers]] · Apps and Integrations
 - [[Changes/Lovable/2025-11-26-integrations-hub|Integrations hub]] · Apps and Integrations
+- [[Changes/Lovable/2025-11-26-temporary-education-logins|Temporary education logins]] · Other changes
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->

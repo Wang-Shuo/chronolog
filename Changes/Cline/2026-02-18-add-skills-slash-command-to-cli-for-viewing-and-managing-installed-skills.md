@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 10ef2d58af309fde33cbe1364ec9c1a3c75dbc4f091bceb6fd0a8180449be2ea
+machine_hash: 3fe3505221376711e88b745bd0439d53b15695c2531591802a5277640f4f4f17
 product: cline
 product_name: Cline
 record:
@@ -60,6 +60,8 @@ type: change
 # Add /skills slash command to CLI for viewing and managing installed skills
 
 **Cline** · 2026-02-18 · [[Themes/developer-workflow|Developer Workflow]] · [Official source](https://github.com/cline/cline/releases/tag/v3.65.0) · from [[Releases/Cline/cline-2026-02-18-v3-65-0-github-287866977-22d588d3|v3.65.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -82,7 +84,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
+- Earliest classified record in the tracked set (unreviewed): 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

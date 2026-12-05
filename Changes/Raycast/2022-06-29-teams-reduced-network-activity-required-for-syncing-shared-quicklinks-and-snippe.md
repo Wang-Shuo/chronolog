@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: ad9abb0d2a14de3a7532ab3f54d4fbce34e41cf413a646cde5c4d58d1ad1d63a
+machine_hash: 29bc22551eb20d0d0c98a0981b70c32d37a85bf2397ad8545707d1a3bded2618
 product: raycast
 product_name: Raycast
 record:
@@ -60,6 +60,8 @@ type: change
 # Teams: Reduced network activity required for syncing shared quicklinks and snippets
 
 **Raycast** · 2022-06-29 · [[Themes/collaboration|Collaboration]] · [Official source](https://www.raycast.com/changelog/macos-v1/1-37-0) · from [[Releases/Raycast/raycast-2022-06-29-macos-v1-1-37-0-169a40e5|Raycast macos-v1 1.37.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -90,7 +92,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
+- Earliest classified record in the tracked set (unreviewed): 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

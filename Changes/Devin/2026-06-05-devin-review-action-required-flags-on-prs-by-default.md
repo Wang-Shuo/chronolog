@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 362530fed137233cbe2dee9a4fab3dbf742dbbe88daf653b7f859631b2571faa
+machine_hash: 6f5f57893cc6e2eda187c5222d80021f2f0fd754b89d3813a7049b67d4a11fe5
 product: devin
 product_name: Devin
 record:
@@ -63,6 +63,8 @@ type: change
 # Devin Review: Action-Required Flags on PRs by Default
 
 **Devin** · 2026-06-05 · [[Themes/developer-workflow|Developer Workflow]] · Launch · [Official source](https://docs.devin.ai/release-notes/2026) · from [[Releases/Devin/devin-2026-06-05-2026-06-05-95c49499|Devin updates — 2026-06-05]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -97,7 +99,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
+- Earliest classified record in the tracked set (unreviewed): 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: expansion
-machine_hash: c2a929dd575b0570bb247325a4f9ac9b0806b66d94a72ab2eb8bdfef55b8c5ab
+machine_hash: 5094c02d3cbfc71c697bf6d6821bdef314bd16b4b196c390911a3445d27a3018
 product: chatgpt
 product_name: ChatGPT
 record:
@@ -61,6 +61,8 @@ type: change
 # Custom instructions are now available to free users
 
 **ChatGPT** · 2023-08-09 · [[Themes/memory|Memory and Personalization]] · Expansion · [Official source](https://help.openai.com/en/articles/6825453-chatgpt-release-notes#custom-instructions-are-now-available-to-free-users) · from [[Releases/ChatGPT/chatgpt-2023-08-09-custom-instructions-are-now-available-to-free-users-47df9fa5|Custom instructions are now available to free users]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -83,7 +85,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-20 · ChatGPT · [[Changes/ChatGPT/2023-07-20-we-re-starting-to-roll-out-custom-instructions-giving-you-more-control-over-chat-37833c|Custom instructions are rolling out in beta]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-20 · ChatGPT · [[Changes/ChatGPT/2023-07-20-we-re-starting-to-roll-out-custom-instructions-giving-you-more-control-over-chat-37833c|Custom instructions are rolling out in beta]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

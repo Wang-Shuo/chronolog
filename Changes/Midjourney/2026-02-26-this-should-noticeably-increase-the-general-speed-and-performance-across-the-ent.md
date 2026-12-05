@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 93bec476309afebcdf852773c05a2997f9393c21864a5c8562da3dd463df8082
+machine_hash: db99d6f937302e82010750277c96cbccddf6bda8bef49202e85934b3cad91acf
 product: midjourney
 product_name: Midjourney
 record:
@@ -60,6 +60,8 @@ type: change
 # This should noticeably increase the general speed and performance across the entire…
 
 **Midjourney** · 2026-02-26 · [[Themes/reliability-performance|Reliability and Performance]] · [Official source](https://updates.midjourney.com/personalization-and-web-updates/) · from [[Releases/Midjourney/midjourney-2026-02-26-https-updates-midjourney-com-personalization-and-web-updates-4b8b3430|Personalization and Web Updates]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,7 +89,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

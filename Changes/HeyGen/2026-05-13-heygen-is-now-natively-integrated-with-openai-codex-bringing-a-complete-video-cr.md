@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 9527658cc737ea1e4d6f4df2f38419fc4118105b36e786f2faca891e337fa35d
+machine_hash: c3b921c9171f2070167e9078fad6db116ab9dda360f8b4e06b6a9ce18188f92d
 product: heygen
 product_name: HeyGen
 record:
@@ -63,6 +63,8 @@ type: change
 # HeyGen is now natively integrated with OpenAI Codex, bringing a complete video…
 
 **HeyGen** · 2026-05-13 · [[Themes/multimodal|Multimodal Input]] · [Official source](https://heygen.noticeable.news/publications/heygen-is-now-built-into-codex) · from [[Releases/HeyGen/heygen-2026-05-13-https-heygen-noticeable-news-publications-heygen-is-now-built-in-a80d4768|HeyGen is now built into Codex]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -90,7 +92,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

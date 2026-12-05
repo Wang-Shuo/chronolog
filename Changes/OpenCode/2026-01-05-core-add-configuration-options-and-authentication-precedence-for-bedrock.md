@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: dcc44dfa863397f47a49f05dfdac652c34436be0485a263810f9cb4ab30f23cf
+machine_hash: 05106edbbafab2968eb3a78ef0802d77ed55b8db3251be6bc84510ee5fae6f40
 product: opencode
 product_name: OpenCode
 record:
@@ -59,6 +59,8 @@ type: change
 # Core Add configuration options and authentication precedence for Bedrock
 
 **OpenCode** · 2026-01-05 · [[Themes/account-access|Account and Access]] · [Official source](https://opencode.ai/changelog/v1.1.3) · from [[Releases/OpenCode/opencode-2026-01-05-v1-1-3-53212bb5|v1.1.3]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -92,7 +94,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

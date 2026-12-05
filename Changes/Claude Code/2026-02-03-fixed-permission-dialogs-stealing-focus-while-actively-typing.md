@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: fix
-machine_hash: 31f231f0f8a1107916960842f35f9f4137330064112cf7c1021181cd92228788
+machine_hash: 589b03d97c3ac8c3648fa48a8bf5fd9d04076c295a2cd8266d7245b8393d64c0
 product: claude-code
 product_name: Claude Code
 record:
@@ -59,6 +59,8 @@ type: change
 # Fixed permission dialogs stealing focus while actively typing
 
 **Claude Code** · 2026-02-03 · [[Themes/safety-privacy|Safety and Privacy]] · Fix · [Official source](https://github.com/anthropics/claude-code/releases/tag/v2.1.30) · from [[Releases/Claude Code/claude-code-2026-02-03-v2-1-30-github-282673902-7b2e46f2|v2.1.30]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -90,7 +92,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

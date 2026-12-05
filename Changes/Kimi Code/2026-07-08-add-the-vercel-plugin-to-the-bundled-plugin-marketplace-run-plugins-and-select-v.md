@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 9376af2aad9057076b4a191a3c0702431e31b2f296de4153f6f7cfddb7d1f83c
+machine_hash: 51132cf544e0f88f5d8c98bf0ad3f0515e9a46afcdc34bf69ffa1ef00c4820f0
 product: kimi-code
 product_name: Kimi Code
 record:
@@ -60,6 +60,8 @@ type: change
 # Add the Vercel plugin to the bundled plugin marketplace
 
 **Kimi Code** · 2026-07-08 · [[Themes/apps-integrations|Apps and Integrations]] · [Official source](https://github.com/MoonshotAI/kimi-code/blob/main/docs/en/release-notes/changelog.md) · from [[Releases/Kimi Code/kimi-code-2026-07-08-0-23-2-9a81d837|Kimi Code 0.23.2 (2026-07-08)]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -88,7 +90,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

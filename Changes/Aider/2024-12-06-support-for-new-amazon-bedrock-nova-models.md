@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: b988ed7fc9c74a3625cdeba851be3eff9b326b4bd3570ac4c59ba66b87ea6f39
+machine_hash: 5575f5272a035e7f3b319b14e0486351167ea507ff9b5b31a09a50a24d3a838b
 product: aider
 product_name: Aider
 record:
@@ -59,6 +59,8 @@ type: change
 # Support for new Amazon Bedrock Nova models
 
 **Aider** · 2024-12-06 · [[Themes/model-support|Model Support]] · [Official source](https://github.com/Aider-AI/aider/releases/tag/v0.67.0) · from [[Releases/Aider/aider-2024-12-06-v0-67-0-github-189421051-c32a4de1|Aider v0.67.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -85,7 +87,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

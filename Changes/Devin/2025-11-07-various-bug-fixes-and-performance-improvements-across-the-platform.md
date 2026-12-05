@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 187e89019d2d72fa08e62f2c50650ac2c0e6bc4cb1703a2321a238a5fa94f343
+machine_hash: 633d55e9b79dfccdda1e511f62db68d12c4d4b7e96d1ef3ebd1cb753e93baf38
 product: devin
 product_name: Devin
 record:
@@ -58,6 +58,8 @@ type: change
 # Various bug fixes and performance improvements across the platform
 
 **Devin** · 2025-11-07 · [[Themes/reliability-performance|Reliability and Performance]] · [Official source](https://docs.devin.ai/release-notes/2025) · from [[Releases/Devin/devin-2025-11-07-2025-11-07-67163a16|Devin updates — 2025-11-07]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -91,7 +93,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

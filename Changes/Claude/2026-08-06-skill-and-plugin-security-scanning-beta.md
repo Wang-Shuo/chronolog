@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: fdf83b63d773cd8a2382372d0587906cd4aa531cfe40f22c9af6a4e50820b356
+machine_hash: 815d75c27081d8c8288bcd1d1759ae606fa73cd78791422447d8b1d8ecda11f5
 product: claude
 product_name: Claude
 record:
@@ -73,6 +73,8 @@ type: change
 # Skill and plugin security scanning (beta)
 
 **Claude** · 2026-08-06 · [[Themes/apps-integrations|Apps and Integrations]] · Launch · [Official source](https://support.claude.com/en/articles/12138966-release-notes#h_bab3152c35) · from [[Releases/Claude/claude-2026-08-06-2026-08-06-64cede0d|Claude updates — 2026-08-06]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -95,7 +97,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

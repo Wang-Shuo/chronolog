@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: c6c756fcbb3e85396f2f7e7919c91f28b49f71de739aa9302d3df42e27908b32
+machine_hash: 80438ab23f72f63611ce1ede4079621641734c4af1d51eaa7bf8c55af0043beb
 product: aider
 product_name: Aider
 record:
@@ -67,6 +67,8 @@ type: change
 # Performance improvements for autocomplete in large/mono repos
 
 **Aider** · 2024-08-28 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://github.com/Aider-AI/aider/releases/tag/v0.54.0) · from [[Releases/Aider/aider-2024-08-28-v0-54-0-github-172373996-a6760e8b|Aider v0.54.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -93,7 +95,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

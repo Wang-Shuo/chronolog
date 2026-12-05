@@ -2,8 +2,9 @@
 changes_count: 5
 date: '2026-10-28'
 description: 'Superwhisper release Superwhisper macOS 3.1.0 on 2026-10-28: 5 tracked
-  changes across Editor Experience, Mobile and Desktop, Music Generation, Safety and…'
-machine_hash: 516765f680e45f9b9fcc647311af2d877e29dd12c17334a41eb6f106cdfc0b7b
+  changes across Apps and Integrations, Editor Experience, Mobile and Desktop, Safety
+  and…'
+machine_hash: a79012073643208c9e84fd5a73c2774581f44d472d484cd36c26b38ab7c4f013
 product: superwhisper
 product_name: Superwhisper
 record:
@@ -43,7 +44,7 @@ Tracked 5 cards from 10 candidate lines.
 
 ## Change Cards
 <!-- chronolog:begin region="cards" -->
-- [[Changes/Superwhisper/2026-10-28-muffle-now-works-alongside-finetune-and-soundsource-and-steps-aside-for-backgrou|Muffle now works alongside FineTune and SoundSource, and steps aside for Background Music]] · Music Generation
+- [[Changes/Superwhisper/2026-10-28-muffle-now-works-alongside-finetune-and-soundsource-and-steps-aside-for-backgrou|Muffle now works alongside FineTune and SoundSource, and steps aside for Background Music]] · Apps and Integrations
 - [[Changes/Superwhisper/2026-10-28-2-safety-and-privacy-changes-in-superwhisper-macos-3-1-0|2 Safety and Privacy changes in Superwhisper macOS 3.1.0]] · Safety and Privacy · Digest
 - [[Changes/Superwhisper/2026-10-28-updated-app-icon-style-to-match-macos-dark-mode|Updated app icon style to match macOS dark mode]] · Mobile and Desktop
 - [[Changes/Superwhisper/2026-10-28-modes-tab-renamed-to-transcribe|Modes tab renamed to Transcribe]] · Editor Experience

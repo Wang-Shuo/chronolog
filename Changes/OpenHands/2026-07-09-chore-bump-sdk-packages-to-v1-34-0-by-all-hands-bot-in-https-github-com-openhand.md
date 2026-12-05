@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: d7c51e07fa438d7aff8c23ff22643ae362e1a2965edd2cc39d1eca26d395b7b0
+machine_hash: bd71ef3d7a015457a2bff32f30fae949ff563487141e5f409585843f68a3ef2c
 product: openhands
 product_name: OpenHands
 record:
@@ -60,6 +60,8 @@ type: change
 # chore: bump SDK packages to v1.34.0
 
 **OpenHands** · 2026-07-09 · [[Themes/apps-integrations|Apps and Integrations]] · [Official source](https://github.com/OpenHands/OpenHands/releases/tag/1.11.0) · from [[Releases/OpenHands/openhands-2026-07-09-1-11-0-github-351744742-75df1161|1.11.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -79,13 +81,13 @@ type: change
 ## Nearby in Apps and Integrations
 
 - Earlier: 2026-07-09 · Lovable · [[Changes/Lovable/2026-07-09-connect-bigquery-with-your-google-account|Connect BigQuery with your Google account]]
-- Later: 2026-07-09 · Raycast · [[Changes/Raycast/2026-07-09-applications-app-search-scopes-now-discover-shortcut-files-lnk-so-apps-reference|Applications : App search scopes now discover shortcut files (.lnk), so apps…]]
+- Later: 2026-07-10 · GitHub Copilot CLI · [[Changes/GitHub Copilot CLI/2026-07-10-9-apps-and-integrations-changes-in-v1-0-70|9 Apps and Integrations changes in v1.0.70]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

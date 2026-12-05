@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 369325ef663b69f4f2efe5635c51d6f1743015237a6324d60a38d5252133ffd1
+machine_hash: 0520ede45ac8f7482dcf340de8ab3e6689c0d1e4bb7ba06d32b86b9b2dc6b691
 product: raycast
 product_name: Raycast
 record:
@@ -43,10 +43,10 @@ record:
   title: 'AI: Added the same reasoning effort shortcut to model preference'
   type: change
 related_changes:
+- '[[Changes/OpenCode/2026-10-27-13-model-support-changes-in-v2-2-0|13 Model Support
+  changes in v2.2.0]]'
 - '[[Changes/OpenCode/2026-10-27-add-configurable-prompt-cache-ttls-per-provider-model|Add
   configurable prompt cache TTLs per provider/model]]'
-- '[[Changes/OpenHands/2026-10-27-refactor-settings-use-existing-model-profile-theme-aliases-by-enyst-in-https-git|refactor(settings):
-  use existing model-profile theme aliases]]'
 - '[[Changes/Kimi Code/2026-10-28-add-provider-refresh-providerid-to-re-fetch-provider-model-lists-at-runtime|Add
   /provider refresh providerId to re-fetch provider model lists at runtime]]'
 source_release: '[[Releases/Raycast/raycast-2026-10-28-macos-2-10-11461f40|raycast-2026-10-28-macos-2-10-11461f40]]'
@@ -60,6 +60,8 @@ type: change
 # AI: Added the same reasoning effort shortcut to model preference
 
 **Raycast** · 2026-10-28 · [[Themes/model-support|Model Support]] · [Official source](https://www.raycast.com/changelog/macos/2-10) · from [[Releases/Raycast/raycast-2026-10-28-macos-2-10-11461f40|Raycast macos 2.10]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -71,7 +73,7 @@ type: change
 <!-- chronolog:begin region="context" -->
 ## Also in this release
 
-- [[Changes/Raycast/2026-10-28-ai-chat-long-chats-now-open-scroll-and-stream-replies-faster-while-using-less-me|AI Chat : Long chats now open, scroll, and stream replies faster while using less memory]] · Memory and Personalization
+- [[Changes/Raycast/2026-10-28-ai-chat-long-chats-now-open-scroll-and-stream-replies-faster-while-using-less-me|AI Chat : Long chats now open, scroll, and stream replies faster while using less memory]] · Reliability and Performance
 - [[Changes/Raycast/2026-10-28-my-schedule-added-missing-copy-event-attendee-actions|My Schedule: Added missing Copy Event Attendee actions]] · Automation and Scheduling
 - [[Changes/Raycast/2026-10-28-notes-hide-while-screen-recording-is-back-on-golden-gate-only-macos-27-this-will|Notes : Hide while screen recording is back on Golden Gate only (macOS 27+)…]] · Collaboration
 - [[Changes/Raycast/2026-10-28-2-editor-experience-changes-in-raycast-macos-2-10|2 Editor Experience changes in Raycast macos 2.10]] · Editor Experience
@@ -92,7 +94,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

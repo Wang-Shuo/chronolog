@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: b03d42d229f5ef7b5be99f56ece4005fcd27a37880e5a56c026f14cd47f1673e
+machine_hash: 5942d4abedd6b8685cef973e6b60188588bde4c6a2335a64b545dbfa1763829a
 product: devin
 product_name: Devin
 record:
@@ -73,6 +73,8 @@ type: change
 # Browser Tool Parity Improvements
 
 **Devin** · 2026-04-10 · [[Themes/search-browsing|Search and Browsing]] · Launch · [Official source](https://docs.devin.ai/release-notes/2026) · from [[Releases/Devin/devin-2026-04-10-2026-04-10-5fcce17c|Devin updates — 2026-04-10]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -96,7 +98,7 @@ type: change
 - [[Changes/Devin/2026-04-10-one-click-mcp-oauth-install|One-Click MCP OAuth Install]] · Account and Access
 - [[Changes/Devin/2026-04-10-amplitude-mcp-server|Amplitude MCP Server]] · Apps and Integrations
 - [[Changes/Devin/2026-04-10-this-release-also-includes-a-range-of-smaller-fixes-and-polish-across-the-webapp|This release also includes a range of smaller fixes and polish across the webapp…]] · Account and Access
-- [[Changes/Devin/2026-04-10-knowledge-search-auto-expand|Knowledge Search Auto-Expand]] · Context Window
+- [[Changes/Devin/2026-04-10-knowledge-search-auto-expand|Knowledge Search Auto-Expand]] · Other changes
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
@@ -109,7 +111,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-05-28 · Descript · [[Changes/Descript/2020-05-28-added-ability-to-batch-delete-ignore-search-results|Added ability to batch delete/ignore search results]]
+- Earliest classified record in the tracked set (unreviewed): 2020-05-28 · Descript · [[Changes/Descript/2020-05-28-added-ability-to-batch-delete-ignore-search-results|Added ability to batch delete/ignore search results]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

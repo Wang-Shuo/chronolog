@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: cac5ad917ebf3d07fca9c0fe863a13f97069c2182951a99808dc0f0dfde9f026
+machine_hash: 493ccf131725192cd5af468cd26fb66f8b2d660e3e63def72d90a572165e19be
 product: recraft
 product_name: Recraft
 record:
@@ -79,6 +79,8 @@ type: change
 # We’ve just launched Recraft V4, our most advanced image generation model yet
 
 **Recraft** · 2026-02-18 · [[Themes/image-generation|Image Generation]] · [Official source](https://feedback.recraft.ai/changelog/introducing-recraft-v4-our-latest-design-led-model) · from [[Releases/Recraft/recraft-2026-02-18-6995b13f8806e60db93f07c8-48c4ee4d|Introducing Recraft V4: Our latest design-led model]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -105,7 +107,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-06-26 · Descript · [[Changes/Descript/2023-06-26-text-to-image-generation|Text-to-image generation]]
+- Earliest classified record in the tracked set (unreviewed): 2023-06-26 · Descript · [[Changes/Descript/2023-06-26-text-to-image-generation|Text-to-image generation]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

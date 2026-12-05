@@ -1,0 +1,3922 @@
+[
+  {
+    "card_id": "chatgpt-2022-12-15-6d306d",
+    "comparison": "",
+    "date": "2022-12-15",
+    "description": "ChatGPT — Performance updates to ChatGPT: Daily limit: To ensure a high-quality experience for all ChatGPT users, we are experimenting with a daily message cap. If you’re included in this group, you’ll be presented with an option to extend your access by providing feedback to ChatGPT.",
+    "evidence": [
+      {
+        "quote": "Daily limit: To ensure a high-quality experience for all ChatGPT users, we are experimenting with a daily message cap. If you’re included in this group, you’ll be presented with an option to extend your access by providing feedback to ChatGPT.",
+        "source_release": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes#performance-updates-to-chatgpt"
+      }
+    ],
+    "extractor_version": "fallback-v5",
+    "impact": "incremental",
+    "kind": "policy",
+    "product": "chatgpt",
+    "product_name": "ChatGPT",
+    "slug": "daily-limit-to-ensure-a-high-quality-experience-for-all-chatgpt-users-we-are-exp",
+    "source_release": "chatgpt-2022-12-15-performance-updates-to-chatgpt-d9abf59d",
+    "source_type": "chatgpt_changelog",
+    "theme": "pricing-model",
+    "theme_matches": [],
+    "theme_resolution": "manual-backfill-review-v1",
+    "title": "Daily limit: To ensure a high-quality experience for all ChatGPT users, we…",
+    "type": "change"
+  },
+  {
+    "ai_generated": true,
+    "card_id": "deepseek-api-2024-12-26-9c93fb",
+    "comparison": "",
+    "confidence": "low",
+    "date": "2024-12-26",
+    "description": "DeepSeek API — DeepSeek API updates — 2024-12-26: The deepseek-chat model has been upgraded to DeepSeek-V3. The API remains unchanged. You can invoke DeepSeek-V3 by specifying model='deepseek-chat' .",
+    "evidence": [
+      {
+        "quote": "The deepseek-chat model has been upgraded to DeepSeek-V3. The API remains unchanged. You can invoke DeepSeek-V3 by specifying model='deepseek-chat' .",
+        "source_release": "https://api-docs.deepseek.com/updates/#date-2024-12-26"
+      }
+    ],
+    "extractor_version": "fallback-v5",
+    "impact": "significant",
+    "kind": "launch",
+    "product": "deepseek-api",
+    "product_name": "DeepSeek API",
+    "slug": "deepseek-chat",
+    "source_release": "deepseek-api-2024-12-26-2024-12-26-dda99199",
+    "source_type": "deepseek_changelog",
+    "theme": "model-support",
+    "title": "deepseek-chat",
+    "type": "change"
+  },
+  {
+    "card_id": "heygen-2026-03-25-3e67c4",
+    "comparison": "",
+    "date": "2026-03-25",
+    "description": "HeyGen — New admin controls for Enterprise: Sub-workspace management: Refreshed UI for billing setup, cleaner management of avatar slots, generative credits, and API credits, and pagination for large member lists.",
+    "evidence": [
+      {
+        "quote": "Sub-workspace management: Refreshed UI for billing setup, cleaner management of avatar slots, generative credits, and API credits, and pagination for large member lists.",
+        "source_release": "https://heygen.noticeable.news/publications/new-admin-controls-for-enterprise"
+      }
+    ],
+    "extractor_version": "fallback-v5",
+    "impact": "incremental",
+    "kind": "pricing",
+    "product": "heygen",
+    "product_name": "HeyGen",
+    "slug": "sub-workspace-management-refreshed-ui-for-billing-setup-cleaner-management-of-av",
+    "source_release": "heygen-2026-03-25-https-heygen-noticeable-news-publications-new-admin-controls-for-9d316a4b",
+    "source_type": "heygen_changelog",
+    "theme": "pricing-model",
+    "title": "Sub-workspace management: Refreshed UI for billing setup, cleaner management…",
+    "type": "change"
+  },
+  {
+    "ai_generated": true,
+    "card_id": "krea-2026-08-27-7a079d",
+    "comparison": "",
+    "confidence": "low",
+    "date": "2026-08-27",
+    "description": "Krea — MiniMax H3 and H3 Max, Gemini Omni Flash 1.1, and a workspace usage API: **Two new MiniMax video models are available in the Video tool and the API.** MiniMax H3 is a frontier 2K model built for reference-driven generation. MiniMax H3 Max is a post-trained H3 variant with stronger prompt adherence and better aesthetics.",
+    "evidence": [
+      {
+        "quote": "**Two new MiniMax video models are available in the Video tool and the API.** MiniMax H3 is a frontier 2K model built for reference-driven generation. MiniMax H3 Max is a post-trained H3 variant with stronger prompt adherence and better aesthetics.",
+        "source_release": "https://www.krea.ai/docs/changelog"
+      },
+      {
+        "quote": "**MiniMax H3** accepts up to 9 reference images, plus reference videos and audio, and animates between start and end frames. Clips run 5 to 15 seconds.",
+        "source_release": "https://www.krea.ai/docs/changelog"
+      },
+      {
+        "quote": "**MiniMax H3 Max** generates at 480p or 768p, supports start and end frames, and adds seed control and prompt expansion modes (`disabled`, `fast`, `balanced`, `quality`).",
+        "source_release": "https://www.krea.ai/docs/changelog"
+      },
+      {
+        "quote": "Both models accept prompts up to 7,000 characters, so elaborate, programmatic direction fits without trimming.",
+        "source_release": "https://www.krea.ai/docs/changelog"
+      },
+      {
+        "quote": "**H3 Max launch pricing**: $0.025 per second at 480p and $0.04 per second at 768p through the API. These are promotional rates at 50% off; the discount ends September 1.",
+        "source_release": "https://www.krea.ai/docs/changelog"
+      }
+    ],
+    "extractor_version": "fallback-v5",
+    "impact": "significant",
+    "kind": "launch",
+    "product": "krea",
+    "product_name": "Krea",
+    "slug": "minimax-h3-and-minimax-h3-max",
+    "source_release": "krea-2026-08-27-2026-08-27-minimax-h3-and-h3-max-gemini-omni-flash-1-1-and-a-wor-7350de0b",
+    "source_type": "krea_changelog",
+    "theme": "model-support",
+    "title": "MiniMax H3 and MiniMax H3 Max",
+    "type": "change"
+  },
+  {
+    "card_id": "devin-2026-05-08-6e0ee0",
+    "comparison": "",
+    "date": "2026-05-08",
+    "description": "Devin — Devin updates — 2026-05-08: The \"Ask Devin\" button is now available on discussion tab thread comments in Devin Review, making it easy to ask follow-up questions or request changes directly within review conversation threads.",
+    "evidence": [
+      {
+        "quote": "The \"Ask Devin\" button is now available on discussion tab thread comments in Devin Review, making it easy to ask follow-up questions or request changes directly within review conversation threads.",
+        "source_release": "https://docs.devin.ai/release-notes/2026"
+      }
+    ],
+    "extractor_version": "fallback-v5",
+    "impact": "incremental",
+    "kind": "launch",
+    "product": "devin",
+    "product_name": "Devin",
+    "slug": "ask-devin-in-pr-discussions",
+    "source_release": "devin-2026-05-08-2026-05-08-5ea341bc",
+    "source_type": "devin_changelog",
+    "theme": "editor-experience",
+    "title": "Ask Devin in PR Discussions",
+    "type": "change"
+  },
+  {
+    "card_id": "lovable-2026-07-24-e80d19",
+    "comparison": "",
+    "date": "2026-07-24",
+    "description": "Lovable — Lovable updates — 2026-07-24: Trust and Safety requests now go through structured forms at [lovable.dev/abuse](https://lovable.dev/abuse) instead of emailing [abuse@lovable.dev](mailto:abuse@lovable.dev). You can file an abuse report, a website takedown appeal, a disabled account appeal, a DMCA takedown notice, a DMCA counter-notification, or a trademark complaint, and each submission includes a quick captcha step. Most forms are open to everyone, while website takedown appeals and DMCA counter-notifications ask you to sign in first.",
+    "evidence": [
+      {
+        "quote": "Trust and Safety requests now go through structured forms at [lovable.dev/abuse](https://lovable.dev/abuse) instead of emailing [abuse@lovable.dev](mailto:abuse@lovable.dev). You can file an abuse report, a website takedown appeal, a disabled account appeal, a DMCA takedown notice, a DMCA counter-notification, or a trademark complaint, and each submission includes a quick captcha step. Most forms are open to everyone, while website takedown appeals and DMCA counter-notifications ask you to sign in first.",
+        "source_release": "https://docs.lovable.dev/changelog"
+      }
+    ],
+    "extractor_version": "fallback-v5",
+    "impact": "incremental",
+    "kind": "launch",
+    "product": "lovable",
+    "product_name": "Lovable",
+    "slug": "report-abuse-and-submit-appeals-with-guided-forms",
+    "source_release": "lovable-2026-07-24-2026-07-24-b0f18b89",
+    "source_type": "lovable_changelog",
+    "theme": "account-access",
+    "theme_matches": [
+      {
+        "matched_terms": [
+          "sign in"
+        ],
+        "score": 60,
+        "theme": "account-access"
+      },
+      {
+        "matched_terms": [
+          "safety"
+        ],
+        "score": 50,
+        "theme": "safety-privacy"
+      }
+    ],
+    "theme_resolution": "manual-semantic-rule-v1",
+    "title": "Report abuse and submit appeals with guided forms",
+    "type": "change"
+  },
+  {
+    "ai_generated": true,
+    "card_id": "krea-2026-06-03-ab7a97",
+    "comparison": "",
+    "confidence": "low",
+    "date": "2026-06-03",
+    "description": "Krea — Ideogram v4.0 is now available in Krea: Ideogram v4.0 is now available in Krea, with 2K native resolution, excellent text rendering, and support for JSON prompts.",
+    "evidence": [
+      {
+        "quote": "Ideogram v4.0 is now available in Krea, with 2K native resolution, excellent text rendering, and support for JSON prompts.",
+        "source_release": "https://www.krea.ai/docs/changelog"
+      }
+    ],
+    "extractor_version": "fallback-v5",
+    "impact": "significant",
+    "kind": "launch",
+    "product": "krea",
+    "product_name": "Krea",
+    "slug": "ideogram-v4-0-is-now-available-in-krea",
+    "source_release": "krea-2026-06-03-2026-06-03-ideogram-v4-0-is-now-available-in-krea-6116723c",
+    "source_type": "krea_changelog",
+    "theme": "interface-experience",
+    "theme_matches": [],
+    "theme_resolution": "manual-semantic-rule-v1",
+    "title": "Ideogram v4.0 is now available in Krea",
+    "type": "change"
+  },
+  {
+    "card_id": "codex-cli-2026-04-30-9ff2a7",
+    "comparison": "",
+    "date": "2026-04-30",
+    "description": "Codex CLI — 0.128.0: #19443 Add gpt-image-2 to bundled OpenAI Docs skill @kkahadze-oai",
+    "evidence": [
+      {
+        "quote": "#19443 Add gpt-image-2 to bundled OpenAI Docs skill @kkahadze-oai",
+        "source_release": "https://github.com/openai/codex/releases/tag/rust-v0.128.0"
+      }
+    ],
+    "extractor_version": "fallback-v5",
+    "impact": "incremental",
+    "kind": "change",
+    "product": "codex-cli",
+    "product_name": "Codex CLI",
+    "slug": "19443-add-gpt-image-2-to-bundled-openai-docs-skill-kkahadze-oai",
+    "source_release": "codex-cli-2026-04-30-rust-v0-128-0-github-315916672-1708ab89",
+    "source_type": "github_releases",
+    "theme": "image-generation",
+    "title": "#19443 Add gpt-image-2 to bundled OpenAI Docs skill @kkahadze-oai",
+    "type": "change"
+  },
+  {
+    "card_id": "codex-cli-2026-01-06-156461",
+    "comparison": "",
+    "date": "2026-01-06",
+    "description": "Codex CLI — 0.78.0: Performance tuning for TUIs: cap redraw scheduling and reduce unnecessary rerenders during streaming to lower CPU usage. (#8499, #8681, #8693)",
+    "evidence": [
+      {
+        "quote": "Performance tuning for TUIs: cap redraw scheduling and reduce unnecessary rerenders during streaming to lower CPU usage. (#8499, #8681, #8693)",
+        "source_release": "https://github.com/openai/codex/releases/tag/rust-v0.78.0"
+      }
+    ],
+    "extractor_version": "fallback-v5",
+    "impact": "incremental",
+    "kind": "change",
+    "product": "codex-cli",
+    "product_name": "Codex CLI",
+    "slug": "performance-tuning-for-tuis-cap-redraw-scheduling-and-reduce-unnecessary-rerende",
+    "source_release": "codex-cli-2026-01-06-rust-v0-78-0-github-274610568-c3df153a",
+    "source_type": "github_releases",
+    "theme": "reliability-performance",
+    "title": "Performance tuning for TUIs",
+    "type": "change"
+  },
+  {
+    "ai_generated": true,
+    "card_id": "cursor-2026-09-10-2aba56",
+    "comparison": "",
+    "confidence": "low",
+    "date": "2026-09-10",
+    "description": "Cursor — Cursor Projects: A Project runs on its own computer in the cloud, so closing your laptop doesn't stop it. When something needs testing on your machine, the coordinator spins up a local agent to run it there.",
+    "evidence": [
+      {
+        "quote": "A Project runs on its own computer in the cloud, so closing your laptop doesn't stop it. When something needs testing on your machine, the coordinator spins up a local agent to run it there.",
+        "source_release": "https://cursor.com/changelog/projects"
+      }
+    ],
+    "extractor_version": "fallback-v5",
+    "impact": "paradigm-shift",
+    "kind": "launch",
+    "product": "cursor",
+    "product_name": "Cursor",
+    "slug": "powered-by-cloud-agents",
+    "source_release": "cursor-2026-09-10-cursor-projects-https-cursor-com-changelog-projects-105aab75",
+    "source_type": "cursor_changelog",
+    "theme": "agent-mode",
+    "title": "Powered by Cloud Agents",
+    "type": "change"
+  },
+  {
+    "ai_generated": true,
+    "card_id": "gemini-2024-02-08-c25986",
+    "comparison": "",
+    "confidence": "low",
+    "date": "2024-02-08",
+    "description": "Gemini — Gemini updates — 2024-02-08: What: Get help learning in new ways, writing thank you notes, planning events, and more with Google AI on your phone. Gemini is integrated with Google apps like Gmail, Maps, and YouTube, making it easy to get things done on your phone. You can interact with it through text, voice or images. To chat with Gemini on Android, download the Gemini app in the Google Play Store. On iOS, try Gemini in the Google app. The Gemini app will be launching on select devices in English in the US. In the coming days, it will be available in Japanese, Korean, and English globally except for the UK, Switzerland, European Economic Area countries, and associated territories. More countries and languages will be coming soon.",
+    "evidence": [
+      {
+        "quote": "What: Get help learning in new ways, writing thank you notes, planning events, and more with Google AI on your phone. Gemini is integrated with Google apps like Gmail, Maps, and YouTube, making it easy to get things done on your phone. You can interact with it through text, voice or images. To chat with Gemini on Android, download the Gemini app in the Google Play Store. On iOS, try Gemini in the Google app. The Gemini app will be launching on select devices in English in the US. In the coming days, it will be available in Japanese, Korean, and English globally except for the UK, Switzerland, European Economic Area countries, and associated territories. More countries and languages will be coming soon.",
+        "source_release": "https://gemini.google/us/release-notes/?hl=en"
+      },
+      {
+        "quote": "Why: This is a step towards our vision to deliver the world’s most helpful AI assistant.",
+        "source_release": "https://gemini.google/us/release-notes/?hl=en"
+      }
+    ],
+    "extractor_version": "fallback-v5",
+    "impact": "significant",
+    "kind": "launch",
+    "product": "gemini",
+    "product_name": "Gemini",
+    "slug": "chat-to-supercharge-your-ideas-in-the-gemini-app",
+    "source_release": "gemini-2024-02-08-2024-02-08-d9ed44d5",
+    "source_type": "gemini_changelog",
+    "theme": "voice",
+    "title": "Chat to supercharge your ideas in the Gemini app",
+    "type": "change"
+  },
+  {
+    "card_id": "lm-studio-2026-01-28-2f13c9",
+    "comparison": "",
+    "date": "2026-01-28",
+    "description": "LM Studio — LM Studio 0.4.0: Bring back context fullness indicator and current input token counter",
+    "evidence": [
+      {
+        "quote": "Bring back context fullness indicator and current input token counter",
+        "source_release": "https://lmstudio.ai/changelog/lmstudio/lmstudio-v0.4.0"
+      }
+    ],
+    "extractor_version": "fallback-v5",
+    "impact": "incremental",
+    "kind": "change",
+    "product": "lm-studio",
+    "product_name": "LM Studio",
+    "slug": "bring-back-context-fullness-indicator-and-current-input-token-counter",
+    "source_release": "lm-studio-2026-01-28-0-4-0-75d802d3",
+    "source_type": "lmstudio_changelog",
+    "theme": "context-window",
+    "title": "Bring back context fullness indicator and current input token counter",
+    "type": "change"
+  },
+  {
+    "card_id": "openhands-2026-09-25-3bbc2a",
+    "comparison": "",
+    "date": "2026-09-25",
+    "description": "OpenHands — v1.24.0: docs: correct outdated cloud-proxy Rule 2 in AGENTS.md by @juanmichelini in https://github.com/OpenHands/OpenHands/pull/17663",
+    "evidence": [
+      {
+        "quote": "docs: correct outdated cloud-proxy Rule 2 in AGENTS.md by @juanmichelini in https://github.com/OpenHands/OpenHands/pull/17663",
+        "source_release": "https://github.com/OpenHands/OpenHands/releases/tag/v1.24.0"
+      }
+    ],
+    "extractor_version": "fallback-v5",
+    "impact": "incremental",
+    "kind": "change",
+    "product": "openhands",
+    "product_name": "OpenHands",
+    "slug": "docs-correct-outdated-cloud-proxy-rule-2-in-agents-md-by-juanmichelini-in-https",
+    "source_release": "openhands-2026-09-25-v1-24-0-github-396708686-384650c4",
+    "source_type": "github_releases",
+    "theme": "agent-mode",
+    "title": "docs: correct outdated cloud-proxy Rule 2 in AGENTS.md",
+    "type": "change"
+  },
+  {
+    "card_id": "aider-2024-08-10-5891dc",
+    "comparison": "",
+    "date": "2024-08-10",
+    "description": "Aider — Aider v0.49.0: Performance improvements for repo map calculation.",
+    "evidence": [
+      {
+        "quote": "Performance improvements for repo map calculation.",
+        "source_release": "https://github.com/Aider-AI/aider/releases/tag/v0.49.0"
+      }
+    ],
+    "extractor_version": "fallback-v5",
+    "impact": "incremental",
+    "kind": "change",
+    "product": "aider",
+    "product_name": "Aider",
+    "slug": "performance-improvements-for-repo-map-calculation",
+    "source_release": "aider-2024-08-10-v0-49-0-github-169642017-dab576d9",
+    "source_type": "github_releases",
+    "theme": "reliability-performance",
+    "title": "Performance improvements for repo map calculation",
+    "type": "change"
+  },
+  {
+    "ai_generated": true,
+    "card_id": "cursor-2026-01-22-66b299",
+    "comparison": "",
+    "confidence": "low",
+    "date": "2026-01-22",
+    "description": "Cursor — Subagents, Skills, and Image Generation: Subagents are independent agents specialized to handle discrete parts of a parent agent's task. They run in parallel, use their own context, and can be configured with custom prompts, tool access, and models.",
+    "evidence": [
+      {
+        "quote": "Subagents are independent agents specialized to handle discrete parts of a parent agent's task. They run in parallel, use their own context, and can be configured with custom prompts, tool access, and models.",
+        "source_release": "https://cursor.com/changelog/2-4"
+      },
+      {
+        "quote": "The result is faster overall execution, more focused context in your main conversation, and specialized expertise for each subtask.",
+        "source_release": "https://cursor.com/changelog/2-4"
+      },
+      {
+        "quote": "Cursor includes default subagents for researching your codebase, running terminal commands, and executing parallel work streams. These will automatically start improving the quality of your agent conversations in the editor and the Cursor CLI.",
+        "source_release": "https://cursor.com/changelog/2-4"
+      },
+      {
+        "quote": "Optionally, you can define custom subagents. Learn more in our docs.",
+        "source_release": "https://cursor.com/changelog/2-4"
+      }
+    ],
+    "extractor_version": "fallback-v5",
+    "impact": "paradigm-shift",
+    "kind": "launch",
+    "product": "cursor",
+    "product_name": "Cursor",
+    "slug": "subagents",
+    "source_release": "cursor-2026-01-22-2-4-https-cursor-com-changelog-2-4-a10c8f03",
+    "source_type": "cursor_changelog",
+    "theme": "agent-mode",
+    "title": "Subagents",
+    "type": "change"
+  },
+  {
+    "card_id": "github-copilot-cli-2026-05-14-2c8093",
+    "comparison": "",
+    "date": "2026-05-14",
+    "description": "GitHub Copilot CLI — 1.0.48: /context shows correct token limits for all models instead of always showing 128k",
+    "evidence": [
+      {
+        "quote": "/context shows correct token limits for all models instead of always showing 128k",
+        "source_release": "https://github.com/github/copilot-cli/releases/tag/v1.0.48"
+      }
+    ],
+    "extractor_version": "fallback-v5",
+    "impact": "incremental",
+    "kind": "change",
+    "product": "github-copilot-cli",
+    "product_name": "GitHub Copilot CLI",
+    "slug": "context-shows-correct-token-limits-for-all-models-instead-of-always-showing-128k",
+    "source_release": "github-copilot-cli-2026-05-14-v1-0-48-github-322570462-ca4cae52",
+    "source_type": "github_releases",
+    "theme": "context-window",
+    "theme_matches": [
+      {
+        "matched_terms": [
+          "context"
+        ],
+        "score": 50,
+        "theme": "context-window"
+      },
+      {
+        "matched_terms": [
+          "models"
+        ],
+        "score": 50,
+        "theme": "model-support"
+      }
+    ],
+    "theme_resolution": "manual-semantic-rule-v1",
+    "title": "/context shows correct token limits for all models instead of always showing 128k",
+    "type": "change"
+  },
+  {
+    "card_id": "claude-code-2026-04-02-76e8e8",
+    "comparison": "",
+    "date": "2026-04-02",
+    "description": "Claude Code — v2.1.91: Fixed plan mode in remote sessions losing track of the plan file after a container restart, which caused permission prompts on plan edits and an empty plan-approval modal",
+    "evidence": [
+      {
+        "quote": "Fixed plan mode in remote sessions losing track of the plan file after a container restart, which caused permission prompts on plan edits and an empty plan-approval modal",
+        "source_release": "https://github.com/anthropics/claude-code/releases/tag/v2.1.91"
+      }
+    ],
+    "extractor_version": "fallback-v5",
+    "impact": "incremental",
+    "kind": "fix",
+    "product": "claude-code",
+    "product_name": "Claude Code",
+    "slug": "fixed-plan-mode-in-remote-sessions-losing-track-of-the-plan-file-after-a-contain",
+    "source_release": "claude-code-2026-04-02-v2-1-91-github-304899951-a56266fc",
+    "source_type": "github_releases",
+    "theme": "safety-privacy",
+    "theme_matches": [],
+    "theme_resolution": "manual-semantic-rule-v2",
+    "title": "Fixed plan mode in remote sessions losing track of the plan file after a container…",
+    "type": "change"
+  },
+  {
+    "card_id": "krea-2026-06-13-e762e3",
+    "comparison": "",
+    "date": "2026-06-13",
+    "description": "Krea — OAuth sign-in for MCP: **Sign in to the Krea MCP server with OAuth.** You can now connect MCP-compatible clients to Krea without creating an API key — just point your client at `https://api.krea.ai/mcp` and complete the browser sign-in.",
+    "evidence": [
+      {
+        "quote": "**Sign in to the Krea MCP server with OAuth.** You can now connect MCP-compatible clients to Krea without creating an API key — just point your client at `https://api.krea.ai/mcp` and complete the browser sign-in.",
+        "source_release": "https://www.krea.ai/docs/changelog"
+      },
+      {
+        "quote": "Works out of the box with Claude Code, Codex, Cursor, and other clients that support OAuth.",
+        "source_release": "https://www.krea.ai/docs/changelog"
+      },
+      {
+        "quote": "API token authentication is still supported for clients that don't speak OAuth.",
+        "source_release": "https://www.krea.ai/docs/changelog"
+      }
+    ],
+    "extractor_version": "fallback-v5",
+    "impact": "incremental",
+    "kind": "launch",
+    "product": "krea",
+    "product_name": "Krea",
+    "slug": "oauth-sign-in-for-the-krea-mcp-server",
+    "source_release": "krea-2026-06-13-2026-06-13-oauth-sign-in-for-mcp-ab37fc56",
+    "source_type": "krea_changelog",
+    "theme": "account-access",
+    "theme_matches": [
+      {
+        "matched_terms": [
+          "oauth",
+          "sign in"
+        ],
+        "score": 110,
+        "theme": "account-access"
+      },
+      {
+        "matched_terms": [
+          "mcp"
+        ],
+        "score": 50,
+        "theme": "apps-integrations"
+      }
+    ],
+    "title": "OAuth sign-in for the Krea MCP server",
+    "type": "change"
+  },
+  {
+    "ai_generated": true,
+    "card_id": "lm-studio-2025-02-18-005727",
+    "comparison": "",
+    "confidence": "low",
+    "date": "2025-02-18",
+    "description": "LM Studio — LM Studio 0.3.10: New: 🔮 Speculative Decoding! (for llama.cpp and MLX models)",
+    "evidence": [
+      {
+        "quote": "New: 🔮 Speculative Decoding! (for llama.cpp and MLX models)",
+        "source_release": "https://lmstudio.ai/changelog/lmstudio/lmstudio-v0.3.10"
+      }
+    ],
+    "extractor_version": "fallback-v5",
+    "impact": "significant",
+    "kind": "change",
+    "product": "lm-studio",
+    "product_name": "LM Studio",
+    "slug": "new-speculative-decoding-for-llama-cpp-and-mlx-models",
+    "source_release": "lm-studio-2025-02-18-0-3-10-4e03c834",
+    "source_type": "lmstudio_changelog",
+    "theme": "model-support",
+    "title": "New: 🔮 Speculative Decoding!",
+    "type": "change"
+  },
+  {
+    "card_id": "claude-code-2026-03-26-a40ae1",
+    "comparison": "",
+    "date": "2026-03-26",
+    "description": "Claude Code — v2.1.85: Reduced UI stutter when compaction triggers on large sessions",
+    "evidence": [
+      {
+        "quote": "Reduced UI stutter when compaction triggers on large sessions",
+        "source_release": "https://github.com/anthropics/claude-code/releases/tag/v2.1.85"
+      }
+    ],
+    "extractor_version": "fallback-v5",
+    "impact": "incremental",
+    "kind": "change",
+    "product": "claude-code",
+    "product_name": "Claude Code",
+    "slug": "reduced-ui-stutter-when-compaction-triggers-on-large-sessions",
+    "source_release": "claude-code-2026-03-26-v2-1-85-github-302129484-6eb9dcd7",
+    "source_type": "github_releases",
+    "theme": "context-window",
+    "theme_matches": [],
+    "theme_resolution": "manual-semantic-rule-v1",
+    "title": "Reduced UI stutter when compaction triggers on large sessions",
+    "type": "change"
+  },
+  {
+    "ai_generated": true,
+    "card_id": "chatgpt-2026-07-09-ad1325",
+    "comparison": "",
+    "confidence": "low",
+    "date": "2026-07-09",
+    "description": "ChatGPT — Introducing ChatGPT Work: ChatGPT Work is an agent for longer, more involved tasks. It can research and analyze information, work across connected apps and files, and create finished documents, spreadsheets, presentations, reports, and Sites. You can follow its progress, answer questions, change direction, and approve important actions as it works.",
+    "evidence": [
+      {
+        "quote": "ChatGPT Work is an agent for longer, more involved tasks. It can research and analyze information, work across connected apps and files, and create finished documents, spreadsheets, presentations, reports, and Sites. You can follow its progress, answer questions, change direction, and approve important actions as it works.",
+        "source_release": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes#introducing-chatgpt-work"
+      }
+    ],
+    "extractor_version": "fallback-v5",
+    "impact": "paradigm-shift",
+    "kind": "change",
+    "product": "chatgpt",
+    "product_name": "ChatGPT",
+    "slug": "chatgpt-work-is-an-agent-for-longer-more-involved-tasks-it-can-research-and-anal",
+    "source_release": "chatgpt-2026-07-09-introducing-chatgpt-work-eff9f272",
+    "source_type": "chatgpt_changelog",
+    "theme": "agent-mode",
+    "theme_matches": [
+      {
+        "matched_terms": [
+          "documents",
+          "spreadsheets"
+        ],
+        "score": 100,
+        "theme": "file-data"
+      },
+      {
+        "matched_terms": [
+          "agent"
+        ],
+        "score": 50,
+        "theme": "agent-mode"
+      }
+    ],
+    "theme_resolution": "manual-semantic-rule-v2",
+    "title": "ChatGPT Work is an agent for longer, more involved tasks",
+    "type": "change"
+  },
+  {
+    "card_id": "chatgpt-2026-08-28-b4c5da",
+    "comparison": "",
+    "date": "2026-08-28",
+    "description": "ChatGPT — Connect multiple Google accounts to ChatGPT: You can now connect multiple accounts for Gmail, Google Calendar, and Google Contacts plugins in ChatGPT, bringing your personal and work accounts into the same conversation. Ask ChatGPT to check your calendars together when planning your day or find emails across your connected inboxes.",
+    "evidence": [
+      {
+        "quote": "You can now connect multiple accounts for Gmail, Google Calendar, and Google Contacts plugins in ChatGPT, bringing your personal and work accounts into the same conversation. Ask ChatGPT to check your calendars together when planning your day or find emails across your connected inboxes.",
+        "source_release": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes#connect-multiple-google-accounts-to-chatgpt"
+      },
+      {
+        "quote": "Available globally on supported Plus, Pro, Business, and Enterprise plans across web, desktop, iOS, and Android.",
+        "source_release": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes#connect-multiple-google-accounts-to-chatgpt"
+      }
+    ],
+    "extractor_version": "fallback-v5",
+    "impact": "incremental",
+    "kind": "change",
+    "product": "chatgpt",
+    "product_name": "ChatGPT",
+    "slug": "you-can-now-connect-multiple-accounts-for-gmail-google-calendar-and-google-conta",
+    "source_release": "chatgpt-2026-08-28-connect-multiple-google-accounts-to-chatgpt-06db9b52",
+    "source_type": "chatgpt_changelog",
+    "theme": "apps-integrations",
+    "title": "Connect multiple Google accounts to ChatGPT",
+    "type": "change"
+  },
+  {
+    "card_id": "gamma-2026-05-15-78de63",
+    "comparison": "",
+    "date": "2026-05-15",
+    "description": "Gamma — What's New in Gamma | May 15: This allows generating a deck with consistent illustrations, photo, or abstract styles, with a suggested style based on your topic. Every image in your presentation - illustrations, photos, or abstract art - now fits together like it was designed that way.",
+    "evidence": [
+      {
+        "quote": "This allows generating a deck with consistent illustrations, photo, or abstract styles, with a suggested style based on your topic. Every image in your presentation - illustrations, photos, or abstract art - now fits together like it was designed that way.",
+        "source_release": "https://ideas.gamma.app/changelog/whats-new-in-gamma-may-15"
+      }
+    ],
+    "extractor_version": "fallback-v5",
+    "impact": "incremental",
+    "kind": "launch",
+    "product": "gamma",
+    "product_name": "Gamma",
+    "slug": "consistent-styled-images-are-here",
+    "source_release": "gamma-2026-05-15-6a07a2d3b4c145e648b34b1b-8b82c948",
+    "source_type": "gamma_changelog",
+    "theme": "presentation-creation",
+    "title": "Consistent styled images are here",
+    "type": "change"
+  },
+  {
+    "ai_generated": true,
+    "card_id": "claude-2026-01-16-6665a2",
+    "comparison": "",
+    "confidence": "low",
+    "date": "2026-01-16",
+    "description": "Claude — Claude updates — 2026-01-16: We’ve removed Claude Opus 4 and 4.1 from the Claude model selector and Claude Code. Refer to this article for further details and recommendations: Adapting to new model personas after deprecations .",
+    "evidence": [
+      {
+        "quote": "We’ve removed Claude Opus 4 and 4.1 from the Claude model selector and Claude Code. Refer to this article for further details and recommendations: Adapting to new model personas after deprecations .",
+        "source_release": "https://support.claude.com/en/articles/12138966-release-notes#h_f2dfe03b6d"
+      }
+    ],
+    "extractor_version": "fallback-v5",
+    "impact": "significant",
+    "kind": "policy",
+    "product": "claude",
+    "product_name": "Claude",
+    "slug": "opus-4-and-4-1-deprecated-from-claude-and-claude-code",
+    "source_release": "claude-2026-01-16-2026-01-16-d287c407",
+    "source_type": "claude_changelog",
+    "theme": "model-support",
+    "theme_matches": [],
+    "theme_resolution": "manual-semantic-rule-v2",
+    "title": "Opus 4 and 4.1 deprecated from Claude and Claude Code",
+    "type": "change"
+  },
+  {
+    "card_id": "devin-2026-06-24-65247f",
+    "comparison": "",
+    "date": "2026-06-24",
+    "description": "Devin — Devin updates — 2026-06-24: Enterprises can now configure a snapshot build schedule, controlling when environment builds run. Blueprint settings also display drift warnings when the environment is out of sync, with actionable buttons to trigger a re-sync.",
+    "evidence": [
+      {
+        "quote": "Enterprises can now configure a snapshot build schedule, controlling when environment builds run. Blueprint settings also display drift warnings when the environment is out of sync, with actionable buttons to trigger a re-sync.",
+        "source_release": "https://docs.devin.ai/release-notes/2026"
+      }
+    ],
+    "extractor_version": "fallback-v5",
+    "impact": "incremental",
+    "kind": "launch",
+    "product": "devin",
+    "product_name": "Devin",
+    "slug": "enterprise-wide-snapshot-build-schedule",
+    "source_release": "devin-2026-06-24-2026-06-24-3a83c77f",
+    "source_type": "devin_changelog",
+    "theme": "enterprise-admin",
+    "title": "Enterprise Wide Snapshot Build Schedule",
+    "type": "change"
+  },
+  {
+    "card_id": "gemini-cli-2025-11-20-6d3cfe",
+    "comparison": "",
+    "date": "2025-11-20",
+    "description": "Gemini CLI — Release v0.17.0: bug(ui) make it clear when users need to enter selection mode and fix clear issue. by @jacob314 in https://github.com/google-gemini/gemini-cli/pull/13083",
+    "evidence": [
+      {
+        "quote": "bug(ui) make it clear when users need to enter selection mode and fix clear issue. by @jacob314 in https://github.com/google-gemini/gemini-cli/pull/13083",
+        "source_release": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.17.0"
+      }
+    ],
+    "extractor_version": "fallback-v5",
+    "impact": "incremental",
+    "kind": "change",
+    "product": "gemini-cli",
+    "product_name": "Gemini CLI",
+    "slug": "bug-ui-make-it-clear-when-users-need-to-enter-selection-mode-and-fix-clear-issue",
+    "source_release": "gemini-cli-2025-11-20-v0-17-0-github-264144730-908dc66b",
+    "source_type": "github_releases",
+    "theme": "interface-experience",
+    "theme_matches": [],
+    "theme_resolution": "manual-semantic-rule-v1",
+    "title": "bug(ui) make it clear when users need to enter selection mode and fix clear issue",
+    "type": "change"
+  },
+  {
+    "card_id": "microsoft-365-copilot-2026-08-11-b87a75",
+    "comparison": "",
+    "date": "2026-08-11",
+    "description": "Microsoft 365 Copilot — Microsoft 365 Copilot updates — 2026-08-11: Authoritative Sites feature empowers administrators to designate specific SharePoint sites as official, trusted sources of information. By classifying these sites as authoritative, high quality and credible content such as company news, policies, and updates are prioritized across Copilot Search experiences.",
+    "evidence": [
+      {
+        "quote": "Authoritative Sites feature empowers administrators to designate specific SharePoint sites as official, trusted sources of information. By classifying these sites as authoritative, high quality and credible content such as company news, policies, and updates are prioritized across Copilot Search experiences.",
+        "source_release": "https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes#august-11-2026"
+      }
+    ],
+    "extractor_version": "fallback-v5",
+    "impact": "incremental",
+    "kind": "launch",
+    "product": "microsoft-365-copilot",
+    "product_name": "Microsoft 365 Copilot",
+    "slug": "sharepoint-authoritative-sites-windows-web-microsoft-365-sharepoint",
+    "source_release": "microsoft-365-copilot-2026-08-11-2026-08-11-f4ffa740",
+    "source_type": "m365_copilot_changelog",
+    "theme": "editor-experience",
+    "theme_matches": [],
+    "theme_resolution": "manual-semantic-rule-v1",
+    "title": "SharePoint: Authoritative Sites [Windows, Web] (Microsoft 365 SharePoint)",
+    "type": "change"
+  },
+  {
+    "ai_generated": true,
+    "card_id": "elevenlabs-2026-08-24-3d1765",
+    "comparison": "",
+    "confidence": "low",
+    "date": "2026-08-24",
+    "description": "ElevenLabs — ElevenLabs updates — 2026-08-24: Agent update requests add optional nullable `procedures` (`object`). Each value requires `procedure_id` and `version_id` (strings). An empty object removes all procedures.",
+    "evidence": [
+      {
+        "quote": "Agent update requests add optional nullable `procedures` (`object`). Each value requires `procedure_id` and `version_id` (strings). An empty object removes all procedures.",
+        "source_release": "https://elevenlabs.io/docs/changelog/2026/8/24"
+      },
+      {
+        "quote": "Conversation initiation configuration adds `enable_procedure_ids_from_client` (boolean, default `false`). Initiation data adds optional nullable `procedure_ids` (string array); an empty array disables all procedures for the starting agent.",
+        "source_release": "https://elevenlabs.io/docs/changelog/2026/8/24"
+      },
+      {
+        "quote": "`ClientEvent` adds `context_usage`.",
+        "source_release": "https://elevenlabs.io/docs/changelog/2026/8/24"
+      },
+      {
+        "quote": "Soft-timeout overrides add optional nullable `additional_soft_timeout_messages` (string array).",
+        "source_release": "https://elevenlabs.io/docs/changelog/2026/8/24"
+      },
+      {
+        "quote": "Constant values in analysis and schema override models now accept `null`.",
+        "source_release": "https://elevenlabs.io/docs/changelog/2026/8/24"
+      },
+      {
+        "quote": "Widget configuration defaults for `mic_muting_enabled` and `transcript_enabled` changed from `false` to `true`. Set them explicitly to `false` to preserve the previous behavior.",
+        "source_release": "https://elevenlabs.io/docs/changelog/2026/8/24"
+      }
+    ],
+    "extractor_version": "fallback-v5",
+    "impact": "paradigm-shift",
+    "kind": "launch",
+    "product": "elevenlabs",
+    "product_name": "ElevenLabs",
+    "slug": "elevenagents",
+    "source_release": "elevenlabs-2026-08-24-2026-08-24-b7c01132",
+    "source_type": "elevenlabs_changelog",
+    "theme": "agent-mode",
+    "title": "ElevenAgents",
+    "type": "change"
+  },
+  {
+    "card_id": "qoder-2026-09-03-c6ae1f",
+    "comparison": "",
+    "date": "2026-09-03",
+    "description": "Qoder — Qoder 0.1.6: **Batch tasks archiving**: Multi-select tasks in the sidebar to archive them, and switch work modes with one click.",
+    "evidence": [
+      {
+        "quote": "**Batch tasks archiving**: Multi-select tasks in the sidebar to archive them, and switch work modes with one click.",
+        "source_release": "https://changelog.qoder.com/app#0.1.6"
+      }
+    ],
+    "extractor_version": "fallback-v5",
+    "impact": "incremental",
+    "kind": "change",
+    "product": "qoder",
+    "product_name": "Qoder",
+    "slug": "batch-tasks-archiving-multi-select-tasks-in-the-sidebar-to-archive-them-and-swit",
+    "source_release": "qoder-2026-09-03-0-1-6-2e6fa241",
+    "source_type": "qoder_changelog",
+    "theme": "interface-experience",
+    "title": "**Batch tasks archiving**",
+    "type": "change"
+  },
+  {
+    "card_id": "midjourney-2024-04-27-86010d",
+    "comparison": "",
+    "date": "2024-04-27",
+    "description": "Midjourney — Rooms Are Open to the 1K Club: It has text chat and voice chat",
+    "evidence": [
+      {
+        "quote": "It has text chat and voice chat",
+        "source_release": "https://updates.midjourney.com/rooms-are-open-to-the-1k-club/"
+      },
+      {
+        "quote": "Text is separated from images so creation doesn't affect chat",
+        "source_release": "https://updates.midjourney.com/rooms-are-open-to-the-1k-club/"
+      },
+      {
+        "quote": "You can make images together, see only your own, or view images that the room has liked (filter buttons on top)",
+        "source_release": "https://updates.midjourney.com/rooms-are-open-to-the-1k-club/"
+      },
+      {
+        "quote": "You can easily drag images into chat to talk about them",
+        "source_release": "https://updates.midjourney.com/rooms-are-open-to-the-1k-club/"
+      },
+      {
+        "quote": "You can resize the chat / image columns by hovering then dragging on the space in-between them",
+        "source_release": "https://updates.midjourney.com/rooms-are-open-to-the-1k-club/"
+      }
+    ],
+    "extractor_version": "fallback-v5",
+    "impact": "incremental",
+    "kind": "launch",
+    "product": "midjourney",
+    "product_name": "Midjourney",
+    "slug": "a-few-cool-features-in-rooms",
+    "source_release": "midjourney-2024-04-27-https-updates-midjourney-com-rooms-are-open-to-the-1k-club-708025df",
+    "source_type": "midjourney_changelog",
+    "theme": "voice",
+    "title": "A few cool features in rooms",
+    "type": "change"
+  },
+  {
+    "card_id": "ollama-2026-10-27-279a06",
+    "comparison": "",
+    "date": "2026-10-27",
+    "description": "Ollama — v0.40.12: Speculative decoding now supports DFlash2 draft models on MLX",
+    "evidence": [
+      {
+        "quote": "Speculative decoding now supports DFlash2 draft models on MLX",
+        "source_release": "https://github.com/ollama/ollama/releases/tag/v0.40.12"
+      }
+    ],
+    "extractor_version": "fallback-v5",
+    "impact": "incremental",
+    "kind": "change",
+    "product": "ollama",
+    "product_name": "Ollama",
+    "slug": "speculative-decoding-now-supports-dflash2-draft-models-on-mlx",
+    "source_release": "ollama-2026-10-27-v0-40-12-github-424898500-14e64d40",
+    "source_type": "github_releases",
+    "theme": "model-support",
+    "title": "Speculative decoding now supports DFlash2 draft models on MLX",
+    "type": "change"
+  },
+  {
+    "card_id": "microsoft-365-copilot-2026-03-24-c439b6",
+    "comparison": "",
+    "date": "2026-03-24",
+    "description": "Microsoft 365 Copilot — Microsoft 365 Copilot updates — 2026-03-24: Connect Microsoft 365 Copilot to GitLab with Copilot connectors so you can query merge requests and related repository activity.",
+    "evidence": [
+      {
+        "quote": "Connect Microsoft 365 Copilot to GitLab with Copilot connectors so you can query merge requests and related repository activity.",
+        "source_release": "https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes#march-24-2026"
+      }
+    ],
+    "extractor_version": "fallback-v5",
+    "impact": "incremental",
+    "kind": "launch",
+    "product": "microsoft-365-copilot",
+    "product_name": "Microsoft 365 Copilot",
+    "slug": "query-gitlab-merge-requests-and-content-with-copilot-connectors-web-microsoft-36",
+    "source_release": "microsoft-365-copilot-2026-03-24-2026-03-24-bbda4f48",
+    "source_type": "m365_copilot_changelog",
+    "theme": "apps-integrations",
+    "title": "Query GitLab merge requests and content with Copilot connectors…",
+    "type": "change"
+  },
+  {
+    "card_id": "notion-2021-03-10-55a5e6",
+    "comparison": "",
+    "date": "2021-03-10",
+    "description": "Notion — Organize your shared pages 🧹: Notion's left-hand sidebar is the front door to your digital office, storing all your team's wiki pages, notes & tasks. Now it's much easier to keep your sidebar organized! You'll have easy access to the pages you need, without the added clutter of old one-off docs.",
+    "evidence": [
+      {
+        "quote": "Notion's left-hand sidebar is the front door to your digital office, storing all your team's wiki pages, notes & tasks. Now it's much easier to keep your sidebar organized! You'll have easy access to the pages you need, without the added clutter of old one-off docs.",
+        "source_release": "https://www.notion.com/releases/2021-03-10"
+      },
+      {
+        "quote": "As a quick reminder:",
+        "source_release": "https://www.notion.com/releases/2021-03-10"
+      },
+      {
+        "quote": "Pages in the **WORKSPACE** section are visible to your whole team",
+        "source_release": "https://www.notion.com/releases/2021-03-10"
+      },
+      {
+        "quote": "Pages in the **SHARED** section are only visible to specific people on your team",
+        "source_release": "https://www.notion.com/releases/2021-03-10"
+      },
+      {
+        "quote": "Pages in the PRIVATE section are only visible to you",
+        "source_release": "https://www.notion.com/releases/2021-03-10"
+      },
+      {
+        "quote": "In the new-and-improved SHARED section, you decide which pages stay in your sidebar. Everything else can be searched and sorted, pinned and unpinned in the new View all popover menu 👇",
+        "source_release": "https://www.notion.com/releases/2021-03-10"
+      }
+    ],
+    "extractor_version": "fallback-v5",
+    "impact": "incremental",
+    "kind": "launch",
+    "product": "notion",
+    "product_name": "Notion",
+    "slug": "organize-your-shred-pages",
+    "source_release": "notion-2021-03-10-https-www-notion-com-releases-2021-03-10-8743b25a",
+    "source_type": "notion_changelog",
+    "theme": "interface-experience",
+    "title": "Organize your shred pages 🧹",
+    "type": "change"
+  },
+  {
+    "card_id": "manus-2025-06-20-92e236",
+    "comparison": "",
+    "date": "2025-06-20",
+    "description": "Manus — Introducing Manus Cloud Browser: Open the browser in a session → Log in manually once → We encrypt & save your login status (with your consent required)→ Automatic carryover to future sessions → Zero interruptions during automation → Final say on critical actions.",
+    "evidence": [
+      {
+        "quote": "Open the browser in a session → Log in manually once → We encrypt & save your login status (with your consent required)→ Automatic carryover to future sessions → Zero interruptions during automation → Final say on critical actions.",
+        "source_release": "https://www.manus.im/updates"
+      }
+    ],
+    "extractor_version": "fallback-v5",
+    "impact": "incremental",
+    "kind": "launch",
+    "product": "manus",
+    "product_name": "Manus",
+    "slug": "open-the-browser-in-a-session-log-in-manually-once-we-encrypt-save-your-login-st",
+    "source_release": "manus-2025-06-20-sbzep8qbtsbg2zdm2qzv6l-c22fa3c3",
+    "source_type": "manus_changelog",
+    "theme": "safety-privacy",
+    "theme_matches": [
+      {
+        "matched_terms": [
+          "login"
+        ],
+        "score": 50,
+        "theme": "account-access"
+      },
+      {
+        "matched_terms": [
+          "automation"
+        ],
+        "score": 50,
+        "theme": "automation-scheduling"
+      }
+    ],
+    "theme_resolution": "manual-semantic-rule-v2",
+    "title": "Introducing Manus Cloud Browser",
+    "type": "change"
+  },
+  {
+    "ai_generated": true,
+    "card_id": "cursor-2025-06-04-8b35dc",
+    "comparison": "",
+    "confidence": "low",
+    "date": "2025-06-04",
+    "description": "Cursor — Bugbot, Background Agent access to everyone, and one-click MCP install: Since we released Background Agent, our remote coding agent, in early access a few weeks ago, early signals have been positive.",
+    "evidence": [
+      {
+        "quote": "Since we released Background Agent, our remote coding agent, in early access a few weeks ago, early signals have been positive.",
+        "source_release": "https://cursor.com/changelog/1-0"
+      },
+      {
+        "quote": "We're now excited to expand Background Agent to all users! You can start using it right away by clicking the cloud icon in chat or hitting Cmd/Ctrl+E if you have privacy mode disabled. For users with privacy mode enabled, we'll soon have a way to enable it for you too!",
+        "source_release": "https://cursor.com/changelog/1-0"
+      }
+    ],
+    "extractor_version": "fallback-v5",
+    "impact": "paradigm-shift",
+    "kind": "launch",
+    "product": "cursor",
+    "product_name": "Cursor",
+    "slug": "background-agent-for-everyone",
+    "source_release": "cursor-2025-06-04-1-0-https-cursor-com-changelog-1-0-237767ca",
+    "source_type": "cursor_changelog",
+    "theme": "agent-mode",
+    "title": "Background Agent for everyone",
+    "type": "change"
+  },
+  {
+    "ai_generated": true,
+    "card_id": "midjourney-2025-05-07-9dbf73",
+    "comparison": "",
+    "confidence": "low",
+    "date": "2025-05-07",
+    "description": "Midjourney — Share your ideas!: We're preparing to do a new community idea-ranking activity later this week. Before we put it up, we want to give everyone an opportunity to share ideas for what we should work on. These ideas may be included in the voting.",
+    "evidence": [
+      {
+        "quote": "We're preparing to do a new community idea-ranking activity later this week. Before we put it up, we want to give everyone an opportunity to share ideas for what we should work on. These ideas may be included in the voting.",
+        "source_release": "https://updates.midjourney.com/share-your-ideas/"
+      },
+      {
+        "quote": "If you have time please fill out this survey to share your ideas https://midjourney.typeform.com/to/hHC2JVe8",
+        "source_release": "https://updates.midjourney.com/share-your-ideas/"
+      }
+    ],
+    "extractor_version": "fallback-v5",
+    "impact": "significant",
+    "kind": "change",
+    "product": "midjourney",
+    "product_name": "Midjourney",
+    "slug": "we-re-preparing-to-do-a-new-community-idea-ranking-activity-later-this-week-befo",
+    "source_release": "midjourney-2025-05-07-https-updates-midjourney-com-share-your-ideas-d8604ccf",
+    "source_type": "midjourney_changelog",
+    "theme": "collaboration",
+    "theme_matches": [],
+    "theme_resolution": "manual-semantic-rule-v1",
+    "title": "Share your ideas!",
+    "type": "change"
+  },
+  {
+    "card_id": "gemini-cli-2026-05-05-42946d",
+    "comparison": "",
+    "date": "2026-05-05",
+    "description": "Gemini CLI — Release v0.41.0: feat(voice): implement real-time voice mode with cloud and local backends by @Abhijit-2592 in https://github.com/google-gemini/gemini-cli/pull/24174",
+    "evidence": [
+      {
+        "quote": "feat(voice): implement real-time voice mode with cloud and local backends by @Abhijit-2592 in https://github.com/google-gemini/gemini-cli/pull/24174",
+        "source_release": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.41.0"
+      }
+    ],
+    "extractor_version": "fallback-v5",
+    "impact": "incremental",
+    "kind": "change",
+    "product": "gemini-cli",
+    "product_name": "Gemini CLI",
+    "slug": "feat-voice-implement-real-time-voice-mode-with-cloud-and-local-backends-by-abhij",
+    "source_release": "gemini-cli-2026-05-05-v0-41-0-github-318058458-3befafe6",
+    "source_type": "github_releases",
+    "theme": "voice",
+    "title": "feat(voice): implement real-time voice mode with cloud and local backends",
+    "type": "change"
+  },
+  {
+    "card_id": "synthesia-2021-11-26-496b18",
+    "comparison": "",
+    "date": "2021-11-26",
+    "description": "Synthesia — Video embeds: You can now embed Synthesia videos directly on your website. Edits in STUDIO update the video on your site automatically.",
+    "evidence": [
+      {
+        "quote": "You can now embed Synthesia videos directly on your website. Edits in STUDIO update the video on your site automatically.",
+        "source_release": "https://www.synthesia.io/updates/video-embeds"
+      }
+    ],
+    "extractor_version": "fallback-v5",
+    "impact": "incremental",
+    "kind": "change",
+    "product": "synthesia",
+    "product_name": "Synthesia",
+    "slug": "you-can-now-embed-synthesia-videos-directly-on-your-website-edits-in-studio-upda",
+    "source_release": "synthesia-2021-11-26-https-www-synthesia-io-updates-video-embeds-63df6928",
+    "source_type": "synthesia_changelog",
+    "theme": "multimodal",
+    "theme_matches": [],
+    "theme_resolution": "manual-semantic-rule-v1",
+    "title": "Video embeds",
+    "type": "change"
+  },
+  {
+    "card_id": "claude-code-2026-05-28-fe5ca3",
+    "comparison": "",
+    "date": "2026-05-28",
+    "description": "Claude Code — v2.1.153: Status line commands now receive `COLUMNS` and `LINES` environment variables so scripts can size output to the terminal width",
+    "evidence": [
+      {
+        "quote": "Status line commands now receive `COLUMNS` and `LINES` environment variables so scripts can size output to the terminal width",
+        "source_release": "https://github.com/anthropics/claude-code/releases/tag/v2.1.153"
+      }
+    ],
+    "extractor_version": "fallback-v5",
+    "impact": "incremental",
+    "kind": "change",
+    "product": "claude-code",
+    "product_name": "Claude Code",
+    "slug": "status-line-commands-now-receive-columns-and-lines-environment-variables-so-scri",
+    "source_release": "claude-code-2026-05-28-v2-1-153-github-330532213-2fa9c18a",
+    "source_type": "github_releases",
+    "theme": "developer-workflow",
+    "theme_matches": [
+      {
+        "matched_terms": [
+          "status line"
+        ],
+        "score": 60,
+        "theme": "interface-experience"
+      },
+      {
+        "matched_terms": [
+          "terminal"
+        ],
+        "score": 50,
+        "theme": "developer-workflow"
+      }
+    ],
+    "theme_resolution": "manual-semantic-rule-v1",
+    "title": "Status line commands now receive `COLUMNS` and `LINES` environment variables…",
+    "type": "change"
+  },
+  {
+    "card_id": "cursor-2026-05-20-cd58e1",
+    "comparison": "",
+    "date": "2026-05-20",
+    "description": "Cursor — Improvements to Cursor Automations: This release brings Cursor Automations to the Agents Window and introduces the ability to configure automations with multiple attached repos or no repos at all.",
+    "evidence": [
+      {
+        "quote": "This release brings Cursor Automations to the Agents Window and introduces the ability to configure automations with multiple attached repos or no repos at all.",
+        "source_release": "https://cursor.com/changelog/05-20-26"
+      },
+      {
+        "quote": "For the next 7 days, all agent runs for newly created automations are 50% off.",
+        "source_release": "https://cursor.com/changelog/05-20-26"
+      }
+    ],
+    "extractor_version": "fallback-v5",
+    "impact": "incremental",
+    "kind": "launch",
+    "product": "cursor",
+    "product_name": "Cursor",
+    "slug": "this-release-brings-cursor-automations-to-the-agents-window-and-introduces-the-a",
+    "source_release": "cursor-2026-05-20-3-5-https-cursor-com-changelog-05-20-26-f6af79ab",
+    "source_type": "cursor_changelog",
+    "theme": "automation-scheduling",
+    "theme_matches": [
+      {
+        "matched_terms": [
+          "agents"
+        ],
+        "score": 50,
+        "theme": "agent-mode"
+      },
+      {
+        "matched_terms": [
+          "automations"
+        ],
+        "score": 50,
+        "theme": "automation-scheduling"
+      }
+    ],
+    "theme_resolution": "manual-semantic-rule-v1",
+    "title": "Cursor brings Cursor Automations to the Agents Window and introduces the ability…",
+    "type": "change"
+  },
+  {
+    "ai_generated": true,
+    "card_id": "deepseek-api-2024-07-24-eb6924",
+    "comparison": "",
+    "confidence": "low",
+    "date": "2024-07-24",
+    "description": "DeepSeek API — DeepSeek API updates — 2024-07-24: The deepseek-coder model has been upgraded to DeepSeek-Coder-V2-0724.",
+    "evidence": [
+      {
+        "quote": "The deepseek-coder model has been upgraded to DeepSeek-Coder-V2-0724.",
+        "source_release": "https://api-docs.deepseek.com/updates/#date-2024-07-24"
+      }
+    ],
+    "extractor_version": "fallback-v5",
+    "impact": "significant",
+    "kind": "launch",
+    "product": "deepseek-api",
+    "product_name": "DeepSeek API",
+    "slug": "deepseek-coder",
+    "source_release": "deepseek-api-2024-07-24-2024-07-24-d90159ca",
+    "source_type": "deepseek_changelog",
+    "theme": "model-support",
+    "title": "deepseek-coder",
+    "type": "change"
+  },
+  {
+    "card_id": "suno-2024-12-06-0bc64a",
+    "comparison": "",
+    "date": "2024-12-06",
+    "description": "Suno — Suno is now available on Android 💚: Create music from anywhere and share with your friends, all from your mobile device!",
+    "evidence": [
+      {
+        "quote": "Create music from anywhere and share with your friends, all from your mobile device!",
+        "source_release": "https://suno.com/release-notes/suno-is-now-available-on-android"
+      }
+    ],
+    "extractor_version": "fallback-v5",
+    "impact": "incremental",
+    "kind": "change",
+    "product": "suno",
+    "product_name": "Suno",
+    "slug": "create-music-from-anywhere-and-share-with-your-friends-all-from-your-mobile-devi",
+    "source_release": "suno-2024-12-06-e-suno-is-now-available-on-android-f3391984",
+    "source_type": "suno_changelog",
+    "theme": "music-generation",
+    "title": "Create music from anywhere and share with your friends, all from your mobile device!",
+    "type": "change"
+  },
+  {
+    "card_id": "notion-2021-09-08-228e3b",
+    "comparison": "",
+    "date": "2021-09-08",
+    "description": "Notion — Acquiring Automate.io: On iOS, you can now close your mobile keyboard by swiping it down",
+    "evidence": [
+      {
+        "quote": "On iOS, you can now close your mobile keyboard by swiping it down",
+        "source_release": "https://www.notion.com/releases/2021-09-08"
+      }
+    ],
+    "extractor_version": "fallback-v5",
+    "impact": "incremental",
+    "kind": "change",
+    "product": "notion",
+    "product_name": "Notion",
+    "slug": "on-ios-you-can-now-close-your-mobile-keyboard-by-swiping-it-down",
+    "source_release": "notion-2021-09-08-https-www-notion-com-releases-2021-09-08-cd974219",
+    "source_type": "notion_changelog",
+    "theme": "mobile-desktop",
+    "title": "On iOS, you can now close your mobile keyboard by swiping it down",
+    "type": "change"
+  },
+  {
+    "card_id": "openhands-2026-09-25-5c50ca",
+    "comparison": "",
+    "date": "2026-09-25",
+    "description": "OpenHands — v1.24.0: fix(mcp): keep OAuth credentials on cloud saves and skip consent when tokens still work by @hieptl in https://github.com/OpenHands/OpenHands/pull/17677",
+    "evidence": [
+      {
+        "quote": "fix(mcp): keep OAuth credentials on cloud saves and skip consent when tokens still work by @hieptl in https://github.com/OpenHands/OpenHands/pull/17677",
+        "source_release": "https://github.com/OpenHands/OpenHands/releases/tag/v1.24.0"
+      }
+    ],
+    "extractor_version": "fallback-v5",
+    "impact": "incremental",
+    "kind": "change",
+    "product": "openhands",
+    "product_name": "OpenHands",
+    "slug": "fix-mcp-keep-oauth-credentials-on-cloud-saves-and-skip-consent-when-tokens-still",
+    "source_release": "openhands-2026-09-25-v1-24-0-github-396708686-384650c4",
+    "source_type": "github_releases",
+    "theme": "safety-privacy",
+    "theme_matches": [
+      {
+        "matched_terms": [
+          "oauth"
+        ],
+        "score": 50,
+        "theme": "account-access"
+      },
+      {
+        "matched_terms": [
+          "mcp"
+        ],
+        "score": 50,
+        "theme": "apps-integrations"
+      },
+      {
+        "matched_terms": [
+          "tokens"
+        ],
+        "score": 50,
+        "theme": "context-window"
+      }
+    ],
+    "theme_resolution": "manual-semantic-rule-v2",
+    "title": "fix(mcp): keep OAuth credentials on cloud saves and skip consent when tokens still work",
+    "type": "change"
+  },
+  {
+    "ai_generated": true,
+    "card_id": "midjourney-2024-03-21-d31ba8",
+    "comparison": "",
+    "confidence": "low",
+    "date": "2024-03-21",
+    "description": "Midjourney — New Style Refs and the return of free GPU hours: --sv 3 A new version of sv1 with better performance and more 'vibey' than sv2",
+    "evidence": [
+      {
+        "quote": "--sv 3 A new version of sv1 with better performance and more 'vibey' than sv2",
+        "source_release": "https://updates.midjourney.com/new-style-refs-and/"
+      }
+    ],
+    "extractor_version": "fallback-v5",
+    "impact": "significant",
+    "kind": "change",
+    "product": "midjourney",
+    "product_name": "Midjourney",
+    "slug": "sv-3-a-new-version-of-sv1-with-better-performance-and-more-vibey-than-sv2",
+    "source_release": "midjourney-2024-03-21-https-updates-midjourney-com-new-style-refs-and-5c98cf33",
+    "source_type": "midjourney_changelog",
+    "theme": "reliability-performance",
+    "title": "--sv 3 A new version of sv1 with better performance and more 'vibey' than sv2",
+    "type": "change"
+  },
+  {
+    "card_id": "cursor-2024-02-02-35dabe",
+    "comparison": "",
+    "date": "2024-02-02",
+    "description": "Cursor — Command-K Vision Support: You can now drag images into the Command-K prompt bar!",
+    "evidence": [
+      {
+        "quote": "You can now drag images into the Command-K prompt bar!",
+        "source_release": "https://cursor.com/changelog/0-25-x"
+      }
+    ],
+    "extractor_version": "fallback-v5",
+    "impact": "incremental",
+    "kind": "change",
+    "product": "cursor",
+    "product_name": "Cursor",
+    "slug": "you-can-now-drag-images-into-the-command-k-prompt-bar",
+    "source_release": "cursor-2024-02-02-0-25-x-https-cursor-com-changelog-0-25-x-29976ab7",
+    "source_type": "cursor_changelog",
+    "theme": "interface-experience",
+    "theme_matches": [],
+    "theme_resolution": "manual-semantic-rule-v1",
+    "title": "Drag images into the Command-K prompt bar!",
+    "type": "change"
+  },
+  {
+    "card_id": "runway-2026-09-08-cfd68b",
+    "comparison": "",
+    "date": "2026-09-08",
+    "description": "Runway — Runway Adobe Plugins: Runway is now available directly inside Premiere Pro and After Effects. Bring the full power of Runway into your existing creative workflow without leaving your editor.",
+    "evidence": [
+      {
+        "quote": "Runway is now available directly inside Premiere Pro and After Effects. Bring the full power of Runway into your existing creative workflow without leaving your editor.",
+        "source_release": "https://runway.com/changelog"
+      }
+    ],
+    "extractor_version": "fallback-v5",
+    "impact": "incremental",
+    "kind": "launch",
+    "product": "runway",
+    "product_name": "Runway",
+    "slug": "runway-is-now-available-directly-inside-premiere-pro-and-after-effects-bring-the",
+    "source_release": "runway-2026-09-08-2026-09-08-runway-adobe-plugins-89f7e532",
+    "source_type": "runway_changelog",
+    "theme": "editor-experience",
+    "title": "Runway Adobe Plugins",
+    "type": "change"
+  },
+  {
+    "card_id": "superwhisper-2024-04-19-df74ae",
+    "comparison": "",
+    "date": "2024-04-19",
+    "description": "Superwhisper — Superwhisper macOS 1.33.1: Rename speakers tab to Segments",
+    "evidence": [
+      {
+        "quote": "Rename speakers tab to Segments",
+        "source_release": "https://superwhisper.com/changelog?platform=macos"
+      }
+    ],
+    "extractor_version": "fallback-v5",
+    "impact": "incremental",
+    "kind": "change",
+    "product": "superwhisper",
+    "product_name": "Superwhisper",
+    "slug": "rename-speakers-tab-to-segments",
+    "source_release": "superwhisper-2024-04-19-macos-1-33-1-e6b1623f",
+    "source_type": "superwhisper_changelog",
+    "theme": "editor-experience",
+    "title": "Rename speakers tab to Segments",
+    "type": "change"
+  },
+  {
+    "card_id": "zai-api-2026-04-07-de3f85",
+    "comparison": "",
+    "date": "2026-04-07",
+    "description": "Z.ai API — GLM-5.1: Designed for long-horizon tasks, GLM-5.1 can work independently for up to 8 hours in a single run, enabling a full loop from planning and execution to iterative refinement and final delivery.",
+    "evidence": [
+      {
+        "quote": "Designed for long-horizon tasks, GLM-5.1 can work independently for up to 8 hours in a single run, enabling a full loop from planning and execution to iterative refinement and final delivery.",
+        "source_release": "https://docs.z.ai/release-notes/new-released"
+      }
+    ],
+    "extractor_version": "fallback-v5",
+    "impact": "incremental",
+    "kind": "change",
+    "product": "zai-api",
+    "product_name": "Z.ai API",
+    "slug": "designed-for-long-horizon-tasks-glm-5-1-can-work-independently-for-up-to-8-hours",
+    "source_release": "zai-api-2026-04-07-2026-04-07-glm-5-1-d7acaef2",
+    "source_type": "zai_changelog",
+    "theme": "automation-scheduling",
+    "theme_matches": [],
+    "theme_resolution": "manual-semantic-rule-v1",
+    "title": "Designed for long-horizon tasks, GLM-5.1 can work independently for up to 8 hours…",
+    "type": "change"
+  },
+  {
+    "card_id": "claude-code-2026-05-21-b0bdbe",
+    "comparison": "",
+    "date": "2026-05-21",
+    "description": "Claude Code — v2.1.147: Renamed `/simplify` to `/code-review`. It now reports correctness bugs at a chosen effort level (e.g., `/code-review high`); pass `--comment` to post findings as inline GitHub PR comments. The old cleanup-and-fix behavior has been removed",
+    "evidence": [
+      {
+        "quote": "Renamed `/simplify` to `/code-review`. It now reports correctness bugs at a chosen effort level (e.g., `/code-review high`); pass `--comment` to post findings as inline GitHub PR comments. The old cleanup-and-fix behavior has been removed",
+        "source_release": "https://github.com/anthropics/claude-code/releases/tag/v2.1.147"
+      }
+    ],
+    "extractor_version": "fallback-v5",
+    "impact": "incremental",
+    "kind": "change",
+    "product": "claude-code",
+    "product_name": "Claude Code",
+    "slug": "renamed-simplify-to-code-review-it-now-reports-correctness-bugs-at-a-chosen-effo",
+    "source_release": "claude-code-2026-05-21-v2-1-147-github-327133263-73928fcd",
+    "source_type": "github_releases",
+    "theme": "developer-workflow",
+    "title": "Renamed `/simplify` to `/code-review`",
+    "type": "change"
+  },
+  {
+    "ai_generated": true,
+    "card_id": "deepseek-api-2024-12-10-7e955c",
+    "comparison": "",
+    "confidence": "low",
+    "date": "2024-12-10",
+    "description": "DeepSeek API — DeepSeek API updates — 2024-12-10: The deepseek-chat model has been upgraded to DeepSeek-V2.5-1210 , with improvements across various capabilities. Relevant benchmarking results include:",
+    "evidence": [
+      {
+        "quote": "The deepseek-chat model has been upgraded to DeepSeek-V2.5-1210 , with improvements across various capabilities. Relevant benchmarking results include:",
+        "source_release": "https://api-docs.deepseek.com/updates/#date-2024-12-10"
+      },
+      {
+        "quote": "Mathematical: Performance on the MATH-500 benchmark has improved from 74.8% to 82.8% .",
+        "source_release": "https://api-docs.deepseek.com/updates/#date-2024-12-10"
+      },
+      {
+        "quote": "Coding: Accuracy on the LiveCodebench (08.01 - 12.01) benchmark has increased from 29.2% to 34.38% .",
+        "source_release": "https://api-docs.deepseek.com/updates/#date-2024-12-10"
+      },
+      {
+        "quote": "Writing and Reasoning: Corresponding improvements have been observed in internal test datasets.",
+        "source_release": "https://api-docs.deepseek.com/updates/#date-2024-12-10"
+      },
+      {
+        "quote": "Additionally, the new version of the model has optimized the user experience for file upload and webpage summarization functionalities.",
+        "source_release": "https://api-docs.deepseek.com/updates/#date-2024-12-10"
+      }
+    ],
+    "extractor_version": "fallback-v5",
+    "impact": "significant",
+    "kind": "launch",
+    "product": "deepseek-api",
+    "product_name": "DeepSeek API",
+    "slug": "deepseek-chat",
+    "source_release": "deepseek-api-2024-12-10-2024-12-10-9434db4a",
+    "source_type": "deepseek_changelog",
+    "theme": "model-support",
+    "title": "deepseek-chat",
+    "type": "change"
+  },
+  {
+    "card_id": "google-antigravity-2026-10-29-bceb8e",
+    "comparison": "",
+    "date": "2026-10-29",
+    "description": "Google Antigravity — HUB v2.28.2 — Partner plugins in the Marketplace and plugin sign-in: There's no longer a separate Conversation History page. Search your conversations with the search button at the top left, and find archived conversations in the filter menu in the sidebar.",
+    "evidence": [
+      {
+        "quote": "There's no longer a separate Conversation History page. Search your conversations with the search button at the top left, and find archived conversations in the filter menu in the sidebar.",
+        "source_release": "https://antigravity.google/releases?tab=hub&version=2.28.2"
+      }
+    ],
+    "extractor_version": "fallback-v5",
+    "impact": "incremental",
+    "kind": "change",
+    "product": "google-antigravity",
+    "product_name": "Google Antigravity",
+    "slug": "there-s-no-longer-a-separate-conversation-history-page-search-your-conversations",
+    "source_release": "google-antigravity-2026-10-29-rel-hub-2-28-2-cea25f26",
+    "source_type": "antigravity_changelog",
+    "theme": "interface-experience",
+    "title": "There's no longer a separate Conversation History page",
+    "type": "change"
+  },
+  {
+    "ai_generated": true,
+    "card_id": "microsoft-365-copilot-2026-01-13-96909b",
+    "comparison": "",
+    "confidence": "low",
+    "date": "2026-01-13",
+    "description": "Microsoft 365 Copilot — Microsoft 365 Copilot updates — 2026-01-13: Use the new Library in the Microsoft 365 Copilot app to easily find and manage your Copilot-created images and pages.",
+    "evidence": [
+      {
+        "quote": "Use the new Library in the Microsoft 365 Copilot app to easily find and manage your Copilot-created images and pages.",
+        "source_release": "https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes#january-13-2026"
+      }
+    ],
+    "extractor_version": "fallback-v5",
+    "impact": "significant",
+    "kind": "launch",
+    "product": "microsoft-365-copilot",
+    "product_name": "Microsoft 365 Copilot",
+    "slug": "access-all-your-copilot-generated-content-in-one-library-android-windows-ios-mac",
+    "source_release": "microsoft-365-copilot-2026-01-13-2026-01-13-8b630154",
+    "source_type": "m365_copilot_changelog",
+    "theme": "mobile-desktop",
+    "title": "Access all your Copilot-generated content in one library [Android, Windows, iOS…",
+    "type": "change"
+  },
+  {
+    "ai_generated": true,
+    "card_id": "superwhisper-2026-04-15-443a28",
+    "comparison": "",
+    "confidence": "low",
+    "date": "2026-04-15",
+    "description": "Superwhisper — Superwhisper macOS 2.12.1: Tweaks to model library filtering interface",
+    "evidence": [
+      {
+        "quote": "Tweaks to model library filtering interface",
+        "source_release": "https://superwhisper.com/changelog?platform=macos"
+      }
+    ],
+    "extractor_version": "fallback-v5",
+    "impact": "significant",
+    "kind": "change",
+    "product": "superwhisper",
+    "product_name": "Superwhisper",
+    "slug": "tweaks-to-model-library-filtering-interface",
+    "source_release": "superwhisper-2026-04-15-macos-2-12-1-09f810df",
+    "source_type": "superwhisper_changelog",
+    "theme": "model-support",
+    "title": "Tweaks to model library filtering interface",
+    "type": "change"
+  },
+  {
+    "ai_generated": true,
+    "card_id": "krea-2026-09-01-e7c627",
+    "comparison": "",
+    "confidence": "low",
+    "date": "2026-09-01",
+    "description": "Krea — Krea in ChatGPT, reference-to-video for MiniMax H3 Max, and the Reve retirement: **The 50% launch discount on MiniMax H3 Max ended on September 1, as scheduled.** API generations now bill at the list rates of $0.05 per second at 480p and $0.08 per second at 768p.",
+    "evidence": [
+      {
+        "quote": "**The 50% launch discount on MiniMax H3 Max ended on September 1, as scheduled.** API generations now bill at the list rates of $0.05 per second at 480p and $0.08 per second at 768p.",
+        "source_release": "https://www.krea.ai/docs/changelog"
+      }
+    ],
+    "extractor_version": "fallback-v5",
+    "impact": "paradigm-shift",
+    "kind": "pricing",
+    "product": "krea",
+    "product_name": "Krea",
+    "slug": "minimax-h3-max-launch-pricing-ended",
+    "source_release": "krea-2026-09-01-2026-09-01-krea-in-chatgpt-reference-to-video-for-minimax-h3-max-453759ff",
+    "source_type": "krea_changelog",
+    "theme": "pricing-model",
+    "title": "MiniMax H3 Max launch pricing ended",
+    "type": "change"
+  },
+  {
+    "ai_generated": true,
+    "card_id": "elevenlabs-2025-06-23-5686e6",
+    "comparison": "",
+    "confidence": "low",
+    "date": "2025-06-23",
+    "description": "ElevenLabs — ElevenLabs updates — 2025-06-23: **Agents Platform tools migration**: The way tools in Agents Platform are handled is being migrated, please see the guide here to understand [what's changing and how to migrate](https://elevenlabs.io/docs/eleven-agents/customization/tools/agent-tools-deprecation)",
+    "evidence": [
+      {
+        "quote": "**Agents Platform tools migration**: The way tools in Agents Platform are handled is being migrated, please see the guide here to understand [what's changing and how to migrate](https://elevenlabs.io/docs/eleven-agents/customization/tools/agent-tools-deprecation)",
+        "source_release": "https://elevenlabs.io/docs/changelog/2025/6/23"
+      }
+    ],
+    "extractor_version": "fallback-v5",
+    "impact": "paradigm-shift",
+    "kind": "policy",
+    "product": "elevenlabs",
+    "product_name": "ElevenLabs",
+    "slug": "tools-migration",
+    "source_release": "elevenlabs-2025-06-23-2025-06-23-92d9bf45",
+    "source_type": "elevenlabs_changelog",
+    "theme": "agent-mode",
+    "title": "Tools migration",
+    "type": "change"
+  },
+  {
+    "ai_generated": true,
+    "card_id": "kimi-code-2026-07-02-d602f0",
+    "comparison": "",
+    "confidence": "low",
+    "date": "2026-07-02",
+    "description": "Kimi Code — Kimi Code 0.22.1 (2026-07-02): Let the web sidebar collapse an expanded workspace session list back to its first page.",
+    "evidence": [
+      {
+        "quote": "Let the web sidebar collapse an expanded workspace session list back to its first page.",
+        "source_release": "https://github.com/MoonshotAI/kimi-code/blob/main/docs/en/release-notes/changelog.md"
+      }
+    ],
+    "extractor_version": "fallback-v5",
+    "impact": "significant",
+    "kind": "change",
+    "product": "kimi-code",
+    "product_name": "Kimi Code",
+    "slug": "let-the-web-sidebar-collapse-an-expanded-workspace-session-list-back-to-its-firs",
+    "source_release": "kimi-code-2026-07-02-0-22-1-079b87c2",
+    "source_type": "kimi_code_changelog",
+    "theme": "interface-experience",
+    "title": "Let the web sidebar collapse an expanded workspace session list back to its first page",
+    "type": "change"
+  },
+  {
+    "ai_generated": true,
+    "card_id": "dify-2024-09-30-1730be",
+    "comparison": "",
+    "confidence": "low",
+    "date": "2024-09-30",
+    "description": "Dify — v0.9.0: Added English versions for customizable model scale documentation to broaden accessibility (@hwzhuhao in #8871).",
+    "evidence": [
+      {
+        "quote": "Added English versions for customizable model scale documentation to broaden accessibility (@hwzhuhao in #8871).",
+        "source_release": "https://github.com/langgenius/dify/releases/tag/0.9.0"
+      }
+    ],
+    "extractor_version": "fallback-v5",
+    "impact": "significant",
+    "kind": "change",
+    "product": "dify",
+    "product_name": "Dify",
+    "slug": "added-english-versions-for-customizable-model-scale-documentation-to-broaden-acc",
+    "source_release": "dify-2024-09-30-0-9-0-github-177564351-208577ea",
+    "source_type": "github_releases",
+    "theme": "accessibility-localization",
+    "theme_matches": [
+      {
+        "matched_terms": [
+          "accessibility"
+        ],
+        "score": 50,
+        "theme": "accessibility-localization"
+      },
+      {
+        "matched_terms": [
+          "model"
+        ],
+        "score": 50,
+        "theme": "model-support"
+      }
+    ],
+    "theme_resolution": "manual-semantic-rule-v1",
+    "title": "Added English versions for customizable model scale documentation to broaden…",
+    "type": "change"
+  },
+  {
+    "card_id": "devin-2026-09-16-bc59b8",
+    "comparison": "",
+    "date": "2026-09-16",
+    "description": "Devin — Devin updates — 2026-09-16: Copying a Devin message now preserves formatting when pasted into email or documents, still pastes as Markdown into code editors, and keeps bullets and links when pasted back into the Devin composer. Transcript copies include each speaker's name.",
+    "evidence": [
+      {
+        "quote": "Copying a Devin message now preserves formatting when pasted into email or documents, still pastes as Markdown into code editors, and keeps bullets and links when pasted back into the Devin composer. Transcript copies include each speaker's name.",
+        "source_release": "https://docs.devin.ai/release-notes/2026"
+      }
+    ],
+    "extractor_version": "fallback-v5",
+    "impact": "incremental",
+    "kind": "launch",
+    "product": "devin",
+    "product_name": "Devin",
+    "slug": "copied-messages-keep-their-formatting",
+    "source_release": "devin-2026-09-16-2026-09-16-cc8072e1",
+    "source_type": "devin_changelog",
+    "theme": "file-data",
+    "title": "Copied Messages Keep Their Formatting",
+    "type": "change"
+  },
+  {
+    "card_id": "ollama-2025-07-02-1783f9",
+    "comparison": "",
+    "date": "2025-07-02",
+    "description": "Ollama — v0.9.5: The directory in which models are stored can now be modified! This allows models to be stored on external hard disks or alternative directories than the default.",
+    "evidence": [
+      {
+        "quote": "The directory in which models are stored can now be modified! This allows models to be stored on external hard disks or alternative directories than the default.",
+        "source_release": "https://github.com/ollama/ollama/releases/tag/v0.9.5"
+      }
+    ],
+    "extractor_version": "fallback-v5",
+    "impact": "incremental",
+    "kind": "change",
+    "product": "ollama",
+    "product_name": "Ollama",
+    "slug": "the-directory-in-which-models-are-stored-can-now-be-modified-this-allows-models",
+    "source_release": "ollama-2025-07-02-v0-9-5-github-229485359-af2d8085",
+    "source_type": "github_releases",
+    "theme": "model-support",
+    "title": "The directory in which models are stored can now be modified!",
+    "type": "change"
+  },
+  {
+    "card_id": "suno-2025-05-01-9fe936",
+    "comparison": "",
+    "date": "2025-05-01",
+    "description": "Suno — v4.5 levels up creativity. 🔥: Greater variety and accuracy in genres — More music styles with better genre quality",
+    "evidence": [
+      {
+        "quote": "Greater variety and accuracy in genres — More music styles with better genre quality",
+        "source_release": "https://suno.com/release-notes/v4-5-levels-up-creativity"
+      }
+    ],
+    "extractor_version": "fallback-v5",
+    "impact": "incremental",
+    "kind": "change",
+    "product": "suno",
+    "product_name": "Suno",
+    "slug": "greater-variety-and-accuracy-in-genres-more-music-styles-with-better-genre-quali",
+    "source_release": "suno-2025-05-01-e-v4-5-levels-up-creativity-c1350db5",
+    "source_type": "suno_changelog",
+    "theme": "music-generation",
+    "title": "Greater variety and accuracy in genres — More music styles with better genre quality",
+    "type": "change"
+  },
+  {
+    "ai_generated": true,
+    "card_id": "notion-2020-01-14-3b31c0",
+    "comparison": "",
+    "confidence": "low",
+    "date": "2020-01-14",
+    "description": "Notion — Notion 2.7 🎊: Added new warning messages for actions that might impact your whole team — like when you create a new top-level page for a 10+ person workspace.",
+    "evidence": [
+      {
+        "quote": "Added new warning messages for actions that might impact your whole team — like when you create a new top-level page for a 10+ person workspace.",
+        "source_release": "https://www.notion.com/releases/2020-01-14"
+      }
+    ],
+    "extractor_version": "fallback-v5",
+    "impact": "significant",
+    "kind": "change",
+    "product": "notion",
+    "product_name": "Notion",
+    "slug": "added-new-warning-messages-for-actions-that-might-impact-your-whole-team-like-wh",
+    "source_release": "notion-2020-01-14-https-www-notion-com-releases-2020-01-14-e42cbd41",
+    "source_type": "notion_changelog",
+    "theme": "collaboration",
+    "title": "Added new warning messages for actions that might impact your whole team",
+    "type": "change"
+  },
+  {
+    "card_id": "opencode-2026-01-05-b74485",
+    "comparison": "",
+    "date": "2026-01-05",
+    "description": "OpenCode — v1.1.3: Core Filter out empty messages and reasoning for Anthropic API compatibility",
+    "evidence": [
+      {
+        "quote": "Core Filter out empty messages and reasoning for Anthropic API compatibility",
+        "source_release": "https://opencode.ai/changelog/v1.1.3"
+      }
+    ],
+    "extractor_version": "fallback-v5",
+    "impact": "incremental",
+    "kind": "change",
+    "product": "opencode",
+    "product_name": "OpenCode",
+    "slug": "core-filter-out-empty-messages-and-reasoning-for-anthropic-api-compatibility",
+    "source_release": "opencode-2026-01-05-v1-1-3-53212bb5",
+    "source_type": "opencode_changelog",
+    "theme": "model-support",
+    "theme_matches": [],
+    "theme_resolution": "manual-semantic-rule-v1",
+    "title": "Core Filter out empty messages and reasoning for Anthropic API compatibility",
+    "type": "change"
+  },
+  {
+    "ai_generated": true,
+    "card_id": "github-copilot-cli-2026-04-10-8698fd",
+    "comparison": "",
+    "confidence": "low",
+    "date": "2026-04-10",
+    "description": "GitHub Copilot CLI — 1.0.23: Add --mode, --autopilot, and --plan flags to start the CLI directly in a specific agent mode",
+    "evidence": [
+      {
+        "quote": "Add --mode, --autopilot, and --plan flags to start the CLI directly in a specific agent mode",
+        "source_release": "https://github.com/github/copilot-cli/releases/tag/v1.0.23"
+      }
+    ],
+    "extractor_version": "fallback-v5",
+    "impact": "paradigm-shift",
+    "kind": "change",
+    "product": "github-copilot-cli",
+    "product_name": "GitHub Copilot CLI",
+    "slug": "add-mode-autopilot-and-plan-flags-to-start-the-cli-directly-in-a-specific-agent",
+    "source_release": "github-copilot-cli-2026-04-10-v1-0-23-github-307566282-7106e30b",
+    "source_type": "github_releases",
+    "theme": "agent-mode",
+    "title": "Add --mode, --autopilot, and --plan flags to start the CLI directly in a specific…",
+    "type": "change"
+  },
+  {
+    "ai_generated": true,
+    "card_id": "heygen-2026-09-04-2315c5",
+    "comparison": "",
+    "confidence": "low",
+    "date": "2026-09-04",
+    "description": "HeyGen — September 2026 Enterprise Releases: The new Home page unifies your creation workflow from start to finish. All primary creation entry points are now conveniently organized in the sidebar for a fast, one-stop experience. Meanwhile, a guided path takes you smoothly from creating your digital twin to producing your first video, complete with ready-to-go prompts just a click away.",
+    "evidence": [
+      {
+        "quote": "The new Home page unifies your creation workflow from start to finish. All primary creation entry points are now conveniently organized in the sidebar for a fast, one-stop experience. Meanwhile, a guided path takes you smoothly from creating your digital twin to producing your first video, complete with ready-to-go prompts just a click away.",
+        "source_release": "https://heygen.noticeable.news/publications/september-2026-enterprise-releases"
+      }
+    ],
+    "extractor_version": "fallback-v5",
+    "impact": "significant",
+    "kind": "launch",
+    "product": "heygen",
+    "product_name": "HeyGen",
+    "slug": "a-new-home-experience",
+    "source_release": "heygen-2026-09-04-https-heygen-noticeable-news-publications-september-2026-enterpr-39d060a6",
+    "source_type": "heygen_changelog",
+    "theme": "interface-experience",
+    "title": "A new Home experience",
+    "type": "change"
+  },
+  {
+    "ai_generated": true,
+    "card_id": "notion-2021-05-13-dff8db",
+    "comparison": "",
+    "confidence": "low",
+    "date": "2021-05-13",
+    "description": "Notion — Start building with the API 👷🏻♀️👷🏾♂️: Share beautifully designed forms to collect data at scale, with responses that populate a Notion database! Match your database's properties to questions from your Typeform, then watch the answers update in real-time.",
+    "evidence": [
+      {
+        "quote": "Share beautifully designed forms to collect data at scale, with responses that populate a Notion database! Match your database's properties to questions from your Typeform, then watch the answers update in real-time.",
+        "source_release": "https://www.notion.com/releases/2021-05-13"
+      },
+      {
+        "quote": "Add the Typeform integration to your workspace →",
+        "source_release": "https://www.notion.com/releases/2021-05-13"
+      }
+    ],
+    "extractor_version": "fallback-v5",
+    "impact": "significant",
+    "kind": "launch",
+    "product": "notion",
+    "product_name": "Notion",
+    "slug": "typeform-integration",
+    "source_release": "notion-2021-05-13-https-www-notion-com-releases-2021-05-13-33c4406d",
+    "source_type": "notion_changelog",
+    "theme": "apps-integrations",
+    "title": "Typeform integration",
+    "type": "change"
+  },
+  {
+    "ai_generated": true,
+    "card_id": "chatgpt-2025-08-12-9ea6d6",
+    "comparison": "",
+    "confidence": "low",
+    "date": "2025-08-12",
+    "description": "ChatGPT — Gmail, Google Calendar, and Google Contacts Connectors in ChatGPT (Pro): Gmail, Google Calendar, and Google Contacts are now available to connect and use in chat. Once you enable them, ChatGPT will automatically reference them when relevant, making it faster and easier to bring information from these tools into your conversations without having to manually select them each time.This capability is part of GPT-5 and will begin rolling out to Pro users globally this week, followed by Plus, Team, Enterprise, and Edu plans in the coming weeks. To enable, visit Settings → Connectors→ Connect on the application.If you already have Gmail or Google Calendar enabled for deep research, you can now also use them in chat. To use them in deep research, you will still need to enable each connector separately and select it every time you start a new deep research request.Learn more about connectors.",
+    "evidence": [
+      {
+        "quote": "Gmail, Google Calendar, and Google Contacts are now available to connect and use in chat. Once you enable them, ChatGPT will automatically reference them when relevant, making it faster and easier to bring information from these tools into your conversations without having to manually select them each time.This capability is part of GPT-5 and will begin rolling out to Pro users globally this week, followed by Plus, Team, Enterprise, and Edu plans in the coming weeks. To enable, visit Settings → Connectors→ Connect on the application.If you already have Gmail or Google Calendar enabled for deep research, you can now also use them in chat. To use them in deep research, you will still need to enable each connector separately and select it every time you start a new deep research request.Learn more about connectors.",
+        "source_release": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes#gmail-google-calendar-and-google-contacts-connectors-in-chatgpt-pro"
+      }
+    ],
+    "extractor_version": "fallback-v5",
+    "impact": "significant",
+    "kind": "launch",
+    "product": "chatgpt",
+    "product_name": "ChatGPT",
+    "slug": "gmail-google-calendar-and-google-contacts-are-now-available-to-connect-and-use-i",
+    "source_release": "chatgpt-2025-08-12-gmail-google-calendar-and-google-contacts-connectors-in-chatgpt-db727e12",
+    "source_type": "chatgpt_changelog",
+    "theme": "model-support",
+    "theme_matches": [
+      {
+        "matched_terms": [
+          "connector",
+          "connectors"
+        ],
+        "score": 100,
+        "theme": "apps-integrations"
+      },
+      {
+        "matched_terms": [
+          "gpt 5"
+        ],
+        "score": 60,
+        "theme": "model-support"
+      },
+      {
+        "matched_terms": [
+          "deep research"
+        ],
+        "score": 60,
+        "theme": "search-browsing"
+      },
+      {
+        "matched_terms": [
+          "faster"
+        ],
+        "score": 50,
+        "theme": "reliability-performance"
+      }
+    ],
+    "theme_resolution": "manual-semantic-rule-v2",
+    "title": "Gmail, Google Calendar, and Google Contacts Connectors in ChatGPT (Pro)",
+    "type": "change"
+  },
+  {
+    "card_id": "claude-2026-06-23-b66b78",
+    "comparison": "",
+    "date": "2026-06-23",
+    "description": "Claude — Claude updates — 2026-06-23: Team and Enterprise plans can now tag Claude directly in Slack conversations and delegate tasks to it while they focus on other work. For more information, see our blog post: Introducing Claude Tag .",
+    "evidence": [
+      {
+        "quote": "Team and Enterprise plans can now tag Claude directly in Slack conversations and delegate tasks to it while they focus on other work. For more information, see our blog post: Introducing Claude Tag .",
+        "source_release": "https://support.claude.com/en/articles/12138966-release-notes#h_f8b9fefd18"
+      }
+    ],
+    "extractor_version": "fallback-v5",
+    "impact": "incremental",
+    "kind": "launch",
+    "product": "claude",
+    "product_name": "Claude",
+    "slug": "delegate-work-to-claude-in-slack-with-claude-tag",
+    "source_release": "claude-2026-06-23-2026-06-23-478b64ef",
+    "source_type": "claude_changelog",
+    "theme": "apps-integrations",
+    "theme_matches": [
+      {
+        "matched_terms": [
+          "team"
+        ],
+        "score": 50,
+        "theme": "collaboration"
+      },
+      {
+        "matched_terms": [
+          "enterprise"
+        ],
+        "score": 50,
+        "theme": "enterprise-admin"
+      }
+    ],
+    "theme_resolution": "manual-semantic-rule-v1",
+    "title": "Delegate work to Claude in Slack with Claude Tag",
+    "type": "change"
+  },
+  {
+    "card_id": "gemini-cli-2026-04-23-9cfb80",
+    "comparison": "",
+    "date": "2026-04-23",
+    "description": "Gemini CLI — Release v0.39.0: use macos-latest-large runner where applicable. by @scidomino in https://github.com/google-gemini/gemini-cli/pull/25413",
+    "evidence": [
+      {
+        "quote": "use macos-latest-large runner where applicable. by @scidomino in https://github.com/google-gemini/gemini-cli/pull/25413",
+        "source_release": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.39.0"
+      }
+    ],
+    "extractor_version": "fallback-v5",
+    "impact": "incremental",
+    "kind": "change",
+    "product": "gemini-cli",
+    "product_name": "Gemini CLI",
+    "slug": "use-macos-latest-large-runner-where-applicable-by-scidomino-in-https-github-com",
+    "source_release": "gemini-cli-2026-04-23-v0-39-0-github-312542426-bb57739c",
+    "source_type": "github_releases",
+    "theme": "mobile-desktop",
+    "title": "use macos-latest-large runner where applicable",
+    "type": "change"
+  },
+  {
+    "card_id": "superwhisper-2025-08-20-4330c9",
+    "comparison": "",
+    "date": "2025-08-20",
+    "description": "Superwhisper — Superwhisper macOS 2.2.4: Pause music/video while recording now works perfectly for sources",
+    "evidence": [
+      {
+        "quote": "Pause music/video while recording now works perfectly for sources",
+        "source_release": "https://superwhisper.com/changelog?platform=macos"
+      },
+      {
+        "quote": "Active App description now included Super mode and App context enabled prompts",
+        "source_release": "https://superwhisper.com/changelog?platform=macos"
+      }
+    ],
+    "extractor_version": "fallback-v5",
+    "impact": "incremental",
+    "kind": "launch",
+    "product": "superwhisper",
+    "product_name": "Superwhisper",
+    "slug": "media-pause-super-mode-improvements",
+    "source_release": "superwhisper-2025-08-20-macos-2-2-4-490b2112",
+    "source_type": "superwhisper_changelog",
+    "theme": "music-generation",
+    "title": "Media Pause & Super Mode Improvements",
+    "type": "change"
+  },
+  {
+    "ai_generated": true,
+    "card_id": "lovable-2026-05-18-0322dd",
+    "comparison": "",
+    "confidence": "low",
+    "date": "2026-05-18",
+    "description": "Lovable — Lovable updates — 2026-05-18: The [Lovable Model Context Protocol (MCP) server](https://docs.lovable.dev/integrations/lovable-mcp-server.md) is now available in research preview for Pro and Business plans at `https://mcp.lovable.dev`, letting external AI clients connect to Lovable and manage projects through natural language.",
+    "evidence": [
+      {
+        "quote": "The [Lovable Model Context Protocol (MCP) server](https://docs.lovable.dev/integrations/lovable-mcp-server.md) is now available in research preview for Pro and Business plans at `https://mcp.lovable.dev`, letting external AI clients connect to Lovable and manage projects through natural language.",
+        "source_release": "https://docs.lovable.dev/changelog"
+      },
+      {
+        "quote": "Use Claude Desktop, Claude Code, Cursor, or other MCP-compatible tools to create projects, send messages to the Lovable agent, inspect files and diffs, enable Lovable Cloud, run SQL, query analytics, or deploy apps without leaving your AI client.",
+        "source_release": "https://docs.lovable.dev/changelog"
+      }
+    ],
+    "extractor_version": "fallback-v5",
+    "impact": "significant",
+    "kind": "expansion",
+    "product": "lovable",
+    "product_name": "Lovable",
+    "slug": "lovable-mcp-server-research-preview",
+    "source_release": "lovable-2026-05-18-2026-05-18-640aaf83",
+    "source_type": "lovable_changelog",
+    "theme": "apps-integrations",
+    "title": "Lovable MCP server (research preview)",
+    "type": "change"
+  },
+  {
+    "ai_generated": true,
+    "card_id": "descript-2025-10-14-a48255",
+    "comparison": "",
+    "confidence": "low",
+    "date": "2025-10-14",
+    "description": "Descript — Descript Season 11: Generative video workflows in Descript: We’ve launched a ton of new ways to [generate video](https://www.descript.com/ai/generate-video) and images in Descript over the last few months, and we’re hosting a live demo to walk you through all the best stuff, and even better, how to use it to level up your content with generated B-roll, animating images, and so much more.",
+    "evidence": [
+      {
+        "quote": "We’ve launched a ton of new ways to [generate video](https://www.descript.com/ai/generate-video) and images in Descript over the last few months, and we’re hosting a live demo to walk you through all the best stuff, and even better, how to use it to level up your content with generated B-roll, animating images, and so much more.",
+        "source_release": "https://feedback.descript.com/changelog/descript-season-11-generative-video-workflows-in-descript"
+      }
+    ],
+    "extractor_version": "fallback-v5",
+    "impact": "significant",
+    "kind": "change",
+    "product": "descript",
+    "product_name": "Descript",
+    "slug": "we-ve-launched-a-ton-of-new-ways-to-generate-video-https-www-descript-com-ai-gen",
+    "source_release": "descript-2025-10-14-68ee6f9dba654d8837fc6993-94d95427",
+    "source_type": "canny_changelog",
+    "theme": "video-generation",
+    "theme_matches": [],
+    "theme_resolution": "manual-semantic-rule-v2",
+    "title": "We’ve launched a ton of new ways to [generate…",
+    "type": "change"
+  },
+  {
+    "card_id": "lovable-2026-04-24-e304ae",
+    "comparison": "",
+    "date": "2026-04-24",
+    "description": "Lovable — Lovable updates — 2026-04-24: Bulk-provision all users from a verified email domain into your workspace in a single action. Select a domain, preview users, assign a default role, and provision your organization at once. Available on Enterprise plans in *Settings → Identity*.",
+    "evidence": [
+      {
+        "quote": "Bulk-provision all users from a verified email domain into your workspace in a single action. Select a domain, preview users, assign a default role, and provision your organization at once. Available on Enterprise plans in *Settings → Identity*.",
+        "source_release": "https://docs.lovable.dev/changelog"
+      }
+    ],
+    "extractor_version": "fallback-v5",
+    "impact": "incremental",
+    "kind": "launch",
+    "product": "lovable",
+    "product_name": "Lovable",
+    "slug": "workspace-provisioning",
+    "source_release": "lovable-2026-04-24-2026-04-24-4062672c",
+    "source_type": "lovable_changelog",
+    "theme": "enterprise-admin",
+    "title": "Workspace provisioning",
+    "type": "change"
+  },
+  {
+    "card_id": "openclaw-2026-10-13-75bafa",
+    "comparison": "",
+    "date": "2026-10-13",
+    "description": "OpenClaw — v2026.10.3: Muse Wonder. Meta users can select Muse Wonder with text and image input and max thinking. Spark 1.3 Standard also supports max thinking and remains the setup default. The API supports Wonder Standard; max effort does not select Wonder Full. See the Meta guide . #170232 , thanks to @RomneyDa .",
+    "evidence": [
+      {
+        "quote": "Muse Wonder. Meta users can select Muse Wonder with text and image input and max thinking. Spark 1.3 Standard also supports max thinking and remains the setup default. The API supports Wonder Standard; max effort does not select Wonder Full. See the Meta guide . #170232 , thanks to @RomneyDa .",
+        "source_release": "https://docs.openclaw.ai/releases/2026.10.3"
+      }
+    ],
+    "extractor_version": "fallback-v5",
+    "impact": "incremental",
+    "kind": "change",
+    "product": "openclaw",
+    "product_name": "OpenClaw",
+    "slug": "muse-wonder-meta-users-can-select-muse-wonder-with-text-and-image-input-and-max",
+    "source_release": "openclaw-2026-10-13-v2026-10-3-54cedb60",
+    "source_type": "openclaw_changelog",
+    "theme": "multimodal",
+    "title": "Muse Wonder. Meta users can select Muse Wonder with text and image input and max thinking",
+    "type": "change"
+  },
+  {
+    "ai_generated": true,
+    "card_id": "claude-2026-10-07-7358c8",
+    "comparison": "",
+    "confidence": "low",
+    "date": "2026-10-07",
+    "description": "Claude — Claude updates — 2026-10-07: We just launched Claude Haiku 5.5, the cheapest, fastest, and most capable small model we’ve released, designed for high-volume, cost-sensitive tasks. For more information, see our blog post: Claude Haiku 5.5 .",
+    "evidence": [
+      {
+        "quote": "We just launched Claude Haiku 5.5, the cheapest, fastest, and most capable small model we’ve released, designed for high-volume, cost-sensitive tasks. For more information, see our blog post: Claude Haiku 5.5 .",
+        "source_release": "https://support.claude.com/en/articles/12138966-release-notes#h_90213b2c7a"
+      }
+    ],
+    "extractor_version": "fallback-v5",
+    "impact": "significant",
+    "kind": "launch",
+    "product": "claude",
+    "product_name": "Claude",
+    "slug": "claude-haiku-5-5-launch",
+    "source_release": "claude-2026-10-07-2026-10-07-b6b5dd50",
+    "source_type": "claude_changelog",
+    "theme": "model-support",
+    "title": "Claude Haiku 5.5 launch",
+    "type": "change"
+  },
+  {
+    "ai_generated": true,
+    "card_id": "kimi-code-2026-05-28-80607f",
+    "comparison": "",
+    "confidence": "low",
+    "date": "2026-05-28",
+    "description": "Kimi Code — Kimi Code 0.5.0 (2026-05-28): You can now ask the agent to remind you at a specific time, run a task on a recurring cron schedule (for example, check a deploy every 5 minutes or run a daily report every weekday at 9am), or come back on its own in a few minutes to continue what it was doing.",
+    "evidence": [
+      {
+        "quote": "You can now ask the agent to remind you at a specific time, run a task on a recurring cron schedule (for example, check a deploy every 5 minutes or run a daily report every weekday at 9am), or come back on its own in a few minutes to continue what it was doing.",
+        "source_release": "https://github.com/MoonshotAI/kimi-code/blob/main/docs/en/release-notes/changelog.md"
+      }
+    ],
+    "extractor_version": "fallback-v5",
+    "impact": "paradigm-shift",
+    "kind": "change",
+    "product": "kimi-code",
+    "product_name": "Kimi Code",
+    "slug": "you-can-now-ask-the-agent-to-remind-you-at-a-specific-time-run-a-task-on-a-recur",
+    "source_release": "kimi-code-2026-05-28-0-5-0-ecce1ca9",
+    "source_type": "kimi_code_changelog",
+    "theme": "automation-scheduling",
+    "theme_matches": [
+      {
+        "matched_terms": [
+          "agent"
+        ],
+        "score": 50,
+        "theme": "agent-mode"
+      },
+      {
+        "matched_terms": [
+          "cron"
+        ],
+        "score": 50,
+        "theme": "automation-scheduling"
+      }
+    ],
+    "theme_resolution": "manual-semantic-rule-v1",
+    "title": "Ask the agent to remind you at a specific time, run a task on a recurring cron…",
+    "type": "change"
+  },
+  {
+    "card_id": "heygen-2026-05-19-00919f",
+    "comparison": "",
+    "date": "2026-05-19",
+    "description": "HeyGen — Avatar V is now available via API: Avatar V is now accessible through the HeyGen API, bringing production-grade avatar generation to your stack.",
+    "evidence": [
+      {
+        "quote": "Avatar V is now accessible through the HeyGen API, bringing production-grade avatar generation to your stack.",
+        "source_release": "https://heygen.noticeable.news/publications/avatar-v-is-now-available-via-api"
+      },
+      {
+        "quote": "Tested head-to-head against Kling O3 Pro, Veo 3.1, OmniHuman 1.5, and Seedance 2.0 on cross-scene talking-head generation. Avatar V wins on every perceptual dimension:",
+        "source_release": "https://heygen.noticeable.news/publications/avatar-v-is-now-available-via-api"
+      },
+      {
+        "quote": "Identity consistency",
+        "source_release": "https://heygen.noticeable.news/publications/avatar-v-is-now-available-via-api"
+      },
+      {
+        "quote": "Lip sync accuracy",
+        "source_release": "https://heygen.noticeable.news/publications/avatar-v-is-now-available-via-api"
+      },
+      {
+        "quote": "Motion naturalness",
+        "source_release": "https://heygen.noticeable.news/publications/avatar-v-is-now-available-via-api"
+      },
+      {
+        "quote": "Artifact control",
+        "source_release": "https://heygen.noticeable.news/publications/avatar-v-is-now-available-via-api"
+      },
+      {
+        "quote": "Visual quality",
+        "source_release": "https://heygen.noticeable.news/publications/avatar-v-is-now-available-via-api"
+      },
+      {
+        "quote": "Priced at 5 cents per second for our avatar models (Avatar IV and V), it’s practical enough to build real products, not just demos.",
+        "source_release": "https://heygen.noticeable.news/publications/avatar-v-is-now-available-via-api"
+      }
+    ],
+    "extractor_version": "fallback-v5",
+    "impact": "incremental",
+    "kind": "change",
+    "product": "heygen",
+    "product_name": "HeyGen",
+    "slug": "avatar-v-is-now-accessible-through-the-heygen-api-bringing-production-grade-avat",
+    "source_release": "heygen-2026-05-19-https-heygen-noticeable-news-publications-avatar-v-is-now-availa-f3941b43",
+    "source_type": "heygen_changelog",
+    "theme": "model-support",
+    "theme_matches": [],
+    "theme_resolution": "manual-semantic-rule-v2",
+    "title": "Avatar V is now accessible through the HeyGen API, bringing production-grade avatar…",
+    "type": "change"
+  },
+  {
+    "ai_generated": true,
+    "card_id": "anythingllm-2025-03-04-22ef24",
+    "comparison": "",
+    "confidence": "low",
+    "date": "2025-03-04",
+    "description": "AnythingLLM — AnythingLLM v1.7.5: New thinking/agent animation + UI by @shatfield4 in https://github.com/Mintplex-Labs/anything-llm/pull/3302",
+    "evidence": [
+      {
+        "quote": "New thinking/agent animation + UI by @shatfield4 in https://github.com/Mintplex-Labs/anything-llm/pull/3302",
+        "source_release": "https://github.com/Mintplex-Labs/anything-llm/releases/tag/v1.7.5"
+      }
+    ],
+    "extractor_version": "fallback-v5",
+    "impact": "paradigm-shift",
+    "kind": "change",
+    "product": "anythingllm",
+    "product_name": "AnythingLLM",
+    "slug": "new-thinking-agent-animation-ui-by-shatfield4-in-https-github-com-mintplex-labs",
+    "source_release": "anythingllm-2025-03-04-v1-7-5-github-203716721-eb07c9b9",
+    "source_type": "github_releases",
+    "theme": "agent-mode",
+    "title": "New thinking/agent animation + UI",
+    "type": "change"
+  },
+  {
+    "card_id": "granola-2025-09-30-7e2576",
+    "comparison": "",
+    "date": "2025-09-30",
+    "description": "Granola — Introducing Recipes, in the all-new Granola Chat: Recipes are saved prompts written by experts that work with your meeting notes, combining the power of great AI prompts with the nuance of your work conversations.",
+    "evidence": [
+      {
+        "quote": "Recipes are saved prompts written by experts that work with your meeting notes, combining the power of great AI prompts with the nuance of your work conversations.",
+        "source_release": "https://www.granola.ai/blog/say-hello-to-recipes"
+      }
+    ],
+    "extractor_version": "fallback-v5",
+    "impact": "incremental",
+    "kind": "launch",
+    "product": "granola",
+    "product_name": "Granola",
+    "slug": "recipes-are-saved-prompts-written-by-experts-that-work-with-your-meeting-notes-c",
+    "source_release": "granola-2025-09-30-https-www-granola-ai-blog-say-hello-to-recipes-6bb985b8",
+    "source_type": "granola_changelog",
+    "theme": "meeting-notes",
+    "title": "Introducing Recipes, in the all-new Granola Chat",
+    "type": "change"
+  },
+  {
+    "ai_generated": true,
+    "card_id": "heygen-2026-10-13-4e36a8",
+    "comparison": "",
+    "confidence": "low",
+    "date": "2026-10-13",
+    "description": "HeyGen — October 2026 Enterprise API Releases: Here's what's new in the HeyGen API this month. The HeyGen Video API is live, you can now create templates through the API, and ElevenLabs v4 is available for speech. Professional Voice Clone and Look Packs have also arrived, with simpler scene editing in Video Agent. Each update links to a guide to help you get started. Please give it a read, and let us know what you build.",
+    "evidence": [
+      {
+        "quote": "Here's what's new in the HeyGen API this month. The HeyGen Video API is live, you can now create templates through the API, and ElevenLabs v4 is available for speech. Professional Voice Clone and Look Packs have also arrived, with simpler scene editing in Video Agent. Each update links to a guide to help you get started. Please give it a read, and let us know what you build.",
+        "source_release": "https://heygen.noticeable.news/publications/october-2026-enterprise-api-releases"
+      }
+    ],
+    "extractor_version": "fallback-v5",
+    "impact": "paradigm-shift",
+    "kind": "change",
+    "product": "heygen",
+    "product_name": "HeyGen",
+    "slug": "here-s-what-s-new-in-the-heygen-api-this-month-the-heygen-video-api-is-live-you",
+    "source_release": "heygen-2026-10-13-https-heygen-noticeable-news-publications-october-2026-enterpris-cc77e6d1",
+    "source_type": "heygen_changelog",
+    "theme": "voice",
+    "theme_matches": [
+      {
+        "matched_terms": [
+          "voice"
+        ],
+        "score": 110,
+        "theme": "voice"
+      },
+      {
+        "matched_terms": [
+          "agent"
+        ],
+        "score": 50,
+        "theme": "agent-mode"
+      }
+    ],
+    "title": "Here's what's new in the HeyGen API this month",
+    "type": "change"
+  },
+  {
+    "card_id": "codex-cli-2025-08-12-5d9459",
+    "comparison": "",
+    "date": "2025-08-12",
+    "description": "Codex CLI — 0.21.0: https://github.com/openai/codex/pull/2200 send prompt cache key for better caching (should improve token efficiency!)",
+    "evidence": [
+      {
+        "quote": "https://github.com/openai/codex/pull/2200 send prompt cache key for better caching (should improve token efficiency!)",
+        "source_release": "https://github.com/openai/codex/releases/tag/rust-v0.21.0"
+      }
+    ],
+    "extractor_version": "fallback-v5",
+    "impact": "incremental",
+    "kind": "change",
+    "product": "codex-cli",
+    "product_name": "Codex CLI",
+    "slug": "https-github-com-openai-codex-pull-2200-send-prompt-cache-key-for-better-caching",
+    "source_release": "codex-cli-2025-08-12-rust-v0-21-0-github-239240731-76e29b83",
+    "source_type": "github_releases",
+    "theme": "context-window",
+    "theme_matches": [],
+    "theme_resolution": "manual-semantic-rule-v1",
+    "title": "https://github.com/openai/codex/pull/2200 send prompt cache key for better caching…",
+    "type": "change"
+  },
+  {
+    "card_id": "github-copilot-cli-2026-02-21-fec56e",
+    "comparison": "",
+    "date": "2026-02-21",
+    "description": "GitHub Copilot CLI — 0.0.414: Show permission elevation dialog when accepting a plan with autopilot to prevent auto-denied tool errors",
+    "evidence": [
+      {
+        "quote": "Show permission elevation dialog when accepting a plan with autopilot to prevent auto-denied tool errors",
+        "source_release": "https://github.com/github/copilot-cli/releases/tag/v0.0.414"
+      }
+    ],
+    "extractor_version": "fallback-v5",
+    "impact": "incremental",
+    "kind": "change",
+    "product": "github-copilot-cli",
+    "product_name": "GitHub Copilot CLI",
+    "slug": "show-permission-elevation-dialog-when-accepting-a-plan-with-autopilot-to-prevent",
+    "source_release": "github-copilot-cli-2026-02-21-v0-0-414-github-288928471-d3403112",
+    "source_type": "github_releases",
+    "theme": "safety-privacy",
+    "theme_matches": [],
+    "theme_resolution": "manual-semantic-rule-v2",
+    "title": "Show permission elevation dialog when accepting a plan with autopilot to prevent…",
+    "type": "change"
+  },
+  {
+    "ai_generated": true,
+    "card_id": "gemini-2024-05-23-6acdd0",
+    "comparison": "",
+    "confidence": "low",
+    "date": "2024-05-23",
+    "description": "Gemini — Gemini updates — 2024-05-23: What: Available today, the new Gemini Education and Gemini Education Premium add-ons give Google Workspace for Education customers access to 1.5 Pro - Google’s most capable AI model widely available today, with enterprise-grade data protections. Administrators can manage Gemini settings within the Google Workspace Admin Console. The Gemini Education add-ons are available and optimized in English in over 150 countries and territories",
+    "evidence": [
+      {
+        "quote": "What: Available today, the new Gemini Education and Gemini Education Premium add-ons give Google Workspace for Education customers access to 1.5 Pro - Google’s most capable AI model widely available today, with enterprise-grade data protections. Administrators can manage Gemini settings within the Google Workspace Admin Console. The Gemini Education add-ons are available and optimized in English in over 150 countries and territories",
+        "source_release": "https://gemini.google/us/release-notes/?hl=en"
+      },
+      {
+        "quote": "Why: With Gemini Education, education leaders, staff and students 18 years and older can save time, make learning more personal, inspire creativity and learn confidently in a private and secure environment. Gemini Education add-ons are covered under the Google Workspace for Education Terms of Service; your data is not reviewed by anyone, used to train AI models, or shared with other users or organizations.",
+        "source_release": "https://gemini.google/us/release-notes/?hl=en"
+      }
+    ],
+    "extractor_version": "fallback-v5",
+    "impact": "significant",
+    "kind": "launch",
+    "product": "gemini",
+    "product_name": "Gemini",
+    "slug": "enterprise-grade-data-protections-for-workspace-for-education-customers-is-now-a",
+    "source_release": "gemini-2024-05-23-2024-05-23-e7c92409",
+    "source_type": "gemini_changelog",
+    "theme": "enterprise-admin",
+    "title": "Enterprise-grade data protections for Workspace for Education customers is now…",
+    "type": "change"
+  },
+  {
+    "card_id": "gemini-cli-2025-12-09-5d2dcc",
+    "comparison": "",
+    "date": "2025-12-09",
+    "description": "Gemini CLI — Release v0.20.0: Add consent flag to Link command by @kevinjwang1 in https://github.com/google-gemini/gemini-cli/pull/13832",
+    "evidence": [
+      {
+        "quote": "Add consent flag to Link command by @kevinjwang1 in https://github.com/google-gemini/gemini-cli/pull/13832",
+        "source_release": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.20.0"
+      }
+    ],
+    "extractor_version": "fallback-v5",
+    "impact": "incremental",
+    "kind": "change",
+    "product": "gemini-cli",
+    "product_name": "Gemini CLI",
+    "slug": "add-consent-flag-to-link-command-by-kevinjwang1-in-https-github-com-google-gemin",
+    "source_release": "gemini-cli-2025-12-09-v0-20-0-github-268880631-841db492",
+    "source_type": "github_releases",
+    "theme": "safety-privacy",
+    "theme_matches": [],
+    "theme_resolution": "manual-semantic-rule-v2",
+    "title": "Add consent flag to Link command",
+    "type": "change"
+  },
+  {
+    "card_id": "midjourney-2024-12-16-127117",
+    "comparison": "",
+    "date": "2024-12-16",
+    "description": "Midjourney — Profiles and Moodboards: You can now have multiple personalization profiles",
+    "evidence": [
+      {
+        "quote": "You can now have multiple personalization profiles",
+        "source_release": "https://updates.midjourney.com/profiles-and-moodboards/"
+      },
+      {
+        "quote": "Setting up personalization is now much faster (up to 5x faster)",
+        "source_release": "https://updates.midjourney.com/profiles-and-moodboards/"
+      },
+      {
+        "quote": "You can now personalize models with moodboards of uploaded images",
+        "source_release": "https://updates.midjourney.com/profiles-and-moodboards/"
+      }
+    ],
+    "extractor_version": "fallback-v5",
+    "impact": "incremental",
+    "kind": "launch",
+    "product": "midjourney",
+    "product_name": "Midjourney",
+    "slug": "flagship-features",
+    "source_release": "midjourney-2024-12-16-https-updates-midjourney-com-profiles-and-moodboards-ababbfd3",
+    "source_type": "midjourney_changelog",
+    "theme": "memory",
+    "title": "Flagship features",
+    "type": "change"
+  },
+  {
+    "ai_generated": true,
+    "card_id": "claude-code-2026-02-28-506d57",
+    "comparison": "",
+    "confidence": "low",
+    "date": "2026-02-28",
+    "description": "Claude Code — v2.1.63: Improved `/model` command to show the currently active model in the slash command menu",
+    "evidence": [
+      {
+        "quote": "Improved `/model` command to show the currently active model in the slash command menu",
+        "source_release": "https://github.com/anthropics/claude-code/releases/tag/v2.1.63"
+      }
+    ],
+    "extractor_version": "fallback-v5",
+    "impact": "significant",
+    "kind": "change",
+    "product": "claude-code",
+    "product_name": "Claude Code",
+    "slug": "improved-model-command-to-show-the-currently-active-model-in-the-slash-command-m",
+    "source_release": "claude-code-2026-02-28-v2-1-63-github-291579549-8767ab9c",
+    "source_type": "github_releases",
+    "theme": "developer-workflow",
+    "theme_matches": [
+      {
+        "matched_terms": [
+          "menu"
+        ],
+        "score": 50,
+        "theme": "interface-experience"
+      },
+      {
+        "matched_terms": [
+          "model"
+        ],
+        "score": 50,
+        "theme": "model-support"
+      }
+    ],
+    "theme_resolution": "manual-semantic-rule-v1",
+    "title": "Improved `/model` command to show the currently active model in the slash command menu",
+    "type": "change"
+  },
+  {
+    "card_id": "openclaw-2026-11-05-d8b733",
+    "comparison": "",
+    "date": "2026-11-05",
+    "description": "OpenClaw — v2026.11.1: Allows authorized native commands to restore archived source sessions, and reports session sharing discovery failures.",
+    "evidence": [
+      {
+        "quote": "Allows authorized native commands to restore archived source sessions, and reports session sharing discovery failures.",
+        "source_release": "https://docs.openclaw.ai/releases/2026.11.1"
+      }
+    ],
+    "extractor_version": "fallback-v5",
+    "impact": "incremental",
+    "kind": "change",
+    "product": "openclaw",
+    "product_name": "OpenClaw",
+    "slug": "allows-authorized-native-commands-to-restore-archived-source-sessions-and-report",
+    "source_release": "openclaw-2026-11-05-v2026-11-1-7d3de823",
+    "source_type": "openclaw_changelog",
+    "theme": "collaboration",
+    "title": "Allows authorized native commands to restore archived source sessions, and reports…",
+    "type": "change"
+  },
+  {
+    "card_id": "heygen-2026-03-31-c9ade8",
+    "comparison": "",
+    "date": "2026-03-31",
+    "description": "HeyGen — Enhance any video to 4K quality: Choose between Standard (faster, fewer credits) and Precise (sharper results) upscaling engines",
+    "evidence": [
+      {
+        "quote": "Choose between Standard (faster, fewer credits) and Precise (sharper results) upscaling engines",
+        "source_release": "https://heygen.noticeable.news/publications/enhance-any-video-to-4k-quality"
+      }
+    ],
+    "extractor_version": "fallback-v5",
+    "impact": "incremental",
+    "kind": "change",
+    "product": "heygen",
+    "product_name": "HeyGen",
+    "slug": "choose-between-standard-faster-fewer-credits-and-precise-sharper-results-upscali",
+    "source_release": "heygen-2026-03-31-https-heygen-noticeable-news-publications-enhance-any-video-to-4-4a4556c2",
+    "source_type": "heygen_changelog",
+    "theme": "reliability-performance",
+    "title": "Choose between Standard (faster, fewer credits) and Precise (sharper results)…",
+    "type": "change"
+  },
+  {
+    "ai_generated": true,
+    "card_id": "granola-2025-07-24-6ce749",
+    "comparison": "",
+    "confidence": "low",
+    "date": "2025-07-24",
+    "description": "Granola — Edit your meeting notes just by asking: New for meeting notes: now you can tweak tone, change length or make precise edits, just by asking Granola.",
+    "evidence": [
+      {
+        "quote": "New for meeting notes: now you can tweak tone, change length or make precise edits, just by asking Granola.",
+        "source_release": "https://www.granola.ai/updates/edit-notes-just-by-asking"
+      }
+    ],
+    "extractor_version": "fallback-v5",
+    "impact": "significant",
+    "kind": "change",
+    "product": "granola",
+    "product_name": "Granola",
+    "slug": "new-for-meeting-notes-now-you-can-tweak-tone-change-length-or-make-precise-edits",
+    "source_release": "granola-2025-07-24-https-www-granola-ai-updates-edit-notes-just-by-asking-4ff5fa98",
+    "source_type": "granola_changelog",
+    "theme": "meeting-notes",
+    "title": "New for meeting notes",
+    "type": "change"
+  },
+  {
+    "card_id": "synthesia-2026-01-20-7f21f9",
+    "comparison": "",
+    "date": "2026-01-20",
+    "description": "Synthesia — Control access with folder sharing: Set default access on folders (view, comment, edit, or full) and share with specific people for clearer, safer collaboration.",
+    "evidence": [
+      {
+        "quote": "Set default access on folders (view, comment, edit, or full) and share with specific people for clearer, safer collaboration.",
+        "source_release": "https://www.synthesia.io/updates/control-access-with-folder-sharing"
+      }
+    ],
+    "extractor_version": "fallback-v5",
+    "impact": "incremental",
+    "kind": "change",
+    "product": "synthesia",
+    "product_name": "Synthesia",
+    "slug": "set-default-access-on-folders-view-comment-edit-or-full-and-share-with-specific",
+    "source_release": "synthesia-2026-01-20-https-www-synthesia-io-updates-control-access-with-folder-sharin-e592b497",
+    "source_type": "synthesia_changelog",
+    "theme": "collaboration",
+    "theme_matches": [],
+    "theme_resolution": "manual-semantic-rule-v2",
+    "title": "Control access with folder sharing",
+    "type": "change"
+  },
+  {
+    "card_id": "granola-2025-05-14-993bda",
+    "comparison": "",
+    "date": "2025-05-14",
+    "description": "Granola — Granola 2.0: A second brain for your team: Introducing the next chapter for Granola: bringing all your team's conversations into one place, and unlocking them with AI",
+    "evidence": [
+      {
+        "quote": "Introducing the next chapter for Granola: bringing all your team's conversations into one place, and unlocking them with AI",
+        "source_release": "https://www.granola.ai/blog/two-dot-zero"
+      }
+    ],
+    "extractor_version": "fallback-v5",
+    "impact": "incremental",
+    "kind": "launch",
+    "product": "granola",
+    "product_name": "Granola",
+    "slug": "introducing-the-next-chapter-for-granola-bringing-all-your-team-s-conversations",
+    "source_release": "granola-2025-05-14-https-www-granola-ai-blog-two-dot-zero-dbd83a53",
+    "source_type": "granola_changelog",
+    "theme": "collaboration",
+    "title": "Granola 2.0: A second brain for your team",
+    "type": "change"
+  },
+  {
+    "card_id": "recraft-2025-05-22-8f9701",
+    "comparison": "",
+    "date": "2025-05-22",
+    "description": "Recraft — New external models: Imagen 4 and Imagen 4 Ultra: Imagen 4: 2 credits",
+    "evidence": [
+      {
+        "quote": "Imagen 4: 2 credits",
+        "source_release": "https://feedback.recraft.ai/changelog/new-external-models-imagen-4-and-imagen-4-ultra"
+      },
+      {
+        "quote": "Imagen 4 Ultra: 3 credits",
+        "source_release": "https://feedback.recraft.ai/changelog/new-external-models-imagen-4-and-imagen-4-ultra"
+      }
+    ],
+    "extractor_version": "fallback-v5",
+    "impact": "incremental",
+    "kind": "pricing",
+    "product": "recraft",
+    "product_name": "Recraft",
+    "slug": "cost-per-generation",
+    "source_release": "recraft-2025-05-22-68af3b9ba7b915972d10e177-0fe76fce",
+    "source_type": "canny_changelog",
+    "theme": "pricing-model",
+    "theme_matches": [],
+    "theme_resolution": "manual-semantic-rule-v1",
+    "title": "Cost per generation",
+    "type": "change"
+  },
+  {
+    "card_id": "open-webui-2025-08-21-70f4c1",
+    "comparison": "",
+    "date": "2025-08-21",
+    "description": "Open WebUI — v0.6.23: > **Looking for an [Enterprise Plan](https://docs.openwebui.com/enterprise)?** – **[Speak with Our Sales Team Today!](mailto:sales@openwebui.com)**",
+    "evidence": [
+      {
+        "quote": "> **Looking for an [Enterprise Plan](https://docs.openwebui.com/enterprise)?** – **[Speak with Our Sales Team Today!](mailto:sales@openwebui.com)**",
+        "source_release": "https://github.com/open-webui/open-webui/releases/tag/v0.6.23"
+      }
+    ],
+    "extractor_version": "fallback-v5",
+    "impact": "incremental",
+    "kind": "change",
+    "product": "open-webui",
+    "product_name": "Open WebUI",
+    "slug": "looking-for-an-enterprise-plan-https-docs-openwebui-com-enterprise-speak-with-ou",
+    "source_release": "open-webui-2025-08-21-v0-6-23-github-241603918-5e4a7f46",
+    "source_type": "github_releases",
+    "theme": "enterprise-admin",
+    "theme_matches": [
+      {
+        "matched_terms": [
+          "team"
+        ],
+        "score": 50,
+        "theme": "collaboration"
+      },
+      {
+        "matched_terms": [
+          "enterprise"
+        ],
+        "score": 50,
+        "theme": "enterprise-admin"
+      }
+    ],
+    "theme_resolution": "manual-semantic-rule-v1",
+    "title": "> **Looking for an [Enterprise Plan](https://docs.openwebui.com/enterprise)?**",
+    "type": "change"
+  },
+  {
+    "ai_generated": true,
+    "card_id": "cline-2026-10-26-3b664d",
+    "comparison": "",
+    "confidence": "low",
+    "date": "2026-10-26",
+    "description": "Cline — v4.1.26: Starting or resuming a cloud sandbox shows a progress card with the repo, branch and steps (start sandbox, clone repository, start agent). It collapses once the agent starts.",
+    "evidence": [
+      {
+        "quote": "Starting or resuming a cloud sandbox shows a progress card with the repo, branch and steps (start sandbox, clone repository, start agent). It collapses once the agent starts.",
+        "source_release": "https://github.com/cline/cline/releases/tag/v4.1.26"
+      }
+    ],
+    "extractor_version": "fallback-v5",
+    "impact": "paradigm-shift",
+    "kind": "change",
+    "product": "cline",
+    "product_name": "Cline",
+    "slug": "starting-or-resuming-a-cloud-sandbox-shows-a-progress-card-with-the-repo-branch",
+    "source_release": "cline-2026-10-26-v4-1-26-github-424033561-1dc8e551",
+    "source_type": "github_releases",
+    "theme": "safety-privacy",
+    "theme_matches": [],
+    "theme_resolution": "manual-semantic-rule-v2",
+    "title": "Starting or resuming a cloud sandbox shows a progress card with the repo, branch…",
+    "type": "change"
+  },
+  {
+    "card_id": "openhands-2025-11-05-f31376",
+    "comparison": "",
+    "date": "2025-11-05",
+    "description": "OpenHands — 0.61.0 - 2025-11-05: Made terminal tab read-only by @amanape in https://github.com/OpenHands/OpenHands/pull/11546",
+    "evidence": [
+      {
+        "quote": "Made terminal tab read-only by @amanape in https://github.com/OpenHands/OpenHands/pull/11546",
+        "source_release": "https://github.com/OpenHands/OpenHands/releases/tag/0.61.0"
+      }
+    ],
+    "extractor_version": "fallback-v5",
+    "impact": "incremental",
+    "kind": "change",
+    "product": "openhands",
+    "product_name": "OpenHands",
+    "slug": "made-terminal-tab-read-only-by-amanape-in-https-github-com-openhands-openhands-p",
+    "source_release": "openhands-2025-11-05-0-61-0-github-260040608-a8779d3b",
+    "source_type": "github_releases",
+    "theme": "developer-workflow",
+    "theme_matches": [
+      {
+        "matched_terms": [
+          "terminal"
+        ],
+        "score": 50,
+        "theme": "developer-workflow"
+      },
+      {
+        "matched_terms": [
+          "tab"
+        ],
+        "score": 50,
+        "theme": "editor-experience"
+      }
+    ],
+    "theme_resolution": "manual-semantic-rule-v1",
+    "title": "Made terminal tab read-only",
+    "type": "change"
+  },
+  {
+    "ai_generated": true,
+    "card_id": "lm-studio-2025-12-12-a66e88",
+    "comparison": "",
+    "confidence": "low",
+    "date": "2025-12-12",
+    "description": "LM Studio — LM Studio 0.3.35: [MLX] Support for Devstral-2 and GLM-4.6V",
+    "evidence": [
+      {
+        "quote": "[MLX] Support for Devstral-2 and GLM-4.6V",
+        "source_release": "https://lmstudio.ai/changelog/lmstudio/lmstudio-v0.3.35"
+      }
+    ],
+    "extractor_version": "fallback-v5",
+    "impact": "significant",
+    "kind": "change",
+    "product": "lm-studio",
+    "product_name": "LM Studio",
+    "slug": "mlx-support-for-devstral-2-and-glm-4-6v",
+    "source_release": "lm-studio-2025-12-12-0-3-35-206f2829",
+    "source_type": "lmstudio_changelog",
+    "theme": "uncategorized",
+    "theme_matches": [],
+    "theme_review_reason": "no_match",
+    "theme_suggestion": "mlx-support-for",
+    "title": "[MLX] Support for Devstral-2 and GLM-4.6V",
+    "type": "change"
+  },
+  {
+    "card_id": "openhands-2025-09-02-201a46",
+    "comparison": "",
+    "date": "2025-09-02",
+    "description": "OpenHands — 0.55.0: Added LLM risk analyzer by @xingyaoww in https://github.com/All-Hands-AI/OpenHands/pull/9349",
+    "evidence": [
+      {
+        "quote": "Added LLM risk analyzer by @xingyaoww in https://github.com/All-Hands-AI/OpenHands/pull/9349",
+        "source_release": "https://github.com/OpenHands/OpenHands/releases/tag/0.55.0"
+      }
+    ],
+    "extractor_version": "fallback-v5",
+    "impact": "incremental",
+    "kind": "change",
+    "product": "openhands",
+    "product_name": "OpenHands",
+    "slug": "added-llm-risk-analyzer-by-xingyaoww-in-https-github-com-all-hands-ai-openhands",
+    "source_release": "openhands-2025-09-02-0-55-0-github-244207227-058913b0",
+    "source_type": "github_releases",
+    "theme": "model-support",
+    "title": "Added LLM risk analyzer",
+    "type": "change"
+  },
+  {
+    "card_id": "notion-2023-02-09-1beed8",
+    "comparison": "",
+    "date": "2023-02-09",
+    "description": "Notion — Notion 2.20, now with page and workspace analytics: Is your idea resonating with your audience? Now you can see how many people are engaging with a page—with views, viewers, and editor information shown right in the sidebar. Use it next time you share a product spec or publish a blog post.",
+    "evidence": [
+      {
+        "quote": "Is your idea resonating with your audience? Now you can see how many people are engaging with a page—with views, viewers, and editor information shown right in the sidebar. Use it next time you share a product spec or publish a blog post.",
+        "source_release": "https://www.notion.com/releases/2023-02-09"
+      }
+    ],
+    "extractor_version": "fallback-v5",
+    "impact": "incremental",
+    "kind": "launch",
+    "product": "notion",
+    "product_name": "Notion",
+    "slug": "page-analytics",
+    "source_release": "notion-2023-02-09-https-www-notion-com-releases-2023-02-09-cab04881",
+    "source_type": "notion_changelog",
+    "theme": "interface-experience",
+    "theme_matches": [
+      {
+        "matched_terms": [
+          "editor"
+        ],
+        "score": 50,
+        "theme": "editor-experience"
+      },
+      {
+        "matched_terms": [
+          "sidebar"
+        ],
+        "score": 50,
+        "theme": "interface-experience"
+      }
+    ],
+    "theme_resolution": "manual-semantic-rule-v1",
+    "title": "Page Analytics",
+    "type": "change"
+  },
+  {
+    "card_id": "opencode-2026-04-19-9807e8",
+    "comparison": "",
+    "date": "2026-04-19",
+    "description": "OpenCode — v1.14.18 + 1: Core Fix GitHub Copilot Anthropic Haiku requests by disabling unsupported tool streaming.",
+    "evidence": [
+      {
+        "quote": "Core Fix GitHub Copilot Anthropic Haiku requests by disabling unsupported tool streaming.",
+        "source_release": "https://opencode.ai/changelog/v1.14.18"
+      }
+    ],
+    "extractor_version": "fallback-v5",
+    "impact": "incremental",
+    "kind": "change",
+    "product": "opencode",
+    "product_name": "OpenCode",
+    "slug": "core-fix-github-copilot-anthropic-haiku-requests-by-disabling-unsupported-tool-s",
+    "source_release": "opencode-2026-04-19-v1-14-18-ba7bad5b",
+    "source_type": "opencode_changelog",
+    "theme": "editor-experience",
+    "theme_matches": [],
+    "theme_resolution": "manual-semantic-rule-v1",
+    "title": "Core Fix GitHub Copilot Anthropic Haiku requests by disabling unsupported tool streaming",
+    "type": "change"
+  },
+  {
+    "card_id": "elevenlabs-2026-07-06-932d4a",
+    "comparison": "",
+    "date": "2026-07-06",
+    "description": "ElevenLabs — ElevenLabs updates — 2026-07-06: **Professional voice slot tracking**: Subscription-style models add optional `professional_voice_slots_used_in_workspace` alongside clarified group-wide `professional_voice_slots_used` for consolidated billing visibility.",
+    "evidence": [
+      {
+        "quote": "**Professional voice slot tracking**: Subscription-style models add optional `professional_voice_slots_used_in_workspace` alongside clarified group-wide `professional_voice_slots_used` for consolidated billing visibility.",
+        "source_release": "https://elevenlabs.io/docs/changelog/2026/7/6"
+      }
+    ],
+    "extractor_version": "fallback-v5",
+    "impact": "incremental",
+    "kind": "pricing",
+    "product": "elevenlabs",
+    "product_name": "ElevenLabs",
+    "slug": "workspaces",
+    "source_release": "elevenlabs-2026-07-06-2026-07-06-2f81327c",
+    "source_type": "elevenlabs_changelog",
+    "theme": "pricing-model",
+    "theme_matches": [
+      {
+        "matched_terms": [
+          "voice"
+        ],
+        "score": 110,
+        "theme": "voice"
+      },
+      {
+        "matched_terms": [
+          "billing",
+          "subscription"
+        ],
+        "score": 100,
+        "theme": "pricing-model"
+      },
+      {
+        "matched_terms": [
+          "models"
+        ],
+        "score": 50,
+        "theme": "model-support"
+      }
+    ],
+    "theme_resolution": "manual-semantic-rule-v1",
+    "title": "Workspaces",
+    "type": "change"
+  },
+  {
+    "card_id": "codex-cli-2026-10-01-f6f90b",
+    "comparison": "",
+    "date": "2026-10-01",
+    "description": "Codex CLI — 0.160.0: #49073 Surface realtime voice catalog failures in the TUI @etraut-openai",
+    "evidence": [
+      {
+        "quote": "#49073 Surface realtime voice catalog failures in the TUI @etraut-openai",
+        "source_release": "https://github.com/openai/codex/releases/tag/rust-v0.160.0"
+      }
+    ],
+    "extractor_version": "fallback-v5",
+    "impact": "incremental",
+    "kind": "change",
+    "product": "codex-cli",
+    "product_name": "Codex CLI",
+    "slug": "49073-surface-realtime-voice-catalog-failures-in-the-tui-etraut-openai",
+    "source_release": "codex-cli-2026-10-01-rust-v0-160-0-github-401312540-620e0269",
+    "source_type": "github_releases",
+    "theme": "voice",
+    "title": "#49073 Surface realtime voice catalog failures in the TUI @etraut-openai",
+    "type": "change"
+  },
+  {
+    "card_id": "lm-studio-2025-02-18-d46549",
+    "comparison": "",
+    "date": "2025-02-18",
+    "description": "LM Studio — LM Studio 0.3.10: Speculative Decoding is a technique that can speed up token generation by up to 1.5x-3x in some cases.",
+    "evidence": [
+      {
+        "quote": "Speculative Decoding is a technique that can speed up token generation by up to 1.5x-3x in some cases.",
+        "source_release": "https://lmstudio.ai/changelog/lmstudio/lmstudio-v0.3.10"
+      }
+    ],
+    "extractor_version": "fallback-v5",
+    "impact": "incremental",
+    "kind": "change",
+    "product": "lm-studio",
+    "product_name": "LM Studio",
+    "slug": "speculative-decoding-is-a-technique-that-can-speed-up-token-generation-by-up-to",
+    "source_release": "lm-studio-2025-02-18-0-3-10-4e03c834",
+    "source_type": "lmstudio_changelog",
+    "theme": "reliability-performance",
+    "title": "Speculative Decoding is a technique that can speed up token generation by up…",
+    "type": "change"
+  },
+  {
+    "ai_generated": true,
+    "card_id": "lm-studio-2025-02-18-0beb95",
+    "comparison": "",
+    "confidence": "low",
+    "date": "2025-02-18",
+    "description": "LM Studio — LM Studio 0.3.10: New: Runtime (cmd/ctrl + shift + R) page UI",
+    "evidence": [
+      {
+        "quote": "New: Runtime (cmd/ctrl + shift + R) page UI",
+        "source_release": "https://lmstudio.ai/changelog/lmstudio/lmstudio-v0.3.10"
+      }
+    ],
+    "extractor_version": "fallback-v5",
+    "impact": "significant",
+    "kind": "change",
+    "product": "lm-studio",
+    "product_name": "LM Studio",
+    "slug": "new-runtime-cmd-ctrl-shift-r-page-ui",
+    "source_release": "lm-studio-2025-02-18-0-3-10-4e03c834",
+    "source_type": "lmstudio_changelog",
+    "theme": "uncategorized",
+    "theme_matches": [],
+    "theme_review_reason": "no_match",
+    "theme_suggestion": "runtime-cmd",
+    "title": "New: Runtime (cmd/ctrl + shift + R) page UI",
+    "type": "change"
+  },
+  {
+    "ai_generated": true,
+    "card_id": "notion-2020-02-13-e0339b",
+    "comparison": "",
+    "confidence": "low",
+    "date": "2020-02-13",
+    "description": "Notion — February 13, 2020: Brand new sign-up experience 📋 A much better first-time onboarding flow for folks signing up for a new account. Workspace settings and templates are custom tailored depending on who you're using Notion with, and what you're using Notion for.",
+    "evidence": [
+      {
+        "quote": "Brand new sign-up experience 📋 A much better first-time onboarding flow for folks signing up for a new account. Workspace settings and templates are custom tailored depending on who you're using Notion with, and what you're using Notion for.",
+        "source_release": "https://www.notion.com/releases/2020-02-13"
+      }
+    ],
+    "extractor_version": "fallback-v5",
+    "impact": "significant",
+    "kind": "change",
+    "product": "notion",
+    "product_name": "Notion",
+    "slug": "brand-new-sign-up-experience-a-much-better-first-time-onboarding-flow-for-folks",
+    "source_release": "notion-2020-02-13-https-www-notion-com-releases-2020-02-13-8e2f2161",
+    "source_type": "notion_changelog",
+    "theme": "interface-experience",
+    "theme_matches": [],
+    "theme_resolution": "manual-semantic-rule-v1",
+    "title": "Brand new sign-up experience 📋 A much better first-time onboarding flow for folks…",
+    "type": "change"
+  },
+  {
+    "ai_generated": true,
+    "card_id": "codex-cli-2026-10-27-4a08f0",
+    "comparison": "",
+    "confidence": "low",
+    "date": "2026-10-27",
+    "description": "Codex CLI — 0.165.0: Added a repository filter to the session picker and directory grouping to the agent command center, making it easier to navigate sessions across linked worktrees. (#56308)",
+    "evidence": [
+      {
+        "quote": "Added a repository filter to the session picker and directory grouping to the agent command center, making it easier to navigate sessions across linked worktrees. (#56308)",
+        "source_release": "https://github.com/openai/codex/releases/tag/rust-v0.165.0"
+      }
+    ],
+    "extractor_version": "fallback-v5",
+    "impact": "paradigm-shift",
+    "kind": "change",
+    "product": "codex-cli",
+    "product_name": "Codex CLI",
+    "slug": "added-a-repository-filter-to-the-session-picker-and-directory-grouping-to-the-ag",
+    "source_release": "codex-cli-2026-10-27-rust-v0-165-0-github-425927431-1fa685eb",
+    "source_type": "github_releases",
+    "theme": "interface-experience",
+    "theme_matches": [
+      {
+        "matched_terms": [
+          "agent"
+        ],
+        "score": 50,
+        "theme": "agent-mode"
+      },
+      {
+        "matched_terms": [
+          "picker"
+        ],
+        "score": 50,
+        "theme": "interface-experience"
+      }
+    ],
+    "theme_resolution": "manual-semantic-rule-v1",
+    "title": "Added a repository filter to the session picker and directory grouping to the agent…",
+    "type": "change"
+  },
+  {
+    "card_id": "descript-2026-02-10-aa152c",
+    "comparison": "",
+    "date": "2026-02-10",
+    "description": "Descript — Release roundup—February 10th, 2026: It has been awhile. Thank you so much for all of the feedback you gave in response to [Laura’s letter](https://www.reddit.com/r/Descript/comments/1q7nm44/a_letter_from_ceo_laura_burkhauserhows_descript/). You can expect to see ideas taken directly from user suggestions throughout the year - including quite a few below! (Resizable sidebar, British English, better avatars.) Here’s what’s changed since we last posted.",
+    "evidence": [
+      {
+        "quote": "It has been awhile. Thank you so much for all of the feedback you gave in response to [Laura’s letter](https://www.reddit.com/r/Descript/comments/1q7nm44/a_letter_from_ceo_laura_burkhauserhows_descript/). You can expect to see ideas taken directly from user suggestions throughout the year - including quite a few below! (Resizable sidebar, British English, better avatars.) Here’s what’s changed since we last posted.",
+        "source_release": "https://feedback.descript.com/changelog/release-roundupfebruary-10th-2026"
+      }
+    ],
+    "extractor_version": "fallback-v5",
+    "impact": "incremental",
+    "kind": "change",
+    "product": "descript",
+    "product_name": "Descript",
+    "slug": "it-has-been-awhile-thank-you-so-much-for-all-of-the-feedback-you-gave-in-respons",
+    "source_release": "descript-2026-02-10-698b53cfff8de99c84c132f7-0801d6da",
+    "source_type": "canny_changelog",
+    "theme": "interface-experience",
+    "title": "It has been awhile",
+    "type": "change"
+  },
+  {
+    "ai_generated": true,
+    "card_id": "runway-2026-07-21-b49513",
+    "comparison": "",
+    "confidence": "low",
+    "date": "2026-07-21",
+    "description": "Runway — Seedance 2.0 Mini and Fast: Two new lightweight Seedance 2.0 tiers are now available through Runway MCP. Seedance 2.0 Fast delivers quick 480p/720p turnaround with full text-to-video, image-to-video, audio, and keyframe support, while Seedance 2.0 Mini offers the cheapest and fastest option for rapid iteration, free in explore mode.",
+    "evidence": [
+      {
+        "quote": "Two new lightweight Seedance 2.0 tiers are now available through Runway MCP. Seedance 2.0 Fast delivers quick 480p/720p turnaround with full text-to-video, image-to-video, audio, and keyframe support, while Seedance 2.0 Mini offers the cheapest and fastest option for rapid iteration, free in explore mode.",
+        "source_release": "https://runway.com/changelog"
+      }
+    ],
+    "extractor_version": "fallback-v5",
+    "impact": "significant",
+    "kind": "launch",
+    "product": "runway",
+    "product_name": "Runway",
+    "slug": "two-new-lightweight-seedance-2-0-tiers-are-now-available-through-runway-mcp-seed",
+    "source_release": "runway-2026-07-21-2026-07-21-seedance-2-0-mini-and-fast-eefaf8bc",
+    "source_type": "runway_changelog",
+    "theme": "video-generation",
+    "theme_matches": [
+      {
+        "matched_terms": [
+          "image to video",
+          "text to video"
+        ],
+        "score": 140,
+        "theme": "video-generation"
+      },
+      {
+        "matched_terms": [
+          "mcp"
+        ],
+        "score": 50,
+        "theme": "apps-integrations"
+      },
+      {
+        "matched_terms": [
+          "audio"
+        ],
+        "score": 50,
+        "theme": "voice"
+      }
+    ],
+    "theme_resolution": "manual-semantic-rule-v2",
+    "title": "Seedance 2.0 Mini and Fast",
+    "type": "change"
+  },
+  {
+    "ai_generated": true,
+    "card_id": "gamma-2026-05-15-1fde70",
+    "comparison": "",
+    "confidence": "low",
+    "date": "2026-05-15",
+    "description": "Gamma — What's New in Gamma | May 15: Imagine just got a whole lot smarter. Chat your way from blank-page uncertainty to a finished visual without ever leaving the conversation. Brainstorm ideas back and forth with the agent, generate images from a simple prompt, and edit anything on your canvas using natural language. Your entire canvas is now in view, so the agent can see, reason about, and refine everything you're working on.",
+    "evidence": [
+      {
+        "quote": "Imagine just got a whole lot smarter. Chat your way from blank-page uncertainty to a finished visual without ever leaving the conversation. Brainstorm ideas back and forth with the agent, generate images from a simple prompt, and edit anything on your canvas using natural language. Your entire canvas is now in view, so the agent can see, reason about, and refine everything you're working on.",
+        "source_release": "https://ideas.gamma.app/changelog/whats-new-in-gamma-may-15"
+      }
+    ],
+    "extractor_version": "fallback-v5",
+    "impact": "paradigm-shift",
+    "kind": "launch",
+    "product": "gamma",
+    "product_name": "Gamma",
+    "slug": "brainstorm-generate-and-edit-images-in-chat",
+    "source_release": "gamma-2026-05-15-6a07a2d3b4c145e648b34b1b-8b82c948",
+    "source_type": "gamma_changelog",
+    "theme": "image-generation",
+    "theme_matches": [
+      {
+        "matched_terms": [
+          "generate images"
+        ],
+        "score": 60,
+        "theme": "image-generation"
+      },
+      {
+        "matched_terms": [
+          "agent"
+        ],
+        "score": 50,
+        "theme": "agent-mode"
+      },
+      {
+        "matched_terms": [
+          "canvas"
+        ],
+        "score": 50,
+        "theme": "file-data"
+      }
+    ],
+    "theme_resolution": "manual-semantic-rule-v1",
+    "title": "Brainstorm, generate, and edit images in chat",
+    "type": "change"
+  },
+  {
+    "card_id": "gamma-2025-04-16-e6cb5f",
+    "comparison": "",
+    "date": "2025-04-16",
+    "description": "Gamma — Now available for Pro users: card headers & footers!: **Card numbers** for easier navigation in PDFs or decks",
+    "evidence": [
+      {
+        "quote": "**Card numbers** for easier navigation in PDFs or decks",
+        "source_release": "https://ideas.gamma.app/changelog/now-available-for-pro-users-card-headers-footers"
+      }
+    ],
+    "extractor_version": "fallback-v5",
+    "impact": "incremental",
+    "kind": "change",
+    "product": "gamma",
+    "product_name": "Gamma",
+    "slug": "card-numbers-for-easier-navigation-in-pdfs-or-decks",
+    "source_release": "gamma-2025-04-16-67f6ac04e794198f0f9b0893-c9980f64",
+    "source_type": "gamma_changelog",
+    "theme": "interface-experience",
+    "title": "**Card numbers** for easier navigation in PDFs or decks",
+    "type": "change"
+  },
+  {
+    "ai_generated": true,
+    "card_id": "raycast-2026-04-07-cd8052",
+    "comparison": "",
+    "confidence": "low",
+    "date": "2026-04-07",
+    "description": "Raycast — Raycast ios 1.2.10: Calculator : New Calculator command",
+    "evidence": [
+      {
+        "quote": "Calculator : New Calculator command",
+        "source_release": "https://www.raycast.com/changelog/ios/1-2-10"
+      }
+    ],
+    "extractor_version": "fallback-v5",
+    "impact": "significant",
+    "kind": "change",
+    "product": "raycast",
+    "product_name": "Raycast",
+    "slug": "calculator-new-calculator-command",
+    "source_release": "raycast-2026-04-07-ios-1-2-10-daaf4f2f",
+    "source_type": "raycast_changelog",
+    "theme": "developer-workflow",
+    "theme_matches": [],
+    "theme_resolution": "manual-semantic-rule-v1",
+    "title": "Calculator : New Calculator command",
+    "type": "change"
+  },
+  {
+    "ai_generated": true,
+    "card_id": "ollama-2025-08-05-ddb149",
+    "comparison": "",
+    "confidence": "low",
+    "date": "2025-08-05",
+    "description": "Ollama — v0.11.0: **Agentic capabilities:** Use the models’ native capabilities for function calling, web browsing (Ollama is providing a built-in web search that can be optionally enabled to augment the model with the latest information), python tool calls, and structured outputs.",
+    "evidence": [
+      {
+        "quote": "**Agentic capabilities:** Use the models’ native capabilities for function calling, web browsing (Ollama is providing a built-in web search that can be optionally enabled to augment the model with the latest information), python tool calls, and structured outputs.",
+        "source_release": "https://github.com/ollama/ollama/releases/tag/v0.11.0"
+      }
+    ],
+    "extractor_version": "fallback-v5",
+    "impact": "significant",
+    "kind": "change",
+    "product": "ollama",
+    "product_name": "Ollama",
+    "slug": "agentic-capabilities-use-the-models-native-capabilities-for-function-calling-web",
+    "source_release": "ollama-2025-08-05-v0-11-0-github-237715736-1e21e755",
+    "source_type": "github_releases",
+    "theme": "search-browsing",
+    "theme_matches": [
+      {
+        "matched_terms": [
+          "browsing",
+          "web search"
+        ],
+        "score": 110,
+        "theme": "search-browsing"
+      },
+      {
+        "matched_terms": [
+          "model",
+          "models"
+        ],
+        "score": 100,
+        "theme": "model-support"
+      },
+      {
+        "matched_terms": [
+          "agentic"
+        ],
+        "score": 50,
+        "theme": "agent-mode"
+      }
+    ],
+    "theme_resolution": "manual-semantic-rule-v1",
+    "title": "**Agentic capabilities:** Use the models’ native capabilities for function calling…",
+    "type": "change"
+  },
+  {
+    "ai_generated": true,
+    "card_id": "devin-2026-09-11-220737",
+    "comparison": "",
+    "confidence": "low",
+    "date": "2026-09-11",
+    "description": "Devin — Devin updates — 2026-09-11: Connect PagerDuty to Devin to trigger automations on incident events (triggered, acknowledged, resolved, and updated) and to let Devin act as an oncall responder that triages PagerDuty incidents and posts its investigation as incident notes.",
+    "evidence": [
+      {
+        "quote": "Connect PagerDuty to Devin to trigger automations on incident events (triggered, acknowledged, resolved, and updated) and to let Devin act as an oncall responder that triages PagerDuty incidents and posts its investigation as incident notes.",
+        "source_release": "https://docs.devin.ai/release-notes/2026"
+      }
+    ],
+    "extractor_version": "fallback-v5",
+    "impact": "significant",
+    "kind": "launch",
+    "product": "devin",
+    "product_name": "Devin",
+    "slug": "pagerduty-integration-for-oncall-and-automations",
+    "source_release": "devin-2026-09-11-2026-09-11-fe1ab3d8",
+    "source_type": "devin_changelog",
+    "theme": "automation-scheduling",
+    "theme_matches": [
+      {
+        "matched_terms": [
+          "integration"
+        ],
+        "score": 50,
+        "theme": "apps-integrations"
+      },
+      {
+        "matched_terms": [
+          "automations"
+        ],
+        "score": 50,
+        "theme": "automation-scheduling"
+      }
+    ],
+    "theme_resolution": "manual-semantic-rule-v1",
+    "title": "PagerDuty Integration for Oncall and Automations",
+    "type": "change"
+  },
+  {
+    "card_id": "superwhisper-2023-10-11-4afaf8",
+    "comparison": "",
+    "date": "2023-10-11",
+    "description": "Superwhisper — Superwhisper macOS 1.15.0: Realtime audio soundwave visualization",
+    "evidence": [
+      {
+        "quote": "Realtime audio soundwave visualization",
+        "source_release": "https://superwhisper.com/changelog?platform=macos"
+      }
+    ],
+    "extractor_version": "fallback-v5",
+    "impact": "incremental",
+    "kind": "change",
+    "product": "superwhisper",
+    "product_name": "Superwhisper",
+    "slug": "realtime-audio-soundwave-visualization",
+    "source_release": "superwhisper-2023-10-11-macos-1-15-0-13a512fb",
+    "source_type": "superwhisper_changelog",
+    "theme": "voice",
+    "title": "Realtime audio soundwave visualization",
+    "type": "change"
+  },
+  {
+    "ai_generated": true,
+    "card_id": "lm-studio-2025-07-22-b978a2",
+    "comparison": "",
+    "confidence": "low",
+    "date": "2025-07-22",
+    "description": "LM Studio — LM Studio 0.3.19: Added \"Think\" toggle button into chat input for models that support turning thinking on/off (e.g. Qwen3, Magistral)",
+    "evidence": [
+      {
+        "quote": "Added \"Think\" toggle button into chat input for models that support turning thinking on/off (e.g. Qwen3, Magistral)",
+        "source_release": "https://lmstudio.ai/changelog/lmstudio/lmstudio-v0.3.19"
+      }
+    ],
+    "extractor_version": "fallback-v5",
+    "impact": "significant",
+    "kind": "change",
+    "product": "lm-studio",
+    "product_name": "LM Studio",
+    "slug": "added-think-toggle-button-into-chat-input-for-models-that-support-turning-thinki",
+    "source_release": "lm-studio-2025-07-22-0-3-19-abfc2ca4",
+    "source_type": "lmstudio_changelog",
+    "theme": "model-support",
+    "title": "Added \"Think\" toggle button into chat input for models that support turning thinking…",
+    "type": "change"
+  },
+  {
+    "ai_generated": true,
+    "card_id": "replit-2025-05-30-855756",
+    "comparison": "",
+    "confidence": "low",
+    "date": "2025-05-30",
+    "description": "Replit — Replit updates — 2025-05-30: Enterprise user onboarding just got significantly easier with improved SCIM account provisioning flow. New users are automatically set up without manual steps, creating a frictionless experience for enterprise Teams growing on Replit.",
+    "evidence": [
+      {
+        "quote": "Enterprise user onboarding just got significantly easier with improved SCIM account provisioning flow. New users are automatically set up without manual steps, creating a frictionless experience for enterprise Teams growing on Replit.",
+        "source_release": "https://docs.replit.com/updates/2025/05/30/changelog"
+      }
+    ],
+    "extractor_version": "fallback-v5",
+    "impact": "significant",
+    "kind": "launch",
+    "product": "replit",
+    "product_name": "Replit",
+    "slug": "scim-provisioning-streamlined",
+    "source_release": "replit-2025-05-30-2025-05-30-a19846cf",
+    "source_type": "replit_changelog",
+    "theme": "enterprise-admin",
+    "theme_matches": [
+      {
+        "matched_terms": [
+          "teams"
+        ],
+        "score": 50,
+        "theme": "collaboration"
+      },
+      {
+        "matched_terms": [
+          "enterprise"
+        ],
+        "score": 50,
+        "theme": "enterprise-admin"
+      }
+    ],
+    "theme_resolution": "manual-semantic-rule-v1",
+    "title": "SCIM provisioning streamlined",
+    "type": "change"
+  },
+  {
+    "card_id": "midjourney-2024-10-23-dd109e",
+    "comparison": "",
+    "date": "2024-10-23",
+    "description": "Midjourney — External Image Editor: lets you upload images from your computer and then expand, crop, repaint, add, or modify things in the scene.",
+    "evidence": [
+      {
+        "quote": "lets you upload images from your computer and then expand, crop, repaint, add, or modify things in the scene.",
+        "source_release": "https://updates.midjourney.com/external-image-editor/"
+      },
+      {
+        "quote": "We’re also releasing an ‘ image retexturing mode ’ that estimates the shape of the scene and then ‘retextures it’ so that all of the lighting, materials, and surfaces are different.",
+        "source_release": "https://updates.midjourney.com/external-image-editor/"
+      },
+      {
+        "quote": "All image editing actions can be controlled via text prompting and region selection. The editor is compatible with model personalization, style references, character references, and image prompting.",
+        "source_release": "https://updates.midjourney.com/external-image-editor/"
+      },
+      {
+        "quote": "Along with these features, we’re testing a more nuanced and intelligent V2 AI moderator. This moderator holistically examines your prompts, images, painting masks, and output images. We think this may be the most intelligent AI moderator ever, and we hope some aspects of it make it out to our regular generation pipelines in the future so we can reduce false positives and give people more freedom than ever.",
+        "source_release": "https://updates.midjourney.com/external-image-editor/"
+      },
+      {
+        "quote": "All of these things are very new, and we want to give the community and human moderation staff time to ease into it gently, so for this first release phase, we’re opening up these features to the following community groups :",
+        "source_release": "https://updates.midjourney.com/external-image-editor/"
+      },
+      {
+        "quote": "People who have generated at least 10,000 images",
+        "source_release": "https://updates.midjourney.com/external-image-editor/"
+      },
+      {
+        "quote": "People with yearly memberships",
+        "source_release": "https://updates.midjourney.com/external-image-editor/"
+      },
+      {
+        "quote": "People who have been monthly subscribers for the past 12 months (we tried to be more nuanced, but it’s complicated with the database, sorry!)",
+        "source_release": "https://updates.midjourney.com/external-image-editor/"
+      }
+    ],
+    "extractor_version": "fallback-v5",
+    "impact": "incremental",
+    "kind": "launch",
+    "product": "midjourney",
+    "product_name": "Midjourney",
+    "slug": "the-image-editor",
+    "source_release": "midjourney-2024-10-23-https-updates-midjourney-com-external-image-editor-08e65064",
+    "source_type": "midjourney_changelog",
+    "theme": "editor-experience",
+    "title": "The image editor",
+    "type": "change"
+  },
+  {
+    "ai_generated": true,
+    "card_id": "openhands-2026-10-27-8e1484",
+    "comparison": "",
+    "confidence": "low",
+    "date": "2026-10-27",
+    "description": "OpenHands — v1.34.0: refactor(settings): use existing model-profile theme aliases by @enyst in https://github.com/OpenHands/OpenHands/pull/18933",
+    "evidence": [
+      {
+        "quote": "refactor(settings): use existing model-profile theme aliases by @enyst in https://github.com/OpenHands/OpenHands/pull/18933",
+        "source_release": "https://github.com/OpenHands/OpenHands/releases/tag/v1.34.0"
+      }
+    ],
+    "extractor_version": "fallback-v5",
+    "impact": "significant",
+    "kind": "change",
+    "product": "openhands",
+    "product_name": "OpenHands",
+    "slug": "refactor-settings-use-existing-model-profile-theme-aliases-by-enyst-in-https-git",
+    "source_release": "openhands-2026-10-27-v1-34-0-github-425575573-3f638892",
+    "source_type": "github_releases",
+    "theme": "model-support",
+    "title": "refactor(settings): use existing model-profile theme aliases",
+    "type": "change"
+  },
+  {
+    "card_id": "cline-2026-02-05-8fcb57",
+    "comparison": "",
+    "date": "2026-02-05",
+    "description": "Cline — v3.57.0: Anthopic Opus 4.6",
+    "evidence": [
+      {
+        "quote": "Anthopic Opus 4.6",
+        "source_release": "https://github.com/cline/cline/releases/tag/v3.57.0"
+      }
+    ],
+    "extractor_version": "fallback-v5",
+    "impact": "incremental",
+    "kind": "change",
+    "product": "cline",
+    "product_name": "Cline",
+    "slug": "anthopic-opus-4-6",
+    "source_release": "cline-2026-02-05-v3-57-0-github-283519671-3f414ec4",
+    "source_type": "github_releases",
+    "theme": "model-support",
+    "theme_matches": [],
+    "theme_resolution": "manual-semantic-rule-v2",
+    "title": "Anthopic Opus 4.6",
+    "type": "change"
+  },
+  {
+    "card_id": "cline-2025-08-20-3ab5b9",
+    "comparison": "",
+    "date": "2025-08-20",
+    "description": "Cline — v3.26.0: Remove unused code from the commit-message-generator by @sjf in https://github.com/cline/cline/pull/5634",
+    "evidence": [
+      {
+        "quote": "Remove unused code from the commit-message-generator by @sjf in https://github.com/cline/cline/pull/5634",
+        "source_release": "https://github.com/cline/cline/releases/tag/v3.26.0"
+      }
+    ],
+    "extractor_version": "fallback-v5",
+    "impact": "incremental",
+    "kind": "change",
+    "product": "cline",
+    "product_name": "Cline",
+    "slug": "remove-unused-code-from-the-commit-message-generator-by-sjf-in-https-github-com",
+    "source_release": "cline-2025-08-20-v3-26-0-github-241074389-d79f2faa",
+    "source_type": "github_releases",
+    "theme": "developer-workflow",
+    "theme_matches": [],
+    "theme_resolution": "manual-semantic-rule-v1",
+    "title": "Remove unused code from the commit-message-generator",
+    "type": "change"
+  },
+  {
+    "card_id": "openhands-2026-08-27-03a61a",
+    "comparison": "",
+    "date": "2026-08-27",
+    "description": "OpenHands — v1.16.0: feat: pin a favorite sidebar page as the home route by @hieptl in https://github.com/OpenHands/OpenHands/pull/16868",
+    "evidence": [
+      {
+        "quote": "feat: pin a favorite sidebar page as the home route by @hieptl in https://github.com/OpenHands/OpenHands/pull/16868",
+        "source_release": "https://github.com/OpenHands/OpenHands/releases/tag/v1.16.0"
+      }
+    ],
+    "extractor_version": "fallback-v5",
+    "impact": "incremental",
+    "kind": "change",
+    "product": "openhands",
+    "product_name": "OpenHands",
+    "slug": "feat-pin-a-favorite-sidebar-page-as-the-home-route-by-hieptl-in-https-github-com",
+    "source_release": "openhands-2026-08-27-v1-16-0-github-378032404-772fe69a",
+    "source_type": "github_releases",
+    "theme": "interface-experience",
+    "title": "feat: pin a favorite sidebar page as the home route",
+    "type": "change"
+  },
+  {
+    "card_id": "gemini-cli-2026-06-03-75931d",
+    "comparison": "",
+    "date": "2026-06-03",
+    "description": "Gemini CLI — Release v0.45.0: feat(context): Complete simplification work. by @joshualitt in https://github.com/google-gemini/gemini-cli/pull/27345",
+    "evidence": [
+      {
+        "quote": "feat(context): Complete simplification work. by @joshualitt in https://github.com/google-gemini/gemini-cli/pull/27345",
+        "source_release": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.45.0"
+      }
+    ],
+    "extractor_version": "fallback-v5",
+    "impact": "incremental",
+    "kind": "change",
+    "product": "gemini-cli",
+    "product_name": "Gemini CLI",
+    "slug": "feat-context-complete-simplification-work-by-joshualitt-in-https-github-com-goog",
+    "source_release": "gemini-cli-2026-06-03-v0-45-0-github-333446430-371faa63",
+    "source_type": "github_releases",
+    "theme": "context-window",
+    "title": "feat(context): Complete simplification work",
+    "type": "change"
+  },
+  {
+    "card_id": "heygen-2026-10-14-e809e6",
+    "comparison": "",
+    "date": "2026-10-14",
+    "description": "HeyGen — Introducing HeyGen Voice: Generate speech from your professional voice clone with one REST request, or stream audio as it’s generated, with optional word timestamps for captions. It’s $30 per million characters, with no packages or minimums.",
+    "evidence": [
+      {
+        "quote": "Generate speech from your professional voice clone with one REST request, or stream audio as it’s generated, with optional word timestamps for captions. It’s $30 per million characters, with no packages or minimums.",
+        "source_release": "https://heygen.noticeable.news/publications/introducing-heygen-voice"
+      }
+    ],
+    "extractor_version": "fallback-v5",
+    "impact": "incremental",
+    "kind": "pricing",
+    "product": "heygen",
+    "product_name": "HeyGen",
+    "slug": "build-with-the-api",
+    "source_release": "heygen-2026-10-14-https-heygen-noticeable-news-publications-introducing-heygen-voi-45e0f458",
+    "source_type": "heygen_changelog",
+    "theme": "pricing-model",
+    "theme_matches": [],
+    "theme_resolution": "manual-semantic-rule-v2",
+    "title": "Build with the API",
+    "type": "change"
+  },
+  {
+    "card_id": "chatgpt-2026-09-29-24bef5",
+    "comparison": "",
+    "date": "2026-09-29",
+    "description": "ChatGPT — Meet your dot: We’re introducing dots: always-on agents in ChatGPT that can take on ongoing work and keep making progress between conversations. Give your dot a goal, connect the apps it needs, and define what it can do on its own. Powered by GPT-6 Astra, your dot has its own cloud computer and can bring results back for your review.",
+    "evidence": [
+      {
+        "quote": "We’re introducing dots: always-on agents in ChatGPT that can take on ongoing work and keep making progress between conversations. Give your dot a goal, connect the apps it needs, and define what it can do on its own. Powered by GPT-6 Astra, your dot has its own cloud computer and can bring results back for your review.",
+        "source_release": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes#meet-your-dot"
+      },
+      {
+        "quote": "Dots are rolling out gradually to eligible Pro and Business Premium users aged 18 and older in supported markets. Pro access excludes the European Economic Area, Switzerland, and the UK at launch. Enterprise access is a beta and is off by default. Create your dot in the ChatGPT desktop app or on desktop web.",
+        "source_release": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes#meet-your-dot"
+      }
+    ],
+    "extractor_version": "fallback-v5",
+    "impact": "incremental",
+    "kind": "launch",
+    "product": "chatgpt",
+    "product_name": "ChatGPT",
+    "slug": "we-re-introducing-dots-always-on-agents-in-chatgpt-that-can-take-on-ongoing-work",
+    "source_release": "chatgpt-2026-09-29-meet-your-dot-8b9f914b",
+    "source_type": "chatgpt_changelog",
+    "theme": "agent-mode",
+    "theme_matches": [],
+    "theme_resolution": "manual-semantic-rule-v2",
+    "title": "ChatGPT introduces dots",
+    "type": "change"
+  },
+  {
+    "card_id": "qoder-2026-09-03-f88ada",
+    "comparison": "",
+    "date": "2026-09-03",
+    "description": "Qoder — Qoder 0.1.6: **Clickable terminal links**: HTTP/HTTPS links in the terminal now open directly.",
+    "evidence": [
+      {
+        "quote": "**Clickable terminal links**: HTTP/HTTPS links in the terminal now open directly.",
+        "source_release": "https://changelog.qoder.com/app#0.1.6"
+      }
+    ],
+    "extractor_version": "fallback-v5",
+    "impact": "incremental",
+    "kind": "change",
+    "product": "qoder",
+    "product_name": "Qoder",
+    "slug": "clickable-terminal-links-http-https-links-in-the-terminal-now-open-directly",
+    "source_release": "qoder-2026-09-03-0-1-6-2e6fa241",
+    "source_type": "qoder_changelog",
+    "theme": "developer-workflow",
+    "title": "**Clickable terminal links**: HTTP/HTTPS links in the terminal now open directly",
+    "type": "change"
+  },
+  {
+    "card_id": "descript-2026-03-17-ccbf7e",
+    "comparison": "",
+    "date": "2026-03-17",
+    "description": "Descript — Release roundup—March 17th, 2026: The redesigned Color adjustments settings are now in the Properties panel instead of the Effects menu.",
+    "evidence": [
+      {
+        "quote": "The redesigned Color adjustments settings are now in the Properties panel instead of the Effects menu.",
+        "source_release": "https://feedback.descript.com/changelog/release-roundupmarch-17th-2026"
+      }
+    ],
+    "extractor_version": "fallback-v5",
+    "impact": "incremental",
+    "kind": "change",
+    "product": "descript",
+    "product_name": "Descript",
+    "slug": "the-redesigned-color-adjustments-settings-are-now-in-the-properties-panel-instea",
+    "source_release": "descript-2026-03-17-69b3257b60b225e10f6a3a28-246aeffc",
+    "source_type": "canny_changelog",
+    "theme": "interface-experience",
+    "title": "The redesigned Color adjustments settings are now in the Properties panel instead…",
+    "type": "change"
+  },
+  {
+    "ai_generated": true,
+    "card_id": "claude-2025-09-29-f3f888",
+    "comparison": "",
+    "confidence": "low",
+    "date": "2025-09-29",
+    "description": "Claude — Claude updates — 2025-09-29: We released our newest model, Sonnet 4.5. This is the best model in the world for real-world agents, coding, and computer use. Read our blog post here: Claude Sonnet 4.5 .",
+    "evidence": [
+      {
+        "quote": "We released our newest model, Sonnet 4.5. This is the best model in the world for real-world agents, coding, and computer use. Read our blog post here: Claude Sonnet 4.5 .",
+        "source_release": "https://support.claude.com/en/articles/12138966-release-notes#h_a9f162d5e0"
+      }
+    ],
+    "extractor_version": "fallback-v5",
+    "impact": "significant",
+    "kind": "launch",
+    "product": "claude",
+    "product_name": "Claude",
+    "slug": "claude-sonnet-4-5-launch",
+    "source_release": "claude-2025-09-29-2025-09-29-3f5c7c91",
+    "source_type": "claude_changelog",
+    "theme": "model-support",
+    "theme_matches": [],
+    "theme_resolution": "manual-semantic-rule-v2",
+    "title": "Claude Sonnet 4.5 launch",
+    "type": "change"
+  },
+  {
+    "ai_generated": true,
+    "card_id": "runway-2026-09-08-37986b",
+    "comparison": "",
+    "confidence": "low",
+    "date": "2026-09-08",
+    "description": "Runway — Introducing Runway Plugins for Adobe: Runway now runs in a panel inside Adobe Premiere Pro and After Effects. Generate images and video with Runway's full model lineup, restyle the footage already on your timeline with Aleph 2 and place every result directly into your comp or sequence, without leaving your edit. Free download for macOS and Windows, works with your existing paid plan and credits.",
+    "evidence": [
+      {
+        "quote": "Runway now runs in a panel inside Adobe Premiere Pro and After Effects. Generate images and video with Runway's full model lineup, restyle the footage already on your timeline with Aleph 2 and place every result directly into your comp or sequence, without leaving your edit. Free download for macOS and Windows, works with your existing paid plan and credits.",
+        "source_release": "https://runway.com/changelog"
+      }
+    ],
+    "extractor_version": "fallback-v5",
+    "impact": "significant",
+    "kind": "launch",
+    "product": "runway",
+    "product_name": "Runway",
+    "slug": "runway-now-runs-in-a-panel-inside-adobe-premiere-pro-and-after-effects-generate",
+    "source_release": "runway-2026-09-08-2026-09-08-introducing-runway-plugins-for-adobe-76126a4a",
+    "source_type": "runway_changelog",
+    "theme": "video-generation",
+    "theme_matches": [
+      {
+        "matched_terms": [
+          "generate images"
+        ],
+        "score": 60,
+        "theme": "image-generation"
+      },
+      {
+        "matched_terms": [
+          "model"
+        ],
+        "score": 50,
+        "theme": "model-support"
+      }
+    ],
+    "theme_resolution": "manual-semantic-rule-v2",
+    "title": "Introducing Runway Plugins for Adobe",
+    "type": "change"
+  },
+  {
+    "card_id": "v0-2026-05-15-26c20b",
+    "comparison": "",
+    "date": "2026-05-15",
+    "description": "v0 — Claude Opus 4.7 Fast, agent browser screenshots, and more: The \"built with v0\" badge respects branding settings on deployed apps, and the preview no longer shows the badge.",
+    "evidence": [
+      {
+        "quote": "The \"built with v0\" badge respects branding settings on deployed apps, and the preview no longer shows the badge.",
+        "source_release": "https://v0.app/changelog#2026-05-15"
+      }
+    ],
+    "extractor_version": "fallback-v5",
+    "impact": "incremental",
+    "kind": "change",
+    "product": "v0",
+    "product_name": "v0",
+    "slug": "the-built-with-v0-badge-respects-branding-settings-on-deployed-apps-and-the-prev",
+    "source_release": "v0-2026-05-15-2026-05-15-d142aa2e",
+    "source_type": "v0_changelog",
+    "theme": "apps-integrations",
+    "title": "The \"built with v0\" badge respects branding settings on deployed apps…",
+    "type": "change"
+  },
+  {
+    "card_id": "superwhisper-2023-09-15-789ea8",
+    "comparison": "",
+    "date": "2023-09-15",
+    "description": "Superwhisper — Superwhisper macOS 1.14.4: Resolve performance regression",
+    "evidence": [
+      {
+        "quote": "Resolve performance regression",
+        "source_release": "https://superwhisper.com/changelog?platform=macos"
+      }
+    ],
+    "extractor_version": "fallback-v5",
+    "impact": "incremental",
+    "kind": "change",
+    "product": "superwhisper",
+    "product_name": "Superwhisper",
+    "slug": "resolve-performance-regression",
+    "source_release": "superwhisper-2023-09-15-macos-1-14-4-49a34561",
+    "source_type": "superwhisper_changelog",
+    "theme": "reliability-performance",
+    "title": "Resolve performance regression",
+    "type": "change"
+  },
+  {
+    "card_id": "ollama-2026-11-03-03398c",
+    "comparison": "",
+    "date": "2026-11-03",
+    "description": "Ollama — v0.40.14: Cloud web search responses on `/api/chat` are now decoded correctly, including compressed responses",
+    "evidence": [
+      {
+        "quote": "Cloud web search responses on `/api/chat` are now decoded correctly, including compressed responses",
+        "source_release": "https://github.com/ollama/ollama/releases/tag/v0.40.14"
+      }
+    ],
+    "extractor_version": "fallback-v5",
+    "impact": "incremental",
+    "kind": "change",
+    "product": "ollama",
+    "product_name": "Ollama",
+    "slug": "cloud-web-search-responses-on-api-chat-are-now-decoded-correctly-including-compr",
+    "source_release": "ollama-2026-11-03-v0-40-14-github-432169781-b3886e93",
+    "source_type": "github_releases",
+    "theme": "search-browsing",
+    "title": "Cloud web search responses on `/api/chat` are now decoded correctly, including…",
+    "type": "change"
+  },
+  {
+    "card_id": "granola-2026-07-01-c97dd6",
+    "comparison": "",
+    "date": "2026-07-01",
+    "description": "Granola — Granola for Android is here!: Now Android users can take notes anywhere. Leave the laptop behind and take notes with your phone instead.",
+    "evidence": [
+      {
+        "quote": "Now Android users can take notes anywhere. Leave the laptop behind and take notes with your phone instead.",
+        "source_release": "https://www.granola.ai/blog/introducing-granola-for-android"
+      }
+    ],
+    "extractor_version": "fallback-v5",
+    "impact": "incremental",
+    "kind": "change",
+    "product": "granola",
+    "product_name": "Granola",
+    "slug": "now-android-users-can-take-notes-anywhere-leave-the-laptop-behind-and-take-notes",
+    "source_release": "granola-2026-07-01-https-www-granola-ai-blog-introducing-granola-for-android-373a6bd3",
+    "source_type": "granola_changelog",
+    "theme": "mobile-desktop",
+    "title": "Granola for Android is here!",
+    "type": "change"
+  },
+  {
+    "card_id": "opencode-2026-05-30-f72621",
+    "comparison": "",
+    "date": "2026-05-30",
+    "description": "OpenCode — v1.15.13: Core Gateway Anthropic Opus 4.7+ adaptive reasoning now keeps summarized thinking instead of returning empty thinking blocks.",
+    "evidence": [
+      {
+        "quote": "Core Gateway Anthropic Opus 4.7+ adaptive reasoning now keeps summarized thinking instead of returning empty thinking blocks.",
+        "source_release": "https://opencode.ai/changelog/v1.15.13"
+      }
+    ],
+    "extractor_version": "fallback-v5",
+    "impact": "incremental",
+    "kind": "change",
+    "product": "opencode",
+    "product_name": "OpenCode",
+    "slug": "core-gateway-anthropic-opus-4-7-adaptive-reasoning-now-keeps-summarized-thinking",
+    "source_release": "opencode-2026-05-30-v1-15-13-9e1a2e19",
+    "source_type": "opencode_changelog",
+    "theme": "model-support",
+    "theme_matches": [],
+    "theme_resolution": "manual-semantic-rule-v2",
+    "title": "Core Gateway Anthropic Opus 4.7+ adaptive reasoning now keeps summarized thinking…",
+    "type": "change"
+  },
+  {
+    "card_id": "dify-2023-07-18-d3d307",
+    "comparison": "",
+    "date": "2023-07-18",
+    "description": "Dify — Version 0.3.10: feat: add bash before entrypoint.sh in Dockerfile by @takatost in https://github.com/langgenius/dify/pull/592",
+    "evidence": [
+      {
+        "quote": "feat: add bash before entrypoint.sh in Dockerfile by @takatost in https://github.com/langgenius/dify/pull/592",
+        "source_release": "https://github.com/langgenius/dify/releases/tag/0.3.10"
+      }
+    ],
+    "extractor_version": "fallback-v5",
+    "impact": "incremental",
+    "kind": "change",
+    "product": "dify",
+    "product_name": "Dify",
+    "slug": "feat-add-bash-before-entrypoint-sh-in-dockerfile-by-takatost-in-https-github-com",
+    "source_release": "dify-2023-07-18-0-3-10-github-112637329-b61295aa",
+    "source_type": "github_releases",
+    "theme": "developer-workflow",
+    "theme_matches": [],
+    "theme_resolution": "manual-semantic-rule-v1",
+    "title": "feat: add bash before entrypoint.sh in Dockerfile",
+    "type": "change"
+  }
+]

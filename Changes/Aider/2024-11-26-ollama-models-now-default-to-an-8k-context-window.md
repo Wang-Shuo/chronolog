@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: d6186e2541c932890f0cd512ddc3dde318abee0b92a976ad4414e301963e0b07
+machine_hash: 1b27e2695bedd30026d989d283fde7d8acbb2b53302d3be09cfa6f7d894418eb
 product: aider
 product_name: Aider
 record:
@@ -69,6 +69,8 @@ type: change
 # Ollama models now default to an 8k context window
 
 **Aider** · 2024-11-26 · [[Themes/context-window|Context Window]] · [Official source](https://github.com/Aider-AI/aider/releases/tag/v0.65.0) · from [[Releases/Aider/aider-2024-11-26-v0-65-0-github-187637118-11b15eff|Aider v0.65.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -96,7 +98,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

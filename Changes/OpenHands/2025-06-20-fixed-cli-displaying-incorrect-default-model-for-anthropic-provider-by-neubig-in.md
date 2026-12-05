@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 2244b62f8d14b2640b129b60f8cf7a33aba02cf3b2e631a2cc075a3a66f48090
+machine_hash: a67ce9d28abbbb290a61ed2789d838405c351495e58ebe49eff747e4f3e1d296
 product: openhands
 product_name: OpenHands
 record:
@@ -66,6 +66,8 @@ type: change
 # **Fixed CLI displaying incorrect default model for Anthropic provider** by @neubig…
 
 **OpenHands** · 2025-06-20 · [[Themes/model-support|Model Support]] · [Official source](https://github.com/OpenHands/OpenHands/releases/tag/0.44.0) · from [[Releases/OpenHands/openhands-2025-06-20-0-44-0-github-226788383-62d9d16f|0.44.0 - 2025-06-16]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -94,7 +96,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

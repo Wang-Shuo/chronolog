@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 4f931b2a76bcc182d0e77392fad57587374f237f0930b460e9a2fdb83bc4dd4b
+machine_hash: a0c0d30127a5ecd62587651180db50c6b81c9d8f1e8613fd0c458833db175489
 product: open-webui
 product_name: Open WebUI
 record:
@@ -63,6 +63,8 @@ type: change
 # **🖊️ Light Mode Styling**: Fixed styling issue with light mode in document adding
 
 **Open WebUI** · 2024-03-21 · [[Themes/file-data|Files and Data]] · [Official source](https://github.com/open-webui/open-webui/releases/tag/v0.1.114) · from [[Releases/Open WebUI/open-webui-2024-03-21-v0-1-114-github-147633042-eb171b18|v0.1.114]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -90,7 +92,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-in-document-export-there-s-a-field-where-the-user-can-add-the-number-of-seconds|Timecode offset]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-in-document-export-there-s-a-field-where-the-user-can-add-the-number-of-seconds|Timecode offset]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

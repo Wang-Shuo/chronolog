@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 7642d339a977bdedcd37305e9c2e59f05a83c79148f1b7aac9c50775d5934107
+machine_hash: 7fa2f2213ea1bca0484a485ed2e0158e3f197fb8abbc34f15d545bd29ee97704
 product: openclaw
 product_name: OpenClaw
 record:
@@ -61,6 +61,8 @@ type: change
 # Session assignment
 
 **OpenClaw** · 2026-10-03 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://docs.openclaw.ai/releases/2026.9.8) · from [[Releases/OpenClaw/openclaw-2026-10-03-v2026-9-8-0844d8d3|v2026.9.8]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -92,7 +94,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 6b4188597c8e680beead6b309b6f967d6b8676a3ec160b4161aa54ec927dacb6
+machine_hash: df5a82906d36db84d91158d19367b0b5497429f5d83322c161792b52239e9711
 product: google-antigravity
 product_name: Google Antigravity
 record:
@@ -63,6 +63,8 @@ type: change
 # Discovering skills and other customizations is now dramatically faster on large…
 
 **Google Antigravity** · 2026-09-22 · [[Themes/reliability-performance|Reliability and Performance]] · [Official source](https://antigravity.google/releases?tab=hub&version=2.16.0) · from [[Releases/Google Antigravity/google-antigravity-2026-09-22-rel-hub-2-16-0-5fa56be3|HUB v2.16.0 — Windows Subsystem for Linux, Office attachments, and live subagent cards]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,13 +89,13 @@ type: change
 ## Nearby in Reliability and Performance
 
 - Earlier: 2026-09-22 · Codex CLI · [[Changes/Codex CLI/2026-09-22-45960-tag-memory-usage-telemetry-with-the-memory-version-jif-oai|♯45960 Tag memory usage telemetry with the memory version @jif-oai]]
-- Later: 2026-09-23 · Cursor · [[Changes/Cursor/2026-09-23-deploy-tracking|Deploy tracking]]
+- Later: 2026-09-23 · Claude Code · [[Changes/Claude Code/2026-09-23-improved-deep-research-reliability-on-long-research-briefs-by-removing-unused-re|Improved /deep-research reliability on long research briefs by removing unused…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

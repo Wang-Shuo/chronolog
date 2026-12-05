@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: launch
-machine_hash: e259b7d9852f253b0be05f7184a4bb0885ff7ceb8bfd0630785bf71d23911c25
+machine_hash: 40446afff164703e872558691e232c6739f4403d79f5399a7a28e3f8de0076de
 product: cursor
 product_name: Cursor
 record:
@@ -74,6 +74,8 @@ type: change
 # Multi-repo environments
 
 **Cursor** · 2026-05-13 · [[Themes/agent-mode|Agent Mode]] · Launch · [Official source](https://cursor.com/changelog/05-13-26) · from [[Releases/Cursor/cursor-2026-05-13-3-4-https-cursor-com-changelog-05-13-26-685b1c4c|Development environments for cloud agents]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -101,7 +103,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

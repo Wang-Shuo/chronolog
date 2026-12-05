@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: pricing
-machine_hash: 4cdfd2c3bca7f3e6d8de5d34b8595bb8e00b5b7e57c669ffffe5c2935f2086e0
+machine_hash: 3528f4948f461df96be66171427be55bee17c612a8c9732b4bbace984205f2e0
 product: codex-cli
 product_name: Codex CLI
 record:
@@ -61,6 +61,8 @@ type: change
 # [#41944](https://github.com/openai/codex/pull/41944) Emit turn cost telemetry…
 
 **Codex CLI** · 2026-09-03 · [[Themes/pricing-model|Pricing Model]] · Pricing · [Official source](https://github.com/openai/codex/releases/tag/rust-v0.153.0) · from [[Releases/Codex CLI/codex-cli-2026-09-03-rust-v0-153-0-github-381669913-72d3437f|0.153.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -91,13 +93,13 @@ type: change
 ## Nearby in Pricing Model
 
 - Earlier: 2026-09-02 · Cline · [[Changes/Cline/2026-09-02-cost-estimates-no-longer-appear-in-task-history-for-subscription-billed-tasks-cl|Cost estimates no longer appear in task history for subscription-billed tasks…]]
-- Later: 2026-09-05 · OpenClaw · [[Changes/OpenClaw/2026-09-05-3-pricing-model-changes-in-v2026-9-2|3 Pricing Model changes in v2026.9.2]]
+- Later: 2026-09-04 · Claude Code · [[Changes/Claude Code/2026-09-04-added-skill-doctor-to-show-which-loaded-skills-go-unused-and-what-they-cost-in-c|Added /skill-doctor to show which loaded skills go unused and what they cost…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

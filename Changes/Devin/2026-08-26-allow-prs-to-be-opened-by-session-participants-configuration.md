@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 1c80e4e1ebea716e91ed698800f8d6c0904f844e23695a1c7b473c59e21f65f6
+machine_hash: 4c0725da5497bb604a4aeb25c2fd15aff68d968dfdd220de96af5d7800d4b298
 product: devin
 product_name: Devin
 record:
@@ -64,6 +64,8 @@ type: change
 # Allow PRs to Be Opened by Session Participants Configuration
 
 **Devin** · 2026-08-26 · [[Themes/collaboration|Collaboration]] · Launch · [Official source](https://docs.devin.ai/release-notes/2026) · from [[Releases/Devin/devin-2026-08-26-2026-08-26-bad08262|Devin updates — 2026-08-26]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -98,7 +100,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
+- Earliest classified record in the tracked set (unreviewed): 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

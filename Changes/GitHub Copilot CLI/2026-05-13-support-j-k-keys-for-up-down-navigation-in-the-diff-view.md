@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: af0c34b2af6750a34dcfd2576ffa99a7cec8bea6ebc0041548dd01ef5bb9b07f
+machine_hash: b83908073d25674b0f3b4bbef2b1320d139b686473720ebde58f611448ad5612
 product: github-copilot-cli
 product_name: GitHub Copilot CLI
 record:
@@ -43,9 +43,9 @@ record:
   title: Support j/k keys for up/down navigation in the /diff view
   type: change
 related_changes:
-- '[[Changes/Cursor/2026-05-13-full-screen-tabs-faa5d2|Full-screen tabs]]'
 - '[[Changes/Devin/2026-05-13-snapshot-build-delete|Snapshot Build Delete]]'
 - '[[Changes/Devin/2026-05-13-sub-devin-sidebar-improvements|Sub-Devin Sidebar Improvements]]'
+- '[[Changes/Devin/2026-05-13-share-session-on-mobile|Share Session on Mobile]]'
 source_release: '[[Releases/GitHub Copilot CLI/github-copilot-cli-2026-05-13-v1-0-47-github-321925216-3af3f9d3|github-copilot-cli-2026-05-13-v1-0-47-github-321925216-3af3f9d3]]'
 source_type: github_releases
 theme: interface-experience
@@ -57,6 +57,8 @@ type: change
 # Support j/k keys for up/down navigation in the /diff view
 
 **GitHub Copilot CLI** · 2026-05-13 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://github.com/github/copilot-cli/releases/tag/v1.0.47) · from [[Releases/GitHub Copilot CLI/github-copilot-cli-2026-05-13-v1-0-47-github-321925216-3af3f9d3|1.0.47]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -76,14 +78,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Interface Experience
 
-- Earlier: 2026-05-13 · Devin · [[Changes/Devin/2026-05-13-sub-devin-sidebar-improvements|Sub-Devin Sidebar Improvements]]
+- Earlier: 2026-05-13 · Devin · [[Changes/Devin/2026-05-13-share-session-on-mobile|Share Session on Mobile]]
 - Later: 2026-05-13 · Raycast · [[Changes/Raycast/2026-05-13-2-interface-experience-changes-in-raycast-macos-0-59|2 Interface Experience changes in Raycast macos 0.59]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

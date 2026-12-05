@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: d7f914c7be4bbe4371a758288123a17cbfd1b9649997a696ab15bad6a4f8f00a
+machine_hash: b6c51fd763539aef43959404a582b0d780405b582b692175964c5fd48440b3e7
 product: replit
 product_name: Replit
 record:
@@ -41,7 +41,7 @@ record:
   title: Menu search feature
   type: change
 related_changes:
-- '[[Changes/Aider/2024-12-26-https-aider-chat-history-html|(source link)]]'
+- '[[Changes/Replit/2024-12-27-build-notifications|Build notifications]]'
 - '[[Changes/Open WebUI/2024-12-31-2-interface-experience-changes-in-v0-5-3|2 Interface
   Experience changes in v0.5.3]]'
 - '[[Changes/OpenHands/2025-01-02-add-loading-spinner-to-task-form-during-conversation-creation-by-rbren-in-https|Add
@@ -57,6 +57,8 @@ type: change
 # Menu search feature
 
 **Replit** · 2025-01-03 · [[Themes/interface-experience|Interface Experience]] · Launch · [Official source](https://docs.replit.com/updates/2025/01/03/changelog) · from [[Releases/Replit/replit-2025-01-03-2025-01-03-8a1ad12e|Replit updates — 2025-01-03]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -88,7 +90,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

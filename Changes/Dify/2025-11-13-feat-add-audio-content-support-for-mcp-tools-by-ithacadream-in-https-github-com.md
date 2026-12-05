@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: e4729b5e1f094bf38463318203a01e3d2d227579c87f923f25741a06ed136088
+machine_hash: acdf020d72cf185ab45032aeabd399b41754e2daffd9f029d20926dbe389f965
 product: dify
 product_name: Dify
 record:
@@ -70,6 +70,8 @@ type: change
 # feat: Add Audio Content Support for MCP Tools
 
 **Dify** · 2025-11-13 · [[Themes/voice|Voice and Audio]] · [Official source](https://github.com/langgenius/dify/releases/tag/1.10.0) · from [[Releases/Dify/dify-2025-11-13-1-10-0-github-262130588-ef271481|v1.10.0 - Event-Driven Workflows]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -82,7 +84,6 @@ type: change
 ## Also in this release
 
 - [[Changes/Dify/2025-11-13-chore-improve-the-user-experience-of-not-login-into-apps-by-iamjoel-in-https-git|chore: improve the user experience of not login into apps]] · Account and Access
-- [[Changes/Dify/2025-11-13-5-model-support-changes-in-1-10-0|5 Model Support changes in 1.10.0]] · Model Support
 - [[Changes/Dify/2025-11-13-7-apps-and-integrations-changes-in-1-10-0|7 Apps and Integrations changes in 1.10.0]] · Apps and Integrations
 - [[Changes/Dify/2025-11-13-refactor-web-reuse-the-same-edit-custom-collection-modal-component-and-fix-the-p|refactor(web): reuse the same edit-custom-collection-modal component, and fix…]] · Editor Experience
 - [[Changes/Dify/2025-11-13-chore-add-type-check-to-pre-commit-by-lyzno1-in-https-github-com-langgenius-dify|chore: add type-check to pre-commit]] · Developer Workflow
@@ -91,6 +92,7 @@ type: change
 - [[Changes/Dify/2025-11-13-these-trigger-features-are-only-available-for-workflows-chatflow-agent-and-basic|These trigger features are only available for Workflows]] · Agent Mode
 - [[Changes/Dify/2025-11-13-chore-remove-unused-enterprise-bot-from-the-readme-by-crazywoola-in-https-github|chore: remove unused enterprise bot from the readme]] · Enterprise and Administration
 - [[Changes/Dify/2025-11-13-2-automation-and-scheduling-changes-in-1-10-0|2 Automation and Scheduling changes in 1.10.0]] · Automation and Scheduling
+- [[Changes/Dify/2025-11-13-5-model-support-changes-in-1-10-0|5 other changes in 1.10.0]] · Other changes
 - [[Changes/Dify/2025-11-13-46-other-changes-in-1-10-0|46 other changes in 1.10.0]] · Other changes
 <!-- chronolog:end -->
 
@@ -104,7 +106,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

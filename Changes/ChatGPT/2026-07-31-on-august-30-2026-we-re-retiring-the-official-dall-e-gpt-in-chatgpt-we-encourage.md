@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: policy
-machine_hash: 7a98323a85aebfb6f8269213ca5c861ebb799f087da457219a3a301ec747a72f
+machine_hash: daed63045398cd4418fe91090ab5b13de770395cf93ed8b16149840e1987116b
 product: chatgpt
 product_name: ChatGPT
 record:
@@ -64,6 +64,8 @@ type: change
 # Retiring the DALL·E GPT
 
 **ChatGPT** · 2026-07-31 · [[Themes/image-generation|Image Generation]] · Policy · [Official source](https://help.openai.com/en/articles/6825453-chatgpt-release-notes#retiring-the-dalle-gpt) · from [[Releases/ChatGPT/chatgpt-2026-07-31-retiring-the-dall-e-gpt-582d3c79|Retiring the DALL·E GPT]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,7 +88,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-06-26 · Descript · [[Changes/Descript/2023-06-26-text-to-image-generation|Text-to-image generation]]
+- Earliest classified record in the tracked set (unreviewed): 2023-06-26 · Descript · [[Changes/Descript/2023-06-26-text-to-image-generation|Text-to-image generation]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

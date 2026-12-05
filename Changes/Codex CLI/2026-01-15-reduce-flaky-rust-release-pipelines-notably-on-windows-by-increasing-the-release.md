@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: e0f8fcc653e246a0170315f36fac4399ffd977cb7e3ae16b4c5a5cca8c43454c
+machine_hash: 84c8d2c7d7691fc9aee4af7724f5e131d146182896961a7169ff7079f68e8eea
 product: codex-cli
 product_name: Codex CLI
 record:
@@ -63,6 +63,8 @@ type: change
 # Reduce flaky Rust release pipelines (notably on Windows) by increasing the release…
 
 **Codex CLI** · 2026-01-15 · [[Themes/mobile-desktop|Mobile and Desktop]] · [Official source](https://github.com/openai/codex/releases/tag/rust-v0.84.0) · from [[Releases/Codex CLI/codex-cli-2026-01-15-rust-v0-84-0-github-276912334-159ea2c9|0.84.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -88,7 +90,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

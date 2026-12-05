@@ -1,24 +1,24 @@
 ---
 card_id: raycast-2026-10-16-838564
 date: '2026-10-16'
-description: 'Raycast · 2026-10-16 · Memory and Personalization: This update is about
-  speed. File Search returns results up to 6× faster and handles typos much better,
-  Root…'
+description: 'Raycast · 2026-10-16 · Interface Experience: This update is about speed.
+  File Search returns results up to 6× faster and handles typos much better, Root
+  Search…'
 diffusion:
-  first_in_tracked: '[[Changes/ChatGPT/2023-07-20-we-re-starting-to-roll-out-custom-instructions-giving-you-more-control-over-chat-37833c|Custom
-    instructions are rolling out in beta]]'
+  first_in_tracked: '[[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed
+    Sidebar]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 1184
+  lag_days: 2742
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
-  theme: memory
+  theme: interface-experience
   tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 7f9e6576528ed70b68555f32f7d46bb64673081d610079ad166781ccbc38d54b
+machine_hash: 965de9c21a293ed34abc1e6738700fc22443bde8add8b71d126269297b5a3a85
 product: raycast
 product_name: Raycast
 record:
@@ -43,30 +43,20 @@ record:
   slug: this-update-is-about-speed-file-search-returns-results-up-to-6-faster-and-handle
   source_release: raycast-2026-10-16-macos-2-8-5f7981fc
   source_type: raycast_changelog
-  theme: memory
-  theme_matches:
-  - matched_terms:
-    - memory
-    score: 110
-    theme: memory
-  - matched_terms:
-    - faster
-    - speed
-    score: 100
-    theme: reliability-performance
-  theme_resolution: manual-semantic-rule-v1
+  theme: interface-experience
+  theme_resolution: semantic-boundary-review-v1
   title: This update is about speed
   type: change
 related_changes:
-- "[[Changes/Open WebUI/2026-10-16-built-in-tools-turned-back-on-stay-on-a-built-in-tool-such-as-memory-that-is-off|\U0001F9F0
-  Built-in tools turned back on stay on. A built-in tool such as Memory…]]"
-- '[[Changes/OpenClaw/2026-10-16-schedule-inspection-during-recovery-updates-and-doctor-can-continue-when-optiona|Schedule
-  inspection during recovery]]'
+- '[[Changes/OpenClaw/2026-10-16-chat-refresh-after-updates-chats-stuck-on-server-updated-can-refresh-back-to-the|Chat
+  refresh after updates]]'
+- '[[Changes/Raycast/2026-10-16-3-interface-experience-changes-in-raycast-windows-2-8|3
+  Interface Experience changes in Raycast windows 2.8]]'
 - '[[Changes/Raycast/2026-10-16-this-update-is-about-speed-file-search-returns-results-up-to-6-faster-and-handle|This
   update is about speed]]'
 source_release: '[[Releases/Raycast/raycast-2026-10-16-macos-2-8-5f7981fc|raycast-2026-10-16-macos-2-8-5f7981fc]]'
 source_type: raycast_changelog
-theme: memory
+theme: interface-experience
 title: This update is about speed
 type: change
 ---
@@ -74,7 +64,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # This update is about speed
 
-**Raycast** · 2026-10-16 · [[Themes/memory|Memory and Personalization]] · [Official source](https://www.raycast.com/changelog/macos/2-8) · from [[Releases/Raycast/raycast-2026-10-16-macos-2-8-5f7981fc|Raycast macos 2.8]]
+**Raycast** · 2026-10-16 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://www.raycast.com/changelog/macos/2-8) · from [[Releases/Raycast/raycast-2026-10-16-macos-2-8-5f7981fc|Raycast macos 2.8]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -92,7 +84,7 @@ type: change
 - [[Changes/Raycast/2026-10-16-ai-chat-show-a-subscription-prompt-when-sending-a-message-while-signed-out-inste-343ff8|AI Chat : Show a subscription prompt when sending a message while signed out…]] · Pricing Model
 - [[Changes/Raycast/2026-10-16-ai-chat-made-mention-labels-clearer-by-distinguishing-skills-and-mcp-tools|AI Chat : Made mention labels clearer by distinguishing skills and MCP tools]] · Apps and Integrations
 - [[Changes/Raycast/2026-10-16-custom-providers-numeric-provider-api-keys-are-now-kept-exactly-as-written-and-a-5895a4|Custom Providers : Numeric provider API keys are now kept exactly as written…]] · Account and Access
-- [[Changes/Raycast/2026-10-16-lighter-at-startup-raycast-uses-about-20-less-memory-at-launch-and-starts-faster|Lighter at startup : Raycast uses about 20% less memory at launch and starts faster]] · Memory and Personalization
+- [[Changes/Raycast/2026-10-16-lighter-at-startup-raycast-uses-about-20-less-memory-at-launch-and-starts-faster|Lighter at startup : Raycast uses about 20% less memory at launch and starts faster]] · Reliability and Performance
 - [[Changes/Raycast/2026-10-16-3-interface-experience-changes-in-raycast-macos-2-8|3 Interface Experience changes in Raycast macos 2.8]] · Interface Experience
 - [[Changes/Raycast/2026-10-16-ai-chat-agents-you-turn-off-in-settings-no-longer-appear-in-the-composer-f2436c|AI Chat : Agents you turn off in Settings no longer appear in the composer]] · Agent Mode
 - [[Changes/Raycast/2026-10-16-ai-chat-images-you-attach-when-using-local-models-now-stay-on-your-device-when-c-f34b5c|AI Chat : Images you attach when using local models now stay on your device…]] · Model Support
@@ -100,16 +92,16 @@ type: change
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Memory and Personalization
+## Nearby in Interface Experience
 
 - Earlier: 2026-10-16 · Raycast · [[Changes/Raycast/2026-10-16-this-update-is-about-speed-file-search-returns-results-up-to-6-faster-and-handle|This update is about speed]]
-- Later: 2026-10-16 · Raycast · [[Changes/Raycast/2026-10-16-lighter-at-startup-raycast-uses-about-20-less-memory-at-launch-and-starts-faster-bbc58a|Lighter at startup : Raycast uses about 20% less memory at launch and starts faster]]
+- Later: 2026-10-16 · v0 · [[Changes/v0/2026-10-16-2-interface-experience-changes-in-downloads-in-the-code-tab-new-ios|2 Interface Experience changes in Downloads in the Code tab, new iOS…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-20 · ChatGPT · [[Changes/ChatGPT/2023-07-20-we-re-starting-to-roll-out-custom-instructions-giving-you-more-control-over-chat-37833c|Custom instructions are rolling out in beta]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

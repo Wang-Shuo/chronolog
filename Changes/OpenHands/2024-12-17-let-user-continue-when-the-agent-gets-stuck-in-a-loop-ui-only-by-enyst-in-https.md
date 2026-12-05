@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: change
-machine_hash: 9e16a97688208a3484a53830a3fc543b8670f619ea1e4a9642555741ce2b79e6
+machine_hash: f4a69cc134a2f16e87ab6d2a3ddace3bd6b073ca15c95cc860be9c508d27ecce
 product: openhands
 product_name: OpenHands
 record:
@@ -59,6 +59,8 @@ type: change
 # Let user continue when the agent gets stuck in a loop (UI-only)
 
 **OpenHands** · 2024-12-17 · [[Themes/agent-mode|Agent Mode]] · [Official source](https://github.com/OpenHands/OpenHands/releases/tag/0.15.3) · from [[Releases/OpenHands/openhands-2024-12-17-0-15-3-github-191250077-384de52c|0.15.3 - 2024-12-17]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -84,7 +86,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

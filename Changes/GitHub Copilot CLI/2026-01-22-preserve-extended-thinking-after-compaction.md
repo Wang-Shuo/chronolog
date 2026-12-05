@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: ce8de77a1deee1cac9018eb852eef22c1f44ee43aaa68663513cec9adf0ec653
+machine_hash: 36f677ff40c67a62f2b5fd66626fab175a331aab2ba9f571255a9cf80d9b5cd3
 product: github-copilot-cli
 product_name: GitHub Copilot CLI
 record:
@@ -59,6 +59,8 @@ type: change
 # Preserve extended thinking after compaction
 
 **GitHub Copilot CLI** · 2026-01-22 · [[Themes/context-window|Context Window]] · [Official source](https://github.com/github/copilot-cli/releases/tag/v0.0.390) · from [[Releases/GitHub Copilot CLI/github-copilot-cli-2026-01-22-v0-0-390-github-279148232-09aee6a6|0.0.390]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -84,7 +86,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

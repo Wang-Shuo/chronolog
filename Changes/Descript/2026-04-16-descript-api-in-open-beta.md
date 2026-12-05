@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: c795f30aba6ee95a13282f9fa66bc05d5198453302d63c329a2f58e71325f9ca
+machine_hash: a8f02735a13d9bd4772b407dbcf4302effd6ca89aaf6655b97865a04bed58894
 product: descript
 product_name: Descript
 record:
@@ -65,6 +65,8 @@ type: change
 # Descript API in open beta
 
 **Descript** · 2026-04-16 · [[Themes/developer-workflow|Developer Workflow]] · Launch · [Official source](https://feedback.descript.com/changelog/release-roundupapril-16th-2026) · from [[Releases/Descript/descript-2026-04-16-69e11a9bcbb8c43b6e38c002-bf103ab2|Release roundup—April 16th, 2026]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -77,7 +79,7 @@ type: change
 ## Also in this release
 
 - [[Changes/Descript/2026-04-16-the-hedra-character-2-avatar-video-generation-model-https-help-descript-com-hc-e|The Hedra Character 2 avatar video generation…]] · Video Generation
-- [[Changes/Descript/2026-04-16-underlord-https-help-descript-com-hc-en-us-articles-36803785502221-underlord-bet|Underlord…]] · Editor Experience
+- [[Changes/Descript/2026-04-16-underlord-https-help-descript-com-hc-en-us-articles-36803785502221-underlord-bet|Underlord…]] · Model Support
 - [[Changes/Descript/2026-04-16-announcing-the-descript-customer-obsession-hackathon-telethon-may-14-15|Announcing—the Descript Customer Obsession Hackathon Telethon (May 14–15)]] · Collaboration
 - [[Changes/Descript/2026-04-16-the-api-also-supports-model-context-protocol-mcp-connections-so-you-can-take-act|The API also supports Model Context Protocol (MCP) connections so you can take…]] · Apps and Integrations
 - [[Changes/Descript/2026-04-16-drive-media-in-the-media-sidebar|Drive media in the media sidebar]] · Interface Experience
@@ -101,7 +103,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
+- Earliest classified record in the tracked set (unreviewed): 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

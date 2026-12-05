@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 8db2f03d502794db45bc6c3f7d80dc697ad86e34bd9dc0063b1b775ae7567c19
+machine_hash: 64c4405457499553b505b6af3d9e49aa4bc2d94355297dd0ee16fbe7e40ca7a0
 product: dify
 product_name: Dify
 record:
@@ -65,6 +65,8 @@ type: change
 # **Text-to-Image with Stable-Diffusion 3.5:** Bring your text to life with the new…
 
 **Dify** · 2024-10-28 · [[Themes/apps-integrations|Apps and Integrations]] · [Official source](https://github.com/langgenius/dify/releases/tag/0.10.2) · from [[Releases/Dify/dify-2024-10-28-0-10-2-github-182221061-a0360387|v0.10.2]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -96,7 +98,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

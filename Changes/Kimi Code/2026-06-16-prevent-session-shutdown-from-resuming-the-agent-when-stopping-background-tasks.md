@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: change
-machine_hash: 77036151aff2e706521f29ec878ed718f0bc820de1e058036ba98b81c1853545
+machine_hash: 8d1e0d799c5ccc69f4f34d00a7eaed508fa3fd407d5c652e6d280b03e01d3e53
 product: kimi-code
 product_name: Kimi Code
 record:
@@ -62,6 +62,8 @@ type: change
 # Prevent session shutdown from resuming the agent when stopping background tasks
 
 **Kimi Code** · 2026-06-16 · [[Themes/agent-mode|Agent Mode]] · [Official source](https://github.com/MoonshotAI/kimi-code/blob/main/docs/en/release-notes/changelog.md) · from [[Releases/Kimi Code/kimi-code-2026-06-16-0-16-0-340aad9e|Kimi Code 0.16.0 (2026-06-16)]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -88,7 +90,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

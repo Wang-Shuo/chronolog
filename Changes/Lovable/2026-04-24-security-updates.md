@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: e5df62cb852c6b2b918130b0090e37d9b36b37142e3be83fa54df02820474188
+machine_hash: ef5df5de5a3d6d9d19a2f45db3fc8342d53087c2c1814ebe40e6f54e25830ad5
 product: lovable
 product_name: Lovable
 record:
@@ -87,6 +87,8 @@ type: change
 # Security updates
 
 **Lovable** · 2026-04-24 · [[Themes/safety-privacy|Safety and Privacy]] · Launch · [Official source](https://docs.lovable.dev/changelog) · from [[Releases/Lovable/lovable-2026-04-24-2026-04-24-4062672c|Lovable updates — 2026-04-24]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -127,10 +129,10 @@ type: change
 - [[Changes/Lovable/2026-04-24-knowledge-and-content-app-connectors-fireflies-gemini-enterprise-wordpress|Knowledge and content app connectors: Fireflies, Gemini Enterprise, WordPress]] · Model Support
 - [[Changes/Lovable/2026-04-24-labs-tab-the-labs-tab-has-been-removed-from-settings-github-branch-switching-is|Labs tab. The Labs tab has been removed from settings]] · Editor Experience
 - [[Changes/Lovable/2026-04-24-productivity-app-connectors-google-workspace-microsoft-365|Productivity app connectors: Google Workspace, Microsoft 365]] · Apps and Integrations
-- [[Changes/Lovable/2026-04-24-saml-2-0-single-sign-on-for-your-apps|SAML 2.0 single sign-on for your apps]] · Apps and Integrations
+- [[Changes/Lovable/2026-04-24-saml-2-0-single-sign-on-for-your-apps|SAML 2.0 single sign-on for your apps]] · Account and Access
 - [[Changes/Lovable/2026-04-24-chat-connectors-sentry-mcp|Chat connectors: Sentry MCP]] · Apps and Integrations
 - [[Changes/Lovable/2026-04-24-workspace-provisioning|Workspace provisioning]] · Enterprise and Administration
-- [[Changes/Lovable/2026-04-24-lovable-desktop-app|Lovable desktop app]] · Mobile and Desktop
+- [[Changes/Lovable/2026-04-24-lovable-desktop-app|Lovable desktop app]] · Apps and Integrations
 - [[Changes/Lovable/2026-04-24-public-project-visibility-public-project-visibility-has-been-removed-all-public|Public project visibility. Public project visibility has been removed]] · Other changes
 <!-- chronolog:end -->
 
@@ -138,13 +140,13 @@ type: change
 ## Nearby in Safety and Privacy
 
 - Earlier: 2026-04-24 · Codex CLI · [[Changes/Codex CLI/2026-04-24-9-safety-and-privacy-changes-in-rust-v0-125-0|9 Safety and Privacy changes in rust-v0.125.0]]
-- Later: 2026-04-25 · OpenCode · [[Changes/OpenCode/2026-04-25-core-lsp-permission-prompts-now-include-request-details-like-the-operation-file|Core LSP permission prompts now include request details like the operation, file…]]
+- Later: 2026-04-24 · Wispr Flow · [[Changes/Wispr Flow/2026-04-24-control-how-your-transcripts-are-stored-desktop|Control how your transcripts are stored (Desktop)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

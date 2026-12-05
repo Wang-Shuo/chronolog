@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: ce6d8c3aa33f94c05dcc707a4e064c7111272d48e0927327dba3a37e89975f7c
+machine_hash: 69e9c4d0f1e4a6292b064192fb26e478694a823ac1555cb43d803c9a4655695f
 product: open-webui
 product_name: Open WebUI
 record:
@@ -53,10 +53,11 @@ record:
   title: '> **Looking for an [Enterprise Plan](https://docs.openwebui.com/enterprise)?**'
   type: change
 related_changes:
+- '[[Changes/OpenHands/2025-05-12-added-self-hosted-gitlab-or-enterprise-github-host-settings-for-local-installati|Added
+  self-hosted gitlab or enterprise github host settings for local installation]]'
 - '[[Changes/Notion/2025-05-13-find-anything-with-enterprise-search|Find anything
   with enterprise search]]'
 - '[[Changes/Replit/2025-05-16-teams-and-enterprise|Teams and Enterprise]]'
-- '[[Changes/Replit/2025-05-16-scim-for-enterprise-customers|SCIM for Enterprise customers]]'
 source_release: '[[Releases/Open WebUI/open-webui-2025-05-19-v0-6-10-github-219374495-760ea7a9|open-webui-2025-05-19-v0-6-10-github-219374495-760ea7a9]]'
 source_type: github_releases
 theme: enterprise-admin
@@ -68,6 +69,8 @@ type: change
 # > **Looking for an [Enterprise Plan](https://docs.openwebui.com/enterprise)?**
 
 **Open WebUI** · 2025-05-19 · [[Themes/enterprise-admin|Enterprise and Administration]] · [Official source](https://github.com/open-webui/open-webui/releases/tag/v0.6.10) · from [[Releases/Open WebUI/open-webui-2025-05-19-v0-6-10-github-219374495-760ea7a9|v0.6.10]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -95,14 +98,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Enterprise and Administration
 
-- Earlier: 2025-05-16 · Replit · [[Changes/Replit/2025-05-16-scim-for-enterprise-customers|SCIM for Enterprise customers]]
+- Earlier: 2025-05-16 · Replit · [[Changes/Replit/2025-05-16-teams-and-enterprise|Teams and Enterprise]]
 - Later: 2025-05-23 · Replit · [[Changes/Replit/2025-05-23-teams-and-enterprise|Teams and Enterprise]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
+- Earliest classified record in the tracked set (unreviewed): 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

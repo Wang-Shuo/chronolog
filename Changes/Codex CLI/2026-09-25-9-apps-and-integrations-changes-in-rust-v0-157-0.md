@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: bfc817e1aa7a4f4ec0af301da27af4a1bb7fcdbfb2e235d36db5cf3fa1a8c33a
+machine_hash: eb3b0cc5f53fa1d8347cb32e466403e8820b6d23ffc4ae105babe8c8d5489128
 product: codex-cli
 product_name: Codex CLI
 record:
@@ -58,8 +58,7 @@ record:
   title: 9 Apps and Integrations changes in rust-v0.157.0
   type: change
 related_changes:
-- '[[Changes/Lovable/2026-09-24-create-update-and-publish-storyblok-content-from-your-app|Create,
-  update, and publish Storyblok content from your app]]'
+- '[[Changes/Windsurf/2026-09-24-devin-desktop|Devin Desktop]]'
 - '[[Changes/Claude/2026-09-25-build-plugins-for-claude|Build plugins for Claude]]'
 - '[[Changes/Claude Code/2026-09-25-14-apps-and-integrations-changes-in-v2-1-283|14
   Apps and Integrations changes in v2.1.283]]'
@@ -74,6 +73,8 @@ type: change
 # 9 Apps and Integrations changes in rust-v0.157.0
 
 **Codex CLI** · 2026-09-25 · [[Themes/apps-integrations|Apps and Integrations]] · Digest · [Official source](https://github.com/openai/codex/releases/tag/rust-v0.157.0) · from [[Releases/Codex CLI/codex-cli-2026-09-25-rust-v0-157-0-github-396234532-e8248ab3|0.157.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -129,7 +130,7 @@ Source: https://github.com/openai/codex/releases/tag/rust-v0.157.0
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

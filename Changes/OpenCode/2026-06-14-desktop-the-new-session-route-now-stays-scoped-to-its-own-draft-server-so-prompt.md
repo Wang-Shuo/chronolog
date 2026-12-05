@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 8130896a28b7523e40d44cce8b8c66b1ff071ab575498eea0a73d5605ff30e38
+machine_hash: 3cc229c7a28c07d342690f7c7c604cfe1acc3a200f715824a392164d314eff1b
 product: opencode
 product_name: OpenCode
 record:
@@ -64,6 +64,8 @@ type: change
 # Desktop The new session route now stays scoped to its own draft server, so prompts…
 
 **OpenCode** · 2026-06-14 · [[Themes/mobile-desktop|Mobile and Desktop]] · [Official source](https://opencode.ai/changelog/v1.17.7) · from [[Releases/OpenCode/opencode-2026-06-14-v1-17-7-af81a6ed|v1.17.7]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -90,7 +92,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

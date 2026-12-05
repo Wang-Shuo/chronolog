@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: d83bedf592b5106033708fd36a0adf702ba3547852033aaee12d80f72048c882
+machine_hash: ae663decb4e49617e348c3dd83a9e7a58b4cb340241f92af65e0daa98561fcbd
 product: raycast
 product_name: Raycast
 record:
@@ -63,6 +63,8 @@ type: change
 # Extensions : Clarified how uninstalling an extension affects its settings and data…
 
 **Raycast** · 2026-10-05 · [[Themes/apps-integrations|Apps and Integrations]] · [Official source](https://www.raycast.com/changelog/macos/2-6) · from [[Releases/Raycast/raycast-2026-10-05-macos-2-6-9acb3bc3|Raycast macos 2.6]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -74,9 +76,9 @@ type: change
 <!-- chronolog:begin region="context" -->
 ## Also in this release
 
-- [[Changes/Raycast/2026-10-05-file-search-the-file-indexer-uses-about-60-less-memory-when-it-updates-its-index|File Search : The file indexer uses about 60% less memory when it updates its index]] · Memory and Personalization
+- [[Changes/Raycast/2026-10-05-file-search-the-file-indexer-uses-about-60-less-memory-when-it-updates-its-index|File Search : The file indexer uses about 60% less memory when it updates its index]] · Reliability and Performance
 - [[Changes/Raycast/2026-10-05-2-pricing-model-changes-in-raycast-macos-2-6|2 Pricing Model changes in Raycast macos 2.6]] · Pricing Model
-- [[Changes/Raycast/2026-10-05-root-search-added-direct-search-results-for-more-settings-including-accessibilit|Root Search : Added direct search results for more settings, including Accessibility…]] · Accessibility and Localization
+- [[Changes/Raycast/2026-10-05-root-search-added-direct-search-results-for-more-settings-including-accessibilit|Root Search : Added direct search results for more settings, including Accessibility…]] · Interface Experience
 - [[Changes/Raycast/2026-10-05-auto-model|Auto Model]] · Model Support
 - [[Changes/Raycast/2026-10-05-2-developer-workflow-changes-in-raycast-macos-2-6|2 Developer Workflow changes in Raycast macos 2.6]] · Developer Workflow
 - [[Changes/Raycast/2026-10-05-10-reliability-and-performance-changes-in-raycast-macos-2-6|10 Reliability and Performance changes in Raycast macos 2.6]] · Reliability and Performance
@@ -95,7 +97,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

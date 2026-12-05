@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: d20b611c4accd31d6db67743c68a9045e39b21f80907c84b80c9a2995bf5e089
+machine_hash: 7e51cbcbdbe7b664f4d084236210d87ad32ec16191a4834d1421513f5e0bd3ab
 product: dify
 product_name: Dify
 record:
@@ -56,7 +56,7 @@ record:
   title: 8 Model Support changes in 1.11.3
   type: change
 related_changes:
-- '[[Changes/ElevenLabs/2026-01-12-scribe-v2|Scribe v2]]'
+- '[[Changes/ElevenLabs/2026-01-12-mcp-server|MCP Server]]'
 - '[[Changes/OpenCode/2026-01-12-core-fix-model-selection-in-title-generation-to-use-user-s-model-instead-of-assi|Core
   Fix model selection in title generation to use user''s model instead of assistant''s]]'
 - '[[Changes/Cline/2026-01-13-phase-in-responses-api-usage-instead-of-defaulting-for-every-supported-model|Phase
@@ -72,6 +72,8 @@ type: change
 # 8 Model Support changes in 1.11.3
 
 **Dify** · 2026-01-13 · [[Themes/model-support|Model Support]] · Digest · [Official source](https://github.com/langgenius/dify/releases/tag/1.11.3) · from [[Releases/Dify/dify-2026-01-13-1-11-3-github-276298566-1fe35168|v1.11.3]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -121,7 +123,7 @@ Source: https://github.com/langgenius/dify/releases/tag/1.11.3
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

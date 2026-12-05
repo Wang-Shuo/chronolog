@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: bf88a0478b2449c36a164c3b10d116c3caf407924ca3357fc968fa08718ff016
+machine_hash: d3902628e8a760d567f6dcbb9520c8f25a27f8f6816bfc2b0e0ccc328fe7d719
 product: opencode
 product_name: OpenCode
 record:
@@ -45,8 +45,8 @@ record:
   title: 2 Mobile and Desktop changes in v1.18.7 + 1
   type: change
 related_changes:
-- '[[Changes/Lovable/2026-07-24-open-projects-in-background-tabs-on-desktop|Open projects
-  in background tabs on desktop]]'
+- '[[Changes/Codex CLI/2026-07-21-3-mobile-and-desktop-changes-in-rust-v0-145-0|3
+  Mobile and Desktop changes in rust-v0.145.0]]'
 - '[[Changes/OpenCode/2026-07-24-15-mobile-and-desktop-changes-in-v1-18-5|15 Mobile
   and Desktop changes in v1.18.5]]'
 - '[[Changes/Open WebUI/2026-07-27-2-mobile-and-desktop-changes-in-v0-11-0|2 Mobile
@@ -62,6 +62,8 @@ type: change
 # 2 Mobile and Desktop changes in v1.18.7 + 1
 
 **OpenCode** · 2026-07-27 · [[Themes/mobile-desktop|Mobile and Desktop]] · Digest · [Official source](https://opencode.ai/changelog/v1.18.7) · from [[Releases/OpenCode/opencode-2026-07-27-v1-18-7-dcadc029|v1.18.7 + 1]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -93,7 +95,7 @@ Source: https://opencode.ai/changelog/v1.18.7
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

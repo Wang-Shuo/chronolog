@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: ed2c5cec32f9c93d01763d06348d3d51b08ecff1bd322b4d03a1b3395e1d6236
+machine_hash: 5011a821d45c1978e8c80160de60928c9333a5a50963615e63a4517bf6f313a2
 product: notion
 product_name: Notion
 record:
@@ -59,6 +59,8 @@ type: change
 # Share your Notion Workers
 
 **Notion** · 2026-07-09 · [[Themes/collaboration|Collaboration]] · [Official source](https://www.notion.com/releases/2026-07-09) · from [[Releases/Notion/notion-2026-07-09-https-www-notion-com-releases-2026-07-09-3550a6e9|Share Notion Workers across your team]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -83,7 +85,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
+- Earliest classified record in the tracked set (unreviewed): 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

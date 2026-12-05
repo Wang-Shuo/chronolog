@@ -1,23 +1,23 @@
 ---
 card_id: raycast-2026-04-10-32ee69
 date: '2026-04-10'
-description: 'Raycast · 2026-04-10 · Developer Workflow: What’s New : Added a setting
+description: 'Raycast · 2026-04-10 · Interface Experience: What’s New : Added a setting
   to the Changelog command to disable “What’s new?” items in the root search'
 diffusion:
-  first_in_tracked: '[[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter
-    Colors]]'
+  first_in_tracked: '[[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed
+    Sidebar]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 2768
+  lag_days: 2553
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
-  theme: developer-workflow
+  theme: interface-experience
   tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 5b9633b7f2c2e2b64de001e3f6f7e6412f8274423770ddc58064f28005db656b
+machine_hash: f4e9674ba29c3d9eeda7cc30fc893248f63c54768930554cc18ad756c0b49194
 product: raycast
 product_name: Raycast
 record:
@@ -40,22 +40,21 @@ record:
   slug: what-s-new-added-a-setting-to-the-changelog-command-to-disable-what-s-new-items
   source_release: raycast-2026-04-10-macos-0-53-d57fb79a
   source_type: raycast_changelog
-  theme: developer-workflow
-  theme_matches: []
-  theme_resolution: manual-semantic-rule-v1
+  theme: interface-experience
+  theme_resolution: semantic-boundary-review-v1
   title: 'What’s New : Added a setting to the Changelog command to disable “What’s
     new?” items…'
   type: change
 related_changes:
-- '[[Changes/GitHub Copilot CLI/2026-04-10-terminal-state-alt-screen-cursor-raw-mode-is-restored-correctly-after-cli-crashe|Terminal
-  state (alt screen, cursor, raw mode) is restored correctly after CLI…]]'
-- '[[Changes/GitHub Copilot CLI/2026-04-10-2-developer-workflow-changes-in-v1-0-23|2
-  Developer Workflow changes in v1.0.23]]'
-- '[[Changes/OpenCode/2026-04-10-2-developer-workflow-changes-in-v1-4-3|2 Developer
-  Workflow changes in v1.4.3]]'
+- '[[Changes/Codex CLI/2026-04-10-10-interface-experience-changes-in-rust-v0-119-0|10
+  Interface Experience changes in rust-v0.119.0]]'
+- '[[Changes/GitHub Copilot CLI/2026-04-10-slash-command-picker-shows-full-skill-descriptions-and-a-refined-scrollbar|Slash
+  command picker shows full skill descriptions and a refined scrollbar]]'
+- '[[Changes/Raycast/2026-04-10-raycast-notes-added-show-notes-toggle-in-menu-bar-and-escape-key-loses-focus-set|Raycast
+  Notes: Added “Show Notes Toggle in Menu Bar” and “Escape Key Loses Focus” settings]]'
 source_release: '[[Releases/Raycast/raycast-2026-04-10-macos-0-53-d57fb79a|raycast-2026-04-10-macos-0-53-d57fb79a]]'
 source_type: raycast_changelog
-theme: developer-workflow
+theme: interface-experience
 title: 'What’s New : Added a setting to the Changelog command to disable “What’s new?”
   items…'
 type: change
@@ -64,7 +63,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # What’s New : Added a setting to the Changelog command to disable “What’s new?” items…
 
-**Raycast** · 2026-04-10 · [[Themes/developer-workflow|Developer Workflow]] · [Official source](https://www.raycast.com/changelog/macos/0-53) · from [[Releases/Raycast/raycast-2026-04-10-macos-0-53-d57fb79a|Raycast macos 0.53]]
+**Raycast** · 2026-04-10 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://www.raycast.com/changelog/macos/0-53) · from [[Releases/Raycast/raycast-2026-04-10-macos-0-53-d57fb79a|Raycast macos 0.53]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -83,16 +84,16 @@ type: change
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Developer Workflow
+## Nearby in Interface Experience
 
-- Earlier: 2026-04-10 · OpenCode · [[Changes/OpenCode/2026-04-10-2-developer-workflow-changes-in-v1-4-3|2 Developer Workflow changes in v1.4.3]]
-- Later: 2026-04-13 · Claude Code · [[Changes/Claude Code/2026-04-13-2-developer-workflow-changes-in-v2-1-105|2 Developer Workflow changes in v2.1.105]]
+- Earlier: 2026-04-10 · GitHub Copilot CLI · [[Changes/GitHub Copilot CLI/2026-04-10-slash-command-picker-shows-full-skill-descriptions-and-a-refined-scrollbar|Slash command picker shows full skill descriptions and a refined scrollbar]]
+- Later: 2026-04-11 · Codex CLI · [[Changes/Codex CLI/2026-04-11-2-interface-experience-changes-in-rust-v0-120-0|2 Interface Experience changes in rust-v0.120.0]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -1,23 +1,24 @@
 ---
 card_id: windsurf-2026-02-12-6a2db4
 date: '2026-02-12'
-description: 'Windsurf · 2026-02-12 · Collaboration: Cloud configuration for Cascade
-  Hooks is now available for enterprise teams via the cloud dashboard'
+description: 'Windsurf · 2026-02-12 · Account and Access: Cloud configuration for
+  Cascade Hooks is now available for enterprise teams via the cloud dashboard'
 diffusion:
-  first_in_tracked: '[[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create
-    a team here: (source link)]]'
+  first_in_tracked: "[[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign
+    into Notion with your Apple ID \U0001F5DD️ The perfect combination of speedy and
+    secure]]"
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 2589
+  lag_days: 2025
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
-  theme: collaboration
+  theme: account-access
   tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 932911a81a308b327651374dcfe147e78a359ea900325001de8f3b99914bc0d9
+machine_hash: 174a3f85660d48fd6137c098d92171415886924ca875c1fb5e26c8d93480b906
 product: windsurf
 product_name: Windsurf
 record:
@@ -40,29 +41,20 @@ record:
   slug: enterprise-team-improvements
   source_release: windsurf-2026-02-12-v1-9552-21-a7b8c5ab
   source_type: windsurf_changelog
-  theme: collaboration
-  theme_matches:
-  - matched_terms:
-    - team
-    - teams
-    score: 100
-    theme: collaboration
-  - matched_terms:
-    - enterprise
-    score: 50
-    theme: enterprise-admin
+  theme: account-access
+  theme_resolution: semantic-boundary-review-v1
   title: Enterprise & Team Improvements
   type: change
 related_changes:
-- '[[Changes/Codex CLI/2026-02-11-11294-chore-put-crypto-provider-logic-in-a-shared-crate-bolinfest|♯11294
-  chore: put crypto provider logic in a shared crate @bolinfest]]'
-- '[[Changes/Cline/2026-02-12-telemetry-route-posthog-networking-through-proxy-aware-shared-fetch-and-ensure-t|Telemetry:
-  route PostHog networking through proxy-aware shared fetch and ensure…]]'
-- '[[Changes/Open WebUI/2026-02-12-2-collaboration-changes-in-v0-8-0|2 Collaboration
-  changes in v0.8.0]]'
+- '[[Changes/Codex CLI/2026-02-12-11521-test-app-server-stabilize-app-list-thread-feature-flag-test-by-using-file|♯11521
+  test(app-server): stabilize app/list thread feature-flag test by using…]]'
+- '[[Changes/Open WebUI/2026-02-12-6-account-and-access-changes-in-v0-8-0|6 Account
+  and Access changes in v0.8.0]]'
+- '[[Changes/OpenCode/2026-02-12-desktop-normalize-oauth-error-messages|Desktop Normalize
+  OAuth error messages]]'
 source_release: '[[Releases/Windsurf/windsurf-2026-02-12-v1-9552-21-a7b8c5ab|windsurf-2026-02-12-v1-9552-21-a7b8c5ab]]'
 source_type: windsurf_changelog
-theme: collaboration
+theme: account-access
 title: Enterprise & Team Improvements
 type: change
 ---
@@ -70,7 +62,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # Enterprise & Team Improvements
 
-**Windsurf** · 2026-02-12 · [[Themes/collaboration|Collaboration]] · Launch · [Official source](https://docs.devin.ai/desktop/changelog#v1-9552-21) · from [[Releases/Windsurf/windsurf-2026-02-12-v1-9552-21-a7b8c5ab|v1.9552.21]]
+**Windsurf** · 2026-02-12 · [[Themes/account-access|Account and Access]] · Launch · [Official source](https://docs.devin.ai/desktop/changelog#v1-9552-21) · from [[Releases/Windsurf/windsurf-2026-02-12-v1-9552-21-a7b8c5ab|v1.9552.21]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -89,16 +83,16 @@ type: change
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Collaboration
+## Nearby in Account and Access
 
-- Earlier: 2026-02-12 · Open WebUI · [[Changes/Open WebUI/2026-02-12-2-collaboration-changes-in-v0-8-0|2 Collaboration changes in v0.8.0]]
-- Later: 2026-02-13 · ChatGPT · [[Changes/ChatGPT/2026-02-13-cleaner-select-all-behavior-cmd-a-cmd-a-now-selects-only-the-conversation-conten|Cleaner “Select All” behavior (Cmd+A)]]
+- Earlier: 2026-02-12 · OpenCode · [[Changes/OpenCode/2026-02-12-desktop-normalize-oauth-error-messages|Desktop Normalize OAuth error messages]]
+- Later: 2026-02-13 · Claude Code · [[Changes/Claude Code/2026-02-13-added-claude-auth-login-claude-auth-status-and-claude-auth-logout-cli-subcommand|Added claude auth login, claude auth status, and claude auth logout CLI subcommands]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

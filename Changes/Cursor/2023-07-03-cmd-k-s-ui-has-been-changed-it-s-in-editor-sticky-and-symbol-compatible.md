@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 08c390bfdd420e7abf48137716e47cd248b451e0b3fe90260f2b2a15b73c21ba
+machine_hash: 1959aa8394f60dd69645dda4964f00da44d72575baa4a997f2160e8dcefdde68
 product: cursor
 product_name: Cursor
 record:
@@ -57,6 +57,8 @@ type: change
 # Cmd+K's UI has been changed: it's in-editor, "sticky," and @-symbol-compatible
 
 **Cursor** · 2023-07-03 · [[Themes/editor-experience|Editor Experience]] · [Official source](https://cursor.com/changelog/0-2-39) · from [[Releases/Cursor/cursor-2023-07-03-0-2-39-https-cursor-com-changelog-0-2-39-cbfe6a5f|New inline edits]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -83,7 +85,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

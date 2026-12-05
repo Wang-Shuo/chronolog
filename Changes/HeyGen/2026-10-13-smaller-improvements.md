@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 68a92b1586fa33d324aad1be240295770292dbd2f38e551adffb7e8565dd2b2d
+machine_hash: c9cad192be72165642d4755ef4bec8b8479f872bc58ba8d00ec60eaa11b80f32
 product: heygen
 product_name: HeyGen
 record:
@@ -75,6 +75,8 @@ type: change
 # Smaller improvements
 
 **HeyGen** · 2026-10-13 · [[Themes/multimodal|Multimodal Input]] · Launch · [Official source](https://heygen.noticeable.news/publications/october-2026-enterprise-web-releases) · from [[Releases/HeyGen/heygen-2026-10-13-https-heygen-noticeable-news-publications-october-2026-enterpris-4784ae14|October 2026 Enterprise Web Releases]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -128,7 +130,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

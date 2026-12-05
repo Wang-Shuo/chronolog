@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 48240a5fafb3e3b4ec5e006b277b3a65b5c622551daacb9a7bfe6db71e25a73a
+machine_hash: ed810151c2a81e18b2bbdbf1c7401c6ecad224adab512d6c7e4169dc256a0c07
 product: devin
 product_name: Devin
 record:
@@ -66,6 +66,8 @@ type: change
 # Transcript Polish
 
 **Devin** · 2026-10-02 · [[Themes/agent-mode|Agent Mode]] · Launch · [Official source](https://docs.devin.ai/release-notes/2026) · from [[Releases/Devin/devin-2026-10-02-2026-10-02-3eeb4015|Devin updates — 2026-10-02]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -82,12 +84,12 @@ type: change
 - [[Changes/Devin/2026-10-02-sidebar-search-and-filters|Sidebar Search and Filters]] · Interface Experience
 - [[Changes/Devin/2026-10-02-github-comments-that-start-sessions-get-an-reaction|GitHub Comments That Start Sessions Get an 👀 Reaction]] · Developer Workflow
 - [[Changes/Devin/2026-10-02-mcp-connect-card-in-sessions|MCP Connect Card in Sessions]] · Apps and Integrations
-- [[Changes/Devin/2026-10-02-microsoft-teams-polish|Microsoft Teams Polish]] · Collaboration
+- [[Changes/Devin/2026-10-02-microsoft-teams-polish|Microsoft Teams Polish]] · Apps and Integrations
 - [[Changes/Devin/2026-10-02-test-recording-viewer-fullscreen|Test Recording Viewer Fullscreen]] · Interface Experience
 - [[Changes/Devin/2026-10-02-select-all-findings-of-a-severity|Select All Findings of a Severity]] · Safety and Privacy
 - [[Changes/Devin/2026-10-02-bitbucket-data-center-oauth-apps|Bitbucket Data Center OAuth Apps]] · Account and Access
 - [[Changes/Devin/2026-10-02-organization-and-enterprise-mcp-authentication-editors|Organization and Enterprise MCP Authentication Editors]] · Account and Access
-- [[Changes/Devin/2026-10-02-microsoft-teams-access-settings-are-enforced|Microsoft Teams Access Settings Are Enforced]] · Collaboration
+- [[Changes/Devin/2026-10-02-microsoft-teams-access-settings-are-enforced|Microsoft Teams Access Settings Are Enforced]] · Search and Browsing
 - [[Changes/Devin/2026-10-02-plugin-previews-before-install|Plugin Previews Before Install]] · Apps and Integrations
 - [[Changes/Devin/2026-10-02-outposts|Outposts]] · Editor Experience
 - [[Changes/Devin/2026-10-02-jira-invalid-webhook-connections-surface-immediately|Jira: Invalid Webhook Connections Surface Immediately]] · Apps and Integrations
@@ -107,7 +109,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

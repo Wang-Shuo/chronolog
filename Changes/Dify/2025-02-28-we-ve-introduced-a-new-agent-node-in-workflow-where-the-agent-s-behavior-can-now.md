@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: change
-machine_hash: 1828453230dad3905fa421ff5acbb57a2c5f5fb70f88393776467e5b65d5c26b
+machine_hash: ef965cf0a080a200b5a4b1155064dac876a2ddb739223fbd9b55e1b96acba8b0
 product: dify
 product_name: Dify
 record:
@@ -75,6 +75,8 @@ type: change
 # We've introduced a new Agent node in Workflow, where the agent's behavior can now…
 
 **Dify** · 2025-02-28 · [[Themes/agent-mode|Agent Mode]] · [Official source](https://github.com/langgenius/dify/releases/tag/1.0.0) · from [[Releases/Dify/dify-2025-02-28-1-0-0-github-202962689-d5695ce1|v1.0.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -104,7 +106,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

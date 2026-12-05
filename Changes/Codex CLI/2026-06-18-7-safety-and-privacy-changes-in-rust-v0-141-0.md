@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: dbbf2115c75a9cc5190ce60c48d1ea5da7273bddef96fc14eb4b3eccc1ee9dfb
+machine_hash: e4ab9ba54318cebcbeeea62123e0728a0e62552c514e9901187cdaecbd084395
 product: codex-cli
 product_name: Codex CLI
 record:
@@ -56,10 +56,10 @@ record:
   title: 7 Safety and Privacy changes in rust-v0.141.0
   type: change
 related_changes:
-- '[[Changes/Claude Code/2026-06-17-added-sandbox-allowappleevents-opt-in-setting-that-lets-sandboxed-commands-send|Added
-  sandbox.allowAppleEvents opt-in setting that lets sandboxed commands send…]]'
 - '[[Changes/Devin/2026-06-17-devin-review-security-findings|Devin Review: Security
   Findings]]'
+- '[[Changes/Wispr Flow/2026-06-17-updated-data-controls-desktop|Updated data controls
+  (Desktop)]]'
 - '[[Changes/ChatGPT/2026-06-18-app-permission-controls-you-can-now-choose-when-chatgpt-asks-before-using-connec|App
   permission controls: You can now choose when ChatGPT asks before using connected
   apps]]'
@@ -74,6 +74,8 @@ type: change
 # 7 Safety and Privacy changes in rust-v0.141.0
 
 **Codex CLI** · 2026-06-18 · [[Themes/safety-privacy|Safety and Privacy]] · Digest · [Official source](https://github.com/openai/codex/releases/tag/rust-v0.141.0) · from [[Releases/Codex CLI/codex-cli-2026-06-18-rust-v0-141-0-github-341160952-94bdbd75|0.141.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -120,7 +122,7 @@ Source: https://github.com/openai/codex/releases/tag/rust-v0.141.0
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: ae0424f48e232bf924e0a4628a020738a73a26b35a07274ddf75dd61336516fa
+machine_hash: 84fbbe299fc4624e5ba053af9449e9869b2d3ef357a8d440334cb7bd453bec1d
 product: runway
 product_name: Runway
 record:
@@ -46,7 +46,8 @@ record:
   title: Aleph
   type: change
 related_changes:
-- '[[Changes/Descript/2025-05-20-avatar-update|Avatar update]]'
+- '[[Changes/Manus/2025-06-09-manus-isn-t-just-where-you-generate-videos-it-s-where-you-craft-cinematic-experi|Manus
+  isn''t just where you generate videos — it''s where you craft cinematic experiences]]'
 - '[[Changes/Midjourney/2025-06-18-today-s-video-workflow-will-be-called-image-to-video|Today’s
   Video workflow will be called “Image-to-Video”]]'
 - '[[Changes/Midjourney/2025-07-25-you-can-now-create-looping-videos-2-you-can-now-make-videos-with-a-specific-star|Create
@@ -62,6 +63,8 @@ type: change
 # Aleph
 
 **Runway** · 2025-07-31 · [[Themes/video-generation|Video Generation]] · Launch · [Official source](https://runway.com/changelog) · from [[Releases/Runway/runway-2025-07-31-2025-07-31-aleph-11c7f5c9|Aleph]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -84,7 +87,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-10-21 · Descript · [[Changes/Descript/2020-10-21-descript-now-supports-additional-video-editing-features-to-help-you-create-profe|Descript now supports additional video editing features to help you create…]]
+- Earliest classified record in the tracked set (unreviewed): 2020-10-21 · Descript · [[Changes/Descript/2020-10-21-descript-now-supports-additional-video-editing-features-to-help-you-create-profe|Descript now supports additional video editing features to help you create…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

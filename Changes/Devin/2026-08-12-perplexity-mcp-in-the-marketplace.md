@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 9119ee9c12476e6a7f4e820653cce4940ceab04f9d077c6a4cdbe639c2685cca
+machine_hash: 1806cd53cff1d0d1d2f8d88ab57778f51e198348c6911272589362bf1fe56187
 product: devin
 product_name: Devin
 record:
@@ -57,6 +57,8 @@ type: change
 # Perplexity MCP in the Marketplace
 
 **Devin** · 2026-08-12 · [[Themes/apps-integrations|Apps and Integrations]] · Launch · [Official source](https://docs.devin.ai/release-notes/2026) · from [[Releases/Devin/devin-2026-08-12-2026-08-12-e1f9d06e|Devin updates — 2026-08-12]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -88,7 +90,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

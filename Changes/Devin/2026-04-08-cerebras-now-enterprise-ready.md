@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 592aa8457f1a9edc81cb56e64784a49d67a25c81c2e31c18d4b8a680fdff5efe
+machine_hash: 9896a149e263d6784ad516c34ce66de97fdf51c0131f656f7966037870af5cf5
 product: devin
 product_name: Devin
 record:
@@ -61,6 +61,8 @@ type: change
 # Cerebras Now Enterprise-Ready
 
 **Devin** · 2026-04-08 · [[Themes/enterprise-admin|Enterprise and Administration]] · Launch · [Official source](https://docs.devin.ai/release-notes/2026) · from [[Releases/Devin/devin-2026-04-08-2026-04-08-3dc09012|Devin updates — 2026-04-08]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -97,7 +99,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
+- Earliest classified record in the tracked set (unreviewed): 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 64028c445f1ee119f9a1aa3f9eb1bb52434c37fae2e1eb52220bcfffe4bdf4a7
+machine_hash: e0669c4559ba871295907ddfe10b3a07dd4a71fa86a22093547a3a992728bd28
 product: github-copilot-cli
 product_name: GitHub Copilot CLI
 record:
@@ -68,6 +68,8 @@ type: change
 # Shutdown MCP servers after subagent execution completes
 
 **GitHub Copilot CLI** · 2026-01-07 · [[Themes/apps-integrations|Apps and Integrations]] · [Official source](https://github.com/github/copilot-cli/releases/tag/v0.0.375) · from [[Releases/GitHub Copilot CLI/github-copilot-cli-2026-01-07-v0-0-375-github-274877631-649eff91|0.0.375]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -95,7 +97,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

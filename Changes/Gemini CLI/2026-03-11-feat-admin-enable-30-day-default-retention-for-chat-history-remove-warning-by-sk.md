@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: ad555495342055923e75993a7915918b2da8d3309f07e5436842748ec2fa4761
+machine_hash: 093041f1594bca72fd67c4bff1bafa4307809159114bc10e407326e0fcc9d747
 product: gemini-cli
 product_name: Gemini CLI
 record:
@@ -61,6 +61,8 @@ type: change
 # feat(admin): enable 30 day default retention for chat history & remove warning
 
 **Gemini CLI** · 2026-03-11 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://github.com/google-gemini/gemini-cli/releases/tag/v0.33.0) · from [[Releases/Gemini CLI/gemini-cli-2026-03-11-v0-33-0-github-295447024-03392937|Release v0.33.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -94,7 +96,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

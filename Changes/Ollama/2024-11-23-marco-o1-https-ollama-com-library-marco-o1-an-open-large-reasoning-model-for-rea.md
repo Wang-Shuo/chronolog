@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 5cd74207bdc4853b4489e6cfda210ba6c4c5eb2841c3c8372e30afbfcda0f8f6
+machine_hash: 450d9e8793d4ef5d7b3dd7d14fab5b5609319817a8168b86a02b3b5f6cf3fedf
 product: ollama
 product_name: Ollama
 record:
@@ -66,6 +66,8 @@ type: change
 # [Marco-o1](https://ollama.com/library/marco-o1): An open large reasoning model…
 
 **Ollama** · 2024-11-23 · [[Themes/model-support|Model Support]] · [Official source](https://github.com/ollama/ollama/releases/tag/v0.4.4) · from [[Releases/Ollama/ollama-2024-11-23-v0-4-4-github-187077058-10101e63|v0.4.4]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -90,7 +92,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

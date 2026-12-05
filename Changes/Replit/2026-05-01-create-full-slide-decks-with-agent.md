@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: launch
-machine_hash: 243df0feeb57b288cc0350f9e1926b4d55f4c29fde341606b01dcca30daeda9b
+machine_hash: c2a135e9cb4063cc0dbe51637592746ba034cad6ba46412071687be1ffe38079
 product: replit
 product_name: Replit
 record:
@@ -52,9 +52,9 @@ record:
   title: Create full Slide Decks with Agent
   type: change
 related_changes:
+- '[[Changes/Superwhisper/2026-04-29-added-support-for-pi-coding-agent|Added support
+  for Pi coding agent]]'
 - '[[Changes/Windsurf/2026-04-29-devin-agent-in-windsurf|Devin Agent in Windsurf]]'
-- '[[Changes/Codex CLI/2026-04-30-19-agent-mode-changes-in-rust-v0-128-0|19 Agent
-  Mode changes in rust-v0.128.0]]'
 - '[[Changes/GitHub Copilot CLI/2026-05-01-3-agent-mode-changes-in-v1-0-40|3 Agent
   Mode changes in v1.0.40]]'
 source_release: '[[Releases/Replit/replit-2026-05-01-2026-05-01-1a235a49|replit-2026-05-01-2026-05-01-1a235a49]]'
@@ -68,6 +68,8 @@ type: change
 # Create full Slide Decks with Agent
 
 **Replit** · 2026-05-01 · [[Themes/agent-mode|Agent Mode]] · Launch · [Official source](https://docs.replit.com/updates/2026/05/01/changelog) · from [[Releases/Replit/replit-2026-05-01-2026-05-01-1a235a49|Replit updates — 2026-05-01]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -79,8 +81,7 @@ type: change
 <!-- chronolog:begin region="context" -->
 ## Also in this release
 
-- [[Changes/Replit/2026-05-01-agent|Agent]] · Agent Mode
-- [[Changes/Replit/2026-05-01-replit-app-monitoring-keeps-an-eye-on-your-published-apps|Replit App Monitoring keeps an eye on your published apps]] · Apps and Integrations
+- [[Changes/Replit/2026-05-01-replit-app-monitoring-keeps-an-eye-on-your-published-apps|Replit App Monitoring keeps an eye on your published apps]] · Agent Mode
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
@@ -93,7 +94,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

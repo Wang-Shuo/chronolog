@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: c7fce9fa5610bdfc3b27a52be75bbc0c835027d7b5624aeff22fe22750074d4d
+machine_hash: 66dca7501cb77381148f25c1804a795449a37f679264a2857cb68953c3479be4
 product: gemini
 product_name: Gemini
 record:
@@ -88,6 +88,8 @@ type: change
 # Add your own files to Deep Research and bring reports to life in Canvas, all on Gemini 2.5
 
 **Gemini** · 2025-05-20 · [[Themes/model-support|Model Support]] · Launch · [Official source](https://gemini.google/us/release-notes/?hl=en) · from [[Releases/Gemini/gemini-2025-05-20-2025-05-20-3970ada9|Gemini updates — 2025-05-20]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -121,7 +123,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

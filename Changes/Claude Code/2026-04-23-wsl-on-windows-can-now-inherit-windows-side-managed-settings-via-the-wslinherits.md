@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: ac0430f85f282d650e4faa04aeeea87356c14519985b01b20bc5d76bd1b3c102
+machine_hash: a099f710596ac85ea41ca1ab17b1ef91ce1d65957f02dff5cea20e05ef72869c
 product: claude-code
 product_name: Claude Code
 record:
@@ -60,6 +60,8 @@ type: change
 # WSL on Windows can now inherit Windows-side managed settings…
 
 **Claude Code** · 2026-04-23 · [[Themes/developer-workflow|Developer Workflow]] · [Official source](https://github.com/anthropics/claude-code/releases/tag/v2.1.118) · from [[Releases/Claude Code/claude-code-2026-04-23-v2-1-118-github-312487295-b3c6b04c|v2.1.118]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -90,7 +92,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
+- Earliest classified record in the tracked set (unreviewed): 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

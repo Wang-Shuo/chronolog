@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 25742dcc012def661bb9999ae62177ed20fc34499c18054c7c8b957e4a85a992
+machine_hash: 54b26122d7b5d6bdf6638c0caef133969a1902b13a197bf38910127229cec38a
 product: codex-cli
 product_name: Codex CLI
 record:
@@ -41,11 +41,11 @@ record:
   title: '#2528 Fix login for internal employees'
   type: change
 related_changes:
-- '[[Changes/Open WebUI/2025-08-21-3-account-and-access-changes-in-v0-6-23|3 Account
-  and Access changes in v0.6.23]]'
 - '[[Changes/Devin/2025-08-22-figma-mcp-oauth-support|Figma MCP OAuth Support]]'
 - "[[Changes/Open WebUI/2025-08-22-redis-user-session-reliability-fixed-a-problem-affecting-the-saving-of-user-sess|\U0001F6E1️
   Redis User Session Reliability]]"
+- '[[Changes/Replit/2025-08-22-multiple-sso-providers-for-enterprise|Multiple SSO
+  providers for Enterprise]]'
 source_release: '[[Releases/Codex CLI/codex-cli-2025-08-26-rust-v0-24-0-github-242647588-70fa432e|codex-cli-2025-08-26-rust-v0-24-0-github-242647588-70fa432e]]'
 source_type: github_releases
 theme: account-access
@@ -57,6 +57,8 @@ type: change
 # #2528 Fix login for internal employees
 
 **Codex CLI** · 2025-08-26 · [[Themes/account-access|Account and Access]] · [Official source](https://github.com/openai/codex/releases/tag/rust-v0.24.0) · from [[Releases/Codex CLI/codex-cli-2025-08-26-rust-v0-24-0-github-242647588-70fa432e|0.24.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -85,14 +87,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Account and Access
 
-- Earlier: 2025-08-22 · Open WebUI · [[Changes/Open WebUI/2025-08-22-redis-user-session-reliability-fixed-a-problem-affecting-the-saving-of-user-sess|🛡️ Redis User Session Reliability]]
+- Earlier: 2025-08-22 · Replit · [[Changes/Replit/2025-08-22-multiple-sso-providers-for-enterprise|Multiple SSO providers for Enterprise]]
 - Later: 2025-08-27 · Dify · [[Changes/Dify/2025-08-27-7-account-and-access-changes-in-1-8-0|7 Account and Access changes in 1.8.0]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

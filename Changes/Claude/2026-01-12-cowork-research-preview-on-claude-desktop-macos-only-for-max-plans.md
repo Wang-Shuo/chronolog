@@ -1,24 +1,24 @@
 ---
 card_id: claude-2026-01-12-e8b709
 date: '2026-01-12'
-description: 'Claude · 2026-01-12 · Mobile and Desktop: Cowork brings Claude Code''s
+description: 'Claude · 2026-01-12 · Apps and Integrations: Cowork brings Claude Code''s
   agentic capabilities to the Claude desktop app for knowledge work beyond coding.
-  It runs…'
+  It…'
 diffusion:
-  first_in_tracked: '[[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command
-    + R to insert a speaker label (ctrl + R on Windows)]]'
+  first_in_tracked: '[[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If
+    you have a recording with each speaker with a different microphone, or saved…]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 2619
+  lag_days: 2586
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
-  theme: mobile-desktop
+  theme: apps-integrations
   tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: f4435f4ff70050cecc0588f1b3001f49579e2ebe7e5f7a808ec246206f7beab9
+machine_hash: a6f36b4376fc77a7541c130875d9ae0ca9b3ca9efcd9a2fd7df4fbdaf5344847
 product: claude
 product_name: Claude
 record:
@@ -44,19 +44,19 @@ record:
   slug: cowork-research-preview-on-claude-desktop-macos-only-for-max-plans
   source_release: claude-2026-01-12-2026-01-12-102f5bca
   source_type: claude_changelog
-  theme: mobile-desktop
+  theme: apps-integrations
+  theme_resolution: semantic-boundary-review-v1
   title: Cowork research preview on Claude Desktop (macOS only) for Max plans
   type: change
 related_changes:
-- '[[Changes/OpenCode/2026-01-09-4-mobile-and-desktop-changes-in-v1-1-8|4 Mobile and
-  Desktop changes in v1.1.8]]'
-- '[[Changes/OpenCode/2026-01-11-5-mobile-and-desktop-changes-in-v1-1-13|5 Mobile
-  and Desktop changes in v1.1.13]]'
-- '[[Changes/Claude/2026-01-12-health-and-fitness-data-on-claude-mobile|Health and
-  fitness data on Claude Mobile]]'
+- '[[Changes/Replit/2026-01-09-made-with-replit-badge|Made with Replit badge]]'
+- '[[Changes/Cline/2026-01-10-2-apps-and-integrations-changes-in-v3-49-0|2 Apps and
+  Integrations changes in v3.49.0]]'
+- '[[Changes/OpenCode/2026-01-11-ensure-codex-built-in-plugin-is-always-available|Ensure
+  Codex built-in plugin is always available]]'
 source_release: '[[Releases/Claude/claude-2026-01-12-2026-01-12-102f5bca|claude-2026-01-12-2026-01-12-102f5bca]]'
 source_type: claude_changelog
-theme: mobile-desktop
+theme: apps-integrations
 title: Cowork research preview on Claude Desktop (macOS only) for Max plans
 type: change
 ---
@@ -64,7 +64,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # Cowork research preview on Claude Desktop (macOS only) for Max plans
 
-**Claude** · 2026-01-12 · [[Themes/mobile-desktop|Mobile and Desktop]] · Launch · [Official source](https://support.claude.com/en/articles/12138966-release-notes#h_8ada72e390) · from [[Releases/Claude/claude-2026-01-12-2026-01-12-102f5bca|Claude updates — 2026-01-12]]
+**Claude** · 2026-01-12 · [[Themes/apps-integrations|Apps and Integrations]] · Launch · [Official source](https://support.claude.com/en/articles/12138966-release-notes#h_8ada72e390) · from [[Releases/Claude/claude-2026-01-12-2026-01-12-102f5bca|Claude updates — 2026-01-12]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -83,16 +85,16 @@ type: change
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Mobile and Desktop
+## Nearby in Apps and Integrations
 
-- Earlier: 2026-01-11 · OpenCode · [[Changes/OpenCode/2026-01-11-5-mobile-and-desktop-changes-in-v1-1-13|5 Mobile and Desktop changes in v1.1.13]]
-- Later: 2026-01-12 · OpenCode · [[Changes/OpenCode/2026-01-12-3-mobile-and-desktop-changes-in-v1-1-15|3 Mobile and Desktop changes in v1.1.15]]
+- Earlier: 2026-01-11 · OpenCode · [[Changes/OpenCode/2026-01-11-ensure-codex-built-in-plugin-is-always-available|Ensure Codex built-in plugin is always available]]
+- Later: 2026-01-12 · OpenCode · [[Changes/OpenCode/2026-01-12-core-bump-copilot-plugin-version|Core Bump Copilot plugin version]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

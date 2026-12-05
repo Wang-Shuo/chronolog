@@ -1,23 +1,23 @@
 ---
 card_id: raycast-2026-03-27-bdbbd9
 date: '2026-03-27'
-description: 'Raycast · 2026-03-27 · Developer Workflow: Keep your workspace tidy
+description: 'Raycast · 2026-03-27 · Interface Experience: Keep your workspace tidy
   with custom window management commands to resize and position your windows.'
 diffusion:
-  first_in_tracked: '[[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter
-    Colors]]'
+  first_in_tracked: '[[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed
+    Sidebar]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 2754
+  lag_days: 2539
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
-  theme: developer-workflow
+  theme: interface-experience
   tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: e187d86ebf7cd6138ce4c2d70d77b60bea5ad08424fe6995059312feda61fd21
+machine_hash: ca6428091e1e815c508184f1af0c8dc452a6f05dbb938774a7effb629dcc2974
 product: raycast
 product_name: Raycast
 record:
@@ -41,21 +41,20 @@ record:
   slug: keep-your-workspace-tidy-with-custom-window-management-commands-to-resize-and-po
   source_release: raycast-2026-03-27-windows-0-51-f0c735b0
   source_type: raycast_changelog
-  theme: developer-workflow
-  theme_matches: []
-  theme_resolution: manual-semantic-rule-v1
+  theme: interface-experience
+  theme_resolution: semantic-boundary-review-v1
   title: Keep your workspace tidy with custom window management commands to resize…
   type: change
 related_changes:
-- '[[Changes/Claude Code/2026-03-27-added-x-claude-code-session-id-header-to-api-requests-so-proxies-can-aggregate-r|Added
-  X-Claude-Code-Session-Id header to API requests so proxies can aggregate…]]'
-- '[[Changes/Open WebUI/2026-03-27-5-developer-workflow-changes-in-v0-8-12|5 Developer
-  Workflow changes in v0.8.12]]'
-- '[[Changes/Raycast/2026-03-27-3-developer-workflow-changes-in-raycast-macos-0-51|3
-  Developer Workflow changes in Raycast macos 0.51]]'
+- '[[Changes/Notion/2026-03-27-archived-pages-have-a-banner-showing-who-archived-them-and-when-and-they-re-hidd|Archived
+  pages have a banner showing who archived them and when, and they’re hidden…]]'
+- '[[Changes/Raycast/2026-03-27-5-interface-experience-changes-in-raycast-macos-0-51|5
+  Interface Experience changes in Raycast macos 0.51]]'
+- '[[Changes/Raycast/2026-03-27-translator-use-selected-text-as-source-setting-when-enabled-triggering-the-trans|Translator:
+  "Use Selected Text as Source" setting]]'
 source_release: '[[Releases/Raycast/raycast-2026-03-27-windows-0-51-f0c735b0|raycast-2026-03-27-windows-0-51-f0c735b0]]'
 source_type: raycast_changelog
-theme: developer-workflow
+theme: interface-experience
 title: Keep your workspace tidy with custom window management commands to resize…
 type: change
 ---
@@ -63,7 +62,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # Keep your workspace tidy with custom window management commands to resize…
 
-**Raycast** · 2026-03-27 · [[Themes/developer-workflow|Developer Workflow]] · [Official source](https://www.raycast.com/changelog/windows/0-51) · from [[Releases/Raycast/raycast-2026-03-27-windows-0-51-f0c735b0|Raycast windows 0.51]]
+**Raycast** · 2026-03-27 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://www.raycast.com/changelog/windows/0-51) · from [[Releases/Raycast/raycast-2026-03-27-windows-0-51-f0c735b0|Raycast windows 0.51]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -83,16 +84,16 @@ type: change
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Developer Workflow
+## Nearby in Interface Experience
 
-- Earlier: 2026-03-27 · Raycast · [[Changes/Raycast/2026-03-27-3-developer-workflow-changes-in-raycast-macos-0-51|3 Developer Workflow changes in Raycast macos 0.51]]
-- Later: 2026-03-29 · OpenCode · [[Changes/OpenCode/2026-03-29-10-developer-workflow-changes-in-v1-3-6-2|10 Developer Workflow changes in v1.3.6 + 2]]
+- Earlier: 2026-03-27 · Raycast · [[Changes/Raycast/2026-03-27-5-interface-experience-changes-in-raycast-macos-0-51|5 Interface Experience changes in Raycast macos 0.51]]
+- Later: 2026-03-29 · OpenCode · [[Changes/OpenCode/2026-03-29-2-interface-experience-changes-in-v1-3-6-2|2 Interface Experience changes in v1.3.6 + 2]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

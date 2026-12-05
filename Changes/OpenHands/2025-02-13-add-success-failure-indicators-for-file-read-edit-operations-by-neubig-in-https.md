@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 1c9e1a7b0d3075a00cf7d19b211831f10c6b42b2ce8cf778f255777e1c202fbc
+machine_hash: ba1388eebafb5878abc740e99b19b8f73531a5856767a2807a28f1ddcb191dd6
 product: openhands
 product_name: OpenHands
 record:
@@ -58,6 +58,8 @@ type: change
 # Add success/failure indicators for file read/edit operations
 
 **OpenHands** · 2025-02-13 · [[Themes/editor-experience|Editor Experience]] · [Official source](https://github.com/OpenHands/OpenHands/releases/tag/0.24.0) · from [[Releases/OpenHands/openhands-2025-02-13-0-24-0-github-200146983-89f4a101|0.24.0 - 2025-02-13]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -84,7 +86,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 76a0ed6241c5540a92a05f16225107ceee638665f2f5021af6fb59f308a3a693
+machine_hash: ebc552868c0cf4fa7063b6bd12c56b531ffe875569efa5ff7e8968c82638b99a
 product: lm-studio
 product_name: LM Studio
 record:
@@ -58,6 +58,8 @@ type: change
 # `Cmd + Shift + E` on Mac or `Ctrl + Shift + E` on PC always opens the system prompt…
 
 **LM Studio** · 2025-06-25 · [[Themes/editor-experience|Editor Experience]] · [Official source](https://lmstudio.ai/changelog/lmstudio/lmstudio-v0.3.17) · from [[Releases/LM Studio/lm-studio-2025-06-25-0-3-17-d6975d83|LM Studio 0.3.17]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -88,7 +90,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: c5698f5697781b686003001678b8c0f68e60af38ad9b9ef01dfacabb3d4f47ea
+machine_hash: 76a55c0e64038028da56b154b555e33887800df57f99ae06ae51499bb1ca506d
 product: claude-code
 product_name: Claude Code
 record:
@@ -62,6 +62,8 @@ type: change
 # Linux sandbox now ships the `apply-seccomp` helper in both npm and native builds…
 
 **Claude Code** · 2026-04-04 · [[Themes/safety-privacy|Safety and Privacy]] · [Official source](https://github.com/anthropics/claude-code/releases/tag/v2.1.92) · from [[Releases/Claude Code/claude-code-2026-04-04-v2-1-92-github-305189904-2eb020f5|v2.1.92]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -88,13 +90,13 @@ type: change
 ## Nearby in Safety and Privacy
 
 - Earlier: 2026-04-03 · Devin · [[Changes/Devin/2026-04-03-gitlab-pat-rotation-fix-responsive-mobile-layouts-startup-command-display-improv|GitLab PAT rotation fix, responsive mobile layouts, startup command display…]]
-- Later: 2026-04-04 · GitHub Copilot CLI · [[Changes/GitHub Copilot CLI/2026-04-04-add-notification-hook-event-that-fires-asynchronously-on-shell-completion-permis|Add notification hook event that fires asynchronously on shell completion…]]
+- Later: 2026-04-07 · Claude Code · [[Changes/Claude Code/2026-04-07-vscode-added-a-warning-banner-when-settings-json-files-fail-to-parse-so-users-kn|VSCode Added a warning banner when settings.json files fail to parse, so users…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

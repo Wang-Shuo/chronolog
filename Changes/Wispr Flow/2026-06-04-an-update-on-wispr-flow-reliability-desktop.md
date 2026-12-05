@@ -1,23 +1,24 @@
 ---
 card_id: wispr-flow-2026-06-04-2f4498
 date: '2026-06-04'
-description: 'Wispr Flow · 2026-06-04 · Mobile and Desktop: Flow has been less reliable
-  than it should be over the past few weeks. Here''s a transparent look at what went…'
+description: 'Wispr Flow · 2026-06-04 · Reliability and Performance: Flow has been
+  less reliable than it should be over the past few weeks. Here''s a transparent look
+  at what…'
 diffusion:
-  first_in_tracked: '[[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command
-    + R to insert a speaker label (ctrl + R on Windows)]]'
+  first_in_tracked: '[[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening
+    Projects is now much faster]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 2762
+  lag_days: 2754
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
-  theme: mobile-desktop
+  theme: reliability-performance
   tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 80429301235615d7e80356497abaea8ea394e8cfbce0e52856dbf1d64bc72bac
+machine_hash: 40dca3006a8e95f3bdbd2be1d7cccc99d120477f6ca12af747192b0d6f778750
 product: wispr-flow
 product_name: Wispr Flow
 record:
@@ -54,19 +55,20 @@ record:
   slug: an-update-on-wispr-flow-reliability-desktop
   source_release: wispr-flow-2026-06-04-2026-06-04-cefaa3ef
   source_type: wispr_flow_changelog
-  theme: mobile-desktop
+  theme: reliability-performance
+  theme_resolution: semantic-boundary-review-v1
   title: An Update on Wispr Flow Reliability (Desktop)
   type: change
 related_changes:
-- '[[Changes/Ollama/2026-06-04-ollama-launch-hermes-desktop-now-launches-hermes-desktop-and-can-skip-rebuilding|ollama
-  launch hermes-desktop now launches Hermes Desktop and can skip rebuilding…]]'
-- '[[Changes/Suno/2026-06-04-two-new-ios-updates-for-more-streamlined-creation|Two
-  new iOS updates for more streamlined creation]]'
-- '[[Changes/Windsurf/2026-06-04-added-a-new-command-for-devin-desktop-to-rerun-the-migration-from-windsurf-this|Added
-  a new command for Devin Desktop to rerun the migration from Windsurf]]'
+- '[[Changes/Cursor/2026-06-04-reliability-performance-and-platform-improvements|Reliability,
+  performance, and platform improvements]]'
+- '[[Changes/Cursor/2026-06-04-run-correlation-every-send-now-carries-a-platform-generated-requestid-exposed-on|Run
+  correlation: Every send() now carries a platform-generated requestId, exposed…]]'
+- '[[Changes/Raycast/2026-06-04-2-reliability-and-performance-changes-in-raycast-macos-0-63|2
+  Reliability and Performance changes in Raycast macos 0.63]]'
 source_release: '[[Releases/Wispr Flow/wispr-flow-2026-06-04-2026-06-04-cefaa3ef|wispr-flow-2026-06-04-2026-06-04-cefaa3ef]]'
 source_type: wispr_flow_changelog
-theme: mobile-desktop
+theme: reliability-performance
 title: An Update on Wispr Flow Reliability (Desktop)
 type: change
 ---
@@ -74,7 +76,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # An Update on Wispr Flow Reliability (Desktop)
 
-**Wispr Flow** · 2026-06-04 · [[Themes/mobile-desktop|Mobile and Desktop]] · Launch · [Official source](https://wisprflow.ai/whats-new#june-4-2026-reliability) · from [[Releases/Wispr Flow/wispr-flow-2026-06-04-2026-06-04-cefaa3ef|Wispr Flow updates — 2026-06-04]]
+**Wispr Flow** · 2026-06-04 · [[Themes/reliability-performance|Reliability and Performance]] · Launch · [Official source](https://wisprflow.ai/whats-new#june-4-2026-reliability) · from [[Releases/Wispr Flow/wispr-flow-2026-06-04-2026-06-04-cefaa3ef|Wispr Flow updates — 2026-06-04]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -94,16 +98,16 @@ type: change
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Mobile and Desktop
+## Nearby in Reliability and Performance
 
-- Earlier: 2026-06-04 · Windsurf · [[Changes/Windsurf/2026-06-04-added-a-new-command-for-devin-desktop-to-rerun-the-migration-from-windsurf-this|Added a new command for Devin Desktop to rerun the migration from Windsurf]]
-- Later: 2026-06-05 · GitHub Copilot CLI · [[Changes/GitHub Copilot CLI/2026-06-05-2-mobile-and-desktop-changes-in-v1-0-60|2 Mobile and Desktop changes in v1.0.60]]
+- Earlier: 2026-06-04 · Raycast · [[Changes/Raycast/2026-06-04-2-reliability-and-performance-changes-in-raycast-macos-0-63|2 Reliability and Performance changes in Raycast macos 0.63]]
+- Later: 2026-06-05 · Ollama · [[Changes/Ollama/2026-06-05-gemma-4-qat-weights-https-ollama-com-library-gemma4-the-gemma-4-family-is-now-op|Gemma 4 QAT weights((source link)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

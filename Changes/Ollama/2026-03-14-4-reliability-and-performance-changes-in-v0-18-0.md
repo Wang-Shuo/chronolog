@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 3084f69ef572c50c04c10cde6b1884264059254af276f93dc33a35b2c15b9d12
+machine_hash: 0281dbca5d83c27eecf900b10219ba6415e082ecd0e3189662e12c74964ca4e3
 product: ollama
 product_name: Ollama
 record:
@@ -68,6 +68,8 @@ type: change
 # 4 Reliability and Performance changes in v0.18.0
 
 **Ollama** · 2026-03-14 · [[Themes/reliability-performance|Reliability and Performance]] · Digest · [Official source](https://github.com/ollama/ollama/releases/tag/v0.18.0) · from [[Releases/Ollama/ollama-2026-03-14-v0-18-0-github-296861801-d01e9dff|v0.18.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -90,7 +92,6 @@ Source: https://github.com/ollama/ollama/releases/tag/v0.18.0
 - [[Changes/Ollama/2026-03-14-3-model-support-changes-in-v0-18-0|3 Model Support changes in v0.18.0]] · Model Support
 - [[Changes/Ollama/2026-03-14-ollama-will-now-ensure-context-compaction-occurs-at-the-correct-context-length-f|Ollama will now ensure context compaction occurs at the correct context length…]] · Context Window
 - [[Changes/Ollama/2026-03-14-ollama-can-now-be-selected-as-an-authentication-and-model-provider-during-opencl|Ollama can now be selected as an authentication and model provider during OpenClaw…]] · Account and Access
-- [[Changes/Ollama/2026-03-14-or-using-openclaw-s-onboarding|Or using OpenClaw’s onboarding]] · Interface Experience
 - [[Changes/Ollama/2026-03-14-7-other-changes-in-v0-18-0|7 other changes in v0.18.0]] · Other changes
 <!-- chronolog:end -->
 
@@ -104,7 +105,7 @@ Source: https://github.com/ollama/ollama/releases/tag/v0.18.0
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

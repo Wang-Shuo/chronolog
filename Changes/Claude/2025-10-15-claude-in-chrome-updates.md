@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: d9a040995d97fd5bff18cafc18eb915327aa9189738209039b09149c12f46ddb
+machine_hash: 0b0763a68ca10fb3c6e56658b768f9922ce7c6d0a949ad45616e00d7bce08ab8
 product: claude
 product_name: Claude
 record:
@@ -79,6 +79,8 @@ type: change
 # Claude in Chrome updates
 
 **Claude** · 2025-10-15 · [[Themes/model-support|Model Support]] · Launch · [Official source](https://support.claude.com/en/articles/12138966-release-notes#h_0a1ae9effc) · from [[Releases/Claude/claude-2025-10-15-2025-10-15-e8921da3|Claude updates — 2025-10-15]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -101,13 +103,13 @@ type: change
 ## Nearby in Model Support
 
 - Earlier: 2025-10-10 · Ollama · [[Changes/Ollama/2025-10-10-thinking-models-now-support-structured-outputs-when-using-the-api-chat-api|Thinking models now support structured outputs when using the /api/chat API]]
-- Later: 2025-10-15 · Gemini CLI · [[Changes/Gemini CLI/2025-10-15-3-model-support-changes-in-v0-9-0|3 Model Support changes in v0.9.0]]
+- Later: 2025-10-15 · GitHub Copilot CLI · [[Changes/GitHub Copilot CLI/2025-10-15-added-each-model-s-premium-request-multiplier-to-the-model-list-currently-all-ou|Added each model's premium request multiplier to the /model list…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

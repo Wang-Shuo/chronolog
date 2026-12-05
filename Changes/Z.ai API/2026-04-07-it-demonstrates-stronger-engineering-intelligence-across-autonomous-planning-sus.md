@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: change
-machine_hash: da0f79198cc804a6bb4c93394e028e788b382d4ace4fc4993eb74ebf65a136a2
+machine_hash: fbc60f17cff25307d61b034ca4ba90c35f889debfdf367f33d5c46dcbb2c6ef3
 product: zai-api
 product_name: Z.ai API
 record:
@@ -78,6 +78,8 @@ type: change
 # It demonstrates stronger engineering intelligence across autonomous planning…
 
 **Z.ai API** · 2026-04-07 · [[Themes/model-support|Model Support]] · [Official source](https://docs.z.ai/release-notes/new-released) · from [[Releases/Z.ai API/zai-api-2026-04-07-2026-04-07-glm-5-1-d7acaef2|GLM-5.1]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -89,7 +91,7 @@ type: change
 <!-- chronolog:begin region="context" -->
 ## Also in this release
 
-- [[Changes/Z.ai API/2026-04-07-designed-for-long-horizon-tasks-glm-5-1-can-work-independently-for-up-to-8-hours|Designed for long-horizon tasks, GLM-5.1 can work independently for up to 8 hours…]] · Automation and Scheduling
+- [[Changes/Z.ai API/2026-04-07-designed-for-long-horizon-tasks-glm-5-1-can-work-independently-for-up-to-8-hours|Designed for long-horizon tasks, GLM-5.1 can work independently for up to 8 hours…]] · Agent Mode
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
@@ -102,7 +104,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

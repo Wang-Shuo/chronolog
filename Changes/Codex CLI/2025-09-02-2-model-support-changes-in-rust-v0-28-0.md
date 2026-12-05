@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 8b9c7db1a3df021d5f0097ad9cf79b78a80f577349df493f28eb8c07da87f8cc
+machine_hash: c5d4978a53c1ef67ec9c9245388d0e7df7bca80d4fabefb28f676ac0303abd9c
 product: codex-cli
 product_name: Codex CLI
 record:
@@ -43,11 +43,11 @@ record:
   title: 2 Model Support changes in rust-v0.28.0
   type: change
 related_changes:
+- '[[Changes/Recraft/2025-08-28-we-ve-added-a-new-external-model-nano-banana-available-to-paid-subscribers-only|Recraft
+  adds a new external model — Nano Banana]]'
 - '[[Changes/Recraft/2025-08-28-how-to-edit-with-nano-banana|How to edit with Nano
   Banana]]'
 - '[[Changes/Descript/2025-08-29-how-to-access-eleven-labs-v3|How to access Eleven
-  Labs V3]]'
-- '[[Changes/Descript/2025-08-29-new-in-ai-speakers-eleven-labs-v3|New in AI Speakers—Eleven
   Labs V3]]'
 source_release: '[[Releases/Codex CLI/codex-cli-2025-09-02-rust-v0-28-0-github-244268255-15ebe412|codex-cli-2025-09-02-rust-v0-28-0-github-244268255-15ebe412]]'
 source_type: github_releases
@@ -60,6 +60,8 @@ type: change
 # 2 Model Support changes in rust-v0.28.0
 
 **Codex CLI** · 2025-09-02 · [[Themes/model-support|Model Support]] · Digest · [Official source](https://github.com/openai/codex/releases/tag/rust-v0.28.0) · from [[Releases/Codex CLI/codex-cli-2025-09-02-rust-v0-28-0-github-244268255-15ebe412|0.28.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -85,14 +87,14 @@ Source: https://github.com/openai/codex/releases/tag/rust-v0.28.0
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Model Support
 
-- Earlier: 2025-08-29 · Descript · [[Changes/Descript/2025-08-29-new-in-ai-speakers-eleven-labs-v3|New in AI Speakers—Eleven Labs V3]]
+- Earlier: 2025-08-29 · Descript · [[Changes/Descript/2025-08-29-how-to-access-eleven-labs-v3|How to access Eleven Labs V3]]
 - Later: 2025-09-02 · OpenHands · [[Changes/OpenHands/2025-09-02-added-llm-risk-analyzer-by-xingyaoww-in-https-github-com-all-hands-ai-openhands|Added LLM risk analyzer]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

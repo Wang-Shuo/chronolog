@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: dfc39611b318a3b9a893b3ac0677a8f4b7e59fb53bc895a22ee321f216715a48
+machine_hash: eb3df420746782282759ba9575f344de101d0e18ca63c71a8b054917f9413ca4
 product: raycast
 product_name: Raycast
 record:
@@ -59,6 +59,8 @@ type: change
 # 2 Agent Mode changes in Raycast macos 2.3
 
 **Raycast** · 2026-09-11 · [[Themes/agent-mode|Agent Mode]] · Digest · [Official source](https://www.raycast.com/changelog/macos/2-3) · from [[Releases/Raycast/raycast-2026-09-11-macos-2-3-56ab676e|Raycast macos 2.3]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -100,7 +102,7 @@ Source: https://www.raycast.com/changelog/macos/2-3
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

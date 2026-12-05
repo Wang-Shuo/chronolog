@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 8e6435542cb4bf27674d0fb8d84b8f5f73177af1ef380ef48fabe567a9f3a29d
+machine_hash: a56a79d668d2bae9f2a5ad32de0109fbd0113eca3d238fec95e3d027c42b3c51
 product: chatgpt
 product_name: ChatGPT
 record:
@@ -68,6 +68,8 @@ type: change
 # ChatGPT for Word
 
 **ChatGPT** · 2026-09-17 · [[Themes/interface-experience|Interface Experience]] · Launch · [Official source](https://help.openai.com/en/articles/6825453-chatgpt-release-notes#chatgpt-for-word) · from [[Releases/ChatGPT/chatgpt-2026-09-17-chatgpt-for-word-f072ecd9|ChatGPT for Word]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,13 +88,13 @@ type: change
 ## Nearby in Interface Experience
 
 - Earlier: 2026-09-16 · OpenHands · [[Changes/OpenHands/2026-09-16-2-interface-experience-changes-in-v1-19-0|2 Interface Experience changes in v1.19.0]]
-- Later: 2026-09-17 · Claude Code · [[Changes/Claude Code/2026-09-17-improved-the-artifact-tool-s-publish-and-read-results-they-now-say-who-can-open|Improved the Artifact tool's publish and read results]]
+- Later: 2026-09-17 · Claude Code · [[Changes/Claude Code/2026-09-17-added-a-send-now-key-ctrl-enter-or-ctrl-x-ctrl-s-that-interrupts-the-current-tur|Added a send-now key (ctrl+enter, or ctrl+x ctrl+s) that interrupts the current turn…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

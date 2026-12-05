@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 386462b8fe100ee69cedd808e8fafb47b0538aa1a6872f4c9248b5963ea49ce1
+machine_hash: 7cccadd244c0b81834d03beaa22de16a2c3558f8e7afa69463bb249dd194b800
 product: chatgpt
 product_name: ChatGPT
 record:
@@ -80,6 +80,8 @@ type: change
 # ChatGPT Images 2.0 in ChatGPT
 
 **ChatGPT** · 2026-04-21 · [[Themes/image-generation|Image Generation]] · Launch · [Official source](https://help.openai.com/en/articles/6825453-chatgpt-release-notes#chatgpt-images-20-in-chatgpt) · from [[Releases/ChatGPT/chatgpt-2026-04-21-chatgpt-images-2-0-in-chatgpt-7e4d6415|ChatGPT Images 2.0 in ChatGPT]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -102,7 +104,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-06-26 · Descript · [[Changes/Descript/2023-06-26-text-to-image-generation|Text-to-image generation]]
+- Earliest classified record in the tracked set (unreviewed): 2023-06-26 · Descript · [[Changes/Descript/2023-06-26-text-to-image-generation|Text-to-image generation]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

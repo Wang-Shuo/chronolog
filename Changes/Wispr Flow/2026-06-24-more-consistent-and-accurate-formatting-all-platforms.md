@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 3febfd6c9cfa686119970175b35be440dc48237f9f42f03650eefab9c73eb866
+machine_hash: cf92b919bf4070c6fad9c4ad44bb671421571aa394c02ea97a4b3f520f6b9dfd
 product: wispr-flow
 product_name: Wispr Flow
 record:
@@ -80,6 +80,8 @@ type: change
 # More consistent and accurate formatting (All platforms)
 
 **Wispr Flow** · 2026-06-24 · [[Themes/model-support|Model Support]] · Launch · [Official source](https://wisprflow.ai/whats-new#june-24-2026) · from [[Releases/Wispr Flow/wispr-flow-2026-06-24-2026-06-24-3a83c77f|Wispr Flow updates — 2026-06-24]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -102,7 +104,7 @@ type: change
 ## Also in this release
 
 - [[Changes/Wispr Flow/2026-06-24-keep-dictating-when-you-dock-your-laptop-clamshell-mode-desktop|Keep dictating when you dock your laptop (clamshell mode) (Desktop)]] · Mobile and Desktop
-- [[Changes/Wispr Flow/2026-06-24-let-flow-pick-the-right-microphone-automatically-desktop|Let Flow pick the right microphone automatically (Desktop)]] · Mobile and Desktop
+- [[Changes/Wispr Flow/2026-06-24-let-flow-pick-the-right-microphone-automatically-desktop|Let Flow pick the right microphone automatically (Desktop)]] · Voice and Audio
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
@@ -115,7 +117,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: change
-machine_hash: ac4e3ee7b9c259cafb83ea44a4d0907ae8536b7bdc704d9dfbac9f5bad8345f7
+machine_hash: ab03e1aedf5d4d05b796abab92ae05d9de08be3af85b5e7e85a4e9af3a05ad44
 product: cursor
 product_name: Cursor
 record:
@@ -75,6 +75,8 @@ type: change
 # The content from your plan files are now included in autocomplete suggestions as you…
 
 **Cursor** · 2026-03-03 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://cursor.com/changelog/2-6) · from [[Releases/Cursor/cursor-2026-03-03-2-6-https-cursor-com-changelog-2-6-0fa7f1a3|MCP Apps and Team Marketplaces for Plugins]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -110,7 +112,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

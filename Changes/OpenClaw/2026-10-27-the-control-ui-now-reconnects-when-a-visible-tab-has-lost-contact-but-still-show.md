@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: a8669812fce15fe1efa9f33c486d7cd23b42ffc0dd61f0722764eb3667b6a4dc
+machine_hash: 4fa329b8ef071af7f059d56a84aa1a0a623eced744cf5c696a48db61c6f96ee8
 product: openclaw
 product_name: OpenClaw
 record:
@@ -42,8 +42,8 @@ record:
     shows…
   type: change
 related_changes:
-- '[[Changes/Google Antigravity/2026-10-27-2-editor-experience-changes-in-hub-v2-28-0-built-in-browser|2
-  Editor Experience changes in HUB v2.28.0 — Built-in browser…]]'
+- '[[Changes/Microsoft 365 Copilot/2026-10-27-use-copilot-chat-after-a-call-in-queues-app-windows-mac-teams|Use
+  Copilot Chat after a call in Queues app Windows, Mac (Teams)]]'
 - '[[Changes/Microsoft 365 Copilot/2026-10-27-web-link-as-a-reference-in-copilot-notebooks-web-microsoft-365-copilot-app|Web
   Link as a Reference in Copilot Notebooks Web (Microsoft 365 Copilot app)]]'
 - '[[Changes/Microsoft 365 Copilot/2026-10-27-rich-entity-representation-for-connectors-in-search-results-web-microsoft-365-co|Rich
@@ -60,6 +60,8 @@ type: change
 # The Control UI now reconnects when a visible tab has lost contact but still shows…
 
 **OpenClaw** · 2026-10-27 · [[Themes/editor-experience|Editor Experience]] · [Official source](https://docs.openclaw.ai/releases/2026.10.8) · from [[Releases/OpenClaw/openclaw-2026-10-27-v2026-10-8-9d674f40|v2026.10.8]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -97,7 +99,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

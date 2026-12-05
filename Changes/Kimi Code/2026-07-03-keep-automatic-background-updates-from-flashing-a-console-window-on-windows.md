@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 2700c14b0995aaa17788421032c75d8966f11dff2ebacb2d7e0d7da5b65aa53a
+machine_hash: 50c56fbfd92795ae64c84185a418bfcd1c2946d991ef02a4c5712a72b0fc77dd
 product: kimi-code
 product_name: Kimi Code
 record:
@@ -43,12 +43,12 @@ record:
   title: Keep automatic background updates from flashing a console window on Windows
   type: change
 related_changes:
+- '[[Changes/Microsoft 365 Copilot/2026-07-01-copilot-notebook-in-onenote-for-iphone-and-ipad-ios-onenote|Copilot
+  Notebook in OneNote for iPhone and iPad iOS (OneNote)]]'
 - '[[Changes/Microsoft 365 Copilot/2026-07-01-generated-files-inherit-sensitivity-labels-android-windows-ios-mac-web-microsoft|Generated
   files inherit sensitivity labels Android, Windows, iOS, Mac…]]'
 - '[[Changes/OpenCode/2026-07-01-5-mobile-and-desktop-changes-in-v1-17-13|5 Mobile
   and Desktop changes in v1.17.13]]'
-- '[[Changes/Wispr Flow/2026-07-02-flow-now-switches-back-automatically-for-more-apps-ios|Flow
-  now switches back automatically for more apps (iOS)]]'
 source_release: '[[Releases/Kimi Code/kimi-code-2026-07-03-0-22-2-40f69b2e|kimi-code-2026-07-03-0-22-2-40f69b2e]]'
 source_type: kimi_code_changelog
 theme: mobile-desktop
@@ -60,6 +60,8 @@ type: change
 # Keep automatic background updates from flashing a console window on Windows
 
 **Kimi Code** · 2026-07-03 · [[Themes/mobile-desktop|Mobile and Desktop]] · [Official source](https://github.com/MoonshotAI/kimi-code/blob/main/docs/en/release-notes/changelog.md) · from [[Releases/Kimi Code/kimi-code-2026-07-03-0-22-2-40f69b2e|Kimi Code 0.22.2 (2026-07-03)]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -81,14 +83,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Mobile and Desktop
 
-- Earlier: 2026-07-02 · Wispr Flow · [[Changes/Wispr Flow/2026-07-02-flow-now-switches-back-automatically-for-more-apps-ios|Flow now switches back automatically for more apps (iOS)]]
-- Later: 2026-07-03 · Replit · [[Changes/Replit/2026-07-03-the-redesigned-replit-desktop-app|The redesigned Replit Desktop App]]
+- Earlier: 2026-07-01 · OpenCode · [[Changes/OpenCode/2026-07-01-5-mobile-and-desktop-changes-in-v1-17-13|5 Mobile and Desktop changes in v1.17.13]]
+- Later: 2026-07-06 · Kimi Code · [[Changes/Kimi Code/2026-07-06-3-mobile-and-desktop-changes-in-kimi-code-0-23-0|3 Mobile and Desktop changes in Kimi Code 0.23.0]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

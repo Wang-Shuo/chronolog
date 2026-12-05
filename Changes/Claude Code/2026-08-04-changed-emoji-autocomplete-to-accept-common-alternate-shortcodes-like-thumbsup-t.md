@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 78ed52c844d202a3e3e8c3d5fe871b20939aef01dcabdb873173f42a49ca5b84
+machine_hash: fa6060abef4641df1e2a165eefb3f68d47efef1af094a72a83fea1727f3d7e73
 product: claude-code
 product_name: Claude Code
 record:
@@ -58,6 +58,8 @@ type: change
 # Changed emoji autocomplete to accept common alternate shortcodes like `:thumbsup:`…
 
 **Claude Code** · 2026-08-04 · [[Themes/editor-experience|Editor Experience]] · [Official source](https://github.com/anthropics/claude-code/releases/tag/v2.1.221) · from [[Releases/Claude Code/claude-code-2026-08-04-v2-1-221-github-364520051-d6a656ce|v2.1.221]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -89,7 +91,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

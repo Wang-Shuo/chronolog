@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 43bce92ec1ad9537783b1796b973a43da794c96ad9c786f8a6bba528b769de84
+machine_hash: 92f191c2904eb273aae71e8a5b19db9243aedaa6e14ca91ca7a5ceaf8dcf9a83
 product: raycast
 product_name: Raycast
 record:
@@ -61,6 +61,8 @@ type: change
 # Snippets: Quickly create snippets from AI chat, composer or notes through the edit menu
 
 **Raycast** · 2026-04-30 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://www.raycast.com/changelog/ios/1-2-11) · from [[Releases/Raycast/raycast-2026-04-30-ios-1-2-11-2ba2c83d|Raycast ios 1.2.11]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -89,7 +91,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

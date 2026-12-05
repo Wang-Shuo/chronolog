@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: de3389d745c2abd5525ab6812f95ed2ebb5936a2726443a39bba82766c54ff0f
+machine_hash: a413387e00d0657adc5efdaa9591ee491fabd8184e615a4abe647841e4e35525
 product: gemini-cli
 product_name: Gemini CLI
 record:
@@ -62,6 +62,8 @@ type: change
 # 2 Interface Experience changes in v0.43.0
 
 **Gemini CLI** · 2026-05-22 · [[Themes/interface-experience|Interface Experience]] · Digest · [Official source](https://github.com/google-gemini/gemini-cli/releases/tag/v0.43.0) · from [[Releases/Gemini CLI/gemini-cli-2026-05-22-v0-43-0-github-327485557-9b4df16a|Release v0.43.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -82,11 +84,11 @@ Source: https://github.com/google-gemini/gemini-cli/releases/tag/v0.43.0
 - [[Changes/Gemini CLI/2026-05-22-ci-implement-codebase-aware-effort-level-triage-by-cocosheng-g-in-https-github-c|ci: implement codebase-aware effort level triage]] · Editor Experience
 - [[Changes/Gemini CLI/2026-05-22-ci-release-build-and-attach-unsigned-macos-binaries-to-releases-by-ruomengz-in-h|ci(release): build and attach unsigned macOS binaries to releases]] · Mobile and Desktop
 - [[Changes/Gemini CLI/2026-05-22-2-model-support-changes-in-v0-43-0|2 Model Support changes in v0.43.0]] · Model Support
-- [[Changes/Gemini CLI/2026-05-22-3-context-window-changes-in-v0-43-0|3 Context Window changes in v0.43.0]] · Context Window
 - [[Changes/Gemini CLI/2026-05-22-feat-evals-add-shell-command-safety-evals-by-akh64bit-in-https-github-com-google|feat(evals): add shell command safety evals]] · Developer Workflow
 - [[Changes/Gemini CLI/2026-05-22-2-agent-mode-changes-in-v0-43-0|2 Agent Mode changes in v0.43.0]] · Agent Mode
 - [[Changes/Gemini CLI/2026-05-22-docs-extensions-refactor-releasing-guide-and-add-update-mechanisms-by-ruomengz-i|docs(extensions): refactor releasing guide and add update mechanisms]] · Apps and Integrations
 - [[Changes/Gemini CLI/2026-05-22-14-other-changes-in-v0-43-0|14 other changes in v0.43.0]] · Other changes
+- [[Changes/Gemini CLI/2026-05-22-3-context-window-changes-in-v0-43-0|3 other changes in v0.43.0]] · Other changes
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
@@ -99,7 +101,7 @@ Source: https://github.com/google-gemini/gemini-cli/releases/tag/v0.43.0
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

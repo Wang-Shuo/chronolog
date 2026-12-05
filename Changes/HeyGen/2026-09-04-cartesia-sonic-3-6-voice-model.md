@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: expansion
-machine_hash: d42f7f15014407249d3706d03b5b2a8c39126f3ee785ea474ff49dce2076fd5b
+machine_hash: 7b2b00d65cd1bbbd77b7cd53f545d70500ea704034cdc5ff518d69d3631ccfe2
 product: heygen
 product_name: HeyGen
 record:
@@ -70,6 +70,8 @@ type: change
 # Cartesia Sonic 3.6 voice model
 
 **HeyGen** · 2026-09-04 · [[Themes/voice|Voice and Audio]] · Expansion · [Official source](https://heygen.noticeable.news/publications/september-2026-enterprise-releases) · from [[Releases/HeyGen/heygen-2026-09-04-https-heygen-noticeable-news-publications-september-2026-enterpr-39d060a6|September 2026 Enterprise Releases]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -104,13 +106,13 @@ type: change
 ## Nearby in Voice and Audio
 
 - Earlier: 2026-09-03 · Superwhisper · [[Changes/Superwhisper/2026-09-03-your-clipboard-contents-are-now-preserved-after-dictation-by-default|Your clipboard contents are now preserved after dictation by default]]
-- Later: 2026-09-05 · OpenClaw · [[Changes/OpenClaw/2026-09-05-17-voice-and-audio-changes-in-v2026-9-2|17 Voice and Audio changes in v2026.9.2]]
+- Later: 2026-09-04 · Wispr Flow · [[Changes/Wispr Flow/2026-09-04-import-your-otter-transcripts-to-notetaker-desktop|Import Your Otter Transcripts to Notetaker (Desktop)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 3bdf6589dc72ff9a3999dc8edb047d8e5d7a5cc0b11b38ae4223e82a3080d44a
+machine_hash: 677fe6ce79b9c1b20a5ca89ccc6ede9d8750c89821c5da138ba7436434335f3c
 product: google-antigravity
 product_name: Google Antigravity
 record:
@@ -73,6 +73,8 @@ type: change
 # The Review permissions dialog now wraps long commands and paths, so you can read…
 
 **Google Antigravity** · 2026-10-15 · [[Themes/safety-privacy|Safety and Privacy]] · [Official source](https://antigravity.google/releases?tab=hub&version=2.24.0) · from [[Releases/Google Antigravity/google-antigravity-2026-10-15-rel-hub-2-24-0-5fa4845f|HUB v2.24.0 — Redesigned side panel, /compact, and model choice for automations]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -105,7 +107,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

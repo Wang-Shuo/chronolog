@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 4a3e461a87e3ef85916a6830533d141e6fd54ef12aa6798abdf72283dadd88a5
+machine_hash: d46c5c7598027485658b3b1a0b1be3d3e4bae2c80064093bb294a437e64411fe
 product: raycast
 product_name: Raycast
 record:
@@ -59,6 +59,8 @@ type: change
 # 2 Interface Experience changes in Raycast macos 2.3
 
 **Raycast** · 2026-09-11 · [[Themes/interface-experience|Interface Experience]] · Digest · [Official source](https://www.raycast.com/changelog/macos/2-3) · from [[Releases/Raycast/raycast-2026-09-11-macos-2-3-56ab676e|Raycast macos 2.3]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -94,13 +96,13 @@ Source: https://www.raycast.com/changelog/macos/2-3
 ## Nearby in Interface Experience
 
 - Earlier: 2026-09-11 · Raycast · [[Changes/Raycast/2026-09-11-2-interface-experience-changes-in-raycast-windows-2-3|2 Interface Experience changes in Raycast windows 2.3]]
-- Later: 2026-09-14 · Claude Code · [[Changes/Claude Code/2026-09-14-3-interface-experience-changes-in-v2-1-271|3 Interface Experience changes in v2.1.271]]
+- Later: 2026-09-12 · Qoder · [[Changes/Qoder/2026-09-12-creative-achievements-your-profile-now-includes-credits-and-activity-stats-along|Creative achievements: Your profile now includes Credits and activity stats, along…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

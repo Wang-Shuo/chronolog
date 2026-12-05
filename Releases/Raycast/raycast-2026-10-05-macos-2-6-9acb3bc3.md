@@ -2,8 +2,9 @@
 changes_count: 10
 date: '2026-10-05'
 description: 'Raycast release Raycast macos 2.6 on 2026-10-05: 10 tracked changes
-  across Reliability and Performance, Accessibility and Localization, Apps and Integrations…'
-machine_hash: 779fa12fdffa1b1e7614eb3438ad559d05bdd70ba354a55a6b182f2fb7f4f38f
+  across Reliability and Performance, Interface Experience, Apps and Integrations,
+  Developer…'
+machine_hash: 462af8c8681cf33168b38cf6e298dec2c61894a106bb7e6d2cf50aeb33a48318
 product: raycast
 product_name: Raycast
 record:
@@ -47,9 +48,9 @@ Tracked 10 cards from 61 candidate lines.
 
 ## Change Cards
 <!-- chronolog:begin region="cards" -->
-- [[Changes/Raycast/2026-10-05-file-search-the-file-indexer-uses-about-60-less-memory-when-it-updates-its-index|File Search : The file indexer uses about 60% less memory when it updates its index]] · Memory and Personalization
+- [[Changes/Raycast/2026-10-05-file-search-the-file-indexer-uses-about-60-less-memory-when-it-updates-its-index|File Search : The file indexer uses about 60% less memory when it updates its index]] · Reliability and Performance
 - [[Changes/Raycast/2026-10-05-2-pricing-model-changes-in-raycast-macos-2-6|2 Pricing Model changes in Raycast macos 2.6]] · Pricing Model · Digest
-- [[Changes/Raycast/2026-10-05-root-search-added-direct-search-results-for-more-settings-including-accessibilit|Root Search : Added direct search results for more settings, including Accessibility…]] · Accessibility and Localization
+- [[Changes/Raycast/2026-10-05-root-search-added-direct-search-results-for-more-settings-including-accessibilit|Root Search : Added direct search results for more settings, including Accessibility…]] · Interface Experience
 - [[Changes/Raycast/2026-10-05-auto-model|Auto Model]] · Model Support · Launch
 - [[Changes/Raycast/2026-10-05-2-developer-workflow-changes-in-raycast-macos-2-6|2 Developer Workflow changes in Raycast macos 2.6]] · Developer Workflow · Digest
 - [[Changes/Raycast/2026-10-05-extensions-clarified-how-uninstalling-an-extension-affects-its-settings-and-data-af387a|Extensions : Clarified how uninstalling an extension affects its settings and data…]] · Apps and Integrations

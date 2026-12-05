@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 45601448f5b7a30631bda7f02215bfbc326cf1401f7c1c3420ad12a8e584e5d7
+machine_hash: 5ef281f9884bbb464092dd5759698e584f6fbc69b53d0bda8cd1988429e8fac4
 product: superwhisper
 product_name: Superwhisper
 record:
@@ -58,6 +58,8 @@ type: change
 # Strip stray think/thought prefix lines from LLM output
 
 **Superwhisper** · 2026-03-12 · [[Themes/model-support|Model Support]] · [Official source](https://superwhisper.com/changelog?platform=macos) · from [[Releases/Superwhisper/superwhisper-2026-03-12-macos-2-11-0-2db02a06|Superwhisper macOS 2.11.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -85,7 +87,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

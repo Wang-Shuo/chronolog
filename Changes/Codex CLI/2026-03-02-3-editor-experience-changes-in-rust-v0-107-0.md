@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 795851e479bfb17f953b82b0f2dfb3c180293d13a38d5a549b60e37e19ff9571
+machine_hash: a1016a95109f800ce9aebcd64c1a84ddd965cd34c5257b9e0cc5ca6787bd7ae2
 product: codex-cli
 product_name: Codex CLI
 record:
@@ -61,6 +61,8 @@ type: change
 # 3 Editor Experience changes in rust-v0.107.0
 
 **Codex CLI** · 2026-03-02 · [[Themes/editor-experience|Editor Experience]] · Digest · [Official source](https://github.com/openai/codex/releases/tag/rust-v0.107.0) · from [[Releases/Codex CLI/codex-cli-2026-03-02-rust-v0-107-0-github-292187522-c29f3a8f|0.107.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -102,7 +104,7 @@ Source: https://github.com/openai/codex/releases/tag/rust-v0.107.0
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

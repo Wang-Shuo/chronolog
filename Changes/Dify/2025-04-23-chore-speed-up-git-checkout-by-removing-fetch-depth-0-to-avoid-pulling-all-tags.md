@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 4b026adade5d8bc14469de39ce1cd076296c211062988d24311d21205f82a315
+machine_hash: 37f0bd2707168e0ceb53337df6f553a0c42e1792a0230dcc9a205b81c44fcc0e
 product: dify
 product_name: Dify
 record:
@@ -60,6 +60,8 @@ type: change
 # chore: speed up git checkout by removing fetch-depth 0 to avoid pulling all tags…
 
 **Dify** · 2025-04-23 · [[Themes/reliability-performance|Reliability and Performance]] · [Official source](https://github.com/langgenius/dify/releases/tag/1.3.0) · from [[Releases/Dify/dify-2025-04-23-1-3-0-github-214141766-8d4f18a3|v1.3.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -94,7 +96,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

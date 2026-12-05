@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: cdea822dbde583e44e8b0f53ce4c15e61d49a149457cb37c47d00b730bb04e81
+machine_hash: 6eb34a206b7045dfde9a7c5bbe9fbed61d8000f919403c2e5692b8cfda26e02d
 product: lovable
 product_name: Lovable
 record:
@@ -56,6 +56,8 @@ type: change
 # [GitHub Integration Outage](https://lovable.dev/news/github-incident-2025-01-02)
 
 **Lovable** · 2025-01-06 · [[Themes/apps-integrations|Apps and Integrations]] · [Official source](https://docs.lovable.dev/changelog) · from [[Releases/Lovable/lovable-2025-01-06-2025-01-06-d289f0cc|Lovable updates — 2025-01-06]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -80,7 +82,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

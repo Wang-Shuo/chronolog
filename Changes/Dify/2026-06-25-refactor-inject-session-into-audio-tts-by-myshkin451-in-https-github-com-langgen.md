@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: ec32e0bb2c6333c8c94a0fb567576a321fe9746e9ab3ab787f9a5d473dc54999
+machine_hash: bb2ca34dec2cee04c7131c6689cf4ad8e6ae6c2c333b5394e16e7b17ee44b1b9
 product: dify
 product_name: Dify
 record:
@@ -41,10 +41,10 @@ record:
   title: 'refactor: inject session into audio TTS'
   type: change
 related_changes:
-- '[[Changes/Raycast/2026-06-22-dictation-you-can-now-retry-failed-transcriptions-more-often-in-ai-chat-notes-an|Dictation
-  : You can now retry failed transcriptions more often in AI Chat, Notes…]]'
 - '[[Changes/Superwhisper/2026-06-22-2-voice-and-audio-changes-in-superwhisper-windows-1-5-1|2
   Voice and Audio changes in Superwhisper Windows 1.5.1]]'
+- '[[Changes/Wispr Flow/2026-06-24-let-flow-pick-the-right-microphone-automatically-desktop|Let
+  Flow pick the right microphone automatically (Desktop)]]'
 - '[[Changes/AnythingLLM/2026-06-25-3-voice-and-audio-changes-in-v1-15-0|3 Voice and
   Audio changes in v1.15.0]]'
 source_release: '[[Releases/Dify/dify-2026-06-25-1-15-0-github-344699591-4dd01045|dify-2026-06-25-1-15-0-github-344699591-4dd01045]]'
@@ -58,6 +58,8 @@ type: change
 # refactor: inject session into audio TTS
 
 **Dify** · 2026-06-25 · [[Themes/voice|Voice and Audio]] · [Official source](https://github.com/langgenius/dify/releases/tag/1.15.0) · from [[Releases/Dify/dify-2026-06-25-1-15-0-github-344699591-4dd01045|1.15.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -98,7 +100,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

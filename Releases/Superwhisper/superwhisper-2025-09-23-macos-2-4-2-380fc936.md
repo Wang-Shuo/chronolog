@@ -2,8 +2,8 @@
 changes_count: 1
 date: '2025-09-23'
 description: 'Superwhisper release Superwhisper macOS 2.4.2 on 2025-09-23: 1 tracked
-  change across Mobile and Desktop'
-machine_hash: 5617742dec124774bd7f09281bc09fa14347037ceb20ff6ad830456c592245c5
+  change across Model Support'
+machine_hash: 9579301c0296c79f0aa6a19ff888a249cf3eaa0edec3d780a3268e963564b195
 product: superwhisper
 product_name: Superwhisper
 record:
@@ -43,5 +43,5 @@ Tracked 1 card from 4 candidate lines.
 
 ## Change Cards
 <!-- chronolog:begin region="cards" -->
-- [[Changes/Superwhisper/2025-09-23-macos-26-design-ultra-translation-updates|macOS 26 Design & Ultra Translation Updates]] · Mobile and Desktop · Launch
+- [[Changes/Superwhisper/2025-09-23-macos-26-design-ultra-translation-updates|macOS 26 Design & Ultra Translation Updates]] · Model Support · Launch
 <!-- chronolog:end -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: f1c2f8fa5e951f5f960e57278ef1fc439ec0ef1e944ce0b84a98cd6576a29dac
+machine_hash: 47c758d84888cc0a40edcd33d841e42b8c35031db5da3a1e2a48b5c49fdfd0cc
 product: claude-code
 product_name: Claude Code
 record:
@@ -57,6 +57,8 @@ type: change
 # Added token count, tool uses, and duration metrics to Task tool results
 
 **Claude Code** · 2026-02-03 · [[Themes/agent-mode|Agent Mode]] · [Official source](https://github.com/anthropics/claude-code/releases/tag/v2.1.30) · from [[Releases/Claude Code/claude-code-2026-02-03-v2-1-30-github-282673902-7b2e46f2|v2.1.30]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -88,7 +90,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 346828a2219cf6ba79118d0e63d83fc68dce952925e0d488bd301bb89bcefa96
+machine_hash: 0dddea0ab69150a244ed6195ee145c1f3a24f5b0baca3edafa08235428caa98f
 product: gemini-cli
 product_name: Gemini CLI
 record:
@@ -59,6 +59,8 @@ type: change
 # [Part 3/6] feat(telemetry): enhance metrics with performance monitoring APIs
 
 **Gemini CLI** · 2025-10-07 · [[Themes/reliability-performance|Reliability and Performance]] · [Official source](https://github.com/google-gemini/gemini-cli/releases/tag/v0.8.0) · from [[Releases/Gemini CLI/gemini-cli-2025-10-07-v0-8-0-github-252858757-2ecdc728|Release v0.8.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -93,7 +95,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 2ecdc2acffc3c5820c672f07e7417119faaa8ad210ad22833adea8b3aa75e132
+machine_hash: d6acb6951fc9653ca9b96b1900a40981d72ab2eeb07715cc1280250d8d556f83
 product: kimi-code
 product_name: Kimi Code
 record:
@@ -62,6 +62,8 @@ type: change
 # Using an API key for Kimi coding models now also fetches the latest model list…
 
 **Kimi Code** · 2026-07-17 · [[Themes/model-support|Model Support]] · [Official source](https://github.com/MoonshotAI/kimi-code/blob/main/docs/en/release-notes/changelog.md) · from [[Releases/Kimi Code/kimi-code-2026-07-17-0-27-0-8b0abd7a|Kimi Code 0.27.0 (2026-07-17)]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -88,7 +90,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

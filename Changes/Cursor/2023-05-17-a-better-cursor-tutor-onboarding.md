@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 58b591a9608ff6b5e0a73ddeca40dbc16ad1fa0c522f51bae355fd4d00ee7773
+machine_hash: aecd141847fcf112e8811007fed2ed2ee2a04d898e21788426015f1bba5da8be
 product: cursor
 product_name: Cursor
 record:
@@ -59,6 +59,8 @@ type: change
 # A better Cursor Tutor onboarding!
 
 **Cursor** · 2023-05-17 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://cursor.com/changelog/0-2-16) · from [[Releases/Cursor/cursor-2023-05-17-0-2-16-https-cursor-com-changelog-0-2-16-e0618ec3|Terminal Debugger, and our biggest bug bash yet]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -88,7 +90,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 5e98c7ef78a2b58577963a89d72a02f8d8448c3c3a66b20dd60e6085b4aa8733
+machine_hash: dbdba2cea02745cfc32a48eb0a3524b17a82fc224164b9465eb238b0a859cde6
 product: raycast
 product_name: Raycast
 record:
@@ -59,6 +59,8 @@ type: change
 # Added an action to edit a Siri Shortcut
 
 **Raycast** · 2024-04-10 · [[Themes/editor-experience|Editor Experience]] · [Official source](https://www.raycast.com/changelog/macos-v1/1-71-0) · from [[Releases/Raycast/raycast-2024-04-10-macos-v1-1-71-0-ca6e41e2|Raycast macos-v1 1.71.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,7 +88,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

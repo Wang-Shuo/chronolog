@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 2b7e06517442e096f0f9d7c2a4061b11bad511e18a11c6e016b3f27f9a76203a
+machine_hash: 965a0ca8a79d438838dfb1ef33cda0e4a0ba9c477c560f04af3d72384d596905
 product: github-copilot-cli
 product_name: GitHub Copilot CLI
 record:
@@ -59,6 +59,8 @@ type: change
 # Update skills help text to reference correct ~/.copilot/skills/ directory
 
 **GitHub Copilot CLI** · 2025-12-18 · [[Themes/editor-experience|Editor Experience]] · [Official source](https://github.com/github/copilot-cli/releases/tag/v0.0.371) · from [[Releases/GitHub Copilot CLI/github-copilot-cli-2025-12-18-v0-0-371-github-271609902-a5b2bb2d|0.0.371]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -83,7 +85,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

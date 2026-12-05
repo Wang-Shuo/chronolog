@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 72a2669964326dc076749b03e54d7197cefcebd43296133faa95f7da8369bae8
+machine_hash: 9ce6d01b91dd48ece2fc3aed0d7a113345bf4db2c3fe233a23b29ba97954e84a
 product: ollama
 product_name: Ollama
 record:
@@ -62,6 +62,8 @@ type: change
 # Ollama can now be accessed from local apps built with Electron and Tauri, as well…
 
 **Ollama** · 2024-06-07 · [[Themes/apps-integrations|Apps and Integrations]] · [Official source](https://github.com/ollama/ollama/releases/tag/v0.1.42) · from [[Releases/Ollama/ollama-2024-06-07-v0-1-42-github-159315151-bc8bbbed|v0.1.42]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -88,7 +90,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

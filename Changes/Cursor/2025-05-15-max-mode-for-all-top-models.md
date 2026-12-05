@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: launch
-machine_hash: cd3b7a09badf13a38309a6483999ad5d32b3e178484bf3307f7a80e4e2617e21
+machine_hash: 81d52782511cfcda2656ab478fc6019eb9be1688df10badefc00c9dfdf9706e3
 product: cursor
 product_name: Cursor
 record:
@@ -81,6 +81,8 @@ type: change
 # Max Mode for all top models
 
 **Cursor** · 2025-05-15 · [[Themes/model-support|Model Support]] · Launch · [Official source](https://cursor.com/changelog/0-50) · from [[Releases/Cursor/cursor-2025-05-15-0-50-https-cursor-com-changelog-0-50-dc290998|Simplified Pricing, Background Agent and Refreshed Inline Edit]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -118,7 +120,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

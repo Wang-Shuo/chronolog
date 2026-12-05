@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: e98f4662b1edb4077629771d4fd76fa5d6942596ee21c93035cf89baca3998fd
+machine_hash: c99d10dec4f05c5273c96cc88978e4d7d6a20b1d35ebbfb7adf49d218bf6f636
 product: chatgpt
 product_name: ChatGPT
 record:
@@ -54,7 +54,8 @@ record:
   title: You can learn more about how ChatGPT uses connected apps here
   type: change
 related_changes:
-- '[[Changes/ElevenLabs/2026-10-26-android-sdk|Android SDK]]'
+- '[[Changes/OpenClaw/2026-10-24-2-mobile-and-desktop-changes-in-v2026-10-7|2 Mobile
+  and Desktop changes in v2026.10.7]]'
 - '[[Changes/ElevenLabs/2026-10-26-2-mobile-and-desktop-changes-in-elevenlabs-updates-2026-10-26|2
   Mobile and Desktop changes in ElevenLabs updates — 2026-10-26]]'
 - '[[Changes/Windsurf/2026-10-26-on-macos-banners-at-the-top-of-the-window-no-longer-interfere-with-the-window-co|On
@@ -70,6 +71,8 @@ type: change
 # You can learn more about how ChatGPT uses connected apps here
 
 **ChatGPT** · 2026-10-27 · [[Themes/mobile-desktop|Mobile and Desktop]] · [Official source](https://help.openai.com/en/articles/6825453-chatgpt-release-notes#icloud-mail-and-calendar-plugins-in-chatgpt) · from [[Releases/ChatGPT/chatgpt-2026-10-27-icloud-mail-and-calendar-plugins-in-chatgpt-216bf9bc|iCloud Mail and Calendar plugins in ChatGPT]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -94,7 +97,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

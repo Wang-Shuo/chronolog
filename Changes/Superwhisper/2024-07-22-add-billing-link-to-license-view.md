@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: pricing
-machine_hash: 39e7f67f988bec7ea38b5b3b42d9eadc6cad0746f2136b552b3da2ddb08faa77
+machine_hash: 96490a57d19b7ea36d87187949f1f9e8824581eefa58ce830d0b754522a7762b
 product: superwhisper
 product_name: Superwhisper
 record:
@@ -56,6 +56,8 @@ type: change
 # Add Billing link to License View
 
 **Superwhisper** · 2024-07-22 · [[Themes/pricing-model|Pricing Model]] · Pricing · [Official source](https://superwhisper.com/changelog?platform=macos) · from [[Releases/Superwhisper/superwhisper-2024-07-22-macos-1-38-5-cccbfb0d|Superwhisper macOS 1.38.5]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -80,7 +82,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

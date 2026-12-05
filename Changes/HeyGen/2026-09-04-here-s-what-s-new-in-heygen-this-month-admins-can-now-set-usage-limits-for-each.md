@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: change
-machine_hash: 861986369c4bdfb27905e4461a42d2d5fb2c1bd5f850bdacd9ea27f853cf6b61
+machine_hash: 540d8955b92d83487248c64ec9054ed3a595bbe3d732e7b979ee9a9d88c50f98
 product: heygen
 product_name: HeyGen
 record:
@@ -77,6 +77,8 @@ type: change
 # Here's what's new in HeyGen this month
 
 **HeyGen** · 2026-09-04 · [[Themes/multimodal|Multimodal Input]] · [Official source](https://heygen.noticeable.news/publications/september-2026-enterprise-releases) · from [[Releases/HeyGen/heygen-2026-09-04-https-heygen-noticeable-news-publications-september-2026-enterpr-39d060a6|September 2026 Enterprise Releases]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -117,7 +119,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: b2fd4d58cc6348b79f981e4f4098e1d4797a349f6e1a12b7ea9abfba0aa30f05
+machine_hash: 6bcb1b97281d830379a7337816eed4b307417ac45fdd0188b5ac7865a9efe781
 product: opencode
 product_name: OpenCode
 record:
@@ -59,6 +59,8 @@ type: change
 # Add GPT-5.4 to Codex allowed models list
 
 **OpenCode** · 2026-03-06 · [[Themes/model-support|Model Support]] · Launch · [Official source](https://opencode.ai/changelog/v1.2.20) · from [[Releases/OpenCode/opencode-2026-03-06-v1-2-20-78c77e9c|v1.2.20 + 1]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -88,7 +90,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

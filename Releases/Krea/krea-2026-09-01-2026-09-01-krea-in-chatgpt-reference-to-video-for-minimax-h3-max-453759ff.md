@@ -2,8 +2,9 @@
 changes_count: 4
 date: '2026-09-01'
 description: 'Krea release Krea in ChatGPT, reference-to-video for MiniMax H3 Max,
-  and the Reve retirement on 2026-09-01: 4 tracked changes across Apps and Integrations…'
-machine_hash: 4e2c39410bbba0e96b7051afaa964bf5f720edf9ce1b269fb92138f937500dc9
+  and the Reve retirement on 2026-09-01: 4 tracked changes across Account and Access,
+  Model…'
+machine_hash: 9fd922fc656b736649c329f25804d4cf581f48304d1bf6a3e1f0a797ddccb400
 product: krea
 product_name: Krea
 record:
@@ -46,7 +47,7 @@ Tracked 4 cards from 9 candidate lines.
 ## Change Cards
 <!-- chronolog:begin region="cards" -->
 - [[Changes/Krea/2026-09-01-reve-retired|Reve retired]] · Model Support · Policy
-- [[Changes/Krea/2026-09-01-krea-plugin-for-chatgpt|Krea plugin for ChatGPT]] · Apps and Integrations · Launch
+- [[Changes/Krea/2026-09-01-krea-plugin-for-chatgpt|Krea plugin for ChatGPT]] · Account and Access · Launch
 - [[Changes/Krea/2026-09-01-reference-to-video-for-minimax-h3-max|Reference-to-video for MiniMax H3 Max]] · Voice and Audio · Launch
 - [[Changes/Krea/2026-09-01-minimax-h3-max-launch-pricing-ended|MiniMax H3 Max launch pricing ended]] · Pricing Model · Pricing
 <!-- chronolog:end -->

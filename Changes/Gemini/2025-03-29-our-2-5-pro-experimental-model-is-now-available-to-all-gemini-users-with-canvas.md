@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 2c487ab7faf1c46451015c3889a3584f339103d49c0827a57c081530516853ce
+machine_hash: 4bcdcc5be24354aa05fb02bccfc05d079398293334b2b6c9cd5f1032a89b47b9
 product: gemini
 product_name: Gemini
 record:
@@ -104,6 +104,8 @@ type: change
 # Our 2.5 Pro (experimental) model is now available to all Gemini users, with Canvas
 
 **Gemini** · 2025-03-29 · [[Themes/context-window|Context Window]] · Launch · [Official source](https://gemini.google/us/release-notes/?hl=en) · from [[Releases/Gemini/gemini-2025-03-29-2025-03-29-97915888|Gemini updates — 2025-03-29]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -128,7 +130,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

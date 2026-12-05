@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: launch
-machine_hash: 97c400ba7ced53ddc8eebcc607ddc28f7bc17c921e51181a7d0eeb5b7de3ea4e
+machine_hash: bc9dba80065610487a1594124b4cf017dde2ba6473dab883b76cac001ab36615
 product: elevenlabs
 product_name: ElevenLabs
 record:
@@ -62,6 +62,8 @@ type: change
 # ElevenAgents
 
 **ElevenLabs** · 2026-06-29 · [[Themes/agent-mode|Agent Mode]] · Launch · [Official source](https://elevenlabs.io/docs/changelog/2026/6/29) · from [[Releases/ElevenLabs/elevenlabs-2026-06-29-2026-06-29-7be10e9c|ElevenLabs updates — 2026-06-29]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -79,9 +81,8 @@ type: change
 - [[Changes/ElevenLabs/2026-06-29-elevenagents|ElevenAgents]] · Agent Mode
 - [[Changes/ElevenLabs/2026-06-29-workspaces|Workspaces]] · Model Support
 - [[Changes/ElevenLabs/2026-06-29-ios-sdk|iOS SDK]] · Mobile and Desktop
-- [[Changes/ElevenLabs/2026-06-29-sdk-releases|SDK Releases]] · Apps and Integrations
 - [[Changes/ElevenLabs/2026-06-29-javascript-sdk|JavaScript SDK]] · Voice and Audio
-- [[Changes/ElevenLabs/2026-06-29-android-sdk|Android SDK]] · Mobile and Desktop
+- [[Changes/ElevenLabs/2026-06-29-android-sdk|Android SDK]] · Voice and Audio
 - [[Changes/ElevenLabs/2026-06-29-python-sdk|Python SDK]] · Voice and Audio
 - [[Changes/ElevenLabs/2026-06-29-elevenagents-a80e26|ElevenAgents]] · Agent Mode
 - [[Changes/ElevenLabs/2026-06-29-speech-to-text-b8f62a|Speech to Text]] · Voice and Audio
@@ -93,13 +94,13 @@ type: change
 ## Nearby in Agent Mode
 
 - Earlier: 2026-06-29 · Cursor · [[Changes/Cursor/2026-06-29-cursor-for-ios-is-now-available-in-public-beta-on-all-paid-plans-launch-and-mana|Cursor for iOS is now available in public beta on all paid plans]]
-- Later: 2026-06-29 · Kimi Code · [[Changes/Kimi Code/2026-06-29-add-kimi-code-custom-headers-for-custom-outbound-llm-request-headers-and-send-th|Add KIMI_CODE_CUSTOM_HEADERS for custom outbound LLM request headers, and send…]]
+- Later: 2026-06-30 · GitHub Copilot CLI · [[Changes/GitHub Copilot CLI/2026-06-30-2-agent-mode-changes-in-v1-0-67|2 Agent Mode changes in v1.0.67]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

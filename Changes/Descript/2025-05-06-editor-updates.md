@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: f69cfae042b539dab2f01e2b857e19c1eb43ed17075269e80246c9cdaf8028b2
+machine_hash: b6c27ea8c0f9119372b2cb0622b04b252ed2db6144cd899950e89dfae7294dd2
 product: descript
 product_name: Descript
 record:
@@ -67,6 +67,8 @@ type: change
 # Editor updates
 
 **Descript** · 2025-05-06 · [[Themes/editor-experience|Editor Experience]] · Launch · [Official source](https://feedback.descript.com/changelog/release-version-114) · from [[Releases/Descript/descript-2025-05-06-68156e35817977d45976ec98-d702eeed|Release Version 114]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -83,7 +85,7 @@ type: change
 ## Also in this release
 
 - [[Changes/Descript/2025-05-06-screen-recorder-updates|Screen recorder updates]] · Mobile and Desktop
-- [[Changes/Descript/2025-05-06-new-in-home-ai-video-maker|New in Home—AI video maker]] · Multimodal Input
+- [[Changes/Descript/2025-05-06-new-in-home-ai-video-maker|New in Home—AI video maker]] · Files and Data
 - [[Changes/Descript/2025-05-06-rooms-bug-fixes|Rooms bug fixes]] · Editor Experience
 - [[Changes/Descript/2025-05-06-custom-speaker-quality-improvements|Custom speaker quality improvements]] · Voice and Audio
 <!-- chronolog:end -->
@@ -98,7 +100,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

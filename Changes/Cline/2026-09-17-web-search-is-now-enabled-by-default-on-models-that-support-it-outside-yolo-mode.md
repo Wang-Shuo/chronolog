@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: bfd763d3ce0a9e572b4bade2e9b04d5691b09111330bf242453a63f8c3e40ec1
+machine_hash: e7f65f6ba4a7da16c5ab64f70ed791fbfee08cc71fbe0c5f9860a3871cd3244f
 product: cline
 product_name: Cline
 record:
@@ -75,6 +75,8 @@ type: change
 # Web search is now enabled by default on models that support it, outside YOLO mode
 
 **Cline** · 2026-09-17 · [[Themes/search-browsing|Search and Browsing]] · [Official source](https://github.com/cline/cline/releases/tag/v4.1.19) · from [[Releases/Cline/cline-2026-09-17-v4-1-19-github-390521944-270e9514|v4.1.19]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -107,7 +109,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-05-28 · Descript · [[Changes/Descript/2020-05-28-added-ability-to-batch-delete-ignore-search-results|Added ability to batch delete/ignore search results]]
+- Earliest classified record in the tracked set (unreviewed): 2020-05-28 · Descript · [[Changes/Descript/2020-05-28-added-ability-to-batch-delete-ignore-search-results|Added ability to batch delete/ignore search results]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

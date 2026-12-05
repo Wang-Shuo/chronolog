@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 7d55e3000f623e9e3611eec0dcbb0ccc85f09c572e9815a9e4d0cbc3030de9cf
+machine_hash: f33808d83d28abe3a73b1be3e40a63869d3e86714a63687be4789906c25b2629
 product: claude-code
 product_name: Claude Code
 record:
@@ -65,6 +65,8 @@ type: change
 # - Added `claude project purge [path]` to delete all Claude Code state for a project…
 
 **Claude Code** · 2026-05-01 · [[Themes/projects-workspaces|Projects and Workspaces]] · [Official source](https://github.com/anthropics/claude-code/releases/tag/v2.1.126) · from [[Releases/Claude Code/claude-code-2026-05-01-v2-1-126-github-316244540-de18d9bb|v2.1.126]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -95,7 +97,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2022-12-15 · ChatGPT · [[Changes/ChatGPT/2022-12-15-conversation-history-you-ll-soon-be-able-to-view-past-conversations-with-chatgpt|Conversation history: You’ll soon be able to view past conversations with ChatGPT…]]
+- Earliest classified record in the tracked set (unreviewed): 2022-12-15 · ChatGPT · [[Changes/ChatGPT/2022-12-15-conversation-history-you-ll-soon-be-able-to-view-past-conversations-with-chatgpt|Conversation history: You’ll soon be able to view past conversations with ChatGPT…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

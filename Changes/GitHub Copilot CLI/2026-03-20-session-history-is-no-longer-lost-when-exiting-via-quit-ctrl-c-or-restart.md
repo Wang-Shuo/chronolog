@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: eef8351125fd2db7864f08f3d9399c5d06783bc0f512ff62872a9c8b891e4c93
+machine_hash: 72040e2e982a6af632ab10d4fda19a9c2afb49cfcbfda841431ad2bff37aa9dc
 product: github-copilot-cli
 product_name: GitHub Copilot CLI
 record:
@@ -58,6 +58,8 @@ type: change
 # Session history is no longer lost when exiting via /quit, Ctrl+C, or restart
 
 **GitHub Copilot CLI** · 2026-03-20 · [[Themes/projects-workspaces|Projects and Workspaces]] · [Official source](https://github.com/github/copilot-cli/releases/tag/v1.0.10) · from [[Releases/GitHub Copilot CLI/github-copilot-cli-2026-03-20-v1-0-10-github-299512094-807f990b|1.0.10]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -83,13 +85,13 @@ type: change
 ## Nearby in Projects and Workspaces
 
 - Earlier: 2026-03-17 · GitHub Copilot CLI · [[Changes/GitHub Copilot CLI/2026-03-17-session-resume-no-longer-fails-with-session-file-is-corrupted-for-sessions-creat|Session resume no longer fails with 'Session file is corrupted' for sessions created…]]
-- Later: 2026-03-26 · Codex CLI · [[Changes/Codex CLI/2026-03-26-14945-feat-tui-restore-composer-history-in-app-server-tui-fcoury|♯14945 feat(tui): restore composer history in app-server tui @fcoury]]
+- Later: 2026-03-25 · Google Antigravity · [[Changes/Google Antigravity/2026-03-25-added-support-for-reading-rules-from-agents-md-in-addition-to-gemini-md|Added support for reading rules from AGENTS.md in addition to GEMINI.md]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2022-12-15 · ChatGPT · [[Changes/ChatGPT/2022-12-15-conversation-history-you-ll-soon-be-able-to-view-past-conversations-with-chatgpt|Conversation history: You’ll soon be able to view past conversations with ChatGPT…]]
+- Earliest classified record in the tracked set (unreviewed): 2022-12-15 · ChatGPT · [[Changes/ChatGPT/2022-12-15-conversation-history-you-ll-soon-be-able-to-view-past-conversations-with-chatgpt|Conversation history: You’ll soon be able to view past conversations with ChatGPT…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 2f51738faf2d988b63be97d97d5993290936d4dedcf9f71382b8e422f5843cb1
+machine_hash: 8085e466d534df1f25bb2d97cf411ddab5cf3d226e2cccaeca9afa5cfe4ba6bb
 product: openhands
 product_name: OpenHands
 record:
@@ -59,6 +59,8 @@ type: change
 # feat(canvas): attribute local Cloud signup entries (ALL-5962)
 
 **OpenHands** · 2026-11-03 · [[Themes/file-data|Files and Data]] · [Official source](https://github.com/OpenHands/OpenHands/releases/tag/v1.35.0) · from [[Releases/OpenHands/openhands-2026-11-03-v1-35-0-github-433088800-6c59b2b0|v1.35.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -91,7 +93,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-in-document-export-there-s-a-field-where-the-user-can-add-the-number-of-seconds|Timecode offset]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-in-document-export-there-s-a-field-where-the-user-can-add-the-number-of-seconds|Timecode offset]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

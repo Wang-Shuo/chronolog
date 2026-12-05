@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: fd66467b723c28af6cb3e62948f4603c58dc78a051bc810f97593bb051cb5dca
+machine_hash: b7f92373b85115ae2b00ee3bf0519f5b19d1acbc5b18e8078e315d3e8c793af9
 product: devin
 product_name: Devin
 record:
@@ -61,6 +61,8 @@ type: change
 # Web Search Enterprise Setting
 
 **Devin** · 2026-06-12 · [[Themes/search-browsing|Search and Browsing]] · Launch · [Official source](https://docs.devin.ai/release-notes/2026) · from [[Releases/Devin/devin-2026-06-12-2026-06-12-d92f034f|Devin updates — 2026-06-12]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -88,7 +90,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-05-28 · Descript · [[Changes/Descript/2020-05-28-added-ability-to-batch-delete-ignore-search-results|Added ability to batch delete/ignore search results]]
+- Earliest classified record in the tracked set (unreviewed): 2020-05-28 · Descript · [[Changes/Descript/2020-05-28-added-ability-to-batch-delete-ignore-search-results|Added ability to batch delete/ignore search results]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

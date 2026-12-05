@@ -1,0 +1,23 @@
+{
+  "recorded_at": "2026-11-11T04:24:28.297522+00:00",
+  "source_files_sha256": {
+    "_pipeline/semantic-lab/archive_dense_example_results_v1.py": "11742d057a6717efdaa3244bc09870775a072d3093b36b3763620ceb4123d3a0",
+    "_pipeline/semantic-lab/dense_example_ensemble_v1.py": "2a1ff47ef06f81a572cff740fe42faa9db4218ac7ca5bd70f19c6484e0629ac6",
+    "_pipeline/semantic-lab/dense-example-ensemble-v1/conclusion.json": "8a519e4cab7341a7e3bbbfb6d2b913330b0d3e7f042e5a0041315017bb74a424",
+    "_pipeline/semantic-lab/dense-example-ensemble-v1/protocol.json": "b7e47a165992a358d06dd6526a7767cca541c59d651fd2b40bbb77eda382008f",
+    "_pipeline/semantic-lab/dense-example-ensemble-v1/selection-plan.json": "f362762d18bdcd792f2082e2c16d6bbbd23a1f715b23f12899b70dcb9778cd80",
+    "_pipeline/semantic-lab/dense-example-ensemble-v1/validation-result.json": "4e829c6dc1114f819eacde264f5e7d8823ad194a75af525947fa6d82b0a3cdbd"
+  },
+  "archived_files_sha256": {
+    "docs/acceptance/p0-semantic-evidence-2026-11-10/larger-model-evidence/dense-example-ensemble-v1/archive_dense_example_results_v1.py": "11742d057a6717efdaa3244bc09870775a072d3093b36b3763620ceb4123d3a0",
+    "docs/acceptance/p0-semantic-evidence-2026-11-10/larger-model-evidence/dense-example-ensemble-v1/dense_example_ensemble_v1.py": "2a1ff47ef06f81a572cff740fe42faa9db4218ac7ca5bd70f19c6484e0629ac6",
+    "docs/acceptance/p0-semantic-evidence-2026-11-10/larger-model-evidence/dense-example-ensemble-v1/dense-example-ensemble-v1/conclusion.json": "8a519e4cab7341a7e3bbbfb6d2b913330b0d3e7f042e5a0041315017bb74a424",
+    "docs/acceptance/p0-semantic-evidence-2026-11-10/larger-model-evidence/dense-example-ensemble-v1/dense-example-ensemble-v1/protocol.json": "b7e47a165992a358d06dd6526a7767cca541c59d651fd2b40bbb77eda382008f",
+    "docs/acceptance/p0-semantic-evidence-2026-11-10/larger-model-evidence/dense-example-ensemble-v1/dense-example-ensemble-v1/selection-plan.json": "f362762d18bdcd792f2082e2c16d6bbbd23a1f715b23f12899b70dcb9778cd80",
+    "docs/acceptance/p0-semantic-evidence-2026-11-10/larger-model-evidence/dense-example-ensemble-v1/dense-example-ensemble-v1/validation-result.json": "4e829c6dc1114f819eacde264f5e7d8823ad194a75af525947fa6d82b0a3cdbd"
+  },
+  "copied_files_verified": 6,
+  "candidate_installed": false,
+  "new_independent_samples_selected": false,
+  "limitation": "Repeated development experiments, not independent acceptance."
+}

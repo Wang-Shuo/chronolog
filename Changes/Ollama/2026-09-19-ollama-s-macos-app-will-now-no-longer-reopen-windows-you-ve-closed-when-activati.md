@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 11796b9f2e3fdb2f6c984b6a49043ac8f2a86f9379b2f13b008f9f2f878bdb32
+machine_hash: 34eda0aeba41c7b93a0621a4a0892c0ad1cbf2175d8735ae988c7e74a9baba2f
 product: ollama
 product_name: Ollama
 record:
@@ -61,6 +61,8 @@ type: change
 # Ollama's macOS app will now no longer reopen windows you've closed when activating it
 
 **Ollama** · 2026-09-19 · [[Themes/mobile-desktop|Mobile and Desktop]] · [Official source](https://github.com/ollama/ollama/releases/tag/v0.34.3) · from [[Releases/Ollama/ollama-2026-09-19-v0-34-3-github-391835331-b8a80fbd|v0.34.3]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,7 +88,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

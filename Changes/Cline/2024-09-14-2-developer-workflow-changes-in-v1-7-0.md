@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 14ec04485afcdc3047f1432fb17d21d2b2afc70dd349f46930af6f77a81db653
+machine_hash: e32a733fc37405d883f9d0ddb3ab4c851ac0cb452e7af25b1273bf87166e8adf
 product: cline
 product_name: Cline
 record:
@@ -66,6 +66,8 @@ type: change
 # 2 Developer Workflow changes in v1.7.0
 
 **Cline** · 2024-09-14 · [[Themes/developer-workflow|Developer Workflow]] · Digest · [Official source](https://github.com/cline/cline/releases/tag/v1.7.0) · from [[Releases/Cline/cline-2024-09-14-v1-7-0-github-175097410-b4d090b1|v1.7.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -95,7 +97,7 @@ Source: https://github.com/cline/cline/releases/tag/v1.7.0
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
+- Earliest classified record in the tracked set (unreviewed): 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

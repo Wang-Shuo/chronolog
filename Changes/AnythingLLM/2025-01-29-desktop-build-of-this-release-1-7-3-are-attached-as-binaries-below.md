@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: fd3a1e6ce5a4a16239e6ba7368c1a9d4c9fd0ae390fdf2c42d8ce08097163d49
+machine_hash: f2417033206f3c0b1d528b4449d0067315c15c1421ca863991c643fca5b3f06c
 product: anythingllm
 product_name: AnythingLLM
 record:
@@ -58,6 +58,8 @@ type: change
 # > **Desktop build of this release (1.7.3) are attached as binaries below**
 
 **AnythingLLM** · 2025-01-29 · [[Themes/mobile-desktop|Mobile and Desktop]] · [Official source](https://github.com/Mintplex-Labs/anything-llm/releases/tag/v1.4.0) · from [[Releases/AnythingLLM/anythingllm-2025-01-29-v1-4-0-github-197475018-328adb20|AnythingLLM 1.4.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -69,7 +71,7 @@ type: change
 <!-- chronolog:begin region="context" -->
 ## Also in this release
 
-- [[Changes/AnythingLLM/2025-01-29-breakout-latex-plugin-for-delims-by-timothycarambat-in-https-github-com-mintplex|breakout latex plugin for delims]] · Apps and Integrations
+- [[Changes/AnythingLLM/2025-01-29-breakout-latex-plugin-for-delims-by-timothycarambat-in-https-github-com-mintplex|breakout latex plugin for delims]] · Developer Workflow
 - [[Changes/AnythingLLM/2025-01-29-add-vector-search-api-endpoint-by-timothycarambat-in-https-github-com-mintplex-l|Add vector search API endpoint]] · Search and Browsing
 - [[Changes/AnythingLLM/2025-01-29-audio-file-validations-by-shatfield4-in-https-github-com-mintplex-labs-anything|Audio file validations]] · Voice and Audio
 - [[Changes/AnythingLLM/2025-01-29-2-reliability-and-performance-changes-in-v1-4-0|2 Reliability and Performance changes in v1.4.0]] · Reliability and Performance
@@ -90,7 +92,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

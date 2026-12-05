@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 1ef10de28c96e7971deab34e33b25599f5f89dbcd187159d6ec7451416af3168
+machine_hash: 36c5d4066062f79727e161f56b58dc4d60c104cd282d298a78966f2996c999fd
 product: codex-cli
 product_name: Codex CLI
 record:
@@ -59,6 +59,8 @@ type: change
 # As of https://github.com/openai/codex/pull/1594, we now stream the response…
 
 **Codex CLI** · 2025-07-19 · [[Themes/model-support|Model Support]] · [Official source](https://github.com/openai/codex/releases/tag/rust-v0.8.0) · from [[Releases/Codex CLI/codex-cli-2025-07-19-rust-v0-8-0-github-233643033-2038cb65|0.8.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,7 +89,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

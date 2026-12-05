@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 0f638241927440625f9443aaeec7a9861c8ab6ad530fcb1959072d0c03e845d8
+machine_hash: a9bc71edbbcae0ce306d1d5708ee666a6f940630b08cfc20def467b9e616f748
 product: dify
 product_name: Dify
 record:
@@ -58,6 +58,8 @@ type: change
 # add glm-3-turbo max_tokens parameter setting
 
 **Dify** · 2024-05-02 · [[Themes/context-window|Context Window]] · [Official source](https://github.com/langgenius/dify/releases/tag/0.6.6) · from [[Releases/Dify/dify-2024-05-02-0-6-6-github-153776816-f9d55236|v0.6.6]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -88,7 +90,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

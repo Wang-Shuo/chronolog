@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 9e820e9328d4755772defa26ad05c3fa80f798897c82e4a2fb28af9ff223327b
+machine_hash: f0dffbe04a27470809a32bfc661f28eb2a4ff45e8191f938008f4054670e2322
 product: gemini-cli
 product_name: Gemini CLI
 record:
@@ -73,6 +73,8 @@ type: change
 # 8 Apps and Integrations changes in v0.20.0
 
 **Gemini CLI** · 2025-12-09 · [[Themes/apps-integrations|Apps and Integrations]] · Digest · [Official source](https://github.com/google-gemini/gemini-cli/releases/tag/v0.20.0) · from [[Releases/Gemini CLI/gemini-cli-2025-12-09-v0-20-0-github-268880631-841db492|Release v0.20.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -103,8 +105,8 @@ Source: https://github.com/google-gemini/gemini-cli/releases/tag/v0.20.0
 - [[Changes/Gemini CLI/2025-12-09-feat-a2a-urgent-fix-process-modelinfo-agent-message-by-cocosheng-g-in-https-gith|feat(a2a): Urgent fix - Process modelInfo agent message]] · Agent Mode
 - [[Changes/Gemini CLI/2025-12-09-add-consent-flag-to-link-command-by-kevinjwang1-in-https-github-com-google-gemin|Add consent flag to Link command]] · Safety and Privacy
 - [[Changes/Gemini CLI/2025-12-09-feat-core-implement-jit-context-manager-and-setting-by-sandytao520-in-https-gith|feat(core): Implement JIT context manager and setting]] · Context Window
-- [[Changes/Gemini CLI/2025-12-09-7-model-support-changes-in-v0-20-0|7 Model Support changes in v0.20.0]] · Model Support
 - [[Changes/Gemini CLI/2025-12-09-feat-core-add-configurable-inactivity-timeout-for-shell-commands-by-galz10-in-ht|feat(core): Add configurable inactivity timeout for shell commands]] · Developer Workflow
+- [[Changes/Gemini CLI/2025-12-09-7-model-support-changes-in-v0-20-0|7 other changes in v0.20.0]] · Other changes
 - [[Changes/Gemini CLI/2025-12-09-23-other-changes-in-v0-20-0|23 other changes in v0.20.0]] · Other changes
 <!-- chronolog:end -->
 
@@ -118,7 +120,7 @@ Source: https://github.com/google-gemini/gemini-cli/releases/tag/v0.20.0
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

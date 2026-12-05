@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: ce1ca63977b5d3a110a0cc9c6598e76ffd26f52d8a3d57b8f5d3a28b353390ca
+machine_hash: 566d8ce9bcbf1029a9695a4e25f4b04f7ebed254155ecd87c1484b07570a724b
 product: codex-cli
 product_name: Codex CLI
 record:
@@ -74,6 +74,8 @@ type: change
 # 9 Collaboration changes in rust-v0.88.0
 
 **Codex CLI** · 2026-01-21 · [[Themes/collaboration|Collaboration]] · Digest · [Official source](https://github.com/openai/codex/releases/tag/rust-v0.88.0) · from [[Releases/Codex CLI/codex-cli-2026-01-21-rust-v0-88-0-github-278754265-4d0aa1b4|0.88.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -125,7 +127,7 @@ Source: https://github.com/openai/codex/releases/tag/rust-v0.88.0
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
+- Earliest classified record in the tracked set (unreviewed): 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

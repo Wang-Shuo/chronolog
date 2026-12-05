@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: fix
-machine_hash: e9bbee3a48520efa91fc39867591d9de2a255d41f580f4a6f988d42aea6e9118
+machine_hash: 42c911a13db5f34c78e70120e9d7cddbb069ed8b5bd19fd7b41aca037046b06a
 product: google-antigravity
 product_name: Google Antigravity
 record:
@@ -72,6 +72,8 @@ type: change
 # Fixed Agent Permission Issue
 
 **Google Antigravity** · 2026-06-22 · [[Themes/safety-privacy|Safety and Privacy]] · Fix · [Official source](https://antigravity.google/releases?tab=ide&version=2.1.1) · from [[Releases/Google Antigravity/google-antigravity-2026-06-22-rel-ide-2-1-1-6777845b|IDE v2.1.1 — Model quota screen and agent security fixes]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -85,7 +87,7 @@ type: change
 
 - [[Changes/Google Antigravity/2026-06-22-2-apps-and-integrations-changes-in-ide-v2-1-1-model-quota-screen|2 Apps and Integrations changes in IDE v2.1.1 — Model quota screen…]] · Apps and Integrations
 - [[Changes/Google Antigravity/2026-06-22-quota-screen-redesign-clearer-unambiguous-view-into-used-versus-remaining-credit|Quota screen redesign]] · Pricing Model
-- [[Changes/Google Antigravity/2026-06-22-new-entries-in-the-sensitive-paths-list-vscode-and-cache-are-now-recognized-as-s|New entries in the sensitive paths list]] · Agent Mode
+- [[Changes/Google Antigravity/2026-06-22-new-entries-in-the-sensitive-paths-list-vscode-and-cache-are-now-recognized-as-s|New entries in the sensitive paths list]] · Safety and Privacy
 - [[Changes/Google Antigravity/2026-06-22-model-quota-screen-and-agent-security-fixes|Model quota screen and agent security fixes]] · Safety and Privacy
 <!-- chronolog:end -->
 
@@ -99,7 +101,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

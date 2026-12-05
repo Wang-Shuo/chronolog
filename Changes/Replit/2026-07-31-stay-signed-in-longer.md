@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 394d1368247bda8bf53522227dbe56c77adc11ea48fd939dcbbca8097dae5cb0
+machine_hash: cc33c40d20216a58ad6f88e50a471866c8ef26492d12cf93bb8fc72269841e23
 product: replit
 product_name: Replit
 record:
@@ -70,6 +70,8 @@ type: change
 # Stay signed in longer
 
 **Replit** · 2026-07-31 · [[Themes/enterprise-admin|Enterprise and Administration]] · Launch · [Official source](https://docs.replit.com/updates/2026/07/31/changelog) · from [[Releases/Replit/replit-2026-07-31-2026-07-31-9665255c|Replit updates — 2026-07-31]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -84,7 +86,6 @@ type: change
 - [[Changes/Replit/2026-07-31-teams-and-enterprise|Teams and Enterprise]] · Enterprise and Administration
 - [[Changes/Replit/2026-07-31-billing|Billing]] · Pricing Model
 - [[Changes/Replit/2026-07-31-connect-more-mcp-servers|Connect more MCP servers]] · Apps and Integrations
-- [[Changes/Replit/2026-07-31-agent|Agent]] · Agent Mode
 - [[Changes/Replit/2026-07-31-a-rebuilt-usage-page|A rebuilt usage page]] · Projects and Workspaces
 - [[Changes/Replit/2026-07-31-choose-agent-s-primary-model|Choose Agent's primary model]] · Model Support
 <!-- chronolog:end -->
@@ -99,7 +100,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
+- Earliest classified record in the tracked set (unreviewed): 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

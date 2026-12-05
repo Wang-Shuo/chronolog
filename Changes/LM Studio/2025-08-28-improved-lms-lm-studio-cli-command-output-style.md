@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 7780b547c0d80d47c00fe689e31ec5dc3189f2fcae7b4f2775d1f14bf9197702
+machine_hash: f2b7dd2bfa0baf00e6adcecf731b7f075425f38e609bdd3ae47f42818face90b
 product: lm-studio
 product_name: LM Studio
 record:
@@ -60,6 +60,8 @@ type: change
 # Improved `lms` (LM Studio CLI) command output style
 
 **LM Studio** · 2025-08-28 · [[Themes/developer-workflow|Developer Workflow]] · [Official source](https://lmstudio.ai/changelog/lmstudio/lmstudio-v0.3.24) · from [[Releases/LM Studio/lm-studio-2025-08-28-0-3-24-eebb2358|LM Studio 0.3.24]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,7 +88,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
+- Earliest classified record in the tracked set (unreviewed): 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

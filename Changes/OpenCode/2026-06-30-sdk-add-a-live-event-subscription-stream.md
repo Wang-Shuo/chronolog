@@ -1,23 +1,23 @@
 ---
 card_id: opencode-2026-06-30-50994d
 date: '2026-06-30'
-description: 'OpenCode · 2026-06-30 · Pricing Model: SDK Add a live event subscription
-  stream.'
+description: 'OpenCode · 2026-06-30 · Apps and Integrations: SDK Add a live event
+  subscription stream.'
 diffusion:
-  first_in_tracked: '[[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer
-    Invoices]]'
+  first_in_tracked: '[[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If
+    you have a recording with each speaker with a different microphone, or saved…]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 2911
+  lag_days: 2755
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
-  theme: pricing-model
+  theme: apps-integrations
   tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
-kind: pricing
-machine_hash: ab7c5dd1fbd4747e3e7ad04a5e47f42127b85fded928bd2cf26aaa0211a918c7
+kind: change
+machine_hash: dc603959c47e9363da1daf805faaab2af78c35b652040a2b799e07d037450c18
 product: opencode
 product_name: OpenCode
 record:
@@ -30,25 +30,26 @@ record:
     source_release: https://opencode.ai/changelog/v1.17.12
   extractor_version: fallback-v5
   impact: incremental
-  kind: pricing
+  kind: change
   product: opencode
   product_name: OpenCode
   slug: sdk-add-a-live-event-subscription-stream
   source_release: opencode-2026-06-30-v1-17-12-8813aff2
   source_type: opencode_changelog
-  theme: pricing-model
+  theme: apps-integrations
+  theme_resolution: semantic-boundary-review-v1
   title: SDK Add a live event subscription stream
   type: change
 related_changes:
-- '[[Changes/GitHub Copilot CLI/2026-06-30-configure-subagent-concurrency-and-depth-limits-in-settings-usage-based-billing|Configure
-  subagent concurrency and depth limits in /settings (usage-based billing users)]]'
-- '[[Changes/GitHub Copilot CLI/2026-06-30-require-session-limits-to-be-at-least-30-ai-credits|Require
-  session limits to be at least 30 AI credits]]'
-- '[[Changes/OpenClaw/2026-06-30-when-a-codex-subscription-reaches-its-usage-limit-openclaw-now-moves-to-configur|When
-  a Codex subscription reaches its usage limit, OpenClaw now moves to configured…]]'
+- '[[Changes/GitHub Copilot CLI/2026-06-30-9-apps-and-integrations-changes-in-v1-0-66|9
+  Apps and Integrations changes in v1.0.66]]'
+- '[[Changes/GitHub Copilot CLI/2026-06-30-allow-tool-calls-to-continue-when-hooks-time-out|Allow
+  tool calls to continue when hooks time out]]'
+- '[[Changes/OpenClaw/2026-06-30-34-apps-and-integrations-changes-in-v2026-6-11|34
+  Apps and Integrations changes in v2026.6.11]]'
 source_release: '[[Releases/OpenCode/opencode-2026-06-30-v1-17-12-8813aff2|opencode-2026-06-30-v1-17-12-8813aff2]]'
 source_type: opencode_changelog
-theme: pricing-model
+theme: apps-integrations
 title: SDK Add a live event subscription stream
 type: change
 ---
@@ -56,7 +57,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # SDK Add a live event subscription stream
 
-**OpenCode** · 2026-06-30 · [[Themes/pricing-model|Pricing Model]] · Pricing · [Official source](https://opencode.ai/changelog/v1.17.12) · from [[Releases/OpenCode/opencode-2026-06-30-v1-17-12-8813aff2|v1.17.12]]
+**OpenCode** · 2026-06-30 · [[Themes/apps-integrations|Apps and Integrations]] · [Official source](https://opencode.ai/changelog/v1.17.12) · from [[Releases/OpenCode/opencode-2026-06-30-v1-17-12-8813aff2|v1.17.12]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -82,16 +85,16 @@ type: change
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Pricing Model
+## Nearby in Apps and Integrations
 
-- Earlier: 2026-06-30 · OpenClaw · [[Changes/OpenClaw/2026-06-30-when-a-codex-subscription-reaches-its-usage-limit-openclaw-now-moves-to-configur|When a Codex subscription reaches its usage limit, OpenClaw now moves to configured…]]
-- Later: 2026-07-01 · Recraft · [[Changes/Recraft/2026-07-01-credit-cost-is-21-credits-per-second|Credit cost is 21 credits per second]]
+- Earlier: 2026-06-30 · OpenClaw · [[Changes/OpenClaw/2026-06-30-34-apps-and-integrations-changes-in-v2026-6-11|34 Apps and Integrations changes in v2026.6.11]]
+- Later: 2026-07-01 · Claude Code · [[Changes/Claude Code/2026-07-01-claude-in-chrome-is-now-generally-available|Claude in Chrome is now generally available]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 274bd97956078661e369d71100af5a12a87f53c9a0ab87f05dd54f3eaa32ca27
+machine_hash: e8da290d06ed9fd35e2de31313b28478f14f595e988d190c498a44545b66bc82
 product: suno
 product_name: Suno
 record:
@@ -72,6 +72,8 @@ type: change
 # Sounds is a new Create mode that lets you create individual one-shot samples…
 
 **Suno** · 2026-01-27 · [[Themes/automation-scheduling|Automation and Scheduling]] · [Official source](https://suno.com/release-notes/make-loops-and-samples-from-scratch-with-sounds) · from [[Releases/Suno/suno-2026-01-27-e-make-loops-and-samples-from-scratch-with-sounds-580610a2|Make loops and samples from scratch with Sounds]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -100,7 +102,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-change-gain-with-volume-automation|Change gain, with volume automation]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-change-gain-with-volume-automation|Change gain, with volume automation]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

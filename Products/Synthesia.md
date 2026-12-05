@@ -15,7 +15,7 @@ coverage:
 created: '2020-10-13'
 date: '2026-10-27'
 description: 'Synthesia: 202 archived releases and 101 tracked changes.'
-machine_hash: 6fd21ed719bb4588311b6c52a7946f2f6712e191056176a518f26ff681c2162b
+machine_hash: 2e020f903925dec83e6d9e37f4f0fc4d99d0a22732f0d1ab22283a332b712ada
 modified: '2026-10-27'
 product: synthesia
 product_name: Synthesia
@@ -25,20 +25,19 @@ tags:
 title: Synthesia
 top_themes:
 - multimodal
-- voice
 - video-generation
+- voice
 - collaboration
 - editor-experience
 - interface-experience
-- pricing-model
-- presentation-creation
-- reliability-performance
 - enterprise-admin
-- file-data
-- accessibility-localization
+- presentation-creation
+- pricing-model
 - apps-integrations
+- file-data
+- reliability-performance
+- accessibility-localization
 - context-window
-- music-generation
 - image-generation
 - safety-privacy
 verbosity_baseline: 1.0
@@ -81,14 +80,14 @@ No reviewed eras assigned yet. The release archive below is chronological.
 
 ## Themes
 <!-- chronolog:begin region="themes" -->
-- [[Themes/multimodal|Multimodal Input]] · 25 cards · ████████████
-- [[Themes/voice|Voice and Audio]] · 13 cards · ██████
+- [[Themes/multimodal|Multimodal Input]] · 24 cards · ████████████
+- [[Themes/video-generation|Video Generation]] · 14 cards · ███████
+- [[Themes/voice|Voice and Audio]] · 11 cards · ██████
 - [[Themes/collaboration|Collaboration]] · 10 cards · █████
-- [[Themes/video-generation|Video Generation]] · 10 cards · █████
-- [[Themes/editor-experience|Editor Experience]] · 7 cards · ███
-- [[Themes/interface-experience|Interface Experience]] · 5 cards · ██
-- [[Themes/pricing-model|Pricing Model]] · 5 cards · ██
-- [[Themes/enterprise-admin|Enterprise and Administration]] · 4 cards · ██
+- [[Themes/editor-experience|Editor Experience]] · 8 cards · ████
+- [[Themes/enterprise-admin|Enterprise and Administration]] · 5 cards · ███
+- [[Themes/interface-experience|Interface Experience]] · 5 cards · ███
+- [[Themes/presentation-creation|Presentation Creation]] · 4 cards · ██
 <!-- chronolog:end -->
 
 ## Recent releases
@@ -330,7 +329,7 @@ Acquisition details, how cards are made and known gaps: [[About]].
 
 - 2026-10-27 · Accessibility and Localization: [[Changes/Synthesia/2026-10-27-dub-videos-into-up-to-20-languages-straight-from-your-own-systems-with-the-new-l|Dub videos at scale with the Localization API]]
 - 2026-10-23 · Presentation Creation: [[Changes/Synthesia/2026-10-23-bring-a-powerpoint-deck-into-synthesia-and-choose-redesign-it-as-a-dynamic-syren|Turn PowerPoint decks into Syren videos]]
-- 2026-10-21 · Music Generation: [[Changes/Synthesia/2026-10-21-preview-three-creative-directions-in-syren-before-generating-a-video-so-you-can|Choose a creative direction with Moodboards]]
+- 2026-10-21 · Video Generation: [[Changes/Synthesia/2026-10-21-preview-three-creative-directions-in-syren-before-generating-a-video-so-you-can|Choose a creative direction with Moodboards]]
 - 2026-10-21 · Pricing Model: [[Changes/Synthesia/2026-10-21-set-a-monthly-credit-limit-for-every-user-on-your-enterprise-plan-so-spend-stays|Set per-user limits with Credit controls]]
 - 2026-10-21 · Multimodal Input: [[Changes/Synthesia/2026-10-21-feature-synthesia-avatars-in-your-syren-videos-and-pick-preview-or-describe-your|Choose Synthesia Avatars for your Syren videos]]
 - 2026-10-13 · Collaboration: [[Changes/Synthesia/2026-10-13-make-refine-and-share-syren-videos-without-leaving-chatgpt-or-claude-using-the-d|Create Syren videos in ChatGPT and Claude]]
@@ -374,11 +373,11 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2025-10-16 · Apps and Integrations: [[Changes/Synthesia/2025-10-16-we-re-adding-more-and-more-tools-to-synthesia-to-help-you-create-the-best-conten|Sora 2 and Veo 3.1 in Synthesia: Prompt anything]]
 - 2025-10-06 · Editor Experience: [[Changes/Synthesia/2025-10-06-we-ve-made-several-improvements-in-the-editor-and-we-know-that-details-matter-th|8 nice improvements and fixes in the Editor]]
 - 2025-09-26 · Multimodal Input: [[Changes/Synthesia/2025-09-26-time-for-the-next-chapter-in-our-story-synthesia-3-0-on-october-1st-our-ceo-vict|Synthesia 3.0: you're invited]]
-- 2025-09-15 · Pricing Model: [[Changes/Synthesia/2025-09-15-we-re-thrilled-to-announce-that-express-2-avatars-are-live-across-all-plans-with|Express-2 Avatars are here]]
+- 2025-09-15 · Video Generation: [[Changes/Synthesia/2025-09-15-we-re-thrilled-to-announce-that-express-2-avatars-are-live-across-all-plans-with|Express-2 Avatars are here]]
 - 2025-08-18 · Pricing Model: [[Changes/Synthesia/2025-08-18-we-re-introducing-credits-instead-of-minutes-and-this-is-great-news|Introducing credits instead of minutes]]
 - 2025-08-08 · Enterprise and Administration: [[Changes/Synthesia/2025-08-08-turn-a-simple-text-prompt-into-an-8-second-1080p-video-clip-then-reuse-it-anywhe|Create video assets with Veo 3]]
 - 2025-06-25 · Enterprise and Administration: [[Changes/Synthesia/2025-06-25-we-re-super-excited-to-introduce-interactivity-to-our-enterprise-customer-and-cr|Make your videos interactive]]
-- 2025-06-04 · Reliability and Performance: [[Changes/Synthesia/2025-06-04-today-we-re-excited-to-roll-out-three-enterprise-grade-upgrades-that-help-you-wo|Enterprise Update: Avatar Sharing, Bulk Actions & JIT Provisioning]]
+- 2025-06-04 · Enterprise and Administration: [[Changes/Synthesia/2025-06-04-today-we-re-excited-to-roll-out-three-enterprise-grade-upgrades-that-help-you-wo|Enterprise Update: Avatar Sharing, Bulk Actions & JIT Provisioning]]
 - 2025-03-11 · Multimodal Input: [[Changes/Synthesia/2025-03-11-check-updated-video-analytics-quickly-understand-how-your-videos-perform-right-i|New Video Analytics is here]]
 - 2025-03-03 · Voice and Audio: [[Changes/Synthesia/2025-03-03-meet-dynamic-captions-new-feature-available-for-all-plans-each-word-highlights-a|Add Dynamic Captions to your videos]]
 - 2025-03-03 · Multimodal Input: [[Changes/Synthesia/2025-03-03-add-word-by-word-captions-that-stay-perfectly-in-sync-with-your-script-so-every|Add Dynamic Captions to your videos]]
@@ -387,7 +386,7 @@ Acquisition details, how cards are made and known gaps: [[About]].
 
 - 2024-12-17 · Collaboration: [[Changes/Synthesia/2024-12-17-you-share-your-feedback-and-we-work-on-turning-it-into-helpful-ui-updates-today|10 improvements and fixes based on your feedback]]
 - 2024-12-17 · Voice and Audio: [[Changes/Synthesia/2024-12-17-ten-small-ui-updates-that-make-everyday-editing-smoother-from-a-more-precise-col|10 improvements and fixes based on your feedback]]
-- 2024-09-26 · Voice and Audio: [[Changes/Synthesia/2024-09-26-record-your-screen-in-one-take-then-turn-it-into-a-polished-synthesia-video-with|Try our new AI Screen Recorder]]
+- 2024-09-26 · Video Generation: [[Changes/Synthesia/2024-09-26-record-your-screen-in-one-take-then-turn-it-into-a-polished-synthesia-video-with|Try our new AI Screen Recorder]]
 - 2024-09-12 · Accessibility and Localization: [[Changes/Synthesia/2024-09-12-give-every-viewer-the-right-language-version-with-easy-switching-localized-capti|Watch videos in any language with Multilingual Player]]
 - 2024-08-29 · Multimodal Input: [[Changes/Synthesia/2024-08-29-set-a-default-brand-kit-and-we-ll-apply-your-colors-fonts-logos-and-avatars-auto|Create on-brand videos with Brand Kit 2.0]]
 - 2024-07-22 · Reliability and Performance: [[Changes/Synthesia/2024-07-22-add-giphy-gifs-speed-up-scene-transitions-with-direct-cut-and-use-keyboard-short|Edit faster with GIFs, Direct Cut, and Shortcuts]]
@@ -410,7 +409,7 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2023-08-21 · Video Generation: [[Changes/Synthesia/2023-08-21-you-can-now-create-stunning-synthesia-videos-for-an-array-of-platforms-and-devic|Video Aspect Ratios are live!]]
 - 2023-08-08 · Video Generation: [[Changes/Synthesia/2023-08-08-two-brand-new-ai-avatars-have-joined-the-synthesia-crew-wendy-and-katie|New Avatars: Wendy & Katie]]
 - 2023-08-01 · Enterprise and Administration: [[Changes/Synthesia/2023-08-01-one-of-your-favourite-avatars-aiden-has-had-a-makeover-with-5-new-outfits-availa|New outfits for Aiden]]
-- 2023-04-19 · Music Generation: [[Changes/Synthesia/2023-04-19-you-can-now-control-the-volume-of-music-and-videos-files-in-studio|AUDIO controls are here!]]
+- 2023-04-19 · Editor Experience: [[Changes/Synthesia/2023-04-19-you-can-now-control-the-volume-of-music-and-videos-files-in-studio|AUDIO controls are here!]]
 - 2023-04-04 · Interface Experience: [[Changes/Synthesia/2023-04-04-cool-updates-for-the-studio-library-one-stop-shop-for-all-assets-easy-template-p|STUDIO Library update]]
 - 2023-03-10 · Files and Data: [[Changes/Synthesia/2023-03-10-drop-videos-right-on-your-canvas-you-can-easily-drop-multiple-videos-on-your-can|Video-to-canvas]]
 - 2023-03-09 · Multimodal Input: [[Changes/Synthesia/2023-03-09-now-with-just-one-click-you-can-easily-edit-your-videos-we-re-also-introducing-v|The EDIT Button is here!]]
@@ -428,7 +427,7 @@ Acquisition details, how cards are made and known gaps: [[About]].
 **2021** · 14 cards
 
 - 2021-12-14 · Interface Experience: [[Changes/Synthesia/2021-12-14-you-can-now-use-color-picker-to-match-the-colors-on-your-video-slides|Color picker]]
-- 2021-11-26 · Multimodal Input: [[Changes/Synthesia/2021-11-26-you-can-now-embed-synthesia-videos-directly-on-your-website-edits-in-studio-upda|Video embeds]]
+- 2021-11-26 · Apps and Integrations: [[Changes/Synthesia/2021-11-26-you-can-now-embed-synthesia-videos-directly-on-your-website-edits-in-studio-upda|Video embeds]]
 - 2021-11-18 · Context Window: [[Changes/Synthesia/2021-11-18-you-can-now-right-click-on-any-canvas-element-slides-or-image-and-select-from-th|Context menu for quicker interactions]]
 - 2021-09-23 · Multimodal Input: [[Changes/Synthesia/2021-09-23-you-can-now-preview-the-video-before-clicking-generate|Video previews]]
 - 2021-08-26 · Collaboration: [[Changes/Synthesia/2021-08-26-collaborate-with-colleagues-by-duplicating-videos-or-templates-across-accounts-n|Duplicate videos across accounts]]
@@ -440,7 +439,7 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2021-07-09 · Presentation Creation: [[Changes/Synthesia/2021-07-09-you-can-now-import-powerpoint-presentations-and-turn-them-into-engaging-videos|Import PowerPoint presentations]]
 - 2021-04-20 · Files and Data: [[Changes/Synthesia/2021-04-20-a-few-small-but-mighty-features-to-help-you-be-even-more-efficient-while-using-o|Rounded corners & line/character spacing]]
 - 2021-04-09 · Multimodal Input: [[Changes/Synthesia/2021-04-09-accurately-position-the-elements-in-your-video-thanks-to-snap-to-grid-functional|Snap to Grid]]
-- 2021-02-26 · Voice and Audio: [[Changes/Synthesia/2021-02-26-we-ve-released-text-overlays-shape-overlays-voice-only-clips-and-support-for-up|Add Text/Shape Overlays and Voice-only Clips!]]
+- 2021-02-26 · Video Generation: [[Changes/Synthesia/2021-02-26-we-ve-released-text-overlays-shape-overlays-voice-only-clips-and-support-for-up|Add Text/Shape Overlays and Voice-only Clips!]]
 
 **2020** · 3 cards
 

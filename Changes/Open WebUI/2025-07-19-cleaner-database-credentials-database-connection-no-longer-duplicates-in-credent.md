@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 21f2c8f7ecd5acdd9bb4d9a350600550f616c2fa30934966777397dca9416c38
+machine_hash: 1c281b23d6c417ed5055035e6808b09f7522061bd4f901da1055e59af20aaca6
 product: open-webui
 product_name: Open WebUI
 record:
@@ -62,6 +62,8 @@ type: change
 # 🧹 **Cleaner Database Credentials**
 
 **Open WebUI** · 2025-07-19 · [[Themes/apps-integrations|Apps and Integrations]] · [Official source](https://github.com/open-webui/open-webui/releases/tag/v0.6.17) · from [[Releases/Open WebUI/open-webui-2025-07-19-v0-6-17-github-233695159-4b5cb15b|v0.6.17]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -80,7 +82,7 @@ type: change
 - [[Changes/Open WebUI/2025-07-19-emoji-generation-error-handling-improved-error-handling-in-audio-router-and-fixe|😀 Emoji Generation Error Handling]] · Voice and Audio
 - [[Changes/Open WebUI/2025-07-19-2-reliability-and-performance-changes-in-v0-6-17|2 Reliability and Performance changes in v0.6.17]] · Reliability and Performance
 - [[Changes/Open WebUI/2025-07-19-file-deletion-now-removes-related-vector-data-when-files-are-deleted-from-storag|🧑💻 File Deletion Now Removes Related Vector Data]] · Search and Browsing
-- [[Changes/Open WebUI/2025-07-19-chat-preview-in-search-when-searching-chats-instantly-preview-results-in-context|🔎 Chat Preview in Search]] · Context Window
+- [[Changes/Open WebUI/2025-07-19-chat-preview-in-search-when-searching-chats-instantly-preview-results-in-context|🔎 Chat Preview in Search]] · Collaboration
 - [[Changes/Open WebUI/2025-07-19-traceability-with-log-trace-and-span-ids-each-log-entry-now-carries-detailed-tra|🏷️ Traceability with Log Trace and Span IDs]] · Enterprise and Administration
 - [[Changes/Open WebUI/2025-07-19-user-group-add-remove-endpoints-effortlessly-add-or-remove-users-from-groups-wit|👥 User Group Add/Remove Endpoints]] · Collaboration
 - [[Changes/Open WebUI/2025-07-19-2-safety-and-privacy-changes-in-v0-6-17|2 Safety and Privacy changes in v0.6.17]] · Safety and Privacy
@@ -100,7 +102,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

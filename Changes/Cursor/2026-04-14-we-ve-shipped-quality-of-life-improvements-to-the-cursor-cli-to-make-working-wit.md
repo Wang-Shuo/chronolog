@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: dddeec54a4be8a0e8e2b08ec1a4b568e8d7e5d5aa6c37c6f1d11fcc9d543fc20
+machine_hash: e0f432149f11447140773fe4a5db0b12a4fac6b222d7f4b38373cf6bfd8fe8b6
 product: cursor
 product_name: Cursor
 record:
@@ -53,8 +53,8 @@ record:
   title: We've shipped quality-of-life improvements to the Cursor CLI to make working…
   type: change
 related_changes:
-- '[[Changes/Raycast/2026-04-10-what-s-new-added-a-setting-to-the-changelog-command-to-disable-what-s-new-items|What’s
-  New : Added a setting to the Changelog command to disable “What’s new?” items…]]'
+- '[[Changes/OpenCode/2026-04-10-2-developer-workflow-changes-in-v1-4-3|2 Developer
+  Workflow changes in v1.4.3]]'
 - '[[Changes/Claude Code/2026-04-13-2-developer-workflow-changes-in-v2-1-105|2 Developer
   Workflow changes in v2.1.105]]'
 - '[[Changes/Cursor/2026-04-14-use-debug-to-find-root-causes-and-fix-tricky-bugs-that-are-hard-to-reproduce-or|Debug
@@ -70,6 +70,8 @@ type: change
 # We've shipped quality-of-life improvements to the Cursor CLI to make working…
 
 **Cursor** · 2026-04-14 · [[Themes/developer-workflow|Developer Workflow]] · [Official source](https://cursor.com/changelog/04-14-26) · from [[Releases/Cursor/cursor-2026-04-14-cli-debug-mode-and-btw-support-https-cursor-com-changelog-04-14-43ba096a|CLI Debug Mode and /btw Support]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -100,7 +102,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
+- Earliest classified record in the tracked set (unreviewed): 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 29e0ceb6b0c2641f7b6db401fa73cb093c821e2585f3f9c1c7cfe8ed0f2b8627
+machine_hash: f88c9902720658b960f50fa11cc3fdb1ec2bbf1936948f3aea9e7474028bdf11
 product: devin
 product_name: Devin
 record:
@@ -58,12 +58,12 @@ record:
   title: GitLab User Identity Linking
   type: change
 related_changes:
+- '[[Changes/Lovable/2026-06-17-choose-your-interface-language|Choose your interface
+  language]]'
 - '[[Changes/OpenCode/2026-06-17-2-account-and-access-changes-in-v1-17-8|2 Account
   and Access changes in v1.17.8]]'
 - '[[Changes/Codex CLI/2026-06-18-28257-support-staging-oauth-client-id-overrides-apanasenko-oai|♯28257
   Support staging OAuth client ID overrides @apanasenko-oai]]'
-- '[[Changes/Kimi Code/2026-06-18-redesign-the-web-oauth-login-dialog-so-the-order-of-steps-is-unambiguous|Redesign
-  the web OAuth login dialog so the order of steps is unambiguous]]'
 source_release: '[[Releases/Devin/devin-2026-06-19-2026-06-19-ff036602|devin-2026-06-19-2026-06-19-ff036602]]'
 source_type: devin_changelog
 theme: account-access
@@ -75,6 +75,8 @@ type: change
 # GitLab User Identity Linking
 
 **Devin** · 2026-06-19 · [[Themes/account-access|Account and Access]] · Launch · [Official source](https://docs.devin.ai/release-notes/2026) · from [[Releases/Devin/devin-2026-06-19-2026-06-19-ff036602|Devin updates — 2026-06-19]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -102,14 +104,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Account and Access
 
-- Earlier: 2026-06-18 · Kimi Code · [[Changes/Kimi Code/2026-06-18-redesign-the-web-oauth-login-dialog-so-the-order-of-steps-is-unambiguous|Redesign the web OAuth login dialog so the order of steps is unambiguous]]
+- Earlier: 2026-06-18 · Codex CLI · [[Changes/Codex CLI/2026-06-18-28257-support-staging-oauth-client-id-overrides-apanasenko-oai|♯28257 Support staging OAuth client ID overrides @apanasenko-oai]]
 - Later: 2026-06-19 · v0 · [[Changes/v0/2026-06-19-anonymous-users-opening-a-shared-or-public-chat-are-no-longer-redirected-to-sign|Anonymous users opening a shared or public chat are no longer redirected to sign…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

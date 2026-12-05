@@ -1,0 +1,14 @@
+{
+  "complete": true,
+  "rows": 820,
+  "training": 730,
+  "development": 90,
+  "elapsed_s": 523.85,
+  "exact_native_reconstruction": false,
+  "maximum_reconstruction_error": 0.375,
+  "single_token_reconstruction_category_agreement": 820,
+  "single_token_reconstruction_count": 820,
+  "rounding_note": "Quantized batched and single-token matrix kernels can differ; final adapter predictions must also be verified in the full native application path.",
+  "old_development_label_equivalence": 90,
+  "features_sha256": "bd24627d074a5d77dc6ac695d5b1ff9c87e6824674abfee8ede9b88f875a7e1c"
+}

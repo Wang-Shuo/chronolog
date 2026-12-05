@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 8b26c7d2bd96655a02d25350d3ef9ced4be725ba8148bd2c39b969138363d7aa
+machine_hash: af20339ac9301ca67168cbe116e5456d85d283531e2dd026903f19421ccbf414
 product: claude-code
 product_name: Claude Code
 record:
@@ -62,6 +62,8 @@ type: change
 # [Cloud sessions] Changed the cloud environment dialog to open network access, setup…
 
 **Claude Code** · 2026-10-23 · [[Themes/editor-experience|Editor Experience]] · [Official source](https://github.com/anthropics/claude-code/releases/tag/v2.1.310) · from [[Releases/Claude Code/claude-code-2026-10-23-v2-1-310-github-422315867-36b541d2|v2.1.310]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -92,7 +94,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

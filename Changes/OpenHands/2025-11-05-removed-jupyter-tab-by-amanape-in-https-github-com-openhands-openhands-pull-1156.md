@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 0543b2e91a501bf22e4616b821c0511566fd8327dd6f62b8189bb2318fddc3bb
+machine_hash: 229bf1149998d7395cd5c3c4360ba69709c831a8f835f89ff9b1b04450d22c73
 product: openhands
 product_name: OpenHands
 record:
@@ -56,6 +56,8 @@ type: change
 # Removed Jupyter tab
 
 **OpenHands** · 2025-11-05 · [[Themes/editor-experience|Editor Experience]] · [Official source](https://github.com/OpenHands/OpenHands/releases/tag/0.61.0) · from [[Releases/OpenHands/openhands-2025-11-05-0-61-0-github-260040608-a8779d3b|0.61.0 - 2025-11-05]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -80,7 +82,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

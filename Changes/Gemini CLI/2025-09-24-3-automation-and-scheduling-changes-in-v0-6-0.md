@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: d2b10306c1fa1e2ccba0d787183e4ab4f6db2df1b8d5e3b244054aa8006ac4b5
+machine_hash: 281261c34bb9a93a40aafa313e6cf2df497245dc80975160cf32b5274057eced
 product: gemini-cli
 product_name: Gemini CLI
 record:
@@ -64,6 +64,8 @@ type: change
 # 3 Automation and Scheduling changes in v0.6.0
 
 **Gemini CLI** · 2025-09-24 · [[Themes/automation-scheduling|Automation and Scheduling]] · Digest · [Official source](https://github.com/google-gemini/gemini-cli/releases/tag/v0.6.0) · from [[Releases/Gemini CLI/gemini-cli-2025-09-24-v0-6-0-github-249519586-83671b5c|Release v0.6.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -101,7 +103,7 @@ Source: https://github.com/google-gemini/gemini-cli/releases/tag/v0.6.0
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-change-gain-with-volume-automation|Change gain, with volume automation]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-change-gain-with-volume-automation|Change gain, with volume automation]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

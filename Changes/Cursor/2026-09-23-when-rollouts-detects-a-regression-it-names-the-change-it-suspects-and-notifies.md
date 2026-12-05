@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: change
-machine_hash: 1d94d12a705fb7dff46b763ff4a4e05876e4a1185f5962a6856be117d89bd5e6
+machine_hash: 819520c71f7e6820fa9fa3b6057ba0543f461b6a1a8ac064cdbcac0c2006d648
 product: cursor
 product_name: Cursor
 record:
@@ -65,6 +65,8 @@ type: change
 # When Rollouts detects a regression, it names the change it suspects and notifies…
 
 **Cursor** · 2026-09-23 · [[Themes/agent-mode|Agent Mode]] · [Official source](https://cursor.com/changelog/rollouts-and-security-reviewer) · from [[Releases/Cursor/cursor-2026-09-23-rollouts-and-security-review-https-cursor-com-changelog-rollouts-b860a5fb|Rollouts and Security Review]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -80,7 +82,7 @@ type: change
 - [[Changes/Cursor/2026-09-23-2-safety-and-privacy-changes-in-rollouts-and-security-review|2 Safety and Privacy changes in Rollouts and Security Review]] · Safety and Privacy
 - [[Changes/Cursor/2026-09-23-rollouts|Rollouts]] · Developer Workflow
 - [[Changes/Cursor/2026-09-23-today-we-re-launching-two-cursor-bots-for-the-last-mile-of-shipping-code-rollout-af394f|Cursor launches two Cursor bots for the last mile of shipping code]] · Safety and Privacy
-- [[Changes/Cursor/2026-09-23-team-rules|Team rules]] · Collaboration
+- [[Changes/Cursor/2026-09-23-team-rules|Team rules]] · Safety and Privacy
 - [[Changes/Cursor/2026-09-23-security-review|Security Review]] · Safety and Privacy
 - [[Changes/Cursor/2026-09-23-findings|Findings]] · Safety and Privacy
 - [[Changes/Cursor/2026-09-23-deploy-tracking|Deploy tracking]] · Reliability and Performance
@@ -98,7 +100,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

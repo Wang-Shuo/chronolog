@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: cf3923d36d2230b0175ec9d2b01c413220bcfa9bd8b64da7cb878f5e369a98e5
+machine_hash: 3fe12136867cac2f55cbc1378470c442fb887e8075dae885dbddf413059a0b73
 product: google-antigravity
 product_name: Google Antigravity
 record:
@@ -65,6 +65,8 @@ type: change
 # Long commands in the background command view are now syntax highlighted…
 
 **Google Antigravity** · 2026-10-27 · [[Themes/developer-workflow|Developer Workflow]] · [Official source](https://antigravity.google/releases?tab=hub&version=2.28.0) · from [[Releases/Google Antigravity/google-antigravity-2026-10-27-rel-hub-2-28-0-7ce90829|HUB v2.28.0 — Built-in browser and attachments of any file type]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -98,7 +100,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
+- Earliest classified record in the tracked set (unreviewed): 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

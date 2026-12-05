@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: change
-machine_hash: 0b2ff59c3a93e7507374525aba796f3bb51aca274631f446f13f7152aa994ba4
+machine_hash: 372354481aefa1d76c453256652f915660e4b251f8d8213538a0862f9d38fecd
 product: replit
 product_name: Replit
 record:
@@ -58,11 +58,12 @@ record:
   title: Faster Agent responses
   type: change
 related_changes:
-- '[[Changes/Replit/2025-05-16-google-analytics-blueprint|Google Analytics blueprint]]'
 - '[[Changes/Open WebUI/2025-05-19-admin-signup-logic-admin-self-signup-experience-and-validation-flow-is-smoother|✍️
   Admin Signup Logic]]'
 - '[[Changes/Ollama/2025-05-21-2-reliability-and-performance-changes-in-v0-7-1|2 Reliability
   and Performance changes in v0.7.1]]'
+- '[[Changes/LM Studio/2025-05-23-add-offload-kv-cache-to-gpu-memory-option-to-model-load-options-and-gpu-settings|Add
+  "Offload KV Cache to GPU Memory" option to model load options and GPU settings]]'
 source_release: '[[Releases/Replit/replit-2025-05-23-2025-05-23-071101e9|replit-2025-05-23-2025-05-23-071101e9]]'
 source_type: replit_changelog
 theme: reliability-performance
@@ -74,6 +75,8 @@ type: change
 # Faster Agent responses
 
 **Replit** · 2025-05-23 · [[Themes/reliability-performance|Reliability and Performance]] · [Official source](https://docs.replit.com/updates/2025/05/23/changelog) · from [[Releases/Replit/replit-2025-05-23-2025-05-23-071101e9|Replit updates — 2025-05-23]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -98,14 +101,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Reliability and Performance
 
-- Earlier: 2025-05-21 · Ollama · [[Changes/Ollama/2025-05-21-2-reliability-and-performance-changes-in-v0-7-1|2 Reliability and Performance changes in v0.7.1]]
+- Earlier: 2025-05-23 · LM Studio · [[Changes/LM Studio/2025-05-23-add-offload-kv-cache-to-gpu-memory-option-to-model-load-options-and-gpu-settings|Add "Offload KV Cache to GPU Memory" option to model load options and GPU settings]]
 - Later: 2025-05-24 · Lovable · [[Changes/Lovable/2025-05-24-spotlight|Spotlight]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

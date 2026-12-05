@@ -19,7 +19,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 5fb054f7b4011859ba52a36df4d45b03b460a38003a2bbb33e8b77d0226b55e3
+machine_hash: 201507a8a7aa8a7e624a0dd32a5b8c7e6967822705cc206ce70dfb8b7a0ed738
 product: github-copilot-cli
 product_name: GitHub Copilot CLI
 record:
@@ -111,10 +111,10 @@ record:
   title: 23 Account and Access changes in v1.0.106
   type: change
 related_changes:
+- '[[Changes/Dify/2026-11-04-2-account-and-access-changes-in-1-19-0|2 Account and
+  Access changes in 1.19.0]]'
 - '[[Changes/OpenClaw/2026-11-05-4-account-and-access-changes-in-v2026-11-1|4 Account
   and Access changes in v2026.11.1]]'
-- '[[Changes/Qoder/2026-11-05-ssh-and-wsl-improves-connection-management-and-workspace-creation-including-dire|SSH
-  and WSL: Improves connection management and workspace creation, including…]]'
 - '[[Changes/Codex CLI/2026-11-06-5-account-and-access-changes-in-rust-v0-167-0|5
   Account and Access changes in rust-v0.167.0]]'
 source_release: '[[Releases/GitHub Copilot CLI/github-copilot-cli-2026-11-06-v1-0-106-github-435988160-ec5b15d4|github-copilot-cli-2026-11-06-v1-0-106-github-435988160-ec5b15d4]]'
@@ -128,6 +128,8 @@ type: change
 # 23 Account and Access changes in v1.0.106
 
 **GitHub Copilot CLI** · 2026-11-06 · [[Themes/account-access|Account and Access]] · Digest · [Official source](https://github.com/github/copilot-cli/releases/tag/v1.0.106) · from [[Releases/GitHub Copilot CLI/github-copilot-cli-2026-11-06-v1-0-106-github-435988160-ec5b15d4|1.0.106]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -217,7 +219,7 @@ Source: https://github.com/github/copilot-cli/releases/tag/v1.0.106
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

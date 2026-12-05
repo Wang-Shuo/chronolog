@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: fa2f5c31ff5067bc4fdf24f9ddfd22c6c7318ce8693c52df279ea60a9c07d002
+machine_hash: 905ec611bfe26e86c48eb97ea49c069e5ebf1cd7696520e66826bf4ba94c635e
 product: dify
 product_name: Dify
 record:
@@ -66,6 +66,8 @@ type: change
 # 4 Apps and Integrations changes in 0.6.8
 
 **Dify** · 2024-05-13 · [[Themes/apps-integrations|Apps and Integrations]] · Digest · [Official source](https://github.com/langgenius/dify/releases/tag/0.6.8) · from [[Releases/Dify/dify-2024-05-13-0-6-8-github-155567404-54e0e464|v0.6.8 GPT-4o is available now in Dify]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -101,7 +103,7 @@ Source: https://github.com/langgenius/dify/releases/tag/0.6.8
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: f797580faeba06c87fb1ee8edca8d57640a104abaeed26188d83b353f56b8635
+machine_hash: 583c900f803835fc9c83132d2cc676d3e6656c6727c47301ea212f5058b34e0c
 product: v0
 product_name: v0
 record:
@@ -76,6 +76,8 @@ type: change
 # v0 Max now runs on Claude Opus 4.8, and Max Fast on Opus 4.8 Fast at about a third…
 
 **v0** · 2026-06-08 · [[Themes/model-support|Model Support]] · [Official source](https://v0.app/changelog#2026-06-08) · from [[Releases/v0/v0-2026-06-08-2026-06-08-4f50e6b2|Changelog update]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -108,7 +110,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

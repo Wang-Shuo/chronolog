@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 50310198cad3766b4485996553b2aa92bfa1ef34afc023e45b37df8abe400330
+machine_hash: 7bfb2ddfec0cf6215e0213dafbeb470e44b4aa922065a4557db6455752c51ae7
 product: superwhisper
 product_name: Superwhisper
 record:
@@ -75,6 +75,8 @@ type: change
 # Settings Redesign & Parakeet Launch
 
 **Superwhisper** · 2025-07-10 · [[Themes/interface-experience|Interface Experience]] · Launch · [Official source](https://superwhisper.com/changelog?platform=macos) · from [[Releases/Superwhisper/superwhisper-2025-07-10-macos-2-0-0-58837eeb|Superwhisper macOS 2.0.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -111,7 +113,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

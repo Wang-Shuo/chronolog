@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: e20a6029237980eab04cf4a09c81eda393ede568b999d1e3ed54475a1c2d6950
+machine_hash: bd19578c63b00b22f754fcdb17a8c4b0d7f0416a4ec8db768cd285166410deea
 product: aider
 product_name: Aider
 record:
@@ -61,6 +61,8 @@ type: change
 # PDF support for Sonnet and Gemini models
 
 **Aider** · 2024-12-01 · [[Themes/model-support|Model Support]] · [Official source](https://github.com/Aider-AI/aider/releases/tag/v0.66.0) · from [[Releases/Aider/aider-2024-12-01-v0-66-0-github-188357801-0e641110|Aider v0.66.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -88,7 +90,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

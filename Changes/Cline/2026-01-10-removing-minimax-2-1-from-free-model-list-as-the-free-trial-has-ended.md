@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 38ef7448e80d780c810fe106386a1cd7b39700002eea26a1aa2f1da627df6cf2
+machine_hash: 38c0a37b1d6c31f243ea29ddf53c2f641b7275c0c3835a38efeb1a3af1ba1479
 product: cline
 product_name: Cline
 record:
@@ -60,6 +60,8 @@ type: change
 # Removing Minimax-2.1 from free model list as the free trial has ended
 
 **Cline** · 2026-01-10 · [[Themes/model-support|Model Support]] · [Official source](https://github.com/cline/cline/releases/tag/v3.49.0) · from [[Releases/Cline/cline-2026-01-10-v3-49-0-github-275682302-74ce1c3e|v3.49.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -85,7 +87,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

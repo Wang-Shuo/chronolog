@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: b0471fed48e7b91cf9f78b31b2988875a31e4b4e2b1f40bbe9cc6f02298db4fe
+machine_hash: 314f9855cf2f35da1f02ab7e3dcd5b06074a998167b05a7c91927036face04ef
 product: codex-cli
 product_name: Codex CLI
 record:
@@ -59,6 +59,8 @@ type: change
 # #8590 fix(core): require approval for force delete on Windows @hdcodedev
 
 **Codex CLI** · 2026-01-21 · [[Themes/mobile-desktop|Mobile and Desktop]] · [Official source](https://github.com/openai/codex/releases/tag/rust-v0.88.0) · from [[Releases/Codex CLI/codex-cli-2026-01-21-rust-v0-88-0-github-278754265-4d0aa1b4|0.88.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -92,7 +94,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 935dea835196f6075132d622b45d67f4ce5d4f88f9d42640e4599aaad8f21d27
+machine_hash: 35d033766d421372b25d9041766cd7ff5f75976aeca3aff8526768b0b21bf3fd
 product: openhands
 product_name: OpenHands
 record:
@@ -61,6 +61,8 @@ type: change
 # Adding a status indicator above the chat until the conversation is ready
 
 **OpenHands** · 2026-01-16 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://github.com/OpenHands/OpenHands/releases/tag/1.2.0) · from [[Releases/OpenHands/openhands-2026-01-16-1-2-0-github-277420089-3a6d7d12|1.2.0 - 2026-01-15]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -85,7 +87,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

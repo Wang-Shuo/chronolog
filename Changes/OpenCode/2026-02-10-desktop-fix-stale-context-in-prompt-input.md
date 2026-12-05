@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 67f0eda21ea6c09c3b20d05bdf61d0babbc9ee77006e2ba7cc92b2efbd78d4bc
+machine_hash: 4ab8671aafd938f35915ed74b86b468d53f887af74820433c15ec625a6e52f11
 product: opencode
 product_name: OpenCode
 record:
@@ -57,6 +57,8 @@ type: change
 # Desktop Fix stale context in prompt input
 
 **OpenCode** · 2026-02-10 · [[Themes/context-window|Context Window]] · [Official source](https://opencode.ai/changelog/v1.1.54) · from [[Releases/OpenCode/opencode-2026-02-10-v1-1-54-df764791|v1.1.54]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -94,7 +96,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

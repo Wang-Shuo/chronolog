@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 527e095013b2ea594ff7d57da03d22bc02b486db79d65b08245f4bf994d82a0a
+machine_hash: 26e25415d706b5927fe7c7c026d3cc4098ec377ee0600e3890da3f014bf1bbbd
 product: descript
 product_name: Descript
 record:
@@ -40,11 +40,12 @@ record:
   title: Changing camera angles
   type: change
 related_changes:
+- '[[Changes/Descript/2025-09-24-click-turn-into-video-button|Click "Turn into video"
+  button]]'
 - '[[Changes/Synthesia/2025-09-26-time-for-the-next-chapter-in-our-story-synthesia-3-0-on-october-1st-our-ceo-vict|Synthesia
   3.0: you''re invited]]'
 - '[[Changes/Midjourney/2025-10-06-we-bumped-up-the-number-of-styles-in-the-style-explorer-and-the-style-search-fea|10x
   more styles]]'
-- '[[Changes/AnythingLLM/2025-10-09-video-src-https-github-com-user-attachments-assets-fbbfab37-e1b0-442b-b7d4-277aa|video…]]'
 source_release: '[[Releases/Descript/descript-2025-10-14-68ee6f9dba654d8837fc6993-94d95427|descript-2025-10-14-68ee6f9dba654d8837fc6993-94d95427]]'
 source_type: canny_changelog
 theme: multimodal
@@ -56,6 +57,8 @@ type: change
 # Changing camera angles
 
 **Descript** · 2025-10-14 · [[Themes/multimodal|Multimodal Input]] · [Official source](https://feedback.descript.com/changelog/descript-season-11-generative-video-workflows-in-descript) · from [[Releases/Descript/descript-2025-10-14-68ee6f9dba654d8837fc6993-94d95427|Descript Season 11: Generative video workflows in Descript]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -75,14 +78,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Multimodal Input
 
-- Earlier: 2025-10-09 · AnythingLLM · [[Changes/AnythingLLM/2025-10-09-video-src-https-github-com-user-attachments-assets-fbbfab37-e1b0-442b-b7d4-277aa|video…]]
+- Earlier: 2025-10-06 · Midjourney · [[Changes/Midjourney/2025-10-06-we-bumped-up-the-number-of-styles-in-the-style-explorer-and-the-style-search-fea|10x more styles]]
 - Later: 2025-11-04 · LM Studio · [[Changes/LM Studio/2025-11-04-2-multimodal-input-changes-in-lm-studio-0-3-31|2 Multimodal Input changes in LM Studio 0.3.31]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

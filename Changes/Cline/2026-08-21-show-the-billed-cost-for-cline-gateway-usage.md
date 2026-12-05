@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: pricing
-machine_hash: 9ac34808ca36598ee32c91f9ac4a2bbfa409e43b072647192a7c5ffeaddda786
+machine_hash: 39f21b3bd28e885719ca2405c8bac535a810fae492c318e8151711b09923bed9
 product: cline
 product_name: Cline
 record:
@@ -59,6 +59,8 @@ type: change
 # Show the billed cost for Cline gateway usage
 
 **Cline** · 2026-08-21 · [[Themes/pricing-model|Pricing Model]] · Pricing · [Official source](https://github.com/cline/cline/releases/tag/v4.1.11) · from [[Releases/Cline/cline-2026-08-21-v4-1-11-github-374187578-938b5fa5|v4.1.11]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -89,7 +91,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

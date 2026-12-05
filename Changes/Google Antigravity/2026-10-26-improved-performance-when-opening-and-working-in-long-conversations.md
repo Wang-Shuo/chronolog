@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: a0c040e4d9a37cc70d015a65bc801066fd4e8f9c80e5b0532c8413545f386b84
+machine_hash: e67dd55978d4764fd00d0d8f8704a8fd62a53fbfb05253f4c34a8d42c8c513b0
 product: google-antigravity
 product_name: Google Antigravity
 record:
@@ -42,8 +42,8 @@ record:
   title: Improved performance when opening and working in long conversations
   type: change
 related_changes:
-- '[[Changes/Dify/2026-10-23-2-reliability-and-performance-changes-in-1-18-0|2 Reliability
-  and Performance changes in 1.18.0]]'
+- '[[Changes/Krea/2026-10-24-video-upscale-picks-up-where-you-left-off|Video upscale
+  picks up where you left off]]'
 - '[[Changes/Open WebUI/2026-10-25-3-reliability-and-performance-changes-in-v0-12-4|3
   Reliability and Performance changes in v0.12.4]]'
 - '[[Changes/Google Antigravity/2026-10-26-2-reliability-and-performance-changes-in-ide-v2-6-0-gemini-4-argon-refreshed|2
@@ -59,6 +59,8 @@ type: change
 # Improved performance when opening and working in long conversations
 
 **Google Antigravity** · 2026-10-26 · [[Themes/reliability-performance|Reliability and Performance]] · [Official source](https://antigravity.google/releases?tab=hub&version=2.27.0) · from [[Releases/Google Antigravity/google-antigravity-2026-10-26-rel-hub-2-27-0-b7a7cc1e|HUB v2.27.0 — Markdown previews and overview sections in new side panel tabs]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -84,7 +86,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

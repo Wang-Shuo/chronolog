@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: eb96d6c512e231ec97f6aad45f149894b8c0f65a93f131b938a39f7aa6441633
+machine_hash: 31a414bc8af3079ce27fa15e035f3ec88ac0d8b43c33705b223164f9d20c5b89
 product: kimi-code
 product_name: Kimi Code
 record:
@@ -45,10 +45,10 @@ record:
     exiting…
   type: change
 related_changes:
-- '[[Changes/Devin/2026-07-03-slack-agent-renamed-to-normal|Slack !agent Renamed to
-  !normal]]'
 - '[[Changes/Kimi Code/2026-07-03-2-agent-mode-changes-in-kimi-code-0-22-2|2 Agent
   Mode changes in Kimi Code 0.22.2]]'
+- '[[Changes/Replit/2026-07-03-the-redesigned-replit-desktop-app|The redesigned Replit
+  Desktop App]]'
 - '[[Changes/Replit/2026-07-03-sell-in-your-app-with-whop|Sell in your app with Whop]]'
 source_release: '[[Releases/Kimi Code/kimi-code-2026-07-04-0-22-3-3fb42d7b|kimi-code-2026-07-04-0-22-3-3fb42d7b]]'
 source_type: kimi_code_changelog
@@ -62,6 +62,8 @@ type: change
 # Wait for background subagents to finish and respond to their results before exiting…
 
 **Kimi Code** · 2026-07-04 · [[Themes/agent-mode|Agent Mode]] · [Official source](https://github.com/MoonshotAI/kimi-code/blob/main/docs/en/release-notes/changelog.md) · from [[Releases/Kimi Code/kimi-code-2026-07-04-0-22-3-3fb42d7b|Kimi Code 0.22.3 (2026-07-04)]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -81,13 +83,13 @@ type: change
 ## Nearby in Agent Mode
 
 - Earlier: 2026-07-03 · Replit · [[Changes/Replit/2026-07-03-sell-in-your-app-with-whop|Sell in your app with Whop]]
-- Later: 2026-07-06 · Claude Code · [[Changes/Claude Code/2026-07-06-3-agent-mode-changes-in-v2-1-202|3 Agent Mode changes in v2.1.202]]
+- Later: 2026-07-04 · Windsurf · [[Changes/Windsurf/2026-07-04-devin-desktop|Devin Desktop]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

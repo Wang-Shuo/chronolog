@@ -19,7 +19,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 08a623f638231abe92f6379e025103f233a8c1e4077bc360ef231b3575d5faf1
+machine_hash: d5d3b54879c7be06942f362f3ada13b889f070bd6d4de0e944cf3ba7f6a62578
 product: devin
 product_name: Devin
 record:
@@ -64,6 +64,8 @@ type: change
 # Bring-Your-Own OAuth Setup Guides for Microsoft 365 and Google Workspace MCPs
 
 **Devin** · 2026-09-23 · [[Themes/account-access|Account and Access]] · Launch · [Official source](https://docs.devin.ai/release-notes/2026) · from [[Releases/Devin/devin-2026-09-23-2026-09-23-6719e501|Devin updates — 2026-09-23]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -107,7 +109,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

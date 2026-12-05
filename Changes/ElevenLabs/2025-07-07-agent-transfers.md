@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: launch
-machine_hash: 1cd79d0d7921e5cfd3254ad5024e8da4941caa009983be0179206cf0cacd2f6b
+machine_hash: 6b4abf52e3fdab116816cc5e4b45d545b6085429b4766c576e2c1274474d1c59
 product: elevenlabs
 product_name: ElevenLabs
 record:
@@ -61,6 +61,8 @@ type: change
 # Agent Transfers
 
 **ElevenLabs** · 2025-07-07 · [[Themes/agent-mode|Agent Mode]] · Launch · [Official source](https://elevenlabs.io/docs/changelog/2025/7/7) · from [[Releases/ElevenLabs/elevenlabs-2025-07-07-2025-07-07-2ce7bb7f|ElevenLabs updates — 2025-07-07]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -76,7 +78,6 @@ type: change
 <!-- chronolog:begin region="context" -->
 ## Also in this release
 
-- [[Changes/ElevenLabs/2025-07-07-tool-configuration|Tool Configuration]] · Agent Mode
 - [[Changes/ElevenLabs/2025-07-07-workspace-resources|Workspace Resources]] · Agent Mode
 - [[Changes/ElevenLabs/2025-07-07-speech-to-text|Speech to Text]] · Voice and Audio
 - [[Changes/ElevenLabs/2025-07-07-conversation-enhancements|Conversation Enhancements]] · Apps and Integrations
@@ -85,6 +86,7 @@ type: change
 - [[Changes/ElevenLabs/2025-07-07-enhanced-sip-trunk-support|Enhanced SIP Trunk Support]] · Agent Mode
 - [[Changes/ElevenLabs/2025-07-07-speech-to-text-f4ffa0|Speech to Text]] · Voice and Audio
 - [[Changes/ElevenLabs/2025-07-07-sdks|SDKs]] · Agent Mode
+- [[Changes/ElevenLabs/2025-07-07-tool-configuration|Tool Configuration]] · Other changes
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
@@ -97,7 +99,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

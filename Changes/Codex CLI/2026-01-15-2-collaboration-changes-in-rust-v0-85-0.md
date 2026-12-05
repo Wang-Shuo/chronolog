@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 2959ec3dd462b91c8498c772352058f4767d76fc24dacfe9f342155670ffd57f
+machine_hash: 04191ce7cd503f568478e3ba7ff8051d9ff4a60a62fca2bd71150afd96a7f790
 product: codex-cli
 product_name: Codex CLI
 record:
@@ -62,6 +62,8 @@ type: change
 # 2 Collaboration changes in rust-v0.85.0
 
 **Codex CLI** · 2026-01-15 · [[Themes/collaboration|Collaboration]] · Digest · [Official source](https://github.com/openai/codex/releases/tag/rust-v0.85.0) · from [[Releases/Codex CLI/codex-cli-2026-01-15-rust-v0-85-0-github-277157618-2b62da73|0.85.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -88,13 +90,13 @@ Source: https://github.com/openai/codex/releases/tag/rust-v0.85.0
 ## Nearby in Collaboration
 
 - Earlier: 2026-01-13 · Microsoft 365 Copilot · [[Changes/Microsoft 365 Copilot/2026-01-13-connect-microsoft-365-copilot-with-guru-for-enhanced-insights-web-microsoft-365|Connect Microsoft 365 Copilot with Guru for enhanced insights…]]
-- Later: 2026-01-15 · Granola · [[Changes/Granola/2026-01-15-granola-now-works-seamlessly-for-the-tens-of-millions-of-people-who-work-on-team|Sign in with Microsoft is here]]
+- Later: 2026-01-16 · Claude · [[Changes/Claude/2026-01-16-claude-code-access-added-to-team-plan-standard-seats|Claude Code access added to Team plan Standard seats]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
+- Earliest classified record in the tracked set (unreviewed): 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

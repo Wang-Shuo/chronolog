@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: ca2f1f57d1b53c191d8c4b7950754e21822be684e298dcc2980981814342f6cd
+machine_hash: ccd195beedb583d1f6d0537729bed88b18cf301f75e812f6a824d374591a36f3
 product: openhands
 product_name: OpenHands
 record:
@@ -64,6 +64,8 @@ type: change
 # 4 Agent Mode changes in v1.16.0
 
 **OpenHands** · 2026-08-27 · [[Themes/agent-mode|Agent Mode]] · Digest · [Official source](https://github.com/OpenHands/OpenHands/releases/tag/v1.16.0) · from [[Releases/OpenHands/openhands-2026-08-27-v1-16-0-github-378032404-772fe69a|v1.16.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -96,13 +98,13 @@ Source: https://github.com/OpenHands/OpenHands/releases/tag/v1.16.0
 ## Nearby in Agent Mode
 
 - Earlier: 2026-08-27 · Kimi Code · [[Changes/Kimi Code/2026-08-27-4-agent-mode-changes-in-kimi-code-0-39-0|4 Agent Mode changes in Kimi Code 0.39.0]]
-- Later: 2026-08-27 · Qoder · [[Changes/Qoder/2026-08-27-as-coding-becomes-a-universal-capability-a-coding-agent-gives-anyone-the-power-t|As Coding becomes a universal capability, a coding agent gives anyone the power…]]
+- Later: 2026-08-27 · Qoder · [[Changes/Qoder/2026-08-27-works-in-real-environments-with-browser-use-and-computer-use-qoder-can-operate-w|Works in real environments]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

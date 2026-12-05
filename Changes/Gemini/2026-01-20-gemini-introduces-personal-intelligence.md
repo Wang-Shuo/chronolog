@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: d778afaa61a09f7db41e52fe11592241b28558afc0efc2031081998e58cb2e7f
+machine_hash: 7a21d49d02199563d947f022eb8a76bc4db5ed3e05a13cfa4a526b2a29798fc2
 product: gemini
 product_name: Gemini
 record:
@@ -79,6 +79,8 @@ type: change
 # Gemini introduces Personal Intelligence
 
 **Gemini** · 2026-01-20 · [[Themes/safety-privacy|Safety and Privacy]] · Launch · [Official source](https://gemini.google/us/release-notes/?hl=en) · from [[Releases/Gemini/gemini-2026-01-20-2026-01-20-2a086562|Gemini updates — 2026-01-20]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -103,7 +105,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

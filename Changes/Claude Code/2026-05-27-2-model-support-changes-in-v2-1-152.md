@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 38c4ed9d086f45a69aa0cf509ccf3cccb1d8bb8884a0e5b309886285e058a25e
+machine_hash: 28923f0f5ffda5ffad4cf606063c4d3dbf0b1a4d60689055981dfa33abee91bd
 product: claude-code
 product_name: Claude Code
 record:
@@ -63,6 +63,8 @@ type: change
 # 2 Model Support changes in v2.1.152
 
 **Claude Code** · 2026-05-27 · [[Themes/model-support|Model Support]] · Digest · [Official source](https://github.com/anthropics/claude-code/releases/tag/v2.1.152) · from [[Releases/Claude Code/claude-code-2026-05-27-v2-1-152-github-329718732-e62ea850|v2.1.152]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -93,13 +95,13 @@ Source: https://github.com/anthropics/claude-code/releases/tag/v2.1.152
 ## Nearby in Model Support
 
 - Earlier: 2026-05-26 · Kimi Code · [[Changes/Kimi Code/2026-05-26-2-model-support-changes-in-kimi-code-0-3-0|2 Model Support changes in Kimi Code 0.3.0]]
-- Later: 2026-05-27 · Gemini CLI · [[Changes/Gemini CLI/2026-05-27-refactor-decouple-auto-model-description-and-configuration-from-releasechannel-b|refactor: decouple auto model description and configuration from releaseChannel]]
+- Later: 2026-05-27 · Kimi Code · [[Changes/Kimi Code/2026-05-27-use-one-retry-classification-for-transient-llm-failures-across-regular-turns-and|Use one retry classification for transient LLM failures across regular turns…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

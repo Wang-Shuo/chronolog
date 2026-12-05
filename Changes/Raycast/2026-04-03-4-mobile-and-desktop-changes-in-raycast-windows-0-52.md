@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 1670442d8a871fc2e574e46c8b4b330954278a6699b458f84670d3ad0b01ed59
+machine_hash: fa53a7c032ee4c69a3d7c423052da423b68e637bbf4190a95ef9ccd3fcc965b0
 product: raycast
 product_name: Raycast
 record:
@@ -68,6 +68,8 @@ type: change
 # 4 Mobile and Desktop changes in Raycast windows 0.52
 
 **Raycast** · 2026-04-03 · [[Themes/mobile-desktop|Mobile and Desktop]] · Digest · [Official source](https://www.raycast.com/changelog/windows/0-52) · from [[Releases/Raycast/raycast-2026-04-03-windows-0-52-8ff3f756|Raycast windows 0.52]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -104,7 +106,7 @@ Source: https://www.raycast.com/changelog/windows/0-52
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

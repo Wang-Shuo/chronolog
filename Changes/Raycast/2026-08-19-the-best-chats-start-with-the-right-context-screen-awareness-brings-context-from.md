@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 984e7e789cfbcb3329a301ed21a8a3c4431c4d7d3ece18b357641de4373a0db1
+machine_hash: 6cd0fae6005b47f37eed229851c189b2b1b862f5dad3c2e87793bf356782970b
 product: raycast
 product_name: Raycast
 record:
@@ -63,6 +63,8 @@ type: change
 # The best chats start with the right context
 
 **Raycast** · 2026-08-19 · [[Themes/context-window|Context Window]] · [Official source](https://www.raycast.com/changelog/macos/0-71) · from [[Releases/Raycast/raycast-2026-08-19-macos-0-71-666f2816|Raycast macos 0.71]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -96,7 +98,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 629041b441b3dd36a1aa1913c55e8a09105077f1d598bfd0c14600fd9fe1e74d
+machine_hash: a481a66dcf0e078421a4d9d51539007364ff53c78a053ef469204e0c8c729592
 product: claude-code
 product_name: Claude Code
 record:
@@ -62,6 +62,8 @@ type: change
 # 2 Safety and Privacy changes in v2.1.186
 
 **Claude Code** · 2026-06-22 · [[Themes/safety-privacy|Safety and Privacy]] · Digest · [Official source](https://github.com/anthropics/claude-code/releases/tag/v2.1.186) · from [[Releases/Claude Code/claude-code-2026-06-22-v2-1-186-github-343079393-93ecc37b|v2.1.186]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -96,7 +98,7 @@ Source: https://github.com/anthropics/claude-code/releases/tag/v2.1.186
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

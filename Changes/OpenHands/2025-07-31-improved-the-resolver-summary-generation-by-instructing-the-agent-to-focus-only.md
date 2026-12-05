@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: change
-machine_hash: ffe5d8aa100399601ca0c9ca403955fe5d4350b986a396804475b360efaa57bd
+machine_hash: e2263a0c836d643d453f94f7c0d8d85c1f484e6a3c806c506df9685cc00d9ef8
 product: openhands
 product_name: OpenHands
 record:
@@ -64,6 +64,8 @@ type: change
 # Improved the resolver summary generation by instructing the agent to focus only…
 
 **OpenHands** · 2025-07-31 · [[Themes/agent-mode|Agent Mode]] · [Official source](https://github.com/OpenHands/OpenHands/releases/tag/0.51.0) · from [[Releases/OpenHands/openhands-2025-07-31-0-51-0-github-236587724-6004c286|0.51.0 - 2025-07-31]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -89,7 +91,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: policy
-machine_hash: ca4e8942b685a66f9086171dae487f01e857aa44dbe917263678d92215975cde
+machine_hash: 14e95347dda5de1170512154d4b3f4ad50bcfbea9d7eb26f9e3d204e9d9b2c64
 product: krea
 product_name: Krea
 record:
@@ -66,6 +66,8 @@ type: change
 # ChatGPT Image retired
 
 **Krea** · 2026-10-24 · [[Themes/image-generation|Image Generation]] · Policy · [Official source](https://www.krea.ai/docs/changelog) · from [[Releases/Krea/krea-2026-10-24-2026-10-24-audio-tool-and-voice-cloning-for-everyone-nodes-apps-ec55257e|Audio tool and voice cloning for everyone, Nodes Apps management, workspace usage by member, model retirements including ChatGPT Image, bounding boxes and regional edits with Krea 3 Ultra and Zero Data Retention, and video fixes]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -82,7 +84,7 @@ type: change
 ## Also in this release
 
 - [[Changes/Krea/2026-10-24-workspace-usage-by-member|Workspace usage by member]] · Pricing Model
-- [[Changes/Krea/2026-10-24-video-upscale-picks-up-where-you-left-off|Video upscale picks up where you left off]] · Multimodal Input
+- [[Changes/Krea/2026-10-24-video-upscale-picks-up-where-you-left-off|Video upscale picks up where you left off]] · Reliability and Performance
 - [[Changes/Krea/2026-10-24-reuse-parameters-on-the-video-tool-no-longer-crashes|Reuse parameters on the Video tool no longer crashes]] · Multimodal Input
 - [[Changes/Krea/2026-10-24-audio-tool-and-voice-cloning-for-everyone|Audio tool and voice cloning for everyone]] · Voice and Audio
 - [[Changes/Krea/2026-10-24-bounding-boxes-and-regional-edits-work-with-krea-3-ultra|Bounding boxes and regional edits work with Krea 3 Ultra]] · Editor Experience
@@ -101,7 +103,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-06-26 · Descript · [[Changes/Descript/2023-06-26-text-to-image-generation|Text-to-image generation]]
+- Earliest classified record in the tracked set (unreviewed): 2023-06-26 · Descript · [[Changes/Descript/2023-06-26-text-to-image-generation|Text-to-image generation]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

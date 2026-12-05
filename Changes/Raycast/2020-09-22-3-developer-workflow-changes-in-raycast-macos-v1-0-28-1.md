@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: f56c763b0a153ded1787c2cea498c9d750aebd66ab2e01e9b33aa1a35549af8e
+machine_hash: 28a159434b16995459f183ce1dce17d8a4b991544cf035e772a45e40a246a430
 product: raycast
 product_name: Raycast
 record:
@@ -48,7 +48,8 @@ record:
   title: 3 Developer Workflow changes in Raycast macos-v1 0.28.1
   type: change
 related_changes:
-- '[[Changes/Raycast/2020-09-08-drafts|Drafts]]'
+- '[[Changes/Raycast/2020-09-08-added-the-lock-screen-command-to-the-raycast-system-extension-simply-execute-the|Added
+  the Lock Screen command to the Raycast System extension]]'
 - '[[Changes/Raycast/2020-09-16-github-my-pull-requests|GitHub: My Pull Requests]]'
 - '[[Changes/Raycast/2020-09-16-3-developer-workflow-changes-in-raycast-macos-v1-0-27-1|3
   Developer Workflow changes in Raycast macos-v1 0.27.1]]'
@@ -63,6 +64,8 @@ type: change
 # 3 Developer Workflow changes in Raycast macos-v1 0.28.1
 
 **Raycast** · 2020-09-22 · [[Themes/developer-workflow|Developer Workflow]] · Digest · [Official source](https://www.raycast.com/changelog/macos-v1/0-28-1) · from [[Releases/Raycast/raycast-2020-09-22-macos-v1-0-28-1-c9e3e420|Raycast macos-v1 0.28.1]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -81,7 +84,7 @@ Source: https://www.raycast.com/changelog/macos-v1/0-28-1
 ## Also in this release
 
 - [[Changes/Raycast/2020-09-22-asana|Asana]] · Mobile and Desktop
-- [[Changes/Raycast/2020-09-22-root-search-added-support-for-more-partial-search-terms-including-the-package-na|Root Search: Added support for more partial search terms including the package name…]] · Apps and Integrations
+- [[Changes/Raycast/2020-09-22-root-search-added-support-for-more-partial-search-terms-including-the-package-na|Root Search: Added support for more partial search terms including the package name…]] · Interface Experience
 - [[Changes/Raycast/2020-09-22-reminders|Reminders]] · Developer Workflow
 - [[Changes/Raycast/2020-09-22-jira-added-support-for-new-date-picker-and-date-time-picker-fields-when-creating|Jira: Added support for new date picker and date-time picker fields when creating issues]] · Interface Experience
 <!-- chronolog:end -->
@@ -96,7 +99,7 @@ Source: https://www.raycast.com/changelog/macos-v1/0-28-1
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
+- Earliest classified record in the tracked set (unreviewed): 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

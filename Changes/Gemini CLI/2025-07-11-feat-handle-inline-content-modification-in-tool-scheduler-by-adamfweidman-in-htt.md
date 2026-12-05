@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 4cb6265993733ee8c1a9837229a9f715a347c1951350b733b5ea555720bd33e7
+machine_hash: 7adaff70bc99533efff5acdaa3ed36742cfe68af17fa62829546eb478c927d4a
 product: gemini-cli
 product_name: Gemini CLI
 record:
@@ -59,6 +59,8 @@ type: change
 # feat: Handle inline content modification in tool scheduler
 
 **Gemini CLI** · 2025-07-11 · [[Themes/automation-scheduling|Automation and Scheduling]] · [Official source](https://github.com/google-gemini/gemini-cli/releases/tag/v0.1.10) · from [[Releases/Gemini CLI/gemini-cli-2025-07-11-v0-1-10-github-231320517-434b29eb|Release v0.1.10]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -90,7 +92,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-change-gain-with-volume-automation|Change gain, with volume automation]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-change-gain-with-volume-automation|Change gain, with volume automation]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

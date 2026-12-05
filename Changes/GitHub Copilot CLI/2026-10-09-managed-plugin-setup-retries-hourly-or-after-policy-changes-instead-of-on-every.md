@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 4efbdfabfc49bdb759cc3dca409c257613210fbb3b60a43f27ceab1bdb419304
+machine_hash: df1b21dea5f6bc564356fc0b255e9058802da55ca233713c6446cb1501a63317
 product: github-copilot-cli
 product_name: GitHub Copilot CLI
 record:
@@ -43,10 +43,10 @@ record:
     every…
   type: change
 related_changes:
+- '[[Changes/Claude Code/2026-10-09-3-apps-and-integrations-changes-in-v2-1-296|3
+  Apps and Integrations changes in v2.1.296]]'
 - '[[Changes/Devin/2026-10-09-microsoft-365-mcp|Microsoft 365 MCP]]'
 - '[[Changes/Devin/2026-10-09-atlassian-mcp-v2-endpoint|Atlassian MCP v2 endpoint]]'
-- '[[Changes/Devin/2026-10-09-user-preferences-sync-across-apps-and-devices|User preferences
-  sync across apps and devices]]'
 source_release: '[[Releases/GitHub Copilot CLI/github-copilot-cli-2026-10-09-v1-0-95-github-408085682-4bdfce3d|github-copilot-cli-2026-10-09-v1-0-95-github-408085682-4bdfce3d]]'
 source_type: github_releases
 theme: apps-integrations
@@ -58,6 +58,8 @@ type: change
 # Managed plugin setup retries hourly or after policy changes instead of on every…
 
 **GitHub Copilot CLI** · 2026-10-09 · [[Themes/apps-integrations|Apps and Integrations]] · [Official source](https://github.com/github/copilot-cli/releases/tag/v1.0.95) · from [[Releases/GitHub Copilot CLI/github-copilot-cli-2026-10-09-v1-0-95-github-408085682-4bdfce3d|1.0.95]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -77,14 +79,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Apps and Integrations
 
-- Earlier: 2026-10-09 · Devin · [[Changes/Devin/2026-10-09-user-preferences-sync-across-apps-and-devices|User preferences sync across apps and devices]]
+- Earlier: 2026-10-09 · Devin · [[Changes/Devin/2026-10-09-atlassian-mcp-v2-endpoint|Atlassian MCP v2 endpoint]]
 - Later: 2026-10-09 · Lovable · [[Changes/Lovable/2026-10-09-generate-a-secret-that-another-app-also-needs|Generate a secret that another app also needs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

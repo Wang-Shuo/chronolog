@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 57d20f5032327248a88adc79493486eaeb1d4b129f5ca55c01348d619fbf6c9d
+machine_hash: 9e38581599bdf93422384befecfbf6d023ffe3b0d04dd3aaa081dc6db2b3da3e
 product: ollama
 product_name: Ollama
 record:
@@ -72,6 +72,8 @@ type: change
 # Ollama's new app will now remember default selections for default model, Turbo…
 
 **Ollama** · 2025-08-15 · [[Themes/search-browsing|Search and Browsing]] · [Official source](https://github.com/ollama/ollama/releases/tag/v0.11.5) · from [[Releases/Ollama/ollama-2025-08-15-v0-11-5-github-240119297-f3d0a0be|v0.11.5]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -99,7 +101,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-05-28 · Descript · [[Changes/Descript/2020-05-28-added-ability-to-batch-delete-ignore-search-results|Added ability to batch delete/ignore search results]]
+- Earliest classified record in the tracked set (unreviewed): 2020-05-28 · Descript · [[Changes/Descript/2020-05-28-added-ability-to-batch-delete-ignore-search-results|Added ability to batch delete/ignore search results]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

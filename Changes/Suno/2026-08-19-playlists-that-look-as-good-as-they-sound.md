@@ -4,10 +4,10 @@ date: '2026-08-19'
 description: 'Suno · 2026-08-19 · Music Generation: Smarter cover art that shows your
   song art or you can generate your own playlist cover'
 diffusion:
-  first_in_tracked: '[[Changes/Descript/2019-12-18-makes-it-easier-to-work-with-music-at-the-top-of-a-composition|Drag
-    pinned tracks into negative time -]]'
+  first_in_tracked: '[[Changes/Descript/2022-06-02-replace-script-track|Replace script
+    track]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 2436
+  lag_days: 1539
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: c8e100cb86ad9a939b37f8811a6708383c78b5c991bd93a0b7a9f7d1f9e7ef7c
+machine_hash: 0530ba07158c4eada711cefdb5b9153a54dc30bd7acf1316ab3e6323ac4eadbf
 product: suno
 product_name: Suno
 record:
@@ -61,6 +61,8 @@ type: change
 # Playlists that look as good as they sound
 
 **Suno** · 2026-08-19 · [[Themes/music-generation|Music Generation]] · Launch · [Official source](https://suno.com/release-notes/playlist-improvements-on-web-and-ios) · from [[Releases/Suno/suno-2026-08-19-e-playlist-improvements-on-web-and-ios-9fee938f|Playlist Improvements on Web and Mobile]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -85,7 +87,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-12-18 · Descript · [[Changes/Descript/2019-12-18-makes-it-easier-to-work-with-music-at-the-top-of-a-composition|Drag pinned tracks into negative time -]]
+- Earliest classified record in the tracked set (unreviewed): 2022-06-02 · Descript · [[Changes/Descript/2022-06-02-replace-script-track|Replace script track]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

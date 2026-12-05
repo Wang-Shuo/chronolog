@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 7bc82aea9761985b32f62506f8ab8f012cc5d63ab3407e2f04225f822730f249
+machine_hash: ded59552baeda5ee435d41f03a77e9b1071ee9390156f2add9c572964b550d15
 product: replit
 product_name: Replit
 record:
@@ -60,11 +60,11 @@ record:
   title: Replit App to Organization transfer
   type: change
 related_changes:
+- '[[Changes/Descript/2025-07-31-quick-share-multi-track-support|Quick Share & multi-track
+  support]]'
 - '[[Changes/Claude/2025-08-01-project-sharing|Project Sharing]]'
 - '[[Changes/Cursor/2025-08-06-ai-code-tracking-api-get-commit-level-visibility-into-ai-usage-and-accepted-chan|AI
   code tracking API]]'
-- '[[Changes/Replit/2025-08-08-streamline-your-team-management-with-enhanced-scim-https-docs-replit-com-teams-i|Streamline
-  your team management with enhanced…]]'
 source_release: '[[Releases/Replit/replit-2025-08-08-2025-08-08-cb053c3d|replit-2025-08-08-2025-08-08-cb053c3d]]'
 source_type: replit_changelog
 theme: collaboration
@@ -76,6 +76,8 @@ type: change
 # Replit App to Organization transfer
 
 **Replit** · 2025-08-08 · [[Themes/collaboration|Collaboration]] · Launch · [Official source](https://docs.replit.com/updates/2025/08/08/changelog) · from [[Releases/Replit/replit-2025-08-08-2025-08-08-cb053c3d|Replit updates — 2025-08-08]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -90,7 +92,7 @@ type: change
 - [[Changes/Replit/2025-08-08-object-storage-agent-integration|Object Storage Agent integration]] · Account and Access
 - [[Changes/Replit/2025-08-08-improved-filesystem-search|Improved filesystem search]] · Context Window
 - [[Changes/Replit/2025-08-08-image-generation-full-rollout|Image generation full rollout]] · Image Generation
-- [[Changes/Replit/2025-08-08-streamline-your-team-management-with-enhanced-scim-https-docs-replit-com-teams-i|Streamline your team management with enhanced…]] · Collaboration
+- [[Changes/Replit/2025-08-08-streamline-your-team-management-with-enhanced-scim-https-docs-replit-com-teams-i|Streamline your team management with enhanced…]] · Enterprise and Administration
 - [[Changes/Replit/2025-08-08-enterprise|Enterprise]] · Enterprise and Administration
 - [[Changes/Replit/2025-08-08-live-activities-on-ios|Live activities on iOS]] · Mobile and Desktop
 - [[Changes/Replit/2025-08-08-visual-editor-focus-improvement|Visual Editor focus improvement]] · Editor Experience
@@ -107,7 +109,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
+- Earliest classified record in the tracked set (unreviewed): 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

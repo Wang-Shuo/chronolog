@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 77e0a19ba406ffea35a9e3107832b713d1effc6aefae7770eceda150f04fc5ac
+machine_hash: ade1f3b98d2ed632a62804f97471fa7b59c3a3b6f354b1987553392a8e268a76
 product: gemini
 product_name: Gemini
 record:
@@ -87,6 +87,8 @@ type: change
 # Try Gemini Advanced to access Google’s most capable AI model, 1.0 Ultra
 
 **Gemini** · 2024-02-08 · [[Themes/model-support|Model Support]] · Launch · [Official source](https://gemini.google/us/release-notes/?hl=en) · from [[Releases/Gemini/gemini-2024-02-08-2024-02-08-d9ed44d5|Gemini updates — 2024-02-08]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -114,7 +116,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 8e3c7c94bc0b5d61de57765fac690c8a7a83ad876ee707ac00b151d7b567db0f
+machine_hash: 9c74e93c7445b3e23e73a250ffb8c0dcb103368dc6d79c12725faf2ac776500d
 product: opencode
 product_name: OpenCode
 record:
@@ -59,6 +59,8 @@ type: change
 # Core Improve compaction check logic
 
 **OpenCode** · 2026-02-12 · [[Themes/context-window|Context Window]] · [Official source](https://opencode.ai/changelog/v1.1.60) · from [[Releases/OpenCode/opencode-2026-02-12-v1-1-60-7ecdd01a|v1.1.60]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -88,7 +90,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 3498e72c58916496e978985781f4eba202dc9403ac3b9c883fa0c0d62d0d919d
+machine_hash: 102986b4d244413315c3f2742c330449f15824d380a312c26eca619b2389c19d
 product: superwhisper
 product_name: Superwhisper
 record:
@@ -73,6 +73,8 @@ type: change
 # Windows context menu integration "Open with..." and Show more options…
 
 **Superwhisper** · 2026-08-28 · [[Themes/apps-integrations|Apps and Integrations]] · [Official source](https://superwhisper.com/changelog?platform=windows) · from [[Releases/Superwhisper/superwhisper-2026-08-28-windows-1-6-2-2e220199|Superwhisper Windows 1.6.2]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -100,7 +102,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

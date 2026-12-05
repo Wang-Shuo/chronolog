@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 895b9235c11c345a6abd1e797781fa9d4b446e3797bd378e42fe2be54d98cddd
+machine_hash: d821facc852755dd781954c8735b683d6eee2c54b8547aa0b2f314145984764b
 product: anythingllm
 product_name: AnythingLLM
 record:
@@ -41,6 +41,12 @@ record:
   theme: developer-workflow
   theme_matches: []
   theme_resolution: manual-semantic-rule-v1
+  theme_review:
+    rationale: The archived excerpt supports this product/theme scope.
+    reviewed_on: '2026-11-10'
+    reviewer: Codex · archived-evidence semantic review
+    source_sha256: cde2d58e93f3cc2197f8c395817844cc90a73225d4c37c1e37fc045610456771
+    theme: developer-workflow
   title: Disable Prisma CLI Telemetry in Entrypoint Shell Script
   type: change
 related_changes:
@@ -61,6 +67,8 @@ type: change
 # Disable Prisma CLI Telemetry in Entrypoint Shell Script
 
 **AnythingLLM** · 2025-12-09 · [[Themes/developer-workflow|Developer Workflow]] · [Official source](https://github.com/Mintplex-Labs/anything-llm/releases/tag/v1.9.1) · from [[Releases/AnythingLLM/anythingllm-2025-12-09-v1-9-1-github-268887125-1fc8f959|AnythingLLM 1.9.1]]
+
+Theme classification reviewed: 2026-11-10 · Codex · archived-evidence semantic review. This is not a capability launch-date review.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -92,7 +100,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
+- Earliest classified record in the tracked set (unreviewed): 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: c65bba44636c4dc960be0a23d7bb95c53aa1f3df92271f38344b339c5a1e38c6
+machine_hash: ffdc35311c10781791270abd729364c8aee1290efb65af4013bf2bd9df6834e2
 product: chatgpt
 product_name: ChatGPT
 record:
@@ -48,8 +48,8 @@ record:
 related_changes:
 - '[[Changes/AnythingLLM/2026-06-16-3-voice-and-audio-changes-in-v1-14-1|3 Voice and
   Audio changes in v1.14.1]]'
-- '[[Changes/Wispr Flow/2026-06-17-always-on-live-dictation-timer-ios|Always-On Live
-  Dictation Timer (iOS)]]'
+- '[[Changes/Wispr Flow/2026-06-17-a-more-reliable-wispr-flow-desktop|A more reliable
+  Wispr Flow (Desktop)]]'
 - '[[Changes/Wispr Flow/2026-06-17-never-lose-a-dictation-again-ios|Never Lose a Dictation
   Again (iOS)]]'
 scope: Web, iOS, and Android
@@ -64,6 +64,8 @@ type: change
 # Help with pronunciations
 
 **ChatGPT** · 2026-06-18 · [[Themes/voice|Voice and Audio]] · Web, iOS, and Android · [Official source](https://help.openai.com/en/articles/6825453-chatgpt-release-notes#chatgpt-app-experience-updates) · from [[Releases/ChatGPT/chatgpt-2026-06-18-chatgpt-app-experience-updates-d15f55c5|ChatGPT app experience updates]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -95,7 +97,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

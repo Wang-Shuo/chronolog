@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 5b5459f4731e258636f5b94c9a9fd613fbc6d5ba709f9b77fbe877c4c0cd7f59
+machine_hash: a5346aeffe56dea9dda8b5665e021473d0a74b46b88b6bb133f5d1c18e087a0a
 product: descript
 product_name: Descript
 record:
@@ -65,6 +65,8 @@ type: change
 # Streamline your workflow by selecting multiple selections or all compositions within…
 
 **Descript** · 2020-06-16 · [[Themes/voice|Voice and Audio]] · [Official source](https://feedback.descript.com/changelog/batch-export) · from [[Releases/Descript/descript-2020-06-16-5ee942d91bc3be26853344c7-03a4bf2d|Batch Export]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -91,7 +93,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

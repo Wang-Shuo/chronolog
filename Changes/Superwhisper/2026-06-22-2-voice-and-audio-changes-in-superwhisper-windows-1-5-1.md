@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 6dda306050363ff26a8a00f17e4b91fe824ba91c546ce5f8cd61354a71d04d26
+machine_hash: 8824ae604a09815ee4413f66beed6df4a4e7b1a0b87866006caaca29b44b95cb
 product: superwhisper
 product_name: Superwhisper
 record:
@@ -60,6 +60,8 @@ type: change
 # 2 Voice and Audio changes in Superwhisper Windows 1.5.1
 
 **Superwhisper** · 2026-06-22 · [[Themes/voice|Voice and Audio]] · Digest · [Official source](https://superwhisper.com/changelog?platform=windows) · from [[Releases/Superwhisper/superwhisper-2026-06-22-windows-1-5-1-6fdbbcaa|Superwhisper Windows 1.5.1]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -85,13 +87,13 @@ Source: https://superwhisper.com/changelog?platform=windows
 ## Nearby in Voice and Audio
 
 - Earlier: 2026-06-22 · Raycast · [[Changes/Raycast/2026-06-22-dictation-you-can-now-retry-failed-transcriptions-more-often-in-ai-chat-notes-an|Dictation : You can now retry failed transcriptions more often in AI Chat, Notes…]]
-- Later: 2026-06-25 · AnythingLLM · [[Changes/AnythingLLM/2026-06-25-3-voice-and-audio-changes-in-v1-15-0|3 Voice and Audio changes in v1.15.0]]
+- Later: 2026-06-24 · Wispr Flow · [[Changes/Wispr Flow/2026-06-24-let-flow-pick-the-right-microphone-automatically-desktop|Let Flow pick the right microphone automatically (Desktop)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: e49ff78ab463b4d554c39bee675bfad1fc965ac374e2ec71e0b327aeadf183e3
+machine_hash: 9682ee872152162a314ba0e96d886112ae165135634a81acbce3659f7c5b97f4
 product: openclaw
 product_name: OpenClaw
 record:
@@ -82,6 +82,8 @@ type: change
 # Provider adapters preserve initial Anthropic text and thinking, keep images…
 
 **OpenClaw** · 2026-09-08 · [[Themes/multimodal|Multimodal Input]] · [Official source](https://docs.openclaw.ai/releases/2026.9.3) · from [[Releases/OpenClaw/openclaw-2026-09-08-v2026-9-3-dfcfef48|v2026.9.3]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -120,13 +122,13 @@ type: change
 ## Nearby in Multimodal Input
 
 - Earlier: 2026-09-07 · Krea · [[Changes/Krea/2026-09-07-realtime-director|Realtime Director]]
-- Later: 2026-09-10 · DeepSeek API · [[Changes/DeepSeek API/2026-09-10-deepseek-v4-1-flash-release|DeepSeek-V4.1-Flash Release]]
+- Later: 2026-09-10 · Dify · [[Changes/Dify/2026-09-10-3-multimodal-input-changes-in-1-17-1|3 Multimodal Input changes in 1.17.1]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

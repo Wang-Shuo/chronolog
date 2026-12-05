@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 63752d761deeb86dd074fc65e4511a9ff26a228ea67b0095fa46a0dc796ae5da
+machine_hash: e77ea999dcc21cc3a49e5ba9229b47d5da60a460fbad2563ccfecd59ea8b8c4d
 product: open-webui
 product_name: Open WebUI
 record:
@@ -60,6 +60,8 @@ type: change
 # **🔒 Chat Controls Permissions**
 
 **Open WebUI** · 2025-01-22 · [[Themes/enterprise-admin|Enterprise and Administration]] · [Official source](https://github.com/open-webui/open-webui/releases/tag/v0.5.5) · from [[Releases/Open WebUI/open-webui-2025-01-22-v0-5-5-github-196189629-8d5ecf1d|v0.5.5]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -83,13 +85,13 @@ type: change
 ## Nearby in Enterprise and Administration
 
 - Earlier: 2025-01-16 · Devin · [[Changes/Devin/2025-01-16-introducing-devin-enterprise-accounts|Introducing Devin enterprise accounts]]
-- Later: 2025-02-04 · Descript · [[Changes/Descript/2025-02-04-for-enterprise-users|For Enterprise users]]
+- Later: 2025-02-11 · Descript · [[Changes/Descript/2025-02-11-translated-dubbing-and-captions-support-for-chinese-japanese-and-korean|Translated dubbing and captions support for Chinese, Japanese and Korean]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
+- Earliest classified record in the tracked set (unreviewed): 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 7c4d9c4701b0991fd4840b444a2e132a3fd3d18629db4a30d7478e8d402cea90
+machine_hash: 6d9916ddba6de02844c4f6f232db2ba7705fc9ca376825d788c7b7b34ca5645c
 product: codex-cli
 product_name: Codex CLI
 record:
@@ -58,6 +58,8 @@ type: change
 # #8295 Coalesce transcript scroll redraws (TUI2 performance)
 
 **Codex CLI** · 2025-12-21 · [[Themes/reliability-performance|Reliability and Performance]] · [Official source](https://github.com/openai/codex/releases/tag/rust-v0.77.0) · from [[Releases/Codex CLI/codex-cli-2025-12-21-rust-v0-77-0-github-271997317-8c159931|0.77.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -85,7 +87,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 0eeb51da765e95fd7d67589572383c7467316ca5bb0710ff5c54b2229324f342
+machine_hash: 922b0df03216a1720f99f635ac00ec6cc47198125c709a6dd3edbd68ea4e84e7
 product: cline
 product_name: Cline
 record:
@@ -62,6 +62,8 @@ type: change
 # feat: add Requesty OAuth with custom base URL support
 
 **Cline** · 2025-10-31 · [[Themes/account-access|Account and Access]] · [Official source](https://github.com/cline/cline/releases/tag/v3.35.0) · from [[Releases/Cline/cline-2025-10-31-v3-35-0-github-258670330-1bba90ed|v3.35.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -90,7 +92,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: a92b61f79101b51ad51128be19ec1f10748917f468bfe4c31c7d4dd49b6b1e9f
+machine_hash: 57f7fc739a75b138eb84ec97769e4f97081be408bf774578e6b7a19e4eecd269
 product: github-copilot-cli
 product_name: GitHub Copilot CLI
 record:
@@ -61,6 +61,8 @@ type: change
 # 2 Context Window changes in v1.0.35
 
 **GitHub Copilot CLI** · 2026-04-23 · [[Themes/context-window|Context Window]] · Digest · [Official source](https://github.com/github/copilot-cli/releases/tag/v1.0.35) · from [[Releases/GitHub Copilot CLI/github-copilot-cli-2026-04-23-v1-0-35-github-312982689-0111445c|1.0.35]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -99,7 +101,7 @@ Source: https://github.com/github/copilot-cli/releases/tag/v1.0.35
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

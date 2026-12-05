@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 15dbc1fcf721e37e3b25d4f497127b60298eb470a3003ee78b6ded190525ff93
+machine_hash: d821d136db2b470b565d12c881e7ed7af0ce5646c7f2c46eb1a43762c00b32be
 product: raycast
 product_name: Raycast
 record:
@@ -58,6 +58,8 @@ type: change
 # Core : Improved overall stability with hardening against third-party hooks
 
 **Raycast** · 2026-05-08 · [[Themes/reliability-performance|Reliability and Performance]] · [Official source](https://www.raycast.com/changelog/windows/0-56) · from [[Releases/Raycast/raycast-2026-05-08-windows-0-56-c24b4d33|Raycast windows 0.56]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -89,7 +91,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

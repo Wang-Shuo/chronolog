@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 9e3f0731d9943d4fbb9da1094d16a2333f621a88582da99e75ceaf54aaf68f78
+machine_hash: c6b1f8ff8bf49ce1f93a24b96a50dfbd8414c5a8f52a63885bebc5d29fb4d61e
 product: open-webui
 product_name: Open WebUI
 record:
@@ -75,6 +75,8 @@ type: change
 # **🖥️ Frontend Responsiveness**
 
 **Open WebUI** · 2024-06-12 · [[Themes/reliability-performance|Reliability and Performance]] · [Official source](https://github.com/open-webui/open-webui/releases/tag/v0.3.3) · from [[Releases/Open WebUI/open-webui-2024-06-12-v0-3-3-github-160040314-8ecd28a1|v0.3.3]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -100,7 +102,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

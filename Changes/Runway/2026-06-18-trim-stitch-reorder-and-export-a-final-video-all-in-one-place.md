@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: f2297085ea4e56ef6e6f2eae1ce44b06472776022b9e5438544e326644a9988a
+machine_hash: 190bcf21c0ae07db169153ebe03b8133d796cf39491796b82b8a799a4a8bfecc
 product: runway
 product_name: Runway
 record:
@@ -60,6 +60,8 @@ type: change
 # Studio
 
 **Runway** · 2026-06-18 · [[Themes/multimodal|Multimodal Input]] · [Official source](https://runway.com/changelog) · from [[Releases/Runway/runway-2026-06-18-2026-06-18-studio-3aa92b14|Studio]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -82,7 +84,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

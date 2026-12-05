@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: change
-machine_hash: 1a2b6df4794bd1ec2ccda26b3dcebede5a05c1fce7000510487f0a39bc987254
+machine_hash: 5b3ac8d2d4d98571677aa06f6b9b2ac3874d9a81395f530057dbab3ba9d57d22
 product: gemini-cli
 product_name: Gemini CLI
 record:
@@ -63,6 +63,8 @@ type: change
 # feat(pr-generator-agent): implement Antigravity agent runner and prompt templates …
 
 **Gemini CLI** · 2026-08-06 · [[Themes/agent-mode|Agent Mode]] · [Official source](https://github.com/google-gemini/gemini-cli/releases/tag/v0.54.0) · from [[Releases/Gemini CLI/gemini-cli-2026-08-06-v0-54-0-github-365923892-e13f24d6|Release v0.54.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,7 +89,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

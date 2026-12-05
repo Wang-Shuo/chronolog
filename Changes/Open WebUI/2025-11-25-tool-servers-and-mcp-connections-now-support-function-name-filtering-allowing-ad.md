@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 3f547000c6a4f15c43544a50fd62586b77011db22000c6ac828bfe6ca851f8f2
+machine_hash: d5b07dfe908738b2167e6c0a39aae152350061b24d7e80276f51e6211b0a5f03
 product: open-webui
 product_name: Open WebUI
 record:
@@ -65,6 +65,8 @@ type: change
 # 🔌 Tool servers and MCP connections now support function name filtering, allowing…
 
 **Open WebUI** · 2025-11-25 · [[Themes/apps-integrations|Apps and Integrations]] · [Official source](https://github.com/open-webui/open-webui/releases/tag/v0.6.39) · from [[Releases/Open WebUI/open-webui-2025-11-25-v0-6-39-github-265081468-eef9ff80|v0.6.39]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -95,7 +97,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

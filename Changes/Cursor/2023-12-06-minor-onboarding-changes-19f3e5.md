@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 23578b50193f37b6b9185d07dcf2a765cf8d690b6aff80d199d677df07854baf
+machine_hash: daf5ab59d89a2d178aaf2b61e323e680a1d1e109a5ad3a8b02d4a7fb6ee677ba
 product: cursor
 product_name: Cursor
 record:
@@ -59,6 +59,8 @@ type: change
 # Onboarding & Feedback
 
 **Cursor** · 2023-12-06 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://cursor.com/changelog/0-18-4-0-18-5) · from [[Releases/Cursor/cursor-2023-12-06-0-18-4-0-18-5-https-cursor-com-changelog-0-18-4-0-18-5-d1de0931|Onboarding & Feedback]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -83,7 +85,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

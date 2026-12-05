@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: fc14ddbb8967df2cda141cdca7c4ff6b0924f3b6cea93d82a7610d0fb6cc9b43
+machine_hash: b8146d8f41556df020c63d9629b7e5d3128d21135b24f2a67d4137d13dd5d84d
 product: v0
 product_name: v0
 record:
@@ -60,6 +60,8 @@ type: change
 # Improved payment failure handling with automatic refresh when returning to the tab
 
 **v0** · 2026-02-23 · [[Themes/editor-experience|Editor Experience]] · [Official source](https://v0.app/changelog#2026-02-23) · from [[Releases/v0/v0-2026-02-23-2026-02-23-19067983|Bug fixes and improvements for Feb 23rd]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -84,7 +86,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

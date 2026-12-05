@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: change
-machine_hash: 7a5ade8f1993837616cb0fe26c0be9f07ab26c19e84c3e368d974b3d6febcc59
+machine_hash: ef2585675705d7e4fc35c6c03779ed879b8cbb6b8f9c1ffde7b309886b504314
 product: cursor
 product_name: Cursor
 record:
@@ -58,6 +58,8 @@ type: change
 # Open Background Agent control panel with Cmd/Ctrl+E
 
 **Cursor** · 2025-06-04 · [[Themes/agent-mode|Agent Mode]] · [Official source](https://cursor.com/changelog/1-0) · from [[Releases/Cursor/cursor-2025-06-04-1-0-https-cursor-com-changelog-1-0-237767ca|Bugbot, Background Agent access to everyone, and one-click MCP install]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -95,7 +97,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 1270513d05618dab36fe4b5f8844469fee3943d78825d15f39822f76a53d4ee2
+machine_hash: f479b6ff3e839e7b33b3ee5a38f28b0ef87891ce20f86af57953877672f4d9cc
 product: devin
 product_name: Devin
 record:
@@ -56,6 +56,8 @@ type: change
 # Mobile Sidebar Improvements
 
 **Devin** · 2025-08-22 · [[Themes/interface-experience|Interface Experience]] · Launch · [Official source](https://docs.devin.ai/release-notes/2025) · from [[Releases/Devin/devin-2025-08-22-2025-08-22-b06c1525|Devin updates — 2025-08-22]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -85,7 +87,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

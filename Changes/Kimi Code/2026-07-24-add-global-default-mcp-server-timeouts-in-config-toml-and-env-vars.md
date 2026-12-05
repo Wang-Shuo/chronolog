@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: efed2e9a61a8078d006fd24b6a8c73a4d2b2cea3b9434f434927bc5be7f1a8fb
+machine_hash: 3de2b028e26fe6b38462f429f99df29b6f01856c2318ef9f7b6df2c09be09825
 product: kimi-code
 product_name: Kimi Code
 record:
@@ -58,6 +58,8 @@ type: change
 # Add global default MCP server timeouts in `config.toml` and env vars
 
 **Kimi Code** · 2026-07-24 · [[Themes/apps-integrations|Apps and Integrations]] · [Official source](https://github.com/MoonshotAI/kimi-code/blob/main/docs/en/release-notes/changelog.md) · from [[Releases/Kimi Code/kimi-code-2026-07-24-0-29-1-7b789fc2|Kimi Code 0.29.1 (2026-07-24)]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -83,7 +85,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

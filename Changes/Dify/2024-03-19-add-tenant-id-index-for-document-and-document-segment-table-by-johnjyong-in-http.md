@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 98cbf9db6a3042cce2a36f9b8e0775f13595b68471d87a69259b0e83be852d6e
+machine_hash: fb5f02d656f0af4d466ca52201ad58f16dd2e3d062e309023a7d2c6ca2616c9b
 product: dify
 product_name: Dify
 record:
@@ -61,6 +61,8 @@ type: change
 # add tenant id index for document and document_segment table
 
 **Dify** · 2024-03-19 · [[Themes/file-data|Files and Data]] · [Official source](https://github.com/langgenius/dify/releases/tag/0.5.10) · from [[Releases/Dify/dify-2024-03-19-0-5-10-github-147241291-79cab280|v0.5.10]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -89,7 +91,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-in-document-export-there-s-a-field-where-the-user-can-add-the-number-of-seconds|Timecode offset]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-in-document-export-there-s-a-field-where-the-user-can-add-the-number-of-seconds|Timecode offset]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

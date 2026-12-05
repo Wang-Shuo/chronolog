@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 35573960b4a89660f0d1726818a8cfa5b93404bb56129d76d14b3b9ac0e3e09c
+machine_hash: ebae3f9b730d7abfbec6d3a31dcd77efb265f84d1ec4b02d43627a081df85f8f
 product: recraft
 product_name: Recraft
 record:
@@ -63,6 +63,8 @@ type: change
 # Here’s how it works
 
 **Recraft** · 2025-02-26 · [[Themes/collaboration|Collaboration]] · Launch · [Official source](https://feedback.recraft.ai/changelog/style-sharing) · from [[Releases/Recraft/recraft-2025-02-26-68af308c44b6f6585e9d116a-277572f1|Style sharing]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -91,7 +93,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
+- Earliest classified record in the tracked set (unreviewed): 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

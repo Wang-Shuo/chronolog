@@ -1,0 +1,11 @@
+{
+  "complete": false,
+  "runtime_probe_passed": false,
+  "valid_predictions": 10,
+  "stop": "worker exited without completion record",
+  "supervisor": {
+    "exit_code": -15,
+    "watchdog_stop": null,
+    "elapsed_s": 619.317
+  }
+}

@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 36b445b15e295e6bc9d59137fa8f8a1c98a7960cef8d130d8fab52c2a8742067
+machine_hash: 8bfd56f25908febc2bcbe7a64d9b536ecb72cc5f987d32eb817e4b711e80718b
 product: codex-cli
 product_name: Codex CLI
 record:
@@ -61,6 +61,8 @@ type: change
 # 2 Safety and Privacy changes in rust-v0.142.2
 
 **Codex CLI** · 2026-06-25 · [[Themes/safety-privacy|Safety and Privacy]] · Digest · [Official source](https://github.com/openai/codex/releases/tag/rust-v0.142.2) · from [[Releases/Codex CLI/codex-cli-2026-06-25-rust-v0-142-2-github-344540546-8fdabe3c|0.142.2]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -95,7 +97,7 @@ Source: https://github.com/openai/codex/releases/tag/rust-v0.142.2
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

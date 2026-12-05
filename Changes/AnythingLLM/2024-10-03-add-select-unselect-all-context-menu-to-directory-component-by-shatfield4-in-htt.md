@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 9475abb9c3581657a96b8ca255dbdc3e49a36405a7e114d76bc6f04cb2d489e8
+machine_hash: 6e32f2dee8ba09169bcf3547a9f4d96661818a34c57709f0b9699b413321060e
 product: anythingllm
 product_name: AnythingLLM
 record:
@@ -69,6 +69,8 @@ type: change
 # Add select/unselect all context menu to directory component
 
 **AnythingLLM** · 2024-10-03 · [[Themes/context-window|Context Window]] · [Official source](https://github.com/Mintplex-Labs/anything-llm/releases/tag/v1.2.3) · from [[Releases/AnythingLLM/anythingllm-2024-10-03-v1-2-3-github-178300480-ed674445|AnythingLLM v1.2.3]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -95,13 +97,13 @@ type: change
 ## Nearby in Context Window
 
 - Earlier: 2024-09-30 · Gemini · [[Changes/Gemini/2024-09-30-priority-access-with-gemini-advanced-upload-your-code-files|Priority access with Gemini Advanced: Upload your code files]]
-- Later: 2024-10-09 · Cursor · [[Changes/Cursor/2024-10-09-composer-now-only-applies-files-that-are-in-context-to-prevent-hallucinations|Composer now only applies files that are in context to prevent hallucinations]]
+- Later: 2024-10-10 · Devin · [[Changes/Devin/2024-10-10-a-new-home-page-designed-for-longer-prompts-and-smaller-screens|A new home page, designed for longer prompts and smaller screens]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

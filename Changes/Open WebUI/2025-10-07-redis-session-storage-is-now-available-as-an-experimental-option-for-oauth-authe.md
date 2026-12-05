@@ -19,7 +19,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 8fc986ef4c3cc2abff755e785f250d25391b29d0ebeb6f1cc4c3ce2a818e0880
+machine_hash: 4265198158b5e58f01291b153bd7bed913ba3a3dedb146c6b53dc25e0073e5e7
 product: open-webui
 product_name: Open WebUI
 record:
@@ -70,6 +70,8 @@ type: change
 # 🗄️ Redis session storage is now available as an experimental option for OAuth…
 
 **Open WebUI** · 2025-10-07 · [[Themes/account-access|Account and Access]] · Launch · [Official source](https://github.com/open-webui/open-webui/releases/tag/v0.6.33) · from [[Releases/Open WebUI/open-webui-2025-10-07-v0-6-33-github-252853067-e907999d|v0.6.33]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -104,7 +106,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

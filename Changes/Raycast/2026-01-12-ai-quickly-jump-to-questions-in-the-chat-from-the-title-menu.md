@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: b8b61e3956476fd4bdd580084c6a34499ff0bd76c58926f18e044e81439477f4
+machine_hash: 78ac7f46614ec4d7b53f2f57535c8d98c8eae9abeb77ac2d0ada38d8b155436f
 product: raycast
 product_name: Raycast
 record:
@@ -58,6 +58,8 @@ type: change
 # AI: Quickly jump to questions in the chat from the title menu
 
 **Raycast** · 2026-01-12 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://www.raycast.com/changelog/ios/1-2-4) · from [[Releases/Raycast/raycast-2026-01-12-ios-1-2-4-cbc03157|Raycast ios 1.2.4]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -85,7 +87,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

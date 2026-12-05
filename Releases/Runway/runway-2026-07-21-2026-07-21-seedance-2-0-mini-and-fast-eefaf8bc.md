@@ -2,8 +2,8 @@
 changes_count: 1
 date: '2026-07-21'
 description: 'Runway release Seedance 2.0 Mini and Fast on 2026-07-21: 1 tracked change
-  across Video Generation'
-machine_hash: b78346c3f0fc9c63c51308a92570a3882d5aef850f350d7f54e69f96e6bd8a10
+  across Model Support'
+machine_hash: 7f2bb8d3275e4dbd259b0c7006c4effa0d18259a2cdb68c91b2cff036530d420
 product: runway
 product_name: Runway
 record:
@@ -46,5 +46,5 @@ Tracked 1 card from 1 candidate line.
 
 ## Change Cards
 <!-- chronolog:begin region="cards" -->
-- [[Changes/Runway/2026-07-21-two-new-lightweight-seedance-2-0-tiers-are-now-available-through-runway-mcp-seed|Seedance 2.0 Mini and Fast]] · Video Generation · Launch
+- [[Changes/Runway/2026-07-21-two-new-lightweight-seedance-2-0-tiers-are-now-available-through-runway-mcp-seed|Seedance 2.0 Mini and Fast]] · Model Support · Launch
 <!-- chronolog:end -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: fix
-machine_hash: 2d166a2ccc9a692b218ee6513ed570a9993f6eb12edc85affabfa3e6ddac6fb5
+machine_hash: 2c299be36bc0ae7d392a2bfcaf09099d771910d0058b56d3c403a4bef9340aa8
 product: claude-code
 product_name: Claude Code
 record:
@@ -62,6 +62,8 @@ type: change
 # Fixed remote and scheduled sessions failing…
 
 **Claude Code** · 2026-09-01 · [[Themes/safety-privacy|Safety and Privacy]] · Fix · [Official source](https://github.com/anthropics/claude-code/releases/tag/v2.1.258) · from [[Releases/Claude Code/claude-code-2026-09-01-v2-1-258-github-380858621-ccfab6d9|v2.1.258]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -84,7 +86,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

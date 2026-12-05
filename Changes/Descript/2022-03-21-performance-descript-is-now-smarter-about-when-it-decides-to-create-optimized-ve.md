@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 3e0751f414b7c056927631cbb8cef6b3740031efc55dd45b5cb34b9ee3040119
+machine_hash: d666dbfbb3a79c4a4ef8f66b42a84db4d10c9e957924a085c835730a20d62e1c
 product: descript
 product_name: Descript
 record:
@@ -51,8 +51,8 @@ record:
     optimized…'
   type: change
 related_changes:
-- '[[Changes/Synthesia/2020-12-15-video-generation-just-got-50-faster-also-we-ve-added-some-new-voices-and-improve|Video
-  generation just got 50% faster!]]'
+- '[[Changes/Synthesia/2021-02-26-we-ve-released-text-overlays-shape-overlays-voice-only-clips-and-support-for-up|Add
+  Text/Shape Overlays and Voice-only Clips!]]'
 - '[[Changes/Descript/2021-04-08-descript-now-preserves-original-timecode-values-when-importing-video-media-as-we|Original
   Timecode in Video]]'
 - '[[Changes/Synthesia/2021-08-03-you-can-now-redo-undo-any-action-in-studio-by-using-shortcuts-or-the-controls-ne|Undo/Redo]]'
@@ -67,6 +67,8 @@ type: change
 # **Performance**: Descript is now smarter about when it decides to create optimized…
 
 **Descript** · 2022-03-21 · [[Themes/video-generation|Video Generation]] · [Official source](https://feedback.descript.com/changelog/version-35-release) · from [[Releases/Descript/descript-2022-03-21-6390c9f14a4a0d64fa564bad-12511bf4|Version 35 Release]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -91,7 +93,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-10-21 · Descript · [[Changes/Descript/2020-10-21-descript-now-supports-additional-video-editing-features-to-help-you-create-profe|Descript now supports additional video editing features to help you create…]]
+- Earliest classified record in the tracked set (unreviewed): 2020-10-21 · Descript · [[Changes/Descript/2020-10-21-descript-now-supports-additional-video-editing-features-to-help-you-create-profe|Descript now supports additional video editing features to help you create…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

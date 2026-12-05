@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: e9534b1650a722247b0a16e7a8879e6c1173c4529e13a86305df4e019f070c1a
+machine_hash: 326398938504d633b922ada636c0d503ce5983e10ec538b7d14c398a1a7311a6
 product: v0
 product_name: v0
 record:
@@ -60,6 +60,8 @@ type: change
 # 2 Apps and Integrations changes in GPT-5.6 Sol, sign-in inside previews…
 
 **v0** · 2026-08-28 · [[Themes/apps-integrations|Apps and Integrations]] · Digest · [Official source](https://v0.app/changelog#2026-08-28) · from [[Releases/v0/v0-2026-08-28-2026-08-28-1fac4f32|GPT-5.6 Sol, sign-in inside previews, and zero-config AI Gateway for generated apps]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -98,7 +100,7 @@ Source: https://v0.app/changelog#2026-08-28
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

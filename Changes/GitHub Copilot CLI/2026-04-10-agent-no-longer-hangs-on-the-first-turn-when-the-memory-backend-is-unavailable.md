@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: change
-machine_hash: a496356f3641f3134260ad55be70a691db5a68c4d497d4eb61a7069f7a97f9cb
+machine_hash: f939b63cba745835786e53359c8a2ce2a5aebb2526aa8ab15370ca766a07df0e
 product: github-copilot-cli
 product_name: GitHub Copilot CLI
 record:
@@ -69,6 +69,8 @@ type: change
 # Agent no longer hangs on the first turn when the memory backend is unavailable
 
 **GitHub Copilot CLI** · 2026-04-10 · [[Themes/memory|Memory and Personalization]] · [Official source](https://github.com/github/copilot-cli/releases/tag/v1.0.23) · from [[Releases/GitHub Copilot CLI/github-copilot-cli-2026-04-10-v1-0-23-github-307566282-7106e30b|1.0.23]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -99,7 +101,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-20 · ChatGPT · [[Changes/ChatGPT/2023-07-20-we-re-starting-to-roll-out-custom-instructions-giving-you-more-control-over-chat-37833c|Custom instructions are rolling out in beta]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-20 · ChatGPT · [[Changes/ChatGPT/2023-07-20-we-re-starting-to-roll-out-custom-instructions-giving-you-more-control-over-chat-37833c|Custom instructions are rolling out in beta]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

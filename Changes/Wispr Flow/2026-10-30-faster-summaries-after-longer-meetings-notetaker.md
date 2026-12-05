@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 2d112901484df81218ed851454ef9d961fb43843760cc387112d50e22caf3196
+machine_hash: 42a81a4ba48b9db4928689c71d92fb5aa182cdaa9df3ab928e41fd66aba9ec37
 product: wispr-flow
 product_name: Wispr Flow
 record:
@@ -66,6 +66,8 @@ type: change
 # Faster summaries after longer meetings (Notetaker)
 
 **Wispr Flow** · 2026-10-30 · [[Themes/reliability-performance|Reliability and Performance]] · [Official source](https://wisprflow.ai/whats-new#whats-new-oct19) · from [[Releases/Wispr Flow/wispr-flow-2026-10-30-2026-10-30-8c94fa6c|Wispr Flow updates — 2026-10-30]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -88,7 +90,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

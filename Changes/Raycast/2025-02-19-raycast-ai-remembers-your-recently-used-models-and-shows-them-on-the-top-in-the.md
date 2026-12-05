@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: a4e9199f72e12403a99fcd3281bb1eb9fc1e40b23675f6069dcc17b2db65ecd2
+machine_hash: 519dcadaa6bb93047011f852105443f14d3581e101b8979dd9d83ea5abb6a73c
 product: raycast
 product_name: Raycast
 record:
@@ -61,6 +61,8 @@ type: change
 # Raycast AI: Remembers your recently used models and shows them on the top…
 
 **Raycast** · 2025-02-19 · [[Themes/model-support|Model Support]] · [Official source](https://www.raycast.com/changelog/macos-v1/1-92-0) · from [[Releases/Raycast/raycast-2025-02-19-macos-v1-1-92-0-b35ed32e|Raycast macos-v1 1.92.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -89,7 +91,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

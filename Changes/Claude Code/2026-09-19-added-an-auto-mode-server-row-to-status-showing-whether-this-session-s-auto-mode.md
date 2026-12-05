@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: f204dd178918b3e807bcab6cad199349e9eb2594f2a9b0e2679d14af51137098
+machine_hash: 952ad1d47a3032846d4cb8e90e5373d68a19b18240d73e97709cdfb71033fa2f
 product: claude-code
 product_name: Claude Code
 record:
@@ -43,12 +43,12 @@ record:
     auto…
   type: change
 related_changes:
-- '[[Changes/Google Antigravity/2026-09-18-3-agent-mode-changes-in-hub-v2-15-0-custom-agent-controls|3
-  Agent Mode changes in HUB v2.15.0 — Custom agent controls…]]'
 - '[[Changes/Qoder/2026-09-18-response-annotations-enable-this-feature-in-settings-experimental-features-to-se|Response
   annotations: Enable this feature in Settings-Experimental Features…]]'
 - '[[Changes/Replit/2026-09-18-connect-custom-apis-to-agent|Connect custom APIs to
   Agent]]'
+- '[[Changes/Claude Code/2026-09-19-changed-auto-mode-for-claude-api-and-enterprise-users-and-on-bedrock-vertex-foun|Changed
+  auto mode for Claude API and Enterprise users, and on Bedrock, Vertex…]]'
 source_release: '[[Releases/Claude Code/claude-code-2026-09-19-v2-1-278-github-391877760-2958ad0a|claude-code-2026-09-19-v2-1-278-github-391877760-2958ad0a]]'
 source_type: github_releases
 theme: agent-mode
@@ -60,6 +60,8 @@ type: change
 # Added an `Auto mode server` row to `/status` showing whether this session's auto…
 
 **Claude Code** · 2026-09-19 · [[Themes/agent-mode|Agent Mode]] · [Official source](https://github.com/anthropics/claude-code/releases/tag/v2.1.278) · from [[Releases/Claude Code/claude-code-2026-09-19-v2-1-278-github-391877760-2958ad0a|v2.1.278]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -71,7 +73,7 @@ type: change
 <!-- chronolog:begin region="context" -->
 ## Also in this release
 
-- [[Changes/Claude Code/2026-09-19-changed-auto-mode-for-claude-api-and-enterprise-users-and-on-bedrock-vertex-foun|Changed auto mode for Claude API and Enterprise users, and on Bedrock, Vertex…]] · Pricing Model
+- [[Changes/Claude Code/2026-09-19-changed-auto-mode-for-claude-api-and-enterprise-users-and-on-bedrock-vertex-foun|Changed auto mode for Claude API and Enterprise users, and on Bedrock, Vertex…]] · Agent Mode
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
@@ -84,7 +86,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

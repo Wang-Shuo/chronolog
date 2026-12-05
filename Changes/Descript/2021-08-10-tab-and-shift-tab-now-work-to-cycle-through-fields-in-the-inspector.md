@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 69f58db171b310aa2a4fe8c3014e7201c85c859bd5c5aa02a06905a1c21abe46
+machine_hash: ac769dbef8011aad07cb7a24c834f4e70378260252682be58c4403a987dc9085
 product: descript
 product_name: Descript
 record:
@@ -57,6 +57,8 @@ type: change
 # TAB and Shift-TAB now work to cycle through fields in the inspector
 
 **Descript** · 2021-08-10 · [[Themes/editor-experience|Editor Experience]] · [Official source](https://feedback.descript.com/changelog/version-20-release) · from [[Releases/Descript/descript-2021-08-10-6390c9ba4a4a0d64fa5644ec-d10babc5|Version 20 Release]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,7 +88,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

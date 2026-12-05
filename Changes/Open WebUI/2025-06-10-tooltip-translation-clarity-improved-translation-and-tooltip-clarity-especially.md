@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 5feeb5cea5f2ba3656cc4f27bc139bb02145adb71c5480634dc0591733f0cfe9
+machine_hash: 4d595455b429611e808f0f13caa86b7bd74098dd846bf9f220c7a0bf172d0be2
 product: open-webui
 product_name: Open WebUI
 record:
@@ -63,6 +63,8 @@ type: change
 # 🛠️ **Tooltip & Translation Clarity**
 
 **Open WebUI** · 2025-06-10 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://github.com/open-webui/open-webui/releases/tag/v0.6.14) · from [[Releases/Open WebUI/open-webui-2025-06-10-v0-6-14-github-224342009-f98351e5|v0.6.14]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -98,7 +100,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

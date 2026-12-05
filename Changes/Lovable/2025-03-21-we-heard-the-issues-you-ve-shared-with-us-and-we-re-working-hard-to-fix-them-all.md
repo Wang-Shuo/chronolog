@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: f10bb374619f6a3bd744f3ba76dfc94053a5023d0b0f6e1c73166973e345f121
+machine_hash: 311c6ab8c8ea634b063c00b5be0ed5e707c1272dbc3fc304f8b384928cc30b0c
 product: lovable
 product_name: Lovable
 record:
@@ -83,6 +83,8 @@ type: change
 # We heard the issues you've shared with us and we're working hard to fix them all
 
 **Lovable** · 2025-03-21 · [[Themes/collaboration|Collaboration]] · [Official source](https://docs.lovable.dev/changelog) · from [[Releases/Lovable/lovable-2025-03-21-2025-03-21-245c8626|Lovable updates — 2025-03-21]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -122,7 +124,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
+- Earliest classified record in the tracked set (unreviewed): 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

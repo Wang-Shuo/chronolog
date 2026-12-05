@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 6ed779a6114771ca16218c5369532e9691220b036b60bef55b024eb9ff45d86c
+machine_hash: 57659914a10da43ce96b3c64c1426c07969a0e574fdef26d9e0c14716e740a6b
 product: superwhisper
 product_name: Superwhisper
 record:
@@ -55,6 +55,8 @@ type: change
 # Other bug fixes and performance improvements
 
 **Superwhisper** · 2026-09-02 · [[Themes/reliability-performance|Reliability and Performance]] · [Official source](https://superwhisper.com/changelog?platform=ios) · from [[Releases/Superwhisper/superwhisper-2026-09-02-ios-2-12-3-95ce99a5|Superwhisper iOS 2.12.3]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -79,7 +81,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

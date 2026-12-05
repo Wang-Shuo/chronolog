@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: ad97c0d24b088ae4a06a763312e40e37cb84e4478ec2b590ea2023f163d01b3f
+machine_hash: a6df59a114f1f61757a6632d8c93c522b8fbd47577927c54995f98a6424c2a27
 product: open-webui
 product_name: Open WebUI
 record:
@@ -62,6 +62,8 @@ type: change
 # 2 Model Support changes in v0.2.1
 
 **Open WebUI** · 2024-06-02 · [[Themes/model-support|Model Support]] · Digest · [Official source](https://github.com/open-webui/open-webui/releases/tag/v0.2.1) · from [[Releases/Open WebUI/open-webui-2024-06-02-v0-2-1-github-158518701-27caf2ac|v0.2.1]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -90,7 +92,7 @@ Source: https://github.com/open-webui/open-webui/releases/tag/v0.2.1
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: b209b10d0b161ba11a32e839f3a5b1b8143c0418473355004bda0c13f52c601c
+machine_hash: 2c0693085a759ad5ac99bcc23283f87241559e4388d24e28c4b0d91d0404333b
 product: opencode
 product_name: OpenCode
 record:
@@ -46,12 +46,12 @@ record:
   title: 3 Editor Experience changes in v1.16.2
   type: change
 related_changes:
+- '[[Changes/Google Antigravity/2026-06-03-antivirus-and-open-ide-fixes|Antivirus
+  and Open IDE fixes]]'
 - '[[Changes/Kimi Code/2026-06-04-2-editor-experience-changes-in-kimi-code-0-10-0|2
   Editor Experience changes in Kimi Code 0.10.0]]'
 - '[[Changes/GitHub Copilot CLI/2026-06-05-3-editor-experience-changes-in-v1-0-60|3
   Editor Experience changes in v1.0.60]]'
-- '[[Changes/Kimi Code/2026-06-05-support-multiline-edits-when-managing-upcoming-goals|Support
-  multiline edits when managing upcoming goals]]'
 source_release: '[[Releases/OpenCode/opencode-2026-06-05-v1-16-2-1b5b7f0d|opencode-2026-06-05-v1-16-2-1b5b7f0d]]'
 source_type: opencode_changelog
 theme: editor-experience
@@ -63,6 +63,8 @@ type: change
 # 3 Editor Experience changes in v1.16.2
 
 **OpenCode** · 2026-06-05 · [[Themes/editor-experience|Editor Experience]] · Digest · [Official source](https://opencode.ai/changelog/v1.16.2) · from [[Releases/OpenCode/opencode-2026-06-05-v1-16-2-1b5b7f0d|v1.16.2]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -94,14 +96,14 @@ Source: https://opencode.ai/changelog/v1.16.2
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Editor Experience
 
-- Earlier: 2026-06-05 · Kimi Code · [[Changes/Kimi Code/2026-06-05-support-multiline-edits-when-managing-upcoming-goals|Support multiline edits when managing upcoming goals]]
+- Earlier: 2026-06-05 · GitHub Copilot CLI · [[Changes/GitHub Copilot CLI/2026-06-05-3-editor-experience-changes-in-v1-0-60|3 Editor Experience changes in v1.0.60]]
 - Later: 2026-06-05 · OpenCode · [[Changes/OpenCode/2026-06-05-2-editor-experience-changes-in-v1-16-0|2 Editor Experience changes in v1.16.0]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

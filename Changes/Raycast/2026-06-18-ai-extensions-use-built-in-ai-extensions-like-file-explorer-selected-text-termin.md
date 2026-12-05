@@ -1,24 +1,24 @@
 ---
 card_id: raycast-2026-06-18-7bd7ea
 date: '2026-06-18'
-description: 'Raycast · 2026-06-18 · Developer Workflow: AI Extensions : Use built-in
+description: 'Raycast · 2026-06-18 · Apps and Integrations: AI Extensions : Use built-in
   AI extensions like @file-explorer , @selected-text , @terminal , @raycast-focus
   and…'
 diffusion:
-  first_in_tracked: '[[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter
-    Colors]]'
+  first_in_tracked: '[[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If
+    you have a recording with each speaker with a different microphone, or saved…]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 2837
+  lag_days: 2743
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
-  theme: developer-workflow
+  theme: apps-integrations
   tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 118b0132205ebe55a9cce291bad0af3a03cd79bf458b2c95f7a4d09c39b4f2f0
+machine_hash: 6879947261693d4db1389cda699b8404b459b40f79f0228418ae351182060eab
 product: raycast
 product_name: Raycast
 record:
@@ -41,18 +41,20 @@ record:
   slug: ai-extensions-use-built-in-ai-extensions-like-file-explorer-selected-text-termin
   source_release: raycast-2026-06-18-windows-0-65-d3330da5
   source_type: raycast_changelog
-  theme: developer-workflow
+  theme: apps-integrations
+  theme_resolution: semantic-boundary-review-v1
   title: 'AI Extensions : Use built-in AI extensions like @file-explorer , @selected-text…'
   type: change
 related_changes:
-- '[[Changes/Cursor/2026-06-17-cloud-environment-setup-8a7697|Cloud environment setup]]'
-- '[[Changes/Kimi Code/2026-06-17-skip-debug-tps-when-the-output-stream-is-too-short-to-measure-reliably|Skip
-  debug TPS when the output stream is too short to measure reliably]]'
-- '[[Changes/Codex CLI/2026-06-18-7-developer-workflow-changes-in-rust-v0-141-0|7
-  Developer Workflow changes in rust-v0.141.0]]'
+- '[[Changes/Kimi Code/2026-06-18-add-reload-suggestion-in-plugin-change-hints|Add
+  /reload suggestion in plugin-change hints]]'
+- '[[Changes/Lovable/2026-06-18-inspect-your-app-s-ai-activity|Inspect your app''s
+  AI activity]]'
+- '[[Changes/Raycast/2026-06-18-mcp-you-can-now-install-mcp-servers-and-use-them-in-quick-ai-and-ai-chat|MCP
+  : You can now install MCP servers and use them in Quick AI and AI Chat]]'
 source_release: '[[Releases/Raycast/raycast-2026-06-18-windows-0-65-d3330da5|raycast-2026-06-18-windows-0-65-d3330da5]]'
 source_type: raycast_changelog
-theme: developer-workflow
+theme: apps-integrations
 title: 'AI Extensions : Use built-in AI extensions like @file-explorer , @selected-text…'
 type: change
 ---
@@ -60,7 +62,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # AI Extensions : Use built-in AI extensions like @file-explorer , @selected-text…
 
-**Raycast** · 2026-06-18 · [[Themes/developer-workflow|Developer Workflow]] · [Official source](https://www.raycast.com/changelog/windows/0-65) · from [[Releases/Raycast/raycast-2026-06-18-windows-0-65-d3330da5|Raycast windows 0.65]]
+**Raycast** · 2026-06-18 · [[Themes/apps-integrations|Apps and Integrations]] · [Official source](https://www.raycast.com/changelog/windows/0-65) · from [[Releases/Raycast/raycast-2026-06-18-windows-0-65-d3330da5|Raycast windows 0.65]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -85,16 +89,16 @@ type: change
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Developer Workflow
+## Nearby in Apps and Integrations
 
-- Earlier: 2026-06-18 · Codex CLI · [[Changes/Codex CLI/2026-06-18-7-developer-workflow-changes-in-rust-v0-141-0|7 Developer Workflow changes in rust-v0.141.0]]
-- Later: 2026-06-19 · Claude Code · [[Changes/Claude Code/2026-06-19-removed-the-startup-setup-issues-line-under-the-logo-run-doctor-to-see-configura|Removed the startup "setup issues" line under the logo]]
+- Earlier: 2026-06-18 · Lovable · [[Changes/Lovable/2026-06-18-inspect-your-app-s-ai-activity|Inspect your app's AI activity]]
+- Later: 2026-06-18 · Windsurf · [[Changes/Windsurf/2026-06-18-made-mcp-registry-parsing-more-tolerant-of-old-and-inconsistent-schemas|Made MCP registry parsing more tolerant of old and inconsistent schemas]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

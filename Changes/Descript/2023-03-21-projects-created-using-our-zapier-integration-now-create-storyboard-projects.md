@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: d2b9737afa16bf4a958b924180e1323cce0a969976f653318994e28e8d2e8227
+machine_hash: 591864324367b0eccf211c917cc56dc2352c3605e8619c5470cf300866460bd9
 product: descript
 product_name: Descript
 record:
@@ -59,6 +59,8 @@ type: change
 # Projects created using our Zapier integration now create Storyboard projects
 
 **Descript** · 2023-03-21 · [[Themes/apps-integrations|Apps and Integrations]] · [Official source](https://feedback.descript.com/changelog/version-60-release) · from [[Releases/Descript/descript-2023-03-21-641a25539d4fc80c9104c927-e92be208|Version 60 Release]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -85,7 +87,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: d691055c4a7ab85d895644850acf83c50fc8a48efdcbddc6ce0456bf4f872912
+machine_hash: 048d5238fb50c54466725e64cdf1089881481783b3f2efb1126b8a633cbd57f9
 product: notion
 product_name: Notion
 record:
@@ -63,6 +63,8 @@ type: change
 # Use multiple charts to track everything
 
 **Notion** · 2024-08-13 · [[Themes/apps-integrations|Apps and Integrations]] · Launch · [Official source](https://www.notion.com/releases/2024-08-13) · from [[Releases/Notion/notion-2024-08-13-https-www-notion-com-releases-2024-08-13-e8eedd4f|Notion 2.44: Introducing charts + a sneak peek at forms]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -88,7 +90,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

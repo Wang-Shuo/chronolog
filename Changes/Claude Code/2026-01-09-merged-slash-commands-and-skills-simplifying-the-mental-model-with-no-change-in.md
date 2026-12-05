@@ -1,23 +1,13 @@
 ---
 card_id: claude-code-2026-01-09-0a1bac
 date: '2026-01-09'
-description: 'Claude Code · 2026-01-09 · Model Support: Merged slash commands and
+description: 'Claude Code · 2026-01-09 · Other changes: Merged slash commands and
   skills, simplifying the mental model with no change in behavior'
-diffusion:
-  first_in_tracked: '[[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We
-    made more improvements to the ChatGPT model!]]'
-  inference: No adoption, equivalence, or causation claim.
-  lag_days: 1096
-  relation: same-theme-chronology
-  role: later-observed
-  scope: tracked-products-only
-  theme: model-support
-  tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 54291e7ee93bbbc923ba5e803ff375c594088e5f90ffe006f9ee0bb99041e590
+machine_hash: 438ea740ca49de19df4eda3c2ebae2eff7d8394d179040678f4a5cf51f67e74e
 product: claude-code
 product_name: Claude Code
 record:
@@ -40,20 +30,15 @@ record:
   slug: merged-slash-commands-and-skills-simplifying-the-mental-model-with-no-change-in
   source_release: claude-code-2026-01-09-v2-1-3-github-275638643-101f767c
   source_type: github_releases
-  theme: model-support
+  theme: uncategorized
+  theme_resolution: semantic-boundary-review-v1
+  theme_review_reason: semantic boundary requires source-context review
   title: Merged slash commands and skills, simplifying the mental model with no change
     in behavior
   type: change
-related_changes:
-- '[[Changes/Cursor/2026-01-08-use-the-new-agent-models-command-list-models-flag-or-models-slash-command-to-lis|Model
-  list and selection]]'
-- '[[Changes/GitHub Copilot CLI/2026-01-08-large-tool-outputs-are-written-to-disk-and-models-are-encouraged-to-use-efficien|Large
-  tool outputs are written to disk and models are encouraged to use efficient…]]'
-- '[[Changes/OpenCode/2026-01-08-2-model-support-changes-in-v1-1-7|2 Model Support
-  changes in v1.1.7]]'
 source_release: '[[Releases/Claude Code/claude-code-2026-01-09-v2-1-3-github-275638643-101f767c|claude-code-2026-01-09-v2-1-3-github-275638643-101f767c]]'
 source_type: github_releases
-theme: model-support
+theme: uncategorized
 title: Merged slash commands and skills, simplifying the mental model with no change
   in behavior
 type: change
@@ -62,7 +47,7 @@ type: change
 <!-- chronolog:begin region="header" -->
 # Merged slash commands and skills, simplifying the mental model with no change in behavior
 
-**Claude Code** · 2026-01-09 · [[Themes/model-support|Model Support]] · [Official source](https://github.com/anthropics/claude-code/releases/tag/v2.1.3) · from [[Releases/Claude Code/claude-code-2026-01-09-v2-1-3-github-275638643-101f767c|v2.1.3]]
+**Claude Code** · 2026-01-09 · Other changes · [Official source](https://github.com/anthropics/claude-code/releases/tag/v2.1.3) · from [[Releases/Claude Code/claude-code-2026-01-09-v2-1-3-github-275638643-101f767c|v2.1.3]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -81,16 +66,11 @@ type: change
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Model Support
 
-- Earlier: 2026-01-08 · OpenCode · [[Changes/OpenCode/2026-01-08-2-model-support-changes-in-v1-1-7|2 Model Support changes in v1.1.7]]
-- Later: 2026-01-09 · Cline · [[Changes/Cline/2026-01-09-2-model-support-changes-in-v3-48-0|2 Model Support changes in v3.48.0]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
-## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

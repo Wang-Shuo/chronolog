@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: pricing
-machine_hash: e16ccd2f0bbb4172fa5d0e91a52c2547fa1928f4027949bcff5dc4bff16ca8db
+machine_hash: a00a0c063bba7f96a905c2d54dfe2373da29acb24591eff2c286ea1dd3948691
 product: kimi-code
 product_name: Kimi Code
 record:
@@ -60,6 +60,8 @@ type: change
 # Reduce streaming redraw cost for long assistant messages with code blocks
 
 **Kimi Code** · 2026-06-26 · [[Themes/pricing-model|Pricing Model]] · Pricing · [Official source](https://github.com/MoonshotAI/kimi-code/blob/main/docs/en/release-notes/changelog.md) · from [[Releases/Kimi Code/kimi-code-2026-06-26-0-20-0-920cae87|Kimi Code 0.20.0 (2026-06-26)]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -91,7 +93,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

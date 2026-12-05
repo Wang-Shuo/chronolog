@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: e40fee6fd35c021b00ae56e8efc9b0fc8ef31f4d109f094279972c633e038812
+machine_hash: 442dfa17cc737b7142262623bcdb07742ddfb401a89f0b501b0914da2e343b50
 product: chatgpt
 product_name: ChatGPT
 record:
@@ -101,6 +101,8 @@ type: change
 # Testing ads in ChatGPT (Free, Go)
 
 **ChatGPT** · 2026-02-09 · [[Themes/memory|Memory and Personalization]] · [Official source](https://help.openai.com/en/articles/6825453-chatgpt-release-notes#testing-ads-in-chatgpt-free-go) · from [[Releases/ChatGPT/chatgpt-2026-02-09-testing-ads-in-chatgpt-free-go-df231623|Testing ads in ChatGPT (Free, Go)]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -123,7 +125,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-20 · ChatGPT · [[Changes/ChatGPT/2023-07-20-we-re-starting-to-roll-out-custom-instructions-giving-you-more-control-over-chat-37833c|Custom instructions are rolling out in beta]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-20 · ChatGPT · [[Changes/ChatGPT/2023-07-20-we-re-starting-to-roll-out-custom-instructions-giving-you-more-control-over-chat-37833c|Custom instructions are rolling out in beta]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

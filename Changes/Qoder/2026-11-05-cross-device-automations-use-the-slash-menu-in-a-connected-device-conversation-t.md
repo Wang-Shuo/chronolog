@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: b673d2a874f78dd2732e0fa58198962fb6d0881c73ce2bce2e6ddbf7a0721ecc
+machine_hash: 994ee2bd0e9b16b371a699c31254a098f461bb659b16aa1b289097c0329c9c5b
 product: qoder
 product_name: Qoder
 record:
@@ -58,8 +58,8 @@ record:
   title: '**Cross-device automations**: Use the slash menu in a connected-device conversation…'
   type: change
 related_changes:
-- '[[Changes/Dify/2026-11-04-3-automation-and-scheduling-changes-in-1-19-0|3 Automation
-  and Scheduling changes in 1.19.0]]'
+- '[[Changes/Microsoft 365 Copilot/2026-11-04-ai-workflows-in-workflows-app-windows-mac-teams|AI
+  Workflows in Workflows app Windows, Mac (Teams)]]'
 - '[[Changes/OpenClaw/2026-11-05-keeps-the-windows-scheduled-task-available-during-update-recovery-until-the-gate|Keeps
   the Windows scheduled task available during update recovery until the Gateway…]]'
 - '[[Changes/OpenHands/2026-11-05-11-automation-and-scheduling-changes-in-v1-36-0|11
@@ -75,6 +75,8 @@ type: change
 # **Cross-device automations**: Use the slash menu in a connected-device conversation…
 
 **Qoder** · 2026-11-05 · [[Themes/automation-scheduling|Automation and Scheduling]] · [Official source](https://changelog.qoder.com/app#0.5.5) · from [[Releases/Qoder/qoder-2026-11-05-0-5-5-119bdeb6|Qoder 0.5.5]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,7 +89,7 @@ type: change
 ## Also in this release
 
 - [[Changes/Qoder/2026-11-05-local-extension-installation-install-plugins-and-skills-by-dragging-or-pasting-f|Local extension installation: Install plugins and Skills by dragging or pasting files]] · Safety and Privacy
-- [[Changes/Qoder/2026-11-05-ssh-and-wsl-improves-connection-management-and-workspace-creation-including-dire|SSH and WSL: Improves connection management and workspace creation, including…]] · Account and Access
+- [[Changes/Qoder/2026-11-05-ssh-and-wsl-improves-connection-management-and-workspace-creation-including-dire|SSH and WSL: Improves connection management and workspace creation, including…]] · Developer Workflow
 - [[Changes/Qoder/2026-11-05-enterprise-approval-controls-enterprise-policies-can-restrict-full-access-and-au|Enterprise approval controls]] · Enterprise and Administration
 - [[Changes/Qoder/2026-11-05-model-selection-new-tasks-can-default-to-an-available-free-official-model-when-t|Model selection: New tasks can default to an available free official model…]] · Pricing Model
 - [[Changes/Qoder/2026-11-05-2-collaboration-changes-in-qoder-0-5-5|2 Collaboration changes in Qoder 0.5.5]] · Collaboration
@@ -107,7 +109,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-change-gain-with-volume-automation|Change gain, with volume automation]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-change-gain-with-volume-automation|Change gain, with volume automation]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

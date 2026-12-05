@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: fffc90b8c5212082d721538b172db7f17dd360aaf305dddeb40435af5eefdc1a
+machine_hash: 4f6edfaa70e4b3e7dc104962d43893977371389635e55fa89c9e9812319ebd15
 product: claude
 product_name: Claude
 record:
@@ -60,6 +60,8 @@ type: change
 # Making shared artifacts embeddable
 
 **Claude** · 2025-08-21 · [[Themes/collaboration|Collaboration]] · Launch · [Official source](https://support.claude.com/en/articles/12138966-release-notes#h_264622cca3) · from [[Releases/Claude/claude-2025-08-21-2025-08-21-30436cd0|Claude updates — 2025-08-21]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -84,7 +86,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
+- Earliest classified record in the tracked set (unreviewed): 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

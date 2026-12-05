@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: launch
-machine_hash: d3aa2f646341f70caa1fd182a306d7b695319f4d7973439e854d23ce73744eba
+machine_hash: 444664db1fbb66ea116a654054b023bfe88ed0a0db5eb15d28c444200dfdae57
 product: replit
 product_name: Replit
 record:
@@ -64,6 +64,8 @@ type: change
 # Claude Opus 4.7 powers Power mode
 
 **Replit** · 2026-04-17 · [[Themes/model-support|Model Support]] · Launch · [Official source](https://docs.replit.com/updates/2026/04/17/changelog) · from [[Releases/Replit/replit-2026-04-17-2026-04-17-97599a7a|Replit updates — 2026-04-17]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -78,7 +80,6 @@ type: change
 - [[Changes/Replit/2026-04-17-custom-groups-for-scim-organizations|Custom groups for SCIM organizations]] · Safety and Privacy
 - [[Changes/Replit/2026-04-17-agent-suggests-follow-up-tasks|Agent suggests follow-up tasks]] · Agent Mode
 - [[Changes/Replit/2026-04-17-teams-and-enterprise|Teams and Enterprise]] · Enterprise and Administration
-- [[Changes/Replit/2026-04-17-agent|Agent]] · Agent Mode
 - [[Changes/Replit/2026-04-17-new-agent-modes-dropdown|New Agent modes dropdown]] · Agent Mode
 - [[Changes/Replit/2026-04-17-replit-agent-on-google-cloud-marketplace|Replit Agent on Google Cloud Marketplace]] · Agent Mode
 - [[Changes/Replit/2026-04-17-integrations|Integrations]] · Apps and Integrations
@@ -94,7 +95,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

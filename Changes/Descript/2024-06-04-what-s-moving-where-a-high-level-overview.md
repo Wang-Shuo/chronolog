@@ -1,24 +1,23 @@
 ---
 card_id: descript-2024-06-04-05709d
 date: '2024-06-04'
-description: 'Descript · 2024-06-04 · Interface Experience: The first thing to notice
-  is that the Top Toolbar has been cleaned up, and many of the most useful features
-  have…'
+description: 'Descript · 2024-06-04 · Files and Data: The first thing to notice is
+  that the Top Toolbar has been cleaned up, and many of the most useful features have…'
 diffusion:
-  first_in_tracked: '[[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed
-    Sidebar]]'
+  first_in_tracked: '[[Changes/Descript/2019-09-18-in-document-export-there-s-a-field-where-the-user-can-add-the-number-of-seconds|Timecode
+    offset]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 1878
+  lag_days: 1721
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
-  theme: interface-experience
+  theme: file-data
   tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 2b667441c88edf263e172e5f4ae51e2e14d30db1e79e94d6297a372f7dae3aa2
+machine_hash: a10fd94cb98cfdc2d359056c8411d23ecea6e0d519d6068c9f3e6b4b4030bda4
 product: descript
 product_name: Descript
 record:
@@ -92,29 +91,19 @@ record:
   slug: what-s-moving-where-a-high-level-overview
   source_release: descript-2024-06-04-665e365f94fa1d97d3fc73dc-63f9523b
   source_type: canny_changelog
-  theme: interface-experience
-  theme_matches:
-  - matched_terms:
-    - menu
-    - sidebar
-    score: 100
-    theme: interface-experience
-  - matched_terms:
-    - faster
-    score: 50
-    theme: reliability-performance
+  theme: file-data
+  theme_resolution: semantic-boundary-review-v1
   title: What’s Moving Where?
   type: change
 related_changes:
-- "[[Changes/Open WebUI/2024-06-02-ui-enhancement-fixed-the-scrollbar-overlapping-issue-with-the-message-box-in-the|\U0001F5A5️
-  UI Enhancement]]"
-- "[[Changes/Open WebUI/2024-06-03-mermaid-rendering-support-we-ve-included-support-for-mermaid-rendering-this-allo|\U0001F30A
-  Mermaid Rendering Support: We've included support for Mermaid rendering]]"
-- '[[Changes/Aider/2024-06-04-repo-map-is-now-optimized-based-on-text-of-chat-history-as-well-as-files-added-t|Repo
-  map is now optimized based on text of chat history as well as files added to chat]]'
+- '[[Changes/Gemini/2024-05-21-exclusive-to-gemini-advanced-data-analysis|Exclusive
+  to Gemini Advanced: Data Analysis]]'
+- '[[Changes/Descript/2024-05-22-new-labs-features|New Labs Features]]'
+- '[[Changes/Dify/2024-05-27-rag-document-segmentation-configurable-max-segmentation-tokens-length-for-rag-do|RAG
+  Document Segmentation]]'
 source_release: '[[Releases/Descript/descript-2024-06-04-665e365f94fa1d97d3fc73dc-63f9523b|descript-2024-06-04-665e365f94fa1d97d3fc73dc-63f9523b]]'
 source_type: canny_changelog
-theme: interface-experience
+theme: file-data
 title: What’s Moving Where?
 type: change
 ---
@@ -122,7 +111,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # What’s Moving Where?
 
-**Descript** · 2024-06-04 · [[Themes/interface-experience|Interface Experience]] · Launch · [Official source](https://feedback.descript.com/changelog/descript-season-6-release-version-91) · from [[Releases/Descript/descript-2024-06-04-665e365f94fa1d97d3fc73dc-63f9523b|Descript Season 6 - Release Version 91]]
+**Descript** · 2024-06-04 · [[Themes/file-data|Files and Data]] · Launch · [Official source](https://feedback.descript.com/changelog/descript-season-6-release-version-91) · from [[Releases/Descript/descript-2024-06-04-665e365f94fa1d97d3fc73dc-63f9523b|Descript Season 6 - Release Version 91]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -165,7 +156,7 @@ type: change
 - [[Changes/Descript/2024-06-04-sound-good|Sound Good]] · Voice and Audio
 - [[Changes/Descript/2024-06-04-publish-to-google-drive|Publish to Google Drive]] · Collaboration
 - [[Changes/Descript/2024-06-04-introducing-underlord|Introducing Underlord]] · Interface Experience
-- [[Changes/Descript/2024-06-04-music|Music]] · Music Generation
+- [[Changes/Descript/2024-06-04-music|Music]] · Files and Data
 - [[Changes/Descript/2024-06-04-the-new-and-improved-sidebar|The new and improved sidebar]] · Interface Experience
 - [[Changes/Descript/2024-06-04-layer|Layer]] · Voice and Audio
 - [[Changes/Descript/2024-06-04-canvas-selection-tools-and-improved-toolbars|Canvas selection tools and improved toolbars]] · Files and Data
@@ -179,16 +170,16 @@ type: change
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Interface Experience
+## Nearby in Files and Data
 
-- Earlier: 2024-06-04 · Aider · [[Changes/Aider/2024-06-04-repo-map-is-now-optimized-based-on-text-of-chat-history-as-well-as-files-added-t|Repo map is now optimized based on text of chat history as well as files added to chat]]
-- Later: 2024-06-06 · Raycast · [[Changes/Raycast/2024-06-06-2-interface-experience-changes-in-raycast-macos-v1-1-76-0|2 Interface Experience changes in Raycast macos-v1 1.76.0]]
+- Earlier: 2024-05-27 · Dify · [[Changes/Dify/2024-05-27-rag-document-segmentation-configurable-max-segmentation-tokens-length-for-rag-do|RAG Document Segmentation]]
+- Later: 2024-06-04 · Dify · [[Changes/Dify/2024-06-04-3-files-and-data-changes-in-0-6-10|3 Files and Data changes in 0.6.10]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-in-document-export-there-s-a-field-where-the-user-can-add-the-number-of-seconds|Timecode offset]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

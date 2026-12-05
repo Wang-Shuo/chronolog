@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 953abe04050902f5cb5a23745ac685fa22b909a49c67d00c2f3cd51f26dd6165
+machine_hash: a7b8c11d4d7a2e57cc0104eac9b15b5e7ba054aa42723bb08232ea461ed99f0d
 product: raycast
 product_name: Raycast
 record:
@@ -62,6 +62,8 @@ type: change
 # 2 Developer Workflow changes in Raycast macos-v1 1.7.0
 
 **Raycast** · 2021-02-03 · [[Themes/developer-workflow|Developer Workflow]] · Digest · [Official source](https://www.raycast.com/changelog/macos-v1/1-7-0) · from [[Releases/Raycast/raycast-2021-02-03-macos-v1-1-7-0-c77ab0a7|Raycast macos-v1 1.7.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -93,7 +95,7 @@ Source: https://www.raycast.com/changelog/macos-v1/1-7-0
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
+- Earliest classified record in the tracked set (unreviewed): 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

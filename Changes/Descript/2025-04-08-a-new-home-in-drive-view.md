@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 0518bd8cd1733344d6e8d747620ea09f25753081b5faf98635a0f5905e5565a4
+machine_hash: b85e780ed79a3163db733ea28e23df92e91aafe57354a4b7e14827bf3af5a71a
 product: descript
 product_name: Descript
 record:
@@ -76,6 +76,8 @@ type: change
 # A new Home in Drive view
 
 **Descript** · 2025-04-08 · [[Themes/voice|Voice and Audio]] · Launch · [Official source](https://feedback.descript.com/changelog/release-version-112) · from [[Releases/Descript/descript-2025-04-08-67f566b464be60e217c949ee-140ce254|Release Version 112]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -109,7 +111,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

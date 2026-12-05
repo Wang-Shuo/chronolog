@@ -2,8 +2,9 @@
 changes_count: 8
 date: '2025-11-21'
 description: 'Cursor release Improved Plan Mode, AI Code Review in Editor, and Instant
-  Grep on 2025-11-21: 8 tracked changes across Agent Mode, Apps and Integrations…'
-machine_hash: c322f78873cae889ff564212524144887d99387067e09098fce97dd023151bc0
+  Grep on 2025-11-21: 8 tracked changes across Agent Mode, Apps and Integrations,
+  Editor…'
+machine_hash: d64340741ed2b673d14b7147c632bde288c4189946395c2b045a87473a828cb3
 product: cursor
 product_name: Cursor
 record:
@@ -49,6 +50,6 @@ Tracked 8 cards from 26 candidate lines; 4 lines pending review.
 - [[Changes/Cursor/2025-11-21-project-level-hooks-are-now-supported|Project level hooks are now supported]] · Apps and Integrations
 - [[Changes/Cursor/2025-11-21-4-editor-experience-changes-in-2-1|4 Editor Experience changes in 2.1]] · Editor Experience · Digest
 - [[Changes/Cursor/2025-11-21-2-agent-mode-changes-in-2-1|2 Agent Mode changes in 2.1]] · Agent Mode · Digest
-- [[Changes/Cursor/2025-11-21-rules-in-home-folder-cursor-rules-will-be-included-in-context|Rules in home folder (~/.cursor/rules) will be included in context]] · Context Window
 - [[Changes/Cursor/2025-11-21-4-other-changes-in-2-1|4 other changes in 2.1]] · Other changes · Digest
+- [[Changes/Cursor/2025-11-21-rules-in-home-folder-cursor-rules-will-be-included-in-context|Rules in home folder (~/.cursor/rules) will be included in context]] · Other changes
 <!-- chronolog:end -->

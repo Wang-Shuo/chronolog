@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: d1cf62eb247fa3b774bbdcc904d92a06298469ab366ff2807231fe0e6338a37e
+machine_hash: 5fcdc8062a45ada486ecedde59704f39559154243e9ea7a338e8b90e0bc72e57
 product: midjourney
 product_name: Midjourney
 record:
@@ -70,6 +70,8 @@ type: change
 # Personalized feeds for images and video
 
 **Midjourney** · 2025-07-30 · [[Themes/memory|Memory and Personalization]] · Launch · [Official source](https://updates.midjourney.com/personalized-feeds-and-midjourney-tv/) · from [[Releases/Midjourney/midjourney-2025-07-30-https-updates-midjourney-com-personalized-feeds-and-midjourney-t-8c93c739|Personalized feeds and midjourney.tv]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -96,7 +98,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-20 · ChatGPT · [[Changes/ChatGPT/2023-07-20-we-re-starting-to-roll-out-custom-instructions-giving-you-more-control-over-chat-37833c|Custom instructions are rolling out in beta]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-20 · ChatGPT · [[Changes/ChatGPT/2023-07-20-we-re-starting-to-roll-out-custom-instructions-giving-you-more-control-over-chat-37833c|Custom instructions are rolling out in beta]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

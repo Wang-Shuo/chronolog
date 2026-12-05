@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 9d67eb2d0725a26eac41deb182f34017236fda9cda743bb2c234b1f8ab117a61
+machine_hash: 82fa83366cc8717ce2da53b94ef72f56864952dec2584546da75856512b83b0d
 product: anythingllm
 product_name: AnythingLLM
 record:
@@ -61,6 +61,8 @@ type: change
 # 2 Files and Data changes in v1.7.5
 
 **AnythingLLM** · 2025-03-04 · [[Themes/file-data|Files and Data]] · Digest · [Official source](https://github.com/Mintplex-Labs/anything-llm/releases/tag/v1.7.5) · from [[Releases/AnythingLLM/anythingllm-2025-03-04-v1-7-5-github-203716721-eb07c9b9|AnythingLLM v1.7.5]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -77,7 +79,7 @@ Source: https://github.com/Mintplex-Labs/anything-llm/releases/tag/v1.7.5
 ## Also in this release
 
 - [[Changes/AnythingLLM/2025-03-04-4-model-support-changes-in-v1-7-5|4 Model Support changes in v1.7.5]] · Model Support
-- [[Changes/AnythingLLM/2025-03-04-new-thinking-agent-animation-ui-by-shatfield4-in-https-github-com-mintplex-labs|New thinking/agent animation + UI]] · Agent Mode
+- [[Changes/AnythingLLM/2025-03-04-new-thinking-agent-animation-ui-by-shatfield4-in-https-github-com-mintplex-labs|New thinking/agent animation + UI]] · Interface Experience
 - [[Changes/AnythingLLM/2025-03-04-speech-to-text-typo-correction-by-yashschandra-in-https-github-com-mintplex-labs|speech to text typo correction]] · Voice and Audio
 - [[Changes/AnythingLLM/2025-03-04-more-localization-and-language-support|More localization and language support]] · Accessibility and Localization
 - [[Changes/AnythingLLM/2025-03-04-14-other-changes-in-v1-7-5|14 other changes in v1.7.5]] · Other changes
@@ -93,7 +95,7 @@ Source: https://github.com/Mintplex-Labs/anything-llm/releases/tag/v1.7.5
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-in-document-export-there-s-a-field-where-the-user-can-add-the-number-of-seconds|Timecode offset]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-in-document-export-there-s-a-field-where-the-user-can-add-the-number-of-seconds|Timecode offset]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

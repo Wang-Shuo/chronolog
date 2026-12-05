@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: a93781f790eba6d2f4acac1fb1c6c7263f914986a1bb2b24b2813d253b43de0c
+machine_hash: c860c3b66f155396bc116558115c7979b5be5aff12aa8b61c1061119131c8a68
 product: ollama
 product_name: Ollama
 record:
@@ -62,6 +62,8 @@ type: change
 # Improved rendering performance in Ollama's new app, especially when rendering code
 
 **Ollama** · 2025-11-12 · [[Themes/reliability-performance|Reliability and Performance]] · [Official source](https://github.com/ollama/ollama/releases/tag/v0.12.11) · from [[Releases/Ollama/ollama-2025-11-12-v0-12-11-github-261869775-b0fab570|v0.12.11]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -90,7 +92,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

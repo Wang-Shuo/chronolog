@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 5a2c369be0a36f10ff8348d14826b73670e59b636e343fe707a3788bdb098824
+machine_hash: 7e99cbe54fa4d7cc94e583ee00236f3fec491d47f8f432871b2906236e7a04a6
 product: gamma
 product_name: Gamma
 record:
@@ -64,6 +64,8 @@ type: change
 # We've created a new, centralized hub for all your AI-generated images in Gamma
 
 **Gamma** · 2024-10-23 · [[Themes/image-generation|Image Generation]] · [Official source](https://ideas.gamma.app/changelog/ai-images-dashboard) · from [[Releases/Gamma/gamma-2024-10-23-67193a9920732f7ead00385b-f74bea0c|AI images dashboard]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -90,7 +92,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-06-26 · Descript · [[Changes/Descript/2023-06-26-text-to-image-generation|Text-to-image generation]]
+- Earliest classified record in the tracked set (unreviewed): 2023-06-26 · Descript · [[Changes/Descript/2023-06-26-text-to-image-generation|Text-to-image generation]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -1,23 +1,23 @@
 ---
 card_id: windsurf-2026-07-29-9e1a9d
 date: '2026-07-29'
-description: 'Windsurf · 2026-07-29 · Mobile and Desktop: Added a unified notifications
+description: 'Windsurf · 2026-07-29 · Safety and Privacy: Added a unified notifications
   setting that posts native OS notifications when any agent session finishes or needs…'
 diffusion:
-  first_in_tracked: '[[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command
-    + R to insert a speaker label (ctrl + R on Windows)]]'
+  first_in_tracked: '[[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke
+    Application Access]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 2817
+  lag_days: 2192
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
-  theme: mobile-desktop
+  theme: safety-privacy
   tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: launch
-machine_hash: ad120904852b84b55ebf2621caae7556d08f369e9b89fd826aa9f874ff07bf1d
+machine_hash: df20d3f4775dbf3ab7abea32054c2480f3f2a4c70e7838d2b9503a85f5d15d19
 product: windsurf
 product_name: Windsurf
 record:
@@ -97,18 +97,20 @@ record:
   slug: devin-desktop
   source_release: windsurf-2026-07-29-v3-6-21-93635c87
   source_type: windsurf_changelog
-  theme: mobile-desktop
+  theme: safety-privacy
+  theme_resolution: semantic-boundary-review-v1
   title: Devin Desktop
   type: change
 related_changes:
-- '[[Changes/Devin/2026-07-29-session-organization-improvements|Session Organization
-  Improvements]]'
-- '[[Changes/Microsoft 365 Copilot/2026-07-29-list-email-attachments-in-microsoft-365-copilot-android-windows-ios-mac-web-micr|List
-  email attachments in Microsoft 365 Copilot Android, Windows, iOS, Mac…]]'
-- '[[Changes/Windsurf/2026-07-29-devin-desktop|Devin Desktop]]'
+- '[[Changes/Codex CLI/2026-07-29-6-safety-and-privacy-changes-in-rust-v0-146-0|6
+  Safety and Privacy changes in rust-v0.146.0]]'
+- '[[Changes/Lovable/2026-07-29-fewer-false-alarms-in-dependency-scans|Fewer false
+  alarms in dependency scans]]'
+- '[[Changes/OpenHands/2026-07-29-fix-revive-local-telemetry-consent-banner-by-malhotra5-in-https-github-com-openh|fix:
+  Revive local telemetry consent banner]]'
 source_release: '[[Releases/Windsurf/windsurf-2026-07-29-v3-6-21-93635c87|windsurf-2026-07-29-v3-6-21-93635c87]]'
 source_type: windsurf_changelog
-theme: mobile-desktop
+theme: safety-privacy
 title: Devin Desktop
 type: change
 ---
@@ -116,7 +118,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # Devin Desktop
 
-**Windsurf** · 2026-07-29 · [[Themes/mobile-desktop|Mobile and Desktop]] · Launch · [Official source](https://docs.devin.ai/desktop/changelog#v3-6-21) · from [[Releases/Windsurf/windsurf-2026-07-29-v3-6-21-93635c87|v3.6.21]]
+**Windsurf** · 2026-07-29 · [[Themes/safety-privacy|Safety and Privacy]] · Launch · [Official source](https://docs.devin.ai/desktop/changelog#v3-6-21) · from [[Releases/Windsurf/windsurf-2026-07-29-v3-6-21-93635c87|v3.6.21]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -165,16 +169,16 @@ type: change
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Mobile and Desktop
+## Nearby in Safety and Privacy
 
-- Earlier: 2026-07-29 · Windsurf · [[Changes/Windsurf/2026-07-29-devin-desktop|Devin Desktop]]
-- Later: 2026-07-29 · Wispr Flow · [[Changes/Wispr Flow/2026-07-29-snippets-now-support-rich-text-formatting-desktop|Snippets now support rich text formatting (Desktop)]]
+- Earlier: 2026-07-29 · OpenHands · [[Changes/OpenHands/2026-07-29-fix-revive-local-telemetry-consent-banner-by-malhotra5-in-https-github-com-openh|fix: Revive local telemetry consent banner]]
+- Later: 2026-07-30 · GitHub Copilot CLI · [[Changes/GitHub Copilot CLI/2026-07-30-5-safety-and-privacy-changes-in-v1-0-76|5 Safety and Privacy changes in v1.0.76]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

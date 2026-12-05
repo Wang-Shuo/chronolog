@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 69c89e5a4d5b6d03decaf514e4b4f1dad66dec3bbdccd45e15a3074cc64f5dfc
+machine_hash: b31ac9f90097ad641f4cf1d907a61979ce293b644b7859eea049d0c35add3d00
 product: opencode
 product_name: OpenCode
 record:
@@ -47,10 +47,10 @@ record:
   title: 3 Mobile and Desktop changes in v1.14.22 + 1
   type: change
 related_changes:
+- '[[Changes/AnythingLLM/2026-04-22-remove-illegal-chars-for-windows-on-files-by-timothycarambat-in-https-github-com|Remove
+  illegal chars for Windows on files]]'
 - '[[Changes/Ollama/2026-04-22-fixed-model-picker-showing-stale-model-after-switching-chats-in-the-macos-app|Fixed
   model picker showing stale model after switching chats in the macOS app]]'
-- '[[Changes/Gemini CLI/2026-04-23-use-macos-latest-large-runner-where-applicable-by-scidomino-in-https-github-com|use
-  macos-latest-large runner where applicable]]'
 - '[[Changes/GitHub Copilot CLI/2026-04-23-tool-availability-detection-works-correctly-on-windows|Tool
   availability detection works correctly on Windows]]'
 source_release: '[[Releases/OpenCode/opencode-2026-04-23-v1-14-22-f8578b78|opencode-2026-04-23-v1-14-22-f8578b78]]'
@@ -64,6 +64,8 @@ type: change
 # 3 Mobile and Desktop changes in v1.14.22 + 1
 
 **OpenCode** · 2026-04-23 · [[Themes/mobile-desktop|Mobile and Desktop]] · Digest · [Official source](https://opencode.ai/changelog/v1.14.22) · from [[Releases/OpenCode/opencode-2026-04-23-v1-14-22-f8578b78|v1.14.22 + 1]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -99,7 +101,7 @@ Source: https://opencode.ai/changelog/v1.14.22
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

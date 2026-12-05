@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 8d5636ef71142c9b5b70e0a483d3a8714d8ca1af17d311242747c21a54b5b00d
+machine_hash: d9d2be39532f18a2ef9c08b0101404345ec8b424c1bd73ec520236248c6c4ce0
 product: raycast
 product_name: Raycast
 record:
@@ -60,6 +60,8 @@ type: change
 # 2 Developer Workflow changes in Raycast windows 0.47
 
 **Raycast** · 2026-02-26 · [[Themes/developer-workflow|Developer Workflow]] · Digest · [Official source](https://www.raycast.com/changelog/windows/0-47) · from [[Releases/Raycast/raycast-2026-02-26-windows-0-47-1905ce6e|Raycast windows 0.47]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -91,7 +93,7 @@ Source: https://www.raycast.com/changelog/windows/0-47
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
+- Earliest classified record in the tracked set (unreviewed): 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

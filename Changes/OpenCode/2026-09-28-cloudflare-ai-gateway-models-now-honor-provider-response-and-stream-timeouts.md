@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: cc269e7d60ad0a1d9b2bb8b675aaa5488dc256d5498e6a4f059636db75a302cf
+machine_hash: 0ae4d7d74a79f34a862cd9aa55928bd12edafd08323f233955049525959d7c79
 product: opencode
 product_name: OpenCode
 record:
@@ -58,6 +58,8 @@ type: change
 # Cloudflare AI Gateway models now honor provider response and stream timeouts
 
 **OpenCode** · 2026-09-28 · [[Themes/model-support|Model Support]] · Launch · [Official source](https://opencode.ai/changelog/v1.18.33) · from [[Releases/OpenCode/opencode-2026-09-28-v1-18-33-4205a70a|v1.18.33]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -84,7 +86,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

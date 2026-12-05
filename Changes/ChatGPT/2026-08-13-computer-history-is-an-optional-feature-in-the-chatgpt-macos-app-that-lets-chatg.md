@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: fd6d3f7fd4c888c1ae6e2b083ce50e98a4456ddc353e51ecc1c4b98ea47b4d82
+machine_hash: 3217e9814f737c19e3be65c9484af5670c24eb8279461b35b508b7c05c01932a
 product: chatgpt
 product_name: ChatGPT
 record:
@@ -87,6 +87,8 @@ type: change
 # Computer History for macOS
 
 **ChatGPT** · 2026-08-13 · [[Themes/enterprise-admin|Enterprise and Administration]] · [Official source](https://help.openai.com/en/articles/6825453-chatgpt-release-notes#computer-history-for-macos) · from [[Releases/ChatGPT/chatgpt-2026-08-13-computer-history-for-macos-4b03e9a3|Computer History for macOS]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -109,7 +111,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
+- Earliest classified record in the tracked set (unreviewed): 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

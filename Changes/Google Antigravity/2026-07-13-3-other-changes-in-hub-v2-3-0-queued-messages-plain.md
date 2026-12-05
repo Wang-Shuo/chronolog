@@ -7,7 +7,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: fc7f140d1b0a80069474824b24fe9de03fe1ab4255d36815844fa0d5036bcd5d
+machine_hash: 683b6c5f13a9634316c6f8fc916f3cfcac300baf6ceb48125bf0357b73adc3df
 product: google-antigravity
 product_name: Google Antigravity
 record:
@@ -68,7 +68,7 @@ Source: https://antigravity.google/releases?tab=hub&version=2.3.0
 - [[Changes/Google Antigravity/2026-07-13-refined-command-permission-prompting-with-strict-literal-matching-relaxed-redire|Refined command permission prompting with strict literal matching, relaxed…]] · Safety and Privacy
 - [[Changes/Google Antigravity/2026-07-13-2-agent-mode-changes-in-hub-v2-3-0-queued-messages-plain|2 Agent Mode changes in HUB v2.3.0 — Queued messages, plain…]] · Agent Mode
 - [[Changes/Google Antigravity/2026-07-13-streamlined-startup-performance-by-optimizing-file-watching-and-the-application|Streamlined startup performance by optimizing file watching and the application…]] · Reliability and Performance
-- [[Changes/Google Antigravity/2026-07-13-queued-messages-plain-text-files-support-and-stability-improvements|Queued messages, plain text files support, and stability improvements]] · Reliability and Performance
+- [[Changes/Google Antigravity/2026-07-13-queued-messages-plain-text-files-support-and-stability-improvements|Queued messages, plain text files support, and stability improvements]] · Interface Experience
 - [[Changes/Google Antigravity/2026-07-13-added-support-for-attaching-and-rendering-plain-text-txt-files-in-conversations|Added support for attaching and rendering plain text (.txt) files in conversations…]] · Interface Experience
 <!-- chronolog:end -->
 

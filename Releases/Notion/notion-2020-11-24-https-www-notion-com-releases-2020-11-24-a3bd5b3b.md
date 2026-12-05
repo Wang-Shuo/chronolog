@@ -2,8 +2,8 @@
 changes_count: 2
 date: '2020-11-24'
 description: "Notion release iPhone widget \U0001F4F1 on 2020-11-24: 2 tracked changes
-  across Collaboration, Mobile and Desktop"
-machine_hash: 9fdad6ad601689cc17a38b4f4d3cf78d9995fb90f70970793b9ccc67c69be36d
+  across Collaboration, Interface Experience"
+machine_hash: 20852d2cd18371a93d57e79155cc88c796e21fa1c39fcabc7a0e294499400e3e
 product: notion
 product_name: Notion
 record:
@@ -45,5 +45,5 @@ Tracked 2 cards from 10 candidate lines.
 ## Change Cards
 <!-- chronolog:begin region="cards" -->
 - [[Changes/Notion/2020-11-24-introducing-certified-notion-consultants|Introducing: Certified Notion Consultants ✔️]] · Collaboration · Launch
-- [[Changes/Notion/2020-11-24-new-widgets-for-ios-14|New widgets for iOS 14 📌]] · Mobile and Desktop · Launch
+- [[Changes/Notion/2020-11-24-new-widgets-for-ios-14|New widgets for iOS 14 📌]] · Interface Experience · Launch
 <!-- chronolog:end -->

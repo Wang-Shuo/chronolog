@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 0dc4fc822c8c1685be62dd26768eea6a6360bc687446f0e25992b85c6a37aac9
+machine_hash: 3d565a423d2af4dc00bb1f8bba165baa98abef9ca20e5bb9e36c4bbaa4001cbf
 product: krea
 product_name: Krea
 record:
@@ -63,6 +63,8 @@ type: change
 # Krea 2 on Artificial Analysis
 
 **Krea** · 2026-06-02 · [[Themes/model-support|Model Support]] · Launch · [Official source](https://www.krea.ai/docs/changelog) · from [[Releases/Krea/krea-2026-06-02-2026-06-02-krea-2-on-artificial-analysis-8a507a56|Krea 2 on Artificial Analysis]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -85,7 +87,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: pricing
-machine_hash: da7ed1591a6522e7a805e544b7bcaaffbd93fd714b84e1fa42547e359259b025
+machine_hash: e19f5349f573baf5bb49737465cc227f6ab6e069ec2e4e11a0cf7b3f6cfa422c
 product: cline
 product_name: Cline
 record:
@@ -78,6 +78,8 @@ type: change
 # Models that advertise a large output limit now get a bigger default output budget
 
 **Cline** · 2026-09-22 · [[Themes/pricing-model|Pricing Model]] · Pricing · [Official source](https://github.com/cline/cline/releases/tag/v4.1.20) · from [[Releases/Cline/cline-2026-09-22-v4-1-20-github-394105689-95df91cb|v4.1.20]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -107,7 +109,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

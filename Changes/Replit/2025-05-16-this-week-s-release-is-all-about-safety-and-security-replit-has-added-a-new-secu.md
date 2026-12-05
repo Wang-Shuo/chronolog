@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: a06d215ef56c6746e3b1d5cdab67d037db8797099eb3d52c4ed8c9e992b22220
+machine_hash: d11e7ab5dc3987f1683899dee4bd6366b6de8d85fd4e376d957d5730b8d645c6
 product: replit
 product_name: Replit
 record:
@@ -65,6 +65,8 @@ type: change
 # This week's release is all about safety and security
 
 **Replit** · 2025-05-16 · [[Themes/safety-privacy|Safety and Privacy]] · [Official source](https://docs.replit.com/updates/2025/05/16/changelog) · from [[Releases/Replit/replit-2025-05-16-2025-05-16-6ddbb27c|Replit updates — 2025-05-16]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -85,7 +87,7 @@ type: change
 - [[Changes/Replit/2025-05-16-teams-and-enterprise|Teams and Enterprise]] · Enterprise and Administration
 - [[Changes/Replit/2025-05-16-replit-time-travel|Replit time travel]] · Context Window
 - [[Changes/Replit/2025-05-16-ask-agent-to-add-a-database|Ask Agent to add a database]] · Agent Mode
-- [[Changes/Replit/2025-05-16-scim-for-enterprise-customers|SCIM for Enterprise customers]] · Enterprise and Administration
+- [[Changes/Replit/2025-05-16-scim-for-enterprise-customers|SCIM for Enterprise customers]] · Apps and Integrations
 - [[Changes/Replit/2025-05-16-full-screen-email-verification|Full-screen email verification]] · Interface Experience
 <!-- chronolog:end -->
 
@@ -99,7 +101,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

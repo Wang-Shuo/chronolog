@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 821a5f1c90b9699247c178c6f2695da9260fcb6bd7ddd31dcedb3d7c20cb07a9
+machine_hash: 631dd935c22fcb962bcc159241114d1e9962ba3ec662cedf2d6ead720b084db6
 product: devin
 product_name: Devin
 record:
@@ -48,7 +48,8 @@ record:
 related_changes:
 - '[[Changes/Google Antigravity/2026-04-07-new-agent-permissions-system-accessible-in-settings|New
   agent permissions system accessible in settings]]'
-- '[[Changes/Google Antigravity/2026-04-07-agent-permissions|Agent Permissions]]'
+- '[[Changes/Z.ai API/2026-04-07-designed-for-long-horizon-tasks-glm-5-1-can-work-independently-for-up-to-8-hours|Designed
+  for long-horizon tasks, GLM-5.1 can work independently for up to 8 hours…]]'
 - '[[Changes/Claude Code/2026-04-08-2-agent-mode-changes-in-v2-1-97|2 Agent Mode changes
   in v2.1.97]]'
 source_release: '[[Releases/Devin/devin-2026-04-08-2026-04-08-3dc09012|devin-2026-04-08-2026-04-08-3dc09012]]'
@@ -62,6 +63,8 @@ type: change
 # Higher-Quality Wiki v2
 
 **Devin** · 2026-04-08 · [[Themes/agent-mode|Agent Mode]] · Launch · [Official source](https://docs.devin.ai/release-notes/2026) · from [[Releases/Devin/devin-2026-04-08-2026-04-08-3dc09012|Devin updates — 2026-04-08]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -98,7 +101,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

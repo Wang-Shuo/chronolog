@@ -5,10 +5,10 @@ description: 'Suno · 2025-09-22 · Music Generation: Introducing Hooks — a ne
   to bring your Suno songs to life through short-form music videos. Your creativity
   shouldn’t…'
 diffusion:
-  first_in_tracked: '[[Changes/Descript/2019-12-18-makes-it-easier-to-work-with-music-at-the-top-of-a-composition|Drag
-    pinned tracks into negative time -]]'
+  first_in_tracked: '[[Changes/Descript/2022-06-02-replace-script-track|Replace script
+    track]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 2105
+  lag_days: 1208
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 228c5ab1567b3a89ecc9b44bf764df4d773a9e33fd595dacb5373104e22985d6
+machine_hash: 24dae01cf1e7a5e21e692f834da4234fd92847bde1b70033a92d0b8df48b77fa
 product: suno
 product_name: Suno
 record:
@@ -71,12 +71,12 @@ record:
   title: Introducing Hooks!
   type: change
 related_changes:
+- '[[Changes/Suno/2025-06-03-stem-extraction-splits-your-track-into-up-to-12-clean-stems-vocals-drums-bass-an|Stem
+  Extraction : splits your track into up to 12 clean stems—vocals, drums, bass…]]'
 - '[[Changes/Suno/2025-06-03-extended-uploads-lets-you-bring-in-full-songs-up-to-8-mins-and-start-building-fr|Extended
   Uploads : lets you bring in full songs (up to 8 mins) and start building…]]'
 - '[[Changes/Suno/2025-06-03-song-editor-you-can-reorder-rewrite-and-remake-your-track-section-by-section-dir|Song
   Editor : you can reorder, rewrite, and remake your track section by section…]]'
-- '[[Changes/Superwhisper/2025-08-20-media-pause-super-mode-improvements|Media Pause
-  & Super Mode Improvements]]'
 source_release: '[[Releases/Suno/suno-2025-09-22-e-introducing-hooks-eea05f09|suno-2025-09-22-e-introducing-hooks-eea05f09]]'
 source_type: suno_changelog
 theme: music-generation
@@ -88,6 +88,8 @@ type: change
 # Introducing Hooks!
 
 **Suno** · 2025-09-22 · [[Themes/music-generation|Music Generation]] · Launch · [Official source](https://suno.com/release-notes/introducing-hooks) · from [[Releases/Suno/suno-2025-09-22-e-introducing-hooks-eea05f09|Introducing Hooks!]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -103,14 +105,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Music Generation
 
-- Earlier: 2025-08-20 · Superwhisper · [[Changes/Superwhisper/2025-08-20-media-pause-super-mode-improvements|Media Pause & Super Mode Improvements]]
+- Earlier: 2025-06-03 · Suno · [[Changes/Suno/2025-06-03-song-editor-you-can-reorder-rewrite-and-remake-your-track-section-by-section-dir|Song Editor : you can reorder, rewrite, and remake your track section by section…]]
 - Later: 2025-09-23 · Suno · [[Changes/Suno/2025-09-23-here-s-what-s-better|Here’s what’s better]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-12-18 · Descript · [[Changes/Descript/2019-12-18-makes-it-easier-to-work-with-music-at-the-top-of-a-composition|Drag pinned tracks into negative time -]]
+- Earliest classified record in the tracked set (unreviewed): 2022-06-02 · Descript · [[Changes/Descript/2022-06-02-replace-script-track|Replace script track]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

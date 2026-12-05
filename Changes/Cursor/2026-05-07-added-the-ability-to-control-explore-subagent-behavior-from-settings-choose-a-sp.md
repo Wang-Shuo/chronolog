@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: change
-machine_hash: 36c6f9047f0b95d288f947ea86dcd8ed345383bf3d6dcd02e449bd24032b4d80
+machine_hash: a7b1c0fe40327ef5f662046421d74cfb07dbd1e7f8cc58dc2ffb4720d698b7c9
 product: cursor
 product_name: Cursor
 record:
@@ -59,8 +59,8 @@ record:
   title: Added the ability to control Explore subagent behavior from settings
   type: change
 related_changes:
-- '[[Changes/Windsurf/2026-05-06-improved-reliability-of-devin-local-agent|Improved
-  reliability of Devin Local agent]]'
+- '[[Changes/Notion/2026-05-06-custom-agents-now-have-a-dedicated-place-in-your-library-use-the-custom-agent-di|Custom
+  Agents now have a dedicated place in your Library]]'
 - '[[Changes/Windsurf/2026-05-06-agent-command-center|Agent Command Center]]'
 - '[[Changes/Codex CLI/2026-05-07-5-agent-mode-changes-in-rust-v0-129-0|5 Agent Mode
   changes in rust-v0.129.0]]'
@@ -75,6 +75,8 @@ type: change
 # Added the ability to control Explore subagent behavior from settings
 
 **Cursor** · 2026-05-07 · [[Themes/agent-mode|Agent Mode]] · [Official source](https://cursor.com/changelog/05-07-26) · from [[Releases/Cursor/cursor-2026-05-07-3-3-https-cursor-com-changelog-05-07-26-9d8a16d3|PR Review, Build Plan in Parallel, and Split PRs]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -107,7 +109,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

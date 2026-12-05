@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: e9543ad680321f13ddd2fca36d0d06a21e3d2e10bcab0b9b74381c0f7f9a813a
+machine_hash: cd11dcc47935d5ede1ffde6f11698e8b4f8241c69b0f70d7a6f47b70487256c4
 product: descript
 product_name: Descript
 record:
@@ -59,6 +59,8 @@ type: change
 # Other editor updates
 
 **Descript** · 2025-08-21 · [[Themes/editor-experience|Editor Experience]] · Launch · [Official source](https://feedback.descript.com/changelog/release-roundupaugust-21st-2025) · from [[Releases/Descript/descript-2025-08-21-68a75596224eda4d1a13e97b-40f44a23|Release roundup—August 21st, 2025 ]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -84,7 +86,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

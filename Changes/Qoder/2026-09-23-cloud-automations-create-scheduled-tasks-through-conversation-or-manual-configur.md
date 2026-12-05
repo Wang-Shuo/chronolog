@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: ac927f137b78f15655f3f794c36dae3916721a12a58a287f669499f5ede61420
+machine_hash: 05951d670e78543a8b382b31a9a54aaa3705ab6c351b4971f204680ccea7da45
 product: qoder
 product_name: Qoder
 record:
@@ -61,6 +61,8 @@ type: change
 # **Cloud automations**: Create scheduled tasks through conversation or manual…
 
 **Qoder** · 2026-09-23 · [[Themes/automation-scheduling|Automation and Scheduling]] · [Official source](https://changelog.qoder.com/app#0.4.1) · from [[Releases/Qoder/qoder-2026-09-23-0-4-1-cd1ea33d|Qoder 0.4.1]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -89,7 +91,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-change-gain-with-volume-automation|Change gain, with volume automation]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-change-gain-with-volume-automation|Change gain, with volume automation]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

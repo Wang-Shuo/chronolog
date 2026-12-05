@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: bf610097ed43815d928604e2d2f31f0db1e887e9216cffa70f5286334b839252
+machine_hash: 3b9396f587d4b655c468514a469288b06745953477e8172b957eb11573037105
 product: devin
 product_name: Devin
 record:
@@ -62,6 +62,8 @@ type: change
 # Enterprise API Key Governance
 
 **Devin** · 2025-08-06 · [[Themes/enterprise-admin|Enterprise and Administration]] · Launch · [Official source](https://docs.devin.ai/release-notes/2025) · from [[Releases/Devin/devin-2025-08-06-2025-08-06-0a3b54f6|Devin updates — 2025-08-06]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -90,7 +92,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
+- Earliest classified record in the tracked set (unreviewed): 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

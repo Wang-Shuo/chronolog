@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: d567cd5f8d15c8aebfff9944c7d4a59228f8d548899935ac01ceaa30ee51eb4b
+machine_hash: 5dc286379cf2593071226c0fd31732833045e2daacf5c72ec17830a2cdae6298
 product: cursor
 product_name: Cursor
 record:
@@ -60,6 +60,8 @@ type: change
 # 2 Interface Experience changes in 0.48.x
 
 **Cursor** · 2025-03-23 · [[Themes/interface-experience|Interface Experience]] · Digest · [Official source](https://cursor.com/changelog/0-48-x) · from [[Releases/Cursor/cursor-2025-03-23-0-48-x-https-cursor-com-changelog-0-48-x-7b3e771b|Chat tabs, Custom modes & Faster indexing]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -102,7 +104,7 @@ Source: https://cursor.com/changelog/0-48-x
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

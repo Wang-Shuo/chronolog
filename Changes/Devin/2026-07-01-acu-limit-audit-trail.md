@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: ae2bee8a14cccc03c1fd87b6a6e4b2b527af363a868c412bdf7121091b122a4d
+machine_hash: 4a70d3a9aa7f79bb84275a780b7e221648d983276d55f0098b31cf0e5f625b18
 product: devin
 product_name: Devin
 record:
@@ -60,6 +60,8 @@ type: change
 # ACU Limit Audit Trail
 
 **Devin** · 2026-07-01 · [[Themes/enterprise-admin|Enterprise and Administration]] · Launch · [Official source](https://docs.devin.ai/release-notes/2026) · from [[Releases/Devin/devin-2026-07-01-2026-07-01-070e4e1f|Devin updates — 2026-07-01]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -99,7 +101,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
+- Earliest classified record in the tracked set (unreviewed): 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

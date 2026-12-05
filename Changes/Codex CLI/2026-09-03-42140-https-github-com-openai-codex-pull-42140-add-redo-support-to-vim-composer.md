@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 4468aa1d0f9010cfc08085a7e15ccb515e46a38adc392c60216485597948eb17
+machine_hash: b42f7890dbaaf279ef60f0daed3d8e6e2e95311e58335e9998a202cbd3b62a47
 product: codex-cli
 product_name: Codex CLI
 record:
@@ -47,11 +47,11 @@ record:
     Vim…'
   type: change
 related_changes:
-- '[[Changes/Codex CLI/2026-07-21-33201-branch-conversations-when-editing-earlier-tui-prompts-copyberry|♯33201
-  Branch conversations when editing earlier TUI prompts @copyberry]]'
 - '[[Changes/Replit/2026-07-31-a-rebuilt-usage-page|A rebuilt usage page]]'
 - '[[Changes/GitHub Copilot CLI/2026-08-10-a-failed-session-history-load-no-longer-leaves-the-timeline-permanently-empty-th|A
   failed session-history load no longer leaves the timeline permanently empty]]'
+- '[[Changes/Lovable/2026-08-24-contact-enterprise-support-from-your-project|Contact
+  Enterprise support from your project]]'
 source_release: '[[Releases/Codex CLI/codex-cli-2026-09-03-rust-v0-153-0-github-381669913-72d3437f|codex-cli-2026-09-03-rust-v0-153-0-github-381669913-72d3437f]]'
 source_type: github_releases
 theme: projects-workspaces
@@ -63,6 +63,8 @@ type: change
 # [#42140](https://github.com/openai/codex/pull/42140) Add redo support to Vim…
 
 **Codex CLI** · 2026-09-03 · [[Themes/projects-workspaces|Projects and Workspaces]] · [Official source](https://github.com/openai/codex/releases/tag/rust-v0.153.0) · from [[Releases/Codex CLI/codex-cli-2026-09-03-rust-v0-153-0-github-381669913-72d3437f|0.153.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -92,14 +94,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Projects and Workspaces
 
-- Earlier: 2026-08-10 · GitHub Copilot CLI · [[Changes/GitHub Copilot CLI/2026-08-10-a-failed-session-history-load-no-longer-leaves-the-timeline-permanently-empty-th|A failed session-history load no longer leaves the timeline permanently empty]]
+- Earlier: 2026-08-24 · Lovable · [[Changes/Lovable/2026-08-24-contact-enterprise-support-from-your-project|Contact Enterprise support from your project]]
 - Later: 2026-09-03 · OpenClaw · [[Changes/OpenClaw/2026-09-03-an-update-or-doctor-repair-now-does-more-to-preserve-the-setup-you-already-autho|An update or Doctor repair now does more to preserve the setup you already authored…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2022-12-15 · ChatGPT · [[Changes/ChatGPT/2022-12-15-conversation-history-you-ll-soon-be-able-to-view-past-conversations-with-chatgpt|Conversation history: You’ll soon be able to view past conversations with ChatGPT…]]
+- Earliest classified record in the tracked set (unreviewed): 2022-12-15 · ChatGPT · [[Changes/ChatGPT/2022-12-15-conversation-history-you-ll-soon-be-able-to-view-past-conversations-with-chatgpt|Conversation history: You’ll soon be able to view past conversations with ChatGPT…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

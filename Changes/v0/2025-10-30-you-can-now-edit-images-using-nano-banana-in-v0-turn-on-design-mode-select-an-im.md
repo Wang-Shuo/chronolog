@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 4b07584b9df88019e6055e83e0dc47c7c49bb7d3f156b878bdf8b8a5e0677ea2
+machine_hash: d7a86b381238cf1de650a7a2cfd3ebee5d27ed8d51d4ef833adead1ca20676a5
 product: v0
 product_name: v0
 record:
@@ -60,6 +60,8 @@ type: change
 # Image Editing with Nano Banana
 
 **v0** · 2025-10-30 · [[Themes/editor-experience|Editor Experience]] · [Official source](https://v0.app/changelog#2025-10-30-image-editing-nano-banana) · from [[Releases/v0/v0-2025-10-30-2025-10-30-image-editing-nano-banana-12982633|Image Editing with Nano Banana]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -82,7 +84,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 6e3cd169c63f31c86b93ff86cf7f03fee19934a47ddf49a95708b256d9372e8b
+machine_hash: 6fa6826296582c73042cda997cc496d06368e7d3db1ee4a50630af091fd8d2ff
 product: raycast
 product_name: Raycast
 record:
@@ -61,6 +61,8 @@ type: change
 # Application Uninstaller: Uninstalling big applications is now much faster and you…
 
 **Raycast** · 2024-01-24 · [[Themes/reliability-performance|Reliability and Performance]] · [Official source](https://www.raycast.com/changelog/macos-v1/1-66-0) · from [[Releases/Raycast/raycast-2024-01-24-macos-v1-1-66-0-dbc5b8c4|Raycast macos-v1 1.66.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -72,7 +74,7 @@ type: change
 <!-- chronolog:begin region="context" -->
 ## Also in this release
 
-- [[Changes/Raycast/2024-01-24-another-new-action-this-time-to-disable-commands-from-the-root-search-search-for|Another new action, this time to disable commands from the root search]] · Developer Workflow
+- [[Changes/Raycast/2024-01-24-another-new-action-this-time-to-disable-commands-from-the-root-search-search-for|Another new action, this time to disable commands from the root search]] · Interface Experience
 - [[Changes/Raycast/2024-01-24-5-other-changes-in-raycast-macos-v1-1-66-0|5 other changes in Raycast macos-v1 1.66.0]] · Other changes
 <!-- chronolog:end -->
 
@@ -86,7 +88,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

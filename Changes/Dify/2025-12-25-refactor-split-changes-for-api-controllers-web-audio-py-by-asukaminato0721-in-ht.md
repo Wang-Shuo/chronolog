@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: cafc85a677dfaa65be0438a60e258e36da7e95bec478e612edffbf134fb9a256
+machine_hash: b09c2a8489d20b713d5e90cd2c98fd4ed1bf49a6a6273b37e6fa079660ea96c8
 product: dify
 product_name: Dify
 record:
@@ -59,6 +59,8 @@ type: change
 # refactor: split changes for api/controllers/web/audio.py
 
 **Dify** · 2025-12-25 · [[Themes/voice|Voice and Audio]] · [Official source](https://github.com/langgenius/dify/releases/tag/1.11.2) · from [[Releases/Dify/dify-2025-12-25-1-11-2-github-272776889-1d40e2fa|v1.11.2]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -96,7 +98,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

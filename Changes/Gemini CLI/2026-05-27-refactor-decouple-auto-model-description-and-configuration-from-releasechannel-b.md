@@ -1,23 +1,23 @@
 ---
 card_id: gemini-cli-2026-05-27-bee581
 date: '2026-05-27'
-description: 'Gemini CLI · 2026-05-27 · Model Support: refactor: decouple auto model
-  description and configuration from releaseChannel by @danielweis in…'
+description: 'Gemini CLI · 2026-05-27 · Developer Workflow: refactor: decouple auto
+  model description and configuration from releaseChannel by @danielweis in…'
 diffusion:
-  first_in_tracked: '[[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We
-    made more improvements to the ChatGPT model!]]'
+  first_in_tracked: '[[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter
+    Colors]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 1234
+  lag_days: 2815
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
-  theme: model-support
+  theme: developer-workflow
   tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: fffe6b04888b7a08a7379a8e721af17fa6121d6167206fe2eccfddb352136070
+machine_hash: d66464e279f7faf2287c5a1949eb01267adcbd8db9bc2dac6e3f7b4b3059c59d
 product: gemini-cli
 product_name: Gemini CLI
 record:
@@ -40,19 +40,27 @@ record:
   slug: refactor-decouple-auto-model-description-and-configuration-from-releasechannel-b
   source_release: gemini-cli-2026-05-27-v0-44-0-github-330514896-d104c1be
   source_type: github_releases
-  theme: model-support
+  theme: developer-workflow
+  theme_resolution: evidence-bound-semantic-review-v1
+  theme_review:
+    rationale: An internal model configuration refactor does not establish a change
+      to model support.
+    reviewed_on: '2026-11-10'
+    reviewer: Codex · archived-evidence semantic review
+    source_sha256: adf4d646c82b0961dc0ecd0316f2292d3643668dd8d4e4758545f8e4e6a75b9d
+    theme: developer-workflow
   title: 'refactor: decouple auto model description and configuration from releaseChannel'
   type: change
 related_changes:
-- '[[Changes/Kimi Code/2026-05-26-3-model-support-changes-in-kimi-code-0-2-0|3 Model
-  Support changes in Kimi Code 0.2.0]]'
-- '[[Changes/Kimi Code/2026-05-26-2-model-support-changes-in-kimi-code-0-3-0|2 Model
-  Support changes in Kimi Code 0.3.0]]'
-- '[[Changes/Claude Code/2026-05-27-2-model-support-changes-in-v2-1-152|2 Model Support
-  changes in v2.1.152]]'
+- '[[Changes/Claude Code/2026-05-27-2-developer-workflow-changes-in-v2-1-152|2 Developer
+  Workflow changes in v2.1.152]]'
+- '[[Changes/Claude Code/2026-05-27-added-reload-skills-command-to-re-scan-skill-directories-without-restarting-the|Added
+  /reload-skills command to re-scan skill directories without restarting the session]]'
+- '[[Changes/Gemini CLI/2026-05-27-feat-core-expose-rag-snippets-to-local-log-file-for-debugging-by-spencer426-in-h|feat(core):
+  expose RAG snippets to local log file for debugging]]'
 source_release: '[[Releases/Gemini CLI/gemini-cli-2026-05-27-v0-44-0-github-330514896-d104c1be|gemini-cli-2026-05-27-v0-44-0-github-330514896-d104c1be]]'
 source_type: github_releases
-theme: model-support
+theme: developer-workflow
 title: 'refactor: decouple auto model description and configuration from releaseChannel'
 type: change
 ---
@@ -60,7 +68,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # refactor: decouple auto model description and configuration from releaseChannel
 
-**Gemini CLI** · 2026-05-27 · [[Themes/model-support|Model Support]] · [Official source](https://github.com/google-gemini/gemini-cli/releases/tag/v0.44.0) · from [[Releases/Gemini CLI/gemini-cli-2026-05-27-v0-44-0-github-330514896-d104c1be|Release v0.44.0]]
+**Gemini CLI** · 2026-05-27 · [[Themes/developer-workflow|Developer Workflow]] · [Official source](https://github.com/google-gemini/gemini-cli/releases/tag/v0.44.0) · from [[Releases/Gemini CLI/gemini-cli-2026-05-27-v0-44-0-github-330514896-d104c1be|Release v0.44.0]]
+
+Theme classification reviewed: 2026-11-10 · Codex · archived-evidence semantic review. This is not a capability launch-date review.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -82,16 +92,16 @@ type: change
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Model Support
+## Nearby in Developer Workflow
 
-- Earlier: 2026-05-27 · Claude Code · [[Changes/Claude Code/2026-05-27-2-model-support-changes-in-v2-1-152|2 Model Support changes in v2.1.152]]
-- Later: 2026-05-27 · Kimi Code · [[Changes/Kimi Code/2026-05-27-use-one-retry-classification-for-transient-llm-failures-across-regular-turns-and|Use one retry classification for transient LLM failures across regular turns…]]
+- Earlier: 2026-05-27 · Claude Code · [[Changes/Claude Code/2026-05-27-added-reload-skills-command-to-re-scan-skill-directories-without-restarting-the|Added /reload-skills command to re-scan skill directories without restarting the session]]
+- Later: 2026-05-27 · Kimi Code · [[Changes/Kimi Code/2026-05-27-3-developer-workflow-changes-in-kimi-code-0-4-0|3 Developer Workflow changes in Kimi Code 0.4.0]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

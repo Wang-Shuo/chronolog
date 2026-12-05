@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: dc0f0fddbba00c3f004a36f457d854fdcd9b5f5cf144c9964d44419080bd2203
+machine_hash: 3d106203647dd3ce6b7ba5c5875f2d9beb3509b865baa355adbb42474c810d34
 product: superwhisper
 product_name: Superwhisper
 record:
@@ -58,6 +58,8 @@ type: change
 # Make Claude 3 Haiku available to Superwhisper Pro users
 
 **Superwhisper** · 2024-04-02 · [[Themes/model-support|Model Support]] · [Official source](https://superwhisper.com/changelog?platform=macos) · from [[Releases/Superwhisper/superwhisper-2024-04-02-macos-1-32-0-05be09a4|Superwhisper macOS 1.32.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -83,7 +85,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

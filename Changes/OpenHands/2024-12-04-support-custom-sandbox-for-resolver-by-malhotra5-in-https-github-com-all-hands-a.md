@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 1603bb1e935f5d0c0982b139ca71611c4fa26016742fa50dd1b1a11acd04289a
+machine_hash: 724233b536ca1f4cf391ceba0430cd26fe25338872830ae476e99640c602da05
 product: openhands
 product_name: OpenHands
 record:
@@ -62,6 +62,8 @@ type: change
 # Support custom sandbox for resolver
 
 **OpenHands** · 2024-12-04 · [[Themes/safety-privacy|Safety and Privacy]] · [Official source](https://github.com/OpenHands/OpenHands/releases/tag/0.15.0) · from [[Releases/OpenHands/openhands-2024-12-04-0-15-0-github-188969871-7d218625|0.15.0 - 2025-12-04]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,7 +89,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

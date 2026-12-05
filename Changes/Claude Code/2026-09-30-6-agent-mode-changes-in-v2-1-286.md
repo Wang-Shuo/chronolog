@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: d9c177cdecca4830386e924a0423170b9025a457dff2a040b7172b62533ce3ab
+machine_hash: 82bd4dbe7f3625dbb6f4fc321cc0a78159790060541fdee606d4a8787a03a08c
 product: claude-code
 product_name: Claude Code
 record:
@@ -60,10 +60,10 @@ record:
   title: 6 Agent Mode changes in v2.1.286
   type: change
 related_changes:
+- '[[Changes/Google Antigravity/2026-09-28-2-agent-mode-changes-in-hub-v2-18-1-manage-install-plugins|2
+  Agent Mode changes in HUB v2.18.1 — Manage & Install plugins…]]'
 - '[[Changes/ChatGPT/2026-09-29-we-re-introducing-dots-always-on-agents-in-chatgpt-that-can-take-on-ongoing-work-24bef5|ChatGPT
   introduces dots]]'
-- '[[Changes/Claude Code/2026-09-29-2-agent-mode-changes-in-v2-1-285|2 Agent Mode
-  changes in v2.1.285]]'
 - '[[Changes/Codex CLI/2026-09-29-48190-bound-agent-message-board-sse-frames-before-parsing-jif-oai|♯48190
   Bound agent message board SSE frames before parsing @jif-oai]]'
 source_release: '[[Releases/Claude Code/claude-code-2026-09-30-v2-1-286-github-400266224-9fb31eb7|claude-code-2026-09-30-v2-1-286-github-400266224-9fb31eb7]]'
@@ -77,6 +77,8 @@ type: change
 # 6 Agent Mode changes in v2.1.286
 
 **Claude Code** · 2026-09-30 · [[Themes/agent-mode|Agent Mode]] · Digest · [Official source](https://github.com/anthropics/claude-code/releases/tag/v2.1.286) · from [[Releases/Claude Code/claude-code-2026-09-30-v2-1-286-github-400266224-9fb31eb7|v2.1.286]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -120,7 +122,7 @@ Source: https://github.com/anthropics/claude-code/releases/tag/v2.1.286
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

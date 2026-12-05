@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: b0ac2286e0aa00fb2f9f5994de5f75a33ecbbec2f7befa1244a31a3999b7519d
+machine_hash: fb56fb06ac7a969101cbd221c05460f090ab049a6ed5411ed88e9f2393c6821e
 product: cursor
 product_name: Cursor
 record:
@@ -70,6 +70,8 @@ type: change
 # We've transitioned to building Cursor on top of a fork of VSCodium, moving away…
 
 **Cursor** · 2023-04-06 · [[Themes/editor-experience|Editor Experience]] · [Official source](https://cursor.com/changelog/0-2-0) · from [[Releases/Cursor/cursor-2023-04-06-0-2-0-https-cursor-com-changelog-0-2-0-2dbfe24a|Introducing Cursor 0.2.0! (2023-04-06)]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -101,7 +103,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

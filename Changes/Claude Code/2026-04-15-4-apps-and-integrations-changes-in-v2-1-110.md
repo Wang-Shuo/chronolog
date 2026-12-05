@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: f389f521cdf2bc05e1ae5b27bf58a043eeaacdef3cf637498b44c12d87613b77
+machine_hash: 4dda0709428701a7f41e4757504d903648e6eb02e90ba1b15cb5ba8d222024de
 product: claude-code
 product_name: Claude Code
 record:
@@ -69,6 +69,8 @@ type: change
 # 4 Apps and Integrations changes in v2.1.110
 
 **Claude Code** · 2026-04-15 · [[Themes/apps-integrations|Apps and Integrations]] · Digest · [Official source](https://github.com/anthropics/claude-code/releases/tag/v2.1.110) · from [[Releases/Claude Code/claude-code-2026-04-15-v2-1-110-github-309583669-83ce1e59|v2.1.110]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -108,7 +110,7 @@ Source: https://github.com/anthropics/claude-code/releases/tag/v2.1.110
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

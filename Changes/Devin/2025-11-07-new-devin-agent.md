@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: launch
-machine_hash: a3978bd2533f2afaba48e5da5ec5aee29c6eef32102d6ba6b6fac5b1413277d0
+machine_hash: 20c43fceb162076cd9d3f7feeba8c9a3a060abc909a0033d8d40f3d23a9adbad
 product: devin
 product_name: Devin
 record:
@@ -62,6 +62,8 @@ type: change
 # New Devin Agent
 
 **Devin** · 2025-11-07 · [[Themes/agent-mode|Agent Mode]] · Launch · [Official source](https://docs.devin.ai/release-notes/2025) · from [[Releases/Devin/devin-2025-11-07-2025-11-07-67163a16|Devin updates — 2025-11-07]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -95,7 +97,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: fix
-machine_hash: b076f59dbc57cdc5fe3a4ac5e561625f9e921a91e1b3126231cae338d12e6b6e
+machine_hash: 13d7f796a5a3203cf377500270d2403928b386d85507dfc45a944766ad7b3045
 product: google-antigravity
 product_name: Google Antigravity
 record:
@@ -65,6 +65,8 @@ type: change
 # Fixed an issue where permission settings accumulated duplicate entries, which made…
 
 **Google Antigravity** · 2026-09-18 · [[Themes/safety-privacy|Safety and Privacy]] · Fix · [Official source](https://antigravity.google/releases?tab=hub&version=2.15.0) · from [[Releases/Google Antigravity/google-antigravity-2026-09-18-rel-hub-2-15-0-48b37e09|HUB v2.15.0 — Custom agent controls and keyboard navigation]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -94,7 +96,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

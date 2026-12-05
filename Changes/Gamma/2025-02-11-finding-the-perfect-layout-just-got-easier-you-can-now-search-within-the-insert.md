@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 23eb4a5b61ccc0188dde71935cf7fb591b4ebb617e7cb335bb89c847cf4bdb56
+machine_hash: dd41589e144910208bd684ccbea9e699ca3f2c011d26e3183e1f6446c3abb9bf
 product: gamma
 product_name: Gamma
 record:
@@ -61,11 +61,10 @@ record:
   title: Search in the Insert Menu!
   type: change
 related_changes:
-- '[[Changes/Dify/2025-02-07-2-reliability-and-performance-changes-in-0-15-3|2 Reliability
-  and Performance changes in 0.15.3]]'
 - '[[Changes/Lovable/2025-02-07-from-python-to-go-https-lovable-dev-blog-from-python-to-go-for-stability-respons|From
   Python to Go((source link) for stability…]]'
 - '[[Changes/Replit/2025-02-07-improved-database-viewer|Improved database viewer]]'
+- '[[Changes/Replit/2025-02-07-replit-mobile|Replit Mobile]]'
 source_release: '[[Releases/Gamma/gamma-2025-02-11-67abca08ddac24835b44bd16-1343e4fd|gamma-2025-02-11-67abca08ddac24835b44bd16-1343e4fd]]'
 source_type: gamma_changelog
 theme: reliability-performance
@@ -77,6 +76,8 @@ type: change
 # Search in the Insert Menu!
 
 **Gamma** · 2025-02-11 · [[Themes/reliability-performance|Reliability and Performance]] · [Official source](https://ideas.gamma.app/changelog/search-in-the-insert-menu) · from [[Releases/Gamma/gamma-2025-02-11-67abca08ddac24835b44bd16-1343e4fd|Search in the Insert Menu! ]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -92,14 +93,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Reliability and Performance
 
-- Earlier: 2025-02-07 · Replit · [[Changes/Replit/2025-02-07-improved-database-viewer|Improved database viewer]]
+- Earlier: 2025-02-07 · Replit · [[Changes/Replit/2025-02-07-replit-mobile|Replit Mobile]]
 - Later: 2025-02-13 · Open WebUI · [[Changes/Open WebUI/2025-02-13-connection-settings-stability-addressed-connection-settings-issues-that-were-cau|🔑 Connection Settings Stability]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 76d190a0b5bc7c33143ee0b89a4e82579caab4a8fc64c5bb602c34cae299716d
+machine_hash: 94a7d5ef1fdf39ee164328833fd90b41e572dfcc6b151466c9230817a1512f32
 product: notion
 product_name: Notion
 record:
@@ -66,6 +66,8 @@ type: change
 # Underline formatting 📏 The formatting menu has a new addition: underline!
 
 **Notion** · 2020-06-23 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://www.notion.com/releases/2020-06-23) · from [[Releases/Notion/notion-2020-06-23-https-www-notion-com-releases-2020-06-23-ebb9e82f|Underline]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -92,7 +94,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

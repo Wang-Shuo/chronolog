@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: e8df62c2c730cb5239d479eac9c93a39e71fb95b0b2e0d0842e513181034582a
+machine_hash: 10811e7c16e6a4d77c47b5078017652fa1be588af29b29c3ceea12c699ea2fc7
 product: codex-cli
 product_name: Codex CLI
 record:
@@ -42,12 +42,12 @@ record:
   title: '#34643 Migrate login HTTP construction to `HttpClient` @copyberry'
   type: change
 related_changes:
-- '[[Changes/Google Antigravity/2026-07-28-improved-authentication-error-messages-to-show-the-specific-failure-reason|Improved
-  authentication error messages to show the specific failure reason]]'
-- '[[Changes/OpenCode/2026-07-28-improved-compatibility-with-newer-mcp-servers-and-oauth-flows|Improved
-  compatibility with newer MCP servers and OAuth flows]]'
 - '[[Changes/OpenCode/2026-07-28-core-honors-configured-mcp-oauth-callback-ports-in-mcp-debug|Core
   Honors configured MCP OAuth callback ports in mcp debug]]'
+- '[[Changes/ChatGPT/2026-07-29-we-re-beginning-to-roll-out-sign-in-with-chatgpt-across-select-plugins-and-partn|Sign
+  in with ChatGPT]]'
+- '[[Changes/ChatGPT/2026-07-29-research-rarely-happens-alone-chatgpt-for-academic-researchers-gives-faculty-and|ChatGPT
+  for Academic Researchers]]'
 source_release: '[[Releases/Codex CLI/codex-cli-2026-07-29-rust-v0-146-0-github-361463950-6d491983|codex-cli-2026-07-29-rust-v0-146-0-github-361463950-6d491983]]'
 source_type: github_releases
 theme: account-access
@@ -59,6 +59,8 @@ type: change
 # #34643 Migrate login HTTP construction to `HttpClient` @copyberry
 
 **Codex CLI** · 2026-07-29 · [[Themes/account-access|Account and Access]] · [Official source](https://github.com/openai/codex/releases/tag/rust-v0.146.0) · from [[Releases/Codex CLI/codex-cli-2026-07-29-rust-v0-146-0-github-361463950-6d491983|0.146.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -80,25 +82,25 @@ type: change
 - [[Changes/Codex CLI/2026-07-29-35530-track-model-and-personality-in-world-state-copyberry|♯35530 Track model and personality in world state @copyberry]] · Memory and Personalization
 - [[Changes/Codex CLI/2026-07-29-8-interface-experience-changes-in-rust-v0-146-0|8 Interface Experience changes in rust-v0.146.0]] · Interface Experience
 - [[Changes/Codex CLI/2026-07-29-12-developer-workflow-changes-in-rust-v0-146-0|12 Developer Workflow changes in rust-v0.146.0]] · Developer Workflow
-- [[Changes/Codex CLI/2026-07-29-11-agent-mode-changes-in-rust-v0-146-0|11 Agent Mode changes in rust-v0.146.0]] · Agent Mode
 - [[Changes/Codex CLI/2026-07-29-3-editor-experience-changes-in-rust-v0-146-0|3 Editor Experience changes in rust-v0.146.0]] · Editor Experience
 - [[Changes/Codex CLI/2026-07-29-6-safety-and-privacy-changes-in-rust-v0-146-0|6 Safety and Privacy changes in rust-v0.146.0]] · Safety and Privacy
 - [[Changes/Codex CLI/2026-07-29-2-enterprise-and-administration-changes-in-rust-v0-146-0|2 Enterprise and Administration changes in rust-v0.146.0]] · Enterprise and Administration
 - [[Changes/Codex CLI/2026-07-29-2-files-and-data-changes-in-rust-v0-146-0|2 Files and Data changes in rust-v0.146.0]] · Files and Data
 - [[Changes/Codex CLI/2026-07-29-129-other-changes-in-rust-v0-146-0|129 other changes in rust-v0.146.0]] · Other changes
+- [[Changes/Codex CLI/2026-07-29-11-agent-mode-changes-in-rust-v0-146-0|11 other changes in rust-v0.146.0]] · Other changes
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Account and Access
 
-- Earlier: 2026-07-28 · OpenCode · [[Changes/OpenCode/2026-07-28-core-honors-configured-mcp-oauth-callback-ports-in-mcp-debug|Core Honors configured MCP OAuth callback ports in mcp debug]]
+- Earlier: 2026-07-29 · ChatGPT · [[Changes/ChatGPT/2026-07-29-research-rarely-happens-alone-chatgpt-for-academic-researchers-gives-faculty-and|ChatGPT for Academic Researchers]]
 - Later: 2026-07-30 · GitHub Copilot CLI · [[Changes/GitHub Copilot CLI/2026-07-30-add-a-browser-based-web-oauth-login-flow-now-the-default-for-copilot-login-on-lo|Add a browser-based (web) OAuth login flow, now the default for copilot login…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

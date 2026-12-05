@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 15bbe8caa5f787d530c66ccdf7a79e504662538e420635eea9814b7172300f93
+machine_hash: fa3e1cefc2398641b18f230606c816aa81b6aaa2748a5866548017f291770dea
 product: aider
 product_name: Aider
 record:
@@ -60,6 +60,8 @@ type: change
 # Resolved permission issues when using `docker run --user xxx`
 
 **Aider** · 2024-07-31 · [[Themes/safety-privacy|Safety and Privacy]] · [Official source](https://github.com/Aider-AI/aider/releases/tag/v0.47.0) · from [[Releases/Aider/aider-2024-07-31-v0-47-0-github-168059187-28da6242|Aider v0.47.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -89,7 +91,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

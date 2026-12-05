@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: launch
-machine_hash: 37f2dd2afed0b7f9b31eb793be2e5f63feb8dbf67ec44f219fa5c65669892da7
+machine_hash: f8630dc7617e26a28afd101d9167164ae2524c8a70e686fe9544c0e9a4ebe6cb
 product: manus
 product_name: Manus
 record:
@@ -65,6 +65,8 @@ type: change
 # Introducing Manus FREE Chat Mode!
 
 **Manus** · 2025-06-11 · [[Themes/agent-mode|Agent Mode]] · Launch · [Official source](https://www.manus.im/updates) · from [[Releases/Manus/manus-2025-06-11-zxydx6e6op76tfbaijpiyz-a2779a54|Introducing Manus FREE Chat Mode!]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,7 +89,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

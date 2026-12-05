@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: eac1cc7a4d28e28d783ac4e1b15e9358dc6ed63b634c0d9b1e5d5e2d0e463f17
+machine_hash: 7556fa03da4c0c0f05058a37c08ddb98fc5907876d2fca13dc1be11e5bf8d316
 product: codex-cli
 product_name: Codex CLI
 record:
@@ -40,11 +40,11 @@ record:
   title: Use shared network gating helper in chat completion tests (#6461) — @aibrahim
   type: change
 related_changes:
+- '[[Changes/Dify/2025-11-13-refactor-web-reuse-the-same-edit-custom-collection-modal-component-and-fix-the-p|refactor(web):
+  reuse the same edit-custom-collection-modal component, and fix…]]'
 - '[[Changes/Windsurf/2025-11-13-shortcuts|Shortcuts]]'
 - '[[Changes/Gemini CLI/2025-11-14-add-expected-replacements-to-smart-edit-tool-by-scidomino-in-https-github-com-go|Add
   expected_replacements to smart-edit tool]]'
-- '[[Changes/Notion/2025-11-17-create-a-two-way-sync-with-notion-calendar-and-your-databases-now-you-can-edit-t|Create
-  a two-way sync with Notion Calendar and your databases!]]'
 source_release: '[[Releases/Codex CLI/codex-cli-2025-11-19-rust-v0-59-0-github-263735550-757042e7|codex-cli-2025-11-19-rust-v0-59-0-github-263735550-757042e7]]'
 source_type: github_releases
 theme: editor-experience
@@ -56,6 +56,8 @@ type: change
 # Use shared network gating helper in chat completion tests (#6461) — @aibrahim
 
 **Codex CLI** · 2025-11-19 · [[Themes/editor-experience|Editor Experience]] · [Official source](https://github.com/openai/codex/releases/tag/rust-v0.59.0) · from [[Releases/Codex CLI/codex-cli-2025-11-19-rust-v0-59-0-github-263735550-757042e7|0.59.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -85,14 +87,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Editor Experience
 
-- Earlier: 2025-11-17 · Notion · [[Changes/Notion/2025-11-17-create-a-two-way-sync-with-notion-calendar-and-your-databases-now-you-can-edit-t|Create a two-way sync with Notion Calendar and your databases!]]
+- Earlier: 2025-11-14 · Gemini CLI · [[Changes/Gemini CLI/2025-11-14-add-expected-replacements-to-smart-edit-tool-by-scidomino-in-https-github-com-go|Add expected_replacements to smart-edit tool]]
 - Later: 2025-11-20 · Midjourney · [[Changes/Midjourney/2025-11-20-the-hide-filter-has-changed-to-trash-now-when-you-trash-a-creation-it-won-t-be-v|The “Hide” filter has changed to “Trash”]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

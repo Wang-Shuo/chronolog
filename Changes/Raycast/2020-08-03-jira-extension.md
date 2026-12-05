@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 72ab17250af1f8141cf13178979495e7db9afc77436e73bbaf1a5d85cbf805be
+machine_hash: ad647f0884caa743a6cc810f4da13cea7afe86ab6f1fc10d06d547888312bc6b
 product: raycast
 product_name: Raycast
 record:
@@ -68,6 +68,8 @@ type: change
 # Jira Extension
 
 **Raycast** · 2020-08-03 · [[Themes/reliability-performance|Reliability and Performance]] · Launch · [Official source](https://www.raycast.com/changelog/macos-v1/0-22-6) · from [[Releases/Raycast/raycast-2020-08-03-macos-v1-0-22-6-8a8fc10c|Raycast macos-v1 0.22.6]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -83,8 +85,8 @@ type: change
 - [[Changes/Raycast/2020-08-03-preferences|Preferences]] · Interface Experience
 - [[Changes/Raycast/2020-08-03-new-store-your-email-address-in-the-send-feedback-command-less-typing-for-you-mo|New: Store your email address in the Send Feedback command]] · Developer Workflow
 - [[Changes/Raycast/2020-08-03-clipboard-history|Clipboard History]] · Developer Workflow
-- [[Changes/Raycast/2020-08-03-new-the-update-flow-got-nicely-integrated-in-raycast-new-updates-show-up-on-the|New: The update flow got nicely integrated in Raycast]] · Developer Workflow
-- [[Changes/Raycast/2020-08-03-improvement-better-performance-and-indexing-of-the-root-search-including-a-smart|Improvement: Better performance and indexing of the root search, including a smarter…]] · Reliability and Performance
+- [[Changes/Raycast/2020-08-03-new-the-update-flow-got-nicely-integrated-in-raycast-new-updates-show-up-on-the|New: The update flow got nicely integrated in Raycast]] · Interface Experience
+- [[Changes/Raycast/2020-08-03-improvement-better-performance-and-indexing-of-the-root-search-including-a-smart|Improvement: Better performance and indexing of the root search, including a smarter…]] · Interface Experience
 - [[Changes/Raycast/2020-08-03-it-s-about-time-for-a-new-version-of-raycast-we-ve-rebuilt-the-app-to-make-it-fa|It’s about time for a new version of Raycast]] · Reliability and Performance
 - [[Changes/Raycast/2020-08-03-file-search|File Search]] · Reliability and Performance
 - [[Changes/Raycast/2020-08-03-powerful-calculator|Powerful Calculator]] · Pricing Model
@@ -102,7 +104,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

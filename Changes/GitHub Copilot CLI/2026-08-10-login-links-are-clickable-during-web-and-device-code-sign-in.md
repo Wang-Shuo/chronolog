@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 938f7de48d0544c2da9c564ec223bb0a43ce182a26fe9092b03d2c263ba5f5af
+machine_hash: 634b0cf9784c0433025a6d6e0c3195e7ca3663402f653ee49028a8ea27d992bc
 product: github-copilot-cli
 product_name: GitHub Copilot CLI
 record:
@@ -58,6 +58,8 @@ type: change
 # Login links are clickable during web and device-code sign-in
 
 **GitHub Copilot CLI** · 2026-08-10 · [[Themes/account-access|Account and Access]] · [Official source](https://github.com/github/copilot-cli/releases/tag/v1.0.79) · from [[Releases/GitHub Copilot CLI/github-copilot-cli-2026-08-10-v1-0-79-github-368051224-d4fdfd9a|1.0.79]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,13 +89,13 @@ type: change
 ## Nearby in Account and Access
 
 - Earlier: 2026-08-09 · Cline · [[Changes/Cline/2026-08-09-2-account-and-access-changes-in-v4-1-7|2 Account and Access changes in v4.1.7]]
-- Later: 2026-08-12 · Claude Code · [[Changes/Claude Code/2026-08-12-updated-login-to-repeat-the-claude-code-oauth-token-override-warning-after-a-suc|Updated /login to repeat the CLAUDE_CODE_OAUTH_TOKEN override warning after…]]
+- Later: 2026-08-10 · Lovable · [[Changes/Lovable/2026-08-10-agent-integrations-for-workspace-published-apps|Agent integrations for workspace-published apps]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

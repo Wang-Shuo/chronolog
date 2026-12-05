@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: pricing
-machine_hash: 01bf469e4f149fa72f3fd6f660b052c0c20ba41fa7a24f0c0c320a705a894000
+machine_hash: 3c764e833f7e9fe9b5cb1c59d3534aa8864a10eb7e9e24c5102b8dbd61af54d1
 product: lovable
 product_name: Lovable
 record:
@@ -67,6 +67,8 @@ type: change
 # Ask Lovable about your plan and subscription
 
 **Lovable** · 2026-08-21 · [[Themes/pricing-model|Pricing Model]] · Pricing · [Official source](https://docs.lovable.dev/changelog) · from [[Releases/Lovable/lovable-2026-08-21-2026-08-21-07917b7e|Lovable updates — 2026-08-21]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -92,7 +94,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

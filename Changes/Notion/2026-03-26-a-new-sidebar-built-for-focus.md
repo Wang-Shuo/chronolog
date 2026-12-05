@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: launch
-machine_hash: ac7a042b82bc2eb38cd4d0bd42e29d4fd2d5c41d8c9b253733712e7291c61309
+machine_hash: fff2734435c57a1929c911fff002da9a3f48a615b7cd74ca575f53e6d3ae2c3e
 product: notion
 product_name: Notion
 record:
@@ -68,6 +68,8 @@ type: change
 # A new sidebar, built for focus
 
 **Notion** · 2026-03-26 · [[Themes/interface-experience|Interface Experience]] · Launch · [Official source](https://www.notion.com/releases/2026-03-26) · from [[Releases/Notion/notion-2026-03-26-https-www-notion-com-releases-2026-03-26-2057dcb3|Notion 3.4, part 1]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -98,7 +100,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

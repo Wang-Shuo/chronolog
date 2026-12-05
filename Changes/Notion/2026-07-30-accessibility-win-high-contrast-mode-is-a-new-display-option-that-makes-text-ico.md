@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: efc4e5d5fc54bb9072acd994298efe3841f7ec87248203d891cd48f492a55de2
+machine_hash: 51fece3df511ad90ee5eff47081ac4f2aed2e72109cb52c8bdb3e873587c953f
 product: notion
 product_name: Notion
 record:
@@ -62,6 +62,8 @@ type: change
 # Accessibility win!
 
 **Notion** · 2026-07-30 · [[Themes/accessibility-localization|Accessibility and Localization]] · [Official source](https://www.notion.com/releases/2026-07-30) · from [[Releases/Notion/notion-2026-07-30-https-www-notion-com-releases-2026-07-30-f65bd89c|High contrast mode]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,7 +88,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-11-19 · Raycast · [[Changes/Raycast/2020-11-19-improved-searching-for-localized-application-and-preference-names|Improved searching for localized application and preference names]]
+- Earliest classified record in the tracked set (unreviewed): 2020-11-19 · Raycast · [[Changes/Raycast/2020-11-19-improved-searching-for-localized-application-and-preference-names|Improved searching for localized application and preference names]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

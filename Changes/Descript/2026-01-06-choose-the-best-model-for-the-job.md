@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 290f81180eb79f32fe9b39d2ead4287d8d0a0263940fd5d3f7fe83a010d86d65
+machine_hash: 698e09f0e3c06dff08493e477683efc71fbe9564b8d9f4012c140f692f92d5b3
 product: descript
 product_name: Descript
 record:
@@ -86,6 +86,8 @@ type: change
 # Choose the best model for the job
 
 **Descript** · 2026-01-06 · [[Themes/model-support|Model Support]] · Launch · [Official source](https://feedback.descript.com/changelog/announcingunderlord-v2) · from [[Releases/Descript/descript-2026-01-06-695d8c261791e8a1ac173e7a-d8a269af|Announcing—Underlord v2]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -121,7 +123,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

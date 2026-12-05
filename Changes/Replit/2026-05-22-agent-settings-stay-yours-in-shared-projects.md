@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: launch
-machine_hash: 325183194f0c233598c708c5c0036a7d0defb9fb33382938469a05de9a64f7f0
+machine_hash: 995032e74efc9d94b096b892046593712c0bf3b1ce4280963e6031b51c8a3333
 product: replit
 product_name: Replit
 record:
@@ -69,6 +69,8 @@ type: change
 # Agent settings stay yours in shared projects
 
 **Replit** · 2026-05-22 · [[Themes/agent-mode|Agent Mode]] · Launch · [Official source](https://docs.replit.com/updates/2026/05/22/changelog) · from [[Releases/Replit/replit-2026-05-22-2026-05-22-243c68d8|Replit updates — 2026-05-22]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -84,7 +86,6 @@ type: change
 - [[Changes/Replit/2026-05-22-layout-controls-in-the-visual-editor|Layout controls in the Visual Editor]] · Editor Experience
 - [[Changes/Replit/2026-05-22-integrations|Integrations]] · Apps and Integrations
 - [[Changes/Replit/2026-05-22-cleaner-task-settings-dropdown|Cleaner task settings dropdown]] · Automation and Scheduling
-- [[Changes/Replit/2026-05-22-agent|Agent]] · Agent Mode
 - [[Changes/Replit/2026-05-22-two-new-connectors-quiver-ai-and-browserbase|Two new connectors: Quiver AI and Browserbase]] · Apps and Integrations
 <!-- chronolog:end -->
 
@@ -98,7 +99,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

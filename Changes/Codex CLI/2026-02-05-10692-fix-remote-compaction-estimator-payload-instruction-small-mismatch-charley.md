@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 3b5f2a0e4dedc74174a716f630996a28d5988c0121a810af5f23ce78eb16da17
+machine_hash: 921bc30e7707b51bb9e2f7e87b88193ef430d794baea04a65b976c666bc4e482
 product: codex-cli
 product_name: Codex CLI
 record:
@@ -62,6 +62,8 @@ type: change
 # #10692 Fix remote compaction estimator/payload instruction small mismatch @charley-oai
 
 **Codex CLI** · 2026-02-05 · [[Themes/context-window|Context Window]] · [Official source](https://github.com/openai/codex/releases/tag/rust-v0.98.0) · from [[Releases/Codex CLI/codex-cli-2026-02-05-rust-v0-98-0-github-283440153-81972c92|0.98.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -92,7 +94,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

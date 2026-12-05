@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: a8f789030dff08c3a42968634014c4105fa9173ce531ee426da9b388cb4f070a
+machine_hash: 8e4ca17a79144d78144d83db943e53d3d1d553ff1fc8cbf8b42f37a053d2138e
 product: opencode
 product_name: OpenCode
 record:
@@ -57,6 +57,8 @@ type: change
 # Add a dedicated system prompt for Kimi models
 
 **OpenCode** · 2026-03-31 · [[Themes/model-support|Model Support]] · Launch · [Official source](https://opencode.ai/changelog/v1.3.12) · from [[Releases/OpenCode/opencode-2026-03-31-v1-3-12-78f2220b|v1.3.12 + 2]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -84,7 +86,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

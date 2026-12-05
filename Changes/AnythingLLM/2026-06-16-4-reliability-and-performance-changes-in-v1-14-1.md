@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 70c298752a0b7018144c1ff19c493f3aae3c7afad540590e57d6a0f8246171fe
+machine_hash: 3ae5178f4fe730fdbff7cf28a1f3eb7b27290cb546d20c0289448b972bf38468
 product: anythingllm
 product_name: AnythingLLM
 record:
@@ -68,6 +68,8 @@ type: change
 # 4 Reliability and Performance changes in v1.14.1
 
 **AnythingLLM** · 2026-06-16 · [[Themes/reliability-performance|Reliability and Performance]] · Digest · [Official source](https://github.com/Mintplex-Labs/anything-llm/releases/tag/v1.14.1) · from [[Releases/AnythingLLM/anythingllm-2026-06-16-v1-14-1-github-340389709-179cde7c|AnythingLLM v1.14.1]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -102,13 +104,13 @@ Source: https://github.com/Mintplex-Labs/anything-llm/releases/tag/v1.14.1
 ## Nearby in Reliability and Performance
 
 - Earlier: 2026-06-15 · Codex CLI · [[Changes/Codex CLI/2026-06-15-3-reliability-and-performance-changes-in-rust-v0-140-0|3 Reliability and Performance changes in rust-v0.140.0]]
-- Later: 2026-06-16 · Z.ai API · [[Changes/Z.ai API/2026-06-16-achieves-open-source-sota-performance-on-coding-and-long-horizon-task-benchmarks|Achieves open-source SOTA performance on coding and long-horizon task benchmarks…]]
+- Later: 2026-06-17 · ChatGPT · [[Changes/ChatGPT/2026-06-17-with-scheduled-tasks-users-can-ask-chatgpt-to-send-reminders-handle-recurring-wo|With scheduled tasks, users can ask ChatGPT to send reminders, handle recurring…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

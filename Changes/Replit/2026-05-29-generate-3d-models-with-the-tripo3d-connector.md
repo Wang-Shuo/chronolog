@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: pricing
-machine_hash: eb228683594be05c5999a5e81ba9638340e5f9b7165f48d1aa64e8a633805f75
+machine_hash: 6ef9034591b5e40e1a031023f35d9aa2895a6fb86574ee8be3b8c53996116e97
 product: replit
 product_name: Replit
 record:
@@ -78,6 +78,8 @@ type: change
 # Generate 3D models with the Tripo3D connector
 
 **Replit** · 2026-05-29 · [[Themes/pricing-model|Pricing Model]] · Pricing · [Official source](https://docs.replit.com/updates/2026/05/29/changelog) · from [[Releases/Replit/replit-2026-05-29-2026-05-29-e3cfe151|Replit updates — 2026-05-29]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -89,8 +91,6 @@ type: change
 <!-- chronolog:begin region="context" -->
 ## Also in this release
 
-- [[Changes/Replit/2026-05-29-teams-and-enterprise|Teams and Enterprise]] · Enterprise and Administration
-- [[Changes/Replit/2026-05-29-agent|Agent]] · Agent Mode
 - [[Changes/Replit/2026-05-29-agent-can-generate-music-sound-effects-and-speech|Agent can generate music, sound effects, and speech]] · Agent Mode
 - [[Changes/Replit/2026-05-29-upgrade-to-enterprise-without-leaving-replit|Upgrade to Enterprise without leaving Replit]] · Enterprise and Administration
 - [[Changes/Replit/2026-05-29-generate-media-right-on-canvas|Generate media right on Canvas]] · Files and Data
@@ -108,7 +108,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

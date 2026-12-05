@@ -1,24 +1,24 @@
 ---
 card_id: windsurf-2026-01-30-161604
 date: '2026-01-30'
-description: 'Windsurf · 2026-01-30 · Model Support: Run two Cascade agents side-by-side
-  with hidden model identities and vote on which performs better. Arena Mode lets
-  you…'
+description: 'Windsurf · 2026-01-30 · Memory and Personalization: Run two Cascade
+  agents side-by-side with hidden model identities and vote on which performs better.
+  Arena…'
 diffusion:
-  first_in_tracked: '[[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We
-    made more improvements to the ChatGPT model!]]'
+  first_in_tracked: '[[Changes/ChatGPT/2023-07-20-we-re-starting-to-roll-out-custom-instructions-giving-you-more-control-over-chat-37833c|Custom
+    instructions are rolling out in beta]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 1117
+  lag_days: 925
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
-  theme: model-support
+  theme: memory
   tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 576f688b0d92389cd442d7676fd4f253aea657999aa74198d8ef84ad35328c3a
+machine_hash: 461c15188022dadafa0e2cda08604281e55919b57af345a11452465064927670
 product: windsurf
 product_name: Windsurf
 record:
@@ -54,29 +54,20 @@ record:
   slug: arena-mode
   source_release: windsurf-2026-01-30-v1-9544-24-02c78afb
   source_type: windsurf_changelog
-  theme: model-support
-  theme_matches:
-  - matched_terms:
-    - model
-    - models
-    score: 100
-    theme: model-support
-  - matched_terms:
-    - agents
-    score: 50
-    theme: agent-mode
+  theme: memory
+  theme_resolution: semantic-boundary-review-v1
   title: Arena Mode
   type: change
 related_changes:
-- '[[Changes/GitHub Copilot CLI/2026-01-30-acp-server-supports-changing-models-during-a-session|ACP
-  server supports changing models during a session]]'
-- '[[Changes/LM Studio/2026-01-30-added-parallel-flag-to-lms-load-command-to-allow-loading-a-model-with-specified|Added
-  --parallel  flag to lms load command to allow loading a model…]]'
-- '[[Changes/OpenCode/2026-01-30-desktop-free-model-layout-improvements-in-app|Desktop
-  Free model layout improvements in app]]'
+- '[[Changes/Microsoft 365 Copilot/2026-01-27-improve-relevance-and-personalization-by-connecting-user-identities-across-data|Improve
+  relevance and personalization by connecting user identities across data…]]'
+- '[[Changes/OpenCode/2026-01-28-2-memory-and-personalization-changes-in-v1-1-37|2
+  Memory and Personalization changes in v1.1.37]]'
+- '[[Changes/GitHub Copilot CLI/2026-01-30-better-handle-large-results-from-grep-and-glob-tools-to-avoid-memory-issues|Better
+  handle large results from grep and glob tools to avoid memory issues]]'
 source_release: '[[Releases/Windsurf/windsurf-2026-01-30-v1-9544-24-02c78afb|windsurf-2026-01-30-v1-9544-24-02c78afb]]'
 source_type: windsurf_changelog
-theme: model-support
+theme: memory
 title: Arena Mode
 type: change
 ---
@@ -84,7 +75,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # Arena Mode
 
-**Windsurf** · 2026-01-30 · [[Themes/model-support|Model Support]] · Launch · [Official source](https://docs.devin.ai/desktop/changelog#v1-9544-24) · from [[Releases/Windsurf/windsurf-2026-01-30-v1-9544-24-02c78afb|v1.9544.24]]
+**Windsurf** · 2026-01-30 · [[Themes/memory|Memory and Personalization]] · Launch · [Official source](https://docs.devin.ai/desktop/changelog#v1-9544-24) · from [[Releases/Windsurf/windsurf-2026-01-30-v1-9544-24-02c78afb|v1.9544.24]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -103,21 +96,21 @@ type: change
 ## Also in this release
 
 - [[Changes/Windsurf/2026-01-30-wave-14-arena-mode|Wave 14: Arena Mode]] · Model Support
-- [[Changes/Windsurf/2026-01-30-admins-can-now-set-a-default-model-that-applies-to-all-team-members-when-they-fi|Admins can now set a default model that applies to all team members when they first…]] · Collaboration
+- [[Changes/Windsurf/2026-01-30-admins-can-now-set-a-default-model-that-applies-to-all-team-members-when-they-fi|Admins can now set a default model that applies to all team members when they first…]] · Enterprise and Administration
 - [[Changes/Windsurf/2026-01-30-various-bug-fixes-and-performance-improvements|Various bug fixes and performance improvements]] · Reliability and Performance
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Model Support
+## Nearby in Memory and Personalization
 
-- Earlier: 2026-01-30 · OpenCode · [[Changes/OpenCode/2026-01-30-desktop-free-model-layout-improvements-in-app|Desktop Free model layout improvements in app]]
-- Later: 2026-01-31 · Codex CLI · [[Changes/Codex CLI/2026-01-31-10118-codex-cli-show-model-capacity-guidance-on-429-ccy-oai|♯10118 CodexCLI Show model-capacity guidance on 429 @ccy-oai]]
+- Earlier: 2026-01-30 · GitHub Copilot CLI · [[Changes/GitHub Copilot CLI/2026-01-30-better-handle-large-results-from-grep-and-glob-tools-to-avoid-memory-issues|Better handle large results from grep and glob tools to avoid memory issues]]
+- Later: 2026-01-31 · Codex CLI · [[Changes/Codex CLI/2026-01-31-6-memory-and-personalization-changes-in-rust-v0-93-0|6 Memory and Personalization changes in rust-v0.93.0]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-20 · ChatGPT · [[Changes/ChatGPT/2023-07-20-we-re-starting-to-roll-out-custom-instructions-giving-you-more-control-over-chat-37833c|Custom instructions are rolling out in beta]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

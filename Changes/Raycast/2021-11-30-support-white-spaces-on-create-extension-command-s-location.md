@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 5ce7bbca9a78573fe96eecb39de61443a59e1ad0e81c1f87ee5b458a7f6722d7
+machine_hash: 2d6f4b1d6015014f8af0b97d5306727c44973e36531d2414016bdbd45280fa7e
 product: raycast
 product_name: Raycast
 record:
@@ -62,6 +62,8 @@ type: change
 # Support white spaces on "Create Extension" command's location
 
 **Raycast** · 2021-11-30 · [[Themes/developer-workflow|Developer Workflow]] · [Official source](https://www.raycast.com/changelog/macos-v1/1-26-0) · from [[Releases/Raycast/raycast-2021-11-30-macos-v1-1-26-0-49ca1b70|Raycast macos-v1 1.26.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -91,7 +93,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
+- Earliest classified record in the tracked set (unreviewed): 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

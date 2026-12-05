@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: e8bdaad5de60cbfd257bb64df17ca1e401021b8d8b9e11ead905a9bef9569d6c
+machine_hash: 5f906f68ae024de8c34274384a7fa8e71ea9196c4af464c7ae36b309e4d19950
 product: notion
 product_name: Notion
 record:
@@ -58,9 +58,10 @@ record:
   title: "Automate user and group provisioning with Notion's SCIM API \U0001F501"
   type: change
 related_changes:
+- '[[Changes/Raycast/2020-09-16-added-an-action-to-delete-events-and-event-series-in-the-my-schedule-command|Added
+  an action to delete events and event series in the My Schedule command]]'
 - '[[Changes/Raycast/2020-10-07-github-check-re-run-and-cancel-workflow-runs|GitHub:
   Check, re-run and cancel workflow runs]]'
-- '[[Changes/Raycast/2020-10-16-dashboards|Dashboards]]'
 - '[[Changes/Raycast/2020-10-27-zoom|Zoom]]'
 source_release: '[[Releases/Notion/notion-2020-11-19-https-www-notion-com-releases-2020-11-19-b4b1ddbb|notion-2020-11-19-https-www-notion-com-releases-2020-11-19-b4b1ddbb]]'
 source_type: notion_changelog
@@ -73,6 +74,8 @@ type: change
 # Automate user and group provisioning with Notion's SCIM API 🔁
 
 **Notion** · 2020-11-19 · [[Themes/automation-scheduling|Automation and Scheduling]] · Launch · [Official source](https://www.notion.com/releases/2020-11-19) · from [[Releases/Notion/notion-2020-11-19-https-www-notion-com-releases-2020-11-19-b4b1ddbb|SCIM + Bug Bash 🐛]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -107,7 +110,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-change-gain-with-volume-automation|Change gain, with volume automation]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-change-gain-with-volume-automation|Change gain, with volume automation]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

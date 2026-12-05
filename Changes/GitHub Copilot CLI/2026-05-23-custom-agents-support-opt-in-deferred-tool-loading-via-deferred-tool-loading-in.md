@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: change
-machine_hash: 6b7d376502a3e216469b7b23fa03b973b2ee0ae1a8a4d3878246ed6d4b66a763
+machine_hash: bbad21ccb14a6afd6ec80d3b689a2cf7c19d75a5d6c598409840f98ec289bf50
 product: github-copilot-cli
 product_name: GitHub Copilot CLI
 record:
@@ -46,11 +46,12 @@ record:
   title: Custom agents support opt-in deferred tool loading via `deferred-tool-loading`…
   type: change
 related_changes:
+- '[[Changes/Gemini CLI/2026-05-22-2-agent-mode-changes-in-v0-43-0|2 Agent Mode changes
+  in v0.43.0]]'
 - '[[Changes/Replit/2026-05-22-agent-suggests-power-mode-when-you-re-stuck|Agent suggests
   Power Mode when you''re stuck]]'
 - '[[Changes/Replit/2026-05-22-agent-settings-stay-yours-in-shared-projects|Agent
   settings stay yours in shared projects]]'
-- '[[Changes/Replit/2026-05-22-agent|Agent]]'
 source_release: '[[Releases/GitHub Copilot CLI/github-copilot-cli-2026-05-23-v1-0-52-github-328402909-801444d4|github-copilot-cli-2026-05-23-v1-0-52-github-328402909-801444d4]]'
 source_type: github_releases
 theme: agent-mode
@@ -62,6 +63,8 @@ type: change
 # Custom agents support opt-in deferred tool loading via `deferred-tool-loading`…
 
 **GitHub Copilot CLI** · 2026-05-23 · [[Themes/agent-mode|Agent Mode]] · [Official source](https://github.com/github/copilot-cli/releases/tag/v1.0.52) · from [[Releases/GitHub Copilot CLI/github-copilot-cli-2026-05-23-v1-0-52-github-328402909-801444d4|1.0.52]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -88,14 +91,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Agent Mode
 
-- Earlier: 2026-05-22 · Replit · [[Changes/Replit/2026-05-22-agent|Agent]]
+- Earlier: 2026-05-22 · Replit · [[Changes/Replit/2026-05-22-agent-settings-stay-yours-in-shared-projects|Agent settings stay yours in shared projects]]
 - Later: 2026-05-25 · ElevenLabs · [[Changes/ElevenLabs/2026-05-25-elevenagents|ElevenAgents]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

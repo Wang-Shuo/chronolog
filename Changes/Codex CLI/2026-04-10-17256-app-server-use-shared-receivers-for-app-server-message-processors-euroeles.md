@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 8764f9fba7d3700734836bcf2f105dc3e8f1fe323e48fb389e36372a7903c74a
+machine_hash: d226b5a9cd29f5127b77be8e536dfc5ca8b6e9a5df5d8332bb0d1428d723e014
 product: codex-cli
 product_name: Codex CLI
 record:
@@ -63,6 +63,8 @@ type: change
 # #17256 app-server: Use shared receivers for app-server message processors @euroelessar
 
 **Codex CLI** · 2026-04-10 · [[Themes/collaboration|Collaboration]] · [Official source](https://github.com/openai/codex/releases/tag/rust-v0.119.0) · from [[Releases/Codex CLI/codex-cli-2026-04-10-rust-v0-119-0-github-307754801-19f169d1|0.119.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -101,7 +103,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
+- Earliest classified record in the tracked set (unreviewed): 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

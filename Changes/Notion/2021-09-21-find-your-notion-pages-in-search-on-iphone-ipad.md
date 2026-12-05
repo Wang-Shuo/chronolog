@@ -1,24 +1,24 @@
 ---
 card_id: notion-2021-09-21-c857f4
 date: '2021-09-21'
-description: 'Notion · 2021-09-21 · Mobile and Desktop: First, swipe down in the middle
-  of your iOS home screen. When you type the name of a Notion page, it will appear
-  in…'
+description: 'Notion · 2021-09-21 · Search and Browsing: First, swipe down in the
+  middle of your iOS home screen. When you type the name of a Notion page, it will
+  appear in…'
 diffusion:
-  first_in_tracked: '[[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command
-    + R to insert a speaker label (ctrl + R on Windows)]]'
+  first_in_tracked: '[[Changes/Descript/2020-05-28-added-ability-to-batch-delete-ignore-search-results|Added
+    ability to batch delete/ignore search results]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 1045
+  lag_days: 481
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
-  theme: mobile-desktop
+  theme: search-browsing
   tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: d7b37cefcf28a5c132c118497e083dc9cc7e9bb8a65b5c9913b17861f4e13c40
+machine_hash: fc0aac9ad039a5115ebf68c83116cc27c3f0ca1759a0048d39df18701c77f99f
 product: notion
 product_name: Notion
 record:
@@ -42,18 +42,20 @@ record:
   slug: find-your-notion-pages-in-search-on-iphone-ipad
   source_release: notion-2021-09-21-https-www-notion-com-releases-2021-09-21-529023d6
   source_type: notion_changelog
-  theme: mobile-desktop
+  theme: search-browsing
+  theme_resolution: semantic-boundary-review-v1
   title: Find your Notion pages in Search on iPhone & iPad
   type: change
 related_changes:
-- '[[Changes/Descript/2021-09-08-paste-attributes|Paste Attributes]]'
-- '[[Changes/Notion/2021-09-08-on-ios-you-can-now-close-your-mobile-keyboard-by-swiping-it-down|On
-  iOS, you can now close your mobile keyboard by swiping it down]]'
-- '[[Changes/Notion/2021-09-21-create-siri-shortcuts-to-your-notion-pages|Create Siri
-  Shortcuts to your Notion pages]]'
+- '[[Changes/Descript/2021-01-27-we-ve-updated-public-project-links-to-not-be-indexed-by-search-engines-anymore-t|Public
+  projects are no longer indexable by search engines]]'
+- '[[Changes/Raycast/2021-06-16-file-search-results-are-more-accurate-and-relevant-we-also-suppress-results-from|File
+  search: Results are more accurate and relevant]]'
+- '[[Changes/Raycast/2021-07-29-2-search-and-browsing-changes-in-raycast-macos-v1-1-21-0|2
+  Search and Browsing changes in Raycast macos-v1 1.21.0]]'
 source_release: '[[Releases/Notion/notion-2021-09-21-https-www-notion-com-releases-2021-09-21-529023d6|notion-2021-09-21-https-www-notion-com-releases-2021-09-21-529023d6]]'
 source_type: notion_changelog
-theme: mobile-desktop
+theme: search-browsing
 title: Find your Notion pages in Search on iPhone & iPad
 type: change
 ---
@@ -61,7 +63,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # Find your Notion pages in Search on iPhone & iPad
 
-**Notion** · 2021-09-21 · [[Themes/mobile-desktop|Mobile and Desktop]] · Launch · [Official source](https://www.notion.com/releases/2021-09-21) · from [[Releases/Notion/notion-2021-09-21-https-www-notion-com-releases-2021-09-21-529023d6|Notion 2.12, now with better comments 💬]]
+**Notion** · 2021-09-21 · [[Themes/search-browsing|Search and Browsing]] · Launch · [Official source](https://www.notion.com/releases/2021-09-21) · from [[Releases/Notion/notion-2021-09-21-https-www-notion-com-releases-2021-09-21-529023d6|Notion 2.12, now with better comments 💬]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -82,16 +86,16 @@ type: change
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Mobile and Desktop
+## Nearby in Search and Browsing
 
-- Earlier: 2021-09-08 · Notion · [[Changes/Notion/2021-09-08-on-ios-you-can-now-close-your-mobile-keyboard-by-swiping-it-down|On iOS, you can now close your mobile keyboard by swiping it down]]
+- Earlier: 2021-07-29 · Raycast · [[Changes/Raycast/2021-07-29-2-search-and-browsing-changes-in-raycast-macos-v1-1-21-0|2 Search and Browsing changes in Raycast macos-v1 1.21.0]]
 - Later: 2021-09-23 · Raycast · [[Changes/Raycast/2021-09-23-macos-shortcuts|macOS Shortcuts]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2020-05-28 · Descript · [[Changes/Descript/2020-05-28-added-ability-to-batch-delete-ignore-search-results|Added ability to batch delete/ignore search results]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

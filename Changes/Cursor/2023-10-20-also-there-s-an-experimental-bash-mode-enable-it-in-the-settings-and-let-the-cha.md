@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 4471d4e9398e045094bdd90c2f21b8cda56b1c5d290fbc9f8526907d78abbece
+machine_hash: ef4752cf0042f040c061b8e80b1f803316ee79ed0a649215ca78eac5618118bb
 product: cursor
 product_name: Cursor
 record:
@@ -66,6 +66,8 @@ type: change
 # Also, there's an experimental bash mode
 
 **Cursor** · 2023-10-20 · [[Themes/developer-workflow|Developer Workflow]] · [Official source](https://cursor.com/changelog/0-13-0-0-13-4) · from [[Releases/Cursor/cursor-2023-10-20-0-13-0-0-13-4-https-cursor-com-changelog-0-13-0-0-13-4-5f700e1b|New VS Code version]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -90,7 +92,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
+- Earliest classified record in the tracked set (unreviewed): 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 34276e5364d1774f9757b93fb7af19d2ad3a545beca05e004411fde3d7c7a68a
+machine_hash: 034796d8ab5c52f936a554c3de917cb4815afcf43c16693e794f34dd8b474950
 product: devin
 product_name: Devin
 record:
@@ -62,6 +62,8 @@ type: change
 # Filenames on Diff and Patch Attachments
 
 **Devin** · 2026-10-14 · [[Themes/editor-experience|Editor Experience]] · Launch · [Official source](https://docs.devin.ai/release-notes/2026) · from [[Releases/Devin/devin-2026-10-14-2026-10-14-aff165c6|Devin updates — 2026-10-14]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -73,7 +75,7 @@ type: change
 <!-- chronolog:begin region="context" -->
 ## Also in this release
 
-- [[Changes/Devin/2026-10-14-microsoft-teams|Microsoft Teams]] · Collaboration
+- [[Changes/Devin/2026-10-14-microsoft-teams|Microsoft Teams]] · Account and Access
 - [[Changes/Devin/2026-10-14-browser-previews-shared-to-slack|Browser Previews Shared to Slack]] · Apps and Integrations
 - [[Changes/Devin/2026-10-14-github-enterprise-server-app-permissions|GitHub Enterprise Server App Permissions]] · Enterprise and Administration
 - [[Changes/Devin/2026-10-14-new-observability-plugins|New Observability Plugins]] · Apps and Integrations
@@ -96,7 +98,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

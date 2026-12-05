@@ -19,7 +19,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 357201af8f1dc0f0e4e49bdac323b35d1d1d538db0cd498c6bdafeb2b6fcc177
+machine_hash: e4c0612bb5b53441a1e632a10dfd9f62f0753623195d8b6152d1b894ac26e142
 product: krea
 product_name: Krea
 record:
@@ -80,6 +80,8 @@ type: change
 # OAuth sign-in for the Krea MCP server
 
 **Krea** · 2026-06-13 · [[Themes/account-access|Account and Access]] · Launch · [Official source](https://www.krea.ai/docs/changelog) · from [[Releases/Krea/krea-2026-06-13-2026-06-13-oauth-sign-in-for-mcp-ab37fc56|OAuth sign-in for MCP]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -108,7 +110,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

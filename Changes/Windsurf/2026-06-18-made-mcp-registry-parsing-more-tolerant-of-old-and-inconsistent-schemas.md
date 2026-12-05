@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 8bb080ddb695661c37cd0c0faa23c0072e7a9323caae058b5ecf2125fd482c7a
+machine_hash: fcb7bec8552cb28e6379917d947d503fe820a0c52e92c6115afb2c68c211fe49
 product: windsurf
 product_name: Windsurf
 record:
@@ -41,10 +41,10 @@ record:
   title: Made MCP registry parsing more tolerant of old and inconsistent schemas
   type: change
 related_changes:
-- '[[Changes/Lovable/2026-06-18-inspect-your-app-s-ai-activity|Inspect your app''s
-  AI activity]]'
 - '[[Changes/Raycast/2026-06-18-mcp-you-can-now-install-mcp-servers-and-use-them-in-quick-ai-and-ai-chat|MCP
   : You can now install MCP servers and use them in Quick AI and AI Chat]]'
+- '[[Changes/Raycast/2026-06-18-ai-extensions-use-built-in-ai-extensions-like-file-explorer-selected-text-termin|AI
+  Extensions : Use built-in AI extensions like @file-explorer , @selected-text…]]'
 - '[[Changes/Raycast/2026-06-18-it-s-your-space-for-real-back-and-forth-conversations-with-ai-quick-ai-is-great|It''s
   your space for real, back-and-forth conversations with AI]]'
 source_release: '[[Releases/Windsurf/windsurf-2026-06-18-v3-2-23-68d9cc8e|windsurf-2026-06-18-v3-2-23-68d9cc8e]]'
@@ -58,6 +58,8 @@ type: change
 # Made MCP registry parsing more tolerant of old and inconsistent schemas
 
 **Windsurf** · 2026-06-18 · [[Themes/apps-integrations|Apps and Integrations]] · [Official source](https://docs.devin.ai/desktop/changelog#v3-2-23) · from [[Releases/Windsurf/windsurf-2026-06-18-v3-2-23-68d9cc8e|v3.2.23]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -80,7 +82,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

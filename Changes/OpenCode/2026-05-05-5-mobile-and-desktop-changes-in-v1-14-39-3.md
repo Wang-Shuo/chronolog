@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 6ba469c0f830584a3eaf6fe58b323ea896ef3fec84285ac805da5cfdf2361df6
+machine_hash: 4af46e90826d3be343087f3f1e9afae6c24a973f7fcaf39859cc7b23cf0fb2fc
 product: opencode
 product_name: OpenCode
 record:
@@ -52,7 +52,8 @@ record:
   title: 5 Mobile and Desktop changes in v1.14.39 + 3
   type: change
 related_changes:
-- '[[Changes/ElevenLabs/2026-05-04-android-sdk|Android SDK]]'
+- '[[Changes/Ollama/2026-05-03-3-mobile-and-desktop-changes-in-v0-23-0|3 Mobile and
+  Desktop changes in v0.23.0]]'
 - '[[Changes/OpenCode/2026-05-04-2-mobile-and-desktop-changes-in-v1-14-34|2 Mobile
   and Desktop changes in v1.14.34]]'
 - '[[Changes/GitHub Copilot CLI/2026-05-05-package-extraction-no-longer-crashes-on-windows-when-antivirus-or-filesystem-loc|Package
@@ -68,6 +69,8 @@ type: change
 # 5 Mobile and Desktop changes in v1.14.39 + 3
 
 **OpenCode** · 2026-05-05 · [[Themes/mobile-desktop|Mobile and Desktop]] · Digest · [Official source](https://opencode.ai/changelog/v1.14.39) · from [[Releases/OpenCode/opencode-2026-05-05-v1-14-39-5b14e079|v1.14.39 + 3]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -104,7 +107,7 @@ Source: https://opencode.ai/changelog/v1.14.39
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: f694733bafbec16b8b251d3e819d49f112cf3436a27b7fd7de5e33d415172e78
+machine_hash: 245ddab5b07b84bfd4452cd8a2a1685e15db63614af48b8207d274865232cd45
 product: claude-code
 product_name: Claude Code
 record:
@@ -50,12 +50,12 @@ record:
   title: 3 Developer Workflow changes in v2.1.273
   type: change
 related_changes:
+- '[[Changes/OpenClaw/2026-09-11-18-developer-workflow-changes-in-v2026-9-4|18 Developer
+  Workflow changes in v2026.9.4]]'
 - '[[Changes/OpenClaw/2026-09-11-you-can-now-answer-your-claw-s-questions-and-enter-secrets-from-the-terminal-wit|Answer
   your Claw’s questions and enter secrets from the terminal, with clearer…]]'
 - '[[Changes/Qoder/2026-09-12-file-review-reduced-cpu-usage-when-multiple-code-diffs-are-expanded-alongside-an|File
   review: Reduced CPU usage when multiple code diffs are expanded alongside…]]'
-- '[[Changes/Raycast/2026-09-14-system-new-toggle-airplane-mode-command-to-switch-airplane-mode-on-and-off-strai|System
-  : New Toggle Airplane Mode command to switch airplane mode on and off…]]'
 source_release: '[[Releases/Claude Code/claude-code-2026-09-15-v2-1-273-github-389362239-6ea37826|claude-code-2026-09-15-v2-1-273-github-389362239-6ea37826]]'
 source_type: github_releases
 theme: developer-workflow
@@ -67,6 +67,8 @@ type: change
 # 3 Developer Workflow changes in v2.1.273
 
 **Claude Code** · 2026-09-15 · [[Themes/developer-workflow|Developer Workflow]] · Digest · [Official source](https://github.com/anthropics/claude-code/releases/tag/v2.1.273) · from [[Releases/Claude Code/claude-code-2026-09-15-v2-1-273-github-389362239-6ea37826|v2.1.273]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -101,14 +103,14 @@ Source: https://github.com/anthropics/claude-code/releases/tag/v2.1.273
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Developer Workflow
 
-- Earlier: 2026-09-14 · Raycast · [[Changes/Raycast/2026-09-14-system-new-toggle-airplane-mode-command-to-switch-airplane-mode-on-and-off-strai|System : New Toggle Airplane Mode command to switch airplane mode on and off…]]
+- Earlier: 2026-09-12 · Qoder · [[Changes/Qoder/2026-09-12-file-review-reduced-cpu-usage-when-multiple-code-diffs-are-expanded-alongside-an|File review: Reduced CPU usage when multiple code diffs are expanded alongside…]]
 - Later: 2026-09-15 · Google Antigravity · [[Changes/Google Antigravity/2026-09-15-new-permissions-system-terminal-and-git-version-control-for-enterprise|New Permissions System & Terminal and Git version control for Enterprise]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
+- Earliest classified record in the tracked set (unreviewed): 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

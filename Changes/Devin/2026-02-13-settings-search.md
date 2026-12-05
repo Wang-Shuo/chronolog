@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 4428fb880169eea79945025602a05cc6c5f40d89f5e1bfd98552a96fa95a510b
+machine_hash: 7ab246a65e49841cd8061b34d68d422295094467e94c239e64b4e38fbfa9dc71
 product: devin
 product_name: Devin
 record:
@@ -60,6 +60,8 @@ type: change
 # Settings Search
 
 **Devin** · 2026-02-13 · [[Themes/interface-experience|Interface Experience]] · Launch · [Official source](https://docs.devin.ai/release-notes/2026) · from [[Releases/Devin/devin-2026-02-13-2026-02-13-6a679506|Devin updates — 2026-02-13]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -89,7 +91,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

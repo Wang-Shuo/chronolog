@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 8794b45220043b6fa2baa90767feb0ca33060d8cbf6797ea8814ae05db2849dd
+machine_hash: 03fffcb8d113b4761c558038da70641a2eed9abd1c262eca01efa587f69a73d6
 product: recraft
 product_name: Recraft
 record:
@@ -43,12 +43,12 @@ record:
   title: Recraft adds Qwen Image as a new external model
   type: change
 related_changes:
+- '[[Changes/Cline/2025-07-31-4-model-support-changes-in-v3-20-3|4 Model Support changes
+  in v3.20.3]]'
 - '[[Changes/Cline/2025-08-01-update-cerebras-models-by-arafatkatze-in-https-github-com-cline-cline-pull-5282|Update
   Cerebras models]]'
 - '[[Changes/Gemini/2025-08-01-solve-your-most-complex-problems-with-gemini-2-5-deep-think|Solve
   your most complex problems with Gemini 2.5 Deep Think]]'
-- '[[Changes/Gemini CLI/2025-08-02-20-model-support-changes-in-v0-1-16|20 Model Support
-  changes in v0.1.16]]'
 source_release: '[[Releases/Recraft/recraft-2025-08-04-68b01e4da6627c888b3c2732-6d771b51|recraft-2025-08-04-68b01e4da6627c888b3c2732-6d771b51]]'
 source_type: canny_changelog
 theme: model-support
@@ -60,6 +60,8 @@ type: change
 # Recraft adds Qwen Image as a new external model
 
 **Recraft** · 2025-08-04 · [[Themes/model-support|Model Support]] · [Official source](https://feedback.recraft.ai/changelog/new-external-model-qwen-image) · from [[Releases/Recraft/recraft-2025-08-04-68b01e4da6627c888b3c2732-6d771b51|New external model: Qwen Image]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -77,14 +79,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Model Support
 
-- Earlier: 2025-08-02 · Gemini CLI · [[Changes/Gemini CLI/2025-08-02-20-model-support-changes-in-v0-1-16|20 Model Support changes in v0.1.16]]
+- Earlier: 2025-08-01 · Gemini · [[Changes/Gemini/2025-08-01-solve-your-most-complex-problems-with-gemini-2-5-deep-think|Solve your most complex problems with Gemini 2.5 Deep Think]]
 - Later: 2025-08-05 · Claude · [[Changes/Claude/2025-08-05-claude-opus-4-1|Claude Opus 4.1]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

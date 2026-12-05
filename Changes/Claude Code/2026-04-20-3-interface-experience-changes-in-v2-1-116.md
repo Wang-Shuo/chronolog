@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 0d1e8a2347de442bae412a3631be3114b1120616de62cc3f9a80eadd9f464c4d
+machine_hash: 12b17c4df3be763696f1e79a7a409f89fbb05cd3062474bd48e0e24303b6655a
 product: claude-code
 product_name: Claude Code
 record:
@@ -47,8 +47,8 @@ record:
   title: 3 Interface Experience changes in v2.1.116
   type: change
 related_changes:
-- '[[Changes/Claude Code/2026-04-17-3-interface-experience-changes-in-v2-1-113|3 Interface
-  Experience changes in v2.1.113]]'
+- '[[Changes/Devin/2026-04-17-this-release-also-includes-a-range-of-smaller-fixes-and-polish-sessions-now-indi|This
+  release also includes a range of smaller fixes and polish]]'
 - '[[Changes/GitHub Copilot CLI/2026-04-17-2-interface-experience-changes-in-v1-0-32|2
   Interface Experience changes in v1.0.32]]'
 - '[[Changes/OpenCode/2026-04-19-terminal-show-the-session-id-in-the-sidebar-on-non-production-channels|Terminal
@@ -64,6 +64,8 @@ type: change
 # 3 Interface Experience changes in v2.1.116
 
 **Claude Code** · 2026-04-20 · [[Themes/interface-experience|Interface Experience]] · Digest · [Official source](https://github.com/anthropics/claude-code/releases/tag/v2.1.116) · from [[Releases/Claude Code/claude-code-2026-04-20-v2-1-116-github-311446114-3b24dc7e|v2.1.116]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -99,7 +101,7 @@ Source: https://github.com/anthropics/claude-code/releases/tag/v2.1.116
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

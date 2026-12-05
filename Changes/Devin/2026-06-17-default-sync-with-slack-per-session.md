@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 04e88aa3d407a4cfc6589108f3a23167bcdb4998be24e8a943280e7a24c8f4bf
+machine_hash: 4ea1e297f7d9d5da05d73ba5ea409a3eeb830a55c13677ad2e982376d0a0c2bb
 product: devin
 product_name: Devin
 record:
@@ -61,6 +61,8 @@ type: change
 # Default Sync with Slack Per Session
 
 **Devin** · 2026-06-17 · [[Themes/collaboration|Collaboration]] · Launch · [Official source](https://docs.devin.ai/release-notes/2026) · from [[Releases/Devin/devin-2026-06-17-2026-06-17-95ed7bc8|Devin updates — 2026-06-17]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -97,7 +99,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
+- Earliest classified record in the tracked set (unreviewed): 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: e16e595bd118f3184f33c8ca2f07054963b4953bf8e25af942506a1bea1593bc
+machine_hash: 9136dac97ccc2372baf8ab756f3147aa3b3c5a30a0e4ac32bbc2c453817d5786
 product: descript
 product_name: Descript
 record:
@@ -60,6 +60,8 @@ type: change
 # Public projects are no longer indexable by search engines
 
 **Descript** · 2021-01-27 · [[Themes/search-browsing|Search and Browsing]] · [Official source](https://feedback.descript.com/changelog/public-projects-are-no-longer-indexable-by-search-engines) · from [[Releases/Descript/descript-2021-01-27-6011e2662d30210fc7d3aaa8-56338baf|Public projects are no longer indexable by search engines]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -76,13 +78,13 @@ type: change
 ## Nearby in Search and Browsing
 
 - Earlier: 2020-12-22 · Raycast · [[Changes/Raycast/2020-12-22-file-search-calendar-events-contacts-card-data-and-contact-groups-are-not-displa|File Search : Calendar events, contacts card data and contact groups are not…]]
-- Later: 2021-04-13 · Raycast · [[Changes/Raycast/2021-04-13-root-search-apps-that-do-not-have-a-bundle-identifier-are-now-listed-in-search-r|Root Search : Apps that do not have a "bundle identifier" are now listed in search results]]
+- Later: 2021-06-16 · Raycast · [[Changes/Raycast/2021-06-16-file-search-results-are-more-accurate-and-relevant-we-also-suppress-results-from|File search: Results are more accurate and relevant]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-05-28 · Descript · [[Changes/Descript/2020-05-28-added-ability-to-batch-delete-ignore-search-results|Added ability to batch delete/ignore search results]]
+- Earliest classified record in the tracked set (unreviewed): 2020-05-28 · Descript · [[Changes/Descript/2020-05-28-added-ability-to-batch-delete-ignore-search-results|Added ability to batch delete/ignore search results]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

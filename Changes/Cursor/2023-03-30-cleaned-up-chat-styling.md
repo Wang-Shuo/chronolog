@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 2158b8fec00f0630f28ad40ba29d3792cf5759b36fa0a1ac63e0ad6b23b12f91
+machine_hash: 43fafc07081b20f1b24a3394f94cdac77e82f9b83eae7ab7ace79c9dff0fa89e
 product: cursor
 product_name: Cursor
 record:
@@ -41,11 +41,11 @@ record:
   title: Cleaned up chat styling
   type: change
 related_changes:
-- '[[Changes/Cursor/2023-03-23-3-interface-experience-changes-in-0-1-5|3 Interface
-  Experience changes in 0.1.5]]'
 - '[[Changes/Cursor/2023-03-27-changes-autoupdate-to-notify-you-when-there-s-a-new-version|Changes
   autoupdate to notify you when there''s a new version]]'
 - '[[Changes/Raycast/2023-03-29-quick-paste-insert|Quick Paste/Insert]]'
+- '[[Changes/Raycast/2023-03-29-root-search-parallels-apps-are-now-automatically-discovered-and-can-be-opened-in|Root
+  Search: Parallels apps are now automatically discovered and can be opened…]]'
 source_release: '[[Releases/Cursor/cursor-2023-03-30-0-1-12-https-cursor-com-changelog-0-1-12-f3e1800c|cursor-2023-03-30-0-1-12-https-cursor-com-changelog-0-1-12-f3e1800c]]'
 source_type: cursor_changelog
 theme: interface-experience
@@ -57,6 +57,8 @@ type: change
 # Cleaned up chat styling
 
 **Cursor** · 2023-03-30 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://cursor.com/changelog/0-1-12) · from [[Releases/Cursor/cursor-2023-03-30-0-1-12-https-cursor-com-changelog-0-1-12-f3e1800c|v0.1.12 (2023-03-30)]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -75,14 +77,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Interface Experience
 
-- Earlier: 2023-03-29 · Raycast · [[Changes/Raycast/2023-03-29-quick-paste-insert|Quick Paste/Insert]]
+- Earlier: 2023-03-29 · Raycast · [[Changes/Raycast/2023-03-29-root-search-parallels-apps-are-now-automatically-discovered-and-can-be-opened-in|Root Search: Parallels apps are now automatically discovered and can be opened…]]
 - Later: 2023-04-03 · Descript · [[Changes/Descript/2023-04-03-export-scene-you-can-now-export-just-the-selected-scene-by-selecting-a-scene-and|Export scene: You can now export just the selected scene by selecting a scene…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

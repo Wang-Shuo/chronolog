@@ -1,0 +1,21 @@
+{
+  "complete": true,
+  "protocol_sha256": "c0875d56eb0e1435e24aa74f0a362e541c6842a6519379339103a1811123fbcd",
+  "comparison_sha256": "b8c6342ce89b1981cdbdbc42b7a9cadde87fc60e60efe5ab4941e8ff08f222a1",
+  "all262144_full_vocabulary_logits_bitwise_equal": true,
+  "diagnostic_only_two_original_layers": [
+    0,
+    39
+  ],
+  "full40_layer_equivalence_not_claimed": true,
+  "original_text_tensors_unmodified": true,
+  "quality_score_not_computed": true,
+  "candidate_installed": false,
+  "peak_gpu_gib": 1.0586669221520424,
+  "supervisor": {
+    "exit_code": 0,
+    "watchdog_stop": null,
+    "elapsed_s": 24.009,
+    "free_disk_bytes": 8077676544
+  }
+}

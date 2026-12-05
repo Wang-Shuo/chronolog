@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 1179407427ca33d4802bab730495f15cf6c655987c579cb29814603e3d2b66d1
+machine_hash: f0131678c72506c7401523acae90226ec7e571aaafa5db3e8016651181990e32
 product: opencode
 product_name: OpenCode
 record:
@@ -43,12 +43,12 @@ record:
   title: 2 Apps and Integrations changes in v1.18.8
   type: change
 related_changes:
+- '[[Changes/Google Antigravity/2026-07-28-preview-tabs-mcp-timeouts-file-attachments-and-performance-fixes|Preview
+  tabs, MCP timeouts, file attachments, and performance fixes]]'
 - '[[Changes/Lovable/2026-07-28-upgrade-an-older-project-to-tanstack-start|Upgrade
   an older project to TanStack Start]]'
 - '[[Changes/Lovable/2026-07-28-app-chat-connectors-google-analytics-and-xero|App
   + chat connectors: Google Analytics and Xero]]'
-- '[[Changes/Lovable/2026-07-28-connect-pipedrive-in-one-click|Connect Pipedrive in
-  one click]]'
 source_release: '[[Releases/OpenCode/opencode-2026-07-28-v1-18-8-df744f48|opencode-2026-07-28-v1-18-8-df744f48]]'
 source_type: opencode_changelog
 theme: apps-integrations
@@ -60,6 +60,8 @@ type: change
 # 2 Apps and Integrations changes in v1.18.8
 
 **OpenCode** · 2026-07-28 · [[Themes/apps-integrations|Apps and Integrations]] · Digest · [Official source](https://opencode.ai/changelog/v1.18.8) · from [[Releases/OpenCode/opencode-2026-07-28-v1-18-8-df744f48|v1.18.8]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -84,14 +86,14 @@ Source: https://opencode.ai/changelog/v1.18.8
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Apps and Integrations
 
-- Earlier: 2026-07-28 · Lovable · [[Changes/Lovable/2026-07-28-connect-pipedrive-in-one-click|Connect Pipedrive in one click]]
+- Earlier: 2026-07-28 · Lovable · [[Changes/Lovable/2026-07-28-app-chat-connectors-google-analytics-and-xero|App + chat connectors: Google Analytics and Xero]]
 - Later: 2026-07-28 · OpenCode · [[Changes/OpenCode/2026-07-28-core-restored-compatibility-with-legacy-mcp-sdk-clients|Core Restored compatibility with legacy MCP SDK clients]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

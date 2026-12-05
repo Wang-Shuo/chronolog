@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 594b11203cbd0a292c66efa92e947843d02ba585720303645ce8195097d71fd4
+machine_hash: 0e5758f685fe56ab96a79914393b4babf608d515b693e072989d7fa6383c59f1
 product: ollama
 product_name: Ollama
 record:
@@ -58,6 +58,8 @@ type: change
 # mlxrunner: avoid Metal GPU timeouts when loading models from slow storage
 
 **Ollama** · 2026-08-26 · [[Themes/model-support|Model Support]] · [Official source](https://github.com/ollama/ollama/releases/tag/v0.33.1) · from [[Releases/Ollama/ollama-2026-08-26-v0-33-1-github-377321070-f92db2df|v0.33.1]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -82,7 +84,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

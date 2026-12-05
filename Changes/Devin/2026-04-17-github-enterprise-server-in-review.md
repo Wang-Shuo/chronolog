@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: d9e08a1e5fdc3e8f9ca0cda1fbbd5f87a1822e2378f29bf94eb344ba660b2d8e
+machine_hash: 1f82295f56f1d92bc52c23991cd78650ec4dbdc835c0b70849c3a124637d408c
 product: devin
 product_name: Devin
 record:
@@ -59,6 +59,8 @@ type: change
 # GitHub Enterprise Server in Review
 
 **Devin** · 2026-04-17 · [[Themes/enterprise-admin|Enterprise and Administration]] · Launch · [Official source](https://docs.devin.ai/release-notes/2026) · from [[Releases/Devin/devin-2026-04-17-2026-04-17-97599a7a|Devin updates — 2026-04-17]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -75,7 +77,7 @@ type: change
 - [[Changes/Devin/2026-04-17-review-permissions-enforcement|Review Permissions Enforcement]] · Enterprise and Administration
 - [[Changes/Devin/2026-04-17-idp-groups-management|IDP Groups Management]] · Enterprise and Administration
 - [[Changes/Devin/2026-04-17-secure-mode-description|Secure Mode Description]] · Enterprise and Administration
-- [[Changes/Devin/2026-04-17-this-release-also-includes-a-range-of-smaller-fixes-and-polish-sessions-now-indi|This release also includes a range of smaller fixes and polish]] · Context Window
+- [[Changes/Devin/2026-04-17-this-release-also-includes-a-range-of-smaller-fixes-and-polish-sessions-now-indi|This release also includes a range of smaller fixes and polish]] · Interface Experience
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
@@ -88,7 +90,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
+- Earliest classified record in the tracked set (unreviewed): 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

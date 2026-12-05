@@ -1,23 +1,23 @@
 ---
 card_id: replit-2025-05-16-ab2dac
 date: '2025-05-16'
-description: 'Replit · 2025-05-16 · Enterprise and Administration: The new SCIM integration
-  empowers Enterprise customers to manage Replit access directly through their…'
+description: 'Replit · 2025-05-16 · Apps and Integrations: The new SCIM integration
+  empowers Enterprise customers to manage Replit access directly through their identity…'
 diffusion:
-  first_in_tracked: '[[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export
-    members as CSV (for Enterprise Plans) Quickly download a list of the people…]]'
+  first_in_tracked: '[[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If
+    you have a recording with each speaker with a different microphone, or saved…]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 1949
+  lag_days: 2345
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
-  theme: enterprise-admin
+  theme: apps-integrations
   tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 33fc611029ae184be340d29a8002ce8257af7c75e87fc002bf887095403afd59
+machine_hash: 1678e6bee603e72cfd7fe3ef4e39bf80b492cfe8e9f9ca7f33a42e94bff4596a
 product: replit
 product_name: Replit
 record:
@@ -47,18 +47,20 @@ record:
   slug: scim-for-enterprise-customers
   source_release: replit-2025-05-16-2025-05-16-6ddbb27c
   source_type: replit_changelog
-  theme: enterprise-admin
+  theme: apps-integrations
+  theme_resolution: semantic-boundary-review-v1
   title: SCIM for Enterprise customers
   type: change
 related_changes:
-- '[[Changes/OpenHands/2025-05-12-added-self-hosted-gitlab-or-enterprise-github-host-settings-for-local-installati|Added
-  self-hosted gitlab or enterprise github host settings for local installation]]'
-- '[[Changes/Notion/2025-05-13-find-anything-with-enterprise-search|Find anything
-  with enterprise search]]'
-- '[[Changes/Replit/2025-05-16-teams-and-enterprise|Teams and Enterprise]]'
+- '[[Changes/Devin/2025-05-15-upgrades-to-linear-jira-integrations|Upgrades to Linear
+  & Jira Integrations]]'
+- '[[Changes/Dify/2025-05-15-5-apps-and-integrations-changes-in-1-4-0|5 Apps and Integrations
+  changes in 1.4.0]]'
+- '[[Changes/Cline/2025-05-16-add-tailwind-css-intellisense-to-the-recommended-extensions-list|Add
+  Tailwind CSS IntelliSense to the recommended extensions list]]'
 source_release: '[[Releases/Replit/replit-2025-05-16-2025-05-16-6ddbb27c|replit-2025-05-16-2025-05-16-6ddbb27c]]'
 source_type: replit_changelog
-theme: enterprise-admin
+theme: apps-integrations
 title: SCIM for Enterprise customers
 type: change
 ---
@@ -66,7 +68,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # SCIM for Enterprise customers
 
-**Replit** · 2025-05-16 · [[Themes/enterprise-admin|Enterprise and Administration]] · Launch · [Official source](https://docs.replit.com/updates/2025/05/16/changelog) · from [[Releases/Replit/replit-2025-05-16-2025-05-16-6ddbb27c|Replit updates — 2025-05-16]]
+**Replit** · 2025-05-16 · [[Themes/apps-integrations|Apps and Integrations]] · Launch · [Official source](https://docs.replit.com/updates/2025/05/16/changelog) · from [[Releases/Replit/replit-2025-05-16-2025-05-16-6ddbb27c|Replit updates — 2025-05-16]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -94,16 +98,16 @@ type: change
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Enterprise and Administration
+## Nearby in Apps and Integrations
 
-- Earlier: 2025-05-13 · Notion · [[Changes/Notion/2025-05-13-find-anything-with-enterprise-search|Find anything with enterprise search]]
-- Later: 2025-05-19 · Open WebUI · [[Changes/Open WebUI/2025-05-19-looking-for-an-enterprise-plan-https-docs-openwebui-com-enterprise-speak-with-ou| Looking for an Enterprise Plan((source link)]]
+- Earlier: 2025-05-16 · Cline · [[Changes/Cline/2025-05-16-add-tailwind-css-intellisense-to-the-recommended-extensions-list|Add Tailwind CSS IntelliSense to the recommended extensions list]]
+- Later: 2025-05-19 · Open WebUI · [[Changes/Open WebUI/2025-05-19-2-apps-and-integrations-changes-in-v0-6-10|2 Apps and Integrations changes in v0.6.10]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

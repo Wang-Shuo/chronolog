@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: e31840a57ea544ac6df5db654a053b37e64a879276fe2498f868da72b19cf55c
+machine_hash: b273926ee2f5ed660ce245d853bc7040e00b9a1b2aab3b8d6696567fcff0e0aa
 product: devin
 product_name: Devin
 record:
@@ -64,6 +64,8 @@ type: change
 # Devin will now link to Devin Spaces in its comment on Jira and Linear - use Spaces…
 
 **Devin** · 2025-04-17 · [[Themes/apps-integrations|Apps and Integrations]] · [Official source](https://docs.devin.ai/release-notes/2025) · from [[Releases/Devin/devin-2025-04-17-2025-04-17-e786bf58|Devin updates — 2025-04-17]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -90,7 +92,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

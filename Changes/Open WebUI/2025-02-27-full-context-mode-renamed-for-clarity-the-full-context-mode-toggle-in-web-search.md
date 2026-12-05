@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: ae3a4f51d809526a94123f86cdbfb52225397125c69f143d51a7f6b555e34630
+machine_hash: eba8546b7c79d428ed142c402e119dc52d866bcf323a9e1a96a1901b85a43f4a
 product: open-webui
 product_name: Open WebUI
 record:
@@ -72,6 +72,8 @@ type: change
 # **📝 "Full Context Mode" Renamed for Clarity**
 
 **Open WebUI** · 2025-02-27 · [[Themes/search-browsing|Search and Browsing]] · [Official source](https://github.com/open-webui/open-webui/releases/tag/v0.5.17) · from [[Releases/Open WebUI/open-webui-2025-02-27-v0-5-17-github-202772600-cff31e12|v0.5.17]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -103,7 +105,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-05-28 · Descript · [[Changes/Descript/2020-05-28-added-ability-to-batch-delete-ignore-search-results|Added ability to batch delete/ignore search results]]
+- Earliest classified record in the tracked set (unreviewed): 2020-05-28 · Descript · [[Changes/Descript/2020-05-28-added-ability-to-batch-delete-ignore-search-results|Added ability to batch delete/ignore search results]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

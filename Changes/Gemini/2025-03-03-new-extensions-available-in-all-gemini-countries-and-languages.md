@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 1430457513e6c49f8f3ed4bdac7ad8b265fa8c246ad4f53587300913ecce1785
+machine_hash: 803d97b642a0247228d7868237fe92d05bbb723326f7f43a0205a379d67b944d
 product: gemini
 product_name: Gemini
 record:
@@ -87,6 +87,8 @@ type: change
 # New extensions available in all Gemini countries and languages
 
 **Gemini** · 2025-03-03 · [[Themes/mobile-desktop|Mobile and Desktop]] · Launch · [Official source](https://gemini.google/us/release-notes/?hl=en) · from [[Releases/Gemini/gemini-2025-03-03-2025-03-03-b2b19356|Gemini updates — 2025-03-03]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -111,7 +113,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

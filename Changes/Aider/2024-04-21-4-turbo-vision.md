@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: cfea585b0d01ac058d72ba450cffbbf1b845b0505bd22c4d296b63a6a803908e
+machine_hash: 4f22406a67b6c76300c87533f5413d169067ba0fd5b062dad91041765bad9ac6
 product: aider
 product_name: Aider
 record:
@@ -56,6 +56,8 @@ type: change
 # `--4-turbo-vision`
 
 **Aider** · 2024-04-21 · [[Themes/multimodal|Multimodal Input]] · [Official source](https://github.com/Aider-AI/aider/releases/tag/v0.29.0) · from [[Releases/Aider/aider-2024-04-21-v0-29-0-github-152105481-898d28d6|v0.29.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -81,7 +83,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

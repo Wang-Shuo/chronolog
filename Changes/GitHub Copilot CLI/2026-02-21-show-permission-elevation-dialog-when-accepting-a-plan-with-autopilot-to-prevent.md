@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 3e6854e8a8399ad00445221c76de1edb729c05095b8ec1d412230f3863e81d99
+machine_hash: 4f53cbf1abd9d07c852b3d2cc3f7747b569e504390acb076e7c4b295a1e85b8e
 product: github-copilot-cli
 product_name: GitHub Copilot CLI
 record:
@@ -42,6 +42,12 @@ record:
   theme: safety-privacy
   theme_matches: []
   theme_resolution: manual-semantic-rule-v2
+  theme_review:
+    rationale: The archived excerpt supports this product/theme scope.
+    reviewed_on: '2026-11-10'
+    reviewer: Codex · archived-evidence semantic review
+    source_sha256: cb9b86e058f350be1811bfdb9b1a63be7c3a6a5eed4eb6a464752dcd2cc2ec1b
+    theme: safety-privacy
   title: Show permission elevation dialog when accepting a plan with autopilot to
     prevent…
   type: change
@@ -63,6 +69,8 @@ type: change
 # Show permission elevation dialog when accepting a plan with autopilot to prevent…
 
 **GitHub Copilot CLI** · 2026-02-21 · [[Themes/safety-privacy|Safety and Privacy]] · [Official source](https://github.com/github/copilot-cli/releases/tag/v0.0.414) · from [[Releases/GitHub Copilot CLI/github-copilot-cli-2026-02-21-v0-0-414-github-288928471-d3403112|0.0.414]]
+
+Theme classification reviewed: 2026-11-10 · Codex · archived-evidence semantic review. This is not a capability launch-date review.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,7 +95,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

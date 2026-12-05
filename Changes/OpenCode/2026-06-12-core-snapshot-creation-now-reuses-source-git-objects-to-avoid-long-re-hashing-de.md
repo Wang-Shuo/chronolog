@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 5c1888f02b7dd536847d64748bb46c4a177a346a867a6df28156a00494afb761
+machine_hash: 47ab52c723bf334bbdf559947389fcf11bf97228c002b0c99f0d004f8c597958
 product: opencode
 product_name: OpenCode
 record:
@@ -63,6 +63,8 @@ type: change
 # Core Snapshot creation now reuses source Git objects to avoid long re-hashing delays…
 
 **OpenCode** · 2026-06-12 · [[Themes/developer-workflow|Developer Workflow]] · [Official source](https://opencode.ai/changelog/v1.17.4) · from [[Releases/OpenCode/opencode-2026-06-12-v1-17-4-8588f84b|v1.17.4]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -91,7 +93,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
+- Earliest classified record in the tracked set (unreviewed): 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

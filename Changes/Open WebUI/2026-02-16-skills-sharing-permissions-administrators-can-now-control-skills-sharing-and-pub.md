@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 4bd46c882cbf53084a956fb6b022b72b10f77a82cfc9d6a36c082e2c2b97b0d5
+machine_hash: c0aff06ef391d0ed512384551aa606e9c0f1bb358c287b3faee5eeddc8da49d2
 product: open-webui
 product_name: Open WebUI
 record:
@@ -63,6 +63,8 @@ type: change
 # 🔐 **Skills sharing permissions.** Administrators can now control skills sharing…
 
 **Open WebUI** · 2026-02-16 · [[Themes/collaboration|Collaboration]] · [Official source](https://github.com/open-webui/open-webui/releases/tag/v0.8.2) · from [[Releases/Open WebUI/open-webui-2026-02-16-v0-8-2-github-286715828-a462c4be|v0.8.2]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -94,7 +96,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
+- Earliest classified record in the tracked set (unreviewed): 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -1,23 +1,24 @@
 ---
 card_id: github-copilot-cli-2026-05-19-ca9fab
 date: '2026-05-19'
-description: 'GitHub Copilot CLI · 2026-05-19 · Context Window: Document attachment
-  paths are included in context so the agent can reference pasted file paths, including…'
+description: 'GitHub Copilot CLI · 2026-05-19 · Agent Mode: Document attachment paths
+  are included in context so the agent can reference pasted file paths, including
+  Windows…'
 diffusion:
-  first_in_tracked: '[[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click
-    to select a range]]'
+  first_in_tracked: '[[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents,
+    new docs]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 2435
+  lag_days: 1048
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
-  theme: context-window
+  theme: agent-mode
   tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: change
-machine_hash: e8b352ba73b947bd2791f33c3878c2e76b5756b98c20328f491f02ee0a668cdc
+machine_hash: c0917014be71257ba49a7974092f46ec3565e39c74f62f0d8ef4968aafe34e42
 product: github-copilot-cli
 product_name: GitHub Copilot CLI
 record:
@@ -41,29 +42,21 @@ record:
   slug: document-attachment-paths-are-included-in-context-so-the-agent-can-reference-pas
   source_release: github-copilot-cli-2026-05-19-v1-0-49-github-324640083-4bf093b8
   source_type: github_releases
-  theme: context-window
-  theme_matches:
-  - matched_terms:
-    - agent
-    score: 50
-    theme: agent-mode
-  - matched_terms:
-    - context
-    score: 50
-    theme: context-window
-  theme_resolution: manual-semantic-rule-v1
+  theme: agent-mode
+  theme_resolution: semantic-boundary-review-v1
   title: Document attachment paths are included in context so the agent can reference
     pasted…
   type: change
 related_changes:
-- '[[Changes/Lovable/2026-05-18-draw-on-images|Draw on images]]'
-- '[[Changes/Claude Code/2026-05-19-improved-the-read-tool-to-return-a-truncated-first-page-with-a-partial-view-noti|Improved
-  the Read tool to return a truncated first page with a "PARTIAL view" notice…]]'
-- '[[Changes/Claude Code/2026-05-19-the-post-survey-follow-up-hint-now-appears-after-every-non-dismiss-survey-respon|The
-  post-survey follow-up hint now appears after every non-dismiss survey response…]]'
+- '[[Changes/Dify/2026-05-19-3-agent-mode-changes-in-1-14-2|3 Agent Mode changes in
+  1.14.2]]'
+- '[[Changes/Gemini/2026-05-19-gemini-spark-is-your-24-7-personal-ai-agent|Gemini
+  Spark is your 24/7 personal AI agent]]'
+- '[[Changes/GitHub Copilot CLI/2026-05-19-4-agent-mode-changes-in-v1-0-49|4 Agent
+  Mode changes in v1.0.49]]'
 source_release: '[[Releases/GitHub Copilot CLI/github-copilot-cli-2026-05-19-v1-0-49-github-324640083-4bf093b8|github-copilot-cli-2026-05-19-v1-0-49-github-324640083-4bf093b8]]'
 source_type: github_releases
-theme: context-window
+theme: agent-mode
 title: Document attachment paths are included in context so the agent can reference
   pasted…
 type: change
@@ -72,7 +65,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # Document attachment paths are included in context so the agent can reference pasted…
 
-**GitHub Copilot CLI** · 2026-05-19 · [[Themes/context-window|Context Window]] · [Official source](https://github.com/github/copilot-cli/releases/tag/v1.0.49) · from [[Releases/GitHub Copilot CLI/github-copilot-cli-2026-05-19-v1-0-49-github-324640083-4bf093b8|1.0.49]]
+**GitHub Copilot CLI** · 2026-05-19 · [[Themes/agent-mode|Agent Mode]] · [Official source](https://github.com/github/copilot-cli/releases/tag/v1.0.49) · from [[Releases/GitHub Copilot CLI/github-copilot-cli-2026-05-19-v1-0-49-github-324640083-4bf093b8|1.0.49]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -98,16 +93,16 @@ type: change
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Context Window
+## Nearby in Agent Mode
 
-- Earlier: 2026-05-19 · Claude Code · [[Changes/Claude Code/2026-05-19-the-post-survey-follow-up-hint-now-appears-after-every-non-dismiss-survey-respon|The post-survey follow-up hint now appears after every non-dismiss survey response…]]
-- Later: 2026-05-19 · Microsoft 365 Copilot · [[Changes/Microsoft 365 Copilot/2026-05-19-implicit-grounding-in-outlook-microsoft-365-copilot-chat-windows-web-microsoft-3|Implicit Grounding in Outlook Microsoft 365 Copilot Chat Windows…]]
+- Earlier: 2026-05-19 · Gemini · [[Changes/Gemini/2026-05-19-gemini-spark-is-your-24-7-personal-ai-agent|Gemini Spark is your 24/7 personal AI agent]]
+- Later: 2026-05-19 · Microsoft 365 Copilot · [[Changes/Microsoft 365 Copilot/2026-05-19-managing-your-tenant-with-sharepoint-admin-agent-web-sharepoint|Managing your tenant with SharePoint Admin Agent Web (SharePoint)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -8,7 +8,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 95ee9ad90f059b883464754a2b4b0372482c13654d7f13d1b18847296ebc4e0a
+machine_hash: 346a21c47074fcb77236be6b28f7243cbc1a68def981026748f313907dd2b02b
 product: raycast
 product_name: Raycast
 record:
@@ -125,7 +125,7 @@ Source: https://www.raycast.com/changelog/macos/0-65
 - [[Changes/Raycast/2026-06-18-apple-shortcuts-fixed-missing-apple-shortcuts-and-improve-fallback-when-shortcut|Apple Shortcuts : Fixed missing Apple Shortcuts and improve fallback when Shortcuts…]] · Safety and Privacy
 - [[Changes/Raycast/2026-06-18-2-voice-and-audio-changes-in-raycast-macos-0-65|2 Voice and Audio changes in Raycast macos 0.65]] · Voice and Audio
 - [[Changes/Raycast/2026-06-18-introducing-in-place-behavior-for-custom-commands-in-raycast-choose-whether-to-o|Introducing in-place behavior for custom commands in Raycast]] · Reliability and Performance
-- [[Changes/Raycast/2026-06-18-root-search-improved-search-latency-when-contacts-are-included-in-root-search|Root Search : Improved search latency when Contacts are included in root search]] · Reliability and Performance
+- [[Changes/Raycast/2026-06-18-root-search-improved-search-latency-when-contacts-are-included-in-root-search|Root Search : Improved search latency when Contacts are included in root search]] · Interface Experience
 - [[Changes/Raycast/2026-06-18-ai-browser-extension-improvements-for-fetching-the-currently-active-tab-b8506d|AI : Browser extension improvements for fetching the currently active tab]] · Editor Experience
 - [[Changes/Raycast/2026-06-18-ai-all-ai-modes-now-show-their-details-in-model-switchers-and-models-not-availab|AI : All AI Modes now show their details in model switchers and models not available…]] · Model Support
 <!-- chronolog:end -->

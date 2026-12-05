@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: launch
-machine_hash: 65d324fa110431aa75d0f484a7d18885cd46bc7d3780d7d0e2023b8d32cb4170
+machine_hash: 878596f42c2c07542458ddfbd4559383d04687f367ce78616f38dc24c5ae022a
 product: elevenlabs
 product_name: ElevenLabs
 record:
@@ -58,10 +58,16 @@ record:
   source_release: elevenlabs-2026-08-24-2026-08-24-b7c01132
   source_type: elevenlabs_changelog
   theme: agent-mode
+  theme_review:
+    rationale: The archived excerpt supports this product/theme scope.
+    reviewed_on: '2026-11-10'
+    reviewer: Codex · archived-evidence semantic review
+    source_sha256: b6723404e750d9f3f3cf0394901bd3ef719bbb3bc9f65843fea55bd371041e12
+    theme: agent-mode
   title: ElevenAgents
   type: change
 related_changes:
-- '[[Changes/Replit/2026-08-21-agent|Agent]]'
+- '[[Changes/Recraft/2026-08-21-chat-the-agentic-mode|Chat, the agentic mode]]'
 - '[[Changes/Replit/2026-08-21-steer-agent-while-working|Steer Agent while working]]'
 - '[[Changes/Cline/2026-08-22-carry-session-and-client-identity-into-langfuse-traces-for-hub-backed-and-delega|Carry
   session and client identity into Langfuse traces for Hub-backed…]]'
@@ -76,6 +82,8 @@ type: change
 # ElevenAgents
 
 **ElevenLabs** · 2026-08-24 · [[Themes/agent-mode|Agent Mode]] · Launch · [Official source](https://elevenlabs.io/docs/changelog/2026/8/24) · from [[Releases/ElevenLabs/elevenlabs-2026-08-24-2026-08-24-b7c01132|ElevenLabs updates — 2026-08-24]]
+
+Theme classification reviewed: 2026-11-10 · Codex · archived-evidence semantic review. This is not a capability launch-date review.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -97,7 +105,6 @@ type: change
 <!-- chronolog:begin region="context" -->
 ## Also in this release
 
-- [[Changes/ElevenLabs/2026-08-24-sdk-releases|SDK Releases]] · Apps and Integrations
 - [[Changes/ElevenLabs/2026-08-24-swift-sdk|Swift SDK]] · Pricing Model
 - [[Changes/ElevenLabs/2026-08-24-javascript-sdk|JavaScript SDK]] · Apps and Integrations
 - [[Changes/ElevenLabs/2026-08-24-packages|Packages]] · Safety and Privacy
@@ -117,7 +124,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: launch
-machine_hash: 98417e841ce035ecbbcea70f0a99a7546eefedd520ce4bde2428ce76e6400254
+machine_hash: b3739221d0af27059b8df9712b1cbe601cc7f11297629e3b95b31247c7d90fd3
 product: elevenlabs
 product_name: ElevenLabs
 record:
@@ -59,9 +59,10 @@ record:
   title: JavaScript SDK
   type: change
 related_changes:
+- '[[Changes/OpenHands/2026-05-01-2-apps-and-integrations-changes-in-1-7-0|2 Apps
+  and Integrations changes in 1.7.0]]'
 - '[[Changes/Claude Code/2026-05-04-6-apps-and-integrations-changes-in-v2-1-128|6
   Apps and Integrations changes in v2.1.128]]'
-- '[[Changes/ElevenLabs/2026-05-04-sdk-releases|SDK Releases]]'
 - '[[Changes/ElevenLabs/2026-05-04-python-sdk|Python SDK]]'
 source_release: '[[Releases/ElevenLabs/elevenlabs-2026-05-04-2026-05-04-9c04c503|elevenlabs-2026-05-04-2026-05-04-9c04c503]]'
 source_type: elevenlabs_changelog
@@ -74,6 +75,8 @@ type: change
 # JavaScript SDK
 
 **ElevenLabs** · 2026-05-04 · [[Themes/apps-integrations|Apps and Integrations]] · Launch · [Official source](https://elevenlabs.io/docs/changelog/2026/5/4) · from [[Releases/ElevenLabs/elevenlabs-2026-05-04-2026-05-04-9c04c503|ElevenLabs updates — 2026-05-04]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,8 +89,7 @@ type: change
 ## Also in this release
 
 - [[Changes/ElevenLabs/2026-05-04-packages|Packages]] · Voice and Audio
-- [[Changes/ElevenLabs/2026-05-04-android-sdk|Android SDK]] · Mobile and Desktop
-- [[Changes/ElevenLabs/2026-05-04-sdk-releases|SDK Releases]] · Apps and Integrations
+- [[Changes/ElevenLabs/2026-05-04-android-sdk|Android SDK]] · Voice and Audio
 - [[Changes/ElevenLabs/2026-05-04-python-sdk|Python SDK]] · Apps and Integrations
 - [[Changes/ElevenLabs/2026-05-04-workspaces|Workspaces]] · Pricing Model
 <!-- chronolog:end -->
@@ -102,7 +104,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

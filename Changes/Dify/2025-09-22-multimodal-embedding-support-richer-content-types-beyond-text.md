@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: b3940584a9e23acb01394699881b81d8bbac7b9706c130644fe9908d3fd2a173
+machine_hash: 718c53eb025d40a18326c8ed88e7d43c65cfd360596e85517227c0404376eb30
 product: dify
 product_name: Dify
 record:
@@ -60,6 +60,8 @@ type: change
 # **Multimodal Embedding:** Support richer content types beyond text
 
 **Dify** · 2025-09-22 · [[Themes/multimodal|Multimodal Input]] · [Official source](https://github.com/langgenius/dify/releases/tag/1.9.0) · from [[Releases/Dify/dify-2025-09-22-1-9-0-github-249001568-ef530801|1.9.0 – Orchestrating Knowledge, Powering Workflows]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -95,7 +97,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

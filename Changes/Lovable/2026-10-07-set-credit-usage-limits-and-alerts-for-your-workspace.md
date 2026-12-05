@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: policy
-machine_hash: 8d9f246f2c1de5a0b94ff7a76f5487844254d9c1d38672fc6821c930aa34c56d
+machine_hash: b47cf0a904a5e08626add25c12081db660a641a2a2f6567beae127f5b8b2042f
 product: lovable
 product_name: Lovable
 record:
@@ -60,12 +60,12 @@ record:
   title: Set credit usage limits and alerts for your workspace
   type: change
 related_changes:
-- '[[Changes/Raycast/2026-10-05-2-pricing-model-changes-in-raycast-macos-2-6|2 Pricing
-  Model changes in Raycast macos 2.6]]'
 - '[[Changes/Raycast/2026-10-05-2-pricing-model-changes-in-raycast-windows-2-6|2 Pricing
   Model changes in Raycast windows 2.6]]'
 - '[[Changes/Microsoft 365 Copilot/2026-10-06-copilot-analytics-cowork-adoption-and-impact-web-viva-insights|Copilot
   Analytics - Cowork adoption and impact Web (Viva Insights)]]'
+- '[[Changes/Claude/2026-10-07-monthly-api-credits-for-max-and-team-plans|Monthly
+  API credits for Max and Team plans]]'
 source_release: '[[Releases/Lovable/lovable-2026-10-07-2026-10-07-b6b5dd50|lovable-2026-10-07-2026-10-07-b6b5dd50]]'
 source_type: lovable_changelog
 theme: pricing-model
@@ -77,6 +77,8 @@ type: change
 # Set credit usage limits and alerts for your workspace
 
 **Lovable** · 2026-10-07 · [[Themes/pricing-model|Pricing Model]] · Policy · [Official source](https://docs.lovable.dev/changelog) · from [[Releases/Lovable/lovable-2026-10-07-2026-10-07-b6b5dd50|Lovable updates — 2026-10-07]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -95,14 +97,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Pricing Model
 
-- Earlier: 2026-10-06 · Microsoft 365 Copilot · [[Changes/Microsoft 365 Copilot/2026-10-06-copilot-analytics-cowork-adoption-and-impact-web-viva-insights|Copilot Analytics - Cowork adoption and impact Web (Viva Insights)]]
+- Earlier: 2026-10-07 · Claude · [[Changes/Claude/2026-10-07-monthly-api-credits-for-max-and-team-plans|Monthly API credits for Max and Team plans]]
 - Later: 2026-10-08 · Krea · [[Changes/Krea/2026-10-08-let-krea-know-which-workspace-reports-open-source-usage|Let Krea know which workspace reports open-source usage]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

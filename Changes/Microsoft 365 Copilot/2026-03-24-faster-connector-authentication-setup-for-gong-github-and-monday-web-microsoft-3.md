@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 627a0e11bb5053c0db12d4d8df16cba7702d5b5bd8e946d09bda111ffecc12c9
+machine_hash: 9702ed208db730e4704ba5038dccd95233c36cdaa4ba8cb9e156e3482019a209
 product: microsoft-365-copilot
 product_name: Microsoft 365 Copilot
 record:
@@ -81,6 +81,8 @@ type: change
 # Faster connector authentication setup for Gong, GitHub, and Monday…
 
 **Microsoft 365 Copilot** · 2026-03-24 · [[Themes/account-access|Account and Access]] · [Official source](https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes#march-24-2026) · from [[Releases/Microsoft 365 Copilot/microsoft-365-copilot-2026-03-24-2026-03-24-bbda4f48|Microsoft 365 Copilot updates — 2026-03-24]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -117,7 +119,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

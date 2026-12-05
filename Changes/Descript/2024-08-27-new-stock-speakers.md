@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 90b8ccc0a6b8b54cc5b93c5043bb02288ba35b2e72aa1fc6f790006aa87eeffa
+machine_hash: c90049ba6d6a3c2a1e675638cb312e1ca5455bb976df8a89027f2d8db6b4ab52
 product: descript
 product_name: Descript
 record:
@@ -67,6 +67,8 @@ type: change
 # New stock speakers
 
 **Descript** · 2024-08-27 · [[Themes/interface-experience|Interface Experience]] · Launch · [Official source](https://feedback.descript.com/changelog/release-version-97) · from [[Releases/Descript/descript-2024-08-27-66cdf5a851f2c1fb7962ec40-174db0e1|Release Version 97]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -95,7 +97,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

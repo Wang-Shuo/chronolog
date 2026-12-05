@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 917dd7215a11e2cd9a3c0c1caf75235acaebdfff0e0105f3a03728cdfbbbcc82
+machine_hash: 93d91905c0cacc9987c1a2b3c628e90faa3bc0a9540b9470bea9d3f252c7e4d3
 product: claude-code
 product_name: Claude Code
 record:
@@ -72,6 +72,8 @@ type: change
 # Added manual URL paste fallback during MCP OAuth authentication
 
 **Claude Code** · 2026-02-28 · [[Themes/account-access|Account and Access]] · [Official source](https://github.com/anthropics/claude-code/releases/tag/v2.1.63) · from [[Releases/Claude Code/claude-code-2026-02-28-v2-1-63-github-291579549-8767ab9c|v2.1.63]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -104,7 +106,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

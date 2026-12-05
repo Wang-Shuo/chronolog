@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 02bac72d2f2078cd519fc2f2f89d926b8d8ea8cff7f05d179b7d3b9c885fb3f8
+machine_hash: ad30a62c5d1172a2d8d1eebb6df55647d4e3177eb6fe5b1481c94201cbcfa6b3
 product: cursor
 product_name: Cursor
 record:
@@ -65,6 +65,8 @@ type: change
 # Sonnet 3.7 thinking: We've made a few improvements to 3.7 prompting
 
 **Cursor** · 2025-03-11 · [[Themes/model-support|Model Support]] · [Official source](https://cursor.com/changelog/0-47-x) · from [[Releases/Cursor/cursor-2025-03-11-0-47-x-https-cursor-com-changelog-0-47-x-eebf8f2e|Reliability, Keyboard Shortcuts & Early access opt-in]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -96,7 +98,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

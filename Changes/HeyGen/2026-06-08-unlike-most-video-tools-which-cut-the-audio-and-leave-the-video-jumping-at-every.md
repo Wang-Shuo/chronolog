@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 27b8025b049de02c9aa17909616c4199e4c75fdf58aea739b991af7a404ae626
+machine_hash: e257eaa90c43f717b2d848a717477570734a43aab1e9a3b3b17936439eb1edfa
 product: heygen
 product_name: HeyGen
 record:
@@ -63,6 +63,8 @@ type: change
 # Unlike most video tools, which cut the audio and leave the video jumping at every…
 
 **HeyGen** · 2026-06-08 · [[Themes/voice|Voice and Audio]] · [Official source](https://heygen.noticeable.news/publications/introducing-speech-cleanup) · from [[Releases/HeyGen/heygen-2026-06-08-https-heygen-noticeable-news-publications-introducing-speech-cle-f2468f36|Introducing Speech Cleanup]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -89,7 +91,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

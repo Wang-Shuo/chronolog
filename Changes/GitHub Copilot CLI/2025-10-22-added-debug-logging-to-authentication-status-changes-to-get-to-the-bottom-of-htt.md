@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 810472877818f977373992042a25d60404b9002406a5d460ed80187ac4e7415f
+machine_hash: 03121e19385f4981b8b726e1e972b125c009e552342324af7a122073c4d15139
 product: github-copilot-cli
 product_name: GitHub Copilot CLI
 record:
@@ -60,6 +60,8 @@ type: change
 # Added debug logging to authentication status changes to get to the bottom…
 
 **GitHub Copilot CLI** · 2025-10-22 · [[Themes/account-access|Account and Access]] · [Official source](https://github.com/github/copilot-cli/releases/tag/v0.0.348) · from [[Releases/GitHub Copilot CLI/github-copilot-cli-2025-10-22-v0-0-348-github-256199917-0456772f|0.0.348]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,7 +88,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

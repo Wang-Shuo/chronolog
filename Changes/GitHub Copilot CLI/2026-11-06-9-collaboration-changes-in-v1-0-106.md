@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 6f24a975b038e6d15ec09d6e016858833cd775b250a6ac3aaaa2839a205353af
+machine_hash: d853ce72bb5d7d26b2a26c036cd0c48581e43a263a05e56bb54332def4f6e388
 product: github-copilot-cli
 product_name: GitHub Copilot CLI
 record:
@@ -72,8 +72,8 @@ record:
   title: 9 Collaboration changes in v1.0.106
   type: change
 related_changes:
-- '[[Changes/OpenClaw/2026-11-05-allows-authorized-native-commands-to-restore-archived-source-sessions-and-report|Allows
-  authorized native commands to restore archived source sessions, and reports…]]'
+- '[[Changes/Dify/2026-11-04-4-collaboration-changes-in-1-19-0|4 Collaboration changes
+  in 1.19.0]]'
 - '[[Changes/Qoder/2026-11-05-2-collaboration-changes-in-qoder-0-5-5|2 Collaboration
   changes in Qoder 0.5.5]]'
 - '[[Changes/Descript/2026-11-06-import-from-other-projects-now-shows-every-project-in-your-drive-not-just-ones-s|Import
@@ -89,6 +89,8 @@ type: change
 # 9 Collaboration changes in v1.0.106
 
 **GitHub Copilot CLI** · 2026-11-06 · [[Themes/collaboration|Collaboration]] · Digest · [Official source](https://github.com/github/copilot-cli/releases/tag/v1.0.106) · from [[Releases/GitHub Copilot CLI/github-copilot-cli-2026-11-06-v1-0-106-github-435988160-ec5b15d4|1.0.106]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -149,7 +151,7 @@ Source: https://github.com/github/copilot-cli/releases/tag/v1.0.106
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
+- Earliest classified record in the tracked set (unreviewed): 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

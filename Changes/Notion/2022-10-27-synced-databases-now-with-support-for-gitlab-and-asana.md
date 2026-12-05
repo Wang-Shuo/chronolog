@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: acb5ade4c609dc5d1b056aa28ceb8b79079c502dc6398ed64f5b3be2a7032e6b
+machine_hash: 5bb880aa7bf0c747f23460d919d8512c3cce2658025e4d5754fee8192c307ebe
 product: notion
 product_name: Notion
 record:
@@ -69,6 +69,8 @@ type: change
 # Synced Databases, now with support for GitLab and Asana
 
 **Notion** · 2022-10-27 · [[Themes/collaboration|Collaboration]] · Launch · [Official source](https://www.notion.com/releases/2022-10-27) · from [[Releases/Notion/notion-2022-10-27-https-www-notion-com-releases-2022-10-27-cd4e62b6|New connections to Box, Lucid, and more – bringing additional context and transparency to Notion]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -95,7 +97,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
+- Earliest classified record in the tracked set (unreviewed): 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

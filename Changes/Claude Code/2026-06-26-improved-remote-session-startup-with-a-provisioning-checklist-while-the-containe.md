@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: cd426305f8fa0ee72c137d5787f60b4b106a7b2ad7ac5887ccab4a9717baadfe
+machine_hash: 8166e51c2be1e006c8ab75a296660517ad38ea5c01948102f97419184cff478c
 product: claude-code
 product_name: Claude Code
 record:
@@ -63,6 +63,8 @@ type: change
 # Improved Remote session startup with a provisioning checklist while the container starts
 
 **Claude Code** · 2026-06-26 · [[Themes/projects-workspaces|Projects and Workspaces]] · [Official source](https://github.com/anthropics/claude-code/releases/tag/v2.1.195) · from [[Releases/Claude Code/claude-code-2026-06-26-v2-1-195-github-345467919-2d39e460|v2.1.195]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -90,7 +92,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2022-12-15 · ChatGPT · [[Changes/ChatGPT/2022-12-15-conversation-history-you-ll-soon-be-able-to-view-past-conversations-with-chatgpt|Conversation history: You’ll soon be able to view past conversations with ChatGPT…]]
+- Earliest classified record in the tracked set (unreviewed): 2022-12-15 · ChatGPT · [[Changes/ChatGPT/2022-12-15-conversation-history-you-ll-soon-be-able-to-view-past-conversations-with-chatgpt|Conversation history: You’ll soon be able to view past conversations with ChatGPT…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

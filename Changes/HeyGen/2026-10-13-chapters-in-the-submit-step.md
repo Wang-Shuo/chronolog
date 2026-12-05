@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 04ae8709f7eb42917b00672850dcd8f3d72b0aa600993275d25a560f67645605
+machine_hash: 8c60e4cd185bb596f3fd64a3fd60637b99f55a1698484d99fe653206e4fdc268
 product: heygen
 product_name: HeyGen
 record:
@@ -61,6 +61,8 @@ type: change
 # Chapters in the Submit step
 
 **HeyGen** · 2026-10-13 · [[Themes/editor-experience|Editor Experience]] · Launch · [Official source](https://heygen.noticeable.news/publications/october-2026-enterprise-web-releases) · from [[Releases/HeyGen/heygen-2026-10-13-https-heygen-noticeable-news-publications-october-2026-enterpris-4784ae14|October 2026 Enterprise Web Releases]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -108,7 +110,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

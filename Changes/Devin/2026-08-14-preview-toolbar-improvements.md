@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 6217b3d430346f90da57e412e5e2aa7c3fde20498825a4f280edc5cb384b8a62
+machine_hash: 3b01cab9a4bd6bb7fec617f31cc74264614915588acb0f29278f8cb4f361d389
 product: devin
 product_name: Devin
 record:
@@ -56,11 +56,10 @@ record:
   title: Preview Toolbar Improvements
   type: change
 related_changes:
-- '[[Changes/ChatGPT/2026-08-13-the-initial-experience-includes-my-drive-and-files-and-folders-shared-directly-w|The
-  initial experience includes My Drive and files and folders shared directly with
-  you]]'
 - '[[Changes/Claude Code/2026-08-13-hardened-the-auto-generated-cross-session-messaging-socket-directory-on-shared-t|Hardened
   the auto-generated cross-session messaging socket directory on shared /tmp]]'
+- '[[Changes/Lovable/2026-08-13-build-dashboards-from-your-snowflake-semantic-views|Build
+  dashboards from your Snowflake semantic views]]'
 - '[[Changes/Windsurf/2026-08-13-devin-local|Devin Local]]'
 source_release: '[[Releases/Devin/devin-2026-08-14-2026-08-14-e5550355|devin-2026-08-14-2026-08-14-e5550355]]'
 source_type: devin_changelog
@@ -73,6 +72,8 @@ type: change
 # Preview Toolbar Improvements
 
 **Devin** · 2026-08-14 · [[Themes/collaboration|Collaboration]] · Launch · [Official source](https://docs.devin.ai/release-notes/2026) · from [[Releases/Devin/devin-2026-08-14-2026-08-14-e5550355|Devin updates — 2026-08-14]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -106,7 +107,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
+- Earliest classified record in the tracked set (unreviewed): 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

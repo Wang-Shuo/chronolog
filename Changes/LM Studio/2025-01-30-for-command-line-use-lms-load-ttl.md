@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: a75bca8e8366726bd40e37083c22e4de5aa18288fd0b089f9bdbe93f91c2bdd8
+machine_hash: 6eb76029caf68998d020a1ec408b777590ccbd765fd2ee48962c21f3dcfd031a
 product: lm-studio
 product_name: LM Studio
 record:
@@ -43,10 +43,10 @@ record:
   title: 'For command line use: `lms load --ttl `'
   type: change
 related_changes:
-- '[[Changes/Dify/2025-01-22-stop-the-service-command-please-execute-in-the-docker-directory|Stop
-  the service，Command, please execute in the docker directory]]'
 - '[[Changes/Cursor/2025-01-23-update-0-45-12-13-update-infrastructure-improvements-the-f1-check-for-updates-co|UPDATE
   (0.45.12-13): Update infrastructure improvements]]'
+- '[[Changes/AnythingLLM/2025-01-29-breakout-latex-plugin-for-delims-by-timothycarambat-in-https-github-com-mintplex|breakout
+  latex plugin for delims]]'
 - '[[Changes/Devin/2025-01-30-this-information-helps-you-debug-why-devin-is-stuck-or-taking-a-long-time-use-it|This
   information helps you debug why Devin is stuck or taking a long time]]'
 source_release: '[[Releases/LM Studio/lm-studio-2025-01-30-0-3-9-82c1097f|lm-studio-2025-01-30-0-3-9-82c1097f]]'
@@ -60,6 +60,8 @@ type: change
 # For command line use: `lms load --ttl `
 
 **LM Studio** · 2025-01-30 · [[Themes/developer-workflow|Developer Workflow]] · [Official source](https://lmstudio.ai/changelog/lmstudio/lmstudio-v0.3.9) · from [[Releases/LM Studio/lm-studio-2025-01-30-0-3-9-82c1097f|LM Studio 0.3.9]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -95,7 +97,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
+- Earliest classified record in the tracked set (unreviewed): 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

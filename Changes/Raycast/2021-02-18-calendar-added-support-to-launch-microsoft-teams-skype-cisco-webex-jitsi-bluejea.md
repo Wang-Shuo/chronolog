@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 5d9f96b52df23d99ebf50d8777317519b182fb60291d19a82f311a91d4455f34
+machine_hash: 9a14e0f5d805e49dc7c38eb1db53085f7270b4edb2f39aad8c8671fb8a5927c5
 product: raycast
 product_name: Raycast
 record:
@@ -65,6 +65,8 @@ type: change
 # Calendar: Added support to launch Microsoft Teams , Skype , Cisco Webex , Jitsi…
 
 **Raycast** · 2021-02-18 · [[Themes/collaboration|Collaboration]] · [Official source](https://www.raycast.com/changelog/macos-v1/1-8-0) · from [[Releases/Raycast/raycast-2021-02-18-macos-v1-1-8-0-1ce4c677|Raycast macos-v1 1.8.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -94,7 +96,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
+- Earliest classified record in the tracked set (unreviewed): 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

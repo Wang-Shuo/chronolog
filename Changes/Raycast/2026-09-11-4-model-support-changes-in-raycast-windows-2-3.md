@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 763ab3fd28bb3bf5bc2d8158e81c76e14f9502f37318f54a89fe833c21336628
+machine_hash: c6f07363ac4dc5fb562face49135e36dbc1920ea24ac9ed90e2a14244f83c259
 product: raycast
 product_name: Raycast
 record:
@@ -64,6 +64,8 @@ type: change
 # 4 Model Support changes in Raycast windows 2.3
 
 **Raycast** · 2026-09-11 · [[Themes/model-support|Model Support]] · Digest · [Official source](https://www.raycast.com/changelog/windows/2-3) · from [[Releases/Raycast/raycast-2026-09-11-windows-2-3-dbd3d8f1|Raycast windows 2.3]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -108,7 +110,7 @@ Source: https://www.raycast.com/changelog/windows/2-3
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

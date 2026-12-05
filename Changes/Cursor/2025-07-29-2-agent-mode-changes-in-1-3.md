@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: dd5f0612509a96ee7006b27bc59c75d6d5d59e6815277c539ce40b048f0bc92e
+machine_hash: e394bad4cd23a75039008ac7629b5ab83f7fa122d5c69021ba1d34ec8fd0f108
 product: cursor
 product_name: Cursor
 record:
@@ -58,6 +58,8 @@ type: change
 # 2 Agent Mode changes in 1.3
 
 **Cursor** · 2025-07-29 · [[Themes/agent-mode|Agent Mode]] · Digest · [Official source](https://cursor.com/changelog/1-3) · from [[Releases/Cursor/cursor-2025-07-29-1-3-https-cursor-com-changelog-1-3-d153efc3|Shared terminal with Agent, context usage in chat, and faster edits]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -95,7 +97,7 @@ Source: https://cursor.com/changelog/1-3
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

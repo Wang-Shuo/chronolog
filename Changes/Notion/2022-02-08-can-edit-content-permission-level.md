@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 01506bb7a797d59ee7faaff020e8ee6d80b1329fbd64e2a24b8a6df96db30167
+machine_hash: f89ed165b3dfa4a0d7882b20d0bc13243ac46c6b5487e5d8021c6584af383e1d
 product: notion
 product_name: Notion
 record:
@@ -69,6 +69,8 @@ type: change
 # Can Edit Content permission level
 
 **Notion** · 2022-02-08 · [[Themes/safety-privacy|Safety and Privacy]] · Launch · [Official source](https://www.notion.com/releases/2022-02-08) · from [[Releases/Notion/notion-2022-02-08-https-www-notion-com-releases-2022-02-08-786c2af6|New database permissions 🔒]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -98,7 +100,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

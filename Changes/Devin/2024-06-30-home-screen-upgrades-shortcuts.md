@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 7c06f0be7042927f9ae49d913d7aa8bc0673ecf118f2b728a13c7ee5bbade994
+machine_hash: 260d934a5455ccb67309d96fc095ddcb91eaa0cc7af770ec6a15d34b148fafd8
 product: devin
 product_name: Devin
 record:
@@ -64,6 +64,8 @@ type: change
 # Home Screen Upgrades & Shortcuts
 
 **Devin** · 2024-06-30 · [[Themes/reliability-performance|Reliability and Performance]] · Launch · [Official source](https://docs.devin.ai/release-notes/2024) · from [[Releases/Devin/devin-2024-06-30-2024-06-30-4d26680d|Devin updates — 2024-06-30]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -91,7 +93,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 2f5bc69dfcc8e73c92a9736f661cc7dabd89b904907722530d5f1c81009a83c1
+machine_hash: 1b9cc7d53f6413fb185b46580e5a22c053a23feeaf1492294375130086085b36
 product: elevenlabs
 product_name: ElevenLabs
 record:
@@ -50,8 +50,9 @@ record:
   title: JavaScript SDK
   type: change
 related_changes:
+- '[[Changes/Codex CLI/2025-10-25-3-apps-and-integrations-changes-in-rust-v0-50-0|3
+  Apps and Integrations changes in rust-v0.50.0]]'
 - '[[Changes/ElevenLabs/2025-10-27-mcp-servers|MCP Servers]]'
-- '[[Changes/ElevenLabs/2025-10-27-sdk-releases|SDK Releases]]'
 - '[[Changes/ElevenLabs/2025-10-27-python-sdk|Python SDK]]'
 source_release: '[[Releases/ElevenLabs/elevenlabs-2025-10-27-2025-10-27-a0636583|elevenlabs-2025-10-27-2025-10-27-a0636583]]'
 source_type: elevenlabs_changelog
@@ -64,6 +65,8 @@ type: change
 # JavaScript SDK
 
 **ElevenLabs** · 2025-10-27 · [[Themes/apps-integrations|Apps and Integrations]] · Launch · [Official source](https://elevenlabs.io/docs/changelog/2025/10/27) · from [[Releases/ElevenLabs/elevenlabs-2025-10-27-2025-10-27-a0636583|ElevenLabs updates — 2025-10-27]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -78,7 +81,6 @@ type: change
 ## Also in this release
 
 - [[Changes/ElevenLabs/2025-10-27-mcp-servers|MCP Servers]] · Apps and Integrations
-- [[Changes/ElevenLabs/2025-10-27-sdk-releases|SDK Releases]] · Apps and Integrations
 - [[Changes/ElevenLabs/2025-10-27-supported-llm-models|Supported LLM Models]] · Model Support
 - [[Changes/ElevenLabs/2025-10-27-python-sdk|Python SDK]] · Apps and Integrations
 - [[Changes/ElevenLabs/2025-10-27-agents-platform|Agents Platform]] · Agent Mode
@@ -97,7 +99,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

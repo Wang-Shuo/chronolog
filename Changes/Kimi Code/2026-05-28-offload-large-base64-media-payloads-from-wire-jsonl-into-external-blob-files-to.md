@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 240c6726d02ce25972cc15eeffe24c82b7bc2b6979dbc7c7d5603404a1d7554b
+machine_hash: 7814e389194bfb4377d7b39e3d630a9a5ef63b61e3f6999f0ab688419ffa40f2
 product: kimi-code
 product_name: Kimi Code
 record:
@@ -67,6 +67,8 @@ type: change
 # Offload large base64 media payloads from `wire.jsonl` into external blob files…
 
 **Kimi Code** · 2026-05-28 · [[Themes/reliability-performance|Reliability and Performance]] · [Official source](https://github.com/MoonshotAI/kimi-code/blob/main/docs/en/release-notes/changelog.md) · from [[Releases/Kimi Code/kimi-code-2026-05-28-0-5-0-ecce1ca9|Kimi Code 0.5.0 (2026-05-28)]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -98,7 +100,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

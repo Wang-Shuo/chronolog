@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: b2a8a6919b346995b62866d8a4265423c7179edbcd592204efc00e77478cca78
+machine_hash: 1d5ad94b14d6d74b592589a4d128f028a5a0fe9005d1c5068358bb5d28539d69
 product: superwhisper
 product_name: Superwhisper
 record:
@@ -57,6 +57,8 @@ type: change
 # Many other macOS 27 fixes
 
 **Superwhisper** · 2026-09-03 · [[Themes/mobile-desktop|Mobile and Desktop]] · [Official source](https://superwhisper.com/changelog?platform=macos) · from [[Releases/Superwhisper/superwhisper-2026-09-03-macos-2-18-3-d0995f85|Superwhisper macOS 2.18.3]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -82,7 +84,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

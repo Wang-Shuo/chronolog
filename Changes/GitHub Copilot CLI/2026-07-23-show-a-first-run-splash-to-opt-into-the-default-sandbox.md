@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 94bd58ba7402c0bac35c745d0cd8c176989adaaacda2a5e262ac9cdeacc57f77
+machine_hash: 9bb3fc5499481c4691f0cf8ba75734fadd14a67d9a64b9bf6924e8cb3b652cf4
 product: github-copilot-cli
 product_name: GitHub Copilot CLI
 record:
@@ -43,8 +43,8 @@ record:
   title: Show a first-run splash to opt into the default sandbox
   type: change
 related_changes:
-- '[[Changes/v0/2026-07-21-typed-prompts-survive-clarifying-questions-permission-approvals-and-queued-submi|Typed
-  prompts survive clarifying questions, permission approvals, and queued…]]'
+- '[[Changes/Codex CLI/2026-07-21-17-safety-and-privacy-changes-in-rust-v0-145-0|17
+  Safety and Privacy changes in rust-v0.145.0]]'
 - '[[Changes/Claude Code/2026-07-22-3-safety-and-privacy-changes-in-v2-1-218|3 Safety
   and Privacy changes in v2.1.218]]'
 - '[[Changes/ChatGPT/2026-07-23-health-is-built-with-layered-privacy-and-security-safeguards-connected-medical-r|Health
@@ -60,6 +60,8 @@ type: change
 # Show a first-run splash to opt into the default sandbox
 
 **GitHub Copilot CLI** · 2026-07-23 · [[Themes/safety-privacy|Safety and Privacy]] · [Official source](https://github.com/github/copilot-cli/releases/tag/v1.0.74) · from [[Releases/GitHub Copilot CLI/github-copilot-cli-2026-07-23-v1-0-74-github-358979195-44813cc5|1.0.74]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -90,7 +92,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

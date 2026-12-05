@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: baa01f828d3845fdc0734a15914f30b7e5097a8f850e798a206c10665d6b8b72
+machine_hash: fc83f93acca5be138c78ef035bda530dd8552c358f7fab4c4e0fafa9af23f4aa
 product: codex-cli
 product_name: Codex CLI
 record:
@@ -48,9 +48,9 @@ record:
   title: 4 Interface Experience changes in rust-v0.142.0
   type: change
 related_changes:
-- '[[Changes/Devin/2026-06-19-public-repos-shown-as-disabled-in-repo-picker|Public
-  Repos Shown as Disabled in Repo Picker]]'
 - '[[Changes/Devin/2026-06-19-devin-review-for-gitlab|Devin Review for GitLab]]'
+- '[[Changes/v0/2026-06-19-annotations-mode-lets-you-click-elements-in-the-preview-to-drop-numbered-comment|Annotations
+  mode lets you click elements in the preview to drop numbered comments…]]'
 - '[[Changes/v0/2026-06-19-view-only-members-can-download-a-chat-s-code-as-a-zip-from-the-project-menu|View-only
   members can download a chat''s code as a ZIP from the project menu]]'
 source_release: '[[Releases/Codex CLI/codex-cli-2026-06-22-rust-v0-142-0-github-343189954-a218ab4e|codex-cli-2026-06-22-rust-v0-142-0-github-343189954-a218ab4e]]'
@@ -64,6 +64,8 @@ type: change
 # 4 Interface Experience changes in rust-v0.142.0
 
 **Codex CLI** · 2026-06-22 · [[Themes/interface-experience|Interface Experience]] · Digest · [Official source](https://github.com/openai/codex/releases/tag/rust-v0.142.0) · from [[Releases/Codex CLI/codex-cli-2026-06-22-rust-v0-142-0-github-343189954-a218ab4e|0.142.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -112,7 +114,7 @@ Source: https://github.com/openai/codex/releases/tag/rust-v0.142.0
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

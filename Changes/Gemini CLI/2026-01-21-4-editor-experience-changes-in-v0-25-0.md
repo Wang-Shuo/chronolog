@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 3623db92165d049dfc31a2ca89a2fbab01e09a71475fbeb031a6594b30e7d38f
+machine_hash: 52e2a11b3dd3446189849dd785b71f44d17e2a5e5097cbfb6590949fdea2da66
 product: gemini-cli
 product_name: Gemini CLI
 record:
@@ -65,6 +65,8 @@ type: change
 # 4 Editor Experience changes in v0.25.0
 
 **Gemini CLI** · 2026-01-21 · [[Themes/editor-experience|Editor Experience]] · Digest · [Official source](https://github.com/google-gemini/gemini-cli/releases/tag/v0.25.0) · from [[Releases/Gemini CLI/gemini-cli-2026-01-21-v0-25-0-github-278507155-65088397|Release v0.25.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -106,7 +108,7 @@ Source: https://github.com/google-gemini/gemini-cli/releases/tag/v0.25.0
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

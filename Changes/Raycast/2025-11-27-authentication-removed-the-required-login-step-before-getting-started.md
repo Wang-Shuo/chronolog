@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 8e3fca0661c385267c67c786a2685a7bc61f0fc5ffafc78a9a84ec01c7e15890
+machine_hash: bdff28a70dc251cba8862861b72f1bd0a2edacc9a9361e2eeabf8dc3491229c6
 product: raycast
 product_name: Raycast
 record:
@@ -42,11 +42,12 @@ record:
   title: 'Authentication : Removed the required login step before getting started'
   type: change
 related_changes:
+- "[[Changes/Open WebUI/2025-11-25-breaking-docling-configuration-has-been-consolidated-from-individual-environment|\U0001F527
+  BREAKING: Docling configuration has been consolidated from individual environment…]]"
 - '[[Changes/Dify/2025-11-26-feat-implement-rfc-compliant-oauth-discovery-with-dynamic-scope-selection-for-mc|feat:
   implement RFC-compliant OAuth discovery with dynamic scope selection for MCP…]]'
 - '[[Changes/Google Antigravity/2025-11-26-added-better-error-states-for-onboarding-users-during-authentication-flow|Added
   better error states for onboarding users during authentication flow]]'
-- '[[Changes/Lovable/2025-11-26-temporary-education-logins|Temporary education logins]]'
 source_release: '[[Releases/Raycast/raycast-2025-11-27-windows-0-38-753ad6ba|raycast-2025-11-27-windows-0-38-753ad6ba]]'
 source_type: raycast_changelog
 theme: account-access
@@ -58,6 +59,8 @@ type: change
 # Authentication : Removed the required login step before getting started
 
 **Raycast** · 2025-11-27 · [[Themes/account-access|Account and Access]] · [Official source](https://www.raycast.com/changelog/windows/0-38) · from [[Releases/Raycast/raycast-2025-11-27-windows-0-38-753ad6ba|Raycast windows 0.38]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -79,14 +82,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Account and Access
 
-- Earlier: 2025-11-26 · Lovable · [[Changes/Lovable/2025-11-26-temporary-education-logins|Temporary education logins]]
+- Earlier: 2025-11-26 · Google Antigravity · [[Changes/Google Antigravity/2025-11-26-added-better-error-states-for-onboarding-users-during-authentication-flow|Added better error states for onboarding users during authentication flow]]
 - Later: 2025-12-02 · Codex CLI · [[Changes/Codex CLI/2025-12-02-feat-support-login-as-an-option-on-shell-tool-mcp-by-bolinfest-in-7120|feat: support login as an option on shell-tool-mcp by @bolinfest in ♯7120]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

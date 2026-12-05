@@ -1,0 +1,29 @@
+{
+  "version": 2,
+  "status": "predeclared; no new holdout selected yet",
+  "purpose": "Evaluate the final primary-theme workflow on unseen ordinary archive records without replacing the failed v1 result.",
+  "population": "Original ordinary, non-digest cards in _pipeline/p0-20261110/before-cards.json, including records a classifier may subsequently retire. Candidate isolation or retirement must not remove cases from the evaluation denominator.",
+  "exclusions": [
+    "All card IDs in _scripts/semantic_reviews.yaml",
+    "All card IDs in docs/review-2026-11-10/latest-samples.json",
+    "All card IDs in tests/golden/m2/cards.json and existing classifier regression fixtures",
+    "All card IDs in prior semantic calibration, diagnostic, and confirmatory artifacts",
+    "Any additional record inspected or used during model development, recorded in development-exclusions-v2.json before selection"
+  ],
+  "strata": "Within each of the 45 products, sort the full original ordinary population by date then card_id; split at floor(n/2) into earlier and later halves before removing exclusions.",
+  "selection": "Choose the two remaining cards with the smallest SHA-256(seed + | + card_id) in every product/period stratum. If any stratum has fewer than two eligible records, report the design constraint before inspecting selected records; do not substitute easier records.",
+  "seed": "p0-semantic-model-confirmatory-20261110-v2",
+  "planned_sample_size": 180,
+  "freeze_before_selection": [
+    "Classifier, input cleaning, taxonomy, prompt, model revision and sampling configuration",
+    "Production application path used for ordinary cards, including historical refresh",
+    "Complete exclusion-ID list and source-population fingerprint"
+  ],
+  "prediction": "Save predictions from the final application path before label review. Do not apply source-bound editorial corrections to unseen cases.",
+  "label_view": "Product, date, source title, complete archived quotations, and the corresponding source release title. Hide previous themes, classifier predictions, and model rationales.",
+  "label_rule": "Exactly one primary theme, uncategorized for insufficient or mixed evidence, or skip for non-events, following the frozen public theme definitions. No alternative-label credit or post-score relabeling.",
+  "scoring": "Exact agreement over all 180 selected cases. Missing, invalid, unresolved and failed predictions count as incorrect. Report product/period results and the binomial interval alongside the sample proportion.",
+  "numeric_target": 0.9,
+  "interpretation": "An equal-product stratified sample, not a card-count-weighted census. Agent-assisted labels are not independent human signoff. A development score, fixed regression sample, or numeric pass alone cannot establish completion of the entire P0.",
+  "failure_policy": "Keep the frozen sample, labels and result unchanged. Do not repeatedly draw new holdouts until one passes. Any further development must explicitly retire this holdout and document a materially different method and validation design."
+}

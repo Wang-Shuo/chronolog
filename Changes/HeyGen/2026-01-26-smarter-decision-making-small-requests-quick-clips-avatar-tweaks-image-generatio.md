@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: change
-machine_hash: 9a0ab2e924d7248c0ac8eb6ec008312d8095b1e0b6f8fd52ccd072ef2d33b92d
+machine_hash: 286b9a4b6db9f5f78b9dcda5b0fa5f1a7d1edbbdbe2c3588c7e48978576c0916
 product: heygen
 product_name: HeyGen
 record:
@@ -54,8 +54,8 @@ record:
   title: Smarter decision-making Small requests…
   type: change
 related_changes:
-- '[[Changes/Z.ai API/2026-01-14-we-ve-launched-glm-image-a-state-of-the-art-image-generation-model-built-on-a-mu|We’ve
-  launched GLM-Image, a state-of-the-art image generation model built…]]'
+- '[[Changes/Z.ai API/2026-01-14-the-update-significantly-enhances-performance-in-knowledge-intensive-scenarios-w|The
+  update significantly enhances performance in knowledge-intensive scenarios…]]'
 - '[[Changes/Ollama/2026-01-16-2-image-generation-changes-in-v0-14-3|2 Image Generation
   changes in v0.14.3]]'
 - '[[Changes/Cursor/2026-01-22-image-generation|Image generation]]'
@@ -70,6 +70,8 @@ type: change
 # Smarter decision-making Small requests…
 
 **HeyGen** · 2026-01-26 · [[Themes/image-generation|Image Generation]] · [Official source](https://heygen.noticeable.news/publications/introducing-our-new-video-agent) · from [[Releases/HeyGen/heygen-2026-01-26-https-heygen-noticeable-news-publications-introducing-our-new-vi-0688891b|Introducing our new Video Agent]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -97,7 +99,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-06-26 · Descript · [[Changes/Descript/2023-06-26-text-to-image-generation|Text-to-image generation]]
+- Earliest classified record in the tracked set (unreviewed): 2023-06-26 · Descript · [[Changes/Descript/2023-06-26-text-to-image-generation|Text-to-image generation]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -8,7 +8,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 4f40369776a122c9ac7714e0865fcaa3f57231f5feade5945519aa54a62c89c4
+machine_hash: 9d4dc95b599ce672f31f052c3ca77c5f905325ffde3e04c4d09596b6fee0d1fc
 product: raycast
 product_name: Raycast
 record:
@@ -62,8 +62,8 @@ Source: https://www.raycast.com/changelog/macos-v1/0-26-3
 
 - [[Changes/Raycast/2020-09-08-added-the-lock-screen-command-to-the-raycast-system-extension-simply-execute-the|Added the Lock Screen command to the Raycast System extension]] · Developer Workflow
 - [[Changes/Raycast/2020-09-08-3-apps-and-integrations-changes-in-raycast-macos-v1-0-26-3|3 Apps and Integrations changes in Raycast macos-v1 0.26.3]] · Apps and Integrations
-- [[Changes/Raycast/2020-09-08-calendar-check-your-schedule-and-join-conference-calls|Calendar: Check your schedule and join conference calls]] · Automation and Scheduling
-- [[Changes/Raycast/2020-09-08-drafts|Drafts]] · Developer Workflow
+- [[Changes/Raycast/2020-09-08-calendar-check-your-schedule-and-join-conference-calls|Calendar: Check your schedule and join conference calls]] · Interface Experience
+- [[Changes/Raycast/2020-09-08-drafts|Drafts]] · Interface Experience
 - [[Changes/Raycast/2020-09-08-2-interface-experience-changes-in-raycast-macos-v1-0-26-3|2 Interface Experience changes in Raycast macos-v1 0.26.3]] · Interface Experience
 <!-- chronolog:end -->
 

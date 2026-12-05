@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: pricing
-machine_hash: 312bc119c46343390b76cf31dc41aef9703ff9930b7b5bd014f179542be65bbc
+machine_hash: 3b4be757127ed2bc196de8da209809ffc3255ced8fcf7ebb179347f609f6a7a7
 product: notion
 product_name: Notion
 record:
@@ -71,6 +71,8 @@ type: change
 # Extended free access for startups — including unlimited AI
 
 **Notion** · 2023-04-27 · [[Themes/pricing-model|Pricing Model]] · Pricing · [Official source](https://www.notion.com/releases/2023-04-27) · from [[Releases/Notion/notion-2023-04-27-https-www-notion-com-releases-2023-04-27-8f30da0c|Notion 2.23: Slack integration 2.0 + wiki page verification]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -102,7 +104,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

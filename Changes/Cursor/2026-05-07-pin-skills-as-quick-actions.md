@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 32baf1b57ee6c825f8fcfe28fe13c96aa2f9fb01695e48b29426881a39270c61
+machine_hash: aeedbe210d5c596e21cc1f321750f668cc93dd1b0328baa5ff70f04bbf69f3dd
 product: cursor
 product_name: Cursor
 record:
@@ -42,8 +42,8 @@ record:
   title: Pin skills as quick actions
   type: change
 related_changes:
-- '[[Changes/Claude Code/2026-05-06-updated-the-tui-fullscreen-startup-banner-to-describe-additional-renderer-benefi|Updated
-  the /tui fullscreen startup banner to describe additional renderer…]]'
+- '[[Changes/Windsurf/2026-05-06-improved-reliability-of-devin-local-agent|Improved
+  reliability of Devin Local agent]]'
 - '[[Changes/Claude Code/2026-05-07-improved-memory-usage-by-releasing-warm-spare-background-workers-under-memory-pr|Improved
   memory usage by releasing warm-spare background workers under memory pressure]]'
 - '[[Changes/Codex CLI/2026-05-07-2-reliability-and-performance-changes-in-rust-v0-129-0|2
@@ -59,6 +59,8 @@ type: change
 # Pin skills as quick actions
 
 **Cursor** · 2026-05-07 · [[Themes/reliability-performance|Reliability and Performance]] · Launch · [Official source](https://cursor.com/changelog/05-07-26) · from [[Releases/Cursor/cursor-2026-05-07-3-3-https-cursor-com-changelog-05-07-26-9d8a16d3|PR Review, Build Plan in Parallel, and Split PRs]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -91,7 +93,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

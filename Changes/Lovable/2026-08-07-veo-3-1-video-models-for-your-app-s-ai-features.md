@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: c62bbf57fe5c3253a1ebb474db7bf51bb6241bcd5e861bdd03fce4b38d5783b2
+machine_hash: f836990045c2e39c9bb23cca87aefd719ab16aa96b337bb1682db4318c3c9e1e
 product: lovable
 product_name: Lovable
 record:
@@ -46,8 +46,8 @@ record:
   title: Veo 3.1 video models for your app's AI features
   type: change
 related_changes:
-- '[[Changes/Claude Code/2026-08-07-changed-the-bash-tool-description-to-always-note-that-command-output-is-displaye|Changed
-  the Bash tool description to always note that command output is displayed…]]'
+- '[[Changes/Superwhisper/2026-08-06-introducing-the-s1-family-of-models|Introducing
+  the S1 family of models]]'
 - '[[Changes/Codex CLI/2026-08-07-13-model-support-changes-in-rust-v0-147-0|13 Model
   Support changes in rust-v0.147.0]]'
 - '[[Changes/Lovable/2026-08-07-reworked-ai-model-training-settings|Reworked AI model
@@ -63,6 +63,8 @@ type: change
 # Veo 3.1 video models for your app's AI features
 
 **Lovable** · 2026-08-07 · [[Themes/model-support|Model Support]] · Launch · [Official source](https://docs.lovable.dev/changelog) · from [[Releases/Lovable/lovable-2026-08-07-2026-08-07-d8d80b64|Lovable updates — 2026-08-07]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -89,7 +91,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

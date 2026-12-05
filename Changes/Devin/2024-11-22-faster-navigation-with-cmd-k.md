@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 68028ae33f5d4df26e9fc2dbc2a338358c8143126108060705930c4f9ffdc468
+machine_hash: 867ace2f1b6ddbe2d0d6ddd2d7a3ce55c51a4f28f01c38e2b2e16a58c0c2bf55
 product: devin
 product_name: Devin
 record:
@@ -57,8 +57,8 @@ record:
   title: Faster navigation with cmd-k
   type: change
 related_changes:
-- '[[Changes/ChatGPT/2024-11-22-the-new-chat-button-has-been-moved-to-the-left-of-the-model-picker-to-be-easier|The
-  new chat button has been moved to the left of the Model Picker to be easier to access]]'
+- '[[Changes/ChatGPT/2024-11-22-improved-mobile-web-experience|Improved Mobile Web
+  Experience]]'
 - '[[Changes/ChatGPT/2024-11-22-sidebar-redesign-e6413a|Sidebar redesign]]'
 - '[[Changes/Devin/2024-11-22-bulk-import-secrets|Bulk import secrets]]'
 source_release: '[[Releases/Devin/devin-2024-11-22-2024-11-22-acc63d9d|devin-2024-11-22-2024-11-22-acc63d9d]]'
@@ -72,6 +72,8 @@ type: change
 # Faster navigation with cmd-k
 
 **Devin** · 2024-11-22 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://docs.devin.ai/release-notes/2024) · from [[Releases/Devin/devin-2024-11-22-2024-11-22-acc63d9d|Devin updates — 2024-11-22]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -99,7 +101,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

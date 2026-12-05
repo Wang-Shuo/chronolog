@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: e548876d5ca6287b8cbac9f62e518028d97b062ba4d0f9dce510a2891b5db8f1
+machine_hash: ed29bcb402988c2687e489e0e23343edba53fe73ae4e151e4eb2dc59e5be83b5
 product: cursor
 product_name: Cursor
 record:
@@ -62,6 +62,8 @@ type: change
 # Better Jupyter Support
 
 **Cursor** · 2023-05-17 · [[Themes/context-window|Context Window]] · [Official source](https://cursor.com/changelog/0-2-16) · from [[Releases/Cursor/cursor-2023-05-17-0-2-16-https-cursor-com-changelog-0-2-16-e0618ec3|Terminal Debugger, and our biggest bug bash yet]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -93,7 +95,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

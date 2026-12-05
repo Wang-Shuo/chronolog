@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 62c1fb93188949f84254ea78da7db5fbbcbe083bd63316ec8c08ec4179790c5d
+machine_hash: 47232da51fce7b0d836058e6f57d06610566bab0a909c612f8d9ad5257612cce
 product: claude
 product_name: Claude
 record:
@@ -49,15 +49,21 @@ record:
   theme: model-support
   theme_matches: []
   theme_resolution: manual-semantic-rule-v2
+  theme_review:
+    rationale: The archived excerpt supports this product/theme scope.
+    reviewed_on: '2026-11-10'
+    reviewer: Codex · archived-evidence semantic review
+    source_sha256: ccb95f489f26b46c4811e434d30a67e1f86a7e138d31134cbb46480289522925
+    theme: model-support
   title: Claude Opus 4.7 launch
   type: change
 related_changes:
+- '[[Changes/Codex CLI/2026-04-15-3-model-support-changes-in-rust-v0-121-0|3 Model
+  Support changes in rust-v0.121.0]]'
 - '[[Changes/Raycast/2026-04-15-ai-gpt-5-4-mini-for-free-during-the-raycast-beta|AI
   : GPT-5.4 Mini for free during the Raycast Beta]]'
 - '[[Changes/Raycast/2026-04-15-ai-we-switched-to-gpt-5-4-mini-as-the-free-model-during-the-raycast-beta|AI
   : We switched to GPT-5.4 Mini as the free model during the Raycast Beta]]'
-- '[[Changes/Superwhisper/2026-04-15-tweaks-to-model-library-filtering-interface|Tweaks
-  to model library filtering interface]]'
 source_release: '[[Releases/Claude/claude-2026-04-16-2026-04-16-08a687e8|claude-2026-04-16-2026-04-16-08a687e8]]'
 source_type: claude_changelog
 theme: model-support
@@ -69,6 +75,8 @@ type: change
 # Claude Opus 4.7 launch
 
 **Claude** · 2026-04-16 · [[Themes/model-support|Model Support]] · Launch · [Official source](https://support.claude.com/en/articles/12138966-release-notes#h_5415f092c2) · from [[Releases/Claude/claude-2026-04-16-2026-04-16-08a687e8|Claude updates — 2026-04-16]]
+
+Theme classification reviewed: 2026-11-10 · Codex · archived-evidence semantic review. This is not a capability launch-date review.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -84,14 +92,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Model Support
 
-- Earlier: 2026-04-15 · Superwhisper · [[Changes/Superwhisper/2026-04-15-tweaks-to-model-library-filtering-interface|Tweaks to model library filtering interface]]
+- Earlier: 2026-04-15 · Raycast · [[Changes/Raycast/2026-04-15-ai-we-switched-to-gpt-5-4-mini-as-the-free-model-during-the-raycast-beta|AI : We switched to GPT-5.4 Mini as the free model during the Raycast Beta]]
 - Later: 2026-04-16 · Claude Code · [[Changes/Claude Code/2026-04-16-3-model-support-changes-in-v2-1-111|3 Model Support changes in v2.1.111]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

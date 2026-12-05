@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: e9b292d608cad6d4974925947e709f4c41bdcfc4debb6c560629bdd0877c5a9e
+machine_hash: 8938ebf4de23ad293ba9cb5dac6b95f79dba48df8f098f9547ec3a7f72e2c124
 product: claude-code
 product_name: Claude Code
 record:
@@ -64,6 +64,8 @@ type: change
 # Claude Code now shows a one-time notice when your npm global install can't auto-update
 
 **Claude Code** · 2026-05-28 · [[Themes/reliability-performance|Reliability and Performance]] · [Official source](https://github.com/anthropics/claude-code/releases/tag/v2.1.153) · from [[Releases/Claude Code/claude-code-2026-05-28-v2-1-153-github-330532213-2fa9c18a|v2.1.153]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -94,7 +96,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

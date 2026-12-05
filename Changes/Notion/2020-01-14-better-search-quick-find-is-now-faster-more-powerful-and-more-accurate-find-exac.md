@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 993d32006d556cd2f4e9fb08b78d886a60bf68585db8feb3da49e5741f0fff70
+machine_hash: b33382304582b331aea1a45866ec815da7467ed1588b1de1acffde16b77317bd
 product: notion
 product_name: Notion
 record:
@@ -72,6 +72,8 @@ type: change
 # Better search 🔍 Quick Find is now faster, more powerful, and more accurate
 
 **Notion** · 2020-01-14 · [[Themes/multimodal|Multimodal Input]] · [Official source](https://www.notion.com/releases/2020-01-14) · from [[Releases/Notion/notion-2020-01-14-https-www-notion-com-releases-2020-01-14-e42cbd41|Notion 2.7 🎊]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -101,7 +103,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

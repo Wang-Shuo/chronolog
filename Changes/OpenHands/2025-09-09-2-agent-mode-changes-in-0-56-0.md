@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 53547ae431b70550b78ccde46887bd8c8caf1b1438f3701b5a612e9a4d94c042
+machine_hash: cfcf38daa2bc87060a563eefd2e6f51f27952d219a027838069628fbf03f93a3
 product: openhands
 product_name: OpenHands
 record:
@@ -44,9 +44,10 @@ record:
   title: 2 Agent Mode changes in 0.56.0
   type: change
 related_changes:
-- '[[Changes/Replit/2025-09-05-general-agent|General Agent]]'
 - '[[Changes/Replit/2025-09-05-plan-mode|Plan mode]]'
 - '[[Changes/ElevenLabs/2025-09-08-agents-platform|Agents Platform]]'
+- '[[Changes/OpenHands/2025-09-09-added-new-microagent-management-feature-by-hieptl-in-https-github-com-all-hands|Added
+  new microagent management feature]]'
 source_release: '[[Releases/OpenHands/openhands-2025-09-09-0-56-0-github-245867616-0d832853|openhands-2025-09-09-0-56-0-github-245867616-0d832853]]'
 source_type: github_releases
 theme: agent-mode
@@ -58,6 +59,8 @@ type: change
 # 2 Agent Mode changes in 0.56.0
 
 **OpenHands** · 2025-09-09 · [[Themes/agent-mode|Agent Mode]] · Digest · [Official source](https://github.com/OpenHands/OpenHands/releases/tag/0.56.0) · from [[Releases/OpenHands/openhands-2025-09-09-0-56-0-github-245867616-0d832853|0.56.0 - 2025-09-09]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -73,20 +76,20 @@ Source: https://github.com/OpenHands/OpenHands/releases/tag/0.56.0
 <!-- chronolog:begin region="context" -->
 ## Also in this release
 
-- [[Changes/OpenHands/2025-09-09-added-new-microagent-management-feature-by-hieptl-in-https-github-com-all-hands|Added new microagent management feature]] · Other changes
+- [[Changes/OpenHands/2025-09-09-added-new-microagent-management-feature-by-hieptl-in-https-github-com-all-hands|Added new microagent management feature]] · Agent Mode
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Agent Mode
 
 - Earlier: 2025-09-08 · ElevenLabs · [[Changes/ElevenLabs/2025-09-08-agents-platform|Agents Platform]]
-- Later: 2025-09-10 · Codex CLI · [[Changes/Codex CLI/2025-09-10-3436-make-user-agent-optional-3436|♯3436 Make user_agent optional (♯3436)]]
+- Later: 2025-09-12 · Cursor · [[Changes/Cursor/2025-09-12-3-agent-mode-changes-in-1-6|3 Agent Mode changes in 1.6]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

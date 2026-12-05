@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 1c09a0dce183d43c77b95dbc38a8c6a2c94e2828ee788bb2fd2f7eceed7543f7
+machine_hash: e9f0480c75f429287454e1dc9bffa2f34ea1c683f709d3604186ab644a10d5c0
 product: cursor
 product_name: Cursor
 record:
@@ -62,6 +62,8 @@ type: change
 # Command-K Autoselect: We've also added automatic selection for Command-K!
 
 **Cursor** · 2024-05-03 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://cursor.com/changelog/0-33-x) · from [[Releases/Cursor/cursor-2024-05-03-0-33-x-https-cursor-com-changelog-0-33-x-f8df9c65|Networking Stability, Command-K Autoselect]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,7 +89,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

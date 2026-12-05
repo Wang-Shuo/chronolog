@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: c56e2ad132546919584c739679fc3bb36f2e51a72ecb450ddba07b7178e3eaf0
+machine_hash: 78014c89f49d46724db871d6e6118b86010320b8cd41eab892bb5625142f5b95
 product: claude
 product_name: Claude
 record:
@@ -64,6 +64,8 @@ type: change
 # Claude for Excel improvements
 
 **Claude** · 2026-02-05 · [[Themes/model-support|Model Support]] · Launch · [Official source](https://support.claude.com/en/articles/12138966-release-notes#h_1376eb5946) · from [[Releases/Claude/claude-2026-02-05-2026-02-05-46bfa67d|Claude updates — 2026-02-05]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -88,7 +90,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

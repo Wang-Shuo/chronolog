@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: pricing
-machine_hash: 86c044c933aba399d9078cbfda09fa0163acf23e2d0814f5ca0449b1886563bf
+machine_hash: 25e8b7d1353c4035d7039a2ec4a1b7ca75bece95b517cb380ab5230211fc2ff1
 product: gemini
 product_name: Gemini
 record:
@@ -49,8 +49,8 @@ record:
     subscribers
   type: change
 related_changes:
-- '[[Changes/Descript/2024-08-14-ai-usage-monitoring-in-settings|AI Usage monitoring
-  in Settings]]'
+- '[[Changes/Aider/2024-08-13-improved-token-and-cost-reporting-for-infinite-output|Improved
+  token and cost reporting for infinite output]]'
 - '[[Changes/Aider/2024-08-20-improved-cost-estimate-logic-for-caching|Improved cost
   estimate logic for caching]]'
 - '[[Changes/Dify/2024-09-03-4-pricing-model-changes-in-0-7-3|4 Pricing Model changes
@@ -67,6 +67,8 @@ type: change
 # Access to related content now available for Gemini for Google Workspace add-on subscribers
 
 **Gemini** · 2024-09-04 · [[Themes/pricing-model|Pricing Model]] · Pricing · [Official source](https://gemini.google/us/release-notes/?hl=en) · from [[Releases/Gemini/gemini-2024-09-04-2024-09-04-aa1a42e9|Gemini updates — 2024-09-04]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -93,7 +95,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

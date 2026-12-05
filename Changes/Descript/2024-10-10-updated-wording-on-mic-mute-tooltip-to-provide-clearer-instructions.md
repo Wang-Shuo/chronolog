@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 373440969710fd263c7239b648c9cec3bcf0fa8f6d2f973107f038c0b1080b1b
+machine_hash: 998f842471ce77ea7a8438c7d130ca880b742268b898644cccbe0d3cd87eb0f7
 product: descript
 product_name: Descript
 record:
@@ -59,6 +59,8 @@ type: change
 # Updated wording on Mic mute tooltip to provide clearer instructions
 
 **Descript** · 2024-10-10 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://feedback.descript.com/changelog/rooms-beta-progress-update) · from [[Releases/Descript/descript-2024-10-10-6707098f3b81b493fa60dc1a-c901d569|Rooms beta — progress update]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,7 +88,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

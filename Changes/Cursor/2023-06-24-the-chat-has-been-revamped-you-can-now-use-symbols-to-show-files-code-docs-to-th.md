@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 34e2a0f37bad4848917aca5a83c84f5ddf1cdb0903f85c3205267fefa7a56676
+machine_hash: 78752cc5f2cdc09a3ce9fde002da46425cd09f42e39b852319688ab03a198a43
 product: cursor
 product_name: Cursor
 record:
@@ -62,6 +62,8 @@ type: change
 # Chat v2
 
 **Cursor** · 2023-06-24 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://cursor.com/changelog/0-2-34) · from [[Releases/Cursor/cursor-2023-06-24-0-2-34-https-cursor-com-changelog-0-2-34-fabeac56|Chat v2]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -84,7 +86,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

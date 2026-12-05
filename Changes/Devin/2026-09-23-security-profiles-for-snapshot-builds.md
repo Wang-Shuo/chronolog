@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: c6ea441956444e48ed2cc7d7de252f7625b5d12dffdbf2ad6ab84b60f8583ecb
+machine_hash: 9b066f9e73f4e420b701b706ad5c9b7b4e99b839d40578701d28012b66306ce1
 product: devin
 product_name: Devin
 record:
@@ -59,6 +59,8 @@ type: change
 # Security Profiles for Snapshot Builds
 
 **Devin** · 2026-09-23 · [[Themes/safety-privacy|Safety and Privacy]] · Launch · [Official source](https://docs.devin.ai/release-notes/2026) · from [[Releases/Devin/devin-2026-09-23-2026-09-23-6719e501|Devin updates — 2026-09-23]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -102,7 +104,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: pricing
-machine_hash: 1958d7c54efe1e5cbcb8ade80eb843e9d9e4fda96646762be54c74b4a0656b03
+machine_hash: 9bdee5627143c4f5c4f76bf220c0ee2099cb0ac40a50f540b2ffd88f51c49828
 product: recraft
 product_name: Recraft
 record:
@@ -63,6 +63,8 @@ type: change
 # New external model: HiDream I1 Dev
 
 **Recraft** · 2025-04-09 · [[Themes/pricing-model|Pricing Model]] · Pricing · [Official source](https://feedback.recraft.ai/changelog/new-external-model-hidream-i1-dev) · from [[Releases/Recraft/recraft-2025-04-09-68af32619ce7c3b4e11ed349-7223fe1a|New external model: HiDream I1 Dev]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,7 +89,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

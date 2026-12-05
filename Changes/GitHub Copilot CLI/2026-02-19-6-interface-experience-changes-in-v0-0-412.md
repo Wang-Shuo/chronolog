@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 1eda469b1fdbe9d3108ad2c6e9a35d6406f46bf259a491a355e30b2af6756956
+machine_hash: cc4ce5d65f5ee20c5239bd0fe1f4a04fbb4edfdb62ffb22cdb6df66ddea901a1
 product: github-copilot-cli
 product_name: GitHub Copilot CLI
 record:
@@ -71,6 +71,8 @@ type: change
 # 6 Interface Experience changes in v0.0.412
 
 **GitHub Copilot CLI** · 2026-02-19 · [[Themes/interface-experience|Interface Experience]] · Digest · [Official source](https://github.com/github/copilot-cli/releases/tag/v0.0.412) · from [[Releases/GitHub Copilot CLI/github-copilot-cli-2026-02-19-v0-0-412-github-288488873-f50c4c60|0.0.412]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -116,7 +118,7 @@ Source: https://github.com/github/copilot-cli/releases/tag/v0.0.412
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

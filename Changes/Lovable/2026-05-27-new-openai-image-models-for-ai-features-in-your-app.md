@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: ed9cac74361da5d13f2629beac764168c2b235f87d7e98be80d750a864283c2b
+machine_hash: 74ae7c0a9ebbc907a1391a3fb4c774fbe3401bef2e263a6d34a32d80aa7b7c57
 product: lovable
 product_name: Lovable
 record:
@@ -52,10 +52,10 @@ record:
   title: New OpenAI image models for AI features in your app
   type: change
 related_changes:
+- '[[Changes/Kimi Code/2026-05-26-2-model-support-changes-in-kimi-code-0-3-0|2 Model
+  Support changes in Kimi Code 0.3.0]]'
 - '[[Changes/Claude Code/2026-05-27-2-model-support-changes-in-v2-1-152|2 Model Support
   changes in v2.1.152]]'
-- '[[Changes/Gemini CLI/2026-05-27-refactor-decouple-auto-model-description-and-configuration-from-releasechannel-b|refactor:
-  decouple auto model description and configuration from releaseChannel]]'
 - '[[Changes/Kimi Code/2026-05-27-use-one-retry-classification-for-transient-llm-failures-across-regular-turns-and|Use
   one retry classification for transient LLM failures across regular turns…]]'
 source_release: '[[Releases/Lovable/lovable-2026-05-27-2026-05-27-889fd52e|lovable-2026-05-27-2026-05-27-889fd52e]]'
@@ -69,6 +69,8 @@ type: change
 # New OpenAI image models for AI features in your app
 
 **Lovable** · 2026-05-27 · [[Themes/model-support|Model Support]] · Launch · [Official source](https://docs.lovable.dev/changelog) · from [[Releases/Lovable/lovable-2026-05-27-2026-05-27-889fd52e|Lovable updates — 2026-05-27]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -101,7 +103,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

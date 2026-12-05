@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: policy
-machine_hash: 61a630a31ce1c421543270e9316a6262795d75baff13efec5450246442cf2ffc
+machine_hash: 447cf91b3ed402e01c265a2dc3abdbdc7ef6b5a0e0886ab69c9552fa27216d42
 product: claude-code
 product_name: Claude Code
 record:
@@ -51,10 +51,10 @@ record:
     would…
   type: change
 related_changes:
+- '[[Changes/ChatGPT/2026-10-16-chatgpt-slides-lets-you-create-presentations-and-keep-working-on-them-with-your|ChatGPT
+  Slides lets you create presentations and keep working on them with your team…]]'
 - '[[Changes/Open WebUI/2026-10-16-2-collaboration-changes-in-v0-12-3|2 Collaboration
   changes in v0.12.3]]'
-- '[[Changes/v0/2026-10-16-team-avatar-changes-show-immediately-in-the-scope-switcher-instead-of-a-cached-i|Team
-  avatar changes show immediately in the scope switcher instead of a cached image]]'
 - '[[Changes/OpenClaw/2026-10-18-review-the-conversation-before-publishing-the-link-exposes-existing-and-future-u|Review
   the conversation before publishing]]'
 source_release: '[[Releases/Claude Code/claude-code-2026-10-19-v2-1-304-github-417677344-46c4d994|claude-code-2026-10-19-v2-1-304-github-417677344-46c4d994]]'
@@ -69,6 +69,8 @@ type: change
 # Added a warning on Pro and Max plans when resuming an inactive conversation would…
 
 **Claude Code** · 2026-10-19 · [[Themes/collaboration|Collaboration]] · Policy · [Official source](https://github.com/anthropics/claude-code/releases/tag/v2.1.304) · from [[Releases/Claude Code/claude-code-2026-10-19-v2-1-304-github-417677344-46c4d994|v2.1.304]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -102,7 +104,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
+- Earliest classified record in the tracked set (unreviewed): 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

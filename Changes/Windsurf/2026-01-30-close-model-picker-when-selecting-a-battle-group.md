@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 8fdf3a2d6ac4503df8f6d7fe8df35a3700db0562b86566df1b8ffcb5fa0ca5ca
+machine_hash: 389712f1e896a78faf11a2b056b5bfddfe706343847b3049f1eace5afd3fb0b6
 product: windsurf
 product_name: Windsurf
 record:
@@ -70,6 +70,8 @@ type: change
 # Close model picker when selecting a battle group
 
 **Windsurf** · 2026-01-30 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://docs.devin.ai/desktop/changelog#v1-9544-26) · from [[Releases/Windsurf/windsurf-2026-01-30-v1-9544-26-d0f1a050|v1.9544.26]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -94,7 +96,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

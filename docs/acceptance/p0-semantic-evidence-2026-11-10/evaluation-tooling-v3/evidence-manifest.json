@@ -1,0 +1,57 @@
+{
+  "scope": "v3 scoring/replay tooling, synthetic tests, prior development compatibility and preselection exposure reconciliation; no new classifier-quality result.",
+  "source_copies": {
+    "_scripts/semantic_evaluation.py": {
+      "copy": "source/_scripts/semantic_evaluation.py",
+      "sha256": "f1c9e594d25703b23854c5d437eb8743140c11fdb7182c3644e7797973c4175b"
+    },
+    "_scripts/replay_semantic_classification.py": {
+      "copy": "source/_scripts/replay_semantic_classification.py",
+      "sha256": "d5b7ad9ae56d4f368f210929f5f1a7874a4391d7317be122e4471dded62b816e"
+    },
+    "_scripts/score_semantic_classification.py": {
+      "copy": "source/_scripts/score_semantic_classification.py",
+      "sha256": "f0f52bcb4309e64c5f600419a1d6eabcd4ec74879d510f953dcc9ee2f885884d"
+    },
+    "tests/test_semantic_evaluation.py": {
+      "copy": "source/tests/test_semantic_evaluation.py",
+      "sha256": "8d1185e62b149667f83b0706da8cd70771f30a8a9f8d854ba0a1e4854622e218"
+    },
+    "README.md": {
+      "copy": "source/README.md",
+      "sha256": "b9a2034c3949949f0295e5bc9c8dca5c07e475a677e438c0b7c67a2f99309188"
+    },
+    "docs/acceptance/p0-semantic-evidence-2026-11-10/README.md": {
+      "copy": "source/docs/acceptance/p0-semantic-evidence-2026-11-10/README.md",
+      "sha256": "79234ce737a0e4897e9c0b0044561f52f1af319bc8f7a74b70d907e252f880d6"
+    }
+  },
+  "files_sha256": {
+    "allocation-current.json": "1524224b587ec28e377730a05c824cbaa111396684581f937bfc09fc5484757e",
+    "current-design-verification.log": "4e2543a2532009519c7f8e13056edd96d07605ec6553bb5351eb982281d5bc0c",
+    "current-exclusion-ids.json": "46a3383be6e4ba10e47484a2d2fad0513c0a9c7a36d79a99c5e2d4ec9551b579",
+    "development-exclusions-before-status-exposure.json": "1639e6f5618d8004a9b92baa69eddcca448193f685d458ac8aa595b509a30740",
+    "development-replay.json": "158cdaa23b9131ab9a7cd3cf3d2d42dc09fdbc3513d3f4c53663cb674b7dacf6",
+    "full-tests.log": "1946606f68c8e715e58ff4c2fe83278b167b35a9d36543ab6e6ddf7ab76d7318",
+    "legacy-compatibility.json": "f9beabd30701d17facc3b541305d2e0ebdb101e8ef879f324c857ddda2e5262d",
+    "prior-design-verification.log": "b0d09a5859113c7d08996e767a353d059aac8f210a5ef5be162d5ebf0003a02b",
+    "protocol-current.json": "2f39a57cab7f8aafb0e8e8d17c341714bf1a1195b3930e4c7a674effb6e6e50f",
+    "reconcile_status_exposure.py": "829f3c0b5d68a3f2d8d5d28fb5b280f4d29fcbf0d164631c678a900e767cbe36",
+    "source/README.md": "b9a2034c3949949f0295e5bc9c8dca5c07e475a677e438c0b7c67a2f99309188",
+    "source/_scripts/replay_semantic_classification.py": "d5b7ad9ae56d4f368f210929f5f1a7874a4391d7317be122e4471dded62b816e",
+    "source/_scripts/score_semantic_classification.py": "f0f52bcb4309e64c5f600419a1d6eabcd4ec74879d510f953dcc9ee2f885884d",
+    "source/_scripts/semantic_evaluation.py": "f1c9e594d25703b23854c5d437eb8743140c11fdb7182c3644e7797973c4175b",
+    "source/docs/acceptance/p0-semantic-evidence-2026-11-10/README.md": "79234ce737a0e4897e9c0b0044561f52f1af319bc8f7a74b70d907e252f880d6",
+    "source/tests/test_semantic_evaluation.py": "8d1185e62b149667f83b0706da8cd70771f30a8a9f8d854ba0a1e4854622e218",
+    "status-exposure-paths.json": "79e874bf321dd2b61655e755968d95fa782feade6bac6820b993e89537bcc469",
+    "status-exposure-reconciliation.json": "30060af5cf64a387ff097d78a47b375dcd74ce359bb3617319266a3d18703946",
+    "status-exposure-registration.log": "4e2543a2532009519c7f8e13056edd96d07605ec6553bb5351eb982281d5bc0c",
+    "targeted-tests.log": "f97585e5361f80303772a0c6bbce57f7d30e8024c1f84902b6f3ea6cc104860f",
+    "tooling-verification.log": "97d0ad386e953060f994ff5b6bd855313b6cb1f1b2b1dca70f36f51d44df959f",
+    "validation-replay.json": "bbdabe18634ca3b723b91ff8a249a3f310d278659eb0fb4bbfa349be3a940d15",
+    "verification.json": "04f6bec8e5b800788cd24d10c41d4a9b1b25c3680d35f36e41334a7a27f05fa3",
+    "verify_tooling.py": "13f816dc84468986aa677145f24595622bc34fcae9a0d2acbffb3b8f3a4c7978"
+  },
+  "new_independent_holdout_selected": false,
+  "candidate_installed": false
+}

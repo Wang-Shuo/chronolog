@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 51e3ef3280c948892c999794b8b626404369e4e05367eb6bb4475ee167d67e37
+machine_hash: 8e2d486949ac2d641d31473106b3be2b87c5438b636252727811cab9f837e06a
 product: openhands
 product_name: OpenHands
 record:
@@ -58,6 +58,8 @@ type: change
 # Specialize CodeAct into micro agents
 
 **OpenHands** · 2024-08-29 · [[Themes/agent-mode|Agent Mode]] · [Official source](https://github.com/OpenHands/OpenHands/releases/tag/0.9.1) · from [[Releases/OpenHands/openhands-2024-08-29-0-9-1-github-172623217-f264bb36|0.9.1 - 2024-08-29]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -77,13 +79,13 @@ type: change
 ## Nearby in Agent Mode
 
 - Earlier: 2024-08-27 · Aider · [[Changes/Aider/2024-08-27-improved-shell-command-prompting|Improved shell command prompting]]
-- Later: 2024-09-04 · Open WebUI · [[Changes/Open WebUI/2024-09-04-user-agent-in-comfyui-added-default-headers-in-comfyui-to-fix-access-issues-impr|🛠️ User Agent in ComfyUI]]
+- Later: 2024-09-04 · OpenHands · [[Changes/OpenHands/2024-09-04-files-display-updated-content-after-agent-edit-by-amanape-in-https-github-com-al|Files display updated content after agent edit]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

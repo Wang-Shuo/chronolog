@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 6a7dc6bb6a827780730afee51629a358956b67e411fde33bc4b362ef7b877b59
+machine_hash: 24621f4564117823f465655e62c7aa42bd0a8b02b01132375c6c2d520caff6ce
 product: github-copilot-cli
 product_name: GitHub Copilot CLI
 record:
@@ -60,6 +60,8 @@ type: change
 # preToolUse hooks now respect modifiedArgs/updatedInput, and additionalContext fields
 
 **GitHub Copilot CLI** · 2026-04-10 · [[Themes/apps-integrations|Apps and Integrations]] · [Official source](https://github.com/github/copilot-cli/releases/tag/v1.0.24) · from [[Releases/GitHub Copilot CLI/github-copilot-cli-2026-04-10-v1-0-24-github-307762816-30170266|1.0.24]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,7 +89,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

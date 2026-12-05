@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: cfa61614493acc73ee4c22c90587f95d03b615cce4c75ba5b140d183cb6053c1
+machine_hash: ac7b507044f0a73165df43cda0d5450bdd22496ffb661b56c0c0a67240ca8bea
 product: google-antigravity
 product_name: Google Antigravity
 record:
@@ -64,6 +64,8 @@ type: change
 # Pick Flash Lite, Flash, or Pro for an automation when you create or edit it
 
 **Google Antigravity** · 2026-10-15 · [[Themes/automation-scheduling|Automation and Scheduling]] · [Official source](https://antigravity.google/releases?tab=hub&version=2.24.0) · from [[Releases/Google Antigravity/google-antigravity-2026-10-15-rel-hub-2-24-0-5fa4845f|HUB v2.24.0 — Redesigned side panel, /compact, and model choice for automations]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -96,7 +98,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-change-gain-with-volume-automation|Change gain, with volume automation]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-change-gain-with-volume-automation|Change gain, with volume automation]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

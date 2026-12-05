@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: e9875b02de9c2e1d543890e2b04ef028f331cc5f78e8a5451347d2c4482f0f6e
+machine_hash: 1c74c5ba263f8b79a2f5ceb83f7235c20223045c37773b12807f1f56510e0bde
 product: opencode
 product_name: OpenCode
 record:
@@ -58,6 +58,8 @@ type: change
 # MCP servers can now receive the current workspace as a client root
 
 **OpenCode** · 2026-06-14 · [[Themes/apps-integrations|Apps and Integrations]] · Launch · [Official source](https://opencode.ai/changelog/v1.17.7) · from [[Releases/OpenCode/opencode-2026-06-14-v1-17-7-af81a6ed|v1.17.7]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -84,7 +86,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

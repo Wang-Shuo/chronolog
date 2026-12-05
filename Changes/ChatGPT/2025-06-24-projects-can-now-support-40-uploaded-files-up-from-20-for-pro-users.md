@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 8668c3487baa621bbbc898f3209c34a98b12cf69208528f9480081117d63dd9c
+machine_hash: bd0c5392fe40da1ccb3016afb8209b2e8404f88101b2b201d55e367c45ef4acf
 product: chatgpt
 product_name: ChatGPT
 record:
@@ -62,6 +62,8 @@ type: change
 # Project file limit increased (Pro)
 
 **ChatGPT** · 2025-06-24 · [[Themes/file-data|Files and Data]] · [Official source](https://help.openai.com/en/articles/6825453-chatgpt-release-notes#project-file-limit-increased-pro) · from [[Releases/ChatGPT/chatgpt-2025-06-24-project-file-limit-increased-pro-a6870635|Project file limit increased (Pro)]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -84,7 +86,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-in-document-export-there-s-a-field-where-the-user-can-add-the-number-of-seconds|Timecode offset]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-in-document-export-there-s-a-field-where-the-user-can-add-the-number-of-seconds|Timecode offset]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -1,9 +1,9 @@
 ---
 changes_count: 2
 date: '2026-07-04'
-description: 'Windsurf release v3.4.22 on 2026-07-04: 2 tracked changes across Editor
-  Experience, Mobile and Desktop'
-machine_hash: c1817b20528ea7ec42041c952b3d15827bcde38b1e1ae4df576efbceb3a30fb5
+description: 'Windsurf release v3.4.22 on 2026-07-04: 2 tracked changes across Agent
+  Mode, Editor Experience'
+machine_hash: cb698129d2c3c6f9cd4233597ac3441a30a86862a62239f3f897445a880e77dc
 product: windsurf
 product_name: Windsurf
 record:
@@ -43,6 +43,6 @@ Tracked 2 cards from 16 candidate lines.
 
 ## Change Cards
 <!-- chronolog:begin region="cards" -->
-- [[Changes/Windsurf/2026-07-04-devin-desktop|Devin Desktop]] · Mobile and Desktop · Launch
+- [[Changes/Windsurf/2026-07-04-devin-desktop|Devin Desktop]] · Agent Mode · Launch
 - [[Changes/Windsurf/2026-07-04-devin-local|Devin Local]] · Editor Experience · Launch
 <!-- chronolog:end -->

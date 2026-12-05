@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 5aafe3c3acbca797d4cf78af738c38139f58bcb190abb5a4f5d097d993728408
+machine_hash: 2ebb0f884c775e6ea05e6b716e0f4dd5f3acee1ccaedcfc1e3f47a123cb8077f
 product: gemini-cli
 product_name: Gemini CLI
 record:
@@ -61,6 +61,8 @@ type: change
 # refactor: use for...of loop instead of traditional for loop
 
 **Gemini CLI** · 2025-07-01 · [[Themes/automation-scheduling|Automation and Scheduling]] · [Official source](https://github.com/google-gemini/gemini-cli/releases/tag/v0.1.8) · from [[Releases/Gemini CLI/gemini-cli-2025-07-01-v0-1-8-github-229252035-f46324ec|v0.1.8]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -80,8 +82,8 @@ type: change
 - [[Changes/Gemini CLI/2025-07-01-esc-to-exit-privacy-screen-in-error-state-by-scidomino-in-https-github-com-googl|Esc to exit privacy screen in error state]] · Safety and Privacy
 - [[Changes/Gemini CLI/2025-07-01-feat-add-audio-and-video-support-to-read-file-by-santhoshkumarcodes-in-https-git|feat: add audio and video support to read_file]] · Voice and Audio
 - [[Changes/Gemini CLI/2025-07-01-6-developer-workflow-changes-in-v0-1-8|6 Developer Workflow changes in v0.1.8]] · Developer Workflow
-- [[Changes/Gemini CLI/2025-07-01-5-model-support-changes-in-v0-1-8|5 Model Support changes in v0.1.8]] · Model Support
 - [[Changes/Gemini CLI/2025-07-01-29-other-changes-in-v0-1-8|29 other changes in v0.1.8]] · Other changes
+- [[Changes/Gemini CLI/2025-07-01-5-model-support-changes-in-v0-1-8|5 other changes in v0.1.8]] · Other changes
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
@@ -94,7 +96,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-change-gain-with-volume-automation|Change gain, with volume automation]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-change-gain-with-volume-automation|Change gain, with volume automation]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

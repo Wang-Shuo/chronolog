@@ -4,12 +4,12 @@ date: '2026-07-09'
 description: 'ChatGPT · 2026-07-09 · Artifact Creation: ChatGPT Sites lets you turn
   your work or ideas into an interactive website or lightweight app without leaving…'
 diffusion:
-  first_in_tracked: '[[Changes/ChatGPT/2026-07-09-chatgpt-sites-lets-you-turn-your-work-or-ideas-into-an-interactive-website-or-li|ChatGPT
-    Sites lets you turn your work or ideas into an interactive website…]]'
+  first_in_tracked: '[[Changes/Notion/2022-05-10-bring-files-from-pitch-amplitude-grid-hex-into-notion|Bring
+    files from Pitch, Amplitude, GRID & Hex into Notion]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 0
+  lag_days: 1521
   relation: same-theme-chronology
-  role: first-observed
+  role: later-observed
   scope: tracked-products-only
   theme: artifact-creation
   tracked_products_count: 45
@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 00036b58b3081b19dc8ee20ae721f8ced96523bcd506cd322f02aa7152593a3a
+machine_hash: d5bb4ef6d3f68bbf87c626fe4ce2f615f102024d4475938edc6014e678570868
 product: chatgpt
 product_name: ChatGPT
 record:
@@ -56,6 +56,13 @@ record:
   theme_resolution: manual-backfill-review-v1
   title: ChatGPT Sites lets you turn your work or ideas into an interactive website…
   type: change
+related_changes:
+- '[[Changes/Notion/2022-05-10-bring-files-from-pitch-amplitude-grid-hex-into-notion|Bring
+  files from Pitch, Amplitude, GRID & Hex into Notion]]'
+- '[[Changes/Lovable/2025-01-28-when-creating-signup-and-login-flows-lovable-builds-custom-authentication-uis-ta|When
+  creating signup and login flows, Lovable builds custom authentication UIs…]]'
+- '[[Changes/ChatGPT/2026-06-08-interactive-charts-in-answers-chatgpt-can-now-turn-some-answers-into-rich-and-in|Interactive
+  charts in answers]]'
 source_release: '[[Releases/ChatGPT/chatgpt-2026-07-09-introducing-chatgpt-sites-in-public-beta-4d20edcd|chatgpt-2026-07-09-introducing-chatgpt-sites-in-public-beta-4d20edcd]]'
 source_type: chatgpt_changelog
 theme: artifact-creation
@@ -67,6 +74,8 @@ type: change
 # ChatGPT Sites lets you turn your work or ideas into an interactive website…
 
 **ChatGPT** · 2026-07-09 · [[Themes/artifact-creation|Artifact Creation]] · [Official source](https://help.openai.com/en/articles/6825453-chatgpt-release-notes#introducing-chatgpt-sites-in-public-beta) · from [[Releases/ChatGPT/chatgpt-2026-07-09-introducing-chatgpt-sites-in-public-beta-4d20edcd|Introducing ChatGPT Sites in public beta]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,13 +95,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Artifact Creation
 
-- Later: 2026-11-03 · Open WebUI · [[Changes/Open WebUI/2026-11-03-nested-code-previews-preview-now-opens-code-blocks-inside-lists-quotes-and-detai|🧩 Nested code previews. Preview now opens code blocks inside lists, quotes…]]
+- Earlier: 2026-06-08 · ChatGPT · [[Changes/ChatGPT/2026-06-08-interactive-charts-in-answers-chatgpt-can-now-turn-some-answers-into-rich-and-in|Interactive charts in answers]]
+- Later: 2026-10-14 · Qoder · [[Changes/Qoder/2026-10-14-interactive-visualizations-agent-responses-in-local-tasks-can-now-display-intera|Interactive visualizations: Agent responses in local tasks can now display…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry among the 45 tracked products.
+- Earliest classified record in the tracked set (unreviewed): 2022-05-10 · Notion · [[Changes/Notion/2022-05-10-bring-files-from-pitch-amplitude-grid-hex-into-notion|Bring files from Pitch, Amplitude, GRID & Hex into Notion]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

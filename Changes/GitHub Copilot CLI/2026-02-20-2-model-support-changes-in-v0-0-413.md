@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: aaf563276e1a7ca7c82d7e1c59316ed20e22cbc1efe664e042bf3c8a25d17dac
+machine_hash: 1b819d019bd3f71a9b76d4ea07a812460a2a132b9c66d15fefbfbfea6ff374fa
 product: github-copilot-cli
 product_name: GitHub Copilot CLI
 record:
@@ -60,6 +60,8 @@ type: change
 # 2 Model Support changes in v0.0.413
 
 **GitHub Copilot CLI** · 2026-02-20 · [[Themes/model-support|Model Support]] · Digest · [Official source](https://github.com/github/copilot-cli/releases/tag/v0.0.413) · from [[Releases/GitHub Copilot CLI/github-copilot-cli-2026-02-20-v0-0-413-github-288918542-5fe1e9b1|0.0.413]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -92,7 +94,7 @@ Source: https://github.com/github/copilot-cli/releases/tag/v0.0.413
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

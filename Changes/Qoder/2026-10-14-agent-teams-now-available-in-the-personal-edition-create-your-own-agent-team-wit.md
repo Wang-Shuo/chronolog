@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: change
-machine_hash: 9cab94afdc82f4f9b0604b300736f8ca32112be2fd477870a45a535cd86ae79b
+machine_hash: 45a02819d211af8808a8460499996ba6ac9d15d02e5b29871cbdc4810e1ed6ce
 product: qoder
 product_name: Qoder
 record:
@@ -50,8 +50,8 @@ related_changes:
   Mode changes in Kimi Code 2.2.0]]'
 - '[[Changes/Ollama/2026-10-14-a-compact-sibling-nemotron-3-5-bolt-https-ollama-com-library-nemotron-3-5-bolt-d|A
   compact sibling, Nemotron 3.5…]]'
-- '[[Changes/Qoder/2026-10-14-interactive-visualizations-agent-responses-in-local-tasks-can-now-display-intera|Interactive
-  visualizations: Agent responses in local tasks can now display…]]'
+- '[[Changes/Qoder/2026-10-14-locked-use-beta-on-macos-14-4-or-later-enable-locked-use-in-settings-computer-us|Locked
+  use (Beta)]]'
 source_release: '[[Releases/Qoder/qoder-2026-10-14-0-4-7-c98dae8c|qoder-2026-10-14-0-4-7-c98dae8c]]'
 source_type: qoder_changelog
 theme: agent-mode
@@ -63,6 +63,8 @@ type: change
 # **Agent Teams**: Now available in the personal edition
 
 **Qoder** · 2026-10-14 · [[Themes/agent-mode|Agent Mode]] · [Official source](https://changelog.qoder.com/app#0.4.7) · from [[Releases/Qoder/qoder-2026-10-14-0-4-7-c98dae8c|Qoder 0.4.7]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -76,8 +78,8 @@ type: change
 
 - [[Changes/Qoder/2026-10-14-3-apps-and-integrations-changes-in-qoder-0-4-7|3 Apps and Integrations changes in Qoder 0.4.7]] · Apps and Integrations
 - [[Changes/Qoder/2026-10-14-remote-ssh-select-git-branches-in-remote-sessions-and-import-qoder-ide-task-hist|Remote SSH: Select Git branches in remote sessions and import Qoder IDE task…]] · Memory and Personalization
-- [[Changes/Qoder/2026-10-14-interactive-visualizations-agent-responses-in-local-tasks-can-now-display-intera|Interactive visualizations: Agent responses in local tasks can now display…]] · Agent Mode
-- [[Changes/Qoder/2026-10-14-locked-use-beta-on-macos-14-4-or-later-enable-locked-use-in-settings-computer-us|Locked use (Beta)]] · Enterprise and Administration
+- [[Changes/Qoder/2026-10-14-interactive-visualizations-agent-responses-in-local-tasks-can-now-display-intera|Interactive visualizations: Agent responses in local tasks can now display…]] · Artifact Creation
+- [[Changes/Qoder/2026-10-14-locked-use-beta-on-macos-14-4-or-later-enable-locked-use-in-settings-computer-us|Locked use (Beta)]] · Agent Mode
 - [[Changes/Qoder/2026-10-14-collaboration-through-conversation-accounts-with-collaboration-access-can-query|Collaboration through conversation]] · Collaboration
 - [[Changes/Qoder/2026-10-14-skill-evolution-suggestions-improved-readability-in-the-suggestions-popover-with|Skill evolution suggestions]] · Other changes
 <!-- chronolog:end -->
@@ -86,13 +88,13 @@ type: change
 ## Nearby in Agent Mode
 
 - Earlier: 2026-10-14 · Ollama · [[Changes/Ollama/2026-10-14-a-compact-sibling-nemotron-3-5-bolt-https-ollama-com-library-nemotron-3-5-bolt-d|A compact sibling, Nemotron 3.5…]]
-- Later: 2026-10-15 · Codex CLI · [[Changes/Codex CLI/2026-10-15-14-agent-mode-changes-in-rust-v0-163-0|14 Agent Mode changes in rust-v0.163.0]]
+- Later: 2026-10-15 · Google Antigravity · [[Changes/Google Antigravity/2026-10-15-you-can-now-type-compact-to-summarize-a-long-conversation-so-far-and-free-up-roo|Type /compact to summarize a long conversation so far and free up room for the agent…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

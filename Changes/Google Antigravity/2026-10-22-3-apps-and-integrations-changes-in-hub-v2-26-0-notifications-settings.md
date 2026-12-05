@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: f2359de08d76458b1b0939b07f671d9798658c2709581ae8e90edb3204a6aabc
+machine_hash: bf5bd1148298519f49c29339a39d67907ab17f1f02879fb292f5f35fe900aa8e
 product: google-antigravity
 product_name: Google Antigravity
 record:
@@ -68,6 +68,8 @@ type: change
 # 3 Apps and Integrations changes in HUB v2.26.0 — Notifications settings…
 
 **Google Antigravity** · 2026-10-22 · [[Themes/apps-integrations|Apps and Integrations]] · Digest · [Official source](https://antigravity.google/releases?tab=hub&version=2.26.0) · from [[Releases/Google Antigravity/google-antigravity-2026-10-22-rel-hub-2-26-0-335d6d26|HUB v2.26.0 — Notifications settings, docked question prompts, and conversation palette filters]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -103,7 +105,7 @@ Source: https://antigravity.google/releases?tab=hub&version=2.26.0
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

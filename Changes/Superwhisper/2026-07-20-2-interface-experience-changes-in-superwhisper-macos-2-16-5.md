@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: a1a551e804c7f911d6540832f8512c427a88040cd812838e42523a2a4660afb2
+machine_hash: 1486f7fa2e8da5f6f553daa98327eab7fe248887c0a65b40dda7abc604f9cb64
 product: superwhisper
 product_name: Superwhisper
 record:
@@ -60,6 +60,8 @@ type: change
 # 2 Interface Experience changes in Superwhisper macOS 2.16.5
 
 **Superwhisper** · 2026-07-20 · [[Themes/interface-experience|Interface Experience]] · Digest · [Official source](https://superwhisper.com/changelog?platform=macos) · from [[Releases/Superwhisper/superwhisper-2026-07-20-macos-2-16-5-78c5252f|Superwhisper macOS 2.16.5]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -91,7 +93,7 @@ Source: https://superwhisper.com/changelog?platform=macos
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

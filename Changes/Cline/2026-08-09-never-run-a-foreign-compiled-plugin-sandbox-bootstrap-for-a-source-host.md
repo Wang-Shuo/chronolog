@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 646ca383b5191239f5a080ba6336b5dbb3e08e503502474ffe0729366fbb9aff
+machine_hash: bb93c0c59144d66a9bb9d5921777ba6b203ba46b10358d88cff10ec973775cff
 product: cline
 product_name: Cline
 record:
@@ -60,6 +60,8 @@ type: change
 # Never run a foreign compiled plugin-sandbox bootstrap for a source host
 
 **Cline** · 2026-08-09 · [[Themes/safety-privacy|Safety and Privacy]] · [Official source](https://github.com/cline/cline/releases/tag/v4.1.7) · from [[Releases/Cline/cline-2026-08-09-v4-1-7-github-367373350-886ff444|v4.1.7]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -91,7 +93,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

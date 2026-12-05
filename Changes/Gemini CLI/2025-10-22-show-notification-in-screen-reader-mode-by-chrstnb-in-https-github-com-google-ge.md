@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: c3b59ff033ff5eefc4dd276ea6428b54b9e709b9adc9db17347b07fbd6a076b4
+machine_hash: a84eead4e486153a777425b0dd8dae44e688b0ba50a9dd0b11f7877d2a323531
 product: gemini-cli
 product_name: Gemini CLI
 record:
@@ -58,6 +58,8 @@ type: change
 # Show notification in screen reader mode
 
 **Gemini CLI** · 2025-10-22 · [[Themes/accessibility-localization|Accessibility and Localization]] · [Official source](https://github.com/google-gemini/gemini-cli/releases/tag/v0.10.0) · from [[Releases/Gemini CLI/gemini-cli-2025-10-22-v0-10-0-github-256434073-b3dd91c0|Release v0.10.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -77,7 +79,7 @@ type: change
 - [[Changes/Gemini CLI/2025-10-22-7-apps-and-integrations-changes-in-v0-10-0|7 Apps and Integrations changes in v0.10.0]] · Apps and Integrations
 - [[Changes/Gemini CLI/2025-10-22-2-safety-and-privacy-changes-in-v0-10-0|2 Safety and Privacy changes in v0.10.0]] · Safety and Privacy
 - [[Changes/Gemini CLI/2025-10-22-2-context-window-changes-in-v0-10-0|2 Context Window changes in v0.10.0]] · Context Window
-- [[Changes/Gemini CLI/2025-10-22-part-4-6-feat-telemetry-add-memory-monitor-with-activity-aware-recording-and-tes|Part 4/6 feat(telemetry): add memory monitor with activity-aware recording and tests]] · Memory and Personalization
+- [[Changes/Gemini CLI/2025-10-22-part-4-6-feat-telemetry-add-memory-monitor-with-activity-aware-recording-and-tes|Part 4/6 feat(telemetry): add memory monitor with activity-aware recording and tests]] · Reliability and Performance
 - [[Changes/Gemini CLI/2025-10-22-2-interface-experience-changes-in-v0-10-0|2 Interface Experience changes in v0.10.0]] · Interface Experience
 - [[Changes/Gemini CLI/2025-10-22-4-editor-experience-changes-in-v0-10-0|4 Editor Experience changes in v0.10.0]] · Editor Experience
 - [[Changes/Gemini CLI/2025-10-22-51-other-changes-in-v0-10-0|51 other changes in v0.10.0]] · Other changes
@@ -93,7 +95,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-11-19 · Raycast · [[Changes/Raycast/2020-11-19-improved-searching-for-localized-application-and-preference-names|Improved searching for localized application and preference names]]
+- Earliest classified record in the tracked set (unreviewed): 2020-11-19 · Raycast · [[Changes/Raycast/2020-11-19-improved-searching-for-localized-application-and-preference-names|Improved searching for localized application and preference names]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

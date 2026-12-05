@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 1dbb4b5cfa5be2df29530a6ad64c1ba97631551a1837621ec81b728b12e48e64
+machine_hash: 0dd2d00dbf1851417343170c094ce9f41f90cc4a872488c5d9a9ae48aedeea46
 product: devin
 product_name: Devin
 record:
@@ -64,6 +64,8 @@ type: change
 # Microsoft Teams Improvements
 
 **Devin** · 2026-09-04 · [[Themes/collaboration|Collaboration]] · Launch · [Official source](https://docs.devin.ai/release-notes/2026) · from [[Releases/Devin/devin-2026-09-04-2026-09-04-ccf2eec3|Devin updates — 2026-09-04]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -93,7 +95,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
+- Earliest classified record in the tracked set (unreviewed): 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

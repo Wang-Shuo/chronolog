@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 915108ad8da7c187ab04c8c55cb6f2de0df37200e2468c72e31113db7b7e3c97
+machine_hash: 25b53f54cab906e5c9c2f796403c1a946e85cb9f267b4784d0a738590c2e3b23
 product: raycast
 product_name: Raycast
 record:
@@ -57,6 +57,8 @@ type: change
 # Keyboard: Make sure last AI Command used is remembered dictation
 
 **Raycast** · 2026-01-23 · [[Themes/voice|Voice and Audio]] · [Official source](https://www.raycast.com/changelog/ios/1-2-5) · from [[Releases/Raycast/raycast-2026-01-23-ios-1-2-5-5f0be754|Raycast ios 1.2.5]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -83,7 +85,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

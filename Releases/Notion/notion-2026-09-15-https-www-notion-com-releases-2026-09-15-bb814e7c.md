@@ -2,8 +2,8 @@
 changes_count: 11
 date: '2026-09-15'
 description: 'Notion release Notion 3.7: Agent skills for your whole team on 2026-09-15:
-  11 tracked changes across Agent Mode, Collaboration, Context Window, Model Support'
-machine_hash: a6632101089820b9e3522b3cfdabc2d7722257f62e0901c141bc551c1fdd835b
+  11 tracked changes across Agent Mode, Model Support, Collaboration, Context Window…'
+machine_hash: a874d45f315867c027b32ce4b16746623559ef94aa51a045ecedecad1196120b
 product: notion
 product_name: Notion
 record:
@@ -46,12 +46,12 @@ Tracked 11 cards from 32 candidate lines.
 ## Change Cards
 <!-- chronolog:begin region="cards" -->
 - [[Changes/Notion/2026-09-15-browse-every-model-and-see-which-is-best-for-the-job|Browse every model, and see which is best for the job]] · Model Support · Launch
-- [[Changes/Notion/2026-09-15-every-ai-skill-your-team-needs-in-one-library|Every AI skill your team needs, in one library]] · Collaboration · Launch
+- [[Changes/Notion/2026-09-15-every-ai-skill-your-team-needs-in-one-library|Every AI skill your team needs, in one library]] · Search and Browsing · Launch
 - [[Changes/Notion/2026-09-15-ask-your-agent-to-connect-github-amplitude-and-more|Ask your agent to connect GitHub, Amplitude, and more]] · Agent Mode · Launch
 - [[Changes/Notion/2026-09-15-have-your-custom-agent-call-sub-agents|Have your Custom Agent call sub-agents]] · Agent Mode · Launch
 - [[Changes/Notion/2026-09-15-write-it-once-and-ai-runs-it-your-way|Write it once, and AI runs it your way]] · Agent Mode · Launch
 - [[Changes/Notion/2026-09-15-run-a-skill-the-moment-you-need-it|Run a skill the moment you need it]] · Context Window · Launch
-- [[Changes/Notion/2026-09-15-take-your-team-s-skills-to-claude-code-codex-cursor-and-more|Take your team’s skills to Claude Code, Codex, Cursor, and more]] · Collaboration · Launch
+- [[Changes/Notion/2026-09-15-take-your-team-s-skills-to-claude-code-codex-cursor-and-more|Take your team’s skills to Claude Code, Codex, Cursor, and more]] · Model Support · Launch
 - [[Changes/Notion/2026-09-15-and-a-few-more|And a few more…]] · Agent Mode · Launch
 - [[Changes/Notion/2026-09-15-custom-agents-can-do-the-post-meeting-work-for-you|Custom Agents can do the post-meeting work for you]] · Agent Mode · Launch
 - [[Changes/Notion/2026-09-15-on-the-go-use-the-notion-agents-ios-app|On the go?]] · Agent Mode · Launch

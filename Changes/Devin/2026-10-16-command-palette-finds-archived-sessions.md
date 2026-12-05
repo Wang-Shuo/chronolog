@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 5307b63eff77435867845c2da6b17cc27646f635c5e8ba164c6d3a9ad20a7180
+machine_hash: f20fc158a6a5b5fa0e4899d3439fb7a412a9b77548a691786efb4bda25a3f31d
 product: devin
 product_name: Devin
 record:
@@ -57,6 +57,8 @@ type: change
 # Command Palette Finds Archived Sessions
 
 **Devin** · 2026-10-16 · [[Themes/editor-experience|Editor Experience]] · Launch · [Official source](https://docs.devin.ai/release-notes/2026) · from [[Releases/Devin/devin-2026-10-16-2026-10-16-3443a38d|Devin updates — 2026-10-16]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -69,7 +71,7 @@ type: change
 ## Also in this release
 
 - [[Changes/Devin/2026-10-16-git-tools-for-issues-labels-assignees-and-branch-protection|Git Tools for Issues, Labels, Assignees and Branch Protection]] · Editor Experience
-- [[Changes/Devin/2026-10-16-microsoft-teams-separate-direct-messages-and-group-chats-access-settings|Microsoft Teams: Separate Direct Messages and Group Chats Access Settings]] · Collaboration
+- [[Changes/Devin/2026-10-16-microsoft-teams-separate-direct-messages-and-group-chats-access-settings|Microsoft Teams: Separate Direct Messages and Group Chats Access Settings]] · Enterprise and Administration
 - [[Changes/Devin/2026-10-16-google-calendar-suggest-meeting-times|Google Calendar: Suggest Meeting Times]] · Apps and Integrations
 - [[Changes/Devin/2026-10-16-saml-single-logout-on-sign-out|SAML Single Logout on Sign-out]] · Account and Access
 - [[Changes/Devin/2026-10-16-explain-and-search-missing-repositories-on-github|Explain and Search Missing Repositories on GitHub]] · Interface Experience
@@ -91,7 +93,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

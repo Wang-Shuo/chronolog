@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: db033179a809687a5d3c0f2bb10f4c04d0eff9d8de5af2ac6894a4e44baf1a7a
+machine_hash: 0d09cf9998daf95c4b7c3e5aa87af5ea896f9bdce6d977d198ede8d1a71b0462
 product: dify
 product_name: Dify
 record:
@@ -44,10 +44,9 @@ record:
   title: This enhancement by @hjlarry and @wangiii, found…
   type: change
 related_changes:
-- '[[Changes/Runway/2024-12-07-control-handheld-shake-and-speed-in-your-generations-using-the-edit-video-featur|Handheld
-  camera shake in Gen-3 Alpha and Gen-3 Alpha Turbo]]'
 - '[[Changes/Dify/2024-12-09-improved-overall-code-quality-and-performance-by-removing-redundant-styles-in-co|Improved
   overall code quality and performance by removing redundant styles…]]'
+- '[[Changes/Descript/2024-12-10-new-desktop-experience|New Desktop experience]]'
 - '[[Changes/Ollama/2024-12-11-improved-memory-estimation-when-scheduling-models|Improved
   memory estimation when scheduling models]]'
 source_release: '[[Releases/Dify/dify-2024-12-16-0-14-0-github-190879511-d35927cf|dify-2024-12-16-0-14-0-github-190879511-d35927cf]]'
@@ -61,6 +60,8 @@ type: change
 # This enhancement by @hjlarry and @wangiii, found…
 
 **Dify** · 2024-12-16 · [[Themes/reliability-performance|Reliability and Performance]] · [Official source](https://github.com/langgenius/dify/releases/tag/0.14.0) · from [[Releases/Dify/dify-2024-12-16-0-14-0-github-190879511-d35927cf|v0.14.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -91,7 +92,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

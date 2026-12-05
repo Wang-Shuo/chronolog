@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 99851e664eaf61d07ac5b07ac18390f9c23ed0186eac3331ba8487691b303bdb
+machine_hash: 9175a1c8aa9ec5b6f71f86caf6cf6f63e3e2ac3e51113814678be3d37143ca37
 product: claude-code
 product_name: Claude Code
 record:
@@ -61,6 +61,8 @@ type: change
 # Session titles are now generated in the language of your conversation…
 
 **Claude Code** · 2026-06-12 · [[Themes/accessibility-localization|Accessibility and Localization]] · [Official source](https://github.com/anthropics/claude-code/releases/tag/v2.1.176) · from [[Releases/Claude Code/claude-code-2026-06-12-v2-1-176-github-338777362-91e3deb6|v2.1.176]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,7 +88,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-11-19 · Raycast · [[Changes/Raycast/2020-11-19-improved-searching-for-localized-application-and-preference-names|Improved searching for localized application and preference names]]
+- Earliest classified record in the tracked set (unreviewed): 2020-11-19 · Raycast · [[Changes/Raycast/2020-11-19-improved-searching-for-localized-application-and-preference-names|Improved searching for localized application and preference names]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 5d899eb0f2d49d3904912e26d8ace8dd074f77753f86eeed0ba29f8ef5ef1348
+machine_hash: 242b3539e0759bbd0120f659f5914a50cf4a2832ccbae965c6ddd2ef4fe2622e
 product: kimi-code
 product_name: Kimi Code
 record:
@@ -47,11 +47,11 @@ record:
     input
   type: change
 related_changes:
+- '[[Changes/Descript/2026-06-11-rooms-viewer-defaults-and-business-producer-slots|Rooms:
+  viewer defaults and Business producer slots]]'
 - '[[Changes/Runway/2026-06-18-trim-stitch-reorder-and-export-a-final-video-all-in-one-place|Studio]]'
 - '[[Changes/GitHub Copilot CLI/2026-06-23-clear-queued-tool-images-when-vision-is-disabled|Clear
   queued tool images when vision is disabled]]'
-- '[[Changes/AnythingLLM/2026-06-25-3-multimodal-input-changes-in-v1-15-0|3 Multimodal
-  Input changes in v1.15.0]]'
 source_release: '[[Releases/Kimi Code/kimi-code-2026-06-29-0-20-2-a1391f13|kimi-code-2026-06-29-0-20-2-a1391f13]]'
 source_type: kimi_code_changelog
 theme: multimodal
@@ -63,6 +63,8 @@ type: change
 # Support the Anthropic-compatible protocol for Kimi Code, including video input
 
 **Kimi Code** · 2026-06-29 · [[Themes/multimodal|Multimodal Input]] · [Official source](https://github.com/MoonshotAI/kimi-code/blob/main/docs/en/release-notes/changelog.md) · from [[Releases/Kimi Code/kimi-code-2026-06-29-0-20-2-a1391f13|Kimi Code 0.20.2 (2026-06-29)]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -81,7 +83,7 @@ type: change
 - [[Changes/Kimi Code/2026-06-29-in-the-bundled-web-ui-new-and-clear-are-now-aliases-that-open-the-session-onboar|In the bundled web UI, /new and /clear are now aliases that open the session…]] · Mobile and Desktop
 - [[Changes/Kimi Code/2026-06-29-2-context-window-changes-in-kimi-code-0-20-2|2 Context Window changes in Kimi Code 0.20.2]] · Context Window
 - [[Changes/Kimi Code/2026-06-29-2-interface-experience-changes-in-kimi-code-0-20-2|2 Interface Experience changes in Kimi Code 0.20.2]] · Interface Experience
-- [[Changes/Kimi Code/2026-06-29-add-kimi-code-custom-headers-for-custom-outbound-llm-request-headers-and-send-th|Add KIMI_CODE_CUSTOM_HEADERS for custom outbound LLM request headers, and send…]] · Agent Mode
+- [[Changes/Kimi Code/2026-06-29-add-kimi-code-custom-headers-for-custom-outbound-llm-request-headers-and-send-th|Add KIMI_CODE_CUSTOM_HEADERS for custom outbound LLM request headers, and send…]] · Reliability and Performance
 - [[Changes/Kimi Code/2026-06-29-scope-the-web-composer-s-up-down-input-history-to-the-current-session-instead-of|Scope the web composer's up/down input history to the current session instead…]] · Collaboration
 - [[Changes/Kimi Code/2026-06-29-8-other-changes-in-kimi-code-0-20-2|8 other changes in Kimi Code 0.20.2]] · Other changes
 <!-- chronolog:end -->
@@ -89,14 +91,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Multimodal Input
 
-- Earlier: 2026-06-25 · AnythingLLM · [[Changes/AnythingLLM/2026-06-25-3-multimodal-input-changes-in-v1-15-0|3 Multimodal Input changes in v1.15.0]]
+- Earlier: 2026-06-23 · GitHub Copilot CLI · [[Changes/GitHub Copilot CLI/2026-06-23-clear-queued-tool-images-when-vision-is-disabled|Clear queued tool images when vision is disabled]]
 - Later: 2026-07-01 · Microsoft 365 Copilot · [[Changes/Microsoft 365 Copilot/2026-07-01-multimodal-capture-in-copilot-notebooks-iphone-ios-onenote|Multimodal capture in Copilot Notebooks (iPhone) iOS (OneNote)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: f3d29e523064eabbfffabc3e0d73f2029add1142d7a9fbfe0405b924fd830452
+machine_hash: d3003835a649169c2ef3c76509c5d4a2521923d1b2f87808f0739f957489cede
 product: notion
 product_name: Notion
 record:
@@ -67,6 +67,8 @@ type: change
 # New week, new models
 
 **Notion** · 2026-10-13 · [[Themes/model-support|Model Support]] · Launch · [Official source](https://www.notion.com/releases/2026-10-13) · from [[Releases/Notion/notion-2026-10-13-https-www-notion-com-releases-2026-10-13-a75e0ec7|Notion 3.8: Context for your agents]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -95,13 +97,13 @@ type: change
 ## Nearby in Model Support
 
 - Earlier: 2026-10-13 · Lovable · [[Changes/Lovable/2026-10-13-gemini-4-argon-for-your-app-s-ai-features|Gemini 4 Argon for your app's AI features]]
-- Later: 2026-10-13 · OpenClaw · [[Changes/OpenClaw/2026-10-13-3-model-support-changes-in-v2026-10-3|3 Model Support changes in v2026.10.3]]
+- Later: 2026-10-13 · OpenClaw · [[Changes/OpenClaw/2026-10-13-muse-wonder-meta-users-can-select-muse-wonder-with-text-and-image-input-and-max|Muse Wonder. Meta users can select Muse Wonder with text and image input and max thinking]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

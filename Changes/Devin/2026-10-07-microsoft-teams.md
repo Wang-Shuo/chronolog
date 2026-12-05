@@ -1,24 +1,23 @@
 ---
 card_id: devin-2026-10-07-ad5e18
 date: '2026-10-07'
-description: 'Devin · 2026-10-07 · Collaboration: Teams notifications and chat previews
-  for Devin''s card messages now say what the card is about instead of "Card"; after
-  you…'
+description: 'Devin · 2026-10-07 · Interface Experience: Teams notifications and chat
+  previews for Devin''s card messages now say what the card is about instead of "Card"…'
 diffusion:
-  first_in_tracked: '[[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create
-    a team here: (source link)]]'
+  first_in_tracked: '[[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed
+    Sidebar]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 2826
+  lag_days: 2733
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
-  theme: collaboration
+  theme: interface-experience
   tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 30377b96e2ded8d32431c793e0e0e0ce9be40daf398b33cdf39ed43590d2aae7
+machine_hash: 953a270765db555c1dad9d7580805eca49f9e9e2511f9461229fc700cee1d462
 product: devin
 product_name: Devin
 record:
@@ -48,19 +47,19 @@ record:
   slug: microsoft-teams
   source_release: devin-2026-10-07-2026-10-07-b6b5dd50
   source_type: devin_changelog
-  theme: collaboration
+  theme: interface-experience
+  theme_resolution: semantic-boundary-review-v1
   title: Microsoft Teams
   type: change
 related_changes:
-- '[[Changes/v0/2026-10-06-personal-v0-accounts-are-now-team-workspaces-giving-everyone-access-to-v0-s-coll|Personal
-  accounts are now team workspaces]]'
-- '[[Changes/Claude/2026-10-07-monthly-api-credits-for-max-and-team-plans|Monthly
-  API credits for Max and Team plans]]'
-- '[[Changes/Codex CLI/2026-10-07-2-collaboration-changes-in-rust-v0-161-0|2 Collaboration
-  changes in rust-v0.161.0]]'
+- '[[Changes/OpenHands/2026-10-06-feat-outline-the-back-navigation-control-on-settings-sub-pages-by-errmakov-in-ht|feat:
+  outline the back navigation control on settings sub-pages]]'
+- '[[Changes/Codex CLI/2026-10-07-49856-support-daybreak-selection-in-codex-exec-etraut-openai|♯49856
+  Support Daybreak selection in codex exec @etraut-openai]]'
+- '[[Changes/Devin/2026-10-07-command-palette-refinements|Command Palette Refinements]]'
 source_release: '[[Releases/Devin/devin-2026-10-07-2026-10-07-b6b5dd50|devin-2026-10-07-2026-10-07-b6b5dd50]]'
 source_type: devin_changelog
-theme: collaboration
+theme: interface-experience
 title: Microsoft Teams
 type: change
 ---
@@ -68,7 +67,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # Microsoft Teams
 
-**Devin** · 2026-10-07 · [[Themes/collaboration|Collaboration]] · Launch · [Official source](https://docs.devin.ai/release-notes/2026) · from [[Releases/Devin/devin-2026-10-07-2026-10-07-b6b5dd50|Devin updates — 2026-10-07]]
+**Devin** · 2026-10-07 · [[Themes/interface-experience|Interface Experience]] · Launch · [Official source](https://docs.devin.ai/release-notes/2026) · from [[Releases/Devin/devin-2026-10-07-2026-10-07-b6b5dd50|Devin updates — 2026-10-07]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -96,16 +97,16 @@ type: change
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Collaboration
+## Nearby in Interface Experience
 
-- Earlier: 2026-10-07 · Codex CLI · [[Changes/Codex CLI/2026-10-07-2-collaboration-changes-in-rust-v0-161-0|2 Collaboration changes in rust-v0.161.0]]
-- Later: 2026-10-08 · Codex CLI · [[Changes/Codex CLI/2026-10-08-2-collaboration-changes-in-rust-v0-162-0|2 Collaboration changes in rust-v0.162.0]]
+- Earlier: 2026-10-07 · Codex CLI · [[Changes/Codex CLI/2026-10-07-49856-support-daybreak-selection-in-codex-exec-etraut-openai|♯49856 Support Daybreak selection in codex exec @etraut-openai]]
+- Later: 2026-10-07 · Google Antigravity · [[Changes/Google Antigravity/2026-10-07-archived-conversations-in-the-sidebar-now-keep-their-status-and-last-updated-tim|Archived conversations in the sidebar now keep their status and last-updated time…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

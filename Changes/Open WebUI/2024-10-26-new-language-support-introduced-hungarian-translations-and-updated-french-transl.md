@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 8d34a4b1dc6ce594094eb06a97e9bd582c746d7139e42d400b73d586d49d86c4
+machine_hash: c6f94d03a8155126bed7b404add4a44599c44ec99e6eb374eeec5af9e4776655
 product: open-webui
 product_name: Open WebUI
 record:
@@ -63,6 +63,8 @@ type: change
 # **🌍 New Language Support**
 
 **Open WebUI** · 2024-10-26 · [[Themes/accessibility-localization|Accessibility and Localization]] · [Official source](https://github.com/open-webui/open-webui/releases/tag/v0.3.35) · from [[Releases/Open WebUI/open-webui-2024-10-26-v0-3-35-github-182094418-98702ef0|v0.3.35]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -90,7 +92,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-11-19 · Raycast · [[Changes/Raycast/2020-11-19-improved-searching-for-localized-application-and-preference-names|Improved searching for localized application and preference names]]
+- Earliest classified record in the tracked set (unreviewed): 2020-11-19 · Raycast · [[Changes/Raycast/2020-11-19-improved-searching-for-localized-application-and-preference-names|Improved searching for localized application and preference names]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

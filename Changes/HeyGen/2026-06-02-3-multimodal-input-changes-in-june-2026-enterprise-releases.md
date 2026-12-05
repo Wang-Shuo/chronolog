@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: bb082b13470f67ae91baa8c847368498c4e61ab2eb4277cf9ed0c8bb38a738d5
+machine_hash: a00b46ef13340ceeb368962be36bbdccdb8683aa2186cdeabb404131b871c886
 product: heygen
 product_name: HeyGen
 record:
@@ -65,6 +65,8 @@ type: change
 # 3 Multimodal Input changes in June 2026 Enterprise Releases
 
 **HeyGen** · 2026-06-02 · [[Themes/multimodal|Multimodal Input]] · Digest · [Official source](https://heygen.noticeable.news/publications/june-2026-enterprise-releases) · from [[Releases/HeyGen/heygen-2026-06-02-https-heygen-noticeable-news-publications-june-2026-enterprise-r-c322a0ce|June 2026 Enterprise Releases]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,7 +88,6 @@ Source: https://heygen.noticeable.news/publications/june-2026-enterprise-release
 - [[Changes/HeyGen/2026-06-02-new-brand-section|New Brand section]] · Enterprise and Administration
 - [[Changes/HeyGen/2026-06-02-7-enterprise-and-administration-changes-in-june-2026-enterprise-releases|7 Enterprise and Administration changes in June 2026 Enterprise Releases]] · Enterprise and Administration
 - [[Changes/HeyGen/2026-06-02-voices-tab-refresh|Voices tab refresh]] · Editor Experience
-- [[Changes/HeyGen/2026-06-02-workspace-controls|Workspace controls]] · Enterprise and Administration
 - [[Changes/HeyGen/2026-06-02-we-ve-redesigned-the-organization-experience-by-consolidating-the-previous-membe|We've redesigned the Organization experience by consolidating the previous Members…]] · Editor Experience
 - [[Changes/HeyGen/2026-06-02-ai-governance-provides-a-centralized-place-for-admins-to-manage-how-ai-powered-f|AI Governance – Provides a centralized place for admins to manage how AI-powered…]] · Model Support
 - [[Changes/HeyGen/2026-06-02-the-organization-tab-now-begins-with-a-team-overview-section-where-admins-can-vi|The Organization tab now begins with a Team Overview section, where admins can view…]] · Collaboration
@@ -110,7 +111,7 @@ Source: https://heygen.noticeable.news/publications/june-2026-enterprise-release
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

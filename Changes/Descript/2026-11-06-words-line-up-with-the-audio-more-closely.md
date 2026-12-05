@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 47dafb40f6b6a96647121f03aee63e42a62c5e8621718d8ec13c688b98ae7178
+machine_hash: bb14b4b47bcf222b0ad130ddd139b09a1487aab95ee43019ca1a64b46a3357a9
 product: descript
 product_name: Descript
 record:
@@ -63,6 +63,8 @@ type: change
 # Words line up with the audio more closely
 
 **Descript** · 2026-11-06 · [[Themes/voice|Voice and Audio]] · Launch · [Official source](https://feedback.descript.com/changelog/release-roundupnovember-6-2026) · from [[Releases/Descript/descript-2026-11-06-6aee4d89b5b0a5f95c0b0cc2-f54c26f4|Release roundup—November 6, 2026]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -102,7 +104,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

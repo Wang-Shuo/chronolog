@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: d0d4900145b83616933854d7c77334f566e3f1122a0238fe75e6c539528b6c12
+machine_hash: 902bc79906a54866b48df690201f94e85b1311b4cda25bd21c811c6e8b879d53
 product: github-copilot-cli
 product_name: GitHub Copilot CLI
 record:
@@ -61,6 +61,8 @@ type: change
 # Automatically prune old process log files from ~/.copilot/logs/ at startup…
 
 **GitHub Copilot CLI** · 2026-05-23 · [[Themes/editor-experience|Editor Experience]] · [Official source](https://github.com/github/copilot-cli/releases/tag/v1.0.52) · from [[Releases/GitHub Copilot CLI/github-copilot-cli-2026-05-23-v1-0-52-github-328402909-801444d4|1.0.52]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -94,7 +96,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

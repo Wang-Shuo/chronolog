@@ -1,23 +1,24 @@
 ---
 card_id: replit-2025-10-10-6ff394
 date: '2025-10-10'
-description: 'Replit · 2025-10-10 · Collaboration: Add Replit Support as a Guest account
-  that doesn’t count toward billing. Grant scoped access to specific Apps when you…'
+description: 'Replit · 2025-10-10 · Safety and Privacy: Add Replit Support as a Guest
+  account that doesn’t count toward billing. Grant scoped access to specific Apps
+  when…'
 diffusion:
-  first_in_tracked: '[[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create
-    a team here: (source link)]]'
+  first_in_tracked: '[[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke
+    Application Access]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 2464
+  lag_days: 1900
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
-  theme: collaboration
+  theme: safety-privacy
   tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: dbd67e8c96c1ce2dfcdb4e95399c0373f8ed6bdc6914961dcfcb9ad247b00d23
+machine_hash: 077e9fe6e487d67ffa13c2af1fe7b0847e6ead7b99412fba154db07c03b9b82a
 product: replit
 product_name: Replit
 record:
@@ -42,18 +43,19 @@ record:
   slug: support-seat-access-for-teams
   source_release: replit-2025-10-10-2025-10-10-6e646996
   source_type: replit_changelog
-  theme: collaboration
+  theme: safety-privacy
+  theme_resolution: semantic-boundary-review-v1
   title: Support seat access for teams
   type: change
 related_changes:
-- '[[Changes/Gemini CLI/2025-10-01-support-rendering-function-calls-and-responses-when-sharing-chat-to-markdown-by|Support
-  rendering function calls and responses when sharing chat to markdown]]'
-- '[[Changes/GitHub Copilot CLI/2025-10-07-significantly-reduced-token-consumption-round-trips-per-problem-and-time-to-resu|Significantly
-  reduced token consumption, round trips per problem, and time to result]]'
-- '[[Changes/Devin/2025-10-10-knowledge-sharing-by-default|Knowledge Sharing by Default]]'
+- '[[Changes/Codex CLI/2025-10-06-codex-login-api-key-was-replaced-with-codex-login-with-api-key-that-reads-the-ke|codex
+  login --api-key was replaced with codex login --with-api-key that reads…]]'
+- '[[Changes/Lovable/2025-10-06-better-workspace-management|Better workspace management]]'
+- '[[Changes/Gemini CLI/2025-10-07-3-safety-and-privacy-changes-in-v0-8-0|3 Safety
+  and Privacy changes in v0.8.0]]'
 source_release: '[[Releases/Replit/replit-2025-10-10-2025-10-10-6e646996|replit-2025-10-10-2025-10-10-6e646996]]'
 source_type: replit_changelog
-theme: collaboration
+theme: safety-privacy
 title: Support seat access for teams
 type: change
 ---
@@ -61,7 +63,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # Support seat access for teams
 
-**Replit** · 2025-10-10 · [[Themes/collaboration|Collaboration]] · Launch · [Official source](https://docs.replit.com/updates/2025/10/10/changelog) · from [[Releases/Replit/replit-2025-10-10-2025-10-10-6e646996|Replit updates — 2025-10-10]]
+**Replit** · 2025-10-10 · [[Themes/safety-privacy|Safety and Privacy]] · Launch · [Official source](https://docs.replit.com/updates/2025/10/10/changelog) · from [[Releases/Replit/replit-2025-10-10-2025-10-10-6e646996|Replit updates — 2025-10-10]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -83,16 +87,16 @@ type: change
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Collaboration
+## Nearby in Safety and Privacy
 
-- Earlier: 2025-10-10 · Devin · [[Changes/Devin/2025-10-10-knowledge-sharing-by-default|Knowledge Sharing by Default]]
-- Later: 2025-10-14 · Descript · [[Changes/Descript/2025-10-14-join-ceo-laura-and-the-team-for-a-live-demonstration-of-descript-s-generative-vi|Join CEO Laura and the team for a live demonstration of Descript's generative video…]]
+- Earlier: 2025-10-07 · Gemini CLI · [[Changes/Gemini CLI/2025-10-07-3-safety-and-privacy-changes-in-v0-8-0|3 Safety and Privacy changes in v0.8.0]]
+- Later: 2025-10-16 · Open WebUI · [[Changes/Open WebUI/2025-10-16-jwt-token-expiration-default-is-now-set-to-4-weeks-instead-of-never-expiring-wit|🔒 JWT token expiration default is now set to 4 weeks instead of never expiring…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

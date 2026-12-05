@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: b520b65f9751718cabb58cb8995e8feca566c16d6f33d787419c4de4f595f715
+machine_hash: 7834ef5179cac84930bab71c646d80ad43b92b6210977f716daeb9d11e8e7d28
 product: raycast
 product_name: Raycast
 record:
@@ -61,6 +61,8 @@ type: change
 # 2 Automation and Scheduling changes in Raycast macos-v1 1.14.0
 
 **Raycast** · 2021-05-12 · [[Themes/automation-scheduling|Automation and Scheduling]] · Digest · [Official source](https://www.raycast.com/changelog/macos-v1/1-14-0) · from [[Releases/Raycast/raycast-2021-05-12-macos-v1-1-14-0-14b953e6|Raycast macos-v1 1.14.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -77,7 +79,7 @@ Source: https://www.raycast.com/changelog/macos-v1/1-14-0
 ## Also in this release
 
 - [[Changes/Raycast/2021-05-12-hotkey-recorder-it-s-now-possible-to-use-hotkeys-previously-reported-as-used-by|Hotkey Recorder : It's now possible to use hotkeys previously reported as used…]] · Interface Experience
-- [[Changes/Raycast/2021-05-12-quicklinks|Quicklinks]] · Developer Workflow
+- [[Changes/Raycast/2021-05-12-quicklinks|Quicklinks]] · Interface Experience
 - [[Changes/Raycast/2021-05-12-linear-added-a-preference-for-remembering-the-last-selected-project-in-create-is|Linear : Added a preference for remembering the last selected project in Create…]] · Developer Workflow
 <!-- chronolog:end -->
 
@@ -91,7 +93,7 @@ Source: https://www.raycast.com/changelog/macos-v1/1-14-0
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-change-gain-with-volume-automation|Change gain, with volume automation]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-change-gain-with-volume-automation|Change gain, with volume automation]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -19,7 +19,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 50dc5d8c496a36bb66a64ee0b017c3c87e73c1ac2df8badedb7f2f796eae3866
+machine_hash: 1ed5f71a22b2ef46a5378e428f16092d769cf8c9582535a5bf73eb941207c934
 product: devin
 product_name: Devin
 record:
@@ -62,6 +62,8 @@ type: change
 # SAML Single Logout on Sign-out
 
 **Devin** · 2026-10-16 · [[Themes/account-access|Account and Access]] · Launch · [Official source](https://docs.devin.ai/release-notes/2026) · from [[Releases/Devin/devin-2026-10-16-2026-10-16-3443a38d|Devin updates — 2026-10-16]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -74,7 +76,7 @@ type: change
 ## Also in this release
 
 - [[Changes/Devin/2026-10-16-git-tools-for-issues-labels-assignees-and-branch-protection|Git Tools for Issues, Labels, Assignees and Branch Protection]] · Editor Experience
-- [[Changes/Devin/2026-10-16-microsoft-teams-separate-direct-messages-and-group-chats-access-settings|Microsoft Teams: Separate Direct Messages and Group Chats Access Settings]] · Collaboration
+- [[Changes/Devin/2026-10-16-microsoft-teams-separate-direct-messages-and-group-chats-access-settings|Microsoft Teams: Separate Direct Messages and Group Chats Access Settings]] · Enterprise and Administration
 - [[Changes/Devin/2026-10-16-google-calendar-suggest-meeting-times|Google Calendar: Suggest Meeting Times]] · Apps and Integrations
 - [[Changes/Devin/2026-10-16-command-palette-finds-archived-sessions|Command Palette Finds Archived Sessions]] · Editor Experience
 - [[Changes/Devin/2026-10-16-explain-and-search-missing-repositories-on-github|Explain and Search Missing Repositories on GitHub]] · Interface Experience
@@ -96,7 +98,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

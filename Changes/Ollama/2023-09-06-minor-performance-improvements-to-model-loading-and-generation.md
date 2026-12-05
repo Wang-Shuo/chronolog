@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 1f331bf56838fd5735fb5819cc922f6fc82fbf5be2325dd370d13fa4162f3546
+machine_hash: 593e55d3ba2ac56a0a0023124d5c60335d7e37a733995f44415d0cb3353bfbe0
 product: ollama
 product_name: Ollama
 record:
@@ -70,6 +70,8 @@ type: change
 # Minor performance improvements to model loading and generation
 
 **Ollama** · 2023-09-06 · [[Themes/reliability-performance|Reliability and Performance]] · [Official source](https://github.com/ollama/ollama/releases/tag/v0.0.18) · from [[Releases/Ollama/ollama-2023-09-06-v0-0-18-github-119511791-813ccabf|v0.0.18]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -96,7 +98,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

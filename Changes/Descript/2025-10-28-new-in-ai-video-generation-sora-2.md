@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: d4594c59d921883697cb8800e56811694902f67de3b4f7e5f1d0db095ccf0927
+machine_hash: 1467a0581c6d6e7b5730dceead6fbc58cd864abdae77ee97bd15441b90d60395
 product: descript
 product_name: Descript
 record:
@@ -72,6 +72,8 @@ type: change
 # New in AI-video generation—Sora 2**
 
 **Descript** · 2025-10-28 · [[Themes/video-generation|Video Generation]] · Launch · [Official source](https://feedback.descript.com/changelog/newbrand-studio-updates-and-sora-2) · from [[Releases/Descript/descript-2025-10-28-69011cafb870a7b6c53a3ff5-5b47667d|New—Brand studio updates and Sora 2]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -104,7 +106,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-10-21 · Descript · [[Changes/Descript/2020-10-21-descript-now-supports-additional-video-editing-features-to-help-you-create-profe|Descript now supports additional video editing features to help you create…]]
+- Earliest classified record in the tracked set (unreviewed): 2020-10-21 · Descript · [[Changes/Descript/2020-10-21-descript-now-supports-additional-video-editing-features-to-help-you-create-profe|Descript now supports additional video editing features to help you create…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

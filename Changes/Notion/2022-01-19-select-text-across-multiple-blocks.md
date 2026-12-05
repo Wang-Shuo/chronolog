@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 17fffdbb4488d216ab394c841003ec642267e5ae4bec63d3c768a21a96182049
+machine_hash: 6baec1eb0f3009ed560f8e6e01a21d4043a88ee38efe0ceaf5fc3f1483208419
 product: notion
 product_name: Notion
 record:
@@ -74,6 +74,8 @@ type: change
 # Select text across multiple blocks
 
 **Notion** · 2022-01-19 · [[Themes/editor-experience|Editor Experience]] · Launch · [Official source](https://www.notion.com/releases/2022-01-19) · from [[Releases/Notion/notion-2022-01-19-https-www-notion-com-releases-2022-01-19-18740d1a|Better text editing & copy/paste ⌨️]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -107,7 +109,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: cff3cbfc888baa9e40d064e369ff589263eb59797b65a7f5216328093cefa007
+machine_hash: 577c3853dad765d035ad9918066bcc1e44346fbd039651b4ef47ee7b225cd828
 product: cursor
 product_name: Cursor
 record:
@@ -64,6 +64,8 @@ type: change
 # New Settings: We moved all our settings to be accessible by the gear in the top right
 
 **Cursor** · 2024-03-20 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://cursor.com/changelog/0-30-x) · from [[Releases/Cursor/cursor-2024-03-20-0-30-x-https-cursor-com-changelog-0-30-x-e7e3c53e|Faster Copilot++, Claude]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -91,7 +93,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

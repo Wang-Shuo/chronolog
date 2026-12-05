@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: af700359dd7e8778f2fe01fd0b62d2e707d0182cfceed6df48223058d67bc174
+machine_hash: 3543f97358f8dfe9faab5bbe57e94f945c67b21d51e2720bc952331201a26c3e
 product: kimi-code
 product_name: Kimi Code
 record:
@@ -61,6 +61,8 @@ type: change
 # Show file content and diff in Write and Edit approval prompts, and open them…
 
 **Kimi Code** · 2026-05-28 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://github.com/MoonshotAI/kimi-code/blob/main/docs/en/release-notes/changelog.md) · from [[Releases/Kimi Code/kimi-code-2026-05-28-0-5-0-ecce1ca9|Kimi Code 0.5.0 (2026-05-28)]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -92,7 +94,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

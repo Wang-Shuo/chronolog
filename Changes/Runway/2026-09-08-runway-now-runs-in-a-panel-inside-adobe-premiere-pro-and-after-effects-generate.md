@@ -1,23 +1,23 @@
 ---
 card_id: runway-2026-09-08-37986b
 date: '2026-09-08'
-description: 'Runway · 2026-09-08 · Video Generation: Runway now runs in a panel inside
-  Adobe Premiere Pro and After Effects. Generate images and video with Runway''s full…'
+description: 'Runway · 2026-09-08 · Apps and Integrations: Runway now runs in a panel
+  inside Adobe Premiere Pro and After Effects. Generate images and video with Runway''s…'
 diffusion:
-  first_in_tracked: '[[Changes/Descript/2020-10-21-descript-now-supports-additional-video-editing-features-to-help-you-create-profe|Descript
-    now supports additional video editing features to help you create…]]'
+  first_in_tracked: '[[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If
+    you have a recording with each speaker with a different microphone, or saved…]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 2148
+  lag_days: 2825
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
-  theme: video-generation
+  theme: apps-integrations
   tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 15efac0816b93e60a680cc91836390e485d9852320391072f1193da4dd7cd91f
+machine_hash: 7cc541fe1002802eba3aec2319ddac6e63e6d2b4019ab4c1038a5a52f8e86c05
 product: runway
 product_name: Runway
 record:
@@ -47,29 +47,27 @@ record:
   slug: runway-now-runs-in-a-panel-inside-adobe-premiere-pro-and-after-effects-generate
   source_release: runway-2026-09-08-2026-09-08-introducing-runway-plugins-for-adobe-76126a4a
   source_type: runway_changelog
-  theme: video-generation
-  theme_matches:
-  - matched_terms:
-    - generate images
-    score: 60
-    theme: image-generation
-  - matched_terms:
-    - model
-    score: 50
-    theme: model-support
-  theme_resolution: manual-semantic-rule-v2
+  theme: apps-integrations
+  theme_resolution: evidence-bound-semantic-review-v1
+  theme_review:
+    rationale: Running inside Adobe panels is the announced integration; generation
+      capabilities already exist.
+    reviewed_on: '2026-11-10'
+    reviewer: Codex · archived-evidence semantic review
+    source_sha256: c6914423bcfe6434012f35119d5d370b5359786079303f7ae2dd3e8914d4a6e7
+    theme: apps-integrations
   title: Introducing Runway Plugins for Adobe
   type: change
 related_changes:
-- '[[Changes/Runway/2026-08-24-wan-3-0-is-now-available-in-runway-in-tool-mode-and-workflows-generate-near-stat|Wan
-  3.0]]'
-- '[[Changes/Synthesia/2026-09-03-reassign-create-and-rename-speakers-in-a-dubbed-video-with-one-click-available-o|Adjust
-  speaker attribution for dubbed videos]]'
-- '[[Changes/Krea/2026-09-07-compute-estimates-before-you-generate|Compute estimates
-  before you generate]]'
+- '[[Changes/OpenClaw/2026-09-08-23-apps-and-integrations-changes-in-v2026-9-3|23
+  Apps and Integrations changes in v2026.9.3]]'
+- '[[Changes/Raycast/2026-09-08-window-management-apps-launched-by-a-custom-layout-can-now-be-given-command-line|Window
+  Management : Apps launched by a custom layout can now be given command-line…]]'
+- '[[Changes/Raycast/2026-09-08-window-management-apps-launched-by-a-custom-layout-can-now-be-given-command-line-f3e19b|Window
+  Management : Apps launched by a custom layout can now be given command-line…]]'
 source_release: '[[Releases/Runway/runway-2026-09-08-2026-09-08-introducing-runway-plugins-for-adobe-76126a4a|runway-2026-09-08-2026-09-08-introducing-runway-plugins-for-adobe-76126a4a]]'
 source_type: runway_changelog
-theme: video-generation
+theme: apps-integrations
 title: Introducing Runway Plugins for Adobe
 type: change
 ---
@@ -77,7 +75,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # Introducing Runway Plugins for Adobe
 
-**Runway** · 2026-09-08 · [[Themes/video-generation|Video Generation]] · Launch · [Official source](https://runway.com/changelog) · from [[Releases/Runway/runway-2026-09-08-2026-09-08-introducing-runway-plugins-for-adobe-76126a4a|Introducing Runway Plugins for Adobe]]
+**Runway** · 2026-09-08 · [[Themes/apps-integrations|Apps and Integrations]] · Launch · [Official source](https://runway.com/changelog) · from [[Releases/Runway/runway-2026-09-08-2026-09-08-introducing-runway-plugins-for-adobe-76126a4a|Introducing Runway Plugins for Adobe]]
+
+Theme classification reviewed: 2026-11-10 · Codex · archived-evidence semantic review. This is not a capability launch-date review.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -91,16 +91,16 @@ type: change
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Video Generation
+## Nearby in Apps and Integrations
 
-- Earlier: 2026-09-07 · Krea · [[Changes/Krea/2026-09-07-compute-estimates-before-you-generate|Compute estimates before you generate]]
-- Later: 2026-09-17 · Runway · [[Changes/Runway/2026-09-17-runway-is-now-available-as-a-plugin-in-grok-bot-sign-in-with-your-runway-account|Runway MCP for Grok Bot]]
+- Earlier: 2026-09-08 · Raycast · [[Changes/Raycast/2026-09-08-window-management-apps-launched-by-a-custom-layout-can-now-be-given-command-line-f3e19b|Window Management : Apps launched by a custom layout can now be given command-line…]]
+- Later: 2026-09-09 · Claude Code · [[Changes/Claude Code/2026-09-09-claude-tag-added-a-use-a-custom-connector-link-to-the-preset-connection-forms-in|Claude Tag Added a "Use a custom connector" link to the preset connection forms…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-10-21 · Descript · [[Changes/Descript/2020-10-21-descript-now-supports-additional-video-editing-features-to-help-you-create-profe|Descript now supports additional video editing features to help you create…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

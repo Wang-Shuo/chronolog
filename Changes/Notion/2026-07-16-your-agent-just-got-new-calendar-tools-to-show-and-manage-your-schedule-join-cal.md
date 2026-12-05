@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: change
-machine_hash: 6f44639600fa611ca90c16f7a3b3fdde52e00b414b9a553ffa5e499235f0ace5
+machine_hash: 029d13543ff1d85ad23210511b26be724876066ebecf9e3d88435f5b2e862347
 product: notion
 product_name: Notion
 record:
@@ -70,6 +70,8 @@ type: change
 # Your agent just got new calendar tools to show and manage your schedule
 
 **Notion** · 2026-07-16 · [[Themes/agent-mode|Agent Mode]] · [Official source](https://www.notion.com/releases/2026-07-16) · from [[Releases/Notion/notion-2026-07-16-https-www-notion-com-releases-2026-07-16-715113ba|New calendar tools for your agent]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -100,7 +102,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

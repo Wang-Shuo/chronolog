@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 4eb53c15fcd5c3066e8587a489babb6ffff04835a1cc97648716331b21896a01
+machine_hash: 621306615246711d4dbf8824e740222ce0fb042a94799c02a72f10abe9e350f8
 product: devin
 product_name: Devin
 record:
@@ -64,6 +64,8 @@ type: change
 # Code Scan Findings Page
 
 **Devin** · 2026-10-05 · [[Themes/editor-experience|Editor Experience]] · Launch · [Official source](https://docs.devin.ai/release-notes/2026) · from [[Releases/Devin/devin-2026-10-05-2026-10-05-4039c076|Devin updates — 2026-10-05]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,7 +88,7 @@ type: change
 - [[Changes/Devin/2026-10-05-pr-links-in-devin-review-follow-your-preference|PR Links in Devin Review Follow Your Preference]] · Editor Experience
 - [[Changes/Devin/2026-10-05-fetch-a-single-code-scan-via-api-and-mcp|Fetch a Single Code Scan via API and MCP]] · Apps and Integrations
 - [[Changes/Devin/2026-10-05-pr-hover-cards-in-the-owning-session|PR Hover Cards in the Owning Session]] · Developer Workflow
-- [[Changes/Devin/2026-10-05-microsoft-teams-improvements|Microsoft Teams Improvements]] · Collaboration
+- [[Changes/Devin/2026-10-05-microsoft-teams-improvements|Microsoft Teams Improvements]] · Automation and Scheduling
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
@@ -99,7 +101,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

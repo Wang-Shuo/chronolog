@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: def40840e36b54ce3907e2cc66229e809ff063a858e13281d004e5804770f419
+machine_hash: bb59b92ed8f8513db0cea0c06b1959374b7ae1a53934b2cdac3abb9912248e28
 product: openhands
 product_name: OpenHands
 record:
@@ -66,6 +66,8 @@ type: change
 # Added SANDBOX_KVM_ENABLED environment variable to enable passing /dev/kvm to sandbox…
 
 **OpenHands** · 2026-05-01 · [[Themes/safety-privacy|Safety and Privacy]] · [Official source](https://github.com/OpenHands/OpenHands/releases/tag/1.7.0) · from [[Releases/OpenHands/openhands-2026-05-01-1-7-0-github-316415064-290087ee|1.7.0 - 2026-05-01]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -91,7 +93,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

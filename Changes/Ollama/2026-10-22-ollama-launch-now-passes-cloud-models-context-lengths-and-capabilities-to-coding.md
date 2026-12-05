@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 37dbb6c33f8aa48294f641f88195e15c0578cc20953b04158bd46d34f07178d1
+machine_hash: ba98a3e1a1b46d5f92a08d5009742ab1f04bd086a9def6ddbb2fd744545bca68
 product: ollama
 product_name: Ollama
 record:
@@ -73,6 +73,8 @@ type: change
 # `ollama launch` now passes cloud models' context lengths and capabilities to coding…
 
 **Ollama** · 2026-10-22 · [[Themes/context-window|Context Window]] · [Official source](https://github.com/ollama/ollama/releases/tag/v0.40.9) · from [[Releases/Ollama/ollama-2026-10-22-v0-40-9-github-420047436-29cb7fef|v0.40.9]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -99,7 +101,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

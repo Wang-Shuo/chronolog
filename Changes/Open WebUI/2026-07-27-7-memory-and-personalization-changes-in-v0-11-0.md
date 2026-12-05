@@ -1,31 +1,21 @@
 ---
 card_id: open-webui-2026-07-27-3c3ea6
 date: '2026-07-27'
-description: "Open WebUI · 2026-07-27 · Memory and Personalization: 7 changes in v0.11.0
-  — \U0001F9E0 **Memory as a per-model capability.** Whether a model receives your
-  stored…"
-diffusion:
-  first_in_tracked: '[[Changes/ChatGPT/2023-07-20-we-re-starting-to-roll-out-custom-instructions-giving-you-more-control-over-chat-37833c|Custom
-    instructions are rolling out in beta]]'
-  inference: No adoption, equivalence, or causation claim.
-  lag_days: 1103
-  relation: same-theme-chronology
-  role: later-observed
-  scope: tracked-products-only
-  theme: memory
-  tracked_products_count: 45
+description: "Open WebUI · 2026-07-27 · Other changes: 7 changes in v0.11.0 — \U0001F9E0
+  **Memory as a per-model capability.** Whether a model receives your stored memories
+  is now a…"
 evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 9bf739d50b465fb46550fcec85ab92867faf129dad642f7862708a4da80c4bd5
+machine_hash: ccda97b9f4354e328f90cc71013a98c6295df6bb29a41c32ada488a3d207c699
 product: open-webui
 product_name: Open WebUI
 record:
   card_id: open-webui-2026-07-27-3c3ea6
   comparison: ''
   date: '2026-07-27'
-  description: 'Open WebUI — v0.11.0: 7 Memory and Personalization changes'
+  description: 'Open WebUI — v0.11.0: 7 other changes'
   evidence:
   - quote: "\U0001F9E0 **Memory as a per-model capability.** Whether a model receives
       your stored memories is now a switch on the model itself, so it can be left
@@ -71,27 +61,22 @@ record:
   slug: 7-memory-and-personalization-changes-in-v0-11-0
   source_release: open-webui-2026-07-27-v0-11-0-github-360322252-5f18424f
   source_type: github_releases
-  theme: memory
-  title: 7 Memory and Personalization changes in v0.11.0
+  theme: uncategorized
+  theme_resolution: semantic-boundary-review-v1
+  theme_review_reason: semantic boundary requires source-context review
+  title: 7 other changes in v0.11.0
   type: change
-related_changes:
-- '[[Changes/Midjourney/2026-07-24-personalization-will-understand-your-personal-taste-much-better-especially-if-yo|Personalization
-  will "understand" your personal taste much better]]'
-- '[[Changes/Midjourney/2026-07-24-creating-personalization-profiles-for-v8-2-now-has-a-much-larger-and-improved-po|Creating
-  personalization profiles for V8.2 now has a much larger and improved pool…]]'
-- '[[Changes/Midjourney/2026-07-24-we-are-launching-our-v8-2-image-model-today-this-update-focuses-on-aesthetics-an|Midjourney
-  launches our V8.2 image model today]]'
 source_release: '[[Releases/Open WebUI/open-webui-2026-07-27-v0-11-0-github-360322252-5f18424f|open-webui-2026-07-27-v0-11-0-github-360322252-5f18424f]]'
 source_type: github_releases
-theme: memory
-title: 7 Memory and Personalization changes in v0.11.0
+theme: uncategorized
+title: 7 other changes in v0.11.0
 type: change
 ---
 
 <!-- chronolog:begin region="header" -->
-# 7 Memory and Personalization changes in v0.11.0
+# 7 other changes in v0.11.0
 
-**Open WebUI** · 2026-07-27 · [[Themes/memory|Memory and Personalization]] · Digest · [Official source](https://github.com/open-webui/open-webui/releases/tag/v0.11.0) · from [[Releases/Open WebUI/open-webui-2026-07-27-v0-11-0-github-360322252-5f18424f|v0.11.0]]
+**Open WebUI** · 2026-07-27 · Other changes · Digest · [Official source](https://github.com/open-webui/open-webui/releases/tag/v0.11.0) · from [[Releases/Open WebUI/open-webui-2026-07-27-v0-11-0-github-360322252-5f18424f|v0.11.0]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -141,16 +126,11 @@ Source: https://github.com/open-webui/open-webui/releases/tag/v0.11.0
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Memory and Personalization
 
-- Earlier: 2026-07-24 · Midjourney · [[Changes/Midjourney/2026-07-24-we-are-launching-our-v8-2-image-model-today-this-update-focuses-on-aesthetics-an|Midjourney launches our V8.2 image model today]]
-- Later: 2026-07-28 · Dify · [[Changes/Dify/2026-07-28-test-use-sqlite-sessions-in-core-memory-by-asukaminato0721-in-https-github-com-l|test: use SQLite sessions in core memory]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
-## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-20 · ChatGPT · [[Changes/ChatGPT/2023-07-20-we-re-starting-to-roll-out-custom-instructions-giving-you-more-control-over-chat-37833c|Custom instructions are rolling out in beta]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

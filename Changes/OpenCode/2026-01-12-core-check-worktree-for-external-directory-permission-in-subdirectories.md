@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 822f4da573c1df8a3da0b4a04f06b98750c027a3a71c6d1afd175f7359249303
+machine_hash: 7e9a8b3b0370043baf913fdf9a034eca7f850573a90a861103af266f8c5b399c
 product: opencode
 product_name: OpenCode
 record:
@@ -60,6 +60,8 @@ type: change
 # Core Check worktree for external_directory permission in subdirectories
 
 **OpenCode** · 2026-01-12 · [[Themes/safety-privacy|Safety and Privacy]] · [Official source](https://opencode.ai/changelog/v1.1.14) · from [[Releases/OpenCode/opencode-2026-01-12-v1-1-14-f21e2f20|v1.1.14]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -90,7 +92,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

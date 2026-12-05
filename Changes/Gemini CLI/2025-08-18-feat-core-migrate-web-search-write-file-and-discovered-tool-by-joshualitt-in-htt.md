@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: d860557bdd7820363633066cc55008d0829fc6956e90c83f513018eb1faa43b9
+machine_hash: 6dcbb7e0b7dfcef3013568d232824b51ee8552fdd830a462237f2b472a97c817
 product: gemini-cli
 product_name: Gemini CLI
 record:
@@ -59,6 +59,8 @@ type: change
 # feat(core): Migrate web-search, write-file, and discovered-tool
 
 **Gemini CLI** · 2025-08-18 · [[Themes/search-browsing|Search and Browsing]] · [Official source](https://github.com/google-gemini/gemini-cli/releases/tag/v0.1.22) · from [[Releases/Gemini CLI/gemini-cli-2025-08-18-v0-1-22-github-240728052-5b8812ab|Release v0.1.22]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -90,7 +92,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-05-28 · Descript · [[Changes/Descript/2020-05-28-added-ability-to-batch-delete-ignore-search-results|Added ability to batch delete/ignore search results]]
+- Earliest classified record in the tracked set (unreviewed): 2020-05-28 · Descript · [[Changes/Descript/2020-05-28-added-ability-to-batch-delete-ignore-search-results|Added ability to batch delete/ignore search results]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

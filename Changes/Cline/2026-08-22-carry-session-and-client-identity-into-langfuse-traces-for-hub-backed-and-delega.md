@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: change
-machine_hash: a91532bb289d81b36762eec041c7fc577316f40d1cb4cfbf093410aa34d9fb6b
+machine_hash: 5b575ac2423d1aad7218ed1ce682b676b5df0262fc918c7468323341c1bdf6b6
 product: cline
 product_name: Cline
 record:
@@ -46,8 +46,9 @@ record:
   title: Carry session and client identity into Langfuse traces for Hub-backed…
   type: change
 related_changes:
+- '[[Changes/OpenHands/2026-08-21-feat-add-llm-provider-connections-ui-local-agent-server-by-juanmichelini-in-http|feat:
+  add LLM provider-connections UI (local agent-server)]]'
 - '[[Changes/Recraft/2026-08-21-chat-the-agentic-mode|Chat, the agentic mode]]'
-- '[[Changes/Replit/2026-08-21-agent|Agent]]'
 - '[[Changes/Replit/2026-08-21-steer-agent-while-working|Steer Agent while working]]'
 source_release: '[[Releases/Cline/cline-2026-08-22-v4-1-13-github-375030518-eeba0b7b|cline-2026-08-22-v4-1-13-github-375030518-eeba0b7b]]'
 source_type: github_releases
@@ -60,6 +61,8 @@ type: change
 # Carry session and client identity into Langfuse traces for Hub-backed…
 
 **Cline** · 2026-08-22 · [[Themes/agent-mode|Agent Mode]] · [Official source](https://github.com/cline/cline/releases/tag/v4.1.13) · from [[Releases/Cline/cline-2026-08-22-v4-1-13-github-375030518-eeba0b7b|v4.1.13]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,7 +89,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

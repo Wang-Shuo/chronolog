@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 2c3455bef0e633e35131e2e73175b82d96038e1bfd63b75f1de0f582681c3b93
+machine_hash: 6bd2d794804d0df2169ac61fca6cbe3485bdf5176d1858d1b27ba148beaceace
 product: open-webui
 product_name: Open WebUI
 record:
@@ -59,6 +59,8 @@ type: change
 # **🖼️ Image Generation Refactor**
 
 **Open WebUI** · 2024-08-21 · [[Themes/image-generation|Image Generation]] · [Official source](https://github.com/open-webui/open-webui/releases/tag/v0.3.14) · from [[Releases/Open WebUI/open-webui-2024-08-21-v0-3-14-github-171303135-153d327d|v0.3.14]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -88,7 +90,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-06-26 · Descript · [[Changes/Descript/2023-06-26-text-to-image-generation|Text-to-image generation]]
+- Earliest classified record in the tracked set (unreviewed): 2023-06-26 · Descript · [[Changes/Descript/2023-06-26-text-to-image-generation|Text-to-image generation]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

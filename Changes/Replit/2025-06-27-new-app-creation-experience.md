@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: launch
-machine_hash: 4c04495ac8a391089af8d2d279a0b73f69c2dddf7f070166c01f332b6792c935
+machine_hash: ddc1816c77e37a79438b337d279c6a89af3bce09a0ad2cce1b183fc4601e55e7
 product: replit
 product_name: Replit
 record:
@@ -48,8 +48,9 @@ record:
   title: New app creation experience
   type: change
 related_changes:
-- '[[Changes/ElevenLabs/2025-06-23-agents-platform-8fab02|Agents Platform]]'
 - '[[Changes/ElevenLabs/2025-06-23-agents-platform-c72fe1|Agents Platform]]'
+- '[[Changes/Manus/2025-06-26-we-now-offer-two-specialized-modes-for-all-manus-paid-subscribers-choose-between|Introducing
+  Agent preference]]'
 - '[[Changes/Replit/2025-06-27-agent-system-prompt-optimization|Agent system prompt
   optimization]]'
 source_release: '[[Releases/Replit/replit-2025-06-27-2025-06-27-b39448c0|replit-2025-06-27-2025-06-27-b39448c0]]'
@@ -63,6 +64,8 @@ type: change
 # New app creation experience
 
 **Replit** · 2025-06-27 · [[Themes/agent-mode|Agent Mode]] · Launch · [Official source](https://docs.replit.com/updates/2025/06/27/changelog) · from [[Releases/Replit/replit-2025-06-27-2025-06-27-b39448c0|Replit updates — 2025-06-27]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -85,14 +88,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Agent Mode
 
-- Earlier: 2025-06-23 · ElevenLabs · [[Changes/ElevenLabs/2025-06-23-agents-platform-c72fe1|Agents Platform]]
+- Earlier: 2025-06-26 · Manus · [[Changes/Manus/2025-06-26-we-now-offer-two-specialized-modes-for-all-manus-paid-subscribers-choose-between|Introducing Agent preference]]
 - Later: 2025-07-03 · Cursor · [[Changes/Cursor/2025-07-03-let-agent-resolve-merge-conflicts|Let Agent resolve merge conflicts]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

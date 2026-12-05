@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 50aad9306075e67666fc1b97e77d86e80459ba4615dfba88bf82ab7d9f60c815
+machine_hash: 4c840f63e7d132846d85768a32969fb608e0767f652a6b92bdc6797ff7925077
 product: devin
 product_name: Devin
 record:
@@ -57,6 +57,8 @@ type: change
 # Various reliability, performance, and usability improvements across the app
 
 **Devin** · 2025-08-12 · [[Themes/reliability-performance|Reliability and Performance]] · [Official source](https://docs.devin.ai/release-notes/2025) · from [[Releases/Devin/devin-2025-08-12-2025-08-12-ee606d1b|Devin updates — 2025-08-12]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -69,7 +71,7 @@ type: change
 ## Also in this release
 
 - [[Changes/Devin/2025-08-12-enhanced-enterprise-consumption-dashboard|Enhanced Enterprise Consumption Dashboard]] · Enterprise and Administration
-- [[Changes/Devin/2025-08-12-enterprise-logout-access|Enterprise Logout Access]] · Enterprise and Administration
+- [[Changes/Devin/2025-08-12-enterprise-logout-access|Enterprise Logout Access]] · Interface Experience
 - [[Changes/Devin/2025-08-12-enhanced-mcp-marketplace|Enhanced MCP Marketplace]] · Apps and Integrations
 - [[Changes/Devin/2025-08-12-improved-integration-for-slack|Improved Integration for Slack]] · Apps and Integrations
 - [[Changes/Devin/2025-08-12-vpc-repo-indexing|VPC Repo Indexing]] · Safety and Privacy
@@ -85,7 +87,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

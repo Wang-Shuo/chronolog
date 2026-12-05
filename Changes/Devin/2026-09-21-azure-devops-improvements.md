@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: ff1724353a7337257158ed59071f44f42e613f6fc1bef6f941872bec276a8938
+machine_hash: 47bf051a46a8dc70789cc2f399ffa681e3fc73c5ff357db4dc5931c8e733ed9e
 product: devin
 product_name: Devin
 record:
@@ -47,12 +47,12 @@ record:
   title: Azure DevOps Improvements
   type: change
 related_changes:
-- '[[Changes/Qoder/2026-09-18-worktree-improved-starting-point-list-loading-and-creation-preparation-for-large|Worktree:
-  Improved starting-point list loading and creation preparation…]]'
 - '[[Changes/OpenClaw/2026-09-19-29-developer-workflow-changes-in-v2026-9-5|29 Developer
   Workflow changes in v2026.9.5]]'
 - '[[Changes/Devin/2026-09-21-devin-review-for-bitbucket-data-center|Devin Review
   for Bitbucket Data Center]]'
+- '[[Changes/Devin/2026-09-21-shell-command-durations-in-the-worklog|Shell Command
+  Durations in the Worklog]]'
 source_release: '[[Releases/Devin/devin-2026-09-21-2026-09-21-6d2d4d80|devin-2026-09-21-2026-09-21-6d2d4d80]]'
 source_type: devin_changelog
 theme: developer-workflow
@@ -64,6 +64,8 @@ type: change
 # Azure DevOps Improvements
 
 **Devin** · 2026-09-21 · [[Themes/developer-workflow|Developer Workflow]] · Launch · [Official source](https://docs.devin.ai/release-notes/2026) · from [[Releases/Devin/devin-2026-09-21-2026-09-21-6d2d4d80|Devin updates — 2026-09-21]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -81,7 +83,7 @@ type: change
 - [[Changes/Devin/2026-09-21-devin-review-for-bitbucket-data-center|Devin Review for Bitbucket Data Center]] · Developer Workflow
 - [[Changes/Devin/2026-09-21-google-workspace-mcps-through-plugins|Google Workspace MCPs Through Plugins]] · Apps and Integrations
 - [[Changes/Devin/2026-09-21-npx-devin-review-cli-retired|npx devin-review CLI Retired]] · Editor Experience
-- [[Changes/Devin/2026-09-21-shell-command-durations-in-the-worklog|Shell Command Durations in the Worklog]] · Agent Mode
+- [[Changes/Devin/2026-09-21-shell-command-durations-in-the-worklog|Shell Command Durations in the Worklog]] · Developer Workflow
 - [[Changes/Devin/2026-09-21-personal-mcp-servers-are-private|Personal MCP Servers Are Private]] · Apps and Integrations
 - [[Changes/Devin/2026-09-21-file-tree-smart-diffs-and-open-in-editor-in-the-pr-tab|File Tree, Smart Diffs, and Open in Editor in the PR Tab]] · Editor Experience
 - [[Changes/Devin/2026-09-21-rotate-bitbucket-data-center-tokens|Rotate Bitbucket Data Center Tokens]] · Context Window
@@ -101,7 +103,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
+- Earliest classified record in the tracked set (unreviewed): 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

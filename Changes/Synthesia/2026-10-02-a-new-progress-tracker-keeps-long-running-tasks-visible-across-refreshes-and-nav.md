@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 1f871ef1d3c736c5a9768da6dc1a98581e50ea5c9c9691a4c66c191747294dae
+machine_hash: 75a7ef47136dd3931ffa45ff1b0b90957fffe2f9e638f6ec533d3f47475a5ccc
 product: synthesia
 product_name: Synthesia
 record:
@@ -61,6 +61,8 @@ type: change
 # Track long-running tasks with Progress Tracker
 
 **Synthesia** · 2026-10-02 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://www.synthesia.io/updates/track-long-running-tasks-with-progress-tracker) · from [[Releases/Synthesia/synthesia-2026-10-02-https-www-synthesia-io-updates-track-long-running-tasks-with-pro-9561c649|Track long-running tasks with Progress Tracker]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -83,7 +85,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

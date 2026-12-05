@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 5a9ec94c74e07dbf908690634220e444fd8ce72e141e4c7003a089f010ea1228
+machine_hash: 6d3076125d2d011aa2b5c9c542fd151cd1a51c5772b69e20cad5948d4cb4d45e
 product: qoder
 product_name: Qoder
 record:
@@ -61,6 +61,8 @@ type: change
 # **Sidebar customization**: Reorder navigation entries, move them between sections…
 
 **Qoder** · 2026-10-22 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://changelog.qoder.com/app#0.4.9) · from [[Releases/Qoder/qoder-2026-10-22-0-4-9-ce83161d|Qoder 0.4.9]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -90,7 +92,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

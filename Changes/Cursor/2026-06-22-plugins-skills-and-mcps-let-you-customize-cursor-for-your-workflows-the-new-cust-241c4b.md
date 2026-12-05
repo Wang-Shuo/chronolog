@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: e8cfacd9a4975e315b22634193f304c60f0baecb4ce96d017ea7755fd85caec4
+machine_hash: 8b50dbed0607ff08a9e4896f47d0dae50a2040024debb673a01366d2e3de42b5
 product: cursor
 product_name: Cursor
 record:
@@ -66,6 +66,8 @@ type: change
 # Plugins, skills, and MCPs let you customize Cursor for your workflows
 
 **Cursor** · 2026-06-22 · [[Themes/apps-integrations|Apps and Integrations]] · [Official source](https://cursor.com/changelog/customize) · from [[Releases/Cursor/cursor-2026-06-22-3-9-https-cursor-com-changelog-customize-7ff4b6b2|Customize Cursor]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -79,7 +81,7 @@ type: change
 <!-- chronolog:begin region="context" -->
 ## Also in this release
 
-- [[Changes/Cursor/2026-06-22-new-team-marketplaces|New Team Marketplaces]] · Collaboration
+- [[Changes/Cursor/2026-06-22-new-team-marketplaces|New Team Marketplaces]] · Apps and Integrations
 - [[Changes/Cursor/2026-06-22-marketplace-leaderboard-654084|Marketplace leaderboard]] · Apps and Integrations
 - [[Changes/Cursor/2026-06-22-plugin-canvases|Plugin canvases]] · Apps and Integrations
 <!-- chronolog:end -->
@@ -94,7 +96,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

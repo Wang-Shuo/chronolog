@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 7d074608c437099122640943b06c1a4376d8af313590c42c9d2353fc7f3ae5c1
+machine_hash: 06fa767f250a665b2e424fa3515cd354bb422593cbfade37e100d96c2db7fb0a
 product: aider
 product_name: Aider
 record:
@@ -64,6 +64,8 @@ type: change
 # New `/web <url>` command which scrapes the url, turns it into fairly clean markdown…
 
 **Aider** · 2024-02-10 · [[Themes/developer-workflow|Developer Workflow]] · [Official source](https://github.com/Aider-AI/aider/releases/tag/v0.24.0) · from [[Releases/Aider/aider-2024-02-10-v0-24-0-github-141383144-b580d44c|v0.24.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -89,7 +91,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
+- Earliest classified record in the tracked set (unreviewed): 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

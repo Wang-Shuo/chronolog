@@ -8,7 +8,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: eec84327190edf09f2deeb0e134047cce41b9edec5881e1a17084f562c080fed
+machine_hash: 025c43ebb47f8f5113a9566b8ad596fee6d797357d0341101e604cc5444bfd88
 product: gemini-cli
 product_name: Gemini CLI
 record:
@@ -369,7 +369,6 @@ Source: https://github.com/google-gemini/gemini-cli/releases/tag/v0.31.0
 <!-- chronolog:begin region="context" -->
 ## Also in this release
 
-- [[Changes/Gemini CLI/2026-02-27-11-model-support-changes-in-v0-31-0|11 Model Support changes in v0.31.0]] · Model Support
 - [[Changes/Gemini CLI/2026-02-27-feat-cli-add-macos-run-event-notifications-interactive-only-by-lyalindotcom-in-h|feat(cli): add macOS run-event notifications (interactive only)]] · Mobile and Desktop
 - [[Changes/Gemini CLI/2026-02-27-migrate-core-render-util-to-use-xterm-js-as-part-of-the-rendering-loop-by-jacob3|Migrate core render util to use xterm.js as part of the rendering loop]] · Automation and Scheduling
 - [[Changes/Gemini CLI/2026-02-27-feat-telemetry-add-context-breakdown-to-api-response-event-by-sandytao520-in-htt|feat(telemetry): Add context breakdown to API response event]] · Context Window
@@ -380,6 +379,7 @@ Source: https://github.com/google-gemini/gemini-cli/releases/tag/v0.31.0
 - [[Changes/Gemini CLI/2026-02-27-2-interface-experience-changes-in-v0-31-0|2 Interface Experience changes in v0.31.0]] · Interface Experience
 - [[Changes/Gemini CLI/2026-02-27-10-apps-and-integrations-changes-in-v0-31-0|10 Apps and Integrations changes in v0.31.0]] · Apps and Integrations
 - [[Changes/Gemini CLI/2026-02-27-4-developer-workflow-changes-in-v0-31-0|4 Developer Workflow changes in v0.31.0]] · Developer Workflow
+- [[Changes/Gemini CLI/2026-02-27-11-model-support-changes-in-v0-31-0|11 other changes in v0.31.0]] · Other changes
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->

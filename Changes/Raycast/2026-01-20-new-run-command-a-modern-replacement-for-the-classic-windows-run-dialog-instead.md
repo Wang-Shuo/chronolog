@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 913bafeb965e3125f7cd55cc2f60b5dab7430ea8dab4796690eb4d0613c0468a
+machine_hash: 30c469c295ff5733575b28ef90d868afd48a13bafe25d33658938fde945dffe3
 product: raycast
 product_name: Raycast
 record:
@@ -65,6 +65,8 @@ type: change
 # New Run command, a modern replacement for the classic Windows Run dialog
 
 **Raycast** · 2026-01-20 · [[Themes/search-browsing|Search and Browsing]] · [Official source](https://www.raycast.com/changelog/windows/0-41) · from [[Releases/Raycast/raycast-2026-01-20-windows-0-41-fb79680f|Raycast windows 0.41]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -91,7 +93,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-05-28 · Descript · [[Changes/Descript/2020-05-28-added-ability-to-batch-delete-ignore-search-results|Added ability to batch delete/ignore search results]]
+- Earliest classified record in the tracked set (unreviewed): 2020-05-28 · Descript · [[Changes/Descript/2020-05-28-added-ability-to-batch-delete-ignore-search-results|Added ability to batch delete/ignore search results]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

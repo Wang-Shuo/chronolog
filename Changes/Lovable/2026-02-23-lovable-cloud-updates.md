@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 4059cfa2e065db1ddac333d37b986dd99e60b5972e738dcf487d00fbdbd12865
+machine_hash: 175f2a069bf6d144050afe961dbdde16a3d6481cba206a49a24db508290e760d
 product: lovable
 product_name: Lovable
 record:
@@ -87,6 +87,8 @@ type: change
 # Lovable Cloud updates
 
 **Lovable** · 2026-02-23 · [[Themes/apps-integrations|Apps and Integrations]] · Launch · [Official source](https://docs.lovable.dev/changelog) · from [[Releases/Lovable/lovable-2026-02-23-2026-02-23-19067983|Lovable updates — 2026-02-23]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -139,7 +141,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

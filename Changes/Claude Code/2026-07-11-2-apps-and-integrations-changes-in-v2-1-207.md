@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: ef60eaaf8b17b7272a80f79692eeae2bfaee4ddd2d114b33730a39d781ad1971
+machine_hash: 5b1984efa1509700cd8f46ac7c2210489a02906dea0f77ca471e8277a7d92d32
 product: claude-code
 product_name: Claude Code
 record:
@@ -47,8 +47,8 @@ record:
   title: 2 Apps and Integrations changes in v2.1.207
   type: change
 related_changes:
-- '[[Changes/Raycast/2026-07-09-applications-app-search-scopes-now-discover-shortcut-files-lnk-so-apps-reference|Applications
-  : App search scopes now discover shortcut files (.lnk), so apps…]]'
+- '[[Changes/OpenHands/2026-07-09-chore-bump-sdk-packages-to-v1-34-0-by-all-hands-bot-in-https-github-com-openhand|chore:
+  bump SDK packages to v1.34.0]]'
 - '[[Changes/GitHub Copilot CLI/2026-07-10-9-apps-and-integrations-changes-in-v1-0-70|9
   Apps and Integrations changes in v1.0.70]]'
 - '[[Changes/Replit/2026-07-10-integrations|Integrations]]'
@@ -63,6 +63,8 @@ type: change
 # 2 Apps and Integrations changes in v2.1.207
 
 **Claude Code** · 2026-07-11 · [[Themes/apps-integrations|Apps and Integrations]] · Digest · [Official source](https://github.com/anthropics/claude-code/releases/tag/v2.1.207) · from [[Releases/Claude Code/claude-code-2026-07-11-v2-1-207-github-352355755-d77b8e91|v2.1.207]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -95,7 +97,7 @@ Source: https://github.com/anthropics/claude-code/releases/tag/v2.1.207
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: aaff51d109c46874e3d25f9d9405146c649e5573f025b5dd07070f53997a43c7
+machine_hash: ec3226bd348734d6de895654a716d8e66695d35e59ada1ff430959a546a561b1
 product: open-webui
 product_name: Open WebUI
 record:
@@ -45,11 +45,11 @@ record:
   title: "**\U0001F4E3 Native Notifications for Channel Messages**"
   type: change
 related_changes:
-- '[[Changes/Descript/2024-12-10-new-desktop-experience|New Desktop experience]]'
 - '[[Changes/OpenHands/2024-12-12-make-layout-responsive-for-mobile-devices-by-tofarr-in-https-github-com-all-hand|Make
   layout responsive for mobile devices]]'
 - '[[Changes/Aider/2024-12-26-improved-environment-variable-setup-messages-on-windows|Improved
   environment variable setup messages on Windows]]'
+- '[[Changes/Replit/2024-12-27-replit-teams-updates|Replit Teams updates]]'
 source_release: '[[Releases/Open WebUI/open-webui-2025-01-05-v0-5-4-github-193199651-dce525c5|open-webui-2025-01-05-v0-5-4-github-193199651-dce525c5]]'
 source_type: github_releases
 theme: mobile-desktop
@@ -61,6 +61,8 @@ type: change
 # **📣 Native Notifications for Channel Messages**
 
 **Open WebUI** · 2025-01-05 · [[Themes/mobile-desktop|Mobile and Desktop]] · [Official source](https://github.com/open-webui/open-webui/releases/tag/v0.5.4) · from [[Releases/Open WebUI/open-webui-2025-01-05-v0-5-4-github-193199651-dce525c5|v0.5.4]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -85,14 +87,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Mobile and Desktop
 
-- Earlier: 2024-12-26 · Aider · [[Changes/Aider/2024-12-26-improved-environment-variable-setup-messages-on-windows|Improved environment variable setup messages on Windows]]
+- Earlier: 2024-12-27 · Replit · [[Changes/Replit/2024-12-27-replit-teams-updates|Replit Teams updates]]
 - Later: 2025-01-06 · LM Studio · [[Changes/LM Studio/2025-01-06-new-and-improved-installer|New and improved installer]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

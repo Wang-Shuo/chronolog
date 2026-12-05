@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: launch
-machine_hash: 4902c2b0d6610f9a161887c46586154716c1a8d9943d3e24811a18b3fa639b08
+machine_hash: 170b36f254ddb978934ded19f2c39eedd5ee85835eee9c2b95a304b62d67e5d9
 product: gemini
 product_name: Gemini
 record:
@@ -87,6 +87,8 @@ type: change
 # 2.5 Pro (experimental) got a major upgrade for coding
 
 **Gemini** · 2025-05-06 · [[Themes/model-support|Model Support]] · Launch · [Official source](https://gemini.google/us/release-notes/?hl=en) · from [[Releases/Gemini/gemini-2025-05-06-2025-05-06-8acd83b5|Gemini updates — 2025-05-06]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -111,7 +113,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

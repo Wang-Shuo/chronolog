@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: d49fc852b16825b86c52f64455af100ccab3c21234484dfd9d8052c07b058680
+machine_hash: d8e7f290a4ca27ca9479b60c1b7c6414f83d41762ef334c357a1f75e0996a5fb
 product: cline
 product_name: Cline
 record:
@@ -56,6 +56,8 @@ type: change
 # Add MCP tool usage to GLM prompt
 
 **Cline** · 2025-11-07 · [[Themes/apps-integrations|Apps and Integrations]] · [Official source](https://github.com/cline/cline/releases/tag/v3.36.1) · from [[Releases/Cline/cline-2025-11-07-v3-36-1-github-260470182-789b6594|v3.36.1]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -67,7 +69,7 @@ type: change
 <!-- chronolog:begin region="context" -->
 ## Also in this release
 
-- [[Changes/Cline/2025-11-07-share-provider-information-by-barreirot-in-https-github-com-cline-cline-pull-733|Share provider information]] · Collaboration
+- [[Changes/Cline/2025-11-07-share-provider-information-by-barreirot-in-https-github-com-cline-cline-pull-733|Share provider information]] · Other changes
 - [[Changes/Cline/2025-11-07-changeset-version-bump-by-github-actions-bot-in-https-github-com-cline-cline-pul|Changeset version bump by @github-actionsbot in (source link)]] · Other changes
 <!-- chronolog:end -->
 
@@ -81,7 +83,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

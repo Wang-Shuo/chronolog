@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 68e6af5eac114a98e5996bbda98d65a65b782fc77ab8b42d35046c7dcfe625a6
+machine_hash: 021b678664b438cfdd2d6847f3059890b947746a283555b5277e015ffd3816fb
 product: gamma
 product_name: Gamma
 record:
@@ -76,6 +76,8 @@ type: change
 # Gamma adds 16 new themes to Gamma, with a focus on professional designs that keep…
 
 **Gamma** · 2024-07-23 · [[Themes/editor-experience|Editor Experience]] · [Official source](https://ideas.gamma.app/changelog/new-themes-advanced-theme-editing) · from [[Releases/Gamma/gamma-2024-07-23-669fdf96d3472661f5e2d341-19227961|New themes + advanced theme editing]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -112,7 +114,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

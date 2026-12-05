@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: b5092c4a0272f08a0c88aaa64f3779a6547925173ea09c3bb33d21b53d0cb592
+machine_hash: ce0eebc91c3dcad6b020c83bf72f546d947b6fb359393e5517b9421aa1773f3e
 product: lm-studio
 product_name: LM Studio
 record:
@@ -42,8 +42,8 @@ record:
   title: Improved Qwen 3.5 performance with OpenAI-compatible `/v1/chat/completions`…
   type: change
 related_changes:
-- '[[Changes/Descript/2026-04-16-we-ve-made-some-backend-improvements-that-should-result-in-better-performance-fo|We’ve
-  made some backend improvements that should result in better performance…]]'
+- '[[Changes/OpenCode/2026-04-16-core-the-bash-tool-uses-less-memory-on-large-command-output|Core
+  The bash tool uses less memory on large command output]]'
 - '[[Changes/Windsurf/2026-04-16-various-bug-fixes-and-performance-improvements-for-improving-windsurf-2-0-auth-e|Various
   bug fixes and performance improvements for improving Windsurf 2.0 auth experience]]'
 - '[[Changes/Claude Code/2026-04-17-improved-ultrareview-faster-launch-with-parallelized-checks-diffstat-in-the-laun|Improved
@@ -59,6 +59,8 @@ type: change
 # Improved Qwen 3.5 performance with OpenAI-compatible `/v1/chat/completions`…
 
 **LM Studio** · 2026-04-17 · [[Themes/reliability-performance|Reliability and Performance]] · [Official source](https://lmstudio.ai/changelog/lmstudio/lmstudio-v0.4.12) · from [[Releases/LM Studio/lm-studio-2026-04-17-0-4-12-f4b90a36|LM Studio 0.4.12]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -84,7 +86,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

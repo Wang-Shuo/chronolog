@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: bf3097f094cc42d2ee393a3da47b8f2a7fd6b64b200e7dd06b21503dfff4f1b2
+machine_hash: 7d4d50044ed7be8d20aae291191cc062e0d4b94455eee34491ae11eaab4ccd0a
 product: open-webui
 product_name: Open WebUI
 record:
@@ -67,6 +67,8 @@ type: change
 # 🔐 **Individual user sharing control.** Administrators can now disable individual…
 
 **Open WebUI** · 2026-03-01 · [[Themes/collaboration|Collaboration]] · [Official source](https://github.com/open-webui/open-webui/releases/tag/v0.8.6) · from [[Releases/Open WebUI/open-webui-2026-03-01-v0-8-6-github-291846033-263bca05|v0.8.6]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -99,7 +101,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
+- Earliest classified record in the tracked set (unreviewed): 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

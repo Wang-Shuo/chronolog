@@ -1,24 +1,24 @@
 ---
 card_id: claude-2025-12-18-67c40a
 date: '2025-12-18'
-description: 'Claude · 2025-12-18 · Agent Mode: In October, we introduced skills—a
-  way to teach Claude repeatable workflows tailored to how you work. Skills are now
-  easier…'
+description: 'Claude · 2025-12-18 · Apps and Integrations: In October, we introduced
+  skills—a way to teach Claude repeatable workflows tailored to how you work. Skills
+  are…'
 diffusion:
-  first_in_tracked: '[[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents,
-    new docs]]'
+  first_in_tracked: '[[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If
+    you have a recording with each speaker with a different microphone, or saved…]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 896
+  lag_days: 2561
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
-  theme: agent-mode
+  theme: apps-integrations
   tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: launch
-machine_hash: df7a29b1a97d2b29edb479c22ba71ea60dd4c5974c268e408ca8d53ae9c358e0
+machine_hash: 85302e049647a5eaf237698aae4f444555be3e534b44c12f02cfa362674c8ff4
 product: claude
 product_name: Claude
 record:
@@ -47,18 +47,27 @@ record:
   slug: skills-for-organizations-partners-and-the-ecosystem
   source_release: claude-2025-12-18-2025-12-18-6db965d4
   source_type: claude_changelog
-  theme: agent-mode
+  theme: apps-integrations
+  theme_resolution: evidence-bound-semantic-review-v1
+  theme_review:
+    rationale: This extends skill distribution, deployment and interoperability rather
+      than announcing execution autonomy.
+    reviewed_on: '2026-11-10'
+    reviewer: Codex · archived-evidence semantic review
+    source_sha256: 046c563d582267041cbe0fd0f91bd0272e04b1e6c6f5e657f42dbfeef795368f
+    theme: apps-integrations
   title: Skills for organizations, partners, and the ecosystem
   type: change
 related_changes:
-- '[[Changes/Manus/2025-12-15-we-ve-just-released-a-major-upgrade-with-a-new-flagship-agent-manus-1-6-max-plus|Welcome
-  Manus 1.6]]'
-- '[[Changes/OpenHands/2025-12-16-new-openhands-1-0-0-using-the-new-software-agent-sdk-https-github-com-openhands|New
-  OpenHands 1.0.0 using the new…]]'
-- '[[Changes/Windsurf/2025-12-16-agents-tool-execution|Agents & Tool Execution]]'
+- '[[Changes/OpenHands/2025-12-16-added-azure-devops-integration-support-by-zerofltexx-in-https-github-com-openhan|Added
+  Azure DevOps integration support]]'
+- '[[Changes/v0/2025-12-16-you-can-now-connect-v0-to-your-linear-workspace-and-build-straight-from-your-bac|Connect
+  v0 to your Linear workspace and build straight from your backlog]]'
+- '[[Changes/ChatGPT/2025-12-18-you-can-now-browse-and-add-approved-apps-in-the-new-app-directory-apps-let-you-w|Introducing
+  the app directory in ChatGPT]]'
 source_release: '[[Releases/Claude/claude-2025-12-18-2025-12-18-6db965d4|claude-2025-12-18-2025-12-18-6db965d4]]'
 source_type: claude_changelog
-theme: agent-mode
+theme: apps-integrations
 title: Skills for organizations, partners, and the ecosystem
 type: change
 ---
@@ -66,7 +75,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # Skills for organizations, partners, and the ecosystem
 
-**Claude** · 2025-12-18 · [[Themes/agent-mode|Agent Mode]] · Launch · [Official source](https://support.claude.com/en/articles/12138966-release-notes#h_7556dc943a) · from [[Releases/Claude/claude-2025-12-18-2025-12-18-6db965d4|Claude updates — 2025-12-18]]
+**Claude** · 2025-12-18 · [[Themes/apps-integrations|Apps and Integrations]] · Launch · [Official source](https://support.claude.com/en/articles/12138966-release-notes#h_7556dc943a) · from [[Releases/Claude/claude-2025-12-18-2025-12-18-6db965d4|Claude updates — 2025-12-18]]
+
+Theme classification reviewed: 2026-11-10 · Codex · archived-evidence semantic review. This is not a capability launch-date review.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -82,16 +93,16 @@ type: change
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Agent Mode
+## Nearby in Apps and Integrations
 
-- Earlier: 2025-12-16 · Windsurf · [[Changes/Windsurf/2025-12-16-agents-tool-execution|Agents & Tool Execution]]
-- Later: 2025-12-18 · Codex CLI · [[Changes/Codex CLI/2025-12-18-3-agent-mode-changes-in-rust-v0-74-0|3 Agent Mode changes in rust-v0.74.0]]
+- Earlier: 2025-12-18 · ChatGPT · [[Changes/ChatGPT/2025-12-18-you-can-now-browse-and-add-approved-apps-in-the-new-app-directory-apps-let-you-w|Introducing the app directory in ChatGPT]]
+- Later: 2025-12-18 · Codex CLI · [[Changes/Codex CLI/2025-12-18-2-apps-and-integrations-changes-in-rust-v0-74-0|2 Apps and Integrations changes in rust-v0.74.0]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

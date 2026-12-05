@@ -1,23 +1,24 @@
 ---
 card_id: replit-2026-05-15-14739b
 date: '2026-05-15'
-description: 'Replit · 2026-05-15 · Enterprise and Administration: You can now purchase
-  the Replit Enterprise plan directly from the [pricing…'
+description: 'Replit · 2026-05-15 · Pricing Model: You can now purchase the Replit
+  Enterprise plan directly from the [pricing page](https://replit.com/pricing). No
+  sales…'
 diffusion:
-  first_in_tracked: '[[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export
-    members as CSV (for Enterprise Plans) Quickly download a list of the people…]]'
+  first_in_tracked: '[[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer
+    Invoices]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 2313
+  lag_days: 2865
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
-  theme: enterprise-admin
+  theme: pricing-model
   tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: launch
-machine_hash: 357f6f4830c4ffc7f8be4af886b21d3252fdb5bedb5c594a7d04d17b49bc69b3
+machine_hash: c6fecb94280014bcf88867db0fe646772d38869e2841f4181f899025fc16a8df
 product: replit
 product_name: Replit
 record:
@@ -48,19 +49,20 @@ record:
   slug: buy-enterprise-online-with-automated-sso-setup
   source_release: replit-2026-05-15-2026-05-15-d142aa2e
   source_type: replit_changelog
-  theme: enterprise-admin
+  theme: pricing-model
+  theme_resolution: semantic-boundary-review-v1
   title: Buy Enterprise online with automated SSO setup
   type: change
 related_changes:
-- '[[Changes/Dify/2026-05-12-2-enterprise-and-administration-changes-in-1-14-1|2 Enterprise
-  and Administration changes in 1.14.1]]'
-- '[[Changes/Claude Code/2026-05-13-added-anthropic-workspace-id-environment-variable-for-workload-identity-federati|Added
-  ANTHROPIC_WORKSPACE_ID environment variable for workload identity federation]]'
-- '[[Changes/Devin/2026-05-13-enterprise-member-invite-acknowledgement|Enterprise
-  Member Invite Acknowledgement]]'
+- '[[Changes/Ollama/2026-05-14-for-local-use-without-an-ollama-cloud-subscription|For
+  local use without an Ollama Cloud subscription]]'
+- '[[Changes/Claude Code/2026-05-15-added-projected-context-cost-per-turn-and-per-invocation-token-estimates-to-the|Added
+  projected context cost (per-turn and per-invocation token estimates)…]]'
+- '[[Changes/OpenCode/2026-05-15-core-added-the-required-billing-origin-header-for-nvidia-endpoints|Core
+  Added the required billing origin header for NVIDIA endpoints]]'
 source_release: '[[Releases/Replit/replit-2026-05-15-2026-05-15-d142aa2e|replit-2026-05-15-2026-05-15-d142aa2e]]'
 source_type: replit_changelog
-theme: enterprise-admin
+theme: pricing-model
 title: Buy Enterprise online with automated SSO setup
 type: change
 ---
@@ -68,7 +70,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # Buy Enterprise online with automated SSO setup
 
-**Replit** · 2026-05-15 · [[Themes/enterprise-admin|Enterprise and Administration]] · Launch · [Official source](https://docs.replit.com/updates/2026/05/15/changelog) · from [[Releases/Replit/replit-2026-05-15-2026-05-15-d142aa2e|Replit updates — 2026-05-15]]
+**Replit** · 2026-05-15 · [[Themes/pricing-model|Pricing Model]] · Launch · [Official source](https://docs.replit.com/updates/2026/05/15/changelog) · from [[Releases/Replit/replit-2026-05-15-2026-05-15-d142aa2e|Replit updates — 2026-05-15]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,20 +90,19 @@ type: change
 - [[Changes/Replit/2026-05-15-integrations|Integrations]] · Apps and Integrations
 - [[Changes/Replit/2026-05-15-nine-new-connectors-ready-to-use-out-of-the-box|Nine new connectors ready to use out of the box]] · Apps and Integrations
 - [[Changes/Replit/2026-05-15-four-new-mcp-servers-in-the-directory|Four new MCP servers in the directory]] · Apps and Integrations
-- [[Changes/Replit/2026-05-15-agent|Agent]] · Agent Mode
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Enterprise and Administration
+## Nearby in Pricing Model
 
-- Earlier: 2026-05-13 · Devin · [[Changes/Devin/2026-05-13-enterprise-member-invite-acknowledgement|Enterprise Member Invite Acknowledgement]]
-- Later: 2026-05-17 · Devin · [[Changes/Devin/2026-05-17-default-member-roles|Default Member Roles]]
+- Earlier: 2026-05-15 · OpenCode · [[Changes/OpenCode/2026-05-15-core-added-the-required-billing-origin-header-for-nvidia-endpoints|Core Added the required billing origin header for NVIDIA endpoints]]
+- Later: 2026-05-18 · Cursor · [[Changes/Cursor/2026-05-18-fast-default-3-00-m-input-15-00-m-output-tokens|Fast (default): $3.00/M input, $15.00/M output tokens]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

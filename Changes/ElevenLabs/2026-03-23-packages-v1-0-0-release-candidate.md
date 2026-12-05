@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: launch
-machine_hash: 9405d13b4ba52b16e40aa70af015b2641f1287f3339c6f7b6910aa023d8c5a59
+machine_hash: 47f82d7642d8153534d9dfa80d7a148ae80f3b28e513d3a54be9eab6fdf8b328
 product: elevenlabs
 product_name: ElevenLabs
 record:
@@ -101,6 +101,8 @@ type: change
 # Packages v1.0.0 Release Candidate
 
 **ElevenLabs** · 2026-03-23 · [[Themes/reliability-performance|Reliability and Performance]] · Launch · [Official source](https://elevenlabs.io/docs/changelog/2026/3/23) · from [[Releases/ElevenLabs/elevenlabs-2026-03-23-2026-03-23-c7dac693|ElevenLabs updates — 2026-03-23]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -134,11 +136,10 @@ type: change
 
 - [[Changes/ElevenLabs/2026-03-23-speech-to-text|Speech to Text]] · Voice and Audio
 - [[Changes/ElevenLabs/2026-03-23-packages|Packages]] · Multimodal Input
-- [[Changes/ElevenLabs/2026-03-23-ios-sdk|iOS SDK]] · Mobile and Desktop
+- [[Changes/ElevenLabs/2026-03-23-ios-sdk|iOS SDK]] · Agent Mode
 - [[Changes/ElevenLabs/2026-03-23-workspaces|Workspaces]] · Apps and Integrations
 - [[Changes/ElevenLabs/2026-03-23-new-schemas|New Schemas]] · Model Support
 - [[Changes/ElevenLabs/2026-03-23-elevenagents|ElevenAgents]] · Agent Mode
-- [[Changes/ElevenLabs/2026-03-23-sdk-releases|SDK Releases]] · Apps and Integrations
 - [[Changes/ElevenLabs/2026-03-23-javascript-sdk|JavaScript SDK]] · Multimodal Input
 - [[Changes/ElevenLabs/2026-03-23-python-sdk|Python SDK]] · Agent Mode
 <!-- chronolog:end -->
@@ -153,7 +154,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

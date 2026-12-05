@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 230f7de5a8940163bba4340231287b9f0936eb90d936b3017dd4b0aad1d56d84
+machine_hash: e31a5d447462d189b0ae8d846fccf51dcdfa7b1c8733e3ed7f259ade7da149d0
 product: open-webui
 product_name: Open WebUI
 record:
@@ -48,6 +48,12 @@ record:
   theme: file-data
   theme_matches: []
   theme_resolution: manual-semantic-rule-v1
+  theme_review:
+    rationale: The archived excerpt supports this product/theme scope.
+    reviewed_on: '2026-11-10'
+    reviewer: Codex · archived-evidence semantic review
+    source_sha256: 84018dd0cda46ff0a330098f5b924261c966be6455da4e4cc633ee3c2c37b585
+    theme: file-data
   title: "**\U0001F40D Jupyter Notebook Support in Code Interpreter**"
   type: change
 related_changes:
@@ -67,6 +73,8 @@ type: change
 # **🐍 Jupyter Notebook Support in Code Interpreter**
 
 **Open WebUI** · 2025-02-13 · [[Themes/file-data|Files and Data]] · [Official source](https://github.com/open-webui/open-webui/releases/tag/v0.5.11) · from [[Releases/Open WebUI/open-webui-2025-02-13-v0-5-11-github-200072492-646a9b00|v0.5.11]]
+
+Theme classification reviewed: 2026-11-10 · Codex · archived-evidence semantic review. This is not a capability launch-date review.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -97,7 +105,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-in-document-export-there-s-a-field-where-the-user-can-add-the-number-of-seconds|Timecode offset]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-in-document-export-there-s-a-field-where-the-user-can-add-the-number-of-seconds|Timecode offset]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

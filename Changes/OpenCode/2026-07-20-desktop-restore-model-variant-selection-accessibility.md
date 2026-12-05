@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: a58a4e181713358340fc032febd2600536d659174accd4cd7b05ab4ad229b301
+machine_hash: e4f24beb9f7f6914f98dc4e3c25bd3a37a5e207f3b9087baf49f16d23f70b846
 product: opencode
 product_name: OpenCode
 record:
@@ -69,6 +69,8 @@ type: change
 # Desktop Restore model variant selection accessibility
 
 **OpenCode** · 2026-07-20 · [[Themes/accessibility-localization|Accessibility and Localization]] · [Official source](https://opencode.ai/changelog/v1.18.4) · from [[Releases/OpenCode/opencode-2026-07-20-v1-18-4-528cd10f|v1.18.4]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -98,7 +100,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-11-19 · Raycast · [[Changes/Raycast/2020-11-19-improved-searching-for-localized-application-and-preference-names|Improved searching for localized application and preference names]]
+- Earliest classified record in the tracked set (unreviewed): 2020-11-19 · Raycast · [[Changes/Raycast/2020-11-19-improved-searching-for-localized-application-and-preference-names|Improved searching for localized application and preference names]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

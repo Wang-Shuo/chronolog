@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: bac588bba28cf3dccaf7b5840cea2c72777cf089819dc83c94dd050aee5a4614
+machine_hash: 4809c80fa6f5c808ef28ad561dedf56a9947acc8e792ddcf1af096c545bf63e7
 product: open-webui
 product_name: Open WebUI
 record:
@@ -61,6 +61,8 @@ type: change
 # 2 Apps and Integrations changes in v0.5.17
 
 **Open WebUI** · 2025-02-27 · [[Themes/apps-integrations|Apps and Integrations]] · Digest · [Official source](https://github.com/open-webui/open-webui/releases/tag/v0.5.17) · from [[Releases/Open WebUI/open-webui-2025-02-27-v0-5-17-github-202772600-cff31e12|v0.5.17]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -96,7 +98,7 @@ Source: https://github.com/open-webui/open-webui/releases/tag/v0.5.17
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

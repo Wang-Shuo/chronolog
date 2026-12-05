@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: change
-machine_hash: 6db3bfb0a63061ed1c6f207549770a41183abd90be388636c4a94eee46e5af74
+machine_hash: 3832db0c59927bd617fa788efb33bdee00ad884228165bf87b0d56014ea9066f
 product: notion
 product_name: Notion
 record:
@@ -70,6 +70,8 @@ type: change
 # Voice input on desktop
 
 **Notion** · 2026-04-06 · [[Themes/voice|Voice and Audio]] · [Official source](https://www.notion.com/releases/2026-04-06) · from [[Releases/Notion/notion-2026-04-06-https-www-notion-com-releases-2026-04-06-1af2cde6|Voice input on desktop]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -92,7 +94,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

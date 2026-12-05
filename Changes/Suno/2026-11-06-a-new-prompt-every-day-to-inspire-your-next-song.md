@@ -5,10 +5,10 @@ description: 'Suno · 2026-11-06 · Music Generation: One day you can turn a pho
   your dog into a song all about them, and another you can roast your best friend
   or relive…'
 diffusion:
-  first_in_tracked: '[[Changes/Descript/2019-12-18-makes-it-easier-to-work-with-music-at-the-top-of-a-composition|Drag
-    pinned tracks into negative time -]]'
+  first_in_tracked: '[[Changes/Descript/2022-06-02-replace-script-track|Replace script
+    track]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 2515
+  lag_days: 1618
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: b255601df10ce6c182fd02e100af8d629ba8c37eb6ae05b29f568e2811f43b8d
+machine_hash: 9bd5d7199c494ec7610e345e114e488b2e48633e79753a7c23a648132c02e05f
 product: suno
 product_name: Suno
 record:
@@ -54,12 +54,12 @@ record:
   title: A new prompt every day, to inspire your next song
   type: change
 related_changes:
+- '[[Changes/Suno/2026-10-28-create-songs-conversationally-describe-it-in-plain-words-ideate-on-lyrics-and-st|Create
+  songs conversationally]]'
 - '[[Changes/Suno/2026-10-28-remix-anything-create-covers-extensions-and-mashups-of-songs-from-your-library|Remix
   anything: Create covers, extensions, and mashups of songs from your library]]'
 - '[[Changes/Suno/2026-10-28-start-from-your-audio-upload-a-voice-memo-or-a-loop-and-turn-into-a-full-song|Start
   from your audio: Upload a voice memo or a loop and turn into a full song]]'
-- '[[Changes/Superwhisper/2026-10-28-muffle-now-works-alongside-finetune-and-soundsource-and-steps-aside-for-backgrou|Muffle
-  now works alongside FineTune and SoundSource, and steps aside for Background Music]]'
 source_release: '[[Releases/Suno/suno-2026-11-06-e-make-a-song-every-day-ccd35dcc|suno-2026-11-06-e-make-a-song-every-day-ccd35dcc]]'
 source_type: suno_changelog
 theme: music-generation
@@ -71,6 +71,8 @@ type: change
 # A new prompt every day, to inspire your next song
 
 **Suno** · 2026-11-06 · [[Themes/music-generation|Music Generation]] · Launch · [Official source](https://suno.com/release-notes/make-a-song-every-day) · from [[Releases/Suno/suno-2026-11-06-e-make-a-song-every-day-ccd35dcc|Daily Song Challenge]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -90,13 +92,13 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Music Generation
 
-- Earlier: 2026-10-28 · Superwhisper · [[Changes/Superwhisper/2026-10-28-muffle-now-works-alongside-finetune-and-soundsource-and-steps-aside-for-backgrou|Muffle now works alongside FineTune and SoundSource, and steps aside for Background Music]]
+- Earlier: 2026-10-28 · Suno · [[Changes/Suno/2026-10-28-start-from-your-audio-upload-a-voice-memo-or-a-loop-and-turn-into-a-full-song|Start from your audio: Upload a voice memo or a loop and turn into a full song]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-12-18 · Descript · [[Changes/Descript/2019-12-18-makes-it-easier-to-work-with-music-at-the-top-of-a-composition|Drag pinned tracks into negative time -]]
+- Earliest classified record in the tracked set (unreviewed): 2022-06-02 · Descript · [[Changes/Descript/2022-06-02-replace-script-track|Replace script track]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

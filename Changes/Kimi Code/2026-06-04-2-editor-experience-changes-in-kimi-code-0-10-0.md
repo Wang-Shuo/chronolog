@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 34ae7ae7f9c8a31cf29cad775a46c21a79e4fc9f3925900829f085de8aca82b7
+machine_hash: a43c3713664e676b0aba4784206efd49d22b25bf358a0139ff00cf868a5b5655
 product: kimi-code
 product_name: Kimi Code
 record:
@@ -59,6 +59,8 @@ type: change
 # 2 Editor Experience changes in Kimi Code 0.10.0
 
 **Kimi Code** · 2026-06-04 · [[Themes/editor-experience|Editor Experience]] · Digest · [Official source](https://github.com/MoonshotAI/kimi-code/blob/main/docs/en/release-notes/changelog.md) · from [[Releases/Kimi Code/kimi-code-2026-06-04-0-10-0-ed33f15c|Kimi Code 0.10.0 (2026-06-04)]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -91,7 +93,7 @@ Source: https://github.com/MoonshotAI/kimi-code/blob/main/docs/en/release-notes/
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

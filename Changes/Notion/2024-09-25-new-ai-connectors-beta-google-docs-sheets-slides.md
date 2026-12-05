@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 0ef4a816d2b9c5be713095e11781adf96cf2d7fd25c32373576281fcbcbb6be0
+machine_hash: 81348d70f29734c8c6950a340829f3e3743849e93ee68a562fbb1c6aa360bc52
 product: notion
 product_name: Notion
 record:
@@ -60,6 +60,8 @@ type: change
 # New AI connectors BETA : Google Docs, Sheets, & Slides
 
 **Notion** · 2024-09-25 · [[Themes/apps-integrations|Apps and Integrations]] · Launch · [Official source](https://www.notion.com/releases/2024-09-25) · from [[Releases/Notion/notion-2024-09-25-https-www-notion-com-releases-2024-09-25-0d476962|Notion 2.45: Meet the new Notion AI]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -88,7 +90,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

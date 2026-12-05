@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 94d4b3020714a4409a9156d143a6b9e43540e9cc860ce0d225d88b1f0afca23d
+machine_hash: 5cf858ed21c2b1505894594fb8f347e740654fcd72984be142c4f3b6c2b710d4
 product: gemini-cli
 product_name: Gemini CLI
 record:
@@ -63,6 +63,8 @@ type: change
 # feat(caretaker-triage): implement main worker execution loop and egress action publisher
 
 **Gemini CLI** · 2026-08-11 · [[Themes/automation-scheduling|Automation and Scheduling]] · [Official source](https://github.com/google-gemini/gemini-cli/releases/tag/v0.55.1) · from [[Releases/Gemini CLI/gemini-cli-2026-08-11-v0-55-1-github-368860370-07bf49f0|Release v0.55.1]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -92,7 +94,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-change-gain-with-volume-automation|Change gain, with volume automation]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-change-gain-with-volume-automation|Change gain, with volume automation]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

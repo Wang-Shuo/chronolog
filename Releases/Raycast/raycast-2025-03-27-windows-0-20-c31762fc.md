@@ -2,8 +2,8 @@
 changes_count: 6
 date: '2025-03-27'
 description: 'Raycast release Raycast windows 0.20 on 2025-03-27: 6 tracked changes
-  across Interface Experience, Developer Workflow, Voice and Audio, Other changes'
-machine_hash: 28d0d790a99ee70e5f9ff8c218c3c1f5f92d710d04e9467cb7fd3e2dd26cf632
+  across Interface Experience, Voice and Audio, Other changes'
+machine_hash: 2707f36455184685cbb8168d8a8841ad741c8019e85a5a7acbbc6ea52abdb60c
 product: raycast
 product_name: Raycast
 record:
@@ -46,7 +46,7 @@ Tracked 6 cards from 18 candidate lines; 6 lines pending review.
 <!-- chronolog:begin region="cards" -->
 - [[Changes/Raycast/2025-03-27-you-can-now-customise-the-emoji-picker-s-columns-primary-action-and-skin-tone-th|Customise the Emoji Picker’s columns, primary action, and skin tone through…]] · Interface Experience
 - [[Changes/Raycast/2025-03-27-you-can-now-assign-a-hotkey-to-any-command-not-just-applications|Assign a hotkey to any command, not just applications]] · Interface Experience
-- [[Changes/Raycast/2025-03-27-there-is-now-a-new-quick-open-command-that-opens-any-url-passed-to-root-search|There is now a new Quick Open command that opens any URL passed to root search]] · Developer Workflow
+- [[Changes/Raycast/2025-03-27-there-is-now-a-new-quick-open-command-that-opens-any-url-passed-to-root-search|There is now a new Quick Open command that opens any URL passed to root search]] · Interface Experience
 - [[Changes/Raycast/2025-03-27-there-are-new-system-commands-for-controlling-audio-playback|There are new system commands for controlling audio playback]] · Voice and Audio
 - [[Changes/Raycast/2025-03-27-6-other-changes-in-raycast-windows-0-20|6 other changes in Raycast windows 0.20]] · Other changes · Digest
 - [[Changes/Raycast/2025-03-27-you-can-now-find-a-check-for-updates-button-inside-about-settings|Find a Check For Updates button inside About settings]] · Other changes

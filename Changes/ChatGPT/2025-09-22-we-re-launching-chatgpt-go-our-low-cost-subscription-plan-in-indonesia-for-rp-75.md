@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: expansion
-machine_hash: e82175814a1d885ac60149e31bd73b15688557d4c6024d8d3997ccc3fb70f430
+machine_hash: 79eec18671518b95ec8a55fb00debe04815d3c34d38e3a9bfd782abe1644149a
 product: chatgpt
 product_name: ChatGPT
 record:
@@ -46,8 +46,8 @@ related_changes:
 - '[[Changes/Suno/2025-08-29-help-shape-suno-s-future-by-using-listen-rank-a-new-feature-to-rate-clips-by-oth|Listen
   and Rank, Earn Free Credits!]]'
 - '[[Changes/Lovable/2025-09-01-flexible-plan-management|Flexible plan management]]'
-- '[[Changes/Synthesia/2025-09-15-we-re-thrilled-to-announce-that-express-2-avatars-are-live-across-all-plans-with|Express-2
-  Avatars are here]]'
+- '[[Changes/Recraft/2025-09-12-we-ve-added-the-ability-to-seamlessly-switch-between-a-personal-account-and-a-te|Personal
+  & Team Workspace switcher]]'
 source_release: '[[Releases/ChatGPT/chatgpt-2025-09-22-chatgpt-go-now-available-in-indonesia-27c365a7|chatgpt-2025-09-22-chatgpt-go-now-available-in-indonesia-27c365a7]]'
 source_type: chatgpt_changelog
 theme: pricing-model
@@ -59,6 +59,8 @@ type: change
 # ChatGPT launches ChatGPT Go, our low cost subscription plan, in Indonesia
 
 **ChatGPT** · 2025-09-22 · [[Themes/pricing-model|Pricing Model]] · Expansion · [Official source](https://help.openai.com/en/articles/6825453-chatgpt-release-notes#chatgpt-go-now-available-in-indonesia) · from [[Releases/ChatGPT/chatgpt-2025-09-22-chatgpt-go-now-available-in-indonesia-27c365a7|ChatGPT Go now available in Indonesia]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -77,14 +79,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Pricing Model
 
-- Earlier: 2025-09-15 · Synthesia · [[Changes/Synthesia/2025-09-15-we-re-thrilled-to-announce-that-express-2-avatars-are-live-across-all-plans-with|Express-2 Avatars are here]]
+- Earlier: 2025-09-12 · Recraft · [[Changes/Recraft/2025-09-12-we-ve-added-the-ability-to-seamlessly-switch-between-a-personal-account-and-a-te|Personal & Team Workspace switcher]]
 - Later: 2025-09-24 · Descript · [[Changes/Descript/2025-09-24-for-paid-subscribers|For paid subscribers]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

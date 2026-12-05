@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: e8d8b3a7a9a755599712803126de5afc9126f99d35454a1d781e69b72db270c0
+machine_hash: 179dd94a024e6e29d240036867f57642ce841d02bf9fd6a7af0c9445b99a06f9
 product: devin
 product_name: Devin
 record:
@@ -60,6 +60,8 @@ type: change
 # Various bug fixes including improvements to steerable DeepWiki configuration…
 
 **Devin** · 2025-10-10 · [[Themes/reliability-performance|Reliability and Performance]] · [Official source](https://docs.devin.ai/release-notes/2025) · from [[Releases/Devin/devin-2025-10-10-2025-10-10-6e646996|Devin updates — 2025-10-10]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -72,7 +74,7 @@ type: change
 ## Also in this release
 
 - [[Changes/Devin/2025-10-10-knowledge-sharing-by-default|Knowledge Sharing by Default]] · Collaboration
-- [[Changes/Devin/2025-10-10-enterprise-knowledge-management|Enterprise Knowledge Management]] · Enterprise and Administration
+- [[Changes/Devin/2025-10-10-enterprise-knowledge-management|Enterprise Knowledge Management]] · Context Window
 - [[Changes/Devin/2025-10-10-enterprise-playbooks|Enterprise Playbooks]] · Enterprise and Administration
 <!-- chronolog:end -->
 
@@ -86,7 +88,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

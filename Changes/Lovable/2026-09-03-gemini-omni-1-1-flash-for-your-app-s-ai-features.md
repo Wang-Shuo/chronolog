@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: ea811fbf7aec88120e7a11f36fa573a2d58f72791c747f9b3dd76281b9945d24
+machine_hash: d85bf35538237482a9d01a0ff505ec02a310cde629d4c12dee8abfae0bd36448
 product: lovable
 product_name: Lovable
 record:
@@ -69,6 +69,8 @@ type: change
 # Gemini Omni 1.1 Flash for your app's AI features
 
 **Lovable** · 2026-09-03 · [[Themes/model-support|Model Support]] · Launch · [Official source](https://docs.lovable.dev/changelog) · from [[Releases/Lovable/lovable-2026-09-03-2026-09-03-3162f27a|Lovable updates — 2026-09-03]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -94,7 +96,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

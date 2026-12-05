@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 58b6bf77c168a4a59848d7afd6dc5623a26c8905aa885f80fa1f0a1f7922cbb9
+machine_hash: 5703b2e85a843ba6bc0e10f8afe4c3971869f093964337250ca9245cf634741c
 product: codex-cli
 product_name: Codex CLI
 record:
@@ -73,6 +73,8 @@ type: change
 # 7 Mobile and Desktop changes in rust-v0.118.0
 
 **Codex CLI** · 2026-03-31 · [[Themes/mobile-desktop|Mobile and Desktop]] · Digest · [Official source](https://github.com/openai/codex/releases/tag/rust-v0.118.0) · from [[Releases/Codex CLI/codex-cli-2026-03-31-rust-v0-118-0-github-303805427-02df59b6|0.118.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -117,13 +119,13 @@ Source: https://github.com/openai/codex/releases/tag/rust-v0.118.0
 ## Nearby in Mobile and Desktop
 
 - Earlier: 2026-03-30 · OpenCode · [[Changes/OpenCode/2026-03-30-added-first-class-powershell-support-on-windows|Added first-class PowerShell support on Windows]]
-- Later: 2026-03-31 · Wispr Flow · [[Changes/Wispr Flow/2026-03-31-shortcuts-controls-desktop|Shortcuts & Controls (Desktop)]]
+- Later: 2026-03-31 · Wispr Flow · [[Changes/Wispr Flow/2026-03-31-smarter-notifications-desktop|Smarter Notifications (Desktop)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: d1a4fc93bc37b695f8ec577f0ac5163ccee1f1495ab2bd190cab3614e9d848c4
+machine_hash: 01356fcf0899edfa41b9cbaf9a3dd3e7b4b8c891dec8cb5be2dad9f1dfe45ac3
 product: v0
 product_name: v0
 record:
@@ -59,6 +59,8 @@ type: change
 # Added previews for svg and md files to the new editor
 
 **v0** · 2025-12-10 · [[Themes/editor-experience|Editor Experience]] · [Official source](https://v0.app/changelog#2025-12-10-bug-fixex) · from [[Releases/v0/v0-2025-12-10-2025-12-10-bug-fixex-be513801|Bug fixes and improvements for Dec 10th]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -84,7 +86,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

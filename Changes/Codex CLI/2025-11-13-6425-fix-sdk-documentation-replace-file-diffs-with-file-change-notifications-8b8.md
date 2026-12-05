@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 01bb7e5f13fba316fa3c97b879baca806bf1f0759d31f377d530845b4c80b72e
+machine_hash: b6776497eb74c17cf3f76a55567433069c56bfaa97578a4817177547197b69e1
 product: codex-cli
 product_name: Codex CLI
 record:
@@ -44,8 +44,8 @@ record:
   title: '#6425 — Fix SDK documentation'
   type: change
 related_changes:
+- '[[Changes/v0/2025-11-10-stripe-is-now-a-native-integration-in-v0|Stripe Integration]]'
 - '[[Changes/ElevenLabs/2025-11-12-api-integration-triggers|API Integration Triggers]]'
-- '[[Changes/ElevenLabs/2025-11-12-sdk-releases|SDK Releases]]'
 - '[[Changes/Cline/2025-11-13-3-apps-and-integrations-changes-in-v3-37-0|3 Apps and
   Integrations changes in v3.37.0]]'
 source_release: '[[Releases/Codex CLI/codex-cli-2025-11-13-rust-v0-58-0-github-262201496-2a895bfb|codex-cli-2025-11-13-rust-v0-58-0-github-262201496-2a895bfb]]'
@@ -59,6 +59,8 @@ type: change
 # #6425 — Fix SDK documentation
 
 **Codex CLI** · 2025-11-13 · [[Themes/apps-integrations|Apps and Integrations]] · [Official source](https://github.com/openai/codex/releases/tag/rust-v0.58.0) · from [[Releases/Codex CLI/codex-cli-2025-11-13-rust-v0-58-0-github-262201496-2a895bfb|0.58.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -92,7 +94,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

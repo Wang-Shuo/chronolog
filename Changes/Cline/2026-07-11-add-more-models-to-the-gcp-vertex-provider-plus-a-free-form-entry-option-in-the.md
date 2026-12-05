@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 26ad764a6913681b26a225765d7ec243dff47f4553d096b1dbe52175fea1c1c1
+machine_hash: 2a685eb147867b16e86430a1dc2662d1d6d7f83870fc38fb2345977ace8935c2
 product: cline
 product_name: Cline
 record:
@@ -61,6 +61,8 @@ type: change
 # Add more models to the GCP Vertex provider, plus a free-form entry option…
 
 **Cline** · 2026-07-11 · [[Themes/model-support|Model Support]] · [Official source](https://github.com/cline/cline/releases/tag/v4.0.8) · from [[Releases/Cline/cline-2026-07-11-v4-0-8-github-352386325-80bdb2f8|v4.0.8]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -83,7 +85,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

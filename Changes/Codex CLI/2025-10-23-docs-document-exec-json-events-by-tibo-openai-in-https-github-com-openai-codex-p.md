@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: e407fd40caff67dbee76a8e84329dcacc375b5b5adacdba764f44949bf443127
+machine_hash: d2050ba502946e4a63c2d79af7cea3a09fc882734bc7b2868897d53b93d861d7
 product: codex-cli
 product_name: Codex CLI
 record:
@@ -60,6 +60,8 @@ type: change
 # docs: document exec json events
 
 **Codex CLI** · 2025-10-23 · [[Themes/file-data|Files and Data]] · [Official source](https://github.com/openai/codex/releases/tag/rust-v0.48.0) · from [[Releases/Codex CLI/codex-cli-2025-10-23-rust-v0-48-0-github-256860123-ffacccba|0.48.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -93,7 +95,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-in-document-export-there-s-a-field-where-the-user-can-add-the-number-of-seconds|Timecode offset]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-in-document-export-there-s-a-field-where-the-user-can-add-the-number-of-seconds|Timecode offset]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: e073097e213b13a1b9812f02305fcb642838b3691e80b181a8de848f56d9e4dc
+machine_hash: 107c7fd553eadd014e537573349fab8702dec01e50b6f13add568ef9a4b5867a
 product: cline
 product_name: Cline
 record:
@@ -57,6 +57,8 @@ type: change
 # Optimize provider switching performance with batched storage operations
 
 **Cline** · 2025-07-08 · [[Themes/reliability-performance|Reliability and Performance]] · [Official source](https://github.com/cline/cline/releases/tag/v3.18.5) · from [[Releases/Cline/cline-2025-07-08-v3-18-5-github-230641133-4832c382|v3.18.5]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -83,7 +85,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

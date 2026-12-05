@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 97b9ca329fbb985cffbcbf15918d4c99b59861004eec408233834a43fa62001f
+machine_hash: 719003d170284725873beb25f14cc8c789d0395a711f251030626955d7ccf4f8
 product: gemini-cli
 product_name: Gemini CLI
 record:
@@ -63,6 +63,8 @@ type: change
 # feat(extensions): harden path resolution and boundary validation in extension loader
 
 **Gemini CLI** · 2026-09-15 · [[Themes/apps-integrations|Apps and Integrations]] · [Official source](https://github.com/google-gemini/gemini-cli/releases/tag/v0.60.0) · from [[Releases/Gemini CLI/gemini-cli-2026-09-15-v0-60-0-github-389459337-eff73549|Release v0.60.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -88,7 +90,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 6e292712e08d9be19631b1b1e61e78683aaf0c10633cd651d7b60e23feb4f3c1
+machine_hash: 7d5add5c714bf700dee0a6f196890ce09c83012655645257a05bac332ee9244b
 product: open-webui
 product_name: Open WebUI
 record:
@@ -74,6 +74,8 @@ type: change
 # **🌍 Smarter Web Search with Agentic Workflows**
 
 **Open WebUI** · 2025-02-20 · [[Themes/search-browsing|Search and Browsing]] · [Official source](https://github.com/open-webui/open-webui/releases/tag/v0.5.15) · from [[Releases/Open WebUI/open-webui-2025-02-20-v0-5-15-github-201382514-b512c8e3|v0.5.15]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -102,7 +104,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-05-28 · Descript · [[Changes/Descript/2020-05-28-added-ability-to-batch-delete-ignore-search-results|Added ability to batch delete/ignore search results]]
+- Earliest classified record in the tracked set (unreviewed): 2020-05-28 · Descript · [[Changes/Descript/2020-05-28-added-ability-to-batch-delete-ignore-search-results|Added ability to batch delete/ignore search results]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

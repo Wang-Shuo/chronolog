@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 0fc9f9bc5eadb709b06df507a58bd7dc213790fbac8bc14eea530edf8acf9ddd
+machine_hash: 99fae7508cf06be607450c018bb53d1202a516eda2aede0412c5d590dde72fe1
 product: lovable
 product_name: Lovable
 record:
@@ -66,6 +66,8 @@ type: change
 # Redesigned workspace menu
 
 **Lovable** · 2026-07-17 · [[Themes/interface-experience|Interface Experience]] · Launch · [Official source](https://docs.lovable.dev/changelog) · from [[Releases/Lovable/lovable-2026-07-17-2026-07-17-97de1494|Lovable updates — 2026-07-17]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -88,7 +90,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

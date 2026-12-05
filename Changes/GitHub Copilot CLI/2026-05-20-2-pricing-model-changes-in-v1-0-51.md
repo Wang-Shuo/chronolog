@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: a65c7cecf3007eb555a0d0286f3aabe6a5fb3cb0f279cd67744f572bb1618a52
+machine_hash: 2310830156292d560c2418e00881d5b7b531796fd3096a5893a80b53596223e6
 product: github-copilot-cli
 product_name: GitHub Copilot CLI
 record:
@@ -60,6 +60,8 @@ type: change
 # 2 Pricing Model changes in v1.0.51
 
 **GitHub Copilot CLI** · 2026-05-20 · [[Themes/pricing-model|Pricing Model]] · Digest · [Official source](https://github.com/github/copilot-cli/releases/tag/v1.0.51) · from [[Releases/GitHub Copilot CLI/github-copilot-cli-2026-05-20-v1-0-51-github-326293635-21098fc1|1.0.51]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -98,7 +100,7 @@ Source: https://github.com/github/copilot-cli/releases/tag/v1.0.51
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

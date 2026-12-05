@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: a6022bc2ee9b09b85410c3ebe4cbc69ca895f1c54f45c01e69e45aec9f7c4354
+machine_hash: 61086967afbc263163da2591841ae4e6e6e48fcea50c99e26dd074791108fa22
 product: codex-cli
 product_name: Codex CLI
 record:
@@ -58,6 +58,8 @@ type: change
 # #39072 Persist generated images through turn executors @copyberry
 
 **Codex CLI** · 2026-08-20 · [[Themes/image-generation|Image Generation]] · [Official source](https://github.com/openai/codex/releases/tag/rust-v0.149.0) · from [[Releases/Codex CLI/codex-cli-2026-08-20-rust-v0-149-0-github-374028976-829da944|0.149.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -98,7 +100,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-06-26 · Descript · [[Changes/Descript/2023-06-26-text-to-image-generation|Text-to-image generation]]
+- Earliest classified record in the tracked set (unreviewed): 2023-06-26 · Descript · [[Changes/Descript/2023-06-26-text-to-image-generation|Text-to-image generation]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

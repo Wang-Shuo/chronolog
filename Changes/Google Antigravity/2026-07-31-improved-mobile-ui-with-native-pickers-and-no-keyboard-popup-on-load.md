@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 0efaf345198026d9dc10da6223cd69dda78d067a0bcf5552cbfeed57b2197659
+machine_hash: e6d616d6540da5535b236048c8bde1048e9b6bc2c392a02d4760feecf6851c8e
 product: google-antigravity
 product_name: Google Antigravity
 record:
@@ -59,6 +59,8 @@ type: change
 # Improved mobile UI with native pickers and no keyboard popup on load
 
 **Google Antigravity** · 2026-07-31 · [[Themes/mobile-desktop|Mobile and Desktop]] · [Official source](https://antigravity.google/releases?tab=hub&version=2.5.0) · from [[Releases/Google Antigravity/google-antigravity-2026-07-31-rel-hub-2-5-0-d3956b02|HUB v2.5.0 — Enterprise sign-in: Gemini Enterprise accounts and Workforce Identity Federation]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -93,7 +95,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

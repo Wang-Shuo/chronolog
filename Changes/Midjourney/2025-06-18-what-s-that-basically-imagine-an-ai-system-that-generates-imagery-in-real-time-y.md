@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 19f61c08215282f57f25b7e77b30063afc565c55ca2fa6f0e7992df5bab0d32e
+machine_hash: 680090af3084cb6966c6924bc1c0a845de892634c66e827e4482692a5e74cf6b
 product: midjourney
 product_name: Midjourney
 record:
@@ -65,6 +65,8 @@ type: change
 # What’s that? Basically; imagine an AI system that generates imagery in real-time
 
 **Midjourney** · 2025-06-18 · [[Themes/developer-workflow|Developer Workflow]] · [Official source](https://updates.midjourney.com/introducing-our-v1-video-model/) · from [[Releases/Midjourney/midjourney-2025-06-18-https-updates-midjourney-com-introducing-our-v1-video-model-3b25dd23|Introducing Our V1 Video Model]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -94,7 +96,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
+- Earliest classified record in the tracked set (unreviewed): 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

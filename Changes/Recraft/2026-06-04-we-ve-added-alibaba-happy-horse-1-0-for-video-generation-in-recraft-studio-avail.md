@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 1378496ea28818fbeabde6eed61502ccf34442e81b131dc8fec7ac44bc59d2c6
+machine_hash: 0d0c771f0fd90a464b1c3500d8633346cb1fff53da0e167b64f4322880066b9b
 product: recraft
 product_name: Recraft
 record:
@@ -62,6 +62,8 @@ type: change
 # Recraft adds Alibaba Happy Horse 1.0 for video generation in Recraft Studio
 
 **Recraft** · 2026-06-04 · [[Themes/video-generation|Video Generation]] · [Official source](https://feedback.recraft.ai/changelog/new-video-generation-model-alibaba-happy-horse-10) · from [[Releases/Recraft/recraft-2026-06-04-6a3039b2cf7cba4abca7f52b-53c31388|New video generation model: Alibaba Happy Horse 1.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,7 +88,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-10-21 · Descript · [[Changes/Descript/2020-10-21-descript-now-supports-additional-video-editing-features-to-help-you-create-profe|Descript now supports additional video editing features to help you create…]]
+- Earliest classified record in the tracked set (unreviewed): 2020-10-21 · Descript · [[Changes/Descript/2020-10-21-descript-now-supports-additional-video-editing-features-to-help-you-create-profe|Descript now supports additional video editing features to help you create…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

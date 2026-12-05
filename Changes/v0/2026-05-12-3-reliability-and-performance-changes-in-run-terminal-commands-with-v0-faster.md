@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 8529b375065ba193de5383e68e27db10419dbd87fbb82a8d678f0f1d4f6ec2c9
+machine_hash: 88721b0b16b57f21c12e1b82ec776fa810468fd6408ba8e722148d1e27da3495
 product: v0
 product_name: v0
 record:
@@ -64,6 +64,8 @@ type: change
 # 3 Reliability and Performance changes in Run terminal commands with v0, faster…
 
 **v0** · 2026-05-12 · [[Themes/reliability-performance|Reliability and Performance]] · Digest · [Official source](https://v0.app/changelog#2026-05-12) · from [[Releases/v0/v0-2026-05-12-2026-05-12-83608f42|Run terminal commands with v0, faster sandboxes, and more]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -99,7 +101,7 @@ Source: https://v0.app/changelog#2026-05-12
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

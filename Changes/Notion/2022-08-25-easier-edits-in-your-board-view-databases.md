@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: a6b810305449d34d2acae7e59b152e0553fda9594531953a8b17646cbee410e8
+machine_hash: bdaac099cc77376c3ec819d3c1eb2cbd2b802a4a779b31c75e29ab52a98ec5b9
 product: notion
 product_name: Notion
 record:
@@ -68,6 +68,8 @@ type: change
 # Easier edits in your Board view databases
 
 **Notion** · 2022-08-25 · [[Themes/editor-experience|Editor Experience]] · Launch · [Official source](https://www.notion.com/releases/2022-08-25) · from [[Releases/Notion/notion-2022-08-25-https-www-notion-com-releases-2022-08-25-3c4bbec4|Easier database editing & more]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -97,7 +99,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

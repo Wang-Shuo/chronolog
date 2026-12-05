@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 1981b2fdb6e396b9596f76f0a6514985500597a6d64b2fd45bfbdc180c11a657
+machine_hash: d689b8b88874ea31d3e3085ab82c90ded8cb718d84123eca4031cb0073d40066
 product: synthesia
 product_name: Synthesia
 record:
@@ -44,10 +44,9 @@ record:
   title: Introducing updated PowerPoint to Video
   type: change
 related_changes:
-- "[[Changes/Gamma/2025-08-29-automatically-send-your-gamma-to-google-drive-trigger-notifications-in-slack-whe|\U0001F680
-  Automatically send your Gamma to Google Drive, trigger notifications in Slack…]]"
 - '[[Changes/Gamma/2025-09-16-creating-presentations-used-to-mean-staring-at-blank-pages-fighting-with-layouts|Creating
   presentations used to mean staring at blank pages, fighting with layouts…]]'
+- '[[Changes/Lovable/2025-10-06-turn-your-files-into-apps|Turn your files into apps]]'
 - '[[Changes/Manus/2025-12-04-google-s-nano-banana-pro-is-now-integrated-into-manus-slides-look-for-the-icon-t|Nano
   Banana Pro Now in Slides]]'
 source_release: '[[Releases/Synthesia/synthesia-2026-01-23-https-www-synthesia-io-updates-meet-the-new-powerpoint-to-video-210ab179|synthesia-2026-01-23-https-www-synthesia-io-updates-meet-the-new-powerpoint-to-video-210ab179]]'
@@ -61,6 +60,8 @@ type: change
 # Introducing updated PowerPoint to Video
 
 **Synthesia** · 2026-01-23 · [[Themes/presentation-creation|Presentation Creation]] · Launch · [Official source](https://www.synthesia.io/updates/meet-the-new-powerpoint-to-video) · from [[Releases/Synthesia/synthesia-2026-01-23-https-www-synthesia-io-updates-meet-the-new-powerpoint-to-video-210ab179|Meet the new PowerPoint to Video]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -83,7 +84,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2021-07-09 · Synthesia · [[Changes/Synthesia/2021-07-09-you-can-now-import-powerpoint-presentations-and-turn-them-into-engaging-videos|Import PowerPoint presentations]]
+- Earliest classified record in the tracked set (unreviewed): 2021-07-09 · Synthesia · [[Changes/Synthesia/2021-07-09-you-can-now-import-powerpoint-presentations-and-turn-them-into-engaging-videos|Import PowerPoint presentations]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 629176f7ad2063d4a7c94ca5487d76c6f065ed48efd986816b7b10bc5e150305
+machine_hash: 4b3e0f9fd2ffa4ef0a48552eb68004dc0272c2217c4aadf48a9360b9a0bbfbc2
 product: dify
 product_name: Dify
 record:
@@ -42,12 +42,12 @@ record:
   title: 2 Interface Experience changes in 0.7.0
   type: change
 related_changes:
-- '[[Changes/Open WebUI/2024-08-02-3-interface-experience-changes-in-v0-3-11|3 Interface
-  Experience changes in v0.3.11]]'
 - '[[Changes/Open WebUI/2024-08-07-3-interface-experience-changes-in-v0-3-12|3 Interface
   Experience changes in v0.3.12]]'
 - '[[Changes/Descript/2024-08-14-the-title-field-has-been-added-back-to-compositions-so-you-can-update-the-title|The
   Title field has been added back to Compositions so you can update the title…]]'
+- '[[Changes/Descript/2024-08-14-ai-usage-monitoring-in-settings|AI Usage monitoring
+  in Settings]]'
 source_release: '[[Releases/Dify/dify-2024-08-14-0-7-0-github-170141477-acb406bb|dify-2024-08-14-0-7-0-github-170141477-acb406bb]]'
 source_type: github_releases
 theme: interface-experience
@@ -59,6 +59,8 @@ type: change
 # 2 Interface Experience changes in 0.7.0
 
 **Dify** · 2024-08-14 · [[Themes/interface-experience|Interface Experience]] · Digest · [Official source](https://github.com/langgenius/dify/releases/tag/0.7.0) · from [[Releases/Dify/dify-2024-08-14-0-7-0-github-170141477-acb406bb|v0.7.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -89,14 +91,14 @@ Source: https://github.com/langgenius/dify/releases/tag/0.7.0
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Interface Experience
 
-- Earlier: 2024-08-14 · Descript · [[Changes/Descript/2024-08-14-the-title-field-has-been-added-back-to-compositions-so-you-can-update-the-title|The Title field has been added back to Compositions so you can update the title…]]
+- Earlier: 2024-08-14 · Descript · [[Changes/Descript/2024-08-14-ai-usage-monitoring-in-settings|AI Usage monitoring in Settings]]
 - Later: 2024-08-14 · Open WebUI · [[Changes/Open WebUI/2024-08-14-enhanced-markdown-rendering-significant-improvements-in-rendering-markdown-ensur|🎨 Enhanced Markdown Rendering]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

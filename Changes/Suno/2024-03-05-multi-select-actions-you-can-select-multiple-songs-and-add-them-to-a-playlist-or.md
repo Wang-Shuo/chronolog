@@ -1,23 +1,23 @@
 ---
 card_id: suno-2024-03-05-0aa532
 date: '2024-03-05'
-description: 'Suno · 2024-03-05 · Music Generation: Multi-select actions - You can
-  select multiple songs and add them to a playlist (or move them to trash)'
+description: 'Suno · 2024-03-05 · Interface Experience: Multi-select actions - You
+  can select multiple songs and add them to a playlist (or move them to trash)'
 diffusion:
-  first_in_tracked: '[[Changes/Descript/2019-12-18-makes-it-easier-to-work-with-music-at-the-top-of-a-composition|Drag
-    pinned tracks into negative time -]]'
+  first_in_tracked: '[[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed
+    Sidebar]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 1539
+  lag_days: 1787
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
-  theme: music-generation
+  theme: interface-experience
   tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 0edf9662725dee83db6c74eb089d594bf5ec41188294a8d4211337f1bc582b2e
+machine_hash: 4c04f11f2026f14a73f3e0275bf36de922f741c53e24e8a20072024b27dc7b7f
 product: suno
 product_name: Suno
 record:
@@ -38,20 +38,25 @@ record:
   slug: multi-select-actions-you-can-select-multiple-songs-and-add-them-to-a-playlist-or
   source_release: suno-2024-03-05-e-playlists-59145766
   source_type: suno_changelog
-  theme: music-generation
-  theme_matches: []
-  theme_resolution: manual-semantic-rule-v2
+  theme: interface-experience
+  theme_resolution: evidence-bound-semantic-review-v1
+  theme_review:
+    rationale: Multi-select, playlist and trash operations manage existing songs.
+    reviewed_on: '2026-11-10'
+    reviewer: Codex · archived-evidence semantic review
+    source_sha256: 8bc17af129abeee030eed2246e7b81cf540227d35c512e345f9b4892d64aed53
+    theme: interface-experience
   title: Multi-select actions - You can select multiple songs and add them to a playlist…
   type: change
 related_changes:
-- '[[Changes/Suno/2023-12-23-make-a-holiday-song-a-limited-time-mode-for-the-holidays-meant-to-be-fun-and-whi|Make
-  a Holiday Song   - A limited-time mode for the holidays…]]'
-- '[[Changes/Suno/2024-01-27-hope-everyone-is-having-a-great-weekend-we-released-some-quality-of-life-improve|Hope
-  everyone is having a great weekend!]]'
-- "[[Changes/Suno/2024-02-22-faster-song-generation|\U0001F680 Faster song generation]]"
+- '[[Changes/Raycast/2024-02-21-search-menu-items-you-can-now-pin-menu-items|Search
+  Menu Items: You can now pin menu items]]'
+- '[[Changes/Descript/2024-02-23-reverts-changes-to-the-selection-toolbar|Reverts
+  changes to the selection toolbar]]'
+- '[[Changes/Cursor/2024-03-01-ai-notes-enabled-by-default-hold-shift-on-any-symbol-better-in-editor-chat-auto|Polish]]'
 source_release: '[[Releases/Suno/suno-2024-03-05-e-playlists-59145766|suno-2024-03-05-e-playlists-59145766]]'
 source_type: suno_changelog
-theme: music-generation
+theme: interface-experience
 title: Multi-select actions - You can select multiple songs and add them to a playlist…
 type: change
 ---
@@ -59,7 +64,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # Multi-select actions - You can select multiple songs and add them to a playlist…
 
-**Suno** · 2024-03-05 · [[Themes/music-generation|Music Generation]] · [Official source](https://suno.com/release-notes/playlists) · from [[Releases/Suno/suno-2024-03-05-e-playlists-59145766|Playlists]]
+**Suno** · 2024-03-05 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://suno.com/release-notes/playlists) · from [[Releases/Suno/suno-2024-03-05-e-playlists-59145766|Playlists]]
+
+Theme classification reviewed: 2026-11-10 · Codex · archived-evidence semantic review. This is not a capability launch-date review.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -77,16 +84,16 @@ type: change
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Music Generation
+## Nearby in Interface Experience
 
-- Earlier: 2024-02-22 · Suno · [[Changes/Suno/2024-02-22-faster-song-generation|🚀 Faster song generation]]
-- Later: 2024-04-12 · Suno · [[Changes/Suno/2024-04-12-we-re-also-excited-to-introduce-profiles-the-new-home-for-you-and-all-of-the-son|We’re also excited to introduce Profiles, the new home for you and all of the songs…]]
+- Earlier: 2024-03-01 · Cursor · [[Changes/Cursor/2024-03-01-ai-notes-enabled-by-default-hold-shift-on-any-symbol-better-in-editor-chat-auto|Polish]]
+- Later: 2024-03-07 · Raycast · [[Changes/Raycast/2024-03-07-ai-chat-new-sidebar-to-switch-between-chats-and-search-chats-via-their-content|AI Chat: New sidebar to switch between chats, and search chats via their content]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-12-18 · Descript · [[Changes/Descript/2019-12-18-makes-it-easier-to-work-with-music-at-the-top-of-a-composition|Drag pinned tracks into negative time -]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

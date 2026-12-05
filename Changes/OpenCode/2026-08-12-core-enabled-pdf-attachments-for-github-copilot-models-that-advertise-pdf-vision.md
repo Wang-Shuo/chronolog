@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 7b30b9468f163ec0a0a0e16bbb300388c68ac59ad8fc9f540f2029036d456957
+machine_hash: 7728ff52ad5b77934191c32dd931180b0d186208717cc9c7a0e8f34de2750998
 product: opencode
 product_name: OpenCode
 record:
@@ -73,6 +73,8 @@ type: change
 # Core Enabled PDF attachments for GitHub Copilot models that advertise PDF vision support
 
 **OpenCode** · 2026-08-12 · [[Themes/file-data|Files and Data]] · [Official source](https://opencode.ai/changelog/v1.18.17) · from [[Releases/OpenCode/opencode-2026-08-12-v1-18-17-b94d17fb|v1.18.17]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -100,7 +102,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-in-document-export-there-s-a-field-where-the-user-can-add-the-number-of-seconds|Timecode offset]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-in-document-export-there-s-a-field-where-the-user-can-add-the-number-of-seconds|Timecode offset]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

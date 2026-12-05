@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 0fcfdd6e59eab3096ad47d3d617a2698aca6859b5f7991764f4a7da47f2395d8
+machine_hash: 40829b16dab667108b6909af6fc9af18ef1b12a99790b304823be26e3a3e3eb7
 product: notion
 product_name: Notion
 record:
@@ -53,9 +53,10 @@ record:
   title: Orchestrate External Agents (Claude, Cursor, and more soon)
   type: change
 related_changes:
+- '[[Changes/Notion/2026-07-01-add-interactive-html-blocks-to-your-notion-docs|Add
+  interactive HTML blocks to your Notion docs]]'
 - '[[Changes/Notion/2026-07-01-your-notion-agents-now-speak-microsoft|Your Notion
   Agents now speak Microsoft]]'
-- '[[Changes/Notion/2026-07-01-and-a-few-more|And a few more …]]'
 - '[[Changes/Notion/2026-07-01-track-custom-agent-actions-in-the-audit-log|Track Custom
   Agent actions in the audit log]]'
 source_release: '[[Releases/Notion/notion-2026-07-01-https-www-notion-com-releases-2026-07-01-6813fa59|notion-2026-07-01-https-www-notion-com-releases-2026-07-01-6813fa59]]'
@@ -69,6 +70,8 @@ type: change
 # Orchestrate External Agents (Claude, Cursor, and more soon)
 
 **Notion** · 2026-07-01 · [[Themes/agent-mode|Agent Mode]] · Launch · [Official source](https://www.notion.com/releases/2026-07-01) · from [[Releases/Notion/notion-2026-07-01-https-www-notion-com-releases-2026-07-01-6813fa59|Notion 3.6: External Agents, HTML blocks, and more]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -90,7 +93,7 @@ type: change
 - [[Changes/Notion/2026-07-01-five-new-mcp-connections-for-custom-agents|Five new MCP connections for Custom Agents]] · Apps and Integrations
 - [[Changes/Notion/2026-07-01-your-notion-agents-now-speak-microsoft|Your Notion Agents now speak Microsoft]] · Agent Mode
 - [[Changes/Notion/2026-07-01-smarter-meeting-summaries-with-speaker-labels|Smarter meeting summaries with speaker labels]] · Meeting Notes
-- [[Changes/Notion/2026-07-01-and-a-few-more|And a few more …]] · Agent Mode
+- [[Changes/Notion/2026-07-01-and-a-few-more|And a few more …]] · Apps and Integrations
 - [[Changes/Notion/2026-07-01-track-custom-agent-actions-in-the-audit-log|Track Custom Agent actions in the audit log]] · Agent Mode
 - [[Changes/Notion/2026-07-01-your-agents-shouldn-t-be-stuck-in-one-off-chats-now-you-can-bring-multiple-agent|Your agents shouldn’t be stuck in one-off chats]] · Collaboration
 - [[Changes/Notion/2026-07-01-your-agent-can-use-outlook-for-you|Your agent can use Outlook for you]] · Agent Mode
@@ -106,7 +109,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 5b2a8a00f362df31c7e13c64a0289a83f80e7246d3b49f36ffc6375245e34eba
+machine_hash: fa307b06226f513408cdd93673a63171b0973913e3a0d8a0990f3c116495b5de
 product: cline
 product_name: Cline
 record:
@@ -62,6 +62,8 @@ type: change
 # Show prompt-cache support for Qwen 3.7 Max in the Cline provider
 
 **Cline** · 2026-05-28 · [[Themes/context-window|Context Window]] · [Official source](https://github.com/cline/cline/releases/tag/v3.86.0) · from [[Releases/Cline/cline-2026-05-28-v3-86-0-github-331045172-25b66006|v3.86.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,7 +89,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 794dd024f0fcbdfd5ae726189fd8db50d2ac04009fe01bed374769eecd7b9df2
+machine_hash: 86a3d8c4ea689432b09b2b52e6192cc85d3f4bea92488d73501fc518fdef2763
 product: raycast
 product_name: Raycast
 record:
@@ -52,10 +52,10 @@ record:
   title: New Onboarding Experience
   type: change
 related_changes:
-- '[[Changes/Descript/2021-09-21-preview-our-new-clip-inspector|Preview our new clip
-  inspector]]'
 - '[[Changes/Raycast/2021-10-13-command-1-9-shortcuts-now-work-as-expected-in-the-search-menu-items-command|Command
   + 1...9 shortcuts now work as expected in the Search Menu Items command]]'
+- '[[Changes/Raycast/2021-10-13-you-can-now-navigate-to-any-extension-in-preferences-directly-from-the-root-sear|Navigate
+  to any extension in Preferences directly from the root search using the new…]]'
 - '[[Changes/Notion/2021-11-16-the-slash-command-dropdown-menu-now-returns-more-relevant-results-i-e-table-disp|The
   slash command dropdown menu now returns more relevant results…]]'
 source_release: '[[Releases/Raycast/raycast-2021-11-30-macos-v1-1-26-0-49ca1b70|raycast-2021-11-30-macos-v1-1-26-0-49ca1b70]]'
@@ -69,6 +69,8 @@ type: change
 # New Onboarding Experience
 
 **Raycast** · 2021-11-30 · [[Themes/interface-experience|Interface Experience]] · Launch · [Official source](https://www.raycast.com/changelog/macos-v1/1-26-0) · from [[Releases/Raycast/raycast-2021-11-30-macos-v1-1-26-0-49ca1b70|Raycast macos-v1 1.26.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -98,7 +100,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -4,10 +4,10 @@ date: '2025-05-01'
 description: 'Suno · 2025-05-01 · Music Generation: Greater variety and accuracy in
   genres — More music styles with better genre quality'
 diffusion:
-  first_in_tracked: '[[Changes/Descript/2019-12-18-makes-it-easier-to-work-with-music-at-the-top-of-a-composition|Drag
-    pinned tracks into negative time -]]'
+  first_in_tracked: '[[Changes/Descript/2022-06-02-replace-script-track|Replace script
+    track]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 1961
+  lag_days: 1064
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 7df8fb41ab5bbe3e47b4f67de288cae7344d6646384d5c422a52e50453c73a34
+machine_hash: abb3c62e7bfb5ad693b1e9c3fffa95f8d64a04d2322c0dcb4f84227324edbe8f
 product: suno
 product_name: Suno
 record:
@@ -61,6 +61,8 @@ type: change
 # Greater variety and accuracy in genres — More music styles with better genre quality
 
 **Suno** · 2025-05-01 · [[Themes/music-generation|Music Generation]] · [Official source](https://suno.com/release-notes/v4-5-levels-up-creativity) · from [[Releases/Suno/suno-2025-05-01-e-v4-5-levels-up-creativity-c1350db5|v4.5 levels up creativity. 🔥]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -85,7 +87,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-12-18 · Descript · [[Changes/Descript/2019-12-18-makes-it-easier-to-work-with-music-at-the-top-of-a-composition|Drag pinned tracks into negative time -]]
+- Earliest classified record in the tracked set (unreviewed): 2022-06-02 · Descript · [[Changes/Descript/2022-06-02-replace-script-track|Replace script track]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

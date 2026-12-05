@@ -1,0 +1,15 @@
+{
+  "code_changed_since_r7": [
+    "_scripts/semantic_reviews.yaml"
+  ],
+  "source_code_and_tests_unchanged": true,
+  "registry_change": "Four editorial decisions corrected; details in production-review-boundary-corrections-v1.json",
+  "protected_artifacts_sha256": {
+    "docs/acceptance/p0-semantic-evidence-2026-11-10/confirmatory-sample.json": "6a702e1787e1b72fea42d199a56c8e9cd7f877c603a66e9ad3b89e4befbe47f5",
+    "docs/acceptance/p0-semantic-evidence-2026-11-10/confirmatory-labels.json": "79aa0ea3b8518f71103f587bb0ea73cda006733820ac11358a7bb9e85ab0956b",
+    "docs/acceptance/p0-semantic-evidence-2026-11-10/confirmatory-result.json": "516bcc7b9e6b044415114fd94c867fa8ca9e033fd79fcbaed865e4db95049061",
+    "_pipeline/semantic-lab/expanded-training-v1/manifest.json": "00ae167d5a850efa479f9e0473870a16b71dc23309915bf4412e2de36e142884",
+    "docs/acceptance/p0-semantic-evidence-2026-11-10/evaluation-protocol-v2.json": "4bab3ef14e715ff0bffb5ba40262f91e4b2c99f48b8a70cdfcbbf39e54970f5f"
+  },
+  "new_independent_sample_selected": false
+}

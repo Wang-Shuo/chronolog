@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 9eeb00d78c287a6b27c09a260eeefd29a38adb2d6689eef58a7998cb474ce1d9
+machine_hash: 8e34cad293a31f02b34866caa858a3a38aae18e22bc875cf831adc472eb88ed2
 product: github-copilot-cli
 product_name: GitHub Copilot CLI
 record:
@@ -60,6 +60,8 @@ type: change
 # 3 Editor Experience changes in v0.0.396
 
 **GitHub Copilot CLI** · 2026-01-27 · [[Themes/editor-experience|Editor Experience]] · Digest · [Official source](https://github.com/github/copilot-cli/releases/tag/v0.0.396) · from [[Releases/GitHub Copilot CLI/github-copilot-cli-2026-01-27-v0-0-396-github-280451648-9f8ebbe0|0.0.396]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -96,7 +98,7 @@ Source: https://github.com/github/copilot-cli/releases/tag/v0.0.396
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

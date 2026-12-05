@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: e4bbb4a8f26f438463ab650a83799ce30c9b07d76dad80cfed57e81a8aa14437
+machine_hash: a0ff6e93d397523d6fd1f7b62b6c1bb29942a0fa4d7dc2e82d842008a0d79d94
 product: raycast
 product_name: Raycast
 record:
@@ -64,6 +64,8 @@ type: change
 # AI Chat Presets are now available in root search
 
 **Raycast** · 2024-06-06 · [[Themes/interface-experience|Interface Experience]] · Launch · [Official source](https://www.raycast.com/changelog/macos-v1/1-76-0) · from [[Releases/Raycast/raycast-2024-06-06-macos-v1-1-76-0-62bb1cf3|Raycast macos-v1 1.76.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -90,7 +92,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

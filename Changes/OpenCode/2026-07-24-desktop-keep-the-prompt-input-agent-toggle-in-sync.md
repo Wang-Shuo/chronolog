@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: change
-machine_hash: 458e11e10c775a2d85578a31039442fac10385f0290e400f14441ba311ebd22f
+machine_hash: e4fbe831d5a438f0f6223cd0192b4cf8145d244250da80e03f2044d4f7d1bb19
 product: opencode
 product_name: OpenCode
 record:
@@ -60,6 +60,8 @@ type: change
 # Desktop Keep the prompt input agent toggle in sync
 
 **OpenCode** · 2026-07-24 · [[Themes/agent-mode|Agent Mode]] · [Official source](https://opencode.ai/changelog/v1.18.5) · from [[Releases/OpenCode/opencode-2026-07-24-v1-18-5-afa44289|v1.18.5]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -90,7 +92,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

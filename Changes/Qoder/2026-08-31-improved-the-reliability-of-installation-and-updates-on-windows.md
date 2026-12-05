@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: cb79c4dc260f9d709ad2d3a859bdc31ecc330f4b77f1b123fef60f9d8aaa795a
+machine_hash: 9ad9bb26ff3ce22f8f7e812b966b266ae29d89c215f4966cc098836e579153d4
 product: qoder
 product_name: Qoder
 record:
@@ -43,7 +43,8 @@ record:
   title: Improved the reliability of installation and updates on Windows
   type: change
 related_changes:
-- '[[Changes/ElevenLabs/2026-08-31-android-sdk|Android SDK]]'
+- '[[Changes/ChatGPT/2026-08-31-chatgpt-work-and-codex-can-now-use-tools-that-supported-websites-provide-directl|ChatGPT
+  Work and Codex can now use tools that supported websites provide directly…]]'
 - "[[Changes/Open WebUI/2026-08-31-code-interpreter-starts-on-windows-the-built-in-code-interpreter-now-serves-its|\U0001F40D
   Code interpreter starts on Windows. The built-in code interpreter now serves…]]"
 - '[[Changes/OpenClaw/2026-08-31-installation-and-onboarding-a-clearer-path-from-download-to-a-first-useful-conve|Installation
@@ -59,6 +60,8 @@ type: change
 # Improved the reliability of installation and updates on Windows
 
 **Qoder** · 2026-08-31 · [[Themes/mobile-desktop|Mobile and Desktop]] · [Official source](https://changelog.qoder.com/app#0.1.3) · from [[Releases/Qoder/qoder-2026-08-31-0-1-3-71ca5dc2|Qoder 0.1.3]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -84,7 +87,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

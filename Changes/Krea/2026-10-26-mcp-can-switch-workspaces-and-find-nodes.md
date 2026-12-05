@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: f74c48117018bb39b2f069306598d8811344c83fb19175c5ba30b935c3d6f535
+machine_hash: 3ba6dba5d38bd9641fe6fa324d6936a68a987ca4e627e0e3453dcd86e207e0ab
 product: krea
 product_name: Krea
 record:
@@ -60,6 +60,8 @@ type: change
 # MCP can switch workspaces and find Nodes
 
 **Krea** · 2026-10-26 · [[Themes/apps-integrations|Apps and Integrations]] · Launch · [Official source](https://www.krea.ai/docs/changelog) · from [[Releases/Krea/krea-2026-10-26-2026-10-26-kling-4-0-for-video-krea-for-touchdesigner-more-agent-17704a61|Kling 4.0 for video, Krea for TouchDesigner, more Agent plugins, open tools for signed-out visitors, 9 free Krea 3 images, signed webhooks, and fixes]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -93,7 +95,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

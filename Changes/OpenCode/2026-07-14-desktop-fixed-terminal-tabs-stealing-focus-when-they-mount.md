@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 0f36e1e563bec5438b9e68c0cfb8e6af24c1f0afc61fb082245bcf50d1e29bdb
+machine_hash: 43cb88b303b42b47c9087589c19f3f0c3791cbc080e4f8fa2ba9ed97c76b3759
 product: opencode
 product_name: OpenCode
 record:
@@ -58,6 +58,8 @@ type: change
 # Desktop Fixed terminal tabs stealing focus when they mount
 
 **OpenCode** · 2026-07-14 · [[Themes/developer-workflow|Developer Workflow]] · [Official source](https://opencode.ai/changelog/v1.18.1) · from [[Releases/OpenCode/opencode-2026-07-14-v1-18-1-d4b11435|v1.18.1 + 1]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,7 +88,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
+- Earliest classified record in the tracked set (unreviewed): 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

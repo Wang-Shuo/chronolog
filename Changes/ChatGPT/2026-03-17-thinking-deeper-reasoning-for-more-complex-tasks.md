@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 726b92f48361d3b95df53955f7fc3d1cd0ace6755b0c8167d6913389cceddc8d
+machine_hash: 52e851124e7e4fe56d2898347f0c2637823a2e07da8f9e6c42430ec2d39ad917
 product: chatgpt
 product_name: ChatGPT
 record:
@@ -40,6 +40,12 @@ record:
   theme: model-support
   theme_matches: []
   theme_resolution: manual-semantic-rule-v1
+  theme_review:
+    rationale: Thinking describes reasoning behavior of the model.
+    reviewed_on: '2026-11-10'
+    reviewer: Codex · archived-evidence semantic review
+    source_sha256: 88e13c1abfb42e885a6322d5845d22c64029faf2f06c20b73718f10fc1f031d5
+    theme: model-support
   title: Thinking – deeper reasoning for more complex tasks
   type: change
 related_changes:
@@ -60,6 +66,8 @@ type: change
 # Thinking – deeper reasoning for more complex tasks
 
 **ChatGPT** · 2026-03-17 · [[Themes/model-support|Model Support]] · [Official source](https://help.openai.com/en/articles/6825453-chatgpt-release-notes#updates-to-the-model-picker-in-chatgpt) · from [[Releases/ChatGPT/chatgpt-2026-03-17-updates-to-the-model-picker-in-chatgpt-764a9949|Updates to the model picker in ChatGPT]]
+
+Theme classification reviewed: 2026-11-10 · Codex · archived-evidence semantic review. This is not a capability launch-date review.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,7 +94,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

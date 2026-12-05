@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 7cb4c0afbc41341614ebdbb7aed7f66207c91417483134bb58231ba00a3da504
+machine_hash: 1017e0db3e7a138518cc0b77a2b215b0e1741765467678fc0c96c422c6350711
 product: notion
 product_name: Notion
 record:
@@ -68,6 +68,8 @@ type: change
 # Get started from the sidebar: Library → Agents
 
 **Notion** · 2026-05-06 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://www.notion.com/releases/2026-05-06) · from [[Releases/Notion/notion-2026-05-06-https-www-notion-com-releases-2026-05-06-ba55e3f1|New Custom Agent Directory]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -92,7 +94,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

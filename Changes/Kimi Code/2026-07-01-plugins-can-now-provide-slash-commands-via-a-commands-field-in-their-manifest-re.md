@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 6a8cbff84c44cbf5b253fa25becedc14468e494db0b13659ea771022aed65d44
+machine_hash: 6976f2f97962537d148f64022497943a9fc49feb279b006cf3450ad2a154b1c1
 product: kimi-code
 product_name: Kimi Code
 record:
@@ -58,6 +58,8 @@ type: change
 # Plugins can now provide slash commands via a `commands` field in their manifest…
 
 **Kimi Code** · 2026-07-01 · [[Themes/apps-integrations|Apps and Integrations]] · [Official source](https://github.com/MoonshotAI/kimi-code/blob/main/docs/en/release-notes/changelog.md) · from [[Releases/Kimi Code/kimi-code-2026-07-01-0-21-0-c7d001d2|Kimi Code 0.21.0 (2026-07-01)]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,7 +88,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

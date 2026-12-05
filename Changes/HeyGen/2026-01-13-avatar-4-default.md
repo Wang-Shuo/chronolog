@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: pricing
-machine_hash: 996d9819620894fb5df941b09181a43204640b406845085c630362ec7a542df7
+machine_hash: d9a31aad172b42d514214659bde043770aa134426dbe00fdfec97b6a9876323d
 product: heygen
 product_name: HeyGen
 record:
@@ -63,6 +63,8 @@ type: change
 # Avatar 4 (default)
 
 **HeyGen** · 2026-01-13 · [[Themes/pricing-model|Pricing Model]] · Pricing · [Official source](https://heygen.noticeable.news/publications/expressive-avatars-update) · from [[Releases/HeyGen/heygen-2026-01-13-https-heygen-noticeable-news-publications-expressive-avatars-upd-f57d2b8f|Expressive Avatars Update]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,7 +89,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

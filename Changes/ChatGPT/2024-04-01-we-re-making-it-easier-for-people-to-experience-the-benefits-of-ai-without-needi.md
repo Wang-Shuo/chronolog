@@ -19,7 +19,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: a19cc3d75b4355ecb1410ec6ecc366bd068f98dc3997ed8adf1e8b6a23c56d5c
+machine_hash: ef86538c4f0c550d46c1050a895a0f1483bf7cbe4e6f7ef39a3514d3114eb377
 product: chatgpt
 product_name: ChatGPT
 record:
@@ -48,6 +48,12 @@ record:
   theme: account-access
   theme_matches: []
   theme_resolution: manual-backfill-review-v1
+  theme_review:
+    rationale: The archived excerpt supports this product/theme scope.
+    reviewed_on: '2026-11-10'
+    reviewer: Codex · archived-evidence semantic review
+    source_sha256: 64b413d415a6c25fe63f819a6009f6dd3e75379bc1a368db4f6b44abaaac8324
+    theme: account-access
   title: Start using ChatGPT instantly
   type: change
 related_changes:
@@ -68,6 +74,8 @@ type: change
 # Start using ChatGPT instantly
 
 **ChatGPT** · 2024-04-01 · [[Themes/account-access|Account and Access]] · [Official source](https://help.openai.com/en/articles/6825453-chatgpt-release-notes#start-using-chatgpt-instantly) · from [[Releases/ChatGPT/chatgpt-2024-04-01-start-using-chatgpt-instantly-40988be9|Start using ChatGPT instantly]]
+
+Theme classification reviewed: 2026-11-10 · Codex · archived-evidence semantic review. This is not a capability launch-date review.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -90,7 +98,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

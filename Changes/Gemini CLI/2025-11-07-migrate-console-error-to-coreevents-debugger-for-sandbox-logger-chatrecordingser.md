@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 1e694b8deca61aef3a874ce85f9fc308eee245e92870f954572b2ab89796cc8c
+machine_hash: a6bd254f9787aca863f8cdf8e578d96c8a8445180ff48ea596ff3d80f787d5d9
 product: gemini-cli
 product_name: Gemini CLI
 record:
@@ -60,6 +60,8 @@ type: change
 # migrate console.error to coreEvents/debugger for sandbox, logger, chatRecordingService
 
 **Gemini CLI** · 2025-11-07 · [[Themes/safety-privacy|Safety and Privacy]] · [Official source](https://github.com/google-gemini/gemini-cli/releases/tag/v0.13.0) · from [[Releases/Gemini CLI/gemini-cli-2025-11-07-v0-13-0-github-260462305-15cfa0b7|Release v0.13.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -97,7 +99,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

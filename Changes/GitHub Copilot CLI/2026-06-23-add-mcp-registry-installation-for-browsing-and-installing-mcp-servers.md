@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: ce9c326e4641259ccda380747fdf9d6eec4daafbc0ef1f97dd1994a5e78d0ee0
+machine_hash: 5cbc9f2455cfa515eaa53197201a30dfb4d4fb1f290fb4bfe0608f9ad17436c7
 product: github-copilot-cli
 product_name: GitHub Copilot CLI
 record:
@@ -68,6 +68,8 @@ type: change
 # Add /mcp registry installation for browsing and installing MCP servers
 
 **GitHub Copilot CLI** · 2026-06-23 · [[Themes/search-browsing|Search and Browsing]] · [Official source](https://github.com/github/copilot-cli/releases/tag/v1.0.64) · from [[Releases/GitHub Copilot CLI/github-copilot-cli-2026-06-23-v1-0-64-github-343650012-6d4aa4bd|1.0.64]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -108,7 +110,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-05-28 · Descript · [[Changes/Descript/2020-05-28-added-ability-to-batch-delete-ignore-search-results|Added ability to batch delete/ignore search results]]
+- Earliest classified record in the tracked set (unreviewed): 2020-05-28 · Descript · [[Changes/Descript/2020-05-28-added-ability-to-batch-delete-ignore-search-results|Added ability to batch delete/ignore search results]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

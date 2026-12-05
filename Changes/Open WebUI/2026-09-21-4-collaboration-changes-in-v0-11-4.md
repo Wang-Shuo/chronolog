@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 0c25e01bc9911b37d4c8eaff00327c48cb9351925efe3650d2ca29cdda9add80
+machine_hash: 75baf31ae8dcbf5359f9eacf0ffdec5e5137668e3b3bbedd1ff73bf08b0e72be
 product: open-webui
 product_name: Open WebUI
 record:
@@ -64,8 +64,7 @@ record:
   title: 4 Collaboration changes in v0.11.4
   type: change
 related_changes:
-- '[[Changes/Claude Code/2026-09-18-changed-ultrareview-in-non-interactive-sessions-to-refuse-when-the-repository-ha|Changed
-  /ultrareview in non-interactive sessions to refuse when the repository has…]]'
+- '[[Changes/Descript/2026-09-17-captions-redesigned|Captions, redesigned]]'
 - '[[Changes/Devin/2026-09-18-mentions-and-session-links-in-microsoft-teams|Mentions
   and Session Links in Microsoft Teams]]'
 - '[[Changes/OpenClaw/2026-09-19-14-collaboration-changes-in-v2026-9-5|14 Collaboration
@@ -81,6 +80,8 @@ type: change
 # 4 Collaboration changes in v0.11.4
 
 **Open WebUI** · 2026-09-21 · [[Themes/collaboration|Collaboration]] · Digest · [Official source](https://github.com/open-webui/open-webui/releases/tag/v0.11.4) · from [[Releases/Open WebUI/open-webui-2026-09-21-v0-11-4-github-393232555-90de9130|v0.11.4]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -130,7 +131,7 @@ Source: https://github.com/open-webui/open-webui/releases/tag/v0.11.4
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
+- Earliest classified record in the tracked set (unreviewed): 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

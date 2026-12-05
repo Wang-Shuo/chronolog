@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: change
-machine_hash: d38f8166ea168beb15305768b330a74d1a76868836d4ea375dbc5acff58c7894
+machine_hash: 09b2b3735d1439744bcd84385a2c5d437f5319f86c3ea02086899395bd7282b0
 product: gemini-cli
 product_name: Gemini CLI
 record:
@@ -74,6 +74,8 @@ type: change
 # [SSR Agent] Issue Fix (21919): Fix TypeScript strict-null errors in integration tests
 
 **Gemini CLI** · 2026-08-25 · [[Themes/apps-integrations|Apps and Integrations]] · [Official source](https://github.com/google-gemini/gemini-cli/releases/tag/v0.57.0) · from [[Releases/Gemini CLI/gemini-cli-2026-08-25-v0-57-0-github-376624905-82c95bfa|Release v0.57.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -97,13 +99,13 @@ type: change
 ## Nearby in Apps and Integrations
 
 - Earlier: 2026-08-25 · Dify · [[Changes/Dify/2026-08-25-28-apps-and-integrations-changes-in-1-17-0|28 Apps and Integrations changes in 1.17.0]]
-- Later: 2026-08-25 · Open WebUI · [[Changes/Open WebUI/2026-08-25-4-apps-and-integrations-changes-in-v0-11-1|4 Apps and Integrations changes in v0.11.1]]
+- Later: 2026-08-25 · Microsoft 365 Copilot · [[Changes/Microsoft 365 Copilot/2026-08-25-open-outlook-emails-within-copilot-chat-windows-mac-web-microsoft-365-copilot|Open Outlook emails within Copilot Chat Windows, Mac, Web (Microsoft 365 Copilot)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

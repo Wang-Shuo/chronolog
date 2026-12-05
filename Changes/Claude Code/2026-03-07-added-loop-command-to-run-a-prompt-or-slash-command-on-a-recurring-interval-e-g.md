@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 0656d738f4cbbcafd4b08fefa04d321152663e7134907f5564ff019faed02468
+machine_hash: e2f7edcabd14090e16a131faa491077e906697929c5e7bb08727eca186763433
 product: claude-code
 product_name: Claude Code
 record:
@@ -62,6 +62,8 @@ type: change
 # Added `/loop` command to run a prompt or slash command on a recurring interval…
 
 **Claude Code** · 2026-03-07 · [[Themes/automation-scheduling|Automation and Scheduling]] · [Official source](https://github.com/anthropics/claude-code/releases/tag/v2.1.71) · from [[Releases/Claude Code/claude-code-2026-03-07-v2-1-71-github-294146317-ab5a32e0|v2.1.71]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -91,7 +93,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-change-gain-with-volume-automation|Change gain, with volume automation]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-change-gain-with-volume-automation|Change gain, with volume automation]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: a46a769ab147b31030e55b2423d7c76c0fa7d25e4d2bc3151a6d2f8646184d24
+machine_hash: a37e1abaf8d93213f1bf6fbf49a7d3184c0ec0b1a1329dbf58138e187f99219c
 product: replit
 product_name: Replit
 record:
@@ -62,6 +62,8 @@ type: change
 # Improved database viewer
 
 **Replit** · 2025-02-07 · [[Themes/reliability-performance|Reliability and Performance]] · [Official source](https://docs.replit.com/updates/2025/02/07/changelog) · from [[Releases/Replit/replit-2025-02-07-2025-02-07-c5bc91d9|Replit updates — 2025-02-07]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -76,7 +78,7 @@ type: change
 - [[Changes/Replit/2025-02-07-agent-actions|Agent actions]] · Agent Mode
 - [[Changes/Replit/2025-02-07-agent-is-now-free-to-try|Agent is now free to try]] · Agent Mode
 - [[Changes/Replit/2025-02-07-new-replit-app-cover-pages|New Replit App cover pages]] · Agent Mode
-- [[Changes/Replit/2025-02-07-replit-mobile|Replit Mobile]] · Mobile and Desktop
+- [[Changes/Replit/2025-02-07-replit-mobile|Replit Mobile]] · Reliability and Performance
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
@@ -89,7 +91,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

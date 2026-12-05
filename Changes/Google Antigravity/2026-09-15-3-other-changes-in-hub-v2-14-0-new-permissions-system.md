@@ -7,7 +7,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 8e1b3a889439ac2db84e0b21e36dad5715f90be0400dd7cfbcd1da3118af4414
+machine_hash: 8793b971cfaba10778740c446427d09d89129d994ebcb5b1f0e5e7fb866f93cf
 product: google-antigravity
 product_name: Google Antigravity
 record:
@@ -69,7 +69,7 @@ Source: https://antigravity.google/releases?tab=hub&version=2.14.0
 
 - [[Changes/Google Antigravity/2026-09-15-new-permissions-system-terminal-and-git-version-control-for-enterprise|New Permissions System & Terminal and Git version control for Enterprise]] · Developer Workflow
 - [[Changes/Google Antigravity/2026-09-15-enterprise-and-business-accounts-can-now-use-the-integrated-terminal-and-git-ver|Enterprise and Business accounts can now use the integrated terminal and Git version…]] · Enterprise and Administration
-- [[Changes/Google Antigravity/2026-09-15-conversations-with-very-long-histories-now-load-faster-and-use-less-memory|Conversations with very long histories now load faster and use less memory]] · Memory and Personalization
+- [[Changes/Google Antigravity/2026-09-15-conversations-with-very-long-histories-now-load-faster-and-use-less-memory|Conversations with very long histories now load faster and use less memory]] · Reliability and Performance
 - [[Changes/Google Antigravity/2026-09-15-removed-a-redundant-scan-of-your-skills-rules-and-other-customization-files-that|Removed a redundant scan of your skills, rules, and other customization files…]] · Reliability and Performance
 - [[Changes/Google Antigravity/2026-09-15-reorganized-the-conversation-menu-so-archive-and-delete-sit-together-at-the-bott|Reorganized the conversation menu so Archive and Delete sit together at the bottom…]] · Interface Experience
 - [[Changes/Google Antigravity/2026-09-15-the-agent-s-temporary-scratch-files-are-no-longer-watched-synced-or-shown-in-the|The agent's temporary scratch files are no longer watched, synced, or shown…]] · Agent Mode

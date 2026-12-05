@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 6eae9cdcd0a59e9c4dd7a8003511c32c0ffa33b78561b7dd91f08a59f69138c4
+machine_hash: 348b77581fb2fd8c64009f629cb732c65004b2f3cc135519e58e8999d6aec254
 product: midjourney
 product_name: Midjourney
 record:
@@ -63,6 +63,8 @@ type: change
 # Midjourney launches an early version of our style explorer today
 
 **Midjourney** · 2025-09-04 · [[Themes/multimodal|Multimodal Input]] · Launch · [Official source](https://updates.midjourney.com/style-explorer-v1/) · from [[Releases/Midjourney/midjourney-2025-09-04-https-updates-midjourney-com-style-explorer-v1-f748c499|Style Explorer V1]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,7 +89,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

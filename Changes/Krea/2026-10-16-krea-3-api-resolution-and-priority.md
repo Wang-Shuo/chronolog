@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: e8bb28b17a25b93968ac7d23e19cd375c0af8a8655165a7b08eca0b7570109a0
+machine_hash: 672d2baab97e616f63a167974be849f3fe4c454ccc59edeac0f473e2a12b7e2a
 product: krea
 product_name: Krea
 record:
@@ -69,6 +69,8 @@ type: change
 # Krea 3 API resolution and priority
 
 **Krea** · 2026-10-16 · [[Themes/apps-integrations|Apps and Integrations]] · Launch · [Official source](https://www.krea.ai/docs/changelog) · from [[Releases/Krea/krea-2026-10-16-2026-10-16-krea-3-becomes-the-default-image-model-an-mcp-balance-e1c97e46|Krea 3 becomes the default image model, an MCP balance check, Topaz Starlight Fast 3, FLUX 3 Video in 2K and 4K, a faster Agent, and Krea 3 API resolution, priority, and an SDK example]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -100,7 +102,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

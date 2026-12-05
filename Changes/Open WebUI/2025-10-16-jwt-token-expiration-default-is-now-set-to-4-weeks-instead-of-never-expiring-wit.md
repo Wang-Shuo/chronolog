@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 7161c1e9a06cc9803564127d5485893a23949e94c9fd21463859c0272ecbd914
+machine_hash: 9031d16bf5c4d02949fa7840f0cd46c03df8dff72e61fa96f1419b15df7384d3
 product: open-webui
 product_name: Open WebUI
 record:
@@ -48,9 +48,10 @@ record:
     never expiring…"
   type: change
 related_changes:
-- '[[Changes/Lovable/2025-10-06-better-workspace-management|Better workspace management]]'
 - '[[Changes/Gemini CLI/2025-10-07-3-safety-and-privacy-changes-in-v0-8-0|3 Safety
   and Privacy changes in v0.8.0]]'
+- '[[Changes/Replit/2025-10-10-support-seat-access-for-teams|Support seat access for
+  teams]]'
 - '[[Changes/Replit/2025-10-10-dependency-vulnerability-scanning|Dependency vulnerability
   scanning]]'
 source_release: '[[Releases/Open WebUI/open-webui-2025-10-16-v0-6-34-github-255079204-e6050e3c|open-webui-2025-10-16-v0-6-34-github-255079204-e6050e3c]]'
@@ -65,6 +66,8 @@ type: change
 # 🔒 JWT token expiration default is now set to 4 weeks instead of never expiring…
 
 **Open WebUI** · 2025-10-16 · [[Themes/safety-privacy|Safety and Privacy]] · [Official source](https://github.com/open-webui/open-webui/releases/tag/v0.6.34) · from [[Releases/Open WebUI/open-webui-2025-10-16-v0-6-34-github-255079204-e6050e3c|v0.6.34]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -95,7 +98,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

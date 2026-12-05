@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 328aba4a0818c7f5c683820b9d717124f8023942d7d880400b7a70da88241669
+machine_hash: b9310664dfad476df7eeee15586f7d1ee4b5ab469bde3adc18b79d0dd66f0dbd
 product: recraft
 product_name: Recraft
 record:
@@ -70,6 +70,8 @@ type: change
 # Recraft adds Gemini Omni Flash for video generation in Recraft Studio
 
 **Recraft** · 2026-07-01 · [[Themes/video-generation|Video Generation]] · [Official source](https://feedback.recraft.ai/changelog/new-video-generation-model-gemini-omni-flash) · from [[Releases/Recraft/recraft-2026-07-01-6a6cfaf1ff7be2932127643a-4a5c1eff|New video generation model: Gemini Omni Flash]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -94,7 +96,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-10-21 · Descript · [[Changes/Descript/2020-10-21-descript-now-supports-additional-video-editing-features-to-help-you-create-profe|Descript now supports additional video editing features to help you create…]]
+- Earliest classified record in the tracked set (unreviewed): 2020-10-21 · Descript · [[Changes/Descript/2020-10-21-descript-now-supports-additional-video-editing-features-to-help-you-create-profe|Descript now supports additional video editing features to help you create…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

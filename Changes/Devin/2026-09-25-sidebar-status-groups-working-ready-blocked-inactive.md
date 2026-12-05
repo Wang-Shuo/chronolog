@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: b8a22afda883edc2aaf772e2d47ea62528a1349204e77f60faece348cb5643bb
+machine_hash: 1c538bbbbac2fd2f3c6127e2d76480a8d3d8503a294eb5aa970996d61f5eb7f5
 product: devin
 product_name: Devin
 record:
@@ -61,6 +61,8 @@ type: change
 # Sidebar Status Groups: Working / Ready / Blocked / Inactive
 
 **Devin** · 2026-09-25 · [[Themes/interface-experience|Interface Experience]] · Launch · [Official source](https://docs.devin.ai/release-notes/2026) · from [[Releases/Devin/devin-2026-09-25-2026-09-25-5a45f4f9|Devin updates — 2026-09-25]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -102,7 +104,7 @@ type: change
 - [[Changes/Devin/2026-09-25-enterprise-plugins-settings-page|Enterprise Plugins Settings Page]] · Apps and Integrations
 - [[Changes/Devin/2026-09-25-pr-link-hover-card-opens-the-owning-session|PR Link Hover Card Opens the Owning Session]] · Apps and Integrations
 - [[Changes/Devin/2026-09-25-azure-devops-pipeline-logs-and-self-hosted-servers|Azure DevOps: Pipeline Logs and Self-Hosted Servers]] · Developer Workflow
-- [[Changes/Devin/2026-09-25-microsoft-teams-approve-network-access-from-the-card|Microsoft Teams: Approve Network Access from the Card]] · Collaboration
+- [[Changes/Devin/2026-09-25-microsoft-teams-approve-network-access-from-the-card|Microsoft Teams: Approve Network Access from the Card]] · Safety and Privacy
 - [[Changes/Devin/2026-09-25-child-sessions-start-with-their-parent-s-context|Child Sessions Start with Their Parent's Context]] · Context Window
 - [[Changes/Devin/2026-09-25-devin-can-target-a-specific-uploaded-plugin|Devin Can Target a Specific Uploaded Plugin]] · Apps and Integrations
 <!-- chronolog:end -->
@@ -117,7 +119,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

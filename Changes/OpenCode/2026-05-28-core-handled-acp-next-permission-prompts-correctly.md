@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 8fa5fb0d212026095ca186e7ee8c18d6ea8c0b9f9cee907810402091787354ea
+machine_hash: a14b83982059bc2915a77dd4c082aa5c76a3c5c70d94861b224ca4de1f314d08
 product: opencode
 product_name: OpenCode
 record:
@@ -59,6 +59,8 @@ type: change
 # Core Handled acp-next permission prompts correctly
 
 **OpenCode** · 2026-05-28 · [[Themes/safety-privacy|Safety and Privacy]] · [Official source](https://opencode.ai/changelog/v1.15.12) · from [[Releases/OpenCode/opencode-2026-05-28-v1-15-12-2957a170|v1.15.12]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -89,7 +91,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: e07fdce89cc11bdb4f627272d9895ecf0991b7d7ea41de508090ec13daed81bf
+machine_hash: d7de367e98de7dcb015939686426cca18f6943fb2e67150524167290832d08fb
 product: devin
 product_name: Devin
 record:
@@ -45,8 +45,8 @@ record:
   title: MCP Marketplace Upgrades
   type: change
 related_changes:
-- '[[Changes/GitHub Copilot CLI/2026-04-07-azure-openai-byok-defaults-to-the-ga-versionless-v1-route-when-no-api-version-is|Azure
-  OpenAI BYOK defaults to the GA versionless v1 route when no API version…]]'
+- '[[Changes/Microsoft 365 Copilot/2026-04-07-microsoft-365-copilot-chat-available-in-teams-chats-channels-and-meetings-window|Microsoft
+  365 Copilot Chat available in Teams chats, channels, and meetings…]]'
 - '[[Changes/Cursor/2026-04-08-give-bugbot-access-to-mcp-servers-for-additional-context-during-code-reviews-on|Bugbot
   MCP Support]]'
 - '[[Changes/Cursor/2026-04-08-this-release-introduces-updates-to-bugbot-including-the-ability-to-self-improve|Cursor
@@ -62,6 +62,8 @@ type: change
 # MCP Marketplace Upgrades
 
 **Devin** · 2026-04-08 · [[Themes/apps-integrations|Apps and Integrations]] · Launch · [Official source](https://docs.devin.ai/release-notes/2026) · from [[Releases/Devin/devin-2026-04-08-2026-04-08-3dc09012|Devin updates — 2026-04-08]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -98,7 +100,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

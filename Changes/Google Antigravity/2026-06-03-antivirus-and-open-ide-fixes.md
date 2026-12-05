@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 6ddf36d7354ab4ecb2e4763e35ba673a182746951c1a16b5b344a6e1efd0c12a
+machine_hash: fdc185545b350b305c5eda408c233c63a72004c86e306def772f200ab7ac65e4
 product: google-antigravity
 product_name: Google Antigravity
 record:
@@ -57,6 +57,8 @@ type: change
 # Antivirus and Open IDE fixes
 
 **Google Antigravity** · 2026-06-03 · [[Themes/editor-experience|Editor Experience]] · Launch · [Official source](https://antigravity.google/releases?tab=hub&version=2.0.11) · from [[Releases/Google Antigravity/google-antigravity-2026-06-03-rel-hub-2-0-11-0a0dfb7a|HUB v2.0.11 — Antivirus and Open IDE fixes]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -79,7 +81,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

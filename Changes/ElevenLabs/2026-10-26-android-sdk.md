@@ -1,23 +1,23 @@
 ---
 card_id: elevenlabs-2026-10-26-33a390
 date: '2026-10-26'
-description: 'ElevenLabs · 2026-10-26 · Mobile and Desktop: [v0.13.0](https://github.com/elevenlabs/elevenlabs-android/releases/tag/v0.13.0)
-  - `agent_tool_request` is now…'
+description: 'ElevenLabs · 2026-10-26 · Agent Mode: [v0.13.0](https://github.com/elevenlabs/elevenlabs-android/releases/tag/v0.13.0)
+  - `agent_tool_request` is now handled as…'
 diffusion:
-  first_in_tracked: '[[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command
-    + R to insert a speaker label (ctrl + R on Windows)]]'
+  first_in_tracked: '[[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents,
+    new docs]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 2906
+  lag_days: 1208
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
-  theme: mobile-desktop
+  theme: agent-mode
   tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: launch
-machine_hash: c0295907a3bf846319e11c91553f1832f02e9ef3ad50f4036bda84da8f0c467c
+machine_hash: fbea92cc9986478ef0722779f07701d27058a34c77fef494ee1fe95a3e98c9d8
 product: elevenlabs
 product_name: ElevenLabs
 record:
@@ -46,19 +46,19 @@ record:
   slug: android-sdk
   source_release: elevenlabs-2026-10-26-2026-10-26-ca7c552d
   source_type: elevenlabs_changelog
-  theme: mobile-desktop
+  theme: agent-mode
+  theme_resolution: semantic-boundary-review-v1
   title: Android SDK
   type: change
 related_changes:
-- '[[Changes/OpenHands/2026-10-23-the-app-isn-t-signed-with-an-apple-developer-id-yet-so-macos-may-call-a-6f8043|The
-  app isn''t signed with an Apple Developer ID yet, so macOS may call a]]'
-- '[[Changes/Windsurf/2026-10-23-on-windows-wsl-distros-can-be-used-as-remote-agent-hosts-alongside-ssh-hosts-and|On
-  Windows, WSL distros can be used as remote agent hosts alongside SSH hosts…]]'
-- '[[Changes/OpenClaw/2026-10-24-2-mobile-and-desktop-changes-in-v2026-10-7|2 Mobile
-  and Desktop changes in v2026.10.7]]'
+- '[[Changes/AnythingLLM/2026-10-26-apply-workspace-model-changes-to-agent-sessions-mid-thread-by-shatfield4-in-http|Apply
+  workspace model changes to agent sessions mid-thread]]'
+- '[[Changes/Claude Code/2026-10-26-2-agent-mode-changes-in-v2-1-311|2 Agent Mode
+  changes in v2.1.311]]'
+- '[[Changes/ElevenLabs/2026-10-26-elevenagents|ElevenAgents]]'
 source_release: '[[Releases/ElevenLabs/elevenlabs-2026-10-26-2026-10-26-ca7c552d|elevenlabs-2026-10-26-2026-10-26-ca7c552d]]'
 source_type: elevenlabs_changelog
-theme: mobile-desktop
+theme: agent-mode
 title: Android SDK
 type: change
 ---
@@ -66,7 +66,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # Android SDK
 
-**ElevenLabs** · 2026-10-26 · [[Themes/mobile-desktop|Mobile and Desktop]] · Launch · [Official source](https://elevenlabs.io/docs/changelog/2026/10/26) · from [[Releases/ElevenLabs/elevenlabs-2026-10-26-2026-10-26-ca7c552d|ElevenLabs updates — 2026-10-26]]
+**ElevenLabs** · 2026-10-26 · [[Themes/agent-mode|Agent Mode]] · Launch · [Official source](https://elevenlabs.io/docs/changelog/2026/10/26) · from [[Releases/ElevenLabs/elevenlabs-2026-10-26-2026-10-26-ca7c552d|ElevenLabs updates — 2026-10-26]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -80,7 +82,6 @@ type: change
 
 - [[Changes/ElevenLabs/2026-10-26-2-apps-and-integrations-changes-in-elevenlabs-updates-2026-10-26|2 Apps and Integrations changes in ElevenLabs updates — 2026-10-26]] · Apps and Integrations
 - [[Changes/ElevenLabs/2026-10-26-python-sdk|Python SDK]] · Voice and Audio
-- [[Changes/ElevenLabs/2026-10-26-knowledge-base-crawl-exclusions|Knowledge base crawl exclusions]] · Agent Mode
 - [[Changes/ElevenLabs/2026-10-26-elevenagents|ElevenAgents]] · Agent Mode
 - [[Changes/ElevenLabs/2026-10-26-clone-strength-for-v4-voices|Clone strength for v4 voices]] · Voice and Audio
 - [[Changes/ElevenLabs/2026-10-26-2-pricing-model-changes-in-elevenlabs-updates-2026-10-26|2 Pricing Model changes in ElevenLabs updates — 2026-10-26]] · Pricing Model
@@ -99,20 +100,21 @@ type: change
 - [[Changes/ElevenLabs/2026-10-26-3-model-support-changes-in-elevenlabs-updates-2026-10-26|3 Model Support changes in ElevenLabs updates — 2026-10-26]] · Model Support
 - [[Changes/ElevenLabs/2026-10-26-elevenlabs-cli|ElevenLabs CLI]] · Account and Access
 - [[Changes/ElevenLabs/2026-10-26-oauth-scope-oauth-clients-can-request-the-realtime-translation-scope|OAuth scope: OAuth clients can request the realtime_translation scope]] · Account and Access
+- [[Changes/ElevenLabs/2026-10-26-knowledge-base-crawl-exclusions|Knowledge base crawl exclusions]] · Other changes
 - [[Changes/ElevenLabs/2026-10-26-9-other-changes-in-elevenlabs-updates-2026-10-26|9 other changes in ElevenLabs updates — 2026-10-26]] · Other changes
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Mobile and Desktop
+## Nearby in Agent Mode
 
-- Earlier: 2026-10-24 · OpenClaw · [[Changes/OpenClaw/2026-10-24-2-mobile-and-desktop-changes-in-v2026-10-7|2 Mobile and Desktop changes in v2026.10.7]]
-- Later: 2026-10-26 · Windsurf · [[Changes/Windsurf/2026-10-26-on-macos-banners-at-the-top-of-the-window-no-longer-interfere-with-the-window-co|On macOS, banners at the top of the window no longer interfere with the window controls]]
+- Earlier: 2026-10-26 · Claude Code · [[Changes/Claude Code/2026-10-26-2-agent-mode-changes-in-v2-1-311|2 Agent Mode changes in v2.1.311]]
+- Later: 2026-10-26 · Google Antigravity · [[Changes/Google Antigravity/2026-10-26-added-drag-and-drop-support-for-files-or-screenshots-directly-onto-the-agent-pan|Added drag-and-drop support for files or screenshots directly onto the Agent panel]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

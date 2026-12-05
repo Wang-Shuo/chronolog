@@ -5,10 +5,10 @@ description: 'Suno · 2024-10-31 · Music Generation: We’re excited to introdu
   Personas let you save the essence of a song - vocals, style, vibe - and reimagine
   it…'
 diffusion:
-  first_in_tracked: '[[Changes/Descript/2019-12-18-makes-it-easier-to-work-with-music-at-the-top-of-a-composition|Drag
-    pinned tracks into negative time -]]'
+  first_in_tracked: '[[Changes/Descript/2022-06-02-replace-script-track|Replace script
+    track]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 1779
+  lag_days: 882
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 1758f545ffca433a035386f281e3e06f7d967caea4541afa174b4d19a3cd50fe
+machine_hash: 9e0a2bd47e532ade3901767f8e51aefdec198855f130a3db7db46d062acc629e
 product: suno
 product_name: Suno
 record:
@@ -81,6 +81,8 @@ type: change
 # Introducing Personas 🎤
 
 **Suno** · 2024-10-31 · [[Themes/music-generation|Music Generation]] · Launch · [Official source](https://suno.com/release-notes/introducing-personas) · from [[Releases/Suno/suno-2024-10-31-e-introducing-personas-27571212|Introducing Personas 🎤]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -113,7 +115,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-12-18 · Descript · [[Changes/Descript/2019-12-18-makes-it-easier-to-work-with-music-at-the-top-of-a-composition|Drag pinned tracks into negative time -]]
+- Earliest classified record in the tracked set (unreviewed): 2022-06-02 · Descript · [[Changes/Descript/2022-06-02-replace-script-track|Replace script track]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

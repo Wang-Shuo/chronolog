@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 379f35fa1cafdb2b81a7c514b73778e1d7c3986e8fd0084c3695db9139441b9b
+machine_hash: b3da4b68e3b4528d0d43ec4d602ed231d038abe73ba48c567776d550d6a07370
 product: elevenlabs
 product_name: ElevenLabs
 record:
@@ -69,6 +69,8 @@ type: change
 # ElevenCreative Studio
 
 **ElevenLabs** · 2025-02-25 · [[Themes/context-window|Context Window]] · Launch · [Official source](https://elevenlabs.io/docs/changelog/2025/2/25) · from [[Releases/ElevenLabs/elevenlabs-2025-02-25-2025-02-25-89199815|ElevenLabs updates — 2025-02-25]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -102,7 +104,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

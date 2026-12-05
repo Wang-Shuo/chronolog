@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: e594fd839e7db62d9c622a704f2bdcd5e04481968f0810aa393dc5b83ef3b0c7
+machine_hash: 89608d09466f20d9404615abd1029e6d4dd842cc61cc8c950d99e90fcf8a1eb0
 product: aider
 product_name: Aider
 record:
@@ -57,6 +57,8 @@ type: change
 # Specify desktop notification command with `--notifications-command`
 
 **Aider** · 2025-03-10 · [[Themes/mobile-desktop|Mobile and Desktop]] · [Official source](https://github.com/Aider-AI/aider/releases/tag/v0.76.0) · from [[Releases/Aider/aider-2025-03-10-v0-76-0-github-204781393-e828f532|Aider v0.76.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -84,7 +86,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

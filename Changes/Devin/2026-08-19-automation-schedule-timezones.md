@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: d22971245ba52b8bc3716479c54727ec2311a869d09176d51d4eec565fa20dd2
+machine_hash: 3b10ddb2c739bc2e2439cc161293eb66ddf0425121ea0c0bb79f36724903dc26
 product: devin
 product_name: Devin
 record:
@@ -57,6 +57,8 @@ type: change
 # Automation Schedule Timezones
 
 **Devin** · 2026-08-19 · [[Themes/automation-scheduling|Automation and Scheduling]] · Launch · [Official source](https://docs.devin.ai/release-notes/2026) · from [[Releases/Devin/devin-2026-08-19-2026-08-19-776e1b54|Devin updates — 2026-08-19]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,7 +89,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-change-gain-with-volume-automation|Change gain, with volume automation]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-change-gain-with-volume-automation|Change gain, with volume automation]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

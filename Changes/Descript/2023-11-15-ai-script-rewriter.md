@@ -15,7 +15,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: a157395b69f004c95365f1b6505c08f83774c79f92551f7b77df1a11f893a22e
+machine_hash: 57385b96e22bc2e55c6c745242fcda8071c7eb632f57e17e6695034195db6311
 product: descript
 product_name: Descript
 record:
@@ -59,6 +59,8 @@ type: change
 # AI Script Rewriter
 
 **Descript** · 2023-11-15 · [[Themes/editor-experience|Editor Experience]] · Launch · [Official source](https://feedback.descript.com/changelog/new-ai-actions-turn-into-blog-script-generator-and-script-re-writer) · from [[Releases/Descript/descript-2023-11-15-655507c6bb3cb8c303d2735d-c612bc96|New AI Actions: Turn Into Blog, Script Generator, and Script Re-Writer]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -83,7 +85,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

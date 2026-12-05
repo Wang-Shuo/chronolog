@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 168bb49aa64e1558ed95768bbf3dab038d6619ce3e1cf1a17fa3925d675e8377
+machine_hash: 8734528576e73db06fcb4da5a06383500abd5a7de5a0060bdba726b653ddb0d0
 product: aider
 product_name: Aider
 record:
@@ -43,8 +43,8 @@ record:
   title: 2 Model Support changes in v0.79.0
   type: change
 related_changes:
-- '[[Changes/Aider/2025-03-21-6-model-support-changes-in-v0-78-0|6 Model Support changes
-  in v0.78.0]]'
+- '[[Changes/Aider/2025-03-21-added-commands-to-switch-between-model-types-editor-model-for-editor-model-and-w|Added
+  commands to switch between model types]]'
 - '[[Changes/Cursor/2025-03-23-2-model-support-changes-in-0-48-x|2 Model Support changes
   in 0.48.x]]'
 - '[[Changes/DeepSeek API/2025-03-24-deepseek-chat|deepseek-chat]]'
@@ -59,6 +59,8 @@ type: change
 # 2 Model Support changes in v0.79.0
 
 **Aider** · 2025-03-25 · [[Themes/model-support|Model Support]] · Digest · [Official source](https://github.com/Aider-AI/aider/releases/tag/v0.79.0) · from [[Releases/Aider/aider-2025-03-25-v0-79-0-github-208244032-7b6bcea7|Aider v0.79.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -89,7 +91,7 @@ Source: https://github.com/Aider-AI/aider/releases/tag/v0.79.0
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

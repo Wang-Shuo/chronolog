@@ -15,7 +15,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 37f2f61b4a9de80e9fe2f02c95f013a2ef71a0ebb54747731e7c8f9ba3fb5e8a
+machine_hash: f7f6d4108b870fca032b0bb55c35d068a1062884083a0b9a1cda37c67e922679
 product: cursor
 product_name: Cursor
 record:
@@ -55,6 +55,8 @@ type: change
 # Tab now aware of full notebook
 
 **Cursor** · 2025-08-21 · [[Themes/editor-experience|Editor Experience]] · [Official source](https://cursor.com/changelog/1-5) · from [[Releases/Cursor/cursor-2025-08-21-1-5-https-cursor-com-changelog-1-5-f93efb89|Linear integration, improved Agent terminal, and OS notifications]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,7 +88,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

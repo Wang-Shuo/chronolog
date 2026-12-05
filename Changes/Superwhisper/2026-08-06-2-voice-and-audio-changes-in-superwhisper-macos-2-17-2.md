@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 350f2726ec619ddba513fcecca1a2b308a2e401741e4b5553de88a7d2b2fa1ad
+machine_hash: 1dd77f2549dde01e4378d0484d613659c9322f1fa05b1fd1449621f3f7e221d0
 product: superwhisper
 product_name: Superwhisper
 record:
@@ -58,6 +58,8 @@ type: change
 # 2 Voice and Audio changes in Superwhisper macOS 2.17.2
 
 **Superwhisper** · 2026-08-06 · [[Themes/voice|Voice and Audio]] · Digest · [Official source](https://superwhisper.com/changelog?platform=macos) · from [[Releases/Superwhisper/superwhisper-2026-08-06-macos-2-17-2-04497cdf|Superwhisper macOS 2.17.2]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -88,7 +90,7 @@ Source: https://superwhisper.com/changelog?platform=macos
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

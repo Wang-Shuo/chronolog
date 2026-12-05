@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 26099a44dd33925ff27768f92209beda1b00d8b2ee3822c83dd88f5ceb21f02d
+machine_hash: 39fdc4da091c4ccd529febe1f4f6be3956c8789f97dd310febf29bd561bd4e41
 product: claude-code
 product_name: Claude Code
 record:
@@ -61,6 +61,8 @@ type: change
 # Changed clicks on scrollbar arrows and bars in fullscreen lists to act…
 
 **Claude Code** · 2026-10-26 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://github.com/anthropics/claude-code/releases/tag/v2.1.311) · from [[Releases/Claude Code/claude-code-2026-10-26-v2-1-311-github-424682562-151da26b|v2.1.311]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -89,13 +91,13 @@ type: change
 ## Nearby in Interface Experience
 
 - Earlier: 2026-10-25 · Open WebUI · [[Changes/Open WebUI/2026-10-25-13-interface-experience-changes-in-v0-12-4|13 Interface Experience changes in v0.12.4]]
-- Later: 2026-10-26 · Devin · [[Changes/Devin/2026-10-26-transcript-and-composer-refinements|Transcript and Composer Refinements]]
+- Later: 2026-10-26 · Cline · [[Changes/Cline/2026-10-26-starting-or-resuming-a-cloud-sandbox-shows-a-progress-card-with-the-repo-branch|Starting or resuming a cloud sandbox shows a progress card with the repo, branch…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

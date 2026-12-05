@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 9d27da761e743da75055cc4cad46d93b8026da6251f8a242f3330ee6ac26bbc2
+machine_hash: c50a2286ba293644bc0c317d74cab8fedf2ec1fa3743f6d6d7158c2522b62dbc
 product: codex-cli
 product_name: Codex CLI
 record:
@@ -50,6 +50,12 @@ record:
     score: 50
     theme: model-support
   theme_resolution: manual-semantic-rule-v1
+  theme_review:
+    rationale: The archived excerpt supports this product/theme scope.
+    reviewed_on: '2026-11-10'
+    reviewer: Codex · archived-evidence semantic review
+    source_sha256: 721af83fffa96e7cd110f3c7fd43ab57173791f6c1190fc21963cbb84a05f511
+    theme: interface-experience
   title: '#42874 [0.153 hotfix] Show Astra in bundled model picker @rhan-oai'
   type: change
 related_changes:
@@ -70,6 +76,8 @@ type: change
 # #42874 [0.153 hotfix] Show Astra in bundled model picker @rhan-oai
 
 **Codex CLI** · 2026-09-04 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://github.com/openai/codex/releases/tag/rust-v0.153.4) · from [[Releases/Codex CLI/codex-cli-2026-09-04-rust-v0-153-4-github-383061770-e8ba4232|0.153.4]]
+
+Theme classification reviewed: 2026-11-10 · Codex · archived-evidence semantic review. This is not a capability launch-date review.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -94,7 +102,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

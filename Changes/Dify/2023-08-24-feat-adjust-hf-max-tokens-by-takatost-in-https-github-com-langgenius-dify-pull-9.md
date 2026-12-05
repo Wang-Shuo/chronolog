@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: c93d6d58d9715c2d03e6eff6c2ba5a5dd7b1aacc2c294f99e5aff109113a3500
+machine_hash: ce4da59e07642a96f94b35b7392a56b39641074b1b7c32dec89928b0b36e3a28
 product: dify
 product_name: Dify
 record:
@@ -58,6 +58,8 @@ type: change
 # feat: adjust hf max tokens
 
 **Dify** · 2023-08-24 · [[Themes/context-window|Context Window]] · [Official source](https://github.com/langgenius/dify/releases/tag/0.3.17) · from [[Releases/Dify/dify-2023-08-24-0-3-17-github-118506700-53776d38|Version 0.3.17]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -82,7 +84,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

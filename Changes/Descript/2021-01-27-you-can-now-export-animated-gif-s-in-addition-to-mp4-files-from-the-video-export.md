@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 78f0ee2985ea552ee03bc9352366f3747fa0c31c098492d07d0f55301401c3c7
+machine_hash: f7165f5b884d6cd99354b63cb07d60dea12b1f64a979d1845e59c66ed9b810a0
 product: descript
 product_name: Descript
 record:
@@ -42,8 +42,8 @@ record:
   title: Descript now supports exporting animated GIF's
   type: change
 related_changes:
-- '[[Changes/Raycast/2020-12-02-navigation-typing-alias-space-expands-associated-command-now-e-g-if-you-assign-f|Navigation:
-  Typing alias + space expands associated command now]]'
+- '[[Changes/Raycast/2020-12-10-root-search-results-with-aliases-set-are-downranked-when-the-alias-is-not-matche|Root
+  Search : Results with aliases set are downranked when the alias is not matched]]'
 - '[[Changes/Raycast/2020-12-22-preferences-added-keyboard-navigation-for-the-extension-list|Preferences
   : Added keyboard navigation ( ⌥ + ↑ / ↓ ) for the extension list]]'
 - '[[Changes/Raycast/2021-01-20-window-management-added-a-command-to-toggle-fullscreen|Window
@@ -59,6 +59,8 @@ type: change
 # Descript now supports exporting animated GIF's
 
 **Descript** · 2021-01-27 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://feedback.descript.com/changelog/descript-now-supports-exporting-animated-gifs) · from [[Releases/Descript/descript-2021-01-27-6011d48e373c065cd543beba-5399703e|Descript now supports exporting animated GIF's]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -81,7 +83,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

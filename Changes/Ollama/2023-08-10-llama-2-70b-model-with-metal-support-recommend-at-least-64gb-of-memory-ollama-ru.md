@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: e6c8428a9f5cac428f3f0a4b3b9136532f20209dcc40b962aebf6691ce7dec3b
+machine_hash: cd716600dbdf926a9531d35acb258611e256da69f19c9ebec3cc0f0eaf89c002
 product: ollama
 product_name: Ollama
 record:
@@ -71,6 +71,8 @@ type: change
 # Llama 2 **70B model with Metal support** (Recommend at least 64GB of memory)…
 
 **Ollama** · 2023-08-10 · [[Themes/reliability-performance|Reliability and Performance]] · [Official source](https://github.com/ollama/ollama/releases/tag/v0.0.14) · from [[Releases/Ollama/ollama-2023-08-10-v0-0-14-github-115991991-1d94f37b|v0.0.14]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -98,7 +100,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

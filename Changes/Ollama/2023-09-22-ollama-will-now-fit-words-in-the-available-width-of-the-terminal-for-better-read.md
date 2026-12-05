@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: deeb70920b6dde3198ea648126211632794c5e87036ce6b60a2aa369c472c3c5
+machine_hash: 468c72fbb811199d04b1612f511f1a21926535e55d7c7a00c2a7582e8793a673
 product: ollama
 product_name: Ollama
 record:
@@ -61,6 +61,8 @@ type: change
 # Ollama will now fit words in the available width of the terminal for better readability
 
 **Ollama** · 2023-09-22 · [[Themes/developer-workflow|Developer Workflow]] · [Official source](https://github.com/ollama/ollama/releases/tag/v0.0.20) · from [[Releases/Ollama/ollama-2023-09-22-v0-0-20-github-122101537-44685137|v0.0.20]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,7 +89,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
+- Earliest classified record in the tracked set (unreviewed): 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 8a9e09923dcc3b7d1a02f73185de4b2fba86dce48fdfc722cf4d41116cdcfafc
+machine_hash: 260936954a9c73aee6f73958618123a458c3913b0cdfb8687f6e7b581b1106cb
 product: cline
 product_name: Cline
 record:
@@ -65,6 +65,8 @@ type: change
 # Everything in this release lands through the SDK bundle, so it applies to windows…
 
 **Cline** · 2026-08-14 · [[Themes/apps-integrations|Apps and Integrations]] · [Official source](https://github.com/cline/cline/releases/tag/v4.1.10) · from [[Releases/Cline/cline-2026-08-14-v4-1-10-github-370718211-daf3638f|v4.1.10]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -92,7 +94,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

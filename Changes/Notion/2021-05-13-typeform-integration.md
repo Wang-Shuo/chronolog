@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: ba01d1ba43153a6b0432df0626db3437b69fcabb3eb23dd5636adc3361b986ad
+machine_hash: cb0f1e3b9883ce5c15bba4d33a083024ac6596817c0daa36085d531c3ee30df9
 product: notion
 product_name: Notion
 record:
@@ -47,13 +47,19 @@ record:
   source_release: notion-2021-05-13-https-www-notion-com-releases-2021-05-13-33c4406d
   source_type: notion_changelog
   theme: apps-integrations
+  theme_review:
+    rationale: Typeform responses populate Notion databases through an integration.
+    reviewed_on: '2026-11-10'
+    reviewer: Codex · archived-evidence semantic review
+    source_sha256: c56a4d7aba58c0cd41f8647918b5ac7723bfe85e51a64f8f199bcb3305e82e34
+    theme: apps-integrations
   title: Typeform integration
   type: change
 related_changes:
+- '[[Changes/Raycast/2021-02-18-jira-added-an-action-to-copy-issue-key-and-title|Jira:
+  Added an action to copy issue key and title]]'
 - '[[Changes/Raycast/2021-04-13-2-apps-and-integrations-changes-in-raycast-macos-v1-1-12-0|2
   Apps and Integrations changes in Raycast macos-v1 1.12.0]]'
-- '[[Changes/Raycast/2021-04-28-root-search-added-ability-to-hide-individual-applications-in-preferences-extensi|Root
-  Search : Added ability to hide individual applications in Preferences…]]'
 - '[[Changes/Notion/2021-05-13-zapier-integration|Zapier integration]]'
 source_release: '[[Releases/Notion/notion-2021-05-13-https-www-notion-com-releases-2021-05-13-33c4406d|notion-2021-05-13-https-www-notion-com-releases-2021-05-13-33c4406d]]'
 source_type: notion_changelog
@@ -66,6 +72,8 @@ type: change
 # Typeform integration
 
 **Notion** · 2021-05-13 · [[Themes/apps-integrations|Apps and Integrations]] · Launch · [Official source](https://www.notion.com/releases/2021-05-13) · from [[Releases/Notion/notion-2021-05-13-https-www-notion-com-releases-2021-05-13-33c4406d|Start building with the API 👷🏻♀️👷🏾♂️]]
+
+Theme classification reviewed: 2026-11-10 · Codex · archived-evidence semantic review. This is not a capability launch-date review.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -91,14 +99,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Apps and Integrations
 
-- Earlier: 2021-04-28 · Raycast · [[Changes/Raycast/2021-04-28-root-search-added-ability-to-hide-individual-applications-in-preferences-extensi|Root Search : Added ability to hide individual applications in Preferences…]]
+- Earlier: 2021-04-13 · Raycast · [[Changes/Raycast/2021-04-13-2-apps-and-integrations-changes-in-raycast-macos-v1-1-12-0|2 Apps and Integrations changes in Raycast macos-v1 1.12.0]]
 - Later: 2021-05-26 · Raycast · [[Changes/Raycast/2021-05-26-4-apps-and-integrations-changes-in-raycast-macos-v1-1-16-0|4 Apps and Integrations changes in Raycast macos-v1 1.16.0]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

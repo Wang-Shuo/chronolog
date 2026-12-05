@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 96078f8ebdde38cc5336f631880031c9ebeb69a238a556a5def420168179e523
+machine_hash: 93e3573576a2e85231ba2b5d47548c5dcc8591a235a44adef8f916d8f3383776
 product: cline
 product_name: Cline
 record:
@@ -58,6 +58,8 @@ type: change
 # feat(telemetry): Add MCP tool usage tracking
 
 **Cline** · 2025-08-21 · [[Themes/apps-integrations|Apps and Integrations]] · [Official source](https://github.com/cline/cline/releases/tag/v3.26.1) · from [[Releases/Cline/cline-2025-08-21-v3-26-1-github-241364387-1ab48885|v3.26.1]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,7 +89,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

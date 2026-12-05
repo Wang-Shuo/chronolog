@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 3241d38342541b76cc7ff4cbeeed60d84f9c16c5153c388e7157bebcdaa04c6f
+machine_hash: 0f85679c16f5195a1ace33d8aee77a1e9ede1cad90b72907c58a72926a036b78
 product: gemini-cli
 product_name: Gemini CLI
 record:
@@ -59,6 +59,8 @@ type: change
 # Add core tool that adds all context from the core package
 
 **Gemini CLI** · 2026-01-07 · [[Themes/context-window|Context Window]] · [Official source](https://github.com/google-gemini/gemini-cli/releases/tag/v0.23.0) · from [[Releases/Gemini CLI/gemini-cli-2026-01-07-v0-23-0-github-274690353-5e923999|Release v0.23.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -90,7 +92,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

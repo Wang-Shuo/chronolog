@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: fc3c6bf2785ac7afe5f57774fa4f9c70a18ad881c74af133e4b9f09dfd6a7101
+machine_hash: f3bc70e78bf08dd69227c0834bd43169dd18b77a66774a9c6636bfa27efb2e8b
 product: descript
 product_name: Descript
 record:
@@ -48,9 +48,9 @@ record:
   title: Speed Up Your Editing Workflow with the Conductor
   type: change
 related_changes:
-- '[[Changes/Raycast/2020-08-03-new-the-update-flow-got-nicely-integrated-in-raycast-new-updates-show-up-on-the|New:
-  The update flow got nicely integrated in Raycast]]'
-- '[[Changes/Raycast/2020-08-25-fallback-search-suggestions|Fallback search suggestions]]'
+- '[[Changes/Raycast/2020-08-03-new-store-your-email-address-in-the-send-feedback-command-less-typing-for-you-mo|New:
+  Store your email address in the Send Feedback command]]'
+- '[[Changes/Raycast/2020-08-03-clipboard-history|Clipboard History]]'
 - '[[Changes/Notion/2020-09-02-new-slash-command-shortcut-create-a-link-to-page-block-with-the-slash-command-lt|New
   slash command shortcut]]'
 source_release: '[[Releases/Descript/descript-2020-09-08-5f57b16543718c425cd6e356-c730ae56|descript-2020-09-08-5f57b16543718c425cd6e356-c730ae56]]'
@@ -64,6 +64,8 @@ type: change
 # Speed Up Your Editing Workflow with the Conductor
 
 **Descript** · 2020-09-08 · [[Themes/developer-workflow|Developer Workflow]] · [Official source](https://feedback.descript.com/changelog/speed-up-your-editing-workflow-with-the-conductor) · from [[Releases/Descript/descript-2020-09-08-5f57b16543718c425cd6e356-c730ae56|Speed Up Your Editing Workflow with the Conductor]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,7 +88,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
+- Earliest classified record in the tracked set (unreviewed): 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

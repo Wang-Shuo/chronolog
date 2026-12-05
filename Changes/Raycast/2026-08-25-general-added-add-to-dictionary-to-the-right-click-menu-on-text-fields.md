@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 5c228316c2f7da9d43b2802def88b6528cdf6d311aa09dc872e393a259895f84
+machine_hash: 9d653dc55261170cf102af06dd3abbb6c1414952689c15a30724da7018387c2b
 product: raycast
 product_name: Raycast
 record:
@@ -58,6 +58,8 @@ type: change
 # General : Added Add to dictionary to the right-click menu on text fields
 
 **Raycast** · 2026-08-25 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://www.raycast.com/changelog/windows/2-0) · from [[Releases/Raycast/raycast-2026-08-25-windows-2-0-327831d3|Raycast windows 2.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -77,7 +79,7 @@ type: change
 - [[Changes/Raycast/2026-08-25-raycast-2-0-is-out-of-beta|Raycast 2.0 is out of Beta!]] · Mobile and Desktop
 - [[Changes/Raycast/2026-08-25-2-model-support-changes-in-raycast-windows-2-0|2 Model Support changes in Raycast windows 2.0]] · Model Support
 - [[Changes/Raycast/2026-08-25-to-help-with-the-transition-signing-in-gives-you-a-7-day-free-trial-of-pro-inclu|To help with the transition, signing in gives you a 7 day free trial of Pro…]] · Model Support
-- [[Changes/Raycast/2026-08-25-during-the-beta-all-of-our-pro-features-were-available-for-free-while-we-tested|During the beta, all of our Pro features were available for free while we tested…]] · Voice and Audio
+- [[Changes/Raycast/2026-08-25-during-the-beta-all-of-our-pro-features-were-available-for-free-while-we-tested|During the beta, all of our Pro features were available for free while we tested…]] · Pricing Model
 - [[Changes/Raycast/2026-08-25-2-apps-and-integrations-changes-in-raycast-windows-2-0|2 Apps and Integrations changes in Raycast windows 2.0]] · Apps and Integrations
 - [[Changes/Raycast/2026-08-25-5-voice-and-audio-changes-in-raycast-windows-2-0|5 Voice and Audio changes in Raycast windows 2.0]] · Voice and Audio
 - [[Changes/Raycast/2026-08-25-5-other-changes-in-raycast-windows-2-0|5 other changes in Raycast windows 2.0]] · Other changes
@@ -93,7 +95,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

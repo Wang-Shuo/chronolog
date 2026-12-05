@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: d8428378e6d627b5695ef6af9ffb6a473ccce9c072dc8f9c02dbe3227c352baf
+machine_hash: 38100d55775a568d3cea2fbcd96162d46c9f5112cad00ab44b2fde9376f89788
 product: github-copilot-cli
 product_name: GitHub Copilot CLI
 record:
@@ -70,6 +70,8 @@ type: change
 # Compute /context attribution against the Auto-resolved model so token totals…
 
 **GitHub Copilot CLI** · 2026-08-10 · [[Themes/context-window|Context Window]] · [Official source](https://github.com/github/copilot-cli/releases/tag/v1.0.79) · from [[Releases/GitHub Copilot CLI/github-copilot-cli-2026-08-10-v1-0-79-github-368051224-d4fdfd9a|1.0.79]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -105,7 +107,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

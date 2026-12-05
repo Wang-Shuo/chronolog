@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 4e46e2a4fbebc31e27281f04c1a9a986c50bcba39a32f4a232c8adffdbc49479
+machine_hash: f505ceed69c934993ec8e2036bb0ebbf177b1bdb3eb7865b4d43f6908a637cbe
 product: raycast
 product_name: Raycast
 record:
@@ -64,6 +64,8 @@ type: change
 # Calendar: In My Schedule, the Welcome greeting with details about today's events…
 
 **Raycast** · 2021-02-18 · [[Themes/automation-scheduling|Automation and Scheduling]] · [Official source](https://www.raycast.com/changelog/macos-v1/1-8-0) · from [[Releases/Raycast/raycast-2021-02-18-macos-v1-1-8-0-1ce4c677|Raycast macos-v1 1.8.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -93,7 +95,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-change-gain-with-volume-automation|Change gain, with volume automation]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-change-gain-with-volume-automation|Change gain, with volume automation]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 40753622a738a4264b8383b2a246c2fbf5f7a2c2bd23fdd4961d4173fd105f6d
+machine_hash: 0961cf00e6bb683fa193281364aef9d4c53c0f8d407478674dbe480193dadb13
 product: lm-studio
 product_name: LM Studio
 record:
@@ -59,6 +59,8 @@ type: change
 # 2 Developer Workflow changes in LM Studio 0.3.15
 
 **LM Studio** · 2025-04-24 · [[Themes/developer-workflow|Developer Workflow]] · Digest · [Official source](https://lmstudio.ai/changelog/lmstudio/lmstudio-v0.3.15) · from [[Releases/LM Studio/lm-studio-2025-04-24-0-3-15-dfc2f692|LM Studio 0.3.15]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -94,7 +96,7 @@ Source: https://lmstudio.ai/changelog/lmstudio/lmstudio-v0.3.15
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
+- Earliest classified record in the tracked set (unreviewed): 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

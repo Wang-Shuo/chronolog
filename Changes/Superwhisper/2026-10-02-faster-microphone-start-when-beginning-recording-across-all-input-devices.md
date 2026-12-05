@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 37c99a7d2954b041841d3eecebf3d38392fea2dbaa13c2e8a23c4ffaecbc3eb7
+machine_hash: dd46420b5d4b4825ed32d21503309bf185d202370780a913b333c544bcd64644
 product: superwhisper
 product_name: Superwhisper
 record:
@@ -58,6 +58,8 @@ type: change
 # Faster microphone start when beginning recording across all input devices
 
 **Superwhisper** · 2026-10-02 · [[Themes/reliability-performance|Reliability and Performance]] · [Official source](https://superwhisper.com/changelog?platform=macos) · from [[Releases/Superwhisper/superwhisper-2026-10-02-macos-2-19-0-8ca1c390|Superwhisper macOS 2.19.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -82,7 +84,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

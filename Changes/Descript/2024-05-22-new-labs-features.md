@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: efd3fba64325571309fff831740698c8e2b74c6777e636de9900ef2a6ba124c4
+machine_hash: c7f482ba0b908b173db4754422380d65994eeddf2dbf69249b36fdb284e308e6
 product: descript
 product_name: Descript
 record:
@@ -80,6 +80,8 @@ type: change
 # New Labs Features
 
 **Descript** · 2024-05-22 · [[Themes/file-data|Files and Data]] · Launch · [Official source](https://feedback.descript.com/changelog/release-version-90) · from [[Releases/Descript/descript-2024-05-22-664e1fc1bcb5dd0aa5b5cead-6ab95e46|Release Version 90]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -106,7 +108,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-in-document-export-there-s-a-field-where-the-user-can-add-the-number-of-seconds|Timecode offset]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-in-document-export-there-s-a-field-where-the-user-can-add-the-number-of-seconds|Timecode offset]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

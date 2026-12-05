@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 7e98d2c7f2e29fd0845c124cf03847cd83e65167c09fd773d8a32508ae8dab62
+machine_hash: e50d2a50ede92744ab1389136a35d7e7767a418e507a0a02274e3fad43d0ef1d
 product: raycast
 product_name: Raycast
 record:
@@ -41,12 +41,12 @@ record:
   title: 'AI : Access Qwen models with the added preset'
   type: change
 related_changes:
+- '[[Changes/Superwhisper/2025-08-12-messages-mode-custom-model-fixes|Messages Mode
+  & Custom Model Fixes]]'
 - '[[Changes/Cline/2025-08-13-4-model-support-changes-in-v3-24-0|4 Model Support changes
   in v3.24.0]]'
 - '[[Changes/OpenHands/2025-08-13-3-model-support-changes-in-0-52-0|3 Model Support
   changes in 0.52.0]]'
-- '[[Changes/Gemini CLI/2025-08-14-28-model-support-changes-in-v0-1-21|28 Model Support
-  changes in v0.1.21]]'
 source_release: '[[Releases/Raycast/raycast-2025-08-14-ios-1-0-10-a7060b23|raycast-2025-08-14-ios-1-0-10-a7060b23]]'
 source_type: raycast_changelog
 theme: model-support
@@ -58,6 +58,8 @@ type: change
 # AI : Access Qwen models with the added preset
 
 **Raycast** · 2025-08-14 · [[Themes/model-support|Model Support]] · [Official source](https://www.raycast.com/changelog/ios/1-0-10) · from [[Releases/Raycast/raycast-2025-08-14-ios-1-0-10-a7060b23|Raycast ios 1.0.10]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -75,14 +77,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Model Support
 
-- Earlier: 2025-08-14 · Gemini CLI · [[Changes/Gemini CLI/2025-08-14-28-model-support-changes-in-v0-1-21|28 Model Support changes in v0.1.21]]
+- Earlier: 2025-08-13 · OpenHands · [[Changes/OpenHands/2025-08-13-3-model-support-changes-in-0-52-0|3 Model Support changes in 0.52.0]]
 - Later: 2025-08-15 · AnythingLLM · [[Changes/AnythingLLM/2025-08-15-2-model-support-changes-in-v1-8-5|2 Model Support changes in v1.8.5]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

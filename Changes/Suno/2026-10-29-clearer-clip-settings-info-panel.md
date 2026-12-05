@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: a97c165aaa2580669c4d8ecaebb8710f1379e67af6c7dfea0b9b16f3e66cf56a
+machine_hash: b200945b90e101f0e4faea392c180738a4b1f96f136f455bc15cd1a4c68af220
 product: suno
 product_name: Suno
 record:
@@ -50,6 +50,12 @@ record:
   source_release: suno-2026-10-29-e-more-studio-updates-oct26-37e23464
   source_type: suno_changelog
   theme: interface-experience
+  theme_review:
+    rationale: Clip controls and information move into clearer panels.
+    reviewed_on: '2026-11-10'
+    reviewer: Codex · archived-evidence semantic review
+    source_sha256: 1ec6dc4312d4fa5c253a8c415fb9c90c2cdf4c5e33008d0dfcead11f9b6d0f93
+    theme: interface-experience
   title: Clearer Clip Settings & Info Panel
   type: change
 related_changes:
@@ -68,6 +74,8 @@ type: change
 # Clearer Clip Settings & Info Panel
 
 **Suno** · 2026-10-29 · [[Themes/interface-experience|Interface Experience]] · Launch · [Official source](https://suno.com/release-notes/more-studio-updates-oct26) · from [[Releases/Suno/suno-2026-10-29-e-more-studio-updates-oct26-37e23464|Suno Studio Updates, Shaped by your Feedback]]
+
+Theme classification reviewed: 2026-11-10 · Codex · archived-evidence semantic review. This is not a capability launch-date review.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -95,7 +103,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

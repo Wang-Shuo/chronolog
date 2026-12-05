@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: ca6e5bd05e79eca4a4db8961bc9de8ac4bf562e3fffcee6842e8e99dc8690ee2
+machine_hash: 1ccd5674da7e8c8ec427277c4a193e8c8edcf5bcceb5087c976e803349565fec
 product: raycast
 product_name: Raycast
 record:
@@ -59,6 +59,8 @@ type: change
 # 2 Reliability and Performance changes in Raycast windows 2.11
 
 **Raycast** · 2026-11-04 · [[Themes/reliability-performance|Reliability and Performance]] · Digest · [Official source](https://www.raycast.com/changelog/windows/2-11) · from [[Releases/Raycast/raycast-2026-11-04-windows-2-11-94c55091|Raycast windows 2.11]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -93,7 +95,7 @@ Source: https://www.raycast.com/changelog/windows/2-11
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

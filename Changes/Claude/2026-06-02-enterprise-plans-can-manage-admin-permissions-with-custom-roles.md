@@ -1,23 +1,24 @@
 ---
 card_id: claude-2026-06-02-4be685
 date: '2026-06-02'
-description: 'Claude · 2026-06-02 · Enterprise and Administration: We extended the
-  existing custom roles framework by adding admin permissions. Admin permissions give…'
+description: 'Claude · 2026-06-02 · Safety and Privacy: We extended the existing custom
+  roles framework by adding admin permissions. Admin permissions give members access
+  to…'
 diffusion:
-  first_in_tracked: '[[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export
-    members as CSV (for Enterprise Plans) Quickly download a list of the people…]]'
+  first_in_tracked: '[[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke
+    Application Access]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 2331
+  lag_days: 2135
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
-  theme: enterprise-admin
+  theme: safety-privacy
   tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 3f61a8052de933b87d6274c9357eeb57f6493bab9f759846d040b748bfbebdf5
+machine_hash: 951e77df53004cd7ca0722e179bdea3a76e365457e57c24762f255130163a597
 product: claude
 product_name: Claude
 record:
@@ -43,18 +44,20 @@ record:
   slug: enterprise-plans-can-manage-admin-permissions-with-custom-roles
   source_release: claude-2026-06-02-2026-06-02-2d78061d
   source_type: claude_changelog
-  theme: enterprise-admin
+  theme: safety-privacy
+  theme_resolution: semantic-boundary-review-v1
   title: Enterprise plans can manage admin permissions with custom roles
   type: change
 related_changes:
-- '[[Changes/Replit/2026-05-29-teams-and-enterprise|Teams and Enterprise]]'
-- '[[Changes/Replit/2026-05-29-upgrade-to-enterprise-without-leaving-replit|Upgrade
-  to Enterprise without leaving Replit]]'
-- '[[Changes/Open WebUI/2026-06-01-2-enterprise-and-administration-changes-in-v0-9-6|2
-  Enterprise and Administration changes in v0.9.6]]'
+- '[[Changes/Lovable/2026-06-01-scheduled-security-scans-enterprise|Scheduled security
+  scans (Enterprise)]]'
+- '[[Changes/Open WebUI/2026-06-01-7-safety-and-privacy-changes-in-v0-9-6|7 Safety
+  and Privacy changes in v0.9.6]]'
+- '[[Changes/ChatGPT/2026-06-02-we-re-rolling-out-active-sessions-a-new-security-feature-in-chatgpt-that-helps-u-51e977|ChatGPT
+  rolls out Active sessions, a new security feature that helps users review…]]'
 source_release: '[[Releases/Claude/claude-2026-06-02-2026-06-02-2d78061d|claude-2026-06-02-2026-06-02-2d78061d]]'
 source_type: claude_changelog
-theme: enterprise-admin
+theme: safety-privacy
 title: Enterprise plans can manage admin permissions with custom roles
 type: change
 ---
@@ -62,7 +65,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # Enterprise plans can manage admin permissions with custom roles
 
-**Claude** · 2026-06-02 · [[Themes/enterprise-admin|Enterprise and Administration]] · Launch · [Official source](https://support.claude.com/en/articles/12138966-release-notes#h_f49ce4f650) · from [[Releases/Claude/claude-2026-06-02-2026-06-02-2d78061d|Claude updates — 2026-06-02]]
+**Claude** · 2026-06-02 · [[Themes/safety-privacy|Safety and Privacy]] · Launch · [Official source](https://support.claude.com/en/articles/12138966-release-notes#h_f49ce4f650) · from [[Releases/Claude/claude-2026-06-02-2026-06-02-2d78061d|Claude updates — 2026-06-02]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -76,16 +81,16 @@ type: change
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Enterprise and Administration
+## Nearby in Safety and Privacy
 
-- Earlier: 2026-06-01 · Open WebUI · [[Changes/Open WebUI/2026-06-01-2-enterprise-and-administration-changes-in-v0-9-6|2 Enterprise and Administration changes in v0.9.6]]
-- Later: 2026-06-02 · HeyGen · [[Changes/HeyGen/2026-06-02-heygen-has-moved-to-a-monthly-release-cadence-for-enterprise-explore-key-upcomin|HeyGen has moved to a monthly release cadence for enterprise]]
+- Earlier: 2026-06-02 · ChatGPT · [[Changes/ChatGPT/2026-06-02-we-re-rolling-out-active-sessions-a-new-security-feature-in-chatgpt-that-helps-u-51e977|ChatGPT rolls out Active sessions, a new security feature that helps users review…]]
+- Later: 2026-06-02 · HeyGen · [[Changes/HeyGen/2026-06-02-we-ve-introduced-a-new-workspace-controls-section-for-admins-bringing-workspace|We've introduced a new Workspace Controls section for admins, bringing workspace…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 2b5d92c72e8ed150ad65dd4de45add1844e2d39865ced96a07a2efa2fd466f94
+machine_hash: 5f5af1f53159d87d7018676777ee4ad4a40d7cb9689fca3717c84d567b13a3b7
 product: descript
 product_name: Descript
 record:
@@ -67,6 +67,8 @@ type: change
 # Descript for Web now with Recording (Beta)
 
 **Descript** · 2024-05-07 · [[Themes/safety-privacy|Safety and Privacy]] · Launch · [Official source](https://feedback.descript.com/changelog/release-version-89) · from [[Releases/Descript/descript-2024-05-07-6639688fc538719941900dd8-db121035|Release Version 89]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -94,7 +96,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

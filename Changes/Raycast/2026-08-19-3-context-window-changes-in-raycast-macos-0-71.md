@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 3fbdf771eb507e8f2e86b9446d8c34a2c171a59a0ab3228baf8e37beec5329b2
+machine_hash: e941fc4fad917041e8722c07d37dda7e05d812a208e3e404b43340a4a04165a4
 product: raycast
 product_name: Raycast
 record:
@@ -63,6 +63,8 @@ type: change
 # 3 Context Window changes in Raycast macos 0.71
 
 **Raycast** · 2026-08-19 · [[Themes/context-window|Context Window]] · Digest · [Official source](https://www.raycast.com/changelog/macos/0-71) · from [[Releases/Raycast/raycast-2026-08-19-macos-0-71-666f2816|Raycast macos 0.71]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -102,7 +104,7 @@ Source: https://www.raycast.com/changelog/macos/0-71
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

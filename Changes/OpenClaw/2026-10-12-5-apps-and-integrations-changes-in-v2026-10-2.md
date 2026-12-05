@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 7e2bb76ac0bbb86123ea2c052f69a858ff226c80d6d037f976d39d996df6ab30
+machine_hash: b1123dd775c78b4938b2ac5446e030feed658b4829cd814e47505b2976662161
 product: openclaw
 product_name: OpenClaw
 record:
@@ -65,7 +65,8 @@ record:
   title: 5 Apps and Integrations changes in v2026.10.2
   type: change
 related_changes:
-- '[[Changes/ElevenLabs/2026-10-12-sdk-releases|SDK releases]]'
+- '[[Changes/Ollama/2026-10-11-ollama-launch-claude-no-longer-shows-a-warning-about-claude-connectors-by-hoyyev|ollama
+  launch claude no longer shows a warning about Claude connectors]]'
 - '[[Changes/Google Antigravity/2026-10-12-3-apps-and-integrations-changes-in-hub-v2-23-0-permissions-picker|3
   Apps and Integrations changes in HUB v2.23.0 — Permissions picker…]]'
 - '[[Changes/Lovable/2026-10-12-connect-your-app-to-loops|Connect your app to Loops]]'
@@ -80,6 +81,8 @@ type: change
 # 5 Apps and Integrations changes in v2026.10.2
 
 **OpenClaw** · 2026-10-12 · [[Themes/apps-integrations|Apps and Integrations]] · Digest · [Official source](https://docs.openclaw.ai/releases/2026.10.2) · from [[Releases/OpenClaw/openclaw-2026-10-12-v2026-10-2-9abf70fc|v2026.10.2]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -128,7 +131,7 @@ Source: https://docs.openclaw.ai/releases/2026.10.2
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

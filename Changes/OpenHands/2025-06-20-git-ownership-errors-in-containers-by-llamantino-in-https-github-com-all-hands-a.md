@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 97d750de1469a6cd04c4cdb45b84c11efffa80cb17af76f1fe1ea2bec5b0cddb
+machine_hash: 672d334e423a0a505041763afeacf240503afe37661eed9f88f5216b39c4b6a7
 product: openhands
 product_name: OpenHands
 record:
@@ -60,6 +60,8 @@ type: change
 # **Git Ownership Errors** in containers
 
 **OpenHands** · 2025-06-20 · [[Themes/developer-workflow|Developer Workflow]] · [Official source](https://github.com/OpenHands/OpenHands/releases/tag/0.45.0) · from [[Releases/OpenHands/openhands-2025-06-20-0-45-0-github-226789367-b83ab16d|0.45.0 - 2025-06-20]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,7 +89,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
+- Earliest classified record in the tracked set (unreviewed): 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

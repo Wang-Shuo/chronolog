@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: change
-machine_hash: 751a1c49fba51645816ff1d9b2d544d06d52c26f60494126fe268f95bd1212a7
+machine_hash: 455d368a6f40cc3a2bedddb002a89efd033231f9936d45d86ed773c63c75c3a2
 product: ollama
 product_name: Ollama
 record:
@@ -60,6 +60,8 @@ type: change
 # `ollama run --experimental` CLI will now open a new Ollama CLI that includes…
 
 **Ollama** · 2026-01-10 · [[Themes/agent-mode|Agent Mode]] · [Official source](https://github.com/ollama/ollama/releases/tag/v0.14.0) · from [[Releases/Ollama/ollama-2026-01-10-v0-14-0-github-275351986-b7215a01|v0.14.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,7 +89,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

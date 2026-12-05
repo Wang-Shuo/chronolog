@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 84f564f820dee2ac4c1e190dc76d1f1e8d1d4b96b6fe3be02af6c30ad36c3bed
+machine_hash: f2513335c7bf44e5a2108ae2f5f88b9dbbcf3225e88e9531a0774278412fc227
 product: raycast
 product_name: Raycast
 record:
@@ -58,6 +58,8 @@ type: change
 # AI Skills : Browse installed extension skills in AI settings
 
 **Raycast** · 2026-10-16 · [[Themes/search-browsing|Search and Browsing]] · [Official source](https://www.raycast.com/changelog/windows/2-8) · from [[Releases/Raycast/raycast-2026-10-16-windows-2-8-bbe2969f|Raycast windows 2.8]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -72,11 +74,11 @@ type: change
 - [[Changes/Raycast/2026-10-16-ai-chat-show-a-subscription-prompt-when-sending-a-message-while-signed-out-inste|AI Chat : Show a subscription prompt when sending a message while signed out…]] · Pricing Model
 - [[Changes/Raycast/2026-10-16-3-interface-experience-changes-in-raycast-windows-2-8|3 Interface Experience changes in Raycast windows 2.8]] · Interface Experience
 - [[Changes/Raycast/2026-10-16-custom-providers-numeric-provider-api-keys-are-now-kept-exactly-as-written-and-a|Custom Providers : Numeric provider API keys are now kept exactly as written…]] · Account and Access
-- [[Changes/Raycast/2026-10-16-this-update-is-about-speed-file-search-returns-results-up-to-6-faster-and-handle|This update is about speed]] · Memory and Personalization
+- [[Changes/Raycast/2026-10-16-this-update-is-about-speed-file-search-returns-results-up-to-6-faster-and-handle|This update is about speed]] · Interface Experience
 - [[Changes/Raycast/2026-10-16-ai-chat-made-mention-labels-clearer-by-distinguishing-skills-and-mcp-tools-a49be1|AI Chat : Made mention labels clearer by distinguishing skills and MCP tools]] · Apps and Integrations
 - [[Changes/Raycast/2026-10-16-4-reliability-and-performance-changes-in-raycast-windows-2-8|4 Reliability and Performance changes in Raycast windows 2.8]] · Reliability and Performance
 - [[Changes/Raycast/2026-10-16-ai-chat-agents-you-turn-off-in-settings-no-longer-appear-in-the-composer|AI Chat : Agents you turn off in Settings no longer appear in the composer]] · Agent Mode
-- [[Changes/Raycast/2026-10-16-lighter-at-startup-raycast-uses-about-20-less-memory-at-launch-and-starts-faster-bbc58a|Lighter at startup : Raycast uses about 20% less memory at launch and starts faster]] · Memory and Personalization
+- [[Changes/Raycast/2026-10-16-lighter-at-startup-raycast-uses-about-20-less-memory-at-launch-and-starts-faster-bbc58a|Lighter at startup : Raycast uses about 20% less memory at launch and starts faster]] · Reliability and Performance
 - [[Changes/Raycast/2026-10-16-dictation-settings-are-now-organised-better-making-it-easier-to-find-exactly-wha|Dictation: Settings are now organised better, making it easier to find exactly what…]] · Voice and Audio
 - [[Changes/Raycast/2026-10-16-ai-chat-images-you-attach-when-using-local-models-now-stay-on-your-device-when-c|AI Chat : Images you attach when using local models now stay on your device…]] · Model Support
 - [[Changes/Raycast/2026-10-16-11-other-changes-in-raycast-windows-2-8|11 other changes in Raycast windows 2.8]] · Other changes
@@ -92,7 +94,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-05-28 · Descript · [[Changes/Descript/2020-05-28-added-ability-to-batch-delete-ignore-search-results|Added ability to batch delete/ignore search results]]
+- Earliest classified record in the tracked set (unreviewed): 2020-05-28 · Descript · [[Changes/Descript/2020-05-28-added-ability-to-batch-delete-ignore-search-results|Added ability to batch delete/ignore search results]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

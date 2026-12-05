@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: e5311e7506bf6bf6cf8e91d066048c39348eeb9729f277188080074a25640297
+machine_hash: 7732ceb7cb63e4c1eb333cd5b9e3008591827c6c5d87293f65fb0ef6ba8cb09b
 product: chatgpt
 product_name: ChatGPT
 record:
@@ -54,11 +54,12 @@ record:
   title: Work in the built-in browser or Chrome
   type: change
 related_changes:
+- '[[Changes/Claude Code/2026-08-12-changed-self-hosted-runner-windows-startup-to-require-an-explicit-base-dir-there|Changed
+  self-hosted runner Windows startup to require an explicit --base-dir]]'
 - '[[Changes/OpenCode/2026-08-12-desktop-updated-chinese-developer-terminology-to-use-more-widely-recognized-tran|Desktop
   Updated Chinese developer terminology to use more widely recognized translations]]'
 - '[[Changes/Claude Code/2026-08-13-gateway-the-desktop-overlay-now-accepts-every-released-desktop-setting-was-11-ha|Gateway:
   the desktop: overlay now accepts every released Desktop setting…]]'
-- '[[Changes/Windsurf/2026-08-13-devin-desktop|Devin Desktop]]'
 scope: Linux desktop
 source_release: '[[Releases/ChatGPT/chatgpt-2026-08-14-chatgpt-app-experience-updates-d15f55c5|chatgpt-2026-08-14-chatgpt-app-experience-updates-d15f55c5]]'
 source_type: chatgpt_changelog
@@ -71,6 +72,8 @@ type: change
 # Work in the built-in browser or Chrome
 
 **ChatGPT** · 2026-08-14 · [[Themes/mobile-desktop|Mobile and Desktop]] · Linux desktop · [Official source](https://help.openai.com/en/articles/6825453-chatgpt-release-notes#chatgpt-app-experience-updates) · from [[Releases/ChatGPT/chatgpt-2026-08-14-chatgpt-app-experience-updates-d15f55c5|ChatGPT app experience updates]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -91,14 +94,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Mobile and Desktop
 
-- Earlier: 2026-08-13 · Windsurf · [[Changes/Windsurf/2026-08-13-devin-desktop|Devin Desktop]]
+- Earlier: 2026-08-13 · Claude Code · [[Changes/Claude Code/2026-08-13-gateway-the-desktop-overlay-now-accepts-every-released-desktop-setting-was-11-ha|Gateway: the desktop: overlay now accepts every released Desktop setting…]]
 - Later: 2026-08-16 · Lovable · [[Changes/Lovable/2026-08-16-attach-a-figma-file-in-chat|Attach a Figma file in chat]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 79b98c5ab4184f6396f7ec5ac11fd828ed7f7fb7271ae4c586cd9895abaea26d
+machine_hash: 8c1e330437588aef286b2cbf1642d5d610a897979a2df60c2e04f111484625d6
 product: qoder
 product_name: Qoder
 record:
@@ -64,6 +64,8 @@ type: change
 # **Act** **Proactive**: Qoder does more than respond to instructions
 
 **Qoder** · 2026-08-27 · [[Themes/automation-scheduling|Automation and Scheduling]] · [Official source](https://changelog.qoder.com/app#0.1.0) · from [[Releases/Qoder/qoder-2026-08-27-0-1-0-908a5947|Qoder 0.1.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -75,8 +77,7 @@ type: change
 <!-- chronolog:begin region="context" -->
 ## Also in this release
 
-- [[Changes/Qoder/2026-08-27-as-coding-becomes-a-universal-capability-a-coding-agent-gives-anyone-the-power-t|As Coding becomes a universal capability, a coding agent gives anyone the power…]] · Agent Mode
-- [[Changes/Qoder/2026-08-27-works-in-real-environments-with-browser-use-and-computer-use-qoder-can-operate-w|Works in real environments]] · Mobile and Desktop
+- [[Changes/Qoder/2026-08-27-works-in-real-environments-with-browser-use-and-computer-use-qoder-can-operate-w|Works in real environments]] · Agent Mode
 - [[Changes/Qoder/2026-08-27-harness-for-complex-tasks-qoder-s-harness-keeps-planning-execution-verification|Harness for complex tasks]] · Safety and Privacy
 - [[Changes/Qoder/2026-08-27-an-ecosystem-that-connects-with-70-plugins-20-000-skills-and-40-connectors-qoder|An ecosystem that connects]] · Collaboration
 - [[Changes/Qoder/2026-08-27-hello-world|Hello, World!]] · Agent Mode
@@ -94,7 +95,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-change-gain-with-volume-automation|Change gain, with volume automation]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-change-gain-with-volume-automation|Change gain, with volume automation]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

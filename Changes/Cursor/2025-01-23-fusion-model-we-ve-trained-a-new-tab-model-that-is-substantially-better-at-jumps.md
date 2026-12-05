@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 2cda24be7105264b1500fccec93695eaf65afa51f52f82eb3ab102fb37cd6060
+machine_hash: 4ba693a29e0f82130c569ca4b76075bd0867950440b529a002e2e840ac7e2a6e
 product: cursor
 product_name: Cursor
 record:
@@ -79,6 +79,8 @@ type: change
 # Fusion Model: We've trained a new Tab Model that is substantially better at jumps…
 
 **Cursor** · 2025-01-23 · [[Themes/context-window|Context Window]] · [Official source](https://cursor.com/changelog/0-45-x) · from [[Releases/Cursor/cursor-2025-01-23-0-45-x-https-cursor-com-changelog-0-45-x-c162d228|.cursor/rules, Better Codebase Understanding, New Tab Model]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -110,7 +112,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

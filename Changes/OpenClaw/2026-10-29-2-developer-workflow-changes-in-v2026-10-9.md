@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 6bc511cbd47a5450cf3c9cdb5ea28f3f5ee544bbff2600ddc7dd577f2d08f847
+machine_hash: 96a4af91fbe73528da0437f380c85b11575f3c016e97be599809b57b8d24de43
 product: openclaw
 product_name: OpenClaw
 record:
@@ -62,6 +62,8 @@ type: change
 # 2 Developer Workflow changes in v2026.10.9
 
 **OpenClaw** · 2026-10-29 · [[Themes/developer-workflow|Developer Workflow]] · Digest · [Official source](https://docs.openclaw.ai/releases/2026.10.9) · from [[Releases/OpenClaw/openclaw-2026-10-29-v2026-10-9-69976f84|v2026.10.9]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -98,7 +100,7 @@ Source: https://docs.openclaw.ai/releases/2026.10.9
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
+- Earliest classified record in the tracked set (unreviewed): 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

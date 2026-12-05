@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: cb296f038d69c63a38d2d84356ad087bc59b2b3ed46032aa36f2f6bd4bbabe2f
+machine_hash: 4fad69951edc07f002be96f916eeba093b7dd9ad824e1eebefb4268d366d0fea
 product: opencode
 product_name: OpenCode
 record:
@@ -76,6 +76,8 @@ type: change
 # Percentage Compaction Buffer
 
 **OpenCode** · 2026-10-30 · [[Themes/context-window|Context Window]] · Launch · [Official source](https://opencode.ai/changelog/v2.2.5) · from [[Releases/OpenCode/opencode-2026-10-30-v2-2-5-7ac090eb|v2.2.5]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -107,7 +109,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

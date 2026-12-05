@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 6d077f4b2df39fd73141ed7905faf3105f07e36fb09bc0a9b6d7101b1244c161
+machine_hash: b7ed1fcc5918647a7b31ae7b24862b70c74d074e628f048a8c359395f6a9452c
 product: cursor
 product_name: Cursor
 record:
@@ -63,6 +63,8 @@ type: change
 # 3 Interface Experience changes in 2.3
 
 **Cursor** · 2025-12-22 · [[Themes/interface-experience|Interface Experience]] · Digest · [Official source](https://cursor.com/changelog/2-3) · from [[Releases/Cursor/cursor-2025-12-22-2-3-https-cursor-com-changelog-2-3-fe418465|Layout Customization and Stability Improvements]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -100,7 +102,7 @@ Source: https://cursor.com/changelog/2-3
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

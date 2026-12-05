@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: be61195e8c929da7d85c6d3db76240b055cbffd5aa0b0e8858b46b4f8b44ac6a
+machine_hash: 792725a4b3e241cc8861189a327ce0f8c951be7e0d3fd32ee30818201d88beae
 product: lovable
 product_name: Lovable
 record:
@@ -76,6 +76,8 @@ type: change
 # Command palette
 
 **Lovable** · 2026-04-02 · [[Themes/interface-experience|Interface Experience]] · Launch · [Official source](https://docs.lovable.dev/changelog) · from [[Releases/Lovable/lovable-2026-04-02-2026-04-02-7ad85f39|Lovable updates — 2026-04-02]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -114,7 +116,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: df4e287cbe07a7382371b54539f41f81239e4a914d26addbf9d3d4e340ed0586
+machine_hash: 78d6516c233a3ef3868edbcbd8cb04179122c838f11a9d35b62f4a54f46382c7
 product: raycast
 product_name: Raycast
 record:
@@ -65,6 +65,8 @@ type: change
 # Linear: Add support for the new Issue Triage
 
 **Raycast** · 2021-07-13 · [[Themes/collaboration|Collaboration]] · [Official source](https://www.raycast.com/changelog/macos-v1/1-20-0) · from [[Releases/Raycast/raycast-2021-07-13-macos-v1-1-20-0-e7414558|Raycast macos-v1 1.20.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -90,7 +92,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
+- Earliest classified record in the tracked set (unreviewed): 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

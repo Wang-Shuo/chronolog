@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: policy
-machine_hash: c837fee9595d786edf04daf587aafdd89d88fa8907dcfe7790e102816d0330dc
+machine_hash: bdd6879ab33c9825aefb5fc3a6751c3a057c2e2b7fca5efe65fd996647f77aa7
 product: claude-code
 product_name: Claude Code
 record:
@@ -60,6 +60,8 @@ type: change
 # Deprecated `/output-style` command — use `/config` instead
 
 **Claude Code** · 2026-03-11 · [[Themes/developer-workflow|Developer Workflow]] · Policy · [Official source](https://github.com/anthropics/claude-code/releases/tag/v2.1.73) · from [[Releases/Claude Code/claude-code-2026-03-11-v2-1-73-github-295814700-0abb054f|v2.1.73]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -90,7 +92,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
+- Earliest classified record in the tracked set (unreviewed): 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

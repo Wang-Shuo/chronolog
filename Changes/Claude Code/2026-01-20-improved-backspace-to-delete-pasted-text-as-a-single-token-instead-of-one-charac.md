@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 56d43efeae852318d3552eef558a715d65dc9daa53e7f6e2804ba5805b652ddc
+machine_hash: 01564bacc58d5c29689dba7f8127f984b4c8c101c5b5410a1bc4646c8d75ddab
 product: claude-code
 product_name: Claude Code
 record:
@@ -61,6 +61,8 @@ type: change
 # Improved backspace to delete pasted text as a single token instead of one character…
 
 **Claude Code** · 2026-01-20 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://github.com/anthropics/claude-code/releases/tag/v2.1.14) · from [[Releases/Claude Code/claude-code-2026-01-20-v2-1-14-github-278458927-a7d53111|v2.1.14]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,7 +89,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

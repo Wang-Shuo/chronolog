@@ -1,23 +1,23 @@
 ---
 card_id: descript-2023-09-18-edf503
 date: '2023-09-18'
-description: 'Descript · 2023-09-18 · Mobile and Desktop: You can find an [all-new
-  add layer…'
+description: 'Descript · 2023-09-18 · Files and Data: You can find an [all-new add
+  layer panel](https://help.descript.com/hc/en-us/articles/19207930073997-Add-layer-panel)…'
 diffusion:
-  first_in_tracked: '[[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command
-    + R to insert a speaker label (ctrl + R on Windows)]]'
+  first_in_tracked: '[[Changes/Descript/2019-09-18-in-document-export-there-s-a-field-where-the-user-can-add-the-number-of-seconds|Timecode
+    offset]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 1772
+  lag_days: 1461
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
-  theme: mobile-desktop
+  theme: file-data
   tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 9c6f7ccae9097e4e80eaf54bb62364a97a1c0ea3c481ce7113104926328e1a3e
+machine_hash: cc7fa360669a202cc6a0173db53568b3de332e18ec331a8770055c8e16fc1476
 product: descript
 product_name: Descript
 record:
@@ -50,19 +50,20 @@ record:
   slug: new-add-layer-panel
   source_release: descript-2023-09-18-65088b3d73cf3a09c09b31e6-b20a11ca
   source_type: canny_changelog
-  theme: mobile-desktop
+  theme: file-data
+  theme_resolution: semantic-boundary-review-v1
   title: New add layer panel
   type: change
 related_changes:
-- '[[Changes/Aider/2023-07-12-2-mobile-and-desktop-changes-in-v0-8-3|2 Mobile and
-  Desktop changes in v0.8.3]]'
-- '[[Changes/ChatGPT/2023-07-25-chatgpt-for-android-is-now-available-for-download-in-the-united-states-india-ban-6b21e9|Introducing
-  the ChatGPT app for Android]]'
-- '[[Changes/Ollama/2023-09-06-note-cmake-is-required-to-build-dependencies-on-macos-it-can-be-installed-with-b|Note:
-  cmake is required to build dependencies]]'
+- '[[Changes/Dify/2023-08-23-4-files-and-data-changes-in-0-3-15|4 Files and Data changes
+  in 0.3.15]]'
+- '[[Changes/Dify/2023-08-31-document-limit-by-johnjyong-in-https-github-com-langgenius-dify-pull-999|document
+  limit]]'
+- '[[Changes/Dify/2023-09-09-feat-optimize-high-load-sql-query-of-document-segment-by-takatost-in-https-githu|feat:
+  optimize high load sql query of document segment]]'
 source_release: '[[Releases/Descript/descript-2023-09-18-65088b3d73cf3a09c09b31e6-b20a11ca|descript-2023-09-18-65088b3d73cf3a09c09b31e6-b20a11ca]]'
 source_type: canny_changelog
-theme: mobile-desktop
+theme: file-data
 title: New add layer panel
 type: change
 ---
@@ -70,7 +71,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # New add layer panel
 
-**Descript** · 2023-09-18 · [[Themes/mobile-desktop|Mobile and Desktop]] · Launch · [Official source](https://feedback.descript.com/changelog/release-version-73) · from [[Releases/Descript/descript-2023-09-18-65088b3d73cf3a09c09b31e6-b20a11ca|Release Version 73]]
+**Descript** · 2023-09-18 · [[Themes/file-data|Files and Data]] · Launch · [Official source](https://feedback.descript.com/changelog/release-version-73) · from [[Releases/Descript/descript-2023-09-18-65088b3d73cf3a09c09b31e6-b20a11ca|Release Version 73]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -91,16 +94,16 @@ type: change
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Mobile and Desktop
+## Nearby in Files and Data
 
-- Earlier: 2023-09-06 · Ollama · [[Changes/Ollama/2023-09-06-note-cmake-is-required-to-build-dependencies-on-macos-it-can-be-installed-with-b|Note: cmake is required to build dependencies]]
-- Later: 2023-10-13 · Ollama · [[Changes/Ollama/2023-10-13-ollama-for-macos-will-now-always-update-to-the-latest-version-even-if-earlier-up|Ollama for macOS will now always update to the latest version, even if earlier…]]
+- Earlier: 2023-09-09 · Dify · [[Changes/Dify/2023-09-09-feat-optimize-high-load-sql-query-of-document-segment-by-takatost-in-https-githu|feat: optimize high load sql query of document segment]]
+- Later: 2023-10-11 · Dify · [[Changes/Dify/2023-10-11-document-segmentapi-add-get-update-delete-operate-by-charli117-in-https-github-c|document segmentApi Add get&update&delete operate]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-in-document-export-there-s-a-field-where-the-user-can-add-the-number-of-seconds|Timecode offset]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

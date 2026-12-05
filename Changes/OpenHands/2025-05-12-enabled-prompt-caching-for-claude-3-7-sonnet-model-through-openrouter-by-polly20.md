@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 08a0fddc110a08b3811e7e48d27757bf5ea7e92d002962fdb4e29db4b3f05135
+machine_hash: 686bd8a60fe99a4794b5581cd3d731fa1bbc9c6b288c482ef57a02d7bb603585
 product: openhands
 product_name: OpenHands
 record:
@@ -43,6 +43,12 @@ record:
   theme: model-support
   theme_matches: []
   theme_resolution: manual-semantic-rule-v2
+  theme_review:
+    rationale: The change enables caching compatibility for a specific model and provider.
+    reviewed_on: '2026-11-10'
+    reviewer: Codex · archived-evidence semantic review
+    source_sha256: 4fcbb5ce4519d77bd254a985675ef4f273ffb1da56b823adcd4bdd600bf5aa92
+    theme: model-support
   title: Enabled prompt caching for claude-3.7-sonnet model through OpenRouter
   type: change
 related_changes:
@@ -63,6 +69,8 @@ type: change
 # Enabled prompt caching for claude-3.7-sonnet model through OpenRouter
 
 **OpenHands** · 2025-05-12 · [[Themes/model-support|Model Support]] · [Official source](https://github.com/OpenHands/OpenHands/releases/tag/0.38.0) · from [[Releases/OpenHands/openhands-2025-05-12-0-38-0-github-218087330-c64d64fd|0.38.0]]
+
+Theme classification reviewed: 2026-11-10 · Codex · archived-evidence semantic review. This is not a capability launch-date review.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -91,7 +99,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

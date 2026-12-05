@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: expansion
-machine_hash: d782960dfdb1f36d76d2a605ff8dae1b970402e26ab51cedfbf2ddb0109d1906
+machine_hash: fbd89a244b1df3c159966145b1fb5b6742299e7626e864cb6dcc1803141992ea
 product: chatgpt
 product_name: ChatGPT
 record:
@@ -69,6 +69,8 @@ type: change
 # Code interpreter is now rolling out in beta on web
 
 **ChatGPT** · 2023-07-06 · [[Themes/file-data|Files and Data]] · Expansion · [Official source](https://help.openai.com/en/articles/6825453-chatgpt-release-notes#code-interpreter-is-now-rolling-out-in-beta-on-web) · from [[Releases/ChatGPT/chatgpt-2023-07-06-code-interpreter-is-now-rolling-out-in-beta-on-web-427b9bc0|Code interpreter is now rolling out in beta on web]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -85,13 +87,13 @@ type: change
 ## Nearby in Files and Data
 
 - Earlier: 2023-06-13 · Descript · [[Changes/Descript/2023-06-13-flip-you-can-now-flip-videos-and-images-vertically-or-horizontally-https-help-de|Flip: You can now flip videos and images vertically…]]
-- Later: 2023-07-17 · Dify · [[Changes/Dify/2023-07-17-add-document-limit-check-by-johnjyong-in-https-github-com-langgenius-dify-pull-5|add document limit check]]
+- Later: 2023-07-07 · Cursor · [[Changes/Cursor/2023-07-07-improved-the-add-new-doc-experience|Improved the "@Add new doc" experience]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-in-document-export-there-s-a-field-where-the-user-can-add-the-number-of-seconds|Timecode offset]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-in-document-export-there-s-a-field-where-the-user-can-add-the-number-of-seconds|Timecode offset]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

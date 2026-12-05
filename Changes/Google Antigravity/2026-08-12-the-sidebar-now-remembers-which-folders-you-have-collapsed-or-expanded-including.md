@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 7c83de71613337e17a11aa16b07989aff5810374b83faffec63c23ba42ea2f28
+machine_hash: 43c3e641a5d4ef22e2bf7bdaaa7d2ab3d03033e1cc24e1dd38fd499acd96bff3
 product: google-antigravity
 product_name: Google Antigravity
 record:
@@ -65,6 +65,8 @@ type: change
 # The sidebar now remembers which folders you have collapsed or expanded, including…
 
 **Google Antigravity** · 2026-08-12 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://antigravity.google/releases?tab=hub&version=2.8.0) · from [[Releases/Google Antigravity/google-antigravity-2026-08-12-rel-hub-2-8-0-d6fba20e|HUB v2.8.0 — Persistent Sidebar Folders, Crash Fixes, and UI Enhancements]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -89,7 +91,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

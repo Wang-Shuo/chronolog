@@ -1,24 +1,23 @@
 ---
 card_id: windsurf-2026-09-29-4dc2ba
 date: '2026-09-29'
-description: 'Windsurf · 2026-09-29 · Mobile and Desktop: New commands **Devin: Save
-  Language Server Memory Profile** and **Devin: Save Language Server CPU Profile**
-  save a…'
+description: 'Windsurf · 2026-09-29 · Memory and Personalization: New commands **Devin:
+  Save Language Server Memory Profile** and **Devin: Save Language Server CPU Profile**…'
 diffusion:
-  first_in_tracked: '[[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command
-    + R to insert a speaker label (ctrl + R on Windows)]]'
+  first_in_tracked: '[[Changes/ChatGPT/2023-07-20-we-re-starting-to-roll-out-custom-instructions-giving-you-more-control-over-chat-37833c|Custom
+    instructions are rolling out in beta]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 2879
+  lag_days: 1167
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
-  theme: mobile-desktop
+  theme: memory
   tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 812ebe5aebd794d915101313bc57e7ee94261428d9684d6b332eb13463780be6
+machine_hash: df810333a9d6fbeec625d6804e608c44a5699accde0081aff653ae92f1573091
 product: windsurf
 product_name: Windsurf
 record:
@@ -57,19 +56,20 @@ record:
   slug: devin-desktop
   source_release: windsurf-2026-09-29-v3-10-48-d772a863
   source_type: windsurf_changelog
-  theme: mobile-desktop
+  theme: memory
+  theme_resolution: semantic-boundary-review-v1
   title: Devin Desktop
   type: change
 related_changes:
-- '[[Changes/Claude Code/2026-09-29-6-mobile-and-desktop-changes-in-v2-1-285|6 Mobile
-  and Desktop changes in v2.1.285]]'
-- '[[Changes/Codex CLI/2026-09-29-4-mobile-and-desktop-changes-in-rust-v0-159-0|4
-  Mobile and Desktop changes in rust-v0.159.0]]'
-- '[[Changes/Codex CLI/2026-09-29-suppressed-console-windows-flashing-on-windows-when-codex-launches-background-pr|Suppressed
-  console windows flashing on Windows when Codex launches background…]]'
+- '[[Changes/ChatGPT/2026-09-29-pages-follow-space-s-availability-and-sharing-settings-sharing-a-page-does-not-g|Pages
+  follow Space’s availability and sharing settings]]'
+- '[[Changes/ChatGPT/2026-09-29-you-can-use-your-chatgpt-account-to-sign-in-to-participating-products-without-cr|Sign
+  in to other products with ChatGPT]]'
+- '[[Changes/Claude Code/2026-09-29-changed-memory-so-that-auto-memory-can-no-longer-be-turned-on-from-a-background|Changed
+  /memory so that Auto-memory can no longer be turned on from a background…]]'
 source_release: '[[Releases/Windsurf/windsurf-2026-09-29-v3-10-48-d772a863|windsurf-2026-09-29-v3-10-48-d772a863]]'
 source_type: windsurf_changelog
-theme: mobile-desktop
+theme: memory
 title: Devin Desktop
 type: change
 ---
@@ -77,7 +77,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # Devin Desktop
 
-**Windsurf** · 2026-09-29 · [[Themes/mobile-desktop|Mobile and Desktop]] · Launch · [Official source](https://docs.devin.ai/desktop/changelog#v3-10-48) · from [[Releases/Windsurf/windsurf-2026-09-29-v3-10-48-d772a863|v3.10.48]]
+**Windsurf** · 2026-09-29 · [[Themes/memory|Memory and Personalization]] · Launch · [Official source](https://docs.devin.ai/desktop/changelog#v3-10-48) · from [[Releases/Windsurf/windsurf-2026-09-29-v3-10-48-d772a863|v3.10.48]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -102,16 +104,16 @@ type: change
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Mobile and Desktop
+## Nearby in Memory and Personalization
 
-- Earlier: 2026-09-29 · Codex CLI · [[Changes/Codex CLI/2026-09-29-suppressed-console-windows-flashing-on-windows-when-codex-launches-background-pr|Suppressed console windows flashing on Windows when Codex launches background…]]
-- Later: 2026-09-30 · Google Antigravity · [[Changes/Google Antigravity/2026-09-30-on-windows-and-linux-a-left-click-on-the-tray-icon-now-reopens-or-focuses-the-an|On Windows and Linux, a left-click on the tray icon now reopens or focuses…]]
+- Earlier: 2026-09-29 · Claude Code · [[Changes/Claude Code/2026-09-29-changed-memory-so-that-auto-memory-can-no-longer-be-turned-on-from-a-background|Changed /memory so that Auto-memory can no longer be turned on from a background…]]
+- Later: 2026-09-30 · Devin · [[Changes/Devin/2026-09-30-context-tab|Context Tab]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-20 · ChatGPT · [[Changes/ChatGPT/2023-07-20-we-re-starting-to-roll-out-custom-instructions-giving-you-more-control-over-chat-37833c|Custom instructions are rolling out in beta]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

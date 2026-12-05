@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 9280131f88c9a962e1b089676c5f3549f4d058d82a4a7b0897c129f532bd0275
+machine_hash: 9d9056d75631606c13f81e780a5c0d48178d26fc450b987677ac97922f73c681
 product: cline
 product_name: Cline
 record:
@@ -44,8 +44,8 @@ record:
   title: Cline's logo and icons have been refreshed throughout the extension, including…
   type: change
 related_changes:
-- '[[Changes/ChatGPT/2026-09-17-chatgpt-is-now-available-in-microsoft-word-you-can-draft-from-notes-summarize-a-4c7506|ChatGPT
-  for Word]]'
+- '[[Changes/Claude Code/2026-09-17-added-a-send-now-key-ctrl-enter-or-ctrl-x-ctrl-s-that-interrupts-the-current-tur|Added
+  a send-now key (ctrl+enter, or ctrl+x ctrl+s) that interrupts the current turn…]]'
 - '[[Changes/Claude Code/2026-09-17-improved-the-artifact-tool-s-publish-and-read-results-they-now-say-who-can-open|Improved
   the Artifact tool''s publish and read results]]'
 - '[[Changes/Claude Code/2026-09-17-2-interface-experience-changes-in-v2-1-274|2 Interface
@@ -61,6 +61,8 @@ type: change
 # Cline's logo and icons have been refreshed throughout the extension, including…
 
 **Cline** · 2026-09-17 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://github.com/cline/cline/releases/tag/v4.1.19) · from [[Releases/Cline/cline-2026-09-17-v4-1-19-github-390521944-270e9514|v4.1.19]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -93,7 +95,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

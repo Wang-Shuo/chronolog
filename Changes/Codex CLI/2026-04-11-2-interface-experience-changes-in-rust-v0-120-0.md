@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 6d6b20fbaa06e051d07495ec0946d3d055a67b70c3ec627a890daa7d3a281e42
+machine_hash: 9cde439755e0bc86a5524863585567a4a3d33e3246ed623830c515ed9441ea1d
 product: codex-cli
 product_name: Codex CLI
 record:
@@ -42,12 +42,12 @@ record:
   title: 2 Interface Experience changes in rust-v0.120.0
   type: change
 related_changes:
-- '[[Changes/Codex CLI/2026-04-10-10-interface-experience-changes-in-rust-v0-119-0|10
-  Interface Experience changes in rust-v0.119.0]]'
 - '[[Changes/GitHub Copilot CLI/2026-04-10-slash-command-picker-shows-full-skill-descriptions-and-a-refined-scrollbar|Slash
   command picker shows full skill descriptions and a refined scrollbar]]'
 - '[[Changes/Raycast/2026-04-10-raycast-notes-added-show-notes-toggle-in-menu-bar-and-escape-key-loses-focus-set|Raycast
   Notes: Added “Show Notes Toggle in Menu Bar” and “Escape Key Loses Focus” settings]]'
+- '[[Changes/Raycast/2026-04-10-what-s-new-added-a-setting-to-the-changelog-command-to-disable-what-s-new-items|What’s
+  New : Added a setting to the Changelog command to disable “What’s new?” items…]]'
 source_release: '[[Releases/Codex CLI/codex-cli-2026-04-11-rust-v0-120-0-github-307789275-437473b9|codex-cli-2026-04-11-rust-v0-120-0-github-307789275-437473b9]]'
 source_type: github_releases
 theme: interface-experience
@@ -59,6 +59,8 @@ type: change
 # 2 Interface Experience changes in rust-v0.120.0
 
 **Codex CLI** · 2026-04-11 · [[Themes/interface-experience|Interface Experience]] · Digest · [Official source](https://github.com/openai/codex/releases/tag/rust-v0.120.0) · from [[Releases/Codex CLI/codex-cli-2026-04-11-rust-v0-120-0-github-307789275-437473b9|0.120.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,14 +88,14 @@ Source: https://github.com/openai/codex/releases/tag/rust-v0.120.0
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Interface Experience
 
-- Earlier: 2026-04-10 · Raycast · [[Changes/Raycast/2026-04-10-raycast-notes-added-show-notes-toggle-in-menu-bar-and-escape-key-loses-focus-set|Raycast Notes: Added “Show Notes Toggle in Menu Bar” and “Escape Key Loses Focus” settings]]
+- Earlier: 2026-04-10 · Raycast · [[Changes/Raycast/2026-04-10-what-s-new-added-a-setting-to-the-changelog-command-to-disable-what-s-new-items|What’s New : Added a setting to the Changelog command to disable “What’s new?” items…]]
 - Later: 2026-04-13 · Claude Code · [[Changes/Claude Code/2026-04-13-improved-network-error-messages-connection-errors-now-show-a-retry-message-immed|Improved network error messages]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

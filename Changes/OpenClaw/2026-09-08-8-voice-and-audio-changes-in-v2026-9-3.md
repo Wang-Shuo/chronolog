@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: b97ebf8d1ca87dc6382e5b86b69a78c643fa7f8da62c9b34162077670cf4781b
+machine_hash: 7f97ba521fad6a3d882fdac47c3c95a11f2ed3b184a91a4b700d47a82a19a873
 product: openclaw
 product_name: OpenClaw
 record:
@@ -72,8 +72,8 @@ record:
   title: 8 Voice and Audio changes in v2026.9.3
   type: change
 related_changes:
-- '[[Changes/HeyGen/2026-09-04-avatar-retirement-and-replacement|Avatar retirement
-  and replacement]]'
+- '[[Changes/Wispr Flow/2026-09-04-import-your-otter-transcripts-to-notetaker-desktop|Import
+  Your Otter Transcripts to Notetaker (Desktop)]]'
 - '[[Changes/OpenClaw/2026-09-05-17-voice-and-audio-changes-in-v2026-9-2|17 Voice
   and Audio changes in v2026.9.2]]'
 - '[[Changes/ElevenLabs/2026-09-07-workspaces|Workspaces]]'
@@ -88,6 +88,8 @@ type: change
 # 8 Voice and Audio changes in v2026.9.3
 
 **OpenClaw** · 2026-09-08 · [[Themes/voice|Voice and Audio]] · Digest · [Official source](https://docs.openclaw.ai/releases/2026.9.3) · from [[Releases/OpenClaw/openclaw-2026-09-08-v2026-9-3-dfcfef48|v2026.9.3]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -148,7 +150,7 @@ Source: https://docs.openclaw.ai/releases/2026.9.3
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

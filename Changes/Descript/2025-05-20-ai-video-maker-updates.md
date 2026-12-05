@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: ef24f0bb08fc15dbe4b4beaa4af53255528044d537f3a0a5860280687dd9cf47
+machine_hash: c7989240d0be0736227a6cee4ab25d960ac1b49b4e8486b0c9bce534e9cb0835
 product: descript
 product_name: Descript
 record:
@@ -70,6 +70,8 @@ type: change
 # AI video maker updates
 
 **Descript** · 2025-05-20 · [[Themes/multimodal|Multimodal Input]] · Launch · [Official source](https://feedback.descript.com/changelog/release-version-115) · from [[Releases/Descript/descript-2025-05-20-682cac4b8d31e9e45a3c1a02-872bcfa7|Release Version 115]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,10 +89,10 @@ type: change
 <!-- chronolog:begin region="context" -->
 ## Also in this release
 
-- [[Changes/Descript/2025-05-20-drive-invite-links|Drive invite links]] · Collaboration
 - [[Changes/Descript/2025-05-20-new-in-labs-a-new-timeline-experience|New in Labs—a new Timeline experience]] · Interface Experience
 - [[Changes/Descript/2025-05-20-avatar-update|Avatar update]] · Video Generation
 - [[Changes/Descript/2025-05-20-improved-image-generation|Improved image generation]] · Image Generation
+- [[Changes/Descript/2025-05-20-drive-invite-links|Drive invite links]] · Other changes
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
@@ -103,7 +105,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

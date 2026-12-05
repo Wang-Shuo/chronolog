@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: change
-machine_hash: 69e5ca3cd99976c145fe04d89284926f35b802691b60394cefeafd0d4c88ae85
+machine_hash: 468b5dd0a99ff6cb8ca82dbfa511fa8408884f3256e202428b18fd7c6b1f45a9
 product: kimi-code
 product_name: Kimi Code
 record:
@@ -62,6 +62,8 @@ type: change
 # Count the turn that starts an autonomous goal toward its turn budget
 
 **Kimi Code** · 2026-07-08 · [[Themes/agent-mode|Agent Mode]] · [Official source](https://github.com/MoonshotAI/kimi-code/blob/main/docs/en/release-notes/changelog.md) · from [[Releases/Kimi Code/kimi-code-2026-07-08-0-23-2-9a81d837|Kimi Code 0.23.2 (2026-07-08)]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -90,7 +92,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

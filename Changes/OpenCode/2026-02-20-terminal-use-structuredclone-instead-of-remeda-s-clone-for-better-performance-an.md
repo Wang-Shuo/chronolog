@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 7c9581b295c2caf2deba8d1843ef402d0d283dee7d13bddacc1094e2f6037135
+machine_hash: 584716ff8c17c876787406588e4d16390db42923a25a913f9943829ac5b581dc
 product: opencode
 product_name: OpenCode
 record:
@@ -71,6 +71,8 @@ type: change
 # Terminal Use structuredClone instead of remeda's clone for better performance…
 
 **OpenCode** · 2026-02-20 · [[Themes/developer-workflow|Developer Workflow]] · [Official source](https://opencode.ai/changelog/v1.2.10) · from [[Releases/OpenCode/opencode-2026-02-20-v1-2-10-a71ccd57|v1.2.10 + 1]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,7 +88,7 @@ type: change
 - [[Changes/OpenCode/2026-02-20-2-mobile-and-desktop-changes-in-v1-2-10-1|2 Mobile and Desktop changes in v1.2.10 + 1]] · Mobile and Desktop
 - [[Changes/OpenCode/2026-02-20-sdk-build-sdk-to-dist-instead-of-dist-src|SDK Build SDK to dist/ instead of dist/src]] · Apps and Integrations
 - [[Changes/OpenCode/2026-02-20-core-remove-unnecessary-deep-clones-from-session-loop-and-llm-stream|Core Remove unnecessary deep clones from session loop and LLM stream]] · Model Support
-- [[Changes/OpenCode/2026-02-20-core-remove-user-agent-header-assertion-from-llm-test-to-fix-failing-test|Core Remove User-Agent header assertion from LLM test to fix failing test]] · Agent Mode
+- [[Changes/OpenCode/2026-02-20-core-remove-user-agent-header-assertion-from-llm-test-to-fix-failing-test|Core Remove User-Agent header assertion from LLM test to fix failing test]] · Reliability and Performance
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
@@ -99,7 +101,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
+- Earliest classified record in the tracked set (unreviewed): 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

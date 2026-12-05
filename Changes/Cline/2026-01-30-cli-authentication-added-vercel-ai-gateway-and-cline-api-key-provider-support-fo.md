@@ -19,7 +19,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: d3b821e455759b3ce4bf7961f14b1f2549c81e69044f15321bb204e564aa8036
+machine_hash: 37233e2ea5fddbe872aad55ae4f1b51ca8903bb533913616ae3dea7d55ba31b5
 product: cline
 product_name: Cline
 record:
@@ -74,6 +74,8 @@ type: change
 # __CLI authentication:__ Added Vercel AI Gateway and Cline API key provider support…
 
 **Cline** · 2026-01-30 · [[Themes/account-access|Account and Access]] · [Official source](https://github.com/cline/cline/releases/tag/v3.56.0) · from [[Releases/Cline/cline-2026-01-30-v3-56-0-github-281356951-bdf900e3|v3.56.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -101,7 +103,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

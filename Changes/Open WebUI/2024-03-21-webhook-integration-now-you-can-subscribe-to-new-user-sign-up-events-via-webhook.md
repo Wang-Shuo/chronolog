@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 41ee027f897e99ba3a39812a0823cca6e4680e1447ee044bee5f623bcd6af22b
+machine_hash: c6286a0d0e4da8d3695356cf456be4a38246372384ccc7b55ae93f11f7fea921
 product: open-webui
 product_name: Open WebUI
 record:
@@ -66,6 +66,8 @@ type: change
 # **🔗 Webhook Integration**: Now you can subscribe to new user sign-up events via webhook
 
 **Open WebUI** · 2024-03-21 · [[Themes/apps-integrations|Apps and Integrations]] · [Official source](https://github.com/open-webui/open-webui/releases/tag/v0.1.114) · from [[Releases/Open WebUI/open-webui-2024-03-21-v0-1-114-github-147633042-eb171b18|v0.1.114]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -93,7 +95,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

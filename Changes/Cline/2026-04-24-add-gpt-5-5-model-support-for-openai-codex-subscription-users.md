@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 6819647b0774ecd4f9e90dedfde71ec1916c912515260ed2ec59148d9f51be23
+machine_hash: 588c8abd17a39fa46e0808d779badef0dd51fc5a2ec053da81a38035695517b7
 product: cline
 product_name: Cline
 record:
@@ -72,6 +72,8 @@ type: change
 # Add GPT-5.5 model support for OpenAI Codex subscription users
 
 **Cline** · 2026-04-24 · [[Themes/model-support|Model Support]] · [Official source](https://github.com/cline/cline/releases/tag/v3.81.0) · from [[Releases/Cline/cline-2026-04-24-v3-81-0-github-313292081-20889ce3|v3.81.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -99,7 +101,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

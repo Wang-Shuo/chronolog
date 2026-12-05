@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: cbc9ebebf192ee9dcd3587c2b91efaa51950af090ee2da2c4fd2fb4bcd3c3d80
+machine_hash: 969ebc0aa79687dc220967894cdce52627596ccf60b65045189cb9f178f30db0
 product: claude-code
 product_name: Claude Code
 record:
@@ -46,8 +46,8 @@ record:
   title: 2 Context Window changes in v2.1.283
   type: change
 related_changes:
-- '[[Changes/Microsoft 365 Copilot/2026-09-23-new-copilot-notebooks-design-in-the-microsoft-365-copilot-app-web-microsoft-365|New
-  Copilot Notebooks design in the Microsoft 365 Copilot App…]]'
+- '[[Changes/Microsoft 365 Copilot/2026-09-23-delegate-complex-work-with-copilot-cowork-android-windows-ios-mac-web-microsoft|Delegate
+  complex work with Copilot Cowork Android, Windows, iOS, Mac…]]'
 - '[[Changes/OpenClaw/2026-09-23-25-context-window-changes-in-v2026-9-6|25 Context
   Window changes in v2026.9.6]]'
 - '[[Changes/Cline/2026-09-24-long-replies-on-local-models-llama-cpp-ollama-lm-studio-that-hit-the-output-toke|Long
@@ -63,6 +63,8 @@ type: change
 # 2 Context Window changes in v2.1.283
 
 **Claude Code** · 2026-09-25 · [[Themes/context-window|Context Window]] · Digest · [Official source](https://github.com/anthropics/claude-code/releases/tag/v2.1.283) · from [[Releases/Claude Code/claude-code-2026-09-25-v2-1-283-github-396845205-9a5a07f8|v2.1.283]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -101,7 +103,7 @@ Source: https://github.com/anthropics/claude-code/releases/tag/v2.1.283
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

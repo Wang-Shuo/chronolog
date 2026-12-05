@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: change
-machine_hash: 010ab4bef6b50d8d5bbd8a37df0a20b06e674fb97ca624a7b6d5ab7716a3a9c8
+machine_hash: c838159acd7db139b9336f077e7a3f1f6411f45ccb26d04f711a89fbdf05c905
 product: v0
 product_name: v0
 record:
@@ -68,6 +68,8 @@ type: change
 # Added image generation capability to the Plan agent
 
 **v0** · 2026-03-16 · [[Themes/image-generation|Image Generation]] · [Official source](https://v0.app/changelog#2026-03-16) · from [[Releases/v0/v0-2026-03-16-2026-03-16-c52d3abb|Bug fixes and improvements for Mar 16th]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -96,7 +98,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-06-26 · Descript · [[Changes/Descript/2023-06-26-text-to-image-generation|Text-to-image generation]]
+- Earliest classified record in the tracked set (unreviewed): 2023-06-26 · Descript · [[Changes/Descript/2023-06-26-text-to-image-generation|Text-to-image generation]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

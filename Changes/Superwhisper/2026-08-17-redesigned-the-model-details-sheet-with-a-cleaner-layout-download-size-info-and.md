@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: af8025f9906461a7379b99f1be68be8bd3a4f5d2412331367d1364bf2884ee0e
+machine_hash: 00adbe172d928adaa86e63e89732d494a504351af84b9477568474dba73dc0e1
 product: superwhisper
 product_name: Superwhisper
 record:
@@ -62,6 +62,8 @@ type: change
 # Redesigned the model details sheet with a cleaner layout, download size info…
 
 **Superwhisper** · 2026-08-17 · [[Themes/model-support|Model Support]] · [Official source](https://superwhisper.com/changelog?platform=macos) · from [[Releases/Superwhisper/superwhisper-2026-08-17-macos-2-17-3-fc89b2ee|Superwhisper macOS 2.17.3]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,7 +88,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

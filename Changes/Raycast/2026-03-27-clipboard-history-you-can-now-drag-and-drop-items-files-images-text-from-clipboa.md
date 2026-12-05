@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: d2c02a12ed62b982f227e2fa80dd93db868ab7776fc8af3068258383386701c4
+machine_hash: e500f92c3dedbc97d5dbb04765d712d4a0463d57e8fc6a4346bc3c81df1d6363
 product: raycast
 product_name: Raycast
 record:
@@ -60,6 +60,8 @@ type: change
 # Clipboard History: You can now drag and drop items (files, images, text)…
 
 **Raycast** · 2026-03-27 · [[Themes/apps-integrations|Apps and Integrations]] · [Official source](https://www.raycast.com/changelog/windows/0-51) · from [[Releases/Raycast/raycast-2026-03-27-windows-0-51-f0c735b0|Raycast windows 0.51]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -72,7 +74,7 @@ type: change
 ## Also in this release
 
 - [[Changes/Raycast/2026-03-27-translator-use-selected-text-as-source-setting-when-enabled-triggering-the-trans|Translator: "Use Selected Text as Source" setting]] · Interface Experience
-- [[Changes/Raycast/2026-03-27-keep-your-workspace-tidy-with-custom-window-management-commands-to-resize-and-po|Keep your workspace tidy with custom window management commands to resize…]] · Developer Workflow
+- [[Changes/Raycast/2026-03-27-keep-your-workspace-tidy-with-custom-window-management-commands-to-resize-and-po|Keep your workspace tidy with custom window management commands to resize…]] · Interface Experience
 - [[Changes/Raycast/2026-03-27-translator-create-custom-commands-with-predefined-language-pairs-so-you-can-quic|Translator: Create custom commands with predefined language pairs, so you can…]] · Other changes
 <!-- chronolog:end -->
 
@@ -86,7 +88,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

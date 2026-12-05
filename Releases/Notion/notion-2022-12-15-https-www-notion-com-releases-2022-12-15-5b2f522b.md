@@ -2,8 +2,8 @@
 changes_count: 5
 date: '2022-12-15'
 description: 'Notion release Notion 2.19, now with subtasks & dependencies on 2022-12-15:
-  5 tracked changes across Editor Experience, Mobile and Desktop, Other changes'
-machine_hash: 0c24f41fea1235796a864e06559df458a9bb56b370788aef0f0b80cebd62a115
+  5 tracked changes across Editor Experience, Reliability and Performance, Other…'
+machine_hash: e552ea15564fd98fee7998a5d22d1926a1b931a943bb6507753bec16ae3cd1e9
 product: notion
 product_name: Notion
 record:
@@ -44,9 +44,9 @@ Tracked 5 cards from 34 candidate lines; 6 lines pending review.
 
 ## Change Cards
 <!-- chronolog:begin region="cards" -->
-- [[Changes/Notion/2022-12-15-tabs-in-your-desktop-app|Tabs in your desktop app]] · Mobile and Desktop · Launch
+- [[Changes/Notion/2022-12-15-tabs-in-your-desktop-app|Tabs in your desktop app]] · Editor Experience · Launch
 - [[Changes/Notion/2022-12-15-easier-edits-for-databases-in-list-view|Easier edits for databases in List view]] · Editor Experience · Launch
 - [[Changes/Notion/2022-12-15-dependencies|Dependencies]] · Editor Experience · Launch
-- [[Changes/Notion/2022-12-15-always-open-links-in-your-desktop-app|Always open links in your desktop app]] · Mobile and Desktop · Launch
+- [[Changes/Notion/2022-12-15-always-open-links-in-your-desktop-app|Always open links in your desktop app]] · Reliability and Performance · Launch
 - [[Changes/Notion/2022-12-15-google-sso-google-scim-gusto-scim-are-now-supported|Google SSO, Google SCIM & Gusto SCIM are now supported]] · Other changes
 <!-- chronolog:end -->

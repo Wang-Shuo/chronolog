@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 37ecba44456a1cacfd44d2c76d89a2ef64a678af1d4ac4cfc62eab413768dd4e
+machine_hash: 715678bb82279bc003f596de61d2188d8ddc87a5852d9b2876650efd7bad5c80
 product: gemini-cli
 product_name: Gemini CLI
 record:
@@ -60,6 +60,8 @@ type: change
 # feat(oauth): Make oauth client a singleton to survive cache failures
 
 **Gemini CLI** · 2025-08-18 · [[Themes/account-access|Account and Access]] · [Official source](https://github.com/google-gemini/gemini-cli/releases/tag/v0.1.22) · from [[Releases/Gemini CLI/gemini-cli-2025-08-18-v0-1-22-github-240728052-5b8812ab|Release v0.1.22]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -91,7 +93,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

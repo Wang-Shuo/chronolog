@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: cdb704718ecfa0edea12e6afd42a657909c0e65323083465331bdc6921de0a0a
+machine_hash: 43b6bb01144c94c3dc08346cb1d96f93b4f021b7848a585adbccfce30899fe44
 product: krea
 product_name: Krea
 record:
@@ -61,6 +61,8 @@ type: change
 # Introducing Seedance Effects
 
 **Krea** · 2026-04-16 · [[Themes/search-browsing|Search and Browsing]] · Launch · [Official source](https://www.krea.ai/docs/changelog) · from [[Releases/Krea/krea-2026-04-16-2026-04-16-introducing-seedance-effects-879c9b73|Introducing Seedance Effects]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -83,7 +85,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-05-28 · Descript · [[Changes/Descript/2020-05-28-added-ability-to-batch-delete-ignore-search-results|Added ability to batch delete/ignore search results]]
+- Earliest classified record in the tracked set (unreviewed): 2020-05-28 · Descript · [[Changes/Descript/2020-05-28-added-ability-to-batch-delete-ignore-search-results|Added ability to batch delete/ignore search results]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

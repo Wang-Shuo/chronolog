@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: change
-machine_hash: b2c4decfeade49f5efb4a14b12ab1cc758f89c76bd406db2691ea2b02b2b1849
+machine_hash: d871a8e7162ad461e324686152a24ae330033f968775082791544169530c475d
 product: notion
 product_name: Notion
 record:
@@ -75,6 +75,8 @@ type: change
 # First, they’re completely autonomous (no manual prompting)
 
 **Notion** · 2026-02-24 · [[Themes/automation-scheduling|Automation and Scheduling]] · [Official source](https://www.notion.com/releases/2026-02-24) · from [[Releases/Notion/notion-2026-02-24-https-www-notion-com-releases-2026-02-24-44f3629d|Notion 3.3: Custom Agents]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -109,7 +111,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-change-gain-with-volume-automation|Change gain, with volume automation]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-change-gain-with-volume-automation|Change gain, with volume automation]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

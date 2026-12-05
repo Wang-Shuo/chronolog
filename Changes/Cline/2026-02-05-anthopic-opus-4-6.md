@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 4d208018ff8ff4fdf379fd7016bc2cf820e84559bb2e13ea9ba5286b617febe8
+machine_hash: f91b0920dd8cbb0b38930cf74d59d808b050c1d59381788b0b37f8fa4c1122b1
 product: cline
 product_name: Cline
 record:
@@ -56,6 +56,8 @@ type: change
 # Anthopic Opus 4.6
 
 **Cline** · 2026-02-05 · [[Themes/model-support|Model Support]] · [Official source](https://github.com/cline/cline/releases/tag/v3.57.0) · from [[Releases/Cline/cline-2026-02-05-v3-57-0-github-283519671-3f414ec4|v3.57.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -81,7 +83,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

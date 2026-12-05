@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 6694dc579d966803643511e5e26eb3696be21ab12bc17f635e565e31eab4717e
+machine_hash: babca6bc9824f7e509416d8ad1d51261cabb2975f8a98bd4e77a6e3839bbee88
 product: aider
 product_name: Aider
 record:
@@ -59,6 +59,8 @@ type: change
 # New `--chat-language` switch to set the spoken language
 
 **Aider** · 2024-09-09 · [[Themes/voice|Voice and Audio]] · [Official source](https://github.com/Aider-AI/aider/releases/tag/v0.56.0) · from [[Releases/Aider/aider-2024-09-09-v0-56-0-github-174219074-6eb861eb|Aider v0.56.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -85,7 +87,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

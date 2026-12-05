@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 36f6bbdb83ab9df9799ae702d488016a8d403c8af1c4f00bee32a09b696b69a9
+machine_hash: 5646c4a2ca131a45e7eb1837526a1c334e3829f2bf57b0d08873c06d94a5860d
 product: opencode
 product_name: OpenCode
 record:
@@ -52,10 +52,10 @@ record:
   title: 7 Interface Experience changes in v1.1.37
   type: change
 related_changes:
-- '[[Changes/Gemini CLI/2026-01-28-remove-missing-sidebar-item-by-chrstnb-in-https-github-com-google-gemini-gemini|Remove
-  missing sidebar item]]'
 - '[[Changes/LM Studio/2026-01-28-7-interface-experience-changes-in-lm-studio-0-4-0|7
   Interface Experience changes in LM Studio 0.4.0]]'
+- "[[Changes/LM Studio/2026-01-28-introducing-developer-mode-a-simplification-of-the-previous-developer-power-user|Introducing
+  \U0001F527 Developer Mode]]"
 - '[[Changes/OpenCode/2026-01-28-desktop-enable-ctrl-n-and-ctrl-p-for-popover-navigation-in-desktop-app|Desktop
   Enable ctrl+n and ctrl+p for popover navigation in desktop app]]'
 source_release: '[[Releases/OpenCode/opencode-2026-01-28-v1-1-37-997d5baa|opencode-2026-01-28-v1-1-37-997d5baa]]'
@@ -69,6 +69,8 @@ type: change
 # 7 Interface Experience changes in v1.1.37
 
 **OpenCode** · 2026-01-28 · [[Themes/interface-experience|Interface Experience]] · Digest · [Official source](https://opencode.ai/changelog/v1.1.37) · from [[Releases/OpenCode/opencode-2026-01-28-v1-1-37-997d5baa|v1.1.37]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -118,7 +120,7 @@ Source: https://opencode.ai/changelog/v1.1.37
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

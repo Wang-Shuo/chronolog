@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 30957cff48c4843f63642007aca7b9b63ec6fdba19e99404a11dea15d3145854
+machine_hash: bb79a7b79bd9729c1ccfbc43fd8ea35b735b84648e5d67e59da400700c5cf358
 product: superwhisper
 product_name: Superwhisper
 record:
@@ -70,6 +70,8 @@ type: change
 # Dependency updates, including some model runtime performance improvements
 
 **Superwhisper** · 2026-01-09 · [[Themes/reliability-performance|Reliability and Performance]] · [Official source](https://superwhisper.com/changelog?platform=windows) · from [[Releases/Superwhisper/superwhisper-2026-01-09-windows-1-0-10-d2fdb891|Superwhisper Windows 1.0.10]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -92,7 +94,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

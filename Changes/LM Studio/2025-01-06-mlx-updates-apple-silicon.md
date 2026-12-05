@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: a70895ca55987605f9f0348922ee7184eedfd3e69d7dd246a9cb2722989cc001
+machine_hash: 32aab9f38eb69f193b5e6bc9119aae4146ff345b6481ddbd1b616a55e7e3d35c
 product: lm-studio
 product_name: LM Studio
 record:
@@ -65,6 +65,8 @@ type: change
 # MLX updates (Apple Silicon)
 
 **LM Studio** · 2025-01-06 · [[Themes/reliability-performance|Reliability and Performance]] · Launch · [Official source](https://lmstudio.ai/changelog/lmstudio/lmstudio-v0.3.6) · from [[Releases/LM Studio/lm-studio-2025-01-06-0-3-6-d7e261dd|LM Studio 0.3.6]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -99,7 +101,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 061b6db221a0195f17e6ff209b2f3df3d0cb0d4b1910aeaa29c0e50628f021fe
+machine_hash: d24334eeb14eaa46f934ba03cece1e2a352c3edf2dc304778499978feb38c929
 product: claude-code
 product_name: Claude Code
 record:
@@ -48,12 +48,12 @@ record:
   title: 3 Agent Mode changes in v2.1.314
   type: change
 related_changes:
-- "[[Changes/Open WebUI/2026-10-29-photos-for-sub-agents-models-can-now-hand-a-photo-attached-in-the-chat-to-a-sub|\U0001F916
-  Photos for sub-agents. Models can now hand a photo attached in the chat…]]"
 - '[[Changes/OpenClaw/2026-10-29-2-agent-mode-changes-in-v2026-10-9|2 Agent Mode changes
   in v2026.10.9]]'
 - '[[Changes/OpenCode/2026-10-29-core-add-opt-in-scheduled-prompts-through-schedule-agent-tools-and-experimental|Core
   Add opt-in scheduled prompts through /schedule , agent tools…]]'
+- '[[Changes/OpenCode/2026-10-29-keep-working-toward-a-goal|Keep Working Toward a
+  Goal]]'
 source_release: '[[Releases/Claude Code/claude-code-2026-10-30-v2-1-314-github-428518421-b7ac83d7|claude-code-2026-10-30-v2-1-314-github-428518421-b7ac83d7]]'
 source_type: github_releases
 theme: agent-mode
@@ -65,6 +65,8 @@ type: change
 # 3 Agent Mode changes in v2.1.314
 
 **Claude Code** · 2026-10-30 · [[Themes/agent-mode|Agent Mode]] · Digest · [Official source](https://github.com/anthropics/claude-code/releases/tag/v2.1.314) · from [[Releases/Claude Code/claude-code-2026-10-30-v2-1-314-github-428518421-b7ac83d7|v2.1.314]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -97,14 +99,14 @@ Source: https://github.com/anthropics/claude-code/releases/tag/v2.1.314
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Agent Mode
 
-- Earlier: 2026-10-29 · OpenCode · [[Changes/OpenCode/2026-10-29-core-add-opt-in-scheduled-prompts-through-schedule-agent-tools-and-experimental|Core Add opt-in scheduled prompts through /schedule , agent tools…]]
+- Earlier: 2026-10-29 · OpenCode · [[Changes/OpenCode/2026-10-29-keep-working-toward-a-goal|Keep Working Toward a Goal]]
 - Later: 2026-10-30 · Kimi Code · [[Changes/Kimi Code/2026-10-30-a-single-file-read-by-the-agent-now-returns-at-most-100-000-characters-or-about|A single file read by the agent now returns at most 100,000 characters or about…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

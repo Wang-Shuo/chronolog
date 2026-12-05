@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 81ac5451933c0bf2fccd4267af7200bb24958d58de6272f103831352838df733
+machine_hash: 5de957d29af28bfe3bad2d735fdc5a12087493a47d9143c51f90e3f61410944f
 product: opencode
 product_name: OpenCode
 record:
@@ -61,6 +61,8 @@ type: change
 # 2 Interface Experience changes in v1.18.1 + 1
 
 **OpenCode** · 2026-07-14 · [[Themes/interface-experience|Interface Experience]] · Digest · [Official source](https://opencode.ai/changelog/v1.18.1) · from [[Releases/OpenCode/opencode-2026-07-14-v1-18-1-d4b11435|v1.18.1 + 1]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -93,7 +95,7 @@ Source: https://opencode.ai/changelog/v1.18.1
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

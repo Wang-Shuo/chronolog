@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 6b5c62ab4c257d5f32d4f76e30e6d31be702af2337eacb183c2309008c91a277
+machine_hash: 75499d17b04beea2369dd9a21c6a6efe0f45080e05a38ed5471de2e64e5b4777
 product: superwhisper
 product_name: Superwhisper
 record:
@@ -56,6 +56,8 @@ type: change
 # Main menu for app now matches app menu
 
 **Superwhisper** · 2025-10-24 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://superwhisper.com/changelog?platform=macos) · from [[Releases/Superwhisper/superwhisper-2025-10-24-macos-2-6-3-244be193|Superwhisper macOS 2.6.3]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -82,7 +84,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

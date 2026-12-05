@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 4b4a8799c50046163357e36ac5654c29a2b77c02b1986b3d02880179a971dedc
+machine_hash: d21ba0f846ef96a24b3bd861e43ed2aa4d4feca2bd763a7771ebad4e5dc9951b
 product: descript
 product_name: Descript
 record:
@@ -78,6 +78,8 @@ type: change
 # Word gap improvements
 
 **Descript** · 2023-09-18 · [[Themes/multimodal|Multimodal Input]] · Launch · [Official source](https://feedback.descript.com/changelog/release-version-73) · from [[Releases/Descript/descript-2023-09-18-65088b3d73cf3a09c09b31e6-b20a11ca|Release Version 73]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -93,7 +95,7 @@ type: change
 
 - [[Changes/Descript/2023-09-18-add-layers-to-a-selection-with-the-new-button|Add layers to a selection with the new “+” button]] · Multimodal Input
 - [[Changes/Descript/2023-09-18-other-tweaks-fixes|Other tweaks & fixes]] · Editor Experience
-- [[Changes/Descript/2023-09-18-new-add-layer-panel|New add layer panel]] · Mobile and Desktop
+- [[Changes/Descript/2023-09-18-new-add-layer-panel|New add layer panel]] · Files and Data
 - [[Changes/Descript/2023-09-18-4k-video-recording-in-squadcast-beta|4K video recording in SquadCast (beta)]] · Multimodal Input
 <!-- chronolog:end -->
 
@@ -107,7 +109,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: c0d95f90e099aa1d222ede4e88f96433813ff165aeceb2869b5f5d4c973357e8
+machine_hash: 86122d3f3dc22b514265bf6bce38af924ffa7caf80f5b9b5cdddd82deab53c35
 product: descript
 product_name: Descript
 record:
@@ -72,6 +72,8 @@ type: change
 # ** Repair audio drift:** [Added a new file repair…
 
 **Descript** · 2023-09-28 · [[Themes/voice|Voice and Audio]] · [Official source](https://feedback.descript.com/changelog/patch-release-7314) · from [[Releases/Descript/descript-2023-09-28-6515c0ba31906009802f3baa-a9c54a57|Patch Release 73.1.4]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -96,7 +98,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

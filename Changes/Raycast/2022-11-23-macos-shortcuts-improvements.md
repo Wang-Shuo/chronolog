@@ -1,24 +1,24 @@
 ---
 card_id: raycast-2022-11-23-ed1c9b
 date: '2022-11-23'
-description: 'Raycast · 2022-11-23 · Mobile and Desktop: macOS Shortcuts are now more
-  deeply integrated inside Raycast! Their custom icons as well as their folder will
-  be…'
+description: 'Raycast · 2022-11-23 · Interface Experience: macOS Shortcuts are now
+  more deeply integrated inside Raycast! Their custom icons as well as their folder
+  will be…'
 diffusion:
-  first_in_tracked: '[[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command
-    + R to insert a speaker label (ctrl + R on Windows)]]'
+  first_in_tracked: '[[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed
+    Sidebar]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 1473
+  lag_days: 1319
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
-  theme: mobile-desktop
+  theme: interface-experience
   tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: c8cae357218c819ca2fd8af12a273423a48682a7d0b4e38a5c7804483931f7a8
+machine_hash: 30e0d4a7d53e4fb4cd7a99d19434c85d434a10a9cd75fcc8784a903a834e6009
 product: raycast
 product_name: Raycast
 record:
@@ -45,18 +45,20 @@ record:
   slug: macos-shortcuts-improvements
   source_release: raycast-2022-11-23-macos-v1-1-44-0-95c6743e
   source_type: raycast_changelog
-  theme: mobile-desktop
+  theme: interface-experience
+  theme_resolution: semantic-boundary-review-v1
   title: macOS Shortcuts Improvements
   type: change
 related_changes:
-- '[[Changes/Raycast/2022-07-19-a-fresh-look-and-feel|A fresh look and feel]]'
-- '[[Changes/Notion/2022-10-12-interact-with-text-in-images-on-ios|Interact with text
-  in images on iOS]]'
-- '[[Changes/Notion/2022-11-17-jump-to-your-recently-viewed-pages-on-mobile|Jump to
-  your recently viewed pages on mobile]]'
+- '[[Changes/Raycast/2022-11-09-root-search-application-names-should-be-correctly-localized-even-if-spotlight-in|Root
+  Search: Application names should be correctly localized even if Spotlight…]]'
+- '[[Changes/Raycast/2022-11-23-preferences-you-can-now-edit-the-alias-or-hotkey-of-next-previous-display-window|Preferences
+  : You can now edit the alias or hotkey of “Next/Previous Display” window…]]'
+- '[[Changes/Raycast/2022-11-23-export-settings-data-you-can-now-edit-and-view-the-export-password-in-the-comman|Export
+  Settings & Data]]'
 source_release: '[[Releases/Raycast/raycast-2022-11-23-macos-v1-1-44-0-95c6743e|raycast-2022-11-23-macos-v1-1-44-0-95c6743e]]'
 source_type: raycast_changelog
-theme: mobile-desktop
+theme: interface-experience
 title: macOS Shortcuts Improvements
 type: change
 ---
@@ -64,7 +66,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # macOS Shortcuts Improvements
 
-**Raycast** · 2022-11-23 · [[Themes/mobile-desktop|Mobile and Desktop]] · Launch · [Official source](https://www.raycast.com/changelog/macos-v1/1-44-0) · from [[Releases/Raycast/raycast-2022-11-23-macos-v1-1-44-0-95c6743e|Raycast macos-v1 1.44.0]]
+**Raycast** · 2022-11-23 · [[Themes/interface-experience|Interface Experience]] · Launch · [Official source](https://www.raycast.com/changelog/macos-v1/1-44-0) · from [[Releases/Raycast/raycast-2022-11-23-macos-v1-1-44-0-95c6743e|Raycast macos-v1 1.44.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -79,21 +83,21 @@ type: change
 ## Also in this release
 
 - [[Changes/Raycast/2022-11-23-preferences-you-can-now-edit-the-alias-or-hotkey-of-next-previous-display-window|Preferences : You can now edit the alias or hotkey of “Next/Previous Display” window…]] · Interface Experience
-- [[Changes/Raycast/2022-11-23-export-settings-data-you-can-now-edit-and-view-the-export-password-in-the-comman|Export Settings & Data]] · Editor Experience
+- [[Changes/Raycast/2022-11-23-export-settings-data-you-can-now-edit-and-view-the-export-password-in-the-comman|Export Settings & Data]] · Interface Experience
 - [[Changes/Raycast/2022-11-23-2-other-changes-in-raycast-macos-v1-1-44-0|2 other changes in Raycast macos-v1 1.44.0]] · Other changes
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Mobile and Desktop
+## Nearby in Interface Experience
 
-- Earlier: 2022-11-17 · Notion · [[Changes/Notion/2022-11-17-jump-to-your-recently-viewed-pages-on-mobile|Jump to your recently viewed pages on mobile]]
-- Later: 2022-12-15 · Notion · [[Changes/Notion/2022-12-15-tabs-in-your-desktop-app|Tabs in your desktop app]]
+- Earlier: 2022-11-09 · Raycast · [[Changes/Raycast/2022-11-09-root-search-application-names-should-be-correctly-localized-even-if-spotlight-in|Root Search: Application names should be correctly localized even if Spotlight…]]
+- Later: 2022-12-06 · Descript · [[Changes/Descript/2022-12-06-add-scenes-by-active-speaker-out-of-beta-use-this-feature-from-the-script-action|Add scenes by active speaker out of beta]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

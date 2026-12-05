@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 0965965bf40fbb399ec94fcce9fb5ed517f32a1c024be8d4115bbd2a11cda689
+machine_hash: 765f820b4ee2b2fcb5dd14cbcb963a46bbc201fb65ff5504c0b59b05eb3c44b2
 product: chatgpt
 product_name: ChatGPT
 record:
@@ -40,8 +40,8 @@ record:
   title: 'Turbo: optimized for speed (alpha)'
   type: change
 related_changes:
-- '[[Changes/ChatGPT/2022-12-15-general-performance-among-other-improvements-users-will-notice-that-chatgpt-is-n|General
-  performance: Among other improvements, users will notice that ChatGPT is now…]]'
+- '[[Changes/Notion/2022-12-15-always-open-links-in-your-desktop-app|Always open links
+  in your desktop app]]'
 - '[[Changes/Descript/2023-01-23-unmodified-quick-recordings-published-to-a-web-link-are-now-processed-and-ready|Unmodified
   quick recordings published to a web link are now processed and ready…]]'
 - '[[Changes/Descript/2023-02-06-drive-view-load-time-is-now-6x-faster-in-the-app-and-12x-faster-on-the-web|Drive
@@ -57,6 +57,8 @@ type: change
 # Turbo: optimized for speed (alpha)
 
 **ChatGPT** · 2023-02-09 · [[Themes/reliability-performance|Reliability and Performance]] · [Official source](https://help.openai.com/en/articles/6825453-chatgpt-release-notes#introducing-chatgpt-plus) · from [[Releases/ChatGPT/chatgpt-2023-02-09-introducing-chatgpt-plus-380a3524|Introducing ChatGPT Plus]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -82,7 +84,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

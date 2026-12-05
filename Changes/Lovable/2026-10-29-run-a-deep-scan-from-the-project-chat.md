@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: c6ac4a8866fa066f74b978ae45ca3a4cb47dd41673822bf32471e81db80370c6
+machine_hash: bbd045b105ee2d0aa737c720e440a7dde3bd8e0f4a5f794d5c5a0037b3b12fcc
 product: lovable
 product_name: Lovable
 record:
@@ -68,6 +68,8 @@ type: change
 # Run a Deep scan from the project chat
 
 **Lovable** · 2026-10-29 · [[Themes/safety-privacy|Safety and Privacy]] · Launch · [Official source](https://docs.lovable.dev/changelog) · from [[Releases/Lovable/lovable-2026-10-29-2026-10-29-850979f2|Lovable updates — 2026-10-29]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -97,7 +99,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

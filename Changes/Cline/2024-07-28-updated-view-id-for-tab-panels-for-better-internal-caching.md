@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 7194fd1ae5150987e7d4e0b990335e841b4d8f453906edb8dd4198fb45c7fb75
+machine_hash: 71a62d588159a97fed14dbd7da6f4951ebeabb979a2fd43607e5192d61f30091
 product: cline
 product_name: Cline
 record:
@@ -57,6 +57,8 @@ type: change
 # Updated view ID for tab panels for better internal caching
 
 **Cline** · 2024-07-28 · [[Themes/editor-experience|Editor Experience]] · [Official source](https://github.com/cline/cline/releases/tag/v1.0.51) · from [[Releases/Cline/cline-2024-07-28-v1-0-51-github-167526011-7c0dc736|v1.0.51]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -82,7 +84,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

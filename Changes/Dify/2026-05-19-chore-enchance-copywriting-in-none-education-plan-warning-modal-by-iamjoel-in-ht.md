@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: a58b10228f5b9f39617509ef5fc1f088d56ad59d7901ffb5cb5a43c86b136bae
+machine_hash: 4bd7284c43b86ae5d48019084a09fe3a1bddc3deb64baa45c42aca9af158cc0f
 product: dify
 product_name: Dify
 record:
@@ -58,6 +58,8 @@ type: change
 # chore: enchance copywriting in none education plan warning modal
 
 **Dify** · 2026-05-19 · [[Themes/enterprise-admin|Enterprise and Administration]] · [Official source](https://github.com/langgenius/dify/releases/tag/1.14.2) · from [[Releases/Dify/dify-2026-05-19-1-14-2-github-324730496-11d48ace|v1.14.2 - Security fixes, agent groundwork, workflow reliability, and deployment updates]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -90,7 +92,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
+- Earliest classified record in the tracked set (unreviewed): 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: dfef8c43f005c9fce564c024bc20293ee69031d8b99541629c0507e499bec05f
+machine_hash: 93290f8e576f520ce986ec2939edd9b3e41004667c54ddef42dfe5e76e9e1361
 product: lm-studio
 product_name: LM Studio
 record:
@@ -53,12 +53,12 @@ record:
   title: Improved memory usage estimation used for model loading guardrails
   type: change
 related_changes:
-- '[[Changes/Replit/2025-09-19-faster-user-deletion-in-clui|Faster user deletion in
-  CLUI]]'
 - '[[Changes/Dify/2025-09-22-5-reliability-and-performance-changes-in-1-9-0|5 Reliability
   and Performance changes in 1.9.0]]'
 - '[[Changes/Gemini CLI/2025-09-24-feat-add-cached-string-width-function-for-performance-optimization-by-jacob314-i|feat:
   add cached string width function for performance optimization]]'
+- '[[Changes/LM Studio/2025-09-24-2-memory-and-personalization-changes-in-lm-studio-0-3-27|2
+  Reliability and Performance changes in LM Studio 0.3.27]]'
 source_release: '[[Releases/LM Studio/lm-studio-2025-09-24-0-3-27-3f204dc9|lm-studio-2025-09-24-0-3-27-3f204dc9]]'
 source_type: lmstudio_changelog
 theme: reliability-performance
@@ -70,6 +70,8 @@ type: change
 # Improved memory usage estimation used for model loading guardrails
 
 **LM Studio** · 2025-09-24 · [[Themes/reliability-performance|Reliability and Performance]] · [Official source](https://lmstudio.ai/changelog/lmstudio/lmstudio-v0.3.27) · from [[Releases/LM Studio/lm-studio-2025-09-24-0-3-27-3f204dc9|LM Studio 0.3.27]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -81,7 +83,7 @@ type: change
 <!-- chronolog:begin region="context" -->
 ## Also in this release
 
-- [[Changes/LM Studio/2025-09-24-2-memory-and-personalization-changes-in-lm-studio-0-3-27|2 Memory and Personalization changes in LM Studio 0.3.27]] · Memory and Personalization
+- [[Changes/LM Studio/2025-09-24-2-memory-and-personalization-changes-in-lm-studio-0-3-27|2 Reliability and Performance changes in LM Studio 0.3.27]] · Reliability and Performance
 - [[Changes/LM Studio/2025-09-24-4-model-support-changes-in-lm-studio-0-3-27|4 Model Support changes in LM Studio 0.3.27]] · Model Support
 - [[Changes/LM Studio/2025-09-24-new-sort-chats-sidebar-by-date-updated-date-created-or-token-count|New: Sort chats sidebar by date updated, date created, or token count]] · Interface Experience
 - [[Changes/LM Studio/2025-09-24-new-find-in-chat-cmd-ctrl-f-and-search-all-chats-cmd-ctrl-shift-f|New: Find in Chat (Cmd/Ctrl+F) and Search All Chats (Cmd/Ctrl+Shift+F)]] · Other changes
@@ -98,7 +100,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

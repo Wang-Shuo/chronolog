@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 65c4de4057a142d87830edef1040f93c0a017d4e7b0ae23861512eb38dcca308
+machine_hash: b681c0e40bfe21dea6ebe4f65eb07e68adbf9674f15cf56e4f214565cb1106a9
 product: ollama
 product_name: Ollama
 record:
@@ -56,6 +56,8 @@ type: change
 # Web browsing
 
 **Ollama** · 2024-07-25 · [[Themes/search-browsing|Search and Browsing]] · [Official source](https://github.com/ollama/ollama/releases/tag/v0.3.0) · from [[Releases/Ollama/ollama-2024-07-25-v0-3-0-github-167034492-97511760|v0.3.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -83,7 +85,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-05-28 · Descript · [[Changes/Descript/2020-05-28-added-ability-to-batch-delete-ignore-search-results|Added ability to batch delete/ignore search results]]
+- Earliest classified record in the tracked set (unreviewed): 2020-05-28 · Descript · [[Changes/Descript/2020-05-28-added-ability-to-batch-delete-ignore-search-results|Added ability to batch delete/ignore search results]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

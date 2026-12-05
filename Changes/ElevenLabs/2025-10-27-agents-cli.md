@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 17b4f2f4412eb63edb68c7af5a410f83eb1be3a914024eca289471786c5ecc44
+machine_hash: 06753aee60c481cb64fc93d3da2830f1fbffd0ae92d2a684a66f8f16f37a25f5
 product: elevenlabs
 product_name: ElevenLabs
 record:
@@ -60,6 +60,8 @@ type: change
 # Agents CLI
 
 **ElevenLabs** · 2025-10-27 · [[Themes/agent-mode|Agent Mode]] · Launch · [Official source](https://elevenlabs.io/docs/changelog/2025/10/27) · from [[Releases/ElevenLabs/elevenlabs-2025-10-27-2025-10-27-a0636583|ElevenLabs updates — 2025-10-27]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -72,7 +74,6 @@ type: change
 ## Also in this release
 
 - [[Changes/ElevenLabs/2025-10-27-mcp-servers|MCP Servers]] · Apps and Integrations
-- [[Changes/ElevenLabs/2025-10-27-sdk-releases|SDK Releases]] · Apps and Integrations
 - [[Changes/ElevenLabs/2025-10-27-supported-llm-models|Supported LLM Models]] · Model Support
 - [[Changes/ElevenLabs/2025-10-27-python-sdk|Python SDK]] · Apps and Integrations
 - [[Changes/ElevenLabs/2025-10-27-agents-platform|Agents Platform]] · Agent Mode
@@ -91,7 +92,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

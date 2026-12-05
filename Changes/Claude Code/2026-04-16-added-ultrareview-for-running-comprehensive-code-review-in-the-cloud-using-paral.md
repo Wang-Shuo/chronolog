@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: change
-machine_hash: 8fec3c8cf969107ccfe313ca4124be67d784d1b94fa3efd54ff378c9f82ca265
+machine_hash: 0f12b511ed7bf20183cee5256ce7370fa932e3ce18c545ee0887a830960f1eb8
 product: claude-code
 product_name: Claude Code
 record:
@@ -76,6 +76,8 @@ type: change
 # Added `/ultrareview` for running comprehensive code review in the cloud using…
 
 **Claude Code** · 2026-04-16 · [[Themes/developer-workflow|Developer Workflow]] · [Official source](https://github.com/anthropics/claude-code/releases/tag/v2.1.111) · from [[Releases/Claude Code/claude-code-2026-04-16-v2-1-111-github-309911692-a3025e78|v2.1.111]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -110,7 +112,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
+- Earliest classified record in the tracked set (unreviewed): 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

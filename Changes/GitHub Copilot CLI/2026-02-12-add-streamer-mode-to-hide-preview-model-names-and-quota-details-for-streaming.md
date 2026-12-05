@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: policy
-machine_hash: 68f77081b8fca01ebbe150322bf7081b1de6daf2c57d51d80e262b7765e3db97
+machine_hash: 12610ab8fd61d0a577f2982f17bf9ae6e5344265a46da7308abf78597f2cee30
 product: github-copilot-cli
 product_name: GitHub Copilot CLI
 record:
@@ -61,6 +61,8 @@ type: change
 # Add `/streamer-mode` to hide preview model names and quota details for streaming
 
 **GitHub Copilot CLI** · 2026-02-12 · [[Themes/model-support|Model Support]] · Policy · [Official source](https://github.com/github/copilot-cli/releases/tag/v0.0.408) · from [[Releases/GitHub Copilot CLI/github-copilot-cli-2026-02-12-v0-0-408-github-285665658-f7720c52|0.0.408]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -89,7 +91,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

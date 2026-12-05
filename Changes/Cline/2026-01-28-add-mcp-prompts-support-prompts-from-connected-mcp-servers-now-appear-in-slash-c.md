@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: a5f34e3ac1e73a9e042a0e1caa73d11b1dc50fe785636744ac5d724167f49f72
+machine_hash: b91a8aeb93fc81607b81a99621a9e2e0e7a8aa5b4fc3cb62332ade4eb0192ed5
 product: cline
 product_name: Cline
 record:
@@ -73,6 +73,8 @@ type: change
 # Add MCP prompts support - prompts from connected MCP servers now appear in slash…
 
 **Cline** · 2026-01-28 · [[Themes/apps-integrations|Apps and Integrations]] · [Official source](https://github.com/cline/cline/releases/tag/v3.55.0) · from [[Releases/Cline/cline-2026-01-28-v3-55-0-github-280533078-64c27930|v3.55.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -97,7 +99,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

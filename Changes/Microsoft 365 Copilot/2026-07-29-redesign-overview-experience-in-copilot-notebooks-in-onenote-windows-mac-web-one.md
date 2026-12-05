@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: fc37fda4f2550eb83a87c6b94ecd02f3eb0d54a188c24c3a28e8b20a07a658e4
+machine_hash: eb8819d06e2d79fd31f8f3d732c234ee6d5c825cb121c3121e1eabab2055dd06
 product: microsoft-365-copilot
 product_name: Microsoft 365 Copilot
 record:
@@ -64,6 +64,8 @@ type: change
 # Redesign Overview experience in Copilot notebooks in OneNote [Windows, Mac, Web] (OneNote)
 
 **Microsoft 365 Copilot** · 2026-07-29 · [[Themes/editor-experience|Editor Experience]] · Launch · [Official source](https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes#july-29-2026) · from [[Releases/Microsoft 365 Copilot/microsoft-365-copilot-2026-07-29-2026-07-29-599fab6b|Microsoft 365 Copilot updates — 2026-07-29]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -96,7 +98,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

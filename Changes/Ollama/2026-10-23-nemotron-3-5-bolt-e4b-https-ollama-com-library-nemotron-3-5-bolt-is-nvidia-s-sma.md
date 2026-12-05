@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: d00f227ffb6597c39fba8db5b916052c2c63b625485ab0d22009f2f597596d55
+machine_hash: 97f0ff6c1bb217fa618899df09498f0b675204894eb9dbbb43395b239cc5caab
 product: ollama
 product_name: Ollama
 record:
@@ -79,6 +79,8 @@ type: change
 # [Nemotron 3.5 Bolt E4B](https://ollama.com/library/nemotron-3.5-bolt) is NVIDIA’s…
 
 **Ollama** · 2026-10-23 · [[Themes/context-window|Context Window]] · [Official source](https://github.com/ollama/ollama/releases/tag/v0.40.10) · from [[Releases/Ollama/ollama-2026-10-23-v0-40-10-github-421968618-3a4b8b84|v0.40.10]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -104,7 +106,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

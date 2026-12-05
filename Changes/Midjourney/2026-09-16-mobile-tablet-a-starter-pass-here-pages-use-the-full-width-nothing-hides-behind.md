@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: b9a6c13804d3ebe641d84344e31a7bfecfa5a573faa3ef213249ed5567ae08d8
+machine_hash: e68e1eec21fb35cd27533a8e963c967b7aa20ba6c2ded3a30c35f89c6e8973e6
 product: midjourney
 product_name: Midjourney
 record:
@@ -66,6 +66,8 @@ type: change
 # MOBILE/TABLET A starter pass here
 
 **Midjourney** · 2026-09-16 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://updates.midjourney.com/alpha-changelog-9-16-26/) · from [[Releases/Midjourney/midjourney-2026-09-16-https-updates-midjourney-com-alpha-changelog-9-16-26-6cfac023|Alpha Changelog - 9/16/26]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -92,7 +94,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

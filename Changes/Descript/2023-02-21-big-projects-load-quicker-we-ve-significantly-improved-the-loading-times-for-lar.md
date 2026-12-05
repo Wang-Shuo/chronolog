@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: d747b0fe9d2a942aac89fbadc5d464aaa58d3cf9f1c4398148b286f4cf7358e2
+machine_hash: f9e4250cf3f7d519ca033857dbeade312348fc863e92e02e6e48b9a5243fb84c
 product: descript
 product_name: Descript
 record:
@@ -62,6 +62,8 @@ type: change
 # **Big projects load quicker**
 
 **Descript** · 2023-02-21 · [[Themes/reliability-performance|Reliability and Performance]] · [Official source](https://feedback.descript.com/changelog/version-58-release) · from [[Releases/Descript/descript-2023-02-21-63f548b5edfa71375d3f58e1-41e64e91|Version 58 Release]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -93,7 +95,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

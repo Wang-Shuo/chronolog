@@ -1,23 +1,23 @@
 ---
 card_id: superwhisper-2026-07-06-8224d8
 date: '2026-07-06'
-description: 'Superwhisper · 2026-07-06 · Agent Mode: Agent Escape/Enter shortcuts
-  now respond only when the relevant window is focused'
+description: 'Superwhisper · 2026-07-06 · Interface Experience: Agent Escape/Enter
+  shortcuts now respond only when the relevant window is focused'
 diffusion:
-  first_in_tracked: '[[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents,
-    new docs]]'
+  first_in_tracked: '[[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed
+    Sidebar]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 1096
+  lag_days: 2640
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
-  theme: agent-mode
+  theme: interface-experience
   tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: change
-machine_hash: 5b4137ae0c006f2d4897f87e3f5ab03adc0396b2db611bb53e8554d2fb88e143
+machine_hash: 20e89387c8933ddd40c04cab3bf2e3f2774d3cb6156a24ccd396dd55c1122e20
 product: superwhisper
 product_name: Superwhisper
 record:
@@ -40,20 +40,27 @@ record:
   slug: agent-escape-enter-shortcuts-now-respond-only-when-the-relevant-window-is-focuse
   source_release: superwhisper-2026-07-06-macos-2-16-2-3305a07a
   source_type: superwhisper_changelog
-  theme: agent-mode
+  theme: interface-experience
+  theme_resolution: evidence-bound-semantic-review-v1
+  theme_review:
+    rationale: Escape/Enter shortcut focus handling is UI behavior.
+    reviewed_on: '2026-11-10'
+    reviewer: Codex · archived-evidence semantic review
+    source_sha256: 622667fc5327a2dc0dba9b02113dc2e220b0a1085730a36a938d692b4eb77a3e
+    theme: interface-experience
   title: Agent Escape/Enter shortcuts now respond only when the relevant window is
     focused
   type: change
 related_changes:
-- '[[Changes/Kimi Code/2026-07-06-web-replace-the-swarm-footer-with-a-single-inline-tool-card-that-shows-live-suba|web:
-  Replace the swarm footer with a single inline tool card that shows live…]]'
-- '[[Changes/OpenHands/2026-07-06-9-agent-mode-changes-in-1-9-0|9 Agent Mode changes
-  in 1.9.0]]'
-- '[[Changes/Runway/2026-07-06-agent-can-now-read-pdfs-you-upload-pulling-their-content-directly-into-generatio|PDF
-  Input for Agent]]'
+- '[[Changes/Raycast/2026-07-03-ui-aligned-date-picker-icon-indicator-treatment-with-other-selects-cf97f3|UI
+  : Aligned date picker icon/indicator treatment with other selects]]'
+- '[[Changes/Kimi Code/2026-07-04-revert-the-recent-tui-transcript-rendering-changes-to-the-original-upstream-beha|Revert
+  the recent TUI transcript rendering changes to the original upstream behavior…]]'
+- '[[Changes/OpenHands/2026-07-06-feat-jira-dc-email-mode-auto-link-targeted-repo-lookup-and-picker-mentions-by-ak|feat(jira-dc):
+  email-mode auto-link, targeted repo lookup, and picker mentions]]'
 source_release: '[[Releases/Superwhisper/superwhisper-2026-07-06-macos-2-16-2-3305a07a|superwhisper-2026-07-06-macos-2-16-2-3305a07a]]'
 source_type: superwhisper_changelog
-theme: agent-mode
+theme: interface-experience
 title: Agent Escape/Enter shortcuts now respond only when the relevant window is focused
 type: change
 ---
@@ -61,7 +68,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # Agent Escape/Enter shortcuts now respond only when the relevant window is focused
 
-**Superwhisper** · 2026-07-06 · [[Themes/agent-mode|Agent Mode]] · [Official source](https://superwhisper.com/changelog?platform=macos) · from [[Releases/Superwhisper/superwhisper-2026-07-06-macos-2-16-2-3305a07a|Superwhisper macOS 2.16.2]]
+**Superwhisper** · 2026-07-06 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://superwhisper.com/changelog?platform=macos) · from [[Releases/Superwhisper/superwhisper-2026-07-06-macos-2-16-2-3305a07a|Superwhisper macOS 2.16.2]]
+
+Theme classification reviewed: 2026-11-10 · Codex · archived-evidence semantic review. This is not a capability launch-date review.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -80,16 +89,16 @@ type: change
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Agent Mode
+## Nearby in Interface Experience
 
-- Earlier: 2026-07-06 · Runway · [[Changes/Runway/2026-07-06-agent-can-now-read-pdfs-you-upload-pulling-their-content-directly-into-generatio|PDF Input for Agent]]
-- Later: 2026-07-07 · Claude Code · [[Changes/Claude Code/2026-07-07-2-agent-mode-changes-in-v2-1-203|2 Agent Mode changes in v2.1.203]]
+- Earlier: 2026-07-06 · OpenHands · [[Changes/OpenHands/2026-07-06-feat-jira-dc-email-mode-auto-link-targeted-repo-lookup-and-picker-mentions-by-ak|feat(jira-dc): email-mode auto-link, targeted repo lookup, and picker mentions]]
+- Later: 2026-07-07 · Claude Code · [[Changes/Claude Code/2026-07-07-removed-a-redundant-navigation-hint-from-the-claude-agents-footer|Removed a redundant navigation hint from the claude agents footer]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

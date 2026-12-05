@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: launch
-machine_hash: c57fc378caaf6c5c64a1d7138dacff8c8a7f6de36b93626d213c81e82b668263
+machine_hash: a006af78499f99a9202a0c43eaf374abfc333976aa9be309b22a13e38e309659
 product: google-antigravity
 product_name: Google Antigravity
 record:
@@ -47,8 +47,8 @@ record:
   title: Secure Mode and Security Fixes
   type: change
 related_changes:
-- '[[Changes/Gemini CLI/2025-12-02-improve-code-coverage-for-cli-src-ui-privacy-package-by-megha1188-in-https-githu|Improve
-  code coverage for cli/src/ui/privacy package]]'
+- '[[Changes/Codex CLI/2025-12-02-9-safety-and-privacy-changes-in-rust-v0-64-0|9 Safety
+  and Privacy changes in rust-v0.64.0]]'
 - '[[Changes/Open WebUI/2025-12-02-2-safety-and-privacy-changes-in-v0-6-41|2 Safety
   and Privacy changes in v0.6.41]]'
 - '[[Changes/Google Antigravity/2025-12-08-various-security-fixes|Various security
@@ -64,6 +64,8 @@ type: change
 # Secure Mode and Security Fixes
 
 **Google Antigravity** · 2025-12-08 · [[Themes/safety-privacy|Safety and Privacy]] · Launch · [Official source](https://antigravity.google/releases?tab=ide&version=1.11.17) · from [[Releases/Google Antigravity/google-antigravity-2025-12-08-rel-ide-1-11-17-cb636781|IDE v1.11.17 — Secure Mode and Security Fixes]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -89,7 +91,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

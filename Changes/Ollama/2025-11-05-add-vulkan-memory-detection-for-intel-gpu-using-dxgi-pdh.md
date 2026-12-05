@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: e5d515586c67fdfee9e5cd8600dd22b8445128fe93136e6478ead7f68a47f2d6
+machine_hash: 902e56cf57c4f18f5bd9c935ca70aa14d39b6b566ea4bffbbd15e17f0ad04e74
 product: ollama
 product_name: Ollama
 record:
@@ -59,6 +59,8 @@ type: change
 # Add Vulkan memory detection for Intel GPU using DXGI+PDH
 
 **Ollama** · 2025-11-05 · [[Themes/reliability-performance|Reliability and Performance]] · [Official source](https://github.com/ollama/ollama/releases/tag/v0.12.10) · from [[Releases/Ollama/ollama-2025-11-05-v0-12-10-github-260054074-125e64f9|v0.12.10]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -85,7 +87,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

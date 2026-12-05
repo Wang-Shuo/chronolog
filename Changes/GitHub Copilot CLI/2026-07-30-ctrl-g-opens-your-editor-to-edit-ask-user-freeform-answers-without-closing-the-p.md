@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: f9ccef230d81d13f1a7970d6b2abefca16cedaa7050e85bfba5941236dff1bfa
+machine_hash: 74d6d24a9f53d2c26dbc0bcc04861905f5baaeec0e39b6de730e2047ded2a4a8
 product: github-copilot-cli
 product_name: GitHub Copilot CLI
 record:
@@ -60,6 +60,8 @@ type: change
 # Ctrl+G opens your editor to edit ask_user freeform answers without closing the prompt
 
 **GitHub Copilot CLI** · 2026-07-30 · [[Themes/editor-experience|Editor Experience]] · [Official source](https://github.com/github/copilot-cli/releases/tag/v1.0.77) · from [[Releases/GitHub Copilot CLI/github-copilot-cli-2026-07-30-v1-0-77-github-362775700-9504fbee|1.0.77]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,7 +88,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

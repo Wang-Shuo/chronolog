@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 42ce3995b896b0d5d712a0ec31f9978527441470beda50a02c5c3a5d8b7b028d
+machine_hash: ebfb7ca6708e263480a021df7d119443940d0b55cf0b94499a98f459b997795d
 product: midjourney
 product_name: Midjourney
 record:
@@ -86,6 +86,8 @@ type: change
 # More Features / Information
 
 **Midjourney** · 2024-12-16 · [[Themes/memory|Memory and Personalization]] · Launch · [Official source](https://updates.midjourney.com/profiles-and-moodboards/) · from [[Releases/Midjourney/midjourney-2024-12-16-https-updates-midjourney-com-profiles-and-moodboards-ababbfd3|Profiles and Moodboards]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -121,7 +123,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-20 · ChatGPT · [[Changes/ChatGPT/2023-07-20-we-re-starting-to-roll-out-custom-instructions-giving-you-more-control-over-chat-37833c|Custom instructions are rolling out in beta]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-20 · ChatGPT · [[Changes/ChatGPT/2023-07-20-we-re-starting-to-roll-out-custom-instructions-giving-you-more-control-over-chat-37833c|Custom instructions are rolling out in beta]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 5e37d637d6e19e827ae86421288c684a9a58bb2e2fbcde36e7297a637864e513
+machine_hash: db9fcc7e8770acf2f2d6aee8636ad54e83b727acc895a21eedc35e39d68b0215
 product: gemini-cli
 product_name: Gemini CLI
 record:
@@ -70,6 +70,8 @@ type: change
 # docs: update MCP server OAuth redirect port documentation
 
 **Gemini CLI** · 2026-04-14 · [[Themes/account-access|Account and Access]] · [Official source](https://github.com/google-gemini/gemini-cli/releases/tag/v0.38.0) · from [[Releases/Gemini CLI/gemini-cli-2026-04-14-v0-38-0-github-309093275-47df3672|Release v0.38.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -101,7 +103,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

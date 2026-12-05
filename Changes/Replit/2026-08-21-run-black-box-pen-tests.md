@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: launch
-machine_hash: b0afc061558faf05eedd02ae8f05f60defc82582ab61918e445f98d57fba3def
+machine_hash: 65720122b36c2d0020bdf55e9ef719585654fa64543ba5c02c169e73314bf659
 product: replit
 product_name: Replit
 record:
@@ -81,6 +81,8 @@ type: change
 # Run black-box pen tests
 
 **Replit** · 2026-08-21 · [[Themes/safety-privacy|Safety and Privacy]] · Launch · [Official source](https://docs.replit.com/updates/2026/08/21/changelog) · from [[Releases/Replit/replit-2026-08-21-2026-08-21-07917b7e|Replit updates — 2026-08-21]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -94,7 +96,6 @@ type: change
 <!-- chronolog:begin region="context" -->
 ## Also in this release
 
-- [[Changes/Replit/2026-08-21-agent|Agent]] · Agent Mode
 - [[Changes/Replit/2026-08-21-automate-recurring-work-with-routines|Automate recurring work with Routines]] · Automation and Scheduling
 - [[Changes/Replit/2026-08-21-teams-and-enterprise|Teams and Enterprise]] · Enterprise and Administration
 - [[Changes/Replit/2026-08-21-work-in-free-mode|Work in Free Mode]] · Pricing Model
@@ -113,7 +114,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

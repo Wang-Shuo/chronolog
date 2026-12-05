@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 4a15b54f2db20f258f926a16b0fbfffd8bbaae62caaf3b57d695a92eb878a445
+machine_hash: f992c064f9e5b6058a3a18a2442c0649ce3251726a570052c63612fb538daf18
 product: opencode
 product_name: OpenCode
 record:
@@ -61,6 +61,8 @@ type: change
 # Core Send the session ID as GitHub Copilot's interaction header to improve request…
 
 **OpenCode** · 2026-09-04 · [[Themes/editor-experience|Editor Experience]] · [Official source](https://opencode.ai/changelog/v1.18.29) · from [[Releases/OpenCode/opencode-2026-09-04-v1-18-29-830e4970|v1.18.29 + 1]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -88,7 +90,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

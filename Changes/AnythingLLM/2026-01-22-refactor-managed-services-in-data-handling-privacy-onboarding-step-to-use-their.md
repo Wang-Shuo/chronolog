@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 937f07525503f2ff2111a5c4d364c650ef018b69ee39f289b9508baf5b0dc39f
+machine_hash: 496e20d49b27cc1f4c734e72a4c79add5d1f3210974032ce42417624d8e69f0d
 product: anythingllm
 product_name: AnythingLLM
 record:
@@ -63,6 +63,8 @@ type: change
 # Refactor Managed Services in "Data Handling & Privacy" Onboarding Step to Use…
 
 **AnythingLLM** · 2026-01-22 · [[Themes/safety-privacy|Safety and Privacy]] · [Official source](https://github.com/Mintplex-Labs/anything-llm/releases/tag/v1.10.0) · from [[Releases/AnythingLLM/anythingllm-2026-01-22-v1-10-0-github-278828738-4cce5b78|AnythingLLM v1.10.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -93,7 +95,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

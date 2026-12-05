@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 5535f4455eaeece327a3d50ba613859bd4fad23d939fce38581c411743a207a9
+machine_hash: dea04e92cf9e0a62658ce9258c4ac6ecf906e5c41b4f6f906cf9052fd7299219
 product: claude-code
 product_name: Claude Code
 record:
@@ -47,10 +47,9 @@ record:
   title: 3 Safety and Privacy changes in v2.1.97
   type: change
 related_changes:
-- '[[Changes/GitHub Copilot CLI/2026-04-04-add-notification-hook-event-that-fires-asynchronously-on-shell-completion-permis|Add
-  notification hook event that fires asynchronously on shell completion…]]'
 - '[[Changes/Claude Code/2026-04-07-vscode-added-a-warning-banner-when-settings-json-files-fail-to-parse-so-users-kn|VSCode
   Added a warning banner when settings.json files fail to parse, so users…]]'
+- '[[Changes/Google Antigravity/2026-04-07-agent-permissions|Agent Permissions]]'
 - '[[Changes/Microsoft 365 Copilot/2026-04-07-fewer-confirmation-prompts-for-copilot-actions-web-microsoft-365-copilot-extensi|Fewer
   confirmation prompts for Copilot actions Web (Microsoft 365 Copilot extensibility)]]'
 source_release: '[[Releases/Claude Code/claude-code-2026-04-08-v2-1-97-github-306811434-0f57bf33|claude-code-2026-04-08-v2-1-97-github-306811434-0f57bf33]]'
@@ -64,6 +63,8 @@ type: change
 # 3 Safety and Privacy changes in v2.1.97
 
 **Claude Code** · 2026-04-08 · [[Themes/safety-privacy|Safety and Privacy]] · Digest · [Official source](https://github.com/anthropics/claude-code/releases/tag/v2.1.97) · from [[Releases/Claude Code/claude-code-2026-04-08-v2-1-97-github-306811434-0f57bf33|v2.1.97]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -99,7 +100,7 @@ Source: https://github.com/anthropics/claude-code/releases/tag/v2.1.97
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

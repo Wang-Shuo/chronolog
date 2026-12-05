@@ -1,23 +1,23 @@
 ---
 card_id: notion-2021-09-08-228e3b
 date: '2021-09-08'
-description: 'Notion · 2021-09-08 · Mobile and Desktop: On iOS, you can now close
+description: 'Notion · 2021-09-08 · Interface Experience: On iOS, you can now close
   your mobile keyboard by swiping it down'
 diffusion:
-  first_in_tracked: '[[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command
-    + R to insert a speaker label (ctrl + R on Windows)]]'
+  first_in_tracked: '[[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed
+    Sidebar]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 1032
+  lag_days: 878
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
-  theme: mobile-desktop
+  theme: interface-experience
   tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 54fdb16878f894b0ed541f5cff6467442b48825af73907f9a92837ca54083b5b
+machine_hash: 398dcb379375860741e5516d3268da982ce7ac46db80e2fa6c7ce71a3768d3a4
 product: notion
 product_name: Notion
 record:
@@ -37,18 +37,26 @@ record:
   slug: on-ios-you-can-now-close-your-mobile-keyboard-by-swiping-it-down
   source_release: notion-2021-09-08-https-www-notion-com-releases-2021-09-08-cd974219
   source_type: notion_changelog
-  theme: mobile-desktop
+  theme: interface-experience
+  theme_resolution: evidence-bound-semantic-review-v1
+  theme_review:
+    rationale: Adds a swipe gesture for dismissing the keyboard; iOS is the location
+      of this interface change, not a new platform launch.
+    reviewed_on: '2026-11-11'
+    reviewer: Codex · archived-evidence semantic review
+    source_sha256: 82287597b8eedf1632f8bc149d12c630a75cc3f20a1c8c2d62c9dde0e674f5dc
+    theme: interface-experience
   title: On iOS, you can now close your mobile keyboard by swiping it down
   type: change
 related_changes:
-- '[[Changes/Notion/2021-07-14-brand-new-formatting-toolbar-on-ios-android|Brand new
-  formatting toolbar on iOS & Android]]'
-- '[[Changes/Notion/2021-07-27-improved-calendar-view-on-ipad-android-tablets|Improved
-  Calendar view on iPad & Android tablets]]'
-- '[[Changes/Descript/2021-09-08-paste-attributes|Paste Attributes]]'
+- '[[Changes/Raycast/2021-08-25-3-interface-experience-changes-in-raycast-macos-v1-1-22-0|3
+  Interface Experience changes in Raycast macos-v1 1.22.0]]'
+- '[[Changes/Raycast/2021-08-25-the-configure-command-action-panel-item-on-the-root-search-will-now-always-take|The
+  Configure Command action panel item ( ⌘ ⇧ , ) on the root search will now always…]]'
+- '[[Changes/Descript/2021-09-08-studio-sound-improvements|Studio Sound improvements]]'
 source_release: '[[Releases/Notion/notion-2021-09-08-https-www-notion-com-releases-2021-09-08-cd974219|notion-2021-09-08-https-www-notion-com-releases-2021-09-08-cd974219]]'
 source_type: notion_changelog
-theme: mobile-desktop
+theme: interface-experience
 title: On iOS, you can now close your mobile keyboard by swiping it down
 type: change
 ---
@@ -56,7 +64,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # On iOS, you can now close your mobile keyboard by swiping it down
 
-**Notion** · 2021-09-08 · [[Themes/mobile-desktop|Mobile and Desktop]] · [Official source](https://www.notion.com/releases/2021-09-08) · from [[Releases/Notion/notion-2021-09-08-https-www-notion-com-releases-2021-09-08-cd974219|Acquiring Automate.io]]
+**Notion** · 2021-09-08 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://www.notion.com/releases/2021-09-08) · from [[Releases/Notion/notion-2021-09-08-https-www-notion-com-releases-2021-09-08-cd974219|Acquiring Automate.io]]
+
+Theme classification reviewed: 2026-11-11 · Codex · archived-evidence semantic review. This is not a capability launch-date review.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -77,16 +87,16 @@ type: change
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Mobile and Desktop
+## Nearby in Interface Experience
 
-- Earlier: 2021-09-08 · Descript · [[Changes/Descript/2021-09-08-paste-attributes|Paste Attributes]]
-- Later: 2021-09-21 · Notion · [[Changes/Notion/2021-09-21-create-siri-shortcuts-to-your-notion-pages|Create Siri Shortcuts to your Notion pages]]
+- Earlier: 2021-09-08 · Descript · [[Changes/Descript/2021-09-08-studio-sound-improvements|Studio Sound improvements]]
+- Later: 2021-09-10 · Raycast · [[Changes/Raycast/2021-09-10-improved-performance-in-the-root-search|Improved performance in the root search]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

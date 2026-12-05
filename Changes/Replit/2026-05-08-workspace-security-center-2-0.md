@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: launch
-machine_hash: d9ce4b54ff8733bfce21b19cd23a34775cd3a257ffe7cd98dffd10a4da863551
+machine_hash: c81a6f8741e8c5df48166ab940b8368f05bbdf79cbfbcac01ef299b96861f7fe
 product: replit
 product_name: Replit
 record:
@@ -73,6 +73,8 @@ type: change
 # Workspace Security Center 2.0
 
 **Replit** · 2026-05-08 · [[Themes/safety-privacy|Safety and Privacy]] · Launch · [Official source](https://docs.replit.com/updates/2026/05/08/changelog) · from [[Releases/Replit/replit-2026-05-08-2026-05-08-5ea341bc|Replit updates — 2026-05-08]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,7 +89,6 @@ type: change
 - [[Changes/Replit/2026-05-08-private-publishing-for-everyone|Private publishing for everyone]] · Account and Access
 - [[Changes/Replit/2026-05-08-new-animated-icons-for-agent-modes|New animated icons for Agent modes]] · Agent Mode
 - [[Changes/Replit/2026-05-08-external-access-tokens-for-private-deployments|External access tokens for Private Deployments]] · Context Window
-- [[Changes/Replit/2026-05-08-agent|Agent]] · Agent Mode
 - [[Changes/Replit/2026-05-08-agent-accepts-svg-uploads|Agent accepts SVG uploads]] · Agent Mode
 - [[Changes/Replit/2026-05-08-speaker-notes-and-presenter-view-in-slide-decks|Speaker notes and Presenter view in Slide Decks]] · Apps and Integrations
 <!-- chronolog:end -->
@@ -102,7 +103,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

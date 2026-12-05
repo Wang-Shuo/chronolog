@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: e6a80864359a3d5a1a04d925694c6c9088e101886a81d6aa2ee114e3772e1625
+machine_hash: 95a5350bafb27f559a361e4c8cfd36e12e0520d89869fa3c562fa9ed94c6650d
 product: aider
 product_name: Aider
 record:
@@ -60,6 +60,8 @@ type: change
 # Switching to code and ask mode no longer summarizes the chat history
 
 **Aider** · 2024-07-31 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://github.com/Aider-AI/aider/releases/tag/v0.47.0) · from [[Releases/Aider/aider-2024-07-31-v0-47-0-github-168059187-28da6242|Aider v0.47.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -89,7 +91,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

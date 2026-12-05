@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: b0c5597dad27f6c55c3f8e6271be9738f32019a90a801e6683efcd0e0e7c1a94
+machine_hash: 0e3ffd7d64f5c867b4410e7cbe6b7b1a27d05af31b81c44761232419ca514b5b
 product: github-copilot-cli
 product_name: GitHub Copilot CLI
 record:
@@ -69,6 +69,8 @@ type: change
 # Inserting new line with shift+enter keybinding in VS Code integrated terminal
 
 **GitHub Copilot CLI** · 2026-02-03 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://github.com/github/copilot-cli/releases/tag/v0.0.401) · from [[Releases/GitHub Copilot CLI/github-copilot-cli-2026-02-03-v0-0-401-github-282605019-24696a01|0.0.401]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -98,7 +100,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

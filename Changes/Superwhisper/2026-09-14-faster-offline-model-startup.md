@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: a51dc9fb294304675180779357c87dcdd4674eeb665af6b8feef89efd6d55b92
+machine_hash: 3557cf315f5d06178e1a95fc799a46e0c54ae3e3576650b51ccef245bc04c6b6
 product: superwhisper
 product_name: Superwhisper
 record:
@@ -69,6 +69,8 @@ type: change
 # Faster offline model startup
 
 **Superwhisper** · 2026-09-14 · [[Themes/reliability-performance|Reliability and Performance]] · [Official source](https://superwhisper.com/changelog?platform=ios) · from [[Releases/Superwhisper/superwhisper-2026-09-14-ios-2-24-d6aedd76|Superwhisper iOS 2.24]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -93,7 +95,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

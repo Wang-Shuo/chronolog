@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 5fd350bbbb01601d20084303bf764beca273ad9cf1f8256881267f3aea2733e7
+machine_hash: 05e7799748fe04bb8db2e205b7d0eba23fad282b89a9cab0efe244d0d9fe8e8d
 product: descript
 product_name: Descript
 record:
@@ -55,11 +55,11 @@ record:
   title: App header improvements**
   type: change
 related_changes:
-- '[[Changes/Cursor/2023-07-27-c-and-f-now-properly-render-in-the-chat|C♯ and F♯ now
-  properly render in the chat]]'
 - '[[Changes/Ollama/2023-08-02-more-seamless-updates-ollama-will-now-show-a-subtle-hint-that-an-update-is-ready|More
   seamless updates]]'
 - '[[Changes/Notion/2023-08-08-little-fixes-big-improvements|Little fixes = big improvements]]'
+- '[[Changes/Raycast/2023-08-09-root-search-improved-app-running-indicator-to-properly-differentiate-between-app|Root
+  Search : Improved app running indicator to properly differentiate between apps…]]'
 source_release: '[[Releases/Descript/descript-2023-08-10-64c1d8ac5108a209947a7b85-26767a6a|descript-2023-08-10-64c1d8ac5108a209947a7b85-26767a6a]]'
 source_type: canny_changelog
 theme: interface-experience
@@ -71,6 +71,8 @@ type: change
 # App header improvements**
 
 **Descript** · 2023-08-10 · [[Themes/interface-experience|Interface Experience]] · Launch · [Official source](https://feedback.descript.com/changelog/version-70-release) · from [[Releases/Descript/descript-2023-08-10-64c1d8ac5108a209947a7b85-26767a6a|Version 70 Release]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -92,14 +94,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Interface Experience
 
-- Earlier: 2023-08-08 · Notion · [[Changes/Notion/2023-08-08-little-fixes-big-improvements|Little fixes = big improvements]]
+- Earlier: 2023-08-09 · Raycast · [[Changes/Raycast/2023-08-09-root-search-improved-app-running-indicator-to-properly-differentiate-between-app|Root Search : Improved app running indicator to properly differentiate between apps…]]
 - Later: 2023-08-12 · Superwhisper · [[Changes/Superwhisper/2023-08-12-new-settings-layout-and-ui-improvements|New settings layout and UI improvements]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

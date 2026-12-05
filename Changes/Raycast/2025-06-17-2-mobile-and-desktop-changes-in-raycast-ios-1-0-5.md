@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: dc95dde3b8feca9bc10ea6a6a73424d162243b3c15de1301c9d17aba34369792
+machine_hash: 412e02b58fccb0dc59c43bde7be2237288a82143e4b17d32107e039c42eab88e
 product: raycast
 product_name: Raycast
 record:
@@ -60,6 +60,8 @@ type: change
 # 2 Mobile and Desktop changes in Raycast ios 1.0.5
 
 **Raycast** · 2025-06-17 · [[Themes/mobile-desktop|Mobile and Desktop]] · Digest · [Official source](https://www.raycast.com/changelog/ios/1-0-5) · from [[Releases/Raycast/raycast-2025-06-17-ios-1-0-5-1e976569|Raycast ios 1.0.5]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -94,7 +96,7 @@ Source: https://www.raycast.com/changelog/ios/1-0-5
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

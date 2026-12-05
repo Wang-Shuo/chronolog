@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 9417968f8c13642c8a61a331361700a03e28dd5cb526698227b7f2013f7a62cb
+machine_hash: f3327f78d89927ec92652242a14157eab3abe9115ddf3c41908a42e2b33d8f39
 product: chatgpt
 product_name: ChatGPT
 record:
@@ -59,6 +59,8 @@ record:
 related_changes:
 - '[[Changes/ChatGPT/2025-07-29-study-mode-is-currently-available-to-users-in-free-plus-pro-and-teams-plans-glob-4b5d0a|Study
   mode is currently available to users in Free, Plus, Pro, and Teams plans…]]'
+- '[[Changes/Gemini/2025-08-06-understand-complex-topics-faster-with-integrated-visuals-and-youtube-videos|Understand
+  Complex Topics Faster with Integrated Visuals and YouTube videos]]'
 source_release: '[[Releases/ChatGPT/chatgpt-2026-03-10-interactive-learning-for-math-and-science-e25b67af|chatgpt-2026-03-10-interactive-learning-for-math-and-science-e25b67af]]'
 source_type: chatgpt_changelog
 theme: learning-tools
@@ -70,6 +72,8 @@ type: change
 # Interactive learning for math and science
 
 **ChatGPT** · 2026-03-10 · [[Themes/learning-tools|Learning Tools]] · [Official source](https://help.openai.com/en/articles/6825453-chatgpt-release-notes#interactive-learning-for-math-and-science) · from [[Releases/ChatGPT/chatgpt-2026-03-10-interactive-learning-for-math-and-science-e25b67af|Interactive learning for math and science]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -85,14 +89,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Learning Tools
 
-- Earlier: 2025-07-29 · ChatGPT · [[Changes/ChatGPT/2025-07-29-study-mode-is-currently-available-to-users-in-free-plus-pro-and-teams-plans-glob-4b5d0a|Study mode is currently available to users in Free, Plus, Pro, and Teams plans…]]
+- Earlier: 2025-08-06 · Gemini · [[Changes/Gemini/2025-08-06-understand-complex-topics-faster-with-integrated-visuals-and-youtube-videos|Understand Complex Topics Faster with Integrated Visuals and YouTube videos]]
 - Later: 2026-04-01 · Claude Code · [[Changes/Claude Code/2026-04-01-added-powerup-interactive-lessons-teaching-claude-code-features-with-animated-de|Added /powerup — interactive lessons teaching Claude Code features with animated demos]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2025-07-29 · ChatGPT · [[Changes/ChatGPT/2025-07-29-study-mode-is-currently-available-to-users-in-free-plus-pro-and-teams-plans-glob-4b5d0a|Study mode is currently available to users in Free, Plus, Pro, and Teams plans…]]
+- Earliest classified record in the tracked set (unreviewed): 2025-07-29 · ChatGPT · [[Changes/ChatGPT/2025-07-29-study-mode-is-currently-available-to-users-in-free-plus-pro-and-teams-plans-glob-4b5d0a|Study mode is currently available to users in Free, Plus, Pro, and Teams plans…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

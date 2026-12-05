@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 6ca67ba007110813ac36cb95579e3b3f467c9d961674d492c144a46e9ccd5ff2
+machine_hash: 9fbcc078c838cd71d4d39f57bd7b1a5f2d5c9d7d729edd5d24783e2905ebab93
 product: raycast
 product_name: Raycast
 record:
@@ -45,12 +45,12 @@ record:
   title: 2 Collaboration changes in Raycast macos 0.70
   type: change
 related_changes:
+- '[[Changes/Codex CLI/2026-07-21-4-collaboration-changes-in-rust-v0-145-0|4 Collaboration
+  changes in rust-v0.145.0]]'
 - '[[Changes/v0/2026-07-21-4-collaboration-changes-in-slash-commands-the-shopify|4
   Collaboration changes in Slash commands, the Shopify…]]'
 - '[[Changes/Cursor/2026-07-22-admin-controls-per-team-and-per-group-enablement-mode-restrictions-default-mode|Admin
   controls: per-team and per-group enablement, mode restrictions, default mode…]]'
-- '[[Changes/Midjourney/2026-07-23-as-a-kid-all-i-wanted-was-a-cool-place-to-work-on-cool-projects-with-cool-people|Midjourney’s
-  First Acquisition]]'
 source_release: '[[Releases/Raycast/raycast-2026-07-23-macos-0-70-1a30a124|raycast-2026-07-23-macos-0-70-1a30a124]]'
 source_type: raycast_changelog
 theme: collaboration
@@ -62,6 +62,8 @@ type: change
 # 2 Collaboration changes in Raycast macos 0.70
 
 **Raycast** · 2026-07-23 · [[Themes/collaboration|Collaboration]] · Digest · [Official source](https://www.raycast.com/changelog/macos/0-70) · from [[Releases/Raycast/raycast-2026-07-23-macos-0-70-1a30a124|Raycast macos 0.70]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -88,14 +90,14 @@ Source: https://www.raycast.com/changelog/macos/0-70
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Collaboration
 
-- Earlier: 2026-07-23 · Midjourney · [[Changes/Midjourney/2026-07-23-as-a-kid-all-i-wanted-was-a-cool-place-to-work-on-cool-projects-with-cool-people|Midjourney’s First Acquisition]]
+- Earlier: 2026-07-22 · Cursor · [[Changes/Cursor/2026-07-22-admin-controls-per-team-and-per-group-enablement-mode-restrictions-default-mode|Admin controls: per-team and per-group enablement, mode restrictions, default mode…]]
 - Later: 2026-07-23 · Raycast · [[Changes/Raycast/2026-07-23-ai-chat-added-right-click-actions-for-links-and-files-making-it-easier-to-open-c|AI Chat : Added right-click actions for links and files, making it easier to open…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
+- Earliest classified record in the tracked set (unreviewed): 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: acd86266c56457b630a611c9256a6ec6d1ec5d3d9a2551d7f590e62ff521726a
+machine_hash: c83fc5636c898f3f867d8f17db622eac68a8ab093ef14da290faa001ad051482
 product: granola
 product_name: Granola
 record:
@@ -70,6 +70,8 @@ type: change
 # Team Folders: a new way to share context quickly with your team and ask questions…
 
 **Granola** · 2025-07-14 · [[Themes/meeting-notes|Meeting Notes]] · [Official source](https://www.granola.ai/updates/say-hello-to-team-folders) · from [[Releases/Granola/granola-2025-07-14-https-www-granola-ai-updates-say-hello-to-team-folders-e172cb54|Say hello to Team Folders]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -92,7 +94,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2021-06-29 · Notion · [[Changes/Notion/2021-06-29-embed-sketch-designs-excalidraw-drawings-framer-prototypes|Embed Sketch designs, Excalidraw drawings & Framer prototypes]]
+- Earliest classified record in the tracked set (unreviewed): 2021-06-29 · Notion · [[Changes/Notion/2021-06-29-embed-sketch-designs-excalidraw-drawings-framer-prototypes|Embed Sketch designs, Excalidraw drawings & Framer prototypes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

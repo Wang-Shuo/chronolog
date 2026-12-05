@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: b7f067e253d424d840f3046fce914c3c56d5f4bebe094830d034e813634a9ae9
+machine_hash: ed9aad7b64db0347750429fae79393f17d63ae1285c9fec56646c61ae7194d6f
 product: open-webui
 product_name: Open WebUI
 record:
@@ -63,8 +63,8 @@ record:
   title: 5 Reliability and Performance changes in v0.12.0
   type: change
 related_changes:
-- '[[Changes/Claude Code/2026-10-09-improved-transcript-toggle-ctrl-o-responsiveness-in-code-heavy-conversations-by|Improved
-  transcript toggle (ctrl+o) responsiveness in code-heavy conversations…]]'
+- '[[Changes/Raycast/2026-10-09-file-search-improved-cpu-and-memory-utilization-file-search-should-now-use-rough|File
+  Search : Improved CPU and memory utilization]]'
 - '[[Changes/Raycast/2026-10-09-ai-improved-quick-fix-performance|AI: Improved Quick
   Fix performance]]'
 - '[[Changes/Raycast/2026-10-09-3-reliability-and-performance-changes-in-raycast-macos-2-7|3
@@ -80,6 +80,8 @@ type: change
 # 5 Reliability and Performance changes in v0.12.0
 
 **Open WebUI** · 2026-10-10 · [[Themes/reliability-performance|Reliability and Performance]] · Digest · [Official source](https://github.com/open-webui/open-webui/releases/tag/v0.12.0) · from [[Releases/Open WebUI/open-webui-2026-10-10-v0-12-0-github-409209575-f076e92b|v0.12.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -132,7 +134,7 @@ Source: https://github.com/open-webui/open-webui/releases/tag/v0.12.0
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

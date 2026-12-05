@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 0bb9965dd561f25b8c41837decaf0a2fb4edfc921f78aae2396cd031a7572bc6
+machine_hash: b16433024d76015346602dd7b6dcb1e5aca0c04675d214238840a0364c70e128
 product: google-antigravity
 product_name: Google Antigravity
 record:
@@ -56,6 +56,8 @@ type: change
 # First release of the Antigravity IDE
 
 **Google Antigravity** · 2026-05-19 · [[Themes/editor-experience|Editor Experience]] · [Official source](https://antigravity.google/releases?tab=ide&version=2.0.1) · from [[Releases/Google Antigravity/google-antigravity-2026-05-19-rel-ide-2-0-1-f8ad12d0|IDE v2.0.1 — First Release]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -80,7 +82,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

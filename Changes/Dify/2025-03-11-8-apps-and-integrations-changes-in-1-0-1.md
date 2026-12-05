@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: df35757dc61bd4c457cfaba924600254b9c2e9ed5737184ff96ed041acf2e338
+machine_hash: 96892b5ea2be4229560d8671e815db2e17e71dd539ae636ef1585e104c4ef27c
 product: dify
 product_name: Dify
 record:
@@ -77,6 +77,8 @@ type: change
 # 8 Apps and Integrations changes in 1.0.1
 
 **Dify** · 2025-03-11 · [[Themes/apps-integrations|Apps and Integrations]] · Digest · [Official source](https://github.com/langgenius/dify/releases/tag/1.0.1) · from [[Releases/Dify/dify-2025-03-11-1-0-1-github-204980295-9e378bef|v1.0.1]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -125,7 +127,7 @@ Source: https://github.com/langgenius/dify/releases/tag/1.0.1
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

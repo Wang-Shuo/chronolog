@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 0d298fcaa67069e606d681b4e7e33075d2f7295187ca136f4974e5eb9fdd492b
+machine_hash: 7fc8ed7a4600ad6390a7e40ded78ea7864b986875e1f483ee8b68dd5ad6112f2
 product: kimi-code
 product_name: Kimi Code
 record:
@@ -61,6 +61,8 @@ type: change
 # 2 Safety and Privacy changes in Kimi Code 0.23.1
 
 **Kimi Code** · 2026-07-07 · [[Themes/safety-privacy|Safety and Privacy]] · Digest · [Official source](https://github.com/MoonshotAI/kimi-code/blob/main/docs/en/release-notes/changelog.md) · from [[Releases/Kimi Code/kimi-code-2026-07-07-0-23-1-243faeb3|Kimi Code 0.23.1 (2026-07-07)]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -92,7 +94,7 @@ Source: https://github.com/MoonshotAI/kimi-code/blob/main/docs/en/release-notes/
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

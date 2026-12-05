@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 932b7a1c8548b034edb45f18de1b1e47a091cbcfd035052876169ac43de3ec38
+machine_hash: ef4a1f39d6ead3e3f50ab3a4326761c69fee85635fb8e6ca0c3cf2ffabba7559
 product: v0
 product_name: v0
 record:
@@ -47,12 +47,12 @@ record:
   title: 2 Interface Experience changes in Slash commands, the Shopify…
   type: change
 related_changes:
+- '[[Changes/Superwhisper/2026-07-20-you-can-now-transcribe-mov-video-files-directly-from-the-file-picker|Transcribe
+  .mov video files directly from the file picker]]'
 - '[[Changes/Superwhisper/2026-07-20-2-interface-experience-changes-in-superwhisper-macos-2-16-5|2
   Interface Experience changes in Superwhisper macOS 2.16.5]]'
 - '[[Changes/Codex CLI/2026-07-21-18-interface-experience-changes-in-rust-v0-145-0|18
   Interface Experience changes in rust-v0.145.0]]'
-- '[[Changes/Lovable/2026-07-21-invite-people-outside-your-workspace-to-an-internally-published-app|Invite
-  people outside your workspace to an internally published app]]'
 source_release: '[[Releases/v0/v0-2026-07-21-2026-07-21-009a4b0a|v0-2026-07-21-2026-07-21-009a4b0a]]'
 source_type: v0_changelog
 theme: interface-experience
@@ -64,6 +64,8 @@ type: change
 # 2 Interface Experience changes in Slash commands, the Shopify…
 
 **v0** · 2026-07-21 · [[Themes/interface-experience|Interface Experience]] · Digest · [Official source](https://v0.app/changelog#2026-07-21) · from [[Releases/v0/v0-2026-07-21-2026-07-21-009a4b0a|Slash commands, the Shopify integration, and a Snowflake reliability pass]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -82,7 +84,7 @@ Source: https://v0.app/changelog#2026-07-21
 - [[Changes/v0/2026-07-21-3-apps-and-integrations-changes-in-slash-commands-the-shopify|3 Apps and Integrations changes in Slash commands, the Shopify…]] · Apps and Integrations
 - [[Changes/v0/2026-07-21-design-systems-personal-scope-imports-save-to-your-own-memory-the-selector-reset|Design systems: personal-scope imports save to your own memory, the selector resets…]] · Memory and Personalization
 - [[Changes/v0/2026-07-21-canceled-plans-show-the-subscription-end-date-in-the-credit-balance-and-checkout|Canceled plans show the subscription end date in the credit balance, and checkout…]] · Pricing Model
-- [[Changes/v0/2026-07-21-typed-prompts-survive-clarifying-questions-permission-approvals-and-queued-submi|Typed prompts survive clarifying questions, permission approvals, and queued…]] · Safety and Privacy
+- [[Changes/v0/2026-07-21-typed-prompts-survive-clarifying-questions-permission-approvals-and-queued-submi|Typed prompts survive clarifying questions, permission approvals, and queued…]] · Interface Experience
 - [[Changes/v0/2026-07-21-agent-auto-pushes-retry-after-rebasing-when-a-push-is-rejected-as-non-fast-forwa|Agent auto-pushes retry after rebasing when a push is rejected as non-fast-forward…]] · Agent Mode
 - [[Changes/v0/2026-07-21-4-collaboration-changes-in-slash-commands-the-shopify|4 Collaboration changes in Slash commands, the Shopify…]] · Collaboration
 - [[Changes/v0/2026-07-21-enterprise-managed-users-are-surfaced-in-the-web-ui-and-their-profiles-are-alway|Enterprise Managed Users are surfaced in the web UI, and their profiles are always private]] · Enterprise and Administration
@@ -94,14 +96,14 @@ Source: https://v0.app/changelog#2026-07-21
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Interface Experience
 
-- Earlier: 2026-07-21 · Lovable · [[Changes/Lovable/2026-07-21-invite-people-outside-your-workspace-to-an-internally-published-app|Invite people outside your workspace to an internally published app]]
+- Earlier: 2026-07-21 · Codex CLI · [[Changes/Codex CLI/2026-07-21-18-interface-experience-changes-in-rust-v0-145-0|18 Interface Experience changes in rust-v0.145.0]]
 - Later: 2026-07-23 · GitHub Copilot CLI · [[Changes/GitHub Copilot CLI/2026-07-23-add-model-plan-or-model-plan-to-pick-a-model-used-while-in-plan-mode-pass-a-mode|Add /model plan (or /model --plan) to pick a model used while in plan mode]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: launch
-machine_hash: c76974e6dd880f2eb87e097e3970dd76abbc5bcfb2388c74ef9076bb999e23f7
+machine_hash: 0524b29338cac25f2f960dae53e229afe13bea1ce48e393ec86ee156f1c3bedc
 product: cursor
 product_name: Cursor
 record:
@@ -44,6 +44,14 @@ record:
   source_release: cursor-2026-09-10-cursor-projects-https-cursor-com-changelog-projects-105aab75
   source_type: cursor_changelog
   theme: agent-mode
+  theme_review:
+    rationale: 'Capability evidence also supports this primary theme: Keep Projects
+      running on a cloud computer and dispatch local testing to a local agent when
+      needed.'
+    reviewed_on: '2026-11-10'
+    reviewer: Codex · archived-evidence semantic review
+    source_sha256: 6b5be6f15d6ddede5a5361a8aa84bec44f84078ec6d25d13ed7c9dfc1d549fd2
+    theme: agent-mode
   title: Powered by Cloud Agents
   type: change
 related_changes:
@@ -64,6 +72,8 @@ type: change
 # Powered by Cloud Agents
 
 **Cursor** · 2026-09-10 · [[Themes/agent-mode|Agent Mode]] · Launch · [Official source](https://cursor.com/changelog/projects) · from [[Releases/Cursor/cursor-2026-09-10-cursor-projects-https-cursor-com-changelog-projects-105aab75|Cursor Projects]]
+
+Theme classification reviewed: 2026-11-10 · Codex · archived-evidence semantic review. This is not a capability launch-date review.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -90,7 +100,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

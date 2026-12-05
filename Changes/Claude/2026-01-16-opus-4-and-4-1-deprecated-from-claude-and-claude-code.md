@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: policy
-machine_hash: 570f145fc2f435815d133a9073f258737a474f0d6670bba341c913332301f00f
+machine_hash: 1bbd338ef20c2e049bc6df17c8a69e9c6e128c245929319a0392138120046c3e
 product: claude
 product_name: Claude
 record:
@@ -66,6 +66,8 @@ type: change
 # Opus 4 and 4.1 deprecated from Claude and Claude Code
 
 **Claude** · 2026-01-16 · [[Themes/model-support|Model Support]] · Policy · [Official source](https://support.claude.com/en/articles/12138966-release-notes#h_f2dfe03b6d) · from [[Releases/Claude/claude-2026-01-16-2026-01-16-d287c407|Claude updates — 2026-01-16]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -91,7 +93,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

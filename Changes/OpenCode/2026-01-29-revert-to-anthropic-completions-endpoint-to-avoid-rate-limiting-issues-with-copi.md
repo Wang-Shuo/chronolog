@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: e057afe3aedff108d79c104ae03cff2e777a7be70575c015ea8a24d9836cfa4f
+machine_hash: 04c45e227239cab74dbd6cf7049ec23c0578a9bb891f16126e1d6dc3e97a88fc
 product: opencode
 product_name: OpenCode
 record:
@@ -62,6 +62,8 @@ type: change
 # Revert to Anthropic completions endpoint to avoid rate limiting issues with copilot
 
 **OpenCode** · 2026-01-29 · [[Themes/editor-experience|Editor Experience]] · Launch · [Official source](https://opencode.ai/changelog/v1.1.42) · from [[Releases/OpenCode/opencode-2026-01-29-v1-1-42-6e6c04a1|v1.1.42]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -88,7 +90,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

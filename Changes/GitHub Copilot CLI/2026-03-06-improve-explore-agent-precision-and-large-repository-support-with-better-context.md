@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: change
-machine_hash: 900ae321bf818b50d85d27452f78878b49a67253f2e68ce804af26b49b75de11
+machine_hash: 0bcd9e9b3ff94a0a10343738f92e9c1388c8c445268ba92104bc6007ae51af65
 product: github-copilot-cli
 product_name: GitHub Copilot CLI
 record:
@@ -59,10 +59,10 @@ record:
     context sharing
   type: change
 related_changes:
+- '[[Changes/Codex CLI/2026-03-05-resuming-a-thread-now-preserves-its-stored-git-context-and-keeps-apps-enabled-av|Resuming
+  a thread now preserves its stored git context and keeps apps enabled…]]'
 - '[[Changes/Codex CLI/2026-03-05-3-context-window-changes-in-rust-v0-110-0|3 Context
   Window changes in rust-v0.110.0]]'
-- '[[Changes/GitHub Copilot CLI/2026-03-05-session-usage-metrics-requests-tokens-code-changes-are-now-persisted-to-events-j|Session
-  usage metrics (requests, tokens, code changes) are now persisted…]]'
 - '[[Changes/Ollama/2026-03-05-add-context-length-to-support-compaction-when-using-ollama-launch|Add
   context length to support compaction when using ollama launch]]'
 source_release: '[[Releases/GitHub Copilot CLI/github-copilot-cli-2026-03-06-v0-0-423-github-294013031-8fd55d5e|github-copilot-cli-2026-03-06-v0-0-423-github-294013031-8fd55d5e]]'
@@ -77,6 +77,8 @@ type: change
 # Improve explore agent precision and large repository support with better context sharing
 
 **GitHub Copilot CLI** · 2026-03-06 · [[Themes/context-window|Context Window]] · [Official source](https://github.com/github/copilot-cli/releases/tag/v0.0.423) · from [[Releases/GitHub Copilot CLI/github-copilot-cli-2026-03-06-v0-0-423-github-294013031-8fd55d5e|0.0.423]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -105,7 +107,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

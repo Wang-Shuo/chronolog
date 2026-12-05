@@ -1,23 +1,24 @@
 ---
 card_id: granola-2025-07-28-6e39cd
 date: '2025-07-28'
-description: 'Granola · 2025-07-28 · Automation and Scheduling: Granola is now connected
-  with Zapier! So you can connect your notes to over 8,000 apps and automate what…'
+description: 'Granola · 2025-07-28 · Apps and Integrations: Granola is now connected
+  with Zapier! So you can connect your notes to over 8,000 apps and automate what
+  happens…'
 diffusion:
-  first_in_tracked: '[[Changes/Descript/2019-09-18-change-gain-with-volume-automation|Change
-    gain, with volume automation]]'
+  first_in_tracked: '[[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If
+    you have a recording with each speaker with a different microphone, or saved…]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 2140
+  lag_days: 2418
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
-  theme: automation-scheduling
+  theme: apps-integrations
   tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 997cde1f869087414fb2dbb4f5f84701578a334b8a885076e3c4954c0d18cbed
+machine_hash: 688da35469ca1757064efd61373f03af8a771337f477c319694d9c96605f0d10
 product: granola
 product_name: Granola
 record:
@@ -39,19 +40,25 @@ record:
   slug: granola-is-now-connected-with-zapier-so-you-can-connect-your-notes-to-over-8-000
   source_release: granola-2025-07-28-https-www-granola-ai-updates-your-meeting-notes-now-connected-wi-c2775598
   source_type: granola_changelog
-  theme: automation-scheduling
+  theme: apps-integrations
+  theme_resolution: evidence-bound-semantic-review-v1
+  theme_review:
+    rationale: Zapier connects notes to other apps; automation is the integration
+      use case.
+    reviewed_on: '2026-11-10'
+    reviewer: Codex · archived-evidence semantic review
+    source_sha256: a1f50e87117ac324ad1b5bf098c8a73f73531a077cc700f4ed11625f992ebaa2
+    theme: apps-integrations
   title: Your meeting notes, now connected with 8,000+ apps
   type: change
 related_changes:
-- '[[Changes/Cline/2025-07-22-automate-announcement-display-for-major-minor-releases-by-kvyb-in-https-github-c|automate
-  announcement display for major.minor releases]]'
-- '[[Changes/Gemini CLI/2025-07-25-4-automation-and-scheduling-changes-in-v0-1-14|4
-  Automation and Scheduling changes in v0.1.14]]'
-- '[[Changes/Midjourney/2025-07-25-to-make-a-looping-video-use-loop-in-the-prompt|To
-  make a looping video, use --loop in the prompt]]'
+- '[[Changes/Devin/2025-07-28-slack-thread-mode-preference|Slack Thread Mode Preference]]'
+- '[[Changes/Dify/2025-07-28-2-apps-and-integrations-changes-in-1-7-1|2 Apps and Integrations
+  changes in 1.7.1]]'
+- '[[Changes/ElevenLabs/2025-07-28-sdks|SDKs]]'
 source_release: '[[Releases/Granola/granola-2025-07-28-https-www-granola-ai-updates-your-meeting-notes-now-connected-wi-c2775598|granola-2025-07-28-https-www-granola-ai-updates-your-meeting-notes-now-connected-wi-c2775598]]'
 source_type: granola_changelog
-theme: automation-scheduling
+theme: apps-integrations
 title: Your meeting notes, now connected with 8,000+ apps
 type: change
 ---
@@ -59,7 +66,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # Your meeting notes, now connected with 8,000+ apps
 
-**Granola** · 2025-07-28 · [[Themes/automation-scheduling|Automation and Scheduling]] · [Official source](https://www.granola.ai/updates/your-meeting-notes-now-connected-with-8000-apps) · from [[Releases/Granola/granola-2025-07-28-https-www-granola-ai-updates-your-meeting-notes-now-connected-wi-c2775598|Your meeting notes, now connected with 8,000+ apps]]
+**Granola** · 2025-07-28 · [[Themes/apps-integrations|Apps and Integrations]] · [Official source](https://www.granola.ai/updates/your-meeting-notes-now-connected-with-8000-apps) · from [[Releases/Granola/granola-2025-07-28-https-www-granola-ai-updates-your-meeting-notes-now-connected-wi-c2775598|Your meeting notes, now connected with 8,000+ apps]]
+
+Theme classification reviewed: 2026-11-10 · Codex · archived-evidence semantic review. This is not a capability launch-date review.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -73,16 +82,16 @@ type: change
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Automation and Scheduling
+## Nearby in Apps and Integrations
 
-- Earlier: 2025-07-25 · Midjourney · [[Changes/Midjourney/2025-07-25-to-make-a-looping-video-use-loop-in-the-prompt|To make a looping video, use --loop in the prompt]]
-- Later: 2025-07-30 · Gemini CLI · [[Changes/Gemini CLI/2025-07-30-4-automation-and-scheduling-changes-in-v0-1-15|4 Automation and Scheduling changes in v0.1.15]]
+- Earlier: 2025-07-28 · ElevenLabs · [[Changes/ElevenLabs/2025-07-28-sdks|SDKs]]
+- Later: 2025-07-29 · Cursor · [[Changes/Cursor/2025-07-29-extension-marketplace-supports-custom-urls|Extension marketplace supports custom URLs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-change-gain-with-volume-automation|Change gain, with volume automation]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

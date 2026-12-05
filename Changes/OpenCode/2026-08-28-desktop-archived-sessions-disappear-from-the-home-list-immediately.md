@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 89aaea7930bc0391f1f461e82bb8846c67827626f24310fe61980d44f806e307
+machine_hash: 346d650e8d89e8e3994a3f391f26c7e657713173beb263a4554f85c0ce87eeac
 product: opencode
 product_name: OpenCode
 record:
@@ -41,10 +41,10 @@ record:
   title: Desktop Archived sessions disappear from the Home list immediately
   type: change
 related_changes:
+- '[[Changes/GitHub Copilot CLI/2026-08-27-sandboxed-builds-on-windows-create-their-scratch-caches-on-first-run-so-cargo-go|Sandboxed
+  builds on Windows create their scratch caches on first run, so cargo, go…]]'
 - '[[Changes/OpenHands/2026-08-27-feat-add-linux-desktop-installer-build-ci-deb-maintainer-fix-by-georgeglarson-in|feat:
   add linux desktop installer build (CI + deb maintainer fix)]]'
-- '[[Changes/Qoder/2026-08-27-works-in-real-environments-with-browser-use-and-computer-use-qoder-can-operate-w|Works
-  in real environments]]'
 - '[[Changes/Gamma/2026-08-28-gamma-is-now-on-ios-and-android|Gamma is now on iOS
   and Android]]'
 source_release: '[[Releases/OpenCode/opencode-2026-08-28-v1-18-25-beb5a3f2|opencode-2026-08-28-v1-18-25-beb5a3f2]]'
@@ -58,6 +58,8 @@ type: change
 # Desktop Archived sessions disappear from the Home list immediately
 
 **OpenCode** · 2026-08-28 · [[Themes/mobile-desktop|Mobile and Desktop]] · [Official source](https://opencode.ai/changelog/v1.18.25) · from [[Releases/OpenCode/opencode-2026-08-28-v1-18-25-beb5a3f2|v1.18.25 + 1]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -83,7 +85,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

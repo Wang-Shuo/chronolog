@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 20b7af9211449649cb9a5780e32a772e237e5036e6a1f62f209efd71bc01ffca
+machine_hash: a6bc9d1c96f206321efc216fb22a825f5026bfcefec736da5880c4caf3c41fba
 product: lovable
 product_name: Lovable
 record:
@@ -55,8 +55,8 @@ record:
   title: Dashboard organization and navigation
   type: change
 related_changes:
-- '[[Changes/Ollama/2026-04-23-improved-reliability-of-the-openclaw-onboarding-flow-in-ollama-launch|Improved
-  reliability of the OpenClaw onboarding flow in ollama launch]]'
+- '[[Changes/GitHub Copilot CLI/2026-04-23-4-interface-experience-changes-in-v1-0-35|4
+  Interface Experience changes in v1.0.35]]'
 - '[[Changes/OpenCode/2026-04-23-desktop-keep-project-avatar-previews-consistent-between-the-sidebar-and-edit-dia|Desktop
   Keep project avatar previews consistent between the sidebar and edit dialog]]'
 - '[[Changes/GitHub Copilot CLI/2026-04-24-subcommand-picker-shows-a-selection-indicator-next-to-the-highlighted-item|Subcommand
@@ -72,6 +72,8 @@ type: change
 # Dashboard organization and navigation
 
 **Lovable** · 2026-04-24 · [[Themes/interface-experience|Interface Experience]] · Launch · [Official source](https://docs.lovable.dev/changelog) · from [[Releases/Lovable/lovable-2026-04-24-2026-04-24-4062672c|Lovable updates — 2026-04-24]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -106,10 +108,10 @@ type: change
 - [[Changes/Lovable/2026-04-24-knowledge-and-content-app-connectors-fireflies-gemini-enterprise-wordpress|Knowledge and content app connectors: Fireflies, Gemini Enterprise, WordPress]] · Model Support
 - [[Changes/Lovable/2026-04-24-labs-tab-the-labs-tab-has-been-removed-from-settings-github-branch-switching-is|Labs tab. The Labs tab has been removed from settings]] · Editor Experience
 - [[Changes/Lovable/2026-04-24-productivity-app-connectors-google-workspace-microsoft-365|Productivity app connectors: Google Workspace, Microsoft 365]] · Apps and Integrations
-- [[Changes/Lovable/2026-04-24-saml-2-0-single-sign-on-for-your-apps|SAML 2.0 single sign-on for your apps]] · Apps and Integrations
+- [[Changes/Lovable/2026-04-24-saml-2-0-single-sign-on-for-your-apps|SAML 2.0 single sign-on for your apps]] · Account and Access
 - [[Changes/Lovable/2026-04-24-chat-connectors-sentry-mcp|Chat connectors: Sentry MCP]] · Apps and Integrations
 - [[Changes/Lovable/2026-04-24-workspace-provisioning|Workspace provisioning]] · Enterprise and Administration
-- [[Changes/Lovable/2026-04-24-lovable-desktop-app|Lovable desktop app]] · Mobile and Desktop
+- [[Changes/Lovable/2026-04-24-lovable-desktop-app|Lovable desktop app]] · Apps and Integrations
 - [[Changes/Lovable/2026-04-24-public-project-visibility-public-project-visibility-has-been-removed-all-public|Public project visibility. Public project visibility has been removed]] · Other changes
 <!-- chronolog:end -->
 
@@ -123,7 +125,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

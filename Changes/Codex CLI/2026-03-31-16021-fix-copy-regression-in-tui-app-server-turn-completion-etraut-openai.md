@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: de165e47d35042f51ac8b49872ee4f23273e80259a6ba23074f991d093670540
+machine_hash: 04f107aefe78b2b7ea9af2ff1479c31febae021c1e22ed61d59c7105f9b0d53c
 product: codex-cli
 product_name: Codex CLI
 record:
@@ -57,6 +57,8 @@ type: change
 # #16021 Fix /copy regression in tui_app_server turn completion @etraut-openai
 
 **Codex CLI** · 2026-03-31 · [[Themes/editor-experience|Editor Experience]] · [Official source](https://github.com/openai/codex/releases/tag/rust-v0.118.0) · from [[Releases/Codex CLI/codex-cli-2026-03-31-rust-v0-118-0-github-303805427-02df59b6|0.118.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -93,7 +95,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

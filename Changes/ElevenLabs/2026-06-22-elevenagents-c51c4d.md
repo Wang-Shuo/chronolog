@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: launch
-machine_hash: 9e3db930c0075cfc9fa463c6d0540a5dac319de4c44cd325165a867d13b61a3a
+machine_hash: 162f3f185d1b12fcdaf10f7f4d5a0df401de0f8146a7bec5f9e45ed57404420e
 product: elevenlabs
 product_name: ElevenLabs
 record:
@@ -60,6 +60,8 @@ type: change
 # ElevenAgents
 
 **ElevenLabs** · 2026-06-22 · [[Themes/agent-mode|Agent Mode]] · Launch · [Official source](https://elevenlabs.io/docs/changelog/2026/6/22) · from [[Releases/ElevenLabs/elevenlabs-2026-06-22-2026-06-22-645b32b5|ElevenLabs updates — 2026-06-22]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -75,7 +77,6 @@ type: change
 - [[Changes/ElevenLabs/2026-06-22-elevenagents|ElevenAgents]] · Agent Mode
 - [[Changes/ElevenLabs/2026-06-22-workspaces|Workspaces]] · Model Support
 - [[Changes/ElevenLabs/2026-06-22-music|Music]] · Model Support
-- [[Changes/ElevenLabs/2026-06-22-sdk-releases|SDK Releases]] · Apps and Integrations
 - [[Changes/ElevenLabs/2026-06-22-mcp-server|MCP Server]] · Apps and Integrations
 - [[Changes/ElevenLabs/2026-06-22-dubbing|Dubbing]] · Model Support
 - [[Changes/ElevenLabs/2026-06-22-javascript-sdk|JavaScript SDK]] · Apps and Integrations
@@ -86,13 +87,13 @@ type: change
 ## Nearby in Agent Mode
 
 - Earlier: 2026-06-22 · Codex CLI · [[Changes/Codex CLI/2026-06-22-14-agent-mode-changes-in-rust-v0-142-0|14 Agent Mode changes in rust-v0.142.0]]
-- Later: 2026-06-22 · Google Antigravity · [[Changes/Google Antigravity/2026-06-22-new-entries-in-the-sensitive-paths-list-vscode-and-cache-are-now-recognized-as-s|New entries in the sensitive paths list]]
+- Later: 2026-06-22 · Kimi Code · [[Changes/Kimi Code/2026-06-22-allow-long-running-foreground-commands-and-subagents-to-be-moved-into-background|Allow long-running foreground commands and subagents to be moved into background…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

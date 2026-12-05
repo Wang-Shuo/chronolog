@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: pricing
-machine_hash: ab82bde0c2e7bcd46483e2967ae81a36362a0b55fa04c8696e797d2e9b01acff
+machine_hash: 3481d7d3b40c61401972b2681d2c4ec662a590994a75c72d235f74585c4a43d5
 product: descript
 product_name: Descript
 record:
@@ -64,6 +64,8 @@ type: change
 # Future Limits on AI Features
 
 **Descript** · 2024-06-04 · [[Themes/pricing-model|Pricing Model]] · Pricing · [Official source](https://feedback.descript.com/changelog/descript-season-6-release-version-91) · from [[Releases/Descript/descript-2024-06-04-665e365f94fa1d97d3fc73dc-63f9523b|Descript Season 6 - Release Version 91]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -75,11 +77,11 @@ type: change
 <!-- chronolog:begin region="context" -->
 ## Also in this release
 
-- [[Changes/Descript/2024-06-04-what-s-moving-where-a-high-level-overview|What’s Moving Where?]] · Interface Experience
+- [[Changes/Descript/2024-06-04-what-s-moving-where-a-high-level-overview|What’s Moving Where?]] · Files and Data
 - [[Changes/Descript/2024-06-04-sound-good|Sound Good]] · Voice and Audio
 - [[Changes/Descript/2024-06-04-publish-to-google-drive|Publish to Google Drive]] · Collaboration
 - [[Changes/Descript/2024-06-04-introducing-underlord|Introducing Underlord]] · Interface Experience
-- [[Changes/Descript/2024-06-04-music|Music]] · Music Generation
+- [[Changes/Descript/2024-06-04-music|Music]] · Files and Data
 - [[Changes/Descript/2024-06-04-the-new-and-improved-sidebar|The new and improved sidebar]] · Interface Experience
 - [[Changes/Descript/2024-06-04-layer|Layer]] · Voice and Audio
 - [[Changes/Descript/2024-06-04-canvas-selection-tools-and-improved-toolbars|Canvas selection tools and improved toolbars]] · Files and Data
@@ -101,7 +103,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

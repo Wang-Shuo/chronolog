@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: a03062a73a45eeafadaad34897cbf0b18debf89d6fd45207468e3af5fa61dbb7
+machine_hash: 1b833b464a833b85f8a7737debd23fb163f6e6ec3de9cc9098037266bc270e91
 product: claude-code
 product_name: Claude Code
 record:
@@ -42,9 +42,10 @@ record:
   title: 'Improved `/ultrareview`: faster launch with parallelized checks, diffstat…'
   type: change
 related_changes:
-- '[[Changes/Descript/2026-04-16-new-transitions|New Transitions]]'
 - '[[Changes/Descript/2026-04-16-we-ve-made-some-backend-improvements-that-should-result-in-better-performance-fo|We’ve
   made some backend improvements that should result in better performance…]]'
+- '[[Changes/OpenCode/2026-04-16-core-the-bash-tool-uses-less-memory-on-large-command-output|Core
+  The bash tool uses less memory on large command output]]'
 - '[[Changes/Windsurf/2026-04-16-various-bug-fixes-and-performance-improvements-for-improving-windsurf-2-0-auth-e|Various
   bug fixes and performance improvements for improving Windsurf 2.0 auth experience]]'
 source_release: '[[Releases/Claude Code/claude-code-2026-04-17-v2-1-113-github-310525785-1b5293ba|claude-code-2026-04-17-v2-1-113-github-310525785-1b5293ba]]'
@@ -58,6 +59,8 @@ type: change
 # Improved `/ultrareview`: faster launch with parallelized checks, diffstat…
 
 **Claude Code** · 2026-04-17 · [[Themes/reliability-performance|Reliability and Performance]] · [Official source](https://github.com/anthropics/claude-code/releases/tag/v2.1.113) · from [[Releases/Claude Code/claude-code-2026-04-17-v2-1-113-github-310525785-1b5293ba|v2.1.113]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -88,7 +91,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

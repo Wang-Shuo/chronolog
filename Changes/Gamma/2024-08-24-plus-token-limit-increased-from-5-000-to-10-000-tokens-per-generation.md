@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 4510e2806572dcc5277e514aa84c3bf9c74567feda550ec2ac4993cb1b28fb0a
+machine_hash: 6db4a4689bd5302ef166d889241153591ec8f3720618651137ff4c91e29e4d39
 product: gamma
 product_name: Gamma
 record:
@@ -58,6 +58,8 @@ type: change
 # **Plus:** Token limit increased from 5,000 to **10,000** tokens per generation
 
 **Gamma** · 2024-08-24 · [[Themes/context-window|Context Window]] · [Official source](https://ideas.gamma.app/changelog/token-limits-increased-for-plus-and-pro-plans) · from [[Releases/Gamma/gamma-2024-08-24-66c8f84a6e2b7d475b2e65c3-a3380678|Token limits increased for Plus and Pro plans!]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -82,7 +84,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

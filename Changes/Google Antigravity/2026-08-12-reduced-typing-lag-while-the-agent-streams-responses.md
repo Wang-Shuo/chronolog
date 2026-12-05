@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: change
-machine_hash: e791eea17307547cc72e078fd379663b07d03b23c686e2e8cba5b89b46a7bdfe
+machine_hash: 2fa98b799b461efb2c86ffa9329592d2f51e519a25d0109c9df2dc065b4f9f25
 product: google-antigravity
 product_name: Google Antigravity
 record:
@@ -60,6 +60,8 @@ type: change
 # Reduced typing lag while the agent streams responses
 
 **Google Antigravity** · 2026-08-12 · [[Themes/agent-mode|Agent Mode]] · [Official source](https://antigravity.google/releases?tab=ide&version=2.5.2) · from [[Releases/Google Antigravity/google-antigravity-2026-08-12-rel-ide-2-5-2-37e14a82|IDE v2.5.2 — Queued Messages, File Attachments, and Performance Improvements]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -89,7 +91,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

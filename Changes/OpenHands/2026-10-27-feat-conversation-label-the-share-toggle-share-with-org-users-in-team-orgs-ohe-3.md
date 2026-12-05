@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: db592595c2aedb230c9e2b5849ea7d0c004d8c77a4fd1a426c2f501fb2a48f01
+machine_hash: 81f1e253f0c866a3bd93285a9c06f7f3e8875e4603c8d9a540872eff6788d4b1
 product: openhands
 product_name: OpenHands
 record:
@@ -43,8 +43,8 @@ record:
     orgs (OHE-3765)'
   type: change
 related_changes:
-- '[[Changes/Microsoft 365 Copilot/2026-10-27-use-copilot-chat-after-a-call-in-queues-app-windows-mac-teams|Use
-  Copilot Chat after a call in Queues app Windows, Mac (Teams)]]'
+- '[[Changes/Krea/2026-10-27-share-nodes-projects-with-your-organization|Share Nodes
+  projects with your organization]]'
 - '[[Changes/OpenClaw/2026-10-27-malformed-microsoft-teams-message-html-no-longer-causes-the-parsing-stalls-that|Malformed
   Microsoft Teams message HTML no longer causes the parsing stalls…]]'
 - '[[Changes/OpenCode/2026-10-27-core-honor-shared-parallel-tool-call-and-service-tier-settings-for-groq|Core
@@ -61,6 +61,8 @@ type: change
 # feat(conversation): label the share toggle "Share with Org users" in team orgs (OHE-3765)
 
 **OpenHands** · 2026-10-27 · [[Themes/collaboration|Collaboration]] · [Official source](https://github.com/OpenHands/OpenHands/releases/tag/v1.34.0) · from [[Releases/OpenHands/openhands-2026-10-27-v1-34-0-github-425575573-3f638892|v1.34.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -77,11 +79,11 @@ type: change
 - [[Changes/OpenHands/2026-10-27-refactor-extensions-name-dialog-viewport-limits-by-enyst-in-https-github-com-ope|refactor(extensions): name dialog viewport limits]] · Apps and Integrations
 - [[Changes/OpenHands/2026-10-27-the-app-isn-t-signed-with-an-apple-developer-id-yet-so-macos-may-call-a|The app isn't signed with an Apple Developer ID yet, so macOS may call a]] · Mobile and Desktop
 - [[Changes/OpenHands/2026-10-27-feat-verify-stand-in-for-digitalocean-so-managed-agents-can-be-verified-by-enyst|feat(verify): stand in for DigitalOcean so Managed Agents can be verified]] · Agent Mode
-- [[Changes/OpenHands/2026-10-27-refactor-settings-use-existing-model-profile-theme-aliases-by-enyst-in-https-git|refactor(settings): use existing model-profile theme aliases]] · Model Support
 - [[Changes/OpenHands/2026-10-27-feat-canvas-per-conversation-docker-runtime-and-settings-runtime-page-by-vascosc|feat(canvas): per-conversation Docker runtime and Settings → Runtime page]] · Files and Data
 - [[Changes/OpenHands/2026-10-27-6-automation-and-scheduling-changes-in-v1-34-0|6 Automation and Scheduling changes in v1.34.0]] · Automation and Scheduling
 - [[Changes/OpenHands/2026-10-27-feat-sidebar-start-a-new-conversation-in-the-row-s-sandbox-ohe-3689-by-hieptl-in|feat(sidebar): start a new conversation in the row's sandbox (OHE-3689)]] · Safety and Privacy
 - [[Changes/OpenHands/2026-10-27-18-other-changes-in-v1-34-0|18 other changes in v1.34.0]] · Other changes
+- [[Changes/OpenHands/2026-10-27-refactor-settings-use-existing-model-profile-theme-aliases-by-enyst-in-https-git|refactor(settings): use existing model-profile theme aliases]] · Other changes
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
@@ -94,7 +96,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
+- Earliest classified record in the tracked set (unreviewed): 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

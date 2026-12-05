@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: c4cd5a3e36a75183f72089e73a4c786fa995705d8099141c75302d98461ae4df
+machine_hash: da50bc55e001fae899790e5e083e5d10aba8367d5e080ce39ff905f3e4267ab9
 product: ollama
 product_name: Ollama
 record:
@@ -62,6 +62,8 @@ type: change
 # 3 Multimodal Input changes in v0.1.23
 
 **Ollama** · 2024-02-02 · [[Themes/multimodal|Multimodal Input]] · Digest · [Official source](https://github.com/ollama/ollama/releases/tag/v0.1.23) · from [[Releases/Ollama/ollama-2024-02-02-v0-1-23-github-139618642-fffe661f|v0.1.23]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -95,7 +97,7 @@ Source: https://github.com/ollama/ollama/releases/tag/v0.1.23
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

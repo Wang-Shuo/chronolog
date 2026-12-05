@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: launch
-machine_hash: c77d3fad80248b5b9460e68d6819c52cc1d0da343350dd2b1644535e555cf30e
+machine_hash: 15e3ed82e0700822ff48f762f41f92ef476c7028b936b0a8b35ff72046a2294a
 product: notion
 product_name: Notion
 record:
@@ -78,6 +78,8 @@ type: change
 # Anything you can do in Notion, your Agent can do (across dozens of pages at once)
 
 **Notion** · 2025-09-18 · [[Themes/agent-mode|Agent Mode]] · Launch · [Official source](https://www.notion.com/releases/2025-09-18) · from [[Releases/Notion/notion-2025-09-18-https-www-notion-com-releases-2025-09-18-c029ddc5|Notion 3.0: Agents]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -113,7 +115,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

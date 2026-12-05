@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 42d75f8291a1238d4c07a8efff45cb93cb2ea99c65349f7fdf05454edeffaca4
+machine_hash: 57d948c547b205ace05828244a510553608a70c30f6419963f52db35da2bada8
 product: devin
 product_name: Devin
 record:
@@ -62,6 +62,8 @@ type: change
 # Microsoft 365 MCP Requests Write Scopes by Default
 
 **Devin** · 2026-09-25 · [[Themes/apps-integrations|Apps and Integrations]] · Launch · [Official source](https://docs.devin.ai/release-notes/2026) · from [[Releases/Devin/devin-2026-09-25-2026-09-25-5a45f4f9|Devin updates — 2026-09-25]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -103,7 +105,7 @@ type: change
 - [[Changes/Devin/2026-09-25-enterprise-plugins-settings-page|Enterprise Plugins Settings Page]] · Apps and Integrations
 - [[Changes/Devin/2026-09-25-pr-link-hover-card-opens-the-owning-session|PR Link Hover Card Opens the Owning Session]] · Apps and Integrations
 - [[Changes/Devin/2026-09-25-azure-devops-pipeline-logs-and-self-hosted-servers|Azure DevOps: Pipeline Logs and Self-Hosted Servers]] · Developer Workflow
-- [[Changes/Devin/2026-09-25-microsoft-teams-approve-network-access-from-the-card|Microsoft Teams: Approve Network Access from the Card]] · Collaboration
+- [[Changes/Devin/2026-09-25-microsoft-teams-approve-network-access-from-the-card|Microsoft Teams: Approve Network Access from the Card]] · Safety and Privacy
 - [[Changes/Devin/2026-09-25-child-sessions-start-with-their-parent-s-context|Child Sessions Start with Their Parent's Context]] · Context Window
 - [[Changes/Devin/2026-09-25-devin-can-target-a-specific-uploaded-plugin|Devin Can Target a Specific Uploaded Plugin]] · Apps and Integrations
 <!-- chronolog:end -->
@@ -118,7 +120,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

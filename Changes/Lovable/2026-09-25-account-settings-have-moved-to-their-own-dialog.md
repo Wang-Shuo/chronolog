@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: e2766ecc602e81e87d26a3c5ea140fc615d73402d430e1550e3a18532cf23b99
+machine_hash: 7dbbb2e612919821c36c72a87d10e2d762aabcc7f74a0a2122beb3d7463d1190
 product: lovable
 product_name: Lovable
 record:
@@ -71,12 +71,12 @@ record:
   title: Account settings have moved to their own dialog
   type: change
 related_changes:
-- '[[Changes/Codex CLI/2026-09-25-2-safety-and-privacy-changes-in-rust-v0-157-0|2
-  Safety and Privacy changes in rust-v0.157.0]]'
 - '[[Changes/Devin/2026-09-25-github-enterprise-server-role-mirroring-and-team-sync|GitHub
   Enterprise Server: Role Mirroring and Team Sync]]'
 - '[[Changes/Devin/2026-09-25-runtime-validation-evidence-in-scan-reports|Runtime-Validation
   Evidence in Scan Reports]]'
+- '[[Changes/Devin/2026-09-25-microsoft-teams-approve-network-access-from-the-card|Microsoft
+  Teams: Approve Network Access from the Card]]'
 source_release: '[[Releases/Lovable/lovable-2026-09-25-2026-09-25-5a45f4f9|lovable-2026-09-25-2026-09-25-5a45f4f9]]'
 source_type: lovable_changelog
 theme: safety-privacy
@@ -88,6 +88,8 @@ type: change
 # Account settings have moved to their own dialog
 
 **Lovable** · 2026-09-25 · [[Themes/safety-privacy|Safety and Privacy]] · Launch · [Official source](https://docs.lovable.dev/changelog) · from [[Releases/Lovable/lovable-2026-09-25-2026-09-25-5a45f4f9|Lovable updates — 2026-09-25]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -107,14 +109,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Safety and Privacy
 
-- Earlier: 2026-09-25 · Devin · [[Changes/Devin/2026-09-25-runtime-validation-evidence-in-scan-reports|Runtime-Validation Evidence in Scan Reports]]
+- Earlier: 2026-09-25 · Devin · [[Changes/Devin/2026-09-25-microsoft-teams-approve-network-access-from-the-card|Microsoft Teams: Approve Network Access from the Card]]
 - Later: 2026-09-25 · OpenHands · [[Changes/OpenHands/2026-09-25-fix-mcp-keep-oauth-credentials-on-cloud-saves-and-skip-consent-when-tokens-still|fix(mcp): keep OAuth credentials on cloud saves and skip consent when tokens still work]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

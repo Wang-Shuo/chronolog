@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: d0c714b3ce6ee352eb0cce5f9559c9708f20ad124df9f90c3f5d392e9218098b
+machine_hash: 059ac305b20a11fc132e78a46656aa330f587c78556e8e94a5998d42f315baba
 product: descript
 product_name: Descript
 record:
@@ -53,8 +53,8 @@ record:
 related_changes:
 - '[[Changes/Synthesia/2021-09-23-you-can-now-preview-the-video-before-clicking-generate|Video
   previews]]'
-- '[[Changes/Synthesia/2021-11-26-you-can-now-embed-synthesia-videos-directly-on-your-website-edits-in-studio-upda|Video
-  embeds]]'
+- '[[Changes/Descript/2021-11-16-pause-screen-recordings-on-macos|Pause screen recordings
+  on macOS]]'
 - '[[Changes/Descript/2021-12-07-users-experiencing-unexpected-performance-issues-high-cpu-usage-or-spinning-fans|Users
   experiencing unexpected performance issues, high CPU usage, or spinning fans…]]'
 source_release: '[[Releases/Descript/descript-2021-12-21-6390c9dd4a4a0d64fa56493c-14de707a|descript-2021-12-21-6390c9dd4a4a0d64fa56493c-14de707a]]'
@@ -68,6 +68,8 @@ type: change
 # Automatically assign multicam (early access feature)
 
 **Descript** · 2021-12-21 · [[Themes/multimodal|Multimodal Input]] · Launch · [Official source](https://feedback.descript.com/changelog/version-29-release) · from [[Releases/Descript/descript-2021-12-21-6390c9dd4a4a0d64fa56493c-14de707a|Version 29 Release]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -97,7 +99,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

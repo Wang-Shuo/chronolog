@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: f2e9d5a6624d08e548b9880de06150e525754007ff1d80cb0e1fd21e86d50f99
+machine_hash: 03ffea3461a569e57e9bf4a78b8749a3b531906b73b2e530bd034473b57b11ae
 product: github-copilot-cli
 product_name: GitHub Copilot CLI
 record:
@@ -65,6 +65,8 @@ type: change
 # In the /every schedule manager, x now removes the highlighted schedule even after…
 
 **GitHub Copilot CLI** · 2026-11-06 · [[Themes/automation-scheduling|Automation and Scheduling]] · [Official source](https://github.com/github/copilot-cli/releases/tag/v1.0.106) · from [[Releases/GitHub Copilot CLI/github-copilot-cli-2026-11-06-v1-0-106-github-435988160-ec5b15d4|1.0.106]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -107,7 +109,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-change-gain-with-volume-automation|Change gain, with volume automation]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-change-gain-with-volume-automation|Change gain, with volume automation]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

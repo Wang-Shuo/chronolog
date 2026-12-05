@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: launch
-machine_hash: f2e04e904da323da7e57024cd339dafe283ee4186bca0151148762eb683aefd2
+machine_hash: 7cd751eeb064edc2d1c68036bf7fbda66d1554af8b65304b1bcf11059495bc31
 product: cursor
 product_name: Cursor
 record:
@@ -79,6 +79,8 @@ type: change
 # Sandbox network access controls
 
 **Cursor** · 2026-02-17 · [[Themes/safety-privacy|Safety and Privacy]] · Launch · [Official source](https://cursor.com/changelog/2-5) · from [[Releases/Cursor/cursor-2026-02-17-2-5-https-cursor-com-changelog-2-5-82892320|Plugins, Sandbox Access Controls, and Async Subagents]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -121,7 +123,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

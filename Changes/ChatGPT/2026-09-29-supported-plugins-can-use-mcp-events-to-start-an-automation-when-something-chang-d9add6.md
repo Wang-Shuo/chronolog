@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 1aa853ab2dc4ec676333ca0ce4e8f5e9c194894d73f4595ed53628e84fb0c628
+machine_hash: 52cac778ad58da88448f00bfd301b8501e811e815f9d5d464fb6f905505e715c
 product: chatgpt
 product_name: ChatGPT
 record:
@@ -80,6 +80,8 @@ type: change
 # Start automations from connected-app events
 
 **ChatGPT** · 2026-09-29 · [[Themes/apps-integrations|Apps and Integrations]] · [Official source](https://help.openai.com/en/articles/6825453-chatgpt-release-notes#start-automations-from-connected-app-events) · from [[Releases/ChatGPT/chatgpt-2026-09-29-start-automations-from-connected-app-events-9ef6c936|Start automations from connected-app events]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -104,7 +106,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 5306f20cad0ba824dc461160be477c63bb1d3fa1b53746b1c9d7cf9b6134e3e8
+machine_hash: c903f17684fac9f1ffead92055d4b7b3b81e95bcbf26352403aa295fd1c495dc
 product: kimi-code
 product_name: Kimi Code
 record:
@@ -63,6 +63,8 @@ type: change
 # Append the current todo list as markdown to compaction summaries before writing them…
 
 **Kimi Code** · 2026-06-02 · [[Themes/context-window|Context Window]] · [Official source](https://github.com/MoonshotAI/kimi-code/blob/main/docs/en/release-notes/changelog.md) · from [[Releases/Kimi Code/kimi-code-2026-06-02-0-8-0-0208d31a|Kimi Code 0.8.0 (2026-06-02)]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,13 +88,13 @@ type: change
 ## Nearby in Context Window
 
 - Earlier: 2026-06-01 · Open WebUI · [[Changes/Open WebUI/2026-06-01-4-context-window-changes-in-v0-9-6|4 Context Window changes in v0.9.6]]
-- Later: 2026-06-03 · Gemini CLI · [[Changes/Gemini CLI/2026-06-03-feat-context-complete-simplification-work-by-joshualitt-in-https-github-com-goog|feat(context): Complete simplification work]]
+- Later: 2026-06-03 · Ollama · [[Changes/Ollama/2026-06-03-the-llama-cpp-backend-now-includes-cached-prompt-tokens-in-token-accounting-impr|The llama.cpp backend now includes cached prompt tokens in token accounting…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

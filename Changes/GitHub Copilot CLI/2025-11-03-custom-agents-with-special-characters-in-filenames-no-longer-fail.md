@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: da229ce7428e6b8645e192f69b13cf876a9c0e6e9ff10da964e54b592afa30a9
+machine_hash: 1279b110be5718677c69545db2538ae65be2f3edfca8044d3c7c29f27f7f6430
 product: github-copilot-cli
 product_name: GitHub Copilot CLI
 record:
@@ -41,12 +41,12 @@ record:
   title: Custom agents with special characters in filenames no longer fail
   type: change
 related_changes:
+- '[[Changes/Gemini CLI/2025-10-29-chore-subagents-remove-legacy-subagent-code-by-abhipatel12-in-https-github-com-g|chore(subagents):
+  Remove legacy subagent code]]'
 - '[[Changes/Codex CLI/2025-10-30-3-agent-mode-changes-in-rust-v0-52-0|3 Agent Mode
   changes in rust-v0.52.0]]'
 - '[[Changes/Devin/2025-10-31-unified-agent-selection-experience|Unified Agent Selection
   Experience]]'
-- '[[Changes/Gamma/2025-11-03-now-when-you-edit-an-ai-generated-image-with-agent-those-changes-are-automatical|Now
-  when you edit an AI-generated image with Agent, those changes are automatically…]]'
 source_release: '[[Releases/GitHub Copilot CLI/github-copilot-cli-2025-11-03-v0-0-354-github-259401997-a713a92b|github-copilot-cli-2025-11-03-v0-0-354-github-259401997-a713a92b]]'
 source_type: github_releases
 theme: agent-mode
@@ -58,6 +58,8 @@ type: change
 # Custom agents with special characters in filenames no longer fail
 
 **GitHub Copilot CLI** · 2025-11-03 · [[Themes/agent-mode|Agent Mode]] · [Official source](https://github.com/github/copilot-cli/releases/tag/v0.0.354) · from [[Releases/GitHub Copilot CLI/github-copilot-cli-2025-11-03-v0-0-354-github-259401997-a713a92b|0.0.354]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -79,14 +81,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Agent Mode
 
-- Earlier: 2025-11-03 · Gamma · [[Changes/Gamma/2025-11-03-now-when-you-edit-an-ai-generated-image-with-agent-those-changes-are-automatical|Now when you edit an AI-generated image with Agent, those changes are automatically…]]
+- Earlier: 2025-10-31 · Devin · [[Changes/Devin/2025-10-31-unified-agent-selection-experience|Unified Agent Selection Experience]]
 - Later: 2025-11-04 · Gemini CLI · [[Changes/Gemini CLI/2025-11-04-add-regression-tests-for-shell-command-parsing-by-cornmander-in-https-github-com|Add regression tests for shell command parsing]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

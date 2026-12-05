@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: ecdc388e6f1467570040a1d5e90655a85868f2a22484badd0483fcd8a89c9e51
+machine_hash: a00b668903216a39fc4f23ded73b9ca18440e491553dd319e3015dae926fbd74
 product: dify
 product_name: Dify
 record:
@@ -58,6 +58,8 @@ type: change
 # feat: add grok-2-1212 and grok-2-vision-1212
 
 **Dify** · 2024-12-16 · [[Themes/multimodal|Multimodal Input]] · [Official source](https://github.com/langgenius/dify/releases/tag/0.14.0) · from [[Releases/Dify/dify-2024-12-16-0-14-0-github-190879511-d35927cf|v0.14.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -82,13 +84,13 @@ type: change
 ## Nearby in Multimodal Input
 
 - Earlier: 2024-12-12 · ChatGPT · [[Changes/ChatGPT/2024-12-12-use-the-controls-at-the-bottom-of-the-screen-like-the-camera-button-below-to-get|Use the controls at the bottom of the screen, like the camera button below, to get started]]
-- Later: 2025-02-11 · Descript · [[Changes/Descript/2025-02-11-eye-contact|Eye contact]]
+- Later: 2024-12-25 · Open WebUI · [[Changes/Open WebUI/2024-12-25-quick-screen-capture-button-effortlessly-capture-your-screen-with-a-single-click|📸 Quick Screen Capture Button]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

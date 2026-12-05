@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 14ad95f328cc7ff43405ff418b588f6cb69853b056a694dc94f9f0eb30962712
+machine_hash: 940a4f243dd60eb2698402c1bb0d320009df5597db65db74d10bfd91c69903f9
 product: raycast
 product_name: Raycast
 record:
@@ -59,8 +59,8 @@ record:
   title: Meet your Raycast Wrapped
   type: change
 related_changes:
-- '[[Changes/Raycast/2022-10-26-root-search-newly-installed-apps-and-extensions-are-up-ranked-and-get-suggested|Root
-  Search: Newly installed apps and extensions are up-ranked and get suggested]]'
+- '[[Changes/Raycast/2022-10-12-search-finder-aliases-are-now-followed-when-indexing-apps|Search
+  : Finder aliases are now followed when indexing apps]]'
 - '[[Changes/Raycast/2022-10-26-double-tap-hotkeys|Double-Tap Hotkeys]]'
 - '[[Changes/Notion/2022-11-08-connect-notion-s-people-property-in-synced-databases-for-github-and-jira|Connect
   Notion’s “People” property in Synced Databases for GitHub and Jira]]'
@@ -75,6 +75,8 @@ type: change
 # Meet your Raycast Wrapped
 
 **Raycast** · 2022-12-15 · [[Themes/apps-integrations|Apps and Integrations]] · Launch · [Official source](https://www.raycast.com/changelog/macos-v1/1-45-0) · from [[Releases/Raycast/raycast-2022-12-15-macos-v1-1-45-0-229e49d5|Raycast macos-v1 1.45.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -108,7 +110,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

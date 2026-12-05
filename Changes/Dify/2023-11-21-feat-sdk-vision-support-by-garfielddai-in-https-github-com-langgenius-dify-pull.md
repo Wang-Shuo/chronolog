@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 0f8e6a7443fb04825516f066d8f25b452b5aa977b4b06f3d7c850a5db40aaa82
+machine_hash: 242c60e4b7bd63414d67533cb41e2d599531312ed3da235f2b1953e82316818c
 product: dify
 product_name: Dify
 record:
@@ -59,6 +59,8 @@ type: change
 # Feat/sdk vision support
 
 **Dify** · 2023-11-21 · [[Themes/multimodal|Multimodal Input]] · [Official source](https://github.com/langgenius/dify/releases/tag/0.3.31) · from [[Releases/Dify/dify-2023-11-21-0-3-31-github-130614518-7f099d89|v0.3.31]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,7 +89,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

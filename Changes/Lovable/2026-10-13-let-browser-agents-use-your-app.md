@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: launch
-machine_hash: 0d442683952c1a5b4fdd1dd82cdf772519c7c425c291968ff07f05ce34b0e043
+machine_hash: ca2bb1ef70707c91655972744b1f469d03df9c39178fddd655fc6b437036acf0
 product: lovable
 product_name: Lovable
 record:
@@ -72,6 +72,8 @@ type: change
 # Let browser agents use your app
 
 **Lovable** · 2026-10-13 · [[Themes/agent-mode|Agent Mode]] · Launch · [Official source](https://docs.lovable.dev/changelog) · from [[Releases/Lovable/lovable-2026-10-13-2026-10-13-315d8911|Lovable updates — 2026-10-13]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -99,7 +101,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: change
-machine_hash: 9916651fcacf4b4d4e65c7ee68e9cc40494dc0d2a167fa97c038c7fb1546fab0
+machine_hash: 9c57f5a2367423ed9702c61dd6fcd00c254c2205f20658aa4f37b1d7c3d37044
 product: opencode
 product_name: OpenCode
 record:
@@ -58,6 +58,8 @@ type: change
 # Core Added a configurable default shell for terminals and agent shell commands…
 
 **OpenCode** · 2026-04-27 · [[Themes/agent-mode|Agent Mode]] · [Official source](https://opencode.ai/changelog/v1.14.28) · from [[Releases/OpenCode/opencode-2026-04-27-v1-14-28-ede0349b|v1.14.28 + 1]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -84,7 +86,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

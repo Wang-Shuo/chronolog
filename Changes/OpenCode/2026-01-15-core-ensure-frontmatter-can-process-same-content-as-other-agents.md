@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: e0dc72c4f82e7fe215ebb4bb9f90ac6baefa3bae3ca06ab492ded1ea3e481ebc
+machine_hash: 7739695b8a76c4c65e4b96f6553711715fdfa675f7c0774bece7b621a6927b37
 product: opencode
 product_name: OpenCode
 record:
@@ -57,6 +57,8 @@ type: change
 # Core Ensure frontmatter can process same content as other agents
 
 **OpenCode** · 2026-01-15 · [[Themes/agent-mode|Agent Mode]] · [Official source](https://opencode.ai/changelog/v1.1.23) · from [[Releases/OpenCode/opencode-2026-01-15-v1-1-23-b45da901|v1.1.23]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -88,7 +90,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

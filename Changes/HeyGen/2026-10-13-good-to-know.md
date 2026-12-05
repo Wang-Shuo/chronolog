@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 1a73b2881493b5d2028ed2fb425e557173274183b842f5121439dea9a03dec64
+machine_hash: bfafdf8f9fa9c5ef6d24934bb8c5625f1786bf86889514a25567085659f2c5e6
 product: heygen
 product_name: HeyGen
 record:
@@ -59,8 +59,8 @@ record:
   title: Good to know
   type: change
 related_changes:
-- '[[Changes/HeyGen/2026-10-13-here-s-what-s-new-in-the-heygen-api-this-month-the-heygen-video-api-is-live-you|Here''s
-  what''s new in the HeyGen API this month]]'
+- '[[Changes/HeyGen/2026-10-13-heygen-voice-professional-voice-clone|HeyGen Voice:
+  Professional Voice Clone]]'
 - '[[Changes/HeyGen/2026-10-13-orca-similarity-and-delivery-presets|Orca similarity
   and delivery presets]]'
 - '[[Changes/HeyGen/2026-10-13-auto-in-the-ai-studio-voice-engine-menu|Auto in the
@@ -76,6 +76,8 @@ type: change
 # Good to know
 
 **HeyGen** · 2026-10-13 · [[Themes/voice|Voice and Audio]] · Launch · [Official source](https://heygen.noticeable.news/publications/october-2026-enterprise-api-releases) · from [[Releases/HeyGen/heygen-2026-10-13-https-heygen-noticeable-news-publications-october-2026-enterpris-cc77e6d1|October 2026 Enterprise API Releases]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -93,12 +95,12 @@ type: change
 
 - [[Changes/HeyGen/2026-10-13-edit-specific-scenes-in-video-agent|Edit specific scenes in Video Agent]] · Agent Mode
 - [[Changes/HeyGen/2026-10-13-heygen-voice-professional-voice-clone|HeyGen Voice: Professional Voice Clone]] · Voice and Audio
-- [[Changes/HeyGen/2026-10-13-here-s-what-s-new-in-the-heygen-api-this-month-the-heygen-video-api-is-live-you|Here's what's new in the HeyGen API this month]] · Voice and Audio
 - [[Changes/HeyGen/2026-10-13-folders|Folders]] · Video Generation
 - [[Changes/HeyGen/2026-10-13-look-packs-over-the-api|Look Packs over the API]] · Enterprise and Administration
 - [[Changes/HeyGen/2026-10-13-create-templates-through-the-api|Create templates through the API]] · Multimodal Input
 - [[Changes/HeyGen/2026-10-13-elevenlabs-v4-for-speech|ElevenLabs v4 for speech]] · Model Support
 - [[Changes/HeyGen/2026-10-13-heygen-video-1-0-api|HeyGen Video 1.0 API]] · Video Generation
+- [[Changes/HeyGen/2026-10-13-here-s-what-s-new-in-the-heygen-api-this-month-the-heygen-video-api-is-live-you|Here's what's new in the HeyGen API this month]] · Other changes
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
@@ -111,7 +113,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 4567a328a9c9fba56c857e72090071f546bf94f8c36695a4e2a5cbbbcbf31baf
+machine_hash: ba0d742465a5aa5d18f7f11921377b550e7473136843cc8f3e4f3644b48ca297
 product: github-copilot-cli
 product_name: GitHub Copilot CLI
 record:
@@ -61,6 +61,8 @@ type: change
 # LSP language servers correctly initialize on Windows using proper file URI paths
 
 **GitHub Copilot CLI** · 2026-04-14 · [[Themes/developer-workflow|Developer Workflow]] · [Official source](https://github.com/github/copilot-cli/releases/tag/v1.0.26) · from [[Releases/GitHub Copilot CLI/github-copilot-cli-2026-04-14-v1-0-26-github-308996136-aa8c4bf2|1.0.26]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -90,7 +92,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
+- Earliest classified record in the tracked set (unreviewed): 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

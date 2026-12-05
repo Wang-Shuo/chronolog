@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 708a436546da9dd9b3ae10eeb3b41c1f4496ddf8459263eebbbe47eb89a0baa6
+machine_hash: 19c60fa7c2d3772de4b21681b6a34f36fa1f7ba14ab7657df877d2489b68094e
 product: github-copilot-cli
 product_name: GitHub Copilot CLI
 record:
@@ -70,6 +70,8 @@ type: change
 # /context shows correct token limits for all models instead of always showing 128k
 
 **GitHub Copilot CLI** · 2026-05-14 · [[Themes/context-window|Context Window]] · [Official source](https://github.com/github/copilot-cli/releases/tag/v1.0.48) · from [[Releases/GitHub Copilot CLI/github-copilot-cli-2026-05-14-v1-0-48-github-322570462-ca4cae52|1.0.48]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -98,7 +100,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

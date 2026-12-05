@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 4597456cf7effb961279ace040d39eb74599e4a00baa3c32e5f8805f5146fbdf
+machine_hash: 805b8d11273436080f7a41869ff39d9a1213e8e26f312763a2f2a1a2e553edb6
 product: open-webui
 product_name: Open WebUI
 record:
@@ -64,6 +64,8 @@ type: change
 # **🚀 WebSocket Redis Support**
 
 **Open WebUI** · 2024-09-21 · [[Themes/reliability-performance|Reliability and Performance]] · [Official source](https://github.com/open-webui/open-webui/releases/tag/v0.3.23) · from [[Releases/Open WebUI/open-webui-2024-09-21-v0-3-23-github-176209943-02641eae|v0.3.23]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -92,7 +94,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

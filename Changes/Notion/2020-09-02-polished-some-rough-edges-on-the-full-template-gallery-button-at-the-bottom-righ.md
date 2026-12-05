@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 0b6bd42ea978461ee0e27e7a10d45433e2be04757449eb5b0cb1cce5c1df670b
+machine_hash: f26220d18ab04a940bf2008ba20194d1393a3bdf1be0a760f8d5e4be8dcfdacb
 product: notion
 product_name: Notion
 record:
@@ -44,12 +44,11 @@ record:
     right…
   type: change
 related_changes:
-- '[[Changes/Raycast/2020-08-17-improved-tooltip-with-shortcuts-each-key-is-now-separated-to-make-it-easy-to-lea|Improved
-  tooltip with shortcuts]]'
 - "[[Changes/Notion/2020-08-18-switch-between-your-work-account-personal-account-use-notion-with-multiple-email|Switch
   between your work account & personal account \U0001F504 Use Notion with multiple
   emails?]]"
 - '[[Changes/Raycast/2020-08-25-slack-community|Slack community]]'
+- '[[Changes/Raycast/2020-08-25-fallback-search-suggestions|Fallback search suggestions]]'
 source_release: '[[Releases/Notion/notion-2020-09-02-https-www-notion-com-releases-2020-09-02-e355590b|notion-2020-09-02-https-www-notion-com-releases-2020-09-02-e355590b]]'
 source_type: notion_changelog
 theme: interface-experience
@@ -62,6 +61,8 @@ type: change
 # Polished some rough edges on the ↗ Full template gallery button at the bottom right…
 
 **Notion** · 2020-09-02 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://www.notion.com/releases/2020-09-02) · from [[Releases/Notion/notion-2020-09-02-https-www-notion-com-releases-2020-09-02-e355590b|Bug bash 🐞]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -83,14 +84,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Interface Experience
 
-- Earlier: 2020-08-25 · Raycast · [[Changes/Raycast/2020-08-25-slack-community|Slack community]]
-- Later: 2020-09-08 · Descript · [[Changes/Descript/2020-09-08-now-you-can-name-or-rename-published-pages-directly-in-the-published-pages-menu|Rename Published Pages]]
+- Earlier: 2020-08-25 · Raycast · [[Changes/Raycast/2020-08-25-fallback-search-suggestions|Fallback search suggestions]]
+- Later: 2020-09-02 · Raycast · [[Changes/Raycast/2020-09-02-jira-global-search-for-issues|Jira: Global search for issues]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

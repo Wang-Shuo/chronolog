@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 0e600c451656a501334298464129662488f80adb7bf519813dfb789c51ed629e
+machine_hash: dea8ab845b4d9a9e48d5ff12bdacef583e598d0011fa0a37a4917fc0c06ee625
 product: ollama
 product_name: Ollama
 record:
@@ -58,9 +58,10 @@ record:
 related_changes:
 - '[[Changes/Cursor/2026-06-04-run-correlation-every-send-now-carries-a-platform-generated-requestid-exposed-on|Run
   correlation: Every send() now carries a platform-generated requestId, exposed…]]'
-- '[[Changes/Krea/2026-06-04-introducing-krea-2-turbo|Introducing Krea 2 Turbo]]'
 - '[[Changes/Raycast/2026-06-04-2-reliability-and-performance-changes-in-raycast-macos-0-63|2
   Reliability and Performance changes in Raycast macos 0.63]]'
+- '[[Changes/Wispr Flow/2026-06-04-an-update-on-wispr-flow-reliability-desktop|An
+  Update on Wispr Flow Reliability (Desktop)]]'
 source_release: '[[Releases/Ollama/ollama-2026-06-05-v0-30-6-github-334697151-afed40f0|ollama-2026-06-05-v0-30-6-github-334697151-afed40f0]]'
 source_type: github_releases
 theme: reliability-performance
@@ -72,6 +73,8 @@ type: change
 # [Gemma 4 QAT weights](https://ollama.com/library/gemma4)
 
 **Ollama** · 2026-06-05 · [[Themes/reliability-performance|Reliability and Performance]] · [Official source](https://github.com/ollama/ollama/releases/tag/v0.30.6) · from [[Releases/Ollama/ollama-2026-06-05-v0-30-6-github-334697151-afed40f0|v0.30.6]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -90,14 +93,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Reliability and Performance
 
-- Earlier: 2026-06-04 · Raycast · [[Changes/Raycast/2026-06-04-2-reliability-and-performance-changes-in-raycast-macos-0-63|2 Reliability and Performance changes in Raycast macos 0.63]]
+- Earlier: 2026-06-04 · Wispr Flow · [[Changes/Wispr Flow/2026-06-04-an-update-on-wispr-flow-reliability-desktop|An Update on Wispr Flow Reliability (Desktop)]]
 - Later: 2026-06-09 · AnythingLLM · [[Changes/AnythingLLM/2026-06-09-x-all-model-providers-are-now-opt-out-of-tool-calling-by-default-everything-will|x All model providers are now opt-out of tool calling by default]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

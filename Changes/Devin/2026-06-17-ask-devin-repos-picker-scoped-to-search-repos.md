@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 657402e2843da730b52f9bd285c56164042c6b3c1f96ee62d3587d0df2f6cac6
+machine_hash: ba79f47a8f5e0ed04316361c43d2e3b248f08e54438b6c1bfa9714897df03f31
 product: devin
 product_name: Devin
 record:
@@ -61,6 +61,8 @@ type: change
 # Ask Devin: @repos Picker Scoped to Search Repos
 
 **Devin** · 2026-06-17 · [[Themes/interface-experience|Interface Experience]] · Launch · [Official source](https://docs.devin.ai/release-notes/2026) · from [[Releases/Devin/devin-2026-06-17-2026-06-17-95ed7bc8|Devin updates — 2026-06-17]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -91,13 +93,13 @@ type: change
 ## Nearby in Interface Experience
 
 - Earlier: 2026-06-17 · Claude Code · [[Changes/Claude Code/2026-06-17-improved-streaming-of-long-paragraphs-text-now-appears-line-by-line-instead-of-w|Improved streaming of long paragraphs]]
-- Later: 2026-06-18 · ChatGPT · [[Changes/ChatGPT/2026-06-18-easier-pinning-and-sidebar-organization-it-s-now-easier-to-keep-important-work-c|Easier pinning and sidebar organization]]
+- Later: 2026-06-17 · Wispr Flow · [[Changes/Wispr Flow/2026-06-17-always-on-live-dictation-timer-ios|Always-On Live Dictation Timer (iOS)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

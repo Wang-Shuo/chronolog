@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: c718bedfa69cd226b96f50e798169a9f712d58192fa5c1040beffa8df0ae42dd
+machine_hash: e92f60411f9d32b056e374acf4e9bb4668538f34a5250db59214af924068d764
 product: kimi-code
 product_name: Kimi Code
 record:
@@ -63,6 +63,8 @@ type: change
 # Release pasted images and streaming timers once they are no longer shown, so memory…
 
 **Kimi Code** · 2026-07-02 · [[Themes/memory|Memory and Personalization]] · [Official source](https://github.com/MoonshotAI/kimi-code/blob/main/docs/en/release-notes/changelog.md) · from [[Releases/Kimi Code/kimi-code-2026-07-02-0-22-0-964e2a9d|Kimi Code 0.22.0 (2026-07-02)]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -93,7 +95,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-20 · ChatGPT · [[Changes/ChatGPT/2023-07-20-we-re-starting-to-roll-out-custom-instructions-giving-you-more-control-over-chat-37833c|Custom instructions are rolling out in beta]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-20 · ChatGPT · [[Changes/ChatGPT/2023-07-20-we-re-starting-to-roll-out-custom-instructions-giving-you-more-control-over-chat-37833c|Custom instructions are rolling out in beta]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

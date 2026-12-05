@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 5f863736663d1f788f3f82cfaa5cb5ecd6a70ef64ccda40d4ba45e7e5e2ecd4b
+machine_hash: eee5589209f9b27a23b861e5d096d15fde6e4930a666971870c88a501d65f6ef
 product: github-copilot-cli
 product_name: GitHub Copilot CLI
 record:
@@ -60,6 +60,8 @@ type: change
 # Improve `/session` command visual hierarchy and colors
 
 **GitHub Copilot CLI** · 2026-01-22 · [[Themes/developer-workflow|Developer Workflow]] · [Official source](https://github.com/github/copilot-cli/releases/tag/v0.0.389) · from [[Releases/GitHub Copilot CLI/github-copilot-cli-2026-01-22-v0-0-389-github-278840898-1a4f495f|0.0.389]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -91,7 +93,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
+- Earliest classified record in the tracked set (unreviewed): 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

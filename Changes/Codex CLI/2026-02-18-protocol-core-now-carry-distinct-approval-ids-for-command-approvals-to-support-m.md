@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 601e1883304964664b7fb8e0d8b54652b32375381e377014551ca6471992c06a
+machine_hash: 7d6de7ce7a1fac7ef5d78e67494b5bead88abe6bff9d0e5801d5252c18d9d7f3
 product: codex-cli
 product_name: Codex CLI
 record:
@@ -63,6 +63,8 @@ type: change
 # Protocol/core now carry distinct approval IDs for command approvals to support…
 
 **Codex CLI** · 2026-02-18 · [[Themes/agent-mode|Agent Mode]] · [Official source](https://github.com/openai/codex/releases/tag/rust-v0.104.0) · from [[Releases/Codex CLI/codex-cli-2026-02-18-rust-v0-104-0-github-287549221-f2e69b34|0.104.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -90,7 +92,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

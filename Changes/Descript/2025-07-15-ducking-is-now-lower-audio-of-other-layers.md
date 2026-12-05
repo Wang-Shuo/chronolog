@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 96328414d9c8e46a511e68d2e054d1f62290aa00b7cba4dc6e52d70ead150da2
+machine_hash: a47c3b6d64b421593fd82477978f2a2f9678a44055466615d78e785e9c6dea5e
 product: descript
 product_name: Descript
 record:
@@ -76,6 +76,8 @@ type: change
 # Ducking is now “Lower audio of other layers”
 
 **Descript** · 2025-07-15 · [[Themes/voice|Voice and Audio]] · Launch · [Official source](https://feedback.descript.com/changelog/release-roundupjuly-15th-2025) · from [[Releases/Descript/descript-2025-07-15-6876a4379c30e0e186778b10-1f0cb94b|Release Roundup—July 15th, 2025]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -97,7 +99,7 @@ type: change
 <!-- chronolog:begin region="context" -->
 ## Also in this release
 
-- [[Changes/Descript/2025-07-15-new-in-labs-upload-from-mobile|New in Labs—Upload from Mobile]] · Mobile and Desktop
+- [[Changes/Descript/2025-07-15-new-in-labs-upload-from-mobile|New in Labs—Upload from Mobile]] · Multimodal Input
 - [[Changes/Descript/2025-07-15-editor-updates|Editor updates]] · Editor Experience
 <!-- chronolog:end -->
 
@@ -111,7 +113,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

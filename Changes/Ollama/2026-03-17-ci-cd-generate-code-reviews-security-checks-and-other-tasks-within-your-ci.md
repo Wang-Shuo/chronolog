@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 743861eb39a5743e09ed0ed5092a191ffed3125a8bf5faa40c88cab77cc733d8
+machine_hash: f27f4aec53a037ce2f7766f07d0d08e341ea662ee56821c405d4cb88e1077104
 product: ollama
 product_name: Ollama
 record:
@@ -61,6 +61,8 @@ type: change
 # CI/CD: Generate code reviews, security checks, and other tasks within your CI
 
 **Ollama** · 2026-03-17 · [[Themes/safety-privacy|Safety and Privacy]] · [Official source](https://github.com/ollama/ollama/releases/tag/v0.18.1) · from [[Releases/Ollama/ollama-2026-03-17-v0-18-1-github-297703079-c31fed11|v0.18.1]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -90,7 +92,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

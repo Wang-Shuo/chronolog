@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 100f3fe711900f9bbac3981ce85e380dbe950729b2cd08fc161d983aa91fae2e
+machine_hash: 9ea3928513397800478775e451b395ed37ed4520c323eaa9c3e38fe7f1d03aa4
 product: windsurf
 product_name: Windsurf
 record:
@@ -57,6 +57,8 @@ type: change
 # Agents & Tool Execution
 
 **Windsurf** · 2025-12-16 · [[Themes/agent-mode|Agent Mode]] · Launch · [Official source](https://docs.devin.ai/desktop/changelog#v1-12-47) · from [[Releases/Windsurf/windsurf-2025-12-16-v1-12-47-ba92e48b|v1.12.47]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -77,13 +79,13 @@ type: change
 ## Nearby in Agent Mode
 
 - Earlier: 2025-12-16 · OpenHands · [[Changes/OpenHands/2025-12-16-new-openhands-1-0-0-using-the-new-software-agent-sdk-https-github-com-openhands|New OpenHands 1.0.0 using the new…]]
-- Later: 2025-12-18 · Claude · [[Changes/Claude/2025-12-18-skills-for-organizations-partners-and-the-ecosystem|Skills for organizations, partners, and the ecosystem]]
+- Later: 2025-12-18 · Cursor · [[Changes/Cursor/2025-12-18-shared-agent-transcripts-164030|Shared agent transcripts]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

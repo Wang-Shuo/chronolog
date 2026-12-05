@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: f8fa71b9f51dca38991c45232854d053bd8cb5b0e943753259a2e1e67218a1fd
+machine_hash: d1c3ce3e805116a9c64f4624af01f6dee6e38d747cc12c121438243dac2dcff3
 product: google-antigravity
 product_name: Google Antigravity
 record:
@@ -66,6 +66,8 @@ type: change
 # 3 Agent Mode changes in HUB v2.11.0 — Generative UI and UI…
 
 **Google Antigravity** · 2026-08-26 · [[Themes/agent-mode|Agent Mode]] · Digest · [Official source](https://antigravity.google/releases?tab=hub&version=2.11.0) · from [[Releases/Google Antigravity/google-antigravity-2026-08-26-rel-hub-2-11-0-9dbc2d81|HUB v2.11.0 — Generative UI and UI improvements]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -96,13 +98,13 @@ Source: https://antigravity.google/releases?tab=hub&version=2.11.0
 ## Nearby in Agent Mode
 
 - Earlier: 2026-08-26 · Codex CLI · [[Changes/Codex CLI/2026-08-26-14-agent-mode-changes-in-rust-v0-150-0|14 Agent Mode changes in rust-v0.150.0]]
-- Later: 2026-08-26 · Lovable · [[Changes/Lovable/2026-08-26-add-your-app-to-slack-as-an-agent|Add your app to Slack as an agent]]
+- Later: 2026-08-27 · AnythingLLM · [[Changes/AnythingLLM/2026-08-27-2-agent-mode-changes-in-v1-16-1|2 Agent Mode changes in v1.16.1]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

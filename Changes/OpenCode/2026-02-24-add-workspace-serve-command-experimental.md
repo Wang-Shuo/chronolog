@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 6f9f622dc57b8fec58020ca217ed5e4274d567b3a5a1fafe6ebb4661283a3cfa
+machine_hash: 477d4b8d790d4d5db6298d4d4cbed6502cbc6f1ec9b55a21899618c6eeff9c77
 product: opencode
 product_name: OpenCode
 record:
@@ -58,6 +58,8 @@ type: change
 # Add workspace-serve command (experimental)
 
 **OpenCode** · 2026-02-24 · [[Themes/developer-workflow|Developer Workflow]] · Launch · [Official source](https://opencode.ai/changelog/v1.2.11) · from [[Releases/OpenCode/opencode-2026-02-24-v1-2-11-50dfe84c|v1.2.11]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -89,7 +91,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
+- Earliest classified record in the tracked set (unreviewed): 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

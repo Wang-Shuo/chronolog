@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: f2a583bd5c6d118be8f6c9d593f08ed412b228ccd808309411fd2967b763161d
+machine_hash: a5b193328b11261f1405f6d9b957cd509ffbbe4ded84603d0867177bd8b247cd
 product: github-copilot-cli
 product_name: GitHub Copilot CLI
 record:
@@ -63,6 +63,8 @@ type: change
 # Read-only gh CLI commands (list, view, status, diff, etc.) are auto-approved without…
 
 **GitHub Copilot CLI** · 2026-05-12 · [[Themes/editor-experience|Editor Experience]] · [Official source](https://github.com/github/copilot-cli/releases/tag/v1.0.46) · from [[Releases/GitHub Copilot CLI/github-copilot-cli-2026-05-12-v1-0-46-github-321427031-1da5ecd0|1.0.46]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -89,7 +91,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

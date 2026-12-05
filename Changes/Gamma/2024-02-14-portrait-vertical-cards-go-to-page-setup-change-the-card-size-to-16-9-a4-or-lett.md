@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 99c96ac673e6e0ccd5bc39c76b5684dfaf53e2423d27234653c613271627edaa
+machine_hash: 932ffb9153c509d5753f2a3a0faccadffbca6e04c40789425b01125f7850a600
 product: gamma
 product_name: Gamma
 record:
@@ -62,6 +62,8 @@ type: change
 # Portrait (Vertical) Cards
 
 **Gamma** · 2024-02-14 · [[Themes/file-data|Files and Data]] · [Official source](https://ideas.gamma.app/changelog/small-enhancements) · from [[Releases/Gamma/gamma-2024-02-14-662b065a9b9bde1ebac303fc-ce90e090|Small Enhancements]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -88,7 +90,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-in-document-export-there-s-a-field-where-the-user-can-add-the-number-of-seconds|Timecode offset]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-in-document-export-there-s-a-field-where-the-user-can-add-the-number-of-seconds|Timecode offset]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: eaea8a27a11fc92478c80e45e5ac04b8a07cb5a6657ad618d60ae8bf7310a0a7
+machine_hash: 4560860bf6dcccebcdbe2eb95d50cc199cb65f0fd378d1d2bbe1456b528005a0
 product: raycast
 product_name: Raycast
 record:
@@ -59,6 +59,8 @@ type: change
 # 2 Model Support changes in Raycast ios 1.1.2
 
 **Raycast** · 2025-10-31 · [[Themes/model-support|Model Support]] · Digest · [Official source](https://www.raycast.com/changelog/ios/1-1-2) · from [[Releases/Raycast/raycast-2025-10-31-ios-1-1-2-3e392740|Raycast ios 1.1.2]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -89,7 +91,7 @@ Source: https://www.raycast.com/changelog/ios/1-1-2
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

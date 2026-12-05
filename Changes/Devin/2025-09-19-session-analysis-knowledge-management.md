@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: acf82bc7447d36551abb000f541a8ffb4106b24faed39cac0472ea1623f4c47c
+machine_hash: 58496c613d8cc003ac2ac9f0d8a2bcc3bfd18e05018253437fb96c3986c6eb85
 product: devin
 product_name: Devin
 record:
@@ -62,6 +62,8 @@ type: change
 # Session Analysis & Knowledge Management
 
 **Devin** · 2025-09-19 · [[Themes/context-window|Context Window]] · Launch · [Official source](https://docs.devin.ai/release-notes/2025) · from [[Releases/Devin/devin-2025-09-19-2025-09-19-b0d6c042|Devin updates — 2025-09-19]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,7 +89,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

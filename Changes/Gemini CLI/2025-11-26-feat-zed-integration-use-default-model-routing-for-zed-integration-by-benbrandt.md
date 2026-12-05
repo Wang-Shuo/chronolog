@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 5bb2ac332799a33a22af7157be7651ee51796d621be21d28fe475809e4013ad9
+machine_hash: 562ac48272058dcc2dfba37b83d3f8b987f8d0b8b9d2e3970e5b0f878c630ba6
 product: gemini-cli
 product_name: Gemini CLI
 record:
@@ -70,6 +70,8 @@ type: change
 # feat(zed-integration): Use default model routing for Zed integration
 
 **Gemini CLI** · 2025-11-26 · [[Themes/apps-integrations|Apps and Integrations]] · [Official source](https://github.com/google-gemini/gemini-cli/releases/tag/v0.18.0) · from [[Releases/Gemini CLI/gemini-cli-2025-11-26-v0-18-0-github-265323405-bd13d891|Release v0.18.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -99,7 +101,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

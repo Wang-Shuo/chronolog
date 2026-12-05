@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 4f014df551a8ac91a8493862b6e84d7850d8f20b31a625421e0b259159880c1b
+machine_hash: 4bcb5a13691e206c7cb4bdb495aab71e4c7c1d19f77e223ab9955e5e54147840
 product: github-copilot-cli
 product_name: GitHub Copilot CLI
 record:
@@ -58,6 +58,8 @@ type: change
 # Shell mode pastes raw text instead of paste tokens
 
 **GitHub Copilot CLI** · 2026-02-14 · [[Themes/context-window|Context Window]] · [Official source](https://github.com/github/copilot-cli/releases/tag/v0.0.410) · from [[Releases/GitHub Copilot CLI/github-copilot-cli-2026-02-14-v0-0-410-github-286297809-871b7096|0.0.410]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -71,7 +73,7 @@ type: change
 
 - [[Changes/GitHub Copilot CLI/2026-02-14-3-editor-experience-changes-in-v0-0-410|3 Editor Experience changes in v0.0.410]] · Editor Experience
 - [[Changes/GitHub Copilot CLI/2026-02-14-3-apps-and-integrations-changes-in-v0-0-410|3 Apps and Integrations changes in v0.0.410]] · Apps and Integrations
-- [[Changes/GitHub Copilot CLI/2026-02-14-reduced-memory-growth-in-long-sessions-by-evicting-transient-events-after-compac|Reduced memory growth in long sessions by evicting transient events after compaction]] · Memory and Personalization
+- [[Changes/GitHub Copilot CLI/2026-02-14-reduced-memory-growth-in-long-sessions-by-evicting-transient-events-after-compac|Reduced memory growth in long sessions by evicting transient events after compaction]] · Reliability and Performance
 - [[Changes/GitHub Copilot CLI/2026-02-14-reduce-memory-usage-from-encoding-streaming-chunks|Reduce memory usage from encoding streaming chunks]] · Reliability and Performance
 - [[Changes/GitHub Copilot CLI/2026-02-14-exit-from-alt-screen-no-longer-replays-full-session-history|Exit from alt-screen no longer replays full session history]] · Projects and Workspaces
 - [[Changes/GitHub Copilot CLI/2026-02-14-11-other-changes-in-v0-0-410|11 other changes in v0.0.410]] · Other changes
@@ -87,7 +89,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

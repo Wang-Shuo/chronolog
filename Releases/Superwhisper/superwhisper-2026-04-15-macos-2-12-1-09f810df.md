@@ -2,8 +2,8 @@
 changes_count: 2
 date: '2026-04-15'
 description: 'Superwhisper release Superwhisper macOS 2.12.1 on 2026-04-15: 2 tracked
-  changes across Model Support, Other changes'
-machine_hash: d49472f2aa8ee64ffa27f00ecfa15169c8956d7bf00d628053d490370763d673
+  changes across Interface Experience, Other changes'
+machine_hash: 668ce54cfd5d26cb6f775c138d1a381c52b4f3d85cb1f75460aae41b7a2ef2b0
 product: superwhisper
 product_name: Superwhisper
 record:
@@ -43,6 +43,6 @@ Tracked 2 cards from 3 candidate lines.
 
 ## Change Cards
 <!-- chronolog:begin region="cards" -->
-- [[Changes/Superwhisper/2026-04-15-tweaks-to-model-library-filtering-interface|Tweaks to model library filtering interface]] · Model Support
+- [[Changes/Superwhisper/2026-04-15-tweaks-to-model-library-filtering-interface|Tweaks to model library filtering interface]] · Interface Experience
 - [[Changes/Superwhisper/2026-04-15-added-organization-level-recording-retention-controls|Added organization-level recording retention controls]] · Other changes
 <!-- chronolog:end -->

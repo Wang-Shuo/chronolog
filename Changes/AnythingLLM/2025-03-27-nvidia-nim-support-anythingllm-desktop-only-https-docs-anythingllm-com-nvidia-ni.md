@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: fcee0fc8521ecaa7f4deb61f3ccd043a7fcc476627207cc83f79968320a71d6a
+machine_hash: d94f80309c0753778a444a04194cf1e1e61b7cc12acc4211bcdf83fa14f5df56
 product: anythingllm
 product_name: AnythingLLM
 record:
@@ -60,6 +60,8 @@ type: change
 # NVIDIA NIM support - [AnythingLLM Desktop…
 
 **AnythingLLM** · 2025-03-27 · [[Themes/mobile-desktop|Mobile and Desktop]] · [Official source](https://github.com/Mintplex-Labs/anything-llm/releases/tag/v1.7.8) · from [[Releases/AnythingLLM/anythingllm-2025-03-27-v1-7-8-github-208793104-bed838b8|AnythingLLM v1.7.8]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,7 +89,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

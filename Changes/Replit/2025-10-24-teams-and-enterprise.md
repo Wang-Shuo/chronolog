@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 9342fc43406ddd589ebd7297b21d606de32bfd39ed85e66156130aa716fa187a
+machine_hash: b7a254d1a51df69d6e95e454ca12f434512b4a32c0533b47f33609812e29af3c
 product: replit
 product_name: Replit
 record:
@@ -64,6 +64,8 @@ type: change
 # Teams and Enterprise
 
 **Replit** · 2025-10-24 · [[Themes/enterprise-admin|Enterprise and Administration]] · Launch · [Official source](https://docs.replit.com/updates/2025/10/24/changelog) · from [[Releases/Replit/replit-2025-10-24-2025-10-24-e335466b|Replit updates — 2025-10-24]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -90,7 +92,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
+- Earliest classified record in the tracked set (unreviewed): 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

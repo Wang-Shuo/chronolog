@@ -7,7 +7,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 87b7bfdcc2fcc9762c4829fc9cbcf33c9b04b2905ac303d017f2999af08fed3f
+machine_hash: 35828ea749c408966a7cc2cbcce963809d08b2b3bdec23cf575cff7ffe8274a8
 product: ollama
 product_name: Ollama
 record:
@@ -37,6 +37,7 @@ record:
   type: change
 source_release: '[[Releases/Ollama/ollama-2026-08-14-v0-32-12-github-370667638-941d53e4|ollama-2026-08-14-v0-32-12-github-370667638-941d53e4]]'
 source_type: github_releases
+superseded: true
 theme: uncategorized
 title: img…
 type: change

@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 2526c0f989be0ab0db7044c25718dcce2f56915ac8743a167f930cdd2261fb5f
+machine_hash: 139cfb9ba6320ffc225b78ee5f2b1616b10792ba0848a1fbcbac6cff603bd9b5
 product: lovable
 product_name: Lovable
 record:
@@ -61,8 +61,8 @@ record:
   title: Open projects from links in the command palette
   type: change
 related_changes:
-- '[[Changes/Microsoft 365 Copilot/2026-08-11-sharepoint-authoritative-sites-windows-web-microsoft-365-sharepoint|SharePoint:
-  Authoritative Sites Windows, Web (Microsoft 365 SharePoint)]]'
+- '[[Changes/Microsoft 365 Copilot/2026-08-11-parallel-content-and-identity-crawl-improves-content-freshness-web-microsoft-365|Parallel
+  content and identity crawl improves content freshness…]]'
 - '[[Changes/AnythingLLM/2026-08-13-this-flow-also-allows-image-attachments-for-edits-followups-or-combination-promp|This
   flow also allows image attachments for edits, followups, or combination prompts…]]'
 - '[[Changes/Cline/2026-08-13-use-the-editor-s-foreground-color-for-diff-block-text-so-diffs-stay-legible-in-t|Use
@@ -78,6 +78,8 @@ type: change
 # Open projects from links in the command palette
 
 **Lovable** · 2026-08-13 · [[Themes/editor-experience|Editor Experience]] · Launch · [Official source](https://docs.lovable.dev/changelog) · from [[Releases/Lovable/lovable-2026-08-13-2026-08-13-bf09d366|Lovable updates — 2026-08-13]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -90,7 +92,7 @@ type: change
 ## Also in this release
 
 - [[Changes/Lovable/2026-08-13-microsoft-sign-in-for-your-app|Microsoft sign-in for your app]] · Account and Access
-- [[Changes/Lovable/2026-08-13-build-dashboards-from-your-snowflake-semantic-views|Build dashboards from your Snowflake semantic views]] · Apps and Integrations
+- [[Changes/Lovable/2026-08-13-build-dashboards-from-your-snowflake-semantic-views|Build dashboards from your Snowflake semantic views]] · Collaboration
 - [[Changes/Lovable/2026-08-13-image-editing-with-openai-models-for-your-app-s-ai-features|Image editing with OpenAI models for your app's AI features]] · Model Support
 <!-- chronolog:end -->
 
@@ -104,7 +106,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

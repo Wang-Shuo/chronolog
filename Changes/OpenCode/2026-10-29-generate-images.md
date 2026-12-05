@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 30d80c7a346e5807520777af22cfdc53d1b04c73071c84f40ee9276824b8129f
+machine_hash: ecfe8806cc898acfea97289203151bebda5af4544885f38d159683e8e8af75c9
 product: opencode
 product_name: OpenCode
 record:
@@ -63,6 +63,8 @@ type: change
 # Generate Images
 
 **OpenCode** · 2026-10-29 · [[Themes/image-generation|Image Generation]] · Launch · [Official source](https://opencode.ai/changelog/v2.2.1) · from [[Releases/OpenCode/opencode-2026-10-29-v2-2-1-8378da57|v2.2.1]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,7 +89,7 @@ type: change
 - [[Changes/OpenCode/2026-10-29-core-improve-snapshot-performance-by-coalescing-captures-and-avoiding-repeated-i|Core Improve snapshot performance by coalescing captures and avoiding repeated…]] · Reliability and Performance
 - [[Changes/OpenCode/2026-10-29-inspect-background-shells|Inspect Background Shells]] · Interface Experience
 - [[Changes/OpenCode/2026-10-29-5-apps-and-integrations-changes-in-v2-2-1|5 Apps and Integrations changes in v2.2.1]] · Apps and Integrations
-- [[Changes/OpenCode/2026-10-29-keep-working-toward-a-goal|Keep Working Toward a Goal]] · Mobile and Desktop
+- [[Changes/OpenCode/2026-10-29-keep-working-toward-a-goal|Keep Working Toward a Goal]] · Agent Mode
 - [[Changes/OpenCode/2026-10-29-core-offer-gpt-image-2-after-codex-sign-in-and-add-minimax-and-meta-muse-image-g|Core Offer GPT Image 2 after Codex sign-in and add MiniMax and Meta Muse image…]] · Image Generation
 - [[Changes/OpenCode/2026-10-29-opencode-ai-provider-removals-and-renames|opencode/ai provider removals and renames]] · Mobile and Desktop
 - [[Changes/OpenCode/2026-10-29-core-add-responses-api-support-for-openrouter-digitalocean-and-venice-including|Core Add Responses API support for OpenRouter, DigitalOcean, and Venice, including…]] · Other changes
@@ -103,7 +105,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-06-26 · Descript · [[Changes/Descript/2023-06-26-text-to-image-generation|Text-to-image generation]]
+- Earliest classified record in the tracked set (unreviewed): 2023-06-26 · Descript · [[Changes/Descript/2023-06-26-text-to-image-generation|Text-to-image generation]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

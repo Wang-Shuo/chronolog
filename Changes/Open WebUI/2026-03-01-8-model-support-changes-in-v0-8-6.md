@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 9527cb20941485d327643519f3dd1c46e1e4da2c869c18740a95720c8da73334
+machine_hash: 593d9f0385c2adfd5171e2bf48bf55fb0c3c2d3a7b857ea3ff36789058e9a1c3
 product: open-webui
 product_name: Open WebUI
 record:
@@ -79,10 +79,10 @@ record:
   title: 8 Model Support changes in v0.8.6
   type: change
 related_changes:
-- '[[Changes/Gemini CLI/2026-02-27-11-model-support-changes-in-v0-31-0|11 Model Support
-  changes in v0.31.0]]'
 - '[[Changes/LM Studio/2026-02-27-connect-to-remote-instances-of-lm-studio-load-your-models-and-use-them-as-if-the|Connect
   to remote instances of LM Studio, load your models, and use them as if they…]]'
+- '[[Changes/Ollama/2026-02-27-qwen-3-5-https-ollama-com-library-qwen3-5-a-family-of-open-source-multimodal-mod|Qwen
+  3.5((source link) a family of open-source multimodal…]]'
 - '[[Changes/Ollama/2026-02-27-lfm-2-https-ollama-com-library-lfm2-lfm2-is-a-family-of-hybrid-models-designed-f|LFM
   2((source link) LFM2 is a family of hybrid models designed…]]'
 source_release: '[[Releases/Open WebUI/open-webui-2026-03-01-v0-8-6-github-291846033-263bca05|open-webui-2026-03-01-v0-8-6-github-291846033-263bca05]]'
@@ -96,6 +96,8 @@ type: change
 # 8 Model Support changes in v0.8.6
 
 **Open WebUI** · 2026-03-01 · [[Themes/model-support|Model Support]] · Digest · [Official source](https://github.com/open-webui/open-webui/releases/tag/v0.8.6) · from [[Releases/Open WebUI/open-webui-2026-03-01-v0-8-6-github-291846033-263bca05|v0.8.6]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -144,7 +146,7 @@ Source: https://github.com/open-webui/open-webui/releases/tag/v0.8.6
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

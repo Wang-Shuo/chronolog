@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 8bc5421016e4f05be6824bdeb7ba7dbeb11277c8b5ad4d4336d0a8c661865b81
+machine_hash: a59acf0faa2ec3d52f145daf6c1a7b79b06829480bceee66d6d384ea773b6943
 product: elevenlabs
 product_name: ElevenLabs
 record:
@@ -41,6 +41,7 @@ record:
   source_release: elevenlabs-2025-12-08-2025-12-08-7be8ac95
   source_type: elevenlabs_changelog
   theme: mobile-desktop
+  theme_resolution: semantic-boundary-review-v1
   title: Android SDK
   type: change
 related_changes:
@@ -61,6 +62,8 @@ type: change
 # Android SDK
 
 **ElevenLabs** · 2025-12-08 · [[Themes/mobile-desktop|Mobile and Desktop]] · Launch · [Official source](https://elevenlabs.io/docs/changelog/2025/12/8) · from [[Releases/ElevenLabs/elevenlabs-2025-12-08-2025-12-08-7be8ac95|ElevenLabs updates — 2025-12-08]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -81,9 +84,8 @@ type: change
 - [[Changes/ElevenLabs/2025-12-08-webhook-tools|Webhook Tools]] · Account and Access
 - [[Changes/ElevenLabs/2025-12-08-new-endpoints|New Endpoints]] · Agent Mode
 - [[Changes/ElevenLabs/2025-12-08-elevencreative-studio|ElevenCreative Studio]] · Voice and Audio
-- [[Changes/ElevenLabs/2025-12-08-ios-sdk|iOS SDK]] · Mobile and Desktop
+- [[Changes/ElevenLabs/2025-12-08-ios-sdk|iOS SDK]] · Agent Mode
 - [[Changes/ElevenLabs/2025-12-08-agents-platform-d0503f|Agents Platform]] · Agent Mode
-- [[Changes/ElevenLabs/2025-12-08-sdk-releases|SDK Releases]] · Apps and Integrations
 - [[Changes/ElevenLabs/2025-12-08-javascript-sdk|JavaScript SDK]] · Apps and Integrations
 - [[Changes/ElevenLabs/2025-12-08-python-sdk|Python SDK]] · Apps and Integrations
 - [[Changes/ElevenLabs/2025-12-08-lists-and-sorting|Lists and Sorting]] · Agent Mode
@@ -99,7 +101,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

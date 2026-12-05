@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: e4649cc9b9f584523d53dbdd55901699a14aec9b5602c53afeb05fbb87ca2ad2
+machine_hash: dffdf34224b17f27df45e7d45a3341a09dcd2855888779f783ea84f7af350a59
 product: dify
 product_name: Dify
 record:
@@ -61,6 +61,8 @@ type: change
 # 2 Agent Mode changes in 0.5.7
 
 **Dify** · 2024-02-28 · [[Themes/agent-mode|Agent Mode]] · Digest · [Official source](https://github.com/langgenius/dify/releases/tag/0.5.7) · from [[Releases/Dify/dify-2024-02-28-0-5-7-github-143968174-dc5f7626|v0.5.7]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -93,7 +95,7 @@ Source: https://github.com/langgenius/dify/releases/tag/0.5.7
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

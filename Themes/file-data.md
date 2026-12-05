@@ -3,7 +3,7 @@ created: '2019-09-18'
 date: '2026-11-06'
 description: Cross-product timeline of Files and Data changes in AnythingLLM, ChatGPT,
   Claude, Claude Code, Cline, Codex CLI, Cursor, Descript, Devin, Dify, ElevenLabs…
-machine_hash: 919b6c44931927c173ad5058319667b9f433717b136c9542e1f3edcde1eb970e
+machine_hash: d308714fc926afa395204641cc4a60e6cb79e265c532e026e891dd49b45dc14d
 modified: '2026-11-06'
 products_involved:
 - AnythingLLM
@@ -55,7 +55,9 @@ title: Files and Data
 <!-- chronolog:begin region="header" -->
 # Files and Data
 
-404 tracked changes across AnythingLLM, ChatGPT, Claude, Claude Code, Cline, Codex CLI, Cursor, Descript, Devin, Dify, ElevenLabs, Gamma, Gemini, Gemini CLI, GitHub Copilot CLI, Google Antigravity, HeyGen, Kimi Code, LM Studio, Lovable, Microsoft 365 Copilot, Midjourney, Notion, Ollama, Open WebUI, OpenClaw, OpenCode, OpenHands, Qoder, Raycast, Recraft, Replit, Runway, Superwhisper, Synthesia, Z.ai API and v0 · 2019-09-18 → 2026-11-06 · OpenClaw averages 18.4 cards per release, Microsoft 365 Copilot 11.2, ElevenLabs 8.1, Codex CLI 8.0, Open WebUI 7.6, Gemini CLI 7.5, Devin 7.5, AnythingLLM 7.3, Dify 7.2, Claude Code 7.0, GitHub Copilot CLI 6.3, OpenCode 6.0, HeyGen 5.3, Raycast 5.2, Google Antigravity 5.0, Replit 4.9, Kimi Code 4.5, Qoder 4.2, Cursor 4.0, Lovable 3.9, OpenHands 3.8, Notion 3.6, LM Studio 3.3, Cline 3.0, Ollama 3.0, Descript 2.9, v0 2.9, Midjourney 2.7, Superwhisper 2.1, Z.ai API 2.1, Recraft 1.8, Gamma 1.8, ChatGPT 1.7, Gemini 1.5, Claude 1.3, Runway 1.0, Synthesia 1.0
+407 tracked changes across AnythingLLM, ChatGPT, Claude, Claude Code, Cline, Codex CLI, Cursor, Descript, Devin, Dify, ElevenLabs, Gamma, Gemini, Gemini CLI, GitHub Copilot CLI, Google Antigravity, HeyGen, Kimi Code, LM Studio, Lovable, Microsoft 365 Copilot, Midjourney, Notion, Ollama, Open WebUI, OpenClaw, OpenCode, OpenHands, Qoder, Raycast, Recraft, Replit, Runway, Superwhisper, Synthesia, Z.ai API and v0 · 2019-09-18 → 2026-11-06 · OpenClaw averages 18.4 cards per release, Microsoft 365 Copilot 11.2, Codex CLI 8.0, Open WebUI 7.6, Gemini CLI 7.5, ElevenLabs 7.5, Devin 7.5, AnythingLLM 7.2, Dify 7.1, Claude Code 7.0, GitHub Copilot CLI 6.3, OpenCode 6.0, Raycast 5.2, HeyGen 5.2, Google Antigravity 5.0, Replit 4.7, Kimi Code 4.5, Qoder 4.1, Cursor 4.0, Lovable 3.9, OpenHands 3.8, Notion 3.6, LM Studio 3.3, Cline 3.0, Descript 2.9, Ollama 2.9, v0 2.9, Midjourney 2.7, Superwhisper 2.1, Z.ai API 2.1, Recraft 1.8, Gamma 1.7, ChatGPT 1.7, Gemini 1.5, Claude 1.3, Runway 1.0, Synthesia 1.0
+
+Theme classification: **19 reviewed** · **388 unreviewed candidates**. Classification review does not establish first availability or equivalent capabilities.
 <!-- chronolog:end -->
 
 ## Research summary
@@ -65,27 +67,52 @@ Explore the dated evidence below.
 
 ## Key moments
 <!-- chronolog:begin region="moments" -->
-Selected automatically from launches and standalone announcements.
+No capability evidence has been verified for this theme. Use the timeline to inspect unreviewed archive records.
 
-| Quarter | AnythingLLM | ChatGPT | Claude | Claude Code | Cline | Codex CLI | Cursor | Descript | Devin | Dify | ElevenLabs | Gamma | Gemini | Gemini CLI | GitHub Copilot CLI | Google Antigravity | HeyGen | Kimi Code | LM Studio | Lovable | Microsoft 365 Copilot | Midjourney | Notion | Ollama | Open WebUI | OpenClaw | OpenCode | OpenHands | Qoder | Raycast | Recraft | Replit | Runway | Superwhisper | Synthesia | Z.ai API | v0 |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| **First in archive** | <time datetime="2024-07-26">2024-07-26</time> [[Changes/AnythingLLM/2024-07-26-23-files-and-data-changes-in-v1-0-0\|23 Files and Data changes in v1.0.0]] | <time datetime="2023-07-06">2023-07-06</time> [[Changes/ChatGPT/2023-07-06-we-re-rolling-out-code-interpreter-to-all-chatgpt-plus-users-over-the-next-week-66255e\|Code interpreter is now rolling out in beta on web]] | <time datetime="2025-09-09">2025-09-09</time> [[Changes/Claude/2025-09-09-creating-and-editing-files-with-claude\|Creating and editing files with Claude]] | <time datetime="2026-02-04">2026-02-04</time> [[Changes/Claude Code/2026-02-04-improved-pdf-and-request-size-error-messages-to-show-actual-limits-100-pages-20m\|Improved PDF and request size error messages to show actual limits (100 pages, 20MB)]] | <time datetime="2025-05-28">2025-05-28</time> [[Changes/Cline/2025-05-28-add-support-for-uploading-various-file-types-xml-json-txt-log-md-docx-ipynb-pdf\|Add support for uploading various file types…]] | <time datetime="2025-09-05">2025-09-05</time> [[Changes/Codex CLI/2025-09-05-3118-codex-document-use-experimental-reasoning-summary-toml-key-config\|♯3118 codex document use_experimental_reasoning_summary toml key config]] | <time datetime="2026-04-13">2026-04-13</time> [[Changes/Cursor/2026-04-13-plan-tabs-now-get-the-same-document-behaviors-as-files-support-for-reliable-load\|Plan tabs now get the same document behaviors as files]] | <time datetime="2019-09-18">2019-09-18</time> [[Changes/Descript/2019-09-18-in-document-export-there-s-a-field-where-the-user-can-add-the-number-of-seconds\|Timecode offset]] | <time datetime="2026-07-17">2026-07-17</time> [[Changes/Devin/2026-07-17-inline-link-previews\|Inline Link Previews]] | <time datetime="2023-05-25">2023-05-25</time> [[Changes/Dify/2023-05-25-2-files-and-data-changes-in-0-2-2\|2 Files and Data changes in 0.2.2]] | <time datetime="2025-03-03">2025-03-03</time> [[Changes/ElevenLabs/2025-03-03-updated-endpoints\|Updated Endpoints]] | <time datetime="2024-02-14">2024-02-14</time> [[Changes/Gamma/2024-02-14-pdf-compression-we-made-pdf-exports-much-smaller-90-reduction-in-average-file-si\|PDF Compression]] | <time datetime="2023-06-07">2023-06-07</time> [[Changes/Gemini/2023-06-07-bard-codes-for-you-for-improved-math-and-data-analysis\|Bard codes for you for improved math and data analysis]] | <time datetime="2025-08-14">2025-08-14</time> [[Changes/Gemini CLI/2025-08-14-document-certificate-issue-workaround-by-scidomino-in-https-github-com-google-ge\|Document certificate issue workaround]] | <time datetime="2026-03-09">2026-03-09</time> [[Changes/GitHub Copilot CLI/2026-03-09-document-gh-host-http-proxy-https-proxy-no-color-and-no-proxy-environment-variab\|Document GH_HOST, HTTP_PROXY, HTTPS_PROXY, NO_COLOR, and NO_PROXY environment…]] | <time datetime="2026-06-11">2026-06-11</time> [[Changes/Google Antigravity/2026-06-11-quota-screen-redesign-and-pdf-support\|Quota Screen Redesign and PDF Support]] | <time datetime="2026-04-02">2026-04-02</time> [[Changes/HeyGen/2026-04-02-supported-file-types-ppt-pptx-pdf-max-50mb\|Supported file types: PPT, PPTX, PDF (max 50MB)]] | <time datetime="2026-07-22">2026-07-22</time> [[Changes/Kimi Code/2026-07-22-web-show-transparent-images-over-a-checkerboard-canvas\|web: Show transparent images over a checkerboard canvas]] | <time datetime="2026-01-28">2026-01-28</time> [[Changes/LM Studio/2026-01-28-improved-pdf-rendering-quality-for-tool-requests-and-responses\|Improved PDF rendering quality for tool requests and responses]] | <time datetime="2026-04-02">2026-04-02</time> [[Changes/Lovable/2026-04-02-generate-files-and-analyze-data\|Generate files and analyze data]] | <time datetime="2026-01-13">2026-01-13</time> [[Changes/Microsoft 365 Copilot/2026-01-13-generate-office-documents-from-agents-in-copilot-studio-lite-windows-web-microso\|Generate Office documents from agents in Copilot Studio lite Windows…]] | <time datetime="2024-12-11">2024-12-11</time> [[Changes/Midjourney/2024-12-11-hi-all-today-we-re-launching-a-research-preview-of-a-new-worldbuilding-tool-patc\|Hi all! Today we’re launching a research preview of a new worldbuilding tool: Patchwork]] | <time datetime="2020-04-07">2020-04-07</time> [[Changes/Notion/2020-04-07-2-files-and-data-changes-in-better-ipad-app\|2 Files and Data changes in Better iPad app]] | <time datetime="2024-07-02">2024-07-02</time> [[Changes/Ollama/2024-07-02-processing-different-parts-of-a-document-simultaneously\|Processing different parts of a document simultaneously]] | <time datetime="2024-03-21">2024-03-21</time> [[Changes/Open WebUI/2024-03-21-light-mode-styling-fixed-styling-issue-with-light-mode-in-document-adding\|🖊️ Light Mode Styling: Fixed styling issue with light mode in document adding]] | <time datetime="2026-06-30">2026-06-30</time> [[Changes/OpenClaw/2026-06-30-canvas-a2ui-now-serves-only-the-current-app-assets-after-each-build-so-outdated\|Canvas A2UI now serves only the current app assets after each build, so outdated…]] | <time datetime="2026-01-09">2026-01-09</time> [[Changes/OpenCode/2026-01-09-core-document-cargofmt-in-docs\|Core Document cargofmt in docs]] | <time datetime="2024-06-29">2024-06-29</time> [[Changes/OpenHands/2024-06-29-2-files-and-data-changes-in-0-7-0\|2 Files and Data changes in 0.7.0]] | <time datetime="2026-11-05">2026-11-05</time> [[Changes/Qoder/2026-11-05-take-documents-and-sites-further\|Take Documents and Sites Further]] | <time datetime="2020-10-07">2020-10-07</time> [[Changes/Raycast/2020-10-07-g-suite-search-create-and-open-files\|G Suite: Search, create and open files]] | <time datetime="2025-07-25">2025-07-25</time> [[Changes/Recraft/2025-07-25-you-can-now-drag-and-drop-images-from-your-history-or-community-tab-directly-int\|Drag & drop from history and community]] | <time datetime="2026-05-15">2026-05-15</time> [[Changes/Replit/2026-05-15-export-canvas-frames-as-pngs\|Export Canvas frames as PNGs]] | <time datetime="2025-05-29">2025-05-29</time> [[Changes/Runway/2025-05-29-start-from-a-blank-canvas-or-draw-on-top-of-an-existing-image-to-add-new-element\|Layout Sketch for Gen-4 References]] | <time datetime="2023-08-12">2023-08-12</time> [[Changes/Superwhisper/2023-08-12-recordings-now-stored-within-superwhisper-directory-in-documents-not-synced-to-i\|Recordings now stored within superwhisper directory in Documents, not synced to iCloud]] | <time datetime="2021-04-20">2021-04-20</time> [[Changes/Synthesia/2021-04-20-a-few-small-but-mighty-features-to-help-you-be-even-more-efficient-while-using-o\|Rounded corners & line/character spacing]] | <time datetime="2025-12-22">2025-12-22</time> [[Changes/Z.ai API/2025-12-22-the-update-brings-open-source-sota-performance-on-major-coding-and-reasoning-ben\|The update brings open-source SOTA performance on major coding and reasoning…]] | <time datetime="2026-10-16">2026-10-16</time> [[Changes/v0/2026-10-16-polished-the-design-mode-canvas-toolbar-and-panel-with-crisper-selection-real-fo\|Polished the Design Mode canvas, toolbar, and panel, with crisper selection, real…]] |
-| 2026 Q4 | · | · | · | · | · | · | · | · | <time datetime="2026-10-07">2026-10-07</time> [[Changes/Devin/2026-10-07-slack\|Slack]] | · | · | <time datetime="2026-10-26">2026-10-26</time> [[Changes/Gamma/2026-10-26-previews-that-match-your-format\|Previews that match your format]] | · | · | · | <time datetime="2026-10-27">2026-10-27</time> [[Changes/Google Antigravity/2026-10-27-built-in-browser-and-attachments-of-any-file-type\|Built-in browser and attachments of any file type]] | · | · | · | <time datetime="2026-10-15">2026-10-15</time> [[Changes/Lovable/2026-10-15-documents-in-the-project-chat-show-their-name-and-type\|Documents in the project chat show their name and type]] | · | · | · | · | · | · | · | · | <time datetime="2026-11-05">2026-11-05</time> [[Changes/Qoder/2026-11-05-take-documents-and-sites-further\|Take Documents and Sites Further]] | · | · | · | · | · | · | · | · |
-| 2026 Q3 | · | · | <time datetime="2026-09-16">2026-09-16</time> [[Changes/Claude/2026-09-16-create-designs-decks-and-docs-in-any-conversation\|Create designs, decks, and docs in any conversation]] | · | · | · | · | <time datetime="2026-08-05">2026-08-05</time> [[Changes/Descript/2026-08-05-edit-an-image-by-drawing-on-it\|Edit an image by drawing on it]] | <time datetime="2026-09-25">2026-09-25</time> [[Changes/Devin/2026-09-25-slack-canvas-and-user-group-permissions\|Slack: Canvas and User-Group Permissions]]<br><time datetime="2026-09-16">2026-09-16</time> [[Changes/Devin/2026-09-16-copied-messages-keep-their-formatting\|Copied Messages Keep Their Formatting]] | <time datetime="2026-07-28">2026-07-28</time> [[Changes/Dify/2026-07-28-you-can-now-click-a-node-id-in-workflow-run-logs-or-error-messages-to-locate-and\|Click a node_id in workflow run logs or error messages to locate and highlight…]] | <time datetime="2026-08-31">2026-08-31</time> [[Changes/ElevenLabs/2026-08-31-dubbing\|Dubbing]] | · | <time datetime="2026-09-10">2026-09-10</time> [[Changes/Gemini/2026-09-10-bring-google-gemini-to-your-pc-with-the-new-windows-app\|Bring Google Gemini to your PC with the new Windows app]] | · | · | <time datetime="2026-09-09">2026-09-09</time> [[Changes/Google Antigravity/2026-09-09-introducing-new-documents-section-and-several-ux-enhancements-for-organization-a\|Introducing new Documents section and several UX enhancements for organization and control]] | · | · | · | · | <time datetime="2026-07-15">2026-07-15</time> [[Changes/Microsoft 365 Copilot/2026-07-15-create-brand-kits-from-your-brand-guidelines-web-microsoft-365-copilot-app\|Create brand kits from your brand guidelines Web (Microsoft 365 Copilot App)]]<br><time datetime="2026-07-01">2026-07-01</time> [[Changes/Microsoft 365 Copilot/2026-07-01-metadata-understanding-support-for-queries-scoped-to-sharepoint-document-librari\|Metadata understanding support for queries scoped to SharePoint document libraries…]] | · | · | · | · | · | · | · | archive begins <time datetime="2026-08-27">2026-08-27</time> | · | · | · | · | · | · | · | · |
-| 2026 Q2 | · | · | · | · | · | · | <time datetime="2026-06-04">2026-06-04</time> [[Changes/Cursor/2026-06-04-design-mode-is-now-available-in-canvases\|Design Mode in canvases]] | <time datetime="2026-05-14">2026-05-14</time> [[Changes/Descript/2026-05-14-bullet-points-in-canvas-text-clips\|Bullet points in Canvas text clips]] | · | · | <time datetime="2026-05-13">2026-05-13</time> [[Changes/ElevenLabs/2026-05-13-elevenagents-6f8d80\|ElevenAgents]] | · | · | · | · | · | · | archive begins <time datetime="2026-05-26">2026-05-26</time> | · | <time datetime="2026-04-02">2026-04-02</time> [[Changes/Lovable/2026-04-02-generate-files-and-analyze-data\|Generate files and analyze data]] | <time datetime="2026-06-02">2026-06-02</time> [[Changes/Microsoft 365 Copilot/2026-06-02-copilot-can-edit-your-document-by-default-in-word-web-word\|Copilot can edit your document by default in Word Web (Word)]] | · | · | · | · | archive begins <time datetime="2026-06-30">2026-06-30</time> | · | · | <span class="not-archived">not archived</span> | · | · | <time datetime="2026-06-12">2026-06-12</time> [[Changes/Replit/2026-06-12-add-visual-references-when-you-generate-media-on-canvas\|Add visual references when you generate media on Canvas]]<br><time datetime="2026-05-29">2026-05-29</time> [[Changes/Replit/2026-05-29-generate-media-right-on-canvas\|Generate media right on Canvas]] | · | · | · | · | · |
-| 2026 Q1 | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | <span class="not-archived">not archived</span> | · | · | archive begins <time datetime="2026-01-13">2026-01-13</time> | · | · | · | · | <span class="not-archived">not archived</span> | · | · | <span class="not-archived">not archived</span> | · | · | · | · | · | · | · | · |
-| 2025 Q4 | · | · | · | archive begins <time datetime="2025-12-19">2025-12-19</time> | · | · | · | · | · | · | · | · | · | · | · | archive begins <time datetime="2025-11-18">2025-11-18</time> | archive begins <time datetime="2025-11-29">2025-11-29</time> | <span class="not-archived">not archived</span> | · | · | <span class="not-archived">not archived</span> | · | · | · | · | <span class="not-archived">not archived</span> | archive begins <time datetime="2025-12-19">2025-12-19</time> | · | <span class="not-archived">not archived</span> | · | <time datetime="2025-11-18">2025-11-18</time> [[Changes/Recraft/2025-11-18-you-can-now-enhance-any-layer-directly-on-the-canvas-with-drop-shadow-stroke-and\|Layer effects: Shadows, strokes, and blurs]] | · | · | · | · | · | archive begins <time datetime="2025-10-01">2025-10-01</time> |
-| 2025 Q3 | · | · | <time datetime="2025-09-09">2025-09-09</time> [[Changes/Claude/2025-09-09-creating-and-editing-files-with-claude\|Creating and editing files with Claude]] | <span class="not-archived">not archived</span> | · | · | · | · | · | · | · | · | · | · | archive begins <time datetime="2025-09-26">2025-09-26</time> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | · | · | <span class="not-archived">not archived</span> | · | · | · | · | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | · | <span class="not-archived">not archived</span> | · | <time datetime="2025-08-15">2025-08-15</time> [[Changes/Recraft/2025-08-15-you-can-now-export-your-projects-in-pdf-format-directly-from-recraft\|PDF export]] | · | · | · | · | archive begins <time datetime="2025-09-30">2025-09-30</time> | <span class="not-archived">not archived</span> |
-| 2025 Q2 | · | · | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | · | archive begins <time datetime="2025-06-30">2025-06-30</time> | · | · | · | · | · | · | <time datetime="2025-05-20">2025-05-20</time> [[Changes/Gemini/2025-05-20-create-custom-practice-quizzes-with-gemini\|Create custom practice quizzes with Gemini]] | archive begins <time datetime="2025-06-28">2025-06-28</time> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | · | · | <span class="not-archived">not archived</span> | · | · | · | · | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | · | <span class="not-archived">not archived</span> | · | · | · | · | · | · | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> |
-| 2025 Q1 | · | · | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | · | <span class="not-archived">not archived</span> | · | · | · | · | · | · | · | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | · | · | <span class="not-archived">not archived</span> | · | · | · | · | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | · | <span class="not-archived">not archived</span> | · | archive begins <time datetime="2025-01-10">2025-01-10</time> | · | · | · | · | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> |
-| 2024 Q4 | · | · | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | · | <span class="not-archived">not archived</span> | · | · | · | · | archive begins <time datetime="2024-10-13">2024-10-13</time> | · | · | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | archive begins <time datetime="2024-10-22">2024-10-22</time> | archive begins <time datetime="2024-12-03">2024-12-03</time> | <span class="not-archived">not archived</span> | · | <time datetime="2024-10-24">2024-10-24</time> [[Changes/Notion/2024-10-24-layouts-to-customize-your-page\|Layouts to customize your page]] | · | · | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | · | <span class="not-archived">not archived</span> | · | <span class="not-archived">not archived</span> | archive begins <time datetime="2024-12-13">2024-12-13</time> | · | · | · | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> |
-| 2024 Q3 | archive begins <time datetime="2024-07-26">2024-07-26</time> | · | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | archive begins <time datetime="2024-07-28">2024-07-28</time> | <span class="not-archived">not archived</span> | · | · | · | · | <span class="not-archived">not archived</span> | · | · | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | · | <time datetime="2024-09-25">2024-09-25</time> [[Changes/Notion/2024-09-25-analyze-pdfs-images\|Analyze PDFs & images]] | · | · | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | · | <span class="not-archived">not archived</span> | · | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | · | · | · | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> |
-| 2022 Q3 → 2024 Q2 | <span class="not-archived">not archived</span> | archive begins <time datetime="2022-12-15">2022-12-15</time> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | archive begins <time datetime="2023-03-14">2023-03-14</time> | · | archive begins <time datetime="2024-05-13">2024-05-13</time> | archive begins <time datetime="2023-05-15">2023-05-15</time> | <span class="not-archived">not archived</span> | archive begins <time datetime="2024-02-14">2024-02-14</time> | archive begins <time datetime="2023-04-10">2023-04-10</time> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | archive begins <time datetime="2024-03-07">2024-03-07</time> | · | archive begins <time datetime="2023-07-08">2023-07-08</time> | archive begins <time datetime="2024-02-23">2024-02-23</time> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | archive begins <time datetime="2024-06-04">2024-06-04</time> | <span class="not-archived">not archived</span> | · | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | archive begins <time datetime="2024-01-08">2024-01-08</time> | archive begins <time datetime="2023-08-03">2023-08-03</time> | · | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> |
-| 2022 Q2 | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | · | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | · | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <time datetime="2022-05-04">2022-05-04</time> [[Changes/Raycast/2022-05-04-emoji-search\|Emoji Search]] | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | · | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> |
-| 2021 Q1 → 2022 Q1 | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | · | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | · | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | · | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | · | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> |
-| 2020 Q4 | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | · | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | · | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <time datetime="2020-10-07">2020-10-07</time> [[Changes/Raycast/2020-10-07-g-suite-search-create-and-open-files\|G Suite: Search, create and open files]] | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | archive begins <time datetime="2020-10-13">2020-10-13</time> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> |
+<details class="disclosure">
+<summary>Earliest classified records (unreviewed archive index)</summary>
 
-First in archive: each product's earliest tracked change in this theme. "·" marks a quarter without a key moment, and "not archived" a quarter before the product's archive begins. Archives begin: AnythingLLM 2024-07-26 · ChatGPT 2022-12-15 · Claude 2025-08-01 · Claude Code 2025-12-19 · Cline 2024-07-28 · Codex CLI 2025-06-30 · Cursor 2023-03-14 · Descript 2018-07-07 · Devin 2024-05-13 · Dify 2023-05-15 · ElevenLabs 2024-10-13 · Gamma 2024-02-14 · Gemini 2023-04-10 · Gemini CLI 2025-06-28 · GitHub Copilot CLI 2025-09-26 · Google Antigravity 2025-11-18 · HeyGen 2025-11-29 · Kimi Code 2026-05-26 · LM Studio 2024-10-22 · Lovable 2024-12-03 · Microsoft 365 Copilot 2026-01-13 · Midjourney 2024-03-07 · Notion 2020-01-09 · Ollama 2023-07-08 · Open WebUI 2024-02-23 · OpenClaw 2026-06-30 · OpenCode 2025-12-19 · OpenHands 2024-06-04 · Qoder 2026-08-27 · Raycast 2020-08-03 · Recraft 2025-01-10 · Replit 2024-12-13 · Runway 2024-01-08 · Superwhisper 2023-08-03 · Synthesia 2020-10-13 · Z.ai API 2025-09-30 · v0 2025-10-01.
+These are the earliest records assigned to this theme, including fixes and digests. Classification alone does not verify a capability or its first availability.
+
+- AnythingLLM: 2024-07-26 · [[Changes/AnythingLLM/2024-07-26-23-files-and-data-changes-in-v1-0-0|23 Files and Data changes in v1.0.0]]
+- ChatGPT: 2023-07-06 · [[Changes/ChatGPT/2023-07-06-we-re-rolling-out-code-interpreter-to-all-chatgpt-plus-users-over-the-next-week-66255e|Code interpreter is now rolling out in beta on web]]
+- Claude: 2025-09-09 · [[Changes/Claude/2025-09-09-creating-and-editing-files-with-claude|Creating and editing files with Claude]]
+- Claude Code: 2026-02-04 · [[Changes/Claude Code/2026-02-04-improved-pdf-and-request-size-error-messages-to-show-actual-limits-100-pages-20m|Improved PDF and request size error messages to show actual limits (100 pages, 20MB)]]
+- Cline: 2025-05-28 · [[Changes/Cline/2025-05-28-add-support-for-uploading-various-file-types-xml-json-txt-log-md-docx-ipynb-pdf|Add support for uploading various file types…]]
+- Codex CLI: 2025-09-05 · [[Changes/Codex CLI/2025-09-05-3118-codex-document-use-experimental-reasoning-summary-toml-key-config|♯3118 codex document use_experimental_reasoning_summary toml key config]]
+- Cursor: 2023-07-07 · [[Changes/Cursor/2023-07-07-improved-the-add-new-doc-experience|Improved the "@Add new doc" experience]]
+- Descript: 2019-09-18 · [[Changes/Descript/2019-09-18-in-document-export-there-s-a-field-where-the-user-can-add-the-number-of-seconds|Timecode offset]]
+- Devin: 2026-07-17 · [[Changes/Devin/2026-07-17-inline-link-previews|Inline Link Previews]]
+- Dify: 2023-05-25 · [[Changes/Dify/2023-05-25-2-files-and-data-changes-in-0-2-2|2 Files and Data changes in 0.2.2]]
+- ElevenLabs: 2025-03-03 · [[Changes/ElevenLabs/2025-03-03-updated-endpoints|Updated Endpoints]]
+- Gamma: 2024-02-14 · [[Changes/Gamma/2024-02-14-pdf-compression-we-made-pdf-exports-much-smaller-90-reduction-in-average-file-si|PDF Compression]]
+- Gemini: 2023-06-07 · [[Changes/Gemini/2023-06-07-bard-codes-for-you-for-improved-math-and-data-analysis|Bard codes for you for improved math and data analysis]]
+- Gemini CLI: 2025-08-14 · [[Changes/Gemini CLI/2025-08-14-document-certificate-issue-workaround-by-scidomino-in-https-github-com-google-ge|Document certificate issue workaround]]
+- GitHub Copilot CLI: 2026-03-09 · [[Changes/GitHub Copilot CLI/2026-03-09-document-gh-host-http-proxy-https-proxy-no-color-and-no-proxy-environment-variab|Document GH_HOST, HTTP_PROXY, HTTPS_PROXY, NO_COLOR, and NO_PROXY environment…]]
+- Google Antigravity: 2026-06-11 · [[Changes/Google Antigravity/2026-06-11-quota-screen-redesign-and-pdf-support|Quota Screen Redesign and PDF Support]]
+- HeyGen: 2026-04-02 · [[Changes/HeyGen/2026-04-02-supported-file-types-ppt-pptx-pdf-max-50mb|Supported file types: PPT, PPTX, PDF (max 50MB)]]
+- Kimi Code: 2026-07-22 · [[Changes/Kimi Code/2026-07-22-web-show-transparent-images-over-a-checkerboard-canvas|web: Show transparent images over a checkerboard canvas]]
+- LM Studio: 2026-01-28 · [[Changes/LM Studio/2026-01-28-improved-pdf-rendering-quality-for-tool-requests-and-responses|Improved PDF rendering quality for tool requests and responses]]
+- Lovable: 2026-04-02 · [[Changes/Lovable/2026-04-02-generate-files-and-analyze-data|Generate files and analyze data]]
+- Microsoft 365 Copilot: 2026-01-13 · [[Changes/Microsoft 365 Copilot/2026-01-13-generate-office-documents-from-agents-in-copilot-studio-lite-windows-web-microso|Generate Office documents from agents in Copilot Studio lite Windows…]]
+- Midjourney: 2024-12-11 · [[Changes/Midjourney/2024-12-11-hi-all-today-we-re-launching-a-research-preview-of-a-new-worldbuilding-tool-patc|Hi all! Today we’re launching a research preview of a new worldbuilding tool: Patchwork]]
+- Notion: 2020-04-07 · [[Changes/Notion/2020-04-07-2-files-and-data-changes-in-better-ipad-app|2 Files and Data changes in Better iPad app]]
+- Ollama: 2024-07-02 · [[Changes/Ollama/2024-07-02-processing-different-parts-of-a-document-simultaneously|Processing different parts of a document simultaneously]]
+- Open WebUI: 2024-03-21 · [[Changes/Open WebUI/2024-03-21-light-mode-styling-fixed-styling-issue-with-light-mode-in-document-adding|🖊️ Light Mode Styling: Fixed styling issue with light mode in document adding]]
+- OpenClaw: 2026-06-30 · [[Changes/OpenClaw/2026-06-30-canvas-a2ui-now-serves-only-the-current-app-assets-after-each-build-so-outdated|Canvas A2UI now serves only the current app assets after each build, so outdated…]]
+- OpenCode: 2026-01-09 · [[Changes/OpenCode/2026-01-09-core-document-cargofmt-in-docs|Core Document cargofmt in docs]]
+- OpenHands: 2024-06-29 · [[Changes/OpenHands/2024-06-29-2-files-and-data-changes-in-0-7-0|2 Files and Data changes in 0.7.0]]
+- Qoder: 2026-11-05 · [[Changes/Qoder/2026-11-05-take-documents-and-sites-further|Take Documents and Sites Further]]
+- Raycast: 2020-10-07 · [[Changes/Raycast/2020-10-07-g-suite-search-create-and-open-files|G Suite: Search, create and open files]]
+- Recraft: 2025-07-25 · [[Changes/Recraft/2025-07-25-you-can-now-drag-and-drop-images-from-your-history-or-community-tab-directly-int|Drag & drop from history and community]]
+- Replit: 2026-05-15 · [[Changes/Replit/2026-05-15-export-canvas-frames-as-pngs|Export Canvas frames as PNGs]]
+- Runway: 2025-05-29 · [[Changes/Runway/2025-05-29-start-from-a-blank-canvas-or-draw-on-top-of-an-existing-image-to-add-new-element|Layout Sketch for Gen-4 References]]
+- Superwhisper: 2023-08-12 · [[Changes/Superwhisper/2023-08-12-recordings-now-stored-within-superwhisper-directory-in-documents-not-synced-to-i|Recordings now stored within superwhisper directory in Documents, not synced to iCloud]]
+- Synthesia: 2021-04-20 · [[Changes/Synthesia/2021-04-20-a-few-small-but-mighty-features-to-help-you-be-even-more-efficient-while-using-o|Rounded corners & line/character spacing]]
+- Z.ai API: 2026-08-26 · [[Changes/Z.ai API/2026-08-26-beyond-coding-supports-office-document-and-financial-research-workflows-autonomo|Beyond coding: Supports office document and financial research workflows…]]
+- v0: 2026-10-16 · [[Changes/v0/2026-10-16-polished-the-design-mode-canvas-toolbar-and-panel-with-crisper-selection-real-fo|Polished the Design Mode canvas, toolbar, and panel, with crisper selection, real…]]
+
+</details>
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="scope" -->
@@ -99,10 +126,6 @@ Scope: tracked-products-only. Entries show same-theme chronology; they do not es
 
 ## Timeline
 <!-- chronolog:begin region="timeline" -->
-<div class="timeline">
-
-Launches, expansions, pricing and policy changes and standalone announcements come first in each year; fixes, digests and other changes are folded beneath them.
-
 <fieldset class="timeline-filter">
 <legend>Show</legend>
 <label><input type="radio" name="timeline-product" id="tl-only-all" checked> All</label>
@@ -145,8 +168,144 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 <label><input type="radio" name="timeline-product" id="tl-only-37"> v0</label>
 </fieldset>
 
+### Reviewed classifications
+
+<div class="timeline">
+
+Launches, expansions, pricing and policy changes and standalone announcements come first in each year; fixes, digests and other changes are folded beneath them.
+
+<details class="disclosure" open>
+<summary>2026 · 5 entries (AnythingLLM 1 · ChatGPT 1 · Gamma 1 · Microsoft 365 Copilot 2)</summary>
+
+**2026-10**
+
+- 2026-10-26 · <span class="tl-product tl-p12">**Gamma**</span> · [[Changes/Gamma/2026-10-26-exports-that-stay-closer-to-your-design|Exports that stay closer to your design]] · Launch
+
+**2026-03**
+
+- 2026-03-10 · <span class="tl-product tl-p21">**Microsoft 365 Copilot**</span> · [[Changes/Microsoft 365 Copilot/2026-03-10-summarize-and-explain-pdfs-with-copilot-in-microsoft-edge-web-microsoft-365-copi|Summarize and explain PDFs with Copilot in Microsoft Edge…]] · Launch
+
+**2026-01**
+
+- 2026-01-13 · <span class="tl-product tl-p21">**Microsoft 365 Copilot**</span> · [[Changes/Microsoft 365 Copilot/2026-01-13-access-all-your-copilot-generated-content-in-one-library-android-windows-ios-mac|Access all your Copilot-generated content in one library Android, Windows, iOS…]] · Launch
+
 <details class="disclosure">
-<summary>2026 · 202 entries (AnythingLLM 10 · ChatGPT 10 · Claude 1 · Claude Code 11 · Cline 1 · Codex CLI 18 · Cursor 5 · Descript 3 · Devin 5 · Dify 15 · ElevenLabs 9 · Gamma 1 · Gemini 1 · Gemini CLI 3 · GitHub Copilot CLI 11 · Google Antigravity 7 · HeyGen 1 · Kimi Code 1 · LM Studio 3 · Lovable 3 · Microsoft 365 Copilot 8 · Midjourney 1 · Ollama 1 · Open WebUI 19 · OpenClaw 13 · OpenCode 4 · OpenHands 19 · Qoder 2 · Raycast 5 · Recraft 4 · Replit 3 · Superwhisper 1 · Synthesia 1 · Z.ai API 1 · v0 1)</summary>
+<summary>Fixes, digests and other changes · 2 (AnythingLLM 1 · ChatGPT 1)</summary>
+
+**2026-07**
+
+- 2026-07-23 · <span class="tl-product tl-p2">**ChatGPT**</span> · [[Changes/ChatGPT/2026-07-23-we-re-starting-to-roll-out-a-new-health-experience-in-chatgpt-logged-in-free-go-b62f3b|We’re starting to roll out a new health experience in ChatGPT]] · Change
+
+**2026-04**
+
+- 2026-04-02 · <span class="tl-product tl-p1">**AnythingLLM**</span> · [[Changes/AnythingLLM/2026-04-02-we-have-added-a-new-built-in-agent-for-document-generation-https-docs-anythingll|AnythingLLM adds a new built-in agent for Document…]] · Change
+
+</details>
+
+</details>
+
+<details class="disclosure">
+<summary>2025 · 7 entries (AnythingLLM 1 · Claude 1 · Dify 1 · Gamma 1 · Gemini 1 · Open WebUI 2)</summary>
+
+**2025-09**
+
+- 2025-09-29 · <span class="tl-product tl-p3">**Claude**</span> · [[Changes/Claude/2025-09-29-creating-and-editing-files-with-claude-for-pro-plans-and-mobile|Creating and editing files with Claude for Pro plans and mobile]] · Launch
+
+**2025-03**
+
+- 2025-03-18 · <span class="tl-product tl-p13">**Gemini**</span> · [[Changes/Gemini/2025-03-18-try-canvas-a-new-way-to-collaborate-with-gemini|Try Canvas, a new way to collaborate with Gemini]] · Launch
+
+<details class="disclosure">
+<summary>Fixes, digests and other changes · 5 (AnythingLLM 1 · Dify 1 · Gamma 1 · Open WebUI 2)</summary>
+
+**2025-12**
+
+- 2025-12-25 · <span class="tl-product tl-p10">**Dify**</span> · [[Changes/Dify/2025-12-25-add-file-upload-enabled-check-and-new-i18n-message-by-halogen22-in-https-github|Add file upload enabled check and new i18n message]] · Change
+- 2025-12-09 · <span class="tl-product tl-p1">**AnythingLLM**</span> · [[Changes/AnythingLLM/2025-12-09-feat-add-base64-document-attachment-support-to-api-chat-endpoints-by-naaa760-in|feat: add base64 document attachment support to API chat endpoints]] · Change
+
+**2025-11**
+
+- 2025-11-03 · <span class="tl-product tl-p12">**Gamma**</span> · [[Changes/Gamma/2025-11-03-now-when-you-edit-an-ai-generated-image-with-agent-those-changes-are-automatical|Now when you edit an AI-generated image with Agent, those changes are automatically…]] · Change
+
+**2025-09**
+
+- 2025-09-09 · <span class="tl-product tl-p25">**Open WebUI**</span> · [[Changes/Open WebUI/2025-09-09-unicode-filename-support-is-improved-for-external-document-loaders-by-properly-u|📁 Unicode filename support is improved for external document loaders by properly…]] · Change
+
+**2025-02**
+
+- 2025-02-13 · <span class="tl-product tl-p25">**Open WebUI**</span> · [[Changes/Open WebUI/2025-02-13-jupyter-notebook-support-in-code-interpreter-now-you-can-configure-code-interpre|🐍 Jupyter Notebook Support in Code Interpreter]] · Change
+
+</details>
+
+</details>
+
+<details class="disclosure" open>
+<summary>2024 · 4 entries (AnythingLLM 1 · Descript 1 · Dify 1 · Gamma 1)</summary>
+
+**2024-06**
+
+- 2024-06-04 · <span class="tl-product tl-p8">**Descript**</span> · [[Changes/Descript/2024-06-04-music|Music]] · Launch
+
+<details class="disclosure">
+<summary>Fixes, digests and other changes · 3 (AnythingLLM 1 · Dify 1 · Gamma 1)</summary>
+
+**2024-10**
+
+- 2024-10-03 · <span class="tl-product tl-p1">**AnythingLLM**</span> · [[Changes/AnythingLLM/2024-10-03-improve-remove-document-ux-by-shatfield4-in-https-github-com-mintplex-labs-anyth|Improve remove document UX]] · Change
+
+**2024-07**
+
+- 2024-07-23 · <span class="tl-product tl-p10">**Dify**</span> · [[Changes/Dify/2024-07-23-update-empty-document-caused-delete-exist-collection-by-johnjyong-in-https-githu|update empty document caused delete exist collection]] · Change
+
+**2024-04**
+
+- 2024-04-26 · <span class="tl-product tl-p12">**Gamma**</span> · [[Changes/Gamma/2024-04-26-we-completely-revamped-our-diagrams-feature-come-play-in-a-new-freeform-canvas-a|Beautiful Diagrams]] · Change
+
+</details>
+
+</details>
+
+<details class="disclosure" open>
+<summary>2023 · 2 entries (Cursor 1 · Gemini 1)</summary>
+
+**2023-06**
+
+- 2023-06-07 · <span class="tl-product tl-p13">**Gemini**</span> · [[Changes/Gemini/2023-06-07-bard-codes-for-you-for-improved-math-and-data-analysis|Bard codes for you for improved math and data analysis]] · Launch
+
+<details class="disclosure">
+<summary>Fixes, digests and other changes · 1 (Cursor 1)</summary>
+
+**2023-07**
+
+- 2023-07-07 · <span class="tl-product tl-p7">**Cursor**</span> · [[Changes/Cursor/2023-07-07-improved-the-add-new-doc-experience|Improved the "@Add new doc" experience]] · Change
+
+</details>
+
+</details>
+
+<details class="disclosure" open>
+<summary>2022 · 1 entry (Descript 1)</summary>
+
+**2022-11**
+
+- 2022-11-15 · <span class="tl-product tl-p8">**Descript**</span> · [[Changes/Descript/2022-11-15-premium-stock-media-https-help-descript-com-hc-en-us-articles-10165831753997-sto|Premium stock…]] · Change
+
+</details>
+
+</div>
+
+<details class="disclosure">
+
+<summary>Unreviewed archive candidates · 388</summary>
+
+These automatic theme suggestions may be incorrect. Use their official excerpts to assess relevance; they are excluded from the reviewed timeline and capability comparison.
+
+<div class="timeline">
+
+Launches, expansions, pricing and policy changes and standalone announcements come first in each year; fixes, digests and other changes are folded beneath them.
+
+<details class="disclosure">
+<summary>2026 · 191 entries (AnythingLLM 10 · ChatGPT 8 · Claude 1 · Claude Code 11 · Cline 1 · Codex CLI 18 · Cursor 5 · Descript 3 · Devin 4 · Dify 15 · ElevenLabs 9 · Gamma 1 · Gemini 1 · Gemini CLI 3 · GitHub Copilot CLI 11 · Google Antigravity 7 · HeyGen 1 · Kimi Code 1 · LM Studio 3 · Lovable 3 · Microsoft 365 Copilot 6 · Midjourney 1 · Open WebUI 19 · OpenClaw 13 · OpenCode 4 · OpenHands 19 · Qoder 2 · Raycast 1 · Recraft 3 · Replit 3 · Superwhisper 1 · Synthesia 1 · Z.ai API 1 · v0 1)</summary>
 
 **2026-11**
 
@@ -165,7 +324,6 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 - 2026-09-25 · <span class="tl-product tl-p9">**Devin**</span> · [[Changes/Devin/2026-09-25-slack-canvas-and-user-group-permissions|Slack: Canvas and User-Group Permissions]] · Launch
 - 2026-09-25 · <span class="tl-product tl-p9">**Devin**</span> · [[Changes/Devin/2026-09-25-pdf-attachments-are-versioned|PDF Attachments Are Versioned]] · Launch
 - 2026-09-16 · <span class="tl-product tl-p3">**Claude**</span> · [[Changes/Claude/2026-09-16-create-designs-decks-and-docs-in-any-conversation|Create designs, decks, and docs in any conversation]] · Launch
-- 2026-09-16 · <span class="tl-product tl-p9">**Devin**</span> · [[Changes/Devin/2026-09-16-copied-messages-keep-their-formatting|Copied Messages Keep Their Formatting]] · Launch
 - 2026-09-10 · <span class="tl-product tl-p13">**Gemini**</span> · [[Changes/Gemini/2026-09-10-bring-google-gemini-to-your-pc-with-the-new-windows-app|Bring Google Gemini to your PC with the new Windows app]] · Expansion
 - 2026-09-09 · <span class="tl-product tl-p16">**Google Antigravity**</span> · [[Changes/Google Antigravity/2026-09-09-introducing-new-documents-section-and-several-ux-enhancements-for-organization-a|Introducing new Documents section and several UX enhancements for organization and control]] · Launch
 
@@ -200,13 +358,11 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 **2026-04**
 
 - 2026-04-20 · <span class="tl-product tl-p11">**ElevenLabs**</span> · [[Changes/ElevenLabs/2026-04-20-text-to-dialogue|Text to Dialogue]] · Launch
-- 2026-04-07 · <span class="tl-product tl-p21">**Microsoft 365 Copilot**</span> · [[Changes/Microsoft 365 Copilot/2026-04-07-smarter-answers-with-embedded-image-understanding-windows-microsoft-365-copilot|Smarter answers with embedded image understanding…]] · Launch
 - 2026-04-02 · <span class="tl-product tl-p20">**Lovable**</span> · [[Changes/Lovable/2026-04-02-generate-files-and-analyze-data|Generate files and analyze data]] · Launch
 
 **2026-03**
 
 - 2026-03-24 · <span class="tl-product tl-p14">**Gemini CLI**</span> · [[Changes/Gemini CLI/2026-03-24-docs-document-npm-deprecation-warnings-as-safe-to-ignore-by-h30s-in-https-github|docs: document npm deprecation warnings as safe to ignore]] · Policy
-- 2026-03-10 · <span class="tl-product tl-p21">**Microsoft 365 Copilot**</span> · [[Changes/Microsoft 365 Copilot/2026-03-10-summarize-and-explain-pdfs-with-copilot-in-microsoft-edge-web-microsoft-365-copi|Summarize and explain PDFs with Copilot in Microsoft Edge…]] · Launch
 
 **2026-02**
 
@@ -221,13 +377,12 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 - 2026-01-12 · <span class="tl-product tl-p11">**ElevenLabs**</span> · [[Changes/ElevenLabs/2026-01-12-knowledge-base|Knowledge Base]] · Launch
 
 <details class="disclosure">
-<summary>Fixes, digests and other changes · 163 (AnythingLLM 10 · ChatGPT 10 · Claude Code 11 · Cline 1 · Codex CLI 18 · Cursor 4 · Descript 1 · Dify 14 · ElevenLabs 1 · Gemini CLI 2 · GitHub Copilot CLI 11 · Google Antigravity 4 · HeyGen 1 · Kimi Code 1 · LM Studio 3 · Midjourney 1 · Ollama 1 · Open WebUI 19 · OpenClaw 13 · OpenCode 4 · OpenHands 19 · Qoder 1 · Raycast 5 · Recraft 4 · Superwhisper 1 · Synthesia 1 · Z.ai API 1 · v0 1)</summary>
+<summary>Fixes, digests and other changes · 155 (AnythingLLM 10 · ChatGPT 8 · Claude Code 11 · Cline 1 · Codex CLI 18 · Cursor 4 · Descript 1 · Dify 14 · ElevenLabs 1 · Gemini CLI 2 · GitHub Copilot CLI 11 · Google Antigravity 4 · HeyGen 1 · Kimi Code 1 · LM Studio 3 · Midjourney 1 · Open WebUI 19 · OpenClaw 13 · OpenCode 4 · OpenHands 19 · Qoder 1 · Raycast 1 · Recraft 3 · Superwhisper 1 · Synthesia 1 · Z.ai API 1 · v0 1)</summary>
 
 **2026-11**
 
 - 2026-11-06 · <span class="tl-product tl-p15">**GitHub Copilot CLI**</span> · [[Changes/GitHub Copilot CLI/2026-11-06-2-files-and-data-changes-in-v1-0-106|2 Files and Data changes in v1.0.106]] · Digest
 - 2026-11-05 · <span class="tl-product tl-p29">**Qoder**</span> · [[Changes/Qoder/2026-11-05-sites-design-canvas-adjust-site-page-content-and-layout-on-a-design-canvas-and-u|Sites design canvas]] · Change
-- 2026-11-05 · <span class="tl-product tl-p31">**Recraft**</span> · [[Changes/Recraft/2026-11-05-generate-at-1k-or-2k-then-edit-upscale-or-vectorize-right-on-your-project-canvas|Generate at 1K or 2K, then edit, upscale, or vectorize right on your project canvas]] · Change
 - 2026-11-04 · <span class="tl-product tl-p10">**Dify**</span> · [[Changes/Dify/2026-11-04-6-files-and-data-changes-in-1-19-0|6 Files and Data changes in 1.19.0]] · Digest
 - 2026-11-03 · <span class="tl-product tl-p26">**OpenClaw**</span> · [[Changes/OpenClaw/2026-11-03-2-files-and-data-changes-in-v2026-10-10|2 Files and Data changes in v2026.10.10]] · Digest
 - 2026-11-03 · <span class="tl-product tl-p28">**OpenHands**</span> · [[Changes/OpenHands/2026-11-03-feat-canvas-attribute-local-cloud-signup-entries-all-5962-by-malhotra5-in-https|feat(canvas): attribute local Cloud signup entries (ALL-5962)]] · Change
@@ -312,7 +467,6 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 - 2026-07-28 · <span class="tl-product tl-p10">**Dify**</span> · [[Changes/Dify/2026-07-28-3-files-and-data-changes-in-1-16-1|3 Files and Data changes in 1.16.1]] · Digest
 - 2026-07-28 · <span class="tl-product tl-p28">**OpenHands**</span> · [[Changes/OpenHands/2026-07-28-migrated-from-https-github-com-openhands-agent-canvas-releases-tag-v1-6-1-to-see|Migrated from (source link) to seed…]] · Change
 - 2026-07-27 · <span class="tl-product tl-p25">**Open WebUI**</span> · [[Changes/Open WebUI/2026-07-27-9-files-and-data-changes-in-v0-11-0|9 Files and Data changes in v0.11.0]] · Digest
-- 2026-07-23 · <span class="tl-product tl-p2">**ChatGPT**</span> · [[Changes/ChatGPT/2026-07-23-we-re-starting-to-roll-out-a-new-health-experience-in-chatgpt-logged-in-free-go-b62f3b|We’re starting to roll out a new health experience in ChatGPT]] · Change
 - 2026-07-23 · <span class="tl-product tl-p31">**Recraft**</span> · [[Changes/Recraft/2026-07-23-refine-paths-directly-on-the-canvas|Refine paths directly on the canvas]] · Change
 - 2026-07-22 · <span class="tl-product tl-p18">**Kimi Code**</span> · [[Changes/Kimi Code/2026-07-22-web-show-transparent-images-over-a-checkerboard-canvas|web: Show transparent images over a checkerboard canvas]] · Change
 - 2026-07-21 · <span class="tl-product tl-p6">**Codex CLI**</span> · [[Changes/Codex CLI/2026-07-21-33167-document-the-windows-exec-yield-time-range-copyberry|♯33167 Document the Windows exec yield time range @copyberry]] · Change
@@ -323,10 +477,6 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 - 2026-07-13 · <span class="tl-product tl-p34">**Superwhisper**</span> · [[Changes/Superwhisper/2026-07-13-new-installations-now-use-superwhisper-instead-of-documents-superwhisper-as-thei|New installations now use ~/superwhisper instead of ~/Documents/superwhisper…]] · Change
 - 2026-07-08 · <span class="tl-product tl-p6">**Codex CLI**</span> · [[Changes/Codex CLI/2026-07-08-27714-app-server-document-thread-and-turn-ids-are-uuid7-owenlin0|♯27714 app-server: document thread and turn IDs are UUID7 @owenlin0]] · Change
 - 2026-07-06 · <span class="tl-product tl-p28">**OpenHands**</span> · [[Changes/OpenHands/2026-07-06-docs-bring-readme-md-over-from-agent-canvas-by-rbren-in-https-github-com-openhan|docs: Bring README.md over from Agent Canvas]] · Change
-- 2026-07-03 · <span class="tl-product tl-p30">**Raycast**</span> · [[Changes/Raycast/2026-07-03-file-search-you-can-now-search-contents-of-text-documents-from-within-file-searc|File Search : You can now search contents of text documents from within File Search…]] · Change
-- 2026-07-03 · <span class="tl-product tl-p30">**Raycast**</span> · [[Changes/Raycast/2026-07-03-file-search-can-now-help-you-find-files-by-their-text-contents|File Search can now help you find files by their text contents]] · Change
-- 2026-07-03 · <span class="tl-product tl-p30">**Raycast**</span> · [[Changes/Raycast/2026-07-03-file-search-can-now-help-you-find-files-by-their-text-contents-662015|File Search can now help you find files by their text contents]] · Change
-- 2026-07-03 · <span class="tl-product tl-p30">**Raycast**</span> · [[Changes/Raycast/2026-07-03-file-search-you-can-now-search-contents-of-text-documents-from-within-file-searc-8dbcea|File Search : You can now search contents of text documents from within File Search…]] · Change
 
 **2026-06**
 
@@ -337,13 +487,11 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 - 2026-06-26 · <span class="tl-product tl-p2">**ChatGPT**</span> · [[Changes/ChatGPT/2026-06-26-the-personal-finance-experience-in-chatgpt-is-rolling-out-to-plus-users-in-the-u|Personal finance in ChatGPT expands to Plus users and Android]] · Change
 - 2026-06-26 · <span class="tl-product tl-p19">**LM Studio**</span> · [[Changes/LM Studio/2026-06-26-chat-to-pdf-export-updated-to-include-styled-markdown|Chat to PDF export updated to include styled markdown]] · Change
 - 2026-06-25 · <span class="tl-product tl-p10">**Dify**</span> · [[Changes/Dify/2026-06-25-6-files-and-data-changes-in-1-15-0|6 Files and Data changes in 1.15.0]] · Digest
-- 2026-06-25 · <span class="tl-product tl-p24">**Ollama**</span> · [[Changes/Ollama/2026-06-25-docs-document-max-think-level-by-parthsareen-in-https-github-com-ollama-ollama-p|docs: document max think level]] · Change
 - 2026-06-23 · <span class="tl-product tl-p15">**GitHub Copilot CLI**</span> · [[Changes/GitHub Copilot CLI/2026-06-23-preserve-open-canvas-instances-across-reconnects-and-restarts|Preserve open canvas instances across reconnects and restarts]] · Change
 - 2026-06-22 · <span class="tl-product tl-p6">**Codex CLI**</span> · [[Changes/Codex CLI/2026-06-22-29086-document-raw-response-item-compatibility-jif-oai|♯29086 Document raw response item compatibility @jif-oai]] · Change
 - 2026-06-16 · <span class="tl-product tl-p1">**AnythingLLM**</span> · [[Changes/AnythingLLM/2026-06-16-2-files-and-data-changes-in-v1-14-1|2 Files and Data changes in v1.14.1]] · Digest
 - 2026-06-16 · <span class="tl-product tl-p15">**GitHub Copilot CLI**</span> · [[Changes/GitHub Copilot CLI/2026-06-16-recover-from-unreadable-native-document-attachments-by-falling-back-to-file-path|Recover from unreadable native document attachments by falling back to file-path uploads]] · Change
 - 2026-06-09 · <span class="tl-product tl-p1">**AnythingLLM**</span> · [[Changes/AnythingLLM/2026-06-09-feat-make-document-sync-stale-after-interval-configurable-by-sanidhyasin-in-http|feat: make document sync stale-after interval configurable]] · Change
-- 2026-06-08 · <span class="tl-product tl-p2">**ChatGPT**</span> · [[Changes/ChatGPT/2026-06-08-interactive-charts-in-answers-chatgpt-can-now-turn-some-answers-into-rich-and-in|Interactive charts in answers]] · Change
 - 2026-06-08 · <span class="tl-product tl-p2">**ChatGPT**</span> · [[Changes/ChatGPT/2026-06-08-full-screen-writing-blocks-for-longer-form-work-writing-blocks-now-cover-long-fo|Full-screen writing blocks for longer-form work]] · Change
 - 2026-06-04 · <span class="tl-product tl-p6">**Codex CLI**</span> · [[Changes/Codex CLI/2026-06-04-25682-codex-document-out-of-line-test-module-convention-anp-oai|♯25682 codex document out-of-line test module convention @anp-oai]] · Change
 - 2026-06-04 · <span class="tl-product tl-p7">**Cursor**</span> · [[Changes/Cursor/2026-06-04-improved-the-agent-s-ability-to-fix-canvas-type-errors|Improved the agent's ability to fix canvas type errors]] · Change
@@ -424,7 +572,7 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 </details>
 
 <details class="disclosure">
-<summary>2025 · 93 entries (AnythingLLM 7 · ChatGPT 4 · Claude 1 · Cline 3 · Codex CLI 3 · Descript 3 · Dify 22 · ElevenLabs 4 · Gamma 1 · Gemini 3 · Gemini CLI 5 · Ollama 2 · Open WebUI 28 · Recraft 5 · Runway 1 · Z.ai API 1)</summary>
+<summary>2025 · 88 entries (AnythingLLM 6 · ChatGPT 4 · Claude 1 · Cline 3 · Codex CLI 3 · Descript 4 · Dify 21 · ElevenLabs 4 · Gamma 1 · Gemini 2 · Gemini CLI 5 · Ollama 2 · Open WebUI 26 · Recraft 5 · Runway 1)</summary>
 
 **2025-12**
 
@@ -451,15 +599,12 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 
 - 2025-05-20 · <span class="tl-product tl-p13">**Gemini**</span> · [[Changes/Gemini/2025-05-20-create-custom-practice-quizzes-with-gemini|Create custom practice quizzes with Gemini]] · Launch
 - 2025-05-20 · <span class="tl-product tl-p13">**Gemini**</span> · [[Changes/Gemini/2025-05-20-create-with-canvas|Create with Canvas]] · Launch
+- 2025-05-06 · <span class="tl-product tl-p8">**Descript**</span> · [[Changes/Descript/2025-05-06-new-in-home-ai-video-maker|New in Home—AI video maker]] · Launch
 
 **2025-04**
 
 - 2025-04-08 · <span class="tl-product tl-p8">**Descript**</span> · [[Changes/Descript/2025-04-08-a-new-look-for-scenes-stable-frame|A new look for Scenes—Stable frame]] · Launch
 - 2025-04-07 · <span class="tl-product tl-p11">**ElevenLabs**</span> · [[Changes/ElevenLabs/2025-04-07-knowledge-base|Knowledge Base]] · Launch
-
-**2025-03**
-
-- 2025-03-18 · <span class="tl-product tl-p13">**Gemini**</span> · [[Changes/Gemini/2025-03-18-try-canvas-a-new-way-to-collaborate-with-gemini|Try Canvas, a new way to collaborate with Gemini]] · Launch
 
 **2025-02**
 
@@ -467,17 +612,14 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 - 2025-02-11 · <span class="tl-product tl-p8">**Descript**</span> · [[Changes/Descript/2025-02-11-scene-toolbar|Scene toolbar]] · Launch
 
 <details class="disclosure">
-<summary>Fixes, digests and other changes · 80 (AnythingLLM 7 · ChatGPT 4 · Cline 3 · Codex CLI 3 · Dify 22 · ElevenLabs 1 · Gamma 1 · Gemini CLI 5 · Ollama 2 · Open WebUI 28 · Recraft 2 · Runway 1 · Z.ai API 1)</summary>
+<summary>Fixes, digests and other changes · 75 (AnythingLLM 6 · ChatGPT 4 · Cline 3 · Codex CLI 3 · Dify 21 · ElevenLabs 1 · Gamma 1 · Gemini CLI 5 · Ollama 2 · Open WebUI 26 · Recraft 2 · Runway 1)</summary>
 
 **2025-12**
 
-- 2025-12-25 · <span class="tl-product tl-p10">**Dify**</span> · [[Changes/Dify/2025-12-25-add-file-upload-enabled-check-and-new-i18n-message-by-halogen22-in-https-github|Add file upload enabled check and new i18n message]] · Change
-- 2025-12-22 · <span class="tl-product tl-p36">**Z.ai API**</span> · [[Changes/Z.ai API/2025-12-22-the-update-brings-open-source-sota-performance-on-major-coding-and-reasoning-ben|The update brings open-source SOTA performance on major coding and reasoning…]] · Change
 - 2025-12-21 · <span class="tl-product tl-p25">**Open WebUI**</span> · [[Changes/Open WebUI/2025-12-21-6-files-and-data-changes-in-v0-6-42|6 Files and Data changes in v0.6.42]] · Digest
 - 2025-12-15 · <span class="tl-product tl-p6">**Codex CLI**</span> · [[Changes/Codex CLI/2025-12-15-8024-docs-document-enabling-experimental-skills|♯8024 docs: document enabling experimental skills]] · Change
 - 2025-12-12 · <span class="tl-product tl-p10">**Dify**</span> · [[Changes/Dify/2025-12-12-perf-optimize-save-document-with-dataset-id-by-fatelei-in-https-github-com-langg|perf: optimize save_document_with_dataset_id]] · Change
 - 2025-12-11 · <span class="tl-product tl-p10">**Dify**</span> · [[Changes/Dify/2025-12-11-5-files-and-data-changes-in-1-11-0|5 Files and Data changes in 1.11.0]] · Digest
-- 2025-12-09 · <span class="tl-product tl-p1">**AnythingLLM**</span> · [[Changes/AnythingLLM/2025-12-09-feat-add-base64-document-attachment-support-to-api-chat-endpoints-by-naaa760-in|feat: add base64 document attachment support to API chat endpoints]] · Change
 - 2025-12-02 · <span class="tl-product tl-p25">**Open WebUI**</span> · [[Changes/Open WebUI/2025-12-02-sentencetransformers-embedding-initialization-was-fixed-by-updating-the-transfor|🐍 SentenceTransformers embedding initialization was fixed by updating…]] · Change
 
 **2025-11**
@@ -505,7 +647,6 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 - 2025-09-23 · <span class="tl-product tl-p31">**Recraft**</span> · [[Changes/Recraft/2025-09-23-we-ve-opened-a-waitlist-for-chat-mode-https-www-recraft-ai-chat-beta-utm-source|Get early access to Chat mode]] · Change
 - 2025-09-22 · <span class="tl-product tl-p10">**Dify**</span> · [[Changes/Dify/2025-09-22-6-files-and-data-changes-in-1-9-0|6 Files and Data changes in 1.9.0]] · Digest
 - 2025-09-17 · <span class="tl-product tl-p25">**Open WebUI**</span> · [[Changes/Open WebUI/2025-09-17-3-files-and-data-changes-in-v0-6-29|3 Files and Data changes in v0.6.29]] · Digest
-- 2025-09-09 · <span class="tl-product tl-p25">**Open WebUI**</span> · [[Changes/Open WebUI/2025-09-09-unicode-filename-support-is-improved-for-external-document-loaders-by-properly-u|📁 Unicode filename support is improved for external document loaders by properly…]] · Change
 - 2025-09-05 · <span class="tl-product tl-p6">**Codex CLI**</span> · [[Changes/Codex CLI/2025-09-05-3118-codex-document-use-experimental-reasoning-summary-toml-key-config|♯3118 codex document use_experimental_reasoning_summary toml key config]] · Change
 
 **2025-08**
@@ -573,7 +714,6 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 - 2025-02-27 · <span class="tl-product tl-p25">**Open WebUI**</span> · [[Changes/Open WebUI/2025-02-27-deduplication-for-retrieved-documents-documents-retrieved-during-searches-are-no|🗂️ Deduplication for Retrieved Documents]] · Change
 - 2025-02-26 · <span class="tl-product tl-p12">**Gamma**</span> · [[Changes/Gamma/2025-02-26-sharing-your-ideas-just-got-easier-you-can-now-post-directly-to-linkedin-from-ga|Post directly to LinkedIn 🚀]] · Change
 - 2025-02-18 · <span class="tl-product tl-p1">**AnythingLLM**</span> · [[Changes/AnythingLLM/2025-02-18-2-files-and-data-changes-in-v1-7-4|2 Files and Data changes in v1.7.4]] · Digest
-- 2025-02-13 · <span class="tl-product tl-p25">**Open WebUI**</span> · [[Changes/Open WebUI/2025-02-13-jupyter-notebook-support-in-code-interpreter-now-you-can-configure-code-interpre|🐍 Jupyter Notebook Support in Code Interpreter]] · Change
 - 2025-02-06 · <span class="tl-product tl-p2">**ChatGPT**</span> · [[Changes/ChatGPT/2025-02-06-users-can-now-share-a-canvas-asset-such-as-rendered-react-html-code-document-or-2f5aff|Canvas sharing]] · Change
 - 2025-02-05 · <span class="tl-product tl-p25">**Open WebUI**</span> · [[Changes/Open WebUI/2025-02-05-code-interpreter-models-can-now-execute-code-in-real-time-to-refine-their-answer|🖥️ Code Interpreter]] · Change
 
@@ -590,7 +730,7 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 </details>
 
 <details class="disclosure">
-<summary>2024 · 77 entries (AnythingLLM 4 · ChatGPT 4 · Descript 9 · Dify 26 · Gamma 4 · Gemini 3 · Midjourney 1 · Notion 3 · Ollama 3 · Open WebUI 19 · OpenHands 1)</summary>
+<summary>2024 · 77 entries (AnythingLLM 3 · ChatGPT 4 · Descript 12 · Dify 25 · Gamma 3 · Gemini 3 · Midjourney 1 · Notion 3 · Ollama 3 · Open WebUI 19 · OpenHands 1)</summary>
 
 **2024-11**
 
@@ -599,9 +739,11 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 **2024-10**
 
 - 2024-10-24 · <span class="tl-product tl-p23">**Notion**</span> · [[Changes/Notion/2024-10-24-layouts-to-customize-your-page|Layouts to customize your page]] · Launch
+- 2024-10-08 · <span class="tl-product tl-p8">**Descript**</span> · [[Changes/Descript/2024-10-08-editor-updates|Editor Updates]] · Launch
 
 **2024-09**
 
+- 2024-09-25 · <span class="tl-product tl-p8">**Descript**</span> · [[Changes/Descript/2024-09-25-additional-editor-updates|Additional editor updates]] · Launch
 - 2024-09-25 · <span class="tl-product tl-p8">**Descript**</span> · [[Changes/Descript/2024-09-25-new-scene-toolbar-under-the-canvas|New scene toolbar under the Canvas]] · Launch
 - 2024-09-25 · <span class="tl-product tl-p23">**Notion**</span> · [[Changes/Notion/2024-09-25-analyze-pdfs-images|Analyze PDFs & images]] · Launch
 
@@ -615,6 +757,7 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 
 **2024-06**
 
+- 2024-06-04 · <span class="tl-product tl-p8">**Descript**</span> · [[Changes/Descript/2024-06-04-what-s-moving-where-a-high-level-overview|What’s Moving Where?]] · Launch
 - 2024-06-04 · <span class="tl-product tl-p8">**Descript**</span> · [[Changes/Descript/2024-06-04-canvas-selection-tools-and-improved-toolbars|Canvas selection tools and improved toolbars]] · Launch
 - 2024-06-04 · <span class="tl-product tl-p8">**Descript**</span> · [[Changes/Descript/2024-06-04-the-new-blank-slate|The New Blank Slate]] · Launch
 - 2024-06-04 · <span class="tl-product tl-p8">**Descript**</span> · [[Changes/Descript/2024-06-04-new-timeline-and-canvas-tools|New Timeline and Canvas tools]] · Launch
@@ -631,7 +774,7 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 - 2024-04-09 · <span class="tl-product tl-p8">**Descript**</span> · [[Changes/Descript/2024-04-09-descript-labs-new-canvas-selection-tools|Descript Labs: New Canvas selection tools]] · Launch
 
 <details class="disclosure">
-<summary>Fixes, digests and other changes · 63 (AnythingLLM 4 · ChatGPT 4 · Descript 1 · Dify 26 · Gamma 4 · Midjourney 1 · Ollama 3 · Open WebUI 19 · OpenHands 1)</summary>
+<summary>Fixes, digests and other changes · 60 (AnythingLLM 3 · ChatGPT 4 · Descript 1 · Dify 25 · Gamma 3 · Midjourney 1 · Ollama 3 · Open WebUI 19 · OpenHands 1)</summary>
 
 **2024-12**
 
@@ -660,7 +803,6 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 - 2024-10-23 · <span class="tl-product tl-p10">**Dify**</span> · [[Changes/Dify/2024-10-23-file-upload-corrections-resolved-multiple-issues-affecting-file-uploads-for-smoo|File Upload Corrections]] · Change
 - 2024-10-21 · <span class="tl-product tl-p10">**Dify**</span> · [[Changes/Dify/2024-10-21-2-files-and-data-changes-in-0-10-0|2 Files and Data changes in 0.10.0]] · Digest
 - 2024-10-07 · <span class="tl-product tl-p25">**Open WebUI**</span> · [[Changes/Open WebUI/2024-10-07-2-files-and-data-changes-in-v0-3-31|2 Files and Data changes in v0.3.31]] · Digest
-- 2024-10-03 · <span class="tl-product tl-p1">**AnythingLLM**</span> · [[Changes/AnythingLLM/2024-10-03-improve-remove-document-ux-by-shatfield4-in-https-github-com-mintplex-labs-anyth|Improve remove document UX]] · Change
 
 **2024-09**
 
@@ -684,7 +826,6 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 
 - 2024-07-26 · <span class="tl-product tl-p1">**AnythingLLM**</span> · [[Changes/AnythingLLM/2024-07-26-23-files-and-data-changes-in-v1-0-0|23 Files and Data changes in v1.0.0]] · Digest
 - 2024-07-25 · <span class="tl-product tl-p24">**Ollama**</span> · [[Changes/Ollama/2024-07-25-code-interpreter|Code interpreter]] · Change
-- 2024-07-23 · <span class="tl-product tl-p10">**Dify**</span> · [[Changes/Dify/2024-07-23-update-empty-document-caused-delete-exist-collection-by-johnjyong-in-https-githu|update empty document caused delete exist collection]] · Change
 - 2024-07-23 · <span class="tl-product tl-p12">**Gamma**</span> · [[Changes/Gamma/2024-07-23-import-pdf-to-convert-existing-documents|Import PDF to convert existing documents]] · Change
 - 2024-07-17 · <span class="tl-product tl-p25">**Open WebUI**</span> · [[Changes/Open WebUI/2024-07-17-2-files-and-data-changes-in-v0-3-9|2 Files and Data changes in v0.3.9]] · Digest
 - 2024-07-17 · <span class="tl-product tl-p25">**Open WebUI**</span> · [[Changes/Open WebUI/2024-07-17-2-files-and-data-changes-in-v0-3-10|2 Files and Data changes in v0.3.10]] · Digest
@@ -708,7 +849,6 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 
 **2024-04**
 
-- 2024-04-26 · <span class="tl-product tl-p12">**Gamma**</span> · [[Changes/Gamma/2024-04-26-we-completely-revamped-our-diagrams-feature-come-play-in-a-new-freeform-canvas-a|Beautiful Diagrams]] · Change
 - 2024-04-25 · <span class="tl-product tl-p10">**Dify**</span> · [[Changes/Dify/2024-04-25-2-files-and-data-changes-in-0-6-5|2 Files and Data changes in 0.6.5]] · Digest
 - 2024-04-22 · <span class="tl-product tl-p10">**Dify**</span> · [[Changes/Dify/2024-04-22-feat-added-code-interpreter-tool-by-yeuoly-in-3557|feat: Added Code Interpreter Tool by @Yeuoly in ♯3557]] · Change
 - 2024-04-08 · <span class="tl-product tl-p10">**Dify**</span> · [[Changes/Dify/2024-04-08-the-much-anticipated-workflow-feature-is-here-in-a-nutshell-workflow-provides-a|The much-anticipated workflow feature is here]] · Change
@@ -737,7 +877,7 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 </details>
 
 <details class="disclosure">
-<summary>2023 · 24 entries (ChatGPT 1 · Descript 11 · Dify 9 · Gemini 1 · Superwhisper 1 · Synthesia 1)</summary>
+<summary>2023 · 24 entries (ChatGPT 1 · Descript 12 · Dify 9 · Superwhisper 1 · Synthesia 1)</summary>
 
 **2023-12**
 
@@ -747,14 +887,14 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 
 - 2023-10-31 · <span class="tl-product tl-p8">**Descript**</span> · [[Changes/Descript/2023-10-31-expand-canvas|Expand Canvas]] · Launch
 
+**2023-09**
+
+- 2023-09-18 · <span class="tl-product tl-p8">**Descript**</span> · [[Changes/Descript/2023-09-18-new-add-layer-panel|New add layer panel]] · Launch
+
 **2023-07**
 
 - 2023-07-24 · <span class="tl-product tl-p8">**Descript**</span> · [[Changes/Descript/2023-07-24-canvas-layer-order-hiding-layers|Canvas layer order & hiding layers]] · Launch
 - 2023-07-06 · <span class="tl-product tl-p2">**ChatGPT**</span> · [[Changes/ChatGPT/2023-07-06-we-re-rolling-out-code-interpreter-to-all-chatgpt-plus-users-over-the-next-week-66255e|Code interpreter is now rolling out in beta on web]] · Expansion
-
-**2023-06**
-
-- 2023-06-07 · <span class="tl-product tl-p13">**Gemini**</span> · [[Changes/Gemini/2023-06-07-bard-codes-for-you-for-improved-math-and-data-analysis|Bard codes for you for improved math and data analysis]] · Launch
 
 <details class="disclosure">
 <summary>Fixes, digests and other changes · 19 (Descript 8 · Dify 9 · Superwhisper 1 · Synthesia 1)</summary>
@@ -877,4 +1017,6 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 </details>
 
 </div>
+
+</details>
 <!-- chronolog:end -->

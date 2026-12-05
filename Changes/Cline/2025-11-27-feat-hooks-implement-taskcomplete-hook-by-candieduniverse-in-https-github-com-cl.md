@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 8c45e69fc1ce2b749edfc0c3819d9fbfb0d1c2f57fa1d9fe535fd5c76eb27944
+machine_hash: cd7e552fb97012ebaf83fe68f3bd283cc45837c2b441e5bef40dbec537bb5ada
 product: cline
 product_name: Cline
 record:
@@ -58,6 +58,8 @@ type: change
 # feat(hooks): Implement `TaskComplete` hook
 
 **Cline** · 2025-11-27 · [[Themes/apps-integrations|Apps and Integrations]] · [Official source](https://github.com/cline/cline/releases/tag/v3.38.3) · from [[Releases/Cline/cline-2025-11-27-v3-38-3-github-265611552-4d743450|v3.38.3]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -70,7 +72,6 @@ type: change
 ## Also in this release
 
 - [[Changes/Cline/2025-11-27-12-model-support-changes-in-v3-38-3|12 Model Support changes in v3.38.3]] · Model Support
-- [[Changes/Cline/2025-11-27-creates-and-refactor-enterprise-docs-by-juanpflores-in-https-github-com-cline-cl|Creates and Refactor Enterprise Docs]] · Enterprise and Administration
 - [[Changes/Cline/2025-11-27-feat-update-cerebras-models-and-speed-by-sebastiand-cerebras-in-https-github-com|feat: update Cerebras models and speed]] · Reliability and Performance
 - [[Changes/Cline/2025-11-27-docs-document-proxy-settings-by-dominiccooney-in-https-github-com-cline-cline-pu|docs: Document proxy settings]] · Files and Data
 - [[Changes/Cline/2025-11-27-2-editor-experience-changes-in-v3-38-3|2 Editor Experience changes in v3.38.3]] · Editor Experience
@@ -89,7 +90,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

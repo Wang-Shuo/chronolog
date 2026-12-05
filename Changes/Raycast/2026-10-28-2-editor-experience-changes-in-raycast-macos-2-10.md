@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: b9582fc015905886d08cc17c7e614c7d109c73eda7192f9046babddb7eb96681
+machine_hash: 6f65c0b9dd508f3b12b02c43539f4502e73744e552f5e837c08100d26a148825
 product: raycast
 product_name: Raycast
 record:
@@ -58,6 +58,8 @@ type: change
 # 2 Editor Experience changes in Raycast macos 2.10
 
 **Raycast** · 2026-10-28 · [[Themes/editor-experience|Editor Experience]] · Digest · [Official source](https://www.raycast.com/changelog/macos/2-10) · from [[Releases/Raycast/raycast-2026-10-28-macos-2-10-11461f40|Raycast macos 2.10]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -73,7 +75,7 @@ Source: https://www.raycast.com/changelog/macos/2-10
 <!-- chronolog:begin region="context" -->
 ## Also in this release
 
-- [[Changes/Raycast/2026-10-28-ai-chat-long-chats-now-open-scroll-and-stream-replies-faster-while-using-less-me|AI Chat : Long chats now open, scroll, and stream replies faster while using less memory]] · Memory and Personalization
+- [[Changes/Raycast/2026-10-28-ai-chat-long-chats-now-open-scroll-and-stream-replies-faster-while-using-less-me|AI Chat : Long chats now open, scroll, and stream replies faster while using less memory]] · Reliability and Performance
 - [[Changes/Raycast/2026-10-28-ai-added-the-same-reasoning-effort-shortcut-to-model-preference|AI: Added the same reasoning effort shortcut to model preference]] · Model Support
 - [[Changes/Raycast/2026-10-28-my-schedule-added-missing-copy-event-attendee-actions|My Schedule: Added missing Copy Event Attendee actions]] · Automation and Scheduling
 - [[Changes/Raycast/2026-10-28-notes-hide-while-screen-recording-is-back-on-golden-gate-only-macos-27-this-will|Notes : Hide while screen recording is back on Golden Gate only (macOS 27+)…]] · Collaboration
@@ -94,7 +96,7 @@ Source: https://www.raycast.com/changelog/macos/2-10
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

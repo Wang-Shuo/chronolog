@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 288cc07ccb56c7bc2a374da823de6aa3e8bc6843ba6fb02af575668a1f1a2d33
+machine_hash: 25b37ef1e570ea7db1adbb3053c7665f6dde3d5ec42e88fb0b366fc6e8bec7ab
 product: descript
 product_name: Descript
 record:
@@ -86,6 +86,8 @@ type: change
 # Extend video with AI**
 
 **Descript** · 2025-11-21 · [[Themes/multimodal|Multimodal Input]] · Launch · [Official source](https://feedback.descript.com/changelog/release-roundupnovember-21st-2025) · from [[Releases/Descript/descript-2025-11-21-691f93d1f2015b6143a936e6-495dc9d9|Release roundup—November 21st, 2025]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -129,7 +131,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

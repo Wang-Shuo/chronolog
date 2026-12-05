@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: fix
-machine_hash: 57c9c6b9598fcb8fa6891946f9ee6b5bab251dfb4fa54de4ca86d6d61765d405
+machine_hash: a92ba81d8bdfb5a55f285f094220045e63e4413f47d1bbc67ff66e3f94a51645
 product: claude-code
 product_name: Claude Code
 record:
@@ -70,6 +70,8 @@ type: change
 # Fixed `/remote-control` sessions showing the wrong permission mode in the mobile…
 
 **Claude Code** · 2026-07-06 · [[Themes/safety-privacy|Safety and Privacy]] · Fix · [Official source](https://github.com/anthropics/claude-code/releases/tag/v2.1.202) · from [[Releases/Claude Code/claude-code-2026-07-06-v2-1-202-github-349856235-58e6d3e8|v2.1.202]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -96,7 +98,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

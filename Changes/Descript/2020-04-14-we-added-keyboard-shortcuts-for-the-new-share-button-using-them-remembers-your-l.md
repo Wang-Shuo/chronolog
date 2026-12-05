@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: fcbfbe7d8929a50295670c77cd09567c4376a4bb6c129f2285b0ccdf4a587a43
+machine_hash: a015859da95edb08e612a1ecfbceebaa0c7d865bf91cc0683df2e33935729dc0
 product: descript
 product_name: Descript
 record:
@@ -63,6 +63,8 @@ type: change
 # We added keyboard shortcuts for the new Share button
 
 **Descript** · 2020-04-14 · [[Themes/collaboration|Collaboration]] · [Official source](https://feedback.descript.com/changelog/other-features-in-34) · from [[Releases/Descript/descript-2020-04-14-5e954efe547d220f5c850bff-152e903e|Other features in 3.4]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -89,7 +91,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
+- Earliest classified record in the tracked set (unreviewed): 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

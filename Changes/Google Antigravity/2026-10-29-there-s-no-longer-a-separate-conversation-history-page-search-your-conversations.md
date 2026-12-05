@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 86301d758b314f4547ed7566fa587b9facfb3a5af9ed19d0a0c8b3f5cc2ef990
+machine_hash: f75e9b5a06825296d8aabe3283bcfee21e1e9c629c7c735974b8de9380ed8e77
 product: google-antigravity
 product_name: Google Antigravity
 record:
@@ -43,6 +43,12 @@ record:
   source_release: google-antigravity-2026-10-29-rel-hub-2-28-2-cea25f26
   source_type: antigravity_changelog
   theme: interface-experience
+  theme_review:
+    rationale: The archived excerpt supports this product/theme scope.
+    reviewed_on: '2026-11-10'
+    reviewer: Codex · archived-evidence semantic review
+    source_sha256: b350b7001d5620b5b7d43feea49b6e29cde4f531c889bcd0a95e402564e93d59
+    theme: interface-experience
   title: There's no longer a separate Conversation History page
   type: change
 related_changes:
@@ -63,6 +69,8 @@ type: change
 # There's no longer a separate Conversation History page
 
 **Google Antigravity** · 2026-10-29 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://antigravity.google/releases?tab=hub&version=2.28.2) · from [[Releases/Google Antigravity/google-antigravity-2026-10-29-rel-hub-2-28-2-cea25f26|HUB v2.28.2 — Partner plugins in the Marketplace and plugin sign-in]]
+
+Theme classification reviewed: 2026-11-10 · Codex · archived-evidence semantic review. This is not a capability launch-date review.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -90,7 +98,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

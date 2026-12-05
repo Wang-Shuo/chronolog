@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 6da65a84f8504661159001b0aacda3ff7ac440039d135a17b278600e369e60f1
+machine_hash: 1c92601d8b2e515e27f7d1da16a8aa92ad6ccedda7b662abf62f14d92da944cd
 product: dify
 product_name: Dify
 record:
@@ -61,6 +61,8 @@ type: change
 # docs: Add notes for running Postgres Docker on Windows WSL2 Ubuntu …
 
 **Dify** · 2024-06-28 · [[Themes/mobile-desktop|Mobile and Desktop]] · [Official source](https://github.com/langgenius/dify/releases/tag/0.6.12) · from [[Releases/Dify/dify-2024-06-28-0-6-12-github-163007249-ac67daf7|v0.6.12]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -94,7 +96,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

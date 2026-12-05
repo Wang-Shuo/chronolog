@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 9dff03bac6d9550f613420b30898bed802dea469075c52bad2736e152c01209d
+machine_hash: d3dbe1703666ca9fa1345ab81b227b5224b26547c677d828eee04a49b823e118
 product: chatgpt
 product_name: ChatGPT
 record:
@@ -73,6 +73,8 @@ type: change
 # Health appears as a new space in the ChatGPT sidebar
 
 **ChatGPT** · 2026-01-07 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://help.openai.com/en/articles/6825453-chatgpt-release-notes#health-in-chatgpt) · from [[Releases/ChatGPT/chatgpt-2026-01-07-health-in-chatgpt-4cb3bdf6|Health in ChatGPT]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -97,7 +99,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

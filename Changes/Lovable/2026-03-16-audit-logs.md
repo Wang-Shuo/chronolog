@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: expansion
-machine_hash: 9b774d54e5052fd48fb6b7334829c0236e4e84218b3831a98de032625c84a8cd
+machine_hash: e20671a30869f760f5fddb91f74661a5b420b94be2534c175fc20eabf435b515
 product: lovable
 product_name: Lovable
 record:
@@ -72,6 +72,8 @@ type: change
 # Audit logs
 
 **Lovable** · 2026-03-16 · [[Themes/enterprise-admin|Enterprise and Administration]] · Expansion · [Official source](https://docs.lovable.dev/changelog) · from [[Releases/Lovable/lovable-2026-03-16-2026-03-16-c52d3abb|Lovable updates — 2026-03-16]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -111,7 +113,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
+- Earliest classified record in the tracked set (unreviewed): 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

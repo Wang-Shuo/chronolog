@@ -1,0 +1,6 @@
+{
+  "runner_sha256": "e40ef2896de6a0c17e115b44437c31c099db7524af88bdea34db8f189a3b0ae2",
+  "protocol_sha256": "a7673e4aee2f848dbc49b0bb06a7d187a3eff17da4a8491d2f7c4b36ecd637e3",
+  "new_holdout_selected": false,
+  "declaration": "Frozen before any mixed-model inference; same fixed v21 runtime probe IDs, full original policy and evidence; no labels used for resource decisions."
+}

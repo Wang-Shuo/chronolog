@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 9faa6299bbc10164a28e136fa435baaa239d7bd7d9a67e37866fbf1e31db84a5
+machine_hash: f0b65169c7667bd2167d85a2a0102d1d9bc58c56796886b6715516ace4d1e25e
 product: raycast
 product_name: Raycast
 record:
@@ -42,8 +42,7 @@ record:
   title: Quick actions got more responsive in Jira lists to allow faster transitioning…
   type: change
 related_changes:
-- '[[Changes/Raycast/2020-08-03-improvement-better-performance-and-indexing-of-the-root-search-including-a-smart|Improvement:
-  Better performance and indexing of the root search, including a smarter…]]'
+- '[[Changes/Raycast/2020-08-03-jira-extension|Jira Extension]]'
 - '[[Changes/Raycast/2020-08-03-it-s-about-time-for-a-new-version-of-raycast-we-ve-rebuilt-the-app-to-make-it-fa|It’s
   about time for a new version of Raycast]]'
 - '[[Changes/Raycast/2020-08-03-file-search|File Search]]'
@@ -58,6 +57,8 @@ type: change
 # Quick actions got more responsive in Jira lists to allow faster transitioning…
 
 **Raycast** · 2020-08-17 · [[Themes/reliability-performance|Reliability and Performance]] · [Official source](https://www.raycast.com/changelog/macos-v1/0-23-0) · from [[Releases/Raycast/raycast-2020-08-17-macos-v1-0-23-0-33dd6f01|Raycast macos-v1 0.23.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -71,7 +72,7 @@ type: change
 
 - [[Changes/Raycast/2020-08-17-added-login-for-jira-via-the-preferences-window|Added login for Jira via the preferences window]] · Account and Access
 - [[Changes/Raycast/2020-08-17-improved-tooltip-with-shortcuts-each-key-is-now-separated-to-make-it-easy-to-lea|Improved tooltip with shortcuts]] · Interface Experience
-- [[Changes/Raycast/2020-08-17-smarter-root-search|Smarter Root Search]] · Apps and Integrations
+- [[Changes/Raycast/2020-08-17-smarter-root-search|Smarter Root Search]] · Interface Experience
 - [[Changes/Raycast/2020-08-17-jira-epics-sub-tasks-and-custom-fields|Jira: Epics, sub-tasks and custom fields]] · Apps and Integrations
 - [[Changes/Raycast/2020-08-17-2-other-changes-in-raycast-macos-v1-0-23-0|2 other changes in Raycast macos-v1 0.23.0]] · Other changes
 <!-- chronolog:end -->
@@ -86,7 +87,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

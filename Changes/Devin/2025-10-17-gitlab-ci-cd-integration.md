@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 2c432a581ecea5211c0ab9cb6bdb475ec4648d5203da4c3a267ca1337be96a99
+machine_hash: 0a15f0f53dcf20e7e829047a74345271b71f555823ca84dc4aa5265e0544ca48
 product: devin
 product_name: Devin
 record:
@@ -63,6 +63,8 @@ type: change
 # GitLab CI/CD Integration
 
 **Devin** · 2025-10-17 · [[Themes/apps-integrations|Apps and Integrations]] · Launch · [Official source](https://docs.devin.ai/release-notes/2025) · from [[Releases/Devin/devin-2025-10-17-2025-10-17-32d063da|Devin updates — 2025-10-17]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -74,7 +76,7 @@ type: change
 <!-- chronolog:begin region="context" -->
 ## Also in this release
 
-- [[Changes/Devin/2025-10-17-slack-enterprise-grid-support|Slack Enterprise Grid Support]] · Enterprise and Administration
+- [[Changes/Devin/2025-10-17-slack-enterprise-grid-support|Slack Enterprise Grid Support]] · Apps and Integrations
 - [[Changes/Devin/2025-10-17-steerable-wiki-for-github-and-gitlab|Steerable Wiki for GitHub and Gitlab]] · Collaboration
 - [[Changes/Devin/2025-10-17-enterprise-playbooks-api-v2|Enterprise Playbooks API v2]] · Enterprise and Administration
 - [[Changes/Devin/2025-10-17-3-other-changes-in-devin-updates-2025-10-17|3 other changes in Devin updates — 2025-10-17]] · Other changes
@@ -90,7 +92,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

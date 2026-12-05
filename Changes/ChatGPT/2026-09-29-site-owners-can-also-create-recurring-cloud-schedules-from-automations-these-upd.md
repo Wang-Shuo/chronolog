@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 201b10c1889fbdec5f286e6236b1e4dfc386fc8fc632a13c3cd1319c869a611a
+machine_hash: 1093e2721242d55a292121b8b1aa89d8a89019e79e1a808b8e91a7895796f751
 product: chatgpt
 product_name: ChatGPT
 record:
@@ -61,6 +61,8 @@ type: change
 # Site owners can also create recurring cloud schedules from Automations
 
 **ChatGPT** · 2026-09-29 · [[Themes/automation-scheduling|Automation and Scheduling]] · [Official source](https://help.openai.com/en/articles/6825453-chatgpt-release-notes#creating-editing-and-scheduling-sites) · from [[Releases/ChatGPT/chatgpt-2026-09-29-creating-editing-and-scheduling-sites-bb025dd6|Creating, editing, and scheduling Sites]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -85,7 +87,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-change-gain-with-volume-automation|Change gain, with volume automation]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-change-gain-with-volume-automation|Change gain, with volume automation]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

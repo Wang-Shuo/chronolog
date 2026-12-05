@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 8b48f4d554afe7c70863eb0bccc12bc69eb4390942af83e9cea19c99057557da
+machine_hash: 921b294525372e0e1b4e5b386b64616c68e80da32057dfca5db5ea5e74c47b23
 product: claude-code
 product_name: Claude Code
 record:
@@ -60,6 +60,8 @@ type: change
 # Improved responsiveness in long sessions
 
 **Claude Code** · 2026-09-11 · [[Themes/reliability-performance|Reliability and Performance]] · [Official source](https://github.com/anthropics/claude-code/releases/tag/v2.1.269) · from [[Releases/Claude Code/claude-code-2026-09-11-v2-1-269-github-387243742-288e9189|v2.1.269]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -94,7 +96,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

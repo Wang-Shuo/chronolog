@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 728491fd49c80881a0fe5bd5fee2cb067a89d082df96b555074f0b1dc33b794c
+machine_hash: fee9addf49c68ab0fb98a8246b639fda6390cb1283c0c3b6e861f1a8346e41f8
 product: replit
 product_name: Replit
 record:
@@ -69,6 +69,8 @@ type: change
 # External access tokens for Private Deployments
 
 **Replit** · 2026-05-08 · [[Themes/context-window|Context Window]] · Launch · [Official source](https://docs.replit.com/updates/2026/05/08/changelog) · from [[Releases/Replit/replit-2026-05-08-2026-05-08-5ea341bc|Replit updates — 2026-05-08]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -82,7 +84,6 @@ type: change
 
 - [[Changes/Replit/2026-05-08-private-publishing-for-everyone|Private publishing for everyone]] · Account and Access
 - [[Changes/Replit/2026-05-08-new-animated-icons-for-agent-modes|New animated icons for Agent modes]] · Agent Mode
-- [[Changes/Replit/2026-05-08-agent|Agent]] · Agent Mode
 - [[Changes/Replit/2026-05-08-agent-accepts-svg-uploads|Agent accepts SVG uploads]] · Agent Mode
 - [[Changes/Replit/2026-05-08-workspace-security-center-2-0|Workspace Security Center 2.0]] · Safety and Privacy
 - [[Changes/Replit/2026-05-08-speaker-notes-and-presenter-view-in-slide-decks|Speaker notes and Presenter view in Slide Decks]] · Apps and Integrations
@@ -98,7 +99,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

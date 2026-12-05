@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: b58a886ca6e1aa606ad1ff7b542c537b9a5d4484a88489e918f11558eb9bd08f
+machine_hash: 5b2b37f6ee771c840833e44bd801e1d3001ea0e1eb117e7fbd4897e7e6a6cd51
 product: descript
 product_name: Descript
 record:
@@ -47,8 +47,8 @@ record:
   title: Today's release make big improvements to some of the foundational aspects…
   type: change
 related_changes:
-- '[[Changes/Descript/2021-12-07-create-your-own-santa-audiogram-with-his-voice|Create
-  your own Santa Audiogram with his voice]]'
+- '[[Changes/Descript/2021-11-02-2-voice-and-audio-changes-in-version-26-release|2
+  Voice and Audio changes in Version 26 Release]]'
 - '[[Changes/Synthesia/2022-02-07-you-can-now-replace-a-selected-voice-and-accent-on-all-slides|Replace
   voice]]'
 - '[[Changes/Descript/2022-03-08-multi-language-transcription|Multi-language transcription]]'
@@ -63,6 +63,8 @@ type: change
 # Today's release make big improvements to some of the foundational aspects…
 
 **Descript** · 2022-03-21 · [[Themes/voice|Voice and Audio]] · [Official source](https://feedback.descript.com/changelog/version-35-release) · from [[Releases/Descript/descript-2022-03-21-6390c9f14a4a0d64fa564bad-12511bf4|Version 35 Release]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -89,7 +91,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

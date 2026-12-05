@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: change
-machine_hash: f065e0db045a284c5951b5c3d1cac95f41bdebb1854e62415436d975ade586d9
+machine_hash: 9826118ba6be51fdefb5c89951ab6993d4d9e47ce9dbc97e45ffa72402805551
 product: cursor
 product_name: Cursor
 record:
@@ -72,6 +72,8 @@ type: change
 # Context Usage Breakdown
 
 **Cursor** · 2026-05-06 · [[Themes/context-window|Context Window]] · [Official source](https://cursor.com/changelog/05-06-26) · from [[Releases/Cursor/cursor-2026-05-06-3-3-https-cursor-com-changelog-05-06-26-2cf56c40|Context Usage Breakdown]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -96,7 +98,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

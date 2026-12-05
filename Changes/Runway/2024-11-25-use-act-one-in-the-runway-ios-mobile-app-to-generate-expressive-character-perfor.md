@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: b2e7af9d99b689a33d661e3c428ca183e968eb231e1f5f60452c0c237eae6a74
+machine_hash: ee91d37fab2be0597de79150340462836a234b38ecbdb01a9894369891145930
 product: runway
 product_name: Runway
 record:
@@ -44,12 +44,12 @@ record:
   title: Act-One in iOS
   type: change
 related_changes:
+- '[[Changes/Suno/2024-11-07-the-wait-is-almost-over-we-re-thrilled-to-announce-that-suno-is-coming-to-androi|Suno
+  on Android is finally open to pre-registration!]]'
 - '[[Changes/Gemini/2024-11-14-try-the-new-gemini-app-on-your-iphone|Try the new Gemini
   app on your iPhone]]'
 - '[[Changes/ChatGPT/2024-11-19-starting-today-we-re-beginning-to-roll-out-advanced-voice-mode-on-web-already-av-3d4db6|Advanced
   Voice for ChatGPT Web]]'
-- '[[Changes/ChatGPT/2024-11-22-improved-mobile-web-experience|Improved Mobile Web
-  Experience]]'
 source_release: '[[Releases/Runway/runway-2024-11-25-2024-11-25-act-one-in-ios-82e2a0f0|runway-2024-11-25-2024-11-25-act-one-in-ios-82e2a0f0]]'
 source_type: runway_changelog
 theme: mobile-desktop
@@ -61,6 +61,8 @@ type: change
 # Act-One in iOS
 
 **Runway** · 2024-11-25 · [[Themes/mobile-desktop|Mobile and Desktop]] · [Official source](https://runway.com/changelog) · from [[Releases/Runway/runway-2024-11-25-2024-11-25-act-one-in-ios-82e2a0f0|Act-One in iOS]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -76,14 +78,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Mobile and Desktop
 
-- Earlier: 2024-11-22 · ChatGPT · [[Changes/ChatGPT/2024-11-22-improved-mobile-web-experience|Improved Mobile Web Experience]]
+- Earlier: 2024-11-19 · ChatGPT · [[Changes/ChatGPT/2024-11-19-starting-today-we-re-beginning-to-roll-out-advanced-voice-mode-on-web-already-av-3d4db6|Advanced Voice for ChatGPT Web]]
 - Later: 2024-12-05 · Notion · [[Changes/Notion/2024-12-05-capture-notes-with-new-ios-shortcuts|Capture notes with new iOS shortcuts]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

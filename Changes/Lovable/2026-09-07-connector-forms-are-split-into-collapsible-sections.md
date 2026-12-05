@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: ed68a7ac194f0eb1af1cb33141128b82f5a0e6b549674358c422724fdfcc4b15
+machine_hash: fdd378a5c112b877c153fc9d1ec644f6cd20510df09a19cdb2d58893cfb80f38
 product: lovable
 product_name: Lovable
 record:
@@ -48,9 +48,10 @@ record:
   title: Connector forms are split into collapsible sections
   type: change
 related_changes:
+- '[[Changes/GitHub Copilot CLI/2026-09-04-7-apps-and-integrations-changes-in-v1-0-83|7
+  Apps and Integrations changes in v1.0.83]]'
 - '[[Changes/OpenClaw/2026-09-05-35-apps-and-integrations-changes-in-v2026-9-2|35
   Apps and Integrations changes in v2026.9.2]]'
-- '[[Changes/ElevenLabs/2026-09-07-sdk-releases|SDK releases]]'
 - '[[Changes/Lovable/2026-09-07-connect-your-app-to-gong|Connect your app to Gong]]'
 source_release: '[[Releases/Lovable/lovable-2026-09-07-2026-09-07-cf030a1d|lovable-2026-09-07-2026-09-07-cf030a1d]]'
 source_type: lovable_changelog
@@ -63,6 +64,8 @@ type: change
 # Connector forms are split into collapsible sections
 
 **Lovable** · 2026-09-07 · [[Themes/apps-integrations|Apps and Integrations]] · Launch · [Official source](https://docs.lovable.dev/changelog) · from [[Releases/Lovable/lovable-2026-09-07-2026-09-07-cf030a1d|Lovable updates — 2026-09-07]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -84,14 +87,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Apps and Integrations
 
-- Earlier: 2026-09-07 · ElevenLabs · [[Changes/ElevenLabs/2026-09-07-sdk-releases|SDK releases]]
+- Earlier: 2026-09-05 · OpenClaw · [[Changes/OpenClaw/2026-09-05-35-apps-and-integrations-changes-in-v2026-9-2|35 Apps and Integrations changes in v2026.9.2]]
 - Later: 2026-09-08 · Claude Code · [[Changes/Claude Code/2026-09-08-4-apps-and-integrations-changes-in-v2-1-265|4 Apps and Integrations changes in v2.1.265]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

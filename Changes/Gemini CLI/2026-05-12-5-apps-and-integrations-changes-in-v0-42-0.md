@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 9a8e61beecdad92cb487c13b3fac3daeab7f0a5a1fa4c1775ae352b8ac12d7ff
+machine_hash: 9aa8c3ad94d4f1a67945be68703b14f8d9d897cecece84ff3b26667526dc97c2
 product: gemini-cli
 product_name: Gemini CLI
 record:
@@ -71,6 +71,8 @@ type: change
 # 5 Apps and Integrations changes in v0.42.0
 
 **Gemini CLI** · 2026-05-12 · [[Themes/apps-integrations|Apps and Integrations]] · Digest · [Official source](https://github.com/google-gemini/gemini-cli/releases/tag/v0.42.0) · from [[Releases/Gemini CLI/gemini-cli-2026-05-12-v0-42-0-github-321461714-faa5f8a3|Release v0.42.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -97,9 +99,9 @@ Source: https://github.com/google-gemini/gemini-cli/releases/tag/v0.42.0
 - [[Changes/Gemini CLI/2026-05-12-test-evals-add-behavioral-eval-for-file-creation-and-write-file-tool-selection-b|test(evals): add behavioral eval for file creation and write_file tool selection]] · Interface Experience
 - [[Changes/Gemini CLI/2026-05-12-2-developer-workflow-changes-in-v0-42-0|2 Developer Workflow changes in v0.42.0]] · Developer Workflow
 - [[Changes/Gemini CLI/2026-05-12-feat-memory-add-auto-memory-inbox-flow-with-canonical-patch-contract-by-sandytao|feat(memory): add Auto Memory inbox flow with canonical-patch contract]] · Memory and Personalization
-- [[Changes/Gemini CLI/2026-05-12-5-model-support-changes-in-v0-42-0|5 Model Support changes in v0.42.0]] · Model Support
 - [[Changes/Gemini CLI/2026-05-12-2-voice-and-audio-changes-in-v0-42-0|2 Voice and Audio changes in v0.42.0]] · Voice and Audio
 - [[Changes/Gemini CLI/2026-05-12-3-safety-and-privacy-changes-in-v0-42-0|3 Safety and Privacy changes in v0.42.0]] · Safety and Privacy
+- [[Changes/Gemini CLI/2026-05-12-5-model-support-changes-in-v0-42-0|5 other changes in v0.42.0]] · Other changes
 - [[Changes/Gemini CLI/2026-05-12-26-other-changes-in-v0-42-0|26 other changes in v0.42.0]] · Other changes
 <!-- chronolog:end -->
 
@@ -113,7 +115,7 @@ Source: https://github.com/google-gemini/gemini-cli/releases/tag/v0.42.0
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

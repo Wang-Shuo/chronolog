@@ -15,7 +15,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 89849cbc87483dedd2831abb894fd3212b32378d94cf25bb1415d128e2608e9b
+machine_hash: 274b1ac98dd66c1b1f760b1945b005e730f0cc4ee8aefba0a6dfe70151329edd
 product: v0
 product_name: v0
 record:
@@ -56,6 +56,8 @@ type: change
 # Added file deletion in the editor
 
 **v0** · 2026-02-23 · [[Themes/editor-experience|Editor Experience]] · [Official source](https://v0.app/changelog#2026-02-23) · from [[Releases/v0/v0-2026-02-23-2026-02-23-19067983|Bug fixes and improvements for Feb 23rd]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -80,7 +82,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

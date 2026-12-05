@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: fca6679430025ca4e0ca7013501fdbc9a33daf55433f8f76d95196f5cb6655d1
+machine_hash: f506f601446f1129669e7edc1e56f16900c4f442ede8ff5cb270f5a96ca4f8ee
 product: descript
 product_name: Descript
 record:
@@ -53,8 +53,7 @@ record:
   title: New Timeline and Canvas tools
   type: change
 related_changes:
-- '[[Changes/Dify/2024-05-27-rag-document-segmentation-configurable-max-segmentation-tokens-length-for-rag-do|RAG
-  Document Segmentation]]'
+- '[[Changes/Descript/2024-06-04-music|Music]]'
 - '[[Changes/Descript/2024-06-04-canvas-selection-tools-and-improved-toolbars|Canvas
   selection tools and improved toolbars]]'
 - '[[Changes/Descript/2024-06-04-the-new-blank-slate|The New Blank Slate]]'
@@ -69,6 +68,8 @@ type: change
 # New Timeline and Canvas tools
 
 **Descript** · 2024-06-04 · [[Themes/file-data|Files and Data]] · Launch · [Official source](https://feedback.descript.com/changelog/descript-season-6-release-version-91) · from [[Releases/Descript/descript-2024-06-04-665e365f94fa1d97d3fc73dc-63f9523b|Descript Season 6 - Release Version 91]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,11 +87,11 @@ type: change
 <!-- chronolog:begin region="context" -->
 ## Also in this release
 
-- [[Changes/Descript/2024-06-04-what-s-moving-where-a-high-level-overview|What’s Moving Where?]] · Interface Experience
+- [[Changes/Descript/2024-06-04-what-s-moving-where-a-high-level-overview|What’s Moving Where?]] · Files and Data
 - [[Changes/Descript/2024-06-04-sound-good|Sound Good]] · Voice and Audio
 - [[Changes/Descript/2024-06-04-publish-to-google-drive|Publish to Google Drive]] · Collaboration
 - [[Changes/Descript/2024-06-04-introducing-underlord|Introducing Underlord]] · Interface Experience
-- [[Changes/Descript/2024-06-04-music|Music]] · Music Generation
+- [[Changes/Descript/2024-06-04-music|Music]] · Files and Data
 - [[Changes/Descript/2024-06-04-the-new-and-improved-sidebar|The new and improved sidebar]] · Interface Experience
 - [[Changes/Descript/2024-06-04-layer|Layer]] · Voice and Audio
 - [[Changes/Descript/2024-06-04-canvas-selection-tools-and-improved-toolbars|Canvas selection tools and improved toolbars]] · Files and Data
@@ -112,7 +113,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-in-document-export-there-s-a-field-where-the-user-can-add-the-number-of-seconds|Timecode offset]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-in-document-export-there-s-a-field-where-the-user-can-add-the-number-of-seconds|Timecode offset]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: e6909624a28edd6accdf5995de499ee5f4d7333ca85a513e9c3190530faff04f
+machine_hash: b1d906da75dfafffc4bda8bd8947c272f68c57bce9dc2989e2820cd8c7e352b4
 product: raycast
 product_name: Raycast
 record:
@@ -68,6 +68,8 @@ type: change
 # Dictation : The hotkey for accepting/cancelling dictation can now be configured…
 
 **Raycast** · 2026-06-03 · [[Themes/voice|Voice and Audio]] · [Official source](https://www.raycast.com/changelog/macos/0-62) · from [[Releases/Raycast/raycast-2026-06-03-macos-0-62-96f02585|Raycast macos 0.62]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -81,7 +83,7 @@ type: change
 
 - [[Changes/Raycast/2026-06-03-ai-settings-added-ability-to-globally-disable-ai-models-to-settings-ai-models|AI Settings : Added ability to globally disable AI models to Settings  AI  Models]] · Model Support
 - [[Changes/Raycast/2026-06-03-store-added-support-for-filtering-by-installed-extensions-5de3b0|Store : Added support for filtering by “Installed” extensions]] · Apps and Integrations
-- [[Changes/Raycast/2026-06-03-file-search-added-open-in-finder-command-when-entering-a-file-path-in-the-root-s|File Search : Added “Open In Finder” command when entering a file path in the root search]] · Developer Workflow
+- [[Changes/Raycast/2026-06-03-file-search-added-open-in-finder-command-when-entering-a-file-path-in-the-root-s|File Search : Added “Open In Finder” command when entering a file path in the root search]] · Interface Experience
 - [[Changes/Raycast/2026-06-03-contacts-improve-performance-when-loading-large-numbers-of-contacts|Contacts: Improve performance when loading large numbers of contacts]] · Reliability and Performance
 - [[Changes/Raycast/2026-06-03-emoji-picker-search-screenshots-add-zoom-support-to-customize-grid-size|Emoji Picker & Search Screenshots: Add zoom support to customize grid size]] · Interface Experience
 - [[Changes/Raycast/2026-06-03-18-other-changes-in-raycast-macos-0-62|18 other changes in Raycast macos 0.62]] · Other changes
@@ -97,7 +99,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

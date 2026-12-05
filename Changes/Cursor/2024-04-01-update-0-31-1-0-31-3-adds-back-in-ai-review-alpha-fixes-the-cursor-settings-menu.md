@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 44cd206c057a5402003771da3b934425666971a0784b332c3730b804309466a7
+machine_hash: f24ba549bf9be5b65e95082a9538d9093374f9eaa3e7a9f01c1ff9cd0ffada92
 product: cursor
 product_name: Cursor
 record:
@@ -61,6 +61,8 @@ type: change
 # UPDATE (0.31.1–0.31.3): Adds back in AI Review (alpha), fixes…
 
 **Cursor** · 2024-04-01 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://cursor.com/changelog/0-31-x) · from [[Releases/Cursor/cursor-2024-04-01-0-31-x-https-cursor-com-changelog-0-31-x-f88ca4c9|Long Context Chat Beta]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -85,7 +87,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

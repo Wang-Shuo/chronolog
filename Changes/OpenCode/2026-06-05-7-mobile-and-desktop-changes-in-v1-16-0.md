@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: ee62ab0caf370c84013b4f1ab5bbd149405a224e5f6b19674be8abd39e8df51e
+machine_hash: fe18a623006e6ec9a48ad74bc592a995af03a87631e2abad4cfd0643cc9dfbfc
 product: opencode
 product_name: OpenCode
 record:
@@ -52,8 +52,8 @@ record:
   title: 7 Mobile and Desktop changes in v1.16.0
   type: change
 related_changes:
-- '[[Changes/Wispr Flow/2026-06-04-an-update-on-wispr-flow-reliability-desktop|An
-  Update on Wispr Flow Reliability (Desktop)]]'
+- '[[Changes/Windsurf/2026-06-04-added-a-new-command-for-devin-desktop-to-rerun-the-migration-from-windsurf-this|Added
+  a new command for Devin Desktop to rerun the migration from Windsurf]]'
 - '[[Changes/GitHub Copilot CLI/2026-06-05-2-mobile-and-desktop-changes-in-v1-0-60|2
   Mobile and Desktop changes in v1.0.60]]'
 - '[[Changes/OpenCode/2026-06-05-3-mobile-and-desktop-changes-in-v1-16-2|3 Mobile
@@ -69,6 +69,8 @@ type: change
 # 7 Mobile and Desktop changes in v1.16.0
 
 **OpenCode** · 2026-06-05 · [[Themes/mobile-desktop|Mobile and Desktop]] · Digest · [Official source](https://opencode.ai/changelog/v1.16.0) · from [[Releases/OpenCode/opencode-2026-06-05-v1-16-0-b08173b2|v1.16.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -114,7 +116,7 @@ Source: https://opencode.ai/changelog/v1.16.0
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

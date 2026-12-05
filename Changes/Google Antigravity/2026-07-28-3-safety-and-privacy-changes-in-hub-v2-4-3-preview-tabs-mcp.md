@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 68d09b18772739e56b318e7c6aa917cbecf0fc0a3f17c1c93b91adbd27f516b4
+machine_hash: c9ae39260d38a2af50db2afc09c60d2cd331bdbb962e6788adfa9133c2e40cec
 product: google-antigravity
 product_name: Google Antigravity
 record:
@@ -66,6 +66,8 @@ type: change
 # 3 Safety and Privacy changes in HUB v2.4.3 — Preview tabs, MCP…
 
 **Google Antigravity** · 2026-07-28 · [[Themes/safety-privacy|Safety and Privacy]] · Digest · [Official source](https://antigravity.google/releases?tab=hub&version=2.4.3) · from [[Releases/Google Antigravity/google-antigravity-2026-07-28-rel-hub-2-4-3-0a1c9e19|HUB v2.4.3 — Preview tabs, MCP timeouts, file attachments, and performance fixes]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -104,7 +106,7 @@ Source: https://antigravity.google/releases?tab=hub&version=2.4.3
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

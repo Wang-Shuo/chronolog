@@ -1,0 +1,918 @@
+{
+  "purpose": "Development diagnosis using the previously labeled confirmatory cases. No source-bound review decisions are supplied. Not an independent accuracy estimate.",
+  "sample_size": 90,
+  "correct": {
+    "original": 27,
+    "repair_without_reviews": 29,
+    "evidence_reclassification": 28,
+    "feature_reclassification": 30
+  },
+  "code_sha256": {
+    "_scripts/extract.py": "4b413a74b9ba4252c0db7f624f9db8ac3fc76875531a37699a198748099bb7ae",
+    "_scripts/semantic_repair.py": "7c932b43dd0ede787a93cef76b4c619f6c137d7a32cb00ab937381e6996cf2a3",
+    "_scripts/semantic_text.py": "5d644dacc8128219a730c8765629079ad2adad830f4e8fa378c4e01742cf5bce",
+    "_scripts/themes.yaml": "21784a9361225f82c610eee05f3bb80641e86cf65745c715c1e01da924b88877"
+  },
+  "cases": [
+    {
+      "card_id": "aider-2023-06-07-5011c5",
+      "expected": "model-support",
+      "predictions": {
+        "original": "model-support",
+        "repair_without_reviews": "model-support",
+        "evidence_reclassification": "model-support",
+        "feature_reclassification": "model-support"
+      }
+    },
+    {
+      "card_id": "aider-2024-11-13-2eba8a",
+      "expected": "search-browsing",
+      "predictions": {
+        "original": "model-support",
+        "repair_without_reviews": "model-support",
+        "evidence_reclassification": "model-support",
+        "feature_reclassification": "model-support"
+      }
+    },
+    {
+      "card_id": "anythingllm-2025-01-29-0cd35d",
+      "expected": "developer-workflow",
+      "predictions": {
+        "original": "apps-integrations",
+        "repair_without_reviews": "apps-integrations",
+        "evidence_reclassification": "apps-integrations",
+        "feature_reclassification": "apps-integrations"
+      }
+    },
+    {
+      "card_id": "anythingllm-2025-10-09-6df6a5",
+      "expected": "skip",
+      "predictions": {
+        "original": "multimodal",
+        "repair_without_reviews": "skip",
+        "evidence_reclassification": "skip",
+        "feature_reclassification": "skip"
+      }
+    },
+    {
+      "card_id": "chatgpt-2025-03-27-800de1",
+      "expected": "model-support",
+      "predictions": {
+        "original": "model-support",
+        "repair_without_reviews": "model-support",
+        "evidence_reclassification": "model-support",
+        "feature_reclassification": "model-support"
+      }
+    },
+    {
+      "card_id": "chatgpt-2026-03-17-acdeda",
+      "expected": "model-support",
+      "predictions": {
+        "original": "model-support",
+        "repair_without_reviews": "model-support",
+        "evidence_reclassification": "model-support",
+        "feature_reclassification": "model-support"
+      }
+    },
+    {
+      "card_id": "claude-2025-09-29-0bd39b",
+      "expected": "file-data",
+      "predictions": {
+        "original": "mobile-desktop",
+        "repair_without_reviews": "mobile-desktop",
+        "evidence_reclassification": "mobile-desktop",
+        "feature_reclassification": "mobile-desktop"
+      }
+    },
+    {
+      "card_id": "claude-2026-07-07-ef39fb",
+      "expected": "agent-mode",
+      "predictions": {
+        "original": "mobile-desktop",
+        "repair_without_reviews": "automation-scheduling",
+        "evidence_reclassification": "automation-scheduling",
+        "feature_reclassification": "automation-scheduling"
+      }
+    },
+    {
+      "card_id": "claude-code-2026-04-04-a16052",
+      "expected": "account-access",
+      "predictions": {
+        "original": "account-access",
+        "repair_without_reviews": "account-access",
+        "evidence_reclassification": "account-access",
+        "feature_reclassification": "account-access"
+      }
+    },
+    {
+      "card_id": "claude-code-2026-09-23-b4f28b",
+      "expected": "reliability-performance",
+      "predictions": {
+        "original": "search-browsing",
+        "repair_without_reviews": "search-browsing",
+        "evidence_reclassification": "search-browsing",
+        "feature_reclassification": "search-browsing"
+      }
+    },
+    {
+      "card_id": "cline-2024-08-11-6921d8",
+      "expected": "memory",
+      "predictions": {
+        "original": "memory",
+        "repair_without_reviews": "memory",
+        "evidence_reclassification": "memory",
+        "feature_reclassification": "memory"
+      }
+    },
+    {
+      "card_id": "cline-2025-11-07-2f67c4",
+      "expected": "uncategorized",
+      "predictions": {
+        "original": "collaboration",
+        "repair_without_reviews": "collaboration",
+        "evidence_reclassification": "collaboration",
+        "feature_reclassification": "collaboration"
+      }
+    },
+    {
+      "card_id": "codex-cli-2026-01-16-07217c",
+      "expected": "apps-integrations",
+      "predictions": {
+        "original": "apps-integrations",
+        "repair_without_reviews": "apps-integrations",
+        "evidence_reclassification": "apps-integrations",
+        "feature_reclassification": "apps-integrations"
+      }
+    },
+    {
+      "card_id": "codex-cli-2026-05-20-78b5f5",
+      "expected": "uncategorized",
+      "predictions": {
+        "original": "model-support",
+        "repair_without_reviews": "model-support",
+        "evidence_reclassification": "model-support",
+        "feature_reclassification": "model-support"
+      }
+    },
+    {
+      "card_id": "cursor-2025-07-03-4a34b1",
+      "expected": "interface-experience",
+      "predictions": {
+        "original": "agent-mode",
+        "repair_without_reviews": "agent-mode",
+        "evidence_reclassification": "agent-mode",
+        "feature_reclassification": "agent-mode"
+      }
+    },
+    {
+      "card_id": "cursor-2026-01-22-4b8c32",
+      "expected": "interface-experience",
+      "predictions": {
+        "original": "mobile-desktop",
+        "repair_without_reviews": "mobile-desktop",
+        "evidence_reclassification": "mobile-desktop",
+        "feature_reclassification": "mobile-desktop"
+      }
+    },
+    {
+      "card_id": "deepseek-api-2024-09-05-4a7ffc",
+      "expected": "model-support",
+      "predictions": {
+        "original": "model-support",
+        "repair_without_reviews": "model-support",
+        "evidence_reclassification": "model-support",
+        "feature_reclassification": "model-support"
+      }
+    },
+    {
+      "card_id": "deepseek-api-2026-09-10-efa903",
+      "expected": "model-support",
+      "predictions": {
+        "original": "multimodal",
+        "repair_without_reviews": "multimodal",
+        "evidence_reclassification": "multimodal",
+        "feature_reclassification": "multimodal"
+      }
+    },
+    {
+      "card_id": "descript-2023-01-23-6e8d43",
+      "expected": "interface-experience",
+      "predictions": {
+        "original": "voice",
+        "repair_without_reviews": "voice",
+        "evidence_reclassification": "voice",
+        "feature_reclassification": "voice"
+      }
+    },
+    {
+      "card_id": "descript-2025-08-14-a54d70",
+      "expected": "video-generation",
+      "predictions": {
+        "original": "video-generation",
+        "repair_without_reviews": "video-generation",
+        "evidence_reclassification": "video-generation",
+        "feature_reclassification": "video-generation"
+      }
+    },
+    {
+      "card_id": "devin-2026-04-17-cfd06c",
+      "expected": "interface-experience",
+      "predictions": {
+        "original": "context-window",
+        "repair_without_reviews": "context-window",
+        "evidence_reclassification": "context-window",
+        "feature_reclassification": "context-window"
+      }
+    },
+    {
+      "card_id": "devin-2026-08-28-33003c",
+      "expected": "enterprise-admin",
+      "predictions": {
+        "original": "safety-privacy",
+        "repair_without_reviews": "safety-privacy",
+        "evidence_reclassification": "automation-scheduling",
+        "feature_reclassification": "safety-privacy"
+      }
+    },
+    {
+      "card_id": "dify-2024-10-23-a9bd9e",
+      "expected": "safety-privacy",
+      "predictions": {
+        "original": "safety-privacy",
+        "repair_without_reviews": "safety-privacy",
+        "evidence_reclassification": "safety-privacy",
+        "feature_reclassification": "safety-privacy"
+      }
+    },
+    {
+      "card_id": "dify-2024-12-03-2b68bd",
+      "expected": "apps-integrations",
+      "predictions": {
+        "original": "apps-integrations",
+        "repair_without_reviews": "apps-integrations",
+        "evidence_reclassification": "apps-integrations",
+        "feature_reclassification": "apps-integrations"
+      }
+    },
+    {
+      "card_id": "elevenlabs-2025-12-15-9526fd",
+      "expected": "uncategorized",
+      "predictions": {
+        "original": "agent-mode",
+        "repair_without_reviews": "agent-mode",
+        "evidence_reclassification": "model-support",
+        "feature_reclassification": "agent-mode"
+      }
+    },
+    {
+      "card_id": "elevenlabs-2026-08-31-bde500",
+      "expected": "apps-integrations",
+      "predictions": {
+        "original": "mobile-desktop",
+        "repair_without_reviews": "mobile-desktop",
+        "evidence_reclassification": "uncategorized",
+        "feature_reclassification": "mobile-desktop"
+      }
+    },
+    {
+      "card_id": "gamma-2025-04-22-b3459e",
+      "expected": "skip",
+      "predictions": {
+        "original": "interface-experience",
+        "repair_without_reviews": "interface-experience",
+        "evidence_reclassification": "interface-experience",
+        "feature_reclassification": "interface-experience"
+      }
+    },
+    {
+      "card_id": "gamma-2026-05-29-f53fdf",
+      "expected": "apps-integrations",
+      "predictions": {
+        "original": "apps-integrations",
+        "repair_without_reviews": "apps-integrations",
+        "evidence_reclassification": "apps-integrations",
+        "feature_reclassification": "apps-integrations"
+      }
+    },
+    {
+      "card_id": "gemini-2024-08-28-d16cf0",
+      "expected": "memory",
+      "predictions": {
+        "original": "automation-scheduling",
+        "repair_without_reviews": "automation-scheduling",
+        "evidence_reclassification": "model-support",
+        "feature_reclassification": "collaboration"
+      }
+    },
+    {
+      "card_id": "gemini-2025-08-06-fb7659",
+      "expected": "learning-tools",
+      "predictions": {
+        "original": "reliability-performance",
+        "repair_without_reviews": "reliability-performance",
+        "evidence_reclassification": "model-support",
+        "feature_reclassification": "reliability-performance"
+      }
+    },
+    {
+      "card_id": "gemini-cli-2025-09-04-93a7c5",
+      "expected": "accessibility-localization",
+      "predictions": {
+        "original": "accessibility-localization",
+        "repair_without_reviews": "accessibility-localization",
+        "evidence_reclassification": "accessibility-localization",
+        "feature_reclassification": "accessibility-localization"
+      }
+    },
+    {
+      "card_id": "gemini-cli-2026-05-27-bee581",
+      "expected": "developer-workflow",
+      "predictions": {
+        "original": "model-support",
+        "repair_without_reviews": "model-support",
+        "evidence_reclassification": "model-support",
+        "feature_reclassification": "model-support"
+      }
+    },
+    {
+      "card_id": "github-copilot-cli-2026-03-05-295cec",
+      "expected": "developer-workflow",
+      "predictions": {
+        "original": "context-window",
+        "repair_without_reviews": "context-window",
+        "evidence_reclassification": "context-window",
+        "feature_reclassification": "context-window"
+      }
+    },
+    {
+      "card_id": "github-copilot-cli-2026-09-22-39fcd9",
+      "expected": "interface-experience",
+      "predictions": {
+        "original": "editor-experience",
+        "repair_without_reviews": "editor-experience",
+        "evidence_reclassification": "editor-experience",
+        "feature_reclassification": "editor-experience"
+      }
+    },
+    {
+      "card_id": "google-antigravity-2026-07-13-a12e75",
+      "expected": "interface-experience",
+      "predictions": {
+        "original": "reliability-performance",
+        "repair_without_reviews": "reliability-performance",
+        "evidence_reclassification": "uncategorized",
+        "feature_reclassification": "reliability-performance"
+      }
+    },
+    {
+      "card_id": "google-antigravity-2026-10-22-0422e9",
+      "expected": "interface-experience",
+      "predictions": {
+        "original": "interface-experience",
+        "repair_without_reviews": "interface-experience",
+        "evidence_reclassification": "interface-experience",
+        "feature_reclassification": "interface-experience"
+      }
+    },
+    {
+      "card_id": "granola-2025-07-28-6e39cd",
+      "expected": "apps-integrations",
+      "predictions": {
+        "original": "automation-scheduling",
+        "repair_without_reviews": "automation-scheduling",
+        "evidence_reclassification": "automation-scheduling",
+        "feature_reclassification": "meeting-notes"
+      }
+    },
+    {
+      "card_id": "granola-2026-04-21-85a040",
+      "expected": "agent-mode",
+      "predictions": {
+        "original": "reliability-performance",
+        "repair_without_reviews": "reliability-performance",
+        "evidence_reclassification": "reliability-performance",
+        "feature_reclassification": "reliability-performance"
+      }
+    },
+    {
+      "card_id": "heygen-2026-06-02-54f0b3",
+      "expected": "skip",
+      "predictions": {
+        "original": "enterprise-admin",
+        "repair_without_reviews": "enterprise-admin",
+        "evidence_reclassification": "enterprise-admin",
+        "feature_reclassification": "enterprise-admin"
+      }
+    },
+    {
+      "card_id": "heygen-2026-08-20-0f97ef",
+      "expected": "video-generation",
+      "predictions": {
+        "original": "editor-experience",
+        "repair_without_reviews": "editor-experience",
+        "evidence_reclassification": "editor-experience",
+        "feature_reclassification": "editor-experience"
+      }
+    },
+    {
+      "card_id": "kimi-code-2026-06-18-023248",
+      "expected": "interface-experience",
+      "predictions": {
+        "original": "account-access",
+        "repair_without_reviews": "account-access",
+        "evidence_reclassification": "account-access",
+        "feature_reclassification": "account-access"
+      }
+    },
+    {
+      "card_id": "kimi-code-2026-08-27-79c7d9",
+      "expected": "interface-experience",
+      "predictions": {
+        "original": "mobile-desktop",
+        "repair_without_reviews": "mobile-desktop",
+        "evidence_reclassification": "mobile-desktop",
+        "feature_reclassification": "mobile-desktop"
+      }
+    },
+    {
+      "card_id": "krea-2026-06-04-531b29",
+      "expected": "model-support",
+      "predictions": {
+        "original": "reliability-performance",
+        "repair_without_reviews": "reliability-performance",
+        "evidence_reclassification": "reliability-performance",
+        "feature_reclassification": "reliability-performance"
+      }
+    },
+    {
+      "card_id": "krea-2026-10-24-58a559",
+      "expected": "reliability-performance",
+      "predictions": {
+        "original": "multimodal",
+        "repair_without_reviews": "multimodal",
+        "evidence_reclassification": "account-access",
+        "feature_reclassification": "account-access"
+      }
+    },
+    {
+      "card_id": "lm-studio-2025-04-24-135323",
+      "expected": "interface-experience",
+      "predictions": {
+        "original": "interface-experience",
+        "repair_without_reviews": "interface-experience",
+        "evidence_reclassification": "interface-experience",
+        "feature_reclassification": "interface-experience"
+      }
+    },
+    {
+      "card_id": "lm-studio-2026-01-28-b2cdc8",
+      "expected": "interface-experience",
+      "predictions": {
+        "original": "uncategorized",
+        "repair_without_reviews": "uncategorized",
+        "evidence_reclassification": "uncategorized",
+        "feature_reclassification": "uncategorized"
+      }
+    },
+    {
+      "card_id": "lovable-2026-06-23-5dbfeb",
+      "expected": "enterprise-admin",
+      "predictions": {
+        "original": "apps-integrations",
+        "repair_without_reviews": "apps-integrations",
+        "evidence_reclassification": "apps-integrations",
+        "feature_reclassification": "apps-integrations"
+      }
+    },
+    {
+      "card_id": "lovable-2026-08-17-af59fe",
+      "expected": "interface-experience",
+      "predictions": {
+        "original": "mobile-desktop",
+        "repair_without_reviews": "mobile-desktop",
+        "evidence_reclassification": "mobile-desktop",
+        "feature_reclassification": "mobile-desktop"
+      }
+    },
+    {
+      "card_id": "manus-2025-06-09-b56c6e",
+      "expected": "video-generation",
+      "predictions": {
+        "original": "voice",
+        "repair_without_reviews": "voice",
+        "evidence_reclassification": "voice",
+        "feature_reclassification": "video-generation"
+      }
+    },
+    {
+      "card_id": "manus-2025-12-29-dfc79e",
+      "expected": "uncategorized",
+      "predictions": {
+        "original": "agent-mode",
+        "repair_without_reviews": "agent-mode",
+        "evidence_reclassification": "agent-mode",
+        "feature_reclassification": "agent-mode"
+      }
+    },
+    {
+      "card_id": "microsoft-365-copilot-2026-02-24-c0a794",
+      "expected": "apps-integrations",
+      "predictions": {
+        "original": "apps-integrations",
+        "repair_without_reviews": "apps-integrations",
+        "evidence_reclassification": "apps-integrations",
+        "feature_reclassification": "apps-integrations"
+      }
+    },
+    {
+      "card_id": "microsoft-365-copilot-2026-08-25-c8833b",
+      "expected": "apps-integrations",
+      "predictions": {
+        "original": "search-browsing",
+        "repair_without_reviews": "search-browsing",
+        "evidence_reclassification": "search-browsing",
+        "feature_reclassification": "search-browsing"
+      }
+    },
+    {
+      "card_id": "midjourney-2025-06-17-b054ba",
+      "expected": "skip",
+      "predictions": {
+        "original": "interface-experience",
+        "repair_without_reviews": "interface-experience",
+        "evidence_reclassification": "interface-experience",
+        "feature_reclassification": "interface-experience"
+      }
+    },
+    {
+      "card_id": "midjourney-2026-07-23-1c6725",
+      "expected": "uncategorized",
+      "predictions": {
+        "original": "collaboration",
+        "repair_without_reviews": "collaboration",
+        "evidence_reclassification": "collaboration",
+        "feature_reclassification": "collaboration"
+      }
+    },
+    {
+      "card_id": "notion-2022-02-15-67da30",
+      "expected": "interface-experience",
+      "predictions": {
+        "original": "interface-experience",
+        "repair_without_reviews": "interface-experience",
+        "evidence_reclassification": "interface-experience",
+        "feature_reclassification": "interface-experience"
+      }
+    },
+    {
+      "card_id": "notion-2026-07-01-3fdd2f",
+      "expected": "model-support",
+      "predictions": {
+        "original": "model-support",
+        "repair_without_reviews": "model-support",
+        "evidence_reclassification": "model-support",
+        "feature_reclassification": "model-support"
+      }
+    },
+    {
+      "card_id": "ollama-2023-11-30-6911ab",
+      "expected": "skip",
+      "predictions": {
+        "original": "context-window",
+        "repair_without_reviews": "context-window",
+        "evidence_reclassification": "context-window",
+        "feature_reclassification": "context-window"
+      }
+    },
+    {
+      "card_id": "ollama-2026-06-25-21c644",
+      "expected": "skip",
+      "predictions": {
+        "original": "file-data",
+        "repair_without_reviews": "file-data",
+        "evidence_reclassification": "file-data",
+        "feature_reclassification": "file-data"
+      }
+    },
+    {
+      "card_id": "open-webui-2024-12-25-da625a",
+      "expected": "multimodal",
+      "predictions": {
+        "original": "interface-experience",
+        "repair_without_reviews": "interface-experience",
+        "evidence_reclassification": "interface-experience",
+        "feature_reclassification": "interface-experience"
+      }
+    },
+    {
+      "card_id": "open-webui-2025-05-10-cc8db0",
+      "expected": "apps-integrations",
+      "predictions": {
+        "original": "apps-integrations",
+        "repair_without_reviews": "apps-integrations",
+        "evidence_reclassification": "apps-integrations",
+        "feature_reclassification": "apps-integrations"
+      }
+    },
+    {
+      "card_id": "openclaw-2026-09-19-89025e",
+      "expected": "multimodal",
+      "predictions": {
+        "original": "apps-integrations",
+        "repair_without_reviews": "apps-integrations",
+        "evidence_reclassification": "apps-integrations",
+        "feature_reclassification": "apps-integrations"
+      }
+    },
+    {
+      "card_id": "openclaw-2026-10-16-c08e5c",
+      "expected": "reliability-performance",
+      "predictions": {
+        "original": "apps-integrations",
+        "repair_without_reviews": "apps-integrations",
+        "evidence_reclassification": "apps-integrations",
+        "feature_reclassification": "apps-integrations"
+      }
+    },
+    {
+      "card_id": "opencode-2026-04-15-ddca31",
+      "expected": "reliability-performance",
+      "predictions": {
+        "original": "uncategorized",
+        "repair_without_reviews": "uncategorized",
+        "evidence_reclassification": "uncategorized",
+        "feature_reclassification": "uncategorized"
+      }
+    },
+    {
+      "card_id": "opencode-2026-10-15-958448",
+      "expected": "collaboration",
+      "predictions": {
+        "original": "collaboration",
+        "repair_without_reviews": "collaboration",
+        "evidence_reclassification": "collaboration",
+        "feature_reclassification": "collaboration"
+      }
+    },
+    {
+      "card_id": "openhands-2025-09-09-0ece91",
+      "expected": "agent-mode",
+      "predictions": {
+        "original": "uncategorized",
+        "repair_without_reviews": "uncategorized",
+        "evidence_reclassification": "uncategorized",
+        "feature_reclassification": "uncategorized"
+      }
+    },
+    {
+      "card_id": "openhands-2026-08-05-c0fa43",
+      "expected": "developer-workflow",
+      "predictions": {
+        "original": "editor-experience",
+        "repair_without_reviews": "editor-experience",
+        "evidence_reclassification": "editor-experience",
+        "feature_reclassification": "editor-experience"
+      }
+    },
+    {
+      "card_id": "qoder-2026-08-27-088d53",
+      "expected": "skip",
+      "predictions": {
+        "original": "agent-mode",
+        "repair_without_reviews": "agent-mode",
+        "evidence_reclassification": "agent-mode",
+        "feature_reclassification": "agent-mode"
+      }
+    },
+    {
+      "card_id": "qoder-2026-11-06-06d0fc",
+      "expected": "pricing-model",
+      "predictions": {
+        "original": "pricing-model",
+        "repair_without_reviews": "pricing-model",
+        "evidence_reclassification": "pricing-model",
+        "feature_reclassification": "pricing-model"
+      }
+    },
+    {
+      "card_id": "raycast-2022-11-23-a2524d",
+      "expected": "interface-experience",
+      "predictions": {
+        "original": "editor-experience",
+        "repair_without_reviews": "editor-experience",
+        "evidence_reclassification": "editor-experience",
+        "feature_reclassification": "editor-experience"
+      }
+    },
+    {
+      "card_id": "raycast-2026-08-25-ea772d",
+      "expected": "pricing-model",
+      "predictions": {
+        "original": "voice",
+        "repair_without_reviews": "voice",
+        "evidence_reclassification": "voice",
+        "feature_reclassification": "voice"
+      }
+    },
+    {
+      "card_id": "recraft-2025-04-15-caf42f",
+      "expected": "pricing-model",
+      "predictions": {
+        "original": "pricing-model",
+        "repair_without_reviews": "pricing-model",
+        "evidence_reclassification": "pricing-model",
+        "feature_reclassification": "pricing-model"
+      }
+    },
+    {
+      "card_id": "recraft-2026-11-05-88c261",
+      "expected": "image-generation",
+      "predictions": {
+        "original": "file-data",
+        "repair_without_reviews": "file-data",
+        "evidence_reclassification": "file-data",
+        "feature_reclassification": "file-data"
+      }
+    },
+    {
+      "card_id": "replit-2025-05-16-1c507c",
+      "expected": "collaboration",
+      "predictions": {
+        "original": "collaboration",
+        "repair_without_reviews": "collaboration",
+        "evidence_reclassification": "collaboration",
+        "feature_reclassification": "collaboration"
+      }
+    },
+    {
+      "card_id": "replit-2026-05-29-2ef8a2",
+      "expected": "skip",
+      "predictions": {
+        "original": "enterprise-admin",
+        "repair_without_reviews": "enterprise-admin",
+        "evidence_reclassification": "enterprise-admin",
+        "feature_reclassification": "enterprise-admin"
+      }
+    },
+    {
+      "card_id": "runway-2024-09-27-61e158",
+      "expected": "video-generation",
+      "predictions": {
+        "original": "reliability-performance",
+        "repair_without_reviews": "reliability-performance",
+        "evidence_reclassification": "reliability-performance",
+        "feature_reclassification": "reliability-performance"
+      }
+    },
+    {
+      "card_id": "runway-2026-08-03-daa095",
+      "expected": "model-support",
+      "predictions": {
+        "original": "model-support",
+        "repair_without_reviews": "model-support",
+        "evidence_reclassification": "model-support",
+        "feature_reclassification": "model-support"
+      }
+    },
+    {
+      "card_id": "suno-2024-04-12-b94ffb",
+      "expected": "skip",
+      "predictions": {
+        "original": "collaboration",
+        "repair_without_reviews": "collaboration",
+        "evidence_reclassification": "collaboration",
+        "feature_reclassification": "collaboration"
+      }
+    },
+    {
+      "card_id": "suno-2025-06-03-ff0fea",
+      "expected": "music-generation",
+      "predictions": {
+        "original": "music-generation",
+        "repair_without_reviews": "music-generation",
+        "evidence_reclassification": "music-generation",
+        "feature_reclassification": "music-generation"
+      }
+    },
+    {
+      "card_id": "superwhisper-2024-06-06-668b81",
+      "expected": "uncategorized",
+      "predictions": {
+        "original": "multimodal",
+        "repair_without_reviews": "multimodal",
+        "evidence_reclassification": "multimodal",
+        "feature_reclassification": "multimodal"
+      }
+    },
+    {
+      "card_id": "superwhisper-2026-07-06-8224d8",
+      "expected": "interface-experience",
+      "predictions": {
+        "original": "agent-mode",
+        "repair_without_reviews": "agent-mode",
+        "evidence_reclassification": "agent-mode",
+        "feature_reclassification": "agent-mode"
+      }
+    },
+    {
+      "card_id": "synthesia-2021-02-26-3d22cd",
+      "expected": "video-generation",
+      "predictions": {
+        "original": "voice",
+        "repair_without_reviews": "voice",
+        "evidence_reclassification": "voice",
+        "feature_reclassification": "voice"
+      }
+    },
+    {
+      "card_id": "synthesia-2025-09-15-ee833f",
+      "expected": "video-generation",
+      "predictions": {
+        "original": "pricing-model",
+        "repair_without_reviews": "pricing-model",
+        "evidence_reclassification": "pricing-model",
+        "feature_reclassification": "pricing-model"
+      }
+    },
+    {
+      "card_id": "v0-2025-12-09-d104f1",
+      "expected": "safety-privacy",
+      "predictions": {
+        "original": "agent-mode",
+        "repair_without_reviews": "agent-mode",
+        "evidence_reclassification": "agent-mode",
+        "feature_reclassification": "safety-privacy"
+      }
+    },
+    {
+      "card_id": "v0-2026-03-11-c96efa",
+      "expected": "apps-integrations",
+      "predictions": {
+        "original": "apps-integrations",
+        "repair_without_reviews": "apps-integrations",
+        "evidence_reclassification": "apps-integrations",
+        "feature_reclassification": "apps-integrations"
+      }
+    },
+    {
+      "card_id": "windsurf-2025-10-16-b1e28b",
+      "expected": "context-window",
+      "predictions": {
+        "original": "context-window",
+        "repair_without_reviews": "context-window",
+        "evidence_reclassification": "context-window",
+        "feature_reclassification": "context-window"
+      }
+    },
+    {
+      "card_id": "windsurf-2026-04-06-4d4c74",
+      "expected": "pricing-model",
+      "predictions": {
+        "original": "pricing-model",
+        "repair_without_reviews": "pricing-model",
+        "evidence_reclassification": "context-window",
+        "feature_reclassification": "context-window"
+      }
+    },
+    {
+      "card_id": "wispr-flow-2026-03-31-c78128",
+      "expected": "voice",
+      "predictions": {
+        "original": "mobile-desktop",
+        "repair_without_reviews": "voice",
+        "evidence_reclassification": "voice",
+        "feature_reclassification": "voice"
+      }
+    },
+    {
+      "card_id": "wispr-flow-2026-06-17-e1d46c",
+      "expected": "interface-experience",
+      "predictions": {
+        "original": "voice",
+        "repair_without_reviews": "voice",
+        "evidence_reclassification": "voice",
+        "feature_reclassification": "voice"
+      }
+    },
+    {
+      "card_id": "zai-api-2026-02-12-9ed0d7",
+      "expected": "model-support",
+      "predictions": {
+        "original": "reliability-performance",
+        "repair_without_reviews": "reliability-performance",
+        "evidence_reclassification": "reliability-performance",
+        "feature_reclassification": "agent-mode"
+      }
+    },
+    {
+      "card_id": "zai-api-2026-06-16-e1a347",
+      "expected": "model-support",
+      "predictions": {
+        "original": "reliability-performance",
+        "repair_without_reviews": "reliability-performance",
+        "evidence_reclassification": "reliability-performance",
+        "feature_reclassification": "reliability-performance"
+      }
+    }
+  ]
+}

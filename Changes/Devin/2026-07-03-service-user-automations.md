@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: dfdb780c524c8606b78f5a0a29050a6301cb79b4241d2ecf1878f973b2a5a933
+machine_hash: f630395a9347c417f3d7256b16146c5ccf94058aadd23050674d0c5d3b78c276
 product: devin
 product_name: Devin
 record:
@@ -59,6 +59,8 @@ type: change
 # Service User Automations
 
 **Devin** · 2026-07-03 · [[Themes/automation-scheduling|Automation and Scheduling]] · Launch · [Official source](https://docs.devin.ai/release-notes/2026) · from [[Releases/Devin/devin-2026-07-03-2026-07-03-1318c060|Devin updates — 2026-07-03]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -92,7 +94,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-change-gain-with-volume-automation|Change gain, with volume automation]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-change-gain-with-volume-automation|Change gain, with volume automation]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

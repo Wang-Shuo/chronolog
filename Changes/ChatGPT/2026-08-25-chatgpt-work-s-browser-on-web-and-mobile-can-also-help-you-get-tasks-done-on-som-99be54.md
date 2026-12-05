@@ -19,7 +19,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 88f5637a13a71d42246a2b57bd51ecae7cde4eac494efdd0b9b5b170431867b5
+machine_hash: c221976f64e877ccbc2ac970ec682286f70ec92a0e4a8b662a2b68bc11782790
 product: chatgpt
 product_name: ChatGPT
 record:
@@ -64,8 +64,8 @@ record:
   title: ChatGPT Work can now complete tasks on signed-in websites
   type: change
 related_changes:
-- '[[Changes/Kimi Code/2026-08-20-support-two-oauth-login-methods-kimi-ai-and-kimi-com|Support
-  two OAuth login methods — kimi.ai and kimi.com]]'
+- '[[Changes/Wispr Flow/2026-08-21-a-smoother-windows-experience-desktop|A Smoother
+  Windows Experience (Desktop)]]'
 - '[[Changes/Wispr Flow/2026-08-21-a-sign-in-flow-that-actually-works-android|A Sign-In
   Flow That Actually Works (Android)]]'
 - '[[Changes/OpenCode/2026-08-24-core-fixed-opencode-device-login-links-when-servers-return-relative-verification|Core
@@ -81,6 +81,8 @@ type: change
 # ChatGPT Work can now complete tasks on signed-in websites
 
 **ChatGPT** · 2026-08-25 · [[Themes/account-access|Account and Access]] · [Official source](https://help.openai.com/en/articles/6825453-chatgpt-release-notes#chatgpt-work-can-now-complete-tasks-on-signed-in-websites) · from [[Releases/ChatGPT/chatgpt-2026-08-25-chatgpt-work-can-now-complete-tasks-on-signed-in-websites-d2be314c|ChatGPT Work can now complete tasks on signed-in websites]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -117,7 +119,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

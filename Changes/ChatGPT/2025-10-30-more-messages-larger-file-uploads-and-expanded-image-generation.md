@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: d60580b51f6f01f31000b5a46ba9884336ea60deca8bf337bc1c900532fba765
+machine_hash: 35f6c6658b90f821579076d8f588b1e10a22372ce52623e7a88e1dfd0171fe87
 product: chatgpt
 product_name: ChatGPT
 record:
@@ -60,6 +60,8 @@ type: change
 # More messages, larger file uploads, and expanded image generation
 
 **ChatGPT** · 2025-10-30 · [[Themes/image-generation|Image Generation]] · [Official source](https://help.openai.com/en/articles/6825453-chatgpt-release-notes#chatgpt-go-expansion) · from [[Releases/ChatGPT/chatgpt-2025-10-30-chatgpt-go-expansion-37d00d9f|ChatGPT Go expansion]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -85,7 +87,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-06-26 · Descript · [[Changes/Descript/2023-06-26-text-to-image-generation|Text-to-image generation]]
+- Earliest classified record in the tracked set (unreviewed): 2023-06-26 · Descript · [[Changes/Descript/2023-06-26-text-to-image-generation|Text-to-image generation]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

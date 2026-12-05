@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 69a3fcbdcede9d4a1310bcf63d914dab2c32d728a995cfa2694e7730ecd18ab9
+machine_hash: 3d4cb0d4b871f2f8995ed7a533ded68fdd3942fb57a96b25aac353a76710bc06
 product: openhands
 product_name: OpenHands
 record:
@@ -59,6 +59,8 @@ type: change
 # 2 Apps and Integrations changes in 1.7.0
 
 **OpenHands** · 2026-05-01 · [[Themes/apps-integrations|Apps and Integrations]] · Digest · [Official source](https://github.com/OpenHands/OpenHands/releases/tag/1.7.0) · from [[Releases/OpenHands/openhands-2026-05-01-1-7-0-github-316415064-290087ee|1.7.0 - 2026-05-01]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -82,13 +84,13 @@ Source: https://github.com/OpenHands/OpenHands/releases/tag/1.7.0
 ## Nearby in Apps and Integrations
 
 - Earlier: 2026-05-01 · OpenCode · [[Changes/OpenCode/2026-05-01-core-invalid-remote-mcp-urls-now-fail-with-a-clear-error-instead-of-breaking-set|Core Invalid remote MCP URLs now fail with a clear error instead of breaking setup]]
-- Later: 2026-05-01 · Replit · [[Changes/Replit/2026-05-01-replit-app-monitoring-keeps-an-eye-on-your-published-apps|Replit App Monitoring keeps an eye on your published apps]]
+- Later: 2026-05-04 · Claude Code · [[Changes/Claude Code/2026-05-04-6-apps-and-integrations-changes-in-v2-1-128|6 Apps and Integrations changes in v2.1.128]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

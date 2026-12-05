@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: ac68c38f066acad06cbafef1ecec73c844f694adea10c57cc4ac71dea0c9ee66
+machine_hash: 682d6278dcfcae485f2beb67eebb3d5981876ea662db282a0619921b164a022d
 product: gemini-cli
 product_name: Gemini CLI
 record:
@@ -74,6 +74,8 @@ type: change
 # 7 Safety and Privacy changes in v0.24.0
 
 **Gemini CLI** · 2026-01-14 · [[Themes/safety-privacy|Safety and Privacy]] · Digest · [Official source](https://github.com/google-gemini/gemini-cli/releases/tag/v0.24.0) · from [[Releases/Gemini CLI/gemini-cli-2026-01-14-v0-24-0-github-276723271-62398547|Release v0.24.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -118,7 +120,7 @@ Source: https://github.com/google-gemini/gemini-cli/releases/tag/v0.24.0
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -1,24 +1,23 @@
 ---
 card_id: granola-2026-04-21-85a040
 date: '2026-04-21'
-description: 'Granola · 2026-04-21 · Reliability and Performance: Granola Chat is
-  rebuilt to be agentic: faster across your notes, Team Space, and what''s shared
-  with you…'
+description: 'Granola · 2026-04-21 · Agent Mode: Granola Chat is rebuilt to be agentic:
+  faster across your notes, Team Space, and what''s shared with you, with inline…'
 diffusion:
-  first_in_tracked: '[[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening
-    Projects is now much faster]]'
+  first_in_tracked: '[[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents,
+    new docs]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 2710
+  lag_days: 1020
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
-  theme: reliability-performance
+  theme: agent-mode
   tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: c88392ac856d72e99f5820d46a4d05cc72320614518efe29e99d7ce4912f870a
+machine_hash: 9ef2071360499cd803b218b18fb8719ad370a353fdcf3346b1b0848ef7711d6c
 product: granola
 product_name: Granola
 record:
@@ -42,29 +41,25 @@ record:
   slug: granola-chat-is-rebuilt-to-be-agentic-faster-across-your-notes-team-space-and-wh
   source_release: granola-2026-04-21-https-www-granola-ai-blog-granola-chat-just-got-smarter-12b37908
   source_type: granola_changelog
-  theme: reliability-performance
-  theme_matches:
-  - matched_terms:
-    - agentic
-    score: 50
+  theme: agent-mode
+  theme_resolution: evidence-bound-semantic-review-v1
+  theme_review:
+    rationale: The source explicitly announces an agentic rebuild of the notes assistant.
+    reviewed_on: '2026-11-10'
+    reviewer: Codex · archived-evidence semantic review
+    source_sha256: e391ef713b6faaaece991d4bf123364a056b6f176a9091e4f2345abcfb3212c1
     theme: agent-mode
-  - matched_terms:
-    - faster
-    score: 50
-    theme: reliability-performance
-  theme_resolution: manual-semantic-rule-v1
   title: Granola Chat just got smarter
   type: change
 related_changes:
-- '[[Changes/LM Studio/2026-04-17-improved-qwen-3-5-performance-with-openai-compatible-v1-chat-completions-v1-resp|Improved
-  Qwen 3.5 performance with OpenAI-compatible /v1/chat/completions…]]'
-- '[[Changes/Windsurf/2026-04-17-various-bug-fixes-and-performance-improvements|Various
-  bug fixes and performance improvements]]'
-- '[[Changes/Claude Code/2026-04-20-resume-on-large-sessions-is-significantly-faster-up-to-67-on-40mb-sessions-and-h|/resume
-  on large sessions is significantly faster (up to 67% on 40MB+ sessions)…]]'
+- '[[Changes/Codex CLI/2026-04-20-10-agent-mode-changes-in-rust-v0-122-0|10 Agent
+  Mode changes in rust-v0.122.0]]'
+- '[[Changes/ElevenLabs/2026-04-20-elevenagents|ElevenAgents]]'
+- '[[Changes/GitHub Copilot CLI/2026-04-20-2-agent-mode-changes-in-v1-0-33|2 Agent
+  Mode changes in v1.0.33]]'
 source_release: '[[Releases/Granola/granola-2026-04-21-https-www-granola-ai-blog-granola-chat-just-got-smarter-12b37908|granola-2026-04-21-https-www-granola-ai-blog-granola-chat-just-got-smarter-12b37908]]'
 source_type: granola_changelog
-theme: reliability-performance
+theme: agent-mode
 title: Granola Chat just got smarter
 type: change
 ---
@@ -72,7 +67,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # Granola Chat just got smarter
 
-**Granola** · 2026-04-21 · [[Themes/reliability-performance|Reliability and Performance]] · [Official source](https://www.granola.ai/blog/granola-chat-just-got-smarter) · from [[Releases/Granola/granola-2026-04-21-https-www-granola-ai-blog-granola-chat-just-got-smarter-12b37908|Granola Chat just got smarter]]
+**Granola** · 2026-04-21 · [[Themes/agent-mode|Agent Mode]] · [Official source](https://www.granola.ai/blog/granola-chat-just-got-smarter) · from [[Releases/Granola/granola-2026-04-21-https-www-granola-ai-blog-granola-chat-just-got-smarter-12b37908|Granola Chat just got smarter]]
+
+Theme classification reviewed: 2026-11-10 · Codex · archived-evidence semantic review. This is not a capability launch-date review.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,16 +83,16 @@ type: change
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Reliability and Performance
+## Nearby in Agent Mode
 
-- Earlier: 2026-04-20 · Claude Code · [[Changes/Claude Code/2026-04-20-resume-on-large-sessions-is-significantly-faster-up-to-67-on-40mb-sessions-and-h|/resume on large sessions is significantly faster (up to 67% on 40MB+ sessions)…]]
-- Later: 2026-04-21 · Open WebUI · [[Changes/Open WebUI/2026-04-21-24-reliability-and-performance-changes-in-v0-9-0|24 Reliability and Performance changes in v0.9.0]]
+- Earlier: 2026-04-20 · GitHub Copilot CLI · [[Changes/GitHub Copilot CLI/2026-04-20-2-agent-mode-changes-in-v1-0-33|2 Agent Mode changes in v1.0.33]]
+- Later: 2026-04-21 · Microsoft 365 Copilot · [[Changes/Microsoft 365 Copilot/2026-04-21-employee-self-service-agent-new-rich-landing-page-microsoft-365-copilot-app|Employee Self-Service agent: New rich landing page (Microsoft 365 Copilot app)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: aed548312634fcab559546c71b2721d9f265d2e0b5a64743715c89beef60180b
+machine_hash: e8e45d50af6b66fffb969e76ec7fa15e4e9862bb800682bb288aa0af2fcf1f24
 product: dify
 product_name: Dify
 record:
@@ -58,6 +58,8 @@ type: change
 # feat: app sidebar support collapse
 
 **Dify** · 2024-01-12 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://github.com/langgenius/dify/releases/tag/0.4.6) · from [[Releases/Dify/dify-2024-01-12-0-4-6-github-136769708-0106068b|v0.4.6]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -83,7 +85,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

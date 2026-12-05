@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 678ad422cc7907a64492d2b99b6f099aaac14e5bc6dac3f9ffbc7904259789b3
+machine_hash: fbaa6ba0e5e1f937e087c9d1ad1cae3b30a739d6742b1d6fe45c95e406c55b33
 product: opencode
 product_name: OpenCode
 record:
@@ -62,6 +62,8 @@ type: change
 # Core Bedrock reasoning responses no longer get cached into unreplayable empty messages
 
 **OpenCode** · 2026-08-28 · [[Themes/model-support|Model Support]] · [Official source](https://opencode.ai/changelog/v1.18.25) · from [[Releases/OpenCode/opencode-2026-08-28-v1-18-25-beb5a3f2|v1.18.25 + 1]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,7 +89,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

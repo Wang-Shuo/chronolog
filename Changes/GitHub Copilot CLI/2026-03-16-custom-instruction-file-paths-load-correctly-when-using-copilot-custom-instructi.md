@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 250cb3d0f323023af27ce6d52b60d3a688f664886f95cb0d898192f63b49096d
+machine_hash: c417d4cce8680ff576cb84c5dab65810f84e92fb1268a089595a19f6312b8c26
 product: github-copilot-cli
 product_name: GitHub Copilot CLI
 record:
@@ -58,6 +58,8 @@ type: change
 # Custom instruction file paths load correctly when using COPILOT_CUSTOM_INSTRUCTIONS_DIRS
 
 **GitHub Copilot CLI** · 2026-03-16 · [[Themes/memory|Memory and Personalization]] · [Official source](https://github.com/github/copilot-cli/releases/tag/v1.0.6) · from [[Releases/GitHub Copilot CLI/github-copilot-cli-2026-03-16-v1-0-6-github-297705118-b80b4107|1.0.6]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -91,7 +93,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-20 · ChatGPT · [[Changes/ChatGPT/2023-07-20-we-re-starting-to-roll-out-custom-instructions-giving-you-more-control-over-chat-37833c|Custom instructions are rolling out in beta]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-20 · ChatGPT · [[Changes/ChatGPT/2023-07-20-we-re-starting-to-roll-out-custom-instructions-giving-you-more-control-over-chat-37833c|Custom instructions are rolling out in beta]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

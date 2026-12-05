@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: e1cef2e4f1c9c4dc28f731a9c5eeca01343c93ad8bf0e3b46a16b1fd8307c679
+machine_hash: 16de069723e66e09b21eddb3961ebb180fc366d404d8651d0c7d136bf2d59814
 product: github-copilot-cli
 product_name: GitHub Copilot CLI
 record:
@@ -65,6 +65,8 @@ type: change
 # Bundled `sharp` dependency into the CLI package -- we're one step closer…
 
 **GitHub Copilot CLI** · 2025-10-24 · [[Themes/mobile-desktop|Mobile and Desktop]] · [Official source](https://github.com/github/copilot-cli/releases/tag/v0.0.350) · from [[Releases/GitHub Copilot CLI/github-copilot-cli-2025-10-24-v0-0-350-github-256864744-709fc85c|0.0.350]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -93,7 +95,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

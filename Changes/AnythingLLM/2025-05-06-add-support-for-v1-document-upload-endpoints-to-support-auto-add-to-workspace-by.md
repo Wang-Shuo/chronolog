@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 23e5b11e40f746edf513cec87796477cab4ed68ff25d7cdb7c7d99cdd5e66402
+machine_hash: c9bd10bdca9fdbfafcaaf0ee99c0aaad9781d094eaf5a2a3d9cb9779cf7367b6
 product: anythingllm
 product_name: AnythingLLM
 record:
@@ -63,6 +63,8 @@ type: change
 # Add support for `/v1/document/upload*` endpoints to support auto-add to workspace
 
 **AnythingLLM** · 2025-05-06 · [[Themes/file-data|Files and Data]] · [Official source](https://github.com/Mintplex-Labs/anything-llm/releases/tag/v1.8.1) · from [[Releases/AnythingLLM/anythingllm-2025-05-06-v1-8-1-github-216829085-b7a4214a|AnythingLLM v1.8.1]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,13 +88,13 @@ type: change
 ## Nearby in Files and Data
 
 - Earlier: 2025-05-05 · Open WebUI · [[Changes/Open WebUI/2025-05-05-2-files-and-data-changes-in-v0-6-6|2 Files and Data changes in v0.6.6]]
-- Later: 2025-05-06 · Open WebUI · [[Changes/Open WebUI/2025-05-06-tika-loader-image-extraction-problem-resolved-ensured-tikaloader-now-processes-e|🖼️ Tika Loader Image Extraction Problem Resolved]]
+- Later: 2025-05-06 · Descript · [[Changes/Descript/2025-05-06-new-in-home-ai-video-maker|New in Home—AI video maker]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-in-document-export-there-s-a-field-where-the-user-can-add-the-number-of-seconds|Timecode offset]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-in-document-export-there-s-a-field-where-the-user-can-add-the-number-of-seconds|Timecode offset]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

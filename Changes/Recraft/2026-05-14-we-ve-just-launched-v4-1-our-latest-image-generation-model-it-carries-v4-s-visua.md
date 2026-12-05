@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 3024d1b8f3b8a9261dc07989a7178689fd43ca777f6624fd648c73a6f53fec5b
+machine_hash: a8e67f94f38eaf28dfd43752ad75e3724cc560e25ed315671c7bbfce0d3e9e17
 product: recraft
 product_name: Recraft
 record:
@@ -75,6 +75,8 @@ type: change
 # We’ve just launched V4.1, our latest image generation model
 
 **Recraft** · 2026-05-14 · [[Themes/image-generation|Image Generation]] · [Official source](https://feedback.recraft.ai/changelog/meet-recraft-v41-beautiful-by-nature) · from [[Releases/Recraft/recraft-2026-05-14-6a063affde76c597fd4ded58-1fdc64f1|Meet Recraft V4.1: Beautiful by nature]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -100,7 +102,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-06-26 · Descript · [[Changes/Descript/2023-06-26-text-to-image-generation|Text-to-image generation]]
+- Earliest classified record in the tracked set (unreviewed): 2023-06-26 · Descript · [[Changes/Descript/2023-06-26-text-to-image-generation|Text-to-image generation]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

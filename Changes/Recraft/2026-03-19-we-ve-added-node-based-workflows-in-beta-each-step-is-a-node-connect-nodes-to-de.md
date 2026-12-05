@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: ccc843b36c9dafcb7c209150f71a06ab88dc22cfae68157a73b0000dfa840a1b
+machine_hash: 3a66352595ff59362c186ec0fbdcbcb180be48fc0017e760c57b80666754f541
 product: recraft
 product_name: Recraft
 record:
@@ -67,6 +67,8 @@ type: change
 # Beta: Node-based workflows
 
 **Recraft** · 2026-03-19 · [[Themes/file-data|Files and Data]] · [Official source](https://feedback.recraft.ai/changelog/beta-node-based-workflows) · from [[Releases/Recraft/recraft-2026-03-19-69c56143f83e5e84ffbda2cd-b4ac4861|Beta: Node-based workflows]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -93,7 +95,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-in-document-export-there-s-a-field-where-the-user-can-add-the-number-of-seconds|Timecode offset]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-in-document-export-there-s-a-field-where-the-user-can-add-the-number-of-seconds|Timecode offset]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

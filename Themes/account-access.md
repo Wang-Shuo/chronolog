@@ -3,7 +3,7 @@ created: '2020-07-28'
 date: '2026-11-06'
 description: Cross-product timeline of Account and Access changes in Aider, AnythingLLM,
   ChatGPT, Claude Code, Cline, Codex CLI, Cursor, Descript, Devin, Dify, ElevenLabs…
-machine_hash: 4423f13962f3e7417ff914eb5e4130f72c292a02ecdd677134441ad0724e05ed
+machine_hash: 4bdfb37949583c73c24e60762bfae2781f3c207a4222e4f3e9f4b28893a20aba
 modified: '2026-11-06'
 products_involved:
 - Aider
@@ -55,7 +55,9 @@ title: Account and Access
 <!-- chronolog:begin region="header" -->
 # Account and Access
 
-653 tracked changes across Aider, AnythingLLM, ChatGPT, Claude Code, Cline, Codex CLI, Cursor, Descript, Devin, Dify, ElevenLabs, Gemini CLI, GitHub Copilot CLI, Google Antigravity, Granola, Kimi Code, Krea, LM Studio, Lovable, Manus, Microsoft 365 Copilot, Midjourney, Notion, Ollama, Open WebUI, OpenClaw, OpenCode, OpenHands, Qoder, Raycast, Replit, Runway, Suno, Superwhisper, Windsurf, Wispr Flow and v0 · 2020-07-28 → 2026-11-06 · OpenClaw averages 18.4 cards per release, Microsoft 365 Copilot 11.2, ElevenLabs 8.1, Codex CLI 8.0, Open WebUI 7.6, Gemini CLI 7.5, Devin 7.5, AnythingLLM 7.3, Dify 7.2, Claude Code 7.0, GitHub Copilot CLI 6.3, OpenCode 6.0, Raycast 5.2, Google Antigravity 5.0, Replit 4.9, Kimi Code 4.5, Qoder 4.2, Cursor 4.0, Lovable 3.9, OpenHands 3.8, Wispr Flow 3.8, Aider 3.7, Notion 3.6, LM Studio 3.3, Cline 3.0, Krea 3.0, Ollama 3.0, Descript 2.9, v0 2.9, Midjourney 2.7, Windsurf 2.6, Suno 2.1, Superwhisper 2.1, ChatGPT 1.7, Manus 1.2, Granola 1.0, Runway 1.0
+676 tracked changes across Aider, AnythingLLM, ChatGPT, Claude Code, Cline, Codex CLI, Cursor, Descript, Devin, Dify, ElevenLabs, Gemini CLI, GitHub Copilot CLI, Google Antigravity, Granola, Kimi Code, Krea, LM Studio, Lovable, Manus, Microsoft 365 Copilot, Midjourney, Notion, Ollama, Open WebUI, OpenClaw, OpenCode, OpenHands, Qoder, Raycast, Replit, Runway, Suno, Superwhisper, Windsurf, Wispr Flow and v0 · 2020-07-28 → 2026-11-06 · OpenClaw averages 18.4 cards per release, Microsoft 365 Copilot 11.2, Codex CLI 8.0, Open WebUI 7.6, Gemini CLI 7.5, ElevenLabs 7.5, Devin 7.5, AnythingLLM 7.2, Dify 7.1, Claude Code 7.0, GitHub Copilot CLI 6.3, OpenCode 6.0, Raycast 5.2, Google Antigravity 5.0, Replit 4.7, Kimi Code 4.5, Qoder 4.1, Cursor 4.0, Lovable 3.9, OpenHands 3.8, Wispr Flow 3.8, Aider 3.7, Notion 3.6, LM Studio 3.3, Krea 3.0, Cline 3.0, Descript 2.9, Ollama 2.9, v0 2.9, Midjourney 2.7, Windsurf 2.6, Suno 2.1, Superwhisper 2.1, ChatGPT 1.7, Manus 1.2, Granola 1.0, Runway 1.0
+
+Theme classification: **7 reviewed** · **669 unreviewed candidates**. Classification review does not establish first availability or equivalent capabilities.
 <!-- chronolog:end -->
 
 ## Research summary
@@ -65,27 +67,52 @@ Explore the dated evidence below.
 
 ## Key moments
 <!-- chronolog:begin region="moments" -->
-Selected automatically from launches and standalone announcements.
+No capability evidence has been verified for this theme. Use the timeline to inspect unreviewed archive records.
 
-| Quarter | Aider | AnythingLLM | ChatGPT | Claude Code | Cline | Codex CLI | Cursor | Descript | Devin | Dify | ElevenLabs | Gemini CLI | GitHub Copilot CLI | Google Antigravity | Granola | Kimi Code | Krea | LM Studio | Lovable | Manus | Microsoft 365 Copilot | Midjourney | Notion | Ollama | Open WebUI | OpenClaw | OpenCode | OpenHands | Qoder | Raycast | Replit | Runway | Suno | Superwhisper | Windsurf | Wispr Flow | v0 |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| **First in archive** | <time datetime="2025-03-31">2025-03-31</time> [[Changes/Aider/2025-03-31-2-account-and-access-changes-in-v0-80-0\|2 Account and Access changes in v0.80.0]] | <time datetime="2024-07-26">2024-07-26</time> [[Changes/AnythingLLM/2024-07-26-4-account-and-access-changes-in-v1-0-0\|4 Account and Access changes in v1.0.0]] | <time datetime="2024-04-01">2024-04-01</time> [[Changes/ChatGPT/2024-04-01-we-re-making-it-easier-for-people-to-experience-the-benefits-of-ai-without-needi\|Start using ChatGPT instantly]] | <time datetime="2026-01-13">2026-01-13</time> [[Changes/Claude Code/2026-01-13-updated-help-improve-claude-setting-fetch-to-refresh-oauth-and-retry-when-it-fai\|Updated "Help improve Claude" setting fetch to refresh OAuth and retry when it fails…]] | <time datetime="2025-08-28">2025-08-28</time> [[Changes/Cline/2025-08-28-feature-qwen-code-cli-api-support-with-oauth-by-evinelias-in-https-github-com-cl\|Feature/Qwen Code CLI API Support with OAuth]] | <time datetime="2025-08-09">2025-08-09</time> [[Changes/Codex CLI/2025-08-09-https-github-com-openai-codex-pull-2042-should-help-fix-the-python-certificates\|(source link) should help/fix the Python certificates…]] | <time datetime="2023-03-30">2023-03-30</time> [[Changes/Cursor/2023-03-30-ai-now-requires-login\|AI now requires login]] | <time datetime="2021-03-08">2021-03-08</time> [[Changes/Descript/2021-03-08-descript-now-supports-google-sign-in\|Google Auth]] | <time datetime="2024-05-29">2024-05-29</time> [[Changes/Devin/2024-05-29-interactive-browser\|Interactive Browser]] | <time datetime="2023-10-10">2023-10-10</time> [[Changes/Dify/2023-10-10-feat-move-login-required-wrapper-outside-by-takatost-in-https-github-com-langgen\|feat: move login_required wrapper outside]] | <time datetime="2025-09-15">2025-09-15</time> [[Changes/ElevenLabs/2025-09-15-python-sdk\|Python SDK]] | <time datetime="2025-07-01">2025-07-01</time> [[Changes/Gemini CLI/2025-07-01-rename-authtype-login-with-google-personal-login-with-google-by-scidomino-in-htt\|Rename AuthType LOGIN_WITH_GOOGLE_PERSONAL - LOGIN_WITH_GOOGLE]] | <time datetime="2025-10-08">2025-10-08</time> [[Changes/GitHub Copilot CLI/2025-10-08-updated-the-oauth-login-ui-to-begin-polling-as-soon-as-the-device-code-is-genera\|Updated the OAuth login UI to begin polling as soon as the device code is generated…]] | <time datetime="2025-11-26">2025-11-26</time> [[Changes/Google Antigravity/2025-11-26-added-better-error-states-for-onboarding-users-during-authentication-flow\|Added better error states for onboarding users during authentication flow]] | <time datetime="2026-01-16">2026-01-16</time> [[Changes/Granola/2026-01-16-better-copy-paste-to-slack-friendlier-sign-in-errors-and-a-refreshed-calendar-pe\|What's New: January 16, 2026]] | <time datetime="2026-05-26">2026-05-26</time> [[Changes/Kimi Code/2026-05-26-4-account-and-access-changes-in-kimi-code-0-2-0\|4 Account and Access changes in Kimi Code 0.2.0]] | <time datetime="2026-06-13">2026-06-13</time> [[Changes/Krea/2026-06-13-oauth-sign-in-for-the-krea-mcp-server\|OAuth sign-in for the Krea MCP server]] | <time datetime="2025-05-23">2025-05-23</time> [[Changes/LM Studio/2025-05-23-downloading-public-presets-does-not-require-a-login-publishing-liking-forking-do\|Downloading public presets does NOT require a login]] | <time datetime="2025-01-28">2025-01-28</time> [[Changes/Lovable/2025-01-28-when-creating-signup-and-login-flows-lovable-builds-custom-authentication-uis-ta\|When creating signup and login flows, Lovable builds custom authentication UIs…]] | <time datetime="2025-10-16">2025-10-16</time> [[Changes/Manus/2025-10-16-we-released-manus-1-5-https-manus-im-blog-manus-1-5-release-faster-higher-qualit\|Introducing Manus 1.5]] | <time datetime="2026-02-10">2026-02-10</time> [[Changes/Microsoft 365 Copilot/2026-02-10-admins-can-set-up-connector-authentication-faster-with-a-simplified-experience-w\|Admins can set up connector authentication faster with a simplified experience…]] | <time datetime="2024-08-23">2024-08-23</time> [[Changes/Midjourney/2024-08-23-sign-in-with-your-discord-account-on-the-website-if-you-want-to-have-history-of\|Sign in with your discord account on the website if you want to have history…]] | <time datetime="2020-07-28">2020-07-28</time> [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure\|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]] | <time datetime="2025-09-26">2025-09-26</time> [[Changes/Ollama/2025-09-26-ollama-push-will-now-provide-a-url-to-follow-to-sign-in\|ollama push will now provide a URL to follow to sign in]] | <time datetime="2024-04-04">2024-04-04</time> [[Changes/Open WebUI/2024-04-04-trusted-email-authentication-authenticate-using-a-trusted-email-header\|📧 Trusted Email Authentication: Authenticate using a trusted email header]] | <time datetime="2026-06-30">2026-06-30</time> [[Changes/OpenClaw/2026-06-30-2-account-and-access-changes-in-v2026-6-11\|2 Account and Access changes in v2026.6.11]] | <time datetime="2025-12-29">2025-12-29</time> [[Changes/OpenCode/2025-12-29-terminal-make-authentication-urls-clickable-regardless-of-line-wrapping-in-termi\|Terminal Make authentication URLs clickable regardless of line wrapping in terminal…]] | <time datetime="2024-12-06">2024-12-06</time> [[Changes/OpenHands/2024-12-06-updated-initial-sign-in-with-github-modal-by-amanape-in-https-github-com-all-han\|Updated initial Sign in with Github modal]] | <time datetime="2026-08-28">2026-08-28</time> [[Changes/Qoder/2026-08-28-improved-knowledge-center-authentication-synchronization\|Improved Knowledge Center authentication synchronization]] | <time datetime="2020-08-17">2020-08-17</time> [[Changes/Raycast/2020-08-17-added-login-for-jira-via-the-preferences-window\|Added login for Jira via the preferences window]] | <time datetime="2025-01-03">2025-01-03</time> [[Changes/Replit/2025-01-03-replit-teams-login\|Replit Teams login]] | <time datetime="2024-04-05">2024-04-05</time> [[Changes/Runway/2024-04-05-sso-users-can-seamlessly-transition-from-their-idp-s-login-page-to-runway-withou\|Support SSO login initiated from IdP]] | <time datetime="2024-04-12">2024-04-12</time> [[Changes/Suno/2024-04-12-1-sign-in-and-click-your-avatar-in-the-bottom-left-on-desktop-or-the-menu-icon-i\|1️⃣ Sign in, and click your avatar in the bottom left on desktop or the menu icon…]] | <time datetime="2026-04-08">2026-04-08</time> [[Changes/Superwhisper/2026-04-08-added-enterprise-login-support-for-business-users\|Added Enterprise login support for business users]] | <time datetime="2025-07-17">2025-07-17</time> [[Changes/Windsurf/2025-07-17-support-for-more-mcp-servers-with-easier-and-more-secure-authentication-by-integ\|Support for more MCP servers with easier and more secure authentication…]] | <time datetime="2026-08-21">2026-08-21</time> [[Changes/Wispr Flow/2026-08-21-a-sign-in-flow-that-actually-works-android\|A Sign-In Flow That Actually Works (Android)]] | <time datetime="2025-11-18">2025-11-18</time> [[Changes/v0/2025-11-18-the-v0-ios-app-now-supports-sign-in-with-apple\|Sign in with Apple]] |
-| 2026 Q4 | · | · | <time datetime="2026-10-20">2026-10-20</time> [[Changes/ChatGPT/2026-10-20-locked-chats-let-you-keep-selected-conversations-in-your-account-while-hiding-th\|Introducing locked chats]] | · | · | <time datetime="2026-10-23">2026-10-23</time> [[Changes/Codex CLI/2026-10-23-the-amazon-bedrock-setup-wizard-is-now-enabled-by-default-with-api-key-entry-gro\|The Amazon Bedrock setup wizard is now enabled by default, with API key entry…]] | · | · | <time datetime="2026-11-02">2026-11-02</time> [[Changes/Devin/2026-11-02-oauth-discovery-from-the-server-s-401\|OAuth Discovery from the Server's 401]]<br><time datetime="2026-10-16">2026-10-16</time> [[Changes/Devin/2026-10-16-saml-single-logout-on-sign-out\|SAML Single Logout on Sign-out]] | · | <time datetime="2026-10-26">2026-10-26</time> [[Changes/ElevenLabs/2026-10-26-elevenlabs-cli\|ElevenLabs CLI]] | · | · | · | · | · | <time datetime="2026-10-26">2026-10-26</time> [[Changes/Krea/2026-10-26-try-any-tool-before-signing-up\|Try any tool before signing up]]<br><time datetime="2026-10-20">2026-10-20</time> [[Changes/Krea/2026-10-20-krea-cli-with-browser-sign-in\|Krea CLI with browser sign-in]] | · | <time datetime="2026-10-29">2026-10-29</time> [[Changes/Lovable/2026-10-29-log-in-with-one-click-using-google\|Log in with one click using Google]]<br><time datetime="2026-10-28">2026-10-28</time> [[Changes/Lovable/2026-10-28-set-up-two-factor-authentication-from-the-dashboard-banner\|Set up two-factor authentication from the dashboard banner]] | · | · | · | · | · | · | · | <time datetime="2026-10-30">2026-10-30</time> [[Changes/OpenCode/2026-10-30-use-claude-code-in-opencode\|Use Claude Code in OpenCode]] | · | · | · | · | · | · | · | · | · | · |
-| 2026 Q3 | · | · | <time datetime="2026-07-06">2026-07-06</time> [[Changes/ChatGPT/2026-07-06-chatgpt-for-powerpoint-is-now-generally-available-globally-from-a-sidebar-in-mic\|ChatGPT for PowerPoint is now generally available]] | <time datetime="2026-09-28">2026-09-28</time> [[Changes/Claude Code/2026-09-28-added-mcp-reconnect-all-in-the-interactive-terminal-to-retry-every-mcp-server-th\|Added /mcp reconnect all in the interactive terminal to retry every MCP server…]] | · | · | · | · | · | · | <time datetime="2026-09-28">2026-09-28</time> [[Changes/ElevenLabs/2026-09-28-elevenlabs-cli\|ElevenLabs CLI]] | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | <time datetime="2026-09-01">2026-09-01</time> [[Changes/OpenCode/2026-09-01-azure-cli-sign-in-now-asks-for-the-resource-name-directly-instead-of-querying-az\|Azure CLI sign-in now asks for the resource name directly instead of querying Azure…]] | · | archive begins <time datetime="2026-08-27">2026-08-27</time> | · | <time datetime="2026-08-14">2026-08-14</time> [[Changes/Replit/2026-08-14-migrate-to-clerk-auth\|Migrate to Clerk Auth]]<br><time datetime="2026-08-07">2026-08-07</time> [[Changes/Replit/2026-08-07-build-with-sso\|Build with SSO]] | · | · | · | <time datetime="2026-09-29">2026-09-29</time> [[Changes/Windsurf/2026-09-29-sign-in-with-chatgpt-cf599d\|Sign in with ChatGPT]] | <time datetime="2026-09-04">2026-09-04</time> [[Changes/Wispr Flow/2026-09-04-a-smoother-sign-in-handoff-android\|A Smoother Sign-In Handoff (Android)]]<br><time datetime="2026-08-21">2026-08-21</time> [[Changes/Wispr Flow/2026-08-21-a-sign-in-flow-that-actually-works-android\|A Sign-In Flow That Actually Works (Android)]] | <time datetime="2026-09-29">2026-09-29</time> [[Changes/v0/2026-09-29-connect-your-chatgpt-account\|Connect your ChatGPT account]] |
-| 2026 Q2 | · | · | · | · | · | · | · | · | · | · | · | · | · | <time datetime="2026-06-02">2026-06-02</time> [[Changes/Google Antigravity/2026-06-02-enterprise-authentication-fix\|Enterprise Authentication Fix]] | · | archive begins <time datetime="2026-05-26">2026-05-26</time> | archive begins <time datetime="2026-04-14">2026-04-14</time> | · | · | · | · | · | · | · | · | archive begins <time datetime="2026-06-30">2026-06-30</time> | · | · | <span class="not-archived">not archived</span> | · | · | · | · | · | · | · | · |
-| 2026 Q1 | · | · | · | · | · | · | <time datetime="2026-01-16">2026-01-16</time> [[Changes/Cursor/2026-01-16-one-click-mcp-authentication\|One-click MCP authentication]] | · | · | · | · | · | · | · | · | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | · | · | · | <time datetime="2026-02-10">2026-02-10</time> [[Changes/Microsoft 365 Copilot/2026-02-10-admins-can-set-up-connector-authentication-faster-with-a-simplified-experience-w\|Admins can set up connector authentication faster with a simplified experience…]] | · | · | · | · | <span class="not-archived">not archived</span> | · | · | <span class="not-archived">not archived</span> | · | · | · | · | · | · | archive begins <time datetime="2026-03-31">2026-03-31</time> | · |
-| 2025 Q4 | · | · | · | archive begins <time datetime="2025-12-19">2025-12-19</time> | · | · | · | · | · | · | · | · | · | archive begins <time datetime="2025-11-18">2025-11-18</time> | · | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | · | · | <time datetime="2025-10-16">2025-10-16</time> [[Changes/Manus/2025-10-16-we-released-manus-1-5-https-manus-im-blog-manus-1-5-release-faster-higher-qualit\|Introducing Manus 1.5]] | <span class="not-archived">not archived</span> | · | · | · | <time datetime="2025-10-07">2025-10-07</time> [[Changes/Open WebUI/2025-10-07-redis-session-storage-is-now-available-as-an-experimental-option-for-oauth-authe\|🗄️ Redis session storage is now available as an experimental option for OAuth…]] | <span class="not-archived">not archived</span> | archive begins <time datetime="2025-12-19">2025-12-19</time> | · | <span class="not-archived">not archived</span> | · | · | · | · | · | · | <span class="not-archived">not archived</span> | archive begins <time datetime="2025-10-01">2025-10-01</time> |
-| 2025 Q3 | · | · | · | <span class="not-archived">not archived</span> | · | · | · | · | · | · | · | · | archive begins <time datetime="2025-09-26">2025-09-26</time> | <span class="not-archived">not archived</span> | · | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | · | · | · | <span class="not-archived">not archived</span> | · | · | · | · | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | · | <span class="not-archived">not archived</span> | · | · | · | · | · | · | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> |
-| 2025 Q2 | · | · | · | <span class="not-archived">not archived</span> | · | archive begins <time datetime="2025-06-30">2025-06-30</time> | <time datetime="2025-06-04">2025-06-04</time> [[Changes/Cursor/2025-06-04-mcp-one-click-install-and-oauth-support\|MCP one-click install and OAuth support]] | · | · | · | · | archive begins <time datetime="2025-06-28">2025-06-28</time> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | · | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | · | · | archive begins <time datetime="2025-05-11">2025-05-11</time> | <span class="not-archived">not archived</span> | · | · | · | · | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | · | <span class="not-archived">not archived</span> | · | · | · | · | · | archive begins <time datetime="2025-04-02">2025-04-02</time> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> |
-| 2025 Q1 | · | · | · | <span class="not-archived">not archived</span> | · | <span class="not-archived">not archived</span> | · | · | · | · | · | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | · | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | · | · | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | · | <time datetime="2025-03-26">2025-03-26</time> [[Changes/Notion/2025-03-26-sign-in-quickly-and-securely\|Sign in quickly and securely 💨]] | · | · | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | · | <span class="not-archived">not archived</span> | · | · | · | · | · | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> |
-| 2024 Q4 | · | · | · | <span class="not-archived">not archived</span> | · | <span class="not-archived">not archived</span> | · | · | · | · | archive begins <time datetime="2024-10-13">2024-10-13</time> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | · | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | archive begins <time datetime="2024-10-22">2024-10-22</time> | archive begins <time datetime="2024-12-03">2024-12-03</time> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | · | · | · | · | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | · | <span class="not-archived">not archived</span> | · | archive begins <time datetime="2024-12-13">2024-12-13</time> | · | · | · | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> |
-| 2024 Q3 | · | archive begins <time datetime="2024-07-26">2024-07-26</time> | · | <span class="not-archived">not archived</span> | archive begins <time datetime="2024-07-28">2024-07-28</time> | <span class="not-archived">not archived</span> | · | <time datetime="2024-07-02">2024-07-02</time> [[Changes/Descript/2024-07-02-embedded-video-authentication\|Embedded Video Authentication]] | · | · | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | · | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | · | · | · | · | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | · | <span class="not-archived">not archived</span> | · | <span class="not-archived">not archived</span> | · | · | · | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> |
-| 2024 Q2 | · | <span class="not-archived">not archived</span> | · | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | · | · | archive begins <time datetime="2024-05-13">2024-05-13</time> | · | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | archive begins <time datetime="2024-05-22">2024-05-22</time> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | · | · | · | · | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | archive begins <time datetime="2024-06-04">2024-06-04</time> | <span class="not-archived">not archived</span> | · | <span class="not-archived">not archived</span> | · | · | · | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> |
-| 2024 Q1 | · | <span class="not-archived">not archived</span> | · | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | · | <time datetime="2024-03-04">2024-03-04</time> [[Changes/Descript/2024-03-04-signing-in-with-the-wrong-email\|Signing in with the Wrong Email]] | <span class="not-archived">not archived</span> | · | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | archive begins <time datetime="2024-03-07">2024-03-07</time> | · | · | archive begins <time datetime="2024-02-23">2024-02-23</time> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | · | <span class="not-archived">not archived</span> | archive begins <time datetime="2024-01-08">2024-01-08</time> | · | · | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> |
-| 2021 Q2 → 2023 Q4 | archive begins <time datetime="2023-06-07">2023-06-07</time> | <span class="not-archived">not archived</span> | archive begins <time datetime="2022-12-15">2022-12-15</time> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | archive begins <time datetime="2023-03-14">2023-03-14</time> | · | <span class="not-archived">not archived</span> | archive begins <time datetime="2023-05-15">2023-05-15</time> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | · | archive begins <time datetime="2023-07-08">2023-07-08</time> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | · | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | archive begins <time datetime="2023-12-23">2023-12-23</time> | archive begins <time datetime="2023-08-03">2023-08-03</time> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> |
-| 2021 Q1 | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | · | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | · | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <time datetime="2021-02-03">2021-02-03</time> [[Changes/Raycast/2021-02-03-new-linear-features\|New Linear Features]] | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> |
+<details class="disclosure">
+<summary>Earliest classified records (unreviewed archive index)</summary>
 
-First in archive: each product's earliest tracked change in this theme. "·" marks a quarter without a key moment, and "not archived" a quarter before the product's archive begins. Archives begin: Aider 2023-06-07 · AnythingLLM 2024-07-26 · ChatGPT 2022-12-15 · Claude Code 2025-12-19 · Cline 2024-07-28 · Codex CLI 2025-06-30 · Cursor 2023-03-14 · Descript 2018-07-07 · Devin 2024-05-13 · Dify 2023-05-15 · ElevenLabs 2024-10-13 · Gemini CLI 2025-06-28 · GitHub Copilot CLI 2025-09-26 · Google Antigravity 2025-11-18 · Granola 2024-05-22 · Kimi Code 2026-05-26 · Krea 2026-04-14 · LM Studio 2024-10-22 · Lovable 2024-12-03 · Manus 2025-05-11 · Microsoft 365 Copilot 2026-01-13 · Midjourney 2024-03-07 · Notion 2020-01-09 · Ollama 2023-07-08 · Open WebUI 2024-02-23 · OpenClaw 2026-06-30 · OpenCode 2025-12-19 · OpenHands 2024-06-04 · Qoder 2026-08-27 · Raycast 2020-08-03 · Replit 2024-12-13 · Runway 2024-01-08 · Suno 2023-12-23 · Superwhisper 2023-08-03 · Windsurf 2025-04-02 · Wispr Flow 2026-03-31 · v0 2025-10-01.
+These are the earliest records assigned to this theme, including fixes and digests. Classification alone does not verify a capability or its first availability.
+
+- Aider: 2025-03-31 · [[Changes/Aider/2025-03-31-2-account-and-access-changes-in-v0-80-0|2 Account and Access changes in v0.80.0]]
+- AnythingLLM: 2024-07-26 · [[Changes/AnythingLLM/2024-07-26-4-account-and-access-changes-in-v1-0-0|4 Account and Access changes in v1.0.0]]
+- ChatGPT: 2024-04-01 · [[Changes/ChatGPT/2024-04-01-we-re-making-it-easier-for-people-to-experience-the-benefits-of-ai-without-needi|Start using ChatGPT instantly]]
+- Claude Code: 2026-01-13 · [[Changes/Claude Code/2026-01-13-updated-help-improve-claude-setting-fetch-to-refresh-oauth-and-retry-when-it-fai|Updated "Help improve Claude" setting fetch to refresh OAuth and retry when it fails…]]
+- Cline: 2025-08-28 · [[Changes/Cline/2025-08-28-feature-qwen-code-cli-api-support-with-oauth-by-evinelias-in-https-github-com-cl|Feature/Qwen Code CLI API Support with OAuth]]
+- Codex CLI: 2025-08-09 · [[Changes/Codex CLI/2025-08-09-https-github-com-openai-codex-pull-2042-should-help-fix-the-python-certificates|(source link) should help/fix the Python certificates…]]
+- Cursor: 2023-03-30 · [[Changes/Cursor/2023-03-30-ai-now-requires-login|AI now requires login]]
+- Descript: 2021-03-08 · [[Changes/Descript/2021-03-08-descript-now-supports-google-sign-in|Google Auth]]
+- Devin: 2024-05-29 · [[Changes/Devin/2024-05-29-interactive-browser|Interactive Browser]]
+- Dify: 2023-10-10 · [[Changes/Dify/2023-10-10-feat-move-login-required-wrapper-outside-by-takatost-in-https-github-com-langgen|feat: move login_required wrapper outside]]
+- ElevenLabs: 2025-09-15 · [[Changes/ElevenLabs/2025-09-15-python-sdk|Python SDK]]
+- Gemini CLI: 2025-07-01 · [[Changes/Gemini CLI/2025-07-01-rename-authtype-login-with-google-personal-login-with-google-by-scidomino-in-htt|Rename AuthType LOGIN_WITH_GOOGLE_PERSONAL - LOGIN_WITH_GOOGLE]]
+- GitHub Copilot CLI: 2025-10-08 · [[Changes/GitHub Copilot CLI/2025-10-08-updated-the-oauth-login-ui-to-begin-polling-as-soon-as-the-device-code-is-genera|Updated the OAuth login UI to begin polling as soon as the device code is generated…]]
+- Google Antigravity: 2025-11-26 · [[Changes/Google Antigravity/2025-11-26-added-better-error-states-for-onboarding-users-during-authentication-flow|Added better error states for onboarding users during authentication flow]]
+- Granola: 2026-01-15 · [[Changes/Granola/2026-01-15-granola-now-works-seamlessly-for-the-tens-of-millions-of-people-who-work-on-team|Sign in with Microsoft is here]]
+- Kimi Code: 2026-05-26 · [[Changes/Kimi Code/2026-05-26-4-account-and-access-changes-in-kimi-code-0-2-0|4 Account and Access changes in Kimi Code 0.2.0]]
+- Krea: 2026-06-13 · [[Changes/Krea/2026-06-13-oauth-sign-in-for-the-krea-mcp-server|OAuth sign-in for the Krea MCP server]]
+- LM Studio: 2025-05-23 · [[Changes/LM Studio/2025-05-23-downloading-public-presets-does-not-require-a-login-publishing-liking-forking-do|Downloading public presets does NOT require a login]]
+- Lovable: 2025-10-06 · [[Changes/Lovable/2025-10-06-lovable-cloud|Lovable Cloud]]
+- Manus: 2025-10-16 · [[Changes/Manus/2025-10-16-we-released-manus-1-5-https-manus-im-blog-manus-1-5-release-faster-higher-qualit|Introducing Manus 1.5]]
+- Microsoft 365 Copilot: 2026-02-10 · [[Changes/Microsoft 365 Copilot/2026-02-10-admins-can-set-up-connector-authentication-faster-with-a-simplified-experience-w|Admins can set up connector authentication faster with a simplified experience…]]
+- Midjourney: 2024-08-23 · [[Changes/Midjourney/2024-08-23-sign-in-with-your-discord-account-on-the-website-if-you-want-to-have-history-of|Sign in with your discord account on the website if you want to have history…]]
+- Notion: 2020-07-28 · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
+- Ollama: 2025-09-26 · [[Changes/Ollama/2025-09-26-ollama-push-will-now-provide-a-url-to-follow-to-sign-in|ollama push will now provide a URL to follow to sign in]]
+- Open WebUI: 2024-04-04 · [[Changes/Open WebUI/2024-04-04-trusted-email-authentication-authenticate-using-a-trusted-email-header|📧 Trusted Email Authentication: Authenticate using a trusted email header]]
+- OpenClaw: 2026-06-30 · [[Changes/OpenClaw/2026-06-30-2-account-and-access-changes-in-v2026-6-11|2 Account and Access changes in v2026.6.11]]
+- OpenCode: 2025-12-29 · [[Changes/OpenCode/2025-12-29-terminal-make-authentication-urls-clickable-regardless-of-line-wrapping-in-termi|Terminal Make authentication URLs clickable regardless of line wrapping in terminal…]]
+- OpenHands: 2024-12-06 · [[Changes/OpenHands/2024-12-06-updated-initial-sign-in-with-github-modal-by-amanape-in-https-github-com-all-han|Updated initial Sign in with Github modal]]
+- Qoder: 2026-08-28 · [[Changes/Qoder/2026-08-28-improved-knowledge-center-authentication-synchronization|Improved Knowledge Center authentication synchronization]]
+- Raycast: 2020-08-17 · [[Changes/Raycast/2020-08-17-added-login-for-jira-via-the-preferences-window|Added login for Jira via the preferences window]]
+- Replit: 2025-01-03 · [[Changes/Replit/2025-01-03-replit-teams-login|Replit Teams login]]
+- Runway: 2024-04-05 · [[Changes/Runway/2024-04-05-sso-users-can-seamlessly-transition-from-their-idp-s-login-page-to-runway-withou|Support SSO login initiated from IdP]]
+- Suno: 2024-04-12 · [[Changes/Suno/2024-04-12-1-sign-in-and-click-your-avatar-in-the-bottom-left-on-desktop-or-the-menu-icon-i|1️⃣ Sign in, and click your avatar in the bottom left on desktop or the menu icon…]]
+- Superwhisper: 2026-04-08 · [[Changes/Superwhisper/2026-04-08-added-enterprise-login-support-for-business-users|Added Enterprise login support for business users]]
+- Windsurf: 2025-07-17 · [[Changes/Windsurf/2025-07-17-support-for-more-mcp-servers-with-easier-and-more-secure-authentication-by-integ|Support for more MCP servers with easier and more secure authentication…]]
+- Wispr Flow: 2026-03-31 · [[Changes/Wispr Flow/2026-03-31-secure-sign-out-android|Secure Sign-Out (Android)]]
+- v0: 2025-11-18 · [[Changes/v0/2025-11-18-the-v0-ios-app-now-supports-sign-in-with-apple|Sign in with Apple]]
+
+</details>
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="scope" -->
@@ -99,10 +126,6 @@ Scope: tracked-products-only. Entries show same-theme chronology; they do not es
 
 ## Timeline
 <!-- chronolog:begin region="timeline" -->
-<div class="timeline">
-
-Launches, expansions, pricing and policy changes and standalone announcements come first in each year; fixes, digests and other changes are folded beneath them.
-
 <fieldset class="timeline-filter">
 <legend>Show</legend>
 <label><input type="radio" name="timeline-product" id="tl-only-all" checked> All</label>
@@ -145,8 +168,74 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 <label><input type="radio" name="timeline-product" id="tl-only-37"> v0</label>
 </fieldset>
 
+### Reviewed classifications
+
+<div class="timeline">
+
+Launches, expansions, pricing and policy changes and standalone announcements come first in each year; fixes, digests and other changes are folded beneath them.
+
+<details class="disclosure" open>
+<summary>2026 · 4 entries (ChatGPT 1 · Claude Code 1 · Granola 1 · Krea 1)</summary>
+
+**2026-10**
+
+- 2026-10-20 · <span class="tl-product tl-p17">**Krea**</span> · [[Changes/Krea/2026-10-20-krea-cli-with-browser-sign-in|Krea CLI with browser sign-in]] · Launch
+
 <details class="disclosure">
-<summary>2026 · 462 entries (AnythingLLM 1 · ChatGPT 9 · Claude Code 64 · Cline 9 · Codex CLI 53 · Cursor 2 · Devin 21 · Dify 13 · ElevenLabs 7 · Gemini CLI 11 · GitHub Copilot CLI 60 · Google Antigravity 8 · Granola 1 · Kimi Code 12 · Krea 4 · LM Studio 2 · Lovable 25 · Microsoft 365 Copilot 2 · Ollama 4 · Open WebUI 25 · OpenClaw 21 · OpenCode 61 · OpenHands 5 · Qoder 4 · Raycast 12 · Replit 4 · Superwhisper 1 · Windsurf 6 · Wispr Flow 2 · v0 13)</summary>
+<summary>Fixes, digests and other changes · 3 (ChatGPT 1 · Claude Code 1 · Granola 1)</summary>
+
+**2026-10**
+
+- 2026-10-30 · <span class="tl-product tl-p3">**ChatGPT**</span> · [[Changes/ChatGPT/2026-10-30-account-switching-is-rolling-out-to-the-chatgpt-ios-and-android-apps-you-can-sta|Account switching on iOS and Android]] · Change
+
+**2026-04**
+
+- 2026-04-04 · <span class="tl-product tl-p4">**Claude Code**</span> · [[Changes/Claude Code/2026-04-04-added-interactive-bedrock-setup-wizard-accessible-from-the-login-screen-when-sel|Added interactive Bedrock setup wizard accessible from the login screen…]] · Change
+
+**2026-01**
+
+- 2026-01-15 · <span class="tl-product tl-p15">**Granola**</span> · [[Changes/Granola/2026-01-15-granola-now-works-seamlessly-for-the-tens-of-millions-of-people-who-work-on-team|Sign in with Microsoft is here]] · Change
+
+</details>
+
+</details>
+
+<details class="disclosure" open>
+<summary>2025 · 2 entries (Aider 1 · OpenCode 1)</summary>
+
+**2025-12**
+
+- 2025-12-29 · <span class="tl-product tl-p27">**OpenCode**</span> · [[Changes/OpenCode/2025-12-29-terminal-make-authentication-urls-clickable-regardless-of-line-wrapping-in-termi|Terminal Make authentication URLs clickable regardless of line wrapping in terminal…]] · Change
+
+**2025-06**
+
+- 2025-06-27 · <span class="tl-product tl-p1">**Aider**</span> · [[Changes/Aider/2025-06-27-improved-github-copilot-token-handling-with-better-validation-and-error-messages|Improved GitHub Copilot token handling with better validation and error messages…]] · Change
+
+</details>
+
+<details class="disclosure" open>
+<summary>2024 · 1 entry (ChatGPT 1)</summary>
+
+**2024-04**
+
+- 2024-04-01 · <span class="tl-product tl-p3">**ChatGPT**</span> · [[Changes/ChatGPT/2024-04-01-we-re-making-it-easier-for-people-to-experience-the-benefits-of-ai-without-needi|Start using ChatGPT instantly]] · Change
+
+</details>
+
+</div>
+
+<details class="disclosure">
+
+<summary>Unreviewed archive candidates · 669</summary>
+
+These automatic theme suggestions may be incorrect. Use their official excerpts to assess relevance; they are excluded from the reviewed timeline and capability comparison.
+
+<div class="timeline">
+
+Launches, expansions, pricing and policy changes and standalone announcements come first in each year; fixes, digests and other changes are folded beneath them.
+
+<details class="disclosure">
+<summary>2026 · 481 entries (AnythingLLM 1 · ChatGPT 11 · Claude Code 63 · Cline 9 · Codex CLI 53 · Cursor 2 · Devin 24 · Dify 13 · ElevenLabs 6 · Gemini CLI 11 · GitHub Copilot CLI 60 · Google Antigravity 8 · Granola 1 · Kimi Code 11 · Krea 4 · LM Studio 2 · Lovable 35 · Microsoft 365 Copilot 2 · Ollama 4 · Open WebUI 25 · OpenClaw 21 · OpenCode 61 · OpenHands 5 · Qoder 3 · Raycast 12 · Replit 5 · Runway 1 · Superwhisper 1 · Windsurf 7 · Wispr Flow 7 · v0 13)</summary>
 
 **2026-11**
 
@@ -161,11 +250,11 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 - 2026-10-26 · <span class="tl-product tl-p17">**Krea**</span> · [[Changes/Krea/2026-10-26-try-any-tool-before-signing-up|Try any tool before signing up]] · Launch
 - 2026-10-23 · <span class="tl-product tl-p6">**Codex CLI**</span> · [[Changes/Codex CLI/2026-10-23-the-amazon-bedrock-setup-wizard-is-now-enabled-by-default-with-api-key-entry-gro|The Amazon Bedrock setup wizard is now enabled by default, with API key entry…]] · Change
 - 2026-10-20 · <span class="tl-product tl-p3">**ChatGPT**</span> · [[Changes/ChatGPT/2026-10-20-locked-chats-let-you-keep-selected-conversations-in-your-account-while-hiding-th|Introducing locked chats]] · Launch
-- 2026-10-20 · <span class="tl-product tl-p17">**Krea**</span> · [[Changes/Krea/2026-10-20-krea-cli-with-browser-sign-in|Krea CLI with browser sign-in]] · Launch
 - 2026-10-16 · <span class="tl-product tl-p9">**Devin**</span> · [[Changes/Devin/2026-10-16-saml-single-logout-on-sign-out|SAML Single Logout on Sign-out]] · Launch
 - 2026-10-16 · <span class="tl-product tl-p19">**Lovable**</span> · [[Changes/Lovable/2026-10-16-add-oidc-sign-in-to-your-app|Add OIDC sign-in to your app]] · Launch
 - 2026-10-15 · <span class="tl-product tl-p19">**Lovable**</span> · [[Changes/Lovable/2026-10-15-use-lovable-from-claude-through-your-company-s-sso|Use Lovable from Claude through your company's SSO]] · Launch
 - 2026-10-15 · <span class="tl-product tl-p19">**Lovable**</span> · [[Changes/Lovable/2026-10-15-login-pages-include-sign-in-with-lovable-by-default|Login pages include Sign in with Lovable by default]] · Launch
+- 2026-10-14 · <span class="tl-product tl-p9">**Devin**</span> · [[Changes/Devin/2026-10-14-microsoft-teams|Microsoft Teams]] · Launch
 - 2026-10-14 · <span class="tl-product tl-p9">**Devin**</span> · [[Changes/Devin/2026-10-14-sso-only-enterprise-members-are-routed-to-their-enterprise-sign-in|SSO-only Enterprise Members are Routed to Their Enterprise Sign-in]] · Launch
 - 2026-10-14 · <span class="tl-product tl-p19">**Lovable**</span> · [[Changes/Lovable/2026-10-14-let-your-app-s-users-sign-in-with-their-lovable-account|Let your app's users sign in with their Lovable account]] · Launch
 - 2026-10-14 · <span class="tl-product tl-p19">**Lovable**</span> · [[Changes/Lovable/2026-10-14-connect-your-apps-to-lovable-with-oauth|Connect your apps to Lovable with OAuth]] · Launch
@@ -175,38 +264,50 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 
 **2026-09**
 
+- 2026-09-29 · <span class="tl-product tl-p19">**Lovable**</span> · [[Changes/Lovable/2026-09-29-lovable-mcp-now-works-with-muse-by-meta|Lovable MCP now works with Muse by Meta]] · Launch
 - 2026-09-29 · <span class="tl-product tl-p35">**Windsurf**</span> · [[Changes/Windsurf/2026-09-29-sign-in-with-chatgpt-cf599d|Sign in with ChatGPT]] · Launch
 - 2026-09-29 · <span class="tl-product tl-p37">**v0**</span> · [[Changes/v0/2026-09-29-connect-your-chatgpt-account|Connect your ChatGPT account]] · Launch
 - 2026-09-28 · <span class="tl-product tl-p4">**Claude Code**</span> · [[Changes/Claude Code/2026-09-28-added-mcp-reconnect-all-in-the-interactive-terminal-to-retry-every-mcp-server-th|Added /mcp reconnect all in the interactive terminal to retry every MCP server…]] · Change
 - 2026-09-28 · <span class="tl-product tl-p11">**ElevenLabs**</span> · [[Changes/ElevenLabs/2026-09-28-elevenlabs-cli|ElevenLabs CLI]] · Launch
+- 2026-09-24 · <span class="tl-product tl-p19">**Lovable**</span> · [[Changes/Lovable/2026-09-24-create-update-and-publish-storyblok-content-from-your-app|Create, update, and publish Storyblok content from your app]] · Launch
 - 2026-09-23 · <span class="tl-product tl-p9">**Devin**</span> · [[Changes/Devin/2026-09-23-bring-your-own-oauth-setup-guides-for-microsoft-365-and-google-workspace-mcps|Bring-Your-Own OAuth Setup Guides for Microsoft 365 and Google Workspace MCPs]] · Launch
 - 2026-09-21 · <span class="tl-product tl-p9">**Devin**</span> · [[Changes/Devin/2026-09-21-link-your-bitbucket-data-center-account|Link Your Bitbucket Data Center Account]] · Launch
+- 2026-09-18 · <span class="tl-product tl-p9">**Devin**</span> · [[Changes/Devin/2026-09-18-connect-enterprise-mcps-with-your-own-account|Connect Enterprise MCPs with Your Own Account]] · Launch
 - 2026-09-17 · <span class="tl-product tl-p4">**Claude Code**</span> · [[Changes/Claude Code/2026-09-17-improved-claude-apps-gateway-sign-in-rate-limit-errors-login-now-explains-the-re|Improved Claude apps gateway sign-in rate limit errors]] · Policy
+- 2026-09-17 · <span class="tl-product tl-p32">**Runway**</span> · [[Changes/Runway/2026-09-17-runway-is-now-available-as-a-plugin-in-grok-bot-sign-in-with-your-runway-account|Runway MCP for Grok Bot]] · Launch
 - 2026-09-11 · <span class="tl-product tl-p19">**Lovable**</span> · [[Changes/Lovable/2026-09-11-require-two-factor-authentication-for-your-workspace|Require two-factor authentication for your workspace]] · Launch
+- 2026-09-11 · <span class="tl-product tl-p19">**Lovable**</span> · [[Changes/Lovable/2026-09-11-connect-other-mcp-clients-to-the-lovable-mcp-server|Connect other MCP clients to the Lovable MCP server]] · Launch
+- 2026-09-10 · <span class="tl-product tl-p19">**Lovable**</span> · [[Changes/Lovable/2026-09-10-lovable-mcp-now-works-with-grok|Lovable MCP now works with Grok]] · Launch
 - 2026-09-08 · <span class="tl-product tl-p19">**Lovable**</span> · [[Changes/Lovable/2026-09-08-lovable-signs-in-to-test-pages-behind-your-app-s-login|Lovable signs in to test pages behind your app's login]] · Launch
 - 2026-09-07 · <span class="tl-product tl-p17">**Krea**</span> · [[Changes/Krea/2026-09-07-sso-connection-names-and-workspace-auto-join|SSO connection names and workspace auto-join]] · Launch
 - 2026-09-07 · <span class="tl-product tl-p19">**Lovable**</span> · [[Changes/Lovable/2026-09-07-send-app-emails-from-tanstack-start-projects-without-cloud|Send app emails from TanStack Start projects without Cloud]] · Launch
 - 2026-09-04 · <span class="tl-product tl-p36">**Wispr Flow**</span> · [[Changes/Wispr Flow/2026-09-04-a-smoother-sign-in-handoff-android|A Smoother Sign-In Handoff (Android)]] · Launch
+- 2026-09-01 · <span class="tl-product tl-p17">**Krea**</span> · [[Changes/Krea/2026-09-01-krea-plugin-for-chatgpt|Krea plugin for ChatGPT]] · Launch
 - 2026-09-01 · <span class="tl-product tl-p27">**OpenCode**</span> · [[Changes/OpenCode/2026-09-01-azure-cli-sign-in-now-asks-for-the-resource-name-directly-instead-of-querying-az|Azure CLI sign-in now asks for the resource name directly instead of querying Azure…]] · Launch
 
 **2026-08**
 
 - 2026-08-28 · <span class="tl-product tl-p9">**Devin**</span> · [[Changes/Devin/2026-08-28-authentication|Authentication]] · Launch
 - 2026-08-26 · <span class="tl-product tl-p9">**Devin**</span> · [[Changes/Devin/2026-08-26-streamlined-mcp-marketplace-install-and-oauth-connect|Streamlined MCP Marketplace Install and OAuth Connect]] · Launch
+- 2026-08-21 · <span class="tl-product tl-p36">**Wispr Flow**</span> · [[Changes/Wispr Flow/2026-08-21-quality-of-life-improvements-desktop|Quality-of-Life Improvements (Desktop)]] · Launch
+- 2026-08-21 · <span class="tl-product tl-p36">**Wispr Flow**</span> · [[Changes/Wispr Flow/2026-08-21-a-smoother-windows-experience-desktop|A Smoother Windows Experience (Desktop)]] · Launch
 - 2026-08-21 · <span class="tl-product tl-p36">**Wispr Flow**</span> · [[Changes/Wispr Flow/2026-08-21-a-sign-in-flow-that-actually-works-android|A Sign-In Flow That Actually Works (Android)]] · Launch
+- 2026-08-19 · <span class="tl-product tl-p19">**Lovable**</span> · [[Changes/Lovable/2026-08-19-per-user-access-for-amazon-redshift|Per-user access for Amazon Redshift]] · Launch
 - 2026-08-14 · <span class="tl-product tl-p31">**Replit**</span> · [[Changes/Replit/2026-08-14-migrate-to-clerk-auth|Migrate to Clerk Auth]] · Launch
 - 2026-08-13 · <span class="tl-product tl-p19">**Lovable**</span> · [[Changes/Lovable/2026-08-13-microsoft-sign-in-for-your-app|Microsoft sign-in for your app]] · Launch
+- 2026-08-10 · <span class="tl-product tl-p19">**Lovable**</span> · [[Changes/Lovable/2026-08-10-agent-integrations-for-workspace-published-apps|Agent integrations for workspace-published apps]] · Launch
 - 2026-08-07 · <span class="tl-product tl-p31">**Replit**</span> · [[Changes/Replit/2026-08-07-build-with-sso|Build with SSO]] · Launch
 
 **2026-07**
 
+- 2026-07-27 · <span class="tl-product tl-p19">**Lovable**</span> · [[Changes/Lovable/2026-07-27-pick-your-shopify-store-from-a-list|Pick your Shopify store from a list]] · Launch
 - 2026-07-24 · <span class="tl-product tl-p19">**Lovable**</span> · [[Changes/Lovable/2026-07-24-report-abuse-and-submit-appeals-with-guided-forms|Report abuse and submit appeals with guided forms]] · Launch
+- 2026-07-21 · <span class="tl-product tl-p19">**Lovable**</span> · [[Changes/Lovable/2026-07-21-invite-people-outside-your-workspace-to-an-internally-published-app|Invite people outside your workspace to an internally published app]] · Launch
 - 2026-07-17 · <span class="tl-product tl-p31">**Replit**</span> · [[Changes/Replit/2026-07-17-agent-suggests-connectors-when-several-fit|Agent suggests connectors when several fit]] · Launch
 - 2026-07-15 · <span class="tl-product tl-p19">**Lovable**</span> · [[Changes/Lovable/2026-07-15-email-alerts-for-sign-ins-from-a-new-device-and-country|Email alerts for sign-ins from a new device and country]] · Launch
 - 2026-07-15 · <span class="tl-product tl-p19">**Lovable**</span> · [[Changes/Lovable/2026-07-15-password-reset-is-unavailable-for-accounts-without-a-password|Password reset is unavailable for accounts without a password]] · Launch
 - 2026-07-10 · <span class="tl-product tl-p19">**Lovable**</span> · [[Changes/Lovable/2026-07-10-sign-in-to-lovable-from-your-identity-provider-s-portal|Sign in to Lovable from your identity provider's portal]] · Launch
 - 2026-07-09 · <span class="tl-product tl-p3">**ChatGPT**</span> · [[Changes/ChatGPT/2026-07-09-we-re-deprecating-atlas-as-we-bring-browser-based-agentic-capabilities-into-chat|Retiring Atlas]] · Policy
-- 2026-07-09 · <span class="tl-product tl-p19">**Lovable**</span> · [[Changes/Lovable/2026-07-09-workspace-invitations-expire-after-30-days|Workspace invitations expire after 30 days]] · Launch
 - 2026-07-08 · <span class="tl-product tl-p19">**Lovable**</span> · [[Changes/Lovable/2026-07-08-configure-sso-just-in-time-provisioning-from-settings|Configure SSO Just-in-Time provisioning from settings]] · Launch
 - 2026-07-07 · <span class="tl-product tl-p19">**Lovable**</span> · [[Changes/Lovable/2026-07-07-sign-in-with-sso-using-your-company-domain-or-provider-id|Sign in with SSO using your company domain or provider ID]] · Launch
 - 2026-07-06 · <span class="tl-product tl-p3">**ChatGPT**</span> · [[Changes/ChatGPT/2026-07-06-chatgpt-for-powerpoint-is-now-generally-available-globally-from-a-sidebar-in-mic|ChatGPT for PowerPoint is now generally available]] · Launch
@@ -215,10 +316,13 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 
 **2026-06**
 
+- 2026-06-26 · <span class="tl-product tl-p19">**Lovable**</span> · [[Changes/Lovable/2026-06-26-8-hour-session-option-for-enforced-sso|8-hour session option for enforced SSO]] · Launch
 - 2026-06-19 · <span class="tl-product tl-p9">**Devin**</span> · [[Changes/Devin/2026-06-19-gitlab-user-identity-linking|GitLab User Identity Linking]] · Launch
 - 2026-06-17 · <span class="tl-product tl-p19">**Lovable**</span> · [[Changes/Lovable/2026-06-17-choose-your-interface-language|Choose your interface language]] · Launch
 - 2026-06-13 · <span class="tl-product tl-p17">**Krea**</span> · [[Changes/Krea/2026-06-13-oauth-sign-in-for-the-krea-mcp-server|OAuth sign-in for the Krea MCP server]] · Launch
 - 2026-06-13 · <span class="tl-product tl-p27">**OpenCode**</span> · [[Changes/OpenCode/2026-06-13-added-external-browser-oauth-for-the-snowflake-cortex-provider|Added external browser OAuth for the Snowflake Cortex provider]] · Launch
+- 2026-06-05 · <span class="tl-product tl-p31">**Replit**</span> · [[Changes/Replit/2026-06-05-build-data-apps-on-microsoft-fabric|Build data apps on Microsoft Fabric]] · Launch
+- 2026-06-03 · <span class="tl-product tl-p9">**Devin**</span> · [[Changes/Devin/2026-06-03-sso-scim-jit-provisioning-and-enterprise-redirect|SSO/SCIM: JIT Provisioning and Enterprise Redirect]] · Launch
 - 2026-06-02 · <span class="tl-product tl-p14">**Google Antigravity**</span> · [[Changes/Google Antigravity/2026-06-02-enterprise-authentication-fix|Enterprise Authentication Fix]] · Launch
 - 2026-06-01 · <span class="tl-product tl-p13">**GitHub Copilot CLI**</span> · [[Changes/GitHub Copilot CLI/2026-06-01-surface-the-underlying-reason-e-g-github-api-rate-limit-when-sdk-auth-token-vali|Surface the underlying reason (e.g. GitHub API rate limit) when SDK auth-token…]] · Policy
 
@@ -233,6 +337,8 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 **2026-04**
 
 - 2026-04-29 · <span class="tl-product tl-p9">**Devin**</span> · [[Changes/Devin/2026-04-29-auth-type-badges-in-git-connections|Auth-Type Badges in Git Connections]] · Launch
+- 2026-04-24 · <span class="tl-product tl-p19">**Lovable**</span> · [[Changes/Lovable/2026-04-24-saml-2-0-single-sign-on-for-your-apps|SAML 2.0 single sign-on for your apps]] · Launch
+- 2026-04-24 · <span class="tl-product tl-p36">**Wispr Flow**</span> · [[Changes/Wispr Flow/2026-04-24-reliability-improvements-desktop|Reliability improvements (Desktop)]] · Launch
 - 2026-04-22 · <span class="tl-product tl-p3">**ChatGPT**</span> · [[Changes/ChatGPT/2026-04-22-we-re-launching-chatgpt-for-clinicians-a-free-version-of-chatgpt-for-verified-cl|ChatGPT for Clinicians]] · Launch
 - 2026-04-10 · <span class="tl-product tl-p9">**Devin**</span> · [[Changes/Devin/2026-04-10-unlink-github-enterprise-server-oauth|Unlink GitHub Enterprise Server OAuth]] · Launch
 - 2026-04-10 · <span class="tl-product tl-p9">**Devin**</span> · [[Changes/Devin/2026-04-10-one-click-mcp-oauth-install|One-Click MCP OAuth Install]] · Launch
@@ -242,6 +348,8 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 
 **2026-03**
 
+- 2026-03-31 · <span class="tl-product tl-p36">**Wispr Flow**</span> · [[Changes/Wispr Flow/2026-03-31-secure-sign-out-android|Secure Sign-Out (Android)]] · Launch
+- 2026-03-31 · <span class="tl-product tl-p36">**Wispr Flow**</span> · [[Changes/Wispr Flow/2026-03-31-more-desktop-updates-desktop|More Desktop Updates (Desktop)]] · Launch
 - 2026-03-24 · <span class="tl-product tl-p27">**OpenCode**</span> · [[Changes/OpenCode/2026-03-24-added-poe-as-a-built-in-authentication-provider-with-oauth-and-api-key-support|Added Poe as a built-in authentication provider with OAuth and API key support]] · Launch
 - 2026-03-22 · <span class="tl-product tl-p27">**OpenCode**</span> · [[Changes/OpenCode/2026-03-22-removed-anthropic-oauth-plugin-see|Removed anthropic oauth plugin, see]] · Launch
 - 2026-03-16 · <span class="tl-product tl-p19">**Lovable**</span> · [[Changes/Lovable/2026-03-16-authentication-emails|Authentication emails]] · Launch
@@ -249,7 +357,7 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 
 **2026-02**
 
-- 2026-02-23 · <span class="tl-product tl-p11">**ElevenLabs**</span> · [[Changes/ElevenLabs/2026-02-23-elevenagents-f6efef|ElevenAgents]] · Launch
+- 2026-02-12 · <span class="tl-product tl-p35">**Windsurf**</span> · [[Changes/Windsurf/2026-02-12-enterprise-team-improvements|Enterprise & Team Improvements]] · Launch
 - 2026-02-10 · <span class="tl-product tl-p21">**Microsoft 365 Copilot**</span> · [[Changes/Microsoft 365 Copilot/2026-02-10-admins-can-set-up-connector-authentication-faster-with-a-simplified-experience-w|Admins can set up connector authentication faster with a simplified experience…]] · Launch
 - 2026-02-05 · <span class="tl-product tl-p19">**Lovable**</span> · [[Changes/Lovable/2026-02-05-seamless-google-and-apple-authentication|Seamless Google and Apple authentication]] · Launch
 
@@ -261,7 +369,7 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 - 2026-01-12 · <span class="tl-product tl-p27">**OpenCode**</span> · [[Changes/OpenCode/2026-01-12-rename-opencode-password-to-opencode-server-password-for-clearer-authentication|Rename OPENCODE_PASSWORD to OPENCODE_SERVER_PASSWORD for clearer authentication…]] · Launch
 
 <details class="disclosure">
-<summary>Fixes, digests and other changes · 383 (AnythingLLM 1 · ChatGPT 4 · Claude Code 62 · Cline 9 · Codex CLI 52 · Cursor 1 · Devin 3 · Dify 13 · ElevenLabs 3 · Gemini CLI 11 · GitHub Copilot CLI 59 · Google Antigravity 7 · Granola 1 · Kimi Code 12 · LM Studio 2 · Lovable 1 · Microsoft 365 Copilot 1 · Ollama 4 · Open WebUI 25 · OpenClaw 21 · OpenCode 52 · OpenHands 5 · Qoder 4 · Raycast 12 · Superwhisper 1 · Windsurf 5 · v0 12)</summary>
+<summary>Fixes, digests and other changes · 383 (AnythingLLM 1 · ChatGPT 6 · Claude Code 61 · Cline 9 · Codex CLI 52 · Cursor 1 · Devin 3 · Dify 13 · ElevenLabs 3 · Gemini CLI 11 · GitHub Copilot CLI 59 · Google Antigravity 7 · Granola 1 · Kimi Code 11 · LM Studio 2 · Lovable 2 · Microsoft 365 Copilot 1 · Ollama 4 · Open WebUI 25 · OpenClaw 21 · OpenCode 52 · OpenHands 5 · Qoder 3 · Raycast 12 · Superwhisper 1 · Windsurf 5 · v0 12)</summary>
 
 **2026-11**
 
@@ -270,7 +378,6 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 - 2026-11-06 · <span class="tl-product tl-p27">**OpenCode**</span> · [[Changes/OpenCode/2026-11-06-desktop-mcp-sign-in-now-accepts-a-pasted-redirect-url-when-automatic-redirection|Desktop MCP sign-in now accepts a pasted redirect URL when automatic redirection…]] · Change
 - 2026-11-06 · <span class="tl-product tl-p29">**Qoder**</span> · [[Changes/Qoder/2026-11-06-website-sign-in-continuity-supported-website-pages-opened-from-a-signed-in-qoder|Website sign-in continuity]] · Change
 - 2026-11-05 · <span class="tl-product tl-p26">**OpenClaw**</span> · [[Changes/OpenClaw/2026-11-05-4-account-and-access-changes-in-v2026-11-1|4 Account and Access changes in v2026.11.1]] · Digest
-- 2026-11-05 · <span class="tl-product tl-p29">**Qoder**</span> · [[Changes/Qoder/2026-11-05-ssh-and-wsl-improves-connection-management-and-workspace-creation-including-dire|SSH and WSL: Improves connection management and workspace creation, including…]] · Change
 - 2026-11-04 · <span class="tl-product tl-p10">**Dify**</span> · [[Changes/Dify/2026-11-04-2-account-and-access-changes-in-1-19-0|2 Account and Access changes in 1.19.0]] · Digest
 - 2026-11-03 · <span class="tl-product tl-p25">**Open WebUI**</span> · [[Changes/Open WebUI/2026-11-03-saved-oauth-provider-settings-oauth-providers-now-load-their-saved-connection-se|🔑 Saved OAuth provider settings. OAuth providers now load their saved connection…]] · Change
 - 2026-11-03 · <span class="tl-product tl-p26">**OpenClaw**</span> · [[Changes/OpenClaw/2026-11-03-6-account-and-access-changes-in-v2026-10-10|6 Account and Access changes in v2026.10.10]] · Digest
@@ -422,6 +529,8 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 - 2026-07-31 · <span class="tl-product tl-p14">**Google Antigravity**</span> · [[Changes/Google Antigravity/2026-07-31-2-account-and-access-changes-in-hub-v2-5-0-enterprise-sign-in-gemini|2 Account and Access changes in HUB v2.5.0 — Enterprise sign-in: Gemini…]] · Digest
 - 2026-07-31 · <span class="tl-product tl-p37">**v0**</span> · [[Changes/v0/2026-07-31-open-in-v0-and-git-deployment-lookups-prompt-for-saml-re-authentication-instead|Open in v0 and Git deployment lookups prompt for SAML re-authentication instead…]] · Change
 - 2026-07-30 · <span class="tl-product tl-p13">**GitHub Copilot CLI**</span> · [[Changes/GitHub Copilot CLI/2026-07-30-add-a-browser-based-web-oauth-login-flow-now-the-default-for-copilot-login-on-lo|Add a browser-based (web) OAuth login flow, now the default for copilot login…]] · Change
+- 2026-07-29 · <span class="tl-product tl-p3">**ChatGPT**</span> · [[Changes/ChatGPT/2026-07-29-we-re-beginning-to-roll-out-sign-in-with-chatgpt-across-select-plugins-and-partn|Sign in with ChatGPT]] · Change
+- 2026-07-29 · <span class="tl-product tl-p3">**ChatGPT**</span> · [[Changes/ChatGPT/2026-07-29-research-rarely-happens-alone-chatgpt-for-academic-researchers-gives-faculty-and|ChatGPT for Academic Researchers]] · Change
 - 2026-07-29 · <span class="tl-product tl-p6">**Codex CLI**</span> · [[Changes/Codex CLI/2026-07-29-34643-migrate-login-http-construction-to-httpclient-copyberry|♯34643 Migrate login HTTP construction to HttpClient @copyberry]] · Change
 - 2026-07-28 · <span class="tl-product tl-p10">**Dify**</span> · [[Changes/Dify/2026-07-28-6-account-and-access-changes-in-1-16-1|6 Account and Access changes in 1.16.1]] · Digest
 - 2026-07-28 · <span class="tl-product tl-p14">**Google Antigravity**</span> · [[Changes/Google Antigravity/2026-07-28-improved-authentication-error-messages-to-show-the-specific-failure-reason|Improved authentication error messages to show the specific failure reason]] · Change
@@ -480,7 +589,6 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 - 2026-06-22 · <span class="tl-product tl-p6">**Codex CLI**</span> · [[Changes/Codex CLI/2026-06-22-29022-codex-support-protected-resource-oauth-discovery-xl-openai|♯29022 codex Support protected resource OAuth discovery @xl-openai]] · Change
 - 2026-06-19 · <span class="tl-product tl-p37">**v0**</span> · [[Changes/v0/2026-06-19-anonymous-users-opening-a-shared-or-public-chat-are-no-longer-redirected-to-sign|Anonymous users opening a shared or public chat are no longer redirected to sign…]] · Change
 - 2026-06-18 · <span class="tl-product tl-p6">**Codex CLI**</span> · [[Changes/Codex CLI/2026-06-18-28257-support-staging-oauth-client-id-overrides-apanasenko-oai|♯28257 Support staging OAuth client ID overrides @apanasenko-oai]] · Change
-- 2026-06-18 · <span class="tl-product tl-p16">**Kimi Code**</span> · [[Changes/Kimi Code/2026-06-18-redesign-the-web-oauth-login-dialog-so-the-order-of-steps-is-unambiguous|Redesign the web OAuth login dialog so the order of steps is unambiguous]] · Change
 - 2026-06-17 · <span class="tl-product tl-p4">**Claude Code**</span> · [[Changes/Claude Code/2026-06-17-improved-the-mcp-oauth-browser-page-to-match-claude-code-s-visual-style-and-auto|Improved the MCP OAuth browser page to match Claude Code's visual style…]] · Change
 - 2026-06-17 · <span class="tl-product tl-p16">**Kimi Code**</span> · [[Changes/Kimi Code/2026-06-17-prevent-the-web-login-dialog-from-closing-when-clicking-the-backdrop|Prevent the web login dialog from closing when clicking the backdrop]] · Change
 - 2026-06-17 · <span class="tl-product tl-p16">**Kimi Code**</span> · [[Changes/Kimi Code/2026-06-17-show-the-underlying-connection-error-when-oauth-token-refresh-fails-after-intern|Show the underlying connection error when OAuth token refresh fails after internal…]] · Change
@@ -500,6 +608,7 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 - 2026-06-02 · <span class="tl-product tl-p3">**ChatGPT**</span> · [[Changes/ChatGPT/2026-06-02-log-out-of-individual-sessions-or-all-sessions-from-active-sessions|Log out of individual sessions or all sessions from Active sessions]] · Change
 - 2026-06-02 · <span class="tl-product tl-p4">**Claude Code**</span> · [[Changes/Claude Code/2026-06-02-added-a-prompt-before-writing-to-shell-startup-files-zshenv-zlogin-bash-login-an|Added a prompt before writing to shell startup files…]] · Change
 - 2026-06-02 · <span class="tl-product tl-p16">**Kimi Code**</span> · [[Changes/Kimi Code/2026-06-02-clarify-kimi-platform-api-key-login-labels-and-prompt-details|Clarify Kimi Platform API key login labels and prompt details]] · Change
+- 2026-06-01 · <span class="tl-product tl-p19">**Lovable**</span> · [[Changes/Lovable/2026-06-01-improvements-and-bug-fixes|Improvements and bug fixes]] · Change
 - 2026-06-01 · <span class="tl-product tl-p25">**Open WebUI**</span> · [[Changes/Open WebUI/2026-06-01-6-account-and-access-changes-in-v0-9-6|6 Account and Access changes in v0.9.6]] · Digest
 
 **2026-05**
@@ -560,7 +669,6 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 - 2026-04-08 · <span class="tl-product tl-p27">**OpenCode**</span> · [[Changes/OpenCode/2026-04-08-core-improved-opencode-login-transport-error-messages|Core Improved opencode login transport error messages]] · Change
 - 2026-04-08 · <span class="tl-product tl-p34">**Superwhisper**</span> · [[Changes/Superwhisper/2026-04-08-added-enterprise-login-support-for-business-users|Added Enterprise login support for business users]] · Change
 - 2026-04-07 · <span class="tl-product tl-p13">**GitHub Copilot CLI**</span> · [[Changes/GitHub Copilot CLI/2026-04-07-enterprise-github-url-input-in-the-login-flow-now-accepts-keyboard-input-and-sub|Enterprise GitHub URL input in the login flow now accepts keyboard input and submits…]] · Change
-- 2026-04-04 · <span class="tl-product tl-p4">**Claude Code**</span> · [[Changes/Claude Code/2026-04-04-added-interactive-bedrock-setup-wizard-accessible-from-the-login-screen-when-sel|Added interactive Bedrock setup wizard accessible from the login screen…]] · Change
 - 2026-04-03 · <span class="tl-product tl-p13">**GitHub Copilot CLI**</span> · [[Changes/GitHub Copilot CLI/2026-04-03-mcp-oauth-flows-now-support-https-redirect-uris-via-a-self-signed-certificate-fa|MCP OAuth flows now support HTTPS redirect URIs via a self-signed certificate…]] · Change
 - 2026-04-02 · <span class="tl-product tl-p13">**GitHub Copilot CLI**</span> · [[Changes/GitHub Copilot CLI/2026-04-02-2-account-and-access-changes-in-v1-0-16|2 Account and Access changes in v1.0.16]] · Digest
 - 2026-04-01 · <span class="tl-product tl-p12">**Gemini CLI**</span> · [[Changes/Gemini CLI/2026-04-01-feat-core-change-user-facing-auth-type-from-oauth2-to-oauth-by-adamfweidman-in-h|feat(core): change user-facing auth type from oauth2 to oauth]] · Change
@@ -684,7 +792,7 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 </details>
 
 <details class="disclosure">
-<summary>2025 · 137 entries (Aider 2 · AnythingLLM 2 · Cline 6 · Codex CLI 23 · Cursor 3 · Descript 1 · Devin 3 · Dify 17 · ElevenLabs 2 · Gemini CLI 18 · GitHub Copilot CLI 5 · Google Antigravity 1 · LM Studio 1 · Lovable 3 · Manus 1 · Notion 1 · Ollama 2 · Open WebUI 29 · OpenCode 1 · OpenHands 2 · Raycast 3 · Replit 7 · Windsurf 2 · v0 2)</summary>
+<summary>2025 · 136 entries (Aider 2 · AnythingLLM 2 · Cline 6 · Codex CLI 23 · Cursor 3 · Descript 1 · Devin 3 · Dify 17 · ElevenLabs 2 · Gemini CLI 18 · GitHub Copilot CLI 5 · Google Antigravity 1 · LM Studio 1 · Lovable 2 · Manus 1 · Notion 1 · Ollama 2 · Open WebUI 29 · OpenHands 2 · Raycast 3 · Replit 8 · Windsurf 2 · v0 2)</summary>
 
 **2025-12**
 
@@ -692,9 +800,9 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 
 **2025-11**
 
-- 2025-11-26 · <span class="tl-product tl-p19">**Lovable**</span> · [[Changes/Lovable/2025-11-26-temporary-education-logins|Temporary education logins]] · Launch
 - 2025-11-21 · <span class="tl-product tl-p31">**Replit**</span> · [[Changes/Replit/2025-11-21-replit-auth-ui-improvements|Replit Auth UI improvements]] · Launch
 - 2025-11-18 · <span class="tl-product tl-p5">**Cline**</span> · [[Changes/Cline/2025-11-18-retire-firebase-authentication-by-tseglevskiy-in-https-github-com-cline-cline-pu|Retire firebase authentication]] · Policy
+- 2025-11-05 · <span class="tl-product tl-p19">**Lovable**</span> · [[Changes/Lovable/2025-11-05-workspace-only-publishing-business-enterprise-plans|Workspace-only publishing (Business & Enterprise plans)]] · Launch
 
 **2025-10**
 
@@ -710,6 +818,7 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 **2025-08**
 
 - 2025-08-22 · <span class="tl-product tl-p9">**Devin**</span> · [[Changes/Devin/2025-08-22-figma-mcp-oauth-support|Figma MCP OAuth Support]] · Launch
+- 2025-08-22 · <span class="tl-product tl-p31">**Replit**</span> · [[Changes/Replit/2025-08-22-multiple-sso-providers-for-enterprise|Multiple SSO providers for Enterprise]] · Launch
 - 2025-08-08 · <span class="tl-product tl-p31">**Replit**</span> · [[Changes/Replit/2025-08-08-object-storage-agent-integration|Object Storage Agent integration]] · Launch
 
 **2025-06**
@@ -733,12 +842,11 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 - 2025-01-03 · <span class="tl-product tl-p31">**Replit**</span> · [[Changes/Replit/2025-01-03-replit-teams-login|Replit Teams login]] · Launch
 
 <details class="disclosure">
-<summary>Fixes, digests and other changes · 118 (Aider 2 · AnythingLLM 2 · Cline 5 · Codex CLI 23 · Cursor 2 · Descript 1 · Devin 1 · Dify 16 · Gemini CLI 18 · GitHub Copilot CLI 5 · Google Antigravity 1 · LM Studio 1 · Lovable 1 · Ollama 2 · Open WebUI 28 · OpenCode 1 · OpenHands 2 · Raycast 3 · Windsurf 2 · v0 2)</summary>
+<summary>Fixes, digests and other changes · 116 (Aider 2 · AnythingLLM 2 · Cline 5 · Codex CLI 23 · Cursor 2 · Descript 1 · Devin 1 · Dify 16 · Gemini CLI 18 · GitHub Copilot CLI 5 · Google Antigravity 1 · LM Studio 1 · Ollama 2 · Open WebUI 28 · OpenHands 2 · Raycast 3 · Windsurf 2 · v0 2)</summary>
 
 **2025-12**
 
 - 2025-12-30 · <span class="tl-product tl-p28">**OpenHands**</span> · [[Changes/OpenHands/2025-12-30-added-oauth-2-0-device-flow-for-cli-authentication-by-malhotra5-in-https-github|Added OAuth 2.0 Device Flow for CLI authentication]] · Change
-- 2025-12-29 · <span class="tl-product tl-p27">**OpenCode**</span> · [[Changes/OpenCode/2025-12-29-terminal-make-authentication-urls-clickable-regardless-of-line-wrapping-in-termi|Terminal Make authentication URLs clickable regardless of line wrapping in terminal…]] · Change
 - 2025-12-25 · <span class="tl-product tl-p10">**Dify**</span> · [[Changes/Dify/2025-12-25-chore-remove-unused-login-call-from-activation-flow-by-hjlarry-in-https-github-c|chore: remove unused login call from activation flow]] · Change
 - 2025-12-22 · <span class="tl-product tl-p7">**Cursor**</span> · [[Changes/Cursor/2025-12-22-2-account-and-access-changes-in-2-3|2 Account and Access changes in 2.3]] · Digest
 - 2025-12-21 · <span class="tl-product tl-p6">**Codex CLI**</span> · [[Changes/Codex CLI/2025-12-21-2-account-and-access-changes-in-rust-v0-77-0|2 Account and Access changes in rust-v0.77.0]] · Digest
@@ -885,16 +993,12 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 - 2025-02-13 · <span class="tl-product tl-p25">**Open WebUI**</span> · [[Changes/Open WebUI/2025-02-13-oauth-debug-logs-username-claim-fixes-debug-logs-have-been-added-for-oauth-role|🔧 OAuth Debug Logs & Username Claim Fixes]] · Change
 - 2025-02-05 · <span class="tl-product tl-p25">**Open WebUI**</span> · [[Changes/Open WebUI/2025-02-05-oauth-name-field-fallback-resolves-oauth-login-failures-by-using-the-email-field|🔄 OAuth Name Field Fallback]] · Change
 
-**2025-01**
-
-- 2025-01-28 · <span class="tl-product tl-p19">**Lovable**</span> · [[Changes/Lovable/2025-01-28-when-creating-signup-and-login-flows-lovable-builds-custom-authentication-uis-ta|When creating signup and login flows, Lovable builds custom authentication UIs…]] · Change
-
 </details>
 
 </details>
 
 <details class="disclosure">
-<summary>2024 · 40 entries (AnythingLLM 2 · ChatGPT 1 · Descript 2 · Devin 2 · Dify 12 · Midjourney 1 · Open WebUI 16 · OpenHands 2 · Runway 1 · Suno 1)</summary>
+<summary>2024 · 39 entries (AnythingLLM 2 · Descript 2 · Devin 2 · Dify 12 · Midjourney 1 · Open WebUI 16 · OpenHands 2 · Runway 1 · Suno 1)</summary>
 
 **2024-10**
 
@@ -913,7 +1017,7 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 - 2024-03-04 · <span class="tl-product tl-p8">**Descript**</span> · [[Changes/Descript/2024-03-04-signing-in-with-the-wrong-email|Signing in with the Wrong Email]] · Launch
 
 <details class="disclosure">
-<summary>Fixes, digests and other changes · 36 (AnythingLLM 2 · ChatGPT 1 · Dify 12 · Midjourney 1 · Open WebUI 16 · OpenHands 2 · Runway 1 · Suno 1)</summary>
+<summary>Fixes, digests and other changes · 35 (AnythingLLM 2 · Dify 12 · Midjourney 1 · Open WebUI 16 · OpenHands 2 · Runway 1 · Suno 1)</summary>
 
 **2024-12**
 
@@ -974,7 +1078,6 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 - 2024-04-12 · <span class="tl-product tl-p33">**Suno**</span> · [[Changes/Suno/2024-04-12-1-sign-in-and-click-your-avatar-in-the-bottom-left-on-desktop-or-the-menu-icon-i|1️⃣ Sign in, and click your avatar in the bottom left on desktop or the menu icon…]] · Change
 - 2024-04-05 · <span class="tl-product tl-p32">**Runway**</span> · [[Changes/Runway/2024-04-05-sso-users-can-seamlessly-transition-from-their-idp-s-login-page-to-runway-withou|Support SSO login initiated from IdP]] · Change
 - 2024-04-04 · <span class="tl-product tl-p25">**Open WebUI**</span> · [[Changes/Open WebUI/2024-04-04-trusted-email-authentication-authenticate-using-a-trusted-email-header|📧 Trusted Email Authentication: Authenticate using a trusted email header]] · Change
-- 2024-04-01 · <span class="tl-product tl-p3">**ChatGPT**</span> · [[Changes/ChatGPT/2024-04-01-we-re-making-it-easier-for-people-to-experience-the-benefits-of-ai-without-needi|Start using ChatGPT instantly]] · Change
 
 **2024-03**
 
@@ -1017,20 +1120,11 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 </details>
 
 <details class="disclosure" open>
-<summary>2022 · 2 entries (Notion 2)</summary>
+<summary>2022 · 1 entry (Notion 1)</summary>
 
 **2022-06**
 
 - 2022-06-29 · <span class="tl-product tl-p23">**Notion**</span> · [[Changes/Notion/2022-06-29-synced-databases-now-in-open-beta|Synced Databases, now in open beta]] · Launch
-
-<details class="disclosure">
-<summary>Fixes, digests and other changes · 1 (Notion 1)</summary>
-
-**2022-08**
-
-- 2022-08-11 · <span class="tl-product tl-p23">**Notion**</span> · [[Changes/Notion/2022-08-11-improved-reliability-of-sign-in-with-apple-on-ios|Improved reliability of Sign in with Apple on iOS]] · Change
-
-</details>
 
 </details>
 
@@ -1071,4 +1165,6 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 </details>
 
 </div>
+
+</details>
 <!-- chronolog:end -->

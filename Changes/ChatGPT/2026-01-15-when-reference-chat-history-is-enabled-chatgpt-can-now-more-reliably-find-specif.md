@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 07d6deccd107f8dd4f6affaa73f88f2f68ecb911deffad8a39b28c9e4396530e
+machine_hash: a2c20fd76523c57e9be1f5dce7afbfa7c6b06ee61d9dd2148266a2db6f0adc76
 product: chatgpt
 product_name: ChatGPT
 record:
@@ -74,6 +74,8 @@ type: change
 # Improved memory for finding details from past chats (Plus & Pro)
 
 **ChatGPT** · 2026-01-15 · [[Themes/memory|Memory and Personalization]] · [Official source](https://help.openai.com/en/articles/6825453-chatgpt-release-notes#improved-memory-for-finding-details-from-past-chats-plus-pro) · from [[Releases/ChatGPT/chatgpt-2026-01-15-improved-memory-for-finding-details-from-past-chats-plus-pro-7ff26748|Improved memory for finding details from past chats (Plus & Pro)]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -96,7 +98,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-20 · ChatGPT · [[Changes/ChatGPT/2023-07-20-we-re-starting-to-roll-out-custom-instructions-giving-you-more-control-over-chat-37833c|Custom instructions are rolling out in beta]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-20 · ChatGPT · [[Changes/ChatGPT/2023-07-20-we-re-starting-to-roll-out-custom-instructions-giving-you-more-control-over-chat-37833c|Custom instructions are rolling out in beta]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

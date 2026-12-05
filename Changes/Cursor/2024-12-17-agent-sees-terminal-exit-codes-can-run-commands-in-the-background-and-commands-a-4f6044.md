@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: change
-machine_hash: c830e0b7617daa38021a493b9e08f53adb2f7a9ae8b1ad3ab8c6f760b513774e
+machine_hash: d592c3fcf8431a41310cf6310f9329841a3bec10e7d477f46e93bafdb943b007
 product: cursor
 product_name: Cursor
 record:
@@ -82,6 +82,8 @@ type: change
 # Agent sees terminal exit codes, can run commands in the background, and commands…
 
 **Cursor** · 2024-12-17 · [[Themes/developer-workflow|Developer Workflow]] · [Official source](https://cursor.com/changelog/0-44-x) · from [[Releases/Cursor/cursor-2024-12-17-0-44-x-https-cursor-com-changelog-0-44-x-b137ff8e|Agent Improvements, Yolo Mode, Cursor Tab Update]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -119,7 +121,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
+- Earliest classified record in the tracked set (unreviewed): 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

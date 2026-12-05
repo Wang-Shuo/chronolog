@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 6d8381f39eb4605194b4438700a2a904e17113d90ffa1be0ac461f139916b803
+machine_hash: eefdc218276ff72634280a484089ba597adb7a3328f752a2677f6dc243f9b569
 product: chatgpt
 product_name: ChatGPT
 record:
@@ -63,6 +63,8 @@ type: change
 # Browsing is temporarily disabled
 
 **ChatGPT** · 2023-07-03 · [[Themes/search-browsing|Search and Browsing]] · [Official source](https://help.openai.com/en/articles/6825453-chatgpt-release-notes#browsing-is-temporarily-disabled) · from [[Releases/ChatGPT/chatgpt-2023-07-03-browsing-is-temporarily-disabled-aaf0005e|Browsing is temporarily disabled]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -85,7 +87,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-05-28 · Descript · [[Changes/Descript/2020-05-28-added-ability-to-batch-delete-ignore-search-results|Added ability to batch delete/ignore search results]]
+- Earliest classified record in the tracked set (unreviewed): 2020-05-28 · Descript · [[Changes/Descript/2020-05-28-added-ability-to-batch-delete-ignore-search-results|Added ability to batch delete/ignore search results]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: launch
-machine_hash: 2ac1e60f8ee16a32872de3e69c48a5bd48e6f4e576ec6ddf0b01eb9d1edb3fa0
+machine_hash: da9f2f03ce3c6c8921151fe4b2641437ea176964159bcccad75754eef49e3821
 product: krea
 product_name: Krea
 record:
@@ -78,6 +78,8 @@ type: change
 # More Agent plugins
 
 **Krea** · 2026-10-26 · [[Themes/agent-mode|Agent Mode]] · Launch · [Official source](https://www.krea.ai/docs/changelog) · from [[Releases/Krea/krea-2026-10-26-2026-10-26-kling-4-0-for-video-krea-for-touchdesigner-more-agent-17704a61|Kling 4.0 for video, Krea for TouchDesigner, more Agent plugins, open tools for signed-out visitors, 9 free Krea 3 images, signed webhooks, and fixes]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -115,7 +117,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

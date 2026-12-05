@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: dd0c7d26ec39401a0dd23f1a369d001007bbc6a7e59a46266ffc3a2407c62fb5
+machine_hash: f764f34fc2180936d14b6b1d5f0fb031ac674a9fa37765a8591a58b2eccebc17
 product: cursor
 product_name: Cursor
 record:
@@ -57,6 +57,8 @@ type: change
 # Cmd-k should work better for long diffs (greater than 100 lines of code)
 
 **Cursor** · 2023-07-07 · [[Themes/editor-experience|Editor Experience]] · [Official source](https://cursor.com/changelog/0-2-44) · from [[Releases/Cursor/cursor-2023-07-07-0-2-44-https-cursor-com-changelog-0-2-44-d76d2226|0.2.44 - Improvements to many features, Fixes to Python]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -70,7 +72,7 @@ type: change
 
 - [[Changes/Cursor/2023-07-07-better-symbol-keyboard-ergonomics|Better @ symbol keyboard ergonomics]] · Interface Experience
 - [[Changes/Cursor/2023-07-07-chat-edit-tooltip-blocks-less-code-3a1e6b|Chat/Edit tooltip blocks less code]] · Interface Experience
-- [[Changes/Cursor/2023-07-07-improved-the-add-new-doc-experience|Improved the "@Add new doc" experience]] · Apps and Integrations
+- [[Changes/Cursor/2023-07-07-improved-the-add-new-doc-experience|Improved the "@Add new doc" experience]] · Files and Data
 - [[Changes/Cursor/2023-07-07-makes-it-clearer-which-docs-are-being-looked-at-by-the-ai-c07254|Makes it clearer which docs are being looked at by the AI]] · Apps and Integrations
 - [[Changes/Cursor/2023-07-07-importing-vs-code-extensions-now-takes-into-account-enabled-disabled|Importing VS Code extensions now takes into account enabled/disabled]] · Apps and Integrations
 <!-- chronolog:end -->
@@ -85,7 +87,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

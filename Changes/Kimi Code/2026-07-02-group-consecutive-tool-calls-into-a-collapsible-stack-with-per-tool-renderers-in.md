@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 660702d1b0393393d2ddf3406a3db679b48ecb7cf13686912ff5932eb8a82e30
+machine_hash: 47c033632bb26b3736e72685c69f56883bcdf23b5846daa7f4aa572b6392413f
 product: kimi-code
 product_name: Kimi Code
 record:
@@ -62,6 +62,8 @@ type: change
 # Group consecutive tool calls into a collapsible stack with per-tool renderers…
 
 **Kimi Code** · 2026-07-02 · [[Themes/voice|Voice and Audio]] · [Official source](https://github.com/MoonshotAI/kimi-code/blob/main/docs/en/release-notes/changelog.md) · from [[Releases/Kimi Code/kimi-code-2026-07-02-0-22-0-964e2a9d|Kimi Code 0.22.0 (2026-07-02)]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -92,7 +94,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

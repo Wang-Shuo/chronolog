@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 86a2c4d9733ec9f385e79fa15d5753e933cb1cefeee28bd662facb52e250cf6b
+machine_hash: 7ec4fca6f50961f7623d20546531acca6df41d3e302efd740724141580088414
 product: notion
 product_name: Notion
 record:
@@ -46,12 +46,11 @@ record:
     by using…
   type: change
 related_changes:
-- '[[Changes/Raycast/2021-04-13-3-interface-experience-changes-in-raycast-macos-v1-1-12-0|3
-  Interface Experience changes in Raycast macos-v1 1.12.0]]'
 - '[[Changes/Raycast/2021-04-28-file-search-added-y-as-a-secondary-keyboard-shortcut-to-toggle-quick-look|File
   Search : Added ⌘ Y as a secondary keyboard shortcut to toggle Quick Look]]'
 - '[[Changes/Raycast/2021-05-12-hotkey-recorder-it-s-now-possible-to-use-hotkeys-previously-reported-as-used-by|Hotkey
   Recorder : It''s now possible to use hotkeys previously reported as used…]]'
+- '[[Changes/Raycast/2021-05-12-quicklinks|Quicklinks]]'
 source_release: '[[Releases/Notion/notion-2021-05-13-https-www-notion-com-releases-2021-05-13-33c4406d|notion-2021-05-13-https-www-notion-com-releases-2021-05-13-33c4406d]]'
 source_type: notion_changelog
 theme: interface-experience
@@ -64,6 +63,8 @@ type: change
 # You can now set the language of a code block without leaving your keyboard, by using…
 
 **Notion** · 2021-05-13 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://www.notion.com/releases/2021-05-13) · from [[Releases/Notion/notion-2021-05-13-https-www-notion-com-releases-2021-05-13-33c4406d|Start building with the API 👷🏻♀️👷🏾♂️]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,14 +88,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Interface Experience
 
-- Earlier: 2021-05-12 · Raycast · [[Changes/Raycast/2021-05-12-hotkey-recorder-it-s-now-possible-to-use-hotkeys-previously-reported-as-used-by|Hotkey Recorder : It's now possible to use hotkeys previously reported as used…]]
+- Earlier: 2021-05-12 · Raycast · [[Changes/Raycast/2021-05-12-quicklinks|Quicklinks]]
 - Later: 2021-05-26 · Raycast · [[Changes/Raycast/2021-05-26-root-search-configure-any-command-or-app-by-pressing-it-opens-the-preferences-wi|Root Search: Configure any command or app by pressing ⌘ ⇧ ,]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

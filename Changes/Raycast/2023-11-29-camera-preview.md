@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 73f966f20e40b3faee5b45b13e425b865ef197bbb521874081a04775b74368d3
+machine_hash: d1cba0ce7b5b728ef8fb070611d5293dbf5b5258cb911e790b246f7ec2289874
 product: raycast
 product_name: Raycast
 record:
@@ -68,6 +68,8 @@ type: change
 # Camera Preview
 
 **Raycast** · 2023-11-29 · [[Themes/multimodal|Multimodal Input]] · Launch · [Official source](https://www.raycast.com/changelog/macos-v1/1-63-0) · from [[Releases/Raycast/raycast-2023-11-29-macos-v1-1-63-0-8782129a|Raycast macos-v1 1.63.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -98,7 +100,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -5,10 +5,10 @@ description: 'Suno · 2024-09-19 · Music Generation: Pro and Premier Users can 
   Exclude Styles when creating new songs. This gives better control over specific
   attributes…'
 diffusion:
-  first_in_tracked: '[[Changes/Descript/2019-12-18-makes-it-easier-to-work-with-music-at-the-top-of-a-composition|Drag
-    pinned tracks into negative time -]]'
+  first_in_tracked: '[[Changes/Descript/2022-06-02-replace-script-track|Replace script
+    track]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 1737
+  lag_days: 840
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: f4d958adf5673ec7e02719e53d4625e7ff66259668ede8dbb43eef845f4a54b6
+machine_hash: 5020a0c6065ce8f8aa2b44e85b5764acdd51f2abd3c46be4011522fc0e0258cc
 product: suno
 product_name: Suno
 record:
@@ -83,6 +83,8 @@ type: change
 # Pro and Premier Users can now Exclude Styles when creating new songs
 
 **Suno** · 2024-09-19 · [[Themes/music-generation|Music Generation]] · [Official source](https://suno.com/release-notes/exclude-styles) · from [[Releases/Suno/suno-2024-09-19-e-exclude-styles-7304e8bb|Exclude Styles]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -119,7 +121,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-12-18 · Descript · [[Changes/Descript/2019-12-18-makes-it-easier-to-work-with-music-at-the-top-of-a-composition|Drag pinned tracks into negative time -]]
+- Earliest classified record in the tracked set (unreviewed): 2022-06-02 · Descript · [[Changes/Descript/2022-06-02-replace-script-track|Replace script track]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

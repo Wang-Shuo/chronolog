@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 5d2e0707e84f2776ce6f381df907291854bb8c814fd4ab1552261b75dcfd76ad
+machine_hash: cb58761a65150df2561765cb6615aa346c3ef88cd557d6488bbd2a19508b410e
 product: open-webui
 product_name: Open WebUI
 record:
@@ -66,6 +66,8 @@ type: change
 # **📁 Folders Support for Chats**: Organize your chats better by grouping them into folders
 
 **Open WebUI** · 2024-10-24 · [[Themes/collaboration|Collaboration]] · [Official source](https://github.com/open-webui/open-webui/releases/tag/v0.3.33) · from [[Releases/Open WebUI/open-webui-2024-10-24-v0-3-33-github-181813159-9e2c88f7|v0.3.33]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -95,7 +97,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
+- Earliest classified record in the tracked set (unreviewed): 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 6a91cdaba240a9552f43401b17dd6c6f40c507154cedcd35e04ecb1c3e581a30
+machine_hash: 10945c79104a2ae90e6d04327393c43674cc90f71c43ed1f6bebfd7f66880a8d
 product: kimi-code
 product_name: Kimi Code
 record:
@@ -45,12 +45,12 @@ record:
     runtime
   type: change
 related_changes:
+- '[[Changes/OpenClaw/2026-10-27-6-model-support-changes-in-v2026-10-8|6 Model Support
+  changes in v2026.10.8]]'
 - '[[Changes/OpenCode/2026-10-27-13-model-support-changes-in-v2-2-0|13 Model Support
   changes in v2.2.0]]'
 - '[[Changes/OpenCode/2026-10-27-add-configurable-prompt-cache-ttls-per-provider-model|Add
   configurable prompt cache TTLs per provider/model]]'
-- '[[Changes/OpenHands/2026-10-27-refactor-settings-use-existing-model-profile-theme-aliases-by-enyst-in-https-git|refactor(settings):
-  use existing model-profile theme aliases]]'
 source_release: '[[Releases/Kimi Code/kimi-code-2026-10-28-2-4-0-1a3ed5a3|kimi-code-2026-10-28-2-4-0-1a3ed5a3]]'
 source_type: kimi_code_changelog
 theme: model-support
@@ -62,6 +62,8 @@ type: change
 # Add `/provider refresh [providerId]` to re-fetch provider model lists at runtime
 
 **Kimi Code** · 2026-10-28 · [[Themes/model-support|Model Support]] · [Official source](https://github.com/MoonshotAI/kimi-code/blob/main/docs/en/release-notes/changelog.md) · from [[Releases/Kimi Code/kimi-code-2026-10-28-2-4-0-1a3ed5a3|Kimi Code 2.4.0 (2026-10-28)]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -83,14 +85,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Model Support
 
-- Earlier: 2026-10-27 · OpenHands · [[Changes/OpenHands/2026-10-27-refactor-settings-use-existing-model-profile-theme-aliases-by-enyst-in-https-git|refactor(settings): use existing model-profile theme aliases]]
+- Earlier: 2026-10-27 · OpenCode · [[Changes/OpenCode/2026-10-27-add-configurable-prompt-cache-ttls-per-provider-model|Add configurable prompt cache TTLs per provider/model]]
 - Later: 2026-10-28 · Raycast · [[Changes/Raycast/2026-10-28-ai-added-the-same-reasoning-effort-shortcut-to-model-preference|AI: Added the same reasoning effort shortcut to model preference]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

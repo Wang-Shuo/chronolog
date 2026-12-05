@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 62e2cbac5b317a5ed74b74a115a4ed32c88c42bfc7745766fb220fdfdc39907c
+machine_hash: 66b0471931923c89cc00479acda71ef1736a7c959cd4e6bc043c5b4af2052e24
 product: chatgpt
 product_name: ChatGPT
 record:
@@ -71,11 +71,11 @@ record:
   title: Fast answers in ChatGPT
   type: change
 related_changes:
+- '[[Changes/GitHub Copilot CLI/2026-04-16-custom-instructions-and-skills-refresh-from-disk-after-clear-or-new|Custom
+  instructions and skills refresh from disk after /clear or /new]]'
 - '[[Changes/Codex CLI/2026-04-20-4-memory-and-personalization-changes-in-rust-v0-122-0|4
   Memory and Personalization changes in rust-v0.122.0]]'
 - '[[Changes/ElevenLabs/2026-04-20-elevenagents-d2ebb2|ElevenAgents]]'
-- '[[Changes/Open WebUI/2026-04-21-7-memory-and-personalization-changes-in-v0-9-0|7
-  Memory and Personalization changes in v0.9.0]]'
 source_release: '[[Releases/ChatGPT/chatgpt-2026-04-22-fast-answers-in-chatgpt-300ebea9|chatgpt-2026-04-22-fast-answers-in-chatgpt-300ebea9]]'
 source_type: chatgpt_changelog
 theme: memory
@@ -87,6 +87,8 @@ type: change
 # Fast answers in ChatGPT
 
 **ChatGPT** · 2026-04-22 · [[Themes/memory|Memory and Personalization]] · [Official source](https://help.openai.com/en/articles/6825453-chatgpt-release-notes#fast-answers-in-chatgpt) · from [[Releases/ChatGPT/chatgpt-2026-04-22-fast-answers-in-chatgpt-300ebea9|Fast answers in ChatGPT]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -102,14 +104,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Memory and Personalization
 
-- Earlier: 2026-04-21 · Open WebUI · [[Changes/Open WebUI/2026-04-21-7-memory-and-personalization-changes-in-v0-9-0|7 Memory and Personalization changes in v0.9.0]]
+- Earlier: 2026-04-20 · ElevenLabs · [[Changes/ElevenLabs/2026-04-20-elevenagents-d2ebb2|ElevenAgents]]
 - Later: 2026-04-23 · Codex CLI · [[Changes/Codex CLI/2026-04-23-18973-chore-prep-memories-for-ab-jif-oai|♯18973 chore: prep memories for AB @jif-oai]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-20 · ChatGPT · [[Changes/ChatGPT/2023-07-20-we-re-starting-to-roll-out-custom-instructions-giving-you-more-control-over-chat-37833c|Custom instructions are rolling out in beta]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-20 · ChatGPT · [[Changes/ChatGPT/2023-07-20-we-re-starting-to-roll-out-custom-instructions-giving-you-more-control-over-chat-37833c|Custom instructions are rolling out in beta]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

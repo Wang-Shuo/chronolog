@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 418624fba6b2b8bfdb920a1d43de6511cae0f22a5031707fab488f6e1dbdbc88
+machine_hash: 7b1cd907cd2a547f6d74a2f119040638b15d1cd5d227d122bf067662a817e565
 product: chatgpt
 product_name: ChatGPT
 record:
@@ -98,6 +98,8 @@ type: change
 # ChatGPT for Excel and Google Sheets
 
 **ChatGPT** · 2026-05-05 · [[Themes/account-access|Account and Access]] · Launch · [Official source](https://help.openai.com/en/articles/6825453-chatgpt-release-notes#chatgpt-for-excel-and-google-sheets) · from [[Releases/ChatGPT/chatgpt-2026-05-05-chatgpt-for-excel-and-google-sheets-a25132e0|ChatGPT for Excel and Google Sheets]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -120,7 +122,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

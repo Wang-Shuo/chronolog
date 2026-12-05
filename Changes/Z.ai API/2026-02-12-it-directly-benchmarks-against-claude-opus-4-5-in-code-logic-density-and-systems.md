@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: fa1f80dfd362981bc109a7e50ac84ad155884974c612acaccd6d16afe50e6888
+machine_hash: e617412d8eb86ae1a4a542fc4a246cc5245001e2f14e9cdbfeb5ec94df256ba4
 product: zai-api
 product_name: Z.ai API
 record:
@@ -76,6 +76,8 @@ type: change
 # It directly benchmarks against Claude Opus 4.5 in code-logic density…
 
 **Z.ai API** · 2026-02-12 · [[Themes/model-support|Model Support]] · [Official source](https://docs.z.ai/release-notes/new-released) · from [[Releases/Z.ai API/zai-api-2026-02-12-2026-02-12-glm-5-6afae301|GLM-5]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,7 +89,7 @@ type: change
 <!-- chronolog:begin region="context" -->
 ## Also in this release
 
-- [[Changes/Z.ai API/2026-02-12-designed-for-complex-system-engineering-and-long-range-agent-tasks-glm-5-shifts|Designed for complex system engineering and long-range Agent tasks, GLM-5 shifts…]] · Reliability and Performance
+- [[Changes/Z.ai API/2026-02-12-designed-for-complex-system-engineering-and-long-range-agent-tasks-glm-5-shifts|Designed for complex system engineering and long-range Agent tasks, GLM-5 shifts…]] · Model Support
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
@@ -100,7 +102,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

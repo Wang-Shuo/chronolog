@@ -1,0 +1,11 @@
+{
+  "attempt_finished": true,
+  "verification_complete": true,
+  "finding": "Synthetic4MiB mapping verified zero-copy pointers, sliced and BF16 views, GPU arithmetic and unchanged disk bytes. No model inference.",
+  "classification_inference_performed": false,
+  "quality_score_not_computed": true,
+  "candidate_installed": false,
+  "new_independent_samples_selected": false,
+  "original_checkpoint_and_failures_preserved": true,
+  "completion_sha256": "25c4a0db16eb5aa2fdc841a32e6258a828d13cbaa9384127b880d99ef0b4999d"
+}

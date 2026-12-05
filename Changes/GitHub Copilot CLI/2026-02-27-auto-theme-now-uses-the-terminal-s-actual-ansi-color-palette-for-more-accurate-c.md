@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 410ea8461dccebc76470a6e6388d80499ffb7f38f24ce4a1b5de43cacc90ab17
+machine_hash: 82677a76c17828ebdfbdd48b85f062ffbcb1214acca180fe041d4a73a10aa3ce
 product: github-copilot-cli
 product_name: GitHub Copilot CLI
 record:
@@ -59,6 +59,8 @@ type: change
 # AUTO theme now uses the terminal's actual ANSI color palette for more accurate…
 
 **GitHub Copilot CLI** · 2026-02-27 · [[Themes/developer-workflow|Developer Workflow]] · [Official source](https://github.com/github/copilot-cli/releases/tag/v0.0.419) · from [[Releases/GitHub Copilot CLI/github-copilot-cli-2026-02-27-v0-0-419-github-291175614-4b7d865f|0.0.419]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,7 +89,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
+- Earliest classified record in the tracked set (unreviewed): 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 9fda63dae19a8f5e1382535892693a2481d6ed1f7ce93457272899a915db74a5
+machine_hash: 4b2a0a377735efde0a990e18bd079f66d3d1ac723c11402e3436ce81de2065be
 product: raycast
 product_name: Raycast
 record:
@@ -61,6 +61,8 @@ type: change
 # Ventura Settings: Improved compatibility with settings in Ventura, including support…
 
 **Raycast** · 2022-10-26 · [[Themes/accessibility-localization|Accessibility and Localization]] · [Official source](https://www.raycast.com/changelog/macos-v1/1-42-0) · from [[Releases/Raycast/raycast-2022-10-26-macos-v1-1-42-0-ef85727b|Raycast macos-v1 1.42.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -72,7 +74,7 @@ type: change
 <!-- chronolog:begin region="context" -->
 ## Also in this release
 
-- [[Changes/Raycast/2022-10-26-root-search-newly-installed-apps-and-extensions-are-up-ranked-and-get-suggested|Root Search: Newly installed apps and extensions are up-ranked and get suggested]] · Apps and Integrations
+- [[Changes/Raycast/2022-10-26-root-search-newly-installed-apps-and-extensions-are-up-ranked-and-get-suggested|Root Search: Newly installed apps and extensions are up-ranked and get suggested]] · Interface Experience
 - [[Changes/Raycast/2022-10-26-double-tap-hotkeys|Double-Tap Hotkeys]] · Apps and Integrations
 - [[Changes/Raycast/2022-10-26-3-other-changes-in-raycast-macos-v1-1-42-0|3 other changes in Raycast macos-v1 1.42.0]] · Other changes
 <!-- chronolog:end -->
@@ -81,13 +83,13 @@ type: change
 ## Nearby in Accessibility and Localization
 
 - Earlier: 2022-02-09 · Raycast · [[Changes/Raycast/2022-02-09-window-management-moving-and-resizing-windows-now-works-correctly-when-enhanced|Window Management: Moving and resizing windows now works correctly…]]
-- Later: 2022-11-09 · Raycast · [[Changes/Raycast/2022-11-09-root-search-application-names-should-be-correctly-localized-even-if-spotlight-in|Root Search: Application names should be correctly localized even if Spotlight…]]
+- Later: 2023-05-24 · Raycast · [[Changes/Raycast/2023-05-24-theme-studio-the-color-indicators-in-the-inspector-now-have-borders-to-improve-a|Theme Studio: The color indicators in the inspector now have borders to improve…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-11-19 · Raycast · [[Changes/Raycast/2020-11-19-improved-searching-for-localized-application-and-preference-names|Improved searching for localized application and preference names]]
+- Earliest classified record in the tracked set (unreviewed): 2020-11-19 · Raycast · [[Changes/Raycast/2020-11-19-improved-searching-for-localized-application-and-preference-names|Improved searching for localized application and preference names]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

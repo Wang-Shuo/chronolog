@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 70ffb0c559784a162f307353fc9a95964b8699574b4f5f5ed3e10a50f177da05
+machine_hash: 1d0e11164a65db2ba4b84bc982c9f44ccf2394c000438e51fe7c14286c946e91
 product: open-webui
 product_name: Open WebUI
 record:
@@ -50,11 +50,12 @@ record:
     now serves…"
   type: change
 related_changes:
+- '[[Changes/v0/2026-08-28-the-native-mobile-app-gained-message-queuing-tappable-links-shared-chat-author-a|The
+  native mobile app gained message queuing, tappable links, shared-chat author…]]'
 - '[[Changes/ChatGPT/2026-08-31-share-your-stickers-in-messaging-apps-download-your-pack-or-add-it-to-imessage-o|Share
   your stickers in messaging apps]]'
 - '[[Changes/ChatGPT/2026-08-31-chatgpt-work-and-codex-can-now-use-tools-that-supported-websites-provide-directl|ChatGPT
   Work and Codex can now use tools that supported websites provide directly…]]'
-- '[[Changes/ElevenLabs/2026-08-31-android-sdk|Android SDK]]'
 source_release: '[[Releases/Open WebUI/open-webui-2026-08-31-v0-11-2-github-379534902-6de0950b|open-webui-2026-08-31-v0-11-2-github-379534902-6de0950b]]'
 source_type: github_releases
 theme: mobile-desktop
@@ -67,6 +68,8 @@ type: change
 # 🐍 **Code interpreter starts on Windows.** The built-in code interpreter now serves…
 
 **Open WebUI** · 2026-08-31 · [[Themes/mobile-desktop|Mobile and Desktop]] · [Official source](https://github.com/open-webui/open-webui/releases/tag/v0.11.2) · from [[Releases/Open WebUI/open-webui-2026-08-31-v0-11-2-github-379534902-6de0950b|v0.11.2]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -93,14 +96,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Mobile and Desktop
 
-- Earlier: 2026-08-31 · ElevenLabs · [[Changes/ElevenLabs/2026-08-31-android-sdk|Android SDK]]
+- Earlier: 2026-08-31 · ChatGPT · [[Changes/ChatGPT/2026-08-31-chatgpt-work-and-codex-can-now-use-tools-that-supported-websites-provide-directl|ChatGPT Work and Codex can now use tools that supported websites provide directly…]]
 - Later: 2026-08-31 · OpenClaw · [[Changes/OpenClaw/2026-08-31-installation-and-onboarding-a-clearer-path-from-download-to-a-first-useful-conve|Installation and Onboarding - A clearer path from download to a first useful…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

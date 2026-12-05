@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: b26ee04f60c0866a3853ad5c886e0243739c4c53f1dbfd5d54a11e89fefe60a4
+machine_hash: 0e3a61008f12bdee91de56638aedc4c47ccbe365e0c4bb337eed3938f6ae8bee
 product: anythingllm
 product_name: AnythingLLM
 record:
@@ -59,6 +59,8 @@ type: change
 # 2 Multimodal Input changes in v1.9.1
 
 **AnythingLLM** · 2025-12-09 · [[Themes/multimodal|Multimodal Input]] · Digest · [Official source](https://github.com/Mintplex-Labs/anything-llm/releases/tag/v1.9.1) · from [[Releases/AnythingLLM/anythingllm-2025-12-09-v1-9-1-github-268887125-1fc8f959|AnythingLLM 1.9.1]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -94,7 +96,7 @@ Source: https://github.com/Mintplex-Labs/anything-llm/releases/tag/v1.9.1
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -19,7 +19,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 48128636d805d3d9c416fad357aed45427bd2f933c0ce8eda56ab1e5ccdbf236
+machine_hash: afa96c1ffb011f341c4940be64c1ff270e07a83088b69a3b13e2839d74ffda8b
 product: google-antigravity
 product_name: Google Antigravity
 record:
@@ -62,6 +62,8 @@ type: change
 # When your sign-in expires during a session, Antigravity now shows an Authentication…
 
 **Google Antigravity** · 2026-10-15 · [[Themes/account-access|Account and Access]] · [Official source](https://antigravity.google/releases?tab=hub&version=2.24.0) · from [[Releases/Google Antigravity/google-antigravity-2026-10-15-rel-hub-2-24-0-5fa4845f|HUB v2.24.0 — Redesigned side panel, /compact, and model choice for automations]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -94,7 +96,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 709cfc79d028c35b5a50dbd07c8485f97fb9b95c839aff17c631ca2a2ed4eb4b
+machine_hash: c1e1e384bef8541fcc4326a366f4617e14a70179c43cbc87d8f8749c23d8a88b
 product: opencode
 product_name: OpenCode
 record:
@@ -58,6 +58,8 @@ type: change
 # Terminal Prevent question tool keybindings when dialog is open
 
 **OpenCode** · 2026-01-13 · [[Themes/developer-workflow|Developer Workflow]] · [Official source](https://opencode.ai/changelog/v1.1.17) · from [[Releases/OpenCode/opencode-2026-01-13-v1-1-17-3ed5b60d|v1.1.17]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -84,7 +86,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
+- Earliest classified record in the tracked set (unreviewed): 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

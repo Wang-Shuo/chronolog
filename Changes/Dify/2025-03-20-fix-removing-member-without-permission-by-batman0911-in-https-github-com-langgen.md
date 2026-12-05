@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 0e9b8e2957f285cdd13d656ec8732ea562b5403ee2c751fdac59aba52e9fa7a3
+machine_hash: 5fc55626ad4e4997d9502aa87f73007b131edb23f6b155786ec78bcd5cc2cb64
 product: dify
 product_name: Dify
 record:
@@ -60,6 +60,8 @@ type: change
 # fix removing member without permission
 
 **Dify** · 2025-03-20 · [[Themes/safety-privacy|Safety and Privacy]] · [Official source](https://github.com/langgenius/dify/releases/tag/1.1.1) · from [[Releases/Dify/dify-2025-03-20-1-1-1-github-207110113-0ce95f32|v1.1.1]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,7 +89,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

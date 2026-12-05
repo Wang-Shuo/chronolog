@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: d47a0bfe8b86902f87bcd011c0391deb1e7b55fb7e681b921ab58c77b17eec8d
+machine_hash: 9f3d40f661cbc4f0c21779fdfb233cea14bb4f4ebb8fa6653e194f4a61cfeb15
 product: elevenlabs
 product_name: ElevenLabs
 record:
@@ -70,6 +70,8 @@ type: change
 # Workspaces
 
 **ElevenLabs** · 2026-07-13 · [[Themes/collaboration|Collaboration]] · Launch · [Official source](https://elevenlabs.io/docs/changelog/2026/7/13) · from [[Releases/ElevenLabs/elevenlabs-2026-07-13-2026-07-13-a5dee32c|ElevenLabs updates — 2026-07-13]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -88,7 +90,6 @@ type: change
 - [[Changes/ElevenLabs/2026-07-13-python-sdk|Python SDK]] · Agent Mode
 - [[Changes/ElevenLabs/2026-07-13-packages|Packages]] · Reliability and Performance
 - [[Changes/ElevenLabs/2026-07-13-elevenagents|ElevenAgents]] · Agent Mode
-- [[Changes/ElevenLabs/2026-07-13-sdk-releases|SDK Releases]] · Apps and Integrations
 - [[Changes/ElevenLabs/2026-07-13-javascript-sdk|JavaScript SDK]] · Agent Mode
 <!-- chronolog:end -->
 
@@ -102,7 +103,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
+- Earliest classified record in the tracked set (unreviewed): 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

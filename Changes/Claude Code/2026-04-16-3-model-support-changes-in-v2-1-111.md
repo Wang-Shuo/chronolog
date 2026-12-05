@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 63653b23dce94da51984a8265da49b9a0fa876ef9140f5609a93563773586418
+machine_hash: d614e613efbc2f96bfe4d4ee5fbbbd499a624dbfddb89eefaafb837bbfd21e0c
 product: claude-code
 product_name: Claude Code
 record:
@@ -48,10 +48,10 @@ record:
   title: 3 Model Support changes in v2.1.111
   type: change
 related_changes:
+- '[[Changes/Raycast/2026-04-15-ai-gpt-5-4-mini-for-free-during-the-raycast-beta|AI
+  : GPT-5.4 Mini for free during the Raycast Beta]]'
 - '[[Changes/Raycast/2026-04-15-ai-we-switched-to-gpt-5-4-mini-as-the-free-model-during-the-raycast-beta|AI
   : We switched to GPT-5.4 Mini as the free model during the Raycast Beta]]'
-- '[[Changes/Superwhisper/2026-04-15-tweaks-to-model-library-filtering-interface|Tweaks
-  to model library filtering interface]]'
 - '[[Changes/Claude/2026-04-16-claude-opus-4-7-launch|Claude Opus 4.7 launch]]'
 source_release: '[[Releases/Claude Code/claude-code-2026-04-16-v2-1-111-github-309911692-a3025e78|claude-code-2026-04-16-v2-1-111-github-309911692-a3025e78]]'
 source_type: github_releases
@@ -64,6 +64,8 @@ type: change
 # 3 Model Support changes in v2.1.111
 
 **Claude Code** · 2026-04-16 · [[Themes/model-support|Model Support]] · Digest · [Official source](https://github.com/anthropics/claude-code/releases/tag/v2.1.111) · from [[Releases/Claude Code/claude-code-2026-04-16-v2-1-111-github-309911692-a3025e78|v2.1.111]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -104,7 +106,7 @@ Source: https://github.com/anthropics/claude-code/releases/tag/v2.1.111
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

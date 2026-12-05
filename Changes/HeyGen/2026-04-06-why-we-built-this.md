@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: launch
-machine_hash: c6c52db4fb2d15281da12cf7177cacb980d9084c455d7e2366f04712b062e7a5
+machine_hash: b2ee8aa432b8bde9e932ef96d018bb0279caae7997563b001f7f22f093eb66a3
 product: heygen
 product_name: HeyGen
 record:
@@ -73,6 +73,8 @@ type: change
 # Why we built this
 
 **HeyGen** · 2026-04-06 · [[Themes/multimodal|Multimodal Input]] · Launch · [Official source](https://heygen.noticeable.news/publications/seedance-2-0-inside-video-agent) · from [[Releases/HeyGen/heygen-2026-04-06-https-heygen-noticeable-news-publications-seedance-2-0-inside-vi-241443d3|Seedance 2.0 inside Video Agent]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -98,7 +100,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

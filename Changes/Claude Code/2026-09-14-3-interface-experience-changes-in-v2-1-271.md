@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 1f742e94001b0ec4baee71b921bf4f031b21ac861f3281ea0c2baf8b94bb6565
+machine_hash: af2c2a6497c6912c6bdf3c5d2bcb9982c62d12d0e352c75ca2b332c146451229
 product: claude-code
 product_name: Claude Code
 record:
@@ -51,12 +51,12 @@ record:
   title: 3 Interface Experience changes in v2.1.271
   type: change
 related_changes:
-- '[[Changes/OpenClaw/2026-09-11-5-interface-experience-changes-in-v2026-9-4|5 Interface
-  Experience changes in v2026.9.4]]'
 - '[[Changes/Raycast/2026-09-11-2-interface-experience-changes-in-raycast-windows-2-3|2
   Interface Experience changes in Raycast windows 2.3]]'
 - '[[Changes/Raycast/2026-09-11-2-interface-experience-changes-in-raycast-macos-2-3|2
   Interface Experience changes in Raycast macos 2.3]]'
+- '[[Changes/Qoder/2026-09-12-creative-achievements-your-profile-now-includes-credits-and-activity-stats-along|Creative
+  achievements: Your profile now includes Credits and activity stats, along…]]'
 source_release: '[[Releases/Claude Code/claude-code-2026-09-14-v2-1-271-github-388664071-570fd44f|claude-code-2026-09-14-v2-1-271-github-388664071-570fd44f]]'
 source_type: github_releases
 theme: interface-experience
@@ -68,6 +68,8 @@ type: change
 # 3 Interface Experience changes in v2.1.271
 
 **Claude Code** · 2026-09-14 · [[Themes/interface-experience|Interface Experience]] · Digest · [Official source](https://github.com/anthropics/claude-code/releases/tag/v2.1.271) · from [[Releases/Claude Code/claude-code-2026-09-14-v2-1-271-github-388664071-570fd44f|v2.1.271]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -102,14 +104,14 @@ Source: https://github.com/anthropics/claude-code/releases/tag/v2.1.271
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Interface Experience
 
-- Earlier: 2026-09-11 · Raycast · [[Changes/Raycast/2026-09-11-2-interface-experience-changes-in-raycast-macos-2-3|2 Interface Experience changes in Raycast macos 2.3]]
+- Earlier: 2026-09-12 · Qoder · [[Changes/Qoder/2026-09-12-creative-achievements-your-profile-now-includes-credits-and-activity-stats-along|Creative achievements: Your profile now includes Credits and activity stats, along…]]
 - Later: 2026-09-14 · Kimi Code · [[Changes/Kimi Code/2026-09-14-delete-sessions-from-the-session-picker-press-ctrl-x-on-a-session-then-y-to-conf|Delete sessions from the session picker: press Ctrl+X on a session, then y to confirm]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

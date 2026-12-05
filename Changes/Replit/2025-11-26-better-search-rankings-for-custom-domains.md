@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: b6883b1e0861b58f5bec966e0a4d9c851529d1955a80ca086530a53653515dbd
+machine_hash: eebef07547f41f449893af09b9ef0af7c3bf988a66199c240606a206e001e5f3
 product: replit
 product_name: Replit
 record:
@@ -63,6 +63,8 @@ type: change
 # Better search rankings for Custom Domains
 
 **Replit** · 2025-11-26 · [[Themes/search-browsing|Search and Browsing]] · [Official source](https://docs.replit.com/updates/2025/11/26/changelog) · from [[Releases/Replit/replit-2025-11-26-2025-11-26-b469983e|Replit updates — 2025-11-26]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -89,7 +91,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-05-28 · Descript · [[Changes/Descript/2020-05-28-added-ability-to-batch-delete-ignore-search-results|Added ability to batch delete/ignore search results]]
+- Earliest classified record in the tracked set (unreviewed): 2020-05-28 · Descript · [[Changes/Descript/2020-05-28-added-ability-to-batch-delete-ignore-search-results|Added ability to batch delete/ignore search results]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

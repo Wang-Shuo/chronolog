@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 963806a977b852ac9fe1e5766f8019fccc52a5101dd344540306a55e2a55b62e
+machine_hash: b974c02c588563c29b8434e333f281379fb7516603d755b8b4c2f8416dfec31d
 product: raycast
 product_name: Raycast
 record:
@@ -58,6 +58,8 @@ type: change
 # Search : Finder aliases are now followed when indexing apps
 
 **Raycast** · 2022-10-12 · [[Themes/apps-integrations|Apps and Integrations]] · [Official source](https://www.raycast.com/changelog/macos-v1/1-41-0) · from [[Releases/Raycast/raycast-2022-10-12-macos-v1-1-41-0-2d94e6ae|Raycast macos-v1 1.41.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -78,13 +80,13 @@ type: change
 ## Nearby in Apps and Integrations
 
 - Earlier: 2022-09-28 · Raycast · [[Changes/Raycast/2022-09-28-2-apps-and-integrations-changes-in-raycast-macos-v1-1-40-0|2 Apps and Integrations changes in Raycast macos-v1 1.40.0]]
-- Later: 2022-10-26 · Raycast · [[Changes/Raycast/2022-10-26-root-search-newly-installed-apps-and-extensions-are-up-ranked-and-get-suggested|Root Search: Newly installed apps and extensions are up-ranked and get suggested]]
+- Later: 2022-10-26 · Raycast · [[Changes/Raycast/2022-10-26-double-tap-hotkeys|Double-Tap Hotkeys]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

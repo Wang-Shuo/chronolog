@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: d7ece3f2236e85c6c7e7d8d61641a381ca2c16f65070eb3d20ca69dd91a19fb9
+machine_hash: 505fef48543dfab2e6436e51decbf247aa566af68b719e339edaa708870195ea
 product: github-copilot-cli
 product_name: GitHub Copilot CLI
 record:
@@ -44,12 +44,11 @@ record:
   title: Add support for Claude Opus 4.7
   type: change
 related_changes:
-- '[[Changes/Claude Code/2026-04-16-3-model-support-changes-in-v2-1-111|3 Model Support
-  changes in v2.1.111]]'
 - '[[Changes/Claude Code/2026-04-16-auto-mode-is-now-available-for-max-subscribers-when-using-opus-4-7|Auto
   mode is now available for Max subscribers when using Opus 4.7]]'
 - '[[Changes/Cline/2026-04-16-add-claude-opus-4-7-model-support|Add Claude Opus 4.7
   model support]]'
+- '[[Changes/Descript/2026-04-16-underlord-https-help-descript-com-hc-en-us-articles-36803785502221-underlord-bet|Underlord…]]'
 source_release: '[[Releases/GitHub Copilot CLI/github-copilot-cli-2026-04-16-v1-0-29-github-309903924-21482293|github-copilot-cli-2026-04-16-v1-0-29-github-309903924-21482293]]'
 source_type: github_releases
 theme: model-support
@@ -61,6 +60,8 @@ type: change
 # Add support for Claude Opus 4.7
 
 **GitHub Copilot CLI** · 2026-04-16 · [[Themes/model-support|Model Support]] · [Official source](https://github.com/github/copilot-cli/releases/tag/v1.0.29) · from [[Releases/GitHub Copilot CLI/github-copilot-cli-2026-04-16-v1-0-29-github-309903924-21482293|1.0.29]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -81,14 +82,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Model Support
 
-- Earlier: 2026-04-16 · Cline · [[Changes/Cline/2026-04-16-add-claude-opus-4-7-model-support|Add Claude Opus 4.7 model support]]
+- Earlier: 2026-04-16 · Descript · [[Changes/Descript/2026-04-16-underlord-https-help-descript-com-hc-en-us-articles-36803785502221-underlord-bet|Underlord…]]
 - Later: 2026-04-16 · Notion · [[Changes/Notion/2026-04-16-claude-opus-4-7-anthropic-s-latest-model-is-now-in-notion-it-uses-fewer-tokens-m|Opus 4.7, now in Notion]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

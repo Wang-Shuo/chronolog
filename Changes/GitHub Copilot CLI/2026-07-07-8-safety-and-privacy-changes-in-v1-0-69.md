@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 8dcd1e38cfea3320e73ec513f0fa10ea599fe8bca5fe9ff2609902163f57d163
+machine_hash: aaac587f251a4545f7a9aebd56e73d4a331af1bfda1f191ae72e690c5138932a
 product: github-copilot-cli
 product_name: GitHub Copilot CLI
 record:
@@ -76,6 +76,8 @@ type: change
 # 8 Safety and Privacy changes in v1.0.69
 
 **GitHub Copilot CLI** · 2026-07-07 · [[Themes/safety-privacy|Safety and Privacy]] · Digest · [Official source](https://github.com/github/copilot-cli/releases/tag/v1.0.69) · from [[Releases/GitHub Copilot CLI/github-copilot-cli-2026-07-07-v1-0-69-github-350582031-19558357|1.0.69]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -128,7 +130,7 @@ Source: https://github.com/github/copilot-cli/releases/tag/v1.0.69
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

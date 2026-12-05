@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: f605001cb427ad34d0cdafe7e2cb0fd847ce511dc656f5165556bbfd55f7713e
+machine_hash: c5a2842b3f8369327e8a9b48538f619ad700e58ef21f88dedf5ecf58293222b6
 product: opencode
 product_name: OpenCode
 record:
@@ -72,6 +72,8 @@ type: change
 # New Default Model Picker
 
 **OpenCode** · 2026-10-29 · [[Themes/model-support|Model Support]] · Launch · [Official source](https://opencode.ai/changelog/v2.2.1) · from [[Releases/OpenCode/opencode-2026-10-29-v2-2-1-8378da57|v2.2.1]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -96,7 +98,7 @@ type: change
 - [[Changes/OpenCode/2026-10-29-core-improve-snapshot-performance-by-coalescing-captures-and-avoiding-repeated-i|Core Improve snapshot performance by coalescing captures and avoiding repeated…]] · Reliability and Performance
 - [[Changes/OpenCode/2026-10-29-inspect-background-shells|Inspect Background Shells]] · Interface Experience
 - [[Changes/OpenCode/2026-10-29-5-apps-and-integrations-changes-in-v2-2-1|5 Apps and Integrations changes in v2.2.1]] · Apps and Integrations
-- [[Changes/OpenCode/2026-10-29-keep-working-toward-a-goal|Keep Working Toward a Goal]] · Mobile and Desktop
+- [[Changes/OpenCode/2026-10-29-keep-working-toward-a-goal|Keep Working Toward a Goal]] · Agent Mode
 - [[Changes/OpenCode/2026-10-29-core-offer-gpt-image-2-after-codex-sign-in-and-add-minimax-and-meta-muse-image-g|Core Offer GPT Image 2 after Codex sign-in and add MiniMax and Meta Muse image…]] · Image Generation
 - [[Changes/OpenCode/2026-10-29-opencode-ai-provider-removals-and-renames|opencode/ai provider removals and renames]] · Mobile and Desktop
 - [[Changes/OpenCode/2026-10-29-core-add-responses-api-support-for-openrouter-digitalocean-and-venice-including|Core Add Responses API support for OpenRouter, DigitalOcean, and Venice, including…]] · Other changes
@@ -112,7 +114,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

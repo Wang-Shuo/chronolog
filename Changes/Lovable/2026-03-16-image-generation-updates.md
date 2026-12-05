@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: launch
-machine_hash: 132156235169ef6914350e856f60e142288fcdc52b9936d319f6b68f5b4c8f7f
+machine_hash: 2c7c603043bda4cc4ae2c2720b5a7175173cf12913d7db03b180c474db92a63f
 product: lovable
 product_name: Lovable
 record:
@@ -67,6 +67,8 @@ type: change
 # Image generation updates
 
 **Lovable** · 2026-03-16 · [[Themes/image-generation|Image Generation]] · Launch · [Official source](https://docs.lovable.dev/changelog) · from [[Releases/Lovable/lovable-2026-03-16-2026-03-16-c52d3abb|Lovable updates — 2026-03-16]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -102,7 +104,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-06-26 · Descript · [[Changes/Descript/2023-06-26-text-to-image-generation|Text-to-image generation]]
+- Earliest classified record in the tracked set (unreviewed): 2023-06-26 · Descript · [[Changes/Descript/2023-06-26-text-to-image-generation|Text-to-image generation]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

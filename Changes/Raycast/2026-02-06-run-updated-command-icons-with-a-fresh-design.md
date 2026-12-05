@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: f09bb8eb2ff5bfc94486345c31ed65b6f95a1adf7a299b2ac1a548ed869b923d
+machine_hash: 12e81f206e2ebc64cc5954d74bee664b6bac811b8b1aaaa1e0f0089c0fbed732
 product: raycast
 product_name: Raycast
 record:
@@ -59,6 +59,8 @@ type: change
 # Run : Updated command icons with a fresh design
 
 **Raycast** · 2026-02-06 · [[Themes/developer-workflow|Developer Workflow]] · [Official source](https://www.raycast.com/changelog/windows/0-44) · from [[Releases/Raycast/raycast-2026-02-06-windows-0-44-aeeec19a|Raycast windows 0.44]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -85,7 +87,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
+- Earliest classified record in the tracked set (unreviewed): 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

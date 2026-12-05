@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 9fb211f69a207d3548d9d01b0100947173bc513706b3edd7b87d612d8f6f7e07
+machine_hash: d3b7cb0b558c6d3bc9ee34cc8c2e23b5fe6d64e5c399627be06082fa0d3ba44e
 product: opencode
 product_name: OpenCode
 record:
@@ -58,6 +58,8 @@ type: change
 # Desktop Keep file search results visible while the next search is loading
 
 **OpenCode** · 2026-08-21 · [[Themes/search-browsing|Search and Browsing]] · [Official source](https://opencode.ai/changelog/v1.18.21) · from [[Releases/OpenCode/opencode-2026-08-21-v1-18-21-8d952695|v1.18.21]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -84,7 +86,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-05-28 · Descript · [[Changes/Descript/2020-05-28-added-ability-to-batch-delete-ignore-search-results|Added ability to batch delete/ignore search results]]
+- Earliest classified record in the tracked set (unreviewed): 2020-05-28 · Descript · [[Changes/Descript/2020-05-28-added-ability-to-batch-delete-ignore-search-results|Added ability to batch delete/ignore search results]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

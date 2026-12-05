@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 3a36fb8b328410aa717b73f3cc2f506b71626e21cbb3c22566645b4ed19bd343
+machine_hash: eafd7c986b87fe37188538c35937bc59fa96e82715c89ca6c5891bc8e14f1d06
 product: raycast
 product_name: Raycast
 record:
@@ -64,6 +64,8 @@ type: change
 # ⚠️ Important: We changed permission scopes required to use GitHub so you will…
 
 **Raycast** · 2020-10-16 · [[Themes/safety-privacy|Safety and Privacy]] · [Official source](https://www.raycast.com/changelog/macos-v1/0-31-0) · from [[Releases/Raycast/raycast-2020-10-16-macos-v1-0-31-0-ca7eddc3|Raycast macos-v1 0.31.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -75,11 +77,11 @@ type: change
 <!-- chronolog:begin region="context" -->
 ## Also in this release
 
-- [[Changes/Raycast/2020-10-16-command-w-now-also-pops-to-the-root-search-in-addition-to-closing-the-raycast-wi|Command W now also pops to the root search in addition to closing the Raycast window]] · Developer Workflow
-- [[Changes/Raycast/2020-10-16-favorites|Favorites]] · Apps and Integrations
+- [[Changes/Raycast/2020-10-16-command-w-now-also-pops-to-the-root-search-in-addition-to-closing-the-raycast-wi|Command W now also pops to the root search in addition to closing the Raycast window]] · Interface Experience
+- [[Changes/Raycast/2020-10-16-favorites|Favorites]] · Interface Experience
 - [[Changes/Raycast/2020-10-16-jira-projects-and-filters-are-now-searchable-and-not-limited-to-a-fixed-number-o|Jira : Projects and filters are now searchable and not limited to a fixed number…]] · Apps and Integrations
-- [[Changes/Raycast/2020-10-16-improved-performance-of-the-root-search|Improved performance of the root search]] · Reliability and Performance
-- [[Changes/Raycast/2020-10-16-dashboards|Dashboards]] · Automation and Scheduling
+- [[Changes/Raycast/2020-10-16-improved-performance-of-the-root-search|Improved performance of the root search]] · Interface Experience
+- [[Changes/Raycast/2020-10-16-dashboards|Dashboards]] · Interface Experience
 - [[Changes/Raycast/2020-10-16-2-other-changes-in-raycast-macos-v1-0-31-0|2 other changes in Raycast macos-v1 0.31.0]] · Other changes
 <!-- chronolog:end -->
 
@@ -93,7 +95,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

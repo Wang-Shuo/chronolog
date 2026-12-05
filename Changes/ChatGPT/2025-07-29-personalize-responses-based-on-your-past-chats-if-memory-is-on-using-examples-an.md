@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: c135d25e96ebee54a80f46788aa99a40f0be4e256fc7072ba4edd8d98f96113f
+machine_hash: befd384a0abff2f9d5d1bc2e9dbcd5006a1f9205fc618cd1655aad8a9ff3d7b2
 product: chatgpt
 product_name: ChatGPT
 record:
@@ -58,6 +58,8 @@ type: change
 # Personalize responses based on your past chats if memory is on, using examples…
 
 **ChatGPT** · 2025-07-29 · [[Themes/memory|Memory and Personalization]] · [Official source](https://help.openai.com/en/articles/6825453-chatgpt-release-notes#study-mode) · from [[Releases/ChatGPT/chatgpt-2025-07-29-study-mode-ffbfbea6|Study Mode]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -82,7 +84,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-20 · ChatGPT · [[Changes/ChatGPT/2023-07-20-we-re-starting-to-roll-out-custom-instructions-giving-you-more-control-over-chat-37833c|Custom instructions are rolling out in beta]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-20 · ChatGPT · [[Changes/ChatGPT/2023-07-20-we-re-starting-to-roll-out-custom-instructions-giving-you-more-control-over-chat-37833c|Custom instructions are rolling out in beta]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

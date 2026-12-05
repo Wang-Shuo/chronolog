@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: expansion
-machine_hash: ca6bc7bc8fc5d6ba2d36693a3413512ab91c31ef5aa339bc0d9a66124a0c9caf
+machine_hash: 221ff64dae6ce69b0e5326cb71a57ba4bd6af0823acf36ae5ac210b6005d9e4e
 product: chatgpt
 product_name: ChatGPT
 record:
@@ -43,11 +43,11 @@ record:
   title: Rolling out ads in the UK
   type: change
 related_changes:
+- '[[Changes/Cursor/2026-06-03-admins-can-move-users-between-teams-through-the-dashboard-api-or-csv|Admins
+  can move users between teams through the dashboard, API, or CSV]]'
 - '[[Changes/Cursor/2026-06-03-an-organization-is-the-top-level-container-for-your-company-s-identity-administr|Organizations]]'
 - '[[Changes/Devin/2026-06-03-devin-review-enrolled-users-spend-limits-and-ghes-gitlab-support|Devin
   Review: Enrolled Users, Spend Limits, and GHES/GitLab Support]]'
-- '[[Changes/Devin/2026-06-03-sso-scim-jit-provisioning-and-enterprise-redirect|SSO/SCIM:
-  JIT Provisioning and Enterprise Redirect]]'
 source_release: '[[Releases/ChatGPT/chatgpt-2026-06-04-rolling-out-ads-in-the-uk-6015e870|chatgpt-2026-06-04-rolling-out-ads-in-the-uk-6015e870]]'
 source_type: chatgpt_changelog
 theme: enterprise-admin
@@ -59,6 +59,8 @@ type: change
 # Rolling out ads in the UK
 
 **ChatGPT** · 2026-06-04 · [[Themes/enterprise-admin|Enterprise and Administration]] · Expansion · [Official source](https://help.openai.com/en/articles/6825453-chatgpt-release-notes#rolling-out-ads-in-the-uk) · from [[Releases/ChatGPT/chatgpt-2026-06-04-rolling-out-ads-in-the-uk-6015e870|Rolling out ads in the UK]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -74,14 +76,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Enterprise and Administration
 
-- Earlier: 2026-06-03 · Devin · [[Changes/Devin/2026-06-03-sso-scim-jit-provisioning-and-enterprise-redirect|SSO/SCIM: JIT Provisioning and Enterprise Redirect]]
+- Earlier: 2026-06-03 · Devin · [[Changes/Devin/2026-06-03-devin-review-enrolled-users-spend-limits-and-ghes-gitlab-support|Devin Review: Enrolled Users, Spend Limits, and GHES/GitLab Support]]
 - Later: 2026-06-04 · Claude Code · [[Changes/Claude Code/2026-06-04-added-requiredminimumversion-and-requiredmaximumversion-managed-settings-claude|Added requiredMinimumVersion and requiredMaximumVersion managed settings]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
+- Earliest classified record in the tracked set (unreviewed): 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

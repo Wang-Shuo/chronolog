@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: a3e302bbe5927ca39500709d6c521f365a3c35d7e3ee5ca41e7ac0c8da548bc0
+machine_hash: a3c43a2913df910fb2a68e2f4bfe22952f6e074813b4c3ab3f9b74883306a7be
 product: devin
 product_name: Devin
 record:
@@ -73,6 +73,8 @@ type: change
 # GitHub Issue Assignment Triggers and @Devin-prefix Filter
 
 **Devin** · 2026-10-23 · [[Themes/automation-scheduling|Automation and Scheduling]] · Launch · [Official source](https://docs.devin.ai/release-notes/2026) · from [[Releases/Devin/devin-2026-10-23-2026-10-23-22527b8b|Devin updates — 2026-10-23]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -109,7 +111,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-change-gain-with-volume-automation|Change gain, with volume automation]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-change-gain-with-volume-automation|Change gain, with volume automation]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

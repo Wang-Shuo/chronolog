@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: f91fa55131b128e0bc27f629f667e00cef5500cb589bc0744a8b6527b98fb751
+machine_hash: 84704cb87ca14b53b9d3cf3d609e7f78303c2dcdacaf31699b863d14f1e0aae3
 product: dify
 product_name: Dify
 record:
@@ -60,6 +60,8 @@ type: change
 # test: add unit tests for DatasetConfig component with comprehensive coverage…
 
 **Dify** · 2025-12-25 · [[Themes/context-window|Context Window]] · [Official source](https://github.com/langgenius/dify/releases/tag/1.11.2) · from [[Releases/Dify/dify-2025-12-25-1-11-2-github-272776889-1d40e2fa|v1.11.2]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -97,7 +99,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

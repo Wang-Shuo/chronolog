@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 726dbd06408ec2c0ac713e7f79cad3bf34460c1d5354605ae30e24022adc09fd
+machine_hash: 15bb6379ea6bfe4f4d92e597d91ca590152c6082812959eaeb334b8abef6977e
 product: gemini-cli
 product_name: Gemini CLI
 record:
@@ -57,6 +57,8 @@ type: change
 # enable codebase investigator by default for preview
 
 **Gemini CLI** · 2025-11-07 · [[Themes/editor-experience|Editor Experience]] · [Official source](https://github.com/google-gemini/gemini-cli/releases/tag/v0.13.0) · from [[Releases/Gemini CLI/gemini-cli-2025-11-07-v0-13-0-github-260462305-15cfa0b7|Release v0.13.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -94,7 +96,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

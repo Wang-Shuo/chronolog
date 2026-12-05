@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 758c75f9f448bf638536de19bc46727efe5b741df40d2ac04b9c20f51b854aef
+machine_hash: 191e79b916d1096114d41bc3632882017ebc2e694a0f8ff215ae7ee32e96de94
 product: cline
 product_name: Cline
 record:
@@ -72,6 +72,8 @@ type: change
 # Add Claude Opus 5 across the Anthropic, Claude Code, Bedrock, Vertex, Cline…
 
 **Cline** · 2026-07-24 · [[Themes/context-window|Context Window]] · [Official source](https://github.com/cline/cline/releases/tag/v4.0.11) · from [[Releases/Cline/cline-2026-07-24-v4-0-11-github-359492045-6636f242|v4.0.11]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -98,7 +100,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

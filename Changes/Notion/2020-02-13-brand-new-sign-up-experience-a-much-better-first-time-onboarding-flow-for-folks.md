@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: c5b0a7bf410fa989fdac7c9fca9365c52f2e2cc7d471b73b4b3541fdd2cb6dae
+machine_hash: bf3cc7276fc89dc3652ad963154d581047b1dbd0658144a6939966be1aa78393
 product: notion
 product_name: Notion
 record:
@@ -70,6 +70,8 @@ type: change
 # Brand new sign-up experience 📋 A much better first-time onboarding flow for folks…
 
 **Notion** · 2020-02-13 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://www.notion.com/releases/2020-02-13) · from [[Releases/Notion/notion-2020-02-13-https-www-notion-com-releases-2020-02-13-8e2f2161|February 13, 2020]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -94,7 +96,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

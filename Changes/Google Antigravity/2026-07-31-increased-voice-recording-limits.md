@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 9ab24ded6fce9885fe86485e6c26eddbbadb03b7b2ee2e2fa99dfdf6bc908515
+machine_hash: 88e29aeb612b9689d1ed6873125299327b3df199ec781e06616f843c32fbec38
 product: google-antigravity
 product_name: Google Antigravity
 record:
@@ -58,6 +58,8 @@ type: change
 # Increased voice recording limits
 
 **Google Antigravity** · 2026-07-31 · [[Themes/voice|Voice and Audio]] · [Official source](https://antigravity.google/releases?tab=hub&version=2.5.0) · from [[Releases/Google Antigravity/google-antigravity-2026-07-31-rel-hub-2-5-0-d3956b02|HUB v2.5.0 — Enterprise sign-in: Gemini Enterprise accounts and Workforce Identity Federation]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,13 +88,13 @@ type: change
 ## Nearby in Voice and Audio
 
 - Earlier: 2026-07-30 · Runway · [[Changes/Runway/2026-07-30-elevenlabs-v3-is-now-available-on-runway-dev-generate-expressive-text-to-speech|Eleven v3]]
-- Later: 2026-08-03 · ElevenLabs · [[Changes/ElevenLabs/2026-08-03-speech-to-text|Speech to Text]]
+- Later: 2026-08-03 · ElevenLabs · [[Changes/ElevenLabs/2026-08-03-mcp-server|MCP Server]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

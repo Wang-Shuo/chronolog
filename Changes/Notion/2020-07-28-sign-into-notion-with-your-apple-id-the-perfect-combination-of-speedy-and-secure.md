@@ -19,7 +19,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 1313c60152212a8fb4966bcca445eda7bdc11a9225469ceebb6b7124dc3f346f
+machine_hash: 5c6f9b2451f065b10fe492ffba3bae305efe6c6d5250fd88195a356be91a0b94
 product: notion
 product_name: Notion
 record:
@@ -65,6 +65,8 @@ type: change
 # Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure
 
 **Notion** · 2020-07-28 · [[Themes/account-access|Account and Access]] · [Official source](https://www.notion.com/releases/2020-07-28) · from [[Releases/Notion/notion-2020-07-28-https-www-notion-com-releases-2020-07-28-3450c910|Sign in with Apple 🍎]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -90,7 +92,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry among the 45 tracked products.
+- Earliest classified record among the 45 tracked products (unreviewed; not a capability launch date).
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

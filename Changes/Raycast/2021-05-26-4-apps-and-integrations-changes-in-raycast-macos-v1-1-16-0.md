@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 43f41e9e53e0932d68b86d5e154d8fedb58ee46a3122dda96394364c3576ba50
+machine_hash: f07631e30de6f7cab1c5311948ddfad8adf216c440a59b59821f76218d418b1c
 product: raycast
 product_name: Raycast
 record:
@@ -50,8 +50,8 @@ record:
   title: 4 Apps and Integrations changes in Raycast macos-v1 1.16.0
   type: change
 related_changes:
-- '[[Changes/Raycast/2021-04-28-root-search-added-ability-to-hide-individual-applications-in-preferences-extensi|Root
-  Search : Added ability to hide individual applications in Preferences…]]'
+- '[[Changes/Raycast/2021-04-13-2-apps-and-integrations-changes-in-raycast-macos-v1-1-12-0|2
+  Apps and Integrations changes in Raycast macos-v1 1.12.0]]'
 - '[[Changes/Notion/2021-05-13-zapier-integration|Zapier integration]]'
 - '[[Changes/Notion/2021-05-13-typeform-integration|Typeform integration]]'
 source_release: '[[Releases/Raycast/raycast-2021-05-26-macos-v1-1-16-0-a1ad7d69|raycast-2021-05-26-macos-v1-1-16-0-a1ad7d69]]'
@@ -65,6 +65,8 @@ type: change
 # 4 Apps and Integrations changes in Raycast macos-v1 1.16.0
 
 **Raycast** · 2021-05-26 · [[Themes/apps-integrations|Apps and Integrations]] · Digest · [Official source](https://www.raycast.com/changelog/macos-v1/1-16-0) · from [[Releases/Raycast/raycast-2021-05-26-macos-v1-1-16-0-a1ad7d69|Raycast macos-v1 1.16.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -99,7 +101,7 @@ Source: https://www.raycast.com/changelog/macos-v1/1-16-0
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

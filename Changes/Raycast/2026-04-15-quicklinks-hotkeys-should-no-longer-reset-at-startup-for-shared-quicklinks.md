@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 5e48e96763a8ab0b058415836b17552d2f1f905af6180a75c3143cbdc0baf09d
+machine_hash: 3f06fc645bab70a81de22c2599ec05daf83dc0336755266e88512cdf9537c719
 product: raycast
 product_name: Raycast
 record:
@@ -60,6 +60,8 @@ type: change
 # Quicklinks: Hotkeys should no longer reset at startup for shared Quicklinks
 
 **Raycast** · 2026-04-15 · [[Themes/collaboration|Collaboration]] · [Official source](https://www.raycast.com/changelog/macos/0-54) · from [[Releases/Raycast/raycast-2026-04-15-macos-0-54-68b8d5f4|Raycast macos 0.54]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,7 +88,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
+- Earliest classified record in the tracked set (unreviewed): 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

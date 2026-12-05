@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 161f85ccc9c60e351d2623f8fc9904e6b433b679e2beb8194b3be0b5ae18b614
+machine_hash: c00b65a60fa15873b0adb0a34164eb9bb6bee10b3769841ff5383de738da4d46
 product: heygen
 product_name: HeyGen
 record:
@@ -57,6 +57,12 @@ record:
     - tab
     score: 50
     theme: editor-experience
+  theme_review:
+    rationale: The archived excerpt supports this product/theme scope.
+    reviewed_on: '2026-11-10'
+    reviewer: Codex · archived-evidence semantic review
+    source_sha256: d51fcaa906a7643eb065767af903b19446a4f2d2da57eeeb3ba8abea4c0061ad
+    theme: voice
   title: Voice Tab relocation
   type: change
 related_changes:
@@ -75,6 +81,8 @@ type: change
 # Voice Tab relocation
 
 **HeyGen** · 2025-11-30 · [[Themes/voice|Voice and Audio]] · Launch · [Official source](https://heygen.noticeable.news/publications/whats-leaving) · from [[Releases/HeyGen/heygen-2025-11-30-https-heygen-noticeable-news-publications-whats-leaving-7f5aa837|What's leaving]]
+
+Theme classification reviewed: 2026-11-10 · Codex · archived-evidence semantic review. This is not a capability launch-date review.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -105,7 +113,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

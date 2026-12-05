@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 4aad84bc9950b4624235501302b99edff73b93ac9635584cc990c1551f8b4a7c
+machine_hash: 1dff5f76b58a75327b85b757630e86d25e0f0771dce66525fc9a8f42f6d44596
 product: raycast
 product_name: Raycast
 record:
@@ -70,6 +70,8 @@ type: change
 # New AI Chat
 
 **Raycast** · 2024-03-07 · [[Themes/mobile-desktop|Mobile and Desktop]] · Launch · [Official source](https://www.raycast.com/changelog/macos-v1/1-69-0) · from [[Releases/Raycast/raycast-2024-03-07-macos-v1-1-69-0-1d13a5dc|Raycast macos-v1 1.69.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -100,7 +102,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: ccad68b68150e8523acade5500b35276ffea85226d9610e7a5910fa44e71a574
+machine_hash: cc467ca0e58d1cf10d0d8b1f988dd435a6ecb5d5bd1c9828d55c85fc2a8f0622
 product: notion
 product_name: Notion
 record:
@@ -82,6 +82,8 @@ type: change
 # New API integrations with IFTTT, atSpoke & more
 
 **Notion** · 2021-06-29 · [[Themes/apps-integrations|Apps and Integrations]] · Launch · [Official source](https://www.notion.com/releases/2021-06-29) · from [[Releases/Notion/notion-2021-06-29-https-www-notion-com-releases-2021-06-29-e080ed59|Notion 2.11, now with Synced Blocks 🔄]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -117,7 +119,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

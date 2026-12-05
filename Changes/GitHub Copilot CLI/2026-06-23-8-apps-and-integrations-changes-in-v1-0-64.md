@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 899ae58b8289e2c7217dda50ad39cdef147c780f034fc6378730348014de4283
+machine_hash: f46aed7fbc88a681b1c7b98be626bdb5e9a1207fc7b942abd170c0b07693812d
 product: github-copilot-cli
 product_name: GitHub Copilot CLI
 record:
@@ -72,6 +72,8 @@ type: change
 # 8 Apps and Integrations changes in v1.0.64
 
 **GitHub Copilot CLI** · 2026-06-23 · [[Themes/apps-integrations|Apps and Integrations]] · Digest · [Official source](https://github.com/github/copilot-cli/releases/tag/v1.0.64) · from [[Releases/GitHub Copilot CLI/github-copilot-cli-2026-06-23-v1-0-64-github-343650012-6d4aa4bd|1.0.64]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -122,13 +124,13 @@ Source: https://github.com/github/copilot-cli/releases/tag/v1.0.64
 ## Nearby in Apps and Integrations
 
 - Earlier: 2026-06-23 · Claude Code · [[Changes/Claude Code/2026-06-23-2-apps-and-integrations-changes-in-v2-1-187|2 Apps and Integrations changes in v2.1.187]]
-- Later: 2026-06-23 · Lovable · [[Changes/Lovable/2026-06-23-set-up-okta-sso-and-scim-from-the-okta-app-catalog|Set up Okta SSO and SCIM from the Okta app catalog]]
+- Later: 2026-06-24 · Claude Code · [[Changes/Claude Code/2026-06-24-2-apps-and-integrations-changes-in-v2-1-191|2 Apps and Integrations changes in v2.1.191]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

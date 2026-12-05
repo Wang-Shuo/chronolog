@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 75ae3008526bf19990209608cdcb063086044a08549c6c85729bd129103da489
+machine_hash: ee1cf58957629723b31f2906226a8e47e5ffaa1418d640ea56368b3992b42392
 product: superwhisper
 product_name: Superwhisper
 record:
@@ -70,6 +70,8 @@ type: change
 # Keyboard x Local Model speed improvements
 
 **Superwhisper** · 2026-09-09 · [[Themes/reliability-performance|Reliability and Performance]] · [Official source](https://superwhisper.com/changelog?platform=ios) · from [[Releases/Superwhisper/superwhisper-2026-09-09-ios-2-23-b27cbf52|Superwhisper iOS 2.23]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -92,7 +94,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -1,23 +1,13 @@
 ---
 card_id: openhands-2026-10-27-8e1484
 date: '2026-10-27'
-description: 'OpenHands · 2026-10-27 · Model Support: refactor(settings): use existing
+description: 'OpenHands · 2026-10-27 · Other changes: refactor(settings): use existing
   model-profile theme aliases by @enyst in…'
-diffusion:
-  first_in_tracked: '[[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We
-    made more improvements to the ChatGPT model!]]'
-  inference: No adoption, equivalence, or causation claim.
-  lag_days: 1387
-  relation: same-theme-chronology
-  role: later-observed
-  scope: tracked-products-only
-  theme: model-support
-  tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: e0f48857967b1d536466db870572d34434f9b91066094007ef46aa3745bb5966
+machine_hash: 4559158da4bead3511e8b562511850c8516126bbaa5ae89919d64f58134cc748
 product: openhands
 product_name: OpenHands
 record:
@@ -40,19 +30,20 @@ record:
   slug: refactor-settings-use-existing-model-profile-theme-aliases-by-enyst-in-https-git
   source_release: openhands-2026-10-27-v1-34-0-github-425575573-3f638892
   source_type: github_releases
-  theme: model-support
+  theme: uncategorized
+  theme_resolution: evidence-bound-semantic-review-v1
+  theme_review:
+    rationale: A refactor of model-profile theme aliases does not establish a model
+      capability.
+    reviewed_on: '2026-11-10'
+    reviewer: Codex · archived-evidence semantic review
+    source_sha256: 27d133606f1f95ad7a6656e9775519bfbf5cf48a11d2643da647249655fef5ba
+    theme: uncategorized
   title: 'refactor(settings): use existing model-profile theme aliases'
   type: change
-related_changes:
-- '[[Changes/OpenClaw/2026-10-27-6-model-support-changes-in-v2026-10-8|6 Model Support
-  changes in v2026.10.8]]'
-- '[[Changes/OpenCode/2026-10-27-13-model-support-changes-in-v2-2-0|13 Model Support
-  changes in v2.2.0]]'
-- '[[Changes/OpenCode/2026-10-27-add-configurable-prompt-cache-ttls-per-provider-model|Add
-  configurable prompt cache TTLs per provider/model]]'
 source_release: '[[Releases/OpenHands/openhands-2026-10-27-v1-34-0-github-425575573-3f638892|openhands-2026-10-27-v1-34-0-github-425575573-3f638892]]'
 source_type: github_releases
-theme: model-support
+theme: uncategorized
 title: 'refactor(settings): use existing model-profile theme aliases'
 type: change
 ---
@@ -60,7 +51,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # refactor(settings): use existing model-profile theme aliases
 
-**OpenHands** · 2026-10-27 · [[Themes/model-support|Model Support]] · [Official source](https://github.com/OpenHands/OpenHands/releases/tag/v1.34.0) · from [[Releases/OpenHands/openhands-2026-10-27-v1-34-0-github-425575573-3f638892|v1.34.0]]
+**OpenHands** · 2026-10-27 · Other changes · [Official source](https://github.com/OpenHands/OpenHands/releases/tag/v1.34.0) · from [[Releases/OpenHands/openhands-2026-10-27-v1-34-0-github-425575573-3f638892|v1.34.0]]
+
+Theme classification reviewed: 2026-11-10 · Codex · archived-evidence semantic review. This is not a capability launch-date review.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -85,16 +78,11 @@ type: change
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Model Support
 
-- Earlier: 2026-10-27 · OpenCode · [[Changes/OpenCode/2026-10-27-add-configurable-prompt-cache-ttls-per-provider-model|Add configurable prompt cache TTLs per provider/model]]
-- Later: 2026-10-28 · Kimi Code · [[Changes/Kimi Code/2026-10-28-add-provider-refresh-providerid-to-re-fetch-provider-model-lists-at-runtime|Add /provider refresh providerId to re-fetch provider model lists at runtime]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
-## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

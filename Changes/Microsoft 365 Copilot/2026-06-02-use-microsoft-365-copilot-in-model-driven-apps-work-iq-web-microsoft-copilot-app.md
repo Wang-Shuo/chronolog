@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 0985ad823bca7c7eb7c21b0a31e24a871d8f81785b3a3174caaff26e410f0958
+machine_hash: b0d5c4157d853c6422ba51a0d34216a45cfc58d03d58531083edb5a2ed9bfc89
 product: microsoft-365-copilot
 product_name: Microsoft 365 Copilot
 record:
@@ -64,6 +64,8 @@ type: change
 # Use Microsoft 365 Copilot in model‑driven apps (Work IQ) [Web] (Microsoft Copilot app)
 
 **Microsoft 365 Copilot** · 2026-06-02 · [[Themes/model-support|Model Support]] · Launch · [Official source](https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes#june-2-2026) · from [[Releases/Microsoft 365 Copilot/microsoft-365-copilot-2026-06-02-2026-06-02-2d78061d|Microsoft 365 Copilot updates — 2026-06-02]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -94,7 +96,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

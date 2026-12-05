@@ -19,7 +19,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 6a6d7d5d05a0dece95e72e3b1d95c7ad9caa4dfeece921f9ff575835ff3cd7cb
+machine_hash: 7c8172e81732b87d924ede5496a71607ae04e64ce76ba30df0c733a64fdd64a9
 product: descript
 product_name: Descript
 record:
@@ -74,6 +74,8 @@ type: change
 # Signing in with the Wrong Email
 
 **Descript** · 2024-03-04 · [[Themes/account-access|Account and Access]] · Launch · [Official source](https://feedback.descript.com/changelog/release-version-84) · from [[Releases/Descript/descript-2024-03-04-65e60ab1e3ea7de031601850-e6977776|Release Version 84]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -100,7 +102,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

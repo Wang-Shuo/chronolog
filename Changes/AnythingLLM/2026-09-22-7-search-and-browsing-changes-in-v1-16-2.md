@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 584766f56432a9bd4902f68b5ed51ff2dcf1efbc469a94455385e00fb52b5051
+machine_hash: a2fe74895a97cfc9c32fb88d25c4530253017cbd2db5f7e176b7de68f69eb649
 product: anythingllm
 product_name: AnythingLLM
 record:
@@ -70,6 +70,8 @@ type: change
 # 7 Search and Browsing changes in v1.16.2
 
 **AnythingLLM** · 2026-09-22 · [[Themes/search-browsing|Search and Browsing]] · Digest · [Official source](https://github.com/Mintplex-Labs/anything-llm/releases/tag/v1.16.2) · from [[Releases/AnythingLLM/anythingllm-2026-09-22-v1-16-2-github-394031720-1ad70e48|AnythingLLM v1.16.2]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -116,7 +118,7 @@ Source: https://github.com/Mintplex-Labs/anything-llm/releases/tag/v1.16.2
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-05-28 · Descript · [[Changes/Descript/2020-05-28-added-ability-to-batch-delete-ignore-search-results|Added ability to batch delete/ignore search results]]
+- Earliest classified record in the tracked set (unreviewed): 2020-05-28 · Descript · [[Changes/Descript/2020-05-28-added-ability-to-batch-delete-ignore-search-results|Added ability to batch delete/ignore search results]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

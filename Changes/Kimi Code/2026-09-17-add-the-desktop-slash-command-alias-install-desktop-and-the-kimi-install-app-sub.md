@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 1bb7cf50e807f5afbf284e5ec80f31cef604db2e308c3b273231439d04981345
+machine_hash: fd3331d9408cea546532e0ea843854c7456f4fc8d4a120383c831f75ce5dd4e5
 product: kimi-code
 product_name: Kimi Code
 record:
@@ -59,6 +59,8 @@ type: change
 # Add the `/desktop` slash command (alias `/install-desktop`)…
 
 **Kimi Code** · 2026-09-17 · [[Themes/mobile-desktop|Mobile and Desktop]] · [Official source](https://github.com/MoonshotAI/kimi-code/blob/main/docs/en/release-notes/changelog.md) · from [[Releases/Kimi Code/kimi-code-2026-09-17-2-0-0-5bc9f005|Kimi Code 2.0.0 (2026-09-17)]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -84,7 +86,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

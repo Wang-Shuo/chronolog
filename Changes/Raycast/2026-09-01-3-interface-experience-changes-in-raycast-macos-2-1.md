@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 5f36262e95f8fc85e85a961dcc39ed44f565855964e7e7d812ccc7e92ab29db4
+machine_hash: d339ee6f24214acdba97e0c2777e3cd07bf9a79646702b726c796c6b25ae706b
 product: raycast
 product_name: Raycast
 record:
@@ -49,8 +49,8 @@ record:
   title: 3 Interface Experience changes in Raycast macos 2.1
   type: change
 related_changes:
-- '[[Changes/OpenClaw/2026-09-01-3-interface-experience-changes-in-v2026-8-2|3 Interface
-  Experience changes in v2026.8.2]]'
+- '[[Changes/Raycast/2026-09-01-root-search-tab-now-performs-primary-action-if-ai-or-tab-to-quick-ai-is-disabled-2c4967|Root
+  Search : Tab now performs primary action if AI or Tab to Quick AI is disabled]]'
 - '[[Changes/Raycast/2026-09-01-3-interface-experience-changes-in-raycast-windows-2-1|3
   Interface Experience changes in Raycast windows 2.1]]'
 - '[[Changes/Raycast/2026-09-01-your-favorite-emojis-are-now-just-a-away-type-followed-by-an-emoji-name-to-open|Your
@@ -66,6 +66,8 @@ type: change
 # 3 Interface Experience changes in Raycast macos 2.1
 
 **Raycast** · 2026-09-01 · [[Themes/interface-experience|Interface Experience]] · Digest · [Official source](https://www.raycast.com/changelog/macos/2-1) · from [[Releases/Raycast/raycast-2026-09-01-macos-2-1-1f764c7c|Raycast macos 2.1]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -83,7 +85,7 @@ Source: https://www.raycast.com/changelog/macos/2-1
 <!-- chronolog:begin region="context" -->
 ## Also in this release
 
-- [[Changes/Raycast/2026-09-01-root-search-tab-now-performs-primary-action-if-ai-or-tab-to-quick-ai-is-disabled-2c4967|Root Search : Tab now performs primary action if AI or Tab to Quick AI is disabled]] · Editor Experience
+- [[Changes/Raycast/2026-09-01-root-search-tab-now-performs-primary-action-if-ai-or-tab-to-quick-ai-is-disabled-2c4967|Root Search : Tab now performs primary action if AI or Tab to Quick AI is disabled]] · Interface Experience
 - [[Changes/Raycast/2026-09-01-your-favorite-emojis-are-now-just-a-away-type-followed-by-an-emoji-name-to-open-ef74c6|Your favorite emojis are now just a : away]] · Interface Experience
 - [[Changes/Raycast/2026-09-01-clipboard-history-ensured-pasting-non-full-entries-can-still-correctly-update-hi|Clipboard History : Ensured pasting non-full entries can still correctly update…]] · Other changes
 <!-- chronolog:end -->
@@ -98,7 +100,7 @@ Source: https://www.raycast.com/changelog/macos/2-1
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

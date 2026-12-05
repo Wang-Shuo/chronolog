@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 9a34ec1d0c6453e071a4357cecd4f97864f87df346fa3cb44f5016775ae7dbcd
+machine_hash: 40a0744f3b04c4dae8a4de9daa1b0e934f086e6e5d9b5cf184730681d40e6ae6
 product: notion
 product_name: Notion
 record:
@@ -59,6 +59,8 @@ type: change
 # Choosing Dark/Light mode from one tab will instantly take effect on all other open tabs
 
 **Notion** · 2022-10-12 · [[Themes/editor-experience|Editor Experience]] · [Official source](https://www.notion.com/releases/2022-10-12) · from [[Releases/Notion/notion-2022-10-12-https-www-notion-com-releases-2022-10-12-e6fa59c9|Public pages that automatically expire and more]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -88,7 +90,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

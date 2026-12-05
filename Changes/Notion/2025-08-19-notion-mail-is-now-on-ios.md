@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: d0f5930c92f970fc12b03dc90f02268fc863cb031bff50e35b51990d4dd465f5
+machine_hash: b4bdb3b23ec302edf767c2d04edcff0ed357c83f0924187c7c96195ef051806a
 product: notion
 product_name: Notion
 record:
@@ -56,6 +56,8 @@ type: change
 # Notion Mail is now on iOS
 
 **Notion** · 2025-08-19 · [[Themes/mobile-desktop|Mobile and Desktop]] · Launch · [Official source](https://www.notion.com/releases/2025-08-19) · from [[Releases/Notion/notion-2025-08-19-https-www-notion-com-releases-2025-08-19-87113ed0|Notion 2.53: Offline mode]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -83,7 +85,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: cc38623563a0087d15fcf0f99a113ed65f8f49671a8de45368d51a180773e60c
+machine_hash: 96ee953c07e9d86597ecb5c9deceb557c0a3165d438e520279f71b192f366309
 product: heygen
 product_name: HeyGen
 record:
@@ -67,6 +67,8 @@ type: change
 # Intelligent render selection
 
 **HeyGen** · 2025-11-30 · [[Themes/multimodal|Multimodal Input]] · Launch · [Official source](https://heygen.noticeable.news/publications/avatar-iv-upgrades) · from [[Releases/HeyGen/heygen-2025-11-30-https-heygen-noticeable-news-publications-avatar-iv-upgrades-d86dcea0|Avatar IV Upgrades]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -92,7 +94,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

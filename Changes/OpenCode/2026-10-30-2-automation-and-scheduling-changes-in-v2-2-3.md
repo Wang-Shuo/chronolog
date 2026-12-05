@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 18057b2d0b3f16a99ef9e37f1a5834e0e952f2c07cb8a9b570df0c3e0274aab5
+machine_hash: 6066da29c885f4cf35c238529c2c20f844f505c997f38c52b9151d5e82d76e43
 product: opencode
 product_name: OpenCode
 record:
@@ -61,6 +61,8 @@ type: change
 # 2 Automation and Scheduling changes in v2.2.3
 
 **OpenCode** · 2026-10-30 · [[Themes/automation-scheduling|Automation and Scheduling]] · Digest · [Official source](https://opencode.ai/changelog/v2.2.3) · from [[Releases/OpenCode/opencode-2026-10-30-v2-2-3-0c0c59eb|v2.2.3]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -101,7 +103,7 @@ Source: https://opencode.ai/changelog/v2.2.3
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-change-gain-with-volume-automation|Change gain, with volume automation]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-change-gain-with-volume-automation|Change gain, with volume automation]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

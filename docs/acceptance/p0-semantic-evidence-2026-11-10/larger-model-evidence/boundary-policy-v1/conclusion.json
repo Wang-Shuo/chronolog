@@ -1,0 +1,17 @@
+{
+  "complete": true,
+  "observed_at": "2026-11-10T22:41:27.239999+00:00",
+  "validation_correct": 91,
+  "validation_total": 133,
+  "runtime_seconds": 436.836,
+  "gpu_peak_gib": 0.530091455206275,
+  "baseline_correct": 92,
+  "quality_improved": false,
+  "expanded_to_old90": false,
+  "application_fidelity_passed": true,
+  "source_fingerprints_preserved": true,
+  "original_labels_changed": false,
+  "new_independent_samples_selected": false,
+  "candidate_installed": false,
+  "decision": "Reject this guidance variant; preserve baseline and all failed evidence."
+}

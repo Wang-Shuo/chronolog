@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 1e5ca4cad126ed1e59b7b50bb6be5c18aec5f19ff995cea4fbbfd2278b0acc9c
+machine_hash: f6320a01ae661a6ee96a062569cfc666001ee6a4660e36a67518ea08c43a52be
 product: github-copilot-cli
 product_name: GitHub Copilot CLI
 record:
@@ -56,11 +56,11 @@ record:
     highlighted…
   type: change
 related_changes:
-- '[[Changes/Midjourney/2026-02-20-please-note|Please Note]]'
 - '[[Changes/OpenCode/2026-02-20-core-remove-unnecessary-deep-clones-from-session-loop-and-llm-stream|Core
   Remove unnecessary deep clones from session loop and LLM stream]]'
 - '[[Changes/Ollama/2026-02-21-2-model-support-changes-in-v0-17-0|2 Model Support
   changes in v0.17.0]]'
+- '[[Changes/ElevenLabs/2026-02-23-elevenagents-f6efef|ElevenAgents]]'
 source_release: '[[Releases/GitHub Copilot CLI/github-copilot-cli-2026-02-23-v0-0-415-github-289607575-3b8d8d7c|github-copilot-cli-2026-02-23-v0-0-415-github-289607575-3b8d8d7c]]'
 source_type: github_releases
 theme: model-support
@@ -72,6 +72,8 @@ type: change
 # Plan approval menu shows model-curated actions with a recommended option highlighted…
 
 **GitHub Copilot CLI** · 2026-02-23 · [[Themes/model-support|Model Support]] · [Official source](https://github.com/github/copilot-cli/releases/tag/v0.0.415) · from [[Releases/GitHub Copilot CLI/github-copilot-cli-2026-02-23-v0-0-415-github-289607575-3b8d8d7c|0.0.415]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -92,14 +94,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Model Support
 
-- Earlier: 2026-02-21 · Ollama · [[Changes/Ollama/2026-02-21-2-model-support-changes-in-v0-17-0|2 Model Support changes in v0.17.0]]
+- Earlier: 2026-02-23 · ElevenLabs · [[Changes/ElevenLabs/2026-02-23-elevenagents-f6efef|ElevenAgents]]
 - Later: 2026-02-23 · Lovable · [[Changes/Lovable/2026-02-23-opus-4-6|Opus 4.6]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

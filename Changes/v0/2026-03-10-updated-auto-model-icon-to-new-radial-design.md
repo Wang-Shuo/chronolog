@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 1d6a5a8bb27206a0687f04b1a021befdd715cd230bc372bcd242e615f100d74c
+machine_hash: 233081f479ffac83bed59366eaa185468365a56dcae90966010e258bb4234c40
 product: v0
 product_name: v0
 record:
@@ -60,6 +60,8 @@ type: change
 # Updated auto model icon to new radial design
 
 **v0** · 2026-03-10 · [[Themes/model-support|Model Support]] · [Official source](https://v0.app/changelog#2026-03-10) · from [[Releases/v0/v0-2026-03-10-2026-03-10-6ec3223f|Bug fixes and improvements for Mar 10th]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -84,7 +86,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

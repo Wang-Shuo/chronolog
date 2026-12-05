@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: a0732b7708d1c3020bfc24acc99660a130af97649651b82bd2f1d305937d533c
+machine_hash: a044d40455faf2ccc8b5d9748555c5e55aeffcf966e26376274b5f8c74678eb3
 product: cursor
 product_name: Cursor
 record:
@@ -67,6 +67,8 @@ type: change
 # Better support for remote-ssh
 
 **Cursor** · 2023-07-28 · [[Themes/developer-workflow|Developer Workflow]] · [Official source](https://cursor.com/changelog/0-6-0) · from [[Releases/Cursor/cursor-2023-07-28-0-6-0-https-cursor-com-changelog-0-6-0-ec91c991|A copilot experience powered by gpt-4]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -96,7 +98,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
+- Earliest classified record in the tracked set (unreviewed): 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

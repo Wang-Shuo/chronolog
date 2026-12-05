@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 3aac223a635006539ca12b1a4d187207e0da1d1d80efb551403c6a638f7f5412
+machine_hash: 262daf33cb2b1b6a47d350ffc08f7b6f4019436c4fad9166e7ffe2cb30180fb0
 product: lovable
 product_name: Lovable
 record:
@@ -57,7 +57,8 @@ record:
   title: Let your app's users connect their own accounts
   type: change
 related_changes:
-- '[[Changes/ElevenLabs/2026-07-13-sdk-releases|SDK Releases]]'
+- '[[Changes/Kimi Code/2026-07-12-update-the-webbridge-install-page-link-opened-from-the-plugins-panel|Update
+  the WebBridge install page link opened from the /plugins panel]]'
 - '[[Changes/Lovable/2026-07-13-connect-klipy-in-one-click-no-api-key|Connect KLIPY
   in one click, no API key]]'
 - '[[Changes/Lovable/2026-07-13-mapbox-connector|Mapbox connector]]'
@@ -72,6 +73,8 @@ type: change
 # Let your app's users connect their own accounts
 
 **Lovable** · 2026-07-13 · [[Themes/apps-integrations|Apps and Integrations]] · Launch · [Official source](https://docs.lovable.dev/changelog) · from [[Releases/Lovable/lovable-2026-07-13-2026-07-13-a5dee32c|Lovable updates — 2026-07-13]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -96,14 +99,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Apps and Integrations
 
-- Earlier: 2026-07-13 · ElevenLabs · [[Changes/ElevenLabs/2026-07-13-sdk-releases|SDK Releases]]
+- Earlier: 2026-07-12 · Kimi Code · [[Changes/Kimi Code/2026-07-12-update-the-webbridge-install-page-link-opened-from-the-plugins-panel|Update the WebBridge install page link opened from the /plugins panel]]
 - Later: 2026-07-13 · OpenClaw · [[Changes/OpenClaw/2026-07-13-213-apps-and-integrations-changes-in-v2026-7-1|213 Apps and Integrations changes in v2026.7.1]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

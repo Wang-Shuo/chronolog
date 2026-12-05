@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: df96520e5426c532801d4a7b42777dc89b918ca316fdf8e34fb47ced3733eb2c
+machine_hash: 24c052de705692cd03d093ed15c349f7d97b67006f94afe395000a8d5e4b50b6
 product: devin
 product_name: Devin
 record:
@@ -74,6 +74,8 @@ type: change
 # Open VS Code: Access Devin's machine
 
 **Devin** · 2024-05-13 · [[Themes/developer-workflow|Developer Workflow]] · Launch · [Official source](https://docs.devin.ai/release-notes/2024) · from [[Releases/Devin/devin-2024-05-13-2024-05-13-d091bc26|Devin updates — 2024-05-13]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -110,7 +112,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
+- Earliest classified record in the tracked set (unreviewed): 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

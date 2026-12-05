@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: launch
-machine_hash: aa58247e5543187368ae0f709ccf6b7875df8406abbd7063bdf314b87eb18368
+machine_hash: dd546478c0c69940a40dce29ef50e6a5e38186cf3fe621144528e2fa89d3b513
 product: cursor
 product_name: Cursor
 record:
@@ -47,6 +47,13 @@ record:
   source_release: cursor-2025-06-04-1-0-https-cursor-com-changelog-1-0-237767ca
   source_type: cursor_changelog
   theme: agent-mode
+  theme_review:
+    rationale: 'Capability evidence also supports this primary theme: Expand access
+      to the existing remote Background Agent.'
+    reviewed_on: '2026-11-10'
+    reviewer: Codex · archived-evidence semantic review
+    source_sha256: fd296a8911b396b63185689121d586876fb00be91f6966f18d2dcab1dfebf8df
+    theme: agent-mode
   title: Background Agent for everyone
   type: change
 related_changes:
@@ -65,6 +72,8 @@ type: change
 # Background Agent for everyone
 
 **Cursor** · 2025-06-04 · [[Themes/agent-mode|Agent Mode]] · Launch · [Official source](https://cursor.com/changelog/1-0) · from [[Releases/Cursor/cursor-2025-06-04-1-0-https-cursor-com-changelog-1-0-237767ca|Bugbot, Background Agent access to everyone, and one-click MCP install]]
+
+Theme classification reviewed: 2026-11-10 · Codex · archived-evidence semantic review. This is not a capability launch-date review.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -104,7 +113,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

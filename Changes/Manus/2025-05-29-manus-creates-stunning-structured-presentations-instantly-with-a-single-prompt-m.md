@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: af75871e9aff8ce40c4aa2dd06884ea4aaef81f961256bb167e59fcda6471909
+machine_hash: be48feac56a07f448c5e7215a13cccd9bf0ed4ee2c6d96ec90778d07b23b0372
 product: manus
 product_name: Manus
 record:
@@ -46,6 +46,12 @@ record:
   source_release: manus-2025-05-29-vxqpm2384zam592jqk7p2w-aff9312a
   source_type: manus_changelog
   theme: presentation-creation
+  theme_review:
+    rationale: The archived excerpt supports this product/theme scope.
+    reviewed_on: '2026-11-10'
+    reviewer: Codex · archived-evidence semantic review
+    source_sha256: 07660ec3bdc496d8557b4121b8b1977ff41d17e0d1758081a6d0cf0e9689364b
+    theme: presentation-creation
   title: Introducing Manus slides
   type: change
 related_changes:
@@ -66,6 +72,8 @@ type: change
 # Introducing Manus slides
 
 **Manus** · 2025-05-29 · [[Themes/presentation-creation|Presentation Creation]] · Launch · [Official source](https://www.manus.im/updates) · from [[Releases/Manus/manus-2025-05-29-vxqpm2384zam592jqk7p2w-aff9312a|Introducing Manus slides]]
+
+Theme classification reviewed: 2026-11-10 · Codex · archived-evidence semantic review. This is not a capability launch-date review.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -88,7 +96,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2021-07-09 · Synthesia · [[Changes/Synthesia/2021-07-09-you-can-now-import-powerpoint-presentations-and-turn-them-into-engaging-videos|Import PowerPoint presentations]]
+- Earliest classified record in the tracked set (unreviewed): 2021-07-09 · Synthesia · [[Changes/Synthesia/2021-07-09-you-can-now-import-powerpoint-presentations-and-turn-them-into-engaging-videos|Import PowerPoint presentations]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

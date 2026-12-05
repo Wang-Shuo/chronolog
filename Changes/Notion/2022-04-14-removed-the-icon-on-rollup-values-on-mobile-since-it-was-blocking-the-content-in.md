@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 1cbe104106c4240fd0cfa0610bc4ee8402d926cc75f1e0d16367124b23968e6c
+machine_hash: e3ab00d80d0b401bafebb2bd9ef803d213e14bed63a9b30b9a609bf65454f669
 product: notion
 product_name: Notion
 record:
@@ -61,6 +61,8 @@ type: change
 # Removed the ✏️ icon on rollup values on mobile since it was blocking the content inside
 
 **Notion** · 2022-04-14 · [[Themes/mobile-desktop|Mobile and Desktop]] · [Official source](https://www.notion.com/releases/2022-04-14) · from [[Releases/Notion/notion-2022-04-14-https-www-notion-com-releases-2022-04-14-5dc68862|Notion 2.16, now with faster databases]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -91,7 +93,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

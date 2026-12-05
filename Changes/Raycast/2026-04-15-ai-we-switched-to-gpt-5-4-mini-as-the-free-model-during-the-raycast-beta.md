@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 08b649a16f2a354ead587205936caf6a061539998f6d276c9bbb0e309487b2b4
+machine_hash: 0f2a4b04903cc4bc5898c456c558257e8243cf89e4ac5d2c92990fb3ab2a6ad3
 product: raycast
 product_name: Raycast
 record:
@@ -63,6 +63,8 @@ type: change
 # AI : We switched to GPT-5.4 Mini as the free model during the Raycast Beta
 
 **Raycast** · 2026-04-15 · [[Themes/model-support|Model Support]] · [Official source](https://www.raycast.com/changelog/windows/0-54) · from [[Releases/Raycast/raycast-2026-04-15-windows-0-54-6cd422a4|Raycast windows 0.54]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -85,13 +87,13 @@ type: change
 ## Nearby in Model Support
 
 - Earlier: 2026-04-15 · Raycast · [[Changes/Raycast/2026-04-15-ai-gpt-5-4-mini-for-free-during-the-raycast-beta|AI : GPT-5.4 Mini for free during the Raycast Beta]]
-- Later: 2026-04-15 · Superwhisper · [[Changes/Superwhisper/2026-04-15-tweaks-to-model-library-filtering-interface|Tweaks to model library filtering interface]]
+- Later: 2026-04-16 · Claude · [[Changes/Claude/2026-04-16-claude-opus-4-7-launch|Claude Opus 4.7 launch]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: e90b9f2fe1089fe7b97d899ede91701b935bf9a667fad3b9156f7f9fb1720766
+machine_hash: bc4bb2356f36e290d4346cf07f6f03f51437649860a7eb2aaadaf516b8dcccb4
 product: gemini-cli
 product_name: Gemini CLI
 record:
@@ -41,6 +41,12 @@ record:
   source_release: gemini-cli-2026-11-04-v0-67-0-github-434415349-61471746
   source_type: github_releases
   theme: model-support
+  theme_review:
+    rationale: Commands and flags expose model discovery.
+    reviewed_on: '2026-11-10'
+    reviewer: Codex · archived-evidence semantic review
+    source_sha256: c8921521dad048d4536bedb6bc8e5198a726307960bc3e83dafa10a39ec6e0cf
+    theme: model-support
   title: 'feat(cli): add models command and --list-models flag for model discovery'
   type: change
 related_changes:
@@ -61,6 +67,8 @@ type: change
 # feat(cli): add models command and --list-models flag for model discovery
 
 **Gemini CLI** · 2026-11-04 · [[Themes/model-support|Model Support]] · [Official source](https://github.com/google-gemini/gemini-cli/releases/tag/v0.67.0) · from [[Releases/Gemini CLI/gemini-cli-2026-11-04-v0-67-0-github-434415349-61471746|Release v0.67.0]]
+
+Theme classification reviewed: 2026-11-10 · Codex · archived-evidence semantic review. This is not a capability launch-date review.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,7 +95,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

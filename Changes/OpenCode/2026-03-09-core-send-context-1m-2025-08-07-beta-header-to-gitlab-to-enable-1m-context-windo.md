@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: c2071eb29d9226a163ec7f49632f5c153e15e04140d4ce1b7b36fe4637e41503
+machine_hash: 90701ab8a2ee76cdb200d64779a289b0f5260bc1f214150b436a454cd3b87c0c
 product: opencode
 product_name: OpenCode
 record:
@@ -63,6 +63,8 @@ type: change
 # Core Send context-1m-2025-08-07 beta header to GitLab to enable 1M context window
 
 **OpenCode** · 2026-03-09 · [[Themes/context-window|Context Window]] · [Official source](https://opencode.ai/changelog/v1.2.24) · from [[Releases/OpenCode/opencode-2026-03-09-v1-2-24-52d25eac|v1.2.24]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -88,7 +90,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

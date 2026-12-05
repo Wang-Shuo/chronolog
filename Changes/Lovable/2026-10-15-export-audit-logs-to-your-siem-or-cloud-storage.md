@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 1bfff76359faeb5571cba6ac5918870639b673414730b1b3da5634890bfb2a78
+machine_hash: 397e6aea03d20b55eaec434043ad371f4d3d3ae7e22d577e5bc49137288b77e0
 product: lovable
 product_name: Lovable
 record:
@@ -83,6 +83,8 @@ type: change
 # Export audit logs to your SIEM or cloud storage
 
 **Lovable** · 2026-10-15 · [[Themes/enterprise-admin|Enterprise and Administration]] · Launch · [Official source](https://docs.lovable.dev/changelog) · from [[Releases/Lovable/lovable-2026-10-15-2026-10-15-46556c18|Lovable updates — 2026-10-15]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -105,13 +107,13 @@ type: change
 ## Nearby in Enterprise and Administration
 
 - Earlier: 2026-10-15 · Krea · [[Changes/Krea/2026-10-15-zero-data-retention-for-krea-3|Zero Data Retention for Krea 3]]
-- Later: 2026-10-16 · Open WebUI · [[Changes/Open WebUI/2026-10-16-2-enterprise-and-administration-changes-in-v0-12-3|2 Enterprise and Administration changes in v0.12.3]]
+- Later: 2026-10-16 · Devin · [[Changes/Devin/2026-10-16-microsoft-teams-separate-direct-messages-and-group-chats-access-settings|Microsoft Teams: Separate Direct Messages and Group Chats Access Settings]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
+- Earliest classified record in the tracked set (unreviewed): 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

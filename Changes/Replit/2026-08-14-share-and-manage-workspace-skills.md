@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 3f2ce69f8fa19dc9b615fb340f3c98204f3cde70abe49fd8f9d2b7c6dadac8d4
+machine_hash: 9fd3899d81ab04616552ce83602f1c567843bba125ffda4505a0bd70aa2092cf
 product: replit
 product_name: Replit
 record:
@@ -65,6 +65,8 @@ type: change
 # Share and manage workspace skills
 
 **Replit** · 2026-08-14 · [[Themes/enterprise-admin|Enterprise and Administration]] · Launch · [Official source](https://docs.replit.com/updates/2026/08/14/changelog) · from [[Releases/Replit/replit-2026-08-14-2026-08-14-e5550355|Replit updates — 2026-08-14]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -96,7 +98,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
+- Earliest classified record in the tracked set (unreviewed): 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

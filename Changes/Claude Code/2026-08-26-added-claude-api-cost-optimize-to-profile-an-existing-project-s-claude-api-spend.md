@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 8fd3993f5484d58d51590d87e16ae05be36f34a8f3bfe7c257a7ca85e44450ef
+machine_hash: 84a1b4d8cdef6e430ed9d246b049bb4094f6a011e0da7306adc4bb8a4199bc41
 product: claude-code
 product_name: Claude Code
 record:
@@ -65,6 +65,8 @@ type: change
 # Added `/claude-api cost-optimize` to profile an existing project's Claude API spend…
 
 **Claude Code** · 2026-08-26 · [[Themes/model-support|Model Support]] · [Official source](https://github.com/anthropics/claude-code/releases/tag/v2.1.247) · from [[Releases/Claude Code/claude-code-2026-08-26-v2-1-247-github-377320078-fc507178|v2.1.247]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -95,7 +97,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

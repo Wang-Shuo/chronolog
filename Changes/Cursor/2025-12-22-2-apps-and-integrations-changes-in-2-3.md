@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 39bcd391a0cfca01e632da94aa5d45503731593371f99eaa24256652648b875f
+machine_hash: 784fddf7a58fedbd04cda3574eb3d71708757d2f354cd48eaa58de49baf9d135
 product: cursor
 product_name: Cursor
 record:
@@ -60,6 +60,8 @@ type: change
 # 2 Apps and Integrations changes in 2.3
 
 **Cursor** · 2025-12-22 · [[Themes/apps-integrations|Apps and Integrations]] · Digest · [Official source](https://cursor.com/changelog/2-3) · from [[Releases/Cursor/cursor-2025-12-22-2-3-https-cursor-com-changelog-2-3-fe418465|Layout Customization and Stability Improvements]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -95,7 +97,7 @@ Source: https://cursor.com/changelog/2-3
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

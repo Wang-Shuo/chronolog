@@ -1,24 +1,24 @@
 ---
 card_id: granola-2025-09-17-b15762
 date: '2025-09-17'
-description: 'Granola · 2025-09-17 · Collaboration: Now there''s an easier way to
-  stay in the loop with your team''s conversations. Whenever someone shares a note
-  with you in…'
+description: 'Granola · 2025-09-17 · Interface Experience: Now there''s an easier
+  way to stay in the loop with your team''s conversations. Whenever someone shares
+  a note with…'
 diffusion:
-  first_in_tracked: '[[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create
-    a team here: (source link)]]'
+  first_in_tracked: '[[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed
+    Sidebar]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 2441
+  lag_days: 2348
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
-  theme: collaboration
+  theme: interface-experience
   tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 0f368dfa08f63bfd5433e4d98a77df19fc8706c23bf677476b21d135258b0204
+machine_hash: ceb50ee410d5417c1d0ad3c125c92d77b508e4942c1034212037d7af6647ed59
 product: granola
 product_name: Granola
 record:
@@ -44,19 +44,27 @@ record:
   slug: now-there-s-an-easier-way-to-stay-in-the-loop-with-your-team-s-conversations-whe
   source_release: granola-2025-09-17-https-www-granola-ai-updates-shared-with-me-29db04cf
   source_type: granola_changelog
-  theme: collaboration
+  theme: interface-experience
+  theme_resolution: evidence-bound-semantic-review-v1
+  theme_review:
+    rationale: Already-shared notes gain a dedicated navigation view; the excerpt
+      does not change sharing capability or permissions.
+    reviewed_on: '2026-11-11'
+    reviewer: Codex · archived-evidence semantic review
+    source_sha256: 16804adab6cde589893b8a1f523c59bbe83dc680f25c68e28989655d286f7207
+    theme: interface-experience
   title: 'Shared with me: a new way to keep up-to-date with important conversations'
   type: change
 related_changes:
-- '[[Changes/Manus/2025-09-12-collaborate-with-your-team-in-real-time-stay-on-the-latest-version-and-keep-work|Introducing
-  Manus collaboration]]'
-- '[[Changes/Recraft/2025-09-12-we-ve-added-the-ability-to-seamlessly-switch-between-a-personal-account-and-a-te|Personal
-  & Team Workspace switcher]]'
-- '[[Changes/Gamma/2025-09-16-gamma-for-teams-effortlessly-on-brand|Gamma for teams:
-  Effortlessly on-brand]]'
+- '[[Changes/Raycast/2025-09-15-ai-chat-window-can-now-be-made-full-screen-again|AI
+  Chat: Window can now be made full-screen again]]'
+- '[[Changes/ChatGPT/2025-09-16-formatting-answers-are-better-formatted-for-quick-understanding-without-losing-d|Formatting:
+  Answers are better formatted for quick understanding without losing…]]'
+- '[[Changes/Windsurf/2025-09-16-made-improvements-to-the-sign-up-onboarding-flow|Made
+  improvements to the sign up onboarding flow]]'
 source_release: '[[Releases/Granola/granola-2025-09-17-https-www-granola-ai-updates-shared-with-me-29db04cf|granola-2025-09-17-https-www-granola-ai-updates-shared-with-me-29db04cf]]'
 source_type: granola_changelog
-theme: collaboration
+theme: interface-experience
 title: 'Shared with me: a new way to keep up-to-date with important conversations'
 type: change
 ---
@@ -64,7 +72,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # Shared with me: a new way to keep up-to-date with important conversations
 
-**Granola** · 2025-09-17 · [[Themes/collaboration|Collaboration]] · [Official source](https://www.granola.ai/updates/shared-with-me) · from [[Releases/Granola/granola-2025-09-17-https-www-granola-ai-updates-shared-with-me-29db04cf|Shared with me: a new way to keep up-to-date with important conversations]]
+**Granola** · 2025-09-17 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://www.granola.ai/updates/shared-with-me) · from [[Releases/Granola/granola-2025-09-17-https-www-granola-ai-updates-shared-with-me-29db04cf|Shared with me: a new way to keep up-to-date with important conversations]]
+
+Theme classification reviewed: 2026-11-11 · Codex · archived-evidence semantic review. This is not a capability launch-date review.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -78,16 +88,16 @@ type: change
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Collaboration
+## Nearby in Interface Experience
 
-- Earlier: 2025-09-16 · Gamma · [[Changes/Gamma/2025-09-16-gamma-for-teams-effortlessly-on-brand|Gamma for teams: Effortlessly on-brand]]
-- Later: 2025-09-17 · Open WebUI · [[Changes/Open WebUI/2025-09-17-channel-message-input-now-supports-direct-paste-functionality-for-images-and-fil|📎 Channel message input now supports direct paste functionality for images and files…]]
+- Earlier: 2025-09-16 · Windsurf · [[Changes/Windsurf/2025-09-16-made-improvements-to-the-sign-up-onboarding-flow|Made improvements to the sign up onboarding flow]]
+- Later: 2025-09-17 · Open WebUI · [[Changes/Open WebUI/2025-09-17-5-interface-experience-changes-in-v0-6-29|5 Interface Experience changes in v0.6.29]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

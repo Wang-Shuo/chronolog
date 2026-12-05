@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 0dfad142a85e31ad7f80b661c9bc07476ceb69bc1d216acb044a02f7170b14df
+machine_hash: 9bc6ddbd16e2e6ad73a5cc82114e43f2afc3e9e6b3886debd89b1f2586c33bbc
 product: raycast
 product_name: Raycast
 record:
@@ -58,6 +58,8 @@ type: change
 # 3 Voice and Audio changes in Raycast macos 0.61
 
 **Raycast** · 2026-05-20 · [[Themes/voice|Voice and Audio]] · Digest · [Official source](https://www.raycast.com/changelog/macos/0-61) · from [[Releases/Raycast/raycast-2026-05-20-macos-0-61-08db3087|Raycast macos 0.61]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -75,7 +77,7 @@ Source: https://www.raycast.com/changelog/macos/0-61
 <!-- chronolog:begin region="context" -->
 ## Also in this release
 
-- [[Changes/Raycast/2026-05-20-permissions-fixed-an-issue-where-raycast-would-not-open-system-settings-when-req|Permissions: Fixed an issue where Raycast would not open System Settings…]] · Safety and Privacy
+- [[Changes/Raycast/2026-05-20-permissions-fixed-an-issue-where-raycast-would-not-open-system-settings-when-req|Permissions: Fixed an issue where Raycast would not open System Settings…]] · Interface Experience
 - [[Changes/Raycast/2026-05-20-applications-use-alternate-name-for-creator-studio-apps|Applications: Use alternate name for Creator Studio apps]] · Apps and Integrations
 - [[Changes/Raycast/2026-05-20-core-allow-running-several-instances-of-raycast-with-different-users-in-the-cont|Core: Allow running several instances of Raycast with different users in the context…]] · Context Window
 - [[Changes/Raycast/2026-05-20-2-developer-workflow-changes-in-raycast-macos-0-61|2 Developer Workflow changes in Raycast macos 0.61]] · Developer Workflow
@@ -95,7 +97,7 @@ Source: https://www.raycast.com/changelog/macos/0-61
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

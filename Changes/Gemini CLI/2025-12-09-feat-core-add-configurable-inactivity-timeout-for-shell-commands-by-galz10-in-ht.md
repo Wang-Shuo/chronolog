@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: bc13e9a68c8bf2428502dfa7ea40f788e9500a6497e3847a1e5eb043417902af
+machine_hash: 0fb5220e315a4321dc447f224f2dc518ef33c2f8115f10283a330b12f7033d98
 product: gemini-cli
 product_name: Gemini CLI
 record:
@@ -61,6 +61,8 @@ type: change
 # feat(core): Add configurable inactivity timeout for shell commands
 
 **Gemini CLI** · 2025-12-09 · [[Themes/developer-workflow|Developer Workflow]] · [Official source](https://github.com/google-gemini/gemini-cli/releases/tag/v0.20.0) · from [[Releases/Gemini CLI/gemini-cli-2025-12-09-v0-20-0-github-268880631-841db492|Release v0.20.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -76,7 +78,7 @@ type: change
 - [[Changes/Gemini CLI/2025-12-09-add-consent-flag-to-link-command-by-kevinjwang1-in-https-github-com-google-gemin|Add consent flag to Link command]] · Safety and Privacy
 - [[Changes/Gemini CLI/2025-12-09-8-apps-and-integrations-changes-in-v0-20-0|8 Apps and Integrations changes in v0.20.0]] · Apps and Integrations
 - [[Changes/Gemini CLI/2025-12-09-feat-core-implement-jit-context-manager-and-setting-by-sandytao520-in-https-gith|feat(core): Implement JIT context manager and setting]] · Context Window
-- [[Changes/Gemini CLI/2025-12-09-7-model-support-changes-in-v0-20-0|7 Model Support changes in v0.20.0]] · Model Support
+- [[Changes/Gemini CLI/2025-12-09-7-model-support-changes-in-v0-20-0|7 other changes in v0.20.0]] · Other changes
 - [[Changes/Gemini CLI/2025-12-09-23-other-changes-in-v0-20-0|23 other changes in v0.20.0]] · Other changes
 <!-- chronolog:end -->
 
@@ -90,7 +92,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
+- Earliest classified record in the tracked set (unreviewed): 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -2,8 +2,8 @@
 changes_count: 11
 date: '2026-06-18'
 description: 'Raycast release Raycast windows 0.65 on 2026-06-18: 11 tracked changes
-  across Apps and Integrations, Model Support, Developer Workflow, Editor Experience…'
-machine_hash: 036db29c2ea35f7317722a2d6bc778851e947cc0e684cbd04c6dc8be348becd2
+  across Apps and Integrations, Model Support, Editor Experience, Interface Experience…'
+machine_hash: 3e8e6a1a363a1955e6a19dd59ac1f0a3ff188d197ee19364e6b86b49e952ec55
 product: raycast
 product_name: Raycast
 record:
@@ -49,7 +49,7 @@ Tracked 11 cards from 35 candidate lines.
 - [[Changes/Raycast/2026-06-18-3-voice-and-audio-changes-in-raycast-windows-0-65|3 Voice and Audio changes in Raycast windows 0.65]] · Voice and Audio · Digest
 - [[Changes/Raycast/2026-06-18-hud-windows-no-longer-appear-in-alt-tab-menu-selection|HUD : windows no longer appear in Alt+Tab menu selection]] · Interface Experience
 - [[Changes/Raycast/2026-06-18-during-the-beta-phase-all-testers-get-free-access-to-ai-chat-with-the-gpt-5-4-mi|During the Beta phase, all testers get free access to AI Chat with the GPT 5.4 Mini model]] · Model Support
-- [[Changes/Raycast/2026-06-18-ai-extensions-use-built-in-ai-extensions-like-file-explorer-selected-text-termin|AI Extensions : Use built-in AI extensions like @file-explorer , @selected-text…]] · Developer Workflow
+- [[Changes/Raycast/2026-06-18-ai-extensions-use-built-in-ai-extensions-like-file-explorer-selected-text-termin|AI Extensions : Use built-in AI extensions like @file-explorer , @selected-text…]] · Apps and Integrations
 - [[Changes/Raycast/2026-06-18-it-s-your-space-for-real-back-and-forth-conversations-with-ai-quick-ai-is-great|It's your space for real, back-and-forth conversations with AI]] · Apps and Integrations
 - [[Changes/Raycast/2026-06-18-core-improve-pasting-action-reliability-and-performance|Core: improve pasting action reliability and performance]] · Reliability and Performance
 - [[Changes/Raycast/2026-06-18-ai-all-ai-modes-now-show-their-details-in-model-switchers-and-models-not-availab-ee4a0b|AI : All AI Modes now show their details in model switchers and models not available…]] · Model Support

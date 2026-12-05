@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: change
-machine_hash: d1b078a0d8c31f8ba62340d8eebb2fbdaa9a0c3cd02a214a4793e8f14950b3f7
+machine_hash: e754a8139baf2c270664a6cee77c5fed2a9e6b4eb7594836e7ce7f259035190e
 product: cline
 product_name: Cline
 record:
@@ -60,6 +60,8 @@ type: change
 # automate announcement display for major.minor releases
 
 **Cline** · 2025-07-22 · [[Themes/automation-scheduling|Automation and Scheduling]] · [Official source](https://github.com/cline/cline/releases/tag/v3.19.8) · from [[Releases/Cline/cline-2025-07-22-v3-19-8-github-234341731-78a40b25|v3.19.8]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -90,7 +92,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-change-gain-with-volume-automation|Change gain, with volume automation]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-change-gain-with-volume-automation|Change gain, with volume automation]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

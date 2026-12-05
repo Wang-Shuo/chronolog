@@ -5,10 +5,10 @@ description: 'Descript · 2026-09-17 · Music Generation: We got a bit behind in
   on the changelog this summer (well, one of us did). But we''ve been busy at work
   adding…'
 diffusion:
-  first_in_tracked: '[[Changes/Descript/2019-12-18-makes-it-easier-to-work-with-music-at-the-top-of-a-composition|Drag
-    pinned tracks into negative time -]]'
+  first_in_tracked: '[[Changes/Descript/2022-06-02-replace-script-track|Replace script
+    track]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 2465
+  lag_days: 1568
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: ea3bea66b4e78f430df1a7422e64cbeefe9c0408d2aed25276ee85a01a36584e
+machine_hash: 0b914f00cd1e1e3bcc47daca8e302104dbc876a1303c72fc655091071b80cf5a
 product: descript
 product_name: Descript
 record:
@@ -71,6 +71,8 @@ type: change
 # We got a bit behind in posting on the changelog this summer (well, one of us did)
 
 **Descript** · 2026-09-17 · [[Themes/music-generation|Music Generation]] · [Official source](https://feedback.descript.com/changelog/release-roundupseptember-17-2026) · from [[Releases/Descript/descript-2026-09-17-6aac58f57c214588f9dd5e0b-e24c9e31|Release roundup—September 17, 2026]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -114,7 +116,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-12-18 · Descript · [[Changes/Descript/2019-12-18-makes-it-easier-to-work-with-music-at-the-top-of-a-composition|Drag pinned tracks into negative time -]]
+- Earliest classified record in the tracked set (unreviewed): 2022-06-02 · Descript · [[Changes/Descript/2022-06-02-replace-script-track|Replace script track]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

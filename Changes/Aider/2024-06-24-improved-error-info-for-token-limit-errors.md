@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 71249a5c177bbe9596fcd9aeb84d47977dbf379a42ce6465a458f34f3795a30a
+machine_hash: f3182246a9402d2160b104c09297c3ab0b332f06cbe1afa4033456c0eb4dd7b3
 product: aider
 product_name: Aider
 record:
@@ -42,12 +42,12 @@ record:
   title: Improved error info for token limit errors
   type: change
 related_changes:
+- "[[Changes/Open WebUI/2024-06-10-rag-implementation-updated-the-rag-retrieval-augmented-generation-implementation|\U0001F4DD
+  RAG Implementation]]"
 - '[[Changes/Ollama/2024-06-15-2-context-window-changes-in-v0-1-45|2 Context Window
   changes in v0.1.45]]'
 - '[[Changes/Aider/2024-06-17-2-context-window-changes-in-v0-38-0|2 Context Window
   changes in v0.38.0]]'
-- '[[Changes/Gemini/2024-06-18-gemini-advanced-features-available-in-india|Gemini
-  Advanced features available in India]]'
 source_release: '[[Releases/Aider/aider-2024-06-24-v0-40-0-github-162152845-1b3b3617|aider-2024-06-24-v0-40-0-github-162152845-1b3b3617]]'
 source_type: github_releases
 theme: context-window
@@ -59,6 +59,8 @@ type: change
 # Improved error info for token limit errors
 
 **Aider** · 2024-06-24 · [[Themes/context-window|Context Window]] · [Official source](https://github.com/Aider-AI/aider/releases/tag/v0.40.0) · from [[Releases/Aider/aider-2024-06-24-v0-40-0-github-162152845-1b3b3617|Aider v0.40.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -77,14 +79,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Context Window
 
-- Earlier: 2024-06-18 · Gemini · [[Changes/Gemini/2024-06-18-gemini-advanced-features-available-in-india|Gemini Advanced features available in India]]
+- Earlier: 2024-06-17 · Aider · [[Changes/Aider/2024-06-17-2-context-window-changes-in-v0-38-0|2 Context Window changes in v0.38.0]]
 - Later: 2024-07-12 · Superwhisper · [[Changes/Superwhisper/2024-07-12-show-clipboard-context-update-in-realtime|Show clipboard context update in realtime]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

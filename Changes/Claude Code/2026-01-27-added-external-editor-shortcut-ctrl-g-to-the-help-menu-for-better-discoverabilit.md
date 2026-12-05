@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: d748e22089028424526336f415b69c98bb678c91cf607462091ea9f908428896
+machine_hash: bd741aa6df206dd73db76e57dfdfc958fb8224b4712d0015feb950e7372ab101
 product: claude-code
 product_name: Claude Code
 record:
@@ -67,6 +67,8 @@ type: change
 # Added external editor shortcut (Ctrl+G) to the help menu for better discoverability
 
 **Claude Code** · 2026-01-27 · [[Themes/editor-experience|Editor Experience]] · [Official source](https://github.com/anthropics/claude-code/releases/tag/v2.1.20) · from [[Releases/Claude Code/claude-code-2026-01-27-v2-1-20-github-280123443-38431f59|v2.1.20]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -96,7 +98,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

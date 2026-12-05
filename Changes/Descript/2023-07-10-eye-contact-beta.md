@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 2889d3a8e72353c30c1d2a43be5cb34f859e65940be89720643585690df7cd63
+machine_hash: cea2d0b66e9554213b2c735ef73ee549512888f1fbfcac614e4311d9e3011aef
 product: descript
 product_name: Descript
 record:
@@ -67,6 +67,8 @@ type: change
 # Eye Contact (beta)**
 
 **Descript** · 2023-07-10 · [[Themes/multimodal|Multimodal Input]] · Launch · [Official source](https://feedback.descript.com/changelog/version-68-release) · from [[Releases/Descript/descript-2023-07-10-64ac412e0a49ed588306f998-b4887a52|Version 68 Release]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -98,7 +100,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

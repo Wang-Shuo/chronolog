@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: change
-machine_hash: 5acbd395b833857b64563d67ec7a0e0e03b5126837125a4f2cad529535af384c
+machine_hash: fa8404bc69e489af7f648b5ff6d05f67c5ca75028888f52a0ee03fdee2288036
 product: openhands
 product_name: OpenHands
 record:
@@ -43,10 +43,10 @@ record:
   title: 'chore: bump agent-server to 1.56.0'
   type: change
 related_changes:
+- '[[Changes/GitHub Copilot CLI/2026-10-19-2-agent-mode-changes-in-v1-0-100|2 Agent
+  Mode changes in v1.0.100]]'
 - '[[Changes/Notion/2026-10-19-we-rebuilt-our-agent-harness-again|We rebuilt our agent
   harness]]'
-- '[[Changes/Notion/2026-10-19-connect-your-chatgpt-plus-pro-or-go-plan-to-your-personal-notion-agent|Connect
-  your ChatGPT Plus, Pro, or Go plan to your personal Notion Agent]]'
 - '[[Changes/OpenHands/2026-10-19-3-agent-mode-changes-in-v1-28-0|3 Agent Mode changes
   in v1.28.0]]'
 source_release: '[[Releases/OpenHands/openhands-2026-10-19-v1-28-1-github-417540834-ce6b4180|openhands-2026-10-19-v1-28-1-github-417540834-ce6b4180]]'
@@ -60,6 +60,8 @@ type: change
 # chore: bump agent-server to 1.56.0
 
 **OpenHands** · 2026-10-19 · [[Themes/agent-mode|Agent Mode]] · [Official source](https://github.com/OpenHands/OpenHands/releases/tag/v1.28.1) · from [[Releases/OpenHands/openhands-2026-10-19-v1-28-1-github-417540834-ce6b4180|v1.28.1]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -84,7 +86,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: launch
-machine_hash: 9fe15f3704e75f86e53213ca920b60cc59f35b7222c319aa4c25203311ab09ae
+machine_hash: 737f230aeae40d09870118156c964ffc5b58e3d33f6536eee02e7509fec86d72
 product: elevenlabs
 product_name: ElevenLabs
 record:
@@ -80,11 +80,12 @@ record:
   title: ElevenAgents
   type: change
 related_changes:
+- '[[Changes/Kimi Code/2026-07-30-2-agent-mode-changes-in-kimi-code-0-31-0|2 Agent
+  Mode changes in Kimi Code 0.31.0]]'
 - '[[Changes/OpenHands/2026-07-30-docs-refresh-agents-md-guidance-by-all-hands-bot-in-https-github-com-openhands-o|docs:
   refresh AGENTS.md guidance]]'
 - '[[Changes/Google Antigravity/2026-07-31-reduced-typing-lag-while-the-agent-streams-responses|Reduced
   typing lag while the agent streams responses]]'
-- '[[Changes/Replit/2026-07-31-agent|Agent]]'
 source_release: '[[Releases/ElevenLabs/elevenlabs-2026-08-03-2026-08-03-8b25a66a|elevenlabs-2026-08-03-2026-08-03-8b25a66a]]'
 source_type: elevenlabs_changelog
 theme: agent-mode
@@ -96,6 +97,8 @@ type: change
 # ElevenAgents
 
 **ElevenLabs** · 2026-08-03 · [[Themes/agent-mode|Agent Mode]] · Launch · [Official source](https://elevenlabs.io/docs/changelog/2026/8/3) · from [[Releases/ElevenLabs/elevenlabs-2026-08-03-2026-08-03-8b25a66a|ElevenLabs updates — 2026-08-03]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -121,27 +124,26 @@ type: change
 <!-- chronolog:begin region="context" -->
 ## Also in this release
 
-- [[Changes/ElevenLabs/2026-08-03-speech-to-text|Speech to Text]] · Voice and Audio
-- [[Changes/ElevenLabs/2026-08-03-mcp-server|MCP Server]] · Apps and Integrations
+- [[Changes/ElevenLabs/2026-08-03-mcp-server|MCP Server]] · Voice and Audio
 - [[Changes/ElevenLabs/2026-08-03-voices|Voices]] · Voice and Audio
 - [[Changes/ElevenLabs/2026-08-03-voices-73a8c6|Voices]] · Voice and Audio
 - [[Changes/ElevenLabs/2026-08-03-voices-78649b|Voices]] · Voice and Audio
 - [[Changes/ElevenLabs/2026-08-03-text-to-speech|Text to Speech]] · Voice and Audio
-- [[Changes/ElevenLabs/2026-08-03-sdk-releases|SDK Releases]] · Apps and Integrations
 - [[Changes/ElevenLabs/2026-08-03-packages|Packages]] · Agent Mode
+- [[Changes/ElevenLabs/2026-08-03-speech-to-text|Speech to Text]] · Other changes
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Agent Mode
 
-- Earlier: 2026-07-31 · Replit · [[Changes/Replit/2026-07-31-agent|Agent]]
-- Later: 2026-08-03 · GitHub Copilot CLI · [[Changes/GitHub Copilot CLI/2026-08-03-a-run-whose-prompt-is-piped-over-stdin-now-treats-its-sessionend-hook-the-same-w|A run whose prompt is piped over stdin now treats its sessionEnd hook the same way…]]
+- Earlier: 2026-07-31 · Google Antigravity · [[Changes/Google Antigravity/2026-07-31-reduced-typing-lag-while-the-agent-streams-responses|Reduced typing lag while the agent streams responses]]
+- Later: 2026-08-03 · OpenHands · [[Changes/OpenHands/2026-08-03-3-agent-mode-changes-in-v1-9-0|3 Agent Mode changes in v1.9.0]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

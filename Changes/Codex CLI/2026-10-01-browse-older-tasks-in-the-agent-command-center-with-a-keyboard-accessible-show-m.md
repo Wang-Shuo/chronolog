@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: change
-machine_hash: 7531d4f8071c952b51578b3acd9c47f6efd99ed821e557264870f6e50bd6f82f
+machine_hash: 7ae8c9eef0e467ce9eb6e8f0bdc177325f6d6e28183bd60acb712a408f464541
 product: codex-cli
 product_name: Codex CLI
 record:
@@ -71,6 +71,8 @@ type: change
 # Browse older tasks in the agent command center with a keyboard-accessible…
 
 **Codex CLI** · 2026-10-01 · [[Themes/search-browsing|Search and Browsing]] · [Official source](https://github.com/openai/codex/releases/tag/rust-v0.160.0) · from [[Releases/Codex CLI/codex-cli-2026-10-01-rust-v0-160-0-github-401312540-620e0269|0.160.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -103,13 +105,13 @@ type: change
 ## Nearby in Search and Browsing
 
 - Earlier: 2026-10-01 · Claude Code · [[Changes/Claude Code/2026-10-01-improved-sdk-sessions-so-a-message-sent-with-priority-now-no-longer-cancels-a-ru|Improved SDK sessions so a message sent with priority "now" no longer cancels…]]
-- Later: 2026-10-05 · Claude Code · [[Changes/Claude Code/2026-10-05-changed-the-interactive-session-s-websearch-budget-to-refill-over-time-100-calls|Changed the interactive session's WebSearch budget to refill over time (100 calls/hour]]
+- Later: 2026-10-02 · Devin · [[Changes/Devin/2026-10-02-microsoft-teams-access-settings-are-enforced|Microsoft Teams Access Settings Are Enforced]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-05-28 · Descript · [[Changes/Descript/2020-05-28-added-ability-to-batch-delete-ignore-search-results|Added ability to batch delete/ignore search results]]
+- Earliest classified record in the tracked set (unreviewed): 2020-05-28 · Descript · [[Changes/Descript/2020-05-28-added-ability-to-batch-delete-ignore-search-results|Added ability to batch delete/ignore search results]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: bbccb7ab9480b76670f83a50c2bb1aa0b7b194fe49baeeb6e7b41a97f36f822d
+machine_hash: e08ef6bf502936b746af808056a8ddba685b16be6954693dd220808509da7aa9
 product: codex-cli
 product_name: Codex CLI
 record:
@@ -63,6 +63,8 @@ type: change
 # 4 Files and Data changes in rust-v0.110.0
 
 **Codex CLI** · 2026-03-05 · [[Themes/file-data|Files and Data]] · Digest · [Official source](https://github.com/openai/codex/releases/tag/rust-v0.110.0) · from [[Releases/Codex CLI/codex-cli-2026-03-05-rust-v0-110-0-github-293239637-d5d06302|0.110.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -107,7 +109,7 @@ Source: https://github.com/openai/codex/releases/tag/rust-v0.110.0
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-in-document-export-there-s-a-field-where-the-user-can-add-the-number-of-seconds|Timecode offset]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-in-document-export-there-s-a-field-where-the-user-can-add-the-number-of-seconds|Timecode offset]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

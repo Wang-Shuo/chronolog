@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: b0069ecdc979772691e1b9924a8a1f8ee7b329d66d0497ef1927d0929f48aec1
+machine_hash: 6e3715cc2a5ed46aa1144f158afca5d9ad094d33bac57d7e704184bbb05436fe
 product: descript
 product_name: Descript
 record:
@@ -43,11 +43,11 @@ record:
   title: '**Edit in Descript**'
   type: change
 related_changes:
+- '[[Changes/ChatGPT/2023-03-23-we-are-announcing-experimental-support-for-ai-plugins-in-chatgpt-tools-designed-6b2581|We
+  are announcing experimental support for AI plugins in ChatGPT]]'
 - '[[Changes/Notion/2023-03-23-embed-content-from-2-000-apps-like-mixpanel-and-twitch|Embed
   content from 2,000 apps like Mixpanel and Twitch]]'
 - '[[Changes/Raycast/2023-03-29-separate-window|Separate Window]]'
-- '[[Changes/Raycast/2023-03-29-root-search-parallels-apps-are-now-automatically-discovered-and-can-be-opened-in|Root
-  Search: Parallels apps are now automatically discovered and can be opened…]]'
 source_release: '[[Releases/Descript/descript-2023-04-17-643dae58600c4309156766d8-73e550bd|descript-2023-04-17-643dae58600c4309156766d8-73e550bd]]'
 source_type: canny_changelog
 theme: apps-integrations
@@ -59,6 +59,8 @@ type: change
 # **Edit in Descript**
 
 **Descript** · 2023-04-17 · [[Themes/apps-integrations|Apps and Integrations]] · [Official source](https://feedback.descript.com/changelog/version-62-release) · from [[Releases/Descript/descript-2023-04-17-643dae58600c4309156766d8-73e550bd|Version 62 Release]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -70,23 +72,23 @@ type: change
 <!-- chronolog:begin region="context" -->
 ## Also in this release
 
-- [[Changes/Descript/2023-04-17-drawer-resizing-the-media-library-and-composition-drawers-are-now-freely-resizab|Drawer resizing: The Media Library and Composition Drawers are now freely…]] · Editor Experience
 - [[Changes/Descript/2023-04-17-duplicate-to-now-copies-over-the-layout-and-all-overlapping-layers-from-the-orig|Duplicate to…: Now copies over the layout and all overlapping layers…]] · Interface Experience
 - [[Changes/Descript/2023-04-17-working-with-ranges-clips-you-can-now-adjust-duration-and-audio-for-any-range-or|Working with ranges & clips]] · Voice and Audio
 - [[Changes/Descript/2023-04-17-adding-video-to-audio-only-compositions-when-adding-video-files-to-an-audio-only|Adding video to audio-only compositions]] · Voice and Audio
+- [[Changes/Descript/2023-04-17-drawer-resizing-the-media-library-and-composition-drawers-are-now-freely-resizab|Drawer resizing: The Media Library and Composition Drawers are now freely…]] · Other changes
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Apps and Integrations
 
-- Earlier: 2023-03-29 · Raycast · [[Changes/Raycast/2023-03-29-root-search-parallels-apps-are-now-automatically-discovered-and-can-be-opened-in|Root Search: Parallels apps are now automatically discovered and can be opened…]]
+- Earlier: 2023-03-29 · Raycast · [[Changes/Raycast/2023-03-29-separate-window|Separate Window]]
 - Later: 2023-04-27 · Notion · [[Changes/Notion/2023-04-27-slack-integration-2-0-save-messages-and-configure-notifications|Slack integration 2.0: save messages and configure notifications]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

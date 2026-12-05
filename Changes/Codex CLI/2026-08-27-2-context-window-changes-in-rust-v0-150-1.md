@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 4dafa98f481f6a77c399b83615bd96cbc663d6f54c770d8212219db9073b0958
+machine_hash: d415ad1d502957b0bc00d80d58fc86952e77524cb115cfc930c64d963a3cb541
 product: codex-cli
 product_name: Codex CLI
 record:
@@ -61,6 +61,8 @@ type: change
 # 2 Context Window changes in rust-v0.150.1
 
 **Codex CLI** · 2026-08-27 · [[Themes/context-window|Context Window]] · Digest · [Official source](https://github.com/openai/codex/releases/tag/rust-v0.150.1) · from [[Releases/Codex CLI/codex-cli-2026-08-27-rust-v0-150-1-github-377521340-1944cdce|0.150.1]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,7 +89,7 @@ Source: https://github.com/openai/codex/releases/tag/rust-v0.150.1
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

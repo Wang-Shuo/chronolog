@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: eeb415b6057f93bc2758d0a653997dec6401e3a4c86624a78f3856b565dd8b0e
+machine_hash: b9a4e499cf9f5e512ae4fdda053a90b34914cf4e1e2bf951c2f38afe7ff38640
 product: superwhisper
 product_name: Superwhisper
 record:
@@ -57,6 +57,8 @@ type: change
 # Deepgram realtime speaker separation & system audio
 
 **Superwhisper** · 2024-07-09 · [[Themes/voice|Voice and Audio]] · [Official source](https://superwhisper.com/changelog?platform=macos) · from [[Releases/Superwhisper/superwhisper-2024-07-09-macos-1-38-0-d5abb4d2|Superwhisper macOS 1.38.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -81,7 +83,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 880ccae440bc5a9c35614f010238b2a19f9965b3949b571c8d4f115bae6f075a
+machine_hash: 86c8d6bcbb573bdb395f98817e866e2a737a6d7c4268f9ff5b2a5036f973d79b
 product: descript
 product_name: Descript
 record:
@@ -64,6 +64,8 @@ type: change
 # Transcription Glossary moves to Brand Studio (Business & Enterprise only)
 
 **Descript** · 2025-07-31 · [[Themes/voice|Voice and Audio]] · Launch · [Official source](https://feedback.descript.com/changelog/release-roundupjuly-31st-2025) · from [[Releases/Descript/descript-2025-07-31-688bbf021a0bafe843472e0e-c36eb6f1|Release Roundup—July 31st, 2025]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -97,7 +99,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

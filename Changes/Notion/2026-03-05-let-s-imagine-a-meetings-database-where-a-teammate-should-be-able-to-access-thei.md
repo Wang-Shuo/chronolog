@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 64dd32160aff9b950efccf949705d3092eca9c5039650041313a90888831fd19
+machine_hash: 783e85031ed05b6c74bc6c17567bfb836299f136095678a1bd9a274023a8b439
 product: notion
 product_name: Notion
 record:
@@ -63,6 +63,8 @@ type: change
 # Let’s imagine a meetings database where a teammate should be able to access…
 
 **Notion** · 2026-03-05 · [[Themes/meeting-notes|Meeting Notes]] · [Official source](https://www.notion.com/releases/2026-03-05) · from [[Releases/Notion/notion-2026-03-05-https-www-notion-com-releases-2026-03-05-406c8cec|New “can create pages” database permission]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -88,7 +90,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2021-06-29 · Notion · [[Changes/Notion/2021-06-29-embed-sketch-designs-excalidraw-drawings-framer-prototypes|Embed Sketch designs, Excalidraw drawings & Framer prototypes]]
+- Earliest classified record in the tracked set (unreviewed): 2021-06-29 · Notion · [[Changes/Notion/2021-06-29-embed-sketch-designs-excalidraw-drawings-framer-prototypes|Embed Sketch designs, Excalidraw drawings & Framer prototypes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

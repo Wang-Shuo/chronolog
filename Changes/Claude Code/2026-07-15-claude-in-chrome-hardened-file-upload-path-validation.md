@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 781dfd0a1d65eb62aad8fa6db1d1329203244408d9aa9f320ad8bc286f4b9947
+machine_hash: b90a7857ee866c40d3c7031ccb81e8e821168216ac1f2e9f8e0f8926ac726d4c
 product: claude-code
 product_name: Claude Code
 record:
@@ -58,6 +58,8 @@ type: change
 # Claude in Chrome: hardened file-upload path validation
 
 **Claude Code** · 2026-07-15 · [[Themes/file-data|Files and Data]] · [Official source](https://github.com/anthropics/claude-code/releases/tag/v2.1.211) · from [[Releases/Claude Code/claude-code-2026-07-15-v2-1-211-github-354658856-71e66e57|v2.1.211]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -88,7 +90,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-in-document-export-there-s-a-field-where-the-user-can-add-the-number-of-seconds|Timecode offset]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-in-document-export-there-s-a-field-where-the-user-can-add-the-number-of-seconds|Timecode offset]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 32c9ef3596536513e5b1e7fb71f1d85b34ee78d14d9677c7cf184389ee71a664
+machine_hash: c2eb10e4471a37983710d7d5f0277aff228912314ca44c6d578683af1729a6a9
 product: opencode
 product_name: OpenCode
 record:
@@ -61,6 +61,8 @@ type: change
 # Desktop Implement chunked message loading and lazy diff loading for improved performance
 
 **OpenCode** · 2026-01-09 · [[Themes/reliability-performance|Reliability and Performance]] · [Official source](https://opencode.ai/changelog/v1.1.8) · from [[Releases/OpenCode/opencode-2026-01-09-v1-1-8-f98d35e8|v1.1.8]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -90,7 +92,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

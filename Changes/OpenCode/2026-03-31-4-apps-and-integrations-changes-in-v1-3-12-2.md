@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 7df9a1323bdf031105d77cddfc070c9b352b9aee9b7d5f087970fc7ea0a33c41
+machine_hash: 2e7191b041ead436ff3ee60ad842000d9905359ff03deb8ba2b55d05ba1401af
 product: opencode
 product_name: OpenCode
 record:
@@ -67,6 +67,8 @@ type: change
 # 4 Apps and Integrations changes in v1.3.12 + 2
 
 **OpenCode** · 2026-03-31 · [[Themes/apps-integrations|Apps and Integrations]] · Digest · [Official source](https://opencode.ai/changelog/v1.3.12) · from [[Releases/OpenCode/opencode-2026-03-31-v1-3-12-78f2220b|v1.3.12 + 2]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -102,7 +104,7 @@ Source: https://opencode.ai/changelog/v1.3.12
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

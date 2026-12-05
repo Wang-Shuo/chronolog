@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 5f8860d519766052e5e2b16a3d809bb56fc596e6c143b78b72cd9d9b84a0144b
+machine_hash: a5a1f95fe6ba0664cf8d7a9c28e6045b78fb76c7b43a0c0a71ff4c2d4dfc69be
 product: ollama
 product_name: Ollama
 record:
@@ -60,6 +60,8 @@ type: change
 # Ignore unsupported iGPUs when doing device discovery on Windows
 
 **Ollama** · 2025-10-30 · [[Themes/mobile-desktop|Mobile and Desktop]] · [Official source](https://github.com/ollama/ollama/releases/tag/v0.12.8) · from [[Releases/Ollama/ollama-2025-10-30-v0-12-8-github-258643744-89d256c9|v0.12.8]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,7 +88,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

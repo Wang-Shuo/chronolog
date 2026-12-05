@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 1a4c632a4813926e9b77db4921be673b1f6ee9f4f01a61f3da5935eec325f972
+machine_hash: 34cf0f4dfe5e8107b0479cbd6d76a56b6f46682e570eae4d53bdf234b9c33af1
 product: notion
 product_name: Notion
 record:
@@ -66,6 +66,8 @@ type: change
 # Notion AI (in private alpha)
 
 **Notion** · 2022-11-17 · [[Themes/editor-experience|Editor Experience]] · Launch · [Official source](https://www.notion.com/releases/2022-11-17) · from [[Releases/Notion/notion-2022-11-17-https-www-notion-com-releases-2022-11-17-23edb7c3|Notion AI + templates to build out your workspace]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -90,13 +92,13 @@ type: change
 ## Nearby in Editor Experience
 
 - Earlier: 2022-11-15 · Descript · [[Changes/Descript/2022-11-15-multitrack-screen-recording-https-help-descript-com-hc-en-us-articles-1016588157|Multitrack screen…]]
-- Later: 2022-11-23 · Raycast · [[Changes/Raycast/2022-11-23-export-settings-data-you-can-now-edit-and-view-the-export-password-in-the-comman|Export Settings & Data]]
+- Later: 2022-12-14 · Synthesia · [[Changes/Synthesia/2022-12-14-the-rich-text-editor-is-now-available-for-all-accounts-simplifies-adding-pauses|Rich Text Editor]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

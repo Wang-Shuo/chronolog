@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: e2c69c7a008f081c1652226465dfc1b75186441da3c2705c600ee79e35a59e4f
+machine_hash: cb8dd31489eb587ec68e065a5497b5e7aa3b533ff755bc77b26a36c9ab23864e
 product: lovable
 product_name: Lovable
 record:
@@ -75,6 +75,8 @@ type: change
 # See how each app page appears in search results and link previews
 
 **Lovable** · 2026-08-26 · [[Themes/search-browsing|Search and Browsing]] · Launch · [Official source](https://docs.lovable.dev/changelog) · from [[Releases/Lovable/lovable-2026-08-26-2026-08-26-bad08262|Lovable updates — 2026-08-26]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,7 +88,7 @@ type: change
 <!-- chronolog:begin region="context" -->
 ## Also in this release
 
-- [[Changes/Lovable/2026-08-26-add-your-app-to-slack-as-an-agent|Add your app to Slack as an agent]] · Agent Mode
+- [[Changes/Lovable/2026-08-26-add-your-app-to-slack-as-an-agent|Add your app to Slack as an agent]] · Apps and Integrations
 - [[Changes/Lovable/2026-08-26-record-who-is-behind-each-commit-lovable-pushes|Record who is behind each commit Lovable pushes]] · Enterprise and Administration
 - [[Changes/Lovable/2026-08-26-connect-github-api-by-signing-in-with-your-github-account|Connect GitHub API by signing in with your GitHub account]] · Apps and Integrations
 - [[Changes/Lovable/2026-08-26-lovable-works-up-to-10-hours-on-a-single-message|Lovable works up to 10 hours on a single message]] · Pricing Model
@@ -106,7 +108,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-05-28 · Descript · [[Changes/Descript/2020-05-28-added-ability-to-batch-delete-ignore-search-results|Added ability to batch delete/ignore search results]]
+- Earliest classified record in the tracked set (unreviewed): 2020-05-28 · Descript · [[Changes/Descript/2020-05-28-added-ability-to-batch-delete-ignore-search-results|Added ability to batch delete/ignore search results]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

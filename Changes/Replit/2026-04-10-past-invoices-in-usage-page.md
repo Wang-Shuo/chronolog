@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: pricing
-machine_hash: 3b54f2562a82a3b29398aad5c65c9900aa84756ea92289abfa348cdb52ba24b9
+machine_hash: e231815e68959439e9c97cb1f3cc083f3b214e275a36caee6e14ae49b1501bdf
 product: replit
 product_name: Replit
 record:
@@ -61,6 +61,8 @@ type: change
 # Past invoices in usage page
 
 **Replit** · 2026-04-10 · [[Themes/pricing-model|Pricing Model]] · Pricing · [Official source](https://docs.replit.com/updates/2026/04/10/changelog) · from [[Releases/Replit/replit-2026-04-10-2026-04-10-5fcce17c|Replit updates — 2026-04-10]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -74,7 +76,6 @@ type: change
 
 - [[Changes/Replit/2026-04-10-revenuecat-app-store-connect-sync|RevenueCat App Store Connect sync]] · Apps and Integrations
 - [[Changes/Replit/2026-04-10-choose-where-your-app-runs-with-publishing-geography|Choose where your app runs with publishing geography]] · Reliability and Performance
-- [[Changes/Replit/2026-04-10-agent|Agent]] · Agent Mode
 - [[Changes/Replit/2026-04-10-connectors-available-on-all-paid-plans|Connectors available on all paid plans]] · Apps and Integrations
 - [[Changes/Replit/2026-04-10-databricks-apps-integration|Databricks Apps integration]] · Apps and Integrations
 - [[Changes/Replit/2026-04-10-razorpay-payments-for-india|Razorpay payments for India]] · Pricing Model
@@ -92,7 +93,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

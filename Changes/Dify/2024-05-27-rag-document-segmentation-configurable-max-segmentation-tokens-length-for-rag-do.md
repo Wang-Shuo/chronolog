@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 7481f2a59987e71240c1663740aef4fbb021f871792e3f205a8ff1f95e1d2539
+machine_hash: d57a25582b0d652a4783ac359c0cb41cb714f08d6905c89a33b4793d7fccacc6
 product: dify
 product_name: Dify
 record:
@@ -69,6 +69,8 @@ type: change
 # **RAG Document Segmentation**
 
 **Dify** · 2024-05-27 · [[Themes/file-data|Files and Data]] · [Official source](https://github.com/langgenius/dify/releases/tag/0.6.9) · from [[Releases/Dify/dify-2024-05-27-0-6-9-github-157655872-c2725bb5|v0.6.9 Workflow as Tool]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -94,13 +96,13 @@ type: change
 ## Nearby in Files and Data
 
 - Earlier: 2024-05-22 · Descript · [[Changes/Descript/2024-05-22-new-labs-features|New Labs Features]]
-- Later: 2024-06-04 · Descript · [[Changes/Descript/2024-06-04-canvas-selection-tools-and-improved-toolbars|Canvas selection tools and improved toolbars]]
+- Later: 2024-06-04 · Descript · [[Changes/Descript/2024-06-04-what-s-moving-where-a-high-level-overview|What’s Moving Where?]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-in-document-export-there-s-a-field-where-the-user-can-add-the-number-of-seconds|Timecode offset]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-in-document-export-there-s-a-field-where-the-user-can-add-the-number-of-seconds|Timecode offset]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

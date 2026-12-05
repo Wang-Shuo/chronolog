@@ -1,23 +1,23 @@
 ---
 card_id: lovable-2026-08-13-4d9071
 date: '2026-08-13'
-description: 'Lovable · 2026-08-13 · Apps and Integrations: Ask Lovable for dashboards,
-  KPIs, or analytics on a project with a…'
+description: 'Lovable · 2026-08-13 · Collaboration: Ask Lovable for dashboards, KPIs,
+  or analytics on a project with a…'
 diffusion:
-  first_in_tracked: '[[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If
-    you have a recording with each speaker with a different microphone, or saved…]]'
+  first_in_tracked: '[[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create
+    a team here: (source link)]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 2799
+  lag_days: 2771
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
-  theme: apps-integrations
+  theme: collaboration
   tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: a1bec77bdaba601f3924c5ba0f0bfeab9b5367144444250db081585a3b558bfd
+machine_hash: 1ccab82e95c3a1bdf49351c97cb74868363dc5f83295bcc0de7f5777ce9e5104
 product: lovable
 product_name: Lovable
 record:
@@ -51,19 +51,21 @@ record:
   slug: build-dashboards-from-your-snowflake-semantic-views
   source_release: lovable-2026-08-13-2026-08-13-bf09d366
   source_type: lovable_changelog
-  theme: apps-integrations
+  theme: collaboration
+  theme_resolution: semantic-boundary-review-v1
   title: Build dashboards from your Snowflake semantic views
   type: change
 related_changes:
-- '[[Changes/AnythingLLM/2026-08-13-4-apps-and-integrations-changes-in-v1-16-0|4 Apps
-  and Integrations changes in v1.16.0]]'
-- '[[Changes/Claude Code/2026-08-13-4-apps-and-integrations-changes-in-v2-1-232|4
-  Apps and Integrations changes in v2.1.232]]'
-- '[[Changes/Cline/2026-08-13-these-land-through-sdk-v0-0-74-and-therefore-apply-to-windows-running-the-sdk-bu|These
-  land through SDK v0.0.74 and therefore apply to windows running the SDK…]]'
+- '[[Changes/Superwhisper/2026-08-10-all-time-stats-view-with-x-share-card|All-time
+  stats view with X share card]]'
+- '[[Changes/ChatGPT/2026-08-13-the-initial-experience-includes-my-drive-and-files-and-folders-shared-directly-w|The
+  initial experience includes My Drive and files and folders shared directly with
+  you]]'
+- '[[Changes/Claude Code/2026-08-13-hardened-the-auto-generated-cross-session-messaging-socket-directory-on-shared-t|Hardened
+  the auto-generated cross-session messaging socket directory on shared /tmp]]'
 source_release: '[[Releases/Lovable/lovable-2026-08-13-2026-08-13-bf09d366|lovable-2026-08-13-2026-08-13-bf09d366]]'
 source_type: lovable_changelog
-theme: apps-integrations
+theme: collaboration
 title: Build dashboards from your Snowflake semantic views
 type: change
 ---
@@ -71,7 +73,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # Build dashboards from your Snowflake semantic views
 
-**Lovable** · 2026-08-13 · [[Themes/apps-integrations|Apps and Integrations]] · Launch · [Official source](https://docs.lovable.dev/changelog) · from [[Releases/Lovable/lovable-2026-08-13-2026-08-13-bf09d366|Lovable updates — 2026-08-13]]
+**Lovable** · 2026-08-13 · [[Themes/collaboration|Collaboration]] · Launch · [Official source](https://docs.lovable.dev/changelog) · from [[Releases/Lovable/lovable-2026-08-13-2026-08-13-bf09d366|Lovable updates — 2026-08-13]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -89,16 +93,16 @@ type: change
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Apps and Integrations
+## Nearby in Collaboration
 
-- Earlier: 2026-08-13 · Cline · [[Changes/Cline/2026-08-13-these-land-through-sdk-v0-0-74-and-therefore-apply-to-windows-running-the-sdk-bu|These land through SDK v0.0.74 and therefore apply to windows running the SDK…]]
-- Later: 2026-08-13 · Runway · [[Changes/Runway/2026-08-13-ideogram-s-latest-image-model-is-now-available-in-runway-mcp-as-ideogram-4-for-t|Ideogram 4.0]]
+- Earlier: 2026-08-13 · Claude Code · [[Changes/Claude Code/2026-08-13-hardened-the-auto-generated-cross-session-messaging-socket-directory-on-shared-t|Hardened the auto-generated cross-session messaging socket directory on shared /tmp]]
+- Later: 2026-08-13 · Windsurf · [[Changes/Windsurf/2026-08-13-devin-local|Devin Local]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

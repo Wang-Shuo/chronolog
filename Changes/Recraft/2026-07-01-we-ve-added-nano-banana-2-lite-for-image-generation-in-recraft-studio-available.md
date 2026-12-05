@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 754ae35e120bb5cacd2299c524adf0980353ecb772d6b07ef80cf7a42c9e1028
+machine_hash: ad76908ea9316178f1b2e2999f3054229e57d8263a9aa9f4a9fa0c697d0983d4
 product: recraft
 product_name: Recraft
 record:
@@ -41,6 +41,12 @@ record:
   source_release: recraft-2026-07-01-6a6cfb2be6ec5ac6461602dc-6c99c25b
   source_type: canny_changelog
   theme: image-generation
+  theme_review:
+    rationale: The archived excerpt supports this product/theme scope.
+    reviewed_on: '2026-11-10'
+    reviewer: Codex · archived-evidence semantic review
+    source_sha256: 0eee3529f6b9d12f9aef040bd717ff0fe4b78fdaa5f956fd6cf2c6854621e018
+    theme: image-generation
   title: Recraft adds Nano Banana 2 Lite for image generation in Recraft Studio
   type: change
 related_changes:
@@ -61,6 +67,8 @@ type: change
 # Recraft adds Nano Banana 2 Lite for image generation in Recraft Studio
 
 **Recraft** · 2026-07-01 · [[Themes/image-generation|Image Generation]] · [Official source](https://feedback.recraft.ai/changelog/new-image-model-nano-banana-2-lite) · from [[Releases/Recraft/recraft-2026-07-01-6a6cfb2be6ec5ac6461602dc-6c99c25b|New image model: Nano Banana 2 Lite]]
+
+Theme classification reviewed: 2026-11-10 · Codex · archived-evidence semantic review. This is not a capability launch-date review.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -85,7 +93,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-06-26 · Descript · [[Changes/Descript/2023-06-26-text-to-image-generation|Text-to-image generation]]
+- Earliest classified record in the tracked set (unreviewed): 2023-06-26 · Descript · [[Changes/Descript/2023-06-26-text-to-image-generation|Text-to-image generation]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

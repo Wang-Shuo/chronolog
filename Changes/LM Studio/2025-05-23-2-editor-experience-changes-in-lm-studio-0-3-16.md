@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: da0f7109eb1384d195b940a9e687e860a3cbbbb11ac8cd83a1535cff879884c1
+machine_hash: 881ac16f7cf78706949612cbd77bb4a95320c5760c20cfda33257a5441e30465
 product: lm-studio
 product_name: LM Studio
 record:
@@ -57,6 +57,8 @@ type: change
 # 2 Editor Experience changes in LM Studio 0.3.16
 
 **LM Studio** · 2025-05-23 · [[Themes/editor-experience|Editor Experience]] · Digest · [Official source](https://lmstudio.ai/changelog/lmstudio/lmstudio-v0.3.16) · from [[Releases/LM Studio/lm-studio-2025-05-23-0-3-16-b3b21f0f|LM Studio 0.3.16]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -72,7 +74,7 @@ Source: https://lmstudio.ai/changelog/lmstudio/lmstudio-v0.3.16
 <!-- chronolog:begin region="context" -->
 ## Also in this release
 
-- [[Changes/LM Studio/2025-05-23-add-offload-kv-cache-to-gpu-memory-option-to-model-load-options-and-gpu-settings|Add "Offload KV Cache to GPU Memory" option to model load options and GPU settings]] · Memory and Personalization
+- [[Changes/LM Studio/2025-05-23-add-offload-kv-cache-to-gpu-memory-option-to-model-load-options-and-gpu-settings|Add "Offload KV Cache to GPU Memory" option to model load options and GPU settings]] · Reliability and Performance
 - [[Changes/LM Studio/2025-05-23-add-lms-chat-command-to-the-cli-to-chat-with-a-model-in-the-terminal-thanks-mayf|Add lms chat command to the CLI to chat with a model in the terminal (Thanks @mayfer!)]] · Developer Workflow
 - [[Changes/LM Studio/2025-05-23-add-lms-chat-command-to-the-cli-to-chat-with-a-model-in-the-terminal-thanks-mayf-55f0b8|Add lms chat command to the CLI to chat with a model in the terminal…]] · Developer Workflow
 - [[Changes/LM Studio/2025-05-23-share-links-with-others-directly-or-on-discord-reddit-x-no-way-to-browse-presets|Share links with others directly, or on Discord / Reddit / X…]] · Search and Browsing
@@ -94,7 +96,7 @@ Source: https://lmstudio.ai/changelog/lmstudio/lmstudio-v0.3.16
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

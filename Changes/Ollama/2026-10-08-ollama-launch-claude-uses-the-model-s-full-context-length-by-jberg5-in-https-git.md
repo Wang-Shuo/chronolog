@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: fbe2acacb8559996159eb13fae44688189ad16d3b25b3483656d402172bd0b34
+machine_hash: 2d1c5470ec31630126ec58b066ca0137f810b907b50965fe4939cc4482a4d8dc
 product: ollama
 product_name: Ollama
 record:
@@ -71,6 +71,8 @@ type: change
 # `ollama launch claude` uses the model's full context length
 
 **Ollama** · 2026-10-08 · [[Themes/context-window|Context Window]] · [Official source](https://github.com/ollama/ollama/releases/tag/v0.40.2) · from [[Releases/Ollama/ollama-2026-10-08-v0-40-2-github-407063639-d2785d50|v0.40.2]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -98,7 +100,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

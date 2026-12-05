@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: e835ee3e611f975a23c905518dc9b867e1e4a884580c1e6236061873fec8f250
+machine_hash: 10f0d96133e4f3808daffbc46b463c80ec24bbf7d2f3cbc0d335dc088d2680ee
 product: gemini-cli
 product_name: Gemini CLI
 record:
@@ -59,6 +59,8 @@ type: change
 # Refactor: exclude transient CI configuration files from workspace context
 
 **Gemini CLI** · 2026-08-11 · [[Themes/context-window|Context Window]] · [Official source](https://github.com/google-gemini/gemini-cli/releases/tag/v0.55.1) · from [[Releases/Gemini CLI/gemini-cli-2026-08-11-v0-55-1-github-368860370-07bf49f0|Release v0.55.1]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -88,7 +90,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 9fab6824eecbe09965a43e70f78bf5d017dcd3cded0b09ae07f6ac482df24fc7
+machine_hash: e5fcf2254753c54d5a78990e5e107316f25cf4d9828aae02f455cccdf98aeae8
 product: lovable
 product_name: Lovable
 record:
@@ -62,6 +62,8 @@ type: change
 # Faster app previews across regions
 
 **Lovable** · 2026-05-27 · [[Themes/reliability-performance|Reliability and Performance]] · [Official source](https://docs.lovable.dev/changelog) · from [[Releases/Lovable/lovable-2026-05-27-2026-05-27-889fd52e|Lovable updates — 2026-05-27]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -88,7 +90,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

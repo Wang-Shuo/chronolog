@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: f856a566cb1675c482c857ff3ddb4f26d8f0b952d6b30b00b5239395f5779c38
+machine_hash: eff1d7ee01ca4bb9bcc4ec2ea2e67a153b4899e85f310c99be0731f39cc5b70f
 product: lovable
 product_name: Lovable
 record:
@@ -73,6 +73,8 @@ type: change
 # App connectors: dbt Semantic Layer and ClickHouse
 
 **Lovable** · 2026-07-09 · [[Themes/apps-integrations|Apps and Integrations]] · Launch · [Official source](https://docs.lovable.dev/changelog) · from [[Releases/Lovable/lovable-2026-07-09-2026-07-09-a1337b9a|Lovable updates — 2026-07-09]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -89,9 +91,9 @@ type: change
 ## Also in this release
 
 - [[Changes/Lovable/2026-07-09-approve-connector-actions-before-they-run|Approve connector actions before they run]] · Apps and Integrations
-- [[Changes/Lovable/2026-07-09-enterprise-member-profiles-are-now-private-by-default|Enterprise member profiles are now private by default]] · Enterprise and Administration
+- [[Changes/Lovable/2026-07-09-enterprise-member-profiles-are-now-private-by-default|Enterprise member profiles are now private by default]] · Safety and Privacy
 - [[Changes/Lovable/2026-07-09-connect-bigquery-with-your-google-account|Connect BigQuery with your Google account]] · Apps and Integrations
-- [[Changes/Lovable/2026-07-09-workspace-invitations-expire-after-30-days|Workspace invitations expire after 30 days]] · Account and Access
+- [[Changes/Lovable/2026-07-09-workspace-invitations-expire-after-30-days|Workspace invitations expire after 30 days]] · Enterprise and Administration
 - [[Changes/Lovable/2026-07-09-improved-image-gallery-in-the-files-tab|Improved image gallery in the Files tab]] · Editor Experience
 <!-- chronolog:end -->
 
@@ -105,7 +107,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

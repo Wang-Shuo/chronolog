@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: dfa09048e6587ed487b7e2fd8062c10ea8d1b1e29e5c3a9219540e0869605420
+machine_hash: 055cdcd1894bd3d3e57cca75d37f5aed3c8c491ef0530114d6f5d47b5ba81312
 product: opencode
 product_name: OpenCode
 record:
@@ -45,8 +45,9 @@ record:
 related_changes:
 - '[[Changes/Claude Code/2026-07-06-improved-mcp-error-messages-clearer-error-when-a-server-config-has-url-but-no-ty|Improved
   MCP error messages]]'
-- '[[Changes/ElevenLabs/2026-07-06-sdk-releases|SDK Releases]]'
 - '[[Changes/ElevenLabs/2026-07-06-elevenagents|ElevenAgents]]'
+- '[[Changes/Lovable/2026-07-06-lovable-desktop-app-is-now-on-windows|Lovable Desktop
+  app is now on Windows]]'
 source_release: '[[Releases/OpenCode/opencode-2026-07-06-v1-17-14-6f861196|opencode-2026-07-06-v1-17-14-6f861196]]'
 source_type: opencode_changelog
 theme: apps-integrations
@@ -59,6 +60,8 @@ type: change
 # Core Fixed paginated MCP tool catalogs losing tool metadata and output schema validation
 
 **OpenCode** · 2026-07-06 · [[Themes/apps-integrations|Apps and Integrations]] · [Official source](https://opencode.ai/changelog/v1.17.14) · from [[Releases/OpenCode/opencode-2026-07-06-v1-17-14-6f861196|v1.17.14]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -82,14 +85,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Apps and Integrations
 
-- Earlier: 2026-07-06 · ElevenLabs · [[Changes/ElevenLabs/2026-07-06-elevenagents|ElevenAgents]]
+- Earlier: 2026-07-06 · Lovable · [[Changes/Lovable/2026-07-06-lovable-desktop-app-is-now-on-windows|Lovable Desktop app is now on Windows]]
 - Later: 2026-07-06 · OpenHands · [[Changes/OpenHands/2026-07-06-7-apps-and-integrations-changes-in-1-9-0|7 Apps and Integrations changes in 1.9.0]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

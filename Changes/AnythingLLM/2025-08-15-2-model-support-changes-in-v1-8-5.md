@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 577def357a3784741a30049aca3dce368aab17e2ca47744d4cebb427f23af2e2
+machine_hash: e8b0fd05f1dc10cf388011f9eb0aea6ac99a41e734ecd580342a3b9179a1368d
 product: anythingllm
 product_name: AnythingLLM
 record:
@@ -46,10 +46,10 @@ record:
   title: 2 Model Support changes in v1.8.5
   type: change
 related_changes:
+- '[[Changes/Cline/2025-08-13-4-model-support-changes-in-v3-24-0|4 Model Support changes
+  in v3.24.0]]'
 - '[[Changes/OpenHands/2025-08-13-3-model-support-changes-in-0-52-0|3 Model Support
   changes in 0.52.0]]'
-- '[[Changes/Gemini CLI/2025-08-14-28-model-support-changes-in-v0-1-21|28 Model Support
-  changes in v0.1.21]]'
 - '[[Changes/Raycast/2025-08-14-ai-access-qwen-models-with-the-added-preset|AI : Access
   Qwen models with the added preset]]'
 source_release: '[[Releases/AnythingLLM/anythingllm-2025-08-15-v1-8-5-github-240123881-3d302e39|anythingllm-2025-08-15-v1-8-5-github-240123881-3d302e39]]'
@@ -63,6 +63,8 @@ type: change
 # 2 Model Support changes in v1.8.5
 
 **AnythingLLM** · 2025-08-15 · [[Themes/model-support|Model Support]] · Digest · [Official source](https://github.com/Mintplex-Labs/anything-llm/releases/tag/v1.8.5) · from [[Releases/AnythingLLM/anythingllm-2025-08-15-v1-8-5-github-240123881-3d302e39|AnythingLLM v1.8.5 🎉  Mobile support + RAG improvements]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -99,7 +101,7 @@ Source: https://github.com/Mintplex-Labs/anything-llm/releases/tag/v1.8.5
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

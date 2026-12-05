@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: cf7eaa9b10043465de0e87ce4e0e08f6473d4fea38d75eb13c36f0115003cf76
+machine_hash: ea7648e187028859d76748f460db77ba39b13794dfd9d8777ec77b0054d4ac0f
 product: heygen
 product_name: HeyGen
 record:
@@ -59,6 +59,8 @@ type: change
 # You recorded a 90-minute podcast
 
 **HeyGen** · 2026-04-21 · [[Themes/editor-experience|Editor Experience]] · [Official source](https://heygen.noticeable.news/publications/introducing-instant-highlights-v2) · from [[Releases/HeyGen/heygen-2026-04-21-https-heygen-noticeable-news-publications-introducing-instant-hi-176c98f0|Introducing Instant Highlights v2]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -85,7 +87,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: f7ad2e9c78a646cf74665a9a3403019b3e9b1263aaabb8ea860148693b2a4bcf
+machine_hash: 104c508d994445426329463ba728541f62e5b22206dc7cd54b1424745ecfaf02
 product: aider
 product_name: Aider
 record:
@@ -41,10 +41,10 @@ record:
   title: https://aider.chat/HISTORY.html
   type: change
 related_changes:
-- '[[Changes/Descript/2025-02-26-and-tying-all-of-these-changes-together-we-ve-added-a-new-layout-picker-https-he|And
-  tying all of these changes together, we’ve added a new Layout…]]'
 - '[[Changes/LM Studio/2025-03-03-new-advanced-speculative-decoding-parameters-behind-all-toggle-in-chat-sidebar|New:
   Advanced speculative decoding parameters behind "All" toggle in chat sidebar]]'
+- '[[Changes/AnythingLLM/2025-03-04-new-thinking-agent-animation-ui-by-shatfield4-in-https-github-com-mintplex-labs|New
+  thinking/agent animation + UI]]'
 - '[[Changes/Gamma/2025-03-05-making-edits-just-got-easier-you-can-now-right-click-on-any-inline-or-accent-ima|Making
   edits just got easier!]]'
 source_release: '[[Releases/Aider/aider-2025-03-10-v0-76-0-github-204781393-e828f532|aider-2025-03-10-v0-76-0-github-204781393-e828f532]]'
@@ -58,6 +58,8 @@ type: change
 # https://aider.chat/HISTORY.html
 
 **Aider** · 2025-03-10 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://github.com/Aider-AI/aider/releases/tag/v0.76.0) · from [[Releases/Aider/aider-2025-03-10-v0-76-0-github-204781393-e828f532|Aider v0.76.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -85,7 +87,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

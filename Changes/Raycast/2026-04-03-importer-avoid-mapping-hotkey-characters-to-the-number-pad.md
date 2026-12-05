@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 46885fbe3481c45cf7da94c7af36db1b15e4bef208917772bebcb72e76be41c7
+machine_hash: fc28f9ddd117936714a1c07756c5e475513bdf07addb088e9d9803355e56f29d
 product: raycast
 product_name: Raycast
 record:
@@ -56,6 +56,8 @@ type: change
 # Importer: Avoid mapping hotkey characters to the number pad
 
 **Raycast** · 2026-04-03 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://www.raycast.com/changelog/macos/0-52) · from [[Releases/Raycast/raycast-2026-04-03-macos-0-52-8ea2f3fb|Raycast macos 0.52]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -82,7 +84,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

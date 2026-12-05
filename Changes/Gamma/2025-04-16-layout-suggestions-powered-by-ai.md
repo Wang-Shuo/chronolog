@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 10492251de4345641b57f6bf40112633f2a0fbf1812ebef06dcfe733abdb7748
+machine_hash: bac0af9705a181785f46832c229e25ce3883085fdd55b73d55aa7399129e8546
 product: gamma
 product_name: Gamma
 record:
@@ -63,6 +63,8 @@ type: change
 # Layout Suggestions (Powered by AI)
 
 **Gamma** · 2025-04-16 · [[Themes/search-browsing|Search and Browsing]] · Launch · [Official source](https://ideas.gamma.app/changelog/smarter-faster-layouts-two-new-ways-to-work-your-magic) · from [[Releases/Gamma/gamma-2025-04-16-67ffce1023d48c845cf3f210-d8e05c82|✨ Smarter, Faster Layouts — Two New Ways to Work Your Magic]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -85,7 +87,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-05-28 · Descript · [[Changes/Descript/2020-05-28-added-ability-to-batch-delete-ignore-search-results|Added ability to batch delete/ignore search results]]
+- Earliest classified record in the tracked set (unreviewed): 2020-05-28 · Descript · [[Changes/Descript/2020-05-28-added-ability-to-batch-delete-ignore-search-results|Added ability to batch delete/ignore search results]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

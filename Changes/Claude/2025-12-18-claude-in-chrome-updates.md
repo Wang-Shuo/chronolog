@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: expansion
-machine_hash: 9fb6a6e79f5b8fd5ada90749f67f86133556bdb8566f448b19f717be71339fe1
+machine_hash: a92062171ee6ecc6dbc8521d8538f437289aacee7b3d9a896d1478c18f5a937b
 product: claude
 product_name: Claude
 record:
@@ -90,6 +90,8 @@ type: change
 # Claude in Chrome updates
 
 **Claude** · 2025-12-18 · [[Themes/enterprise-admin|Enterprise and Administration]] · Expansion · [Official source](https://support.claude.com/en/articles/12138966-release-notes#h_7556dc943a) · from [[Releases/Claude/claude-2025-12-18-2025-12-18-6db965d4|Claude updates — 2025-12-18]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -117,7 +119,7 @@ type: change
 <!-- chronolog:begin region="context" -->
 ## Also in this release
 
-- [[Changes/Claude/2025-12-18-skills-for-organizations-partners-and-the-ecosystem|Skills for organizations, partners, and the ecosystem]] · Agent Mode
+- [[Changes/Claude/2025-12-18-skills-for-organizations-partners-and-the-ecosystem|Skills for organizations, partners, and the ecosystem]] · Apps and Integrations
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
@@ -130,7 +132,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
+- Earliest classified record in the tracked set (unreviewed): 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

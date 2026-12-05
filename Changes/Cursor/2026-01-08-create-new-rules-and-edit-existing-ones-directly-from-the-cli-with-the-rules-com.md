@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 581c5f739ed34684052b5c44e9db2542dadadede7ae1bfa43cce60761e364501
+machine_hash: 2813b7a3b604cac1c21e5be61ae8b15c538115b23854c5908a006f8e263b2f4c
 product: cursor
 product_name: Cursor
 record:
@@ -62,6 +62,8 @@ type: change
 # Rules generation and management
 
 **Cursor** · 2026-01-08 · [[Themes/editor-experience|Editor Experience]] · Launch · [Official source](https://cursor.com/changelog/cli-jan-08-2026) · from [[Releases/Cursor/cursor-2026-01-08-new-cli-features-and-improved-cli-performance-https-cursor-com-c-8afb8542|New CLI Features and Improved CLI Performance]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -97,7 +99,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

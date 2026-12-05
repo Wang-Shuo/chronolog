@@ -1,23 +1,23 @@
 ---
 card_id: windsurf-2026-05-06-2d8d58
 date: '2026-05-06'
-description: 'Windsurf · 2026-05-06 · Agent Mode: Improved reliability of Devin Local
-  agent'
+description: 'Windsurf · 2026-05-06 · Reliability and Performance: Improved reliability
+  of Devin Local agent'
 diffusion:
-  first_in_tracked: '[[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents,
-    new docs]]'
+  first_in_tracked: '[[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening
+    Projects is now much faster]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 1035
+  lag_days: 2725
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
-  theme: agent-mode
+  theme: reliability-performance
   tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: change
-machine_hash: 29c49aee4e9b08e1403510b587f419f51752a96ae41a2ab832729c360a1c215d
+machine_hash: 0efb5362bfba400f190c7615a88e3d81e5c2293fa468e17cf6761f693da81971
 product: windsurf
 product_name: Windsurf
 record:
@@ -38,19 +38,27 @@ record:
   slug: improved-reliability-of-devin-local-agent
   source_release: windsurf-2026-05-06-v2-2-17-cdf424d7
   source_type: windsurf_changelog
-  theme: agent-mode
+  theme: reliability-performance
+  theme_resolution: evidence-bound-semantic-review-v1
+  theme_review:
+    rationale: Only improved reliability is announced; agent identifies the affected
+      component.
+    reviewed_on: '2026-11-10'
+    reviewer: Codex · archived-evidence semantic review
+    source_sha256: c2018d59f39b6098936b1a06ab7de52e3ee769aa41a6904a89d0c17f446aedc2
+    theme: reliability-performance
   title: Improved reliability of Devin Local agent
   type: change
 related_changes:
-- '[[Changes/Notion/2026-05-05-scale-agents-with-built-in-guardrails|Scale agents
-  with built-in guardrails]]'
-- '[[Changes/GitHub Copilot CLI/2026-05-06-add-rubber-duck-agent-for-gpt-sessions-powered-by-claude-available-in-experiment|Add
-  rubber-duck agent for GPT sessions, powered by Claude (available in /experimental)]]'
-- '[[Changes/Notion/2026-05-06-custom-agents-now-have-a-dedicated-place-in-your-library-use-the-custom-agent-di|Custom
-  Agents now have a dedicated place in your Library]]'
+- '[[Changes/Microsoft 365 Copilot/2026-05-05-ai-generated-survey-insights-with-copilot-highlights-web-viva-glint|AI-generated
+  survey insights with Copilot Highlights Web (Viva Glint)]]'
+- '[[Changes/Ollama/2026-05-05-gemma-4-mtp-speculative-decoding-is-now-supported-on-macs-this-can-give-over-a-2|Gemma
+  4 MTP speculative decoding is now supported on Macs]]'
+- '[[Changes/Claude Code/2026-05-06-updated-the-tui-fullscreen-startup-banner-to-describe-additional-renderer-benefi|Updated
+  the /tui fullscreen startup banner to describe additional renderer…]]'
 source_release: '[[Releases/Windsurf/windsurf-2026-05-06-v2-2-17-cdf424d7|windsurf-2026-05-06-v2-2-17-cdf424d7]]'
 source_type: windsurf_changelog
-theme: agent-mode
+theme: reliability-performance
 title: Improved reliability of Devin Local agent
 type: change
 ---
@@ -58,7 +66,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # Improved reliability of Devin Local agent
 
-**Windsurf** · 2026-05-06 · [[Themes/agent-mode|Agent Mode]] · [Official source](https://docs.devin.ai/desktop/changelog#v2-2-17) · from [[Releases/Windsurf/windsurf-2026-05-06-v2-2-17-cdf424d7|v2.2.17]]
+**Windsurf** · 2026-05-06 · [[Themes/reliability-performance|Reliability and Performance]] · [Official source](https://docs.devin.ai/desktop/changelog#v2-2-17) · from [[Releases/Windsurf/windsurf-2026-05-06-v2-2-17-cdf424d7|v2.2.17]]
+
+Theme classification reviewed: 2026-11-10 · Codex · archived-evidence semantic review. This is not a capability launch-date review.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -76,16 +86,16 @@ type: change
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Agent Mode
+## Nearby in Reliability and Performance
 
-- Earlier: 2026-05-06 · Notion · [[Changes/Notion/2026-05-06-custom-agents-now-have-a-dedicated-place-in-your-library-use-the-custom-agent-di|Custom Agents now have a dedicated place in your Library]]
-- Later: 2026-05-07 · Codex CLI · [[Changes/Codex CLI/2026-05-07-5-agent-mode-changes-in-rust-v0-129-0|5 Agent Mode changes in rust-v0.129.0]]
+- Earlier: 2026-05-06 · Claude Code · [[Changes/Claude Code/2026-05-06-updated-the-tui-fullscreen-startup-banner-to-describe-additional-renderer-benefi|Updated the /tui fullscreen startup banner to describe additional renderer…]]
+- Later: 2026-05-07 · Claude Code · [[Changes/Claude Code/2026-05-07-improved-memory-usage-by-releasing-warm-spare-background-workers-under-memory-pr|Improved memory usage by releasing warm-spare background workers under memory pressure]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 2016a77baf83daf2904f2a2c5a4d0ca6280ddbc1fba14265141c91da0a987503
+machine_hash: 885bfe76d178ef4bf8974114811d2f38989bd032f168902d987cc19509603997
 product: raycast
 product_name: Raycast
 record:
@@ -76,6 +76,8 @@ type: change
 # Today we are releasing the first iteration of our Emoji Picker 🎉 to help you express…
 
 **Raycast** · 2025-03-14 · [[Themes/interface-experience|Interface Experience]] · Launch · [Official source](https://www.raycast.com/changelog/windows/0-19) · from [[Releases/Raycast/raycast-2025-03-14-windows-0-19-02e5b95a|Raycast windows 0.19]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -114,7 +116,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 7576172bcfb20feba71217aea95b0cd77bdaeb8fdaf7b6340c88bfc22da7bd9d
+machine_hash: 2e66840705b34115aedad7ccc7de92e03903969c0159037dcd2db4a2abbb1d16
 product: devin
 product_name: Devin
 record:
@@ -44,8 +44,8 @@ record:
   title: Teams Polish
   type: change
 related_changes:
-- '[[Changes/Claude Code/2026-08-13-hardened-the-auto-generated-cross-session-messaging-socket-directory-on-shared-t|Hardened
-  the auto-generated cross-session messaging socket directory on shared /tmp]]'
+- '[[Changes/Lovable/2026-08-13-build-dashboards-from-your-snowflake-semantic-views|Build
+  dashboards from your Snowflake semantic views]]'
 - '[[Changes/Windsurf/2026-08-13-devin-local|Devin Local]]'
 - '[[Changes/Devin/2026-08-14-preview-toolbar-improvements|Preview Toolbar Improvements]]'
 source_release: '[[Releases/Devin/devin-2026-08-14-2026-08-14-e5550355|devin-2026-08-14-2026-08-14-e5550355]]'
@@ -59,6 +59,8 @@ type: change
 # Teams Polish
 
 **Devin** · 2026-08-14 · [[Themes/collaboration|Collaboration]] · Launch · [Official source](https://docs.devin.ai/release-notes/2026) · from [[Releases/Devin/devin-2026-08-14-2026-08-14-e5550355|Devin updates — 2026-08-14]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -92,7 +94,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
+- Earliest classified record in the tracked set (unreviewed): 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

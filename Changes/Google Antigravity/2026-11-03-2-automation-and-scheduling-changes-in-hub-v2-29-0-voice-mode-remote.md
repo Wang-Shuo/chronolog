@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: cbd6c6c3ce97b1cb23e6b18457f2bb9bdf8988a24e96b45fbab35074ccef48e9
+machine_hash: 9d1af926c0e09c3788a465e8d057ec1420d7d876705ef24bbd834e80dccea85d
 product: google-antigravity
 product_name: Google Antigravity
 record:
@@ -64,6 +64,8 @@ type: change
 # 2 Automation and Scheduling changes in HUB v2.29.0 — Voice mode, remote…
 
 **Google Antigravity** · 2026-11-03 · [[Themes/automation-scheduling|Automation and Scheduling]] · Digest · [Official source](https://antigravity.google/releases?tab=hub&version=2.29.0) · from [[Releases/Google Antigravity/google-antigravity-2026-11-03-rel-hub-2-29-0-801b565e|HUB v2.29.0 — Voice mode, remote agents, redesigned Automations, and Jupyter notebook viewer]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -102,7 +104,7 @@ Source: https://antigravity.google/releases?tab=hub&version=2.29.0
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-change-gain-with-volume-automation|Change gain, with volume automation]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-change-gain-with-volume-automation|Change gain, with volume automation]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

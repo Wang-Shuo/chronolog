@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 4ab508474cf3bd02cd1ea587941a05824c93b36fa2acae71af6e3cd5e478f1e0
+machine_hash: c83158577328c25c55ea11dcd9ff88f8b78e0b58d15c7c849c8b372463de9597
 product: kimi-code
 product_name: Kimi Code
 record:
@@ -43,11 +43,10 @@ record:
   title: 2 Agent Mode changes in Kimi Code 0.37.0
   type: change
 related_changes:
+- '[[Changes/ElevenLabs/2026-08-17-elevenagents|ElevenAgents]]'
 - '[[Changes/ElevenLabs/2026-08-17-elevenagents-fdc84e|ElevenAgents]]'
 - '[[Changes/OpenHands/2026-08-17-docs-agents-add-a-repository-map-clarifying-what-belongs-where-by-smolpaws-in-ht|docs(agents):
   add a repository map clarifying what belongs where]]'
-- '[[Changes/Codex CLI/2026-08-18-12-agent-mode-changes-in-rust-v0-148-0|12 Agent
-  Mode changes in rust-v0.148.0]]'
 source_release: '[[Releases/Kimi Code/kimi-code-2026-08-18-0-37-0-94e3b7dd|kimi-code-2026-08-18-0-37-0-94e3b7dd]]'
 source_type: kimi_code_changelog
 theme: agent-mode
@@ -59,6 +58,8 @@ type: change
 # 2 Agent Mode changes in Kimi Code 0.37.0
 
 **Kimi Code** · 2026-08-18 · [[Themes/agent-mode|Agent Mode]] · Digest · [Official source](https://github.com/MoonshotAI/kimi-code/blob/main/docs/en/release-notes/changelog.md) · from [[Releases/Kimi Code/kimi-code-2026-08-18-0-37-0-94e3b7dd|Kimi Code 0.37.0 (2026-08-18)]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -82,14 +83,14 @@ Source: https://github.com/MoonshotAI/kimi-code/blob/main/docs/en/release-notes/
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Agent Mode
 
-- Earlier: 2026-08-18 · Codex CLI · [[Changes/Codex CLI/2026-08-18-12-agent-mode-changes-in-rust-v0-148-0|12 Agent Mode changes in rust-v0.148.0]]
+- Earlier: 2026-08-17 · OpenHands · [[Changes/OpenHands/2026-08-17-docs-agents-add-a-repository-map-clarifying-what-belongs-where-by-smolpaws-in-ht|docs(agents): add a repository map clarifying what belongs where]]
 - Later: 2026-08-19 · Claude Code · [[Changes/Claude Code/2026-08-19-4-agent-mode-changes-in-v2-1-236|4 Agent Mode changes in v2.1.236]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

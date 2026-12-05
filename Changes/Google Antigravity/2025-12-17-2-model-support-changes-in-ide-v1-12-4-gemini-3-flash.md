@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: c6efbf3ed7fb3f09416c0121365a6c45ffcc28b9c77d09b978e80144700616aa
+machine_hash: 91fa217e93488decd4fec2d06652a9b4634d5e13200dba5146e671883e4433dc
 product: google-antigravity
 product_name: Google Antigravity
 record:
@@ -60,6 +60,8 @@ type: change
 # 2 Model Support changes in IDE v1.12.4 — Gemini 3 Flash
 
 **Google Antigravity** · 2025-12-17 · [[Themes/model-support|Model Support]] · Digest · [Official source](https://antigravity.google/releases?tab=ide&version=1.12.4) · from [[Releases/Google Antigravity/google-antigravity-2025-12-17-rel-ide-1-12-4-cf0ff614|IDE v1.12.4 — Gemini 3 Flash]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -90,7 +92,7 @@ Source: https://antigravity.google/releases?tab=ide&version=1.12.4
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

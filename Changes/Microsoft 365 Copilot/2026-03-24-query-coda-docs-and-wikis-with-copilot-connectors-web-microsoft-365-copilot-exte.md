@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 98046cba4cdb3f7ed3391ecb17e692a68b6ac9f774f7f26ae0e323f93ee1afd0
+machine_hash: c60be77f80736af1d2bd9c08bd48db6d55778df543573ff8a205fc3f0c2ce3ac
 product: microsoft-365-copilot
 product_name: Microsoft 365 Copilot
 record:
@@ -43,7 +43,7 @@ record:
   title: Query Coda docs and wikis with Copilot connectors…
   type: change
 related_changes:
-- '[[Changes/ElevenLabs/2026-03-23-sdk-releases|SDK Releases]]'
+- '[[Changes/ElevenLabs/2026-03-23-workspaces|Workspaces]]'
 - '[[Changes/GitHub Copilot CLI/2026-03-23-6-apps-and-integrations-changes-in-v1-0-11|6
   Apps and Integrations changes in v1.0.11]]'
 - '[[Changes/Gemini CLI/2026-03-24-5-apps-and-integrations-changes-in-v0-35-0|5 Apps
@@ -59,6 +59,8 @@ type: change
 # Query Coda docs and wikis with Copilot connectors…
 
 **Microsoft 365 Copilot** · 2026-03-24 · [[Themes/apps-integrations|Apps and Integrations]] · Launch · [Official source](https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes#march-24-2026) · from [[Releases/Microsoft 365 Copilot/microsoft-365-copilot-2026-03-24-2026-03-24-bbda4f48|Microsoft 365 Copilot updates — 2026-03-24]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -95,7 +97,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

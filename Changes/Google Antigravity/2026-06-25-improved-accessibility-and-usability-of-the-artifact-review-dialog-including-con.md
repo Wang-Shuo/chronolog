@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 8e1d075f894d652eef98b6c991df3f222b501e80cced60a0dd412e1df31fd5bd
+machine_hash: 1dcae5d9b156f4c65926c4b8417135ac20710ac2c26b5832260e443a6db53a7d
 product: google-antigravity
 product_name: Google Antigravity
 record:
@@ -60,6 +60,8 @@ type: change
 # Improved accessibility and usability of the artifact review dialog, including…
 
 **Google Antigravity** · 2026-06-25 · [[Themes/accessibility-localization|Accessibility and Localization]] · [Official source](https://antigravity.google/releases?tab=hub&version=2.2.1) · from [[Releases/Google Antigravity/google-antigravity-2026-06-25-rel-hub-2-2-1-521749ad|HUB v2.2.1 — Antigravity Guide, audio support, search improvements, and performance fixes]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -94,7 +96,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-11-19 · Raycast · [[Changes/Raycast/2020-11-19-improved-searching-for-localized-application-and-preference-names|Improved searching for localized application and preference names]]
+- Earliest classified record in the tracked set (unreviewed): 2020-11-19 · Raycast · [[Changes/Raycast/2020-11-19-improved-searching-for-localized-application-and-preference-names|Improved searching for localized application and preference names]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

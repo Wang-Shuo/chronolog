@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 3b91913bc008c9df0969dc93a8962e37e63edb2a51b33e026b69983a90b8ee3b
+machine_hash: d38cb3d94b32ab31307b66b8876f99c13b01748f4232ad5db3d888b51bd15268
 product: midjourney
 product_name: Midjourney
 record:
@@ -60,7 +60,8 @@ record:
   title: ORGANIZE Dragging images to a folder works with the sidebar collapsed
   type: change
 related_changes:
-- '[[Changes/Devin/2026-09-16-reboot-vm-from-the-sidebar|Reboot VM from the Sidebar]]'
+- '[[Changes/Devin/2026-09-16-copied-messages-keep-their-formatting|Copied Messages
+  Keep Their Formatting]]'
 - '[[Changes/GitHub Copilot CLI/2026-09-16-3-interface-experience-changes-in-v1-0-85|3
   Interface Experience changes in v1.0.85]]'
 - '[[Changes/Lovable/2026-09-16-updated-chat-actions-menu-in-projects|Updated Chat
@@ -76,6 +77,8 @@ type: change
 # ORGANIZE Dragging images to a folder works with the sidebar collapsed
 
 **Midjourney** · 2026-09-16 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://updates.midjourney.com/alpha-changelog-9-16-26/) · from [[Releases/Midjourney/midjourney-2026-09-16-https-updates-midjourney-com-alpha-changelog-9-16-26-6cfac023|Alpha Changelog - 9/16/26]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -110,7 +113,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

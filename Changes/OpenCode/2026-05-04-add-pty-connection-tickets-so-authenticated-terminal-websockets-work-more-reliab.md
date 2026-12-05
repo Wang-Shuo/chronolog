@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 21d7bd039866624494f35bea4b11105d1c3ebeab69319796898893c826a7003e
+machine_hash: 9f9f6e86703023b658f65957ece27db385271e51bdc1522e910dfc1dd8b53ba2
 product: opencode
 product_name: OpenCode
 record:
@@ -60,6 +60,8 @@ type: change
 # Add PTY connection tickets so authenticated terminal websockets work more reliably…
 
 **OpenCode** · 2026-05-04 · [[Themes/developer-workflow|Developer Workflow]] · Launch · [Official source](https://opencode.ai/changelog/v1.14.34) · from [[Releases/OpenCode/opencode-2026-05-04-v1-14-34-e9ee3a7c|v1.14.34]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -91,7 +93,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
+- Earliest classified record in the tracked set (unreviewed): 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

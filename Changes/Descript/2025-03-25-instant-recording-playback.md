@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: e789758c7bfef4df451b72f6d981d83a7e5091be296ed3a78e4925c6aac8f703
+machine_hash: 90b8f73795d2f2537be5a8b215a8d098cd1a2e086aa501420485157aea39d1df
 product: descript
 product_name: Descript
 record:
@@ -70,6 +70,8 @@ type: change
 # Instant recording playback
 
 **Descript** · 2025-03-25 · [[Themes/interface-experience|Interface Experience]] · Launch · [Official source](https://feedback.descript.com/changelog/release-version-111) · from [[Releases/Descript/descript-2025-03-25-67e2f0e02b7c9f658ffc55c9-c954b6e3|Release Version 111]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -97,7 +99,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

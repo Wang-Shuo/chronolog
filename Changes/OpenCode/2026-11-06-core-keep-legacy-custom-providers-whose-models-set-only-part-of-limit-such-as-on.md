@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: d22d8074ab38e795a0b29bcacd130a785ac4f87116bf308bd78924e9a35fd07c
+machine_hash: 740a18fefa066ed5a6a1c42400847264427a390393113cc422543587674ec514
 product: opencode
 product_name: OpenCode
 record:
@@ -73,6 +73,8 @@ type: change
 # Core Keep legacy custom providers whose models set only part of limit , such as only…
 
 **OpenCode** · 2026-11-06 · [[Themes/context-window|Context Window]] · [Official source](https://opencode.ai/changelog/v2.2.6) · from [[Releases/OpenCode/opencode-2026-11-06-v2-2-6-b1ac172e|v2.2.6]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -107,7 +109,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

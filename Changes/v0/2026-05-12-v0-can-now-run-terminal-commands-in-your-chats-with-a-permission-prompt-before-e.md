@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 76649f984bdf3dfd7ac8fa835133fb49ab500f6af211124941c4c16a7f9e2d26
+machine_hash: 80cd7c199f5b8f16af1b1994de0f5045f132679b89f8a39a384b9daaa0fa4124
 product: v0
 product_name: v0
 record:
@@ -64,6 +64,8 @@ type: change
 # v0 can now run terminal commands in your chats, with a permission prompt before each one
 
 **v0** · 2026-05-12 · [[Themes/safety-privacy|Safety and Privacy]] · [Official source](https://v0.app/changelog#2026-05-12) · from [[Releases/v0/v0-2026-05-12-2026-05-12-83608f42|Run terminal commands with v0, faster sandboxes, and more]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -93,7 +95,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

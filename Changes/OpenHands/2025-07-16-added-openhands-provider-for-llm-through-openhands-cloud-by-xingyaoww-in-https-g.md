@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 42e147bb0005920471fbce968870910c5ef50cad6feccee861e2ea12a0178661
+machine_hash: d4547dd2e18a9151afcb458f918890c46b2133141ff4d8d09cf0b3324d90e130
 product: openhands
 product_name: OpenHands
 record:
@@ -58,6 +58,8 @@ type: change
 # Added OpenHands provider for LLM through OpenHands Cloud
 
 **OpenHands** · 2025-07-16 · [[Themes/model-support|Model Support]] · [Official source](https://github.com/OpenHands/OpenHands/releases/tag/0.49.0) · from [[Releases/OpenHands/openhands-2025-07-16-0-49-0-github-232847111-e4746322|0.49.0 - 2025-07-16]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,7 +88,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

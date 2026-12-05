@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: ff499b72ecffe152e04a7522321b98bccbb91626a6de38476b71f3acdc6490a5
+machine_hash: 5facaf014570e95de1d5d9f0ae88f7f06b557fce9897114dc805a32cbf47c76b
 product: dify
 product_name: Dify
 record:
@@ -63,6 +63,8 @@ type: change
 # 3 Pricing Model changes in 1.10.1
 
 **Dify** · 2025-11-26 · [[Themes/pricing-model|Pricing Model]] · Digest · [Official source](https://github.com/langgenius/dify/releases/tag/1.10.1) · from [[Releases/Dify/dify-2025-11-26-1-10-1-github-265397441-2aafa784|v1.10.1 – Multi-Database Era Begins: MySQL Joins the Family]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -103,7 +105,7 @@ Source: https://github.com/langgenius/dify/releases/tag/1.10.1
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

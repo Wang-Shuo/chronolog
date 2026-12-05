@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: f4d15bda1cd724571131f2632ccbdfa58cf1afe5694fb5adc14da06341ea3e2f
+machine_hash: df4e7a380f18b185043414f97c3106bd78e423b2ea2510b2d3646cd8a85c3260
 product: descript
 product_name: Descript
 record:
@@ -79,6 +79,8 @@ type: change
 # Animation Curve Presets
 
 **Descript** · 2024-01-22 · [[Themes/interface-experience|Interface Experience]] · Launch · [Official source](https://feedback.descript.com/changelog/release-version-81) · from [[Releases/Descript/descript-2024-01-22-65aeb159eabe4be38d093be8-7f81df0a|Release Version 81]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -117,7 +119,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

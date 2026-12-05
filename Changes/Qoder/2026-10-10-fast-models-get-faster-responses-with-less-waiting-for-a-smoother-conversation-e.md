@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: ecec8ec78d4de57485f1b3c0fbab06e2fef6e08c21303b2ec8544776978f849c
+machine_hash: aae07a543fc78dabdb19697a04647217fc1bc712a9faa07aa02949900dd19a7b
 product: qoder
 product_name: Qoder
 record:
@@ -69,6 +69,8 @@ type: change
 # **Fast models**: Get faster responses with less waiting for a smoother conversation…
 
 **Qoder** · 2026-10-10 · [[Themes/reliability-performance|Reliability and Performance]] · [Official source](https://changelog.qoder.com/app#0.4.4) · from [[Releases/Qoder/qoder-2026-10-10-0-4-4-8f99fc4a|Qoder 0.4.4]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -93,7 +95,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

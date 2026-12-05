@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 34e5ccb1ef50c5f01d7ea4e5ab4092e24db67dc9b92fec633b1e3b149145b109
+machine_hash: 03e6292aa349829030224f777d0132d27e68a473e21153f21261267bd96c33d5
 product: open-webui
 product_name: Open WebUI
 record:
@@ -62,6 +62,8 @@ type: change
 # 2 Files and Data changes in v0.3.31
 
 **Open WebUI** · 2024-10-07 · [[Themes/file-data|Files and Data]] · Digest · [Official source](https://github.com/open-webui/open-webui/releases/tag/v0.3.31) · from [[Releases/Open WebUI/open-webui-2024-10-07-v0-3-31-github-178593547-fa0ff4e2|v0.3.31]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -90,13 +92,13 @@ Source: https://github.com/open-webui/open-webui/releases/tag/v0.3.31
 ## Nearby in Files and Data
 
 - Earlier: 2024-10-03 · AnythingLLM · [[Changes/AnythingLLM/2024-10-03-improve-remove-document-ux-by-shatfield4-in-https-github-com-mintplex-labs-anyth|Improve remove document UX]]
-- Later: 2024-10-21 · Dify · [[Changes/Dify/2024-10-21-2-files-and-data-changes-in-0-10-0|2 Files and Data changes in 0.10.0]]
+- Later: 2024-10-08 · Descript · [[Changes/Descript/2024-10-08-editor-updates|Editor Updates]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-in-document-export-there-s-a-field-where-the-user-can-add-the-number-of-seconds|Timecode offset]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-in-document-export-there-s-a-field-where-the-user-can-add-the-number-of-seconds|Timecode offset]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

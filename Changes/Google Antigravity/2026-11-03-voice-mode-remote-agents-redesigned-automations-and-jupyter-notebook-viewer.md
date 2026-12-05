@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 3b088cfb7339c47e63e6a1f3e1a0e7d17ddb09aa536c4aa88500ab0b02f1366f
+machine_hash: 4c5a53008aa29e5be9d3992e4230de50475d42dab3fc1514950fcb4c4a11ff8b
 product: google-antigravity
 product_name: Google Antigravity
 record:
@@ -77,6 +77,8 @@ type: change
 # Voice mode, remote agents, redesigned Automations, and Jupyter notebook viewer
 
 **Google Antigravity** · 2026-11-03 · [[Themes/voice|Voice and Audio]] · Launch · [Official source](https://antigravity.google/releases?tab=hub&version=2.29.0) · from [[Releases/Google Antigravity/google-antigravity-2026-11-03-rel-hub-2-29-0-801b565e|HUB v2.29.0 — Voice mode, remote agents, redesigned Automations, and Jupyter notebook viewer]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -111,7 +113,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

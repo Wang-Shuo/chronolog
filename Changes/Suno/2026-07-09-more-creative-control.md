@@ -5,10 +5,10 @@ description: 'Suno · 2026-07-09 · Music Generation: Lyricist : Add examples of
   lyrics to save as a "lyricist" that can help you create new lyrics with the same
   vibe'
 diffusion:
-  first_in_tracked: '[[Changes/Descript/2019-12-18-makes-it-easier-to-work-with-music-at-the-top-of-a-composition|Drag
-    pinned tracks into negative time -]]'
+  first_in_tracked: '[[Changes/Descript/2022-06-02-replace-script-track|Replace script
+    track]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 2395
+  lag_days: 1498
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: fdaab151be80e9b9b48760a49ec50e2fd955375827d7660396dfa2c45552e0fc
+machine_hash: 4158e802940daa3f3ffb8200236c13a3b01020c1bff596730c49738009b2f4b9
 product: suno
 product_name: Suno
 record:
@@ -55,11 +55,12 @@ record:
   title: More creative control
   type: change
 related_changes:
-- '[[Changes/OpenClaw/2026-06-30-background-image-video-and-music-results-now-return-to-the-chat-that-requested-t|Background
-  image, video, and music results now return to the chat that requested…]]'
+- '[[Changes/Suno/2026-06-04-share-lyrics-from-the-ios-notes-app-the-app-will-transcribe-the-note-in-the-lyri|Share
+  lyrics from the iOS Notes app]]'
+- '[[Changes/Suno/2026-06-11-our-updated-stem-separation-tool-gives-you-three-ways-to-extract-stems-from-your|Stem
+  Separation improvements]]'
 - '[[Changes/Suno/2026-07-07-answer-4-questions-about-your-team-and-suno-creates-a-song-made-just-for-them|Answer
   4 questions about your team and Suno creates a song made just for them]]'
-- '[[Changes/Suno/2026-07-09-nothing-gets-lost|Nothing gets lost]]'
 source_release: '[[Releases/Suno/suno-2026-07-09-e-lyrics-improvements-on-web-46f49770|suno-2026-07-09-e-lyrics-improvements-on-web-46f49770]]'
 source_type: suno_changelog
 theme: music-generation
@@ -71,6 +72,8 @@ type: change
 # More creative control
 
 **Suno** · 2026-07-09 · [[Themes/music-generation|Music Generation]] · Launch · [Official source](https://suno.com/release-notes/lyrics-improvements-on-web) · from [[Releases/Suno/suno-2026-07-09-e-lyrics-improvements-on-web-46f49770|Lyrics improvements on Web]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,7 +90,7 @@ type: change
 ## Also in this release
 
 - [[Changes/Suno/2026-07-09-real-writing-environment|Real writing environment]] · Interface Experience
-- [[Changes/Suno/2026-07-09-nothing-gets-lost|Nothing gets lost]] · Music Generation
+- [[Changes/Suno/2026-07-09-nothing-gets-lost|Nothing gets lost]] · Editor Experience
 - [[Changes/Suno/2026-07-09-we-ve-redesigned-lyrics-so-that-it-s-even-easier-to-draft-and-iterate|We've redesigned lyrics so that it's even easier to draft and iterate]] · Music Generation
 <!-- chronolog:end -->
 
@@ -101,7 +104,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-12-18 · Descript · [[Changes/Descript/2019-12-18-makes-it-easier-to-work-with-music-at-the-top-of-a-composition|Drag pinned tracks into negative time -]]
+- Earliest classified record in the tracked set (unreviewed): 2022-06-02 · Descript · [[Changes/Descript/2022-06-02-replace-script-track|Replace script track]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

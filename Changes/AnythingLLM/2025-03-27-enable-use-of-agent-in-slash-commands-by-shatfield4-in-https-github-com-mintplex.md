@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: change
-machine_hash: e6cd7ebbf072d9f0e0ac2b442a65b57f665f60aabe8b0e26212c53c9f2b755d0
+machine_hash: ee37a184f7e05a04e66b99c4ed9a1e4d4a1d1d56e3a3ebc121704bf026f297f2
 product: anythingllm
 product_name: AnythingLLM
 record:
@@ -58,6 +58,8 @@ type: change
 # Enable use of @agent in slash commands
 
 **AnythingLLM** · 2025-03-27 · [[Themes/agent-mode|Agent Mode]] · [Official source](https://github.com/Mintplex-Labs/anything-llm/releases/tag/v1.7.8) · from [[Releases/AnythingLLM/anythingllm-2025-03-27-v1-7-8-github-208793104-bed838b8|AnythingLLM v1.7.8]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -85,7 +87,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

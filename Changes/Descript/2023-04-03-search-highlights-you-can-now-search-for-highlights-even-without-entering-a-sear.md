@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: df6e615e61f99f9cb7b0b2e98fc468840c6e98fc03acbb4f62e74f714f8dbb1c
+machine_hash: f8a3658243070c5e9cc08ecf2afb2ea0904da5fa2341b9316edd3f6827768a3e
 product: descript
 product_name: Descript
 record:
@@ -45,7 +45,8 @@ record:
   title: '**Search highlights**: You can now search for highlights even without entering…'
   type: change
 related_changes:
-- '[[Changes/Raycast/2023-03-29-quick-paste-insert|Quick Paste/Insert]]'
+- '[[Changes/Raycast/2023-03-29-root-search-parallels-apps-are-now-automatically-discovered-and-can-be-opened-in|Root
+  Search: Parallels apps are now automatically discovered and can be opened…]]'
 - '[[Changes/Cursor/2023-03-30-cleaned-up-chat-styling|Cleaned up chat styling]]'
 - '[[Changes/Descript/2023-04-03-export-scene-you-can-now-export-just-the-selected-scene-by-selecting-a-scene-and|Export
   scene: You can now export just the selected scene by selecting a scene…]]'
@@ -60,6 +61,8 @@ type: change
 # **Search highlights**: You can now search for highlights even without entering…
 
 **Descript** · 2023-04-03 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://feedback.descript.com/changelog/version-61-release) · from [[Releases/Descript/descript-2023-04-03-642b4b58d4e427111084d8d3-b4b64d98|Version 61 Release]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -85,7 +88,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

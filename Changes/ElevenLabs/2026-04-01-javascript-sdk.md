@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 62d2d07bf7245c987b9e5099a17877e10e2faee66e0c07f63816e1638106bd97
+machine_hash: 6f013be46c48ef4a4c0a90dc62b4ac550fa6ba6ff5dac02cd051379abee051a3
 product: elevenlabs
 product_name: ElevenLabs
 record:
@@ -68,6 +68,8 @@ type: change
 # JavaScript SDK
 
 **ElevenLabs** · 2026-04-01 · [[Themes/multimodal|Multimodal Input]] · Launch · [Official source](https://elevenlabs.io/docs/changelog/2026/4/1) · from [[Releases/ElevenLabs/elevenlabs-2026-04-01-2026-04-01-d4336c3f|ElevenLabs updates — 2026-04-01]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -85,13 +87,12 @@ type: change
 - [[Changes/ElevenLabs/2026-04-01-python-sdk|Python SDK]] · Voice and Audio
 - [[Changes/ElevenLabs/2026-04-01-elevenagents|ElevenAgents]] · Agent Mode
 - [[Changes/ElevenLabs/2026-04-01-elevenagents-2b20f8|ElevenAgents]] · Apps and Integrations
-- [[Changes/ElevenLabs/2026-04-01-packages|Packages]] · Agent Mode
-- [[Changes/ElevenLabs/2026-04-01-voices|Voices]] · Voice and Audio
+- [[Changes/ElevenLabs/2026-04-01-packages|Packages]] · Apps and Integrations
+- [[Changes/ElevenLabs/2026-04-01-voices|Voices]] · Collaboration
 - [[Changes/ElevenLabs/2026-04-01-voices-7b77ff|Voices]] · Voice and Audio
 - [[Changes/ElevenLabs/2026-04-01-speech-to-text-8868d1|Speech to Text]] · Voice and Audio
 - [[Changes/ElevenLabs/2026-04-01-new-endpoints|New Endpoints]] · Agent Mode
 - [[Changes/ElevenLabs/2026-04-01-music|Music]] · Multimodal Input
-- [[Changes/ElevenLabs/2026-04-01-sdk-releases|SDK Releases]] · Apps and Integrations
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
@@ -104,7 +105,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

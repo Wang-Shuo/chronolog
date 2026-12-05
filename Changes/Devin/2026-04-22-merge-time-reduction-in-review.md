@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: ec7c0f0b130fa346482c1849ddf4ca292c125132bdbd302d9f41eb0f74d6671c
+machine_hash: fd49da6fceaf86cddaabbd959470685be698725b96587d42d067441f45320351
 product: devin
 product_name: Devin
 record:
@@ -43,10 +43,10 @@ record:
   title: Merge Time Reduction in Review
   type: change
 related_changes:
-- '[[Changes/Granola/2026-04-21-granola-chat-is-rebuilt-to-be-agentic-faster-across-your-notes-team-space-and-wh|Granola
-  Chat just got smarter]]'
 - '[[Changes/Open WebUI/2026-04-21-24-reliability-and-performance-changes-in-v0-9-0|24
   Reliability and Performance changes in v0.9.0]]'
+- '[[Changes/Windsurf/2026-04-21-improved-reliability-of-devin-cloud-connections-in-windsurf|Improved
+  reliability of Devin Cloud connections in Windsurf]]'
 - '[[Changes/Claude Code/2026-04-22-2-reliability-and-performance-changes-in-v2-1-117|2
   Reliability and Performance changes in v2.1.117]]'
 source_release: '[[Releases/Devin/devin-2026-04-22-2026-04-22-8c23fa3b|devin-2026-04-22-2026-04-22-8c23fa3b]]'
@@ -60,6 +60,8 @@ type: change
 # Merge Time Reduction in Review
 
 **Devin** · 2026-04-22 · [[Themes/reliability-performance|Reliability and Performance]] · Launch · [Official source](https://docs.devin.ai/release-notes/2026) · from [[Releases/Devin/devin-2026-04-22-2026-04-22-8c23fa3b|Devin updates — 2026-04-22]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -88,7 +90,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

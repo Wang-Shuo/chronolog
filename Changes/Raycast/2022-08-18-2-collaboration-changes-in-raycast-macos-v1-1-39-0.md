@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 9d3b0b0a74ca302cbefe1d41e88a5c19435a9f9eea11b16009cb77a4f7da4fe3
+machine_hash: e255e53b4ecd2cb1ce5fdb58af5a8449913eee9286ef3695426afc193adb5207
 product: raycast
 product_name: Raycast
 record:
@@ -58,6 +58,8 @@ type: change
 # 2 Collaboration changes in Raycast macos-v1 1.39.0
 
 **Raycast** · 2022-08-18 · [[Themes/collaboration|Collaboration]] · Digest · [Official source](https://www.raycast.com/changelog/macos-v1/1-39-0) · from [[Releases/Raycast/raycast-2022-08-18-macos-v1-1-39-0-43884639|Raycast macos-v1 1.39.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -88,7 +90,7 @@ Source: https://www.raycast.com/changelog/macos-v1/1-39-0
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
+- Earliest classified record in the tracked set (unreviewed): 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

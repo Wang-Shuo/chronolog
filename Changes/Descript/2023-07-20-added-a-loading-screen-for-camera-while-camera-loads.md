@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: be9e6f3dfc70fe7854e9842f96c723f8bb08e44f91e6b946b86cc12b08303d26
+machine_hash: 31459b7b50462846abf81ad4b3e886bb8fcba9a2574cc1045403c89734680403
 product: descript
 product_name: Descript
 record:
@@ -56,6 +56,8 @@ type: change
 # Added a loading screen for camera while camera loads
 
 **Descript** · 2023-07-20 · [[Themes/multimodal|Multimodal Input]] · [Official source](https://feedback.descript.com/changelog/patch-release-6816) · from [[Releases/Descript/descript-2023-07-20-64b88d841ef5516d60bad10e-51061434|Patch Release 68.1.6]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -78,7 +80,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

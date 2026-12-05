@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 151cca33bf9a144f57d25ce167f82ffde912a1dddbdafc23f86e05c856fca817
+machine_hash: a1f5d3fe5b3dbff9420c9e16812d2507aeaa3201e63aaab0acc306e58864b074
 product: gemini
 product_name: Gemini
 record:
@@ -66,6 +66,12 @@ record:
   source_release: gemini-2025-03-18-2025-03-18-ed299ed0
   source_type: gemini_changelog
   theme: file-data
+  theme_review:
+    rationale: The archived excerpt supports this product/theme scope.
+    reviewed_on: '2026-11-10'
+    reviewer: Codex · archived-evidence semantic review
+    source_sha256: 7b2b72a486fc42d977af2597d63475f366a075c06773a171b5eb73295123bb98
+    theme: file-data
   title: Try Canvas, a new way to collaborate with Gemini
   type: change
 related_changes:
@@ -85,6 +91,8 @@ type: change
 # Try Canvas, a new way to collaborate with Gemini
 
 **Gemini** · 2025-03-18 · [[Themes/file-data|Files and Data]] · Launch · [Official source](https://gemini.google/us/release-notes/?hl=en) · from [[Releases/Gemini/gemini-2025-03-18-2025-03-18-ed299ed0|Gemini updates — 2025-03-18]]
+
+Theme classification reviewed: 2026-11-10 · Codex · archived-evidence semantic review. This is not a capability launch-date review.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -111,7 +119,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-in-document-export-there-s-a-field-where-the-user-can-add-the-number-of-seconds|Timecode offset]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-in-document-export-there-s-a-field-where-the-user-can-add-the-number-of-seconds|Timecode offset]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

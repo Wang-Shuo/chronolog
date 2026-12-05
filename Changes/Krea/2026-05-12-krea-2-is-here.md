@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 92cfd352348448dd310e7dcb665664d1a853b51b23b8c4b5333ec93f215fd83a
+machine_hash: 0d623cc3438ac3cee0d169393b6af450f538faeb71d9c2899405fec97b1a5abf
 product: krea
 product_name: Krea
 record:
@@ -49,10 +49,10 @@ record:
   title: Krea 2 is here
   type: change
 related_changes:
+- '[[Changes/OpenCode/2026-05-11-2-model-support-changes-in-v1-14-48-1|2 Model Support
+  changes in v1.14.48 + 1]]'
 - '[[Changes/Dify/2026-05-12-2-model-support-changes-in-1-14-1|2 Model Support changes
   in 1.14.1]]'
-- '[[Changes/Gemini CLI/2026-05-12-5-model-support-changes-in-v0-42-0|5 Model Support
-  changes in v0.42.0]]'
 - '[[Changes/GitHub Copilot CLI/2026-05-12-display-a-warning-when-the-cli-version-is-deprecated-and-premium-model-access-ma|Display
   a warning when the CLI version is deprecated and premium model access may be lost]]'
 source_release: '[[Releases/Krea/krea-2026-05-12-2026-05-12-krea-2-is-here-5f5bdd8a|krea-2026-05-12-2026-05-12-krea-2-is-here-5f5bdd8a]]'
@@ -66,6 +66,8 @@ type: change
 # Krea 2 is here
 
 **Krea** · 2026-05-12 · [[Themes/model-support|Model Support]] · Launch · [Official source](https://www.krea.ai/docs/changelog) · from [[Releases/Krea/krea-2026-05-12-2026-05-12-krea-2-is-here-5f5bdd8a|Krea 2 is here]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -90,7 +92,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

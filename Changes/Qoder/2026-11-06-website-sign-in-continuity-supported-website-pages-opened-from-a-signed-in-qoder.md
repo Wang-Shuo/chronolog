@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: afbabddf73322c9a78352f167ad1af524809ece4fc7408a7d259746e53276f38
+machine_hash: 98f7251fd56dbb98a2406c1c5a3ff91ee5abb6c12dd09f59756fb589e2d6f537
 product: qoder
 product_name: Qoder
 record:
@@ -64,6 +64,8 @@ type: change
 # **Website sign-in continuity**
 
 **Qoder** · 2026-11-06 · [[Themes/account-access|Account and Access]] · [Official source](https://changelog.qoder.com/app#0.5.6) · from [[Releases/Qoder/qoder-2026-11-06-0-5-6-380e4610|Qoder 0.5.6]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -89,7 +91,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

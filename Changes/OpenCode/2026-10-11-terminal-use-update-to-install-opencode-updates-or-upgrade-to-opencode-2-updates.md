@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 0566002b54ce7abce2ff076527ab483c6591f17f2ce5baf5329a33b50c18b3fd
+machine_hash: a52761f401e467de720e40b9682b81efef309a400639f504006b12819040ea18
 product: opencode
 product_name: OpenCode
 record:
@@ -59,6 +59,8 @@ type: change
 # Terminal Use /update to install OpenCode updates or upgrade to OpenCode 2
 
 **OpenCode** · 2026-10-11 · [[Themes/developer-workflow|Developer Workflow]] · [Official source](https://opencode.ai/changelog/v1.19.0) · from [[Releases/OpenCode/opencode-2026-10-11-v1-19-0-1387cb0b|v1.19.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -83,7 +85,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
+- Earliest classified record in the tracked set (unreviewed): 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

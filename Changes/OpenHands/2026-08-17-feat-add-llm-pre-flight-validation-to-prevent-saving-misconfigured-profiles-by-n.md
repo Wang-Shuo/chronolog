@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 8bb50063f348c8b2cb9006e46801584c603c13a0e64937e7fa901f64c8a97735
+machine_hash: 6197d3324a56c634ae5082b54c3499675f2693465ba52c4d316a9b30c939e53c
 product: openhands
 product_name: OpenHands
 record:
@@ -59,6 +59,8 @@ type: change
 # feat: add LLM pre-flight validation to prevent saving misconfigured profiles
 
 **OpenHands** · 2026-08-17 · [[Themes/model-support|Model Support]] · [Official source](https://github.com/OpenHands/OpenHands/releases/tag/v1.14.0) · from [[Releases/OpenHands/openhands-2026-08-17-v1-14-0-github-371966965-402951e4|v1.14.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,7 +88,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

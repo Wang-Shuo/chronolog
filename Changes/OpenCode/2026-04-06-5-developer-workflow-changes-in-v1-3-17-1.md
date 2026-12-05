@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: ec7c2e27bcba89b34f6ac85136f658a4a42575867ed499f9f0b345ab024d553d
+machine_hash: 08ea90b06e84c0b6e4606a368570eee5f260e2d32342bb5a9da6912ad1a194bf
 product: opencode
 product_name: OpenCode
 record:
@@ -66,6 +66,8 @@ type: change
 # 5 Developer Workflow changes in v1.3.17 + 1
 
 **OpenCode** · 2026-04-06 · [[Themes/developer-workflow|Developer Workflow]] · Digest · [Official source](https://opencode.ai/changelog/v1.3.17) · from [[Releases/OpenCode/opencode-2026-04-06-v1-3-17-b9ca7e8d|v1.3.17 + 1]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -98,13 +100,13 @@ Source: https://opencode.ai/changelog/v1.3.17
 ## Nearby in Developer Workflow
 
 - Earlier: 2026-04-04 · OpenCode · [[Changes/OpenCode/2026-04-04-5-developer-workflow-changes-in-v1-3-15-1|5 Developer Workflow changes in v1.3.15 + 1]]
-- Later: 2026-04-07 · Raycast · [[Changes/Raycast/2026-04-07-calculator-new-calculator-command|Calculator : New Calculator command]]
+- Later: 2026-04-08 · Claude Code · [[Changes/Claude Code/2026-04-08-3-developer-workflow-changes-in-v2-1-97|3 Developer Workflow changes in v2.1.97]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
+- Earliest classified record in the tracked set (unreviewed): 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

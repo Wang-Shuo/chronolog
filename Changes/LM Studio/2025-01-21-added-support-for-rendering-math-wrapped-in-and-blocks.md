@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 4f98e3628705e4f969832d538e8446cc335e73ef62418f55a6798fa1a204e4e2
+machine_hash: caadb934ca918135462861b1b5293a03c605507925bc72c700b89b2deefd8964
 product: lm-studio
 product_name: LM Studio
 record:
@@ -62,6 +62,8 @@ type: change
 # Added support for rendering math wrapped in `\[ ... \]` and `\( ... \)` blocks
 
 **LM Studio** · 2025-01-21 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://lmstudio.ai/changelog/lmstudio/lmstudio-v0.3.8) · from [[Releases/LM Studio/lm-studio-2025-01-21-0-3-8-cd3735ae|LM Studio 0.3.8]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,7 +89,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

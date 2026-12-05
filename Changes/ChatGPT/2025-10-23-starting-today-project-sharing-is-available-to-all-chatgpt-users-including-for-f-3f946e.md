@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 07eb2f931f31759b6af5340f6c7d3bba174f4a842df94a404d6591d3f05f89e5
+machine_hash: 5992c5ea992027fb8f16f78178e25feddbe1f52074248ce998fb74ef1636e1c1
 product: chatgpt
 product_name: ChatGPT
 record:
@@ -93,6 +93,8 @@ type: change
 # Starting today, project sharing is available to all ChatGPT users, including…
 
 **ChatGPT** · 2025-10-23 · [[Themes/mobile-desktop|Mobile and Desktop]] · [Official source](https://help.openai.com/en/articles/6825453-chatgpt-release-notes#shared-projects) · from [[Releases/ChatGPT/chatgpt-2025-10-23-shared-projects-217fa07d|Shared projects]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -130,7 +132,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

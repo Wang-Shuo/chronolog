@@ -5,10 +5,10 @@ description: 'Suno · 2026-08-07 · Music Generation: We brought Voices to both 
   and Android. Record your voice once and use it on any song. Now available to try
   on free…'
 diffusion:
-  first_in_tracked: '[[Changes/Descript/2019-12-18-makes-it-easier-to-work-with-music-at-the-top-of-a-composition|Drag
-    pinned tracks into negative time -]]'
+  first_in_tracked: '[[Changes/Descript/2022-06-02-replace-script-track|Replace script
+    track]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 2424
+  lag_days: 1527
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 763da0a129f5cf7f78ebadd1b844e57c8706954dba58b3322fbf50abb8fbee35
+machine_hash: 333d94d21a1f8d71b26a67746977f9695df1a5e1aa407fa26ed069a6679cd2e0
 product: suno
 product_name: Suno
 record:
@@ -54,10 +54,10 @@ record:
   title: We brought Voices to both iOS and Android
   type: change
 related_changes:
+- '[[Changes/Suno/2026-07-15-suno-now-lives-in-your-imessage-keyboard-ios-users-can-create-and-send-songs-and|Suno
+  now lives in your iMessage keyboard. iOS users can create and send songs…]]'
 - '[[Changes/Suno/2026-07-20-drag-the-new-duration-slider-in-the-create-form-to-pick-your-song-length|Duration
   Slider on Web]]'
-- '[[Changes/HeyGen/2026-07-23-result-one-prompt-produces-a-complete-video-presenter-b-roll-captions-music-and|Result:
-  One prompt produces a complete video: presenter, B-roll, captions, music…]]'
 - '[[Changes/Suno/2026-07-31-songs-that-look-as-good-as-they-sound|Songs that look
   as good as they sound]]'
 source_release: '[[Releases/Suno/suno-2026-08-07-e-updates-to-voices-f1709b3a|suno-2026-08-07-e-updates-to-voices-f1709b3a]]'
@@ -71,6 +71,8 @@ type: change
 # We brought Voices to both iOS and Android
 
 **Suno** · 2026-08-07 · [[Themes/music-generation|Music Generation]] · [Official source](https://suno.com/release-notes/updates-to-voices) · from [[Releases/Suno/suno-2026-08-07-e-updates-to-voices-f1709b3a|Updates to Voices]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -95,7 +97,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-12-18 · Descript · [[Changes/Descript/2019-12-18-makes-it-easier-to-work-with-music-at-the-top-of-a-composition|Drag pinned tracks into negative time -]]
+- Earliest classified record in the tracked set (unreviewed): 2022-06-02 · Descript · [[Changes/Descript/2022-06-02-replace-script-track|Replace script track]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

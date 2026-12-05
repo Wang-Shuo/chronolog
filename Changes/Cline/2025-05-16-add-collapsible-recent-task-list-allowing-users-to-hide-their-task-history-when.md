@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: ee77b77efb34283d102cfd59b049557e923eacb7ff9fe9d79e2ce19e5cf7942f
+machine_hash: 8e0945440e86e8a1e3491b90a6067737616192c889e6b7eb92bfbeee212fc8dc
 product: cline
 product_name: Cline
 record:
@@ -42,7 +42,8 @@ record:
   title: Add collapsible recent task list, allowing users to hide their task history…
   type: change
 related_changes:
-- '[[Changes/Notion/2025-05-13-top-teams-love-notion-ai|Top teams love Notion AI]]'
+- '[[Changes/Lovable/2025-05-09-project-visibility-settings-have-returned-to-team-workspaces-but-will-be-disable|Project
+  visibility settings have returned to team workspaces, but will be disabled for now]]'
 - '[[Changes/Notion/2025-05-13-research-mode-drafts-detailed-docs-in-minutes|Research
   mode drafts detailed docs in minutes]]'
 - '[[Changes/Granola/2025-05-14-introducing-the-next-chapter-for-granola-bringing-all-your-team-s-conversations|Granola
@@ -58,6 +59,8 @@ type: change
 # Add collapsible recent task list, allowing users to hide their task history…
 
 **Cline** · 2025-05-16 · [[Themes/collaboration|Collaboration]] · [Official source](https://github.com/cline/cline/releases/tag/v3.16.0) · from [[Releases/Cline/cline-2025-05-16-v3-16-0-github-219219393-255497c4|v3.16.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -83,7 +86,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
+- Earliest classified record in the tracked set (unreviewed): 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

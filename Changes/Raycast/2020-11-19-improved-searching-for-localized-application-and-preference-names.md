@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 186628b24011af5b58b40f9d98ac830219f2cb429a8cff45693040cbbc170537
+machine_hash: ac27cf1817c2eb81749002f66c4ade311f8bd7dead77755e8b8a40e0614e102f
 product: raycast
 product_name: Raycast
 record:
@@ -53,6 +53,8 @@ type: change
 # Improved searching for localized application and preference names
 
 **Raycast** · 2020-11-19 · [[Themes/accessibility-localization|Accessibility and Localization]] · [Official source](https://www.raycast.com/changelog/macos-v1/1-2-0) · from [[Releases/Raycast/raycast-2020-11-19-macos-v1-1-2-0-98d3e3c5|Raycast macos-v1 1.2.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -65,7 +67,7 @@ type: change
 ## Also in this release
 
 - [[Changes/Raycast/2020-11-19-we-now-prevent-the-app-from-silently-being-terminated-by-macos-under-certain-con|We now prevent the app from silently being terminated by macOS under certain conditions]] · Mobile and Desktop
-- [[Changes/Raycast/2020-11-19-feature-previews|Feature Previews]] · Editor Experience
+- [[Changes/Raycast/2020-11-19-feature-previews|Feature Previews]] · Interface Experience
 - [[Changes/Raycast/2020-11-19-github-repository-search|GitHub Repository Search]] · Developer Workflow
 - [[Changes/Raycast/2020-11-19-2-other-changes-in-raycast-macos-v1-1-2-0|2 other changes in Raycast macos-v1 1.2.0]] · Other changes
 <!-- chronolog:end -->
@@ -79,7 +81,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry among the 45 tracked products.
+- Earliest classified record among the 45 tracked products (unreviewed; not a capability launch date).
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

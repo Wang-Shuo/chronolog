@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: a63f7e21b59d2d77bcb100eac78c308b49f29429014f1f2cd50fcfafe20ff356
+machine_hash: e1f512cc6f1dbdb81dd38805a0dcde9665045b78f6bc379fc6779e0b06066440
 product: gamma
 product_name: Gamma
 record:
@@ -66,6 +66,8 @@ type: change
 # Previews that match your format
 
 **Gamma** · 2026-10-26 · [[Themes/file-data|Files and Data]] · Launch · [Official source](https://ideas.gamma.app/changelog/whats-new-in-gamma-septemberoctober-2026) · from [[Releases/Gamma/gamma-2026-10-26-6adfa60dfb9f73d63d1f52fd-593d6949|What’s new in Gamma  /  September–October 2026]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -79,7 +81,7 @@ type: change
 
 - [[Changes/Gamma/2026-10-26-introducing-gamma-5|Introducing Gamma 5]] · Apps and Integrations
 - [[Changes/Gamma/2026-10-26-clearer-credit-balances|Clearer credit balances]] · Pricing Model
-- [[Changes/Gamma/2026-10-26-exports-that-stay-closer-to-your-design|Exports that stay closer to your design]] · Presentation Creation
+- [[Changes/Gamma/2026-10-26-exports-that-stay-closer-to-your-design|Exports that stay closer to your design]] · Files and Data
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
@@ -92,7 +94,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-in-document-export-there-s-a-field-where-the-user-can-add-the-number-of-seconds|Timecode offset]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-in-document-export-there-s-a-field-where-the-user-can-add-the-number-of-seconds|Timecode offset]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

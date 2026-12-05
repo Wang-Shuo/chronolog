@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 6fdba477e35d561f0b3495157a82113c1110632526966ade82e7ed9724d4ee48
+machine_hash: bdea1975de8fa845134aa041672168a982ac55a55077eab1276994b88895b588
 product: codex-cli
 product_name: Codex CLI
 record:
@@ -63,6 +63,8 @@ type: change
 # #4706 Fix command output truncation that sometimes used too much of the context window
 
 **Codex CLI** · 2025-10-06 · [[Themes/context-window|Context Window]] · [Official source](https://github.com/openai/codex/releases/tag/rust-v0.45.0) · from [[Releases/Codex CLI/codex-cli-2025-10-06-rust-v0-45-0-github-252516377-0c83cb4a|0.45.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -91,7 +93,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: c51fb7b538430117a18a8602cd722032c90a7f51e8e7f7d30f50d74030e57317
+machine_hash: 23bea87c82da744c03b07adc26edcd4d38c97bb680f9d9802f300f0abd39be48
 product: opencode
 product_name: OpenCode
 record:
@@ -62,6 +62,8 @@ type: change
 # Core Simplified xAI login to a single device-code flow that works better in headless…
 
 **OpenCode** · 2026-08-05 · [[Themes/account-access|Account and Access]] · [Official source](https://opencode.ai/changelog/v1.18.14) · from [[Releases/OpenCode/opencode-2026-08-05-v1-18-14-bc6aff23|v1.18.14]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,7 +89,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

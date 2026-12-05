@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 7a04965ce05417e0f77c61482de48971a47c6166137c7597a80b3195c108296e
+machine_hash: f3116423c986c06c81c0be60761e7526333a7613b6d90598f0ddf51b10af7aae
 product: replit
 product_name: Replit
 record:
@@ -59,6 +59,8 @@ type: change
 # Private apps for free accounts
 
 **Replit** · 2026-01-09 · [[Themes/apps-integrations|Apps and Integrations]] · Launch · [Official source](https://docs.replit.com/updates/2026/01/09/changelog) · from [[Releases/Replit/replit-2026-01-09-2026-01-09-e20af2fb|Replit updates — 2026-01-09]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -85,7 +87,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

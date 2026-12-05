@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 3cd167f8a154eb7ec661b1ffd6d07f89e080b31a5c05a18e02a3a0df824c4d7d
+machine_hash: 14f7b83dfd8d8765e4413f0f3ebc8887051dbcf0ca57acc292c4cd467a197443
 product: open-webui
 product_name: Open WebUI
 record:
@@ -47,10 +47,10 @@ record:
   title: 2 Editor Experience changes in v0.10.2
   type: change
 related_changes:
+- '[[Changes/Microsoft 365 Copilot/2026-07-01-mind-maps-in-copilot-notebooks-windows-web-microsoft-365-copilot-app|Mind
+  maps in Copilot Notebooks Windows, Web (Microsoft 365 Copilot app)]]'
 - '[[Changes/Microsoft 365 Copilot/2026-07-01-apply-brand-kit-and-style-to-visual-creations-in-copilot-chat-windows-mac-web-mi|Apply
   brand kit and style to visual creations in Copilot chat Windows, Mac…]]'
-- '[[Changes/Microsoft 365 Copilot/2026-07-01-copilot-search-matches-on-people-s-department-web-microsoft-365-copilot-app|Copilot
-  Search Matches on People''s Department Web (Microsoft 365 Copilot app)]]'
 - '[[Changes/Microsoft 365 Copilot/2026-07-01-onenote-copilot-notebooks-available-in-onenote-on-web-web-onenote|OneNote:
   Copilot Notebooks available in OneNote on Web Web (OneNote)]]'
 source_release: '[[Releases/Open WebUI/open-webui-2026-07-01-v0-10-2-github-347327188-9065e44f|open-webui-2026-07-01-v0-10-2-github-347327188-9065e44f]]'
@@ -64,6 +64,8 @@ type: change
 # 2 Editor Experience changes in v0.10.2
 
 **Open WebUI** · 2026-07-01 · [[Themes/editor-experience|Editor Experience]] · Digest · [Official source](https://github.com/open-webui/open-webui/releases/tag/v0.10.2) · from [[Releases/Open WebUI/open-webui-2026-07-01-v0-10-2-github-347327188-9065e44f|v0.10.2]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -102,7 +104,7 @@ Source: https://github.com/open-webui/open-webui/releases/tag/v0.10.2
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

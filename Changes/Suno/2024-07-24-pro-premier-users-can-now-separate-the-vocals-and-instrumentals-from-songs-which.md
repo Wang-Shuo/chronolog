@@ -4,10 +4,10 @@ date: '2024-07-24'
 description: 'Suno · 2024-07-24 · Music Generation: Pro & Premier users can now separate
   the vocals and instrumentals from songs, which will give you more control over how…'
 diffusion:
-  first_in_tracked: '[[Changes/Descript/2019-12-18-makes-it-easier-to-work-with-music-at-the-top-of-a-composition|Drag
-    pinned tracks into negative time -]]'
+  first_in_tracked: '[[Changes/Descript/2022-06-02-replace-script-track|Replace script
+    track]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 1680
+  lag_days: 783
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 197b80e221d15caa4f99bbd3dee7ba4e48b858f0d658395a94d729e44674ba36
+machine_hash: 3183565954b270c1f73f72cf67d59b72a307166c62dcfdbf405b9402993e528d
 product: suno
 product_name: Suno
 record:
@@ -73,6 +73,8 @@ type: change
 # Instrumental and Vocal Stems
 
 **Suno** · 2024-07-24 · [[Themes/music-generation|Music Generation]] · [Official source](https://suno.com/release-notes/instrumental-and-vocal-stems) · from [[Releases/Suno/suno-2024-07-24-e-instrumental-and-vocal-stems-344c7293|Instrumental and Vocal Stems]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -103,7 +105,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-12-18 · Descript · [[Changes/Descript/2019-12-18-makes-it-easier-to-work-with-music-at-the-top-of-a-composition|Drag pinned tracks into negative time -]]
+- Earliest classified record in the tracked set (unreviewed): 2022-06-02 · Descript · [[Changes/Descript/2022-06-02-replace-script-track|Replace script track]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

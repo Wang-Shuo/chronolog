@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: c7807a0d21f0a5b2c5121b4b8e0d0693bcfb5940cdac36bfe73473eea986a329
+machine_hash: 879af6fe0139766eb4be29f364aa66f3c287bad36b8df7a16cf0366f337ec6a4
 product: github-copilot-cli
 product_name: GitHub Copilot CLI
 record:
@@ -57,6 +57,8 @@ type: change
 # /diff scrolls and syntax-highlights large multi-file diffs faster
 
 **GitHub Copilot CLI** · 2026-07-30 · [[Themes/reliability-performance|Reliability and Performance]] · [Official source](https://github.com/github/copilot-cli/releases/tag/v1.0.76) · from [[Releases/GitHub Copilot CLI/github-copilot-cli-2026-07-30-v1-0-76-github-362129864-0932fe29|1.0.76]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -91,7 +93,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

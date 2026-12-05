@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 833ee014fe77b0ff4de53898e3a002da254193535b42f2901a6337f6fc4fafb0
+machine_hash: 50c2fa481c3fb6c7824a0b888f9c2a0ef83a6ef0fa20dfe1bff7d05bd91b1b57
 product: claude-code
 product_name: Claude Code
 record:
@@ -43,7 +43,8 @@ record:
     often…
   type: change
 related_changes:
-- '[[Changes/Notion/2026-10-13-new-week-new-models|New week, new models]]'
+- '[[Changes/OpenClaw/2026-10-13-muse-wonder-meta-users-can-select-muse-wonder-with-text-and-image-input-and-max|Muse
+  Wonder. Meta users can select Muse Wonder with text and image input and max thinking]]'
 - '[[Changes/OpenClaw/2026-10-13-3-model-support-changes-in-v2026-10-3|3 Model Support
   changes in v2026.10.3]]'
 - '[[Changes/Claude Code/2026-10-14-2-model-support-changes-in-v2-1-299|2 Model Support
@@ -60,6 +61,8 @@ type: change
 # Improved the note Claude 3 models get about an @-mentioned PDF, so they less often…
 
 **Claude Code** · 2026-10-14 · [[Themes/model-support|Model Support]] · [Official source](https://github.com/anthropics/claude-code/releases/tag/v2.1.300) · from [[Releases/Claude Code/claude-code-2026-10-14-v2-1-300-github-412815061-c358fcd0|v2.1.300]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -95,7 +98,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

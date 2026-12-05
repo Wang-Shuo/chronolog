@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: effe9f48bcdae67557e27d51767843cc08890e69f1eaa0d1db9a60986b63c5b8
+machine_hash: 0934a1990a3981114f082034bf73bde92dac69a8b9ddf6e0caad8f9aeec89afa
 product: chatgpt
 product_name: ChatGPT
 record:
@@ -69,6 +69,8 @@ type: change
 # Adding Notion & Linear synced connectors
 
 **ChatGPT** · 2025-10-09 · [[Themes/apps-integrations|Apps and Integrations]] · [Official source](https://help.openai.com/en/articles/6825453-chatgpt-release-notes#adding-notion-linear-synced-connectors) · from [[Releases/ChatGPT/chatgpt-2025-10-09-adding-notion-linear-synced-connectors-8b3828f2|Adding Notion & Linear synced connectors]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -91,7 +93,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

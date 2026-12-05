@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: launch
-machine_hash: 8cb295b8f5581f86ecb7882788108d00375f50cc1f1771e5080b69b8bb7743b3
+machine_hash: dcb0164c4e3e0b863a3f8c2f97e0a4961a3dfdc27e44e3d6a4fcec9cc67b9750
 product: replit
 product_name: Replit
 record:
@@ -52,9 +52,10 @@ record:
   title: Sell physical products with Shopify
   type: change
 related_changes:
+- '[[Changes/OpenCode/2026-06-05-core-added-skill-discovery-and-file-based-agent-loading|Core
+  Added skill discovery and file-based agent loading]]'
 - '[[Changes/OpenCode/2026-06-05-core-running-subagents-can-now-be-sent-to-the-background-so-you-can-keep-working|Core
   Running subagents can now be sent to the background so you can keep working]]'
-- '[[Changes/Replit/2026-06-05-agent|Agent]]'
 - '[[Changes/Replit/2026-06-05-improve-your-search-ranking-with-seo-agent|Improve
   your search ranking with SEO Agent]]'
 source_release: '[[Releases/Replit/replit-2026-06-05-2026-06-05-95c49499|replit-2026-06-05-2026-06-05-95c49499]]'
@@ -68,6 +69,8 @@ type: change
 # Sell physical products with Shopify
 
 **Replit** · 2026-06-05 · [[Themes/agent-mode|Agent Mode]] · Launch · [Official source](https://docs.replit.com/updates/2026/06/05/changelog) · from [[Releases/Replit/replit-2026-06-05-2026-06-05-95c49499|Replit updates — 2026-06-05]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -81,8 +84,7 @@ type: change
 <!-- chronolog:begin region="context" -->
 ## Also in this release
 
-- [[Changes/Replit/2026-06-05-build-data-apps-on-microsoft-fabric|Build data apps on Microsoft Fabric]] · Apps and Integrations
-- [[Changes/Replit/2026-06-05-agent|Agent]] · Agent Mode
+- [[Changes/Replit/2026-06-05-build-data-apps-on-microsoft-fabric|Build data apps on Microsoft Fabric]] · Account and Access
 - [[Changes/Replit/2026-06-05-improve-your-search-ranking-with-seo-agent|Improve your search ranking with SEO Agent]] · Agent Mode
 - [[Changes/Replit/2026-06-05-integrations|Integrations]] · Apps and Integrations
 - [[Changes/Replit/2026-06-05-billing|Billing]] · Pricing Model
@@ -99,7 +101,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 63a73b72fba0f10612df133ef066afe733cfd0855870a058241bf7508f0db5aa
+machine_hash: 0a132f53b167be57faf580e9006d6228c2ea2ad9458e4e9328c126346f6c8203
 product: qoder
 product_name: Qoder
 record:
@@ -60,6 +60,8 @@ type: change
 # **Sites**: Choose a template and build a website through conversation
 
 **Qoder** · 2026-09-18 · [[Themes/mobile-desktop|Mobile and Desktop]] · [Official source](https://changelog.qoder.com/app#0.3.3) · from [[Releases/Qoder/qoder-2026-09-18-0-3-3-82ff3ac1|Qoder 0.3.3]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -89,7 +91,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

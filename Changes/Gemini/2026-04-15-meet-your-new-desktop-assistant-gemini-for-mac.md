@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 870de4bb3abe28f8e42364f057c6e77aeb3f567cb0150895b37905e19c10033f
+machine_hash: 834ca126252c70d1bc35955d806bdefeea1d31409ed21a652302404c3e56ce87
 product: gemini
 product_name: Gemini
 record:
@@ -77,6 +77,8 @@ type: change
 # Meet your new desktop assistant: Gemini for Mac
 
 **Gemini** · 2026-04-15 · [[Themes/mobile-desktop|Mobile and Desktop]] · Launch · [Official source](https://gemini.google/us/release-notes/?hl=en) · from [[Releases/Gemini/gemini-2026-04-15-2026-04-15-d55fb74d|Gemini updates — 2026-04-15]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -101,7 +103,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

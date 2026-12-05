@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: d0bff640896a9f843626eb0db2aebdc15d2b46b76603c66543d022f062f0e1fb
+machine_hash: 844900694263b7a85cc52d1b8c66a8ce687e065fc4ad8adebdb69f3478f09ba8
 product: heygen
 product_name: HeyGen
 record:
@@ -47,10 +47,10 @@ record:
   title: HeyGen adds new customization options to Generate Script with AI in the PPT/PDF…
   type: change
 related_changes:
-- '[[Changes/Runway/2026-07-22-runway-mcp-now-supports-seedance-2-0-video-generation-in-4k-resolution-just-expl|Seedance
-  2.0 4K]]'
 - '[[Changes/HeyGen/2026-07-23-the-agent-can-source-web-images-and-stock-or-generate-its-own-video-and-photos-a|The
   agent can source web images and stock, or generate its own video and photos…]]'
+- '[[Changes/HeyGen/2026-07-23-result-one-prompt-produces-a-complete-video-presenter-b-roll-captions-music-and|Result:
+  One prompt produces a complete video: presenter, B-roll, captions, music…]]'
 - '[[Changes/Runway/2026-08-05-minimax-hailuo-3-0-is-now-live-on-runway-dev-generate-video-from-text-image-or-v|MiniMax
   Hailuo 3.0]]'
 source_release: '[[Releases/HeyGen/heygen-2026-08-07-https-heygen-noticeable-news-publications-august-2026-enterprise-ee1eb69b|heygen-2026-08-07-https-heygen-noticeable-news-publications-august-2026-enterprise-ee1eb69b]]'
@@ -64,6 +64,8 @@ type: change
 # HeyGen adds new customization options to Generate Script with AI in the PPT/PDF…
 
 **HeyGen** · 2026-08-07 · [[Themes/video-generation|Video Generation]] · [Official source](https://heygen.noticeable.news/publications/august-2026-enterprise-releases) · from [[Releases/HeyGen/heygen-2026-08-07-https-heygen-noticeable-news-publications-august-2026-enterprise-ee1eb69b|August 2026 Enterprise Releases]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,7 +89,7 @@ type: change
 - [[Changes/HeyGen/2026-08-07-a-enterprise-plan-features|A) Enterprise plan features]] · Enterprise and Administration
 - [[Changes/HeyGen/2026-08-07-why-it-matters|Why it matters]] · Enterprise and Administration
 - [[Changes/HeyGen/2026-08-07-advanced-settings-redesign|Advanced settings redesign]] · Voice and Audio
-- [[Changes/HeyGen/2026-08-07-when-users-enable-generate-script-with-ai-they-can-now-specify-the-script-s-goal|When users enable Generate Script with AI , they can now specify the script’s goal…]] · Memory and Personalization
+- [[Changes/HeyGen/2026-08-07-when-users-enable-generate-script-with-ai-they-can-now-specify-the-script-s-goal|When users enable Generate Script with AI , they can now specify the script’s goal…]] · Video Generation
 - [[Changes/HeyGen/2026-08-07-why-it-matters-991e65|Why it matters]] · Enterprise and Administration
 - [[Changes/HeyGen/2026-08-07-video-podcast|Video podcast]] · Voice and Audio
 - [[Changes/HeyGen/2026-08-07-caption-clarity-in-download-modal|Caption clarity in download modal]] · Multimodal Input
@@ -108,7 +110,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-10-21 · Descript · [[Changes/Descript/2020-10-21-descript-now-supports-additional-video-editing-features-to-help-you-create-profe|Descript now supports additional video editing features to help you create…]]
+- Earliest classified record in the tracked set (unreviewed): 2020-10-21 · Descript · [[Changes/Descript/2020-10-21-descript-now-supports-additional-video-editing-features-to-help-you-create-profe|Descript now supports additional video editing features to help you create…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: change
-machine_hash: 146854586ebfa9d1d8d89cdd287871a29b042ed410a8ebdb00c929e7bb04188c
+machine_hash: 990d54fb10326e94cd6e17a4ab38928dbd9488a9cd40bebf1bf2855ef5165591
 product: opencode
 product_name: OpenCode
 record:
@@ -72,6 +72,8 @@ type: change
 # Core Improve skill presentation to agent to increase likelihood of skill invocations
 
 **OpenCode** · 2026-03-12 · [[Themes/agent-mode|Agent Mode]] · [Official source](https://opencode.ai/changelog/v1.2.25) · from [[Releases/OpenCode/opencode-2026-03-12-v1-2-25-4fca2d35|v1.2.25]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -108,7 +110,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

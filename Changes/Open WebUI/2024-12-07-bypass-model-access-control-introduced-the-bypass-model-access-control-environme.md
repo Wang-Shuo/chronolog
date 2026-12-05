@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 210975a2746459b28787f24b60bd721f9bc10ffb2cdb6fe92da22d8529066bc2
+machine_hash: 8818673480cc0c107a64f12bccc35e5be917d07b1a7642c1d60b4acc375e781c
 product: open-webui
 product_name: Open WebUI
 record:
@@ -65,6 +65,8 @@ type: change
 # **🔓 Bypass Model Access Control**
 
 **Open WebUI** · 2024-12-07 · [[Themes/model-support|Model Support]] · [Official source](https://github.com/open-webui/open-webui/releases/tag/v0.4.8) · from [[Releases/Open WebUI/open-webui-2024-12-07-v0-4-8-github-189530883-10552ce5|v0.4.8]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -91,7 +93,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

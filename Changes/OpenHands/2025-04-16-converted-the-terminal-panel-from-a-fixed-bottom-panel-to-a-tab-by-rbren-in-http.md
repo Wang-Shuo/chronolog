@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: d50ee463b3e10a750a4f3e916645dbf356260e71bf3b3a7acb4b799612bb1368
+machine_hash: 49fb22499688cae5df3f66c3c2854af39db74bddab73383ed277679c521b207e
 product: openhands
 product_name: OpenHands
 record:
@@ -49,6 +49,12 @@ record:
     score: 50
     theme: editor-experience
   theme_resolution: manual-semantic-rule-v1
+  theme_review:
+    rationale: The archived excerpt supports this product/theme scope.
+    reviewed_on: '2026-11-10'
+    reviewer: Codex · archived-evidence semantic review
+    source_sha256: 6e4fe06665cfbb9f0049b5a2de36af26940dbf672343e6348f42f00cdfe39699
+    theme: developer-workflow
   title: Converted the Terminal panel from a fixed bottom panel to a tab
   type: change
 related_changes:
@@ -69,6 +75,8 @@ type: change
 # Converted the Terminal panel from a fixed bottom panel to a tab
 
 **OpenHands** · 2025-04-16 · [[Themes/developer-workflow|Developer Workflow]] · [Official source](https://github.com/OpenHands/OpenHands/releases/tag/0.33.0) · from [[Releases/OpenHands/openhands-2025-04-16-0-33-0-github-212925112-8094af39|0.33.0]]
+
+Theme classification reviewed: 2026-11-10 · Codex · archived-evidence semantic review. This is not a capability launch-date review.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -96,7 +104,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
+- Earliest classified record in the tracked set (unreviewed): 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

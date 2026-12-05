@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 0ce3ce8fcb230c7952cbdf63c9e50274a18552f3c8d512d2b5c512b75c540392
+machine_hash: 64283eeb4f871a4324e7223ca000d0dbad00fdd58f8024e3dd3ef280a064b50d
 product: descript
 product_name: Descript
 record:
@@ -65,6 +65,8 @@ type: change
 # Cancel and restart buttons added to Editor and Screen recorder
 
 **Descript** · 2025-10-09 · [[Themes/editor-experience|Editor Experience]] · Launch · [Official source](https://feedback.descript.com/changelog/release-roundupoctober-9th-2025) · from [[Releases/Descript/descript-2025-10-09-68e7d9ed49008132ccb9626b-3840242a|Release roundup—October 9th, 2025]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -94,7 +96,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

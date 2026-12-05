@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 7aa1fe239210cfbab8f6bd82ddc3959c108d78e19d03ecfaff15da555f0b3c5e
+machine_hash: 406982d6338c47cec1bac453014c2abe8874c26973139b017420c1c28ad39f3a
 product: cursor
 product_name: Cursor
 record:
@@ -43,12 +43,11 @@ record:
   title: 'Chat scroll: we got rid of sticky scroll to make the chat easier to read'
   type: change
 related_changes:
-- '[[Changes/Descript/2023-10-02-new-view-options-in-drive-view|New View Options in
-  Drive View]]'
 - '[[Changes/Descript/2023-10-16-docked-panels-are-now-remembered|Docked panels are
   now remembered]]'
 - '[[Changes/Descript/2023-10-16-new-keyboard-shortcut-forward-back-keyboard-shortcuts-for-navigating-between-com|New
   Keyboard Shortcut]]'
+- '[[Changes/Raycast/2023-11-02-smarter-quick-ai|Smarter Quick AI]]'
 source_release: '[[Releases/Cursor/cursor-2023-11-03-0-14-0-https-cursor-com-changelog-0-14-0-45a47acf|cursor-2023-11-03-0-14-0-https-cursor-com-changelog-0-14-0-45a47acf]]'
 source_type: cursor_changelog
 theme: interface-experience
@@ -60,6 +59,8 @@ type: change
 # Chat scroll: we got rid of sticky scroll to make the chat easier to read
 
 **Cursor** · 2023-11-03 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://cursor.com/changelog/0-14-0) · from [[Releases/Cursor/cursor-2023-11-03-0-14-0-https-cursor-com-changelog-0-14-0-45a47acf|Pro++, Word-wrapping diffs, and more]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -80,14 +81,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Interface Experience
 
-- Earlier: 2023-10-16 · Descript · [[Changes/Descript/2023-10-16-new-keyboard-shortcut-forward-back-keyboard-shortcuts-for-navigating-between-com|New Keyboard Shortcut]]
+- Earlier: 2023-11-02 · Raycast · [[Changes/Raycast/2023-11-02-smarter-quick-ai|Smarter Quick AI]]
 - Later: 2023-11-06 · Dify · [[Changes/Dify/2023-11-06-2-interface-experience-changes-in-0-3-29|2 Interface Experience changes in 0.3.29]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

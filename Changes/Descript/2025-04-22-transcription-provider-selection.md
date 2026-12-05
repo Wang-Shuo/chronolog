@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 98d243d6c2a05da97617ce00fc4326347ad58fa961b2bdfee6fb8a21e62bf583
+machine_hash: c102be56597939208d92dfb979a95a3cd252cb1eb9c956a78c208dec21bcc51b
 product: descript
 product_name: Descript
 record:
@@ -74,6 +74,8 @@ type: change
 # Transcription provider selection
 
 **Descript** · 2025-04-22 · [[Themes/voice|Voice and Audio]] · Launch · [Official source](https://feedback.descript.com/changelog/release-version-113) · from [[Releases/Descript/descript-2025-04-22-6807d0a423215b94e2da912d-47f78e8b|Release Version 113]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -97,7 +99,7 @@ type: change
 - [[Changes/Descript/2025-04-22-import-from-youtube-is-back|Import from YouTube is back]] · Multimodal Input
 - [[Changes/Descript/2025-04-22-avatars|Avatars]] · Multimodal Input
 - [[Changes/Descript/2025-04-22-13-new-stock-speakers|13 New stock speakers]] · Voice and Audio
-- [[Changes/Descript/2025-04-22-agent-underlord|Agent Underlord]] · Agent Mode
+- [[Changes/Descript/2025-04-22-agent-underlord|Agent Underlord]] · Editor Experience
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
@@ -110,7 +112,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

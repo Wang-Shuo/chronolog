@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 4bc1baaa1202177dd3df1e3430e9fcb1beaba112fa5cbbb5fa1459c4ea31af45
+machine_hash: 3c8797f9eb651cbc5b57520bc159ec343646706fffce8a58febeff9c6319a699
 product: kimi-code
 product_name: Kimi Code
 record:
@@ -59,6 +59,8 @@ type: change
 # 2 Automation and Scheduling changes in Kimi Code 0.5.0
 
 **Kimi Code** · 2026-05-28 · [[Themes/automation-scheduling|Automation and Scheduling]] · Digest · [Official source](https://github.com/MoonshotAI/kimi-code/blob/main/docs/en/release-notes/changelog.md) · from [[Releases/Kimi Code/kimi-code-2026-05-28-0-5-0-ecce1ca9|Kimi Code 0.5.0 (2026-05-28)]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -94,7 +96,7 @@ Source: https://github.com/MoonshotAI/kimi-code/blob/main/docs/en/release-notes/
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-change-gain-with-volume-automation|Change gain, with volume automation]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-change-gain-with-volume-automation|Change gain, with volume automation]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

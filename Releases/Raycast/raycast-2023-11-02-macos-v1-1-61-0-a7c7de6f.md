@@ -2,8 +2,9 @@
 changes_count: 4
 date: '2023-11-02'
 description: 'Raycast release Raycast macos-v1 1.61.0 on 2023-11-02: 4 tracked changes
-  across Apps and Integrations, Editor Experience, Reliability and Performance, Other…'
-machine_hash: 05e5e41b8dc03c8a0b26502e7b2accea88bde6f820da37cd94e32dedf7caaefe
+  across Apps and Integrations, Interface Experience, Reliability and Performance,
+  Other…'
+machine_hash: c401f9d58306fdc01c70ed0f77f4796a4c5977997934ad43b9c1f5b8719f6fed
 product: raycast
 product_name: Raycast
 record:
@@ -49,6 +50,6 @@ Tracked 4 cards from 11 candidate lines.
 <!-- chronolog:begin region="cards" -->
 - [[Changes/Raycast/2023-11-02-clipboard-improved-performance-on-clipboard-entries-filtering|Clipboard: Improved performance on clipboard entries filtering]] · Reliability and Performance
 - [[Changes/Raycast/2023-11-02-shortcuts-improvements|Shortcuts Improvements]] · Apps and Integrations · Launch
-- [[Changes/Raycast/2023-11-02-smarter-quick-ai|Smarter Quick AI]] · Editor Experience · Launch
+- [[Changes/Raycast/2023-11-02-smarter-quick-ai|Smarter Quick AI]] · Interface Experience · Launch
 - [[Changes/Raycast/2023-11-02-4-other-changes-in-raycast-macos-v1-1-61-0|4 other changes in Raycast macos-v1 1.61.0]] · Other changes · Digest
 <!-- chronolog:end -->

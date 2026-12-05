@@ -8,7 +8,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: ecd65c8fcc84aaa620ec1826fe36b12df0ec191925c3c4705d239146d58cf637
+machine_hash: 60f4a797e66ead470c02e9f9649e2793b8a0ab66712ae055434dae57d7060086
 product: raycast
 product_name: Raycast
 record:
@@ -65,7 +65,7 @@ Source: https://www.raycast.com/changelog/macos-v1/1-42-0
 <!-- chronolog:begin region="context" -->
 ## Also in this release
 
-- [[Changes/Raycast/2022-10-26-root-search-newly-installed-apps-and-extensions-are-up-ranked-and-get-suggested|Root Search: Newly installed apps and extensions are up-ranked and get suggested]] · Apps and Integrations
+- [[Changes/Raycast/2022-10-26-root-search-newly-installed-apps-and-extensions-are-up-ranked-and-get-suggested|Root Search: Newly installed apps and extensions are up-ranked and get suggested]] · Interface Experience
 - [[Changes/Raycast/2022-10-26-double-tap-hotkeys|Double-Tap Hotkeys]] · Apps and Integrations
 - [[Changes/Raycast/2022-10-26-ventura-settings-improved-compatibility-with-settings-in-ventura-including-suppo|Ventura Settings: Improved compatibility with settings in Ventura, including support…]] · Accessibility and Localization
 <!-- chronolog:end -->

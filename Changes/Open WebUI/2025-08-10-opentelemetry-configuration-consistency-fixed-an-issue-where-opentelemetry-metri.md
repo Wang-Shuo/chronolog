@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 9d26ee0bf5aef59b015c21300219437a094d17c763c8deb130cb0139d16c6dd3
+machine_hash: 96b47ca2478e8280899047dda7125906d7d162de7161c6e48dfa012de70f9abf
 product: open-webui
 product_name: Open WebUI
 record:
@@ -63,6 +63,8 @@ type: change
 # 🛠️ **OpenTelemetry Configuration Consistency**
 
 **Open WebUI** · 2025-08-10 · [[Themes/safety-privacy|Safety and Privacy]] · [Official source](https://github.com/open-webui/open-webui/releases/tag/v0.6.21) · from [[Releases/Open WebUI/open-webui-2025-08-10-v0-6-21-github-238849709-972249aa|v0.6.21]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -90,7 +92,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: change
-machine_hash: fe3fc827aca082f211af6b3ee80d8173034d71fde062a99105a745690ef55aa8
+machine_hash: b6174a637e711714bd6cb10a94e50b7b234cec427ad1fa2a3862ccd3c396bdd4
 product: google-antigravity
 product_name: Google Antigravity
 record:
@@ -70,6 +70,8 @@ type: change
 # File edits, terminal commands, and file reads between agent replies now group…
 
 **Google Antigravity** · 2026-10-07 · [[Themes/editor-experience|Editor Experience]] · [Official source](https://antigravity.google/releases?tab=hub&version=2.21.1) · from [[Releases/Google Antigravity/google-antigravity-2026-10-07-rel-hub-2-21-1-b2504405|HUB v2.21.1 — Advanced Search, Automations, and grouped agent actions]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -100,7 +102,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

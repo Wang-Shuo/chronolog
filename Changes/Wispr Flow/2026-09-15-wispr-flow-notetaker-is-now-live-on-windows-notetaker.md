@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: expansion
-machine_hash: 328b562d8559b835c396061bd9e1c23fce15d0fb4f3268120576fb6e112d95e6
+machine_hash: 9d616b2134697e93fb9bb243df256df2411f50c37f4974851a436f93a96dd2fc
 product: wispr-flow
 product_name: Wispr Flow
 record:
@@ -126,6 +126,8 @@ type: change
 # Wispr Flow Notetaker is now live on Windows (Notetaker)
 
 **Wispr Flow** · 2026-09-15 · [[Themes/mobile-desktop|Mobile and Desktop]] · Expansion · [Official source](https://wisprflow.ai/whats-new#september-15-2026-wispr-flow-notetaker-is-now-live-on-windows) · from [[Releases/Wispr Flow/wispr-flow-2026-09-15-2026-09-15-6e6a8d9f|Wispr Flow updates — 2026-09-15]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -190,7 +192,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

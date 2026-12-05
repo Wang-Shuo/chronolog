@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: policy
-machine_hash: 6ef63d1e0bdbfaff9dc0f472c41f5ad0e857ef0fbc8cc6f15dbfc168cc6f9330
+machine_hash: 7ab73e1b685a9f863632fe7413fc4065ccaeb73571c2a032eb0095a5ba6a3694
 product: claude-code
 product_name: Claude Code
 record:
@@ -44,6 +44,13 @@ record:
   theme: pricing-model
   theme_matches: []
   theme_resolution: manual-semantic-rule-v2
+  theme_review:
+    rationale: 'Capability evidence also supports this primary theme: Let specified
+      Enterprise members request a higher usage limit through /usage-credits.'
+    reviewed_on: '2026-11-10'
+    reviewer: Codex · archived-evidence semantic review
+    source_sha256: 335fa97ff5330ae0389308d07178a2ef2809f1ae6a64c852aaf559d67f7340e2
+    theme: pricing-model
   title: Added `/usage-credits` for Enterprise organizations billed through AWS Marketplace…
   type: change
 related_changes:
@@ -64,6 +71,8 @@ type: change
 # Added `/usage-credits` for Enterprise organizations billed through AWS Marketplace…
 
 **Claude Code** · 2026-08-27 · [[Themes/pricing-model|Pricing Model]] · Policy · [Official source](https://github.com/anthropics/claude-code/releases/tag/v2.1.248) · from [[Releases/Claude Code/claude-code-2026-08-27-v2-1-248-github-378106990-677106e3|v2.1.248]]
+
+Theme classification reviewed: 2026-11-10 · Codex · archived-evidence semantic review. This is not a capability launch-date review.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -95,7 +104,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: c3469de4fd1365d465d5e2196f85a9c137ca8c294665859fb165bb94c0b94f3c
+machine_hash: 688fa04db2fff2399f2ee4da93d0813811413dd80f9a14ba4e58feff50ef78a6
 product: lm-studio
 product_name: LM Studio
 record:
@@ -62,6 +62,8 @@ type: change
 # Added tool calling support for Mistral v13 tokenizer models (with proper chat templates)
 
 **LM Studio** · 2025-07-19 · [[Themes/model-support|Model Support]] · [Official source](https://lmstudio.ai/changelog/lmstudio/lmstudio-v0.3.18) · from [[Releases/LM Studio/lm-studio-2025-07-19-0-3-18-f30565f5|LM Studio 0.3.18]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,7 +89,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

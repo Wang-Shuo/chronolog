@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: c44f15783c7c13754d31d97aad4f9c085d151598c9e1eb524a9dc5870483b81c
+machine_hash: 0d6254cf9fde581298b7c2ddd33f34ed4515729c443504fe501460f5d069a9c4
 product: codex-cli
 product_name: Codex CLI
 record:
@@ -70,12 +70,12 @@ record:
   title: 9 Safety and Privacy changes in rust-v0.64.0
   type: change
 related_changes:
-- '[[Changes/Lovable/2025-11-26-improved-share-invite-experience|Improved share &
-  invite experience]]'
 - '[[Changes/Lovable/2025-11-26-private-projects-for-everyone|Private projects for
   everyone]]'
 - '[[Changes/Cline/2025-11-27-maint-npm-audit-fix-for-glob-package-vulnerability-by-canvrno-in-https-github-co|maint:
   npm audit fix for glob package vulnerability]]'
+- '[[Changes/Devin/2025-11-27-enterprise-api-v3-git-permissions-bulk-create-improvements|Enterprise
+  API v3 Git Permissions Bulk Create Improvements]]'
 source_release: '[[Releases/Codex CLI/codex-cli-2025-12-02-rust-v0-64-0-github-266901625-82376886|codex-cli-2025-12-02-rust-v0-64-0-github-266901625-82376886]]'
 source_type: github_releases
 theme: safety-privacy
@@ -87,6 +87,8 @@ type: change
 # 9 Safety and Privacy changes in rust-v0.64.0
 
 **Codex CLI** · 2025-12-02 · [[Themes/safety-privacy|Safety and Privacy]] · Digest · [Official source](https://github.com/openai/codex/releases/tag/rust-v0.64.0) · from [[Releases/Codex CLI/codex-cli-2025-12-02-rust-v0-64-0-github-266901625-82376886|0.64.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -131,14 +133,14 @@ Source: https://github.com/openai/codex/releases/tag/rust-v0.64.0
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Safety and Privacy
 
-- Earlier: 2025-11-27 · Cline · [[Changes/Cline/2025-11-27-maint-npm-audit-fix-for-glob-package-vulnerability-by-canvrno-in-https-github-co|maint: npm audit fix for glob package vulnerability]]
-- Later: 2025-12-02 · Gemini CLI · [[Changes/Gemini CLI/2025-12-02-improve-code-coverage-for-cli-src-ui-privacy-package-by-megha1188-in-https-githu|Improve code coverage for cli/src/ui/privacy package]]
+- Earlier: 2025-11-27 · Devin · [[Changes/Devin/2025-11-27-enterprise-api-v3-git-permissions-bulk-create-improvements|Enterprise API v3 Git Permissions Bulk Create Improvements]]
+- Later: 2025-12-02 · Open WebUI · [[Changes/Open WebUI/2025-12-02-2-safety-and-privacy-changes-in-v0-6-41|2 Safety and Privacy changes in v0.6.41]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

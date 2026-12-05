@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: a55665993b7c4fa30a04f3262f3e04e68081eb1b1a98299b432911068fb3b734
+machine_hash: 93b8a664eb29f4487e1bb62f0744ef7238cf12d7000456b83bddc5b9237864b8
 product: microsoft-365-copilot
 product_name: Microsoft 365 Copilot
 record:
@@ -55,10 +55,10 @@ record:
   title: Vision in Microsoft 365 Copilot can analyze content shared on desktop screen…
   type: change
 related_changes:
-- '[[Changes/Runway/2026-09-17-convert-any-video-runway-made-or-not-to-25-30-48-60-120-or-59-94-fps-up-to-4k-an|Enhance
-  Frame Rate]]'
 - '[[Changes/OpenClaw/2026-09-19-the-browser-sidebar-gains-a-download-file-button-for-the-image-video-or-document|The
   Browser sidebar gains a Download file button for the image, video, or document…]]'
+- '[[Changes/OpenClaw/2026-09-19-you-can-now-ask-btw-side-questions-about-photos-attached-to-the-current-message|Ask
+  /btw side questions about photos attached to the current message when using…]]'
 - '[[Changes/Synthesia/2026-09-21-preview-an-avatar-s-animations-for-a-single-scene-from-the-editor-so-you-can-rev|Preview
   individual scenes with fully animated avatars]]'
 source_release: '[[Releases/Microsoft 365 Copilot/microsoft-365-copilot-2026-09-23-2026-09-23-6719e501|microsoft-365-copilot-2026-09-23-2026-09-23-6719e501]]'
@@ -72,6 +72,8 @@ type: change
 # Vision in Microsoft 365 Copilot can analyze content shared on desktop screen…
 
 **Microsoft 365 Copilot** · 2026-09-23 · [[Themes/multimodal|Multimodal Input]] · Launch · [Official source](https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes#september-23-2026) · from [[Releases/Microsoft 365 Copilot/microsoft-365-copilot-2026-09-23-2026-09-23-6719e501|Microsoft 365 Copilot updates — 2026-09-23]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -95,17 +97,17 @@ type: change
 - [[Changes/Microsoft 365 Copilot/2026-09-23-create-user-defined-custom-skills-in-copilot-in-powerpoint-web-powerpoint|Create user-defined custom skills in Copilot in PowerPoint Web (PowerPoint)]] · Presentation Creation
 - [[Changes/Microsoft 365 Copilot/2026-09-23-additional-outlook-triage-actions-in-copilot-android-windows-ios-mac-web-microso|Additional Outlook triage actions in Copilot Android, Windows, iOS, Mac…]] · Mobile and Desktop
 - [[Changes/Microsoft 365 Copilot/2026-09-23-add-references-to-your-copilot-notebooks-from-the-quick-access-section-in-search|Add references to your Copilot Notebooks from the Quick Access section in Search…]] · Editor Experience
-- [[Changes/Microsoft 365 Copilot/2026-09-23-find-meetings-based-on-topics-and-keywords-android-windows-ios-mac-microsoft-365|Find meetings based on topics and keywords Android, Windows, iOS…]] · Mobile and Desktop
+- [[Changes/Microsoft 365 Copilot/2026-09-23-find-meetings-based-on-topics-and-keywords-android-windows-ios-mac-microsoft-365|Find meetings based on topics and keywords Android, Windows, iOS…]] · Voice and Audio
 - [[Changes/Microsoft 365 Copilot/2026-09-23-see-email-attachments-as-pills-in-copilot-search-results-windows-web-microsoft-3|See email attachments as pills in Copilot search results Windows…]] · Search and Browsing
 - [[Changes/Microsoft 365 Copilot/2026-09-23-navigate-to-your-workbook-changes-directly-from-the-copilot-chat-pane-response-w|Navigate to your workbook changes directly from the Copilot chat pane response…]] · Editor Experience
 - [[Changes/Microsoft 365 Copilot/2026-09-23-planner-agent-chat-windows-web-microsoft-365-copilot|Planner Agent chat Windows, Web (Microsoft 365 Copilot)]] · Agent Mode
 - [[Changes/Microsoft 365 Copilot/2026-09-23-copilot-usage-snapshot-pbi-at-day-level-with-fresh-data-web-viva-insights|Copilot usage snapshot PBI at day level with fresh data Web (Viva Insights)]] · Editor Experience
-- [[Changes/Microsoft 365 Copilot/2026-09-23-delegate-complex-work-with-copilot-cowork-android-windows-ios-mac-web-microsoft|Delegate complex work with Copilot Cowork Android, Windows, iOS, Mac…]] · Mobile and Desktop
+- [[Changes/Microsoft 365 Copilot/2026-09-23-delegate-complex-work-with-copilot-cowork-android-windows-ios-mac-web-microsoft|Delegate complex work with Copilot Cowork Android, Windows, iOS, Mac…]] · Context Window
 - [[Changes/Microsoft 365 Copilot/2026-09-23-copilot-chat-pane-available-in-microsoft-forms-web-microsoft-365-copilot-chat|Copilot chat pane available in Microsoft Forms Web (Microsoft 365 Copilot Chat)]] · Editor Experience
 - [[Changes/Microsoft 365 Copilot/2026-09-23-see-copilot-usage-in-show-changes-pane-windows-mac-web-excel|See Copilot usage in show changes pane Windows, Mac, Web (Excel)]] · Editor Experience
 - [[Changes/Microsoft 365 Copilot/2026-09-23-unlocking-deeper-copilot-insights-with-enhanced-power-bi-filtering-web-microsoft|Unlocking Deeper Copilot Insights with Enhanced Power BI Filtering…]] · Enterprise and Administration
 - [[Changes/Microsoft 365 Copilot/2026-09-23-integrated-extensibility-experience-capability-for-declarative-agents-for-micros|Integrated extensibility experience capability for declarative agents for Microsoft…]] · Agent Mode
-- [[Changes/Microsoft 365 Copilot/2026-09-23-sort-by-filter-for-outlook-mail-in-copilot-search-windows-web-microsoft-365-copi|"Sort by" filter for Outlook Mail in Copilot search Windows, Web (Microsoft 365 Copilot)]] · Editor Experience
+- [[Changes/Microsoft 365 Copilot/2026-09-23-sort-by-filter-for-outlook-mail-in-copilot-search-windows-web-microsoft-365-copi|"Sort by" filter for Outlook Mail in Copilot search Windows, Web (Microsoft 365 Copilot)]] · Search and Browsing
 - [[Changes/Microsoft 365 Copilot/2026-09-23-carplay-support-for-the-microsoft-copilot-app-ios-microsoft-365-copilot-app|CarPlay support for the Microsoft Copilot app iOS (Microsoft 365 Copilot app)]] · Mobile and Desktop
 - [[Changes/Microsoft 365 Copilot/2026-09-23-pre-setup-guides-editability-actionable-errors-alerting-support-available-for-co|Pre-setup guides, editability, actionable errors & alerting support available…]] · Apps and Integrations
 <!-- chronolog:end -->
@@ -120,7 +122,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

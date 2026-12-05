@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: e01642daba575cd7790ac4d963f80e965fed4ac82ea3f30699fa2a75932ef160
+machine_hash: 56af8d1187c9655a3154d0a03b9d30a4a41e3c02674eefffffaacb8ab54c1083
 product: github-copilot-cli
 product_name: GitHub Copilot CLI
 record:
@@ -63,6 +63,8 @@ type: change
 # Switching only reasoning effort no longer forces compaction in over-budget sessions
 
 **GitHub Copilot CLI** · 2026-10-20 · [[Themes/context-window|Context Window]] · [Official source](https://github.com/github/copilot-cli/releases/tag/v1.0.101) · from [[Releases/GitHub Copilot CLI/github-copilot-cli-2026-10-20-v1-0-101-github-418747415-a1bf6298|1.0.101]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -94,7 +96,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

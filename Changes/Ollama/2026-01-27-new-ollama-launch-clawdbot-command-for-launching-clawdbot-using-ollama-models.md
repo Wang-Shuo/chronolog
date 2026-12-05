@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: d68f9391687ef6f3fa3e179800455046d2a180eef7119f5194c2c8073d6e0933
+machine_hash: 980036cb4b2a1607929218d47317aca8e67fa5a700ef58025d05e508500caa46
 product: ollama
 product_name: Ollama
 record:
@@ -62,6 +62,8 @@ type: change
 # New `ollama launch clawdbot` command for launching Clawdbot using Ollama models
 
 **Ollama** · 2026-01-27 · [[Themes/model-support|Model Support]] · [Official source](https://github.com/ollama/ollama/releases/tag/v0.15.2) · from [[Releases/Ollama/ollama-2026-01-27-v0-15-2-github-280117359-a3af3d94|v0.15.2]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -71,9 +73,7 @@ type: change
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="context" -->
-## Also in this release
 
-- [[Changes/Ollama/2026-01-27-img-width-1916-height-976-alt-ollama-screenshot-2026-01-26-at-17-53-40-2x-1-src|img…]] · Other changes
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
@@ -86,7 +86,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: e46de9528ddae1413fa90eae1b381266a3d9e72fc5462bcaf9188dd916ed85a6
+machine_hash: 4fd0d39ac85bee8bbced330d9be2b5c936f9572956ca9a9726fd3e6c7deda539
 product: cursor
 product_name: Cursor
 record:
@@ -60,6 +60,8 @@ type: change
 # Dev containers are now supported!
 
 **Cursor** · 2024-01-06 · [[Themes/developer-workflow|Developer Workflow]] · [Official source](https://cursor.com/changelog/0-22-0) · from [[Releases/Cursor/cursor-2024-01-06-0-22-0-https-cursor-com-changelog-0-22-0-04c2cd2c|Dev Containers]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -85,7 +87,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
+- Earliest classified record in the tracked set (unreviewed): 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

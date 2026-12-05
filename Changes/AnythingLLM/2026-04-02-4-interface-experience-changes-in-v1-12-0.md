@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: e44e2b9ba722d61e289604a38d60ec864649caeeeec3eb47e7411b6ed332e88a
+machine_hash: 66ee3b00197fa66842762a71857097b21377ea8ee5087937cce1eaadcbfc3ff9
 product: anythingllm
 product_name: AnythingLLM
 record:
@@ -63,6 +63,8 @@ type: change
 # 4 Interface Experience changes in v1.12.0
 
 **AnythingLLM** · 2026-04-02 · [[Themes/interface-experience|Interface Experience]] · Digest · [Official source](https://github.com/Mintplex-Labs/anything-llm/releases/tag/v1.12.0) · from [[Releases/AnythingLLM/anythingllm-2026-04-02-v1-12-0-github-304840982-8a90a2f2|AnythingLLM v1.12.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -83,14 +85,14 @@ Source: https://github.com/Mintplex-Labs/anything-llm/releases/tag/v1.12.0
 ## Also in this release
 
 - [[Changes/AnythingLLM/2026-04-02-2-model-support-changes-in-v1-12-0|2 Model Support changes in v1.12.0]] · Model Support
-- [[Changes/AnythingLLM/2026-04-02-we-have-added-a-new-built-in-agent-for-document-generation-https-docs-anythingll|AnythingLLM adds a new built-in agent for Document…]] · Presentation Creation
-- [[Changes/AnythingLLM/2026-04-02-8-agent-mode-changes-in-v1-12-0|8 Agent Mode changes in v1.12.0]] · Agent Mode
+- [[Changes/AnythingLLM/2026-04-02-we-have-added-a-new-built-in-agent-for-document-generation-https-docs-anythingll|AnythingLLM adds a new built-in agent for Document…]] · Files and Data
 - [[Changes/AnythingLLM/2026-04-02-anythingllm-docker-and-desktop-now-support-a-telegram-bot-https-docs-anythingllm|AnythingLLM Docker and Desktop now support a Telegram…]] · Mobile and Desktop
 - [[Changes/AnythingLLM/2026-04-02-2-apps-and-integrations-changes-in-v1-12-0|2 Apps and Integrations changes in v1.12.0]] · Apps and Integrations
 - [[Changes/AnythingLLM/2026-04-02-we-have-added-a-new-feature-called-intelligent-tool-selection-https-docs-anythin|AnythingLLM adds a new feature called Intelligent Tool…]] · Context Window
 - [[Changes/AnythingLLM/2026-04-02-voice-messages-attachments|Voice messages & Attachments]] · Voice and Audio
 - [[Changes/AnythingLLM/2026-04-02-feat-auto-select-newly-uploaded-docs-urls-in-my-documents-list-by-nehaaprasad-in|feat : auto-select newly uploaded docs/URLs in my documents list]] · Files and Data
 - [[Changes/AnythingLLM/2026-04-02-15-other-changes-in-v1-12-0|15 other changes in v1.12.0]] · Other changes
+- [[Changes/AnythingLLM/2026-04-02-8-agent-mode-changes-in-v1-12-0|8 other changes in v1.12.0]] · Other changes
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
@@ -103,7 +105,7 @@ Source: https://github.com/Mintplex-Labs/anything-llm/releases/tag/v1.12.0
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

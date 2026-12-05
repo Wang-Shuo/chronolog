@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: d9fafc00d9de54ad4a67acbccfa72c864117600c2ba5564914b06a630affcbac
+machine_hash: 2eb6834cb7313f3098fc16e349ca329abfa7cd09c9f99a977c6cc84b9bc5e80e
 product: superwhisper
 product_name: Superwhisper
 record:
@@ -42,8 +42,7 @@ record:
   title: Implement smooth scrolling for long transcription results in recording window
   type: change
 related_changes:
-- '[[Changes/AnythingLLM/2026-06-09-feat-add-server-side-speech-to-text-with-openai-provider-by-shatfield4-in-https|feat:
-  add server-side speech-to-text with OpenAI provider]]'
+- '[[Changes/Wispr Flow/2026-06-10-what-went-wrong-desktop|What went wrong (Desktop)]]'
 - '[[Changes/Descript/2026-06-11-transcription|Transcription]]'
 - '[[Changes/Descript/2026-06-11-tone-tags-for-ai-speakers|Tone Tags for AI speakers]]'
 source_release: '[[Releases/Superwhisper/superwhisper-2026-06-11-windows-1-4-13-01ae81a8|superwhisper-2026-06-11-windows-1-4-13-01ae81a8]]'
@@ -57,6 +56,8 @@ type: change
 # Implement smooth scrolling for long transcription results in recording window
 
 **Superwhisper** · 2026-06-11 · [[Themes/voice|Voice and Audio]] · [Official source](https://superwhisper.com/changelog?platform=windows) · from [[Releases/Superwhisper/superwhisper-2026-06-11-windows-1-4-13-01ae81a8|Superwhisper Windows 1.4.13]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -83,7 +84,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

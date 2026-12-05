@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: cd0b719c3ece9df645652953583ebccc959eb82fe60b4d04180b5013af6b159c
+machine_hash: a2bb3b194b3db7aaae05e04daae33bb3f3070c2106fa0a658b78975e68362b5c
 product: raycast
 product_name: Raycast
 record:
@@ -63,6 +63,8 @@ type: change
 # AI Chat : Commands sent to AI Chat (such as Send to AI Chat or Dictation) now…
 
 **Raycast** · 2026-10-22 · [[Themes/voice|Voice and Audio]] · [Official source](https://www.raycast.com/changelog/windows/2-9) · from [[Releases/Raycast/raycast-2026-10-22-windows-2-9-21373de7|Raycast windows 2.9]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -79,7 +81,7 @@ type: change
 - [[Changes/Raycast/2026-10-22-mcp-added-connection-error-details-to-manage-mcp-servers-86f1e4|MCP : Added connection error details to Manage MCP Servers]] · Apps and Integrations
 - [[Changes/Raycast/2026-10-22-ai-newly-installed-extension-provided-models-are-now-searchable-in-model-pickers-a5ceb9|AI : Newly installed Extension-provided models are now searchable in model pickers]] · Model Support
 - [[Changes/Raycast/2026-10-22-restart-frontmost-app-new-command-that-quits-and-reopens-the-app-you-re-currentl|Restart Frontmost App : New command that quits and reopens the app you're currently using]] · Developer Workflow
-- [[Changes/Raycast/2026-10-22-this-update-brings-new-commands-useful-improvements-and-plenty-of-fixes-across-r-e70c05|This update brings new commands, useful improvements, and plenty of fixes across Raycast]] · Memory and Personalization
+- [[Changes/Raycast/2026-10-22-this-update-brings-new-commands-useful-improvements-and-plenty-of-fixes-across-r-e70c05|This update brings new commands, useful improvements, and plenty of fixes across Raycast]] · Interface Experience
 - [[Changes/Raycast/2026-10-22-9-other-changes-in-raycast-windows-2-9|9 other changes in Raycast windows 2.9]] · Other changes
 <!-- chronolog:end -->
 
@@ -93,7 +95,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

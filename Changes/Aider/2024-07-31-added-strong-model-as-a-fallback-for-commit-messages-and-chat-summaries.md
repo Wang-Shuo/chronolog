@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 6030b8508e9aa9898bf3749bcad81d9876b6b36dcc79675c73d5e1478b856621
+machine_hash: c755e25d87760f1d834f88d80d2160f89b89b7f7a4d5c07f6ebea6850cb98411
 product: aider
 product_name: Aider
 record:
@@ -58,6 +58,8 @@ type: change
 # Added strong model as a fallback for commit messages (and chat summaries)
 
 **Aider** · 2024-07-31 · [[Themes/model-support|Model Support]] · [Official source](https://github.com/Aider-AI/aider/releases/tag/v0.47.0) · from [[Releases/Aider/aider-2024-07-31-v0-47-0-github-168059187-28da6242|Aider v0.47.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,7 +89,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

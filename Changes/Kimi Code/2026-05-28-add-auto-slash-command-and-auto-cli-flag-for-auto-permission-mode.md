@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 8cc2032f7fc0920ce6a717c35ab557568c61ef995f9609dac3eaa8f7145981d2
+machine_hash: 4adc60df81ea4c311b550c6b6167f4211244cd98692133efde0d7065630d816e
 product: kimi-code
 product_name: Kimi Code
 record:
@@ -59,6 +59,8 @@ type: change
 # Add `/auto` slash command and `--auto` CLI flag for auto permission mode
 
 **Kimi Code** · 2026-05-28 · [[Themes/safety-privacy|Safety and Privacy]] · [Official source](https://github.com/MoonshotAI/kimi-code/blob/main/docs/en/release-notes/changelog.md) · from [[Releases/Kimi Code/kimi-code-2026-05-28-0-5-0-ecce1ca9|Kimi Code 0.5.0 (2026-05-28)]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -90,7 +92,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

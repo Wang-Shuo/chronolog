@@ -1,0 +1,68 @@
+[
+  {
+    "index": 132,
+    "proposed_theme": "interface-experience",
+    "status": "clear",
+    "reason": "The application icon styling changes for dark mode."
+  },
+  {
+    "index": 133,
+    "proposed_theme": "uncategorized",
+    "status": "clear",
+    "reason": "The short release summary combines Slack clipboard behavior, authentication error presentation and a calendar-permissions dialog without one primary event."
+  },
+  {
+    "index": 134,
+    "proposed_theme": "enterprise-admin",
+    "status": "needs-independent-adjudication",
+    "reason": "Members can request administrator approval for larger usage limits; the boundary between organization allocation policy and paid usage entitlements is not decisive here."
+  },
+  {
+    "index": 135,
+    "proposed_theme": "pricing-model",
+    "status": "clear",
+    "reason": "An existing low-cost subscription plan becomes available in a new country."
+  },
+  {
+    "index": 136,
+    "proposed_theme": "model-support",
+    "status": "clear",
+    "reason": "The product adds a specifically named medical speech model."
+  },
+  {
+    "index": 137,
+    "proposed_theme": "interface-experience",
+    "status": "clear",
+    "reason": "An existing add-reference action gains a Quick Access entry point; no new reference type or context capacity is stated."
+  },
+  {
+    "index": 138,
+    "proposed_theme": "pricing-model",
+    "status": "clear",
+    "reason": "A new priced subscription plan and local payment option are announced."
+  },
+  {
+    "index": 139,
+    "proposed_theme": "model-support",
+    "status": "clear",
+    "reason": "Named models are available for user selection; no-extra-cost and permissions are supporting access conditions."
+  },
+  {
+    "index": 140,
+    "proposed_theme": "video-generation",
+    "status": "clear",
+    "reason": "Video Agent changes how generated narration is tuned and directed as part of video production; removal of the sliders also changes the actual generated output."
+  },
+  {
+    "index": 141,
+    "proposed_theme": "reliability-performance",
+    "status": "clear",
+    "reason": "A chat stuck after a server update can recover by refreshing while preserving its link."
+  },
+  {
+    "index": 142,
+    "proposed_theme": "agent-mode",
+    "status": "clear",
+    "reason": "Users gain coordinated agent teams with work assignment, delegation and progress summaries."
+  }
+]

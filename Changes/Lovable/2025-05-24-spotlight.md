@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 070d8a340ed1c9805191b9a79fbbbe93639d79d44ee92914d8d1487fbf953b9f
+machine_hash: c6f44f68291194f374e905e4836588e1b5472e76f9f427af06ca4e35859f2539
 product: lovable
 product_name: Lovable
 record:
@@ -46,10 +46,10 @@ record:
   title: Spotlight**
   type: change
 related_changes:
-- '[[Changes/Open WebUI/2025-05-19-admin-signup-logic-admin-self-signup-experience-and-validation-flow-is-smoother|✍️
-  Admin Signup Logic]]'
 - '[[Changes/Ollama/2025-05-21-2-reliability-and-performance-changes-in-v0-7-1|2 Reliability
   and Performance changes in v0.7.1]]'
+- '[[Changes/LM Studio/2025-05-23-add-offload-kv-cache-to-gpu-memory-option-to-model-load-options-and-gpu-settings|Add
+  "Offload KV Cache to GPU Memory" option to model load options and GPU settings]]'
 - '[[Changes/Replit/2025-05-23-faster-agent-responses|Faster Agent responses]]'
 source_release: '[[Releases/Lovable/lovable-2025-05-24-2025-05-24-16f0e86d|lovable-2025-05-24-2025-05-24-16f0e86d]]'
 source_type: lovable_changelog
@@ -62,6 +62,8 @@ type: change
 # Spotlight**
 
 **Lovable** · 2025-05-24 · [[Themes/reliability-performance|Reliability and Performance]] · Launch · [Official source](https://docs.lovable.dev/changelog) · from [[Releases/Lovable/lovable-2025-05-24-2025-05-24-16f0e86d|Lovable updates — 2025-05-24]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,7 +88,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 565f276668a08337fff38965f1b318babc7f39689ae50ea841d1c9839a720337
+machine_hash: 27d58dd8fba2b5091a1b546d87047b1c9fd82b77e0ef5fe9f78ab87fffda6d97
 product: chatgpt
 product_name: ChatGPT
 record:
@@ -44,6 +44,13 @@ record:
   source_release: chatgpt-2025-08-18-introducing-chatgpt-go-fbc1ef7a
   source_type: chatgpt_changelog
   theme: pricing-model
+  theme_review:
+    rationale: 'Capability evidence also supports this primary theme: Introduce ChatGPT
+      Go at ₹399 per month including GST.'
+    reviewed_on: '2026-11-10'
+    reviewer: Codex · archived-evidence semantic review
+    source_sha256: 13c9cbb029fc6d83396ce90570890e614913978bda6fb020f8f1712f230f9ccf
+    theme: pricing-model
   title: ChatGPT launches ChatGPT Go, a new low-cost subscription plan
   type: change
 related_changes:
@@ -62,6 +69,8 @@ type: change
 # ChatGPT launches ChatGPT Go, a new low-cost subscription plan
 
 **ChatGPT** · 2025-08-18 · [[Themes/pricing-model|Pricing Model]] · Launch · [Official source](https://help.openai.com/en/articles/6825453-chatgpt-release-notes#introducing-chatgpt-go) · from [[Releases/ChatGPT/chatgpt-2025-08-18-introducing-chatgpt-go-fbc1ef7a|Introducing ChatGPT Go]]
+
+Theme classification reviewed: 2026-11-10 · Codex · archived-evidence semantic review. This is not a capability launch-date review.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,7 +96,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

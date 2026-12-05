@@ -2,8 +2,8 @@
 changes_count: 7
 date: '2025-06-12'
 description: 'Cursor release Background Agents in Slack on 2025-06-12: 7 tracked changes
-  across Agent Mode, Apps and Integrations, Collaboration, Model Support, Reliability…'
-machine_hash: dec22fdcc2a0d92001a5463a9c971cd1dfa373c09550484807b1f0e1d97076ba
+  across Agent Mode, Apps and Integrations, Model Support, Reliability and…'
+machine_hash: 47e0c59826ed462fb425292625d9b18e17330332dea6664c820a236a7f8d96a8
 product: cursor
 product_name: Cursor
 record:
@@ -46,7 +46,7 @@ Tracked 7 cards from 24 candidate lines.
 ## Change Cards
 <!-- chronolog:begin region="cards" -->
 - [[Changes/Cursor/2025-06-12-you-can-now-launch-background-agents-directly-from-slack-by-mentioning-cursor-ag|Launch Background Agents directly from Slack by mentioning @Cursor]] · Agent Mode
-- [[Changes/Cursor/2025-06-12-use-cursor-where-your-team-works-3e7ca8|Use Cursor where your team works]] · Collaboration · Launch
+- [[Changes/Cursor/2025-06-12-use-cursor-where-your-team-works-3e7ca8|Use Cursor where your team works]] · Agent Mode · Launch
 - [[Changes/Cursor/2025-06-12-once-connected-try-it-in-any-channel-with-cursor-and-write-a-prompt-use-the-comm|Once connected, try it in any channel with @Cursor and write a prompt]] · Model Support
 - [[Changes/Cursor/2025-06-12-agents-understand-context-6b73fc|Agents understand context]] · Apps and Integrations · Launch
 - [[Changes/Cursor/2025-06-12-improved-background-agent-reliability|Improved Background Agent reliability]] · Agent Mode

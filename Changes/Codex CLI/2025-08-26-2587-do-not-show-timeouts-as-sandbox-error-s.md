@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 7edab4d0acd62fdf391c1bb947b23cba3a188690581e07bb93dc8ca34237d021
+machine_hash: e5242ba5b73071b9cc546971b14b6f24618317542f3d7313e960523045ebf662
 product: codex-cli
 product_name: Codex CLI
 record:
@@ -58,6 +58,8 @@ type: change
 # #2587 do not show timeouts as "sandbox error"s
 
 **Codex CLI** · 2025-08-26 · [[Themes/safety-privacy|Safety and Privacy]] · [Official source](https://github.com/openai/codex/releases/tag/rust-v0.24.0) · from [[Releases/Codex CLI/codex-cli-2025-08-26-rust-v0-24-0-github-242647588-70fa432e|0.24.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -93,7 +95,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

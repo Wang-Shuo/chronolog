@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 32206cd4353a2806a5c31bb31cce2b58c518a1ee72490c7ba529485085e2bed6
+machine_hash: 82db379f6cd63145bc9eeb101ce0a121622af2ad69d10acea8326f9f54fd09a5
 product: windsurf
 product_name: Windsurf
 record:
@@ -68,6 +68,8 @@ type: change
 # Devin Cloud
 
 **Windsurf** · 2026-07-29 · [[Themes/reliability-performance|Reliability and Performance]] · Launch · [Official source](https://docs.devin.ai/desktop/changelog#v3-6-21) · from [[Releases/Windsurf/windsurf-2026-07-29-v3-6-21-93635c87|v3.6.21]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -88,7 +90,7 @@ type: change
 ## Also in this release
 
 - [[Changes/Windsurf/2026-07-29-devin-local-8ab9ef|Devin Local]] · Memory and Personalization
-- [[Changes/Windsurf/2026-07-29-devin-desktop-9e1a9d|Devin Desktop]] · Mobile and Desktop
+- [[Changes/Windsurf/2026-07-29-devin-desktop-9e1a9d|Devin Desktop]] · Safety and Privacy
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
@@ -101,7 +103,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

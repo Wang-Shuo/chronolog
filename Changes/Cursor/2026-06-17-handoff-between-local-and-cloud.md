@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: launch
-machine_hash: 3425c55b7fa309fff49bcb94978dbd2060b878655ab118e3bc982f5a130b7ffc
+machine_hash: 5a90c172bb6696f3bff812b686679bde33ae6f5a9de192fe5932b00b06fcb1e9
 product: cursor
 product_name: Cursor
 record:
@@ -66,6 +66,8 @@ type: change
 # Handoff between local and cloud
 
 **Cursor** · 2026-06-17 · [[Themes/agent-mode|Agent Mode]] · Launch · [Official source](https://cursor.com/changelog/cloud-in-agents-window) · from [[Releases/Cursor/cursor-2026-06-17-3-7-https-cursor-com-changelog-cloud-in-agents-window-d40d64fa|Cloud Environment Setup and Cloud Subagents in Agents Window]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -92,7 +94,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

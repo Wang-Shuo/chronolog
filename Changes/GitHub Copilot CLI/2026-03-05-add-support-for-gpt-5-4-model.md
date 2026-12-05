@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 771e2cb665eb03eb2db22269d1e9e52d0e2fe4fb70f415607e0def34804623c9
+machine_hash: 33fbeeb99fdb3d11e9b9a0d7c60d6c94f698fde0f43da4400606e29545aaa50d
 product: github-copilot-cli
 product_name: GitHub Copilot CLI
 record:
@@ -60,6 +60,8 @@ type: change
 # Add support for GPT-5.4 model
 
 **GitHub Copilot CLI** · 2026-03-05 · [[Themes/model-support|Model Support]] · [Official source](https://github.com/github/copilot-cli/releases/tag/v0.0.422) · from [[Releases/GitHub Copilot CLI/github-copilot-cli-2026-03-05-v0-0-422-github-293731015-4b06f61c|0.0.422]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -72,7 +74,7 @@ type: change
 ## Also in this release
 
 - [[Changes/GitHub Copilot CLI/2026-03-05-automatic-notifications-when-background-shell-commands-and-agents-complete|Automatic notifications when background shell commands and agents complete]] · Agent Mode
-- [[Changes/GitHub Copilot CLI/2026-03-05-session-usage-metrics-requests-tokens-code-changes-are-now-persisted-to-events-j|Session usage metrics (requests, tokens, code changes) are now persisted…]] · Context Window
+- [[Changes/GitHub Copilot CLI/2026-03-05-session-usage-metrics-requests-tokens-code-changes-are-now-persisted-to-events-j|Session usage metrics (requests, tokens, code changes) are now persisted…]] · Developer Workflow
 - [[Changes/GitHub Copilot CLI/2026-03-05-display-request-id-in-authentication-and-authorization-error-messages-to-aid-tro|Display request ID in authentication and authorization error messages to aid…]] · Account and Access
 - [[Changes/GitHub Copilot CLI/2026-03-05-text-selection-persists-after-copying-to-clipboard-in-alt-screen|Text selection persists after copying to clipboard in alt screen]] · Interface Experience
 - [[Changes/GitHub Copilot CLI/2026-03-05-reduce-memory-usage-in-alt-screen-mode-for-long-sessions|Reduce memory usage in alt-screen mode for long sessions]] · Reliability and Performance
@@ -93,7 +95,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

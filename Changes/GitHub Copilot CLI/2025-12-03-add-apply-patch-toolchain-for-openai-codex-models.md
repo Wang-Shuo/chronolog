@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 9daf6477bc13a380361290a4673469ee8da43c1555fe17f105402a70616b8a6e
+machine_hash: 8177d5f0d523c23b4195fe8bdcd0ed781914dd10cb0179519bd69b4f0db6f0da
 product: github-copilot-cli
 product_name: GitHub Copilot CLI
 record:
@@ -58,6 +58,8 @@ type: change
 # Add apply_patch toolchain for OpenAI Codex models
 
 **GitHub Copilot CLI** · 2025-12-03 · [[Themes/model-support|Model Support]] · [Official source](https://github.com/github/copilot-cli/releases/tag/v0.0.366) · from [[Releases/GitHub Copilot CLI/github-copilot-cli-2025-12-03-v0-0-366-github-267255475-d2d2ee8e|0.0.366]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -83,7 +85,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 1a33b069c00caff26d4dec35bfe360513eabf2b74f632388a455deae2ef38e67
+machine_hash: 4056cb886fd15f851a429803b25f9480dd42898a252b123117ba5b4ed2261a1f
 product: elevenlabs
 product_name: ElevenLabs
 record:
@@ -89,6 +89,8 @@ type: change
 # ElevenAgents
 
 **ElevenLabs** · 2026-09-07 · [[Themes/agent-mode|Agent Mode]] · Launch · [Official source](https://elevenlabs.io/docs/changelog/2026/9/7) · from [[Releases/ElevenLabs/elevenlabs-2026-09-07-2026-09-07-cf030a1d|ElevenLabs updates — 2026-09-07]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -112,7 +114,6 @@ type: change
 <!-- chronolog:begin region="context" -->
 ## Also in this release
 
-- [[Changes/ElevenLabs/2026-09-07-sdk-releases|SDK releases]] · Apps and Integrations
 - [[Changes/ElevenLabs/2026-09-07-javascript-sdk|JavaScript SDK]] · Agent Mode
 - [[Changes/ElevenLabs/2026-09-07-elevenlabs-cli|ElevenLabs CLI]] · Developer Workflow
 - [[Changes/ElevenLabs/2026-09-07-workspaces|Workspaces]] · Voice and Audio
@@ -129,7 +130,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

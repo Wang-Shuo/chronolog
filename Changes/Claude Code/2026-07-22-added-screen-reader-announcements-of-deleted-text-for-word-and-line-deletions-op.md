@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: ba8851295768e5c664d4955fb9ac9cdce5a9f0af9b90a51c74643f1fa91e1a60
+machine_hash: 4d818d1ad95d3b8bd0fdcd78c7f5e7aa1fee8374a50e2353d707aad15e6400cf
 product: claude-code
 product_name: Claude Code
 record:
@@ -61,6 +61,8 @@ type: change
 # Added screen-reader announcements of deleted text for word and line deletions…
 
 **Claude Code** · 2026-07-22 · [[Themes/accessibility-localization|Accessibility and Localization]] · [Official source](https://github.com/anthropics/claude-code/releases/tag/v2.1.218) · from [[Releases/Claude Code/claude-code-2026-07-22-v2-1-218-github-358276841-57d73db4|v2.1.218]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -93,7 +95,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-11-19 · Raycast · [[Changes/Raycast/2020-11-19-improved-searching-for-localized-application-and-preference-names|Improved searching for localized application and preference names]]
+- Earliest classified record in the tracked set (unreviewed): 2020-11-19 · Raycast · [[Changes/Raycast/2020-11-19-improved-searching-for-localized-application-and-preference-names|Improved searching for localized application and preference names]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: fe400fc44055a6b5a86765b9e1f79fb6b3e4b37c4058cf423a10e19c4edb5c5a
+machine_hash: 1385a1bb1da7c593c18527a97534bced705ccbaff8f5edec4434172257be0483
 product: lovable
 product_name: Lovable
 record:
@@ -67,6 +67,8 @@ type: change
 # Lovable makes some improvement to Lovable’s project settings layout for a more…
 
 **Lovable** · 2025-03-14 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://docs.lovable.dev/changelog) · from [[Releases/Lovable/lovable-2025-03-14-2025-03-14-667c20db|Lovable updates — 2025-03-14]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -92,7 +94,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 26c61a7c5aa3aa601dddfa2aba967672c38f3cf58448b2c140308bb2392c1518
+machine_hash: 0a4c7914743e16edda70372003028eb630dc2ba809d259af696a1cfefb384e60
 product: cursor
 product_name: Cursor
 record:
@@ -63,6 +63,8 @@ type: change
 # Bug fix for people on language packs
 
 **Cursor** · 2023-08-26 · [[Themes/developer-workflow|Developer Workflow]] · [Official source](https://cursor.com/changelog/0-8-3-nightly) · from [[Releases/Cursor/cursor-2023-08-26-0-8-3-nightly-https-cursor-com-changelog-0-8-3-nightly-e8ac9c3e|Bug fix for people on language packs]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -85,7 +87,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
+- Earliest classified record in the tracked set (unreviewed): 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: c6f9dc22acb1e5a5352a96a1bba50af677a7f17e1415506711f0a72ff36a7982
+machine_hash: 120fdd4b5c541ed332cb970d23af945f7fbd10a8b36bf51b9f9f5ce267d4c730
 product: chatgpt
 product_name: ChatGPT
 record:
@@ -43,6 +43,13 @@ record:
   theme: pricing-model
   theme_matches: []
   theme_resolution: manual-backfill-review-v1
+  theme_review:
+    rationale: 'Capability evidence also supports this primary theme: Introduce a
+      $100 monthly Pro option and change Codex usage across Plus and Pro.'
+    reviewed_on: '2026-11-10'
+    reviewer: Codex · archived-evidence semantic review
+    source_sha256: bfbfbbe0b013e40c09acf74ecd10dfa1b4f2871ef3a1422065e90467987bd7e6
+    theme: pricing-model
   title: We’re introducing a new $100/month Pro plan and updating how Codex usage
     works…
   type: change
@@ -64,6 +71,8 @@ type: change
 # We’re introducing a new $100/month Pro plan and updating how Codex usage works…
 
 **ChatGPT** · 2026-04-09 · [[Themes/pricing-model|Pricing Model]] · Launch · [Official source](https://help.openai.com/en/articles/6825453-chatgpt-release-notes#new-pro-plan-options) · from [[Releases/ChatGPT/chatgpt-2026-04-09-new-pro-plan-options-9eccb9c2|New Pro plan options]]
+
+Theme classification reviewed: 2026-11-10 · Codex · archived-evidence semantic review. This is not a capability launch-date review.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -91,7 +100,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 6d6a0fc7b2b1428ab4f4ea393c1a139039347eafaa12fdbad473ab17c7adf1dc
+machine_hash: 3da00d7e94e4f09b4fb24749e0cd4600012384067b9f5ec3840c935dbe92678d
 product: elevenlabs
 product_name: ElevenLabs
 record:
@@ -69,6 +69,8 @@ type: change
 # ElevenCreative Studio
 
 **ElevenLabs** · 2026-06-15 · [[Themes/voice|Voice and Audio]] · Launch · [Official source](https://elevenlabs.io/docs/changelog/2026/6/15) · from [[Releases/ElevenLabs/elevenlabs-2026-06-15-2026-06-15-9835dce0|ElevenLabs updates — 2026-06-15]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -81,7 +83,6 @@ type: change
 ## Also in this release
 
 - [[Changes/ElevenLabs/2026-06-15-voices|Voices]] · Voice and Audio
-- [[Changes/ElevenLabs/2026-06-15-sdk-releases|SDK Releases]] · Apps and Integrations
 - [[Changes/ElevenLabs/2026-06-15-voices-364b13|Voices]] · Voice and Audio
 - [[Changes/ElevenLabs/2026-06-15-javascript-sdk|JavaScript SDK]] · Voice and Audio
 - [[Changes/ElevenLabs/2026-06-15-elevenagents|ElevenAgents]] · Agent Mode
@@ -105,7 +106,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

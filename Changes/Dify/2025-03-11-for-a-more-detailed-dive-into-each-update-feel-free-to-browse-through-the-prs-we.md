@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: efd0f554f401a946d7b977b2013b6a92e66b66511c6703c65a3cb5d98f616798
+machine_hash: 2009c5c9d1d7def06c279f89c8e25fcd77d725f1ed96577bbf5ea0c69cb1a3ed
 product: dify
 product_name: Dify
 record:
@@ -65,6 +65,8 @@ type: change
 # For a more detailed dive into each update, feel free to browse through the PRs
 
 **Dify** · 2025-03-11 · [[Themes/search-browsing|Search and Browsing]] · [Official source](https://github.com/langgenius/dify/releases/tag/1.0.1) · from [[Releases/Dify/dify-2025-03-11-1-0-1-github-204980295-9e378bef|v1.0.1]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -97,7 +99,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-05-28 · Descript · [[Changes/Descript/2020-05-28-added-ability-to-batch-delete-ignore-search-results|Added ability to batch delete/ignore search results]]
+- Earliest classified record in the tracked set (unreviewed): 2020-05-28 · Descript · [[Changes/Descript/2020-05-28-added-ability-to-batch-delete-ignore-search-results|Added ability to batch delete/ignore search results]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

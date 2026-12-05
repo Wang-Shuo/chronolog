@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: f0f3356d0a342e68db666d1db9184ad599c48d4d6e68cb7df620e8004b6e97ce
+machine_hash: 49618c8208798d64e28b6000d50519397f2f5b7ec253ac32bb24f03a5cc22d08
 product: lovable
 product_name: Lovable
 record:
@@ -51,10 +51,11 @@ record:
   title: Connect your app to PostHog
   type: change
 related_changes:
+- '[[Changes/OpenCode/2026-07-24-core-use-the-correct-prompt-cache-keys-for-each-sdk|Core
+  Use the correct prompt cache keys for each SDK]]'
 - '[[Changes/Replit/2026-07-24-integrations|Integrations]]'
 - '[[Changes/Replit/2026-07-24-bring-more-slack-context-to-agent|Bring more Slack
   context to Agent]]'
-- '[[Changes/ElevenLabs/2026-07-27-sdk-releases|SDK Releases]]'
 source_release: '[[Releases/Lovable/lovable-2026-07-27-2026-07-27-29809f38|lovable-2026-07-27-2026-07-27-29809f38]]'
 source_type: lovable_changelog
 theme: apps-integrations
@@ -66,6 +67,8 @@ type: change
 # Connect your app to PostHog
 
 **Lovable** · 2026-07-27 · [[Themes/apps-integrations|Apps and Integrations]] · Launch · [Official source](https://docs.lovable.dev/changelog) · from [[Releases/Lovable/lovable-2026-07-27-2026-07-27-29809f38|Lovable updates — 2026-07-27]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -77,20 +80,20 @@ type: change
 <!-- chronolog:begin region="context" -->
 ## Also in this release
 
-- [[Changes/Lovable/2026-07-27-pick-your-shopify-store-from-a-list|Pick your Shopify store from a list]] · Apps and Integrations
+- [[Changes/Lovable/2026-07-27-pick-your-shopify-store-from-a-list|Pick your Shopify store from a list]] · Account and Access
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Apps and Integrations
 
-- Earlier: 2026-07-27 · ElevenLabs · [[Changes/ElevenLabs/2026-07-27-sdk-releases|SDK Releases]]
+- Earlier: 2026-07-24 · Replit · [[Changes/Replit/2026-07-24-bring-more-slack-context-to-agent|Bring more Slack context to Agent]]
 - Later: 2026-07-27 · Open WebUI · [[Changes/Open WebUI/2026-07-27-6-apps-and-integrations-changes-in-v0-11-0|6 Apps and Integrations changes in v0.11.0]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

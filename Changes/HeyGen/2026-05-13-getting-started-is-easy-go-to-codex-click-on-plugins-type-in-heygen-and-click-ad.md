@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: cc29f556e683c9f5d7cff7f5dc0e4f0839c8b2c6d72706dbdb1f43c102eefbbf
+machine_hash: 0e0da63b25725f6acbbd0259ac6d5f7bef411c43526558c716d2eb675f75de23
 product: heygen
 product_name: HeyGen
 record:
@@ -42,11 +42,12 @@ record:
   title: Getting started is easy
   type: change
 related_changes:
+- '[[Changes/Claude Code/2026-05-13-added-claude-code-plugin-prefer-https-to-clone-github-plugin-sources-over-https|Added
+  CLAUDE_CODE_PLUGIN_PREFER_HTTPS to clone GitHub plugin sources over HTTPS…]]'
 - '[[Changes/Cursor/2026-05-13-improved-mcp-auth-token-lifecycle-handling|Improved
   MCP auth token lifecycle handling]]'
 - '[[Changes/Devin/2026-05-13-mcp-multiline-environment-variables|MCP Multiline Environment
   Variables]]'
-- '[[Changes/ElevenLabs/2026-05-13-sdk-releases|SDK Releases]]'
 source_release: '[[Releases/HeyGen/heygen-2026-05-13-https-heygen-noticeable-news-publications-heygen-is-now-built-in-a80d4768|heygen-2026-05-13-https-heygen-noticeable-news-publications-heygen-is-now-built-in-a80d4768]]'
 source_type: heygen_changelog
 theme: apps-integrations
@@ -58,6 +59,8 @@ type: change
 # Getting started is easy
 
 **HeyGen** · 2026-05-13 · [[Themes/apps-integrations|Apps and Integrations]] · [Official source](https://heygen.noticeable.news/publications/heygen-is-now-built-into-codex) · from [[Releases/HeyGen/heygen-2026-05-13-https-heygen-noticeable-news-publications-heygen-is-now-built-in-a80d4768|HeyGen is now built into Codex]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -78,14 +81,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Apps and Integrations
 
-- Earlier: 2026-05-13 · ElevenLabs · [[Changes/ElevenLabs/2026-05-13-sdk-releases|SDK Releases]]
+- Earlier: 2026-05-13 · Devin · [[Changes/Devin/2026-05-13-mcp-multiline-environment-variables|MCP Multiline Environment Variables]]
 - Later: 2026-05-13 · Raycast · [[Changes/Raycast/2026-05-13-ai-extensions-added-raycast-notes-ai-extension|AI Extensions : Added Raycast Notes AI Extension]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

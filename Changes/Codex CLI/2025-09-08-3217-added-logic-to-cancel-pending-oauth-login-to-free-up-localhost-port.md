@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: d4a8385b28ae1535c13f56483078ff0394849dbf4cd340c8953908901142afba
+machine_hash: f042efec3fb7e7154b1c6d36a699170d48450a75e917432e1535baa6856a947c
 product: codex-cli
 product_name: Codex CLI
 record:
@@ -60,6 +60,8 @@ type: change
 # [#3217] Added logic to cancel pending oauth login to free up localhost port
 
 **Codex CLI** · 2025-09-08 · [[Themes/account-access|Account and Access]] · [Official source](https://github.com/openai/codex/releases/tag/rust-v0.31.0) · from [[Releases/Codex CLI/codex-cli-2025-09-08-rust-v0-31-0-github-245666045-ad57a22f|0.31.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -89,7 +91,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: f89f2008081ca7f23c1de159eee4baa49e0aff77f984c888cdbad4b8e34ae80c
+machine_hash: f58c7d01e61a0b328f9445a5c2d4ee706b25d8e8ec3a482bc52f73cf5f0e0db5
 product: raycast
 product_name: Raycast
 record:
@@ -43,12 +43,12 @@ record:
   title: 2 Interface Experience changes in Raycast windows 2.6
   type: change
 related_changes:
-- '[[Changes/OpenClaw/2026-10-03-session-assignment-moving-the-pointer-over-assign-to-and-then-pressing-enter-now|Session
-  assignment]]'
 - '[[Changes/Devin/2026-10-05-keyboard-shortcuts-and-command-palette|Keyboard Shortcuts
   and Command Palette]]'
 - '[[Changes/GitHub Copilot CLI/2026-10-05-add-a-pre-conversation-ctrl-e-environment-picker-to-switch-between-local-and-clo|Add
   a pre-conversation Ctrl+E environment picker to switch between local and cloud runs]]'
+- '[[Changes/Raycast/2026-10-05-root-search-added-direct-search-results-for-more-settings-including-accessibilit|Root
+  Search : Added direct search results for more settings, including Accessibility…]]'
 source_release: '[[Releases/Raycast/raycast-2026-10-05-windows-2-6-d311ff25|raycast-2026-10-05-windows-2-6-d311ff25]]'
 source_type: raycast_changelog
 theme: interface-experience
@@ -60,6 +60,8 @@ type: change
 # 2 Interface Experience changes in Raycast windows 2.6
 
 **Raycast** · 2026-10-05 · [[Themes/interface-experience|Interface Experience]] · Digest · [Official source](https://www.raycast.com/changelog/windows/2-6) · from [[Releases/Raycast/raycast-2026-10-05-windows-2-6-d311ff25|Raycast windows 2.6]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -82,21 +84,21 @@ Source: https://www.raycast.com/changelog/windows/2-6
 - [[Changes/Raycast/2026-10-05-2-voice-and-audio-changes-in-raycast-windows-2-6|2 Voice and Audio changes in Raycast windows 2.6]] · Voice and Audio
 - [[Changes/Raycast/2026-10-05-we-made-several-memory-and-performance-improvements-raycast-s-host-process-now-u|We made several memory and performance improvements]] · Reliability and Performance
 - [[Changes/Raycast/2026-10-05-ai-permissions-reduced-approval-interruptions-for-routine-git-and-github-workflo|AI Permissions : Reduced approval interruptions for routine Git and GitHub…]] · Developer Workflow
-- [[Changes/Raycast/2026-10-05-file-search-the-file-indexer-uses-about-60-less-memory-when-it-updates-its-index-ee1d12|File Search : The file indexer uses about 60% less memory when it updates its index]] · Memory and Personalization
+- [[Changes/Raycast/2026-10-05-file-search-the-file-indexer-uses-about-60-less-memory-when-it-updates-its-index-ee1d12|File Search : The file indexer uses about 60% less memory when it updates its index]] · Reliability and Performance
 - [[Changes/Raycast/2026-10-05-5-other-changes-in-raycast-windows-2-6|5 other changes in Raycast windows 2.6]] · Other changes
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Interface Experience
 
-- Earlier: 2026-10-05 · GitHub Copilot CLI · [[Changes/GitHub Copilot CLI/2026-10-05-add-a-pre-conversation-ctrl-e-environment-picker-to-switch-between-local-and-clo|Add a pre-conversation Ctrl+E environment picker to switch between local and cloud runs]]
+- Earlier: 2026-10-05 · Raycast · [[Changes/Raycast/2026-10-05-root-search-added-direct-search-results-for-more-settings-including-accessibilit|Root Search : Added direct search results for more settings, including Accessibility…]]
 - Later: 2026-10-05 · Raycast · [[Changes/Raycast/2026-10-05-3-interface-experience-changes-in-raycast-macos-2-6|3 Interface Experience changes in Raycast macos 2.6]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

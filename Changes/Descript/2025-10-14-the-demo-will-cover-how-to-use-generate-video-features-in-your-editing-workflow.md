@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: e6ce5308380b32024aa57ba8f628fd7bd70a8f16a15d6800853f7010ee97a6cb
+machine_hash: c384860152dd9c27017a436301df957b1447697619e59407ec22803256122dfc
 product: descript
 product_name: Descript
 record:
@@ -72,6 +72,8 @@ type: change
 # The demo will cover how to use generate video features in your editing workflow, including
 
 **Descript** · 2025-10-14 · [[Themes/video-generation|Video Generation]] · [Official source](https://feedback.descript.com/changelog/descript-season-11-generative-video-workflows-in-descript) · from [[Releases/Descript/descript-2025-10-14-68ee6f9dba654d8837fc6993-94d95427|Descript Season 11: Generative video workflows in Descript]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -106,7 +108,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-10-21 · Descript · [[Changes/Descript/2020-10-21-descript-now-supports-additional-video-editing-features-to-help-you-create-profe|Descript now supports additional video editing features to help you create…]]
+- Earliest classified record in the tracked set (unreviewed): 2020-10-21 · Descript · [[Changes/Descript/2020-10-21-descript-now-supports-additional-video-editing-features-to-help-you-create-profe|Descript now supports additional video editing features to help you create…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

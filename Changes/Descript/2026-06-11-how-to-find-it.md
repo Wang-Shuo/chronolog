@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: c3e2aedde4be29baa4d6e30466108601843d0c052354acb57967f7711460ac0d
+machine_hash: 600e8e53a7a9d56cdd3f65a2b0a501b86f47121e3d7f045c908ad5040fa261bb
 product: descript
 product_name: Descript
 record:
@@ -60,6 +60,8 @@ type: change
 # How to find it
 
 **Descript** · 2026-06-11 · [[Themes/interface-experience|Interface Experience]] · Launch · [Official source](https://feedback.descript.com/changelog/release-round-upjune-11th-2026) · from [[Releases/Descript/descript-2026-06-11-6a2b3bab1b3cd1eee09fe520-f254003b|Release round-up—June 11th, 2026]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -101,7 +103,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

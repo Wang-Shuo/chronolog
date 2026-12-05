@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 3325f0648e1e50da00d48b63ea1621d7be0dde3bd05c51df397486061115d15a
+machine_hash: 54218ed4333528602b9120f34db187052c5d6f9f8e7cf13e60e9f6b710e7eb88
 product: raycast
 product_name: Raycast
 record:
@@ -60,6 +60,8 @@ type: change
 # File Search: Folders can be opened with text editor apps via "Open with..." action
 
 **Raycast** · 2021-02-18 · [[Themes/editor-experience|Editor Experience]] · [Official source](https://www.raycast.com/changelog/macos-v1/1-8-0) · from [[Releases/Raycast/raycast-2021-02-18-macos-v1-1-8-0-1ce4c677|Raycast macos-v1 1.8.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -89,7 +91,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

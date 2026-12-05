@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: c5e9bd45a7d2f65757737a1d496dfd552bbfd2df2666f989ccd6d46f6012a404
+machine_hash: fa580dcde5cedefd8999d8994e0a6c315216b58fa9618709ce349550a8dce7e0
 product: runway
 product_name: Runway
 record:
@@ -63,6 +63,8 @@ type: change
 # Request SSO access instead of auto-adding users
 
 **Runway** · 2024-04-05 · [[Themes/enterprise-admin|Enterprise and Administration]] · [Official source](https://runway.com/changelog) · from [[Releases/Runway/runway-2024-04-05-2024-04-05-request-sso-access-instead-of-auto-adding-users-3679eb2f|Request SSO access instead of auto-adding users]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -85,7 +87,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
+- Earliest classified record in the tracked set (unreviewed): 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: pricing
-machine_hash: b00406cc6d7f3ef4bf9a3bd7e05f9141763a51383e8b874a6f23920d420fdbee
+machine_hash: 904793d612699f88c1c4e490ffc9db47d1f4b8142754f4d99a2ef884f134cc36
 product: replit
 product_name: Replit
 record:
@@ -61,6 +61,8 @@ type: change
 # Move projects between workspaces
 
 **Replit** · 2026-08-07 · [[Themes/pricing-model|Pricing Model]] · Pricing · [Official source](https://docs.replit.com/updates/2026/08/07/changelog) · from [[Releases/Replit/replit-2026-08-07-2026-08-07-d8d80b64|Replit updates — 2026-08-07]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -74,7 +76,6 @@ type: change
 
 - [[Changes/Replit/2026-08-07-build-with-sso|Build with SSO]] · Account and Access
 - [[Changes/Replit/2026-08-07-security-scan-while-you-build|Security scan while you build]] · Safety and Privacy
-- [[Changes/Replit/2026-08-07-agent|Agent]] · Agent Mode
 - [[Changes/Replit/2026-08-07-teams-and-enterprise|Teams and Enterprise]] · Enterprise and Administration
 <!-- chronolog:end -->
 
@@ -88,7 +89,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

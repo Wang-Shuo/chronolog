@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: dba9a7de3bbe57c14456a416986a2ea0b772390d21b502dbaa03095da75e9189
+machine_hash: 1a818a63315e8c8a8c1f4af5e03c917beaa1e7dccdb982b414355f195a2f0c16
 product: devin
 product_name: Devin
 record:
@@ -61,6 +61,8 @@ type: change
 # Propose Edits to Shared Plugins and Skills
 
 **Devin** · 2026-10-19 · [[Themes/apps-integrations|Apps and Integrations]] · Launch · [Official source](https://docs.devin.ai/release-notes/2026) · from [[Releases/Devin/devin-2026-10-19-2026-10-19-dd219c14|Devin updates — 2026-10-19]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -79,7 +81,7 @@ type: change
 - [[Changes/Devin/2026-10-19-teams-admin-alerts|Teams Admin Alerts]] · Collaboration
 - [[Changes/Devin/2026-10-19-devin-oncall-is-now-generally-available|Devin Oncall Is Now Generally Available]] · Apps and Integrations
 - [[Changes/Devin/2026-10-19-clearer-notice-for-unreviewed-changes|Clearer Notice for Unreviewed Changes]] · Developer Workflow
-- [[Changes/Devin/2026-10-19-teams-tag-mentions|Teams Tag Mentions]] · Collaboration
+- [[Changes/Devin/2026-10-19-teams-tag-mentions|Teams Tag Mentions]] · Apps and Integrations
 - [[Changes/Devin/2026-10-19-recover-a-crashed-session-from-teams|Recover a Crashed Session from Teams]] · Collaboration
 - [[Changes/Devin/2026-10-19-clearer-group-chat-permissions|Clearer Group-chat Permissions]] · Collaboration
 <!-- chronolog:end -->
@@ -88,13 +90,13 @@ type: change
 ## Nearby in Apps and Integrations
 
 - Earlier: 2026-10-19 · Claude Code · [[Changes/Claude Code/2026-10-19-8-apps-and-integrations-changes-in-v2-1-304|8 Apps and Integrations changes in v2.1.304]]
-- Later: 2026-10-19 · ElevenLabs · [[Changes/ElevenLabs/2026-10-19-sdk-releases|SDK releases]]
+- Later: 2026-10-19 · ElevenLabs · [[Changes/ElevenLabs/2026-10-19-python-sdk|Python SDK]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 5ce553f159a35016243f18d61d78fd5cba5e73f156fca9a3858db12048d21ccf
+machine_hash: 0911203525c980ddec49b1ced399d5fe85c9e56b19e097ccb29cd0ffe08675a8
 product: raycast
 product_name: Raycast
 record:
@@ -64,6 +64,8 @@ type: change
 # 3 Voice and Audio changes in Raycast windows 0.65
 
 **Raycast** · 2026-06-18 · [[Themes/voice|Voice and Audio]] · Digest · [Official source](https://www.raycast.com/changelog/windows/0-65) · from [[Releases/Raycast/raycast-2026-06-18-windows-0-65-d3330da5|Raycast windows 0.65]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,7 +88,7 @@ Source: https://www.raycast.com/changelog/windows/0-65
 - [[Changes/Raycast/2026-06-18-ai-browser-extension-improvements-for-fetching-the-currently-active-tab|AI : Browser extension improvements for fetching the currently active tab]] · Editor Experience
 - [[Changes/Raycast/2026-06-18-hud-windows-no-longer-appear-in-alt-tab-menu-selection|HUD : windows no longer appear in Alt+Tab menu selection]] · Interface Experience
 - [[Changes/Raycast/2026-06-18-during-the-beta-phase-all-testers-get-free-access-to-ai-chat-with-the-gpt-5-4-mi|During the Beta phase, all testers get free access to AI Chat with the GPT 5.4 Mini model]] · Model Support
-- [[Changes/Raycast/2026-06-18-ai-extensions-use-built-in-ai-extensions-like-file-explorer-selected-text-termin|AI Extensions : Use built-in AI extensions like @file-explorer , @selected-text…]] · Developer Workflow
+- [[Changes/Raycast/2026-06-18-ai-extensions-use-built-in-ai-extensions-like-file-explorer-selected-text-termin|AI Extensions : Use built-in AI extensions like @file-explorer , @selected-text…]] · Apps and Integrations
 - [[Changes/Raycast/2026-06-18-it-s-your-space-for-real-back-and-forth-conversations-with-ai-quick-ai-is-great|It's your space for real, back-and-forth conversations with AI]] · Apps and Integrations
 - [[Changes/Raycast/2026-06-18-core-improve-pasting-action-reliability-and-performance|Core: improve pasting action reliability and performance]] · Reliability and Performance
 - [[Changes/Raycast/2026-06-18-ai-all-ai-modes-now-show-their-details-in-model-switchers-and-models-not-availab-ee4a0b|AI : All AI Modes now show their details in model switchers and models not available…]] · Model Support
@@ -103,7 +105,7 @@ Source: https://www.raycast.com/changelog/windows/0-65
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

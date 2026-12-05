@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: cf622b8655e3e77f427784a2f5ea6403771166b67930c3313c2289599b28a3f2
+machine_hash: a6b01e59242c5d49f57d485ace3683bb91914b5cb5bb6b96628b28ef8cce35eb
 product: wispr-flow
 product_name: Wispr Flow
 record:
@@ -55,11 +55,10 @@ record:
   title: For Teams & Enterprise (Desktop)
   type: change
 related_changes:
-- '[[Changes/Devin/2026-08-21-replace-secret-values-in-place|Replace Secret Values
-  in Place]]'
 - '[[Changes/Replit/2026-08-21-teams-and-enterprise|Teams and Enterprise]]'
 - '[[Changes/Replit/2026-08-21-control-agent-models-across-workspaces|Control Agent
   models across Workspaces]]'
+- '[[Changes/Windsurf/2026-08-21-devin-desktop|Devin Desktop]]'
 source_release: '[[Releases/Wispr Flow/wispr-flow-2026-08-21-2026-08-21-07917b7e|wispr-flow-2026-08-21-2026-08-21-07917b7e]]'
 source_type: wispr_flow_changelog
 theme: enterprise-admin
@@ -71,6 +70,8 @@ type: change
 # For Teams & Enterprise (Desktop)
 
 **Wispr Flow** · 2026-08-21 · [[Themes/enterprise-admin|Enterprise and Administration]] · Launch · [Official source](https://wisprflow.ai/whats-new#august-21-2026) · from [[Releases/Wispr Flow/wispr-flow-2026-08-21-2026-08-21-07917b7e|Wispr Flow updates — 2026-08-21]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,25 +87,25 @@ type: change
 <!-- chronolog:begin region="context" -->
 ## Also in this release
 
-- [[Changes/Wispr Flow/2026-08-21-quality-of-life-improvements-desktop|Quality-of-Life Improvements (Desktop)]] · Mobile and Desktop
-- [[Changes/Wispr Flow/2026-08-21-a-smoother-windows-experience-desktop|A Smoother Windows Experience (Desktop)]] · Mobile and Desktop
-- [[Changes/Wispr Flow/2026-08-21-dictate-through-any-mic-including-virtual-ones-desktop|Dictate Through Any Mic, Including Virtual Ones (Desktop)]] · Mobile and Desktop
+- [[Changes/Wispr Flow/2026-08-21-quality-of-life-improvements-desktop|Quality-of-Life Improvements (Desktop)]] · Account and Access
+- [[Changes/Wispr Flow/2026-08-21-a-smoother-windows-experience-desktop|A Smoother Windows Experience (Desktop)]] · Account and Access
+- [[Changes/Wispr Flow/2026-08-21-dictate-through-any-mic-including-virtual-ones-desktop|Dictate Through Any Mic, Including Virtual Ones (Desktop)]] · Voice and Audio
 - [[Changes/Wispr Flow/2026-08-21-a-sign-in-flow-that-actually-works-android|A Sign-In Flow That Actually Works (Android)]] · Account and Access
-- [[Changes/Wispr Flow/2026-08-21-shortcuts-controls-desktop|Shortcuts & Controls (Desktop)]] · Mobile and Desktop
-- [[Changes/Wispr Flow/2026-08-21-reports-that-never-get-lost-android|Reports That Never Get Lost (Android)]] · Mobile and Desktop
+- [[Changes/Wispr Flow/2026-08-21-shortcuts-controls-desktop|Shortcuts & Controls (Desktop)]] · Interface Experience
+- [[Changes/Wispr Flow/2026-08-21-reports-that-never-get-lost-android|Reports That Never Get Lost (Android)]] · Voice and Audio
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Enterprise and Administration
 
-- Earlier: 2026-08-21 · Replit · [[Changes/Replit/2026-08-21-control-agent-models-across-workspaces|Control Agent models across Workspaces]]
-- Later: 2026-08-24 · Lovable · [[Changes/Lovable/2026-08-24-contact-enterprise-support-from-your-project|Contact Enterprise support from your project]]
+- Earlier: 2026-08-21 · Windsurf · [[Changes/Windsurf/2026-08-21-devin-desktop|Devin Desktop]]
+- Later: 2026-08-24 · Runway · [[Changes/Runway/2026-08-24-org-admins-now-see-alerts-in-org-settings-when-workspaces-are-missing-sso-enforc|Org Config Alerts]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
+- Earliest classified record in the tracked set (unreviewed): 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

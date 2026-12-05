@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 429bd76d93e2580952d514d21c2490bd08422844b60d73388da186616de9d5db
+machine_hash: 0600bd3ad9216728dae74ae2bc8b2507106273c4d6f5d9f298e899c18ef953b1
 product: openhands
 product_name: OpenHands
 record:
@@ -58,6 +58,8 @@ type: change
 # Converted settings to vertical sidebar layout
 
 **OpenHands** · 2025-10-01 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://github.com/OpenHands/OpenHands/releases/tag/0.58.0) · from [[Releases/OpenHands/openhands-2025-10-01-0-58-0-github-251502981-7f6d8b33|0.58.0 - 2025-10-01]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -84,7 +86,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

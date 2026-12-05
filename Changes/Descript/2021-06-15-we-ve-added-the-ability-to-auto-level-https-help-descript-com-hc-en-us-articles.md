@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: bbc7358be0c68d651cac650b232fa32844e6bcc09673e35c4e429c53363d295c
+machine_hash: 2db13404ccf1cbc0af46a132ed0b50f99de68d5b2d322f2404112cd4714c36d2
 product: descript
 product_name: Descript
 record:
@@ -62,6 +62,8 @@ type: change
 # Auto-leveling for multi-clip selection
 
 **Descript** · 2021-06-15 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://feedback.descript.com/changelog/auto-leveling-for-multi-clip-selection) · from [[Releases/Descript/descript-2021-06-15-6390c9b04a4a0d64fa56439c-052da50e|Auto-leveling for multi-clip selection]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -84,7 +86,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

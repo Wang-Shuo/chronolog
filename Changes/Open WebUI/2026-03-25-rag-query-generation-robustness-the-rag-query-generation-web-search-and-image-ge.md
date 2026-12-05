@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 2a8310a1f13b7f4d268b5da8726b730fd1b7e0978111203e01714e4dff516bcc
+machine_hash: 11f13a8407b8e29d0a33df8335dcdc43613805e734e352399f436792cbd53ec3
 product: open-webui
 product_name: Open WebUI
 record:
@@ -84,6 +84,8 @@ type: change
 # 🔍 **RAG query generation robustness.** The RAG query generation, web search…
 
 **Open WebUI** · 2026-03-25 · [[Themes/image-generation|Image Generation]] · [Official source](https://github.com/open-webui/open-webui/releases/tag/v0.8.11) · from [[Releases/Open WebUI/open-webui-2026-03-25-v0-8-11-github-301478856-55ceba69|v0.8.11]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -123,7 +125,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-06-26 · Descript · [[Changes/Descript/2023-06-26-text-to-image-generation|Text-to-image generation]]
+- Earliest classified record in the tracked set (unreviewed): 2023-06-26 · Descript · [[Changes/Descript/2023-06-26-text-to-image-generation|Text-to-image generation]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

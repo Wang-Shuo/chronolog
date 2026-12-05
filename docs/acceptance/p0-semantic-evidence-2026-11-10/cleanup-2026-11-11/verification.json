@@ -1,0 +1,22 @@
+{
+  "verified": true,
+  "verifier_sha256": "a0841bc21095e8e0cb487b264e1437db70285d8190824910ef2f933d7e99f2d2",
+  "experiment_archive_sha256": "392ecc6b97fe97229691fbd7d4a18337eaf0466c093372c2b1ed30770b64a0a0",
+  "archived_records_verified": 1245,
+  "model_metadata_files_verified": 75,
+  "historical_evidence_files_verified": 57,
+  "historical_input_references_verified": 7,
+  "final_training_reviewed": 252,
+  "final_training_total": 561,
+  "final_training_remaining": 309,
+  "ambiguous_judgments": 34,
+  "production_code_matches_tested_r13": true,
+  "vault_snapshot_sha256": "19148afda9e3a86c746871248061e813478cf9fdc9d82e66e9e44b7590327eb4",
+  "vault_file_count": 32737,
+  "removed_directories_verified": 28,
+  "full_tests_passed": 786,
+  "candidate_installed": false,
+  "new_independent_sample_selected": false,
+  "model_retrained": false,
+  "p0_90_percent_quality_gate_passed": false
+}

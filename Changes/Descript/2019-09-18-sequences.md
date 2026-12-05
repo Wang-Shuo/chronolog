@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: fdb81d9c09ef128a42bb6e2b70fdf310c0b2d7457b25879d53da3cf5e0e2cc5c
+machine_hash: ff7e41bac38098fc64386a5700fec2e3e1ef56333e910786ae98b0fa88be2bae
 product: descript
 product_name: Descript
 record:
@@ -64,6 +64,8 @@ type: change
 # Sequences
 
 **Descript** · 2019-09-18 · [[Themes/voice|Voice and Audio]] · Launch · [Official source](https://feedback.descript.com/changelog/multitrack-editing-sequences) · from [[Releases/Descript/descript-2019-09-18-5d81d8e8c0b2ab1de78e5eee-af3b72e3|Multitrack editing & Sequences]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -88,7 +90,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

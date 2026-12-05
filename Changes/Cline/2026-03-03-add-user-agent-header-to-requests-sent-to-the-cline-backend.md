@@ -1,23 +1,23 @@
 ---
 card_id: cline-2026-03-03-826d70
 date: '2026-03-03'
-description: 'Cline · 2026-03-03 · Agent Mode: Add `User-Agent` header to requests
-  sent to the Cline backend'
+description: 'Cline · 2026-03-03 · Reliability and Performance: Add `User-Agent` header
+  to requests sent to the Cline backend'
 diffusion:
-  first_in_tracked: '[[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents,
-    new docs]]'
+  first_in_tracked: '[[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening
+    Projects is now much faster]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 971
+  lag_days: 2661
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
-  theme: agent-mode
+  theme: reliability-performance
   tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: change
-machine_hash: dfb7080f2cebde8cb762fa6220c661fd6a9a8d7c96a3c9270535f66c21870387
+machine_hash: 0e33ae44a0fb786564e6fe2eef61f0563594323f947bdc5cdc0b5ebd2e1a9a42
 product: cline
 product_name: Cline
 record:
@@ -39,17 +39,20 @@ record:
   slug: add-user-agent-header-to-requests-sent-to-the-cline-backend
   source_release: cline-2026-03-03-v3-69-0-github-292321177-f95c432e
   source_type: github_releases
-  theme: agent-mode
+  theme: reliability-performance
+  theme_resolution: semantic-boundary-review-v1
   title: Add `User-Agent` header to requests sent to the Cline backend
   type: change
 related_changes:
-- '[[Changes/Codex CLI/2026-03-02-2-agent-mode-changes-in-rust-v0-107-0|2 Agent Mode
-  changes in rust-v0.107.0]]'
-- '[[Changes/ElevenLabs/2026-03-02-new-schemas|New Schemas]]'
-- '[[Changes/ElevenLabs/2026-03-02-elevenagents-bb56b9|ElevenAgents]]'
+- '[[Changes/Ollama/2026-03-02-ollama-run-verbose-will-now-show-peak-memory-usage-when-using-ollama-s-mlx-engin|ollama
+  run --verbose will now show peak memory usage when using Ollama''s MLX engine]]'
+- "[[Changes/Open WebUI/2026-03-02-chatcontrols-memory-leak-the-chatcontrols-panel-no-longer-leaks-event-listeners|\U0001F9E0
+  ChatControls memory leak. The ChatControls panel no longer leaks event…]]"
+- "[[Changes/Open WebUI/2026-03-02-general-improvements-various-improvements-were-implemented-across-the-applicatio|\U0001F504
+  General improvements. Various improvements were implemented across…]]"
 source_release: '[[Releases/Cline/cline-2026-03-03-v3-69-0-github-292321177-f95c432e|cline-2026-03-03-v3-69-0-github-292321177-f95c432e]]'
 source_type: github_releases
-theme: agent-mode
+theme: reliability-performance
 title: Add User-Agent header to requests sent to the Cline backend
 type: change
 ---
@@ -57,7 +60,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # Add `User-Agent` header to requests sent to the Cline backend
 
-**Cline** · 2026-03-03 · [[Themes/agent-mode|Agent Mode]] · [Official source](https://github.com/cline/cline/releases/tag/v3.69.0) · from [[Releases/Cline/cline-2026-03-03-v3-69-0-github-292321177-f95c432e|v3.69.0]]
+**Cline** · 2026-03-03 · [[Themes/reliability-performance|Reliability and Performance]] · [Official source](https://github.com/cline/cline/releases/tag/v3.69.0) · from [[Releases/Cline/cline-2026-03-03-v3-69-0-github-292321177-f95c432e|v3.69.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -78,16 +83,16 @@ type: change
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Agent Mode
+## Nearby in Reliability and Performance
 
-- Earlier: 2026-03-02 · ElevenLabs · [[Changes/ElevenLabs/2026-03-02-elevenagents-bb56b9|ElevenAgents]]
-- Later: 2026-03-03 · Cursor · [[Changes/Cursor/2026-03-03-improved-reliability-for-longer-running-agent-sessions|Improved reliability for longer-running agent sessions]]
+- Earlier: 2026-03-02 · Open WebUI · [[Changes/Open WebUI/2026-03-02-general-improvements-various-improvements-were-implemented-across-the-applicatio|🔄 General improvements. Various improvements were implemented across…]]
+- Later: 2026-03-03 · Cursor · [[Changes/Cursor/2026-03-03-modals-load-faster|Modals load faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

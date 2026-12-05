@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 98b0319a32ff73a2873e6b532a5f7291e8298ffba1a216b558d69afd9d86fdc5
+machine_hash: 118161baab591c572a217ef86cbc41184c5233771b1274cdfe0f3282f883bea3
 product: codex-cli
 product_name: Codex CLI
 record:
@@ -76,10 +76,10 @@ record:
   title: 17 Safety and Privacy changes in rust-v0.133.0
   type: change
 related_changes:
+- '[[Changes/GitHub Copilot CLI/2026-05-20-add-security-review-slash-command-to-review-code-changes-for-security-vulnerabil|Add
+  /security-review slash command to review code changes for security…]]'
 - '[[Changes/OpenCode/2026-05-20-core-invalid-opencode-permission-json-no-longer-crashes-startup|Core
   Invalid OPENCODE_PERMISSION JSON no longer crashes startup]]'
-- '[[Changes/Raycast/2026-05-20-permissions-fixed-an-issue-where-raycast-would-not-open-system-settings-when-req|Permissions:
-  Fixed an issue where Raycast would not open System Settings…]]'
 - '[[Changes/Claude/2026-05-21-claude-now-works-with-more-security-and-compliance-tools|Claude
   now works with more security and compliance tools]]'
 source_release: '[[Releases/Codex CLI/codex-cli-2026-05-21-rust-v0-133-0-github-327109656-130a26bc|codex-cli-2026-05-21-rust-v0-133-0-github-327109656-130a26bc]]'
@@ -93,6 +93,8 @@ type: change
 # 17 Safety and Privacy changes in rust-v0.133.0
 
 **Codex CLI** · 2026-05-21 · [[Themes/safety-privacy|Safety and Privacy]] · Digest · [Official source](https://github.com/openai/codex/releases/tag/rust-v0.133.0) · from [[Releases/Codex CLI/codex-cli-2026-05-21-rust-v0-133-0-github-327109656-130a26bc|0.133.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -158,7 +160,7 @@ Source: https://github.com/openai/codex/releases/tag/rust-v0.133.0
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

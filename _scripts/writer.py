@@ -17,7 +17,8 @@ ROOT = Path(__file__).resolve().parents[1]
 if str(ROOT) not in sys.path:
     sys.path.insert(0, str(ROOT))
 
-from _scripts.editorial import render_coverage_summary, render_source_details
+from _scripts.editorial import render_coverage_summary, render_source_details, review_matches_card
+from _scripts.semantic_review import valid_theme_review
 from _scripts.common import (
     PipelinePaths,
     load_site,
@@ -608,7 +609,8 @@ def dated(day: str) -> str:
 
 
 NOT_ARCHIVED = '<span class="not-archived">not archived</span>'
-FIRST_IN_ARCHIVE = "First in archive"
+FIRST_IN_ARCHIVE = "Earliest reviewed evidence"
+NOT_VERIFIED = "Not verified"
 
 
 def coverage_cell(first: int, last: int, start: str | None) -> str:
@@ -635,8 +637,8 @@ def key_moments_table(
 ) -> str:
     """One row per quarter with a key moment, newest first; one column per product.
 
-    ``firsts`` (each product's earliest card in the theme) leads as a "First in archive"
-    row. Quarters skipped between two rows appear as one range row, and cells without a
+    ``firsts`` contains only reviewed evidence, never the first keyword match.
+    Quarters skipped between two rows appear as one range row, and cells without a
     moment state the product's coverage (``coverage_cell``) from ``archive_start``,
     the first archived release date per product (critique 2026-10-31, P1)."""
     starts = archive_start or {}
@@ -650,7 +652,7 @@ def key_moments_table(
     if firsts:
         cells = [
             f"{dated(firsts[name]['date'])} {table_link(firsts[name], card_targets)}"
-            if name in firsts else "·"
+            if name in firsts else NOT_VERIFIED
             for name in product_names
         ]
         lines.append(f"| **{FIRST_IN_ARCHIVE}** | " + " | ".join(cells) + " |")
@@ -680,9 +682,42 @@ def key_moments_legend(product_names: list[str], archive_start: dict[str, str] |
     starts = [f"{name} {archive_start[name]}" for name in product_names
               if (archive_start or {}).get(name)]
     begins = f" Archives begin: {' · '.join(starts)}." if starts else ""
-    return (f"{FIRST_IN_ARCHIVE}: each product's earliest tracked change in this theme. "
-            f'"·" marks a quarter without a key moment, and "not archived" a quarter before '
+    return (f"{FIRST_IN_ARCHIVE}: the earliest of the reviewed records shown here, not a product launch date "
+            f'or proof that no earlier capability existed. "Not verified" means no reviewed evidence is selected. '
+            f'"·" marks a quarter without selected reviewed evidence, and "not archived" a quarter before '
             f"the product's archive begins.{begins}")
+
+
+def archive_first_records(cards: list[dict], card_targets: dict[str, str] | None) -> str:
+    firsts = {}
+    for card in cards:
+        firsts.setdefault(card['product_name'], card)
+    if not firsts:
+        return ''
+    lines = [
+        '<details class="disclosure">',
+        '<summary>Earliest classified records (unreviewed archive index)</summary>', '',
+        'These are the earliest records assigned to this theme, including fixes and digests. '
+        'Classification alone does not verify a capability or its first availability.', '',
+    ]
+    lines.extend(f"- {name}: {card['date']} · {card_link(card, card_targets)}"
+                 for name, card in sorted(firsts.items()))
+    return '\n'.join([*lines, '', '</details>'])
+
+
+def capability_review_details(reviews: list[dict], by_id: dict, card_targets: dict | None) -> str:
+    lines = ['<details class="disclosure">', '<summary>Evidence and review scope</summary>', '',
+             'Reviewed against archived official excerpts; this does not verify current availability '
+             'or equivalent capabilities across products.', '']
+    for review in reviews:
+        card = by_id[review['card_id']]
+        lines += [f"### {card['product_name']} · {review['announcement_date']}", '',
+                  f"{review['capability']} · {card_link(card, card_targets)} · "
+                  f"[Official source]({review['source_url']})", '',
+                  f"> {quote_markdown(review['quote'], review['source_url'])}", '',
+                  f"Scope: {review['scope']}", '',
+                  f"Evidence review: {review['reviewed_on']} · {review['reviewer']}.", '']
+    return '\n'.join([*lines, '</details>'])
 
 
 TIMELINE_SIGNAL_KINDS = ("launch", "expansion", "pricing", "policy")
@@ -744,6 +779,7 @@ def theme_timeline(
     cards: list[dict[str, Any]],
     card_targets: dict[str, str] | None,
     product_names: list[str] | None = None,
+    *, include_filter: bool = True,
 ) -> str:
     """Every card of a theme, newest first, in one disclosure per year titled with its
     counts. Inside a year, signal entries (``timeline_signal``) are listed by month and the
@@ -774,7 +810,7 @@ def theme_timeline(
             folded=len(cards) > TIMELINE_OPEN_MAX and len(year_cards) > TIMELINE_YEAR_OPEN_MAX,
         ))
     lead = [TIMELINE_LEAD] if any(not timeline_signal(card) for card in cards) else []
-    parts = lead + ([timeline_filter(names)] if filtered else []) + blocks
+    parts = lead + ([timeline_filter(names)] if filtered and include_filter else []) + blocks
     return '<div class="timeline">\n\n' + "\n\n".join(parts) + "\n\n</div>"
 
 
@@ -786,14 +822,15 @@ def render_theme_markdown(
     theme_labels: dict[str, str] | None = None,
     *,
     verbosity: dict[str, float] | None = None,
-    key_moments: list[str] | None = None,
+    key_moments: list[dict] | None = None,
     archive_start: dict[str, str] | None = None,
+    definition: str = "",
 ) -> str:
     """Theme page: header with counts and granularity, research summary, key moments,
     a collapsed reading note and the full timeline grouped by year and month.
 
     ``verbosity`` maps product names to ``verbosity_baseline``; ``key_moments`` is the
-    validated editorial list of card ids for this theme (auto-selected when absent);
+    validated evidence reviews for this theme (no automatic fallback);
     ``archive_start`` maps product names to their first archived release date."""
     display = theme_label(theme, theme_labels)
     ordered = sorted(cards, key=lambda card: (card["date"], card["product_name"], card["card_id"]))
@@ -809,25 +846,53 @@ def render_theme_markdown(
     else:
         header = f"# {display}\n\nNo tracked changes yet."
     by_id = {card["card_id"]: card for card in ordered}
-    curated = [by_id[card_id] for card_id in dict.fromkeys(key_moments or []) if card_id in by_id]
-    moments = curated or auto_key_moments(ordered)
-    caption = "" if curated else AUTO_MOMENTS_CAPTION
+    reviews = []
+    seen = set()
+    for review in key_moments or []:
+        card_id = review.get('card_id') if isinstance(review, dict) else None
+        if card_id in by_id and card_id not in seen and review_matches_card(review, by_id[card_id]):
+            reviews.append(review)
+            seen.add(card_id)
+    moments = [by_id[review['card_id']] for review in reviews]
+    reviewed_cards = [card for card in ordered if valid_theme_review(card) or card['card_id'] in seen]
+    reviewed_ids = {card['card_id'] for card in reviewed_cards}
+    candidates = [card for card in ordered if card['card_id'] not in reviewed_ids]
+    if ordered:
+        header += (f"\n\nTheme classification: **{len(reviewed_cards):,} reviewed** · "
+                   f"**{counted(len(candidates), 'unreviewed candidate')}**. "
+                   "Classification review does not establish first availability or equivalent capabilities.")
     if moments:
         firsts = {}
-        for card in ordered:
+        for card in sorted(moments, key=lambda item: (item['date'], item['card_id'])):
             firsts.setdefault(card["product_name"], card)
         table = key_moments_table(moments, products_involved, card_targets,
                                   firsts=firsts, archive_start=archive_start)
         legend = key_moments_legend(products_involved, archive_start)
-        moments_text = "\n\n".join(part for part in (caption, table, legend) if part)
+        moments_text = "\n\n".join(("Reviewed capability evidence. " + definition, table, legend,
+                                     capability_review_details(reviews, by_id, card_targets)))
     else:
-        moments_text = "No key moments selected yet." + (f" {caption}" if caption else "")
+        moments_text = ("No capability evidence has been verified for this theme. "
+                        "Use the timeline to inspect unreviewed archive records.")
+    archive_index = archive_first_records(ordered, card_targets)
+    if archive_index:
+        moments_text += '\n\n' + archive_index
+    timeline_parts = [timeline_filter(products_involved)] if len(products_involved) > 1 else []
+    timeline_parts += ['### Reviewed classifications',
+                       theme_timeline(reviewed_cards, card_targets, products_involved, include_filter=False)
+                       if reviewed_cards else 'No classifications have been individually reviewed for this theme.']
+    if candidates:
+        timeline_parts += ['<details class="disclosure">',
+                           f'<summary>Unreviewed archive candidates · {len(candidates):,}</summary>',
+                           'These automatic theme suggestions may be incorrect. Use their official excerpts '
+                           'to assess relevance; they are excluded from the reviewed timeline and capability comparison.',
+                           theme_timeline(candidates, card_targets, products_involved, include_filter=False),
+                           '</details>']
     regions = {
         "header": header,
         "narrative": editorial or "Explore the dated evidence below.",
         "moments": moments_text,
         "scope": scope_callout(),
-        "timeline": theme_timeline(ordered, card_targets, products_involved),
+        "timeline": '\n\n'.join(timeline_parts) if ordered else 'No changes yet.',
     }
     lead = editorial_lead(editorial)
     if not lead:
@@ -1038,15 +1103,15 @@ def render_change_markdown(
         first = cards_by_id.get(str(raw_diffusion.get("first_in_tracked", "")))
         if first:
             relation_lines.append(
-                "- Earliest same-theme entry in the tracked set: "
+                "- Earliest classified record in the tracked set (unreviewed): "
                 f"{first['date']} · {first['product_name']} · {card_link(first, card_targets)}"
             )
     elif role == "first-observed":
         count = raw_diffusion.get("tracked_products_count")
         relation_lines.append(
-            f"- Earliest same-theme entry among the {count} tracked products."
+            f"- Earliest classified record among the {count} tracked products (unreviewed; not a capability launch date)."
             if count
-            else "- Earliest same-theme entry in the tracked set."
+            else "- Earliest classified record in the tracked set (unreviewed; not a capability launch date)."
         )
     if holding:
         nearby_lines, relation_lines = [], []
@@ -1067,6 +1132,12 @@ def render_change_markdown(
         "relations": section("Related", relation_lines),
         "footer": f"[Report an issue with this card]({report_url})" if report_url else "",
     }
+    theme_review = valid_theme_review(card)
+    if theme_review:
+        body_regions['header'] += (f"\n\nTheme classification reviewed: {theme_review['reviewed_on']} · "
+                                   f"{theme_review['reviewer']}. This is not a capability launch-date review.")
+    elif not holding:
+        body_regions['header'] += "\n\nSuggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification."
     metadata["machine_hash"] = machine_hash(metadata, body_regions)
     body = "\n\n".join(
         machine_region(name, content) for name, content in body_regions.items()
@@ -1819,9 +1890,13 @@ ABOUT_GLOSSARY = "\n".join([
     "lists the cards tracked from it.",
     "- **Theme**: a category from a fixed vocabulary that groups cards across products.",
     "- **Era**: a reviewed phase of one product's history, bounded by cited releases.",
-    "- **Key moments**: on a theme page, the cards an editor selected; until then up to 12 "
-    "per product are chosen automatically from launches and standalone announcements, one "
-    "per quarter first and never two from one release.",
+    "- **Key moments**: capability evidence individually reviewed against archived official "
+    "excerpts, with an announcement date, capability description, scope and named reviewer. "
+    "Missing or changed evidence is excluded; automatic candidates are not shown as verified.",
+    "- **Earliest reviewed evidence**: the earliest selected review for that product and theme, "
+    "not a launch date or proof of market leadership. **Not verified** means no such review is selected.",
+    "- **Earliest classified record**: the first automatic theme match in the archive. It may "
+    "be a fix or digest and is kept separate from reviewed capability evidence.",
     "- **Cadence**: releases per month on a product page. *Quiet* means each of the last two "
     "months had fewer than half the product's average monthly releases; *silent* means no "
     "release in the last two months, which also raises a silence alert.",
@@ -1854,7 +1929,8 @@ def render_about_markdown(
         if names else "ChronoLog tracks announced product changes. "
     ) + (
         "It reads official release notes only, turns each release into dated Change Cards and "
-        "groups them by theme. Every record is reviewed before it is published."
+        "groups them by theme using automated rules and recorded editorial corrections. "
+        "An archived card is not, by itself, individually verified capability evidence."
     )
     archived = sum(len(releases) for releases in releases_by_product.values())
     themes = len({card["theme"] for card in cards if card["theme"] not in HOLDING_THEMES})
@@ -1874,7 +1950,12 @@ def render_about_markdown(
             f"{counted(len(names), 'product')} · {counted(archived, 'archived release')} · "
             f"{counted(len(cards), 'tracked change')} · {counted(themes, 'theme')}. "
             f"Pending theme review: {pending_theme_review:,}. Silence alerts: {alerts:,}. "
-            "Every generated batch is reviewed in a pull request before it is published."
+            f"Individually reviewed theme classifications: {sum(bool(valid_theme_review(card)) for card in cards):,}. "
+            "Batch validation and pull-request review are distinct from individual semantic review. "
+            "Theme key moments name the reviewer and review date and disclose the exact archived "
+            "excerpt and its scope. A Codex review is agent-assisted, not human approval or a fresh "
+            "check of the upstream page. Automatic classifications appear as unreviewed candidates "
+            "in a separate folded archive on theme pages; they can still contain errors."
         ),
         "glossary": ABOUT_GLOSSARY,
         "feedback": (
@@ -1886,7 +1967,7 @@ def render_about_markdown(
         "tags": ["about"],
         "title": "About the data",
         "description": cap_text(
-            "Where ChronoLog's data comes from, how official release notes become reviewed "
+            "Where ChronoLog's data comes from, how official release notes become dated "
             "Change Cards, what is grouped or skipped, and how to report a problem."
         ),
         "publication": aggregate_publication(cards),
@@ -2185,6 +2266,8 @@ def reconcile_missing_change_cards(
     active_card_ids: set[str],
     reconcile_products: set[str],
     conflicts: list[dict[str, str]],
+    *,
+    only_card_ids: set[str] | None = None,
 ) -> list[str]:
     superseded = []
     changes_root = root / "Changes"
@@ -2198,6 +2281,7 @@ def reconcile_missing_change_cards(
         product = str(post.metadata.get("product", ""))
         if (
             not card_id
+            or (only_card_ids is not None and card_id not in only_card_ids)
             or card_id in active_card_ids
             or product not in reconcile_products
             or post.metadata.get("superseded") is True
@@ -2306,6 +2390,7 @@ def write_run(
     reconcile: bool = False,
     reconcile_products: set[str] | None = None,
     config_root: Path | None = None,
+    retired_card_ids: set[str] | None = None,
 ) -> list[dict[str, str]]:
     """Render every page of a run into ``root``.
 
@@ -2484,7 +2569,7 @@ def write_run(
 
     # A complete reconciliation may retire the last card in a theme. Refresh that
     # existing aggregate too, preserving its human-owned sections and stable URL.
-    if reconcile:
+    if reconcile or any((paths.root / 'Themes').glob('*.md')):
         managed_names = {info["product_name"] for info in products_info.values()}
         for path in (paths.root / "Themes").glob("*.md"):
             post = frontmatter.load(path)
@@ -2518,6 +2603,7 @@ def write_run(
                 verbosity=verbosity,
                 key_moments=key_moments.get(theme),
                 archive_start=archive_start,
+                definition=vocabulary.get(theme, {}).get('definition', ''),
             ),
             conflicts,
             migration_pending,
@@ -2584,6 +2670,14 @@ def write_run(
         conflicts,
     )
 
+    if retired_card_ids:
+        # Semantic retirement has exact record scope and does not assert that a
+        # source endpoint was fully recollected. Preserve the archived file/URL.
+        reconcile_missing_change_cards(
+            paths.root, {card['card_id'] for card in cards},
+            {release['product'] for release in collected_releases}, conflicts,
+            only_card_ids=retired_card_ids,
+        )
     if reconcile:
         reconcile_products = reconcile_products if reconcile_products is not None else {
             str(release["product"]) for release in collected.get("releases", [])

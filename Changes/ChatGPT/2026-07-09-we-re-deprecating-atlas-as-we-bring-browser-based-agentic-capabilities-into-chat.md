@@ -19,7 +19,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: policy
-machine_hash: 27b49448c02a1d97133bcbab7e94d642d2e7910c73451ad171e4bd6005ab7225
+machine_hash: fb7e757070614eda2c8c4b1779c78fa4d59d326833251be82c13de9c5aefde73
 product: chatgpt
 product_name: ChatGPT
 record:
@@ -108,6 +108,8 @@ type: change
 # Retiring Atlas
 
 **ChatGPT** · 2026-07-09 · [[Themes/account-access|Account and Access]] · Policy · [Official source](https://help.openai.com/en/articles/6825453-chatgpt-release-notes#retiring-atlas) · from [[Releases/ChatGPT/chatgpt-2026-07-09-retiring-atlas-c6a8b965|Retiring Atlas]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -130,7 +132,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

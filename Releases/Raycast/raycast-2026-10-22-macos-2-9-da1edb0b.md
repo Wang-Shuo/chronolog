@@ -2,8 +2,8 @@
 changes_count: 9
 date: '2026-10-22'
 description: 'Raycast release Raycast macos 2.9 on 2026-10-22: 9 tracked changes across
-  Apps and Integrations, Developer Workflow, Interface Experience, Memory and…'
-machine_hash: ccfa7a46efa023ba4d9188b4ee5c6d7ea6c41efec0ff2745c53750d31e54b752
+  Interface Experience, Apps and Integrations, Developer Workflow, Mobile and Desktop…'
+machine_hash: 2efe120bbcd268aef49cea7775e618c0793c84323cf4c7209beef75f4a9865cf
 product: raycast
 product_name: Raycast
 record:
@@ -53,7 +53,7 @@ Tracked 9 cards from 36 candidate lines.
 - [[Changes/Raycast/2026-10-22-ai-chat-commands-sent-to-ai-chat-such-as-send-to-ai-chat-or-dictation-now-respec|AI Chat : Commands sent to AI Chat (such as Send to AI Chat or Dictation) now…]] · Voice and Audio
 - [[Changes/Raycast/2026-10-22-2-reliability-and-performance-changes-in-raycast-macos-2-9|2 Reliability and Performance changes in Raycast macos 2.9]] · Reliability and Performance · Digest
 - [[Changes/Raycast/2026-10-22-2-interface-experience-changes-in-raycast-macos-2-9|2 Interface Experience changes in Raycast macos 2.9]] · Interface Experience · Digest
-- [[Changes/Raycast/2026-10-22-this-update-brings-new-commands-useful-improvements-and-plenty-of-fixes-across-r|This update brings new commands, useful improvements, and plenty of fixes across Raycast]] · Memory and Personalization
+- [[Changes/Raycast/2026-10-22-this-update-brings-new-commands-useful-improvements-and-plenty-of-fixes-across-r|This update brings new commands, useful improvements, and plenty of fixes across Raycast]] · Interface Experience
 - [[Changes/Raycast/2026-10-22-restart-frontmost-app-new-command-that-quits-and-reopens-the-app-you-re-currentl-de4944|Restart Frontmost App : New command that quits and reopens the app you're currently using]] · Developer Workflow
 - [[Changes/Raycast/2026-10-22-9-other-changes-in-raycast-macos-2-9|9 other changes in Raycast macos 2.9]] · Other changes · Digest
 <!-- chronolog:end -->

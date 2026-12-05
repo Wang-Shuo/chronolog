@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 5bf602fea28283523203c5c6059666975536edf6c9f23cdb7b0379ba70592c2d
+machine_hash: fad9e6edd34e3d7ac6e8fb910ff7ba9935b4c813632e2f2adef71904b612b227
 product: anythingllm
 product_name: AnythingLLM
 record:
@@ -63,6 +63,8 @@ type: change
 # 2 Agent Mode changes in v1.8.5
 
 **AnythingLLM** · 2025-08-15 · [[Themes/agent-mode|Agent Mode]] · Digest · [Official source](https://github.com/Mintplex-Labs/anything-llm/releases/tag/v1.8.5) · from [[Releases/AnythingLLM/anythingllm-2025-08-15-v1-8-5-github-240123881-3d302e39|AnythingLLM v1.8.5 🎉  Mobile support + RAG improvements]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -99,7 +101,7 @@ Source: https://github.com/Mintplex-Labs/anything-llm/releases/tag/v1.8.5
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

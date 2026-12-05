@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: launch
-machine_hash: 24495b8e66f01fe36bb03a892400646a191d896a2389910493eac710dbc4686c
+machine_hash: fb388eeeb8515af7dd8837dd6b9121dc060c6b9a9928f3ba0cacf310bced36d5
 product: elevenlabs
 product_name: ElevenLabs
 record:
@@ -73,6 +73,8 @@ type: change
 # ElevenLabs CLI
 
 **ElevenLabs** · 2026-09-07 · [[Themes/developer-workflow|Developer Workflow]] · Launch · [Official source](https://elevenlabs.io/docs/changelog/2026/9/7) · from [[Releases/ElevenLabs/elevenlabs-2026-09-07-2026-09-07-cf030a1d|ElevenLabs updates — 2026-09-07]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -84,7 +86,6 @@ type: change
 <!-- chronolog:begin region="context" -->
 ## Also in this release
 
-- [[Changes/ElevenLabs/2026-09-07-sdk-releases|SDK releases]] · Apps and Integrations
 - [[Changes/ElevenLabs/2026-09-07-javascript-sdk|JavaScript SDK]] · Agent Mode
 - [[Changes/ElevenLabs/2026-09-07-elevenagents|ElevenAgents]] · Agent Mode
 - [[Changes/ElevenLabs/2026-09-07-workspaces|Workspaces]] · Voice and Audio
@@ -101,7 +102,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
+- Earliest classified record in the tracked set (unreviewed): 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

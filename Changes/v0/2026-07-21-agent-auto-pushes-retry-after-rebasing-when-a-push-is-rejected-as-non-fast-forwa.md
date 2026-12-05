@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: change
-machine_hash: 745247fc05fd22feff5537708f28c00b17f316201f32c3c32aa754c56ee1ebf8
+machine_hash: bcfde7c8b0f688e4d4ab1c850c4f4d9bad60b3de2b667ef519e862b3945c1b63
 product: v0
 product_name: v0
 record:
@@ -64,6 +64,8 @@ type: change
 # Agent auto-pushes retry after rebasing when a push is rejected as non-fast-forward…
 
 **v0** · 2026-07-21 · [[Themes/agent-mode|Agent Mode]] · [Official source](https://v0.app/changelog#2026-07-21) · from [[Releases/v0/v0-2026-07-21-2026-07-21-009a4b0a|Slash commands, the Shopify integration, and a Snowflake reliability pass]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -79,7 +81,7 @@ type: change
 - [[Changes/v0/2026-07-21-design-systems-personal-scope-imports-save-to-your-own-memory-the-selector-reset|Design systems: personal-scope imports save to your own memory, the selector resets…]] · Memory and Personalization
 - [[Changes/v0/2026-07-21-2-interface-experience-changes-in-slash-commands-the-shopify|2 Interface Experience changes in Slash commands, the Shopify…]] · Interface Experience
 - [[Changes/v0/2026-07-21-canceled-plans-show-the-subscription-end-date-in-the-credit-balance-and-checkout|Canceled plans show the subscription end date in the credit balance, and checkout…]] · Pricing Model
-- [[Changes/v0/2026-07-21-typed-prompts-survive-clarifying-questions-permission-approvals-and-queued-submi|Typed prompts survive clarifying questions, permission approvals, and queued…]] · Safety and Privacy
+- [[Changes/v0/2026-07-21-typed-prompts-survive-clarifying-questions-permission-approvals-and-queued-submi|Typed prompts survive clarifying questions, permission approvals, and queued…]] · Interface Experience
 - [[Changes/v0/2026-07-21-4-collaboration-changes-in-slash-commands-the-shopify|4 Collaboration changes in Slash commands, the Shopify…]] · Collaboration
 - [[Changes/v0/2026-07-21-enterprise-managed-users-are-surfaced-in-the-web-ui-and-their-profiles-are-alway|Enterprise Managed Users are surfaced in the web UI, and their profiles are always private]] · Enterprise and Administration
 - [[Changes/v0/2026-07-21-2-developer-workflow-changes-in-slash-commands-the-shopify|2 Developer Workflow changes in Slash commands, the Shopify…]] · Developer Workflow
@@ -97,7 +99,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 2b7387ff1fb08d3d7abaaf5eaef8ee3d0a50f8c61aecdcfe7bf462eb52add7f0
+machine_hash: 1349048ba088e9a3eeffa569eb0970781204c5b75a8e7d1700eb559a57b8bcde
 product: suno
 product_name: Suno
 record:
@@ -61,6 +61,8 @@ type: change
 # Voices Record or upload your own audio and Suno will let you sing on your creations
 
 **Suno** · 2026-03-26 · [[Themes/voice|Voice and Audio]] · [Official source](https://suno.com/release-notes/introducing-v5-5-voices-custom-models-and-my-taste) · from [[Releases/Suno/suno-2026-03-26-e-introducing-v5-5-voices-custom-models-and-my-taste-e9756704|Introducing v5.5: Voices, Custom Models, and My Taste]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,7 +89,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

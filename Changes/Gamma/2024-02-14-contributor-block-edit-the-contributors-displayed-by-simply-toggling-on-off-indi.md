@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 3103943d0bd97f7e315d7412ae8656a7dcc68c2c1b6d5cec6904eee2676a4050
+machine_hash: 36e84e9a79ca7f8ca1c988c37935576138ac7c7c329f02a406d7ae69c7f9328f
 product: gamma
 product_name: Gamma
 record:
@@ -59,6 +59,8 @@ type: change
 # Contributor Block
 
 **Gamma** · 2024-02-14 · [[Themes/editor-experience|Editor Experience]] · [Official source](https://ideas.gamma.app/changelog/small-enhancements) · from [[Releases/Gamma/gamma-2024-02-14-662b065a9b9bde1ebac303fc-ce90e090|Small Enhancements]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -85,7 +87,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

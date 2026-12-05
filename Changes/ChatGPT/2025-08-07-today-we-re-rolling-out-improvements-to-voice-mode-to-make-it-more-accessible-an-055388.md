@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 185827fa4d2b6d2fedfeb1482d841a494ecd2e3205a1f7bf381d1d879b3aafa9
+machine_hash: 0830aec99a02dcdf0885fec7a4c9bc8e4759bb2b034a68792cb980064fa9c2ad
 product: chatgpt
 product_name: ChatGPT
 record:
@@ -76,6 +76,8 @@ type: change
 # ChatGPT Voice updates
 
 **ChatGPT** · 2025-08-07 · [[Themes/voice|Voice and Audio]] · [Official source](https://help.openai.com/en/articles/6825453-chatgpt-release-notes#chatgpt-voice-updates) · from [[Releases/ChatGPT/chatgpt-2025-08-07-chatgpt-voice-updates-1159fad7|ChatGPT Voice updates]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -98,7 +100,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

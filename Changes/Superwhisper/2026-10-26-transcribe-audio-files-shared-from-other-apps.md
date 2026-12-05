@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 44de30536ce4f613f33f25cbe6071964750c71aef62d1f5602fdcfc48fe18170
+machine_hash: f112d3368472aefff957fd9f3a7eb6bb8e626deda011089245f4dfcd3722f799
 product: superwhisper
 product_name: Superwhisper
 record:
@@ -57,6 +57,8 @@ type: change
 # Transcribe audio files shared from other apps
 
 **Superwhisper** · 2026-10-26 · [[Themes/voice|Voice and Audio]] · [Official source](https://superwhisper.com/changelog?platform=android) · from [[Releases/Superwhisper/superwhisper-2026-10-26-android-0-6-e3f1c744|Superwhisper Android 0.6]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -83,7 +85,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

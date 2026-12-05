@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 292057e21366edfead1b699702e08963d632d728dd135ad4598824f5032400e0
+machine_hash: c8faa6a10f2521e8cf668652a578fc9b663a31a78298f8dccd509ea6399778a0
 product: chatgpt
 product_name: ChatGPT
 record:
@@ -70,6 +70,8 @@ type: change
 # Image generation update to ChatGPT Free
 
 **ChatGPT** · 2025-08-08 · [[Themes/image-generation|Image Generation]] · [Official source](https://help.openai.com/en/articles/6825453-chatgpt-release-notes#image-generation-update-to-chatgpt-free) · from [[Releases/ChatGPT/chatgpt-2025-08-08-image-generation-update-to-chatgpt-free-1b23f923|Image generation update to ChatGPT Free]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -92,7 +94,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-06-26 · Descript · [[Changes/Descript/2023-06-26-text-to-image-generation|Text-to-image generation]]
+- Earliest classified record in the tracked set (unreviewed): 2023-06-26 · Descript · [[Changes/Descript/2023-06-26-text-to-image-generation|Text-to-image generation]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

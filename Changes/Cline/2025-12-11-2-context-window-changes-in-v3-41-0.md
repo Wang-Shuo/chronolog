@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: e95c8f2b481c9c9036f16e35a2037b5c88f139b6ade717cbb0a31e995670717e
+machine_hash: a875de211bee9069e6f71f6ec0699b8ccef53251182a7e948cd3bedf55f80e88
 product: cline
 product_name: Cline
 record:
@@ -59,6 +59,8 @@ type: change
 # 2 Context Window changes in v3.41.0
 
 **Cline** · 2025-12-11 · [[Themes/context-window|Context Window]] · Digest · [Official source](https://github.com/cline/cline/releases/tag/v3.41.0) · from [[Releases/Cline/cline-2025-12-11-v3-41-0-github-269664920-dcb387db|v3.41.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -94,7 +96,7 @@ Source: https://github.com/cline/cline/releases/tag/v3.41.0
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

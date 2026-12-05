@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: c7f6e90fb246161dd96640c26c74e0dbaff09da74d53e2dddb71f63c48aee786
+machine_hash: 5587c40ea381e70792efc67cdd8351608b76f8d80d08a05e6521e97afca49886
 product: opencode
 product_name: OpenCode
 record:
@@ -58,6 +58,8 @@ type: change
 # Core Add TUI session selection API endpoint for navigation
 
 **OpenCode** · 2026-01-04 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://opencode.ai/changelog/v1.1.1) · from [[Releases/OpenCode/opencode-2026-01-04-v1-1-1-588acaae|v1.1.1]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -92,7 +94,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

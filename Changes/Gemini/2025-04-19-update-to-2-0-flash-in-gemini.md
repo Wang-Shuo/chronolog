@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 6b6ebd3076e9d8a09f0aa0c3bb637069a132cf110c86c4af66b2027f54f698ae
+machine_hash: 6f037f47b2523168cd59672c085db16a2c43cab73192408882b3db527eb3b020
 product: gemini
 product_name: Gemini
 record:
@@ -75,6 +75,8 @@ type: change
 # Update to 2.0 Flash in Gemini
 
 **Gemini** · 2025-04-19 · [[Themes/model-support|Model Support]] · [Official source](https://gemini.google/us/release-notes/?hl=en) · from [[Releases/Gemini/gemini-2025-04-19-2025-04-19-494e83fd|Gemini updates — 2025-04-19]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -93,13 +95,13 @@ type: change
 ## Nearby in Model Support
 
 - Earlier: 2025-04-19 · Cline · [[Changes/Cline/2025-04-19-4-model-support-changes-in-v3-13-0|4 Model Support changes in v3.13.0]]
-- Later: 2025-04-23 · Dify · [[Changes/Dify/2025-04-23-4-model-support-changes-in-1-3-0|4 Model Support changes in 1.3.0]]
+- Later: 2025-04-21 · ElevenLabs · [[Changes/ElevenLabs/2025-04-21-agents-platform|Agents Platform]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

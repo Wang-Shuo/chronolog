@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 2dbd3fa38a1ae39cc3bfc4dc6664dc1717c6e1a163617e3486e5992d8caad968
+machine_hash: a75c6f3a6a347e20b119bfd6e2181036d69a76311c4c37ecef91cd1ccb9202c3
 product: open-webui
 product_name: Open WebUI
 record:
@@ -60,6 +60,8 @@ type: change
 # 2 Files and Data changes in v0.3.11
 
 **Open WebUI** · 2024-08-02 · [[Themes/file-data|Files and Data]] · Digest · [Official source](https://github.com/open-webui/open-webui/releases/tag/v0.3.11) · from [[Releases/Open WebUI/open-webui-2024-08-02-v0-3-11-github-168514684-1f88ba87|v0.3.11]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -95,7 +97,7 @@ Source: https://github.com/open-webui/open-webui/releases/tag/v0.3.11
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-in-document-export-there-s-a-field-where-the-user-can-add-the-number-of-seconds|Timecode offset]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-in-document-export-there-s-a-field-where-the-user-can-add-the-number-of-seconds|Timecode offset]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

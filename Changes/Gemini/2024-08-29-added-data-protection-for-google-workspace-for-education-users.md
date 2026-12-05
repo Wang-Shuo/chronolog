@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 55aa3ed18eff6f5b5a645c1c8fe3fc19e0e8a5aa8a08c44353de3531ec127971
+machine_hash: 29817c600d8eca53ba6fe943a3324e7b0bbfe694283ed4d354fa91fc1a6e7f2e
 product: gemini
 product_name: Gemini
 record:
@@ -69,6 +69,8 @@ type: change
 # Added data protection for Google Workspace for Education users
 
 **Gemini** · 2024-08-29 · [[Themes/safety-privacy|Safety and Privacy]] · Launch · [Official source](https://gemini.google/us/release-notes/?hl=en) · from [[Releases/Gemini/gemini-2024-08-29-2024-08-29-cbac8fe7|Gemini updates — 2024-08-29]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,13 +89,13 @@ type: change
 ## Nearby in Safety and Privacy
 
 - Earlier: 2024-08-27 · Open WebUI · [[Changes/Open WebUI/2024-08-27-2-safety-and-privacy-changes-in-v0-3-16|2 Safety and Privacy changes in v0.3.16]]
-- Later: 2024-09-03 · Dify · [[Changes/Dify/2024-09-03-4-safety-and-privacy-changes-in-0-7-3|4 Safety and Privacy changes in 0.7.3]]
+- Later: 2024-09-03 · Devin · [[Changes/Devin/2024-09-03-enterprise-vpc-deployment|Enterprise VPC Deployment]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

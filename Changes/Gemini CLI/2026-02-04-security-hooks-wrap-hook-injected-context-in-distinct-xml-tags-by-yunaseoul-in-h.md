@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: ba6b87827011fd1008d21b777dab5742957c0b4d0007b5269d6d482bc368b37e
+machine_hash: fb09b57706409a1f1c0ac91839a6340d723940418cba6f2392761699bcb89fe4
 product: gemini-cli
 product_name: Gemini CLI
 record:
@@ -69,6 +69,8 @@ type: change
 # security(hooks): Wrap hook-injected context in distinct XML tags
 
 **Gemini CLI** · 2026-02-04 · [[Themes/safety-privacy|Safety and Privacy]] · [Official source](https://github.com/google-gemini/gemini-cli/releases/tag/v0.27.0) · from [[Releases/Gemini CLI/gemini-cli-2026-02-04-v0-27-0-github-282779403-9d866835|Release v0.27.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -85,9 +87,9 @@ type: change
 - [[Changes/Gemini CLI/2026-02-04-4-interface-experience-changes-in-v0-27-0|4 Interface Experience changes in v0.27.0]] · Interface Experience
 - [[Changes/Gemini CLI/2026-02-04-4-editor-experience-changes-in-v0-27-0|4 Editor Experience changes in v0.27.0]] · Editor Experience
 - [[Changes/Gemini CLI/2026-02-04-3-automation-and-scheduling-changes-in-v0-27-0|3 Automation and Scheduling changes in v0.27.0]] · Automation and Scheduling
-- [[Changes/Gemini CLI/2026-02-04-6-model-support-changes-in-v0-27-0|6 Model Support changes in v0.27.0]] · Model Support
 - [[Changes/Gemini CLI/2026-02-04-15-agent-mode-changes-in-v0-27-0|15 Agent Mode changes in v0.27.0]] · Agent Mode
 - [[Changes/Gemini CLI/2026-02-04-72-other-changes-in-v0-27-0|72 other changes in v0.27.0]] · Other changes
+- [[Changes/Gemini CLI/2026-02-04-6-model-support-changes-in-v0-27-0|6 other changes in v0.27.0]] · Other changes
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
@@ -100,7 +102,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

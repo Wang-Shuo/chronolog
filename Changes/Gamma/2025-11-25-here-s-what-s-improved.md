@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: e08883947df4380e4f47490f3cc4f3956032ca8219dc535d63dc9743c3823305
+machine_hash: ebe0eb1bc1ba4c2e8471e89f2f0e230f4431720d796b3a5f2673865c55742361
 product: gamma
 product_name: Gamma
 record:
@@ -68,6 +68,8 @@ type: change
 # Here's what's improved
 
 **Gamma** · 2025-11-25 · [[Themes/interface-experience|Interface Experience]] · Launch · [Official source](https://ideas.gamma.app/changelog/studio-mode-now-powered-by-nano-banana-pro-hd) · from [[Releases/Gamma/gamma-2025-11-25-6924ec5dbd119ca30dedd4b0-f382b142|Studio mode now powered by Nano Banana Pro HD]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -100,7 +102,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

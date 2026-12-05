@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: b87917a00fea5e5e8cc1f91f2c0e06aceab10a517f991d6937fc20bdad19ba7b
+machine_hash: 38ad770607dacea881bfd1d2e0e1a0bdfa32e2225dd06a6cfbf00802f89f96cc
 product: raycast
 product_name: Raycast
 record:
@@ -58,6 +58,8 @@ type: change
 # AI Settings : Added default reasoning effort settings to models view
 
 **Raycast** · 2026-07-16 · [[Themes/model-support|Model Support]] · [Official source](https://www.raycast.com/changelog/windows/0-69) · from [[Releases/Raycast/raycast-2026-07-16-windows-0-69-2a500e61|Raycast windows 0.69]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -89,7 +91,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 59dfb25e48898fb34323f3cbf2c0b57d810e951d13b799ca8f83e645febb63bb
+machine_hash: 40ae22b80acbfd70ab1cd282ebd5424191886115c26683abaa649fdc610e7abb
 product: codex-cli
 product_name: Codex CLI
 record:
@@ -95,6 +95,8 @@ type: change
 # 18 Interface Experience changes in rust-v0.145.0
 
 **Codex CLI** · 2026-07-21 · [[Themes/interface-experience|Interface Experience]] · Digest · [Official source](https://github.com/openai/codex/releases/tag/rust-v0.145.0) · from [[Releases/Codex CLI/codex-cli-2026-07-21-rust-v0-145-0-github-357545274-7be4454f|0.145.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -166,13 +168,13 @@ Source: https://github.com/openai/codex/releases/tag/rust-v0.145.0
 ## Nearby in Interface Experience
 
 - Earlier: 2026-07-20 · Superwhisper · [[Changes/Superwhisper/2026-07-20-2-interface-experience-changes-in-superwhisper-macos-2-16-5|2 Interface Experience changes in Superwhisper macOS 2.16.5]]
-- Later: 2026-07-21 · Lovable · [[Changes/Lovable/2026-07-21-invite-people-outside-your-workspace-to-an-internally-published-app|Invite people outside your workspace to an internally published app]]
+- Later: 2026-07-21 · v0 · [[Changes/v0/2026-07-21-2-interface-experience-changes-in-slash-commands-the-shopify|2 Interface Experience changes in Slash commands, the Shopify…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

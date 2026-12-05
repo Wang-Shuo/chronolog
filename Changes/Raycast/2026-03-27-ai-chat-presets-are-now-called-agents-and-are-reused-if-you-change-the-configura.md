@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: change
-machine_hash: 9998173380c38d2b0de1732296320f256e292a4005cb2256e7ebad44de2a7ea6
+machine_hash: 5bae51a8c725e445d62e6ed44c8a72ff6cf715241c53b7058f95c1ad163df933
 product: raycast
 product_name: Raycast
 record:
@@ -62,6 +62,8 @@ type: change
 # AI Chat: Presets are now called Agents and are reused
 
 **Raycast** · 2026-03-27 · [[Themes/agent-mode|Agent Mode]] · [Official source](https://www.raycast.com/changelog/macos/0-51) · from [[Releases/Raycast/raycast-2026-03-27-macos-0-51-f8c9b4ea|Raycast macos 0.51]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -94,7 +96,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

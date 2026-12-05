@@ -8,7 +8,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 508b43baf8f12672096811cbf746fc5770b5ac7a9e0078aeb5e002977334dca6
+machine_hash: 4e9e57672b3b58750672c4866ecef5b62bbbbb62db8f1e1cec261484150e65e9
 product: open-webui
 product_name: Open WebUI
 record:
@@ -112,7 +112,7 @@ Source: https://github.com/open-webui/open-webui/releases/tag/v0.3.17
 - [[Changes/Open WebUI/2024-09-04-accessibility-enhancements-added-missing-aria-labels-for-buttons-improving-acces|🎭 Accessibility Enhancements]] · Accessibility and Localization
 - [[Changes/Open WebUI/2024-09-04-websocket-connection-prioritization-modified-socket-io-configuration-to-prefer-w|🔗 Websocket Connection Prioritization]] · Reliability and Performance
 - [[Changes/Open WebUI/2024-09-04-dependency-updates-updated-several-backend-dependencies-like-aiohttp-authlib-duc|🚧 Dependency Updates]] · Safety and Privacy
-- [[Changes/Open WebUI/2024-09-04-user-agent-in-comfyui-added-default-headers-in-comfyui-to-fix-access-issues-impr|🛠️ User Agent in ComfyUI]] · Agent Mode
+- [[Changes/Open WebUI/2024-09-04-user-agent-in-comfyui-added-default-headers-in-comfyui-to-fix-access-issues-impr|🛠️ User Agent in ComfyUI]] · Reliability and Performance
 - [[Changes/Open WebUI/2024-09-04-missing-chat-completion-response-headers-ensured-proper-return-of-proxied-respon|🔄 Missing Chat Completion Response Headers]] · Editor Experience
 - [[Changes/Open WebUI/2024-09-04-2-search-and-browsing-changes-in-v0-3-17|2 Search and Browsing changes in v0.3.17]] · Search and Browsing
 <!-- chronolog:end -->

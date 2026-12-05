@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 72471d578be1bb815cf5ad5519a613e7305477fd8376ed298d6383e5c3fe1c1c
+machine_hash: 470db5d5f2ac1f409b76075136e01377676c69244c669b83b5ab7e7d3273ad91
 product: opencode
 product_name: OpenCode
 record:
@@ -68,6 +68,8 @@ type: change
 # Core Fix max completion tokens error for Cloudflare provider
 
 **OpenCode** · 2026-01-13 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://opencode.ai/changelog/v1.1.16) · from [[Releases/OpenCode/opencode-2026-01-13-v1-1-16-6a736e6f|v1.1.16]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -98,7 +100,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

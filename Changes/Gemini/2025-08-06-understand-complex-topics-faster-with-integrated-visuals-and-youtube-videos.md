@@ -1,24 +1,24 @@
 ---
 card_id: gemini-2025-08-06-fb7659
 date: '2025-08-06'
-description: 'Gemini · 2025-08-06 · Reliability and Performance: What: Gemini now
-  provides a richer learning experience by automatically integrating high-quality
-  images…'
+description: 'Gemini · 2025-08-06 · Learning Tools: What: Gemini now provides a richer
+  learning experience by automatically integrating high-quality images, diagrams,
+  and…'
 diffusion:
-  first_in_tracked: '[[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening
-    Projects is now much faster]]'
+  first_in_tracked: '[[Changes/ChatGPT/2025-07-29-study-mode-is-currently-available-to-users-in-free-plus-pro-and-teams-plans-glob-4b5d0a|Study
+    mode is currently available to users in Free, Plus, Pro, and Teams plans…]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 2452
+  lag_days: 8
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
-  theme: reliability-performance
+  theme: learning-tools
   tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: d50274c8d9d3f3cf969d7c919b5cdc0fd2c3c582eb48a6159dc80b072f541095
+machine_hash: 657cc7189146954468f8c6c550d22314309ba3c3fb7c142c7bc17b770f97cbdf
 product: gemini
 product_name: Gemini
 record:
@@ -55,17 +55,22 @@ record:
   slug: understand-complex-topics-faster-with-integrated-visuals-and-youtube-videos
   source_release: gemini-2025-08-06-2025-08-06-0a3b54f6
   source_type: gemini_changelog
-  theme: reliability-performance
+  theme: learning-tools
+  theme_resolution: evidence-bound-semantic-review-v1
+  theme_review:
+    rationale: Explanatory visuals improve the learning experience.
+    reviewed_on: '2026-11-10'
+    reviewer: Codex · archived-evidence semantic review
+    source_sha256: e503e577253aa9515933f4fd954b26ea6e36d407f6a83859bb3ba0ad458706ee
+    theme: learning-tools
   title: Understand Complex Topics Faster with Integrated Visuals and YouTube videos
   type: change
 related_changes:
-- '[[Changes/Cursor/2025-08-06-1-4-5-improved-performance|1.4.5: Improved performance]]'
-- '[[Changes/Devin/2025-08-06-various-reliability-performance-and-usability-improvements-across-the-app|Various
-  reliability, performance, and usability improvements across the app]]'
-- '[[Changes/Devin/2025-08-06-diff-file-header-copy|Diff File Header Copy]]'
+- '[[Changes/ChatGPT/2025-07-29-study-mode-is-currently-available-to-users-in-free-plus-pro-and-teams-plans-glob-4b5d0a|Study
+  mode is currently available to users in Free, Plus, Pro, and Teams plans…]]'
 source_release: '[[Releases/Gemini/gemini-2025-08-06-2025-08-06-0a3b54f6|gemini-2025-08-06-2025-08-06-0a3b54f6]]'
 source_type: gemini_changelog
-theme: reliability-performance
+theme: learning-tools
 title: Understand Complex Topics Faster with Integrated Visuals and YouTube videos
 type: change
 ---
@@ -73,7 +78,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # Understand Complex Topics Faster with Integrated Visuals and YouTube videos
 
-**Gemini** · 2025-08-06 · [[Themes/reliability-performance|Reliability and Performance]] · Launch · [Official source](https://gemini.google/us/release-notes/?hl=en) · from [[Releases/Gemini/gemini-2025-08-06-2025-08-06-0a3b54f6|Gemini updates — 2025-08-06]]
+**Gemini** · 2025-08-06 · [[Themes/learning-tools|Learning Tools]] · Launch · [Official source](https://gemini.google/us/release-notes/?hl=en) · from [[Releases/Gemini/gemini-2025-08-06-2025-08-06-0a3b54f6|Gemini updates — 2025-08-06]]
+
+Theme classification reviewed: 2026-11-10 · Codex · archived-evidence semantic review. This is not a capability launch-date review.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -92,16 +99,16 @@ type: change
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Reliability and Performance
+## Nearby in Learning Tools
 
-- Earlier: 2025-08-06 · Devin · [[Changes/Devin/2025-08-06-diff-file-header-copy|Diff File Header Copy]]
-- Later: 2025-08-06 · Gemini CLI · [[Changes/Gemini CLI/2025-08-06-4-reliability-and-performance-changes-in-v0-1-18|4 Reliability and Performance changes in v0.1.18]]
+- Earlier: 2025-07-29 · ChatGPT · [[Changes/ChatGPT/2025-07-29-study-mode-is-currently-available-to-users-in-free-plus-pro-and-teams-plans-glob-4b5d0a|Study mode is currently available to users in Free, Plus, Pro, and Teams plans…]]
+- Later: 2026-03-10 · ChatGPT · [[Changes/ChatGPT/2026-03-10-when-you-ask-chatgpt-about-certain-topics-it-can-now-present-an-interactive-visu|Interactive learning for math and science]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2025-07-29 · ChatGPT · [[Changes/ChatGPT/2025-07-29-study-mode-is-currently-available-to-users-in-free-plus-pro-and-teams-plans-glob-4b5d0a|Study mode is currently available to users in Free, Plus, Pro, and Teams plans…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -4,10 +4,10 @@ date: '2025-01-14'
 description: 'Suno · 2025-01-14 · Music Generation: You’ve been knocking at the door
   for a way to organize all your creations -- we’re answering the call. Explore Suno…'
 diffusion:
-  first_in_tracked: '[[Changes/Descript/2019-12-18-makes-it-easier-to-work-with-music-at-the-top-of-a-composition|Drag
-    pinned tracks into negative time -]]'
+  first_in_tracked: '[[Changes/Descript/2022-06-02-replace-script-track|Replace script
+    track]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 1854
+  lag_days: 957
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: a5685d13666694ba2a48ab509f237f633dd7583ea1bf769ca8500642bbd90710
+machine_hash: 64f296d2a9e9711513b7825a9fb53df1162055c3655423c87943ef67425fe3a3
 product: suno
 product_name: Suno
 record:
@@ -75,6 +75,8 @@ type: change
 # You’ve been knocking at the door for a way to organize all your creations -- we’re…
 
 **Suno** · 2025-01-14 · [[Themes/music-generation|Music Generation]] · [Official source](https://suno.com/release-notes/new-feature-just-dropped-workspaces) · from [[Releases/Suno/suno-2025-01-14-e-new-feature-just-dropped-workspaces-ded328fa|🚨 New feature just dropped: Workspaces]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -105,7 +107,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-12-18 · Descript · [[Changes/Descript/2019-12-18-makes-it-easier-to-work-with-music-at-the-top-of-a-composition|Drag pinned tracks into negative time -]]
+- Earliest classified record in the tracked set (unreviewed): 2022-06-02 · Descript · [[Changes/Descript/2022-06-02-replace-script-track|Replace script track]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

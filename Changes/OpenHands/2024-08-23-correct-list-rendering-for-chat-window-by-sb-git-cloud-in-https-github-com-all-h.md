@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 99d2f74010feb15af78a593361eaeffa0b6ac3ae0acccdcd272b9571adfbd086
+machine_hash: b2f736acb3cc06627d4527062586cda835a2e0997a31253f7c3529d462e8da63
 product: openhands
 product_name: OpenHands
 record:
@@ -60,6 +60,8 @@ type: change
 # Correct list rendering for chat window
 
 **OpenHands** · 2024-08-23 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://github.com/OpenHands/OpenHands/releases/tag/0.9.0) · from [[Releases/OpenHands/openhands-2024-08-23-0-9-0-github-171741467-33b5726c|0.9.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -88,7 +90,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

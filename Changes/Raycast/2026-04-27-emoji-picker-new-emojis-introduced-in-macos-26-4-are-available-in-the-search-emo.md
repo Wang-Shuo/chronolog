@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 52b8c2353b362f5c2696e9dc1c6549fa62dbbc65d91add43866b1770ed5fc995
+machine_hash: c0162c1a209f298c34c6f80e3b69c77a6c8dcd24a7fb9cf241fba26f369d043d
 product: raycast
 product_name: Raycast
 record:
@@ -63,6 +63,8 @@ type: change
 # Emoji Picker: New emojis introduced in macOS 26.4 are available in the Search Emojis…
 
 **Raycast** · 2026-04-27 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://www.raycast.com/changelog/macos/0-55) · from [[Releases/Raycast/raycast-2026-04-27-macos-0-55-cf37c451|Raycast macos 0.55]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -96,7 +98,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

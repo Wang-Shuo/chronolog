@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 293568074008bc039b714f7f316099528547946444ed246fb4007a277ba93e2d
+machine_hash: 1bcdf8e2651dc71c69d8b116e8f614a48763d178617cbc1688789b3418f88520
 product: notion
 product_name: Notion
 record:
@@ -61,6 +61,8 @@ type: change
 # Reduced animation speed for hover states in the web and desktop apps to make the app…
 
 **Notion** · 2020-07-28 · [[Themes/reliability-performance|Reliability and Performance]] · [Official source](https://www.notion.com/releases/2020-07-28) · from [[Releases/Notion/notion-2020-07-28-https-www-notion-com-releases-2020-07-28-3450c910|Sign in with Apple 🍎]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,7 +89,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

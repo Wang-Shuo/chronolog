@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: b8037e574075b767d21fe9010272d52651c60c287d030e786efb65b6d131e963
+machine_hash: 4793b3094f5e964b729acc555f56eff4c856199e68dd84c80216ca1e38c0007a
 product: heygen
 product_name: HeyGen
 record:
@@ -62,6 +62,8 @@ type: change
 # HeyGen Voice: Professional Voice Clone
 
 **HeyGen** · 2026-10-13 · [[Themes/voice|Voice and Audio]] · Launch · [Official source](https://heygen.noticeable.news/publications/october-2026-enterprise-api-releases) · from [[Releases/HeyGen/heygen-2026-10-13-https-heygen-noticeable-news-publications-october-2026-enterpris-cc77e6d1|October 2026 Enterprise API Releases]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -74,13 +76,13 @@ type: change
 ## Also in this release
 
 - [[Changes/HeyGen/2026-10-13-edit-specific-scenes-in-video-agent|Edit specific scenes in Video Agent]] · Agent Mode
-- [[Changes/HeyGen/2026-10-13-here-s-what-s-new-in-the-heygen-api-this-month-the-heygen-video-api-is-live-you|Here's what's new in the HeyGen API this month]] · Voice and Audio
 - [[Changes/HeyGen/2026-10-13-folders|Folders]] · Video Generation
 - [[Changes/HeyGen/2026-10-13-look-packs-over-the-api|Look Packs over the API]] · Enterprise and Administration
 - [[Changes/HeyGen/2026-10-13-create-templates-through-the-api|Create templates through the API]] · Multimodal Input
 - [[Changes/HeyGen/2026-10-13-elevenlabs-v4-for-speech|ElevenLabs v4 for speech]] · Model Support
 - [[Changes/HeyGen/2026-10-13-good-to-know|Good to know]] · Voice and Audio
 - [[Changes/HeyGen/2026-10-13-heygen-video-1-0-api|HeyGen Video 1.0 API]] · Video Generation
+- [[Changes/HeyGen/2026-10-13-here-s-what-s-new-in-the-heygen-api-this-month-the-heygen-video-api-is-live-you|Here's what's new in the HeyGen API this month]] · Other changes
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
@@ -93,7 +95,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

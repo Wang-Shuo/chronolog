@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: change
-machine_hash: cc84ee3b4f4de7bee72589691519ab57efa32aa7fb27c774b7e3c4af6e385b39
+machine_hash: 2f592826373a5a5cf93724413f850e3af0953d0678156e6abb8edccfd0c872d8
 product: openhands
 product_name: OpenHands
 record:
@@ -58,6 +58,8 @@ type: change
 # Agent gets stuck in closing and server won't die
 
 **OpenHands** · 2024-12-19 · [[Themes/agent-mode|Agent Mode]] · [Official source](https://github.com/OpenHands/OpenHands/releases/tag/0.16.1) · from [[Releases/OpenHands/openhands-2024-12-19-0-16-1-github-191728577-8dadb9d6|0.16.1 - 2024-12-19]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -82,7 +84,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

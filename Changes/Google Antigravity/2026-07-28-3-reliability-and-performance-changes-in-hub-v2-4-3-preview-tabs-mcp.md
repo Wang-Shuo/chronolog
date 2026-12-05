@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 11af8d15cdeec34430c21552825b0b188fa0325645a072bb97f5fb9be88e2830
+machine_hash: 1a99cdcb0a3cd08aedd7959f72132a88ea02dbdd2e9cb30e594f9f0cbcb4c54d
 product: google-antigravity
 product_name: Google Antigravity
 record:
@@ -65,6 +65,8 @@ type: change
 # 3 Reliability and Performance changes in HUB v2.4.3 — Preview tabs, MCP…
 
 **Google Antigravity** · 2026-07-28 · [[Themes/reliability-performance|Reliability and Performance]] · Digest · [Official source](https://antigravity.google/releases?tab=hub&version=2.4.3) · from [[Releases/Google Antigravity/google-antigravity-2026-07-28-rel-hub-2-4-3-0a1c9e19|HUB v2.4.3 — Preview tabs, MCP timeouts, file attachments, and performance fixes]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -103,7 +105,7 @@ Source: https://antigravity.google/releases?tab=hub&version=2.4.3
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

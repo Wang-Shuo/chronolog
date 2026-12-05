@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: c557fb90b64f2c42a4a5a5428cad8351af717f45a0acdda26da289c7aa0e9257
+machine_hash: f0757738742d15f58b535597650408a8a75aac6c0ab1673d614ec8bf72377c57
 product: codex-cli
 product_name: Codex CLI
 record:
@@ -48,10 +48,11 @@ record:
   title: 4 Collaboration changes in rust-v0.137.0
   type: change
 related_changes:
+- '[[Changes/Claude Code/2026-06-03-quieter-startup-notices-group-by-severity-and-session-info-and-announcements-sha|Quieter
+  startup: notices group by severity, and session info and announcements share…]]'
 - '[[Changes/Cursor/2026-06-03-3-collaboration-changes-in-organizations-for-cursor-enterprise|3
   Collaboration changes in Organizations for Cursor Enterprise]]'
 - '[[Changes/Cursor/2026-06-03-groups-are-a-lightweight-collection-of-users-that-can-sit-across-or-within-teams|Groups]]'
-- '[[Changes/Cursor/2026-06-03-teams|Teams]]'
 source_release: '[[Releases/Codex CLI/codex-cli-2026-06-04-rust-v0-137-0-github-334076532-fadfeece|codex-cli-2026-06-04-rust-v0-137-0-github-334076532-fadfeece]]'
 source_type: github_releases
 theme: collaboration
@@ -63,6 +64,8 @@ type: change
 # 4 Collaboration changes in rust-v0.137.0
 
 **Codex CLI** · 2026-06-04 · [[Themes/collaboration|Collaboration]] · Digest · [Official source](https://github.com/openai/codex/releases/tag/rust-v0.137.0) · from [[Releases/Codex CLI/codex-cli-2026-06-04-rust-v0-137-0-github-334076532-fadfeece|0.137.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -101,14 +104,14 @@ Source: https://github.com/openai/codex/releases/tag/rust-v0.137.0
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Collaboration
 
-- Earlier: 2026-06-03 · Cursor · [[Changes/Cursor/2026-06-03-teams|Teams]]
+- Earlier: 2026-06-03 · Cursor · [[Changes/Cursor/2026-06-03-groups-are-a-lightweight-collection-of-users-that-can-sit-across-or-within-teams|Groups]]
 - Later: 2026-06-04 · Raycast · [[Changes/Raycast/2026-06-04-teams-share-ai-commands-with-your-whole-team|Teams: Share AI Commands with your whole team]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
+- Earliest classified record in the tracked set (unreviewed): 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

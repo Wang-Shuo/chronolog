@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: policy
-machine_hash: e37dd9672fbe143af8077ebf20100bd217d33205d7625d0190360ca17bcf56da
+machine_hash: bd5cd0d7d6ff233a2370ad3da3f513f9b9c958b1a8f71d0de32f1fd1cd480bb2
 product: chatgpt
 product_name: ChatGPT
 record:
@@ -88,6 +88,8 @@ type: change
 # ChatGPT rolls out parental controls globally to help families guide how ChatGPT…
 
 **ChatGPT** · 2025-09-29 · [[Themes/safety-privacy|Safety and Privacy]] · Policy · [Official source](https://help.openai.com/en/articles/6825453-chatgpt-release-notes#parental-controls) · from [[Releases/ChatGPT/chatgpt-2025-09-29-parental-controls-8b95b69a|Parental Controls]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -117,7 +119,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

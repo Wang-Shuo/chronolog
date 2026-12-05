@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 6bd2efaa884cfdd0478409ab9bbb0dbe59645588a799d6ae756215b467fc8f02
+machine_hash: 6fb0c86189d19e95b61f38b00414612b66e674aee9a9a00e205c1b746da2bdda
 product: open-webui
 product_name: Open WebUI
 record:
@@ -62,6 +62,8 @@ type: change
 # 🖼️ **Image Generation in Temporary Chats Now Works Properly**
 
 **Open WebUI** · 2025-04-14 · [[Themes/image-generation|Image Generation]] · [Official source](https://github.com/open-webui/open-webui/releases/tag/v0.6.5) · from [[Releases/Open WebUI/open-webui-2025-04-14-v0-6-5-github-212150865-a86da863|v0.6.5]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -89,7 +91,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-06-26 · Descript · [[Changes/Descript/2023-06-26-text-to-image-generation|Text-to-image generation]]
+- Earliest classified record in the tracked set (unreviewed): 2023-06-26 · Descript · [[Changes/Descript/2023-06-26-text-to-image-generation|Text-to-image generation]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

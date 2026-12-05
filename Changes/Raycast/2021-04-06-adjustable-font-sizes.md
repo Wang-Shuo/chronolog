@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 5dba7bd96e8cf8ec948d033b522c808a5f14c7912f2dac21c5cd899707f36d9a
+machine_hash: 1a2333f7089dfb68d1ad250b84157b05d4729b76da07f646eaa2f1ec410c6685
 product: raycast
 product_name: Raycast
 record:
@@ -62,6 +62,8 @@ type: change
 # Adjustable Font Sizes
 
 **Raycast** · 2021-04-06 · [[Themes/editor-experience|Editor Experience]] · Launch · [Official source](https://www.raycast.com/changelog/macos-v1/1-11-0) · from [[Releases/Raycast/raycast-2021-04-06-macos-v1-1-11-0-91f09a61|Raycast macos-v1 1.11.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -91,7 +93,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: pricing
-machine_hash: f2c005488422ea44e45c5f475e34fa8af307106f257abaf187c3ceb8f326d587
+machine_hash: 91bcace1f97f45464f9cf4f3bca92c599394d0569f52f82d368ac9cf9efa7c58
 product: recraft
 product_name: Recraft
 record:
@@ -45,6 +45,12 @@ record:
   source_release: recraft-2025-04-15-68af34177d0624740ff99796-aea2a036
   source_type: canny_changelog
   theme: pricing-model
+  theme_review:
+    rationale: Monthly credits and service rights define subscription benefits.
+    reviewed_on: '2026-11-10'
+    reviewer: Codex · archived-evidence semantic review
+    source_sha256: a89779c3a617400781da6068b63f2381699c609913f92c91fd197527a5692bdf
+    theme: pricing-model
   title: With a Teams subscription, teams will receive
   type: change
 related_changes:
@@ -65,6 +71,8 @@ type: change
 # With a Teams subscription, teams will receive
 
 **Recraft** · 2025-04-15 · [[Themes/pricing-model|Pricing Model]] · Pricing · [Official source](https://feedback.recraft.ai/changelog/recraft-teams) · from [[Releases/Recraft/recraft-2025-04-15-68af34177d0624740ff99796-aea2a036|Recraft Teams]]
+
+Theme classification reviewed: 2026-11-10 · Codex · archived-evidence semantic review. This is not a capability launch-date review.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -97,7 +105,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

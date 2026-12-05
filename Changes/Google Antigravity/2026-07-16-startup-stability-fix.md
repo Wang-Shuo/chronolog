@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 05f247c507215f1e91ac7f3c29826e0f8f0b9c50f12791fc4090305c37d2a5d6
+machine_hash: a0dfa3776a11aecdaf59d5ad343da2ba6045b53ad6f90b9271ddf8c37244af10
 product: google-antigravity
 product_name: Google Antigravity
 record:
@@ -41,8 +41,8 @@ record:
   title: Startup stability fix
   type: change
 related_changes:
-- '[[Changes/Google Antigravity/2026-07-13-queued-messages-plain-text-files-support-and-stability-improvements|Queued
-  messages, plain text files support, and stability improvements]]'
+- '[[Changes/Google Antigravity/2026-07-13-streamlined-startup-performance-by-optimizing-file-watching-and-the-application|Streamlined
+  startup performance by optimizing file watching and the application…]]'
 - '[[Changes/OpenClaw/2026-07-13-38-reliability-and-performance-changes-in-v2026-7-1|38
   Reliability and Performance changes in v2026.7.1]]'
 - '[[Changes/Claude Code/2026-07-14-3-reliability-and-performance-changes-in-v2-1-208|3
@@ -58,6 +58,8 @@ type: change
 # Startup stability fix
 
 **Google Antigravity** · 2026-07-16 · [[Themes/reliability-performance|Reliability and Performance]] · Launch · [Official source](https://antigravity.google/releases?tab=hub&version=2.3.1) · from [[Releases/Google Antigravity/google-antigravity-2026-07-16-rel-hub-2-3-1-64261916|HUB v2.3.1 — Startup stability fix]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -80,7 +82,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

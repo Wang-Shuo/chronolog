@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: policy
-machine_hash: 29c5e281a426d0215fcbcfd15b1b521702fc5da03dfec9e5c3a17e194122dcb2
+machine_hash: 2e1cc781f98cbc2d081e974733baca3e1bdb365d058ff56b40a9c50c201d38be
 product: cursor
 product_name: Cursor
 record:
@@ -64,6 +64,8 @@ type: change
 # Chat will now display a notification about usage-based pricing when approaching fast…
 
 **Cursor** · 2025-03-23 · [[Themes/pricing-model|Pricing Model]] · Policy · [Official source](https://cursor.com/changelog/0-48-x) · from [[Releases/Cursor/cursor-2025-03-23-0-48-x-https-cursor-com-changelog-0-48-x-7b3e771b|Chat tabs, Custom modes & Faster indexing]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -102,7 +104,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

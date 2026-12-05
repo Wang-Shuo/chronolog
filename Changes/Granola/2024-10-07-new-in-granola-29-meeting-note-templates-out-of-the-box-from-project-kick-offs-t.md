@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: c2370c7021b7549242c7ae0666c75f38e412b2173882edb8c4cec1f008c1cfe0
+machine_hash: 82b394c62e6a263b96c9aeee13efa6e6feda17164e25607d208ba6ad44c2ea7e
 product: granola
 product_name: Granola
 record:
@@ -63,6 +63,8 @@ type: change
 # New in Granola: 29 meeting note templates, out of the box
 
 **Granola** · 2024-10-07 · [[Themes/meeting-notes|Meeting Notes]] · [Official source](https://www.granola.ai/updates/upgraded-meeting-note-templates) · from [[Releases/Granola/granola-2024-10-07-https-www-granola-ai-updates-upgraded-meeting-note-templates-d58ad07d|We've upgraded meeting note templates]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -85,7 +87,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2021-06-29 · Notion · [[Changes/Notion/2021-06-29-embed-sketch-designs-excalidraw-drawings-framer-prototypes|Embed Sketch designs, Excalidraw drawings & Framer prototypes]]
+- Earliest classified record in the tracked set (unreviewed): 2021-06-29 · Notion · [[Changes/Notion/2021-06-29-embed-sketch-designs-excalidraw-drawings-framer-prototypes|Embed Sketch designs, Excalidraw drawings & Framer prototypes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

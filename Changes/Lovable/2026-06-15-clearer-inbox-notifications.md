@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: fc6d57fca93bf3af3516b62f1f1385f6caf302879030890f2e67f647e4423c11
+machine_hash: 18e7a3bed189606dda18753086b6ffd816078deb857d8c8778ac70368b925851
 product: lovable
 product_name: Lovable
 record:
@@ -64,8 +64,8 @@ record:
   title: Clearer inbox notifications
   type: change
 related_changes:
-- '[[Changes/Devin/2026-06-10-sent-from-slack-teams-linear-indicator|"Sent from Slack/Teams/Linear"
-  Indicator]]'
+- '[[Changes/Superwhisper/2026-06-09-added-stat-share-card-feature|Added Stat share
+  card feature]]'
 - '[[Changes/Descript/2026-06-11-classic-color-theme|Classic color theme]]'
 - '[[Changes/Codex CLI/2026-06-15-27245-image-add-shared-data-url-preparation-utilities-fjord-oai|♯27245
   image: add shared data URL preparation utilities @fjord-oai]]'
@@ -80,6 +80,8 @@ type: change
 # Clearer inbox notifications
 
 **Lovable** · 2026-06-15 · [[Themes/collaboration|Collaboration]] · Launch · [Official source](https://docs.lovable.dev/changelog) · from [[Releases/Lovable/lovable-2026-06-15-2026-06-15-9835dce0|Lovable updates — 2026-06-15]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -106,7 +108,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
+- Earliest classified record in the tracked set (unreviewed): 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

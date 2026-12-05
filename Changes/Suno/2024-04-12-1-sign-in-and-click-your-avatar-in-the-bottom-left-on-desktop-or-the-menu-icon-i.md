@@ -19,7 +19,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: ced669412e0aae38ee7078a4c74f81c64f5db706b564c7123211ecb7c86b5176
+machine_hash: 377042e073af1358ec32f6a5bdbeebad39ca6b0d220b65a7280643aaad522454
 product: suno
 product_name: Suno
 record:
@@ -73,6 +73,8 @@ type: change
 # 1️⃣ Sign in, and click your avatar in the bottom left on desktop or the menu icon…
 
 **Suno** · 2024-04-12 · [[Themes/account-access|Account and Access]] · [Official source](https://suno.com/release-notes/profiles) · from [[Releases/Suno/suno-2024-04-12-e-profiles-1e03c03f|Profiles]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,7 +88,6 @@ type: change
 
 - [[Changes/Suno/2024-04-12-we-re-also-excited-to-introduce-profiles-the-new-home-for-you-and-all-of-the-son|We’re also excited to introduce Profiles, the new home for you and all of the songs…]] · Music Generation
 - [[Changes/Suno/2024-04-12-2-click-edit-profile|2️⃣ Click Edit Profile]] · Editor Experience
-- [[Changes/Suno/2024-04-12-5-click-save-you-can-now-share-your-suno-creations-with-the-world-more-easily|5️⃣ Click Save]] · Collaboration
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
@@ -99,7 +100,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

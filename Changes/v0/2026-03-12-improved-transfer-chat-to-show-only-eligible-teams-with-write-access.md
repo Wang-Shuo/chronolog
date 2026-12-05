@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: f5779784a08bdf4cf4bfb59ffd7e4918cf55ef8008ec4e30ac4b7a2b86c51636
+machine_hash: 8211d6fe57f294b38f4e4bae0d0b3b759eb06a2de5844d5761ebfe22a38ef87b
 product: v0
 product_name: v0
 record:
@@ -41,8 +41,8 @@ record:
   title: Improved transfer chat to show only eligible teams with write access
   type: change
 related_changes:
-- '[[Changes/Codex CLI/2026-03-10-14117-feat-otel-centralize-otel-metric-names-and-shared-tag-builders-owenlin0|♯14117
-  feat(otel): Centralize OTEL metric names and shared tag builders @owenlin0]]'
+- '[[Changes/Microsoft 365 Copilot/2026-03-10-scope-copilot-chat-prompts-to-teams-channels-with-context-iq-web-microsoft-365-c|Scope
+  Copilot Chat prompts to Teams channels with Context IQ…]]'
 - '[[Changes/GitHub Copilot CLI/2026-03-11-session-export-header-renders-each-field-on-its-own-line-in-shared-gists|Session
   export header renders each field on its own line in shared gists]]'
 - '[[Changes/v0/2026-03-12-added-toggle-for-v0-bot-git-actions-for-team-and-business-plans|Added
@@ -58,6 +58,8 @@ type: change
 # Improved transfer chat to show only eligible teams with write access
 
 **v0** · 2026-03-12 · [[Themes/collaboration|Collaboration]] · [Official source](https://v0.app/changelog#2026-03-12) · from [[Releases/v0/v0-2026-03-12-2026-03-12-6e6ec641|Bug fixes and improvements for Mar 12th]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -84,7 +86,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
+- Earliest classified record in the tracked set (unreviewed): 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

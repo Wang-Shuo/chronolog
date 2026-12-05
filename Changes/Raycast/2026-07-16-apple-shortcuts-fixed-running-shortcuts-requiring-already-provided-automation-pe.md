@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: fix
-machine_hash: 5e7629fdf4ca4c7ad69efd39e70cc7371af5bd874db52e03706d5872d9454fe5
+machine_hash: 1101b3c5aa6aabb1452273b4526f68ab75ea64b9a78f80cc1b541638006d7b42
 product: raycast
 product_name: Raycast
 record:
@@ -45,12 +45,12 @@ record:
     permission'
   type: change
 related_changes:
-- '[[Changes/Lovable/2026-07-15-automatically-delete-abandoned-projects|Automatically
-  delete abandoned projects]]'
 - '[[Changes/GitHub Copilot CLI/2026-07-16-2-safety-and-privacy-changes-in-v1-0-71|2
   Safety and Privacy changes in v1.0.71]]'
 - '[[Changes/Lovable/2026-07-16-choose-which-wiz-policies-run-during-security-scans|Choose
   which Wiz policies run during security scans]]'
+- '[[Changes/Lovable/2026-07-16-reuse-your-workspace-identity-in-the-apps-you-build|Reuse
+  your workspace identity in the apps you build]]'
 source_release: '[[Releases/Raycast/raycast-2026-07-16-macos-0-69-aa9bbacf|raycast-2026-07-16-macos-0-69-aa9bbacf]]'
 source_type: raycast_changelog
 theme: safety-privacy
@@ -63,6 +63,8 @@ type: change
 # Apple Shortcuts: Fixed running shortcuts requiring already provided automation permission
 
 **Raycast** · 2026-07-16 · [[Themes/safety-privacy|Safety and Privacy]] · Fix · [Official source](https://www.raycast.com/changelog/macos/0-69) · from [[Releases/Raycast/raycast-2026-07-16-macos-0-69-aa9bbacf|Raycast macos 0.69]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,14 +89,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Safety and Privacy
 
-- Earlier: 2026-07-16 · Lovable · [[Changes/Lovable/2026-07-16-choose-which-wiz-policies-run-during-security-scans|Choose which Wiz policies run during security scans]]
+- Earlier: 2026-07-16 · Lovable · [[Changes/Lovable/2026-07-16-reuse-your-workspace-identity-in-the-apps-you-build|Reuse your workspace identity in the apps you build]]
 - Later: 2026-07-17 · Claude Code · [[Changes/Claude Code/2026-07-17-3-safety-and-privacy-changes-in-v2-1-212|3 Safety and Privacy changes in v2.1.212]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

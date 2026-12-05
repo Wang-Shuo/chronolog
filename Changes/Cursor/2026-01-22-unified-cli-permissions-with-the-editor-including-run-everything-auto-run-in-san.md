@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 858e59912564614a56191268e2bc610a6967eb2a2b4e47b0ffc4d2db961ddb71
+machine_hash: e3af07d7bb0ac730519f55b40554e587a2d838c5e52aa57437695b127edffa13
 product: cursor
 product_name: Cursor
 record:
@@ -63,6 +63,8 @@ type: change
 # Unified CLI permissions with the editor, including Run Everything, Auto-Run…
 
 **Cursor** · 2026-01-22 · [[Themes/safety-privacy|Safety and Privacy]] · [Official source](https://cursor.com/changelog/2-4) · from [[Releases/Cursor/cursor-2026-01-22-2-4-https-cursor-com-changelog-2-4-a10c8f03|Subagents, Skills, and Image Generation]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -81,7 +83,7 @@ type: change
 - [[Changes/Cursor/2026-01-22-skills|Skills]] · Agent Mode
 - [[Changes/Cursor/2026-01-22-browser-can-now-request-local-network-permissions-fixing-authentication-flows-wi|Browser can now request local network permissions, fixing authentication flows…]] · Account and Access
 - [[Changes/Cursor/2026-01-22-4-agent-mode-changes-in-2-4|4 Agent Mode changes in 2.4]] · Agent Mode
-- [[Changes/Cursor/2026-01-22-windows-notifications-now-have-accept-reject-buttons-like-macos|Windows notifications now have accept/reject buttons like MacOS]] · Mobile and Desktop
+- [[Changes/Cursor/2026-01-22-windows-notifications-now-have-accept-reject-buttons-like-macos|Windows notifications now have accept/reject buttons like MacOS]] · Interface Experience
 - [[Changes/Cursor/2026-01-22-agents-are-solving-increasingly-complex-long-running-tasks-across-your-codebase|Agents are solving increasingly complex, long-running tasks across your codebase]] · Agent Mode
 - [[Changes/Cursor/2026-01-22-subagents|Subagents]] · Agent Mode
 - [[Changes/Cursor/2026-01-22-2-interface-experience-changes-in-2-4|2 Interface Experience changes in 2.4]] · Interface Experience
@@ -104,7 +106,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

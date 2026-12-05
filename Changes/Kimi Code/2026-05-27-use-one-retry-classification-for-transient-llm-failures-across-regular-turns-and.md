@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 4e888461ca27b93830ff803b1a4d15bb0b50d003a1ce2cebbda26c7de8afcb39
+machine_hash: 5f64457621e2fe6267dc960231539b76640798f7592b6eae8f9ce9b42a22c5e3
 product: kimi-code
 product_name: Kimi Code
 record:
@@ -42,12 +42,12 @@ record:
   title: Use one retry classification for transient LLM failures across regular turns…
   type: change
 related_changes:
+- '[[Changes/Kimi Code/2026-05-26-3-model-support-changes-in-kimi-code-0-2-0|3 Model
+  Support changes in Kimi Code 0.2.0]]'
 - '[[Changes/Kimi Code/2026-05-26-2-model-support-changes-in-kimi-code-0-3-0|2 Model
   Support changes in Kimi Code 0.3.0]]'
 - '[[Changes/Claude Code/2026-05-27-2-model-support-changes-in-v2-1-152|2 Model Support
   changes in v2.1.152]]'
-- '[[Changes/Gemini CLI/2026-05-27-refactor-decouple-auto-model-description-and-configuration-from-releasechannel-b|refactor:
-  decouple auto model description and configuration from releaseChannel]]'
 source_release: '[[Releases/Kimi Code/kimi-code-2026-05-27-0-4-0-75d802d3|kimi-code-2026-05-27-0-4-0-75d802d3]]'
 source_type: kimi_code_changelog
 theme: model-support
@@ -59,6 +59,8 @@ type: change
 # Use one retry classification for transient LLM failures across regular turns…
 
 **Kimi Code** · 2026-05-27 · [[Themes/model-support|Model Support]] · [Official source](https://github.com/MoonshotAI/kimi-code/blob/main/docs/en/release-notes/changelog.md) · from [[Releases/Kimi Code/kimi-code-2026-05-27-0-4-0-75d802d3|Kimi Code 0.4.0 (2026-05-27)]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -80,14 +82,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Model Support
 
-- Earlier: 2026-05-27 · Gemini CLI · [[Changes/Gemini CLI/2026-05-27-refactor-decouple-auto-model-description-and-configuration-from-releasechannel-b|refactor: decouple auto model description and configuration from releaseChannel]]
+- Earlier: 2026-05-27 · Claude Code · [[Changes/Claude Code/2026-05-27-2-model-support-changes-in-v2-1-152|2 Model Support changes in v2.1.152]]
 - Later: 2026-05-27 · Lovable · [[Changes/Lovable/2026-05-27-new-openai-image-models-for-ai-features-in-your-app|New OpenAI image models for AI features in your app]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

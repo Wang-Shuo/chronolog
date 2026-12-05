@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: change
-machine_hash: 283f2d5474c00a9e2a1ac26168c4b41a5ca3620f425cb25e789d8d9fa4c84c68
+machine_hash: f882a6a4cb77fe3aadc281063031eafc00c2e2b41a54bda28fccbec97e7bfa33
 product: cursor
 product_name: Cursor
 record:
@@ -65,6 +65,8 @@ type: change
 # Cursor makes it easier to stay in flow with side chats that run alongside your main…
 
 **Cursor** · 2026-07-10 · [[Themes/agent-mode|Agent Mode]] · [Official source](https://cursor.com/changelog/side-chat) · from [[Releases/Cursor/cursor-2026-07-10-3-11-https-cursor-com-changelog-side-chat-c762410d|Side Chats and Conversation Search]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -94,7 +96,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

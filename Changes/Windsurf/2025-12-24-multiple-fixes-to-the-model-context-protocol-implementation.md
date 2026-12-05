@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 696052fdffde201dd05349c69ae67108c516a5aa7f8bc0e5068b13fc644f46f5
+machine_hash: 99a567e1aaf16899ecd32d94018d5c31989fd2329109428ea60c4482dfa40396
 product: windsurf
 product_name: Windsurf
 record:
@@ -68,6 +68,8 @@ type: change
 # Multiple fixes to the Model Context Protocol implementation
 
 **Windsurf** · 2025-12-24 · [[Themes/context-window|Context Window]] · [Official source](https://docs.devin.ai/desktop/changelog#v1-13-3) · from [[Releases/Windsurf/windsurf-2025-12-24-v1-13-3-cac9d5c1|v1.13.3]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -100,7 +102,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

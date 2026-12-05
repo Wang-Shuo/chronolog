@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 958b6c1aecb576fc4a4aaff86afa9432c39e7ade7b79ea7d2d0c63aa441701bb
+machine_hash: 9d51abe17c82b9535a9c3e02d34736bf64f420e3da749e71a0d70e89f090c729
 product: raycast
 product_name: Raycast
 record:
@@ -61,6 +61,8 @@ type: change
 # 2 Interface Experience changes in Raycast macos 0.63
 
 **Raycast** · 2026-06-04 · [[Themes/interface-experience|Interface Experience]] · Digest · [Official source](https://www.raycast.com/changelog/macos/0-63) · from [[Releases/Raycast/raycast-2026-06-04-macos-0-63-4cf00a40|Raycast macos 0.63]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -79,7 +81,7 @@ Source: https://www.raycast.com/changelog/macos/0-63
 - [[Changes/Raycast/2026-06-04-teams-share-ai-commands-with-your-whole-team|Teams: Share AI Commands with your whole team]] · Collaboration
 - [[Changes/Raycast/2026-06-04-teams-share-dictation-styles-with-everyone-in-your-organization|Teams: Share Dictation Styles with everyone in your organization]] · Voice and Audio
 - [[Changes/Raycast/2026-06-04-2-reliability-and-performance-changes-in-raycast-macos-0-63|2 Reliability and Performance changes in Raycast macos 0.63]] · Reliability and Performance
-- [[Changes/Raycast/2026-06-04-root-search-improved-ranking-for-localized-apps-and-settings-when-using-the-non|Root Search: Improved ranking for localized apps and settings when using…]] · Apps and Integrations
+- [[Changes/Raycast/2026-06-04-root-search-improved-ranking-for-localized-apps-and-settings-when-using-the-non|Root Search: Improved ranking for localized apps and settings when using…]] · Interface Experience
 - [[Changes/Raycast/2026-06-04-teams-can-now-share-ai-agents-ai-commands-and-dictation-styles-across-the-organi|Teams can now share AI Agents, AI Commands, and Dictation Styles across…]] · Voice and Audio
 - [[Changes/Raycast/2026-06-04-teams-share-ai-agents-across-your-organization|Teams: Share AI Agents across your organization]] · Agent Mode
 - [[Changes/Raycast/2026-06-04-9-other-changes-in-raycast-macos-0-63|9 other changes in Raycast macos 0.63]] · Other changes
@@ -95,7 +97,7 @@ Source: https://www.raycast.com/changelog/macos/0-63
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

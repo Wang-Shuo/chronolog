@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 737f760e84ac8142aa73eadad272428488f60a46bd99ee93c3dc9c7eab6265ae
+machine_hash: 5a646d8aad22719b2e4be07ce927d4f18cef9f09350ce4a31c4bae2af6887d2f
 product: cursor
 product_name: Cursor
 record:
@@ -60,6 +60,8 @@ type: change
 # Ask about git commits and PRs using @git in chat!
 
 **Cursor** · 2023-10-01 · [[Themes/developer-workflow|Developer Workflow]] · [Official source](https://cursor.com/changelog/0-12-0) · from [[Releases/Cursor/cursor-2023-10-01-0-12-0-https-cursor-com-changelog-0-12-0-2555ff30|Indexing, cmd-k in terminal, @git, /edit, bugfixes]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -85,7 +87,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
+- Earliest classified record in the tracked set (unreviewed): 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

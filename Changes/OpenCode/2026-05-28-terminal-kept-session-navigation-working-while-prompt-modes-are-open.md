@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 18a00e82667232e75419c97c858fa23039f28ffc6f78d389703f94fbe5a6fc8c
+machine_hash: b10087b3cf164e40be3da2ec573460dd96433f2c9ce8ae0ef3c1372b70f9069e
 product: opencode
 product_name: OpenCode
 record:
@@ -68,6 +68,8 @@ type: change
 # Terminal Kept session navigation working while prompt modes are open
 
 **OpenCode** · 2026-05-28 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://opencode.ai/changelog/v1.15.12) · from [[Releases/OpenCode/opencode-2026-05-28-v1-15-12-2957a170|v1.15.12]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -98,7 +100,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

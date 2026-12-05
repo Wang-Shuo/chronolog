@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 1101ac8fea3de17cc0e2b0b001953ef04550b9ef4416144d2b4168a916cbd8a6
+machine_hash: da4d8d8fe3417c5743bf0562014689affad9c22223d71018c1a2dba06af929dd
 product: descript
 product_name: Descript
 record:
@@ -71,6 +71,8 @@ type: change
 # Tutorials added
 
 **Descript** · 2019-09-18 · [[Themes/voice|Voice and Audio]] · [Official source](https://feedback.descript.com/changelog/tutorials-added) · from [[Releases/Descript/descript-2019-09-18-5d81d779c0b2ab1de78e5b10-7c129e75|Tutorials added]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -95,7 +97,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

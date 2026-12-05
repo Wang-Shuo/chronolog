@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 4fb09f41ac80f0b2b2b3034a4eff14cfbe898fc1cd75d7fb1d3a3e5cbb843f3e
+machine_hash: 85d932bb51d5a26fb5f1c1621094f9d123c1c8933e74e7ab2ac93e01379ff26d
 product: microsoft-365-copilot
 product_name: Microsoft 365 Copilot
 record:
@@ -61,6 +61,8 @@ type: change
 # Steer presentation length, tone, style, and images with Copilot [Web, Windows…
 
 **Microsoft 365 Copilot** · 2026-02-24 · [[Themes/presentation-creation|Presentation Creation]] · Launch · [Official source](https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes#february-24-2026) · from [[Releases/Microsoft 365 Copilot/microsoft-365-copilot-2026-02-24-2026-02-24-b56af4f2|Microsoft 365 Copilot updates — 2026-02-24]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -77,11 +79,11 @@ type: change
 - [[Changes/Microsoft 365 Copilot/2026-02-24-copilot-studio-agent-report-enhancements-web-windows-mac-viva-insights|Copilot Studio agent report enhancements Web, Windows, Mac (Viva Insights)]] · Agent Mode
 - [[Changes/Microsoft 365 Copilot/2026-02-24-embedded-knowledge-support-for-declarative-agents-web-microsoft-365-copilot-exte|Embedded knowledge support for declarative agents…]] · Agent Mode
 - [[Changes/Microsoft 365 Copilot/2026-02-24-declarative-agents-upgraded-to-gpt-5-1-microsoft-365-copilot-extensibility|Declarative agents upgraded to GPT-5.1 (Microsoft 365 Copilot extensibility)]] · Model Support
-- [[Changes/Microsoft 365 Copilot/2026-02-24-out-of-box-filter-support-for-data-sources-in-copilot-search-web-microsoft-365-c|Out-of-box filter support for data sources in Copilot Search…]] · Enterprise and Administration
+- [[Changes/Microsoft 365 Copilot/2026-02-24-out-of-box-filter-support-for-data-sources-in-copilot-search-web-microsoft-365-c|Out-of-box filter support for data sources in Copilot Search…]] · Search and Browsing
 - [[Changes/Microsoft 365 Copilot/2026-02-24-scope-grounding-for-declarative-agents-to-specific-data-sources-windows-web-micr|Scope grounding for declarative agents to specific data sources Windows…]] · Agent Mode
 - [[Changes/Microsoft 365 Copilot/2026-02-24-use-copilot-to-get-a-detailed-and-contextual-explanation-web-windows-mac-powerpo|Use Copilot to get a detailed and contextual explanation Web, Windows, Mac (PowerPoint)]] · Presentation Creation
 - [[Changes/Microsoft 365 Copilot/2026-02-24-connect-copilot-with-jira-data-center-to-manage-engineering-tasks-web-microsoft|Connect Copilot with Jira Data Center to manage engineering tasks…]] · Apps and Integrations
-- [[Changes/Microsoft 365 Copilot/2026-02-24-connect-copilot-with-monday-com-to-track-work-and-team-progress-web-microsoft-36|Connect Copilot with Monday.com to track work and team progress…]] · Collaboration
+- [[Changes/Microsoft 365 Copilot/2026-02-24-connect-copilot-with-monday-com-to-track-work-and-team-progress-web-microsoft-36|Connect Copilot with Monday.com to track work and team progress…]] · Apps and Integrations
 - [[Changes/Microsoft 365 Copilot/2026-02-24-connect-copilot-with-azure-file-share-web-microsoft-365-copilot-extensibility|Connect Copilot with Azure File Share Web (Microsoft 365 Copilot extensibility)]] · Apps and Integrations
 <!-- chronolog:end -->
 
@@ -95,7 +97,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2021-07-09 · Synthesia · [[Changes/Synthesia/2021-07-09-you-can-now-import-powerpoint-presentations-and-turn-them-into-engaging-videos|Import PowerPoint presentations]]
+- Earliest classified record in the tracked set (unreviewed): 2021-07-09 · Synthesia · [[Changes/Synthesia/2021-07-09-you-can-now-import-powerpoint-presentations-and-turn-them-into-engaging-videos|Import PowerPoint presentations]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

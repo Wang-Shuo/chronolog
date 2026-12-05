@@ -2,8 +2,8 @@
 changes_count: 6
 date: '2026-10-08'
 description: 'Midjourney release Alpha Changelog - 10/7/26 on 2026-10-08: 6 tracked
-  changes across Collaboration, Editor Experience, Memory and Personalization, Pricing…'
-machine_hash: ce81ea616c56fdf628643038bf6fe164c2a0da30313844a96bfc11f07f07233f
+  changes across Collaboration, Editor Experience, Interface Experience, Memory and…'
+machine_hash: 66ef24ea39549c0f86a6cf678c293983178454d040d5454a3ffb0b5fa5334106
 product: midjourney
 product_name: Midjourney
 record:
@@ -49,7 +49,7 @@ Tracked 6 cards from 12 candidate lines; 2 lines pending review.
 - [[Changes/Midjourney/2026-10-08-shared-folders|SHARED FOLDERS]] · Collaboration · Launch
 - [[Changes/Midjourney/2026-10-08-thinking-mode|THINKING MODE]] · Editor Experience · Launch
 - [[Changes/Midjourney/2026-10-08-prompt-bar-video|PROMPT BAR & VIDEO]] · Video Generation · Launch
-- [[Changes/Midjourney/2026-10-08-polish-bugs|POLISH & BUGS]] · Pricing Model · Pricing
+- [[Changes/Midjourney/2026-10-08-polish-bugs|POLISH & BUGS]] · Interface Experience
 - [[Changes/Midjourney/2026-10-08-here-s-this-week-s-round-of-changes-on-alpha-midjourney-com-the-highlight-this-w|here's this week's round of changes on alpha.midjourney.com]] · Collaboration
 - [[Changes/Midjourney/2026-10-08-organization-improvements|ORGANIZATION IMPROVEMENTS]] · Memory and Personalization · Launch
 <!-- chronolog:end -->

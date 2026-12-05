@@ -1,23 +1,24 @@
 ---
 card_id: devin-2026-10-09-ff78e1
 date: '2026-10-09'
-description: 'Devin · 2026-10-09 · Collaboration: DM sessions are private by default;
-  non-enterprise connections default to all channels of teams where the app is installed…'
+description: 'Devin · 2026-10-09 · Enterprise and Administration: DM sessions are
+  private by default; non-enterprise connections default to all channels of teams
+  where the…'
 diffusion:
-  first_in_tracked: '[[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create
-    a team here: (source link)]]'
+  first_in_tracked: '[[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export
+    members as CSV (for Enterprise Plans) Quickly download a list of the people…]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 2828
+  lag_days: 2460
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
-  theme: collaboration
+  theme: enterprise-admin
   tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 699e66628876b818ea3dd19b6af3ce735f6d4bac92d73ceacae14ee4237c4c5c
+machine_hash: 9d1fd8a62a5702d90bf7d5d0ca1aa50b638d08a7852dcca49cf765dea1e24c1a
 product: devin
 product_name: Devin
 record:
@@ -42,18 +43,18 @@ record:
   slug: microsoft-teams
   source_release: devin-2026-10-09-2026-10-09-58884c93
   source_type: devin_changelog
-  theme: collaboration
+  theme: enterprise-admin
+  theme_resolution: semantic-boundary-review-v1
   title: Microsoft Teams
   type: change
 related_changes:
-- '[[Changes/OpenClaw/2026-10-08-september-database-compatibility-upgrading-from-september-stable-keeps-shared-da|September
-  database compatibility]]'
-- '[[Changes/Devin/2026-10-09-hide-microsoft-teams-sessions-from-your-team|Hide Microsoft
-  Teams sessions from your team]]'
-- '[[Changes/Devin/2026-10-09-team-sync|Team sync]]'
+- '[[Changes/Devin/2026-10-09-only-allow-connecting-admin-configured-mcps|Only allow
+  connecting admin-configured MCPs]]'
+- '[[Changes/Devin/2026-10-09-attachment-links-in-prs|Attachment links in PRs]]'
+- '[[Changes/Devin/2026-10-09-devin-wiki-in-thai|Devin Wiki in Thai]]'
 source_release: '[[Releases/Devin/devin-2026-10-09-2026-10-09-58884c93|devin-2026-10-09-2026-10-09-58884c93]]'
 source_type: devin_changelog
-theme: collaboration
+theme: enterprise-admin
 title: Microsoft Teams
 type: change
 ---
@@ -61,7 +62,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # Microsoft Teams
 
-**Devin** · 2026-10-09 · [[Themes/collaboration|Collaboration]] · Launch · [Official source](https://docs.devin.ai/release-notes/2026) · from [[Releases/Devin/devin-2026-10-09-2026-10-09-58884c93|Devin updates — 2026-10-09]]
+**Devin** · 2026-10-09 · [[Themes/enterprise-admin|Enterprise and Administration]] · Launch · [Official source](https://docs.devin.ai/release-notes/2026) · from [[Releases/Devin/devin-2026-10-09-2026-10-09-58884c93|Devin updates — 2026-10-09]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -90,21 +93,21 @@ type: change
 - [[Changes/Devin/2026-10-09-repository-agents-md-loaded-on-setup|Repository AGENTS.md loaded on setup]] · Agent Mode
 - [[Changes/Devin/2026-10-09-transcript-diff-cards-for-large-edits|Transcript diff cards for large edits]] · Editor Experience
 - [[Changes/Devin/2026-10-09-devin-wiki-in-thai|Devin Wiki in Thai]] · Enterprise and Administration
-- [[Changes/Devin/2026-10-09-user-preferences-sync-across-apps-and-devices|User preferences sync across apps and devices]] · Apps and Integrations
+- [[Changes/Devin/2026-10-09-user-preferences-sync-across-apps-and-devices|User preferences sync across apps and devices]] · Memory and Personalization
 - [[Changes/Devin/2026-10-09-failure-notification-backoff|Failure notification backoff]] · Automation and Scheduling
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Collaboration
+## Nearby in Enterprise and Administration
 
-- Earlier: 2026-10-08 · OpenClaw · [[Changes/OpenClaw/2026-10-08-september-database-compatibility-upgrading-from-september-stable-keeps-shared-da|September database compatibility]]
-- Later: 2026-10-09 · Wispr Flow · [[Changes/Wispr Flow/2026-10-09-speaker-detection-in-teams-gallery-view-and-google-meet-notetaker|Speaker detection in Teams gallery view and Google Meet (Notetaker)]]
+- Earlier: 2026-10-08 · OpenHands · [[Changes/OpenHands/2026-10-08-feat-onboarding-show-the-super-admin-setup-guide-on-enterprise-backends-by-hiept|feat(onboarding): show the Super Admin setup guide on enterprise backends]]
+- Later: 2026-10-09 · Lovable · [[Changes/Lovable/2026-10-09-publish-every-app-in-your-workspace-under-your-own-domain|Publish every app in your workspace under your own domain]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
+- Earliest classified record in the tracked set (unreviewed): 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

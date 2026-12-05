@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 24eaa9512230e3a7a251bc8605cf61945837d965476c75cbdb97667986db6d5c
+machine_hash: e32315c434c2beb9b7c961219d5bb90b10314921361ce6b1205c1e20153e958b
 product: devin
 product_name: Devin
 record:
@@ -62,6 +62,8 @@ type: change
 # Steerable Wiki Now Default
 
 **Devin** · 2025-11-21 · [[Themes/collaboration|Collaboration]] · Launch · [Official source](https://docs.devin.ai/release-notes/2025) · from [[Releases/Devin/devin-2025-11-21-2025-11-21-d3d6b6ca|Devin updates — 2025-11-21]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -73,7 +75,7 @@ type: change
 <!-- chronolog:begin region="context" -->
 ## Also in this release
 
-- [[Changes/Devin/2025-11-21-enterprise-api-v2-pagination-limit-update|Enterprise API v2 Pagination Limit Update]] · Enterprise and Administration
+- [[Changes/Devin/2025-11-21-enterprise-api-v2-pagination-limit-update|Enterprise API v2 Pagination Limit Update]] · Reliability and Performance
 - [[Changes/Devin/2025-11-21-hebrew-language-support-for-deepwiki|Hebrew Language Support for DeepWiki]] · Collaboration
 - [[Changes/Devin/2025-11-21-mobile-wiki-improvements|Mobile Wiki Improvements]] · Mobile and Desktop
 - [[Changes/Devin/2025-11-21-prefix-based-git-permissions|Prefix-based Git Permissions]] · Enterprise and Administration
@@ -92,7 +94,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
+- Earliest classified record in the tracked set (unreviewed): 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

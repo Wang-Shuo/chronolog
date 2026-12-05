@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: d2ff064fd579fd6123735027c527649370f0ba24ba6fed929fa29b1519b16766
+machine_hash: 9e27dfeb8a0bcf6597edbd65feab4009126303f20f4e89528ba418addbea9d25
 product: open-webui
 product_name: Open WebUI
 record:
@@ -75,6 +75,8 @@ type: change
 # **💡 API Key Authentication Restriction**
 
 **Open WebUI** · 2024-12-25 · [[Themes/safety-privacy|Safety and Privacy]] · [Official source](https://github.com/open-webui/open-webui/releases/tag/v0.5.0) · from [[Releases/Open WebUI/open-webui-2024-12-25-v0-5-0-github-192314599-7712f16c|v0.5.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -94,7 +96,7 @@ type: change
 - [[Changes/Open WebUI/2024-12-25-notification-webhook-integration-get-alerts-via-webhooks-even-when-your-tab-is-c|🌐 Notification Webhook Integration]] · Apps and Integrations
 - [[Changes/Open WebUI/2024-12-25-true-asynchronous-chat-support-create-chats-navigate-away-and-return-anytime-wit|💬 True Asynchronous Chat Support]] · Agent Mode
 - [[Changes/Open WebUI/2024-12-25-2-reliability-and-performance-changes-in-v0-5-0|2 Reliability and Performance changes in v0.5.0]] · Reliability and Performance
-- [[Changes/Open WebUI/2024-12-25-quick-screen-capture-button-effortlessly-capture-your-screen-with-a-single-click|📸 Quick Screen Capture Button]] · Interface Experience
+- [[Changes/Open WebUI/2024-12-25-quick-screen-capture-button-effortlessly-capture-your-screen-with-a-single-click|📸 Quick Screen Capture Button]] · Multimodal Input
 - [[Changes/Open WebUI/2024-12-25-oauth-management-for-user-groups-enable-group-level-management-via-oauth-integra|🛠️ OAuth Management for User Groups]] · Account and Access
 - [[Changes/Open WebUI/2024-12-25-9-other-changes-in-v0-5-0|9 other changes in v0.5.0]] · Other changes
 <!-- chronolog:end -->
@@ -109,7 +111,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

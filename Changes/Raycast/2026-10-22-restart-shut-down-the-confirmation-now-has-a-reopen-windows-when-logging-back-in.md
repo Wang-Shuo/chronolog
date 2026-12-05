@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: b93314b9962bd36ab68428fcd397b8564cf96dc2b2d13a75f460cfee897dca97
+machine_hash: 56df85e32cf088da8a6628f4e1c4e4a1ad81fe1f989e839bb673feee4c46a3da
 product: raycast
 product_name: Raycast
 record:
@@ -62,6 +62,8 @@ type: change
 # Restart / Shut Down
 
 **Raycast** · 2026-10-22 · [[Themes/mobile-desktop|Mobile and Desktop]] · [Official source](https://www.raycast.com/changelog/macos/2-9) · from [[Releases/Raycast/raycast-2026-10-22-macos-2-9-da1edb0b|Raycast macos 2.9]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -78,7 +80,7 @@ type: change
 - [[Changes/Raycast/2026-10-22-ai-chat-commands-sent-to-ai-chat-such-as-send-to-ai-chat-or-dictation-now-respec|AI Chat : Commands sent to AI Chat (such as Send to AI Chat or Dictation) now…]] · Voice and Audio
 - [[Changes/Raycast/2026-10-22-2-reliability-and-performance-changes-in-raycast-macos-2-9|2 Reliability and Performance changes in Raycast macos 2.9]] · Reliability and Performance
 - [[Changes/Raycast/2026-10-22-2-interface-experience-changes-in-raycast-macos-2-9|2 Interface Experience changes in Raycast macos 2.9]] · Interface Experience
-- [[Changes/Raycast/2026-10-22-this-update-brings-new-commands-useful-improvements-and-plenty-of-fixes-across-r|This update brings new commands, useful improvements, and plenty of fixes across Raycast]] · Memory and Personalization
+- [[Changes/Raycast/2026-10-22-this-update-brings-new-commands-useful-improvements-and-plenty-of-fixes-across-r|This update brings new commands, useful improvements, and plenty of fixes across Raycast]] · Interface Experience
 - [[Changes/Raycast/2026-10-22-restart-frontmost-app-new-command-that-quits-and-reopens-the-app-you-re-currentl-de4944|Restart Frontmost App : New command that quits and reopens the app you're currently using]] · Developer Workflow
 - [[Changes/Raycast/2026-10-22-9-other-changes-in-raycast-macos-2-9|9 other changes in Raycast macos 2.9]] · Other changes
 <!-- chronolog:end -->
@@ -93,7 +95,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

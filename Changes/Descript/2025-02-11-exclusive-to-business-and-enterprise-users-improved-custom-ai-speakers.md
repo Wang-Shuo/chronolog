@@ -1,23 +1,23 @@
 ---
 card_id: descript-2025-02-11-53d992
 date: '2025-02-11'
-description: 'Descript · 2025-02-11 · Enterprise and Administration: Business an Enterprise
-  users will be getting an improved training model when generating [AI…'
+description: 'Descript · 2025-02-11 · Voice and Audio: Business an Enterprise users
+  will be getting an improved training model when generating [AI…'
 diffusion:
-  first_in_tracked: '[[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export
-    members as CSV (for Enterprise Plans) Quickly download a list of the people…]]'
+  first_in_tracked: '[[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support
+    for Inline Notes]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 1855
+  lag_days: 2409
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
-  theme: enterprise-admin
+  theme: voice
   tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 5dcd8dc816e0b1f0e05b005c45f0c74437103fd76138a9ff4e7d81c6dc1ccd7c
+machine_hash: 7b818face867193818815fbcbb49652e28b2b38207375db0680aa37e9f528659
 product: descript
 product_name: Descript
 record:
@@ -46,18 +46,19 @@ record:
   slug: exclusive-to-business-and-enterprise-users-improved-custom-ai-speakers
   source_release: descript-2025-02-11-67ab977b354800cdb65c181c-b474aa11
   source_type: canny_changelog
-  theme: enterprise-admin
+  theme: voice
+  theme_resolution: semantic-boundary-review-v1
   title: Exclusive to Business and Enterprise users — improved custom AI speakers
   type: change
 related_changes:
-- '[[Changes/Devin/2025-01-16-introducing-devin-enterprise-accounts|Introducing Devin
-  enterprise accounts]]'
-- "[[Changes/Open WebUI/2025-01-22-chat-controls-permissions-admins-can-now-disable-chat-controls-access-for-users|\U0001F512
-  Chat Controls Permissions]]"
+- '[[Changes/AnythingLLM/2025-01-29-audio-file-validations-by-shatfield4-in-https-github-com-mintplex-labs-anything|Audio
+  file validations]]'
+- '[[Changes/Descript/2025-02-04-you-can-hear-a-before-and-after-sample-below-this-voice-was-trained-first-on-our|You
+  can hear a before and after sample below]]'
 - '[[Changes/Descript/2025-02-04-for-enterprise-users|For Enterprise users]]'
 source_release: '[[Releases/Descript/descript-2025-02-11-67ab977b354800cdb65c181c-b474aa11|descript-2025-02-11-67ab977b354800cdb65c181c-b474aa11]]'
 source_type: canny_changelog
-theme: enterprise-admin
+theme: voice
 title: Exclusive to Business and Enterprise users — improved custom AI speakers
 type: change
 ---
@@ -65,7 +66,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # Exclusive to Business and Enterprise users — improved custom AI speakers
 
-**Descript** · 2025-02-11 · [[Themes/enterprise-admin|Enterprise and Administration]] · Launch · [Official source](https://feedback.descript.com/changelog/release-version-108) · from [[Releases/Descript/descript-2025-02-11-67ab977b354800cdb65c181c-b474aa11|Release Version 108]]
+**Descript** · 2025-02-11 · [[Themes/voice|Voice and Audio]] · Launch · [Official source](https://feedback.descript.com/changelog/release-version-108) · from [[Releases/Descript/descript-2025-02-11-67ab977b354800cdb65c181c-b474aa11|Release Version 108]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,16 +90,16 @@ type: change
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Enterprise and Administration
+## Nearby in Voice and Audio
 
 - Earlier: 2025-02-04 · Descript · [[Changes/Descript/2025-02-04-for-enterprise-users|For Enterprise users]]
-- Later: 2025-03-17 · ElevenLabs · [[Changes/ElevenLabs/2025-03-17-elevencreative-studio|ElevenCreative Studio]]
+- Later: 2025-02-13 · Open WebUI · [[Changes/Open WebUI/2025-02-13-kokoro-js-tts-support-a-new-on-device-high-quality-text-to-speech-engine-has-bee|🎤 Kokoro-JS TTS Support]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

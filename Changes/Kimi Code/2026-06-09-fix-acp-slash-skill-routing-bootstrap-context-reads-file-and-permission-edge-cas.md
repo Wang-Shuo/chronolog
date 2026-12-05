@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 81e1cd44596537f0de04b4d27ab81d1d424a4f44934e73a1802b79d3ef3cb1e8
+machine_hash: 630eea7fbafdacdfe8ec54087b75811fdc35617afb18bedc26eb2e15b6bdf68f
 product: kimi-code
 product_name: Kimi Code
 record:
@@ -71,6 +71,8 @@ type: change
 # Fix ACP slash skill routing, bootstrap context reads, file and permission edge…
 
 **Kimi Code** · 2026-06-09 · [[Themes/safety-privacy|Safety and Privacy]] · [Official source](https://github.com/MoonshotAI/kimi-code/blob/main/docs/en/release-notes/changelog.md) · from [[Releases/Kimi Code/kimi-code-2026-06-09-0-12-0-fb6901e1|Kimi Code 0.12.0 (2026-06-09)]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -101,7 +103,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

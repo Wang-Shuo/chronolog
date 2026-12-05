@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 8f2f79f292da24e88d4928b9f641f8d1c34e1b9d5128205c86470b90fcb5a6b7
+machine_hash: e4560c01871172017387a4f71afc35cdfacee614d4d6a8ee8e5bb1bdf9c100de
 product: heygen
 product_name: HeyGen
 record:
@@ -68,6 +68,8 @@ type: change
 # Security — login activity, API key creation, email changes
 
 **HeyGen** · 2026-07-08 · [[Themes/safety-privacy|Safety and Privacy]] · [Official source](https://heygen.noticeable.news/publications/july-2026-enterprise-releases) · from [[Releases/HeyGen/heygen-2026-07-08-https-heygen-noticeable-news-publications-july-2026-enterprise-r-27a9b7ed|July 2026 Enterprise Releases]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -104,7 +106,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

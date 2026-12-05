@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: launch
-machine_hash: 326274285a2593afadc1c836d31a5a52992c6d2104a7f501cbccf5ad7ba58f0e
+machine_hash: 5cc96159b548f228e7d871fc7e7d186b035b7d3b38503e75ec0ac00fb773aede
 product: cursor
 product_name: Cursor
 record:
@@ -48,10 +48,10 @@ record:
   title: Multi-agent judging
   type: change
 related_changes:
+- '[[Changes/Codex CLI/2025-12-09-7729-feat-add-is-mutating-detection-for-shell-command-handler-jif-oai|♯7729
+  feat: add is-mutating detection for shell command handler @jif-oai]]'
 - '[[Changes/Gemini CLI/2025-12-09-feat-a2a-urgent-fix-process-modelinfo-agent-message-by-cocosheng-g-in-https-gith|feat(a2a):
   Urgent fix - Process modelInfo agent message]]'
-- '[[Changes/v0/2025-12-09-v0-has-now-automatically-updated-every-react2shell-vulnerable-project-deployed-w|React2Shell
-  Vulnerability Patch]]'
 - '[[Changes/Cursor/2025-12-10-plan-mode-now-supports-inline-mermaid-diagrams-allowing-the-agent-to-automatical|Plan
   Mode improvements]]'
 source_release: '[[Releases/Cursor/cursor-2025-12-10-2-2-https-cursor-com-changelog-2-2-297c9323|cursor-2025-12-10-2-2-https-cursor-com-changelog-2-2-297c9323]]'
@@ -65,6 +65,8 @@ type: change
 # Multi-agent judging
 
 **Cursor** · 2025-12-10 · [[Themes/agent-mode|Agent Mode]] · Launch · [Official source](https://cursor.com/changelog/2-2) · from [[Releases/Cursor/cursor-2025-12-10-2-2-https-cursor-com-changelog-2-2-297c9323|Debug Mode, Plan Mode Improvements, Multi-Agent Judging, and Pinned Chats]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -92,14 +94,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Agent Mode
 
-- Earlier: 2025-12-09 · v0 · [[Changes/v0/2025-12-09-v0-has-now-automatically-updated-every-react2shell-vulnerable-project-deployed-w|React2Shell Vulnerability Patch]]
+- Earlier: 2025-12-09 · Gemini CLI · [[Changes/Gemini CLI/2025-12-09-feat-a2a-urgent-fix-process-modelinfo-agent-message-by-cocosheng-g-in-https-gith|feat(a2a): Urgent fix - Process modelInfo agent message]]
 - Later: 2025-12-11 · Dify · [[Changes/Dify/2025-12-11-2-agent-mode-changes-in-1-11-0|2 Agent Mode changes in 1.11.0]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

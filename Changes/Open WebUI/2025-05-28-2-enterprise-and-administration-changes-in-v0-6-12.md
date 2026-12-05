@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: fa4240d170acd40cdd4a639a60c055e36b6677c1b07a54e72f24515d9c814b84
+machine_hash: 63c1a919c4e14ac07e9cf866ea5b6d6cb40c1dd76595f5e507e8f05d6f0087e2
 product: open-webui
 product_name: Open WebUI
 record:
@@ -61,6 +61,8 @@ type: change
 # 2 Enterprise and Administration changes in v0.6.12
 
 **Open WebUI** · 2025-05-28 · [[Themes/enterprise-admin|Enterprise and Administration]] · Digest · [Official source](https://github.com/open-webui/open-webui/releases/tag/v0.6.12) · from [[Releases/Open WebUI/open-webui-2025-05-28-v0-6-12-github-221697885-59bcc8c1|v0.6.12]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -95,7 +97,7 @@ Source: https://github.com/open-webui/open-webui/releases/tag/v0.6.12
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
+- Earliest classified record in the tracked set (unreviewed): 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

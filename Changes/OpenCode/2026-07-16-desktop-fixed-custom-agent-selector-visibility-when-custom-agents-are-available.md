@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: change
-machine_hash: f7f25ff3feb66f37f3a84ee76c86c0311cd80fb21698f3e0e08b8d25824af53d
+machine_hash: 50057007b987e306971b3abb62213a1eb03c65e781d59a85b8403c66855410d4
 product: opencode
 product_name: OpenCode
 record:
@@ -60,6 +60,8 @@ type: change
 # Desktop Fixed custom agent selector visibility when custom agents are available
 
 **OpenCode** · 2026-07-16 · [[Themes/agent-mode|Agent Mode]] · [Official source](https://opencode.ai/changelog/v1.18.3) · from [[Releases/OpenCode/opencode-2026-07-16-v1-18-3-44d1809b|v1.18.3]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,7 +88,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

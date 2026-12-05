@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: f94ef63db7560838a46daf6ec261667f36ad43dec9c201fcaba1be7eb8549625
+machine_hash: cbba3c1f5effc53b1705a23f59347050ea2e99dba43078fcdd2a741de5bfe366
 product: raycast
 product_name: Raycast
 record:
@@ -51,12 +51,12 @@ record:
   title: 'Search Menu Bar Items : Added fuzzy search to find menu items faster'
   type: change
 related_changes:
-- '[[Changes/GitHub Copilot CLI/2026-04-23-improve-rendering-performance-when-displaying-large-amounts-of-text-in-the-timel|Improve
-  rendering performance when displaying large amounts of text in the timeline]]'
 - '[[Changes/Cline/2026-04-24-add-periodic-memory-usage-logging|add periodic memory
   usage logging]]'
 - '[[Changes/Open WebUI/2026-04-24-3-reliability-and-performance-changes-in-v0-9-2|3
   Reliability and Performance changes in v0.9.2]]'
+- '[[Changes/OpenCode/2026-04-26-core-sent-an-opencode-version-user-agent-header-with-http-requests|Core
+  Sent an opencode/version User-Agent header with HTTP requests]]'
 source_release: '[[Releases/Raycast/raycast-2026-04-27-macos-0-55-cf37c451|raycast-2026-04-27-macos-0-55-cf37c451]]'
 source_type: raycast_changelog
 theme: reliability-performance
@@ -68,6 +68,8 @@ type: change
 # Search Menu Bar Items : Added fuzzy search to find menu items faster
 
 **Raycast** · 2026-04-27 · [[Themes/reliability-performance|Reliability and Performance]] · [Official source](https://www.raycast.com/changelog/macos/0-55) · from [[Releases/Raycast/raycast-2026-04-27-macos-0-55-cf37c451|Raycast macos 0.55]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -94,14 +96,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Reliability and Performance
 
-- Earlier: 2026-04-24 · Open WebUI · [[Changes/Open WebUI/2026-04-24-3-reliability-and-performance-changes-in-v0-9-2|3 Reliability and Performance changes in v0.9.2]]
+- Earlier: 2026-04-26 · OpenCode · [[Changes/OpenCode/2026-04-26-core-sent-an-opencode-version-user-agent-header-with-http-requests|Core Sent an opencode/version User-Agent header with HTTP requests]]
 - Later: 2026-04-28 · Claude Code · [[Changes/Claude Code/2026-04-28-faster-startup-after-upgrading-removed-the-recent-activity-panel-from-the-releas|Faster startup after upgrading]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

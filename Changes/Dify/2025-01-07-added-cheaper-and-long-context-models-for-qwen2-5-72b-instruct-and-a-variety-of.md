@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 1b1a420e1dbf025a3335c03929cca6797ecda24a51244200f23585289a87a6a8
+machine_hash: 64ec42193a829aa813e812ff260398f35974b5b1944ad11d27f1cfce5aee2ace
 product: dify
 product_name: Dify
 record:
@@ -71,6 +71,8 @@ type: change
 # Added cheaper and long context models for Qwen2.5-72B-Instruct, and a variety…
 
 **Dify** · 2025-01-07 · [[Themes/context-window|Context Window]] · [Official source](https://github.com/langgenius/dify/releases/tag/0.15.0) · from [[Releases/Dify/dify-2025-01-07-0-15-0-github-193455309-4fc86c99|v0.15.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -103,7 +105,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

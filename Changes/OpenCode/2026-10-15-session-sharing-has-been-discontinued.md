@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 9869b8b3251182c5c13bcb0a335341e5861b7ae98da2a65b6b2cf17fbcbb1cfc
+machine_hash: a7654917b0ae7a6cb074ba109a44141d8928e6d292cf41ac6055638f87818ea4
 product: opencode
 product_name: OpenCode
 record:
@@ -41,6 +41,12 @@ record:
   source_release: opencode-2026-10-15-v1-19-1-b98be4fa
   source_type: opencode_changelog
   theme: collaboration
+  theme_review:
+    rationale: Session-sharing links, commands and imports are discontinued.
+    reviewed_on: '2026-11-10'
+    reviewer: Codex · archived-evidence semantic review
+    source_sha256: 9f022356ebd769a0d5f2e0a412e1e419a80c1a5bcd56139b87b9d805c1094205
+    theme: collaboration
   title: Session sharing has been discontinued
   type: change
 related_changes:
@@ -61,6 +67,8 @@ type: change
 # Session sharing has been discontinued
 
 **OpenCode** · 2026-10-15 · [[Themes/collaboration|Collaboration]] · Launch · [Official source](https://opencode.ai/changelog/v1.19.1) · from [[Releases/OpenCode/opencode-2026-10-15-v1-19-1-b98be4fa|v1.19.1]]
+
+Theme classification reviewed: 2026-11-10 · Codex · archived-evidence semantic review. This is not a capability launch-date review.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -83,7 +91,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
+- Earliest classified record in the tracked set (unreviewed): 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: launch
-machine_hash: 4d0f5dc4990cb5d5c9d893887f5da938c191694ebcfcaa1ff374a539d12159b6
+machine_hash: 9592e0f2d8c5b35c4d3651fe5200cec7ad64c904ea447cd658888afd22d2abd5
 product: elevenlabs
 product_name: ElevenLabs
 record:
@@ -48,8 +48,8 @@ record:
   title: New Endpoints
   type: change
 related_changes:
-- '[[Changes/OpenCode/2026-01-16-3-agent-mode-changes-in-v1-1-24|3 Agent Mode changes
-  in v1.1.24]]'
+- '[[Changes/Lovable/2026-01-16-vitest-is-now-included-in-the-react-template-enabling-the-agent-to-write-and-run|Vitest
+  is now included in the React template, enabling the agent to write…]]'
 - '[[Changes/Replit/2026-01-16-redesigned-tool-calls-ui-in-agent-chat|Redesigned tool
   calls UI in Agent chat]]'
 - '[[Changes/ElevenLabs/2026-01-19-agents-platform|Agents Platform]]'
@@ -64,6 +64,8 @@ type: change
 # New Endpoints
 
 **ElevenLabs** · 2026-01-19 · [[Themes/agent-mode|Agent Mode]] · Launch · [Official source](https://elevenlabs.io/docs/changelog/2026/1/19) · from [[Releases/ElevenLabs/elevenlabs-2026-01-19-2026-01-19-0e264fd7|ElevenLabs updates — 2026-01-19]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -88,7 +90,6 @@ type: change
 - [[Changes/ElevenLabs/2026-01-19-speech-to-text|Speech to Text]] · Voice and Audio
 - [[Changes/ElevenLabs/2026-01-19-audio-generation|Audio Generation]] · Voice and Audio
 - [[Changes/ElevenLabs/2026-01-19-javascript-sdk|JavaScript SDK]] · Voice and Audio
-- [[Changes/ElevenLabs/2026-01-19-sdk-releases|SDK Releases]] · Apps and Integrations
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
@@ -101,7 +102,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

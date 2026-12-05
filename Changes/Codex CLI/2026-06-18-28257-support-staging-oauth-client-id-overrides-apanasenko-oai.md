@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: b2d8d5a42575dee8c1809129b02ebd1401e824d5af52a6e348529dd5ca01bc56
+machine_hash: abf9b1396e0d2e3b096c5fb3c4bd5f115b7492046d9bbb94d92279644819a492
 product: codex-cli
 product_name: Codex CLI
 record:
@@ -61,6 +61,8 @@ type: change
 # #28257 Support staging OAuth client ID overrides @apanasenko-oai
 
 **Codex CLI** · 2026-06-18 · [[Themes/account-access|Account and Access]] · [Official source](https://github.com/openai/codex/releases/tag/rust-v0.141.0) · from [[Releases/Codex CLI/codex-cli-2026-06-18-rust-v0-141-0-github-341160952-94bdbd75|0.141.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,13 +89,13 @@ type: change
 ## Nearby in Account and Access
 
 - Earlier: 2026-06-17 · OpenCode · [[Changes/OpenCode/2026-06-17-2-account-and-access-changes-in-v1-17-8|2 Account and Access changes in v1.17.8]]
-- Later: 2026-06-18 · Kimi Code · [[Changes/Kimi Code/2026-06-18-redesign-the-web-oauth-login-dialog-so-the-order-of-steps-is-unambiguous|Redesign the web OAuth login dialog so the order of steps is unambiguous]]
+- Later: 2026-06-19 · Devin · [[Changes/Devin/2026-06-19-gitlab-user-identity-linking|GitLab User Identity Linking]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

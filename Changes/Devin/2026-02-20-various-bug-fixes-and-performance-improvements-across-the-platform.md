@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 77f7376c0fdb3ad3b4667a721bbf9bd0abb9e8ae1f179e83639e345560e9d222
+machine_hash: ca6dbf427fee8eb01009a171be4e5fa081af0021abf868c45339a4a23e388b4d
 product: devin
 product_name: Devin
 record:
@@ -58,6 +58,8 @@ type: change
 # Various bug fixes and performance improvements across the platform
 
 **Devin** · 2026-02-20 · [[Themes/reliability-performance|Reliability and Performance]] · [Official source](https://docs.devin.ai/release-notes/2026) · from [[Releases/Devin/devin-2026-02-20-2026-02-20-4b4b553e|Devin updates — 2026-02-20]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -69,7 +71,7 @@ type: change
 <!-- chronolog:begin region="context" -->
 ## Also in this release
 
-- [[Changes/Devin/2026-02-20-devin-review-for-github-enterprise-server|Devin Review for GitHub Enterprise Server]] · Enterprise and Administration
+- [[Changes/Devin/2026-02-20-devin-review-for-github-enterprise-server|Devin Review for GitHub Enterprise Server]] · Agent Mode
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
@@ -82,7 +84,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

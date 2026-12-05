@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 249a076c84ac4844d897435559fd27d6dc6fbfb70ab10dbac0d526afabaa603d
+machine_hash: 4216c1c1941c61158039cc7f4060a1a758427bea1c1bee82689695f713e767b9
 product: github-copilot-cli
 product_name: GitHub Copilot CLI
 record:
@@ -58,11 +58,12 @@ record:
   title: 8 Apps and Integrations changes in v1.0.87
   type: change
 related_changes:
+- '[[Changes/Devin/2026-09-21-google-workspace-mcps-through-plugins|Google Workspace
+  MCPs Through Plugins]]'
 - '[[Changes/Devin/2026-09-21-personal-mcp-servers-are-private|Personal MCP Servers
   Are Private]]'
 - '[[Changes/Devin/2026-09-21-devin-can-manage-org-and-enterprise-plugins|Devin Can
   Manage Org and Enterprise Plugins]]'
-- '[[Changes/ElevenLabs/2026-09-21-sdk-releases|SDK releases]]'
 source_release: '[[Releases/GitHub Copilot CLI/github-copilot-cli-2026-09-21-v1-0-87-github-393077593-9fe949ec|github-copilot-cli-2026-09-21-v1-0-87-github-393077593-9fe949ec]]'
 source_type: github_releases
 theme: apps-integrations
@@ -74,6 +75,8 @@ type: change
 # 8 Apps and Integrations changes in v1.0.87
 
 **GitHub Copilot CLI** · 2026-09-21 · [[Themes/apps-integrations|Apps and Integrations]] · Digest · [Official source](https://github.com/github/copilot-cli/releases/tag/v1.0.87) · from [[Releases/GitHub Copilot CLI/github-copilot-cli-2026-09-21-v1-0-87-github-393077593-9fe949ec|1.0.87]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -115,14 +118,14 @@ Source: https://github.com/github/copilot-cli/releases/tag/v1.0.87
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Apps and Integrations
 
-- Earlier: 2026-09-21 · ElevenLabs · [[Changes/ElevenLabs/2026-09-21-sdk-releases|SDK releases]]
+- Earlier: 2026-09-21 · Devin · [[Changes/Devin/2026-09-21-devin-can-manage-org-and-enterprise-plugins|Devin Can Manage Org and Enterprise Plugins]]
 - Later: 2026-09-21 · Open WebUI · [[Changes/Open WebUI/2026-09-21-3-apps-and-integrations-changes-in-v0-11-4|3 Apps and Integrations changes in v0.11.4]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

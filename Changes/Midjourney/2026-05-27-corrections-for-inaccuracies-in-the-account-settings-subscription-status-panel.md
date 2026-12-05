@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: pricing
-machine_hash: a4f67575e08692d4891dd14b1207da3020434af310dff382c6b187eb593b14a9
+machine_hash: 77c9484f38548bef93467a1ad1288d8ad8b8c0d7157fa269270a6a65ff4bcf1b
 product: midjourney
 product_name: Midjourney
 record:
@@ -60,6 +60,8 @@ type: change
 # Corrections for inaccuracies in the Account Settings subscription status panel
 
 **Midjourney** · 2026-05-27 · [[Themes/pricing-model|Pricing Model]] · Pricing · [Official source](https://updates.midjourney.com/web-updates-5/) · from [[Releases/Midjourney/midjourney-2026-05-27-https-updates-midjourney-com-web-updates-5-254c7143|Web Updates]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -88,7 +90,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

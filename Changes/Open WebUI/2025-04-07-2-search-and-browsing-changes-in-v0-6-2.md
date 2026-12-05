@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 1ec9fe3db225870b3796bdfdd2c484e0d584502833e76910d048a29e3a2041eb
+machine_hash: b206c2e9e0bec28eb75cb4867dcb43bdd7f538631bc9084a243c2e091b40e2f1
 product: open-webui
 product_name: Open WebUI
 record:
@@ -64,6 +64,8 @@ type: change
 # 2 Search and Browsing changes in v0.6.2
 
 **Open WebUI** · 2025-04-07 · [[Themes/search-browsing|Search and Browsing]] · Digest · [Official source](https://github.com/open-webui/open-webui/releases/tag/v0.6.2) · from [[Releases/Open WebUI/open-webui-2025-04-07-v0-6-2-github-210644838-f92d9462|v0.6.2]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -95,7 +97,7 @@ Source: https://github.com/open-webui/open-webui/releases/tag/v0.6.2
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-05-28 · Descript · [[Changes/Descript/2020-05-28-added-ability-to-batch-delete-ignore-search-results|Added ability to batch delete/ignore search results]]
+- Earliest classified record in the tracked set (unreviewed): 2020-05-28 · Descript · [[Changes/Descript/2020-05-28-added-ability-to-batch-delete-ignore-search-results|Added ability to batch delete/ignore search results]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 679a3b58af2223611176b00781651edd84f744fc946d971b8007a36440159fe2
+machine_hash: 91319a1cba0a8506135e855da6edc6159710a368e4a6111dc2f6c1f366ece6df
 product: ollama
 product_name: Ollama
 record:
@@ -65,6 +65,8 @@ type: change
 # 3 Model Support changes in v0.16.0
 
 **Ollama** · 2026-02-12 · [[Themes/model-support|Model Support]] · Digest · [Official source](https://github.com/ollama/ollama/releases/tag/v0.16.0) · from [[Releases/Ollama/ollama-2026-02-12-v0-16-0-github-285497225-a3a46619|v0.16.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -96,7 +98,7 @@ Source: https://github.com/ollama/ollama/releases/tag/v0.16.0
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

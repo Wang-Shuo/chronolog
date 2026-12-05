@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 030e6535187da8a6f7ade81ccc4f437b8fe520b72ab268f41e2dee83716d4c0b
+machine_hash: d582367498343e0b9626e6f685159ca7e52ed4d3d91d36aedb9d96d145fdf8a0
 product: raycast
 product_name: Raycast
 record:
@@ -71,6 +71,8 @@ type: change
 # With this release, we’re bringing you better support for international keyboards…
 
 **Raycast** · 2026-05-08 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://www.raycast.com/changelog/windows/0-56) · from [[Releases/Raycast/raycast-2026-05-08-windows-0-56-c24b4d33|Raycast windows 0.56]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -106,7 +108,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

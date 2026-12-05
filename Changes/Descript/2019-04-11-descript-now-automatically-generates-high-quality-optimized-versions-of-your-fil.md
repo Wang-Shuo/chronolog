@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 7b73149b84278d9cbe1c984aa03132d06e8080933a85cc6a24f2c4a662533142
+machine_hash: 59fa71a664a9a4ee7b4f0676953d020bd679905be7a7aa26ff2163b0fd6c453b
 product: descript
 product_name: Descript
 record:
@@ -61,6 +61,8 @@ type: change
 # File Optimization
 
 **Descript** · 2019-04-11 · [[Themes/collaboration|Collaboration]] · [Official source](https://feedback.descript.com/changelog/file-optimization) · from [[Releases/Descript/descript-2019-04-11-5d2800194b47e772dfbbdff5-988acebc|File Optimization]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -83,7 +85,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
+- Earliest classified record in the tracked set (unreviewed): 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

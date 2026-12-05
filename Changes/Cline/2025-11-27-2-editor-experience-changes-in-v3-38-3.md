@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: a96ffdca5ff87e95d62a92929f42ea75f9597ec1054671ca5b1b2b405f1f7217
+machine_hash: 40b2c889cedaf6eb0c7788d523eb8d8069b3895b488f18f1d6ab83aa4df8db2f
 product: cline
 product_name: Cline
 record:
@@ -59,6 +59,8 @@ type: change
 # 2 Editor Experience changes in v3.38.3
 
 **Cline** · 2025-11-27 · [[Themes/editor-experience|Editor Experience]] · Digest · [Official source](https://github.com/cline/cline/releases/tag/v3.38.3) · from [[Releases/Cline/cline-2025-11-27-v3-38-3-github-265611552-4d743450|v3.38.3]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -76,7 +78,6 @@ Source: https://github.com/cline/cline/releases/tag/v3.38.3
 
 - [[Changes/Cline/2025-11-27-feat-hooks-implement-taskcomplete-hook-by-candieduniverse-in-https-github-com-cl|feat(hooks): Implement TaskComplete hook]] · Apps and Integrations
 - [[Changes/Cline/2025-11-27-12-model-support-changes-in-v3-38-3|12 Model Support changes in v3.38.3]] · Model Support
-- [[Changes/Cline/2025-11-27-creates-and-refactor-enterprise-docs-by-juanpflores-in-https-github-com-cline-cl|Creates and Refactor Enterprise Docs]] · Enterprise and Administration
 - [[Changes/Cline/2025-11-27-feat-update-cerebras-models-and-speed-by-sebastiand-cerebras-in-https-github-com|feat: update Cerebras models and speed]] · Reliability and Performance
 - [[Changes/Cline/2025-11-27-docs-document-proxy-settings-by-dominiccooney-in-https-github-com-cline-cline-pu|docs: Document proxy settings]] · Files and Data
 - [[Changes/Cline/2025-11-27-maint-npm-audit-fix-for-glob-package-vulnerability-by-canvrno-in-https-github-co|maint: npm audit fix for glob package vulnerability]] · Safety and Privacy
@@ -94,7 +95,7 @@ Source: https://github.com/cline/cline/releases/tag/v3.38.3
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

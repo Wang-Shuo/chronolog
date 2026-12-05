@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 0b3da54398425c509aecc3b8c660dac28144d1158db288e9b12057162e2e7ae0
+machine_hash: 08245835fcdaa3780dbec2b48eafd6b0e414c5e70c4bd437ec99fe2571dc60a1
 product: raycast
 product_name: Raycast
 record:
@@ -57,6 +57,8 @@ type: change
 # AI : Added ability to delete chat from within the chat via title menu
 
 **Raycast** · 2025-07-21 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://www.raycast.com/changelog/ios/1-0-9) · from [[Releases/Raycast/raycast-2025-07-21-ios-1-0-9-e973a197|Raycast ios 1.0.9]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -81,7 +83,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

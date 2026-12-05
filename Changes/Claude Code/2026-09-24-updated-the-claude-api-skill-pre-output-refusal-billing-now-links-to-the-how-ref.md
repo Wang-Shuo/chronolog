@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: policy
-machine_hash: 8eecbc0cabd8fe8363b7c52340f74a3df3e628e6a050162a0a3688c5a1221d02
+machine_hash: 29dd18578f89da6f2bd0b66f958812ce77e12ff06d17352caf0b656540bf73b2
 product: claude-code
 product_name: Claude Code
 record:
@@ -61,6 +61,8 @@ type: change
 # Updated the `claude-api` skill
 
 **Claude Code** · 2026-09-24 · [[Themes/pricing-model|Pricing Model]] · Policy · [Official source](https://github.com/anthropics/claude-code/releases/tag/v2.1.282) · from [[Releases/Claude Code/claude-code-2026-09-24-v2-1-282-github-395840120-957e42c4|v2.1.282]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -92,7 +94,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

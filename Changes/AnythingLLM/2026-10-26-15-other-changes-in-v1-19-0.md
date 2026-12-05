@@ -7,7 +7,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: fc4ab0fed311fcba7f77851a226320ad19fa98e62955c052f93223a58cdc0793
+machine_hash: 175930b9cac6a787c542e5c0e133383022c20a2415b8586d90ba951352483774
 product: anythingllm
 product_name: AnythingLLM
 record:
@@ -123,12 +123,12 @@ Source: https://github.com/Mintplex-Labs/anything-llm/releases/tag/v1.19.0
 <!-- chronolog:begin region="context" -->
 ## Also in this release
 
-- [[Changes/AnythingLLM/2026-10-26-2-context-window-changes-in-v1-19-0|2 Context Window changes in v1.19.0]] · Context Window
 - [[Changes/AnythingLLM/2026-10-26-6-model-support-changes-in-v1-19-0|6 Model Support changes in v1.19.0]] · Model Support
 - [[Changes/AnythingLLM/2026-10-26-chore-drop-api-key-fragments-from-web-search-error-messages-by-u00dxk2-in-https|chore: drop API key fragments from web search error messages]] · Search and Browsing
 - [[Changes/AnythingLLM/2026-10-26-apply-workspace-model-changes-to-agent-sessions-mid-thread-by-shatfield4-in-http|Apply workspace model changes to agent sessions mid-thread]] · Agent Mode
 - [[Changes/AnythingLLM/2026-10-26-support-mov-files-for-transcription-by-shatfield4-in-https-github-com-mintplex-l|Support .mov files for transcription]] · Voice and Audio
 - [[Changes/AnythingLLM/2026-10-26-2-files-and-data-changes-in-v1-19-0|2 Files and Data changes in v1.19.0]] · Files and Data
+- [[Changes/AnythingLLM/2026-10-26-2-context-window-changes-in-v1-19-0|2 other changes in v1.19.0]] · Other changes
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->

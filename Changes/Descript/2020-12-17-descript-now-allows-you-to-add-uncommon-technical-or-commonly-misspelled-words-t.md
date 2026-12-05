@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 5402afa17dd544340da55ab90f242891be7f09199b02418d8d05480d84521b9e
+machine_hash: ce05c0bc9344023ca03c82a84d32118beee9a24daf3105b0437eb820a9e56217
 product: descript
 product_name: Descript
 record:
@@ -68,6 +68,8 @@ type: change
 # Transcription Glossary
 
 **Descript** · 2020-12-17 · [[Themes/voice|Voice and Audio]] · [Official source](https://feedback.descript.com/changelog/transcription-glossary) · from [[Releases/Descript/descript-2020-12-17-5fdb7b3ef466355b08f6bc83-9169b896|Transcription Glossary]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -94,7 +96,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

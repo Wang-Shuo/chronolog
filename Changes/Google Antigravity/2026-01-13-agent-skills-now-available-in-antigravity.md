@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: change
-machine_hash: 75ac9c803590ca8d211c47c00bf5a9ca950e8e088311445c7b5a43df6a932c4e
+machine_hash: b4495d34a1195f42670dc12f37f1d87c3123893d2a0c6f77dc0c869408e5b08b
 product: google-antigravity
 product_name: Google Antigravity
 record:
@@ -59,6 +59,8 @@ type: change
 # Agent Skills now available in Antigravity
 
 **Google Antigravity** · 2026-01-13 · [[Themes/agent-mode|Agent Mode]] · [Official source](https://antigravity.google/releases?tab=ide&version=1.14.2) · from [[Releases/Google Antigravity/google-antigravity-2026-01-13-rel-ide-1-14-2-558261ad|IDE v1.14.2 — Agent Skills]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,7 +88,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

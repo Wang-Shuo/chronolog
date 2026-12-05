@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: fa95e269b4f091ea4b7ae369b0c45163055ffa421a61dfa516f3d89209660e64
+machine_hash: 32d890beb29ecefae7d4dc8afd01c4d51cd4496ac1e51053937bd678d13df8ae
 product: cline
 product_name: Cline
 record:
@@ -63,6 +63,8 @@ type: change
 # Add support for Anthropic Claude Sonnet 4 and Claude Opus 4 in both Anthropic…
 
 **Cline** · 2025-05-22 · [[Themes/model-support|Model Support]] · [Official source](https://github.com/cline/cline/releases/tag/v3.17.0) · from [[Releases/Cline/cline-2025-05-22-v3-17-0-github-220457349-75a64834|v3.17.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -89,7 +91,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 2d97a130d5d942707ce55b01e1d3acfb97eb0737925d8f50003331d69489cc12
+machine_hash: ae2025d817b3bbcd3c26408a74f8986ef1468c2905300966333e4da669b39f91
 product: cline
 product_name: Cline
 record:
@@ -42,10 +42,10 @@ record:
   title: Use the editor's foreground color for diff block text, so diffs stay legible…
   type: change
 related_changes:
+- '[[Changes/Cline/2026-08-11-remove-the-stale-double-check-completion-feature-tip|Remove
+  the stale "Double-Check Completion" feature tip]]'
 - '[[Changes/Microsoft 365 Copilot/2026-08-11-parallel-content-and-identity-crawl-improves-content-freshness-web-microsoft-365|Parallel
   content and identity crawl improves content freshness…]]'
-- '[[Changes/Microsoft 365 Copilot/2026-08-11-sharepoint-authoritative-sites-windows-web-microsoft-365-sharepoint|SharePoint:
-  Authoritative Sites Windows, Web (Microsoft 365 SharePoint)]]'
 - '[[Changes/AnythingLLM/2026-08-13-this-flow-also-allows-image-attachments-for-edits-followups-or-combination-promp|This
   flow also allows image attachments for edits, followups, or combination prompts…]]'
 source_release: '[[Releases/Cline/cline-2026-08-13-v4-1-9-github-369742457-b48c0c59|cline-2026-08-13-v4-1-9-github-369742457-b48c0c59]]'
@@ -59,6 +59,8 @@ type: change
 # Use the editor's foreground color for diff block text, so diffs stay legible…
 
 **Cline** · 2026-08-13 · [[Themes/editor-experience|Editor Experience]] · [Official source](https://github.com/cline/cline/releases/tag/v4.1.9) · from [[Releases/Cline/cline-2026-08-13-v4-1-9-github-369742457-b48c0c59|v4.1.9]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -85,7 +87,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

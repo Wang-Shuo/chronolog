@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: f3bc55969a75e7c692c66af864d447551fd00c910873ca27f41d8fe2e5c3914a
+machine_hash: fbfe1017954b4fe9065dd4adb7d1f9a48a538762cb8992407b2ee30e1d23a2ab
 product: elevenlabs
 product_name: ElevenLabs
 record:
@@ -64,6 +64,8 @@ type: change
 # Backward Compatible Changes
 
 **ElevenLabs** · 2025-09-08 · [[Themes/collaboration|Collaboration]] · Launch · [Official source](https://elevenlabs.io/docs/changelog/2025/9/8) · from [[Releases/ElevenLabs/elevenlabs-2025-09-08-2025-09-08-1e56b219|ElevenLabs updates — 2025-09-08]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -85,7 +87,6 @@ type: change
 - [[Changes/ElevenLabs/2025-09-08-text-to-speech|Text to Speech]] · Voice and Audio
 - [[Changes/ElevenLabs/2025-09-08-new-endpoints|New Endpoints]] · Voice and Audio
 - [[Changes/ElevenLabs/2025-09-08-agents-platform|Agents Platform]] · Agent Mode
-- [[Changes/ElevenLabs/2025-09-08-sdk-releases|SDK Releases]] · Apps and Integrations
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
@@ -98,7 +99,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
+- Earliest classified record in the tracked set (unreviewed): 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

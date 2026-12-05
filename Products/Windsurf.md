@@ -15,7 +15,7 @@ created: '2025-04-02'
 date: '2026-10-30'
 description: AI coding editor now continued as Devin Desktop, tracked through the
   official stable desktop changelog, including its Windsurf history.
-machine_hash: 93e2569d10a70a8508f175bb25cf4f35c1c73bcbacfc23d3b69c9f027833e110
+machine_hash: 88e0bfd4323dd70bb1c23b793193c37d7139588250fe946b0f073c452ec8c17c
 modified: '2026-10-30'
 product: windsurf
 product_name: Windsurf
@@ -26,20 +26,21 @@ title: Windsurf
 top_themes:
 - model-support
 - reliability-performance
-- mobile-desktop
-- editor-experience
 - apps-integrations
+- editor-experience
 - developer-workflow
 - interface-experience
+- mobile-desktop
 - agent-mode
-- collaboration
 - pricing-model
+- enterprise-admin
 - account-access
 - context-window
 - memory
-- enterprise-admin
+- collaboration
 - safety-privacy
 - voice
+- automation-scheduling
 verbosity_baseline: 2.58
 ---
 
@@ -81,12 +82,12 @@ No reviewed eras assigned yet. The release archive below is chronological.
 ## Themes
 <!-- chronolog:begin region="themes" -->
 - [[Themes/model-support|Model Support]] · 43 cards · ████████████
-- [[Themes/reliability-performance|Reliability and Performance]] · 28 cards · ████████
-- [[Themes/mobile-desktop|Mobile and Desktop]] · 24 cards · ███████
-- [[Themes/apps-integrations|Apps and Integrations]] · 19 cards · █████
+- [[Themes/reliability-performance|Reliability and Performance]] · 30 cards · ████████
+- [[Themes/apps-integrations|Apps and Integrations]] · 21 cards · ██████
 - [[Themes/editor-experience|Editor Experience]] · 19 cards · █████
-- [[Themes/developer-workflow|Developer Workflow]] · 17 cards · █████
-- [[Themes/interface-experience|Interface Experience]] · 13 cards · ████
+- [[Themes/developer-workflow|Developer Workflow]] · 18 cards · █████
+- [[Themes/interface-experience|Interface Experience]] · 14 cards · ████
+- [[Themes/mobile-desktop|Mobile and Desktop]] · 13 cards · ████
 - [[Themes/agent-mode|Agent Mode]] · 12 cards · ███
 - Other changes · 18 cards
 <!-- chronolog:end -->
@@ -270,36 +271,36 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2026-10-23 · Editor Experience: [[Changes/Windsurf/2026-10-23-in-ide-mode-a-chat-tab-whose-agent-could-not-start-a-session-says-why-and-offers|In IDE mode, a chat tab whose agent could not start a session says why and offers…]]
 - 2026-10-23 · Developer Workflow: [[Changes/Windsurf/2026-10-23-4-developer-workflow-changes-in-v3-11-212|4 Developer Workflow changes in v3.11.212]]
 - 2026-10-23 · Mobile and Desktop: [[Changes/Windsurf/2026-10-23-on-windows-wsl-distros-can-be-used-as-remote-agent-hosts-alongside-ssh-hosts-and|On Windows, WSL distros can be used as remote agent hosts alongside SSH hosts…]]
-- 2026-10-12 · Mobile and Desktop: [[Changes/Windsurf/2026-10-12-devin-desktop|Devin Desktop]]
+- 2026-10-12 · Enterprise and Administration: [[Changes/Windsurf/2026-10-12-devin-desktop|Devin Desktop]]
 - 2026-09-29 · Account and Access: [[Changes/Windsurf/2026-09-29-sign-in-with-chatgpt-cf599d|Sign in with ChatGPT]]
 - 2026-09-29 · Account and Access: [[Changes/Windsurf/2026-09-29-sign-in-with-chatgpt|Sign in with ChatGPT]]
-- 2026-09-29 · Mobile and Desktop: [[Changes/Windsurf/2026-09-29-devin-desktop|Devin Desktop]]
-- 2026-09-24 · Mobile and Desktop: [[Changes/Windsurf/2026-09-24-devin-desktop|Devin Desktop]]
+- 2026-09-29 · Memory and Personalization: [[Changes/Windsurf/2026-09-29-devin-desktop|Devin Desktop]]
+- 2026-09-24 · Apps and Integrations: [[Changes/Windsurf/2026-09-24-devin-desktop|Devin Desktop]]
 - 2026-09-16 · Mobile and Desktop: [[Changes/Windsurf/2026-09-16-devin-desktop|Devin Desktop]]
 - 2026-09-15 · Mobile and Desktop: [[Changes/Windsurf/2026-09-15-devin-desktop|Devin Desktop]]
-- 2026-09-10 · Mobile and Desktop: [[Changes/Windsurf/2026-09-10-devin-desktop|Devin Desktop]]
+- 2026-09-10 · Memory and Personalization: [[Changes/Windsurf/2026-09-10-devin-desktop|Devin Desktop]]
 - 2026-09-10 · Mobile and Desktop: [[Changes/Windsurf/2026-09-10-introducing-fusion-in-devin-desktop-and-devin-cli-https-exafunction-github-io-pu|!Introducing Fusion in Devin Desktop and Devin…]]
 - 2026-09-10 · Safety and Privacy: [[Changes/Windsurf/2026-09-10-devin-cloud|Devin Cloud]]
-- 2026-09-08 · Mobile and Desktop: [[Changes/Windsurf/2026-09-08-devin-desktop|Devin Desktop]]
-- 2026-08-21 · Mobile and Desktop: [[Changes/Windsurf/2026-08-21-devin-desktop|Devin Desktop]]
+- 2026-09-08 · Interface Experience: [[Changes/Windsurf/2026-09-08-devin-desktop|Devin Desktop]]
+- 2026-08-21 · Enterprise and Administration: [[Changes/Windsurf/2026-08-21-devin-desktop|Devin Desktop]]
 - 2026-08-21 · Interface Experience: [[Changes/Windsurf/2026-08-21-devin-cloud|Devin Cloud]]
 - 2026-08-13 · Collaboration: [[Changes/Windsurf/2026-08-13-devin-local|Devin Local]]
-- 2026-08-13 · Mobile and Desktop: [[Changes/Windsurf/2026-08-13-devin-desktop|Devin Desktop]]
-- 2026-08-10 · Mobile and Desktop: [[Changes/Windsurf/2026-08-10-devin-desktop|Devin Desktop]]
+- 2026-08-13 · Automation and Scheduling: [[Changes/Windsurf/2026-08-13-devin-desktop|Devin Desktop]]
+- 2026-08-10 · Developer Workflow: [[Changes/Windsurf/2026-08-10-devin-desktop|Devin Desktop]]
 - 2026-08-10 · Interface Experience: [[Changes/Windsurf/2026-08-10-devin-local|Devin Local]]
 - 2026-08-10 · Pricing Model: [[Changes/Windsurf/2026-08-10-devin-cloud|Devin Cloud]]
 - 2026-08-01 · Editor Experience: [[Changes/Windsurf/2026-08-01-the-edit-write-apply-patch-and-notebook-edit-tools-in-devin-local-now-refuse-to|The edit, write, apply_patch, and notebook_edit tools in Devin Local now…]]
 - 2026-08-01 · Account and Access: [[Changes/Windsurf/2026-08-01-devin-desktop-for-windows-loads-root-and-intermediate-certificates-from-the-wind|Devin Desktop for Windows loads root and intermediate certificates from the Windows…]]
-- 2026-07-29 · Mobile and Desktop: [[Changes/Windsurf/2026-07-29-devin-desktop-9e1a9d|Devin Desktop]]
+- 2026-07-29 · Safety and Privacy: [[Changes/Windsurf/2026-07-29-devin-desktop-9e1a9d|Devin Desktop]]
 - 2026-07-29 · Memory and Personalization: [[Changes/Windsurf/2026-07-29-devin-local-8ab9ef|Devin Local]]
 - 2026-07-29 · Memory and Personalization: [[Changes/Windsurf/2026-07-29-devin-local|Devin Local]]
-- 2026-07-29 · Mobile and Desktop: [[Changes/Windsurf/2026-07-29-devin-desktop|Devin Desktop]]
+- 2026-07-29 · Apps and Integrations: [[Changes/Windsurf/2026-07-29-devin-desktop|Devin Desktop]]
 - 2026-07-29 · Reliability and Performance: [[Changes/Windsurf/2026-07-29-devin-cloud|Devin Cloud]]
 - 2026-07-17 · Reliability and Performance: [[Changes/Windsurf/2026-07-17-devin-cloud|Devin Cloud]]
 - 2026-07-17 · Interface Experience: [[Changes/Windsurf/2026-07-17-devin-local|Devin Local]]
 - 2026-07-17 · Mobile and Desktop: [[Changes/Windsurf/2026-07-17-devin-desktop|Devin Desktop]]
 - 2026-07-04 · Editor Experience: [[Changes/Windsurf/2026-07-04-devin-local|Devin Local]]
-- 2026-07-04 · Mobile and Desktop: [[Changes/Windsurf/2026-07-04-devin-desktop|Devin Desktop]]
+- 2026-07-04 · Agent Mode: [[Changes/Windsurf/2026-07-04-devin-desktop|Devin Desktop]]
 - 2026-06-23 · Mobile and Desktop: [[Changes/Windsurf/2026-06-23-devin-desktop|Devin Desktop]]
 - 2026-06-23 · Developer Workflow: [[Changes/Windsurf/2026-06-23-cli-and-devin-local|CLI and Devin Local]]
 - 2026-06-18 · Apps and Integrations: [[Changes/Windsurf/2026-06-18-made-mcp-registry-parsing-more-tolerant-of-old-and-inconsistent-schemas|Made MCP registry parsing more tolerant of old and inconsistent schemas]]
@@ -324,10 +325,10 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2026-05-06 · Pricing Model: [[Changes/Windsurf/2026-05-06-devin-review-quick-review|Devin Review & Quick Review]]
 - 2026-05-06 · Mobile and Desktop: [[Changes/Windsurf/2026-05-06-windows-updates|Windows updates]]
 - 2026-05-06 · Agent Mode: [[Changes/Windsurf/2026-05-06-agent-command-center|Agent Command Center]]
-- 2026-05-06 · Agent Mode: [[Changes/Windsurf/2026-05-06-improved-reliability-of-devin-local-agent|Improved reliability of Devin Local agent]]
+- 2026-05-06 · Reliability and Performance: [[Changes/Windsurf/2026-05-06-improved-reliability-of-devin-local-agent|Improved reliability of Devin Local agent]]
 - 2026-04-29 · Developer Workflow: [[Changes/Windsurf/2026-04-29-devin-for-terminal|Devin for Terminal]]
 - 2026-04-29 · Agent Mode: [[Changes/Windsurf/2026-04-29-devin-agent-in-windsurf|Devin Agent in Windsurf]]
-- 2026-04-21 · Other changes: [[Changes/Windsurf/2026-04-21-improved-reliability-of-devin-cloud-connections-in-windsurf|Improved reliability of Devin Cloud connections in Windsurf]]
+- 2026-04-21 · Reliability and Performance: [[Changes/Windsurf/2026-04-21-improved-reliability-of-devin-cloud-connections-in-windsurf|Improved reliability of Devin Cloud connections in Windsurf]]
 - 2026-04-17 · Reliability and Performance: [[Changes/Windsurf/2026-04-17-various-bug-fixes-and-performance-improvements|Various bug fixes and performance improvements]]
 - 2026-04-16 · Reliability and Performance: [[Changes/Windsurf/2026-04-16-various-bug-fixes-and-performance-improvements-for-improving-windsurf-2-0-auth-e|Various bug fixes and performance improvements for improving Windsurf 2.0 auth experience]]
 - 2026-04-15 · Agent Mode: [[Changes/Windsurf/2026-04-15-agent-command-center|Agent Command Center]]
@@ -346,7 +347,7 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2026-02-25 · Model Support: [[Changes/Windsurf/2026-02-25-new-model-picker|New Model Picker]]
 - 2026-02-25 · Apps and Integrations: [[Changes/Windsurf/2026-02-25-mcp-improvements|MCP Improvements]]
 - 2026-02-12 · Interface Experience: [[Changes/Windsurf/2026-02-12-improved-rtl-language-rendering-in-todo-lists|Improved RTL language rendering in todo lists]]
-- 2026-02-12 · Collaboration: [[Changes/Windsurf/2026-02-12-enterprise-team-improvements|Enterprise & Team Improvements]]
+- 2026-02-12 · Account and Access: [[Changes/Windsurf/2026-02-12-enterprise-team-improvements|Enterprise & Team Improvements]]
 - 2026-02-12 · Reliability and Performance: [[Changes/Windsurf/2026-02-12-addressed-multiple-memory-leaks|Addressed multiple memory leaks]]
 - 2026-02-05 · Model Support: [[Changes/Windsurf/2026-02-05-claude-opus-4-6-fast-mode|Claude Opus 4.6 (fast mode)]]
 - 2026-02-05 · Model Support: [[Changes/Windsurf/2026-02-05-new-models|New Models]]
@@ -354,10 +355,10 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2026-02-05 · Model Support: [[Changes/Windsurf/2026-02-05-claude-opus-4-6|Claude Opus 4.6]]
 - 2026-02-05 · Reliability and Performance: [[Changes/Windsurf/2026-02-05-various-bug-fixes-and-performance-improvements|Various bug fixes and performance improvements]]
 - 2026-01-30 · Reliability and Performance: [[Changes/Windsurf/2026-01-30-various-bug-fixes-and-performance-improvements|Various bug fixes and performance improvements]]
-- 2026-01-30 · Collaboration: [[Changes/Windsurf/2026-01-30-admins-can-now-set-a-default-model-that-applies-to-all-team-members-when-they-fi|Admins can now set a default model that applies to all team members when they first…]]
+- 2026-01-30 · Enterprise and Administration: [[Changes/Windsurf/2026-01-30-admins-can-now-set-a-default-model-that-applies-to-all-team-members-when-they-fi|Admins can now set a default model that applies to all team members when they first…]]
 - 2026-01-30 · Model Support: [[Changes/Windsurf/2026-01-30-wave-14-arena-mode|Wave 14: Arena Mode]]
 - 2026-01-30 · Other changes: [[Changes/Windsurf/2026-01-30-improve-ui-styling-for-announcement-popups-and-notifications|Improve UI styling for announcement popups and notifications]]
-- 2026-01-30 · Model Support: [[Changes/Windsurf/2026-01-30-arena-mode|Arena Mode]]
+- 2026-01-30 · Memory and Personalization: [[Changes/Windsurf/2026-01-30-arena-mode|Arena Mode]]
 - 2026-01-30 · Interface Experience: [[Changes/Windsurf/2026-01-30-close-model-picker-when-selecting-a-battle-group|Close model picker when selecting a battle group]]
 - 2026-01-23 · Developer Workflow: [[Changes/Windsurf/2026-01-23-added-post-setup-worktree-https-docs-windsurf-com-windsurf-cascade-worktrees-set|Added…]]
 - 2026-01-23 · Reliability and Performance: [[Changes/Windsurf/2026-01-23-improved-overall-stability-and-reliability|Improved overall stability and reliability]]
@@ -467,10 +468,10 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2025-05-07 · Apps and Integrations: [[Changes/Windsurf/2025-05-07-cascade-plugins|Cascade Plugins]]
 - 2025-05-06 · Collaboration: [[Changes/Windsurf/2025-05-06-teams-conversation-sharing|Teams: Conversation Sharing]]
 - 2025-05-06 · Collaboration: [[Changes/Windsurf/2025-05-06-teams-features|Teams Features]]
-- 2025-05-06 · Collaboration: [[Changes/Windsurf/2025-05-06-teams-windsurf-reviews|Teams: Windsurf Reviews]]
-- 2025-05-06 · Collaboration: [[Changes/Windsurf/2025-05-06-teams-analytics|Teams Analytics]]
-- 2025-05-06 · Collaboration: [[Changes/Windsurf/2025-05-06-teams-deploys|Teams Deploys]]
-- 2025-05-06 · Collaboration: [[Changes/Windsurf/2025-05-06-teams-knowledge|Teams: Knowledge]]
+- 2025-05-06 · Apps and Integrations: [[Changes/Windsurf/2025-05-06-teams-windsurf-reviews|Teams: Windsurf Reviews]]
+- 2025-05-06 · Model Support: [[Changes/Windsurf/2025-05-06-teams-analytics|Teams Analytics]]
+- 2025-05-06 · Enterprise and Administration: [[Changes/Windsurf/2025-05-06-teams-deploys|Teams Deploys]]
+- 2025-05-06 · Enterprise and Administration: [[Changes/Windsurf/2025-05-06-teams-knowledge|Teams: Knowledge]]
 - 2025-04-29 · Mobile and Desktop: [[Changes/Windsurf/2025-04-29-reduced-errors-for-edit-tool-calls-for-windows|Reduced errors for edit tool calls for Windows]]
 - 2025-04-27 · Model Support: [[Changes/Windsurf/2025-04-27-misc|Misc]]
 - 2025-04-27 · Reliability and Performance: [[Changes/Windsurf/2025-04-27-performance-improvements|Performance Improvements]]
@@ -486,7 +487,7 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2025-04-07 · Other changes: [[Changes/Windsurf/2025-04-07-4-other-changes-in-v1-6-3|4 other changes in v1.6.3]]
 - 2025-04-07 · Apps and Integrations: [[Changes/Windsurf/2025-04-07-increased-stability-around-mcp-sse-connections|Increased stability around MCP SSE connections]]
 - 2025-04-07 · Editor Experience: [[Changes/Windsurf/2025-04-07-ability-to-edit-subdomain-on-website-deploy|Ability to edit subdomain on website deploy]]
-- 2025-04-02 · Apps and Integrations: [[Changes/Windsurf/2025-04-02-misc|Misc]]
+- 2025-04-02 · Other changes: [[Changes/Windsurf/2025-04-02-misc|Misc]]
 - 2025-04-02 · Editor Experience: [[Changes/Windsurf/2025-04-02-improvements-to-windsurf-tab|Improvements to Windsurf Tab]]
 - 2025-04-02 · Developer Workflow: [[Changes/Windsurf/2025-04-02-commit-message-generation-beta|Commit Message Generation (Beta)]]
 - 2025-04-02 · Memory and Personalization: [[Changes/Windsurf/2025-04-02-improvements-to-memories|Improvements to Memories]]

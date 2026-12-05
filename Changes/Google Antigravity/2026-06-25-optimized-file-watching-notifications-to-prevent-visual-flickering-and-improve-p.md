@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: fbd967f437e26c8dd7f587b0ec76fd5f15656813c6729c63e246ae9acb1d3209
+machine_hash: 4f4b0d406c3e71348594dcc4bba535f7bec6a747b8c8b493d74a72bcdb2fee52
 product: google-antigravity
 product_name: Google Antigravity
 record:
@@ -61,6 +61,8 @@ type: change
 # Optimized file watching notifications to prevent visual flickering and improve…
 
 **Google Antigravity** · 2026-06-25 · [[Themes/reliability-performance|Reliability and Performance]] · [Official source](https://antigravity.google/releases?tab=hub&version=2.2.1) · from [[Releases/Google Antigravity/google-antigravity-2026-06-25-rel-hub-2-2-1-521749ad|HUB v2.2.1 — Antigravity Guide, audio support, search improvements, and performance fixes]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -95,7 +97,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

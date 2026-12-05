@@ -1,0 +1,60 @@
+{
+  "recorded_at": "2026-11-11T01:17:14.809703+00:00",
+  "scope": "Preflight and live download checkpoint; not model inference or quality acceptance",
+  "download_complete": false,
+  "inference_started": false,
+  "public_model": "mlx-community/Ministral-3-14B-Reasoning-2512-4bit",
+  "revision": "5f29dd2a57643b321229b4471029b678d4eab00f",
+  "existing_download_exec_session": 8264,
+  "gated_followup_exec_session": 98847,
+  "download_not_restarted": true,
+  "all131072_native_token_ids_verified": true,
+  "full_old_inputs_roundtrip_without_truncation": true,
+  "parser_rejects_unfinished_or_extra_output": true,
+  "resources": {
+    "max_gpu_peak_gib": 10,
+    "minimum_free_disk_gib": 5,
+    "max_output_tokens": 3072,
+    "per_record_seconds": 300
+  },
+  "next_steps": [
+    "Trust only final successful parent download receipt, then rehash all files",
+    "Freeze the method and run the same six resource samples",
+    "Only after EOS, completion and production replay gates: original133",
+    "Only after more than96/133 and valid replay: old90",
+    "Do not select independent180 or install a candidate automatically"
+  ],
+  "latest_best_development": {
+    "correct": 74,
+    "total": 90
+  },
+  "latest_best_grouped_development": {
+    "correct": 96,
+    "total": 133
+  },
+  "original_frozen_result_unchanged": {
+    "correct": 28,
+    "total": 90
+  },
+  "product_integrity": {
+    "complete": true,
+    "archive_identical_to_r11_build": true,
+    "vault_snapshot_sha256": "cbfbc1502462a1b340433c276d217a62e498155af1a68da5506c697413e88fd2",
+    "vault_file_count": 32737,
+    "only_post_r11_code_changes": [
+      "_scripts/score_semantic_classification.py",
+      "_scripts/semantic_candidates.py",
+      "tests/test_semantic_model.py"
+    ],
+    "all_post_r11_changes_match_762_tested_snapshot": true,
+    "new_production_code_changes": false,
+    "candidate_installed": false,
+    "why_tests_and_build_not_repeated": "Only development runners, evidence and acceptance notes changed; archive and previously tested production code remain unchanged."
+  },
+  "old_labels_changed": false,
+  "new_independent_samples_selected": false,
+  "candidate_installed": false,
+  "archive_content_uploaded": false,
+  "all_existing_models_and_failures_preserved": true,
+  "preflight_versions": "v1/v2/v3 tokenizer checks preceded any inference. Saved matching source snapshots preserve the earlier versions; v3 is the final runner. Prompt token hashes are identical across versions."
+}

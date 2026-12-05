@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 677165201a4adc3b8b9f0c6030670399a08b92ac5618ef28ae4ead2c0c7ec31d
+machine_hash: 3868e551c4e822987f2f01ab08f95e59081ab596f28e277c1e9fa0a409be529d
 product: cline
 product_name: Cline
 record:
@@ -72,6 +72,8 @@ type: change
 # Optimized Cline to work with the Claude 4 family of models, resulting in improved…
 
 **Cline** · 2025-06-26 · [[Themes/reliability-performance|Reliability and Performance]] · [Official source](https://github.com/cline/cline/releases/tag/v3.18.0) · from [[Releases/Cline/cline-2025-06-26-v3-18-0-github-227867988-139993ff|v3.18.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -97,7 +99,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

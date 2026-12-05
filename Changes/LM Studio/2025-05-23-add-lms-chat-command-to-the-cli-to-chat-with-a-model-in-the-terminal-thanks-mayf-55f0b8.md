@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 623af3c6ceb3fcc2f6e44c9176291bf052ad7e48d2c2b078b9ee5918a06bf0f0
+machine_hash: 92e30cb3cc9126edb23656faf26f2228e1dd1043a8ed2e0f90d3ac286ad37865
 product: lm-studio
 product_name: LM Studio
 record:
@@ -54,8 +54,7 @@ record:
   title: Add `lms chat` command to the CLI to chat with a model in the terminal…
   type: change
 related_changes:
-- '[[Changes/Cline/2025-05-10-add-ability-to-generate-commit-message-via-cline-thanks-zapp88|Add
-  ability to generate commit message via cline (Thanks zapp88!)]]'
+- '[[Changes/Notion/2025-05-13-top-teams-love-notion-ai|Top teams love Notion AI]]'
 - "[[Changes/Open WebUI/2025-05-19-preview-button-for-code-artifacts-instantly-jump-from-an-html-code-block-to-its|\U0001F4DD
   Preview Button for Code Artifacts]]"
 - '[[Changes/LM Studio/2025-05-23-add-lms-chat-command-to-the-cli-to-chat-with-a-model-in-the-terminal-thanks-mayf|Add
@@ -71,6 +70,8 @@ type: change
 # Add `lms chat` command to the CLI to chat with a model in the terminal…
 
 **LM Studio** · 2025-05-23 · [[Themes/developer-workflow|Developer Workflow]] · [Official source](https://lmstudio.ai/changelog/lmstudio/lmstudio-v0.3.16) · from [[Releases/LM Studio/lm-studio-2025-05-23-0-3-16-b3b21f0f|LM Studio 0.3.16]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -82,7 +83,7 @@ type: change
 <!-- chronolog:begin region="context" -->
 ## Also in this release
 
-- [[Changes/LM Studio/2025-05-23-add-offload-kv-cache-to-gpu-memory-option-to-model-load-options-and-gpu-settings|Add "Offload KV Cache to GPU Memory" option to model load options and GPU settings]] · Memory and Personalization
+- [[Changes/LM Studio/2025-05-23-add-offload-kv-cache-to-gpu-memory-option-to-model-load-options-and-gpu-settings|Add "Offload KV Cache to GPU Memory" option to model load options and GPU settings]] · Reliability and Performance
 - [[Changes/LM Studio/2025-05-23-add-lms-chat-command-to-the-cli-to-chat-with-a-model-in-the-terminal-thanks-mayf|Add lms chat command to the CLI to chat with a model in the terminal (Thanks @mayfer!)]] · Developer Workflow
 - [[Changes/LM Studio/2025-05-23-share-links-with-others-directly-or-on-discord-reddit-x-no-way-to-browse-presets|Share links with others directly, or on Discord / Reddit / X…]] · Search and Browsing
 - [[Changes/LM Studio/2025-05-23-downloading-public-presets-does-not-require-a-login-publishing-liking-forking-do|Downloading public presets does NOT require a login]] · Account and Access
@@ -104,7 +105,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
+- Earliest classified record in the tracked set (unreviewed): 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -4,10 +4,10 @@ date: '2024-07-01'
 description: "Suno · 2024-07-01 · Music Generation: \U0001F3B5 Make songs from text
   (lyrics and descriptions)"
 diffusion:
-  first_in_tracked: '[[Changes/Descript/2019-12-18-makes-it-easier-to-work-with-music-at-the-top-of-a-composition|Drag
-    pinned tracks into negative time -]]'
+  first_in_tracked: '[[Changes/Descript/2022-06-02-replace-script-track|Replace script
+    track]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 1657
+  lag_days: 760
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 09b190260c9e820cfef6e194fc2a25da6cd320f566a756b7fc02899c8b62408a
+machine_hash: 618d73a4847dee5b4d83026a28d461f74fe1d1c78be169ab1ba83283ba8a1a2a
 product: suno
 product_name: Suno
 record:
@@ -68,6 +68,8 @@ type: change
 # 🎵 Make songs from text (lyrics and descriptions)
 
 **Suno** · 2024-07-01 · [[Themes/music-generation|Music Generation]] · [Official source](https://suno.com/release-notes/suno-is-on-ios) · from [[Releases/Suno/suno-2024-07-01-e-suno-is-on-ios-4b083536|Suno is on iOS 📱🚀]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -98,7 +100,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-12-18 · Descript · [[Changes/Descript/2019-12-18-makes-it-easier-to-work-with-music-at-the-top-of-a-composition|Drag pinned tracks into negative time -]]
+- Earliest classified record in the tracked set (unreviewed): 2022-06-02 · Descript · [[Changes/Descript/2022-06-02-replace-script-track|Replace script track]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

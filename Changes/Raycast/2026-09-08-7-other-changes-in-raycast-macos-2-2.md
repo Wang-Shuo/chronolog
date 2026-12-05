@@ -7,7 +7,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: d18f3a8e2b8bf17ee0a4d285599ce2c78bbaf8ff495a29965cc2e69b4714d194
+machine_hash: 51f3736f7900bd2b69426d543a97142e40ca0e38c0f538d48e1781908a9937e6
 product: raycast
 product_name: Raycast
 record:
@@ -84,7 +84,7 @@ Source: https://www.raycast.com/changelog/macos/2-2
 - [[Changes/Raycast/2026-09-08-ai-added-support-openai-compatible-custom-providers-local-models-via-ollama-and-872926|AI : Added support OpenAI-compatible custom providers, local models via Ollama…]] · Model Support
 - [[Changes/Raycast/2026-09-08-window-management-added-create-layout-from-current-windows-command-allowing-for|Window Management : Added Create Layout From Current Windows command allowing…]] · Editor Experience
 - [[Changes/Raycast/2026-09-08-window-management-apps-launched-by-a-custom-layout-can-now-be-given-command-line-f3e19b|Window Management : Apps launched by a custom layout can now be given command-line…]] · Apps and Integrations
-- [[Changes/Raycast/2026-09-08-root-search-apps-sharing-a-name-are-now-disambiguated-in-search-and-app-pickers|Root Search : Apps sharing a name are now disambiguated in search and app pickers]] · Collaboration
+- [[Changes/Raycast/2026-09-08-root-search-apps-sharing-a-name-are-now-disambiguated-in-search-and-app-pickers|Root Search : Apps sharing a name are now disambiguated in search and app pickers]] · Interface Experience
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->

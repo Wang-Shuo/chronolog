@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 9bff031e2ec413847fb506359b5f2bc005532771e3b807e99b0d8460871eb626
+machine_hash: 3ab160c553766983195aa6b5dd93aaf67663637f451e44c75f0e4d65fa575313
 product: opencode
 product_name: OpenCode
 record:
@@ -60,6 +60,8 @@ type: change
 # Core Windows selection behavior and manual Ctrl+C handling
 
 **OpenCode** · 2026-02-12 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://opencode.ai/changelog/v1.1.64) · from [[Releases/OpenCode/opencode-2026-02-12-v1-1-64-fa06c91c|v1.1.64 + 1]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -88,7 +90,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

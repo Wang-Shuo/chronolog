@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: f42047134db8d0f3305109528d0b16e4fec761ebb184b19bb30b5b1b15e1c5cd
+machine_hash: 4bf9638011abd2f9ddd2aa7be5bdd03e72a0d4552c966766353fe20e11bef0cc
 product: cline
 product_name: Cline
 record:
@@ -72,6 +72,8 @@ type: change
 # feat: Add OAuth 2.1 authentication support for remote MCP servers
 
 **Cline** · 2025-11-13 · [[Themes/account-access|Account and Access]] · [Official source](https://github.com/cline/cline/releases/tag/v3.37.0) · from [[Releases/Cline/cline-2025-11-13-v3-37-0-github-262246065-f6c1ac93|v3.37.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -103,7 +105,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

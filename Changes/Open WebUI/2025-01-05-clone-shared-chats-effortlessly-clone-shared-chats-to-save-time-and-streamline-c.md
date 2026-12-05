@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: c9b88ad4653c7536ba985c1ecaa62a500da7b64e22214305e4d6ec3d4e7323fa
+machine_hash: 28a84230ebadb7af9422ebdc16e0973ac78c8448b6c6044c53253b13778dce7e
 product: open-webui
 product_name: Open WebUI
 record:
@@ -45,9 +45,10 @@ record:
   title: "**\U0001F504 Clone Shared Chats**"
   type: change
 related_changes:
+- '[[Changes/Open WebUI/2024-12-25-2-collaboration-changes-in-v0-5-0|2 Collaboration
+  changes in v0.5.0]]'
 - "[[Changes/Open WebUI/2024-12-27-typing-indicators-in-channels-know-exactly-who-s-typing-in-real-time-within-your|\U0001F58A️
   Typing Indicators in Channels]]"
-- '[[Changes/Replit/2024-12-27-replit-teams-updates|Replit Teams updates]]'
 - '[[Changes/Replit/2025-01-03-the-team-took-some-time-to-recharge-but-updates-keep-coming|The
   team took some time to recharge, but updates keep coming]]'
 source_release: '[[Releases/Open WebUI/open-webui-2025-01-05-v0-5-4-github-193199651-dce525c5|open-webui-2025-01-05-v0-5-4-github-193199651-dce525c5]]'
@@ -61,6 +62,8 @@ type: change
 # **🔄 Clone Shared Chats**
 
 **Open WebUI** · 2025-01-05 · [[Themes/collaboration|Collaboration]] · [Official source](https://github.com/open-webui/open-webui/releases/tag/v0.5.4) · from [[Releases/Open WebUI/open-webui-2025-01-05-v0-5-4-github-193199651-dce525c5|v0.5.4]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -92,7 +95,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
+- Earliest classified record in the tracked set (unreviewed): 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 2944b84d4632ea28ac55141199b48d0891ca4c964c0085ecc24e2e272cee88c5
+machine_hash: 3509a1665c327866917787dfdf6fcf204ad12af7d2e5744166f42bbde33097c6
 product: github-copilot-cli
 product_name: GitHub Copilot CLI
 record:
@@ -47,12 +47,12 @@ record:
     dealing…
   type: change
 related_changes:
-- '[[Changes/Superwhisper/2025-10-17-wave-rendering-performance-improvements|Wave
-  rendering performance improvements]]'
 - '[[Changes/Gamma/2025-10-21-need-to-create-similar-content-with-a-consistent-structure-and-formatting|Need
   to create similar content with a consistent structure and formatting?]]'
 - '[[Changes/Dify/2025-10-22-5-reliability-and-performance-changes-in-1-9-2|5 Reliability
   and Performance changes in 1.9.2]]'
+- '[[Changes/Gemini CLI/2025-10-22-part-4-6-feat-telemetry-add-memory-monitor-with-activity-aware-recording-and-tes|Part
+  4/6 feat(telemetry): add memory monitor with activity-aware recording and tests]]'
 source_release: '[[Releases/GitHub Copilot CLI/github-copilot-cli-2025-10-22-v0-0-348-github-256199917-0456772f|github-copilot-cli-2025-10-22-v0-0-348-github-256199917-0456772f]]'
 source_type: github_releases
 theme: reliability-performance
@@ -64,6 +64,8 @@ type: change
 # Made improvements to the memory footprint of Copilot CLI, especially when dealing…
 
 **GitHub Copilot CLI** · 2025-10-22 · [[Themes/reliability-performance|Reliability and Performance]] · [Official source](https://github.com/github/copilot-cli/releases/tag/v0.0.348) · from [[Releases/GitHub Copilot CLI/github-copilot-cli-2025-10-22-v0-0-348-github-256199917-0456772f|0.0.348]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -83,14 +85,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Reliability and Performance
 
-- Earlier: 2025-10-22 · Dify · [[Changes/Dify/2025-10-22-5-reliability-and-performance-changes-in-1-9-2|5 Reliability and Performance changes in 1.9.2]]
+- Earlier: 2025-10-22 · Gemini CLI · [[Changes/Gemini CLI/2025-10-22-part-4-6-feat-telemetry-add-memory-monitor-with-activity-aware-recording-and-tes|Part 4/6 feat(telemetry): add memory monitor with activity-aware recording and tests]]
 - Later: 2025-10-22 · Superwhisper · [[Changes/Superwhisper/2025-10-22-parakeet-vocabulary-scrollbars-in-settings-stability-improvements|Parakeet Vocabulary, Scrollbars in settings, Stability improvements]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

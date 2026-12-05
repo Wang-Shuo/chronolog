@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 6ec97ce90cff45df99e59fb99d0500645e89333608857efba5e0cd967adf5f70
+machine_hash: b052dad0e9a613da9d0bd593c69a3f24d89b193c30a6c5e6d2b56579312cf543
 product: open-webui
 product_name: Open WebUI
 record:
@@ -63,6 +63,8 @@ type: change
 # **📋 Ollama /embed Form Data**
 
 **Open WebUI** · 2024-09-26 · [[Themes/apps-integrations|Apps and Integrations]] · [Official source](https://github.com/open-webui/open-webui/releases/tag/v0.3.30) · from [[Releases/Open WebUI/open-webui-2024-09-26-v0-3-30-github-176962132-1aac9ab1|v0.3.30]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -89,7 +91,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

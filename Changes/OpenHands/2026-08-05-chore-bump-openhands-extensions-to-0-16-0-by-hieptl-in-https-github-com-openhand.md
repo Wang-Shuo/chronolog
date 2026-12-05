@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 96fb27de64f171234c1bb137900a086fdfa611ad0794a720c29f3b50b79cd273
+machine_hash: 729cd7280054700dd40e8b61857165c51088dc74a1da94dd8905d2b0a28bc987
 product: openhands
 product_name: OpenHands
 record:
@@ -59,6 +59,8 @@ type: change
 # chore: bump @openhands/extensions to 0.16.0
 
 **OpenHands** · 2026-08-05 · [[Themes/apps-integrations|Apps and Integrations]] · [Official source](https://github.com/OpenHands/OpenHands/releases/tag/v1.10.0) · from [[Releases/OpenHands/openhands-2026-08-05-v1-10-0-github-365644892-3a7bd834|v1.10.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -73,7 +75,7 @@ type: change
 - [[Changes/OpenHands/2026-08-05-3-automation-and-scheduling-changes-in-v1-10-0|3 Automation and Scheduling changes in v1.10.0]] · Automation and Scheduling
 - [[Changes/OpenHands/2026-08-05-ci-require-frontend-screenshot-video-and-checked-human-tested-box-by-all-hands-b|ci: require frontend screenshot/video and checked human-tested box]] · Multimodal Input
 - [[Changes/OpenHands/2026-08-05-feat-set-canvas-default-model-to-glm-5-2-by-juanmichelini-in-https-github-com-op|feat: set Canvas default model to GLM 5.2]] · Files and Data
-- [[Changes/OpenHands/2026-08-05-chore-deps-bump-monaco-editor-from-0-55-1-to-0-56-0-in-the-monaco-group-across-1|chore(deps): bump monaco-editor from 0.55.1 to 0.56.0 in the monaco group across 1…]] · Editor Experience
+- [[Changes/OpenHands/2026-08-05-chore-deps-bump-monaco-editor-from-0-55-1-to-0-56-0-in-the-monaco-group-across-1|chore(deps): bump monaco-editor from 0.55.1 to 0.56.0 in the monaco group across 1…]] · Developer Workflow
 - [[Changes/OpenHands/2026-08-05-11-other-changes-in-v1-10-0|11 other changes in v1.10.0]] · Other changes
 <!-- chronolog:end -->
 
@@ -87,7 +89,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: b7783b43aac184036d77009d4c64a3290124cd65630eb9b1acfacadc9f919782
+machine_hash: 82eca949a323ee3df924f21a53eed80c9faf4f3c215a0a2f696bc79fdb8121c1
 product: dify
 product_name: Dify
 record:
@@ -59,6 +59,8 @@ type: change
 # refactor: Replaces direct DB session usage with context managers
 
 **Dify** · 2025-06-11 · [[Themes/context-window|Context Window]] · [Official source](https://github.com/langgenius/dify/releases/tag/1.4.2) · from [[Releases/Dify/dify-2025-06-11-1-4-2-github-224523610-641ce698|v1.4.2]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -93,7 +95,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

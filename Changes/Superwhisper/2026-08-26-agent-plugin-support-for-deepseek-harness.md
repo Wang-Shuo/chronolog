@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: change
-machine_hash: 0e373b9eecdbe9cc3b220a535a6c79c3f9e34567057d58c2a736b2d95ebcb54c
+machine_hash: 237ae35dc935ca743c6e194e210d4d95ae54b3e9c639c3d040acd86334dd0b3f
 product: superwhisper
 product_name: Superwhisper
 record:
@@ -53,8 +53,8 @@ record:
   title: Agent plugin support for DeepSeek Harness
   type: change
 related_changes:
-- '[[Changes/Devin/2026-08-26-default-working-org-for-slack-channel-sessions|Default
-  Working Org for Slack Channel Sessions]]'
+- '[[Changes/Lovable/2026-08-26-add-your-app-to-slack-as-an-agent|Add your app to
+  Slack as an agent]]'
 - '[[Changes/Lovable/2026-08-26-connect-github-api-by-signing-in-with-your-github-account|Connect
   GitHub API by signing in with your GitHub account]]'
 - '[[Changes/Lovable/2026-08-26-chat-with-lovable-in-slack|Chat with Lovable in Slack]]'
@@ -69,6 +69,8 @@ type: change
 # Agent plugin support for DeepSeek Harness
 
 **Superwhisper** · 2026-08-26 · [[Themes/apps-integrations|Apps and Integrations]] · [Official source](https://superwhisper.com/changelog?platform=macos) · from [[Releases/Superwhisper/superwhisper-2026-08-26-macos-2-18-2-4bee5319|Superwhisper macOS 2.18.2]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -94,7 +96,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: cd03be51cf371b8a8f0de997fa5750eefd86cb527e7b43cc449885231824438c
+machine_hash: 0fd50dab26dd2d204b613b12fded678a1cc2715a622cef158a9fdb2930ada68c
 product: elevenlabs
 product_name: ElevenLabs
 record:
@@ -76,6 +76,8 @@ type: change
 # Text-to-Dialogue
 
 **ElevenLabs** · 2026-02-02 · [[Themes/model-support|Model Support]] · Launch · [Official source](https://elevenlabs.io/docs/changelog/2026/2/2) · from [[Releases/ElevenLabs/elevenlabs-2026-02-02-2026-02-02-2180766f|ElevenLabs updates — 2026-02-02]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -90,7 +92,6 @@ type: change
 - [[Changes/ElevenLabs/2026-02-02-workspaces|Workspaces]] · Safety and Privacy
 - [[Changes/ElevenLabs/2026-02-02-new-schemas|New Schemas]] · Voice and Audio
 - [[Changes/ElevenLabs/2026-02-02-python-sdk|Python SDK]] · Agent Mode
-- [[Changes/ElevenLabs/2026-02-02-sdk-releases|SDK Releases]] · Apps and Integrations
 - [[Changes/ElevenLabs/2026-02-02-eleven-v3|Eleven v3]] · Reliability and Performance
 - [[Changes/ElevenLabs/2026-02-02-widget-packages|Widget Packages]] · Voice and Audio
 - [[Changes/ElevenLabs/2026-02-02-javascript-sdk|JavaScript SDK]] · Agent Mode
@@ -110,7 +111,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

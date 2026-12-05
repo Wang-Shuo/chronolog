@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 3cca11ca60e291e858582b84ed185e2ba3cfe7c517eb632f107587d5b56ce5c2
+machine_hash: b02fb21d5e5957aa69953b9312960d15079fb1ba379a1d83eab9cfab6aa7350b
 product: claude-code
 product_name: Claude Code
 record:
@@ -43,10 +43,9 @@ record:
     turn
   type: change
 related_changes:
+- '[[Changes/ElevenLabs/2026-03-23-python-sdk|Python SDK]]'
 - '[[Changes/GitHub Copilot CLI/2026-03-23-2-agent-mode-changes-in-v1-0-11|2 Agent
   Mode changes in v1.0.11]]'
-- '[[Changes/Gemini CLI/2026-03-24-10-agent-mode-changes-in-v0-35-0|10 Agent Mode
-  changes in v0.35.0]]'
 - '[[Changes/Microsoft 365 Copilot/2026-03-24-copilot-chat-recommends-installed-agents-windows-web-microsoft-365-copilot-exten|Copilot
   Chat recommends installed agents Windows…]]'
 source_release: '[[Releases/Claude Code/claude-code-2026-03-25-v2-1-83-github-301019202-ba6a8317|claude-code-2026-03-25-v2-1-83-github-301019202-ba6a8317]]'
@@ -61,6 +60,8 @@ type: change
 # Agents can now declare `initialPrompt` in frontmatter to auto-submit a first turn
 
 **Claude Code** · 2026-03-25 · [[Themes/agent-mode|Agent Mode]] · [Official source](https://github.com/anthropics/claude-code/releases/tag/v2.1.83) · from [[Releases/Claude Code/claude-code-2026-03-25-v2-1-83-github-301019202-ba6a8317|v2.1.83]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -91,7 +92,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

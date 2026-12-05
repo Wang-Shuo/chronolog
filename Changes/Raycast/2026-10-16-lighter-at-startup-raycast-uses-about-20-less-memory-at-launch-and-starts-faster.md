@@ -1,23 +1,23 @@
 ---
 card_id: raycast-2026-10-16-8a886e
 date: '2026-10-16'
-description: 'Raycast · 2026-10-16 · Memory and Personalization: Lighter at startup
+description: 'Raycast · 2026-10-16 · Reliability and Performance: Lighter at startup
   : Raycast uses about 20% less memory at launch and starts faster'
 diffusion:
-  first_in_tracked: '[[Changes/ChatGPT/2023-07-20-we-re-starting-to-roll-out-custom-instructions-giving-you-more-control-over-chat-37833c|Custom
-    instructions are rolling out in beta]]'
+  first_in_tracked: '[[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening
+    Projects is now much faster]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 1184
+  lag_days: 2888
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
-  theme: memory
+  theme: reliability-performance
   tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 0fb6a3cf3423928470d2cf09ea08d24e52046c067f433903c4e06dcb76248902
+machine_hash: 776c225aa160c2ea00256d2cfcfa741a798abcb067af16e1015356de3f461528
 product: raycast
 product_name: Raycast
 record:
@@ -38,29 +38,21 @@ record:
   slug: lighter-at-startup-raycast-uses-about-20-less-memory-at-launch-and-starts-faster
   source_release: raycast-2026-10-16-macos-2-8-5f7981fc
   source_type: raycast_changelog
-  theme: memory
-  theme_matches:
-  - matched_terms:
-    - memory
-    score: 110
-    theme: memory
-  - matched_terms:
-    - faster
-    score: 50
-    theme: reliability-performance
+  theme: reliability-performance
+  theme_resolution: semantic-boundary-review-v1
   title: 'Lighter at startup : Raycast uses about 20% less memory at launch and starts
     faster'
   type: change
 related_changes:
-- '[[Changes/OpenClaw/2026-10-16-schedule-inspection-during-recovery-updates-and-doctor-can-continue-when-optiona|Schedule
-  inspection during recovery]]'
-- '[[Changes/Raycast/2026-10-16-this-update-is-about-speed-file-search-returns-results-up-to-6-faster-and-handle|This
-  update is about speed]]'
-- '[[Changes/Raycast/2026-10-16-this-update-is-about-speed-file-search-returns-results-up-to-6-faster-and-handle-838564|This
-  update is about speed]]'
+- '[[Changes/OpenClaw/2026-10-16-maintenance-warnings-completed-plugin-upgrades-stop-leaving-stale-unfinished-war|Maintenance
+  warnings]]'
+- '[[Changes/OpenClaw/2026-10-16-node-worker-memory-limits-node-workers-can-honor-their-configured-javascript-hea|Node
+  worker memory limits]]'
+- '[[Changes/Raycast/2026-10-16-3-reliability-and-performance-changes-in-raycast-macos-2-8|3
+  Reliability and Performance changes in Raycast macos 2.8]]'
 source_release: '[[Releases/Raycast/raycast-2026-10-16-macos-2-8-5f7981fc|raycast-2026-10-16-macos-2-8-5f7981fc]]'
 source_type: raycast_changelog
-theme: memory
+theme: reliability-performance
 title: 'Lighter at startup : Raycast uses about 20% less memory at launch and starts
   faster'
 type: change
@@ -69,7 +61,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # Lighter at startup : Raycast uses about 20% less memory at launch and starts faster
 
-**Raycast** · 2026-10-16 · [[Themes/memory|Memory and Personalization]] · [Official source](https://www.raycast.com/changelog/macos/2-8) · from [[Releases/Raycast/raycast-2026-10-16-macos-2-8-5f7981fc|Raycast macos 2.8]]
+**Raycast** · 2026-10-16 · [[Themes/reliability-performance|Reliability and Performance]] · [Official source](https://www.raycast.com/changelog/macos/2-8) · from [[Releases/Raycast/raycast-2026-10-16-macos-2-8-5f7981fc|Raycast macos 2.8]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,7 +81,7 @@ type: change
 - [[Changes/Raycast/2026-10-16-ai-chat-show-a-subscription-prompt-when-sending-a-message-while-signed-out-inste-343ff8|AI Chat : Show a subscription prompt when sending a message while signed out…]] · Pricing Model
 - [[Changes/Raycast/2026-10-16-ai-chat-made-mention-labels-clearer-by-distinguishing-skills-and-mcp-tools|AI Chat : Made mention labels clearer by distinguishing skills and MCP tools]] · Apps and Integrations
 - [[Changes/Raycast/2026-10-16-custom-providers-numeric-provider-api-keys-are-now-kept-exactly-as-written-and-a-5895a4|Custom Providers : Numeric provider API keys are now kept exactly as written…]] · Account and Access
-- [[Changes/Raycast/2026-10-16-this-update-is-about-speed-file-search-returns-results-up-to-6-faster-and-handle-838564|This update is about speed]] · Memory and Personalization
+- [[Changes/Raycast/2026-10-16-this-update-is-about-speed-file-search-returns-results-up-to-6-faster-and-handle-838564|This update is about speed]] · Interface Experience
 - [[Changes/Raycast/2026-10-16-3-interface-experience-changes-in-raycast-macos-2-8|3 Interface Experience changes in Raycast macos 2.8]] · Interface Experience
 - [[Changes/Raycast/2026-10-16-ai-chat-agents-you-turn-off-in-settings-no-longer-appear-in-the-composer-f2436c|AI Chat : Agents you turn off in Settings no longer appear in the composer]] · Agent Mode
 - [[Changes/Raycast/2026-10-16-ai-chat-images-you-attach-when-using-local-models-now-stay-on-your-device-when-c-f34b5c|AI Chat : Images you attach when using local models now stay on your device…]] · Model Support
@@ -95,16 +89,16 @@ type: change
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Memory and Personalization
+## Nearby in Reliability and Performance
 
-- Earlier: 2026-10-16 · Raycast · [[Changes/Raycast/2026-10-16-this-update-is-about-speed-file-search-returns-results-up-to-6-faster-and-handle|This update is about speed]]
-- Later: 2026-10-16 · Raycast · [[Changes/Raycast/2026-10-16-lighter-at-startup-raycast-uses-about-20-less-memory-at-launch-and-starts-faster-bbc58a|Lighter at startup : Raycast uses about 20% less memory at launch and starts faster]]
+- Earlier: 2026-10-16 · OpenClaw · [[Changes/OpenClaw/2026-10-16-node-worker-memory-limits-node-workers-can-honor-their-configured-javascript-hea|Node worker memory limits]]
+- Later: 2026-10-16 · Raycast · [[Changes/Raycast/2026-10-16-4-reliability-and-performance-changes-in-raycast-windows-2-8|4 Reliability and Performance changes in Raycast windows 2.8]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-20 · ChatGPT · [[Changes/ChatGPT/2023-07-20-we-re-starting-to-roll-out-custom-instructions-giving-you-more-control-over-chat-37833c|Custom instructions are rolling out in beta]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

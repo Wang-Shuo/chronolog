@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 3da1a3822a9e29974ff3d495764879597f31c52b2c6c30062ad3f29e6e8d0ea4
+machine_hash: 7726ec855f3e32009774c322928cd2e1b772e926305bbb9dbd0b40ef02fe56a8
 product: superwhisper
 product_name: Superwhisper
 record:
@@ -57,6 +57,8 @@ type: change
 # Add VAD state reset, should resolve repeated "no voice found" errors
 
 **Superwhisper** · 2026-03-31 · [[Themes/voice|Voice and Audio]] · [Official source](https://superwhisper.com/changelog?platform=windows) · from [[Releases/Superwhisper/superwhisper-2026-03-31-windows-1-3-6-8ffda89e|Superwhisper Windows 1.3.6]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -76,13 +78,13 @@ type: change
 ## Nearby in Voice and Audio
 
 - Earlier: 2026-03-31 · Superwhisper · [[Changes/Superwhisper/2026-03-31-2-voice-and-audio-changes-in-superwhisper-windows-1-3-5|2 Voice and Audio changes in Superwhisper Windows 1.3.5]]
-- Later: 2026-03-31 · Wispr Flow · [[Changes/Wispr Flow/2026-03-31-context-aware-dictation-android|Context-Aware Dictation (Android)]]
+- Later: 2026-03-31 · Wispr Flow · [[Changes/Wispr Flow/2026-03-31-shortcuts-controls-desktop|Shortcuts & Controls (Desktop)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

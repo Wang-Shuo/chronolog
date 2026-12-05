@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: pricing
-machine_hash: 38433a44d6e79688a33eec0a560f3307b444b0c02a8539b94653e14c59e02cd3
+machine_hash: 4acd8336af6b97d2f3a0c2a6351a2daae76fcf7122258dacf6631ea8a7b49d38
 product: krea
 product_name: Krea
 record:
@@ -57,6 +57,8 @@ type: change
 # Billing is fixed for accounts subscribed on both web and iOS
 
 **Krea** · 2026-10-26 · [[Themes/pricing-model|Pricing Model]] · Pricing · [Official source](https://www.krea.ai/docs/changelog) · from [[Releases/Krea/krea-2026-10-26-2026-10-26-kling-4-0-for-video-krea-for-touchdesigner-more-agent-17704a61|Kling 4.0 for video, Krea for TouchDesigner, more Agent plugins, open tools for signed-out visitors, 9 free Krea 3 images, signed webhooks, and fixes]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -90,7 +92,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

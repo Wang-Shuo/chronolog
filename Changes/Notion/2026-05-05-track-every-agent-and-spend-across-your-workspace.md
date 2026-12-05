@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: launch
-machine_hash: 6a8f60ea71fbf86da2bd43a284f6760b43d4301f965e811045e06f8fb0af362b
+machine_hash: 8ac614117defa8a54f8104648059491b7be60770d7a809587762b986dbc7307e
 product: notion
 product_name: Notion
 record:
@@ -70,6 +70,8 @@ type: change
 # Track every agent and spend across your workspace
 
 **Notion** · 2026-05-05 · [[Themes/agent-mode|Agent Mode]] · Launch · [Official source](https://www.notion.com/releases/2026-05-05) · from [[Releases/Notion/notion-2026-05-05-https-www-notion-com-releases-2026-05-05-4db10db4|New Custom Agent controls for admins]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -100,7 +102,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

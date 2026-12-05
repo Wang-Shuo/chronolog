@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: c7951e71c309ff15702d1f828affc263d0f72efc5a59199e7933ea8bd559cdc5
+machine_hash: 0c939b47303778ce3ddba36754b6e352e5e964ad19a541fa4f95df0e0052f62b
 product: devin
 product_name: Devin
 record:
@@ -59,6 +59,8 @@ type: change
 # Devin Wiki in Thai
 
 **Devin** · 2026-10-09 · [[Themes/enterprise-admin|Enterprise and Administration]] · Launch · [Official source](https://docs.devin.ai/release-notes/2026) · from [[Releases/Devin/devin-2026-10-09-2026-10-09-58884c93|Devin updates — 2026-10-09]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,22 +88,22 @@ type: change
 - [[Changes/Devin/2026-10-09-slack-write-back-posts-attachments-inline|Slack write-back posts attachments inline]] · Automation and Scheduling
 - [[Changes/Devin/2026-10-09-repository-agents-md-loaded-on-setup|Repository AGENTS.md loaded on setup]] · Agent Mode
 - [[Changes/Devin/2026-10-09-transcript-diff-cards-for-large-edits|Transcript diff cards for large edits]] · Editor Experience
-- [[Changes/Devin/2026-10-09-user-preferences-sync-across-apps-and-devices|User preferences sync across apps and devices]] · Apps and Integrations
+- [[Changes/Devin/2026-10-09-user-preferences-sync-across-apps-and-devices|User preferences sync across apps and devices]] · Memory and Personalization
 - [[Changes/Devin/2026-10-09-failure-notification-backoff|Failure notification backoff]] · Automation and Scheduling
-- [[Changes/Devin/2026-10-09-microsoft-teams|Microsoft Teams]] · Collaboration
+- [[Changes/Devin/2026-10-09-microsoft-teams|Microsoft Teams]] · Enterprise and Administration
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Enterprise and Administration
 
 - Earlier: 2026-10-08 · OpenHands · [[Changes/OpenHands/2026-10-08-feat-onboarding-show-the-super-admin-setup-guide-on-enterprise-backends-by-hiept|feat(onboarding): show the Super Admin setup guide on enterprise backends]]
-- Later: 2026-10-09 · Lovable · [[Changes/Lovable/2026-10-09-enterprise-credit-balances-now-appear-as-numbers|Enterprise credit balances now appear as numbers]]
+- Later: 2026-10-09 · Lovable · [[Changes/Lovable/2026-10-09-publish-every-app-in-your-workspace-under-your-own-domain|Publish every app in your workspace under your own domain]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
+- Earliest classified record in the tracked set (unreviewed): 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

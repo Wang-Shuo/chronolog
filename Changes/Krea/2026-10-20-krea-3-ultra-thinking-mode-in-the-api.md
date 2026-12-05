@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 7ee7ca0b48df952bb2b3c0325ee3499afdf38329a62c1045809097d608af81c6
+machine_hash: ecb004b803d50f1cce620eb2e503d22d89370428f024ede35235326404004462
 product: krea
 product_name: Krea
 record:
@@ -65,6 +65,8 @@ type: change
 # Krea 3 Ultra thinking mode in the API
 
 **Krea** · 2026-10-20 · [[Themes/agent-mode|Agent Mode]] · Launch · [Official source](https://www.krea.ai/docs/changelog) · from [[Releases/Krea/krea-2026-10-20-2026-10-20-flux-3-max-video-agent-api-agent-in-blender-krea-cli-cf6b657c|FLUX 3 Max video, Agent API, Agent in Blender, Krea CLI sign-in, Krea 3 Ultra in the API, Krea 3 out of beta, and billing and reliability fixes]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -107,7 +109,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

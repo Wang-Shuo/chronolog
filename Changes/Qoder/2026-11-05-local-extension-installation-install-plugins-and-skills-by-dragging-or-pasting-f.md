@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 6b04c4ae3661e9527debda833b54d7ffc53fac5766c0f4928c8009792aac6009
+machine_hash: 6afe6976b07590bedc2100067dbad49dbc8ec433f4bc0707ac75802bac64412f
 product: qoder
 product_name: Qoder
 record:
@@ -65,6 +65,8 @@ type: change
 # **Local extension installation**: Install plugins and Skills by dragging or pasting files
 
 **Qoder** · 2026-11-05 · [[Themes/safety-privacy|Safety and Privacy]] · [Official source](https://changelog.qoder.com/app#0.5.5) · from [[Releases/Qoder/qoder-2026-11-05-0-5-5-119bdeb6|Qoder 0.5.5]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -76,7 +78,7 @@ type: change
 <!-- chronolog:begin region="context" -->
 ## Also in this release
 
-- [[Changes/Qoder/2026-11-05-ssh-and-wsl-improves-connection-management-and-workspace-creation-including-dire|SSH and WSL: Improves connection management and workspace creation, including…]] · Account and Access
+- [[Changes/Qoder/2026-11-05-ssh-and-wsl-improves-connection-management-and-workspace-creation-including-dire|SSH and WSL: Improves connection management and workspace creation, including…]] · Developer Workflow
 - [[Changes/Qoder/2026-11-05-cross-device-automations-use-the-slash-menu-in-a-connected-device-conversation-t|Cross-device automations: Use the slash menu in a connected-device conversation…]] · Automation and Scheduling
 - [[Changes/Qoder/2026-11-05-enterprise-approval-controls-enterprise-policies-can-restrict-full-access-and-au|Enterprise approval controls]] · Enterprise and Administration
 - [[Changes/Qoder/2026-11-05-model-selection-new-tasks-can-default-to-an-available-free-official-model-when-t|Model selection: New tasks can default to an available free official model…]] · Pricing Model
@@ -97,7 +99,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: bfcc3e84e86581f13729ce06af74ba14af0332ce4a14e933d0f9731097432b2b
+machine_hash: fc19c7a78e4eaf4600238ff10dea60cf1ecdd978d93d10a795214f0e3686fe8d
 product: microsoft-365-copilot
 product_name: Microsoft 365 Copilot
 record:
@@ -64,6 +64,8 @@ type: change
 # Summarize and Explain actions in PDF reader [Web] (Microsoft 365 Copilot Chat)
 
 **Microsoft 365 Copilot** · 2026-03-24 · [[Themes/reliability-performance|Reliability and Performance]] · Launch · [Official source](https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes#march-24-2026) · from [[Releases/Microsoft 365 Copilot/microsoft-365-copilot-2026-03-24-2026-03-24-bbda4f48|Microsoft 365 Copilot updates — 2026-03-24]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -100,7 +102,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

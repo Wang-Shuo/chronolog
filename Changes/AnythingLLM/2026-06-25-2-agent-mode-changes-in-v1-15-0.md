@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 48ff340810e4e5cc5ebc46fe0582183c46014c16fe56cf5918c72224dad0c3c2
+machine_hash: d068453bba9df03034e9e96b8822b7cc2b9db7c027d47b09abffb954a436dd5f
 product: anythingllm
 product_name: AnythingLLM
 record:
@@ -64,6 +64,8 @@ type: change
 # 2 Agent Mode changes in v1.15.0
 
 **AnythingLLM** · 2026-06-25 · [[Themes/agent-mode|Agent Mode]] · Digest · [Official source](https://github.com/Mintplex-Labs/anything-llm/releases/tag/v1.15.0) · from [[Releases/AnythingLLM/anythingllm-2026-06-25-v1-15-0-github-345036070-b23b8c38|AnythingLLM v1.15.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -80,7 +82,6 @@ Source: https://github.com/Mintplex-Labs/anything-llm/releases/tag/v1.15.0
 ## Also in this release
 
 - [[Changes/AnythingLLM/2026-06-25-2-editor-experience-changes-in-v1-15-0|2 Editor Experience changes in v1.15.0]] · Editor Experience
-- [[Changes/AnythingLLM/2026-06-25-3-multimodal-input-changes-in-v1-15-0|3 Multimodal Input changes in v1.15.0]] · Multimodal Input
 - [[Changes/AnythingLLM/2026-06-25-2-interface-experience-changes-in-v1-15-0|2 Interface Experience changes in v1.15.0]] · Interface Experience
 - [[Changes/AnythingLLM/2026-06-25-3-voice-and-audio-changes-in-v1-15-0|3 Voice and Audio changes in v1.15.0]] · Voice and Audio
 - [[Changes/AnythingLLM/2026-06-25-9-other-changes-in-v1-15-0|9 other changes in v1.15.0]] · Other changes
@@ -96,7 +97,7 @@ Source: https://github.com/Mintplex-Labs/anything-llm/releases/tag/v1.15.0
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 6dfc24bbfc474d481426c882edb304cada01ad0261f1dc87e1b7f49c3377a012
+machine_hash: f3ee6597c88232dc88c096ce70d07ce43399b183916cc5ee2b46d02cdef0e548
 product: opencode
 product_name: OpenCode
 record:
@@ -43,11 +43,12 @@ record:
   title: 2 Mobile and Desktop changes in v1.14.34
   type: change
 related_changes:
-- '[[Changes/Wispr Flow/2026-05-01-transforms-rewrite-any-text-with-ai-beta-desktop|Transforms:
-  Rewrite any text with AI (Beta) (Desktop)]]'
+- '[[Changes/Cursor/2026-04-29-the-agents-that-run-in-the-cursor-desktop-app-cli-and-web-app-are-now-accessible|The
+  agents that run in the Cursor desktop app, CLI, and web app are now accessible…]]'
+- '[[Changes/Codex CLI/2026-04-30-3-mobile-and-desktop-changes-in-rust-v0-128-0|3
+  Mobile and Desktop changes in rust-v0.128.0]]'
 - '[[Changes/Ollama/2026-05-03-3-mobile-and-desktop-changes-in-v0-23-0|3 Mobile and
   Desktop changes in v0.23.0]]'
-- '[[Changes/ElevenLabs/2026-05-04-android-sdk|Android SDK]]'
 source_release: '[[Releases/OpenCode/opencode-2026-05-04-v1-14-34-e9ee3a7c|opencode-2026-05-04-v1-14-34-e9ee3a7c]]'
 source_type: opencode_changelog
 theme: mobile-desktop
@@ -59,6 +60,8 @@ type: change
 # 2 Mobile and Desktop changes in v1.14.34
 
 **OpenCode** · 2026-05-04 · [[Themes/mobile-desktop|Mobile and Desktop]] · Digest · [Official source](https://opencode.ai/changelog/v1.14.34) · from [[Releases/OpenCode/opencode-2026-05-04-v1-14-34-e9ee3a7c|v1.14.34]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,14 +90,14 @@ Source: https://opencode.ai/changelog/v1.14.34
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Mobile and Desktop
 
-- Earlier: 2026-05-04 · ElevenLabs · [[Changes/ElevenLabs/2026-05-04-android-sdk|Android SDK]]
+- Earlier: 2026-05-03 · Ollama · [[Changes/Ollama/2026-05-03-3-mobile-and-desktop-changes-in-v0-23-0|3 Mobile and Desktop changes in v0.23.0]]
 - Later: 2026-05-05 · GitHub Copilot CLI · [[Changes/GitHub Copilot CLI/2026-05-05-package-extraction-no-longer-crashes-on-windows-when-antivirus-or-filesystem-loc|Package extraction no longer crashes on Windows when antivirus or filesystem locks…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

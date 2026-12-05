@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: pricing
-machine_hash: 8bd4639a417ef74ee9abd44a3adcb966a01951e08cf84fa83d4372b70ecdb37f
+machine_hash: e4a87ef8f46b69f8f6ca44928a572771fcb9eb7cee3fb9fe868747c93c7f000b
 product: v0
 product_name: v0
 record:
@@ -57,6 +57,8 @@ type: change
 # Updated v0 Max pricing
 
 **v0** · 2026-01-15 · [[Themes/pricing-model|Pricing Model]] · Pricing · [Official source](https://v0.app/changelog#2026-01-15) · from [[Releases/v0/v0-2026-01-15-2026-01-15-3ad21b8a|Bug fixes and improvements for Jan 15th]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -81,7 +83,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

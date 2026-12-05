@@ -1,0 +1,118 @@
+{
+  "complete": true,
+  "corrected_cards_checked": 10,
+  "checks": [
+    {
+      "audit_index": 10,
+      "card_id": "lovable-2025-01-28-4233ca",
+      "old_theme": "account-access",
+      "new_theme": "artifact-creation",
+      "source_preserved": true,
+      "review_date_rendered": true,
+      "search_content_correct": true,
+      "reviewed_timeline_scope_correct": true,
+      "html_sha256": "9c23e3072eee46b6b46222f58783af068b223cc82ee72f8e987bf77128f8201e"
+    },
+    {
+      "audit_index": 23,
+      "card_id": "raycast-2026-05-20-031f4b",
+      "old_theme": "safety-privacy",
+      "new_theme": "interface-experience",
+      "source_preserved": true,
+      "review_date_rendered": true,
+      "search_content_correct": true,
+      "reviewed_timeline_scope_correct": true,
+      "html_sha256": "4c8b2a01014471b538926c998a59e947aa348c08ef313297c89df5542ed4f331"
+    },
+    {
+      "audit_index": 25,
+      "card_id": "lovable-2026-07-09-8c39f2",
+      "old_theme": "account-access",
+      "new_theme": "enterprise-admin",
+      "source_preserved": true,
+      "review_date_rendered": true,
+      "search_content_correct": true,
+      "reviewed_timeline_scope_correct": true,
+      "html_sha256": "4f089093be6e0524caae39d3d616764901499b88555ab267e8864293b2624845"
+    },
+    {
+      "audit_index": 26,
+      "card_id": "runway-2026-06-29-cb03db",
+      "old_theme": "music-generation",
+      "new_theme": "model-support",
+      "source_preserved": true,
+      "review_date_rendered": true,
+      "search_content_correct": true,
+      "reviewed_timeline_scope_correct": true,
+      "html_sha256": "9697cfcc19566da06a08b812a0b7ba22b6e9d189cee55077ead0c5d740433c86"
+    },
+    {
+      "audit_index": 30,
+      "card_id": "windsurf-2025-04-02-d47ae3",
+      "old_theme": "apps-integrations",
+      "new_theme": "uncategorized",
+      "source_preserved": true,
+      "review_date_rendered": true,
+      "search_content_correct": true,
+      "reviewed_timeline_scope_correct": true,
+      "html_sha256": "b6ed2fcec6357ead0d27181607527f222e7797abf3daae2c538172fed1a39dff"
+    },
+    {
+      "audit_index": 37,
+      "card_id": "synthesia-2023-04-19-5cb493",
+      "old_theme": "voice",
+      "new_theme": "editor-experience",
+      "source_preserved": true,
+      "review_date_rendered": true,
+      "search_content_correct": true,
+      "reviewed_timeline_scope_correct": true,
+      "html_sha256": "8e858f6273172e71fe84c4729fa883c61100ef06d6c8164c2aa5706e68f784ca"
+    },
+    {
+      "audit_index": 48,
+      "card_id": "google-antigravity-2026-08-07-a5c81a",
+      "old_theme": "reliability-performance",
+      "new_theme": "uncategorized",
+      "source_preserved": true,
+      "review_date_rendered": true,
+      "search_content_correct": true,
+      "reviewed_timeline_scope_correct": true,
+      "html_sha256": "423b58eadd269505a34eed52121d800de162255d25f9e66ba9c0f7b441ddbebf"
+    },
+    {
+      "audit_index": 50,
+      "card_id": "granola-2025-09-17-b15762",
+      "old_theme": "collaboration",
+      "new_theme": "interface-experience",
+      "source_preserved": true,
+      "review_date_rendered": true,
+      "search_content_correct": true,
+      "reviewed_timeline_scope_correct": true,
+      "html_sha256": "9d719a8e8666430539882390c2d4cc0924ea1bdd434d5f130bbf425d7c827f83"
+    },
+    {
+      "audit_index": 62,
+      "card_id": "gamma-2026-10-26-ee0e9b",
+      "old_theme": "presentation-creation",
+      "new_theme": "file-data",
+      "source_preserved": true,
+      "review_date_rendered": true,
+      "search_content_correct": true,
+      "reviewed_timeline_scope_correct": true,
+      "html_sha256": "822ec17ec8db97a5171db4a0ed8b7a006339592fae8d53914e4beac822465945"
+    },
+    {
+      "audit_index": 72,
+      "card_id": "gamma-2025-11-03-7b92f1",
+      "old_theme": "image-generation",
+      "new_theme": "file-data",
+      "source_preserved": true,
+      "review_date_rendered": true,
+      "search_content_correct": true,
+      "reviewed_timeline_scope_correct": true,
+      "html_sha256": "83140bba20cd91cd3584974bd78383726ba88b603a3029473ab07abb92d7860d"
+    }
+  ],
+  "browser_interaction_tested": false,
+  "scope": "Actual generated HTML, search content and timeline membership; no browser accessibility/interaction claim or classifier accuracy result."
+}

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 6654698608585f05b0177b0a48163f4b17299c171110127514323419166f4060
+machine_hash: 0b44b6f60eb296bf94e0d123e06720ea90bac9e80c27331bcec1577fbdcf8c28
 product: notion
 product_name: Notion
 record:
@@ -61,6 +61,8 @@ type: change
 # This feature provides more granular control over database permissions
 
 **Notion** · 2026-03-05 · [[Themes/collaboration|Collaboration]] · [Official source](https://www.notion.com/releases/2026-03-05) · from [[Releases/Notion/notion-2026-03-05-https-www-notion-com-releases-2026-03-05-406c8cec|New “can create pages” database permission]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,7 +88,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
+- Earliest classified record in the tracked set (unreviewed): 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

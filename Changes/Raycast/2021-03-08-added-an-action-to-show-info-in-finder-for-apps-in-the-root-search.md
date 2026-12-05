@@ -1,23 +1,23 @@
 ---
 card_id: raycast-2021-03-08-e9ea1d
 date: '2021-03-08'
-description: 'Raycast · 2021-03-08 · Apps and Integrations: Added an action to show
+description: 'Raycast · 2021-03-08 · Interface Experience: Added an action to show
   info in Finder for apps in the root search'
 diffusion:
-  first_in_tracked: '[[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If
-    you have a recording with each speaker with a different microphone, or saved…]]'
+  first_in_tracked: '[[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed
+    Sidebar]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 815
+  lag_days: 694
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
-  theme: apps-integrations
+  theme: interface-experience
   tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 4f81a5a38efc71f04eee1f211534d4b400695f8a5d3cf0f1447b31ed6636704e
+machine_hash: c5d60f2f55952253b3378bb598938338c1158a9b5277def7a1e82d76250762a5
 product: raycast
 product_name: Raycast
 record:
@@ -37,18 +37,20 @@ record:
   slug: added-an-action-to-show-info-in-finder-for-apps-in-the-root-search
   source_release: raycast-2021-03-08-macos-v1-1-9-0-d997557b
   source_type: raycast_changelog
-  theme: apps-integrations
+  theme: interface-experience
+  theme_resolution: semantic-boundary-review-v1
   title: Added an action to show info in Finder for apps in the root search
   type: change
 related_changes:
-- '[[Changes/Raycast/2020-12-22-floating-notes|Floating Notes]]'
-- '[[Changes/Raycast/2021-01-20-2-apps-and-integrations-changes-in-raycast-macos-v1-1-6-0|2
-  Apps and Integrations changes in Raycast macos-v1 1.6.0]]'
-- '[[Changes/Raycast/2021-02-18-jira-added-an-action-to-copy-issue-key-and-title|Jira:
-  Added an action to copy issue key and title]]'
+- '[[Changes/Descript/2021-02-18-now-when-performing-rendering-operations-such-as-export-publishing-or-flatten-fi|Use
+  original media when rendering files (by default)]]'
+- '[[Changes/Raycast/2021-02-18-2-interface-experience-changes-in-raycast-macos-v1-1-8-0|2
+  Interface Experience changes in Raycast macos-v1 1.8.0]]'
+- '[[Changes/Raycast/2021-03-08-navigation-pressing-the-delete-backspace-key-to-go-back-now-also-work-on-screens|Navigation:
+  Pressing the delete (backspace) key to go back now also work on screens…]]'
 source_release: '[[Releases/Raycast/raycast-2021-03-08-macos-v1-1-9-0-d997557b|raycast-2021-03-08-macos-v1-1-9-0-d997557b]]'
 source_type: raycast_changelog
-theme: apps-integrations
+theme: interface-experience
 title: Added an action to show info in Finder for apps in the root search
 type: change
 ---
@@ -56,7 +58,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # Added an action to show info in Finder for apps in the root search
 
-**Raycast** · 2021-03-08 · [[Themes/apps-integrations|Apps and Integrations]] · [Official source](https://www.raycast.com/changelog/macos-v1/1-9-0) · from [[Releases/Raycast/raycast-2021-03-08-macos-v1-1-9-0-d997557b|Raycast macos-v1 1.9.0]]
+**Raycast** · 2021-03-08 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://www.raycast.com/changelog/macos-v1/1-9-0) · from [[Releases/Raycast/raycast-2021-03-08-macos-v1-1-9-0-d997557b|Raycast macos-v1 1.9.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -77,16 +81,16 @@ type: change
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Apps and Integrations
+## Nearby in Interface Experience
 
-- Earlier: 2021-02-18 · Raycast · [[Changes/Raycast/2021-02-18-jira-added-an-action-to-copy-issue-key-and-title|Jira: Added an action to copy issue key and title]]
-- Later: 2021-04-13 · Raycast · [[Changes/Raycast/2021-04-13-2-apps-and-integrations-changes-in-raycast-macos-v1-1-12-0|2 Apps and Integrations changes in Raycast macos-v1 1.12.0]]
+- Earlier: 2021-02-18 · Raycast · [[Changes/Raycast/2021-02-18-2-interface-experience-changes-in-raycast-macos-v1-1-8-0|2 Interface Experience changes in Raycast macos-v1 1.8.0]]
+- Later: 2021-03-10 · Notion · [[Changes/Notion/2021-03-10-organize-your-shred-pages|Organize your shred pages 🧹]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

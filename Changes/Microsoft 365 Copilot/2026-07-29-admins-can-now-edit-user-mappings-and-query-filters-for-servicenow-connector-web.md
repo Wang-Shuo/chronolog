@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 401af0aa218e5e0a4e4b0439220792b62c873ec441aa76c9a8d170234d8583a6
+machine_hash: f1169cd17592352f95a97cc8e8c429a1007b007152521c2ecbcfd569554cae98
 product: microsoft-365-copilot
 product_name: Microsoft 365 Copilot
 record:
@@ -70,6 +70,8 @@ type: change
 # Admins can now edit user mappings and query filters for ServiceNow Connector…
 
 **Microsoft 365 Copilot** · 2026-07-29 · [[Themes/apps-integrations|Apps and Integrations]] · Launch · [Official source](https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes#july-29-2026) · from [[Releases/Microsoft 365 Copilot/microsoft-365-copilot-2026-07-29-2026-07-29-599fab6b|Microsoft 365 Copilot updates — 2026-07-29]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -96,13 +98,13 @@ type: change
 ## Nearby in Apps and Integrations
 
 - Earlier: 2026-07-29 · Lovable · [[Changes/Lovable/2026-07-29-app-chat-connectors-amazon-redshift-and-microsoft-fabric|App + chat connectors: Amazon Redshift and Microsoft Fabric]]
-- Later: 2026-07-30 · GitHub Copilot CLI · [[Changes/GitHub Copilot CLI/2026-07-30-2-apps-and-integrations-changes-in-v1-0-76|2 Apps and Integrations changes in v1.0.76]]
+- Later: 2026-07-29 · Windsurf · [[Changes/Windsurf/2026-07-29-devin-desktop|Devin Desktop]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

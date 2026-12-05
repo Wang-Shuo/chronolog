@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: launch
-machine_hash: d79a051ec6a55d0b1cdfc8e55234326ca8e4ba0393446612754096b8531f028b
+machine_hash: 8d79621d8c77d7777865e5b21a061abfc58756d27b343781a904ff9a3f9732af
 product: microsoft-365-copilot
 product_name: Microsoft 365 Copilot
 record:
@@ -63,6 +63,8 @@ type: change
 # Generate icons using AI in Agent Builder [Windows…
 
 **Microsoft 365 Copilot** · 2026-01-27 · [[Themes/agent-mode|Agent Mode]] · Launch · [Official source](https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes#january-27-2026) · from [[Releases/Microsoft 365 Copilot/microsoft-365-copilot-2026-01-27-2026-01-27-d9e1a54f|Microsoft 365 Copilot updates — 2026-01-27]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -95,7 +97,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

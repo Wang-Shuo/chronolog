@@ -3,7 +3,7 @@ created: '2018-11-16'
 date: '2026-11-06'
 description: Cross-product timeline of Multimodal Input changes in Aider, AnythingLLM,
   ChatGPT, Claude Code, Cline, Codex CLI, Cursor, DeepSeek API, Descript, Devin, Dify…
-machine_hash: 049f657a87bc68be54bf02b0f979a9e0f1e4bff35f9e55537c82c01f6d1e7ff4
+machine_hash: baffcc07eabbcf7eab9a2cbea7f793f74688c268c0f6b927215ce3ff17a8a83a
 modified: '2026-11-06'
 products_involved:
 - Aider
@@ -35,10 +35,8 @@ products_involved:
 - OpenHands
 - Raycast
 - Recraft
-- Replit
 - Runway
 - Suno
-- Superwhisper
 - Synthesia
 publication: active
 status: official
@@ -52,7 +50,9 @@ title: Multimodal Input
 <!-- chronolog:begin region="header" -->
 # Multimodal Input
 
-304 tracked changes across Aider, AnythingLLM, ChatGPT, Claude Code, Cline, Codex CLI, Cursor, DeepSeek API, Descript, Devin, Dify, ElevenLabs, Gemini, Gemini CLI, GitHub Copilot CLI, HeyGen, Kimi Code, Krea, LM Studio, Manus, Microsoft 365 Copilot, Midjourney, Notion, Ollama, Open WebUI, OpenClaw, OpenHands, Raycast, Recraft, Replit, Runway, Suno, Superwhisper and Synthesia · 2018-11-16 → 2026-11-06 · OpenClaw averages 18.4 cards per release, Microsoft 365 Copilot 11.2, ElevenLabs 8.1, Codex CLI 8.0, Open WebUI 7.6, Gemini CLI 7.5, Devin 7.5, AnythingLLM 7.3, Dify 7.2, Claude Code 7.0, GitHub Copilot CLI 6.3, HeyGen 5.3, Raycast 5.2, Replit 4.9, Kimi Code 4.5, Cursor 4.0, OpenHands 3.8, Aider 3.7, Notion 3.6, LM Studio 3.3, Cline 3.0, Krea 3.0, Ollama 3.0, Descript 2.9, Midjourney 2.7, Suno 2.1, Superwhisper 2.1, Recraft 1.8, ChatGPT 1.7, Gemini 1.5, Manus 1.2, DeepSeek API 1.1, Runway 1.0, Synthesia 1.0
+297 tracked changes across Aider, AnythingLLM, ChatGPT, Claude Code, Cline, Codex CLI, Cursor, DeepSeek API, Descript, Devin, Dify, ElevenLabs, Gemini, Gemini CLI, GitHub Copilot CLI, HeyGen, Kimi Code, Krea, LM Studio, Manus, Microsoft 365 Copilot, Midjourney, Notion, Ollama, Open WebUI, OpenClaw, OpenHands, Raycast, Recraft, Runway, Suno and Synthesia · 2018-11-16 → 2026-11-06 · OpenClaw averages 18.4 cards per release, Microsoft 365 Copilot 11.2, Codex CLI 8.0, Open WebUI 7.6, Gemini CLI 7.5, ElevenLabs 7.5, Devin 7.5, AnythingLLM 7.2, Dify 7.1, Claude Code 7.0, GitHub Copilot CLI 6.3, Raycast 5.2, HeyGen 5.2, Kimi Code 4.5, Cursor 4.0, OpenHands 3.8, Aider 3.7, Notion 3.6, LM Studio 3.3, Krea 3.0, Cline 3.0, Descript 2.9, Ollama 2.9, Midjourney 2.7, Suno 2.1, Recraft 1.8, ChatGPT 1.7, Gemini 1.5, Manus 1.2, DeepSeek API 1.1, Runway 1.0, Synthesia 1.0
+
+Theme classification: **4 reviewed** · **293 unreviewed candidates**. Classification review does not establish first availability or equivalent capabilities.
 <!-- chronolog:end -->
 
 ## Research summary
@@ -62,26 +62,47 @@ Explore the dated evidence below.
 
 ## Key moments
 <!-- chronolog:begin region="moments" -->
-Selected automatically from launches and standalone announcements.
+No capability evidence has been verified for this theme. Use the timeline to inspect unreviewed archive records.
 
-| Quarter | Aider | AnythingLLM | ChatGPT | Claude Code | Cline | Codex CLI | Cursor | DeepSeek API | Descript | Devin | Dify | ElevenLabs | Gemini | Gemini CLI | GitHub Copilot CLI | HeyGen | Kimi Code | Krea | LM Studio | Manus | Microsoft 365 Copilot | Midjourney | Notion | Ollama | Open WebUI | OpenClaw | OpenHands | Raycast | Recraft | Replit | Runway | Suno | Superwhisper | Synthesia |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| **First in archive** | <time datetime="2024-04-21">2024-04-21</time> [[Changes/Aider/2024-04-21-4-turbo-vision\|--4-turbo-vision]] | <time datetime="2024-10-03">2024-10-03</time> [[Changes/AnythingLLM/2024-10-03-enable-mistral-multimodal-by-timothycarambat-in-https-github-com-mintplex-labs-a\|Enable Mistral Multimodal]] | <time datetime="2023-09-25">2023-09-25</time> [[Changes/ChatGPT/2023-09-25-you-can-now-show-chatgpt-one-or-more-images-troubleshoot-why-your-grill-won-t-st-e42bd6\|Image input will be generally available to Plus users on all platforms]] | <time datetime="2025-12-19">2025-12-19</time> [[Changes/Claude Code/2025-12-19-added-clickable-image-n-links-that-open-attached-images-in-the-default-viewer\|Added clickable Image ♯N links that open attached images in the default viewer]] | <time datetime="2025-07-16">2025-07-16</time> [[Changes/Cline/2025-07-16-add-vision-capability-to-moonshot-v1-by-saoudrizwan-in-https-github-com-cline-cl\|Add vision capability to moonshot v1]] | <time datetime="2026-02-11">2026-02-11</time> [[Changes/Codex CLI/2026-02-11-11336-always-expose-view-image-and-return-unsupported-image-input-error-aibrahim\|♯11336 Always expose view_image and return unsupported image-input error @aibrahim-oai]] | <time datetime="2023-11-27">2023-11-27</time> [[Changes/Cursor/2023-11-27-image-support-in-chat-you-can-now-drag-and-drop-images-into-the-chat-to-send-the\|Image Support in Chat]] | <time datetime="2026-08-21">2026-08-21</time> [[Changes/DeepSeek API/2026-08-21-deepseek-v4-flash-vision-exp-release\|DeepSeek-V4-Flash-Vision-Exp Release]] | <time datetime="2018-11-16">2018-11-16</time> [[Changes/Descript/2018-11-16-descript-now-supports-video\|Video Playback]] | <time datetime="2026-05-17">2026-05-17</time> [[Changes/Devin/2026-05-17-video-recording-download\|Video Recording Download]] | <time datetime="2023-09-19">2023-09-19</time> [[Changes/Dify/2023-09-19-add-video-to-cn-readme-by-crazywoola-in-https-github-com-langgenius-dify-pull-11\|add video to cn readme]] | <time datetime="2025-06-30">2025-06-30</time> [[Changes/ElevenLabs/2025-06-30-elevencreative-studio\|ElevenCreative Studio]] | <time datetime="2023-11-21">2023-11-21</time> [[Changes/Gemini/2023-11-21-expanding-bard-s-understanding-of-youtube-videos\|Expanding Bard’s understanding of YouTube videos]] | <time datetime="2025-07-11">2025-07-11</time> [[Changes/Gemini CLI/2025-07-11-feature-commands-refactor-slash-command-vision-for-the-future-by-abhipatel12-in\|feature(commands) - Refactor Slash Command + Vision For the Future]] | <time datetime="2026-06-23">2026-06-23</time> [[Changes/GitHub Copilot CLI/2026-06-23-clear-queued-tool-images-when-vision-is-disabled\|Clear queued tool images when vision is disabled]] | <time datetime="2025-11-29">2025-11-29</time> [[Changes/HeyGen/2025-11-29-we-ve-redesigned-how-video-translation-works-with-two-distinct-engines-built-for\|We've redesigned how video translation works with two distinct engines built…]] | <time datetime="2026-06-29">2026-06-29</time> [[Changes/Kimi Code/2026-06-29-support-the-anthropic-compatible-protocol-for-kimi-code-including-video-input\|Support the Anthropic-compatible protocol for Kimi Code, including video input]] | <time datetime="2026-08-27">2026-08-27</time> [[Changes/Krea/2026-08-27-seedance-studio\|Seedance Studio]] | <time datetime="2024-10-22">2024-10-22</time> [[Changes/LM Studio/2024-10-22-mac-mlx-vision-bump-mlx-vlm-version-to-0-0-15-support-qwen2vl\|MacMLX Vision Bump mlx-vlm version to 0.0.15, support Qwen2VL]] | <time datetime="2025-06-03">2025-06-03</time> [[Changes/Manus/2025-06-03-manus-transforms-your-prompts-into-complete-stories-structured-sequenced-and-rea\|Introducing Manus video generation]] | <time datetime="2026-07-01">2026-07-01</time> [[Changes/Microsoft 365 Copilot/2026-07-01-multimodal-capture-in-copilot-notebooks-iphone-ios-onenote\|Multimodal capture in Copilot Notebooks (iPhone) iOS (OneNote)]] | <time datetime="2024-12-11">2024-12-11</time> [[Changes/Midjourney/2024-12-11-to-learn-more-about-how-to-use-patchwork-read-through-the-user-guide-and-watch-t\|To learn more about how to use Patchwork, read through the user guide and watch…]] | <time datetime="2020-01-14">2020-01-14</time> [[Changes/Notion/2020-01-14-better-search-quick-find-is-now-faster-more-powerful-and-more-accurate-find-exac\|Better search 🔍 Quick Find is now faster, more powerful, and more accurate]] | <time datetime="2023-12-12">2023-12-12</time> [[Changes/Ollama/2023-12-12-3-multimodal-input-changes-in-v0-1-15\|3 Multimodal Input changes in v0.1.15]] | <time datetime="2024-05-02">2024-05-02</time> [[Changes/Open WebUI/2024-05-02-youtube-rag-pipeline-introduces-dedicated-rag-pipeline-for-youtube-videos-enabli\|📹 Youtube RAG Pipeline]] | <time datetime="2026-07-13">2026-07-13</time> [[Changes/OpenClaw/2026-07-13-19-multimodal-input-changes-in-v2026-7-1\|19 Multimodal Input changes in v2026.7.1]] | <time datetime="2024-09-30">2024-09-30</time> [[Changes/OpenHands/2024-09-30-vision-and-prompt-caching-fixes-by-enyst-in-https-github-com-all-hands-ai-openha\|Vision and prompt caching fixes]] | <time datetime="2023-01-18">2023-01-18</time> [[Changes/Raycast/2023-01-18-calendar-you-can-now-join-cal-com-video-meetings-right-from-raycast\|Calendar: You can now join Cal.com video meetings right from Raycast]] | <time datetime="2026-08-21">2026-08-21</time> [[Changes/Recraft/2026-08-21-create-for-starting-from-scratch-or-working-with-references-including-ai-editing\|Create, for starting from scratch or working with references, including AI…]] | <time datetime="2025-03-28">2025-03-28</time> [[Changes/Replit/2025-03-28-deeplearningai-course-launch\|DeepLearningAI course launch]] | <time datetime="2024-04-05">2024-04-05</time> [[Changes/Runway/2024-04-05-create-presets-to-easily-reuse-gen-2-prompt-text-camera-movements-motion-brushes\|Custom Gen-2 presets]] | <time datetime="2024-10-10">2024-10-10</time> [[Changes/Suno/2024-10-10-tips-for-effective-use\|Tips for Effective Use]] | <time datetime="2024-06-06">2024-06-06</time> [[Changes/Superwhisper/2024-06-06-new-super-mode-experimental-still-see-launch-video\|New Super mode (experimental still - see launch video)]] | <time datetime="2020-11-18">2020-11-18</time> [[Changes/Synthesia/2020-11-18-our-first-version-of-video-backgrounds-is-now-available-for-everyone\|Try video backgrounds!]] |
-| 2026 Q4 | · | · | · | · | · | · | · | · | <time datetime="2026-11-06">2026-11-06</time> [[Changes/Descript/2026-11-06-hand-over-your-brand-guidelines-get-back-a-layout-pack\|Hand over your brand guidelines]] | <time datetime="2026-10-26">2026-10-26</time> [[Changes/Devin/2026-10-26-recording-viewer-opens-on-the-video\|Recording Viewer Opens on the Video]] | · | <time datetime="2026-10-19">2026-10-19</time> [[Changes/ElevenLabs/2026-10-19-video-to-music\|Video to Music]]<br><time datetime="2026-10-12">2026-10-12</time> [[Changes/ElevenLabs/2026-10-12-music\|Music]] | · | · | · | <time datetime="2026-10-13">2026-10-13</time> [[Changes/HeyGen/2026-10-13-create-templates-through-the-api\|Create templates through the API]]<br><time datetime="2026-10-13">2026-10-13</time> [[Changes/HeyGen/2026-10-13-smaller-improvements\|Smaller improvements]] | · | <time datetime="2026-10-24">2026-10-24</time> [[Changes/Krea/2026-10-24-video-upscale-picks-up-where-you-left-off\|Video upscale picks up where you left off]] | · | · | <time datetime="2026-10-27">2026-10-27</time> [[Changes/Microsoft 365 Copilot/2026-10-27-multimodal-capture-in-copilot-notebooks-android-onenote\|Multimodal capture in Copilot Notebooks Android (OneNote)]] | · | · | · | · | · | · | · | · | · | · | · | · | · |
-| 2026 Q3 | · | · | · | · | · | · | · | <time datetime="2026-09-10">2026-09-10</time> [[Changes/DeepSeek API/2026-09-10-deepseek-v4-1-flash-release\|DeepSeek-V4.1-Flash Release]]<br><time datetime="2026-08-21">2026-08-21</time> [[Changes/DeepSeek API/2026-08-21-deepseek-v4-flash-vision-exp-release\|DeepSeek-V4-Flash-Vision-Exp Release]] | <time datetime="2026-09-17">2026-09-17</time> [[Changes/Descript/2026-09-17-no-more-black-first-frame\|No more black first frame]] | · | · | <time datetime="2026-09-14">2026-09-14</time> [[Changes/ElevenLabs/2026-09-14-music\|Music]] | · | · | · | <time datetime="2026-09-04">2026-09-04</time> [[Changes/HeyGen/2026-09-04-brand-system-styling-moves-from-templates-to-ai-studio\|Brand System styling moves from Templates to AI Studio]] | · | <time datetime="2026-09-07">2026-09-07</time> [[Changes/Krea/2026-09-07-realtime-director\|Realtime Director]]<br><time datetime="2026-08-27">2026-08-27</time> [[Changes/Krea/2026-08-27-seedance-studio\|Seedance Studio]] | · | · | <time datetime="2026-09-23">2026-09-23</time> [[Changes/Microsoft 365 Copilot/2026-09-23-vision-in-microsoft-365-copilot-can-analyze-content-shared-on-desktop-screen-and\|Vision in Microsoft 365 Copilot can analyze content shared on desktop screen…]]<br><time datetime="2026-07-01">2026-07-01</time> [[Changes/Microsoft 365 Copilot/2026-07-01-multimodal-capture-in-copilot-notebooks-iphone-ios-onenote\|Multimodal capture in Copilot Notebooks (iPhone) iOS (OneNote)]] | · | · | · | · | · | · | · | · | · | <time datetime="2026-08-18">2026-08-18</time> [[Changes/Runway/2026-08-18-compose-and-blend-images-and-video-together-with-new-compositing-workflow-nodes\|Compositing Nodes]]<br><time datetime="2026-07-14">2026-07-14</time> [[Changes/Runway/2026-07-14-aleph-2-0-is-now-available-through-the-runway-mcp-ask-your-agent-to-edit-videos\|Aleph 2.0 in MCP]] | · | · | <time datetime="2026-08-10">2026-08-10</time> [[Changes/Synthesia/2026-08-10-meet-new-eu-and-california-transparency-rules-with-automatic-c2pa-metadata-conte\|Stay compliant with Content Credentials and AI labels]] |
-| 2026 Q2 | · | · | · | · | · | · | · | · | · | <time datetime="2026-05-17">2026-05-17</time> [[Changes/Devin/2026-05-17-video-recording-download\|Video Recording Download]] | · | · | <time datetime="2026-05-19">2026-05-19</time> [[Changes/Gemini/2026-05-19-gemini-omni-is-your-creative-partner-for-video-creation\|Gemini Omni is your creative partner for video creation]] | · | · | · | archive begins <time datetime="2026-05-26">2026-05-26</time> | archive begins <time datetime="2026-04-14">2026-04-14</time> | · | · | · | · | · | · | · | archive begins <time datetime="2026-06-30">2026-06-30</time> | · | · | · | · | · | · | · | · |
-| 2025 Q4 → 2026 Q1 | · | · | · | archive begins <time datetime="2025-12-19">2025-12-19</time> | · | · | · | · | · | · | · | · | · | · | · | archive begins <time datetime="2025-11-29">2025-11-29</time> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | · | · | archive begins <time datetime="2026-01-13">2026-01-13</time> | · | · | · | · | <span class="not-archived">not archived</span> | · | · | · | · | · | · | · | · |
-| 2025 Q3 | · | · | · | <span class="not-archived">not archived</span> | · | · | · | · | · | · | · | · | · | · | archive begins <time datetime="2025-09-26">2025-09-26</time> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | · | · | <span class="not-archived">not archived</span> | <time datetime="2025-09-04">2025-09-04</time> [[Changes/Midjourney/2025-09-04-we-re-launching-an-early-version-of-our-style-explorer-today-it-s-like-the-video\|Midjourney launches an early version of our style explorer today]]<br><time datetime="2025-08-13">2025-08-13</time> [[Changes/Midjourney/2025-08-13-we-ve-changed-the-thumbnails-on-video-jobs-so-they-show-the-last-frame\|Midjourney changes the thumbnails on video jobs so they show the last frame]] | · | · | · | <span class="not-archived">not archived</span> | · | · | · | · | · | · | · | · |
-| 2025 Q2 | · | · | · | <span class="not-archived">not archived</span> | · | archive begins <time datetime="2025-06-30">2025-06-30</time> | · | · | · | · | · | · | · | archive begins <time datetime="2025-06-28">2025-06-28</time> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | · | <time datetime="2025-06-03">2025-06-03</time> [[Changes/Manus/2025-06-03-manus-transforms-your-prompts-into-complete-stories-structured-sequenced-and-rea\|Introducing Manus video generation]] | <span class="not-archived">not archived</span> | · | · | · | · | <span class="not-archived">not archived</span> | · | · | · | · | · | · | · | · |
-| 2025 Q1 | · | · | · | <span class="not-archived">not archived</span> | · | <span class="not-archived">not archived</span> | · | · | · | · | · | · | · | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | · | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | · | · | · | · | <span class="not-archived">not archived</span> | · | · | archive begins <time datetime="2025-01-10">2025-01-10</time> | <time datetime="2025-03-28">2025-03-28</time> [[Changes/Replit/2025-03-28-deeplearningai-course-launch\|DeepLearningAI course launch]] | · | · | · | · |
-| 2024 Q2 → 2024 Q4 | · | archive begins <time datetime="2024-07-26">2024-07-26</time> | · | <span class="not-archived">not archived</span> | archive begins <time datetime="2024-07-28">2024-07-28</time> | <span class="not-archived">not archived</span> | · | archive begins <time datetime="2024-05-17">2024-05-17</time> | · | archive begins <time datetime="2024-05-13">2024-05-13</time> | · | archive begins <time datetime="2024-10-13">2024-10-13</time> | · | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | archive begins <time datetime="2024-10-22">2024-10-22</time> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | · | · | · | · | <span class="not-archived">not archived</span> | archive begins <time datetime="2024-06-04">2024-06-04</time> | · | <span class="not-archived">not archived</span> | archive begins <time datetime="2024-12-13">2024-12-13</time> | · | · | · | · |
-| 2024 Q1 | · | <span class="not-archived">not archived</span> | · | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | · | <span class="not-archived">not archived</span> | · | <span class="not-archived">not archived</span> | · | <span class="not-archived">not archived</span> | · | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | archive begins <time datetime="2024-03-07">2024-03-07</time> | · | · | archive begins <time datetime="2024-02-23">2024-02-23</time> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | · | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | archive begins <time datetime="2024-01-08">2024-01-08</time> | · | · | <time datetime="2024-02-19">2024-02-19</time> [[Changes/Synthesia/2024-02-19-today-we-are-introducing-layers-another-nice-feature-to-help-you-edit-the-video\|Layers: now easier to select and edit]] |
-| 2023 Q4 | · | <span class="not-archived">not archived</span> | · | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | · | <span class="not-archived">not archived</span> | · | <span class="not-archived">not archived</span> | · | <span class="not-archived">not archived</span> | · | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | · | · | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <time datetime="2023-11-29">2023-11-29</time> [[Changes/Raycast/2023-11-29-camera-preview\|Camera Preview]] | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | archive begins <time datetime="2023-12-23">2023-12-23</time> | · | · |
-| 2023 Q3 | · | <span class="not-archived">not archived</span> | <time datetime="2023-09-25">2023-09-25</time> [[Changes/ChatGPT/2023-09-25-you-can-now-show-chatgpt-one-or-more-images-troubleshoot-why-your-grill-won-t-st-e42bd6\|Image input will be generally available to Plus users on all platforms]] | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | · | <span class="not-archived">not archived</span> | · | <span class="not-archived">not archived</span> | · | <span class="not-archived">not archived</span> | · | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | · | archive begins <time datetime="2023-07-08">2023-07-08</time> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | · | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | archive begins <time datetime="2023-08-03">2023-08-03</time> | · |
-| 2021 Q3 → 2023 Q2 | archive begins <time datetime="2023-06-07">2023-06-07</time> | <span class="not-archived">not archived</span> | archive begins <time datetime="2022-12-15">2022-12-15</time> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | archive begins <time datetime="2023-03-14">2023-03-14</time> | <span class="not-archived">not archived</span> | · | <span class="not-archived">not archived</span> | archive begins <time datetime="2023-05-15">2023-05-15</time> | <span class="not-archived">not archived</span> | archive begins <time datetime="2023-04-10">2023-04-10</time> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | · | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | · | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | · |
-| 2021 Q2 | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | · | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <time datetime="2021-05-13">2021-05-13</time> [[Changes/Notion/2021-05-13-notion-s-api-is-now-in-public-beta\|Notion's API is now in public beta!]] | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | · | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | · |
+<details class="disclosure">
+<summary>Earliest classified records (unreviewed archive index)</summary>
 
-First in archive: each product's earliest tracked change in this theme. "·" marks a quarter without a key moment, and "not archived" a quarter before the product's archive begins. Archives begin: Aider 2023-06-07 · AnythingLLM 2024-07-26 · ChatGPT 2022-12-15 · Claude Code 2025-12-19 · Cline 2024-07-28 · Codex CLI 2025-06-30 · Cursor 2023-03-14 · DeepSeek API 2024-05-17 · Descript 2018-07-07 · Devin 2024-05-13 · Dify 2023-05-15 · ElevenLabs 2024-10-13 · Gemini 2023-04-10 · Gemini CLI 2025-06-28 · GitHub Copilot CLI 2025-09-26 · HeyGen 2025-11-29 · Kimi Code 2026-05-26 · Krea 2026-04-14 · LM Studio 2024-10-22 · Manus 2025-05-11 · Microsoft 365 Copilot 2026-01-13 · Midjourney 2024-03-07 · Notion 2020-01-09 · Ollama 2023-07-08 · Open WebUI 2024-02-23 · OpenClaw 2026-06-30 · OpenHands 2024-06-04 · Raycast 2020-08-03 · Recraft 2025-01-10 · Replit 2024-12-13 · Runway 2024-01-08 · Suno 2023-12-23 · Superwhisper 2023-08-03 · Synthesia 2020-10-13.
+These are the earliest records assigned to this theme, including fixes and digests. Classification alone does not verify a capability or its first availability.
+
+- Aider: 2024-04-21 · [[Changes/Aider/2024-04-21-4-turbo-vision|--4-turbo-vision]]
+- AnythingLLM: 2024-10-03 · [[Changes/AnythingLLM/2024-10-03-enable-mistral-multimodal-by-timothycarambat-in-https-github-com-mintplex-labs-a|Enable Mistral Multimodal]]
+- ChatGPT: 2023-09-25 · [[Changes/ChatGPT/2023-09-25-you-can-now-show-chatgpt-one-or-more-images-troubleshoot-why-your-grill-won-t-st-e42bd6|Image input will be generally available to Plus users on all platforms]]
+- Claude Code: 2025-12-19 · [[Changes/Claude Code/2025-12-19-added-clickable-image-n-links-that-open-attached-images-in-the-default-viewer|Added clickable Image ♯N links that open attached images in the default viewer]]
+- Cline: 2025-07-16 · [[Changes/Cline/2025-07-16-add-vision-capability-to-moonshot-v1-by-saoudrizwan-in-https-github-com-cline-cl|Add vision capability to moonshot v1]]
+- Codex CLI: 2026-02-11 · [[Changes/Codex CLI/2026-02-11-11336-always-expose-view-image-and-return-unsupported-image-input-error-aibrahim|♯11336 Always expose view_image and return unsupported image-input error @aibrahim-oai]]
+- Cursor: 2023-11-27 · [[Changes/Cursor/2023-11-27-image-support-in-chat-you-can-now-drag-and-drop-images-into-the-chat-to-send-the|Image Support in Chat]]
+- DeepSeek API: 2026-08-21 · [[Changes/DeepSeek API/2026-08-21-deepseek-v4-flash-vision-exp-release|DeepSeek-V4-Flash-Vision-Exp Release]]
+- Descript: 2018-11-16 · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
+- Devin: 2026-05-17 · [[Changes/Devin/2026-05-17-video-recording-download|Video Recording Download]]
+- Dify: 2023-09-19 · [[Changes/Dify/2023-09-19-add-video-to-cn-readme-by-crazywoola-in-https-github-com-langgenius-dify-pull-11|add video to cn readme]]
+- ElevenLabs: 2025-06-30 · [[Changes/ElevenLabs/2025-06-30-elevencreative-studio|ElevenCreative Studio]]
+- Gemini: 2023-11-21 · [[Changes/Gemini/2023-11-21-expanding-bard-s-understanding-of-youtube-videos|Expanding Bard’s understanding of YouTube videos]]
+- Gemini CLI: 2025-07-11 · [[Changes/Gemini CLI/2025-07-11-feature-commands-refactor-slash-command-vision-for-the-future-by-abhipatel12-in|feature(commands) - Refactor Slash Command + Vision For the Future]]
+- GitHub Copilot CLI: 2026-06-23 · [[Changes/GitHub Copilot CLI/2026-06-23-clear-queued-tool-images-when-vision-is-disabled|Clear queued tool images when vision is disabled]]
+- HeyGen: 2025-11-29 · [[Changes/HeyGen/2025-11-29-we-ve-redesigned-how-video-translation-works-with-two-distinct-engines-built-for|We've redesigned how video translation works with two distinct engines built…]]
+- Kimi Code: 2026-06-29 · [[Changes/Kimi Code/2026-06-29-support-the-anthropic-compatible-protocol-for-kimi-code-including-video-input|Support the Anthropic-compatible protocol for Kimi Code, including video input]]
+- Krea: 2026-08-27 · [[Changes/Krea/2026-08-27-seedance-studio|Seedance Studio]]
+- LM Studio: 2024-10-22 · [[Changes/LM Studio/2024-10-22-mac-mlx-vision-bump-mlx-vlm-version-to-0-0-15-support-qwen2vl|MacMLX Vision Bump mlx-vlm version to 0.0.15, support Qwen2VL]]
+- Manus: 2025-06-03 · [[Changes/Manus/2025-06-03-manus-transforms-your-prompts-into-complete-stories-structured-sequenced-and-rea|Introducing Manus video generation]]
+- Microsoft 365 Copilot: 2026-04-07 · [[Changes/Microsoft 365 Copilot/2026-04-07-smarter-answers-with-embedded-image-understanding-windows-microsoft-365-copilot|Smarter answers with embedded image understanding…]]
+- Midjourney: 2024-12-11 · [[Changes/Midjourney/2024-12-11-to-learn-more-about-how-to-use-patchwork-read-through-the-user-guide-and-watch-t|To learn more about how to use Patchwork, read through the user guide and watch…]]
+- Notion: 2020-01-14 · [[Changes/Notion/2020-01-14-better-search-quick-find-is-now-faster-more-powerful-and-more-accurate-find-exac|Better search 🔍 Quick Find is now faster, more powerful, and more accurate]]
+- Ollama: 2023-12-12 · [[Changes/Ollama/2023-12-12-3-multimodal-input-changes-in-v0-1-15|3 Multimodal Input changes in v0.1.15]]
+- Open WebUI: 2024-05-02 · [[Changes/Open WebUI/2024-05-02-youtube-rag-pipeline-introduces-dedicated-rag-pipeline-for-youtube-videos-enabli|📹 Youtube RAG Pipeline]]
+- OpenClaw: 2026-07-13 · [[Changes/OpenClaw/2026-07-13-19-multimodal-input-changes-in-v2026-7-1|19 Multimodal Input changes in v2026.7.1]]
+- OpenHands: 2024-09-30 · [[Changes/OpenHands/2024-09-30-vision-and-prompt-caching-fixes-by-enyst-in-https-github-com-all-hands-ai-openha|Vision and prompt caching fixes]]
+- Raycast: 2023-01-18 · [[Changes/Raycast/2023-01-18-calendar-you-can-now-join-cal-com-video-meetings-right-from-raycast|Calendar: You can now join Cal.com video meetings right from Raycast]]
+- Recraft: 2026-08-21 · [[Changes/Recraft/2026-08-21-create-for-starting-from-scratch-or-working-with-references-including-ai-editing|Create, for starting from scratch or working with references, including AI…]]
+- Runway: 2024-04-05 · [[Changes/Runway/2024-04-05-create-presets-to-easily-reuse-gen-2-prompt-text-camera-movements-motion-brushes|Custom Gen-2 presets]]
+- Suno: 2024-10-10 · [[Changes/Suno/2024-10-10-tips-for-effective-use|Tips for Effective Use]]
+- Synthesia: 2020-11-18 · [[Changes/Synthesia/2020-11-18-our-first-version-of-video-backgrounds-is-now-available-for-everyone|Try video backgrounds!]]
+
+</details>
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="scope" -->
@@ -95,10 +116,6 @@ Scope: tracked-products-only. Entries show same-theme chronology; they do not es
 
 ## Timeline
 <!-- chronolog:begin region="timeline" -->
-<div class="timeline">
-
-Launches, expansions, pricing and policy changes and standalone announcements come first in each year; fixes, digests and other changes are folded beneath them.
-
 <fieldset class="timeline-filter">
 <legend>Show</legend>
 <label><input type="radio" name="timeline-product" id="tl-only-all" checked> All</label>
@@ -131,15 +148,62 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 <label><input type="radio" name="timeline-product" id="tl-only-27"> OpenHands</label>
 <label><input type="radio" name="timeline-product" id="tl-only-28"> Raycast</label>
 <label><input type="radio" name="timeline-product" id="tl-only-29"> Recraft</label>
-<label><input type="radio" name="timeline-product" id="tl-only-30"> Replit</label>
-<label><input type="radio" name="timeline-product" id="tl-only-31"> Runway</label>
-<label><input type="radio" name="timeline-product" id="tl-only-32"> Suno</label>
-<label><input type="radio" name="timeline-product" id="tl-only-33"> Superwhisper</label>
-<label><input type="radio" name="timeline-product" id="tl-only-34"> Synthesia</label>
+<label><input type="radio" name="timeline-product" id="tl-only-30"> Runway</label>
+<label><input type="radio" name="timeline-product" id="tl-only-31"> Suno</label>
+<label><input type="radio" name="timeline-product" id="tl-only-32"> Synthesia</label>
 </fieldset>
 
+### Reviewed classifications
+
+<div class="timeline">
+
+Launches, expansions, pricing and policy changes and standalone announcements come first in each year; fixes, digests and other changes are folded beneath them.
+
+<details class="disclosure" open>
+<summary>2026 · 3 entries (Microsoft 365 Copilot 1 · OpenClaw 2)</summary>
+
+**2026-09**
+
+- 2026-09-19 · <span class="tl-product tl-p26">**OpenClaw**</span> · [[Changes/OpenClaw/2026-09-19-you-can-now-ask-btw-side-questions-about-photos-attached-to-the-current-message|Ask /btw side questions about photos attached to the current message when using…]] · Change
+
+**2026-04**
+
+- 2026-04-07 · <span class="tl-product tl-p21">**Microsoft 365 Copilot**</span> · [[Changes/Microsoft 365 Copilot/2026-04-07-smarter-answers-with-embedded-image-understanding-windows-microsoft-365-copilot|Smarter answers with embedded image understanding…]] · Launch
+
 <details class="disclosure">
-<summary>2026 · 142 entries (AnythingLLM 1 · Claude Code 1 · Codex CLI 2 · DeepSeek API 2 · Descript 9 · Devin 2 · Dify 4 · ElevenLabs 18 · Gemini 1 · Gemini CLI 1 · GitHub Copilot CLI 1 · HeyGen 43 · Kimi Code 1 · Krea 5 · Microsoft 365 Copilot 3 · Ollama 9 · Open WebUI 6 · OpenClaw 13 · OpenHands 1 · Raycast 2 · Recraft 1 · Runway 8 · Synthesia 8)</summary>
+<summary>Fixes, digests and other changes · 1 (OpenClaw 1)</summary>
+
+**2026-09**
+
+- 2026-09-11 · <span class="tl-product tl-p26">**OpenClaw**</span> · [[Changes/OpenClaw/2026-09-11-the-bundled-video-frames-skill-and-its-helper-script-have-been-removed-if-you-us|The bundled video-frames skill and its helper script have been removed]] · Change
+
+</details>
+
+</details>
+
+<details class="disclosure" open>
+<summary>2024 · 1 entry (Open WebUI 1)</summary>
+
+**2024-12**
+
+- 2024-12-25 · <span class="tl-product tl-p25">**Open WebUI**</span> · [[Changes/Open WebUI/2024-12-25-quick-screen-capture-button-effortlessly-capture-your-screen-with-a-single-click|📸 Quick Screen Capture Button]] · Change
+
+</details>
+
+</div>
+
+<details class="disclosure">
+
+<summary>Unreviewed archive candidates · 293</summary>
+
+These automatic theme suggestions may be incorrect. Use their official excerpts to assess relevance; they are excluded from the reviewed timeline and capability comparison.
+
+<div class="timeline">
+
+Launches, expansions, pricing and policy changes and standalone announcements come first in each year; fixes, digests and other changes are folded beneath them.
+
+<details class="disclosure">
+<summary>2026 · 135 entries (Claude Code 1 · Codex CLI 2 · DeepSeek API 1 · Descript 9 · Devin 2 · Dify 4 · ElevenLabs 18 · Gemini 1 · Gemini CLI 1 · GitHub Copilot CLI 1 · HeyGen 42 · Kimi Code 1 · Krea 4 · Microsoft 365 Copilot 3 · Ollama 8 · Open WebUI 6 · OpenClaw 11 · OpenHands 1 · Raycast 2 · Recraft 1 · Runway 8 · Synthesia 8)</summary>
 
 **2026-11**
 
@@ -150,7 +214,6 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 
 - 2026-10-27 · <span class="tl-product tl-p21">**Microsoft 365 Copilot**</span> · [[Changes/Microsoft 365 Copilot/2026-10-27-multimodal-capture-in-copilot-notebooks-android-onenote|Multimodal capture in Copilot Notebooks Android (OneNote)]] · Launch
 - 2026-10-26 · <span class="tl-product tl-p10">**Devin**</span> · [[Changes/Devin/2026-10-26-recording-viewer-opens-on-the-video|Recording Viewer Opens on the Video]] · Launch
-- 2026-10-24 · <span class="tl-product tl-p18">**Krea**</span> · [[Changes/Krea/2026-10-24-video-upscale-picks-up-where-you-left-off|Video upscale picks up where you left off]] · Launch
 - 2026-10-19 · <span class="tl-product tl-p12">**ElevenLabs**</span> · [[Changes/ElevenLabs/2026-10-19-video-to-music|Video to Music]] · Launch
 - 2026-10-19 · <span class="tl-product tl-p12">**ElevenLabs**</span> · [[Changes/ElevenLabs/2026-10-19-music|Music]] · Launch
 - 2026-10-13 · <span class="tl-product tl-p16">**HeyGen**</span> · [[Changes/HeyGen/2026-10-13-smaller-improvements|Smaller improvements]] · Launch
@@ -162,7 +225,6 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 - 2026-09-23 · <span class="tl-product tl-p21">**Microsoft 365 Copilot**</span> · [[Changes/Microsoft 365 Copilot/2026-09-23-vision-in-microsoft-365-copilot-can-analyze-content-shared-on-desktop-screen-and|Vision in Microsoft 365 Copilot can analyze content shared on desktop screen…]] · Launch
 - 2026-09-17 · <span class="tl-product tl-p9">**Descript**</span> · [[Changes/Descript/2026-09-17-no-more-black-first-frame|No more black first frame]] · Launch
 - 2026-09-14 · <span class="tl-product tl-p12">**ElevenLabs**</span> · [[Changes/ElevenLabs/2026-09-14-music|Music]] · Launch
-- 2026-09-10 · <span class="tl-product tl-p8">**DeepSeek API**</span> · [[Changes/DeepSeek API/2026-09-10-deepseek-v4-1-flash-release|DeepSeek-V4.1-Flash Release]] · Launch
 - 2026-09-07 · <span class="tl-product tl-p18">**Krea**</span> · [[Changes/Krea/2026-09-07-realtime-director|Realtime Director]] · Launch
 - 2026-09-04 · <span class="tl-product tl-p16">**HeyGen**</span> · [[Changes/HeyGen/2026-09-04-brand-system-styling-moves-from-templates-to-ai-studio|Brand System styling moves from Templates to AI Studio]] · Launch
 - 2026-09-04 · <span class="tl-product tl-p16">**HeyGen**</span> · [[Changes/HeyGen/2026-09-04-in-ai-studio|In AI Studio]] · Launch
@@ -174,18 +236,18 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 - 2026-08-27 · <span class="tl-product tl-p18">**Krea**</span> · [[Changes/Krea/2026-08-27-seedance-studio|Seedance Studio]] · Launch
 - 2026-08-21 · <span class="tl-product tl-p8">**DeepSeek API**</span> · [[Changes/DeepSeek API/2026-08-21-deepseek-v4-flash-vision-exp-release|DeepSeek-V4-Flash-Vision-Exp Release]] · Launch
 - 2026-08-20 · <span class="tl-product tl-p16">**HeyGen**</span> · [[Changes/HeyGen/2026-08-20-why-it-matters|Why it matters]] · Launch
-- 2026-08-18 · <span class="tl-product tl-p31">**Runway**</span> · [[Changes/Runway/2026-08-18-compose-and-blend-images-and-video-together-with-new-compositing-workflow-nodes|Compositing Nodes]] · Change
+- 2026-08-18 · <span class="tl-product tl-p30">**Runway**</span> · [[Changes/Runway/2026-08-18-compose-and-blend-images-and-video-together-with-new-compositing-workflow-nodes|Compositing Nodes]] · Change
 - 2026-08-17 · <span class="tl-product tl-p12">**ElevenLabs**</span> · [[Changes/ElevenLabs/2026-08-17-python-sdk|Python SDK]] · Launch
 - 2026-08-17 · <span class="tl-product tl-p12">**ElevenLabs**</span> · [[Changes/ElevenLabs/2026-08-17-javascript-sdk|JavaScript SDK]] · Launch
 - 2026-08-17 · <span class="tl-product tl-p12">**ElevenLabs**</span> · [[Changes/ElevenLabs/2026-08-17-elevencreative-fd6a14|ElevenCreative]] · Launch
-- 2026-08-10 · <span class="tl-product tl-p34">**Synthesia**</span> · [[Changes/Synthesia/2026-08-10-meet-new-eu-and-california-transparency-rules-with-automatic-c2pa-metadata-conte|Stay compliant with Content Credentials and AI labels]] · Launch
+- 2026-08-10 · <span class="tl-product tl-p32">**Synthesia**</span> · [[Changes/Synthesia/2026-08-10-meet-new-eu-and-california-transparency-rules-with-automatic-c2pa-metadata-conte|Stay compliant with Content Credentials and AI labels]] · Launch
 - 2026-08-07 · <span class="tl-product tl-p16">**HeyGen**</span> · [[Changes/HeyGen/2026-08-07-multilingual-embed-player|Multilingual embed player]] · Launch
 - 2026-08-07 · <span class="tl-product tl-p16">**HeyGen**</span> · [[Changes/HeyGen/2026-08-07-script-customization-on-ppt-pdf-to-video|Script customization on PPT / PDF to video]] · Launch
 - 2026-08-07 · <span class="tl-product tl-p16">**HeyGen**</span> · [[Changes/HeyGen/2026-08-07-caption-clarity-in-download-modal|Caption clarity in download modal]] · Launch
 
 **2026-07**
 
-- 2026-07-14 · <span class="tl-product tl-p31">**Runway**</span> · [[Changes/Runway/2026-07-14-aleph-2-0-is-now-available-through-the-runway-mcp-ask-your-agent-to-edit-videos|Aleph 2.0 in MCP]] · Launch
+- 2026-07-14 · <span class="tl-product tl-p30">**Runway**</span> · [[Changes/Runway/2026-07-14-aleph-2-0-is-now-available-through-the-runway-mcp-ask-your-agent-to-edit-videos|Aleph 2.0 in MCP]] · Launch
 - 2026-07-08 · <span class="tl-product tl-p16">**HeyGen**</span> · [[Changes/HeyGen/2026-07-08-video-translation-flow-re-design|Video Translation Flow Re-Design]] · Launch
 - 2026-07-01 · <span class="tl-product tl-p21">**Microsoft 365 Copilot**</span> · [[Changes/Microsoft 365 Copilot/2026-07-01-multimodal-capture-in-copilot-notebooks-iphone-ios-onenote|Multimodal capture in Copilot Notebooks (iPhone) iOS (OneNote)]] · Launch
 
@@ -225,7 +287,7 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 - 2026-02-20 · <span class="tl-product tl-p16">**HeyGen**</span> · [[Changes/HeyGen/2026-02-20-heygen-s-homepage-has-been-redesigned-to-help-you-start-the-right-video-workflow|Introducing the redesigned homepage]] · Launch
 
 <details class="disclosure">
-<summary>Fixes, digests and other changes · 89 (AnythingLLM 1 · Claude Code 1 · Codex CLI 2 · Descript 2 · Dify 4 · ElevenLabs 2 · Gemini CLI 1 · GitHub Copilot CLI 1 · HeyGen 27 · Kimi Code 1 · Krea 2 · Ollama 9 · Open WebUI 6 · OpenClaw 13 · OpenHands 1 · Raycast 2 · Recraft 1 · Runway 6 · Synthesia 7)</summary>
+<summary>Fixes, digests and other changes · 84 (Claude Code 1 · Codex CLI 2 · Descript 2 · Dify 4 · ElevenLabs 2 · Gemini CLI 1 · GitHub Copilot CLI 1 · HeyGen 26 · Kimi Code 1 · Krea 2 · Ollama 8 · Open WebUI 6 · OpenClaw 11 · OpenHands 1 · Raycast 2 · Recraft 1 · Runway 6 · Synthesia 7)</summary>
 
 **2026-11**
 
@@ -241,26 +303,24 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 - 2026-10-26 · <span class="tl-product tl-p18">**Krea**</span> · [[Changes/Krea/2026-10-26-the-krea-3-home-page-no-longer-crashes-when-you-open-image-video-or-enhancer|The Krea 3 home page no longer crashes when you open Image, Video, or Enhancer]] · Change
 - 2026-10-24 · <span class="tl-product tl-p18">**Krea**</span> · [[Changes/Krea/2026-10-24-reuse-parameters-on-the-video-tool-no-longer-crashes|Reuse parameters on the Video tool no longer crashes]] · Change
 - 2026-10-22 · <span class="tl-product tl-p26">**OpenClaw**</span> · [[Changes/OpenClaw/2026-10-22-linux-camera-discovery-now-reports-an-unreadable-device-folder-as-an-error-inste|Linux camera discovery now reports an unreadable device folder as an error instead…]] · Change
-- 2026-10-21 · <span class="tl-product tl-p34">**Synthesia**</span> · [[Changes/Synthesia/2026-10-21-feature-synthesia-avatars-in-your-syren-videos-and-pick-preview-or-describe-your|Choose Synthesia Avatars for your Syren videos]] · Change
+- 2026-10-21 · <span class="tl-product tl-p32">**Synthesia**</span> · [[Changes/Synthesia/2026-10-21-feature-synthesia-avatars-in-your-syren-videos-and-pick-preview-or-describe-your|Choose Synthesia Avatars for your Syren videos]] · Change
 - 2026-10-13 · <span class="tl-product tl-p16">**HeyGen**</span> · [[Changes/HeyGen/2026-10-13-here-s-what-s-new-in-heygen-this-month-admins-can-now-set-usage-limits-for-each|Here's what's new in HeyGen this month]] · Change
-- 2026-10-13 · <span class="tl-product tl-p26">**OpenClaw**</span> · [[Changes/OpenClaw/2026-10-13-muse-wonder-meta-users-can-select-muse-wonder-with-text-and-image-input-and-max|Muse Wonder. Meta users can select Muse Wonder with text and image input and max thinking]] · Change
 - 2026-10-12 · <span class="tl-product tl-p24">**Ollama**</span> · [[Changes/Ollama/2026-10-12-added-support-for-multimodal-embeddings-through-llama-server|Added support for multimodal embeddings through llama-server]] · Change
 - 2026-10-10 · <span class="tl-product tl-p26">**OpenClaw**</span> · [[Changes/OpenClaw/2026-10-10-video-previews-new-video-previews-can-download-media-before-play|Video previews: New video previews can download media before Play]] · Change
 - 2026-10-09 · <span class="tl-product tl-p28">**Raycast**</span> · [[Changes/Raycast/2026-10-09-five-new-commands-put-everyday-settings-a-few-keystrokes-away-manage-networks-an|Five new commands put everyday settings a few keystrokes away]] · Change
 - 2026-10-09 · <span class="tl-product tl-p28">**Raycast**</span> · [[Changes/Raycast/2026-10-09-system-actions-new-toggle-camera-mute-command-to-quickly-block-or-restore-camera|System Actions : New Toggle Camera Mute command to quickly block or restore camera…]] · Change
 - 2026-10-08 · <span class="tl-product tl-p26">**OpenClaw**</span> · [[Changes/OpenClaw/2026-10-08-feishu-attachments-files-sent-with-captions-or-together-in-feishu-lark-posts-rea|Feishu attachments]] · Change
-- 2026-10-06 · <span class="tl-product tl-p34">**Synthesia**</span> · [[Changes/Synthesia/2026-10-06-say-how-long-you-want-your-video-in-your-prompt-so-the-assistant-plans-an-outlin|Match video length to your prompt]] · Change
+- 2026-10-06 · <span class="tl-product tl-p32">**Synthesia**</span> · [[Changes/Synthesia/2026-10-06-say-how-long-you-want-your-video-in-your-prompt-so-the-assistant-plans-an-outlin|Match video length to your prompt]] · Change
 
 **2026-09**
 
 - 2026-09-30 · <span class="tl-product tl-p26">**OpenClaw**</span> · [[Changes/OpenClaw/2026-09-30-4-multimodal-input-changes-in-v2026-9-7|4 Multimodal Input changes in v2026.9.7]] · Digest
 - 2026-09-29 · <span class="tl-product tl-p24">**Ollama**</span> · [[Changes/Ollama/2026-09-29-clef-27b-and-clef-flash-9b-are-multimodal-requests-can-now-include-images-alongs|Clef (27B) and Clef Flash (9B) are multimodal]] · Change
-- 2026-09-21 · <span class="tl-product tl-p34">**Synthesia**</span> · [[Changes/Synthesia/2026-09-21-preview-an-avatar-s-animations-for-a-single-scene-from-the-editor-so-you-can-rev|Preview individual scenes with fully animated avatars]] · Change
+- 2026-09-21 · <span class="tl-product tl-p32">**Synthesia**</span> · [[Changes/Synthesia/2026-09-21-preview-an-avatar-s-animations-for-a-single-scene-from-the-editor-so-you-can-rev|Preview individual scenes with fully animated avatars]] · Change
 - 2026-09-19 · <span class="tl-product tl-p26">**OpenClaw**</span> · [[Changes/OpenClaw/2026-09-19-the-browser-sidebar-gains-a-download-file-button-for-the-image-video-or-document|The Browser sidebar gains a Download file button for the image, video, or document…]] · Change
 - 2026-09-17 · <span class="tl-product tl-p9">**Descript**</span> · [[Changes/Descript/2026-09-17-looking-for-gabe-s-video-it-s-on-the-way-he-s-in-ny-this-week-at-podcast-movemen|Looking for Gabe’s video?]] · Change
-- 2026-09-17 · <span class="tl-product tl-p31">**Runway**</span> · [[Changes/Runway/2026-09-17-convert-any-video-runway-made-or-not-to-25-30-48-60-120-or-59-94-fps-up-to-4k-an|Enhance Frame Rate]] · Change
-- 2026-09-15 · <span class="tl-product tl-p34">**Synthesia**</span> · [[Changes/Synthesia/2026-09-15-the-assistant-now-adds-curated-ai-video-b-roll-featuring-your-avatar-automatical|Improve videos created by Assistant with curated b-roll]] · Change
-- 2026-09-11 · <span class="tl-product tl-p26">**OpenClaw**</span> · [[Changes/OpenClaw/2026-09-11-the-bundled-video-frames-skill-and-its-helper-script-have-been-removed-if-you-us|The bundled video-frames skill and its helper script have been removed]] · Change
+- 2026-09-17 · <span class="tl-product tl-p30">**Runway**</span> · [[Changes/Runway/2026-09-17-convert-any-video-runway-made-or-not-to-25-30-48-60-120-or-59-94-fps-up-to-4k-an|Enhance Frame Rate]] · Change
+- 2026-09-15 · <span class="tl-product tl-p32">**Synthesia**</span> · [[Changes/Synthesia/2026-09-15-the-assistant-now-adds-curated-ai-video-b-roll-featuring-your-avatar-automatical|Improve videos created by Assistant with curated b-roll]] · Change
 - 2026-09-10 · <span class="tl-product tl-p11">**Dify**</span> · [[Changes/Dify/2026-09-10-3-multimodal-input-changes-in-1-17-1|3 Multimodal Input changes in 1.17.1]] · Digest
 - 2026-09-08 · <span class="tl-product tl-p26">**OpenClaw**</span> · [[Changes/OpenClaw/2026-09-08-provider-adapters-preserve-initial-anthropic-text-and-thinking-keep-images-with|Provider adapters preserve initial Anthropic text and thinking, keep images…]] · Change
 - 2026-09-04 · <span class="tl-product tl-p16">**HeyGen**</span> · [[Changes/HeyGen/2026-09-04-here-s-what-s-new-in-heygen-this-month-admins-can-now-set-usage-limits-for-each|Here's what's new in HeyGen this month]] · Change
@@ -268,11 +328,11 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 
 **2026-08**
 
-- 2026-08-28 · <span class="tl-product tl-p31">**Runway**</span> · [[Changes/Runway/2026-08-28-runway-mcp-now-supports-upgrading-your-video-content-to-hdr-wherever-your-agents|HDR Video Conversion on Runway MCP]] · Change
+- 2026-08-28 · <span class="tl-product tl-p30">**Runway**</span> · [[Changes/Runway/2026-08-28-runway-mcp-now-supports-upgrading-your-video-content-to-hdr-wherever-your-agents|HDR Video Conversion on Runway MCP]] · Change
 - 2026-08-25 · <span class="tl-product tl-p11">**Dify**</span> · [[Changes/Dify/2026-08-25-3-multimodal-input-changes-in-1-17-0|3 Multimodal Input changes in 1.17.0]] · Digest
 - 2026-08-25 · <span class="tl-product tl-p25">**Open WebUI**</span> · [[Changes/Open WebUI/2026-08-25-2-multimodal-input-changes-in-v0-11-1|2 Multimodal Input changes in v0.11.1]] · Digest
 - 2026-08-21 · <span class="tl-product tl-p29">**Recraft**</span> · [[Changes/Recraft/2026-08-21-create-for-starting-from-scratch-or-working-with-references-including-ai-editing|Create, for starting from scratch or working with references, including AI…]] · Change
-- 2026-08-13 · <span class="tl-product tl-p34">**Synthesia**</span> · [[Changes/Synthesia/2026-08-13-if-the-source-video-changes-after-you-export-an-xliff-we-now-reconcile-safe-upda|Keep XLIFF imports in sync with edits]] · Change
+- 2026-08-13 · <span class="tl-product tl-p32">**Synthesia**</span> · [[Changes/Synthesia/2026-08-13-if-the-source-video-changes-after-you-export-an-xliff-we-now-reconcile-safe-upda|Keep XLIFF imports in sync with edits]] · Change
 - 2026-08-11 · <span class="tl-product tl-p16">**HeyGen**</span> · [[Changes/HeyGen/2026-08-11-turn-any-local-market-knowledge-into-a-professional-on-brand-video-in-minutes-no|Turn any local market knowledge into a professional, on-brand video in minutes, no…]] · Change
 - 2026-08-10 · <span class="tl-product tl-p24">**Ollama**</span> · [[Changes/Ollama/2026-08-10-ollama-s-mlx-engine-provides-state-of-the-art-performance-on-apple-silicon-for-t|Ollama's MLX engine provides state-of-the-art performance on Apple Silicon…]] · Change
 - 2026-08-10 · <span class="tl-product tl-p24">**Ollama**</span> · [[Changes/Ollama/2026-08-10-2-multimodal-input-changes-in-v0-32-7|2 Multimodal Input changes in v0.32.7]] · Digest
@@ -282,18 +342,17 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 
 - 2026-07-29 · <span class="tl-product tl-p16">**HeyGen**</span> · [[Changes/HeyGen/2026-07-29-turn-any-url-pdf-or-topic-into-a-publishable-two-host-video-episode-in-minutes|Turn any URL, PDF, or topic into a publishable two-host video episode in minutes]] · Change
 - 2026-07-29 · <span class="tl-product tl-p16">**HeyGen**</span> · [[Changes/HeyGen/2026-07-29-automatic-camera-coverage-wide-establishing-shot-per-host-close-ups-and-b-roll-c|Automatic camera coverage]] · Change
-- 2026-07-28 · <span class="tl-product tl-p31">**Runway**</span> · [[Changes/Runway/2026-07-28-pass-in-any-video-with-a-text-prompt-describing-an-entity-to-cut-it-out-as-a-tra|SAM3 Video Segmentation]] · Change
+- 2026-07-28 · <span class="tl-product tl-p30">**Runway**</span> · [[Changes/Runway/2026-07-28-pass-in-any-video-with-a-text-prompt-describing-an-entity-to-cut-it-out-as-a-tra|SAM3 Video Segmentation]] · Change
 - 2026-07-27 · <span class="tl-product tl-p25">**Open WebUI**</span> · [[Changes/Open WebUI/2026-07-27-media-types-an-extraction-engine-may-handle-administrators-can-now-list-which-im|🖼️ Media types an extraction engine may handle. Administrators can now list…]] · Change
-- 2026-07-24 · <span class="tl-product tl-p34">**Synthesia**</span> · [[Changes/Synthesia/2026-07-24-motion-graphics-now-translate-as-part-of-the-standard-video-translation-flow|Translate motion graphics automatically]] · Change
+- 2026-07-24 · <span class="tl-product tl-p32">**Synthesia**</span> · [[Changes/Synthesia/2026-07-24-motion-graphics-now-translate-as-part-of-the-standard-video-translation-flow|Translate motion graphics automatically]] · Change
 - 2026-07-23 · <span class="tl-product tl-p16">**HeyGen**</span> · [[Changes/HeyGen/2026-07-23-the-video-agent-builds-a-complete-video-from-a-single-prompt-script-voiceover-av|The Video Agent builds a complete video from a single prompt]] · Change
 - 2026-07-13 · <span class="tl-product tl-p26">**OpenClaw**</span> · [[Changes/OpenClaw/2026-07-13-19-multimodal-input-changes-in-v2026-7-1|19 Multimodal Input changes in v2026.7.1]] · Digest
 
 **2026-06**
 
 - 2026-06-29 · <span class="tl-product tl-p17">**Kimi Code**</span> · [[Changes/Kimi Code/2026-06-29-support-the-anthropic-compatible-protocol-for-kimi-code-including-video-input|Support the Anthropic-compatible protocol for Kimi Code, including video input]] · Change
-- 2026-06-25 · <span class="tl-product tl-p2">**AnythingLLM**</span> · [[Changes/AnythingLLM/2026-06-25-3-multimodal-input-changes-in-v1-15-0|3 Multimodal Input changes in v1.15.0]] · Digest
 - 2026-06-23 · <span class="tl-product tl-p15">**GitHub Copilot CLI**</span> · [[Changes/GitHub Copilot CLI/2026-06-23-clear-queued-tool-images-when-vision-is-disabled|Clear queued tool images when vision is disabled]] · Change
-- 2026-06-18 · <span class="tl-product tl-p31">**Runway**</span> · [[Changes/Runway/2026-06-18-trim-stitch-reorder-and-export-a-final-video-all-in-one-place|Studio]] · Change
+- 2026-06-18 · <span class="tl-product tl-p30">**Runway**</span> · [[Changes/Runway/2026-06-18-trim-stitch-reorder-and-export-a-final-video-all-in-one-place|Studio]] · Change
 - 2026-06-08 · <span class="tl-product tl-p16">**HeyGen**</span> · [[Changes/HeyGen/2026-06-08-upload-a-video-mp4-mov-or-webm-and-it-detects-and-removes|Upload a video (MP4, MOV, or WEBM), and it detects and removes]] · Change
 - 2026-06-08 · <span class="tl-product tl-p16">**HeyGen**</span> · [[Changes/HeyGen/2026-06-08-the-result-is-a-clean-continuous-video-from-footage-you-already-have-with-no-re|The result is a clean, continuous video from footage you already have, with no…]] · Change
 - 2026-06-03 · <span class="tl-product tl-p24">**Ollama**</span> · [[Changes/Ollama/2026-06-03-gemma-4-12b-https-ollama-com-library-gemma4-12b-high-performance-multimodal-inte|Gemma 4 12B((source link)]] · Change
@@ -302,7 +361,7 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 
 **2026-05**
 
-- 2026-05-21 · <span class="tl-product tl-p31">**Runway**</span> · [[Changes/Runway/2026-05-21-get-the-video-you-need-from-the-video-you-already-have-edit-a-frame-the-way-you|Aleph 2.0 & Edit Studio]] · Change
+- 2026-05-21 · <span class="tl-product tl-p30">**Runway**</span> · [[Changes/Runway/2026-05-21-get-the-video-you-need-from-the-video-you-already-have-edit-a-frame-the-way-you|Aleph 2.0 & Edit Studio]] · Change
 - 2026-05-19 · <span class="tl-product tl-p16">**HeyGen**</span> · [[Changes/HeyGen/2026-05-19-if-you-re-building-avatar-agents-localization-workflows-ai-video-tools-virtual-p|If you're building avatar agents, localization workflows, AI video tools, virtual…]] · Change
 - 2026-05-18 · <span class="tl-product tl-p16">**HeyGen**</span> · [[Changes/HeyGen/2026-05-18-the-thing-that-makes-a-video-feel-real-isn-t-just-the-camera-or-the-lighting-it|The thing that makes a video feel real isn't just the camera or the lighting]] · Change
 - 2026-05-18 · <span class="tl-product tl-p16">**HeyGen**</span> · [[Changes/HeyGen/2026-05-18-look-at-the-camera-lean-in-stay-serious|"Look at the camera, lean in, stay serious."]] · Change
@@ -310,7 +369,7 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 - 2026-05-13 · <span class="tl-product tl-p16">**HeyGen**</span> · [[Changes/HeyGen/2026-05-13-heygen-is-now-natively-integrated-with-openai-codex-bringing-a-complete-video-cr|HeyGen is now natively integrated with OpenAI Codex, bringing a complete video…]] · Change
 - 2026-05-13 · <span class="tl-product tl-p16">**HeyGen**</span> · [[Changes/HeyGen/2026-05-13-whether-you-re-shipping-a-product-demo-a-tutorial-or-a-feature-walkthrough-you-c|Whether you're shipping a product demo, a tutorial, or a feature walkthrough, you…]] · Change
 - 2026-05-13 · <span class="tl-product tl-p24">**Ollama**</span> · [[Changes/Ollama/2026-05-13-llama3-2-vision-is-not-yet-supported|llama3.2-vision is not yet supported]] · Change
-- 2026-05-13 · <span class="tl-product tl-p31">**Runway**</span> · [[Changes/Runway/2026-05-13-work-with-an-ai-creative-partner-to-develop-and-produce-a-finished-video-describ|Runway Agent]] · Change
+- 2026-05-13 · <span class="tl-product tl-p30">**Runway**</span> · [[Changes/Runway/2026-05-13-work-with-an-ai-creative-partner-to-develop-and-produce-a-finished-video-describ|Runway Agent]] · Change
 - 2026-05-08 · <span class="tl-product tl-p4">**Claude Code**</span> · [[Changes/Claude Code/2026-05-08-wsl2-image-paste-from-windows-clipboard-now-works-via-a-powershell-fallback-when|WSL2: image paste from Windows clipboard now works via a PowerShell fallback…]] · Change
 
 **2026-04**
@@ -327,19 +386,17 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 - 2026-03-25 · <span class="tl-product tl-p16">**HeyGen**</span> · [[Changes/HeyGen/2026-03-25-video-distribution-new-controls-for-video-downloads-public-publishing-and-social|Video distribution: New controls for video downloads, public publishing, and social…]] · Change
 - 2026-03-25 · <span class="tl-product tl-p25">**Open WebUI**</span> · [[Changes/Open WebUI/2026-03-25-tool-binary-response-handling-tool-servers-can-now-return-binary-data-such-as-im|🏮 Tool binary response handling. Tool servers can now return binary data such…]] · Change
 - 2026-03-18 · <span class="tl-product tl-p16">**HeyGen**</span> · [[Changes/HeyGen/2026-03-18-heygen-now-supports-interactive-video-experiences-with-built-in-quizzes-branchin|HeyGen now supports interactive video experiences with built-in quizzes, branching…]] · Change
-- 2026-03-17 · <span class="tl-product tl-p34">**Synthesia**</span> · [[Changes/Synthesia/2026-03-17-upload-any-screen-recording-mp4-and-synthesia-automatically-converts-it-into-a-f|Turn External Screen Recordings into editable Synthesia videos]] · Change
+- 2026-03-17 · <span class="tl-product tl-p32">**Synthesia**</span> · [[Changes/Synthesia/2026-03-17-upload-any-screen-recording-mp4-and-synthesia-automatically-converts-it-into-a-f|Turn External Screen Recordings into editable Synthesia videos]] · Change
 - 2026-03-02 · <span class="tl-product tl-p6">**Codex CLI**</span> · [[Changes/Codex CLI/2026-03-02-2-multimodal-input-changes-in-rust-v0-107-0|2 Multimodal Input changes in rust-v0.107.0]] · Digest
 
 **2026-02**
 
-- 2026-02-27 · <span class="tl-product tl-p24">**Ollama**</span> · [[Changes/Ollama/2026-02-27-qwen-3-5-https-ollama-com-library-qwen3-5-a-family-of-open-source-multimodal-mod|Qwen 3.5((source link) a family of open-source multimodal…]] · Change
 - 2026-02-23 · <span class="tl-product tl-p25">**Open WebUI**</span> · [[Changes/Open WebUI/2026-02-23-text-file-type-detection-fix-typescript-and-other-text-files-that-were-mis-detec|📄 Text file type detection fix. TypeScript and other text files…]] · Change
 - 2026-02-17 · <span class="tl-product tl-p16">**HeyGen**</span> · [[Changes/HeyGen/2026-02-17-emoji-react-add-a-reaction-to-any-message-to-turn-it-into-a-video-that-winning-c|🎥 Emoji react — Add a 🎥 reaction to any message to turn it into a video]] · Change
 - 2026-02-17 · <span class="tl-product tl-p16">**HeyGen**</span> · [[Changes/HeyGen/2026-02-17-why-it-matters-the-best-video-ideas-happen-mid-conversation-now-you-don-t-have-t|Why it matters: The best video ideas happen mid-conversation]] · Change
 - 2026-02-13 · <span class="tl-product tl-p16">**HeyGen**</span> · [[Changes/HeyGen/2026-02-13-we-ve-launched-heygen-as-a-native-app-inside-chatgpt-s-new-app-store-powered-by|We've launched HeyGen as a native app inside ChatGPT's new App Store]] · Change
 - 2026-02-11 · <span class="tl-product tl-p6">**Codex CLI**</span> · [[Changes/Codex CLI/2026-02-11-11336-always-expose-view-image-and-return-unsupported-image-input-error-aibrahim|♯11336 Always expose view_image and return unsupported image-input error @aibrahim-oai]] · Change
 - 2026-02-11 · <span class="tl-product tl-p16">**HeyGen**</span> · [[Changes/HeyGen/2026-02-11-pick-from-12-templates-that-automatically-add-visual-hooks-pulled-from-your-scri|Pick from 12 templates that automatically add visual hooks pulled from your script…]] · Change
-- 2026-02-11 · <span class="tl-product tl-p16">**HeyGen**</span> · [[Changes/HeyGen/2026-02-11-how-it-works-open-any-video-tap-edit-styles-pick-a-template-post|How it works: Open any video → tap Edit Styles → pick a template → post]] · Change
 - 2026-02-10 · <span class="tl-product tl-p9">**Descript**</span> · [[Changes/Descript/2026-02-10-2-multimodal-input-changes-in-release-roundup-february-10th-2026|2 Multimodal Input changes in Release roundup—February 10th, 2026]] · Digest
 - 2026-02-10 · <span class="tl-product tl-p14">**Gemini CLI**</span> · [[Changes/Gemini CLI/2026-02-10-perf-core-optimize-token-calculation-and-add-support-for-multimodal-tool-respons|perf(core): optimize token calculation and add support for multimodal tool responses]] · Change
 - 2026-02-03 · <span class="tl-product tl-p11">**Dify**</span> · [[Changes/Dify/2026-02-03-3-multimodal-input-changes-in-1-12-0|3 Multimodal Input changes in 1.12.0]] · Digest
@@ -354,7 +411,7 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 </details>
 
 <details class="disclosure">
-<summary>2025 · 65 entries (AnythingLLM 3 · Claude Code 1 · Cline 1 · Descript 20 · Dify 3 · ElevenLabs 1 · Gemini CLI 3 · HeyGen 3 · LM Studio 1 · Manus 1 · Midjourney 16 · Ollama 4 · Open WebUI 2 · Replit 1 · Runway 1 · Synthesia 4)</summary>
+<summary>2025 · 62 entries (AnythingLLM 2 · Claude Code 1 · Cline 1 · Descript 20 · Dify 3 · ElevenLabs 1 · Gemini CLI 3 · HeyGen 3 · LM Studio 1 · Manus 1 · Midjourney 15 · Ollama 4 · Open WebUI 2 · Runway 1 · Synthesia 4)</summary>
 
 **2025-12**
 
@@ -377,6 +434,10 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 - 2025-08-13 · <span class="tl-product tl-p22">**Midjourney**</span> · [[Changes/Midjourney/2025-08-13-we-ve-improved-video-moderation-accuracy-and-you-should-now-see-fewer-blocked-jo|Midjourney improves video moderation accuracy and you should now see fewer blocked jobs]] · Launch
 - 2025-08-07 · <span class="tl-product tl-p22">**Midjourney**</span> · [[Changes/Midjourney/2025-08-07-how-to-enable-hd-video-mode|How to enable HD Video mode]] · Launch
 
+**2025-07**
+
+- 2025-07-15 · <span class="tl-product tl-p9">**Descript**</span> · [[Changes/Descript/2025-07-15-new-in-labs-upload-from-mobile|New in Labs—Upload from Mobile]] · Launch
+
 **2025-06**
 
 - 2025-06-30 · <span class="tl-product tl-p12">**ElevenLabs**</span> · [[Changes/ElevenLabs/2025-06-30-elevencreative-studio|ElevenCreative Studio]] · Launch
@@ -387,8 +448,7 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 **2025-05**
 
 - 2025-05-20 · <span class="tl-product tl-p9">**Descript**</span> · [[Changes/Descript/2025-05-20-ai-video-maker-updates|AI video maker updates]] · Launch
-- 2025-05-16 · <span class="tl-product tl-p31">**Runway**</span> · [[Changes/Runway/2025-05-16-gen-4-image-is-now-available-via-the-runway-api-allowing-anyone-to-integrate-its|Gen-4 Image in Runway API]] · Launch
-- 2025-05-06 · <span class="tl-product tl-p9">**Descript**</span> · [[Changes/Descript/2025-05-06-new-in-home-ai-video-maker|New in Home—AI video maker]] · Launch
+- 2025-05-16 · <span class="tl-product tl-p30">**Runway**</span> · [[Changes/Runway/2025-05-16-gen-4-image-is-now-available-via-the-runway-api-allowing-anyone-to-integrate-its|Gen-4 Image in Runway API]] · Launch
 
 **2025-04**
 
@@ -396,22 +456,18 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 - 2025-04-22 · <span class="tl-product tl-p9">**Descript**</span> · [[Changes/Descript/2025-04-22-avatars|Avatars]] · Launch
 - 2025-04-08 · <span class="tl-product tl-p9">**Descript**</span> · [[Changes/Descript/2025-04-08-new-in-elements-placeholder-layers|New in Elements—placeholder layers]] · Launch
 
-**2025-03**
-
-- 2025-03-28 · <span class="tl-product tl-p30">**Replit**</span> · [[Changes/Replit/2025-03-28-deeplearningai-course-launch|DeepLearningAI course launch]] · Launch
-
 **2025-02**
 
 - 2025-02-11 · <span class="tl-product tl-p9">**Descript**</span> · [[Changes/Descript/2025-02-11-eye-contact|Eye contact]] · Launch
 
 <details class="disclosure">
-<summary>Fixes, digests and other changes · 44 (AnythingLLM 3 · Claude Code 1 · Cline 1 · Descript 10 · Dify 3 · Gemini CLI 3 · HeyGen 2 · LM Studio 1 · Midjourney 10 · Ollama 4 · Open WebUI 2 · Synthesia 4)</summary>
+<summary>Fixes, digests and other changes · 42 (AnythingLLM 2 · Claude Code 1 · Cline 1 · Descript 10 · Dify 3 · Gemini CLI 3 · HeyGen 2 · LM Studio 1 · Midjourney 9 · Ollama 4 · Open WebUI 2 · Synthesia 4)</summary>
 
 **2025-12**
 
 - 2025-12-21 · <span class="tl-product tl-p25">**Open WebUI**</span> · [[Changes/Open WebUI/2025-12-21-2-multimodal-input-changes-in-v0-6-42|2 Multimodal Input changes in v0.6.42]] · Digest
 - 2025-12-19 · <span class="tl-product tl-p4">**Claude Code**</span> · [[Changes/Claude Code/2025-12-19-added-clickable-image-n-links-that-open-attached-images-in-the-default-viewer|Added clickable Image ♯N links that open attached images in the default viewer]] · Change
-- 2025-12-12 · <span class="tl-product tl-p34">**Synthesia**</span> · [[Changes/Synthesia/2025-12-12-view-and-edit-your-full-video-script-in-one-continuous-layout-making-it-easier-t|Review your whole script in Storyboard]] · Change
+- 2025-12-12 · <span class="tl-product tl-p32">**Synthesia**</span> · [[Changes/Synthesia/2025-12-12-view-and-edit-your-full-video-script-in-one-continuous-layout-making-it-easier-t|Review your whole script in Storyboard]] · Change
 - 2025-12-11 · <span class="tl-product tl-p11">**Dify**</span> · [[Changes/Dify/2025-12-11-11-multimodal-input-changes-in-1-11-0|11 Multimodal Input changes in 1.11.0]] · Digest
 - 2025-12-09 · <span class="tl-product tl-p2">**AnythingLLM**</span> · [[Changes/AnythingLLM/2025-12-09-2-multimodal-input-changes-in-v1-9-1|2 Multimodal Input changes in v1.9.1]] · Digest
 
@@ -426,12 +482,11 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 **2025-10**
 
 - 2025-10-14 · <span class="tl-product tl-p9">**Descript**</span> · [[Changes/Descript/2025-10-14-changing-camera-angles|Changing camera angles]] · Change
-- 2025-10-09 · <span class="tl-product tl-p2">**AnythingLLM**</span> · [[Changes/AnythingLLM/2025-10-09-video-src-https-github-com-user-attachments-assets-fbbfab37-e1b0-442b-b7d4-277aa|video…]] · Change
 - 2025-10-06 · <span class="tl-product tl-p22">**Midjourney**</span> · [[Changes/Midjourney/2025-10-06-we-bumped-up-the-number-of-styles-in-the-style-explorer-and-the-style-search-fea|10x more styles]] · Change
 
 **2025-09**
 
-- 2025-09-26 · <span class="tl-product tl-p34">**Synthesia**</span> · [[Changes/Synthesia/2025-09-26-time-for-the-next-chapter-in-our-story-synthesia-3-0-on-october-1st-our-ceo-vict|Synthesia 3.0: you're invited]] · Change
+- 2025-09-26 · <span class="tl-product tl-p32">**Synthesia**</span> · [[Changes/Synthesia/2025-09-26-time-for-the-next-chapter-in-our-story-synthesia-3-0-on-october-1st-our-ceo-vict|Synthesia 3.0: you're invited]] · Change
 - 2025-09-24 · <span class="tl-product tl-p9">**Descript**</span> · [[Changes/Descript/2025-09-24-click-turn-into-video-button|Click "Turn into video" button]] · Change
 - 2025-09-22 · <span class="tl-product tl-p11">**Dify**</span> · [[Changes/Dify/2025-09-22-multimodal-embedding-support-richer-content-types-beyond-text|Multimodal Embedding: Support richer content types beyond text]] · Change
 
@@ -454,7 +509,6 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 
 - 2025-06-26 · <span class="tl-product tl-p9">**Descript**</span> · [[Changes/Descript/2025-06-26-starting-today-we-re-toggling-the-new-timeline-experience-on-in-labs-for-everyon|Starting today, we’re toggling the new timeline experience ON in Labs for everyone]] · Change
 - 2025-06-19 · <span class="tl-product tl-p22">**Midjourney**</span> · [[Changes/Midjourney/2025-06-19-pro-and-mega-tiers-can-help-us-test-video-relax-mode-right-now-unlimited-generat|Pro and Mega tiers can help us test "video relax mode" right now…]] · Change
-- 2025-06-16 · <span class="tl-product tl-p22">**Midjourney**</span> · [[Changes/Midjourney/2025-06-16-please-go-there-and-pick-which-video-you-like-better-midjourney-com-rank-real|Please go there and pick which video you like better: midjourney.com/rank-real]] · Change
 - 2025-06-13 · <span class="tl-product tl-p22">**Midjourney**</span> · [[Changes/Midjourney/2025-06-13-we-ve-really-appreciated-your-video-ratings-the-last-two-days-now-we-ve-made-a-s|We've really appreciated your video ratings the last two days]] · Change
 - 2025-06-13 · <span class="tl-product tl-p22">**Midjourney**</span> · [[Changes/Midjourney/2025-06-13-please-visit-midjourney-com-rank-video-and-help-us-rate-videos|Please visit midjourney.com/rank-video and help us rate videos]] · Change
 - 2025-06-11 · <span class="tl-product tl-p22">**Midjourney**</span> · [[Changes/Midjourney/2025-06-11-please-visit-https-www-midjourney-com-rank-video-and-help-us-rate-videos|Please visit (source link) and help us rate videos]] · Change
@@ -473,8 +527,8 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 **2025-03**
 
 - 2025-03-28 · <span class="tl-product tl-p9">**Descript**</span> · [[Changes/Descript/2025-03-28-check-out-our-video-roundup-https-youtu-be-cdvy7wtzaie-for-march-hosted-by-the-c|Descript's March Roundup]] · Change
-- 2025-03-11 · <span class="tl-product tl-p34">**Synthesia**</span> · [[Changes/Synthesia/2025-03-11-check-updated-video-analytics-quickly-understand-how-your-videos-perform-right-i|New Video Analytics is here]] · Change
-- 2025-03-03 · <span class="tl-product tl-p34">**Synthesia**</span> · [[Changes/Synthesia/2025-03-03-add-word-by-word-captions-that-stay-perfectly-in-sync-with-your-script-so-every|Add Dynamic Captions to your videos]] · Change
+- 2025-03-11 · <span class="tl-product tl-p32">**Synthesia**</span> · [[Changes/Synthesia/2025-03-11-check-updated-video-analytics-quickly-understand-how-your-videos-perform-right-i|New Video Analytics is here]] · Change
+- 2025-03-03 · <span class="tl-product tl-p32">**Synthesia**</span> · [[Changes/Synthesia/2025-03-03-add-word-by-word-captions-that-stay-perfectly-in-sync-with-your-script-so-every|Add Dynamic Captions to your videos]] · Change
 
 **2025-02**
 
@@ -489,11 +543,11 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 </details>
 
 <details class="disclosure">
-<summary>2024 · 42 entries (Aider 1 · AnythingLLM 2 · ChatGPT 1 · Descript 7 · Dify 11 · LM Studio 1 · Midjourney 1 · Ollama 2 · Open WebUI 2 · OpenHands 1 · Raycast 3 · Runway 5 · Suno 1 · Superwhisper 1 · Synthesia 3)</summary>
+<summary>2024 · 41 entries (Aider 1 · AnythingLLM 2 · ChatGPT 1 · Descript 7 · Dify 11 · LM Studio 1 · Midjourney 1 · Ollama 2 · Open WebUI 2 · OpenHands 1 · Raycast 3 · Runway 5 · Suno 1 · Synthesia 3)</summary>
 
 **2024-10**
 
-- 2024-10-25 · <span class="tl-product tl-p31">**Runway**</span> · [[Changes/Runway/2024-10-25-introducing-act-one-a-new-way-to-generate-expressive-character-performances-insi|Act-One in Gen-3 Alpha]] · Launch
+- 2024-10-25 · <span class="tl-product tl-p30">**Runway**</span> · [[Changes/Runway/2024-10-25-introducing-act-one-a-new-way-to-generate-expressive-character-performances-insi|Act-One in Gen-3 Alpha]] · Launch
 
 **2024-08**
 
@@ -507,10 +561,10 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 
 **2024-02**
 
-- 2024-02-19 · <span class="tl-product tl-p34">**Synthesia**</span> · [[Changes/Synthesia/2024-02-19-today-we-are-introducing-layers-another-nice-feature-to-help-you-edit-the-video|Layers: now easier to select and edit]] · Launch
+- 2024-02-19 · <span class="tl-product tl-p32">**Synthesia**</span> · [[Changes/Synthesia/2024-02-19-today-we-are-introducing-layers-another-nice-feature-to-help-you-edit-the-video|Layers: now easier to select and edit]] · Launch
 
 <details class="disclosure">
-<summary>Fixes, digests and other changes · 36 (Aider 1 · AnythingLLM 2 · ChatGPT 1 · Descript 3 · Dify 11 · LM Studio 1 · Midjourney 1 · Ollama 2 · Open WebUI 2 · OpenHands 1 · Raycast 3 · Runway 4 · Suno 1 · Superwhisper 1 · Synthesia 2)</summary>
+<summary>Fixes, digests and other changes · 35 (Aider 1 · AnythingLLM 2 · ChatGPT 1 · Descript 3 · Dify 11 · LM Studio 1 · Midjourney 1 · Ollama 2 · Open WebUI 2 · OpenHands 1 · Raycast 3 · Runway 4 · Suno 1 · Synthesia 2)</summary>
 
 **2024-12**
 
@@ -522,7 +576,7 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 
 - 2024-11-26 · <span class="tl-product tl-p11">**Dify**</span> · [[Changes/Dify/2024-11-26-add-grok-vision-beta-to-xai-update-grok-beta-features-by-taowang1993-in-https-gi|Add grok-vision-beta to xAI + Update grok-beta Features]] · Change
 - 2024-11-25 · <span class="tl-product tl-p11">**Dify**</span> · [[Changes/Dify/2024-11-25-support-video-proxy-and-ted-embedding-by-taowang1993-in-https-github-com-langgen|Support Video Proxy and TED Embedding]] · Change
-- 2024-11-22 · <span class="tl-product tl-p31">**Runway**</span> · [[Changes/Runway/2024-11-22-this-new-feature-allows-you-to-transform-videos-into-new-aspect-ratios-by-genera|Expand Video in Gen-3 Alpha Turbo]] · Change
+- 2024-11-22 · <span class="tl-product tl-p30">**Runway**</span> · [[Changes/Runway/2024-11-22-this-new-feature-allows-you-to-transform-videos-into-new-aspect-ratios-by-genera|Expand Video in Gen-3 Alpha Turbo]] · Change
 - 2024-11-19 · <span class="tl-product tl-p25">**Open WebUI**</span> · [[Changes/Open WebUI/2024-11-19-youtube-video-attachments-fixed-issues-preventing-proper-loading-and-attachment|🎥 YouTube Video Attachments]] · Change
 - 2024-11-18 · <span class="tl-product tl-p11">**Dify**</span> · [[Changes/Dify/2024-11-18-2-multimodal-input-changes-in-0-11-2|2 Multimodal Input changes in 0.11.2]] · Digest
 - 2024-11-11 · <span class="tl-product tl-p11">**Dify**</span> · [[Changes/Dify/2024-11-11-chore-add-multimodal-send-video-format-to-docker-s-env-by-hjlarry-in-https-githu|chore: add MULTIMODAL_SEND_VIDEO_FORMAT to docker's env]] · Change
@@ -534,30 +588,29 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 - 2024-10-22 · <span class="tl-product tl-p19">**LM Studio**</span> · [[Changes/LM Studio/2024-10-22-mac-mlx-vision-bump-mlx-vlm-version-to-0-0-15-support-qwen2vl|MacMLX Vision Bump mlx-vlm version to 0.0.15, support Qwen2VL]] · Change
 - 2024-10-21 · <span class="tl-product tl-p11">**Dify**</span> · [[Changes/Dify/2024-10-21-if-you-have-a-basic-chatbot-or-text-generator-app-with-the-vision-feature-enable| If you have a Basic Chatbot or Text Generator App with the ‘Vision’ feature…]] · Change
 - 2024-10-21 · <span class="tl-product tl-p24">**Ollama**</span> · [[Changes/Ollama/2024-10-21-3-multimodal-input-changes-in-v0-4-0|3 Multimodal Input changes in v0.4.0]] · Digest
-- 2024-10-10 · <span class="tl-product tl-p32">**Suno**</span> · [[Changes/Suno/2024-10-10-tips-for-effective-use|Tips for Effective Use]] · Change
+- 2024-10-10 · <span class="tl-product tl-p31">**Suno**</span> · [[Changes/Suno/2024-10-10-tips-for-effective-use|Tips for Effective Use]] · Change
 - 2024-10-03 · <span class="tl-product tl-p2">**AnythingLLM**</span> · [[Changes/AnythingLLM/2024-10-03-enable-mistral-multimodal-by-timothycarambat-in-https-github-com-mintplex-labs-a|Enable Mistral Multimodal]] · Change
 
 **2024-09**
 
 - 2024-09-30 · <span class="tl-product tl-p27">**OpenHands**</span> · [[Changes/OpenHands/2024-09-30-vision-and-prompt-caching-fixes-by-enyst-in-https-github-com-all-hands-ai-openha|Vision and prompt caching fixes]] · Change
-- 2024-09-26 · <span class="tl-product tl-p31">**Runway**</span> · [[Changes/Runway/2024-09-26-iterate-faster-than-ever-before-with-video-to-video-in-gen-3-alpha-turbo|Video to Video in Gen-3 Alpha Turbo]] · Change
+- 2024-09-26 · <span class="tl-product tl-p30">**Runway**</span> · [[Changes/Runway/2024-09-26-iterate-faster-than-ever-before-with-video-to-video-in-gen-3-alpha-turbo|Video to Video in Gen-3 Alpha Turbo]] · Change
 - 2024-09-20 · <span class="tl-product tl-p11">**Dify**</span> · [[Changes/Dify/2024-09-20-feat-add-hunyuan-vision-by-muzea-in-https-github-com-langgenius-dify-pull-8529|feat: add hunyuan-vision]] · Change
 
 **2024-08**
 
-- 2024-08-29 · <span class="tl-product tl-p34">**Synthesia**</span> · [[Changes/Synthesia/2024-08-29-set-a-default-brand-kit-and-we-ll-apply-your-colors-fonts-logos-and-avatars-auto|Create on-brand videos with Brand Kit 2.0]] · Change
+- 2024-08-29 · <span class="tl-product tl-p32">**Synthesia**</span> · [[Changes/Synthesia/2024-08-29-set-a-default-brand-kit-and-we-ll-apply-your-colors-fonts-logos-and-avatars-auto|Create on-brand videos with Brand Kit 2.0]] · Change
 - 2024-08-27 · <span class="tl-product tl-p9">**Descript**</span> · [[Changes/Descript/2024-08-27-improved-aliasing-issues-when-downscaling-images-and-video|Improved aliasing issues when downscaling images and video]] · Change
 - 2024-08-14 · <span class="tl-product tl-p9">**Descript**</span> · [[Changes/Descript/2024-08-14-we-ve-added-vp9-to-the-list-of-unsupported-https-help-descript-com-hc-en-us-arti|Descript adds VP9 to the list…]] · Change
 
 **2024-07**
 
 - 2024-07-31 · <span class="tl-product tl-p28">**Raycast**</span> · [[Changes/Raycast/2024-07-31-auto-quit-apps-will-not-be-automatically-terminated-while-actively-playing-music|Auto Quit: Apps will not be automatically terminated while actively playing music…]] · Change
-- 2024-07-01 · <span class="tl-product tl-p31">**Runway**</span> · [[Changes/Runway/2024-07-01-gen-3-alpha-is-the-first-of-an-upcoming-series-of-models-trained-by-runway-on-a|Gen-3 Alpha Text to Video]] · Change
+- 2024-07-01 · <span class="tl-product tl-p30">**Runway**</span> · [[Changes/Runway/2024-07-01-gen-3-alpha-is-the-first-of-an-upcoming-series-of-models-trained-by-runway-on-a|Gen-3 Alpha Text to Video]] · Change
 
 **2024-06**
 
 - 2024-06-19 · <span class="tl-product tl-p28">**Raycast**</span> · [[Changes/Raycast/2024-06-19-calendar-you-can-now-join-facetime-and-chorus-ai-video-meetings-right-from-rayca|Calendar: You can now join FaceTime and chorus.ai video meetings right from Raycast]] · Change
-- 2024-06-06 · <span class="tl-product tl-p33">**Superwhisper**</span> · [[Changes/Superwhisper/2024-06-06-new-super-mode-experimental-still-see-launch-video|New Super mode (experimental still - see launch video)]] · Change
 
 **2024-05**
 
@@ -569,7 +622,7 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 - 2024-04-22 · <span class="tl-product tl-p11">**Dify**</span> · [[Changes/Dify/2024-04-22-2-multimodal-input-changes-in-0-6-4|2 Multimodal Input changes in 0.6.4]] · Digest
 - 2024-04-21 · <span class="tl-product tl-p1">**Aider**</span> · [[Changes/Aider/2024-04-21-4-turbo-vision|--4-turbo-vision]] · Change
 - 2024-04-11 · <span class="tl-product tl-p11">**Dify**</span> · [[Changes/Dify/2024-04-11-3-multimodal-input-changes-in-0-6-2|3 Multimodal Input changes in 0.6.2]] · Digest
-- 2024-04-05 · <span class="tl-product tl-p31">**Runway**</span> · [[Changes/Runway/2024-04-05-create-presets-to-easily-reuse-gen-2-prompt-text-camera-movements-motion-brushes|Custom Gen-2 presets]] · Change
+- 2024-04-05 · <span class="tl-product tl-p30">**Runway**</span> · [[Changes/Runway/2024-04-05-create-presets-to-easily-reuse-gen-2-prompt-text-camera-movements-motion-brushes|Custom Gen-2 presets]] · Change
 
 **2024-02**
 
@@ -577,7 +630,7 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 
 **2024-01**
 
-- 2024-01-31 · <span class="tl-product tl-p34">**Synthesia**</span> · [[Changes/Synthesia/2024-01-31-ai-video-assistant-3-0-allows-you-to-edit-and-refine-text-in-the-script-box-rewr|Editing in the script box: AI video assistant 3.0]] · Change
+- 2024-01-31 · <span class="tl-product tl-p32">**Synthesia**</span> · [[Changes/Synthesia/2024-01-31-ai-video-assistant-3-0-allows-you-to-edit-and-refine-text-in-the-script-box-rewr|Editing in the script box: AI video assistant 3.0]] · Change
 - 2024-01-24 · <span class="tl-product tl-p11">**Dify**</span> · [[Changes/Dify/2024-01-24-our-expansion-into-text-to-image-capabilities-marks-a-significant-step-in-our-mu|Our expansion into text-to-image capabilities marks a significant step in our…]] · Change
 - 2024-01-16 · <span class="tl-product tl-p9">**Descript**</span> · [[Changes/Descript/2024-01-16-edit-for-clarity-intelligently-identifies-and-removes-distracting-filler-words-t|Edit for Clarity intelligently identifies and removes distracting filler words…]] · Change
 
@@ -590,7 +643,7 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 
 **2023-12**
 
-- 2023-12-20 · <span class="tl-product tl-p34">**Synthesia**</span> · [[Changes/Synthesia/2023-12-20-upload-a-document-or-paste-a-link-and-transform-it-into-an-eye-catching-video-wi|Introducing: AI Video Assistant]] · Launch
+- 2023-12-20 · <span class="tl-product tl-p32">**Synthesia**</span> · [[Changes/Synthesia/2023-12-20-upload-a-document-or-paste-a-link-and-transform-it-into-an-eye-catching-video-wi|Introducing: AI Video Assistant]] · Launch
 
 **2023-11**
 
@@ -626,12 +679,12 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 
 **2023-09**
 
-- 2023-09-21 · <span class="tl-product tl-p34">**Synthesia**</span> · [[Changes/Synthesia/2023-09-21-three-new-avatars-are-ready-for-lights-camera-and-action-arnold-grace-and-tyra|New Avatars: Arnold, Grace and Tyra]] · Change
+- 2023-09-21 · <span class="tl-product tl-p32">**Synthesia**</span> · [[Changes/Synthesia/2023-09-21-three-new-avatars-are-ready-for-lights-camera-and-action-arnold-grace-and-tyra|New Avatars: Arnold, Grace and Tyra]] · Change
 - 2023-09-19 · <span class="tl-product tl-p11">**Dify**</span> · [[Changes/Dify/2023-09-19-add-video-to-cn-readme-by-crazywoola-in-https-github-com-langgenius-dify-pull-11|add video to cn readme]] · Change
 
 **2023-08**
 
-- 2023-08-23 · <span class="tl-product tl-p34">**Synthesia**</span> · [[Changes/Synthesia/2023-08-23-ever-wondered-how-your-videos-are-performing-video-analytics-are-here-with-the-i|Analytics for your videos]] · Change
+- 2023-08-23 · <span class="tl-product tl-p32">**Synthesia**</span> · [[Changes/Synthesia/2023-08-23-ever-wondered-how-your-videos-are-performing-video-analytics-are-here-with-the-i|Analytics for your videos]] · Change
 - 2023-08-22 · <span class="tl-product tl-p9">**Descript**</span> · [[Changes/Descript/2023-08-22-scene-properties-we-now-show-scene-properties-https-help-descript-com-hc-en-us-a|Scene properties: We now show scene…]] · Change
 
 **2023-07**
@@ -642,7 +695,7 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 **2023-03**
 
 - 2023-03-29 · <span class="tl-product tl-p9">**Descript**</span> · [[Changes/Descript/2023-03-29-optimized-video-files-for-playback|Optimized video files for playback]] · Change
-- 2023-03-09 · <span class="tl-product tl-p34">**Synthesia**</span> · [[Changes/Synthesia/2023-03-09-now-with-just-one-click-you-can-easily-edit-your-videos-we-re-also-introducing-v|The EDIT Button is here!]] · Change
+- 2023-03-09 · <span class="tl-product tl-p32">**Synthesia**</span> · [[Changes/Synthesia/2023-03-09-now-with-just-one-click-you-can-easily-edit-your-videos-we-re-also-introducing-v|The EDIT Button is here!]] · Change
 
 **2023-02**
 
@@ -664,7 +717,7 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 
 **2022-05**
 
-- 2022-05-23 · <span class="tl-product tl-p34">**Synthesia**</span> · [[Changes/Synthesia/2022-05-23-you-can-now-change-the-colour-of-multiple-elements-in-your-video-with-a-single-c|Bulk color change]] · Change
+- 2022-05-23 · <span class="tl-product tl-p32">**Synthesia**</span> · [[Changes/Synthesia/2022-05-23-you-can-now-change-the-colour-of-multiple-elements-in-your-video-with-a-single-c|Bulk color change]] · Change
 
 **2022-01**
 
@@ -695,7 +748,7 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 </details>
 
 <details class="disclosure">
-<summary>2021 · 11 entries (Descript 6 · Notion 1 · Synthesia 4)</summary>
+<summary>2021 · 11 entries (Descript 7 · Notion 1 · Synthesia 3)</summary>
 
 **2021-12**
 
@@ -703,11 +756,11 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 
 **2021-11**
 
-- 2021-11-26 · <span class="tl-product tl-p34">**Synthesia**</span> · [[Changes/Synthesia/2021-11-26-you-can-now-embed-synthesia-videos-directly-on-your-website-edits-in-studio-upda|Video embeds]] · Change
+- 2021-11-16 · <span class="tl-product tl-p9">**Descript**</span> · [[Changes/Descript/2021-11-16-pause-screen-recordings-on-macos|Pause screen recordings on macOS]] · Launch
 
 **2021-09**
 
-- 2021-09-23 · <span class="tl-product tl-p34">**Synthesia**</span> · [[Changes/Synthesia/2021-09-23-you-can-now-preview-the-video-before-clicking-generate|Video previews]] · Change
+- 2021-09-23 · <span class="tl-product tl-p32">**Synthesia**</span> · [[Changes/Synthesia/2021-09-23-you-can-now-preview-the-video-before-clicking-generate|Video previews]] · Change
 - 2021-09-21 · <span class="tl-product tl-p9">**Descript**</span> · [[Changes/Descript/2021-09-21-custom-video-thumbnails|Custom video thumbnails]] · Launch
 
 **2021-08**
@@ -728,11 +781,11 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 **2021-08**
 
 - 2021-08-24 · <span class="tl-product tl-p9">**Descript**</span> · [[Changes/Descript/2021-08-24-when-a-video-is-embedded-the-descript-logo-now-directs-back-to-the-share-descrip|When a video is embedded, the Descript logo now directs back…]] · Change
-- 2021-08-17 · <span class="tl-product tl-p34">**Synthesia**</span> · [[Changes/Synthesia/2021-08-17-when-choosing-a-color-you-ll-now-see-a-shortcut-that-includes-the-colors-of-your|Color picker]] · Change
+- 2021-08-17 · <span class="tl-product tl-p32">**Synthesia**</span> · [[Changes/Synthesia/2021-08-17-when-choosing-a-color-you-ll-now-see-a-shortcut-that-includes-the-colors-of-your|Color picker]] · Change
 
 **2021-04**
 
-- 2021-04-09 · <span class="tl-product tl-p34">**Synthesia**</span> · [[Changes/Synthesia/2021-04-09-accurately-position-the-elements-in-your-video-thanks-to-snap-to-grid-functional|Snap to Grid]] · Change
+- 2021-04-09 · <span class="tl-product tl-p32">**Synthesia**</span> · [[Changes/Synthesia/2021-04-09-accurately-position-the-elements-in-your-video-thanks-to-snap-to-grid-functional|Snap to Grid]] · Change
 
 **2021-02**
 
@@ -747,7 +800,7 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 
 **2020-11**
 
-- 2020-11-18 · <span class="tl-product tl-p34">**Synthesia**</span> · [[Changes/Synthesia/2020-11-18-our-first-version-of-video-backgrounds-is-now-available-for-everyone|Try video backgrounds!]] · Launch
+- 2020-11-18 · <span class="tl-product tl-p32">**Synthesia**</span> · [[Changes/Synthesia/2020-11-18-our-first-version-of-video-backgrounds-is-now-available-for-everyone|Try video backgrounds!]] · Launch
 
 <details class="disclosure">
 <summary>Fixes, digests and other changes · 7 (Descript 6 · Notion 1)</summary>
@@ -788,4 +841,6 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 </details>
 
 </div>
+
+</details>
 <!-- chronolog:end -->

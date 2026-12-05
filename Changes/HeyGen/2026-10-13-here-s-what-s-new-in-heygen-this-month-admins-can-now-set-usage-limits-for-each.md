@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: change
-machine_hash: f17c808db82077c94baa6d5c6212c66000f28aafd9df1b79f434c1d41bce893a
+machine_hash: e27e4de29773561c08d29307bdef64be44ecf93c87d38ec69ef0e952332d884e
 product: heygen
 product_name: HeyGen
 record:
@@ -78,6 +78,8 @@ type: change
 # Here's what's new in HeyGen this month
 
 **HeyGen** · 2026-10-13 · [[Themes/multimodal|Multimodal Input]] · [Official source](https://heygen.noticeable.news/publications/october-2026-enterprise-web-releases) · from [[Releases/HeyGen/heygen-2026-10-13-https-heygen-noticeable-news-publications-october-2026-enterpris-4784ae14|October 2026 Enterprise Web Releases]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -117,13 +119,13 @@ type: change
 ## Nearby in Multimodal Input
 
 - Earlier: 2026-10-13 · HeyGen · [[Changes/HeyGen/2026-10-13-create-templates-through-the-api|Create templates through the API]]
-- Later: 2026-10-13 · OpenClaw · [[Changes/OpenClaw/2026-10-13-muse-wonder-meta-users-can-select-muse-wonder-with-text-and-image-input-and-max|Muse Wonder. Meta users can select Muse Wonder with text and image input and max thinking]]
+- Later: 2026-10-19 · ElevenLabs · [[Changes/ElevenLabs/2026-10-19-video-to-music|Video to Music]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

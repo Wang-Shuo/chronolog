@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 8377638d775d3b9f5bbc21290059220803629b6284becbe0257f7455ff9c899d
+machine_hash: 7099e19910ef142f82b803e2bdbcae41a81202ee82cd26d4a924f3e03250413c
 product: opencode
 product_name: OpenCode
 record:
@@ -45,8 +45,8 @@ record:
   title: 2 Model Support changes in v1.18.23
   type: change
 related_changes:
-- '[[Changes/Microsoft 365 Copilot/2026-08-25-select-models-when-using-researcher-in-copilot-chat-windows-web-microsoft-365-co|Select
-  models when using Researcher in Copilot Chat Windows…]]'
+- '[[Changes/Microsoft 365 Copilot/2026-08-25-generate-and-edit-images-in-copilot-cowork-android-windows-ios-mac-web-microsoft|Generate
+  and edit images in Copilot Cowork Android, Windows, iOS, Mac…]]'
 - '[[Changes/Microsoft 365 Copilot/2026-08-25-enable-sonnet-5-in-models-menu-web-word|Enable
   Sonnet 5 in models menu Web (Word)]]'
 - '[[Changes/Open WebUI/2026-08-25-56-model-support-changes-in-v0-11-1|56 Model Support
@@ -62,6 +62,8 @@ type: change
 # 2 Model Support changes in v1.18.23
 
 **OpenCode** · 2026-08-25 · [[Themes/model-support|Model Support]] · Digest · [Official source](https://opencode.ai/changelog/v1.18.23) · from [[Releases/OpenCode/opencode-2026-08-25-v1-18-23-ef9d8cd6|v1.18.23]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -90,7 +92,7 @@ Source: https://opencode.ai/changelog/v1.18.23
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

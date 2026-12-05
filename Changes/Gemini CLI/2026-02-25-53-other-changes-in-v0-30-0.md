@@ -7,7 +7,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: b887a3b1abdfd676aaea075ccbf7c4c39c1d96eba0939654afa9720805fd6af0
+machine_hash: c860ec198eeb8c8b1e65eb1a9483b9f889f6da8e928febab5ed304e498a0c1a4
 product: gemini-cli
 product_name: Gemini CLI
 record:
@@ -293,7 +293,6 @@ Source: https://github.com/google-gemini/gemini-cli/releases/tag/v0.30.0
 ## Also in this release
 
 - [[Changes/Gemini CLI/2026-02-25-feat-plan-document-and-validate-plan-mode-policy-overrides-by-jerop-in-https-git|feat(plan): document and validate Plan Mode policy overrides]] · Files and Data
-- [[Changes/Gemini CLI/2026-02-25-8-model-support-changes-in-v0-30-0|8 Model Support changes in v0.30.0]] · Model Support
 - [[Changes/Gemini CLI/2026-02-25-2-context-window-changes-in-v0-30-0|2 Context Window changes in v0.30.0]] · Context Window
 - [[Changes/Gemini CLI/2026-02-25-enable-in-cli-extension-management-commands-for-team-by-chrstnb-in-https-github|Enable in-CLI extension management commands for team]] · Collaboration
 - [[Changes/Gemini CLI/2026-02-25-test-evals-mark-all-save-memory-evals-as-usually-passes-due-to-unreliability-by|test(evals): mark all save_memory evals as USUALLY_PASSES due to unreliability]] · Memory and Personalization
@@ -306,6 +305,7 @@ Source: https://github.com/google-gemini/gemini-cli/releases/tag/v0.30.0
 - [[Changes/Gemini CLI/2026-02-25-feat-admin-add-admin-controls-documentation-by-skeshive-in-https-github-com-goog|feat(admin): Add admin controls documentation]] · Enterprise and Administration
 - [[Changes/Gemini CLI/2026-02-25-2-reliability-and-performance-changes-in-v0-30-0|2 Reliability and Performance changes in v0.30.0]] · Reliability and Performance
 - [[Changes/Gemini CLI/2026-02-25-introduce-limits-for-search-results-by-gundermanc-in-https-github-com-google-gem|Introduce limits for search results]] · Search and Browsing
+- [[Changes/Gemini CLI/2026-02-25-8-model-support-changes-in-v0-30-0|8 other changes in v0.30.0]] · Other changes
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->

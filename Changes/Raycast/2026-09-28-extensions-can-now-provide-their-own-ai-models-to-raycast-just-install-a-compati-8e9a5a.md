@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: a91fe78bca07ac69070723bffedd0816f9d5c28ac13022eded505831dba8c779
+machine_hash: 614fcf2c2b6eed715720dc3bbad37dc0c68a1e97332da39f3df23fd88713e4a2
 product: raycast
 product_name: Raycast
 record:
@@ -62,6 +62,8 @@ type: change
 # Extensions can now provide their own AI models to Raycast
 
 **Raycast** · 2026-09-28 · [[Themes/model-support|Model Support]] · [Official source](https://www.raycast.com/changelog/macos/2-5) · from [[Releases/Raycast/raycast-2026-09-28-macos-2-5-b344e6c0|Raycast macos 2.5]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -90,7 +92,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

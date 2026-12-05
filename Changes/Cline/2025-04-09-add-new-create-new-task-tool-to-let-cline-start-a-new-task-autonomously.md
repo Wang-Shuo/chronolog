@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 0f5e766e589b9e2330257a376cd57cd00ab7e6d2e2d49b1be321608ea46fe09d
+machine_hash: 4bc1a987998d7770ec901725362d699d05f38169d2c11537b3a6e334107ca766
 product: cline
 product_name: Cline
 record:
@@ -59,6 +59,8 @@ type: change
 # Add new 'Create New Task' tool to let Cline start a new task autonomously!
 
 **Cline** · 2025-04-09 · [[Themes/agent-mode|Agent Mode]] · [Official source](https://github.com/cline/cline/releases/tag/v3.10.1) · from [[Releases/Cline/cline-2025-04-09-v3-10-1-github-211238675-e7306060|v3.10.1]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -84,7 +86,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

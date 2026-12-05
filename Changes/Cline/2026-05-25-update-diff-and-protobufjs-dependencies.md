@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 3c87fc46e4110f4ad419827d3086d1aeb3c953cfe172e779aedd0a623907ea49
+machine_hash: dce60b8a919d5fdd7b1a1ef5e7cffe921d91a92c69440ba96a4f8e611c3ba28b
 product: cline
 product_name: Cline
 record:
@@ -58,6 +58,8 @@ type: change
 # Update `diff` and `protobufjs` dependencies
 
 **Cline** · 2026-05-25 · [[Themes/editor-experience|Editor Experience]] · [Official source](https://github.com/cline/cline/releases/tag/v3.85.0) · from [[Releases/Cline/cline-2026-05-25-v3-85-0-github-329008379-9b345c1b|v3.85.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -83,7 +85,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

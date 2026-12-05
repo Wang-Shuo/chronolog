@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 211c394e6475f87ce9bead806ded4d98591b835ee6195091de39faca50dab07f
+machine_hash: 669a923e2c8c9b97e756621c096e9c5316bab3437020a70a4b0a5d53ab8a35ac
 product: github-copilot-cli
 product_name: GitHub Copilot CLI
 record:
@@ -62,6 +62,8 @@ type: change
 # 2 Enterprise and Administration changes in v1.0.81
 
 **GitHub Copilot CLI** · 2026-08-27 · [[Themes/enterprise-admin|Enterprise and Administration]] · Digest · [Official source](https://github.com/github/copilot-cli/releases/tag/v1.0.81) · from [[Releases/GitHub Copilot CLI/github-copilot-cli-2026-08-27-v1-0-81-github-377993714-523d567a|1.0.81]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -105,7 +107,7 @@ Source: https://github.com/github/copilot-cli/releases/tag/v1.0.81
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
+- Earliest classified record in the tracked set (unreviewed): 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

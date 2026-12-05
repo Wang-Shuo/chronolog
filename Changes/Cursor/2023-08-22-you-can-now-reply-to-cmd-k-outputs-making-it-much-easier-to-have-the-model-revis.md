@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 1cba30c9a3af3e56a36f0ad3b6bcf6df9c5a3e87a0e275efcbef7a1600eb1493
+machine_hash: 8d28e95fb43ed5ad53c2c35478e09153876bba1930bd6c99d6d5551f9f0606b4
 product: cursor
 product_name: Cursor
 record:
@@ -72,6 +72,8 @@ type: change
 # Reply to Cmd-K outputs, making it much easier to have the model revise its work
 
 **Cursor** · 2023-08-22 · [[Themes/editor-experience|Editor Experience]] · [Official source](https://cursor.com/changelog/0-8-2) · from [[Releases/Cursor/cursor-2023-08-22-0-8-2-https-cursor-com-changelog-0-8-2-866d920f|Cmd-k Followups, chat with large files, and more]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -100,7 +102,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

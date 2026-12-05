@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 0559650da589f22cc1d2990856bd8528020009e2e9c1b213b05c90d4d86c118b
+machine_hash: 6b705d45cf3bac715f511e0eb969ffb22f1022687179ec263394613b1be0826c
 product: devin
 product_name: Devin
 record:
@@ -44,8 +44,7 @@ record:
   title: Command Palette Session Search Pagination
   type: change
 related_changes:
-- '[[Changes/GitHub Copilot CLI/2026-08-10-4-developer-workflow-changes-in-v1-0-79|4
-  Developer Workflow changes in v1.0.79]]'
+- '[[Changes/Windsurf/2026-08-10-devin-desktop|Devin Desktop]]'
 - '[[Changes/Gemini CLI/2026-08-11-4-developer-workflow-changes-in-v0-55-1|4 Developer
   Workflow changes in v0.55.1]]'
 - '[[Changes/Claude Code/2026-08-12-changed-commit-push-pr-so-git-gh-commands-with-dangerous-flags-force-amend-no-ve|Changed
@@ -61,6 +60,8 @@ type: change
 # Command Palette Session Search Pagination
 
 **Devin** · 2026-08-12 · [[Themes/developer-workflow|Developer Workflow]] · Launch · [Official source](https://docs.devin.ai/release-notes/2026) · from [[Releases/Devin/devin-2026-08-12-2026-08-12-e1f9d06e|Devin updates — 2026-08-12]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -92,7 +93,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
+- Earliest classified record in the tracked set (unreviewed): 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

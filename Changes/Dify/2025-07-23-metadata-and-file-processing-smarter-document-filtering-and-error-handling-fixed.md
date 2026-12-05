@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 42079f082caf8100b97816d78fcbf57c19e7cab0f36e0b2e4ff2fdb158870a62
+machine_hash: c63bb8eb87f8a23d3904e7de81b6b43b2817a97a3b2498c38c8603fe1237d620
 product: dify
 product_name: Dify
 record:
@@ -62,6 +62,8 @@ type: change
 # **Metadata and File Processing**
 
 **Dify** · 2025-07-23 · [[Themes/file-data|Files and Data]] · [Official source](https://github.com/langgenius/dify/releases/tag/1.7.0) · from [[Releases/Dify/dify-2025-07-23-1-7-0-github-234517527-27158f09|v1.7.0 - Tool OAuth & Plugin Auto-Upgrade Enhanced]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -81,8 +83,8 @@ type: change
 - [[Changes/Dify/2025-07-23-minor-typo-fix-remove-debug-code-and-fix-typo-by-neatguycoding-in-https-github-c|minor typo fix: remove debug code and fix typo]] · Developer Workflow
 - [[Changes/Dify/2025-07-23-3-interface-experience-changes-in-1-7-0|3 Interface Experience changes in 1.7.0]] · Interface Experience
 - [[Changes/Dify/2025-07-23-2-voice-and-audio-changes-in-1-7-0|2 Voice and Audio changes in 1.7.0]] · Voice and Audio
-- [[Changes/Dify/2025-07-23-2-model-support-changes-in-1-7-0|2 Model Support changes in 1.7.0]] · Model Support
 - [[Changes/Dify/2025-07-23-refactor-centralize-email-internationalization-handling-by-laipz8200-in-https-gi|refactor: centralize email internationalization handling]] · Accessibility and Localization
+- [[Changes/Dify/2025-07-23-2-model-support-changes-in-1-7-0|2 other changes in 1.7.0]] · Other changes
 - [[Changes/Dify/2025-07-23-90-other-changes-in-1-7-0|90 other changes in 1.7.0]] · Other changes
 <!-- chronolog:end -->
 
@@ -96,7 +98,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-in-document-export-there-s-a-field-where-the-user-can-add-the-number-of-seconds|Timecode offset]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-in-document-export-there-s-a-field-where-the-user-can-add-the-number-of-seconds|Timecode offset]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

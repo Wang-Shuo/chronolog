@@ -1,24 +1,24 @@
 ---
 card_id: devin-2026-10-14-205c09
 date: '2026-10-14'
-description: 'Devin · 2026-10-14 · Collaboration: Saving a Teams message automation
-  now fails with a clear explanation (and a docs link) when Devin can''t watch the
-  channel…'
+description: 'Devin · 2026-10-14 · Account and Access: Saving a Teams message automation
+  now fails with a clear explanation (and a docs link) when Devin can''t watch the…'
 diffusion:
-  first_in_tracked: '[[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create
-    a team here: (source link)]]'
+  first_in_tracked: "[[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign
+    into Notion with your Apple ID \U0001F5DD️ The perfect combination of speedy and
+    secure]]"
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 2833
+  lag_days: 2269
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
-  theme: collaboration
+  theme: account-access
   tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 9a6d529ec1175ef53b75ff743667283a0b7e99077ebd34d64216d8fabc26f198
+machine_hash: 75acc03c64e7ac92e15eb2d0aa801bdce9a2ef20fa90cc321319de86a94d4464
 product: devin
 product_name: Devin
 record:
@@ -57,18 +57,20 @@ record:
   slug: microsoft-teams
   source_release: devin-2026-10-14-2026-10-14-aff165c6
   source_type: devin_changelog
-  theme: collaboration
+  theme: account-access
+  theme_resolution: semantic-boundary-review-v1
   title: Microsoft Teams
   type: change
 related_changes:
-- '[[Changes/HeyGen/2026-10-13-brand-glossary-rebuilt|Brand Glossary, rebuilt]]'
-- '[[Changes/Synthesia/2026-10-13-make-refine-and-share-syren-videos-without-leaving-chatgpt-or-claude-using-the-d|Create
-  Syren videos in ChatGPT and Claude]]'
-- '[[Changes/Claude Code/2026-10-14-changed-local-session-transcripts-to-also-record-each-api-request-s-system-promp|Changed
-  local session transcripts to also record each API request''s system prompt…]]'
+- '[[Changes/GitHub Copilot CLI/2026-10-13-power-bi-and-bluebird-mcp-servers-accept-their-published-resource-scopes-during|Power
+  BI and Bluebird MCP servers accept their published resource scopes during sign-in]]'
+- '[[Changes/OpenClaw/2026-10-13-2-account-and-access-changes-in-v2026-10-3|2 Account
+  and Access changes in v2026.10.3]]'
+- '[[Changes/Claude Code/2026-10-14-improved-the-error-shown-when-a-cloud-session-is-refused-because-your-claude-ai|Improved
+  the error shown when a cloud session is refused because your claude.ai…]]'
 source_release: '[[Releases/Devin/devin-2026-10-14-2026-10-14-aff165c6|devin-2026-10-14-2026-10-14-aff165c6]]'
 source_type: devin_changelog
-theme: collaboration
+theme: account-access
 title: Microsoft Teams
 type: change
 ---
@@ -76,7 +78,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # Microsoft Teams
 
-**Devin** · 2026-10-14 · [[Themes/collaboration|Collaboration]] · Launch · [Official source](https://docs.devin.ai/release-notes/2026) · from [[Releases/Devin/devin-2026-10-14-2026-10-14-aff165c6|Devin updates — 2026-10-14]]
+**Devin** · 2026-10-14 · [[Themes/account-access|Account and Access]] · Launch · [Official source](https://docs.devin.ai/release-notes/2026) · from [[Releases/Devin/devin-2026-10-14-2026-10-14-aff165c6|Devin updates — 2026-10-14]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -102,16 +106,16 @@ type: change
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Collaboration
+## Nearby in Account and Access
 
-- Earlier: 2026-10-14 · Claude Code · [[Changes/Claude Code/2026-10-14-changed-local-session-transcripts-to-also-record-each-api-request-s-system-promp|Changed local session transcripts to also record each API request's system prompt…]]
-- Later: 2026-10-14 · Open WebUI · [[Changes/Open WebUI/2026-10-14-save-hidden-on-others-messages-in-a-chat-shared-with-allow-replies-editing-a-mes|💾 Save hidden on others' messages. In a chat shared with Allow replies, editing…]]
+- Earlier: 2026-10-14 · Claude Code · [[Changes/Claude Code/2026-10-14-improved-the-error-shown-when-a-cloud-session-is-refused-because-your-claude-ai|Improved the error shown when a cloud session is refused because your claude.ai…]]
+- Later: 2026-10-14 · Lovable · [[Changes/Lovable/2026-10-14-let-your-app-s-users-sign-in-with-their-lovable-account|Let your app's users sign in with their Lovable account]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

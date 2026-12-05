@@ -14,7 +14,7 @@ created: '2025-09-26'
 date: '2026-11-06'
 description: GitHub's terminal coding assistant, tracked through stable Copilot CLI
   releases; other Copilot surfaces have separate release histories.
-machine_hash: 3d09a7b37dd68e33be67619d764360c01b351a9797ebb06cc6619f6cf79a4c8e
+machine_hash: 207eebbdc350d235c2c078db57999b968e6d176cb52223952b7ebca646925a8e
 modified: '2026-11-06'
 product: github-copilot-cli
 product_name: GitHub Copilot CLI
@@ -86,15 +86,15 @@ No reviewed eras assigned yet. The release archive below is chronological.
 
 ## Themes
 <!-- chronolog:begin region="themes" -->
-- [[Themes/apps-integrations|Apps and Integrations]] · 124 cards · ████████████
-- [[Themes/developer-workflow|Developer Workflow]] · 120 cards · ████████████
+- [[Themes/apps-integrations|Apps and Integrations]] · 128 cards · ████████████
+- [[Themes/developer-workflow|Developer Workflow]] · 122 cards · ███████████
 - [[Themes/model-support|Model Support]] · 114 cards · ███████████
-- [[Themes/editor-experience|Editor Experience]] · 107 cards · ██████████
-- [[Themes/agent-mode|Agent Mode]] · 87 cards · ████████
-- [[Themes/interface-experience|Interface Experience]] · 82 cards · ████████
-- [[Themes/safety-privacy|Safety and Privacy]] · 70 cards · ███████
+- [[Themes/editor-experience|Editor Experience]] · 106 cards · ██████████
+- [[Themes/agent-mode|Agent Mode]] · 86 cards · ████████
+- [[Themes/interface-experience|Interface Experience]] · 83 cards · ████████
+- [[Themes/safety-privacy|Safety and Privacy]] · 68 cards · ██████
 - [[Themes/account-access|Account and Access]] · 65 cards · ██████
-- Other changes · 155 cards
+- Other changes · 156 cards
 <!-- chronolog:end -->
 
 ## Recent releases
@@ -468,7 +468,7 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2026-09-22 · Memory and Personalization: [[Changes/GitHub Copilot CLI/2026-09-22-resuming-large-local-sessions-keeps-transcript-memory-bounded-for-smoother-cli-p|Resuming large local sessions keeps transcript memory bounded for smoother CLI performance]]
 - 2026-09-22 · Developer Workflow: [[Changes/GitHub Copilot CLI/2026-09-22-add-optional-osc-777-terminal-notifications-for-direct-ghostty-and-wezterm-sessi|Add optional OSC 777 terminal notifications for direct Ghostty and WezTerm sessions]]
 - 2026-09-22 · Agent Mode: [[Changes/GitHub Copilot CLI/2026-09-22-2-agent-mode-changes-in-v1-0-88|2 Agent Mode changes in v1.0.88]]
-- 2026-09-22 · Editor Experience: [[Changes/GitHub Copilot CLI/2026-09-22-in-the-sessions-tab-rows-you-can-dismiss-now-take-x-then-x-again-to-confirm-a-lo|In the Sessions tab, rows you can dismiss now take x then x again to confirm]]
+- 2026-09-22 · Interface Experience: [[Changes/GitHub Copilot CLI/2026-09-22-in-the-sessions-tab-rows-you-can-dismiss-now-take-x-then-x-again-to-confirm-a-lo|In the Sessions tab, rows you can dismiss now take x then x again to confirm]]
 - 2026-09-21 · Interface Experience: [[Changes/GitHub Copilot CLI/2026-09-21-number-key-selection-in-the-question-dialog-works-for-choices-10-and-beyond|Number-key selection in the question dialog works for choices 10 and beyond]]
 - 2026-09-21 · Safety and Privacy: [[Changes/GitHub Copilot CLI/2026-09-21-2-safety-and-privacy-changes-in-v1-0-87|2 Safety and Privacy changes in v1.0.87]]
 - 2026-09-21 · Other changes: [[Changes/GitHub Copilot CLI/2026-09-21-4-other-changes-in-v1-0-87|4 other changes in v1.0.87]]
@@ -556,7 +556,7 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2026-08-03 · Account and Access: [[Changes/GitHub Copilot CLI/2026-08-03-2-account-and-access-changes-in-v1-0-78|2 Account and Access changes in v1.0.78]]
 - 2026-08-03 · Reliability and Performance: [[Changes/GitHub Copilot CLI/2026-08-03-resuming-a-long-session-is-dramatically-faster-and-far-lighter-on-memory-because|Resuming a long session is dramatically faster and far lighter on memory, because…]]
 - 2026-08-03 · Editor Experience: [[Changes/GitHub Copilot CLI/2026-08-03-2-editor-experience-changes-in-v1-0-78|2 Editor Experience changes in v1.0.78]]
-- 2026-08-03 · Agent Mode: [[Changes/GitHub Copilot CLI/2026-08-03-a-run-whose-prompt-is-piped-over-stdin-now-treats-its-sessionend-hook-the-same-w|A run whose prompt is piped over stdin now treats its sessionEnd hook the same way…]]
+- 2026-08-03 · Apps and Integrations: [[Changes/GitHub Copilot CLI/2026-08-03-a-run-whose-prompt-is-piped-over-stdin-now-treats-its-sessionend-hook-the-same-w|A run whose prompt is piped over stdin now treats its sessionEnd hook the same way…]]
 - 2026-08-03 · Other changes: [[Changes/GitHub Copilot CLI/2026-08-03-9-other-changes-in-v1-0-78|9 other changes in v1.0.78]]
 - 2026-08-03 · Apps and Integrations: [[Changes/GitHub Copilot CLI/2026-08-03-4-apps-and-integrations-changes-in-v1-0-78|4 Apps and Integrations changes in v1.0.78]]
 - 2026-07-30 · Interface Experience: [[Changes/GitHub Copilot CLI/2026-07-30-4-interface-experience-changes-in-v1-0-76|4 Interface Experience changes in v1.0.76]]
@@ -813,7 +813,7 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2026-05-20 · Search and Browsing: [[Changes/GitHub Copilot CLI/2026-05-20-github-mcp-web-search-tool-is-available-immediately-without-requiring-tool-searc|GitHub MCP web search tool is available immediately without requiring tool search]]
 - 2026-05-19 · Account and Access: [[Changes/GitHub Copilot CLI/2026-05-19-3-account-and-access-changes-in-v1-0-49|3 Account and Access changes in v1.0.49]]
 - 2026-05-19 · Model Support: [[Changes/GitHub Copilot CLI/2026-05-19-2-model-support-changes-in-v1-0-49|2 Model Support changes in v1.0.49]]
-- 2026-05-19 · Context Window: [[Changes/GitHub Copilot CLI/2026-05-19-document-attachment-paths-are-included-in-context-so-the-agent-can-reference-pas|Document attachment paths are included in context so the agent can reference pasted…]]
+- 2026-05-19 · Agent Mode: [[Changes/GitHub Copilot CLI/2026-05-19-document-attachment-paths-are-included-in-context-so-the-agent-can-reference-pas|Document attachment paths are included in context so the agent can reference pasted…]]
 - 2026-05-19 · Interface Experience: [[Changes/GitHub Copilot CLI/2026-05-19-3-interface-experience-changes-in-v1-0-49|3 Interface Experience changes in v1.0.49]]
 - 2026-05-19 · Editor Experience: [[Changes/GitHub Copilot CLI/2026-05-19-file-diffs-are-correctly-reported-to-acp-clients-for-all-edit-tool-types|File diffs are correctly reported to ACP clients for all edit tool types]]
 - 2026-05-19 · Memory and Personalization: [[Changes/GitHub Copilot CLI/2026-05-19-2-memory-and-personalization-changes-in-v1-0-49|2 Memory and Personalization changes in v1.0.49]]
@@ -841,7 +841,7 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2026-05-11 · Developer Workflow: [[Changes/GitHub Copilot CLI/2026-05-11-2-developer-workflow-changes-in-v1-0-45|2 Developer Workflow changes in v1.0.45]]
 - 2026-05-11 · Mobile and Desktop: [[Changes/GitHub Copilot CLI/2026-05-11-fall-back-to-windows-powershell-powershell-exe-when-powershell-7-pwsh-is-not-ava|Fall back to Windows PowerShell (powershell.exe) when PowerShell 7+ (pwsh) is not…]]
 - 2026-05-11 · Apps and Integrations: [[Changes/GitHub Copilot CLI/2026-05-11-opentelemetry-output-aligns-with-genai-semantic-conventions-mcp-tool-calls-now-u|OpenTelemetry output aligns with GenAI semantic conventions]]
-- 2026-05-11 · Agent Mode: [[Changes/GitHub Copilot CLI/2026-05-11-agentstop-hook-now-fires-correctly-when-the-agent-stops-via-task-complete|agentStop hook now fires correctly when the agent stops via task_complete]]
+- 2026-05-11 · Apps and Integrations: [[Changes/GitHub Copilot CLI/2026-05-11-agentstop-hook-now-fires-correctly-when-the-agent-stops-via-task-complete|agentStop hook now fires correctly when the agent stops via task_complete]]
 - 2026-05-11 · Safety and Privacy: [[Changes/GitHub Copilot CLI/2026-05-11-sessions-with-extension-permission-prompts-can-be-resumed-without-a-session-file|Sessions with extension permission prompts can be resumed without…]]
 - 2026-05-08 · Safety and Privacy: [[Changes/GitHub Copilot CLI/2026-05-08-pressing-ctrl-c-while-a-permission-prompt-is-pending-no-longer-causes-the-cli-to|Pressing Ctrl+C while a permission prompt is pending no longer causes the CLI to hang]]
 - 2026-05-08 · Other changes: [[Changes/GitHub Copilot CLI/2026-05-08-4-other-changes-in-v1-0-44|4 other changes in v1.0.44]]
@@ -852,7 +852,7 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2026-05-08 · Developer Workflow: [[Changes/GitHub Copilot CLI/2026-05-08-2-developer-workflow-changes-in-v1-0-44|2 Developer Workflow changes in v1.0.44]]
 - 2026-05-06 · Apps and Integrations: [[Changes/GitHub Copilot CLI/2026-05-06-2-apps-and-integrations-changes-in-v1-0-42|2 Apps and Integrations changes in v1.0.42]]
 - 2026-05-06 · Mobile and Desktop: [[Changes/GitHub Copilot CLI/2026-05-06-cli-updates-on-windows-no-longer-fail-with-enoent-when-a-transient-eperm-occurs|CLI updates on Windows no longer fail with ENOENT when a transient EPERM occurs…]]
-- 2026-05-06 · Safety and Privacy: [[Changes/GitHub Copilot CLI/2026-05-06-protect-against-rce-from-malicious-bare-repositories-nested-inside-a-project-for|Protect against RCE from malicious bare repositories nested inside a project…]]
+- 2026-05-06 · Other changes: [[Changes/GitHub Copilot CLI/2026-05-06-protect-against-rce-from-malicious-bare-repositories-nested-inside-a-project-for|Protect against RCE from malicious bare repositories nested inside a project…]]
 - 2026-05-06 · Other changes: [[Changes/GitHub Copilot CLI/2026-05-06-resume-prompt-shows-correct-session-name-when-multiple-sessions-are-active|Resume prompt shows correct session name when multiple sessions are active]]
 - 2026-05-06 · Developer Workflow: [[Changes/GitHub Copilot CLI/2026-05-06-show-download-progress-when-running-the-update-command|Show download progress when running the update command]]
 - 2026-05-06 · Apps and Integrations: [[Changes/GitHub Copilot CLI/2026-05-06-mcp-server-child-processes-e-g-started-via-npx-or-uvx-are-now-fully-terminated-w|MCP server child processes (e.g. started via npx or uvx) are now fully terminated…]]
@@ -999,7 +999,7 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2026-04-06 · Apps and Integrations: [[Changes/GitHub Copilot CLI/2026-04-06-2-apps-and-integrations-changes-in-v1-0-19|2 Apps and Integrations changes in v1.0.19]]
 - 2026-04-06 · Editor Experience: [[Changes/GitHub Copilot CLI/2026-04-06-skip-ide-auto-connect-when-session-is-already-in-use-by-another-client|Skip IDE auto-connect when session is already in use by another client]]
 - 2026-04-04 · Other changes: [[Changes/GitHub Copilot CLI/2026-04-04-pretooluse-hook-permissiondecision-allow-now-suppresses-the-tool-approval-prompt|preToolUse hook permissionDecision 'allow' now suppresses the tool approval prompt]]
-- 2026-04-04 · Safety and Privacy: [[Changes/GitHub Copilot CLI/2026-04-04-add-notification-hook-event-that-fires-asynchronously-on-shell-completion-permis|Add notification hook event that fires asynchronously on shell completion…]]
+- 2026-04-04 · Apps and Integrations: [[Changes/GitHub Copilot CLI/2026-04-04-add-notification-hook-event-that-fires-asynchronously-on-shell-completion-permis|Add notification hook event that fires asynchronously on shell completion…]]
 - 2026-04-04 · Model Support: [[Changes/GitHub Copilot CLI/2026-04-04-new-critic-agent-automatically-reviews-plans-and-complex-implementations-using-a|New Critic agent automatically reviews plans and complex implementations using…]]
 - 2026-04-04 · Interface Experience: [[Changes/GitHub Copilot CLI/2026-04-04-session-resume-picker-correctly-groups-sessions-by-branch-and-repository-on-firs|Session resume picker correctly groups sessions by branch and repository on first use]]
 - 2026-04-03 · Agent Mode: [[Changes/GitHub Copilot CLI/2026-04-03-built-in-skills-are-now-included-with-the-cli-starting-with-a-guide-for-customiz|Built-in skills are now included with the CLI, starting with a guide for customizing…]]
@@ -1073,7 +1073,7 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2026-03-17 · Accessibility and Localization: [[Changes/GitHub Copilot CLI/2026-03-17-improve-color-contrast-across-cli-themes-for-better-readability-and-accessibilit|Improve color contrast across CLI themes for better readability and accessibility]]
 - 2026-03-17 · Projects and Workspaces: [[Changes/GitHub Copilot CLI/2026-03-17-session-resume-no-longer-fails-with-session-file-is-corrupted-for-sessions-creat|Session resume no longer fails with 'Session file is corrupted' for sessions created…]]
 - 2026-03-17 · Model Support: [[Changes/GitHub Copilot CLI/2026-03-17-2-model-support-changes-in-v1-0-7|2 Model Support changes in v1.0.7]]
-- 2026-03-17 · Context Window: [[Changes/GitHub Copilot CLI/2026-03-17-add-subagentstart-hook-that-fires-when-a-subagent-is-spawned-with-support-for-in|Add subagentStart hook that fires when a subagent is spawned, with support…]]
+- 2026-03-17 · Apps and Integrations: [[Changes/GitHub Copilot CLI/2026-03-17-add-subagentstart-hook-that-fires-when-a-subagent-is-spawned-with-support-for-in|Add subagentStart hook that fires when a subagent is spawned, with support…]]
 - 2026-03-17 · Editor Experience: [[Changes/GitHub Copilot CLI/2026-03-17-tab-bar-selected-tab-uses-compact-label-style-with-cleaner-spacing|Tab bar selected tab uses compact label style with cleaner spacing]]
 - 2026-03-17 · Other changes: [[Changes/GitHub Copilot CLI/2026-03-17-5-other-changes-in-v1-0-7|5 other changes in v1.0.7]]
 - 2026-03-17 · Apps and Integrations: [[Changes/GitHub Copilot CLI/2026-03-17-add-experimental-sdk-session-apis-to-list-and-manage-skills-mcp-servers-and-plug|Add experimental SDK session APIs to list and manage skills, MCP servers…]]
@@ -1137,7 +1137,7 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2026-03-05 · Interface Experience: [[Changes/GitHub Copilot CLI/2026-03-05-text-selection-persists-after-copying-to-clipboard-in-alt-screen|Text selection persists after copying to clipboard in alt screen]]
 - 2026-03-05 · Model Support: [[Changes/GitHub Copilot CLI/2026-03-05-add-support-for-gpt-5-4-model|Add support for GPT-5.4 model]]
 - 2026-03-05 · Account and Access: [[Changes/GitHub Copilot CLI/2026-03-05-display-request-id-in-authentication-and-authorization-error-messages-to-aid-tro|Display request ID in authentication and authorization error messages to aid…]]
-- 2026-03-05 · Context Window: [[Changes/GitHub Copilot CLI/2026-03-05-session-usage-metrics-requests-tokens-code-changes-are-now-persisted-to-events-j|Session usage metrics (requests, tokens, code changes) are now persisted…]]
+- 2026-03-05 · Developer Workflow: [[Changes/GitHub Copilot CLI/2026-03-05-session-usage-metrics-requests-tokens-code-changes-are-now-persisted-to-events-j|Session usage metrics (requests, tokens, code changes) are now persisted…]]
 - 2026-03-05 · Other changes: [[Changes/GitHub Copilot CLI/2026-03-05-16-other-changes-in-v0-0-422|16 other changes in v0.0.422]]
 - 2026-03-05 · Agent Mode: [[Changes/GitHub Copilot CLI/2026-03-05-automatic-notifications-when-background-shell-commands-and-agents-complete|Automatic notifications when background shell commands and agents complete]]
 - 2026-03-03 · Developer Workflow: [[Changes/GitHub Copilot CLI/2026-03-03-4-developer-workflow-changes-in-v0-0-421|4 Developer Workflow changes in v0.0.421]]
@@ -1207,7 +1207,7 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2026-02-14 · Projects and Workspaces: [[Changes/GitHub Copilot CLI/2026-02-14-exit-from-alt-screen-no-longer-replays-full-session-history|Exit from alt-screen no longer replays full session history]]
 - 2026-02-14 · Context Window: [[Changes/GitHub Copilot CLI/2026-02-14-shell-mode-pastes-raw-text-instead-of-paste-tokens|Shell mode pastes raw text instead of paste tokens]]
 - 2026-02-14 · Reliability and Performance: [[Changes/GitHub Copilot CLI/2026-02-14-reduce-memory-usage-from-encoding-streaming-chunks|Reduce memory usage from encoding streaming chunks]]
-- 2026-02-14 · Memory and Personalization: [[Changes/GitHub Copilot CLI/2026-02-14-reduced-memory-growth-in-long-sessions-by-evicting-transient-events-after-compac|Reduced memory growth in long sessions by evicting transient events after compaction]]
+- 2026-02-14 · Reliability and Performance: [[Changes/GitHub Copilot CLI/2026-02-14-reduced-memory-growth-in-long-sessions-by-evicting-transient-events-after-compac|Reduced memory growth in long sessions by evicting transient events after compaction]]
 - 2026-02-14 · Apps and Integrations: [[Changes/GitHub Copilot CLI/2026-02-14-3-apps-and-integrations-changes-in-v0-0-410|3 Apps and Integrations changes in v0.0.410]]
 - 2026-02-14 · Editor Experience: [[Changes/GitHub Copilot CLI/2026-02-14-3-editor-experience-changes-in-v0-0-410|3 Editor Experience changes in v0.0.410]]
 - 2026-02-12 · Other changes: [[Changes/GitHub Copilot CLI/2026-02-12-quick-help-overlay-press-to-see-grouped-shortcuts-and-commands-navigate-with-arr|Quick help overlay]]
@@ -1233,7 +1233,7 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2026-02-11 · Account and Access: [[Changes/GitHub Copilot CLI/2026-02-11-2-account-and-access-changes-in-v0-0-407|2 Account and Access changes in v0.0.407]]
 - 2026-02-11 · Other changes: [[Changes/GitHub Copilot CLI/2026-02-11-ctrl-b-and-ctrl-f-cursor-movement-now-available-on-all-platforms|Ctrl-b and ctrl-f cursor movement now available on all platforms]]
 - 2026-02-11 · Other changes: [[Changes/GitHub Copilot CLI/2026-02-11-15-other-changes-in-v0-0-407|15 other changes in v0.0.407]]
-- 2026-02-11 · Context Window: [[Changes/GitHub Copilot CLI/2026-02-11-expose-session-context-in-session-list-sdk-response|Expose session context in session.list SDK response]]
+- 2026-02-11 · Developer Workflow: [[Changes/GitHub Copilot CLI/2026-02-11-expose-session-context-in-session-list-sdk-response|Expose session context in session.list SDK response]]
 - 2026-02-07 · Developer Workflow: [[Changes/GitHub Copilot CLI/2026-02-07-add-changelog-command-to-view-release-notes|Add /changelog command to view release notes]]
 - 2026-02-07 · Model Support: [[Changes/GitHub Copilot CLI/2026-02-07-add-support-for-claude-opus-4-6-fast-preview|Add support for Claude Opus 4.6 Fast (Preview)]]
 - 2026-02-07 · Pricing Model: [[Changes/GitHub Copilot CLI/2026-02-07-display-warning-when-user-has-no-copilot-subscription|Display warning when user has no Copilot subscription]]

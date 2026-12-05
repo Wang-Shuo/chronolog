@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 43353a1d496a0d55c9c1df8a683f67134cd3d70d1a0e8999a46f87afc4afd703
+machine_hash: c8c53347aa1bcb5e1bc45532993977aa4e0b09e8b585d9e2eb75e4f37d79c9e4
 product: devin
 product_name: Devin
 record:
@@ -63,6 +63,8 @@ type: change
 # Environments and Analytics
 
 **Devin** · 2026-09-30 · [[Themes/enterprise-admin|Enterprise and Administration]] · Launch · [Official source](https://docs.devin.ai/release-notes/2026) · from [[Releases/Devin/devin-2026-09-30-2026-09-30-863545c9|Devin updates — 2026-09-30]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -80,7 +82,7 @@ type: change
 - [[Changes/Devin/2026-09-30-read-only-live-shell-preview|Read-Only Live Shell Preview]] · Developer Workflow
 - [[Changes/Devin/2026-09-30-skills-only-repositories-install-as-plugins|Skills-Only Repositories Install as Plugins]] · Apps and Integrations
 - [[Changes/Devin/2026-09-30-microsoft-teams-sync-from-the-session-menu-and-clearer-setup-messaging|Microsoft Teams: Sync from the Session Menu and Clearer Setup Messaging]] · Interface Experience
-- [[Changes/Devin/2026-09-30-github-team-sync-managed-repository-access|GitHub Team Sync: Managed Repository Access]] · Collaboration
+- [[Changes/Devin/2026-09-30-github-team-sync-managed-repository-access|GitHub Team Sync: Managed Repository Access]] · Safety and Privacy
 - [[Changes/Devin/2026-09-30-preflight-checks-for-automations|Preflight Checks for Automations]] · Automation and Scheduling
 - [[Changes/Devin/2026-09-30-context-tab|Context Tab]] · Memory and Personalization
 - [[Changes/Devin/2026-09-30-messages-are-no-longer-lost-when-the-connection-drops|Messages Are No Longer Lost When the Connection Drops]] · Editor Experience
@@ -107,7 +109,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
+- Earliest classified record in the tracked set (unreviewed): 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

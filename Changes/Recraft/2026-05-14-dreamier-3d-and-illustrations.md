@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 920c572e0e96f4137101c0ddfcf9db63bdc872a62aa40b43fcfced960b4fa933
+machine_hash: 132d271b3019b1a643947b6800eaadb9a2fb7469412e229b627fb347c55e0b68
 product: recraft
 product_name: Recraft
 record:
@@ -64,6 +64,8 @@ type: change
 # Dreamier 3D and illustrations
 
 **Recraft** · 2026-05-14 · [[Themes/interface-experience|Interface Experience]] · Launch · [Official source](https://feedback.recraft.ai/changelog/meet-recraft-v41-beautiful-by-nature) · from [[Releases/Recraft/recraft-2026-05-14-6a063affde76c597fd4ded58-1fdc64f1|Meet Recraft V4.1: Beautiful by nature]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -89,7 +91,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 521ef533e286fdb788cd4de82ae0fe6f999984ba2c490f102f4e3920fa1c57f2
+machine_hash: 3a13f79a2650a5b46f2342dc049d7776d0d3e19f26011fa54b33014000547903
 product: claude-code
 product_name: Claude Code
 record:
@@ -74,6 +74,8 @@ type: change
 # Improved typing responsiveness by reducing memory allocation overhead in terminal…
 
 **Claude Code** · 2026-01-14 · [[Themes/reliability-performance|Reliability and Performance]] · [Official source](https://github.com/anthropics/claude-code/releases/tag/v2.1.7) · from [[Releases/Claude Code/claude-code-2026-01-14-v2-1-7-github-276555327-bf21dc80|v2.1.7]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -102,7 +104,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

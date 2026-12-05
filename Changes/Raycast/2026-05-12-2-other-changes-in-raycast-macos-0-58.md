@@ -7,7 +7,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 594047de85342321c52a5b4d83b4dbce54ce95070096f15721ba38b892a40370
+machine_hash: b8e4eda85d37ce6b42095b6ad4b824debc1be8c722f9cc1dd09c93351376f6a7
 product: raycast
 product_name: Raycast
 record:
@@ -60,7 +60,7 @@ Source: https://www.raycast.com/changelog/macos/0-58
 
 - [[Changes/Raycast/2026-05-12-clipboard-history-improved-color-categorization-when-copying-unqualified-hex-cod|Clipboard History : Improved color categorization when copying unqualified hex codes…]] · Apps and Integrations
 - [[Changes/Raycast/2026-05-12-clipboard-history-improved-rendering-performance-of-long-unbroken-strings-in-tex|Clipboard History : Improved rendering performance of long unbroken strings in text…]] · Reliability and Performance
-- [[Changes/Raycast/2026-05-12-root-search-simplified-file-browsing-ux-by-automatically-moving-into-file-search|Root Search : Simplified file browsing UX by automatically moving into File Search]] · Search and Browsing
+- [[Changes/Raycast/2026-05-12-root-search-simplified-file-browsing-ux-by-automatically-moving-into-file-search|Root Search : Simplified file browsing UX by automatically moving into File Search]] · Interface Experience
 - [[Changes/Raycast/2026-05-12-dictation-added-support-for-function-keys-and-single-tap-modifiers-as-hotkeys|Dictation : Added support for function keys and single-tap modifiers as hotkeys]] · Voice and Audio
 <!-- chronolog:end -->
 

@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 6ef93275b809a10265ee2d8b019b6e8f208d48d06fafb7b42135d98045f378de
+machine_hash: e7206e7611af3bf6a1e86903311d3ad8e144b43fec0db405b0ff613df150a8f2
 product: chatgpt
 product_name: ChatGPT
 record:
@@ -50,8 +50,8 @@ record:
   title: Memory improvements are starting to roll out to Free users
   type: change
 related_changes:
-- '[[Changes/Dify/2025-05-27-feat-workflow-add-variable-node-jump-navigation-and-persist-node-dimensions-posi|feat(workflow):
-  Add variable node jump navigation and persist node dimensions/position]]'
+- '[[Changes/Dify/2025-05-27-2-voice-and-audio-changes-in-1-4-1|2 Interface Experience
+  changes in 1.4.1]]'
 - '[[Changes/Cline/2025-05-28-add-improved-onboarding-experience-for-new-users-with-guided-setup|Add
   improved onboarding experience for new users with guided setup]]'
 - "[[Changes/Open WebUI/2025-05-29-localization-upgrades-experience-highly-improved-user-interface-translations-and|\U0001F30F
@@ -67,6 +67,8 @@ type: change
 # Memory improvements are starting to roll out to Free users
 
 **ChatGPT** · 2025-06-03 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://help.openai.com/en/articles/6825453-chatgpt-release-notes#memory-is-now-more-comprehensive-for-free-users) · from [[Releases/ChatGPT/chatgpt-2025-06-03-memory-is-now-more-comprehensive-for-free-users-32de8dd3|Memory is now more comprehensive for Free users]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -91,7 +93,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

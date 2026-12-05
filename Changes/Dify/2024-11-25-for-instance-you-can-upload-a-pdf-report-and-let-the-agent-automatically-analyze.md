@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: change
-machine_hash: bd3fd453080418b5a17e83beee052aeb607f611972f00e2c1140343752a1eb89
+machine_hash: 9bc4261b4d2427b9c2e89014c20baa023c36a6df18b6e6020013c534e732576d
 product: dify
 product_name: Dify
 record:
@@ -64,6 +64,8 @@ type: change
 # For instance, you can upload a PDF report and let the Agent automatically analyze…
 
 **Dify** · 2024-11-25 · [[Themes/agent-mode|Agent Mode]] · [Official source](https://github.com/langgenius/dify/releases/tag/0.12.0) · from [[Releases/Dify/dify-2024-11-25-0-12-0-github-187239779-b9caba2f|v0.12.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -98,7 +100,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

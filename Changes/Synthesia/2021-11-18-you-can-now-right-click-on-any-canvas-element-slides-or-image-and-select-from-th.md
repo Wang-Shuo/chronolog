@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 324014a0d7b3d59eeb76c92ea6220bbc8a1412070503eadc6dada5cfa191e293
+machine_hash: 5703d8b795de1a07f315a145e3a1bb881e94471f297438a3e17f5edadda96746
 product: synthesia
 product_name: Synthesia
 record:
@@ -56,10 +56,9 @@ record:
   title: Context menu for quicker interactions
   type: change
 related_changes:
+- '[[Changes/Raycast/2021-03-08-calculator|Calculator]]'
 - '[[Changes/Raycast/2021-04-06-calculator-is-more-context-aware-in-that-it-will-not-just-pop-up-whenever-you-en|Calculator
   is more context-aware in that it will not just pop up whenever you enter…]]'
-- '[[Changes/Raycast/2021-04-28-root-search-when-you-have-multiple-apps-with-the-same-name-in-different-paths-we|Root
-  Search : When you have multiple apps with the same name in different paths, we…]]'
 - '[[Changes/Raycast/2021-08-25-contacts-added-name-to-the-action-panel-for-more-context|Contacts:
   Added name to the Action Panel for more context]]'
 source_release: '[[Releases/Synthesia/synthesia-2021-11-18-https-www-synthesia-io-updates-context-menu-for-quicker-interact-4effd0ca|synthesia-2021-11-18-https-www-synthesia-io-updates-context-menu-for-quicker-interact-4effd0ca]]'
@@ -73,6 +72,8 @@ type: change
 # Context menu for quicker interactions
 
 **Synthesia** · 2021-11-18 · [[Themes/context-window|Context Window]] · [Official source](https://www.synthesia.io/updates/context-menu-for-quicker-interactions) · from [[Releases/Synthesia/synthesia-2021-11-18-https-www-synthesia-io-updates-context-menu-for-quicker-interact-4effd0ca|Context menu for quicker interactions]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -95,7 +96,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

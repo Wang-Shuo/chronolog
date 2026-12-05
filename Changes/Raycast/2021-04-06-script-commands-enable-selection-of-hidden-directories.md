@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: ee4d4f7dbece4035e3e3cf9ee3557763d9629e0f6cacf1d7f7536b50113e2fd8
+machine_hash: 259913c556fd362f56299a17f1548691e97ac68e2145272ad4b7c7cb541d4cb7
 product: raycast
 product_name: Raycast
 record:
@@ -59,6 +59,8 @@ type: change
 # Script Commands: Enable selection of hidden directories
 
 **Raycast** · 2021-04-06 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://www.raycast.com/changelog/macos-v1/1-11-0) · from [[Releases/Raycast/raycast-2021-04-06-macos-v1-1-11-0-91f09a61|Raycast macos-v1 1.11.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -88,7 +90,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

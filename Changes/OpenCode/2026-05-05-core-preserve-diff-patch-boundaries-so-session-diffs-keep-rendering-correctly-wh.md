@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 961fa3bb114ed421f90252f55d1cf38033705a49443d633f0f61b9c2eb51436b
+machine_hash: 5efaf5f73a159a57d3808fbd65084a91f86eec5399f9c25f15c1f4bf40920616
 product: opencode
 product_name: OpenCode
 record:
@@ -45,8 +45,8 @@ record:
   title: Core Preserve diff patch boundaries so session diffs keep rendering correctly…
   type: change
 related_changes:
-- '[[Changes/GitHub Copilot CLI/2026-05-01-3-interface-experience-changes-in-v1-0-40|3
-  Interface Experience changes in v1.0.40]]'
+- '[[Changes/Wispr Flow/2026-05-01-scratchpad-a-notepad-that-lives-on-top-of-everything-beta-desktop|Scratchpad:
+  A notepad that lives on top of everything (Beta) (Desktop)]]'
 - '[[Changes/Claude Code/2026-05-04-bare-color-no-args-now-picks-a-random-session-color|Bare
   /color (no args) now picks a random session color]]'
 - '[[Changes/GitHub Copilot CLI/2026-05-05-2-interface-experience-changes-in-v1-0-41|2
@@ -62,6 +62,8 @@ type: change
 # Core Preserve diff patch boundaries so session diffs keep rendering correctly…
 
 **OpenCode** · 2026-05-05 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://opencode.ai/changelog/v1.14.39) · from [[Releases/OpenCode/opencode-2026-05-05-v1-14-39-5b14e079|v1.14.39 + 3]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -88,7 +90,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: ddf04ce140fb01f6a595a99b82aea3d63689a8fec036e5f554c5aa6a38f49754
+machine_hash: 56a65eecd48285e7c9b12c7ba2e16adace8800c519932dad8f73c320ed5fffa8
 product: lm-studio
 product_name: LM Studio
 record:
@@ -62,6 +62,8 @@ type: change
 # New: KV Cache quantization for llama.cpp models (requires llama.cpp/1.9.0+ runtime)
 
 **LM Studio** · 2025-01-20 · [[Themes/model-support|Model Support]] · [Official source](https://lmstudio.ai/changelog/lmstudio/lmstudio-v0.3.7) · from [[Releases/LM Studio/lm-studio-2025-01-20-0-3-7-3b3cc61c|LM Studio 0.3.7]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -88,7 +90,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: e2a54e0ef0f083c131bcc2601f7872f04fc659e26bde1b40b98fe94f7d07758b
+machine_hash: 287f01d551b7d08070835b7efb68530afb0d693fd382aa67b78e417fab645c24
 product: codex-cli
 product_name: Codex CLI
 record:
@@ -62,6 +62,8 @@ type: change
 # Extend the Rust protocol/types to include additional metadata on text elements…
 
 **Codex CLI** · 2026-01-15 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://github.com/openai/codex/releases/tag/rust-v0.84.0) · from [[Releases/Codex CLI/codex-cli-2026-01-15-rust-v0-84-0-github-276912334-159ea2c9|0.84.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,7 +89,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

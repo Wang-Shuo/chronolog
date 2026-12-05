@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: policy
-machine_hash: b539d97a042085fc5595d3fbd88d76f830ee7a88188bd496fdba79ea8f6e7329
+machine_hash: 0bd0bc77a6e27b1e522b9dd78ac05a33fbe03734a8eee32deaf84fe0f4026752
 product: google-antigravity
 product_name: Google Antigravity
 record:
@@ -54,8 +54,8 @@ record:
   title: Quota screen redesign
   type: change
 related_changes:
-- '[[Changes/Lovable/2026-06-18-ask-lovable-about-your-workspace-s-credit-usage|Ask
-  Lovable about your workspace’s credit usage]]'
+- '[[Changes/Krea/2026-06-19-organizations-in-private-beta-for-enterprise|Organizations
+  in private beta for enterprise]]'
 - '[[Changes/Recraft/2026-06-20-we-ve-lowered-api-pricing-across-the-recraft-v4-1-model-family|Lower
   API pricing for Recraft V4.1 models]]'
 - '[[Changes/Codex CLI/2026-06-22-usage-can-now-show-and-redeem-earned-usage-limit-reset-credits-with-confirmation|/usage
@@ -71,6 +71,8 @@ type: change
 # Quota screen redesign
 
 **Google Antigravity** · 2026-06-22 · [[Themes/pricing-model|Pricing Model]] · Policy · [Official source](https://antigravity.google/releases?tab=ide&version=2.1.1) · from [[Releases/Google Antigravity/google-antigravity-2026-06-22-rel-ide-2-1-1-6777845b|IDE v2.1.1 — Model quota screen and agent security fixes]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -84,7 +86,7 @@ type: change
 
 - [[Changes/Google Antigravity/2026-06-22-2-apps-and-integrations-changes-in-ide-v2-1-1-model-quota-screen|2 Apps and Integrations changes in IDE v2.1.1 — Model quota screen…]] · Apps and Integrations
 - [[Changes/Google Antigravity/2026-06-22-fixed-agent-permission-issue-fixed-the-bug-where-changes-to-the-agent-security-m|Fixed Agent Permission Issue]] · Safety and Privacy
-- [[Changes/Google Antigravity/2026-06-22-new-entries-in-the-sensitive-paths-list-vscode-and-cache-are-now-recognized-as-s|New entries in the sensitive paths list]] · Agent Mode
+- [[Changes/Google Antigravity/2026-06-22-new-entries-in-the-sensitive-paths-list-vscode-and-cache-are-now-recognized-as-s|New entries in the sensitive paths list]] · Safety and Privacy
 - [[Changes/Google Antigravity/2026-06-22-model-quota-screen-and-agent-security-fixes|Model quota screen and agent security fixes]] · Safety and Privacy
 <!-- chronolog:end -->
 
@@ -98,7 +100,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

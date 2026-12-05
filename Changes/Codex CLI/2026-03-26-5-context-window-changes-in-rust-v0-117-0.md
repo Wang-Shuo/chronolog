@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: c1589517ee6ee0d47d55c1ff782aed77296eccf2459cd1681cf0680aecdf06a6
+machine_hash: 29350caf032d3c1547ae3f7fc70c5100a3c392a36193bbe41f89f21dc809fc79
 product: codex-cli
 product_name: Codex CLI
 record:
@@ -48,8 +48,8 @@ record:
   title: 5 Context Window changes in rust-v0.117.0
   type: change
 related_changes:
-- '[[Changes/Claude Code/2026-03-26-reduced-ui-stutter-when-compaction-triggers-on-large-sessions|Reduced
-  UI stutter when compaction triggers on large sessions]]'
+- '[[Changes/Open WebUI/2026-03-25-3-context-window-changes-in-v0-8-11|3 Context Window
+  changes in v0.8.11]]'
 - '[[Changes/Claude Code/2026-03-26-2-context-window-changes-in-v2-1-84|2 Context
   Window changes in v2.1.84]]'
 - '[[Changes/Cline/2026-03-26-add-repeated-tool-call-loop-detection-to-prevent-infinite-loops-wasting-tokens|Add
@@ -65,6 +65,8 @@ type: change
 # 5 Context Window changes in rust-v0.117.0
 
 **Codex CLI** · 2026-03-26 · [[Themes/context-window|Context Window]] · Digest · [Official source](https://github.com/openai/codex/releases/tag/rust-v0.117.0) · from [[Releases/Codex CLI/codex-cli-2026-03-26-rust-v0-117-0-github-302123790-7cb322b6|0.117.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -116,7 +118,7 @@ Source: https://github.com/openai/codex/releases/tag/rust-v0.117.0
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

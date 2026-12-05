@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 66b8f26bb48643e43397eb78ade2756249661dcbffb907dcf47787b0ddeffce0
+machine_hash: bf149801d68da39e589604beb794f1ab840724f965cbb1b688c521be667e8b98
 product: notion
 product_name: Notion
 record:
@@ -65,6 +65,8 @@ type: change
 # Model selection, simplified
 
 **Notion** · 2026-08-14 · [[Themes/model-support|Model Support]] · [Official source](https://www.notion.com/releases/2026-08-14) · from [[Releases/Notion/notion-2026-08-14-https-www-notion-com-releases-2026-08-14-b5e1056b|Model selection, simplified]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -83,13 +85,13 @@ type: change
 ## Nearby in Model Support
 
 - Earlier: 2026-08-14 · GitHub Copilot CLI · [[Changes/GitHub Copilot CLI/2026-08-14-update-model-configurations|Update model configurations]]
-- Later: 2026-08-15 · Ollama · [[Changes/Ollama/2026-08-15-llm-transcode-webp-images-for-llama-server|llm: transcode WebP images for llama-server]]
+- Later: 2026-08-14 · Ollama · [[Changes/Ollama/2026-08-14-this-release-adds-the-support-of-qwen-3-8-27b-https-ollama-com-library-qwen3-8-q|Ollama adds the support of Qwen 3.8 27B((source link)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

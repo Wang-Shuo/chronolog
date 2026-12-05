@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 4e47d5d53703776b85f835665123940af4faf371e809b4e869d49a62e287d295
+machine_hash: 4d2bfea2721e7f2be6bb052e651fee547c514b457f94ad5eb42758199952ba19
 product: cursor
 product_name: Cursor
 record:
@@ -61,6 +61,8 @@ type: change
 # More robust extension handling
 
 **Cursor** · 2023-07-28 · [[Themes/apps-integrations|Apps and Integrations]] · [Official source](https://cursor.com/changelog/0-5-1-nightly) · from [[Releases/Cursor/cursor-2023-07-28-0-5-1-nightly-https-cursor-com-changelog-0-5-1-nightly-a748d118|More robust extension handling]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -83,7 +85,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

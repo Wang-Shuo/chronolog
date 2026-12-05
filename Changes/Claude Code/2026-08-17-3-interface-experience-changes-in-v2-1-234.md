@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 6425cceafc0aa16d9efa6466d7ff9c4c57ba8283d35d572bd5dfc8c8ddb0f04f
+machine_hash: e16638f3e5f7a204bdade4c99046c6201ee0d52c45d768fb3cb89567668dd0e7
 product: claude-code
 product_name: Claude Code
 record:
@@ -65,6 +65,8 @@ type: change
 # 3 Interface Experience changes in v2.1.234
 
 **Claude Code** · 2026-08-17 · [[Themes/interface-experience|Interface Experience]] · Digest · [Official source](https://github.com/anthropics/claude-code/releases/tag/v2.1.234) · from [[Releases/Claude Code/claude-code-2026-08-17-v2-1-234-github-371864218-2ca32673|v2.1.234]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -97,13 +99,13 @@ Source: https://github.com/anthropics/claude-code/releases/tag/v2.1.234
 ## Nearby in Interface Experience
 
 - Earlier: 2026-08-14 · v0 · [[Changes/v0/2026-08-14-4-interface-experience-changes-in-a-redesigned-sidebar-a-richer|4 Interface Experience changes in A redesigned sidebar, a richer…]]
-- Later: 2026-08-18 · Codex CLI · [[Changes/Codex CLI/2026-08-18-13-interface-experience-changes-in-rust-v0-148-0|13 Interface Experience changes in rust-v0.148.0]]
+- Later: 2026-08-17 · Lovable · [[Changes/Lovable/2026-08-17-copy-a-project-link-in-the-mobile-and-desktop-apps|Copy a project link in the mobile and desktop apps]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

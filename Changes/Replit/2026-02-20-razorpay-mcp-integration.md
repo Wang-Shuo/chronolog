@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: expansion
-machine_hash: ad868f1707f78c6f9227115f200b32c05f3092a2e16c5faa064e15e13105dbd9
+machine_hash: aaea4c141704233a5bd67e9c7bfb47a5acd14963a47ebfda0ae911aba6ed304a
 product: replit
 product_name: Replit
 record:
@@ -64,6 +64,8 @@ type: change
 # Razorpay MCP integration
 
 **Replit** · 2026-02-20 · [[Themes/apps-integrations|Apps and Integrations]] · Expansion · [Official source](https://docs.replit.com/updates/2026/02/20/changelog) · from [[Releases/Replit/replit-2026-02-20-2026-02-20-4b4b553e|Replit updates — 2026-02-20]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -94,7 +96,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

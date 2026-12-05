@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 0bb4fb25f6011081879c287bd48dd247a347a5354effadc8223f121e43a7bfd5
+machine_hash: bb4f5b76cb8c717c173bf48f98664833ee1d978dfa8fceafe65d2ae70768cfe5
 product: microsoft-365-copilot
 product_name: Microsoft 365 Copilot
 record:
@@ -61,6 +61,8 @@ type: change
 # List email attachments in Microsoft 365 Copilot [Android, Windows, iOS, Mac…
 
 **Microsoft 365 Copilot** · 2026-07-29 · [[Themes/mobile-desktop|Mobile and Desktop]] · Launch · [Official source](https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes#july-29-2026) · from [[Releases/Microsoft 365 Copilot/microsoft-365-copilot-2026-07-29-2026-07-29-599fab6b|Microsoft 365 Copilot updates — 2026-07-29]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,13 +89,13 @@ type: change
 ## Nearby in Mobile and Desktop
 
 - Earlier: 2026-07-29 · Devin · [[Changes/Devin/2026-07-29-session-organization-improvements|Session Organization Improvements]]
-- Later: 2026-07-29 · Windsurf · [[Changes/Windsurf/2026-07-29-devin-desktop|Devin Desktop]]
+- Later: 2026-07-29 · Wispr Flow · [[Changes/Wispr Flow/2026-07-29-snippets-now-support-rich-text-formatting-desktop|Snippets now support rich text formatting (Desktop)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

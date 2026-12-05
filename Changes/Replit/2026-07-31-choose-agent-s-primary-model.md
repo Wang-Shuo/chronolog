@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: launch
-machine_hash: ad03300e4179d1f9596386aff1e314db4f89a77c6618422a940e087cf0ce5ddd
+machine_hash: 48013d64719cc2ee7e494ec090844a2e51d78d18aefa33eba3658794e097892e
 product: replit
 product_name: Replit
 record:
@@ -79,6 +79,8 @@ type: change
 # Choose Agent's primary model
 
 **Replit** · 2026-07-31 · [[Themes/model-support|Model Support]] · Launch · [Official source](https://docs.replit.com/updates/2026/07/31/changelog) · from [[Releases/Replit/replit-2026-07-31-2026-07-31-9665255c|Replit updates — 2026-07-31]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -95,7 +97,6 @@ type: change
 - [[Changes/Replit/2026-07-31-teams-and-enterprise|Teams and Enterprise]] · Enterprise and Administration
 - [[Changes/Replit/2026-07-31-billing|Billing]] · Pricing Model
 - [[Changes/Replit/2026-07-31-connect-more-mcp-servers|Connect more MCP servers]] · Apps and Integrations
-- [[Changes/Replit/2026-07-31-agent|Agent]] · Agent Mode
 - [[Changes/Replit/2026-07-31-stay-signed-in-longer|Stay signed in longer]] · Enterprise and Administration
 - [[Changes/Replit/2026-07-31-a-rebuilt-usage-page|A rebuilt usage page]] · Projects and Workspaces
 <!-- chronolog:end -->
@@ -110,7 +111,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

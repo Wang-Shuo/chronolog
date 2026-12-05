@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 6eeb2d82f067bfe28c38efbeebb286179f98aa864202fd592e54025c1b3305c0
+machine_hash: 197edbaf06b271778240e0897384a028ce7fd097c4afa5a018f9a4759af502cc
 product: anythingllm
 product_name: AnythingLLM
 record:
@@ -58,6 +58,8 @@ type: change
 # Slash commands edit bug fix
 
 **AnythingLLM** · 2024-08-19 · [[Themes/editor-experience|Editor Experience]] · [Official source](https://github.com/Mintplex-Labs/anything-llm/releases/tag/v1.2.1) · from [[Releases/AnythingLLM/anythingllm-2024-08-19-v1-2-1-github-170948172-3034cc31|AnythingLLM v1.2.1]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -85,7 +87,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

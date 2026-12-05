@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: change
-machine_hash: a1b95d4fa1d2ff39e5f6a497d27c9647d78cfc977d2e531cf17f244b44ec8718
+machine_hash: ac414b5ade724b628a932cc8914fc15df480e5661cdabb8377c3e35bad260fe0
 product: google-antigravity
 product_name: Google Antigravity
 record:
@@ -60,6 +60,8 @@ type: change
 # Various layout and UX improvements in the agent manager
 
 **Google Antigravity** · 2026-03-25 · [[Themes/agent-mode|Agent Mode]] · [Official source](https://antigravity.google/releases?tab=ide&version=1.21.6) · from [[Releases/Google Antigravity/google-antigravity-2026-03-25-rel-ide-1-21-6-f3a90048|IDE v1.21.6 — Linux Sandboxing and MCP Improvements]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -71,7 +73,7 @@ type: change
 <!-- chronolog:begin region="context" -->
 ## Also in this release
 
-- [[Changes/Google Antigravity/2026-03-25-added-support-for-reading-rules-from-agents-md-in-addition-to-gemini-md|Added support for reading rules from AGENTS.md in addition to GEMINI.md]] · Model Support
+- [[Changes/Google Antigravity/2026-03-25-added-support-for-reading-rules-from-agents-md-in-addition-to-gemini-md|Added support for reading rules from AGENTS.md in addition to GEMINI.md]] · Projects and Workspaces
 - [[Changes/Google Antigravity/2026-03-25-improved-mcp-authentication|Improved MCP authentication]] · Account and Access
 - [[Changes/Google Antigravity/2026-03-25-improved-sidebar-design|Improved sidebar design]] · Interface Experience
 - [[Changes/Google Antigravity/2026-03-25-linux-sandboxing-and-mcp-improvements|Linux Sandboxing and MCP Improvements]] · Apps and Integrations
@@ -88,7 +90,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

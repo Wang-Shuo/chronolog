@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 25e76d8c4871cf7232ecfb99b5efdee9b1b62e7df47ecfc80bdad5fe5c7e1691
+machine_hash: 201b38d79d6992a034dccc15b869384243ede8cc8a80c86a54003817623fb206
 product: opencode
 product_name: OpenCode
 record:
@@ -43,8 +43,8 @@ record:
     only…
   type: change
 related_changes:
-- '[[Changes/Cline/2026-04-24-log-discovered-heap-snapshots-on-abnormal-exits-for-easier-oom-debugging|log
-  discovered heap snapshots on abnormal exits for easier OOM debugging]]'
+- '[[Changes/Codex CLI/2026-04-24-windows-bazel-ci-now-uses-a-stable-path-and-shared-query-startup-path-for-better|Windows
+  Bazel CI now uses a stable PATH and shared query startup path for better…]]'
 - '[[Changes/Codex CLI/2026-04-24-2-developer-workflow-changes-in-rust-v0-125-0|2
   Developer Workflow changes in rust-v0.125.0]]'
 - '[[Changes/GitHub Copilot CLI/2026-04-24-2-developer-workflow-changes-in-v1-0-36|2
@@ -61,6 +61,8 @@ type: change
 # Terminal Render all non-synthetic text in a user message instead of showing only…
 
 **OpenCode** · 2026-04-24 · [[Themes/developer-workflow|Developer Workflow]] · [Official source](https://opencode.ai/changelog/v1.14.24) · from [[Releases/OpenCode/opencode-2026-04-24-v1-14-24-56e05bec|v1.14.24 + 1]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,7 +89,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
+- Earliest classified record in the tracked set (unreviewed): 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

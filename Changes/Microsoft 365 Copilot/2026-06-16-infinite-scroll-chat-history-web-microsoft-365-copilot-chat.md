@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 019700c8260d7afa53655c35b240c69d15c354d3a73810bb47f532056dec4c33
+machine_hash: 9fb20b047057fe4278fdc0ae187fb7885d8854b1dc1b7ec122f3559df380e35a
 product: microsoft-365-copilot
 product_name: Microsoft 365 Copilot
 record:
@@ -60,6 +60,8 @@ type: change
 # Infinite scroll chat history [Web] (Microsoft 365 Copilot Chat)
 
 **Microsoft 365 Copilot** · 2026-06-16 · [[Themes/search-browsing|Search and Browsing]] · Launch · [Official source](https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes#june-16-2026) · from [[Releases/Microsoft 365 Copilot/microsoft-365-copilot-2026-06-16-2026-06-16-4dd14eb5|Microsoft 365 Copilot updates — 2026-06-16]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -89,7 +91,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-05-28 · Descript · [[Changes/Descript/2020-05-28-added-ability-to-batch-delete-ignore-search-results|Added ability to batch delete/ignore search results]]
+- Earliest classified record in the tracked set (unreviewed): 2020-05-28 · Descript · [[Changes/Descript/2020-05-28-added-ability-to-batch-delete-ignore-search-results|Added ability to batch delete/ignore search results]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -19,7 +19,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 90da43cf3553fd1a7581fbd0e4864d621d0e2c55942863e580d5cb430cca2060
+machine_hash: bba0417690aeb69c4317659fb7fb6fbefb9f229f9a41c71c048041d344ba80a7
 product: google-antigravity
 product_name: Google Antigravity
 record:
@@ -64,6 +64,8 @@ type: change
 # Onboarding now shows what Antigravity can do between signing in and accepting…
 
 **Google Antigravity** · 2026-10-12 · [[Themes/account-access|Account and Access]] · [Official source](https://antigravity.google/releases?tab=hub&version=2.23.0) · from [[Releases/Google Antigravity/google-antigravity-2026-10-12-rel-hub-2-23-0-8df7d9dc|HUB v2.23.0 — Permissions picker, full-screen media viewer, and .zip attachments]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -97,7 +99,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

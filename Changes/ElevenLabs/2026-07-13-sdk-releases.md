@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 18041fc8642a1726099953c8e8f88c7d3df76265e815f7ed3c18fbfd441c8466
+machine_hash: 3edc727ed675f9868b4f3c4f3aa1fda00b5b955c222032471734054744ddd588
 product: elevenlabs
 product_name: ElevenLabs
 record:
@@ -49,6 +49,7 @@ related_changes:
   the WebBridge install page link opened from the /plugins panel]]'
 source_release: '[[Releases/ElevenLabs/elevenlabs-2026-07-13-2026-07-13-a5dee32c|elevenlabs-2026-07-13-2026-07-13-a5dee32c]]'
 source_type: elevenlabs_changelog
+superseded: true
 theme: apps-integrations
 title: SDK Releases
 type: change

@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 72b3bbe6e8f46cab787763de89929c6454d4fdf6774df5f7db92f2d67bf937b3
+machine_hash: 7ffc3cad76ff58f7341c12a9421cc4fe638c9e57b934e20f0553cbdd75098304
 product: claude-code
 product_name: Claude Code
 record:
@@ -44,11 +44,12 @@ record:
     after…
   type: change
 related_changes:
-- '[[Changes/Replit/2026-08-07-build-with-sso|Build with SSO]]'
 - '[[Changes/Cline/2026-08-09-2-account-and-access-changes-in-v4-1-7|2 Account and
   Access changes in v4.1.7]]'
 - '[[Changes/GitHub Copilot CLI/2026-08-10-login-links-are-clickable-during-web-and-device-code-sign-in|Login
   links are clickable during web and device-code sign-in]]'
+- '[[Changes/Lovable/2026-08-10-agent-integrations-for-workspace-published-apps|Agent
+  integrations for workspace-published apps]]'
 source_release: '[[Releases/Claude Code/claude-code-2026-08-12-v2-1-229-github-369475532-b063933d|claude-code-2026-08-12-v2-1-229-github-369475532-b063933d]]'
 source_type: github_releases
 theme: account-access
@@ -60,6 +61,8 @@ type: change
 # Updated `/login` to repeat the `CLAUDE_CODE_OAUTH_TOKEN` override warning after…
 
 **Claude Code** · 2026-08-12 · [[Themes/account-access|Account and Access]] · [Official source](https://github.com/anthropics/claude-code/releases/tag/v2.1.229) · from [[Releases/Claude Code/claude-code-2026-08-12-v2-1-229-github-369475532-b063933d|v2.1.229]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -84,14 +87,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Account and Access
 
-- Earlier: 2026-08-10 · GitHub Copilot CLI · [[Changes/GitHub Copilot CLI/2026-08-10-login-links-are-clickable-during-web-and-device-code-sign-in|Login links are clickable during web and device-code sign-in]]
+- Earlier: 2026-08-10 · Lovable · [[Changes/Lovable/2026-08-10-agent-integrations-for-workspace-published-apps|Agent integrations for workspace-published apps]]
 - Later: 2026-08-13 · Claude Code · [[Changes/Claude Code/2026-08-13-remote-control-resuming-a-conversation-whose-session-was-deleted-from-claude-ai|Remote Control: resuming a conversation whose session was deleted from claude.ai…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

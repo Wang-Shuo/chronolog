@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 0774613b25204734c2d88046c8c79cda1e0d78fce897deb027dc2109e0bf1a23
+machine_hash: 0f31f72dbd33ab578958096ad9fbb4f57e4d7d74221663c8e80c5b290aa27fc9
 product: dify
 product_name: Dify
 record:
@@ -47,9 +47,11 @@ record:
   title: 3 Agent Mode changes in 1.3.0
   type: change
 related_changes:
-- '[[Changes/ElevenLabs/2025-04-21-agents-platform|Agents Platform]]'
+- '[[Changes/AnythingLLM/2025-04-18-3-agent-mode-changes-in-v1-8-0|3 Agent Mode changes
+  in v1.8.0]]'
+- '[[Changes/Replit/2025-04-18-streamlined-agent-progress-ux|Streamlined Agent progress
+  UX]]'
 - '[[Changes/ElevenLabs/2025-04-21-agents-platform-acb364|Agents Platform]]'
-- '[[Changes/Descript/2025-04-22-agent-underlord|Agent Underlord]]'
 source_release: '[[Releases/Dify/dify-2025-04-23-1-3-0-github-214141766-8d4f18a3|dify-2025-04-23-1-3-0-github-214141766-8d4f18a3]]'
 source_type: github_releases
 theme: agent-mode
@@ -61,6 +63,8 @@ type: change
 # 3 Agent Mode changes in 1.3.0
 
 **Dify** · 2025-04-23 · [[Themes/agent-mode|Agent Mode]] · Digest · [Official source](https://github.com/langgenius/dify/releases/tag/1.3.0) · from [[Releases/Dify/dify-2025-04-23-1-3-0-github-214141766-8d4f18a3|v1.3.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -94,14 +98,14 @@ Source: https://github.com/langgenius/dify/releases/tag/1.3.0
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Agent Mode
 
-- Earlier: 2025-04-22 · Descript · [[Changes/Descript/2025-04-22-agent-underlord|Agent Underlord]]
+- Earlier: 2025-04-21 · ElevenLabs · [[Changes/ElevenLabs/2025-04-21-agents-platform-acb364|Agents Platform]]
 - Later: 2025-04-23 · OpenHands · [[Changes/OpenHands/2025-04-23-improved-logic-to-prevent-agent-from-getting-stuck-by-rbren-in-https-github-com|Improved logic to prevent agent from getting stuck]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

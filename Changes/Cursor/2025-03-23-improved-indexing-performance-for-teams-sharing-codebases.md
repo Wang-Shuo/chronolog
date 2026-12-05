@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 627736212a812a33a22a0b46ac9a3b49ea22cc49a61db1b5416621b3f7667330
+machine_hash: 0a33aeba7c017208ee196ca4aff5ff4c358f75ab9c34882490bd643c33c44076
 product: cursor
 product_name: Cursor
 record:
@@ -68,6 +68,8 @@ type: change
 # Improved indexing performance for teams sharing codebases
 
 **Cursor** · 2025-03-23 · [[Themes/collaboration|Collaboration]] · [Official source](https://cursor.com/changelog/0-48-x) · from [[Releases/Cursor/cursor-2025-03-23-0-48-x-https-cursor-com-changelog-0-48-x-7b3e771b|Chat tabs, Custom modes & Faster indexing]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -106,7 +108,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
+- Earliest classified record in the tracked set (unreviewed): 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

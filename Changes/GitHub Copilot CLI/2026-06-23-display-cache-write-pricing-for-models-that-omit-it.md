@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: pricing
-machine_hash: f5dc6e4c167771f49ba18358a9f5aeb3466c4266d24dc6bb314df0e086b6d206
+machine_hash: 1dee4fd208ccc4257678d841929bfef5242453b9b6f21c4b8c5e54d1de20708d
 product: github-copilot-cli
 product_name: GitHub Copilot CLI
 record:
@@ -70,6 +70,8 @@ type: change
 # Display cache-write pricing for models that omit it
 
 **GitHub Copilot CLI** · 2026-06-23 · [[Themes/pricing-model|Pricing Model]] · Pricing · [Official source](https://github.com/github/copilot-cli/releases/tag/v1.0.64) · from [[Releases/GitHub Copilot CLI/github-copilot-cli-2026-06-23-v1-0-64-github-343650012-6d4aa4bd|1.0.64]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -110,7 +112,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

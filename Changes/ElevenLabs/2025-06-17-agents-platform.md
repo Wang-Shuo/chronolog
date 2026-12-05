@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 8bc7464f155b59adac3be5a4f7417779b312c9aeeb9ca36fec8f2f7043da20d2
+machine_hash: da8c926dea3700af1f97749f1f8a413380b283cd6297fbee7f83a1feda5d147a
 product: elevenlabs
 product_name: ElevenLabs
 record:
@@ -56,10 +56,10 @@ record:
   title: Agents Platform
   type: change
 related_changes:
-- '[[Changes/Manus/2025-06-11-start-free-by-asking-any-question-and-get-instant-answers-need-more-power-one-cl|Introducing
-  Manus FREE Chat Mode!]]'
 - '[[Changes/Cursor/2025-06-12-you-can-now-launch-background-agents-directly-from-slack-by-mentioning-cursor-ag|Launch
   Background Agents directly from Slack by mentioning @Cursor]]'
+- '[[Changes/Cursor/2025-06-12-use-cursor-where-your-team-works-3e7ca8|Use Cursor
+  where your team works]]'
 - '[[Changes/Cursor/2025-06-12-improved-background-agent-reliability|Improved Background
   Agent reliability]]'
 source_release: '[[Releases/ElevenLabs/elevenlabs-2025-06-17-2025-06-17-95385721|elevenlabs-2025-06-17-2025-06-17-95385721]]'
@@ -73,6 +73,8 @@ type: change
 # Agents Platform
 
 **ElevenLabs** · 2025-06-17 · [[Themes/agent-mode|Agent Mode]] · Launch · [Official source](https://elevenlabs.io/docs/changelog/2025/6/17) · from [[Releases/ElevenLabs/elevenlabs-2025-06-17-2025-06-17-95385721|ElevenLabs updates — 2025-06-17]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -105,7 +107,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

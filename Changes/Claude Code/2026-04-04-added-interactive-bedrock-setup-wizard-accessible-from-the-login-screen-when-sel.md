@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 7bdb3dceb34fb7aeec63c9419ca82727b4447e50204b45a2eef41e59469c84a0
+machine_hash: 515d25227258f4ee11f33a555761dead112e4a63e31acf5d80c52cf37cea325a
 product: claude-code
 product_name: Claude Code
 record:
@@ -54,6 +54,12 @@ record:
     - model
     score: 50
     theme: model-support
+  theme_review:
+    rationale: The setup wizard configures provider authentication and credentials.
+    reviewed_on: '2026-11-10'
+    reviewer: Codex · archived-evidence semantic review
+    source_sha256: f176002b873830f8f9948c754599574bfa68ea100b852433716ff8f3036a2df0
+    theme: account-access
   title: Added interactive Bedrock setup wizard accessible from the login screen…
   type: change
 related_changes:
@@ -73,6 +79,8 @@ type: change
 # Added interactive Bedrock setup wizard accessible from the login screen…
 
 **Claude Code** · 2026-04-04 · [[Themes/account-access|Account and Access]] · [Official source](https://github.com/anthropics/claude-code/releases/tag/v2.1.92) · from [[Releases/Claude Code/claude-code-2026-04-04-v2-1-92-github-305189904-2eb020f5|v2.1.92]]
+
+Theme classification reviewed: 2026-11-10 · Codex · archived-evidence semantic review. This is not a capability launch-date review.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -105,7 +113,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

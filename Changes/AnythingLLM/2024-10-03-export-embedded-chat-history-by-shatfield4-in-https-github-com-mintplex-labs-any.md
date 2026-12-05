@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: b11ce086dcbc842008048c55ebd9110e44454d2707cc3c7b1c755e6ecc8145fa
+machine_hash: eb5ea0ec766716d7655c0db7fce2b98d6acc18b0b07af18c5e9ec95bc0ec9b6a
 product: anythingllm
 product_name: AnythingLLM
 record:
@@ -60,6 +60,8 @@ type: change
 # Export embedded chat history
 
 **AnythingLLM** · 2024-10-03 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://github.com/Mintplex-Labs/anything-llm/releases/tag/v1.2.3) · from [[Releases/AnythingLLM/anythingllm-2024-10-03-v1-2-3-github-178300480-ed674445|AnythingLLM v1.2.3]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -92,7 +94,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

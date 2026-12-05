@@ -1,23 +1,13 @@
 ---
 card_id: elevenlabs-2025-06-01-1cebd8
 date: '2025-06-01'
-description: 'ElevenLabs · 2025-06-01 · Voice and Audio: [Create transcript](https://elevenlabs.io/docs/api-reference/speech-to-text/convert)
+description: 'ElevenLabs · 2025-06-01 · Other changes: [Create transcript](https://elevenlabs.io/docs/api-reference/speech-to-text/convert)
   - Added `webhook` parameter for…'
-diffusion:
-  first_in_tracked: '[[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support
-    for Inline Notes]]'
-  inference: No adoption, equivalence, or causation claim.
-  lag_days: 2519
-  relation: same-theme-chronology
-  role: later-observed
-  scope: tracked-products-only
-  theme: voice
-  tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 241323e80bfb931e29f653607722d855f4ff739d390c1f659bedec8b4a97e01a
+machine_hash: 0188c962709a38aa37a821a86da8d9c9cb1247b2cb4ef14454d13732234d3c1d
 product: elevenlabs
 product_name: ElevenLabs
 record:
@@ -38,19 +28,14 @@ record:
   slug: speech-to-text
   source_release: elevenlabs-2025-06-01-2025-06-01-b48800e7
   source_type: elevenlabs_changelog
-  theme: voice
+  theme: uncategorized
+  theme_resolution: semantic-boundary-review-v1
+  theme_review_reason: semantic boundary requires source-context review
   title: Speech to Text
   type: change
-related_changes:
-- '[[Changes/Open WebUI/2025-05-26-2-voice-and-audio-changes-in-v0-6-11|2 Voice and
-  Audio changes in v0.6.11]]'
-- '[[Changes/Dify/2025-05-27-2-voice-and-audio-changes-in-1-4-1|2 Voice and Audio
-  changes in 1.4.1]]'
-- "[[Changes/Open WebUI/2025-05-28-reliable-read-aloud-text-to-speech-read-aloud-now-works-seamlessly-across-messag|\U0001F50A
-  Reliable Read Aloud (Text-to-Speech)]]"
 source_release: '[[Releases/ElevenLabs/elevenlabs-2025-06-01-2025-06-01-b48800e7|elevenlabs-2025-06-01-2025-06-01-b48800e7]]'
 source_type: elevenlabs_changelog
-theme: voice
+theme: uncategorized
 title: Speech to Text
 type: change
 ---
@@ -58,7 +43,7 @@ type: change
 <!-- chronolog:begin region="header" -->
 # Speech to Text
 
-**ElevenLabs** · 2025-06-01 · [[Themes/voice|Voice and Audio]] · Launch · [Official source](https://elevenlabs.io/docs/changelog/2025/6/1) · from [[Releases/ElevenLabs/elevenlabs-2025-06-01-2025-06-01-b48800e7|ElevenLabs updates — 2025-06-01]]
+**ElevenLabs** · 2025-06-01 · Other changes · Launch · [Official source](https://elevenlabs.io/docs/changelog/2025/6/1) · from [[Releases/ElevenLabs/elevenlabs-2025-06-01-2025-06-01-b48800e7|ElevenLabs updates — 2025-06-01]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -75,16 +60,11 @@ type: change
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Voice and Audio
 
-- Earlier: 2025-05-28 · Open WebUI · [[Changes/Open WebUI/2025-05-28-reliable-read-aloud-text-to-speech-read-aloud-now-works-seamlessly-across-messag|🔊 Reliable Read Aloud (Text-to-Speech)]]
-- Later: 2025-06-05 · Descript · [[Changes/Descript/2025-06-05-regenerate-video-beta|Regenerate video (beta)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
-## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

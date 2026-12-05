@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 97e1a51931ace09dc65ea76354d803f8bad366157278f2988e948ce3b911b6ca
+machine_hash: f3c363f7ad0b657e376f47b66980b7aaf0de7e371be0293830d5d77a35934815
 product: github-copilot-cli
 product_name: GitHub Copilot CLI
 record:
@@ -45,12 +45,11 @@ record:
   title: 2 Apps and Integrations changes in v1.0.76
   type: change
 related_changes:
-- '[[Changes/Kimi Code/2026-07-29-2-apps-and-integrations-changes-in-kimi-code-0-30-0|2
-  Apps and Integrations changes in Kimi Code 0.30.0]]'
 - '[[Changes/Lovable/2026-07-29-app-chat-connectors-amazon-redshift-and-microsoft-fabric|App
   + chat connectors: Amazon Redshift and Microsoft Fabric]]'
 - '[[Changes/Microsoft 365 Copilot/2026-07-29-admins-can-now-edit-user-mappings-and-query-filters-for-servicenow-connector-web|Admins
   can now edit user mappings and query filters for ServiceNow Connector…]]'
+- '[[Changes/Windsurf/2026-07-29-devin-desktop|Devin Desktop]]'
 source_release: '[[Releases/GitHub Copilot CLI/github-copilot-cli-2026-07-30-v1-0-76-github-362129864-0932fe29|github-copilot-cli-2026-07-30-v1-0-76-github-362129864-0932fe29]]'
 source_type: github_releases
 theme: apps-integrations
@@ -62,6 +61,8 @@ type: change
 # 2 Apps and Integrations changes in v1.0.76
 
 **GitHub Copilot CLI** · 2026-07-30 · [[Themes/apps-integrations|Apps and Integrations]] · Digest · [Official source](https://github.com/github/copilot-cli/releases/tag/v1.0.76) · from [[Releases/GitHub Copilot CLI/github-copilot-cli-2026-07-30-v1-0-76-github-362129864-0932fe29|1.0.76]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -93,14 +94,14 @@ Source: https://github.com/github/copilot-cli/releases/tag/v1.0.76
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Apps and Integrations
 
-- Earlier: 2026-07-29 · Microsoft 365 Copilot · [[Changes/Microsoft 365 Copilot/2026-07-29-admins-can-now-edit-user-mappings-and-query-filters-for-servicenow-connector-web|Admins can now edit user mappings and query filters for ServiceNow Connector…]]
+- Earlier: 2026-07-29 · Windsurf · [[Changes/Windsurf/2026-07-29-devin-desktop|Devin Desktop]]
 - Later: 2026-07-30 · Kimi Code · [[Changes/Kimi Code/2026-07-30-plugins-can-contribute-system-prompt-instructions-through-systemprompt-or-system|Plugins can contribute system prompt instructions through systemPrompt…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

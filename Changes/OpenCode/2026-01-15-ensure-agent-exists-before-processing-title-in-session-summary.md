@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: launch
-machine_hash: 378957c16c42ef3a9abeb23a326f5eb11d9fe74e5ae9681af37f74992f08169b
+machine_hash: cca270df0bd2acd58e745dcd80008f05b6253393195e389b4e9604f3847ef47d
 product: opencode
 product_name: OpenCode
 record:
@@ -43,8 +43,8 @@ record:
   title: Ensure agent exists before processing title in session summary
   type: change
 related_changes:
-- '[[Changes/OpenCode/2026-01-14-3-agent-mode-changes-in-v1-1-19|3 Agent Mode changes
-  in v1.1.19]]'
+- '[[Changes/OpenCode/2026-01-14-do-not-allow-agent-to-ask-custom-less-questions|Do
+  not allow agent to ask custom-less questions]]'
 - '[[Changes/v0/2026-01-14-improved-agent-error-handling|Improved agent error handling]]'
 - '[[Changes/Codex CLI/2026-01-15-9275-feat-add-agent-roles-to-collab-tools-jif-oai|♯9275
   feat: add agent roles to collab tools @jif-oai]]'
@@ -59,6 +59,8 @@ type: change
 # Ensure agent exists before processing title in session summary
 
 **OpenCode** · 2026-01-15 · [[Themes/agent-mode|Agent Mode]] · Launch · [Official source](https://opencode.ai/changelog/v1.1.23) · from [[Releases/OpenCode/opencode-2026-01-15-v1-1-23-b45da901|v1.1.23]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -90,7 +92,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

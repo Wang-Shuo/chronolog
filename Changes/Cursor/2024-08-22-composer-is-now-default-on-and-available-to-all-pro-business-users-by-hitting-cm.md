@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: c8217b19b4a55ead15fd0e1a7aa1fb7aa0588a58db1ecda5499d064d593b5869
+machine_hash: 7e022fc3d17eaa9b43f0cefdf629cc8a12929bbf6b86eee3efb522e259b1703a
 product: cursor
 product_name: Cursor
 record:
@@ -65,6 +65,8 @@ type: change
 # Composer is now default-on and available to all Pro/Business users by hitting cmd+I
 
 **Cursor** · 2024-08-22 · [[Themes/collaboration|Collaboration]] · [Official source](https://cursor.com/changelog/0-40-x) · from [[Releases/Cursor/cursor-2024-08-22-0-40-x-https-cursor-com-changelog-0-40-x-317cba42|New Chat UX, Default-On Composer, New Cursor Tab Model]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -90,7 +92,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
+- Earliest classified record in the tracked set (unreviewed): 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 7bf508d73faccda5874f253c4301ce5358727cf1aa7d43da578ab53d9975856d
+machine_hash: 172742082b60ad2a69e5f7a4e54e35768c1c6fd08186dbcdda2677a08abafcab
 product: aider
 product_name: Aider
 record:
@@ -42,8 +42,8 @@ record:
   title: 2 Mobile and Desktop changes in v0.8.1
   type: change
 related_changes:
-- '[[Changes/ChatGPT/2023-05-24-you-can-now-disable-your-chat-history-on-ios-conversations-started-on-your-devic|Disable
-  chat history on iOS]]'
+- '[[Changes/ChatGPT/2023-05-24-good-news-we-re-expanding-availability-of-the-chatgpt-app-for-ios-to-more-countr-1a3e7f|ChatGPT
+  app for iOS in more countries]]'
 - '[[Changes/ChatGPT/2023-06-22-we-ve-made-two-updates-to-the-mobile-chatgpt-app|ChatGPT
   makes two updates to the mobile ChatGPT app]]'
 - '[[Changes/Aider/2023-07-06-2-mobile-and-desktop-changes-in-v0-8-0|2 Mobile and
@@ -59,6 +59,8 @@ type: change
 # 2 Mobile and Desktop changes in v0.8.1
 
 **Aider** · 2023-07-08 · [[Themes/mobile-desktop|Mobile and Desktop]] · Digest · [Official source](https://github.com/Aider-AI/aider/releases/tag/v0.8.1) · from [[Releases/Aider/aider-2023-07-08-v0-8-1-github-111483725-fed36512|v0.8.1]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -90,7 +92,7 @@ Source: https://github.com/Aider-AI/aider/releases/tag/v0.8.1
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

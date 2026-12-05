@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: d427b96614db930d693de15754565de67bf18c1ce74049794c0bdc339f154486
+machine_hash: bfc4712d4a2fb683552eae6d3256bf79bfa1ae8fa5ab835820375352669895d2
 product: raycast
 product_name: Raycast
 record:
@@ -60,6 +60,8 @@ type: change
 # 2 Interface Experience changes in Raycast macos-v1 1.31.0
 
 **Raycast** · 2022-03-24 · [[Themes/interface-experience|Interface Experience]] · Digest · [Official source](https://www.raycast.com/changelog/macos-v1/1-31-0) · from [[Releases/Raycast/raycast-2022-03-24-macos-v1-1-31-0-de2d41b4|Raycast macos-v1 1.31.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -78,7 +80,7 @@ Source: https://www.raycast.com/changelog/macos-v1/1-31-0
 - [[Changes/Raycast/2022-03-24-confetti-celebrate-all-your-computer-accomplishments-with-our-brand-new-confetti|Confetti: Celebrate all your computer accomplishments with our brand new confetti…]] · Developer Workflow
 - [[Changes/Raycast/2022-03-24-memory-set-a-lower-cache-size-for-images-this-may-reduce-the-app-s-memory-footpr|Memory: Set a lower cache size for images]] · Reliability and Performance
 - [[Changes/Raycast/2022-03-24-rich-extension-metadata|Rich Extension Metadata]] · Apps and Integrations
-- [[Changes/Raycast/2022-03-24-root-search-running-app-activity-indicator-now-respects-dock-s-show-indicator-fo|Root Search: Running app activity indicator now respects Dock’s…]] · Apps and Integrations
+- [[Changes/Raycast/2022-03-24-root-search-running-app-activity-indicator-now-respects-dock-s-show-indicator-fo|Root Search: Running app activity indicator now respects Dock’s…]] · Interface Experience
 - [[Changes/Raycast/2022-03-24-3-other-changes-in-raycast-macos-v1-1-31-0|3 other changes in Raycast macos-v1 1.31.0]] · Other changes
 <!-- chronolog:end -->
 
@@ -86,13 +88,13 @@ Source: https://www.raycast.com/changelog/macos-v1/1-31-0
 ## Nearby in Interface Experience
 
 - Earlier: 2022-03-03 · Notion · [[Changes/Notion/2022-03-03-better-databases-with-quick-filters-the-redesigned-teams-sidebar-and-synced-data|Better Databases with quick filters, the redesigned Teams sidebar, and Synced…]]
-- Later: 2022-04-06 · Raycast · [[Changes/Raycast/2022-04-06-upcoming-calendar-events-in-the-menu-bar|Upcoming calendar events in the menu bar]]
+- Later: 2022-04-06 · Raycast · [[Changes/Raycast/2022-04-06-root-search-improved-the-performance-of-indexing-apps-and-preferences|Root Search : Improved the performance of indexing apps and preferences]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 6e5225839aa4d5165e645e3803a365467b0fd08ba1175ab58f413c244be1924c
+machine_hash: 93e0f24e7681add5c21039d5192f04265f2f65436d3fadd4c6e66baa754e92ae
 product: cursor
 product_name: Cursor
 record:
@@ -57,6 +57,8 @@ type: change
 # Switch to the VS Code sidebar orientation
 
 **Cursor** · 2023-08-30 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://cursor.com/changelog/0-9-0) · from [[Releases/Cursor/cursor-2023-08-30-0-9-0-https-cursor-com-changelog-0-9-0-1c913df4|Auditable codebase context, VS Code left bar]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -82,7 +84,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

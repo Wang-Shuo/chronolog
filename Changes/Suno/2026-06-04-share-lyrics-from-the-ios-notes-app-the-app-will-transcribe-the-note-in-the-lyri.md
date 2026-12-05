@@ -4,10 +4,10 @@ date: '2026-06-04'
 description: 'Suno · 2026-06-04 · Music Generation: Share lyrics from the iOS Notes
   app . The app will transcribe the note in the lyrics form automatically.'
 diffusion:
-  first_in_tracked: '[[Changes/Descript/2019-12-18-makes-it-easier-to-work-with-music-at-the-top-of-a-composition|Drag
-    pinned tracks into negative time -]]'
+  first_in_tracked: '[[Changes/Descript/2022-06-02-replace-script-track|Replace script
+    track]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 2360
+  lag_days: 1463
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: b0ceefe535fad06895fa1ab7c0539e50c826e5345ac9176d4a6e0301cf196fc9
+machine_hash: d6c945330458cf1192e8fbea5769ce4d919b945c117ef918cf054a6f31002b26
 product: suno
 product_name: Suno
 record:
@@ -61,6 +61,8 @@ type: change
 # Share lyrics from the iOS Notes app
 
 **Suno** · 2026-06-04 · [[Themes/music-generation|Music Generation]] · [Official source](https://suno.com/release-notes/share-from-ios-notes-and-voice-memos) · from [[Releases/Suno/suno-2026-06-04-e-share-from-ios-notes-and-voice-memos-341538e7|Share from iOS Notes and Voice Memos]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,7 +88,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-12-18 · Descript · [[Changes/Descript/2019-12-18-makes-it-easier-to-work-with-music-at-the-top-of-a-composition|Drag pinned tracks into negative time -]]
+- Earliest classified record in the tracked set (unreviewed): 2022-06-02 · Descript · [[Changes/Descript/2022-06-02-replace-script-track|Replace script track]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

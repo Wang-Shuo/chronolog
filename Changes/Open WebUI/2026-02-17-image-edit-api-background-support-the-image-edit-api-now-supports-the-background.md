@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: ce5b82b3290143cb1a4a418773ae81f65a310b73205b072ede75677d973958dc
+machine_hash: 9028ce3eece977d61dabb5ad814fb17bac97a214c936efef01b9cb7b2e17666d
 product: open-webui
 product_name: Open WebUI
 record:
@@ -76,6 +76,8 @@ type: change
 # 🎨 **Image edit API background support.** The image edit API now supports…
 
 **Open WebUI** · 2026-02-17 · [[Themes/editor-experience|Editor Experience]] · [Official source](https://github.com/open-webui/open-webui/releases/tag/v0.8.3) · from [[Releases/Open WebUI/open-webui-2026-02-17-v0-8-3-github-287117379-ddae610a|v0.8.3]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -105,7 +107,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

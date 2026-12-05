@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: d21d00bbbb2dd30eec917e8772d2f14f523e29c931a5fe6d2145f85bc7a39437
+machine_hash: 6f7b7a0aa8815cbcbd72a2fa78476080687ffc4be1e97f2841c2de0425daf545
 product: granola
 product_name: Granola
 record:
@@ -39,6 +39,12 @@ record:
   source_release: granola-2025-07-07-https-www-granola-ai-updates-granola-is-soc2-type-2-compliant-c5a33fc6
   source_type: granola_changelog
   theme: safety-privacy
+  theme_review:
+    rationale: The archived excerpt supports this product/theme scope.
+    reviewed_on: '2026-11-10'
+    reviewer: Codex · archived-evidence semantic review
+    source_sha256: 3371aec057f72817a16f78ba7f774a3d685df0930d0b9a19a9b16e45830e2049
+    theme: safety-privacy
   title: Granola is SOC2 compliant
   type: change
 related_changes:
@@ -58,6 +64,8 @@ type: change
 # Granola is SOC2 compliant
 
 **Granola** · 2025-07-07 · [[Themes/safety-privacy|Safety and Privacy]] · [Official source](https://www.granola.ai/updates/granola-is-soc2-type-2-compliant) · from [[Releases/Granola/granola-2025-07-07-https-www-granola-ai-updates-granola-is-soc2-type-2-compliant-c5a33fc6|Granola is SOC2 compliant]]
+
+Theme classification reviewed: 2026-11-10 · Codex · archived-evidence semantic review. This is not a capability launch-date review.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -80,7 +88,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

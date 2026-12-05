@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: d4d65e53aaf4cea8c3b8f5b1ef473ca797916b686143eda11366e0867d15be49
+machine_hash: 878053affd661ee60694a2d502cc4a30f4b5d3e2e6da674d81df2d5a54610e78
 product: github-copilot-cli
 product_name: GitHub Copilot CLI
 record:
@@ -58,6 +58,8 @@ type: change
 # Grep and glob search results return promptly when a timeout is reached
 
 **GitHub Copilot CLI** · 2026-03-31 · [[Themes/search-browsing|Search and Browsing]] · [Official source](https://github.com/github/copilot-cli/releases/tag/v1.0.14) · from [[Releases/GitHub Copilot CLI/github-copilot-cli-2026-03-31-v1-0-14-github-303495089-79909e3a|1.0.14]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -89,7 +91,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-05-28 · Descript · [[Changes/Descript/2020-05-28-added-ability-to-batch-delete-ignore-search-results|Added ability to batch delete/ignore search results]]
+- Earliest classified record in the tracked set (unreviewed): 2020-05-28 · Descript · [[Changes/Descript/2020-05-28-added-ability-to-batch-delete-ignore-search-results|Added ability to batch delete/ignore search results]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

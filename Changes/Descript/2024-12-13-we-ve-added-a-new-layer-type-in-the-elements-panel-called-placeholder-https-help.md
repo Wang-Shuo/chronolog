@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 5c6e6f35e09adf5602155fc91fa84f79cff7da66b232d53f02e41f4649e4c533
+machine_hash: 1fbe3444d2dab2908303d5cd87dbd5d51cdeaf6fd2d74e8f3fe42610cb7acdb7
 product: descript
 product_name: Descript
 record:
@@ -71,6 +71,8 @@ type: change
 # Descript adds a new layer type in the Elements panel called…
 
 **Descript** · 2024-12-13 · [[Themes/file-data|Files and Data]] · [Official source](https://feedback.descript.com/changelog/placeholder-layers-now-in-the-elements-panel) · from [[Releases/Descript/descript-2024-12-13-675c8a4951f7332560d208f4-f792ee86|Placeholder layers now in the Elements panel]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -97,7 +99,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-in-document-export-there-s-a-field-where-the-user-can-add-the-number-of-seconds|Timecode offset]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-in-document-export-there-s-a-field-where-the-user-can-add-the-number-of-seconds|Timecode offset]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

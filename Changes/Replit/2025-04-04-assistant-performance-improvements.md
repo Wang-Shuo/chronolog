@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: launch
-machine_hash: bf189245d4ba13b12ac858b64bdcb46e3ccfdf579d215b8d36c6218d4a5b29be
+machine_hash: b32a894f81e9b08ef81358d1c49c0a3065c899f296ccd8264fc16dfeea43b9ad
 product: replit
 product_name: Replit
 record:
@@ -64,6 +64,8 @@ type: change
 # Assistant performance improvements
 
 **Replit** · 2025-04-04 · [[Themes/reliability-performance|Reliability and Performance]] · Launch · [Official source](https://docs.replit.com/updates/2025/04/04/changelog) · from [[Releases/Replit/replit-2025-04-04-2025-04-04-fa12a476|Replit updates — 2025-04-04]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -90,7 +92,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

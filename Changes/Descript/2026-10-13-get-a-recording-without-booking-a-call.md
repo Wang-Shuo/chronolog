@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 5b29d32239d4273318c32abe927bd1253cc8b3b0e154fa4a0c2677e23fff3849
+machine_hash: cf62c641a913a9846c28f4699a37a1b542880d348c43747102a517bb717f928b
 product: descript
 product_name: Descript
 record:
@@ -49,12 +49,11 @@ record:
   title: Get a recording without booking a call
   type: change
 related_changes:
-- '[[Changes/OpenClaw/2026-10-10-5-enterprise-and-administration-changes-in-v2026-10-1|5
-  Enterprise and Administration changes in v2026.10.1]]'
 - '[[Changes/GitHub Copilot CLI/2026-10-12-keep-allow-all-available-during-startup-while-enterprise-policy-is-still-resolvi|Keep
   /allow-all available during startup while enterprise policy is still resolving]]'
 - '[[Changes/Google Antigravity/2026-10-12-when-antigravity-gets-a-specific-reason-for-an-error-such-as-a-model-your-admini|When
   Antigravity gets a specific reason for an error, such as a model…]]'
+- '[[Changes/Windsurf/2026-10-12-devin-desktop|Devin Desktop]]'
 source_release: '[[Releases/Descript/descript-2026-10-13-6acd9a3948cc9979847dd5eb-0215acfe|descript-2026-10-13-6acd9a3948cc9979847dd5eb-0215acfe]]'
 source_type: canny_changelog
 theme: enterprise-admin
@@ -66,6 +65,8 @@ type: change
 # Get a recording without booking a call
 
 **Descript** · 2026-10-13 · [[Themes/enterprise-admin|Enterprise and Administration]] · Launch · [Official source](https://feedback.descript.com/changelog/release-roundupoctober-12-2026) · from [[Releases/Descript/descript-2026-10-13-6acd9a3948cc9979847dd5eb-0215acfe|Release roundup—October 12, 2026]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -88,14 +89,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Enterprise and Administration
 
-- Earlier: 2026-10-12 · Google Antigravity · [[Changes/Google Antigravity/2026-10-12-when-antigravity-gets-a-specific-reason-for-an-error-such-as-a-model-your-admini|When Antigravity gets a specific reason for an error, such as a model…]]
+- Earlier: 2026-10-12 · Windsurf · [[Changes/Windsurf/2026-10-12-devin-desktop|Devin Desktop]]
 - Later: 2026-10-13 · HeyGen · [[Changes/HeyGen/2026-10-13-request-more-capacity|Request more capacity]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
+- Earliest classified record in the tracked set (unreviewed): 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

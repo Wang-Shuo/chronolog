@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 7412a34e29d898869af72aa19d477b228c2d1061b9c8f41febc8b560d3a202fe
+machine_hash: 2f01f1bb1dc9ed737605a31ffb3074274ed96e3fe1a279df427d9b98f952111f
 product: claude-code
 product_name: Claude Code
 record:
@@ -46,12 +46,11 @@ record:
   title: Improved the `/diff` panel
   type: change
 related_changes:
-- '[[Changes/OpenClaw/2026-09-05-21-interface-experience-changes-in-v2026-9-2|21 Interface
-  Experience changes in v2026.9.2]]'
-- '[[Changes/ChatGPT/2026-09-08-edit-and-comment-on-mobile-open-a-generated-image-full-screen-to-edit-it-or-add|Edit
-  and comment]]'
-- '[[Changes/OpenClaw/2026-09-08-11-interface-experience-changes-in-v2026-9-3|11 Interface
-  Experience changes in v2026.9.3]]'
+- '[[Changes/Raycast/2026-09-08-root-search-apps-can-now-be-found-by-their-executable-name-or-execution-alias-e|Root
+  Search : Apps can now be found by their executable name or execution alias…]]'
+- '[[Changes/Raycast/2026-09-08-root-search-apps-sharing-a-name-are-now-disambiguated-in-search-and-app-pickers|Root
+  Search : Apps sharing a name are now disambiguated in search and app pickers]]'
+- '[[Changes/Windsurf/2026-09-08-devin-desktop|Devin Desktop]]'
 source_release: '[[Releases/Claude Code/claude-code-2026-09-09-v2-1-267-github-385748811-6409148e|claude-code-2026-09-09-v2-1-267-github-385748811-6409148e]]'
 source_type: github_releases
 theme: interface-experience
@@ -63,6 +62,8 @@ type: change
 # Improved the `/diff` panel
 
 **Claude Code** · 2026-09-09 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://github.com/anthropics/claude-code/releases/tag/v2.1.267) · from [[Releases/Claude Code/claude-code-2026-09-09-v2-1-267-github-385748811-6409148e|v2.1.267]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,14 +87,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Interface Experience
 
-- Earlier: 2026-09-08 · OpenClaw · [[Changes/OpenClaw/2026-09-08-11-interface-experience-changes-in-v2026-9-3|11 Interface Experience changes in v2026.9.3]]
+- Earlier: 2026-09-08 · Windsurf · [[Changes/Windsurf/2026-09-08-devin-desktop|Devin Desktop]]
 - Later: 2026-09-09 · Codex CLI · [[Changes/Codex CLI/2026-09-09-4-interface-experience-changes-in-rust-v0-154-0|4 Interface Experience changes in rust-v0.154.0]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

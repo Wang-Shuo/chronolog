@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: e380a9095ead722639e987502238f3de0cdc760de1c8a5a96e901bc70689d10e
+machine_hash: 2a890ea127e230423aa5def53bddb011bd5e6cef6622714f4f058f40f5515a8a
 product: notion
 product_name: Notion
 record:
@@ -67,6 +67,8 @@ type: change
 # Set up recurring tasks, meeting notes, and more with repeating database templates
 
 **Notion** · 2022-11-08 · [[Themes/meeting-notes|Meeting Notes]] · Launch · [Official source](https://www.notion.com/releases/2022-11-08) · from [[Releases/Notion/notion-2022-11-08-https-www-notion-com-releases-2022-11-08-adff0769|Recurring tasks, meeting notes, and updates]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -98,7 +100,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2021-06-29 · Notion · [[Changes/Notion/2021-06-29-embed-sketch-designs-excalidraw-drawings-framer-prototypes|Embed Sketch designs, Excalidraw drawings & Framer prototypes]]
+- Earliest classified record in the tracked set (unreviewed): 2021-06-29 · Notion · [[Changes/Notion/2021-06-29-embed-sketch-designs-excalidraw-drawings-framer-prototypes|Embed Sketch designs, Excalidraw drawings & Framer prototypes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

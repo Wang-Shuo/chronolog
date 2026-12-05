@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: pricing
-machine_hash: 02705c576139dc6da95fecfe2ae31e525e75c5b035e13666c8cb0edf6366f3c5
+machine_hash: db45e3315e6adc954e6b6e607254804370fdfffcce44192a036bb6b08d827be1
 product: recraft
 product_name: Recraft
 record:
@@ -61,6 +61,8 @@ type: change
 # Cost per generation
 
 **Recraft** · 2025-07-10 · [[Themes/pricing-model|Pricing Model]] · Pricing · [Official source](https://feedback.recraft.ai/changelog/new-external-model-ideogram-v3) · from [[Releases/Recraft/recraft-2025-07-10-68b01d7fa6627c888b3b5f31-e0b6e09b|New external model: Ideogram V3]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -89,7 +91,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

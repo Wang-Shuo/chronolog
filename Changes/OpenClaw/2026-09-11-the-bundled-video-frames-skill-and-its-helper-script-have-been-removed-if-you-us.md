@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 3ec23473e531bedbce9386ef10da4c9e7bb00ed75c33713c10dc0cc786a373b1
+machine_hash: 5be31fe125ea9fe59eb70cab3a994e214a3b6a81c8fec98dc09df43be215399f
 product: openclaw
 product_name: OpenClaw
 record:
@@ -47,13 +47,18 @@ record:
   theme: multimodal
   theme_matches: []
   theme_resolution: manual-semantic-rule-v1
+  theme_review:
+    rationale: The archived excerpt supports this product/theme scope.
+    reviewed_on: '2026-11-10'
+    reviewer: Codex · archived-evidence semantic review
+    source_sha256: 620d8e8fca057cdcfffab5b2a9baea73db0f24d56c24036f52665834a716b7a4
+    theme: multimodal
   title: The bundled video-frames skill and its helper script have been removed
   type: change
 related_changes:
+- '[[Changes/Krea/2026-09-07-realtime-director|Realtime Director]]'
 - '[[Changes/OpenClaw/2026-09-08-provider-adapters-preserve-initial-anthropic-text-and-thinking-keep-images-with|Provider
   adapters preserve initial Anthropic text and thinking, keep images…]]'
-- '[[Changes/DeepSeek API/2026-09-10-deepseek-v4-1-flash-release|DeepSeek-V4.1-Flash
-  Release]]'
 - '[[Changes/Dify/2026-09-10-3-multimodal-input-changes-in-1-17-1|3 Multimodal Input
   changes in 1.17.1]]'
 source_release: '[[Releases/OpenClaw/openclaw-2026-09-11-v2026-9-4-6cdeafb2|openclaw-2026-09-11-v2026-9-4-6cdeafb2]]'
@@ -67,6 +72,8 @@ type: change
 # The bundled video-frames skill and its helper script have been removed
 
 **OpenClaw** · 2026-09-11 · [[Themes/multimodal|Multimodal Input]] · [Official source](https://docs.openclaw.ai/releases/2026.9.4) · from [[Releases/OpenClaw/openclaw-2026-09-11-v2026-9-4-6cdeafb2|v2026.9.4]]
+
+Theme classification reviewed: 2026-11-10 · Codex · archived-evidence semantic review. This is not a capability launch-date review.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -117,7 +124,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: e25e8d028ea639879ea7bd14b6ec29ce85857e0074f9cfb97b5a235922e0e314
+machine_hash: 1f5c9257db7d29c838d0039fbf67ac8d5b467e3b2c335d92b8a29a3a8ef10eda
 product: synthesia
 product_name: Synthesia
 record:
@@ -58,6 +58,8 @@ type: change
 # New Avatars: Lorenzo & Carly
 
 **Synthesia** · 2023-08-29 · [[Themes/enterprise-admin|Enterprise and Administration]] · [Official source](https://www.synthesia.io/updates/new-avatars-lorenzo-and-carly) · from [[Releases/Synthesia/synthesia-2023-08-29-https-www-synthesia-io-updates-new-avatars-lorenzo-and-carly-e8cf1a1f|New Avatars: Lorenzo & Carly]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -80,7 +82,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
+- Earliest classified record in the tracked set (unreviewed): 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -2,8 +2,8 @@
 changes_count: 10
 date: '2026-10-28'
 description: 'Raycast release Raycast windows 2.10 on 2026-10-28: 10 tracked changes
-  across Developer Workflow, Editor Experience, Interface Experience, Memory and…'
-machine_hash: d7dfcdd6f0652e74656b97483dce3796d5180c3768cd4d0eb7000ca5e5ded7a5
+  across Reliability and Performance, Developer Workflow, Editor Experience, Interface…'
+machine_hash: 1ef16ddc825c2e4ecf8e6a4876ad0649b74253719344d165bb4e6aaf0bf65a88
 product: raycast
 product_name: Raycast
 record:
@@ -50,7 +50,7 @@ Tracked 10 cards from 32 candidate lines; 3 lines pending review.
 - [[Changes/Raycast/2026-10-28-ai-chat-improved-attachment-layout-and-keyboard-tab-order-in-composer|AI Chat : Improved attachment layout and keyboard tab order in composer]] · Editor Experience
 - [[Changes/Raycast/2026-10-28-ai-added-the-same-reasoning-effort-shortcut-to-model-preference-838a1e|AI: Added the same reasoning effort shortcut to model preference]] · Model Support
 - [[Changes/Raycast/2026-10-28-ai-chat-added-support-for-searching-and-mentioning-items-from-compatible-ai-exte-d73de9|AI Chat : Added support for searching and mentioning items from compatible AI…]] · Interface Experience
-- [[Changes/Raycast/2026-10-28-ai-chat-long-chats-now-open-scroll-and-stream-replies-faster-while-using-less-me-e1c669|AI Chat : Long chats now open, scroll, and stream replies faster while using less memory]] · Memory and Personalization
+- [[Changes/Raycast/2026-10-28-ai-chat-long-chats-now-open-scroll-and-stream-replies-faster-while-using-less-me-e1c669|AI Chat : Long chats now open, scroll, and stream replies faster while using less memory]] · Reliability and Performance
 - [[Changes/Raycast/2026-10-28-ai-chat-improved-ctrl-p-search-and-show-chat-statuses-while-browsing|AI Chat : Improved ctrl+P search and show chat statuses while browsing]] · Search and Browsing
 - [[Changes/Raycast/2026-10-28-8-other-changes-in-raycast-windows-2-10|8 other changes in Raycast windows 2.10]] · Other changes · Digest
 - [[Changes/Raycast/2026-10-28-system-actions-seek-forward-10-seconds-and-seek-backward-10-seconds-are-now-avai|System Actions : Seek Forward 10 Seconds and Seek Backward 10 Seconds are now…]] · Other changes · Launch

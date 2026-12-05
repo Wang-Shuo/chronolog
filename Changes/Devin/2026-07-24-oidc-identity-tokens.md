@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: ed797c6af94cdc07cbbd16827afdb206b64cafe9efc6a9052ec4ee68ab324365
+machine_hash: 74fefcda646af25ce23a0780e4b632bdf208de3640133718618149f9476c95a1
 product: devin
 product_name: Devin
 record:
@@ -59,6 +59,8 @@ type: change
 # OIDC Identity Tokens
 
 **Devin** · 2026-07-24 · [[Themes/context-window|Context Window]] · Launch · [Official source](https://docs.devin.ai/release-notes/2026) · from [[Releases/Devin/devin-2026-07-24-2026-07-24-b0f18b89|Devin updates — 2026-07-24]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -89,7 +91,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

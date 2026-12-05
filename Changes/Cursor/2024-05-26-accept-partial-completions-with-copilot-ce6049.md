@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 83dbbea2ab9392caa8324a362c70674c5b30d6b2eb2c6583686ed7a16d09a642
+machine_hash: 2a41c091c598a76a38876e54813d7fa0dfe60700bc5c42346fa549e167ee6d09
 product: cursor
 product_name: Cursor
 record:
@@ -60,6 +60,8 @@ type: change
 # Accept partial completions with Copilot++
 
 **Cursor** · 2024-05-26 · [[Themes/editor-experience|Editor Experience]] · [Official source](https://cursor.com/changelog/0-34-x) · from [[Releases/Cursor/cursor-2024-05-26-0-34-x-https-cursor-com-changelog-0-34-x-a468f0bc|VS Code 1.89, New Cursor Prediction UI, Gemini 1.5 Flash, Copilot++ partial completion]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -88,7 +90,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

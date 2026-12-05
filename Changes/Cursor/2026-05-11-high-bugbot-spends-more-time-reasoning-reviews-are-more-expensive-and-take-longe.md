@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 0ca6462dc66c5397d221c826fa658fb7b6b2245dbd24f5404a221bb02b42af82
+machine_hash: 29f39d2395c0f8c8c46ba36eaef23af1c11a78acceac324be3b6e26907f80165
 product: cursor
 product_name: Cursor
 record:
@@ -44,8 +44,8 @@ record:
   title: 'High: Bugbot spends more time reasoning'
   type: change
 related_changes:
-- '[[Changes/Open WebUI/2026-05-10-3-model-support-changes-in-v0-9-5|3 Model Support
-  changes in v0.9.5]]'
+- '[[Changes/OpenCode/2026-05-09-3-model-support-changes-in-v1-14-44-2|3 Model Support
+  changes in v1.14.44 + 2]]'
 - '[[Changes/OpenCode/2026-05-10-core-provider-configs-and-api-responses-now-accept-models-marked-as-active|Core
   Provider configs and API responses now accept models marked as active]]'
 - '[[Changes/Claude Code/2026-05-11-compaction-prompt-now-asks-the-model-to-preserve-sensitive-user-instructions|Compaction
@@ -61,6 +61,8 @@ type: change
 # High: Bugbot spends more time reasoning
 
 **Cursor** · 2026-05-11 · [[Themes/model-support|Model Support]] · [Official source](https://cursor.com/changelog/05-11-26) · from [[Releases/Cursor/cursor-2026-05-11-bugbot-effort-levels-https-cursor-com-changelog-05-11-26-b41d8617|Bugbot Effort Levels]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -89,7 +91,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

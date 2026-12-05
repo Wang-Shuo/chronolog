@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 1837a79b88887071b754f342621e575512717c51179abe458da029b9e095a3be
+machine_hash: e6521e7bdce2bae30d01280f9a999653ea5efeeb87c18a25f5ce839ef5910aff
 product: dify
 product_name: Dify
 record:
@@ -60,6 +60,8 @@ type: change
 # feat: add visual studio code debug config
 
 **Dify** · 2023-09-09 · [[Themes/developer-workflow|Developer Workflow]] · [Official source](https://github.com/langgenius/dify/releases/tag/0.3.20) · from [[Releases/Dify/dify-2023-09-09-0-3-20-github-120522598-0f1bc894|Version 0.3.20]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,7 +88,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
+- Earliest classified record in the tracked set (unreviewed): 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

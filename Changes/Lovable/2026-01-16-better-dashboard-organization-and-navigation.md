@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: cbd9fc2e7c12d80e5607ed79c692f33e87a7024b080706e3d172a026727a8fa6
+machine_hash: d8c47f0a8dd8a93bea16888f9c1685651285d3771d56f4b7d8f6a4e3578da62d
 product: lovable
 product_name: Lovable
 record:
@@ -67,6 +67,8 @@ type: change
 # Better dashboard organization and navigation
 
 **Lovable** · 2026-01-16 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://docs.lovable.dev/changelog) · from [[Releases/Lovable/lovable-2026-01-16-2026-01-16-d287c407|Lovable updates — 2026-01-16]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -108,7 +110,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

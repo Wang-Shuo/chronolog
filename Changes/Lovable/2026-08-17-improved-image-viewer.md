@@ -1,24 +1,14 @@
 ---
 card_id: lovable-2026-08-17-6c5dcd
 date: '2026-08-17'
-description: 'Lovable · 2026-08-17 · Context Window: Opening an [image attached in
+description: 'Lovable · 2026-08-17 · Other changes: Opening an [image attached in
   chat](https://docs.lovable.dev/features/projects/chat.md#attach-files-as-context)
   now…'
-diffusion:
-  first_in_tracked: '[[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click
-    to select a range]]'
-  inference: No adoption, equivalence, or causation claim.
-  lag_days: 2525
-  relation: same-theme-chronology
-  role: later-observed
-  scope: tracked-products-only
-  theme: context-window
-  tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 800a30f9f34e91ba9ff4bff03679d14d03943b5b7b6c4985aa153de8a00e8a7b
+machine_hash: bcea14c7d99cea49dbab69bb1938dc71410e897dad1435839b917deaa68e0feb
 product: lovable
 product_name: Lovable
 record:
@@ -53,19 +43,14 @@ record:
   slug: improved-image-viewer
   source_release: lovable-2026-08-17-2026-08-17-6196d42b
   source_type: lovable_changelog
-  theme: context-window
+  theme: uncategorized
+  theme_resolution: semantic-boundary-review-v1
+  theme_review_reason: semantic boundary requires source-context review
   title: Improved image viewer
   type: change
-related_changes:
-- '[[Changes/v0/2026-08-14-redesigned-the-sidebar-resize-it-to-a-width-that-persists-across-sessions-chats|Redesigned
-  the sidebar]]'
-- '[[Changes/Claude Code/2026-08-17-2-context-window-changes-in-v2-1-234|2 Context
-  Window changes in v2.1.234]]'
-- '[[Changes/Lovable/2026-08-17-improved-validation-for-attachment-uploads|Improved
-  validation for attachment uploads]]'
 source_release: '[[Releases/Lovable/lovable-2026-08-17-2026-08-17-6196d42b|lovable-2026-08-17-2026-08-17-6196d42b]]'
 source_type: lovable_changelog
-theme: context-window
+theme: uncategorized
 title: Improved image viewer
 type: change
 ---
@@ -73,7 +58,7 @@ type: change
 <!-- chronolog:begin region="header" -->
 # Improved image viewer
 
-**Lovable** · 2026-08-17 · [[Themes/context-window|Context Window]] · [Official source](https://docs.lovable.dev/changelog) · from [[Releases/Lovable/lovable-2026-08-17-2026-08-17-6196d42b|Lovable updates — 2026-08-17]]
+**Lovable** · 2026-08-17 · Other changes · [Official source](https://docs.lovable.dev/changelog) · from [[Releases/Lovable/lovable-2026-08-17-2026-08-17-6196d42b|Lovable updates — 2026-08-17]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -85,25 +70,20 @@ type: change
 <!-- chronolog:begin region="context" -->
 ## Also in this release
 
-- [[Changes/Lovable/2026-08-17-improved-validation-for-attachment-uploads|Improved validation for attachment uploads]] · Context Window
+- [[Changes/Lovable/2026-08-17-improved-validation-for-attachment-uploads|Improved validation for attachment uploads]] · Enterprise and Administration
 - [[Changes/Lovable/2026-08-17-workspace-insights-is-now-security-insights|Workspace insights is now Security insights]] · Safety and Privacy
 - [[Changes/Lovable/2026-08-17-trust-center-is-now-disabled-by-default|Trust center is now disabled by default]] · Enterprise and Administration
 - [[Changes/Lovable/2026-08-17-credit-check-ins-for-long-running-messages-beta|Credit check-ins for long-running messages (beta)]] · Pricing Model
-- [[Changes/Lovable/2026-08-17-copy-a-project-link-in-the-mobile-and-desktop-apps|Copy a project link in the mobile and desktop apps]] · Mobile and Desktop
+- [[Changes/Lovable/2026-08-17-copy-a-project-link-in-the-mobile-and-desktop-apps|Copy a project link in the mobile and desktop apps]] · Interface Experience
 - [[Changes/Lovable/2026-08-17-gemini-3-7-flash-for-your-app-s-ai-features|Gemini 3.7 Flash for your app's AI features]] · Model Support
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Context Window
 
-- Earlier: 2026-08-17 · Claude Code · [[Changes/Claude Code/2026-08-17-2-context-window-changes-in-v2-1-234|2 Context Window changes in v2.1.234]]
-- Later: 2026-08-18 · Claude Code · [[Changes/Claude Code/2026-08-18-improved-the-context-limit-error-to-say-when-auto-compact-is-off-and-point-to-co|Improved the context-limit error to say when auto-compact is off and point…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
-## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

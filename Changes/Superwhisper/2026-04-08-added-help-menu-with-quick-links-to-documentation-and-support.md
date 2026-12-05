@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: a80c709a318e29604c6bacc8109806a85939696986d5eee9b85d5284606d40e9
+machine_hash: c4ca65d42ea3028769675653dd90d4daa4c930db626565a758ef1ced256156a0
 product: superwhisper
 product_name: Superwhisper
 record:
@@ -60,6 +60,8 @@ type: change
 # Added Help menu with quick links to documentation and support
 
 **Superwhisper** · 2026-04-08 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://superwhisper.com/changelog?platform=macos) · from [[Releases/Superwhisper/superwhisper-2026-04-08-macos-2-12-0-a9069c6c|Superwhisper macOS 2.12.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,7 +89,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

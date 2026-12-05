@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 965c61180036eddb64a62f72706d151f00fbf9202e4e2ebe101d0ee6237b12d0
+machine_hash: 6675579ea9fbdd750040927d21fd2dfceeab8fe6437852eb1f736f9a6e5b41c2
 product: cline
 product_name: Cline
 record:
@@ -58,6 +58,8 @@ type: change
 # SAP AI Core small bug fix and reorder models
 
 **Cline** · 2025-07-08 · [[Themes/model-support|Model Support]] · [Official source](https://github.com/cline/cline/releases/tag/v3.18.5) · from [[Releases/Cline/cline-2025-07-08-v3-18-5-github-230641133-4832c382|v3.18.5]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -84,7 +86,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

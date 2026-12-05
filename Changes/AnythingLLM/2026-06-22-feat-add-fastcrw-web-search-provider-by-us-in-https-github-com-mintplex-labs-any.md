@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 7105aac875511f0a3d8c0e374a880be27909024a9da58a2c1a727af95537ae42
+machine_hash: 239a5ccdac877e1967831c8d1479047a381864762f6fba2706ebde7ec4834757
 product: anythingllm
 product_name: AnythingLLM
 record:
@@ -58,6 +58,8 @@ type: change
 # feat: add fastCRW web search provider
 
 **AnythingLLM** · 2026-06-22 · [[Themes/search-browsing|Search and Browsing]] · [Official source](https://github.com/Mintplex-Labs/anything-llm/releases/tag/v1.14.2) · from [[Releases/AnythingLLM/anythingllm-2026-06-22-v1-14-2-github-343154199-a2bde7e6|AnythingLLM 1.14.2]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -84,7 +86,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-05-28 · Descript · [[Changes/Descript/2020-05-28-added-ability-to-batch-delete-ignore-search-results|Added ability to batch delete/ignore search results]]
+- Earliest classified record in the tracked set (unreviewed): 2020-05-28 · Descript · [[Changes/Descript/2020-05-28-added-ability-to-batch-delete-ignore-search-results|Added ability to batch delete/ignore search results]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

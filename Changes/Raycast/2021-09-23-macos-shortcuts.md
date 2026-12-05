@@ -1,23 +1,24 @@
 ---
 card_id: raycast-2021-09-23-efd856
 date: '2021-09-23'
-description: 'Raycast · 2021-09-23 · Mobile and Desktop: You might''ve spotted a tweet
-  earlier in the week, hinting at something new. Well, the wait is now over. Searching…'
+description: 'Raycast · 2021-09-23 · Search and Browsing: You might''ve spotted a
+  tweet earlier in the week, hinting at something new. Well, the wait is now over.
+  Searching…'
 diffusion:
-  first_in_tracked: '[[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command
-    + R to insert a speaker label (ctrl + R on Windows)]]'
+  first_in_tracked: '[[Changes/Descript/2020-05-28-added-ability-to-batch-delete-ignore-search-results|Added
+    ability to batch delete/ignore search results]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 1047
+  lag_days: 483
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
-  theme: mobile-desktop
+  theme: search-browsing
   tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 5d118ee911502adfb9b8c526cbe18800cda04042b25f8174cbff1a2da5bd1280
+machine_hash: 81aae7038bc1220fdd28c3f62ac0ba6f3c489918eacbb3997de6b9b031b6e025
 product: raycast
 product_name: Raycast
 record:
@@ -45,19 +46,20 @@ record:
   slug: macos-shortcuts
   source_release: raycast-2021-09-23-macos-v1-1-24-0-da024d10
   source_type: raycast_changelog
-  theme: mobile-desktop
+  theme: search-browsing
+  theme_resolution: semantic-boundary-review-v1
   title: macOS Shortcuts
   type: change
 related_changes:
-- '[[Changes/Notion/2021-09-08-on-ios-you-can-now-close-your-mobile-keyboard-by-swiping-it-down|On
-  iOS, you can now close your mobile keyboard by swiping it down]]'
-- '[[Changes/Notion/2021-09-21-create-siri-shortcuts-to-your-notion-pages|Create Siri
-  Shortcuts to your Notion pages]]'
+- '[[Changes/Raycast/2021-06-16-file-search-results-are-more-accurate-and-relevant-we-also-suppress-results-from|File
+  search: Results are more accurate and relevant]]'
+- '[[Changes/Raycast/2021-07-29-2-search-and-browsing-changes-in-raycast-macos-v1-1-21-0|2
+  Search and Browsing changes in Raycast macos-v1 1.21.0]]'
 - '[[Changes/Notion/2021-09-21-find-your-notion-pages-in-search-on-iphone-ipad|Find
   your Notion pages in Search on iPhone & iPad]]'
 source_release: '[[Releases/Raycast/raycast-2021-09-23-macos-v1-1-24-0-da024d10|raycast-2021-09-23-macos-v1-1-24-0-da024d10]]'
 source_type: raycast_changelog
-theme: mobile-desktop
+theme: search-browsing
 title: macOS Shortcuts
 type: change
 ---
@@ -65,7 +67,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # macOS Shortcuts
 
-**Raycast** · 2021-09-23 · [[Themes/mobile-desktop|Mobile and Desktop]] · Launch · [Official source](https://www.raycast.com/changelog/macos-v1/1-24-0) · from [[Releases/Raycast/raycast-2021-09-23-macos-v1-1-24-0-da024d10|Raycast macos-v1 1.24.0]]
+**Raycast** · 2021-09-23 · [[Themes/search-browsing|Search and Browsing]] · Launch · [Official source](https://www.raycast.com/changelog/macos-v1/1-24-0) · from [[Releases/Raycast/raycast-2021-09-23-macos-v1-1-24-0-da024d10|Raycast macos-v1 1.24.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -79,23 +83,23 @@ type: change
 <!-- chronolog:begin region="context" -->
 ## Also in this release
 
-- [[Changes/Raycast/2021-09-23-new-applications-now-appear-faster-in-the-root-search|New applications now appear faster in the root search]] · Reliability and Performance
+- [[Changes/Raycast/2021-09-23-new-applications-now-appear-faster-in-the-root-search|New applications now appear faster in the root search]] · Interface Experience
 - [[Changes/Raycast/2021-09-23-the-calendars-you-have-enabled-will-now-be-backed-up-as-expected-when-you-using|The calendars you have enabled will now be backed up as expected when you using…]] · Developer Workflow
 - [[Changes/Raycast/2021-09-23-2-automation-and-scheduling-changes-in-raycast-macos-v1-1-24-0|2 Automation and Scheduling changes in Raycast macos-v1 1.24.0]] · Automation and Scheduling
 - [[Changes/Raycast/2021-09-23-3-other-changes-in-raycast-macos-v1-1-24-0|3 other changes in Raycast macos-v1 1.24.0]] · Other changes
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Mobile and Desktop
+## Nearby in Search and Browsing
 
 - Earlier: 2021-09-21 · Notion · [[Changes/Notion/2021-09-21-find-your-notion-pages-in-search-on-iphone-ipad|Find your Notion pages in Search on iPhone & iPad]]
-- Later: 2021-10-12 · Notion · [[Changes/Notion/2021-10-12-notion-is-now-available-in-japanese|Notion is now available in Japanese]]
+- Later: 2022-04-20 · Raycast · [[Changes/Raycast/2022-04-20-search-screenshots|Search Screenshots]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2020-05-28 · Descript · [[Changes/Descript/2020-05-28-added-ability-to-batch-delete-ignore-search-results|Added ability to batch delete/ignore search results]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

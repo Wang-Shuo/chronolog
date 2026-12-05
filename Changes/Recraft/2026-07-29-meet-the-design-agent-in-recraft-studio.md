@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: launch
-machine_hash: 3930d18fbb261dbd86e3d1d86738b9785dfd3d2beba36fddbfdea4e92af37764
+machine_hash: 2ba87f99e1c8a1d0d53d939e06a7fbf4d7c32f3a3fc5b18ec4a17cf65e77247b
 product: recraft
 product_name: Recraft
 record:
@@ -65,6 +65,8 @@ type: change
 # Recraft Design Agent
 
 **Recraft** · 2026-07-29 · [[Themes/agent-mode|Agent Mode]] · Launch · [Official source](https://feedback.recraft.ai/changelog/recraft-design-agent) · from [[Releases/Recraft/recraft-2026-07-29-6a6cfc03804e101f90e2f253-dde167ce|Recraft Design Agent ]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -89,7 +91,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

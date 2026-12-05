@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: a9d171ac6991db7653a3bbea409c90607134cbabbe8e1c085405e47bed9e8394
+machine_hash: 830b10f1466630a4a5390554f5c911eb29c312f878c34e8cbac4d6626f57a353
 product: raycast
 product_name: Raycast
 record:
@@ -65,6 +65,8 @@ type: change
 # We’ve collaborated with Monkeytype to bring you a great typing experience, help you…
 
 **Raycast** · 2026-01-27 · [[Themes/reliability-performance|Reliability and Performance]] · [Official source](https://www.raycast.com/changelog/windows/0-43) · from [[Releases/Raycast/raycast-2026-01-27-windows-0-43-d56bb80f|Raycast windows 0.43]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -93,7 +95,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

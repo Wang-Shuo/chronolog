@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: d3e3e47ba78fb3adad7191dc583e712da17d00e85708ef639028e7a32a0f1cd4
+machine_hash: 372cabd39bd7f61910f45cabcb55eaeabb31526c6b55808c14a6d7a0ae2b8fc3
 product: gemini
 product_name: Gemini
 record:
@@ -80,6 +80,8 @@ type: change
 # Daily Brief is your personalized overview of what matters today
 
 **Gemini** · 2026-05-19 · [[Themes/apps-integrations|Apps and Integrations]] · Launch · [Official source](https://gemini.google/us/release-notes/?hl=en) · from [[Releases/Gemini/gemini-2026-05-19-2026-05-19-16a11edf|Gemini updates — 2026-05-19]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -112,7 +114,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

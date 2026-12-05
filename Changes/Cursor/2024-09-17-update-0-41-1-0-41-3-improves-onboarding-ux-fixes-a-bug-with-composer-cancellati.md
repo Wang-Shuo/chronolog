@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 13830a413c11d5f3c30060f63899cc174eff1693d24b2df15855c186237ce4a8
+machine_hash: b200dbdd770a44ccbe7fbdfdeb5b9989a21d0ffd66a1e23aecc2aff36bd63312
 product: cursor
 product_name: Cursor
 record:
@@ -60,6 +60,8 @@ type: change
 # UPDATE (0.41.1–0.41.3): Improves onboarding UX, fixes a bug with composer…
 
 **Cursor** · 2024-09-17 · [[Themes/editor-experience|Editor Experience]] · [Official source](https://cursor.com/changelog/0-41-x) · from [[Releases/Cursor/cursor-2024-09-17-0-41-x-https-cursor-com-changelog-0-41-x-a8b13ea8|Cursor Tab Python Auto Import, Composer Improvements, Remote SSH to Mac Support]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -88,7 +90,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

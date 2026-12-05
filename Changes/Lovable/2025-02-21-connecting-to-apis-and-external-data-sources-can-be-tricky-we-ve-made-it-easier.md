@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 8990618c5e23481f261c6cec0a810b29e461380a8f40c353d72851c34b7a7fdc
+machine_hash: 0bbd0563c1b665fa2ddde288b0c7aa9b6437c3ea261b707c8c0d2e3493ee1420
 product: lovable
 product_name: Lovable
 record:
@@ -62,8 +62,8 @@ record:
   title: Connecting to APIs and external data sources can be tricky
   type: change
 related_changes:
-- '[[Changes/Cursor/2025-02-19-ui-refresh-phase-one-of-a-fresh-coat-of-paint-with-new-default-cursor-themes-des|UI
-  refresh: Phase one of a fresh coat of paint with new default Cursor themes…]]'
+- '[[Changes/Cline/2025-02-19-new-advanced-setting-to-disable-the-browser-tool-improved-support-for-aws-bedroc|New
+  advanced setting to disable the browser tool, improved support for AWS Bedrock…]]'
 - '[[Changes/Gemini/2025-02-20-document-upload-is-now-available-to-all-gemini-users|Document
   upload is now available to all Gemini users]]'
 - "[[Changes/Open WebUI/2025-02-20-full-context-mode-for-local-document-search-rag-toggle-full-context-mode-from-ad|\U0001F4C4
@@ -79,6 +79,8 @@ type: change
 # Connecting to APIs and external data sources can be tricky
 
 **Lovable** · 2025-02-21 · [[Themes/context-window|Context Window]] · [Official source](https://docs.lovable.dev/changelog) · from [[Releases/Lovable/lovable-2025-02-21-2025-02-21-052e1226|Lovable updates — 2025-02-21]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -104,7 +106,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: c73c5fe2997f9fb6882138c1375aad34b9f4164eb8ff8733c1f36b6d9a09fd67
+machine_hash: 07b3071b1f1e6f223066490af7d04c7bd30803da3e2dbbce60772fab1c29c291
 product: cline
 product_name: Cline
 record:
@@ -45,9 +45,10 @@ record:
   title: 3 Apps and Integrations changes in v3.37.0
   type: change
 related_changes:
+- '[[Changes/Codex CLI/2025-11-09-6353-app-server-add-auth-v2-doc-update-codex-mcp-interface-section|♯6353
+  – App-server: add auth v2 doc & update Codex MCP interface section]]'
 - '[[Changes/v0/2025-11-10-stripe-is-now-a-native-integration-in-v0|Stripe Integration]]'
 - '[[Changes/ElevenLabs/2025-11-12-api-integration-triggers|API Integration Triggers]]'
-- '[[Changes/ElevenLabs/2025-11-12-sdk-releases|SDK Releases]]'
 source_release: '[[Releases/Cline/cline-2025-11-13-v3-37-0-github-262246065-f6c1ac93|cline-2025-11-13-v3-37-0-github-262246065-f6c1ac93]]'
 source_type: github_releases
 theme: apps-integrations
@@ -59,6 +60,8 @@ type: change
 # 3 Apps and Integrations changes in v3.37.0
 
 **Cline** · 2025-11-13 · [[Themes/apps-integrations|Apps and Integrations]] · Digest · [Official source](https://github.com/cline/cline/releases/tag/v3.37.0) · from [[Releases/Cline/cline-2025-11-13-v3-37-0-github-262246065-f6c1ac93|v3.37.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -89,14 +92,14 @@ Source: https://github.com/cline/cline/releases/tag/v3.37.0
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Apps and Integrations
 
-- Earlier: 2025-11-12 · ElevenLabs · [[Changes/ElevenLabs/2025-11-12-sdk-releases|SDK Releases]]
+- Earlier: 2025-11-12 · ElevenLabs · [[Changes/ElevenLabs/2025-11-12-api-integration-triggers|API Integration Triggers]]
 - Later: 2025-11-13 · Codex CLI · [[Changes/Codex CLI/2025-11-13-6425-fix-sdk-documentation-replace-file-diffs-with-file-change-notifications-8b8|♯6425 — Fix SDK documentation]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

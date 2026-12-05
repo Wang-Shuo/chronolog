@@ -4,10 +4,10 @@ date: '2024-10-10'
 description: 'Suno · 2024-10-10 · Music Generation: 4 - Update your Lyrics (if you
   wish): Update your lyrics or try typing [drum break]'
 diffusion:
-  first_in_tracked: '[[Changes/Descript/2019-12-18-makes-it-easier-to-work-with-music-at-the-top-of-a-composition|Drag
-    pinned tracks into negative time -]]'
+  first_in_tracked: '[[Changes/Descript/2022-06-02-replace-script-track|Replace script
+    track]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 1758
+  lag_days: 861
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 87fb6f9b6d905765eae99db5c6c7b60fac7092d247420ffe2c112949a333e337
+machine_hash: aa98e0d1c87961723c5c9a82200c85483a4b5c39177b5336a637394fd9e5914b
 product: suno
 product_name: Suno
 record:
@@ -63,6 +63,8 @@ type: change
 # 4 - Update your Lyrics (if you wish): Update your lyrics or try typing [drum break]
 
 **Suno** · 2024-10-10 · [[Themes/music-generation|Music Generation]] · [Official source](https://suno.com/release-notes/replace-section) · from [[Releases/Suno/suno-2024-10-10-e-replace-section-9e9811a6|Replace Section]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -94,7 +96,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-12-18 · Descript · [[Changes/Descript/2019-12-18-makes-it-easier-to-work-with-music-at-the-top-of-a-composition|Drag pinned tracks into negative time -]]
+- Earliest classified record in the tracked set (unreviewed): 2022-06-02 · Descript · [[Changes/Descript/2022-06-02-replace-script-track|Replace script track]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

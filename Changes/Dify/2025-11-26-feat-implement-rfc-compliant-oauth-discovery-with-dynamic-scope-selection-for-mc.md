@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 35d8aec36b1bee64635424f1cbf6d640a5ff122c455530ae5732ce567909eccd
+machine_hash: 033126fc9b3f9fa7b6e0f562b914065fc41e25e1a287682068df769e312ea5c9
 product: dify
 product_name: Dify
 record:
@@ -73,6 +73,8 @@ type: change
 # feat: implement RFC-compliant OAuth discovery with dynamic scope selection for MCP…
 
 **Dify** · 2025-11-26 · [[Themes/account-access|Account and Access]] · [Official source](https://github.com/langgenius/dify/releases/tag/1.10.1) · from [[Releases/Dify/dify-2025-11-26-1-10-1-github-265397441-2aafa784|v1.10.1 – Multi-Database Era Begins: MySQL Joins the Family]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -107,7 +109,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

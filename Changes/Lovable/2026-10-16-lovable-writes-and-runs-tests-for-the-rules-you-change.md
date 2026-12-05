@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 3f127a491d88c9b27ef499b43f233f8e88095709abfe8cc630201f20f289b02e
+machine_hash: 5dc84d6b4cffd1836e370be27472516c9c795286b49aac74ee289267eae25a3b
 product: lovable
 product_name: Lovable
 record:
@@ -69,6 +69,8 @@ type: change
 # Lovable writes and runs tests for the rules you change
 
 **Lovable** · 2026-10-16 · [[Themes/safety-privacy|Safety and Privacy]] · Launch · [Official source](https://docs.lovable.dev/changelog) · from [[Releases/Lovable/lovable-2026-10-16-2026-10-16-3443a38d|Lovable updates — 2026-10-16]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -80,7 +82,7 @@ type: change
 <!-- chronolog:begin region="context" -->
 ## Also in this release
 
-- [[Changes/Lovable/2026-10-16-removed-tabs-in-the-desktop-app|Removed: tabs in the desktop app]] · Mobile and Desktop
+- [[Changes/Lovable/2026-10-16-removed-tabs-in-the-desktop-app|Removed: tabs in the desktop app]] · Interface Experience
 - [[Changes/Lovable/2026-10-16-review-publish-requests-and-findings-in-the-action-center|Review publish requests and findings in the Action center]] · Pricing Model
 - [[Changes/Lovable/2026-10-16-add-oidc-sign-in-to-your-app|Add OIDC sign-in to your app]] · Account and Access
 - [[Changes/Lovable/2026-10-16-larger-document-previews-in-the-files-tab|Larger document previews in the Files tab]] · Editor Experience
@@ -100,7 +102,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

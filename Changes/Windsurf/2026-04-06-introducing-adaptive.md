@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 08c74d5fac0f79bb84fd39c7d9abe0b63ef3851db3620ed275b3a84038529f02
+machine_hash: 523d7dd74c9236dd1a331cb00deb538b5f3c32f348254c7c75e2e41085197d30
 product: windsurf
 product_name: Windsurf
 record:
@@ -59,6 +59,8 @@ type: change
 # Introducing Adaptive
 
 **Windsurf** · 2026-04-06 · [[Themes/model-support|Model Support]] · Launch · [Official source](https://docs.devin.ai/desktop/changelog#v1-9600-38) · from [[Releases/Windsurf/windsurf-2026-04-06-v1-9600-38-86c634e8|v1.9600.38]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -84,7 +86,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

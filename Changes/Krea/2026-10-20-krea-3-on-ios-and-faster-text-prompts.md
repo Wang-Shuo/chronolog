@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 05d6d8801d814dd378cc35535fabb2a25ffd45fbdceedd09afacfdaaa758fa70
+machine_hash: c8813fc53bd31c98f346592f2c82df083429ce2db6f84bac47a0b070200df748
 product: krea
 product_name: Krea
 record:
@@ -64,6 +64,8 @@ type: change
 # Krea 3 on iOS and faster text prompts
 
 **Krea** · 2026-10-20 · [[Themes/reliability-performance|Reliability and Performance]] · Launch · [Official source](https://www.krea.ai/docs/changelog) · from [[Releases/Krea/krea-2026-10-20-2026-10-20-flux-3-max-video-agent-api-agent-in-blender-krea-cli-cf6b657c|FLUX 3 Max video, Agent API, Agent in Blender, Krea CLI sign-in, Krea 3 Ultra in the API, Krea 3 out of beta, and billing and reliability fixes]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -102,7 +104,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

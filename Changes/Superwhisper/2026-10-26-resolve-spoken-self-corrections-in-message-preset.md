@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 4f0c4df6a25201ea915bc47ae9ee14aab8b37edae42bb042e46b3d8dd0363360
+machine_hash: 7a66cde964a9a137b1450d0f4d333e7286e41ee2447afcaa5172488f65930c3c
 product: superwhisper
 product_name: Superwhisper
 record:
@@ -56,6 +56,8 @@ type: change
 # Resolve spoken self-corrections in Message preset
 
 **Superwhisper** · 2026-10-26 · [[Themes/voice|Voice and Audio]] · [Official source](https://superwhisper.com/changelog?platform=windows) · from [[Releases/Superwhisper/superwhisper-2026-10-26-windows-1-6-9-3da9cbfd|Superwhisper Windows 1.6.9]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -80,7 +82,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

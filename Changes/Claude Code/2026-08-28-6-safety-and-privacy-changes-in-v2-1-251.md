@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: bbf9fb2ab843d66679830f73928da0683f8b976d73fcc27287903d61ef8d6aa5
+machine_hash: ffbb422d6a87d48eb5b8316af141e24b17b67e7794d6cebc2c5ec561def7e427
 product: claude-code
 product_name: Claude Code
 record:
@@ -77,6 +77,8 @@ type: change
 # 6 Safety and Privacy changes in v2.1.251
 
 **Claude Code** · 2026-08-28 · [[Themes/safety-privacy|Safety and Privacy]] · Digest · [Official source](https://github.com/anthropics/claude-code/releases/tag/v2.1.251) · from [[Releases/Claude Code/claude-code-2026-08-28-v2-1-251-github-378586104-42ac2f96|v2.1.251]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -115,13 +117,13 @@ Source: https://github.com/anthropics/claude-code/releases/tag/v2.1.251
 ## Nearby in Safety and Privacy
 
 - Earlier: 2026-08-27 · Qoder · [[Changes/Qoder/2026-08-27-harness-for-complex-tasks-qoder-s-harness-keeps-planning-execution-verification|Harness for complex tasks]]
-- Later: 2026-08-28 · Devin · [[Changes/Devin/2026-08-28-new-org-permission-manage-personal-automations|New Org Permission: Manage Personal Automations]]
+- Later: 2026-08-28 · Kimi Code · [[Changes/Kimi Code/2026-08-28-web-fix-switching-the-permission-mode-in-one-session-changing-it-for-every-sessi|web: Fix switching the permission mode in one session changing it for every session]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

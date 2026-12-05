@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 2c10a1cd100e0f3f8250f80b5fbc983e7492b8501340a2c7659624ff846a8299
+machine_hash: ccf1417bc8eab58813f1efd337daca154aab681338e46980b32fa1c28a9c82da
 product: cursor
 product_name: Cursor
 record:
@@ -61,6 +61,8 @@ type: change
 # Cursor adds support for using Cursor on Macs over Remote SSH
 
 **Cursor** · 2024-09-17 · [[Themes/developer-workflow|Developer Workflow]] · [Official source](https://cursor.com/changelog/0-41-x) · from [[Releases/Cursor/cursor-2024-09-17-0-41-x-https-cursor-com-changelog-0-41-x-a8b13ea8|Cursor Tab Python Auto Import, Composer Improvements, Remote SSH to Mac Support]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -89,7 +91,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
+- Earliest classified record in the tracked set (unreviewed): 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

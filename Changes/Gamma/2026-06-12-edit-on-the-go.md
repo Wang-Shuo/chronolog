@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: launch
-machine_hash: 89d18982c12966b5b875ae8cfce088dd4e3161dd62a41923d9de010985d74c8e
+machine_hash: 2b65cc44f0b62f5f3c1f1237eedee597557d5f902ff259c4b71728bb37e99e2c
 product: gamma
 product_name: Gamma
 record:
@@ -63,6 +63,8 @@ type: change
 # Edit on the go
 
 **Gamma** · 2026-06-12 · [[Themes/agent-mode|Agent Mode]] · Launch · [Official source](https://ideas.gamma.app/changelog/whats-new-in-gamma-june-12) · from [[Releases/Gamma/gamma-2026-06-12-6a2c5b290b6832df92986227-3446f559|What's New in Gamma  /  June 12]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -90,7 +92,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: change
-machine_hash: edce811d015cd1b38a5f5f899430cff74bc04aab9d5fa01c772f50136f428b7c
+machine_hash: aafed715f9ed7fb290358f7f33c5793afd5735f53310520e5197786646e02768
 product: github-copilot-cli
 product_name: GitHub Copilot CLI
 record:
@@ -63,6 +63,8 @@ type: change
 # Attach supported document files to prompts for the agent to read and reason about
 
 **GitHub Copilot CLI** · 2026-04-17 · [[Themes/agent-mode|Agent Mode]] · [Official source](https://github.com/github/copilot-cli/releases/tag/v1.0.32) · from [[Releases/GitHub Copilot CLI/github-copilot-cli-2026-04-17-v1-0-32-github-310570906-80c72acc|1.0.32]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -91,7 +93,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 5d4ef34f198c5ccbc117d62bd7dba24c755034d3a924aeaae467bcb17af6a116
+machine_hash: 2a55ac0e7eea90dfa7f6cb6c930dd5ac94154414859a21271b4cb002b28a4bda
 product: chatgpt
 product_name: ChatGPT
 record:
@@ -73,6 +73,8 @@ type: change
 # Outlook shared mailboxes and calendars in ChatGPT
 
 **ChatGPT** · 2026-04-08 · [[Themes/search-browsing|Search and Browsing]] · [Official source](https://help.openai.com/en/articles/6825453-chatgpt-release-notes#outlook-shared-mailboxes-and-calendars-in-chatgpt) · from [[Releases/ChatGPT/chatgpt-2026-04-08-outlook-shared-mailboxes-and-calendars-in-chatgpt-51092ccc|Outlook shared mailboxes and calendars in ChatGPT]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -95,7 +97,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-05-28 · Descript · [[Changes/Descript/2020-05-28-added-ability-to-batch-delete-ignore-search-results|Added ability to batch delete/ignore search results]]
+- Earliest classified record in the tracked set (unreviewed): 2020-05-28 · Descript · [[Changes/Descript/2020-05-28-added-ability-to-batch-delete-ignore-search-results|Added ability to batch delete/ignore search results]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

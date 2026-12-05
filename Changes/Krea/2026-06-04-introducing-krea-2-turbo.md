@@ -1,23 +1,24 @@
 ---
 card_id: krea-2026-06-04-531b29
 date: '2026-06-04'
-description: 'Krea · 2026-06-04 · Reliability and Performance: Introducing Krea 2
-  Turbo. Generate high-quality images in just 2 seconds with a faster Krea 2 experience…'
+description: 'Krea · 2026-06-04 · Model Support: Introducing Krea 2 Turbo. Generate
+  high-quality images in just 2 seconds with a faster Krea 2 experience, compatible
+  with…'
 diffusion:
-  first_in_tracked: '[[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening
-    Projects is now much faster]]'
+  first_in_tracked: '[[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We
+    made more improvements to the ChatGPT model!]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 2754
+  lag_days: 1242
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
-  theme: reliability-performance
+  theme: model-support
   tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: e0c6c452ced00845e6f9f739b55b117339752df833310ea8a2219b8e5d15abd1
+machine_hash: 8a00a7b7d196af0382a5cdff365247f75e97b163d31ba8331358673000836858
 product: krea
 product_name: Krea
 record:
@@ -40,19 +41,26 @@ record:
   slug: introducing-krea-2-turbo
   source_release: krea-2026-06-04-2026-06-04-introducing-krea-2-turbo-2cac7f20
   source_type: krea_changelog
-  theme: reliability-performance
+  theme: model-support
+  theme_resolution: evidence-bound-semantic-review-v1
+  theme_review:
+    rationale: A named image model variant is introduced; speed is one attribute.
+    reviewed_on: '2026-11-10'
+    reviewer: Codex · archived-evidence semantic review
+    source_sha256: e0847b55d0261a4418f8dff9e3028b748cffaf9194aae05043626ef8ba08a307
+    theme: model-support
   title: Introducing Krea 2 Turbo
   type: change
 related_changes:
-- '[[Changes/Raycast/2026-06-03-contacts-improve-performance-when-loading-large-numbers-of-contacts|Contacts:
-  Improve performance when loading large numbers of contacts]]'
-- '[[Changes/Cursor/2026-06-04-reliability-performance-and-platform-improvements|Reliability,
-  performance, and platform improvements]]'
-- '[[Changes/Cursor/2026-06-04-run-correlation-every-send-now-carries-a-platform-generated-requestid-exposed-on|Run
-  correlation: Every send() now carries a platform-generated requestId, exposed…]]'
+- '[[Changes/Ollama/2026-06-03-2-model-support-changes-in-v0-30-2|2 Model Support
+  changes in v0.30.2]]'
+- '[[Changes/Raycast/2026-06-03-ai-settings-added-ability-to-globally-disable-ai-models-to-settings-ai-models|AI
+  Settings : Added ability to globally disable AI models to Settings  AI  Models]]'
+- '[[Changes/Codex CLI/2026-06-04-3-model-support-changes-in-rust-v0-137-0|3 Model
+  Support changes in rust-v0.137.0]]'
 source_release: '[[Releases/Krea/krea-2026-06-04-2026-06-04-introducing-krea-2-turbo-2cac7f20|krea-2026-06-04-2026-06-04-introducing-krea-2-turbo-2cac7f20]]'
 source_type: krea_changelog
-theme: reliability-performance
+theme: model-support
 title: Introducing Krea 2 Turbo
 type: change
 ---
@@ -60,7 +68,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # Introducing Krea 2 Turbo
 
-**Krea** · 2026-06-04 · [[Themes/reliability-performance|Reliability and Performance]] · Launch · [Official source](https://www.krea.ai/docs/changelog) · from [[Releases/Krea/krea-2026-06-04-2026-06-04-introducing-krea-2-turbo-2cac7f20|Introducing Krea 2 Turbo]]
+**Krea** · 2026-06-04 · [[Themes/model-support|Model Support]] · Launch · [Official source](https://www.krea.ai/docs/changelog) · from [[Releases/Krea/krea-2026-06-04-2026-06-04-introducing-krea-2-turbo-2cac7f20|Introducing Krea 2 Turbo]]
+
+Theme classification reviewed: 2026-11-10 · Codex · archived-evidence semantic review. This is not a capability launch-date review.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -74,16 +84,16 @@ type: change
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Reliability and Performance
+## Nearby in Model Support
 
-- Earlier: 2026-06-04 · Cursor · [[Changes/Cursor/2026-06-04-run-correlation-every-send-now-carries-a-platform-generated-requestid-exposed-on|Run correlation: Every send() now carries a platform-generated requestId, exposed…]]
-- Later: 2026-06-04 · Raycast · [[Changes/Raycast/2026-06-04-2-reliability-and-performance-changes-in-raycast-macos-0-63|2 Reliability and Performance changes in Raycast macos 0.63]]
+- Earlier: 2026-06-04 · Codex CLI · [[Changes/Codex CLI/2026-06-04-3-model-support-changes-in-rust-v0-137-0|3 Model Support changes in rust-v0.137.0]]
+- Later: 2026-06-05 · Cline · [[Changes/Cline/2026-06-05-3-model-support-changes-in-v3-88-0|3 Model Support changes in v3.88.0]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 6b2e3dc740654d25139976d691002ad34cfc929f0e0c5faecfd9b477f5660548
+machine_hash: 7726d6b88fb4f579dcf009aa79eb26a20792188ac6053443a1fafba7a823ac38
 product: windsurf
 product_name: Windsurf
 record:
@@ -52,13 +52,19 @@ record:
   source_release: windsurf-2025-04-02-v1-6-1-9d892c6f
   source_type: windsurf_changelog
   theme: memory
+  theme_review:
+    rationale: The archived excerpt supports this product/theme scope.
+    reviewed_on: '2026-11-10'
+    reviewer: Codex · archived-evidence semantic review
+    source_sha256: e209fa3eff8796eeae19f7c2155ff3b578a8b490341bc130e0685bbae1b8a184
+    theme: memory
   title: Improvements to Memories
   type: change
 related_changes:
+- '[[Changes/Cursor/2025-02-19-0-46-9-memory-and-performances-fixes-composer-chat-remembers-your-last-mode-sele|0.46.9:
+  Memory and performances fixes, composer/chat remembers your last mode…]]'
 - '[[Changes/OpenHands/2025-02-24-enable-memory-condensation-from-settings-page-by-csmith49-in-https-github-com-al|Enable
   memory condensation from settings page]]'
-- '[[Changes/LM Studio/2025-03-27-2-memory-and-personalization-changes-in-lm-studio-0-3-14|2
-  Memory and Personalization changes in LM Studio 0.3.14]]'
 - '[[Changes/Midjourney/2025-03-31-we-re-now-in-round-3-of-the-v7-image-rating-party|We''re
   now in ROUND 3 of the V7 image rating party]]'
 source_release: '[[Releases/Windsurf/windsurf-2025-04-02-v1-6-1-9d892c6f|windsurf-2025-04-02-v1-6-1-9d892c6f]]'
@@ -72,6 +78,8 @@ type: change
 # Improvements to Memories
 
 **Windsurf** · 2025-04-02 · [[Themes/memory|Memory and Personalization]] · [Official source](https://docs.devin.ai/desktop/changelog#v1-6-1) · from [[Releases/Windsurf/windsurf-2025-04-02-v1-6-1-9d892c6f|v1.6.1]]
+
+Theme classification reviewed: 2026-11-10 · Codex · archived-evidence semantic review. This is not a capability launch-date review.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -95,7 +103,7 @@ type: change
 
 - [[Changes/Windsurf/2025-04-02-commit-message-generation-beta|Commit Message Generation (Beta)]] · Developer Workflow
 - [[Changes/Windsurf/2025-04-02-improvements-to-windsurf-tab|Improvements to Windsurf Tab]] · Editor Experience
-- [[Changes/Windsurf/2025-04-02-misc|Misc]] · Apps and Integrations
+- [[Changes/Windsurf/2025-04-02-misc|Misc]] · Other changes
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
@@ -108,7 +116,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-20 · ChatGPT · [[Changes/ChatGPT/2023-07-20-we-re-starting-to-roll-out-custom-instructions-giving-you-more-control-over-chat-37833c|Custom instructions are rolling out in beta]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-20 · ChatGPT · [[Changes/ChatGPT/2023-07-20-we-re-starting-to-roll-out-custom-instructions-giving-you-more-control-over-chat-37833c|Custom instructions are rolling out in beta]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

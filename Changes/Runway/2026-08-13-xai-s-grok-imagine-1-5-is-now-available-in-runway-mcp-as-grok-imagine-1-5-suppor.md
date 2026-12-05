@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 80b2afa33d1f6cde76a7acdfa893e9250696b5a22810e0b79b327da74b279dc6
+machine_hash: ca13b405f4c20ceabf2ccb6c22e4720907fea89e13ebee33ead5248b65e80b13
 product: runway
 product_name: Runway
 record:
@@ -60,10 +60,10 @@ record:
   title: Grok Imagine 1.5 Video
   type: change
 related_changes:
-- '[[Changes/Runway/2026-08-05-minimax-hailuo-3-0-is-now-live-on-runway-dev-generate-video-from-text-image-or-v|MiniMax
-  Hailuo 3.0]]'
 - '[[Changes/HeyGen/2026-08-07-we-ve-added-new-customization-options-to-generate-script-with-ai-in-the-ppt-pdf|HeyGen
   adds new customization options to Generate Script with AI in the PPT/PDF…]]'
+- '[[Changes/HeyGen/2026-08-07-when-users-enable-generate-script-with-ai-they-can-now-specify-the-script-s-goal|When
+  users enable Generate Script with AI , they can now specify the script’s goal…]]'
 - '[[Changes/Recraft/2026-08-13-we-ve-added-seedance-2-5-for-video-generation-in-recraft-studio-generate-clips-u|Recraft
   adds Seedance 2.5 for video generation in Recraft Studio]]'
 source_release: '[[Releases/Runway/runway-2026-08-13-2026-08-13-grok-imagine-1-5-video-696a7249|runway-2026-08-13-2026-08-13-grok-imagine-1-5-video-696a7249]]'
@@ -77,6 +77,8 @@ type: change
 # Grok Imagine 1.5 Video
 
 **Runway** · 2026-08-13 · [[Themes/video-generation|Video Generation]] · Launch · [Official source](https://runway.com/changelog) · from [[Releases/Runway/runway-2026-08-13-2026-08-13-grok-imagine-1-5-video-696a7249|Grok Imagine 1.5 Video]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -93,13 +95,13 @@ type: change
 ## Nearby in Video Generation
 
 - Earlier: 2026-08-13 · Recraft · [[Changes/Recraft/2026-08-13-we-ve-added-seedance-2-5-for-video-generation-in-recraft-studio-generate-clips-u|Recraft adds Seedance 2.5 for video generation in Recraft Studio]]
-- Later: 2026-08-24 · Runway · [[Changes/Runway/2026-08-24-wan-3-0-is-now-available-in-runway-in-tool-mode-and-workflows-generate-near-stat|Wan 3.0]]
+- Later: 2026-08-20 · HeyGen · [[Changes/HeyGen/2026-08-20-your-avatar-doesn-t-have-to-be-stuck-with-the-day-you-recorded-it-edit-look-lets|Your avatar doesn't have to be stuck with the day you recorded it]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-10-21 · Descript · [[Changes/Descript/2020-10-21-descript-now-supports-additional-video-editing-features-to-help-you-create-profe|Descript now supports additional video editing features to help you create…]]
+- Earliest classified record in the tracked set (unreviewed): 2020-10-21 · Descript · [[Changes/Descript/2020-10-21-descript-now-supports-additional-video-editing-features-to-help-you-create-profe|Descript now supports additional video editing features to help you create…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

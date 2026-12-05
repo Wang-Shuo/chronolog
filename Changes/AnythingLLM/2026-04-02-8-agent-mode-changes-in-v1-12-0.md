@@ -1,30 +1,20 @@
 ---
 card_id: anythingllm-2026-04-02-2c155e
 date: '2026-04-02'
-description: 'AnythingLLM · 2026-04-02 · Agent Mode: 8 changes in AnythingLLM v1.12.0
+description: 'AnythingLLM · 2026-04-02 · Other changes: 8 changes in AnythingLLM v1.12.0
   — For [Select…'
-diffusion:
-  first_in_tracked: '[[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents,
-    new docs]]'
-  inference: No adoption, equivalence, or causation claim.
-  lag_days: 1001
-  relation: same-theme-chronology
-  role: later-observed
-  scope: tracked-products-only
-  theme: agent-mode
-  tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: af87e5003e485a8488bb3680bb8bef0639a8f5f27fb379e10aa1e3259c16076a
+machine_hash: ba83f218ec542b261e50dd5ee82270123b82a56557277380d71f33e839bee482
 product: anythingllm
 product_name: AnythingLLM
 record:
   card_id: anythingllm-2026-04-02-2c155e
   comparison: ''
   date: '2026-04-02'
-  description: 'AnythingLLM — AnythingLLM v1.12.0: 8 Agent Mode changes'
+  description: 'AnythingLLM — AnythingLLM v1.12.0: 8 other changes'
   evidence:
   - quote: For [Select providers](https://docs.anythingllm.com/features/chat-modes#available-chat-modes)
       that support native tool calling, you no longer need to use `@agent` to use
@@ -55,25 +45,22 @@ record:
   slug: 8-agent-mode-changes-in-v1-12-0
   source_release: anythingllm-2026-04-02-v1-12-0-github-304840982-8a90a2f2
   source_type: github_releases
-  theme: agent-mode
-  title: 8 Agent Mode changes in v1.12.0
+  theme: uncategorized
+  theme_resolution: semantic-boundary-review-v1
+  theme_review_reason: semantic boundary requires source-context review
+  title: 8 other changes in v1.12.0
   type: change
-related_changes:
-- '[[Changes/ElevenLabs/2026-04-01-packages|Packages]]'
-- '[[Changes/ElevenLabs/2026-04-01-new-endpoints|New Endpoints]]'
-- '[[Changes/Gemini CLI/2026-04-01-10-agent-mode-changes-in-v0-36-0|10 Agent Mode
-  changes in v0.36.0]]'
 source_release: '[[Releases/AnythingLLM/anythingllm-2026-04-02-v1-12-0-github-304840982-8a90a2f2|anythingllm-2026-04-02-v1-12-0-github-304840982-8a90a2f2]]'
 source_type: github_releases
-theme: agent-mode
-title: 8 Agent Mode changes in v1.12.0
+theme: uncategorized
+title: 8 other changes in v1.12.0
 type: change
 ---
 
 <!-- chronolog:begin region="header" -->
-# 8 Agent Mode changes in v1.12.0
+# 8 other changes in v1.12.0
 
-**AnythingLLM** · 2026-04-02 · [[Themes/agent-mode|Agent Mode]] · Digest · [Official source](https://github.com/Mintplex-Labs/anything-llm/releases/tag/v1.12.0) · from [[Releases/AnythingLLM/anythingllm-2026-04-02-v1-12-0-github-304840982-8a90a2f2|AnythingLLM v1.12.0]]
+**AnythingLLM** · 2026-04-02 · Other changes · Digest · [Official source](https://github.com/Mintplex-Labs/anything-llm/releases/tag/v1.12.0) · from [[Releases/AnythingLLM/anythingllm-2026-04-02-v1-12-0-github-304840982-8a90a2f2|AnythingLLM v1.12.0]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -102,7 +89,7 @@ Source: https://github.com/Mintplex-Labs/anything-llm/releases/tag/v1.12.0
 ## Also in this release
 
 - [[Changes/AnythingLLM/2026-04-02-2-model-support-changes-in-v1-12-0|2 Model Support changes in v1.12.0]] · Model Support
-- [[Changes/AnythingLLM/2026-04-02-we-have-added-a-new-built-in-agent-for-document-generation-https-docs-anythingll|AnythingLLM adds a new built-in agent for Document…]] · Presentation Creation
+- [[Changes/AnythingLLM/2026-04-02-we-have-added-a-new-built-in-agent-for-document-generation-https-docs-anythingll|AnythingLLM adds a new built-in agent for Document…]] · Files and Data
 - [[Changes/AnythingLLM/2026-04-02-anythingllm-docker-and-desktop-now-support-a-telegram-bot-https-docs-anythingllm|AnythingLLM Docker and Desktop now support a Telegram…]] · Mobile and Desktop
 - [[Changes/AnythingLLM/2026-04-02-2-apps-and-integrations-changes-in-v1-12-0|2 Apps and Integrations changes in v1.12.0]] · Apps and Integrations
 - [[Changes/AnythingLLM/2026-04-02-we-have-added-a-new-feature-called-intelligent-tool-selection-https-docs-anythin|AnythingLLM adds a new feature called Intelligent Tool…]] · Context Window
@@ -113,16 +100,11 @@ Source: https://github.com/Mintplex-Labs/anything-llm/releases/tag/v1.12.0
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Agent Mode
 
-- Earlier: 2026-04-01 · Gemini CLI · [[Changes/Gemini CLI/2026-04-01-10-agent-mode-changes-in-v0-36-0|10 Agent Mode changes in v0.36.0]]
-- Later: 2026-04-02 · Cursor · [[Changes/Cursor/2026-04-02-4-agent-mode-changes-in-3-0|4 Agent Mode changes in 3.0]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
-## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

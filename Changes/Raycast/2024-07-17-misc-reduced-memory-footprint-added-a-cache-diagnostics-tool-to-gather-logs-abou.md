@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: ffaa6a5a747b1d34aaafa1e6560e3a2d14a63a6f56535ec32be1fdeb62d72d17
+machine_hash: 1b7b4328bb78f81d5960b72c3bc4df99e966c7a59727eb532d4f801a1fda808b
 product: raycast
 product_name: Raycast
 record:
@@ -60,6 +60,8 @@ type: change
 # Misc: Reduced memory footprint
 
 **Raycast** · 2024-07-17 · [[Themes/reliability-performance|Reliability and Performance]] · [Official source](https://www.raycast.com/changelog/macos-v1/1-79-0) · from [[Releases/Raycast/raycast-2024-07-17-macos-v1-1-79-0-84546c50|Raycast macos-v1 1.79.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -88,7 +90,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 67e70526396b1cbfb0b20701af609528beeb4d296647218b630be3f442894835
+machine_hash: 4a9e5f0870a18be4dec18e7adb3ea729a19cc74b948fb43719d904a36ad7fd59
 product: raycast
 product_name: Raycast
 record:
@@ -61,6 +61,8 @@ type: change
 # My Schedule: Now you can join Facebook Workplace video calls straight from Raycast
 
 **Raycast** · 2021-06-16 · [[Themes/automation-scheduling|Automation and Scheduling]] · [Official source](https://www.raycast.com/changelog/macos-v1/1-18-0) · from [[Releases/Raycast/raycast-2021-06-16-macos-v1-1-18-0-742e43a1|Raycast macos-v1 1.18.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -89,7 +91,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-change-gain-with-volume-automation|Change gain, with volume automation]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-change-gain-with-volume-automation|Change gain, with volume automation]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

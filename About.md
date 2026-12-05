@@ -2,8 +2,8 @@
 created: '2018-07-09'
 date: '2026-11-06'
 description: Where ChronoLog's data comes from, how official release notes become
-  reviewed Change Cards, what is grouped or skipped, and how to report a problem.
-machine_hash: 8efb2e24358b76cb28c2810cbab2da8d82cefa609f3bb4a05daf23f0d1587d9d
+  dated Change Cards, what is grouped or skipped, and how to report a problem.
+machine_hash: bc7614ed618a00a9934bc1a926916132a9c77fcb5389dd46e1d2a704814bf067
 modified: '2026-11-06'
 publication: active
 tags:
@@ -14,7 +14,7 @@ title: About the data
 # About the data
 
 <!-- chronolog:begin region="intro" -->
-ChronoLog tracks announced changes in 45 products: Aider, AnythingLLM, ChatGPT, Claude, Claude Code, Cline, Codex CLI, Cursor, DeepSeek API, Descript, Devin, Dify, ElevenLabs, Gamma, Gemini, Gemini CLI, GitHub Copilot CLI, Google Antigravity, Granola, HeyGen, Kimi Code, Krea, LM Studio, Lovable, Manus, Microsoft 365 Copilot, Midjourney, Notion, Ollama, Open WebUI, OpenClaw, OpenCode, OpenHands, Qoder, Raycast, Recraft, Replit, Runway, Suno, Superwhisper, Synthesia, Windsurf, Wispr Flow, Z.ai API and v0. It reads official release notes only, turns each release into dated Change Cards and groups them by theme. Every record is reviewed before it is published.
+ChronoLog tracks announced changes in 45 products: Aider, AnythingLLM, ChatGPT, Claude, Claude Code, Cline, Codex CLI, Cursor, DeepSeek API, Descript, Devin, Dify, ElevenLabs, Gamma, Gemini, Gemini CLI, GitHub Copilot CLI, Google Antigravity, Granola, HeyGen, Kimi Code, Krea, LM Studio, Lovable, Manus, Microsoft 365 Copilot, Midjourney, Notion, Ollama, Open WebUI, OpenClaw, OpenCode, OpenHands, Qoder, Raycast, Recraft, Replit, Runway, Suno, Superwhisper, Synthesia, Windsurf, Wispr Flow, Z.ai API and v0. It reads official release notes only, turns each release into dated Change Cards and groups them by theme using automated rules and recorded editorial corrections. An archived card is not, by itself, individually verified capability evidence.
 <!-- chronolog:end -->
 
 ## Sources and coverage
@@ -307,7 +307,7 @@ ChronoLog tracks announced changes in 45 products: Aider, AnythingLLM, ChatGPT, 
 
 ## Review status
 <!-- chronolog:begin region="status" -->
-45 products · 6,008 archived releases · 21,692 tracked changes · 29 themes. Pending theme review: 2,834. Silence alerts: 0. Every generated batch is reviewed in a pull request before it is published.
+45 products · 6,008 archived releases · 21,587 tracked changes · 29 themes. Pending theme review: 2,834. Silence alerts: 0. Individually reviewed theme classifications: 419. Batch validation and pull-request review are distinct from individual semantic review. Theme key moments name the reviewer and review date and disclose the exact archived excerpt and its scope. A Codex review is agent-assisted, not human approval or a fresh check of the upstream page. Automatic classifications appear as unreviewed candidates in a separate folded archive on theme pages; they can still contain errors.
 <!-- chronolog:end -->
 
 ## Glossary
@@ -318,7 +318,9 @@ ChronoLog tracks announced changes in 45 products: Aider, AnythingLLM, ChatGPT, 
 - **Release**: one archived entry of an official changelog or release page; its page lists the cards tracked from it.
 - **Theme**: a category from a fixed vocabulary that groups cards across products.
 - **Era**: a reviewed phase of one product's history, bounded by cited releases.
-- **Key moments**: on a theme page, the cards an editor selected; until then up to 12 per product are chosen automatically from launches and standalone announcements, one per quarter first and never two from one release.
+- **Key moments**: capability evidence individually reviewed against archived official excerpts, with an announcement date, capability description, scope and named reviewer. Missing or changed evidence is excluded; automatic candidates are not shown as verified.
+- **Earliest reviewed evidence**: the earliest selected review for that product and theme, not a launch date or proof of market leadership. **Not verified** means no such review is selected.
+- **Earliest classified record**: the first automatic theme match in the archive. It may be a fix or digest and is kept separate from reviewed capability evidence.
 - **Cadence**: releases per month on a product page. *Quiet* means each of the last two months had fewer than half the product's average monthly releases; *silent* means no release in the last two months, which also raises a silence alert.
 - **Tracked products only**: comparisons and "earliest" statements cover only the tracked products, not the wider market.
 - **Candidate line**: a line of release text that could become part of a card; Markdown headings, code samples and very short lines are not counted. "Tracked N cards from M candidate lines" compares the cards kept with these lines.

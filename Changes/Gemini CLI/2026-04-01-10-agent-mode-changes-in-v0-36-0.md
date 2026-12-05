@@ -1,31 +1,20 @@
 ---
 card_id: gemini-cli-2026-04-01-af43a3
 date: '2026-04-01'
-description: 'Gemini CLI · 2026-04-01 · Agent Mode: 10 changes in Release v0.36.0
-  — feat(core): multi-registry architecture and tool filtering for subagents by @akh64bit
-  in…'
-diffusion:
-  first_in_tracked: '[[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents,
-    new docs]]'
-  inference: No adoption, equivalence, or causation claim.
-  lag_days: 1000
-  relation: same-theme-chronology
-  role: later-observed
-  scope: tracked-products-only
-  theme: agent-mode
-  tracked_products_count: 45
+description: 'Gemini CLI · 2026-04-01 · Other changes: 10 changes in Release v0.36.0
+  — feat(core): multi-registry architecture and tool filtering for subagents by @akh64bit…'
 evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 71245bc9296f4ac00beace698891aff16e706cac7e1b5d07e05677587e50f3a3
+machine_hash: 86c259fb3faf85c940c5a3368ff5d0f65e264aeb617ba8d1cb9202a628220a65
 product: gemini-cli
 product_name: Gemini CLI
 record:
   card_id: gemini-cli-2026-04-01-af43a3
   comparison: ''
   date: '2026-04-01'
-  description: 'Gemini CLI — Release v0.36.0: 10 Agent Mode changes'
+  description: 'Gemini CLI — Release v0.36.0: 10 other changes'
   evidence:
   - quote: 'feat(core): multi-registry architecture and tool filtering for subagents
       by @akh64bit in https://github.com/google-gemini/gemini-cli/pull/22712'
@@ -64,24 +53,22 @@ record:
   slug: 10-agent-mode-changes-in-v0-36-0
   source_release: gemini-cli-2026-04-01-v0-36-0-github-304395807-bc719eb1
   source_type: github_releases
-  theme: agent-mode
-  title: 10 Agent Mode changes in v0.36.0
+  theme: uncategorized
+  theme_resolution: semantic-boundary-review-v1
+  theme_review_reason: semantic boundary requires source-context review
+  title: 10 other changes in v0.36.0
   type: change
-related_changes:
-- '[[Changes/ElevenLabs/2026-04-01-elevenagents|ElevenAgents]]'
-- '[[Changes/ElevenLabs/2026-04-01-packages|Packages]]'
-- '[[Changes/ElevenLabs/2026-04-01-new-endpoints|New Endpoints]]'
 source_release: '[[Releases/Gemini CLI/gemini-cli-2026-04-01-v0-36-0-github-304395807-bc719eb1|gemini-cli-2026-04-01-v0-36-0-github-304395807-bc719eb1]]'
 source_type: github_releases
-theme: agent-mode
-title: 10 Agent Mode changes in v0.36.0
+theme: uncategorized
+title: 10 other changes in v0.36.0
 type: change
 ---
 
 <!-- chronolog:begin region="header" -->
-# 10 Agent Mode changes in v0.36.0
+# 10 other changes in v0.36.0
 
-**Gemini CLI** · 2026-04-01 · [[Themes/agent-mode|Agent Mode]] · Digest · [Official source](https://github.com/google-gemini/gemini-cli/releases/tag/v0.36.0) · from [[Releases/Gemini CLI/gemini-cli-2026-04-01-v0-36-0-github-304395807-bc719eb1|Release v0.36.0]]
+**Gemini CLI** · 2026-04-01 · Other changes · Digest · [Official source](https://github.com/google-gemini/gemini-cli/releases/tag/v0.36.0) · from [[Releases/Gemini CLI/gemini-cli-2026-04-01-v0-36-0-github-304395807-bc719eb1|Release v0.36.0]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -116,7 +103,6 @@ Source: https://github.com/google-gemini/gemini-cli/releases/tag/v0.36.0
 - [[Changes/Gemini CLI/2026-04-01-3-memory-and-personalization-changes-in-v0-36-0|3 Memory and Personalization changes in v0.36.0]] · Memory and Personalization
 - [[Changes/Gemini CLI/2026-04-01-7-safety-and-privacy-changes-in-v0-36-0|7 Safety and Privacy changes in v0.36.0]] · Safety and Privacy
 - [[Changes/Gemini CLI/2026-04-01-feat-core-implement-strict-macos-sandboxing-using-seatbelt-allowlist-by-ehedlund|feat(core): implement strict macOS sandboxing using Seatbelt allowlist]] · Mobile and Desktop
-- [[Changes/Gemini CLI/2026-04-01-7-model-support-changes-in-v0-36-0|7 Model Support changes in v0.36.0]] · Model Support
 - [[Changes/Gemini CLI/2026-04-01-test-core-migrate-hook-tests-to-scheduler-by-abhipatel12-in-https-github-com-goo|test(core): migrate hook tests to scheduler]] · Automation and Scheduling
 - [[Changes/Gemini CLI/2026-04-01-feat-core-cap-jit-context-upward-traversal-at-git-root-by-sandytao520-in-https-g|feat(core): cap JIT context upward traversal at git root]] · Context Window
 - [[Changes/Gemini CLI/2026-04-01-5-apps-and-integrations-changes-in-v0-36-0|5 Apps and Integrations changes in v0.36.0]] · Apps and Integrations
@@ -126,19 +112,15 @@ Source: https://github.com/google-gemini/gemini-cli/releases/tag/v0.36.0
 - [[Changes/Gemini CLI/2026-04-01-3-developer-workflow-changes-in-v0-36-0|3 Developer Workflow changes in v0.36.0]] · Developer Workflow
 - [[Changes/Gemini CLI/2026-04-01-perf-cli-background-ide-client-to-speed-up-initialization-by-sehoon38-in-https-g|perf(cli): background IDE client to speed up initialization]] · Reliability and Performance
 - [[Changes/Gemini CLI/2026-04-01-53-other-changes-in-v0-36-0|53 other changes in v0.36.0]] · Other changes
+- [[Changes/Gemini CLI/2026-04-01-7-model-support-changes-in-v0-36-0|7 other changes in v0.36.0]] · Other changes
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Agent Mode
 
-- Earlier: 2026-04-01 · ElevenLabs · [[Changes/ElevenLabs/2026-04-01-new-endpoints|New Endpoints]]
-- Later: 2026-04-02 · AnythingLLM · [[Changes/AnythingLLM/2026-04-02-8-agent-mode-changes-in-v1-12-0|8 Agent Mode changes in v1.12.0]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
-## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

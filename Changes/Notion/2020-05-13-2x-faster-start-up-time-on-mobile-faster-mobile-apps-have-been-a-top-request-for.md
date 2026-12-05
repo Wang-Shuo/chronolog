@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 28ef516fc8a68e776cd8d1f5e403386a9b2b41d162b4550c0ab4443b5d6e9dac
+machine_hash: 5a58167e7eba3b286020384a0762784d5a474550d8ffcdf4259c762844765fca
 product: notion
 product_name: Notion
 record:
@@ -78,6 +78,8 @@ type: change
 # 2x faster start up time on mobile 💪 Faster mobile apps have been a top request…
 
 **Notion** · 2020-05-13 · [[Themes/reliability-performance|Reliability and Performance]] · [Official source](https://www.notion.com/releases/2020-05-13) · from [[Releases/Notion/notion-2020-05-13-https-www-notion-com-releases-2020-05-13-67360e23|Faster mobile start up time]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -104,7 +106,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

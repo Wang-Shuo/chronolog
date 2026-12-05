@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: change
-machine_hash: 98eba4949b149a27e50ec7daad2be3d1d69a8baf1efb3bd6a8209a51a37a41d6
+machine_hash: b29a8da811f642bb7ef46506be1f0f2fb0ddde53f5eb13599f772a6fb0a12441
 product: cursor
 product_name: Cursor
 record:
@@ -60,6 +60,8 @@ type: change
 # The Agent SDK is generally available today
 
 **Cursor** · 2026-10-20 · [[Themes/agent-mode|Agent Mode]] · [Official source](https://cursor.com/changelog/agent-sdk) · from [[Releases/Cursor/cursor-2026-10-20-agent-sdk-https-cursor-com-changelog-agent-sdk-00fcb04c|Agent SDK]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -88,7 +90,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

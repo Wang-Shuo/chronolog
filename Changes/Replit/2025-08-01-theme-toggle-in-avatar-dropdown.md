@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 5a20949db559290a8403b49d54aa45639ca70437b459d4b57d112bd295dee473
+machine_hash: 07778df02d4dec7a5f27cf189f633b1bbb6c60a2e34d6bf3c2e10a78cf776116
 product: replit
 product_name: Replit
 record:
@@ -60,6 +60,8 @@ type: change
 # Theme toggle in avatar dropdown
 
 **Replit** · 2025-08-01 · [[Themes/interface-experience|Interface Experience]] · Launch · [Official source](https://docs.replit.com/updates/2025/08/01/changelog) · from [[Releases/Replit/replit-2025-08-01-2025-08-01-3bbceb1a|Replit updates — 2025-08-01]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -85,7 +87,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

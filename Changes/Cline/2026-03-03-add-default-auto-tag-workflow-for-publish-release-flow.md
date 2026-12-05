@@ -7,7 +7,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 7c290dd65158ca97d1b27853e06d9d90a08164a923ddab66d6127f891aa5748e
+machine_hash: 60450a001d79b82d02312b16b32d4c13059b7d532c35d62032b9b35fe8cdd58c
 product: cline
 product_name: Cline
 record:
@@ -57,7 +57,7 @@ type: change
 
 - [[Changes/Cline/2026-03-03-restore-gpt-oss-native-file-editing-on-openai-compatible-models|Restore GPT-OSS native file editing on OpenAI-compatible models]] · Model Support
 - [[Changes/Cline/2026-03-03-trigger-auto-compaction-on-openrouter-context-overflow-errors|Trigger auto-compaction on OpenRouter context overflow errors]] · Context Window
-- [[Changes/Cline/2026-03-03-add-user-agent-header-to-requests-sent-to-the-cline-backend|Add User-Agent header to requests sent to the Cline backend]] · Agent Mode
+- [[Changes/Cline/2026-03-03-add-user-agent-header-to-requests-sent-to-the-cline-backend|Add User-Agent header to requests sent to the Cline backend]] · Reliability and Performance
 - [[Changes/Cline/2026-03-03-3-apps-and-integrations-changes-in-v3-69-0|3 Apps and Integrations changes in v3.69.0]] · Apps and Integrations
 - [[Changes/Cline/2026-03-03-prevent-chinese-filename-escaping-in-diff-view|Prevent Chinese filename escaping in diff view]] · Editor Experience
 - [[Changes/Cline/2026-03-03-retry-nested-git-restore-and-prevent-silent-git-disabled-leftovers-in-checkpoint|Retry nested git restore and prevent silent .git_disabled leftovers in checkpoints]] · Developer Workflow

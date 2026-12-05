@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 87d33dcc1ec62d0d75771c62ba3216f67fa7110da20ef6551128b050077b3d3a
+machine_hash: b74460ed432d0099188c620540b8071644ced8d5a265f0a1dc51747c940e1bef
 product: lm-studio
 product_name: LM Studio
 record:
@@ -63,6 +63,8 @@ type: change
 # Use the new "Visualize accepted draft tokens" feature to watch speculative decoding…
 
 **LM Studio** · 2025-02-18 · [[Themes/context-window|Context Window]] · [Official source](https://lmstudio.ai/changelog/lmstudio/lmstudio-v0.3.10) · from [[Releases/LM Studio/lm-studio-2025-02-18-0-3-10-4e03c834|LM Studio 0.3.10]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -75,10 +77,10 @@ type: change
 ## Also in this release
 
 - [[Changes/LM Studio/2025-02-18-new-speculative-decoding-for-llama-cpp-and-mlx-models|New: 🔮 Speculative Decoding!]] · Model Support
+- [[Changes/LM Studio/2025-02-18-new-runtime-cmd-ctrl-shift-r-page-ui|New: Runtime (cmd/ctrl + shift + R) page UI]] · Interface Experience
 - [[Changes/LM Studio/2025-02-18-speculative-decoding-is-a-technique-that-can-speed-up-token-generation-by-up-to|Speculative Decoding is a technique that can speed up token generation by up…]] · Reliability and Performance
 - [[Changes/LM Studio/2025-02-18-6-model-support-changes-in-lm-studio-0-3-10|6 Model Support changes in LM Studio 0.3.10]] · Model Support
 - [[Changes/LM Studio/2025-02-18-turn-on-in-chat-sidebar|Turn on in chat sidebar]] · Interface Experience
-- [[Changes/LM Studio/2025-02-18-new-runtime-cmd-ctrl-shift-r-page-ui|New: Runtime (cmd/ctrl + shift + R) page UI]] · Other changes
 - [[Changes/LM Studio/2025-02-18-10-other-changes-in-lm-studio-0-3-10|10 other changes in LM Studio 0.3.10]] · Other changes
 - [[Changes/LM Studio/2025-02-18-new-chat-appearance-expand-chat-container-to-window-width-option|New: Chat Appearance  "Expand chat container to window width" option]] · Other changes
 <!-- chronolog:end -->
@@ -93,7 +95,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

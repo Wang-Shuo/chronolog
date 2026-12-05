@@ -1,24 +1,24 @@
 ---
 card_id: elevenlabs-2025-03-31-dd0d99
 date: '2025-03-31'
-description: 'ElevenLabs · 2025-03-31 · Model Support: **Opus format support**: Added
-  support for Opus format with 48kHz sample rate across multiple bitrates (32-192
+description: 'ElevenLabs · 2025-03-31 · Voice and Audio: **Opus format support**:
+  Added support for Opus format with 48kHz sample rate across multiple bitrates (32-192
   kbps).'
 diffusion:
-  first_in_tracked: '[[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We
-    made more improvements to the ChatGPT model!]]'
+  first_in_tracked: '[[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support
+    for Inline Notes]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 812
+  lag_days: 2457
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
-  theme: model-support
+  theme: voice
   tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 440fd225ed9f26d964e82cf13ae91b7f465f2b4529bfe030b73504c30d6060b2
+machine_hash: b54f0085605461ad21fa9c33bec3c3782e9b6e3ffaec1f3e06ebde313ebad615
 product: elevenlabs
 product_name: ElevenLabs
 record:
@@ -46,20 +46,17 @@ record:
   slug: text-to-speech
   source_release: elevenlabs-2025-03-31-2025-03-31-b6761e84
   source_type: elevenlabs_changelog
-  theme: model-support
-  theme_matches: []
-  theme_resolution: manual-semantic-rule-v2
+  theme: voice
+  theme_resolution: semantic-boundary-review-v1
   title: Text to speech
   type: change
 related_changes:
-- '[[Changes/LM Studio/2025-03-27-7-model-support-changes-in-lm-studio-0-3-14|7 Model
-  Support changes in LM Studio 0.3.14]]'
-- '[[Changes/Midjourney/2025-03-30-please-note|Please Note]]'
-- '[[Changes/Aider/2025-03-31-3-model-support-changes-in-v0-80-0|3 Model Support changes
-  in v0.80.0]]'
+- '[[Changes/ElevenLabs/2025-03-31-elevencreative-studio|ElevenCreative Studio]]'
+- '[[Changes/ElevenLabs/2025-03-31-voices|Voices]]'
+- '[[Changes/ElevenLabs/2025-03-31-voices-937176|Voices]]'
 source_release: '[[Releases/ElevenLabs/elevenlabs-2025-03-31-2025-03-31-b6761e84|elevenlabs-2025-03-31-2025-03-31-b6761e84]]'
 source_type: elevenlabs_changelog
-theme: model-support
+theme: voice
 title: Text to speech
 type: change
 ---
@@ -67,7 +64,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # Text to speech
 
-**ElevenLabs** · 2025-03-31 · [[Themes/model-support|Model Support]] · Launch · [Official source](https://elevenlabs.io/docs/changelog/2025/3/31) · from [[Releases/ElevenLabs/elevenlabs-2025-03-31-2025-03-31-b6761e84|ElevenLabs updates — 2025-03-31]]
+**ElevenLabs** · 2025-03-31 · [[Themes/voice|Voice and Audio]] · Launch · [Official source](https://elevenlabs.io/docs/changelog/2025/3/31) · from [[Releases/ElevenLabs/elevenlabs-2025-03-31-2025-03-31-b6761e84|ElevenLabs updates — 2025-03-31]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -90,16 +89,16 @@ type: change
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Model Support
+## Nearby in Voice and Audio
 
-- Earlier: 2025-03-31 · Aider · [[Changes/Aider/2025-03-31-3-model-support-changes-in-v0-80-0|3 Model Support changes in v0.80.0]]
-- Later: 2025-03-31 · Midjourney · [[Changes/Midjourney/2025-03-31-please-note|Please Note]]
+- Earlier: 2025-03-27 · Raycast · [[Changes/Raycast/2025-03-27-there-are-new-system-commands-for-controlling-audio-playback|There are new system commands for controlling audio playback]]
+- Later: 2025-04-07 · ElevenLabs · [[Changes/ElevenLabs/2025-04-07-new-endpoints|New Endpoints]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

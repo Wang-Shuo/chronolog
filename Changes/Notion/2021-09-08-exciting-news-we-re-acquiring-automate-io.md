@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: ed0de07a60488d6ac94f1a94d1f11efc6e90f880efd51c67d0ef1dc2e6981190
+machine_hash: 9cc4672c1efa5c984b7a89ab901a69eabda6102ba7babfedd3c17df57a263000
 product: notion
 product_name: Notion
 record:
@@ -63,6 +63,8 @@ type: change
 # Exciting news! We're acquiring Automate.io!
 
 **Notion** · 2021-09-08 · [[Themes/automation-scheduling|Automation and Scheduling]] · Launch · [Official source](https://www.notion.com/releases/2021-09-08) · from [[Releases/Notion/notion-2021-09-08-https-www-notion-com-releases-2021-09-08-cd974219|Acquiring Automate.io]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -76,7 +78,7 @@ type: change
 <!-- chronolog:begin region="context" -->
 ## Also in this release
 
-- [[Changes/Notion/2021-09-08-on-ios-you-can-now-close-your-mobile-keyboard-by-swiping-it-down|On iOS, you can now close your mobile keyboard by swiping it down]] · Mobile and Desktop
+- [[Changes/Notion/2021-09-08-on-ios-you-can-now-close-your-mobile-keyboard-by-swiping-it-down|On iOS, you can now close your mobile keyboard by swiping it down]] · Interface Experience
 - [[Changes/Notion/2021-09-08-now-it-s-much-easier-to-download-copy-share-images-from-ios-while-you-re-on-the|Now it's much easier to download, copy & share images from iOS while you're on the go]] · Interface Experience
 - [[Changes/Notion/2021-09-08-pages-load-faster-on-android|Pages load faster on Android 📈]] · Reliability and Performance
 - [[Changes/Notion/2021-09-08-better-url-properties-in-databases|Better URL properties in databases]] · Editor Experience
@@ -94,7 +96,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-change-gain-with-volume-automation|Change gain, with volume automation]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-change-gain-with-volume-automation|Change gain, with volume automation]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

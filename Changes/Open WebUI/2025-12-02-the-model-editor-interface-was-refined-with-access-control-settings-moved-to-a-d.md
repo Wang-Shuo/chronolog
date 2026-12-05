@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 5a5a91cd1157d6260f522fcc59d0680e831a1c996390c23ea0cc3affb47ab4d4
+machine_hash: 3b98d072c8eba2abc9788cbbfac358f4fadf43e310478cb406e0aab0264c3088
 product: open-webui
 product_name: Open WebUI
 record:
@@ -80,6 +80,8 @@ type: change
 # 🎨 The model editor interface was refined with access control settings moved…
 
 **Open WebUI** · 2025-12-02 · [[Themes/editor-experience|Editor Experience]] · [Official source](https://github.com/open-webui/open-webui/releases/tag/v0.6.41) · from [[Releases/Open WebUI/open-webui-2025-12-02-v0-6-41-github-266904152-3dfc9f25|v0.6.41]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -117,7 +119,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

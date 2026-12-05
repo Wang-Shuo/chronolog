@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 45f77be21fa5191d6b829ce5fcee458ec4eee3f6c97e033460ebbcf9208aee14
+machine_hash: ed35273f45e577c97efc5d1d354ad6f38bd3ed6ad0168617ae9df121baf51722
 product: gemini-cli
 product_name: Gemini CLI
 record:
@@ -63,6 +63,8 @@ type: change
 # 4 Interface Experience changes in v0.27.0
 
 **Gemini CLI** · 2026-02-04 · [[Themes/interface-experience|Interface Experience]] · Digest · [Official source](https://github.com/google-gemini/gemini-cli/releases/tag/v0.27.0) · from [[Releases/Gemini CLI/gemini-cli-2026-02-04-v0-27-0-github-282779403-9d866835|Release v0.27.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,9 +89,9 @@ Source: https://github.com/google-gemini/gemini-cli/releases/tag/v0.27.0
 - [[Changes/Gemini CLI/2026-02-04-security-hooks-wrap-hook-injected-context-in-distinct-xml-tags-by-yunaseoul-in-h|security(hooks): Wrap hook-injected context in distinct XML tags]] · Safety and Privacy
 - [[Changes/Gemini CLI/2026-02-04-4-editor-experience-changes-in-v0-27-0|4 Editor Experience changes in v0.27.0]] · Editor Experience
 - [[Changes/Gemini CLI/2026-02-04-3-automation-and-scheduling-changes-in-v0-27-0|3 Automation and Scheduling changes in v0.27.0]] · Automation and Scheduling
-- [[Changes/Gemini CLI/2026-02-04-6-model-support-changes-in-v0-27-0|6 Model Support changes in v0.27.0]] · Model Support
 - [[Changes/Gemini CLI/2026-02-04-15-agent-mode-changes-in-v0-27-0|15 Agent Mode changes in v0.27.0]] · Agent Mode
 - [[Changes/Gemini CLI/2026-02-04-72-other-changes-in-v0-27-0|72 other changes in v0.27.0]] · Other changes
+- [[Changes/Gemini CLI/2026-02-04-6-model-support-changes-in-v0-27-0|6 other changes in v0.27.0]] · Other changes
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
@@ -102,7 +104,7 @@ Source: https://github.com/google-gemini/gemini-cli/releases/tag/v0.27.0
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

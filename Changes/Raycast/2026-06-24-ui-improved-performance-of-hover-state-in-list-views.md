@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: d2c9b5656daefd24b00273b76a35247bc3aba2d20d293f2d5b53bdedc0578903
+machine_hash: 03612af3f76d96d132c1890d27b1defd9fc94d7b6bff7b91a778586e24f6caaf
 product: raycast
 product_name: Raycast
 record:
@@ -58,6 +58,8 @@ type: change
 # UI : Improved performance of hover state in list views
 
 **Raycast** · 2026-06-24 · [[Themes/reliability-performance|Reliability and Performance]] · [Official source](https://www.raycast.com/changelog/macos/0-66) · from [[Releases/Raycast/raycast-2026-06-24-macos-0-66-e0c34a97|Raycast macos 0.66]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,7 +89,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

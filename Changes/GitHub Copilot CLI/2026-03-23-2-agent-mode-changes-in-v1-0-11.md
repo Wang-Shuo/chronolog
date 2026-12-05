@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 9b5c84773065a8119c177241fbb6c2a44edcea0bf2be85dff606d8ba66507757
+machine_hash: f24e3897dc380f3e98e45d15ddde05a620e1441c1089fe0346ee069514fb8d7b
 product: github-copilot-cli
 product_name: GitHub Copilot CLI
 record:
@@ -45,8 +45,7 @@ record:
   title: 2 Agent Mode changes in v1.0.11
   type: change
 related_changes:
-- '[[Changes/OpenCode/2026-03-22-ui-ux-improvements-agent-skill-ordering-more-consistent-ai-responses-with-improv|UI/UX
-  Improvements Agent & Skill Ordering]]'
+- '[[Changes/ElevenLabs/2026-03-23-ios-sdk|iOS SDK]]'
 - '[[Changes/ElevenLabs/2026-03-23-elevenagents|ElevenAgents]]'
 - '[[Changes/ElevenLabs/2026-03-23-python-sdk|Python SDK]]'
 source_release: '[[Releases/GitHub Copilot CLI/github-copilot-cli-2026-03-23-v1-0-11-github-300392949-b4741619|github-copilot-cli-2026-03-23-v1-0-11-github-300392949-b4741619]]'
@@ -60,6 +59,8 @@ type: change
 # 2 Agent Mode changes in v1.0.11
 
 **GitHub Copilot CLI** · 2026-03-23 · [[Themes/agent-mode|Agent Mode]] · Digest · [Official source](https://github.com/github/copilot-cli/releases/tag/v1.0.11) · from [[Releases/GitHub Copilot CLI/github-copilot-cli-2026-03-23-v1-0-11-github-300392949-b4741619|1.0.11]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,13 +87,13 @@ Source: https://github.com/github/copilot-cli/releases/tag/v1.0.11
 ## Nearby in Agent Mode
 
 - Earlier: 2026-03-23 · ElevenLabs · [[Changes/ElevenLabs/2026-03-23-python-sdk|Python SDK]]
-- Later: 2026-03-24 · Gemini CLI · [[Changes/Gemini CLI/2026-03-24-10-agent-mode-changes-in-v0-35-0|10 Agent Mode changes in v0.35.0]]
+- Later: 2026-03-24 · Microsoft 365 Copilot · [[Changes/Microsoft 365 Copilot/2026-03-24-copilot-chat-recommends-installed-agents-windows-web-microsoft-365-copilot-exten|Copilot Chat recommends installed agents Windows…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 8f1ce823537db5a7877265a6db322cc8de280774cae91c514e85589a343ca890
+machine_hash: c7d5033b5a548a2a74a2d7a62c76347538c4ebaf2ac0576cb93415a8b9da37ad
 product: codex-cli
 product_name: Codex CLI
 record:
@@ -180,6 +180,8 @@ type: change
 # 56 Apps and Integrations changes in rust-v0.131.0
 
 **Codex CLI** · 2026-05-18 · [[Themes/apps-integrations|Apps and Integrations]] · Digest · [Official source](https://github.com/openai/codex/releases/tag/rust-v0.131.0) · from [[Releases/Codex CLI/codex-cli-2026-05-18-rust-v0-131-0-github-324452638-5f16ff1d|0.131.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -321,13 +323,13 @@ Source: https://github.com/openai/codex/releases/tag/rust-v0.131.0
 ## Nearby in Apps and Integrations
 
 - Earlier: 2026-05-17 · Devin · [[Changes/Devin/2026-05-17-tavily-mcp-in-marketplace|Tavily MCP in Marketplace]]
-- Later: 2026-05-18 · ElevenLabs · [[Changes/ElevenLabs/2026-05-18-sdk-releases|SDK Releases]]
+- Later: 2026-05-18 · Lovable · [[Changes/Lovable/2026-05-18-lovable-mcp-server-research-preview|Lovable MCP server (research preview)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

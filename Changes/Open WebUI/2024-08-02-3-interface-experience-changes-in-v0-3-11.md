@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 5292175ec6a393457c727c25fee876c3f9b32c495a5cc4e52ff451a671894b1c
+machine_hash: 017ad75870b17752b00a904625efdcb332e5740dff8952556b1e283adece1165
 product: open-webui
 product_name: Open WebUI
 record:
@@ -65,6 +65,8 @@ type: change
 # 3 Interface Experience changes in v0.3.11
 
 **Open WebUI** · 2024-08-02 · [[Themes/interface-experience|Interface Experience]] · Digest · [Official source](https://github.com/open-webui/open-webui/releases/tag/v0.3.11) · from [[Releases/Open WebUI/open-webui-2024-08-02-v0-3-11-github-168514684-1f88ba87|v0.3.11]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -102,7 +104,7 @@ Source: https://github.com/open-webui/open-webui/releases/tag/v0.3.11
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

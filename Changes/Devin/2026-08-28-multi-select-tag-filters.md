@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: ec8a4a631293b5f41a32278cd6f70cc7e29dc37e9ad4db98ccdc29095d6fae69
+machine_hash: adca630981591004bc358713e8d87c9813526bd10fc9256ba8a8b8239344db89
 product: devin
 product_name: Devin
 record:
@@ -59,6 +59,8 @@ type: change
 # Multi-Select Tag Filters
 
 **Devin** · 2026-08-28 · [[Themes/interface-experience|Interface Experience]] · Launch · [Official source](https://docs.devin.ai/release-notes/2026) · from [[Releases/Devin/devin-2026-08-28-2026-08-28-1fac4f32|Devin updates — 2026-08-28]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -70,7 +72,7 @@ type: change
 <!-- chronolog:begin region="context" -->
 ## Also in this release
 
-- [[Changes/Devin/2026-08-28-new-org-permission-manage-personal-automations|New Org Permission: Manage Personal Automations]] · Safety and Privacy
+- [[Changes/Devin/2026-08-28-new-org-permission-manage-personal-automations|New Org Permission: Manage Personal Automations]] · Enterprise and Administration
 - [[Changes/Devin/2026-08-28-code-scan-history|Code Scan History]] · Pricing Model
 - [[Changes/Devin/2026-08-28-split-editor-groups-in-the-session-workspace|Split Editor Groups in the Session Workspace]] · Editor Experience
 - [[Changes/Devin/2026-08-28-authentication|Authentication]] · Account and Access
@@ -89,7 +91,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

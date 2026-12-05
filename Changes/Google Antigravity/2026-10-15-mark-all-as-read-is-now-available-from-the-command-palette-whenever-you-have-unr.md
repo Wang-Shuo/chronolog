@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 48ec87f96d5afc35eb9589019b97b0335175480fc5b5b0fcf8ebe22a5bf9e350
+machine_hash: f83a2c90f9e239c0006a580076d43e3200244d31a8f721ae943052b287913142
 product: google-antigravity
 product_name: Google Antigravity
 record:
@@ -64,6 +64,8 @@ type: change
 # Mark All as Read is now available from the command palette whenever you have unread…
 
 **Google Antigravity** · 2026-10-15 · [[Themes/developer-workflow|Developer Workflow]] · Launch · [Official source](https://antigravity.google/releases?tab=hub&version=2.24.0) · from [[Releases/Google Antigravity/google-antigravity-2026-10-15-rel-hub-2-24-0-5fa4845f|HUB v2.24.0 — Redesigned side panel, /compact, and model choice for automations]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -96,7 +98,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
+- Earliest classified record in the tracked set (unreviewed): 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 229ba497c31142f4a72ece5aff59e7ce34e369b985b4293046986cc1bbaf85fa
+machine_hash: ede4476422041aeb1b6adeaa63255db6da65a497bfc6a18d37d2dc6b8b7d6471
 product: opencode
 product_name: OpenCode
 record:
@@ -67,6 +67,8 @@ type: change
 # Terminal Add fullscreen view to permission prompt
 
 **OpenCode** · 2026-01-13 · [[Themes/safety-privacy|Safety and Privacy]] · [Official source](https://opencode.ai/changelog/v1.1.18) · from [[Releases/OpenCode/opencode-2026-01-13-v1-1-18-cff70fb0|v1.1.18]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -91,7 +93,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

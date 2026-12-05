@@ -1,24 +1,23 @@
 ---
 card_id: claude-code-2026-09-17-a922c8
 date: '2026-09-17'
-description: 'Claude Code · 2026-09-17 · Model Support: Added a send-now key (ctrl+enter,
-  or ctrl+x ctrl+s) that interrupts the current turn and sends all queued messages
-  at…'
+description: 'Claude Code · 2026-09-17 · Interface Experience: Added a send-now key
+  (ctrl+enter, or ctrl+x ctrl+s) that interrupts the current turn and sends all queued…'
 diffusion:
-  first_in_tracked: '[[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We
-    made more improvements to the ChatGPT model!]]'
+  first_in_tracked: '[[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed
+    Sidebar]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 1347
+  lag_days: 2713
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
-  theme: model-support
+  theme: interface-experience
   tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: cf475eb71fb900a315d2940a112ce139b8e386f522b1ac34eedba6b777d6a72a
+machine_hash: c93858095819196891ddf4657174f041bf1414411273fbb621487d960107f52b
 product: claude-code
 product_name: Claude Code
 record:
@@ -43,19 +42,27 @@ record:
   slug: added-a-send-now-key-ctrl-enter-or-ctrl-x-ctrl-s-that-interrupts-the-current-tur
   source_release: claude-code-2026-09-17-v2-1-275-github-391032307-12ccfafd
   source_type: github_releases
-  theme: model-support
+  theme: interface-experience
+  theme_resolution: evidence-bound-semantic-review-v1
+  theme_review:
+    rationale: The send-now key and queued-message colors change input interaction.
+    reviewed_on: '2026-11-10'
+    reviewer: Codex · archived-evidence semantic review
+    source_sha256: 1b113d7fac5f6f83c7ae34c7c87d12af478acc34f456b8d5b085fc6da4920709
+    theme: interface-experience
   title: Added a send-now key (ctrl+enter, or ctrl+x ctrl+s) that interrupts the current
     turn…
   type: change
 related_changes:
-- '[[Changes/Krea/2026-09-16-org-wide-usage-reporting|Org-wide Usage reporting]]'
-- '[[Changes/OpenHands/2026-09-16-feat-add-gpt-6-astra-model-support-by-neubig-in-https-github-com-openhands-openh|feat:
-  add GPT-6 Astra model support]]'
-- '[[Changes/Claude Code/2026-09-17-2-model-support-changes-in-v2-1-274|2 Model Support
-  changes in v2.1.274]]'
+- '[[Changes/Midjourney/2026-09-16-mobile-tablet-a-starter-pass-here-pages-use-the-full-width-nothing-hides-behind|MOBILE/TABLET
+  A starter pass here]]'
+- '[[Changes/OpenHands/2026-09-16-2-interface-experience-changes-in-v1-19-0|2 Interface
+  Experience changes in v1.19.0]]'
+- '[[Changes/ChatGPT/2026-09-17-chatgpt-is-now-available-in-microsoft-word-you-can-draft-from-notes-summarize-a-4c7506|ChatGPT
+  for Word]]'
 source_release: '[[Releases/Claude Code/claude-code-2026-09-17-v2-1-275-github-391032307-12ccfafd|claude-code-2026-09-17-v2-1-275-github-391032307-12ccfafd]]'
 source_type: github_releases
-theme: model-support
+theme: interface-experience
 title: Added a send-now key (ctrl+enter, or ctrl+x ctrl+s) that interrupts the current
   turn…
 type: change
@@ -64,7 +71,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # Added a send-now key (ctrl+enter, or ctrl+x ctrl+s) that interrupts the current turn…
 
-**Claude Code** · 2026-09-17 · [[Themes/model-support|Model Support]] · [Official source](https://github.com/anthropics/claude-code/releases/tag/v2.1.275) · from [[Releases/Claude Code/claude-code-2026-09-17-v2-1-275-github-391032307-12ccfafd|v2.1.275]]
+**Claude Code** · 2026-09-17 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://github.com/anthropics/claude-code/releases/tag/v2.1.275) · from [[Releases/Claude Code/claude-code-2026-09-17-v2-1-275-github-391032307-12ccfafd|v2.1.275]]
+
+Theme classification reviewed: 2026-11-10 · Codex · archived-evidence semantic review. This is not a capability launch-date review.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -91,16 +100,16 @@ type: change
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Model Support
+## Nearby in Interface Experience
 
-- Earlier: 2026-09-17 · Claude Code · [[Changes/Claude Code/2026-09-17-2-model-support-changes-in-v2-1-274|2 Model Support changes in v2.1.274]]
-- Later: 2026-09-17 · Cline · [[Changes/Cline/2026-09-17-13-model-support-changes-in-v4-1-19|13 Model Support changes in v4.1.19]]
+- Earlier: 2026-09-17 · ChatGPT · [[Changes/ChatGPT/2026-09-17-chatgpt-is-now-available-in-microsoft-word-you-can-draft-from-notes-summarize-a-4c7506|ChatGPT for Word]]
+- Later: 2026-09-17 · Claude Code · [[Changes/Claude Code/2026-09-17-2-interface-experience-changes-in-v2-1-274|2 Interface Experience changes in v2.1.274]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 3adeb2e67529b680a1e43015241be217a30a4a1c5309ab0070d784cc68e6f7c4
+machine_hash: 0a35eb034b83b2cc34c4dc12fba457c16a038d440b4c2533da66a9ce1428c7bf
 product: dify
 product_name: Dify
 record:
@@ -71,6 +71,8 @@ type: change
 # feat(workflow): add selection context menu helpers and integrate with context menu…
 
 **Dify** · 2026-03-27 · [[Themes/context-window|Context Window]] · [Official source](https://github.com/langgenius/dify/releases/tag/1.13.3) · from [[Releases/Dify/dify-2026-03-27-1-13-3-github-302258183-3ff73e84|v1.13.3]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -107,7 +109,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

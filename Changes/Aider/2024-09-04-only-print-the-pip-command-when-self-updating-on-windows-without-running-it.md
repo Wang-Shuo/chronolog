@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 5ff9e59421b3ad3e1b64db4e085d0a76a67cc84d9ef3c1e316abc0f6f5edaaa2
+machine_hash: 02ad0824d1540599ab1951a83610f44da6f2bfd5acf55a6f80f69cd7bb7084a6
 product: aider
 product_name: Aider
 record:
@@ -62,6 +62,8 @@ type: change
 # Only print the pip command when self updating on Windows, without running it
 
 **Aider** · 2024-09-04 · [[Themes/mobile-desktop|Mobile and Desktop]] · [Official source](https://github.com/Aider-AI/aider/releases/tag/v0.55.0) · from [[Releases/Aider/aider-2024-09-04-v0-55-0-github-173466209-522ef089|Aider v0.55.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -89,7 +91,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

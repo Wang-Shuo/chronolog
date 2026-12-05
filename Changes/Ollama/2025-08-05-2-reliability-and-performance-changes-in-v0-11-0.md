@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: b8e879a6ab5d899088b1c9c5167066c0634e81a8cc9f7ad2ac06b4dff5ebc8f1
+machine_hash: 0611ecbff3b6848464ab7cd43b63c2bcea7041c451cd9fb3cac8ac3556270a04
 product: ollama
 product_name: Ollama
 record:
@@ -65,6 +65,8 @@ type: change
 # 2 Reliability and Performance changes in v0.11.0
 
 **Ollama** · 2025-08-05 · [[Themes/reliability-performance|Reliability and Performance]] · Digest · [Official source](https://github.com/ollama/ollama/releases/tag/v0.11.0) · from [[Releases/Ollama/ollama-2025-08-05-v0-11-0-github-237715736-1e21e755|v0.11.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -96,7 +98,7 @@ Source: https://github.com/ollama/ollama/releases/tag/v0.11.0
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

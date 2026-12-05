@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 4ea7ddcf62820b1c0d6cd39b5a8f3d5ebe298e02370c70a975c0ad4bddf91d52
+machine_hash: 87bc1df2b3b00ceb22b6cd0849ccb68e3a32d927277c929c4161c9c5a6da7008
 product: devin
 product_name: Devin
 record:
@@ -62,6 +62,8 @@ type: change
 # Progress Tab Shows Your Tasks Live
 
 **Devin** · 2026-10-28 · [[Themes/editor-experience|Editor Experience]] · Launch · [Official source](https://docs.devin.ai/release-notes/2026) · from [[Releases/Devin/devin-2026-10-28-2026-10-28-4c2babff|Devin updates — 2026-10-28]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -91,7 +93,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: ca39b8df7c808948b222c7fd1f4e0a5fbae524bb4f1dfae4766414d537192f5c
+machine_hash: 26ac8798d9501e86e9ff74d5257151049cfa9b1680b0e56cb5c1e80397122fb3
 product: openhands
 product_name: OpenHands
 record:
@@ -52,12 +52,11 @@ record:
   title: 5 Automation and Scheduling changes in v1.25.0
   type: change
 related_changes:
-- '[[Changes/OpenClaw/2026-09-30-11-automation-and-scheduling-changes-in-v2026-9-7|11
-  Automation and Scheduling changes in v2026.9.7]]'
 - '[[Changes/Devin/2026-10-02-compact-automation-cards-in-chat|Compact Automation
   Cards in Chat]]'
 - '[[Changes/Claude Code/2026-10-05-changed-background-sessions-whose-scheduled-task-is-gone-they-now-move-to-comple|Changed
   background sessions whose scheduled task is gone]]'
+- '[[Changes/Devin/2026-10-05-microsoft-teams-improvements|Microsoft Teams Improvements]]'
 source_release: '[[Releases/OpenHands/openhands-2026-10-06-v1-25-0-github-404205170-7fe522ed|openhands-2026-10-06-v1-25-0-github-404205170-7fe522ed]]'
 source_type: github_releases
 theme: automation-scheduling
@@ -69,6 +68,8 @@ type: change
 # 5 Automation and Scheduling changes in v1.25.0
 
 **OpenHands** · 2026-10-06 · [[Themes/automation-scheduling|Automation and Scheduling]] · Digest · [Official source](https://github.com/OpenHands/OpenHands/releases/tag/v1.25.0) · from [[Releases/OpenHands/openhands-2026-10-06-v1-25-0-github-404205170-7fe522ed|v1.25.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -104,14 +105,14 @@ Source: https://github.com/OpenHands/OpenHands/releases/tag/v1.25.0
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Automation and Scheduling
 
-- Earlier: 2026-10-05 · Claude Code · [[Changes/Claude Code/2026-10-05-changed-background-sessions-whose-scheduled-task-is-gone-they-now-move-to-comple|Changed background sessions whose scheduled task is gone]]
+- Earlier: 2026-10-05 · Devin · [[Changes/Devin/2026-10-05-microsoft-teams-improvements|Microsoft Teams Improvements]]
 - Later: 2026-10-07 · Devin · [[Changes/Devin/2026-10-07-settings-dialogs-use-the-updated-form-styling|Settings Dialogs Use the Updated Form Styling]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-change-gain-with-volume-automation|Change gain, with volume automation]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-change-gain-with-volume-automation|Change gain, with volume automation]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

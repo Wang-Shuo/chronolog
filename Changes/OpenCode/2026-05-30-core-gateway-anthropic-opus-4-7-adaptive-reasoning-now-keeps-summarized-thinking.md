@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 54dc98a6da2fd5e9afe72ec15a0486bea7b31b7e30f7295d6826c1be683a6a3d
+machine_hash: 53d878503e25e9eb72be167475cd91bc279c5e935d026beba9dd4065c471e50b
 product: opencode
 product_name: OpenCode
 record:
@@ -41,6 +41,12 @@ record:
   theme: model-support
   theme_matches: []
   theme_resolution: manual-semantic-rule-v2
+  theme_review:
+    rationale: The archived excerpt supports this product/theme scope.
+    reviewed_on: '2026-11-10'
+    reviewer: Codex · archived-evidence semantic review
+    source_sha256: 72b6c947777394244b30d28ae7c66f3362be4eb660eb6655c4a9f5208c3f77f9
+    theme: model-support
   title: Core Gateway Anthropic Opus 4.7+ adaptive reasoning now keeps summarized
     thinking…
   type: change
@@ -62,6 +68,8 @@ type: change
 # Core Gateway Anthropic Opus 4.7+ adaptive reasoning now keeps summarized thinking…
 
 **OpenCode** · 2026-05-30 · [[Themes/model-support|Model Support]] · [Official source](https://opencode.ai/changelog/v1.15.13) · from [[Releases/OpenCode/opencode-2026-05-30-v1-15-13-9e1a2e19|v1.15.13]]
+
+Theme classification reviewed: 2026-11-10 · Codex · archived-evidence semantic review. This is not a capability launch-date review.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -88,7 +96,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

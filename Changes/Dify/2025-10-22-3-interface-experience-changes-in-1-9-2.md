@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 1bcca1768376ce307d0bc1c980f330f6d498dc72e95b59f42135576be799e8ee
+machine_hash: 3ed14069d8a2efac50fce75f2cab64a562bcf50796c0fcea4e9b10b8e8adaf9e
 product: dify
 product_name: Dify
 record:
@@ -66,6 +66,8 @@ type: change
 # 3 Interface Experience changes in 1.9.2
 
 **Dify** · 2025-10-22 · [[Themes/interface-experience|Interface Experience]] · Digest · [Official source](https://github.com/langgenius/dify/releases/tag/1.9.2) · from [[Releases/Dify/dify-2025-10-22-1-9-2-github-255984243-4bd350a7|v1.9.2 - Sharper, Faster, and More Reliable]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -107,7 +109,7 @@ Source: https://github.com/langgenius/dify/releases/tag/1.9.2
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -19,7 +19,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 445156fda475a77105c6ee1167829aa5d405c10d4f52be82997083f2edc16953
+machine_hash: 7f2ec2ffee98826503c9b46bb76cfb86f0cd0ca413ed87ad868d37b8dbb9daa7
 product: open-webui
 product_name: Open WebUI
 record:
@@ -129,12 +129,12 @@ record:
   title: 15 Account and Access changes in v0.11.0
   type: change
 related_changes:
-- '[[Changes/v0/2026-07-21-2-account-and-access-changes-in-slash-commands-the-shopify|2
-  Account and Access changes in Slash commands, the Shopify…]]'
 - '[[Changes/Kimi Code/2026-07-24-add-environment-variables-to-configure-the-web-search-and-web-fetch-services-wit|Add
   environment variables to configure the web search and web fetch services without…]]'
 - '[[Changes/Lovable/2026-07-24-report-abuse-and-submit-appeals-with-guided-forms|Report
   abuse and submit appeals with guided forms]]'
+- '[[Changes/Lovable/2026-07-27-pick-your-shopify-store-from-a-list|Pick your Shopify
+  store from a list]]'
 source_release: '[[Releases/Open WebUI/open-webui-2026-07-27-v0-11-0-github-360322252-5f18424f|open-webui-2026-07-27-v0-11-0-github-360322252-5f18424f]]'
 source_type: github_releases
 theme: account-access
@@ -146,6 +146,8 @@ type: change
 # 15 Account and Access changes in v0.11.0
 
 **Open WebUI** · 2026-07-27 · [[Themes/account-access|Account and Access]] · Digest · [Official source](https://github.com/open-webui/open-webui/releases/tag/v0.11.0) · from [[Releases/Open WebUI/open-webui-2026-07-27-v0-11-0-github-360322252-5f18424f|v0.11.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -192,7 +194,6 @@ Source: https://github.com/open-webui/open-webui/releases/tag/v0.11.0
 - [[Changes/Open WebUI/2026-07-27-4-voice-and-audio-changes-in-v0-11-0|4 Voice and Audio changes in v0.11.0]] · Voice and Audio
 - [[Changes/Open WebUI/2026-07-27-62-developer-workflow-changes-in-v0-11-0|62 Developer Workflow changes in v0.11.0]] · Developer Workflow
 - [[Changes/Open WebUI/2026-07-27-19-interface-experience-changes-in-v0-11-0|19 Interface Experience changes in v0.11.0]] · Interface Experience
-- [[Changes/Open WebUI/2026-07-27-7-memory-and-personalization-changes-in-v0-11-0|7 Memory and Personalization changes in v0.11.0]] · Memory and Personalization
 - [[Changes/Open WebUI/2026-07-27-sub-agents-administrators-can-now-enable-sub-agents-which-let-a-model-hand-parts|🤖 Sub-agents. Administrators can now enable sub-agents, which let a model hand…]] · Agent Mode
 - [[Changes/Open WebUI/2026-07-27-media-types-an-extraction-engine-may-handle-administrators-can-now-list-which-im|🖼️ Media types an extraction engine may handle. Administrators can now list…]] · Multimodal Input
 - [[Changes/Open WebUI/2026-07-27-shared-image-checkpoint-changes-only-administrators-can-now-change-the-instance|🖌️ Shared image checkpoint changes. Only administrators can now change…]] · Image Generation
@@ -207,20 +208,21 @@ Source: https://github.com/open-webui/open-webui/releases/tag/v0.11.0
 - [[Changes/Open WebUI/2026-07-27-39-model-support-changes-in-v0-11-0|39 Model Support changes in v0.11.0]] · Model Support
 - [[Changes/Open WebUI/2026-07-27-7-editor-experience-changes-in-v0-11-0|7 Editor Experience changes in v0.11.0]] · Editor Experience
 - [[Changes/Open WebUI/2026-07-27-2-mobile-and-desktop-changes-in-v0-11-0|2 Mobile and Desktop changes in v0.11.0]] · Mobile and Desktop
+- [[Changes/Open WebUI/2026-07-27-7-memory-and-personalization-changes-in-v0-11-0|7 other changes in v0.11.0]] · Other changes
 - [[Changes/Open WebUI/2026-07-27-42-other-changes-in-v0-11-0|42 other changes in v0.11.0]] · Other changes
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Account and Access
 
-- Earlier: 2026-07-24 · Lovable · [[Changes/Lovable/2026-07-24-report-abuse-and-submit-appeals-with-guided-forms|Report abuse and submit appeals with guided forms]]
+- Earlier: 2026-07-27 · Lovable · [[Changes/Lovable/2026-07-27-pick-your-shopify-store-from-a-list|Pick your Shopify store from a list]]
 - Later: 2026-07-27 · OpenCode · [[Changes/OpenCode/2026-07-27-desktop-fixed-provider-lists-not-refreshing-after-connecting-a-provider-or-finis|Desktop Fixed provider lists not refreshing after connecting a provider or finishing…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

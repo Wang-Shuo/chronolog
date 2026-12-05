@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: a8e14d8d659e81ed7881c8303917589fca9bc6c8f5691d84e2f52dbe93ee27eb
+machine_hash: 53b8627b213f25705a7ed85fe3bc8c79cf1ca9766c13ad7d8c565a6285d5e710
 product: openhands
 product_name: OpenHands
 record:
@@ -42,6 +42,12 @@ record:
   theme: developer-workflow
   theme_matches: []
   theme_resolution: manual-semantic-rule-v1
+  theme_review:
+    rationale: The archived excerpt supports this product/theme scope.
+    reviewed_on: '2026-11-10'
+    reviewer: Codex · archived-evidence semantic review
+    source_sha256: 8548e0624078dde4c78a2e7502e1e16595a0db770172e8198707873ceca08a12
+    theme: developer-workflow
   title: Split bash commands by the new line character
   type: change
 related_changes:
@@ -62,6 +68,8 @@ type: change
 # Split bash commands by the new line character
 
 **OpenHands** · 2024-10-31 · [[Themes/developer-workflow|Developer Workflow]] · [Official source](https://github.com/OpenHands/OpenHands/releases/tag/0.12.0) · from [[Releases/OpenHands/openhands-2024-10-31-0-12-0-github-182915844-e103262c|0.12.0]]
+
+Theme classification reviewed: 2026-11-10 · Codex · archived-evidence semantic review. This is not a capability launch-date review.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,7 +95,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
+- Earliest classified record in the tracked set (unreviewed): 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: change
-machine_hash: 377b1801484e9b33eff137b9bd4ae055faac077a9586cab88802e8f5bfd61544
+machine_hash: 25e976ad9f4b2e6379399ee27d5db7a40d6a0a6c86d85b9fea2fa80eb1e168c3
 product: windsurf
 product_name: Windsurf
 record:
@@ -70,6 +70,12 @@ record:
     score: 50
     theme: pricing-model
   theme_resolution: manual-semantic-rule-v1
+  theme_review:
+    rationale: The UI exposes billed token rates and cost-related usage counters.
+    reviewed_on: '2026-11-10'
+    reviewer: Codex · archived-evidence semantic review
+    source_sha256: 1b9bde0bac91102ea936f689b9344ebac140e2cf62098aacb1fb6106d4f5bf59
+    theme: pricing-model
   title: Updated Model Picker with Pricing Context
   type: change
 related_changes:
@@ -90,6 +96,8 @@ type: change
 # Updated Model Picker with Pricing Context
 
 **Windsurf** · 2026-04-06 · [[Themes/pricing-model|Pricing Model]] · [Official source](https://docs.devin.ai/desktop/changelog#v1-9600-38) · from [[Releases/Windsurf/windsurf-2026-04-06-v1-9600-38-86c634e8|v1.9600.38]]
+
+Theme classification reviewed: 2026-11-10 · Codex · archived-evidence semantic review. This is not a capability launch-date review.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -121,7 +129,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

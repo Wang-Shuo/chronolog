@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 10ca846a3d90f119dd47e41e51b5ea478f3a30017bd321156db4a523f837040d
+machine_hash: bd891085e341dd7e9c24b641ac1fac00e13c05f7e4d8f1c69a784aa70e2222a0
 product: cursor
 product_name: Cursor
 record:
@@ -63,6 +63,8 @@ type: change
 # Better Codebase Understanding: We've trained a new model for Codebase Understanding
 
 **Cursor** · 2025-01-23 · [[Themes/model-support|Model Support]] · [Official source](https://cursor.com/changelog/0-45-x) · from [[Releases/Cursor/cursor-2025-01-23-0-45-x-https-cursor-com-changelog-0-45-x-c162d228|.cursor/rules, Better Codebase Understanding, New Tab Model]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -94,7 +96,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

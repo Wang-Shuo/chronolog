@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: a2eb949a858bf6b10d6974e76ecec27698a681c71cb48ee910f44f64d6b2e205
+machine_hash: 165dfde24b3b14bec6c6ee182eb11e8d30d2f563ac1a1bdba57db2387555fd83
 product: qoder
 product_name: Qoder
 record:
@@ -65,6 +65,8 @@ type: change
 # **Network proxy**: Added support for HTTP/HTTPS proxy URLs containing a username…
 
 **Qoder** · 2026-09-23 · [[Themes/account-access|Account and Access]] · [Official source](https://changelog.qoder.com/app#0.4.1) · from [[Releases/Qoder/qoder-2026-09-23-0-4-1-cd1ea33d|Qoder 0.4.1]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,13 +89,13 @@ type: change
 ## Nearby in Account and Access
 
 - Earlier: 2026-09-23 · OpenClaw · [[Changes/OpenClaw/2026-09-23-17-account-and-access-changes-in-v2026-9-6|17 Account and Access changes in v2026.9.6]]
-- Later: 2026-09-25 · Codex CLI · [[Changes/Codex CLI/2026-09-25-5-account-and-access-changes-in-rust-v0-157-0|5 Account and Access changes in rust-v0.157.0]]
+- Later: 2026-09-24 · Lovable · [[Changes/Lovable/2026-09-24-create-update-and-publish-storyblok-content-from-your-app|Create, update, and publish Storyblok content from your app]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

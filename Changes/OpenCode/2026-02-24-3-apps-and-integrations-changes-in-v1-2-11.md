@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 125b36c595cf2a3da891215b343463060e6c6e0f6c835da0e0c60f6f8fac23e3
+machine_hash: 7872c584e14ac9508407c3dcfdd2596ed44dcc638c4ffa7e28cc4510f0a71d4f
 product: opencode
 product_name: OpenCode
 record:
@@ -44,8 +44,8 @@ record:
   title: 3 Apps and Integrations changes in v1.2.11
   type: change
 related_changes:
-- '[[Changes/Microsoft 365 Copilot/2026-02-24-connect-copilot-with-jira-data-center-to-manage-engineering-tasks-web-microsoft|Connect
-  Copilot with Jira Data Center to manage engineering tasks…]]'
+- '[[Changes/Microsoft 365 Copilot/2026-02-24-connect-copilot-with-monday-com-to-track-work-and-team-progress-web-microsoft-36|Connect
+  Copilot with Monday.com to track work and team progress…]]'
 - '[[Changes/Microsoft 365 Copilot/2026-02-24-connect-copilot-with-azure-file-share-web-microsoft-365-copilot-extensibility|Connect
   Copilot with Azure File Share Web (Microsoft 365 Copilot extensibility)]]'
 - '[[Changes/Notion/2026-02-24-integrate-custom-agents-with-slack-mail-calendar-mcp|Integrate
@@ -61,6 +61,8 @@ type: change
 # 3 Apps and Integrations changes in v1.2.11
 
 **OpenCode** · 2026-02-24 · [[Themes/apps-integrations|Apps and Integrations]] · Digest · [Official source](https://opencode.ai/changelog/v1.2.11) · from [[Releases/OpenCode/opencode-2026-02-24-v1-2-11-50dfe84c|v1.2.11]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -98,7 +100,7 @@ Source: https://opencode.ai/changelog/v1.2.11
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 75f8d699c26648368614eba96298fb39d75560e0a358cbefff3d2271141780a2
+machine_hash: b19840afcdc9becadb06a408dd75c939d2843a10aa34610dd064f7c57bb244ae
 product: raycast
 product_name: Raycast
 record:
@@ -59,8 +59,8 @@ record:
   title: Custom AI Providers
   type: change
 related_changes:
-- '[[Changes/Claude Code/2026-10-05-changed-the-interactive-session-s-websearch-budget-to-refill-over-time-100-calls|Changed
-  the interactive session''s WebSearch budget to refill over time (100 calls/hour]]'
+- '[[Changes/Microsoft 365 Copilot/2026-10-06-seamless-search-and-chat-integration-windows-web-microsoft-365-copilot|Seamless
+  Search and Chat Integration Windows, Web (Microsoft 365 Copilot)]]'
 - '[[Changes/Codex CLI/2026-10-07-3-search-and-browsing-changes-in-rust-v0-161-0|3
   Search and Browsing changes in rust-v0.161.0]]'
 - '[[Changes/Raycast/2026-10-09-custom-ai-providers-you-can-now-give-custom-provider-models-raycast-s-web-search|Custom
@@ -76,6 +76,8 @@ type: change
 # Custom AI Providers
 
 **Raycast** · 2026-10-09 · [[Themes/search-browsing|Search and Browsing]] · [Official source](https://www.raycast.com/changelog/macos/2-7) · from [[Releases/Raycast/raycast-2026-10-09-macos-2-7-72853197|Raycast macos 2.7]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -90,16 +92,16 @@ type: change
 - [[Changes/Raycast/2026-10-09-2-voice-and-audio-changes-in-raycast-macos-2-7|2 Voice and Audio changes in Raycast macos 2.7]] · Voice and Audio
 - [[Changes/Raycast/2026-10-09-2-apps-and-integrations-changes-in-raycast-macos-2-7|2 Apps and Integrations changes in Raycast macos 2.7]] · Apps and Integrations
 - [[Changes/Raycast/2026-10-09-2-model-support-changes-in-raycast-macos-2-7|2 Model Support changes in Raycast macos 2.7]] · Model Support
-- [[Changes/Raycast/2026-10-09-we-made-more-memory-and-performance-improvements-ai-chat-notes-and-settings-now|We made more memory and performance improvements]] · Memory and Personalization
-- [[Changes/Raycast/2026-10-09-root-search-localized-application-names-should-now-correctly-be-searchable|Root Search : Localized application names should now correctly be searchable]] · Accessibility and Localization
+- [[Changes/Raycast/2026-10-09-we-made-more-memory-and-performance-improvements-ai-chat-notes-and-settings-now|We made more memory and performance improvements]] · Interface Experience
+- [[Changes/Raycast/2026-10-09-root-search-localized-application-names-should-now-correctly-be-searchable|Root Search : Localized application names should now correctly be searchable]] · Interface Experience
 - [[Changes/Raycast/2026-10-09-clipboard-history-added-an-option-to-save-universal-clipboard-items-from-your-ip|Clipboard History : Added an option to save Universal Clipboard items…]] · Mobile and Desktop
 - [[Changes/Raycast/2026-10-09-2-automation-and-scheduling-changes-in-raycast-macos-2-7|2 Automation and Scheduling changes in Raycast macos 2.7]] · Automation and Scheduling
-- [[Changes/Raycast/2026-10-09-2-memory-and-personalization-changes-in-raycast-macos-2-7|2 Memory and Personalization changes in Raycast macos 2.7]] · Memory and Personalization
 - [[Changes/Raycast/2026-10-09-ai-made-ai-requests-smaller-so-local-models-reply-to-a-simple-message-much-faste-aebf65|AI : Made AI requests smaller, so local models reply to a simple message much faster…]] · Pricing Model
 - [[Changes/Raycast/2026-10-09-4-interface-experience-changes-in-raycast-macos-2-7|4 Interface Experience changes in Raycast macos 2.7]] · Interface Experience
 - [[Changes/Raycast/2026-10-09-send-context-to-ai|Send Context to AI]] · Context Window
 - [[Changes/Raycast/2026-10-09-3-reliability-and-performance-changes-in-raycast-macos-2-7|3 Reliability and Performance changes in Raycast macos 2.7]] · Reliability and Performance
 - [[Changes/Raycast/2026-10-09-12-other-changes-in-raycast-macos-2-7|12 other changes in Raycast macos 2.7]] · Other changes
+- [[Changes/Raycast/2026-10-09-2-memory-and-personalization-changes-in-raycast-macos-2-7|2 other changes in Raycast macos 2.7]] · Other changes
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
@@ -112,7 +114,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-05-28 · Descript · [[Changes/Descript/2020-05-28-added-ability-to-batch-delete-ignore-search-results|Added ability to batch delete/ignore search results]]
+- Earliest classified record in the tracked set (unreviewed): 2020-05-28 · Descript · [[Changes/Descript/2020-05-28-added-ability-to-batch-delete-ignore-search-results|Added ability to batch delete/ignore search results]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

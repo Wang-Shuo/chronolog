@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: b74fa7c6283f8f412b96d203a0d797113a46c27f6b56827d6da2eedd69a2b60a
+machine_hash: ae03b7bdc817084d3e88aee261efb37f8250a0fdd758cd59faab05dfa2a0e8ad
 product: lm-studio
 product_name: LM Studio
 record:
@@ -42,12 +42,12 @@ record:
   title: Support for EssentialAI's rnj-1 model
   type: change
 related_changes:
+- '[[Changes/Raycast/2025-12-05-4-model-support-changes-in-raycast-ios-1-2-0|4 Model
+  Support changes in Raycast ios 1.2.0]]'
 - '[[Changes/AnythingLLM/2025-12-09-6-model-support-changes-in-v1-9-1|6 Model Support
   changes in v1.9.1]]'
 - '[[Changes/Codex CLI/2025-12-09-8-model-support-changes-in-rust-v0-66-0|8 Model
   Support changes in rust-v0.66.0]]'
-- '[[Changes/Gemini CLI/2025-12-09-7-model-support-changes-in-v0-20-0|7 Model Support
-  changes in v0.20.0]]'
 source_release: '[[Releases/LM Studio/lm-studio-2025-12-09-0-3-34-1dd81878|lm-studio-2025-12-09-0-3-34-1dd81878]]'
 source_type: lmstudio_changelog
 theme: model-support
@@ -59,6 +59,8 @@ type: change
 # Support for EssentialAI's rnj-1 model
 
 **LM Studio** · 2025-12-09 · [[Themes/model-support|Model Support]] · [Official source](https://lmstudio.ai/changelog/lmstudio/lmstudio-v0.3.34) · from [[Releases/LM Studio/lm-studio-2025-12-09-0-3-34-1dd81878|LM Studio 0.3.34]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -74,14 +76,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Model Support
 
-- Earlier: 2025-12-09 · Gemini CLI · [[Changes/Gemini CLI/2025-12-09-7-model-support-changes-in-v0-20-0|7 Model Support changes in v0.20.0]]
+- Earlier: 2025-12-09 · Codex CLI · [[Changes/Codex CLI/2025-12-09-8-model-support-changes-in-rust-v0-66-0|8 Model Support changes in rust-v0.66.0]]
 - Later: 2025-12-09 · Ollama · [[Changes/Ollama/2025-12-09-4-model-support-changes-in-v0-13-3|4 Model Support changes in v0.13.3]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: ee3b5eb62bda158e5c337dc1eebf2f162c8fa3fe46606fa941a709237a127006
+machine_hash: cfb08c805a805ee13dd0578394f58963866490ffe1f5fd875f1aff9777df15b4
 product: devin
 product_name: Devin
 record:
@@ -46,6 +46,12 @@ record:
   theme: safety-privacy
   theme_matches: []
   theme_resolution: manual-semantic-rule-v2
+  theme_review:
+    rationale: The archived excerpt supports this product/theme scope.
+    reviewed_on: '2026-11-10'
+    reviewer: Codex · archived-evidence semantic review
+    source_sha256: 45b780fda38240ac41a9d6fc96a255aee6fb55f2b00d96221b593591cc11a596
+    theme: safety-privacy
   title: View Consumption Permission
   type: change
 related_changes:
@@ -66,6 +72,8 @@ type: change
 # View Consumption Permission
 
 **Devin** · 2026-04-22 · [[Themes/safety-privacy|Safety and Privacy]] · Launch · [Official source](https://docs.devin.ai/release-notes/2026) · from [[Releases/Devin/devin-2026-04-22-2026-04-22-8c23fa3b|Devin updates — 2026-04-22]]
+
+Theme classification reviewed: 2026-11-10 · Codex · archived-evidence semantic review. This is not a capability launch-date review.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -94,7 +102,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

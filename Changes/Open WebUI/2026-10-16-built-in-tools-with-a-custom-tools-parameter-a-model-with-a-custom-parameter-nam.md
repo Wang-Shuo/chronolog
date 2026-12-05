@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 1145425755cdd2acd4c31a7ce69e2f3720f6a0369ed41df51d7c1dbdc1ee9000
+machine_hash: edb0625f1217f9b1a7ab7ca1dd7d7e713c109bbeee7cf74843acb2ac2d30845d
 product: open-webui
 product_name: Open WebUI
 record:
@@ -86,6 +86,8 @@ type: change
 # 🧩 **Built-in tools with a custom tools parameter.** A model with a custom parameter…
 
 **Open WebUI** · 2026-10-16 · [[Themes/search-browsing|Search and Browsing]] · [Official source](https://github.com/open-webui/open-webui/releases/tag/v0.12.3) · from [[Releases/Open WebUI/open-webui-2026-10-16-v0-12-3-github-414903453-58a8a82d|v0.12.3]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -123,7 +125,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-05-28 · Descript · [[Changes/Descript/2020-05-28-added-ability-to-batch-delete-ignore-search-results|Added ability to batch delete/ignore search results]]
+- Earliest classified record in the tracked set (unreviewed): 2020-05-28 · Descript · [[Changes/Descript/2020-05-28-added-ability-to-batch-delete-ignore-search-results|Added ability to batch delete/ignore search results]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

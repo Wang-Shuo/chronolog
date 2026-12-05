@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 2d561220289a85968b89d44966f5db333289d3b20c0f978a621c97095d5dcd90
+machine_hash: 3278ad12afb9c3c06d59506e572edb1852ba42295ed272d7e5123e9b1d1ef7b1
 product: descript
 product_name: Descript
 record:
@@ -50,6 +50,8 @@ type: change
 # Opening Projects is now much faster
 
 **Descript** · 2018-11-19 · [[Themes/reliability-performance|Reliability and Performance]] · [Official source](https://feedback.descript.com/changelog/v8545-release-notes) · from [[Releases/Descript/descript-2018-11-19-5d28034210d4955166072394-71db0912|v8545 release notes]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -71,7 +73,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry among the 45 tracked products.
+- Earliest classified record among the 45 tracked products (unreviewed; not a capability launch date).
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

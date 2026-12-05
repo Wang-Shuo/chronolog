@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: c975cd18a904b0dc95dc394a4a7b3d61da0293498b9edd1844bd0ca980a6c60f
+machine_hash: 9b354694cc02f29fb06208e6b744432987eb612e990155aec08be4abdec1c8a3
 product: cline
 product_name: Cline
 record:
@@ -71,6 +71,8 @@ type: change
 # Add `Add to Cline` as an option when you right-click selected text in a file…
 
 **Cline** · 2025-03-23 · [[Themes/context-window|Context Window]] · [Official source](https://github.com/cline/cline/releases/tag/v3.8.0) · from [[Releases/Cline/cline-2025-03-23-v3-8-0-github-207655603-f6979596|v3.8.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -100,7 +102,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

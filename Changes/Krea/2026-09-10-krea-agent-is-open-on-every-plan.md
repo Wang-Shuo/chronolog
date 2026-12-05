@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: launch
-machine_hash: 50c81713530c39e7eeb191128767895379e759da8f81df649d57287d836605d3
+machine_hash: eb15b01a73b557703a65cc9cc5f2624eca4b2af2dc3c062796175455f460a001
 product: krea
 product_name: Krea
 record:
@@ -75,6 +75,8 @@ type: change
 # Krea Agent is open on every plan
 
 **Krea** · 2026-09-10 · [[Themes/agent-mode|Agent Mode]] · Launch · [Official source](https://www.krea.ai/docs/changelog) · from [[Releases/Krea/krea-2026-09-10-2026-09-10-krea-agent-is-open-on-every-plan-with-launch-week-fre-c69cf3e5|Krea Agent is open on every plan, with launch-week free credits]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -105,7 +107,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

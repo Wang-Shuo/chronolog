@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: fd7ac87d6145154292cee2e99c1a867799985bb9b6e2c3e15bb1ad6a646eb209
+machine_hash: dfec0d9174d9dfd4944bc893b0878a34f76bb919afd7f3cbaf1d20c3ebac53a5
 product: heygen
 product_name: HeyGen
 record:
@@ -64,6 +64,8 @@ type: change
 # 3 Agent Mode changes in Introducing our new Video Agent
 
 **HeyGen** · 2026-01-26 · [[Themes/agent-mode|Agent Mode]] · Digest · [Official source](https://heygen.noticeable.news/publications/introducing-our-new-video-agent) · from [[Releases/HeyGen/heygen-2026-01-26-https-heygen-noticeable-news-publications-introducing-our-new-vi-0688891b|Introducing our new Video Agent]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -97,7 +99,7 @@ Source: https://heygen.noticeable.news/publications/introducing-our-new-video-ag
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

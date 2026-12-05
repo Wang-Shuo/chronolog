@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: change
-machine_hash: 1b01d5dcdc4c86f72402af7b5a275d8268912ed55a3cb8ae8f617b21831af146
+machine_hash: aca96ad02f7372d59be8f18cc8335ce9233910bec2aaa30a86685b1def61b869
 product: openhands
 product_name: OpenHands
 record:
@@ -73,6 +73,8 @@ type: change
 # Enabled users to provide feedback on agent performance even when the agent…
 
 **OpenHands** · 2025-06-24 · [[Themes/reliability-performance|Reliability and Performance]] · [Official source](https://github.com/OpenHands/OpenHands/releases/tag/0.46.0) · from [[Releases/OpenHands/openhands-2025-06-24-0-46-0-github-227487806-26e67ef7|0.46.0 - 2025-06-24]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -99,7 +101,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

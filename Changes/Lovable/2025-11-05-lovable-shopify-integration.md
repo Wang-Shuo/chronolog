@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 0d62b5adb93f59f89cf2da375684f2567bf9ae984cb9d8a469d954d82f205ac3
+machine_hash: 6ca9813c9ec01a461a41e91e15f6fff533a17939d18e21c846ebbaf47f95f203
 product: lovable
 product_name: Lovable
 record:
@@ -65,6 +65,8 @@ type: change
 # Lovable × Shopify Integration**
 
 **Lovable** · 2025-11-05 · [[Themes/apps-integrations|Apps and Integrations]] · Launch · [Official source](https://docs.lovable.dev/changelog) · from [[Releases/Lovable/lovable-2025-11-05-2025-11-05-d6fd95df|Lovable updates — 2025-11-05]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -81,7 +83,7 @@ type: change
 - [[Changes/Lovable/2025-11-05-always-have-enough-cloud-ai-funds|Always have enough Cloud & AI funds]] · Pricing Model
 - [[Changes/Lovable/2025-11-05-show-the-agent-what-you-mean|Show the agent what you mean]] · Agent Mode
 - [[Changes/Lovable/2025-11-05-request-access-to-private-projects|Request access to private projects]] · Collaboration
-- [[Changes/Lovable/2025-11-05-workspace-only-publishing-business-enterprise-plans|Workspace-only publishing (Business & Enterprise plans)]] · Enterprise and Administration
+- [[Changes/Lovable/2025-11-05-workspace-only-publishing-business-enterprise-plans|Workspace-only publishing (Business & Enterprise plans)]] · Account and Access
 - [[Changes/Lovable/2025-11-05-desktop-notifications|Desktop notifications]] · Mobile and Desktop
 - [[Changes/Lovable/2025-11-05-3-other-changes-in-lovable-updates-2025-11-05|3 other changes in Lovable updates — 2025-11-05]] · Other changes
 <!-- chronolog:end -->
@@ -96,7 +98,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 20d1bd3736a8d8b272acdc30b079d31b86cd27ab19ddbac1633696f872a71b25
+machine_hash: 7662533df2aca3dbbabe0bac07167e277d7d4d4e6f38be30edbd283c858dfe4d
 product: github-copilot-cli
 product_name: GitHub Copilot CLI
 record:
@@ -44,12 +44,12 @@ record:
   title: CLI no longer crashes with out-of-memory errors when running shell commands…
   type: change
 related_changes:
-- '[[Changes/Open WebUI/2026-03-25-5-reliability-and-performance-changes-in-v0-8-11|5
-  Reliability and Performance changes in v0.8.11]]'
 - '[[Changes/Claude Code/2026-03-26-2-reliability-and-performance-changes-in-v2-1-84|2
   Reliability and Performance changes in v2.1.84]]'
 - '[[Changes/Claude Code/2026-03-26-improved-scroll-performance-with-large-transcripts-by-replacing-wasm-yoga-layout|Improved
   scroll performance with large transcripts by replacing WASM yoga-layout…]]'
+- '[[Changes/Claude Code/2026-03-26-reduced-ui-stutter-when-compaction-triggers-on-large-sessions|Reduced
+  UI stutter when compaction triggers on large sessions]]'
 source_release: '[[Releases/GitHub Copilot CLI/github-copilot-cli-2026-03-26-v1-0-12-github-302121824-04d76a7e|github-copilot-cli-2026-03-26-v1-0-12-github-302121824-04d76a7e]]'
 source_type: github_releases
 theme: reliability-performance
@@ -61,6 +61,8 @@ type: change
 # CLI no longer crashes with out-of-memory errors when running shell commands…
 
 **GitHub Copilot CLI** · 2026-03-26 · [[Themes/reliability-performance|Reliability and Performance]] · [Official source](https://github.com/github/copilot-cli/releases/tag/v1.0.12) · from [[Releases/GitHub Copilot CLI/github-copilot-cli-2026-03-26-v1-0-12-github-302121824-04d76a7e|1.0.12]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -85,14 +87,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Reliability and Performance
 
-- Earlier: 2026-03-26 · Claude Code · [[Changes/Claude Code/2026-03-26-improved-scroll-performance-with-large-transcripts-by-replacing-wasm-yoga-layout|Improved scroll performance with large transcripts by replacing WASM yoga-layout…]]
+- Earlier: 2026-03-26 · Claude Code · [[Changes/Claude Code/2026-03-26-reduced-ui-stutter-when-compaction-triggers-on-large-sessions|Reduced UI stutter when compaction triggers on large sessions]]
 - Later: 2026-03-26 · Notion · [[Changes/Notion/2026-03-26-this-month-we-have-a-champagne-problem-our-engineers-are-shipping-faster-than-ev|This month, we have a champagne problem]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

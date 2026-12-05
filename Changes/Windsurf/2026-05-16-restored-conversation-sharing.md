@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 74f722eba2076cffd448fe3d448ef0b51134a5bdcb6d66a40c6c30689416f212
+machine_hash: 5d1268af3ecffed51b4a065871790088d6a9ef9780b6c0f387ba67dec2161b41
 product: windsurf
 product_name: Windsurf
 record:
@@ -39,7 +39,8 @@ record:
   title: Restored conversation sharing
   type: change
 related_changes:
-- '[[Changes/Krea/2026-05-13-moodboard-sharing|Moodboard Sharing]]'
+- '[[Changes/Krea/2026-05-13-recipients-can-generate-using-your-moodboard-but-not-edit-it|Recipients
+  can generate using your moodboard, but not edit it]]'
 - '[[Changes/Descript/2026-05-14-the-descript-telethon-kicks-off-today-may-14-at-10-00-am-pt-https-www-youtube-co|The
   Descript Telethon kicks off today, May 14 at 10:00 AM…]]'
 - '[[Changes/v0/2026-05-15-snowflake-teams-with-multiple-accounts-can-pick-which-account-a-chat-connects-to|Snowflake
@@ -55,6 +56,8 @@ type: change
 # Restored conversation sharing
 
 **Windsurf** · 2026-05-16 · [[Themes/collaboration|Collaboration]] · [Official source](https://docs.devin.ai/desktop/changelog#v2-3-9) · from [[Releases/Windsurf/windsurf-2026-05-16-v2-3-9-a0bc6994|v2.3.9]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -79,7 +82,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
+- Earliest classified record in the tracked set (unreviewed): 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

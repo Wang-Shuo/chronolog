@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 4641019ad96577751da779807740d2d7585db6b0711e9d46ed92ee0053c4f7a4
+machine_hash: b16b478af0382c09275eb0e5acb067c111c7c1584db1c95cf803c3c5badb8d5c
 product: raycast
 product_name: Raycast
 record:
@@ -74,6 +74,8 @@ type: change
 # Clipboard : Passwords should now be ignored when copied using the Passwords menu bar…
 
 **Raycast** · 2025-04-09 · [[Themes/accessibility-localization|Accessibility and Localization]] · [Official source](https://www.raycast.com/changelog/macos-v1/1-95-0) · from [[Releases/Raycast/raycast-2025-04-09-macos-v1-1-95-0-a1af74df|Raycast macos-v1 1.95.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -104,7 +106,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-11-19 · Raycast · [[Changes/Raycast/2020-11-19-improved-searching-for-localized-application-and-preference-names|Improved searching for localized application and preference names]]
+- Earliest classified record in the tracked set (unreviewed): 2020-11-19 · Raycast · [[Changes/Raycast/2020-11-19-improved-searching-for-localized-application-and-preference-names|Improved searching for localized application and preference names]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

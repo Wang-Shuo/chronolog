@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 1225e5cf4535a14f407b531a63fe87533581a25051ae84705fbfedee2d55f95d
+machine_hash: b0699bbf8a071b87dc40ccd01775c83b924ced99ee85c168bf7de4d2da5eada7
 product: cline
 product_name: Cline
 record:
@@ -37,6 +37,12 @@ record:
   source_release: cline-2026-02-24-v3-67-0-github-289672223-0705057f
   source_type: github_releases
   theme: apps-integrations
+  theme_review:
+    rationale: The archived excerpt supports this product/theme scope.
+    reviewed_on: '2026-11-10'
+    reviewer: Codex · archived-evidence semantic review
+    source_sha256: 1dce4ea9efb98fecb03f25b58d93421194102696bba26b9fddc8b897bd1a82a4
+    theme: apps-integrations
   title: Add MCP enterprise configuration details
   type: change
 related_changes:
@@ -57,6 +63,8 @@ type: change
 # Add MCP enterprise configuration details
 
 **Cline** · 2026-02-24 · [[Themes/apps-integrations|Apps and Integrations]] · [Official source](https://github.com/cline/cline/releases/tag/v3.67.0) · from [[Releases/Cline/cline-2026-02-24-v3-67-0-github-289672223-0705057f|v3.67.0]]
+
+Theme classification reviewed: 2026-11-10 · Codex · archived-evidence semantic review. This is not a capability launch-date review.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -85,7 +93,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

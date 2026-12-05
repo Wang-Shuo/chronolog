@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 106f5205fa8f4be5d4eac49a10dc393696a94ddc9a4448a1aa75fe36ddd06c4d
+machine_hash: be8477bdb883e03a9c77cf15c46f0ca05143469535deb2289f5fd451dca77d30
 product: replit
 product_name: Replit
 record:
@@ -66,10 +66,10 @@ record:
   title: Bring Your Own Cloud to Replit
   type: change
 related_changes:
-- '[[Changes/Krea/2026-10-15-zero-data-retention-for-krea-3|Zero Data Retention for
-  Krea 3]]'
 - '[[Changes/Lovable/2026-10-15-export-audit-logs-to-your-siem-or-cloud-storage|Export
   audit logs to your SIEM or cloud storage]]'
+- '[[Changes/Devin/2026-10-16-microsoft-teams-separate-direct-messages-and-group-chats-access-settings|Microsoft
+  Teams: Separate Direct Messages and Group Chats Access Settings]]'
 - '[[Changes/Open WebUI/2026-10-16-2-enterprise-and-administration-changes-in-v0-12-3|2
   Enterprise and Administration changes in v0.12.3]]'
 source_release: '[[Releases/Replit/replit-2026-10-16-2026-10-16-3443a38d|replit-2026-10-16-2026-10-16-3443a38d]]'
@@ -83,6 +83,8 @@ type: change
 # Bring Your Own Cloud to Replit
 
 **Replit** · 2026-10-16 · [[Themes/enterprise-admin|Enterprise and Administration]] · Launch · [Official source](https://docs.replit.com/updates/2026/10/16/changelog) · from [[Releases/Replit/replit-2026-10-16-2026-10-16-3443a38d|Replit updates — 2026-10-16]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -116,7 +118,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
+- Earliest classified record in the tracked set (unreviewed): 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

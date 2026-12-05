@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: pricing
-machine_hash: c24f3bda6b1d4d286624a12790b39b91931c7e27384ecbf8aae53b784ec440f1
+machine_hash: 695b8be28e79c478e0ad5a46b7fb0e9686ec13fd2153a61f19b88907acf9a733
 product: raycast
 product_name: Raycast
 record:
@@ -65,6 +65,8 @@ type: change
 # Calculator: Use system currency as default to allow quicker conversions, f.e. if you…
 
 **Raycast** · 2020-12-02 · [[Themes/pricing-model|Pricing Model]] · Pricing · [Official source](https://www.raycast.com/changelog/macos-v1/1-3-0) · from [[Releases/Raycast/raycast-2020-12-02-macos-v1-1-3-0-454adfc9|Raycast macos-v1 1.3.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -93,7 +95,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

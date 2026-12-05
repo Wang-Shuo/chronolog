@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 2358369080b17a52de1de47ae7a0206ce1c655b7fbeeaf901e26e28ab630e347
+machine_hash: ffec03ff55ba9c31dc1b92987d0088c49fdb242daddbdaf38c9436a5e443fb70
 product: gemini-cli
 product_name: Gemini CLI
 record:
@@ -60,6 +60,8 @@ type: change
 # 3 Developer Workflow changes in v0.37.0
 
 **Gemini CLI** · 2026-04-08 · [[Themes/developer-workflow|Developer Workflow]] · Digest · [Official source](https://github.com/google-gemini/gemini-cli/releases/tag/v0.37.0) · from [[Releases/Gemini CLI/gemini-cli-2026-04-08-v0-37-0-github-306699346-f88de07d|Release v0.37.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -82,12 +84,12 @@ Source: https://github.com/google-gemini/gemini-cli/releases/tag/v0.37.0
 - [[Changes/Gemini CLI/2026-04-08-default-enable-narration-for-the-team-by-gundermanc-in-https-github-com-google-g|Default enable narration for the team]] · Collaboration
 - [[Changes/Gemini CLI/2026-04-08-11-agent-mode-changes-in-v0-37-0|11 Agent Mode changes in v0.37.0]] · Agent Mode
 - [[Changes/Gemini CLI/2026-04-08-2-memory-and-personalization-changes-in-v0-37-0|2 Memory and Personalization changes in v0.37.0]] · Memory and Personalization
-- [[Changes/Gemini CLI/2026-04-08-5-context-window-changes-in-v0-37-0|5 Context Window changes in v0.37.0]] · Context Window
 - [[Changes/Gemini CLI/2026-04-08-5-model-support-changes-in-v0-37-0|5 Model Support changes in v0.37.0]] · Model Support
 - [[Changes/Gemini CLI/2026-04-08-docs-update-quotas-and-pricing-by-jkcinouye-in-https-github-com-google-gemini-ge|Docs: Update quotas and pricing]] · Pricing Model
 - [[Changes/Gemini CLI/2026-04-08-3-apps-and-integrations-changes-in-v0-37-0|3 Apps and Integrations changes in v0.37.0]] · Apps and Integrations
 - [[Changes/Gemini CLI/2026-04-08-16-safety-and-privacy-changes-in-v0-37-0|16 Safety and Privacy changes in v0.37.0]] · Safety and Privacy
 - [[Changes/Gemini CLI/2026-04-08-52-other-changes-in-v0-37-0|52 other changes in v0.37.0]] · Other changes
+- [[Changes/Gemini CLI/2026-04-08-5-context-window-changes-in-v0-37-0|5 other changes in v0.37.0]] · Other changes
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
@@ -100,7 +102,7 @@ Source: https://github.com/google-gemini/gemini-cli/releases/tag/v0.37.0
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
+- Earliest classified record in the tracked set (unreviewed): 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

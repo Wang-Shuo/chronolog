@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 99ae79385dee213a23d794c59180bdd09d12beee733ebcfbb28789788dc88f33
+machine_hash: abbdc6bb24002a2f56aa4b5251b2c6844ca2ff55e48bde931e8386d44494e67d
 product: midjourney
 product_name: Midjourney
 record:
@@ -57,6 +57,8 @@ type: change
 # Click the ‘edit’ tab on the left and upload an image
 
 **Midjourney** · 2026-08-27 · [[Themes/editor-experience|Editor Experience]] · [Official source](https://updates.midjourney.com/edit-model-for-v8/) · from [[Releases/Midjourney/midjourney-2026-08-27-https-updates-midjourney-com-edit-model-for-v8-d8d62f6e|Edit Model for V8]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,7 +88,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

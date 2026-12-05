@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 86df7cefe9a4989c3767f8430d5937646554e643e0ed8fd9342a3017822b8792
+machine_hash: 645aff582840ed30265c907f1b3f46811b125bd0f768434922a80c60a1d4c137
 product: chatgpt
 product_name: ChatGPT
 record:
@@ -44,10 +44,10 @@ record:
   title: Audio is deleted once your notes are ready and can’t be accessed or replayed
   type: change
 related_changes:
-- '[[Changes/Raycast/2026-09-28-ai-chat-dictation-with-ctrl-m-in-the-ai-chat-and-quick-ai-composers-now-uses-the|AI
-  Chat : Dictation with Ctrl + M in the AI Chat and Quick AI composers now uses…]]'
 - '[[Changes/Raycast/2026-09-28-ai-chat-dictation-with-ctrl-m-in-the-ai-chat-and-quick-ai-composers-now-uses-the-d03715|AI
   Chat : Dictation with Ctrl + M in the AI Chat and Quick AI composers now uses…]]'
+- '[[Changes/Wispr Flow/2026-09-28-a-reminder-to-add-the-languages-you-speak-desktop|A
+  reminder to add the languages you speak (Desktop)]]'
 - '[[Changes/Wispr Flow/2026-09-28-scratchpad-sync-works-independently-of-dictation-storage-desktop|Scratchpad
   sync works independently of dictation storage (Desktop)]]'
 source_release: '[[Releases/ChatGPT/chatgpt-2026-09-29-meetings-plugin-157dcc24|chatgpt-2026-09-29-meetings-plugin-157dcc24]]'
@@ -61,6 +61,8 @@ type: change
 # Audio is deleted once your notes are ready and can’t be accessed or replayed
 
 **ChatGPT** · 2026-09-29 · [[Themes/voice|Voice and Audio]] · [Official source](https://help.openai.com/en/articles/6825453-chatgpt-release-notes#meetings-plugin) · from [[Releases/ChatGPT/chatgpt-2026-09-29-meetings-plugin-157dcc24|Meetings plugin]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -85,7 +87,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

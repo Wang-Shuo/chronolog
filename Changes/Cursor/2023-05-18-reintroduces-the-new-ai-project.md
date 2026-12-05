@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 81a638fe974ffc9b785215123978526b3648eb429674d0f000f835153591f7c1
+machine_hash: beb71a10b8627e5d08f2e6181a49182bd78510c0099788afed93fbe0d5b79b37
 product: cursor
 product_name: Cursor
 record:
@@ -59,6 +59,8 @@ type: change
 # Reintroduces the "New AI Project"
 
 **Cursor** · 2023-05-18 · [[Themes/projects-workspaces|Projects and Workspaces]] · [Official source](https://cursor.com/changelog/0-2-17) · from [[Releases/Cursor/cursor-2023-05-18-0-2-17-https-cursor-com-changelog-0-2-17-103ba11d|Fixes! (2023-05-018)]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -81,7 +83,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2022-12-15 · ChatGPT · [[Changes/ChatGPT/2022-12-15-conversation-history-you-ll-soon-be-able-to-view-past-conversations-with-chatgpt|Conversation history: You’ll soon be able to view past conversations with ChatGPT…]]
+- Earliest classified record in the tracked set (unreviewed): 2022-12-15 · ChatGPT · [[Changes/ChatGPT/2022-12-15-conversation-history-you-ll-soon-be-able-to-view-past-conversations-with-chatgpt|Conversation history: You’ll soon be able to view past conversations with ChatGPT…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

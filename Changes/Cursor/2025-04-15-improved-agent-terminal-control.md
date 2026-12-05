@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: change
-machine_hash: 3c8f480ee60b1d59936d29d7bdcbf0cbeabbf106ffd6281e65ca709c759347d7
+machine_hash: 330b036fae8c2e6ad8c5bea44e6e3aa77ebe68cd23230ab0c555ae051edafb6e
 product: cursor
 product_name: Cursor
 record:
@@ -75,6 +75,8 @@ type: change
 # Improved agent terminal control
 
 **Cursor** · 2025-04-15 · [[Themes/developer-workflow|Developer Workflow]] · [Official source](https://cursor.com/changelog/0-49) · from [[Releases/Cursor/cursor-2025-04-15-0-49-https-cursor-com-changelog-0-49-3e16488f|Rules generation, improved agent terminal and MCP images]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -91,7 +93,7 @@ type: change
 - [[Changes/Cursor/2025-04-15-new-models|New models]] · Model Support
 - [[Changes/Cursor/2025-04-15-chat-history-has-moved-into-the-command-palette-you-can-access-it-from-the-show|More accessible history]] · Interface Experience
 - [[Changes/Cursor/2025-04-15-images-in-mcp|Images in MCP]] · Apps and Integrations
-- [[Changes/Cursor/2025-04-15-project-structure-in-context-beta|Project structure in context (Beta)]] · Context Window
+- [[Changes/Cursor/2025-04-15-project-structure-in-context-beta|Project structure in context (Beta)]] · Interface Experience
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
@@ -104,7 +106,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
+- Earliest classified record in the tracked set (unreviewed): 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

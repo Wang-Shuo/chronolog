@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: f3c5eb51d56b071ab7a9d924e2c707bfa39b22d79375c3f9ae7529d73ad5aa5c
+machine_hash: 2caf4735e4a1dace6abc68c592a03309a3d7cb9fad4258623beef2125f4094d7
 product: ollama
 product_name: Ollama
 record:
@@ -61,6 +61,8 @@ type: change
 # `ollama run --verbose` will now show peak memory usage when using Ollama's MLX engine
 
 **Ollama** · 2026-03-02 · [[Themes/reliability-performance|Reliability and Performance]] · [Official source](https://github.com/ollama/ollama/releases/tag/v0.17.5) · from [[Releases/Ollama/ollama-2026-03-02-v0-17-5-github-291735275-cda2bceb|v0.17.5]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -85,7 +87,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

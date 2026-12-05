@@ -1,23 +1,24 @@
 ---
 card_id: devin-2026-04-15-7fd3f7
 date: '2026-04-15'
-description: 'Devin · 2026-04-15 · Agent Mode: Agent Client Protocol now supports
-  a summarizer method for generating session summaries programmatically, useful for…'
+description: 'Devin · 2026-04-15 · Apps and Integrations: Agent Client Protocol now
+  supports a summarizer method for generating session summaries programmatically,
+  useful…'
 diffusion:
-  first_in_tracked: '[[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents,
-    new docs]]'
+  first_in_tracked: '[[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If
+    you have a recording with each speaker with a different microphone, or saved…]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 1014
+  lag_days: 2679
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
-  theme: agent-mode
+  theme: apps-integrations
   tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: launch
-machine_hash: 6075db745407b4593a0b2e33333c3e54c01922d727321e3ce3d4de8bb5da52e3
+machine_hash: 06138df9cdb5e6cf3de0d16cee02c1cd16c9d35ed83ae17ed04db48cfa233975
 product: devin
 product_name: Devin
 record:
@@ -42,29 +43,25 @@ record:
   slug: acp-summarizer
   source_release: devin-2026-04-15-2026-04-15-d55fb74d
   source_type: devin_changelog
-  theme: agent-mode
-  theme_matches:
-  - matched_terms:
-    - agent
-    score: 50
-    theme: agent-mode
-  - matched_terms:
-    - integrations
-    score: 50
+  theme: apps-integrations
+  theme_resolution: evidence-bound-semantic-review-v1
+  theme_review:
+    rationale: An Agent Client Protocol method exposes session summaries programmatically.
+    reviewed_on: '2026-11-10'
+    reviewer: Codex · archived-evidence semantic review
+    source_sha256: e825432f5d0047281cb5b20c92eca224704173606add44c86a90c39b303ae2aa
     theme: apps-integrations
-  theme_resolution: manual-semantic-rule-v1
   title: ACP Summarizer
   type: change
 related_changes:
-- '[[Changes/Notion/2026-04-14-teams-and-custom-agents-working-together|Teams and
-  Custom Agents, working together]]'
-- '[[Changes/Notion/2026-04-14-ai-autofill-in-databases-powered-by-custom-agents|AI
-  Autofill in databases, powered by Custom Agents]]'
-- '[[Changes/Codex CLI/2026-04-15-7-agent-mode-changes-in-rust-v0-121-0|7 Agent Mode
-  changes in rust-v0.121.0]]'
+- '[[Changes/Claude Code/2026-04-15-4-apps-and-integrations-changes-in-v2-1-110|4
+  Apps and Integrations changes in v2.1.110]]'
+- '[[Changes/Codex CLI/2026-04-15-9-apps-and-integrations-changes-in-rust-v0-121-0|9
+  Apps and Integrations changes in rust-v0.121.0]]'
+- '[[Changes/Devin/2026-04-15-granola-mcp-server|Granola MCP Server]]'
 source_release: '[[Releases/Devin/devin-2026-04-15-2026-04-15-d55fb74d|devin-2026-04-15-2026-04-15-d55fb74d]]'
 source_type: devin_changelog
-theme: agent-mode
+theme: apps-integrations
 title: ACP Summarizer
 type: change
 ---
@@ -72,7 +69,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # ACP Summarizer
 
-**Devin** · 2026-04-15 · [[Themes/agent-mode|Agent Mode]] · Launch · [Official source](https://docs.devin.ai/release-notes/2026) · from [[Releases/Devin/devin-2026-04-15-2026-04-15-d55fb74d|Devin updates — 2026-04-15]]
+**Devin** · 2026-04-15 · [[Themes/apps-integrations|Apps and Integrations]] · Launch · [Official source](https://docs.devin.ai/release-notes/2026) · from [[Releases/Devin/devin-2026-04-15-2026-04-15-d55fb74d|Devin updates — 2026-04-15]]
+
+Theme classification reviewed: 2026-11-10 · Codex · archived-evidence semantic review. This is not a capability launch-date review.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -94,16 +93,16 @@ type: change
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Agent Mode
+## Nearby in Apps and Integrations
 
-- Earlier: 2026-04-15 · Codex CLI · [[Changes/Codex CLI/2026-04-15-7-agent-mode-changes-in-rust-v0-121-0|7 Agent Mode changes in rust-v0.121.0]]
-- Later: 2026-04-15 · Notion · [[Changes/Notion/2026-04-15-notion-agent-now-shows-your-calendar-to-help-you-find-available-time-with-teamma|Schedule meetings with Notion Agent]]
+- Earlier: 2026-04-15 · Codex CLI · [[Changes/Codex CLI/2026-04-15-9-apps-and-integrations-changes-in-rust-v0-121-0|9 Apps and Integrations changes in rust-v0.121.0]]
+- Later: 2026-04-15 · GitHub Copilot CLI · [[Changes/GitHub Copilot CLI/2026-04-15-add-copilot-plugin-marketplace-update-command-to-refresh-plugin-catalogs|Add copilot plugin marketplace update command to refresh plugin catalogs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

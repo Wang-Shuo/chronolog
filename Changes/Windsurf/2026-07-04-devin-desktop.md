@@ -1,23 +1,23 @@
 ---
 card_id: windsurf-2026-07-04-089913
 date: '2026-07-04'
-description: 'Windsurf · 2026-07-04 · Mobile and Desktop: Added "New session in space"
-  to the session kebab menu.'
+description: 'Windsurf · 2026-07-04 · Agent Mode: Added "New session in space" to
+  the session kebab menu.'
 diffusion:
-  first_in_tracked: '[[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command
-    + R to insert a speaker label (ctrl + R on Windows)]]'
+  first_in_tracked: '[[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents,
+    new docs]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 2792
+  lag_days: 1094
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
-  theme: mobile-desktop
+  theme: agent-mode
   tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: c1951be18880b875ea43838d1aa03b29c5b5500dcb23c680d3201d5feb94ed3a
+machine_hash: c2c28dd87eeb62cb2dee4bfe70ec0fd1e68e6add52366bee841dffed16368740
 product: windsurf
 product_name: Windsurf
 record:
@@ -57,19 +57,19 @@ record:
   slug: devin-desktop
   source_release: windsurf-2026-07-04-v3-4-22-cbfcfc79
   source_type: windsurf_changelog
-  theme: mobile-desktop
+  theme: agent-mode
+  theme_resolution: semantic-boundary-review-v1
   title: Devin Desktop
   type: change
 related_changes:
-- '[[Changes/Wispr Flow/2026-07-02-flow-now-switches-back-automatically-for-more-apps-ios|Flow
-  now switches back automatically for more apps (iOS)]]'
-- '[[Changes/Kimi Code/2026-07-03-keep-automatic-background-updates-from-flashing-a-console-window-on-windows|Keep
-  automatic background updates from flashing a console window on Windows]]'
 - '[[Changes/Replit/2026-07-03-the-redesigned-replit-desktop-app|The redesigned Replit
   Desktop App]]'
+- '[[Changes/Replit/2026-07-03-sell-in-your-app-with-whop|Sell in your app with Whop]]'
+- '[[Changes/Kimi Code/2026-07-04-wait-for-background-subagents-to-finish-and-respond-to-their-results-before-exit|Wait
+  for background subagents to finish and respond to their results before exiting…]]'
 source_release: '[[Releases/Windsurf/windsurf-2026-07-04-v3-4-22-cbfcfc79|windsurf-2026-07-04-v3-4-22-cbfcfc79]]'
 source_type: windsurf_changelog
-theme: mobile-desktop
+theme: agent-mode
 title: Devin Desktop
 type: change
 ---
@@ -77,7 +77,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # Devin Desktop
 
-**Windsurf** · 2026-07-04 · [[Themes/mobile-desktop|Mobile and Desktop]] · Launch · [Official source](https://docs.devin.ai/desktop/changelog#v3-4-22) · from [[Releases/Windsurf/windsurf-2026-07-04-v3-4-22-cbfcfc79|v3.4.22]]
+**Windsurf** · 2026-07-04 · [[Themes/agent-mode|Agent Mode]] · Launch · [Official source](https://docs.devin.ai/desktop/changelog#v3-4-22) · from [[Releases/Windsurf/windsurf-2026-07-04-v3-4-22-cbfcfc79|v3.4.22]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -107,16 +109,16 @@ type: change
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Mobile and Desktop
+## Nearby in Agent Mode
 
-- Earlier: 2026-07-03 · Replit · [[Changes/Replit/2026-07-03-the-redesigned-replit-desktop-app|The redesigned Replit Desktop App]]
-- Later: 2026-07-06 · Kimi Code · [[Changes/Kimi Code/2026-07-06-3-mobile-and-desktop-changes-in-kimi-code-0-23-0|3 Mobile and Desktop changes in Kimi Code 0.23.0]]
+- Earlier: 2026-07-04 · Kimi Code · [[Changes/Kimi Code/2026-07-04-wait-for-background-subagents-to-finish-and-respond-to-their-results-before-exit|Wait for background subagents to finish and respond to their results before exiting…]]
+- Later: 2026-07-06 · Claude Code · [[Changes/Claude Code/2026-07-06-3-agent-mode-changes-in-v2-1-202|3 Agent Mode changes in v2.1.202]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

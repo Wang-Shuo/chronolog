@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 64a4ebadca53caba3a289573a68e2c39e4b3a3442b2a07b041b6afa215dd3e31
+machine_hash: b638d45a01b98a3f2313c276e2eceeeb0625a91348c6851ec9eb508f645e8839
 product: cursor
 product_name: Cursor
 record:
@@ -63,6 +63,8 @@ type: change
 # Removed Auto-Accept on Commit setting so pending diffs are automatically accepted…
 
 **Cursor** · 2026-02-17 · [[Themes/developer-workflow|Developer Workflow]] · [Official source](https://cursor.com/changelog/2-5) · from [[Releases/Cursor/cursor-2026-02-17-2-5-https-cursor-com-changelog-2-5-82892320|Plugins, Sandbox Access Controls, and Async Subagents]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -97,7 +99,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
+- Earliest classified record in the tracked set (unreviewed): 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

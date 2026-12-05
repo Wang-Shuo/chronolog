@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 8df0aa5db4e1d1d4530d8195c6d381d1e0ce1517ab00547510e89e4fd76ca15c
+machine_hash: 6b5f522dc106231d6f8691592806395df468cf44c88d7a9e7dc2ce31ef60d5e0
 product: cursor
 product_name: Cursor
 record:
@@ -59,6 +59,8 @@ type: change
 # 1.7.41: Token sync improvements for authentication
 
 **Cursor** · 2025-09-29 · [[Themes/account-access|Account and Access]] · [Official source](https://cursor.com/changelog/1-7) · from [[Releases/Cursor/cursor-2025-09-29-1-7-https-cursor-com-changelog-1-7-0a03c0ae|Browser Controls, Plan Mode, and Hooks]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -101,7 +103,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

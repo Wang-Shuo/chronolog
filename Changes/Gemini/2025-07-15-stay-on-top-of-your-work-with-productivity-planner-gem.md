@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: bd6df902f165e1f21663671bb9b4a00fc9c9fa9ff4b22b4e8a1a19114ea17b36
+machine_hash: 94c099ed34d4b31a00afd16f5c4146fb472d332cc45f33658b2045cd6aa227f5
 product: gemini
 product_name: Gemini
 record:
@@ -83,6 +83,8 @@ type: change
 # Stay on Top of Your Work with Productivity Planner Gem
 
 **Gemini** · 2025-07-15 · [[Themes/context-window|Context Window]] · Launch · [Official source](https://gemini.google/us/release-notes/?hl=en) · from [[Releases/Gemini/gemini-2025-07-15-2025-07-15-dc83574a|Gemini updates — 2025-07-15]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -107,7 +109,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

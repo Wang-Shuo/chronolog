@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: launch
-machine_hash: 0539e7c308f50493ca1d25c3c4b7a566ae149f2101c3d41366db99f8d91b96b4
+machine_hash: 9d86a4e889ea9e63501c4ee1a02690cdedcdd7f7aece00a1a6de891e2f5c6aac
 product: cursor
 product_name: Cursor
 record:
@@ -63,6 +63,8 @@ type: change
 # /btw support in CLI
 
 **Cursor** · 2026-04-14 · [[Themes/agent-mode|Agent Mode]] · Launch · [Official source](https://cursor.com/changelog/04-14-26) · from [[Releases/Cursor/cursor-2026-04-14-cli-debug-mode-and-btw-support-https-cursor-com-changelog-04-14-43ba096a|CLI Debug Mode and /btw Support]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -93,7 +95,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

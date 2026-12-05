@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 589c545eb6d01aac24f4a263b57f36501be1dd212f0fc2e9e5bbada8f09e1ae1
+machine_hash: cb1df8681697e48244d1fd27090c73f6782a3586c3bc842928a57f64e5bd6799
 product: midjourney
 product_name: Midjourney
 record:
@@ -57,6 +57,8 @@ type: change
 # 'Report Bug' can now be found under the 'Help' menu
 
 **Midjourney** · 2024-06-12 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://updates.midjourney.com/web-updates/) · from [[Releases/Midjourney/midjourney-2024-06-12-https-updates-midjourney-com-web-updates-d488b2e3|Web Updates]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -81,7 +83,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

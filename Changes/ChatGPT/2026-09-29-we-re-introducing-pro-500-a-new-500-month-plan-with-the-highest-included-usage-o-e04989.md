@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 6e8200ac57dbf93818fa6c2a9d1807725890f1e321fdc47294ed628f50ea3e01
+machine_hash: 052aef08bf1556b006e0047b941b14b9aa09f66b57694b519ee1d908039cbc8e
 product: chatgpt
 product_name: ChatGPT
 record:
@@ -65,6 +65,14 @@ record:
     score: 50
     theme: reliability-performance
   theme_resolution: manual-semantic-rule-v2
+  theme_review:
+    rationale: 'Capability evidence also supports this primary theme: Introduce Pro
+      500 at $500 monthly with Astra Ultrafast eligibility and allowance-then-credit
+      usage.'
+    reviewed_on: '2026-11-10'
+    reviewer: Codex · archived-evidence semantic review
+    source_sha256: d9e07d65d9b247ff2ad7c98a71f2badaad1219ec08b3366e3d479f46fa0eefb5
+    theme: pricing-model
   title: A new Pro plan with Astra Ultrafast
   type: change
 related_changes:
@@ -83,6 +91,8 @@ type: change
 # A new Pro plan with Astra Ultrafast
 
 **ChatGPT** · 2026-09-29 · [[Themes/pricing-model|Pricing Model]] · Launch · [Official source](https://help.openai.com/en/articles/6825453-chatgpt-release-notes#a-new-pro-plan-with-astra-ultrafast) · from [[Releases/ChatGPT/chatgpt-2026-09-29-a-new-pro-plan-with-astra-ultrafast-f0c84e90|A new Pro plan with Astra Ultrafast]]
+
+Theme classification reviewed: 2026-11-10 · Codex · archived-evidence semantic review. This is not a capability launch-date review.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -107,7 +117,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

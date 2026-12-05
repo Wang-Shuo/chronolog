@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: d5a7aceee0b38b5a40ea01d35e4680e26bc17a301dd85e45e60c3f9dc348c6dd
+machine_hash: 6c40181657bfc4ff6679fa67090aa4bcc4aed6977601a35ab639f1361f9e10d7
 product: descript
 product_name: Descript
 record:
@@ -79,6 +79,8 @@ type: change
 # Gemini 3 now available in Underlord**
 
 **Descript** · 2025-11-21 · [[Themes/model-support|Model Support]] · Launch · [Official source](https://feedback.descript.com/changelog/release-roundupnovember-21st-2025) · from [[Releases/Descript/descript-2025-11-21-691f93d1f2015b6143a936e6-495dc9d9|Release roundup—November 21st, 2025]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -118,7 +120,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

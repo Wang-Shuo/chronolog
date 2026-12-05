@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: e400dab29ddd2650bbfd34c617e9bb5f425bec23bdbdba93f6bd16751d00c3e0
+machine_hash: 5424194e8f31c301f7fc8fd1981180d1f4abac35e10b30b4471c0500cc5a88ec
 product: cline
 product_name: Cline
 record:
@@ -77,6 +77,8 @@ type: change
 # Global rules are now also read from `~/Cline/Rules`, which is where the Rules tab…
 
 **Cline** · 2026-09-02 · [[Themes/developer-workflow|Developer Workflow]] · [Official source](https://github.com/cline/cline/releases/tag/v4.1.17) · from [[Releases/Cline/cline-2026-09-02-v4-1-17-github-381000681-694bbda2|v4.1.17]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -106,7 +108,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
+- Earliest classified record in the tracked set (unreviewed): 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

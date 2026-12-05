@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 8252263d2273ea1c4c19d0a0aabb10d54aabd9ca8707b7530841c4b03afa6186
+machine_hash: 1511ac9894e6afbeb1cec2245767a87a753ff89e1f9fd35931f92ba942b46a5c
 product: claude-code
 product_name: Claude Code
 record:
@@ -71,6 +71,8 @@ type: change
 # Added `memory` frontmatter field support for agents, enabling persistent memory…
 
 **Claude Code** · 2026-02-06 · [[Themes/memory|Memory and Personalization]] · [Official source](https://github.com/anthropics/claude-code/releases/tag/v2.1.33) · from [[Releases/Claude Code/claude-code-2026-02-06-v2-1-33-github-283581096-0f5b01a0|v2.1.33]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -99,7 +101,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-20 · ChatGPT · [[Changes/ChatGPT/2023-07-20-we-re-starting-to-roll-out-custom-instructions-giving-you-more-control-over-chat-37833c|Custom instructions are rolling out in beta]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-20 · ChatGPT · [[Changes/ChatGPT/2023-07-20-we-re-starting-to-roll-out-custom-instructions-giving-you-more-control-over-chat-37833c|Custom instructions are rolling out in beta]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

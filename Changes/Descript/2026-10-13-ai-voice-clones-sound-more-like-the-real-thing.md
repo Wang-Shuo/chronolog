@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: d6891307c0f149a0e06d22b3ab5d90c364f7fd3d5be4061a4c20249544539e84
+machine_hash: 54b170a622cd0df8014eb2cab1049efda65eac0a07735e1b318198ff8e093596
 product: descript
 product_name: Descript
 record:
@@ -64,6 +64,8 @@ type: change
 # AI voice clones sound more like the real thing
 
 **Descript** · 2026-10-13 · [[Themes/voice|Voice and Audio]] · Launch · [Official source](https://feedback.descript.com/changelog/release-roundupoctober-12-2026) · from [[Releases/Descript/descript-2026-10-13-6acd9a3948cc9979847dd5eb-0215acfe|Release roundup—October 12, 2026]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -93,7 +95,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

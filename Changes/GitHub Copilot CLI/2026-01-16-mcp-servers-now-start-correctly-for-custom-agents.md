@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 430efd75bf40c07702228e331845a2052602faf248850409d038509549313a2e
+machine_hash: a62db6034357de4449de5d7d64732a8ce53f39189604e9518c90b56f81e1d108
 product: github-copilot-cli
 product_name: GitHub Copilot CLI
 record:
@@ -68,6 +68,8 @@ type: change
 # MCP servers now start correctly for custom agents
 
 **GitHub Copilot CLI** · 2026-01-16 · [[Themes/apps-integrations|Apps and Integrations]] · [Official source](https://github.com/github/copilot-cli/releases/tag/v0.0.384) · from [[Releases/GitHub Copilot CLI/github-copilot-cli-2026-01-16-v0-0-384-github-277297952-1cab0865|0.0.384]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -98,7 +100,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

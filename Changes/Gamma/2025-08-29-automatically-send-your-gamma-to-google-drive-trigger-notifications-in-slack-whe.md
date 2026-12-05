@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: c02ba2134dedf4b291cadc604b33571a443bf2caa9f649349822ff7dad9d30c9
+machine_hash: ef43b06087aa9d6df08ba8d14f8e6e824b224bf1ea0fceb91cd5279d8e0c0fab
 product: gamma
 product_name: Gamma
 record:
@@ -67,6 +67,8 @@ type: change
 # 🚀 Automatically send your Gamma to Google Drive, trigger notifications in Slack…
 
 **Gamma** · 2025-08-29 · [[Themes/presentation-creation|Presentation Creation]] · [Official source](https://ideas.gamma.app/changelog/automate-your-workflow-with-zapier) · from [[Releases/Gamma/gamma-2025-08-29-68b09edd47a20a04c5c20a0f-3eb92e31|Automate your workflow with Zapier]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -92,7 +94,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2021-07-09 · Synthesia · [[Changes/Synthesia/2021-07-09-you-can-now-import-powerpoint-presentations-and-turn-them-into-engaging-videos|Import PowerPoint presentations]]
+- Earliest classified record in the tracked set (unreviewed): 2021-07-09 · Synthesia · [[Changes/Synthesia/2021-07-09-you-can-now-import-powerpoint-presentations-and-turn-them-into-engaging-videos|Import PowerPoint presentations]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

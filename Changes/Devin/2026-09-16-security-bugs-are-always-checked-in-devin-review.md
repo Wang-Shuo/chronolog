@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 269ddb41c1163c3fbf5cbce6928f6ad17bd80b6c6979c4c9822d0ff7b8d85e57
+machine_hash: fb8639e7bd665db348c11746a7a3c3eb22613c9b3cf77d26ba180f68a4d98b05
 product: devin
 product_name: Devin
 record:
@@ -61,6 +61,8 @@ type: change
 # Security Bugs Are Always Checked in Devin Review
 
 **Devin** · 2026-09-16 · [[Themes/safety-privacy|Safety and Privacy]] · Launch · [Official source](https://docs.devin.ai/release-notes/2026) · from [[Releases/Devin/devin-2026-09-16-2026-09-16-cc8072e1|Devin updates — 2026-09-16]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -74,7 +76,7 @@ type: change
 
 - [[Changes/Devin/2026-09-16-mcp-secrets-are-now-managed-in-the-mcp-page|MCP Secrets Are Now Managed in the MCP Page]] · Apps and Integrations
 - [[Changes/Devin/2026-09-16-connection-page-titles|Connection Page Titles]] · Apps and Integrations
-- [[Changes/Devin/2026-09-16-teams-improvements|Teams Improvements]] · Collaboration
+- [[Changes/Devin/2026-09-16-teams-improvements|Teams Improvements]] · Developer Workflow
 - [[Changes/Devin/2026-09-16-agent-mode-icons-in-the-sidebar|Agent Mode Icons in the Sidebar]] · Agent Mode
 - [[Changes/Devin/2026-09-16-admins-can-opt-into-allowing-automations-on-public-gitlab-repos|Admins Can Opt into Allowing Automations on Public GitLab Repos]] · Automation and Scheduling
 - [[Changes/Devin/2026-09-16-read-only-customize-view|Read-only Customize View]] · Search and Browsing
@@ -82,7 +84,7 @@ type: change
 - [[Changes/Devin/2026-09-16-blueprint-source-in-the-v3-api|Blueprint Source in the v3 API]] · Developer Workflow
 - [[Changes/Devin/2026-09-16-skipped-questions-are-shown-as-skipped|Skipped Questions Are Shown as Skipped]] · Apps and Integrations
 - [[Changes/Devin/2026-09-16-live-voice-mode|Live Voice Mode]] · Voice and Audio
-- [[Changes/Devin/2026-09-16-copied-messages-keep-their-formatting|Copied Messages Keep Their Formatting]] · Files and Data
+- [[Changes/Devin/2026-09-16-copied-messages-keep-their-formatting|Copied Messages Keep Their Formatting]] · Interface Experience
 - [[Changes/Devin/2026-09-16-slack-user-group-mention-triggers-for-automations-and-oncall|Slack User-Group Mention Triggers for Automations and Oncall]] · Automation and Scheduling
 - [[Changes/Devin/2026-09-16-install-a-personal-plugin-from-a-directory|Install a Personal Plugin from a Directory]] · Apps and Integrations
 <!-- chronolog:end -->
@@ -97,7 +99,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

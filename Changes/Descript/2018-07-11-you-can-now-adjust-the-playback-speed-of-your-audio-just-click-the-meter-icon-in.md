@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 0195617eed71d695c7cba6058aefe9e2c32e12bf323b8a2b8d016e4e34dfa089
+machine_hash: 1197148ef0f60472bcf297840f071c45119096cc7314ab61d498cc14b73fd9c1
 product: descript
 product_name: Descript
 record:
@@ -79,6 +79,8 @@ type: change
 # Playback speed controls & patient playback
 
 **Descript** · 2018-07-11 · [[Themes/voice|Voice and Audio]] · [Official source](https://feedback.descript.com/changelog/playback-speed-controls-patient-playback) · from [[Releases/Descript/descript-2018-07-11-5d2804c44a60f650a6153e76-6f8a77a2|Playback speed controls & patient playback]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -105,7 +107,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

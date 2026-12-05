@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: d26f31f3b62b72d033b0738ae4b68feab3ed34ee00114104609a81b8c69391bf
+machine_hash: 05326d2153ec5cc046f6a78a085ff026156f6b83513c5418c406735b3c50dd91
 product: superwhisper
 product_name: Superwhisper
 record:
@@ -64,6 +64,8 @@ type: change
 # 4 Reliability and Performance changes in Superwhisper Windows 1.3.4
 
 **Superwhisper** · 2026-03-26 · [[Themes/reliability-performance|Reliability and Performance]] · Digest · [Official source](https://superwhisper.com/changelog?platform=windows) · from [[Releases/Superwhisper/superwhisper-2026-03-26-windows-1-3-4-b89e54b6|Superwhisper Windows 1.3.4]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -94,13 +96,13 @@ Source: https://superwhisper.com/changelog?platform=windows
 ## Nearby in Reliability and Performance
 
 - Earlier: 2026-03-26 · OpenCode · [[Changes/OpenCode/2026-03-26-bypass-local-sse-event-streaming-in-worker-for-improved-performance|Bypass local SSE event streaming in worker for improved performance]]
-- Later: 2026-03-27 · Devin · [[Changes/Devin/2026-03-27-various-bug-fixes-and-performance-improvements-across-the-platform|Various bug fixes and performance improvements across the platform]]
+- Later: 2026-03-27 · Claude Code · [[Changes/Claude Code/2026-03-27-reduced-startup-event-loop-stalls-when-many-claude-ai-mcp-connectors-are-configu|Reduced startup event-loop stalls when many claude.ai MCP connectors are configured…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

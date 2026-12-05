@@ -1,24 +1,24 @@
 ---
 card_id: openclaw-2026-06-30-f0a06f
 date: '2026-06-30'
-description: 'OpenClaw · 2026-06-30 · Music Generation: Background image, video, and
-  music results now return to the chat that requested them when the task starts without
-  a…'
+description: 'OpenClaw · 2026-06-30 · Reliability and Performance: Background image,
+  video, and music results now return to the chat that requested them when the task
+  starts…'
 diffusion:
-  first_in_tracked: '[[Changes/Descript/2019-12-18-makes-it-easier-to-work-with-music-at-the-top-of-a-composition|Drag
-    pinned tracks into negative time -]]'
+  first_in_tracked: '[[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening
+    Projects is now much faster]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 2386
+  lag_days: 2780
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
-  theme: music-generation
+  theme: reliability-performance
   tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 4e1e47cbb36b4da92b8f6514da8ceacbe905b056bdf24dc7deadf6e43671e204
+machine_hash: 681524d2458853d807ce349fa2a87aaea9bd622596820834df37bbe26bb6a125
 product: openclaw
 product_name: OpenClaw
 record:
@@ -44,19 +44,26 @@ record:
   slug: background-image-video-and-music-results-now-return-to-the-chat-that-requested-t
   source_release: openclaw-2026-06-30-v2026-6-11-23cb95a9
   source_type: openclaw_changelog
-  theme: music-generation
+  theme: reliability-performance
+  theme_resolution: evidence-bound-semantic-review-v1
+  theme_review:
+    rationale: Background result routing is repaired across several output modalities.
+    reviewed_on: '2026-11-10'
+    reviewer: Codex · archived-evidence semantic review
+    source_sha256: ce9f2d602375534af3874073540447f94712a63015ef38ad64e2e008dd763e43
+    theme: reliability-performance
   title: Background image, video, and music results now return to the chat that requested…
   type: change
 related_changes:
-- '[[Changes/Suno/2026-06-04-share-lyrics-from-the-ios-notes-app-the-app-will-transcribe-the-note-in-the-lyri|Share
-  lyrics from the iOS Notes app]]'
-- '[[Changes/Suno/2026-06-11-our-updated-stem-separation-tool-gives-you-three-ways-to-extract-stems-from-your|Stem
-  Separation improvements]]'
-- '[[Changes/Runway/2026-06-29-generate-up-to-120-seconds-of-dynamic-speech-sound-design-and-music-with-simple|Seed
-  Audio 1.0]]'
+- '[[Changes/Lovable/2026-06-30-faster-ai-responses-in-your-app-with-openai-priority-processing|Faster
+  AI responses in your app with OpenAI priority processing]]'
+- '[[Changes/Ollama/2026-06-30-2-reliability-and-performance-changes-in-v0-31-1|2
+  Reliability and Performance changes in v0.31.1]]'
+- '[[Changes/OpenClaw/2026-06-30-4-reliability-and-performance-changes-in-v2026-6-11|4
+  Reliability and Performance changes in v2026.6.11]]'
 source_release: '[[Releases/OpenClaw/openclaw-2026-06-30-v2026-6-11-23cb95a9|openclaw-2026-06-30-v2026-6-11-23cb95a9]]'
 source_type: openclaw_changelog
-theme: music-generation
+theme: reliability-performance
 title: Background image, video, and music results now return to the chat that requested…
 type: change
 ---
@@ -64,7 +71,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # Background image, video, and music results now return to the chat that requested…
 
-**OpenClaw** · 2026-06-30 · [[Themes/music-generation|Music Generation]] · [Official source](https://docs.openclaw.ai/releases/2026.6.11) · from [[Releases/OpenClaw/openclaw-2026-06-30-v2026-6-11-23cb95a9|v2026.6.11]]
+**OpenClaw** · 2026-06-30 · [[Themes/reliability-performance|Reliability and Performance]] · [Official source](https://docs.openclaw.ai/releases/2026.6.11) · from [[Releases/OpenClaw/openclaw-2026-06-30-v2026-6-11-23cb95a9|v2026.6.11]]
+
+Theme classification reviewed: 2026-11-10 · Codex · archived-evidence semantic review. This is not a capability launch-date review.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -101,16 +110,16 @@ type: change
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Music Generation
+## Nearby in Reliability and Performance
 
-- Earlier: 2026-06-29 · Runway · [[Changes/Runway/2026-06-29-generate-up-to-120-seconds-of-dynamic-speech-sound-design-and-music-with-simple|Seed Audio 1.0]]
-- Later: 2026-07-07 · Suno · [[Changes/Suno/2026-07-07-answer-4-questions-about-your-team-and-suno-creates-a-song-made-just-for-them|Answer 4 questions about your team and Suno creates a song made just for them]]
+- Earlier: 2026-06-30 · Ollama · [[Changes/Ollama/2026-06-30-2-reliability-and-performance-changes-in-v0-31-1|2 Reliability and Performance changes in v0.31.1]]
+- Later: 2026-07-01 · Devin · [[Changes/Devin/2026-07-01-skills-analytics|Skills Analytics]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-12-18 · Descript · [[Changes/Descript/2019-12-18-makes-it-easier-to-work-with-music-at-the-top-of-a-composition|Drag pinned tracks into negative time -]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

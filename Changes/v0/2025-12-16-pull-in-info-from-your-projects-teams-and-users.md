@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 7ebc71058282dbdc81f9f5aaed48fd6471d073d8be60e787d7c93c8174d8a850
+machine_hash: 937170a88fc590b892225fdad20dce6926095e63cfb9203a66487dd68fa75e35
 product: v0
 product_name: v0
 record:
@@ -58,6 +58,8 @@ type: change
 # Pull in info from your projects, teams, and users
 
 **v0** · 2025-12-16 · [[Themes/collaboration|Collaboration]] · [Official source](https://v0.app/changelog#2025-12-16-linear-mcp) · from [[Releases/v0/v0-2025-12-16-2025-12-16-linear-mcp-55f7d552|Linear MCP Integration]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -82,7 +84,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
+- Earliest classified record in the tracked set (unreviewed): 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

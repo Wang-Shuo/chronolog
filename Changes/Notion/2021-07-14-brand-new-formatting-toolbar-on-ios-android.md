@@ -1,23 +1,23 @@
 ---
 card_id: notion-2021-07-14-9b8bde
 date: '2021-07-14'
-description: 'Notion · 2021-07-14 · Mobile and Desktop: Your Notion mobile app just
-  got a big upgrade! The formatting toolbar above your keyboard is completely redesigned…'
+description: 'Notion · 2021-07-14 · Reliability and Performance: Your Notion mobile
+  app just got a big upgrade! The formatting toolbar above your keyboard is completely…'
 diffusion:
-  first_in_tracked: '[[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command
-    + R to insert a speaker label (ctrl + R on Windows)]]'
+  first_in_tracked: '[[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening
+    Projects is now much faster]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 976
+  lag_days: 968
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
-  theme: mobile-desktop
+  theme: reliability-performance
   tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 09723e34f0fece3150688a4291f1585e5859e53417b43b1b8ee1e7b3f814108b
+machine_hash: 1675717efcebdc97dfd346c035403dcd87f2d49a39415039c101e420f0b0afd4
 product: notion
 product_name: Notion
 record:
@@ -47,19 +47,19 @@ record:
   slug: brand-new-formatting-toolbar-on-ios-android
   source_release: notion-2021-07-14-https-www-notion-com-releases-2021-07-14-f11936cb
   source_type: notion_changelog
-  theme: mobile-desktop
+  theme: reliability-performance
+  theme_resolution: semantic-boundary-review-v1
   title: Brand new formatting toolbar on iOS & Android
   type: change
 related_changes:
-- '[[Changes/Descript/2021-05-11-descript-now-supports-live-transcription-https-help-descript-com-hc-en-us-articl|Live
-  Transcription in Windows App]]'
-- "[[Changes/Notion/2021-05-13-2-mobile-and-desktop-changes-in-start-building-with-the-api|2
-  Mobile and Desktop changes in Start building with the API \U0001F477\U0001F3FB♀️\U0001F477\U0001F3FE♂️]]"
-- '[[Changes/Raycast/2021-06-16-contacts-added-action-to-call-phone-number-with-iphone|Contacts:
-  Added action to call phone number with iPhone]]'
+- '[[Changes/Notion/2021-04-21-improved-the-speed-of-displaying-page-history-versions-with-a-lot-of-content|Improved
+  the speed of displaying page history versions with a lot of content]]'
+- "[[Changes/Notion/2021-04-21-pages-load-50-faster|Pages load 50% faster \U0001F955]]"
+- '[[Changes/Raycast/2021-06-16-my-schedule-improved-performance-by-fetching-only-events-of-the-next-month-inste|My
+  Schedule: Improved performance by fetching only events of the next month instead…]]'
 source_release: '[[Releases/Notion/notion-2021-07-14-https-www-notion-com-releases-2021-07-14-f11936cb|notion-2021-07-14-https-www-notion-com-releases-2021-07-14-f11936cb]]'
 source_type: notion_changelog
-theme: mobile-desktop
+theme: reliability-performance
 title: Brand new formatting toolbar on iOS & Android
 type: change
 ---
@@ -67,7 +67,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # Brand new formatting toolbar on iOS & Android
 
-**Notion** · 2021-07-14 · [[Themes/mobile-desktop|Mobile and Desktop]] · Launch · [Official source](https://www.notion.com/releases/2021-07-14) · from [[Releases/Notion/notion-2021-07-14-https-www-notion-com-releases-2021-07-14-f11936cb|Better mobile apps & public pages 🌐]]
+**Notion** · 2021-07-14 · [[Themes/reliability-performance|Reliability and Performance]] · Launch · [Official source](https://www.notion.com/releases/2021-07-14) · from [[Releases/Notion/notion-2021-07-14-https-www-notion-com-releases-2021-07-14-f11936cb|Better mobile apps & public pages 🌐]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -89,16 +91,16 @@ type: change
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Mobile and Desktop
+## Nearby in Reliability and Performance
 
-- Earlier: 2021-06-16 · Raycast · [[Changes/Raycast/2021-06-16-contacts-added-action-to-call-phone-number-with-iphone|Contacts: Added action to call phone number with iPhone]]
-- Later: 2021-07-27 · Notion · [[Changes/Notion/2021-07-27-improved-calendar-view-on-ipad-android-tablets|Improved Calendar view on iPad & Android tablets]]
+- Earlier: 2021-06-16 · Raycast · [[Changes/Raycast/2021-06-16-my-schedule-improved-performance-by-fetching-only-events-of-the-next-month-inste|My Schedule: Improved performance by fetching only events of the next month instead…]]
+- Later: 2021-07-16 · Synthesia · [[Changes/Synthesia/2021-07-16-automatically-speed-up-or-slow-down-the-background-video-so-that-it-s-duration-m|Match to script]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

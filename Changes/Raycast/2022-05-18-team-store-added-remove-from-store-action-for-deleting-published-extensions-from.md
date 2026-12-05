@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 0ce8a086119ffc899b5c4c24e44b0400c6e52f6e0f85690820d4a76d7c51212b
+machine_hash: a55afb687a422a8808833806c86f027c75fd83d993f1fd2d312300f005e57f34
 product: raycast
 product_name: Raycast
 record:
@@ -42,9 +42,10 @@ record:
   title: 'Team Store: Added “Remove from Store” action for deleting published extensions…'
   type: change
 related_changes:
+- '[[Changes/Raycast/2022-02-09-store-discover-top-extensions|Store: Discover top
+  extensions]]'
 - '[[Changes/Descript/2022-02-23-improvements-bug-fixes|Improvements & bug fixes]]'
 - '[[Changes/Notion/2022-03-15-streamlined-new-design|Streamlined new design]]'
-- '[[Changes/Raycast/2022-05-04-raycast-for-teams-beta|Raycast for Teams (Beta)]]'
 source_release: '[[Releases/Raycast/raycast-2022-05-18-macos-v1-1-35-0-621f171b|raycast-2022-05-18-macos-v1-1-35-0-621f171b]]'
 source_type: raycast_changelog
 theme: collaboration
@@ -56,6 +57,8 @@ type: change
 # Team Store: Added “Remove from Store” action for deleting published extensions…
 
 **Raycast** · 2022-05-18 · [[Themes/collaboration|Collaboration]] · [Official source](https://www.raycast.com/changelog/macos-v1/1-35-0) · from [[Releases/Raycast/raycast-2022-05-18-macos-v1-1-35-0-621f171b|Raycast macos-v1 1.35.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -67,7 +70,7 @@ type: change
 <!-- chronolog:begin region="context" -->
 ## Also in this release
 
-- [[Changes/Raycast/2022-05-18-various-optimizations-that-should-improve-the-app-s-cold-start-time-reduce-the-a|Various optimizations that should improve the app’s cold start time, reduce…]] · Reliability and Performance
+- [[Changes/Raycast/2022-05-18-various-optimizations-that-should-improve-the-app-s-cold-start-time-reduce-the-a|Various optimizations that should improve the app’s cold start time, reduce…]] · Interface Experience
 - [[Changes/Raycast/2022-05-18-declined-events-aren-t-displayed-in-the-menu-bar-anymore|Declined events aren’t displayed in the menu bar anymore]] · Interface Experience
 - [[Changes/Raycast/2022-05-18-find-screenshots-by-text-in-images|Find screenshots by text in images]] · Developer Workflow
 - [[Changes/Raycast/2022-05-18-2-other-changes-in-raycast-macos-v1-1-35-0|2 other changes in Raycast macos-v1 1.35.0]] · Other changes
@@ -76,14 +79,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Collaboration
 
-- Earlier: 2022-05-04 · Raycast · [[Changes/Raycast/2022-05-04-raycast-for-teams-beta|Raycast for Teams (Beta)]]
+- Earlier: 2022-03-15 · Notion · [[Changes/Notion/2022-03-15-streamlined-new-design|Streamlined new design]]
 - Later: 2022-06-07 · Raycast · [[Changes/Raycast/2022-06-07-share-quicklinks-in-your-team-beta|Share Quicklinks in Your Team (Beta)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
+- Earliest classified record in the tracked set (unreviewed): 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

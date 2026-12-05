@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 92a3f39fd3199b2bbc34ce799bd4ac5210472f1dea2e710a32dcc426e0f744da
+machine_hash: 6826c19ecae9ea332e0e604470716567214f9ebdb4c66119a15a9eca6825f9a1
 product: claude-code
 product_name: Claude Code
 record:
@@ -76,6 +76,8 @@ type: change
 # Improved performance by caching authentication failures for HTTP and SSE MCP…
 
 **Claude Code** · 2026-02-19 · [[Themes/account-access|Account and Access]] · [Official source](https://github.com/anthropics/claude-code/releases/tag/v2.1.49) · from [[Releases/Claude Code/claude-code-2026-02-19-v2-1-49-github-288498923-7c27a140|v2.1.49]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -104,7 +106,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

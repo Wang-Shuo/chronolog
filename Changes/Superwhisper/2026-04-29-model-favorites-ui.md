@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 8dafb66f067337f52b2b0125c8ac9dee48570ae961e5390c6f772a7193ee8b52
+machine_hash: bd0131f2cdb69e95711d7d070539f4cbb04320d270ee24b7e6773fd51b3ab309
 product: superwhisper
 product_name: Superwhisper
 record:
@@ -41,10 +41,10 @@ record:
   title: Model favorites UI
   type: change
 related_changes:
+- '[[Changes/Ollama/2026-04-28-poolside-s-first-open-weight-coding-model-laguna-xs-2-https-ollama-com-library-l|Poolside''s
+  first open-weight coding model - Laguna…]]'
 - '[[Changes/OpenCode/2026-04-28-2-model-support-changes-in-v1-14-29|2 Model Support
   changes in v1.14.29]]'
-- '[[Changes/Dify/2026-04-29-27-model-support-changes-in-1-14-0|27 Model Support changes
-  in 1.14.0]]'
 - '[[Changes/OpenCode/2026-04-29-4-model-support-changes-in-v1-14-30|4 Model Support
   changes in v1.14.30]]'
 source_release: '[[Releases/Superwhisper/superwhisper-2026-04-29-windows-1-3-11-a63f0b54|superwhisper-2026-04-29-windows-1-3-11-a63f0b54]]'
@@ -58,6 +58,8 @@ type: change
 # Model favorites UI
 
 **Superwhisper** · 2026-04-29 · [[Themes/model-support|Model Support]] · [Official source](https://superwhisper.com/changelog?platform=windows) · from [[Releases/Superwhisper/superwhisper-2026-04-29-windows-1-3-11-a63f0b54|Superwhisper Windows 1.3.11]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -83,7 +85,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

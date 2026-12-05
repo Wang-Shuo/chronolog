@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 185dfe5457e477264e1e8bdcd975fe0357870ae48b5555442fb1a152272b7587
+machine_hash: 6175a7188ece4e1cf2c8cc825acbea6ae4b2da743cab5b0d045cff831b67e70a
 product: opencode
 product_name: OpenCode
 record:
@@ -60,6 +60,8 @@ type: change
 # Desktop Fixed spacing between model provider sections in Settings
 
 **OpenCode** · 2026-07-14 · [[Themes/model-support|Model Support]] · [Official source](https://opencode.ai/changelog/v1.18.1) · from [[Releases/OpenCode/opencode-2026-07-14-v1-18-1-d4b11435|v1.18.1 + 1]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -88,7 +90,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 08cbadcfc299838cf0a8ab01fb0abd3bc9fe2869ff047ed22c5cabde5df57f8f
+machine_hash: fe9fb5bed0880359beb53a21b3a73a0b5ca2abeceaa63d0dff00560fadee0934
 product: opencode
 product_name: OpenCode
 record:
@@ -44,7 +44,8 @@ record:
   title: Core Show real server error messages in the CLI and SDK instead of bare {}
   type: change
 related_changes:
-- '[[Changes/ElevenLabs/2026-05-04-sdk-releases|SDK Releases]]'
+- '[[Changes/Claude Code/2026-05-04-6-apps-and-integrations-changes-in-v2-1-128|6
+  Apps and Integrations changes in v2.1.128]]'
 - '[[Changes/ElevenLabs/2026-05-04-python-sdk|Python SDK]]'
 - '[[Changes/ElevenLabs/2026-05-04-javascript-sdk|JavaScript SDK]]'
 source_release: '[[Releases/OpenCode/opencode-2026-05-04-v1-14-34-e9ee3a7c|opencode-2026-05-04-v1-14-34-e9ee3a7c]]'
@@ -58,6 +59,8 @@ type: change
 # Core Show real server error messages in the CLI and SDK instead of bare {}
 
 **OpenCode** · 2026-05-04 · [[Themes/apps-integrations|Apps and Integrations]] · [Official source](https://opencode.ai/changelog/v1.14.34) · from [[Releases/OpenCode/opencode-2026-05-04-v1-14-34-e9ee3a7c|v1.14.34]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -89,7 +92,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

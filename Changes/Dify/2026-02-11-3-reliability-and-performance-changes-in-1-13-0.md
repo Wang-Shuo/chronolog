@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: f920a76fd833a15eff855a06a2cd78453ff0bc75c0c4bafc569f86da9cdf4290
+machine_hash: 7dd2210f31ba3e3b6a424ee56aaecbaf751b785ecce762b67425e84553447238
 product: dify
 product_name: Dify
 record:
@@ -68,6 +68,8 @@ type: change
 # 3 Reliability and Performance changes in 1.13.0
 
 **Dify** · 2026-02-11 · [[Themes/reliability-performance|Reliability and Performance]] · Digest · [Official source](https://github.com/langgenius/dify/releases/tag/1.13.0) · from [[Releases/Dify/dify-2026-02-11-1-13-0-github-285073967-47691626|1.13.0 - Human-in-the-Loop and Workflow Execution Upgrades]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -90,10 +92,10 @@ Source: https://github.com/langgenius/dify/releases/tag/1.13.0
 - [[Changes/Dify/2026-02-11-to-support-the-stateful-pause-resume-mechanism-required-by-hitl-and-provide-even|To support the stateful pause/resume mechanism required by HITL and provide…]] · Pricing Model
 - [[Changes/Dify/2026-02-11-review-edit-the-node-generates-a-ui-where-humans-can-review-ai-outputs-and-modif|Review & Edit: The node generates a UI where humans can review AI outputs…]] · Editor Experience
 - [[Changes/Dify/2026-02-11-please-use-the-following-command-instead-for-details-please-read-this-https-gith| Please use the following command instead]] · Developer Workflow
-- [[Changes/Dify/2026-02-11-2-model-support-changes-in-1-13-0|2 Model Support changes in 1.13.0]] · Model Support
 - [[Changes/Dify/2026-02-11-2-files-and-data-changes-in-1-13-0|2 Files and Data changes in 1.13.0]] · Files and Data
 - [[Changes/Dify/2026-02-11-added-dutch-nl-nl-language-support-across-backend-language-mapping-and-web-local|Added Dutch (nl-NL) language support across backend language mapping and web…]] · Accessibility and Localization
 - [[Changes/Dify/2026-02-11-2-safety-and-privacy-changes-in-1-13-0|2 Safety and Privacy changes in 1.13.0]] · Safety and Privacy
+- [[Changes/Dify/2026-02-11-2-model-support-changes-in-1-13-0|2 other changes in 1.13.0]] · Other changes
 - [[Changes/Dify/2026-02-11-97-other-changes-in-1-13-0|97 other changes in 1.13.0]] · Other changes
 <!-- chronolog:end -->
 
@@ -107,7 +109,7 @@ Source: https://github.com/langgenius/dify/releases/tag/1.13.0
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 88c3fe33e86ae83978cde5d29f8921c13d10c819c27c91861be36f75a9a1c709
+machine_hash: aa8af21d146a8836330676aa88962f170243fd71cb7d9a8babe833999a349ea3
 product: midjourney
 product_name: Midjourney
 record:
@@ -58,6 +58,8 @@ type: change
 # Image Prompts now work from the tray and sidebar
 
 **Midjourney** · 2026-05-27 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://updates.midjourney.com/web-updates-5/) · from [[Releases/Midjourney/midjourney-2026-05-27-https-updates-midjourney-com-web-updates-5-254c7143|Web Updates]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,7 +88,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

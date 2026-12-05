@@ -3,7 +3,7 @@ created: '2019-09-18'
 date: '2026-11-06'
 description: 'Research question: how much material can each product bring into a conversation,
   and how does it handle the limit?'
-machine_hash: 8cd8b62c7ed2194d6ee5351d1ee656afe33c34091cc356b402bdb00a200689cc
+machine_hash: f033f6d3278f0b8f9fe69f136df699224a1fb259e2865af716b813d0aac3f99b
 modified: '2026-11-06'
 products_involved:
 - Aider
@@ -39,7 +39,6 @@ products_involved:
 - Raycast
 - Recraft
 - Replit
-- Runway
 - Superwhisper
 - Synthesia
 - Windsurf
@@ -57,7 +56,9 @@ title: Context Window
 <!-- chronolog:begin region="header" -->
 # Context Window
 
-805 tracked changes across Aider, AnythingLLM, ChatGPT, Claude, Claude Code, Cline, Codex CLI, Cursor, DeepSeek API, Descript, Devin, Dify, ElevenLabs, Gamma, Gemini, Gemini CLI, GitHub Copilot CLI, Google Antigravity, Kimi Code, Krea, LM Studio, Lovable, Microsoft 365 Copilot, Midjourney, Notion, Ollama, Open WebUI, OpenClaw, OpenCode, OpenHands, Raycast, Recraft, Replit, Runway, Superwhisper, Synthesia, Windsurf, Z.ai API and v0 · 2019-09-18 → 2026-11-06 · OpenClaw averages 18.4 cards per release, Microsoft 365 Copilot 11.2, ElevenLabs 8.1, Codex CLI 8.0, Open WebUI 7.6, Gemini CLI 7.5, Devin 7.5, AnythingLLM 7.3, Dify 7.2, Claude Code 7.0, GitHub Copilot CLI 6.3, OpenCode 6.0, Raycast 5.2, Google Antigravity 5.0, Replit 4.9, Kimi Code 4.5, Cursor 4.0, Lovable 3.9, OpenHands 3.8, Aider 3.7, Notion 3.6, LM Studio 3.3, Cline 3.0, Krea 3.0, Ollama 3.0, Descript 2.9, v0 2.9, Midjourney 2.7, Windsurf 2.6, Superwhisper 2.1, Z.ai API 2.1, Recraft 1.8, Gamma 1.8, ChatGPT 1.7, Gemini 1.5, Claude 1.3, DeepSeek API 1.1, Runway 1.0, Synthesia 1.0
+767 tracked changes across Aider, AnythingLLM, ChatGPT, Claude, Claude Code, Cline, Codex CLI, Cursor, DeepSeek API, Descript, Devin, Dify, ElevenLabs, Gamma, Gemini, Gemini CLI, GitHub Copilot CLI, Google Antigravity, Kimi Code, Krea, LM Studio, Lovable, Microsoft 365 Copilot, Midjourney, Notion, Ollama, Open WebUI, OpenClaw, OpenCode, OpenHands, Raycast, Recraft, Replit, Superwhisper, Synthesia, Windsurf, Z.ai API and v0 · 2019-09-18 → 2026-11-06 · OpenClaw averages 18.4 cards per release, Microsoft 365 Copilot 11.2, Codex CLI 8.0, Open WebUI 7.6, Gemini CLI 7.5, ElevenLabs 7.5, Devin 7.5, AnythingLLM 7.2, Dify 7.1, Claude Code 7.0, GitHub Copilot CLI 6.3, OpenCode 6.0, Raycast 5.2, Google Antigravity 5.0, Replit 4.7, Kimi Code 4.5, Cursor 4.0, Lovable 3.9, OpenHands 3.8, Aider 3.7, Notion 3.6, LM Studio 3.3, Krea 3.0, Cline 3.0, Descript 2.9, Ollama 2.9, v0 2.9, Midjourney 2.7, Windsurf 2.6, Superwhisper 2.1, Z.ai API 2.1, Recraft 1.8, Gamma 1.7, ChatGPT 1.7, Gemini 1.5, Claude 1.3, DeepSeek API 1.1, Synthesia 1.0
+
+Theme classification: **7 reviewed** · **760 unreviewed candidates**. Classification review does not establish first availability or equivalent capabilities.
 <!-- chronolog:end -->
 
 ## Research summary
@@ -75,26 +76,53 @@ Claude Code's [v2.1.7 on 2026-01-14](https://github.com/anthropics/claude-code/r
 
 ## Key moments
 <!-- chronolog:begin region="moments" -->
-Selected automatically from launches and standalone announcements.
+No capability evidence has been verified for this theme. Use the timeline to inspect unreviewed archive records.
 
-| Quarter | Aider | AnythingLLM | ChatGPT | Claude | Claude Code | Cline | Codex CLI | Cursor | DeepSeek API | Descript | Devin | Dify | ElevenLabs | Gamma | Gemini | Gemini CLI | GitHub Copilot CLI | Google Antigravity | Kimi Code | Krea | LM Studio | Lovable | Microsoft 365 Copilot | Midjourney | Notion | Ollama | Open WebUI | OpenClaw | OpenCode | OpenHands | Raycast | Recraft | Replit | Runway | Superwhisper | Synthesia | Windsurf | Z.ai API | v0 |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| **First in archive** | <time datetime="2023-06-07">2023-06-07</time> [[Changes/Aider/2023-06-07-2-context-window-changes-in-v0-5-0\|2 Context Window changes in v0.5.0]] | <time datetime="2024-07-26">2024-07-26</time> [[Changes/AnythingLLM/2024-07-26-6-context-window-changes-in-v1-0-0\|6 Context Window changes in v1.0.0]] | <time datetime="2023-05-12">2023-05-12</time> [[Changes/ChatGPT/2023-05-12-for-more-information-on-our-rollout-process-please-check-out-the-article-here-in\|For more information on our rollout process, please check out the article here]] | <time datetime="2025-08-11">2025-08-11</time> [[Changes/Claude/2025-08-11-ability-to-search-past-conversations\|Ability to search past conversations]] | <time datetime="2025-12-19">2025-12-19</time> [[Changes/Claude Code/2025-12-19-improved-context-command-visualization-with-grouped-skills-and-agents-by-source\|Improved /context command visualization with grouped skills and agents by source…]] | <time datetime="2024-07-28">2024-07-28</time> [[Changes/Cline/2024-07-28-updated-max-output-tokens-to-8192-so-less-lazy-coding-rest-of-code-here\|Updated max output tokens to 8192 so less lazy coding (// rest of code here...)]] | <time datetime="2025-08-12">2025-08-12</time> [[Changes/Codex CLI/2025-08-12-https-github-com-openai-codex-pull-2200-send-prompt-cache-key-for-better-caching\|(source link) send prompt cache key for better caching…]] | <time datetime="2023-05-04">2023-05-04</time> [[Changes/Cursor/2023-05-04-2-context-window-changes-in-0-2-9\|2 Context Window changes in 0.2.9]] | <time datetime="2024-08-02">2024-08-02</time> [[Changes/DeepSeek API/2024-08-02-api-launches-context-caching-on-disk-technology\|API Launches Context Caching on Disk Technology]] | <time datetime="2019-09-18">2019-09-18</time> [[Changes/Descript/2019-09-18-double-click-to-select-a-range\|Double-click to select a range]] | <time datetime="2024-05-29">2024-05-29</time> [[Changes/Devin/2024-05-29-knowledge\|Knowledge]] | <time datetime="2023-08-24">2023-08-24</time> [[Changes/Dify/2023-08-24-feat-adjust-hf-max-tokens-by-takatost-in-https-github-com-langgenius-dify-pull-9\|feat: adjust hf max tokens]] | <time datetime="2025-02-25">2025-02-25</time> [[Changes/ElevenLabs/2025-02-25-elevencreative-studio\|ElevenCreative Studio]] | <time datetime="2024-08-24">2024-08-24</time> [[Changes/Gamma/2024-08-24-plus-token-limit-increased-from-5-000-to-10-000-tokens-per-generation\|Plus: Token limit increased from 5,000 to 10,000 tokens per generation]] | <time datetime="2024-06-18">2024-06-18</time> [[Changes/Gemini/2024-06-18-gemini-advanced-features-available-in-india\|Gemini Advanced features available in India]] | <time datetime="2025-07-19">2025-07-19</time> [[Changes/Gemini CLI/2025-07-19-2-context-window-changes-in-v0-1-13\|2 Context Window changes in v0.1.13]] | <time datetime="2025-10-03">2025-10-03</time> [[Changes/GitHub Copilot CLI/2025-10-03-added-a-warning-when-conversation-context-approaches-20-remaining-of-the-model-s\|Added a warning when conversation context approaches ≤20% remaining of the model's…]] | <time datetime="2026-06-11">2026-06-11</time> [[Changes/Google Antigravity/2026-06-11-ask-side-questions-using-btw-while-in-a-conversation-type-btw-in-the-input-and-s\|Ask side questions using /btw]] | <time datetime="2026-05-26">2026-05-26</time> [[Changes/Kimi Code/2026-05-26-prevent-running-the-model-and-sessions-slash-commands-while-streaming-or-compact\|Prevent running the /model and /sessions slash commands while streaming…]] | <time datetime="2026-10-20">2026-10-20</time> [[Changes/Krea/2026-10-20-agent-picks-up-context-from-your-past-sessions\|Agent picks up context from your past sessions]] | <time datetime="2024-10-22">2024-10-22</time> [[Changes/LM Studio/2024-10-22-improved-performance-for-long-context-generation\|Improved performance for long context generation]] | <time datetime="2025-02-21">2025-02-21</time> [[Changes/Lovable/2025-02-21-connecting-to-apis-and-external-data-sources-can-be-tricky-we-ve-made-it-easier\|Connecting to APIs and external data sources can be tricky]] | <time datetime="2026-03-10">2026-03-10</time> [[Changes/Microsoft 365 Copilot/2026-03-10-scope-copilot-chat-prompts-to-teams-channels-with-context-iq-web-microsoft-365-c\|Scope Copilot Chat prompts to Teams channels with Context IQ…]] | <time datetime="2024-04-27">2024-04-27</time> [[Changes/Midjourney/2024-04-27-some-high-level-plans-right-now-around-rooms-as-context\|Some high level plans right now around rooms as context]] | <time datetime="2022-08-11">2022-08-11</time> [[Changes/Notion/2022-08-11-previews-mentions-of-notion-comments\|Previews & mentions of Notion comments]] | <time datetime="2023-08-18">2023-08-18</time> [[Changes/Ollama/2023-08-18-add-context-to-api-documentation-for-api-generate\|Add context to api documentation for /api/generate]] | <time datetime="2024-05-02">2024-05-02</time> [[Changes/Open WebUI/2024-05-02-unlimited-context-length-advanced-settings-now-allow-unlimited-max-context-lengt\|🔄 Unlimited Context Length]] | <time datetime="2026-06-30">2026-06-30</time> [[Changes/OpenClaw/2026-06-30-20-context-window-changes-in-v2026-6-11\|20 Context Window changes in v2026.6.11]] | <time datetime="2025-12-29">2025-12-29</time> [[Changes/OpenCode/2025-12-29-desktop-fix-context-usage-alignment-in-desktop-application\|Desktop Fix context usage alignment in desktop application]] | <time datetime="2024-07-27">2024-07-27</time> [[Changes/OpenHands/2024-07-27-fix-colima-use-a-docker-context-specific-to-runner-prevent-duplicate-start-by-to\|(fix) colima: use a docker context specific to runner; prevent duplicate start]] | <time datetime="2021-03-08">2021-03-08</time> [[Changes/Raycast/2021-03-08-calculator\|Calculator]] | <time datetime="2026-05-17">2026-05-17</time> [[Changes/Recraft/2026-05-17-turn-a-short-prompt-into-a-richer-one-with-one-click-adds-visual-context-style-c\|Prompt enhancer]] | <time datetime="2025-03-14">2025-03-14</time> [[Changes/Replit/2025-03-14-enhanced-link-context-features\|Enhanced link context features]] | <time datetime="2026-09-15">2026-09-15</time> [[Changes/Runway/2026-09-15-you-can-now-mention-agent-directly-in-comments-on-any-asset-page-collaborate-and\|Agent in Asset Comments]] | <time datetime="2024-01-30">2024-01-30</time> [[Changes/Superwhisper/2024-01-30-include-clipboard-context-in-llm\|Include clipboard context in LLM]] | <time datetime="2021-11-18">2021-11-18</time> [[Changes/Synthesia/2021-11-18-you-can-now-right-click-on-any-canvas-element-slides-or-image-and-select-from-th\|Context menu for quicker interactions]] | <time datetime="2025-07-17">2025-07-17</time> [[Changes/Windsurf/2025-07-17-mentioning-conversations\|mentioning conversations]] | <time datetime="2025-09-30">2025-09-30</time> [[Changes/Z.ai API/2025-09-30-the-update-also-expands-the-context-window-to-200k-improving-its-ability-to-hand\|The update also expands the context window to 200K, improving its ability to handle…]] | <time datetime="2025-12-16">2025-12-16</time> [[Changes/v0/2025-12-16-you-can-now-securely-connect-v0-to-your-notion-workspace-to-build-using-your-tea\|Build with Notion via MCP]] |
-| 2026 Q4 | · | · | · | · | <time datetime="2026-10-14">2026-10-14</time> [[Changes/Claude Code/2026-10-14-added-usage-warnings-for-max-effort-workflows-always-on-context-and-large-tool-r\|Added /usage warnings for max effort, workflows, always-on context and large tool…]] | · | · | · | · | · | <time datetime="2026-10-30">2026-10-30</time> [[Changes/Devin/2026-10-30-personal-access-tokens-default-to-approval-required\|Personal Access Tokens Default to Approval Required]]<br><time datetime="2026-10-16">2026-10-16</time> [[Changes/Devin/2026-10-16-microsoft-teams-forwarded-messages-as-context\|Microsoft Teams: Forwarded Messages as Context]] | · | · | · | · | · | · | · | · | <time datetime="2026-10-27">2026-10-27</time> [[Changes/Krea/2026-10-27-api-usage-page\|API Usage page]]<br><time datetime="2026-10-20">2026-10-20</time> [[Changes/Krea/2026-10-20-agent-picks-up-context-from-your-past-sessions\|Agent picks up context from your past sessions]] | · | · | <time datetime="2026-11-04">2026-11-04</time> [[Changes/Microsoft 365 Copilot/2026-11-04-account-selector-in-outlook-copilot-side-pane-web-outlook\|Account Selector in Outlook Copilot Side Pane Web (Outlook)]] | · | <time datetime="2026-10-13">2026-10-13</time> [[Changes/Notion/2026-10-13-more-ways-to-connect-and-govern-context\|More ways to connect and govern context]] | · | · | · | <time datetime="2026-10-30">2026-10-30</time> [[Changes/OpenCode/2026-10-30-percentage-compaction-buffer\|Percentage Compaction Buffer]] | · | <time datetime="2026-11-04">2026-11-04</time> [[Changes/Raycast/2026-11-04-today-we-re-introducing-dictate-to-ai-a-new-command-that-combines-what-you-say-w-9ef173\|Raycast introduces Dictate to AI, a new command that combines what you say…]]<br><time datetime="2026-11-04">2026-11-04</time> [[Changes/Raycast/2026-11-04-today-we-re-introducing-dictate-to-ai-a-new-command-that-combines-what-you-say-w\|Raycast introduces Dictate to AI, a new command that combines what you say…]] | · | <time datetime="2026-10-09">2026-10-09</time> [[Changes/Replit/2026-10-09-work-across-projects-from-a-chat\|Work across projects from a chat]] | · | · | · | · | · | · |
-| 2026 Q3 | · | · | · | · | <time datetime="2026-09-04">2026-09-04</time> [[Changes/Claude Code/2026-09-04-added-skill-doctor-to-show-which-loaded-skills-go-unused-and-what-they-cost-in-c\|Added /skill-doctor to show which loaded skills go unused and what they cost…]] | · | · | <time datetime="2026-09-10">2026-09-10</time> [[Changes/Cursor/2026-09-10-you-shouldn-t-have-to-onboard-an-agent-every-time-you-start-a-task-each-project\|Shared context]] | · | · | · | · | · | · | · | · | · | <time datetime="2026-09-02">2026-09-02</time> [[Changes/Google Antigravity/2026-09-02-you-can-now-highlight-portions-of-antigravity-responses-to-quote-as-context-for\|Highlight portions of Antigravity responses to quote as context for follow-up prompts]] | · | · | · | <time datetime="2026-09-18">2026-09-18</time> [[Changes/Lovable/2026-09-18-type-or-to-add-context-and-skills-where-you-type\|Type @ or / to add context and skills where you type]]<br><time datetime="2026-09-11">2026-09-11</time> [[Changes/Lovable/2026-09-11-preview-pdf-attachments-in-chat\|Preview PDF attachments in chat]] | <time datetime="2026-09-23">2026-09-23</time> [[Changes/Microsoft 365 Copilot/2026-09-23-new-copilot-notebooks-design-in-the-microsoft-365-copilot-app-web-microsoft-365\|New Copilot Notebooks design in the Microsoft 365 Copilot App…]] | · | <time datetime="2026-09-15">2026-09-15</time> [[Changes/Notion/2026-09-15-run-a-skill-the-moment-you-need-it\|Run a skill the moment you need it]] | · | · | · | · | · | · | · | · | <time datetime="2026-09-15">2026-09-15</time> [[Changes/Runway/2026-09-15-you-can-now-mention-agent-directly-in-comments-on-any-asset-page-collaborate-and\|Agent in Asset Comments]] | · | · | · | · | · |
-| 2026 Q2 | · | · | · | · | · | · | · | · | · | <time datetime="2026-05-14">2026-05-14</time> [[Changes/Descript/2026-05-14-underlord-updates-context-chat-history-and-improved-edit-review\|Underlord updates—context, chat history, and improved edit review]] | · | · | · | · | · | · | · | · | archive begins <time datetime="2026-05-26">2026-05-26</time> | archive begins <time datetime="2026-04-14">2026-04-14</time> | · | · | · | · | · | · | · | archive begins <time datetime="2026-06-30">2026-06-30</time> | · | · | · | · | · | · | · | · | · | · | · |
-| 2026 Q1 | · | · | · | <time datetime="2026-03-11">2026-03-11</time> [[Changes/Claude/2026-03-11-work-across-excel-and-powerpoint\|Work across Excel and PowerPoint]] | · | · | · | · | · | · | · | · | · | · | · | · | · | · | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | · | · | archive begins <time datetime="2026-01-13">2026-01-13</time> | · | · | · | · | <span class="not-archived">not archived</span> | · | · | · | · | · | · | · | · | · | · | · |
-| 2025 Q4 | · | · | · | · | archive begins <time datetime="2025-12-19">2025-12-19</time> | · | · | · | · | · | · | · | <time datetime="2025-11-05">2025-11-05</time> [[Changes/ElevenLabs/2025-11-05-tokens\|Tokens]] | · | · | · | · | archive begins <time datetime="2025-11-18">2025-11-18</time> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | · | · | <span class="not-archived">not archived</span> | · | · | · | · | <span class="not-archived">not archived</span> | archive begins <time datetime="2025-12-19">2025-12-19</time> | · | · | · | · | · | · | · | <time datetime="2025-12-24">2025-12-24</time> [[Changes/Windsurf/2025-12-24-context-window-indicator\|Context Window Indicator]] | · | <time datetime="2025-12-22">2025-12-22</time> [[Changes/v0/2025-12-22-you-can-now-connect-v0-to-your-glean-workspace-and-build-directly-from-your-comp\|Build with Glean via MCP]] |
-| 2025 Q3 | · | · | · | archive begins <time datetime="2025-08-01">2025-08-01</time> | <span class="not-archived">not archived</span> | · | · | · | · | · | · | · | · | · | <time datetime="2025-09-18">2025-09-18</time> [[Changes/Gemini/2025-09-18-your-custom-gems-are-now-shareable\|Your Custom Gems are Now Shareable]] | · | archive begins <time datetime="2025-09-26">2025-09-26</time> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | · | · | <span class="not-archived">not archived</span> | · | · | · | · | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | · | · | · | · | · | · | · | · | archive begins <time datetime="2025-09-30">2025-09-30</time> | <span class="not-archived">not archived</span> |
-| 2025 Q2 | · | · | · | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | · | archive begins <time datetime="2025-06-30">2025-06-30</time> | · | · | · | · | · | · | · | · | archive begins <time datetime="2025-06-28">2025-06-28</time> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | · | · | <span class="not-archived">not archived</span> | · | · | · | · | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | · | · | · | · | · | · | · | archive begins <time datetime="2025-04-02">2025-04-02</time> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> |
-| 2025 Q1 | <time datetime="2025-03-13">2025-03-13</time> [[Changes/Aider/2025-03-13-added-think-tokens-command-to-set-thinking-token-budget-with-support-for-human-r\|Added /think-tokens command to set thinking token budget with support…]] | · | · | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | · | <span class="not-archived">not archived</span> | · | · | · | · | · | · | · | · | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | · | · | <span class="not-archived">not archived</span> | · | · | · | · | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | · | · | archive begins <time datetime="2025-01-10">2025-01-10</time> | · | · | · | · | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> |
-| 2024 Q4 | · | · | · | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <time datetime="2024-12-18">2024-12-18</time> [[Changes/Cline/2024-12-18-you-can-now-specify-custom-instructions-for-your-project-by-adding-a-root-level\|Specify custom instructions for your project by adding a root-level .clinerules file]] | <span class="not-archived">not archived</span> | · | · | · | · | · | archive begins <time datetime="2024-10-13">2024-10-13</time> | · | · | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | archive begins <time datetime="2024-10-22">2024-10-22</time> | archive begins <time datetime="2024-12-03">2024-12-03</time> | <span class="not-archived">not archived</span> | · | · | · | · | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | · | · | <span class="not-archived">not archived</span> | archive begins <time datetime="2024-12-13">2024-12-13</time> | · | · | · | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> |
-| 2024 Q3 | · | archive begins <time datetime="2024-07-26">2024-07-26</time> | · | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | archive begins <time datetime="2024-07-28">2024-07-28</time> | <span class="not-archived">not archived</span> | · | <time datetime="2024-08-02">2024-08-02</time> [[Changes/DeepSeek API/2024-08-02-api-launches-context-caching-on-disk-technology\|API Launches Context Caching on Disk Technology]] | · | · | · | <span class="not-archived">not archived</span> | · | · | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | · | · | · | · | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | · | · | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | · | · | · | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> |
-| 2024 Q2 | · | <span class="not-archived">not archived</span> | · | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | · | archive begins <time datetime="2024-05-17">2024-05-17</time> | · | archive begins <time datetime="2024-05-13">2024-05-13</time> | · | <span class="not-archived">not archived</span> | · | · | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <time datetime="2024-04-27">2024-04-27</time> [[Changes/Midjourney/2024-04-27-some-high-level-plans-right-now-around-rooms-as-context\|Some high level plans right now around rooms as context]] | · | · | · | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | archive begins <time datetime="2024-06-04">2024-06-04</time> | · | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | · | · | · | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> |
-| 2022 Q1 → 2024 Q1 | archive begins <time datetime="2023-06-07">2023-06-07</time> | <span class="not-archived">not archived</span> | archive begins <time datetime="2022-12-15">2022-12-15</time> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | archive begins <time datetime="2023-03-14">2023-03-14</time> | <span class="not-archived">not archived</span> | · | <span class="not-archived">not archived</span> | archive begins <time datetime="2023-05-15">2023-05-15</time> | <span class="not-archived">not archived</span> | archive begins <time datetime="2024-02-14">2024-02-14</time> | archive begins <time datetime="2023-04-10">2023-04-10</time> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | archive begins <time datetime="2024-03-07">2024-03-07</time> | · | archive begins <time datetime="2023-07-08">2023-07-08</time> | archive begins <time datetime="2024-02-23">2024-02-23</time> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | · | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | archive begins <time datetime="2024-01-08">2024-01-08</time> | archive begins <time datetime="2023-08-03">2023-08-03</time> | · | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> |
-| 2021 Q4 | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | · | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | · | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | · | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <time datetime="2021-11-18">2021-11-18</time> [[Changes/Synthesia/2021-11-18-you-can-now-right-click-on-any-canvas-element-slides-or-image-and-select-from-th\|Context menu for quicker interactions]] | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> |
+<details class="disclosure">
+<summary>Earliest classified records (unreviewed archive index)</summary>
 
-First in archive: each product's earliest tracked change in this theme. "·" marks a quarter without a key moment, and "not archived" a quarter before the product's archive begins. Archives begin: Aider 2023-06-07 · AnythingLLM 2024-07-26 · ChatGPT 2022-12-15 · Claude 2025-08-01 · Claude Code 2025-12-19 · Cline 2024-07-28 · Codex CLI 2025-06-30 · Cursor 2023-03-14 · DeepSeek API 2024-05-17 · Descript 2018-07-07 · Devin 2024-05-13 · Dify 2023-05-15 · ElevenLabs 2024-10-13 · Gamma 2024-02-14 · Gemini 2023-04-10 · Gemini CLI 2025-06-28 · GitHub Copilot CLI 2025-09-26 · Google Antigravity 2025-11-18 · Kimi Code 2026-05-26 · Krea 2026-04-14 · LM Studio 2024-10-22 · Lovable 2024-12-03 · Microsoft 365 Copilot 2026-01-13 · Midjourney 2024-03-07 · Notion 2020-01-09 · Ollama 2023-07-08 · Open WebUI 2024-02-23 · OpenClaw 2026-06-30 · OpenCode 2025-12-19 · OpenHands 2024-06-04 · Raycast 2020-08-03 · Recraft 2025-01-10 · Replit 2024-12-13 · Runway 2024-01-08 · Superwhisper 2023-08-03 · Synthesia 2020-10-13 · Windsurf 2025-04-02 · Z.ai API 2025-09-30 · v0 2025-10-01.
+These are the earliest records assigned to this theme, including fixes and digests. Classification alone does not verify a capability or its first availability.
+
+- Aider: 2023-06-07 · [[Changes/Aider/2023-06-07-2-context-window-changes-in-v0-5-0|2 Context Window changes in v0.5.0]]
+- AnythingLLM: 2024-07-26 · [[Changes/AnythingLLM/2024-07-26-6-context-window-changes-in-v1-0-0|6 Context Window changes in v1.0.0]]
+- ChatGPT: 2023-05-12 · [[Changes/ChatGPT/2023-05-12-for-more-information-on-our-rollout-process-please-check-out-the-article-here-in|For more information on our rollout process, please check out the article here]]
+- Claude: 2025-08-11 · [[Changes/Claude/2025-08-11-ability-to-search-past-conversations|Ability to search past conversations]]
+- Claude Code: 2025-12-19 · [[Changes/Claude Code/2025-12-19-improved-context-command-visualization-with-grouped-skills-and-agents-by-source|Improved /context command visualization with grouped skills and agents by source…]]
+- Cline: 2024-07-28 · [[Changes/Cline/2024-07-28-updated-max-output-tokens-to-8192-so-less-lazy-coding-rest-of-code-here|Updated max output tokens to 8192 so less lazy coding (// rest of code here...)]]
+- Codex CLI: 2025-08-12 · [[Changes/Codex CLI/2025-08-12-https-github-com-openai-codex-pull-2200-send-prompt-cache-key-for-better-caching|(source link) send prompt cache key for better caching…]]
+- Cursor: 2023-05-04 · [[Changes/Cursor/2023-05-04-2-context-window-changes-in-0-2-9|2 Context Window changes in 0.2.9]]
+- DeepSeek API: 2024-08-02 · [[Changes/DeepSeek API/2024-08-02-api-launches-context-caching-on-disk-technology|API Launches Context Caching on Disk Technology]]
+- Descript: 2019-09-18 · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
+- Devin: 2024-05-29 · [[Changes/Devin/2024-05-29-knowledge|Knowledge]]
+- Dify: 2023-08-24 · [[Changes/Dify/2023-08-24-feat-adjust-hf-max-tokens-by-takatost-in-https-github-com-langgenius-dify-pull-9|feat: adjust hf max tokens]]
+- ElevenLabs: 2025-02-25 · [[Changes/ElevenLabs/2025-02-25-elevencreative-studio|ElevenCreative Studio]]
+- Gamma: 2024-08-24 · [[Changes/Gamma/2024-08-24-plus-token-limit-increased-from-5-000-to-10-000-tokens-per-generation|Plus: Token limit increased from 5,000 to 10,000 tokens per generation]]
+- Gemini: 2024-09-30 · [[Changes/Gemini/2024-09-30-priority-access-with-gemini-advanced-upload-your-code-files|Priority access with Gemini Advanced: Upload your code files]]
+- Gemini CLI: 2025-08-12 · [[Changes/Gemini CLI/2025-08-12-3-context-window-changes-in-v0-1-19|3 Context Window changes in v0.1.19]]
+- GitHub Copilot CLI: 2025-10-03 · [[Changes/GitHub Copilot CLI/2025-10-03-added-a-warning-when-conversation-context-approaches-20-remaining-of-the-model-s|Added a warning when conversation context approaches ≤20% remaining of the model's…]]
+- Google Antigravity: 2026-06-11 · [[Changes/Google Antigravity/2026-06-11-ask-side-questions-using-btw-while-in-a-conversation-type-btw-in-the-input-and-s|Ask side questions using /btw]]
+- Kimi Code: 2026-05-26 · [[Changes/Kimi Code/2026-05-26-prevent-running-the-model-and-sessions-slash-commands-while-streaming-or-compact|Prevent running the /model and /sessions slash commands while streaming…]]
+- Krea: 2026-10-20 · [[Changes/Krea/2026-10-20-agent-picks-up-context-from-your-past-sessions|Agent picks up context from your past sessions]]
+- LM Studio: 2024-10-22 · [[Changes/LM Studio/2024-10-22-improved-performance-for-long-context-generation|Improved performance for long context generation]]
+- Lovable: 2025-02-21 · [[Changes/Lovable/2025-02-21-connecting-to-apis-and-external-data-sources-can-be-tricky-we-ve-made-it-easier|Connecting to APIs and external data sources can be tricky]]
+- Microsoft 365 Copilot: 2026-05-19 · [[Changes/Microsoft 365 Copilot/2026-05-19-implicit-grounding-in-outlook-microsoft-365-copilot-chat-windows-web-microsoft-3|Implicit Grounding in Outlook Microsoft 365 Copilot Chat Windows…]]
+- Midjourney: 2024-04-27 · [[Changes/Midjourney/2024-04-27-some-high-level-plans-right-now-around-rooms-as-context|Some high level plans right now around rooms as context]]
+- Notion: 2022-08-11 · [[Changes/Notion/2022-08-11-previews-mentions-of-notion-comments|Previews & mentions of Notion comments]]
+- Ollama: 2023-08-18 · [[Changes/Ollama/2023-08-18-add-context-to-api-documentation-for-api-generate|Add context to api documentation for /api/generate]]
+- Open WebUI: 2024-05-02 · [[Changes/Open WebUI/2024-05-02-unlimited-context-length-advanced-settings-now-allow-unlimited-max-context-lengt|🔄 Unlimited Context Length]]
+- OpenClaw: 2026-06-30 · [[Changes/OpenClaw/2026-06-30-20-context-window-changes-in-v2026-6-11|20 Context Window changes in v2026.6.11]]
+- OpenCode: 2025-12-29 · [[Changes/OpenCode/2025-12-29-desktop-fix-context-usage-alignment-in-desktop-application|Desktop Fix context usage alignment in desktop application]]
+- OpenHands: 2024-07-27 · [[Changes/OpenHands/2024-07-27-fix-colima-use-a-docker-context-specific-to-runner-prevent-duplicate-start-by-to|(fix) colima: use a docker context specific to runner; prevent duplicate start]]
+- Raycast: 2021-03-08 · [[Changes/Raycast/2021-03-08-calculator|Calculator]]
+- Recraft: 2026-05-17 · [[Changes/Recraft/2026-05-17-turn-a-short-prompt-into-a-richer-one-with-one-click-adds-visual-context-style-c|Prompt enhancer]]
+- Replit: 2025-03-14 · [[Changes/Replit/2025-03-14-enhanced-link-context-features|Enhanced link context features]]
+- Superwhisper: 2024-01-30 · [[Changes/Superwhisper/2024-01-30-include-clipboard-context-in-llm|Include clipboard context in LLM]]
+- Synthesia: 2021-11-18 · [[Changes/Synthesia/2021-11-18-you-can-now-right-click-on-any-canvas-element-slides-or-image-and-select-from-th|Context menu for quicker interactions]]
+- Windsurf: 2025-07-17 · [[Changes/Windsurf/2025-07-17-mentioning-conversations|mentioning conversations]]
+- Z.ai API: 2025-09-30 · [[Changes/Z.ai API/2025-09-30-the-update-also-expands-the-context-window-to-200k-improving-its-ability-to-hand|The update also expands the context window to 200K, improving its ability to handle…]]
+- v0: 2025-12-16 · [[Changes/v0/2025-12-16-you-can-now-securely-connect-v0-to-your-notion-workspace-to-build-using-your-tea|Build with Notion via MCP]]
+
+</details>
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="scope" -->
@@ -108,10 +136,6 @@ Scope: tracked-products-only. Entries show same-theme chronology; they do not es
 
 ## Timeline
 <!-- chronolog:begin region="timeline" -->
-<div class="timeline">
-
-Launches, expansions, pricing and policy changes and standalone announcements come first in each year; fixes, digests and other changes are folded beneath them.
-
 <fieldset class="timeline-filter">
 <legend>Show</legend>
 <label><input type="radio" name="timeline-product" id="tl-only-all" checked> All</label>
@@ -148,16 +172,76 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 <label><input type="radio" name="timeline-product" id="tl-only-31"> Raycast</label>
 <label><input type="radio" name="timeline-product" id="tl-only-32"> Recraft</label>
 <label><input type="radio" name="timeline-product" id="tl-only-33"> Replit</label>
-<label><input type="radio" name="timeline-product" id="tl-only-34"> Runway</label>
-<label><input type="radio" name="timeline-product" id="tl-only-35"> Superwhisper</label>
-<label><input type="radio" name="timeline-product" id="tl-only-36"> Synthesia</label>
-<label><input type="radio" name="timeline-product" id="tl-only-37"> Windsurf</label>
-<label><input type="radio" name="timeline-product" id="tl-only-38"> Z.ai API</label>
-<label><input type="radio" name="timeline-product" id="tl-only-39"> v0</label>
+<label><input type="radio" name="timeline-product" id="tl-only-34"> Superwhisper</label>
+<label><input type="radio" name="timeline-product" id="tl-only-35"> Synthesia</label>
+<label><input type="radio" name="timeline-product" id="tl-only-36"> Windsurf</label>
+<label><input type="radio" name="timeline-product" id="tl-only-37"> Z.ai API</label>
+<label><input type="radio" name="timeline-product" id="tl-only-38"> v0</label>
 </fieldset>
 
+### Reviewed classifications
+
+<div class="timeline">
+
+Launches, expansions, pricing and policy changes and standalone announcements come first in each year; fixes, digests and other changes are folded beneath them.
+
+<details class="disclosure" open>
+<summary>2025 · 4 entries (AnythingLLM 1 · Codex CLI 1 · Windsurf 1 · Z.ai API 1)</summary>
+
+**2025-11**
+
+- 2025-11-04 · <span class="tl-product tl-p7">**Codex CLI**</span> · [[Changes/Codex CLI/2025-11-04-6161-include-reasoning-tokens-in-the-context-window-calculation-6161|♯6161 Include reasoning tokens in the context window calculation (♯6161)]] · Change
+
+**2025-10**
+
+- 2025-10-16 · <span class="tl-product tl-p36">**Windsurf**</span> · [[Changes/Windsurf/2025-10-16-fast-context-introduced-fast-context-subagent-powered-by-swe-grep-enabling-agent|Fast Context: Introduced Fast Context subagent powered by SWE-grep, enabling…]] · Change
+
+**2025-09**
+
+- 2025-09-30 · <span class="tl-product tl-p37">**Z.ai API**</span> · [[Changes/Z.ai API/2025-09-30-the-update-also-expands-the-context-window-to-200k-improving-its-ability-to-hand|The update also expands the context window to 200K, improving its ability to handle…]] · Change
+
+**2025-06**
+
+- 2025-06-10 · <span class="tl-product tl-p2">**AnythingLLM**</span> · [[Changes/AnythingLLM/2025-06-10-automatic-context-window-detection-by-timothycarambat-in-https-github-com-mintpl|Automatic Context window detection]] · Change
+
+</details>
+
+<details class="disclosure" open>
+<summary>2024 · 1 entry (Dify 1)</summary>
+
+**2024-05**
+
+- 2024-05-27 · <span class="tl-product tl-p12">**Dify**</span> · [[Changes/Dify/2024-05-27-allow-to-config-max-segmentation-tokens-length-for-rag-document-using-environmen|allow to config max segmentation tokens length for RAG document using environment variable]] · Change
+
+</details>
+
+<details class="disclosure" open>
+<summary>2023 · 2 entries (Aider 1 · ChatGPT 1)</summary>
+
+**2023-08**
+
+- 2023-08-02 · <span class="tl-product tl-p1">**Aider**</span> · [[Changes/Aider/2023-08-02-automatically-summarize-chat-history-to-avoid-exhausting-context-window|Automatically summarize chat history to avoid exhausting context window]] · Change
+
+**2023-05**
+
+- 2023-05-12 · <span class="tl-product tl-p3">**ChatGPT**</span> · [[Changes/ChatGPT/2023-05-12-for-more-information-on-our-rollout-process-please-check-out-the-article-here-in|For more information on our rollout process, please check out the article here]] · Change
+
+</details>
+
+</div>
+
 <details class="disclosure">
-<summary>2026 · 490 entries (AnythingLLM 7 · ChatGPT 9 · Claude 1 · Claude Code 73 · Cline 22 · Codex CLI 67 · Cursor 12 · Descript 3 · Devin 16 · Dify 12 · Gemini CLI 16 · GitHub Copilot CLI 50 · Google Antigravity 3 · Kimi Code 21 · Krea 3 · LM Studio 4 · Lovable 12 · Microsoft 365 Copilot 7 · Notion 6 · Ollama 19 · Open WebUI 22 · OpenClaw 19 · OpenCode 48 · OpenHands 5 · Raycast 17 · Recraft 1 · Replit 3 · Runway 1 · Superwhisper 4 · Windsurf 1 · Z.ai API 2 · v0 4)</summary>
+
+<summary>Unreviewed archive candidates · 760</summary>
+
+These automatic theme suggestions may be incorrect. Use their official excerpts to assess relevance; they are excluded from the reviewed timeline and capability comparison.
+
+<div class="timeline">
+
+Launches, expansions, pricing and policy changes and standalone announcements come first in each year; fixes, digests and other changes are folded beneath them.
+
+<details class="disclosure">
+<summary>2026 · 468 entries (AnythingLLM 6 · ChatGPT 9 · Claude 1 · Claude Code 71 · Cline 22 · Codex CLI 65 · Cursor 12 · Descript 3 · Devin 14 · Dify 12 · Gemini CLI 12 · GitHub Copilot CLI 46 · Google Antigravity 3 · Kimi Code 21 · Krea 3 · LM Studio 3 · Lovable 8 · Microsoft 365 Copilot 8 · Notion 6 · Ollama 19 · Open WebUI 22 · OpenClaw 18 · OpenCode 47 · OpenHands 5 · Raycast 17 · Recraft 1 · Replit 3 · Superwhisper 4 · Windsurf 1 · Z.ai API 2 · v0 4)</summary>
 
 **2026-11**
 
@@ -171,6 +255,7 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 - 2026-10-30 · <span class="tl-product tl-p29">**OpenCode**</span> · [[Changes/OpenCode/2026-10-30-percentage-compaction-buffer|Percentage Compaction Buffer]] · Launch
 - 2026-10-27 · <span class="tl-product tl-p20">**Krea**</span> · [[Changes/Krea/2026-10-27-api-usage-page|API Usage page]] · Launch
 - 2026-10-27 · <span class="tl-product tl-p20">**Krea**</span> · [[Changes/Krea/2026-10-27-personal-and-service-api-tokens|Personal and service API tokens]] · Launch
+- 2026-10-27 · <span class="tl-product tl-p23">**Microsoft 365 Copilot**</span> · [[Changes/Microsoft 365 Copilot/2026-10-27-new-copilot-notebooks-design-in-the-microsoft-copilot-app-ios-ios-microsoft-365|New Copilot Notebooks design in the Microsoft Copilot App (iOS)…]] · Launch
 - 2026-10-20 · <span class="tl-product tl-p20">**Krea**</span> · [[Changes/Krea/2026-10-20-agent-picks-up-context-from-your-past-sessions|Agent picks up context from your past sessions]] · Launch
 - 2026-10-16 · <span class="tl-product tl-p11">**Devin**</span> · [[Changes/Devin/2026-10-16-microsoft-teams-forwarded-messages-as-context|Microsoft Teams: Forwarded Messages as Context]] · Launch
 - 2026-10-14 · <span class="tl-product tl-p5">**Claude Code**</span> · [[Changes/Claude Code/2026-10-14-added-usage-warnings-for-max-effort-workflows-always-on-context-and-large-tool-r|Added /usage warnings for max effort, workflows, always-on context and large tool…]] · Change
@@ -184,16 +269,13 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 - 2026-09-25 · <span class="tl-product tl-p11">**Devin**</span> · [[Changes/Devin/2026-09-25-child-sessions-start-with-their-parent-s-context|Child Sessions Start with Their Parent's Context]] · Launch
 - 2026-09-23 · <span class="tl-product tl-p11">**Devin**</span> · [[Changes/Devin/2026-09-23-microsoft-teams-commands-context-and-dm-cards|Microsoft Teams: Commands, Context and DM Cards]] · Launch
 - 2026-09-23 · <span class="tl-product tl-p23">**Microsoft 365 Copilot**</span> · [[Changes/Microsoft 365 Copilot/2026-09-23-new-copilot-notebooks-design-in-the-microsoft-365-copilot-app-web-microsoft-365|New Copilot Notebooks design in the Microsoft 365 Copilot App…]] · Launch
+- 2026-09-23 · <span class="tl-product tl-p23">**Microsoft 365 Copilot**</span> · [[Changes/Microsoft 365 Copilot/2026-09-23-delegate-complex-work-with-copilot-cowork-android-windows-ios-mac-web-microsoft|Delegate complex work with Copilot Cowork Android, Windows, iOS, Mac…]] · Launch
 - 2026-09-21 · <span class="tl-product tl-p11">**Devin**</span> · [[Changes/Devin/2026-09-21-rotate-bitbucket-data-center-tokens|Rotate Bitbucket Data Center Tokens]] · Launch
 - 2026-09-18 · <span class="tl-product tl-p22">**Lovable**</span> · [[Changes/Lovable/2026-09-18-type-or-to-add-context-and-skills-where-you-type|Type @ or / to add context and skills where you type]] · Launch
 - 2026-09-15 · <span class="tl-product tl-p25">**Notion**</span> · [[Changes/Notion/2026-09-15-run-a-skill-the-moment-you-need-it|Run a skill the moment you need it]] · Launch
-- 2026-09-15 · <span class="tl-product tl-p34">**Runway**</span> · [[Changes/Runway/2026-09-15-you-can-now-mention-agent-directly-in-comments-on-any-asset-page-collaborate-and|Agent in Asset Comments]] · Change
 - 2026-09-11 · <span class="tl-product tl-p22">**Lovable**</span> · [[Changes/Lovable/2026-09-11-preview-pdf-attachments-in-chat|Preview PDF attachments in chat]] · Launch
 - 2026-09-10 · <span class="tl-product tl-p8">**Cursor**</span> · [[Changes/Cursor/2026-09-10-you-shouldn-t-have-to-onboard-an-agent-every-time-you-start-a-task-each-project|Shared context]] · Launch
 - 2026-09-10 · <span class="tl-product tl-p8">**Cursor**</span> · [[Changes/Cursor/2026-09-10-today-we-re-launching-projects-in-cursor-projects-lets-you-take-on-larger-bodies-51d06c|Cursor launches Projects]] · Launch
-- 2026-09-10 · <span class="tl-product tl-p22">**Lovable**</span> · [[Changes/Lovable/2026-09-10-see-what-is-inside-a-zip-before-lovable-uses-it|See what is inside a ZIP before Lovable uses it]] · Launch
-- 2026-09-09 · <span class="tl-product tl-p22">**Lovable**</span> · [[Changes/Lovable/2026-09-09-readable-previews-for-csv-and-tsv-files|Readable previews for CSV and TSV files]] · Launch
-- 2026-09-04 · <span class="tl-product tl-p5">**Claude Code**</span> · [[Changes/Claude Code/2026-09-04-added-skill-doctor-to-show-which-loaded-skills-go-unused-and-what-they-cost-in-c|Added /skill-doctor to show which loaded skills go unused and what they cost…]] · Change
 - 2026-09-02 · <span class="tl-product tl-p18">**Google Antigravity**</span> · [[Changes/Google Antigravity/2026-09-02-you-can-now-highlight-portions-of-antigravity-responses-to-quote-as-context-for|Highlight portions of Antigravity responses to quote as context for follow-up prompts]] · Change
 
 **2026-08**
@@ -239,13 +321,11 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 - 2026-04-24 · <span class="tl-product tl-p22">**Lovable**</span> · [[Changes/Lovable/2026-04-24-chat-history-search|Chat history search]] · Launch
 - 2026-04-16 · <span class="tl-product tl-p17">**GitHub Copilot CLI**</span> · [[Changes/GitHub Copilot CLI/2026-04-16-add-statusline-command-with-footer-alias-to-customize-which-items-appear-in-the|Add /statusline command (with /footer alias) to customize which items appear…]] · Policy
 - 2026-04-15 · <span class="tl-product tl-p29">**OpenCode**</span> · [[Changes/OpenCode/2026-04-15-kept-github-copilot-compaction-requests-valid|Kept GitHub Copilot compaction requests valid]] · Launch
-- 2026-04-10 · <span class="tl-product tl-p11">**Devin**</span> · [[Changes/Devin/2026-04-10-knowledge-search-auto-expand|Knowledge Search Auto-Expand]] · Launch
 - 2026-04-02 · <span class="tl-product tl-p22">**Lovable**</span> · [[Changes/Lovable/2026-04-02-image-tools|Image tools]] · Launch
 
 **2026-03**
 
 - 2026-03-11 · <span class="tl-product tl-p4">**Claude**</span> · [[Changes/Claude/2026-03-11-work-across-excel-and-powerpoint|Work across Excel and PowerPoint]] · Launch
-- 2026-03-10 · <span class="tl-product tl-p23">**Microsoft 365 Copilot**</span> · [[Changes/Microsoft 365 Copilot/2026-03-10-scope-copilot-chat-prompts-to-teams-channels-with-context-iq-web-microsoft-365-c|Scope Copilot Chat prompts to Teams channels with Context IQ…]] · Launch
 
 **2026-02**
 
@@ -256,7 +336,7 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 - 2026-01-09 · <span class="tl-product tl-p11">**Devin**</span> · [[Changes/Devin/2026-01-09-copy-context-button|Copy Context Button]] · Launch
 
 <details class="disclosure">
-<summary>Fixes, digests and other changes · 427 (AnythingLLM 7 · ChatGPT 9 · Claude Code 70 · Cline 22 · Codex CLI 67 · Cursor 4 · Descript 1 · Devin 2 · Dify 12 · Gemini CLI 16 · GitHub Copilot CLI 49 · Google Antigravity 2 · Kimi Code 21 · LM Studio 4 · Lovable 2 · Notion 3 · Ollama 19 · Open WebUI 22 · OpenClaw 19 · OpenCode 45 · OpenHands 5 · Raycast 14 · Recraft 1 · Superwhisper 4 · Windsurf 1 · Z.ai API 2 · v0 4)</summary>
+<summary>Fixes, digests and other changes · 409 (AnythingLLM 6 · ChatGPT 9 · Claude Code 69 · Cline 22 · Codex CLI 65 · Cursor 4 · Descript 1 · Devin 1 · Dify 12 · Gemini CLI 12 · GitHub Copilot CLI 45 · Google Antigravity 2 · Kimi Code 21 · LM Studio 3 · Notion 3 · Ollama 19 · Open WebUI 22 · OpenClaw 18 · OpenCode 44 · OpenHands 5 · Raycast 14 · Recraft 1 · Superwhisper 4 · Windsurf 1 · Z.ai API 2 · v0 4)</summary>
 
 **2026-11**
 
@@ -279,7 +359,6 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 - 2026-10-27 · <span class="tl-product tl-p7">**Codex CLI**</span> · [[Changes/Codex CLI/2026-10-27-2-context-window-changes-in-rust-v0-165-0|2 Context Window changes in rust-v0.165.0]] · Digest
 - 2026-10-27 · <span class="tl-product tl-p26">**Ollama**</span> · [[Changes/Ollama/2026-10-27-lfm3-https-ollama-com-library-lfm3-a-1-7b-text-model-with-a-256k-token-context-w|lfm3((source link) a 1.7B text model with a 256K-token context…]] · Change
 - 2026-10-27 · <span class="tl-product tl-p29">**OpenCode**</span> · [[Changes/OpenCode/2026-10-27-3-context-window-changes-in-v2-2-0|3 Context Window changes in v2.2.0]] · Digest
-- 2026-10-26 · <span class="tl-product tl-p2">**AnythingLLM**</span> · [[Changes/AnythingLLM/2026-10-26-2-context-window-changes-in-v1-19-0|2 Context Window changes in v1.19.0]] · Digest
 - 2026-10-26 · <span class="tl-product tl-p5">**Claude Code**</span> · [[Changes/Claude Code/2026-10-26-2-context-window-changes-in-v2-1-311|2 Context Window changes in v2.1.311]] · Digest
 - 2026-10-26 · <span class="tl-product tl-p6">**Cline**</span> · [[Changes/Cline/2026-10-26-auto-compaction-no-longer-runs-for-models-with-an-unknown-context-limit-and-it-n|Auto-compaction no longer runs for models with an unknown context limit, and it no…]] · Change
 - 2026-10-25 · <span class="tl-product tl-p27">**Open WebUI**</span> · [[Changes/Open WebUI/2026-10-25-4-context-window-changes-in-v0-12-4|4 Context Window changes in v0.12.4]] · Digest
@@ -295,7 +374,7 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 - 2026-10-19 · <span class="tl-product tl-p5">**Claude Code**</span> · [[Changes/Claude Code/2026-10-19-3-context-window-changes-in-v2-1-304|3 Context Window changes in v2.1.304]] · Digest
 - 2026-10-19 · <span class="tl-product tl-p17">**GitHub Copilot CLI**</span> · [[Changes/GitHub Copilot CLI/2026-10-19-avoid-false-context-exhaustion-and-rollover-refusal-when-tool-definitions-are-de|Avoid false context exhaustion and rollover refusal when tool definitions are deferred]] · Change
 - 2026-10-19 · <span class="tl-product tl-p30">**OpenHands**</span> · [[Changes/OpenHands/2026-10-19-chore-lint-remove-context-color-spec-bookkeeping-by-enyst-in-https-github-com-op|chore(lint): remove context color spec bookkeeping]] · Change
-- 2026-10-19 · <span class="tl-product tl-p39">**v0**</span> · [[Changes/v0/2026-10-19-open-mcps-in-the-chat-composer-choose-slack-and-connect-your-workspace-once-conn|Open + → MCPs in the chat composer, choose Slack , and connect your workspace]] · Change
+- 2026-10-19 · <span class="tl-product tl-p38">**v0**</span> · [[Changes/v0/2026-10-19-open-mcps-in-the-chat-composer-choose-slack-and-connect-your-workspace-once-conn|Open + → MCPs in the chat composer, choose Slack , and connect your workspace]] · Change
 - 2026-10-18 · <span class="tl-product tl-p26">**Ollama**</span> · [[Changes/Ollama/2026-10-18-2-context-window-changes-in-v0-40-7|2 Context Window changes in v0.40.7]] · Digest
 - 2026-10-16 · <span class="tl-product tl-p5">**Claude Code**</span> · [[Changes/Claude Code/2026-10-16-2-context-window-changes-in-v2-1-302|2 Context Window changes in v2.1.302]] · Digest
 - 2026-10-16 · <span class="tl-product tl-p6">**Cline**</span> · [[Changes/Cline/2026-10-16-auto-compact-and-its-strategy-setting-sit-together-again-in-feature-settings|Auto Compact and its strategy setting sit together again in Feature settings]] · Change
@@ -342,15 +421,12 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 - 2026-09-25 · <span class="tl-product tl-p5">**Claude Code**</span> · [[Changes/Claude Code/2026-09-25-2-context-window-changes-in-v2-1-283|2 Context Window changes in v2.1.283]] · Digest
 - 2026-09-25 · <span class="tl-product tl-p7">**Codex CLI**</span> · [[Changes/Codex CLI/2026-09-25-6-context-window-changes-in-rust-v0-157-0|6 Context Window changes in rust-v0.157.0]] · Digest
 - 2026-09-25 · <span class="tl-product tl-p30">**OpenHands**</span> · [[Changes/OpenHands/2026-09-25-refactor-remove-test-conversation-id-fallbacks-in-websocket-context-add-state-up|refactor: remove test-conversation-id fallbacks in websocket context + add…]] · Change
-- 2026-09-25 · <span class="tl-product tl-p39">**v0**</span> · [[Changes/v0/2026-09-25-explore-your-project-in-the-new-lightweight-code-tab-edit-code-manage-files-and|New Code Viewer]] · Change
+- 2026-09-25 · <span class="tl-product tl-p38">**v0**</span> · [[Changes/v0/2026-09-25-explore-your-project-in-the-new-lightweight-code-tab-edit-code-manage-files-and|New Code Viewer]] · Change
 - 2026-09-24 · <span class="tl-product tl-p6">**Cline**</span> · [[Changes/Cline/2026-09-24-long-replies-on-local-models-llama-cpp-ollama-lm-studio-that-hit-the-output-toke|Long replies on local models (llama.cpp, Ollama, LM Studio) that hit…]] · Change
 - 2026-09-23 · <span class="tl-product tl-p28">**OpenClaw**</span> · [[Changes/OpenClaw/2026-09-23-25-context-window-changes-in-v2026-9-6|25 Context Window changes in v2026.9.6]] · Digest
 - 2026-09-22 · <span class="tl-product tl-p6">**Cline**</span> · [[Changes/Cline/2026-09-22-2-context-window-changes-in-v4-1-20|2 Context Window changes in v4.1.20]] · Digest
-- 2026-09-22 · <span class="tl-product tl-p7">**Codex CLI**</span> · [[Changes/Codex CLI/2026-09-22-17-context-window-changes-in-rust-v0-156-0|17 Context Window changes in rust-v0.156.0]] · Digest
 - 2026-09-21 · <span class="tl-product tl-p27">**Open WebUI**</span> · [[Changes/Open WebUI/2026-09-21-3-context-window-changes-in-v0-11-4|3 Context Window changes in v0.11.4]] · Digest
-- 2026-09-19 · <span class="tl-product tl-p28">**OpenClaw**</span> · [[Changes/OpenClaw/2026-09-19-20-context-window-changes-in-v2026-9-5|20 Context Window changes in v2026.9.5]] · Digest
 - 2026-09-17 · <span class="tl-product tl-p6">**Cline**</span> · [[Changes/Cline/2026-09-17-long-tasks-now-compact-when-they-actually-need-to-rather-than-running-out-of-roo|Long tasks now compact when they actually need to rather than running out of room]] · Change
-- 2026-09-17 · <span class="tl-product tl-p7">**Codex CLI**</span> · [[Changes/Codex CLI/2026-09-17-20-context-window-changes-in-rust-v0-155-0|20 Context Window changes in rust-v0.155.0]] · Digest
 - 2026-09-16 · <span class="tl-product tl-p17">**GitHub Copilot CLI**</span> · [[Changes/GitHub Copilot CLI/2026-09-16-3-context-window-changes-in-v1-0-85|3 Context Window changes in v1.0.85]] · Digest
 - 2026-09-16 · <span class="tl-product tl-p30">**OpenHands**</span> · [[Changes/OpenHands/2026-09-16-test-cover-conversation-context-menu-by-aivong-openhands-in-https-github-com-ope|test: cover conversation context menu]] · Change
 - 2026-09-15 · <span class="tl-product tl-p5">**Claude Code**</span> · [[Changes/Claude Code/2026-09-15-added-x-claude-code-request-class-x-claude-code-agent-type-x-claude-code-prev-to|Added x-claude-code-request-class, x-claude-code-agent-type…]] · Change
@@ -399,10 +475,8 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 - 2026-08-18 · <span class="tl-product tl-p5">**Claude Code**</span> · [[Changes/Claude Code/2026-08-18-improved-the-context-limit-error-to-say-when-auto-compact-is-off-and-point-to-co|Improved the context-limit error to say when auto-compact is off and point…]] · Change
 - 2026-08-18 · <span class="tl-product tl-p7">**Codex CLI**</span> · [[Changes/Codex CLI/2026-08-18-13-context-window-changes-in-rust-v0-148-0|13 Context Window changes in rust-v0.148.0]] · Digest
 - 2026-08-17 · <span class="tl-product tl-p5">**Claude Code**</span> · [[Changes/Claude Code/2026-08-17-2-context-window-changes-in-v2-1-234|2 Context Window changes in v2.1.234]] · Digest
-- 2026-08-17 · <span class="tl-product tl-p22">**Lovable**</span> · [[Changes/Lovable/2026-08-17-improved-validation-for-attachment-uploads|Improved validation for attachment uploads]] · Change
-- 2026-08-17 · <span class="tl-product tl-p22">**Lovable**</span> · [[Changes/Lovable/2026-08-17-improved-image-viewer|Improved image viewer]] · Change
 - 2026-08-14 · <span class="tl-product tl-p5">**Claude Code**</span> · [[Changes/Claude Code/2026-08-14-improved-apps-gateway-error-forwarding-400-413-errors-from-vertex-foundry-and-cl|Improved apps gateway error forwarding]] · Change
-- 2026-08-14 · <span class="tl-product tl-p39">**v0**</span> · [[Changes/v0/2026-08-14-redesigned-the-sidebar-resize-it-to-a-width-that-persists-across-sessions-chats|Redesigned the sidebar]] · Change
+- 2026-08-14 · <span class="tl-product tl-p38">**v0**</span> · [[Changes/v0/2026-08-14-redesigned-the-sidebar-resize-it-to-a-width-that-persists-across-sessions-chats|Redesigned the sidebar]] · Change
 - 2026-08-13 · <span class="tl-product tl-p30">**OpenHands**</span> · [[Changes/OpenHands/2026-08-13-feat-context-window-usage-meter-usage-drawer-and-manual-compaction-by-georgeglar|feat: context window usage meter, usage drawer, and manual compaction]] · Change
 - 2026-08-12 · <span class="tl-product tl-p5">**Claude Code**</span> · [[Changes/Claude Code/2026-08-12-improved-prompt-is-too-long-errors-to-explain-why-automatic-compaction-could-not|Improved "prompt is too long" errors to explain why automatic compaction could not…]] · Change
 - 2026-08-11 · <span class="tl-product tl-p5">**Claude Code**</span> · [[Changes/Claude Code/2026-08-11-improved-compaction-progress-the-retry-countdown-and-stall-hint-now-appear-durin|Improved compaction progress]] · Change
@@ -475,8 +549,8 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 - 2026-06-18 · <span class="tl-product tl-p7">**Codex CLI**</span> · [[Changes/Codex CLI/2026-06-18-2-context-window-changes-in-rust-v0-141-0|2 Context Window changes in rust-v0.141.0]] · Digest
 - 2026-06-16 · <span class="tl-product tl-p2">**AnythingLLM**</span> · [[Changes/AnythingLLM/2026-06-16-x-meeting-assistant-context-window-overflow-handling-is-much-better-now-so-small|x Meeting Assistant context window overflow handling is much better now - so small…]] · Change
 - 2026-06-16 · <span class="tl-product tl-p19">**Kimi Code**</span> · [[Changes/Kimi Code/2026-06-16-remove-redundant-llm-request-logging-context-plumbing|Remove redundant LLM request logging context plumbing]] · Change
-- 2026-06-16 · <span class="tl-product tl-p38">**Z.ai API**</span> · [[Changes/Z.ai API/2026-06-16-supports-1m-lossless-context-significantly-improving-long-horizon-task-capabilit|Supports 1M lossless context, significantly improving long-horizon task capabilities…]] · Change
-- 2026-06-16 · <span class="tl-product tl-p38">**Z.ai API**</span> · [[Changes/Z.ai API/2026-06-16-significantly-improves-the-real-world-developer-experience-with-more-reliable-pr|Significantly improves the real-world developer experience, with more reliable…]] · Change
+- 2026-06-16 · <span class="tl-product tl-p37">**Z.ai API**</span> · [[Changes/Z.ai API/2026-06-16-supports-1m-lossless-context-significantly-improving-long-horizon-task-capabilit|Supports 1M lossless context, significantly improving long-horizon task capabilities…]] · Change
+- 2026-06-16 · <span class="tl-product tl-p37">**Z.ai API**</span> · [[Changes/Z.ai API/2026-06-16-significantly-improves-the-real-world-developer-experience-with-more-reliable-pr|Significantly improves the real-world developer experience, with more reliable…]] · Change
 - 2026-06-15 · <span class="tl-product tl-p7">**Codex CLI**</span> · [[Changes/Codex CLI/2026-06-15-7-context-window-changes-in-rust-v0-140-0|7 Context Window changes in rust-v0.140.0]] · Digest
 - 2026-06-15 · <span class="tl-product tl-p19">**Kimi Code**</span> · [[Changes/Kimi Code/2026-06-15-2-context-window-changes-in-kimi-code-0-15-0|2 Context Window changes in Kimi Code 0.15.0]] · Digest
 - 2026-06-15 · <span class="tl-product tl-p26">**Ollama**</span> · [[Changes/Ollama/2026-06-15-ollama-will-now-return-an-error-if-a-single-message-is-larger-than-the-current-c|Ollama will now return an error if a single message is larger than the current…]] · Change
@@ -492,12 +566,11 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 - 2026-06-08 · <span class="tl-product tl-p5">**Claude Code**</span> · [[Changes/Claude Code/2026-06-08-the-claude-md-is-too-long-warning-threshold-now-scales-with-the-model-s-context|The "CLAUDE.md is too long" warning threshold now scales with the model's context window]] · Change
 - 2026-06-08 · <span class="tl-product tl-p7">**Codex CLI**</span> · [[Changes/Codex CLI/2026-06-08-4-context-window-changes-in-rust-v0-138-0|4 Context Window changes in rust-v0.138.0]] · Digest
 - 2026-06-08 · <span class="tl-product tl-p21">**LM Studio**</span> · [[Changes/LM Studio/2026-06-08-updated-default-context-length-to-8k-tokens|Updated default context length to 8k tokens]] · Change
-- 2026-06-08 · <span class="tl-product tl-p39">**v0**</span> · [[Changes/v0/2026-06-08-press-cmd-k-to-open-a-new-context-aware-command-palette-and-jump-to-chats-projec|Press Cmd+K to open a new context-aware command palette and jump to chats, projects…]] · Change
-- 2026-06-06 · <span class="tl-product tl-p37">**Windsurf**</span> · [[Changes/Windsurf/2026-06-06-improved-handling-of-file-context-in-devin-local-agent|Improved handling of file context in Devin Local agent]] · Change
+- 2026-06-08 · <span class="tl-product tl-p38">**v0**</span> · [[Changes/v0/2026-06-08-press-cmd-k-to-open-a-new-context-aware-command-palette-and-jump-to-chats-projec|Press Cmd+K to open a new context-aware command palette and jump to chats, projects…]] · Change
+- 2026-06-06 · <span class="tl-product tl-p36">**Windsurf**</span> · [[Changes/Windsurf/2026-06-06-improved-handling-of-file-context-in-devin-local-agent|Improved handling of file context in Devin Local agent]] · Change
 - 2026-06-05 · <span class="tl-product tl-p17">**GitHub Copilot CLI**</span> · [[Changes/GitHub Copilot CLI/2026-06-05-2-context-window-changes-in-v1-0-60|2 Context Window changes in v1.0.60]] · Digest
 - 2026-06-05 · <span class="tl-product tl-p29">**OpenCode**</span> · [[Changes/OpenCode/2026-06-05-core-sessions-now-persist-system-context-updates-during-long-running-conversatio|Core Sessions now persist system context updates during long-running conversations]] · Change
 - 2026-06-04 · <span class="tl-product tl-p7">**Codex CLI**</span> · [[Changes/Codex CLI/2026-06-04-3-context-window-changes-in-rust-v0-137-0|3 Context Window changes in rust-v0.137.0]] · Digest
-- 2026-06-03 · <span class="tl-product tl-p16">**Gemini CLI**</span> · [[Changes/Gemini CLI/2026-06-03-feat-context-complete-simplification-work-by-joshualitt-in-https-github-com-goog|feat(context): Complete simplification work]] · Change
 - 2026-06-03 · <span class="tl-product tl-p26">**Ollama**</span> · [[Changes/Ollama/2026-06-03-the-llama-cpp-backend-now-includes-cached-prompt-tokens-in-token-accounting-impr|The llama.cpp backend now includes cached prompt tokens in token accounting…]] · Change
 - 2026-06-02 · <span class="tl-product tl-p19">**Kimi Code**</span> · [[Changes/Kimi Code/2026-06-02-append-the-current-todo-list-as-markdown-to-compaction-summaries-before-writing|Append the current todo list as markdown to compaction summaries before writing them…]] · Change
 - 2026-06-01 · <span class="tl-product tl-p7">**Codex CLI**</span> · [[Changes/Codex CLI/2026-06-01-9-context-window-changes-in-rust-v0-136-0|9 Context Window changes in rust-v0.136.0]] · Digest
@@ -518,7 +591,6 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 - 2026-05-26 · <span class="tl-product tl-p19">**Kimi Code**</span> · [[Changes/Kimi Code/2026-05-26-2-context-window-changes-in-kimi-code-0-2-0|2 Context Window changes in Kimi Code 0.2.0]] · Digest
 - 2026-05-23 · <span class="tl-product tl-p17">**GitHub Copilot CLI**</span> · [[Changes/GitHub Copilot CLI/2026-05-23-4-context-window-changes-in-v1-0-52|4 Context Window changes in v1.0.52]] · Digest
 - 2026-05-22 · <span class="tl-product tl-p5">**Claude Code**</span> · [[Changes/Claude Code/2026-05-22-improved-feedback-reports-to-include-the-conversation-that-happened-before-conte|Improved /feedback reports to include the conversation that happened before…]] · Change
-- 2026-05-22 · <span class="tl-product tl-p16">**Gemini CLI**</span> · [[Changes/Gemini CLI/2026-05-22-3-context-window-changes-in-v0-43-0|3 Context Window changes in v0.43.0]] · Digest
 - 2026-05-22 · <span class="tl-product tl-p29">**OpenCode**</span> · [[Changes/OpenCode/2026-05-22-core-improve-diff-viewer-empty-states-and-context-handling|Core Improve diff viewer empty states and context handling]] · Change
 - 2026-05-21 · <span class="tl-product tl-p7">**Codex CLI**</span> · [[Changes/Codex CLI/2026-05-21-5-context-window-changes-in-rust-v0-133-0|5 Context Window changes in rust-v0.133.0]] · Digest
 - 2026-05-20 · <span class="tl-product tl-p17">**GitHub Copilot CLI**</span> · [[Changes/GitHub Copilot CLI/2026-05-20-customizable-status-line-in-the-terminal-footer-displays-session-info-such-as-mo|Customizable status line in the terminal footer displays session info such as model…]] · Change
@@ -526,7 +598,6 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 - 2026-05-20 · <span class="tl-product tl-p31">**Raycast**</span> · [[Changes/Raycast/2026-05-20-core-allow-running-several-instances-of-raycast-with-different-users-in-the-cont|Core: Allow running several instances of Raycast with different users in the context…]] · Change
 - 2026-05-19 · <span class="tl-product tl-p5">**Claude Code**</span> · [[Changes/Claude Code/2026-05-19-improved-the-read-tool-to-return-a-truncated-first-page-with-a-partial-view-noti|Improved the Read tool to return a truncated first page with a "PARTIAL view" notice…]] · Change
 - 2026-05-19 · <span class="tl-product tl-p5">**Claude Code**</span> · [[Changes/Claude Code/2026-05-19-the-post-survey-follow-up-hint-now-appears-after-every-non-dismiss-survey-respon|The post-survey follow-up hint now appears after every non-dismiss survey response…]] · Change
-- 2026-05-19 · <span class="tl-product tl-p17">**GitHub Copilot CLI**</span> · [[Changes/GitHub Copilot CLI/2026-05-19-document-attachment-paths-are-included-in-context-so-the-agent-can-reference-pas|Document attachment paths are included in context so the agent can reference pasted…]] · Change
 - 2026-05-18 · <span class="tl-product tl-p7">**Codex CLI**</span> · [[Changes/Codex CLI/2026-05-18-7-context-window-changes-in-rust-v0-131-0|7 Context Window changes in rust-v0.131.0]] · Digest
 - 2026-05-17 · <span class="tl-product tl-p32">**Recraft**</span> · [[Changes/Recraft/2026-05-17-turn-a-short-prompt-into-a-richer-one-with-one-click-adds-visual-context-style-c|Prompt enhancer]] · Change
 - 2026-05-16 · <span class="tl-product tl-p29">**OpenCode**</span> · [[Changes/OpenCode/2026-05-16-terminal-fixed-async-commands-losing-the-active-instance-context-which-could-bre|Terminal Fixed async commands losing the active instance context, which could break…]] · Change
@@ -561,11 +632,10 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 - 2026-04-23 · <span class="tl-product tl-p7">**Codex CLI**</span> · [[Changes/Codex CLI/2026-04-23-2-context-window-changes-in-rust-v0-124-0|2 Context Window changes in rust-v0.124.0]] · Digest
 - 2026-04-23 · <span class="tl-product tl-p17">**GitHub Copilot CLI**</span> · [[Changes/GitHub Copilot CLI/2026-04-23-2-context-window-changes-in-v1-0-35|2 Context Window changes in v1.0.35]] · Digest
 - 2026-04-23 · <span class="tl-product tl-p29">**OpenCode**</span> · [[Changes/OpenCode/2026-04-23-core-improve-session-compaction-so-long-threads-keep-more-useful-context-when-ol|Core Improve session compaction so long threads keep more useful context when older…]] · Change
-- 2026-04-22 · <span class="tl-product tl-p35">**Superwhisper**</span> · [[Changes/Superwhisper/2026-04-22-context-menu-on-settings-modes-items-right-click-with-duplicate-delete-and-set-a|Context-menu on Settings - Modes items right-click with duplicate, delete and set active]] · Change
+- 2026-04-22 · <span class="tl-product tl-p34">**Superwhisper**</span> · [[Changes/Superwhisper/2026-04-22-context-menu-on-settings-modes-items-right-click-with-duplicate-delete-and-set-a|Context-menu on Settings - Modes items right-click with duplicate, delete and set active]] · Change
 - 2026-04-21 · <span class="tl-product tl-p27">**Open WebUI**</span> · [[Changes/Open WebUI/2026-04-21-8-context-window-changes-in-v0-9-0|8 Context Window changes in v0.9.0]] · Digest
 - 2026-04-20 · <span class="tl-product tl-p7">**Codex CLI**</span> · [[Changes/Codex CLI/2026-04-20-10-context-window-changes-in-rust-v0-122-0|10 Context Window changes in rust-v0.122.0]] · Digest
 - 2026-04-20 · <span class="tl-product tl-p29">**OpenCode**</span> · [[Changes/OpenCode/2026-04-20-2-context-window-changes-in-v1-14-19|2 Context Window changes in v1.14.19]] · Digest
-- 2026-04-17 · <span class="tl-product tl-p11">**Devin**</span> · [[Changes/Devin/2026-04-17-this-release-also-includes-a-range-of-smaller-fixes-and-polish-sessions-now-indi|This release also includes a range of smaller fixes and polish]] · Change
 - 2026-04-17 · <span class="tl-product tl-p17">**GitHub Copilot CLI**</span> · [[Changes/GitHub Copilot CLI/2026-04-17-3-context-window-changes-in-v1-0-32|3 Context Window changes in v1.0.32]] · Digest
 - 2026-04-16 · <span class="tl-product tl-p10">**Descript**</span> · [[Changes/Descript/2026-04-16-click-here-https-web-descript-com-view-settings-account-active-api-to-get-your-a|Click here((source link) to get…]] · Change
 - 2026-04-15 · <span class="tl-product tl-p5">**Claude Code**</span> · [[Changes/Claude Code/2026-04-15-added-option-to-show-claude-s-last-response-as-commented-context-in-the-ctrl-g-e|Added option to show Claude's last response as commented context in the Ctrl+G…]] · Change
@@ -579,7 +649,6 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 - 2026-04-10 · <span class="tl-product tl-p7">**Codex CLI**</span> · [[Changes/Codex CLI/2026-04-10-4-context-window-changes-in-rust-v0-119-0|4 Context Window changes in rust-v0.119.0]] · Digest
 - 2026-04-09 · <span class="tl-product tl-p5">**Claude Code**</span> · [[Changes/Claude Code/2026-04-09-added-exclude-dynamic-system-prompt-sections-flag-to-print-mode-for-improved-cro|Added --exclude-dynamic-system-prompt-sections flag to print mode for improved…]] · Change
 - 2026-04-08 · <span class="tl-product tl-p5">**Claude Code**</span> · [[Changes/Claude Code/2026-04-08-improved-context-low-warning-to-show-as-a-transient-footer-notification-instead|Improved context-low warning to show as a transient footer notification instead…]] · Change
-- 2026-04-08 · <span class="tl-product tl-p16">**Gemini CLI**</span> · [[Changes/Gemini CLI/2026-04-08-5-context-window-changes-in-v0-37-0|5 Context Window changes in v0.37.0]] · Digest
 - 2026-04-06 · <span class="tl-product tl-p17">**GitHub Copilot CLI**</span> · [[Changes/GitHub Copilot CLI/2026-04-06-slash-command-timeline-entries-now-include-the-command-name-e-g-review-plan-for|Slash command timeline entries now include the command name (e.g., "Review", "Plan")…]] · Change
 - 2026-04-06 · <span class="tl-product tl-p29">**OpenCode**</span> · [[Changes/OpenCode/2026-04-06-core-fix-output-token-totals-when-reasoning-tokens-are-reported-separately|Core Fix output token totals when reasoning tokens are reported separately]] · Change
 - 2026-04-04 · <span class="tl-product tl-p5">**Claude Code**</span> · [[Changes/Claude Code/2026-04-04-pro-users-now-see-a-footer-hint-when-returning-to-a-session-after-the-prompt-cac|Pro users now see a footer hint when returning to a session after the prompt cache…]] · Change
@@ -593,16 +662,15 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 **2026-03**
 
 - 2026-03-31 · <span class="tl-product tl-p7">**Codex CLI**</span> · [[Changes/Codex CLI/2026-03-31-16286-auth-generalize-external-auth-tokens-for-bearer-only-sources-bolinfest|♯16286 auth: generalize external auth tokens for bearer-only sources @bolinfest]] · Change
-- 2026-03-31 · <span class="tl-product tl-p35">**Superwhisper**</span> · [[Changes/Superwhisper/2026-03-31-add-quit-option-to-recording-window-context-menu|Add quit option to recording window context menu]] · Change
+- 2026-03-31 · <span class="tl-product tl-p34">**Superwhisper**</span> · [[Changes/Superwhisper/2026-03-31-add-quit-option-to-recording-window-context-menu|Add quit option to recording window context menu]] · Change
 - 2026-03-29 · <span class="tl-product tl-p29">**OpenCode**</span> · [[Changes/OpenCode/2026-03-29-2-context-window-changes-in-v1-3-6-2|2 Context Window changes in v1.3.6 + 2]] · Digest
 - 2026-03-27 · <span class="tl-product tl-p5">**Claude Code**</span> · [[Changes/Claude Code/2026-03-27-3-context-window-changes-in-v2-1-86|3 Context Window changes in v2.1.86]] · Digest
 - 2026-03-27 · <span class="tl-product tl-p12">**Dify**</span> · [[Changes/Dify/2026-03-27-feat-workflow-add-selection-context-menu-helpers-and-integrate-with-context-menu|feat(workflow): add selection context menu helpers and integrate with context menu…]] · Change
-- 2026-03-26 · <span class="tl-product tl-p5">**Claude Code**</span> · [[Changes/Claude Code/2026-03-26-reduced-ui-stutter-when-compaction-triggers-on-large-sessions|Reduced UI stutter when compaction triggers on large sessions]] · Change
 - 2026-03-26 · <span class="tl-product tl-p5">**Claude Code**</span> · [[Changes/Claude Code/2026-03-26-2-context-window-changes-in-v2-1-84|2 Context Window changes in v2.1.84]] · Digest
 - 2026-03-26 · <span class="tl-product tl-p6">**Cline**</span> · [[Changes/Cline/2026-03-26-add-repeated-tool-call-loop-detection-to-prevent-infinite-loops-wasting-tokens|Add repeated tool call loop detection to prevent infinite loops wasting tokens]] · Change
 - 2026-03-26 · <span class="tl-product tl-p7">**Codex CLI**</span> · [[Changes/Codex CLI/2026-03-26-5-context-window-changes-in-rust-v0-117-0|5 Context Window changes in rust-v0.117.0]] · Digest
 - 2026-03-26 · <span class="tl-product tl-p21">**LM Studio**</span> · [[Changes/LM Studio/2026-03-26-add-support-for-reasoning-effort-and-reasoning-tokens-in-openai-compatible-v1-ch|Add support for reasoning_effort and reasoning_tokens in OpenAI-compatible…]] · Change
-- 2026-03-26 · <span class="tl-product tl-p35">**Superwhisper**</span> · [[Changes/Superwhisper/2026-03-26-recording-window-right-click-context-menu-with-settings-and-resize-options|Recording window right-click context menu with Settings and Resize options]] · Change
+- 2026-03-26 · <span class="tl-product tl-p34">**Superwhisper**</span> · [[Changes/Superwhisper/2026-03-26-recording-window-right-click-context-menu-with-settings-and-resize-options|Recording window right-click context menu with Settings and Resize options]] · Change
 - 2026-03-25 · <span class="tl-product tl-p3">**ChatGPT**</span> · [[Changes/ChatGPT/2026-03-25-starting-today-for-chatgpt-plus-pro-and-business-users-long-pastes-are-handled-d|Large pastes are now handled as attachments]] · Change
 - 2026-03-25 · <span class="tl-product tl-p27">**Open WebUI**</span> · [[Changes/Open WebUI/2026-03-25-3-context-window-changes-in-v0-8-11|3 Context Window changes in v0.8.11]] · Digest
 - 2026-03-24 · <span class="tl-product tl-p16">**Gemini CLI**</span> · [[Changes/Gemini CLI/2026-03-24-2-context-window-changes-in-v0-35-0|2 Context Window changes in v0.35.0]] · Digest
@@ -611,12 +679,11 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 - 2026-03-19 · <span class="tl-product tl-p6">**Cline**</span> · [[Changes/Cline/2026-03-19-respect-user-configured-context-window-in-litellm-getmodel|Respect user-configured context window in LiteLLM getModel()]] · Change
 - 2026-03-19 · <span class="tl-product tl-p7">**Codex CLI**</span> · [[Changes/Codex CLI/2026-03-19-14829-stack-3-4-add-current-thread-context-to-realtime-startup-aibrahim-oai|♯14829 stack 3/4 Add current thread context to realtime startup @aibrahim-oai]] · Change
 - 2026-03-17 · <span class="tl-product tl-p12">**Dify**</span> · [[Changes/Dify/2026-03-17-9-context-window-changes-in-1-13-1|9 Context Window changes in 1.13.1]] · Digest
-- 2026-03-17 · <span class="tl-product tl-p17">**GitHub Copilot CLI**</span> · [[Changes/GitHub Copilot CLI/2026-03-17-add-subagentstart-hook-that-fires-when-a-subagent-is-spawned-with-support-for-in|Add subagentStart hook that fires when a subagent is spawned, with support…]] · Change
 - 2026-03-16 · <span class="tl-product tl-p7">**Codex CLI**</span> · [[Changes/Codex CLI/2026-03-16-2-context-window-changes-in-rust-v0-115-0|2 Context Window changes in rust-v0.115.0]] · Digest
 - 2026-03-14 · <span class="tl-product tl-p5">**Claude Code**</span> · [[Changes/Claude Code/2026-03-14-added-postcompact-hook-that-fires-after-compaction-completes|Added PostCompact hook that fires after compaction completes]] · Change
 - 2026-03-14 · <span class="tl-product tl-p26">**Ollama**</span> · [[Changes/Ollama/2026-03-14-ollama-will-now-ensure-context-compaction-occurs-at-the-correct-context-length-f|Ollama will now ensure context compaction occurs at the correct context length…]] · Change
 - 2026-03-13 · <span class="tl-product tl-p17">**GitHub Copilot CLI**</span> · [[Changes/GitHub Copilot CLI/2026-03-13-add-precompact-hook-to-run-commands-before-context-compaction-starts|Add preCompact hook to run commands before context compaction starts]] · Change
-- 2026-03-12 · <span class="tl-product tl-p35">**Superwhisper**</span> · [[Changes/Superwhisper/2026-03-12-added-mode-activation-to-mode-card-context-menu|Added mode activation to mode card context menu]] · Change
+- 2026-03-12 · <span class="tl-product tl-p34">**Superwhisper**</span> · [[Changes/Superwhisper/2026-03-12-added-mode-activation-to-mode-card-context-menu|Added mode activation to mode card context menu]] · Change
 - 2026-03-11 · <span class="tl-product tl-p5">**Claude Code**</span> · [[Changes/Claude Code/2026-03-11-improved-the-remote-control-spawn-mode-selection-prompt-with-better-context|Improved the Remote Control spawn mode selection prompt with better context]] · Change
 - 2026-03-11 · <span class="tl-product tl-p7">**Codex CLI**</span> · [[Changes/Codex CLI/2026-03-11-2-context-window-changes-in-rust-v0-114-0|2 Context Window changes in rust-v0.114.0]] · Digest
 - 2026-03-11 · <span class="tl-product tl-p16">**Gemini CLI**</span> · [[Changes/Gemini CLI/2026-03-11-feat-cli-invert-context-window-display-to-show-usage-by-keithguerin-in-https-git|feat(cli): invert context window display to show usage]] · Change
@@ -630,7 +697,6 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 - 2026-03-05 · <span class="tl-product tl-p5">**Claude Code**</span> · [[Changes/Claude Code/2026-03-05-3-context-window-changes-in-v2-1-69|3 Context Window changes in v2.1.69]] · Digest
 - 2026-03-05 · <span class="tl-product tl-p7">**Codex CLI**</span> · [[Changes/Codex CLI/2026-03-05-resuming-a-thread-now-preserves-its-stored-git-context-and-keeps-apps-enabled-av|Resuming a thread now preserves its stored git context and keeps apps enabled…]] · Change
 - 2026-03-05 · <span class="tl-product tl-p7">**Codex CLI**</span> · [[Changes/Codex CLI/2026-03-05-3-context-window-changes-in-rust-v0-110-0|3 Context Window changes in rust-v0.110.0]] · Digest
-- 2026-03-05 · <span class="tl-product tl-p17">**GitHub Copilot CLI**</span> · [[Changes/GitHub Copilot CLI/2026-03-05-session-usage-metrics-requests-tokens-code-changes-are-now-persisted-to-events-j|Session usage metrics (requests, tokens, code changes) are now persisted…]] · Change
 - 2026-03-05 · <span class="tl-product tl-p26">**Ollama**</span> · [[Changes/Ollama/2026-03-05-add-context-length-to-support-compaction-when-using-ollama-launch|Add context length to support compaction when using ollama launch]] · Change
 - 2026-03-04 · <span class="tl-product tl-p6">**Cline**</span> · [[Changes/Cline/2026-03-04-2-context-window-changes-in-v3-70-0|2 Context Window changes in v3.70.0]] · Digest
 - 2026-03-03 · <span class="tl-product tl-p6">**Cline**</span> · [[Changes/Cline/2026-03-03-trigger-auto-compaction-on-openrouter-context-overflow-errors|Trigger auto-compaction on OpenRouter context overflow errors]] · Change
@@ -655,7 +721,6 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 - 2026-02-18 · <span class="tl-product tl-p2">**AnythingLLM**</span> · [[Changes/AnythingLLM/2026-02-18-2-context-window-changes-in-v1-11-0|2 Context Window changes in v1.11.0]] · Digest
 - 2026-02-18 · <span class="tl-product tl-p7">**Codex CLI**</span> · [[Changes/Codex CLI/2026-02-18-2-context-window-changes-in-rust-v0-104-0|2 Context Window changes in rust-v0.104.0]] · Digest
 - 2026-02-18 · <span class="tl-product tl-p8">**Cursor**</span> · [[Changes/Cursor/2026-02-18-cli-now-stores-conversation-transcripts-that-the-agent-can-use-as-context|CLI now stores conversation transcripts that the agent can use as context]] · Change
-- 2026-02-18 · <span class="tl-product tl-p16">**Gemini CLI**</span> · [[Changes/Gemini CLI/2026-02-18-3-context-window-changes-in-v0-29-0|3 Context Window changes in v0.29.0]] · Digest
 - 2026-02-17 · <span class="tl-product tl-p7">**Codex CLI**</span> · [[Changes/Codex CLI/2026-02-17-4-context-window-changes-in-rust-v0-102-0|4 Context Window changes in rust-v0.102.0]] · Digest
 - 2026-02-17 · <span class="tl-product tl-p8">**Cursor**</span> · [[Changes/Cursor/2026-02-17-agents-can-now-search-past-conversations-and-use-chat-history-as-context|Agents can now search past conversations and use chat history as context]] · Change
 - 2026-02-17 · <span class="tl-product tl-p27">**Open WebUI**</span> · [[Changes/Open WebUI/2026-02-17-image-and-file-attachment-handling-fixes-uploaded-images-are-now-correctly-sent|🖼️ Image and file attachment handling fixes. Uploaded images are now correctly…]] · Change
@@ -667,7 +732,6 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 - 2026-02-12 · <span class="tl-product tl-p29">**OpenCode**</span> · [[Changes/OpenCode/2026-02-12-desktop-more-defensive-session-context-metrics-handling-in-app|Desktop More defensive session context metrics handling in app]] · Change
 - 2026-02-12 · <span class="tl-product tl-p29">**OpenCode**</span> · [[Changes/OpenCode/2026-02-12-core-improve-compaction-check-logic|Core Improve compaction check logic]] · Change
 - 2026-02-11 · <span class="tl-product tl-p7">**Codex CLI**</span> · [[Changes/Codex CLI/2026-02-11-6-context-window-changes-in-rust-v0-99-0|6 Context Window changes in rust-v0.99.0]] · Digest
-- 2026-02-11 · <span class="tl-product tl-p17">**GitHub Copilot CLI**</span> · [[Changes/GitHub Copilot CLI/2026-02-11-expose-session-context-in-session-list-sdk-response|Expose session context in session.list SDK response]] · Change
 - 2026-02-11 · <span class="tl-product tl-p29">**OpenCode**</span> · [[Changes/OpenCode/2026-02-11-core-ensure-compaction-is-more-reliable-by-adding-reserve-token-buffer-to-provid|Core Ensure compaction is more reliable by adding reserve token buffer to provide…]] · Change
 - 2026-02-11 · <span class="tl-product tl-p29">**OpenCode**</span> · [[Changes/OpenCode/2026-02-11-terminal-add-mode-specific-input-placeholders-to-improve-context-aware-prompts|Terminal Add mode-specific input placeholders to improve context-aware prompts]] · Change
 - 2026-02-10 · <span class="tl-product tl-p29">**OpenCode**</span> · [[Changes/OpenCode/2026-02-10-desktop-fix-stale-context-in-prompt-input|Desktop Fix stale context in prompt input]] · Change
@@ -688,11 +752,9 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 - 2026-01-30 · <span class="tl-product tl-p6">**Cline**</span> · [[Changes/Cline/2026-01-30-new-model-added-kimi-k2-5-model-to-moonshot-provider-262k-context-image-support-9b8adb|New model: Added Kimi-K2.5 model to Moonshot provider…]] · Change
 - 2026-01-29 · <span class="tl-product tl-p17">**GitHub Copilot CLI**</span> · [[Changes/GitHub Copilot CLI/2026-01-29-compaction-messages-show-clearer-command-hints-to-view-checkpoint-summaries|Compaction messages show clearer command hints to view checkpoint summaries]] · Change
 - 2026-01-28 · <span class="tl-product tl-p16">**Gemini CLI**</span> · [[Changes/Gemini CLI/2026-01-28-feat-core-enhanced-anchored-iterative-context-compression-with-self-verification|feat(core): enhanced anchored iterative context compression with self-verification]] · Change
-- 2026-01-28 · <span class="tl-product tl-p21">**LM Studio**</span> · [[Changes/LM Studio/2026-01-28-bring-back-context-fullness-indicator-and-current-input-token-counter|Bring back context fullness indicator and current input token counter]] · Change
 - 2026-01-28 · <span class="tl-product tl-p29">**OpenCode**</span> · [[Changes/OpenCode/2026-01-28-core-handle-venice-cache-creation-tokens|Core Handle Venice cache creation tokens]] · Change
 - 2026-01-27 · <span class="tl-product tl-p6">**Cline**</span> · [[Changes/Cline/2026-01-27-strip-notebook-cell-outputs-when-extracting-text-content-from-jupyter-notebooks|Strip notebook cell outputs when extracting text content from Jupyter notebooks…]] · Change
 - 2026-01-27 · <span class="tl-product tl-p17">**GitHub Copilot CLI**</span> · [[Changes/GitHub Copilot CLI/2026-01-27-simplify-compaction-timeline-entries|Simplify compaction timeline entries]] · Change
-- 2026-01-25 · <span class="tl-product tl-p29">**OpenCode**</span> · [[Changes/OpenCode/2026-01-25-3-context-window-changes-in-v1-1-35|3 Context Window changes in v1.1.35]] · Digest
 - 2026-01-24 · <span class="tl-product tl-p17">**GitHub Copilot CLI**</span> · [[Changes/GitHub Copilot CLI/2026-01-24-3-context-window-changes-in-v0-0-394|3 Context Window changes in v0.0.394]] · Digest
 - 2026-01-23 · <span class="tl-product tl-p17">**GitHub Copilot CLI**</span> · [[Changes/GitHub Copilot CLI/2026-01-23-show-conversation-compaction-status-as-timeline-messages-instead-of-header-indic|Show conversation compaction status as timeline messages instead of header indicator]] · Change
 - 2026-01-22 · <span class="tl-product tl-p8">**Cursor**</span> · [[Changes/Cursor/2026-01-22-agents-can-now-read-pdfs-which-you-can-attach-in-chats-as-context|Agents can now read PDFs, which you can attach in chats as context]] · Change
@@ -723,28 +785,30 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 </details>
 
 <details class="disclosure">
-<summary>2025 · 194 entries (Aider 9 · AnythingLLM 5 · Claude 3 · Claude Code 1 · Cline 33 · Codex CLI 21 · Cursor 16 · Descript 1 · Devin 7 · Dify 12 · ElevenLabs 3 · Gamma 2 · Gemini 6 · Gemini CLI 17 · GitHub Copilot CLI 5 · LM Studio 7 · Lovable 3 · Ollama 7 · Open WebUI 14 · OpenCode 1 · OpenHands 5 · Raycast 2 · Replit 3 · Windsurf 7 · Z.ai API 2 · v0 2)</summary>
+<summary>2025 · 179 entries (Aider 9 · AnythingLLM 4 · Claude 3 · Claude Code 1 · Cline 33 · Codex CLI 20 · Cursor 13 · Descript 1 · Devin 8 · Dify 12 · ElevenLabs 2 · Gamma 2 · Gemini 6 · Gemini CLI 10 · GitHub Copilot CLI 5 · LM Studio 7 · Lovable 3 · Ollama 7 · Open WebUI 13 · OpenCode 1 · OpenHands 5 · Raycast 2 · Replit 3 · Windsurf 6 · Z.ai API 1 · v0 2)</summary>
 
 **2025-12**
 
-- 2025-12-24 · <span class="tl-product tl-p37">**Windsurf**</span> · [[Changes/Windsurf/2025-12-24-context-window-indicator|Context Window Indicator]] · Launch
-- 2025-12-22 · <span class="tl-product tl-p39">**v0**</span> · [[Changes/v0/2025-12-22-you-can-now-connect-v0-to-your-glean-workspace-and-build-directly-from-your-comp|Build with Glean via MCP]] · Change
+- 2025-12-24 · <span class="tl-product tl-p36">**Windsurf**</span> · [[Changes/Windsurf/2025-12-24-context-window-indicator|Context Window Indicator]] · Launch
+- 2025-12-22 · <span class="tl-product tl-p38">**v0**</span> · [[Changes/v0/2025-12-22-you-can-now-connect-v0-to-your-glean-workspace-and-build-directly-from-your-comp|Build with Glean via MCP]] · Change
 - 2025-12-19 · <span class="tl-product tl-p11">**Devin**</span> · [[Changes/Devin/2025-12-19-copy-pr-context-button|Copy PR Context Button]] · Launch
 - 2025-12-18 · <span class="tl-product tl-p8">**Cursor**</span> · [[Changes/Cursor/2025-12-18-conversation-insights-2efafc|Conversation insights]] · Launch
-- 2025-12-16 · <span class="tl-product tl-p39">**v0**</span> · [[Changes/v0/2025-12-16-you-can-now-securely-connect-v0-to-your-notion-workspace-to-build-using-your-tea|Build with Notion via MCP]] · Change
+- 2025-12-16 · <span class="tl-product tl-p38">**v0**</span> · [[Changes/v0/2025-12-16-you-can-now-securely-connect-v0-to-your-notion-workspace-to-build-using-your-tea|Build with Notion via MCP]] · Change
 - 2025-12-05 · <span class="tl-product tl-p10">**Descript**</span> · [[Changes/Descript/2025-12-05-youtube-import-has-been-turned-off|YouTube import has been turned off]] · Launch
 
 **2025-11**
 
 - 2025-11-26 · <span class="tl-product tl-p22">**Lovable**</span> · [[Changes/Lovable/2025-11-26-chat-suggestions|Chat suggestions]] · Launch
 - 2025-11-24 · <span class="tl-product tl-p4">**Claude**</span> · [[Changes/Claude/2025-11-24-context-window-compaction|Context window compaction]] · Launch
-- 2025-11-21 · <span class="tl-product tl-p37">**Windsurf**</span> · [[Changes/Windsurf/2025-11-21-fast-context|Fast Context]] · Launch
+- 2025-11-21 · <span class="tl-product tl-p36">**Windsurf**</span> · [[Changes/Windsurf/2025-11-21-fast-context|Fast Context]] · Launch
 - 2025-11-05 · <span class="tl-product tl-p13">**ElevenLabs**</span> · [[Changes/ElevenLabs/2025-11-05-tokens|Tokens]] · Launch
-- 2025-11-04 · <span class="tl-product tl-p37">**Windsurf**</span> · [[Changes/Windsurf/2025-11-04-cascade-summarization-fix|Cascade Summarization Fix]] · Launch
+- 2025-11-04 · <span class="tl-product tl-p36">**Windsurf**</span> · [[Changes/Windsurf/2025-11-04-cascade-summarization-fix|Cascade Summarization Fix]] · Launch
 
 **2025-10**
 
+- 2025-10-29 · <span class="tl-product tl-p8">**Cursor**</span> · [[Changes/Cursor/2025-10-29-team-commands|Team Commands]] · Launch
 - 2025-10-24 · <span class="tl-product tl-p11">**Devin**</span> · [[Changes/Devin/2025-10-24-pre-selected-user-roles|Pre-selected User Roles]] · Launch
+- 2025-10-10 · <span class="tl-product tl-p11">**Devin**</span> · [[Changes/Devin/2025-10-10-enterprise-knowledge-management|Enterprise Knowledge Management]] · Launch
 
 **2025-09**
 
@@ -763,7 +827,7 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 **2025-07**
 
 - 2025-07-29 · <span class="tl-product tl-p8">**Cursor**</span> · [[Changes/Cursor/2025-07-29-at-the-end-of-a-conversation-you-can-now-see-how-much-of-the-context-window-is-u|View context usage in Chat]] · Launch
-- 2025-07-17 · <span class="tl-product tl-p37">**Windsurf**</span> · [[Changes/Windsurf/2025-07-17-mentioning-conversations|mentioning conversations]] · Launch
+- 2025-07-17 · <span class="tl-product tl-p36">**Windsurf**</span> · [[Changes/Windsurf/2025-07-17-mentioning-conversations|mentioning conversations]] · Launch
 - 2025-07-15 · <span class="tl-product tl-p15">**Gemini**</span> · [[Changes/Gemini/2025-07-15-stay-on-top-of-your-work-with-productivity-planner-gem|Stay on Top of Your Work with Productivity Planner Gem]] · Launch
 - 2025-07-03 · <span class="tl-product tl-p8">**Cursor**</span> · [[Changes/Cursor/2025-07-03-pr-indexing-search|PR indexing & search]] · Launch
 
@@ -777,7 +841,6 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 **2025-04**
 
 - 2025-04-15 · <span class="tl-product tl-p8">**Cursor**</span> · [[Changes/Cursor/2025-04-15-automated-and-improved-rules-15afc6|Automated and improved rules]] · Launch
-- 2025-04-15 · <span class="tl-product tl-p8">**Cursor**</span> · [[Changes/Cursor/2025-04-15-project-structure-in-context-beta|Project structure in context (Beta)]] · Launch
 
 **2025-03**
 
@@ -795,14 +858,14 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 - 2025-01-16 · <span class="tl-product tl-p31">**Raycast**</span> · [[Changes/Raycast/2025-01-16-raycast-focus|Raycast Focus]] · Launch
 
 <details class="disclosure">
-<summary>Fixes, digests and other changes · 158 (Aider 8 · AnythingLLM 5 · Claude Code 1 · Cline 33 · Codex CLI 21 · Cursor 9 · Devin 1 · Dify 12 · ElevenLabs 1 · Gamma 2 · Gemini CLI 17 · GitHub Copilot CLI 5 · LM Studio 7 · Lovable 2 · Ollama 7 · Open WebUI 14 · OpenCode 1 · OpenHands 5 · Raycast 1 · Replit 1 · Windsurf 3 · Z.ai API 2)</summary>
+<summary>Fixes, digests and other changes · 142 (Aider 8 · AnythingLLM 4 · Claude Code 1 · Cline 33 · Codex CLI 20 · Cursor 6 · Devin 1 · Dify 12 · Gamma 2 · Gemini CLI 10 · GitHub Copilot CLI 5 · LM Studio 7 · Lovable 2 · Ollama 7 · Open WebUI 13 · OpenCode 1 · OpenHands 5 · Raycast 1 · Replit 1 · Windsurf 2 · Z.ai API 1)</summary>
 
 **2025-12**
 
 - 2025-12-29 · <span class="tl-product tl-p29">**OpenCode**</span> · [[Changes/OpenCode/2025-12-29-desktop-fix-context-usage-alignment-in-desktop-application|Desktop Fix context usage alignment in desktop application]] · Change
 - 2025-12-25 · <span class="tl-product tl-p12">**Dify**</span> · [[Changes/Dify/2025-12-25-test-add-unit-tests-for-datasetconfig-component-with-comprehensive-coverage-of-r|test: add unit tests for DatasetConfig component with comprehensive coverage…]] · Change
-- 2025-12-24 · <span class="tl-product tl-p37">**Windsurf**</span> · [[Changes/Windsurf/2025-12-24-multiple-fixes-to-the-model-context-protocol-implementation|Multiple fixes to the Model Context Protocol implementation]] · Change
-- 2025-12-22 · <span class="tl-product tl-p38">**Z.ai API**</span> · [[Changes/Z.ai API/2025-12-22-we-ve-released-glm-4-7-our-foundation-model-with-significant-improvements-in-cod|We’ve released GLM-4.7, our foundation model with significant improvements…]] · Change
+- 2025-12-24 · <span class="tl-product tl-p36">**Windsurf**</span> · [[Changes/Windsurf/2025-12-24-multiple-fixes-to-the-model-context-protocol-implementation|Multiple fixes to the Model Context Protocol implementation]] · Change
+- 2025-12-22 · <span class="tl-product tl-p37">**Z.ai API**</span> · [[Changes/Z.ai API/2025-12-22-we-ve-released-glm-4-7-our-foundation-model-with-significant-improvements-in-cod|We’ve released GLM-4.7, our foundation model with significant improvements…]] · Change
 - 2025-12-19 · <span class="tl-product tl-p5">**Claude Code**</span> · [[Changes/Claude Code/2025-12-19-improved-context-command-visualization-with-grouped-skills-and-agents-by-source|Improved /context command visualization with grouped skills and agents by source…]] · Change
 - 2025-12-19 · <span class="tl-product tl-p17">**GitHub Copilot CLI**</span> · [[Changes/GitHub Copilot CLI/2025-12-19-add-context-command-to-visualize-token-usage|Add /context command to visualize token usage]] · Change
 - 2025-12-18 · <span class="tl-product tl-p7">**Codex CLI**</span> · [[Changes/Codex CLI/2025-12-18-7935-exec-server-additional-context-for-errors|♯7935 exec-server: additional context for errors]] · Change
@@ -821,8 +884,6 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 
 - 2025-11-27 · <span class="tl-product tl-p6">**Cline**</span> · [[Changes/Cline/2025-11-27-feat-context-add-context-window-error-detection-for-vercel-ai-gateway-by-shaper|feat(context): add context window error detection for vercel ai gateway]] · Change
 - 2025-11-24 · <span class="tl-product tl-p27">**Open WebUI**</span> · [[Changes/Open WebUI/2025-11-24-rag-template-query-placeholder-escaping-logic-was-corrected-to-prevent-unintende|📝 RAG template query placeholder escaping logic was corrected to prevent unintended…]] · Change
-- 2025-11-21 · <span class="tl-product tl-p8">**Cursor**</span> · [[Changes/Cursor/2025-11-21-rules-in-home-folder-cursor-rules-will-be-included-in-context|Rules in home folder (~/.cursor/rules) will be included in context]] · Change
-- 2025-11-21 · <span class="tl-product tl-p13">**ElevenLabs**</span> · [[Changes/ElevenLabs/2025-11-21-generate-single-use-token-https-elevenlabs-io-docs-api-reference-tokens-create|Generate single-use token((source link)]] · Change
 - 2025-11-20 · <span class="tl-product tl-p7">**Codex CLI**</span> · [[Changes/Codex CLI/2025-11-20-ux-fixes-corrected-reasoning-display-preserved-review-footer-context-after-revie|UX fixes: corrected reasoning display, preserved review footer context after…]] · Change
 - 2025-11-19 · <span class="tl-product tl-p7">**Codex CLI**</span> · [[Changes/Codex CLI/2025-11-19-6-context-window-changes-in-rust-v0-59-0|6 Context Window changes in rust-v0.59.0]] · Digest
 - 2025-11-18 · <span class="tl-product tl-p6">**Cline**</span> · [[Changes/Cline/2025-11-18-feat-bedrock-add-context-window-error-detection-and-retry-handling-by-arafatkatz|feat(bedrock): add context window error detection and retry handling]] · Change
@@ -833,7 +894,6 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 - 2025-11-07 · <span class="tl-product tl-p16">**Gemini CLI**</span> · [[Changes/Gemini CLI/2025-11-07-remove-context-percentage-in-footer-by-default-by-abhipatel12-in-https-github-co|Remove context percentage in footer by default]] · Change
 - 2025-11-06 · <span class="tl-product tl-p6">**Cline**</span> · [[Changes/Cline/2025-11-06-use-context-aware-task-manager-for-quick-auth-by-canvrno-in-https-github-com-cli|Use context-aware task manager for quick auth]] · Change
 - 2025-11-06 · <span class="tl-product tl-p27">**Open WebUI**</span> · [[Changes/Open WebUI/2025-11-06-3-context-window-changes-in-v0-6-35|3 Context Window changes in v0.6.35]] · Digest
-- 2025-11-04 · <span class="tl-product tl-p7">**Codex CLI**</span> · [[Changes/Codex CLI/2025-11-04-6161-include-reasoning-tokens-in-the-context-window-calculation-6161|♯6161 Include reasoning tokens in the context window calculation (♯6161)]] · Change
 
 **2025-10**
 
@@ -843,12 +903,11 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 - 2025-10-24 · <span class="tl-product tl-p17">**GitHub Copilot CLI**</span> · [[Changes/GitHub Copilot CLI/2025-10-24-to-conserve-context-window-space-we-ve-limited-the-list-of-tools-available-to-th|To conserve context window space, we've limited the list of tools available…]] · Change
 - 2025-10-23 · <span class="tl-product tl-p6">**Cline**</span> · [[Changes/Cline/2025-10-23-auto-compact-updates-by-0xtoshii-in-https-github-com-cline-cline-pull-6909|auto compact updates]] · Change
 - 2025-10-23 · <span class="tl-product tl-p7">**Codex CLI**</span> · [[Changes/Codex CLI/2025-10-23-auto-compact-at-90-by-aibrahim-oai-in-https-github-com-openai-codex-pull-5292|Auto compact at ~90%]] · Change
-- 2025-10-23 · <span class="tl-product tl-p37">**Windsurf**</span> · [[Changes/Windsurf/2025-10-23-improvements-to-fast-context-enterprises-can-opt-in-using-the-windsurf-team-sett|Improvements to Fast Context]] · Change
+- 2025-10-23 · <span class="tl-product tl-p36">**Windsurf**</span> · [[Changes/Windsurf/2025-10-23-improvements-to-fast-context-enterprises-can-opt-in-using-the-windsurf-team-sett|Improvements to Fast Context]] · Change
 - 2025-10-22 · <span class="tl-product tl-p12">**Dify**</span> · [[Changes/Dify/2025-10-22-3-context-window-changes-in-1-9-2|3 Context Window changes in 1.9.2]] · Digest
 - 2025-10-22 · <span class="tl-product tl-p16">**Gemini CLI**</span> · [[Changes/Gemini CLI/2025-10-22-2-context-window-changes-in-v0-10-0|2 Context Window changes in v0.10.0]] · Digest
 - 2025-10-16 · <span class="tl-product tl-p6">**Cline**</span> · [[Changes/Cline/2025-10-16-fixing-issue-where-checkpoint-restore-doesn-t-work-with-auto-compact-by-0xtoshii|fixing issue where checkpoint restore doesn't work with auto-compact]] · Change
 - 2025-10-16 · <span class="tl-product tl-p27">**Open WebUI**</span> · [[Changes/Open WebUI/2025-10-16-focused-retrieval-mode-now-works-correctly-preventing-the-system-from-forcing-fu|📚 Focused retrieval mode now works correctly, preventing the system from forcing…]] · Change
-- 2025-10-16 · <span class="tl-product tl-p37">**Windsurf**</span> · [[Changes/Windsurf/2025-10-16-fast-context-introduced-fast-context-subagent-powered-by-swe-grep-enabling-agent|Fast Context: Introduced Fast Context subagent powered by SWE-grep, enabling…]] · Change
 - 2025-10-09 · <span class="tl-product tl-p2">**AnythingLLM**</span> · [[Changes/AnythingLLM/2025-10-09-agent-system-prompt-passthrough-user-context-awareness|Agent system prompt passthrough + user context awareness]] · Change
 - 2025-10-09 · <span class="tl-product tl-p7">**Codex CLI**</span> · [[Changes/Codex CLI/2025-10-09-make-context-line-permanent-by-dedrisian-oai-in-https-github-com-openai-codex-pu|Make context line permanent]] · Change
 - 2025-10-06 · <span class="tl-product tl-p7">**Codex CLI**</span> · [[Changes/Codex CLI/2025-10-06-4706-fix-command-output-truncation-that-sometimes-used-too-much-of-the-context-w|♯4706 Fix command output truncation that sometimes used too much of the context window]] · Change
@@ -858,7 +917,6 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 
 **2025-09**
 
-- 2025-09-30 · <span class="tl-product tl-p38">**Z.ai API**</span> · [[Changes/Z.ai API/2025-09-30-the-update-also-expands-the-context-window-to-200k-improving-its-ability-to-hand|The update also expands the context window to 200K, improving its ability to handle…]] · Change
 - 2025-09-29 · <span class="tl-product tl-p6">**Cline**</span> · [[Changes/Cline/2025-09-29-disk-ts-replace-uses-of-context-globalstorageuri-with-hostprovider-get-globalsto|disk.ts Replace uses of context.globalStorageUri…]] · Change
 - 2025-09-29 · <span class="tl-product tl-p12">**Dify**</span> · [[Changes/Dify/2025-09-29-synced-fileuploader-context-with-props-to-fix-inconsistent-file-parameters-in-ca|Synced FileUploader context with props to fix inconsistent file parameters in cached…]] · Change
 - 2025-09-28 · <span class="tl-product tl-p6">**Cline**</span> · [[Changes/Cline/2025-09-28-tasks-directory-replace-uses-of-context-globalstorageuri-with-hostprovider-get-g|Tasks directory Replace uses of context.globalStorageUri…]] · Change
@@ -893,7 +951,6 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 - 2025-08-16 · <span class="tl-product tl-p6">**Cline**</span> · [[Changes/Cline/2025-08-16-2-context-window-changes-in-v3-25-3|2 Context Window changes in v3.25.3]] · Digest
 - 2025-08-15 · <span class="tl-product tl-p2">**AnythingLLM**</span> · [[Changes/AnythingLLM/2025-08-15-3-context-window-changes-in-v1-8-5|3 Context Window changes in v1.8.5]] · Digest
 - 2025-08-15 · <span class="tl-product tl-p6">**Cline**</span> · [[Changes/Cline/2025-08-15-auto-compact-context-management-by-0xtoshii-in-https-github-com-cline-cline-pull|auto compact - context management]] · Change
-- 2025-08-14 · <span class="tl-product tl-p16">**Gemini CLI**</span> · [[Changes/Gemini CLI/2025-08-14-6-context-window-changes-in-v0-1-21|6 Context Window changes in v0.1.21]] · Digest
 - 2025-08-13 · <span class="tl-product tl-p6">**Cline**</span> · [[Changes/Cline/2025-08-13-5-context-window-changes-in-v3-24-0|5 Context Window changes in v3.24.0]] · Digest
 - 2025-08-13 · <span class="tl-product tl-p30">**OpenHands**</span> · [[Changes/OpenHands/2025-08-13-2-context-window-changes-in-0-52-0|2 Context Window changes in 0.52.0]] · Digest
 - 2025-08-12 · <span class="tl-product tl-p7">**Codex CLI**</span> · [[Changes/Codex CLI/2025-08-12-https-github-com-openai-codex-pull-2200-send-prompt-cache-key-for-better-caching|(source link) send prompt cache key for better caching…]] · Change
@@ -902,20 +959,12 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 - 2025-08-11 · <span class="tl-product tl-p22">**Lovable**</span> · [[Changes/Lovable/2025-08-11-reconnecting-orgs-with-invalid-tokens-is-now-seamless|Reconnecting orgs with invalid tokens is now seamless]] · Change
 - 2025-08-09 · <span class="tl-product tl-p27">**Open WebUI**</span> · [[Changes/Open WebUI/2025-08-09-folder-system-prompt-variables-restored-fixed-a-bug-where-prompt-variables-e-g-c|📁 Folder System Prompt Variables Restored]] · Change
 - 2025-08-08 · <span class="tl-product tl-p33">**Replit**</span> · [[Changes/Replit/2025-08-08-improved-filesystem-search|Improved filesystem search]] · Change
-- 2025-08-06 · <span class="tl-product tl-p8">**Cursor**</span> · [[Changes/Cursor/2025-08-06-admin-api-for-blocklists-block-specific-files-or-directories-from-being-indexed|Admin API for blocklists]] · Change
-- 2025-08-06 · <span class="tl-product tl-p16">**Gemini CLI**</span> · [[Changes/Gemini CLI/2025-08-06-3-context-window-changes-in-v0-1-18|3 Context Window changes in v0.1.18]] · Digest
 - 2025-08-06 · <span class="tl-product tl-p21">**LM Studio**</span> · [[Changes/LM Studio/2025-08-06-gpt-oss-openai-compat-api-remove-structural-tokens-etc-from-v1-chat-completions|gpt-oss OpenAI-compat API Remove structural tokens (, , etc...)…]] · Change
-- 2025-08-05 · <span class="tl-product tl-p16">**Gemini CLI**</span> · [[Changes/Gemini CLI/2025-08-05-3-context-window-changes-in-v0-1-17|3 Context Window changes in v0.1.17]] · Digest
-- 2025-08-02 · <span class="tl-product tl-p16">**Gemini CLI**</span> · [[Changes/Gemini CLI/2025-08-02-3-context-window-changes-in-v0-1-16|3 Context Window changes in v0.1.16]] · Digest
 
 **2025-07**
 
-- 2025-07-30 · <span class="tl-product tl-p16">**Gemini CLI**</span> · [[Changes/Gemini CLI/2025-07-30-2-context-window-changes-in-v0-1-15|2 Context Window changes in v0.1.15]] · Digest
 - 2025-07-26 · <span class="tl-product tl-p6">**Cline**</span> · [[Changes/Cline/2025-07-26-change-the-claude-code-max-output-tokens-by-barreirot-in-https-github-com-cline|Change the CLAUDE_CODE_MAX_OUTPUT_TOKENS]] · Change
-- 2025-07-25 · <span class="tl-product tl-p16">**Gemini CLI**</span> · [[Changes/Gemini CLI/2025-07-25-2-context-window-changes-in-v0-1-14|2 Context Window changes in v0.1.14]] · Digest
 - 2025-07-22 · <span class="tl-product tl-p6">**Cline**</span> · [[Changes/Cline/2025-07-22-change-available-cerebras-models-modify-context-window-by-arafatkatze-in-https-g|Change available Cerebras models + modify context window]] · Change
-- 2025-07-19 · <span class="tl-product tl-p16">**Gemini CLI**</span> · [[Changes/Gemini CLI/2025-07-19-2-context-window-changes-in-v0-1-13|2 Context Window changes in v0.1.13]] · Digest
-- 2025-07-19 · <span class="tl-product tl-p27">**Open WebUI**</span> · [[Changes/Open WebUI/2025-07-19-chat-preview-in-search-when-searching-chats-instantly-preview-results-in-context|🔎 Chat Preview in Search]] · Change
 - 2025-07-18 · <span class="tl-product tl-p26">**Ollama**</span> · [[Changes/Ollama/2025-07-18-ollama-ps-will-now-show-the-context-length-of-loaded-models|ollama ps will now show the context length of loaded models]] · Change
 - 2025-07-14 · <span class="tl-product tl-p27">**Open WebUI**</span> · [[Changes/Open WebUI/2025-07-14-4-context-window-changes-in-v0-6-16|4 Context Window changes in v0.6.16]] · Digest
 - 2025-07-10 · <span class="tl-product tl-p12">**Dify**</span> · [[Changes/Dify/2025-07-10-style-config-var-update-styling-classes-to-use-design-system-tokens-by-minamiyam|style(config-var): update styling classes to use design system tokens]] · Change
@@ -930,7 +979,6 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 - 2025-06-20 · <span class="tl-product tl-p30">**OpenHands**</span> · [[Changes/OpenHands/2025-06-20-2-context-window-changes-in-0-43-0|2 Context Window changes in 0.43.0]] · Digest
 - 2025-06-11 · <span class="tl-product tl-p12">**Dify**</span> · [[Changes/Dify/2025-06-11-refactor-replaces-direct-db-session-usage-with-context-managers-by-laipz8200-in|refactor: Replaces direct DB session usage with context managers]] · Change
 - 2025-06-11 · <span class="tl-product tl-p31">**Raycast**</span> · [[Changes/Raycast/2025-06-11-ai-chat-added-new-send-active-window-to-ai-chat-send-selected-area-to-ai-chat-an|AI Chat: Added new Send Active Window to AI Chat , Send Selected Area to AI Chat…]] · Change
-- 2025-06-10 · <span class="tl-product tl-p2">**AnythingLLM**</span> · [[Changes/AnythingLLM/2025-06-10-automatic-context-window-detection-by-timothycarambat-in-https-github-com-mintpl|Automatic Context window detection]] · Change
 - 2025-06-10 · <span class="tl-product tl-p6">**Cline**</span> · [[Changes/Cline/2025-06-10-prioritize-active-files-open-tabs-at-the-top-of-the-file-context-menu-when-using|Prioritize active files (open tabs) at the top of the file context menu when using…]] · Change
 
 **2025-05**
@@ -973,7 +1021,6 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 - 2025-02-21 · <span class="tl-product tl-p22">**Lovable**</span> · [[Changes/Lovable/2025-02-21-connecting-to-apis-and-external-data-sources-can-be-tricky-we-ve-made-it-easier|Connecting to APIs and external data sources can be tricky]] · Change
 - 2025-02-20 · <span class="tl-product tl-p27">**Open WebUI**</span> · [[Changes/Open WebUI/2025-02-20-full-context-mode-for-local-document-search-rag-toggle-full-context-mode-from-ad|📄 Full Context Mode for Local Document Search (RAG)]] · Change
 - 2025-02-19 · <span class="tl-product tl-p6">**Cline**</span> · [[Changes/Cline/2025-02-19-new-advanced-setting-to-disable-the-browser-tool-improved-support-for-aws-bedroc|New advanced setting to disable the browser tool, improved support for AWS Bedrock…]] · Change
-- 2025-02-19 · <span class="tl-product tl-p8">**Cursor**</span> · [[Changes/Cursor/2025-02-19-ui-refresh-phase-one-of-a-fresh-coat-of-paint-with-new-default-cursor-themes-des|UI refresh: Phase one of a fresh coat of paint with new default Cursor themes…]] · Change
 - 2025-02-18 · <span class="tl-product tl-p21">**LM Studio**</span> · [[Changes/LM Studio/2025-02-18-use-the-new-visualize-accepted-draft-tokens-feature-to-watch-speculative-decodin|Use the new "Visualize accepted draft tokens" feature to watch speculative decoding…]] · Change
 - 2025-02-07 · <span class="tl-product tl-p12">**Dify**</span> · [[Changes/Dify/2025-02-07-feat-add-completion-mode-and-context-size-options-for-llm-configuration-by-laipz|feat: add completion mode and context size options for LLM configuration]] · Change
 - 2025-02-06 · <span class="tl-product tl-p1">**Aider**</span> · [[Changes/Aider/2025-02-06-dynamically-changes-the-ollama-context-window-to-hold-the-current-chat|Dynamically changes the Ollama context window to hold the current chat]] · Change
@@ -996,7 +1043,7 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 </details>
 
 <details class="disclosure">
-<summary>2024 · 69 entries (Aider 10 · AnythingLLM 3 · Cline 6 · Cursor 6 · DeepSeek API 1 · Devin 2 · Dify 10 · Gamma 2 · Gemini 3 · LM Studio 1 · Midjourney 1 · Notion 1 · Ollama 11 · Open WebUI 5 · OpenHands 3 · Raycast 1 · Superwhisper 3)</summary>
+<summary>2024 · 66 entries (Aider 10 · AnythingLLM 3 · Cline 6 · Cursor 5 · DeepSeek API 1 · Devin 2 · Dify 9 · Gamma 2 · Gemini 2 · LM Studio 1 · Midjourney 1 · Notion 1 · Ollama 11 · Open WebUI 5 · OpenHands 3 · Raycast 1 · Superwhisper 3)</summary>
 
 **2024-12**
 
@@ -1016,10 +1063,6 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 
 - 2024-08-02 · <span class="tl-product tl-p9">**DeepSeek API**</span> · [[Changes/DeepSeek API/2024-08-02-api-launches-context-caching-on-disk-technology|API Launches Context Caching on Disk Technology]] · Launch
 
-**2024-06**
-
-- 2024-06-18 · <span class="tl-product tl-p15">**Gemini**</span> · [[Changes/Gemini/2024-06-18-gemini-advanced-features-available-in-india|Gemini Advanced features available in India]] · Expansion
-
 **2024-05**
 
 - 2024-05-29 · <span class="tl-product tl-p11">**Devin**</span> · [[Changes/Devin/2024-05-29-knowledge|Knowledge]] · Launch
@@ -1037,7 +1080,7 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 - 2024-01-17 · <span class="tl-product tl-p25">**Notion**</span> · [[Changes/Notion/2024-01-17-connect-and-create-notion-docs|Connect and create Notion docs]] · Launch
 
 <details class="disclosure">
-<summary>Fixes, digests and other changes · 58 (Aider 10 · AnythingLLM 3 · Cline 4 · Cursor 6 · Dify 10 · Gamma 2 · LM Studio 1 · Ollama 11 · Open WebUI 5 · OpenHands 3 · Superwhisper 3)</summary>
+<summary>Fixes, digests and other changes · 56 (Aider 10 · AnythingLLM 3 · Cline 4 · Cursor 5 · Dify 9 · Gamma 2 · LM Studio 1 · Ollama 11 · Open WebUI 5 · OpenHands 3 · Superwhisper 3)</summary>
 
 **2024-12**
 
@@ -1061,11 +1104,10 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 
 **2024-10**
 
-- 2024-10-28 · <span class="tl-product tl-p35">**Superwhisper**</span> · [[Changes/Superwhisper/2024-10-28-recording-context-leak-fix|Recording context leak fix]] · Change
+- 2024-10-28 · <span class="tl-product tl-p34">**Superwhisper**</span> · [[Changes/Superwhisper/2024-10-28-recording-context-leak-fix|Recording context leak fix]] · Change
 - 2024-10-22 · <span class="tl-product tl-p21">**LM Studio**</span> · [[Changes/LM Studio/2024-10-22-improved-performance-for-long-context-generation|Improved performance for long context generation]] · Change
 - 2024-10-17 · <span class="tl-product tl-p30">**OpenHands**</span> · [[Changes/OpenHands/2024-10-17-display-in-the-logs-the-prompt-cache-hit-or-miss-for-deepseek-chat-by-enyst-in-h|Display in the logs the prompt cache hit or miss for Deepseek Chat]] · Change
 - 2024-10-14 · <span class="tl-product tl-p12">**Dify**</span> · [[Changes/Dify/2024-10-14-feat-implement-refresh-tokens-by-laipz8200-in-https-github-com-langgenius-dify-p|Feat/implement-refresh-tokens]] · Change
-- 2024-10-09 · <span class="tl-product tl-p8">**Cursor**</span> · [[Changes/Cursor/2024-10-09-composer-now-only-applies-files-that-are-in-context-to-prevent-hallucinations|Composer now only applies files that are in context to prevent hallucinations]] · Change
 - 2024-10-03 · <span class="tl-product tl-p2">**AnythingLLM**</span> · [[Changes/AnythingLLM/2024-10-03-add-select-unselect-all-context-menu-to-directory-component-by-shatfield4-in-htt|Add select/unselect all context menu to directory component]] · Change
 
 **2024-09**
@@ -1095,7 +1137,7 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 - 2024-07-26 · <span class="tl-product tl-p2">**AnythingLLM**</span> · [[Changes/AnythingLLM/2024-07-26-6-context-window-changes-in-v1-0-0|6 Context Window changes in v1.0.0]] · Digest
 - 2024-07-25 · <span class="tl-product tl-p26">**Ollama**</span> · [[Changes/Ollama/2024-07-25-mistral-large-2-https-ollama-com-library-mistral-large-mistral-s-new-123b-flagsh|Mistral Large 2((source link)]] · Change
 - 2024-07-21 · <span class="tl-product tl-p26">**Ollama**</span> · [[Changes/Ollama/2024-07-21-mistral-nemo-https-ollama-com-library-mistral-nemo-a-state-of-the-art-12b-model|Mistral Nemo((source link) A state-of-the-art 12B…]] · Change
-- 2024-07-12 · <span class="tl-product tl-p35">**Superwhisper**</span> · [[Changes/Superwhisper/2024-07-12-show-clipboard-context-update-in-realtime|Show clipboard context update in realtime]] · Change
+- 2024-07-12 · <span class="tl-product tl-p34">**Superwhisper**</span> · [[Changes/Superwhisper/2024-07-12-show-clipboard-context-update-in-realtime|Show clipboard context update in realtime]] · Change
 
 **2024-06**
 
@@ -1107,7 +1149,6 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 
 **2024-05**
 
-- 2024-05-27 · <span class="tl-product tl-p12">**Dify**</span> · [[Changes/Dify/2024-05-27-allow-to-config-max-segmentation-tokens-length-for-rag-document-using-environmen|allow to config max segmentation tokens length for RAG document using environment variable]] · Change
 - 2024-05-22 · <span class="tl-product tl-p26">**Ollama**</span> · [[Changes/Ollama/2024-05-22-phi-3-mini-128k-https-ollama-com-library-phi3-mini-128k-and-phi-3-medium-128k-ht|Phi-3 Mini 128K((source link) and Phi-3 Medium…]] · Change
 - 2024-05-08 · <span class="tl-product tl-p27">**Open WebUI**</span> · [[Changes/Open WebUI/2024-05-08-2-context-window-changes-in-v0-1-124|2 Context Window changes in v0.1.124]] · Digest
 - 2024-05-02 · <span class="tl-product tl-p12">**Dify**</span> · [[Changes/Dify/2024-05-02-add-glm-3-turbo-max-tokens-parameter-setting-by-orangeclk-in-https-github-com-la|add glm-3-turbo max_tokens parameter setting]] · Change
@@ -1130,7 +1171,7 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 
 **2024-01**
 
-- 2024-01-30 · <span class="tl-product tl-p35">**Superwhisper**</span> · [[Changes/Superwhisper/2024-01-30-include-clipboard-context-in-llm|Include clipboard context in LLM]] · Change
+- 2024-01-30 · <span class="tl-product tl-p34">**Superwhisper**</span> · [[Changes/Superwhisper/2024-01-30-include-clipboard-context-in-llm|Include clipboard context in LLM]] · Change
 - 2024-01-08 · <span class="tl-product tl-p26">**Ollama**</span> · [[Changes/Ollama/2024-01-08-increasing-context-size-with-num-ctx-will-now-work-up-to-a-model-s-supported-con|Increasing context size with num_ctx will now work…]] · Change
 
 </details>
@@ -1138,7 +1179,7 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 </details>
 
 <details class="disclosure">
-<summary>2023 · 41 entries (Aider 7 · ChatGPT 1 · Cursor 18 · Descript 4 · Dify 3 · Notion 1 · Ollama 3 · Raycast 4)</summary>
+<summary>2023 · 37 entries (Aider 6 · Cursor 17 · Descript 4 · Dify 3 · Notion 1 · Ollama 2 · Raycast 4)</summary>
 
 **2023-12**
 
@@ -1167,12 +1208,11 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 - 2023-03-21 · <span class="tl-product tl-p10">**Descript**</span> · [[Changes/Descript/2023-03-21-you-can-now-also-include-or-remove-layers-or-clips-from-the-script-from-the-cont|Also include or remove layers or clips from the script from the context menu…]] · Change
 
 <details class="disclosure">
-<summary>Fixes, digests and other changes · 33 (Aider 7 · ChatGPT 1 · Cursor 15 · Descript 1 · Dify 3 · Ollama 3 · Raycast 3)</summary>
+<summary>Fixes, digests and other changes · 29 (Aider 6 · Cursor 14 · Descript 1 · Dify 3 · Ollama 2 · Raycast 3)</summary>
 
 **2023-11**
 
 - 2023-11-30 · <span class="tl-product tl-p8">**Cursor**</span> · [[Changes/Cursor/2023-11-30-better-context-chat-in-particular-followups-are-now-smarter|Better context chat: in particular, followups are now smarter!]] · Change
-- 2023-11-30 · <span class="tl-product tl-p26">**Ollama**</span> · [[Changes/Ollama/2023-11-30-set-the-context-size-to-16k-set-parameter-num-ctx-16384|Set the context size to 16K: /set parameter num_ctx 16384]] · Change
 - 2023-11-27 · <span class="tl-product tl-p8">**Cursor**</span> · [[Changes/Cursor/2023-11-27-folders-you-can-now-use-the-symbol-to-reference-specific-folders-we-ll-try-to-pi|@ folders: You can now use the @ symbol to reference specific folders!]] · Change
 - 2023-11-21 · <span class="tl-product tl-p8">**Cursor**</span> · [[Changes/Cursor/2023-11-21-integrates-gpt-v-into-chat-for-the-editor-this-means-you-can-take-screenshots-im|GPT-V Support]] · Change
 - 2023-11-10 · <span class="tl-product tl-p8">**Cursor**</span> · [[Changes/Cursor/2023-11-10-copilot-beta-this-is-an-add-on-to-copilot-that-suggests-diffs-around-your-cursor|Copilot++ (beta): this is an "add-on" to Copilot that suggests diffs around…]] · Change
@@ -1183,7 +1223,6 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 **2023-09**
 
 - 2023-09-28 · <span class="tl-product tl-p12">**Dify**</span> · [[Changes/Dify/2023-09-28-feat-support-binding-context-var-by-garfielddai-in-https-github-com-langgenius-d|feat: support binding context var]] · Change
-- 2023-09-10 · <span class="tl-product tl-p8">**Cursor**</span> · [[Changes/Cursor/2023-09-10-ask-a-question-about-an-edit-that-the-model-with-option-enter-or-bring-in-contex|Quick question and @chat in cmd+k]] · Change
 
 **2023-08**
 
@@ -1195,7 +1234,6 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 - 2023-08-18 · <span class="tl-product tl-p26">**Ollama**</span> · [[Changes/Ollama/2023-08-18-add-context-to-api-documentation-for-api-generate|Add context to api documentation for /api/generate]] · Change
 - 2023-08-09 · <span class="tl-product tl-p31">**Raycast**</span> · [[Changes/Raycast/2023-08-09-ai-continue-your-translate-command-translations-in-the-ai-chat-to-add-more-conte|AI : Continue your “Translate” command translations in the AI Chat to add more context]] · Change
 - 2023-08-08 · <span class="tl-product tl-p1">**Aider**</span> · [[Changes/Aider/2023-08-08-automatically-summarize-chat-history-to-avoid-exhausting-context-window|Automatically summarize chat history to avoid exhausting context window]] · Change
-- 2023-08-02 · <span class="tl-product tl-p1">**Aider**</span> · [[Changes/Aider/2023-08-02-automatically-summarize-chat-history-to-avoid-exhausting-context-window|Automatically summarize chat history to avoid exhausting context window]] · Change
 
 **2023-07**
 
@@ -1217,7 +1255,6 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 **2023-05**
 
 - 2023-05-17 · <span class="tl-product tl-p8">**Cursor**</span> · [[Changes/Cursor/2023-05-17-better-jupyter-support|Better Jupyter Support]] · Change
-- 2023-05-12 · <span class="tl-product tl-p3">**ChatGPT**</span> · [[Changes/ChatGPT/2023-05-12-for-more-information-on-our-rollout-process-please-check-out-the-article-here-in|For more information on our rollout process, please check out the article here]] · Change
 - 2023-05-04 · <span class="tl-product tl-p8">**Cursor**</span> · [[Changes/Cursor/2023-05-04-2-context-window-changes-in-0-2-9|2 Context Window changes in 0.2.9]] · Digest
 
 </details>
@@ -1241,25 +1278,25 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 
 **2022-07**
 
-- 2022-07-04 · <span class="tl-product tl-p36">**Synthesia**</span> · [[Changes/Synthesia/2022-07-04-adding-pauses-improving-pronunciation-and-adding-variables-is-now-easier-with-th|Script context menu]] · Change
+- 2022-07-04 · <span class="tl-product tl-p35">**Synthesia**</span> · [[Changes/Synthesia/2022-07-04-adding-pauses-improving-pronunciation-and-adding-variables-is-now-easier-with-th|Script context menu]] · Change
 
 </details>
 
 </details>
 
 <details class="disclosure" open>
-<summary>2021 · 5 entries (Raycast 4 · Synthesia 1)</summary>
+<summary>2021 · 4 entries (Raycast 3 · Synthesia 1)</summary>
 
 **2021-11**
 
-- 2021-11-18 · <span class="tl-product tl-p36">**Synthesia**</span> · [[Changes/Synthesia/2021-11-18-you-can-now-right-click-on-any-canvas-element-slides-or-image-and-select-from-th|Context menu for quicker interactions]] · Change
+- 2021-11-18 · <span class="tl-product tl-p35">**Synthesia**</span> · [[Changes/Synthesia/2021-11-18-you-can-now-right-click-on-any-canvas-element-slides-or-image-and-select-from-th|Context menu for quicker interactions]] · Change
 
 **2021-03**
 
 - 2021-03-08 · <span class="tl-product tl-p31">**Raycast**</span> · [[Changes/Raycast/2021-03-08-calculator|Calculator]] · Launch
 
 <details class="disclosure">
-<summary>Fixes, digests and other changes · 3 (Raycast 3)</summary>
+<summary>Fixes, digests and other changes · 2 (Raycast 2)</summary>
 
 **2021-08**
 
@@ -1267,7 +1304,6 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 
 **2021-04**
 
-- 2021-04-28 · <span class="tl-product tl-p31">**Raycast**</span> · [[Changes/Raycast/2021-04-28-root-search-when-you-have-multiple-apps-with-the-same-name-in-different-paths-we|Root Search : When you have multiple apps with the same name in different paths, we…]] · Change
 - 2021-04-06 · <span class="tl-product tl-p31">**Raycast**</span> · [[Changes/Raycast/2021-04-06-calculator-is-more-context-aware-in-that-it-will-not-just-pop-up-whenever-you-en|Calculator is more context-aware in that it will not just pop up whenever you enter…]] · Change
 
 </details>
@@ -1293,4 +1329,6 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 </details>
 
 </div>
+
+</details>
 <!-- chronolog:end -->

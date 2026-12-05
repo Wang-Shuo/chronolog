@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 929b36d55d332a07326d20873f50c7315f7e053df67cf003cd01d2dedaf7077d
+machine_hash: a0505bf9bb6c9574ade8b25dc20ac0ac30899b2b523778c6aca9394fd416a236
 product: microsoft-365-copilot
 product_name: Microsoft 365 Copilot
 record:
@@ -47,9 +47,10 @@ record:
     app)
   type: change
 related_changes:
+- '[[Changes/Replit/2026-03-20-replit-pwa-on-microsoft-app-store|Replit PWA on Microsoft
+  App Store]]'
 - '[[Changes/OpenCode/2026-03-22-5-mobile-and-desktop-changes-in-v1-3-0|5 Mobile and
   Desktop changes in v1.3.0]]'
-- '[[Changes/ElevenLabs/2026-03-23-ios-sdk|iOS SDK]]'
 - '[[Changes/Raycast/2026-03-23-raycast-on-windows-now-supports-quick-look|Raycast
   on Windows now supports Quick Look!]]'
 source_release: '[[Releases/Microsoft 365 Copilot/microsoft-365-copilot-2026-03-24-2026-03-24-bbda4f48|microsoft-365-copilot-2026-03-24-2026-03-24-bbda4f48]]'
@@ -64,6 +65,8 @@ type: change
 # Scatter image effect [Android, Windows, iOS, Mac, Web] (Microsoft 365 Copilot app)
 
 **Microsoft 365 Copilot** · 2026-03-24 · [[Themes/mobile-desktop|Mobile and Desktop]] · Launch · [Official source](https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes#march-24-2026) · from [[Releases/Microsoft 365 Copilot/microsoft-365-copilot-2026-03-24-2026-03-24-bbda4f48|Microsoft 365 Copilot updates — 2026-03-24]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -94,13 +97,13 @@ type: change
 ## Nearby in Mobile and Desktop
 
 - Earlier: 2026-03-23 · Raycast · [[Changes/Raycast/2026-03-23-raycast-on-windows-now-supports-quick-look|Raycast on Windows now supports Quick Look!]]
-- Later: 2026-03-25 · Claude · [[Changes/Claude/2026-03-25-interactive-apps-in-claude-for-ios-and-android|Interactive apps in Claude for iOS and Android]]
+- Later: 2026-03-26 · ChatGPT · [[Changes/ChatGPT/2026-03-26-users-can-now-choose-to-share-their-device-location-so-chatgpt-can-provide-more-7907ed|Location Sharing]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

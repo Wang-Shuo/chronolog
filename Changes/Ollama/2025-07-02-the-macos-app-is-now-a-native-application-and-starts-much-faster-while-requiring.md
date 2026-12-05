@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 8af8dc2cbc7902fe04cf1616e5db3e30416a7ba7c6ce874d89b67f6de0c0331d
+machine_hash: 34c2e967d39157715ac110626aaba5bc8c41913e04ea6696708d24f032f76ee3
 product: ollama
 product_name: Ollama
 record:
@@ -59,6 +59,8 @@ type: change
 # The macOS app is now a native application and starts much faster while requiring…
 
 **Ollama** · 2025-07-02 · [[Themes/reliability-performance|Reliability and Performance]] · [Official source](https://github.com/ollama/ollama/releases/tag/v0.9.5) · from [[Releases/Ollama/ollama-2025-07-02-v0-9-5-github-229485359-af2d8085|v0.9.5]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,7 +89,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

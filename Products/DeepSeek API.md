@@ -15,7 +15,7 @@ coverage:
 created: '2024-05-17'
 date: '2026-10-17'
 description: 'DeepSeek API: 22 archived releases and 19 tracked changes.'
-machine_hash: 95db6ac8afc2654ada6234ed9e4ff2d43bbdd9513db9e62a569f3d64c433ec7e
+machine_hash: 674dfcb063d8606621497b3affe580d52250778b86eaf6d083a46e1d01fe3b18
 modified: '2026-10-17'
 product: deepseek-api
 product_name: DeepSeek API
@@ -25,9 +25,8 @@ tags:
 title: DeepSeek API
 top_themes:
 - model-support
-- multimodal
 - context-window
-- pricing-model
+- multimodal
 - search-browsing
 verbosity_baseline: 1.06
 ---
@@ -69,10 +68,9 @@ No reviewed eras assigned yet. The release archive below is chronological.
 
 ## Themes
 <!-- chronolog:begin region="themes" -->
-- [[Themes/model-support|Model Support]] · 14 cards · ████████████
-- [[Themes/multimodal|Multimodal Input]] · 2 cards · ██
+- [[Themes/model-support|Model Support]] · 16 cards · ████████████
 - [[Themes/context-window|Context Window]] · 1 card · █
-- [[Themes/pricing-model|Pricing Model]] · 1 card · █
+- [[Themes/multimodal|Multimodal Input]] · 1 card · █
 - [[Themes/search-browsing|Search and Browsing]] · 1 card · █
 <!-- chronolog:end -->
 
@@ -135,7 +133,7 @@ Acquisition details, how cards are made and known gaps: [[About]].
 
 - 2026-10-17 · Search and Browsing: [[Changes/DeepSeek API/2026-10-17-opening-up-the-in-house-search-api|Opening up the in-house search API]]
 - 2026-10-17 · Model Support: [[Changes/DeepSeek API/2026-10-17-deepseek-v4-1-flash-1017-update|DeepSeek-V4.1-Flash-1017 Update]]
-- 2026-09-10 · Multimodal Input: [[Changes/DeepSeek API/2026-09-10-deepseek-v4-1-flash-release|DeepSeek-V4.1-Flash Release]]
+- 2026-09-10 · Model Support: [[Changes/DeepSeek API/2026-09-10-deepseek-v4-1-flash-release|DeepSeek-V4.1-Flash Release]]
 - 2026-08-21 · Multimodal Input: [[Changes/DeepSeek API/2026-08-21-deepseek-v4-flash-vision-exp-release|DeepSeek-V4-Flash-Vision-Exp Release]]
 - 2026-08-13 · Model Support: [[Changes/DeepSeek API/2026-08-13-deepseek-v4-pro-update|DeepSeek-V4-Pro Update]]
 - 2026-07-31 · Model Support: [[Changes/DeepSeek API/2026-07-31-deepseek-v4-flash-update|DeepSeek-V4-Flash Update]]
@@ -143,7 +141,7 @@ Acquisition details, how cards are made and known gaps: [[About]].
 
 **2025** · 4 cards
 
-- 2025-12-01 · Pricing Model: [[Changes/DeepSeek API/2025-12-01-deepseek-v3-2-speciale|DeepSeek-V3.2-Speciale]]
+- 2025-12-01 · Model Support: [[Changes/DeepSeek API/2025-12-01-deepseek-v3-2-speciale|DeepSeek-V3.2-Speciale]]
 - 2025-05-28 · Model Support: [[Changes/DeepSeek API/2025-05-28-deepseek-reasoner|deepseek-reasoner]]
 - 2025-03-24 · Model Support: [[Changes/DeepSeek API/2025-03-24-deepseek-chat|deepseek-chat]]
 - 2025-01-20 · Model Support: [[Changes/DeepSeek API/2025-01-20-deepseek-reasoner|deepseek-reasoner]]

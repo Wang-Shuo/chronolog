@@ -1,0 +1,6 @@
+{
+  "runner_sha256": "3c0f4626b1e4cbea4b6c1126e9d205717dc0923c0c1b2225ad85717acbaa15f7",
+  "protocol_sha256": "2287a3657951d292ca31c639681c20bce4ca15374413ec0ebeafcde04ed5efc2",
+  "new_holdout_selected": false,
+  "declaration": "Memory access only; no changed model values, input, labels, policy, cache precision, or evaluation thresholds."
+}

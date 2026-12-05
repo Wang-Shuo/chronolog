@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: d4a5883e16d4bcd9f99e702a60da57e61c020f4697f63d576a28087cbe43fe58
+machine_hash: 7523b63073702c0cb69a9a5d6a61a72daa7bd56583a2616a5e18f2973e16f074
 product: replit
 product_name: Replit
 record:
@@ -70,6 +70,8 @@ type: change
 # Two new connectors: Quiver AI and Browserbase
 
 **Replit** · 2026-05-22 · [[Themes/apps-integrations|Apps and Integrations]] · Launch · [Official source](https://docs.replit.com/updates/2026/05/22/changelog) · from [[Releases/Replit/replit-2026-05-22-2026-05-22-243c68d8|Replit updates — 2026-05-22]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -90,7 +92,6 @@ type: change
 - [[Changes/Replit/2026-05-22-layout-controls-in-the-visual-editor|Layout controls in the Visual Editor]] · Editor Experience
 - [[Changes/Replit/2026-05-22-integrations|Integrations]] · Apps and Integrations
 - [[Changes/Replit/2026-05-22-cleaner-task-settings-dropdown|Cleaner task settings dropdown]] · Automation and Scheduling
-- [[Changes/Replit/2026-05-22-agent|Agent]] · Agent Mode
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
@@ -103,7 +104,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

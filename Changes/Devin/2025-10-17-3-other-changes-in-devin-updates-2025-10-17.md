@@ -7,7 +7,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: a04ea05944c0316ca1ca0bad35961fe21ead96cfab393a2414eecce9d2a11843
+machine_hash: 39697f73453371d51ed1084ba36fa3fa75af477597219fc28bcee08924ad06f1
 product: devin
 product_name: Devin
 record:
@@ -62,7 +62,7 @@ Source: https://docs.devin.ai/release-notes/2025
 ## Also in this release
 
 - [[Changes/Devin/2025-10-17-gitlab-ci-cd-integration|GitLab CI/CD Integration]] · Apps and Integrations
-- [[Changes/Devin/2025-10-17-slack-enterprise-grid-support|Slack Enterprise Grid Support]] · Enterprise and Administration
+- [[Changes/Devin/2025-10-17-slack-enterprise-grid-support|Slack Enterprise Grid Support]] · Apps and Integrations
 - [[Changes/Devin/2025-10-17-steerable-wiki-for-github-and-gitlab|Steerable Wiki for GitHub and Gitlab]] · Collaboration
 - [[Changes/Devin/2025-10-17-enterprise-playbooks-api-v2|Enterprise Playbooks API v2]] · Enterprise and Administration
 <!-- chronolog:end -->

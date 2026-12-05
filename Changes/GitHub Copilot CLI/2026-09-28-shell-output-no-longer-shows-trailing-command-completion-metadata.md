@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 03756372dbebfedf0cc5ab08f6369a2c4c0d277c731a2f6101cfc51e124ef907
+machine_hash: 5aeb286d5e5910a5dcd2e90384fd9f166ffcc1a2060a94ea708b9e86c1336f93
 product: github-copilot-cli
 product_name: GitHub Copilot CLI
 record:
@@ -57,6 +57,8 @@ type: change
 # Shell output no longer shows trailing command completion metadata
 
 **GitHub Copilot CLI** · 2026-09-28 · [[Themes/editor-experience|Editor Experience]] · [Official source](https://github.com/github/copilot-cli/releases/tag/v1.0.89) · from [[Releases/GitHub Copilot CLI/github-copilot-cli-2026-09-28-v1-0-89-github-398551718-87b48178|1.0.89]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -89,7 +91,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

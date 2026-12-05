@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: e0aad8af5733aab523d0c8bd983b83792aadbcca01f1146ce0ac47181016ea79
+machine_hash: 138237d7f9f7c98856a3165e6263ccfad2576532d4538985b5e38600f58e9b24
 product: microsoft-365-copilot
 product_name: Microsoft 365 Copilot
 record:
@@ -40,6 +40,12 @@ record:
   source_release: microsoft-365-copilot-2026-02-10-2026-02-10-f68cbb6a
   source_type: m365_copilot_changelog
   theme: agent-mode
+  theme_review:
+    rationale: The archived excerpt supports this product/theme scope.
+    reviewed_on: '2026-11-10'
+    reviewer: Codex · archived-evidence semantic review
+    source_sha256: 83948a8212f0f5babaffe9b44ff4b80a76516a306b43139bf4b0f2a01648f932
+    theme: agent-mode
   title: Declarative Agents help users stay in their workflow…
   type: change
 related_changes:
@@ -60,6 +66,8 @@ type: change
 # Declarative Agents help users stay in their workflow…
 
 **Microsoft 365 Copilot** · 2026-02-10 · [[Themes/agent-mode|Agent Mode]] · Launch · [Official source](https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes#february-10-2026) · from [[Releases/Microsoft 365 Copilot/microsoft-365-copilot-2026-02-10-2026-02-10-f68cbb6a|Microsoft 365 Copilot updates — 2026-02-10]]
+
+Theme classification reviewed: 2026-11-10 · Codex · archived-evidence semantic review. This is not a capability launch-date review.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -90,7 +98,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

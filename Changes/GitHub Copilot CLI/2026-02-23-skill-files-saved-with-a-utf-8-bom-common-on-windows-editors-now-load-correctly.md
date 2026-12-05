@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 9de7bde30caaa351e6aa0ffe5b6dab7c91cc9cd7d72d5b7fcb5fa31ab7cc45af
+machine_hash: 3a552680f58b8c6234f48e7a4687f1338acb7207215280c40de28cce14c9afa9
 product: github-copilot-cli
 product_name: GitHub Copilot CLI
 record:
@@ -63,6 +63,8 @@ type: change
 # Skill files saved with a UTF-8 BOM (common on Windows editors) now load correctly…
 
 **GitHub Copilot CLI** · 2026-02-23 · [[Themes/mobile-desktop|Mobile and Desktop]] · [Official source](https://github.com/github/copilot-cli/releases/tag/v0.0.415) · from [[Releases/GitHub Copilot CLI/github-copilot-cli-2026-02-23-v0-0-415-github-289607575-3b8d8d7c|0.0.415]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -90,7 +92,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: d32e5eae84c99ae5f84305f7846630d09b28b7e273050ce5be4e3a5b362334fa
+machine_hash: cbc807e8da8bbd26ef4ddec4cafe5cbf2762dd25c1425f752ec903515962d4b9
 product: raycast
 product_name: Raycast
 record:
@@ -58,6 +58,8 @@ type: change
 # Notes : Choose a custom editor text size from 12 to 32 pt, or keep following…
 
 **Raycast** · 2026-08-31 · [[Themes/editor-experience|Editor Experience]] · [Official source](https://www.raycast.com/changelog/ios/1-3-6) · from [[Releases/Raycast/raycast-2026-08-31-ios-1-3-6-3c7112fa|Raycast ios 1.3.6]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,7 +89,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

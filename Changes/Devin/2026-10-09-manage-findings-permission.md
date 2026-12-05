@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: c0b01ed4cdafd71fdc6f428998d4ff0349789eaebf0a437a3e4bfa941faab508
+machine_hash: 0dd92987a1cf0ccc93c5bfd5f2e05102ab776f4304e88967f858a2bc06e569b2
 product: devin
 product_name: Devin
 record:
@@ -65,6 +65,8 @@ type: change
 # Manage findings permission
 
 **Devin** · 2026-10-09 · [[Themes/safety-privacy|Safety and Privacy]] · Launch · [Official source](https://docs.devin.ai/release-notes/2026) · from [[Releases/Devin/devin-2026-10-09-2026-10-09-58884c93|Devin updates — 2026-10-09]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -92,9 +94,9 @@ type: change
 - [[Changes/Devin/2026-10-09-repository-agents-md-loaded-on-setup|Repository AGENTS.md loaded on setup]] · Agent Mode
 - [[Changes/Devin/2026-10-09-transcript-diff-cards-for-large-edits|Transcript diff cards for large edits]] · Editor Experience
 - [[Changes/Devin/2026-10-09-devin-wiki-in-thai|Devin Wiki in Thai]] · Enterprise and Administration
-- [[Changes/Devin/2026-10-09-user-preferences-sync-across-apps-and-devices|User preferences sync across apps and devices]] · Apps and Integrations
+- [[Changes/Devin/2026-10-09-user-preferences-sync-across-apps-and-devices|User preferences sync across apps and devices]] · Memory and Personalization
 - [[Changes/Devin/2026-10-09-failure-notification-backoff|Failure notification backoff]] · Automation and Scheduling
-- [[Changes/Devin/2026-10-09-microsoft-teams|Microsoft Teams]] · Collaboration
+- [[Changes/Devin/2026-10-09-microsoft-teams|Microsoft Teams]] · Enterprise and Administration
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
@@ -107,7 +109,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

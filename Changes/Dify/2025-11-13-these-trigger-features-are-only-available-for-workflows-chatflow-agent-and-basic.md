@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: change
-machine_hash: 63b61053cfcb91699fbf16dea5cef87c7397e4f8e89545718a0b611586c74f09
+machine_hash: 4a345ea3908fef1120a8a11f2198764f1a3ff0e3db33c12cdd8a234d169739be
 product: dify
 product_name: Dify
 record:
@@ -62,6 +62,8 @@ type: change
 # These trigger features are **only available for Workflows**
 
 **Dify** · 2025-11-13 · [[Themes/agent-mode|Agent Mode]] · [Official source](https://github.com/langgenius/dify/releases/tag/1.10.0) · from [[Releases/Dify/dify-2025-11-13-1-10-0-github-262130588-ef271481|v1.10.0 - Event-Driven Workflows]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -74,7 +76,6 @@ type: change
 ## Also in this release
 
 - [[Changes/Dify/2025-11-13-chore-improve-the-user-experience-of-not-login-into-apps-by-iamjoel-in-https-git|chore: improve the user experience of not login into apps]] · Account and Access
-- [[Changes/Dify/2025-11-13-5-model-support-changes-in-1-10-0|5 Model Support changes in 1.10.0]] · Model Support
 - [[Changes/Dify/2025-11-13-7-apps-and-integrations-changes-in-1-10-0|7 Apps and Integrations changes in 1.10.0]] · Apps and Integrations
 - [[Changes/Dify/2025-11-13-feat-add-audio-content-support-for-mcp-tools-by-ithacadream-in-https-github-com|feat: Add Audio Content Support for MCP Tools]] · Voice and Audio
 - [[Changes/Dify/2025-11-13-refactor-web-reuse-the-same-edit-custom-collection-modal-component-and-fix-the-p|refactor(web): reuse the same edit-custom-collection-modal component, and fix…]] · Editor Experience
@@ -83,6 +84,7 @@ type: change
 - [[Changes/Dify/2025-11-13-2-safety-and-privacy-changes-in-1-10-0|2 Safety and Privacy changes in 1.10.0]] · Safety and Privacy
 - [[Changes/Dify/2025-11-13-chore-remove-unused-enterprise-bot-from-the-readme-by-crazywoola-in-https-github|chore: remove unused enterprise bot from the readme]] · Enterprise and Administration
 - [[Changes/Dify/2025-11-13-2-automation-and-scheduling-changes-in-1-10-0|2 Automation and Scheduling changes in 1.10.0]] · Automation and Scheduling
+- [[Changes/Dify/2025-11-13-5-model-support-changes-in-1-10-0|5 other changes in 1.10.0]] · Other changes
 - [[Changes/Dify/2025-11-13-46-other-changes-in-1-10-0|46 other changes in 1.10.0]] · Other changes
 <!-- chronolog:end -->
 
@@ -96,7 +98,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

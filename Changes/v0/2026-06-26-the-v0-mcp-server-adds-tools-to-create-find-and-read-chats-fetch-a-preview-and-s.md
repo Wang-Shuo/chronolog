@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 760921355ca2aa9aa5a17153ad877b12bc1cc6eb81ec79d2569026bbec0bd2e1
+machine_hash: 7b5b7ef0541183152db65bf354e312779695f6eec026b97f2cb2d96fcd4c07dc
 product: v0
 product_name: v0
 record:
@@ -57,6 +57,8 @@ type: change
 # The v0 MCP server adds tools to create, find, and read chats, fetch a preview…
 
 **v0** · 2026-06-26 · [[Themes/apps-integrations|Apps and Integrations]] · [Official source](https://v0.app/changelog#2026-06-26) · from [[Releases/v0/v0-2026-06-26-2026-06-26-0ee85750|Platform API v2, MCP chat tools, and Office file attachments]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -88,7 +90,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

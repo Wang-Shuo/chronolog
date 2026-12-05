@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: c35d8f50741003d8aa10f689b6a50a7220875a744e5d2616d1c97b9dd5ae0c24
+machine_hash: 07a6daa39d9db8984a8685a32db1fe2cb5d8acb44f89bfb7f8ac2b1821500671
 product: superwhisper
 product_name: Superwhisper
 record:
@@ -58,6 +58,8 @@ type: change
 # Performance improvements for History open
 
 **Superwhisper** · 2024-04-19 · [[Themes/reliability-performance|Reliability and Performance]] · [Official source](https://superwhisper.com/changelog?platform=macos) · from [[Releases/Superwhisper/superwhisper-2024-04-19-macos-1-33-1-e6b1623f|Superwhisper macOS 1.33.1]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -71,7 +73,7 @@ type: change
 
 - [[Changes/Superwhisper/2024-04-19-performance-improvements-for-switching-between-recordings-in-history|Performance improvements for switching between recordings in History]] · Reliability and Performance
 - [[Changes/Superwhisper/2024-04-19-progress-bar-speed-adapts-to-estimate-time-more-closely|Progress bar speed adapts to estimate time more closely]] · Reliability and Performance
-- [[Changes/Superwhisper/2024-04-19-rename-speakers-tab-to-segments|Rename speakers tab to Segments]] · Editor Experience
+- [[Changes/Superwhisper/2024-04-19-rename-speakers-tab-to-segments|Rename speakers tab to Segments]] · Interface Experience
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
@@ -84,7 +86,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

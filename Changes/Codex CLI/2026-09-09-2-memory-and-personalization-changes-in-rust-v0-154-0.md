@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: d577c4d07a85ef740acdd61b9494dd70d81049ec82d59099f1e9c7a3215ec4c1
+machine_hash: 6c69285119c7c919fb144d1b115a908143449ac5234f109fb59b5d2f3cc3ac5e
 product: codex-cli
 product_name: Codex CLI
 record:
@@ -43,10 +43,10 @@ record:
   title: 2 Memory and Personalization changes in rust-v0.154.0
   type: change
 related_changes:
-- '[[Changes/Superwhisper/2026-09-04-lower-memory-use-during-long-recordings|Lower
-  memory use during long recordings]]'
-- '[[Changes/OpenClaw/2026-09-05-21-memory-and-personalization-changes-in-v2026-9-2|21
-  Memory and Personalization changes in v2026.9.2]]'
+- '[[Changes/OpenClaw/2026-08-31-memory-an-eligible-personal-claw-can-recall-relevant-context-from-that-agent-s-o|Memory
+  - An eligible personal Claw can recall relevant context from that agent''s…]]'
+- '[[Changes/GitHub Copilot CLI/2026-09-04-long-running-sessions-on-linux-return-freed-memory-to-the-system-instead-of-hold|Long-running
+  sessions on Linux return freed memory to the system instead of holding…]]'
 - '[[Changes/OpenClaw/2026-09-08-10-memory-and-personalization-changes-in-v2026-9-3|10
   Memory and Personalization changes in v2026.9.3]]'
 source_release: '[[Releases/Codex CLI/codex-cli-2026-09-09-rust-v0-154-0-github-385887902-ee241ff1|codex-cli-2026-09-09-rust-v0-154-0-github-385887902-ee241ff1]]'
@@ -60,6 +60,8 @@ type: change
 # 2 Memory and Personalization changes in rust-v0.154.0
 
 **Codex CLI** · 2026-09-09 · [[Themes/memory|Memory and Personalization]] · Digest · [Official source](https://github.com/openai/codex/releases/tag/rust-v0.154.0) · from [[Releases/Codex CLI/codex-cli-2026-09-09-rust-v0-154-0-github-385887902-ee241ff1|0.154.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -103,7 +105,7 @@ Source: https://github.com/openai/codex/releases/tag/rust-v0.154.0
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-20 · ChatGPT · [[Changes/ChatGPT/2023-07-20-we-re-starting-to-roll-out-custom-instructions-giving-you-more-control-over-chat-37833c|Custom instructions are rolling out in beta]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-20 · ChatGPT · [[Changes/ChatGPT/2023-07-20-we-re-starting-to-roll-out-custom-instructions-giving-you-more-control-over-chat-37833c|Custom instructions are rolling out in beta]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

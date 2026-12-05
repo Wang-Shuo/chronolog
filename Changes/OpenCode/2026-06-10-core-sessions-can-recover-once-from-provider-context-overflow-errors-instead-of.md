@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 78a5768c65f5ec348df251818d7f75085fee439a6f0ecb73e4b9eac350ed14c7
+machine_hash: 4984e8db28abf3b3d31d588ee7f499bceb9adb2a5734fa022e3588d17efe6ddb
 product: opencode
 product_name: OpenCode
 record:
@@ -59,6 +59,8 @@ type: change
 # Core Sessions can recover once from provider context-overflow errors instead…
 
 **OpenCode** · 2026-06-10 · [[Themes/context-window|Context Window]] · [Official source](https://opencode.ai/changelog/v1.17.0) · from [[Releases/OpenCode/opencode-2026-06-10-v1-17-0-776801ad|v1.17.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -89,7 +91,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 1ea7f7189463fd8ced770eb7499f6bf5f4406a2472a2ea8097ccbf42e718fc4a
+machine_hash: 121ed629e5a2cfaf59c9ccf2506d785024a07f9bdb2702ef2e9fc8441db1da31
 product: dify
 product_name: Dify
 record:
@@ -57,6 +57,8 @@ type: change
 # Feat/enterprise sso
 
 **Dify** · 2024-04-22 · [[Themes/enterprise-admin|Enterprise and Administration]] · [Official source](https://github.com/langgenius/dify/releases/tag/0.6.4) · from [[Releases/Dify/dify-2024-04-22-0-6-4-github-152123987-3926aab5|v0.6.4]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,7 +89,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
+- Earliest classified record in the tracked set (unreviewed): 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

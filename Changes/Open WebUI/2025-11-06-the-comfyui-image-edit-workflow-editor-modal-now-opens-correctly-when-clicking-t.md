@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: d994bf2560265a7d88d9b1243520ae714dbbdfdd063a3c3de2541331e6004826
+machine_hash: e58498427918252a711c2c3213842eab1b93e00bf3787814e708fdc5537ffb08
 product: open-webui
 product_name: Open WebUI
 record:
@@ -60,6 +60,8 @@ type: change
 # 🖼️ The ComfyUI image edit workflow editor modal now opens correctly when clicking…
 
 **Open WebUI** · 2025-11-06 · [[Themes/editor-experience|Editor Experience]] · [Official source](https://github.com/open-webui/open-webui/releases/tag/v0.6.36) · from [[Releases/Open WebUI/open-webui-2025-11-06-v0-6-36-github-260423163-959a9797|v0.6.36]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,7 +88,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

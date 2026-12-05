@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 7fd6a23b85b3b747708e61f00f2c70da6e8f046fbf9f916885df52bb13bbf3c1
+machine_hash: dd3f5333d8ee1afa7da00b6a166c697efc734cde9ae59264bc6c76f224369a41
 product: anythingllm
 product_name: AnythingLLM
 record:
@@ -61,6 +61,8 @@ type: change
 # Add input_audio support for audio attachments on generic OpenAI provider
 
 **AnythingLLM** · 2026-08-13 · [[Themes/voice|Voice and Audio]] · [Official source](https://github.com/Mintplex-Labs/anything-llm/releases/tag/v1.16.0) · from [[Releases/AnythingLLM/anythingllm-2026-08-13-v1-16-0-github-370225907-6c7378c0|AnythingLLM v1.16.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -94,7 +96,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

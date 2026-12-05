@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: a4cecc766639bacb6d071bc835d20eb9a2632e15ac34afee316461b51bb6450e
+machine_hash: 3d4f27691314222b395f16c8cd08a734deb0f7e0868749483474a8b385d4b4e1
 product: descript
 product_name: Descript
 record:
@@ -61,6 +61,8 @@ type: change
 # Claude Code and Codex can connect to the Descript MCP now
 
 **Descript** · 2026-11-06 · [[Themes/apps-integrations|Apps and Integrations]] · [Official source](https://feedback.descript.com/changelog/release-roundupnovember-6-2026) · from [[Releases/Descript/descript-2026-11-06-6aee4d89b5b0a5f95c0b0cc2-f54c26f4|Release roundup—November 6, 2026]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -100,7 +102,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

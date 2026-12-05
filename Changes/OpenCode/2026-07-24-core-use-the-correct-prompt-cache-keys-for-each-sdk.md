@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: cd3701aea583bc40ed539e5700c55e0d509e43b0527d31b39906c2386aead865
+machine_hash: 5bd7dca364c4bc8a99c6e3d3a724960e247636ee9650365cbc6bcbdb22bdb4a5
 product: opencode
 product_name: OpenCode
 record:
@@ -60,6 +60,8 @@ type: change
 # Core Use the correct prompt cache keys for each SDK
 
 **OpenCode** · 2026-07-24 · [[Themes/apps-integrations|Apps and Integrations]] · [Official source](https://opencode.ai/changelog/v1.18.5) · from [[Releases/OpenCode/opencode-2026-07-24-v1-18-5-afa44289|v1.18.5]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -90,7 +92,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: c296f62b0ab4addeb12a0b19438e2c5480a4a9230ab2fdcc37d8c9f701c67a3d
+machine_hash: 15d4f3d3da69d25d2cee58e24d6832c2c9bbedfc2bf5c1f6e4065ab0ac136a33
 product: open-webui
 product_name: Open WebUI
 record:
@@ -50,8 +50,8 @@ record:
   title: 3 Reliability and Performance changes in v0.6.11
   type: change
 related_changes:
-- '[[Changes/Ollama/2025-05-21-2-reliability-and-performance-changes-in-v0-7-1|2 Reliability
-  and Performance changes in v0.7.1]]'
+- '[[Changes/LM Studio/2025-05-23-add-offload-kv-cache-to-gpu-memory-option-to-model-load-options-and-gpu-settings|Add
+  "Offload KV Cache to GPU Memory" option to model load options and GPU settings]]'
 - '[[Changes/Replit/2025-05-23-faster-agent-responses|Faster Agent responses]]'
 - '[[Changes/Lovable/2025-05-24-spotlight|Spotlight]]'
 source_release: '[[Releases/Open WebUI/open-webui-2025-05-26-v0-6-11-github-221095369-94c4d4cc|open-webui-2025-05-26-v0-6-11-github-221095369-94c4d4cc]]'
@@ -65,6 +65,8 @@ type: change
 # 3 Reliability and Performance changes in v0.6.11
 
 **Open WebUI** · 2025-05-26 · [[Themes/reliability-performance|Reliability and Performance]] · Digest · [Official source](https://github.com/open-webui/open-webui/releases/tag/v0.6.11) · from [[Releases/Open WebUI/open-webui-2025-05-26-v0-6-11-github-221095369-94c4d4cc|v0.6.11]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -108,7 +110,7 @@ Source: https://github.com/open-webui/open-webui/releases/tag/v0.6.11
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

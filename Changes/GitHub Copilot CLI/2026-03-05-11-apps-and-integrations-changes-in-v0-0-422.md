@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 9cc7b0d1ed0ce4fc64c8e8c06cbe1e4473fb31caf69db1ff0a575129ec06d28b
+machine_hash: 36d9e20b67dd8482c127a6d2c0eaa3cac445450585543321032c510bb22a00df
 product: github-copilot-cli
 product_name: GitHub Copilot CLI
 record:
@@ -84,6 +84,8 @@ type: change
 # 11 Apps and Integrations changes in v0.0.422
 
 **GitHub Copilot CLI** · 2026-03-05 · [[Themes/apps-integrations|Apps and Integrations]] · Digest · [Official source](https://github.com/github/copilot-cli/releases/tag/v0.0.422) · from [[Releases/GitHub Copilot CLI/github-copilot-cli-2026-03-05-v0-0-422-github-293731015-4b06f61c|0.0.422]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -118,7 +120,7 @@ Source: https://github.com/github/copilot-cli/releases/tag/v0.0.422
 ## Also in this release
 
 - [[Changes/GitHub Copilot CLI/2026-03-05-automatic-notifications-when-background-shell-commands-and-agents-complete|Automatic notifications when background shell commands and agents complete]] · Agent Mode
-- [[Changes/GitHub Copilot CLI/2026-03-05-session-usage-metrics-requests-tokens-code-changes-are-now-persisted-to-events-j|Session usage metrics (requests, tokens, code changes) are now persisted…]] · Context Window
+- [[Changes/GitHub Copilot CLI/2026-03-05-session-usage-metrics-requests-tokens-code-changes-are-now-persisted-to-events-j|Session usage metrics (requests, tokens, code changes) are now persisted…]] · Developer Workflow
 - [[Changes/GitHub Copilot CLI/2026-03-05-display-request-id-in-authentication-and-authorization-error-messages-to-aid-tro|Display request ID in authentication and authorization error messages to aid…]] · Account and Access
 - [[Changes/GitHub Copilot CLI/2026-03-05-add-support-for-gpt-5-4-model|Add support for GPT-5.4 model]] · Model Support
 - [[Changes/GitHub Copilot CLI/2026-03-05-text-selection-persists-after-copying-to-clipboard-in-alt-screen|Text selection persists after copying to clipboard in alt screen]] · Interface Experience
@@ -139,7 +141,7 @@ Source: https://github.com/github/copilot-cli/releases/tag/v0.0.422
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: change
-machine_hash: de2ebb496b850f1fde1f81f0906b81f8f3ae32c5b66cfb58b546b60efe412660
+machine_hash: 973295cd247c2de7b1c6a1d02147a6fdff62dffdd9efceffe400253cd93b9fb4
 product: claude-code
 product_name: Claude Code
 record:
@@ -74,6 +74,8 @@ type: change
 # Improved memory usage in multi-agent sessions by releasing completed subagent task state
 
 **Claude Code** · 2026-02-26 · [[Themes/reliability-performance|Reliability and Performance]] · [Official source](https://github.com/anthropics/claude-code/releases/tag/v2.1.59) · from [[Releases/Claude Code/claude-code-2026-02-26-v2-1-59-github-290659389-9e2d6217|v2.1.59]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -101,7 +103,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

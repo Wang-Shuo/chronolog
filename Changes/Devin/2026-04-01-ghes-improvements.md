@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 97240754df968d3e8e52a54868818c3438fb3c84ed4354923720ceaf1d2d5694
+machine_hash: 4be8235bc880b1691e84bf8de3ef0d1b9184788205b47a5032d7c54552aa8966
 product: devin
 product_name: Devin
 record:
@@ -63,6 +63,8 @@ type: change
 # GHES Improvements
 
 **Devin** · 2026-04-01 · [[Themes/enterprise-admin|Enterprise and Administration]] · Launch · [Official source](https://docs.devin.ai/release-notes/2026) · from [[Releases/Devin/devin-2026-04-01-2026-04-01-d4336c3f|Devin updates — 2026-04-01]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -74,7 +76,7 @@ type: change
 <!-- chronolog:begin region="context" -->
 ## Also in this release
 
-- [[Changes/Devin/2026-04-01-add-or-create-team|Add or Create Team]] · Collaboration
+- [[Changes/Devin/2026-04-01-add-or-create-team|Add or Create Team]] · Apps and Integrations
 - [[Changes/Devin/2026-04-01-devin-review-improvements|Devin Review Improvements]] · Reliability and Performance
 - [[Changes/Devin/2026-04-01-slack-thread-permissions|Slack Thread Permissions]] · Apps and Integrations
 - [[Changes/Devin/2026-04-01-pr-resuming|PR Resuming]] · Developer Workflow
@@ -96,7 +98,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
+- Earliest classified record in the tracked set (unreviewed): 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 5d897e47363e0e208b6053698042463fa88071ff9389c89559578e5d120bfd0c
+machine_hash: 0a929052389e6cba5151f5b92ac936cb0b0f51fda6cae3a19eb1b9747b7ef96e
 product: claude
 product_name: Claude
 record:
@@ -66,6 +66,8 @@ type: change
 # Creating and editing files with Claude
 
 **Claude** · 2025-09-09 · [[Themes/file-data|Files and Data]] · Launch · [Official source](https://support.claude.com/en/articles/12138966-release-notes#h_31fa5f1a25) · from [[Releases/Claude/claude-2025-09-09-2025-09-09-df7657f4|Claude updates — 2025-09-09]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -92,7 +94,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-in-document-export-there-s-a-field-where-the-user-can-add-the-number-of-seconds|Timecode offset]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-in-document-export-there-s-a-field-where-the-user-can-add-the-number-of-seconds|Timecode offset]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

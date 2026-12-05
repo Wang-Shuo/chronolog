@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: launch
-machine_hash: f4c9d751f7f149ed84db7c5c29d459c2f5665e0765a8a6548e505da5564f396d
+machine_hash: b7c21cff539c7360e62f931ca708b0150e1bf7f79767d9e08673b7fe7b4a2213
 product: lovable
 product_name: Lovable
 record:
@@ -85,6 +85,8 @@ type: change
 # Disconnect Shopify stores
 
 **Lovable** · 2026-02-05 · [[Themes/agent-mode|Agent Mode]] · Launch · [Official source](https://docs.lovable.dev/changelog) · from [[Releases/Lovable/lovable-2026-02-05-2026-02-05-46bfa67d|Lovable updates — 2026-02-05]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -122,7 +124,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -1,23 +1,23 @@
 ---
 card_id: descript-2025-09-24-93179f
 date: '2025-09-24'
-description: 'Descript · 2025-09-24 · Voice and Audio: We''ve made some upgrades to
+description: 'Descript · 2025-09-24 · Model Support: We''ve made some upgrades to
   our [Video…'
 diffusion:
-  first_in_tracked: '[[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support
-    for Inline Notes]]'
+  first_in_tracked: '[[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We
+    made more improvements to the ChatGPT model!]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 2634
+  lag_days: 989
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
-  theme: voice
+  theme: model-support
   tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: f9aa8c4913cb5c36de85644b227b72807ff307c9cc305a497ff852257095ca56
+machine_hash: 5f59cd6d437e646ebf590cd4f77be2b2f85999575d2f2668a77387effb32fa44
 product: descript
 product_name: Descript
 record:
@@ -43,28 +43,20 @@ record:
   slug: video-regenerate-beta-improvements
   source_release: descript-2025-09-24-68d436f9a25ccc2773ae3774-f0a4507e
   source_type: canny_changelog
-  theme: voice
-  theme_matches:
-  - matched_terms:
-    - model
-    score: 50
-    theme: model-support
-  - matched_terms:
-    - audio
-    score: 50
-    theme: voice
-  theme_resolution: manual-semantic-rule-v1
+  theme: model-support
+  theme_resolution: semantic-boundary-review-v1
   title: Video regenerate (beta) improvements
   type: change
 related_changes:
-- '[[Changes/Descript/2025-09-24-audio-only-mode|Audio Only mode]]'
-- '[[Changes/Descript/2025-09-24-rooms-updates-lossless-wav-recording-audio-only-mode-and-camera-resolution-contr|Rooms
-  updates—Lossless WAV recording, Audio-only mode, and Camera resolution…]]'
-- '[[Changes/Descript/2025-09-24-transcription-glossary-now-available-for-all-plans|Transcription
-  glossary now available for all plans]]'
+- '[[Changes/Codex CLI/2025-09-23-2-model-support-changes-in-rust-v0-40-0|2 Model
+  Support changes in rust-v0.40.0]]'
+- '[[Changes/Superwhisper/2025-09-23-macos-26-design-ultra-translation-updates|macOS
+  26 Design & Ultra Translation Updates]]'
+- '[[Changes/Windsurf/2025-09-23-gpt-5-codex-is-now-in-windsurf|GPT-5-Codex is now
+  in Windsurf!]]'
 source_release: '[[Releases/Descript/descript-2025-09-24-68d436f9a25ccc2773ae3774-f0a4507e|descript-2025-09-24-68d436f9a25ccc2773ae3774-f0a4507e]]'
 source_type: canny_changelog
-theme: voice
+theme: model-support
 title: Video regenerate (beta) improvements
 type: change
 ---
@@ -72,7 +64,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # Video regenerate (beta) improvements
 
-**Descript** · 2025-09-24 · [[Themes/voice|Voice and Audio]] · Launch · [Official source](https://feedback.descript.com/changelog/release-roundupseptember-24th-2025) · from [[Releases/Descript/descript-2025-09-24-68d436f9a25ccc2773ae3774-f0a4507e|Release roundup—September 24th, 2025]]
+**Descript** · 2025-09-24 · [[Themes/model-support|Model Support]] · Launch · [Official source](https://feedback.descript.com/changelog/release-roundupseptember-24th-2025) · from [[Releases/Descript/descript-2025-09-24-68d436f9a25ccc2773ae3774-f0a4507e|Release roundup—September 24th, 2025]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -105,16 +99,16 @@ type: change
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Voice and Audio
+## Nearby in Model Support
 
-- Earlier: 2025-09-23 · Suno · [[Changes/Suno/2025-09-23-clearer-more-immersive-audio|Clearer, more immersive audio]]
-- Later: 2025-09-25 · Cline · [[Changes/Cline/2025-09-25-3-voice-and-audio-changes-in-v3-31-0|3 Voice and Audio changes in v3.31.0]]
+- Earlier: 2025-09-23 · Windsurf · [[Changes/Windsurf/2025-09-23-gpt-5-codex-is-now-in-windsurf|GPT-5-Codex is now in Windsurf!]]
+- Later: 2025-09-24 · Gemini CLI · [[Changes/Gemini CLI/2025-09-24-6-model-support-changes-in-v0-6-0|6 Model Support changes in v0.6.0]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

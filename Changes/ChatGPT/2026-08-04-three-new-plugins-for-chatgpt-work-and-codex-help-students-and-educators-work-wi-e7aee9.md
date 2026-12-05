@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: a59406ce1c62d2aa8548d8fb73c3eef8d0715c8aa7dce86f8182cec3cb7e23ae
+machine_hash: 0267f30f0ff04ef0616aacf9b30ad07e19acf052f73a5e2dd8440cbb6f7b0ba2
 product: chatgpt
 product_name: ChatGPT
 record:
@@ -51,9 +51,10 @@ record:
     work…
   type: change
 related_changes:
-- '[[Changes/ElevenLabs/2026-08-03-sdk-releases|SDK Releases]]'
 - '[[Changes/GitHub Copilot CLI/2026-08-03-4-apps-and-integrations-changes-in-v1-0-78|4
   Apps and Integrations changes in v1.0.78]]'
+- '[[Changes/GitHub Copilot CLI/2026-08-03-a-run-whose-prompt-is-piped-over-stdin-now-treats-its-sessionend-hook-the-same-w|A
+  run whose prompt is piped over stdin now treats its sessionEnd hook the same way…]]'
 - '[[Changes/OpenHands/2026-08-03-chore-bump-openhands-extensions-to-0-13-0-by-hieptl-in-https-github-com-openhand|chore:
   bump @openhands/extensions to 0.13.0]]'
 source_release: '[[Releases/ChatGPT/chatgpt-2026-08-04-new-education-plugins-for-students-and-educators-d6701667|chatgpt-2026-08-04-new-education-plugins-for-students-and-educators-d6701667]]'
@@ -67,6 +68,8 @@ type: change
 # Three new plugins for ChatGPT Work and Codex help students and educators work…
 
 **ChatGPT** · 2026-08-04 · [[Themes/apps-integrations|Apps and Integrations]] · [Official source](https://help.openai.com/en/articles/6825453-chatgpt-release-notes#new-education-plugins-for-students-and-educators) · from [[Releases/ChatGPT/chatgpt-2026-08-04-new-education-plugins-for-students-and-educators-d6701667|New education plugins for students and educators]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -91,7 +94,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

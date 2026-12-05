@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 68f4838cdd16a8128317156432aca7c5c0faf61ec07ca1b7a87ceaff6053370d
+machine_hash: bfb3d38b99407e2b1a93c2e8dc051e7ae33e99d7412bb081d1935b4b7ba64817
 product: lovable
 product_name: Lovable
 record:
@@ -44,10 +44,10 @@ record:
   title: Project search has been improved with faster full-text search, better substring…
   type: change
 related_changes:
-- '[[Changes/Devin/2026-02-20-various-bug-fixes-and-performance-improvements-across-the-platform|Various
-  bug fixes and performance improvements across the platform]]'
 - '[[Changes/GitHub Copilot CLI/2026-02-20-improve-code-search-speed-in-large-repos|Improve
   code search speed in large repos]]'
+- '[[Changes/OpenCode/2026-02-20-core-remove-user-agent-header-assertion-from-llm-test-to-fix-failing-test|Core
+  Remove User-Agent header assertion from LLM test to fix failing test]]'
 - '[[Changes/Ollama/2026-02-21-improved-tokenizer-performance|Improved tokenizer performance]]'
 source_release: '[[Releases/Lovable/lovable-2026-02-23-2026-02-23-19067983|lovable-2026-02-23-2026-02-23-19067983]]'
 source_type: lovable_changelog
@@ -60,6 +60,8 @@ type: change
 # Project search has been improved with faster full-text search, better substring…
 
 **Lovable** · 2026-02-23 · [[Themes/reliability-performance|Reliability and Performance]] · [Official source](https://docs.lovable.dev/changelog) · from [[Releases/Lovable/lovable-2026-02-23-2026-02-23-19067983|Lovable updates — 2026-02-23]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -96,7 +98,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

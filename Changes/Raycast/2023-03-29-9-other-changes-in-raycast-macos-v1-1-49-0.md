@@ -7,7 +7,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 453348866834affdda17e0472e31c135c39a771acc26419a33a5e9a975d690af
+machine_hash: da209aab502ef6a7ee9f089565f14d64bf35552cae181431a3cd7f7b16dfd368
 product: raycast
 product_name: Raycast
 record:
@@ -88,7 +88,7 @@ Source: https://www.raycast.com/changelog/macos-v1/1-49-0
 - [[Changes/Raycast/2023-03-29-history|History]] · Mobile and Desktop
 - [[Changes/Raycast/2023-03-29-separate-window|Separate Window]] · Apps and Integrations
 - [[Changes/Raycast/2023-03-29-quick-paste-insert|Quick Paste/Insert]] · Interface Experience
-- [[Changes/Raycast/2023-03-29-root-search-parallels-apps-are-now-automatically-discovered-and-can-be-opened-in|Root Search: Parallels apps are now automatically discovered and can be opened…]] · Apps and Integrations
+- [[Changes/Raycast/2023-03-29-root-search-parallels-apps-are-now-automatically-discovered-and-can-be-opened-in|Root Search: Parallels apps are now automatically discovered and can be opened…]] · Interface Experience
 - [[Changes/Raycast/2023-03-29-script-command-deeplinks-launch-any-script-command-from-outside-of-raycast-using|Script Command Deeplinks]] · Developer Workflow
 <!-- chronolog:end -->
 

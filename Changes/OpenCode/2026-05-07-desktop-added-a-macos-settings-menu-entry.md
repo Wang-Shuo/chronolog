@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 85bc69645864b95b5f2d22cf160e9d4f9769394b9964996c04d6ce550d281de4
+machine_hash: 1833ad3db42af153a1c5e48fcb63d73fdbefb74bbfc5253feca59338ea5e82ec
 product: opencode
 product_name: OpenCode
 record:
@@ -57,6 +57,8 @@ type: change
 # Desktop Added a macOS Settings menu entry
 
 **OpenCode** · 2026-05-07 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://opencode.ai/changelog/v1.14.41) · from [[Releases/OpenCode/opencode-2026-05-07-v1-14-41-4887c6a8|v1.14.41]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -84,7 +86,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

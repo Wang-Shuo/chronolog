@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: a7391608d63ab7bd8b924600e082eb10a00923abfe9799a750f96fa0c007a731
+machine_hash: 33e83440432f7fc7e419552b6db81c88b81845b02124267d191e98b17a9e8e57
 product: dify
 product_name: Dify
 record:
@@ -61,6 +61,8 @@ type: change
 # [Python SDK] Add KnowledgeBaseClient and the corresponding test cases
 
 **Dify** · 2024-09-20 · [[Themes/apps-integrations|Apps and Integrations]] · [Official source](https://github.com/langgenius/dify/releases/tag/0.8.3) · from [[Releases/Dify/dify-2024-09-20-0-8-3-github-176083684-f9381a70|v0.8.3]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -92,7 +94,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

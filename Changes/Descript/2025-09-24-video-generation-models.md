@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 5803e28d83e37b5d4d864e23d4f34431fda65025abd979b82510958c5d8a6f00
+machine_hash: b1fb1f29b6c1f8d90ca6de3be46cc850e5bbeea005f088bfc27fb8c0c3129529
 product: descript
 product_name: Descript
 record:
@@ -70,10 +70,10 @@ record:
   title: Video generation models
   type: change
 related_changes:
-- '[[Changes/Descript/2025-08-14-good-looking-video-any-way-you-generate-it|Good-looking
-  video, any way you generate it]]'
 - '[[Changes/Descript/2025-08-29-what-is-optimize-file-size|What is "Optimize File
   Size"?]]'
+- '[[Changes/Synthesia/2025-09-15-we-re-thrilled-to-announce-that-express-2-avatars-are-live-across-all-plans-with|Express-2
+  Avatars are here]]'
 - '[[Changes/Descript/2025-09-24-4-video-generation-changes-in-release-roundup-september-24th-2025|4
   Video Generation changes in Release roundup—September 24th, 2025]]'
 source_release: '[[Releases/Descript/descript-2025-09-24-68d436f9a25ccc2773ae3774-f0a4507e|descript-2025-09-24-68d436f9a25ccc2773ae3774-f0a4507e]]'
@@ -87,6 +87,8 @@ type: change
 # Video generation models
 
 **Descript** · 2025-09-24 · [[Themes/video-generation|Video Generation]] · Launch · [Official source](https://feedback.descript.com/changelog/release-roundupseptember-24th-2025) · from [[Releases/Descript/descript-2025-09-24-68d436f9a25ccc2773ae3774-f0a4507e|Release roundup—September 24th, 2025]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -121,7 +123,7 @@ type: change
 - [[Changes/Descript/2025-09-24-4-video-generation-changes-in-release-roundup-september-24th-2025|4 Video Generation changes in Release roundup—September 24th, 2025]] · Video Generation
 - [[Changes/Descript/2025-09-24-rooms-updates-lossless-wav-recording-audio-only-mode-and-camera-resolution-contr|Rooms updates—Lossless WAV recording, Audio-only mode, and Camera resolution…]] · Voice and Audio
 - [[Changes/Descript/2025-09-24-transcription-glossary-now-available-for-all-plans|Transcription glossary now available for all plans]] · Voice and Audio
-- [[Changes/Descript/2025-09-24-video-regenerate-beta-improvements|Video regenerate (beta) improvements]] · Voice and Audio
+- [[Changes/Descript/2025-09-24-video-regenerate-beta-improvements|Video regenerate (beta) improvements]] · Model Support
 - [[Changes/Descript/2025-09-24-new-media-generation-model-selection-in-settings|New media generation model selection in Settings]] · Model Support
 - [[Changes/Descript/2025-09-24-what-does-lossless-mean|What does lossless mean?]] · Voice and Audio
 - [[Changes/Descript/2025-09-24-these-new-controls-allow-you-to-optimize-for-your-internet-connection-by-selecti|These new controls allow you to optimize for your internet connection by selecting…]] · Interface Experience
@@ -135,14 +137,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Video Generation
 
-- Earlier: 2025-08-29 · Descript · [[Changes/Descript/2025-08-29-what-is-optimize-file-size|What is "Optimize File Size"?]]
+- Earlier: 2025-09-15 · Synthesia · [[Changes/Synthesia/2025-09-15-we-re-thrilled-to-announce-that-express-2-avatars-are-live-across-all-plans-with|Express-2 Avatars are here]]
 - Later: 2025-10-09 · Descript · [[Changes/Descript/2025-10-09-model-picker-is-now-available-from-the-ai-tools-panel|Model picker is now available from the AI tools panel]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-10-21 · Descript · [[Changes/Descript/2020-10-21-descript-now-supports-additional-video-editing-features-to-help-you-create-profe|Descript now supports additional video editing features to help you create…]]
+- Earliest classified record in the tracked set (unreviewed): 2020-10-21 · Descript · [[Changes/Descript/2020-10-21-descript-now-supports-additional-video-editing-features-to-help-you-create-profe|Descript now supports additional video editing features to help you create…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

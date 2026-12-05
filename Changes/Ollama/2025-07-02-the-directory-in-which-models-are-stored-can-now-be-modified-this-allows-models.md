@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: ed0c65cca99df38ce710d2296043859f575e17fd7eaef4b13b084e9ee85375ea
+machine_hash: 4d89c6210fbeb5f8fdd49b573e964e30258ee66d2f3f86da104a42cfbd031cb0
 product: ollama
 product_name: Ollama
 record:
@@ -42,15 +42,21 @@ record:
   source_release: ollama-2025-07-02-v0-9-5-github-229485359-af2d8085
   source_type: github_releases
   theme: model-support
+  theme_review:
+    rationale: Local model storage locations can be configured.
+    reviewed_on: '2026-11-10'
+    reviewer: Codex · archived-evidence semantic review
+    source_sha256: ed34ae9ffc0a78d860c7825e55e7b2d8b08e4961a9aa42d800d73442dfffd71b
+    theme: model-support
   title: The directory in which models are stored can now be modified!
   type: change
 related_changes:
-- '[[Changes/Gemini CLI/2025-07-01-5-model-support-changes-in-v0-1-8|5 Model Support
-  changes in v0.1.8]]'
+- '[[Changes/Ollama/2025-06-27-the-directory-in-which-models-are-stored-can-now-be-modified-this-allows-models|The
+  directory in which models are stored can now be modified!]]'
+- '[[Changes/Cline/2025-06-29-2-model-support-changes-in-v3-18-1|2 Model Support changes
+  in v3.18.1]]'
 - '[[Changes/Dify/2025-07-02-4-model-support-changes-in-1-5-1|4 Model Support changes
   in 1.5.1]]'
-- '[[Changes/Gemini CLI/2025-07-02-2-model-support-changes-in-v0-1-9|2 Model Support
-  changes in v0.1.9]]'
 source_release: '[[Releases/Ollama/ollama-2025-07-02-v0-9-5-github-229485359-af2d8085|ollama-2025-07-02-v0-9-5-github-229485359-af2d8085]]'
 source_type: github_releases
 theme: model-support
@@ -62,6 +68,8 @@ type: change
 # The directory in which models are stored can now be modified!
 
 **Ollama** · 2025-07-02 · [[Themes/model-support|Model Support]] · [Official source](https://github.com/ollama/ollama/releases/tag/v0.9.5) · from [[Releases/Ollama/ollama-2025-07-02-v0-9-5-github-229485359-af2d8085|v0.9.5]]
+
+Theme classification reviewed: 2026-11-10 · Codex · archived-evidence semantic review. This is not a capability launch-date review.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -83,14 +91,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Model Support
 
-- Earlier: 2025-07-02 · Gemini CLI · [[Changes/Gemini CLI/2025-07-02-2-model-support-changes-in-v0-1-9|2 Model Support changes in v0.1.9]]
+- Earlier: 2025-07-02 · Dify · [[Changes/Dify/2025-07-02-4-model-support-changes-in-1-5-1|4 Model Support changes in 1.5.1]]
 - Later: 2025-07-02 · OpenHands · [[Changes/OpenHands/2025-07-02-updating-llm-settings-are-now-applied-to-existing-conversations-after-stopping-a|Updating LLM settings are now applied to existing conversations after stopping…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

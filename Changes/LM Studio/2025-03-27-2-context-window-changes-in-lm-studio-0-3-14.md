@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: fefdbe5744e49dc4e34222fa7ff8f8fe6128f552d22e58ffb5525c7bd495f6a5
+machine_hash: 990b9acc0c4c49ca64b4e9c23d8c9127e4592043bfbd33e9d5d21d10d171f622
 product: lm-studio
 product_name: LM Studio
 record:
@@ -61,6 +61,8 @@ type: change
 # 2 Context Window changes in LM Studio 0.3.14
 
 **LM Studio** · 2025-03-27 · [[Themes/context-window|Context Window]] · Digest · [Official source](https://lmstudio.ai/changelog/lmstudio/lmstudio-v0.3.14) · from [[Releases/LM Studio/lm-studio-2025-03-27-0-3-14-0a111a2d|LM Studio 0.3.14]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -77,7 +79,7 @@ Source: https://lmstudio.ai/changelog/lmstudio/lmstudio-v0.3.14
 ## Also in this release
 
 - [[Changes/LM Studio/2025-03-27-3-apps-and-integrations-changes-in-lm-studio-0-3-14|3 Apps and Integrations changes in LM Studio 0.3.14]] · Apps and Integrations
-- [[Changes/LM Studio/2025-03-27-2-memory-and-personalization-changes-in-lm-studio-0-3-14|2 Memory and Personalization changes in LM Studio 0.3.14]] · Memory and Personalization
+- [[Changes/LM Studio/2025-03-27-2-memory-and-personalization-changes-in-lm-studio-0-3-14|2 Reliability and Performance changes in LM Studio 0.3.14]] · Reliability and Performance
 - [[Changes/LM Studio/2025-03-27-7-model-support-changes-in-lm-studio-0-3-14|7 Model Support changes in LM Studio 0.3.14]] · Model Support
 - [[Changes/LM Studio/2025-03-27-new-gpu-controls|New: GPU Controls 🎛️]] · Other changes
 - [[Changes/LM Studio/2025-03-27-new-advanced-gpu-controls|New: Advanced GPU Controls 🎛️]] · Other changes
@@ -94,7 +96,7 @@ Source: https://lmstudio.ai/changelog/lmstudio/lmstudio-v0.3.14
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

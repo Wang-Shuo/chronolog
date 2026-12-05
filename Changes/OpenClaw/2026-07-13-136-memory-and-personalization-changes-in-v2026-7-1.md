@@ -1,30 +1,20 @@
 ---
 card_id: openclaw-2026-07-13-d7525c
 date: '2026-07-13'
-description: 'OpenClaw · 2026-07-13 · Memory and Personalization: 136 changes in v2026.7.1
-  — Control UI Settings now shows a remote Gateway''s host identity, address…'
-diffusion:
-  first_in_tracked: '[[Changes/ChatGPT/2023-07-20-we-re-starting-to-roll-out-custom-instructions-giving-you-more-control-over-chat-37833c|Custom
-    instructions are rolling out in beta]]'
-  inference: No adoption, equivalence, or causation claim.
-  lag_days: 1089
-  relation: same-theme-chronology
-  role: later-observed
-  scope: tracked-products-only
-  theme: memory
-  tracked_products_count: 45
+description: 'OpenClaw · 2026-07-13 · Other changes: 136 changes in v2026.7.1 — Control
+  UI Settings now shows a remote Gateway''s host identity, address, operating system…'
 evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 7608b2ce5e42f7b8a9e1d71f180d0046c4e83f7ccbc4f02ad814b83ac6bdbe42
+machine_hash: 060d5e425148e9063051962ba7f878fd99e3b32c0671946c432e62a13156d03d
 product: openclaw
 product_name: OpenClaw
 record:
   card_id: openclaw-2026-07-13-d7525c
   comparison: ''
   date: '2026-07-13'
-  description: 'OpenClaw — v2026.7.1: 136 Memory and Personalization changes'
+  description: 'OpenClaw — v2026.7.1: 136 other changes'
   evidence:
   - quote: 'Control UI Settings now shows a remote Gateway''s host identity, address,
       operating system, runtime, uptime, CPU load, memory, and free disk space without
@@ -550,26 +540,22 @@ record:
   slug: 136-memory-and-personalization-changes-in-v2026-7-1
   source_release: openclaw-2026-07-13-v2026-7-1-c2063718
   source_type: openclaw_changelog
-  theme: memory
-  title: 136 Memory and Personalization changes in v2026.7.1
+  theme: uncategorized
+  theme_resolution: semantic-boundary-review-v1
+  theme_review_reason: semantic boundary requires source-context review
+  title: 136 other changes in v2026.7.1
   type: change
-related_changes:
-- '[[Changes/Kimi Code/2026-07-08-progressive-tool-disclosure-select-tools-experimental-compaction-now-discards-th|Progressive
-  tool disclosure (select_tools, experimental)]]'
-- '[[Changes/Claude/2026-07-09-a-new-way-to-reflect-with-claude|A new way to reflect
-  with Claude]]'
-- '[[Changes/Claude/2026-07-10-updated-memory-for-claude|Updated memory for Claude]]'
 source_release: '[[Releases/OpenClaw/openclaw-2026-07-13-v2026-7-1-c2063718|openclaw-2026-07-13-v2026-7-1-c2063718]]'
 source_type: openclaw_changelog
-theme: memory
-title: 136 Memory and Personalization changes in v2026.7.1
+theme: uncategorized
+title: 136 other changes in v2026.7.1
 type: change
 ---
 
 <!-- chronolog:begin region="header" -->
-# 136 Memory and Personalization changes in v2026.7.1
+# 136 other changes in v2026.7.1
 
-**OpenClaw** · 2026-07-13 · [[Themes/memory|Memory and Personalization]] · Digest · [Official source](https://docs.openclaw.ai/releases/2026.7.1) · from [[Releases/OpenClaw/openclaw-2026-07-13-v2026-7-1-c2063718|v2026.7.1]]
+**OpenClaw** · 2026-07-13 · Other changes · Digest · [Official source](https://docs.openclaw.ai/releases/2026.7.1) · from [[Releases/OpenClaw/openclaw-2026-07-13-v2026-7-1-c2063718|v2026.7.1]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -884,16 +870,11 @@ Source: https://docs.openclaw.ai/releases/2026.7.1
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Memory and Personalization
 
-- Earlier: 2026-07-10 · Claude · [[Changes/Claude/2026-07-10-updated-memory-for-claude|Updated memory for Claude]]
-- Later: 2026-07-14 · Claude Code · [[Changes/Claude Code/2026-07-14-memory-writes-that-leave-a-memory-md-index-over-its-read-limit-now-produce-an-ex|Memory writes that leave a MEMORY.md index over its read limit now produce…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
-## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-20 · ChatGPT · [[Changes/ChatGPT/2023-07-20-we-re-starting-to-roll-out-custom-instructions-giving-you-more-control-over-chat-37833c|Custom instructions are rolling out in beta]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

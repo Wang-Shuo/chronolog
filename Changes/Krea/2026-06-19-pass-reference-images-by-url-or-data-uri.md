@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 86a6e51249bc9134e272bf3f0623d992543880b4e48f93d9818ab3165272a92c
+machine_hash: 084cd7d14e32e22abe426c90f586d1842b3c51c08b4c72d9a3f8da0be26d3e2c
 product: krea
 product_name: Krea
 record:
@@ -74,6 +74,8 @@ type: change
 # Pass reference images by URL or data URI
 
 **Krea** · 2026-06-19 · [[Themes/video-generation|Video Generation]] · Launch · [Official source](https://www.krea.ai/docs/changelog) · from [[Releases/Krea/krea-2026-06-19-2026-06-19-external-urls-and-data-uris-for-reference-images-b3359386|External URLs and data URIs for reference images]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -104,7 +106,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-10-21 · Descript · [[Changes/Descript/2020-10-21-descript-now-supports-additional-video-editing-features-to-help-you-create-profe|Descript now supports additional video editing features to help you create…]]
+- Earliest classified record in the tracked set (unreviewed): 2020-10-21 · Descript · [[Changes/Descript/2020-10-21-descript-now-supports-additional-video-editing-features-to-help-you-create-profe|Descript now supports additional video editing features to help you create…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

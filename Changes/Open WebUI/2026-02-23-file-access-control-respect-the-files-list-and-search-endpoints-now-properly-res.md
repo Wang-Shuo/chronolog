@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: b3d307f1977a132ad7222483b83c7d6a74d39ac4ebc8b0ecbbeabc794ea2ada4
+machine_hash: 8b2379986f0ea6ef84315226575a68adbc9d9467878b40017cab1c9f55bf9f6b
 product: open-webui
 product_name: Open WebUI
 record:
@@ -66,6 +66,8 @@ type: change
 # 🗄️ **File access control respect.** The files list and search endpoints now properly…
 
 **Open WebUI** · 2026-02-23 · [[Themes/enterprise-admin|Enterprise and Administration]] · [Official source](https://github.com/open-webui/open-webui/releases/tag/v0.8.4) · from [[Releases/Open WebUI/open-webui-2026-02-23-v0-8-4-github-289302856-177fc54c|v0.8.4]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -97,13 +99,13 @@ type: change
 ## Nearby in Enterprise and Administration
 
 - Earlier: 2026-02-23 · Lovable · [[Changes/Lovable/2026-02-23-scim-provisioning|SCIM provisioning]]
-- Later: 2026-02-24 · Microsoft 365 Copilot · [[Changes/Microsoft 365 Copilot/2026-02-24-out-of-box-filter-support-for-data-sources-in-copilot-search-web-microsoft-365-c|Out-of-box filter support for data sources in Copilot Search…]]
+- Later: 2026-02-25 · Gemini CLI · [[Changes/Gemini CLI/2026-02-25-feat-admin-add-admin-controls-documentation-by-skeshive-in-https-github-com-goog|feat(admin): Add admin controls documentation]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
+- Earliest classified record in the tracked set (unreviewed): 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

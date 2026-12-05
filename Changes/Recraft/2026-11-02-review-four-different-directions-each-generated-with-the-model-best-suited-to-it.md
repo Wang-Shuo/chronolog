@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 975f001eaff1fc3755a6dd3e56e58f50a68bd6f6e44a0b80be1bcd98d6cf147a
+machine_hash: f2cf9c58b4f7a09fd49a114fd6ea5758e9dd2fd7de4850277c5072008279034f
 product: recraft
 product_name: Recraft
 record:
@@ -62,6 +62,8 @@ type: change
 # Review four different directions, each generated with the model best suited to it
 
 **Recraft** · 2026-11-02 · [[Themes/model-support|Model Support]] · [Official source](https://feedback.recraft.ai/changelog/meet-recraft-logo-maker) · from [[Releases/Recraft/recraft-2026-11-02-6ab265e129b3f55f3e30824e-2297fe5e|Meet Recraft Logo Maker]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,7 +89,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

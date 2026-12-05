@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: a256c51ba04f8732d29bfb1c5b9e595cd9ea1decac0eccdeede564a36c7e784d
+machine_hash: 6174e7cf554c71d066641cf061a38bdb1944b42ad8ba39dcecfe7e75a0937b9c
 product: cursor
 product_name: Cursor
 record:
@@ -69,6 +69,8 @@ type: change
 # Cheaper and faster Bug Finding Model
 
 **Cursor** · 2024-12-17 · [[Themes/reliability-performance|Reliability and Performance]] · [Official source](https://cursor.com/changelog/0-44-x) · from [[Releases/Cursor/cursor-2024-12-17-0-44-x-https-cursor-com-changelog-0-44-x-b137ff8e|Agent Improvements, Yolo Mode, Cursor Tab Update]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -96,7 +98,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

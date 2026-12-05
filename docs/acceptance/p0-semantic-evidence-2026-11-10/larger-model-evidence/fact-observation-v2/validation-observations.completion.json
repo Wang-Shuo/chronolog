@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "complete": false,
+  "requested": 133,
+  "valid_observations": 130,
+  "stop": "invalid or missing observations",
+  "manifest_sha256": "71029777e22bd7483e1aa28cc8b5ab7ce9dc937f29e9b8d0d55701b1157fdb90",
+  "observations_sha256": "0dd7ac9d26058227767a42316056c775193b62af6c739ca7320cdaa51916bf77",
+  "peak_gpu_gib": 5.066909218207002,
+  "supervisor": {
+    "exit_code": 2,
+    "watchdog_stop": null,
+    "elapsed_s": 271.674
+  }
+}

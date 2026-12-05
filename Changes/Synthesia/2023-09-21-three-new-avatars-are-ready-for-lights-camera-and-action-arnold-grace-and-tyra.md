@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: a983deddce56ccd9cdba42d6b6254dd2fff55d6549eafdfab28903444b56bf80
+machine_hash: 8c0f9046d627fc8a5ae864bbba643b61cfdd2e5426fee95970c18c913e690967
 product: synthesia
 product_name: Synthesia
 record:
@@ -60,6 +60,8 @@ type: change
 # New Avatars: Arnold, Grace and Tyra
 
 **Synthesia** · 2023-09-21 · [[Themes/multimodal|Multimodal Input]] · [Official source](https://www.synthesia.io/updates/new-avatars-arnold-grace-and-tyra) · from [[Releases/Synthesia/synthesia-2023-09-21-https-www-synthesia-io-updates-new-avatars-arnold-grace-and-tyra-8db18de6|New Avatars: Arnold, Grace and Tyra]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -82,7 +84,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

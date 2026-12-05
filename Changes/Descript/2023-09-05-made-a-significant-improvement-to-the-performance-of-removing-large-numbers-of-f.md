@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 37947f419f633b46519c7df5290457f733a75476c81814fb8d86b8c4e8d26fe8
+machine_hash: 7b430d1e5cb0d81aa6b79b09c59e8173d526ac87a893a1572e35e33d819a2c7c
 product: descript
 product_name: Descript
 record:
@@ -59,6 +59,8 @@ type: change
 # Made a significant improvement to the performance of removing large numbers…
 
 **Descript** · 2023-09-05 · [[Themes/reliability-performance|Reliability and Performance]] · [Official source](https://feedback.descript.com/changelog/release-version-72) · from [[Releases/Descript/descript-2023-09-05-64f7ac39881eb509a7c49034-9d986d84|Release Version 72]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -81,7 +83,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

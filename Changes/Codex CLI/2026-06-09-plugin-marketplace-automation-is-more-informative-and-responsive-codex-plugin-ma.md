@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 8eaf27d429132f84477cffd736d33fdbe12f59667b978103c7e56fe63a5ced39
+machine_hash: af7ae8ff82f474592c78c2c8905a84a5337283f34e0c14d3661f1b8ff6aa3f65
 product: codex-cli
 product_name: Codex CLI
 record:
@@ -72,6 +72,8 @@ type: change
 # Plugin marketplace automation is more informative and responsive
 
 **Codex CLI** · 2026-06-09 · [[Themes/automation-scheduling|Automation and Scheduling]] · [Official source](https://github.com/openai/codex/releases/tag/rust-v0.139.0) · from [[Releases/Codex CLI/codex-cli-2026-06-09-rust-v0-139-0-github-336847772-eda0ee6f|0.139.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -105,7 +107,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-change-gain-with-volume-automation|Change gain, with volume automation]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-change-gain-with-volume-automation|Change gain, with volume automation]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

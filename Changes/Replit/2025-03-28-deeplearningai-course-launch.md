@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: aa55f549c330b6e54b05a50413afb6ef0a6b2acd2e107e31ba72bec6377c1347
+machine_hash: d714f6164d94ca8b97f7b0d5af633dd4627803da3e7861903975ce93cf5e5612
 product: replit
 product_name: Replit
 record:
@@ -54,6 +54,7 @@ related_changes:
   March Roundup]]'
 source_release: '[[Releases/Replit/replit-2025-03-28-2025-03-28-e7e91c08|replit-2025-03-28-2025-03-28-e7e91c08]]'
 source_type: replit_changelog
+superseded: true
 theme: multimodal
 title: DeepLearningAI course launch
 type: change

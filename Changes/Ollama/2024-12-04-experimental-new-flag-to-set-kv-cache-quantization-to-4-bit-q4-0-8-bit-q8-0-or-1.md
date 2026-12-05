@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 7e1d342a33042a663f7939941e584023b118816db507e8d9e594b0ac1cf561e9
+machine_hash: 2e69eab1a2ff47d44ca0e8f31b0698a5814b7b600abfb64f5c859dc04379ef07
 product: ollama
 product_name: Ollama
 record:
@@ -64,6 +64,8 @@ type: change
 # Experimental: new flag to set KV cache quantization to 4-bit (`q4_0`), 8-bit…
 
 **Ollama** · 2024-12-04 · [[Themes/context-window|Context Window]] · [Official source](https://github.com/ollama/ollama/releases/tag/v0.5.0) · from [[Releases/Ollama/ollama-2024-12-04-v0-5-0-github-189045442-b67e54b1|v0.5.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -90,7 +92,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

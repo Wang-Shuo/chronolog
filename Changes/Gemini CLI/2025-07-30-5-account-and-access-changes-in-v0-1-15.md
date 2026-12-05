@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: eb3daa32df0e4a00467c7950dba9a73a882d28d64e990d12af2639904fb33345
+machine_hash: 55ba8151cbae039934f4645e19f74599ddbcdf64bc2418ae059ba00eb8651d42
 product: gemini-cli
 product_name: Gemini CLI
 record:
@@ -68,6 +68,8 @@ type: change
 # 5 Account and Access changes in v0.1.15
 
 **Gemini CLI** · 2025-07-30 · [[Themes/account-access|Account and Access]] · Digest · [Official source](https://github.com/google-gemini/gemini-cli/releases/tag/v0.1.15) · from [[Releases/Gemini CLI/gemini-cli-2025-07-30-v0-1-15-github-236146632-10a2efdb|Release v0.1.15]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -93,7 +95,6 @@ Source: https://github.com/google-gemini/gemini-cli/releases/tag/v0.1.15
 - [[Changes/Gemini CLI/2025-07-30-11-model-support-changes-in-v0-1-15|11 Model Support changes in v0.1.15]] · Model Support
 - [[Changes/Gemini CLI/2025-07-30-run-model-availability-check-in-the-background-to-speed-up-startup-by-sandytao52|Run model availability check in the background to speed up startup]] · Reliability and Performance
 - [[Changes/Gemini CLI/2025-07-30-19-editor-experience-changes-in-v0-1-15|19 Editor Experience changes in v0.1.15]] · Editor Experience
-- [[Changes/Gemini CLI/2025-07-30-2-context-window-changes-in-v0-1-15|2 Context Window changes in v0.1.15]] · Context Window
 - [[Changes/Gemini CLI/2025-07-30-19-apps-and-integrations-changes-in-v0-1-15|19 Apps and Integrations changes in v0.1.15]] · Apps and Integrations
 - [[Changes/Gemini CLI/2025-07-30-2-interface-experience-changes-in-v0-1-15|2 Interface Experience changes in v0.1.15]] · Interface Experience
 - [[Changes/Gemini CLI/2025-07-30-6-agent-mode-changes-in-v0-1-15|6 Agent Mode changes in v0.1.15]] · Agent Mode
@@ -102,6 +103,7 @@ Source: https://github.com/google-gemini/gemini-cli/releases/tag/v0.1.15
 - [[Changes/Gemini CLI/2025-07-30-feat-memory-make-directory-search-limit-on-memory-discovery-configurable-with-se|feat(memory): make directory search limit on memory discovery configurable…]] · Memory and Personalization
 - [[Changes/Gemini CLI/2025-07-30-2-mobile-and-desktop-changes-in-v0-1-15|2 Mobile and Desktop changes in v0.1.15]] · Mobile and Desktop
 - [[Changes/Gemini CLI/2025-07-30-66-other-changes-in-v0-1-15|66 other changes in v0.1.15]] · Other changes
+- [[Changes/Gemini CLI/2025-07-30-2-context-window-changes-in-v0-1-15|2 other changes in v0.1.15]] · Other changes
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
@@ -114,7 +116,7 @@ Source: https://github.com/google-gemini/gemini-cli/releases/tag/v0.1.15
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

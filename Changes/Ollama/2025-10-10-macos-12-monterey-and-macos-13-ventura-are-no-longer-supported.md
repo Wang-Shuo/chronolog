@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: policy
-machine_hash: 048594169383d82886e043d50a6f36483525014331c3bf0248e7b0449bd1d867
+machine_hash: b9133878eaad3f453eee366ea296c33b96bf76f42486c36f3cfe59db331917b3
 product: ollama
 product_name: Ollama
 record:
@@ -58,6 +58,8 @@ type: change
 # macOS 12 Monterey and macOS 13 Ventura are no longer supported
 
 **Ollama** · 2025-10-10 · [[Themes/mobile-desktop|Mobile and Desktop]] · Policy · [Official source](https://github.com/ollama/ollama/releases/tag/v0.12.5) · from [[Releases/Ollama/ollama-2025-10-10-v0-12-5-github-253669209-1dff0471|v0.12.5]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -83,7 +85,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

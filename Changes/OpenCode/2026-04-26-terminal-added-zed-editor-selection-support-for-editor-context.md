@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: bc15ca4b488de3ed2f34e793ad4d426a2ad22a1a37996b9edaae0e497bf517bd
+machine_hash: 3120abb6a6b5aae900a5d08d22c925db6188da933e00d3a942ac91db77806f18
 product: opencode
 product_name: OpenCode
 record:
@@ -73,6 +73,8 @@ type: change
 # Terminal Added Zed editor selection support for editor context
 
 **OpenCode** · 2026-04-26 · [[Themes/context-window|Context Window]] · [Official source](https://opencode.ai/changelog/v1.14.26) · from [[Releases/OpenCode/opencode-2026-04-26-v1-14-26-aeb5dc13|v1.14.26]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -84,7 +86,7 @@ type: change
 <!-- chronolog:begin region="context" -->
 ## Also in this release
 
-- [[Changes/OpenCode/2026-04-26-core-sent-an-opencode-version-user-agent-header-with-http-requests|Core Sent an opencode/version User-Agent header with HTTP requests]] · Agent Mode
+- [[Changes/OpenCode/2026-04-26-core-sent-an-opencode-version-user-agent-header-with-http-requests|Core Sent an opencode/version User-Agent header with HTTP requests]] · Reliability and Performance
 - [[Changes/OpenCode/2026-04-26-terminal-show-a-connect-tip-when-no-models-are-configured|Terminal Show a /connect tip when no models are configured]] · Developer Workflow
 - [[Changes/OpenCode/2026-04-26-core-fixed-openrouter-deepseek-reasoning-output-handling|Core Fixed OpenRouter DeepSeek reasoning output handling]] · Model Support
 - [[Changes/OpenCode/2026-04-26-terminal-fixed-editor-lock-detection-to-ignore-locks-from-unrelated-workspaces|Terminal Fixed editor lock detection to ignore locks from unrelated workspaces]] · Editor Experience
@@ -100,7 +102,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

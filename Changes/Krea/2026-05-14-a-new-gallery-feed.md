@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: a720142a08c303fed8bf658b127bec24c27862ab77e7979295b416a6453a38dc
+machine_hash: 9b787408f78b0a8381a6cba270cb4bcb630865dac6ea1b9e19c7d458cbde9812
 product: krea
 product_name: Krea
 record:
@@ -57,10 +57,10 @@ record:
   title: A new gallery feed
   type: change
 related_changes:
+- '[[Changes/OpenCode/2026-05-09-core-limited-openai-deep-research-models-to-the-reasoning-level-they-actually-su|Core
+  Limited OpenAI deep research models to the reasoning level they actually support]]'
 - '[[Changes/Raycast/2026-05-12-2-search-and-browsing-changes-in-raycast-windows-0-58|2
   Search and Browsing changes in Raycast windows 0.58]]'
-- '[[Changes/Raycast/2026-05-12-root-search-simplified-file-browsing-ux-by-automatically-moving-into-file-search|Root
-  Search : Simplified file browsing UX by automatically moving into File Search]]'
 - '[[Changes/Suno/2026-05-13-browse-your-library|Browse your library]]'
 source_release: '[[Releases/Krea/krea-2026-05-14-2026-05-14-a-new-gallery-feed-40410c8a|krea-2026-05-14-2026-05-14-a-new-gallery-feed-40410c8a]]'
 source_type: krea_changelog
@@ -73,6 +73,8 @@ type: change
 # A new gallery feed
 
 **Krea** · 2026-05-14 · [[Themes/search-browsing|Search and Browsing]] · Launch · [Official source](https://www.krea.ai/docs/changelog) · from [[Releases/Krea/krea-2026-05-14-2026-05-14-a-new-gallery-feed-40410c8a|A new gallery feed]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -95,7 +97,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-05-28 · Descript · [[Changes/Descript/2020-05-28-added-ability-to-batch-delete-ignore-search-results|Added ability to batch delete/ignore search results]]
+- Earliest classified record in the tracked set (unreviewed): 2020-05-28 · Descript · [[Changes/Descript/2020-05-28-added-ability-to-batch-delete-ignore-search-results|Added ability to batch delete/ignore search results]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

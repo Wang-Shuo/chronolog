@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: ea55e09e3cfdd6046ad383c64cab1c4cc1319b623803ec6ab33079afde29d67e
+machine_hash: 2309e404190d3c13a1ce1d8f0f7deae022ad77deaad879c885d12ff0f20c6535
 product: devin
 product_name: Devin
 record:
@@ -62,6 +62,8 @@ type: change
 # Enterprise Setting to Hide the Legacy MCP Marketplace
 
 **Devin** · 2026-10-16 · [[Themes/apps-integrations|Apps and Integrations]] · Launch · [Official source](https://docs.devin.ai/release-notes/2026) · from [[Releases/Devin/devin-2026-10-16-2026-10-16-3443a38d|Devin updates — 2026-10-16]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -74,7 +76,7 @@ type: change
 ## Also in this release
 
 - [[Changes/Devin/2026-10-16-git-tools-for-issues-labels-assignees-and-branch-protection|Git Tools for Issues, Labels, Assignees and Branch Protection]] · Editor Experience
-- [[Changes/Devin/2026-10-16-microsoft-teams-separate-direct-messages-and-group-chats-access-settings|Microsoft Teams: Separate Direct Messages and Group Chats Access Settings]] · Collaboration
+- [[Changes/Devin/2026-10-16-microsoft-teams-separate-direct-messages-and-group-chats-access-settings|Microsoft Teams: Separate Direct Messages and Group Chats Access Settings]] · Enterprise and Administration
 - [[Changes/Devin/2026-10-16-google-calendar-suggest-meeting-times|Google Calendar: Suggest Meeting Times]] · Apps and Integrations
 - [[Changes/Devin/2026-10-16-saml-single-logout-on-sign-out|SAML Single Logout on Sign-out]] · Account and Access
 - [[Changes/Devin/2026-10-16-command-palette-finds-archived-sessions|Command Palette Finds Archived Sessions]] · Editor Experience
@@ -96,7 +98,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 3780d29ebd58f92b77564dfb95a552fd174f401a0c8ec85ffc648e7d6e3f6dfe
+machine_hash: a342d82d689cdbbbae62559942f102b6079bb4de790454024f3a3daae71dfdce
 product: midjourney
 product_name: Midjourney
 record:
@@ -57,6 +57,7 @@ related_changes:
 - '[[Changes/Windsurf/2025-05-06-teams-conversation-sharing|Teams: Conversation Sharing]]'
 source_release: '[[Releases/Midjourney/midjourney-2025-05-07-https-updates-midjourney-com-share-your-ideas-d8604ccf|midjourney-2025-05-07-https-updates-midjourney-com-share-your-ideas-d8604ccf]]'
 source_type: midjourney_changelog
+superseded: true
 theme: collaboration
 title: Share your ideas!
 type: change

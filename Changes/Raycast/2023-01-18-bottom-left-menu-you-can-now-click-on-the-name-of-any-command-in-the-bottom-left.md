@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 8c861049dd42844a47a5504675d5ff875b3ce3abbee0a545fa9a20631f78e255
+machine_hash: abddab9607cb6932c58fd14e287d41af3b4a972e2810e751073a70f8922d9a38
 product: raycast
 product_name: Raycast
 record:
@@ -63,6 +63,8 @@ type: change
 # Bottom-left menu : You can now click on the name of any command in the bottom-left…
 
 **Raycast** · 2023-01-18 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://www.raycast.com/changelog/macos-v1/1-46-0) · from [[Releases/Raycast/raycast-2023-01-18-macos-v1-1-46-0-3c98a35e|Raycast macos-v1 1.46.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -89,7 +91,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

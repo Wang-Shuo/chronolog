@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: pricing
-machine_hash: 5968b208ab72f726519fefcbbcc28bbb27d3ea1eb58c42341d66b8674dfa087e
+machine_hash: 3b2136eed1be1a7dcf0da9130cf5d9e7dc99b65e48f2a3f18cfedd69fb21b4bb
 product: raycast
 product_name: Raycast
 record:
@@ -98,6 +98,8 @@ type: change
 # Try Raycast AI For Free
 
 **Raycast** · 2025-04-16 · [[Themes/pricing-model|Pricing Model]] · Pricing · [Official source](https://www.raycast.com/changelog/macos-v1/1-96-0) · from [[Releases/Raycast/raycast-2025-04-16-macos-v1-1-96-0-f7a4fe1d|Raycast macos-v1 1.96.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -140,7 +142,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

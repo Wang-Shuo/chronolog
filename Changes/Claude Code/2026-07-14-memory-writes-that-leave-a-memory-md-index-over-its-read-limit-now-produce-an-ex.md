@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: f02546570b3499c2e7b0950105ba7ea0ccef5613d774c6c7d8a4fa943050a401
+machine_hash: 6ddf4c8fcf5ef79d1dd4bd0b0c0c49841c2e373bbc41cdbe51dd0e4e47a69059
 product: claude-code
 product_name: Claude Code
 record:
@@ -43,11 +43,11 @@ record:
   title: Memory writes that leave a MEMORY.md index over its read limit now produce…
   type: change
 related_changes:
+- '[[Changes/Kimi Code/2026-07-08-progressive-tool-disclosure-select-tools-experimental-compaction-now-discards-th|Progressive
+  tool disclosure (select_tools, experimental)]]'
 - '[[Changes/Claude/2026-07-09-a-new-way-to-reflect-with-claude|A new way to reflect
   with Claude]]'
 - '[[Changes/Claude/2026-07-10-updated-memory-for-claude|Updated memory for Claude]]'
-- '[[Changes/OpenClaw/2026-07-13-136-memory-and-personalization-changes-in-v2026-7-1|136
-  Memory and Personalization changes in v2026.7.1]]'
 source_release: '[[Releases/Claude Code/claude-code-2026-07-14-v2-1-210-github-354034085-7eba9ec7|claude-code-2026-07-14-v2-1-210-github-354034085-7eba9ec7]]'
 source_type: github_releases
 theme: memory
@@ -59,6 +59,8 @@ type: change
 # Memory writes that leave a MEMORY.md index over its read limit now produce…
 
 **Claude Code** · 2026-07-14 · [[Themes/memory|Memory and Personalization]] · [Official source](https://github.com/anthropics/claude-code/releases/tag/v2.1.210) · from [[Releases/Claude Code/claude-code-2026-07-14-v2-1-210-github-354034085-7eba9ec7|v2.1.210]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -80,14 +82,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Memory and Personalization
 
-- Earlier: 2026-07-13 · OpenClaw · [[Changes/OpenClaw/2026-07-13-136-memory-and-personalization-changes-in-v2026-7-1|136 Memory and Personalization changes in v2026.7.1]]
+- Earlier: 2026-07-10 · Claude · [[Changes/Claude/2026-07-10-updated-memory-for-claude|Updated memory for Claude]]
 - Later: 2026-07-15 · ChatGPT · [[Changes/ChatGPT/2026-07-15-we-re-increasing-the-character-limit-for-custom-instructions-in-chatgpt-plus-pro|Increased custom instructions limit]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-20 · ChatGPT · [[Changes/ChatGPT/2023-07-20-we-re-starting-to-roll-out-custom-instructions-giving-you-more-control-over-chat-37833c|Custom instructions are rolling out in beta]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-20 · ChatGPT · [[Changes/ChatGPT/2023-07-20-we-re-starting-to-roll-out-custom-instructions-giving-you-more-control-over-chat-37833c|Custom instructions are rolling out in beta]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

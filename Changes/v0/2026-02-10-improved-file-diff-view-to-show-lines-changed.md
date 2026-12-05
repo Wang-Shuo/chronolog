@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: cf2c71527458e6502308c2592e85a23046d8a84243d20abb52f28af783e08c85
+machine_hash: f7e8671283a07ef5eac953799dc6de57b41b760ef60830c602d4fbbf1faafe21
 product: v0
 product_name: v0
 record:
@@ -39,6 +39,12 @@ record:
   theme: editor-experience
   theme_matches: []
   theme_resolution: manual-semantic-rule-v1
+  theme_review:
+    rationale: The archived excerpt supports this product/theme scope.
+    reviewed_on: '2026-11-10'
+    reviewer: Codex · archived-evidence semantic review
+    source_sha256: b8554166f27fe43913065fa4958655ea3dd6ab42fcbd98db09136b8977a7536e
+    theme: editor-experience
   title: Improved file diff view to show lines changed
   type: change
 related_changes:
@@ -58,6 +64,8 @@ type: change
 # Improved file diff view to show lines changed
 
 **v0** · 2026-02-10 · [[Themes/editor-experience|Editor Experience]] · [Official source](https://v0.app/changelog#2026-02-10) · from [[Releases/v0/v0-2026-02-10-2026-02-10-f68cbb6a|Bug fixes and improvements for Feb 10th]]
+
+Theme classification reviewed: 2026-11-10 · Codex · archived-evidence semantic review. This is not a capability launch-date review.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -83,7 +91,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

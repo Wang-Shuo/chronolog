@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 964e97d17bc991a9ca6e2fbe28e0adf8a26f2f9e7d3855c6260665e559b5d1ea
+machine_hash: 642a84af7792f6d4e7d184b3b6b4cd17185c6d210920038abfebb0c61d2c3199
 product: google-antigravity
 product_name: Google Antigravity
 record:
@@ -60,6 +60,8 @@ type: change
 # Remote agents are starting to roll out to Google AI Ultra and Pro subscribers
 
 **Google Antigravity** · 2026-11-03 · [[Themes/agent-mode|Agent Mode]] · [Official source](https://antigravity.google/releases?tab=hub&version=2.29.0) · from [[Releases/Google Antigravity/google-antigravity-2026-11-03-rel-hub-2-29-0-801b565e|HUB v2.29.0 — Voice mode, remote agents, redesigned Automations, and Jupyter notebook viewer]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -94,7 +96,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

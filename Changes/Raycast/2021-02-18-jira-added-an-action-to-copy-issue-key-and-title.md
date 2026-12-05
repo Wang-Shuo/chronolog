@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: d3a242c925c236bf54542d980619d8e4d2d120ac31729997fd527912960fc3ce
+machine_hash: 4376d1a4305116d5bd72450cb08320fc214a95ff7beff435a7b191c2fa967fa2
 product: raycast
 product_name: Raycast
 record:
@@ -59,6 +59,8 @@ type: change
 # Jira: Added an action to copy issue key and title
 
 **Raycast** · 2021-02-18 · [[Themes/apps-integrations|Apps and Integrations]] · [Official source](https://www.raycast.com/changelog/macos-v1/1-8-0) · from [[Releases/Raycast/raycast-2021-02-18-macos-v1-1-8-0-1ce4c677|Raycast macos-v1 1.8.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -82,13 +84,13 @@ type: change
 ## Nearby in Apps and Integrations
 
 - Earlier: 2021-01-20 · Raycast · [[Changes/Raycast/2021-01-20-2-apps-and-integrations-changes-in-raycast-macos-v1-1-6-0|2 Apps and Integrations changes in Raycast macos-v1 1.6.0]]
-- Later: 2021-03-08 · Raycast · [[Changes/Raycast/2021-03-08-added-an-action-to-show-info-in-finder-for-apps-in-the-root-search|Added an action to show info in Finder for apps in the root search]]
+- Later: 2021-04-13 · Raycast · [[Changes/Raycast/2021-04-13-2-apps-and-integrations-changes-in-raycast-macos-v1-1-12-0|2 Apps and Integrations changes in Raycast macos-v1 1.12.0]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

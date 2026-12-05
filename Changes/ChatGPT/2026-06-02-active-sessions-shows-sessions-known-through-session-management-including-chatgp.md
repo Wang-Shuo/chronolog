@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: c58f8aba7c30ce11445c8742c5c92c5def2316f4afbe847e2f8da2da3aae9bb9
+machine_hash: fb3090b7e8a2ccd903b6c7486fdccb92c926b6d26ca9a071b757b88b70b7e3b2
 product: chatgpt
 product_name: ChatGPT
 record:
@@ -50,11 +50,9 @@ record:
     ChatGPT…
   type: change
 related_changes:
-- '[[Changes/OpenCode/2026-05-27-core-digitalocean-inference-now-uses-your-oauth-token-directly-instead-of-creati|Core
-  DigitalOcean inference now uses your OAuth token directly instead of creating a
-  MAK]]'
 - '[[Changes/GitHub Copilot CLI/2026-06-01-surface-the-underlying-reason-e-g-github-api-rate-limit-when-sdk-auth-token-vali|Surface
   the underlying reason (e.g. GitHub API rate limit) when SDK auth-token…]]'
+- '[[Changes/Lovable/2026-06-01-improvements-and-bug-fixes|Improvements and bug fixes]]'
 - '[[Changes/Open WebUI/2026-06-01-6-account-and-access-changes-in-v0-9-6|6 Account
   and Access changes in v0.9.6]]'
 source_release: '[[Releases/ChatGPT/chatgpt-2026-06-02-active-account-session-controls-0830d01c|chatgpt-2026-06-02-active-account-session-controls-0830d01c]]'
@@ -69,6 +67,8 @@ type: change
 # Active sessions shows sessions known through session management, including ChatGPT…
 
 **ChatGPT** · 2026-06-02 · [[Themes/account-access|Account and Access]] · [Official source](https://help.openai.com/en/articles/6825453-chatgpt-release-notes#active-account-session-controls) · from [[Releases/ChatGPT/chatgpt-2026-06-02-active-account-session-controls-0830d01c|Active account session controls]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -94,7 +94,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

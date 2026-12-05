@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 16ade981e5a5350f19457474e0d25b67524a7ba6d61c72ba25cffbb992b81528
+machine_hash: e2cbc3df1603acf3dcae1bb57cc458f7fd8fe7f8d379cd485db60d771e60875e
 product: dify
 product_name: Dify
 record:
@@ -53,8 +53,8 @@ record:
   title: '**Langfuse Trace Readability**'
   type: change
 related_changes:
-- '[[Changes/Manus/2025-06-26-we-now-offer-two-specialized-modes-for-all-manus-paid-subscribers-choose-between|Introducing
-  Agent preference]]'
+- '[[Changes/Descript/2025-06-26-the-new-timeline-turned-on-for-all-users-if-you-need-extra-time-to-get-up-to-spe|The
+  new timeline turned on for all users]]'
 - '[[Changes/Aider/2025-06-27-3-reliability-and-performance-changes-in-v0-85-0|3 Reliability
   and Performance changes in v0.85.0]]'
 - '[[Changes/Ollama/2025-06-27-the-macos-app-is-now-a-native-application-and-starts-much-faster-while-requiring|The
@@ -70,6 +70,8 @@ type: change
 # **Langfuse Trace Readability**
 
 **Dify** · 2025-07-02 · [[Themes/reliability-performance|Reliability and Performance]] · [Official source](https://github.com/langgenius/dify/releases/tag/1.5.1) · from [[Releases/Dify/dify-2025-07-02-1-5-1-github-229337831-98a41487|v1.5.1]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -99,7 +101,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

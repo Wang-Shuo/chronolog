@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 6c7bee9c7369bc03892c0ddf2eba1a125028a318722356126eab99461cdee6a1
+machine_hash: 375908c6e5fcf54c7b6b2a00d3f9c604f5466a7160a730ccc1d159021f94f5b2
 product: gemini
 product_name: Gemini
 record:
@@ -80,6 +80,8 @@ type: change
 # Gemini 3.1 Pro: A smarter model for your most complex tasks
 
 **Gemini** · 2026-02-19 · [[Themes/model-support|Model Support]] · Launch · [Official source](https://gemini.google/us/release-notes/?hl=en) · from [[Releases/Gemini/gemini-2026-02-19-2026-02-19-f91f3ad1|Gemini updates — 2026-02-19]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -104,7 +106,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

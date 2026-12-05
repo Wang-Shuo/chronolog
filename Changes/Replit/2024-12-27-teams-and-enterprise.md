@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 9e0fe5cdc7c412cd1a992ea6ed168e879892771eedcec2c8afc8b2f58eaedbd8
+machine_hash: 32d46f5062e04cf8250af1b54961b0b3bf56078a75847e8f4df8c557cc637ead
 product: replit
 product_name: Replit
 record:
@@ -65,6 +65,8 @@ type: change
 # Teams and Enterprise
 
 **Replit** · 2024-12-27 · [[Themes/enterprise-admin|Enterprise and Administration]] · Launch · [Official source](https://docs.replit.com/updates/2024/12/27/changelog) · from [[Releases/Replit/replit-2024-12-27-2024-12-27-e5c636ef|Replit updates — 2024-12-27]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -76,10 +78,10 @@ type: change
 <!-- chronolog:begin region="context" -->
 ## Also in this release
 
-- [[Changes/Replit/2024-12-27-build-notifications|Build notifications]] · Voice and Audio
+- [[Changes/Replit/2024-12-27-build-notifications|Build notifications]] · Interface Experience
 - [[Changes/Replit/2024-12-27-integrations|Integrations]] · Apps and Integrations
 - [[Changes/Replit/2024-12-27-agent-improvements|Agent improvements]] · Agent Mode
-- [[Changes/Replit/2024-12-27-replit-teams-updates|Replit Teams updates]] · Collaboration
+- [[Changes/Replit/2024-12-27-replit-teams-updates|Replit Teams updates]] · Mobile and Desktop
 - [[Changes/Replit/2024-12-27-database-polish|Database polish]] · Agent Mode
 - [[Changes/Replit/2024-12-27-happy-holidays|Happy Holidays!]] · Other changes
 <!-- chronolog:end -->
@@ -94,7 +96,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
+- Earliest classified record in the tracked set (unreviewed): 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

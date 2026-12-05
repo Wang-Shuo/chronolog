@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 22e850a28201d2e15e4095be59756fcd97b5230a20719ce9621a53dae725c5d5
+machine_hash: c97c2929e0412749d12dbb04102f01286313a259589c86f39a1f35a5b21f5912
 product: devin
 product_name: Devin
 record:
@@ -61,6 +61,8 @@ type: change
 # Rename Context to Skills & Rules
 
 **Devin** · 2026-05-13 · [[Themes/context-window|Context Window]] · Launch · [Official source](https://docs.devin.ai/release-notes/2026) · from [[Releases/Devin/devin-2026-05-13-2026-05-13-1809b47f|Devin updates — 2026-05-13]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -79,7 +81,7 @@ type: change
 - [[Changes/Devin/2026-05-13-devin-review-mobile-improvements|Devin Review Mobile Improvements]] · Mobile and Desktop
 - [[Changes/Devin/2026-05-13-mcp-multiline-environment-variables|MCP Multiline Environment Variables]] · Apps and Integrations
 - [[Changes/Devin/2026-05-13-sub-devin-sidebar-improvements|Sub-Devin Sidebar Improvements]] · Interface Experience
-- [[Changes/Devin/2026-05-13-share-session-on-mobile|Share Session on Mobile]] · Mobile and Desktop
+- [[Changes/Devin/2026-05-13-share-session-on-mobile|Share Session on Mobile]] · Interface Experience
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
@@ -92,7 +94,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

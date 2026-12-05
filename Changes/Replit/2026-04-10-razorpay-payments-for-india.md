@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: pricing
-machine_hash: c85057f88b462d5728c836783d7ce4182ca622aa1389b80352d999097ce4af44
+machine_hash: 89b22ac9b5c1a2b5e5c52f8543a265b267fee5445c5e3b9fe3d1c23afe7343ad
 product: replit
 product_name: Replit
 record:
@@ -46,6 +46,12 @@ record:
   source_release: replit-2026-04-10-2026-04-10-5fcce17c
   source_type: replit_changelog
   theme: pricing-model
+  theme_review:
+    rationale: The archived excerpt supports this product/theme scope.
+    reviewed_on: '2026-11-10'
+    reviewer: Codex · archived-evidence semantic review
+    source_sha256: 756e686f1985689dd9f52605cdc3fd5aa001c88d32e2ca42503df8031a3bf4de
+    theme: pricing-model
   title: Razorpay payments for India
   type: change
 related_changes:
@@ -65,6 +71,8 @@ type: change
 # Razorpay payments for India
 
 **Replit** · 2026-04-10 · [[Themes/pricing-model|Pricing Model]] · Pricing · [Official source](https://docs.replit.com/updates/2026/04/10/changelog) · from [[Releases/Replit/replit-2026-04-10-2026-04-10-5fcce17c|Replit updates — 2026-04-10]]
+
+Theme classification reviewed: 2026-11-10 · Codex · archived-evidence semantic review. This is not a capability launch-date review.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -79,7 +87,6 @@ type: change
 - [[Changes/Replit/2026-04-10-past-invoices-in-usage-page|Past invoices in usage page]] · Pricing Model
 - [[Changes/Replit/2026-04-10-revenuecat-app-store-connect-sync|RevenueCat App Store Connect sync]] · Apps and Integrations
 - [[Changes/Replit/2026-04-10-choose-where-your-app-runs-with-publishing-geography|Choose where your app runs with publishing geography]] · Reliability and Performance
-- [[Changes/Replit/2026-04-10-agent|Agent]] · Agent Mode
 - [[Changes/Replit/2026-04-10-connectors-available-on-all-paid-plans|Connectors available on all paid plans]] · Apps and Integrations
 - [[Changes/Replit/2026-04-10-databricks-apps-integration|Databricks Apps integration]] · Apps and Integrations
 - [[Changes/Replit/2026-04-10-recreate-any-ui-from-a-screenshot|Recreate any UI from a screenshot]] · Agent Mode
@@ -96,7 +103,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

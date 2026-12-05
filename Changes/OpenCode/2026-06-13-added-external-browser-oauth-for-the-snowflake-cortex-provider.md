@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 79dbf70e87e48f1d51f4464d4df8eca6a6313ccbcd5639e76d14cbbf0f7349da
+machine_hash: e54d4d747729ab56695930a00ce2133e2b6ebd8ca0d4b63d039b875cea894b27
 product: opencode
 product_name: OpenCode
 record:
@@ -59,6 +59,8 @@ type: change
 # Added external browser OAuth for the Snowflake Cortex provider
 
 **OpenCode** · 2026-06-13 · [[Themes/account-access|Account and Access]] · Launch · [Official source](https://opencode.ai/changelog/v1.17.6) · from [[Releases/OpenCode/opencode-2026-06-13-v1-17-6-50d6a123|v1.17.6 + 1]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,7 +89,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

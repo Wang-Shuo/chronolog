@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 7e6385970c0addc1a435cabc01e00a10cdb0500dbbceee268369698a3ae375e9
+machine_hash: e8ed8c09130949b337d30356da2e58570f25472430e1a30ba58837b279b26c93
 product: anythingllm
 product_name: AnythingLLM
 record:
@@ -62,6 +62,8 @@ type: change
 # 3 Search and Browsing changes in v1.11.2
 
 **AnythingLLM** · 2026-03-18 · [[Themes/search-browsing|Search and Browsing]] · Digest · [Official source](https://github.com/Mintplex-Labs/anything-llm/releases/tag/v1.11.2) · from [[Releases/AnythingLLM/anythingllm-2026-03-18-v1-11-2-github-298198229-73b3335a|AnythingLLM v1.11.2]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -79,10 +81,10 @@ Source: https://github.com/Mintplex-Labs/anything-llm/releases/tag/v1.11.2
 <!-- chronolog:begin region="context" -->
 ## Also in this release
 
-- [[Changes/AnythingLLM/2026-03-18-5-agent-mode-changes-in-v1-11-2|5 Agent Mode changes in v1.11.2]] · Agent Mode
 - [[Changes/AnythingLLM/2026-03-18-x-ability-to-select-the-provider-and-model-for-the-workspace-without-leaving-the|x Ability to select the provider and model for the workspace without leaving the page]] · Model Support
 - [[Changes/AnythingLLM/2026-03-18-feat-add-document-count-indicators-to-workspace-document-management-modal-by-ang|feat: Add document count indicators to workspace document management modal]] · Files and Data
 - [[Changes/AnythingLLM/2026-03-18-3-interface-experience-changes-in-v1-11-2|3 Interface Experience changes in v1.11.2]] · Interface Experience
+- [[Changes/AnythingLLM/2026-03-18-5-agent-mode-changes-in-v1-11-2|5 other changes in v1.11.2]] · Other changes
 - [[Changes/AnythingLLM/2026-03-18-16-other-changes-in-v1-11-2|16 other changes in v1.11.2]] · Other changes
 <!-- chronolog:end -->
 
@@ -96,7 +98,7 @@ Source: https://github.com/Mintplex-Labs/anything-llm/releases/tag/v1.11.2
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-05-28 · Descript · [[Changes/Descript/2020-05-28-added-ability-to-batch-delete-ignore-search-results|Added ability to batch delete/ignore search results]]
+- Earliest classified record in the tracked set (unreviewed): 2020-05-28 · Descript · [[Changes/Descript/2020-05-28-added-ability-to-batch-delete-ignore-search-results|Added ability to batch delete/ignore search results]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

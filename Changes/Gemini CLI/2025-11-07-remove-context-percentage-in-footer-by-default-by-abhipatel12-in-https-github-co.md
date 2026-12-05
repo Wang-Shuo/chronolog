@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 7c111adeb568b8c28f527bf6b979df5627c1155ad938a715e88a0c3ae8894a07
+machine_hash: d35200f1f8abb70a714d43afc7c82060babda6d5d72de9597a5928d444f75e27
 product: gemini-cli
 product_name: Gemini CLI
 record:
@@ -57,6 +57,8 @@ type: change
 # Remove context percentage in footer by default
 
 **Gemini CLI** · 2025-11-07 · [[Themes/context-window|Context Window]] · [Official source](https://github.com/google-gemini/gemini-cli/releases/tag/v0.13.0) · from [[Releases/Gemini CLI/gemini-cli-2025-11-07-v0-13-0-github-260462305-15cfa0b7|Release v0.13.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -94,7 +96,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

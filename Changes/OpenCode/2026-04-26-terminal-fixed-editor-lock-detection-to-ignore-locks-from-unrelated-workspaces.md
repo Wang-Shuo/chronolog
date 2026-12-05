@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 10a553dfa31184e6cb5f8d6d01b0ca22e9abc228d4ef318077982dc2a7694a7c
+machine_hash: 4242ca35a8cac54e89e0ca43dfdd86831b593b6dc9abf56e2e5e2fb92f76b3d6
 product: opencode
 product_name: OpenCode
 record:
@@ -67,6 +67,8 @@ type: change
 # Terminal Fixed editor lock detection to ignore locks from unrelated workspaces
 
 **OpenCode** · 2026-04-26 · [[Themes/editor-experience|Editor Experience]] · [Official source](https://opencode.ai/changelog/v1.14.26) · from [[Releases/OpenCode/opencode-2026-04-26-v1-14-26-aeb5dc13|v1.14.26]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -78,7 +80,7 @@ type: change
 <!-- chronolog:begin region="context" -->
 ## Also in this release
 
-- [[Changes/OpenCode/2026-04-26-core-sent-an-opencode-version-user-agent-header-with-http-requests|Core Sent an opencode/version User-Agent header with HTTP requests]] · Agent Mode
+- [[Changes/OpenCode/2026-04-26-core-sent-an-opencode-version-user-agent-header-with-http-requests|Core Sent an opencode/version User-Agent header with HTTP requests]] · Reliability and Performance
 - [[Changes/OpenCode/2026-04-26-terminal-show-a-connect-tip-when-no-models-are-configured|Terminal Show a /connect tip when no models are configured]] · Developer Workflow
 - [[Changes/OpenCode/2026-04-26-core-fixed-openrouter-deepseek-reasoning-output-handling|Core Fixed OpenRouter DeepSeek reasoning output handling]] · Model Support
 - [[Changes/OpenCode/2026-04-26-terminal-added-zed-editor-selection-support-for-editor-context|Terminal Added Zed editor selection support for editor context]] · Context Window
@@ -94,7 +96,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

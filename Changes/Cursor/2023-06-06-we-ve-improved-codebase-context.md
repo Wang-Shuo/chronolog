@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 7c909accc7228f15e5b04376d5564bec79d2d32f758636528e45a143bd8ec153
+machine_hash: ec550bdfa76b20be762651a5aaf2ee8ad34df58b8b81cfe9c166ad689f0fc805
 product: cursor
 product_name: Cursor
 record:
@@ -57,6 +57,8 @@ type: change
 # Cursor improves codebase context!
 
 **Cursor** · 2023-06-06 · [[Themes/context-window|Context Window]] · [Official source](https://cursor.com/changelog/0-2-27) · from [[Releases/Cursor/cursor-2023-06-06-0-2-27-https-cursor-com-changelog-0-2-27-f949eba0|Codebase Context v2]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -83,7 +85,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

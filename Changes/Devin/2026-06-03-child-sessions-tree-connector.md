@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 5d7a973228878949b56a23ee69d50c762bb26b8a2b8000a076670276187e8955
+machine_hash: e9524d71425a373bf94c061425fc0f003079102cc85668eba96263ea90c04be2
 product: devin
 product_name: Devin
 record:
@@ -60,6 +60,8 @@ type: change
 # Child Sessions: Tree Connector
 
 **Devin** · 2026-06-03 · [[Themes/apps-integrations|Apps and Integrations]] · Launch · [Official source](https://docs.devin.ai/release-notes/2026) · from [[Releases/Devin/devin-2026-06-03-2026-06-03-0baffe3f|Devin updates — 2026-06-03]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -76,7 +78,7 @@ type: change
 - [[Changes/Devin/2026-06-03-devin-review-enrolled-users-spend-limits-and-ghes-gitlab-support|Devin Review: Enrolled Users, Spend Limits, and GHES/GitLab Support]] · Enterprise and Administration
 - [[Changes/Devin/2026-06-03-v3-api-organization-members-and-automations|V3 API: Organization Members and Automations]] · Automation and Scheduling
 - [[Changes/Devin/2026-06-03-settings-improvements|Settings Improvements]] · Safety and Privacy
-- [[Changes/Devin/2026-06-03-sso-scim-jit-provisioning-and-enterprise-redirect|SSO/SCIM: JIT Provisioning and Enterprise Redirect]] · Enterprise and Administration
+- [[Changes/Devin/2026-06-03-sso-scim-jit-provisioning-and-enterprise-redirect|SSO/SCIM: JIT Provisioning and Enterprise Redirect]] · Account and Access
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
@@ -89,7 +91,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

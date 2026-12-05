@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: ea0a1be31ad1acc2a9051d51d8138b1ab52dfd9dab6ca388399c0b3009f53503
+machine_hash: 3d729a8da7090f495077455487e9ee81612265639c6fb50dc5cb4509465ea951
 product: notion
 product_name: Notion
 record:
@@ -61,6 +61,8 @@ type: change
 # Audio, video, and image blocks now display helpful error messages if something went wrong
 
 **Notion** · 2020-05-13 · [[Themes/voice|Voice and Audio]] · [Official source](https://www.notion.com/releases/2020-05-13) · from [[Releases/Notion/notion-2020-05-13-https-www-notion-com-releases-2020-05-13-67360e23|Faster mobile start up time]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,7 +89,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

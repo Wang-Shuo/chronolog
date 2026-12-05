@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 4bb1801f33a38f9ad7b307f560c30989e0d425f350eecb8cc0f1e0595d5254e6
+machine_hash: ea48ff804a26a1ceda3f5ff39f8358afe19f55546fc74dc5ed28b4f6c474bd17
 product: cline
 product_name: Cline
 record:
@@ -59,6 +59,8 @@ type: change
 # Revert unnecessary terminal command issue workarounds
 
 **Cline** · 2025-08-09 · [[Themes/developer-workflow|Developer Workflow]] · [Official source](https://github.com/cline/cline/releases/tag/v3.23.0) · from [[Releases/Cline/cline-2025-08-09-v3-23-0-github-238762909-6d761c5c|v3.23.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -83,7 +85,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
+- Earliest classified record in the tracked set (unreviewed): 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

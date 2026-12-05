@@ -19,7 +19,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 5a991659b3ae3f85f81b017bb4c2a5ff25d8bf6fbd417f6bb1a2ea2501492d7a
+machine_hash: 3b5c4c76a598e5676f6025a16b7e9fe772bba32a695653f254de406ed1bb0d2e
 product: v0
 product_name: v0
 record:
@@ -74,6 +74,8 @@ type: change
 # Expired sessions recover instead of dropping you into a personal-only or logged-out…
 
 **v0** · 2026-08-14 · [[Themes/account-access|Account and Access]] · [Official source](https://v0.app/changelog#2026-08-14) · from [[Releases/v0/v0-2026-08-14-2026-08-14-e5550355|A redesigned sidebar, a richer deployment popover, and broader Usage and Activity access]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -108,7 +110,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

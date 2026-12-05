@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 2f15a37e73d96e4e298e7d2567d3f6bfba818e0a1623f7cceb1d67529f45e165
+machine_hash: c7216ba8ef4892b890a8d4e8f6ec98d9511cb29469711eebd42b99cf6c9b58eb
 product: midjourney
 product_name: Midjourney
 record:
@@ -55,6 +55,7 @@ related_changes:
 - '[[Changes/Midjourney/2025-06-16-basic-instructions|Basic Instructions]]'
 source_release: '[[Releases/Midjourney/midjourney-2025-06-17-https-updates-midjourney-com-v7-is-now-the-default-model-0e85202c|midjourney-2025-06-17-https-updates-midjourney-com-v7-is-now-the-default-model-0e85202c]]'
 source_type: midjourney_changelog
+superseded: true
 theme: interface-experience
 title: If you wanna switch back to V6.1 go under the web settings on your prompt bar…
 type: change

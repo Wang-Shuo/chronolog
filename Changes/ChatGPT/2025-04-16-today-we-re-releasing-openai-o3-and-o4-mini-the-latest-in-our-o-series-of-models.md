@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 7c1ad27e8022f8b36413fa9ddb76802a2d222dea89ee706d67c0972698cfce84
+machine_hash: e619cc96209be1852555a916a0ec0e2d3254128e6ef59bd5302b3f2e323c8944
 product: chatgpt
 product_name: ChatGPT
 record:
@@ -101,6 +101,8 @@ type: change
 # o3 and o4-mini in ChatGPT
 
 **ChatGPT** · 2025-04-16 · [[Themes/model-support|Model Support]] · Launch · [Official source](https://help.openai.com/en/articles/6825453-chatgpt-release-notes#o3-and-o4-mini-in-chatgpt) · from [[Releases/ChatGPT/chatgpt-2025-04-16-o3-and-o4-mini-in-chatgpt-1fd34eaa|o3 and o4-mini in ChatGPT]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -123,7 +125,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

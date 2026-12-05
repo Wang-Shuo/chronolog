@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: e49dca34e002a821d8592adff84bda9fcfc39b4d82db3d7cc9a7d2d131a3f332
+machine_hash: 34fc40cc38411e74da52725c799a6d83187cd106f10b47b9cd015793d92b3763
 product: raycast
 product_name: Raycast
 record:
@@ -42,10 +42,10 @@ record:
   title: 'Login: Support for 2FA'
   type: change
 related_changes:
-- '[[Changes/Open WebUI/2025-06-16-2-account-and-access-changes-in-v0-6-15|2 Account
-  and Access changes in v0.6.15]]'
 - '[[Changes/Dify/2025-06-25-3-account-and-access-changes-in-1-5-0|3 Account and Access
   changes in 1.5.0]]'
+- '[[Changes/Aider/2025-06-27-improved-github-copilot-token-handling-with-better-validation-and-error-messages|Improved
+  GitHub Copilot token handling with better validation and error messages…]]'
 - '[[Changes/Gemini CLI/2025-07-01-rename-authtype-login-with-google-personal-login-with-google-by-scidomino-in-htt|Rename
   AuthType LOGIN_WITH_GOOGLE_PERSONAL - LOGIN_WITH_GOOGLE]]'
 source_release: '[[Releases/Raycast/raycast-2025-07-02-ios-1-0-7-ac5a1ce1|raycast-2025-07-02-ios-1-0-7-ac5a1ce1]]'
@@ -59,6 +59,8 @@ type: change
 # Login: Support for 2FA
 
 **Raycast** · 2025-07-02 · [[Themes/account-access|Account and Access]] · [Official source](https://www.raycast.com/changelog/ios/1-0-7) · from [[Releases/Raycast/raycast-2025-07-02-ios-1-0-7-ac5a1ce1|Raycast ios 1.0.7]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,7 +88,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

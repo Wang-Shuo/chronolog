@@ -1,23 +1,23 @@
 ---
 card_id: elevenlabs-2026-11-02-878255
 date: '2026-11-02'
-description: 'ElevenLabs · 2026-11-02 · Mobile and Desktop: [v0.13.1](https://github.com/elevenlabs/elevenlabs-android/releases/tag/v0.13.1)
+description: 'ElevenLabs · 2026-11-02 · Voice and Audio: [v0.13.1](https://github.com/elevenlabs/elevenlabs-android/releases/tag/v0.13.1)
   - `textOnly` is now sent to the…'
 diffusion:
-  first_in_tracked: '[[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command
-    + R to insert a speaker label (ctrl + R on Windows)]]'
+  first_in_tracked: '[[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support
+    for Inline Notes]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 2913
+  lag_days: 3038
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
-  theme: mobile-desktop
+  theme: voice
   tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 800ea49f54f43f01c822a898edccd0b18b3976482198f6d1502dec5899508d72
+machine_hash: 175ed60292c49341687d21850d9d6eca9ae73b1d109001ddef4803e64acdc534
 product: elevenlabs
 product_name: ElevenLabs
 record:
@@ -44,18 +44,17 @@ record:
   slug: android-sdk
   source_release: elevenlabs-2026-11-02-2026-11-02-7efe9660
   source_type: elevenlabs_changelog
-  theme: mobile-desktop
+  theme: voice
+  theme_resolution: semantic-boundary-review-v1
   title: Android SDK
   type: change
 related_changes:
-- '[[Changes/OpenCode/2026-10-30-persistent-desktop-terminals|Persistent Desktop Terminals]]'
-- '[[Changes/OpenCode/2026-10-30-14-mobile-and-desktop-changes-in-v2-2-3|14 Mobile
-  and Desktop changes in v2.2.3]]'
-- '[[Changes/Superwhisper/2026-10-30-optimized-for-iphone-duo|Optimized for iPhone
-  Duo!]]'
+- '[[Changes/ElevenLabs/2026-11-02-python-sdk|Python SDK]]'
+- '[[Changes/ElevenLabs/2026-11-02-speech-to-text|Speech to Text]]'
+- '[[Changes/ElevenLabs/2026-11-02-packages|Packages]]'
 source_release: '[[Releases/ElevenLabs/elevenlabs-2026-11-02-2026-11-02-7efe9660|elevenlabs-2026-11-02-2026-11-02-7efe9660]]'
 source_type: elevenlabs_changelog
-theme: mobile-desktop
+theme: voice
 title: Android SDK
 type: change
 ---
@@ -63,7 +62,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # Android SDK
 
-**ElevenLabs** · 2026-11-02 · [[Themes/mobile-desktop|Mobile and Desktop]] · Launch · [Official source](https://elevenlabs.io/docs/changelog/2026/11/2) · from [[Releases/ElevenLabs/elevenlabs-2026-11-02-2026-11-02-7efe9660|ElevenLabs updates — 2026-11-02]]
+**ElevenLabs** · 2026-11-02 · [[Themes/voice|Voice and Audio]] · Launch · [Official source](https://elevenlabs.io/docs/changelog/2026/11/2) · from [[Releases/ElevenLabs/elevenlabs-2026-11-02-2026-11-02-7efe9660|ElevenLabs updates — 2026-11-02]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -105,16 +106,16 @@ type: change
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Mobile and Desktop
+## Nearby in Voice and Audio
 
-- Earlier: 2026-10-30 · Superwhisper · [[Changes/Superwhisper/2026-10-30-optimized-for-iphone-duo|Optimized for iPhone Duo!]]
-- Later: 2026-11-03 · Open WebUI · [[Changes/Open WebUI/2026-11-03-image-drops-from-photo-apps-images-dropped-into-chats-and-channels-are-now-recog|🖼️ Image drops from photo apps. Images dropped into chats and channels are now…]]
+- Earlier: 2026-10-29 · Suno · [[Changes/Suno/2026-10-29-auto-stretch-for-added-audio|Auto-stretch for Added Audio]]
+- Later: 2026-11-03 · Google Antigravity · [[Changes/Google Antigravity/2026-11-03-voice-mode-remote-agents-redesigned-automations-and-jupyter-notebook-viewer|Voice mode, remote agents, redesigned Automations, and Jupyter notebook viewer]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

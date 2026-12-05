@@ -1,21 +1,23 @@
 ---
 card_id: descript-2026-04-16-06376a
 date: '2026-04-16'
-description: 'Descript · 2026-04-16 · Editor Experience: [Underlord](https://help.descript.com/hc/en-us/articles/36803785502221-Underlord-beta-Your-AI-co-editor-in-Descript)…'
+description: 'Descript · 2026-04-16 · Model Support: [Underlord](https://help.descript.com/hc/en-us/articles/36803785502221-Underlord-beta-Your-AI-co-editor-in-Descript)
+  now…'
 diffusion:
-  first_in_tracked: '[[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]'
+  first_in_tracked: '[[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We
+    made more improvements to the ChatGPT model!]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 2713
+  lag_days: 1193
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
-  theme: editor-experience
+  theme: model-support
   tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 2f3f642f53965878313a139c68691c7dd207f2324570aa8f68d7f8c09d74de4f
+machine_hash: 6453802385279c1205ff2a59035db15aa248381923280f8ad89a1ecb717f3a1f
 product: descript
 product_name: Descript
 record:
@@ -39,29 +41,20 @@ record:
   slug: underlord-https-help-descript-com-hc-en-us-articles-36803785502221-underlord-bet
   source_release: descript-2026-04-16-69e11a9bcbb8c43b6e38c002-bf103ab2
   source_type: canny_changelog
-  theme: editor-experience
-  theme_matches:
-  - matched_terms:
-    - editor
-    score: 50
-    theme: editor-experience
-  - matched_terms:
-    - models
-    score: 50
-    theme: model-support
-  theme_resolution: manual-semantic-rule-v1
+  theme: model-support
+  theme_resolution: semantic-boundary-review-v1
   title: '[Underlord]…'
   type: change
 related_changes:
-- '[[Changes/GitHub Copilot CLI/2026-04-15-show-a-clear-message-when-copilot-pro-trial-is-paused-instead-of-a-generic-polic|Show
-  a clear message when Copilot Pro trial is paused instead of a generic policy error]]'
-- '[[Changes/Raycast/2026-04-15-general-improve-keyboard-handling-for-ime-input-method-editor-commonly-used-for|General
-  : Improve keyboard handling for IME (Input Method Editor) commonly used…]]'
-- '[[Changes/Claude Code/2026-04-16-transcript-view-footer-now-shows-dump-to-scrollback-and-v-open-in-editor-shortcu|Transcript
-  view footer now shows  (dump to scrollback) and v (open in editor)…]]'
+- '[[Changes/Claude Code/2026-04-16-3-model-support-changes-in-v2-1-111|3 Model Support
+  changes in v2.1.111]]'
+- '[[Changes/Claude Code/2026-04-16-auto-mode-is-now-available-for-max-subscribers-when-using-opus-4-7|Auto
+  mode is now available for Max subscribers when using Opus 4.7]]'
+- '[[Changes/Cline/2026-04-16-add-claude-opus-4-7-model-support|Add Claude Opus 4.7
+  model support]]'
 source_release: '[[Releases/Descript/descript-2026-04-16-69e11a9bcbb8c43b6e38c002-bf103ab2|descript-2026-04-16-69e11a9bcbb8c43b6e38c002-bf103ab2]]'
 source_type: canny_changelog
-theme: editor-experience
+theme: model-support
 title: Underlord…
 type: change
 ---
@@ -69,7 +62,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # [Underlord]…
 
-**Descript** · 2026-04-16 · [[Themes/editor-experience|Editor Experience]] · [Official source](https://feedback.descript.com/changelog/release-roundupapril-16th-2026) · from [[Releases/Descript/descript-2026-04-16-69e11a9bcbb8c43b6e38c002-bf103ab2|Release roundup—April 16th, 2026]]
+**Descript** · 2026-04-16 · [[Themes/model-support|Model Support]] · [Official source](https://feedback.descript.com/changelog/release-roundupapril-16th-2026) · from [[Releases/Descript/descript-2026-04-16-69e11a9bcbb8c43b6e38c002-bf103ab2|Release roundup—April 16th, 2026]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -97,16 +92,16 @@ type: change
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Editor Experience
+## Nearby in Model Support
 
-- Earlier: 2026-04-16 · Claude Code · [[Changes/Claude Code/2026-04-16-transcript-view-footer-now-shows-dump-to-scrollback-and-v-open-in-editor-shortcu|Transcript view footer now shows  (dump to scrollback) and v (open in editor)…]]
-- Later: 2026-04-16 · GitHub Copilot CLI · [[Changes/GitHub Copilot CLI/2026-04-16-a-clear-error-message-is-displayed-when-the-configured-editor-cannot-be-launched|A clear error message is displayed when the configured editor cannot be launched]]
+- Earlier: 2026-04-16 · Cline · [[Changes/Cline/2026-04-16-add-claude-opus-4-7-model-support|Add Claude Opus 4.7 model support]]
+- Later: 2026-04-16 · GitHub Copilot CLI · [[Changes/GitHub Copilot CLI/2026-04-16-add-support-for-claude-opus-4-7|Add support for Claude Opus 4.7]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

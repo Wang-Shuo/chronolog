@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 073ef4824a4203e41efe91a65e9b3291588cd1c5e72ead49f61e45bf1f0bc611
+machine_hash: b98d6fe46bb05220adaadf0432867a9498e30c4f2698dea81bc7145002642f54
 product: devin
 product_name: Devin
 record:
@@ -59,6 +59,8 @@ type: change
 # Bitbucket Data Center PR Reviewers
 
 **Devin** · 2026-10-05 · [[Themes/developer-workflow|Developer Workflow]] · Launch · [Official source](https://docs.devin.ai/release-notes/2026) · from [[Releases/Devin/devin-2026-10-05-2026-10-05-4039c076|Devin updates — 2026-10-05]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -81,7 +83,7 @@ type: change
 - [[Changes/Devin/2026-10-05-pr-links-in-devin-review-follow-your-preference|PR Links in Devin Review Follow Your Preference]] · Editor Experience
 - [[Changes/Devin/2026-10-05-fetch-a-single-code-scan-via-api-and-mcp|Fetch a Single Code Scan via API and MCP]] · Apps and Integrations
 - [[Changes/Devin/2026-10-05-pr-hover-cards-in-the-owning-session|PR Hover Cards in the Owning Session]] · Developer Workflow
-- [[Changes/Devin/2026-10-05-microsoft-teams-improvements|Microsoft Teams Improvements]] · Collaboration
+- [[Changes/Devin/2026-10-05-microsoft-teams-improvements|Microsoft Teams Improvements]] · Automation and Scheduling
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
@@ -94,7 +96,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
+- Earliest classified record in the tracked set (unreviewed): 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

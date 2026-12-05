@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 6e620c637bd17ea90f50c808afb4e55a26f04768b15a6de4e1facc548ef58df5
+machine_hash: e41573e9ff58c72b6e8d8a1bf8ce303a7bbfbe91337f7c61178dc057cbe88725
 product: gemini-cli
 product_name: Gemini CLI
 record:
@@ -60,6 +60,8 @@ type: change
 # Vertex ai model mapping fix
 
 **Gemini CLI** · 2026-06-18 · [[Themes/model-support|Model Support]] · [Official source](https://github.com/google-gemini/gemini-cli/releases/tag/v0.47.0) · from [[Releases/Gemini CLI/gemini-cli-2026-06-18-v0-47-0-github-341124036-8462e30e|Release v0.47.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,7 +88,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

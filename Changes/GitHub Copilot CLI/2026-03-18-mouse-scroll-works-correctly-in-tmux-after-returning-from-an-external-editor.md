@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 761c87f88455edd873057490b0b34d8d090c3dee9ad263fa595d60e497e8313f
+machine_hash: 1be8b731c8cacf6cbbbdbcaecc2f4576dbe77f517fef68a91550895bcb0bb96d
 product: github-copilot-cli
 product_name: GitHub Copilot CLI
 record:
@@ -57,6 +57,8 @@ type: change
 # Mouse scroll works correctly in tmux after returning from an external editor
 
 **GitHub Copilot CLI** · 2026-03-18 · [[Themes/editor-experience|Editor Experience]] · [Official source](https://github.com/github/copilot-cli/releases/tag/v1.0.8) · from [[Releases/GitHub Copilot CLI/github-copilot-cli-2026-03-18-v1-0-8-github-298648607-10ad7512|1.0.8]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,7 +88,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

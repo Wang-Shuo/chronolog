@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 71df44b06ddf85fcc1d81be1695d050acf77176ec42e61105e5b2a1ac39c8dbe
+machine_hash: 5e37dcf47ac56beffec223f6f418b021cfa14065f318b449d2940e4227b6af93
 product: manus
 product_name: Manus
 record:
@@ -62,6 +62,8 @@ type: change
 # Introducing Manus Scheduled Task
 
 **Manus** · 2025-06-13 · [[Themes/automation-scheduling|Automation and Scheduling]] · Launch · [Official source](https://www.manus.im/updates) · from [[Releases/Manus/manus-2025-06-13-sdkvt2ursc45vplxxdrmwk-5d4ecb8a|Introducing Manus Scheduled Task]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -84,7 +86,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-change-gain-with-volume-automation|Change gain, with volume automation]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-change-gain-with-volume-automation|Change gain, with volume automation]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

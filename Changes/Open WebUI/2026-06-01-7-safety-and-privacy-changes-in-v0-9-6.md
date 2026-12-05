@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 4aad1c704612242923a321d7dd1e902b201dc7eeb5b10dec45513314810ec842
+machine_hash: fe2adbc0d602ec752f937b85233e59ddacca9691b5432bf564cb4de00e964a43
 product: open-webui
 product_name: Open WebUI
 record:
@@ -76,7 +76,8 @@ record:
   title: 7 Safety and Privacy changes in v0.9.6
   type: change
 related_changes:
-- '[[Changes/Lovable/2026-06-01-improvements-and-bug-fixes|Improvements and bug fixes]]'
+- '[[Changes/Lovable/2026-06-01-automatic-fixes-for-basic-scan-findings|Automatic
+  fixes for Basic scan findings]]'
 - '[[Changes/Lovable/2026-06-01-security-scan-profiles|Security scan profiles]]'
 - '[[Changes/Lovable/2026-06-01-scheduled-security-scans-enterprise|Scheduled security
   scans (Enterprise)]]'
@@ -91,6 +92,8 @@ type: change
 # 7 Safety and Privacy changes in v0.9.6
 
 **Open WebUI** · 2026-06-01 · [[Themes/safety-privacy|Safety and Privacy]] · Digest · [Official source](https://github.com/open-webui/open-webui/releases/tag/v0.9.6) · from [[Releases/Open WebUI/open-webui-2026-06-01-v0-9-6-github-332798378-d8dc258e|v0.9.6]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -148,7 +151,7 @@ Source: https://github.com/open-webui/open-webui/releases/tag/v0.9.6
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

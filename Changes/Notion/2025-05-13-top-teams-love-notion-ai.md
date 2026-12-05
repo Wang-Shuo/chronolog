@@ -1,24 +1,24 @@
 ---
 card_id: notion-2025-05-13-2509d8
 date: '2025-05-13'
-description: 'Notion · 2025-05-13 · Collaboration: OpenAI , Engineering: “What used
-  to take hours of debugging can now be solved in minutes just by asking Notion AI.”
-  →…'
+description: 'Notion · 2025-05-13 · Developer Workflow: OpenAI , Engineering: “What
+  used to take hours of debugging can now be solved in minutes just by asking Notion
+  AI.” →…'
 diffusion:
-  first_in_tracked: '[[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create
-    a team here: (source link)]]'
+  first_in_tracked: '[[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter
+    Colors]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 2314
+  lag_days: 2436
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
-  theme: collaboration
+  theme: developer-workflow
   tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 7c67c9277f610fc7c8d154fcf950260ff4e0e11af2dd2ddc21e9b23c281e74bd
+machine_hash: f53d58d489c9cb9b95418a65bfcddf4e616a2ee46833a69d4b4d8aeef18975f3
 product: notion
 product_name: Notion
 record:
@@ -49,19 +49,20 @@ record:
   slug: top-teams-love-notion-ai
   source_release: notion-2025-05-13-https-www-notion-com-releases-2025-05-13-2fb69023
   source_type: notion_changelog
-  theme: collaboration
+  theme: developer-workflow
+  theme_resolution: semantic-boundary-review-v1
   title: Top teams love Notion AI
   type: change
 related_changes:
-- '[[Changes/Midjourney/2025-05-07-we-re-preparing-to-do-a-new-community-idea-ranking-activity-later-this-week-befo|Share
-  your ideas!]]'
-- '[[Changes/Descript/2025-05-09-this-patch-addresses-more-issues-related-to-project-collaboration-and-viewing-pr|This
-  patch addresses more issues related to project collaboration and viewing projects]]'
-- '[[Changes/Lovable/2025-05-09-project-visibility-settings-have-returned-to-team-workspaces-but-will-be-disable|Project
-  visibility settings have returned to team workspaces, but will be disabled for now]]'
+- '[[Changes/Cline/2025-05-03-2-developer-workflow-changes-in-v3-14-0|2 Developer
+  Workflow changes in v3.14.0]]'
+- '[[Changes/Aider/2025-05-09-5-developer-workflow-changes-in-v0-83-0|5 Developer
+  Workflow changes in v0.83.0]]'
+- '[[Changes/Cline/2025-05-10-add-ability-to-generate-commit-message-via-cline-thanks-zapp88|Add
+  ability to generate commit message via cline (Thanks zapp88!)]]'
 source_release: '[[Releases/Notion/notion-2025-05-13-https-www-notion-com-releases-2025-05-13-2fb69023|notion-2025-05-13-https-www-notion-com-releases-2025-05-13-2fb69023]]'
 source_type: notion_changelog
-theme: collaboration
+theme: developer-workflow
 title: Top teams love Notion AI
 type: change
 ---
@@ -69,7 +70,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # Top teams love Notion AI
 
-**Notion** · 2025-05-13 · [[Themes/collaboration|Collaboration]] · Launch · [Official source](https://www.notion.com/releases/2025-05-13) · from [[Releases/Notion/notion-2025-05-13-https-www-notion-com-releases-2025-05-13-2fb69023|Notion 2.51: AI Meeting Notes, Enterprise Search & more]]
+**Notion** · 2025-05-13 · [[Themes/developer-workflow|Developer Workflow]] · Launch · [Official source](https://www.notion.com/releases/2025-05-13) · from [[Releases/Notion/notion-2025-05-13-https-www-notion-com-releases-2025-05-13-2fb69023|Notion 2.51: AI Meeting Notes, Enterprise Search & more]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -97,16 +100,16 @@ type: change
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Collaboration
+## Nearby in Developer Workflow
 
-- Earlier: 2025-05-09 · Lovable · [[Changes/Lovable/2025-05-09-project-visibility-settings-have-returned-to-team-workspaces-but-will-be-disable|Project visibility settings have returned to team workspaces, but will be disabled for now]]
-- Later: 2025-05-14 · Granola · [[Changes/Granola/2025-05-14-introducing-the-next-chapter-for-granola-bringing-all-your-team-s-conversations|Granola 2.0: A second brain for your team]]
+- Earlier: 2025-05-10 · Cline · [[Changes/Cline/2025-05-10-add-ability-to-generate-commit-message-via-cline-thanks-zapp88|Add ability to generate commit message via cline (Thanks zapp88!)]]
+- Later: 2025-05-19 · Open WebUI · [[Changes/Open WebUI/2025-05-19-preview-button-for-code-artifacts-instantly-jump-from-an-html-code-block-to-its|📝 Preview Button for Code Artifacts]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

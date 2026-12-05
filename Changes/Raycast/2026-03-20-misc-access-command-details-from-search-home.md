@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: bb71d0ce279ab505ea8354380a1ebe224258eb17f892be25d70bd178a0184c69
+machine_hash: 6e51a608ea6de3d3b6c119da98d727879cd34aa6ad661f3c5f8246f1fe5bb4b5
 product: raycast
 product_name: Raycast
 record:
@@ -59,6 +59,8 @@ type: change
 # Misc: Access command details from search/home
 
 **Raycast** · 2026-03-20 · [[Themes/developer-workflow|Developer Workflow]] · [Official source](https://www.raycast.com/changelog/ios/1-2-9) · from [[Releases/Raycast/raycast-2026-03-20-ios-1-2-9-922b6f5d|Raycast ios 1.2.9]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -84,7 +86,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
+- Earliest classified record in the tracked set (unreviewed): 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

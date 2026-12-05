@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: launch
-machine_hash: 4c6708d06d0ccfa2461b0d761f2033386e45063a5af7aa2f6676b644ee4d09f2
+machine_hash: 86d4a5d7f807c946706f5b2d1f290109d4c46a4dc4089102df8083c77cdc626e
 product: heygen
 product_name: HeyGen
 record:
@@ -66,6 +66,8 @@ type: change
 # Governance for admins
 
 **HeyGen** · 2026-09-04 · [[Themes/enterprise-admin|Enterprise and Administration]] · Launch · [Official source](https://heygen.noticeable.news/publications/september-2026-enterprise-releases) · from [[Releases/HeyGen/heygen-2026-09-04-https-heygen-noticeable-news-publications-september-2026-enterpr-39d060a6|September 2026 Enterprise Releases]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -106,7 +108,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
+- Earliest classified record in the tracked set (unreviewed): 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

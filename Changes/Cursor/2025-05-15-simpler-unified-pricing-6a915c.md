@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: pricing
-machine_hash: 8f02b7aa6fe14520564e009204fa3956ae59adfa38b0da7ef7cf2779ae578711
+machine_hash: a5a26bc08be806470e1102ace92394ece0496e378f8f3898167ae0fc1d2f6c64
 product: cursor
 product_name: Cursor
 record:
@@ -53,6 +53,13 @@ record:
   source_release: cursor-2025-05-15-0-50-https-cursor-com-changelog-0-50-dc290998
   source_type: cursor_changelog
   theme: pricing-model
+  theme_review:
+    rationale: 'Capability evidence also supports this primary theme: Unify ordinary
+      usage into request-based pricing while Max mode uses token-based pricing.'
+    reviewed_on: '2026-11-10'
+    reviewer: Codex · archived-evidence semantic review
+    source_sha256: 94c1851b2e1079797b1a442c9dae3bdb56a327bbdf0a09cd73b0612d5d7345dd
+    theme: pricing-model
   title: Simpler, unified pricing
   type: change
 related_changes:
@@ -72,6 +79,8 @@ type: change
 # Simpler, unified pricing
 
 **Cursor** · 2025-05-15 · [[Themes/pricing-model|Pricing Model]] · Pricing · [Official source](https://cursor.com/changelog/0-50) · from [[Releases/Cursor/cursor-2025-05-15-0-50-https-cursor-com-changelog-0-50-dc290998|Simplified Pricing, Background Agent and Refreshed Inline Edit]]
+
+Theme classification reviewed: 2026-11-10 · Codex · archived-evidence semantic review. This is not a capability launch-date review.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -111,7 +120,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

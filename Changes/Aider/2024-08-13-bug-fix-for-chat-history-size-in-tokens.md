@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 83a895c2b717bcce01608012c9c57842e89c0767b75ed69ff371d281b6d809f4
+machine_hash: 921276a2cf91adef76f35cacad061d24444d9ffe823da6133c6becfdb966b2b4
 product: aider
 product_name: Aider
 record:
@@ -57,6 +57,8 @@ type: change
 # Bug fix for chat history size in `/tokens`
 
 **Aider** · 2024-08-13 · [[Themes/context-window|Context Window]] · [Official source](https://github.com/Aider-AI/aider/releases/tag/v0.50.0) · from [[Releases/Aider/aider-2024-08-13-v0-50-0-github-170044522-4391dc3d|Aider v0.50.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -85,7 +87,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

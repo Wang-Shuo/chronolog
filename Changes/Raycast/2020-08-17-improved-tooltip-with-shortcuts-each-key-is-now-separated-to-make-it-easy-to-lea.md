@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: e7b990bc7e9f13a62ccf4a9bdd4287c51fb32781c0d90419b01671c72c4d7a37
+machine_hash: b07dcfc22352bbe902188afe0b1c84e35c997a55da759513279e0ad3d866ae69
 product: raycast
 product_name: Raycast
 record:
@@ -44,10 +44,11 @@ record:
   title: Improved tooltip with shortcuts
   type: change
 related_changes:
-- '[[Changes/Descript/2020-07-07-clicking-in-timeline-will-cancel-range-selection|Timeline]]'
-- '[[Changes/Notion/2020-07-28-streamlined-onboarding-for-users-joining-a-workspace-via-invite-link|Streamlined
-  onboarding for users joining a workspace via invite link]]'
 - '[[Changes/Raycast/2020-08-03-preferences|Preferences]]'
+- '[[Changes/Raycast/2020-08-03-new-the-update-flow-got-nicely-integrated-in-raycast-new-updates-show-up-on-the|New:
+  The update flow got nicely integrated in Raycast]]'
+- '[[Changes/Raycast/2020-08-03-improvement-better-performance-and-indexing-of-the-root-search-including-a-smart|Improvement:
+  Better performance and indexing of the root search, including a smarter…]]'
 source_release: '[[Releases/Raycast/raycast-2020-08-17-macos-v1-0-23-0-33dd6f01|raycast-2020-08-17-macos-v1-0-23-0-33dd6f01]]'
 source_type: raycast_changelog
 theme: interface-experience
@@ -59,6 +60,8 @@ type: change
 # Improved tooltip with shortcuts
 
 **Raycast** · 2020-08-17 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://www.raycast.com/changelog/macos-v1/0-23-0) · from [[Releases/Raycast/raycast-2020-08-17-macos-v1-0-23-0-33dd6f01|Raycast macos-v1 0.23.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -72,7 +75,7 @@ type: change
 
 - [[Changes/Raycast/2020-08-17-quick-actions-got-more-responsive-in-jira-lists-to-allow-faster-transitioning-of|Quick actions got more responsive in Jira lists to allow faster transitioning…]] · Reliability and Performance
 - [[Changes/Raycast/2020-08-17-added-login-for-jira-via-the-preferences-window|Added login for Jira via the preferences window]] · Account and Access
-- [[Changes/Raycast/2020-08-17-smarter-root-search|Smarter Root Search]] · Apps and Integrations
+- [[Changes/Raycast/2020-08-17-smarter-root-search|Smarter Root Search]] · Interface Experience
 - [[Changes/Raycast/2020-08-17-jira-epics-sub-tasks-and-custom-fields|Jira: Epics, sub-tasks and custom fields]] · Apps and Integrations
 - [[Changes/Raycast/2020-08-17-2-other-changes-in-raycast-macos-v1-0-23-0|2 other changes in Raycast macos-v1 0.23.0]] · Other changes
 <!-- chronolog:end -->
@@ -80,14 +83,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Interface Experience
 
-- Earlier: 2020-08-03 · Raycast · [[Changes/Raycast/2020-08-03-preferences|Preferences]]
+- Earlier: 2020-08-03 · Raycast · [[Changes/Raycast/2020-08-03-improvement-better-performance-and-indexing-of-the-root-search-including-a-smart|Improvement: Better performance and indexing of the root search, including a smarter…]]
 - Later: 2020-08-18 · Notion · [[Changes/Notion/2020-08-18-switch-between-your-work-account-personal-account-use-notion-with-multiple-email|Switch between your work account & personal account 🔄 Use Notion with multiple emails?]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

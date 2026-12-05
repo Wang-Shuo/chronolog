@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: bad6ec41ee68bc77ddfbcde73c58da52100eb2590b7373a1458609f55f4406b7
+machine_hash: d04326f90ea1b75f1d514b260924ba750db41ce66003e6175fb971fdeebed3c6
 product: opencode
 product_name: OpenCode
 record:
@@ -67,6 +67,8 @@ type: change
 # Core Don't fetch models.dev on completion
 
 **OpenCode** · 2026-02-19 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://opencode.ai/changelog/v1.2.7) · from [[Releases/OpenCode/opencode-2026-02-19-v1-2-7-da02ddd2|v1.2.7]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -101,7 +103,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

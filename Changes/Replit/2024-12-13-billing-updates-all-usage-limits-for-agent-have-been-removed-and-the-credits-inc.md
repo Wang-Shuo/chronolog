@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: policy
-machine_hash: 25916e41f61a25d8b7a1766d5fee1bea6d2fcb869a173b5e507bd45d17ec5009
+machine_hash: f6f0bc480ca9dde2caca635849d10e16f44a9587f303c8fa660f299bbb7d92d9
 product: replit
 product_name: Replit
 record:
@@ -73,6 +73,8 @@ type: change
 # **Billing updates:** All usage limits for Agent have been removed, and the credits…
 
 **Replit** · 2024-12-13 · [[Themes/pricing-model|Pricing Model]] · Policy · [Official source](https://docs.replit.com/updates/2024/12/13/changelog) · from [[Releases/Replit/replit-2024-12-13-2024-12-13-bc147372|Replit updates — 2024-12-13]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -105,7 +107,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

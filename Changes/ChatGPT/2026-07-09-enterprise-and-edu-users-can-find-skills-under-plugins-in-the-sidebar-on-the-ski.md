@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: b86d786c08fef7a9dc8027f5e393272b797b8fcadaacb433287542783709bdde
+machine_hash: c73d202e4a0eb0db74846800c0e27c495f7b299ecc508668e5a62ec4be09243c
 product: chatgpt
 product_name: ChatGPT
 record:
@@ -74,6 +74,8 @@ type: change
 # Skills are now generally available
 
 **ChatGPT** · 2026-07-09 · [[Themes/apps-integrations|Apps and Integrations]] · Launch · [Official source](https://help.openai.com/en/articles/6825453-chatgpt-release-notes#skills-are-now-generally-available) · from [[Releases/ChatGPT/chatgpt-2026-07-09-skills-are-now-generally-available-24f58f9d|Skills are now generally available]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -96,7 +98,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

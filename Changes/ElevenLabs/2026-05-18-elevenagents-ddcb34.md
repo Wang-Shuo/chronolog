@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: launch
-machine_hash: 7ec248bcfa33939b484fc64c9e61f5d68d46a460861b3eb44e2eeb179d975432
+machine_hash: 492d72b55492a2e82822fa3c6837fdf8dbf925e0f9b370f6964c43822094a786
 product: elevenlabs
 product_name: ElevenLabs
 record:
@@ -80,6 +80,8 @@ type: change
 # ElevenAgents
 
 **ElevenLabs** · 2026-05-18 · [[Themes/agent-mode|Agent Mode]] · Launch · [Official source](https://elevenlabs.io/docs/changelog/2026/5/18) · from [[Releases/ElevenLabs/elevenlabs-2026-05-18-2026-05-18-640aaf83|ElevenLabs updates — 2026-05-18]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -100,11 +102,10 @@ type: change
 ## Also in this release
 
 - [[Changes/ElevenLabs/2026-05-18-elevenagents|ElevenAgents]] · Agent Mode
-- [[Changes/ElevenLabs/2026-05-18-ios-sdk|iOS SDK]] · Mobile and Desktop
+- [[Changes/ElevenLabs/2026-05-18-ios-sdk|iOS SDK]] · Voice and Audio
 - [[Changes/ElevenLabs/2026-05-18-javascript-sdk|JavaScript SDK]] · Voice and Audio
 - [[Changes/ElevenLabs/2026-05-18-voice-isolator|Voice Isolator]] · Voice and Audio
 - [[Changes/ElevenLabs/2026-05-18-python-sdk|Python SDK]] · Voice and Audio
-- [[Changes/ElevenLabs/2026-05-18-sdk-releases|SDK Releases]] · Apps and Integrations
 - [[Changes/ElevenLabs/2026-05-18-voice-isolator-f9327f|Voice Isolator]] · Voice and Audio
 <!-- chronolog:end -->
 
@@ -112,13 +113,13 @@ type: change
 ## Nearby in Agent Mode
 
 - Earlier: 2026-05-18 · Cursor · [[Changes/Cursor/2026-05-18-composer-2-5-is-now-available-in-cursor|Composer 2.5 is now available in Cursor]]
-- Later: 2026-05-18 · Lovable · [[Changes/Lovable/2026-05-18-build-and-plan-mode-switch|Build and Plan mode switch]]
+- Later: 2026-05-18 · Lovable · [[Changes/Lovable/2026-05-18-lovable-mobile-app|Lovable mobile app]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

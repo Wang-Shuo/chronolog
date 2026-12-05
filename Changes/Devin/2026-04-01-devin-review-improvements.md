@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 91fcb961cdcf6896ae951b7c00b518e9ff4bb6092b21685eac41e6507129315d
+machine_hash: a0c9ca83f55a812831b7db5be902dc625fa2380a2e3593aed4bb3c80122dcc91
 product: devin
 product_name: Devin
 record:
@@ -61,6 +61,8 @@ type: change
 # Devin Review Improvements
 
 **Devin** · 2026-04-01 · [[Themes/reliability-performance|Reliability and Performance]] · Launch · [Official source](https://docs.devin.ai/release-notes/2026) · from [[Releases/Devin/devin-2026-04-01-2026-04-01-d4336c3f|Devin updates — 2026-04-01]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -72,7 +74,7 @@ type: change
 <!-- chronolog:begin region="context" -->
 ## Also in this release
 
-- [[Changes/Devin/2026-04-01-add-or-create-team|Add or Create Team]] · Collaboration
+- [[Changes/Devin/2026-04-01-add-or-create-team|Add or Create Team]] · Apps and Integrations
 - [[Changes/Devin/2026-04-01-slack-thread-permissions|Slack Thread Permissions]] · Apps and Integrations
 - [[Changes/Devin/2026-04-01-pr-resuming|PR Resuming]] · Developer Workflow
 - [[Changes/Devin/2026-04-01-ghes-improvements|GHES Improvements]] · Enterprise and Administration
@@ -94,7 +96,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

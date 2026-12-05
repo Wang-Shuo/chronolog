@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 9c46519af836b8f37c520dc39cc71781f66f6509479058acd1d0550f1a8e9742
+machine_hash: 534d9f18904e351259c43d7145c5f36e4e83d49260fef32a77684ecb88236752
 product: cursor
 product_name: Cursor
 record:
@@ -64,6 +64,8 @@ type: change
 # UPDATE (0.20.1-0.20.2): We added TLDRs to make it easier to sort through the bugs…
 
 **Cursor** · 2023-12-16 · [[Themes/editor-experience|Editor Experience]] · [Official source](https://cursor.com/changelog/0-20-0) · from [[Releases/Cursor/cursor-2023-12-16-0-20-0-https-cursor-com-changelog-0-20-0-fecb080e|Copilot++, @ previews, AI Review]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -90,7 +92,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

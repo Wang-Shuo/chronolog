@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: bf427909d7df2075a3c836a112760f545a35aba3e365dc13ea7c8ad35ba17878
+machine_hash: fc6ec812e277e4349acbb95364a2aa376c74435d619154e19af900b35a36a94e
 product: descript
 product_name: Descript
 record:
@@ -72,6 +72,8 @@ type: change
 # Speaker Labeling Update Coming Soon
 
 **Descript** · 2024-05-07 · [[Themes/interface-experience|Interface Experience]] · Launch · [Official source](https://feedback.descript.com/changelog/release-version-89) · from [[Releases/Descript/descript-2024-05-07-6639688fc538719941900dd8-db121035|Release Version 89]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -99,7 +101,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

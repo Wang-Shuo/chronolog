@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 1d0c931a80c0cb08efe454c9f9b6ad3e31e2d052e5a6dfa376260b0c91426095
+machine_hash: c6fda97f0e230dafa4c5d003d06c97e9f181cd4a1f120935a367c058a7995b3a
 product: open-webui
 product_name: Open WebUI
 record:
@@ -66,6 +66,8 @@ type: change
 # **📚 Inline Citations for RAG Results**
 
 **Open WebUI** · 2024-11-22 · [[Themes/file-data|Files and Data]] · [Official source](https://github.com/open-webui/open-webui/releases/tag/v0.4.3) · from [[Releases/Open WebUI/open-webui-2024-11-22-v0-4-3-github-186798959-e5255b40|v0.4.3]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -91,7 +93,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-in-document-export-there-s-a-field-where-the-user-can-add-the-number-of-seconds|Timecode offset]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-in-document-export-there-s-a-field-where-the-user-can-add-the-number-of-seconds|Timecode offset]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

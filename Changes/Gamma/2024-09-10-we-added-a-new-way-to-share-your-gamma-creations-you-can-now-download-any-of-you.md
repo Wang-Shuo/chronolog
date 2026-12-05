@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: f2697fb267f5ae15f0b15296154cfdb3964bcccb58d354254124cefe363591be
+machine_hash: 16cde06f7193854dc54cabd03e02eb091c916a37e42334b7c5881122c0611104
 product: gamma
 product_name: Gamma
 record:
@@ -65,6 +65,8 @@ type: change
 # We added a new way to share your Gamma creations
 
 **Gamma** · 2024-09-10 · [[Themes/collaboration|Collaboration]] · [Official source](https://ideas.gamma.app/changelog/export-all-cards-as-pngs) · from [[Releases/Gamma/gamma-2024-09-10-66df49fa1244181269884530-39be8dbb|Export all cards as PNGs]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -91,7 +93,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
+- Earliest classified record in the tracked set (unreviewed): 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

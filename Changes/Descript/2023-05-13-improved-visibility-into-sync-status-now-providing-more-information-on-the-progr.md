@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 11c95ffc507d406f5b88d434810a6c9b35c1cc29425c0f3cfe6bac4fe5e3c8dc
+machine_hash: 97f2e95490fc0cc8dc6680f1d44f2b5541a7f35725bef744dc2d44f17075db22
 product: descript
 product_name: Descript
 record:
@@ -62,6 +62,8 @@ type: change
 # Improved visibility into sync status, now providing more information on the progress…
 
 **Descript** · 2023-05-13 · [[Themes/file-data|Files and Data]] · [Official source](https://feedback.descript.com/changelog/patch-release-6315) · from [[Releases/Descript/descript-2023-05-13-645f093754966409103dd189-383aee42|Patch Release 63.1.5]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -84,7 +86,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-in-document-export-there-s-a-field-where-the-user-can-add-the-number-of-seconds|Timecode offset]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-in-document-export-there-s-a-field-where-the-user-can-add-the-number-of-seconds|Timecode offset]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -8,7 +8,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 6ab3231974e28960c562f6add9461682a1062d6604179dc3e53dcafa18e643ba
+machine_hash: 115b32b937440805d5b639ae4b8fc161aea4820610d0e3d8b1df102f6392347e
 product: lovable
 product_name: Lovable
 record:
@@ -77,10 +77,10 @@ type: change
 - [[Changes/Lovable/2026-04-24-knowledge-and-content-app-connectors-fireflies-gemini-enterprise-wordpress|Knowledge and content app connectors: Fireflies, Gemini Enterprise, WordPress]] · Model Support
 - [[Changes/Lovable/2026-04-24-labs-tab-the-labs-tab-has-been-removed-from-settings-github-branch-switching-is|Labs tab. The Labs tab has been removed from settings]] · Editor Experience
 - [[Changes/Lovable/2026-04-24-productivity-app-connectors-google-workspace-microsoft-365|Productivity app connectors: Google Workspace, Microsoft 365]] · Apps and Integrations
-- [[Changes/Lovable/2026-04-24-saml-2-0-single-sign-on-for-your-apps|SAML 2.0 single sign-on for your apps]] · Apps and Integrations
+- [[Changes/Lovable/2026-04-24-saml-2-0-single-sign-on-for-your-apps|SAML 2.0 single sign-on for your apps]] · Account and Access
 - [[Changes/Lovable/2026-04-24-chat-connectors-sentry-mcp|Chat connectors: Sentry MCP]] · Apps and Integrations
 - [[Changes/Lovable/2026-04-24-workspace-provisioning|Workspace provisioning]] · Enterprise and Administration
-- [[Changes/Lovable/2026-04-24-lovable-desktop-app|Lovable desktop app]] · Mobile and Desktop
+- [[Changes/Lovable/2026-04-24-lovable-desktop-app|Lovable desktop app]] · Apps and Integrations
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->

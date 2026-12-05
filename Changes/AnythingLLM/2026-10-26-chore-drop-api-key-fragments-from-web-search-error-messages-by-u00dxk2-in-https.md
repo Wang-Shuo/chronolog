@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: d68b31496bfb9ecf6519dd61be695b6c991d708a93029e9145dab142d9eaf6cf
+machine_hash: a70f9e6e90066f988a12b3361f4e1faa13c773dbf55b15042602c73798965169
 product: anythingllm
 product_name: AnythingLLM
 record:
@@ -59,6 +59,8 @@ type: change
 # chore: drop API key fragments from web search error messages
 
 **AnythingLLM** · 2026-10-26 · [[Themes/search-browsing|Search and Browsing]] · [Official source](https://github.com/Mintplex-Labs/anything-llm/releases/tag/v1.19.0) · from [[Releases/AnythingLLM/anythingllm-2026-10-26-v1-19-0-github-422387962-7ad9a2a3|AnythingLLM v1.19.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -70,11 +72,11 @@ type: change
 <!-- chronolog:begin region="context" -->
 ## Also in this release
 
-- [[Changes/AnythingLLM/2026-10-26-2-context-window-changes-in-v1-19-0|2 Context Window changes in v1.19.0]] · Context Window
 - [[Changes/AnythingLLM/2026-10-26-6-model-support-changes-in-v1-19-0|6 Model Support changes in v1.19.0]] · Model Support
 - [[Changes/AnythingLLM/2026-10-26-apply-workspace-model-changes-to-agent-sessions-mid-thread-by-shatfield4-in-http|Apply workspace model changes to agent sessions mid-thread]] · Agent Mode
 - [[Changes/AnythingLLM/2026-10-26-support-mov-files-for-transcription-by-shatfield4-in-https-github-com-mintplex-l|Support .mov files for transcription]] · Voice and Audio
 - [[Changes/AnythingLLM/2026-10-26-2-files-and-data-changes-in-v1-19-0|2 Files and Data changes in v1.19.0]] · Files and Data
+- [[Changes/AnythingLLM/2026-10-26-2-context-window-changes-in-v1-19-0|2 other changes in v1.19.0]] · Other changes
 - [[Changes/AnythingLLM/2026-10-26-15-other-changes-in-v1-19-0|15 other changes in v1.19.0]] · Other changes
 <!-- chronolog:end -->
 
@@ -88,7 +90,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-05-28 · Descript · [[Changes/Descript/2020-05-28-added-ability-to-batch-delete-ignore-search-results|Added ability to batch delete/ignore search results]]
+- Earliest classified record in the tracked set (unreviewed): 2020-05-28 · Descript · [[Changes/Descript/2020-05-28-added-ability-to-batch-delete-ignore-search-results|Added ability to batch delete/ignore search results]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

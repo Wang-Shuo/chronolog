@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 35c5fed2c5278ba55ca01682e8f97fac77beb4d1fffa65984130573dfb3ed82e
+machine_hash: 55f85d3fe90f2eca06d71e0bbcbdefce3958fd75050e3e05c75d0e1daa40d01a
 product: cursor
 product_name: Cursor
 record:
@@ -46,11 +46,12 @@ record:
   title: Bugbot MCP Support
   type: change
 related_changes:
-- '[[Changes/ElevenLabs/2026-04-07-javascript-sdk|JavaScript SDK]]'
 - '[[Changes/GitHub Copilot CLI/2026-04-07-2-apps-and-integrations-changes-in-v1-0-21|2
   Apps and Integrations changes in v1.0.21]]'
 - '[[Changes/GitHub Copilot CLI/2026-04-07-azure-openai-byok-defaults-to-the-ga-versionless-v1-route-when-no-api-version-is|Azure
   OpenAI BYOK defaults to the GA versionless v1 route when no API version…]]'
+- '[[Changes/Microsoft 365 Copilot/2026-04-07-microsoft-365-copilot-chat-available-in-teams-chats-channels-and-meetings-window|Microsoft
+  365 Copilot Chat available in Teams chats, channels, and meetings…]]'
 source_release: '[[Releases/Cursor/cursor-2026-04-08-bugbot-learned-rules-and-mcp-support-https-cursor-com-changelog-cba7cd11|cursor-2026-04-08-bugbot-learned-rules-and-mcp-support-https-cursor-com-changelog-cba7cd11]]'
 source_type: cursor_changelog
 theme: apps-integrations
@@ -62,6 +63,8 @@ type: change
 # Bugbot MCP Support
 
 **Cursor** · 2026-04-08 · [[Themes/apps-integrations|Apps and Integrations]] · Launch · [Official source](https://cursor.com/changelog/04-08-26) · from [[Releases/Cursor/cursor-2026-04-08-bugbot-learned-rules-and-mcp-support-https-cursor-com-changelog-cba7cd11|Bugbot Learned Rules and MCP Support]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -82,14 +85,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Apps and Integrations
 
-- Earlier: 2026-04-07 · GitHub Copilot CLI · [[Changes/GitHub Copilot CLI/2026-04-07-azure-openai-byok-defaults-to-the-ga-versionless-v1-route-when-no-api-version-is|Azure OpenAI BYOK defaults to the GA versionless v1 route when no API version…]]
+- Earlier: 2026-04-07 · Microsoft 365 Copilot · [[Changes/Microsoft 365 Copilot/2026-04-07-microsoft-365-copilot-chat-available-in-teams-chats-channels-and-meetings-window|Microsoft 365 Copilot Chat available in Teams chats, channels, and meetings…]]
 - Later: 2026-04-08 · Devin · [[Changes/Devin/2026-04-08-mcp-marketplace-upgrades|MCP Marketplace Upgrades]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

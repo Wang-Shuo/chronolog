@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 53f4394796688aaaa0b6a966d37d468d29d6acfe8acfe3e8b1a60671d8a262b3
+machine_hash: 709c6bf463ebe92e731c49e839c6b2e11f1d288b3f1fdbb4edb4dc8b139da5f4
 product: claude-code
 product_name: Claude Code
 record:
@@ -46,8 +46,8 @@ record:
   title: 2 Safety and Privacy changes in v2.1.149
   type: change
 related_changes:
-- '[[Changes/Raycast/2026-05-20-permissions-fixed-an-issue-where-raycast-would-not-open-system-settings-when-req|Permissions:
-  Fixed an issue where Raycast would not open System Settings…]]'
+- '[[Changes/OpenCode/2026-05-20-core-invalid-opencode-permission-json-no-longer-crashes-startup|Core
+  Invalid OPENCODE_PERMISSION JSON no longer crashes startup]]'
 - '[[Changes/Claude/2026-05-21-claude-now-works-with-more-security-and-compliance-tools|Claude
   now works with more security and compliance tools]]'
 - '[[Changes/Codex CLI/2026-05-21-17-safety-and-privacy-changes-in-rust-v0-133-0|17
@@ -63,6 +63,8 @@ type: change
 # 2 Safety and Privacy changes in v2.1.149
 
 **Claude Code** · 2026-05-22 · [[Themes/safety-privacy|Safety and Privacy]] · Digest · [Official source](https://github.com/anthropics/claude-code/releases/tag/v2.1.149) · from [[Releases/Claude Code/claude-code-2026-05-22-v2-1-149-github-328077450-086ee33f|v2.1.149]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -94,7 +96,7 @@ Source: https://github.com/anthropics/claude-code/releases/tag/v2.1.149
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

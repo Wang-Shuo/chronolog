@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 6f73a454d630fc60bf6de4f148fdcea84b19f9d74517fa51a1eba3587966e524
+machine_hash: 6386d83a2be79a613882dc9aeddbbc5357f5bf37a548681e57eb697ff8ca9629
 product: notion
 product_name: Notion
 record:
@@ -67,6 +67,8 @@ type: change
 # Claude Opus 4.6, now in Notion
 
 **Notion** · 2026-02-09 · [[Themes/model-support|Model Support]] · [Official source](https://www.notion.com/releases/2026-02-09) · from [[Releases/Notion/notion-2026-02-09-https-www-notion-com-releases-2026-02-09-bcf9b675|Claude Opus 4.6, now in Notion]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -89,7 +91,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

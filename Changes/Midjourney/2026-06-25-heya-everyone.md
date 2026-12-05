@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 2d77e8dc2cb8438f9ae6147fe08ea727f2de05ffe9f041482684bfa37fff94b5
+machine_hash: 3903f7b03bbdde7f41bfcb33b502ee68d0de148f2ffdced3f0b9d2e13a876596
 product: midjourney
 product_name: Midjourney
 record:
@@ -65,6 +65,8 @@ type: change
 # Random styles in draft mode
 
 **Midjourney** · 2026-06-25 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://updates.midjourney.com/random-styles-in-draft-mode/) · from [[Releases/Midjourney/midjourney-2026-06-25-https-updates-midjourney-com-random-styles-in-draft-mode-c9f2f32e|Random styles in draft mode]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -91,7 +93,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

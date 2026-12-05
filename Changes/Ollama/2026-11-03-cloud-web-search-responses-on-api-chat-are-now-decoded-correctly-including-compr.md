@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 03e954d20f4b256f32a22b16e7578d5aad0fadb152686fb3d20a08911f51273e
+machine_hash: 840e46a2d131839e8b0ba1f3b256d69b718535ceca30aacdaec996ffad109802
 product: ollama
 product_name: Ollama
 record:
@@ -39,6 +39,12 @@ record:
   source_release: ollama-2026-11-03-v0-40-14-github-432169781-b3886e93
   source_type: github_releases
   theme: search-browsing
+  theme_review:
+    rationale: The archived excerpt supports this product/theme scope.
+    reviewed_on: '2026-11-10'
+    reviewer: Codex · archived-evidence semantic review
+    source_sha256: 479ae26679eb191afbc6f4aff2dcabef09fbd685d534497ceeebe4f159ddf0a1
+    theme: search-browsing
   title: Cloud web search responses on `/api/chat` are now decoded correctly, including…
   type: change
 related_changes:
@@ -59,6 +65,8 @@ type: change
 # Cloud web search responses on `/api/chat` are now decoded correctly, including…
 
 **Ollama** · 2026-11-03 · [[Themes/search-browsing|Search and Browsing]] · [Official source](https://github.com/ollama/ollama/releases/tag/v0.40.14) · from [[Releases/Ollama/ollama-2026-11-03-v0-40-14-github-432169781-b3886e93|v0.40.14]]
+
+Theme classification reviewed: 2026-11-10 · Codex · archived-evidence semantic review. This is not a capability launch-date review.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -85,7 +93,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-05-28 · Descript · [[Changes/Descript/2020-05-28-added-ability-to-batch-delete-ignore-search-results|Added ability to batch delete/ignore search results]]
+- Earliest classified record in the tracked set (unreviewed): 2020-05-28 · Descript · [[Changes/Descript/2020-05-28-added-ability-to-batch-delete-ignore-search-results|Added ability to batch delete/ignore search results]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

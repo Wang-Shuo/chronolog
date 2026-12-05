@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 88b4520f6ad5e2508e38a5100a5999de6363bf544920f3a55e01749cd9b9ad52
+machine_hash: d40351ddbc5f8c97ba467b8b2acbbda889988663dc64dd7466ca04fd7a8e5c70
 product: chatgpt
 product_name: ChatGPT
 record:
@@ -52,10 +52,10 @@ record:
   title: Applications are now open to labs at U.S. universities
   type: change
 related_changes:
+- "[[Changes/Open WebUI/2026-10-14-translated-model-prompt-suggestions-editing-the-prompt-suggestions-of-a-model-th|\U0001F4AC
+  Translated model prompt suggestions. Editing the prompt suggestions of a model…]]"
 - "[[Changes/Open WebUI/2026-10-14-scim-cannot-delete-admins-an-identity-provider-can-no-longer-delete-administrato|\U0001F46E
   SCIM cannot delete admins. An identity provider can no longer delete…]]"
-- '[[Changes/Qoder/2026-10-14-locked-use-beta-on-macos-14-4-or-later-enable-locked-use-in-settings-computer-us|Locked
-  use (Beta)]]'
 - '[[Changes/Superwhisper/2026-10-14-improved-paste-reliability-notification-when-attempting-to-paste-into-apps-runni|Improved
   paste reliability + notification when attempting to paste into apps running…]]'
 source_release: '[[Releases/ChatGPT/chatgpt-2026-10-15-applications-for-the-rosalind-academic-plan-b85717ef|chatgpt-2026-10-15-applications-for-the-rosalind-academic-plan-b85717ef]]'
@@ -69,6 +69,8 @@ type: change
 # Applications are now open to labs at U.S. universities
 
 **ChatGPT** · 2026-10-15 · [[Themes/enterprise-admin|Enterprise and Administration]] · [Official source](https://help.openai.com/en/articles/6825453-chatgpt-release-notes#applications-for-the-rosalind-academic-plan) · from [[Releases/ChatGPT/chatgpt-2026-10-15-applications-for-the-rosalind-academic-plan-b85717ef|Applications for the Rosalind Academic Plan]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -93,7 +95,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
+- Earliest classified record in the tracked set (unreviewed): 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

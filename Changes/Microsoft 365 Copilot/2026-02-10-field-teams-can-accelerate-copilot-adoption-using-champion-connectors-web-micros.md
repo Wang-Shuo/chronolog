@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 74620cb06be99ac879a208ce3acb1e0e506a1233da66f862b14d8d46920f63d6
+machine_hash: 63e90821b531b53cbe041c2ba61bc8e4effb26a2c1084d1be483ebc431455833
 product: microsoft-365-copilot
 product_name: Microsoft 365 Copilot
 record:
@@ -43,7 +43,8 @@ record:
   title: Field teams can accelerate Copilot adoption using champion connectors…
   type: change
 related_changes:
-- '[[Changes/ElevenLabs/2026-02-09-sdk-releases|SDK Releases]]'
+- '[[Changes/GitHub Copilot CLI/2026-02-07-4-apps-and-integrations-changes-in-v0-0-406|4
+  Apps and Integrations changes in v0.0.406]]'
 - '[[Changes/Gemini CLI/2026-02-10-7-apps-and-integrations-changes-in-v0-28-0|7 Apps
   and Integrations changes in v0.28.0]]'
 - '[[Changes/Microsoft 365 Copilot/2026-02-10-more-frequent-ticket-status-updates-for-the-servicenow-tickets-copilot-connector|More
@@ -59,6 +60,8 @@ type: change
 # Field teams can accelerate Copilot adoption using champion connectors…
 
 **Microsoft 365 Copilot** · 2026-02-10 · [[Themes/apps-integrations|Apps and Integrations]] · Launch · [Official source](https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes#february-10-2026) · from [[Releases/Microsoft 365 Copilot/microsoft-365-copilot-2026-02-10-2026-02-10-f68cbb6a|Microsoft 365 Copilot updates — 2026-02-10]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -89,7 +92,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

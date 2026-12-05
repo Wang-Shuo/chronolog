@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 0f53a3fa1457c5b597ca95a8bcc7ab18fcc6906689678caa0cc7332068eab9f4
+machine_hash: 6c111b0043d14c78127f3d08e1ca4668b914113c1269325f23c8bdc4f77c1c48
 product: opencode
 product_name: OpenCode
 record:
@@ -62,6 +62,8 @@ type: change
 # 3 Agent Mode changes in v1.1.37
 
 **OpenCode** · 2026-01-28 · [[Themes/agent-mode|Agent Mode]] · Digest · [Official source](https://opencode.ai/changelog/v1.1.37) · from [[Releases/OpenCode/opencode-2026-01-28-v1-1-37-997d5baa|v1.1.37]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -103,7 +105,7 @@ Source: https://opencode.ai/changelog/v1.1.37
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

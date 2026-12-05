@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: pricing
-machine_hash: 9f4ee3b86dd900434de55e438cc98a77c84951d9598dbb90b1ca7279b45bf178
+machine_hash: f6cd1299fb298fdd500a837c9d4bd2802a4ba87c5df59ecbc1e1c09b486feb35
 product: manus
 product_name: Manus
 record:
@@ -59,6 +59,8 @@ type: change
 # More value, more flexibility
 
 **Manus** · 2025-05-11 · [[Themes/pricing-model|Pricing Model]] · Pricing · [Official source](https://www.manus.im/updates) · from [[Releases/Manus/manus-2025-05-11-vyg8gncichygagygbwqajc-c152fe75|Introducing additional free access to Manus]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -84,7 +86,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

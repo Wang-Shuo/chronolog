@@ -2,8 +2,8 @@
 changes_count: 1
 date: '2026-09-17'
 description: 'Runway release Runway MCP for Grok Bot on 2026-09-17: 1 tracked change
-  across Video Generation'
-machine_hash: 229d8e36b11c6731e756b9faabe0c2917243d92133a36280e361798e348b417e
+  across Account and Access'
+machine_hash: a4f41c24213d945884265267b4d203ca36f07d66a65ddace3a155e150795f849
 product: runway
 product_name: Runway
 record:
@@ -44,5 +44,5 @@ Tracked 1 card from 1 candidate line.
 
 ## Change Cards
 <!-- chronolog:begin region="cards" -->
-- [[Changes/Runway/2026-09-17-runway-is-now-available-as-a-plugin-in-grok-bot-sign-in-with-your-runway-account|Runway MCP for Grok Bot]] · Video Generation · Launch
+- [[Changes/Runway/2026-09-17-runway-is-now-available-as-a-plugin-in-grok-bot-sign-in-with-your-runway-account|Runway MCP for Grok Bot]] · Account and Access · Launch
 <!-- chronolog:end -->

@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: launch
-machine_hash: 85ab931e395a6fb4d484b0ee0448babc46cebcbf9689996e13b13983cfbdbee1
+machine_hash: 2039887bc5a178e80eac24036bb30133521f325af8c3067109dd8375e355b7f7
 product: replit
 product_name: Replit
 record:
@@ -65,11 +65,12 @@ record:
   title: Introducing Replit Agent 4
   type: change
 related_changes:
+- '[[Changes/OpenCode/2026-03-12-core-improve-skill-presentation-to-agent-to-increase-likelihood-of-skill-invocat|Core
+  Improve skill presentation to agent to increase likelihood of skill invocations]]'
 - '[[Changes/GitHub Copilot CLI/2026-03-13-send-follow-up-messages-to-background-agents-with-the-write-agent-tool-for-multi|Send
   follow-up messages to background agents with the write_agent tool…]]'
 - '[[Changes/HeyGen/2026-03-13-you-can-now-select-a-style-before-generating-a-video-in-video-agent-giving-you-c|Select
   a Style before generating a video in Video Agent, giving you control over…]]'
-- '[[Changes/Replit/2026-03-13-agent|Agent]]'
 source_release: '[[Releases/Replit/replit-2026-03-13-2026-03-13-934442d3|replit-2026-03-13-2026-03-13-934442d3]]'
 source_type: replit_changelog
 theme: agent-mode
@@ -81,6 +82,8 @@ type: change
 # Introducing Replit Agent 4
 
 **Replit** · 2026-03-13 · [[Themes/agent-mode|Agent Mode]] · Launch · [Official source](https://docs.replit.com/updates/2026/03/13/changelog) · from [[Releases/Replit/replit-2026-03-13-2026-03-13-934442d3|Replit updates — 2026-03-13]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -106,9 +109,7 @@ type: change
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="context" -->
-## Also in this release
 
-- [[Changes/Replit/2026-03-13-agent|Agent]] · Agent Mode
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
@@ -121,7 +122,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

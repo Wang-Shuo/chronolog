@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 886f526827441f7a8355e98caf407527dc7890d44f898a585890c6ea423b7183
+machine_hash: b6ac4e942a3ccfd940940d35a22327cd9b835c0e180ae96be10a342fb057dfe9
 product: replit
 product_name: Replit
 record:
@@ -62,6 +62,8 @@ type: change
 # RevenueCat App Store Connect sync
 
 **Replit** · 2026-04-10 · [[Themes/apps-integrations|Apps and Integrations]] · Launch · [Official source](https://docs.replit.com/updates/2026/04/10/changelog) · from [[Releases/Replit/replit-2026-04-10-2026-04-10-5fcce17c|Replit updates — 2026-04-10]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -75,7 +77,6 @@ type: change
 
 - [[Changes/Replit/2026-04-10-past-invoices-in-usage-page|Past invoices in usage page]] · Pricing Model
 - [[Changes/Replit/2026-04-10-choose-where-your-app-runs-with-publishing-geography|Choose where your app runs with publishing geography]] · Reliability and Performance
-- [[Changes/Replit/2026-04-10-agent|Agent]] · Agent Mode
 - [[Changes/Replit/2026-04-10-connectors-available-on-all-paid-plans|Connectors available on all paid plans]] · Apps and Integrations
 - [[Changes/Replit/2026-04-10-databricks-apps-integration|Databricks Apps integration]] · Apps and Integrations
 - [[Changes/Replit/2026-04-10-razorpay-payments-for-india|Razorpay payments for India]] · Pricing Model
@@ -93,7 +94,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

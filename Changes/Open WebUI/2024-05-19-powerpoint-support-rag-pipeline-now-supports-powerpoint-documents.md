@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 28f756250dd519e26c4bafdd5f629c072a745b44c6ecb13e7cee7655588d41e3
+machine_hash: 8a460fd38cc1af99dd070670be6facfa2587f362aa1c8206ab38c133719d10d8
 product: open-webui
 product_name: Open WebUI
 record:
@@ -62,6 +62,8 @@ type: change
 # **🖥️ PowerPoint Support**: RAG pipeline now supports PowerPoint documents
 
 **Open WebUI** · 2024-05-19 · [[Themes/file-data|Files and Data]] · [Official source](https://github.com/open-webui/open-webui/releases/tag/v0.1.125) · from [[Releases/Open WebUI/open-webui-2024-05-19-v0-1-125-github-156427993-5af04c15|v0.1.125]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -90,7 +92,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-in-document-export-there-s-a-field-where-the-user-can-add-the-number-of-seconds|Timecode offset]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-in-document-export-there-s-a-field-where-the-user-can-add-the-number-of-seconds|Timecode offset]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

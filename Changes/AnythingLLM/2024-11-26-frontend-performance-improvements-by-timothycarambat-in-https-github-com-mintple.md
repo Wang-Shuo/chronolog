@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 1420762ee2c6cc2ad2cb438d2cb9b5dad31a6b6d3dde2ee7e7069bb90f66cd90
+machine_hash: 546641658877e0fc47c11444ee08abe6cd592fb361d87d25bfaf1838e225f4cc
 product: anythingllm
 product_name: AnythingLLM
 record:
@@ -58,6 +58,8 @@ type: change
 # Frontend performance improvements
 
 **AnythingLLM** · 2024-11-26 · [[Themes/reliability-performance|Reliability and Performance]] · [Official source](https://github.com/Mintplex-Labs/anything-llm/releases/tag/v1.3.0) · from [[Releases/AnythingLLM/anythingllm-2024-11-26-v1-3-0-github-187632039-78d2a6b9|AnythingLLM v1.3.0  /  UI overhaul + Community Hub is live]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -89,7 +91,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

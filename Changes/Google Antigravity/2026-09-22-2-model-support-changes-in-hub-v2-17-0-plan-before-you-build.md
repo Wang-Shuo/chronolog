@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: a583f12bc598d8f7fa4f0ddb0ed19fff9bbebf4f38a78f7ffa7de6119f32ab00
+machine_hash: 68d442d8a9d64bc32a568d573e3114ee6fba40303690d8e7966dd6c66153d791
 product: google-antigravity
 product_name: Google Antigravity
 record:
@@ -66,6 +66,8 @@ type: change
 # 2 Model Support changes in HUB v2.17.0 — Plan before you build
 
 **Google Antigravity** · 2026-09-22 · [[Themes/model-support|Model Support]] · Digest · [Official source](https://antigravity.google/releases?tab=hub&version=2.17.0) · from [[Releases/Google Antigravity/google-antigravity-2026-09-22-rel-hub-2-17-0-0461611e|HUB v2.17.0 — Plan before you build]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -99,7 +101,7 @@ Source: https://antigravity.google/releases?tab=hub&version=2.17.0
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

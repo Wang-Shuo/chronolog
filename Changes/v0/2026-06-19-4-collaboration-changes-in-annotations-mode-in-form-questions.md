@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 047a3071ab98e7c278d548f750cf55854e78fbcbbcea38f48e5edc7bff4808db
+machine_hash: b1bddc03bb9165948f9d5e9ef92221c0826c391851cb6de549c54851b51a333e
 product: v0
 product_name: v0
 record:
@@ -66,6 +66,8 @@ type: change
 # 4 Collaboration changes in Annotations mode, in-form questions…
 
 **v0** · 2026-06-19 · [[Themes/collaboration|Collaboration]] · Digest · [Official source](https://v0.app/changelog#2026-06-19) · from [[Releases/v0/v0-2026-06-19-2026-06-19-ff036602|Annotations mode, in-form questions, and wallet checkout]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,7 +88,7 @@ Source: https://v0.app/changelog#2026-06-19
 ## Also in this release
 
 - [[Changes/v0/2026-06-19-responding-to-an-agent-prompt-for-an-environment-variable-permission-question-or|Responding to an agent prompt for an environment variable, permission, question…]] · Safety and Privacy
-- [[Changes/v0/2026-06-19-annotations-mode-lets-you-click-elements-in-the-preview-to-drop-numbered-comment|Annotations mode lets you click elements in the preview to drop numbered comments…]] · Agent Mode
+- [[Changes/v0/2026-06-19-annotations-mode-lets-you-click-elements-in-the-preview-to-drop-numbered-comment|Annotations mode lets you click elements in the preview to drop numbered comments…]] · Interface Experience
 - [[Changes/v0/2026-06-19-removed-the-enhance-prompt-button-from-the-composer-since-the-models-ask-clarify|Removed the Enhance Prompt button from the composer, since the models ask clarifying…]] · Model Support
 - [[Changes/v0/2026-06-19-anonymous-users-opening-a-shared-or-public-chat-are-no-longer-redirected-to-sign|Anonymous users opening a shared or public chat are no longer redirected to sign…]] · Account and Access
 - [[Changes/v0/2026-06-19-inspect-on-vercel-and-analytics-stay-disabled-until-a-deployment-has-an-inspecto|Inspect on Vercel and Analytics stay disabled until a deployment has an inspector…]] · Editor Experience
@@ -105,7 +107,7 @@ Source: https://v0.app/changelog#2026-06-19
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
+- Earliest classified record in the tracked set (unreviewed): 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

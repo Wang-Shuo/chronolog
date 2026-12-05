@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: d7f8b20c7911d20b935357e1f3a33aeb88d4a5c784f502fb7ba4694048df660d
+machine_hash: 0ecd7cef8fe6052d23e824319ab16b1f6a7015a4443ca8e73ece94ca8888b521
 product: raycast
 product_name: Raycast
 record:
@@ -60,6 +60,8 @@ type: change
 # Feedback : New Ask Feedback AI Extension to contact the Raycast team
 
 **Raycast** · 2026-08-19 · [[Themes/collaboration|Collaboration]] · [Official source](https://www.raycast.com/changelog/windows/0-71) · from [[Releases/Raycast/raycast-2026-08-19-windows-0-71-774d965e|Raycast windows 0.71]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -92,7 +94,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
+- Earliest classified record in the tracked set (unreviewed): 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

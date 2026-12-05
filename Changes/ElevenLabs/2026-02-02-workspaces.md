@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: a9701a6cc5042d6a9da0d0567a320d40850214609da7a7354d2bccfe1f4f7a11
+machine_hash: 0150576ce5cc5eeca14f232e435d111a26bb34df87ec885a8d7d6647f610eab8
 product: elevenlabs
 product_name: ElevenLabs
 record:
@@ -68,6 +68,8 @@ type: change
 # Workspaces
 
 **ElevenLabs** · 2026-02-02 · [[Themes/safety-privacy|Safety and Privacy]] · Launch · [Official source](https://elevenlabs.io/docs/changelog/2026/2/2) · from [[Releases/ElevenLabs/elevenlabs-2026-02-02-2026-02-02-2180766f|ElevenLabs updates — 2026-02-02]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -83,7 +85,6 @@ type: change
 
 - [[Changes/ElevenLabs/2026-02-02-new-schemas|New Schemas]] · Voice and Audio
 - [[Changes/ElevenLabs/2026-02-02-python-sdk|Python SDK]] · Agent Mode
-- [[Changes/ElevenLabs/2026-02-02-sdk-releases|SDK Releases]] · Apps and Integrations
 - [[Changes/ElevenLabs/2026-02-02-eleven-v3|Eleven v3]] · Reliability and Performance
 - [[Changes/ElevenLabs/2026-02-02-text-to-dialogue|Text-to-Dialogue]] · Model Support
 - [[Changes/ElevenLabs/2026-02-02-widget-packages|Widget Packages]] · Voice and Audio
@@ -104,7 +105,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

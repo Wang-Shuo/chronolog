@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 6f8e510d629dd5aee6ad66ac87adfe57f4f87d00e21c4eb1fdd9a62a4e30e712
+machine_hash: 110edefe1a0b4480228a36811275ff0dbf3a28f9663dab5cd69bc8bb74b4e485
 product: opencode
 product_name: OpenCode
 record:
@@ -56,12 +56,12 @@ record:
   title: 8 Apps and Integrations changes in v1.17.12
   type: change
 related_changes:
-- '[[Changes/GitHub Copilot CLI/2026-06-30-9-apps-and-integrations-changes-in-v1-0-66|9
-  Apps and Integrations changes in v1.0.66]]'
 - '[[Changes/GitHub Copilot CLI/2026-06-30-allow-tool-calls-to-continue-when-hooks-time-out|Allow
   tool calls to continue when hooks time out]]'
 - '[[Changes/OpenClaw/2026-06-30-34-apps-and-integrations-changes-in-v2026-6-11|34
   Apps and Integrations changes in v2026.6.11]]'
+- '[[Changes/OpenCode/2026-06-30-sdk-add-a-live-event-subscription-stream|SDK Add
+  a live event subscription stream]]'
 source_release: '[[Releases/OpenCode/opencode-2026-06-30-v1-17-12-8813aff2|opencode-2026-06-30-v1-17-12-8813aff2]]'
 source_type: opencode_changelog
 theme: apps-integrations
@@ -73,6 +73,8 @@ type: change
 # 8 Apps and Integrations changes in v1.17.12
 
 **OpenCode** · 2026-06-30 · [[Themes/apps-integrations|Apps and Integrations]] · Digest · [Official source](https://opencode.ai/changelog/v1.17.12) · from [[Releases/OpenCode/opencode-2026-06-30-v1-17-12-8813aff2|v1.17.12]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -101,7 +103,7 @@ Source: https://opencode.ai/changelog/v1.17.12
 ## Also in this release
 
 - [[Changes/OpenCode/2026-06-30-sdk-add-paged-durable-session-history|SDK Add paged durable session history]] · Projects and Workspaces
-- [[Changes/OpenCode/2026-06-30-sdk-add-a-live-event-subscription-stream|SDK Add a live event subscription stream]] · Pricing Model
+- [[Changes/OpenCode/2026-06-30-sdk-add-a-live-event-subscription-stream|SDK Add a live event subscription stream]] · Apps and Integrations
 - [[Changes/OpenCode/2026-06-30-desktop-show-stored-token-and-cost-totals-in-the-session-context|Desktop Show stored token and cost totals in the session context]] · Context Window
 - [[Changes/OpenCode/2026-06-30-3-account-and-access-changes-in-v1-17-12|3 Account and Access changes in v1.17.12]] · Account and Access
 - [[Changes/OpenCode/2026-06-30-2-developer-workflow-changes-in-v1-17-12|2 Developer Workflow changes in v1.17.12]] · Developer Workflow
@@ -123,7 +125,7 @@ Source: https://opencode.ai/changelog/v1.17.12
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

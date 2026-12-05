@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 43b14b3a9b2795cff4c23242de85885dce8ec3cdfe92a4d1823eddb62d239534
+machine_hash: b7302a73c04ad316a0b24d581b4519b24858eff92685bc6c305447494accaed6
 product: dify
 product_name: Dify
 record:
@@ -43,8 +43,7 @@ record:
   title: 2 Interface Experience changes in 0.3.29
   type: change
 related_changes:
-- '[[Changes/Descript/2023-10-16-new-keyboard-shortcut-forward-back-keyboard-shortcuts-for-navigating-between-com|New
-  Keyboard Shortcut]]'
+- '[[Changes/Raycast/2023-11-02-smarter-quick-ai|Smarter Quick AI]]'
 - '[[Changes/Cursor/2023-11-03-chat-scroll-we-got-rid-of-sticky-scroll-to-make-the-chat-easier-to-read|Chat
   scroll: we got rid of sticky scroll to make the chat easier to read]]'
 - '[[Changes/Cursor/2023-11-03-styling-tweaks-some-buttons-and-hints-should-look-nicer|Styling
@@ -60,6 +59,8 @@ type: change
 # 2 Interface Experience changes in 0.3.29
 
 **Dify** · 2023-11-06 · [[Themes/interface-experience|Interface Experience]] · Digest · [Official source](https://github.com/langgenius/dify/releases/tag/0.3.29) · from [[Releases/Dify/dify-2023-11-06-0-3-29-github-128131785-01fb4204|v0.3.29]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -91,7 +92,7 @@ Source: https://github.com/langgenius/dify/releases/tag/0.3.29
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

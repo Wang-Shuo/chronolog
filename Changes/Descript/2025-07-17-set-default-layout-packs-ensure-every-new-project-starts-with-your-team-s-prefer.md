@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 98cd70ee5cf63abb22aa90c06290ed787cc9aab8f1c2535d7562c2b7006eda16
+machine_hash: 716d51b6036a3ffa20670227c37da014fce1b2dcd79a343334bea333d74a3e72
 product: descript
 product_name: Descript
 record:
@@ -63,6 +63,8 @@ type: change
 # **Set default layout packs** - Ensure every new project starts with your team's…
 
 **Descript** · 2025-07-17 · [[Themes/collaboration|Collaboration]] · [Official source](https://feedback.descript.com/changelog/announcingbrand-studio-and-layout-remixing) · from [[Releases/Descript/descript-2025-07-17-68791ed11d4d86d77022ab4c-f89d5f43| Announcing—Brand studio, and layout remixing]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,13 +89,13 @@ type: change
 ## Nearby in Collaboration
 
 - Earlier: 2025-07-16 · Raycast · [[Changes/Raycast/2025-07-16-ai-always-use-the-original-image-when-saving-and-sharing-a-chat-image|AI: Always use the original image when saving and sharing a chat image]]
-- Later: 2025-07-19 · Open WebUI · [[Changes/Open WebUI/2025-07-19-user-group-add-remove-endpoints-effortlessly-add-or-remove-users-from-groups-wit|👥 User Group Add/Remove Endpoints]]
+- Later: 2025-07-19 · Open WebUI · [[Changes/Open WebUI/2025-07-19-chat-preview-in-search-when-searching-chats-instantly-preview-results-in-context|🔎 Chat Preview in Search]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
+- Earliest classified record in the tracked set (unreviewed): 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

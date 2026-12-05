@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 0a6a3a0befc2dd7a926a14cab188901d61c6b752f23c6acdd1c4a4cdf53e7a87
+machine_hash: 1817fcbd64fc6ac8d3ee5b402208b76cffa206e5562cd7e6016ca5c51c0e82b2
 product: github-copilot-cli
 product_name: GitHub Copilot CLI
 record:
@@ -59,6 +59,8 @@ type: change
 # Ensure animated or non-animated banner is displayed based on banner and screen…
 
 **GitHub Copilot CLI** · 2025-12-18 · [[Themes/accessibility-localization|Accessibility and Localization]] · [Official source](https://github.com/github/copilot-cli/releases/tag/v0.0.370) · from [[Releases/GitHub Copilot CLI/github-copilot-cli-2025-12-18-v0-0-370-github-271488760-c35693f4|0.0.370]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -88,7 +90,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-11-19 · Raycast · [[Changes/Raycast/2020-11-19-improved-searching-for-localized-application-and-preference-names|Improved searching for localized application and preference names]]
+- Earliest classified record in the tracked set (unreviewed): 2020-11-19 · Raycast · [[Changes/Raycast/2020-11-19-improved-searching-for-localized-application-and-preference-names|Improved searching for localized application and preference names]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

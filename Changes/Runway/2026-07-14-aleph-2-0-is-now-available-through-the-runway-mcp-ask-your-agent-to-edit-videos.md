@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: launch
-machine_hash: 35b6868f73071a8e6d38d3d5c2eb4b827368b71c98ba57dae9abeb301617c13b
+machine_hash: f587d1026f2522fe2e32dc0b24f0146386f734f99072885b5be667d3e4ff16d6
 product: runway
 product_name: Runway
 record:
@@ -73,6 +73,8 @@ type: change
 # Aleph 2.0 in MCP
 
 **Runway** · 2026-07-14 · [[Themes/multimodal|Multimodal Input]] · Launch · [Official source](https://runway.com/changelog) · from [[Releases/Runway/runway-2026-07-14-2026-07-14-aleph-2-0-in-mcp-86d4db31|Aleph 2.0 in MCP]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -95,7 +97,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

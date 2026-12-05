@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: b850eef055d54ef93fea9363b7ce69e67c57849aa8fd77b584c1ef5a44eaccfe
+machine_hash: 689171f654f5e4de83eb323022b7cc61e8c0229592681584db5be3b4ea7326cb
 product: raycast
 product_name: Raycast
 record:
@@ -69,12 +69,12 @@ record:
   title: It's your space for real, back-and-forth conversations with AI
   type: change
 related_changes:
-- '[[Changes/Kimi Code/2026-06-18-add-reload-suggestion-in-plugin-change-hints|Add
-  /reload suggestion in plugin-change hints]]'
 - '[[Changes/Lovable/2026-06-18-inspect-your-app-s-ai-activity|Inspect your app''s
   AI activity]]'
 - '[[Changes/Raycast/2026-06-18-mcp-you-can-now-install-mcp-servers-and-use-them-in-quick-ai-and-ai-chat|MCP
   : You can now install MCP servers and use them in Quick AI and AI Chat]]'
+- '[[Changes/Raycast/2026-06-18-ai-extensions-use-built-in-ai-extensions-like-file-explorer-selected-text-termin|AI
+  Extensions : Use built-in AI extensions like @file-explorer , @selected-text…]]'
 source_release: '[[Releases/Raycast/raycast-2026-06-18-windows-0-65-d3330da5|raycast-2026-06-18-windows-0-65-d3330da5]]'
 source_type: raycast_changelog
 theme: apps-integrations
@@ -86,6 +86,8 @@ type: change
 # It's your space for real, back-and-forth conversations with AI
 
 **Raycast** · 2026-06-18 · [[Themes/apps-integrations|Apps and Integrations]] · [Official source](https://www.raycast.com/changelog/windows/0-65) · from [[Releases/Raycast/raycast-2026-06-18-windows-0-65-d3330da5|Raycast windows 0.65]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -103,7 +105,7 @@ type: change
 - [[Changes/Raycast/2026-06-18-3-voice-and-audio-changes-in-raycast-windows-0-65|3 Voice and Audio changes in Raycast windows 0.65]] · Voice and Audio
 - [[Changes/Raycast/2026-06-18-hud-windows-no-longer-appear-in-alt-tab-menu-selection|HUD : windows no longer appear in Alt+Tab menu selection]] · Interface Experience
 - [[Changes/Raycast/2026-06-18-during-the-beta-phase-all-testers-get-free-access-to-ai-chat-with-the-gpt-5-4-mi|During the Beta phase, all testers get free access to AI Chat with the GPT 5.4 Mini model]] · Model Support
-- [[Changes/Raycast/2026-06-18-ai-extensions-use-built-in-ai-extensions-like-file-explorer-selected-text-termin|AI Extensions : Use built-in AI extensions like @file-explorer , @selected-text…]] · Developer Workflow
+- [[Changes/Raycast/2026-06-18-ai-extensions-use-built-in-ai-extensions-like-file-explorer-selected-text-termin|AI Extensions : Use built-in AI extensions like @file-explorer , @selected-text…]] · Apps and Integrations
 - [[Changes/Raycast/2026-06-18-core-improve-pasting-action-reliability-and-performance|Core: improve pasting action reliability and performance]] · Reliability and Performance
 - [[Changes/Raycast/2026-06-18-ai-all-ai-modes-now-show-their-details-in-model-switchers-and-models-not-availab-ee4a0b|AI : All AI Modes now show their details in model switchers and models not available…]] · Model Support
 - [[Changes/Raycast/2026-06-18-14-other-changes-in-raycast-windows-0-65|14 other changes in Raycast windows 0.65]] · Other changes
@@ -119,7 +121,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

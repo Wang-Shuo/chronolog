@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 442443e0d54b3f23516c861c97d510b105552bc10a89638e7b2c10be4433371f
+machine_hash: 74202af6bb963d77bed34f94ecc7532376eaeb7164e1679a93880cc9f5a164db
 product: ollama
 product_name: Ollama
 record:
@@ -62,6 +62,8 @@ type: change
 # [Falcon3](https://ollama.com/library/falcon3): A family of efficient AI models under…
 
 **Ollama** · 2024-12-17 · [[Themes/model-support|Model Support]] · [Official source](https://github.com/ollama/ollama/releases/tag/v0.5.4) · from [[Releases/Ollama/ollama-2024-12-17-v0-5-4-github-191250917-557f8061|v0.5.4]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -84,7 +86,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

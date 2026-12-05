@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 1d387f4d315c703397a99e5713936627f1b6bd492fddbd282bac55f71968fb4c
+machine_hash: 2ae4ff9e190f1e925c2dafc44ace2bdf1589221d50937779601fff4e1dbdfad2
 product: open-webui
 product_name: Open WebUI
 record:
@@ -67,6 +67,8 @@ type: change
 # 📺 **YouTube short link transcripts.** Pasting a "youtu.be" short link into a chat…
 
 **Open WebUI** · 2026-06-01 · [[Themes/multimodal|Multimodal Input]] · [Official source](https://github.com/open-webui/open-webui/releases/tag/v0.9.6) · from [[Releases/Open WebUI/open-webui-2026-06-01-v0-9-6-github-332798378-d8dc258e|v0.9.6]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -110,7 +112,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

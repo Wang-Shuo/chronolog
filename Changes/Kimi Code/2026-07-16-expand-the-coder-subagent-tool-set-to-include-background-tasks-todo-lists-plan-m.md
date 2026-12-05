@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: change
-machine_hash: 1a678a466a808592af11b3922e776d0310e715570f18b8d9cae93545f1ae4209
+machine_hash: e007f95d5bfb8025e607291121e045550b053f1e981c77fe0fca293c9be68a49
 product: kimi-code
 product_name: Kimi Code
 record:
@@ -64,6 +64,8 @@ type: change
 # Expand the coder subagent tool set to include background tasks, todo lists, plan…
 
 **Kimi Code** · 2026-07-16 · [[Themes/agent-mode|Agent Mode]] · [Official source](https://github.com/MoonshotAI/kimi-code/blob/main/docs/en/release-notes/changelog.md) · from [[Releases/Kimi Code/kimi-code-2026-07-16-0-26-0-73836009|Kimi Code 0.26.0 (2026-07-16) Say hi to the BIIIG DAY!]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -90,7 +92,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 7e8985124a17138db3a14b4cad4a3470f72a655b47c02ed4d208b3b7ea4cd356
+machine_hash: 3f9518948a9e3ead7062b05d836cd5f602c140d9f1963960e4323ade32b23d0c
 product: opencode
 product_name: OpenCode
 record:
@@ -51,10 +51,12 @@ record:
   title: 6 Mobile and Desktop changes in v1.15.5
   type: change
 related_changes:
+- '[[Changes/OpenCode/2026-05-15-desktop-fixed-windows-app-detection-by-reading-where-output-correctly|Desktop
+  Fixed Windows app detection by reading where output correctly]]'
+- '[[Changes/v0/2026-05-15-3-mobile-and-desktop-changes-in-claude-opus-4-7-fast-agent-browser|3
+  Mobile and Desktop changes in Claude Opus 4.7 Fast, agent browser…]]'
 - '[[Changes/Codex CLI/2026-05-18-10-mobile-and-desktop-changes-in-rust-v0-131-0|10
   Mobile and Desktop changes in rust-v0.131.0]]'
-- '[[Changes/ElevenLabs/2026-05-18-ios-sdk|iOS SDK]]'
-- '[[Changes/Lovable/2026-05-18-lovable-mobile-app|Lovable mobile app]]'
 source_release: '[[Releases/OpenCode/opencode-2026-05-18-v1-15-5-b07958f1|opencode-2026-05-18-v1-15-5-b07958f1]]'
 source_type: opencode_changelog
 theme: mobile-desktop
@@ -66,6 +68,8 @@ type: change
 # 6 Mobile and Desktop changes in v1.15.5
 
 **OpenCode** · 2026-05-18 · [[Themes/mobile-desktop|Mobile and Desktop]] · Digest · [Official source](https://opencode.ai/changelog/v1.15.5) · from [[Releases/OpenCode/opencode-2026-05-18-v1-15-5-b07958f1|v1.15.5]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -99,14 +103,14 @@ Source: https://opencode.ai/changelog/v1.15.5
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Mobile and Desktop
 
-- Earlier: 2026-05-18 · Lovable · [[Changes/Lovable/2026-05-18-lovable-mobile-app|Lovable mobile app]]
+- Earlier: 2026-05-18 · Codex CLI · [[Changes/Codex CLI/2026-05-18-10-mobile-and-desktop-changes-in-rust-v0-131-0|10 Mobile and Desktop changes in rust-v0.131.0]]
 - Later: 2026-05-19 · Gemini · [[Changes/Gemini/2026-05-19-the-next-chapter-of-gemini-live|The next chapter of Gemini Live]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

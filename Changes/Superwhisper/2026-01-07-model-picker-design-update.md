@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 20365225bdf209b0858cafda3529b46ddbe815da46d0d0f21fcc03ff253c0c91
+machine_hash: 7284eaec7c9391da4861ce665a63aae36f9762b5f97e6d2db23d4da0065e20d3
 product: superwhisper
 product_name: Superwhisper
 record:
@@ -69,6 +69,8 @@ type: change
 # Model picker design update
 
 **Superwhisper** · 2026-01-07 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://superwhisper.com/changelog?platform=windows) · from [[Releases/Superwhisper/superwhisper-2026-01-07-windows-1-0-9-bd4f60b7|Superwhisper Windows 1.0.9]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -93,7 +95,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

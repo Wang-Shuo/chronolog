@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 172ea7c8fe2435da10bb53daadbf7c5efed937f773de608c169806fc3c39b75b
+machine_hash: 8670bb92e6be43990a637f0ee655f956ca3796b72042ec48f05bb31be3464f29
 product: raycast
 product_name: Raycast
 record:
@@ -41,8 +41,7 @@ record:
   title: System Settings are now grouped separately from Applications under the Extensions…
   type: change
 related_changes:
-- '[[Changes/Synthesia/2022-12-14-the-rich-text-editor-is-now-available-for-all-accounts-simplifies-adding-pauses|Rich
-  Text Editor]]'
+- '[[Changes/Notion/2022-12-15-tabs-in-your-desktop-app|Tabs in your desktop app]]'
 - '[[Changes/Notion/2022-12-15-easier-edits-for-databases-in-list-view|Easier edits
   for databases in List view]]'
 - '[[Changes/Notion/2022-12-15-dependencies|Dependencies]]'
@@ -57,6 +56,8 @@ type: change
 # System Settings are now grouped separately from Applications under the Extensions…
 
 **Raycast** · 2022-12-15 · [[Themes/editor-experience|Editor Experience]] · [Official source](https://www.raycast.com/changelog/macos-v1/1-45-0) · from [[Releases/Raycast/raycast-2022-12-15-macos-v1-1-45-0-229e49d5|Raycast macos-v1 1.45.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -84,7 +85,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

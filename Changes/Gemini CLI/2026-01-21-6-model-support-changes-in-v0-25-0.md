@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: f0a2269c26b26a0d3cc4861e386ef9b88efa5414731f2de8173c37e5f3915559
+machine_hash: 9f325e751c40eb31d35eae6cc6a337c4d29fefafcf60c942430b9236ad17df34
 product: gemini-cli
 product_name: Gemini CLI
 record:
@@ -71,6 +71,8 @@ type: change
 # 6 Model Support changes in v0.25.0
 
 **Gemini CLI** · 2026-01-21 · [[Themes/model-support|Model Support]] · Digest · [Official source](https://github.com/google-gemini/gemini-cli/releases/tag/v0.25.0) · from [[Releases/Gemini CLI/gemini-cli-2026-01-21-v0-25-0-github-278507155-65088397|Release v0.25.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -116,7 +118,7 @@ Source: https://github.com/google-gemini/gemini-cli/releases/tag/v0.25.0
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

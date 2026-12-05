@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: c6e214072fd96d1a6b425d56998b557023df10fba4b743ee95a5abea7d02959c
+machine_hash: 39f368236647993eb18a54248870e5eac0a33ec91a46257314e7d81816259480
 product: v0
 product_name: v0
 record:
@@ -59,6 +59,8 @@ type: change
 # Buy Custom Domains
 
 **v0** · 2025-12-04 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://v0.app/changelog#2025-12-04-buy-domains) · from [[Releases/v0/v0-2025-12-04-2025-12-04-buy-domains-beb81c61|Buy Custom Domains]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -81,7 +83,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

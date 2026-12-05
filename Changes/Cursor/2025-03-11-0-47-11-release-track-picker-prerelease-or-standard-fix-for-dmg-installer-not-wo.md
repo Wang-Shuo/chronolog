@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 30b018496b66a408e3cd0ad25658be3d0791c4bb731d0cf4ed07da52287f8064
+machine_hash: f3d40ef6f9ed65740c7d9461c48b3c3f4df5b41609c5a50fbeaf7ba14d1b6737
 product: cursor
 product_name: Cursor
 record:
@@ -61,6 +61,8 @@ type: change
 # 0.47.11: Release track picker (prerelease or standard), fix for dmg installer not…
 
 **Cursor** · 2025-03-11 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://cursor.com/changelog/0-47-x) · from [[Releases/Cursor/cursor-2025-03-11-0-47-x-https-cursor-com-changelog-0-47-x-eebf8f2e|Reliability, Keyboard Shortcuts & Early access opt-in]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -92,7 +94,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

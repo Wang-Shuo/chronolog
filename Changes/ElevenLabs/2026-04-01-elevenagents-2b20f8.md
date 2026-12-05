@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: launch
-machine_hash: 0fdfe6417469102511fc3dc537a32d08da874d31c4936d8cf424bd4f3d0ea185
+machine_hash: 582a6f2ea71f81ea39c359f779a0eb19e846cbac7e200790c86d92c80add424a
 product: elevenlabs
 product_name: ElevenLabs
 record:
@@ -97,10 +97,9 @@ record:
   title: ElevenAgents
   type: change
 related_changes:
-- '[[Changes/Claude Code/2026-04-01-3-apps-and-integrations-changes-in-v2-1-89|3 Apps
-  and Integrations changes in v2.1.89]]'
 - '[[Changes/Claude Code/2026-04-01-2-apps-and-integrations-changes-in-v2-1-90|2 Apps
   and Integrations changes in v2.1.90]]'
+- '[[Changes/Devin/2026-04-01-add-or-create-team|Add or Create Team]]'
 - '[[Changes/Devin/2026-04-01-slack-thread-permissions|Slack Thread Permissions]]'
 source_release: '[[Releases/ElevenLabs/elevenlabs-2026-04-01-2026-04-01-d4336c3f|elevenlabs-2026-04-01-2026-04-01-d4336c3f]]'
 source_type: elevenlabs_changelog
@@ -113,6 +112,8 @@ type: change
 # ElevenAgents
 
 **ElevenLabs** · 2026-04-01 · [[Themes/apps-integrations|Apps and Integrations]] · Launch · [Official source](https://elevenlabs.io/docs/changelog/2026/4/1) · from [[Releases/ElevenLabs/elevenlabs-2026-04-01-2026-04-01-d4336c3f|ElevenLabs updates — 2026-04-01]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -142,13 +143,12 @@ type: change
 - [[Changes/ElevenLabs/2026-04-01-python-sdk|Python SDK]] · Voice and Audio
 - [[Changes/ElevenLabs/2026-04-01-elevenagents|ElevenAgents]] · Agent Mode
 - [[Changes/ElevenLabs/2026-04-01-javascript-sdk|JavaScript SDK]] · Multimodal Input
-- [[Changes/ElevenLabs/2026-04-01-packages|Packages]] · Agent Mode
-- [[Changes/ElevenLabs/2026-04-01-voices|Voices]] · Voice and Audio
+- [[Changes/ElevenLabs/2026-04-01-packages|Packages]] · Apps and Integrations
+- [[Changes/ElevenLabs/2026-04-01-voices|Voices]] · Collaboration
 - [[Changes/ElevenLabs/2026-04-01-voices-7b77ff|Voices]] · Voice and Audio
 - [[Changes/ElevenLabs/2026-04-01-speech-to-text-8868d1|Speech to Text]] · Voice and Audio
 - [[Changes/ElevenLabs/2026-04-01-new-endpoints|New Endpoints]] · Agent Mode
 - [[Changes/ElevenLabs/2026-04-01-music|Music]] · Multimodal Input
-- [[Changes/ElevenLabs/2026-04-01-sdk-releases|SDK Releases]] · Apps and Integrations
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
@@ -161,7 +161,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

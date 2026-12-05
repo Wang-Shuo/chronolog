@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 296a817f7e5d7fa84f487cffee0835e9401462dabe1382cae5f7165f0ee0749d
+machine_hash: 04dd4ac78169317a7218dc688db0713cb583cf1e5126ea9f51b40277c2d01835
 product: recraft
 product_name: Recraft
 record:
@@ -45,8 +45,8 @@ record:
   title: Visual taste at its core
   type: change
 related_changes:
-- '[[Changes/Gemini CLI/2026-02-18-11-model-support-changes-in-v0-29-0|11 Model Support
-  changes in v0.29.0]]'
+- '[[Changes/Cursor/2026-02-18-2-model-support-changes-in-cli-improvements-and-mermaid-ascii|2
+  Model Support changes in CLI Improvements and Mermaid ASCII…]]'
 - '[[Changes/Midjourney/2026-02-18-please-note|Please Note]]'
 - '[[Changes/OpenHands/2026-02-18-add-minimax-m2-5-model-support-by-neubig-in-https-github-com-openhands-openhands|Add
   MiniMax-M2.5 model support]]'
@@ -61,6 +61,8 @@ type: change
 # Visual taste at its core
 
 **Recraft** · 2026-02-18 · [[Themes/model-support|Model Support]] · Launch · [Official source](https://feedback.recraft.ai/changelog/introducing-recraft-v4-our-latest-design-led-model) · from [[Releases/Recraft/recraft-2026-02-18-6995b13f8806e60db93f07c8-48c4ee4d|Introducing Recraft V4: Our latest design-led model]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -85,7 +87,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

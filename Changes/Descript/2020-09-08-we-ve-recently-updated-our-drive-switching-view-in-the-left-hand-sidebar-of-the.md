@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 44b686aa4867f8e266e7c7a69ffabccc6f8a1cbadc39d4c8fc53e0289180388b
+machine_hash: 5cd3e435082a6694168dcfe15d9d24c535ff13309524545f99a1237e5ade034e
 product: descript
 product_name: Descript
 record:
@@ -46,9 +46,10 @@ record:
   title: Re-designed Drive Switcher View
   type: change
 related_changes:
-- '[[Changes/Raycast/2020-08-25-slack-community|Slack community]]'
 - '[[Changes/Notion/2020-09-02-polished-some-rough-edges-on-the-full-template-gallery-button-at-the-bottom-righ|Polished
   some rough edges on the ↗ Full template gallery button at the bottom right…]]'
+- '[[Changes/Raycast/2020-09-02-jira-global-search-for-issues|Jira: Global search
+  for issues]]'
 - '[[Changes/Descript/2020-09-08-now-you-can-name-or-rename-published-pages-directly-in-the-published-pages-menu|Rename
   Published Pages]]'
 source_release: '[[Releases/Descript/descript-2020-09-08-5f57a2e2fb116e70fcdbe060-ee0797c5|descript-2020-09-08-5f57a2e2fb116e70fcdbe060-ee0797c5]]'
@@ -62,6 +63,8 @@ type: change
 # Re-designed Drive Switcher View
 
 **Descript** · 2020-09-08 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://feedback.descript.com/changelog/re-designed-drive-switcher-view) · from [[Releases/Descript/descript-2020-09-08-5f57a2e2fb116e70fcdbe060-ee0797c5|Re-designed Drive Switcher View]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -78,13 +81,13 @@ type: change
 ## Nearby in Interface Experience
 
 - Earlier: 2020-09-08 · Descript · [[Changes/Descript/2020-09-08-now-you-can-name-or-rename-published-pages-directly-in-the-published-pages-menu|Rename Published Pages]]
-- Later: 2020-09-08 · Raycast · [[Changes/Raycast/2020-09-08-2-interface-experience-changes-in-raycast-macos-v1-0-26-3|2 Interface Experience changes in Raycast macos-v1 0.26.3]]
+- Later: 2020-09-08 · Raycast · [[Changes/Raycast/2020-09-08-calendar-check-your-schedule-and-join-conference-calls|Calendar: Check your schedule and join conference calls]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

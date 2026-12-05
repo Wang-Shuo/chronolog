@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: d68c7d7b287187b598b98451280ef4cf4a18076e5e030c152bbe369740e7356d
+machine_hash: e82b4fd1f5debeb2577cfa73935804d859d1e3b53739eefac4a1465aba0ed8b3
 product: aider
 product_name: Aider
 record:
@@ -63,6 +63,8 @@ type: change
 # Added `--restore-chat-history` to restore prior chat history on launch, so you can…
 
 **Aider** · 2024-05-13 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://github.com/Aider-AI/aider/releases/tag/v0.35.0) · from [[Releases/Aider/aider-2024-05-13-v0-35-0-github-155558453-42e8504a|v0.35.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -89,7 +91,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: affe2160d5c2ffa5b17caa3ed5d73c20d6da0355a766d99babc40d1926eb54a7
+machine_hash: d1bb0c1084c456845d8f0af428ce104e6a8b631e3a0618ec9db1d5210b834445
 product: dify
 product_name: Dify
 record:
@@ -60,6 +60,8 @@ type: change
 # chore: hide disable try tab when not support
 
 **Dify** · 2026-02-03 · [[Themes/editor-experience|Editor Experience]] · [Official source](https://github.com/langgenius/dify/releases/tag/1.12.0) · from [[Releases/Dify/dify-2026-02-03-1-12-0-github-282591953-290f70e4|v1.12.0 - Introducing Summary Index: Smarter Retrieval with AI Summarization]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -75,7 +77,6 @@ type: change
 - [[Changes/Dify/2026-02-03-chore-improve-accessibility-for-learn-more-link-by-khmandarrin-in-https-github-c|chore: improve accessibility for learn more link]] · Accessibility and Localization
 - [[Changes/Dify/2026-02-03-9-safety-and-privacy-changes-in-1-12-0|9 Safety and Privacy changes in 1.12.0]] · Safety and Privacy
 - [[Changes/Dify/2026-02-03-5-context-window-changes-in-1-12-0|5 Context Window changes in 1.12.0]] · Context Window
-- [[Changes/Dify/2026-02-03-5-model-support-changes-in-1-12-0|5 Model Support changes in 1.12.0]] · Model Support
 - [[Changes/Dify/2026-02-03-7-files-and-data-changes-in-1-12-0|7 Files and Data changes in 1.12.0]] · Files and Data
 - [[Changes/Dify/2026-02-03-9-agent-mode-changes-in-1-12-0|9 Agent Mode changes in 1.12.0]] · Agent Mode
 - [[Changes/Dify/2026-02-03-3-multimodal-input-changes-in-1-12-0|3 Multimodal Input changes in 1.12.0]] · Multimodal Input
@@ -85,6 +86,7 @@ type: change
 - [[Changes/Dify/2026-02-03-refactor-contract-restructure-console-contracts-with-nested-billing-module-by-ly|refactor(contract): restructure console contracts with nested billing module]] · Pricing Model
 - [[Changes/Dify/2026-02-03-3-account-and-access-changes-in-1-12-0|3 Account and Access changes in 1.12.0]] · Account and Access
 - [[Changes/Dify/2026-02-03-14-apps-and-integrations-changes-in-1-12-0|14 Apps and Integrations changes in 1.12.0]] · Apps and Integrations
+- [[Changes/Dify/2026-02-03-5-model-support-changes-in-1-12-0|5 other changes in 1.12.0]] · Other changes
 - [[Changes/Dify/2026-02-03-149-other-changes-in-1-12-0|149 other changes in 1.12.0]] · Other changes
 <!-- chronolog:end -->
 
@@ -98,7 +100,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

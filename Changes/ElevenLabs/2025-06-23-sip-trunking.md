@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: aae09b9c68b78565fdaffafa07b151ea76b2096bfb94623aad6d0e5e44817481
+machine_hash: bd9e9d089f81155983ef41377a9fb368c2e878a4231cd4c3c8182b96aef7bdaa
 product: elevenlabs
 product_name: ElevenLabs
 record:
@@ -70,6 +70,8 @@ type: change
 # SIP Trunking
 
 **ElevenLabs** · 2025-06-23 · [[Themes/safety-privacy|Safety and Privacy]] · Launch · [Official source](https://elevenlabs.io/docs/changelog/2025/6/23) · from [[Releases/ElevenLabs/elevenlabs-2025-06-23-2025-06-23-92d9bf45|ElevenLabs updates — 2025-06-23]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -83,7 +85,7 @@ type: change
 
 - [[Changes/ElevenLabs/2025-06-23-agents-platform|Agents Platform]] · Agent Mode
 - [[Changes/ElevenLabs/2025-06-23-voice-library|Voice Library]] · Voice and Audio
-- [[Changes/ElevenLabs/2025-06-23-tools-migration|Tools migration]] · Agent Mode
+- [[Changes/ElevenLabs/2025-06-23-tools-migration|Tools migration]] · Apps and Integrations
 - [[Changes/ElevenLabs/2025-06-23-sdks|SDKs]] · Agent Mode
 - [[Changes/ElevenLabs/2025-06-23-agents-platform-8fab02|Agents Platform]] · Agent Mode
 - [[Changes/ElevenLabs/2025-06-23-text-to-speech|Text to Speech]] · Voice and Audio
@@ -101,7 +103,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

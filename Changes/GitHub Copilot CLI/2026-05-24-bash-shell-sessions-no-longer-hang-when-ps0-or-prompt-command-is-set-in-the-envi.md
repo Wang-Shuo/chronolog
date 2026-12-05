@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 29aae898a4697b25b61094ba9145c64196dac19774e42a444bed380be864b8da
+machine_hash: e4d12924e0160eb0e759d5f12309c76f37c97d2aec247e3db1eb44718a9c6624
 product: github-copilot-cli
 product_name: GitHub Copilot CLI
 record:
@@ -62,6 +62,8 @@ type: change
 # Bash shell sessions no longer hang when PS0 or PROMPT_COMMAND is set in the environment
 
 **GitHub Copilot CLI** · 2026-05-24 · [[Themes/developer-workflow|Developer Workflow]] · [Official source](https://github.com/github/copilot-cli/releases/tag/v1.0.53) · from [[Releases/GitHub Copilot CLI/github-copilot-cli-2026-05-24-v1-0-53-github-328572559-02bf22bd|1.0.53]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,7 +88,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
+- Earliest classified record in the tracked set (unreviewed): 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

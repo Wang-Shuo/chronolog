@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: change
-machine_hash: 941b3fb2eb089c95fea9526dd447effc1044cc16dbd6a7e8e35e6c3c03222d97
+machine_hash: 1e5433fbeada197f6eb7988b1066bc31d870e71c343490a6841b53474a196de9
 product: dify
 product_name: Dify
 record:
@@ -60,6 +60,8 @@ type: change
 # Imagine if every idea could become an AI agent
 
 **Dify** · 2025-05-15 · [[Themes/agent-mode|Agent Mode]] · [Official source](https://github.com/langgenius/dify/releases/tag/1.4.0) · from [[Releases/Dify/dify-2025-05-15-1-4-0-github-218877198-a895b1ee|v1.4.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -94,7 +96,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

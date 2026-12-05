@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 397fa1a20f2994cb02002154426a068743ba6db5bbfc147bbdefad81c1aa7d3a
+machine_hash: d102230109f1cd6524a6669dfd5fcf0157725a9b1a048927b11070f30706593b
 product: heygen
 product_name: HeyGen
 record:
@@ -46,6 +46,7 @@ related_changes:
   Enterprise and Administration changes in June 2026 Enterprise Releases]]'
 source_release: '[[Releases/HeyGen/heygen-2026-06-02-https-heygen-noticeable-news-publications-june-2026-enterprise-r-c322a0ce|heygen-2026-06-02-https-heygen-noticeable-news-publications-june-2026-enterprise-r-c322a0ce]]'
 source_type: heygen_changelog
+superseded: true
 theme: enterprise-admin
 title: Workspace controls
 type: change

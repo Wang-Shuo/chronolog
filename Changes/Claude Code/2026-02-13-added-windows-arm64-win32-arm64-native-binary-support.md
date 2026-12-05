@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: eb071e39116ed7de016580c48b16521588669d98f1c3760f10f324774c1b01a4
+machine_hash: d02a2979925006165929da16f37e1689490da99686289ed18acbf32dc8400bfc
 product: claude-code
 product_name: Claude Code
 record:
@@ -62,6 +62,8 @@ type: change
 # Added Windows ARM64 (win32-arm64) native binary support
 
 **Claude Code** · 2026-02-13 · [[Themes/mobile-desktop|Mobile and Desktop]] · [Official source](https://github.com/anthropics/claude-code/releases/tag/v2.1.41) · from [[Releases/Claude Code/claude-code-2026-02-13-v2-1-41-github-285970764-07a64ba8|v2.1.41]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -89,7 +91,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

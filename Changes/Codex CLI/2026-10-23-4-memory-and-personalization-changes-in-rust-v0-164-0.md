@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 8eeae7eb64c8b6e457d353be21917e8594aca544b8312e253845b09e9d3e0e0f
+machine_hash: 94621f460d0c9560ab68eaefe5fff6a1e5ebed6538024489725d7f4a709da75a
 product: codex-cli
 product_name: Codex CLI
 record:
@@ -47,12 +47,12 @@ record:
   title: 4 Memory and Personalization changes in rust-v0.164.0
   type: change
 related_changes:
+- '[[Changes/Devin/2026-10-19-turn-off-nightly-memory-dreaming|Turn Off Nightly Memory
+  Dreaming]]'
+- '[[Changes/Krea/2026-10-20-smarter-agent-upgrade-suggestions-and-edit-model-memory|Smarter
+  Agent upgrade suggestions and Edit model memory]]'
 - '[[Changes/OpenClaw/2026-10-22-4-memory-and-personalization-changes-in-v2026-10-6|4
   Memory and Personalization changes in v2026.10.6]]'
-- '[[Changes/Raycast/2026-10-22-this-update-brings-new-commands-useful-improvements-and-plenty-of-fixes-across-r|This
-  update brings new commands, useful improvements, and plenty of fixes across Raycast]]'
-- '[[Changes/Raycast/2026-10-22-this-update-brings-new-commands-useful-improvements-and-plenty-of-fixes-across-r-e70c05|This
-  update brings new commands, useful improvements, and plenty of fixes across Raycast]]'
 source_release: '[[Releases/Codex CLI/codex-cli-2026-10-23-rust-v0-164-0-github-421457270-d867151d|codex-cli-2026-10-23-rust-v0-164-0-github-421457270-d867151d]]'
 source_type: github_releases
 theme: memory
@@ -64,6 +64,8 @@ type: change
 # 4 Memory and Personalization changes in rust-v0.164.0
 
 **Codex CLI** · 2026-10-23 · [[Themes/memory|Memory and Personalization]] · Digest · [Official source](https://github.com/openai/codex/releases/tag/rust-v0.164.0) · from [[Releases/Codex CLI/codex-cli-2026-10-23-rust-v0-164-0-github-421457270-d867151d|0.164.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -103,14 +105,14 @@ Source: https://github.com/openai/codex/releases/tag/rust-v0.164.0
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Memory and Personalization
 
-- Earlier: 2026-10-22 · Raycast · [[Changes/Raycast/2026-10-22-this-update-brings-new-commands-useful-improvements-and-plenty-of-fixes-across-r-e70c05|This update brings new commands, useful improvements, and plenty of fixes across Raycast]]
-- Later: 2026-10-23 · Dify · [[Changes/Dify/2026-10-23-3-memory-and-personalization-changes-in-1-18-0|3 Memory and Personalization changes in 1.18.0]]
+- Earlier: 2026-10-22 · OpenClaw · [[Changes/OpenClaw/2026-10-22-4-memory-and-personalization-changes-in-v2026-10-6|4 Memory and Personalization changes in v2026.10.6]]
+- Later: 2026-10-24 · OpenClaw · [[Changes/OpenClaw/2026-10-24-2-memory-and-personalization-changes-in-v2026-10-7|2 Memory and Personalization changes in v2026.10.7]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-20 · ChatGPT · [[Changes/ChatGPT/2023-07-20-we-re-starting-to-roll-out-custom-instructions-giving-you-more-control-over-chat-37833c|Custom instructions are rolling out in beta]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-20 · ChatGPT · [[Changes/ChatGPT/2023-07-20-we-re-starting-to-roll-out-custom-instructions-giving-you-more-control-over-chat-37833c|Custom instructions are rolling out in beta]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

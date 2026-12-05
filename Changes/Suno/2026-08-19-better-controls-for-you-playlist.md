@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: be1a178aa03c415d7a1eee13735a7f3714d0c386a9aee2ab8c58e2e4126d212e
+machine_hash: 561201614d1eea3a5fe97d92d8b687bafef9096fba2712a073e686903cfe8c25
 product: suno
 product_name: Suno
 record:
@@ -64,6 +64,8 @@ type: change
 # Better controls for you playlist
 
 **Suno** · 2026-08-19 · [[Themes/mobile-desktop|Mobile and Desktop]] · [Official source](https://suno.com/release-notes/playlist-improvements-on-web-and-ios) · from [[Releases/Suno/suno-2026-08-19-e-playlist-improvements-on-web-and-ios-9fee938f|Playlist Improvements on Web and Mobile]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -94,7 +96,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

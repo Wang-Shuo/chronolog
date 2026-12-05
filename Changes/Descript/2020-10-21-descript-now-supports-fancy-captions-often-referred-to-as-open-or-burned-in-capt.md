@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: fa7fe393da1cecd46f06a06c2ef007c8e14e3e73c9cf5a61d74983d7f78c4c45
+machine_hash: 95632f00ec722700f4a0c4a4c34ff3d39e698ddd6ef218afce588803ace67619
 product: descript
 product_name: Descript
 record:
@@ -63,6 +63,8 @@ type: change
 # Fancy Captions
 
 **Descript** · 2020-10-21 · [[Themes/multimodal|Multimodal Input]] · [Official source](https://feedback.descript.com/changelog/fancy-captions) · from [[Releases/Descript/descript-2020-10-21-5f8e87870f17016263172cb0-8624db19|Fancy Captions]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -85,7 +87,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

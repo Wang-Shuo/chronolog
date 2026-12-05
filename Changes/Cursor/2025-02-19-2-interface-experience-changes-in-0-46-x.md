@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 15c3b0fabd5ff53211f5181270227485d1ef799335e87e88f04f5a2f8a74ddcf
+machine_hash: e4e18969ce4db4044fdf757d8b39b45f4500c2fd52f1ba919dd6b1f8f335ce70
 product: cursor
 product_name: Cursor
 record:
@@ -43,8 +43,8 @@ record:
   title: 2 Interface Experience changes in 0.46.x
   type: change
 related_changes:
-- '[[Changes/AnythingLLM/2025-02-18-chore-onboarding-language-translations-by-timothycarambat-in-https-github-com-mi|CHORE
-  Onboarding language translations]]'
+- '[[Changes/LM Studio/2025-02-18-new-runtime-cmd-ctrl-shift-r-page-ui|New: Runtime
+  (cmd/ctrl + shift + R) page UI]]'
 - '[[Changes/LM Studio/2025-02-18-turn-on-in-chat-sidebar|Turn on in chat sidebar]]'
 - "[[Changes/Notion/2025-02-18-see-who-has-access-to-your-doc|See who has access to
   your doc \U0001F440]]"
@@ -59,6 +59,8 @@ type: change
 # 2 Interface Experience changes in 0.46.x
 
 **Cursor** · 2025-02-19 · [[Themes/interface-experience|Interface Experience]] · Digest · [Official source](https://cursor.com/changelog/0-46-x) · from [[Releases/Cursor/cursor-2025-02-19-0-46-x-https-cursor-com-changelog-0-46-x-640a0a10|Agent is ready and UI refresh]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -77,7 +79,7 @@ Source: https://cursor.com/changelog/0-46-x
 - [[Changes/Cursor/2025-02-19-2-apps-and-integrations-changes-in-0-46-x|2 Apps and Integrations changes in 0.46.x]] · Apps and Integrations
 - [[Changes/Cursor/2025-02-19-ignore-files-cursorignore-now-blocks-files-from-being-added-in-chat-or-sent-up-f|Ignore files: .cursorignore now blocks files from being added in chat or sent up…]] · Editor Experience
 - [[Changes/Cursor/2025-02-19-0-46-9-memory-and-performances-fixes-composer-chat-remembers-your-last-mode-sele|0.46.9: Memory and performances fixes, composer/chat remembers your last mode…]] · Memory and Personalization
-- [[Changes/Cursor/2025-02-19-ui-refresh-phase-one-of-a-fresh-coat-of-paint-with-new-default-cursor-themes-des|UI refresh: Phase one of a fresh coat of paint with new default Cursor themes…]] · Context Window
+- [[Changes/Cursor/2025-02-19-ui-refresh-phase-one-of-a-fresh-coat-of-paint-with-new-default-cursor-themes-des|UI refresh: Phase one of a fresh coat of paint with new default Cursor themes…]] · Agent Mode
 - [[Changes/Cursor/2025-02-19-tab-rebinding-tab-suggestions-can-now-be-rebound-to-a-different-keybinding-using|Tab rebinding: Tab suggestions can now be rebound to a different keybinding using…]] · Editor Experience
 - [[Changes/Cursor/2025-02-19-agent-is-ready-agent-is-now-the-default-mode-bringing-a-more-powerful-and-unifie|Agent is ready: Agent is now the default mode, bringing a more powerful and unified…]] · Agent Mode
 - [[Changes/Cursor/2025-02-19-agent-tool-limit-upon-reaching-the-25-tool-call-limit-you-can-press-continue-to|Agent tool limit]] · Agent Mode
@@ -97,7 +99,7 @@ Source: https://cursor.com/changelog/0-46-x
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

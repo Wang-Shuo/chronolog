@@ -2,8 +2,9 @@
 changes_count: 11
 date: '2026-02-11'
 description: 'GitHub Copilot CLI release 0.0.407 on 2026-02-11: 11 tracked changes
-  across Account and Access, Agent Mode, Apps and Integrations, Context Window, Developer…'
-machine_hash: 3526b1cedccd6bb5c80fce65a21a28a136408e18912ece0f49fbad72a5dd59ed
+  across Developer Workflow, Account and Access, Agent Mode, Apps and Integrations,
+  Editor…'
+machine_hash: 4090d07bb79359d82ea56ce968c0c06892df764ace15216891eefe5d5860b3da
 product: github-copilot-cli
 product_name: GitHub Copilot CLI
 record:
@@ -43,7 +44,7 @@ Tracked 11 cards from 36 candidate lines.
 
 ## Change Cards
 <!-- chronolog:begin region="cards" -->
-- [[Changes/GitHub Copilot CLI/2026-02-11-expose-session-context-in-session-list-sdk-response|Expose session context in session.list SDK response]] · Context Window
+- [[Changes/GitHub Copilot CLI/2026-02-11-expose-session-context-in-session-list-sdk-response|Expose session context in session.list SDK response]] · Developer Workflow
 - [[Changes/GitHub Copilot CLI/2026-02-11-2-account-and-access-changes-in-v0-0-407|2 Account and Access changes in v0.0.407]] · Account and Access · Digest
 - [[Changes/GitHub Copilot CLI/2026-02-11-2-model-support-changes-in-v0-0-407|2 Model Support changes in v0.0.407]] · Model Support · Digest
 - [[Changes/GitHub Copilot CLI/2026-02-11-3-apps-and-integrations-changes-in-v0-0-407|3 Apps and Integrations changes in v0.0.407]] · Apps and Integrations · Digest

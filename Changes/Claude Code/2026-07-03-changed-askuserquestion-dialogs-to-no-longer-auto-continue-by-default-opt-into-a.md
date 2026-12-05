@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 5eb9fe16ae89461fe47117e7f45d7870624e3bba5d38707b7206a4b331ddd539
+machine_hash: 08a1c94850a0cbf8f2fc27dd13f1e48c0d71a2a19938fed8b459d7ff95dcebb8
 product: claude-code
 product_name: Claude Code
 record:
@@ -61,6 +61,8 @@ type: change
 # Changed `AskUserQuestion` dialogs to no longer auto-continue by default
 
 **Claude Code** · 2026-07-03 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://github.com/anthropics/claude-code/releases/tag/v2.1.200) · from [[Releases/Claude Code/claude-code-2026-07-03-v2-1-200-github-348415228-64d6d68d|v2.1.200]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -81,13 +83,13 @@ type: change
 ## Nearby in Interface Experience
 
 - Earlier: 2026-07-02 · Raycast · [[Changes/Raycast/2026-07-02-ai-added-support-to-search-for-providers-in-model-picker|AI: Added support to search for providers in model picker]]
-- Later: 2026-07-03 · Raycast · [[Changes/Raycast/2026-07-03-ui-aligned-date-picker-icon-indicator-treatment-with-other-selects|UI : Aligned date picker icon/indicator treatment with other selects]]
+- Later: 2026-07-03 · Raycast · [[Changes/Raycast/2026-07-03-file-search-you-can-now-search-contents-of-text-documents-from-within-file-searc|File Search : You can now search contents of text documents from within File Search…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

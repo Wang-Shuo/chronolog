@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: f7905efdc131dadfcf12e5d418f9370f82e487832112286fd65e16608a8e4f4e
+machine_hash: 2f542f03d017226ae54a8836129a59bc04fecae2feda64f1038b465ef55f7470
 product: windsurf
 product_name: Windsurf
 record:
@@ -69,6 +69,8 @@ type: change
 # CLI and Devin Local
 
 **Windsurf** · 2026-06-23 · [[Themes/developer-workflow|Developer Workflow]] · Launch · [Official source](https://docs.devin.ai/desktop/changelog#v3-3-18) · from [[Releases/Windsurf/windsurf-2026-06-23-v3-3-18-b3edad75|v3.3.18]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -101,7 +103,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
+- Earliest classified record in the tracked set (unreviewed): 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

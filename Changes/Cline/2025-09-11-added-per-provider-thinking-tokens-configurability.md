@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 6aa33d0f0fae6b10558b39a07ddfaa7da0db3b013776c17db16b2693035ba11c
+machine_hash: 64b55b9263a0fe6d355519b199f281befddc19bd6779ae47c9057895fc75f021
 product: cline
 product_name: Cline
 record:
@@ -57,6 +57,8 @@ type: change
 # Added per-provider thinking tokens configurability
 
 **Cline** · 2025-09-11 · [[Themes/context-window|Context Window]] · [Official source](https://github.com/cline/cline/releases/tag/v3.28.0) · from [[Releases/Cline/cline-2025-09-11-v3-28-0-github-246638695-88c662f3|v3.28.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -85,7 +87,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

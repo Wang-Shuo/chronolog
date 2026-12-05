@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 49ccab3fe02b45f08071f9441901b5d7acbed07e93803f220ce67fff669d4dd3
+machine_hash: 52b1243932453355eb51cb50ceae38d1c276b1a11423668f0828980ee2769c17
 product: cursor
 product_name: Cursor
 record:
@@ -60,6 +60,8 @@ type: change
 # (Also, you can now use up/down arrows for history in chat.)
 
 **Cursor** · 2023-07-03 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://cursor.com/changelog/0-2-39) · from [[Releases/Cursor/cursor-2023-07-03-0-2-39-https-cursor-com-changelog-0-2-39-cbfe6a5f|New inline edits]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,7 +88,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

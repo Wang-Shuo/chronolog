@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: d6bfb21dcab572139445f4923653f86c3e653329393bf6f56b5dcf0584ffb0ff
+machine_hash: 57aa86b7d712afdddeb46e2e461658af85322bbb0843dca6e5ac056e5e5480b6
 product: aider
 product_name: Aider
 record:
@@ -61,6 +61,8 @@ type: change
 # [Voice-to-code](https://aider.chat/docs/voice.html) support, which allows you…
 
 **Aider** · 2023-08-11 · [[Themes/voice|Voice and Audio]] · [Official source](https://github.com/Aider-AI/aider/releases/tag/v0.12.0) · from [[Releases/Aider/aider-2023-08-11-v0-12-0-github-116058625-6861e6b4|v0.12.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -85,7 +87,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: d9455234e6c155f7851a984cb9250034ddff9baf09f67e6b8f5ad6ea7477cde1
+machine_hash: 03afbaf783ab532ab31e380a2b0bebb57e0793a736eb5f99faaca569e82badd5
 product: elevenlabs
 product_name: ElevenLabs
 record:
@@ -74,6 +74,8 @@ type: change
 # Updated Endpoints
 
 **ElevenLabs** · 2025-03-03 · [[Themes/file-data|Files and Data]] · [Official source](https://elevenlabs.io/docs/changelog/2025/3/3) · from [[Releases/ElevenLabs/elevenlabs-2025-03-03-2025-03-03-b2b19356|ElevenLabs updates — 2025-03-03]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -109,7 +111,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-in-document-export-there-s-a-field-where-the-user-can-add-the-number-of-seconds|Timecode offset]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-in-document-export-there-s-a-field-where-the-user-can-add-the-number-of-seconds|Timecode offset]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

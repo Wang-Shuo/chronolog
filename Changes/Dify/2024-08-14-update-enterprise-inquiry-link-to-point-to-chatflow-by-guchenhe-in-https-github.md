@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: dd406ad453c2112c654ac5ce4125396b6b54f7220f9e95ba544d6a5e12e8eeab
+machine_hash: 44d3377f3dabe519725806a1bf59e48f95c1e5f82d9e3058668a74b251da24e6
 product: dify
 product_name: Dify
 record:
@@ -41,12 +41,12 @@ record:
   title: update enterprise inquiry link to point to chatflow
   type: change
 related_changes:
+- "[[Changes/Open WebUI/2024-04-28-improved-admin-panel-admins-can-now-conveniently-check-users-chat-lists-and-last|\U0001F468\U0001F4BC
+  Improved Admin Panel]]"
 - "[[Changes/Open WebUI/2024-05-02-super-admin-assignment-the-first-signup-is-automatically-assigned-a-super-admin|\U0001F451
   Super Admin Assignment]]"
 - '[[Changes/Descript/2024-05-07-new-security-tools-for-enterprise-admins|New Security
   Tools for Enterprise Admins]]'
-- '[[Changes/Gemini/2024-05-23-enterprise-grade-data-protections-for-workspace-for-education-customers-is-now-a|Enterprise-grade
-  data protections for Workspace for Education customers is now…]]'
 source_release: '[[Releases/Dify/dify-2024-08-14-0-7-0-github-170141477-acb406bb|dify-2024-08-14-0-7-0-github-170141477-acb406bb]]'
 source_type: github_releases
 theme: enterprise-admin
@@ -58,6 +58,8 @@ type: change
 # update enterprise inquiry link to point to chatflow
 
 **Dify** · 2024-08-14 · [[Themes/enterprise-admin|Enterprise and Administration]] · [Official source](https://github.com/langgenius/dify/releases/tag/0.7.0) · from [[Releases/Dify/dify-2024-08-14-0-7-0-github-170141477-acb406bb|v0.7.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -84,14 +86,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Enterprise and Administration
 
-- Earlier: 2024-05-23 · Gemini · [[Changes/Gemini/2024-05-23-enterprise-grade-data-protections-for-workspace-for-education-customers-is-now-a|Enterprise-grade data protections for Workspace for Education customers is now…]]
+- Earlier: 2024-05-07 · Descript · [[Changes/Descript/2024-05-07-new-security-tools-for-enterprise-admins|New Security Tools for Enterprise Admins]]
 - Later: 2024-08-27 · Descript · [[Changes/Descript/2024-08-27-ai-usage-dashboard-admin-view|AI Usage dashboard admin view]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
+- Earliest classified record in the tracked set (unreviewed): 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

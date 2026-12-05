@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: launch
-machine_hash: 7caef5653b4e1d57494f1f94df3ea2fa7d81a1ba3203d064598f8db266359164
+machine_hash: d929b0e989de20a3d9e3e396c35c27c24199ac4e855657c9c52a873d8633eb84
 product: notion
 product_name: Notion
 record:
@@ -71,6 +71,8 @@ type: change
 # Set guardrails before Custom Agents run
 
 **Notion** · 2026-05-05 · [[Themes/agent-mode|Agent Mode]] · Launch · [Official source](https://www.notion.com/releases/2026-05-05) · from [[Releases/Notion/notion-2026-05-05-https-www-notion-com-releases-2026-05-05-4db10db4|New Custom Agent controls for admins]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -101,7 +103,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

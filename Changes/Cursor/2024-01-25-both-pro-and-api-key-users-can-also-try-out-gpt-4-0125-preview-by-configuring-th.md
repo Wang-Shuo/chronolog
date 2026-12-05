@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: af29d176561299d51d7a2df0139abace2e9ffa1781b9c5861dc7cc734ff0c87c
+machine_hash: a4ffca05504d8819f20e42bd53a86286cfa7d71a870ad01d7267a0b5525ca7b4
 product: cursor
 product_name: Cursor
 record:
@@ -68,6 +68,8 @@ type: change
 # Both pro and API key users can also try out gpt-4-0125-preview by configuring…
 
 **Cursor** · 2024-01-25 · [[Themes/model-support|Model Support]] · [Official source](https://cursor.com/changelog/0-24-x) · from [[Releases/Cursor/cursor-2024-01-25-0-24-x-https-cursor-com-changelog-0-24-x-c3b46238|@Web, gpt-4-0125-preview]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -93,7 +95,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

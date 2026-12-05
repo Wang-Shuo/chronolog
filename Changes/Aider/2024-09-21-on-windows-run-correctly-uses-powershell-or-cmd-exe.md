@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: b5a9f2d579559bd61cc792da34751a660b73b5f8296fb5523fcce962ac9acfb1
+machine_hash: 4761e48561fea8cfe99ceb2daa56a79d9cd0bebf54154574be45fbebf668a222
 product: aider
 product_name: Aider
 record:
@@ -60,6 +60,8 @@ type: change
 # On Windows, `/run` correctly uses PowerShell or cmd.exe
 
 **Aider** · 2024-09-21 · [[Themes/mobile-desktop|Mobile and Desktop]] · [Official source](https://github.com/Aider-AI/aider/releases/tag/v0.57.0) · from [[Releases/Aider/aider-2024-09-21-v0-57-0-github-176248363-c44e2603|Aider v0.57.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,7 +89,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

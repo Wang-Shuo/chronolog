@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: a440793205b73da7acb2db356615f05ecb185a978aaa7e3a3013dc453ab03388
+machine_hash: 38b055498c6d86ee7b68347324755e58ed325369593d622eadae2c920729902a
 product: dify
 product_name: Dify
 record:
@@ -58,6 +58,8 @@ type: change
 # Update login.py
 
 **Dify** · 2025-03-11 · [[Themes/account-access|Account and Access]] · [Official source](https://github.com/langgenius/dify/releases/tag/1.0.1) · from [[Releases/Dify/dify-2025-03-11-1-0-1-github-204980295-9e378bef|v1.0.1]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -90,7 +92,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

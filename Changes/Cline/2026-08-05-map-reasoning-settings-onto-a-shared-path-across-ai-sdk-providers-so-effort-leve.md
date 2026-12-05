@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: b7a867cf4aa9a31e4d9a795fb73093473cc424b456c846e8aa5d22b119d96dc0
+machine_hash: a3c36f9064b83bac93a2fe0053604f6f9198e5ab58c201826c53a409836787e1
 product: cline
 product_name: Cline
 record:
@@ -65,6 +65,8 @@ type: change
 # Map reasoning settings onto a shared path across AI SDK providers, so effort levels…
 
 **Cline** · 2026-08-05 · [[Themes/apps-integrations|Apps and Integrations]] · [Official source](https://github.com/cline/cline/releases/tag/v4.1.5) · from [[Releases/Cline/cline-2026-08-05-v4-1-5-github-365842086-760e9ead|v4.1.5]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -89,7 +91,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

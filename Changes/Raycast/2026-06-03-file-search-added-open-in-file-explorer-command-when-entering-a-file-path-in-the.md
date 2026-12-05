@@ -1,23 +1,23 @@
 ---
 card_id: raycast-2026-06-03-233214
 date: '2026-06-03'
-description: 'Raycast · 2026-06-03 · Developer Workflow: File Search : Added “Open
+description: 'Raycast · 2026-06-03 · Interface Experience: File Search : Added “Open
   In File Explorer” command when entering a file path in the root search'
 diffusion:
-  first_in_tracked: '[[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter
-    Colors]]'
+  first_in_tracked: '[[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed
+    Sidebar]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 2822
+  lag_days: 2607
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
-  theme: developer-workflow
+  theme: interface-experience
   tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 9c8f27facfbb5ee0d81d45fd72efe45ce81ef5328d98f2edf97d68059affd0c2
+machine_hash: d7175f6570c3e8da16c1d5b2fe5c790170a69200756872eb8f9f54a111433eac
 product: raycast
 product_name: Raycast
 record:
@@ -38,22 +38,21 @@ record:
   slug: file-search-added-open-in-file-explorer-command-when-entering-a-file-path-in-the
   source_release: raycast-2026-06-03-windows-0-62-00226600
   source_type: raycast_changelog
-  theme: developer-workflow
-  theme_matches: []
-  theme_resolution: manual-semantic-rule-v1
+  theme: interface-experience
+  theme_resolution: semantic-boundary-review-v1
   title: 'File Search : Added “Open In File Explorer” command when entering a file
     path…'
   type: change
 related_changes:
-- '[[Changes/GitHub Copilot CLI/2026-06-02-experimental-new-ui-with-easy-access-to-issues-pull-requests-and-gists|/experimental
-  new UI with easy access to issues, pull requests, and gists]]'
-- '[[Changes/Kimi Code/2026-06-02-3-developer-workflow-changes-in-kimi-code-0-8-0|3
-  Developer Workflow changes in Kimi Code 0.8.0]]'
-- '[[Changes/Claude Code/2026-06-03-tools-explicitly-listing-grep-glob-now-provides-the-dedicated-search-tools-on-na|--tools:
-  explicitly listing Grep/Glob now provides the dedicated search tools…]]'
+- '[[Changes/Claude Code/2026-06-03-clicking-a-slash-command-in-the-autocomplete-menu-now-fills-it-into-your-prompt|Clicking
+  a slash command in the autocomplete menu now fills it into your prompt…]]'
+- '[[Changes/Devin/2026-06-03-persisted-orange-sidebar-indicator-for-quota-suspended-sessions-made-question-an|Persisted
+  orange sidebar indicator for quota-suspended sessions]]'
+- '[[Changes/Kimi Code/2026-06-03-2-interface-experience-changes-in-kimi-code-0-9-0|2
+  Interface Experience changes in Kimi Code 0.9.0]]'
 source_release: '[[Releases/Raycast/raycast-2026-06-03-windows-0-62-00226600|raycast-2026-06-03-windows-0-62-00226600]]'
 source_type: raycast_changelog
-theme: developer-workflow
+theme: interface-experience
 title: 'File Search : Added “Open In File Explorer” command when entering a file path…'
 type: change
 ---
@@ -61,7 +60,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # File Search : Added “Open In File Explorer” command when entering a file path…
 
-**Raycast** · 2026-06-03 · [[Themes/developer-workflow|Developer Workflow]] · [Official source](https://www.raycast.com/changelog/windows/0-62) · from [[Releases/Raycast/raycast-2026-06-03-windows-0-62-00226600|Raycast windows 0.62]]
+**Raycast** · 2026-06-03 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://www.raycast.com/changelog/windows/0-62) · from [[Releases/Raycast/raycast-2026-06-03-windows-0-62-00226600|Raycast windows 0.62]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -79,16 +80,16 @@ type: change
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Developer Workflow
+## Nearby in Interface Experience
 
-- Earlier: 2026-06-03 · Claude Code · [[Changes/Claude Code/2026-06-03-tools-explicitly-listing-grep-glob-now-provides-the-dedicated-search-tools-on-na|--tools: explicitly listing Grep/Glob now provides the dedicated search tools…]]
+- Earlier: 2026-06-03 · Kimi Code · [[Changes/Kimi Code/2026-06-03-2-interface-experience-changes-in-kimi-code-0-9-0|2 Interface Experience changes in Kimi Code 0.9.0]]
 - Later: 2026-06-03 · Raycast · [[Changes/Raycast/2026-06-03-file-search-added-open-in-finder-command-when-entering-a-file-path-in-the-root-s|File Search : Added “Open In Finder” command when entering a file path in the root search]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

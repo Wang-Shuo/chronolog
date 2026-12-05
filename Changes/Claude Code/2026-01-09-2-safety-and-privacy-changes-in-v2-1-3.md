@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 4678ade4445bdf2079d53328095a8ba398b015d0e3f7edc5b5a9d2b20d4070a2
+machine_hash: e610eb08c9754e9fb262970a48c58ce3062e67be57355f6fe46b711e75346dbe
 product: claude-code
 product_name: Claude Code
 record:
@@ -64,6 +64,8 @@ type: change
 # 2 Safety and Privacy changes in v2.1.3
 
 **Claude Code** · 2026-01-09 · [[Themes/safety-privacy|Safety and Privacy]] · Digest · [Official source](https://github.com/anthropics/claude-code/releases/tag/v2.1.3) · from [[Releases/Claude Code/claude-code-2026-01-09-v2-1-3-github-275638643-101f767c|v2.1.3]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -79,9 +81,9 @@ Source: https://github.com/anthropics/claude-code/releases/tag/v2.1.3
 <!-- chronolog:begin region="context" -->
 ## Also in this release
 
-- [[Changes/Claude Code/2026-01-09-merged-slash-commands-and-skills-simplifying-the-mental-model-with-no-change-in|Merged slash commands and skills, simplifying the mental model with no change in behavior]] · Model Support
 - [[Changes/Claude Code/2026-01-09-2-interface-experience-changes-in-v2-1-3|2 Interface Experience changes in v2.1.3]] · Interface Experience
 - [[Changes/Claude Code/2026-01-09-improved-slash-command-suggestion-readability-by-truncating-long-descriptions-to|Improved slash command suggestion readability by truncating long descriptions to 2 lines]] · Developer Workflow
+- [[Changes/Claude Code/2026-01-09-merged-slash-commands-and-skills-simplifying-the-mental-model-with-no-change-in|Merged slash commands and skills, simplifying the mental model with no change in behavior]] · Other changes
 - [[Changes/Claude Code/2026-01-09-changed-tool-hook-execution-timeout-from-60-seconds-to-10-minutes|Changed tool hook execution timeout from 60 seconds to 10 minutes]] · Other changes
 <!-- chronolog:end -->
 
@@ -95,7 +97,7 @@ Source: https://github.com/anthropics/claude-code/releases/tag/v2.1.3
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

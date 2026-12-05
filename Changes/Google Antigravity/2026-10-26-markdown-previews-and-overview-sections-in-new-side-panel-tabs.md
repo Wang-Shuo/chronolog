@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 0126d894f3dc433945171b4d7f4338f70757fb00a59f2d6fae40b0d4eb791c49
+machine_hash: f6d37a577b3135033f26cf44b2433e4cb3a6567406e5fbcb0f3e54ddc9fef643
 product: google-antigravity
 product_name: Google Antigravity
 record:
@@ -64,6 +64,8 @@ type: change
 # Markdown previews and overview sections in new side panel tabs
 
 **Google Antigravity** · 2026-10-26 · [[Themes/editor-experience|Editor Experience]] · Launch · [Official source](https://antigravity.google/releases?tab=hub&version=2.27.0) · from [[Releases/Google Antigravity/google-antigravity-2026-10-26-rel-hub-2-27-0-b7a7cc1e|HUB v2.27.0 — Markdown previews and overview sections in new side panel tabs]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -89,7 +91,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

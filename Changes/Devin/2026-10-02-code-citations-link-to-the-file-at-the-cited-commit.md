@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: e166354be171fb75c7d29bb6d7cdfbfc24f7ddbd68157b2ccb62d6866c076aa7
+machine_hash: 09279bbb0591b44bff8bf62d6f534c740f264c54a6914f534ba5542718561ac9
 product: devin
 product_name: Devin
 record:
@@ -62,6 +62,8 @@ type: change
 # Code Citations Link to the File at the Cited Commit
 
 **Devin** · 2026-10-02 · [[Themes/developer-workflow|Developer Workflow]] · Launch · [Official source](https://docs.devin.ai/release-notes/2026) · from [[Releases/Devin/devin-2026-10-02-2026-10-02-3eeb4015|Devin updates — 2026-10-02]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -79,12 +81,12 @@ type: change
 - [[Changes/Devin/2026-10-02-sidebar-search-and-filters|Sidebar Search and Filters]] · Interface Experience
 - [[Changes/Devin/2026-10-02-github-comments-that-start-sessions-get-an-reaction|GitHub Comments That Start Sessions Get an 👀 Reaction]] · Developer Workflow
 - [[Changes/Devin/2026-10-02-mcp-connect-card-in-sessions|MCP Connect Card in Sessions]] · Apps and Integrations
-- [[Changes/Devin/2026-10-02-microsoft-teams-polish|Microsoft Teams Polish]] · Collaboration
+- [[Changes/Devin/2026-10-02-microsoft-teams-polish|Microsoft Teams Polish]] · Apps and Integrations
 - [[Changes/Devin/2026-10-02-test-recording-viewer-fullscreen|Test Recording Viewer Fullscreen]] · Interface Experience
 - [[Changes/Devin/2026-10-02-select-all-findings-of-a-severity|Select All Findings of a Severity]] · Safety and Privacy
 - [[Changes/Devin/2026-10-02-bitbucket-data-center-oauth-apps|Bitbucket Data Center OAuth Apps]] · Account and Access
 - [[Changes/Devin/2026-10-02-organization-and-enterprise-mcp-authentication-editors|Organization and Enterprise MCP Authentication Editors]] · Account and Access
-- [[Changes/Devin/2026-10-02-microsoft-teams-access-settings-are-enforced|Microsoft Teams Access Settings Are Enforced]] · Collaboration
+- [[Changes/Devin/2026-10-02-microsoft-teams-access-settings-are-enforced|Microsoft Teams Access Settings Are Enforced]] · Search and Browsing
 - [[Changes/Devin/2026-10-02-plugin-previews-before-install|Plugin Previews Before Install]] · Apps and Integrations
 - [[Changes/Devin/2026-10-02-outposts|Outposts]] · Editor Experience
 - [[Changes/Devin/2026-10-02-jira-invalid-webhook-connections-surface-immediately|Jira: Invalid Webhook Connections Surface Immediately]] · Apps and Integrations
@@ -103,7 +105,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
+- Earliest classified record in the tracked set (unreviewed): 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

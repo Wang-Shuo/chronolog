@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: b3a42f00d0764b9117129e6dabd8858ac51c475b51fb256b9eaeba3ffca2a239
+machine_hash: 5cc04c9d0ce663f4056dcf1a7831f71811bcd72300e93c2f8628cce95ceccde3
 product: ollama
 product_name: Ollama
 record:
@@ -66,6 +66,8 @@ type: change
 # Image generation models will now respect the `OLLAMA_LOAD_TIMEOUT` variable
 
 **Ollama** · 2026-02-12 · [[Themes/image-generation|Image Generation]] · [Official source](https://github.com/ollama/ollama/releases/tag/v0.16.1) · from [[Releases/Ollama/ollama-2026-02-12-v0-16-1-github-285905972-92dc17fe|v0.16.1]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -91,7 +93,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-06-26 · Descript · [[Changes/Descript/2023-06-26-text-to-image-generation|Text-to-image generation]]
+- Earliest classified record in the tracked set (unreviewed): 2023-06-26 · Descript · [[Changes/Descript/2023-06-26-text-to-image-generation|Text-to-image generation]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

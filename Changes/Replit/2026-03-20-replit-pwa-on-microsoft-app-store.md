@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: expansion
-machine_hash: f3646a3180440cb8d0a1c332f11134bcf147989206fc044f85390cb2b994bfa6
+machine_hash: 25542f2ab6cc710eadab263f39246a594c8f13cd93da7f95fd26e847e8bded51
 product: replit
 product_name: Replit
 record:
@@ -63,6 +63,8 @@ type: change
 # Replit PWA on Microsoft App Store
 
 **Replit** · 2026-03-20 · [[Themes/mobile-desktop|Mobile and Desktop]] · Expansion · [Official source](https://docs.replit.com/updates/2026/03/20/changelog) · from [[Releases/Replit/replit-2026-03-20-2026-03-20-d0928006|Replit updates — 2026-03-20]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -89,7 +91,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: launch
-machine_hash: 7bce81566f868243413c6424c5f75b136f5c5382d34ec2654226ff034bb113f4
+machine_hash: 7284a18ce3970ab34507ec07c7caa77debd287904ac7ee0ef9b1ea51096f2f7e
 product: cursor
 product_name: Cursor
 record:
@@ -71,6 +71,8 @@ type: change
 # New cloud agent hooks
 
 **Cursor** · 2026-07-10 · [[Themes/agent-mode|Agent Mode]] · Launch · [Official source](https://cursor.com/changelog/side-chat) · from [[Releases/Cursor/cursor-2026-07-10-3-11-https-cursor-com-changelog-side-chat-c762410d|Side Chats and Conversation Search]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -102,7 +104,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

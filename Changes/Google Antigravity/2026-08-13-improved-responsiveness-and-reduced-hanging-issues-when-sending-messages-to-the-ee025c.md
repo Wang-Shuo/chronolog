@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: change
-machine_hash: ca9772c4b8af4d5389ff2e0fc5be8235de248cc1ad3cc794eeb03a9c3cb3c76a
+machine_hash: c7ca6a79cbb20cf65f75776817868ae085f41120b4c18c3328afd88ab819ff1a
 product: google-antigravity
 product_name: Google Antigravity
 record:
@@ -74,6 +74,8 @@ type: change
 # Improved responsiveness and reduced hanging issues when sending messages to the agent
 
 **Google Antigravity** · 2026-08-13 · [[Themes/reliability-performance|Reliability and Performance]] · [Official source](https://antigravity.google/releases?tab=hub&version=2.8.1) · from [[Releases/Google Antigravity/google-antigravity-2026-08-13-rel-hub-2-8-1-d42d8a75|HUB v2.8.1 — Chat Responsiveness Improvements]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -98,7 +100,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

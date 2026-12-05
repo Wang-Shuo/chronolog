@@ -1,30 +1,20 @@
 ---
 card_id: gemini-cli-2025-08-06-76018d
 date: '2025-08-06'
-description: 'Gemini CLI · 2025-08-06 · Context Window: 3 changes in Release v0.1.18
+description: 'Gemini CLI · 2025-08-06 · Other changes: 3 changes in Release v0.1.18
   — bug(ux): update context percentage when /clear command is run by @nsalerni in…'
-diffusion:
-  first_in_tracked: '[[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click
-    to select a range]]'
-  inference: No adoption, equivalence, or causation claim.
-  lag_days: 2149
-  relation: same-theme-chronology
-  role: later-observed
-  scope: tracked-products-only
-  theme: context-window
-  tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 6649a086773e89aec90cf07dea0a2d12b6f454f2d3d0c40b4d74d9aacae5b7d0
+machine_hash: 6e8c7ce5f98e8c5612e5b234c2c7eb1d2e7074ad5d630c4cdd2d8bad92272f7b
 product: gemini-cli
 product_name: Gemini CLI
 record:
   card_id: gemini-cli-2025-08-06-76018d
   comparison: ''
   date: '2025-08-06'
-  description: 'Gemini CLI — Release v0.1.18: 3 Context Window changes'
+  description: 'Gemini CLI — Release v0.1.18: 3 other changes'
   evidence:
   - quote: 'bug(ux): update context percentage when /clear command is run by @nsalerni
       in https://github.com/google-gemini/gemini-cli/pull/4162'
@@ -42,25 +32,22 @@ record:
   slug: 3-context-window-changes-in-v0-1-18
   source_release: gemini-cli-2025-08-06-v0-1-18-github-237823435-7c1f8990
   source_type: github_releases
-  theme: context-window
-  title: 3 Context Window changes in v0.1.18
+  theme: uncategorized
+  theme_resolution: semantic-boundary-review-v1
+  theme_review_reason: semantic boundary requires source-context review
+  title: 3 other changes in v0.1.18
   type: change
-related_changes:
-- '[[Changes/Cursor/2025-08-06-admin-api-for-blocklists-block-specific-files-or-directories-from-being-indexed|Admin
-  API for blocklists]]'
-- '[[Changes/Devin/2025-08-06-linear-org-auto-switch|Linear Org Auto-Switch]]'
-- '[[Changes/Devin/2025-08-06-idp-groups-settings-page|IdP Groups Settings Page]]'
 source_release: '[[Releases/Gemini CLI/gemini-cli-2025-08-06-v0-1-18-github-237823435-7c1f8990|gemini-cli-2025-08-06-v0-1-18-github-237823435-7c1f8990]]'
 source_type: github_releases
-theme: context-window
-title: 3 Context Window changes in v0.1.18
+theme: uncategorized
+title: 3 other changes in v0.1.18
 type: change
 ---
 
 <!-- chronolog:begin region="header" -->
-# 3 Context Window changes in v0.1.18
+# 3 other changes in v0.1.18
 
-**Gemini CLI** · 2025-08-06 · [[Themes/context-window|Context Window]] · Digest · [Official source](https://github.com/google-gemini/gemini-cli/releases/tag/v0.1.18) · from [[Releases/Gemini CLI/gemini-cli-2025-08-06-v0-1-18-github-237823435-7c1f8990|Release v0.1.18]]
+**Gemini CLI** · 2025-08-06 · Other changes · Digest · [Official source](https://github.com/google-gemini/gemini-cli/releases/tag/v0.1.18) · from [[Releases/Gemini CLI/gemini-cli-2025-08-06-v0-1-18-github-237823435-7c1f8990|Release v0.1.18]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -84,7 +71,6 @@ Source: https://github.com/google-gemini/gemini-cli/releases/tag/v0.1.18
 - [[Changes/Gemini CLI/2025-08-06-6-automation-and-scheduling-changes-in-v0-1-18|6 Automation and Scheduling changes in v0.1.18]] · Automation and Scheduling
 - [[Changes/Gemini CLI/2025-08-06-26-apps-and-integrations-changes-in-v0-1-18|26 Apps and Integrations changes in v0.1.18]] · Apps and Integrations
 - [[Changes/Gemini CLI/2025-08-06-2-mobile-and-desktop-changes-in-v0-1-18|2 Mobile and Desktop changes in v0.1.18]] · Mobile and Desktop
-- [[Changes/Gemini CLI/2025-08-06-20-model-support-changes-in-v0-1-18|20 Model Support changes in v0.1.18]] · Model Support
 - [[Changes/Gemini CLI/2025-08-06-6-agent-mode-changes-in-v0-1-18|6 Agent Mode changes in v0.1.18]] · Agent Mode
 - [[Changes/Gemini CLI/2025-08-06-6-account-and-access-changes-in-v0-1-18|6 Account and Access changes in v0.1.18]] · Account and Access
 - [[Changes/Gemini CLI/2025-08-06-2-memory-and-personalization-changes-in-v0-1-18|2 Memory and Personalization changes in v0.1.18]] · Memory and Personalization
@@ -92,19 +78,15 @@ Source: https://github.com/google-gemini/gemini-cli/releases/tag/v0.1.18
 - [[Changes/Gemini CLI/2025-08-06-27-editor-experience-changes-in-v0-1-18|27 Editor Experience changes in v0.1.18]] · Editor Experience
 - [[Changes/Gemini CLI/2025-08-06-2-interface-experience-changes-in-v0-1-18|2 Interface Experience changes in v0.1.18]] · Interface Experience
 - [[Changes/Gemini CLI/2025-08-06-114-other-changes-in-v0-1-18|114 other changes in v0.1.18]] · Other changes
+- [[Changes/Gemini CLI/2025-08-06-20-model-support-changes-in-v0-1-18|20 other changes in v0.1.18]] · Other changes
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Context Window
 
-- Earlier: 2025-08-06 · Devin · [[Changes/Devin/2025-08-06-idp-groups-settings-page|IdP Groups Settings Page]]
-- Later: 2025-08-06 · LM Studio · [[Changes/LM Studio/2025-08-06-gpt-oss-openai-compat-api-remove-structural-tokens-etc-from-v1-chat-completions|gpt-oss OpenAI-compat API Remove structural tokens (, , etc...)…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
-## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

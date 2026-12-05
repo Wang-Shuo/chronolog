@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 5acf85a026aee516221d8b0c6b47898976027bd031cfbdf88ab35c2b321a980d
+machine_hash: d7f1334e7b8c314d44b5ce1837a6a8c7084acfb37b6ccfde044ebc68995a58d3
 product: raycast
 product_name: Raycast
 record:
@@ -58,6 +58,8 @@ type: change
 # AI Commands: Improve text selection reliability and speed
 
 **Raycast** · 2024-04-24 · [[Themes/reliability-performance|Reliability and Performance]] · [Official source](https://www.raycast.com/changelog/macos-v1/1-72-0) · from [[Releases/Raycast/raycast-2024-04-24-macos-v1-1-72-0-babd2036|Raycast macos-v1 1.72.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,7 +88,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

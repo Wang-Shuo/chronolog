@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: a72f8cf73717597503d030945d0d3bd2c019c33fa64016100c7bc716d94756f0
+machine_hash: fc9673f57fb6d0f3ee1c10d0646972d3700619ca4740a2cf9a4ee17e534d66b0
 product: descript
 product_name: Descript
 record:
@@ -67,6 +67,8 @@ type: change
 # What is "Optimize File Size"?
 
 **Descript** · 2025-08-29 · [[Themes/video-generation|Video Generation]] · Launch · [Official source](https://feedback.descript.com/changelog/release-roundupaugust-29th-2025) · from [[Releases/Descript/descript-2025-08-29-68b1e395b74af4d306806f9e-cb74db75|Release roundup—August 29th, 2025]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -84,7 +86,7 @@ type: change
 - [[Changes/Descript/2025-08-29-how-to-access-eleven-labs-v3|How to access Eleven Labs V3]] · Model Support
 - [[Changes/Descript/2025-08-29-export-menu-updates|Export menu updates]] · Interface Experience
 - [[Changes/Descript/2025-08-29-what-s-new|What’s new?]] · Editor Experience
-- [[Changes/Descript/2025-08-29-new-in-ai-speakers-eleven-labs-v3|New in AI Speakers—Eleven Labs V3]] · Model Support
+- [[Changes/Descript/2025-08-29-new-in-ai-speakers-eleven-labs-v3|New in AI Speakers—Eleven Labs V3]] · Voice and Audio
 - [[Changes/Descript/2025-08-29-5-other-changes-in-release-roundup-august-29th-2025|5 other changes in Release roundup—August 29th, 2025]] · Other changes
 <!-- chronolog:end -->
 
@@ -92,13 +94,13 @@ type: change
 ## Nearby in Video Generation
 
 - Earlier: 2025-08-14 · Descript · [[Changes/Descript/2025-08-14-good-looking-video-any-way-you-generate-it|Good-looking video, any way you generate it]]
-- Later: 2025-09-24 · Descript · [[Changes/Descript/2025-09-24-4-video-generation-changes-in-release-roundup-september-24th-2025|4 Video Generation changes in Release roundup—September 24th, 2025]]
+- Later: 2025-09-15 · Synthesia · [[Changes/Synthesia/2025-09-15-we-re-thrilled-to-announce-that-express-2-avatars-are-live-across-all-plans-with|Express-2 Avatars are here]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-10-21 · Descript · [[Changes/Descript/2020-10-21-descript-now-supports-additional-video-editing-features-to-help-you-create-profe|Descript now supports additional video editing features to help you create…]]
+- Earliest classified record in the tracked set (unreviewed): 2020-10-21 · Descript · [[Changes/Descript/2020-10-21-descript-now-supports-additional-video-editing-features-to-help-you-create-profe|Descript now supports additional video editing features to help you create…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: bb61a2be42d81e4ab719b5d93ed5eecbe804dfe0550c289b7d2f51657f6daf25
+machine_hash: dd9a243da0be8ee10a5eb9f7317447eea3767c0e6b082dc788eff383474b0c02
 product: deepseek-api
 product_name: DeepSeek API
 record:
@@ -68,6 +68,12 @@ record:
   source_release: deepseek-api-2024-09-05-2024-09-05-fafe6eae
   source_type: deepseek_changelog
   theme: model-support
+  theme_review:
+    rationale: A new model merges and replaces earlier model families.
+    reviewed_on: '2026-11-10'
+    reviewer: Codex · archived-evidence semantic review
+    source_sha256: f629f5a34693070993a9650d25fc0983d641d46c48386f47bd3a764f1d3ab672
+    theme: model-support
   title: deepseek-coder & deepseek-chat Upgraded to DeepSeek V2.5 Model
   type: change
 related_changes:
@@ -88,6 +94,8 @@ type: change
 # deepseek-coder & deepseek-chat Upgraded to DeepSeek V2.5 Model
 
 **DeepSeek API** · 2024-09-05 · [[Themes/model-support|Model Support]] · Launch · [Official source](https://api-docs.deepseek.com/updates/#date-2024-09-05) · from [[Releases/DeepSeek API/deepseek-api-2024-09-05-2024-09-05-fafe6eae|DeepSeek API updates — 2024-09-05]]
+
+Theme classification reviewed: 2026-11-10 · Codex · archived-evidence semantic review. This is not a capability launch-date review.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -130,7 +138,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

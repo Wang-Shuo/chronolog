@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 4b1487956652eee744d54d094c8614ac025653cb30797b9a4d7bfc557251d621
+machine_hash: a43302d3ae6449d5ea153f00cf0585f203c20fe4a05f266c88a0720a26cc752e
 product: devin
 product_name: Devin
 record:
@@ -59,6 +59,8 @@ type: change
 # Authentication
 
 **Devin** · 2026-08-28 · [[Themes/account-access|Account and Access]] · Launch · [Official source](https://docs.devin.ai/release-notes/2026) · from [[Releases/Devin/devin-2026-08-28-2026-08-28-1fac4f32|Devin updates — 2026-08-28]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -70,7 +72,7 @@ type: change
 <!-- chronolog:begin region="context" -->
 ## Also in this release
 
-- [[Changes/Devin/2026-08-28-new-org-permission-manage-personal-automations|New Org Permission: Manage Personal Automations]] · Safety and Privacy
+- [[Changes/Devin/2026-08-28-new-org-permission-manage-personal-automations|New Org Permission: Manage Personal Automations]] · Enterprise and Administration
 - [[Changes/Devin/2026-08-28-code-scan-history|Code Scan History]] · Pricing Model
 - [[Changes/Devin/2026-08-28-split-editor-groups-in-the-session-workspace|Split Editor Groups in the Session Workspace]] · Editor Experience
 - [[Changes/Devin/2026-08-28-multi-select-tag-filters|Multi-Select Tag Filters]] · Interface Experience
@@ -89,7 +91,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

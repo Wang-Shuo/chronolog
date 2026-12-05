@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 4a9d2f072d3381c9bb95c0b84a649896e1668e7ff15341b8dc96b5ed65b074fb
+machine_hash: b0d66a33b8eaf7a50b782ead63e5e58b8aa73c1c8f55b9dd92357f8699cc679c
 product: notion
 product_name: Notion
 record:
@@ -71,6 +71,8 @@ type: change
 # Your Developer Portal, now in the sidebar
 
 **Notion** · 2026-08-19 · [[Themes/context-window|Context Window]] · [Official source](https://www.notion.com/releases/2026-08-19) · from [[Releases/Notion/notion-2026-08-19-https-www-notion-com-releases-2026-08-19-dd269992|Your Developer Portal, now in the sidebar]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -97,7 +99,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

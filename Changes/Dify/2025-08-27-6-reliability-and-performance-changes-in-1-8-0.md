@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 948fdea35f574a014f14ad2971ffc5ee58ae7910d5b890d60959286082eac24a
+machine_hash: 58f49aa19a0b50c163fc2aa6fc0fc802bdf600d26df5bc75d8208933eafd52b7
 product: dify
 product_name: Dify
 record:
@@ -81,6 +81,8 @@ type: change
 # 6 Reliability and Performance changes in 1.8.0
 
 **Dify** · 2025-08-27 · [[Themes/reliability-performance|Reliability and Performance]] · Digest · [Official source](https://github.com/langgenius/dify/releases/tag/1.8.0) · from [[Releases/Dify/dify-2025-08-27-1-8-0-github-242787340-c7104f29|v1.8.0 - Async workflows meet multi-model management with OAuth-powered integrations.]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -128,7 +130,7 @@ Source: https://github.com/langgenius/dify/releases/tag/1.8.0
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

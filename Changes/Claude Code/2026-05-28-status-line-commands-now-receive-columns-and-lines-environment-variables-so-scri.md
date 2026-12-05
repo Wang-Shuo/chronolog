@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 847e156456b76e60c5abaca08c6a3d284001cc5d6d252013daa471909a5e2216
+machine_hash: 3c0af7df3b9ebf18fb574e0c449de40927ec72f3aa2adab42c1971a87103731a
 product: claude-code
 product_name: Claude Code
 record:
@@ -50,6 +50,12 @@ record:
     score: 50
     theme: developer-workflow
   theme_resolution: manual-semantic-rule-v1
+  theme_review:
+    rationale: The archived excerpt supports this product/theme scope.
+    reviewed_on: '2026-11-10'
+    reviewer: Codex · archived-evidence semantic review
+    source_sha256: baead7c0b82ce6e76eecbe1108ee8ca32e3fb0c949e36bb8316b2847189e9a67
+    theme: developer-workflow
   title: Status line commands now receive `COLUMNS` and `LINES` environment variables…
   type: change
 related_changes:
@@ -70,6 +76,8 @@ type: change
 # Status line commands now receive `COLUMNS` and `LINES` environment variables…
 
 **Claude Code** · 2026-05-28 · [[Themes/developer-workflow|Developer Workflow]] · [Official source](https://github.com/anthropics/claude-code/releases/tag/v2.1.153) · from [[Releases/Claude Code/claude-code-2026-05-28-v2-1-153-github-330532213-2fa9c18a|v2.1.153]]
+
+Theme classification reviewed: 2026-11-10 · Codex · archived-evidence semantic review. This is not a capability launch-date review.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -100,7 +108,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
+- Earliest classified record in the tracked set (unreviewed): 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

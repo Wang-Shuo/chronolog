@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: ccbf94bc92afff0401108e5627ce88b2a506403ab48bc275af23b220389dad03
+machine_hash: 67115f7e6d194008ad7330d9d3d7ed9c60cdbd712b23c502dc60682868904507
 product: open-webui
 product_name: Open WebUI
 record:
@@ -64,6 +64,8 @@ type: change
 # 2 Developer Workflow changes in v0.6.43
 
 **Open WebUI** · 2025-12-22 · [[Themes/developer-workflow|Developer Workflow]] · Digest · [Official source](https://github.com/open-webui/open-webui/releases/tag/v0.6.43) · from [[Releases/Open WebUI/open-webui-2025-12-22-v0-6-43-github-272105254-8107703e|v0.6.43]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -93,7 +95,7 @@ Source: https://github.com/open-webui/open-webui/releases/tag/v0.6.43
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
+- Earliest classified record in the tracked set (unreviewed): 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

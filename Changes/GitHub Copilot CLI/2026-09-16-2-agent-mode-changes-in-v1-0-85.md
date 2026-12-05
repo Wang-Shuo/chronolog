@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 719193f0be52705971fbc71eb893735110db0c039a3faa56e93965e70bbb0a70
+machine_hash: 08567a563b7d6f457010d6c8ae4dcdc0bc8c9ea41a3e15a4e86d489556fa5388
 product: github-copilot-cli
 product_name: GitHub Copilot CLI
 record:
@@ -43,9 +43,9 @@ record:
   title: 2 Agent Mode changes in v1.0.85
   type: change
 related_changes:
-- '[[Changes/Notion/2026-09-15-custom-agents-can-do-the-post-meeting-work-for-you|Custom
-  Agents can do the post-meeting work for you]]'
 - '[[Changes/Notion/2026-09-15-on-the-go-use-the-notion-agents-ios-app|On the go?]]'
+- '[[Changes/Runway/2026-09-15-you-can-now-mention-agent-directly-in-comments-on-any-asset-page-collaborate-and|Agent
+  in Asset Comments]]'
 - '[[Changes/Devin/2026-09-16-agent-mode-icons-in-the-sidebar|Agent Mode Icons in
   the Sidebar]]'
 source_release: '[[Releases/GitHub Copilot CLI/github-copilot-cli-2026-09-16-v1-0-85-github-389603482-889a46d9|github-copilot-cli-2026-09-16-v1-0-85-github-389603482-889a46d9]]'
@@ -59,6 +59,8 @@ type: change
 # 2 Agent Mode changes in v1.0.85
 
 **GitHub Copilot CLI** · 2026-09-16 · [[Themes/agent-mode|Agent Mode]] · Digest · [Official source](https://github.com/github/copilot-cli/releases/tag/v1.0.85) · from [[Releases/GitHub Copilot CLI/github-copilot-cli-2026-09-16-v1-0-85-github-389603482-889a46d9|1.0.85]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -103,7 +105,7 @@ Source: https://github.com/github/copilot-cli/releases/tag/v1.0.85
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

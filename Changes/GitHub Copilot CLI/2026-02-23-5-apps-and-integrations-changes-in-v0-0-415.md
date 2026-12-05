@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: b855edc0a529e7842e6c3f213ec346987e901c2ea8d41217e03b644c23209003
+machine_hash: b24909c4e0e557735bd644463ce7c4b937cbe7dee0968ab4aa8d016b1c2d4100
 product: github-copilot-cli
 product_name: GitHub Copilot CLI
 record:
@@ -52,9 +52,9 @@ record:
   title: 5 Apps and Integrations changes in v0.0.415
   type: change
 related_changes:
+- '[[Changes/Replit/2026-02-20-expanded-default-mcp-list|Expanded default MCP list]]'
 - '[[Changes/GitHub Copilot CLI/2026-02-21-explore-agent-can-now-use-github-mcp-tools-when-available|Explore
   agent can now use GitHub MCP tools when available]]'
-- '[[Changes/ElevenLabs/2026-02-23-sdk-releases|SDK Releases]]'
 - '[[Changes/ElevenLabs/2026-02-23-python-sdk|Python SDK]]'
 source_release: '[[Releases/GitHub Copilot CLI/github-copilot-cli-2026-02-23-v0-0-415-github-289607575-3b8d8d7c|github-copilot-cli-2026-02-23-v0-0-415-github-289607575-3b8d8d7c]]'
 source_type: github_releases
@@ -67,6 +67,8 @@ type: change
 # 5 Apps and Integrations changes in v0.0.415
 
 **GitHub Copilot CLI** · 2026-02-23 · [[Themes/apps-integrations|Apps and Integrations]] · Digest · [Official source](https://github.com/github/copilot-cli/releases/tag/v0.0.415) · from [[Releases/GitHub Copilot CLI/github-copilot-cli-2026-02-23-v0-0-415-github-289607575-3b8d8d7c|0.0.415]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -104,7 +106,7 @@ Source: https://github.com/github/copilot-cli/releases/tag/v0.0.415
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 5b6518df2fd23fbda4a43246b258f7cbb66535e9bb664f4f4662508508839f50
+machine_hash: 1c5f602e5fd6f73945fc51b29e45fb81a78b0a4425def90b1e7db4e0c9689f2e
 product: raycast
 product_name: Raycast
 record:
@@ -49,10 +49,10 @@ record:
   title: 'Your favorite emojis are now just a : away'
   type: change
 related_changes:
-- '[[Changes/Lovable/2026-09-01-empty-project-groups-no-longer-show-in-the-sidebar|Empty
-  project groups no longer show in the sidebar]]'
-- '[[Changes/OpenClaw/2026-09-01-3-interface-experience-changes-in-v2026-8-2|3 Interface
-  Experience changes in v2026.8.2]]'
+- '[[Changes/Raycast/2026-09-01-root-search-tab-now-performs-primary-action-if-ai-or-tab-to-quick-ai-is-disabled|Root
+  Search : Tab now performs primary action if AI or Tab to Quick AI is disabled]]'
+- '[[Changes/Raycast/2026-09-01-root-search-tab-now-performs-primary-action-if-ai-or-tab-to-quick-ai-is-disabled-2c4967|Root
+  Search : Tab now performs primary action if AI or Tab to Quick AI is disabled]]'
 - '[[Changes/Raycast/2026-09-01-3-interface-experience-changes-in-raycast-windows-2-1|3
   Interface Experience changes in Raycast windows 2.1]]'
 source_release: '[[Releases/Raycast/raycast-2026-09-01-windows-2-1-62e6c367|raycast-2026-09-01-windows-2-1-62e6c367]]'
@@ -66,6 +66,8 @@ type: change
 # Your favorite emojis are now just a : away
 
 **Raycast** · 2026-09-01 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://www.raycast.com/changelog/windows/2-1) · from [[Releases/Raycast/raycast-2026-09-01-windows-2-1-62e6c367|Raycast windows 2.1]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -79,7 +81,7 @@ type: change
 <!-- chronolog:begin region="context" -->
 ## Also in this release
 
-- [[Changes/Raycast/2026-09-01-root-search-tab-now-performs-primary-action-if-ai-or-tab-to-quick-ai-is-disabled|Root Search : Tab now performs primary action if AI or Tab to Quick AI is disabled]] · Editor Experience
+- [[Changes/Raycast/2026-09-01-root-search-tab-now-performs-primary-action-if-ai-or-tab-to-quick-ai-is-disabled|Root Search : Tab now performs primary action if AI or Tab to Quick AI is disabled]] · Interface Experience
 - [[Changes/Raycast/2026-09-01-3-interface-experience-changes-in-raycast-windows-2-1|3 Interface Experience changes in Raycast windows 2.1]] · Interface Experience
 - [[Changes/Raycast/2026-09-01-extensions-restored-raycast-api-1-x-compatibility|Extensions : Restored @raycast/api 1.x compatibility]] · Apps and Integrations
 - [[Changes/Raycast/2026-09-01-6-other-changes-in-raycast-windows-2-1|6 other changes in Raycast windows 2.1]] · Other changes
@@ -88,14 +90,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Interface Experience
 
-- Earlier: 2026-09-01 · OpenClaw · [[Changes/OpenClaw/2026-09-01-3-interface-experience-changes-in-v2026-8-2|3 Interface Experience changes in v2026.8.2]]
+- Earlier: 2026-09-01 · Raycast · [[Changes/Raycast/2026-09-01-root-search-tab-now-performs-primary-action-if-ai-or-tab-to-quick-ai-is-disabled-2c4967|Root Search : Tab now performs primary action if AI or Tab to Quick AI is disabled]]
 - Later: 2026-09-01 · Raycast · [[Changes/Raycast/2026-09-01-3-interface-experience-changes-in-raycast-macos-2-1|3 Interface Experience changes in Raycast macos 2.1]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

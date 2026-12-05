@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 692ff2e9272df3fb3b46eb9a67872fbd83c4e0d786f6bb557422420d53a6352a
+machine_hash: d6de7b9ef449566323194020ae715f7a9055d1b29bed3c3d0c04ac89f8105780
 product: descript
 product_name: Descript
 record:
@@ -75,6 +75,8 @@ type: change
 # Edit an image by drawing on it
 
 **Descript** · 2026-08-05 · [[Themes/file-data|Files and Data]] · Launch · [Official source](https://feedback.descript.com/changelog/release-round-upaugust-5th-2026) · from [[Releases/Descript/descript-2026-08-05-6a7371c25495b04db5be4841-92dbe6b5|Release round-up—August 5th, 2026]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -110,7 +112,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-in-document-export-there-s-a-field-where-the-user-can-add-the-number-of-seconds|Timecode offset]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-in-document-export-there-s-a-field-where-the-user-can-add-the-number-of-seconds|Timecode offset]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 9920d9021c97cd6f31522a80a97ee70edc150c7d6e85032979079b99c83fb949
+machine_hash: f80a22dfda3fe23e5d67f2e98f96af395fa4599c28e10e09666b5349bc8f5e19
 product: raycast
 product_name: Raycast
 record:
@@ -48,9 +48,10 @@ record:
   title: 3 Developer Workflow changes in Raycast macos-v1 0.27.1
   type: change
 related_changes:
+- '[[Changes/Descript/2020-09-08-descript-s-new-command-palette-conductor-allows-you-to-quickly-access-a-host-of|Speed
+  Up Your Editing Workflow with the Conductor]]'
 - '[[Changes/Raycast/2020-09-08-added-the-lock-screen-command-to-the-raycast-system-extension-simply-execute-the|Added
   the Lock Screen command to the Raycast System extension]]'
-- '[[Changes/Raycast/2020-09-08-drafts|Drafts]]'
 - '[[Changes/Raycast/2020-09-16-github-my-pull-requests|GitHub: My Pull Requests]]'
 source_release: '[[Releases/Raycast/raycast-2020-09-16-macos-v1-0-27-1-52b2270b|raycast-2020-09-16-macos-v1-0-27-1-52b2270b]]'
 source_type: raycast_changelog
@@ -63,6 +64,8 @@ type: change
 # 3 Developer Workflow changes in Raycast macos-v1 0.27.1
 
 **Raycast** · 2020-09-16 · [[Themes/developer-workflow|Developer Workflow]] · Digest · [Official source](https://www.raycast.com/changelog/macos-v1/0-27-1) · from [[Releases/Raycast/raycast-2020-09-16-macos-v1-0-27-1-52b2270b|Raycast macos-v1 0.27.1]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -81,23 +84,23 @@ Source: https://www.raycast.com/changelog/macos-v1/0-27-1
 ## Also in this release
 
 - [[Changes/Raycast/2020-09-16-4-apps-and-integrations-changes-in-raycast-macos-v1-0-27-1|4 Apps and Integrations changes in Raycast macos-v1 0.27.1]] · Apps and Integrations
+- [[Changes/Raycast/2020-09-16-added-escape-as-a-quick-way-to-get-to-the-root-search-from-everywhere|Added ⌘ Escape as a quick way to get to the root search from everywhere]] · Interface Experience
 - [[Changes/Raycast/2020-09-16-added-an-action-to-delete-events-and-event-series-in-the-my-schedule-command|Added an action to delete events and event series in the My Schedule command]] · Automation and Scheduling
 - [[Changes/Raycast/2020-09-16-github-my-pull-requests|GitHub: My Pull Requests]] · Developer Workflow
 - [[Changes/Raycast/2020-09-16-you-can-now-close-raycast-window-with-a-shortcut-w|Close Raycast window with a shortcut ⌘ W]] · Other changes
-- [[Changes/Raycast/2020-09-16-added-escape-as-a-quick-way-to-get-to-the-root-search-from-everywhere|Added ⌘ Escape as a quick way to get to the root search from everywhere]] · Other changes
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Developer Workflow
 
-- Earlier: 2020-09-08 · Raycast · [[Changes/Raycast/2020-09-08-drafts|Drafts]]
+- Earlier: 2020-09-08 · Raycast · [[Changes/Raycast/2020-09-08-added-the-lock-screen-command-to-the-raycast-system-extension-simply-execute-the|Added the Lock Screen command to the Raycast System extension]]
 - Later: 2020-09-22 · Raycast · [[Changes/Raycast/2020-09-22-3-developer-workflow-changes-in-raycast-macos-v1-0-28-1|3 Developer Workflow changes in Raycast macos-v1 0.28.1]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
+- Earliest classified record in the tracked set (unreviewed): 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

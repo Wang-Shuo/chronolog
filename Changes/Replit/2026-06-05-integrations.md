@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 149d278b618b8fbb3c0ed5f77c38cc605da387a5b3a21f50584b7133d907a469
+machine_hash: 1220c3a856003b91894a9efd74bdbf65c0172f6812a4aab8914b11f1b8d2fb20
 product: replit
 product_name: Replit
 record:
@@ -39,12 +39,12 @@ record:
   title: Integrations
   type: change
 related_changes:
+- '[[Changes/GitHub Copilot CLI/2026-06-05-10-apps-and-integrations-changes-in-v1-0-60|10
+  Apps and Integrations changes in v1.0.60]]'
 - '[[Changes/Ollama/2026-06-05-ollama-launch-omp-now-integrates-with-oh-my-pi-https-omp-sh-an-ai-coding-agent-w|ollama
   launch omp now integrates with Oh My Pi((source link) an AI coding…]]'
 - '[[Changes/OpenCode/2026-06-05-2-apps-and-integrations-changes-in-v1-16-0|2 Apps
   and Integrations changes in v1.16.0]]'
-- '[[Changes/Replit/2026-06-05-build-data-apps-on-microsoft-fabric|Build data apps
-  on Microsoft Fabric]]'
 source_release: '[[Releases/Replit/replit-2026-06-05-2026-06-05-95c49499|replit-2026-06-05-2026-06-05-95c49499]]'
 source_type: replit_changelog
 theme: apps-integrations
@@ -56,6 +56,8 @@ type: change
 # Integrations
 
 **Replit** · 2026-06-05 · [[Themes/apps-integrations|Apps and Integrations]] · Launch · [Official source](https://docs.replit.com/updates/2026/06/05/changelog) · from [[Releases/Replit/replit-2026-06-05-2026-06-05-95c49499|Replit updates — 2026-06-05]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -67,8 +69,7 @@ type: change
 <!-- chronolog:begin region="context" -->
 ## Also in this release
 
-- [[Changes/Replit/2026-06-05-build-data-apps-on-microsoft-fabric|Build data apps on Microsoft Fabric]] · Apps and Integrations
-- [[Changes/Replit/2026-06-05-agent|Agent]] · Agent Mode
+- [[Changes/Replit/2026-06-05-build-data-apps-on-microsoft-fabric|Build data apps on Microsoft Fabric]] · Account and Access
 - [[Changes/Replit/2026-06-05-improve-your-search-ranking-with-seo-agent|Improve your search ranking with SEO Agent]] · Agent Mode
 - [[Changes/Replit/2026-06-05-billing|Billing]] · Pricing Model
 - [[Changes/Replit/2026-06-05-use-stripe-in-collaborative-workspaces|Use Stripe in collaborative workspaces]] · Collaboration
@@ -85,7 +86,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

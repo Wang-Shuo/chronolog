@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: launch
-machine_hash: d6a4264eaf6cefa77fc5b011823932211489cb10b6f4b017bb5af21cf489e450
+machine_hash: 084d654baec57798a9c2df847e5df313bff6db436ba7b054004542ca0b671d55
 product: krea
 product_name: Krea
 record:
@@ -77,6 +77,8 @@ type: change
 # Enable integrations from the Agent's Connect button
 
 **Krea** · 2026-10-17 · [[Themes/apps-integrations|Apps and Integrations]] · Launch · [Official source](https://www.krea.ai/docs/changelog) · from [[Releases/Krea/krea-2026-10-17-2026-10-17-wan-3-0-prime-for-video-cost-quotes-in-agent-and-mcp-5e288ebe|Wan 3.0 Prime for video, cost quotes in Agent and MCP, and Krea 3 fixes]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -105,7 +107,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 85baf7c58935c98a7b998b34e6d4d22ab0707e03a1c18ccd4696d035cf6a4ade
+machine_hash: 39dbf0ec5c7cffad210318119a976f3868112a2af398adb97e6d5642c467d035
 product: ollama
 product_name: Ollama
 record:
@@ -61,6 +61,8 @@ type: change
 # Added chat, thinking, and tool calling support for Laguna 2.1 models, including…
 
 **Ollama** · 2026-07-23 · [[Themes/model-support|Model Support]] · [Official source](https://github.com/ollama/ollama/releases/tag/v0.32.3) · from [[Releases/Ollama/ollama-2026-07-23-v0-32-3-github-358396842-dbab787a|v0.32.3]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,7 +89,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

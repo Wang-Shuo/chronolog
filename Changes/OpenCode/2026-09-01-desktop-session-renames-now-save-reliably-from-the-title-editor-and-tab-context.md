@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: bd3fb84dfaddc4e0f5e2ed0d51bdeeb12404af2b48f3d991e16910d349847056
+machine_hash: 9286794a3e6b7d1cfdc5d6b0b28f57064cc267bc98836b10c15a9f2a8aa4fa13
 product: opencode
 product_name: OpenCode
 record:
@@ -74,6 +74,8 @@ type: change
 # Desktop Session renames now save reliably from the title editor and tab context menu
 
 **OpenCode** · 2026-09-01 · [[Themes/editor-experience|Editor Experience]] · [Official source](https://opencode.ai/changelog/v1.18.26) · from [[Releases/OpenCode/opencode-2026-09-01-v1-18-26-2389a2b1|v1.18.26]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -95,13 +97,13 @@ type: change
 ## Nearby in Editor Experience
 
 - Earlier: 2026-09-01 · OpenClaw · [[Changes/OpenClaw/2026-09-01-5-editor-experience-changes-in-v2026-8-2|5 Editor Experience changes in v2026.8.2]]
-- Later: 2026-09-01 · Raycast · [[Changes/Raycast/2026-09-01-root-search-tab-now-performs-primary-action-if-ai-or-tab-to-quick-ai-is-disabled|Root Search : Tab now performs primary action if AI or Tab to Quick AI is disabled]]
+- Later: 2026-09-01 · v0 · [[Changes/v0/2026-09-01-review-the-code-diff-against-the-base-branch|Review the code diff against the base branch]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

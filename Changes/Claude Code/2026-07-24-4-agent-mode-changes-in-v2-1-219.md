@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 573c15e551242b5ae494f6cde894094197c15d9501b8d07fad718dd50a95b513
+machine_hash: e08d6bc28a63d5314fb37d2829de849ca2526128f21012b728313911efa98f1e
 product: claude-code
 product_name: Claude Code
 record:
@@ -70,6 +70,8 @@ type: change
 # 4 Agent Mode changes in v2.1.219
 
 **Claude Code** · 2026-07-24 · [[Themes/agent-mode|Agent Mode]] · Digest · [Official source](https://github.com/anthropics/claude-code/releases/tag/v2.1.219) · from [[Releases/Claude Code/claude-code-2026-07-24-v2-1-219-github-359412713-6c14d233|v2.1.219]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -106,7 +108,7 @@ Source: https://github.com/anthropics/claude-code/releases/tag/v2.1.219
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: a9f0582af061d5474029d55cb8c1d1f5ad82737f815bba8a3935d2fdbc53fc1e
+machine_hash: 73465ceef2e5f9304abf7b46fb4f18ec3484065dfe21f1e21b2051ed0ee0b625
 product: open-webui
 product_name: Open WebUI
 record:
@@ -46,7 +46,8 @@ record:
   title: 2 Multimodal Input changes in v0.6.35
   type: change
 related_changes:
-- '[[Changes/AnythingLLM/2025-10-09-video-src-https-github-com-user-attachments-assets-fbbfab37-e1b0-442b-b7d4-277aa|video…]]'
+- '[[Changes/Midjourney/2025-10-06-we-bumped-up-the-number-of-styles-in-the-style-explorer-and-the-style-search-fea|10x
+  more styles]]'
 - '[[Changes/Descript/2025-10-14-changing-camera-angles|Changing camera angles]]'
 - '[[Changes/LM Studio/2025-11-04-2-multimodal-input-changes-in-lm-studio-0-3-31|2
   Multimodal Input changes in LM Studio 0.3.31]]'
@@ -61,6 +62,8 @@ type: change
 # 2 Multimodal Input changes in v0.6.35
 
 **Open WebUI** · 2025-11-06 · [[Themes/multimodal|Multimodal Input]] · Digest · [Official source](https://github.com/open-webui/open-webui/releases/tag/v0.6.35) · from [[Releases/Open WebUI/open-webui-2025-11-06-v0-6-35-github-260376122-7fa65234|v0.6.35]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -106,7 +109,7 @@ Source: https://github.com/open-webui/open-webui/releases/tag/v0.6.35
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

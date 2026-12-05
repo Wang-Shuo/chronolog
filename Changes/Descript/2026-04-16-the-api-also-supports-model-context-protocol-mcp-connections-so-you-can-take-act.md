@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: d407fc78f905720d1b380d7635be6f3ac8da88ff227f3f254ed170496924504b
+machine_hash: fd52127d9018b23227f85fe1c609c103abdc79574c1f672ec0c23bff27f9fd0b
 product: descript
 product_name: Descript
 record:
@@ -76,6 +76,8 @@ type: change
 # The API also supports Model Context Protocol (MCP) connections so you can take…
 
 **Descript** · 2026-04-16 · [[Themes/apps-integrations|Apps and Integrations]] · [Official source](https://feedback.descript.com/changelog/release-roundupapril-16th-2026) · from [[Releases/Descript/descript-2026-04-16-69e11a9bcbb8c43b6e38c002-bf103ab2|Release roundup—April 16th, 2026]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -88,7 +90,7 @@ type: change
 ## Also in this release
 
 - [[Changes/Descript/2026-04-16-the-hedra-character-2-avatar-video-generation-model-https-help-descript-com-hc-e|The Hedra Character 2 avatar video generation…]] · Video Generation
-- [[Changes/Descript/2026-04-16-underlord-https-help-descript-com-hc-en-us-articles-36803785502221-underlord-bet|Underlord…]] · Editor Experience
+- [[Changes/Descript/2026-04-16-underlord-https-help-descript-com-hc-en-us-articles-36803785502221-underlord-bet|Underlord…]] · Model Support
 - [[Changes/Descript/2026-04-16-announcing-the-descript-customer-obsession-hackathon-telethon-may-14-15|Announcing—the Descript Customer Obsession Hackathon Telethon (May 14–15)]] · Collaboration
 - [[Changes/Descript/2026-04-16-descript-api-in-open-beta|Descript API in open beta]] · Developer Workflow
 - [[Changes/Descript/2026-04-16-drive-media-in-the-media-sidebar|Drive media in the media sidebar]] · Interface Experience
@@ -112,7 +114,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

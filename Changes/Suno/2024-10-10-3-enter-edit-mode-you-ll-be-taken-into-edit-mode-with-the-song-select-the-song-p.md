@@ -5,10 +5,10 @@ description: 'Suno · 2024-10-10 · Music Generation: 3 - Enter Edit Mode: You�
   taken into Edit Mode with the song. Select the song portion you wish to recreate
   (must be…'
 diffusion:
-  first_in_tracked: '[[Changes/Descript/2019-12-18-makes-it-easier-to-work-with-music-at-the-top-of-a-composition|Drag
-    pinned tracks into negative time -]]'
+  first_in_tracked: '[[Changes/Descript/2022-06-02-replace-script-track|Replace script
+    track]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 1758
+  lag_days: 861
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: aacca67051504b0033820a492e9e698c5179815af1aff62f8b364d9f47268d08
+machine_hash: 231359997cfd219fc004b90879f2fa459992a1838a14b602481f5ec8541e05fc
 product: suno
 product_name: Suno
 record:
@@ -65,6 +65,8 @@ type: change
 # 3 - Enter Edit Mode: You’ll be taken into Edit Mode with the song
 
 **Suno** · 2024-10-10 · [[Themes/music-generation|Music Generation]] · [Official source](https://suno.com/release-notes/replace-section) · from [[Releases/Suno/suno-2024-10-10-e-replace-section-9e9811a6|Replace Section]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -96,7 +98,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-12-18 · Descript · [[Changes/Descript/2019-12-18-makes-it-easier-to-work-with-music-at-the-top-of-a-composition|Drag pinned tracks into negative time -]]
+- Earliest classified record in the tracked set (unreviewed): 2022-06-02 · Descript · [[Changes/Descript/2022-06-02-replace-script-track|Replace script track]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

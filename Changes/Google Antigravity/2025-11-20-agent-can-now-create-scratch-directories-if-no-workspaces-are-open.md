@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: change
-machine_hash: ff9f52d6ce41922884b270667829e712d90cd1a3eb42995cf9b9e48ad972acca
+machine_hash: c057ef4371454af7e5f1aac89bf1c8083f963be9b993e6b185f2ee752385fc32
 product: google-antigravity
 product_name: Google Antigravity
 record:
@@ -59,6 +59,8 @@ type: change
 # Agent can now create scratch directories if no workspaces are open
 
 **Google Antigravity** · 2025-11-20 · [[Themes/agent-mode|Agent Mode]] · [Official source](https://antigravity.google/releases?tab=ide&version=1.11.5) · from [[Releases/Google Antigravity/google-antigravity-2025-11-20-rel-ide-1-11-5-74cf8d6d|IDE v1.11.5 — Nano Banana Pro]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -84,7 +86,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

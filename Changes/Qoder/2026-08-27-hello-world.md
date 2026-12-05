@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 5af0c61d231f5c30ba44e751dfd2ba4397ca572a409c66bc25f6eb5dcd38f6d4
+machine_hash: befc5885d1bba0f62283643ecfcead2eedabf7298a98382369d162b546c2697b
 product: qoder
 product_name: Qoder
 record:
@@ -56,8 +56,8 @@ related_changes:
   Mode changes in Kimi Code 0.39.0]]'
 - '[[Changes/OpenHands/2026-08-27-4-agent-mode-changes-in-v1-16-0|4 Agent Mode changes
   in v1.16.0]]'
-- '[[Changes/Qoder/2026-08-27-as-coding-becomes-a-universal-capability-a-coding-agent-gives-anyone-the-power-t|As
-  Coding becomes a universal capability, a coding agent gives anyone the power…]]'
+- '[[Changes/Qoder/2026-08-27-works-in-real-environments-with-browser-use-and-computer-use-qoder-can-operate-w|Works
+  in real environments]]'
 source_release: '[[Releases/Qoder/qoder-2026-08-27-0-1-0-908a5947|qoder-2026-08-27-0-1-0-908a5947]]'
 source_type: qoder_changelog
 theme: agent-mode
@@ -69,6 +69,8 @@ type: change
 # Hello, World!
 
 **Qoder** · 2026-08-27 · [[Themes/agent-mode|Agent Mode]] · Launch · [Official source](https://changelog.qoder.com/app#0.1.0) · from [[Releases/Qoder/qoder-2026-08-27-0-1-0-908a5947|Qoder 0.1.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -84,8 +86,7 @@ type: change
 <!-- chronolog:begin region="context" -->
 ## Also in this release
 
-- [[Changes/Qoder/2026-08-27-as-coding-becomes-a-universal-capability-a-coding-agent-gives-anyone-the-power-t|As Coding becomes a universal capability, a coding agent gives anyone the power…]] · Agent Mode
-- [[Changes/Qoder/2026-08-27-works-in-real-environments-with-browser-use-and-computer-use-qoder-can-operate-w|Works in real environments]] · Mobile and Desktop
+- [[Changes/Qoder/2026-08-27-works-in-real-environments-with-browser-use-and-computer-use-qoder-can-operate-w|Works in real environments]] · Agent Mode
 - [[Changes/Qoder/2026-08-27-harness-for-complex-tasks-qoder-s-harness-keeps-planning-execution-verification|Harness for complex tasks]] · Safety and Privacy
 - [[Changes/Qoder/2026-08-27-an-ecosystem-that-connects-with-70-plugins-20-000-skills-and-40-connectors-qoder|An ecosystem that connects]] · Collaboration
 - [[Changes/Qoder/2026-08-27-act-proactive-qoder-does-more-than-respond-to-instructions-it-proactively-brings|Act Proactive: Qoder does more than respond to instructions]] · Automation and Scheduling
@@ -103,7 +104,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

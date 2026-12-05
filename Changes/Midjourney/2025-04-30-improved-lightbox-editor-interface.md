@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: e777ca6be2b0e05d1685c2f2ef7d6b4f8ba4aee44a1a932ef4328216cec0485b
+machine_hash: 8014db4ecf2aa7683756791e1b0680c828c9a696941e370d2de8816423716383
 product: midjourney
 product_name: Midjourney
 record:
@@ -69,6 +69,8 @@ type: change
 # Improved lightbox editor interface
 
 **Midjourney** · 2025-04-30 · [[Themes/editor-experience|Editor Experience]] · [Official source](https://updates.midjourney.com/v7-update-editor-and-exp/) · from [[Releases/Midjourney/midjourney-2025-04-30-https-updates-midjourney-com-v7-update-editor-and-exp-0b50b695|V7 update, editor, and --exp]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -97,7 +99,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

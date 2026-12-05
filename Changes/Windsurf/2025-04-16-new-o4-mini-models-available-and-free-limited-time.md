@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: aefe4ea804613d79fb6cf33151a30dfc2330de967a000ffaf6742a5edbbf930c
+machine_hash: 74bbad7c1bd5cc89a55c99d2643975408b5e659fc476322727c3025e18f52fe8
 product: windsurf
 product_name: Windsurf
 record:
@@ -64,6 +64,8 @@ type: change
 # New o4-mini models available and Free (Limited Time)
 
 **Windsurf** · 2025-04-16 · [[Themes/model-support|Model Support]] · Launch · [Official source](https://docs.devin.ai/desktop/changelog#v1-6-5) · from [[Releases/Windsurf/windsurf-2025-04-16-v1-6-5-0ca3d062|v1.6.5]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -90,7 +92,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

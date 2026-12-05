@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 85883902ef124239c757cd9d3b28fb3d0b3a7ed1ab079372ed84f65290b45a9d
+machine_hash: 0fb0181848727429d8bd7dce57e3e6bc27def467e8f7144ee8233743d93dfeb2
 product: openhands
 product_name: OpenHands
 record:
@@ -61,6 +61,8 @@ type: change
 # 2 Safety and Privacy changes in 0.8.3
 
 **OpenHands** · 2024-08-01 · [[Themes/safety-privacy|Safety and Privacy]] · Digest · [Official source](https://github.com/OpenHands/OpenHands/releases/tag/0.8.3) · from [[Releases/OpenHands/openhands-2024-08-01-0-8-3-github-168304067-dfbe22ff|0.8.3]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -93,7 +95,7 @@ Source: https://github.com/OpenHands/OpenHands/releases/tag/0.8.3
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

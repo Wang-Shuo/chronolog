@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: ef2573f4ed26206c0841a679366f4e842da37ad95b9848a09bfc9123c4bcd36b
+machine_hash: 12870317a0d364d3c34c5509ea25f09ea9dc7607e443743640916f1529611fe9
 product: krea
 product_name: Krea
 record:
@@ -61,6 +61,8 @@ type: change
 # Old and renamed model page links now redirect instead of showing a 404
 
 **Krea** · 2026-10-27 · [[Themes/model-support|Model Support]] · [Official source](https://www.krea.ai/docs/changelog) · from [[Releases/Krea/krea-2026-10-27-2026-10-27-agent-builds-custom-nodes-gpt-6-1-terra-in-agent-node-195cc82a|Agent builds custom nodes, GPT-6.1 Terra in Agent, Nodes projects shared with your organization, 4K Krea 3 output in the API, personal and service API tokens, API errors reference, searchable Nodes chats, and fixes]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -93,7 +95,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

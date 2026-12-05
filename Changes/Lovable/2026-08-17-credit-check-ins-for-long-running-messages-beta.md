@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: pricing
-machine_hash: 1bf79ae87ef645f615645f9cccffd8e90cdb7472401120aaf4e772517376258d
+machine_hash: a0623ea4d08946bb528eff7393157b726d320d7623c47d32208751f77c30cdba
 product: lovable
 product_name: Lovable
 record:
@@ -80,6 +80,8 @@ type: change
 # Credit check-ins for long-running messages (beta)
 
 **Lovable** · 2026-08-17 · [[Themes/pricing-model|Pricing Model]] · Pricing · [Official source](https://docs.lovable.dev/changelog) · from [[Releases/Lovable/lovable-2026-08-17-2026-08-17-6196d42b|Lovable updates — 2026-08-17]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -91,12 +93,12 @@ type: change
 <!-- chronolog:begin region="context" -->
 ## Also in this release
 
-- [[Changes/Lovable/2026-08-17-improved-validation-for-attachment-uploads|Improved validation for attachment uploads]] · Context Window
+- [[Changes/Lovable/2026-08-17-improved-validation-for-attachment-uploads|Improved validation for attachment uploads]] · Enterprise and Administration
 - [[Changes/Lovable/2026-08-17-workspace-insights-is-now-security-insights|Workspace insights is now Security insights]] · Safety and Privacy
 - [[Changes/Lovable/2026-08-17-trust-center-is-now-disabled-by-default|Trust center is now disabled by default]] · Enterprise and Administration
-- [[Changes/Lovable/2026-08-17-improved-image-viewer|Improved image viewer]] · Context Window
-- [[Changes/Lovable/2026-08-17-copy-a-project-link-in-the-mobile-and-desktop-apps|Copy a project link in the mobile and desktop apps]] · Mobile and Desktop
+- [[Changes/Lovable/2026-08-17-copy-a-project-link-in-the-mobile-and-desktop-apps|Copy a project link in the mobile and desktop apps]] · Interface Experience
 - [[Changes/Lovable/2026-08-17-gemini-3-7-flash-for-your-app-s-ai-features|Gemini 3.7 Flash for your app's AI features]] · Model Support
+- [[Changes/Lovable/2026-08-17-improved-image-viewer|Improved image viewer]] · Other changes
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
@@ -109,7 +111,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 5c1638629df12510ff9215f9776b6e74fe9bb0aca8ea63757cb1fc886d0f17f7
+machine_hash: 2c54923be8411753470df7bac07da294c48495e76cefc71ed55ab03a3221f6e3
 product: opencode
 product_name: OpenCode
 record:
@@ -58,6 +58,8 @@ type: change
 # Desktop Fix sidebar workspace container sizing to prevent content overflow
 
 **OpenCode** · 2026-03-09 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://opencode.ai/changelog/v1.2.23) · from [[Releases/OpenCode/opencode-2026-03-09-v1-2-23-bf4288d6|v1.2.23]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -84,7 +86,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

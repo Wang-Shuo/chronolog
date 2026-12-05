@@ -7,7 +7,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 9fe4394826c5cf8d1b064cb4cdc5b871c62d461550e05eb9ad61d8fdbb9abd82
+machine_hash: 49694f545102d3f367cd221d1d01bff200e7e6f0fd6ef35f55a976f185c4c88e
 product: cursor
 product_name: Cursor
 record:
@@ -83,7 +83,7 @@ Source: https://cursor.com/changelog/2-4
 - [[Changes/Cursor/2026-01-22-skills|Skills]] · Agent Mode
 - [[Changes/Cursor/2026-01-22-browser-can-now-request-local-network-permissions-fixing-authentication-flows-wi|Browser can now request local network permissions, fixing authentication flows…]] · Account and Access
 - [[Changes/Cursor/2026-01-22-4-agent-mode-changes-in-2-4|4 Agent Mode changes in 2.4]] · Agent Mode
-- [[Changes/Cursor/2026-01-22-windows-notifications-now-have-accept-reject-buttons-like-macos|Windows notifications now have accept/reject buttons like MacOS]] · Mobile and Desktop
+- [[Changes/Cursor/2026-01-22-windows-notifications-now-have-accept-reject-buttons-like-macos|Windows notifications now have accept/reject buttons like MacOS]] · Interface Experience
 - [[Changes/Cursor/2026-01-22-agents-are-solving-increasingly-complex-long-running-tasks-across-your-codebase|Agents are solving increasingly complex, long-running tasks across your codebase]] · Agent Mode
 - [[Changes/Cursor/2026-01-22-subagents|Subagents]] · Agent Mode
 - [[Changes/Cursor/2026-01-22-2-interface-experience-changes-in-2-4|2 Interface Experience changes in 2.4]] · Interface Experience

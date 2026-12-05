@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 4e8218c4527c08373280143ae3fb19b19be02fd9a4ee376127cae6ef47cf6049
+machine_hash: 4b92c432693fbdf70f1e4abda0b21c6c5b37889311e7dbd3e11d150b94ca65be
 product: devin
 product_name: Devin
 record:
@@ -41,12 +41,12 @@ record:
   title: Various bug fixes and performance improvements across the platform
   type: change
 related_changes:
-- '[[Changes/Notion/2025-11-17-less-load-time-more-work-time|Less load time, more
-  work time]]'
 - '[[Changes/Codex CLI/2025-11-19-native-compaction-support-added-first-class-support-for-compaction-improving-per|Native
   Compaction Support]]'
 - '[[Changes/Ollama/2025-11-19-3-reliability-and-performance-changes-in-v0-13-0|3
   Reliability and Performance changes in v0.13.0]]'
+- '[[Changes/Devin/2025-11-21-enterprise-api-v2-pagination-limit-update|Enterprise
+  API v2 Pagination Limit Update]]'
 source_release: '[[Releases/Devin/devin-2025-11-21-2025-11-21-d3d6b6ca|devin-2025-11-21-2025-11-21-d3d6b6ca]]'
 source_type: devin_changelog
 theme: reliability-performance
@@ -58,6 +58,8 @@ type: change
 # Various bug fixes and performance improvements across the platform
 
 **Devin** · 2025-11-21 · [[Themes/reliability-performance|Reliability and Performance]] · [Official source](https://docs.devin.ai/release-notes/2025) · from [[Releases/Devin/devin-2025-11-21-2025-11-21-d3d6b6ca|Devin updates — 2025-11-21]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -69,7 +71,7 @@ type: change
 <!-- chronolog:begin region="context" -->
 ## Also in this release
 
-- [[Changes/Devin/2025-11-21-enterprise-api-v2-pagination-limit-update|Enterprise API v2 Pagination Limit Update]] · Enterprise and Administration
+- [[Changes/Devin/2025-11-21-enterprise-api-v2-pagination-limit-update|Enterprise API v2 Pagination Limit Update]] · Reliability and Performance
 - [[Changes/Devin/2025-11-21-hebrew-language-support-for-deepwiki|Hebrew Language Support for DeepWiki]] · Collaboration
 - [[Changes/Devin/2025-11-21-mobile-wiki-improvements|Mobile Wiki Improvements]] · Mobile and Desktop
 - [[Changes/Devin/2025-11-21-prefix-based-git-permissions|Prefix-based Git Permissions]] · Enterprise and Administration
@@ -88,7 +90,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

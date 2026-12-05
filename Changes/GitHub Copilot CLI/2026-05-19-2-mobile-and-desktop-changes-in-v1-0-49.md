@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 1394f2c80d185c16033d7b6b4555f258a67efefdc6806370e02df261ba8f9f71
+machine_hash: b7f2fa4a33d8375807e1c54d7ec42dc7a4a0177294cf3e132bdfeee9663ea813
 product: github-copilot-cli
 product_name: GitHub Copilot CLI
 record:
@@ -44,7 +44,8 @@ record:
   title: 2 Mobile and Desktop changes in v1.0.49
   type: change
 related_changes:
-- '[[Changes/Lovable/2026-05-18-lovable-mobile-app|Lovable mobile app]]'
+- '[[Changes/Codex CLI/2026-05-18-10-mobile-and-desktop-changes-in-rust-v0-131-0|10
+  Mobile and Desktop changes in rust-v0.131.0]]'
 - '[[Changes/OpenCode/2026-05-18-6-mobile-and-desktop-changes-in-v1-15-5|6 Mobile
   and Desktop changes in v1.15.5]]'
 - '[[Changes/Gemini/2026-05-19-the-next-chapter-of-gemini-live|The next chapter of
@@ -60,6 +61,8 @@ type: change
 # 2 Mobile and Desktop changes in v1.0.49
 
 **GitHub Copilot CLI** · 2026-05-19 · [[Themes/mobile-desktop|Mobile and Desktop]] · Digest · [Official source](https://github.com/github/copilot-cli/releases/tag/v1.0.49) · from [[Releases/GitHub Copilot CLI/github-copilot-cli-2026-05-19-v1-0-49-github-324640083-4bf093b8|1.0.49]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -82,7 +85,7 @@ Source: https://github.com/github/copilot-cli/releases/tag/v1.0.49
 - [[Changes/GitHub Copilot CLI/2026-05-19-2-memory-and-personalization-changes-in-v1-0-49|2 Memory and Personalization changes in v1.0.49]] · Memory and Personalization
 - [[Changes/GitHub Copilot CLI/2026-05-19-file-diffs-are-correctly-reported-to-acp-clients-for-all-edit-tool-types|File diffs are correctly reported to ACP clients for all edit tool types]] · Editor Experience
 - [[Changes/GitHub Copilot CLI/2026-05-19-3-interface-experience-changes-in-v1-0-49|3 Interface Experience changes in v1.0.49]] · Interface Experience
-- [[Changes/GitHub Copilot CLI/2026-05-19-document-attachment-paths-are-included-in-context-so-the-agent-can-reference-pas|Document attachment paths are included in context so the agent can reference pasted…]] · Context Window
+- [[Changes/GitHub Copilot CLI/2026-05-19-document-attachment-paths-are-included-in-context-so-the-agent-can-reference-pas|Document attachment paths are included in context so the agent can reference pasted…]] · Agent Mode
 - [[Changes/GitHub Copilot CLI/2026-05-19-2-model-support-changes-in-v1-0-49|2 Model Support changes in v1.0.49]] · Model Support
 - [[Changes/GitHub Copilot CLI/2026-05-19-3-account-and-access-changes-in-v1-0-49|3 Account and Access changes in v1.0.49]] · Account and Access
 - [[Changes/GitHub Copilot CLI/2026-05-19-10-other-changes-in-v1-0-49|10 other changes in v1.0.49]] · Other changes
@@ -98,7 +101,7 @@ Source: https://github.com/github/copilot-cli/releases/tag/v1.0.49
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: f0132929501f89209334b756ac6cdfc27b0f540fc8780424579767ba9cff1014
+machine_hash: 9a65dd9db7c2ec352b99007763442cc0a27211a7c38b53e9e036ffbf62ec2b50
 product: heygen
 product_name: HeyGen
 record:
@@ -58,8 +58,7 @@ record:
   title: SSO join controls
   type: change
 related_changes:
-- '[[Changes/Cursor/2026-10-13-origin-now-integrates-with-over-20-apps-for-deployments-ci-code-review-security-99509e|Origin
-  now integrates with over 20 apps for deployments, CI, code review, security…]]'
+- '[[Changes/Cursor/2026-10-13-apps-for-your-stack|Apps for your stack]]'
 - '[[Changes/GitHub Copilot CLI/2026-10-13-3-safety-and-privacy-changes-in-v1-0-97|3
   Safety and Privacy changes in v1.0.97]]'
 - '[[Changes/HeyGen/2026-10-13-admin-billing-and-security|Admin, billing and security]]'
@@ -74,6 +73,8 @@ type: change
 # SSO join controls
 
 **HeyGen** · 2026-10-13 · [[Themes/safety-privacy|Safety and Privacy]] · Launch · [Official source](https://heygen.noticeable.news/publications/october-2026-enterprise-web-releases) · from [[Releases/HeyGen/heygen-2026-10-13-https-heygen-noticeable-news-publications-october-2026-enterpris-4784ae14|October 2026 Enterprise Web Releases]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -121,7 +122,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

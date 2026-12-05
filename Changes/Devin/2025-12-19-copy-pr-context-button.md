@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: b2662a45c3dd9dff5daa0b4462e6ea6831d5e10d122db2dd3e428cef17d42b7b
+machine_hash: cad6dde5dfe9a7d5415e5c4c4fd44f06b8e323e04d228fb4238ff05e9e6f2fff
 product: devin
 product_name: Devin
 record:
@@ -62,6 +62,8 @@ type: change
 # Copy PR Context Button
 
 **Devin** · 2025-12-19 · [[Themes/context-window|Context Window]] · Launch · [Official source](https://docs.devin.ai/release-notes/2025) · from [[Releases/Devin/devin-2025-12-19-2025-12-19-cb186cb0|Devin updates — 2025-12-19]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -91,7 +93,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

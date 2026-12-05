@@ -19,7 +19,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 681bb4d9927966f5ac9ae26eda8cdee691d707556a907c359f24d4a4e0507d10
+machine_hash: 12b76633540535b52b2713ee7f0dc1a52e1d33ddf6e9c143533d86a7262cf123
 product: ollama
 product_name: Ollama
 record:
@@ -75,6 +75,8 @@ type: change
 # Ollama can now be selected as an authentication and model provider during OpenClaw…
 
 **Ollama** · 2026-03-14 · [[Themes/account-access|Account and Access]] · [Official source](https://github.com/ollama/ollama/releases/tag/v0.18.0) · from [[Releases/Ollama/ollama-2026-03-14-v0-18-0-github-296861801-d01e9dff|v0.18.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -88,7 +90,6 @@ type: change
 
 - [[Changes/Ollama/2026-03-14-3-model-support-changes-in-v0-18-0|3 Model Support changes in v0.18.0]] · Model Support
 - [[Changes/Ollama/2026-03-14-ollama-will-now-ensure-context-compaction-occurs-at-the-correct-context-length-f|Ollama will now ensure context compaction occurs at the correct context length…]] · Context Window
-- [[Changes/Ollama/2026-03-14-or-using-openclaw-s-onboarding|Or using OpenClaw’s onboarding]] · Interface Experience
 - [[Changes/Ollama/2026-03-14-4-reliability-and-performance-changes-in-v0-18-0|4 Reliability and Performance changes in v0.18.0]] · Reliability and Performance
 - [[Changes/Ollama/2026-03-14-7-other-changes-in-v0-18-0|7 other changes in v0.18.0]] · Other changes
 <!-- chronolog:end -->
@@ -103,7 +104,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

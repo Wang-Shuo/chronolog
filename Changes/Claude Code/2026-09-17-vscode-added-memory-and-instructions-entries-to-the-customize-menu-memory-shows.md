@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: be24ae6998fa16b861b5257c99ec3b60b34a507483b8df527eaa4b30fd62f5bf
+machine_hash: c7cfc80a69ccbc73d3d95d6c4f51b4324f25d22f46197304f9fdf930ab6b8083
 product: claude-code
 product_name: Claude Code
 record:
@@ -54,8 +54,7 @@ record:
   title: '[VSCode] Added Memory and Instructions entries to the Customize menu'
   type: change
 related_changes:
-- '[[Changes/Google Antigravity/2026-09-15-conversations-with-very-long-histories-now-load-faster-and-use-less-memory|Conversations
-  with very long histories now load faster and use less memory]]'
+- '[[Changes/Raycast/2026-09-11-projects-6239fd|Projects]]'
 - '[[Changes/GitHub Copilot CLI/2026-09-16-3-memory-and-personalization-changes-in-v1-0-85|3
   Memory and Personalization changes in v1.0.85]]'
 - '[[Changes/Claude Code/2026-09-17-vscode-added-viewing-editing-and-deleting-a-saved-memory-inside-the-memory-dialo|VSCode
@@ -71,6 +70,8 @@ type: change
 # [VSCode] Added Memory and Instructions entries to the Customize menu
 
 **Claude Code** · 2026-09-17 · [[Themes/memory|Memory and Personalization]] · [Official source](https://github.com/anthropics/claude-code/releases/tag/v2.1.274) · from [[Releases/Claude Code/claude-code-2026-09-17-v2-1-274-github-390317660-0d9c7c5d|v2.1.274]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -107,7 +108,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-20 · ChatGPT · [[Changes/ChatGPT/2023-07-20-we-re-starting-to-roll-out-custom-instructions-giving-you-more-control-over-chat-37833c|Custom instructions are rolling out in beta]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-20 · ChatGPT · [[Changes/ChatGPT/2023-07-20-we-re-starting-to-roll-out-custom-instructions-giving-you-more-control-over-chat-37833c|Custom instructions are rolling out in beta]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: eca30338d761f51b9e22c5d8d1b89fd0e54485fb4f0759d4e15cc410b58be0a2
+machine_hash: b616b5f9440216ded3be6a5712358038feefc5f09478cb64e31647a57da10bed
 product: notion
 product_name: Notion
 record:
@@ -66,6 +66,8 @@ type: change
 # 2 Mobile and Desktop changes in Inline math 🧮
 
 **Notion** · 2020-06-09 · [[Themes/mobile-desktop|Mobile and Desktop]] · Digest · [Official source](https://www.notion.com/releases/2020-06-09) · from [[Releases/Notion/notion-2020-06-09-https-www-notion-com-releases-2020-06-09-270e31ab|Inline math 🧮]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -94,7 +96,7 @@ Source: https://www.notion.com/releases/2020-06-09
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

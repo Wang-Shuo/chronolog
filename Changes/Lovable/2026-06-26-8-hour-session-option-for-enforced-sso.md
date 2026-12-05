@@ -1,24 +1,25 @@
 ---
 card_id: lovable-2026-06-26-cdc8a8
 date: '2026-06-26'
-description: 'Lovable · 2026-06-26 · Enterprise and Administration: Workspace admins
-  and owners on Business and Enterprise plans can now set enforced SSO sessions to
-  expire…'
+description: 'Lovable · 2026-06-26 · Account and Access: Workspace admins and owners
+  on Business and Enterprise plans can now set enforced SSO sessions to expire after
+  8…'
 diffusion:
-  first_in_tracked: '[[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export
-    members as CSV (for Enterprise Plans) Quickly download a list of the people…]]'
+  first_in_tracked: "[[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign
+    into Notion with your Apple ID \U0001F5DD️ The perfect combination of speedy and
+    secure]]"
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 2355
+  lag_days: 2159
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
-  theme: enterprise-admin
+  theme: account-access
   tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 0ea2965b3bd38083a24ea9ffd3c4a72db5ad4fc3b17589a994df6b7ef8099f32
+machine_hash: 75cafa3df83bd3ceea76519ec20ac3d8380c0cb38f921eb65fa7d3724ae4bfe7
 product: lovable
 product_name: Lovable
 record:
@@ -45,19 +46,20 @@ record:
   slug: 8-hour-session-option-for-enforced-sso
   source_release: lovable-2026-06-26-2026-06-26-0ee85750
   source_type: lovable_changelog
-  theme: enterprise-admin
+  theme: account-access
+  theme_resolution: semantic-boundary-review-v1
   title: 8-hour session option for enforced SSO
   type: change
 related_changes:
-- '[[Changes/Devin/2026-06-24-enterprise-wide-snapshot-build-schedule|Enterprise Wide
-  Snapshot Build Schedule]]'
-- '[[Changes/Claude/2026-06-25-enable-trusted-devices-for-remote-control|Enable Trusted
-  Devices for Remote Control]]'
-- '[[Changes/Lovable/2026-06-25-detach-a-design-system-from-a-project|Detach a design
-  system from a project]]'
+- '[[Changes/Google Antigravity/2026-06-25-enabled-automatic-saving-of-refreshed-oauth-tokens-to-the-os-keyring-to-reduce-a|Enabled
+  automatic saving of refreshed OAuth tokens to the OS keyring to reduce…]]'
+- '[[Changes/OpenCode/2026-06-25-core-always-print-the-mcp-oauth-url-so-manual-sign-in-still-works-when-opening-t|Core
+  Always print the MCP OAuth URL so manual sign-in still works when opening…]]'
+- '[[Changes/Kimi Code/2026-06-26-add-shell-mode-to-the-tui-type-in-the-input-box-to-enable-it-for-long-running-co|Add
+  shell mode to the TUI]]'
 source_release: '[[Releases/Lovable/lovable-2026-06-26-2026-06-26-0ee85750|lovable-2026-06-26-2026-06-26-0ee85750]]'
 source_type: lovable_changelog
-theme: enterprise-admin
+theme: account-access
 title: 8-hour session option for enforced SSO
 type: change
 ---
@@ -65,7 +67,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # 8-hour session option for enforced SSO
 
-**Lovable** · 2026-06-26 · [[Themes/enterprise-admin|Enterprise and Administration]] · Launch · [Official source](https://docs.lovable.dev/changelog) · from [[Releases/Lovable/lovable-2026-06-26-2026-06-26-0ee85750|Lovable updates — 2026-06-26]]
+**Lovable** · 2026-06-26 · [[Themes/account-access|Account and Access]] · Launch · [Official source](https://docs.lovable.dev/changelog) · from [[Releases/Lovable/lovable-2026-06-26-2026-06-26-0ee85750|Lovable updates — 2026-06-26]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -85,16 +89,16 @@ type: change
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Enterprise and Administration
+## Nearby in Account and Access
 
-- Earlier: 2026-06-25 · Lovable · [[Changes/Lovable/2026-06-25-detach-a-design-system-from-a-project|Detach a design system from a project]]
-- Later: 2026-06-26 · Replit · [[Changes/Replit/2026-06-26-teams-and-enterprise|Teams and Enterprise]]
+- Earlier: 2026-06-26 · Kimi Code · [[Changes/Kimi Code/2026-06-26-add-shell-mode-to-the-tui-type-in-the-input-box-to-enable-it-for-long-running-co|Add shell mode to the TUI]]
+- Later: 2026-06-26 · v0 · [[Changes/v0/2026-06-26-3-account-and-access-changes-in-platform-api-v2-mcp-chat-tools|3 Account and Access changes in Platform API v2, MCP chat tools…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: e1990f971baf71227b05685c8528a38a97aa719b02d5be999db878e413f349c7
+machine_hash: 9d7d9abaa8de560b42543068a09fe862d5f4ba9c317fa2e2d0c366a5046ecd92
 product: raycast
 product_name: Raycast
 record:
@@ -61,6 +61,8 @@ type: change
 # Store : Added support for filtering by “Installed” extensions
 
 **Raycast** · 2026-06-03 · [[Themes/apps-integrations|Apps and Integrations]] · [Official source](https://www.raycast.com/changelog/macos/0-62) · from [[Releases/Raycast/raycast-2026-06-03-macos-0-62-96f02585|Raycast macos 0.62]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -73,7 +75,7 @@ type: change
 ## Also in this release
 
 - [[Changes/Raycast/2026-06-03-ai-settings-added-ability-to-globally-disable-ai-models-to-settings-ai-models|AI Settings : Added ability to globally disable AI models to Settings  AI  Models]] · Model Support
-- [[Changes/Raycast/2026-06-03-file-search-added-open-in-finder-command-when-entering-a-file-path-in-the-root-s|File Search : Added “Open In Finder” command when entering a file path in the root search]] · Developer Workflow
+- [[Changes/Raycast/2026-06-03-file-search-added-open-in-finder-command-when-entering-a-file-path-in-the-root-s|File Search : Added “Open In Finder” command when entering a file path in the root search]] · Interface Experience
 - [[Changes/Raycast/2026-06-03-contacts-improve-performance-when-loading-large-numbers-of-contacts|Contacts: Improve performance when loading large numbers of contacts]] · Reliability and Performance
 - [[Changes/Raycast/2026-06-03-dictation-the-hotkey-for-accepting-cancelling-dictation-can-now-be-configured-to|Dictation : The hotkey for accepting/cancelling dictation can now be configured…]] · Voice and Audio
 - [[Changes/Raycast/2026-06-03-emoji-picker-search-screenshots-add-zoom-support-to-customize-grid-size|Emoji Picker & Search Screenshots: Add zoom support to customize grid size]] · Interface Experience
@@ -90,7 +92,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

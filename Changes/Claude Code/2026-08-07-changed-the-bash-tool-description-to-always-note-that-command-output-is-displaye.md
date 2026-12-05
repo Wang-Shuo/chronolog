@@ -1,23 +1,24 @@
 ---
 card_id: claude-code-2026-08-07-ee8e08
 date: '2026-08-07'
-description: 'Claude Code · 2026-08-07 · Model Support: Changed the Bash tool description
-  to always note that command output is displayed to the model, not reliably to the…'
+description: 'Claude Code · 2026-08-07 · Developer Workflow: Changed the Bash tool
+  description to always note that command output is displayed to the model, not reliably
+  to…'
 diffusion:
-  first_in_tracked: '[[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We
-    made more improvements to the ChatGPT model!]]'
+  first_in_tracked: '[[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter
+    Colors]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 1306
+  lag_days: 2887
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
-  theme: model-support
+  theme: developer-workflow
   tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 3b14cb92aee320270e90daff1e0e396002b6eb9d5321eb2f05df1d2880e22e8b
+machine_hash: 2275be2c10614dd9f97dd7b0ca1eaf3d42509c7c6d38caf04b9c18817f249197
 product: claude-code
 product_name: Claude Code
 record:
@@ -40,19 +41,26 @@ record:
   slug: changed-the-bash-tool-description-to-always-note-that-command-output-is-displaye
   source_release: claude-code-2026-08-07-v2-1-224-github-366468634-0ab9e64c
   source_type: github_releases
-  theme: model-support
+  theme: developer-workflow
+  theme_resolution: evidence-bound-semantic-review-v1
+  theme_review:
+    rationale: The Bash tool description clarifies output delivery; model is the recipient.
+    reviewed_on: '2026-11-10'
+    reviewer: Codex · archived-evidence semantic review
+    source_sha256: 1cd6d6d7463c72025b8c48f2cc65150355cced41cf634567aed7064aadb23081
+    theme: developer-workflow
   title: Changed the Bash tool description to always note that command output is displayed…
   type: change
 related_changes:
-- '[[Changes/Kimi Code/2026-08-06-2-model-support-changes-in-kimi-code-0-34-0|2 Model
-  Support changes in Kimi Code 0.34.0]]'
-- '[[Changes/Lovable/2026-08-06-show-the-ai-s-thinking-in-your-app|Show the AI''s
-  thinking in your app]]'
-- '[[Changes/Superwhisper/2026-08-06-introducing-the-s1-family-of-models|Introducing
-  the S1 family of models]]'
+- '[[Changes/OpenHands/2026-08-05-chore-deps-bump-monaco-editor-from-0-55-1-to-0-56-0-in-the-monaco-group-across-1|chore(deps):
+  bump monaco-editor from 0.55.1 to 0.56.0 in the monaco group across 1…]]'
+- '[[Changes/Claude Code/2026-08-06-2-developer-workflow-changes-in-v2-1-223|2 Developer
+  Workflow changes in v2.1.223]]'
+- '[[Changes/Claude Code/2026-08-07-added-a-cancel-and-confirm-step-when-removing-an-unavailable-paste-changes-a-com|Added
+  a cancel-and-confirm step when removing an unavailable paste changes…]]'
 source_release: '[[Releases/Claude Code/claude-code-2026-08-07-v2-1-224-github-366468634-0ab9e64c|claude-code-2026-08-07-v2-1-224-github-366468634-0ab9e64c]]'
 source_type: github_releases
-theme: model-support
+theme: developer-workflow
 title: Changed the Bash tool description to always note that command output is displayed…
 type: change
 ---
@@ -60,7 +68,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # Changed the Bash tool description to always note that command output is displayed…
 
-**Claude Code** · 2026-08-07 · [[Themes/model-support|Model Support]] · [Official source](https://github.com/anthropics/claude-code/releases/tag/v2.1.224) · from [[Releases/Claude Code/claude-code-2026-08-07-v2-1-224-github-366468634-0ab9e64c|v2.1.224]]
+**Claude Code** · 2026-08-07 · [[Themes/developer-workflow|Developer Workflow]] · [Official source](https://github.com/anthropics/claude-code/releases/tag/v2.1.224) · from [[Releases/Claude Code/claude-code-2026-08-07-v2-1-224-github-366468634-0ab9e64c|v2.1.224]]
+
+Theme classification reviewed: 2026-11-10 · Codex · archived-evidence semantic review. This is not a capability launch-date review.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -83,16 +93,16 @@ type: change
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Model Support
+## Nearby in Developer Workflow
 
-- Earlier: 2026-08-06 · Superwhisper · [[Changes/Superwhisper/2026-08-06-introducing-the-s1-family-of-models|Introducing the S1 family of models]]
-- Later: 2026-08-07 · Codex CLI · [[Changes/Codex CLI/2026-08-07-13-model-support-changes-in-rust-v0-147-0|13 Model Support changes in rust-v0.147.0]]
+- Earlier: 2026-08-06 · Claude Code · [[Changes/Claude Code/2026-08-06-2-developer-workflow-changes-in-v2-1-223|2 Developer Workflow changes in v2.1.223]]
+- Later: 2026-08-07 · Codex CLI · [[Changes/Codex CLI/2026-08-07-15-developer-workflow-changes-in-rust-v0-147-0|15 Developer Workflow changes in rust-v0.147.0]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: cceb16d58390145882fef00eaa5999775d8ba725ed2d6cd9959e42fe18fb82cf
+machine_hash: b1aea464b6987ce2b44ae172b97ba805a957bf014cbba8f7f8afa5e6b5681f83
 product: ollama
 product_name: Ollama
 record:
@@ -71,6 +71,8 @@ type: change
 # Paused background model upgrade for embedding and other request performance,
 
 **Ollama** · 2026-10-11 · [[Themes/reliability-performance|Reliability and Performance]] · [Official source](https://github.com/ollama/ollama/releases/tag/v0.40.3) · from [[Releases/Ollama/ollama-2026-10-11-v0-40-3-github-409273105-d625cd19|v0.40.3]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -96,7 +98,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

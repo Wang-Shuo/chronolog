@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: policy
-machine_hash: df813964801744d5cc9db4a93ae586c67433d20774040d2f629f799d9112530d
+machine_hash: 9981fade568d4d63c44f8d7daa86c913a86635cf6849143ed50d7d3edef7829d
 product: github-copilot-cli
 product_name: GitHub Copilot CLI
 record:
@@ -62,6 +62,8 @@ type: change
 # Add /statusline command (with /footer alias) to customize which items appear…
 
 **GitHub Copilot CLI** · 2026-04-16 · [[Themes/context-window|Context Window]] · Policy · [Official source](https://github.com/github/copilot-cli/releases/tag/v1.0.30) · from [[Releases/GitHub Copilot CLI/github-copilot-cli-2026-04-16-v1-0-30-github-310019312-a7664826|1.0.30]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -82,13 +84,13 @@ type: change
 ## Nearby in Context Window
 
 - Earlier: 2026-04-16 · Descript · [[Changes/Descript/2026-04-16-click-here-https-web-descript-com-view-settings-account-active-api-to-get-your-a|Click here((source link) to get…]]
-- Later: 2026-04-17 · Devin · [[Changes/Devin/2026-04-17-this-release-also-includes-a-range-of-smaller-fixes-and-polish-sessions-now-indi|This release also includes a range of smaller fixes and polish]]
+- Later: 2026-04-17 · GitHub Copilot CLI · [[Changes/GitHub Copilot CLI/2026-04-17-3-context-window-changes-in-v1-0-32|3 Context Window changes in v1.0.32]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

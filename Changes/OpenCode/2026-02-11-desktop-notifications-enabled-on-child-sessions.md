@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 432bd0e2b2b28f9cca39c8961614d2d457eac0098a1f2ecf51a9217bbc4a50fd
+machine_hash: 47b2be922a08f60a9a4659a90339e5ac6a0a988f287ba25dcf6407f45a3beafa
 product: opencode
 product_name: OpenCode
 record:
@@ -57,6 +57,8 @@ type: change
 # Desktop Notifications enabled on child sessions
 
 **OpenCode** · 2026-02-11 · [[Themes/mobile-desktop|Mobile and Desktop]] · [Official source](https://opencode.ai/changelog/v1.1.58) · from [[Releases/OpenCode/opencode-2026-02-11-v1-1-58-c70150ec|v1.1.58]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -82,7 +84,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

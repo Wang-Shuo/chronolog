@@ -7,7 +7,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 7442eea2026b37b949ece4251a4cf2094d7fb096c258d4c2f12e39db10039bf3
+machine_hash: d555aa4eeee02582da81b0b98a152942bcda86aa1565c9539350b0e84bb25a23
 product: github-copilot-cli
 product_name: GitHub Copilot CLI
 record:
@@ -60,7 +60,7 @@ type: change
 
 - [[Changes/GitHub Copilot CLI/2026-04-04-session-resume-picker-correctly-groups-sessions-by-branch-and-repository-on-firs|Session resume picker correctly groups sessions by branch and repository on first use]] · Interface Experience
 - [[Changes/GitHub Copilot CLI/2026-04-04-new-critic-agent-automatically-reviews-plans-and-complex-implementations-using-a|New Critic agent automatically reviews plans and complex implementations using…]] · Model Support
-- [[Changes/GitHub Copilot CLI/2026-04-04-add-notification-hook-event-that-fires-asynchronously-on-shell-completion-permis|Add notification hook event that fires asynchronously on shell completion…]] · Safety and Privacy
+- [[Changes/GitHub Copilot CLI/2026-04-04-add-notification-hook-event-that-fires-asynchronously-on-shell-completion-permis|Add notification hook event that fires asynchronously on shell completion…]] · Apps and Integrations
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 7d9ac3994de4339fb00bfe8a5d15da86bfa99b209a053a8c4b277c3a21546ea9
+machine_hash: 247e3e1bdf4e674fc878192c2620646db7d6c1100250f4e4a88ee8898c026f3d
 product: lovable
 product_name: Lovable
 record:
@@ -62,6 +62,8 @@ type: change
 # Empty project groups no longer show in the sidebar
 
 **Lovable** · 2026-09-01 · [[Themes/interface-experience|Interface Experience]] · Launch · [Official source](https://docs.lovable.dev/changelog) · from [[Releases/Lovable/lovable-2026-09-01-2026-09-01-13cb07e2|Lovable updates — 2026-09-01]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -88,7 +90,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

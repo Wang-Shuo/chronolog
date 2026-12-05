@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 815d2ea60cff128bec51f060d8a4757634ed6c799cfca2f84495ba176e5c342d
+machine_hash: 146a3a85e47d3d380140292a1ac57cdbb0310bc7e8aa3f8ffa6e1bc8a6f025f3
 product: ollama
 product_name: Ollama
 record:
@@ -59,6 +59,8 @@ type: change
 # Tightened Gemma 4 MoE model loading in the MLX engine
 
 **Ollama** · 2026-06-30 · [[Themes/model-support|Model Support]] · [Official source](https://github.com/ollama/ollama/releases/tag/v0.31.1) · from [[Releases/Ollama/ollama-2026-06-30-v0-31-1-github-347009437-d36f1d55|v0.31.1]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -84,7 +86,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

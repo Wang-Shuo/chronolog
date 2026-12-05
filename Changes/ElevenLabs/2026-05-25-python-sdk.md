@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 12674561ad0d8ef8edea290b501ffc09755d4fb85ba5528fa2bb7ae9ce1ff2db
+machine_hash: 73009baf3e6cb7bfd2ecf1fe76d6d0001a9162a8944ceffefb4d0ee11c5ca2f8
 product: elevenlabs
 product_name: ElevenLabs
 record:
@@ -68,6 +68,8 @@ type: change
 # Python SDK
 
 **ElevenLabs** · 2026-05-25 · [[Themes/apps-integrations|Apps and Integrations]] · Launch · [Official source](https://elevenlabs.io/docs/changelog/2026/5/25) · from [[Releases/ElevenLabs/elevenlabs-2026-05-25-2026-05-25-1b6f860f|ElevenLabs updates — 2026-05-25]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -88,7 +90,6 @@ type: change
 - [[Changes/ElevenLabs/2026-05-25-music|Music]] · Automation and Scheduling
 - [[Changes/ElevenLabs/2026-05-25-music-5f1ccf|Music]] · Multimodal Input
 - [[Changes/ElevenLabs/2026-05-25-javascript-sdk|JavaScript SDK]] · Apps and Integrations
-- [[Changes/ElevenLabs/2026-05-25-sdk-releases|SDK Releases]] · Apps and Integrations
 - [[Changes/ElevenLabs/2026-05-25-packages|Packages]] · Voice and Audio
 - [[Changes/ElevenLabs/2026-05-25-introducing-speech-engine|Introducing Speech Engine]] · Voice and Audio
 - [[Changes/ElevenLabs/2026-05-25-elevenagents|ElevenAgents]] · Agent Mode
@@ -104,7 +105,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: f3dd0fc0715566fe00effdac38c4b3b067118842cea841525e026c8a93569849
+machine_hash: fc57a6dc1b03665da0b10696a5e80d5721862b1c305ed9c6b594398f8e702cd7
 product: github-copilot-cli
 product_name: GitHub Copilot CLI
 record:
@@ -42,10 +42,10 @@ record:
   title: 2 Apps and Integrations changes in v1.0.65
   type: change
 related_changes:
+- '[[Changes/Claude Code/2026-06-23-2-apps-and-integrations-changes-in-v2-1-187|2
+  Apps and Integrations changes in v2.1.187]]'
 - '[[Changes/GitHub Copilot CLI/2026-06-23-8-apps-and-integrations-changes-in-v1-0-64|8
   Apps and Integrations changes in v1.0.64]]'
-- '[[Changes/Lovable/2026-06-23-set-up-okta-sso-and-scim-from-the-okta-app-catalog|Set
-  up Okta SSO and SCIM from the Okta app catalog]]'
 - '[[Changes/Claude Code/2026-06-24-2-apps-and-integrations-changes-in-v2-1-191|2
   Apps and Integrations changes in v2.1.191]]'
 source_release: '[[Releases/GitHub Copilot CLI/github-copilot-cli-2026-06-24-v1-0-65-github-344381970-307a94bd|github-copilot-cli-2026-06-24-v1-0-65-github-344381970-307a94bd]]'
@@ -59,6 +59,8 @@ type: change
 # 2 Apps and Integrations changes in v1.0.65
 
 **GitHub Copilot CLI** · 2026-06-24 · [[Themes/apps-integrations|Apps and Integrations]] · Digest · [Official source](https://github.com/github/copilot-cli/releases/tag/v1.0.65) · from [[Releases/GitHub Copilot CLI/github-copilot-cli-2026-06-24-v1-0-65-github-344381970-307a94bd|1.0.65]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -95,7 +97,7 @@ Source: https://github.com/github/copilot-cli/releases/tag/v1.0.65
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: c048f348121e75fc99dbc4835b32017ebf441482c2fa7bd4687ed3eda3726cb4
+machine_hash: 8ea32bf102c06323a038adc0d3b9efb68dbf2bb5e661d0ea93209f918d66a6b1
 product: gemini
 product_name: Gemini
 record:
@@ -60,8 +60,7 @@ record:
   title: Introducing Temporary Chat
   type: change
 related_changes:
-- '[[Changes/Open WebUI/2025-08-11-general-ui-ux-enhancements-implemented-various-user-interface-and-experience-imp|✨
-  General UI/UX Enhancements]]'
+- '[[Changes/Devin/2025-08-12-enterprise-logout-access|Enterprise Logout Access]]'
 - '[[Changes/Gemini CLI/2025-08-12-5356-minor-fix-remove-duplicate-binding-and-add-complete-navigation-command-by-l|♯5356
   Minor fix: Remove duplicate binding and add complete navigation command]]'
 - '[[Changes/Cline/2025-08-13-move-browser-settings-menu-to-tailwind-by-celestial-vault-in-https-github-com-cl|move
@@ -77,6 +76,8 @@ type: change
 # Introducing Temporary Chat
 
 **Gemini** · 2025-08-13 · [[Themes/interface-experience|Interface Experience]] · Launch · [Official source](https://gemini.google/us/release-notes/?hl=en) · from [[Releases/Gemini/gemini-2025-08-13-2025-08-13-938e390b|Gemini updates — 2025-08-13]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -101,7 +102,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

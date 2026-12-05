@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 6ff5130a5b735c405ff85d6b1e83e6432449ece0cf94174ea357714be968a0a5
+machine_hash: e68c1bb1a754b84ad0b7b2f95f6279759fc7ef6b720ee49c143fe70550535521
 product: elevenlabs
 product_name: ElevenLabs
 record:
@@ -67,6 +67,8 @@ type: change
 # Workspace
 
 **ElevenLabs** · 2026-03-25 · [[Themes/enterprise-admin|Enterprise and Administration]] · Launch · [Official source](https://elevenlabs.io/docs/changelog/2026/3/25) · from [[Releases/ElevenLabs/elevenlabs-2026-03-25-2026-03-25-66fcc609|ElevenLabs updates — 2026-03-25]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -89,7 +91,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
+- Earliest classified record in the tracked set (unreviewed): 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

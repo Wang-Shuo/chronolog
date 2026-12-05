@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: expansion
-machine_hash: 4b5b1257a096449dbb5f40a9a59523335caf888f0cc0e55287f251e716f63899
+machine_hash: f56f9a8c9e930e6d5993dcf4025054ff8f6861a21a4c9331768c650869653abc
 product: gemini
 product_name: Gemini
 record:
@@ -84,6 +84,8 @@ type: change
 # Gemini Agent is now available on the web, to Google AI Ultra subscribers 18+ in the US
 
 **Gemini** · 2025-11-18 · [[Themes/agent-mode|Agent Mode]] · Expansion · [Official source](https://gemini.google/us/release-notes/?hl=en) · from [[Releases/Gemini/gemini-2025-11-18-2025-11-18-3d75836f|Gemini updates — 2025-11-18]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -111,7 +113,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: launch
-machine_hash: ba9d3345d1171999f636f19986d761fe1dce137991cdcf84291f7052fb79ae3f
+machine_hash: db515ce557a25bf9e7042875f3bd5191ed5c0919fd781db499b0871b77b47c82
 product: notion
 product_name: Notion
 record:
@@ -74,6 +74,8 @@ type: change
 # Q&A agents answer repeat questions
 
 **Notion** · 2026-02-24 · [[Themes/agent-mode|Agent Mode]] · Launch · [Official source](https://www.notion.com/releases/2026-02-24) · from [[Releases/Notion/notion-2026-02-24-https-www-notion-com-releases-2026-02-24-44f3629d|Notion 3.3: Custom Agents]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -110,7 +112,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

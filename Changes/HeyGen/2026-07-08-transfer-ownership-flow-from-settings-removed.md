@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 8806285169d87d8edb8eecd98ad2d44dc54ed5375276787bd23e732c0e36ba03
+machine_hash: 1f74236d70d48abf21e18aa67a5ed43450805020ad9ee4274635dc657187bda9
 product: heygen
 product_name: HeyGen
 record:
@@ -71,6 +71,8 @@ type: change
 # Transfer ownership flow from settings REMOVED
 
 **HeyGen** · 2026-07-08 · [[Themes/enterprise-admin|Enterprise and Administration]] · Launch · [Official source](https://heygen.noticeable.news/publications/july-2026-enterprise-releases) · from [[Releases/HeyGen/heygen-2026-07-08-https-heygen-noticeable-news-publications-july-2026-enterprise-r-27a9b7ed|July 2026 Enterprise Releases]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -107,7 +109,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
+- Earliest classified record in the tracked set (unreviewed): 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: b972e73b944406ebdf5efe83436efd83cb26eab643146854a7a584b30423d67c
+machine_hash: bb8fc1d248bcfdbc1ed89ce926b5c9ea9e52d302334e5e85fe27557b855fbcf0
 product: descript
 product_name: Descript
 record:
@@ -70,6 +70,8 @@ type: change
 # Stability & Performance Improvements
 
 **Descript** · 2019-04-12 · [[Themes/voice|Voice and Audio]] · [Official source](https://feedback.descript.com/changelog/stability-performance-improvements) · from [[Releases/Descript/descript-2019-04-12-5d28000610d4955166072160-a5dff99e|Stability & Performance Improvements]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -92,7 +94,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

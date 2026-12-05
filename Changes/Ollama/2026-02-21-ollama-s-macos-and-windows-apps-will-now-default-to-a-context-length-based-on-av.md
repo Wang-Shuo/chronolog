@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: e8099798a591bbb86a08a2939497198cd35e3bfc157ee06e585bc4cee264d9ce
+machine_hash: 50ff9630d762e5236804df0355ceb15355272310e5e604b7c05d5c32f881d3e1
 product: ollama
 product_name: Ollama
 record:
@@ -59,6 +59,8 @@ type: change
 # Ollama's macOS and Windows apps will now default to a context length based…
 
 **Ollama** · 2026-02-21 · [[Themes/context-window|Context Window]] · [Official source](https://github.com/ollama/ollama/releases/tag/v0.17.0) · from [[Releases/Ollama/ollama-2026-02-21-v0-17-0-github-288945124-1246b4e7|v0.17.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -85,7 +87,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

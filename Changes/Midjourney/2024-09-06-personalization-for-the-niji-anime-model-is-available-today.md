@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 9a642a45280d7f95060744fe08301218fb70756d87f898213b2fe234a9d980cb
+machine_hash: ad2047ee97bb032e9d048034875be2fd8037bd4b1bd5cefeaffe919e833fd382
 product: midjourney
 product_name: Midjourney
 record:
@@ -67,12 +67,12 @@ record:
   title: Personalization for Niji
   type: change
 related_changes:
-- '[[Changes/Cline/2024-07-28-quality-of-life-improvements-like-markdown-rendering-memory-optimizations-better|Quality
-  of life improvements like markdown rendering, memory optimizations, better…]]'
 - '[[Changes/Cline/2024-08-11-adds-option-to-add-custom-instructions-to-the-end-of-the-system-prompt|Adds
   option to add custom instructions to the end of the system prompt]]'
 - '[[Changes/Dify/2024-08-14-enhancing-llm-memory-with-conversation-variables-and-variable-assigners-https-di|Enhancing
   LLM Memory with Conversation Variables and Variable…]]'
+- '[[Changes/Gemini/2024-08-28-gemini-advanced-and-gemini-for-google-workspace-add-on-priority-access-introduci|Gemini
+  Advanced and Gemini for Google Workspace add-on priority access]]'
 source_release: '[[Releases/Midjourney/midjourney-2024-09-06-https-updates-midjourney-com-personalization-for-niji-1f9e040f|midjourney-2024-09-06-https-updates-midjourney-com-personalization-for-niji-1f9e040f]]'
 source_type: midjourney_changelog
 theme: memory
@@ -84,6 +84,8 @@ type: change
 # Personalization for Niji
 
 **Midjourney** · 2024-09-06 · [[Themes/memory|Memory and Personalization]] · [Official source](https://updates.midjourney.com/personalization-for-niji/) · from [[Releases/Midjourney/midjourney-2024-09-06-https-updates-midjourney-com-personalization-for-niji-1f9e040f|Personalization for Niji]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -107,14 +109,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Memory and Personalization
 
-- Earlier: 2024-08-14 · Dify · [[Changes/Dify/2024-08-14-enhancing-llm-memory-with-conversation-variables-and-variable-assigners-https-di|Enhancing LLM Memory with Conversation Variables and Variable…]]
+- Earlier: 2024-08-28 · Gemini · [[Changes/Gemini/2024-08-28-gemini-advanced-and-gemini-for-google-workspace-add-on-priority-access-introduci|Gemini Advanced and Gemini for Google Workspace add-on priority access]]
 - Later: 2024-10-23 · Dify · [[Changes/Dify/2024-10-23-custom-icon-restoration-we-ve-reintroduced-the-flexibility-and-personalization-o|Custom Icon Restoration]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-20 · ChatGPT · [[Changes/ChatGPT/2023-07-20-we-re-starting-to-roll-out-custom-instructions-giving-you-more-control-over-chat-37833c|Custom instructions are rolling out in beta]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-20 · ChatGPT · [[Changes/ChatGPT/2023-07-20-we-re-starting-to-roll-out-custom-instructions-giving-you-more-control-over-chat-37833c|Custom instructions are rolling out in beta]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

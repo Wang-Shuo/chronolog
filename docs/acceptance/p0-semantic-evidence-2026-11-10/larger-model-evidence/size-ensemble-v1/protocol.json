@@ -1,0 +1,24 @@
+{
+  "frozen_at": "2026-11-10T21:26:34.552235+00:00",
+  "purpose": "Development-only combination of two completed frozen model outputs; no new inference or unseen records",
+  "weights_on_original27B": [
+    0.0,
+    0.25,
+    0.5,
+    0.75,
+    1.0
+  ],
+  "method": "Linear pool of all31 conditional category probabilities; deterministic non-events remain skip; no confidence calibration claim",
+  "selection": "Highest correct count on existing133 release-group validation, then lowest NLL, then higher27B weight",
+  "expansion": "Only a selected mixture with >92 exact correct on all133 may be evaluated on old90. Pure-model tie or no validation improvement does not create a new development claim.",
+  "original_labels_changed": false,
+  "new_holdout_selected": false,
+  "artifacts_sha256": {
+    "classifier-features-v3/manifest.json": "7f40ad6ae5e39109a7c99903530d20242b25ff164049516eb8f182a6e6d71255",
+    "classifier-features-v3/features.npz": "bd24627d074a5d77dc6ac695d5b1ff9c87e6824674abfee8ede9b88f875a7e1c",
+    "validation-v31-layerwise.jsonl": "85688d3cf2cafdaed1b7d7f400ef9713b169086602043e10c465ffbd0ee9af3e",
+    "validation-v31-layerwise.manifest.json": "b7dce485fd581ac459e742a6ce0db067703c25739eb38ff5116db286518f4a09",
+    "development-v31-layerwise.jsonl": "f7cc64f40ed33ec67ad6555e15ea21d380e8dd38abcae1a4223ceaa3bc1e9c7d",
+    "development-v31-layerwise.manifest.json": "e0d66f9f5a0afad429ad8c1df1833b1231fed7ee5594d7b73352858307f355f5"
+  }
+}

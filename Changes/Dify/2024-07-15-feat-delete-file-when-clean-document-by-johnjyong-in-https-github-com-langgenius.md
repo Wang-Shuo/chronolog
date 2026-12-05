@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 8798c59519c2d2499602314f7c43211b492fb9eb7c8af92606854f2454dfadf7
+machine_hash: 19f2316f004abae9289cd700ab608852c5c99792542184622adce4466f43526c
 product: dify
 product_name: Dify
 record:
@@ -60,6 +60,8 @@ type: change
 # Feat/delete file when clean document
 
 **Dify** · 2024-07-15 · [[Themes/file-data|Files and Data]] · [Official source](https://github.com/langgenius/dify/releases/tag/0.6.14) · from [[Releases/Dify/dify-2024-07-15-0-6-14-github-165452649-ca4802e7|v0.6.14]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -89,7 +91,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-in-document-export-there-s-a-field-where-the-user-can-add-the-number-of-seconds|Timecode offset]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-in-document-export-there-s-a-field-where-the-user-can-add-the-number-of-seconds|Timecode offset]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

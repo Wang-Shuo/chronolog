@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 562ddd63444b7e54989fbe9eabd8f7eacea756f2c3128ae55cd9122591602650
+machine_hash: 16667445ba850b6c47fd9e3d6a77609699f00d7d436b70083932221ea7f10de2
 product: raycast
 product_name: Raycast
 record:
@@ -59,6 +59,8 @@ type: change
 # 2 Apps and Integrations changes in Raycast macos-v1 1.92.0
 
 **Raycast** · 2025-02-19 · [[Themes/apps-integrations|Apps and Integrations]] · Digest · [Official source](https://www.raycast.com/changelog/macos-v1/1-92-0) · from [[Releases/Raycast/raycast-2025-02-19-macos-v1-1-92-0-b35ed32e|Raycast macos-v1 1.92.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -91,7 +93,7 @@ Source: https://www.raycast.com/changelog/macos-v1/1-92-0
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 07677d526df5a322a13efc937bf982cea2f9a0bce820e4d40abb0ba93c2ff0f6
+machine_hash: a8ebd8875cb809e1020263a102f24866d6fa51ba5ee1a1d5f82c2f6f0842ac97
 product: raycast
 product_name: Raycast
 record:
@@ -63,6 +63,8 @@ type: change
 # ⚠️ If you’re running Raycast 1.69 or 1.70, please make sure to manually update…
 
 **Raycast** · 2024-05-08 · [[Themes/developer-workflow|Developer Workflow]] · [Official source](https://www.raycast.com/changelog/macos-v1/1-73-0) · from [[Releases/Raycast/raycast-2024-05-08-macos-v1-1-73-0-1ded2b01|Raycast macos-v1 1.73.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -92,7 +94,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
+- Earliest classified record in the tracked set (unreviewed): 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

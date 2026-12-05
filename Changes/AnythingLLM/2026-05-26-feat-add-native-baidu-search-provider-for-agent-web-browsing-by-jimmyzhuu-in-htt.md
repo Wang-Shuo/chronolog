@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: change
-machine_hash: 38ed5dad984c73a34bf5ed3a50ffd1f047a4937edd84506fa5cc98075a3dd6b2
+machine_hash: bb25a7203051fcfd4fb65ed924dea4ff564ad071ed0f8ae900092462febff79a
 product: anythingllm
 product_name: AnythingLLM
 record:
@@ -71,6 +71,8 @@ type: change
 # [FEAT] Add native Baidu Search provider for Agent web browsing
 
 **AnythingLLM** · 2026-05-26 · [[Themes/search-browsing|Search and Browsing]] · [Official source](https://github.com/Mintplex-Labs/anything-llm/releases/tag/v1.13.0) · from [[Releases/AnythingLLM/anythingllm-2026-05-26-v1-13-0-github-328428142-e51170a3|AnythingLLM v1.13.0 - A Hybrid AI Experience]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -102,7 +104,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-05-28 · Descript · [[Changes/Descript/2020-05-28-added-ability-to-batch-delete-ignore-search-results|Added ability to batch delete/ignore search results]]
+- Earliest classified record in the tracked set (unreviewed): 2020-05-28 · Descript · [[Changes/Descript/2020-05-28-added-ability-to-batch-delete-ignore-search-results|Added ability to batch delete/ignore search results]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

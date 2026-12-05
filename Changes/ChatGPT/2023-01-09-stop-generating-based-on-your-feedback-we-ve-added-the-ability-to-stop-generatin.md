@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 6fcbe32a9fe753f41d4d75a53ecaa8fbdd7e0b3b4c64e1937eff645fa2aeec46
+machine_hash: f15543cb9b50f0eed2dfeca58965f36c5cc79d245b0cda03c83669a0a7c1e45f
 product: chatgpt
 product_name: ChatGPT
 record:
@@ -45,8 +45,7 @@ record:
     generating…'
   type: change
 related_changes:
-- '[[Changes/Raycast/2022-11-23-preferences-you-can-now-edit-the-alias-or-hotkey-of-next-previous-display-window|Preferences
-  : You can now edit the alias or hotkey of “Next/Previous Display” window…]]'
+- '[[Changes/Raycast/2022-11-23-macos-shortcuts-improvements|macOS Shortcuts Improvements]]'
 - '[[Changes/Descript/2022-12-06-add-scenes-by-active-speaker-out-of-beta-use-this-feature-from-the-script-action|Add
   scenes by active speaker out of beta]]'
 - '[[Changes/Raycast/2022-12-15-proxy-and-certificates-preferences-under-raycast-advanced-preferences-you-ll-fin|Proxy
@@ -63,6 +62,8 @@ type: change
 # Stop generating: Based on your feedback, we've added the ability to stop generating…
 
 **ChatGPT** · 2023-01-09 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://help.openai.com/en/articles/6825453-chatgpt-release-notes#updates-to-chatgpt) · from [[Releases/ChatGPT/chatgpt-2023-01-09-updates-to-chatgpt-0d776ee3|Updates to ChatGPT]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,7 +88,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: fe828fa15fc9c3fc91fe83070dfd31e07600a5a2d1a1547f1e101b1edac509ae
+machine_hash: 56a1601a4936135987e7f50e026b09ae600af48d3551a45da575588f90657a8e
 product: codex-cli
 product_name: Codex CLI
 record:
@@ -122,6 +122,8 @@ type: change
 # 28 Apps and Integrations changes in rust-v0.122.0
 
 **Codex CLI** · 2026-04-20 · [[Themes/apps-integrations|Apps and Integrations]] · Digest · [Official source](https://github.com/openai/codex/releases/tag/rust-v0.122.0) · from [[Releases/Codex CLI/codex-cli-2026-04-20-rust-v0-122-0-github-311361536-9a010c0e|0.122.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -208,13 +210,13 @@ Source: https://github.com/openai/codex/releases/tag/rust-v0.122.0
 ## Nearby in Apps and Integrations
 
 - Earlier: 2026-04-20 · Claude Code · [[Changes/Claude Code/2026-04-20-2-apps-and-integrations-changes-in-v2-1-116|2 Apps and Integrations changes in v2.1.116]]
-- Later: 2026-04-20 · ElevenLabs · [[Changes/ElevenLabs/2026-04-20-sdk-releases|SDK Releases]]
+- Later: 2026-04-21 · Open WebUI · [[Changes/Open WebUI/2026-04-21-4-apps-and-integrations-changes-in-v0-9-0|4 Apps and Integrations changes in v0.9.0]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

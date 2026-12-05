@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: change
-machine_hash: 93ef6ce37d8d12b2ce74719659a5f8c19bb2bd5f31d71945508138bd083df78f
+machine_hash: dbc82640a902fd7ce082a567a7c8fab407db46b594256f65cb5af31f6f6b3e6c
 product: github-copilot-cli
 product_name: GitHub Copilot CLI
 record:
@@ -74,6 +74,8 @@ type: change
 # New Critic agent automatically reviews plans and complex implementations using…
 
 **GitHub Copilot CLI** · 2026-04-04 · [[Themes/model-support|Model Support]] · [Official source](https://github.com/github/copilot-cli/releases/tag/v1.0.18) · from [[Releases/GitHub Copilot CLI/github-copilot-cli-2026-04-04-v1-0-18-github-305219965-5e5d3492|1.0.18]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,7 +88,7 @@ type: change
 ## Also in this release
 
 - [[Changes/GitHub Copilot CLI/2026-04-04-session-resume-picker-correctly-groups-sessions-by-branch-and-repository-on-firs|Session resume picker correctly groups sessions by branch and repository on first use]] · Interface Experience
-- [[Changes/GitHub Copilot CLI/2026-04-04-add-notification-hook-event-that-fires-asynchronously-on-shell-completion-permis|Add notification hook event that fires asynchronously on shell completion…]] · Safety and Privacy
+- [[Changes/GitHub Copilot CLI/2026-04-04-add-notification-hook-event-that-fires-asynchronously-on-shell-completion-permis|Add notification hook event that fires asynchronously on shell completion…]] · Apps and Integrations
 - [[Changes/GitHub Copilot CLI/2026-04-04-pretooluse-hook-permissiondecision-allow-now-suppresses-the-tool-approval-prompt|preToolUse hook permissionDecision 'allow' now suppresses the tool approval prompt]] · Other changes
 <!-- chronolog:end -->
 
@@ -100,7 +102,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

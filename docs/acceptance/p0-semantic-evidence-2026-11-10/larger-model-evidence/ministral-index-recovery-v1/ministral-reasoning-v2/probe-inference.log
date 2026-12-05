@@ -1,0 +1,27 @@
+{"stage": "verifying-pinned-checkpoint"}
+[transformers] `tokenizer_class` is `LlamaTokenizer` but `tokenizer.json` is ByteLevel; loading `TokenizersBackend`. Set `tokenizer_class` to `TokenizersBackend` in `tokenizer_config.json`.
+{"stage": "model-loaded", "active_gpu_gib": 7.075969137251377}
+{"stage": "prefilling", "tokens_done": 32, "tokens_total": 3009}
+{"stage": "prefilling", "tokens_done": 1056, "tokens_total": 3009}
+{"stage": "prefilling", "tokens_done": 2080, "tokens_total": 3009}
+{"stage": "prefix-ready", "tokens": 3009}
+{"stage": "prefilling", "tokens_done": 32, "tokens_total": 101}
+{"stage": "record-complete", "completed": 1, "total": 6, "valid": true, "termination": "eos", "tokens": 1, "elapsed_s": 1.942, "error": null}
+{"stage": "prefilling", "tokens_done": 32, "tokens_total": 83}
+{"stage": "record-complete", "completed": 2, "total": 6, "valid": true, "termination": "eos", "tokens": 1, "elapsed_s": 1.317, "error": null}
+{"stage": "prefilling", "tokens_done": 32, "tokens_total": 79}
+{"stage": "record-complete", "completed": 3, "total": 6, "valid": true, "termination": "eos", "tokens": 1, "elapsed_s": 1.307, "error": null}
+{"stage": "prefilling", "tokens_done": 32, "tokens_total": 321}
+{"stage": "record-complete", "completed": 4, "total": 6, "valid": true, "termination": "eos", "tokens": 1, "elapsed_s": 3.711, "error": null}
+{"stage": "prefilling", "tokens_done": 32, "tokens_total": 225}
+{"stage": "generating", "record": 5, "total": 6, "tokens": 32, "elapsed_s": 4.2}
+{"stage": "generating", "record": 5, "total": 6, "tokens": 64, "elapsed_s": 5.9}
+{"stage": "record-complete", "completed": 5, "total": 6, "valid": false, "termination": "eos", "tokens": 79, "elapsed_s": 6.736, "error": "final answer is not exactly one allowed category code"}
+{"stage": "prefilling", "tokens_done": 32, "tokens_total": 213}
+{"stage": "generating", "record": 6, "total": 6, "tokens": 32, "elapsed_s": 4.1}
+{"stage": "generating", "record": 6, "total": 6, "tokens": 64, "elapsed_s": 5.8}
+{"stage": "generating", "record": 6, "total": 6, "tokens": 96, "elapsed_s": 7.5}
+{"stage": "generating", "record": 6, "total": 6, "tokens": 128, "elapsed_s": 9.2}
+{"stage": "record-complete", "completed": 6, "total": 6, "valid": false, "termination": "eos", "tokens": 147, "elapsed_s": 10.225, "error": "final answer is not exactly one allowed category code"}
+{"version": 1, "complete": false, "requested": 6, "valid_predictions": 4, "stop": "invalid or missing predictions", "run_manifest_sha256": "71f084e4399bb2e0c233503a36f01a66d3f0a7dc511402e6e92738634b0f0251", "run_predictions_sha256": "b767290d633820450896d87706160335635729cf1580fa6017b98e54747d4b40", "modeled_eos_completions": 6, "deterministic_non_events": 0, "native_thinking_completions": 0, "peak_gpu_gib": 8.374714113771915, "native_layer_count": 40, "prefix_cache_unchanged": true, "sampled_token_stream_sha256": "e58cacb2df07c04d79c53adb0e5f3ee4077b71c4712160070c3f2a7ed5b263d1"}
+{"complete": false, "exit_code": 2, "watchdog_stop": null, "elapsed_s": 83.904, "free_disk_bytes": 5747433472}

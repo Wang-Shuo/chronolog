@@ -1,23 +1,23 @@
 ---
 card_id: raycast-2021-04-13-33bc11
 date: '2021-04-13'
-description: 'Raycast · 2021-04-13 · Search and Browsing: Root Search : Apps that
+description: 'Raycast · 2021-04-13 · Interface Experience: Root Search : Apps that
   do not have a "bundle identifier" are now listed in search results'
 diffusion:
-  first_in_tracked: '[[Changes/Descript/2020-05-28-added-ability-to-batch-delete-ignore-search-results|Added
-    ability to batch delete/ignore search results]]'
+  first_in_tracked: '[[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed
+    Sidebar]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 320
+  lag_days: 730
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
-  theme: search-browsing
+  theme: interface-experience
   tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 69b05c249225c16a8c107a424a0985630b234058163a174496b2fea22e934812
+machine_hash: f599443d2535ea21c9d948a65f8342cac067014917fec5f048e519972a389ad7
 product: raycast
 product_name: Raycast
 record:
@@ -38,19 +38,20 @@ record:
   slug: root-search-apps-that-do-not-have-a-bundle-identifier-are-now-listed-in-search-r
   source_release: raycast-2021-04-13-macos-v1-1-12-0-6107a81a
   source_type: raycast_changelog
-  theme: search-browsing
+  theme: interface-experience
+  theme_resolution: semantic-boundary-review-v1
   title: 'Root Search : Apps that do not have a "bundle identifier" are now listed
     in search results'
   type: change
 related_changes:
-- '[[Changes/Raycast/2020-12-22-browser-bookmarks|Browser Bookmarks]]'
-- '[[Changes/Raycast/2020-12-22-file-search-calendar-events-contacts-card-data-and-contact-groups-are-not-displa|File
-  Search : Calendar events, contacts card data and contact groups are not…]]'
-- '[[Changes/Descript/2021-01-27-we-ve-updated-public-project-links-to-not-be-indexed-by-search-engines-anymore-t|Public
-  projects are no longer indexable by search engines]]'
+- '[[Changes/Raycast/2021-04-06-quick-selection|Quick selection]]'
+- '[[Changes/Raycast/2021-04-06-script-commands-enable-selection-of-hidden-directories|Script
+  Commands: Enable selection of hidden directories]]'
+- '[[Changes/Raycast/2021-04-13-3-interface-experience-changes-in-raycast-macos-v1-1-12-0|3
+  Interface Experience changes in Raycast macos-v1 1.12.0]]'
 source_release: '[[Releases/Raycast/raycast-2021-04-13-macos-v1-1-12-0-6107a81a|raycast-2021-04-13-macos-v1-1-12-0-6107a81a]]'
 source_type: raycast_changelog
-theme: search-browsing
+theme: interface-experience
 title: 'Root Search : Apps that do not have a "bundle identifier" are now listed in
   search results'
 type: change
@@ -59,7 +60,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # Root Search : Apps that do not have a "bundle identifier" are now listed in search results
 
-**Raycast** · 2021-04-13 · [[Themes/search-browsing|Search and Browsing]] · [Official source](https://www.raycast.com/changelog/macos-v1/1-12-0) · from [[Releases/Raycast/raycast-2021-04-13-macos-v1-1-12-0-6107a81a|Raycast macos-v1 1.12.0]]
+**Raycast** · 2021-04-13 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://www.raycast.com/changelog/macos-v1/1-12-0) · from [[Releases/Raycast/raycast-2021-04-13-macos-v1-1-12-0-6107a81a|Raycast macos-v1 1.12.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -79,16 +82,16 @@ type: change
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Search and Browsing
+## Nearby in Interface Experience
 
-- Earlier: 2021-01-27 · Descript · [[Changes/Descript/2021-01-27-we-ve-updated-public-project-links-to-not-be-indexed-by-search-engines-anymore-t|Public projects are no longer indexable by search engines]]
-- Later: 2021-06-16 · Raycast · [[Changes/Raycast/2021-06-16-file-search-results-are-more-accurate-and-relevant-we-also-suppress-results-from|File search: Results are more accurate and relevant]]
+- Earlier: 2021-04-06 · Raycast · [[Changes/Raycast/2021-04-06-script-commands-enable-selection-of-hidden-directories|Script Commands: Enable selection of hidden directories]]
+- Later: 2021-04-28 · Raycast · [[Changes/Raycast/2021-04-28-root-search-when-you-have-multiple-apps-with-the-same-name-in-different-paths-we|Root Search : When you have multiple apps with the same name in different paths, we…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-05-28 · Descript · [[Changes/Descript/2020-05-28-added-ability-to-batch-delete-ignore-search-results|Added ability to batch delete/ignore search results]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

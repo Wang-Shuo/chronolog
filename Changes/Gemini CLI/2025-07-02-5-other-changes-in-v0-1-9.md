@@ -7,7 +7,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 3a615646129f2c6bcf533eea980491803da4e294366bbf9a6f95870deada8888
+machine_hash: 7675950872dc80d42478a6aa9fd98db2215dbbc95fe5c53b2e2b26dcb90c0110
 product: gemini-cli
 product_name: Gemini CLI
 record:
@@ -71,7 +71,7 @@ Source: https://github.com/google-gemini/gemini-cli/releases/tag/v0.1.9
 
 - [[Changes/Gemini CLI/2025-07-02-feat-core-add-infinite-loop-protection-to-client-by-allenhutchison-in-https-gith|feat(core): Add infinite loop protection to client]] · Automation and Scheduling
 - [[Changes/Gemini CLI/2025-07-02-add-excludedtools-to-extensions-by-scidomino-in-https-github-com-google-gemini-g|Add excludedTools to extensions]] · Apps and Integrations
-- [[Changes/Gemini CLI/2025-07-02-2-model-support-changes-in-v0-1-9|2 Model Support changes in v0.1.9]] · Model Support
+- [[Changes/Gemini CLI/2025-07-02-2-model-support-changes-in-v0-1-9|2 other changes in v0.1.9]] · Other changes
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->

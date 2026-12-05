@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 60d004809e55e91dd1aa7e04c0c26f36e91f1463c67458684b7f61eadda868a8
+machine_hash: 5cea60c40591ef7c2a0ca6a459d5b50dd25256b62b7edf8e0d96fa5aa70156e4
 product: devin
 product_name: Devin
 record:
@@ -67,6 +67,8 @@ type: change
 # Customize Editor Improvements
 
 **Devin** · 2026-09-11 · [[Themes/editor-experience|Editor Experience]] · Launch · [Official source](https://docs.devin.ai/release-notes/2026) · from [[Releases/Devin/devin-2026-09-11-2026-09-11-fe1ab3d8|Devin updates — 2026-09-11]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -79,7 +81,7 @@ type: change
 ## Also in this release
 
 - [[Changes/Devin/2026-09-11-pagerduty-integration-for-oncall-and-automations|PagerDuty Integration for Oncall and Automations]] · Automation and Scheduling
-- [[Changes/Devin/2026-09-11-teams-parity-improvements|Teams Parity Improvements]] · Collaboration
+- [[Changes/Devin/2026-09-11-teams-parity-improvements|Teams Parity Improvements]] · Mobile and Desktop
 - [[Changes/Devin/2026-09-11-azure-devops-citations|Azure DevOps Citations]] · Developer Workflow
 - [[Changes/Devin/2026-09-11-clearer-machine-startup-in-the-computer-tab|Clearer Machine Startup in the Computer Tab]] · Editor Experience
 - [[Changes/Devin/2026-09-11-nested-sidebar-groups-stay-expanded|Nested Sidebar Groups Stay Expanded]] · Interface Experience
@@ -103,7 +105,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

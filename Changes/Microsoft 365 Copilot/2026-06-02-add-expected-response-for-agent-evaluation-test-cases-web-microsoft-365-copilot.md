@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: launch
-machine_hash: 4d1e019a2994a3317a15d0c12693a55db2900d49601b05c4baca97d27d422846
+machine_hash: 1f2c517687b759efa3d01aaf801e5f5a396dfaeaa4437114f289d7916c71cd85
 product: microsoft-365-copilot
 product_name: Microsoft 365 Copilot
 record:
@@ -64,6 +64,8 @@ type: change
 # Add expected response for agent evaluation test cases [Web] (Microsoft 365 Copilot Studio)
 
 **Microsoft 365 Copilot** · 2026-06-02 · [[Themes/agent-mode|Agent Mode]] · Launch · [Official source](https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes#june-2-2026) · from [[Releases/Microsoft 365 Copilot/microsoft-365-copilot-2026-06-02-2026-06-02-2d78061d|Microsoft 365 Copilot updates — 2026-06-02]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -94,7 +96,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

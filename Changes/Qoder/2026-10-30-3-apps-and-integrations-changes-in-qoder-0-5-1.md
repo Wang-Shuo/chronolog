@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: cadee705ed451a5f5a74bd98866f81651286f1162f925bb7c3bf899a6cde616e
+machine_hash: 3c1a08b141c749c126f9b1f1b5632ff370afdcffc557e63fd1579164c0c9606b
 product: qoder
 product_name: Qoder
 record:
@@ -67,6 +67,8 @@ type: change
 # 3 Apps and Integrations changes in Qoder 0.5.1
 
 **Qoder** · 2026-10-30 · [[Themes/apps-integrations|Apps and Integrations]] · Digest · [Official source](https://changelog.qoder.com/app#0.5.1) · from [[Releases/Qoder/qoder-2026-10-30-0-5-1-5127d714|Qoder 0.5.1]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -101,7 +103,7 @@ Source: https://changelog.qoder.com/app#0.5.1
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

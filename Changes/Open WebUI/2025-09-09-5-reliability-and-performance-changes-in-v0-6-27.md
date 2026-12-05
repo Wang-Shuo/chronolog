@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: ca21431fe79125eec0769e219784c952da3c0e229c0b899681ff29626894d186
+machine_hash: f489123e9b31d19cb52f751f36d05b9bcc4cb5149671de73709a792468bd63af
 product: open-webui
 product_name: Open WebUI
 record:
@@ -75,6 +75,8 @@ type: change
 # 5 Reliability and Performance changes in v0.6.27
 
 **Open WebUI** · 2025-09-09 · [[Themes/reliability-performance|Reliability and Performance]] · Digest · [Official source](https://github.com/open-webui/open-webui/releases/tag/v0.6.27) · from [[Releases/Open WebUI/open-webui-2025-09-09-v0-6-27-github-245869039-35ab9819|v0.6.27]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -119,7 +121,7 @@ Source: https://github.com/open-webui/open-webui/releases/tag/v0.6.27
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

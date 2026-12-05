@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: bd648926ee9451836c0636aa97f230905b558a423c5bc0752dbcf92ae0321796
+machine_hash: f46f0be3fe83b94f5eaa064643558c68e0dce556048415853cab8c3c98b18c99
 product: ollama
 product_name: Ollama
 record:
@@ -42,12 +42,12 @@ record:
   title: Ollama on Windows is now available in preview
   type: change
 related_changes:
+- '[[Changes/Superwhisper/2023-12-10-app-icon-has-been-matched-to-macos-standards|App
+  icon has been matched to macOS standards]]'
 - '[[Changes/Superwhisper/2023-12-14-minimum-system-version-is-now-macos-13|Minimum
   system version is now macOS 13]]'
 - '[[Changes/Aider/2024-01-04-prevent-false-auto-commits-on-windows-by-ctoth|Prevent
   false auto-commits on Windows, by @ctoth]]'
-- '[[Changes/Descript/2024-02-05-quick-recorder-gets-a-major-upgrade-on-macos|Quick
-  Recorder gets a major upgrade on MacOS]]'
 source_release: '[[Releases/Ollama/ollama-2024-02-14-v0-1-25-github-141928935-8637dd0a|ollama-2024-02-14-v0-1-25-github-141928935-8637dd0a]]'
 source_type: github_releases
 theme: mobile-desktop
@@ -59,6 +59,8 @@ type: change
 # Ollama on Windows is now available in preview
 
 **Ollama** · 2024-02-14 · [[Themes/mobile-desktop|Mobile and Desktop]] · Launch · [Official source](https://github.com/ollama/ollama/releases/tag/v0.1.25) · from [[Releases/Ollama/ollama-2024-02-14-v0-1-25-github-141928935-8637dd0a|v0.1.25]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -78,14 +80,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Mobile and Desktop
 
-- Earlier: 2024-02-05 · Descript · [[Changes/Descript/2024-02-05-quick-recorder-gets-a-major-upgrade-on-macos|Quick Recorder gets a major upgrade on MacOS]]
+- Earlier: 2024-01-04 · Aider · [[Changes/Aider/2024-01-04-prevent-false-auto-commits-on-windows-by-ctoth|Prevent false auto-commits on Windows, by @ctoth]]
 - Later: 2024-02-20 · Descript · [[Changes/Descript/2024-02-20-quick-recorder-issues-when-using-screen-time-on-macos|Quick Recorder issues when using Screen Time on MacOS]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

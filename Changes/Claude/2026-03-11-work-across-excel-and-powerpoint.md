@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 0524ed1dfc772d5c985fb2f1a84477f5ceb6fa9ee726b15a611a62cb01c975e0
+machine_hash: a20dd2cdb49d9d23ecea57e55a3ef4c6488058183e2c9347b66a0f3f45e7b770
 product: claude
 product_name: Claude
 record:
@@ -68,10 +68,10 @@ record:
   title: Work across Excel and PowerPoint
   type: change
 related_changes:
+- '[[Changes/OpenCode/2026-03-09-core-send-context-1m-2025-08-07-beta-header-to-gitlab-to-enable-1m-context-windo|Core
+  Send context-1m-2025-08-07 beta header to GitLab to enable 1M context window]]'
 - '[[Changes/Codex CLI/2026-03-10-4-context-window-changes-in-rust-v0-113-0|4 Context
   Window changes in rust-v0.113.0]]'
-- '[[Changes/Microsoft 365 Copilot/2026-03-10-scope-copilot-chat-prompts-to-teams-channels-with-context-iq-web-microsoft-365-c|Scope
-  Copilot Chat prompts to Teams channels with Context IQ…]]'
 - '[[Changes/Notion/2026-03-10-dashboard-views-are-a-new-database-view-for-better-visibility-and-context-this-l|Visualize
   progress with dashboard views]]'
 source_release: '[[Releases/Claude/claude-2026-03-11-2026-03-11-7da43764|claude-2026-03-11-2026-03-11-7da43764]]'
@@ -85,6 +85,8 @@ type: change
 # Work across Excel and PowerPoint
 
 **Claude** · 2026-03-11 · [[Themes/context-window|Context Window]] · Launch · [Official source](https://support.claude.com/en/articles/12138966-release-notes#h_e67bacbb67) · from [[Releases/Claude/claude-2026-03-11-2026-03-11-7da43764|Claude updates — 2026-03-11]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -111,7 +113,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

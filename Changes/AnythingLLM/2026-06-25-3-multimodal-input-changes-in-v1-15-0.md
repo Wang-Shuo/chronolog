@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 886493ac9868019745dcde1700a808948c5668aad94e6f2307a8847f2540f8ff
+machine_hash: 16c7024645836455e840926405a17c594fb4c267d2d4c673aa1f92c8f93769fc
 product: anythingllm
 product_name: AnythingLLM
 record:
@@ -51,6 +51,7 @@ related_changes:
   queued tool images when vision is disabled]]'
 source_release: '[[Releases/AnythingLLM/anythingllm-2026-06-25-v1-15-0-github-345036070-b23b8c38|anythingllm-2026-06-25-v1-15-0-github-345036070-b23b8c38]]'
 source_type: github_releases
+superseded: true
 theme: multimodal
 title: 3 Multimodal Input changes in v1.15.0
 type: change
@@ -60,6 +61,8 @@ type: change
 # 3 Multimodal Input changes in v1.15.0
 
 **AnythingLLM** · 2026-06-25 · [[Themes/multimodal|Multimodal Input]] · Digest · [Official source](https://github.com/Mintplex-Labs/anything-llm/releases/tag/v1.15.0) · from [[Releases/AnythingLLM/anythingllm-2026-06-25-v1-15-0-github-345036070-b23b8c38|AnythingLLM v1.15.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -94,7 +97,7 @@ Source: https://github.com/Mintplex-Labs/anything-llm/releases/tag/v1.15.0
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

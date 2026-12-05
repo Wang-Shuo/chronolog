@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 6d0f7702ca53f375d77f2700cae07cd694aecef06e42a6f457978c249d328de6
+machine_hash: f72c059a06b6724b26cba287acfcb3f8d52b94eccf2c8e2e2128a850467e7096
 product: chatgpt
 product_name: ChatGPT
 record:
@@ -49,8 +49,7 @@ record:
   title: Virtually try on clothing and accessories
   type: change
 related_changes:
-- '[[Changes/Claude Code/2026-09-29-changed-memory-so-that-auto-memory-can-no-longer-be-turned-on-from-a-background|Changed
-  /memory so that Auto-memory can no longer be turned on from a background…]]'
+- '[[Changes/Windsurf/2026-09-29-devin-desktop|Devin Desktop]]'
 - '[[Changes/Devin/2026-09-30-context-tab|Context Tab]]'
 - '[[Changes/OpenClaw/2026-09-30-15-memory-and-personalization-changes-in-v2026-9-7|15
   Memory and Personalization changes in v2026.9.7]]'
@@ -65,6 +64,8 @@ type: change
 # Virtually try on clothing and accessories
 
 **ChatGPT** · 2026-10-01 · [[Themes/memory|Memory and Personalization]] · [Official source](https://help.openai.com/en/articles/6825453-chatgpt-release-notes#new-ways-to-shop-in-chatgpt) · from [[Releases/ChatGPT/chatgpt-2026-10-01-new-ways-to-shop-in-chatgpt-e89d4d85|New ways to shop in ChatGPT]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,7 +88,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-20 · ChatGPT · [[Changes/ChatGPT/2023-07-20-we-re-starting-to-roll-out-custom-instructions-giving-you-more-control-over-chat-37833c|Custom instructions are rolling out in beta]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-20 · ChatGPT · [[Changes/ChatGPT/2023-07-20-we-re-starting-to-roll-out-custom-instructions-giving-you-more-control-over-chat-37833c|Custom instructions are rolling out in beta]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

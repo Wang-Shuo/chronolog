@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: f05a352ee94442b419b6dde29a5b965e2ddf54dc97094bb27c2d836886d5ad9c
+machine_hash: 977b78c24075b0954f08de8afcba86d4eb3d725b5159b97b65d0ab59d68e3284
 product: heygen
 product_name: HeyGen
 record:
@@ -56,6 +56,8 @@ type: change
 # Image generation or preservation
 
 **HeyGen** · 2026-04-02 · [[Themes/image-generation|Image Generation]] · [Official source](https://heygen.noticeable.news/publications/new-heygen-x-gamma-integration) · from [[Releases/HeyGen/heygen-2026-04-02-https-heygen-noticeable-news-publications-new-heygen-x-gamma-int-28b99281|New HeyGen x Gamma integration]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -81,7 +83,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-06-26 · Descript · [[Changes/Descript/2023-06-26-text-to-image-generation|Text-to-image generation]]
+- Earliest classified record in the tracked set (unreviewed): 2023-06-26 · Descript · [[Changes/Descript/2023-06-26-text-to-image-generation|Text-to-image generation]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

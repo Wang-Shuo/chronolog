@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 4ffba6b18bfa588c6128ff8f46a255ba51d1ab5cae722301f0174fcd7f09b3ec
+machine_hash: f0b248f446c9682a84e71e85513143fbfba313c13f4277af529c7154cfd1a36e
 product: cline
 product_name: Cline
 record:
@@ -63,6 +63,8 @@ type: change
 # Restore the Anthropic provider on VS Code 1.123 and later, where the updated Node 24…
 
 **Cline** · 2026-06-11 · [[Themes/apps-integrations|Apps and Integrations]] · [Official source](https://github.com/cline/cline/releases/tag/v3.89.1) · from [[Releases/Cline/cline-2026-06-11-v3-89-1-github-337860725-e7ccb5b5|v3.89.1]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,7 +89,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

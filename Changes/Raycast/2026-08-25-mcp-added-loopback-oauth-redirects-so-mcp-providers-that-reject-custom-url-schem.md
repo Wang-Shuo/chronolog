@@ -19,7 +19,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 6fed24b0d5ec8a91d992ccd9348ef2a04561e789e3ec8fbe6333a9a27a07cc6c
+machine_hash: 0486e43057d450be727b521beaf4d1b2b334d157a06381a3639bb997a5a02823
 product: raycast
 product_name: Raycast
 record:
@@ -73,6 +73,8 @@ type: change
 # MCP : Added loopback OAuth redirects so MCP providers that reject custom URL…
 
 **Raycast** · 2026-08-25 · [[Themes/account-access|Account and Access]] · [Official source](https://www.raycast.com/changelog/windows/2-0) · from [[Releases/Raycast/raycast-2026-08-25-windows-2-0-327831d3|Raycast windows 2.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -92,7 +94,7 @@ type: change
 - [[Changes/Raycast/2026-08-25-raycast-2-0-is-out-of-beta|Raycast 2.0 is out of Beta!]] · Mobile and Desktop
 - [[Changes/Raycast/2026-08-25-2-model-support-changes-in-raycast-windows-2-0|2 Model Support changes in Raycast windows 2.0]] · Model Support
 - [[Changes/Raycast/2026-08-25-to-help-with-the-transition-signing-in-gives-you-a-7-day-free-trial-of-pro-inclu|To help with the transition, signing in gives you a 7 day free trial of Pro…]] · Model Support
-- [[Changes/Raycast/2026-08-25-during-the-beta-all-of-our-pro-features-were-available-for-free-while-we-tested|During the beta, all of our Pro features were available for free while we tested…]] · Voice and Audio
+- [[Changes/Raycast/2026-08-25-during-the-beta-all-of-our-pro-features-were-available-for-free-while-we-tested|During the beta, all of our Pro features were available for free while we tested…]] · Pricing Model
 - [[Changes/Raycast/2026-08-25-2-apps-and-integrations-changes-in-raycast-windows-2-0|2 Apps and Integrations changes in Raycast windows 2.0]] · Apps and Integrations
 - [[Changes/Raycast/2026-08-25-5-voice-and-audio-changes-in-raycast-windows-2-0|5 Voice and Audio changes in Raycast windows 2.0]] · Voice and Audio
 - [[Changes/Raycast/2026-08-25-5-other-changes-in-raycast-windows-2-0|5 other changes in Raycast windows 2.0]] · Other changes
@@ -108,7 +110,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

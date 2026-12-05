@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: d3ae71a1784afc71a2c2a27b92bb8e1b728e84f888d8a25eac56de6e8c81c4b8
+machine_hash: 1561a5128059b56c17b87579e2ecac767ce085959b3b6be7cd75b56cab807b18
 product: open-webui
 product_name: Open WebUI
 record:
@@ -47,12 +47,11 @@ record:
   title: "\U0001F5BC️ **Tika Loader Image Extraction Problem Resolved**"
   type: change
 related_changes:
-- '[[Changes/Dify/2025-04-28-3-files-and-data-changes-in-1-3-1|3 Files and Data changes
-  in 1.3.1]]'
 - '[[Changes/Open WebUI/2025-05-05-2-files-and-data-changes-in-v0-6-6|2 Files and
   Data changes in v0.6.6]]'
 - '[[Changes/AnythingLLM/2025-05-06-add-support-for-v1-document-upload-endpoints-to-support-auto-add-to-workspace-by|Add
   support for /v1/document/upload endpoints to support auto-add to workspace]]'
+- '[[Changes/Descript/2025-05-06-new-in-home-ai-video-maker|New in Home—AI video maker]]'
 source_release: '[[Releases/Open WebUI/open-webui-2025-05-06-v0-6-7-github-216889065-023e7527|open-webui-2025-05-06-v0-6-7-github-216889065-023e7527]]'
 source_type: github_releases
 theme: file-data
@@ -64,6 +63,8 @@ type: change
 # 🖼️ **Tika Loader Image Extraction Problem Resolved**
 
 **Open WebUI** · 2025-05-06 · [[Themes/file-data|Files and Data]] · [Official source](https://github.com/open-webui/open-webui/releases/tag/v0.6.7) · from [[Releases/Open WebUI/open-webui-2025-05-06-v0-6-7-github-216889065-023e7527|v0.6.7]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -89,14 +90,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Files and Data
 
-- Earlier: 2025-05-06 · AnythingLLM · [[Changes/AnythingLLM/2025-05-06-add-support-for-v1-document-upload-endpoints-to-support-auto-add-to-workspace-by|Add support for /v1/document/upload endpoints to support auto-add to workspace]]
+- Earlier: 2025-05-06 · Descript · [[Changes/Descript/2025-05-06-new-in-home-ai-video-maker|New in Home—AI video maker]]
 - Later: 2025-05-10 · Open WebUI · [[Changes/Open WebUI/2025-05-10-4-files-and-data-changes-in-v0-6-8|4 Files and Data changes in v0.6.8]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-in-document-export-there-s-a-field-where-the-user-can-add-the-number-of-seconds|Timecode offset]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-in-document-export-there-s-a-field-where-the-user-can-add-the-number-of-seconds|Timecode offset]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

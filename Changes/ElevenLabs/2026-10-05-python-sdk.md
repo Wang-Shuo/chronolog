@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: launch
-machine_hash: 2307f6c0e9f3ca696a49a25e42c5ef260b635efeada2175fda94a3e1611b9e1e
+machine_hash: 5a845e65415661548cbb13f7e9bc8d45ea170d5df494ecdb288a569911e84f50
 product: elevenlabs
 product_name: ElevenLabs
 record:
@@ -83,6 +83,8 @@ type: change
 # Python SDK
 
 **ElevenLabs** · 2026-10-05 · [[Themes/model-support|Model Support]] · Launch · [Official source](https://elevenlabs.io/docs/changelog/2026/10/5) · from [[Releases/ElevenLabs/elevenlabs-2026-10-05-2026-10-05-4039c076|ElevenLabs updates — 2026-10-05]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -99,7 +101,6 @@ type: change
 - [[Changes/ElevenLabs/2026-10-05-elevenagents|ElevenAgents]] · Agent Mode
 - [[Changes/ElevenLabs/2026-10-05-elevenagents-5bf5b0|ElevenAgents]] · Agent Mode
 - [[Changes/ElevenLabs/2026-10-05-javascript-sdk|JavaScript SDK]] · Model Support
-- [[Changes/ElevenLabs/2026-10-05-sdk-releases|SDK releases]] · Apps and Integrations
 - [[Changes/ElevenLabs/2026-10-05-elevenagents-ceeb34|ElevenAgents]] · Agent Mode
 <!-- chronolog:end -->
 
@@ -113,7 +114,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: f2a738db13c880facdc152effdf16c4c42f3b925db49590eed672ddcd68e2345
+machine_hash: 2b82524ad877afa0a9b78792b2fd795b21cc33e7813dcbc596e7caa2317dc8b9
 product: dify
 product_name: Dify
 record:
@@ -60,6 +60,8 @@ type: change
 # 2 Mobile and Desktop changes in 0.5.9
 
 **Dify** · 2024-03-12 · [[Themes/mobile-desktop|Mobile and Desktop]] · Digest · [Official source](https://github.com/langgenius/dify/releases/tag/0.5.9) · from [[Releases/Dify/dify-2024-03-12-0-5-9-github-145969921-6a1bbd73|v0.5.9]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -91,7 +93,7 @@ Source: https://github.com/langgenius/dify/releases/tag/0.5.9
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

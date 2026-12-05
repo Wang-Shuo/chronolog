@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 405f01e3eedd9dc3d7c136540f21cc8f6e35cf87f172bd24f1c7be4c760ec690
+machine_hash: e5546c5b031381690d34102a65e60cd49e2fb577f73af7dc2f3aeed77de22060
 product: lovable
 product_name: Lovable
 record:
@@ -61,6 +61,8 @@ type: change
 # Announcing the \$10K [Lovable's Build…
 
 **Lovable** · 2025-03-14 · [[Themes/pricing-model|Pricing Model]] · Launch · [Official source](https://docs.lovable.dev/changelog) · from [[Releases/Lovable/lovable-2025-03-14-2025-03-14-667c20db|Lovable updates — 2025-03-14]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,7 +88,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

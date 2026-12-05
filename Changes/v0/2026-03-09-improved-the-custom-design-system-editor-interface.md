@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: a82f28e9148864c403ce8f4b211305f08e15dcd18a6b32b962313727cc2fcd1d
+machine_hash: f84e92d06ea20759940697ff8ffdef785bdec640a890dcf9dfc6aca962d9e71a
 product: v0
 product_name: v0
 record:
@@ -56,6 +56,8 @@ type: change
 # Improved the Custom Design System editor interface
 
 **v0** · 2026-03-09 · [[Themes/editor-experience|Editor Experience]] · [Official source](https://v0.app/changelog#2026-03-09) · from [[Releases/v0/v0-2026-03-09-2026-03-09-ae721d55|Bug fixes and improvements for Mar 9th]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -81,7 +83,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

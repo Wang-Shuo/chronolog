@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 59fcebce7a868d5f9533021e821411c3df0b7ab787f976efa32abf781082c25b
+machine_hash: 00f0a755e9bad592a73fb808df132afec909c683b7584da2a80d76b5d66a0df4
 product: google-antigravity
 product_name: Google Antigravity
 record:
@@ -79,6 +79,8 @@ type: change
 # You can now attach Microsoft Office documents (Word, Excel, and PowerPoint)…
 
 **Google Antigravity** · 2026-09-22 · [[Themes/model-support|Model Support]] · [Official source](https://antigravity.google/releases?tab=hub&version=2.16.0) · from [[Releases/Google Antigravity/google-antigravity-2026-09-22-rel-hub-2-16-0-5fa56be3|HUB v2.16.0 — Windows Subsystem for Linux, Office attachments, and live subagent cards]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -109,7 +111,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: pricing
-machine_hash: 34c3109116db90a749939d5b888c25c0eb2f5dfb3c4613ea42c8be4ec9d61884
+machine_hash: 0c082c800345fde2dd149add1dde952acf84c660622911fd5a56336c135cea6a
 product: cline
 product_name: Cline
 record:
@@ -61,6 +61,8 @@ type: change
 # OpenRouter now supports prompt caching!
 
 **Cline** · 2024-09-12 · [[Themes/pricing-model|Pricing Model]] · Pricing · [Official source](https://github.com/cline/cline/releases/tag/v1.6.5) · from [[Releases/Cline/cline-2024-09-12-v1-6-5-github-174813626-863c9e42|v1.6.5]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,7 +88,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

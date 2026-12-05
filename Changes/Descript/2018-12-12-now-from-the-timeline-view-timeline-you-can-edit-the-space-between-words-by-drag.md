@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 7498c739438b275feab7224db8c4ce1d5b81b0e07b0b00c7b472892c3656d893
+machine_hash: 2f151ff54510efedd801d064129afb3a472b6db0b46905fe4f4b962b7c27b80e
 product: descript
 product_name: Descript
 record:
@@ -59,6 +59,8 @@ type: change
 # Edit via Wordbar
 
 **Descript** · 2018-12-12 · [[Themes/editor-experience|Editor Experience]] · [Official source](https://feedback.descript.com/changelog/edit-via-wordbar) · from [[Releases/Descript/descript-2018-12-12-5d280319e4e70b72d4ed9e74-38cd9cc0|Edit via Wordbar]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -81,7 +83,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

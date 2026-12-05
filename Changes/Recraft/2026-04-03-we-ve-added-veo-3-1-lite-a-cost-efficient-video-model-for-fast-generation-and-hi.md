@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: d08b37b891d0dd00887620213e02f9d7ece455883dc16b974c95e4ad867556a2
+machine_hash: 91bdd82d3a027689f61840fd79f097cc0b0e59286de8d93a901f6b0f09f0e93c
 product: recraft
 product_name: Recraft
 record:
@@ -62,6 +62,8 @@ type: change
 # Recraft adds Veo 3.1 Lite, a cost-efficient video model for fast generation…
 
 **Recraft** · 2026-04-03 · [[Themes/model-support|Model Support]] · [Official source](https://feedback.recraft.ai/changelog/new-video-model-veo-31-lite) · from [[Releases/Recraft/recraft-2026-04-03-69d9315bb14376d314b86f6e-80ca0948|New video model: Veo 3.1 Lite]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,7 +88,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

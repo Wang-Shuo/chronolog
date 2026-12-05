@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: ef3da4f6fd4ce7ce78b602c8a58e67b7d81aeec60913a1b44b854d426a3f3796
+machine_hash: 7d445551de7552cc26ccc387f95149b64acb1dfb48a9a24101435f8662b1703e
 product: opencode
 product_name: OpenCode
 record:
@@ -60,6 +60,8 @@ type: change
 # Core Upgrade OpenTUI to v0.1.67, fixing split diff alignment and markdown jitter
 
 **OpenCode** · 2025-12-30 · [[Themes/editor-experience|Editor Experience]] · [Official source](https://opencode.ai/changelog/v1.0.218) · from [[Releases/OpenCode/opencode-2025-12-30-v1-0-218-500d63f4|v1.0.218 + 7]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -89,7 +91,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

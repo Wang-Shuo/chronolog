@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: pricing
-machine_hash: ed23542586dc72f20810b2e84afc073029b749fda8be6eca3361dc14b1c89e6f
+machine_hash: 4005ee56961da37463ee97cf078c54299ad60f43438265cfe7c4fb1e1cd8307d
 product: recraft
 product_name: Recraft
 record:
@@ -45,10 +45,10 @@ record:
     cost
   type: change
 related_changes:
+- '[[Changes/ChatGPT/2026-10-28-eligible-chatgpt-pro-and-business-subscribers-can-activate-promotional-api-credi|API
+  credits for eligible ChatGPT Pro and Business plans]]'
 - '[[Changes/Lovable/2026-10-28-get-an-email-before-your-credits-run-out|Get an email
   before your credits run out]]'
-- '[[Changes/Codex CLI/2026-10-29-56495-add-paginated-channel-subscription-queries-to-the-local-message-board-feli|♯56495
-  Add paginated channel subscription queries to the local message board @felixxia-oai]]'
 - '[[Changes/ElevenLabs/2026-11-02-3-pricing-model-changes-in-elevenlabs-updates-2026-11-02|3
   Pricing Model changes in ElevenLabs updates — 2026-11-02]]'
 source_release: '[[Releases/Recraft/recraft-2026-11-02-6ab265e129b3f55f3e30824e-2297fe5e|recraft-2026-11-02-6ab265e129b3f55f3e30824e-2297fe5e]]'
@@ -62,6 +62,8 @@ type: change
 # Preview it on packaging, apparel, and storefronts at no extra generation cost
 
 **Recraft** · 2026-11-02 · [[Themes/pricing-model|Pricing Model]] · Pricing · [Official source](https://feedback.recraft.ai/changelog/meet-recraft-logo-maker) · from [[Releases/Recraft/recraft-2026-11-02-6ab265e129b3f55f3e30824e-2297fe5e|Meet Recraft Logo Maker]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,7 +89,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -1,23 +1,24 @@
 ---
 card_id: replit-2026-10-23-a485e5
 date: '2026-10-23'
-description: 'Replit · 2026-10-23 · Apps and Integrations: Eligible top-up customers
-  can keep published apps running at zero credits, up to an overage limit. Paid Agent…'
+description: 'Replit · 2026-10-23 · Pricing Model: Eligible top-up customers can keep
+  published apps running at zero credits, up to an overage limit. Paid Agent pauses,
+  Free…'
 diffusion:
-  first_in_tracked: '[[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If
-    you have a recording with each speaker with a different microphone, or saved…]]'
+  first_in_tracked: '[[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer
+    Invoices]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 2870
+  lag_days: 3026
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
-  theme: apps-integrations
+  theme: pricing-model
   tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: launch
-machine_hash: d6b8e00f2ca0bc987829b299d85a0d42bef4420bdf2b011f8b0eb727817ceac2
+machine_hash: cd97525277ef2ec3a0972f0fe056de58e781ca87032d63718c87f577d16dac27
 product: replit
 product_name: Replit
 record:
@@ -43,19 +44,20 @@ record:
   slug: keep-your-apps-running-when-credits-run-out
   source_release: replit-2026-10-23-2026-10-23-22527b8b
   source_type: replit_changelog
-  theme: apps-integrations
+  theme: pricing-model
+  theme_resolution: semantic-boundary-review-v1
   title: Keep your apps running when credits run out
   type: change
 related_changes:
-- '[[Changes/Devin/2026-10-23-scan-complete-summaries-by-slack-dm-or-email|Scan-complete
-  Summaries by Slack DM or Email]]'
-- '[[Changes/Dify/2026-10-23-14-apps-and-integrations-changes-in-1-18-0|14 Apps and
-  Integrations changes in 1.18.0]]'
-- '[[Changes/OpenHands/2026-10-23-2-apps-and-integrations-changes-in-v1-32-0|2 Apps
-  and Integrations changes in v1.32.0]]'
+- '[[Changes/Krea/2026-10-20-2-pricing-model-changes-in-flux-3-max-video-agent-api-agent|2
+  Pricing Model changes in FLUX 3 Max video, Agent API, Agent…]]'
+- '[[Changes/ChatGPT/2026-10-21-you-can-now-use-momo-to-pay-for-chatgpt-go-plus-and-pro-subscriptions-purchased|MoMo
+  payments in Vietnam]]'
+- '[[Changes/Synthesia/2026-10-21-set-a-monthly-credit-limit-for-every-user-on-your-enterprise-plan-so-spend-stays|Set
+  per-user limits with Credit controls]]'
 source_release: '[[Releases/Replit/replit-2026-10-23-2026-10-23-22527b8b|replit-2026-10-23-2026-10-23-22527b8b]]'
 source_type: replit_changelog
-theme: apps-integrations
+theme: pricing-model
 title: Keep your apps running when credits run out
 type: change
 ---
@@ -63,7 +65,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # Keep your apps running when credits run out
 
-**Replit** · 2026-10-23 · [[Themes/apps-integrations|Apps and Integrations]] · Launch · [Official source](https://docs.replit.com/updates/2026/10/23/changelog) · from [[Releases/Replit/replit-2026-10-23-2026-10-23-22527b8b|Replit updates — 2026-10-23]]
+**Replit** · 2026-10-23 · [[Themes/pricing-model|Pricing Model]] · Launch · [Official source](https://docs.replit.com/updates/2026/10/23/changelog) · from [[Releases/Replit/replit-2026-10-23-2026-10-23-22527b8b|Replit updates — 2026-10-23]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -82,16 +86,16 @@ type: change
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Apps and Integrations
+## Nearby in Pricing Model
 
-- Earlier: 2026-10-23 · OpenHands · [[Changes/OpenHands/2026-10-23-2-apps-and-integrations-changes-in-v1-32-0|2 Apps and Integrations changes in v1.32.0]]
-- Later: 2026-10-23 · Windsurf · [[Changes/Windsurf/2026-10-23-5-apps-and-integrations-changes-in-v3-11-212|5 Apps and Integrations changes in v3.11.212]]
+- Earlier: 2026-10-21 · Synthesia · [[Changes/Synthesia/2026-10-21-set-a-monthly-credit-limit-for-every-user-on-your-enterprise-plan-so-spend-stays|Set per-user limits with Credit controls]]
+- Later: 2026-10-24 · Krea · [[Changes/Krea/2026-10-24-workspace-usage-by-member|Workspace usage by member]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

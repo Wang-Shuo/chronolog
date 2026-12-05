@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 22d97b38b297fdbc1bf99b35738fd923e78a65abd6325f8a4d36a9fe34dc5e8f
+machine_hash: d6199d45b96ee6a0de1032f4dddac996a16b2590d1b2f076250d31ac171ba022
 product: openclaw
 product_name: OpenClaw
 record:
@@ -62,6 +62,8 @@ type: change
 # 2 Model Support changes in v2026.10.7
 
 **OpenClaw** · 2026-10-24 · [[Themes/model-support|Model Support]] · Digest · [Official source](https://docs.openclaw.ai/releases/2026.10.7) · from [[Releases/OpenClaw/openclaw-2026-10-24-v2026-10-7-78f358d7|v2026.10.7]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -98,7 +100,7 @@ Source: https://docs.openclaw.ai/releases/2026.10.7
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

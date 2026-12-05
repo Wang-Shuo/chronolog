@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 3c87bf717f21de8bb4667c2ee7eb9faeb61ec40aac86e8a3a9972bc90ac3cd2f
+machine_hash: 39c2fff1b3168e9a9073c52af53b64f86ab9b18932e124f91be80490e60ffea8
 product: ollama
 product_name: Ollama
 record:
@@ -68,6 +68,8 @@ type: change
 # Improved performance of importing safetensors models via `ollama create`
 
 **Ollama** · 2025-05-13 · [[Themes/reliability-performance|Reliability and Performance]] · [Official source](https://github.com/ollama/ollama/releases/tag/v0.7.0) · from [[Releases/Ollama/ollama-2025-05-13-v0-7-0-github-218121239-0c42c5c9|v0.7.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -94,7 +96,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

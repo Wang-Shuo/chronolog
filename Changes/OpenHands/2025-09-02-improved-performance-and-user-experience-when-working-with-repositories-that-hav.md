@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 81e8d05ce8bb1506bf6e8b5f0972d3514374bc9a2e62940e0f1e3f38d7c20ccd
+machine_hash: c7479e132e5297cd39d8b5d66352ac5b75689ec4872e6a587fa22ee69ea1727e
 product: openhands
 product_name: OpenHands
 record:
@@ -60,6 +60,8 @@ type: change
 # Improved performance and user experience when working with repositories that have…
 
 **OpenHands** · 2025-09-02 · [[Themes/reliability-performance|Reliability and Performance]] · [Official source](https://github.com/OpenHands/OpenHands/releases/tag/0.55.0) · from [[Releases/OpenHands/openhands-2025-09-02-0-55-0-github-244207227-058913b0|0.55.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -85,7 +87,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

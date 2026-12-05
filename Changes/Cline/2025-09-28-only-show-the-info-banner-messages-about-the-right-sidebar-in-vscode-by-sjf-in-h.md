@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 9d6e0fcba46d43bcbecb57f3f1c3ab5468f87c796be5f9e502cd57e3ec60ea2c
+machine_hash: e0c6ee20304d0b21255b1a3ee8d86649840c68257b5e1025a0c374da4af89d86
 product: cline
 product_name: Cline
 record:
@@ -59,6 +59,8 @@ type: change
 # Only show the info banner messages about the right sidebar in VSCode
 
 **Cline** · 2025-09-28 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://github.com/cline/cline/releases/tag/v3.32.1) · from [[Releases/Cline/cline-2025-09-28-v3-32-1-github-250554515-640a088d|v3.32.1]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -85,7 +87,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

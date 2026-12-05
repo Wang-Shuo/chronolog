@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: a9c0fb895b8587b6fde5b915fef18fc4b404c47a2ff8d280053ebc2f54a52262
+machine_hash: 469342526b660b7aeee89f1c9fded0a385f2ee1303d62de670bbd64981aaf06e
 product: cursor
 product_name: Cursor
 record:
@@ -41,6 +41,12 @@ record:
   theme: editor-experience
   theme_matches: []
   theme_resolution: manual-semantic-rule-v1
+  theme_review:
+    rationale: The archived excerpt supports this product/theme scope.
+    reviewed_on: '2026-11-10'
+    reviewer: Codex · archived-evidence semantic review
+    source_sha256: 2388cc33ee424b140d895f36de09f69a47e95b9482c9ac3cbc045d0412a29431
+    theme: editor-experience
   title: Copilot++ quality of life improvements…
   type: change
 related_changes:
@@ -60,6 +66,8 @@ type: change
 # Copilot++ quality of life improvements…
 
 **Cursor** · 2024-02-09 · [[Themes/editor-experience|Editor Experience]] · [Official source](https://cursor.com/changelog/0-26) · from [[Releases/Cursor/cursor-2024-02-09-0-26-https-cursor-com-changelog-0-26-9569782c|AI Previews Beta]]
+
+Theme classification reviewed: 2026-11-10 · Codex · archived-evidence semantic review. This is not a capability launch-date review.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,7 +94,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

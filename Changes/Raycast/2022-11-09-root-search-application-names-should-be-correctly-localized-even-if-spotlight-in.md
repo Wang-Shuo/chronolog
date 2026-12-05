@@ -1,23 +1,23 @@
 ---
 card_id: raycast-2022-11-09-4709fd
 date: '2022-11-09'
-description: 'Raycast · 2022-11-09 · Accessibility and Localization: Root Search:
-  Application names should be correctly localized even if Spotlight indexing is disabled.'
+description: 'Raycast · 2022-11-09 · Interface Experience: Root Search: Application
+  names should be correctly localized even if Spotlight indexing is disabled.'
 diffusion:
-  first_in_tracked: '[[Changes/Raycast/2020-11-19-improved-searching-for-localized-application-and-preference-names|Improved
-    searching for localized application and preference names]]'
+  first_in_tracked: '[[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed
+    Sidebar]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 720
+  lag_days: 1305
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
-  theme: accessibility-localization
+  theme: interface-experience
   tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 8fdeb2709cf9c18ad6ca435027b9104b8919994cba981af35b43672d95309234
+machine_hash: de3d9414f22d45ae9ef06fef942d7908cf6694a6e24e00a2c34c63b078deb8a5
 product: raycast
 product_name: Raycast
 record:
@@ -38,21 +38,20 @@ record:
   slug: root-search-application-names-should-be-correctly-localized-even-if-spotlight-in
   source_release: raycast-2022-11-09-macos-v1-1-43-0-3c4ac50e
   source_type: raycast_changelog
-  theme: accessibility-localization
-  theme_matches: []
-  theme_resolution: manual-semantic-rule-v1
+  theme: interface-experience
+  theme_resolution: semantic-boundary-review-v1
   title: 'Root Search: Application names should be correctly localized even if Spotlight…'
   type: change
 related_changes:
-- '[[Changes/Raycast/2020-11-19-improved-searching-for-localized-application-and-preference-names|Improved
-  searching for localized application and preference names]]'
-- '[[Changes/Raycast/2022-02-09-window-management-moving-and-resizing-windows-now-works-correctly-when-enhanced|Window
-  Management: Moving and resizing windows now works correctly…]]'
-- '[[Changes/Raycast/2022-10-26-ventura-settings-improved-compatibility-with-settings-in-ventura-including-suppo|Ventura
-  Settings: Improved compatibility with settings in Ventura, including support…]]'
+- '[[Changes/Raycast/2022-09-28-you-can-now-disable-the-show-events-in-menu-bar-preference-by-dragging-the-calen|Disable
+  the Show events in menu bar preference by dragging the Calendar Events Menu…]]'
+- '[[Changes/Raycast/2022-09-28-root-search-search-index-is-partially-rebuilt-after-each-triggered-search-result|Root
+  Search : Search index is partially rebuilt after each triggered search result]]'
+- '[[Changes/Raycast/2022-10-26-root-search-newly-installed-apps-and-extensions-are-up-ranked-and-get-suggested|Root
+  Search: Newly installed apps and extensions are up-ranked and get suggested]]'
 source_release: '[[Releases/Raycast/raycast-2022-11-09-macos-v1-1-43-0-3c4ac50e|raycast-2022-11-09-macos-v1-1-43-0-3c4ac50e]]'
 source_type: raycast_changelog
-theme: accessibility-localization
+theme: interface-experience
 title: 'Root Search: Application names should be correctly localized even if Spotlight…'
 type: change
 ---
@@ -60,7 +59,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # Root Search: Application names should be correctly localized even if Spotlight…
 
-**Raycast** · 2022-11-09 · [[Themes/accessibility-localization|Accessibility and Localization]] · [Official source](https://www.raycast.com/changelog/macos-v1/1-43-0) · from [[Releases/Raycast/raycast-2022-11-09-macos-v1-1-43-0-3c4ac50e|Raycast macos-v1 1.43.0]]
+**Raycast** · 2022-11-09 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://www.raycast.com/changelog/macos-v1/1-43-0) · from [[Releases/Raycast/raycast-2022-11-09-macos-v1-1-43-0-3c4ac50e|Raycast macos-v1 1.43.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -78,16 +79,16 @@ type: change
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Accessibility and Localization
+## Nearby in Interface Experience
 
-- Earlier: 2022-10-26 · Raycast · [[Changes/Raycast/2022-10-26-ventura-settings-improved-compatibility-with-settings-in-ventura-including-suppo|Ventura Settings: Improved compatibility with settings in Ventura, including support…]]
-- Later: 2023-05-24 · Raycast · [[Changes/Raycast/2023-05-24-theme-studio-the-color-indicators-in-the-inspector-now-have-borders-to-improve-a|Theme Studio: The color indicators in the inspector now have borders to improve…]]
+- Earlier: 2022-10-26 · Raycast · [[Changes/Raycast/2022-10-26-root-search-newly-installed-apps-and-extensions-are-up-ranked-and-get-suggested|Root Search: Newly installed apps and extensions are up-ranked and get suggested]]
+- Later: 2022-11-23 · Raycast · [[Changes/Raycast/2022-11-23-preferences-you-can-now-edit-the-alias-or-hotkey-of-next-previous-display-window|Preferences : You can now edit the alias or hotkey of “Next/Previous Display” window…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-11-19 · Raycast · [[Changes/Raycast/2020-11-19-improved-searching-for-localized-application-and-preference-names|Improved searching for localized application and preference names]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

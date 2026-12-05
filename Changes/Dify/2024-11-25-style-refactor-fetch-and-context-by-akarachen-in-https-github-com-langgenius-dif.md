@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: bb3213450be4dfbb768bdbc59619e46727f028c60e77cd9b8cfcbb5763bfebcc
+machine_hash: fc9317e810f56fee3bc0520882a2559d9188ef0b8948341ec9d323cef3123e9f
 product: dify
 product_name: Dify
 record:
@@ -58,6 +58,8 @@ type: change
 # style: refactor fetch and context
 
 **Dify** · 2024-11-25 · [[Themes/context-window|Context Window]] · [Official source](https://github.com/langgenius/dify/releases/tag/0.12.0) · from [[Releases/Dify/dify-2024-11-25-0-12-0-github-187239779-b9caba2f|v0.12.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -92,7 +94,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

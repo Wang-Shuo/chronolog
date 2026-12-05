@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: c291c2a38c9a8a77a9b183737c77429e5a4a98d39aac5972f8a57d3f98d324cd
+machine_hash: 0e00be1c62e624ed2cefffe8a5091aa95b70230a2623835539c25a2d0ffd8d20
 product: aider
 product_name: Aider
 record:
@@ -59,6 +59,8 @@ type: change
 # 2 Voice and Audio changes in v0.13.0
 
 **Aider** · 2023-08-22 · [[Themes/voice|Voice and Audio]] · Digest · [Official source](https://github.com/Aider-AI/aider/releases/tag/v0.13.0) · from [[Releases/Aider/aider-2023-08-22-v0-13-0-github-118225054-d6d92e9a|v0.13.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -89,7 +91,7 @@ Source: https://github.com/Aider-AI/aider/releases/tag/v0.13.0
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

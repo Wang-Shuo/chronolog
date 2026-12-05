@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: change
-machine_hash: 82706259fb461bcfce0d9b6b240347e941204a3dc816614bd63d3bce9032acc4
+machine_hash: e441ae1d2da5171f79baaf10b859dcfc52b5ce95f7f57cce23a56bab9d877583
 product: dify
 product_name: Dify
 record:
@@ -56,10 +56,10 @@ record:
     models…'
   type: change
 related_changes:
+- '[[Changes/Cursor/2023-07-10-the-goal-you-write-an-interface-specification-and-an-agent-writes-both-the-tests|The
+  goal: you write an interface specification, and an agent writes both the tests…]]'
 - '[[Changes/Dify/2023-07-18-feat-hide-password-setting-and-invitation-link-in-cloud-version-by-jzongkvo-in-h|Feat:
   hide password setting and invitation link in cloud version]]'
-- '[[Changes/Dify/2023-07-27-3-agent-mode-changes-in-0-3-11|3 Agent Mode changes in
-  0.3.11]]'
 - '[[Changes/Dify/2023-08-23-feat-optimize-error-record-in-agent-by-takatost-in-https-github-com-langgenius-d|feat:
   optimize error record in agent]]'
 source_release: '[[Releases/Dify/dify-2024-01-02-0-4-0-github-135559615-949bf14a|dify-2024-01-02-0-4-0-github-135559615-949bf14a]]'
@@ -73,6 +73,8 @@ type: change
 # **Expanded Inference Support:** `Xorbit Inference` now includes chat mode models…
 
 **Dify** · 2024-01-02 · [[Themes/agent-mode|Agent Mode]] · [Official source](https://github.com/langgenius/dify/releases/tag/0.4.0) · from [[Releases/Dify/dify-2024-01-02-0-4-0-github-135559615-949bf14a|v0.4.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -102,7 +104,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

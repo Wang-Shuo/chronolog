@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: ee7018d064df2053c2bf440025b7c7de63375e20904858a0225b172b700cbabb
+machine_hash: ea800b03f55621d2c24ff2b062dfb61ba7addebfba1d9cbd0067b2a8711a8053
 product: descript
 product_name: Descript
 record:
@@ -70,6 +70,8 @@ type: change
 # Screen Recorder desktop shortcut
 
 **Descript** · 2025-07-31 · [[Themes/mobile-desktop|Mobile and Desktop]] · Launch · [Official source](https://feedback.descript.com/changelog/release-roundupjuly-31st-2025) · from [[Releases/Descript/descript-2025-07-31-688bbf021a0bafe843472e0e-c36eb6f1|Release Roundup—July 31st, 2025]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -103,7 +105,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

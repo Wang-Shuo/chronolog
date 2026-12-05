@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 0c23d2b13c2ddadfc096328b205589dd90a39c8d1ae0ad6b9ec372059b9a010e
+machine_hash: e60460a07b1f305cbaafe7260bf76aebeceaefbbc419a71a0fecdb5adfab9c46
 product: lovable
 product_name: Lovable
 record:
@@ -44,10 +44,12 @@ record:
   title: Desktop notifications**
   type: change
 related_changes:
+- '[[Changes/Gemini CLI/2025-11-04-2-mobile-and-desktop-changes-in-v0-12-0|2 Mobile
+  and Desktop changes in v0.12.0]]'
+- '[[Changes/LM Studio/2025-11-04-update-dependencies-to-support-macos-26|Update dependencies
+  to support macOS 26]]'
 - '[[Changes/LM Studio/2025-11-04-improved-macos-26-compatibility-and-support|Improved
   macOS 26 compatibility and support]]'
-- '[[Changes/ElevenLabs/2025-11-05-android-sdk|Android SDK]]'
-- '[[Changes/ElevenLabs/2025-11-05-ios-sdk|iOS SDK]]'
 source_release: '[[Releases/Lovable/lovable-2025-11-05-2025-11-05-d6fd95df|lovable-2025-11-05-2025-11-05-d6fd95df]]'
 source_type: lovable_changelog
 theme: mobile-desktop
@@ -59,6 +61,8 @@ type: change
 # Desktop notifications**
 
 **Lovable** · 2025-11-05 · [[Themes/mobile-desktop|Mobile and Desktop]] · Launch · [Official source](https://docs.lovable.dev/changelog) · from [[Releases/Lovable/lovable-2025-11-05-2025-11-05-d6fd95df|Lovable updates — 2025-11-05]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -73,7 +77,7 @@ type: change
 - [[Changes/Lovable/2025-11-05-always-have-enough-cloud-ai-funds|Always have enough Cloud & AI funds]] · Pricing Model
 - [[Changes/Lovable/2025-11-05-show-the-agent-what-you-mean|Show the agent what you mean]] · Agent Mode
 - [[Changes/Lovable/2025-11-05-request-access-to-private-projects|Request access to private projects]] · Collaboration
-- [[Changes/Lovable/2025-11-05-workspace-only-publishing-business-enterprise-plans|Workspace-only publishing (Business & Enterprise plans)]] · Enterprise and Administration
+- [[Changes/Lovable/2025-11-05-workspace-only-publishing-business-enterprise-plans|Workspace-only publishing (Business & Enterprise plans)]] · Account and Access
 - [[Changes/Lovable/2025-11-05-lovable-shopify-integration|Lovable × Shopify Integration]] · Apps and Integrations
 - [[Changes/Lovable/2025-11-05-3-other-changes-in-lovable-updates-2025-11-05|3 other changes in Lovable updates — 2025-11-05]] · Other changes
 <!-- chronolog:end -->
@@ -81,14 +85,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Mobile and Desktop
 
-- Earlier: 2025-11-05 · ElevenLabs · [[Changes/ElevenLabs/2025-11-05-ios-sdk|iOS SDK]]
+- Earlier: 2025-11-04 · LM Studio · [[Changes/LM Studio/2025-11-04-improved-macos-26-compatibility-and-support|Improved macOS 26 compatibility and support]]
 - Later: 2025-11-06 · Open WebUI · [[Changes/Open WebUI/2025-11-06-chat-controls-button-is-now-properly-hidden-on-mobile-for-users-without-admin-or|📱 Chat controls button is now properly hidden on mobile for users without admin…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

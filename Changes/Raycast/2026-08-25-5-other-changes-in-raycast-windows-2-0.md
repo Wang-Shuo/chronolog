@@ -7,7 +7,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 01079c547ba4bbd7619fdeae5f73966307e017f648ae294f6650c73f5ba9acfc
+machine_hash: fa5045e0434d9f570a889c0a40b577e960c415055a484a59f3591c89f3bb4cbc
 product: raycast
 product_name: Raycast
 record:
@@ -82,7 +82,7 @@ Source: https://www.raycast.com/changelog/windows/2-0
 - [[Changes/Raycast/2026-08-25-raycast-2-0-is-out-of-beta|Raycast 2.0 is out of Beta!]] · Mobile and Desktop
 - [[Changes/Raycast/2026-08-25-2-model-support-changes-in-raycast-windows-2-0|2 Model Support changes in Raycast windows 2.0]] · Model Support
 - [[Changes/Raycast/2026-08-25-to-help-with-the-transition-signing-in-gives-you-a-7-day-free-trial-of-pro-inclu|To help with the transition, signing in gives you a 7 day free trial of Pro…]] · Model Support
-- [[Changes/Raycast/2026-08-25-during-the-beta-all-of-our-pro-features-were-available-for-free-while-we-tested|During the beta, all of our Pro features were available for free while we tested…]] · Voice and Audio
+- [[Changes/Raycast/2026-08-25-during-the-beta-all-of-our-pro-features-were-available-for-free-while-we-tested|During the beta, all of our Pro features were available for free while we tested…]] · Pricing Model
 - [[Changes/Raycast/2026-08-25-2-apps-and-integrations-changes-in-raycast-windows-2-0|2 Apps and Integrations changes in Raycast windows 2.0]] · Apps and Integrations
 - [[Changes/Raycast/2026-08-25-5-voice-and-audio-changes-in-raycast-windows-2-0|5 Voice and Audio changes in Raycast windows 2.0]] · Voice and Audio
 <!-- chronolog:end -->

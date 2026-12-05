@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: cc4a48f32802aac83ba61ea84d1d33cfd1742a4d8f340254297fca81f2adb501
+machine_hash: 97b99501c4215f96ded6a2e7df6a66615757bc2258298ece1786488e479fdfdc
 product: cursor
 product_name: Cursor
 record:
@@ -68,6 +68,8 @@ type: change
 # Shared canvases
 
 **Cursor** · 2026-05-20 · [[Themes/collaboration|Collaboration]] · Launch · [Official source](https://cursor.com/changelog/shared-canvases) · from [[Releases/Cursor/cursor-2026-05-20-3-5-https-cursor-com-changelog-shared-canvases-68b3b2da|Shared Canvases and /loop Skill]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -96,7 +98,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
+- Earliest classified record in the tracked set (unreviewed): 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: change
-machine_hash: e5257cafb6750f86427ce2be05056fb3f90ef07ce49976d3500b10bb3130b26d
+machine_hash: bb2c75aa9045666d42cf2978bc2128a20d48216e6093b7fffd2d7fe47e00c18f
 product: replit
 product_name: Replit
 record:
@@ -70,6 +70,8 @@ type: change
 # Faster agent stopping
 
 **Replit** · 2025-10-10 · [[Themes/reliability-performance|Reliability and Performance]] · [Official source](https://docs.replit.com/updates/2025/10/10/changelog) · from [[Releases/Replit/replit-2025-10-10-2025-10-10-6e646996|Replit updates — 2025-10-10]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,7 +88,7 @@ type: change
 - [[Changes/Replit/2025-10-10-github-import-improvements|GitHub import improvements]] · Reliability and Performance
 - [[Changes/Replit/2025-10-10-teams-and-enterprise|Teams and Enterprise]] · Enterprise and Administration
 - [[Changes/Replit/2025-10-10-agent-usage-cost-visibility|Agent usage cost visibility]] · Agent Mode
-- [[Changes/Replit/2025-10-10-support-seat-access-for-teams|Support seat access for teams]] · Collaboration
+- [[Changes/Replit/2025-10-10-support-seat-access-for-teams|Support seat access for teams]] · Safety and Privacy
 - [[Changes/Replit/2025-10-10-dependency-vulnerability-scanning|Dependency vulnerability scanning]] · Safety and Privacy
 <!-- chronolog:end -->
 
@@ -100,7 +102,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

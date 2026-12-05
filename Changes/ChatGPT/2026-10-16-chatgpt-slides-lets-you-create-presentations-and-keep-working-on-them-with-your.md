@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 3dcd214518a8390f33a9bfcc7d0b111c7e586a4369b10d22f02c386828ffa821
+machine_hash: 896b12fa46b9d722a191b329f038bde548be4c548a7f85ebba3fb0c5ffaaf16c
 product: chatgpt
 product_name: ChatGPT
 record:
@@ -64,6 +64,8 @@ type: change
 # ChatGPT Slides lets you create presentations and keep working on them with your team…
 
 **ChatGPT** · 2026-10-16 · [[Themes/collaboration|Collaboration]] · [Official source](https://help.openai.com/en/articles/6825453-chatgpt-release-notes#create-and-collaborate-on-slides-in-chatgpt) · from [[Releases/ChatGPT/chatgpt-2026-10-16-create-and-collaborate-on-slides-in-chatgpt-0e009a16|Create and collaborate on slides in ChatGPT]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -84,13 +86,13 @@ type: change
 ## Nearby in Collaboration
 
 - Earlier: 2026-10-15 · OpenCode · [[Changes/OpenCode/2026-10-15-session-sharing-has-been-discontinued|Session sharing has been discontinued]]
-- Later: 2026-10-16 · Devin · [[Changes/Devin/2026-10-16-microsoft-teams-separate-direct-messages-and-group-chats-access-settings|Microsoft Teams: Separate Direct Messages and Group Chats Access Settings]]
+- Later: 2026-10-16 · Open WebUI · [[Changes/Open WebUI/2026-10-16-2-collaboration-changes-in-v0-12-3|2 Collaboration changes in v0.12.3]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
+- Earliest classified record in the tracked set (unreviewed): 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

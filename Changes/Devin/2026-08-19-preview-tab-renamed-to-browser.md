@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 067b292d9a0a93634a33570b36acf3b58a5139d5870761a1b3be901e5ee19890
+machine_hash: d217f56f3a1f92c419117fa95804a51b426b61e6b716f7e96f4fc574d6e30f3f
 product: devin
 product_name: Devin
 record:
@@ -56,6 +56,8 @@ type: change
 # Preview Tab Renamed to Browser
 
 **Devin** · 2026-08-19 · [[Themes/editor-experience|Editor Experience]] · Launch · [Official source](https://docs.devin.ai/release-notes/2026) · from [[Releases/Devin/devin-2026-08-19-2026-08-19-776e1b54|Devin updates — 2026-08-19]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,7 +88,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

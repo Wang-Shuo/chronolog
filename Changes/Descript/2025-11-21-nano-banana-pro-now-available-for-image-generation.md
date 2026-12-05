@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 4204e800e180141bc8b08fb652a4ab8bd7d5118c64f1ff984ab78d82fb7d12b4
+machine_hash: f8da961a1d05ceb6d19f0d0c6f949b1a748d232ca37e1b743d36d4c4cd30b570
 product: descript
 product_name: Descript
 record:
@@ -76,6 +76,8 @@ type: change
 # Nano Banana Pro now available for image generation
 
 **Descript** · 2025-11-21 · [[Themes/image-generation|Image Generation]] · Launch · [Official source](https://feedback.descript.com/changelog/release-roundupnovember-21st-2025) · from [[Releases/Descript/descript-2025-11-21-691f93d1f2015b6143a936e6-495dc9d9|Release roundup—November 21st, 2025]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -113,7 +115,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-06-26 · Descript · [[Changes/Descript/2023-06-26-text-to-image-generation|Text-to-image generation]]
+- Earliest classified record in the tracked set (unreviewed): 2023-06-26 · Descript · [[Changes/Descript/2023-06-26-text-to-image-generation|Text-to-image generation]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

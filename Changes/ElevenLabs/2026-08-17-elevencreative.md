@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 9188fc81a982065071f7aa8cecc9016a18314911ec81475ede8da40b2321dd91
+machine_hash: 11f3a86f2b38f8f24ddb39c204e89cde971a65754c9b29434cb1ccf52ad8c6ca
 product: elevenlabs
 product_name: ElevenLabs
 record:
@@ -69,6 +69,8 @@ type: change
 # ElevenCreative
 
 **ElevenLabs** · 2026-08-17 · [[Themes/editor-experience|Editor Experience]] · Launch · [Official source](https://elevenlabs.io/docs/changelog/2026/8/17) · from [[Releases/ElevenLabs/elevenlabs-2026-08-17-2026-08-17-6196d42b|ElevenLabs updates — 2026-08-17]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -84,7 +86,6 @@ type: change
 
 - [[Changes/ElevenLabs/2026-08-17-python-sdk|Python SDK]] · Multimodal Input
 - [[Changes/ElevenLabs/2026-08-17-packages|Packages]] · Voice and Audio
-- [[Changes/ElevenLabs/2026-08-17-sdk-releases|SDK Releases]] · Apps and Integrations
 - [[Changes/ElevenLabs/2026-08-17-elevenagents|ElevenAgents]] · Agent Mode
 - [[Changes/ElevenLabs/2026-08-17-javascript-sdk|JavaScript SDK]] · Multimodal Input
 - [[Changes/ElevenLabs/2026-08-17-elevencreative-fd6a14|ElevenCreative]] · Multimodal Input
@@ -101,7 +102,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

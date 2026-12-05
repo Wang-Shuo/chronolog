@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 1392748ca5284fbdd4204322ee6095c349702ec515b0ccab95e725a2efacd5b2
+machine_hash: 5e1603a9bf7d1004a0041447a267f2d731bcd54bb256565bda83a3f50589c31c
 product: elevenlabs
 product_name: ElevenLabs
 record:
@@ -47,6 +47,7 @@ related_changes:
 - '[[Changes/ElevenLabs/2026-05-25-javascript-sdk|JavaScript SDK]]'
 source_release: '[[Releases/ElevenLabs/elevenlabs-2026-05-25-2026-05-25-1b6f860f|elevenlabs-2026-05-25-2026-05-25-1b6f860f]]'
 source_type: elevenlabs_changelog
+superseded: true
 theme: apps-integrations
 title: SDK Releases
 type: change

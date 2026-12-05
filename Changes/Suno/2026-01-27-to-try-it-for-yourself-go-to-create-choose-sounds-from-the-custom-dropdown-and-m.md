@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: pricing
-machine_hash: 56053db431bed311e05006409d9ee90f52f10a7403b31f1ff1beaeedef3eb835
+machine_hash: 2229609a0e4ce7f4af2671b9e974ff0ef6e3d151ff9453f41065218bc3b53823
 product: suno
 product_name: Suno
 record:
@@ -46,8 +46,7 @@ record:
   type: change
 related_changes:
 - '[[Changes/Lovable/2026-01-16-lovable-bonuses|Lovable bonuses]]'
-- '[[Changes/OpenCode/2026-01-19-core-use-single-global-event-subscription-and-route-by-session-id-in-acp|Core
-  Use single global event subscription and route by session ID in ACP]]'
+- '[[Changes/Replit/2026-01-16-mobile-apps-on-replit|Mobile Apps on Replit]]'
 - '[[Changes/v0/2026-01-19-improved-pricing-structure|Improved pricing structure]]'
 source_release: '[[Releases/Suno/suno-2026-01-27-e-make-loops-and-samples-from-scratch-with-sounds-580610a2|suno-2026-01-27-e-make-loops-and-samples-from-scratch-with-sounds-580610a2]]'
 source_type: suno_changelog
@@ -60,6 +59,8 @@ type: change
 # To try it for yourself, go to Create, choose Sounds from the Custom dropdown…
 
 **Suno** · 2026-01-27 · [[Themes/pricing-model|Pricing Model]] · Pricing · [Official source](https://suno.com/release-notes/make-loops-and-samples-from-scratch-with-sounds) · from [[Releases/Suno/suno-2026-01-27-e-make-loops-and-samples-from-scratch-with-sounds-580610a2|Make loops and samples from scratch with Sounds]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -84,7 +85,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

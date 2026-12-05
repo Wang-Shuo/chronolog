@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 79c235cd72be0c920769ae5c0c1664f967f27f83656c9855fc070b2708fcc988
+machine_hash: dcf96bb4844696de5753c9f30c162b0a29f120350e5857dc3a73df970147e464
 product: recraft
 product_name: Recraft
 record:
@@ -49,8 +49,8 @@ record:
   title: 'Layer effects: Shadows, strokes, and blurs'
   type: change
 related_changes:
-- '[[Changes/Gemini CLI/2025-10-29-feat-docs-add-initial-release-confidence-document-by-galz10-in-https-github-com|feat(docs):
-  add initial release confidence document]]'
+- '[[Changes/Gamma/2025-11-03-now-when-you-edit-an-ai-generated-image-with-agent-those-changes-are-automatical|Now
+  when you edit an AI-generated image with Agent, those changes are automatically…]]'
 - '[[Changes/Gemini CLI/2025-11-04-document-todo-tool-by-scidomino-in-https-github-com-google-gemini-gemini-cli-pul|Document
   todo tool]]'
 - '[[Changes/Open WebUI/2025-11-06-3-files-and-data-changes-in-v0-6-35|3 Files and
@@ -66,6 +66,8 @@ type: change
 # Layer effects: Shadows, strokes, and blurs
 
 **Recraft** · 2025-11-18 · [[Themes/file-data|Files and Data]] · [Official source](https://feedback.recraft.ai/changelog/layer-effects-shadows-strokes-and-blurs) · from [[Releases/Recraft/recraft-2025-11-18-691cb5905927288a2d3ed4f6-cd728892|Layer effects: Shadows, strokes, and blurs]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -90,7 +92,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-in-document-export-there-s-a-field-where-the-user-can-add-the-number-of-seconds|Timecode offset]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-in-document-export-there-s-a-field-where-the-user-can-add-the-number-of-seconds|Timecode offset]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

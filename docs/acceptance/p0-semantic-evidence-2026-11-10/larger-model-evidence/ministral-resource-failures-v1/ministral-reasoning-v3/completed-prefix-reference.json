@@ -1,0 +1,15 @@
+{
+  "purpose": "Numerical execution comparison only, using the single EOS-complete row of a failed full probe; never a valid candidate or quality result",
+  "card_id": "chatgpt-2022-12-15-6d306d",
+  "input_sha256": "f363cd1cd3af9e838517778b3ad5d245c1a35d20d414f05d2316a4e19111f802",
+  "policy_sha256": "007fb84f51ad56ff2ff8233e63d50ef864a8eaeed66555bba48f7d1f3a08d70b",
+  "generated_token_ids_sha256": "35aec8526980d862fe5d4218126e00c467224a8f45a3036b27cba8ff11b2fbb8",
+  "generated_tokens": 1237,
+  "full_probe_complete": false,
+  "source_artifacts_sha256": {
+    "_pipeline/semantic-lab/ministral-reasoning-v3/probe-predictions.jsonl": "2ae7ef8388c47b6c9793ce7b0f148d7de8b209d94c3566a876e9d148267f8f16",
+    "_pipeline/semantic-lab/ministral-reasoning-v3/probe-predictions.tokens.jsonl": "1dd4669a3174188b38c5db4867bc3e2e0edef2d67e73c9a4edcb64f3da5c89b6",
+    "_pipeline/semantic-lab/ministral-reasoning-v3/probe-predictions.manifest.json": "b6b36261b95061b823fd08cbd49bf53c6903448dc31266c1a2aea4ba5143233c",
+    "_pipeline/semantic-lab/ministral-reasoning-v3/probe-predictions.completion.json": "82cf58ac44e6a23daffc8de044a285bfb5725f750c767db3c705ffdb08c71090"
+  }
+}

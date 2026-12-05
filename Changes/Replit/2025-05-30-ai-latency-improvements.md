@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: launch
-machine_hash: 953227af0463a9928814ff095f2aa9e4b267965be8999a602990b83580217488
+machine_hash: 471d2c10742be28ed7c58cc977b7d879f0f26fe2bad92ff0707a84f748bd6dfc
 product: replit
 product_name: Replit
 record:
@@ -64,6 +64,8 @@ type: change
 # AI latency improvements
 
 **Replit** · 2025-05-30 · [[Themes/reliability-performance|Reliability and Performance]] · Launch · [Official source](https://docs.replit.com/updates/2025/05/30/changelog) · from [[Releases/Replit/replit-2025-05-30-2025-05-30-a19846cf|Replit updates — 2025-05-30]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -93,7 +95,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

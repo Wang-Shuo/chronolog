@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 4c951494fcd226e11307704c6133fd8bace0f0120b6a33df01daaf73a9fe1e2a
+machine_hash: 699cca547f5aa80d5f163f7ff7b1e92eff729e5b379ccdac7882478601d0327a
 product: openhands
 product_name: OpenHands
 record:
@@ -57,6 +57,8 @@ type: change
 # Removed App tab from conversation
 
 **OpenHands** · 2026-06-10 · [[Themes/editor-experience|Editor Experience]] · [Official source](https://github.com/OpenHands/OpenHands/releases/tag/1.8.0) · from [[Releases/OpenHands/openhands-2026-06-10-1-8-0-github-337373027-9a0bbdca|1.8.0 - 2026-06-10]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -84,7 +86,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

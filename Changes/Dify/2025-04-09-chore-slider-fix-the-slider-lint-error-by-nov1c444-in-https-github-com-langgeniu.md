@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 8de719ed5e8deb48e780afa284f33cbefe77b4b77f8d52483395f3d88a99f0eb
+machine_hash: 30ac2c211f54ead3f0c84aa6f1f2cc591dac3d615519ea7011b345931336518c
 product: dify
 product_name: Dify
 record:
@@ -58,6 +58,8 @@ type: change
 # chore(slider): fix the slider lint error
 
 **Dify** · 2025-04-09 · [[Themes/editor-experience|Editor Experience]] · [Official source](https://github.com/langgenius/dify/releases/tag/1.2.0) · from [[Releases/Dify/dify-2025-04-09-1-2-0-github-211219994-e78c941d|v1.2.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -91,7 +93,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

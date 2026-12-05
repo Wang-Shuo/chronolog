@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: f747db7bc98073d5e9b91a40138e64a9ccff2eddaf0b14e860a03ffa1ae44675
+machine_hash: 5aecb3f4a798f1329a08dcef10e8291520e88933bbd1c3f802e319eacad142b3
 product: superwhisper
 product_name: Superwhisper
 record:
@@ -45,8 +45,8 @@ record:
   title: Added support for BYOK (bring your own keys) Opus 4.6 and 4.7 models
   type: change
 related_changes:
-- '[[Changes/Dify/2026-04-29-27-model-support-changes-in-1-14-0|27 Model Support changes
-  in 1.14.0]]'
+- '[[Changes/OpenCode/2026-04-28-2-model-support-changes-in-v1-14-29|2 Model Support
+  changes in v1.14.29]]'
 - '[[Changes/OpenCode/2026-04-29-4-model-support-changes-in-v1-14-30|4 Model Support
   changes in v1.14.30]]'
 - '[[Changes/Superwhisper/2026-04-29-model-favorites-ui|Model favorites UI]]'
@@ -61,6 +61,8 @@ type: change
 # Added support for BYOK (bring your own keys) Opus 4.6 and 4.7 models
 
 **Superwhisper** · 2026-04-29 · [[Themes/model-support|Model Support]] · [Official source](https://superwhisper.com/changelog?platform=macos) · from [[Releases/Superwhisper/superwhisper-2026-04-29-macos-2-13-2-64f032ce|Superwhisper macOS 2.13.2]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,7 +88,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

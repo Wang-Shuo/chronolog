@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 3b2719a2156e31c5839af4135e1946e56a3785c12fcd24480b40f304ea66f3f4
+machine_hash: b9d7e165e1a9ac37ebd6aa946cdbaf41f0531b3f0b84d4afef3dca410bb8546f
 product: raycast
 product_name: Raycast
 record:
@@ -57,6 +57,8 @@ type: change
 # Open Camera: Added a setting to exclude wallpaper from the photo
 
 **Raycast** · 2024-05-08 · [[Themes/multimodal|Multimodal Input]] · [Official source](https://www.raycast.com/changelog/macos-v1/1-73-0) · from [[Releases/Raycast/raycast-2024-05-08-macos-v1-1-73-0-1ded2b01|Raycast macos-v1 1.73.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,7 +88,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

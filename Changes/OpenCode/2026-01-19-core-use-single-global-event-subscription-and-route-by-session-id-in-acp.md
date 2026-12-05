@@ -1,23 +1,13 @@
 ---
 card_id: opencode-2026-01-19-3c7220
 date: '2026-01-19'
-description: 'OpenCode · 2026-01-19 · Pricing Model: Core Use single global event
+description: 'OpenCode · 2026-01-19 · Other changes: Core Use single global event
   subscription and route by session ID in ACP'
-diffusion:
-  first_in_tracked: '[[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer
-    Invoices]]'
-  inference: No adoption, equivalence, or causation claim.
-  lag_days: 2749
-  relation: same-theme-chronology
-  role: later-observed
-  scope: tracked-products-only
-  theme: pricing-model
-  tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
-kind: pricing
-machine_hash: 1f79d5d369b938b34760d713f17b37d1de150c96e5551afa639728f1eb7880eb
+kind: change
+machine_hash: 1cc536683ddfe53dfd030e318f4e4711ab7c6bb06129d8ece46a5a69d5084686
 product: opencode
 product_name: OpenCode
 record:
@@ -31,23 +21,20 @@ record:
     source_release: https://opencode.ai/changelog/v1.1.26
   extractor_version: fallback-v5
   impact: incremental
-  kind: pricing
+  kind: change
   product: opencode
   product_name: OpenCode
   slug: core-use-single-global-event-subscription-and-route-by-session-id-in-acp
   source_release: opencode-2026-01-19-v1-1-26-f8186a31
   source_type: opencode_changelog
-  theme: pricing-model
+  theme: uncategorized
+  theme_resolution: semantic-boundary-review-v1
+  theme_review_reason: semantic boundary requires source-context review
   title: Core Use single global event subscription and route by session ID in ACP
   type: change
-related_changes:
-- '[[Changes/Lovable/2026-01-16-you-ll-now-receive-reminders-when-rollover-credits-are-about-to-expire-helping-y|You’ll
-  now receive reminders when rollover credits are about to expire, helping…]]'
-- '[[Changes/Lovable/2026-01-16-build-credit-top-ups|Build credit top-ups]]'
-- '[[Changes/Lovable/2026-01-16-lovable-bonuses|Lovable bonuses]]'
 source_release: '[[Releases/OpenCode/opencode-2026-01-19-v1-1-26-f8186a31|opencode-2026-01-19-v1-1-26-f8186a31]]'
 source_type: opencode_changelog
-theme: pricing-model
+theme: uncategorized
 title: Core Use single global event subscription and route by session ID in ACP
 type: change
 ---
@@ -55,7 +42,7 @@ type: change
 <!-- chronolog:begin region="header" -->
 # Core Use single global event subscription and route by session ID in ACP
 
-**OpenCode** · 2026-01-19 · [[Themes/pricing-model|Pricing Model]] · Pricing · [Official source](https://opencode.ai/changelog/v1.1.26) · from [[Releases/OpenCode/opencode-2026-01-19-v1-1-26-f8186a31|v1.1.26]]
+**OpenCode** · 2026-01-19 · Other changes · [Official source](https://opencode.ai/changelog/v1.1.26) · from [[Releases/OpenCode/opencode-2026-01-19-v1-1-26-f8186a31|v1.1.26]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -81,16 +68,11 @@ type: change
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Pricing Model
 
-- Earlier: 2026-01-16 · Lovable · [[Changes/Lovable/2026-01-16-lovable-bonuses|Lovable bonuses]]
-- Later: 2026-01-19 · v0 · [[Changes/v0/2026-01-19-improved-pricing-structure|Improved pricing structure]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
-## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

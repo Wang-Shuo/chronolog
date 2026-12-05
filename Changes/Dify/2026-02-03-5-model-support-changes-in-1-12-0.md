@@ -1,23 +1,13 @@
 ---
 card_id: dify-2026-02-03-6ae2cf
 date: '2026-02-03'
-description: 'Dify · 2026-02-03 · Model Support: 5 changes in v1.12.0 - Introducing
+description: 'Dify · 2026-02-03 · Other changes: 5 changes in v1.12.0 - Introducing
   Summary Index: Smarter Retrieval with AI Summarization — **AI-Powered Summarization:**…'
-diffusion:
-  first_in_tracked: '[[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We
-    made more improvements to the ChatGPT model!]]'
-  inference: No adoption, equivalence, or causation claim.
-  lag_days: 1121
-  relation: same-theme-chronology
-  role: later-observed
-  scope: tracked-products-only
-  theme: model-support
-  tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 23447c149e843fb3253b52a7e5ffd2af25f5eede334e8dae512a740b003b53d5
+machine_hash: 08549e0a8d0eca7f50079948dfef2750dcde4c4b3a6f6b5effe96cb8f629c7ee
 product: dify
 product_name: Dify
 record:
@@ -25,7 +15,7 @@ record:
   comparison: ''
   date: '2026-02-03'
   description: 'Dify — v1.12.0 - Introducing Summary Index: Smarter Retrieval with
-    AI Summarization: 5 Model Support changes'
+    AI Summarization: 5 other changes'
   evidence:
   - quote: '**AI-Powered Summarization:** Automatically generates concise summaries
       for document chunks using configurable LLM models, capturing essential semantic
@@ -49,25 +39,22 @@ record:
   slug: 5-model-support-changes-in-1-12-0
   source_release: dify-2026-02-03-1-12-0-github-282591953-290f70e4
   source_type: github_releases
-  theme: model-support
-  title: 5 Model Support changes in 1.12.0
+  theme: uncategorized
+  theme_resolution: semantic-boundary-review-v1
+  theme_review_reason: semantic boundary requires source-context review
+  title: 5 other changes in 1.12.0
   type: change
-related_changes:
-- '[[Changes/ElevenLabs/2026-02-02-text-to-dialogue|Text-to-Dialogue]]'
-- '[[Changes/ElevenLabs/2026-02-02-user|User]]'
-- '[[Changes/Claude Code/2026-02-03-changed-model-to-execute-immediately-instead-of-being-queued|Changed
-  /model to execute immediately instead of being queued]]'
 source_release: '[[Releases/Dify/dify-2026-02-03-1-12-0-github-282591953-290f70e4|dify-2026-02-03-1-12-0-github-282591953-290f70e4]]'
 source_type: github_releases
-theme: model-support
-title: 5 Model Support changes in 1.12.0
+theme: uncategorized
+title: 5 other changes in 1.12.0
 type: change
 ---
 
 <!-- chronolog:begin region="header" -->
-# 5 Model Support changes in 1.12.0
+# 5 other changes in 1.12.0
 
-**Dify** · 2026-02-03 · [[Themes/model-support|Model Support]] · Digest · [Official source](https://github.com/langgenius/dify/releases/tag/1.12.0) · from [[Releases/Dify/dify-2026-02-03-1-12-0-github-282591953-290f70e4|v1.12.0 - Introducing Summary Index: Smarter Retrieval with AI Summarization]]
+**Dify** · 2026-02-03 · Other changes · Digest · [Official source](https://github.com/langgenius/dify/releases/tag/1.12.0) · from [[Releases/Dify/dify-2026-02-03-1-12-0-github-282591953-290f70e4|v1.12.0 - Introducing Summary Index: Smarter Retrieval with AI Summarization]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -107,16 +94,11 @@ Source: https://github.com/langgenius/dify/releases/tag/1.12.0
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Model Support
 
-- Earlier: 2026-02-03 · Claude Code · [[Changes/Claude Code/2026-02-03-changed-model-to-execute-immediately-instead-of-being-queued|Changed /model to execute immediately instead of being queued]]
-- Later: 2026-02-03 · GitHub Copilot CLI · [[Changes/GitHub Copilot CLI/2026-02-03-improve-handling-of-chat-history-when-switching-between-model-families|Improve handling of chat history when switching between model families]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
-## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

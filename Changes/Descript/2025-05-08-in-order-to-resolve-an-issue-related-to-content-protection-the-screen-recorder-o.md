@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 8464db6475306865c1c098bdf6c00b93c72107c7094182fc9bf314a6e6aabf5c
+machine_hash: 64b51235b38ac8546134e5e211d89074c8518a075bc8bead95f24da3f3aa5154
 product: descript
 product_name: Descript
 record:
@@ -53,10 +53,11 @@ record:
   title: In order to resolve an issue related to content protection, the Screen recorder…
   type: change
 related_changes:
+- '[[Changes/Descript/2025-04-22-import-from-youtube-is-back|Import from YouTube is
+  back]]'
 - '[[Changes/Descript/2025-04-22-avatars|Avatars]]'
 - '[[Changes/Ollama/2025-04-26-add-support-for-meta-s-llama-4-https-ollama-com-library-llama4-multimodal-models|Add
   support for Meta''s Llama 4((source link) multimodal models]]'
-- '[[Changes/Descript/2025-05-06-new-in-home-ai-video-maker|New in Home—AI video maker]]'
 source_release: '[[Releases/Descript/descript-2025-05-08-681d2b03beffecbf2187a957-d6019466|descript-2025-05-08-681d2b03beffecbf2187a957-d6019466]]'
 source_type: canny_changelog
 theme: multimodal
@@ -68,6 +69,8 @@ type: change
 # In order to resolve an issue related to content protection, the Screen recorder…
 
 **Descript** · 2025-05-08 · [[Themes/multimodal|Multimodal Input]] · [Official source](https://feedback.descript.com/changelog/patch-release-11402) · from [[Releases/Descript/descript-2025-05-08-681d2b03beffecbf2187a957-d6019466|Patch Release 114.0.2]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -83,14 +86,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Multimodal Input
 
-- Earlier: 2025-05-06 · Descript · [[Changes/Descript/2025-05-06-new-in-home-ai-video-maker|New in Home—AI video maker]]
+- Earlier: 2025-04-26 · Ollama · [[Changes/Ollama/2025-04-26-add-support-for-meta-s-llama-4-https-ollama-com-library-llama4-multimodal-models|Add support for Meta's Llama 4((source link) multimodal models]]
 - Later: 2025-05-13 · Ollama · [[Changes/Ollama/2025-05-13-2-multimodal-input-changes-in-v0-7-0|2 Multimodal Input changes in v0.7.0]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

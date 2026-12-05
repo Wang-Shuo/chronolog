@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 92f529aae26ae31f9a3733f96c1ad781086ee1cd4d8ef7ccfe620f694ccccc63
+machine_hash: 842e9dafec7650728d834c8fc32ffae7388262112bf6857609e3c9173e5704e4
 product: notion
 product_name: Notion
 record:
@@ -66,6 +66,8 @@ type: change
 # Automations can now send emails
 
 **Notion** · 2024-10-24 · [[Themes/automation-scheduling|Automation and Scheduling]] · Launch · [Official source](https://www.notion.com/releases/2024-10-24) · from [[Releases/Notion/notion-2024-10-24-https-www-notion-com-releases-2024-10-24-3455a764|Notion 2.46: Forms, Mail, layouts, new automations, and more!]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -94,7 +96,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-change-gain-with-volume-automation|Change gain, with volume automation]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-change-gain-with-volume-automation|Change gain, with volume automation]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

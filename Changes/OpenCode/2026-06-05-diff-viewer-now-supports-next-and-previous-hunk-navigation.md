@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: f93d881e641f2cbd892f851667b523f78abe349961322d212d8510f3cd5bdb0e
+machine_hash: 2d65e734dc868c115ec703b85de796d96e97a06d62bad96292abc4f5a3ba0812
 product: opencode
 product_name: OpenCode
 record:
@@ -41,8 +41,8 @@ record:
   title: Diff viewer now supports next and previous hunk navigation
   type: change
 related_changes:
-- '[[Changes/GitHub Copilot CLI/2026-06-05-6-interface-experience-changes-in-v1-0-60|6
-  Interface Experience changes in v1.0.60]]'
+- '[[Changes/Kimi Code/2026-06-05-support-multiline-edits-when-managing-upcoming-goals|Support
+  multiline edits when managing upcoming goals]]'
 - '[[Changes/OpenCode/2026-06-05-terminal-mo-now-prefers-the-models-command-in-slash-autocomplete|Terminal
   /mo now prefers the models command in slash autocomplete]]'
 - '[[Changes/OpenCode/2026-06-05-2-interface-experience-changes-in-v1-16-0|2 Interface
@@ -58,6 +58,8 @@ type: change
 # Diff viewer now supports next and previous hunk navigation
 
 **OpenCode** · 2026-06-05 · [[Themes/interface-experience|Interface Experience]] · Launch · [Official source](https://opencode.ai/changelog/v1.16.2) · from [[Releases/OpenCode/opencode-2026-06-05-v1-16-2-1b5b7f0d|v1.16.2]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -90,7 +92,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

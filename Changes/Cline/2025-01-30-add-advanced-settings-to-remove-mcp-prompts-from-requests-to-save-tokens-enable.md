@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 5a2fea33787d9e7ce8cad01b472309f3cada9b3fb0716c03f9a30cefc2894c9a
+machine_hash: 5886d7f8ad7ab3193761e6d522c9e2ca97e07e53cf29b8517fdbb15bc3ead308
 product: cline
 product_name: Cline
 record:
@@ -54,10 +54,9 @@ record:
   title: Add Advanced Settings to remove MCP prompts from requests to save tokens…
   type: change
 related_changes:
+- '[[Changes/Replit/2025-01-24-assistant-workflows|Assistant + Workflows]]'
 - '[[Changes/Lovable/2025-01-28-support-for-resend-has-improved-with-the-transition-to-the-node-sdk|Support
   for Resend has improved with the transition to the Node SDK]]'
-- '[[Changes/AnythingLLM/2025-01-29-breakout-latex-plugin-for-delims-by-timothycarambat-in-https-github-com-mintplex|breakout
-  latex plugin for delims]]'
 - '[[Changes/OpenHands/2025-01-29-improved-performance-of-github-api-integration-by-using-modern-async-http-client|Improved
   performance of GitHub API integration by using modern async HTTP client]]'
 source_release: '[[Releases/Cline/cline-2025-01-30-v3-2-6-github-197481129-124c52a1|cline-2025-01-30-v3-2-6-github-197481129-124c52a1]]'
@@ -71,6 +70,8 @@ type: change
 # Add Advanced Settings to remove MCP prompts from requests to save tokens…
 
 **Cline** · 2025-01-30 · [[Themes/apps-integrations|Apps and Integrations]] · [Official source](https://github.com/cline/cline/releases/tag/v3.2.6) · from [[Releases/Cline/cline-2025-01-30-v3-2-6-github-197481129-124c52a1|v3.2.6]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -96,7 +97,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 5329801925a966d66dee6239f1d0aa9ad49aa317cdadd27137d2c717fbc2a8f0
+machine_hash: 0b009b01bbd4bb334b5fdc960e898e9406239db2a2b9b314e6fa06a1c8e61e15
 product: lovable
 product_name: Lovable
 record:
@@ -63,6 +63,8 @@ type: change
 # Faster preview loading
 
 **Lovable** · 2026-08-19 · [[Themes/reliability-performance|Reliability and Performance]] · [Official source](https://docs.lovable.dev/changelog) · from [[Releases/Lovable/lovable-2026-08-19-2026-08-19-776e1b54|Lovable updates — 2026-08-19]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -74,7 +76,7 @@ type: change
 <!-- chronolog:begin region="context" -->
 ## Also in this release
 
-- [[Changes/Lovable/2026-08-19-per-user-access-for-amazon-redshift|Per-user access for Amazon Redshift]] · Apps and Integrations
+- [[Changes/Lovable/2026-08-19-per-user-access-for-amazon-redshift|Per-user access for Amazon Redshift]] · Account and Access
 - [[Changes/Lovable/2026-08-19-lovable-can-use-your-connected-service-account-while-building|Lovable can use your connected service account while building]] · Apps and Integrations
 - [[Changes/Lovable/2026-08-19-design-systems-on-all-paid-plans|Design systems on all paid plans]] · Context Window
 - [[Changes/Lovable/2026-08-19-a-simpler-publish-dialog|A simpler Publish dialog]] · Safety and Privacy
@@ -90,7 +92,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

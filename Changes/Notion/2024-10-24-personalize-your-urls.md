@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 5d4974fecc4682c10750fb1dbc04b418fa36e7904585eb2bed0a75b806aca3f9
+machine_hash: ad36b39bae796d8300c9a705f9bfa001c78c68203a37424be8050c0bfe278880
 product: notion
 product_name: Notion
 record:
@@ -65,6 +65,8 @@ type: change
 # Personalize your URLs
 
 **Notion** · 2024-10-24 · [[Themes/interface-experience|Interface Experience]] · Launch · [Official source](https://www.notion.com/releases/2024-10-24) · from [[Releases/Notion/notion-2024-10-24-https-www-notion-com-releases-2024-10-24-3455a764|Notion 2.46: Forms, Mail, layouts, new automations, and more!]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -93,7 +95,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

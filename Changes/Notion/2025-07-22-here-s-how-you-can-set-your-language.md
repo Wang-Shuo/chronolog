@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: b20d2c0f079ce5d1c9da806656d6d3a96789a325a7a34d1c9fe91cd7b837cd90
+machine_hash: d4f540c71212aad9d58b29aa86189d77e91461435e1423db0c28d4402e87d97c
 product: notion
 product_name: Notion
 record:
@@ -69,6 +69,8 @@ type: change
 # Here’s how you can set your language
 
 **Notion** · 2025-07-22 · [[Themes/accessibility-localization|Accessibility and Localization]] · [Official source](https://www.notion.com/releases/2025-07-22) · from [[Releases/Notion/notion-2025-07-22-https-www-notion-com-releases-2025-07-22-9be1a7a6|Notion in Indonesian, Thai, and Vietnamese]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -102,7 +104,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-11-19 · Raycast · [[Changes/Raycast/2020-11-19-improved-searching-for-localized-application-and-preference-names|Improved searching for localized application and preference names]]
+- Earliest classified record in the tracked set (unreviewed): 2020-11-19 · Raycast · [[Changes/Raycast/2020-11-19-improved-searching-for-localized-application-and-preference-names|Improved searching for localized application and preference names]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

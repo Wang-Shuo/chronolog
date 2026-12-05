@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 6341bb17881c9b49362c4bcf00adc56334e5bc265ce4c9f22a13898e1c03688e
+machine_hash: ae411994befb7b8d74fc61f3adb301d69c9d4651460fd97d20a28f604e43f52a
 product: opencode
 product_name: OpenCode
 record:
@@ -42,8 +42,8 @@ record:
   title: Extensions Fix plugin installs from npm aliases and git URLs, including Windows…
   type: change
 related_changes:
-- '[[Changes/Claude Code/2026-04-04-remote-control-session-names-now-use-your-hostname-as-the-default-prefix-e-g-myh|Remote
-  Control session names now use your hostname as the default prefix…]]'
+- '[[Changes/GitHub Copilot CLI/2026-04-04-add-notification-hook-event-that-fires-asynchronously-on-shell-completion-permis|Add
+  notification hook event that fires asynchronously on shell completion…]]'
 - '[[Changes/OpenCode/2026-04-04-3-apps-and-integrations-changes-in-v1-3-15-1|3 Apps
   and Integrations changes in v1.3.15 + 1]]'
 - '[[Changes/GitHub Copilot CLI/2026-04-06-2-apps-and-integrations-changes-in-v1-0-19|2
@@ -59,6 +59,8 @@ type: change
 # Extensions Fix plugin installs from npm aliases and git URLs, including Windows…
 
 **OpenCode** · 2026-04-06 · [[Themes/apps-integrations|Apps and Integrations]] · [Official source](https://opencode.ai/changelog/v1.3.17) · from [[Releases/OpenCode/opencode-2026-04-06-v1-3-17-b9ca7e8d|v1.3.17 + 1]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,7 +89,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

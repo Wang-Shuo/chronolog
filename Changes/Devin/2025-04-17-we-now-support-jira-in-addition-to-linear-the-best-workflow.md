@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: a295e9091602a00901eedf77519fa96b20fa85210bf02dc80b9046588d9da0e9
+machine_hash: 9fa5e1f23e9fb0dc132220bb9dfe5c3c647cde736abfeec0dc497adf6523f1d7
 product: devin
 product_name: Devin
 record:
@@ -69,6 +69,8 @@ type: change
 # We now support **Jira**, in addition to Linear!
 
 **Devin** · 2025-04-17 · [[Themes/apps-integrations|Apps and Integrations]] · [Official source](https://docs.devin.ai/release-notes/2025) · from [[Releases/Devin/devin-2025-04-17-2025-04-17-e786bf58|Devin updates — 2025-04-17]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -101,7 +103,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

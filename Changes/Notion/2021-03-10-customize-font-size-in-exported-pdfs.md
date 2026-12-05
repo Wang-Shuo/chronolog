@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: cd3ce512bd13be06751ca2e7d61d68306e74c39be7333488e9927fc5558d9bf3
+machine_hash: 24f6656ca657df7d03f97483c96c20a9776a6eb578a2eee508ccd69ac7ce062d
 product: notion
 product_name: Notion
 record:
@@ -70,6 +70,8 @@ type: change
 # Customize font size in exported PDFs 🔍
 
 **Notion** · 2021-03-10 · [[Themes/file-data|Files and Data]] · Launch · [Official source](https://www.notion.com/releases/2021-03-10) · from [[Releases/Notion/notion-2021-03-10-https-www-notion-com-releases-2021-03-10-8743b25a|Organize your shared pages 🧹]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -101,7 +103,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-in-document-export-there-s-a-field-where-the-user-can-add-the-number-of-seconds|Timecode offset]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-in-document-export-there-s-a-field-where-the-user-can-add-the-number-of-seconds|Timecode offset]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

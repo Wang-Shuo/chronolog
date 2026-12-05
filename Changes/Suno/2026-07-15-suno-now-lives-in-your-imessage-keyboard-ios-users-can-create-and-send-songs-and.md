@@ -5,10 +5,10 @@ description: 'Suno · 2026-07-15 · Music Generation: Suno now lives in your iMe
   keyboard. iOS users can create and send songs and recipients can listen to your
   song…'
 diffusion:
-  first_in_tracked: '[[Changes/Descript/2019-12-18-makes-it-easier-to-work-with-music-at-the-top-of-a-composition|Drag
-    pinned tracks into negative time -]]'
+  first_in_tracked: '[[Changes/Descript/2022-06-02-replace-script-track|Replace script
+    track]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 2401
+  lag_days: 1504
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 68f1f2ff83d26bc75ea2460cc1beae7e0a324c0275bd403144dcbbf393ac3aad
+machine_hash: 90e1a796c1f9f4443939d470b8d1ad42962b9ee3e67f02b439bc80d89257f156
 product: suno
 product_name: Suno
 record:
@@ -69,6 +69,8 @@ type: change
 # Suno now lives in your iMessage keyboard. iOS users can create and send songs…
 
 **Suno** · 2026-07-15 · [[Themes/music-generation|Music Generation]] · [Official source](https://suno.com/release-notes/imessage-keyboard-integration) · from [[Releases/Suno/suno-2026-07-15-e-imessage-keyboard-integration-41329e1a|iMessage Keyboard Integration]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -100,7 +102,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-12-18 · Descript · [[Changes/Descript/2019-12-18-makes-it-easier-to-work-with-music-at-the-top-of-a-composition|Drag pinned tracks into negative time -]]
+- Earliest classified record in the tracked set (unreviewed): 2022-06-02 · Descript · [[Changes/Descript/2022-06-02-replace-script-track|Replace script track]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

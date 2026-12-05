@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: eed13103f707ead99cfddd3538533f433d73a29732b56cb94f8eb81f753ed696
+machine_hash: 0f0e6ea06a990ae0256ed1eb914f4b428af9c7226f49a1109c869caf91cda117
 product: cursor
 product_name: Cursor
 record:
@@ -62,6 +62,8 @@ type: change
 # @ folders: You can now use the @ symbol to reference specific folders!
 
 **Cursor** · 2023-11-27 · [[Themes/context-window|Context Window]] · [Official source](https://cursor.com/changelog/0-17-0) · from [[Releases/Cursor/cursor-2023-11-27-0-17-0-https-cursor-com-changelog-0-17-0-871d6ce3|Image Support, Interpreter Mode Beta, @ Folders]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -88,7 +90,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

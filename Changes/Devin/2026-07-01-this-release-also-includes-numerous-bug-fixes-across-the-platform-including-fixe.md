@@ -19,7 +19,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: e4687d64949aea4f7828d6b645ca5aa97eb2fdfda472fa291b2a27054fa522ad
+machine_hash: 8a735923d688015d10b5178199d8a38b5772c09fc08b7427ac73ee9f1d3ed8b9
 product: devin
 product_name: Devin
 record:
@@ -90,6 +90,8 @@ type: change
 # This release also includes numerous bug fixes across the platform
 
 **Devin** · 2026-07-01 · [[Themes/account-access|Account and Access]] · [Official source](https://docs.devin.ai/release-notes/2026) · from [[Releases/Devin/devin-2026-07-01-2026-07-01-070e4e1f|Devin updates — 2026-07-01]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -129,7 +131,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

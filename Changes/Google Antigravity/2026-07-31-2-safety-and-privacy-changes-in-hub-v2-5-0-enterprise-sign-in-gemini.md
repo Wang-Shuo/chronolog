@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 7562480768d8db6eb16de65eb774c6e390b21c3813b8cbbc39b20b8c3978d65f
+machine_hash: e9c3bcbfb73ad66cb69f45fe22da8fde71451a48864a1fd534e8900877648d69
 product: google-antigravity
 product_name: Google Antigravity
 record:
@@ -44,8 +44,7 @@ record:
   title: '2 Safety and Privacy changes in HUB v2.5.0 — Enterprise sign-in: Gemini…'
   type: change
 related_changes:
-- '[[Changes/OpenHands/2026-07-29-fix-revive-local-telemetry-consent-banner-by-malhotra5-in-https-github-com-openh|fix:
-  Revive local telemetry consent banner]]'
+- '[[Changes/Windsurf/2026-07-29-devin-desktop-9e1a9d|Devin Desktop]]'
 - '[[Changes/GitHub Copilot CLI/2026-07-30-5-safety-and-privacy-changes-in-v1-0-76|5
   Safety and Privacy changes in v1.0.76]]'
 - '[[Changes/GitHub Copilot CLI/2026-07-30-2-safety-and-privacy-changes-in-v1-0-77|2
@@ -61,6 +60,8 @@ type: change
 # 2 Safety and Privacy changes in HUB v2.5.0 — Enterprise sign-in: Gemini…
 
 **Google Antigravity** · 2026-07-31 · [[Themes/safety-privacy|Safety and Privacy]] · Digest · [Official source](https://antigravity.google/releases?tab=hub&version=2.5.0) · from [[Releases/Google Antigravity/google-antigravity-2026-07-31-rel-hub-2-5-0-d3956b02|HUB v2.5.0 — Enterprise sign-in: Gemini Enterprise accounts and Workforce Identity Federation]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -99,7 +100,7 @@ Source: https://antigravity.google/releases?tab=hub&version=2.5.0
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

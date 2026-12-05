@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: pricing
-machine_hash: c8c956ab6c0ab9d5d7fe0b457212f1322497ca54c2da00f458b576076f25c6ef
+machine_hash: 57d59f9fd884cac972cdca42f9d66a7f1ea2423197f7587791368e1d7e90e0fc
 product: cline
 product_name: Cline
 record:
@@ -60,6 +60,8 @@ type: change
 # adding redirectUrl to credits purchasing experience
 
 **Cline** · 2025-07-31 · [[Themes/pricing-model|Pricing Model]] · Pricing · [Official source](https://github.com/cline/cline/releases/tag/v3.20.3) · from [[Releases/Cline/cline-2025-07-31-v3-20-3-github-236462952-0ca11a50|v3.20.3]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -90,7 +92,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

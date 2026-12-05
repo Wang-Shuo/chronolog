@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: expansion
-machine_hash: d90c4e866dcfdbc1e29c00c37b668a88440449da5269ea288a1088b393f5f1fd
+machine_hash: e2fcfac1f25d7945a5976530bd3a7ab2ebb195519633558b79dd7eef198414b9
 product: heygen
 product_name: HeyGen
 record:
@@ -60,6 +60,8 @@ type: change
 # Available on: All plans
 
 **HeyGen** · 2026-03-31 · [[Themes/pricing-model|Pricing Model]] · Expansion · [Official source](https://heygen.noticeable.news/publications/enhance-any-video-to-4k-quality) · from [[Releases/HeyGen/heygen-2026-03-31-https-heygen-noticeable-news-publications-enhance-any-video-to-4-4a4556c2|Enhance any video to 4K quality]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -89,7 +91,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

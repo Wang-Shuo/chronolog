@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: bbd6663e21d7d23da39afcc13fefb30f906462b83035fc416800f122c0ebf035
+machine_hash: bde3508b3b117d51dec1c6b817d15003238f25839a3b9baf28e2850f5bb0f317
 product: replit
 product_name: Replit
 record:
@@ -63,6 +63,8 @@ type: change
 # Video Stack
 
 **Replit** · 2026-02-20 · [[Themes/image-generation|Image Generation]] · Launch · [Official source](https://docs.replit.com/updates/2026/02/20/changelog) · from [[Releases/Replit/replit-2026-02-20-2026-02-20-4b4b553e|Replit updates — 2026-02-20]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -93,7 +95,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-06-26 · Descript · [[Changes/Descript/2023-06-26-text-to-image-generation|Text-to-image generation]]
+- Earliest classified record in the tracked set (unreviewed): 2023-06-26 · Descript · [[Changes/Descript/2023-06-26-text-to-image-generation|Text-to-image generation]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

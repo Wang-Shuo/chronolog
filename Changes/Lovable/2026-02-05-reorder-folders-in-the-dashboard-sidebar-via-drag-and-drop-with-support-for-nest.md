@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 2538a357f78b9c5a7a1f41fc0ec080fa3395be685f38b6a741111d24a9748606
+machine_hash: 0a34e38b2c75a7488acda3df604ce6a7bb021c85cab42d810fcd4b9e0b5a11be
 product: lovable
 product_name: Lovable
 record:
@@ -63,6 +63,8 @@ type: change
 # Reorder folders in the dashboard sidebar via drag and drop, with support for nesting…
 
 **Lovable** · 2026-02-05 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://docs.lovable.dev/changelog) · from [[Releases/Lovable/lovable-2026-02-05-2026-02-05-46bfa67d|Lovable updates — 2026-02-05]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -94,7 +96,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

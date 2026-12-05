@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: b515c850aaef52f692fa4dbf7c55e5026a8d49cda3242d3769432a893824e35e
+machine_hash: 534e64bb29c7b32056773913890120ff7c619e6b7574e6c981df97fa0acec825
 product: opencode
 product_name: OpenCode
 record:
@@ -42,10 +42,10 @@ record:
   title: Core Improve snapshot performance by coalescing captures and avoiding repeated…
   type: change
 related_changes:
-- '[[Changes/Raycast/2026-10-28-2-reliability-and-performance-changes-in-raycast-windows-2-10|2
-  Reliability and Performance changes in Raycast windows 2.10]]'
-- '[[Changes/Raycast/2026-10-28-search-improved-performance-of-translation-queries|Search
-  : Improved performance of translation queries]]'
+- '[[Changes/Raycast/2026-10-28-ai-chat-long-chats-now-open-scroll-and-stream-replies-faster-while-using-less-me-e1c669|AI
+  Chat : Long chats now open, scroll, and stream replies faster while using less memory]]'
+- '[[Changes/LM Studio/2026-10-29-mac-added-maximum-memory-and-neural-engine-prefill-controls-for-splash-models|Mac
+  Added maximum-memory and Neural Engine Prefill controls for Splash models]]'
 - '[[Changes/Open WebUI/2026-10-29-2-reliability-and-performance-changes-in-v0-12-5|2
   Reliability and Performance changes in v0.12.5]]'
 source_release: '[[Releases/OpenCode/opencode-2026-10-29-v2-2-1-8378da57|opencode-2026-10-29-v2-2-1-8378da57]]'
@@ -59,6 +59,8 @@ type: change
 # Core Improve snapshot performance by coalescing captures and avoiding repeated…
 
 **OpenCode** · 2026-10-29 · [[Themes/reliability-performance|Reliability and Performance]] · [Official source](https://opencode.ai/changelog/v2.2.1) · from [[Releases/OpenCode/opencode-2026-10-29-v2-2-1-8378da57|v2.2.1]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -83,7 +85,7 @@ type: change
 - [[Changes/OpenCode/2026-10-29-5-developer-workflow-changes-in-v2-2-1|5 Developer Workflow changes in v2.2.1]] · Developer Workflow
 - [[Changes/OpenCode/2026-10-29-inspect-background-shells|Inspect Background Shells]] · Interface Experience
 - [[Changes/OpenCode/2026-10-29-5-apps-and-integrations-changes-in-v2-2-1|5 Apps and Integrations changes in v2.2.1]] · Apps and Integrations
-- [[Changes/OpenCode/2026-10-29-keep-working-toward-a-goal|Keep Working Toward a Goal]] · Mobile and Desktop
+- [[Changes/OpenCode/2026-10-29-keep-working-toward-a-goal|Keep Working Toward a Goal]] · Agent Mode
 - [[Changes/OpenCode/2026-10-29-core-offer-gpt-image-2-after-codex-sign-in-and-add-minimax-and-meta-muse-image-g|Core Offer GPT Image 2 after Codex sign-in and add MiniMax and Meta Muse image…]] · Image Generation
 - [[Changes/OpenCode/2026-10-29-opencode-ai-provider-removals-and-renames|opencode/ai provider removals and renames]] · Mobile and Desktop
 - [[Changes/OpenCode/2026-10-29-core-add-responses-api-support-for-openrouter-digitalocean-and-venice-including|Core Add Responses API support for OpenRouter, DigitalOcean, and Venice, including…]] · Other changes
@@ -99,7 +101,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

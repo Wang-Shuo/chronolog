@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: e820088f8910cc5ac5e1c5b9daadd38d7b8523cc9245572fd0d3c82e905b4f9b
+machine_hash: 50050feddf8c71c937c8c446c6f811fa4243c7800d6ff92c455dea064d4abdf7
 product: cursor
 product_name: Cursor
 record:
@@ -64,6 +64,8 @@ type: change
 # 2 Model Support changes in CLI Improvements and Mermaid ASCII…
 
 **Cursor** · 2026-02-18 · [[Themes/model-support|Model Support]] · Digest · [Official source](https://cursor.com/changelog/cli-feb-18-2026) · from [[Releases/Cursor/cursor-2026-02-18-cli-improvements-and-mermaid-ascii-diagrams-https-cursor-com-cha-a75d36c7|CLI Improvements and Mermaid ASCII Diagrams]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -97,13 +99,13 @@ Source: https://cursor.com/changelog/cli-feb-18-2026
 ## Nearby in Model Support
 
 - Earlier: 2026-02-18 · Codex CLI · [[Changes/Codex CLI/2026-02-18-2-model-support-changes-in-rust-v0-104-0|2 Model Support changes in rust-v0.104.0]]
-- Later: 2026-02-18 · Gemini CLI · [[Changes/Gemini CLI/2026-02-18-11-model-support-changes-in-v0-29-0|11 Model Support changes in v0.29.0]]
+- Later: 2026-02-18 · Midjourney · [[Changes/Midjourney/2026-02-18-please-note|Please Note]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 14ea3bfffa7dd36c1221997e9b041a53bcf27f307dc3c3cdcda4105bd1b7cd74
+machine_hash: 370501512b01902b1dfa46ce1c01654ae139a551fdff648b88d70bb58f9b0906
 product: raycast
 product_name: Raycast
 record:
@@ -51,9 +51,9 @@ record:
   title: File Search
   type: change
 related_changes:
+- '[[Changes/Notion/2020-07-28-reduced-animation-speed-for-hover-states-in-the-web-and-desktop-apps-to-make-the|Reduced
+  animation speed for hover states in the web and desktop apps to make the app…]]'
 - '[[Changes/Raycast/2020-08-03-jira-extension|Jira Extension]]'
-- '[[Changes/Raycast/2020-08-03-improvement-better-performance-and-indexing-of-the-root-search-including-a-smart|Improvement:
-  Better performance and indexing of the root search, including a smarter…]]'
 - '[[Changes/Raycast/2020-08-03-it-s-about-time-for-a-new-version-of-raycast-we-ve-rebuilt-the-app-to-make-it-fa|It’s
   about time for a new version of Raycast]]'
 source_release: '[[Releases/Raycast/raycast-2020-08-03-macos-v1-0-22-6-8a8fc10c|raycast-2020-08-03-macos-v1-0-22-6-8a8fc10c]]'
@@ -67,6 +67,8 @@ type: change
 # File Search
 
 **Raycast** · 2020-08-03 · [[Themes/reliability-performance|Reliability and Performance]] · Launch · [Official source](https://www.raycast.com/changelog/macos-v1/0-22-6) · from [[Releases/Raycast/raycast-2020-08-03-macos-v1-0-22-6-8a8fc10c|Raycast macos-v1 0.22.6]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -83,8 +85,8 @@ type: change
 - [[Changes/Raycast/2020-08-03-preferences|Preferences]] · Interface Experience
 - [[Changes/Raycast/2020-08-03-new-store-your-email-address-in-the-send-feedback-command-less-typing-for-you-mo|New: Store your email address in the Send Feedback command]] · Developer Workflow
 - [[Changes/Raycast/2020-08-03-clipboard-history|Clipboard History]] · Developer Workflow
-- [[Changes/Raycast/2020-08-03-new-the-update-flow-got-nicely-integrated-in-raycast-new-updates-show-up-on-the|New: The update flow got nicely integrated in Raycast]] · Developer Workflow
-- [[Changes/Raycast/2020-08-03-improvement-better-performance-and-indexing-of-the-root-search-including-a-smart|Improvement: Better performance and indexing of the root search, including a smarter…]] · Reliability and Performance
+- [[Changes/Raycast/2020-08-03-new-the-update-flow-got-nicely-integrated-in-raycast-new-updates-show-up-on-the|New: The update flow got nicely integrated in Raycast]] · Interface Experience
+- [[Changes/Raycast/2020-08-03-improvement-better-performance-and-indexing-of-the-root-search-including-a-smart|Improvement: Better performance and indexing of the root search, including a smarter…]] · Interface Experience
 - [[Changes/Raycast/2020-08-03-it-s-about-time-for-a-new-version-of-raycast-we-ve-rebuilt-the-app-to-make-it-fa|It’s about time for a new version of Raycast]] · Reliability and Performance
 - [[Changes/Raycast/2020-08-03-powerful-calculator|Powerful Calculator]] · Pricing Model
 - [[Changes/Raycast/2020-08-03-system-commands|System Commands]] · Mobile and Desktop
@@ -101,7 +103,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: dc91644d196bb102f57cfb29cfad6a6049998db16ab7b021a6b18ae4efa6fc58
+machine_hash: 045aa86d62a2eb1bd20f96be4d17d470bf0ffd57159a1dcb108bd76ed50b1fdd
 product: ollama
 product_name: Ollama
 record:
@@ -43,10 +43,10 @@ record:
     publish…'
   type: change
 related_changes:
+- '[[Changes/Runway/2026-08-03-every-live-routed-request-is-now-recorded-so-you-can-see-which-model-your-model|Model
+  Router Routing History]]'
 - '[[Changes/Claude Code/2026-08-04-3-model-support-changes-in-v2-1-221|3 Model Support
   changes in v2.1.221]]'
-- '[[Changes/Claude Code/2026-08-04-improved-the-refusal-when-claude-tries-to-invoke-a-skill-with-disable-model-invo|Improved
-  the refusal when Claude tries to invoke a skill with disable-model-invocation]]'
 - '[[Changes/Kimi Code/2026-08-04-fall-back-to-the-built-in-models-dev-catalog-snapshot-when-the-public-catalog-is|Fall
   back to the built-in models.dev catalog snapshot when the public catalog…]]'
 source_release: '[[Releases/Ollama/ollama-2026-08-04-v0-32-6-github-365064807-43cc54ab|ollama-2026-08-04-v0-32-6-github-365064807-43cc54ab]]'
@@ -60,6 +60,8 @@ type: change
 # `ollama run kimi-k3` now offers `kimi-k3:cloud` for cloud-only models that publish…
 
 **Ollama** · 2026-08-04 · [[Themes/model-support|Model Support]] · [Official source](https://github.com/ollama/ollama/releases/tag/v0.32.6) · from [[Releases/Ollama/ollama-2026-08-04-v0-32-6-github-365064807-43cc54ab|v0.32.6]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,7 +89,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

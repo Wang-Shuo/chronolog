@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: a171bdeedaf6dd4b665a8db1494948f3a363d69c43c8c3ea78e134f16b9c5bbf
+machine_hash: f38bc7b4f551f712d145c56787be8d7fbd54549ab00202b3bb7f409df504d917
 product: replit
 product_name: Replit
 record:
@@ -64,6 +64,8 @@ type: change
 # SOC 2 Type II certification
 
 **Replit** · 2025-08-22 · [[Themes/safety-privacy|Safety and Privacy]] · Launch · [Official source](https://docs.replit.com/updates/2025/08/22/changelog) · from [[Releases/Replit/replit-2025-08-22-2025-08-22-b06c1525|Replit updates — 2025-08-22]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -75,7 +77,7 @@ type: change
 <!-- chronolog:begin region="context" -->
 ## Also in this release
 
-- [[Changes/Replit/2025-08-22-multiple-sso-providers-for-enterprise|Multiple SSO providers for Enterprise]] · Enterprise and Administration
+- [[Changes/Replit/2025-08-22-multiple-sso-providers-for-enterprise|Multiple SSO providers for Enterprise]] · Account and Access
 - [[Changes/Replit/2025-08-22-teams-and-enterprise|Teams and Enterprise]] · Enterprise and Administration
 <!-- chronolog:end -->
 
@@ -89,7 +91,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

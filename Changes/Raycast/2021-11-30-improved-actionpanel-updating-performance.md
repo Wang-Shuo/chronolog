@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 6c63e337190b0d0b8385b68c6a17b4789da5e0d339e08acdff7c027e82b908ba
+machine_hash: 7ba5f8e8b161b062395a0129fba295e6d3648079c4908ea8e83fb5b660d41c9c
 product: raycast
 product_name: Raycast
 record:
@@ -40,12 +40,12 @@ record:
   title: Improved ActionPanel updating performance
   type: change
 related_changes:
-- '[[Changes/Raycast/2021-09-10-improved-performance-in-the-root-search|Improved performance
-  in the root search]]'
+- '[[Changes/Descript/2021-09-03-improved-speed-of-uploaded-files-to-descript-servers|Improved
+  speed of uploaded files to Descript servers]]'
+- "[[Changes/Notion/2021-09-08-pages-load-faster-on-android|Pages load faster on Android
+  \U0001F4C8]]"
 - '[[Changes/Notion/2021-09-21-pages-with-large-images-now-load-faster-on-mobile|Pages
   with large images now load faster on mobile]]'
-- '[[Changes/Raycast/2021-09-23-new-applications-now-appear-faster-in-the-root-search|New
-  applications now appear faster in the root search]]'
 source_release: '[[Releases/Raycast/raycast-2021-11-30-macos-v1-1-26-0-49ca1b70|raycast-2021-11-30-macos-v1-1-26-0-49ca1b70]]'
 source_type: raycast_changelog
 theme: reliability-performance
@@ -57,6 +57,8 @@ type: change
 # Improved ActionPanel updating performance
 
 **Raycast** · 2021-11-30 · [[Themes/reliability-performance|Reliability and Performance]] · [Official source](https://www.raycast.com/changelog/macos-v1/1-26-0) · from [[Releases/Raycast/raycast-2021-11-30-macos-v1-1-26-0-49ca1b70|Raycast macos-v1 1.26.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -79,14 +81,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Reliability and Performance
 
-- Earlier: 2021-09-23 · Raycast · [[Changes/Raycast/2021-09-23-new-applications-now-appear-faster-in-the-root-search|New applications now appear faster in the root search]]
+- Earlier: 2021-09-21 · Notion · [[Changes/Notion/2021-09-21-pages-with-large-images-now-load-faster-on-mobile|Pages with large images now load faster on mobile]]
 - Later: 2022-01-12 · Raycast · [[Changes/Raycast/2022-01-12-performance-significantly-increased-startup-speed-for-those-with-links-on-the-ap|Performance: Significantly increased startup speed for those with links…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

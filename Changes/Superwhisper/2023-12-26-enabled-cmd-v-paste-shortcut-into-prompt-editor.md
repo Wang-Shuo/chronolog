@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 627cd00b1a99245322bb2f293b30bc817433656cd7f234788e9b307e179fca46
+machine_hash: d47ab283ae0bd3ebeb65c232439a7e4cc78e7dac1c232f74dbbccac24638d758
 product: superwhisper
 product_name: Superwhisper
 record:
@@ -56,6 +56,8 @@ type: change
 # Enabled cmd + v paste shortcut into prompt editor
 
 **Superwhisper** · 2023-12-26 · [[Themes/editor-experience|Editor Experience]] · [Official source](https://superwhisper.com/changelog?platform=macos) · from [[Releases/Superwhisper/superwhisper-2023-12-26-macos-1-19-18-6fad197c|Superwhisper macOS 1.19.18]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -78,7 +80,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

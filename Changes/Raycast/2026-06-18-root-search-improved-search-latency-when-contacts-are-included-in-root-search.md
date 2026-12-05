@@ -1,23 +1,23 @@
 ---
 card_id: raycast-2026-06-18-aaa5ad
 date: '2026-06-18'
-description: 'Raycast · 2026-06-18 · Reliability and Performance: Root Search : Improved
+description: 'Raycast · 2026-06-18 · Interface Experience: Root Search : Improved
   search latency when Contacts are included in root search'
 diffusion:
-  first_in_tracked: '[[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening
-    Projects is now much faster]]'
+  first_in_tracked: '[[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed
+    Sidebar]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 2768
+  lag_days: 2622
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
-  theme: reliability-performance
+  theme: interface-experience
   tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 938fc5faaeac3202c6082cf58a69ffe6bda8fc18c9428517f14d66ab6dbf88f4
+machine_hash: d642d36ea13755306c5998b3a03545037b22d99c217c7300225f8ab6c1e93e39
 product: raycast
 product_name: Raycast
 record:
@@ -38,20 +38,21 @@ record:
   slug: root-search-improved-search-latency-when-contacts-are-included-in-root-search
   source_release: raycast-2026-06-18-macos-0-65-41c69c73
   source_type: raycast_changelog
-  theme: reliability-performance
+  theme: interface-experience
+  theme_resolution: semantic-boundary-review-v1
   title: 'Root Search : Improved search latency when Contacts are included in root
     search'
   type: change
 related_changes:
-- '[[Changes/Wispr Flow/2026-06-17-smarter-faster-backspace-ios|Smarter, Faster Backspace
-  (iOS)]]'
-- '[[Changes/ChatGPT/2026-06-18-easier-conversation-sharing-sharing-a-conversation-is-now-faster-with-a-one-clic|Easier
-  conversation sharing]]'
-- '[[Changes/Raycast/2026-06-18-introducing-in-place-behavior-for-custom-commands-in-raycast-choose-whether-to-o|Introducing
-  in-place behavior for custom commands in Raycast]]'
+- '[[Changes/Kimi Code/2026-06-18-2-interface-experience-changes-in-kimi-code-0-18-0|2
+  Interface Experience changes in Kimi Code 0.18.0]]'
+- '[[Changes/Raycast/2026-06-18-2-interface-experience-changes-in-raycast-macos-0-65|2
+  Interface Experience changes in Raycast macos 0.65]]'
+- '[[Changes/Raycast/2026-06-18-hud-windows-no-longer-appear-in-alt-tab-menu-selection|HUD
+  : windows no longer appear in Alt+Tab menu selection]]'
 source_release: '[[Releases/Raycast/raycast-2026-06-18-macos-0-65-41c69c73|raycast-2026-06-18-macos-0-65-41c69c73]]'
 source_type: raycast_changelog
-theme: reliability-performance
+theme: interface-experience
 title: 'Root Search : Improved search latency when Contacts are included in root search'
 type: change
 ---
@@ -59,7 +60,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # Root Search : Improved search latency when Contacts are included in root search
 
-**Raycast** · 2026-06-18 · [[Themes/reliability-performance|Reliability and Performance]] · [Official source](https://www.raycast.com/changelog/macos/0-65) · from [[Releases/Raycast/raycast-2026-06-18-macos-0-65-41c69c73|Raycast macos 0.65]]
+**Raycast** · 2026-06-18 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://www.raycast.com/changelog/macos/0-65) · from [[Releases/Raycast/raycast-2026-06-18-macos-0-65-41c69c73|Raycast macos 0.65]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -81,16 +84,16 @@ type: change
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Reliability and Performance
+## Nearby in Interface Experience
 
-- Earlier: 2026-06-18 · ChatGPT · [[Changes/ChatGPT/2026-06-18-easier-conversation-sharing-sharing-a-conversation-is-now-faster-with-a-one-clic|Easier conversation sharing]]
-- Later: 2026-06-18 · Raycast · [[Changes/Raycast/2026-06-18-core-improve-pasting-action-reliability-and-performance|Core: improve pasting action reliability and performance]]
+- Earlier: 2026-06-18 · Raycast · [[Changes/Raycast/2026-06-18-hud-windows-no-longer-appear-in-alt-tab-menu-selection|HUD : windows no longer appear in Alt+Tab menu selection]]
+- Later: 2026-06-19 · Claude Code · [[Changes/Claude Code/2026-06-19-added-config-help-to-list-all-available-shorthand-keys-for-config-key-value|Added /config --help to list all available shorthand keys for /config key=value]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

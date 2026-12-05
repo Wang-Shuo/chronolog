@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: d054f869e64841db5237ddb0f137ba528856567cb979fb00914f0c5c9f6b3af9
+machine_hash: 4b02ef6cba6967e274ff17a087b116f2df62bff73c467fe5883d6c852de17017
 product: gamma
 product_name: Gamma
 record:
@@ -48,12 +48,12 @@ record:
   title: Making edits just got easier!
   type: change
 related_changes:
-- '[[Changes/Descript/2025-02-25-descript-version-109-features-two-important-changes-to-terminology-that-coincide|Descript
-  Version 109 features two important changes to terminology that coincide…]]'
 - '[[Changes/Descript/2025-02-26-and-tying-all-of-these-changes-together-we-ve-added-a-new-layout-picker-https-he|And
   tying all of these changes together, we’ve added a new Layout…]]'
 - '[[Changes/LM Studio/2025-03-03-new-advanced-speculative-decoding-parameters-behind-all-toggle-in-chat-sidebar|New:
   Advanced speculative decoding parameters behind "All" toggle in chat sidebar]]'
+- '[[Changes/AnythingLLM/2025-03-04-new-thinking-agent-animation-ui-by-shatfield4-in-https-github-com-mintplex-labs|New
+  thinking/agent animation + UI]]'
 source_release: '[[Releases/Gamma/gamma-2025-03-05-67bcf7507957f25a122606e2-47744809|gamma-2025-03-05-67bcf7507957f25a122606e2-47744809]]'
 source_type: gamma_changelog
 theme: interface-experience
@@ -65,6 +65,8 @@ type: change
 # Making edits just got easier!
 
 **Gamma** · 2025-03-05 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://ideas.gamma.app/changelog/right-click-menu-for-images) · from [[Releases/Gamma/gamma-2025-03-05-67bcf7507957f25a122606e2-47744809|Right-click menu for images]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,14 +88,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Interface Experience
 
-- Earlier: 2025-03-03 · LM Studio · [[Changes/LM Studio/2025-03-03-new-advanced-speculative-decoding-parameters-behind-all-toggle-in-chat-sidebar|New: Advanced speculative decoding parameters behind "All" toggle in chat sidebar]]
+- Earlier: 2025-03-04 · AnythingLLM · [[Changes/AnythingLLM/2025-03-04-new-thinking-agent-animation-ui-by-shatfield4-in-https-github-com-mintplex-labs|New thinking/agent animation + UI]]
 - Later: 2025-03-10 · Aider · [[Changes/Aider/2025-03-10-https-aider-chat-history-html|(source link)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

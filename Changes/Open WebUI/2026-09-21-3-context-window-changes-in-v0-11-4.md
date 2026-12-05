@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 9e28cdb632d43b1c4b5dfe71b6091ec4fa1a0edbcc8d7b9c1f680846771ab2c4
+machine_hash: b23b00362216e9d5f2ef5c35f20bfe5e903814e82ba19f79424721b4df75d5ac
 product: open-webui
 product_name: Open WebUI
 record:
@@ -54,10 +54,10 @@ record:
   title: 3 Context Window changes in v0.11.4
   type: change
 related_changes:
+- '[[Changes/Cline/2026-09-17-long-tasks-now-compact-when-they-actually-need-to-rather-than-running-out-of-roo|Long
+  tasks now compact when they actually need to rather than running out of room]]'
 - '[[Changes/Lovable/2026-09-18-type-or-to-add-context-and-skills-where-you-type|Type
   @ or / to add context and skills where you type]]'
-- '[[Changes/OpenClaw/2026-09-19-20-context-window-changes-in-v2026-9-5|20 Context
-  Window changes in v2026.9.5]]'
 - '[[Changes/Devin/2026-09-21-rotate-bitbucket-data-center-tokens|Rotate Bitbucket
   Data Center Tokens]]'
 source_release: '[[Releases/Open WebUI/open-webui-2026-09-21-v0-11-4-github-393232555-90de9130|open-webui-2026-09-21-v0-11-4-github-393232555-90de9130]]'
@@ -71,6 +71,8 @@ type: change
 # 3 Context Window changes in v0.11.4
 
 **Open WebUI** · 2026-09-21 · [[Themes/context-window|Context Window]] · Digest · [Official source](https://github.com/open-webui/open-webui/releases/tag/v0.11.4) · from [[Releases/Open WebUI/open-webui-2026-09-21-v0-11-4-github-393232555-90de9130|v0.11.4]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -118,7 +120,7 @@ Source: https://github.com/open-webui/open-webui/releases/tag/v0.11.4
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

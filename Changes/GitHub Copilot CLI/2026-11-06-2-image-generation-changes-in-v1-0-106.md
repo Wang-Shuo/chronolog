@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 9cd5336f357a93c0a552728758d159ba165efbcd493b9e111e3fc9f6764d6503
+machine_hash: 9cb3112df0245205a490239cd90f2e5b25a0043e9d2540cedbaf080fa6c94b78
 product: github-copilot-cli
 product_name: GitHub Copilot CLI
 record:
@@ -43,12 +43,12 @@ record:
   title: 2 Image Generation changes in v1.0.106
   type: change
 related_changes:
-- '[[Changes/OpenCode/2026-10-29-core-associated-image-generation-notices-with-the-correct-background-job|Core
-  Associated image-generation notices with the correct background job]]'
 - '[[Changes/OpenCode/2026-10-29-core-offer-gpt-image-2-after-codex-sign-in-and-add-minimax-and-meta-muse-image-g|Core
   Offer GPT Image 2 after Codex sign-in and add MiniMax and Meta Muse image…]]'
 - '[[Changes/OpenClaw/2026-11-03-image-generation-and-editing-now-reject-invalid-size-and-shape-options-before-co|Image
   generation and editing now reject invalid size and shape options before…]]'
+- '[[Changes/Recraft/2026-11-05-generate-at-1k-or-2k-then-edit-upscale-or-vectorize-right-on-your-project-canvas|Generate
+  at 1K or 2K, then edit, upscale, or vectorize right on your project canvas]]'
 source_release: '[[Releases/GitHub Copilot CLI/github-copilot-cli-2026-11-06-v1-0-106-github-435988160-ec5b15d4|github-copilot-cli-2026-11-06-v1-0-106-github-435988160-ec5b15d4]]'
 source_type: github_releases
 theme: image-generation
@@ -60,6 +60,8 @@ type: change
 # 2 Image Generation changes in v1.0.106
 
 **GitHub Copilot CLI** · 2026-11-06 · [[Themes/image-generation|Image Generation]] · Digest · [Official source](https://github.com/github/copilot-cli/releases/tag/v1.0.106) · from [[Releases/GitHub Copilot CLI/github-copilot-cli-2026-11-06-v1-0-106-github-435988160-ec5b15d4|1.0.106]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -100,13 +102,13 @@ Source: https://github.com/github/copilot-cli/releases/tag/v1.0.106
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Image Generation
 
-- Earlier: 2026-11-03 · OpenClaw · [[Changes/OpenClaw/2026-11-03-image-generation-and-editing-now-reject-invalid-size-and-shape-options-before-co|Image generation and editing now reject invalid size and shape options before…]]
+- Earlier: 2026-11-05 · Recraft · [[Changes/Recraft/2026-11-05-generate-at-1k-or-2k-then-edit-upscale-or-vectorize-right-on-your-project-canvas|Generate at 1K or 2K, then edit, upscale, or vectorize right on your project canvas]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-06-26 · Descript · [[Changes/Descript/2023-06-26-text-to-image-generation|Text-to-image generation]]
+- Earliest classified record in the tracked set (unreviewed): 2023-06-26 · Descript · [[Changes/Descript/2023-06-26-text-to-image-generation|Text-to-image generation]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

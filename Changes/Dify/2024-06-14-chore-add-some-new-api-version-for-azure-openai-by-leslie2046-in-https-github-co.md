@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 8b200312b2947d465aa2816a8f72deed0c030a731a5197bcd05c7817be3d685e
+machine_hash: dfce209609e5253443052a10f4599f08f6fcfb3ad0f688176eeed7919561e661
 product: dify
 product_name: Dify
 record:
@@ -62,6 +62,8 @@ type: change
 # chore:add some new api version for azure openai
 
 **Dify** · 2024-06-14 · [[Themes/apps-integrations|Apps and Integrations]] · [Official source](https://github.com/langgenius/dify/releases/tag/0.6.11) · from [[Releases/Dify/dify-2024-06-14-0-6-11-github-160555165-620e243a|v0.6.11]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -95,7 +97,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: f3ca1aa017b763f41c3d29228de7c61e6e3e104b61af978577d2f715b988403f
+machine_hash: 1a80d704e2e5369e139c8a97427e3714edf56e7a882590060680bd384beeb066
 product: cursor
 product_name: Cursor
 record:
@@ -58,6 +58,8 @@ type: change
 # Switch between teams that you belong to directly in the app
 
 **Cursor** · 2026-07-29 · [[Themes/collaboration|Collaboration]] · [Official source](https://cursor.com/changelog/ipad) · from [[Releases/Cursor/cursor-2026-07-29-cursor-now-on-ipad-https-cursor-com-changelog-ipad-d2eeee4c|Cursor, now on iPad]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,7 +88,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
+- Earliest classified record in the tracked set (unreviewed): 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

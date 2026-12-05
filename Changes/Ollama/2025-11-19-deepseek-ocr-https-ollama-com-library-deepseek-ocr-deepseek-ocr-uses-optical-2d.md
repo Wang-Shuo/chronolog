@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: e7c0c7abdce56abe62d350faade6a42fbe07d82891f2bb22d6af3de498010362
+machine_hash: a79dddbfb187fa81cd45327b37b33a51a134d1a05722ef680165c90a6b929e00
 product: ollama
 product_name: Ollama
 record:
@@ -73,6 +73,8 @@ type: change
 # [DeepSeek-OCR](https://ollama.com/library/deepseek-ocr): DeepSeek-OCR uses optical…
 
 **Ollama** · 2025-11-19 · [[Themes/file-data|Files and Data]] · [Official source](https://github.com/ollama/ollama/releases/tag/v0.13.0) · from [[Releases/Ollama/ollama-2025-11-19-v0-13-0-github-263513243-ba692e80|v0.13.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -99,7 +101,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-in-document-export-there-s-a-field-where-the-user-can-add-the-number-of-seconds|Timecode offset]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-in-document-export-there-s-a-field-where-the-user-can-add-the-number-of-seconds|Timecode offset]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 8d6140826d59bbc0931ea1990bfb817b6c7832bf071f328a912404896533efb0
+machine_hash: 4c8c44ab909280ce711cb934f4750f669693cffd2dce6d5b8d61db6ea330baa6
 product: descript
 product_name: Descript
 record:
@@ -59,6 +59,8 @@ type: change
 # Added tooltip to the transcription confirmation modal that makes it more clear how…
 
 **Descript** · 2021-08-10 · [[Themes/voice|Voice and Audio]] · [Official source](https://feedback.descript.com/changelog/version-20-release) · from [[Releases/Descript/descript-2021-08-10-6390c9ba4a4a0d64fa5644ec-d10babc5|Version 20 Release]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -88,7 +90,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

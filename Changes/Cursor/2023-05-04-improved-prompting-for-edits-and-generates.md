@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: e6f9c91027886fc060974185d7cb19cb90ce19917bbcc9a6f1ee162fb70342b8
+machine_hash: 8a2bdce58922978453e8631eb293a39d3c3d7954aa2a58b600d548931cc66811
 product: cursor
 product_name: Cursor
 record:
@@ -42,8 +42,8 @@ record:
   title: Improved prompting for edits and generates
   type: change
 related_changes:
-- '[[Changes/Descript/2023-04-17-drawer-resizing-the-media-library-and-composition-drawers-are-now-freely-resizab|Drawer
-  resizing: The Media Library and Composition Drawers are now freely…]]'
+- '[[Changes/Synthesia/2023-04-19-you-can-now-control-the-volume-of-music-and-videos-files-in-studio|AUDIO
+  controls are here!]]'
 - '[[Changes/Raycast/2023-04-28-quick-ai-beta|Quick AI Beta]]'
 - '[[Changes/Cursor/2023-04-29-experimental-support-for-multi-file-diffs|Experimental
   support for multi-file diffs]]'
@@ -58,6 +58,8 @@ type: change
 # Improved prompting for edits and generates
 
 **Cursor** · 2023-05-04 · [[Themes/editor-experience|Editor Experience]] · [Official source](https://cursor.com/changelog/0-2-9) · from [[Releases/Cursor/cursor-2023-05-04-0-2-9-https-cursor-com-changelog-0-2-9-fbb1587c|Enhanced Features & Improvements (2023-05-04)]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -85,7 +87,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

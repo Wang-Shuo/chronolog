@@ -7,7 +7,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: d79d8ed0d20706d5974e4203bc46b9b0d51b44ba5e2712539b48890da539360e
+machine_hash: 00e607bde4fc3e2f3523bf084aa4503010f6cff5ad8d72000e44291a09ad234f
 product: v0
 product_name: v0
 record:
@@ -131,7 +131,7 @@ Source: https://v0.app/changelog#2026-06-19
 ## Also in this release
 
 - [[Changes/v0/2026-06-19-responding-to-an-agent-prompt-for-an-environment-variable-permission-question-or|Responding to an agent prompt for an environment variable, permission, question…]] · Safety and Privacy
-- [[Changes/v0/2026-06-19-annotations-mode-lets-you-click-elements-in-the-preview-to-drop-numbered-comment|Annotations mode lets you click elements in the preview to drop numbered comments…]] · Agent Mode
+- [[Changes/v0/2026-06-19-annotations-mode-lets-you-click-elements-in-the-preview-to-drop-numbered-comment|Annotations mode lets you click elements in the preview to drop numbered comments…]] · Interface Experience
 - [[Changes/v0/2026-06-19-removed-the-enhance-prompt-button-from-the-composer-since-the-models-ask-clarify|Removed the Enhance Prompt button from the composer, since the models ask clarifying…]] · Model Support
 - [[Changes/v0/2026-06-19-anonymous-users-opening-a-shared-or-public-chat-are-no-longer-redirected-to-sign|Anonymous users opening a shared or public chat are no longer redirected to sign…]] · Account and Access
 - [[Changes/v0/2026-06-19-inspect-on-vercel-and-analytics-stay-disabled-until-a-deployment-has-an-inspecto|Inspect on Vercel and Analytics stay disabled until a deployment has an inspector…]] · Editor Experience

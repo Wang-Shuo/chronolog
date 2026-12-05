@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: e692a030128b5d609d559d171c7c3d068fa653a948ca034473ca196295d72fa8
+machine_hash: 3679b42273b80a6e0d869e09f830e4639c59cc5268d0448b7e4b157421566cd8
 product: lovable
 product_name: Lovable
 record:
@@ -61,10 +61,10 @@ record:
   title: Chat with Lovable in Slack
   type: change
 related_changes:
-- '[[Changes/Devin/2026-08-26-smarter-mention-routing-in-slack-threads|Smarter @mention
-  Routing in Slack Threads]]'
 - '[[Changes/Devin/2026-08-26-default-working-org-for-slack-channel-sessions|Default
   Working Org for Slack Channel Sessions]]'
+- '[[Changes/Lovable/2026-08-26-add-your-app-to-slack-as-an-agent|Add your app to
+  Slack as an agent]]'
 - '[[Changes/Lovable/2026-08-26-connect-github-api-by-signing-in-with-your-github-account|Connect
   GitHub API by signing in with your GitHub account]]'
 source_release: '[[Releases/Lovable/lovable-2026-08-26-2026-08-26-bad08262|lovable-2026-08-26-2026-08-26-bad08262]]'
@@ -78,6 +78,8 @@ type: change
 # Chat with Lovable in Slack
 
 **Lovable** · 2026-08-26 · [[Themes/apps-integrations|Apps and Integrations]] · Launch · [Official source](https://docs.lovable.dev/changelog) · from [[Releases/Lovable/lovable-2026-08-26-2026-08-26-bad08262|Lovable updates — 2026-08-26]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -93,7 +95,7 @@ type: change
 <!-- chronolog:begin region="context" -->
 ## Also in this release
 
-- [[Changes/Lovable/2026-08-26-add-your-app-to-slack-as-an-agent|Add your app to Slack as an agent]] · Agent Mode
+- [[Changes/Lovable/2026-08-26-add-your-app-to-slack-as-an-agent|Add your app to Slack as an agent]] · Apps and Integrations
 - [[Changes/Lovable/2026-08-26-record-who-is-behind-each-commit-lovable-pushes|Record who is behind each commit Lovable pushes]] · Enterprise and Administration
 - [[Changes/Lovable/2026-08-26-connect-github-api-by-signing-in-with-your-github-account|Connect GitHub API by signing in with your GitHub account]] · Apps and Integrations
 - [[Changes/Lovable/2026-08-26-lovable-works-up-to-10-hours-on-a-single-message|Lovable works up to 10 hours on a single message]] · Pricing Model
@@ -113,7 +115,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

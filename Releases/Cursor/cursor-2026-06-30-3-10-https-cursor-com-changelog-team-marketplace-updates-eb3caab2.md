@@ -2,8 +2,8 @@
 changes_count: 3
 date: '2026-06-30'
 description: 'Cursor release MCPs and Organizations in Team Marketplaces on 2026-06-30:
-  3 tracked changes across Collaboration'
-machine_hash: 540e0dc77d72eb9da3fe8882e4025ac9ac16e33d1eef5f95ae78e1c4050da63b
+  3 tracked changes across Collaboration, Apps and Integrations'
+machine_hash: 2c9142b3036e9611bf797c73780bc8f805b963346ed0c24d5e6ed41342177742
 product: cursor
 product_name: Cursor
 record:
@@ -44,7 +44,7 @@ Tracked 3 cards from 7 candidate lines.
 
 ## Change Cards
 <!-- chronolog:begin region="cards" -->
-- [[Changes/Cursor/2026-06-30-team-mcps-in-team-marketplaces-27f9ef|Team MCPs in team marketplaces]] · Collaboration · Launch
+- [[Changes/Cursor/2026-06-30-team-mcps-in-team-marketplaces-27f9ef|Team MCPs in team marketplaces]] · Apps and Integrations · Launch
 - [[Changes/Cursor/2026-06-30-marketplace-access-by-organization-group-a2cf9b|Marketplace access by organization group]] · Collaboration · Launch
 - [[Changes/Cursor/2026-06-30-we-ve-expanded-team-marketplaces-to-support-team-mcps-and-organization-groups|Cursor expands team marketplaces to support Team MCPs and organization groups]] · Collaboration
 <!-- chronolog:end -->

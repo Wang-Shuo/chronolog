@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 214ea06f965a891015e2ca2fba8b653c70be6100333aa4849d7b016e0983c345
+machine_hash: 7d028117e4f9e0ed531bd46a9eda9c5120d9e41d58c426fd09aa4146b1628b31
 product: codex-cli
 product_name: Codex CLI
 record:
@@ -64,9 +64,10 @@ record:
   title: 13 Apps and Integrations changes in rust-v0.158.0
   type: change
 related_changes:
+- '[[Changes/Replit/2026-09-25-build-and-test-airwallex-integrations|Build and test
+  Airwallex integrations]]'
 - '[[Changes/Replit/2026-09-25-create-replit-apps-through-muse|Create Replit apps
   through Muse]]'
-- '[[Changes/Replit/2026-09-25-build-apps-for-meta-devices|Build apps for Meta devices]]'
 - '[[Changes/Claude Code/2026-09-28-8-apps-and-integrations-changes-in-v2-1-284|8
   Apps and Integrations changes in v2.1.284]]'
 source_release: '[[Releases/Codex CLI/codex-cli-2026-09-28-rust-v0-158-0-github-397962047-f52f49e7|codex-cli-2026-09-28-rust-v0-158-0-github-397962047-f52f49e7]]'
@@ -80,6 +81,8 @@ type: change
 # 13 Apps and Integrations changes in rust-v0.158.0
 
 **Codex CLI** · 2026-09-28 · [[Themes/apps-integrations|Apps and Integrations]] · Digest · [Official source](https://github.com/openai/codex/releases/tag/rust-v0.158.0) · from [[Releases/Codex CLI/codex-cli-2026-09-28-rust-v0-158-0-github-397962047-f52f49e7|0.158.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -138,13 +141,13 @@ Source: https://github.com/openai/codex/releases/tag/rust-v0.158.0
 ## Nearby in Apps and Integrations
 
 - Earlier: 2026-09-28 · Claude Code · [[Changes/Claude Code/2026-09-28-8-apps-and-integrations-changes-in-v2-1-284|8 Apps and Integrations changes in v2.1.284]]
-- Later: 2026-09-28 · ElevenLabs · [[Changes/ElevenLabs/2026-09-28-sdk-releases|SDK releases]]
+- Later: 2026-09-28 · GitHub Copilot CLI · [[Changes/GitHub Copilot CLI/2026-09-28-4-apps-and-integrations-changes-in-v1-0-89|4 Apps and Integrations changes in v1.0.89]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

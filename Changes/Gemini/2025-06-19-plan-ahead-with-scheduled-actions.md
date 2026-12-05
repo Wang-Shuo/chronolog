@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 964135378a2fe540ff7837e80d9c17c59b1b43dff9bec4ce2adad35e85aff9c7
+machine_hash: 0180fff5f423d6ef929455b71cc688a61729b827f2e0bc246d3267bea6271f3a
 product: gemini
 product_name: Gemini
 record:
@@ -80,6 +80,8 @@ type: change
 # Plan ahead with scheduled actions
 
 **Gemini** · 2025-06-19 · [[Themes/automation-scheduling|Automation and Scheduling]] · Launch · [Official source](https://gemini.google/us/release-notes/?hl=en) · from [[Releases/Gemini/gemini-2025-06-19-2025-06-19-d0100f17|Gemini updates — 2025-06-19]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -104,7 +106,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-change-gain-with-volume-automation|Change gain, with volume automation]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-change-gain-with-volume-automation|Change gain, with volume automation]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

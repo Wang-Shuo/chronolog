@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 6687d3b4e903675d3d39087d066a94f4d1bb612d40d1215edf47646a1ab81861
+machine_hash: c41cc9ea194653913d0e9be27235622efb026f2d82118b688bff8bfec00c77ed
 product: dify
 product_name: Dify
 record:
@@ -58,6 +58,8 @@ type: change
 # 2 Editor Experience changes in 0.6.12
 
 **Dify** · 2024-06-28 · [[Themes/editor-experience|Editor Experience]] · Digest · [Official source](https://github.com/langgenius/dify/releases/tag/0.6.12) · from [[Releases/Dify/dify-2024-06-28-0-6-12-github-163007249-ac67daf7|v0.6.12]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -95,7 +97,7 @@ Source: https://github.com/langgenius/dify/releases/tag/0.6.12
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: ffd47c7feec7437e7fdd0c86851d676db7e15ba4dc014f4683ebe7e23fd02d76
+machine_hash: 04ed2bcf72abb808bbf07a1f18613d0c17c6e38d7bc02c8a4a83851ff5d6c9f9
 product: anythingllm
 product_name: AnythingLLM
 record:
@@ -61,6 +61,8 @@ type: change
 # feat: Add document count indicators to workspace document management modal
 
 **AnythingLLM** · 2026-03-18 · [[Themes/file-data|Files and Data]] · [Official source](https://github.com/Mintplex-Labs/anything-llm/releases/tag/v1.11.2) · from [[Releases/AnythingLLM/anythingllm-2026-03-18-v1-11-2-github-298198229-73b3335a|AnythingLLM v1.11.2]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -73,9 +75,9 @@ type: change
 ## Also in this release
 
 - [[Changes/AnythingLLM/2026-03-18-3-search-and-browsing-changes-in-v1-11-2|3 Search and Browsing changes in v1.11.2]] · Search and Browsing
-- [[Changes/AnythingLLM/2026-03-18-5-agent-mode-changes-in-v1-11-2|5 Agent Mode changes in v1.11.2]] · Agent Mode
 - [[Changes/AnythingLLM/2026-03-18-x-ability-to-select-the-provider-and-model-for-the-workspace-without-leaving-the|x Ability to select the provider and model for the workspace without leaving the page]] · Model Support
 - [[Changes/AnythingLLM/2026-03-18-3-interface-experience-changes-in-v1-11-2|3 Interface Experience changes in v1.11.2]] · Interface Experience
+- [[Changes/AnythingLLM/2026-03-18-5-agent-mode-changes-in-v1-11-2|5 other changes in v1.11.2]] · Other changes
 - [[Changes/AnythingLLM/2026-03-18-16-other-changes-in-v1-11-2|16 other changes in v1.11.2]] · Other changes
 <!-- chronolog:end -->
 
@@ -89,7 +91,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-in-document-export-there-s-a-field-where-the-user-can-add-the-number-of-seconds|Timecode offset]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-in-document-export-there-s-a-field-where-the-user-can-add-the-number-of-seconds|Timecode offset]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

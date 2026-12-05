@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: change
-machine_hash: 864979dadad6150df45c893206f43f87fe5e4f8988c9febfd2ecff6d433854c0
+machine_hash: aaea59b377be884ab103ecd0a0b25102626575dcca26206fd885db7b70abd346
 product: cursor
 product_name: Cursor
 record:
@@ -82,6 +82,8 @@ type: change
 # Improved terminal for Agent
 
 **Cursor** · 2025-09-12 · [[Themes/developer-workflow|Developer Workflow]] · [Official source](https://cursor.com/changelog/1-6) · from [[Releases/Cursor/cursor-2025-09-12-1-6-https-cursor-com-changelog-1-6-f33fb3ea|Slash commands, summarization, and improved Agent terminal]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -119,7 +121,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
+- Earliest classified record in the tracked set (unreviewed): 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

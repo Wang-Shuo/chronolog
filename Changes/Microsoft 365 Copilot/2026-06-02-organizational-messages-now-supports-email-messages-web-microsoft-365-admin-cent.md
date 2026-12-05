@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 25dcca739bffd154399255b5dd6fcb0f439e8668498f39315a836ee4299a559c
+machine_hash: bef72a4f79d31d53dc325ddf6625fab065b9afbf26d9597272eeb16514393a9d
 product: microsoft-365-copilot
 product_name: Microsoft 365 Copilot
 record:
@@ -66,6 +66,8 @@ type: change
 # Organizational Messages now supports Email messages [Web] (Microsoft 365 admin center)
 
 **Microsoft 365 Copilot** · 2026-06-02 · [[Themes/enterprise-admin|Enterprise and Administration]] · Launch · [Official source](https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes#june-2-2026) · from [[Releases/Microsoft 365 Copilot/microsoft-365-copilot-2026-06-02-2026-06-02-2d78061d|Microsoft 365 Copilot updates — 2026-06-02]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -96,7 +98,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
+- Earliest classified record in the tracked set (unreviewed): 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

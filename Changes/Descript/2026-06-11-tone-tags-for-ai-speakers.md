@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: a0b556e5569f203906fde4ee30f08d647db76062856260061db444da41ba95d2
+machine_hash: 816a25f38dc95a4f5dfc7ec35910d75569ddc6dcc6df9effe92981172e708730
 product: descript
 product_name: Descript
 record:
@@ -58,10 +58,9 @@ record:
   title: Tone Tags for AI speakers
   type: change
 related_changes:
-- '[[Changes/HeyGen/2026-06-08-unlike-most-video-tools-which-cut-the-audio-and-leave-the-video-jumping-at-every|Unlike
-  most video tools, which cut the audio and leave the video jumping at every…]]'
 - '[[Changes/AnythingLLM/2026-06-09-feat-add-server-side-speech-to-text-with-openai-provider-by-shatfield4-in-https|feat:
   add server-side speech-to-text with OpenAI provider]]'
+- '[[Changes/Wispr Flow/2026-06-10-what-went-wrong-desktop|What went wrong (Desktop)]]'
 - '[[Changes/Descript/2026-06-11-transcription|Transcription]]'
 source_release: '[[Releases/Descript/descript-2026-06-11-6a2b3bab1b3cd1eee09fe520-f254003b|descript-2026-06-11-6a2b3bab1b3cd1eee09fe520-f254003b]]'
 source_type: canny_changelog
@@ -74,6 +73,8 @@ type: change
 # Tone Tags for AI speakers
 
 **Descript** · 2026-06-11 · [[Themes/voice|Voice and Audio]] · Launch · [Official source](https://feedback.descript.com/changelog/release-round-upjune-11th-2026) · from [[Releases/Descript/descript-2026-06-11-6a2b3bab1b3cd1eee09fe520-f254003b|Release round-up—June 11th, 2026]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -110,14 +111,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Voice and Audio
 
-- Earlier: 2026-06-09 · AnythingLLM · [[Changes/AnythingLLM/2026-06-09-feat-add-server-side-speech-to-text-with-openai-provider-by-shatfield4-in-https|feat: add server-side speech-to-text with OpenAI provider]]
+- Earlier: 2026-06-10 · Wispr Flow · [[Changes/Wispr Flow/2026-06-10-what-went-wrong-desktop|What went wrong (Desktop)]]
 - Later: 2026-06-11 · Superwhisper · [[Changes/Superwhisper/2026-06-11-implement-smooth-scrolling-for-long-transcription-results-in-recording-window|Implement smooth scrolling for long transcription results in recording window]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

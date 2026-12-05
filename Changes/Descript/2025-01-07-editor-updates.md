@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 2eba483f67c8fe0b74efb7fe6462bcc5d3b48ad5a624287c93e59feccd69f15f
+machine_hash: 06e168d4784650d867adbae44b4bb4ba9444f0354ac9fffbc399e7e818852fb1
 product: descript
 product_name: Descript
 record:
@@ -52,6 +52,12 @@ record:
   source_release: descript-2025-01-07-677d554eb70df614fe452c9a-10738fe7
   source_type: canny_changelog
   theme: editor-experience
+  theme_review:
+    rationale: Audio sliders, scene navigation and property controls change the editor.
+    reviewed_on: '2026-11-10'
+    reviewer: Codex · archived-evidence semantic review
+    source_sha256: 0e69d8026331bf7b574122763f7d4b42b47ea3467da94e33b0ecf8afae9add5d
+    theme: editor-experience
   title: Editor updates
   type: change
 related_changes:
@@ -72,6 +78,8 @@ type: change
 # Editor updates
 
 **Descript** · 2025-01-07 · [[Themes/editor-experience|Editor Experience]] · Launch · [Official source](https://feedback.descript.com/changelog/release-version-105) · from [[Releases/Descript/descript-2025-01-07-677d554eb70df614fe452c9a-10738fe7|Release Version 105]]
+
+Theme classification reviewed: 2026-11-10 · Codex · archived-evidence semantic review. This is not a capability launch-date review.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -104,7 +112,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

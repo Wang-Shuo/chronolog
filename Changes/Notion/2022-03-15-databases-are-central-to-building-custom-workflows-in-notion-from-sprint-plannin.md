@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 85539a92170082e58c93b3081b410d32d2abe5567a9b3fa9d7c14b0fc3c44ba7
+machine_hash: 27942ca3a46846d201a0979905bdeb11da7427d8deabf828fa28f8082fd75d2b
 product: notion
 product_name: Notion
 record:
@@ -62,6 +62,8 @@ type: change
 # Databases are central to building custom workflows in Notion
 
 **Notion** · 2022-03-15 · [[Themes/meeting-notes|Meeting Notes]] · [Official source](https://www.notion.com/releases/2022-03-15) · from [[Releases/Notion/notion-2022-03-15-https-www-notion-com-releases-2022-03-15-19f1dccb|Notion 2.15, now with better databases]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -90,7 +92,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2021-06-29 · Notion · [[Changes/Notion/2021-06-29-embed-sketch-designs-excalidraw-drawings-framer-prototypes|Embed Sketch designs, Excalidraw drawings & Framer prototypes]]
+- Earliest classified record in the tracked set (unreviewed): 2021-06-29 · Notion · [[Changes/Notion/2021-06-29-embed-sketch-designs-excalidraw-drawings-framer-prototypes|Embed Sketch designs, Excalidraw drawings & Framer prototypes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

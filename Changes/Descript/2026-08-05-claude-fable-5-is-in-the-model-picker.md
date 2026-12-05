@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 6f34d7f7b8e88bf79765115af71043c35e690bcd66b57ed9db8232c6699b60a3
+machine_hash: d35dc8a1cb6a167442069615fabedf2f72f8cf0a993a9b0d50e0363e838254c9
 product: descript
 product_name: Descript
 record:
@@ -72,6 +72,8 @@ type: change
 # Claude Fable 5 is in the model picker
 
 **Descript** · 2026-08-05 · [[Themes/enterprise-admin|Enterprise and Administration]] · Launch · [Official source](https://feedback.descript.com/changelog/release-round-upaugust-5th-2026) · from [[Releases/Descript/descript-2026-08-05-6a7371c25495b04db5be4841-92dbe6b5|Release round-up—August 5th, 2026]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -107,7 +109,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
+- Earliest classified record in the tracked set (unreviewed): 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

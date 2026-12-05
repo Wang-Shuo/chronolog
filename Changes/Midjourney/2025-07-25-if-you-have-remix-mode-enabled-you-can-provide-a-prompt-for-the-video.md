@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 8ef025719c9bbecc142f1f77423285e7ad62474b4c18a2d36cdd63072c02838d
+machine_hash: 1fd5b7853bf5454f7ada23afd616321d00ca8d53460239b4592e3df6189c2dfe
 product: midjourney
 product_name: Midjourney
 record:
@@ -60,6 +60,8 @@ type: change
 # If you have remix mode enabled, you can provide a prompt for the video
 
 **Midjourney** · 2025-07-25 · [[Themes/multimodal|Multimodal Input]] · [Official source](https://updates.midjourney.com/looping-and-end-frame-for-video-video-in-the-discord-bot/) · from [[Releases/Midjourney/midjourney-2025-07-25-https-updates-midjourney-com-looping-and-end-frame-for-video-vid-41d087fb|Looping and End Frame for Video + Video in the Discord Bot]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,7 +89,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

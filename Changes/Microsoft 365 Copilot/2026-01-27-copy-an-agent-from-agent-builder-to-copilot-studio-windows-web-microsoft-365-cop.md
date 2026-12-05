@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: launch
-machine_hash: b98f66a76723ffeab82436e14bb05c40d92fe661dbd5fd0c39f82b1929c03c06
+machine_hash: 6a66df381a1c9fbded10e17514275321c5264e9d06328937eb7793c2c22e1089
 product: microsoft-365-copilot
 product_name: Microsoft 365 Copilot
 record:
@@ -62,6 +62,8 @@ type: change
 # Copy an agent from Agent Builder to Copilot Studio [Windows…
 
 **Microsoft 365 Copilot** · 2026-01-27 · [[Themes/agent-mode|Agent Mode]] · Launch · [Official source](https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes#january-27-2026) · from [[Releases/Microsoft 365 Copilot/microsoft-365-copilot-2026-01-27-2026-01-27-d9e1a54f|Microsoft 365 Copilot updates — 2026-01-27]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -94,7 +96,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

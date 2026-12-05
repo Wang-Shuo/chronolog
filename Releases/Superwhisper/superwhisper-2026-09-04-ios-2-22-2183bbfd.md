@@ -2,8 +2,8 @@
 changes_count: 2
 date: '2026-09-04'
 description: 'Superwhisper release Superwhisper iOS 2.22 on 2026-09-04: 2 tracked
-  changes across Memory and Personalization, Model Support'
-machine_hash: f8f1018548fb92a21669e2c5f072c4abbac585db3e77a2ab4c6617e0bff69412
+  changes across Model Support, Reliability and Performance'
+machine_hash: a4a38024d99df3084ecdb6de17f64939dc1aaefc7991df5216cbd3165f732ae5
 product: superwhisper
 product_name: Superwhisper
 record:
@@ -44,5 +44,5 @@ Tracked 2 cards from 3 candidate lines.
 ## Change Cards
 <!-- chronolog:begin region="cards" -->
 - [[Changes/Superwhisper/2026-09-04-significant-mode-model-switching-improvements|Significant mode/model switching improvements]] · Model Support
-- [[Changes/Superwhisper/2026-09-04-lower-memory-use-during-long-recordings|Lower memory use during long recordings]] · Memory and Personalization
+- [[Changes/Superwhisper/2026-09-04-lower-memory-use-during-long-recordings|Lower memory use during long recordings]] · Reliability and Performance
 <!-- chronolog:end -->

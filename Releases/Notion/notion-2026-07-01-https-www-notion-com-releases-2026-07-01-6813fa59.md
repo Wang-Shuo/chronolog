@@ -2,8 +2,9 @@
 changes_count: 11
 date: '2026-07-01'
 description: 'Notion release Notion 3.6: External Agents, HTML blocks, and more on
-  2026-07-01: 11 tracked changes across Agent Mode, Meeting Notes, Apps and Integrations…'
-machine_hash: ba180fa6dadab4c3491c039a0073d81e2d52a8fe12e34c02982095e147f4578e
+  2026-07-01: 11 tracked changes across Agent Mode, Apps and Integrations, Meeting
+  Notes…'
+machine_hash: 8bb6c002ff08d8a2e31696b2cfcd0bf8be51bf5a48823cbf1de92179e0068031
 product: notion
 product_name: Notion
 record:
@@ -51,7 +52,7 @@ Tracked 11 cards from 27 candidate lines.
 - [[Changes/Notion/2026-07-01-five-new-mcp-connections-for-custom-agents|Five new MCP connections for Custom Agents]] · Apps and Integrations · Launch
 - [[Changes/Notion/2026-07-01-your-notion-agents-now-speak-microsoft|Your Notion Agents now speak Microsoft]] · Agent Mode · Launch
 - [[Changes/Notion/2026-07-01-smarter-meeting-summaries-with-speaker-labels|Smarter meeting summaries with speaker labels]] · Meeting Notes · Launch
-- [[Changes/Notion/2026-07-01-and-a-few-more|And a few more …]] · Agent Mode · Launch
+- [[Changes/Notion/2026-07-01-and-a-few-more|And a few more …]] · Apps and Integrations · Launch
 - [[Changes/Notion/2026-07-01-track-custom-agent-actions-in-the-audit-log|Track Custom Agent actions in the audit log]] · Agent Mode · Launch
 - [[Changes/Notion/2026-07-01-your-agents-shouldn-t-be-stuck-in-one-off-chats-now-you-can-bring-multiple-agent|Your agents shouldn’t be stuck in one-off chats]] · Collaboration
 - [[Changes/Notion/2026-07-01-orchestrate-external-agents-claude-cursor-and-more-soon|Orchestrate External Agents (Claude, Cursor, and more soon)]] · Agent Mode · Launch

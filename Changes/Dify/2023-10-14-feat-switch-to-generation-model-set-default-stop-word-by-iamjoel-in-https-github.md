@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 1ddc780f6db4071baa6504ba8f2919044e30d1414c833f465d01ec48ee414d53
+machine_hash: 95aecd2938a5eb4cb17aa297800110504068db128bc58369ad19495949e58883
 product: dify
 product_name: Dify
 record:
@@ -61,6 +61,8 @@ type: change
 # feat: switch to generation model set default stop word
 
 **Dify** · 2023-10-14 · [[Themes/model-support|Model Support]] · [Official source](https://github.com/langgenius/dify/releases/tag/0.3.28) · from [[Releases/Dify/dify-2023-10-14-0-3-28-github-125093711-bdf339b3|v0.3.28]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,7 +88,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 11c2f416ff23659b23717849df7d54dcb69aac541ab7f51f4d5c782a81e483d9
+machine_hash: d84eab410224c5c7d7109e2582577f1cb3dccbd1b89cd4eddddf06162b979968
 product: notion
 product_name: Notion
 record:
@@ -74,6 +74,8 @@ type: change
 # New Business Plan
 
 **Notion** · 2022-12-07 · [[Themes/enterprise-admin|Enterprise and Administration]] · Launch · [Official source](https://www.notion.com/releases/2022-12-07) · from [[Releases/Notion/notion-2022-12-07-https-www-notion-com-releases-2022-12-07-81057ab5|Expanded Free Plan & new Business Plan]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -106,7 +108,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
+- Earliest classified record in the tracked set (unreviewed): 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

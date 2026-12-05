@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: fe3c6b9ac0c26336970cd0ec5f6adcb8de4d8c9e6a14e7fb01d952c77511bd1f
+machine_hash: af7ca23592ed2c3916e2d8f818283b4f78e1521ffe62f5e81a5ca970b094fef7
 product: cursor
 product_name: Cursor
 record:
@@ -62,6 +62,8 @@ type: change
 # Added first-class run streaming with SSE events, reconnect support…
 
 **Cursor** · 2026-04-29 · [[Themes/developer-workflow|Developer Workflow]] · [Official source](https://cursor.com/changelog/sdk-release) · from [[Releases/Cursor/cursor-2026-04-29-build-programmatic-agents-with-the-cursor-sdk-https-cursor-com-c-b4665fa3|Build programmatic agents with the Cursor SDK]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -89,7 +91,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
+- Earliest classified record in the tracked set (unreviewed): 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

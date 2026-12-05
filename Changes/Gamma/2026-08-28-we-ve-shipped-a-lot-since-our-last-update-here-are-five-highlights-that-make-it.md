@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: ad613cb4b320c3e79e8f0aec04cdcb622094c2ef31cc980d387f8c09189b1e5c
+machine_hash: c937ed6f002cc3bba9ad5d274fddd7039c81b6dcf98a20ec2dc9c500375c6924
 product: gamma
 product_name: Gamma
 record:
@@ -63,6 +63,8 @@ type: change
 # We’ve shipped a lot since our last update
 
 **Gamma** · 2026-08-28 · [[Themes/collaboration|Collaboration]] · [Official source](https://ideas.gamma.app/changelog/whats-new-in-gamma-august-28) · from [[Releases/Gamma/gamma-2026-08-28-6a91d076c7db3a7f05cc7f12-5820041f|What’s New in Gamma  /  August 28]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -91,7 +93,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
+- Earliest classified record in the tracked set (unreviewed): 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

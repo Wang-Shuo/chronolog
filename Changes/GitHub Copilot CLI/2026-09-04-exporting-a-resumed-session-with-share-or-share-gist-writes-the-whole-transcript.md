@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 16ba2ce943a7dc9731c9dcb54ce482c98eaefb3c486c9cf9cc4771e4f6da8c70
+machine_hash: 7196cbeeef874f6c914aa0ad7a0100d2ba6ce574a3d365e9c8c82b53308e3200
 product: github-copilot-cli
 product_name: GitHub Copilot CLI
 record:
@@ -42,6 +42,12 @@ record:
   theme: collaboration
   theme_matches: []
   theme_resolution: manual-semantic-rule-v1
+  theme_review:
+    rationale: The archived excerpt supports this product/theme scope.
+    reviewed_on: '2026-11-10'
+    reviewer: Codex · archived-evidence semantic review
+    source_sha256: abac1b007c85d47e58a5ab76d607266f8bf261ed756ad0dcb4bd3687b48f5e06
+    theme: collaboration
   title: Exporting a resumed session with --share or --share-gist writes the whole
     transcript…
   type: change
@@ -62,6 +68,8 @@ type: change
 # Exporting a resumed session with --share or --share-gist writes the whole transcript…
 
 **GitHub Copilot CLI** · 2026-09-04 · [[Themes/collaboration|Collaboration]] · [Official source](https://github.com/github/copilot-cli/releases/tag/v1.0.83) · from [[Releases/GitHub Copilot CLI/github-copilot-cli-2026-09-04-v1-0-83-github-382838246-6f996d9c|1.0.83]]
+
+Theme classification reviewed: 2026-11-10 · Codex · archived-evidence semantic review. This is not a capability launch-date review.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -96,7 +104,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
+- Earliest classified record in the tracked set (unreviewed): 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

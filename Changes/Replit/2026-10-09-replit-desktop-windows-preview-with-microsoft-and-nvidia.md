@@ -1,24 +1,24 @@
 ---
 card_id: replit-2026-10-09-50d557
 date: '2026-10-09'
-description: 'Replit · 2026-10-09 · Mobile and Desktop: Replit Desktop can now build
+description: 'Replit · 2026-10-09 · Safety and Privacy: Replit Desktop can now build
   and run apps locally on your Windows PC, available in private preview. Agent runs
   each…'
 diffusion:
-  first_in_tracked: '[[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command
-    + R to insert a speaker label (ctrl + R on Windows)]]'
+  first_in_tracked: '[[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke
+    Application Access]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 2889
+  lag_days: 2264
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
-  theme: mobile-desktop
+  theme: safety-privacy
   tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: launch
-machine_hash: 718858f8091ce77ab0931426993a996b3c6bc5934568299116d9c30dcf8e12ea
+machine_hash: b3c3209c550b4e1e2fe3460aa411b528f1fbc5c4507e176c7c95f97ee1b3a288
 product: replit
 product_name: Replit
 record:
@@ -46,19 +46,19 @@ record:
   slug: replit-desktop-windows-preview-with-microsoft-and-nvidia
   source_release: replit-2026-10-09-2026-10-09-58884c93
   source_type: replit_changelog
-  theme: mobile-desktop
+  theme: safety-privacy
+  theme_resolution: semantic-boundary-review-v1
   title: Replit Desktop Windows preview with Microsoft and NVIDIA
   type: change
 related_changes:
-- '[[Changes/Codex CLI/2026-10-08-50384-allow-opting-into-16-kib-arm64-code-pages-for-macos-signing-chess-oai|♯50384
-  Allow opting into 16 KiB ARM64 code pages for macOS signing @chess-oai]]'
-- '[[Changes/OpenClaw/2026-10-08-3-mobile-and-desktop-changes-in-v2026-9-9|3 Mobile
-  and Desktop changes in v2026.9.9]]'
-- '[[Changes/Raycast/2026-10-09-clipboard-history-added-an-option-to-save-universal-clipboard-items-from-your-ip|Clipboard
-  History : Added an option to save Universal Clipboard items…]]'
+- '[[Changes/Devin/2026-10-09-create-scan-and-create-profile-with-devin|Create scan
+  and Create profile with Devin]]'
+- '[[Changes/Devin/2026-10-09-manage-findings-permission|Manage findings permission]]'
+- '[[Changes/GitHub Copilot CLI/2026-10-09-copilot-config-supports-sandbox-credential-injecthosts-keys-with-key-completion|copilot
+  config supports sandbox credential injectHosts keys, with key completion…]]'
 source_release: '[[Releases/Replit/replit-2026-10-09-2026-10-09-58884c93|replit-2026-10-09-2026-10-09-58884c93]]'
 source_type: replit_changelog
-theme: mobile-desktop
+theme: safety-privacy
 title: Replit Desktop Windows preview with Microsoft and NVIDIA
 type: change
 ---
@@ -66,7 +66,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # Replit Desktop Windows preview with Microsoft and NVIDIA
 
-**Replit** · 2026-10-09 · [[Themes/mobile-desktop|Mobile and Desktop]] · Launch · [Official source](https://docs.replit.com/updates/2026/10/09/changelog) · from [[Releases/Replit/replit-2026-10-09-2026-10-09-58884c93|Replit updates — 2026-10-09]]
+**Replit** · 2026-10-09 · [[Themes/safety-privacy|Safety and Privacy]] · Launch · [Official source](https://docs.replit.com/updates/2026/10/09/changelog) · from [[Releases/Replit/replit-2026-10-09-2026-10-09-58884c93|Replit updates — 2026-10-09]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -85,16 +87,16 @@ type: change
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Mobile and Desktop
+## Nearby in Safety and Privacy
 
-- Earlier: 2026-10-09 · Raycast · [[Changes/Raycast/2026-10-09-clipboard-history-added-an-option-to-save-universal-clipboard-items-from-your-ip|Clipboard History : Added an option to save Universal Clipboard items…]]
-- Later: 2026-10-09 · Wispr Flow · [[Changes/Wispr Flow/2026-10-09-stuck-meeting-uploads-now-finish-on-their-own-notetaker|Stuck meeting uploads now finish on their own (Notetaker)]]
+- Earlier: 2026-10-09 · GitHub Copilot CLI · [[Changes/GitHub Copilot CLI/2026-10-09-copilot-config-supports-sandbox-credential-injecthosts-keys-with-key-completion|copilot config supports sandbox credential injectHosts keys, with key completion…]]
+- Later: 2026-10-10 · Open WebUI · [[Changes/Open WebUI/2026-10-10-6-safety-and-privacy-changes-in-v0-12-0|6 Safety and Privacy changes in v0.12.0]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 2115567c2a30606735c697b3de554f99fcbaa059d00d7cc9ca28e98e020147e7
+machine_hash: c7b723b91c9f098a1d6195bf0646dc293ecb9bf9a05b2c236a1905a6d0fddb4a
 product: gamma
 product_name: Gamma
 record:
@@ -47,15 +47,16 @@ record:
   source_release: gamma-2026-08-28-6a91d076c7db3a7f05cc7f12-5820041f
   source_type: gamma_changelog
   theme: mobile-desktop
+  theme_resolution: semantic-boundary-review-v1
   title: Gamma is now on iOS and Android
   type: change
 related_changes:
-- '[[Changes/Kimi Code/2026-08-27-web-improve-mobile-ui-styling|web: Improve mobile
-  UI styling]]'
+- '[[Changes/AnythingLLM/2026-08-27-3-mobile-and-desktop-changes-in-v1-16-1|3 Mobile
+  and Desktop changes in v1.16.1]]'
+- '[[Changes/GitHub Copilot CLI/2026-08-27-sandboxed-builds-on-windows-create-their-scratch-caches-on-first-run-so-cargo-go|Sandboxed
+  builds on Windows create their scratch caches on first run, so cargo, go…]]'
 - '[[Changes/OpenHands/2026-08-27-feat-add-linux-desktop-installer-build-ci-deb-maintainer-fix-by-georgeglarson-in|feat:
   add linux desktop installer build (CI + deb maintainer fix)]]'
-- '[[Changes/Qoder/2026-08-27-works-in-real-environments-with-browser-use-and-computer-use-qoder-can-operate-w|Works
-  in real environments]]'
 source_release: '[[Releases/Gamma/gamma-2026-08-28-6a91d076c7db3a7f05cc7f12-5820041f|gamma-2026-08-28-6a91d076c7db3a7f05cc7f12-5820041f]]'
 source_type: gamma_changelog
 theme: mobile-desktop
@@ -67,6 +68,8 @@ type: change
 # Gamma is now on iOS and Android
 
 **Gamma** · 2026-08-28 · [[Themes/mobile-desktop|Mobile and Desktop]] · Launch · [Official source](https://ideas.gamma.app/changelog/whats-new-in-gamma-august-28) · from [[Releases/Gamma/gamma-2026-08-28-6a91d076c7db3a7f05cc7f12-5820041f|What’s New in Gamma  /  August 28]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -88,14 +91,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Mobile and Desktop
 
-- Earlier: 2026-08-27 · Qoder · [[Changes/Qoder/2026-08-27-works-in-real-environments-with-browser-use-and-computer-use-qoder-can-operate-w|Works in real environments]]
+- Earlier: 2026-08-27 · OpenHands · [[Changes/OpenHands/2026-08-27-feat-add-linux-desktop-installer-build-ci-deb-maintainer-fix-by-georgeglarson-in|feat: add linux desktop installer build (CI + deb maintainer fix)]]
 - Later: 2026-08-28 · OpenCode · [[Changes/OpenCode/2026-08-28-desktop-archived-sessions-disappear-from-the-home-list-immediately|Desktop Archived sessions disappear from the Home list immediately]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

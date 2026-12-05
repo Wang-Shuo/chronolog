@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 9495b02c411d32f892b59bce4d63e5a0ed42525911f5b87d9f162500c9f41adb
+machine_hash: ac946dc63060042d78e4ae2e48f95e1bba8ac0f3a9e6e79e5e0ae48dd556c5bd
 product: claude-code
 product_name: Claude Code
 record:
@@ -44,7 +44,7 @@ record:
     don''t…'
   type: change
 related_changes:
-- '[[Changes/ElevenLabs/2026-04-27-speech-to-text|Speech to Text]]'
+- '[[Changes/ElevenLabs/2026-04-27-elevenagents|ElevenAgents]]'
 - '[[Changes/ElevenLabs/2026-04-27-javascript-sdk|JavaScript SDK]]'
 - '[[Changes/Claude Code/2026-04-28-vscode-voice-dictation-now-respects-the-accessibility-voice-speechlanguage-setti|VSCode
   Voice dictation now respects the accessibility.voice.speechLanguage…]]'
@@ -60,6 +60,8 @@ type: change
 # Voice mode: keybindings bound to Caps Lock now show an error since terminals don't…
 
 **Claude Code** · 2026-04-28 · [[Themes/voice|Voice and Audio]] · [Official source](https://github.com/anthropics/claude-code/releases/tag/v2.1.122) · from [[Releases/Claude Code/claude-code-2026-04-28-v2-1-122-github-314740479-0cc42196|v2.1.122]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,7 +89,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

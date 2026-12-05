@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 7c81607fc0cd7fc9e2a6d62b6495152a6cc9282b3834a6820027e996c66e915c
+machine_hash: 17399b577c6235ddd6efd0852d07da1a228067d26143dde42f80d82135786655
 product: descript
 product_name: Descript
 record:
@@ -59,6 +59,8 @@ type: change
 # Pages are not indexable by search engines
 
 **Descript** · 2020-12-10 · [[Themes/search-browsing|Search and Browsing]] · [Official source](https://feedback.descript.com/changelog/pages-are-not-indexable-by-search-engines) · from [[Releases/Descript/descript-2020-12-10-5fd2570198c53171a9951e7c-d42b1cd7|Pages are not indexable by search engines]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -75,13 +77,13 @@ type: change
 ## Nearby in Search and Browsing
 
 - Earlier: 2020-05-28 · Descript · [[Changes/Descript/2020-05-28-added-ability-to-batch-delete-ignore-search-results|Added ability to batch delete/ignore search results]]
-- Later: 2020-12-10 · Raycast · [[Changes/Raycast/2020-12-10-root-search-results-with-aliases-set-are-downranked-when-the-alias-is-not-matche|Root Search : Results with aliases set are downranked when the alias is not matched]]
+- Later: 2020-12-17 · Descript · [[Changes/Descript/2020-12-17-spot-audition-allows-you-to-automatically-playback-your-search-results-as-you-cy|Spot Audition search results]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-05-28 · Descript · [[Changes/Descript/2020-05-28-added-ability-to-batch-delete-ignore-search-results|Added ability to batch delete/ignore search results]]
+- Earliest classified record in the tracked set (unreviewed): 2020-05-28 · Descript · [[Changes/Descript/2020-05-28-added-ability-to-batch-delete-ignore-search-results|Added ability to batch delete/ignore search results]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

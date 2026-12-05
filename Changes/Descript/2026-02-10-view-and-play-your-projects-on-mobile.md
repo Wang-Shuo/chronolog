@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 8c8be85da66f2df4848c105c4c69c3ef7d0ece4f1a08589ca78b9566f0632508
+machine_hash: 3bee97cc39253a9b78f9a8d2f7a51cf582ce62eb1ea13c110d4078bc3722430d
 product: descript
 product_name: Descript
 record:
@@ -62,6 +62,8 @@ type: change
 # View and play your projects on mobile**
 
 **Descript** · 2026-02-10 · [[Themes/mobile-desktop|Mobile and Desktop]] · Launch · [Official source](https://feedback.descript.com/changelog/release-roundupfebruary-10th-2026) · from [[Releases/Descript/descript-2026-02-10-698b53cfff8de99c84c132f7-0801d6da|Release roundup—February 10th, 2026]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -100,7 +102,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

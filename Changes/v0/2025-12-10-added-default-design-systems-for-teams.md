@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 2512d7744af08540bebc1ae7c6eef925e6c64bb41a06c68b7216df719b9aae2a
+machine_hash: f0cc56dcefa4ae17b3709c8834008690d1be1280f01d39675d68caa217737297
 product: v0
 product_name: v0
 record:
@@ -57,6 +57,8 @@ type: change
 # Added default design systems for Teams
 
 **v0** · 2025-12-10 · [[Themes/collaboration|Collaboration]] · [Official source](https://v0.app/changelog#2025-12-10-bug-fixex) · from [[Releases/v0/v0-2025-12-10-2025-12-10-bug-fixex-be513801|Bug fixes and improvements for Dec 10th]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -82,7 +84,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
+- Earliest classified record in the tracked set (unreviewed): 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

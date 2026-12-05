@@ -2,8 +2,8 @@
 changes_count: 9
 date: '2022-08-11'
 description: 'Notion release Comment reactions, progress bars & more on 2022-08-11:
-  9 tracked changes across Editor Experience, Account and Access, Collaboration, Context…'
-machine_hash: 878b808f827027dc89ea09f40f531668fa82f0d89d4518e6c3010347c623d983
+  9 tracked changes across Editor Experience, Reliability and Performance, Collaboration…'
+machine_hash: 32e1d59a88ee57048cece8e2a4d5af6ab591522e904d1e5326423702fe8ab55c
 product: notion
 product_name: Notion
 record:
@@ -47,7 +47,7 @@ Tracked 9 cards from 41 candidate lines; 8 lines pending review.
 ## Change Cards
 <!-- chronolog:begin region="cards" -->
 - [[Changes/Notion/2022-08-11-1-page-limit-for-database-relations|1-page limit for database relations]] · Collaboration · Launch
-- [[Changes/Notion/2022-08-11-improved-reliability-of-sign-in-with-apple-on-ios|Improved reliability of Sign in with Apple on iOS]] · Account and Access
+- [[Changes/Notion/2022-08-11-improved-reliability-of-sign-in-with-apple-on-ios|Improved reliability of Sign in with Apple on iOS]] · Reliability and Performance
 - [[Changes/Notion/2022-08-11-align-images-and-other-embedded-content|Align images and other embedded content]] · Interface Experience · Launch
 - [[Changes/Notion/2022-08-11-show-numbers-formulas-as-progress-bars|Show numbers & formulas as progress bars]] · Editor Experience · Launch
 - [[Changes/Notion/2022-08-11-new-icon-set-for-pages-callouts|New icon set for pages & callouts]] · Editor Experience · Launch

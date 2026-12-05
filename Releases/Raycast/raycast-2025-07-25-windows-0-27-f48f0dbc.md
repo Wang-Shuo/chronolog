@@ -2,8 +2,8 @@
 changes_count: 1
 date: '2025-07-25'
 description: 'Raycast release Raycast windows 0.27 on 2025-07-25: 1 tracked change
-  across Other changes'
-machine_hash: 6f68807b63d32485a1e6c205bfa48305891014691297672da1e5b2de2321bf35
+  across Interface Experience'
+machine_hash: f838d7d78f48b34bcf42027403f5cb5092b5727b7da4a9056ca78fbf938012df
 product: raycast
 product_name: Raycast
 record:
@@ -44,5 +44,5 @@ Tracked 1 card from 4 candidate lines.
 
 ## Change Cards
 <!-- chronolog:begin region="cards" -->
-- [[Changes/Raycast/2025-07-25-root-search-relaxed-auto-activating-of-aliased-commands-when-pressing-space-afte|Root Search : Relaxed auto-activating of aliased commands when pressing…]] · Other changes
+- [[Changes/Raycast/2025-07-25-root-search-relaxed-auto-activating-of-aliased-commands-when-pressing-space-afte|Root Search : Relaxed auto-activating of aliased commands when pressing…]] · Interface Experience
 <!-- chronolog:end -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: launch
-machine_hash: bab533e401709fe0cfc0dca959daaf713bdd8cfb090e76048b401325b3f9cff8
+machine_hash: 1e7193b031280b765608450bdcadffba9e558534810424af6ed619e24a189ace
 product: raycast
 product_name: Raycast
 record:
@@ -67,6 +67,8 @@ type: change
 # Automations
 
 **Raycast** · 2026-09-11 · [[Themes/automation-scheduling|Automation and Scheduling]] · Launch · [Official source](https://www.raycast.com/changelog/macos/2-3) · from [[Releases/Raycast/raycast-2026-09-11-macos-2-3-56ab676e|Raycast macos 2.3]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -104,7 +106,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-change-gain-with-volume-automation|Change gain, with volume automation]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-change-gain-with-volume-automation|Change gain, with volume automation]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

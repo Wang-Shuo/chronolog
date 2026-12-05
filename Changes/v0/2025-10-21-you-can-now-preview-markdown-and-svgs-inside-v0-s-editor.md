@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: b3f3fd61a162f8cc0d842168ec318f86e369824f2ed656cb9c2601e4a1e65ed3
+machine_hash: 1eb355ab2a0eccd61ff4bc22478b588ef5d392175b6bc028752bd4230077edae
 product: v0
 product_name: v0
 record:
@@ -57,6 +57,8 @@ type: change
 # Markdown and SVG Preview
 
 **v0** · 2025-10-21 · [[Themes/editor-experience|Editor Experience]] · [Official source](https://v0.app/changelog#2025-10-21-markdown-svg-preview) · from [[Releases/v0/v0-2025-10-21-2025-10-21-markdown-svg-preview-5d2b45e6|Markdown and SVG Preview]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -79,7 +81,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: b51ca11a262f3ab9834270c4b9e8e993c617faf23b744c6f1dd3e251963ac159
+machine_hash: bd606aeb38349cad36d53f495705291057b230d755481022ce16ae2074654eee
 product: lm-studio
 product_name: LM Studio
 record:
@@ -56,6 +56,8 @@ type: change
 # Add confirmation toast after adding an MCP server
 
 **LM Studio** · 2025-08-05 · [[Themes/apps-integrations|Apps and Integrations]] · [Official source](https://lmstudio.ai/changelog/lmstudio/lmstudio-v0.3.21) · from [[Releases/LM Studio/lm-studio-2025-08-05-0-3-21-7daff271|LM Studio 0.3.21]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -82,7 +84,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

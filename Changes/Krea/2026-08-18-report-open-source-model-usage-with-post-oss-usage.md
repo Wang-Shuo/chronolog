@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: db6ba605c11bcfa48046203d6783c9e3451e7c8ce11598f92c668f7f728f05df
+machine_hash: c7bda27ff36204f6ce497204581eaf2b3dc9f92bf91767503119ec781e197e86
 product: krea
 product_name: Krea
 record:
@@ -74,6 +74,8 @@ type: change
 # Report open-source model usage with `POST /oss/usage`
 
 **Krea** · 2026-08-18 · [[Themes/model-support|Model Support]] · Launch · [Official source](https://www.krea.ai/docs/changelog) · from [[Releases/Krea/krea-2026-08-18-2026-08-18-report-krea-2-open-source-usage-over-http-8f9cae5f|Report Krea 2 open-source usage over HTTP]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -102,7 +104,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

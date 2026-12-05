@@ -1,0 +1,26 @@
+{"stage": "fetching-public-file", "file": "README.md", "bytes": 923}
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+{"stage": "verified-file", "file": "README.md", "bytes": 923}
+{"stage": "fetching-public-file", "file": "chat_template.jinja", "bytes": 6206}
+{"stage": "verified-file", "file": "chat_template.jinja", "bytes": 6206}
+{"stage": "fetching-public-file", "file": "config.json", "bytes": 1986}
+{"stage": "verified-file", "file": "config.json", "bytes": 1986}
+{"stage": "fetching-public-file", "file": "generation_config.json", "bytes": 131}
+{"stage": "verified-file", "file": "generation_config.json", "bytes": 131}
+{"stage": "fetching-public-file", "file": "model.safetensors.index.json", "bytes": 57944}
+{"stage": "verified-file", "file": "model.safetensors.index.json", "bytes": 57944}
+{"stage": "fetching-public-file", "file": "params.json", "bytes": 1101}
+{"stage": "verified-file", "file": "params.json", "bytes": 1101}
+{"stage": "fetching-public-file", "file": "processor_config.json", "bytes": 976}
+{"stage": "verified-file", "file": "processor_config.json", "bytes": 976}
+{"stage": "fetching-public-file", "file": "special_tokens_map.json", "bytes": 147085}
+{"stage": "verified-file", "file": "special_tokens_map.json", "bytes": 147085}
+{"stage": "fetching-public-file", "file": "tekken.json", "bytes": 16753777}
+{"stage": "verified-file", "file": "tekken.json", "bytes": 16753777}
+{"stage": "fetching-public-file", "file": "tokenizer.json", "bytes": 17078110}
+{"stage": "verified-file", "file": "tokenizer.json", "bytes": 17078110}
+{"stage": "fetching-public-file", "file": "tokenizer_config.json", "bytes": 42220}
+{"stage": "verified-file", "file": "tokenizer_config.json", "bytes": 42220}
+{"stage": "fetching-public-file", "file": "model-00001-of-00002.safetensors", "bytes": 5339418864}
+{"stage": "verified-file", "file": "model-00001-of-00002.safetensors", "bytes": 5339418864}
+{"stage": "fetching-public-file", "file": "model-00002-of-00002.safetensors", "bytes": 3085163974}

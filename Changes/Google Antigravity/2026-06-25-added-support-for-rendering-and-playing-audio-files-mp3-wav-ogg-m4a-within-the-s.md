@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 85d9f7a084c0cd1c162dbc3b0abb6b21cb6e87246011bc79d31a275538b84b62
+machine_hash: fbf065a3499a1d97022feeeb801ea390fc5122e7d0ae61653f89074f5d6aca25
 product: google-antigravity
 product_name: Google Antigravity
 record:
@@ -58,8 +58,8 @@ record:
     within…
   type: change
 related_changes:
-- '[[Changes/Superwhisper/2026-06-22-2-voice-and-audio-changes-in-superwhisper-windows-1-5-1|2
-  Voice and Audio changes in Superwhisper Windows 1.5.1]]'
+- '[[Changes/Wispr Flow/2026-06-24-let-flow-pick-the-right-microphone-automatically-desktop|Let
+  Flow pick the right microphone automatically (Desktop)]]'
 - '[[Changes/AnythingLLM/2026-06-25-3-voice-and-audio-changes-in-v1-15-0|3 Voice and
   Audio changes in v1.15.0]]'
 - '[[Changes/Dify/2026-06-25-refactor-inject-session-into-audio-tts-by-myshkin451-in-https-github-com-langgen|refactor:
@@ -76,6 +76,8 @@ type: change
 # Added support for rendering and playing audio files (.mp3, .wav, .ogg, .m4a) within…
 
 **Google Antigravity** · 2026-06-25 · [[Themes/voice|Voice and Audio]] · [Official source](https://antigravity.google/releases?tab=hub&version=2.2.1) · from [[Releases/Google Antigravity/google-antigravity-2026-06-25-rel-hub-2-2-1-521749ad|HUB v2.2.1 — Antigravity Guide, audio support, search improvements, and performance fixes]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -110,7 +112,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 04ca4a953e828eb1f157a7576a8eef3fbcff945027923f99cf7ecae7ad5d4724
+machine_hash: daa95cc49cdcb2b13d215384c7d92c34851e9468d0bdfa677411ba355fb5bf89
 product: github-copilot-cli
 product_name: GitHub Copilot CLI
 record:
@@ -65,6 +65,8 @@ type: change
 # 3 Editor Experience changes in v1.0.60
 
 **GitHub Copilot CLI** · 2026-06-05 · [[Themes/editor-experience|Editor Experience]] · Digest · [Official source](https://github.com/github/copilot-cli/releases/tag/v1.0.60) · from [[Releases/GitHub Copilot CLI/github-copilot-cli-2026-06-05-v1-0-60-github-335046279-6a5628d4|1.0.60]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -101,13 +103,13 @@ Source: https://github.com/github/copilot-cli/releases/tag/v1.0.60
 ## Nearby in Editor Experience
 
 - Earlier: 2026-06-04 · Kimi Code · [[Changes/Kimi Code/2026-06-04-2-editor-experience-changes-in-kimi-code-0-10-0|2 Editor Experience changes in Kimi Code 0.10.0]]
-- Later: 2026-06-05 · Kimi Code · [[Changes/Kimi Code/2026-06-05-support-multiline-edits-when-managing-upcoming-goals|Support multiline edits when managing upcoming goals]]
+- Later: 2026-06-05 · OpenCode · [[Changes/OpenCode/2026-06-05-3-editor-experience-changes-in-v1-16-2|3 Editor Experience changes in v1.16.2]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

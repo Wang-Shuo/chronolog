@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 7506452ecf69f6aecb68ca08f15b3aab649c4b0eb3b85d27310190fcca80931a
+machine_hash: 144162de93b378a6ed265fdd498a640c7a17e3cb6b71a6c522e7106ca84c48af
 product: raycast
 product_name: Raycast
 record:
@@ -76,6 +76,8 @@ type: change
 # A fresh look and feel
 
 **Raycast** · 2022-07-19 · [[Themes/mobile-desktop|Mobile and Desktop]] · Launch · [Official source](https://www.raycast.com/changelog/macos-v1/1-38-0) · from [[Releases/Raycast/raycast-2022-07-19-macos-v1-1-38-0-28949ef2|Raycast macos-v1 1.38.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -113,7 +115,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

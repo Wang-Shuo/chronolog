@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 6be83744a25177150e0651842f85eb753e761d9006821bd7e7310116b5ee4e66
+machine_hash: 906cdcae94d5e04ba04b137f393f1f7c865d0012a06eb4c33e9fdde4c62cc8ee
 product: raycast
 product_name: Raycast
 record:
@@ -44,8 +44,8 @@ record:
     not…'
   type: change
 related_changes:
-- '[[Changes/Raycast/2020-12-10-root-search-results-with-aliases-set-are-downranked-when-the-alias-is-not-matche|Root
-  Search : Results with aliases set are downranked when the alias is not matched]]'
+- '[[Changes/Descript/2020-12-10-we-ve-updated-pages-to-not-be-indexed-by-search-engines-anymore-this-will-preven|Pages
+  are not indexable by search engines]]'
 - '[[Changes/Descript/2020-12-17-spot-audition-allows-you-to-automatically-playback-your-search-results-as-you-cy|Spot
   Audition search results]]'
 - '[[Changes/Raycast/2020-12-22-browser-bookmarks|Browser Bookmarks]]'
@@ -60,6 +60,8 @@ type: change
 # File Search : Calendar events, contacts card data and contact groups are not…
 
 **Raycast** · 2020-12-22 · [[Themes/search-browsing|Search and Browsing]] · [Official source](https://www.raycast.com/changelog/macos-v1/1-5-1) · from [[Releases/Raycast/raycast-2020-12-22-macos-v1-1-5-1-4c6cb0a5|Raycast macos-v1 1.5.1]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -91,7 +93,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-05-28 · Descript · [[Changes/Descript/2020-05-28-added-ability-to-batch-delete-ignore-search-results|Added ability to batch delete/ignore search results]]
+- Earliest classified record in the tracked set (unreviewed): 2020-05-28 · Descript · [[Changes/Descript/2020-05-28-added-ability-to-batch-delete-ignore-search-results|Added ability to batch delete/ignore search results]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

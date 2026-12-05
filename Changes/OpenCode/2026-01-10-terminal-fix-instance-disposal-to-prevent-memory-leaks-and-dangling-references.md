@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: d4201e862597cbefcccb5ad10af3a2fff6c0b97d74c6f3ee71c0778232b14a46
+machine_hash: be1d6f7a739e63af172db65c6ad0c291b1757b331236542e16fa8802c62633f1
 product: opencode
 product_name: OpenCode
 record:
@@ -68,6 +68,8 @@ type: change
 # Terminal Fix instance disposal to prevent memory leaks and dangling references
 
 **OpenCode** · 2026-01-10 · [[Themes/reliability-performance|Reliability and Performance]] · [Official source](https://opencode.ai/changelog/v1.1.12) · from [[Releases/OpenCode/opencode-2026-01-10-v1-1-12-d99cdbd8|v1.1.12 + 1]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -94,7 +96,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

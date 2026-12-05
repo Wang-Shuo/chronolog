@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: d21d6f2b383a691d922ecc33f98b7cf948ad6f40dc7ecb02f1abcab5116450e0
+machine_hash: 3e1a9f6037f551af049f0853a700dc2e0e46bf65dd7f050358d04e206beaedb1
 product: opencode
 product_name: OpenCode
 record:
@@ -70,6 +70,8 @@ type: change
 # 6 Developer Workflow changes in v1.17.0
 
 **OpenCode** · 2026-06-10 · [[Themes/developer-workflow|Developer Workflow]] · Digest · [Official source](https://opencode.ai/changelog/v1.17.0) · from [[Releases/OpenCode/opencode-2026-06-10-v1-17-0-776801ad|v1.17.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -112,7 +114,7 @@ Source: https://opencode.ai/changelog/v1.17.0
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
+- Earliest classified record in the tracked set (unreviewed): 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

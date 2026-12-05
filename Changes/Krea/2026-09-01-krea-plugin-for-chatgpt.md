@@ -1,24 +1,25 @@
 ---
 card_id: krea-2026-09-01-bda734
 date: '2026-09-01'
-description: 'Krea · 2026-09-01 · Apps and Integrations: **The Krea plugin is now
-  live in ChatGPT.** Sign in with your Krea account and generate with Krea models
-  directly…'
+description: 'Krea · 2026-09-01 · Account and Access: **The Krea plugin is now live
+  in ChatGPT.** Sign in with your Krea account and generate with Krea models directly
+  from…'
 diffusion:
-  first_in_tracked: '[[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If
-    you have a recording with each speaker with a different microphone, or saved…]]'
+  first_in_tracked: "[[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign
+    into Notion with your Apple ID \U0001F5DD️ The perfect combination of speedy and
+    secure]]"
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 2818
+  lag_days: 2226
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
-  theme: apps-integrations
+  theme: account-access
   tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: fadd596ea71097a7a548d0a65492bf45b8a0ee4581f494fb5fdb920424007c33
+machine_hash: 859ffd0f836f11402f2a3c044489d3216b4e73477f37b2eb027765e1923cba08
 product: krea
 product_name: Krea
 record:
@@ -42,19 +43,20 @@ record:
   slug: krea-plugin-for-chatgpt
   source_release: krea-2026-09-01-2026-09-01-krea-in-chatgpt-reference-to-video-for-minimax-h3-max-453759ff
   source_type: krea_changelog
-  theme: apps-integrations
+  theme: account-access
+  theme_resolution: semantic-boundary-review-v1
   title: Krea plugin for ChatGPT
   type: change
 related_changes:
-- '[[Changes/ChatGPT/2026-09-01-eligible-chatgpt-for-clinicians-users-in-the-united-states-can-now-use-healthcar|Healthcare
-  Public Data in ChatGPT for Clinicians]]'
-- '[[Changes/Claude Code/2026-09-01-2-apps-and-integrations-changes-in-v2-1-257|2
-  Apps and Integrations changes in v2.1.257]]'
-- '[[Changes/Codex CLI/2026-09-01-16-apps-and-integrations-changes-in-rust-v0-152-0|16
-  Apps and Integrations changes in rust-v0.152.0]]'
+- '[[Changes/Raycast/2026-08-31-mcp-support-for-servers-that-use-https-redirects-during-oauth|MCP
+  : Support for servers that use HTTPS redirects during OAuth]]'
+- '[[Changes/Claude Code/2026-09-01-2-account-and-access-changes-in-v2-1-257|2 Account
+  and Access changes in v2.1.257]]'
+- '[[Changes/Codex CLI/2026-09-01-2-account-and-access-changes-in-rust-v0-152-0|2
+  Account and Access changes in rust-v0.152.0]]'
 source_release: '[[Releases/Krea/krea-2026-09-01-2026-09-01-krea-in-chatgpt-reference-to-video-for-minimax-h3-max-453759ff|krea-2026-09-01-2026-09-01-krea-in-chatgpt-reference-to-video-for-minimax-h3-max-453759ff]]'
 source_type: krea_changelog
-theme: apps-integrations
+theme: account-access
 title: Krea plugin for ChatGPT
 type: change
 ---
@@ -62,7 +64,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # Krea plugin for ChatGPT
 
-**Krea** · 2026-09-01 · [[Themes/apps-integrations|Apps and Integrations]] · Launch · [Official source](https://www.krea.ai/docs/changelog) · from [[Releases/Krea/krea-2026-09-01-2026-09-01-krea-in-chatgpt-reference-to-video-for-minimax-h3-max-453759ff|Krea in ChatGPT, reference-to-video for MiniMax H3 Max, and the Reve retirement]]
+**Krea** · 2026-09-01 · [[Themes/account-access|Account and Access]] · Launch · [Official source](https://www.krea.ai/docs/changelog) · from [[Releases/Krea/krea-2026-09-01-2026-09-01-krea-in-chatgpt-reference-to-video-for-minimax-h3-max-453759ff|Krea in ChatGPT, reference-to-video for MiniMax H3 Max, and the Reve retirement]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -82,16 +86,16 @@ type: change
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Apps and Integrations
+## Nearby in Account and Access
 
-- Earlier: 2026-09-01 · Codex CLI · [[Changes/Codex CLI/2026-09-01-16-apps-and-integrations-changes-in-rust-v0-152-0|16 Apps and Integrations changes in rust-v0.152.0]]
-- Later: 2026-09-01 · Lovable · [[Changes/Lovable/2026-09-01-connect-a-tool-from-a-pasted-api-key|Connect a tool from a pasted API key]]
+- Earlier: 2026-09-01 · Codex CLI · [[Changes/Codex CLI/2026-09-01-2-account-and-access-changes-in-rust-v0-152-0|2 Account and Access changes in rust-v0.152.0]]
+- Later: 2026-09-01 · OpenClaw · [[Changes/OpenClaw/2026-09-01-2-account-and-access-changes-in-v2026-8-2|2 Account and Access changes in v2026.8.2]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

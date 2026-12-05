@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: cb4160d74e3306e64d421a266b50a9c80d746ff5d4bd66af0df12d534ce67043
+machine_hash: 12ca48334475d146050ec345ff2ad183dcfa0c7b88f2e44454d7cba92c017a12
 product: raycast
 product_name: Raycast
 record:
@@ -44,12 +44,11 @@ record:
   title: 'File search: Results are more accurate and relevant'
   type: change
 related_changes:
+- '[[Changes/Raycast/2020-12-22-browser-bookmarks|Browser Bookmarks]]'
 - '[[Changes/Raycast/2020-12-22-file-search-calendar-events-contacts-card-data-and-contact-groups-are-not-displa|File
   Search : Calendar events, contacts card data and contact groups are not…]]'
 - '[[Changes/Descript/2021-01-27-we-ve-updated-public-project-links-to-not-be-indexed-by-search-engines-anymore-t|Public
   projects are no longer indexable by search engines]]'
-- '[[Changes/Raycast/2021-04-13-root-search-apps-that-do-not-have-a-bundle-identifier-are-now-listed-in-search-r|Root
-  Search : Apps that do not have a "bundle identifier" are now listed in search results]]'
 source_release: '[[Releases/Raycast/raycast-2021-06-16-macos-v1-1-18-0-742e43a1|raycast-2021-06-16-macos-v1-1-18-0-742e43a1]]'
 source_type: raycast_changelog
 theme: search-browsing
@@ -61,6 +60,8 @@ type: change
 # File search: Results are more accurate and relevant
 
 **Raycast** · 2021-06-16 · [[Themes/search-browsing|Search and Browsing]] · [Official source](https://www.raycast.com/changelog/macos-v1/1-18-0) · from [[Releases/Raycast/raycast-2021-06-16-macos-v1-1-18-0-742e43a1|Raycast macos-v1 1.18.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -82,14 +83,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Search and Browsing
 
-- Earlier: 2021-04-13 · Raycast · [[Changes/Raycast/2021-04-13-root-search-apps-that-do-not-have-a-bundle-identifier-are-now-listed-in-search-r|Root Search : Apps that do not have a "bundle identifier" are now listed in search results]]
+- Earlier: 2021-01-27 · Descript · [[Changes/Descript/2021-01-27-we-ve-updated-public-project-links-to-not-be-indexed-by-search-engines-anymore-t|Public projects are no longer indexable by search engines]]
 - Later: 2021-07-29 · Raycast · [[Changes/Raycast/2021-07-29-2-search-and-browsing-changes-in-raycast-macos-v1-1-21-0|2 Search and Browsing changes in Raycast macos-v1 1.21.0]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-05-28 · Descript · [[Changes/Descript/2020-05-28-added-ability-to-batch-delete-ignore-search-results|Added ability to batch delete/ignore search results]]
+- Earliest classified record in the tracked set (unreviewed): 2020-05-28 · Descript · [[Changes/Descript/2020-05-28-added-ability-to-batch-delete-ignore-search-results|Added ability to batch delete/ignore search results]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: b905954697b061050ee0cefcdf3d0914b830fa6f2841355537ec84f51123c4ef
+machine_hash: e3d70862ba834357e9804493b958bf5ab4c6484abf488c7a5a2316cef91b3b74
 product: cursor
 product_name: Cursor
 record:
@@ -72,6 +72,8 @@ type: change
 # In the Agents Window, canvases are durable artifacts that live in the side panel…
 
 **Cursor** · 2026-04-15 · [[Themes/developer-workflow|Developer Workflow]] · [Official source](https://cursor.com/changelog/04-15-26) · from [[Releases/Cursor/cursor-2026-04-15-canvases-https-cursor-com-changelog-04-15-26-cd056bf7|Canvases]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -96,7 +98,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
+- Earliest classified record in the tracked set (unreviewed): 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

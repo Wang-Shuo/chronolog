@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: c72499f39a4554b6886aa0607dad08f9cfb27143fc8b3a80022302ec4b771fcd
+machine_hash: 20d2e5018d5d7715315ee6ca2c164fd5cb6f678f21d819444a50b99f82c27409
 product: google-antigravity
 product_name: Google Antigravity
 record:
@@ -61,6 +61,8 @@ type: change
 # Improved performance while responses stream in and when switching between conversations
 
 **Google Antigravity** · 2026-10-27 · [[Themes/reliability-performance|Reliability and Performance]] · [Official source](https://antigravity.google/releases?tab=hub&version=2.28.0) · from [[Releases/Google Antigravity/google-antigravity-2026-10-27-rel-hub-2-28-0-7ce90829|HUB v2.28.0 — Built-in browser and attachments of any file type]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -94,7 +96,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 5ddf34210f29e1e9f3596fdbd3d01920b57e634fc6c2ff6dce51138d713ef534
+machine_hash: 7a270501be02a9aa98ae828f712cc8dc37f8fc69eba59dc32495915ffb50e080
 product: chatgpt
 product_name: ChatGPT
 record:
@@ -68,6 +68,8 @@ type: change
 # Personality and custom instructions now apply to all chats
 
 **ChatGPT** · 2025-11-07 · [[Themes/memory|Memory and Personalization]] · [Official source](https://help.openai.com/en/articles/6825453-chatgpt-release-notes#personality-and-custom-instructions-now-apply-to-all-chats) · from [[Releases/ChatGPT/chatgpt-2025-11-07-personality-and-custom-instructions-now-apply-to-all-chats-81e2ff22|Personality and custom instructions now apply to all chats]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -90,7 +92,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-20 · ChatGPT · [[Changes/ChatGPT/2023-07-20-we-re-starting-to-roll-out-custom-instructions-giving-you-more-control-over-chat-37833c|Custom instructions are rolling out in beta]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-20 · ChatGPT · [[Changes/ChatGPT/2023-07-20-we-re-starting-to-roll-out-custom-instructions-giving-you-more-control-over-chat-37833c|Custom instructions are rolling out in beta]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

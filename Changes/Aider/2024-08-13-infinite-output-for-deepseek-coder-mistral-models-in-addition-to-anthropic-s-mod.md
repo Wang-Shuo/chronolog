@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: b868c618e348e1104c18ab72d07c185a86e1fc8e3e2791b31d770617d14bbcdd
+machine_hash: 471dfadd6b631048f3a883e103ed547fa996c558deab3a045876883bca990f83
 product: aider
 product_name: Aider
 record:
@@ -61,6 +61,8 @@ type: change
 # Infinite output for DeepSeek Coder, Mistral models in addition to Anthropic's models
 
 **Aider** · 2024-08-13 · [[Themes/model-support|Model Support]] · [Official source](https://github.com/Aider-AI/aider/releases/tag/v0.50.0) · from [[Releases/Aider/aider-2024-08-13-v0-50-0-github-170044522-4391dc3d|Aider v0.50.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -89,7 +91,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

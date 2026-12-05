@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 86654f926bf2a0c296976b02ae8a38de8779d72f28b70ce2fe2224ade80a1d4a
+machine_hash: fec91c0600dd0b856f14b28298501b870dad36ac8b28d60a54203bc0bd2b7b15
 product: devin
 product_name: Devin
 record:
@@ -43,10 +43,10 @@ record:
   title: IdP Groups Settings Page
   type: change
 related_changes:
-- '[[Changes/Gemini CLI/2025-08-05-3-context-window-changes-in-v0-1-17|3 Context Window
-  changes in v0.1.17]]'
-- '[[Changes/Cursor/2025-08-06-admin-api-for-blocklists-block-specific-files-or-directories-from-being-indexed|Admin
-  API for blocklists]]'
+- '[[Changes/Cline/2025-07-26-change-the-claude-code-max-output-tokens-by-barreirot-in-https-github-com-cline|Change
+  the CLAUDE_CODE_MAX_OUTPUT_TOKENS]]'
+- '[[Changes/Cursor/2025-07-29-at-the-end-of-a-conversation-you-can-now-see-how-much-of-the-context-window-is-u|View
+  context usage in Chat]]'
 - '[[Changes/Devin/2025-08-06-linear-org-auto-switch|Linear Org Auto-Switch]]'
 source_release: '[[Releases/Devin/devin-2025-08-06-2025-08-06-0a3b54f6|devin-2025-08-06-2025-08-06-0a3b54f6]]'
 source_type: devin_changelog
@@ -59,6 +59,8 @@ type: change
 # IdP Groups Settings Page
 
 **Devin** · 2025-08-06 · [[Themes/context-window|Context Window]] · Launch · [Official source](https://docs.devin.ai/release-notes/2025) · from [[Releases/Devin/devin-2025-08-06-2025-08-06-0a3b54f6|Devin updates — 2025-08-06]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -80,14 +82,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Context Window
 
-- Earlier: 2025-08-06 · Cursor · [[Changes/Cursor/2025-08-06-admin-api-for-blocklists-block-specific-files-or-directories-from-being-indexed|Admin API for blocklists]]
-- Later: 2025-08-06 · Gemini CLI · [[Changes/Gemini CLI/2025-08-06-3-context-window-changes-in-v0-1-18|3 Context Window changes in v0.1.18]]
+- Earlier: 2025-07-29 · Cursor · [[Changes/Cursor/2025-07-29-at-the-end-of-a-conversation-you-can-now-see-how-much-of-the-context-window-is-u|View context usage in Chat]]
+- Later: 2025-08-06 · LM Studio · [[Changes/LM Studio/2025-08-06-gpt-oss-openai-compat-api-remove-structural-tokens-etc-from-v1-chat-completions|gpt-oss OpenAI-compat API Remove structural tokens (, , etc...)…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

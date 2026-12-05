@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: policy
-machine_hash: 89b107c620e6bfa4a92975855265aa3bd214525f493c3674287e652910456c09
+machine_hash: 4fed87d92cdc864584f141128c34e69ebe608dad6b4ba40d0e64a06ed75d91f6
 product: descript
 product_name: Descript
 record:
@@ -58,6 +58,8 @@ type: change
 # White Glove Sunset Update
 
 **Descript** · 2024-03-04 · [[Themes/voice|Voice and Audio]] · Policy · [Official source](https://feedback.descript.com/changelog/release-version-84) · from [[Releases/Descript/descript-2024-03-04-65e60ab1e3ea7de031601850-e6977776|Release Version 84]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -84,7 +86,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 2c99e4928bfa112e8bc92c0851a9482737d043419ffc5f38a40b4d521d9a1c25
+machine_hash: 3be541c440182747927e3deaba31d3170189d3bc58d346b26126fca7a8d0d6ad
 product: github-copilot-cli
 product_name: GitHub Copilot CLI
 record:
@@ -56,6 +56,8 @@ type: change
 # Directories now appear in @mention autocomplete
 
 **GitHub Copilot CLI** · 2026-01-28 · [[Themes/editor-experience|Editor Experience]] · [Official source](https://github.com/github/copilot-cli/releases/tag/v0.0.397) · from [[Releases/GitHub Copilot CLI/github-copilot-cli-2026-01-28-v0-0-397-github-280804051-8969738d|0.0.397]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -84,7 +86,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

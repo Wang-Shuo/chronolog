@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 56ef1d54aa8c03726703f985d82479a66b24f586c64ee0f00d950eadc61c9637
+machine_hash: 9b89b0b1a8c586aa34a435ee387de1ec846fba7e08f9adf12592708940dc7cbe
 product: cursor
 product_name: Cursor
 record:
@@ -61,10 +61,10 @@ record:
   title: Cursor launches Projects
   type: change
 related_changes:
+- '[[Changes/Codex CLI/2026-09-09-17-context-window-changes-in-rust-v0-154-0|17 Context
+  Window changes in rust-v0.154.0]]'
 - '[[Changes/Kimi Code/2026-09-09-web-support-permanently-deleting-sessions-from-the-session-row-context-menu-with|web:
   Support permanently deleting sessions from the session row context menu…]]'
-- '[[Changes/Lovable/2026-09-09-readable-previews-for-csv-and-tsv-files|Readable previews
-  for CSV and TSV files]]'
 - '[[Changes/Cursor/2026-09-10-you-shouldn-t-have-to-onboard-an-agent-every-time-you-start-a-task-each-project|Shared
   context]]'
 source_release: '[[Releases/Cursor/cursor-2026-09-10-cursor-projects-https-cursor-com-changelog-projects-105aab75|cursor-2026-09-10-cursor-projects-https-cursor-com-changelog-projects-105aab75]]'
@@ -78,6 +78,8 @@ type: change
 # Cursor launches Projects
 
 **Cursor** · 2026-09-10 · [[Themes/context-window|Context Window]] · Launch · [Official source](https://cursor.com/changelog/projects) · from [[Releases/Cursor/cursor-2026-09-10-cursor-projects-https-cursor-com-changelog-projects-105aab75|Cursor Projects]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -99,14 +101,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Context Window
 
-- Earlier: 2026-09-09 · Lovable · [[Changes/Lovable/2026-09-09-readable-previews-for-csv-and-tsv-files|Readable previews for CSV and TSV files]]
+- Earlier: 2026-09-09 · Kimi Code · [[Changes/Kimi Code/2026-09-09-web-support-permanently-deleting-sessions-from-the-session-row-context-menu-with|web: Support permanently deleting sessions from the session row context menu…]]
 - Later: 2026-09-10 · Dify · [[Changes/Dify/2026-09-10-6-context-window-changes-in-1-17-1|6 Context Window changes in 1.17.1]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

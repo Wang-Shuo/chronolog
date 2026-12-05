@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: change
-machine_hash: b9a423080d3e92e4949c175ddcb8e18b944b13afc4c1b7a4e2ff965bf3a5012a
+machine_hash: 46cf4a8f2affb04c2312ec7e52eaefe43a9baca6453d7d277ff3530e1d120c0d
 product: cline
 product_name: Cline
 record:
@@ -75,6 +75,8 @@ type: change
 # Add 200k context window variant for Claude Sonnet 4 to OpenRouter and Cline providers
 
 **Cline** · 2025-08-29 · [[Themes/context-window|Context Window]] · [Official source](https://github.com/cline/cline/releases/tag/v3.26.7) · from [[Releases/Cline/cline-2025-08-29-v3-26-7-github-243606037-1d3100d2|v3.26.7]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -97,7 +99,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

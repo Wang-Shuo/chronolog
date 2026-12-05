@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: d87ab3229e8881902aab546d90435e5f8f261adbc928992d13f84432b464d1f6
+machine_hash: 3faa36e1d051ebf33c9541e7a1818714e33a9c75a71170df88c90a3a3f81be71
 product: midjourney
 product_name: Midjourney
 record:
@@ -61,6 +61,8 @@ type: change
 # Creating personalization profiles for V8.2 now has a much larger and improved pool…
 
 **Midjourney** · 2026-07-24 · [[Themes/memory|Memory and Personalization]] · [Official source](https://updates.midjourney.com/version-8-2/) · from [[Releases/Midjourney/midjourney-2026-07-24-https-updates-midjourney-com-version-8-2-c40d49c3|Version 8.2]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -80,13 +82,13 @@ type: change
 ## Nearby in Memory and Personalization
 
 - Earlier: 2026-07-21 · v0 · [[Changes/v0/2026-07-21-design-systems-personal-scope-imports-save-to-your-own-memory-the-selector-reset|Design systems: personal-scope imports save to your own memory, the selector resets…]]
-- Later: 2026-07-27 · Open WebUI · [[Changes/Open WebUI/2026-07-27-7-memory-and-personalization-changes-in-v0-11-0|7 Memory and Personalization changes in v0.11.0]]
+- Later: 2026-07-28 · Dify · [[Changes/Dify/2026-07-28-test-use-sqlite-sessions-in-core-memory-by-asukaminato0721-in-https-github-com-l|test: use SQLite sessions in core memory]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-20 · ChatGPT · [[Changes/ChatGPT/2023-07-20-we-re-starting-to-roll-out-custom-instructions-giving-you-more-control-over-chat-37833c|Custom instructions are rolling out in beta]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-20 · ChatGPT · [[Changes/ChatGPT/2023-07-20-we-re-starting-to-roll-out-custom-instructions-giving-you-more-control-over-chat-37833c|Custom instructions are rolling out in beta]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

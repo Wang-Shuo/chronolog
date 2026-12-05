@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: a21a84c3149f1acb950f4e7bb629f98740cec335739d1bfa499d20760cd62044
+machine_hash: cc398bed7c4a270ec026348d53d876b4fe69db9d0ba9d530221af78eda59d900
 product: raycast
 product_name: Raycast
 record:
@@ -61,9 +61,8 @@ record:
   title: Dictation brings fast, accurate voice-to-text to Raycast on Mac
   type: change
 related_changes:
-- '[[Changes/Claude Code/2026-04-28-voice-mode-keybindings-bound-to-caps-lock-now-show-an-error-since-terminals-don|Voice
-  mode: keybindings bound to Caps Lock now show an error since terminals don''t…]]'
 - '[[Changes/ElevenLabs/2026-05-04-packages|Packages]]'
+- '[[Changes/ElevenLabs/2026-05-04-android-sdk|Android SDK]]'
 - '[[Changes/Gemini CLI/2026-05-05-feat-voice-implement-real-time-voice-mode-with-cloud-and-local-backends-by-abhij|feat(voice):
   implement real-time voice mode with cloud and local backends]]'
 source_release: '[[Releases/Raycast/raycast-2026-05-08-macos-0-57-0bde5a1b|raycast-2026-05-08-macos-0-57-0bde5a1b]]'
@@ -77,6 +76,8 @@ type: change
 # Dictation brings fast, accurate voice-to-text to Raycast on Mac
 
 **Raycast** · 2026-05-08 · [[Themes/voice|Voice and Audio]] · [Official source](https://www.raycast.com/changelog/macos/0-57) · from [[Releases/Raycast/raycast-2026-05-08-macos-0-57-0bde5a1b|Raycast macos 0.57]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -109,7 +110,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 1d450cfde85e5fcc00f3e5c90d1fcfce05373f2b303f1d05bd33ed02596c4b5e
+machine_hash: d1bcdfbd48b73c389f0ac606f9441cabf8a99d540a5ddc04920e197e2bbe0123
 product: cursor
 product_name: Cursor
 record:
@@ -48,7 +48,7 @@ record:
   title: 3 Apps and Integrations changes in 2.6
   type: change
 related_changes:
-- '[[Changes/ElevenLabs/2026-03-02-sdk-releases|SDK Releases]]'
+- '[[Changes/ElevenLabs/2026-03-02-python-sdk|Python SDK]]'
 - '[[Changes/v0/2026-03-02-2-apps-and-integrations-changes-in-bug-fixes-and-improvements-for-mar-2nd|2
   Apps and Integrations changes in Bug fixes and improvements for Mar 2nd]]'
 - '[[Changes/Cline/2026-03-03-3-apps-and-integrations-changes-in-v3-69-0|3 Apps and
@@ -64,6 +64,8 @@ type: change
 # 3 Apps and Integrations changes in 2.6
 
 **Cursor** · 2026-03-03 · [[Themes/apps-integrations|Apps and Integrations]] · Digest · [Official source](https://cursor.com/changelog/2-6) · from [[Releases/Cursor/cursor-2026-03-03-2-6-https-cursor-com-changelog-2-6-0fa7f1a3|MCP Apps and Team Marketplaces for Plugins]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -105,7 +107,7 @@ Source: https://cursor.com/changelog/2-6
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 1a5eb89515bf1428a0f3317f1cc8db83fda15e0c9e2a1a5904f63190b5d9d80f
+machine_hash: cf88190e22fd722b76892f6d14b7376e9e515bad56d1d16067ebbbb2907370f0
 product: replit
 product_name: Replit
 record:
@@ -49,11 +49,11 @@ record:
   title: Teams members page improvements
   type: change
 related_changes:
+- "[[Changes/Open WebUI/2025-06-10-dedicated-user-role-edit-modal-updating-user-roles-now-reliably-opens-a-dedicate|\U0001F4DD
+  Dedicated User Role Edit Modal]]"
 - '[[Changes/ChatGPT/2025-06-12-sharing-chats-from-projects|Sharing chats from projects]]'
 - '[[Changes/ChatGPT/2025-06-12-starting-today-we-re-adding-several-updates-to-projects-in-chatgpt-to-help-you-d|Starting
   today, we’re adding several updates to projects in ChatGPT to help you do…]]'
-- '[[Changes/Cursor/2025-06-12-use-cursor-where-your-team-works-3e7ca8|Use Cursor
-  where your team works]]'
 source_release: '[[Releases/Replit/replit-2025-06-13-2025-06-13-6b3d531f|replit-2025-06-13-2025-06-13-6b3d531f]]'
 source_type: replit_changelog
 theme: collaboration
@@ -65,6 +65,8 @@ type: change
 # Teams members page improvements
 
 **Replit** · 2025-06-13 · [[Themes/collaboration|Collaboration]] · Launch · [Official source](https://docs.replit.com/updates/2025/06/13/changelog) · from [[Releases/Replit/replit-2025-06-13-2025-06-13-6b3d531f|Replit updates — 2025-06-13]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,14 +88,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Collaboration
 
-- Earlier: 2025-06-12 · Cursor · [[Changes/Cursor/2025-06-12-use-cursor-where-your-team-works-3e7ca8|Use Cursor where your team works]]
+- Earlier: 2025-06-12 · ChatGPT · [[Changes/ChatGPT/2025-06-12-starting-today-we-re-adding-several-updates-to-projects-in-chatgpt-to-help-you-d|Starting today, we’re adding several updates to projects in ChatGPT to help you do…]]
 - Later: 2025-06-16 · Open WebUI · [[Changes/Open WebUI/2025-06-16-global-image-compression-option-effortlessly-set-image-compression-globally-so-a|🖼️ Global Image Compression Option]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
+- Earliest classified record in the tracked set (unreviewed): 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: launch
-machine_hash: 1f39a33e69a952755532ddb6bb882985f13e45931c7b37962c40ff5a04aa5881
+machine_hash: 94a0b06c4ef3fa6e2463b5c4575abaae99f530c2a34d168d5a13dd0e5d1b80ff
 product: elevenlabs
 product_name: ElevenLabs
 record:
@@ -111,6 +111,8 @@ type: change
 # ElevenAgents
 
 **ElevenLabs** · 2026-03-02 · [[Themes/interface-experience|Interface Experience]] · Launch · [Official source](https://elevenlabs.io/docs/changelog/2026/3/2) · from [[Releases/ElevenLabs/elevenlabs-2026-03-02-2026-03-02-97fa6f5d|ElevenLabs updates — 2026-03-02]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -149,7 +151,6 @@ type: change
 - [[Changes/ElevenLabs/2026-03-02-python-sdk|Python SDK]] · Apps and Integrations
 - [[Changes/ElevenLabs/2026-03-02-audio-native|Audio Native]] · Voice and Audio
 - [[Changes/ElevenLabs/2026-03-02-new-schemas|New Schemas]] · Agent Mode
-- [[Changes/ElevenLabs/2026-03-02-sdk-releases|SDK Releases]] · Apps and Integrations
 - [[Changes/ElevenLabs/2026-03-02-elevenagents-bb56b9|ElevenAgents]] · Agent Mode
 - [[Changes/ElevenLabs/2026-03-02-voices-cb334d|Voices]] · Voice and Audio
 - [[Changes/ElevenLabs/2026-03-02-music|Music]] · Voice and Audio
@@ -165,7 +166,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

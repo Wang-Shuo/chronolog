@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: launch
-machine_hash: 5612877c994f7bb6410448ee9eafc254f6d626c0f89c21b42e51eabee9df0f32
+machine_hash: 17a22d8ba4ef57d49a99242bb00410db35770fd7da951063ddba5247f538af78
 product: replit
 product_name: Replit
 record:
@@ -63,6 +63,8 @@ type: change
 # Agent actions
 
 **Replit** · 2025-02-07 · [[Themes/agent-mode|Agent Mode]] · Launch · [Official source](https://docs.replit.com/updates/2025/02/07/changelog) · from [[Releases/Replit/replit-2025-02-07-2025-02-07-c5bc91d9|Replit updates — 2025-02-07]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -77,7 +79,7 @@ type: change
 - [[Changes/Replit/2025-02-07-agent-is-now-free-to-try|Agent is now free to try]] · Agent Mode
 - [[Changes/Replit/2025-02-07-new-replit-app-cover-pages|New Replit App cover pages]] · Agent Mode
 - [[Changes/Replit/2025-02-07-improved-database-viewer|Improved database viewer]] · Reliability and Performance
-- [[Changes/Replit/2025-02-07-replit-mobile|Replit Mobile]] · Mobile and Desktop
+- [[Changes/Replit/2025-02-07-replit-mobile|Replit Mobile]] · Reliability and Performance
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
@@ -90,7 +92,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

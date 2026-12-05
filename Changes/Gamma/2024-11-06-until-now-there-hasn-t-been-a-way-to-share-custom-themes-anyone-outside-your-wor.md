@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 6f92ded80616f1e5add0c5c84c6bf2173d6de6334a8707b94dafb812892ef58a
+machine_hash: 6f2261bed136f719cd66319d66b629532709f2a7c3223134b31c4d64f9aa22b9
 product: gamma
 product_name: Gamma
 record:
@@ -65,6 +65,8 @@ type: change
 # Theme sharing link
 
 **Gamma** · 2024-11-06 · [[Themes/collaboration|Collaboration]] · [Official source](https://ideas.gamma.app/changelog/theme-sharing-link) · from [[Releases/Gamma/gamma-2024-11-06-672bc81a3ed62cd05bb8eb26-f9580bb6|Theme sharing link]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -89,7 +91,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
+- Earliest classified record in the tracked set (unreviewed): 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

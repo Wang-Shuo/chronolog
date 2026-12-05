@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 16de99c28db0fe72faa09c9bd8c1f59e657eb7d32ac4f5f82ccc5dd9b7402c26
+machine_hash: f26c93ac96548b611394e98dcdedf243e0def3024f83fc9cbdfdb2e50c5736da
 product: notion
 product_name: Notion
 record:
@@ -76,6 +76,8 @@ type: change
 # New API integrations with Neeva & n8n
 
 **Notion** · 2021-07-27 · [[Themes/apps-integrations|Apps and Integrations]] · Launch · [Official source](https://www.notion.com/releases/2021-07-27) · from [[Releases/Notion/notion-2021-07-27-https-www-notion-com-releases-2021-07-27-7f038e82|Notion for non-profits ❤️]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -100,13 +102,13 @@ type: change
 ## Nearby in Apps and Integrations
 
 - Earlier: 2021-07-14 · Notion · [[Changes/Notion/2021-07-14-new-api-integration-with-back|New API integration with Back]]
-- Later: 2021-07-29 · Raycast · [[Changes/Raycast/2021-07-29-root-search-add-support-for-detecting-apps-or-preferences-via-symlinked-folders|Root Search : Add support for detecting apps or preferences via symlinked folders]]
+- Later: 2021-08-24 · Notion · [[Changes/Notion/2021-08-24-new-api-integration-with-tactiq|New API integration with Tactiq]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

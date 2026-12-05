@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: b874094593a0ee8c60e5208b8e6fb832c68d4ef4ad227db7188ccd1fec077e8d
+machine_hash: 1f6d740e9e18c192f2a541307d293256810584167e9bf2949431c00a652ecebf
 product: claude
 product_name: Claude
 record:
@@ -44,12 +44,12 @@ record:
   title: Claude Code access added to Team plan Standard seats
   type: change
 related_changes:
+- '[[Changes/OpenCode/2026-01-11-core-extract-external-directory-validation-to-shared-utility-to-reduce-code-dupl|Core
+  Extract external directory validation to shared utility to reduce code…]]'
 - '[[Changes/Microsoft 365 Copilot/2026-01-13-connect-microsoft-365-copilot-with-guru-for-enhanced-insights-web-microsoft-365|Connect
   Microsoft 365 Copilot with Guru for enhanced insights…]]'
 - '[[Changes/Codex CLI/2026-01-15-2-collaboration-changes-in-rust-v0-85-0|2 Collaboration
   changes in rust-v0.85.0]]'
-- '[[Changes/Granola/2026-01-15-granola-now-works-seamlessly-for-the-tens-of-millions-of-people-who-work-on-team|Sign
-  in with Microsoft is here]]'
 source_release: '[[Releases/Claude/claude-2026-01-16-2026-01-16-d287c407|claude-2026-01-16-2026-01-16-d287c407]]'
 source_type: claude_changelog
 theme: collaboration
@@ -61,6 +61,8 @@ type: change
 # Claude Code access added to Team plan Standard seats
 
 **Claude** · 2026-01-16 · [[Themes/collaboration|Collaboration]] · Launch · [Official source](https://support.claude.com/en/articles/12138966-release-notes#h_f2dfe03b6d) · from [[Releases/Claude/claude-2026-01-16-2026-01-16-d287c407|Claude updates — 2026-01-16]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -79,14 +81,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Collaboration
 
-- Earlier: 2026-01-15 · Granola · [[Changes/Granola/2026-01-15-granola-now-works-seamlessly-for-the-tens-of-millions-of-people-who-work-on-team|Sign in with Microsoft is here]]
+- Earlier: 2026-01-15 · Codex CLI · [[Changes/Codex CLI/2026-01-15-2-collaboration-changes-in-rust-v0-85-0|2 Collaboration changes in rust-v0.85.0]]
 - Later: 2026-01-16 · Codex CLI · [[Changes/Codex CLI/2026-01-16-collaboration-wait-calls-can-block-on-multiple-ids-in-one-request-simplifying-mu|Collaboration wait calls can block on multiple IDs in one request, simplifying…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
+- Earliest classified record in the tracked set (unreviewed): 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 7433c3d87f5378ce023329c7f57269d853d1a0a425eb7778464dff069d39600b
+machine_hash: fa4f43a05391e2ae8e0bb96c722aa81633cadaecffc0c318d3ecc7b5648cd364
 product: gemini-cli
 product_name: Gemini CLI
 record:
@@ -41,8 +41,8 @@ record:
   title: Default enable narration for the team
   type: change
 related_changes:
-- '[[Changes/Microsoft 365 Copilot/2026-04-07-microsoft-365-copilot-chat-available-in-teams-chats-channels-and-meetings-window|Microsoft
-  365 Copilot Chat available in Teams chats, channels, and meetings…]]'
+- '[[Changes/Microsoft 365 Copilot/2026-04-07-share-onedrive-files-with-a-copilot-generated-summary-in-windows-windows-onedriv|Share
+  OneDrive files with a Copilot-generated summary in Windows Windows (OneDrive)]]'
 - '[[Changes/Notion/2026-04-07-you-can-now-share-your-notion-ai-chats-as-a-read-only-link-share-a-helpful-respo|Share
   Notion AI chats as a link]]'
 - '[[Changes/Cursor/2026-04-08-redesigned-bugbot-settings-and-split-personal-and-team-settings-into-clearer-sec|Redesigned
@@ -58,6 +58,8 @@ type: change
 # Default enable narration for the team
 
 **Gemini CLI** · 2026-04-08 · [[Themes/collaboration|Collaboration]] · [Official source](https://github.com/google-gemini/gemini-cli/releases/tag/v0.37.0) · from [[Releases/Gemini CLI/gemini-cli-2026-04-08-v0-37-0-github-306699346-f88de07d|Release v0.37.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -74,12 +76,12 @@ type: change
 - [[Changes/Gemini CLI/2026-04-08-refine-onboarding-metrics-to-log-the-duration-explicitly-and-use-the-tier-name-b|Refine onboarding metrics to log the duration explicitly and use the tier name]] · Interface Experience
 - [[Changes/Gemini CLI/2026-04-08-11-agent-mode-changes-in-v0-37-0|11 Agent Mode changes in v0.37.0]] · Agent Mode
 - [[Changes/Gemini CLI/2026-04-08-2-memory-and-personalization-changes-in-v0-37-0|2 Memory and Personalization changes in v0.37.0]] · Memory and Personalization
-- [[Changes/Gemini CLI/2026-04-08-5-context-window-changes-in-v0-37-0|5 Context Window changes in v0.37.0]] · Context Window
 - [[Changes/Gemini CLI/2026-04-08-5-model-support-changes-in-v0-37-0|5 Model Support changes in v0.37.0]] · Model Support
 - [[Changes/Gemini CLI/2026-04-08-docs-update-quotas-and-pricing-by-jkcinouye-in-https-github-com-google-gemini-ge|Docs: Update quotas and pricing]] · Pricing Model
 - [[Changes/Gemini CLI/2026-04-08-3-apps-and-integrations-changes-in-v0-37-0|3 Apps and Integrations changes in v0.37.0]] · Apps and Integrations
 - [[Changes/Gemini CLI/2026-04-08-16-safety-and-privacy-changes-in-v0-37-0|16 Safety and Privacy changes in v0.37.0]] · Safety and Privacy
 - [[Changes/Gemini CLI/2026-04-08-52-other-changes-in-v0-37-0|52 other changes in v0.37.0]] · Other changes
+- [[Changes/Gemini CLI/2026-04-08-5-context-window-changes-in-v0-37-0|5 other changes in v0.37.0]] · Other changes
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
@@ -92,7 +94,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
+- Earliest classified record in the tracked set (unreviewed): 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

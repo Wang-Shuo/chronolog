@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 61aea0763e9038b0c6e026f9ebd08dedfe811f6625438033a33917c5ae761ad8
+machine_hash: 9ec43cebb5327ddae1269ae5cd052700d2393fe5591a04f60860594c4347e306
 product: lovable
 product_name: Lovable
 record:
@@ -56,10 +56,10 @@ record:
   title: Reworked AI model training settings
   type: change
 related_changes:
+- '[[Changes/Kimi Code/2026-08-06-2-model-support-changes-in-kimi-code-0-34-0|2 Model
+  Support changes in Kimi Code 0.34.0]]'
 - '[[Changes/Superwhisper/2026-08-06-introducing-the-s1-family-of-models|Introducing
   the S1 family of models]]'
-- '[[Changes/Claude Code/2026-08-07-changed-the-bash-tool-description-to-always-note-that-command-output-is-displaye|Changed
-  the Bash tool description to always note that command output is displayed…]]'
 - '[[Changes/Codex CLI/2026-08-07-13-model-support-changes-in-rust-v0-147-0|13 Model
   Support changes in rust-v0.147.0]]'
 source_release: '[[Releases/Lovable/lovable-2026-08-07-2026-08-07-d8d80b64|lovable-2026-08-07-2026-08-07-d8d80b64]]'
@@ -73,6 +73,8 @@ type: change
 # Reworked AI model training settings
 
 **Lovable** · 2026-08-07 · [[Themes/model-support|Model Support]] · Launch · [Official source](https://docs.lovable.dev/changelog) · from [[Releases/Lovable/lovable-2026-08-07-2026-08-07-d8d80b64|Lovable updates — 2026-08-07]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -101,7 +103,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

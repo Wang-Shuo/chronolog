@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: a1f8d897cd93e0f6882570b370143c9ea1f33c98d5267b51bea6d870528c7000
+machine_hash: 40a2bb6ff8ddc765a1cb4995c044e1353205bc6e468b9e47020ff594916e120a
 product: ollama
 product_name: Ollama
 record:
@@ -61,6 +61,8 @@ type: change
 # A compact sibling, [Nemotron 3.5…
 
 **Ollama** · 2026-10-14 · [[Themes/agent-mode|Agent Mode]] · [Official source](https://github.com/ollama/ollama/releases/tag/v0.40.5) · from [[Releases/Ollama/ollama-2026-10-14-v0-40-5-github-413093320-5ea8d6c0|v0.40.5]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -82,13 +84,13 @@ type: change
 ## Nearby in Agent Mode
 
 - Earlier: 2026-10-14 · Kimi Code · [[Changes/Kimi Code/2026-10-14-2-agent-mode-changes-in-kimi-code-2-2-0|2 Agent Mode changes in Kimi Code 2.2.0]]
-- Later: 2026-10-14 · Qoder · [[Changes/Qoder/2026-10-14-interactive-visualizations-agent-responses-in-local-tasks-can-now-display-intera|Interactive visualizations: Agent responses in local tasks can now display…]]
+- Later: 2026-10-14 · Qoder · [[Changes/Qoder/2026-10-14-locked-use-beta-on-macos-14-4-or-later-enable-locked-use-in-settings-computer-us|Locked use (Beta)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: c02bc1174cb312e66500319b27f7107a085692b7d4b03e490fb79ffcbe86b9f0
+machine_hash: 7a9604bb2aaedc1617180f35b20729ab189dbde854aa29d559f0c4780fe49678
 product: google-antigravity
 product_name: Google Antigravity
 record:
@@ -62,6 +62,8 @@ type: change
 # 2 Interface Experience changes in IDE v2.5.2 — Queued Messages, File…
 
 **Google Antigravity** · 2026-08-12 · [[Themes/interface-experience|Interface Experience]] · Digest · [Official source](https://antigravity.google/releases?tab=ide&version=2.5.2) · from [[Releases/Google Antigravity/google-antigravity-2026-08-12-rel-ide-2-5-2-37e14a82|IDE v2.5.2 — Queued Messages, File Attachments, and Performance Improvements]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -95,7 +97,7 @@ Source: https://antigravity.google/releases?tab=ide&version=2.5.2
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 5cbde3ef75cd379dceda616b6019f20cac92d5f6834a2aee19d4efab5dffe07d
+machine_hash: 9649ecd5451c9d7d8eca94be8f105457c79425b98b7d8221c5379076a4faff50
 product: claude-code
 product_name: Claude Code
 record:
@@ -48,7 +48,8 @@ related_changes:
   stays active until background agents and shell commands finish, and user…]]'
 - '[[Changes/Google Antigravity/2026-04-07-new-agent-permissions-system-accessible-in-settings|New
   agent permissions system accessible in settings]]'
-- '[[Changes/Google Antigravity/2026-04-07-agent-permissions|Agent Permissions]]'
+- '[[Changes/Z.ai API/2026-04-07-designed-for-long-horizon-tasks-glm-5-1-can-work-independently-for-up-to-8-hours|Designed
+  for long-horizon tasks, GLM-5.1 can work independently for up to 8 hours…]]'
 source_release: '[[Releases/Claude Code/claude-code-2026-04-08-v2-1-97-github-306811434-0f57bf33|claude-code-2026-04-08-v2-1-97-github-306811434-0f57bf33]]'
 source_type: github_releases
 theme: agent-mode
@@ -60,6 +61,8 @@ type: change
 # 2 Agent Mode changes in v2.1.97
 
 **Claude Code** · 2026-04-08 · [[Themes/agent-mode|Agent Mode]] · Digest · [Official source](https://github.com/anthropics/claude-code/releases/tag/v2.1.97) · from [[Releases/Claude Code/claude-code-2026-04-08-v2-1-97-github-306811434-0f57bf33|v2.1.97]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,14 +89,14 @@ Source: https://github.com/anthropics/claude-code/releases/tag/v2.1.97
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Agent Mode
 
-- Earlier: 2026-04-07 · Google Antigravity · [[Changes/Google Antigravity/2026-04-07-agent-permissions|Agent Permissions]]
+- Earlier: 2026-04-07 · Z.ai API · [[Changes/Z.ai API/2026-04-07-designed-for-long-horizon-tasks-glm-5-1-can-work-independently-for-up-to-8-hours|Designed for long-horizon tasks, GLM-5.1 can work independently for up to 8 hours…]]
 - Later: 2026-04-08 · Devin · [[Changes/Devin/2026-04-08-higher-quality-wiki-v2|Higher-Quality Wiki v2]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

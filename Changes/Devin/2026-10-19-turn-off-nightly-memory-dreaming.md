@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 6e7197e38e8c84ca96be81e77693dab46a208d0107b55c91263242c8a8a70aca
+machine_hash: 715e90a1ffd083cde039534dc2db01434ade6fde3f4960e49b1c68213f14d332
 product: devin
 product_name: Devin
 record:
@@ -40,13 +40,20 @@ record:
   source_release: devin-2026-10-19-2026-10-19-dd219c14
   source_type: devin_changelog
   theme: memory
+  theme_review:
+    rationale: Users can disable background memory maintenance while retaining personal
+      memory.
+    reviewed_on: '2026-11-10'
+    reviewer: Codex · archived-evidence semantic review
+    source_sha256: 07630e230f233f75836dd7eb533633f727735f917bc2cea21fde751c796a1b31
+    theme: memory
   title: Turn Off Nightly Memory Dreaming
   type: change
 related_changes:
-- '[[Changes/Raycast/2026-10-16-lighter-at-startup-raycast-uses-about-20-less-memory-at-launch-and-starts-faster|Lighter
-  at startup : Raycast uses about 20% less memory at launch and starts faster]]'
-- '[[Changes/Raycast/2026-10-16-lighter-at-startup-raycast-uses-about-20-less-memory-at-launch-and-starts-faster-bbc58a|Lighter
-  at startup : Raycast uses about 20% less memory at launch and starts faster]]'
+- "[[Changes/Open WebUI/2026-10-16-built-in-tools-turned-back-on-stay-on-a-built-in-tool-such-as-memory-that-is-off|\U0001F9F0
+  Built-in tools turned back on stay on. A built-in tool such as Memory…]]"
+- '[[Changes/OpenClaw/2026-10-16-schedule-inspection-during-recovery-updates-and-doctor-can-continue-when-optiona|Schedule
+  inspection during recovery]]'
 - '[[Changes/OpenClaw/2026-10-18-memory-search-recognizes-more-accented-and-korean-spellings-and-keeps-keyword-se|Memory
   search recognizes more accented and Korean spellings and keeps keyword search…]]'
 source_release: '[[Releases/Devin/devin-2026-10-19-2026-10-19-dd219c14|devin-2026-10-19-2026-10-19-dd219c14]]'
@@ -60,6 +67,8 @@ type: change
 # Turn Off Nightly Memory Dreaming
 
 **Devin** · 2026-10-19 · [[Themes/memory|Memory and Personalization]] · Launch · [Official source](https://docs.devin.ai/release-notes/2026) · from [[Releases/Devin/devin-2026-10-19-2026-10-19-dd219c14|Devin updates — 2026-10-19]]
+
+Theme classification reviewed: 2026-11-10 · Codex · archived-evidence semantic review. This is not a capability launch-date review.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -78,7 +87,7 @@ type: change
 - [[Changes/Devin/2026-10-19-teams-admin-alerts|Teams Admin Alerts]] · Collaboration
 - [[Changes/Devin/2026-10-19-devin-oncall-is-now-generally-available|Devin Oncall Is Now Generally Available]] · Apps and Integrations
 - [[Changes/Devin/2026-10-19-clearer-notice-for-unreviewed-changes|Clearer Notice for Unreviewed Changes]] · Developer Workflow
-- [[Changes/Devin/2026-10-19-teams-tag-mentions|Teams Tag Mentions]] · Collaboration
+- [[Changes/Devin/2026-10-19-teams-tag-mentions|Teams Tag Mentions]] · Apps and Integrations
 - [[Changes/Devin/2026-10-19-recover-a-crashed-session-from-teams|Recover a Crashed Session from Teams]] · Collaboration
 - [[Changes/Devin/2026-10-19-clearer-group-chat-permissions|Clearer Group-chat Permissions]] · Collaboration
 <!-- chronolog:end -->
@@ -93,7 +102,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-20 · ChatGPT · [[Changes/ChatGPT/2023-07-20-we-re-starting-to-roll-out-custom-instructions-giving-you-more-control-over-chat-37833c|Custom instructions are rolling out in beta]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-20 · ChatGPT · [[Changes/ChatGPT/2023-07-20-we-re-starting-to-roll-out-custom-instructions-giving-you-more-control-over-chat-37833c|Custom instructions are rolling out in beta]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -11,6 +11,8 @@ if str(ROOT) not in sys.path:
     sys.path.insert(0, str(ROOT))
 
 from _scripts.common import PipelinePaths, card_id_for, read_json, read_yaml, slugify, write_json
+from _scripts.semantic_text import classification_text, non_event_markup, non_event_text, theme_match_text
+from _scripts.semantic_review import load_semantic_reviews, reviewed_theme
 
 
 IMPACT_WORDS = {
@@ -545,9 +547,10 @@ def rank_theme_matches(
     text: str,
     themes: dict[str, dict[str, Any]],
 ) -> list[dict[str, Any]]:
-    normalized = normalize_match_text(text)
+    text = classification_text(text)
     matches = []
     for slug, theme in themes.items():
+        normalized = normalize_match_text(theme_match_text(text, theme))
         canonical = sorted(
             term
             for term in theme.get("canonical_terms", set())
@@ -630,10 +633,11 @@ def semantic_theme_hint(
     text: str,
     themes: dict[str, dict[str, Any]],
 ) -> str | None:
-    normalized = normalize_match_text(text)
+    text = classification_text(text)
     for theme, phrases in SEMANTIC_THEME_RULES:
         if theme not in themes:
             continue
+        normalized = normalize_match_text(theme_match_text(text, themes[theme]))
         if any(contains_phrase(normalized, normalize_match_text(phrase)) for phrase in phrases):
             return theme
     return None
@@ -643,7 +647,10 @@ def semantic_theme_hint(
 # that also names a resource measure, unless it is about memories or memory files.
 RESOURCE_MEMORY_RE = re.compile(
     r"\b(?:footprint|usage|consumption|leaks?|pressure|heap|wasm|preload(?:s|ed|ing)?|"
-    r"\d+(?:\.\d+)?\s?[KMG]B|into memory|"
+    r"\d+(?:\.\d+)?\s?[KMG]B|into memory|maximum[- ]memory|memory[- ]limit|"
+    r"(?:less|lower|reduced|reducing|high|peak|gpu|cpu|system|shared|unified|available) memory|"
+    r"memory (?:allocation|limit|budget|buffer|utilization|monitor)|"
+    r"(?:runtime|system) metrics|garbage collection|"
     r"(?:read|reading|load|loading) (?:the )?(?:entire|large|whole) files?)\b",
     re.I,
 )
@@ -658,6 +665,7 @@ MONEY_RE = r"(?<![\w$])\$\d+(?:[.,]\d+)*[kKmMbB]?(?![\w}'\"])"
 INLINE_CODE_RE = re.compile(r"`+[^`]*`+")
 # (theme, pattern, whether inline code is ignored); the first match wins.
 SPECIFIC_OVERRIDES = (
+    ('account-access', r'\baccount switching\b|\bswitch(?:ing)? (?:between )?(?:two |multiple )?accounts\b', False),
     ('agent-mode', r'^ChatGPT Work is an agent|^We[’\']re introducing dots', False),
     ('collaboration', r'share with specific people|share across your workspace|library sharing|assign viewer or editor', False),
     ('model-support', r'^(?:Added|Introducing) (?:Claude )?(?:Opus|Sonnet|Haiku|Fable|GPT[- ])', False),
@@ -668,6 +676,81 @@ SPECIFIC_OVERRIDES = (
     ('interface-experience', r'recent (?:chats|conversations)|new chat ux|new settings|theme picker|focus view', False),
     ('context-window', r'auto.compact|autocompactwindow', False),
 )
+
+
+# Subject-specific rules beat incidental words in the surrounding explanation.
+# Keep these narrow: e.g. a prompt surviving a permission dialog changes the input
+# UI, whereas a permission policy change still belongs to Safety and Privacy.
+SUBJECT_RULES = (
+    ('apps-integrations', r'\bskills\b.{0,100}\bdeploy, discover\b'),
+    ('developer-workflow', r'\b(?:improve|increase|improved|increased|add) (?:code |test )?coverage for\b'),
+    ('file-data', r'\b(?:new library|library in the .{0,40}app)\b.{0,80}\b(?:find|manage)\b'),
+    ('collaboration', r'\bfeatures in rooms\b|\bmake images together\b'),
+    ('projects-workspaces', r'\brestore archived (?:source )?sessions\b'),
+    ('model-support', r'\bnew (?:lightweight .{0,40}tiers are now available|.{0,30}(?:voice|image|video) model)\b'),
+    ('pricing-model', r'\b(?:new|unified) credit system\b'),
+    ('safety-privacy', r'\bsensitive paths?\b.*\b(?:confirmation|strict mode)\b|\bpermissions? system\b.*\bagent actions\b'),
+    ('apps-integrations', r'\bagent client protocol\b.*\b(?:method|integrations?)\b|\b\w+ hook\b.*\bfires\b'),
+    ('developer-workflow', r'\bshell commands?\b.*\b(?:durations?|how long)\b|\bbash tool description\b'),
+    ('projects-workspaces', r'\b(?:reading|read|loading|load) rules from\b.*\b(?:AGENTS|GEMINI|CLAUDE)\.md\b'),
+    ('interface-experience', r'\b(?:thinking|agent)[ /-]+animation\b|\bannotations mode\b.*\bcomments\b'),
+    ('interface-experience', r'\bmulti[- ]select actions\b|\b(?:select|selecting) multiple songs\b'),
+    ('editor-experience', r'\b(?:autosave|save automatically)\b.*\blyrics\b|\blyrics\b.*\bsave automatically\b'),
+    ('file-data', r'\b(?:stock (?:media|sound effects)|audio libraries)\b'),
+    ('voice', r'\bpause (?:music|media|music/video)\b.*\b(?:recording|dictation)\b'),
+    ('apps-integrations', r'\bmuffle\b.*\b(?:finetune|soundsource|background music)\b'),
+    ('reliability-performance', r'\bbackground image, video, and music\b.*\b(?:return to the chat|complete independently)\b'),
+    ('video-generation', r'\b(?:produces?|generates?) a complete video\b|\bgenerate script with ai\b'),
+    ('developer-workflow', r'^SSH and WSL\b.*\bconnection management\b'),
+    ('reliability-performance', r'^improved reliability of\b'),
+    ('account-access', r'\b(?:copilot|oauth|authentication|access) tokens? (?:handling|validation|refresh)\b'),
+    ('developer-workflow', r'\b(?:repository has no base branch|shared (?:git )?history|bazel ci)\b'),
+    ('interface-experience', r'\bbrowser tab\b.*\b(?:status|badge|icon)\b|\btyped prompts survive\b|\bmultiline edits\b.*\bupcoming goals\b|\broot search\b'),
+    ('memory', r'\b(?:user )?preferences\b.*\b(?:sync|stored on the server|follow your account)\b'),
+    ('reliability-performance', r'\b(?:reduced|reduce) startup event-loop stalls\b|\bconversations with (?:very )?long histories\b.*\b(?:faster|less memory)\b'),
+    ('search-browsing', r'\b(?:copilot search|authoritative content management)\b'),
+    ('artifact-creation', r'\binteractive (?:visualizations|charts|diagrams|interface prototypes)\b'),
+    ('agent-mode', r'\blong[- ]horizon tasks\b.*\bwork independently\b'),
+    ('interface-experience', r'\bruntime\b.*\bpage ui\b'),
+    ('editor-experience', r'\bmusic at the top of a composition\b|\bdrag pinned tracks\b'),
+    ('video-generation', r'\brecord your screen\b.*\bturn it into\b.*\bvideo\b'),
+    ('enterprise-admin', r'^enterprise update:.*\bprovisioning\b'),
+    ('interface-experience', r'\b(?:rename speakers tab|chat refresh after updates|updated.*notebooks ux|ux flow within.*notebooks|team avatar changes)\b'),
+    ('reliability-performance', r'\breduced ui stutter\b'),
+    ('voice', r'\bdictation sessions\b.*\b(?:minutes|limit)\b|\bopus (?:format|codec)\b|\bcontrol the volume of music\b'),
+    ('agent-mode', r'\bkeep operating desktop apps\b'),
+    ('model-support', r'\b(?:launched|introduc(?:ed|ing)|released)\b.{0,80}\b(?:flagship|coding|reasoning) model\b'),
+    ('apps-integrations', r'\b(?:two-way sync with notion calendar|slack enterprise grid)\b'),
+    ('file-data', r'\bdocument generation\b.*\b(?:pdfs?|excel|docx|text files)\b'),
+    ('interface-experience', r'\bcopying\b.*\bmessage\b.*\bpreserves formatting\b|\bcopied messages keep their formatting\b'),
+    ('voice', r'\b(?:ai|al) (?:speech|speakers)\b.*\b(?:quality|natural|training)\b|\bquality of (?:ai|al) speech\b'),
+    ('developer-workflow', r'\bsession context\b.*\bsession\.list\b'),
+    ('collaboration', r'\brecipients\b.*\b(?:generate|view|use)\b.*\bnot edit\b'),
+    ('agent-mode', r'\bagent preference\b|\b/goal\b.*\b(?:objective|reviewer)\b|\b(?:browser use|computer use)\b.*\boperate\b'),
+    ('multimodal', r'\b(?:interpret|understanding)\b.*\bembedded images\b|\bembedded image understanding\b'),
+    ('interface-experience', r'\b(?:billing support|submit-a-ticket) links\b|\btooltips\b.*\b(?:hover text|buttons)\b'),
+    ('apps-integrations', r'\bplugin-requested\b.*\b(?:callbacks|revisions)\b'),
+    ('pricing-model', r'\bfeatures\b.*\bwill now be part of\b.*\bpro\b'),
+    ('enterprise-admin', r'\badmins?\b.*\b(?:set|configure) a default model\b'),
+    ('model-support', r'\bswitch between model types\b|\bserved via a temporary endpoint\b'),
+    ('safety-privacy', r'\bdisable-model-invocation\b'),
+    ('interface-experience', r'\b(?:shows?|display) a progress card\b|\bpermission-mode notice lines\b|\bshortcuts? (?:dialog|controls|editor)\b'),
+    ('file-data', r'\badd new doc\b'),
+    ('editor-experience', r'\bcorrect all\b.*\b(?:button|popover|script)\b'),
+    ('image-generation', r'\bedit an ai-generated image\b|\btext rendering (?:inside|in) images\b'),
+    ('developer-workflow', r'\b(?:macos|ubuntu|windows)-latest(?:-large)? runner\b'),
+    ('account-access', r'\bsign[- ]in with\b'),
+    ('apps-integrations', r'\bplugins? for (?:adobe|figma)\b|\bembed\b.*\bvideos\b.*\bwebsite\b'),
+    ('interface-experience', r'\b(?:send-now key|send now key)\b'),
+    ('model-support', r'\b(?:ideogram\s+v?\d[\w.]*|qwen[- ]?\d[\w.]*|glm[- ]?\d[\w.]*)\b.{0,55}\b(?:now available|delivers|update|launch)\b|\b(?:adds?|added) (?:the )?support (?:of|for)\b.{0,15}\bqwen[- ]?\d'),
+    ('uncategorized', r'^calculator\s*:.*\bcommand\b'),
+)
+
+
+def primary_subject_theme(text: str, themes: dict[str, dict[str, Any]]) -> str | None:
+    text = classification_text(text)
+    return next((theme for theme, pattern in SUBJECT_RULES
+                 if theme in themes and re.search(pattern, text, re.I)), None)
 
 
 def is_resource_memory(text: str) -> bool:
@@ -683,8 +766,17 @@ def semantic_preclassification_override(
     themes: dict[str, dict[str, Any]],
     product: str | None = None,
 ) -> str | None:
+    text = classification_text(text)
     normalized = normalize_match_text(text)
     code_free = INLINE_CODE_RE.sub(" ", text)
+    subject = primary_subject_theme(text, themes)
+    if subject:
+        return subject
+    if ('reliability-performance' in themes
+            and re.search(r'\buser[- ]agent\b', text, re.I)
+            and not re.search(r'\b(?:agents?|agentic|subagents?)\b',
+                              theme_match_text(text, themes.get('agent-mode', {})), re.I)):
+        return 'reliability-performance'
     for theme, pattern, ignore_code in SPECIFIC_OVERRIDES:
         if theme in themes and re.search(pattern, code_free if ignore_code else text, re.I):
             return theme
@@ -699,7 +791,7 @@ def semantic_preclassification_override(
         return "video-generation"
     if product in {"heygen", "synthesia", "descript"} and "video-generation" in themes and re.search(
         r"\b(?:video generation|(?:text|image)[ -]to[ -]video|AI avatars?|avatar videos?)\b|"
-        r"\b(?:generate|create)\b.{0,35}\bvideos?\b", text, re.I,
+        r"\b(?:generat(?:e|ing)|creat(?:e|ing))\b.{0,35}\bvideos?\b|\bmoodboards?\b", text, re.I,
     ):
         return "video-generation"
     technical_memory_phrases = (
@@ -713,7 +805,8 @@ def semantic_preclassification_override(
     )
     resource_sense = product in themes.get("memory", {}).get("resource_sense_products", ())
     if "reliability-performance" in themes and (
-        any(contains_phrase(normalized, phrase) for phrase in technical_memory_phrases)
+        (any(contains_phrase(normalized, phrase) for phrase in technical_memory_phrases)
+         and not PRODUCT_MEMORY_RE.search(text))
         or is_resource_memory(text)
         or (resource_sense and re.search(r"\bmemory\b", text, re.I)
             and not PRODUCT_MEMORY_RE.search(text))
@@ -739,7 +832,7 @@ def semantic_preclassification_override(
         return "accessibility-localization"
     if "model-support" in themes and re.search(
         r"\b(?:gpt[- ]?4(?:o|\.\d+)?|gpt[- ]?[56](?:\.\d+)?|o[134](?:-pro|-mini)?|"
-        r"sonnet|opus|gemini)\b",
+        r"sonnet|opus|gemini)\b(?!\.md\b)",
         text,
         re.I,
     ):
@@ -1365,7 +1458,9 @@ def line_classification(
 
     Returns None when the skip rules reject the line.
     """
-    text = product_classification_text(text, product)
+    if non_event_markup(text) or non_event_text(text):
+        return None
+    text = product_classification_text(classification_text(text), product)
     classification = classify_theme(text, themes)
     if review_decision:
         return {
@@ -1400,8 +1495,8 @@ def feature_classification(
     product: str | None = None,
 ) -> dict[str, Any]:
     """Theme of a feature section: the heading alone when it matches, else heading + text."""
-    heading = product_classification_text(heading, product)
-    first_text = product_classification_text(first_text, product)
+    heading = product_classification_text(classification_text(heading), product)
+    first_text = product_classification_text(classification_text(first_text), product)
     override = semantic_preclassification_override(heading, themes, product)
     heading_only = classify_theme(heading, themes)
     if override:
@@ -1411,7 +1506,12 @@ def feature_classification(
             "theme_matches": heading_only.get("theme_matches", []),
         }
     if heading_only["theme"] != "__candidate__":
-        return heading_only
+        heading_matches = rank_theme_matches(heading, themes)
+        context_only = heading_matches and all(
+            set(match['matched_terms']) <= themes[match['theme']].get('context_terms', set())
+            for match in heading_matches)
+        if not context_only:
+            return heading_only
     joined = f"{heading}. {first_text}" if first_text else heading
     classification = classify_theme(joined, themes)
     override = semantic_preclassification_override(joined, themes, product)
@@ -1470,10 +1570,12 @@ class _ReleaseCards:
         release: dict[str, Any],
         themes: dict[str, dict[str, Any]],
         review_decisions: dict[str, str],
+        semantic_reviews: dict | None = None,
     ) -> None:
         self.release = release
         self.themes = themes
         self.decisions = review_decisions
+        self.semantic_reviews = semantic_reviews or {}
         self.source_release = release.get("release_id") or (
             f"{release['product']}-{release['date']}-"
             f"{slugify(release.get('version') or release['title'])}"
@@ -1544,6 +1646,8 @@ class _ReleaseCards:
         first = items[0]["text"] if items else ""
         classification = feature_classification(heading, first, self.themes, self.release.get("product"))
         if not items:
+            if non_event_markup(heading) or non_event_text(heading):
+                return
             heading_id = self.identity([heading])
             if heading_id in self.used or self.decisions.get(heading_id) == "skip":
                 return
@@ -1791,6 +1895,15 @@ class _ReleaseCards:
         if impact in {"significant", "paradigm-shift"}:
             card["ai_generated"] = True
             card["confidence"] = "low"
+        reviewed = reviewed_theme(card, self.semantic_reviews)
+        if reviewed == 'skip':
+            return None
+        if reviewed is not None:
+            card.update(theme=reviewed, theme_resolution='evidence-bound-semantic-review-v1')
+            if card['kind'] == 'pricing' and reviewed != 'pricing-model':
+                card['kind'] = card_kind([classification_text(q) for q in quotes], reviewed)
+            for key in ('theme_matches', 'theme_suggestion', 'theme_review_reason'):
+                card.pop(key, None)
         return card
 
 
@@ -1798,10 +1911,11 @@ def extract_cards_from_release(
     release: dict[str, Any],
     themes: dict[str, dict[str, Any]],
     review_decisions: dict[str, str] | None = None,
+    semantic_reviews: dict | None = None,
 ) -> list[dict[str, Any]]:
     """Change Cards of one release under the W2 card definition (see above)."""
     body = str(release.get("body") or "")
-    builder = _ReleaseCards(release, themes, review_decisions or {})
+    builder = _ReleaseCards(release, themes, review_decisions or {}, semantic_reviews)
     if split_release_lines(body):
         sections = release_sections(parse_release_blocks(body))
     elif release.get("source_type") in {None, "fixture"}:
@@ -1820,11 +1934,12 @@ def extract_run(run_id: str, root: Path = ROOT) -> list[dict[str, Any]]:
         themes,
     )
     review_decisions.update(load_review_decisions(root / "_scripts/m2_review.yaml", themes))
+    semantic_reviews = load_semantic_reviews(root, themes)
     releases = read_json(paths.collected)["releases"]
     cards = [
         card
         for release in releases
-        for card in extract_cards_from_release(release, themes, review_decisions)
+        for card in extract_cards_from_release(release, themes, review_decisions, semantic_reviews)
     ]
     write_json(paths.extracted, {"run_id": run_id, "change_cards": cards})
     candidates = [

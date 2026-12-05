@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 8be165041c02410399809d4a9e460c92b5f1f95d49a8de6ce91352bc6b51b1df
+machine_hash: 9a6daa9946923c6de406c3a46c1e9c687e4c4877d33c2f4608273a5f4d5e4dfe
 product: anythingllm
 product_name: AnythingLLM
 record:
@@ -61,6 +61,8 @@ type: change
 # Support pulling generated documents from API calls
 
 **AnythingLLM** · 2026-05-26 · [[Themes/file-data|Files and Data]] · [Official source](https://github.com/Mintplex-Labs/anything-llm/releases/tag/v1.13.0) · from [[Releases/AnythingLLM/anythingllm-2026-05-26-v1-13-0-github-328428142-e51170a3|AnythingLLM v1.13.0 - A Hybrid AI Experience]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -92,7 +94,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-in-document-export-there-s-a-field-where-the-user-can-add-the-number-of-seconds|Timecode offset]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-in-document-export-there-s-a-field-where-the-user-can-add-the-number-of-seconds|Timecode offset]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

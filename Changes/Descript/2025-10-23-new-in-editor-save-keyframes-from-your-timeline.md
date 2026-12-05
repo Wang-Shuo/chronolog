@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 5e9228c5179f7efbaaf416345b4ea59e3ebec6a348bea464b5e49c86a6226b32
+machine_hash: 72fe3f26dcf81fd20d5d44c53b65f3213bb24493af02da0b328ae84bb306f11a
 product: descript
 product_name: Descript
 record:
@@ -55,6 +55,12 @@ record:
   source_release: descript-2025-10-23-68faa249aae7b47cd5e72ea1-b70e43a4
   source_type: canny_changelog
   theme: editor-experience
+  theme_review:
+    rationale: The archived excerpt supports this product/theme scope.
+    reviewed_on: '2026-11-10'
+    reviewer: Codex · archived-evidence semantic review
+    source_sha256: ac458f940c5e6f105868c4babc3dacf25add7ae590d50a0d204e05e5a9ef6579
+    theme: editor-experience
   title: New in Editor—Save keyframes from your timeline**
   type: change
 related_changes:
@@ -75,6 +81,8 @@ type: change
 # New in Editor—Save keyframes from your timeline**
 
 **Descript** · 2025-10-23 · [[Themes/editor-experience|Editor Experience]] · Launch · [Official source](https://feedback.descript.com/changelog/release-roundupoctober-23rd-2025) · from [[Releases/Descript/descript-2025-10-23-68faa249aae7b47cd5e72ea1-b70e43a4|Release roundup—October 23rd, 2025]]
+
+Theme classification reviewed: 2026-11-10 · Codex · archived-evidence semantic review. This is not a capability launch-date review.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -107,7 +115,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

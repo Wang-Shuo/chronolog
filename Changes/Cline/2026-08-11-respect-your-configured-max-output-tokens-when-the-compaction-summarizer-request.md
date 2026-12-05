@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 479982a83803784f41788c5039c12c8a956e9975251fbafb403365815b46d7c3
+machine_hash: a35e419c89a122ce37e02c1049d92d3857f9eac95f4276ce05d12be728bdbd2a
 product: cline
 product_name: Cline
 record:
@@ -60,6 +60,8 @@ type: change
 # Respect your configured max output tokens when the compaction summarizer requests…
 
 **Cline** · 2026-08-11 · [[Themes/context-window|Context Window]] · [Official source](https://github.com/cline/cline/releases/tag/v4.1.8) · from [[Releases/Cline/cline-2026-08-11-v4-1-8-github-368323449-3edb942e|v4.1.8]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -88,7 +90,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

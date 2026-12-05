@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 3b7f4ad62cebbd5ea8116ecd1d76c4033e360b0b737623aa655521f4fd21d5b6
+machine_hash: eeeae452ad3aa57f306275e2e22cf731a090945d03137ee9a8f92f78ed9a33a7
 product: heygen
 product_name: HeyGen
 record:
@@ -61,6 +61,8 @@ type: change
 # Members tab: Added member search, active/pending member filtering, and the ability…
 
 **HeyGen** · 2026-03-25 · [[Themes/editor-experience|Editor Experience]] · [Official source](https://heygen.noticeable.news/publications/new-admin-controls-for-enterprise) · from [[Releases/HeyGen/heygen-2026-03-25-https-heygen-noticeable-news-publications-new-admin-controls-for-9d316a4b|New admin controls for Enterprise]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,7 +89,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

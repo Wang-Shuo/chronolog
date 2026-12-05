@@ -1,24 +1,24 @@
 ---
 card_id: windsurf-2026-07-29-38e20e
 date: '2026-07-29'
-description: 'Windsurf · 2026-07-29 · Mobile and Desktop: The Codemaps icon is back
-  in the activity bar in Agent Command Center mode, and opens Codemaps in an editor
-  tab.'
+description: 'Windsurf · 2026-07-29 · Apps and Integrations: The Codemaps icon is
+  back in the activity bar in Agent Command Center mode, and opens Codemaps in an
+  editor tab.'
 diffusion:
-  first_in_tracked: '[[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command
-    + R to insert a speaker label (ctrl + R on Windows)]]'
+  first_in_tracked: '[[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If
+    you have a recording with each speaker with a different microphone, or saved…]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 2817
+  lag_days: 2784
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
-  theme: mobile-desktop
+  theme: apps-integrations
   tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: launch
-machine_hash: db4bf11d5fb4987d1631ae487281b4fc7a9eec35175b970bf1e64e1ac1117e1e
+machine_hash: 8a2f64da0dc54d38a284d503ca79f2fb78e003eb4963388c95220b449dca14a2
 product: windsurf
 product_name: Windsurf
 record:
@@ -54,19 +54,20 @@ record:
   slug: devin-desktop
   source_release: windsurf-2026-07-29-v3-6-22-af7c57e7
   source_type: windsurf_changelog
-  theme: mobile-desktop
+  theme: apps-integrations
+  theme_resolution: semantic-boundary-review-v1
   title: Devin Desktop
   type: change
 related_changes:
-- '[[Changes/Cursor/2026-07-29-cursor-for-ipad-is-now-available-on-all-paid-plans-ce68be|Cursor
-  for iPad is now available on all paid plans]]'
-- '[[Changes/Devin/2026-07-29-session-organization-improvements|Session Organization
-  Improvements]]'
-- '[[Changes/Microsoft 365 Copilot/2026-07-29-list-email-attachments-in-microsoft-365-copilot-android-windows-ios-mac-web-micr|List
-  email attachments in Microsoft 365 Copilot Android, Windows, iOS, Mac…]]'
+- '[[Changes/Kimi Code/2026-07-29-2-apps-and-integrations-changes-in-kimi-code-0-30-0|2
+  Apps and Integrations changes in Kimi Code 0.30.0]]'
+- '[[Changes/Lovable/2026-07-29-app-chat-connectors-amazon-redshift-and-microsoft-fabric|App
+  + chat connectors: Amazon Redshift and Microsoft Fabric]]'
+- '[[Changes/Microsoft 365 Copilot/2026-07-29-admins-can-now-edit-user-mappings-and-query-filters-for-servicenow-connector-web|Admins
+  can now edit user mappings and query filters for ServiceNow Connector…]]'
 source_release: '[[Releases/Windsurf/windsurf-2026-07-29-v3-6-22-af7c57e7|windsurf-2026-07-29-v3-6-22-af7c57e7]]'
 source_type: windsurf_changelog
-theme: mobile-desktop
+theme: apps-integrations
 title: Devin Desktop
 type: change
 ---
@@ -74,7 +75,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # Devin Desktop
 
-**Windsurf** · 2026-07-29 · [[Themes/mobile-desktop|Mobile and Desktop]] · Launch · [Official source](https://docs.devin.ai/desktop/changelog#v3-6-22) · from [[Releases/Windsurf/windsurf-2026-07-29-v3-6-22-af7c57e7|v3.6.22]]
+**Windsurf** · 2026-07-29 · [[Themes/apps-integrations|Apps and Integrations]] · Launch · [Official source](https://docs.devin.ai/desktop/changelog#v3-6-22) · from [[Releases/Windsurf/windsurf-2026-07-29-v3-6-22-af7c57e7|v3.6.22]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -98,16 +101,16 @@ type: change
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Mobile and Desktop
+## Nearby in Apps and Integrations
 
-- Earlier: 2026-07-29 · Microsoft 365 Copilot · [[Changes/Microsoft 365 Copilot/2026-07-29-list-email-attachments-in-microsoft-365-copilot-android-windows-ios-mac-web-micr|List email attachments in Microsoft 365 Copilot Android, Windows, iOS, Mac…]]
-- Later: 2026-07-29 · Windsurf · [[Changes/Windsurf/2026-07-29-devin-desktop-9e1a9d|Devin Desktop]]
+- Earlier: 2026-07-29 · Microsoft 365 Copilot · [[Changes/Microsoft 365 Copilot/2026-07-29-admins-can-now-edit-user-mappings-and-query-filters-for-servicenow-connector-web|Admins can now edit user mappings and query filters for ServiceNow Connector…]]
+- Later: 2026-07-30 · GitHub Copilot CLI · [[Changes/GitHub Copilot CLI/2026-07-30-2-apps-and-integrations-changes-in-v1-0-76|2 Apps and Integrations changes in v1.0.76]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

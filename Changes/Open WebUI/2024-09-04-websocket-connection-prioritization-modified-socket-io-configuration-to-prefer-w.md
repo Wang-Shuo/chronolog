@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 9d07d79c48827891b19ef3d72344ace0c57462f81b809939e41fcac81146668f
+machine_hash: e91c2a233b6853f3f39cbd3b0f6496873961357f46175c6fbbfabebf021b4b65
 product: open-webui
 product_name: Open WebUI
 record:
@@ -62,6 +62,8 @@ type: change
 # **🔗 Websocket Connection Prioritization**
 
 **Open WebUI** · 2024-09-04 · [[Themes/reliability-performance|Reliability and Performance]] · [Official source](https://github.com/open-webui/open-webui/releases/tag/v0.3.17) · from [[Releases/Open WebUI/open-webui-2024-09-04-v0-3-17-github-173470375-c2cf3822|v0.3.17]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -75,7 +77,7 @@ type: change
 
 - [[Changes/Open WebUI/2024-09-04-accessibility-enhancements-added-missing-aria-labels-for-buttons-improving-acces|🎭 Accessibility Enhancements]] · Accessibility and Localization
 - [[Changes/Open WebUI/2024-09-04-dependency-updates-updated-several-backend-dependencies-like-aiohttp-authlib-duc|🚧 Dependency Updates]] · Safety and Privacy
-- [[Changes/Open WebUI/2024-09-04-user-agent-in-comfyui-added-default-headers-in-comfyui-to-fix-access-issues-impr|🛠️ User Agent in ComfyUI]] · Agent Mode
+- [[Changes/Open WebUI/2024-09-04-user-agent-in-comfyui-added-default-headers-in-comfyui-to-fix-access-issues-impr|🛠️ User Agent in ComfyUI]] · Reliability and Performance
 - [[Changes/Open WebUI/2024-09-04-missing-chat-completion-response-headers-ensured-proper-return-of-proxied-respon|🔄 Missing Chat Completion Response Headers]] · Editor Experience
 - [[Changes/Open WebUI/2024-09-04-2-search-and-browsing-changes-in-v0-3-17|2 Search and Browsing changes in v0.3.17]] · Search and Browsing
 - [[Changes/Open WebUI/2024-09-04-11-other-changes-in-v0-3-17|11 other changes in v0.3.17]] · Other changes
@@ -91,7 +93,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

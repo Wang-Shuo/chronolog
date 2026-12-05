@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: e8057cbe4de796da79285a9f4e63d5aed82f5ff0f0bad8092558314e3c9c0f2f
+machine_hash: 9478a2936b5f2a4eb8e041171b0a9153b4aa22cccce5b9cdf4762b7d6fb49ae8
 product: claude-code
 product_name: Claude Code
 record:
@@ -71,6 +71,8 @@ type: change
 # `claude agents`: slash-command autocomplete in the dispatch input now matches substrings
 
 **Claude Code** · 2026-05-29 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://github.com/anthropics/claude-code/releases/tag/v2.1.157) · from [[Releases/Claude Code/claude-code-2026-05-29-v2-1-157-github-331670634-f5eda9d8|v2.1.157]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -101,7 +103,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

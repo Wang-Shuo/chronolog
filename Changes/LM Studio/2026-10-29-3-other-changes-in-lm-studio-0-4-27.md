@@ -7,7 +7,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: f801ad96d2ca4acd32eb3d3212ee4d0d629c718e26ff8b075d6b69f3d82ad68f
+machine_hash: efa24064dfcdc393d8e76148298280839323e1ac60aa6a80cba3eda5536e6d23
 product: lm-studio
 product_name: LM Studio
 record:
@@ -61,7 +61,7 @@ Source: https://lmstudio.ai/changelog/lmstudio/lmstudio-v0.4.27
 <!-- chronolog:begin region="context" -->
 ## Also in this release
 
-- [[Changes/LM Studio/2026-10-29-mac-added-maximum-memory-and-neural-engine-prefill-controls-for-splash-models|Mac Added maximum-memory and Neural Engine Prefill controls for Splash models]] · Memory and Personalization
+- [[Changes/LM Studio/2026-10-29-mac-added-maximum-memory-and-neural-engine-prefill-controls-for-splash-models|Mac Added maximum-memory and Neural Engine Prefill controls for Splash models]] · Reliability and Performance
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->

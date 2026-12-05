@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: bfa4c9b024da27ececbc152e063d5e0ff0324dc72a4e57994bf91e8d57b05b20
+machine_hash: 34f9653f55dd10dd1d7d0c69620bf186d004bbfa29c79543c4e8e4395796d792
 product: cline
 product_name: Cline
 record:
@@ -64,6 +64,8 @@ type: change
 # Recover from running out of context instead of failing with a raw provider error
 
 **Cline** · 2026-08-05 · [[Themes/context-window|Context Window]] · [Official source](https://github.com/cline/cline/releases/tag/v4.1.4) · from [[Releases/Cline/cline-2026-08-05-v4-1-4-github-365446897-8becc947|v4.1.4]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -92,7 +94,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

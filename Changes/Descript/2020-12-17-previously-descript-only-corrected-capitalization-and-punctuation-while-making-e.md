@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 8e499acc9834dba67fe3a30d9d45ad4aeb55507cdc2fd4670dfa03ddccae9ce2
+machine_hash: edb58735fd119469a60c10fea56d077cf00f1e20aa1eb300106ebb2086752f22
 product: descript
 product_name: Descript
 record:
@@ -47,11 +47,12 @@ record:
   title: Auto-correct capitalization and punctuation while editing
   type: change
 related_changes:
+- '[[Changes/Descript/2020-05-06-published-tab-shows-all-published-pages-by-default|"Published"
+  tab shows all published pages by default]]'
 - '[[Changes/Descript/2020-11-10-we-ve-made-it-so-that-you-can-now-single-click-to-edit-a-file-name-in-the-media|Single-click
   to edit filenames]]'
 - '[[Changes/Raycast/2020-11-11-preferences-we-ve-added-a-new-shiny-about-tab|Preferences:
   We’ve added a new shiny About tab]]'
-- '[[Changes/Raycast/2020-11-19-feature-previews|Feature Previews]]'
 source_release: '[[Releases/Descript/descript-2020-12-17-5fdb66557113ad51c30091f6-a2469f57|descript-2020-12-17-5fdb66557113ad51c30091f6-a2469f57]]'
 source_type: canny_changelog
 theme: editor-experience
@@ -63,6 +64,8 @@ type: change
 # Auto-correct capitalization and punctuation while editing
 
 **Descript** · 2020-12-17 · [[Themes/editor-experience|Editor Experience]] · [Official source](https://feedback.descript.com/changelog/auto-correct-capitalization-and-punctuation-while-editing) · from [[Releases/Descript/descript-2020-12-17-5fdb66557113ad51c30091f6-a2469f57|Auto-correct capitalization and punctuation while editing]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -78,14 +81,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Editor Experience
 
-- Earlier: 2020-11-19 · Raycast · [[Changes/Raycast/2020-11-19-feature-previews|Feature Previews]]
+- Earlier: 2020-11-11 · Raycast · [[Changes/Raycast/2020-11-11-preferences-we-ve-added-a-new-shiny-about-tab|Preferences: We’ve added a new shiny About tab]]
 - Later: 2020-12-17 · Descript · [[Changes/Descript/2020-12-17-now-you-can-edit-the-name-of-a-page-directly-on-the-page-just-open-up-the-share|Edit Page names on the page]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

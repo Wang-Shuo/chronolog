@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: b02d3ab25dce6e3ed81f1e6580456e4e41e12fc23014cdc632dc0faec255123c
+machine_hash: 269c1eec93d6ed6f353d9d94e9b4d0caaa782725e5d1f05f3c1cf11388f0aad3
 product: raycast
 product_name: Raycast
 record:
@@ -41,9 +41,10 @@ record:
   title: Improve cold start performance, enhance in-app updates
   type: change
 related_changes:
-- "[[Changes/Notion/2021-04-21-pages-load-50-faster|Pages load 50% faster \U0001F955]]"
 - '[[Changes/Raycast/2021-06-16-my-schedule-improved-performance-by-fetching-only-events-of-the-next-month-inste|My
   Schedule: Improved performance by fetching only events of the next month instead…]]'
+- '[[Changes/Notion/2021-07-14-brand-new-formatting-toolbar-on-ios-android|Brand new
+  formatting toolbar on iOS & Android]]'
 - '[[Changes/Synthesia/2021-07-16-automatically-speed-up-or-slow-down-the-background-video-so-that-it-s-duration-m|Match
   to script]]'
 source_release: '[[Releases/Raycast/raycast-2021-07-29-macos-v1-1-21-0-244b3d16|raycast-2021-07-29-macos-v1-1-21-0-244b3d16]]'
@@ -57,6 +58,8 @@ type: change
 # Improve cold start performance, enhance in-app updates
 
 **Raycast** · 2021-07-29 · [[Themes/reliability-performance|Reliability and Performance]] · [Official source](https://www.raycast.com/changelog/macos-v1/1-21-0) · from [[Releases/Raycast/raycast-2021-07-29-macos-v1-1-21-0-244b3d16|Raycast macos-v1 1.21.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -71,7 +74,7 @@ type: change
 - [[Changes/Raycast/2021-07-29-add-a-new-icon-for-the-dynamic-open-in-browser-command|Add a new icon for the dynamic Open in Browser command]] · Developer Workflow
 - [[Changes/Raycast/2021-07-29-2-interface-experience-changes-in-raycast-macos-v1-1-21-0|2 Interface Experience changes in Raycast macos-v1 1.21.0]] · Interface Experience
 - [[Changes/Raycast/2021-07-29-2-search-and-browsing-changes-in-raycast-macos-v1-1-21-0|2 Search and Browsing changes in Raycast macos-v1 1.21.0]] · Search and Browsing
-- [[Changes/Raycast/2021-07-29-root-search-add-support-for-detecting-apps-or-preferences-via-symlinked-folders|Root Search : Add support for detecting apps or preferences via symlinked folders]] · Apps and Integrations
+- [[Changes/Raycast/2021-07-29-root-search-add-support-for-detecting-apps-or-preferences-via-symlinked-folders|Root Search : Add support for detecting apps or preferences via symlinked folders]] · Interface Experience
 - [[Changes/Raycast/2021-07-29-4-other-changes-in-raycast-macos-v1-1-21-0|4 other changes in Raycast macos-v1 1.21.0]] · Other changes
 <!-- chronolog:end -->
 
@@ -85,7 +88,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

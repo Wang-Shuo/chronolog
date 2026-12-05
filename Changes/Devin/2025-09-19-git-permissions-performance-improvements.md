@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: launch
-machine_hash: fe47dadb3be95a1caeaa5ff411e8de6f5591da2ba199a4e8ec8967177eaaac66
+machine_hash: 152d86d4f82822557c8fcc5fa6ad71cdc43a1e7f44a6d2bf59ef3fbc92ccab73
 product: devin
 product_name: Devin
 record:
@@ -62,6 +62,8 @@ type: change
 # Git permissions performance improvements
 
 **Devin** · 2025-09-19 · [[Themes/reliability-performance|Reliability and Performance]] · Launch · [Official source](https://docs.devin.ai/release-notes/2025) · from [[Releases/Devin/devin-2025-09-19-2025-09-19-b0d6c042|Devin updates — 2025-09-19]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,7 +89,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

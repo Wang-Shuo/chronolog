@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: ae8ce3b6c203994c00801d16f5601acd4d59164107a71f8d5a843a57b7584d30
+machine_hash: 74a47369b56a353dffcdde736a32b9e4c48952269181d7a64b3b776d9f43c879
 product: opencode
 product_name: OpenCode
 record:
@@ -56,6 +56,8 @@ type: change
 # Ensure Codex built-in plugin is always available
 
 **OpenCode** · 2026-01-11 · [[Themes/apps-integrations|Apps and Integrations]] · Launch · [Official source](https://opencode.ai/changelog/v1.1.13) · from [[Releases/OpenCode/opencode-2026-01-11-v1-1-13-e568b96d|v1.1.13]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -79,13 +81,13 @@ type: change
 ## Nearby in Apps and Integrations
 
 - Earlier: 2026-01-10 · Cline · [[Changes/Cline/2026-01-10-2-apps-and-integrations-changes-in-v3-49-0|2 Apps and Integrations changes in v3.49.0]]
-- Later: 2026-01-12 · ElevenLabs · [[Changes/ElevenLabs/2026-01-12-mcp-server|MCP Server]]
+- Later: 2026-01-12 · Claude · [[Changes/Claude/2026-01-12-cowork-research-preview-on-claude-desktop-macos-only-for-max-plans|Cowork research preview on Claude Desktop (macOS only) for Max plans]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

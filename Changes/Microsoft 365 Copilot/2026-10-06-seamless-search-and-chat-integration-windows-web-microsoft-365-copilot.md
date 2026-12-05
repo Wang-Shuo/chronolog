@@ -1,23 +1,24 @@
 ---
 card_id: microsoft-365-copilot-2026-10-06-16c162
 date: '2026-10-06'
-description: 'Microsoft 365 Copilot · 2026-10-06 · Apps and Integrations: Microsoft
-  365 Chat brings the power of conversational AI directly into Microsoft 365 Copilot…'
+description: 'Microsoft 365 Copilot · 2026-10-06 · Search and Browsing: Microsoft
+  365 Chat brings the power of conversational AI directly into Microsoft 365 Copilot
+  Search…'
 diffusion:
-  first_in_tracked: '[[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If
-    you have a recording with each speaker with a different microphone, or saved…]]'
+  first_in_tracked: '[[Changes/Descript/2020-05-28-added-ability-to-batch-delete-ignore-search-results|Added
+    ability to batch delete/ignore search results]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 2853
+  lag_days: 2322
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
-  theme: apps-integrations
+  theme: search-browsing
   tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: cf121b039a4a98bd73050a5cee17402bf66e8a5d56d94851e431d72e11524637
+machine_hash: 372f3dec83eccea224dc416bae7044795a291407939beb85e2aacbcf26396236
 product: microsoft-365-copilot
 product_name: Microsoft 365 Copilot
 record:
@@ -51,18 +52,20 @@ record:
   slug: seamless-search-and-chat-integration-windows-web-microsoft-365-copilot
   source_release: microsoft-365-copilot-2026-10-06-2026-10-06-b5a5d383
   source_type: m365_copilot_changelog
-  theme: apps-integrations
+  theme: search-browsing
+  theme_resolution: semantic-boundary-review-v1
   title: Seamless Search and Chat Integration [Windows, Web] (Microsoft 365 Copilot)
   type: change
 related_changes:
-- '[[Changes/Lovable/2026-10-06-chat-connectors-excalidraw|Chat connectors: Excalidraw+]]'
-- '[[Changes/Lovable/2026-10-06-connect-to-databricks-with-your-own-account|Connect
-  to Databricks with your own account]]'
-- '[[Changes/Lovable/2026-10-06-redesigned-model-list-for-the-built-in-ai-connector|Redesigned
-  model list for the built-in AI connector]]'
+- '[[Changes/Codex CLI/2026-10-01-browse-older-tasks-in-the-agent-command-center-with-a-keyboard-accessible-show-m|Browse
+  older tasks in the agent command center with a keyboard-accessible…]]'
+- '[[Changes/Devin/2026-10-02-microsoft-teams-access-settings-are-enforced|Microsoft
+  Teams Access Settings Are Enforced]]'
+- '[[Changes/Claude Code/2026-10-05-changed-the-interactive-session-s-websearch-budget-to-refill-over-time-100-calls|Changed
+  the interactive session''s WebSearch budget to refill over time (100 calls/hour]]'
 source_release: '[[Releases/Microsoft 365 Copilot/microsoft-365-copilot-2026-10-06-2026-10-06-b5a5d383|microsoft-365-copilot-2026-10-06-2026-10-06-b5a5d383]]'
 source_type: m365_copilot_changelog
-theme: apps-integrations
+theme: search-browsing
 title: Seamless Search and Chat Integration Windows, Web (Microsoft 365 Copilot)
 type: change
 ---
@@ -70,7 +73,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # Seamless Search and Chat Integration [Windows, Web] (Microsoft 365 Copilot)
 
-**Microsoft 365 Copilot** · 2026-10-06 · [[Themes/apps-integrations|Apps and Integrations]] · Launch · [Official source](https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes#october-06-2026) · from [[Releases/Microsoft 365 Copilot/microsoft-365-copilot-2026-10-06-2026-10-06-b5a5d383|Microsoft 365 Copilot updates — 2026-10-06]]
+**Microsoft 365 Copilot** · 2026-10-06 · [[Themes/search-browsing|Search and Browsing]] · Launch · [Official source](https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes#october-06-2026) · from [[Releases/Microsoft 365 Copilot/microsoft-365-copilot-2026-10-06-2026-10-06-b5a5d383|Microsoft 365 Copilot updates — 2026-10-06]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -91,16 +96,16 @@ type: change
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Apps and Integrations
+## Nearby in Search and Browsing
 
-- Earlier: 2026-10-06 · Lovable · [[Changes/Lovable/2026-10-06-redesigned-model-list-for-the-built-in-ai-connector|Redesigned model list for the built-in AI connector]]
-- Later: 2026-10-06 · OpenHands · [[Changes/OpenHands/2026-10-06-chore-consume-extensions-0-27-0-by-henriquehirako-in-https-github-com-openhands|chore: consume Extensions 0.27.0]]
+- Earlier: 2026-10-05 · Claude Code · [[Changes/Claude Code/2026-10-05-changed-the-interactive-session-s-websearch-budget-to-refill-over-time-100-calls|Changed the interactive session's WebSearch budget to refill over time (100 calls/hour]]
+- Later: 2026-10-07 · Codex CLI · [[Changes/Codex CLI/2026-10-07-3-search-and-browsing-changes-in-rust-v0-161-0|3 Search and Browsing changes in rust-v0.161.0]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2020-05-28 · Descript · [[Changes/Descript/2020-05-28-added-ability-to-batch-delete-ignore-search-results|Added ability to batch delete/ignore search results]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

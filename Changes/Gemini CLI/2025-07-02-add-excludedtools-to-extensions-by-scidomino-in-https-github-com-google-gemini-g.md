@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: c3909ec844b16367ff7b9601ff3b70324c8eb563710f2493cc0fce9b575ab169
+machine_hash: 1d5e80c68c8171f736e4ed3cca33f95445443618d230476e26d1271eebfe00b9
 product: gemini-cli
 product_name: Gemini CLI
 record:
@@ -59,6 +59,8 @@ type: change
 # Add excludedTools to extensions
 
 **Gemini CLI** · 2025-07-02 · [[Themes/apps-integrations|Apps and Integrations]] · [Official source](https://github.com/google-gemini/gemini-cli/releases/tag/v0.1.9) · from [[Releases/Gemini CLI/gemini-cli-2025-07-02-v0-1-9-github-229261098-c313e569|v0.1.9]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -71,8 +73,8 @@ type: change
 ## Also in this release
 
 - [[Changes/Gemini CLI/2025-07-02-feat-core-add-infinite-loop-protection-to-client-by-allenhutchison-in-https-gith|feat(core): Add infinite loop protection to client]] · Automation and Scheduling
-- [[Changes/Gemini CLI/2025-07-02-2-model-support-changes-in-v0-1-9|2 Model Support changes in v0.1.9]] · Model Support
 - [[Changes/Gemini CLI/2025-07-02-5-other-changes-in-v0-1-9|5 other changes in v0.1.9]] · Other changes
+- [[Changes/Gemini CLI/2025-07-02-2-model-support-changes-in-v0-1-9|2 other changes in v0.1.9]] · Other changes
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
@@ -85,7 +87,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

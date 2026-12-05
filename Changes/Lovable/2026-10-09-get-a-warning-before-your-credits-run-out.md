@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: pricing
-machine_hash: 9031c404c7d59873ce8e27812bbfea4dc632958124ecaf395447cef7001fd130
+machine_hash: 19c2fd4b524cf1d5f9dda97b4de18b8bec4e4a667fe6cb6257bfc8dbd53eacd6
 product: lovable
 product_name: Lovable
 record:
@@ -52,7 +52,8 @@ record:
   title: Get a warning before your credits run out
   type: change
 related_changes:
-- '[[Changes/Midjourney/2026-10-08-polish-bugs|POLISH & BUGS]]'
+- '[[Changes/Krea/2026-10-08-let-krea-know-which-workspace-reports-open-source-usage|Let
+  Krea know which workspace reports open-source usage]]'
 - '[[Changes/OpenClaw/2026-10-08-claude-haiku-5-5-you-can-select-haiku-5-5-through-the-anthropic-api-and-claude-c|Claude
   Haiku 5.5. You can select Haiku 5.5 through the Anthropic API and Claude CLI]]'
 - '[[Changes/Claude Code/2026-10-09-updated-cost-the-status-line-max-budget-usd-and-the-sdk-s-cost-figures-to-price|Updated
@@ -68,6 +69,8 @@ type: change
 # Get a warning before your credits run out
 
 **Lovable** · 2026-10-09 · [[Themes/pricing-model|Pricing Model]] · Pricing · [Official source](https://docs.lovable.dev/changelog) · from [[Releases/Lovable/lovable-2026-10-09-2026-10-09-58884c93|Lovable updates — 2026-10-09]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -79,7 +82,7 @@ type: change
 <!-- chronolog:begin region="context" -->
 ## Also in this release
 
-- [[Changes/Lovable/2026-10-09-enterprise-credit-balances-now-appear-as-numbers|Enterprise credit balances now appear as numbers]] · Enterprise and Administration
+- [[Changes/Lovable/2026-10-09-enterprise-credit-balances-now-appear-as-numbers|Enterprise credit balances now appear as numbers]] · Pricing Model
 - [[Changes/Lovable/2026-10-09-generate-a-secret-that-another-app-also-needs|Generate a secret that another app also needs]] · Apps and Integrations
 - [[Changes/Lovable/2026-10-09-publish-every-app-in-your-workspace-under-your-own-domain|Publish every app in your workspace under your own domain]] · Enterprise and Administration
 <!-- chronolog:end -->
@@ -94,7 +97,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

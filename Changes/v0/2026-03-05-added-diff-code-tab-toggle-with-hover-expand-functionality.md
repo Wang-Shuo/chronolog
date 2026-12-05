@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 79006e1c25f5339adbb5ea06ec259da314dcb1d2316e70e7914635c6e5d186fb
+machine_hash: b220f8dcc68da3b74469f100cd4276f0a78674cc0e28a60d5e530755be2ad213
 product: v0
 product_name: v0
 record:
@@ -57,6 +57,8 @@ type: change
 # Added diff/code tab toggle with hover-expand functionality
 
 **v0** · 2026-03-05 · [[Themes/editor-experience|Editor Experience]] · [Official source](https://v0.app/changelog#2026-03-05) · from [[Releases/v0/v0-2026-03-05-2026-03-05-b2f44e37|Bug fixes and improvements for Mar 5th]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -81,7 +83,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

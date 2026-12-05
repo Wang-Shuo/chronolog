@@ -8,7 +8,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: aa76285dcdc6ca2a1f4b1c73691af7ae4f8ce2b97d287266d9b6e35256accb4c
+machine_hash: 1231d2cd84e39b0141c197d017f5d82ed5c209aa4bededb8d79e3d2d2baf10f8
 product: kimi-code
 product_name: Kimi Code
 record:
@@ -94,7 +94,7 @@ Source: https://github.com/MoonshotAI/kimi-code/blob/main/docs/en/release-notes/
 - [[Changes/Kimi Code/2026-06-29-in-the-bundled-web-ui-new-and-clear-are-now-aliases-that-open-the-session-onboar|In the bundled web UI, /new and /clear are now aliases that open the session…]] · Mobile and Desktop
 - [[Changes/Kimi Code/2026-06-29-2-context-window-changes-in-kimi-code-0-20-2|2 Context Window changes in Kimi Code 0.20.2]] · Context Window
 - [[Changes/Kimi Code/2026-06-29-2-interface-experience-changes-in-kimi-code-0-20-2|2 Interface Experience changes in Kimi Code 0.20.2]] · Interface Experience
-- [[Changes/Kimi Code/2026-06-29-add-kimi-code-custom-headers-for-custom-outbound-llm-request-headers-and-send-th|Add KIMI_CODE_CUSTOM_HEADERS for custom outbound LLM request headers, and send…]] · Agent Mode
+- [[Changes/Kimi Code/2026-06-29-add-kimi-code-custom-headers-for-custom-outbound-llm-request-headers-and-send-th|Add KIMI_CODE_CUSTOM_HEADERS for custom outbound LLM request headers, and send…]] · Reliability and Performance
 - [[Changes/Kimi Code/2026-06-29-scope-the-web-composer-s-up-down-input-history-to-the-current-session-instead-of|Scope the web composer's up/down input history to the current session instead…]] · Collaboration
 - [[Changes/Kimi Code/2026-06-29-support-the-anthropic-compatible-protocol-for-kimi-code-including-video-input|Support the Anthropic-compatible protocol for Kimi Code, including video input]] · Multimodal Input
 <!-- chronolog:end -->

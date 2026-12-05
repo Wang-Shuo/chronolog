@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 53be4a9c09843f520c4095fd76095ae2c69f43e5651b2398e175ef756062593c
+machine_hash: 3049a8427c2a0075a346aefc6d41f5e4ea67e1ac00a2c0d04b72799713134a3b
 product: superwhisper
 product_name: Superwhisper
 record:
@@ -71,6 +71,8 @@ type: change
 # Claude Sonnet 4.5, UI & Stability Improvements
 
 **Superwhisper** · 2025-09-29 · [[Themes/model-support|Model Support]] · Launch · [Official source](https://superwhisper.com/changelog?platform=macos) · from [[Releases/Superwhisper/superwhisper-2025-09-29-macos-2-5-0-a5dc09b0|Superwhisper macOS 2.5.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -97,7 +99,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

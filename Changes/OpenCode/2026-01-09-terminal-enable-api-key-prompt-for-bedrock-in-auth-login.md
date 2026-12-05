@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 71ff61158b4f660075ecc9bbe07721e2b1597e4473b0c74182f59d2db7fcdbfd
+machine_hash: a692c3c4da127685dd7feb9138c0db610b9acb884b75c4df6ba5f1183ad882c6
 product: opencode
 product_name: OpenCode
 record:
@@ -69,6 +69,8 @@ type: change
 # Terminal Enable API key prompt for Bedrock in auth login
 
 **OpenCode** · 2026-01-09 · [[Themes/account-access|Account and Access]] · [Official source](https://opencode.ai/changelog/v1.1.10) · from [[Releases/OpenCode/opencode-2026-01-09-v1-1-10-b186aaaf|v1.1.10]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -97,7 +99,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

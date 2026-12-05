@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: b4530d7b435bafaf0493f0928caeaf97616cc2a6c4a8dcda21ecff3376763b0e
+machine_hash: a555bb213a0e8af71a977b152901924d52db58662ee8b43205a78b402ba86953
 product: devin
 product_name: Devin
 record:
@@ -46,8 +46,8 @@ record:
   title: Session resume window is now 14 days
   type: change
 related_changes:
-- '[[Changes/OpenClaw/2026-09-23-plugin-requested-answer-revisions-wait-for-session-history-to-become-available-a|Plugin-requested
-  answer revisions wait for session history to become available…]]'
+- '[[Changes/GitHub Copilot CLI/2026-09-22-session-resume-preserves-pending-conversation-events-when-saving-fails-and-expla|Session
+  resume preserves pending conversation events when saving fails and explains…]]'
 - '[[Changes/GitHub Copilot CLI/2026-09-30-withdrawn-running-prompts-stay-removed-after-session-resume|Withdrawn
   running prompts stay removed after session resume]]'
 - '[[Changes/GitHub Copilot CLI/2026-10-05-remote-session-resume-now-uses-your-configured-github-auth-for-resume-and-connec|Remote
@@ -63,6 +63,8 @@ type: change
 # Session resume window is now 14 days
 
 **Devin** · 2026-10-09 · [[Themes/projects-workspaces|Projects and Workspaces]] · Launch · [Official source](https://docs.devin.ai/release-notes/2026) · from [[Releases/Devin/devin-2026-10-09-2026-10-09-58884c93|Devin updates — 2026-10-09]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -90,9 +92,9 @@ type: change
 - [[Changes/Devin/2026-10-09-repository-agents-md-loaded-on-setup|Repository AGENTS.md loaded on setup]] · Agent Mode
 - [[Changes/Devin/2026-10-09-transcript-diff-cards-for-large-edits|Transcript diff cards for large edits]] · Editor Experience
 - [[Changes/Devin/2026-10-09-devin-wiki-in-thai|Devin Wiki in Thai]] · Enterprise and Administration
-- [[Changes/Devin/2026-10-09-user-preferences-sync-across-apps-and-devices|User preferences sync across apps and devices]] · Apps and Integrations
+- [[Changes/Devin/2026-10-09-user-preferences-sync-across-apps-and-devices|User preferences sync across apps and devices]] · Memory and Personalization
 - [[Changes/Devin/2026-10-09-failure-notification-backoff|Failure notification backoff]] · Automation and Scheduling
-- [[Changes/Devin/2026-10-09-microsoft-teams|Microsoft Teams]] · Collaboration
+- [[Changes/Devin/2026-10-09-microsoft-teams|Microsoft Teams]] · Enterprise and Administration
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
@@ -105,7 +107,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2022-12-15 · ChatGPT · [[Changes/ChatGPT/2022-12-15-conversation-history-you-ll-soon-be-able-to-view-past-conversations-with-chatgpt|Conversation history: You’ll soon be able to view past conversations with ChatGPT…]]
+- Earliest classified record in the tracked set (unreviewed): 2022-12-15 · ChatGPT · [[Changes/ChatGPT/2022-12-15-conversation-history-you-ll-soon-be-able-to-view-past-conversations-with-chatgpt|Conversation history: You’ll soon be able to view past conversations with ChatGPT…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

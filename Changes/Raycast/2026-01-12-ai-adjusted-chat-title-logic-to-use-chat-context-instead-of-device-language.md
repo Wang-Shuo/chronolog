@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 76ad8aa83b1a7203f331a8d2dc90d031175fa7b52e0ab9e7fc69c81a897ec3eb
+machine_hash: afe2d63ba92a9d45327ab749246bc01e4ea047326f44440defef027422771a00
 product: raycast
 product_name: Raycast
 record:
@@ -57,6 +57,8 @@ type: change
 # AI: Adjusted chat title logic to use chat context instead of device language
 
 **Raycast** · 2026-01-12 · [[Themes/context-window|Context Window]] · [Official source](https://www.raycast.com/changelog/ios/1-2-4) · from [[Releases/Raycast/raycast-2026-01-12-ios-1-2-4-cbc03157|Raycast ios 1.2.4]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -84,7 +86,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

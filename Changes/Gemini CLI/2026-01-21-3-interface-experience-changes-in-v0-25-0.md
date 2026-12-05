@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: bd79526c9890fa325cf3612d3be4ce014631c81829dfd292b7a406a7062851b4
+machine_hash: 09c08269e269a7a3645ce07c13958901859641e9be40a6c203209ba0517e5fd6
 product: gemini-cli
 product_name: Gemini CLI
 record:
@@ -65,6 +65,8 @@ type: change
 # 3 Interface Experience changes in v0.25.0
 
 **Gemini CLI** · 2026-01-21 · [[Themes/interface-experience|Interface Experience]] · Digest · [Official source](https://github.com/google-gemini/gemini-cli/releases/tag/v0.25.0) · from [[Releases/Gemini CLI/gemini-cli-2026-01-21-v0-25-0-github-278507155-65088397|Release v0.25.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -104,7 +106,7 @@ Source: https://github.com/google-gemini/gemini-cli/releases/tag/v0.25.0
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -1,23 +1,23 @@
 ---
 card_id: openclaw-2026-10-16-c08e5c
 date: '2026-10-16'
-description: 'OpenClaw · 2026-10-16 · Apps and Integrations: Maintenance warnings.
+description: 'OpenClaw · 2026-10-16 · Reliability and Performance: Maintenance warnings.
   Completed plugin upgrades stop leaving stale “unfinished” warnings in update history…'
 diffusion:
-  first_in_tracked: '[[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If
-    you have a recording with each speaker with a different microphone, or saved…]]'
+  first_in_tracked: '[[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening
+    Projects is now much faster]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 2863
+  lag_days: 2888
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
-  theme: apps-integrations
+  theme: reliability-performance
   tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: f5302055844b97f2c54ebb3de99de1aebd510534fadfb604e5cbd6ca55b83df8
+machine_hash: 910cdebd142bf0dd4971652dd7dcd503db7ae8d54642d4f684d7b304aa5a8f54
 product: openclaw
 product_name: OpenClaw
 record:
@@ -40,18 +40,24 @@ record:
   slug: maintenance-warnings-completed-plugin-upgrades-stop-leaving-stale-unfinished-war
   source_release: openclaw-2026-10-16-v2026-10-4-c8c204e0
   source_type: openclaw_changelog
-  theme: apps-integrations
+  theme: reliability-performance
+  theme_resolution: evidence-bound-semantic-review-v1
+  theme_review:
+    rationale: False maintenance and upgrade warnings are corrected.
+    reviewed_on: '2026-11-10'
+    reviewer: Codex · archived-evidence semantic review
+    source_sha256: 26387379f29854b111bd112ac8eee632d7ce2af0c8a2ee194b1ac0f493c936a5
+    theme: reliability-performance
   title: Maintenance warnings
   type: change
 related_changes:
-- '[[Changes/Krea/2026-10-16-check-your-balance-from-krea-mcp|Check your balance from
-  Krea MCP]]'
-- '[[Changes/Krea/2026-10-16-krea-3-api-resolution-and-priority|Krea 3 API resolution
-  and priority]]'
-- '[[Changes/Lovable/2026-10-16-connect-your-app-to-pledge|Connect your app to Pledge]]'
+- '[[Changes/Cursor/2026-10-16-larger-faster-environments|Larger, faster environments]]'
+- '[[Changes/Krea/2026-10-16-faster-krea-agent|Faster Krea Agent]]'
+- "[[Changes/Open WebUI/2026-10-16-general-improvements-various-improvements-were-implemented-across-the-applicatio|\U0001F504
+  General improvements. Various improvements were implemented across…]]"
 source_release: '[[Releases/OpenClaw/openclaw-2026-10-16-v2026-10-4-c8c204e0|openclaw-2026-10-16-v2026-10-4-c8c204e0]]'
 source_type: openclaw_changelog
-theme: apps-integrations
+theme: reliability-performance
 title: Maintenance warnings
 type: change
 ---
@@ -59,7 +65,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # Maintenance warnings
 
-**OpenClaw** · 2026-10-16 · [[Themes/apps-integrations|Apps and Integrations]] · [Official source](https://docs.openclaw.ai/releases/2026.10.4) · from [[Releases/OpenClaw/openclaw-2026-10-16-v2026-10-4-c8c204e0|v2026.10.4]]
+**OpenClaw** · 2026-10-16 · [[Themes/reliability-performance|Reliability and Performance]] · [Official source](https://docs.openclaw.ai/releases/2026.10.4) · from [[Releases/OpenClaw/openclaw-2026-10-16-v2026-10-4-c8c204e0|v2026.10.4]]
+
+Theme classification reviewed: 2026-11-10 · Codex · archived-evidence semantic review. This is not a capability launch-date review.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -82,21 +90,21 @@ type: change
 - [[Changes/OpenClaw/2026-10-16-openai-reasoning-with-tools-fixed-tool-call-failures-and-reasoning-being-switche|OpenAI reasoning with tools]] · Model Support
 - [[Changes/OpenClaw/2026-10-16-replies-on-macos-fixed-a-macos-reply-failure-that-restarted-the-channel-and-repe|Replies on macOS]] · Mobile and Desktop
 - [[Changes/OpenClaw/2026-10-16-3-developer-workflow-changes-in-v2026-10-4|3 Developer Workflow changes in v2026.10.4]] · Developer Workflow
-- [[Changes/OpenClaw/2026-10-16-chat-refresh-after-updates-chats-stuck-on-server-updated-can-refresh-back-to-the|Chat refresh after updates]] · Editor Experience
+- [[Changes/OpenClaw/2026-10-16-chat-refresh-after-updates-chats-stuck-on-server-updated-can-refresh-back-to-the|Chat refresh after updates]] · Interface Experience
 - [[Changes/OpenClaw/2026-10-16-18-other-changes-in-v2026-10-4|18 other changes in v2026.10.4]] · Other changes
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Apps and Integrations
+## Nearby in Reliability and Performance
 
-- Earlier: 2026-10-16 · Lovable · [[Changes/Lovable/2026-10-16-connect-your-app-to-pledge|Connect your app to Pledge]]
-- Later: 2026-10-16 · Raycast · [[Changes/Raycast/2026-10-16-ai-chat-made-mention-labels-clearer-by-distinguishing-skills-and-mcp-tools|AI Chat : Made mention labels clearer by distinguishing skills and MCP tools]]
+- Earlier: 2026-10-16 · Open WebUI · [[Changes/Open WebUI/2026-10-16-general-improvements-various-improvements-were-implemented-across-the-applicatio|🔄 General improvements. Various improvements were implemented across…]]
+- Later: 2026-10-16 · Raycast · [[Changes/Raycast/2026-10-16-3-reliability-and-performance-changes-in-raycast-macos-2-8|3 Reliability and Performance changes in Raycast macos 2.8]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

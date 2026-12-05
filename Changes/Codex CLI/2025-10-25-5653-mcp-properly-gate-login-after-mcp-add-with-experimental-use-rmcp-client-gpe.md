@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: dbb64efebc122e33f14dab4f1f70b140ea09b9ba5a83101daed6e89a45d3e8f3
+machine_hash: 50ad73b87c5e7f9b0910d554f57eac18c2893105af930b8d4956dd268301826d
 product: codex-cli
 product_name: Codex CLI
 record:
@@ -72,6 +72,8 @@ type: change
 # #5653 — [MCP] Properly gate login after mcp add with experimental_use_rmcp_client (@gpeal)
 
 **Codex CLI** · 2025-10-25 · [[Themes/account-access|Account and Access]] · [Official source](https://github.com/openai/codex/releases/tag/rust-v0.50.0) · from [[Releases/Codex CLI/codex-cli-2025-10-25-rust-v0-50-0-github-257258103-01bc610d|0.50.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -98,7 +100,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

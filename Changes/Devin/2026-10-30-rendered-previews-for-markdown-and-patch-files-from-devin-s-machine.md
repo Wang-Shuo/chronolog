@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 39ef9c7dd10d6531cb48d0604f856fca166ee78e709686fe9c6a9e5f498a5cb9
+machine_hash: 1ce7d30b560c4e0787344f1736a2c54e15230dca984af825aea13de5380b2b02
 product: devin
 product_name: Devin
 record:
@@ -62,6 +62,8 @@ type: change
 # Rendered Previews for Markdown and Patch Files from Devin's Machine
 
 **Devin** · 2026-10-30 · [[Themes/editor-experience|Editor Experience]] · Launch · [Official source](https://docs.devin.ai/release-notes/2026) · from [[Releases/Devin/devin-2026-10-30-2026-10-30-8c94fa6c|Devin updates — 2026-10-30]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -80,7 +82,6 @@ type: change
 - [[Changes/Devin/2026-10-30-reaction-trigger-for-teams-automations|Reaction Trigger for Teams Automations]] · Automation and Scheduling
 - [[Changes/Devin/2026-10-30-share-a-private-reply-with-the-chat|Share a Private Reply with the Chat]] · Collaboration
 - [[Changes/Devin/2026-10-30-remediation-and-search-in-the-api-and-devin-mcp|Remediation and Search in the API and Devin MCP]] · Apps and Integrations
-- [[Changes/Devin/2026-10-30-typed-finding-tags|Typed Finding Tags]] · Model Support
 - [[Changes/Devin/2026-10-30-personal-plugins-live-reload-into-running-sessions|Personal Plugins Live-Reload into Running Sessions]] · Apps and Integrations
 - [[Changes/Devin/2026-10-30-files-tab-improvements|Files Tab Improvements]] · Editor Experience
 - [[Changes/Devin/2026-10-30-budgets|Budgets]] · Enterprise and Administration
@@ -89,6 +90,7 @@ type: change
 - [[Changes/Devin/2026-10-30-header-scripts-for-mcp-servers-on-the-session-machine|Header Scripts for MCP Servers on the Session Machine]] · Apps and Integrations
 - [[Changes/Devin/2026-10-30-personal-access-tokens-default-to-approval-required|Personal Access Tokens Default to Approval Required]] · Context Window
 - [[Changes/Devin/2026-10-30-network-access-request-outcomes-in-teams|Network Access Request Outcomes in Teams]] · Collaboration
+- [[Changes/Devin/2026-10-30-typed-finding-tags|Typed Finding Tags]] · Other changes
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
@@ -101,7 +103,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

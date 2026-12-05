@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: ba96e0e13004f17abac58521335c5a9fad6688e28a46a67bdb1205d149abd463
+machine_hash: 62a8b4026accf96937ec6f0b2096395b9fde7f35b45138880b25de0e857ee133
 product: open-webui
 product_name: Open WebUI
 record:
@@ -65,6 +65,8 @@ type: change
 # 📜 **Chat history pagination.** Fixed an issue where older messages in long chats…
 
 **Open WebUI** · 2026-03-02 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://github.com/open-webui/open-webui/releases/tag/v0.8.8) · from [[Releases/Open WebUI/open-webui-2026-03-02-v0-8-8-github-292312215-9d692419|v0.8.8]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -92,7 +94,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

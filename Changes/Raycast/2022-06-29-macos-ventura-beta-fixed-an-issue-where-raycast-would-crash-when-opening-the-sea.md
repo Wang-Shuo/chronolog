@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: a9fb3c8a8353c48a59e2fd99c95ad777dda88b6918933473a08479f0d64e9558
+machine_hash: 597f35e2155904bc083eec2aa12f6a6c038541f1d509a0b2f97db385c7ac91f6
 product: raycast
 product_name: Raycast
 record:
@@ -61,6 +61,8 @@ type: change
 # macOS Ventura (Beta)
 
 **Raycast** · 2022-06-29 · [[Themes/mobile-desktop|Mobile and Desktop]] · [Official source](https://www.raycast.com/changelog/macos-v1/1-37-0) · from [[Releases/Raycast/raycast-2022-06-29-macos-v1-1-37-0-169a40e5|Raycast macos-v1 1.37.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -91,7 +93,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

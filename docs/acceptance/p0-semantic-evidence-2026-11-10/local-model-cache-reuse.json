@@ -1,0 +1,22 @@
+[
+  {
+    "ids": [
+      25,
+      26,
+      27,
+      28,
+      29
+    ],
+    "response": "[{\"id\": 25, \"reason\": \"Fixes callback behavior for unhandled client tool calls.\", \"theme\": \"apps-integrations\"}, {\"id\": 26, \"reason\": \"Adds ability to copy cards into a deck.\", \"theme\": \"presentation-creation\"}, {\"id\": 27, \"reason\": \"Improves reliability of external AI model connectors.\", \"theme\": \"apps-integrations\"}, {\"id\": 28, \"reason\": \"Introduces custom instruction-based AI agents called Gems.\", \"theme\": \"agent-mode\"}, {\"id\": 29, \"reason\": \"Adds automatic integration of images and videos into responses.\", \"theme\": \"multimodal\"}]",
+    "base_cache_sha256": "ad0a15be4e4e9f15ff93b6ae024d8a0a755e6b3c2f92b39fa90dc143d32372d7",
+    "base_cache_unchanged": true
+  },
+  {
+    "ids": [
+      29
+    ],
+    "response": "[{\"id\": 29, \"reason\": \"Adds images and videos as input to improve learning explanations.\", \"theme\": \"learning-tools\"}]",
+    "base_cache_sha256": "ad0a15be4e4e9f15ff93b6ae024d8a0a755e6b3c2f92b39fa90dc143d32372d7",
+    "base_cache_unchanged": true
+  }
+]

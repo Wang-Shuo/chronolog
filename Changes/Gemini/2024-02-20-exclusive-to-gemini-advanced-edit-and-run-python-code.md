@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: c19bb508653316051663ed910f9f55f603aa47c8aa5001d303f8c7368a62180e
+machine_hash: fc68609a9bec5d71af025d3f9b1492f4bc40be157d2ebed51522a8ce648ba79d
 product: gemini
 product_name: Gemini
 record:
@@ -70,6 +70,8 @@ type: change
 # Exclusive to Gemini Advanced: Edit and run Python code
 
 **Gemini** · 2024-02-20 · [[Themes/interface-experience|Interface Experience]] · Launch · [Official source](https://gemini.google/us/release-notes/?hl=en) · from [[Releases/Gemini/gemini-2024-02-20-2024-02-20-c20a5d9a|Gemini updates — 2024-02-20]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -94,7 +96,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 1b7316638a3238f12a0fb95a85353428675209d1d03eab47b98c2565f50bd84d
+machine_hash: 4dc446b28a3921c4e37edab7293a899d351cf26a31a8c467062a1e3c905fbab1
 product: open-webui
 product_name: Open WebUI
 record:
@@ -114,7 +114,7 @@ record:
   title: 13 Collaboration changes in v0.12.0
   type: change
 related_changes:
-- '[[Changes/Devin/2026-10-09-microsoft-teams|Microsoft Teams]]'
+- '[[Changes/Devin/2026-10-09-team-sync|Team sync]]'
 - '[[Changes/Wispr Flow/2026-10-09-speaker-detection-in-teams-gallery-view-and-google-meet-notetaker|Speaker
   detection in Teams gallery view and Google Meet (Notetaker)]]'
 - '[[Changes/Wispr Flow/2026-10-09-an-idle-teams-window-no-longer-triggers-meeting-pop-ups-notetaker|An
@@ -130,6 +130,8 @@ type: change
 # 13 Collaboration changes in v0.12.0
 
 **Open WebUI** · 2026-10-10 · [[Themes/collaboration|Collaboration]] · Digest · [Official source](https://github.com/open-webui/open-webui/releases/tag/v0.12.0) · from [[Releases/Open WebUI/open-webui-2026-10-10-v0-12-0-github-409209575-f076e92b|v0.12.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -198,7 +200,7 @@ Source: https://github.com/open-webui/open-webui/releases/tag/v0.12.0
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
+- Earliest classified record in the tracked set (unreviewed): 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

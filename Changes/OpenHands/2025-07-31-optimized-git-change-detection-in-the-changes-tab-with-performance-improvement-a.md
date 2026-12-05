@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 18d618b69af7c08d83c961cd0231d6d873cc2c1f2e08012bd49826794b4615cb
+machine_hash: 0192e430c22ce1d1b7ffb4216f9d1513f357901237da88a398793c3b91ae6b35
 product: openhands
 product_name: OpenHands
 record:
@@ -72,6 +72,8 @@ type: change
 # Optimized git change detection in the `Changes` tab with performance improvement…
 
 **OpenHands** · 2025-07-31 · [[Themes/developer-workflow|Developer Workflow]] · [Official source](https://github.com/OpenHands/OpenHands/releases/tag/0.51.0) · from [[Releases/OpenHands/openhands-2025-07-31-0-51-0-github-236587724-6004c286|0.51.0 - 2025-07-31]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -97,7 +99,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
+- Earliest classified record in the tracked set (unreviewed): 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

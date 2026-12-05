@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: a1a7d707036ae591533b9067ec8c329e29cf5f897b37dd53ae6279fcc6e3d10b
+machine_hash: b67e3b3f5d3e730d49f4577d88a1a363c28465eccabbad70b2e270daa7ac1827
 product: codex-cli
 product_name: Codex CLI
 record:
@@ -64,6 +64,8 @@ type: change
 # new onboarding flow that uses…
 
 **Codex CLI** · 2025-08-07 · [[Themes/safety-privacy|Safety and Privacy]] · [Official source](https://github.com/openai/codex/releases/tag/rust-v0.15.0) · from [[Releases/Codex CLI/codex-cli-2025-08-07-rust-v0-15-0-github-238388651-399f3ce5|0.15.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -88,7 +90,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

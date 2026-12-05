@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: fec03b46b96621ee95dbe27b72edd4fc0582d505e48cd89ae7441e85034764f1
+machine_hash: 596334c3fff2f4baecb0b468eb5276b1d8bf70eefc0ed9b0efc57ccb613d3f60
 product: ollama
 product_name: Ollama
 record:
@@ -65,6 +65,8 @@ type: change
 # Expanded GPU support with CUDA on Windows ARM64, B200 support through CUDA 12…
 
 **Ollama** · 2026-07-23 · [[Themes/reliability-performance|Reliability and Performance]] · [Official source](https://github.com/ollama/ollama/releases/tag/v0.32.3) · from [[Releases/Ollama/ollama-2026-07-23-v0-32-3-github-358396842-dbab787a|v0.32.3]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -91,7 +93,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

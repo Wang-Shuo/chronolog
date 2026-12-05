@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: a910fb983bfeba155658b6a33528fd22ddb52765d0fc2cdbc23ab1d23f7878eb
+machine_hash: 62b791daaf3e4f9feb5cd5f24cff72982f37c3aac700c5592bd96f3d40e35b32
 product: notion
 product_name: Notion
 record:
@@ -60,6 +60,8 @@ type: change
 # New SIEM & DLP integrations
 
 **Notion** · 2023-11-07 · [[Themes/apps-integrations|Apps and Integrations]] · Launch · [Official source](https://www.notion.com/releases/2023-11-07) · from [[Releases/Notion/notion-2023-11-07-https-www-notion-com-releases-2023-11-07-2a65e390|Notion 2.34: new enterprise features and languages]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -82,7 +84,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

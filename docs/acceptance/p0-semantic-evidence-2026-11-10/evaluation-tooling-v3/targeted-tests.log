@@ -1,0 +1,12 @@
+============================= test session starts ==============================
+platform darwin -- Python 3.11.15, pytest-9.1.1, pluggy-1.6.0
+rootdir: /Users/wangshuo/SideProjects/chronolog
+configfile: pyproject.toml
+plugins: anyio-4.14.1
+collected 74 items
+
+tests/test_semantic_evaluation.py ........................               [ 32%]
+tests/test_semantic_model.py ..................                          [ 56%]
+tests/test_semantic_candidates.py ................................       [100%]
+
+============================== 74 passed in 6.55s ==============================

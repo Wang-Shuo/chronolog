@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 3ea1b575ef2185d9d2440ca721ac90dfe33eef3b0ae53d937b8f13820d4ac950
+machine_hash: 41f98add35339a9ad85d135beb19c03528015450a242fdb04af98d82d9458f22
 product: open-webui
 product_name: Open WebUI
 record:
@@ -62,6 +62,8 @@ type: change
 # **ℹ️ Tool Descriptions on Hover**
 
 **Open WebUI** · 2024-11-20 · [[Themes/context-window|Context Window]] · [Official source](https://github.com/open-webui/open-webui/releases/tag/v0.4.1) · from [[Releases/Open WebUI/open-webui-2024-11-20-v0-4-1-github-186328886-d9f7069b|v0.4.1]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,7 +89,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 17abc489e2baeb5c40496537731bd19e559622e4a3c60b3881a05ee8334bbe19
+machine_hash: 5660afc9ded3e4a76f34ee38f7132d29f3aad784875f1916c5be54c87eb1e403
 product: recraft
 product_name: Recraft
 record:
@@ -57,6 +57,8 @@ type: change
 # Recraft adds GPT Image 2, now available to all paid subscribers
 
 **Recraft** · 2026-04-24 · [[Themes/image-generation|Image Generation]] · [Official source](https://feedback.recraft.ai/changelog/new-image-model-gpt-image-2) · from [[Releases/Recraft/recraft-2026-04-24-69ee86cdfe8b4b7e36db7f38-6d6bf0c2|New image model: GPT Image 2]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -81,7 +83,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-06-26 · Descript · [[Changes/Descript/2023-06-26-text-to-image-generation|Text-to-image generation]]
+- Earliest classified record in the tracked set (unreviewed): 2023-06-26 · Descript · [[Changes/Descript/2023-06-26-text-to-image-generation|Text-to-image generation]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

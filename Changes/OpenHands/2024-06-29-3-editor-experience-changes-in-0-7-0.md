@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 7b34495fb8233362f830d592183e60de26df44fe4ff979e95f7757091cfe4961
+machine_hash: 4a5f3a008118e6d867980e39c85ec821d522c118a5abc9b7570ed3c880b130bd
 product: openhands
 product_name: OpenHands
 record:
@@ -60,6 +60,8 @@ type: change
 # 3 Editor Experience changes in 0.7.0
 
 **OpenHands** · 2024-06-29 · [[Themes/editor-experience|Editor Experience]] · Digest · [Official source](https://github.com/OpenHands/OpenHands/releases/tag/0.7.0) · from [[Releases/OpenHands/openhands-2024-06-29-0-7-0-github-163149742-cace6f1a|0.7.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -99,7 +101,7 @@ Source: https://github.com/OpenHands/OpenHands/releases/tag/0.7.0
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

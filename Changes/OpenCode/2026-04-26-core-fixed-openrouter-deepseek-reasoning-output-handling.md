@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 90bc9e8be7c0a50e083404f1c51dae456a317ea2ed23abc09fb9afb542c51e45
+machine_hash: dd6c5ebb1b05606894cc7543541b1bc2f6a0d01456985d6f88ec63af72a5ee5f
 product: opencode
 product_name: OpenCode
 record:
@@ -60,6 +60,8 @@ type: change
 # Core Fixed OpenRouter DeepSeek reasoning output handling
 
 **OpenCode** · 2026-04-26 · [[Themes/model-support|Model Support]] · [Official source](https://opencode.ai/changelog/v1.14.26) · from [[Releases/OpenCode/opencode-2026-04-26-v1-14-26-aeb5dc13|v1.14.26]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -71,7 +73,7 @@ type: change
 <!-- chronolog:begin region="context" -->
 ## Also in this release
 
-- [[Changes/OpenCode/2026-04-26-core-sent-an-opencode-version-user-agent-header-with-http-requests|Core Sent an opencode/version User-Agent header with HTTP requests]] · Agent Mode
+- [[Changes/OpenCode/2026-04-26-core-sent-an-opencode-version-user-agent-header-with-http-requests|Core Sent an opencode/version User-Agent header with HTTP requests]] · Reliability and Performance
 - [[Changes/OpenCode/2026-04-26-terminal-show-a-connect-tip-when-no-models-are-configured|Terminal Show a /connect tip when no models are configured]] · Developer Workflow
 - [[Changes/OpenCode/2026-04-26-terminal-added-zed-editor-selection-support-for-editor-context|Terminal Added Zed editor selection support for editor context]] · Context Window
 - [[Changes/OpenCode/2026-04-26-terminal-fixed-editor-lock-detection-to-ignore-locks-from-unrelated-workspaces|Terminal Fixed editor lock detection to ignore locks from unrelated workspaces]] · Editor Experience
@@ -81,13 +83,13 @@ type: change
 ## Nearby in Model Support
 
 - Earlier: 2026-04-25 · OpenCode · [[Changes/OpenCode/2026-04-25-core-gpt-5-5-with-openai-oauth-now-uses-the-correct-context-limits-to-avoid-comp|Core GPT-5.5 with OpenAI OAuth now uses the correct context limits to avoid…]]
-- Later: 2026-04-27 · GitHub Copilot CLI · [[Changes/GitHub Copilot CLI/2026-04-27-2-model-support-changes-in-v1-0-37|2 Model Support changes in v1.0.37]]
+- Later: 2026-04-27 · ElevenLabs · [[Changes/ElevenLabs/2026-04-27-speech-to-text|Speech to Text]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

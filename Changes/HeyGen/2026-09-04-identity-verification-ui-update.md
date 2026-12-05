@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: a3c72d10a2dabe750827a6c867a331b2230c9b8ae737c4b6d0d52e581e85e9d2
+machine_hash: 823d5412316ddfae4fc444d1dd722f3feca844f7659cd2d4d849a9c2564cb373
 product: heygen
 product_name: HeyGen
 record:
@@ -64,6 +64,8 @@ type: change
 # Identity verification UI update
 
 **HeyGen** · 2026-09-04 · [[Themes/safety-privacy|Safety and Privacy]] · Launch · [Official source](https://heygen.noticeable.news/publications/september-2026-enterprise-releases) · from [[Releases/HeyGen/heygen-2026-09-04-https-heygen-noticeable-news-publications-september-2026-enterpr-39d060a6|September 2026 Enterprise Releases]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -104,7 +106,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

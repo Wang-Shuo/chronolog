@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 9d09c86a358586547fe61a9db36e34704b856f0b686b4efa9502257b8e5f508d
+machine_hash: 23d376dc583c679f417728b6d8efe3105ed1e87611a0184c55f23da6965ccdf6
 product: replit
 product_name: Replit
 record:
@@ -60,6 +60,8 @@ type: change
 # Custom domain error handling
 
 **Replit** · 2025-01-03 · [[Themes/reliability-performance|Reliability and Performance]] · Launch · [Official source](https://docs.replit.com/updates/2025/01/03/changelog) · from [[Releases/Replit/replit-2025-01-03-2025-01-03-8a1ad12e|Replit updates — 2025-01-03]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -91,7 +93,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

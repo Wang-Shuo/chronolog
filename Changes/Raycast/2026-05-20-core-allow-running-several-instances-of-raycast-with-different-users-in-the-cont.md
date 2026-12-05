@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 8af72f4884dfa7329c92f850df00ac94e57fbff91815493e575ddc6ee02d5b96
+machine_hash: 571ed37920f0e3a1838964461d0a393b50c61abfdbcc671c275c074635717c3f
 product: raycast
 product_name: Raycast
 record:
@@ -61,6 +61,8 @@ type: change
 # Core: Allow running several instances of Raycast with different users in the context…
 
 **Raycast** · 2026-05-20 · [[Themes/context-window|Context Window]] · [Official source](https://www.raycast.com/changelog/macos/0-61) · from [[Releases/Raycast/raycast-2026-05-20-macos-0-61-08db3087|Raycast macos 0.61]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -72,7 +74,7 @@ type: change
 <!-- chronolog:begin region="context" -->
 ## Also in this release
 
-- [[Changes/Raycast/2026-05-20-permissions-fixed-an-issue-where-raycast-would-not-open-system-settings-when-req|Permissions: Fixed an issue where Raycast would not open System Settings…]] · Safety and Privacy
+- [[Changes/Raycast/2026-05-20-permissions-fixed-an-issue-where-raycast-would-not-open-system-settings-when-req|Permissions: Fixed an issue where Raycast would not open System Settings…]] · Interface Experience
 - [[Changes/Raycast/2026-05-20-applications-use-alternate-name-for-creator-studio-apps|Applications: Use alternate name for Creator Studio apps]] · Apps and Integrations
 - [[Changes/Raycast/2026-05-20-3-voice-and-audio-changes-in-raycast-macos-0-61|3 Voice and Audio changes in Raycast macos 0.61]] · Voice and Audio
 - [[Changes/Raycast/2026-05-20-2-developer-workflow-changes-in-raycast-macos-0-61|2 Developer Workflow changes in Raycast macos 0.61]] · Developer Workflow
@@ -92,7 +94,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

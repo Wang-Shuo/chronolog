@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 9993c38e28bd8ea25e2dd8a7e49bb5a0cc7bcdfeb4bb48f359be9a7d4108eb2f
+machine_hash: d39e273cfbf38842c44a3e151e935e455790e5f2fe2c5a143f92d5e96e5e2b2b
 product: google-antigravity
 product_name: Google Antigravity
 record:
@@ -45,12 +45,12 @@ record:
   title: Removed a redundant scan of your skills, rules, and other customization files…
   type: change
 related_changes:
-- '[[Changes/Raycast/2026-09-14-2-reliability-and-performance-changes-in-raycast-macos-2-4|2
-  Reliability and Performance changes in Raycast macos 2.4]]'
 - '[[Changes/Superwhisper/2026-09-14-faster-offline-model-startup|Faster offline model
   startup]]'
 - '[[Changes/Claude Code/2026-09-15-improved-responsiveness-in-long-sessions-hook-progress-and-sub-agent-activity-no|Improved
   responsiveness in long sessions]]'
+- '[[Changes/Google Antigravity/2026-09-15-conversations-with-very-long-histories-now-load-faster-and-use-less-memory|Conversations
+  with very long histories now load faster and use less memory]]'
 source_release: '[[Releases/Google Antigravity/google-antigravity-2026-09-15-rel-hub-2-14-0-a79096fb|google-antigravity-2026-09-15-rel-hub-2-14-0-a79096fb]]'
 source_type: antigravity_changelog
 theme: reliability-performance
@@ -62,6 +62,8 @@ type: change
 # Removed a redundant scan of your skills, rules, and other customization files…
 
 **Google Antigravity** · 2026-09-15 · [[Themes/reliability-performance|Reliability and Performance]] · [Official source](https://antigravity.google/releases?tab=hub&version=2.14.0) · from [[Releases/Google Antigravity/google-antigravity-2026-09-15-rel-hub-2-14-0-a79096fb|HUB v2.14.0 — New Permissions System & Terminal and Git version control for Enterprise]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -75,7 +77,7 @@ type: change
 
 - [[Changes/Google Antigravity/2026-09-15-new-permissions-system-terminal-and-git-version-control-for-enterprise|New Permissions System & Terminal and Git version control for Enterprise]] · Developer Workflow
 - [[Changes/Google Antigravity/2026-09-15-enterprise-and-business-accounts-can-now-use-the-integrated-terminal-and-git-ver|Enterprise and Business accounts can now use the integrated terminal and Git version…]] · Enterprise and Administration
-- [[Changes/Google Antigravity/2026-09-15-conversations-with-very-long-histories-now-load-faster-and-use-less-memory|Conversations with very long histories now load faster and use less memory]] · Memory and Personalization
+- [[Changes/Google Antigravity/2026-09-15-conversations-with-very-long-histories-now-load-faster-and-use-less-memory|Conversations with very long histories now load faster and use less memory]] · Reliability and Performance
 - [[Changes/Google Antigravity/2026-09-15-reorganized-the-conversation-menu-so-archive-and-delete-sit-together-at-the-bott|Reorganized the conversation menu so Archive and Delete sit together at the bottom…]] · Interface Experience
 - [[Changes/Google Antigravity/2026-09-15-the-agent-s-temporary-scratch-files-are-no-longer-watched-synced-or-shown-in-the|The agent's temporary scratch files are no longer watched, synced, or shown…]] · Agent Mode
 - [[Changes/Google Antigravity/2026-09-15-the-command-palette-now-opens-over-a-dimmed-backdrop-with-enter-and-exit-animati|The command palette now opens over a dimmed backdrop with enter and exit animations…]] · Developer Workflow
@@ -92,7 +94,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

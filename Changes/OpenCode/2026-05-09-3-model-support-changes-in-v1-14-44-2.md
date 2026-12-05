@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: d517e08060054a13a0b25c9e2dea3fb045e1ab0b58132626dbc666ab3b7ee285
+machine_hash: b122b7a20434b2d8421c0d67a363232f3dd7ee206534e2a354fb6140d7e7e2a4
 product: opencode
 product_name: OpenCode
 record:
@@ -63,6 +63,8 @@ type: change
 # 3 Model Support changes in v1.14.44 + 2
 
 **OpenCode** · 2026-05-09 · [[Themes/model-support|Model Support]] · Digest · [Official source](https://opencode.ai/changelog/v1.14.44) · from [[Releases/OpenCode/opencode-2026-05-09-v1-14-44-6cb8a034|v1.14.44 + 2]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -95,13 +97,13 @@ Source: https://opencode.ai/changelog/v1.14.44
 ## Nearby in Model Support
 
 - Earlier: 2026-05-09 · Open WebUI · [[Changes/Open WebUI/2026-05-09-9-model-support-changes-in-v0-9-3|9 Model Support changes in v0.9.3]]
-- Later: 2026-05-10 · Open WebUI · [[Changes/Open WebUI/2026-05-10-3-model-support-changes-in-v0-9-5|3 Model Support changes in v0.9.5]]
+- Later: 2026-05-10 · OpenCode · [[Changes/OpenCode/2026-05-10-core-provider-configs-and-api-responses-now-accept-models-marked-as-active|Core Provider configs and API responses now accept models marked as active]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

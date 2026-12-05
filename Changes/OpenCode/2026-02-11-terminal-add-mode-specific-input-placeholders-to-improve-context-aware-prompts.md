@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: dac3432efd5e2b767363cf3ed8a5d3a6ab5a7dfff940dad6717d188300f888c8
+machine_hash: 2f291d28d04e5cc057bc7f7b65ab04b9f0af62ffa3305501047e5291ed95e962
 product: opencode
 product_name: OpenCode
 record:
@@ -52,8 +52,8 @@ record:
   title: Terminal Add mode-specific input placeholders to improve context-aware prompts
   type: change
 related_changes:
-- '[[Changes/GitHub Copilot CLI/2026-02-11-expose-session-context-in-session-list-sdk-response|Expose
-  session context in session.list SDK response]]'
+- '[[Changes/Codex CLI/2026-02-11-6-context-window-changes-in-rust-v0-99-0|6 Context
+  Window changes in rust-v0.99.0]]'
 - '[[Changes/OpenCode/2026-02-11-core-ensure-compaction-is-more-reliable-by-adding-reserve-token-buffer-to-provid|Core
   Ensure compaction is more reliable by adding reserve token buffer to provide…]]'
 - '[[Changes/OpenCode/2026-02-11-add-additional-context-overflow-cases-and-remove-overcorrecting-ones|Add
@@ -69,6 +69,8 @@ type: change
 # Terminal Add mode-specific input placeholders to improve context-aware prompts
 
 **OpenCode** · 2026-02-11 · [[Themes/context-window|Context Window]] · [Official source](https://opencode.ai/changelog/v1.1.58) · from [[Releases/OpenCode/opencode-2026-02-11-v1-1-58-c70150ec|v1.1.58]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -94,7 +96,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

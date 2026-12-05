@@ -7,7 +7,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 5828e6725f990defa9bda4f22872c0335a8e26b26b5497be759681d0d7dc3605
+machine_hash: 00c6369221cc5860e06e1681801323d3ca168154241bd996ec6cda961b4fbd5f
 product: aider
 product_name: Aider
 record:
@@ -76,7 +76,7 @@ Source: https://github.com/Aider-AI/aider/releases/tag/v0.78.0
 
 - [[Changes/Aider/2025-03-21-added-git-commit-verify-flag-default-false-to-control-whether-git-commit-hooks-a|Added --git-commit-verify flag (default]] · Apps and Integrations
 - [[Changes/Aider/2025-03-21-6-model-support-changes-in-v0-78-0|6 Model Support changes in v0.78.0]] · Model Support
-- [[Changes/Aider/2025-03-21-added-commands-to-switch-between-model-types-editor-model-for-editor-model-and-w|Added commands to switch between model types]] · Editor Experience
+- [[Changes/Aider/2025-03-21-added-commands-to-switch-between-model-types-editor-model-for-editor-model-and-w|Added commands to switch between model types]] · Model Support
 - [[Changes/Aider/2025-03-21-3-interface-experience-changes-in-v0-78-0|3 Interface Experience changes in v0.78.0]] · Interface Experience
 <!-- chronolog:end -->
 

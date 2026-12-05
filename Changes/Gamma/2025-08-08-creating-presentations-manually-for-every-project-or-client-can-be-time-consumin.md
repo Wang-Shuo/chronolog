@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 857286dbdd753248bba117f9c379cdc56a8d7347d1891425b3fb8cfb848b530d
+machine_hash: d0256f3d2d511db5b7abc13bc5530cee5d51ff4d8980120967c75a7b1fcfa527
 product: gamma
 product_name: Gamma
 record:
@@ -60,6 +60,8 @@ type: change
 # Creating presentations manually for every project or client can be time-consuming…
 
 **Gamma** · 2025-08-08 · [[Themes/presentation-creation|Presentation Creation]] · [Official source](https://ideas.gamma.app/changelog/new-generate-api-for-pro-users-in-beta) · from [[Releases/Gamma/gamma-2025-08-08-6896713ce0acab0ed6a73bed-f04c3299|New Generate API for Pro Users (in beta)]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -84,7 +86,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2021-07-09 · Synthesia · [[Changes/Synthesia/2021-07-09-you-can-now-import-powerpoint-presentations-and-turn-them-into-engaging-videos|Import PowerPoint presentations]]
+- Earliest classified record in the tracked set (unreviewed): 2021-07-09 · Synthesia · [[Changes/Synthesia/2021-07-09-you-can-now-import-powerpoint-presentations-and-turn-them-into-engaging-videos|Import PowerPoint presentations]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 85c3743781432e5feab33e551fd94435e5c817f220a8ed3c9ea70efeccb372d0
+machine_hash: fa2fdb5ddf8465e8502b560dbc4c459aee45b038e8315ecf0f6a0d9bf134dcbc
 product: cursor
 product_name: Cursor
 record:
@@ -61,6 +61,8 @@ type: change
 # Remote tunnels are now supported!
 
 **Cursor** · 2024-06-08 · [[Themes/developer-workflow|Developer Workflow]] · [Official source](https://cursor.com/changelog/0-35-x) · from [[Releases/Cursor/cursor-2024-06-08-0-35-x-https-cursor-com-changelog-0-35-x-b4216e90|Default-on Cursor Prediction, Remote Tunnels & More Robust SSH]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,7 +89,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
+- Earliest classified record in the tracked set (unreviewed): 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

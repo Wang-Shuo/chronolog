@@ -1,0 +1,15 @@
+{"stage": "checking-model-file", "file": "README.md"}
+{"stage": "checking-model-file", "file": "chat_template.jinja"}
+{"stage": "checking-model-file", "file": "config.json"}
+{"stage": "checking-model-file", "file": "generation_config.json"}
+{"stage": "checking-model-file", "file": "model-00001-of-00002.safetensors"}
+{"stage": "checking-model-file", "file": "model-00002-of-00002.safetensors"}
+{"stage": "checking-model-file", "file": "model.safetensors.index.json"}
+{"stage": "checking-model-file", "file": "params.json"}
+{"stage": "checking-model-file", "file": "processor_config.json"}
+{"stage": "checking-model-file", "file": "special_tokens_map.json"}
+{"stage": "checking-model-file", "file": "tekken.json"}
+{"stage": "checking-model-file", "file": "tokenizer.json"}
+{"stage": "checking-model-file", "file": "tokenizer_config.json"}
+[transformers] `tokenizer_class` is `LlamaTokenizer` but `tokenizer.json` is ByteLevel; loading `TokenizersBackend`. Set `tokenizer_class` to `TokenizersBackend` in `tokenizer_config.json`.
+{"method_frozen": true, "policy_unchanged_from_original_direct_baseline": true, "expansion_minimum_exclusive": 96}

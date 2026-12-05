@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 5d123308900ab604cc19de20856f89a056122e0e008ae579b1f549776d68c74f
+machine_hash: 660143d0d54ccfcb01e5d1636037d4ac87ea9bf4d90a45f7a7227f2680ebd793
 product: devin
 product_name: Devin
 record:
@@ -58,6 +58,8 @@ type: change
 # Cmd+K: Switch Organization & Copy Org ID
 
 **Devin** · 2026-06-17 · [[Themes/editor-experience|Editor Experience]] · Launch · [Official source](https://docs.devin.ai/release-notes/2026) · from [[Releases/Devin/devin-2026-06-17-2026-06-17-95ed7bc8|Devin updates — 2026-06-17]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -94,7 +96,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

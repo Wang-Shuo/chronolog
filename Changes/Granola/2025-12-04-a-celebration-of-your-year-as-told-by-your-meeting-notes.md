@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 9ce82a5dbd1f9fd1f66d5f6b91f25879eaa9ce465eb5f2da01c850e06687da81
+machine_hash: 393ee3a152e7a9d0a2c0db2977a18107ac756e4ba6384e4f116566e3d77f2b3e
 product: granola
 product_name: Granola
 record:
@@ -38,6 +38,12 @@ record:
   source_release: granola-2025-12-04-https-www-granola-ai-updates-granola-crunched-66ab3ba7
   source_type: granola_changelog
   theme: meeting-notes
+  theme_review:
+    rationale: The archived excerpt supports this product/theme scope.
+    reviewed_on: '2026-11-10'
+    reviewer: Codex · archived-evidence semantic review
+    source_sha256: 600e5b2766d63aa07a80b9cdffc8f29782c19fa8babf1fe21e5bc07ff78201b2
+    theme: meeting-notes
   title: Granola Crunched
   type: change
 related_changes:
@@ -58,6 +64,8 @@ type: change
 # Granola Crunched
 
 **Granola** · 2025-12-04 · [[Themes/meeting-notes|Meeting Notes]] · [Official source](https://www.granola.ai/updates/granola-crunched) · from [[Releases/Granola/granola-2025-12-04-https-www-granola-ai-updates-granola-crunched-66ab3ba7|Granola Crunched]]
+
+Theme classification reviewed: 2026-11-10 · Codex · archived-evidence semantic review. This is not a capability launch-date review.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -80,7 +88,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2021-06-29 · Notion · [[Changes/Notion/2021-06-29-embed-sketch-designs-excalidraw-drawings-framer-prototypes|Embed Sketch designs, Excalidraw drawings & Framer prototypes]]
+- Earliest classified record in the tracked set (unreviewed): 2021-06-29 · Notion · [[Changes/Notion/2021-06-29-embed-sketch-designs-excalidraw-drawings-framer-prototypes|Embed Sketch designs, Excalidraw drawings & Framer prototypes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 450fc109308baa36eaf27d4391b1db4d0de974d452b660c47cb8ad269f4c1f2a
+machine_hash: 429745e045e37015ac06b60e06bdbd8bf89f984c3bbac09ef4342465aded1e6f
 product: suno
 product_name: Suno
 record:
@@ -62,6 +62,8 @@ type: change
 # V3 Alpha has better audio quality and increased expressiveness among other heavily…
 
 **Suno** · 2024-02-22 · [[Themes/voice|Voice and Audio]] · [Official source](https://suno.com/release-notes/v3-alpha-access-for-pro-premier-members) · from [[Releases/Suno/suno-2024-02-22-e-v3-alpha-access-for-pro-premier-members-a35c7878|V3 Alpha Access for Pro & Premier Members]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -89,7 +91,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

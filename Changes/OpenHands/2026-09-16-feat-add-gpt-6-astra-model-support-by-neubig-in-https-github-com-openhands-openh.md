@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: a3e9a69bbdf95bc18094b21541e60f8d3e884e5bfa7bf04f61a356356c47bafa
+machine_hash: 8ad4a3df5ba6f9b63c0e1e736cb918aa55547e4bcb0c3b80c907abbb184557df
 product: openhands
 product_name: OpenHands
 record:
@@ -45,8 +45,8 @@ record:
   title: 'feat: add GPT-6 Astra model support'
   type: change
 related_changes:
-- '[[Changes/Notion/2026-09-15-browse-every-model-and-see-which-is-best-for-the-job|Browse
-  every model, and see which is best for the job]]'
+- '[[Changes/Notion/2026-09-15-take-your-team-s-skills-to-claude-code-codex-cursor-and-more|Take
+  your team’s skills to Claude Code, Codex, Cursor, and more]]'
 - '[[Changes/GitHub Copilot CLI/2026-09-16-13-model-support-changes-in-v1-0-85|13
   Model Support changes in v1.0.85]]'
 - '[[Changes/Krea/2026-09-16-org-wide-usage-reporting|Org-wide Usage reporting]]'
@@ -61,6 +61,8 @@ type: change
 # feat: add GPT-6 Astra model support
 
 **OpenHands** · 2026-09-16 · [[Themes/model-support|Model Support]] · [Official source](https://github.com/OpenHands/OpenHands/releases/tag/v1.19.0) · from [[Releases/OpenHands/openhands-2026-09-16-v1-19-0-github-390206611-a05af427|v1.19.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -96,7 +98,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

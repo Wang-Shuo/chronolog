@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 893dcb3dcfe9b25018271f120339951f8c070d84530e39faaa7f38d4d59975f5
+machine_hash: 542128c2a10c3fb6dfedaa6a7adc004d0128e5255233e6304d7bb9a7f0067a48
 product: replit
 product_name: Replit
 record:
@@ -67,6 +67,8 @@ type: change
 # Security scan in deployment
 
 **Replit** · 2025-09-26 · [[Themes/safety-privacy|Safety and Privacy]] · Launch · [Official source](https://docs.replit.com/updates/2025/09/26/changelog) · from [[Releases/Replit/replit-2025-09-26-2025-09-26-9c91350c|Replit updates — 2025-09-26]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -93,7 +95,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

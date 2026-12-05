@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: change
-machine_hash: 425f701388ecb7052f9dcda048be06fde5f1ab802a0c55524803f0986f1657d3
+machine_hash: efd2b16753ea89b72bb50c40712ecb2f8cfb02d7170ed695184004d08f3fe2d7
 product: google-antigravity
 product_name: Google Antigravity
 record:
@@ -73,6 +73,8 @@ type: change
 # Improved responsiveness and reduced hanging issues when sending messages to the agent
 
 **Google Antigravity** · 2026-08-13 · [[Themes/reliability-performance|Reliability and Performance]] · [Official source](https://antigravity.google/releases?tab=ide&version=2.5.5) · from [[Releases/Google Antigravity/google-antigravity-2026-08-13-rel-ide-2-5-5-7171bb1c|IDE v2.5.5 — Windows Media Attachments and Chat Responsiveness Improvements]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -97,7 +99,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

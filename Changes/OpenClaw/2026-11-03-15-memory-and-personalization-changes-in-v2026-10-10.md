@@ -1,30 +1,20 @@
 ---
 card_id: openclaw-2026-11-03-814e52
 date: '2026-11-03'
-description: 'OpenClaw · 2026-11-03 · Memory and Personalization: 15 changes in v2026.10.10
-  — There’s plenty beyond those highlights, with hundreds of improvements and fixes…'
-diffusion:
-  first_in_tracked: '[[Changes/ChatGPT/2023-07-20-we-re-starting-to-roll-out-custom-instructions-giving-you-more-control-over-chat-37833c|Custom
-    instructions are rolling out in beta]]'
-  inference: No adoption, equivalence, or causation claim.
-  lag_days: 1202
-  relation: same-theme-chronology
-  role: later-observed
-  scope: tracked-products-only
-  theme: memory
-  tracked_products_count: 45
+description: 'OpenClaw · 2026-11-03 · Other changes: 15 changes in v2026.10.10 — There’s
+  plenty beyond those highlights, with hundreds of improvements and fixes for everyday…'
 evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 479fd3c28bc7d06af57c5c177dd00b9e4536b3c0993e63b22c40d395cd056102
+machine_hash: 0d56df9d405ded08736e85ace6d31852569d8b70de0af9d65961254397e7adfa
 product: openclaw
 product_name: OpenClaw
 record:
   card_id: openclaw-2026-11-03-814e52
   comparison: ''
   date: '2026-11-03'
-  description: 'OpenClaw — v2026.10.10: 15 Memory and Personalization changes'
+  description: 'OpenClaw — v2026.10.10: 15 other changes'
   evidence:
   - quote: There’s plenty beyond those highlights, with hundreds of improvements and
       fixes for everyday chats, memory search, automations, coding agents and connected
@@ -99,27 +89,22 @@ record:
   slug: 15-memory-and-personalization-changes-in-v2026-10-10
   source_release: openclaw-2026-11-03-v2026-10-10-c26ff355
   source_type: openclaw_changelog
-  theme: memory
-  title: 15 Memory and Personalization changes in v2026.10.10
+  theme: uncategorized
+  theme_resolution: semantic-boundary-review-v1
+  theme_review_reason: semantic boundary requires source-context review
+  title: 15 other changes in v2026.10.10
   type: change
-related_changes:
-- '[[Changes/Open WebUI/2026-10-29-2-memory-and-personalization-changes-in-v0-12-5|2
-  Memory and Personalization changes in v0.12.5]]'
-- '[[Changes/ChatGPT/2026-10-30-account-switching-is-rolling-out-to-the-chatgpt-ios-and-android-apps-you-can-sta|Account
-  switching on iOS and Android]]'
-- '[[Changes/Lovable/2026-10-30-lovable-remembers-what-you-tell-it|Lovable remembers
-  what you tell it]]'
 source_release: '[[Releases/OpenClaw/openclaw-2026-11-03-v2026-10-10-c26ff355|openclaw-2026-11-03-v2026-10-10-c26ff355]]'
 source_type: openclaw_changelog
-theme: memory
-title: 15 Memory and Personalization changes in v2026.10.10
+theme: uncategorized
+title: 15 other changes in v2026.10.10
 type: change
 ---
 
 <!-- chronolog:begin region="header" -->
-# 15 Memory and Personalization changes in v2026.10.10
+# 15 other changes in v2026.10.10
 
-**OpenClaw** · 2026-11-03 · [[Themes/memory|Memory and Personalization]] · Digest · [Official source](https://docs.openclaw.ai/releases/2026.10.10) · from [[Releases/OpenClaw/openclaw-2026-11-03-v2026-10-10-c26ff355|v2026.10.10]]
+**OpenClaw** · 2026-11-03 · Other changes · Digest · [Official source](https://docs.openclaw.ai/releases/2026.10.10) · from [[Releases/OpenClaw/openclaw-2026-11-03-v2026-10-10-c26ff355|v2026.10.10]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -186,16 +171,11 @@ Source: https://docs.openclaw.ai/releases/2026.10.10
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Memory and Personalization
 
-- Earlier: 2026-10-30 · Lovable · [[Changes/Lovable/2026-10-30-lovable-remembers-what-you-tell-it|Lovable remembers what you tell it]]
-- Later: 2026-11-04 · Lovable · [[Changes/Lovable/2026-11-04-dreaming-lovable-keeps-its-memory-up-to-date|Dreaming: Lovable keeps its memory up to date]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
-## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-20 · ChatGPT · [[Changes/ChatGPT/2023-07-20-we-re-starting-to-roll-out-custom-instructions-giving-you-more-control-over-chat-37833c|Custom instructions are rolling out in beta]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

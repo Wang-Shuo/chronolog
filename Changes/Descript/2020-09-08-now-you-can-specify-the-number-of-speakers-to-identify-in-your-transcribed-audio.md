@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 55f3465b9c887e5230dbd12f3ea8a98f8437a44baa40720079bc9ff2227355c8
+machine_hash: a66c7a7497582b9a303ae19908a4e8d8fbdd2a32071f9a6b151013cbde175e4a
 product: descript
 product_name: Descript
 record:
@@ -59,6 +59,8 @@ type: change
 # Specify the number of speakers with Speaker Detection
 
 **Descript** · 2020-09-08 · [[Themes/voice|Voice and Audio]] · [Official source](https://feedback.descript.com/changelog/specify-the-number-of-speakers-with-speaker-detection) · from [[Releases/Descript/descript-2020-09-08-5f57994c63fe074816f336ae-9376803f|Specify the number of speakers with Speaker Detection]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -81,7 +83,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

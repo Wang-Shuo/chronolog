@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 508726e04bcbf6d3bcb5af9eae02eed0804b28cb197c934215bf2865c611553a
+machine_hash: 558b8031f025be5cc442048f9376d886d1d6b90dc120197dca0c9ef5d219cf2f
 product: elevenlabs
 product_name: ElevenLabs
 record:
@@ -60,6 +60,8 @@ type: change
 # Text to Speech
 
 **ElevenLabs** · 2026-02-09 · [[Themes/reliability-performance|Reliability and Performance]] · Launch · [Official source](https://elevenlabs.io/docs/changelog/2026/2/9) · from [[Releases/ElevenLabs/elevenlabs-2026-02-09-2026-02-09-4b81b7a2|ElevenLabs updates — 2026-02-09]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -73,7 +75,6 @@ type: change
 
 - [[Changes/ElevenLabs/2026-02-09-user-interface|User Interface]] · Interface Experience
 - [[Changes/ElevenLabs/2026-02-09-agents-platform|Agents Platform]] · Agent Mode
-- [[Changes/ElevenLabs/2026-02-09-sdk-releases|SDK Releases]] · Apps and Integrations
 - [[Changes/ElevenLabs/2026-02-09-new-endpoints|New Endpoints]] · Mobile and Desktop
 - [[Changes/ElevenLabs/2026-02-09-agents-platform-7f0c0d|Agents Platform]] · Agent Mode
 - [[Changes/ElevenLabs/2026-02-09-javascript-sdk|JavaScript SDK]] · Model Support
@@ -90,7 +91,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

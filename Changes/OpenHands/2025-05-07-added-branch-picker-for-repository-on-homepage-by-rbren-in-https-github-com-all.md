@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: db4325ae76629b694ac97d644819088301da2d0b89f9b757f93f87c89829e11e
+machine_hash: f33582d30a2c3986556ff7822e2e16ea8467d7d950c2172e2044675747e372dd
 product: openhands
 product_name: OpenHands
 record:
@@ -58,6 +58,8 @@ type: change
 # Added branch picker for repository on homepage
 
 **OpenHands** · 2025-05-07 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://github.com/OpenHands/OpenHands/releases/tag/0.37.0) · from [[Releases/OpenHands/openhands-2025-05-07-0-37-0-github-217110161-eb6d03c5|0.37.0 - 2025-05-07]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -83,7 +85,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

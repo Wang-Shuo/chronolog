@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 87c268f354921055d59f5b821d8cfac57b5527347608921eb572f193a454814c
+machine_hash: 03fb024beafdb053d765104d4e99e2bf7e8aa0de4cf3eecca616d704d9821e21
 product: descript
 product_name: Descript
 record:
@@ -80,6 +80,8 @@ type: change
 # Smart transitions, and Wordless media
 
 **Descript** · 2025-03-25 · [[Themes/reliability-performance|Reliability and Performance]] · Launch · [Official source](https://feedback.descript.com/changelog/release-version-111) · from [[Releases/Descript/descript-2025-03-25-67e2f0e02b7c9f658ffc55c9-c954b6e3|Release Version 111]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -101,13 +103,13 @@ type: change
 ## Nearby in Reliability and Performance
 
 - Earlier: 2025-03-24 · Dify · [[Changes/Dify/2025-03-24-2-reliability-and-performance-changes-in-1-1-3|2 Reliability and Performance changes in 1.1.3]]
-- Later: 2025-04-01 · Open WebUI · [[Changes/Open WebUI/2025-04-01-3-reliability-and-performance-changes-in-v0-6-0|3 Reliability and Performance changes in v0.6.0]]
+- Later: 2025-03-27 · LM Studio · [[Changes/LM Studio/2025-03-27-2-memory-and-personalization-changes-in-lm-studio-0-3-14|2 Reliability and Performance changes in LM Studio 0.3.14]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

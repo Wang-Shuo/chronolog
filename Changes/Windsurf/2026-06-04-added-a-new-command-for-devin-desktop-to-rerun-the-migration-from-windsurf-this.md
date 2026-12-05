@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: b54e695d4e9ad22e81a4c2aeac2d90957036010c117ff576ba5393542538b37a
+machine_hash: ce69831d896e659f2f722e499bd62f9babcf8a93db4f43c5e39ba381aa0c6a6d
 product: windsurf
 product_name: Windsurf
 record:
@@ -72,6 +72,8 @@ type: change
 # Added a new command for Devin Desktop to rerun the migration from Windsurf
 
 **Windsurf** · 2026-06-04 · [[Themes/mobile-desktop|Mobile and Desktop]] · [Official source](https://docs.devin.ai/desktop/changelog#v3-0-21) · from [[Releases/Windsurf/windsurf-2026-06-04-v3-0-21-68c17b30|v3.0.21]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -92,13 +94,13 @@ type: change
 ## Nearby in Mobile and Desktop
 
 - Earlier: 2026-06-04 · Suno · [[Changes/Suno/2026-06-04-two-new-ios-updates-for-more-streamlined-creation|Two new iOS updates for more streamlined creation]]
-- Later: 2026-06-04 · Wispr Flow · [[Changes/Wispr Flow/2026-06-04-an-update-on-wispr-flow-reliability-desktop|An Update on Wispr Flow Reliability (Desktop)]]
+- Later: 2026-06-05 · GitHub Copilot CLI · [[Changes/GitHub Copilot CLI/2026-06-05-2-mobile-and-desktop-changes-in-v1-0-60|2 Mobile and Desktop changes in v1.0.60]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

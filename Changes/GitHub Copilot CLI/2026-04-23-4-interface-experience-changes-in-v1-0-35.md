@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 6833ee9a6164b53cab59d6bfdc8395ac23570fdbfb25eac5e460bc56d8972792
+machine_hash: ac167eb6251e9d839b3ce56212f3db545300bf736231b64ecfa46bf033a3e224
 product: github-copilot-cli
 product_name: GitHub Copilot CLI
 record:
@@ -67,6 +67,8 @@ type: change
 # 4 Interface Experience changes in v1.0.35
 
 **GitHub Copilot CLI** · 2026-04-23 · [[Themes/interface-experience|Interface Experience]] · Digest · [Official source](https://github.com/github/copilot-cli/releases/tag/v1.0.35) · from [[Releases/GitHub Copilot CLI/github-copilot-cli-2026-04-23-v1-0-35-github-312982689-0111445c|1.0.35]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -103,13 +105,13 @@ Source: https://github.com/github/copilot-cli/releases/tag/v1.0.35
 ## Nearby in Interface Experience
 
 - Earlier: 2026-04-23 · Gemini CLI · [[Changes/Gemini CLI/2026-04-23-stop-showing-scrollbar-unless-we-are-in-terminalbuffer-mode-by-jacob314-in-https|Stop showing scrollbar unless we are in terminalBuffer mode]]
-- Later: 2026-04-23 · Ollama · [[Changes/Ollama/2026-04-23-improved-reliability-of-the-openclaw-onboarding-flow-in-ollama-launch|Improved reliability of the OpenClaw onboarding flow in ollama launch]]
+- Later: 2026-04-23 · OpenCode · [[Changes/OpenCode/2026-04-23-desktop-keep-project-avatar-previews-consistent-between-the-sidebar-and-edit-dia|Desktop Keep project avatar previews consistent between the sidebar and edit dialog]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

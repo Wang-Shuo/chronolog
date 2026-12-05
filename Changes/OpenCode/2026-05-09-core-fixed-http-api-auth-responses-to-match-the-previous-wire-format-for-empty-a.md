@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: bb94ff36191ada3891be53087bb5ff0ef6f2ac4adf9dd13eb5aada28ec60653d
+machine_hash: 72f8d6c2ef611426ce81d7df1d36dda0e4f37ce43564867f01541494ce99764a
 product: opencode
 product_name: OpenCode
 record:
@@ -62,6 +62,8 @@ type: change
 # Core Fixed HTTP API auth responses to match the previous wire format for empty…
 
 **OpenCode** · 2026-05-09 · [[Themes/collaboration|Collaboration]] · [Official source](https://opencode.ai/changelog/v1.14.44) · from [[Releases/OpenCode/opencode-2026-05-09-v1-14-44-6cb8a034|v1.14.44 + 2]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -94,7 +96,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
+- Earliest classified record in the tracked set (unreviewed): 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

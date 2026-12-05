@@ -19,7 +19,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: a20b06daaadee68923c3fa6eb43b2de8e49e6e20bd0116baa50df60fb5112a16
+machine_hash: 646f62ad7ed9fa9c53b2ffa21849a58e49726fca802c6086a82cc28c971e233f
 product: open-webui
 product_name: Open WebUI
 record:
@@ -62,6 +62,8 @@ type: change
 # **🔒 Experimental OAuth Support**: New experimental OAuth support
 
 **Open WebUI** · 2024-06-27 · [[Themes/account-access|Account and Access]] · [Official source](https://github.com/open-webui/open-webui/releases/tag/v0.3.6) · from [[Releases/Open WebUI/open-webui-2024-06-27-v0-3-6-github-162865914-133d7851|v0.3.6]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -93,7 +95,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

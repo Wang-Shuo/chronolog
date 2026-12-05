@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: c0cec3cb7730ecec2896326dfb5d53f379c41dc26b4e1079659130b0a3d5629a
+machine_hash: 9383669ec34ee47ddda050af401d569dfa39bcf3b7f5b45a5ffe70af2e727619
 product: notion
 product_name: Notion
 record:
@@ -62,6 +62,8 @@ type: change
 # A lighter new page experience
 
 **Notion** · 2024-04-30 · [[Themes/interface-experience|Interface Experience]] · Launch · [Official source](https://www.notion.com/releases/2024-04-30) · from [[Releases/Notion/notion-2024-04-30-https-www-notion-com-releases-2024-04-30-c8e0299e|Notion 2.39: Improving the basics]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -89,7 +91,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

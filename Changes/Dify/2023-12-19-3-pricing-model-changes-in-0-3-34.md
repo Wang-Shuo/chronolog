@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: d92bca46f9eb065778ab2289061261817324b96601d3eee0e73d75813ceb6cf6
+machine_hash: 101bbf89e14971387b3e5fb773527cb6c2a6f71f6ee8bdeaee6d3407eedb1457
 product: dify
 product_name: Dify
 record:
@@ -61,6 +61,8 @@ type: change
 # 3 Pricing Model changes in 0.3.34
 
 **Dify** · 2023-12-19 · [[Themes/pricing-model|Pricing Model]] · Digest · [Official source](https://github.com/langgenius/dify/releases/tag/0.3.34) · from [[Releases/Dify/dify-2023-12-19-0-3-34-github-134420185-925cc49c|v0.3.34]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -94,7 +96,7 @@ Source: https://github.com/langgenius/dify/releases/tag/0.3.34
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

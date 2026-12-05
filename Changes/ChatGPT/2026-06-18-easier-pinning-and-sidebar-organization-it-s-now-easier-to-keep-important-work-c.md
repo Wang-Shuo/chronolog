@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 3c6b07fd76a43f8de6620bb930a9271dfa73582ccba7e76553e79c6c23f606e3
+machine_hash: e06617093d93cf0112090c5b9ff03d70bdecffa288b6dbc2e40e346361a3e106
 product: chatgpt
 product_name: ChatGPT
 record:
@@ -46,15 +46,21 @@ record:
   source_release: chatgpt-2026-06-18-chatgpt-app-experience-updates-d15f55c5
   source_type: chatgpt_changelog
   theme: interface-experience
+  theme_review:
+    rationale: The archived excerpt supports this product/theme scope.
+    reviewed_on: '2026-11-10'
+    reviewer: Codex · archived-evidence semantic review
+    source_sha256: 7bfdafec75b20dd9f1ea9edfd6c435fefd18b616aec80cbdfb6d7d5aeaef4655
+    theme: interface-experience
   title: Easier pinning and sidebar organization
   type: change
 related_changes:
-- '[[Changes/Claude Code/2026-06-17-improved-streaming-of-long-paragraphs-text-now-appears-line-by-line-instead-of-w|Improved
-  streaming of long paragraphs]]'
 - '[[Changes/Devin/2026-06-17-sidebar-unpin-remove-from-folder-quick-actions|Sidebar:
   Unpin & Remove-from-Folder Quick Actions]]'
 - '[[Changes/Devin/2026-06-17-ask-devin-repos-picker-scoped-to-search-repos|Ask Devin:
   @repos Picker Scoped to Search Repos]]'
+- '[[Changes/Wispr Flow/2026-06-17-always-on-live-dictation-timer-ios|Always-On Live
+  Dictation Timer (iOS)]]'
 scope: Web
 source_release: '[[Releases/ChatGPT/chatgpt-2026-06-18-chatgpt-app-experience-updates-d15f55c5|chatgpt-2026-06-18-chatgpt-app-experience-updates-d15f55c5]]'
 source_type: chatgpt_changelog
@@ -67,6 +73,8 @@ type: change
 # Easier pinning and sidebar organization
 
 **ChatGPT** · 2026-06-18 · [[Themes/interface-experience|Interface Experience]] · Web · [Official source](https://help.openai.com/en/articles/6825453-chatgpt-release-notes#chatgpt-app-experience-updates) · from [[Releases/ChatGPT/chatgpt-2026-06-18-chatgpt-app-experience-updates-d15f55c5|ChatGPT app experience updates]]
+
+Theme classification reviewed: 2026-11-10 · Codex · archived-evidence semantic review. This is not a capability launch-date review.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -91,14 +99,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Interface Experience
 
-- Earlier: 2026-06-17 · Devin · [[Changes/Devin/2026-06-17-ask-devin-repos-picker-scoped-to-search-repos|Ask Devin: @repos Picker Scoped to Search Repos]]
-- Later: 2026-06-18 · Kimi Code · [[Changes/Kimi Code/2026-06-18-2-interface-experience-changes-in-kimi-code-0-18-0|2 Interface Experience changes in Kimi Code 0.18.0]]
+- Earlier: 2026-06-17 · Wispr Flow · [[Changes/Wispr Flow/2026-06-17-always-on-live-dictation-timer-ios|Always-On Live Dictation Timer (iOS)]]
+- Later: 2026-06-18 · Kimi Code · [[Changes/Kimi Code/2026-06-18-redesign-the-web-oauth-login-dialog-so-the-order-of-steps-is-unambiguous|Redesign the web OAuth login dialog so the order of steps is unambiguous]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

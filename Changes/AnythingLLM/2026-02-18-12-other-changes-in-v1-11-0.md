@@ -8,7 +8,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 3e4dc39e48afa2a697c851a1e6a1c9389f4da17666207e669d12321e7fbb5523
+machine_hash: 2b58988003960517fca6e6d8e8b117722eb01dde4dc03b83bfb17cd9bd12589f
 product: anythingllm
 product_name: AnythingLLM
 record:
@@ -107,7 +107,6 @@ Source: https://github.com/Mintplex-Labs/anything-llm/releases/tag/v1.11.0
 - [[Changes/AnythingLLM/2026-02-18-2-agent-mode-changes-in-v1-11-0|2 Agent Mode changes in v1.11.0]] · Agent Mode
 - [[Changes/AnythingLLM/2026-02-18-2-interface-experience-changes-in-v1-11-0|2 Interface Experience changes in v1.11.0]] · Interface Experience
 - [[Changes/AnythingLLM/2026-02-18-2-context-window-changes-in-v1-11-0|2 Context Window changes in v1.11.0]] · Context Window
-- [[Changes/AnythingLLM/2026-02-18-this-is-a-free-desktop-specific-feature| this is a free & desktop specific feature!]] · Mobile and Desktop
 - [[Changes/AnythingLLM/2026-02-18-4-model-support-changes-in-v1-11-0|4 Model Support changes in v1.11.0]] · Model Support
 <!-- chronolog:end -->
 

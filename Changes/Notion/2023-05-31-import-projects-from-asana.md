@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 7d5dfbe976dd7226285f2896f3864bb28f23c7849a55051e6ecd3b87305fba9c
+machine_hash: e05185b94ff9f749f5db4894037389f13a8179ac8ebfa12f0b5286d68f8d1103
 product: notion
 product_name: Notion
 record:
@@ -56,6 +56,8 @@ type: change
 # Import projects from Asana
 
 **Notion** · 2023-05-31 · [[Themes/collaboration|Collaboration]] · Launch · [Official source](https://www.notion.com/releases/2023-05-31) · from [[Releases/Notion/notion-2023-05-31-https-www-notion-com-releases-2023-05-31-be6ec354|Notion 2.30: Project Management]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -81,7 +83,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
+- Earliest classified record in the tracked set (unreviewed): 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

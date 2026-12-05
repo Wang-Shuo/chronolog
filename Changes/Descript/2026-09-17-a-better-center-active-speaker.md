@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 8e3d8f34f409c8cc586292cbd44242a503d91cee52be5617c8bb2db1427d4322
+machine_hash: 896be2d049baa2dfb018104f43d9461f2b0054d0ea24530559eb0981fc9dc075
 product: descript
 product_name: Descript
 record:
@@ -46,8 +46,8 @@ record:
   title: A better center active speaker
   type: change
 related_changes:
-- '[[Changes/Claude Code/2026-09-17-added-a-send-now-key-ctrl-enter-or-ctrl-x-ctrl-s-that-interrupts-the-current-tur|Added
-  a send-now key (ctrl+enter, or ctrl+x ctrl+s) that interrupts the current turn…]]'
+- '[[Changes/Claude Code/2026-09-17-2-model-support-changes-in-v2-1-274|2 Model Support
+  changes in v2.1.274]]'
 - '[[Changes/Cline/2026-09-17-13-model-support-changes-in-v4-1-19|13 Model Support
   changes in v4.1.19]]'
 - '[[Changes/Codex CLI/2026-09-17-13-model-support-changes-in-rust-v0-155-0|13 Model
@@ -63,6 +63,8 @@ type: change
 # A better center active speaker
 
 **Descript** · 2026-09-17 · [[Themes/model-support|Model Support]] · Launch · [Official source](https://feedback.descript.com/changelog/release-roundupseptember-17-2026) · from [[Releases/Descript/descript-2026-09-17-6aac58f57c214588f9dd5e0b-e24c9e31|Release roundup—September 17, 2026]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -106,7 +108,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

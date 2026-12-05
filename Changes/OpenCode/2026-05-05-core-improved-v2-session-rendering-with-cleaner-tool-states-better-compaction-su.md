@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 137b7fa793e7ffd8e1f3cd49e6c36c82214aee490037fa923f7cf86933767ce1
+machine_hash: 0752dc52389d98d8a4aae4def43c4c7556fe34c36fa8872b623d553e3a7988e5
 product: opencode
 product_name: OpenCode
 record:
@@ -60,6 +60,8 @@ type: change
 # Core Improved v2 session rendering with cleaner tool states, better compaction…
 
 **OpenCode** · 2026-05-05 · [[Themes/context-window|Context Window]] · [Official source](https://opencode.ai/changelog/v1.14.39) · from [[Releases/OpenCode/opencode-2026-05-05-v1-14-39-5b14e079|v1.14.39 + 3]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,7 +88,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

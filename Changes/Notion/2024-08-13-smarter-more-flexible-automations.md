@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 767ea920c5eade5ee3171704d96d5fde35aaa45744da1cd4100c3b2c0dcf5bda
+machine_hash: 108219325bfa71fddfd3e4365bed74d80ba80cbab338ea9f50c247dab97579f1
 product: notion
 product_name: Notion
 record:
@@ -68,6 +68,8 @@ type: change
 # Smarter, more flexible automations
 
 **Notion** · 2024-08-13 · [[Themes/automation-scheduling|Automation and Scheduling]] · Launch · [Official source](https://www.notion.com/releases/2024-08-13) · from [[Releases/Notion/notion-2024-08-13-https-www-notion-com-releases-2024-08-13-e8eedd4f|Notion 2.44: Introducing charts + a sneak peek at forms]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -93,7 +95,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-change-gain-with-volume-automation|Change gain, with volume automation]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-change-gain-with-volume-automation|Change gain, with volume automation]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

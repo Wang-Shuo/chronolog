@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 32960cb84fd8351bf7384b66c8a95e36cc8f91ad38b41c7b021e17d46fb41c7e
+machine_hash: a5d76881483282ff9aaac85d67df9110d473ad5b54f3ed3b6d6c3e7f6e151891
 product: opencode
 product_name: OpenCode
 record:
@@ -60,6 +60,8 @@ type: change
 # Core Reduced memory growth in long-running bash tool usage
 
 **OpenCode** · 2026-04-29 · [[Themes/reliability-performance|Reliability and Performance]] · [Official source](https://opencode.ai/changelog/v1.14.30) · from [[Releases/OpenCode/opencode-2026-04-29-v1-14-30-9b0f8a44|v1.14.30]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,7 +89,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

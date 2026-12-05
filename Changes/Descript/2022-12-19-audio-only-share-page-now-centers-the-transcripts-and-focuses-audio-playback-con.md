@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 90c1ec42bd3b02aecc2016b5451612eec2298b0124210fe046be9965d79986f4
+machine_hash: 3b35c01b3f87e99bf87f84944f45042c727b1bb2518dcae141b54904b07f7d12
 product: descript
 product_name: Descript
 record:
@@ -60,6 +60,8 @@ type: change
 # **Audio-only Share page:** Now centers the transcripts and focuses audio playback…
 
 **Descript** · 2022-12-19 · [[Themes/voice|Voice and Audio]] · [Official source](https://feedback.descript.com/changelog/version-54-release) · from [[Releases/Descript/descript-2022-12-19-63a24fbdc4625f5f49d1e874-aee39924|Version 54 Release]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -76,13 +78,13 @@ type: change
 ## Nearby in Voice and Audio
 
 - Earlier: 2022-04-21 · Synthesia · [[Changes/Synthesia/2022-04-21-the-screen-recorder-just-got-better-the-script-will-automatically-begin-playing|Screen Recorder update]]
-- Later: 2023-01-23 · Descript · [[Changes/Descript/2023-01-23-moved-how-you-enable-audio-only-multitrack-recording-the-recorder-previously-had|Moved how you enable audio-only multitrack recording]]
+- Later: 2023-01-23 · Descript · [[Changes/Descript/2023-01-23-improved-the-audio-recorder-stability-in-descript|Improved the audio recorder stability in Descript]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

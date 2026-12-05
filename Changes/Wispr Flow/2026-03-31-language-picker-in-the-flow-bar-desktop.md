@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 185bc858ff10ebec1037032c292391968778cb04c2c8f0bdb394e26b2a6bccdc
+machine_hash: 7e980d2d7786bd0671dec4b38688cfbde10f5013fc519304ed88447fe7b343ee
 product: wispr-flow
 product_name: Wispr Flow
 record:
@@ -51,6 +51,12 @@ record:
   source_release: wispr-flow-2026-03-31-2026-03-31-924f7741
   source_type: wispr_flow_changelog
   theme: interface-experience
+  theme_review:
+    rationale: The archived excerpt supports this product/theme scope.
+    reviewed_on: '2026-11-10'
+    reviewer: Codex · archived-evidence semantic review
+    source_sha256: 5fcc049b522fc1612d73cffc00538311b0356343f3e8a71661c8ad39b6bbe7d9
+    theme: interface-experience
   title: Language Picker in the Flow Bar (Desktop)
   type: change
 related_changes:
@@ -71,6 +77,8 @@ type: change
 # Language Picker in the Flow Bar (Desktop)
 
 **Wispr Flow** · 2026-03-31 · [[Themes/interface-experience|Interface Experience]] · Launch · [Official source](https://wisprflow.ai/whats-new#march-2026) · from [[Releases/Wispr Flow/wispr-flow-2026-03-31-2026-03-31-924f7741|Wispr Flow updates — 2026-03-31]]
+
+Theme classification reviewed: 2026-11-10 · Codex · archived-evidence semantic review. This is not a capability launch-date review.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,19 +95,19 @@ type: change
 ## Also in this release
 
 - [[Changes/Wispr Flow/2026-03-31-android-stability-reliability-android|Android Stability & Reliability (Android)]] · Reliability and Performance
-- [[Changes/Wispr Flow/2026-03-31-shortcuts-controls-desktop|Shortcuts & Controls (Desktop)]] · Mobile and Desktop
-- [[Changes/Wispr Flow/2026-03-31-quality-of-life-improvements-android|Quality-of-Life Improvements (Android)]] · Mobile and Desktop
+- [[Changes/Wispr Flow/2026-03-31-shortcuts-controls-desktop|Shortcuts & Controls (Desktop)]] · Voice and Audio
+- [[Changes/Wispr Flow/2026-03-31-quality-of-life-improvements-android|Quality-of-Life Improvements (Android)]] · Voice and Audio
 - [[Changes/Wispr Flow/2026-03-31-desktop-stability-reliability-desktop|Desktop Stability & Reliability (Desktop)]] · Reliability and Performance
-- [[Changes/Wispr Flow/2026-03-31-secure-sign-out-android|Secure Sign-Out (Android)]] · Mobile and Desktop
-- [[Changes/Wispr Flow/2026-03-31-20-minute-dictations-desktop|20-Minute Dictations (Desktop)]] · Mobile and Desktop
-- [[Changes/Wispr Flow/2026-03-31-custom-dictionary-android|Custom Dictionary (Android)]] · Mobile and Desktop
+- [[Changes/Wispr Flow/2026-03-31-secure-sign-out-android|Secure Sign-Out (Android)]] · Account and Access
+- [[Changes/Wispr Flow/2026-03-31-20-minute-dictations-desktop|20-Minute Dictations (Desktop)]] · Voice and Audio
+- [[Changes/Wispr Flow/2026-03-31-custom-dictionary-android|Custom Dictionary (Android)]] · Voice and Audio
 - [[Changes/Wispr Flow/2026-03-31-security-privacy-desktop|Security & Privacy (Desktop)]] · Safety and Privacy
-- [[Changes/Wispr Flow/2026-03-31-adapting-to-ios-26-4-ios|Adapting to iOS 26.4 (iOS)]] · Mobile and Desktop
-- [[Changes/Wispr Flow/2026-03-31-mouse-flow-dictate-with-your-mouse-desktop|Mouse Flow: Dictate With Your Mouse (Desktop)]] · Mobile and Desktop
-- [[Changes/Wispr Flow/2026-03-31-dictionary-upgrades-desktop|Dictionary Upgrades (Desktop)]] · Mobile and Desktop
+- [[Changes/Wispr Flow/2026-03-31-adapting-to-ios-26-4-ios|Adapting to iOS 26.4 (iOS)]] · Voice and Audio
+- [[Changes/Wispr Flow/2026-03-31-mouse-flow-dictate-with-your-mouse-desktop|Mouse Flow: Dictate With Your Mouse (Desktop)]] · Voice and Audio
+- [[Changes/Wispr Flow/2026-03-31-dictionary-upgrades-desktop|Dictionary Upgrades (Desktop)]] · Voice and Audio
 - [[Changes/Wispr Flow/2026-03-31-context-aware-dictation-android|Context-Aware Dictation (Android)]] · Voice and Audio
 - [[Changes/Wispr Flow/2026-03-31-banking-app-privacy-protection-50-apps-globally-android|Banking App Privacy Protection (50+ Apps Globally) (Android)]] · Safety and Privacy
-- [[Changes/Wispr Flow/2026-03-31-more-desktop-updates-desktop|More Desktop Updates (Desktop)]] · Mobile and Desktop
+- [[Changes/Wispr Flow/2026-03-31-more-desktop-updates-desktop|More Desktop Updates (Desktop)]] · Account and Access
 - [[Changes/Wispr Flow/2026-03-31-smarter-notifications-desktop|Smarter Notifications (Desktop)]] · Mobile and Desktop
 <!-- chronolog:end -->
 
@@ -113,7 +121,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

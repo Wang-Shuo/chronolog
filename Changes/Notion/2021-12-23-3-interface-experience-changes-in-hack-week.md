@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 22c6456889c208711e623eb4c4ac72cd4b59e7decfb9d54c71fb31b5704390c0
+machine_hash: 11ca0a86e70e2c23376c33df645af9134deff2d66faecb915b62c401efe12b2a
 product: notion
 product_name: Notion
 record:
@@ -65,6 +65,8 @@ type: change
 # 3 Interface Experience changes in Hack week 👩🏼💻👨🏿💻🧑🏽💻
 
 **Notion** · 2021-12-23 · [[Themes/interface-experience|Interface Experience]] · Digest · [Official source](https://www.notion.com/releases/2021-12-23) · from [[Releases/Notion/notion-2021-12-23-https-www-notion-com-releases-2021-12-23-326bf15d|Hack week 👩🏼💻👨🏿💻🧑🏽💻]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -104,7 +106,7 @@ Source: https://www.notion.com/releases/2021-12-23
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

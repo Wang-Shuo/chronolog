@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: policy
-machine_hash: 20b1f3cc62dc7f559fb17de28457bebde7642cd1674723d4916a3179e15b29d8
+machine_hash: 5e24deab6e36a24a19e7493e1e01c4046163f60b15d2ddac97e78c253094720e
 product: v0
 product_name: v0
 record:
@@ -70,6 +70,8 @@ type: change
 # What happens if I reach my ChatGPT usage limit?
 
 **v0** · 2026-09-29 · [[Themes/pricing-model|Pricing Model]] · Policy · [Official source](https://v0.app/changelog#2026-09-29-chatgpt-subscription) · from [[Releases/v0/v0-2026-09-29-2026-09-29-chatgpt-subscription-674fbcd7|Use your ChatGPT subscription in v0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -101,7 +103,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

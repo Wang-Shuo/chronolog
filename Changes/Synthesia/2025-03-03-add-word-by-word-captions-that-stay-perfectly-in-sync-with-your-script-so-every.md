@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: f3976eae0235368a76072a268cdaf06a843058d721b9aaf540a0f074a06801ed
+machine_hash: 73f7de3d02e47718d1c2784c74e01ce3d91599974ddc6d16d425ca96094f6f56
 product: synthesia
 product_name: Synthesia
 record:
@@ -63,6 +63,8 @@ type: change
 # Add Dynamic Captions to your videos
 
 **Synthesia** · 2025-03-03 · [[Themes/multimodal|Multimodal Input]] · [Official source](https://www.synthesia.io/updates/add-dynamic-captions-to-your-videos-j3eyc) · from [[Releases/Synthesia/synthesia-2025-03-03-https-www-synthesia-io-updates-add-dynamic-captions-to-your-vide-a87ad60f|Add Dynamic Captions to your videos]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -85,7 +87,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

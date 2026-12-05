@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 64ced5403365842fde3fd6698c5c3b5e757885b83aca8040bd4af69686a68368
+machine_hash: 2c94f6b72daca07b5dfbdecca2ffbf4a94355838b7f4afd7a7b4e739fc5a7329
 product: google-antigravity
 product_name: Google Antigravity
 record:
@@ -57,6 +57,8 @@ type: change
 # Chat Responsiveness Improvements
 
 **Google Antigravity** · 2026-08-13 · [[Themes/reliability-performance|Reliability and Performance]] · Launch · [Official source](https://antigravity.google/releases?tab=hub&version=2.8.1) · from [[Releases/Google Antigravity/google-antigravity-2026-08-13-rel-hub-2-8-1-d42d8a75|HUB v2.8.1 — Chat Responsiveness Improvements]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -81,7 +83,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

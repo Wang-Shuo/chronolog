@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 5ae641fbdb3bf5fcc13c155f9681c8f0016581dd02b7643d2be2bda81261f6e5
+machine_hash: 6aef3eb79b90bcd5069f370e5b1056aa6ea3357f759c664d647c2a9d1dadcdf1
 product: google-antigravity
 product_name: Google Antigravity
 record:
@@ -59,6 +59,8 @@ type: change
 # 2 Interface Experience changes in HUB v2.5.0 — Enterprise sign-in: Gemini…
 
 **Google Antigravity** · 2026-07-31 · [[Themes/interface-experience|Interface Experience]] · Digest · [Official source](https://antigravity.google/releases?tab=hub&version=2.5.0) · from [[Releases/Google Antigravity/google-antigravity-2026-07-31-rel-hub-2-5-0-d3956b02|HUB v2.5.0 — Enterprise sign-in: Gemini Enterprise accounts and Workforce Identity Federation]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -97,7 +99,7 @@ Source: https://antigravity.google/releases?tab=hub&version=2.5.0
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

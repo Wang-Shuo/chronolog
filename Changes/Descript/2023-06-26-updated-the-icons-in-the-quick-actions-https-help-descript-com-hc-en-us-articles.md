@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: e79a83debde051051c96e917825bdef1b2ae336a4500166ef1138ce7a94c3e9b
+machine_hash: d3eb61ca6e4caac8b1b6155b011e0d2ec5ca58b1feabc364d0d4ca2c4f592380
 product: descript
 product_name: Descript
 record:
@@ -58,6 +58,8 @@ type: change
 # Updated the icons in the [Quick…
 
 **Descript** · 2023-06-26 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://feedback.descript.com/changelog/version-67-release) · from [[Releases/Descript/descript-2023-06-26-649a060b4540744f0210fcd8-5874dabe|Version 67 Release]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -83,7 +85,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 1ee21141668467bb20094788d004411d1ad91bf3caf4384ecdbec5f356bd1bf8
+machine_hash: a104c367ccb0d41fb7554d4e8369d864f9ea1ba38e4963517d8c5dcb43b10382
 product: microsoft-365-copilot
 product_name: Microsoft 365 Copilot
 record:
@@ -63,6 +63,8 @@ type: change
 # Expanded AI skill inferencing for E3 and E5 users [Windows…
 
 **Microsoft 365 Copilot** · 2026-03-10 · [[Themes/editor-experience|Editor Experience]] · Launch · [Official source](https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes#march-10-2026) · from [[Releases/Microsoft 365 Copilot/microsoft-365-copilot-2026-03-10-2026-03-10-6ec3223f|Microsoft 365 Copilot updates — 2026-03-10]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -75,7 +77,7 @@ type: change
 ## Also in this release
 
 - [[Changes/Microsoft 365 Copilot/2026-03-10-ask-copilot-directly-from-the-microsoft-edge-address-bar-web-microsoft-365-copil|Ask Copilot directly from the Microsoft Edge address bar…]] · Editor Experience
-- [[Changes/Microsoft 365 Copilot/2026-03-10-scope-copilot-chat-prompts-to-teams-channels-with-context-iq-web-microsoft-365-c|Scope Copilot Chat prompts to Teams channels with Context IQ…]] · Context Window
+- [[Changes/Microsoft 365 Copilot/2026-03-10-scope-copilot-chat-prompts-to-teams-channels-with-context-iq-web-microsoft-365-c|Scope Copilot Chat prompts to Teams channels with Context IQ…]] · Collaboration
 - [[Changes/Microsoft 365 Copilot/2026-03-10-edit-with-copilot-in-excel-to-enhance-your-productivity-formerly-agent-mode-wind|Edit with Copilot in Excel to enhance your productivity (formerly Agent Mode)…]] · Agent Mode
 - [[Changes/Microsoft 365 Copilot/2026-03-10-summarize-and-explain-pdfs-with-copilot-in-microsoft-edge-web-microsoft-365-copi|Summarize and explain PDFs with Copilot in Microsoft Edge…]] · Files and Data
 - [[Changes/Microsoft 365 Copilot/2026-03-10-chat-history-filtering-experience-refresh-microsoft-365-copilot-chat|Chat History filtering experience refresh (Microsoft 365 Copilot Chat)]] · Interface Experience
@@ -95,7 +97,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

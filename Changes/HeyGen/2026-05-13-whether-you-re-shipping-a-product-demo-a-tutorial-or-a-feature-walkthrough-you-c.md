@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 6037ba881c6bfe4b7ea0f3e3de734b809ab10dc29d83aa9e41d065ea74881b1f
+machine_hash: 2dc75d82f3fae4a311f4bf962fab96185f70d64c78ce222983aec1e8828e1808
 product: heygen
 product_name: HeyGen
 record:
@@ -72,6 +72,8 @@ type: change
 # Whether you're shipping a product demo, a tutorial, or a feature walkthrough, you…
 
 **HeyGen** · 2026-05-13 · [[Themes/multimodal|Multimodal Input]] · [Official source](https://heygen.noticeable.news/publications/heygen-is-now-built-into-codex) · from [[Releases/HeyGen/heygen-2026-05-13-https-heygen-noticeable-news-publications-heygen-is-now-built-in-a80d4768|HeyGen is now built into Codex]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -99,7 +101,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 1e840b52a22d7c764434bf5dc06c990b2ca53f046359a302314720d65dc8eda4
+machine_hash: 6c042ff53e1a574e4318c3f1f1260853bdada806705b62c62a39d526dd36b9fd
 product: notion
 product_name: Notion
 record:
@@ -59,6 +59,8 @@ type: change
 # Big news today: Custom Agents are finally here!
 
 **Notion** · 2026-02-24 · [[Themes/agent-mode|Agent Mode]] · [Official source](https://www.notion.com/releases/2026-02-24) · from [[Releases/Notion/notion-2026-02-24-https-www-notion-com-releases-2026-02-24-44f3629d|Notion 3.3: Custom Agents]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -93,7 +95,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

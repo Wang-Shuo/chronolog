@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 26f1390f9b603fddf87568c190b0751641d5b247e352c03fcc3220af0e9fbe59
+machine_hash: 2a0857d2f238aa9c880bacf41dac0ae23a77315a8eeb6d1860287396bf11906b
 product: google-antigravity
 product_name: Google Antigravity
 record:
@@ -64,6 +64,8 @@ type: change
 # 2 Safety and Privacy changes in HUB v2.18.1 — Manage & Install plugins…
 
 **Google Antigravity** · 2026-09-28 · [[Themes/safety-privacy|Safety and Privacy]] · Digest · [Official source](https://antigravity.google/releases?tab=hub&version=2.18.1) · from [[Releases/Google Antigravity/google-antigravity-2026-09-28-rel-hub-2-18-1-a2b7b3a3|HUB v2.18.1 — Manage & Install plugins in AGY]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -101,7 +103,7 @@ Source: https://antigravity.google/releases?tab=hub&version=2.18.1
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: d110b47d50610f9f6642d842581e6dbb8573f4a0658f7d5e5d0974b35c776966
+machine_hash: b1f98e8144de27448211a01924c081281af1cb9eba4df592f5b15422b0f06394
 product: lm-studio
 product_name: LM Studio
 record:
@@ -68,6 +68,8 @@ type: change
 # Improved performance for long context generation
 
 **LM Studio** · 2024-10-22 · [[Themes/context-window|Context Window]] · [Official source](https://lmstudio.ai/changelog/lmstudio/lmstudio-v0.3.5) · from [[Releases/LM Studio/lm-studio-2024-10-22-0-3-5-cd2c3784|LM Studio 0.3.5]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -98,7 +100,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

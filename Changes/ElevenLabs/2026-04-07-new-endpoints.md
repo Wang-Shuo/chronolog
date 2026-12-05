@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: launch
-machine_hash: be00e72863f5e813fd884cbe4335e674d77d527b6673a354098bbdcde29734ba
+machine_hash: c8cb45282e03cd7953ac80600357fa05ea1c0329fedad1edf8f41db609053abf
 product: elevenlabs
 product_name: ElevenLabs
 record:
@@ -56,7 +56,8 @@ record:
   title: New Endpoints
   type: change
 related_changes:
-- '[[Changes/Replit/2026-04-03-agent|Agent]]'
+- '[[Changes/GitHub Copilot CLI/2026-04-03-built-in-skills-are-now-included-with-the-cli-starting-with-a-guide-for-customiz|Built-in
+  skills are now included with the CLI, starting with a guide for customizing…]]'
 - '[[Changes/GitHub Copilot CLI/2026-04-06-2-agent-mode-changes-in-v1-0-19|2 Agent
   Mode changes in v1.0.19]]'
 - '[[Changes/HeyGen/2026-04-06-open-video-agent-type-your-prompt-and-generate-seedance-footage-will-automatical|Open
@@ -72,6 +73,8 @@ type: change
 # New Endpoints
 
 **ElevenLabs** · 2026-04-07 · [[Themes/agent-mode|Agent Mode]] · Launch · [Official source](https://elevenlabs.io/docs/changelog/2026/4/7) · from [[Releases/ElevenLabs/elevenlabs-2026-04-07-2026-04-07-1ced55b5|ElevenLabs updates — 2026-04-07]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -94,7 +97,6 @@ type: change
 - [[Changes/ElevenLabs/2026-04-07-speech-to-text|Speech to Text]] · Voice and Audio
 - [[Changes/ElevenLabs/2026-04-07-python-sdk|Python SDK]] · Apps and Integrations
 - [[Changes/ElevenLabs/2026-04-07-voices|Voices]] · Voice and Audio
-- [[Changes/ElevenLabs/2026-04-07-sdk-releases|SDK Releases]] · Apps and Integrations
 - [[Changes/ElevenLabs/2026-04-07-voices-5fda10|Voices]] · Voice and Audio
 - [[Changes/ElevenLabs/2026-04-07-elevenagents|ElevenAgents]] · Agent Mode
 - [[Changes/ElevenLabs/2026-04-07-javascript-sdk|JavaScript SDK]] · Apps and Integrations
@@ -114,7 +116,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

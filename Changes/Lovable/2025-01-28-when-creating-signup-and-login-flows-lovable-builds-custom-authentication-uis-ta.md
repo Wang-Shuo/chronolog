@@ -1,24 +1,23 @@
 ---
 card_id: lovable-2025-01-28-4233ca
 date: '2025-01-28'
-description: 'Lovable · 2025-01-28 · Account and Access: When creating signup and
-  login flows, Lovable builds custom authentication UIs tailored to match your app.'
+description: 'Lovable · 2025-01-28 · Artifact Creation: When creating signup and login
+  flows, Lovable builds custom authentication UIs tailored to match your app.'
 diffusion:
-  first_in_tracked: "[[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign
-    into Notion with your Apple ID \U0001F5DD️ The perfect combination of speedy and
-    secure]]"
+  first_in_tracked: '[[Changes/Notion/2022-05-10-bring-files-from-pitch-amplitude-grid-hex-into-notion|Bring
+    files from Pitch, Amplitude, GRID & Hex into Notion]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 1645
+  lag_days: 994
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
-  theme: account-access
+  theme: artifact-creation
   tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 8c5ce6d527fc6d34a85cb6b5b5f02405671a35125be1f96224e91c7cc828ea84
+machine_hash: 2275ebfe59c23bc6e30d7c078def3d316e729c8b07fca85885f2bfaef4c6e475
 product: lovable
 product_name: Lovable
 record:
@@ -39,19 +38,24 @@ record:
   slug: when-creating-signup-and-login-flows-lovable-builds-custom-authentication-uis-ta
   source_release: lovable-2025-01-28-2025-01-28-4ade2f04
   source_type: lovable_changelog
-  theme: account-access
+  theme: artifact-creation
+  theme_resolution: evidence-bound-semantic-review-v1
+  theme_review:
+    rationale: The builder generates authentication interfaces in the created app;
+      this is not the tracked products own login flow.
+    reviewed_on: '2026-11-11'
+    reviewer: Codex · archived-evidence semantic review
+    source_sha256: 84bf4293deb6b5d979cb77b4b26a502cfecb3c11c433ae855b9b02c29d34f399
+    theme: artifact-creation
   title: When creating signup and login flows, Lovable builds custom authentication
     UIs…
   type: change
 related_changes:
-- "[[Changes/Open WebUI/2024-12-27-configurable-api-key-authentication-restrictions-flexibly-configure-endpoint-res|\U0001F512
-  Configurable API Key Authentication Restrictions]]"
-- '[[Changes/Replit/2025-01-03-replit-teams-login|Replit Teams login]]'
-- '[[Changes/Devin/2025-01-08-use-devin-s-browser-when-setting-up-devin-s-workspace-i-e-machine-snapshot|Use
-  Devin''s Browser when setting up Devin''s workspace (i.e. machine snapshot)]]'
+- '[[Changes/Notion/2022-05-10-bring-files-from-pitch-amplitude-grid-hex-into-notion|Bring
+  files from Pitch, Amplitude, GRID & Hex into Notion]]'
 source_release: '[[Releases/Lovable/lovable-2025-01-28-2025-01-28-4ade2f04|lovable-2025-01-28-2025-01-28-4ade2f04]]'
 source_type: lovable_changelog
-theme: account-access
+theme: artifact-creation
 title: When creating signup and login flows, Lovable builds custom authentication
   UIs…
 type: change
@@ -60,7 +64,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # When creating signup and login flows, Lovable builds custom authentication UIs…
 
-**Lovable** · 2025-01-28 · [[Themes/account-access|Account and Access]] · [Official source](https://docs.lovable.dev/changelog) · from [[Releases/Lovable/lovable-2025-01-28-2025-01-28-4ade2f04|Lovable updates — 2025-01-28]]
+**Lovable** · 2025-01-28 · [[Themes/artifact-creation|Artifact Creation]] · [Official source](https://docs.lovable.dev/changelog) · from [[Releases/Lovable/lovable-2025-01-28-2025-01-28-4ade2f04|Lovable updates — 2025-01-28]]
+
+Theme classification reviewed: 2026-11-11 · Codex · archived-evidence semantic review. This is not a capability launch-date review.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -76,16 +82,16 @@ type: change
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Account and Access
+## Nearby in Artifact Creation
 
-- Earlier: 2025-01-08 · Devin · [[Changes/Devin/2025-01-08-use-devin-s-browser-when-setting-up-devin-s-workspace-i-e-machine-snapshot|Use Devin's Browser when setting up Devin's workspace (i.e. machine snapshot)]]
-- Later: 2025-01-31 · Replit · [[Changes/Replit/2025-01-31-x-login|X login]]
+- Earlier: 2022-05-10 · Notion · [[Changes/Notion/2022-05-10-bring-files-from-pitch-amplitude-grid-hex-into-notion|Bring files from Pitch, Amplitude, GRID & Hex into Notion]]
+- Later: 2026-06-08 · ChatGPT · [[Changes/ChatGPT/2026-06-08-interactive-charts-in-answers-chatgpt-can-now-turn-some-answers-into-rich-and-in|Interactive charts in answers]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
+- Earliest classified record in the tracked set (unreviewed): 2022-05-10 · Notion · [[Changes/Notion/2022-05-10-bring-files-from-pitch-amplitude-grid-hex-into-notion|Bring files from Pitch, Amplitude, GRID & Hex into Notion]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

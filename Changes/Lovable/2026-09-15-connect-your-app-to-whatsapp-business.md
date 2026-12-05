@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 483a21ea6e1339a962e11e391da41a32ca95b7f72b3d4833439cf878778ecac5
+machine_hash: 62ae8909e6285718ef8324f19b50d8f4c433f24746c1ea59259b042639b0e2e7
 product: lovable
 product_name: Lovable
 record:
@@ -53,7 +53,8 @@ record:
   title: Connect your app to WhatsApp Business
   type: change
 related_changes:
-- '[[Changes/ElevenLabs/2026-09-14-ios-sdk|iOS SDK]]'
+- '[[Changes/Claude Code/2026-09-14-improved-mobile-to-show-a-single-qr-code-for-claude-ai-mobile-which-opens-the-ri|Improved
+  /mobile to show a single QR code for claude.ai/mobile, which opens…]]'
 - '[[Changes/Raycast/2026-09-14-ui-updated-all-user-interfaces-to-support-macos-golden-gate|UI
   : Updated all user interfaces to support macOS Golden Gate]]'
 - '[[Changes/Claude Code/2026-09-15-claude-code-on-the-web-removed-the-full-page-desktop-app-download-screen-that-ne|Claude
@@ -69,6 +70,8 @@ type: change
 # Connect your app to WhatsApp Business
 
 **Lovable** · 2026-09-15 · [[Themes/mobile-desktop|Mobile and Desktop]] · Launch · [Official source](https://docs.lovable.dev/changelog) · from [[Releases/Lovable/lovable-2026-09-15-2026-09-15-6e6a8d9f|Lovable updates — 2026-09-15]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -95,7 +98,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

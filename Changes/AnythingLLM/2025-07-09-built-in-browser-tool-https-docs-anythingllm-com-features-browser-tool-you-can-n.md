@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: change
-machine_hash: a258f2adf5eb0bc6dcb0ec1ea38a208cc82ac71810637604b0f503bf1ff36d33
+machine_hash: 01c492814003d9a0093fa7990a5b93a050a08f2f955554f80a3af004977739b6
 product: anythingllm
 product_name: AnythingLLM
 record:
@@ -73,6 +73,8 @@ type: change
 # [**Built in Browser Tool**](https://docs.anythingllm.com/features/browser-tool) You…
 
 **AnythingLLM** · 2025-07-09 · [[Themes/context-window|Context Window]] · [Official source](https://github.com/Mintplex-Labs/anything-llm/releases/tag/v1.8.3) · from [[Releases/AnythingLLM/anythingllm-2025-07-09-v1-8-3-github-231253181-6d98acc1|AnythingLLM v1.8.3]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -101,7 +103,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

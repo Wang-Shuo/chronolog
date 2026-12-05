@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: e2a824ea3c53a7f596e575020f290f00caecf49f876b112cd78ebe345c516dc1
+machine_hash: 0eed0cd361600e4bd9bf8dba252f8e46e73086f0f1a2c43cceff2c7600feddd3
 product: microsoft-365-copilot
 product_name: Microsoft 365 Copilot
 record:
@@ -43,8 +43,8 @@ record:
   title: Enable adaptive card refresh in custom engine agents…
   type: change
 related_changes:
-- '[[Changes/Codex CLI/2026-07-29-11-agent-mode-changes-in-rust-v0-146-0|11 Agent
-  Mode changes in rust-v0.146.0]]'
+- '[[Changes/OpenHands/2026-07-28-this-release-migration-was-performed-by-an-ai-agent-openhands-on-behalf-of-the-u|This
+  release migration was performed by an AI agent (OpenHands) on behalf of the user]]'
 - '[[Changes/Cursor/2026-07-29-on-iphone-and-ipad-the-review-screen-now-covers-the-full-pr-comments-checks-and|A
   full review surface]]'
 - '[[Changes/Cursor/2026-07-29-inbox|Inbox]]'
@@ -59,6 +59,8 @@ type: change
 # Enable adaptive card refresh in custom engine agents…
 
 **Microsoft 365 Copilot** · 2026-07-29 · [[Themes/agent-mode|Agent Mode]] · Launch · [Official source](https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes#july-29-2026) · from [[Releases/Microsoft 365 Copilot/microsoft-365-copilot-2026-07-29-2026-07-29-599fab6b|Microsoft 365 Copilot updates — 2026-07-29]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -91,7 +93,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 6245939d56917835e08fcf62a9f2e7cf85cf8a9239f67bc14c1ad8c1d5135874
+machine_hash: 473fbf6a1ba91e668f8381d3cefddf457b545756545137b0c48fd92e59baa4df
 product: suno
 product_name: Suno
 record:
@@ -60,6 +60,8 @@ type: change
 # Hype up your friends, give props where they’re due, or start a lyrical debate—the…
 
 **Suno** · 2025-02-06 · [[Themes/mobile-desktop|Mobile and Desktop]] · [Official source](https://suno.com/release-notes/comments-are-here) · from [[Releases/Suno/suno-2025-02-06-e-comments-are-here-996cff2a|Comments are here!]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -78,13 +80,13 @@ type: change
 ## Nearby in Mobile and Desktop
 
 - Earlier: 2025-02-06 · Suno · [[Changes/Suno/2025-02-06-expand-your-favorite-track-moments-and-make-your-sound-hit-even-harder-covers-pe|🚨 Extend is live on iOS!]]
-- Later: 2025-02-07 · Replit · [[Changes/Replit/2025-02-07-replit-mobile|Replit Mobile]]
+- Later: 2025-02-14 · ChatGPT · [[Changes/ChatGPT/2025-02-14-confirmation-dialog-for-logging-out-ios-web|Confirmation dialog for logging out (iOS, web)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

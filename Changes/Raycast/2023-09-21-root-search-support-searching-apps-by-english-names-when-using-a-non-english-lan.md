@@ -1,23 +1,23 @@
 ---
 card_id: raycast-2023-09-21-da8612
 date: '2023-09-21'
-description: 'Raycast · 2023-09-21 · Apps and Integrations: Root Search: Support searching
+description: 'Raycast · 2023-09-21 · Interface Experience: Root Search: Support searching
   apps by English names when using a non-English language.'
 diffusion:
-  first_in_tracked: '[[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If
-    you have a recording with each speaker with a different microphone, or saved…]]'
+  first_in_tracked: '[[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed
+    Sidebar]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 1742
+  lag_days: 1621
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
-  theme: apps-integrations
+  theme: interface-experience
   tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 2f354c67f197c1ffc778f932d5a4399d8b8a62f2df663d2f263285919168d034
+machine_hash: 7e616f1f7dfee6d8b4a24d8bf8bdba1b6d62f20e7a32ac8fcc2ebba381205c22
 product: raycast
 product_name: Raycast
 record:
@@ -40,20 +40,20 @@ record:
   slug: root-search-support-searching-apps-by-english-names-when-using-a-non-english-lan
   source_release: raycast-2023-09-21-macos-v1-1-59-0-9c8e24fb
   source_type: raycast_changelog
-  theme: apps-integrations
+  theme: interface-experience
+  theme_resolution: semantic-boundary-review-v1
   title: 'Root Search: Support searching apps by English names when using a non-English
     language'
   type: change
 related_changes:
-- '[[Changes/Cursor/2023-09-11-we-serve-extensions-now-using-cursor-s-extension-marketplace|Cursor
-  Marketplace]]'
-- '[[Changes/Cursor/2023-09-17-we-point-to-a-different-marketplace-for-downloading-extensions-and-use-a-fork-of|Cursor
-  Python and Cursor Marketplace]]'
-- '[[Changes/Gemini/2023-09-19-bard-can-now-access-helpful-information-from-google-apps-and-services|Bard
-  can now access helpful information from Google apps and services]]'
+- '[[Changes/Dify/2023-09-19-mermaid-front-end-rendering-by-charli117-in-https-github-com-langgenius-dify-pul|Mermaid
+  front end rendering]]'
+- '[[Changes/Raycast/2023-09-21-sonoma-ready|Sonoma ready]]'
+- '[[Changes/Raycast/2023-09-21-dynamic-placeholders-automatically-set-the-selection-in-the-right-place-when-ins|Dynamic
+  Placeholders : Automatically set the selection in the right place…]]'
 source_release: '[[Releases/Raycast/raycast-2023-09-21-macos-v1-1-59-0-9c8e24fb|raycast-2023-09-21-macos-v1-1-59-0-9c8e24fb]]'
 source_type: raycast_changelog
-theme: apps-integrations
+theme: interface-experience
 title: 'Root Search: Support searching apps by English names when using a non-English
   language'
 type: change
@@ -62,7 +62,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # Root Search: Support searching apps by English names when using a non-English language
 
-**Raycast** · 2023-09-21 · [[Themes/apps-integrations|Apps and Integrations]] · [Official source](https://www.raycast.com/changelog/macos-v1/1-59-0) · from [[Releases/Raycast/raycast-2023-09-21-macos-v1-1-59-0-9c8e24fb|Raycast macos-v1 1.59.0]]
+**Raycast** · 2023-09-21 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://www.raycast.com/changelog/macos-v1/1-59-0) · from [[Releases/Raycast/raycast-2023-09-21-macos-v1-1-59-0-9c8e24fb|Raycast macos-v1 1.59.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -82,16 +84,16 @@ type: change
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Apps and Integrations
+## Nearby in Interface Experience
 
-- Earlier: 2023-09-19 · Gemini · [[Changes/Gemini/2023-09-19-bard-can-now-access-helpful-information-from-google-apps-and-services|Bard can now access helpful information from Google apps and services]]
-- Later: 2023-10-20 · Cursor · [[Changes/Cursor/2023-10-20-cursor-is-now-based-on-vs-code-1-83-1-this-ensures-that-the-newest-versions-of-a|Cursor is now based on VS Code 1.83.1]]
+- Earlier: 2023-09-19 · Dify · [[Changes/Dify/2023-09-19-mermaid-front-end-rendering-by-charli117-in-https-github-com-langgenius-dify-pul|Mermaid front end rendering]]
+- Later: 2023-10-02 · Descript · [[Changes/Descript/2023-10-02-new-view-options-in-drive-view|New View Options in Drive View]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 70784e2c5226c4f30d1662359240016793c2dbea96933c07593aa0898eeca75f
+machine_hash: cd81183c6785444c4cc44962bb3ccff505d434cf8e42b2217c9717b023e5e252
 product: superwhisper
 product_name: Superwhisper
 record:
@@ -71,6 +71,8 @@ type: change
 # Context-menu on Settings -> Modes items right-click with duplicate, delete and set active
 
 **Superwhisper** · 2026-04-22 · [[Themes/context-window|Context Window]] · [Official source](https://superwhisper.com/changelog?platform=windows) · from [[Releases/Superwhisper/superwhisper-2026-04-22-windows-1-3-9-3a06247e|Superwhisper Windows 1.3.9]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -97,7 +99,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

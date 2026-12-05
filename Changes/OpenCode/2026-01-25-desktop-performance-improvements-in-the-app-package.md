@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 890efb111c8b66c9759102020bb015eb8a5ae7a8974d99b9013102fc4bd80646
+machine_hash: 69b2f8878869ab88ae2eba77ab8e5e977edb531807c0b0a8571418144246b00a
 product: opencode
 product_name: OpenCode
 record:
@@ -56,6 +56,8 @@ type: change
 # Desktop Performance improvements in the app package
 
 **OpenCode** · 2026-01-25 · [[Themes/reliability-performance|Reliability and Performance]] · [Official source](https://opencode.ai/changelog/v1.1.36) · from [[Releases/OpenCode/opencode-2026-01-25-v1-1-36-0e01a3f1|v1.1.36]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -84,7 +86,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

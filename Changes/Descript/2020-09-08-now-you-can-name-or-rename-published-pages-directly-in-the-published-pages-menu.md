@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 462e1c538f7f667babe7ebbde8d40bf5a8a1a6a19189551968a0e6a2f35d4a48
+machine_hash: 0241100b8b581e9d0191f79e6cad35c98485aace4c129a5a9e818790cc8ec6b4
 product: descript
 product_name: Descript
 record:
@@ -42,12 +42,11 @@ record:
   title: Rename Published Pages
   type: change
 related_changes:
-- "[[Changes/Notion/2020-08-18-switch-between-your-work-account-personal-account-use-notion-with-multiple-email|Switch
-  between your work account & personal account \U0001F504 Use Notion with multiple
-  emails?]]"
-- '[[Changes/Raycast/2020-08-25-slack-community|Slack community]]'
+- '[[Changes/Raycast/2020-08-25-fallback-search-suggestions|Fallback search suggestions]]'
 - '[[Changes/Notion/2020-09-02-polished-some-rough-edges-on-the-full-template-gallery-button-at-the-bottom-righ|Polished
   some rough edges on the ↗ Full template gallery button at the bottom right…]]'
+- '[[Changes/Raycast/2020-09-02-jira-global-search-for-issues|Jira: Global search
+  for issues]]'
 source_release: '[[Releases/Descript/descript-2020-09-08-5f57aefefb116e70fcdc6c46-1203a0d6|descript-2020-09-08-5f57aefefb116e70fcdc6c46-1203a0d6]]'
 source_type: canny_changelog
 theme: interface-experience
@@ -59,6 +58,8 @@ type: change
 # Rename Published Pages
 
 **Descript** · 2020-09-08 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://feedback.descript.com/changelog/rename-published-pages) · from [[Releases/Descript/descript-2020-09-08-5f57aefefb116e70fcdc6c46-1203a0d6|Rename Published Pages]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -74,14 +75,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Interface Experience
 
-- Earlier: 2020-09-02 · Notion · [[Changes/Notion/2020-09-02-polished-some-rough-edges-on-the-full-template-gallery-button-at-the-bottom-righ|Polished some rough edges on the ↗ Full template gallery button at the bottom right…]]
+- Earlier: 2020-09-02 · Raycast · [[Changes/Raycast/2020-09-02-jira-global-search-for-issues|Jira: Global search for issues]]
 - Later: 2020-09-08 · Descript · [[Changes/Descript/2020-09-08-we-ve-recently-updated-our-drive-switching-view-in-the-left-hand-sidebar-of-the|Re-designed Drive Switcher View]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

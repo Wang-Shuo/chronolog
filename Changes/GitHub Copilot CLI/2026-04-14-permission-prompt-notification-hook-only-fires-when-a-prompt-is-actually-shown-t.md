@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: ba02cb9efc099303c88569cf296cdbddcf57cf98cbe911a93641e917e98b86f2
+machine_hash: c7a70eb93f327b246a897f163f611fe1c52ded7577587f60751b11d137477296
 product: github-copilot-cli
 product_name: GitHub Copilot CLI
 record:
@@ -41,6 +41,12 @@ record:
   theme: safety-privacy
   theme_matches: []
   theme_resolution: manual-semantic-rule-v2
+  theme_review:
+    rationale: The archived excerpt supports this product/theme scope.
+    reviewed_on: '2026-11-10'
+    reviewer: Codex · archived-evidence semantic review
+    source_sha256: 009994d2053f7ff090e3e9d66f599219f849be6ac60c46d04952132077663e4c
+    theme: safety-privacy
   title: Permission prompt notification hook only fires when a prompt is actually
     shown to the user
   type: change
@@ -63,6 +69,8 @@ type: change
 # Permission prompt notification hook only fires when a prompt is actually shown to the user
 
 **GitHub Copilot CLI** · 2026-04-14 · [[Themes/safety-privacy|Safety and Privacy]] · [Official source](https://github.com/github/copilot-cli/releases/tag/v1.0.26) · from [[Releases/GitHub Copilot CLI/github-copilot-cli-2026-04-14-v1-0-26-github-308996136-aa8c4bf2|1.0.26]]
+
+Theme classification reviewed: 2026-11-10 · Codex · archived-evidence semantic review. This is not a capability launch-date review.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -92,7 +100,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

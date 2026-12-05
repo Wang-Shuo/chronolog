@@ -1,0 +1,27 @@
+{
+  "version": 1,
+  "frozen_at": "2026-11-10T20:52:07.947680+00:00",
+  "purpose": "resource-bounded development; no independent sample selected",
+  "model": "existing qwen3.5-27b-mlp2-other3-v2",
+  "derivation_sha256": "73b59b3b35e3534528de955178142b708898fd74960e77c999703255199a75f3",
+  "method": "Reuse all existing MLP2/other3 weights without further quantization. Retain exactly 3650 embedding rows from prior token union and 31 original output-label rows in memory. Explicit token mapping. Native BF16 arithmetic; unchanged standard KV cache with FP32 recurrent state; one losslessly restored prefix cache per input; zero-copy read-only page touches. Original weights remain untouched.",
+  "token_remap_sha256": "2e04a2f40d9f675cb465d6a690a03665250430b8723b1367a0e16eccbf5431be",
+  "training_manifest_sha256": "00ae167d5a850efa479f9e0473870a16b71dc23309915bf4412e2de36e142884",
+  "maximum_tensor_bytes": 9632054784,
+  "runtime_probe": {
+    "inputs": "Same fixed 3 short validation inputs plus same 3 longest-by-complete-JSON-length validation inputs as v27/v28",
+    "expected_inputs": 6,
+    "chunk_tokens": 32,
+    "max_chunk_seconds": 45,
+    "max_shared_prefix_seconds": 240,
+    "max_input_seconds": 120,
+    "max_mean_input_seconds": 30,
+    "max_gpu_peak_bytes": 10200547328,
+    "supervisor_heartbeat_timeout_seconds": 90,
+    "probe_total_timeout_seconds": 660
+  },
+  "expansion": "Only complete runtime probe within bounds permits all 133 validation. Only all 133 valid and >87 exact unchanged-label matches permits old 90 development. Independent 180 remains unselected.",
+  "independent_holdout_selected": false,
+  "original_labels_changed": false,
+  "previous_failed_runs_preserved": true
+}

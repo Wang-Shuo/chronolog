@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 98f0cbb9e4af824be39809756d223d73a3306dcb6241eb37527b66d0c5d94cd2
+machine_hash: 667295a4827af6c41245c8122ef1d6a5dd1e6783a158674d79b90021c04a5dbd
 product: opencode
 product_name: OpenCode
 record:
@@ -58,6 +58,8 @@ type: change
 # Desktop Add in-app update toasts to desktop application
 
 **OpenCode** · 2026-01-01 · [[Themes/mobile-desktop|Mobile and Desktop]] · [Official source](https://opencode.ai/changelog/v1.0.223) · from [[Releases/OpenCode/opencode-2026-01-01-v1-0-223-00deb836|v1.0.223 + 1]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -85,7 +87,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

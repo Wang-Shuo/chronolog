@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: a1cecf6f7adf08eeee3b8ddf5a74a736406f27ccd6dc540b7fa61adaf5caab92
+machine_hash: 409c11c7d3c5819ddb04738bcf0450eecd286aab08138ae1a92fe80768a43ca8
 product: kimi-code
 product_name: Kimi Code
 record:
@@ -66,6 +66,8 @@ type: change
 # 3 Developer Workflow changes in Kimi Code 0.41.0
 
 **Kimi Code** · 2026-09-04 · [[Themes/developer-workflow|Developer Workflow]] · Digest · [Official source](https://github.com/MoonshotAI/kimi-code/blob/main/docs/en/release-notes/changelog.md) · from [[Releases/Kimi Code/kimi-code-2026-09-04-0-41-0-8c87ee0a|Kimi Code 0.41.0 (2026-09-04)]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -100,7 +102,7 @@ Source: https://github.com/MoonshotAI/kimi-code/blob/main/docs/en/release-notes/
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
+- Earliest classified record in the tracked set (unreviewed): 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

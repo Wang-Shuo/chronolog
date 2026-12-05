@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: de42463b804d8ddbae871e6f314dbd7c5bcb01ed10781001a583122f31a6c5b2
+machine_hash: 68b7e60501110b16191a45c7572f51a2bad2ba2e804093f9dfb8f7519e4ed28c
 product: cursor
 product_name: Cursor
 record:
@@ -44,8 +44,8 @@ record:
   title: If you're not logged in, we show the popup to log in again
   type: change
 related_changes:
-- '[[Changes/Notion/2022-08-11-improved-reliability-of-sign-in-with-apple-on-ios|Improved
-  reliability of Sign in with Apple on iOS]]'
+- '[[Changes/Notion/2022-06-29-synced-databases-now-in-open-beta|Synced Databases,
+  now in open beta]]'
 - '[[Changes/Cursor/2023-03-30-ai-now-requires-login|AI now requires login]]'
 - '[[Changes/Cursor/2023-06-06-login-via-github-then-add-the-repo-you-wish-to-sync|Login
   via github, then add the repo you wish to sync!]]'
@@ -60,6 +60,8 @@ type: change
 # If you're not logged in, we show the popup to log in again
 
 **Cursor** · 2023-06-27 · [[Themes/account-access|Account and Access]] · [Official source](https://cursor.com/changelog/0-2-36) · from [[Releases/Cursor/cursor-2023-06-27-0-2-36-https-cursor-com-changelog-0-2-36-fa4e4f8d|Hotfixes]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,7 +88,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

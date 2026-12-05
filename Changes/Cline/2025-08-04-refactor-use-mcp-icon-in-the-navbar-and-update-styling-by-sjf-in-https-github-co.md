@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 387185001d2e2f8806241ac334a63757c2deab9d1b7a7bbbdcdceedfe9cf7ac7
+machine_hash: 792f8080042478467b6933d71a0b2100b885aa9c51752f4c1a0973fad88d7124
 product: cline
 product_name: Cline
 record:
@@ -57,6 +57,8 @@ type: change
 # refactor: Use MCP icon in the navbar and update styling
 
 **Cline** · 2025-08-04 · [[Themes/apps-integrations|Apps and Integrations]] · [Official source](https://github.com/cline/cline/releases/tag/v3.20.8) · from [[Releases/Cline/cline-2025-08-04-v3-20-8-github-237203387-a9c1a24f|v3.20.8]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -81,7 +83,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

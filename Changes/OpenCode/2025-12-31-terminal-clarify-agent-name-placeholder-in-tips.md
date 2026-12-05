@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: change
-machine_hash: 831147f4f89faac74ac5b1a2f646560baec7efac7fadf9294e56edbdb5ee7247
+machine_hash: c4d8c304473725513807bb1208fafe61026f224069a866cbd5cb885a56c2ee04
 product: opencode
 product_name: OpenCode
 record:
@@ -69,6 +69,8 @@ type: change
 # Terminal Clarify agent-name placeholder in tips
 
 **OpenCode** · 2025-12-31 · [[Themes/developer-workflow|Developer Workflow]] · [Official source](https://opencode.ai/changelog/v1.0.220) · from [[Releases/OpenCode/opencode-2025-12-31-v1-0-220-7bc2d0ad|v1.0.220]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -95,7 +97,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
+- Earliest classified record in the tracked set (unreviewed): 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

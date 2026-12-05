@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 1173d67eb1ff11bc3260b4cf1a71a35b621ffd3e775045e63eef45f38b07790f
+machine_hash: 384539053a53fb6766d6d53466cfc5839dce47ff8ae7739a2196cf696bd31706
 product: open-webui
 product_name: Open WebUI
 record:
@@ -53,8 +53,8 @@ record:
   title: '> **Looking for an [Enterprise Plan](https://docs.openwebui.com/enterprise)?**'
   type: change
 related_changes:
-- '[[Changes/Cursor/2025-06-04-enterprise-users-can-only-access-stable-release-no-pre-release|Enterprise
-  users can only access stable release (no pre-release)]]'
+- '[[Changes/Synthesia/2025-06-04-today-we-re-excited-to-roll-out-three-enterprise-grade-upgrades-that-help-you-wo|Enterprise
+  Update: Avatar Sharing, Bulk Actions & JIT Provisioning]]'
 - '[[Changes/Replit/2025-06-06-teams-and-enterprise|Teams and Enterprise]]'
 - '[[Changes/Replit/2025-06-06-csv-export-for-teams-admins|CSV export for Teams admins]]'
 source_release: '[[Releases/Open WebUI/open-webui-2025-06-10-v0-6-14-github-224342009-f98351e5|open-webui-2025-06-10-v0-6-14-github-224342009-f98351e5]]'
@@ -68,6 +68,8 @@ type: change
 # > **Looking for an [Enterprise Plan](https://docs.openwebui.com/enterprise)?**
 
 **Open WebUI** · 2025-06-10 · [[Themes/enterprise-admin|Enterprise and Administration]] · [Official source](https://github.com/open-webui/open-webui/releases/tag/v0.6.14) · from [[Releases/Open WebUI/open-webui-2025-06-10-v0-6-14-github-224342009-f98351e5|v0.6.14]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -103,7 +105,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
+- Earliest classified record in the tracked set (unreviewed): 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

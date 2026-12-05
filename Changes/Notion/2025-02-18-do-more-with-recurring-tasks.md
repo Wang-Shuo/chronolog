@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: b98e74738c7190c3cc6dae67fe209ea359d6c878c05d606520507efb93824d5b
+machine_hash: 313c79a0e84e3bb655e6154228c1a2a8fc1608b1244845334eb3b3c0ff60198e
 product: notion
 product_name: Notion
 record:
@@ -63,6 +63,8 @@ type: change
 # Do more with recurring tasks
 
 **Notion** · 2025-02-18 · [[Themes/automation-scheduling|Automation and Scheduling]] · Launch · [Official source](https://www.notion.com/releases/2025-02-18) · from [[Releases/Notion/notion-2025-02-18-https-www-notion-com-releases-2025-02-18-f4276bfc|Notion 2.48: Set up Notion in one click, Calendar updates, and more]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -90,7 +92,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-change-gain-with-volume-automation|Change gain, with volume automation]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-change-gain-with-volume-automation|Change gain, with volume automation]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

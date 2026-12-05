@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: change
-machine_hash: a7f3e4905dfb1c34ae7b1dcaa2216e45add12fad27082b24a9a5ff19c518731b
+machine_hash: 01bd2bebcb4a0018a85e0b0674d4f39700e8d226b607bae4fcde583d9bab9c6d
 product: cursor
 product_name: Cursor
 record:
@@ -70,6 +70,8 @@ type: change
 # Faster starts
 
 **Cursor** · 2026-08-13 · [[Themes/reliability-performance|Reliability and Performance]] · [Official source](https://cursor.com/changelog/08-13-26) · from [[Releases/Cursor/cursor-2026-08-13-cloud-agents-start-3x-faster-with-builds-https-cursor-com-change-f8f503a3|Cloud Agents Start 3x Faster with Builds]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -99,7 +101,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

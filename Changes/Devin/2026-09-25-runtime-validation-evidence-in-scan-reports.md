@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: a1f2a821020622b2d6c107b676fd0e790a4660661fccc50d5f5829e390f48af7
+machine_hash: e33a725efb0fc3e4a48dd7efe510ae13f2efd4741a778ab2ffbe1c696a8d26a7
 product: devin
 product_name: Devin
 record:
@@ -74,6 +74,8 @@ type: change
 # Runtime-Validation Evidence in Scan Reports
 
 **Devin** · 2026-09-25 · [[Themes/safety-privacy|Safety and Privacy]] · Launch · [Official source](https://docs.devin.ai/release-notes/2026) · from [[Releases/Devin/devin-2026-09-25-2026-09-25-5a45f4f9|Devin updates — 2026-09-25]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -115,7 +117,7 @@ type: change
 - [[Changes/Devin/2026-09-25-enterprise-plugins-settings-page|Enterprise Plugins Settings Page]] · Apps and Integrations
 - [[Changes/Devin/2026-09-25-pr-link-hover-card-opens-the-owning-session|PR Link Hover Card Opens the Owning Session]] · Apps and Integrations
 - [[Changes/Devin/2026-09-25-azure-devops-pipeline-logs-and-self-hosted-servers|Azure DevOps: Pipeline Logs and Self-Hosted Servers]] · Developer Workflow
-- [[Changes/Devin/2026-09-25-microsoft-teams-approve-network-access-from-the-card|Microsoft Teams: Approve Network Access from the Card]] · Collaboration
+- [[Changes/Devin/2026-09-25-microsoft-teams-approve-network-access-from-the-card|Microsoft Teams: Approve Network Access from the Card]] · Safety and Privacy
 - [[Changes/Devin/2026-09-25-child-sessions-start-with-their-parent-s-context|Child Sessions Start with Their Parent's Context]] · Context Window
 - [[Changes/Devin/2026-09-25-devin-can-target-a-specific-uploaded-plugin|Devin Can Target a Specific Uploaded Plugin]] · Apps and Integrations
 <!-- chronolog:end -->
@@ -130,7 +132,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

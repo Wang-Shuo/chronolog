@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 64f18a85888351cd3d4ec4a051e0f495e721cd4ccfb52f61d149065c33654f6f
+machine_hash: a16d80491c22a77e7f07abc950d790121cb288b7ab3518b0bb00c94fbb082098
 product: notion
 product_name: Notion
 record:
@@ -49,11 +49,12 @@ record:
   title: Generate & edit docs in your own style
   type: change
 related_changes:
+- '[[Changes/Cursor/2024-09-17-update-0-41-1-0-41-3-improves-onboarding-ux-fixes-a-bug-with-composer-cancellati|UPDATE
+  (0.41.1–0.41.3): Improves onboarding UX, fixes a bug with composer…]]'
 - '[[Changes/Gamma/2024-09-17-we-ve-introduced-a-powerful-new-ai-feature-for-pro-subscribers-that-lets-you-edi|We''ve
   introduced a powerful new AI feature for Pro subscribers that lets you edit…]]'
 - "[[Changes/Open WebUI/2024-09-19-enhanced-error-messaging-system-now-displays-helpful-error-messages-directly-to|\U0001F9E0
   Enhanced Error Messaging]]"
-- '[[Changes/Descript/2024-09-25-additional-editor-updates|Additional editor updates]]'
 source_release: '[[Releases/Notion/notion-2024-09-25-https-www-notion-com-releases-2024-09-25-0d476962|notion-2024-09-25-https-www-notion-com-releases-2024-09-25-0d476962]]'
 source_type: notion_changelog
 theme: editor-experience
@@ -65,6 +66,8 @@ type: change
 # Generate & edit docs in your own style
 
 **Notion** · 2024-09-25 · [[Themes/editor-experience|Editor Experience]] · Launch · [Official source](https://www.notion.com/releases/2024-09-25) · from [[Releases/Notion/notion-2024-09-25-https-www-notion-com-releases-2024-09-25-0d476962|Notion 2.45: Meet the new Notion AI]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,14 +89,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Editor Experience
 
-- Earlier: 2024-09-25 · Descript · [[Changes/Descript/2024-09-25-additional-editor-updates|Additional editor updates]]
+- Earlier: 2024-09-19 · Open WebUI · [[Changes/Open WebUI/2024-09-19-enhanced-error-messaging-system-now-displays-helpful-error-messages-directly-to|🧠 Enhanced Error Messaging]]
 - Later: 2024-09-26 · Open WebUI · [[Changes/Open WebUI/2024-09-26-chat-rename-tab-update-fixed-the-functionality-to-change-the-web-browser-s-tab-t|🏷️ Chat Rename Tab Update]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

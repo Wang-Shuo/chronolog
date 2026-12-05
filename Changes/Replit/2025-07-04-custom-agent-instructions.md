@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: launch
-machine_hash: 5f1244fef8db3e833246264b04c3782501ad17f9784c15cef04b1961ae562306
+machine_hash: 1b0cf2d020a03bd2beeffbea2e208ee39d1d5c46cf1df8d6730c4e1df587c61e
 product: replit
 product_name: Replit
 record:
@@ -50,8 +50,7 @@ record:
   title: Custom Agent Instructions
   type: change
 related_changes:
-- '[[Changes/Cursor/2025-07-03-you-can-now-queue-follow-up-messages-for-agent-once-it-s-done-with-current-task|Queued
-  messages]]'
+- '[[Changes/Cursor/2025-07-03-agent-to-dos-3ffa24|Agent To-dos]]'
 - '[[Changes/Cursor/2025-07-03-2-agent-mode-changes-in-1-2|2 Agent Mode changes in
   1.2]]'
 - '[[Changes/Cursor/2025-07-03-background-agent-improvements|Background Agent improvements]]'
@@ -66,6 +65,8 @@ type: change
 # Custom Agent Instructions
 
 **Replit** · 2025-07-04 · [[Themes/agent-mode|Agent Mode]] · Launch · [Official source](https://docs.replit.com/updates/2025/07/04/changelog) · from [[Releases/Replit/replit-2025-07-04-2025-07-04-cb49ecc5|Replit updates — 2025-07-04]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -89,13 +90,13 @@ type: change
 ## Nearby in Agent Mode
 
 - Earlier: 2025-07-03 · Cursor · [[Changes/Cursor/2025-07-03-background-agent-improvements|Background Agent improvements]]
-- Later: 2025-07-07 · ElevenLabs · [[Changes/ElevenLabs/2025-07-07-tool-configuration|Tool Configuration]]
+- Later: 2025-07-07 · ElevenLabs · [[Changes/ElevenLabs/2025-07-07-workspace-resources|Workspace Resources]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

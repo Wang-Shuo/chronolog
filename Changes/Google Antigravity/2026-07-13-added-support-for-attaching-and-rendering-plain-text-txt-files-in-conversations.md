@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: dc36fa24df4dc061bc922791740e5b3a2ea7b58be81c9e3f2ee848da11707f65
+machine_hash: f02f1491ed193e71c6ac8f3c9155a1dbf64f766f912186fd02484490e1562ee6
 product: google-antigravity
 product_name: Google Antigravity
 record:
@@ -48,12 +48,12 @@ record:
   title: Added support for attaching and rendering plain text (.txt) files in conversations…
   type: change
 related_changes:
-- '[[Changes/Kimi Code/2026-07-10-2-interface-experience-changes-in-kimi-code-0-23-4|2
-  Interface Experience changes in Kimi Code 0.23.4]]'
 - '[[Changes/Claude Code/2026-07-11-improved-agent-view-pasting-the-same-text-again-now-expands-the-collapsed-pasted|Improved
   agent view]]'
 - '[[Changes/Kimi Code/2026-07-12-web-add-workspaces-by-typing-an-absolute-path-directly-in-the-workspace-picker-s|web:
   Add workspaces by typing an absolute path directly in the workspace picker''s…]]'
+- '[[Changes/Google Antigravity/2026-07-13-queued-messages-plain-text-files-support-and-stability-improvements|Queued
+  messages, plain text files support, and stability improvements]]'
 source_release: '[[Releases/Google Antigravity/google-antigravity-2026-07-13-rel-hub-2-3-0-3267f493|google-antigravity-2026-07-13-rel-hub-2-3-0-3267f493]]'
 source_type: antigravity_changelog
 theme: interface-experience
@@ -65,6 +65,8 @@ type: change
 # Added support for attaching and rendering plain text (.txt) files in conversations…
 
 **Google Antigravity** · 2026-07-13 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://antigravity.google/releases?tab=hub&version=2.3.0) · from [[Releases/Google Antigravity/google-antigravity-2026-07-13-rel-hub-2-3-0-3267f493|HUB v2.3.0 — Queued messages, plain text files support, and stability improvements]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -79,7 +81,7 @@ type: change
 - [[Changes/Google Antigravity/2026-07-13-refined-command-permission-prompting-with-strict-literal-matching-relaxed-redire|Refined command permission prompting with strict literal matching, relaxed…]] · Safety and Privacy
 - [[Changes/Google Antigravity/2026-07-13-2-agent-mode-changes-in-hub-v2-3-0-queued-messages-plain|2 Agent Mode changes in HUB v2.3.0 — Queued messages, plain…]] · Agent Mode
 - [[Changes/Google Antigravity/2026-07-13-streamlined-startup-performance-by-optimizing-file-watching-and-the-application|Streamlined startup performance by optimizing file watching and the application…]] · Reliability and Performance
-- [[Changes/Google Antigravity/2026-07-13-queued-messages-plain-text-files-support-and-stability-improvements|Queued messages, plain text files support, and stability improvements]] · Reliability and Performance
+- [[Changes/Google Antigravity/2026-07-13-queued-messages-plain-text-files-support-and-stability-improvements|Queued messages, plain text files support, and stability improvements]] · Interface Experience
 - [[Changes/Google Antigravity/2026-07-13-3-other-changes-in-hub-v2-3-0-queued-messages-plain|3 other changes in HUB v2.3.0 — Queued messages, plain…]] · Other changes
 <!-- chronolog:end -->
 
@@ -93,7 +95,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

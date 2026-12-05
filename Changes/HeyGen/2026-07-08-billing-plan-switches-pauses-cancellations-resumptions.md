@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: pricing
-machine_hash: b0261e67d252d96a6bc98c4cf941eef9649797edb6197eb226989e475af007c3
+machine_hash: 57a0da67bd26a41c1c4f10f019679a929779763dbf424b76a77ead0d6834ddb6
 product: heygen
 product_name: HeyGen
 record:
@@ -57,6 +57,8 @@ type: change
 # Billing — plan switches, pauses, cancellations, resumptions
 
 **HeyGen** · 2026-07-08 · [[Themes/pricing-model|Pricing Model]] · Pricing · [Official source](https://heygen.noticeable.news/publications/july-2026-enterprise-releases) · from [[Releases/HeyGen/heygen-2026-07-08-https-heygen-noticeable-news-publications-july-2026-enterprise-r-27a9b7ed|July 2026 Enterprise Releases]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -93,7 +95,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

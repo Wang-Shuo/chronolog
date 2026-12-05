@@ -1,23 +1,13 @@
 ---
 card_id: cursor-2024-10-09-4d0ed2
 date: '2024-10-09'
-description: 'Cursor · 2024-10-09 · Context Window: Composer now only applies files
+description: 'Cursor · 2024-10-09 · Other changes: Composer now only applies files
   that are in context to prevent hallucinations.'
-diffusion:
-  first_in_tracked: '[[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click
-    to select a range]]'
-  inference: No adoption, equivalence, or causation claim.
-  lag_days: 1848
-  relation: same-theme-chronology
-  role: later-observed
-  scope: tracked-products-only
-  theme: context-window
-  tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 403f5a189dc99f131ac7aa3c55d519fd4548fa88c4e11b170f13c0425d510826
+machine_hash: 318d753085334985d6ed3a6058955c47e69fe22459c2f8ed235d5c7d3ebc8f4d
 product: cursor
 product_name: Cursor
 record:
@@ -37,19 +27,14 @@ record:
   slug: composer-now-only-applies-files-that-are-in-context-to-prevent-hallucinations
   source_release: cursor-2024-10-09-0-42-x-https-cursor-com-changelog-0-42-x-71ecd9d1
   source_type: cursor_changelog
-  theme: context-window
+  theme: uncategorized
+  theme_resolution: semantic-boundary-review-v1
+  theme_review_reason: semantic boundary requires source-context review
   title: Composer now only applies files that are in context to prevent hallucinations
   type: change
-related_changes:
-- '[[Changes/Aider/2024-09-21-improvements-to-prompt-cache-chunking-strategy|Improvements
-  to prompt cache chunking strategy]]'
-- '[[Changes/Gemini/2024-09-30-priority-access-with-gemini-advanced-upload-your-code-files|Priority
-  access with Gemini Advanced: Upload your code files]]'
-- '[[Changes/AnythingLLM/2024-10-03-add-select-unselect-all-context-menu-to-directory-component-by-shatfield4-in-htt|Add
-  select/unselect all context menu to directory component]]'
 source_release: '[[Releases/Cursor/cursor-2024-10-09-0-42-x-https-cursor-com-changelog-0-42-x-71ecd9d1|cursor-2024-10-09-0-42-x-https-cursor-com-changelog-0-42-x-71ecd9d1]]'
 source_type: cursor_changelog
-theme: context-window
+theme: uncategorized
 title: Composer now only applies files that are in context to prevent hallucinations
 type: change
 ---
@@ -57,7 +42,7 @@ type: change
 <!-- chronolog:begin region="header" -->
 # Composer now only applies files that are in context to prevent hallucinations
 
-**Cursor** · 2024-10-09 · [[Themes/context-window|Context Window]] · [Official source](https://cursor.com/changelog/0-42-x) · from [[Releases/Cursor/cursor-2024-10-09-0-42-x-https-cursor-com-changelog-0-42-x-71ecd9d1|Composer History, @Lint Errors, VS Code 1.93.1]]
+**Cursor** · 2024-10-09 · Other changes · [Official source](https://cursor.com/changelog/0-42-x) · from [[Releases/Cursor/cursor-2024-10-09-0-42-x-https-cursor-com-changelog-0-42-x-71ecd9d1|Composer History, @Lint Errors, VS Code 1.93.1]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -77,16 +62,11 @@ type: change
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Context Window
 
-- Earlier: 2024-10-03 · AnythingLLM · [[Changes/AnythingLLM/2024-10-03-add-select-unselect-all-context-menu-to-directory-component-by-shatfield4-in-htt|Add select/unselect all context menu to directory component]]
-- Later: 2024-10-10 · Devin · [[Changes/Devin/2024-10-10-a-new-home-page-designed-for-longer-prompts-and-smaller-screens|A new home page, designed for longer prompts and smaller screens]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
-## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

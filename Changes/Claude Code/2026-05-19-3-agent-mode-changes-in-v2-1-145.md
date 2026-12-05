@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 01e9d03fc949eafd7f4804e8014206a88d9b800f15450a206ab50ed07f209bbe
+machine_hash: f99933e2b585f46454165de6ea2e4ffdb6a529e6d16ef29a61a8633f6188b619
 product: claude-code
 product_name: Claude Code
 record:
@@ -48,7 +48,7 @@ record:
   title: 3 Agent Mode changes in v2.1.145
   type: change
 related_changes:
-- '[[Changes/Lovable/2026-05-18-build-and-plan-mode-switch|Build and Plan mode switch]]'
+- '[[Changes/Lovable/2026-05-18-lovable-mobile-app|Lovable mobile app]]'
 - '[[Changes/Claude Code/2026-05-19-added-resume-support-for-background-sessions-sessions-started-via-claude-bg-or-a|Added
   /resume support for background sessions]]'
 - '[[Changes/Claude Code/2026-05-19-3-agent-mode-changes-in-v2-1-144|3 Agent Mode
@@ -64,6 +64,8 @@ type: change
 # 3 Agent Mode changes in v2.1.145
 
 **Claude Code** · 2026-05-19 · [[Themes/agent-mode|Agent Mode]] · Digest · [Official source](https://github.com/anthropics/claude-code/releases/tag/v2.1.145) · from [[Releases/Claude Code/claude-code-2026-05-19-v2-1-145-github-325388499-227a5ce4|v2.1.145]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -98,7 +100,7 @@ Source: https://github.com/anthropics/claude-code/releases/tag/v2.1.145
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 2e2dfd0e28f33451a4efcbc6abc2bfac1493317d4b9a72b1da8c5cc58c572d66
+machine_hash: 4a09de7458b83a5008951e5248cb5216d544bcd72e6faa55bd138d00b7184574
 product: aider
 product_name: Aider
 record:
@@ -58,6 +58,8 @@ type: change
 # Performance improvements the repo map, especially in large repos
 
 **Aider** · 2024-06-04 · [[Themes/reliability-performance|Reliability and Performance]] · [Official source](https://github.com/Aider-AI/aider/releases/tag/v0.37.0) · from [[Releases/Aider/aider-2024-06-04-v0-37-0-github-158850149-b4830675|v0.37.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,7 +88,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

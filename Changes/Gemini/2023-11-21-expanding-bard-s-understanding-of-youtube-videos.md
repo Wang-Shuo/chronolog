@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: expansion
-machine_hash: eaf79c52a940c63d9dd13e920f4c30ef3c3d125222add359226d6c26be8f86ba
+machine_hash: e4877c3621d24f72816e146114ec722a7439319ff7f0785a9ac7332ff07e98f6
 product: gemini
 product_name: Gemini
 record:
@@ -69,6 +69,8 @@ type: change
 # Expanding Bard’s understanding of YouTube videos
 
 **Gemini** · 2023-11-21 · [[Themes/multimodal|Multimodal Input]] · Expansion · [Official source](https://gemini.google/us/release-notes/?hl=en) · from [[Releases/Gemini/gemini-2023-11-21-2023-11-21-29f2e494|Gemini updates — 2023-11-21]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -93,7 +95,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

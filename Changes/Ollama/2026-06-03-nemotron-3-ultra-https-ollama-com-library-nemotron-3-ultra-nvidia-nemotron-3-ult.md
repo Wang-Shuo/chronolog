@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: change
-machine_hash: 860f714f13ad8c7a12426b48c75d64591f2a9324525d632eaf69087bd3779131
+machine_hash: eef50e5fc7f2979868cc3a5e7d6943b31127dfe3aa519b6cb0da3e4d6820a04c
 product: ollama
 product_name: Ollama
 record:
@@ -64,6 +64,8 @@ type: change
 # [Nemotron-3-Ultra](https://ollama.com/library/nemotron-3-ultra): NVIDIA Nemotron 3…
 
 **Ollama** · 2026-06-03 · [[Themes/agent-mode|Agent Mode]] · [Official source](https://github.com/ollama/ollama/releases/tag/v0.30.4) · from [[Releases/Ollama/ollama-2026-06-03-v0-30-4-github-333924925-ef7a97f1|v0.30.4]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -90,7 +92,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

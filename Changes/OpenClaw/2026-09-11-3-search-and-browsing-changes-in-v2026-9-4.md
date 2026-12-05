@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 2c0949a3da74b9c69d490cab1694622e0cd8925ccbe31205cc4a9b03e072e326
+machine_hash: 971488343081aee37a7727d01a556dac19b5aa5c2ec543b75dc6e277f7953ab2
 product: openclaw
 product_name: OpenClaw
 record:
@@ -56,10 +56,10 @@ record:
   title: 3 Search and Browsing changes in v2026.9.4
   type: change
 related_changes:
+- '[[Changes/OpenClaw/2026-09-08-3-search-and-browsing-changes-in-v2026-9-3|3 Search
+  and Browsing changes in v2026.9.3]]'
 - '[[Changes/Codex CLI/2026-09-09-experimental-worktree-support-lets-you-create-isolated-checkouts-for-new-or-fork|Experimental
   worktree support lets you create isolated checkouts for new or forked…]]'
-- '[[Changes/Lovable/2026-09-09-compare-and-restore-earlier-versions-of-a-plan|Compare
-  and restore earlier versions of a plan]]'
 - '[[Changes/ChatGPT/2026-09-10-box-dropbox-and-sharepoint-now-join-google-drive-in-chatgpt-library-once-connect|Box,
   Dropbox, and SharePoint now join Google Drive in ChatGPT Library]]'
 source_release: '[[Releases/OpenClaw/openclaw-2026-09-11-v2026-9-4-6cdeafb2|openclaw-2026-09-11-v2026-9-4-6cdeafb2]]'
@@ -73,6 +73,8 @@ type: change
 # 3 Search and Browsing changes in v2026.9.4
 
 **OpenClaw** · 2026-09-11 · [[Themes/search-browsing|Search and Browsing]] · Digest · [Official source](https://docs.openclaw.ai/releases/2026.9.4) · from [[Releases/OpenClaw/openclaw-2026-09-11-v2026-9-4-6cdeafb2|v2026.9.4]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -123,13 +125,13 @@ Source: https://docs.openclaw.ai/releases/2026.9.4
 ## Nearby in Search and Browsing
 
 - Earlier: 2026-09-10 · ChatGPT · [[Changes/ChatGPT/2026-09-10-box-dropbox-and-sharepoint-now-join-google-drive-in-chatgpt-library-once-connect|Box, Dropbox, and SharePoint now join Google Drive in ChatGPT Library]]
-- Later: 2026-09-16 · Devin · [[Changes/Devin/2026-09-16-read-only-customize-view|Read-only Customize View]]
+- Later: 2026-09-15 · Notion · [[Changes/Notion/2026-09-15-every-ai-skill-your-team-needs-in-one-library|Every AI skill your team needs, in one library]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-05-28 · Descript · [[Changes/Descript/2020-05-28-added-ability-to-batch-delete-ignore-search-results|Added ability to batch delete/ignore search results]]
+- Earliest classified record in the tracked set (unreviewed): 2020-05-28 · Descript · [[Changes/Descript/2020-05-28-added-ability-to-batch-delete-ignore-search-results|Added ability to batch delete/ignore search results]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: change
-machine_hash: c0fc18f69bc514a20385d5b63e9ab332c433b5e806a4eeed49be353aec924db9
+machine_hash: 79cafc293f72764e1768364960a2c5e9cfa3f487e227ad7d1c1718a93912b653
 product: claude-code
 product_name: Claude Code
 record:
@@ -77,6 +77,8 @@ type: change
 # Improved auto mode safety
 
 **Claude Code** · 2026-06-19 · [[Themes/agent-mode|Agent Mode]] · [Official source](https://github.com/anthropics/claude-code/releases/tag/v2.1.183) · from [[Releases/Claude Code/claude-code-2026-06-19-v2-1-183-github-341696059-98586912|v2.1.183]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -99,13 +101,13 @@ type: change
 ## Nearby in Agent Mode
 
 - Earlier: 2026-06-18 · Gemini CLI · [[Changes/Gemini CLI/2026-06-18-2-agent-mode-changes-in-v0-47-0|2 Agent Mode changes in v0.47.0]]
-- Later: 2026-06-19 · Replit · [[Changes/Replit/2026-06-19-agent|Agent]]
+- Later: 2026-06-21 · OpenCode · [[Changes/OpenCode/2026-06-21-core-honor-configured-agent-step-limits-by-forcing-a-final-text-response-instead|Core Honor configured agent step limits by forcing a final text response instead…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

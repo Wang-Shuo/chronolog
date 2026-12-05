@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: expansion
-machine_hash: facd0422b255471fe59554de1744387cd4e9414d53f4849b2d3feaa1c513d177
+machine_hash: 3157acb365027ede906f4e9f19ed16430e644029f38905c18d90841f1d71c9aa
 product: heygen
 product_name: HeyGen
 record:
@@ -65,6 +65,8 @@ type: change
 # Unlimited Avatar (optional)
 
 **HeyGen** · 2026-01-13 · [[Themes/video-generation|Video Generation]] · Expansion · [Official source](https://heygen.noticeable.news/publications/expressive-avatars-update) · from [[Releases/HeyGen/heygen-2026-01-13-https-heygen-noticeable-news-publications-expressive-avatars-upd-f57d2b8f|Expressive Avatars Update]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -91,7 +93,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-10-21 · Descript · [[Changes/Descript/2020-10-21-descript-now-supports-additional-video-editing-features-to-help-you-create-profe|Descript now supports additional video editing features to help you create…]]
+- Earliest classified record in the tracked set (unreviewed): 2020-10-21 · Descript · [[Changes/Descript/2020-10-21-descript-now-supports-additional-video-editing-features-to-help-you-create-profe|Descript now supports additional video editing features to help you create…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

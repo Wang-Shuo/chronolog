@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 9bb5e0b51ab29b3c458ed1274b597dde8f241786c965ba6d06cc7e71e28c2b6a
+machine_hash: d73a5fd0a65e8be19cf9b2e771e189981547dd596fc57223ac2ae9d633cf4c6e
 product: elevenlabs
 product_name: ElevenLabs
 record:
@@ -69,6 +69,8 @@ type: change
 # JavaScript SDK
 
 **ElevenLabs** · 2026-05-25 · [[Themes/apps-integrations|Apps and Integrations]] · Launch · [Official source](https://elevenlabs.io/docs/changelog/2026/5/25) · from [[Releases/ElevenLabs/elevenlabs-2026-05-25-2026-05-25-1b6f860f|ElevenLabs updates — 2026-05-25]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -89,7 +91,6 @@ type: change
 - [[Changes/ElevenLabs/2026-05-25-elevencreative-studio-17d8d4|ElevenCreative Studio]] · Voice and Audio
 - [[Changes/ElevenLabs/2026-05-25-music|Music]] · Automation and Scheduling
 - [[Changes/ElevenLabs/2026-05-25-music-5f1ccf|Music]] · Multimodal Input
-- [[Changes/ElevenLabs/2026-05-25-sdk-releases|SDK Releases]] · Apps and Integrations
 - [[Changes/ElevenLabs/2026-05-25-packages|Packages]] · Voice and Audio
 - [[Changes/ElevenLabs/2026-05-25-introducing-speech-engine|Introducing Speech Engine]] · Voice and Audio
 - [[Changes/ElevenLabs/2026-05-25-elevenagents|ElevenAgents]] · Agent Mode
@@ -105,7 +106,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

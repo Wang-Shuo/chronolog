@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: launch
-machine_hash: 4da4ced6344059fe225db34dbabaa5fb6cce0709dd0d2e9b089166d64ada799b
+machine_hash: acb334df30f145c2109c70db52f0c721bbea486031bd69cad1298adba7ff8060
 product: cursor
 product_name: Cursor
 record:
@@ -93,6 +93,8 @@ type: change
 # Introducing unified request-based pricing, Max Mode for all top models…
 
 **Cursor** · 2025-05-15 · [[Themes/pricing-model|Pricing Model]] · Launch · [Official source](https://cursor.com/changelog/0-50) · from [[Releases/Cursor/cursor-2025-05-15-0-50-https-cursor-com-changelog-0-50-dc290998|Simplified Pricing, Background Agent and Refreshed Inline Edit]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -124,7 +126,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

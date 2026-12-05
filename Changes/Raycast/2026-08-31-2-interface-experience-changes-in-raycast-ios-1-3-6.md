@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 1ec8d737acd2b195224572237af5458b1a2d3fa81c783cc88945e38f0ca0d7b1
+machine_hash: a9ec21d3942ec635bc002ecc28ed0edce9778749e6ba43b7d04f19c8d7077662
 product: raycast
 product_name: Raycast
 record:
@@ -60,6 +60,8 @@ type: change
 # 2 Interface Experience changes in Raycast ios 1.3.6
 
 **Raycast** · 2026-08-31 · [[Themes/interface-experience|Interface Experience]] · Digest · [Official source](https://www.raycast.com/changelog/ios/1-3-6) · from [[Releases/Raycast/raycast-2026-08-31-ios-1-3-6-3c7112fa|Raycast ios 1.3.6]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -93,7 +95,7 @@ Source: https://www.raycast.com/changelog/ios/1-3-6
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

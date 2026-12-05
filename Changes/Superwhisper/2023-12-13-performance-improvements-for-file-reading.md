@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: dcc8f4ba7c346d1988b62945152edb2f8b52541fb44dec7ae03a8eaebd287204
+machine_hash: f3568667edf2eed0f4524a4291b65c10e1a5b9d5db22f7dfc8648a90a07e3f54
 product: superwhisper
 product_name: Superwhisper
 record:
@@ -41,11 +41,12 @@ record:
   title: Performance improvements for file reading
   type: change
 related_changes:
+- '[[Changes/Cursor/2023-11-30-faster-copilot-a-few-hundred-milliseconds-faster-through-various-networking-opti|Faster
+  Copilot++: a few hundred milliseconds faster, through various networking…]]'
 - '[[Changes/Ollama/2023-11-30-improved-progress-bar-when-running-ollama-pull-with-a-simpler-design-that-displa|Improved
   progress bar when running ollama pull with a simpler design that displays…]]'
 - '[[Changes/Descript/2023-12-05-we-ve-fixed-several-bugs-related-to-the-new-wordless-media-in-the-script-that-sh|Descript
   fixes several bugs related to the new wordless media in the script…]]'
-- '[[Changes/Descript/2023-12-05-general-updates|General Updates]]'
 source_release: '[[Releases/Superwhisper/superwhisper-2023-12-13-macos-1-19-3-d6793240|superwhisper-2023-12-13-macos-1-19-3-d6793240]]'
 source_type: superwhisper_changelog
 theme: reliability-performance
@@ -57,6 +58,8 @@ type: change
 # Performance improvements for file reading
 
 **Superwhisper** · 2023-12-13 · [[Themes/reliability-performance|Reliability and Performance]] · [Official source](https://superwhisper.com/changelog?platform=macos) · from [[Releases/Superwhisper/superwhisper-2023-12-13-macos-1-19-3-d6793240|Superwhisper macOS 1.19.3]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -74,14 +77,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Reliability and Performance
 
-- Earlier: 2023-12-05 · Descript · [[Changes/Descript/2023-12-05-general-updates|General Updates]]
+- Earlier: 2023-12-05 · Descript · [[Changes/Descript/2023-12-05-we-ve-fixed-several-bugs-related-to-the-new-wordless-media-in-the-script-that-sh|Descript fixes several bugs related to the new wordless media in the script…]]
 - Later: 2023-12-14 · Ollama · [[Changes/Ollama/2023-12-14-this-release-adds-support-mixtral-and-other-models-based-on-its-mixture-of-exper|Ollama adds support Mixtral and other models based on its Mixture of Experts (MoE)…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

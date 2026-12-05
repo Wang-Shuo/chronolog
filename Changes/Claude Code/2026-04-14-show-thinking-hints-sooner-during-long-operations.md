@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 514ddbc1b2be54c2ae3f45d8aa270dc19b739e012bbb0045982aec93bcec8177
+machine_hash: 94f260e152510bb269586895b6dc59c4eea2df4c5d1de73e216f4d9a395b76de
 product: claude-code
 product_name: Claude Code
 record:
@@ -58,6 +58,8 @@ type: change
 # Show thinking hints sooner during long operations
 
 **Claude Code** · 2026-04-14 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://github.com/anthropics/claude-code/releases/tag/v2.1.107) · from [[Releases/Claude Code/claude-code-2026-04-14-v2-1-107-github-308667350-26680a69|v2.1.107]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -80,7 +82,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

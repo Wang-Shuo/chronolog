@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: expansion
-machine_hash: c613fa68edf3d32338247625c2efd3cee7c3e2d1b24bdd01e1ec1479b64212ec
+machine_hash: 98b694c835739301e01bfa54ffdb6986fdc5b5fd83c028731adad9fedccb3bb4
 product: replit
 product_name: Replit
 record:
@@ -66,6 +66,8 @@ type: change
 # Security Center for Enterprise
 
 **Replit** · 2025-12-26 · [[Themes/safety-privacy|Safety and Privacy]] · Expansion · [Official source](https://docs.replit.com/updates/2025/12/26/changelog) · from [[Releases/Replit/replit-2025-12-26-2025-12-26-e8b48049|Replit updates — 2025-12-26]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -101,7 +103,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

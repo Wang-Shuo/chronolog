@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: bb3128619cfeccd03a076e102becbf592b51dbcb7eeea50397cf82743637f4be
+machine_hash: 7dba005fdd39931c52b74427c91c130f93cf919812a0b60b8d5ae080f3def58e
 product: descript
 product_name: Descript
 record:
@@ -64,6 +64,8 @@ type: change
 # (Windows) Additional Support for ASIO and DirectSound driver options
 
 **Descript** · 2020-09-29 · [[Themes/mobile-desktop|Mobile and Desktop]] · [Official source](https://feedback.descript.com/changelog/windows-additional-support-for-asio-and-directsound-driver-options) · from [[Releases/Descript/descript-2020-09-29-5f57a6fab63726427362d74a-47389893|(Windows) Additional Support for ASIO and DirectSound driver options]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -88,7 +90,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 0c6a0e8634dfaa54db7680c29f049bba54abdff07b048d4d8f027cfd3cdecd38
+machine_hash: cf852a80ebec104425007dfb1a48475017c1c23cb3133df0117feab8019b9d9a
 product: notion
 product_name: Notion
 record:
@@ -41,8 +41,8 @@ record:
   title: Understand how your team uses Notion AI
   type: change
 related_changes:
-- '[[Changes/Granola/2026-01-15-granola-now-works-seamlessly-for-the-tens-of-millions-of-people-who-work-on-team|Sign
-  in with Microsoft is here]]'
+- '[[Changes/Codex CLI/2026-01-15-2-collaboration-changes-in-rust-v0-85-0|2 Collaboration
+  changes in rust-v0.85.0]]'
 - '[[Changes/Claude/2026-01-16-claude-code-access-added-to-team-plan-standard-seats|Claude
   Code access added to Team plan Standard seats]]'
 - '[[Changes/Codex CLI/2026-01-16-collaboration-wait-calls-can-block-on-multiple-ids-in-one-request-simplifying-mu|Collaboration
@@ -58,6 +58,8 @@ type: change
 # Understand how your team uses Notion AI
 
 **Notion** · 2026-01-20 · [[Themes/collaboration|Collaboration]] · Launch · [Official source](https://www.notion.com/releases/2026-01-20) · from [[Releases/Notion/notion-2026-01-20-https-www-notion-com-releases-2026-01-20-e5d5e3a0|Notion 3.2: Mobile AI, new models, people directory]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,7 +89,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
+- Earliest classified record in the tracked set (unreviewed): 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

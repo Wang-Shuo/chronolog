@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 8bbd75177249220ccec5aea89ecef5f0673681a095780a474c4911fd834d9114
+machine_hash: d016008a184bfda90695465b79173f3c1a0382dc3472f1cd957ab6293ccb84dc
 product: devin
 product_name: Devin
 record:
@@ -59,6 +59,8 @@ type: change
 # Code Scan Validation Severities
 
 **Devin** · 2026-08-28 · [[Themes/editor-experience|Editor Experience]] · Launch · [Official source](https://docs.devin.ai/release-notes/2026) · from [[Releases/Devin/devin-2026-08-28-2026-08-28-1fac4f32|Devin updates — 2026-08-28]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -70,7 +72,7 @@ type: change
 <!-- chronolog:begin region="context" -->
 ## Also in this release
 
-- [[Changes/Devin/2026-08-28-new-org-permission-manage-personal-automations|New Org Permission: Manage Personal Automations]] · Safety and Privacy
+- [[Changes/Devin/2026-08-28-new-org-permission-manage-personal-automations|New Org Permission: Manage Personal Automations]] · Enterprise and Administration
 - [[Changes/Devin/2026-08-28-code-scan-history|Code Scan History]] · Pricing Model
 - [[Changes/Devin/2026-08-28-split-editor-groups-in-the-session-workspace|Split Editor Groups in the Session Workspace]] · Editor Experience
 - [[Changes/Devin/2026-08-28-multi-select-tag-filters|Multi-Select Tag Filters]] · Interface Experience
@@ -89,7 +91,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

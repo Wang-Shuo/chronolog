@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: b4669c30bf337bba77d131c493f84659ba7d97ee98e3aa0579080f93e0c69d81
+machine_hash: 01c94d259f5f26d14f26a22135f81ed5c8dc434a2c0e6dc6a753e352b4ddd044
 product: opencode
 product_name: OpenCode
 record:
@@ -59,6 +59,8 @@ type: change
 # Desktop Rewrite the v2 prompt input for more reliable command, context, shell…
 
 **OpenCode** · 2026-07-20 · [[Themes/context-window|Context Window]] · [Official source](https://opencode.ai/changelog/v1.18.4) · from [[Releases/OpenCode/opencode-2026-07-20-v1-18-4-528cd10f|v1.18.4]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -88,7 +90,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

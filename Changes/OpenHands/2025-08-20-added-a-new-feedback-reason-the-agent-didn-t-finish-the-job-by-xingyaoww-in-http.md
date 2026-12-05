@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: change
-machine_hash: d645a5bb5024af168f638544a417084a4a46b59da2b77e67fc9e584689a19653
+machine_hash: c9b2024ec6c6d10654ae5f5cb21f8ff5732cb98d1b2d21a34e2ca2473318c907
 product: openhands
 product_name: OpenHands
 record:
@@ -61,6 +61,8 @@ type: change
 # Added a new feedback reason: "The agent didn't finish the job"
 
 **OpenHands** · 2025-08-20 · [[Themes/agent-mode|Agent Mode]] · [Official source](https://github.com/OpenHands/OpenHands/releases/tag/0.54.0) · from [[Releases/OpenHands/openhands-2025-08-20-0-54-0-github-241233175-fc0cd6d3|0.54.0 - 2025-08-20]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,7 +88,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: d721df69add35dfa1060adcc8545249e7d5b111a81d1c216f2e437d7e8c7b260
+machine_hash: 7bc3d0e0a8bab5285ec1ac4d446a7795c6cfd7f5100ecb0a3d491c178cb15918
 product: elevenlabs
 product_name: ElevenLabs
 record:
@@ -63,6 +63,8 @@ type: change
 # 4 Model Support changes in ElevenLabs updates — 2025-11-27
 
 **ElevenLabs** · 2025-11-27 · [[Themes/model-support|Model Support]] · Digest · [Official source](https://elevenlabs.io/docs/changelog/2025/11/27) · from [[Releases/ElevenLabs/elevenlabs-2025-11-27-2025-11-27-698fd842|ElevenLabs updates — 2025-11-27]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -105,7 +107,7 @@ Source: https://elevenlabs.io/docs/changelog/2025/11/27
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

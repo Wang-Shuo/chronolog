@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 0c4cc6678ca4ce33d3b74f5e5471f6bc4779603e733c15b831c26e1db3c2a70f
+machine_hash: 00449d511cf884fa0d88a7b82ab7e43c5f7f7dc4009c845236ed29df2f282027
 product: notion
 product_name: Notion
 record:
@@ -59,6 +59,8 @@ type: change
 # Stay in the loop on projects
 
 **Notion** · 2023-11-14 · [[Themes/automation-scheduling|Automation and Scheduling]] · Launch · [Official source](https://www.notion.com/releases/2023-11-14) · from [[Releases/Notion/notion-2023-11-14-https-www-notion-com-releases-2023-11-14-a3f76103|Notion 2.35: Introducing Q&A by Notion AI (now in beta)]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -83,7 +85,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-change-gain-with-volume-automation|Change gain, with volume automation]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-change-gain-with-volume-automation|Change gain, with volume automation]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

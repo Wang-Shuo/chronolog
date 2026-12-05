@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: a8322c420427807817a34eab92ea00633f768ecd721c629f1755dfde4e827569
+machine_hash: 5161a3c4f9d63f5e0a02012355dbf8b748d9c21861807187e6f9ef36a8395027
 product: claude-code
 product_name: Claude Code
 record:
@@ -47,8 +47,8 @@ record:
   title: 3 Apps and Integrations changes in v2.1.293
   type: change
 related_changes:
-- '[[Changes/Microsoft 365 Copilot/2026-10-06-seamless-search-and-chat-integration-windows-web-microsoft-365-copilot|Seamless
-  Search and Chat Integration Windows, Web (Microsoft 365 Copilot)]]'
+- '[[Changes/Lovable/2026-10-06-redesigned-model-list-for-the-built-in-ai-connector|Redesigned
+  model list for the built-in AI connector]]'
 - '[[Changes/Microsoft 365 Copilot/2026-10-06-edit-query-string-and-user-identity-mapping-rules-for-copilot-connectors-windows|Edit
   query string and user identity mapping rules for Copilot connectors Windows…]]'
 - '[[Changes/OpenHands/2026-10-06-chore-consume-extensions-0-27-0-by-henriquehirako-in-https-github-com-openhands|chore:
@@ -64,6 +64,8 @@ type: change
 # 3 Apps and Integrations changes in v2.1.293
 
 **Claude Code** · 2026-10-07 · [[Themes/apps-integrations|Apps and Integrations]] · Digest · [Official source](https://github.com/anthropics/claude-code/releases/tag/v2.1.293) · from [[Releases/Claude Code/claude-code-2026-10-07-v2-1-293-github-405988533-66d1bb8d|v2.1.293]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -100,7 +102,7 @@ Source: https://github.com/anthropics/claude-code/releases/tag/v2.1.293
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

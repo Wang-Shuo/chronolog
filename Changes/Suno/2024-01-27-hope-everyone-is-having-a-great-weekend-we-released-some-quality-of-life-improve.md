@@ -4,10 +4,10 @@ date: '2024-01-27'
 description: 'Suno · 2024-01-27 · Music Generation: Hope everyone is having a great
   weekend! We released some quality of life improvements based on your recent feedback:'
 diffusion:
-  first_in_tracked: '[[Changes/Descript/2019-12-18-makes-it-easier-to-work-with-music-at-the-top-of-a-composition|Drag
-    pinned tracks into negative time -]]'
+  first_in_tracked: '[[Changes/Descript/2022-06-02-replace-script-track|Replace script
+    track]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 1501
+  lag_days: 604
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: d2d913f90b95e4214e81d6303d99c43766a6e78bd33711dcb718afc49fb64f05
+machine_hash: 68d107925164d69f0289f424a5faf7ddc770290c21b35317c21f7b803e5beecb
 product: suno
 product_name: Suno
 record:
@@ -68,10 +68,7 @@ record:
   title: Hope everyone is having a great weekend!
   type: change
 related_changes:
-- '[[Changes/Descript/2022-11-15-premium-stock-media-https-help-descript-com-hc-en-us-articles-10165831753997-sto|Premium
-  stock…]]'
-- '[[Changes/Synthesia/2023-04-19-you-can-now-control-the-volume-of-music-and-videos-files-in-studio|AUDIO
-  controls are here!]]'
+- '[[Changes/Descript/2022-06-02-replace-script-track|Replace script track]]'
 - '[[Changes/Suno/2023-12-23-make-a-holiday-song-a-limited-time-mode-for-the-holidays-meant-to-be-fun-and-whi|Make
   a Holiday Song   - A limited-time mode for the holidays…]]'
 source_release: '[[Releases/Suno/suno-2024-01-27-e-quality-of-life-improvements-1bc6fb75|suno-2024-01-27-e-quality-of-life-improvements-1bc6fb75]]'
@@ -85,6 +82,8 @@ type: change
 # Hope everyone is having a great weekend!
 
 **Suno** · 2024-01-27 · [[Themes/music-generation|Music Generation]] · [Official source](https://suno.com/release-notes/quality-of-life-improvements) · from [[Releases/Suno/suno-2024-01-27-e-quality-of-life-improvements-1bc6fb75|Quality-of-Life Improvements]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -123,7 +122,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-12-18 · Descript · [[Changes/Descript/2019-12-18-makes-it-easier-to-work-with-music-at-the-top-of-a-composition|Drag pinned tracks into negative time -]]
+- Earliest classified record in the tracked set (unreviewed): 2022-06-02 · Descript · [[Changes/Descript/2022-06-02-replace-script-track|Replace script track]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

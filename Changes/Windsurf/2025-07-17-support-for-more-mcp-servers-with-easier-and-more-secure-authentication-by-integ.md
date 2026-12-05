@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 2e68fba856211128cc41776c0e5cf91b18efd72f7e6ce09e51e8c2f2ae7ca79a
+machine_hash: f48dd58e217f4a3a047ef2d3c802c234661372a4b7be2b3cac7c0c53ff869b65
 product: windsurf
 product_name: Windsurf
 record:
@@ -78,6 +78,8 @@ type: change
 # Support for more MCP servers with easier and more secure authentication…
 
 **Windsurf** · 2025-07-17 · [[Themes/account-access|Account and Access]] · [Official source](https://docs.devin.ai/desktop/changelog#v1-11-0) · from [[Releases/Windsurf/windsurf-2025-07-17-v1-11-0-705f6ab2|v1.11.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -107,7 +109,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 73403bfd735ade25692e039a1123ee1207f023be0d28847d711066e8cd43e4b7
+machine_hash: e1be66dec01f25a1bbcfc74a6dd24f243488874e7765d43d6d33748e853d98fb
 product: codex-cli
 product_name: Codex CLI
 record:
@@ -42,11 +42,12 @@ record:
   title: 2 Collaboration changes in rust-v0.161.0
   type: change
 related_changes:
-- '[[Changes/Devin/2026-10-05-microsoft-teams-improvements|Microsoft Teams Improvements]]'
+- '[[Changes/Codex CLI/2026-10-01-49130-move-content-filter-guidance-into-the-shared-responses-retry-handler-won-o|♯49130
+  Move content-filter guidance into the shared Responses retry handler @won-openai]]'
+- '[[Changes/Synthesia/2026-10-01-automatically-label-every-video-your-team-creates-as-ai-generated-so-you-can-mee|Label
+  every video with an AI content watermark]]'
 - '[[Changes/v0/2026-10-06-personal-v0-accounts-are-now-team-workspaces-giving-everyone-access-to-v0-s-coll|Personal
   accounts are now team workspaces]]'
-- '[[Changes/Claude/2026-10-07-monthly-api-credits-for-max-and-team-plans|Monthly
-  API credits for Max and Team plans]]'
 source_release: '[[Releases/Codex CLI/codex-cli-2026-10-07-rust-v0-161-0-github-405921402-d1f93f55|codex-cli-2026-10-07-rust-v0-161-0-github-405921402-d1f93f55]]'
 source_type: github_releases
 theme: collaboration
@@ -58,6 +59,8 @@ type: change
 # 2 Collaboration changes in rust-v0.161.0
 
 **Codex CLI** · 2026-10-07 · [[Themes/collaboration|Collaboration]] · Digest · [Official source](https://github.com/openai/codex/releases/tag/rust-v0.161.0) · from [[Releases/Codex CLI/codex-cli-2026-10-07-rust-v0-161-0-github-405921402-d1f93f55|0.161.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -91,14 +94,14 @@ Source: https://github.com/openai/codex/releases/tag/rust-v0.161.0
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Collaboration
 
-- Earlier: 2026-10-07 · Claude · [[Changes/Claude/2026-10-07-monthly-api-credits-for-max-and-team-plans|Monthly API credits for Max and Team plans]]
-- Later: 2026-10-07 · Devin · [[Changes/Devin/2026-10-07-microsoft-teams|Microsoft Teams]]
+- Earlier: 2026-10-06 · v0 · [[Changes/v0/2026-10-06-personal-v0-accounts-are-now-team-workspaces-giving-everyone-access-to-v0-s-coll|Personal accounts are now team workspaces]]
+- Later: 2026-10-08 · Codex CLI · [[Changes/Codex CLI/2026-10-08-2-collaboration-changes-in-rust-v0-162-0|2 Collaboration changes in rust-v0.162.0]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
+- Earliest classified record in the tracked set (unreviewed): 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

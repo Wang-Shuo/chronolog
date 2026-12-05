@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: a23e59f4b53f65f653282dbf52a46890166fcfc5bbf8b630d1339deb3917dea0
+machine_hash: 8150ceaf9c1f8e08715df7331f2130453ed173498fa7ced4bdbe4b5735be5096
 product: google-antigravity
 product_name: Google Antigravity
 record:
@@ -63,6 +63,8 @@ type: change
 # Permission prompts again describe the specific action being requested instead…
 
 **Google Antigravity** · 2026-09-02 · [[Themes/safety-privacy|Safety and Privacy]] · [Official source](https://antigravity.google/releases?tab=hub&version=2.12.0) · from [[Releases/Google Antigravity/google-antigravity-2026-09-02-rel-hub-2-12-0-738d6e80|HUB v2.12.0 — Quoting, /boost, and improved Settings]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -94,7 +96,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

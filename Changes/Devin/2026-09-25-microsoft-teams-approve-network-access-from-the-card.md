@@ -1,24 +1,24 @@
 ---
 card_id: devin-2026-09-25-f2a58d
 date: '2026-09-25'
-description: 'Devin · 2026-09-25 · Collaboration: Teams users can approve or deny
-  Devin''s network access requests directly from the Teams card — for the session
-  or, when…'
+description: 'Devin · 2026-09-25 · Safety and Privacy: Teams users can approve or
+  deny Devin''s network access requests directly from the Teams card — for the session
+  or…'
 diffusion:
-  first_in_tracked: '[[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create
-    a team here: (source link)]]'
+  first_in_tracked: '[[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke
+    Application Access]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 2814
+  lag_days: 2250
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
-  theme: collaboration
+  theme: safety-privacy
   tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 914f0936610476d46a6b273cd87d2ddaaaf8a47c59972ea29302a7a7c9cbc862
+machine_hash: 795dc033853944c33221d0924693114510524ac71ebe07fce3dac5defb5098ad
 product: devin
 product_name: Devin
 record:
@@ -42,19 +42,20 @@ record:
   slug: microsoft-teams-approve-network-access-from-the-card
   source_release: devin-2026-09-25-2026-09-25-5a45f4f9
   source_type: devin_changelog
-  theme: collaboration
+  theme: safety-privacy
+  theme_resolution: semantic-boundary-review-v1
   title: 'Microsoft Teams: Approve Network Access from the Card'
   type: change
 related_changes:
-- '[[Changes/Devin/2026-09-25-microsoft-teams-simpler-channel-routing|Microsoft Teams:
-  Simpler Channel Routing]]'
-- '[[Changes/Devin/2026-09-25-microsoft-teams-attachments-links-and-defaults|Microsoft
-  Teams: Attachments, Links and Defaults]]'
-- '[[Changes/Devin/2026-09-25-microsoft-teams-one-tap-answers-and-reactions|Microsoft
-  Teams: One-Tap Answers and Reactions]]'
+- '[[Changes/Codex CLI/2026-09-25-2-safety-and-privacy-changes-in-rust-v0-157-0|2
+  Safety and Privacy changes in rust-v0.157.0]]'
+- '[[Changes/Devin/2026-09-25-github-enterprise-server-role-mirroring-and-team-sync|GitHub
+  Enterprise Server: Role Mirroring and Team Sync]]'
+- '[[Changes/Devin/2026-09-25-runtime-validation-evidence-in-scan-reports|Runtime-Validation
+  Evidence in Scan Reports]]'
 source_release: '[[Releases/Devin/devin-2026-09-25-2026-09-25-5a45f4f9|devin-2026-09-25-2026-09-25-5a45f4f9]]'
 source_type: devin_changelog
-theme: collaboration
+theme: safety-privacy
 title: 'Microsoft Teams: Approve Network Access from the Card'
 type: change
 ---
@@ -62,7 +63,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # Microsoft Teams: Approve Network Access from the Card
 
-**Devin** · 2026-09-25 · [[Themes/collaboration|Collaboration]] · Launch · [Official source](https://docs.devin.ai/release-notes/2026) · from [[Releases/Devin/devin-2026-09-25-2026-09-25-5a45f4f9|Devin updates — 2026-09-25]]
+**Devin** · 2026-09-25 · [[Themes/safety-privacy|Safety and Privacy]] · Launch · [Official source](https://docs.devin.ai/release-notes/2026) · from [[Releases/Devin/devin-2026-09-25-2026-09-25-5a45f4f9|Devin updates — 2026-09-25]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -110,16 +113,16 @@ type: change
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Collaboration
+## Nearby in Safety and Privacy
 
-- Earlier: 2026-09-25 · Codex CLI · [[Changes/Codex CLI/2026-09-25-47411-apply-shared-network-policy-throughout-embedded-codex-startup-acrognale-oa|♯47411 Apply shared network policy throughout embedded Codex startup @acrognale-oai]]
-- Later: 2026-09-28 · Claude Code · [[Changes/Claude Code/2026-09-28-2-collaboration-changes-in-v2-1-284|2 Collaboration changes in v2.1.284]]
+- Earlier: 2026-09-25 · Codex CLI · [[Changes/Codex CLI/2026-09-25-2-safety-and-privacy-changes-in-rust-v0-157-0|2 Safety and Privacy changes in rust-v0.157.0]]
+- Later: 2026-09-25 · Lovable · [[Changes/Lovable/2026-09-25-account-settings-have-moved-to-their-own-dialog|Account settings have moved to their own dialog]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: df54f9aeeeebfbf6f6328ff5f02fb0c1649694665e6a63fdc94e1d20194807b5
+machine_hash: c279c1010e2d8dbcf989d13ec41d4ea4f11387124ca0faea53ae7dc133d26b93
 product: devin
 product_name: Devin
 record:
@@ -63,6 +63,8 @@ type: change
 # File Tree, Smart Diffs, and Open in Editor in the PR Tab
 
 **Devin** · 2026-09-21 · [[Themes/editor-experience|Editor Experience]] · Launch · [Official source](https://docs.devin.ai/release-notes/2026) · from [[Releases/Devin/devin-2026-09-21-2026-09-21-6d2d4d80|Devin updates — 2026-09-21]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -80,7 +82,7 @@ type: change
 - [[Changes/Devin/2026-09-21-devin-review-for-bitbucket-data-center|Devin Review for Bitbucket Data Center]] · Developer Workflow
 - [[Changes/Devin/2026-09-21-google-workspace-mcps-through-plugins|Google Workspace MCPs Through Plugins]] · Apps and Integrations
 - [[Changes/Devin/2026-09-21-npx-devin-review-cli-retired|npx devin-review CLI Retired]] · Editor Experience
-- [[Changes/Devin/2026-09-21-shell-command-durations-in-the-worklog|Shell Command Durations in the Worklog]] · Agent Mode
+- [[Changes/Devin/2026-09-21-shell-command-durations-in-the-worklog|Shell Command Durations in the Worklog]] · Developer Workflow
 - [[Changes/Devin/2026-09-21-personal-mcp-servers-are-private|Personal MCP Servers Are Private]] · Apps and Integrations
 - [[Changes/Devin/2026-09-21-azure-devops-improvements|Azure DevOps Improvements]] · Developer Workflow
 - [[Changes/Devin/2026-09-21-rotate-bitbucket-data-center-tokens|Rotate Bitbucket Data Center Tokens]] · Context Window
@@ -100,7 +102,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: cf39a39a0e22400ac216782cf84ff5c57268580eea5ea6b0049f5761a635340f
+machine_hash: 40bc12eeb2eefc7aca8b2a5c090efb707e6c92169a39f9040132224115f42fbe
 product: cursor
 product_name: Cursor
 record:
@@ -71,6 +71,8 @@ type: change
 # A better flow for getting CMD-k to produce code with no linter errors…
 
 **Cursor** · 2023-07-19 · [[Themes/editor-experience|Editor Experience]] · [Official source](https://cursor.com/changelog/0-2-49) · from [[Releases/Cursor/cursor-2023-07-19-0-2-49-https-cursor-com-changelog-0-2-49-69872598|Advanced context for codebase-wide chat]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -97,7 +99,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

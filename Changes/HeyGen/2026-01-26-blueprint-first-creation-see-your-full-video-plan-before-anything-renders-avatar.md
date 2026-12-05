@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 0b11006f5bd0dc136658b4fc47dda0e8d42765c06a644edffe3b67c5289fe050
+machine_hash: 2a4cf63f73b379ba3c8f427e4181375592bc615a1265d873de038c10d874de6b
 product: heygen
 product_name: HeyGen
 record:
@@ -60,6 +60,8 @@ type: change
 # Blueprint-first creation See your full video plan before anything renders—avatar…
 
 **HeyGen** · 2026-01-26 · [[Themes/voice|Voice and Audio]] · [Official source](https://heygen.noticeable.news/publications/introducing-our-new-video-agent) · from [[Releases/HeyGen/heygen-2026-01-26-https-heygen-noticeable-news-publications-introducing-our-new-vi-0688891b|Introducing our new Video Agent]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,7 +89,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

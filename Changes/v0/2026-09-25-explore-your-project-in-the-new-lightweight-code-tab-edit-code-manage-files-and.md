@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: afbc5637e45c44e23dde2829f9b57abbc9a353ede943323d608821a306473cb3
+machine_hash: c47eae89edca90e5e8756c79ad78f7bc5e154fb903570d37ffdb05190eacf4dc
 product: v0
 product_name: v0
 record:
@@ -72,6 +72,8 @@ type: change
 # New Code Viewer
 
 **v0** · 2026-09-25 · [[Themes/context-window|Context Window]] · [Official source](https://v0.app/changelog#2026-09-25-code-viewer) · from [[Releases/v0/v0-2026-09-25-2026-09-25-code-viewer-93a0395d|New Code Viewer]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -94,7 +96,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

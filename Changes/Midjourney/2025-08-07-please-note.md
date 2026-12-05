@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: pricing
-machine_hash: 6f4d3f1b6a0b37bc3c4dafb424176a55bba819cd2c427ee3cc1dff46b474626b
+machine_hash: e763016433c0f4a3b3c68ba1ee9fc37f5fb2918d7f9456017a436e0fdc0c7576
 product: midjourney
 product_name: Midjourney
 record:
@@ -61,6 +61,8 @@ type: change
 # Please note
 
 **Midjourney** · 2025-08-07 · [[Themes/pricing-model|Pricing Model]] · Pricing · [Official source](https://updates.midjourney.com/hd-mode-for-video/) · from [[Releases/Midjourney/midjourney-2025-08-07-https-updates-midjourney-com-hd-mode-for-video-7961c4e5|HD mode for video]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,7 +89,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

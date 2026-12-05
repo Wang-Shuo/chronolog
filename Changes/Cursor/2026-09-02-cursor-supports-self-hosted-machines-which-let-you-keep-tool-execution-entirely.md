@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: a0a937256773973a14abbdc1e04b094e8ff177084fad648db144d8bd9cf5a2b9
+machine_hash: bd3a4456c0197c1540016a60f2037bc2a3221b813eac8e3f0fe3d19aa3fa35ba
 product: cursor
 product_name: Cursor
 record:
@@ -61,6 +61,8 @@ type: change
 # Cursor supports self-hosted machines, which let you keep tool execution entirely…
 
 **Cursor** · 2026-09-02 · [[Themes/agent-mode|Agent Mode]] · [Official source](https://cursor.com/changelog/self-hosted-machines) · from [[Releases/Cursor/cursor-2026-09-02-self-hosted-machines-https-cursor-com-changelog-self-hosted-mach-28f9f33e|Self-hosted machines]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -88,7 +90,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

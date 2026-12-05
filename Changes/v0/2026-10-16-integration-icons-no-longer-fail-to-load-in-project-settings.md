@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: a9b8655e420f0c1be8237cdbf3defd3d76564836efb1ee787cbe819877f6a4e3
+machine_hash: 40e6acb78502330a6fe9db8dcca6af95bfded555e5679f33fab1d0c91457532e
 product: v0
 product_name: v0
 record:
@@ -43,8 +43,7 @@ record:
   title: Integration icons no longer fail to load in project settings
   type: change
 related_changes:
-- '[[Changes/OpenClaw/2026-10-16-maintenance-warnings-completed-plugin-upgrades-stop-leaving-stale-unfinished-war|Maintenance
-  warnings]]'
+- '[[Changes/Lovable/2026-10-16-connect-your-app-to-pledge|Connect your app to Pledge]]'
 - '[[Changes/Raycast/2026-10-16-ai-chat-made-mention-labels-clearer-by-distinguishing-skills-and-mcp-tools|AI
   Chat : Made mention labels clearer by distinguishing skills and MCP tools]]'
 - '[[Changes/Raycast/2026-10-16-ai-chat-made-mention-labels-clearer-by-distinguishing-skills-and-mcp-tools-a49be1|AI
@@ -60,6 +59,8 @@ type: change
 # Integration icons no longer fail to load in project settings
 
 **v0** · 2026-10-16 · [[Themes/apps-integrations|Apps and Integrations]] · [Official source](https://v0.app/changelog#2026-10-16) · from [[Releases/v0/v0-2026-10-16-2026-10-16-3443a38d|Downloads in the Code tab, new iOS pickers, and preview fixes]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -73,7 +74,7 @@ type: change
 
 - [[Changes/v0/2026-10-16-2-interface-experience-changes-in-downloads-in-the-code-tab-new-ios|2 Interface Experience changes in Downloads in the Code tab, new iOS…]] · Interface Experience
 - [[Changes/v0/2026-10-16-large-files-that-cannot-be-previewed-can-be-downloaded-from-the-code-tab-which-s|Large files that cannot be previewed can be downloaded from the Code tab…]] · Editor Experience
-- [[Changes/v0/2026-10-16-team-avatar-changes-show-immediately-in-the-scope-switcher-instead-of-a-cached-i|Team avatar changes show immediately in the scope switcher instead of a cached image]] · Collaboration
+- [[Changes/v0/2026-10-16-team-avatar-changes-show-immediately-in-the-scope-switcher-instead-of-a-cached-i|Team avatar changes show immediately in the scope switcher instead of a cached image]] · Interface Experience
 - [[Changes/v0/2026-10-16-members-with-a-scheduled-ending-or-cancelled-premium-subscription-keep-their-rem|Members with a scheduled-ending or cancelled Premium subscription keep…]] · Pricing Model
 - [[Changes/v0/2026-10-16-gemini-4-requests-no-longer-fail-when-run-at-higher-effort-levels|Gemini 4 requests no longer fail when run at higher effort levels]] · Model Support
 - [[Changes/v0/2026-10-16-polished-the-design-mode-canvas-toolbar-and-panel-with-crisper-selection-real-fo|Polished the Design Mode canvas, toolbar, and panel, with crisper selection, real…]] · Files and Data
@@ -90,7 +91,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

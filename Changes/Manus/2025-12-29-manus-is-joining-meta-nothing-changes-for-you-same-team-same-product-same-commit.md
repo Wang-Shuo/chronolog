@@ -1,24 +1,14 @@
 ---
 card_id: manus-2025-12-29-dfc79e
 date: '2025-12-29'
-description: 'Manus · 2025-12-29 · Agent Mode: Manus is joining Meta. Nothing changes
+description: 'Manus · 2025-12-29 · Other changes: Manus is joining Meta. Nothing changes
   for you — same team, same product, same commitment. We''re now better positioned
   to…'
-diffusion:
-  first_in_tracked: '[[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents,
-    new docs]]'
-  inference: No adoption, equivalence, or causation claim.
-  lag_days: 907
-  relation: same-theme-chronology
-  role: later-observed
-  scope: tracked-products-only
-  theme: agent-mode
-  tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: bc36ffee28927ad4b86976dbf2697feabd20d957b7def1376495f1e71f506bf3
+machine_hash: 18053c285f0724e85bfdceaccab114472de2899ae6c6c13db5ad0a636eae29e0
 product: manus
 product_name: Manus
 record:
@@ -41,18 +31,19 @@ record:
   slug: manus-is-joining-meta-nothing-changes-for-you-same-team-same-product-same-commit
   source_release: manus-2025-12-29-6vamfuvwyxuprznmbzgcp7-f17047a9
   source_type: manus_changelog
-  theme: agent-mode
+  theme: uncategorized
+  theme_resolution: evidence-bound-semantic-review-v1
+  theme_review:
+    rationale: A company acquisition does not announce an agent execution capability.
+    reviewed_on: '2026-11-10'
+    reviewer: Codex · archived-evidence semantic review
+    source_sha256: 46daae5960bf2fc9ea8649312fb74402eef3b8f27767fbbcebcc9221aa539f59
+    theme: uncategorized
   title: Manus's next step
   type: change
-related_changes:
-- '[[Changes/Gemini CLI/2025-12-22-send-the-model-and-cli-version-with-the-user-agent-by-gundermanc-in-https-github|Send
-  the model and CLI version with the user agent]]'
-- '[[Changes/Lovable/2025-12-23-tasks|Tasks]]'
-- '[[Changes/Dify/2025-12-25-2-agent-mode-changes-in-1-11-2|2 Agent Mode changes in
-  1.11.2]]'
 source_release: '[[Releases/Manus/manus-2025-12-29-6vamfuvwyxuprznmbzgcp7-f17047a9|manus-2025-12-29-6vamfuvwyxuprznmbzgcp7-f17047a9]]'
 source_type: manus_changelog
-theme: agent-mode
+theme: uncategorized
 title: Manus's next step
 type: change
 ---
@@ -60,7 +51,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # Manus's next step
 
-**Manus** · 2025-12-29 · [[Themes/agent-mode|Agent Mode]] · [Official source](https://manus.im/blog/manus-joins-meta-for-next-era-of-innovation) · from [[Releases/Manus/manus-2025-12-29-6vamfuvwyxuprznmbzgcp7-f17047a9|Manus's next step]]
+**Manus** · 2025-12-29 · Other changes · [Official source](https://manus.im/blog/manus-joins-meta-for-next-era-of-innovation) · from [[Releases/Manus/manus-2025-12-29-6vamfuvwyxuprznmbzgcp7-f17047a9|Manus's next step]]
+
+Theme classification reviewed: 2026-11-10 · Codex · archived-evidence semantic review. This is not a capability launch-date review.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -74,16 +67,11 @@ type: change
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Agent Mode
 
-- Earlier: 2025-12-25 · Dify · [[Changes/Dify/2025-12-25-2-agent-mode-changes-in-1-11-2|2 Agent Mode changes in 1.11.2]]
-- Later: 2025-12-30 · OpenCode · [[Changes/OpenCode/2025-12-30-desktop-more-defensive-agent-access-in-desktop-application|Desktop More defensive agent access in desktop application]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
-## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

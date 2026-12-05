@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 8c6f93bedc2b98a0938cc5cf8cbf7e89eaf83454a53e1ddcb8c49dd4b9b351d4
+machine_hash: c831abbc9f72c155f69f68fca34f59e8cbbe81ea76907e65af442aa2375f5566
 product: descript
 product_name: Descript
 record:
@@ -48,8 +48,8 @@ record:
   title: Word Gap toolbar control
   type: change
 related_changes:
-- '[[Changes/Raycast/2021-08-25-the-configure-command-action-panel-item-on-the-root-search-will-now-always-take|The
-  Configure Command action panel item ( ⌘ ⇧ , ) on the root search will now always…]]'
+- '[[Changes/Notion/2021-08-10-buttons-across-the-notion-interface-can-now-be-highlighted-with-the-tab-key-and|Buttons
+  across the Notion interface can now be highlighted with the tab key…]]'
 - '[[Changes/Notion/2021-09-08-better-url-properties-in-databases|Better URL properties
   in databases]]'
 - '[[Changes/Raycast/2021-09-10-scripts-invalid-script-encoding-is-now-detected-by-raycast-letting-the-user-re-e|Scripts
@@ -65,6 +65,8 @@ type: change
 # Word Gap toolbar control
 
 **Descript** · 2021-09-21 · [[Themes/editor-experience|Editor Experience]] · Launch · [Official source](https://feedback.descript.com/changelog/version-23-release) · from [[Releases/Descript/descript-2021-09-21-6390c9c94a4a0d64fa5646cc-3e2ec472|Version 23 Release]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -92,7 +94,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

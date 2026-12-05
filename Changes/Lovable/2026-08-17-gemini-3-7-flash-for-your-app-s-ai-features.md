@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 5d629c23eb8ac93840c258856dc2182c71c3edeebc7be054ab426127e3bc2b1e
+machine_hash: 6b141560d09c3d5e20c581bb5496a88141c8a4957f4727943cc94ba999a768ff
 product: lovable
 product_name: Lovable
 record:
@@ -50,8 +50,8 @@ record:
   title: Gemini 3.7 Flash for your app's AI features
   type: change
 related_changes:
-- '[[Changes/Notion/2026-08-14-no-more-guessing-which-model-to-use|Model selection,
-  simplified]]'
+- '[[Changes/Ollama/2026-08-14-this-release-adds-the-support-of-qwen-3-8-27b-https-ollama-com-library-qwen3-8-q|Ollama
+  adds the support of Qwen 3.8 27B((source link)]]'
 - '[[Changes/Ollama/2026-08-15-llm-transcode-webp-images-for-llama-server|llm: transcode
   WebP images for llama-server]]'
 - '[[Changes/Claude Code/2026-08-17-2-model-support-changes-in-v2-1-234|2 Model Support
@@ -67,6 +67,8 @@ type: change
 # Gemini 3.7 Flash for your app's AI features
 
 **Lovable** · 2026-08-17 · [[Themes/model-support|Model Support]] · Launch · [Official source](https://docs.lovable.dev/changelog) · from [[Releases/Lovable/lovable-2026-08-17-2026-08-17-6196d42b|Lovable updates — 2026-08-17]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -78,12 +80,12 @@ type: change
 <!-- chronolog:begin region="context" -->
 ## Also in this release
 
-- [[Changes/Lovable/2026-08-17-improved-validation-for-attachment-uploads|Improved validation for attachment uploads]] · Context Window
+- [[Changes/Lovable/2026-08-17-improved-validation-for-attachment-uploads|Improved validation for attachment uploads]] · Enterprise and Administration
 - [[Changes/Lovable/2026-08-17-workspace-insights-is-now-security-insights|Workspace insights is now Security insights]] · Safety and Privacy
 - [[Changes/Lovable/2026-08-17-trust-center-is-now-disabled-by-default|Trust center is now disabled by default]] · Enterprise and Administration
-- [[Changes/Lovable/2026-08-17-improved-image-viewer|Improved image viewer]] · Context Window
 - [[Changes/Lovable/2026-08-17-credit-check-ins-for-long-running-messages-beta|Credit check-ins for long-running messages (beta)]] · Pricing Model
-- [[Changes/Lovable/2026-08-17-copy-a-project-link-in-the-mobile-and-desktop-apps|Copy a project link in the mobile and desktop apps]] · Mobile and Desktop
+- [[Changes/Lovable/2026-08-17-copy-a-project-link-in-the-mobile-and-desktop-apps|Copy a project link in the mobile and desktop apps]] · Interface Experience
+- [[Changes/Lovable/2026-08-17-improved-image-viewer|Improved image viewer]] · Other changes
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
@@ -96,7 +98,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

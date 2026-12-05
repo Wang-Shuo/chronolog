@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 34ea5e844f1b5ef1aef1c62e7c60ee33628c2d4cc21d5d26ea916b6b1cffb1c9
+machine_hash: 368c1ab7bb6f2386edc42c402523333b249260a3fc28ee04b4c7896a35d5cb48
 product: openhands
 product_name: OpenHands
 record:
@@ -51,10 +51,10 @@ record:
   title: 'test: cover conversation context menu'
   type: change
 related_changes:
+- '[[Changes/Claude Code/2026-09-15-added-x-claude-code-request-class-x-claude-code-agent-type-x-claude-code-prev-to|Added
+  x-claude-code-request-class, x-claude-code-agent-type…]]'
 - '[[Changes/Notion/2026-09-15-run-a-skill-the-moment-you-need-it|Run a skill the
   moment you need it]]'
-- '[[Changes/Runway/2026-09-15-you-can-now-mention-agent-directly-in-comments-on-any-asset-page-collaborate-and|Agent
-  in Asset Comments]]'
 - '[[Changes/GitHub Copilot CLI/2026-09-16-3-context-window-changes-in-v1-0-85|3 Context
   Window changes in v1.0.85]]'
 source_release: '[[Releases/OpenHands/openhands-2026-09-16-v1-19-0-github-390206611-a05af427|openhands-2026-09-16-v1-19-0-github-390206611-a05af427]]'
@@ -68,6 +68,8 @@ type: change
 # test: cover conversation context menu
 
 **OpenHands** · 2026-09-16 · [[Themes/context-window|Context Window]] · [Official source](https://github.com/OpenHands/OpenHands/releases/tag/v1.19.0) · from [[Releases/OpenHands/openhands-2026-09-16-v1-19-0-github-390206611-a05af427|v1.19.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -103,7 +105,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

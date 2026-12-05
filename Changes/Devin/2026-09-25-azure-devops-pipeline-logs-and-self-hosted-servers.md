@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 8374610d14908da3653862c28224c52ac10b8dcedd8719720f2d18f33e81b02f
+machine_hash: 4f86244984c6a37a450ef29cb2acf9af66456d3254dea9cb71291a7e3e05265e
 product: devin
 product_name: Devin
 record:
@@ -71,6 +71,8 @@ type: change
 # Azure DevOps: Pipeline Logs and Self-Hosted Servers
 
 **Devin** · 2026-09-25 · [[Themes/developer-workflow|Developer Workflow]] · Launch · [Official source](https://docs.devin.ai/release-notes/2026) · from [[Releases/Devin/devin-2026-09-25-2026-09-25-5a45f4f9|Devin updates — 2026-09-25]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -112,7 +114,7 @@ type: change
 - [[Changes/Devin/2026-09-25-view-preferences-follow-you-across-devices|View Preferences Follow You Across Devices]] · Interface Experience
 - [[Changes/Devin/2026-09-25-enterprise-plugins-settings-page|Enterprise Plugins Settings Page]] · Apps and Integrations
 - [[Changes/Devin/2026-09-25-pr-link-hover-card-opens-the-owning-session|PR Link Hover Card Opens the Owning Session]] · Apps and Integrations
-- [[Changes/Devin/2026-09-25-microsoft-teams-approve-network-access-from-the-card|Microsoft Teams: Approve Network Access from the Card]] · Collaboration
+- [[Changes/Devin/2026-09-25-microsoft-teams-approve-network-access-from-the-card|Microsoft Teams: Approve Network Access from the Card]] · Safety and Privacy
 - [[Changes/Devin/2026-09-25-child-sessions-start-with-their-parent-s-context|Child Sessions Start with Their Parent's Context]] · Context Window
 - [[Changes/Devin/2026-09-25-devin-can-target-a-specific-uploaded-plugin|Devin Can Target a Specific Uploaded Plugin]] · Apps and Integrations
 <!-- chronolog:end -->
@@ -127,7 +129,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
+- Earliest classified record in the tracked set (unreviewed): 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

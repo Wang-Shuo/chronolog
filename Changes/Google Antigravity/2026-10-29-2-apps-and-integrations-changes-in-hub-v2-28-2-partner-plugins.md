@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 37356bb61dec3bd9a1b6a21f118deda58214fbc701fb8dc1000d81923c69e719
+machine_hash: 06ad83e78d4ca16577cca3f38a11e788056f5f5d933255973afa38091f7c193e
 product: google-antigravity
 product_name: Google Antigravity
 record:
@@ -47,10 +47,10 @@ record:
   title: 2 Apps and Integrations changes in HUB v2.28.2 — Partner plugins…
   type: change
 related_changes:
-- '[[Changes/Kimi Code/2026-10-28-reconnect-workspace-mcp-servers-automatically-with-backoff-when-the-initial-conn|Reconnect
-  workspace MCP servers automatically with backoff when the initial…]]'
 - '[[Changes/Suno/2026-10-28-connect-suno-to-claude-chatgpt-claude-code-and-other-mcp-clients-then-create-mus|Connect
   Suno to Claude, ChatGPT, Claude Code and other MCP clients, then create…]]'
+- '[[Changes/Superwhisper/2026-10-28-muffle-now-works-alongside-finetune-and-soundsource-and-steps-aside-for-backgrou|Muffle
+  now works alongside FineTune and SoundSource, and steps aside for Background Music]]'
 - '[[Changes/Codex CLI/2026-10-29-22-apps-and-integrations-changes-in-rust-v0-166-0|22
   Apps and Integrations changes in rust-v0.166.0]]'
 source_release: '[[Releases/Google Antigravity/google-antigravity-2026-10-29-rel-hub-2-28-2-cea25f26|google-antigravity-2026-10-29-rel-hub-2-28-2-cea25f26]]'
@@ -64,6 +64,8 @@ type: change
 # 2 Apps and Integrations changes in HUB v2.28.2 — Partner plugins…
 
 **Google Antigravity** · 2026-10-29 · [[Themes/apps-integrations|Apps and Integrations]] · Digest · [Official source](https://antigravity.google/releases?tab=hub&version=2.28.2) · from [[Releases/Google Antigravity/google-antigravity-2026-10-29-rel-hub-2-28-2-cea25f26|HUB v2.28.2 — Partner plugins in the Marketplace and plugin sign-in]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -95,7 +97,7 @@ Source: https://antigravity.google/releases?tab=hub&version=2.28.2
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

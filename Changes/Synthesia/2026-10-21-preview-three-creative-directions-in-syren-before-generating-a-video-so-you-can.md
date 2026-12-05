@@ -1,23 +1,23 @@
 ---
 card_id: synthesia-2026-10-21-e3b3b6
 date: '2026-10-21'
-description: 'Synthesia · 2026-10-21 · Music Generation: Preview three creative directions
+description: 'Synthesia · 2026-10-21 · Video Generation: Preview three creative directions
   in Syren before generating a video, so you can guide the look, avatars, and music…'
 diffusion:
-  first_in_tracked: '[[Changes/Descript/2019-12-18-makes-it-easier-to-work-with-music-at-the-top-of-a-composition|Drag
-    pinned tracks into negative time -]]'
+  first_in_tracked: '[[Changes/Descript/2020-10-21-descript-now-supports-additional-video-editing-features-to-help-you-create-profe|Descript
+    now supports additional video editing features to help you create…]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 2499
+  lag_days: 2191
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
-  theme: music-generation
+  theme: video-generation
   tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 452b359162fe6a4a3321bda3ab31b2b822d7d0221edf7544425ee47a0cce4ae7
+machine_hash: f5cd7936164657c41457b693850d7476e1002e025b8a73aef0eb8d39eb0126bf
 product: synthesia
 product_name: Synthesia
 record:
@@ -39,19 +39,23 @@ record:
   slug: preview-three-creative-directions-in-syren-before-generating-a-video-so-you-can
   source_release: synthesia-2026-10-21-https-www-synthesia-io-updates-choose-a-creative-direction-with-1887d1c1
   source_type: synthesia_changelog
-  theme: music-generation
+  theme: video-generation
+  theme_resolution: semantic-boundary-review-v1
+  theme_review:
+    rationale: Moodboards choose a video creative direction; music is one asset.
+    reviewed_on: '2026-11-10'
+    reviewer: Codex · archived-evidence semantic review
+    source_sha256: c1f058c3dd5401a80d3f40adf90e7cf63f316d0698e41d8bda7229684d1d4af0
+    theme: video-generation
   title: Choose a creative direction with Moodboards
   type: change
 related_changes:
-- '[[Changes/OpenClaw/2026-09-19-video-generation-preserves-repeated-reference-positions-so-the-same-image-can-se|Video
-  generation preserves repeated reference positions, so the same image can serve…]]'
-- '[[Changes/OpenClaw/2026-09-23-background-image-video-and-music-generation-can-complete-independently-of-the-re|Background
-  image, video, and music generation can complete independently…]]'
-- '[[Changes/Suno/2026-10-15-shareable-workspaces-share-a-library-of-songs-that-you-can-share-across-a-team-o|Shareable
-  Workspaces Share a library of songs that you can share across a team]]'
+- '[[Changes/HeyGen/2026-10-13-heygen-video-1-0-api|HeyGen Video 1.0 API]]'
+- '[[Changes/Krea/2026-10-16-flux-3-video-in-2k-and-4k|FLUX 3 Video in 2K and 4K]]'
+- '[[Changes/Krea/2026-10-17-wan-3-0-prime-for-video|Wan 3.0 Prime for video]]'
 source_release: '[[Releases/Synthesia/synthesia-2026-10-21-https-www-synthesia-io-updates-choose-a-creative-direction-with-1887d1c1|synthesia-2026-10-21-https-www-synthesia-io-updates-choose-a-creative-direction-with-1887d1c1]]'
 source_type: synthesia_changelog
-theme: music-generation
+theme: video-generation
 title: Choose a creative direction with Moodboards
 type: change
 ---
@@ -59,7 +63,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # Choose a creative direction with Moodboards
 
-**Synthesia** · 2026-10-21 · [[Themes/music-generation|Music Generation]] · [Official source](https://www.synthesia.io/updates/choose-a-creative-direction-with-moodboards) · from [[Releases/Synthesia/synthesia-2026-10-21-https-www-synthesia-io-updates-choose-a-creative-direction-with-1887d1c1|Choose a creative direction with Moodboards]]
+**Synthesia** · 2026-10-21 · [[Themes/video-generation|Video Generation]] · [Official source](https://www.synthesia.io/updates/choose-a-creative-direction-with-moodboards) · from [[Releases/Synthesia/synthesia-2026-10-21-https-www-synthesia-io-updates-choose-a-creative-direction-with-1887d1c1|Choose a creative direction with Moodboards]]
+
+Theme classification reviewed: 2026-11-10 · Codex · archived-evidence semantic review. This is not a capability launch-date review.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -73,16 +79,16 @@ type: change
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Music Generation
+## Nearby in Video Generation
 
-- Earlier: 2026-10-15 · Suno · [[Changes/Suno/2026-10-15-shareable-workspaces-share-a-library-of-songs-that-you-can-share-across-a-team-o|Shareable Workspaces Share a library of songs that you can share across a team]]
-- Later: 2026-10-23 · Suno · [[Changes/Suno/2026-10-23-iphone-duo-support-new-phone-same-suno-the-app-is-now-built-to-fit-the-iphone-du|Updates for Suno on iOS]]
+- Earlier: 2026-10-17 · Krea · [[Changes/Krea/2026-10-17-wan-3-0-prime-for-video|Wan 3.0 Prime for video]]
+- Later: 2026-10-22 · Qoder · [[Changes/Qoder/2026-10-22-video-generation-and-preview-generate-videos-through-conversation-check-their-st|Video generation and preview]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-12-18 · Descript · [[Changes/Descript/2019-12-18-makes-it-easier-to-work-with-music-at-the-top-of-a-composition|Drag pinned tracks into negative time -]]
+- Earliest classified record in the tracked set (unreviewed): 2020-10-21 · Descript · [[Changes/Descript/2020-10-21-descript-now-supports-additional-video-editing-features-to-help-you-create-profe|Descript now supports additional video editing features to help you create…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

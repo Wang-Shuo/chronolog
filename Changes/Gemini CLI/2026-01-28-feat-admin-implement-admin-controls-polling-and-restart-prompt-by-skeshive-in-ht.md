@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: a2352c95184ec182c5bd258d4314766a23a723f83bb8ca2c145033b888d0a040
+machine_hash: 219243255f65366bd4336acd0d95a70e8812b660e34fd6cf1c09b38f387f6ef1
 product: gemini-cli
 product_name: Gemini CLI
 record:
@@ -58,6 +58,8 @@ type: change
 # feat(admin): implement admin controls polling and restart prompt
 
 **Gemini CLI** · 2026-01-28 · [[Themes/enterprise-admin|Enterprise and Administration]] · [Official source](https://github.com/google-gemini/gemini-cli/releases/tag/v0.26.0) · from [[Releases/Gemini CLI/gemini-cli-2026-01-28-v0-26-0-github-280517876-a39d31c9|Release v0.26.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -73,11 +75,11 @@ type: change
 - [[Changes/Gemini CLI/2026-01-28-docs-update-project-context-and-pr-creator-workflow-by-ntaylormullen-in-https-gi|docs: update project context and pr-creator workflow]] · Projects and Workspaces
 - [[Changes/Gemini CLI/2026-01-28-8-agent-mode-changes-in-v0-26-0|8 Agent Mode changes in v0.26.0]] · Agent Mode
 - [[Changes/Gemini CLI/2026-01-28-12-automation-and-scheduling-changes-in-v0-26-0|12 Automation and Scheduling changes in v0.26.0]] · Automation and Scheduling
-- [[Changes/Gemini CLI/2026-01-28-4-model-support-changes-in-v0-26-0|4 Model Support changes in v0.26.0]] · Model Support
 - [[Changes/Gemini CLI/2026-01-28-remove-missing-sidebar-item-by-chrstnb-in-https-github-com-google-gemini-gemini|Remove missing sidebar item]] · Interface Experience
 - [[Changes/Gemini CLI/2026-01-28-4-apps-and-integrations-changes-in-v0-26-0|4 Apps and Integrations changes in v0.26.0]] · Apps and Integrations
 - [[Changes/Gemini CLI/2026-01-28-feat-core-enhanced-anchored-iterative-context-compression-with-self-verification|feat(core): enhanced anchored iterative context compression with self-verification]] · Context Window
 - [[Changes/Gemini CLI/2026-01-28-3-safety-and-privacy-changes-in-v0-26-0|3 Safety and Privacy changes in v0.26.0]] · Safety and Privacy
+- [[Changes/Gemini CLI/2026-01-28-4-model-support-changes-in-v0-26-0|4 other changes in v0.26.0]] · Other changes
 - [[Changes/Gemini CLI/2026-01-28-48-other-changes-in-v0-26-0|48 other changes in v0.26.0]] · Other changes
 <!-- chronolog:end -->
 
@@ -85,13 +87,13 @@ type: change
 ## Nearby in Enterprise and Administration
 
 - Earlier: 2026-01-27 · Microsoft 365 Copilot · [[Changes/Microsoft 365 Copilot/2026-01-27-copilot-icon-visibility-in-microsoft-edge-web-microsoft-365-copilot-chat|Copilot icon visibility in Microsoft Edge Web (Microsoft 365 Copilot Chat)]]
-- Later: 2026-02-03 · Dify · [[Changes/Dify/2026-02-03-2-enterprise-and-administration-changes-in-1-12-0|2 Enterprise and Administration changes in 1.12.0]]
+- Later: 2026-01-30 · Windsurf · [[Changes/Windsurf/2026-01-30-admins-can-now-set-a-default-model-that-applies-to-all-team-members-when-they-fi|Admins can now set a default model that applies to all team members when they first…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
+- Earliest classified record in the tracked set (unreviewed): 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

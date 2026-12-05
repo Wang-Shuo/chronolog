@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 6a9c99a8965a9db56430b981cda241281613a33fdf4630e8252f805502a7fd01
+machine_hash: af01bcec98c2a5fecfc8a99f15ab1fba2649fa0ad41d826e30a0019bd88d300d
 product: descript
 product_name: Descript
 record:
@@ -60,6 +60,8 @@ type: change
 # Embed podcast metadata in file export
 
 **Descript** · 2021-08-10 · [[Themes/voice|Voice and Audio]] · Launch · [Official source](https://feedback.descript.com/changelog/version-20-release) · from [[Releases/Descript/descript-2021-08-10-6390c9ba4a4a0d64fa5644ec-d10babc5|Version 20 Release]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -89,7 +91,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

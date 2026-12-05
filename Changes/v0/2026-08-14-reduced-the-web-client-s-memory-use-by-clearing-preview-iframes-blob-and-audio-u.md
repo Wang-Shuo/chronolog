@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 88c57bd6be788f97e3b14ba811b1eb36807e0a14d435f9a7a7ac7382acf9abf4
+machine_hash: 3f3ecbcc0578d62d58b4d0dba85adced14bf2872edfc92f14901f9bc6bdd1685
 product: v0
 product_name: v0
 record:
@@ -70,6 +70,8 @@ type: change
 # Reduced the web client's memory use by clearing preview iframes, blob and audio…
 
 **v0** · 2026-08-14 · [[Themes/memory|Memory and Personalization]] · [Official source](https://v0.app/changelog#2026-08-14) · from [[Releases/v0/v0-2026-08-14-2026-08-14-e5550355|A redesigned sidebar, a richer deployment popover, and broader Usage and Activity access]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -104,7 +106,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-20 · ChatGPT · [[Changes/ChatGPT/2023-07-20-we-re-starting-to-roll-out-custom-instructions-giving-you-more-control-over-chat-37833c|Custom instructions are rolling out in beta]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-20 · ChatGPT · [[Changes/ChatGPT/2023-07-20-we-re-starting-to-roll-out-custom-instructions-giving-you-more-control-over-chat-37833c|Custom instructions are rolling out in beta]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

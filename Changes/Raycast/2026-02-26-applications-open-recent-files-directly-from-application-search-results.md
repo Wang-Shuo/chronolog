@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 59f8422b77339f84962f97f7dc92a7be55d4706b9750629470e4f7c95367157b
+machine_hash: 16343ee3b5293baa99593e8b97a49617f7bb4592aae0df47651b287a9c960de7
 product: raycast
 product_name: Raycast
 record:
@@ -58,6 +58,8 @@ type: change
 # Applications : Open recent files directly from application search results
 
 **Raycast** · 2026-02-26 · [[Themes/search-browsing|Search and Browsing]] · [Official source](https://www.raycast.com/changelog/windows/0-47) · from [[Releases/Raycast/raycast-2026-02-26-windows-0-47-1905ce6e|Raycast windows 0.47]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -85,7 +87,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-05-28 · Descript · [[Changes/Descript/2020-05-28-added-ability-to-batch-delete-ignore-search-results|Added ability to batch delete/ignore search results]]
+- Earliest classified record in the tracked set (unreviewed): 2020-05-28 · Descript · [[Changes/Descript/2020-05-28-added-ability-to-batch-delete-ignore-search-results|Added ability to batch delete/ignore search results]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

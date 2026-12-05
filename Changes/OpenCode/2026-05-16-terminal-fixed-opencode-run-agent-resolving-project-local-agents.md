@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: change
-machine_hash: 9622911bfacdfa568331b77dc234fd4fd7b1e35bec0b577712649a0bdb880c53
+machine_hash: 833c31120057c804eb13d156b224dd531174b89148041aa67d15febc4016eead
 product: opencode
 product_name: OpenCode
 record:
@@ -53,7 +53,8 @@ record:
   title: Terminal Fixed opencode run --agent resolving project-local agents
   type: change
 related_changes:
-- '[[Changes/Replit/2026-05-15-agent|Agent]]'
+- '[[Changes/OpenCode/2026-05-15-added-experimental-background-subagents-so-tasks-can-keep-running-while-you-cont|Added
+  experimental background subagents so tasks can keep running while you continue…]]'
 - '[[Changes/Superwhisper/2026-05-15-restored-missing-questions-functionality-in-claude-agent|Restored
   missing questions functionality in Claude agent]]'
 - '[[Changes/v0/2026-05-15-2-agent-mode-changes-in-claude-opus-4-7-fast-agent-browser|2
@@ -69,6 +70,8 @@ type: change
 # Terminal Fixed opencode run --agent resolving project-local agents
 
 **OpenCode** · 2026-05-16 · [[Themes/agent-mode|Agent Mode]] · [Official source](https://opencode.ai/changelog/v1.15.3) · from [[Releases/OpenCode/opencode-2026-05-16-v1-15-3-68b0bf26|v1.15.3 + 1]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -96,7 +99,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

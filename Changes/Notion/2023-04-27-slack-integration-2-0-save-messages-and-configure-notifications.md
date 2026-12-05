@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 134ab27c57080954036dbad31b9ac189785e0fcf5860d51961baf5bc591207a4
+machine_hash: 1199d6e4fb5441d45f069e7a6a288e53b9eb24aa325ed7f830aece2fca572da6
 product: notion
 product_name: Notion
 record:
@@ -52,9 +52,9 @@ record:
   title: 'Slack integration 2.0: save messages and configure notifications'
   type: change
 related_changes:
+- '[[Changes/Notion/2023-03-23-embed-content-from-2-000-apps-like-mixpanel-and-twitch|Embed
+  content from 2,000 apps like Mixpanel and Twitch]]'
 - '[[Changes/Raycast/2023-03-29-separate-window|Separate Window]]'
-- '[[Changes/Raycast/2023-03-29-root-search-parallels-apps-are-now-automatically-discovered-and-can-be-opened-in|Root
-  Search: Parallels apps are now automatically discovered and can be opened…]]'
 - '[[Changes/Descript/2023-04-17-edit-in-descript-projects-created-via-edit-in-descript-integrations-https-help-d|Edit
   in Descript]]'
 source_release: '[[Releases/Notion/notion-2023-04-27-https-www-notion-com-releases-2023-04-27-8f30da0c|notion-2023-04-27-https-www-notion-com-releases-2023-04-27-8f30da0c]]'
@@ -68,6 +68,8 @@ type: change
 # Slack integration 2.0: save messages and configure notifications
 
 **Notion** · 2023-04-27 · [[Themes/apps-integrations|Apps and Integrations]] · Launch · [Official source](https://www.notion.com/releases/2023-04-27) · from [[Releases/Notion/notion-2023-04-27-https-www-notion-com-releases-2023-04-27-8f30da0c|Notion 2.23: Slack integration 2.0 + wiki page verification]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -99,7 +101,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

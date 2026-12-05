@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 1813c711db1d26ad92d33194b3443d0af49b6b885c17d13a4e73794a478ba4fb
+machine_hash: 35e0f8cb4ccb7d7bfd7535cd9b2f6ca983346acbdd70c192257fff014426f6a5
 product: superwhisper
 product_name: Superwhisper
 record:
@@ -56,6 +56,8 @@ type: change
 # Optimized for iPhone Duo!
 
 **Superwhisper** · 2026-10-30 · [[Themes/mobile-desktop|Mobile and Desktop]] · [Official source](https://superwhisper.com/changelog?platform=ios) · from [[Releases/Superwhisper/superwhisper-2026-10-30-ios-3-0-fb62f1ec|Superwhisper iOS 3.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -74,13 +76,13 @@ type: change
 ## Nearby in Mobile and Desktop
 
 - Earlier: 2026-10-30 · OpenCode · [[Changes/OpenCode/2026-10-30-14-mobile-and-desktop-changes-in-v2-2-3|14 Mobile and Desktop changes in v2.2.3]]
-- Later: 2026-11-02 · ElevenLabs · [[Changes/ElevenLabs/2026-11-02-android-sdk|Android SDK]]
+- Later: 2026-11-03 · Open WebUI · [[Changes/Open WebUI/2026-11-03-image-drops-from-photo-apps-images-dropped-into-chats-and-channels-are-now-recog|🖼️ Image drops from photo apps. Images dropped into chats and channels are now…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

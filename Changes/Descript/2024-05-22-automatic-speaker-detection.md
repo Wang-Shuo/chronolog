@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 0f62dd1021515f93eebf0926a905e188ebc7e31fbd3a8f32824e755173139b92
+machine_hash: e1b70253adeeaaf49d7980bc2460177ffde60f37f974b2b2813d378c7145d63b
 product: descript
 product_name: Descript
 record:
@@ -69,6 +69,8 @@ type: change
 # Automatic Speaker Detection
 
 **Descript** · 2024-05-22 · [[Themes/interface-experience|Interface Experience]] · Launch · [Official source](https://feedback.descript.com/changelog/release-version-90) · from [[Releases/Descript/descript-2024-05-22-664e1fc1bcb5dd0aa5b5cead-6ab95e46|Release Version 90]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -97,7 +99,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

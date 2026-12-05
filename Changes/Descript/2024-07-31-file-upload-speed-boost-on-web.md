@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: cd1f1cea93002a99bba44824d6fd1b417f0cbfc0787df639e0c576531ee6cfd6
+machine_hash: dd4c6dfca62b673f313b1193ef72e79aa3e585a87a2ff584b307e70055a738e8
 product: descript
 product_name: Descript
 record:
@@ -74,6 +74,8 @@ type: change
 # File upload speed boost on Web
 
 **Descript** · 2024-07-31 · [[Themes/mobile-desktop|Mobile and Desktop]] · Launch · [Official source](https://feedback.descript.com/changelog/release-version-95) · from [[Releases/Descript/descript-2024-07-31-66a9024dc946150601c712a1-ebef7dcf|Release Version 95]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -92,13 +94,13 @@ type: change
 ## Nearby in Mobile and Desktop
 
 - Earlier: 2024-07-30 · Ollama · [[Changes/Ollama/2024-07-30-ollama-on-windows-will-now-show-better-error-messages-if-required-files-are-miss|Ollama on Windows will now show better error messages if required files are missing]]
-- Later: 2024-08-14 · Descript · [[Changes/Descript/2024-08-14-flatten-tracks-on-web-and-desktop-preview|Flatten Tracks on Web and Desktop preview]]
+- Later: 2024-08-14 · Open WebUI · [[Changes/Open WebUI/2024-08-14-haptic-feedback-on-support-devices-android-devices-now-support-haptic-feedback-f|🤳 Haptic Feedback on Support Devices]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

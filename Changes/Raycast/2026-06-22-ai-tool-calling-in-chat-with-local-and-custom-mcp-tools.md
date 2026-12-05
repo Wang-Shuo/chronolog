@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 3e99a2eeb08814d12faa80c6166fc13a66ff79d2a0a987917024ac7a132df722
+machine_hash: ed3df1108d1579e6fcecfb2667d8c04379397b3427a42655d2b7069eddd20cc8
 product: raycast
 product_name: Raycast
 record:
@@ -57,6 +57,8 @@ type: change
 # AI: Tool calling in chat with local and custom MCP tools
 
 **Raycast** · 2026-06-22 · [[Themes/apps-integrations|Apps and Integrations]] · [Official source](https://www.raycast.com/changelog/ios/1-3-0) · from [[Releases/Raycast/raycast-2026-06-22-ios-1-3-0-c09bfcce|Raycast ios 1.3.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -85,7 +87,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 0c83c93d7ce2bff83b204ceca26088709b815ea8eb89ea829d21984b6abc7990
+machine_hash: 747cab45afaca5f52e13ab8d8c2e7c2685ffa3bca9ad0efee7e4785e9c3f4fe8
 product: openhands
 product_name: OpenHands
 record:
@@ -58,6 +58,8 @@ type: change
 # 2 Apps and Integrations changes in 1.9.1
 
 **OpenHands** · 2026-07-07 · [[Themes/apps-integrations|Apps and Integrations]] · Digest · [Official source](https://github.com/OpenHands/OpenHands/releases/tag/1.9.1) · from [[Releases/OpenHands/openhands-2026-07-07-1-9-1-github-350590509-fb4f817d|1.9.1]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,7 +89,7 @@ Source: https://github.com/OpenHands/OpenHands/releases/tag/1.9.1
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

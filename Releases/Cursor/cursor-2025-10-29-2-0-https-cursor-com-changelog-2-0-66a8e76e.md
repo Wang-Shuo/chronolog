@@ -2,8 +2,9 @@
 changes_count: 22
 date: '2025-10-29'
 description: 'Cursor release New Coding Model and Agent Interface on 2025-10-29: 22
-  tracked changes across Agent Mode, Collaboration, Enterprise and Administration…'
-machine_hash: 127e1185b774ec8a6eeb6283b2cfb6223162326b73b8fd8a059bfb49b950344a
+  tracked changes across Agent Mode, Enterprise and Administration, Collaboration,
+  Context…'
+machine_hash: 0a251576fe25a16f61c5e455f69634adbd1b7a1e624aad521a29a3e0fd10ba2b
 product: cursor
 product_name: Cursor
 record:
@@ -61,7 +62,7 @@ Tracked 22 cards from 35 candidate lines.
 - [[Changes/Cursor/2025-10-29-plan-mode-in-background|Plan Mode in Background]] · Model Support · Launch
 - [[Changes/Cursor/2025-10-29-hooks-cloud-distribution|Hooks: Cloud Distribution]] · Enterprise and Administration · Launch
 - [[Changes/Cursor/2025-10-29-multi-agents-bb4f56|Multi-Agents]] · Agent Mode · Launch
-- [[Changes/Cursor/2025-10-29-team-commands|Team Commands]] · Collaboration · Launch
+- [[Changes/Cursor/2025-10-29-team-commands|Team Commands]] · Context Window · Launch
 - [[Changes/Cursor/2025-10-29-improved-prompt-ui|Improved Prompt UI]] · Context Window
 - [[Changes/Cursor/2025-10-29-sandboxed-terminals-admin-controls|Sandboxed Terminals: Admin Controls]] · Enterprise and Administration · Launch
 - [[Changes/Cursor/2025-10-29-notepads-have-been-deprecated|Notepads have been deprecated]] · Other changes · Policy

@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 3ae3336d6975c73acc7620482bbbf9828749dec406a4574a32297177d5f9098a
+machine_hash: d39f181a754484ae65ec799ad2c631f805abb99a9690be8c85490c9fcb6c8c9f
 product: microsoft-365-copilot
 product_name: Microsoft 365 Copilot
 record:
@@ -46,8 +46,8 @@ record:
   title: ServiceNow connectors support role-based permissions…
   type: change
 related_changes:
-- '[[Changes/Lovable/2026-08-10-agent-integrations-for-workspace-published-apps|Agent
-  integrations for workspace-published apps]]'
+- '[[Changes/GitHub Copilot CLI/2026-08-10-3-apps-and-integrations-changes-in-v1-0-79|3
+  Apps and Integrations changes in v1.0.79]]'
 - '[[Changes/Lovable/2026-08-10-connect-mcp-servers-from-a-registry|Connect MCP servers
   from a registry]]'
 - '[[Changes/Claude Code/2026-08-11-2-apps-and-integrations-changes-in-v2-1-228|2
@@ -63,6 +63,8 @@ type: change
 # ServiceNow connectors support role-based permissions…
 
 **Microsoft 365 Copilot** · 2026-08-11 · [[Themes/apps-integrations|Apps and Integrations]] · Launch · [Official source](https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes#august-11-2026) · from [[Releases/Microsoft 365 Copilot/microsoft-365-copilot-2026-08-11-2026-08-11-f4ffa740|Microsoft 365 Copilot updates — 2026-08-11]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -81,7 +83,7 @@ type: change
 - [[Changes/Microsoft 365 Copilot/2026-08-11-outlook-prepare-for-meetings-with-copilot-in-classic-outlook-for-windows-windows|Outlook: Prepare for meetings with Copilot in classic Outlook for Windows…]] · Mobile and Desktop
 - [[Changes/Microsoft 365 Copilot/2026-08-11-planner-agent-in-group-based-basic-plans-windows-mac-web-microsoft-365-copilot|Planner Agent in group-based basic plans Windows, Mac, Web (Microsoft 365 Copilot)]] · Agent Mode
 - [[Changes/Microsoft 365 Copilot/2026-08-11-copilot-uses-enterprise-assets-hosted-on-adobe-experience-manager-when-creating-b17716|Copilot uses enterprise assets hosted on Adobe Experience Manager when creating…]] · Presentation Creation
-- [[Changes/Microsoft 365 Copilot/2026-08-11-sharepoint-authoritative-sites-windows-web-microsoft-365-sharepoint|SharePoint: Authoritative Sites Windows, Web (Microsoft 365 SharePoint)]] · Editor Experience
+- [[Changes/Microsoft 365 Copilot/2026-08-11-sharepoint-authoritative-sites-windows-web-microsoft-365-sharepoint|SharePoint: Authoritative Sites Windows, Web (Microsoft 365 SharePoint)]] · Search and Browsing
 - [[Changes/Microsoft 365 Copilot/2026-08-11-reference-web-sources-when-creating-a-presentation-with-copilot-in-powerpoint-we|Reference web sources when creating a presentation with Copilot in PowerPoint Web…]] · Presentation Creation
 - [[Changes/Microsoft 365 Copilot/2026-08-11-create-a-presentation-with-copilot-in-powerpoint-directly-from-the-powerpoint-we|Create a presentation with Copilot in PowerPoint directly from the PowerPoint Web…]] · Presentation Creation
 - [[Changes/Microsoft 365 Copilot/2026-08-11-choose-anthropic-models-when-editing-with-copilot-in-word-web-word|Choose Anthropic models when editing with Copilot in Word Web (Word)]] · Model Support
@@ -97,7 +99,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

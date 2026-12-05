@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 6af75caa0429826a7346451f17991bced4bdf9ddfef0824d0be1d3aa7d2dd1ac
+machine_hash: c0db57ebec26c21d7a2de30e065eb5d6f6032d5ea3152488fd7cffe8c41ad0a0
 product: dify
 product_name: Dify
 record:
@@ -58,6 +58,8 @@ type: change
 # Add data clean schedule
 
 **Dify** · 2024-01-02 · [[Themes/automation-scheduling|Automation and Scheduling]] · [Official source](https://github.com/langgenius/dify/releases/tag/0.4.0) · from [[Releases/Dify/dify-2024-01-02-0-4-0-github-135559615-949bf14a|v0.4.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,7 +89,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-change-gain-with-volume-automation|Change gain, with volume automation]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-change-gain-with-volume-automation|Change gain, with volume automation]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 7c3156c7cec0631dc50323cae2bc4244fd696bc3fa026cbf254d3255e22a531e
+machine_hash: 92b54275144451e064aa034f5f709c3e4220f241a96810e65ca3ddffc4c8a882
 product: opencode
 product_name: OpenCode
 record:
@@ -44,10 +44,10 @@ record:
   title: 3 Developer Workflow changes in v1.2.18
   type: change
 related_changes:
-- '[[Changes/Codex CLI/2026-03-05-7-developer-workflow-changes-in-rust-v0-110-0|7
-  Developer Workflow changes in rust-v0.110.0]]'
 - '[[Changes/Codex CLI/2026-03-05-13504-preserve-persisted-thread-git-info-in-resume-joeytrasatti-openai|♯13504
   Preserve persisted thread git info in resume @joeytrasatti-openai]]'
+- '[[Changes/GitHub Copilot CLI/2026-03-05-session-usage-metrics-requests-tokens-code-changes-are-now-persisted-to-events-j|Session
+  usage metrics (requests, tokens, code changes) are now persisted…]]'
 - '[[Changes/GitHub Copilot CLI/2026-03-05-3-developer-workflow-changes-in-v0-0-422|3
   Developer Workflow changes in v0.0.422]]'
 source_release: '[[Releases/OpenCode/opencode-2026-03-05-v1-2-18-aae4b6a1|opencode-2026-03-05-v1-2-18-aae4b6a1]]'
@@ -61,6 +61,8 @@ type: change
 # 3 Developer Workflow changes in v1.2.18
 
 **OpenCode** · 2026-03-05 · [[Themes/developer-workflow|Developer Workflow]] · Digest · [Official source](https://opencode.ai/changelog/v1.2.18) · from [[Releases/OpenCode/opencode-2026-03-05-v1-2-18-aae4b6a1|v1.2.18]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -94,7 +96,7 @@ Source: https://opencode.ai/changelog/v1.2.18
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
+- Earliest classified record in the tracked set (unreviewed): 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: a6bde195453316fb3f34befb54c62f36ea074b2cd4bdd4325e5c0d3b2917dc34
+machine_hash: 33a83c960f6a4b1ae0bbe53600ff857ee45078b834425396446868d8a5994180
 product: aider
 product_name: Aider
 record:
@@ -61,6 +61,8 @@ type: change
 # [Benchmarked](https://aider.chat/docs/benchmarks.html) at 64.7% for gpt-4/diff…
 
 **Aider** · 2023-07-22 · [[Themes/model-support|Model Support]] · [Official source](https://github.com/Aider-AI/aider/releases/tag/v0.10.0) · from [[Releases/Aider/aider-2023-07-22-v0-10-0-github-113187659-b0aea783|v0.10.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -88,7 +90,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 6106459cb058c600c133f206deb2d4401ed86d8ee8361379ba2b66e87e73d943
+machine_hash: 0f88801e8a4b6bacddc2f92ae5d4337e6c28e1b93ef20b900a4b9cb98f570f3e
 product: opencode
 product_name: OpenCode
 record:
@@ -57,6 +57,8 @@ type: change
 # Desktop Fix session navigation with keyboard shortcuts
 
 **OpenCode** · 2026-01-07 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://opencode.ai/changelog/v1.1.6) · from [[Releases/OpenCode/opencode-2026-01-07-v1-1-6-b60a582d|v1.1.6]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,7 +88,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

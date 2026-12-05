@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 02bc3a4d1359445279de586d7b49f0b5862b1b5b5c88e8cc99b4a307d7df72d2
+machine_hash: 2a3414a28832c3eb03a7d6bbbae37004a2dcde371acc4ded86d446909783da8f
 product: codex-cli
 product_name: Codex CLI
 record:
@@ -69,6 +69,8 @@ type: change
 # 7 Agent Mode changes in rust-v0.121.0
 
 **Codex CLI** · 2026-04-15 · [[Themes/agent-mode|Agent Mode]] · Digest · [Official source](https://github.com/openai/codex/releases/tag/rust-v0.121.0) · from [[Releases/Codex CLI/codex-cli-2026-04-15-rust-v0-121-0-github-309557036-bb698f03|0.121.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -112,13 +114,13 @@ Source: https://github.com/openai/codex/releases/tag/rust-v0.121.0
 ## Nearby in Agent Mode
 
 - Earlier: 2026-04-14 · Notion · [[Changes/Notion/2026-04-14-ai-autofill-in-databases-powered-by-custom-agents|AI Autofill in databases, powered by Custom Agents]]
-- Later: 2026-04-15 · Devin · [[Changes/Devin/2026-04-15-acp-summarizer|ACP Summarizer]]
+- Later: 2026-04-15 · Notion · [[Changes/Notion/2026-04-15-notion-agent-now-shows-your-calendar-to-help-you-find-available-time-with-teamma|Schedule meetings with Notion Agent]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

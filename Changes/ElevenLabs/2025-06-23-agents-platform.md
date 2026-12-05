@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: launch
-machine_hash: 5159dac3fb33f11c3de389c4540c3dfe495ff8965c494836bb6eb485f68a7cf9
+machine_hash: 11d4339b54a771c6f0928404f60591f96b1f83bbf4153ad4634e3e7ee3eeb91e
 product: elevenlabs
 product_name: ElevenLabs
 record:
@@ -65,6 +65,8 @@ type: change
 # Agents Platform
 
 **ElevenLabs** · 2025-06-23 · [[Themes/agent-mode|Agent Mode]] · Launch · [Official source](https://elevenlabs.io/docs/changelog/2025/6/23) · from [[Releases/ElevenLabs/elevenlabs-2025-06-23-2025-06-23-92d9bf45|ElevenLabs updates — 2025-06-23]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -85,7 +87,7 @@ type: change
 ## Also in this release
 
 - [[Changes/ElevenLabs/2025-06-23-voice-library|Voice Library]] · Voice and Audio
-- [[Changes/ElevenLabs/2025-06-23-tools-migration|Tools migration]] · Agent Mode
+- [[Changes/ElevenLabs/2025-06-23-tools-migration|Tools migration]] · Apps and Integrations
 - [[Changes/ElevenLabs/2025-06-23-sdks|SDKs]] · Agent Mode
 - [[Changes/ElevenLabs/2025-06-23-sip-trunking|SIP Trunking]] · Safety and Privacy
 - [[Changes/ElevenLabs/2025-06-23-agents-platform-8fab02|Agents Platform]] · Agent Mode
@@ -98,13 +100,13 @@ type: change
 ## Nearby in Agent Mode
 
 - Earlier: 2025-06-20 · OpenHands · [[Changes/OpenHands/2025-06-20-fixed-incorrect-tracking-for-cost-and-token-usage-for-main-agent-and-delegates-b|Fixed incorrect tracking for cost and token usage for main agent and delegates]]
-- Later: 2025-06-27 · Replit · [[Changes/Replit/2025-06-27-agent-system-prompt-optimization|Agent system prompt optimization]]
+- Later: 2025-06-26 · Manus · [[Changes/Manus/2025-06-26-we-now-offer-two-specialized-modes-for-all-manus-paid-subscribers-choose-between|Introducing Agent preference]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: ac8b3411c16df501e0dba856a0a9c20b807ee32160dafa1a046da4fbf2a755e6
+machine_hash: ac1588cd19472dd801684f7cd4c6ed066ae379f480ecd858025f1c241fbb3e09
 product: dify
 product_name: Dify
 record:
@@ -44,10 +44,10 @@ record:
   title: 3 Model Support changes in 0.3.23
   type: change
 related_changes:
-- '[[Changes/Ollama/2023-09-06-5-model-support-changes-in-v0-0-18|5 Model Support
-  changes in v0.0.18]]'
 - '[[Changes/Raycast/2023-09-06-ai-chat-now-inherits-model-and-creativity-when-opening-a-command-in-ai-chat|AI:
   Chat now inherits model and creativity when opening a command in AI Chat]]'
+- '[[Changes/Cursor/2023-09-10-ask-a-question-about-an-edit-that-the-model-with-option-enter-or-bring-in-contex|Quick
+  question and @chat in cmd+k]]'
 - '[[Changes/Ollama/2023-09-11-ability-to-import-and-use-gguf-file-type-models|Ability
   to import and use GGUF file type models]]'
 source_release: '[[Releases/Dify/dify-2023-09-19-0-3-23-github-121733755-0e2f942d|dify-2023-09-19-0-3-23-github-121733755-0e2f942d]]'
@@ -61,6 +61,8 @@ type: change
 # 3 Model Support changes in 0.3.23
 
 **Dify** · 2023-09-19 · [[Themes/model-support|Model Support]] · Digest · [Official source](https://github.com/langgenius/dify/releases/tag/0.3.23) · from [[Releases/Dify/dify-2023-09-19-0-3-23-github-121733755-0e2f942d|Version 0.3.23]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -93,7 +95,7 @@ Source: https://github.com/langgenius/dify/releases/tag/0.3.23
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

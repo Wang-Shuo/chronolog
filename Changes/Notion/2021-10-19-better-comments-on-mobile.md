@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: b32412254ddb6aba8bfb4b7578768b614f0c51567d314d02ad722754b68aeb60
+machine_hash: c9df7ab00381640013011e746ccd72048aa7ae890bfda51b53478671edb1b08a
 product: notion
 product_name: Notion
 record:
@@ -40,7 +40,8 @@ record:
   title: Better comments on mobile
   type: change
 related_changes:
-- '[[Changes/Raycast/2021-09-23-macos-shortcuts|macOS Shortcuts]]'
+- '[[Changes/Notion/2021-09-21-create-siri-shortcuts-to-your-notion-pages|Create Siri
+  Shortcuts to your Notion pages]]'
 - '[[Changes/Notion/2021-10-12-notion-is-now-available-in-japanese|Notion is now available
   in Japanese]]'
 - '[[Changes/Notion/2021-10-12-the-ios-android-apps-now-include-pinch-to-zoom-support-for-images|The
@@ -56,6 +57,8 @@ type: change
 # Better comments on mobile
 
 **Notion** · 2021-10-19 · [[Themes/mobile-desktop|Mobile and Desktop]] · [Official source](https://www.notion.com/releases/2021-10-19) · from [[Releases/Notion/notion-2021-10-19-https-www-notion-com-releases-2021-10-19-549a403a|Notion 2.13, now with database groups & sub-groups 🍱]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -75,13 +78,13 @@ type: change
 ## Nearby in Mobile and Desktop
 
 - Earlier: 2021-10-12 · Notion · [[Changes/Notion/2021-10-12-the-ios-android-apps-now-include-pinch-to-zoom-support-for-images|The iOS & Android apps now include pinch-to-zoom support for images]]
-- Later: 2021-11-16 · Descript · [[Changes/Descript/2021-11-16-pause-screen-recordings-on-macos|Pause screen recordings on macOS]]
+- Later: 2021-11-30 · Raycast · [[Changes/Raycast/2021-11-30-window-management-added-previous-desktop-next-desktop-and-reasonable-size-comman|Window Management: Added "Previous Desktop", "Next Desktop" and "Reasonable Size" commands]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

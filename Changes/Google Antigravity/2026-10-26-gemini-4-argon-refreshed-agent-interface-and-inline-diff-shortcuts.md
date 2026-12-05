@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: launch
-machine_hash: 5bd31f15d396c3113137d42344ed52296f7a8c05c63726bcbdf63f421cb20b7e
+machine_hash: dfcd612265a7cee70597fa1f2001417c373d30f6283c8ca3ff55ce9fe5de64e0
 product: google-antigravity
 product_name: Google Antigravity
 record:
@@ -73,6 +73,8 @@ type: change
 # Gemini 4 Argon, Refreshed Agent Interface, and Inline Diff Shortcuts
 
 **Google Antigravity** · 2026-10-26 · [[Themes/model-support|Model Support]] · Launch · [Official source](https://antigravity.google/releases?tab=ide&version=2.6.0) · from [[Releases/Google Antigravity/google-antigravity-2026-10-26-rel-ide-2-6-0-18b8017a|IDE v2.6.0 — Gemini 4 Argon, Refreshed Agent Interface, and Inline Diff Shortcuts]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -101,7 +103,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

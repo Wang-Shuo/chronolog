@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: c862e5222ccc4fbd6cfdd3beba1183c428ffebd8561faafa4316388f5f83a695
+machine_hash: 6aeaace42ecdfcfa5fce4e82ddfbafa732d9e63e72c0de0186ca9fdf742d0c41
 product: github-copilot-cli
 product_name: GitHub Copilot CLI
 record:
@@ -58,6 +58,8 @@ type: change
 # Skill tool handles large directories without exceeding context limits
 
 **GitHub Copilot CLI** · 2026-01-20 · [[Themes/context-window|Context Window]] · [Official source](https://github.com/github/copilot-cli/releases/tag/v0.0.387) · from [[Releases/GitHub Copilot CLI/github-copilot-cli-2026-01-20-v0-0-387-github-278087928-6a4c7c68|0.0.387]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -82,7 +84,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

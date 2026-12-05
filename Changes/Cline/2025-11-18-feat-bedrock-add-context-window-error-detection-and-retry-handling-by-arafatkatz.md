@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: f71ed5a4cbeb6a2a635c622c039a804f2c74a6ffe8d0cde9d2ccf6d92b8aba07
+machine_hash: 1109c4da67601779f8a6884114c9d3f5c2e0e3052cc02b3439dd30cf81fca3ae
 product: cline
 product_name: Cline
 record:
@@ -61,6 +61,8 @@ type: change
 # feat(bedrock): add context window error detection and retry handling
 
 **Cline** · 2025-11-18 · [[Themes/context-window|Context Window]] · [Official source](https://github.com/cline/cline/releases/tag/v3.38.0) · from [[Releases/Cline/cline-2025-11-18-v3-38-0-github-263429874-ca504559|v3.38.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -88,7 +90,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 677296b1a67cb6d955926bb9387004b4fc7631e6b93b279c8b5ae434f7b357f7
+machine_hash: cb8dab7f993a6ff35eb4fbd0fe7b52d46bba49724aa611747e470e4413553d9b
 product: google-antigravity
 product_name: Google Antigravity
 record:
@@ -61,6 +61,8 @@ type: change
 # 2 Editor Experience changes in HUB v2.0.6 — Antigravity IDE integration
 
 **Google Antigravity** · 2026-05-22 · [[Themes/editor-experience|Editor Experience]] · Digest · [Official source](https://antigravity.google/releases?tab=hub&version=2.0.6) · from [[Releases/Google Antigravity/google-antigravity-2026-05-22-rel-hub-2-0-6-37934609|HUB v2.0.6 — Antigravity IDE integration]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -89,7 +91,7 @@ Source: https://antigravity.google/releases?tab=hub&version=2.0.6
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

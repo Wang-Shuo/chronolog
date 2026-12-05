@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: launch
-machine_hash: 285c03f0aff8f9b15f5ece5e0451f8eee830cc274dd077389305fb98fafc33bf
+machine_hash: 05bf8731133fe72781ae52c80c1f7591c7c35469895152f36004ceb54066ef03
 product: cursor
 product_name: Cursor
 record:
@@ -81,6 +81,8 @@ type: change
 # Compact chat responses
 
 **Cursor** · 2026-05-13 · [[Themes/context-window|Context Window]] · Launch · [Official source](https://cursor.com/changelog/3-4) · from [[Releases/Cursor/cursor-2026-05-13-3-4-https-cursor-com-changelog-3-4-7fe50a9d|Full-screen Tabs and Compact Chats]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -119,7 +121,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

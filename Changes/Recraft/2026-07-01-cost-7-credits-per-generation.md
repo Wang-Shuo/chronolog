@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: pricing
-machine_hash: d371a4686eaebfecc34b2aaa378388f080259e75e5e3042d5e115ae8f7214179
+machine_hash: acb458fc9cf1bbd20ebc27e49fb01f5c0fd21a627d6467c6b5db91a94cb14a83
 product: recraft
 product_name: Recraft
 record:
@@ -42,10 +42,10 @@ record:
   title: 'Cost: 7 credits per generation'
   type: change
 related_changes:
+- '[[Changes/GitHub Copilot CLI/2026-06-30-require-session-limits-to-be-at-least-30-ai-credits|Require
+  session limits to be at least 30 AI credits]]'
 - '[[Changes/OpenClaw/2026-06-30-when-a-codex-subscription-reaches-its-usage-limit-openclaw-now-moves-to-configur|When
   a Codex subscription reaches its usage limit, OpenClaw now moves to configured…]]'
-- '[[Changes/OpenCode/2026-06-30-sdk-add-a-live-event-subscription-stream|SDK Add
-  a live event subscription stream]]'
 - '[[Changes/Recraft/2026-07-01-credit-cost-is-21-credits-per-second|Credit cost is
   21 credits per second]]'
 source_release: '[[Releases/Recraft/recraft-2026-07-01-6a6cfb2be6ec5ac6461602dc-6c99c25b|recraft-2026-07-01-6a6cfb2be6ec5ac6461602dc-6c99c25b]]'
@@ -59,6 +59,8 @@ type: change
 # Cost: 7 credits per generation
 
 **Recraft** · 2026-07-01 · [[Themes/pricing-model|Pricing Model]] · Pricing · [Official source](https://feedback.recraft.ai/changelog/new-image-model-nano-banana-2-lite) · from [[Releases/Recraft/recraft-2026-07-01-6a6cfb2be6ec5ac6461602dc-6c99c25b|New image model: Nano Banana 2 Lite]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -83,7 +85,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

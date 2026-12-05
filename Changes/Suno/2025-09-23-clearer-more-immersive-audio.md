@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 234ea084c089008cf0bd55a17ceac8d342ccfb6fde1e64add787d9668022bac7
+machine_hash: c2718e20cfec4b98922121473eb79d2086c79385143278400f6c81def88e97e1
 product: suno
 product_name: Suno
 record:
@@ -54,6 +54,8 @@ type: change
 # Clearer, more immersive audio
 
 **Suno** · 2025-09-23 · [[Themes/voice|Voice and Audio]] · [Official source](https://suno.com/release-notes/introducing-v5-the-world-s-best-music-model) · from [[Releases/Suno/suno-2025-09-23-e-introducing-v5-the-world-s-best-music-model-abb43ae4|Introducing v5 - the world's best music model]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -78,7 +80,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

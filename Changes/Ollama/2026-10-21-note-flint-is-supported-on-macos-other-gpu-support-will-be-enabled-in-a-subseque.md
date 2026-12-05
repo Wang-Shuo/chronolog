@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 00746c704e0f0798d0610997cb7dff5e813dcd0149e47e41d150ce1e325b820d
+machine_hash: d737d079c56e156c5bbedf2d012d362ea32ca4190b2e07f2ad2bd39ed594fe60
 product: ollama
 product_name: Ollama
 record:
@@ -60,6 +60,8 @@ type: change
 # Note: Flint is supported on MacOS
 
 **Ollama** · 2026-10-21 · [[Themes/mobile-desktop|Mobile and Desktop]] · [Official source](https://github.com/ollama/ollama/releases/tag/v0.40.8) · from [[Releases/Ollama/ollama-2026-10-21-v0-40-8-github-419777982-6a81f0ff|v0.40.8]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -73,7 +75,6 @@ type: change
 
 - [[Changes/Ollama/2026-10-21-flint-is-an-apache-2-0-licensed-40b-parameter-mixture-of-experts-model-with-appr|Flint is an Apache 2.0-licensed, 40B-parameter mixture-of-experts model…]] · Developer Workflow
 - [[Changes/Ollama/2026-10-21-flint-https-ollama-com-library-flint-brings-recursive-s-coding-model-to-ollama-i|Flint((source link) brings Recursive's coding model to Ollama]] · Context Window
-- [[Changes/Ollama/2026-10-21-p-align-center-img-width-160-alt-flint-logo-src-https-github-com-user-attachment|p align="center"img…]] · Other changes
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
@@ -86,7 +87,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

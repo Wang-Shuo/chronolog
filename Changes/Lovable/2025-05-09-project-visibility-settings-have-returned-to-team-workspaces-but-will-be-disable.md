@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 2f3ef307d49994e420dc09d143682c7c1a65530c772ecbcdd7d27f2574557566
+machine_hash: c34bf70b1da39b131513cd9d193917c29bb032b84184582106a7348cea4862be
 product: lovable
 product_name: Lovable
 record:
@@ -43,9 +43,8 @@ record:
     disabled for now
   type: change
 related_changes:
+- '[[Changes/Windsurf/2025-05-06-teams-features|Teams Features]]'
 - '[[Changes/Windsurf/2025-05-06-teams-conversation-sharing|Teams: Conversation Sharing]]'
-- '[[Changes/Midjourney/2025-05-07-we-re-preparing-to-do-a-new-community-idea-ranking-activity-later-this-week-befo|Share
-  your ideas!]]'
 - '[[Changes/Descript/2025-05-09-this-patch-addresses-more-issues-related-to-project-collaboration-and-viewing-pr|This
   patch addresses more issues related to project collaboration and viewing projects]]'
 source_release: '[[Releases/Lovable/lovable-2025-05-09-2025-05-09-48bfa2be|lovable-2025-05-09-2025-05-09-48bfa2be]]'
@@ -60,6 +59,8 @@ type: change
 # Project visibility settings have returned to team workspaces, but will be disabled for now
 
 **Lovable** · 2025-05-09 · [[Themes/collaboration|Collaboration]] · [Official source](https://docs.lovable.dev/changelog) · from [[Releases/Lovable/lovable-2025-05-09-2025-05-09-48bfa2be|Lovable updates — 2025-05-09]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -76,13 +77,13 @@ type: change
 ## Nearby in Collaboration
 
 - Earlier: 2025-05-09 · Descript · [[Changes/Descript/2025-05-09-this-patch-addresses-more-issues-related-to-project-collaboration-and-viewing-pr|This patch addresses more issues related to project collaboration and viewing projects]]
-- Later: 2025-05-13 · Notion · [[Changes/Notion/2025-05-13-top-teams-love-notion-ai|Top teams love Notion AI]]
+- Later: 2025-05-13 · Notion · [[Changes/Notion/2025-05-13-research-mode-drafts-detailed-docs-in-minutes|Research mode drafts detailed docs in minutes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
+- Earliest classified record in the tracked set (unreviewed): 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

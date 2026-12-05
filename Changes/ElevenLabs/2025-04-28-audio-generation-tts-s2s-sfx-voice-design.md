@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: ce3e69a848348ba56d727df3424e6cb9043801dbe094878025cf8fcc3c4920dd
+machine_hash: a3651ba4642bb7ee3b2a1411275f2fefd6e37899c423126a2d492304a7fda4ad
 product: elevenlabs
 product_name: ElevenLabs
 record:
@@ -83,6 +83,8 @@ type: change
 # Audio Generation (TTS, S2S, SFX, Voice Design)
 
 **ElevenLabs** · 2025-04-28 · [[Themes/voice|Voice and Audio]] · Launch · [Official source](https://elevenlabs.io/docs/changelog/2025/4/28) · from [[Releases/ElevenLabs/elevenlabs-2025-04-28-2025-04-28-49480de5|ElevenLabs updates — 2025-04-28]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -126,7 +128,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 29998b50257105432a0ddd379bfedbf21a52d23d24806e7a8008a6ee6ac8894e
+machine_hash: 87fef24fec0d8418c03e30eaaff5bd74493beb60722f246f09d41d6694ab7748
 product: notion
 product_name: Notion
 record:
@@ -54,9 +54,8 @@ record:
   title: A b uilt-in scheduling tool
   type: change
 related_changes:
+- '[[Changes/Raycast/2023-11-15-referral-program|Referral Program]]'
 - "[[Changes/Dify/2024-01-02-the-dify-team|The Dify Team \U0001F6E0️]]"
-- '[[Changes/ChatGPT/2024-01-10-we-re-launching-a-new-chatgpt-plan-for-teams-of-all-sizes-which-provides-a-secur-c68432|Use
-  ChatGPT alongside your team]]'
 - '[[Changes/Raycast/2024-01-10-changelog-added-an-action-to-copy-a-link-for-sharing-the-release-notes|Changelog:
   Added an action to copy a link for sharing the release notes]]'
 source_release: '[[Releases/Notion/notion-2024-01-17-https-www-notion-com-releases-2024-01-17-1839a699|notion-2024-01-17-https-www-notion-com-releases-2024-01-17-1839a699]]'
@@ -70,6 +69,8 @@ type: change
 # A b uilt-in scheduling tool
 
 **Notion** · 2024-01-17 · [[Themes/collaboration|Collaboration]] · Launch · [Official source](https://www.notion.com/releases/2024-01-17) · from [[Releases/Notion/notion-2024-01-17-https-www-notion-com-releases-2024-01-17-1839a699|Notion 2.37: Notion Calendar]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -104,7 +105,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
+- Earliest classified record in the tracked set (unreviewed): 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

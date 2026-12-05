@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 40e342132f27a4c9e54d544793a942d7019924e1c335158454594c69809d0ca9
+machine_hash: 3bd851179e932e6a3fc98bbf6c51331f7d262b5c5fa47562ddbcc577ab823905
 product: gemini-cli
 product_name: Gemini CLI
 record:
@@ -43,12 +43,12 @@ record:
   title: Rename AuthType LOGIN_WITH_GOOGLE_PERSONAL -> LOGIN_WITH_GOOGLE
   type: change
 related_changes:
-- '[[Changes/Dify/2025-06-16-login-rate-limit-clearing-after-a-password-reset-we-ve-made-sure-the-login-rate|Login
-  Rate Limit Clearing]]'
 - '[[Changes/Open WebUI/2025-06-16-2-account-and-access-changes-in-v0-6-15|2 Account
   and Access changes in v0.6.15]]'
 - '[[Changes/Dify/2025-06-25-3-account-and-access-changes-in-1-5-0|3 Account and Access
   changes in 1.5.0]]'
+- '[[Changes/Aider/2025-06-27-improved-github-copilot-token-handling-with-better-validation-and-error-messages|Improved
+  GitHub Copilot token handling with better validation and error messages…]]'
 source_release: '[[Releases/Gemini CLI/gemini-cli-2025-07-01-v0-1-8-github-229252035-f46324ec|gemini-cli-2025-07-01-v0-1-8-github-229252035-f46324ec]]'
 source_type: github_releases
 theme: account-access
@@ -60,6 +60,8 @@ type: change
 # Rename AuthType LOGIN_WITH_GOOGLE_PERSONAL -> LOGIN_WITH_GOOGLE
 
 **Gemini CLI** · 2025-07-01 · [[Themes/account-access|Account and Access]] · [Official source](https://github.com/google-gemini/gemini-cli/releases/tag/v0.1.8) · from [[Releases/Gemini CLI/gemini-cli-2025-07-01-v0-1-8-github-229252035-f46324ec|v0.1.8]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -79,21 +81,21 @@ type: change
 - [[Changes/Gemini CLI/2025-07-01-esc-to-exit-privacy-screen-in-error-state-by-scidomino-in-https-github-com-googl|Esc to exit privacy screen in error state]] · Safety and Privacy
 - [[Changes/Gemini CLI/2025-07-01-feat-add-audio-and-video-support-to-read-file-by-santhoshkumarcodes-in-https-git|feat: add audio and video support to read_file]] · Voice and Audio
 - [[Changes/Gemini CLI/2025-07-01-6-developer-workflow-changes-in-v0-1-8|6 Developer Workflow changes in v0.1.8]] · Developer Workflow
-- [[Changes/Gemini CLI/2025-07-01-5-model-support-changes-in-v0-1-8|5 Model Support changes in v0.1.8]] · Model Support
 - [[Changes/Gemini CLI/2025-07-01-29-other-changes-in-v0-1-8|29 other changes in v0.1.8]] · Other changes
+- [[Changes/Gemini CLI/2025-07-01-5-model-support-changes-in-v0-1-8|5 other changes in v0.1.8]] · Other changes
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Account and Access
 
-- Earlier: 2025-06-25 · Dify · [[Changes/Dify/2025-06-25-3-account-and-access-changes-in-1-5-0|3 Account and Access changes in 1.5.0]]
+- Earlier: 2025-06-27 · Aider · [[Changes/Aider/2025-06-27-improved-github-copilot-token-handling-with-better-validation-and-error-messages|Improved GitHub Copilot token handling with better validation and error messages…]]
 - Later: 2025-07-02 · Raycast · [[Changes/Raycast/2025-07-02-login-support-for-2fa|Login: Support for 2FA]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -7,7 +7,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 8d53c408479995b7e5d1da9ba0b48523550db767fca2796850c51de7ced2a79f
+machine_hash: 8377de1da9e5af49740b2c495a5f2415dc6d49c7a8e1d07dbe17cf58f816f4f0
 product: lm-studio
 product_name: LM Studio
 record:
@@ -58,11 +58,11 @@ type: change
 ## Also in this release
 
 - [[Changes/LM Studio/2025-02-18-new-speculative-decoding-for-llama-cpp-and-mlx-models|New: 🔮 Speculative Decoding!]] · Model Support
+- [[Changes/LM Studio/2025-02-18-new-runtime-cmd-ctrl-shift-r-page-ui|New: Runtime (cmd/ctrl + shift + R) page UI]] · Interface Experience
 - [[Changes/LM Studio/2025-02-18-use-the-new-visualize-accepted-draft-tokens-feature-to-watch-speculative-decodin|Use the new "Visualize accepted draft tokens" feature to watch speculative decoding…]] · Context Window
 - [[Changes/LM Studio/2025-02-18-speculative-decoding-is-a-technique-that-can-speed-up-token-generation-by-up-to|Speculative Decoding is a technique that can speed up token generation by up…]] · Reliability and Performance
 - [[Changes/LM Studio/2025-02-18-6-model-support-changes-in-lm-studio-0-3-10|6 Model Support changes in LM Studio 0.3.10]] · Model Support
 - [[Changes/LM Studio/2025-02-18-turn-on-in-chat-sidebar|Turn on in chat sidebar]] · Interface Experience
-- [[Changes/LM Studio/2025-02-18-new-runtime-cmd-ctrl-shift-r-page-ui|New: Runtime (cmd/ctrl + shift + R) page UI]] · Other changes
 - [[Changes/LM Studio/2025-02-18-10-other-changes-in-lm-studio-0-3-10|10 other changes in LM Studio 0.3.10]] · Other changes
 <!-- chronolog:end -->
 

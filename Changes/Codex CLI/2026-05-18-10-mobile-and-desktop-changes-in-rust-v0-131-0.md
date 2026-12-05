@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 1daea527af9ef29c484baba3dff4f76075b1b969c95d48da45033aa8c6d9c690
+machine_hash: faf5317b676e40fa22046b5e6e517586ba3c2cd6a738ebdd166e3b5747bc46c7
 product: codex-cli
 product_name: Codex CLI
 record:
@@ -78,6 +78,8 @@ type: change
 # 10 Mobile and Desktop changes in rust-v0.131.0
 
 **Codex CLI** · 2026-05-18 · [[Themes/mobile-desktop|Mobile and Desktop]] · Digest · [Official source](https://github.com/openai/codex/releases/tag/rust-v0.131.0) · from [[Releases/Codex CLI/codex-cli-2026-05-18-rust-v0-131-0-github-324452638-5f16ff1d|0.131.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -127,13 +129,13 @@ Source: https://github.com/openai/codex/releases/tag/rust-v0.131.0
 ## Nearby in Mobile and Desktop
 
 - Earlier: 2026-05-15 · v0 · [[Changes/v0/2026-05-15-3-mobile-and-desktop-changes-in-claude-opus-4-7-fast-agent-browser|3 Mobile and Desktop changes in Claude Opus 4.7 Fast, agent browser…]]
-- Later: 2026-05-18 · ElevenLabs · [[Changes/ElevenLabs/2026-05-18-ios-sdk|iOS SDK]]
+- Later: 2026-05-18 · OpenCode · [[Changes/OpenCode/2026-05-18-6-mobile-and-desktop-changes-in-v1-15-5|6 Mobile and Desktop changes in v1.15.5]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: bdaa1dc9228a77cbc34e4e8dab03b8710f65559ea3f78bb705e6f06cec6812c5
+machine_hash: 22f3ad49ddee4c3afb153f6237a4b0897094aa306723e387fd6d304d1b19d384
 product: open-webui
 product_name: Open WebUI
 record:
@@ -180,10 +180,10 @@ record:
   title: 24 Interface Experience changes in v0.11.1
   type: change
 related_changes:
-- '[[Changes/Gemini CLI/2026-08-25-ssr-agent-issue-fix-23954-add-trailing-space-to-autocomplete-suggestions-by-jone|SSR
-  Agent Issue Fix (23954): Add trailing space to autocomplete suggestions]]'
 - '[[Changes/Lovable/2026-08-25-see-time-and-cost-while-lovable-works|See time and
   cost while Lovable works]]'
+- '[[Changes/Microsoft 365 Copilot/2026-08-25-updated-copilot-notebooks-ux-web-microsoft-365-copilot|Updated
+  Copilot Notebooks UX Web (Microsoft 365 Copilot)]]'
 - '[[Changes/Microsoft 365 Copilot/2026-08-25-simplified-design-for-the-microsoft-365-copilot-app-windows-mac-web-microsoft-36|Simplified
   design for the Microsoft 365 Copilot app Windows, Mac…]]'
 source_release: '[[Releases/Open WebUI/open-webui-2026-08-25-v0-11-1-github-376725636-ce7e3a4c|open-webui-2026-08-25-v0-11-1-github-376725636-ce7e3a4c]]'
@@ -197,6 +197,8 @@ type: change
 # 24 Interface Experience changes in v0.11.1
 
 **Open WebUI** · 2026-08-25 · [[Themes/interface-experience|Interface Experience]] · Digest · [Official source](https://github.com/open-webui/open-webui/releases/tag/v0.11.1) · from [[Releases/Open WebUI/open-webui-2026-08-25-v0-11-1-github-376725636-ce7e3a4c|v0.11.1]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -290,7 +292,7 @@ Source: https://github.com/open-webui/open-webui/releases/tag/v0.11.1
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

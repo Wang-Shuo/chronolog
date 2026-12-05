@@ -1,23 +1,23 @@
 ---
 card_id: elevenlabs-2025-11-12-21ab4a
 date: '2025-11-12'
-description: 'ElevenLabs · 2025-11-12 · Mobile and Desktop: [v0.5.0](https://github.com/elevenlabs/elevenlabs-android/releases/tag/v0.5.0)
-  - Added `setVolume` and…'
+description: 'ElevenLabs · 2025-11-12 · Voice and Audio: [v0.5.0](https://github.com/elevenlabs/elevenlabs-android/releases/tag/v0.5.0)
+  - Added `setVolume` and `getVolume`…'
 diffusion:
-  first_in_tracked: '[[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command
-    + R to insert a speaker label (ctrl + R on Windows)]]'
+  first_in_tracked: '[[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support
+    for Inline Notes]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 2558
+  lag_days: 2683
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
-  theme: mobile-desktop
+  theme: voice
   tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 52faab19cbcfd8caf0ac3da184da5d299ed32fb9ab637e792c6f13e2a2e2df33
+machine_hash: 4688f1d014a498ea37c4ea31f0985a8ddcb7cfcdc0bfd91f212e4dfc65407b30
 product: elevenlabs
 product_name: ElevenLabs
 record:
@@ -40,17 +40,17 @@ record:
   slug: android-sdk
   source_release: elevenlabs-2025-11-12-2025-11-12-b02f262e
   source_type: elevenlabs_changelog
-  theme: mobile-desktop
+  theme: voice
+  theme_resolution: semantic-boundary-review-v1
   title: Android SDK
   type: change
 related_changes:
-- '[[Changes/ElevenLabs/2025-11-05-ios-sdk|iOS SDK]]'
-- '[[Changes/Lovable/2025-11-05-desktop-notifications|Desktop notifications]]'
-- "[[Changes/Open WebUI/2025-11-06-chat-controls-button-is-now-properly-hidden-on-mobile-for-users-without-admin-or|\U0001F4F1
-  Chat controls button is now properly hidden on mobile for users without admin…]]"
+- '[[Changes/ElevenLabs/2025-11-12-voice-management|Voice Management]]'
+- '[[Changes/ElevenLabs/2025-11-12-javascript-sdk|JavaScript SDK]]'
+- '[[Changes/ElevenLabs/2025-11-12-speech-to-text|Speech to Text]]'
 source_release: '[[Releases/ElevenLabs/elevenlabs-2025-11-12-2025-11-12-b02f262e|elevenlabs-2025-11-12-2025-11-12-b02f262e]]'
 source_type: elevenlabs_changelog
-theme: mobile-desktop
+theme: voice
 title: Android SDK
 type: change
 ---
@@ -58,7 +58,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # Android SDK
 
-**ElevenLabs** · 2025-11-12 · [[Themes/mobile-desktop|Mobile and Desktop]] · Launch · [Official source](https://elevenlabs.io/docs/changelog/2025/11/12) · from [[Releases/ElevenLabs/elevenlabs-2025-11-12-2025-11-12-b02f262e|ElevenLabs updates — 2025-11-12]]
+**ElevenLabs** · 2025-11-12 · [[Themes/voice|Voice and Audio]] · Launch · [Official source](https://elevenlabs.io/docs/changelog/2025/11/12) · from [[Releases/ElevenLabs/elevenlabs-2025-11-12-2025-11-12-b02f262e|ElevenLabs updates — 2025-11-12]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -79,7 +81,6 @@ type: change
 - [[Changes/ElevenLabs/2025-11-12-turn-and-conversation-configuration|Turn and Conversation Configuration]] · Agent Mode
 - [[Changes/ElevenLabs/2025-11-12-scribe-v2-realtime|Scribe v2 Realtime]] · Model Support
 - [[Changes/ElevenLabs/2025-11-12-professional-voice-cloning-pvc|Professional Voice Cloning (PVC)]] · Voice and Audio
-- [[Changes/ElevenLabs/2025-11-12-sdk-releases|SDK Releases]] · Apps and Integrations
 - [[Changes/ElevenLabs/2025-11-12-music-api|Music API]] · Voice and Audio
 - [[Changes/ElevenLabs/2025-11-12-agent-configuration|Agent Configuration]] · Agent Mode
 - [[Changes/ElevenLabs/2025-11-12-elevencreative-studio|ElevenCreative Studio]] · Voice and Audio
@@ -92,16 +93,16 @@ type: change
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Mobile and Desktop
+## Nearby in Voice and Audio
 
-- Earlier: 2025-11-06 · Open WebUI · [[Changes/Open WebUI/2025-11-06-chat-controls-button-is-now-properly-hidden-on-mobile-for-users-without-admin-or|📱 Chat controls button is now properly hidden on mobile for users without admin…]]
-- Later: 2025-11-12 · GitHub Copilot CLI · [[Changes/GitHub Copilot CLI/2025-11-12-ensure-commands-on-windows-use-powershell-when-available-fixes-https-github-com|Ensure ! commands on Windows use PowerShell when available…]]
+- Earlier: 2025-11-06 · Open WebUI · [[Changes/Open WebUI/2025-11-06-3-voice-and-audio-changes-in-v0-6-35|3 Voice and Audio changes in v0.6.35]]
+- Later: 2025-11-12 · Raycast · [[Changes/Raycast/2025-11-12-dictation-is-now-faster-more-reliable-and-better-than-ever-powered-by-elevenlabs|Dictation is now faster, more reliable, and better than ever]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

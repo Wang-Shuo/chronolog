@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: efa1a075185d7a8f6a3e67ad2439960d1703babbf46645cdcb319e6c9ece4ff5
+machine_hash: bbc0e504fbcf3a4871469c01e372f5684024c89c5b8058771173031ce84c64d3
 product: google-antigravity
 product_name: Google Antigravity
 record:
@@ -60,6 +60,8 @@ type: change
 # 2 Reliability and Performance changes in IDE v1.16.5 — Bug Fixes
 
 **Google Antigravity** · 2026-02-03 · [[Themes/reliability-performance|Reliability and Performance]] · Digest · [Official source](https://antigravity.google/releases?tab=ide&version=1.16.5) · from [[Releases/Google Antigravity/google-antigravity-2026-02-03-rel-ide-1-16-5-c7d84852|IDE v1.16.5 — Bug Fixes]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -88,7 +90,7 @@ Source: https://antigravity.google/releases?tab=ide&version=1.16.5
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

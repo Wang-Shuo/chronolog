@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 40daf94d805ffecdb491d5bd61deb2f11c7c6efbf1801a0e4052247dd0edf6ac
+machine_hash: ea771a93316bc9da4bf05a1662b995469d03490b8ae6f04f142da4dea63fd02b
 product: windsurf
 product_name: Windsurf
 record:
@@ -40,10 +40,10 @@ record:
   title: Sign in with ChatGPT
   type: change
 related_changes:
-- '[[Changes/Claude Code/2026-09-29-changed-team-and-enterprise-sessions-and-sessions-whose-sign-in-plan-claude-code|Changed
-  Team and Enterprise sessions, and sessions whose sign-in plan Claude Code…]]'
 - '[[Changes/Codex CLI/2026-09-29-3-account-and-access-changes-in-rust-v0-159-0|3
   Account and Access changes in rust-v0.159.0]]'
+- '[[Changes/Lovable/2026-09-29-lovable-mcp-now-works-with-muse-by-meta|Lovable MCP
+  now works with Muse by Meta]]'
 - '[[Changes/v0/2026-09-29-connect-your-chatgpt-account|Connect your ChatGPT account]]'
 source_release: '[[Releases/Windsurf/windsurf-2026-09-29-v3-10-48-d772a863|windsurf-2026-09-29-v3-10-48-d772a863]]'
 source_type: windsurf_changelog
@@ -56,6 +56,8 @@ type: change
 # Sign in with ChatGPT
 
 **Windsurf** · 2026-09-29 · [[Themes/account-access|Account and Access]] · [Official source](https://docs.devin.ai/desktop/changelog#v3-10-48) · from [[Releases/Windsurf/windsurf-2026-09-29-v3-10-48-d772a863|v3.10.48]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -67,21 +69,21 @@ type: change
 <!-- chronolog:begin region="context" -->
 ## Also in this release
 
-- [[Changes/Windsurf/2026-09-29-devin-desktop|Devin Desktop]] · Mobile and Desktop
+- [[Changes/Windsurf/2026-09-29-devin-desktop|Devin Desktop]] · Memory and Personalization
 - [[Changes/Windsurf/2026-09-29-sign-in-with-chatgpt-cf599d|Sign in with ChatGPT]] · Account and Access
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Account and Access
 
-- Earlier: 2026-09-29 · Codex CLI · [[Changes/Codex CLI/2026-09-29-3-account-and-access-changes-in-rust-v0-159-0|3 Account and Access changes in rust-v0.159.0]]
+- Earlier: 2026-09-29 · Lovable · [[Changes/Lovable/2026-09-29-lovable-mcp-now-works-with-muse-by-meta|Lovable MCP now works with Muse by Meta]]
 - Later: 2026-09-29 · v0 · [[Changes/v0/2026-09-29-connect-your-chatgpt-account|Connect your ChatGPT account]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

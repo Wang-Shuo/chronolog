@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: fc13717126a4903a8fada1f4afe55c6007cb2fa7642f8a64083b874daf1b051a
+machine_hash: a5816df00441f53e28175c8ccd355ecc5eff371c71683af069c46eb126189fc3
 product: codex-cli
 product_name: Codex CLI
 record:
@@ -54,10 +54,9 @@ record:
   title: 7 Memory and Personalization changes in rust-v0.94.0
   type: change
 related_changes:
-- '[[Changes/OpenCode/2026-01-28-2-memory-and-personalization-changes-in-v1-1-37|2
-  Memory and Personalization changes in v1.1.37]]'
 - '[[Changes/GitHub Copilot CLI/2026-01-30-better-handle-large-results-from-grep-and-glob-tools-to-avoid-memory-issues|Better
   handle large results from grep and glob tools to avoid memory issues]]'
+- '[[Changes/Windsurf/2026-01-30-arena-mode|Arena Mode]]'
 - '[[Changes/Codex CLI/2026-01-31-6-memory-and-personalization-changes-in-rust-v0-93-0|6
   Memory and Personalization changes in rust-v0.93.0]]'
 source_release: '[[Releases/Codex CLI/codex-cli-2026-02-02-rust-v0-94-0-github-282298678-d5cec340|codex-cli-2026-02-02-rust-v0-94-0-github-282298678-d5cec340]]'
@@ -71,6 +70,8 @@ type: change
 # 7 Memory and Personalization changes in rust-v0.94.0
 
 **Codex CLI** · 2026-02-02 · [[Themes/memory|Memory and Personalization]] · Digest · [Official source](https://github.com/openai/codex/releases/tag/rust-v0.94.0) · from [[Releases/Codex CLI/codex-cli-2026-02-02-rust-v0-94-0-github-282298678-d5cec340|0.94.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -114,7 +115,7 @@ Source: https://github.com/openai/codex/releases/tag/rust-v0.94.0
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-20 · ChatGPT · [[Changes/ChatGPT/2023-07-20-we-re-starting-to-roll-out-custom-instructions-giving-you-more-control-over-chat-37833c|Custom instructions are rolling out in beta]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-20 · ChatGPT · [[Changes/ChatGPT/2023-07-20-we-re-starting-to-roll-out-custom-instructions-giving-you-more-control-over-chat-37833c|Custom instructions are rolling out in beta]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

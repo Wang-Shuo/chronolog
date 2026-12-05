@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: launch
-machine_hash: b457d2243e1821e5444b8a7775767821f9d3048c220d536a25e3c0dec38da114
+machine_hash: 623d7f88c1b08538a3d41ce78645a1040425b904eadbe732bf1d863696bf82cd
 product: replit
 product_name: Replit
 record:
@@ -61,6 +61,8 @@ type: change
 # Message and create chats with Agent
 
 **Replit** · 2026-10-30 · [[Themes/agent-mode|Agent Mode]] · Launch · [Official source](https://docs.replit.com/updates/2026/10/30/changelog) · from [[Releases/Replit/replit-2026-10-30-2026-10-30-8c94fa6c|Replit updates — 2026-10-30]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,7 +88,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

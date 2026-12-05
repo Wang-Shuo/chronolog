@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 4e223ef359d92f49c8395484d891a3b6557b44503bc6b4c8ab8b7779e846d1bb
+machine_hash: dcbae615d8dac6d0c81c567569ab0ada9e8c326d930a41426317772a9c556584
 product: cursor
 product_name: Cursor
 record:
@@ -69,6 +69,8 @@ type: change
 # Use /edit in the chat to edit a whole file (if less than 400 lines)
 
 **Cursor** · 2023-10-01 · [[Themes/model-support|Model Support]] · [Official source](https://cursor.com/changelog/0-12-0) · from [[Releases/Cursor/cursor-2023-10-01-0-12-0-https-cursor-com-changelog-0-12-0-2555ff30|Indexing, cmd-k in terminal, @git, /edit, bugfixes]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -96,7 +98,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

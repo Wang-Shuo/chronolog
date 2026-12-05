@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 0d9807d5e2a28cb8b95712aa8fe3383f4de1d5a9609658fbf3696b7831e1288b
+machine_hash: 9b842fc7cfa065ddbc23cd025f4c1f788b68a6fd2fa2e9c4320a2d30fe835a69
 product: google-antigravity
 product_name: Google Antigravity
 record:
@@ -73,6 +73,8 @@ type: change
 # Plugin sidebar badges, window shortcuts, and reliability fixes
 
 **Google Antigravity** · 2026-10-20 · [[Themes/apps-integrations|Apps and Integrations]] · Launch · [Official source](https://antigravity.google/releases?tab=hub&version=2.25.0) · from [[Releases/Google Antigravity/google-antigravity-2026-10-20-rel-hub-2-25-0-e07e509d|HUB v2.25.0 — Plugin sidebar badges, window shortcuts, and reliability fixes]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -92,13 +94,13 @@ type: change
 ## Nearby in Apps and Integrations
 
 - Earlier: 2026-10-20 · GitHub Copilot CLI · [[Changes/GitHub Copilot CLI/2026-10-20-4-apps-and-integrations-changes-in-v1-0-101|4 Apps and Integrations changes in v1.0.101]]
-- Later: 2026-10-20 · Lovable · [[Changes/Lovable/2026-10-20-let-lovable-create-your-supabase-project|Let Lovable create your Supabase project]]
+- Later: 2026-10-20 · Lovable · [[Changes/Lovable/2026-10-20-app-chat-connectors-llamaparse-platform-and-n8n|App + chat connectors: LlamaParse Platform and n8n]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

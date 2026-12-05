@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 9dfe78af703ad3c6087e81b4ca208f32e66468c6dc96a0373ca8e5b34871b8c9
+machine_hash: 690db1eecc82eb6ba6d4807a37c3e6d2bb042b488e9f6e57dadb0ca4e18b44f5
 product: chatgpt
 product_name: ChatGPT
 record:
@@ -74,6 +74,8 @@ type: change
 # Introducing GPT-6 Astra
 
 **ChatGPT** · 2026-09-03 · [[Themes/model-support|Model Support]] · Launch · [Official source](https://help.openai.com/en/articles/6825453-chatgpt-release-notes#introducing-gpt-6-astra) · from [[Releases/ChatGPT/chatgpt-2026-09-03-introducing-gpt-6-astra-d055fc02|Introducing GPT-6 Astra]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -100,7 +102,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

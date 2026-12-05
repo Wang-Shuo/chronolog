@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: a45ef0c1d26e7265aaa11b8532ebe4c47d453cab4cc8641502fad659145a7f95
+machine_hash: e290ea4279b049d8bb539d6e99abe37c6d9837d36e7afa369b118c3dd07b9206
 product: ollama
 product_name: Ollama
 record:
@@ -62,6 +62,8 @@ type: change
 # Ollama on Windows will now show better error messages if required files are missing
 
 **Ollama** · 2024-07-30 · [[Themes/mobile-desktop|Mobile and Desktop]] · [Official source](https://github.com/ollama/ollama/releases/tag/v0.3.1) · from [[Releases/Ollama/ollama-2024-07-30-v0-3-1-github-167744592-27db223d|v0.3.1]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -88,7 +90,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

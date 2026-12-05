@@ -13,8 +13,8 @@ coverage:
   url: https://opencode.ai/changelog
 created: '2025-12-19'
 date: '2026-11-06'
-description: 'OpenCode: 201 archived releases and 1190 tracked changes.'
-machine_hash: 9d004dd7e3cf19560c59dad5e03e247e312b6d51cc3bf5d9bf48eb7bfb3e73da
+description: 'OpenCode: 201 archived releases and 1189 tracked changes.'
+machine_hash: a9de540a96ae22815060681aebd59e27508cf0b33423b676a379f0c0824c2a37
 modified: '2026-11-06'
 product: opencode
 product_name: OpenCode
@@ -29,24 +29,24 @@ top_themes:
 - apps-integrations
 - interface-experience
 - account-access
-- agent-mode
 - editor-experience
+- agent-mode
 - context-window
 - safety-privacy
 - reliability-performance
 - collaboration
 - pricing-model
 - accessibility-localization
-- memory
 - search-browsing
 - automation-scheduling
+- memory
 - projects-workspaces
 - file-data
 - image-generation
 - voice
 - presentation-creation
 - enterprise-admin
-verbosity_baseline: 5.98
+verbosity_baseline: 5.97
 ---
 
 <!-- chronolog:begin region="header" -->
@@ -86,15 +86,15 @@ No reviewed eras assigned yet. The release archive below is chronological.
 
 ## Themes
 <!-- chronolog:begin region="themes" -->
-- [[Themes/mobile-desktop|Mobile and Desktop]] · 166 cards · ████████████
+- [[Themes/mobile-desktop|Mobile and Desktop]] · 165 cards · ████████████
 - [[Themes/developer-workflow|Developer Workflow]] · 153 cards · ███████████
 - [[Themes/model-support|Model Support]] · 144 cards · ██████████
-- [[Themes/apps-integrations|Apps and Integrations]] · 117 cards · ████████
+- [[Themes/apps-integrations|Apps and Integrations]] · 118 cards · █████████
 - [[Themes/interface-experience|Interface Experience]] · 81 cards · ██████
-- [[Themes/account-access|Account and Access]] · 62 cards · ████
-- [[Themes/agent-mode|Agent Mode]] · 61 cards · ████
+- [[Themes/account-access|Account and Access]] · 62 cards · █████
 - [[Themes/editor-experience|Editor Experience]] · 58 cards · ████
-- Other changes · 150 cards
+- [[Themes/agent-mode|Agent Mode]] · 55 cards · ████
+- Other changes · 155 cards
 <!-- chronolog:end -->
 
 ## Recent releases
@@ -329,9 +329,9 @@ Acquisition details, how cards are made and known gaps: [[About]].
 
 <!-- chronolog:begin region="changes" -->
 <details class="disclosure">
-<summary>All tracked changes (1,190 cards)</summary>
+<summary>All tracked changes (1,189 cards)</summary>
 
-**2026** · 1,150 cards
+**2026** · 1,149 cards
 
 - 2026-11-06 · Context Window: [[Changes/OpenCode/2026-11-06-core-keep-legacy-custom-providers-whose-models-set-only-part-of-limit-such-as-on|Core Keep legacy custom providers whose models set only part of limit , such as only…]]
 - 2026-11-06 · Agent Mode: [[Changes/OpenCode/2026-11-06-2-agent-mode-changes-in-v2-2-6|2 Agent Mode changes in v2.2.6]]
@@ -384,7 +384,7 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2026-10-29 · Mobile and Desktop: [[Changes/OpenCode/2026-10-29-opencode-ai-provider-removals-and-renames|opencode/ai provider removals and renames]]
 - 2026-10-29 · Other changes: [[Changes/OpenCode/2026-10-29-core-add-responses-api-support-for-openrouter-digitalocean-and-venice-including|Core Add Responses API support for OpenRouter, DigitalOcean, and Venice, including…]]
 - 2026-10-29 · Image Generation: [[Changes/OpenCode/2026-10-29-core-offer-gpt-image-2-after-codex-sign-in-and-add-minimax-and-meta-muse-image-g|Core Offer GPT Image 2 after Codex sign-in and add MiniMax and Meta Muse image…]]
-- 2026-10-29 · Mobile and Desktop: [[Changes/OpenCode/2026-10-29-keep-working-toward-a-goal|Keep Working Toward a Goal]]
+- 2026-10-29 · Agent Mode: [[Changes/OpenCode/2026-10-29-keep-working-toward-a-goal|Keep Working Toward a Goal]]
 - 2026-10-29 · Apps and Integrations: [[Changes/OpenCode/2026-10-29-5-apps-and-integrations-changes-in-v2-2-1|5 Apps and Integrations changes in v2.2.1]]
 - 2026-10-29 · Interface Experience: [[Changes/OpenCode/2026-10-29-inspect-background-shells|Inspect Background Shells]]
 - 2026-10-29 · Model Support: [[Changes/OpenCode/2026-10-29-desktop-preserved-pending-model-labels-only-when-a-queued-prompt-actually-change|Desktop Preserved pending model labels only when a queued prompt actually changes models]]
@@ -609,7 +609,7 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2026-06-30 · Account and Access: [[Changes/OpenCode/2026-06-30-3-account-and-access-changes-in-v1-17-12|3 Account and Access changes in v1.17.12]]
 - 2026-06-30 · Other changes: [[Changes/OpenCode/2026-06-30-2-other-changes-in-v1-17-12|2 other changes in v1.17.12]]
 - 2026-06-30 · Context Window: [[Changes/OpenCode/2026-06-30-desktop-show-stored-token-and-cost-totals-in-the-session-context|Desktop Show stored token and cost totals in the session context]]
-- 2026-06-30 · Pricing Model: [[Changes/OpenCode/2026-06-30-sdk-add-a-live-event-subscription-stream|SDK Add a live event subscription stream]]
+- 2026-06-30 · Apps and Integrations: [[Changes/OpenCode/2026-06-30-sdk-add-a-live-event-subscription-stream|SDK Add a live event subscription stream]]
 - 2026-06-30 · Projects and Workspaces: [[Changes/OpenCode/2026-06-30-sdk-add-paged-durable-session-history|SDK Add paged durable session history]]
 - 2026-06-25 · Editor Experience: [[Changes/OpenCode/2026-06-25-2-editor-experience-changes-in-v1-17-11|2 Editor Experience changes in v1.17.11]]
 - 2026-06-25 · Account and Access: [[Changes/OpenCode/2026-06-25-core-always-print-the-mcp-oauth-url-so-manual-sign-in-still-works-when-opening-t|Core Always print the MCP OAuth URL so manual sign-in still works when opening…]]
@@ -853,7 +853,7 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2026-04-26 · Context Window: [[Changes/OpenCode/2026-04-26-terminal-added-zed-editor-selection-support-for-editor-context|Terminal Added Zed editor selection support for editor context]]
 - 2026-04-26 · Model Support: [[Changes/OpenCode/2026-04-26-core-fixed-openrouter-deepseek-reasoning-output-handling|Core Fixed OpenRouter DeepSeek reasoning output handling]]
 - 2026-04-26 · Developer Workflow: [[Changes/OpenCode/2026-04-26-terminal-show-a-connect-tip-when-no-models-are-configured|Terminal Show a /connect tip when no models are configured]]
-- 2026-04-26 · Agent Mode: [[Changes/OpenCode/2026-04-26-core-sent-an-opencode-version-user-agent-header-with-http-requests|Core Sent an opencode/version User-Agent header with HTTP requests]]
+- 2026-04-26 · Reliability and Performance: [[Changes/OpenCode/2026-04-26-core-sent-an-opencode-version-user-agent-header-with-http-requests|Core Sent an opencode/version User-Agent header with HTTP requests]]
 - 2026-04-25 · Safety and Privacy: [[Changes/OpenCode/2026-04-25-core-lsp-permission-prompts-now-include-request-details-like-the-operation-file|Core LSP permission prompts now include request details like the operation, file…]]
 - 2026-04-25 · Model Support: [[Changes/OpenCode/2026-04-25-core-gpt-5-5-with-openai-oauth-now-uses-the-correct-context-limits-to-avoid-comp|Core GPT-5.5 with OpenAI OAuth now uses the correct context limits to avoid…]]
 - 2026-04-25 · Developer Workflow: [[Changes/OpenCode/2026-04-25-2-developer-workflow-changes-in-v1-14-25|2 Developer Workflow changes in v1.14.25]]
@@ -901,14 +901,14 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2026-04-16 · Model Support: [[Changes/OpenCode/2026-04-16-4-model-support-changes-in-v1-4-7|4 Model Support changes in v1.4.7]]
 - 2026-04-16 · Developer Workflow: [[Changes/OpenCode/2026-04-16-3-developer-workflow-changes-in-v1-4-7|3 Developer Workflow changes in v1.4.7]]
 - 2026-04-16 · Account and Access: [[Changes/OpenCode/2026-04-16-core-workspaces-now-receive-your-auth-context-so-provider-sign-in-carries-across|Core Workspaces now receive your auth context, so provider sign-in carries across…]]
-- 2026-04-16 · Memory and Personalization: [[Changes/OpenCode/2026-04-16-core-the-bash-tool-uses-less-memory-on-large-command-output|Core The bash tool uses less memory on large command output]]
+- 2026-04-16 · Reliability and Performance: [[Changes/OpenCode/2026-04-16-core-the-bash-tool-uses-less-memory-on-large-command-output|Core The bash tool uses less memory on large command output]]
 - 2026-04-16 · Other changes: [[Changes/OpenCode/2026-04-16-2-other-changes-in-v1-4-7|2 other changes in v1.4.7]]
 - 2026-04-16 · Mobile and Desktop: [[Changes/OpenCode/2026-04-16-desktop-desktop-builds-now-show-a-beta-or-dev-badge-in-the-title-bar-when-applic|Desktop Desktop builds now show a Beta or Dev badge in the title bar when applicable]]
 - 2026-04-16 · Apps and Integrations: [[Changes/OpenCode/2026-04-16-2-apps-and-integrations-changes-in-v1-4-7|2 Apps and Integrations changes in v1.4.7]]
 - 2026-04-16 · Editor Experience: [[Changes/OpenCode/2026-04-16-core-fixed-github-copilot-overbilling-issue|Core Fixed Github Copilot overbilling issue]]
 - 2026-04-16 · Model Support: [[Changes/OpenCode/2026-04-16-github-copilot-gpt-5-mini-now-uses-low-reasoning-effort-for-better-request-compa|GitHub Copilot gpt-5-mini now uses low reasoning effort for better request compatibility]]
 - 2026-04-15 · Apps and Integrations: [[Changes/OpenCode/2026-04-15-4-apps-and-integrations-changes-in-v1-4-4|4 Apps and Integrations changes in v1.4.4]]
-- 2026-04-15 · Other changes: [[Changes/OpenCode/2026-04-15-core-fixed-otel-header-parsing-when-a-header-value-contains|Core Fixed OTEL header parsing when a header value contains =]]
+- 2026-04-15 · Reliability and Performance: [[Changes/OpenCode/2026-04-15-core-fixed-otel-header-parsing-when-a-header-value-contains|Core Fixed OTEL header parsing when a header value contains =]]
 - 2026-04-15 · Developer Workflow: [[Changes/OpenCode/2026-04-15-2-developer-workflow-changes-in-v1-4-4|2 Developer Workflow changes in v1.4.4]]
 - 2026-04-15 · Other changes: [[Changes/OpenCode/2026-04-15-2-other-changes-in-v1-4-5|2 other changes in v1.4.5]]
 - 2026-04-15 · Mobile and Desktop: [[Changes/OpenCode/2026-04-15-2-mobile-and-desktop-changes-in-v1-4-6|2 Mobile and Desktop changes in v1.4.6]]
@@ -1085,7 +1085,7 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2026-02-24 · Mobile and Desktop: [[Changes/OpenCode/2026-02-24-24-mobile-and-desktop-changes-in-v1-2-11|24 Mobile and Desktop changes in v1.2.11]]
 - 2026-02-24 · Developer Workflow: [[Changes/OpenCode/2026-02-24-add-workspace-serve-command-experimental|Add workspace-serve command (experimental)]]
 - 2026-02-24 · Safety and Privacy: [[Changes/OpenCode/2026-02-24-core-normalize-paths-at-permission-boundaries-on-windows|Core Normalize paths at permission boundaries on Windows]]
-- 2026-02-20 · Agent Mode: [[Changes/OpenCode/2026-02-20-core-remove-user-agent-header-assertion-from-llm-test-to-fix-failing-test|Core Remove User-Agent header assertion from LLM test to fix failing test]]
+- 2026-02-20 · Reliability and Performance: [[Changes/OpenCode/2026-02-20-core-remove-user-agent-header-assertion-from-llm-test-to-fix-failing-test|Core Remove User-Agent header assertion from LLM test to fix failing test]]
 - 2026-02-20 · Model Support: [[Changes/OpenCode/2026-02-20-core-remove-unnecessary-deep-clones-from-session-loop-and-llm-stream|Core Remove unnecessary deep clones from session loop and LLM stream]]
 - 2026-02-20 · Apps and Integrations: [[Changes/OpenCode/2026-02-20-sdk-build-sdk-to-dist-instead-of-dist-src|SDK Build SDK to dist/ instead of dist/src]]
 - 2026-02-20 · Mobile and Desktop: [[Changes/OpenCode/2026-02-20-2-mobile-and-desktop-changes-in-v1-2-10-1|2 Mobile and Desktop changes in v1.2.10 + 1]]
@@ -1201,7 +1201,6 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2026-02-04 · Other changes: [[Changes/OpenCode/2026-02-04-2-other-changes-in-v1-1-50|2 other changes in v1.1.50]]
 - 2026-02-04 · Developer Workflow: [[Changes/OpenCode/2026-02-04-terminal-restore-direct-osc52-support|Terminal Restore direct OSC52 support]]
 - 2026-02-04 · Agent Mode: [[Changes/OpenCode/2026-02-04-2-agent-mode-changes-in-v1-1-50|2 Agent Mode changes in v1.1.50]]
-- 2026-02-04 · Agent Mode: [[Changes/OpenCode/2026-02-04-document-the-built-in-agents|Document the built-in agents]]
 - 2026-02-04 · Developer Workflow: [[Changes/OpenCode/2026-02-04-6-developer-workflow-changes-in-v1-1-50|6 Developer Workflow changes in v1.1.50]]
 - 2026-02-04 · Agent Mode: [[Changes/OpenCode/2026-02-04-core-prioritize-opencode-config-dir-for-agents-md|Core Prioritize OPENCODE_CONFIG_DIR for AGENTS.md]]
 - 2026-02-04 · Mobile and Desktop: [[Changes/OpenCode/2026-02-04-8-mobile-and-desktop-changes-in-v1-1-50|8 Mobile and Desktop changes in v1.1.50]]
@@ -1218,7 +1217,7 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2026-02-03 · Apps and Integrations: [[Changes/OpenCode/2026-02-03-2-apps-and-integrations-changes-in-v1-1-49|2 Apps and Integrations changes in v1.1.49]]
 - 2026-02-03 · Projects and Workspaces: [[Changes/OpenCode/2026-02-03-desktop-add-project-context-menu-on-right-click|Desktop Add project context menu on right-click]]
 - 2026-02-03 · Model Support: [[Changes/OpenCode/2026-02-03-5-model-support-changes-in-v1-1-49|5 Model Support changes in v1.1.49]]
-- 2026-02-03 · Agent Mode: [[Changes/OpenCode/2026-02-03-4-agent-mode-changes-in-v1-1-49|4 Agent Mode changes in v1.1.49]]
+- 2026-02-03 · Other changes: [[Changes/OpenCode/2026-02-03-4-agent-mode-changes-in-v1-1-49|4 other changes in v1.1.49]]
 - 2026-02-03 · Developer Workflow: [[Changes/OpenCode/2026-02-03-revert-pull-request-that-was-mistakenly-merged|Revert pull request that was mistakenly merged]]
 - 2026-01-31 · Mobile and Desktop: [[Changes/OpenCode/2026-01-31-3-mobile-and-desktop-changes-in-v1-1-48|3 Mobile and Desktop changes in v1.1.48]]
 - 2026-01-31 · Other changes: [[Changes/OpenCode/2026-01-31-7-other-changes-in-v1-1-48|7 other changes in v1.1.48]]
@@ -1263,13 +1262,13 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2026-01-25 · Reliability and Performance: [[Changes/OpenCode/2026-01-25-3-reliability-and-performance-changes-in-v1-1-35|3 Reliability and Performance changes in v1.1.35]]
 - 2026-01-25 · Mobile and Desktop: [[Changes/OpenCode/2026-01-25-66-mobile-and-desktop-changes-in-v1-1-35|66 Mobile and Desktop changes in v1.1.35]]
 - 2026-01-25 · Account and Access: [[Changes/OpenCode/2026-01-25-desktop-auto-open-oauth-links-for-codex-and-copilot|Desktop Auto-open OAuth links for Codex and Copilot]]
-- 2026-01-25 · Agent Mode: [[Changes/OpenCode/2026-01-25-2-agent-mode-changes-in-v1-1-35|2 Agent Mode changes in v1.1.35]]
+- 2026-01-25 · Other changes: [[Changes/OpenCode/2026-01-25-2-agent-mode-changes-in-v1-1-35|2 other changes in v1.1.35]]
 - 2026-01-25 · Safety and Privacy: [[Changes/OpenCode/2026-01-25-2-safety-and-privacy-changes-in-v1-1-35|2 Safety and Privacy changes in v1.1.35]]
 - 2026-01-25 · Model Support: [[Changes/OpenCode/2026-01-25-desktop-fixed-crash-when-no-default-model-is-set|Desktop Fixed crash when no default model is set]]
 - 2026-01-25 · Editor Experience: [[Changes/OpenCode/2026-01-25-3-editor-experience-changes-in-v1-1-35|3 Editor Experience changes in v1.1.35]]
 - 2026-01-25 · Other changes: [[Changes/OpenCode/2026-01-25-4-other-changes-in-v1-1-35|4 other changes in v1.1.35]]
 - 2026-01-25 · Mobile and Desktop: [[Changes/OpenCode/2026-01-25-3-mobile-and-desktop-changes-in-v1-1-36|3 Mobile and Desktop changes in v1.1.36]]
-- 2026-01-25 · Context Window: [[Changes/OpenCode/2026-01-25-3-context-window-changes-in-v1-1-35|3 Context Window changes in v1.1.35]]
+- 2026-01-25 · Other changes: [[Changes/OpenCode/2026-01-25-3-context-window-changes-in-v1-1-35|3 other changes in v1.1.35]]
 - 2026-01-25 · Other changes: [[Changes/OpenCode/2026-01-25-core-make-question-validation-more-lax-to-avoid-tool-call-failures|Core Make question validation more lax to avoid tool call failures]]
 - 2026-01-25 · Apps and Integrations: [[Changes/OpenCode/2026-01-25-2-apps-and-integrations-changes-in-v1-1-35|2 Apps and Integrations changes in v1.1.35]]
 - 2026-01-25 · Voice and Audio: [[Changes/OpenCode/2026-01-25-desktop-add-state-to-pause-existing-audio-for-demo-menus-and-add-support-for-aud|Desktop Add state to pause existing audio for demo menus and add support for audio…]]
@@ -1333,7 +1332,7 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2026-01-19 · Other changes: [[Changes/OpenCode/2026-01-19-21-other-changes-in-v1-1-26|21 other changes in v1.1.26]]
 - 2026-01-19 · Model Support: [[Changes/OpenCode/2026-01-19-4-model-support-changes-in-v1-1-26|4 Model Support changes in v1.1.26]]
 - 2026-01-19 · Developer Workflow: [[Changes/OpenCode/2026-01-19-16-developer-workflow-changes-in-v1-1-26|16 Developer Workflow changes in v1.1.26]]
-- 2026-01-19 · Pricing Model: [[Changes/OpenCode/2026-01-19-core-use-single-global-event-subscription-and-route-by-session-id-in-acp|Core Use single global event subscription and route by session ID in ACP]]
+- 2026-01-19 · Other changes: [[Changes/OpenCode/2026-01-19-core-use-single-global-event-subscription-and-route-by-session-id-in-acp|Core Use single global event subscription and route by session ID in ACP]]
 - 2026-01-19 · Automation and Scheduling: [[Changes/OpenCode/2026-01-19-core-add-scheduler-and-cleanup-module|Core Add scheduler and cleanup module]]
 - 2026-01-16 · Account and Access: [[Changes/OpenCode/2026-01-16-core-add-oauth-redirect-uri-configuration-for-mcp-servers|Core Add OAuth redirect URI configuration for MCP servers]]
 - 2026-01-16 · Model Support: [[Changes/OpenCode/2026-01-16-2-model-support-changes-in-v1-1-24|2 Model Support changes in v1.1.24]]
@@ -1342,7 +1341,7 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2026-01-16 · Apps and Integrations: [[Changes/OpenCode/2026-01-16-3-apps-and-integrations-changes-in-v1-1-24|3 Apps and Integrations changes in v1.1.24]]
 - 2026-01-16 · Mobile and Desktop: [[Changes/OpenCode/2026-01-16-17-mobile-and-desktop-changes-in-v1-1-24|17 Mobile and Desktop changes in v1.1.24]]
 - 2026-01-16 · Apps and Integrations: [[Changes/OpenCode/2026-01-16-core-reinstall-plugins-when-cache-module-is-missing|Core Reinstall plugins when cache module is missing]]
-- 2026-01-16 · Agent Mode: [[Changes/OpenCode/2026-01-16-3-agent-mode-changes-in-v1-1-24|3 Agent Mode changes in v1.1.24]]
+- 2026-01-16 · Other changes: [[Changes/OpenCode/2026-01-16-3-agent-mode-changes-in-v1-1-24|3 other changes in v1.1.24]]
 - 2026-01-16 · Other changes: [[Changes/OpenCode/2026-01-16-core-revert-tool-attachment-fix-to-prevent-them-being-sent-as-user-messages|Core Revert tool attachment fix to prevent them being sent as user messages]]
 - 2026-01-16 · Mobile and Desktop: [[Changes/OpenCode/2026-01-16-4-mobile-and-desktop-changes-in-v1-1-25|4 Mobile and Desktop changes in v1.1.25]]
 - 2026-01-16 · Other changes: [[Changes/OpenCode/2026-01-16-9-other-changes-in-v1-1-24|9 other changes in v1.1.24]]
@@ -1362,7 +1361,7 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2026-01-15 · Interface Experience: [[Changes/OpenCode/2026-01-15-5-interface-experience-changes-in-v1-1-23|5 Interface Experience changes in v1.1.23]]
 - 2026-01-14 · Account and Access: [[Changes/OpenCode/2026-01-14-core-skip-duplicate-system-prompt-for-codex-oauth-sessions|Core Skip duplicate system prompt for Codex OAuth sessions]]
 - 2026-01-14 · Model Support: [[Changes/OpenCode/2026-01-14-2-model-support-changes-in-v1-1-19|2 Model Support changes in v1.1.19]]
-- 2026-01-14 · Agent Mode: [[Changes/OpenCode/2026-01-14-3-agent-mode-changes-in-v1-1-19|3 Agent Mode changes in v1.1.19]]
+- 2026-01-14 · Other changes: [[Changes/OpenCode/2026-01-14-3-agent-mode-changes-in-v1-1-19|3 other changes in v1.1.19]]
 - 2026-01-14 · Apps and Integrations: [[Changes/OpenCode/2026-01-14-sdk-add-missing-metadata-and-ask-definitions-to-toolcontext-type|SDK Add missing metadata() and ask() definitions to ToolContext type]]
 - 2026-01-14 · Other changes: [[Changes/OpenCode/2026-01-14-2-other-changes-in-v1-1-19|2 other changes in v1.1.19]]
 - 2026-01-14 · Agent Mode: [[Changes/OpenCode/2026-01-14-do-not-allow-agent-to-ask-custom-less-questions|Do not allow agent to ask custom-less questions]]

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 22826261d227cfc79c62e819b32915bf1ff91e7d34f32a6e3c6018dbe60faaa8
+machine_hash: 7c802a70f1eacc3b4de516fc781ed7184d849845bc23db1e918d83a5a1e6eebf
 product: opencode
 product_name: OpenCode
 record:
@@ -60,6 +60,8 @@ type: change
 # Core Handle NotFoundError for non-shared sessions in sync
 
 **OpenCode** · 2026-01-04 · [[Themes/collaboration|Collaboration]] · [Official source](https://opencode.ai/changelog/v1.1.1) · from [[Releases/OpenCode/opencode-2026-01-04-v1-1-1-588acaae|v1.1.1]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -94,7 +96,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
+- Earliest classified record in the tracked set (unreviewed): 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

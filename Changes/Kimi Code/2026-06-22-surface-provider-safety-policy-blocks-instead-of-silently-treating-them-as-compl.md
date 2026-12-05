@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: ae811644ce7a7da06e104c09f9cc7e1c8f81e6251f58babe1606365275f973da
+machine_hash: fd03abdbad2e8ab2ec2b8b0bbf24c1fa39418bae68527e1eb6c2ee44c784abea
 product: kimi-code
 product_name: Kimi Code
 record:
@@ -73,6 +73,8 @@ type: change
 # Surface provider safety-policy blocks instead of silently treating them as completed…
 
 **Kimi Code** · 2026-06-22 · [[Themes/context-window|Context Window]] · [Official source](https://github.com/MoonshotAI/kimi-code/blob/main/docs/en/release-notes/changelog.md) · from [[Releases/Kimi Code/kimi-code-2026-06-22-0-19-0-b83b2066|Kimi Code 0.19.0 (2026-06-22)]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -102,7 +104,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

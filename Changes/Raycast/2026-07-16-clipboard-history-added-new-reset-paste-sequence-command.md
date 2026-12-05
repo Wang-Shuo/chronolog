@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 0b9dce7fba0449fe0fd40d416240ae397ef3178383412ff06fd46b9d5f2504be
+machine_hash: b57c20020a2b1c46fa5e95b754ff9d78ee42f5fe69207df36990f3f4ec02b31f
 product: raycast
 product_name: Raycast
 record:
@@ -62,6 +62,8 @@ type: change
 # Clipboard History : Added new Reset Paste Sequence command
 
 **Raycast** · 2026-07-16 · [[Themes/developer-workflow|Developer Workflow]] · [Official source](https://www.raycast.com/changelog/macos/0-69) · from [[Releases/Raycast/raycast-2026-07-16-macos-0-69-aa9bbacf|Raycast macos 0.69]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -93,7 +95,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
+- Earliest classified record in the tracked set (unreviewed): 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

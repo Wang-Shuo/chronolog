@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 851d031db882532710f5401ad4c3f3b7da29f019ef627babc8b97f615f8bdb61
+machine_hash: 38e9f3eb2c8ccf2d563ebcc08983da953f3b8946797a31ad9db2fdd062615c04
 product: ollama
 product_name: Ollama
 record:
@@ -61,6 +61,8 @@ type: change
 # Improved progress bar when running `ollama pull` with a simpler design that displays…
 
 **Ollama** · 2023-11-30 · [[Themes/reliability-performance|Reliability and Performance]] · [Official source](https://github.com/ollama/ollama/releases/tag/v0.1.13) · from [[Releases/Ollama/ollama-2023-11-30-v0-1-13-github-132016464-45c6b30c|v0.1.13]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -72,7 +74,6 @@ type: change
 <!-- chronolog:begin region="context" -->
 ## Also in this release
 
-- [[Changes/Ollama/2023-11-30-set-the-context-size-to-16k-set-parameter-num-ctx-16384|Set the context size to 16K: /set parameter num_ctx 16384]] · Context Window
 - [[Changes/Ollama/2023-11-30-3-model-support-changes-in-v0-1-13|3 Model Support changes in v0.1.13]] · Model Support
 - [[Changes/Ollama/2023-11-30-4-other-changes-in-v0-1-13|4 other changes in v0.1.13]] · Other changes
 <!-- chronolog:end -->
@@ -87,7 +88,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

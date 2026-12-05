@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 776aba555d1a4256e4625f94cf3babf5a6fcb48c04f57f30718e688e71872d0d
+machine_hash: 1e6c5c0b188886369022c1e7c210f3a40f6d7d12a739161af090c56afbd61fcc
 product: raycast
 product_name: Raycast
 record:
@@ -46,7 +46,8 @@ record:
   title: Auto-switch Keyboard Layout
   type: change
 related_changes:
-- '[[Changes/Raycast/2020-11-19-feature-previews|Feature Previews]]'
+- '[[Changes/Raycast/2020-11-11-preferences-we-ve-added-a-new-shiny-about-tab|Preferences:
+  We’ve added a new shiny About tab]]'
 - '[[Changes/Descript/2020-12-17-previously-descript-only-corrected-capitalization-and-punctuation-while-making-e|Auto-correct
   capitalization and punctuation while editing]]'
 - '[[Changes/Descript/2020-12-17-now-you-can-edit-the-name-of-a-page-directly-on-the-page-just-open-up-the-share|Edit
@@ -62,6 +63,8 @@ type: change
 # Auto-switch Keyboard Layout
 
 **Raycast** · 2020-12-22 · [[Themes/editor-experience|Editor Experience]] · [Official source](https://www.raycast.com/changelog/macos-v1/1-5-1) · from [[Releases/Raycast/raycast-2020-12-22-macos-v1-1-5-1-4c6cb0a5|Raycast macos-v1 1.5.1]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -93,7 +96,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

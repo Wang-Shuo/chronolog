@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 3c201cd58246a95950512291ef7d8be594ef8295b109830fc99f20c5153e7f02
+machine_hash: 0516b47608d47c765888317ed4f44e6b497502eee2c2aacec3b236505cedecba
 product: ollama
 product_name: Ollama
 record:
@@ -40,12 +40,12 @@ record:
   title: 'llm: transcode WebP images for llama-server'
   type: change
 related_changes:
-- '[[Changes/Cline/2026-08-14-2-model-support-changes-in-v4-1-10|2 Model Support changes
-  in v4.1.10]]'
 - '[[Changes/GitHub Copilot CLI/2026-08-14-update-model-configurations|Update model
   configurations]]'
 - '[[Changes/Notion/2026-08-14-no-more-guessing-which-model-to-use|Model selection,
   simplified]]'
+- '[[Changes/Ollama/2026-08-14-this-release-adds-the-support-of-qwen-3-8-27b-https-ollama-com-library-qwen3-8-q|Ollama
+  adds the support of Qwen 3.8 27B((source link)]]'
 source_release: '[[Releases/Ollama/ollama-2026-08-15-v0-32-14-github-371138535-ce05405f|ollama-2026-08-15-v0-32-14-github-371138535-ce05405f]]'
 source_type: github_releases
 theme: model-support
@@ -57,6 +57,8 @@ type: change
 # llm: transcode WebP images for llama-server
 
 **Ollama** · 2026-08-15 · [[Themes/model-support|Model Support]] · [Official source](https://github.com/ollama/ollama/releases/tag/v0.32.14) · from [[Releases/Ollama/ollama-2026-08-15-v0-32-14-github-371138535-ce05405f|v0.32.14]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -74,14 +76,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Model Support
 
-- Earlier: 2026-08-14 · Notion · [[Changes/Notion/2026-08-14-no-more-guessing-which-model-to-use|Model selection, simplified]]
+- Earlier: 2026-08-14 · Ollama · [[Changes/Ollama/2026-08-14-this-release-adds-the-support-of-qwen-3-8-27b-https-ollama-com-library-qwen3-8-q|Ollama adds the support of Qwen 3.8 27B((source link)]]
 - Later: 2026-08-17 · Claude Code · [[Changes/Claude Code/2026-08-17-2-model-support-changes-in-v2-1-234|2 Model Support changes in v2.1.234]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

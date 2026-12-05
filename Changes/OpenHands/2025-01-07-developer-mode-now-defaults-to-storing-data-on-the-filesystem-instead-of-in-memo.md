@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 36a8d3777d3e7bd30eff61bde8d11b808ec3d96818d04a0c4e03d25538db977e
+machine_hash: e46ac0678f7dcdfc05cbf831be47a56c5155e9cfee611b4af792de84122133e6
 product: openhands
 product_name: OpenHands
 record:
@@ -70,6 +70,8 @@ type: change
 # Developer mode now defaults to storing data on the filesystem instead of in-memory…
 
 **OpenHands** · 2025-01-07 · [[Themes/memory|Memory and Personalization]] · [Official source](https://github.com/OpenHands/OpenHands/releases/tag/0.19.0) · from [[Releases/OpenHands/openhands-2025-01-07-0-19-0-github-193581612-a242e2a9|0.19.0 - 2025-01-07]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -96,7 +98,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-20 · ChatGPT · [[Changes/ChatGPT/2023-07-20-we-re-starting-to-roll-out-custom-instructions-giving-you-more-control-over-chat-37833c|Custom instructions are rolling out in beta]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-20 · ChatGPT · [[Changes/ChatGPT/2023-07-20-we-re-starting-to-roll-out-custom-instructions-giving-you-more-control-over-chat-37833c|Custom instructions are rolling out in beta]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

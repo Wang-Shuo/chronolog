@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 317e73706553bb4100c0c24de1d78dcda540811ecfed922bb794301a302c0e25
+machine_hash: 28bb40b6f1bb0c66832ef7dcd09684073ef76aa0ad8ca40f1c0cf588d4474f9f
 product: raycast
 product_name: Raycast
 record:
@@ -64,6 +64,8 @@ type: change
 # My Schedule & Google Extension
 
 **Raycast** · 2022-02-23 · [[Themes/automation-scheduling|Automation and Scheduling]] · [Official source](https://www.raycast.com/changelog/macos-v1/1-29-0) · from [[Releases/Raycast/raycast-2022-02-23-macos-v1-1-29-0-ed296475|Raycast macos-v1 1.29.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -93,7 +95,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-change-gain-with-volume-automation|Change gain, with volume automation]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-change-gain-with-volume-automation|Change gain, with volume automation]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

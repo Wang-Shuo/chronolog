@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: pricing
-machine_hash: 40306e4347fbb175b4acc4c7ec0596fadd1d1f0333b2550b147b472e4b2674d5
+machine_hash: cdd2eb9fc6748aee8a6ff3eca96c7a9a1e4acf43683e27c22767447250db236f
 product: cline
 product_name: Cline
 record:
@@ -58,6 +58,8 @@ type: change
 # ENG-435/xAI provider cost issue
 
 **Cline** · 2025-04-15 · [[Themes/pricing-model|Pricing Model]] · Pricing · [Official source](https://github.com/cline/cline/releases/tag/v3.12.3) · from [[Releases/Cline/cline-2025-04-15-v3-12-3-github-212368217-38c03657|v3.12.3]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -83,7 +85,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

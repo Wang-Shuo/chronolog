@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: change
-machine_hash: 2084f7c8bac7e38f062deebf5df81d49b4e94534a7fe30e78084c1ce202e470d
+machine_hash: 902ec531fcf2bd255df5958ca9b67d5a720e9dda33c015438d7161eccfef35f3
 product: notion
 product_name: Notion
 record:
@@ -82,6 +82,8 @@ type: change
 # Control which AI models your agents can use
 
 **Notion** · 2026-09-09 · [[Themes/enterprise-admin|Enterprise and Administration]] · [Official source](https://www.notion.com/releases/2026-09-09) · from [[Releases/Notion/notion-2026-09-09-https-www-notion-com-releases-2026-09-09-20f50973|Control which AI models your agents can use]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -106,7 +108,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
+- Earliest classified record in the tracked set (unreviewed): 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -1,23 +1,22 @@
 ---
 card_id: descript-2025-02-04-285dd0
 date: '2025-02-04'
-description: 'Descript · 2025-02-04 · Enterprise and Administration: For Enterprise
-  users:'
+description: 'Descript · 2025-02-04 · Voice and Audio: For Enterprise users:'
 diffusion:
-  first_in_tracked: '[[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export
-    members as CSV (for Enterprise Plans) Quickly download a list of the people…]]'
+  first_in_tracked: '[[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support
+    for Inline Notes]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 1848
+  lag_days: 2402
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
-  theme: enterprise-admin
+  theme: voice
   tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 6608735a4320445627889003395e9ed09ce5b081ce75ef1af7af8bff9b260822
+machine_hash: f4de0b8b6ee2484f21d9c4399c831b9341af8e1ee242017e89d4fdc8989eccc4
 product: descript
 product_name: Descript
 record:
@@ -40,18 +39,20 @@ record:
   slug: for-enterprise-users
   source_release: descript-2025-02-04-67a23b91579cdd7886863af8-b12796a1
   source_type: canny_changelog
-  theme: enterprise-admin
+  theme: voice
+  theme_resolution: semantic-boundary-review-v1
   title: For Enterprise users
   type: change
 related_changes:
-- '[[Changes/Replit/2025-01-10-teams-and-enterprise|Teams and Enterprise]]'
-- '[[Changes/Devin/2025-01-16-introducing-devin-enterprise-accounts|Introducing Devin
-  enterprise accounts]]'
-- "[[Changes/Open WebUI/2025-01-22-chat-controls-permissions-admins-can-now-disable-chat-controls-access-for-users|\U0001F512
-  Chat Controls Permissions]]"
+- '[[Changes/Descript/2025-01-28-auto-detect-transcription-language|Auto-detect transcription
+  language]]'
+- '[[Changes/AnythingLLM/2025-01-29-audio-file-validations-by-shatfield4-in-https-github-com-mintplex-labs-anything|Audio
+  file validations]]'
+- '[[Changes/Descript/2025-02-04-you-can-hear-a-before-and-after-sample-below-this-voice-was-trained-first-on-our|You
+  can hear a before and after sample below]]'
 source_release: '[[Releases/Descript/descript-2025-02-04-67a23b91579cdd7886863af8-b12796a1|descript-2025-02-04-67a23b91579cdd7886863af8-b12796a1]]'
 source_type: canny_changelog
-theme: enterprise-admin
+theme: voice
 title: For Enterprise users
 type: change
 ---
@@ -59,7 +60,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # For Enterprise users
 
-**Descript** · 2025-02-04 · [[Themes/enterprise-admin|Enterprise and Administration]] · [Official source](https://feedback.descript.com/changelog/enterprise-users-get-ready-improved-custom-ai-speakers) · from [[Releases/Descript/descript-2025-02-04-67a23b91579cdd7886863af8-b12796a1|Enterprise users get ready - improved custom AI Speakers]]
+**Descript** · 2025-02-04 · [[Themes/voice|Voice and Audio]] · [Official source](https://feedback.descript.com/changelog/enterprise-users-get-ready-improved-custom-ai-speakers) · from [[Releases/Descript/descript-2025-02-04-67a23b91579cdd7886863af8-b12796a1|Enterprise users get ready - improved custom AI Speakers]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -79,16 +82,16 @@ type: change
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Enterprise and Administration
+## Nearby in Voice and Audio
 
-- Earlier: 2025-01-22 · Open WebUI · [[Changes/Open WebUI/2025-01-22-chat-controls-permissions-admins-can-now-disable-chat-controls-access-for-users|🔒 Chat Controls Permissions]]
+- Earlier: 2025-01-29 · AnythingLLM · [[Changes/AnythingLLM/2025-01-29-audio-file-validations-by-shatfield4-in-https-github-com-mintplex-labs-anything|Audio file validations]]
 - Later: 2025-02-11 · Descript · [[Changes/Descript/2025-02-11-exclusive-to-business-and-enterprise-users-improved-custom-ai-speakers|Exclusive to Business and Enterprise users — improved custom AI speakers]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

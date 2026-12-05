@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 250cbb2a70b6840c9d44805ee97e33bd88c33f69f80819818bb63ac506112b15
+machine_hash: 6f9f18aebff035bd9256f4a60f0481bae8c30b85a310e9070d82675a9f2de8d1
 product: descript
 product_name: Descript
 record:
@@ -61,6 +61,8 @@ type: change
 # A real voice library
 
 **Descript** · 2026-09-17 · [[Themes/voice|Voice and Audio]] · Launch · [Official source](https://feedback.descript.com/changelog/release-roundupseptember-17-2026) · from [[Releases/Descript/descript-2026-09-17-6aac58f57c214588f9dd5e0b-e24c9e31|Release roundup—September 17, 2026]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -104,7 +106,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

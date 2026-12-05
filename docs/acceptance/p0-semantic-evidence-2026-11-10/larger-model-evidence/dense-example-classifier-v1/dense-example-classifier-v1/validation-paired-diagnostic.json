@@ -1,0 +1,222 @@
+{
+  "purpose": "Paired diagnosis on previously known133 development records; not independent evidence",
+  "sample_size": 133,
+  "baseline_correct": 96,
+  "dense_example_correct": 86,
+  "net_change": -10,
+  "transitions": {
+    "both_correct": 79,
+    "corrected": 7,
+    "regressed": 17,
+    "both_wrong_same_prediction": 25,
+    "both_wrong_different_prediction": 5
+  },
+  "changed_predictions": [
+    {
+      "card_id": "chatgpt-2022-12-15-6d306d",
+      "expected": "pricing-model",
+      "previous": "pricing-model",
+      "prediction": "reliability-performance",
+      "transition": "regressed"
+    },
+    {
+      "card_id": "chatgpt-2026-08-28-b4c5da",
+      "expected": "apps-integrations",
+      "previous": "apps-integrations",
+      "prediction": "account-access",
+      "transition": "regressed"
+    },
+    {
+      "card_id": "cline-2025-08-20-3ab5b9",
+      "expected": "developer-workflow",
+      "previous": "developer-workflow",
+      "prediction": "reliability-performance",
+      "transition": "regressed"
+    },
+    {
+      "card_id": "codex-cli-2026-10-27-4a08f0",
+      "expected": "interface-experience",
+      "previous": "interface-experience",
+      "prediction": "projects-workspaces",
+      "transition": "regressed"
+    },
+    {
+      "card_id": "descript-2025-10-14-a48255",
+      "expected": "video-generation",
+      "previous": "video-generation",
+      "prediction": "uncategorized",
+      "transition": "regressed"
+    },
+    {
+      "card_id": "elevenlabs-2025-06-23-5686e6",
+      "expected": "apps-integrations",
+      "previous": "apps-integrations",
+      "prediction": "uncategorized",
+      "transition": "regressed"
+    },
+    {
+      "card_id": "elevenlabs-2026-08-24-3d1765",
+      "expected": "agent-mode",
+      "previous": "apps-integrations",
+      "prediction": "agent-mode",
+      "transition": "corrected"
+    },
+    {
+      "card_id": "gamma-2026-05-15-78de63",
+      "expected": "presentation-creation",
+      "previous": "presentation-creation",
+      "prediction": "image-generation",
+      "transition": "regressed"
+    },
+    {
+      "card_id": "gemini-cli-2026-06-03-75931d",
+      "expected": "uncategorized",
+      "previous": "uncategorized",
+      "prediction": "context-window",
+      "transition": "regressed"
+    },
+    {
+      "card_id": "ollama-2025-07-02-1783f9",
+      "expected": "model-support",
+      "previous": "file-data",
+      "prediction": "reliability-performance",
+      "transition": "both_wrong_different_prediction"
+    },
+    {
+      "card_id": "openclaw-2026-11-05-d8b733",
+      "expected": "projects-workspaces",
+      "previous": "projects-workspaces",
+      "prediction": "reliability-performance",
+      "transition": "regressed"
+    },
+    {
+      "card_id": "openhands-2026-10-27-8e1484",
+      "expected": "uncategorized",
+      "previous": "developer-workflow",
+      "prediction": "uncategorized",
+      "transition": "corrected"
+    },
+    {
+      "card_id": "runway-2026-07-21-b49513",
+      "expected": "model-support",
+      "previous": "model-support",
+      "prediction": "video-generation",
+      "transition": "regressed"
+    },
+    {
+      "card_id": "superwhisper-2025-08-20-4330c9",
+      "expected": "voice",
+      "previous": "voice",
+      "prediction": "interface-experience",
+      "transition": "regressed"
+    },
+    {
+      "card_id": "zai-api-2026-04-07-de3f85",
+      "expected": "agent-mode",
+      "previous": "agent-mode",
+      "prediction": "model-support",
+      "transition": "regressed"
+    },
+    {
+      "card_id": "claude-2026-06-23-b66b78",
+      "expected": "agent-mode",
+      "previous": "apps-integrations",
+      "prediction": "agent-mode",
+      "transition": "corrected"
+    },
+    {
+      "card_id": "cline-2026-02-05-8fcb57",
+      "expected": "model-support",
+      "previous": "uncategorized",
+      "prediction": "model-support",
+      "transition": "corrected"
+    },
+    {
+      "card_id": "codex-cli-2025-08-12-5d9459",
+      "expected": "reliability-performance",
+      "previous": "reliability-performance",
+      "prediction": "context-window",
+      "transition": "regressed"
+    },
+    {
+      "card_id": "granola-2025-07-24-6ce749",
+      "expected": "editor-experience",
+      "previous": "meeting-notes",
+      "prediction": "editor-experience",
+      "transition": "corrected"
+    },
+    {
+      "card_id": "heygen-2026-03-31-c9ade8",
+      "expected": "skip",
+      "previous": "image-generation",
+      "prediction": "reliability-performance",
+      "transition": "both_wrong_different_prediction"
+    },
+    {
+      "card_id": "heygen-2026-05-19-00919f",
+      "expected": "model-support",
+      "previous": "model-support",
+      "prediction": "apps-integrations",
+      "transition": "regressed"
+    },
+    {
+      "card_id": "krea-2026-06-13-e762e3",
+      "expected": "account-access",
+      "previous": "apps-integrations",
+      "prediction": "account-access",
+      "transition": "corrected"
+    },
+    {
+      "card_id": "manus-2025-06-20-92e236",
+      "expected": "account-access",
+      "previous": "agent-mode",
+      "prediction": "apps-integrations",
+      "transition": "both_wrong_different_prediction"
+    },
+    {
+      "card_id": "microsoft-365-copilot-2026-08-11-b87a75",
+      "expected": "enterprise-admin",
+      "previous": "enterprise-admin",
+      "prediction": "search-browsing",
+      "transition": "regressed"
+    },
+    {
+      "card_id": "midjourney-2024-10-23-dd109e",
+      "expected": "image-generation",
+      "previous": "image-generation",
+      "prediction": "editor-experience",
+      "transition": "regressed"
+    },
+    {
+      "card_id": "midjourney-2024-03-21-d31ba8",
+      "expected": "image-generation",
+      "previous": "image-generation",
+      "prediction": "reliability-performance",
+      "transition": "regressed"
+    },
+    {
+      "card_id": "opencode-2026-04-19-9807e8",
+      "expected": "model-support",
+      "previous": "reliability-performance",
+      "prediction": "apps-integrations",
+      "transition": "both_wrong_different_prediction"
+    },
+    {
+      "card_id": "opencode-2026-01-05-b74485",
+      "expected": "apps-integrations",
+      "previous": "reliability-performance",
+      "prediction": "model-support",
+      "transition": "both_wrong_different_prediction"
+    },
+    {
+      "card_id": "openhands-2025-11-05-f31376",
+      "expected": "developer-workflow",
+      "previous": "interface-experience",
+      "prediction": "developer-workflow",
+      "transition": "corrected"
+    }
+  ],
+  "old_labels_changed": false,
+  "source_inputs_identical": true,
+  "statistical_improvement_claimed": false
+}

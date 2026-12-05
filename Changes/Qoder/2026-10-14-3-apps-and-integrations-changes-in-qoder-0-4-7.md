@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 87f69fe673efe9fd5e5cdad2dbcc43ddfecb19cef170e18221a06c2de964f52a
+machine_hash: 8706c8cec3cc0d1c678b8db0cb31377d88874dbdd9ea3494c8412f0c88eb0286
 product: qoder
 product_name: Qoder
 record:
@@ -67,6 +67,8 @@ type: change
 # 3 Apps and Integrations changes in Qoder 0.4.7
 
 **Qoder** · 2026-10-14 · [[Themes/apps-integrations|Apps and Integrations]] · Digest · [Official source](https://changelog.qoder.com/app#0.4.7) · from [[Releases/Qoder/qoder-2026-10-14-0-4-7-c98dae8c|Qoder 0.4.7]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -85,8 +87,8 @@ Source: https://changelog.qoder.com/app#0.4.7
 ## Also in this release
 
 - [[Changes/Qoder/2026-10-14-remote-ssh-select-git-branches-in-remote-sessions-and-import-qoder-ide-task-hist|Remote SSH: Select Git branches in remote sessions and import Qoder IDE task…]] · Memory and Personalization
-- [[Changes/Qoder/2026-10-14-interactive-visualizations-agent-responses-in-local-tasks-can-now-display-intera|Interactive visualizations: Agent responses in local tasks can now display…]] · Agent Mode
-- [[Changes/Qoder/2026-10-14-locked-use-beta-on-macos-14-4-or-later-enable-locked-use-in-settings-computer-us|Locked use (Beta)]] · Enterprise and Administration
+- [[Changes/Qoder/2026-10-14-interactive-visualizations-agent-responses-in-local-tasks-can-now-display-intera|Interactive visualizations: Agent responses in local tasks can now display…]] · Artifact Creation
+- [[Changes/Qoder/2026-10-14-locked-use-beta-on-macos-14-4-or-later-enable-locked-use-in-settings-computer-us|Locked use (Beta)]] · Agent Mode
 - [[Changes/Qoder/2026-10-14-collaboration-through-conversation-accounts-with-collaboration-access-can-query|Collaboration through conversation]] · Collaboration
 - [[Changes/Qoder/2026-10-14-agent-teams-now-available-in-the-personal-edition-create-your-own-agent-team-wit|Agent Teams: Now available in the personal edition]] · Agent Mode
 - [[Changes/Qoder/2026-10-14-skill-evolution-suggestions-improved-readability-in-the-suggestions-popover-with|Skill evolution suggestions]] · Other changes
@@ -102,7 +104,7 @@ Source: https://changelog.qoder.com/app#0.4.7
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

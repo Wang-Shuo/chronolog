@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: f5a2e60970a43fd636dd0a7cf75c8de80507784d28a0650d704fd66f86bcf4a0
+machine_hash: 551af4967379e146ffe57aa486b297f05dbfa96e6bd3aad628574335be03a191
 product: v0
 product_name: v0
 record:
@@ -60,6 +60,8 @@ type: change
 # The "built with v0" badge respects branding settings on deployed apps…
 
 **v0** · 2026-05-15 · [[Themes/apps-integrations|Apps and Integrations]] · [Official source](https://v0.app/changelog#2026-05-15) · from [[Releases/v0/v0-2026-05-15-2026-05-15-d142aa2e|Claude Opus 4.7 Fast, agent browser screenshots, and more]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -92,7 +94,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

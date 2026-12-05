@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: a804f533a2ea08254e1b28cb7a1b2839fd950fc8966308f590c39aed2cbdc984
+machine_hash: 05e4f6d618bee670d7e35008fe542af549f6cb15c8e4536b0a68be51a6c3ea8a
 product: kimi-code
 product_name: Kimi Code
 record:
@@ -69,6 +69,8 @@ type: change
 # web: Add a Plugins panel to Settings for browsing the plugin marketplace…
 
 **Kimi Code** · 2026-09-02 · [[Themes/apps-integrations|Apps and Integrations]] · [Official source](https://github.com/MoonshotAI/kimi-code/blob/main/docs/en/release-notes/changelog.md) · from [[Releases/Kimi Code/kimi-code-2026-09-02-0-40-0-d3ae6ef8|Kimi Code 0.40.0 (2026-09-02)]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -97,7 +99,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

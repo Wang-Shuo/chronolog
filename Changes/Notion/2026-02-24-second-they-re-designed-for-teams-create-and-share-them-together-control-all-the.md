@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 0500df22d2094e96395dd844e14a27148c05604100d4576340fbafe7155aae39
+machine_hash: 005064e72a024ea53efde802552b66b2427ecfc0211efe5eaafa4e3d3ec95505
 product: notion
 product_name: Notion
 record:
@@ -45,11 +45,11 @@ record:
   title: Second, they’re designed for teams
   type: change
 related_changes:
+- '[[Changes/Midjourney/2026-02-17-thank-you-so-much-for-your-help-we-can-t-wait-to-share-v8-with-you-soon|Thank
+  you so much for your help!]]'
 - '[[Changes/ElevenLabs/2026-02-23-music|Music]]'
 - '[[Changes/Lovable/2026-02-23-external-collaborator-visibility|External collaborator
   visibility]]'
-- '[[Changes/Microsoft 365 Copilot/2026-02-24-connect-copilot-with-monday-com-to-track-work-and-team-progress-web-microsoft-36|Connect
-  Copilot with Monday.com to track work and team progress…]]'
 source_release: '[[Releases/Notion/notion-2026-02-24-https-www-notion-com-releases-2026-02-24-44f3629d|notion-2026-02-24-https-www-notion-com-releases-2026-02-24-44f3629d]]'
 source_type: notion_changelog
 theme: collaboration
@@ -61,6 +61,8 @@ type: change
 # Second, they’re designed for teams
 
 **Notion** · 2026-02-24 · [[Themes/collaboration|Collaboration]] · [Official source](https://www.notion.com/releases/2026-02-24) · from [[Releases/Notion/notion-2026-02-24-https-www-notion-com-releases-2026-02-24-44f3629d|Notion 3.3: Custom Agents]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -88,14 +90,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Collaboration
 
-- Earlier: 2026-02-24 · Microsoft 365 Copilot · [[Changes/Microsoft 365 Copilot/2026-02-24-connect-copilot-with-monday-com-to-track-work-and-team-progress-web-microsoft-36|Connect Copilot with Monday.com to track work and team progress…]]
+- Earlier: 2026-02-23 · Lovable · [[Changes/Lovable/2026-02-23-external-collaborator-visibility|External collaborator visibility]]
 - Later: 2026-02-24 · OpenCode · [[Changes/OpenCode/2026-02-24-core-acp-both-live-and-load-share-synthetic-pending-status-preceding-actual-data|Core ACP both live and load share synthetic pending status preceding actual data]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
+- Earliest classified record in the tracked set (unreviewed): 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

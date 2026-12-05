@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: ed748ebc160e650158cb8746c522882a82644f01a69facbc6f973efe00b6681c
+machine_hash: 47e5111c6f89c3133d1abd71be0ca5973c1af17eadff3b84ad8f33ba08200587
 product: ollama
 product_name: Ollama
 record:
@@ -73,6 +73,8 @@ type: change
 # Ollama will now parse data from ggml format models and use them to make sure…
 
 **Ollama** · 2023-08-18 · [[Themes/reliability-performance|Reliability and Performance]] · [Official source](https://github.com/ollama/ollama/releases/tag/v0.0.15) · from [[Releases/Ollama/ollama-2023-08-18-v0-0-15-github-117642921-18f200ff|v0.0.15]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -99,7 +101,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 50b37e930f1e844314cbf43e9c2ccbd773d973d6f25666d1b1b4e9233a313262
+machine_hash: cc9dc9340c9cfe5356b7d2af4dd6863093f6d1ce9949aa665d7811c48d52e4ca
 product: chatgpt
 product_name: ChatGPT
 record:
@@ -54,6 +54,12 @@ record:
   source_release: chatgpt-2025-03-27-improvements-to-gpt-4o-4bcfc1a7
   source_type: chatgpt_changelog
   theme: model-support
+  theme_review:
+    rationale: A named ChatGPT model snapshot gains behavior improvements.
+    reviewed_on: '2026-11-10'
+    reviewer: Codex · archived-evidence semantic review
+    source_sha256: 234f17455fb24d1df08e23a83fb7fce1659f40d624c30512548a4c4fdd94d672
+    theme: model-support
   title: “Fuzzy” improvements
   type: change
 related_changes:
@@ -73,6 +79,8 @@ type: change
 # “Fuzzy” improvements
 
 **ChatGPT** · 2025-03-27 · [[Themes/model-support|Model Support]] · Launch · [Official source](https://help.openai.com/en/articles/6825453-chatgpt-release-notes#improvements-to-gpt-4o) · from [[Releases/ChatGPT/chatgpt-2025-03-27-improvements-to-gpt-4o-4bcfc1a7|Improvements to GPT-4o]]
+
+Theme classification reviewed: 2026-11-10 · Codex · archived-evidence semantic review. This is not a capability launch-date review.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -99,7 +107,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: cbca1c495da2478b6cc2680654aa7c1120a120777fa1d1728855afb55f657c46
+machine_hash: 9cc6da58879f1ce90bba35262476cd53dd822e7aa1362ae4d5f0b6c9dbd2e94f
 product: descript
 product_name: Descript
 record:
@@ -43,9 +43,9 @@ record:
   title: Webcam recording now supported on Windows (early access feature)
   type: change
 related_changes:
+- '[[Changes/Notion/2021-10-12-the-ios-android-apps-now-include-pinch-to-zoom-support-for-images|The
+  iOS & Android apps now include pinch-to-zoom support for images]]'
 - '[[Changes/Notion/2021-10-19-better-comments-on-mobile|Better comments on mobile]]'
-- '[[Changes/Descript/2021-11-16-pause-screen-recordings-on-macos|Pause screen recordings
-  on macOS]]'
 - '[[Changes/Raycast/2021-11-30-window-management-added-previous-desktop-next-desktop-and-reasonable-size-comman|Window
   Management: Added "Previous Desktop", "Next Desktop" and "Reasonable Size" commands]]'
 source_release: '[[Releases/Descript/descript-2021-12-21-6390c9dd4a4a0d64fa56493c-14de707a|descript-2021-12-21-6390c9dd4a4a0d64fa56493c-14de707a]]'
@@ -59,6 +59,8 @@ type: change
 # Webcam recording now supported on Windows (early access feature)
 
 **Descript** · 2021-12-21 · [[Themes/mobile-desktop|Mobile and Desktop]] · Launch · [Official source](https://feedback.descript.com/changelog/version-29-release) · from [[Releases/Descript/descript-2021-12-21-6390c9dd4a4a0d64fa56493c-14de707a|Version 29 Release]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -84,7 +86,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

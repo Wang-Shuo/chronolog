@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 9db7192aadac8e725d4531f46692604012c9d27331314c79ea1bd71678aa8b4b
+machine_hash: ea4eaa34ee13cca5250614715bf1546959abb384e65240115fef9f98c9e77376
 product: raycast
 product_name: Raycast
 record:
@@ -42,12 +42,12 @@ record:
   title: Command + 1...9 shortcuts now work as expected in the Search Menu Items command
   type: change
 related_changes:
-- '[[Changes/Descript/2021-09-08-studio-sound-improvements|Studio Sound improvements]]'
-- '[[Changes/Notion/2021-09-08-now-it-s-much-easier-to-download-copy-share-images-from-ios-while-you-re-on-the|Now
-  it''s much easier to download, copy & share images from iOS while you''re on the
-  go]]'
+- '[[Changes/Raycast/2021-09-10-improved-performance-in-the-root-search|Improved performance
+  in the root search]]'
 - '[[Changes/Descript/2021-09-21-preview-our-new-clip-inspector|Preview our new clip
   inspector]]'
+- '[[Changes/Raycast/2021-09-23-new-applications-now-appear-faster-in-the-root-search|New
+  applications now appear faster in the root search]]'
 source_release: '[[Releases/Raycast/raycast-2021-10-13-macos-v1-1-25-0-fb22d58d|raycast-2021-10-13-macos-v1-1-25-0-fb22d58d]]'
 source_type: raycast_changelog
 theme: interface-experience
@@ -59,6 +59,8 @@ type: change
 # Command + 1...9 shortcuts now work as expected in the Search Menu Items command
 
 **Raycast** · 2021-10-13 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://www.raycast.com/changelog/macos-v1/1-25-0) · from [[Releases/Raycast/raycast-2021-10-13-macos-v1-1-25-0-fb22d58d|Raycast macos-v1 1.25.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -72,21 +74,21 @@ type: change
 
 - [[Changes/Raycast/2021-10-13-extensions-api-store-beta|Extensions API & Store Beta]] · Apps and Integrations
 - [[Changes/Raycast/2021-10-13-you-can-now-use-search-browser-bookmark-as-a-fallback-command|Use Search Browser Bookmark as a Fallback Command]] · Developer Workflow
+- [[Changes/Raycast/2021-10-13-you-can-now-navigate-to-any-extension-in-preferences-directly-from-the-root-sear|Navigate to any extension in Preferences directly from the root search using the new…]] · Interface Experience
 - [[Changes/Raycast/2021-10-13-the-calculator-now-automatically-handles-daylight-times-when-working-with-easter|The Calculator now automatically handles daylight times when working with Eastern…]] · Other changes
-- [[Changes/Raycast/2021-10-13-you-can-now-navigate-to-any-extension-in-preferences-directly-from-the-root-sear|Navigate to any extension in Preferences directly from the root search using the new…]] · Other changes
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Interface Experience
 
-- Earlier: 2021-09-21 · Descript · [[Changes/Descript/2021-09-21-preview-our-new-clip-inspector|Preview our new clip inspector]]
+- Earlier: 2021-09-23 · Raycast · [[Changes/Raycast/2021-09-23-new-applications-now-appear-faster-in-the-root-search|New applications now appear faster in the root search]]
 - Later: 2021-11-16 · Notion · [[Changes/Notion/2021-11-16-the-slash-command-dropdown-menu-now-returns-more-relevant-results-i-e-table-disp|The slash command dropdown menu now returns more relevant results…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

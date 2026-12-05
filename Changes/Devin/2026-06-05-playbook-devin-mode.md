@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: launch
-machine_hash: 97e6ad324a8a8db72e77229d58b1393eee3f35b038810e639b009a984c34af30
+machine_hash: a542d8118f5dac0e28fdea3f28ddd3f7510a9137e3e8cc40db9a9a6bf0c1ef15
 product: devin
 product_name: Devin
 record:
@@ -57,8 +57,8 @@ record:
   title: Playbook Devin Mode
   type: change
 related_changes:
-- '[[Changes/Raycast/2026-06-04-2-interface-experience-changes-in-raycast-macos-0-63|2
-  Interface Experience changes in Raycast macos 0.63]]'
+- '[[Changes/Raycast/2026-06-04-root-search-improved-ranking-for-localized-apps-and-settings-when-using-the-non|Root
+  Search: Improved ranking for localized apps and settings when using…]]'
 - '[[Changes/Devin/2026-06-05-session-counts-on-collapsed-sidebar|Session Counts on
   Collapsed Sidebar]]'
 - '[[Changes/Devin/2026-06-05-start-a-new-session-with-this-prompt|Start a New Session
@@ -74,6 +74,8 @@ type: change
 # Playbook Devin Mode
 
 **Devin** · 2026-06-05 · [[Themes/interface-experience|Interface Experience]] · Launch · [Official source](https://docs.devin.ai/release-notes/2026) · from [[Releases/Devin/devin-2026-06-05-2026-06-05-95c49499|Devin updates — 2026-06-05]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -101,14 +103,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Interface Experience
 
-- Earlier: 2026-06-04 · Raycast · [[Changes/Raycast/2026-06-04-2-interface-experience-changes-in-raycast-macos-0-63|2 Interface Experience changes in Raycast macos 0.63]]
+- Earlier: 2026-06-04 · Raycast · [[Changes/Raycast/2026-06-04-root-search-improved-ranking-for-localized-apps-and-settings-when-using-the-non|Root Search: Improved ranking for localized apps and settings when using…]]
 - Later: 2026-06-05 · GitHub Copilot CLI · [[Changes/GitHub Copilot CLI/2026-06-05-6-interface-experience-changes-in-v1-0-60|6 Interface Experience changes in v1.0.60]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

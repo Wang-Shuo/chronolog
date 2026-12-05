@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: a4010d56831d313d1cd733c0b5e9959ba9c920ba5c4e4950db6407b5ee94c910
+machine_hash: 4c47dbd3e01ada2a70574b092a1f7dde437f54ef82fbb08a78ae3e16e5741550
 product: gemini-cli
 product_name: Gemini CLI
 record:
@@ -59,6 +59,8 @@ type: change
 # 2 Interface Experience changes in v0.1.18
 
 **Gemini CLI** · 2025-08-06 · [[Themes/interface-experience|Interface Experience]] · Digest · [Official source](https://github.com/google-gemini/gemini-cli/releases/tag/v0.1.18) · from [[Releases/Gemini CLI/gemini-cli-2025-08-06-v0-1-18-github-237823435-7c1f8990|Release v0.1.18]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -80,14 +82,14 @@ Source: https://github.com/google-gemini/gemini-cli/releases/tag/v0.1.18
 - [[Changes/Gemini CLI/2025-08-06-6-automation-and-scheduling-changes-in-v0-1-18|6 Automation and Scheduling changes in v0.1.18]] · Automation and Scheduling
 - [[Changes/Gemini CLI/2025-08-06-26-apps-and-integrations-changes-in-v0-1-18|26 Apps and Integrations changes in v0.1.18]] · Apps and Integrations
 - [[Changes/Gemini CLI/2025-08-06-2-mobile-and-desktop-changes-in-v0-1-18|2 Mobile and Desktop changes in v0.1.18]] · Mobile and Desktop
-- [[Changes/Gemini CLI/2025-08-06-3-context-window-changes-in-v0-1-18|3 Context Window changes in v0.1.18]] · Context Window
-- [[Changes/Gemini CLI/2025-08-06-20-model-support-changes-in-v0-1-18|20 Model Support changes in v0.1.18]] · Model Support
 - [[Changes/Gemini CLI/2025-08-06-6-agent-mode-changes-in-v0-1-18|6 Agent Mode changes in v0.1.18]] · Agent Mode
 - [[Changes/Gemini CLI/2025-08-06-6-account-and-access-changes-in-v0-1-18|6 Account and Access changes in v0.1.18]] · Account and Access
 - [[Changes/Gemini CLI/2025-08-06-2-memory-and-personalization-changes-in-v0-1-18|2 Memory and Personalization changes in v0.1.18]] · Memory and Personalization
 - [[Changes/Gemini CLI/2025-08-06-31-developer-workflow-changes-in-v0-1-18|31 Developer Workflow changes in v0.1.18]] · Developer Workflow
 - [[Changes/Gemini CLI/2025-08-06-27-editor-experience-changes-in-v0-1-18|27 Editor Experience changes in v0.1.18]] · Editor Experience
+- [[Changes/Gemini CLI/2025-08-06-3-context-window-changes-in-v0-1-18|3 other changes in v0.1.18]] · Other changes
 - [[Changes/Gemini CLI/2025-08-06-114-other-changes-in-v0-1-18|114 other changes in v0.1.18]] · Other changes
+- [[Changes/Gemini CLI/2025-08-06-20-model-support-changes-in-v0-1-18|20 other changes in v0.1.18]] · Other changes
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
@@ -100,7 +102,7 @@ Source: https://github.com/google-gemini/gemini-cli/releases/tag/v0.1.18
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

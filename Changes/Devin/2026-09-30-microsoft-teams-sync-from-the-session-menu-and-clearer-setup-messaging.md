@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: a98523d2b7ca41fbcc32e698c413b4a296d445d8e7b920cf66335f72e3d15025
+machine_hash: cd4b17362207903517454db2f52998021d4b05cb672d421931cc8e4bb348277e
 product: devin
 product_name: Devin
 record:
@@ -72,6 +72,8 @@ type: change
 # Microsoft Teams: Sync from the Session Menu and Clearer Setup Messaging
 
 **Devin** · 2026-09-30 · [[Themes/interface-experience|Interface Experience]] · Launch · [Official source](https://docs.devin.ai/release-notes/2026) · from [[Releases/Devin/devin-2026-09-30-2026-09-30-863545c9|Devin updates — 2026-09-30]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -88,7 +90,7 @@ type: change
 - [[Changes/Devin/2026-09-30-oncall-lists-and-settings|Oncall Lists and Settings]] · Context Window
 - [[Changes/Devin/2026-09-30-read-only-live-shell-preview|Read-Only Live Shell Preview]] · Developer Workflow
 - [[Changes/Devin/2026-09-30-skills-only-repositories-install-as-plugins|Skills-Only Repositories Install as Plugins]] · Apps and Integrations
-- [[Changes/Devin/2026-09-30-github-team-sync-managed-repository-access|GitHub Team Sync: Managed Repository Access]] · Collaboration
+- [[Changes/Devin/2026-09-30-github-team-sync-managed-repository-access|GitHub Team Sync: Managed Repository Access]] · Safety and Privacy
 - [[Changes/Devin/2026-09-30-preflight-checks-for-automations|Preflight Checks for Automations]] · Automation and Scheduling
 - [[Changes/Devin/2026-09-30-environments-and-analytics|Environments and Analytics]] · Enterprise and Administration
 - [[Changes/Devin/2026-09-30-context-tab|Context Tab]] · Memory and Personalization
@@ -116,7 +118,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

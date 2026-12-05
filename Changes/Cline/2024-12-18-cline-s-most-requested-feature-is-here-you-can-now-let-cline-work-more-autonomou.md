@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 22ef7279310488f6e666402c3820ae741137e4d69d4a7c6ea8440ec514d6353d
+machine_hash: 2271c79c59716d0c640327150b38f283124cf696139decfaf6fa7ffd08d05f10
 product: cline
 product_name: Cline
 record:
@@ -68,6 +68,8 @@ type: change
 # Cline's most requested feature is here 🎉 You can now let Cline work more…
 
 **Cline** · 2024-12-18 · [[Themes/safety-privacy|Safety and Privacy]] · [Official source](https://github.com/cline/cline/releases/tag/v3.0.0) · from [[Releases/Cline/cline-2024-12-18-v3-0-0-github-191549962-04b25c94|v3.0.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -95,7 +97,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: pricing
-machine_hash: fe31cfc0acbbe02f2f6daf8346049519f6a5671a35ed76f2886a11fca0432dce
+machine_hash: 11415bcc181533319d28efd2d6fba9864949cda2e0d1645edfccb59ec6e8fb6c
 product: github-copilot-cli
 product_name: GitHub Copilot CLI
 record:
@@ -40,6 +40,13 @@ record:
   theme: pricing-model
   theme_matches: []
   theme_resolution: manual-semantic-rule-v2
+  theme_review:
+    rationale: The help topic explains billed credits; this is documentation, not
+      a new plan.
+    reviewed_on: '2026-11-10'
+    reviewer: Codex · archived-evidence semantic review
+    source_sha256: 3a9840559a15287cadb0492275cbe433ae3b84996f4a64dbc11aecafbeb1f5e3
+    theme: pricing-model
   title: Add `billing` help topic with an overview of AI credit usage features
   type: change
 related_changes:
@@ -60,6 +67,8 @@ type: change
 # Add `billing` help topic with an overview of AI credit usage features
 
 **GitHub Copilot CLI** · 2026-06-05 · [[Themes/pricing-model|Pricing Model]] · Pricing · [Official source](https://github.com/github/copilot-cli/releases/tag/v1.0.60) · from [[Releases/GitHub Copilot CLI/github-copilot-cli-2026-06-05-v1-0-60-github-335046279-6a5628d4|1.0.60]]
+
+Theme classification reviewed: 2026-11-10 · Codex · archived-evidence semantic review. This is not a capability launch-date review.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -96,7 +105,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

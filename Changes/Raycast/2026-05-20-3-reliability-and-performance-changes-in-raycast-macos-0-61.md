@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: a1ae34c7f0637c3c496f21508da7069844819f872984751b588680d40f8e9249
+machine_hash: d9765c7e4aaf7719685d9a7343f1696e2770ab507a8bdd265103feb974863d11
 product: raycast
 product_name: Raycast
 record:
@@ -61,6 +61,8 @@ type: change
 # 3 Reliability and Performance changes in Raycast macos 0.61
 
 **Raycast** · 2026-05-20 · [[Themes/reliability-performance|Reliability and Performance]] · Digest · [Official source](https://www.raycast.com/changelog/macos/0-61) · from [[Releases/Raycast/raycast-2026-05-20-macos-0-61-08db3087|Raycast macos 0.61]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -78,7 +80,7 @@ Source: https://www.raycast.com/changelog/macos/0-61
 <!-- chronolog:begin region="context" -->
 ## Also in this release
 
-- [[Changes/Raycast/2026-05-20-permissions-fixed-an-issue-where-raycast-would-not-open-system-settings-when-req|Permissions: Fixed an issue where Raycast would not open System Settings…]] · Safety and Privacy
+- [[Changes/Raycast/2026-05-20-permissions-fixed-an-issue-where-raycast-would-not-open-system-settings-when-req|Permissions: Fixed an issue where Raycast would not open System Settings…]] · Interface Experience
 - [[Changes/Raycast/2026-05-20-applications-use-alternate-name-for-creator-studio-apps|Applications: Use alternate name for Creator Studio apps]] · Apps and Integrations
 - [[Changes/Raycast/2026-05-20-3-voice-and-audio-changes-in-raycast-macos-0-61|3 Voice and Audio changes in Raycast macos 0.61]] · Voice and Audio
 - [[Changes/Raycast/2026-05-20-core-allow-running-several-instances-of-raycast-with-different-users-in-the-cont|Core: Allow running several instances of Raycast with different users in the context…]] · Context Window
@@ -98,7 +100,7 @@ Source: https://www.raycast.com/changelog/macos/0-61
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

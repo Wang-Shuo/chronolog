@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 4fbce0505930af5627acf56739ede13fb6cad7275f22c7c26cda91bd4737e7c7
+machine_hash: 684747fd5b7b5804bb19dca8bc90b6ffd821df53e721871fee4675099b89f0c3
 product: notion
 product_name: Notion
 record:
@@ -57,6 +57,8 @@ type: change
 # Automate workflows in a database
 
 **Notion** · 2023-09-22 · [[Themes/automation-scheduling|Automation and Scheduling]] · Launch · [Official source](https://www.notion.com/releases/2023-09-22) · from [[Releases/Notion/notion-2023-09-22-https-www-notion-com-releases-2023-09-22-1ea28b55|Notion 2.33: Automate workflows]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -79,7 +81,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-change-gain-with-volume-automation|Change gain, with volume automation]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-change-gain-with-volume-automation|Change gain, with volume automation]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

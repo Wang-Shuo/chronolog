@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 8b6cba7b1815a3a085f1908cadc77a4960a3ea3096a93a8bd23425b1b3f85acd
+machine_hash: f0b5fc4513f16b032fd8fa6cd9f540a0172274cbe7e4be217aa40c9cae1eafe6
 product: open-webui
 product_name: Open WebUI
 record:
@@ -74,6 +74,8 @@ type: change
 # ⚡ **Faster artifact content updates.** Artifact content extraction during streaming…
 
 **Open WebUI** · 2026-03-02 · [[Themes/developer-workflow|Developer Workflow]] · [Official source](https://github.com/open-webui/open-webui/releases/tag/v0.8.7) · from [[Releases/Open WebUI/open-webui-2026-03-02-v0-8-7-github-291874841-d7aad0b1|v0.8.7]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -100,7 +102,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
+- Earliest classified record in the tracked set (unreviewed): 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

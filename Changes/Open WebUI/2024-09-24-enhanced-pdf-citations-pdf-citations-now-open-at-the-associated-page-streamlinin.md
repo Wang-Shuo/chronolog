@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 5c28ea07be844179bface94e8f0c4055981a3fe584facb876d35c48b7e1075d2
+machine_hash: 2562cc36d0b72db9caaaafa4b4649fc38d2db904f64e125eaa729f8ce8034d4b
 product: open-webui
 product_name: Open WebUI
 record:
@@ -62,6 +62,8 @@ type: change
 # **📄 Enhanced PDF Citations**
 
 **Open WebUI** · 2024-09-24 · [[Themes/file-data|Files and Data]] · [Official source](https://github.com/open-webui/open-webui/releases/tag/v0.3.24) · from [[Releases/Open WebUI/open-webui-2024-09-24-v0-3-24-github-176599575-c46b93e9|v0.3.24]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,13 +89,13 @@ type: change
 ## Nearby in Files and Data
 
 - Earlier: 2024-09-11 · AnythingLLM · [[Changes/AnythingLLM/2024-09-11-feature-use-escape-key-to-close-documents-modal-by-timothycarambat-in-https-gith|Feature/use escape key to close documents modal]]
-- Later: 2024-09-25 · Descript · [[Changes/Descript/2024-09-25-new-scene-toolbar-under-the-canvas|New scene toolbar under the Canvas]]
+- Later: 2024-09-25 · Descript · [[Changes/Descript/2024-09-25-additional-editor-updates|Additional editor updates]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-in-document-export-there-s-a-field-where-the-user-can-add-the-number-of-seconds|Timecode offset]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-in-document-export-there-s-a-field-where-the-user-can-add-the-number-of-seconds|Timecode offset]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

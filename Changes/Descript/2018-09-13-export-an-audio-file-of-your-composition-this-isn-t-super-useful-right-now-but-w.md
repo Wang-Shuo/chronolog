@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: b3ef7f96ed9648eb108ff968de820f938e5c13b9c970d43dadd7fbf1c7043ff2
+machine_hash: ec4d5382f50d92f421d4a84be354671c15949b138923b4eb86f727f420e140f7
 product: descript
 product_name: Descript
 record:
@@ -60,6 +60,8 @@ type: change
 # Export Audio
 
 **Descript** · 2018-09-13 · [[Themes/voice|Voice and Audio]] · [Official source](https://feedback.descript.com/changelog/export-audio) · from [[Releases/Descript/descript-2018-09-13-5d28044a4a60f650a6153e30-7b79ef47|Export Audio]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -82,7 +84,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 71476061e4b56ef27a8eb33fba09d1595fd1793e4c3c8923a566e2c2d711dd22
+machine_hash: 7be1c553ce02187ddcea0ef33169d8bb00982980bc34e44b5b24b42f3a3fef42
 product: github-copilot-cli
 product_name: GitHub Copilot CLI
 record:
@@ -69,6 +69,8 @@ type: change
 # Consecutive steering prompts in the same mode combine into one pending message
 
 **GitHub Copilot CLI** · 2026-09-21 · [[Themes/search-browsing|Search and Browsing]] · [Official source](https://github.com/github/copilot-cli/releases/tag/v1.0.87) · from [[Releases/GitHub Copilot CLI/github-copilot-cli-2026-09-21-v1-0-87-github-393077593-9fe949ec|1.0.87]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -101,7 +103,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-05-28 · Descript · [[Changes/Descript/2020-05-28-added-ability-to-batch-delete-ignore-search-results|Added ability to batch delete/ignore search results]]
+- Earliest classified record in the tracked set (unreviewed): 2020-05-28 · Descript · [[Changes/Descript/2020-05-28-added-ability-to-batch-delete-ignore-search-results|Added ability to batch delete/ignore search results]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

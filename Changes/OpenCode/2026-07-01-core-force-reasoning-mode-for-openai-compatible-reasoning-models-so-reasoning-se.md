@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: c9f079d3f9d912b4a2f986fa373dbb43b15c06a8c4852e411380a88e06dcdb68
+machine_hash: 8775f82453fc5e475c824fb499a599a38b9026bca2350ebf2ab140bb16fa93d6
 product: opencode
 product_name: OpenCode
 record:
@@ -59,6 +59,8 @@ type: change
 # Core Force reasoning mode for OpenAI-compatible reasoning models so reasoning…
 
 **OpenCode** · 2026-07-01 · [[Themes/model-support|Model Support]] · [Official source](https://opencode.ai/changelog/v1.17.13) · from [[Releases/OpenCode/opencode-2026-07-01-v1-17-13-e66684a1|v1.17.13]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -85,7 +87,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

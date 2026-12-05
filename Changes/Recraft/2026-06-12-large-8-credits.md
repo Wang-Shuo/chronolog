@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: pricing
-machine_hash: 064d8f2ec47a75c94156494484e4f65eebad3c700fa18c39485e39a794f1d3c0
+machine_hash: d0c787cfafc4ffc0ed6642e65f2721fa45a893bb2d1a934f99f0f8f972ff5a0a
 product: recraft
 product_name: Recraft
 record:
@@ -56,6 +56,8 @@ type: change
 # Large: 8 credits
 
 **Recraft** · 2026-06-12 · [[Themes/pricing-model|Pricing Model]] · Pricing · [Official source](https://feedback.recraft.ai/changelog/new-image-generation-models-krea-2-ideogram-v4-and-cosmos-3) · from [[Releases/Recraft/recraft-2026-06-12-6a303908e57a150d2c19ade7-47825bd0|New image generation models: Krea 2, Ideogram V4, and Cosmos 3]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,7 +88,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

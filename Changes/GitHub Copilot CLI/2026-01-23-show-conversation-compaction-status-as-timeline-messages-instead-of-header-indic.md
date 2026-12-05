@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 1da1a3894d807d2bd0a9308869fc206eb5003f7fe44393ed6c1a2840be5e3cd2
+machine_hash: 96183f0a9739fbf2e47baf852d30c07d13d2dcbc4a3210e4974916a0ec3a575b
 product: github-copilot-cli
 product_name: GitHub Copilot CLI
 record:
@@ -63,6 +63,8 @@ type: change
 # Show conversation compaction status as timeline messages instead of header indicator
 
 **GitHub Copilot CLI** · 2026-01-23 · [[Themes/context-window|Context Window]] · [Official source](https://github.com/github/copilot-cli/releases/tag/v0.0.393) · from [[Releases/GitHub Copilot CLI/github-copilot-cli-2026-01-23-v0-0-393-github-279409619-34c2559f|0.0.393]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -90,7 +92,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

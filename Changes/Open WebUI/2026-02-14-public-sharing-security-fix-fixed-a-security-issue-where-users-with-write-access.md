@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 399f19df5b31657df36a3a8d043d4620ec29f66e2f178392b511cf249bf82b73
+machine_hash: 52168228cc68e0309ffa1159e492bcec58b4b0d96db3ebd43084aa441aa7b6c8
 product: open-webui
 product_name: Open WebUI
 record:
@@ -78,6 +78,8 @@ type: change
 # 🛡️ **Public sharing security fix.** Fixed a security issue where users with write…
 
 **Open WebUI** · 2026-02-14 · [[Themes/safety-privacy|Safety and Privacy]] · [Official source](https://github.com/open-webui/open-webui/releases/tag/v0.8.1) · from [[Releases/Open WebUI/open-webui-2026-02-14-v0-8-1-github-286288526-aa333d77|v0.8.1]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -110,7 +112,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

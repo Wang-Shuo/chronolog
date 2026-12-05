@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 2bfdb11b75c7398650a681e52e26989a0299b8b1c10b1981c774d8f2f7b12b1a
+machine_hash: e0c73982767b77be90e925246ee586a666876ff31ab02e81297235fdbdf9278b
 product: anythingllm
 product_name: AnythingLLM
 record:
@@ -47,11 +47,12 @@ record:
     release…
   type: change
 related_changes:
+- '[[Changes/Suno/2025-02-06-hype-up-your-friends-give-props-where-they-re-due-or-start-a-lyrical-debate-the|Hype
+  up your friends, give props where they’re due, or start a lyrical debate—the…]]'
 - '[[Changes/ChatGPT/2025-02-14-confirmation-dialog-for-logging-out-ios-web|Confirmation
   dialog for logging out (iOS, web)]]'
 - '[[Changes/ChatGPT/2025-02-14-updated-launch-animations-and-composer-design-on-android|Updated
   launch animations and composer design on Android]]'
-- '[[Changes/Replit/2025-02-14-mobile-development|Mobile development]]'
 source_release: '[[Releases/AnythingLLM/anythingllm-2025-02-18-v1-7-4-github-200811614-89a8707d|anythingllm-2025-02-18-v1-7-4-github-200811614-89a8707d]]'
 source_type: github_releases
 theme: mobile-desktop
@@ -64,6 +65,8 @@ type: change
 # Lastly, we skipped a few Docker versions to make Docker <=> Desktop the same release…
 
 **AnythingLLM** · 2025-02-18 · [[Themes/mobile-desktop|Mobile and Desktop]] · [Official source](https://github.com/Mintplex-Labs/anything-llm/releases/tag/v1.7.4) · from [[Releases/AnythingLLM/anythingllm-2025-02-18-v1-7-4-github-200811614-89a8707d|AnythingLLM v1.7.4 & the No-code Agent skill builder!]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -88,14 +91,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Mobile and Desktop
 
-- Earlier: 2025-02-14 · Replit · [[Changes/Replit/2025-02-14-mobile-development|Mobile development]]
+- Earlier: 2025-02-14 · ChatGPT · [[Changes/ChatGPT/2025-02-14-updated-launch-animations-and-composer-design-on-android|Updated launch animations and composer design on Android]]
 - Later: 2025-02-20 · Open WebUI · [[Changes/Open WebUI/2025-02-20-mobile-hover-issue-resolved-users-can-now-edit-responses-smoothly-on-mobile-with|📱 Mobile Hover Issue Resolved]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

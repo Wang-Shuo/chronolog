@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: e77fb4fc4101d8bac3ece12f0f2d2fc9f37c26918a0688ba8fa88731f5e089b3
+machine_hash: 4655e9c0a6ded2326cfc661717dc2c2db7c3ea0a45bff52dae21453d8176109b
 product: github-copilot-cli
 product_name: GitHub Copilot CLI
 record:
@@ -58,6 +58,8 @@ type: change
 # Theme preview appears above theme list in screen reader mode
 
 **GitHub Copilot CLI** · 2026-02-12 · [[Themes/accessibility-localization|Accessibility and Localization]] · [Official source](https://github.com/github/copilot-cli/releases/tag/v0.0.409) · from [[Releases/GitHub Copilot CLI/github-copilot-cli-2026-02-12-v0-0-409-github-285888661-2d549ab0|0.0.409]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,7 +89,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-11-19 · Raycast · [[Changes/Raycast/2020-11-19-improved-searching-for-localized-application-and-preference-names|Improved searching for localized application and preference names]]
+- Earliest classified record in the tracked set (unreviewed): 2020-11-19 · Raycast · [[Changes/Raycast/2020-11-19-improved-searching-for-localized-application-and-preference-names|Improved searching for localized application and preference names]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

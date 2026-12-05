@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: e6dfd35906cd1d26c108113823ea5f0ed0b9cc946a636af24136082a651822dd
+machine_hash: 2abec63dd098532e47b9e25a7240554be91f0a16cb3c7c997fa1789b106521b2
 product: superwhisper
 product_name: Superwhisper
 record:
@@ -61,6 +61,8 @@ type: change
 # 3 Model Support changes in Superwhisper Windows 1.5.8
 
 **Superwhisper** · 2026-07-30 · [[Themes/model-support|Model Support]] · Digest · [Official source](https://superwhisper.com/changelog?platform=windows) · from [[Releases/Superwhisper/superwhisper-2026-07-30-windows-1-5-8-f1fb1c34|Superwhisper Windows 1.5.8]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -92,7 +94,7 @@ Source: https://superwhisper.com/changelog?platform=windows
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

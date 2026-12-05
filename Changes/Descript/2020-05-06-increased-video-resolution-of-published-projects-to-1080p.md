@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: a22d5a7dc5c121a25c2e7867c7c5c5490c1dea1b3c8e86e99b1b1d94c1db6920
+machine_hash: 756ff09fbf46960a5c651a944f5c56532f91259e781913d163823fa60bf6aa90
 product: descript
 product_name: Descript
 record:
@@ -59,6 +59,8 @@ type: change
 # Increased video resolution of published projects to 1080p
 
 **Descript** · 2020-05-06 · [[Themes/multimodal|Multimodal Input]] · [Official source](https://feedback.descript.com/changelog/minor-fixes-improvements-in-35) · from [[Releases/Descript/descript-2020-05-06-5eb2edd4510617565527c5a8-1db19521|Minor fixes & improvements in 3.5]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -83,7 +85,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

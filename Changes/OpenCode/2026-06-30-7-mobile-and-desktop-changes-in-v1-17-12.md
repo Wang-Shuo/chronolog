@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 4c0fb02f5086ca8b2998a678e700ac0535e0a2cadfd74166dc8b24a1153c93f8
+machine_hash: 7c010da3d589ce3bbd0c5bd9d5ae63298969ce3af84d6dd8ce769cdbcd0889c0
 product: opencode
 product_name: OpenCode
 record:
@@ -70,6 +70,8 @@ type: change
 # 7 Mobile and Desktop changes in v1.17.12
 
 **OpenCode** · 2026-06-30 · [[Themes/mobile-desktop|Mobile and Desktop]] · Digest · [Official source](https://opencode.ai/changelog/v1.17.12) · from [[Releases/OpenCode/opencode-2026-06-30-v1-17-12-8813aff2|v1.17.12]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -96,7 +98,7 @@ Source: https://opencode.ai/changelog/v1.17.12
 ## Also in this release
 
 - [[Changes/OpenCode/2026-06-30-sdk-add-paged-durable-session-history|SDK Add paged durable session history]] · Projects and Workspaces
-- [[Changes/OpenCode/2026-06-30-sdk-add-a-live-event-subscription-stream|SDK Add a live event subscription stream]] · Pricing Model
+- [[Changes/OpenCode/2026-06-30-sdk-add-a-live-event-subscription-stream|SDK Add a live event subscription stream]] · Apps and Integrations
 - [[Changes/OpenCode/2026-06-30-desktop-show-stored-token-and-cost-totals-in-the-session-context|Desktop Show stored token and cost totals in the session context]] · Context Window
 - [[Changes/OpenCode/2026-06-30-3-account-and-access-changes-in-v1-17-12|3 Account and Access changes in v1.17.12]] · Account and Access
 - [[Changes/OpenCode/2026-06-30-2-developer-workflow-changes-in-v1-17-12|2 Developer Workflow changes in v1.17.12]] · Developer Workflow
@@ -118,7 +120,7 @@ Source: https://opencode.ai/changelog/v1.17.12
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

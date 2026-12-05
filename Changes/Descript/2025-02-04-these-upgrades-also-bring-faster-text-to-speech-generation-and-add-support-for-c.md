@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 988c2daef05603e37f92295a1501ddc604130bc62fc885581583ff3c3600bbf5
+machine_hash: 75a9545372161b02b33c4d499936c23153bcf61bdb9e845309608d8ba48ad918
 product: descript
 product_name: Descript
 record:
@@ -66,6 +66,8 @@ type: change
 # These upgrades also bring faster text-to-speech generation, and add support…
 
 **Descript** · 2025-02-04 · [[Themes/reliability-performance|Reliability and Performance]] · [Official source](https://feedback.descript.com/changelog/enterprise-users-get-ready-improved-custom-ai-speakers) · from [[Releases/Descript/descript-2025-02-04-67a23b91579cdd7886863af8-b12796a1|Enterprise users get ready - improved custom AI Speakers]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -78,7 +80,7 @@ type: change
 ## Also in this release
 
 - [[Changes/Descript/2025-02-04-you-can-hear-a-before-and-after-sample-below-this-voice-was-trained-first-on-our|You can hear a before and after sample below]] · Voice and Audio
-- [[Changes/Descript/2025-02-04-for-enterprise-users|For Enterprise users]] · Enterprise and Administration
+- [[Changes/Descript/2025-02-04-for-enterprise-users|For Enterprise users]] · Voice and Audio
 - [[Changes/Descript/2025-02-04-if-you-prefer-to-opt-out-you-can-let-us-know-by-submitting-a-ticket-to-our-suppo|If you prefer to opt out you can let us know by submitting a ticket to our support…]] · Collaboration
 <!-- chronolog:end -->
 
@@ -92,7 +94,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

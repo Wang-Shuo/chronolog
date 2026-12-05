@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: adb2719d5a31b765b1e8b9e5765f054267d6a887c66ba88680d966bfd46eb2f7
+machine_hash: 43143a4da47f9d699ba9f138ce739f2d95725a947c54888ec9ed7848b58eace6
 product: descript
 product_name: Descript
 record:
@@ -74,6 +74,8 @@ type: change
 # Improved transcription with ElevenLabs Scribe v2
 
 **Descript** · 2026-05-14 · [[Themes/voice|Voice and Audio]] · [Official source](https://feedback.descript.com/changelog/the-descript-telethon-begins-but-first-releases) · from [[Releases/Descript/descript-2026-05-14-6a05e75cbbef22ce4b0633c9-b87fafc2|The Descript Telethon begins, but first... releases]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -116,7 +118,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

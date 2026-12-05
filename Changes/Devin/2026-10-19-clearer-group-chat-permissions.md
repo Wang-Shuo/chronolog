@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: c366891938a6b810dea5b8b14e49a67723096f42a983fa80f2f51c36e2247c6b
+machine_hash: 8f7eab4f6e4d3d141962483127ae5e28d8fa9cb8501a7f8027ae30105d530e9a
 product: devin
 product_name: Devin
 record:
@@ -42,8 +42,9 @@ record:
   title: Clearer Group-chat Permissions
   type: change
 related_changes:
+- '[[Changes/Claude Code/2026-10-19-added-a-warning-on-pro-and-max-plans-when-resuming-an-inactive-conversation-woul|Added
+  a warning on Pro and Max plans when resuming an inactive conversation would…]]'
 - '[[Changes/Devin/2026-10-19-teams-admin-alerts|Teams Admin Alerts]]'
-- '[[Changes/Devin/2026-10-19-teams-tag-mentions|Teams Tag Mentions]]'
 - '[[Changes/Devin/2026-10-19-recover-a-crashed-session-from-teams|Recover a Crashed
   Session from Teams]]'
 source_release: '[[Releases/Devin/devin-2026-10-19-2026-10-19-dd219c14|devin-2026-10-19-2026-10-19-dd219c14]]'
@@ -57,6 +58,8 @@ type: change
 # Clearer Group-chat Permissions
 
 **Devin** · 2026-10-19 · [[Themes/collaboration|Collaboration]] · Launch · [Official source](https://docs.devin.ai/release-notes/2026) · from [[Releases/Devin/devin-2026-10-19-2026-10-19-dd219c14|Devin updates — 2026-10-19]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -76,7 +79,7 @@ type: change
 - [[Changes/Devin/2026-10-19-teams-admin-alerts|Teams Admin Alerts]] · Collaboration
 - [[Changes/Devin/2026-10-19-devin-oncall-is-now-generally-available|Devin Oncall Is Now Generally Available]] · Apps and Integrations
 - [[Changes/Devin/2026-10-19-clearer-notice-for-unreviewed-changes|Clearer Notice for Unreviewed Changes]] · Developer Workflow
-- [[Changes/Devin/2026-10-19-teams-tag-mentions|Teams Tag Mentions]] · Collaboration
+- [[Changes/Devin/2026-10-19-teams-tag-mentions|Teams Tag Mentions]] · Apps and Integrations
 - [[Changes/Devin/2026-10-19-recover-a-crashed-session-from-teams|Recover a Crashed Session from Teams]] · Collaboration
 <!-- chronolog:end -->
 
@@ -90,7 +93,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
+- Earliest classified record in the tracked set (unreviewed): 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

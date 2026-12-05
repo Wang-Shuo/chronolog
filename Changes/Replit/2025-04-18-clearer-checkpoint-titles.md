@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: c14d7d5db3feed6e99b6fed593f0e2f9479388a24c529035f9ea134b55cd954d
+machine_hash: ab9da74f389c36d7fcc6d0850e7d5e525a568116350862c14b186bdf0bca4e49
 product: replit
 product_name: Replit
 record:
@@ -64,6 +64,8 @@ type: change
 # Clearer checkpoint titles
 
 **Replit** · 2025-04-18 · [[Themes/developer-workflow|Developer Workflow]] · Launch · [Official source](https://docs.replit.com/updates/2025/04/18/changelog) · from [[Releases/Replit/replit-2025-04-18-2025-04-18-24c8e895|Replit updates — 2025-04-18]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -94,7 +96,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
+- Earliest classified record in the tracked set (unreviewed): 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

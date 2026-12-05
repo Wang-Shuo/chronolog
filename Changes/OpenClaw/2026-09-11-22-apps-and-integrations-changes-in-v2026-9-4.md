@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 31dcd7a1ef88d8c6d4fe318d8b7a3fcfd1bd3bf058f089e627c8c7069862ebb3
+machine_hash: 61a3521ae866e840ed3e2ef8b9b1eb5cfedf4f18f92d100d8e3ca39efba4f489
 product: openclaw
 product_name: OpenClaw
 record:
@@ -156,12 +156,12 @@ record:
   title: 22 Apps and Integrations changes in v2026.9.4
   type: change
 related_changes:
+- '[[Changes/Devin/2026-09-11-21-new-zero-config-oauth-mcp-servers|21 New Zero-Config
+  OAuth MCP Servers]]'
 - '[[Changes/Devin/2026-09-11-datadog-mcp-on-the-stable-endpoint|Datadog MCP on the
   Stable Endpoint]]'
 - '[[Changes/Lovable/2026-09-11-get-a-warning-when-another-lovable-project-already-uses-your-supabase-project|Get
   a warning when another Lovable project already uses your Supabase project]]'
-- '[[Changes/Lovable/2026-09-11-connect-other-mcp-clients-to-the-lovable-mcp-server|Connect
-  other MCP clients to the Lovable MCP server]]'
 source_release: '[[Releases/OpenClaw/openclaw-2026-09-11-v2026-9-4-6cdeafb2|openclaw-2026-09-11-v2026-9-4-6cdeafb2]]'
 source_type: openclaw_changelog
 theme: apps-integrations
@@ -173,6 +173,8 @@ type: change
 # 22 Apps and Integrations changes in v2026.9.4
 
 **OpenClaw** · 2026-09-11 · [[Themes/apps-integrations|Apps and Integrations]] · Digest · [Official source](https://docs.openclaw.ai/releases/2026.9.4) · from [[Releases/OpenClaw/openclaw-2026-09-11-v2026-9-4-6cdeafb2|v2026.9.4]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -260,14 +262,14 @@ Source: https://docs.openclaw.ai/releases/2026.9.4
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Apps and Integrations
 
-- Earlier: 2026-09-11 · Lovable · [[Changes/Lovable/2026-09-11-connect-other-mcp-clients-to-the-lovable-mcp-server|Connect other MCP clients to the Lovable MCP server]]
+- Earlier: 2026-09-11 · Lovable · [[Changes/Lovable/2026-09-11-get-a-warning-when-another-lovable-project-already-uses-your-supabase-project|Get a warning when another Lovable project already uses your Supabase project]]
 - Later: 2026-09-11 · Raycast · [[Changes/Raycast/2026-09-11-window-management-custom-layouts-have-a-new-other-windows-option-minimize-others|Window Management : Custom layouts have a new Other Windows option: Minimize Others…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

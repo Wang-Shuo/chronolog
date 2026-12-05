@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 248de8407523084053a9492a49583ae4b4513580edbc952b1bf5c4dd5168adcb
+machine_hash: d6c006b6ca9b4aa4eefb2859de0d99bbd33d19ce1a74d8543ddbf2c2775aea5e
 product: anythingllm
 product_name: AnythingLLM
 record:
@@ -58,6 +58,8 @@ type: change
 # 2 Interface Experience changes in v1.8.4
 
 **AnythingLLM** · 2025-07-16 · [[Themes/interface-experience|Interface Experience]] · Digest · [Official source](https://github.com/Mintplex-Labs/anything-llm/releases/tag/v1.8.4) · from [[Releases/AnythingLLM/anythingllm-2025-07-16-v1-8-4-github-232934165-ae93a018|AnythingLLM 1.8.4]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -88,7 +90,7 @@ Source: https://github.com/Mintplex-Labs/anything-llm/releases/tag/v1.8.4
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

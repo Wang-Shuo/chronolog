@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: dc3adfb21655cc818d974f3eff08a6828381fa16eb053549ac06f234b26e0357
+machine_hash: 503e02d06d39c0cea9a43647c3cb78dbd287fddfcbed137eb3963f87ac53b0a8
 product: granola
 product_name: Granola
 record:
@@ -61,6 +61,8 @@ type: change
 # New for meeting notes
 
 **Granola** · 2025-07-24 · [[Themes/meeting-notes|Meeting Notes]] · [Official source](https://www.granola.ai/updates/edit-notes-just-by-asking) · from [[Releases/Granola/granola-2025-07-24-https-www-granola-ai-updates-edit-notes-just-by-asking-4ff5fa98|Edit your meeting notes just by asking]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -83,7 +85,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2021-06-29 · Notion · [[Changes/Notion/2021-06-29-embed-sketch-designs-excalidraw-drawings-framer-prototypes|Embed Sketch designs, Excalidraw drawings & Framer prototypes]]
+- Earliest classified record in the tracked set (unreviewed): 2021-06-29 · Notion · [[Changes/Notion/2021-06-29-embed-sketch-designs-excalidraw-drawings-framer-prototypes|Embed Sketch designs, Excalidraw drawings & Framer prototypes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

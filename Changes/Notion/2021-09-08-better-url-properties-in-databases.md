@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: fcd181fdc2a5a16e811cf1f24d5c173ffeb1def7aaa9f55db7ca9b63f5e21b03
+machine_hash: ee958dfc536f094ebdae9740b2649740fe3758fc14dea8c8fcd6e4e5c1016444
 product: notion
 product_name: Notion
 record:
@@ -49,12 +49,12 @@ record:
   title: Better URL properties in databases
   type: change
 related_changes:
+- '[[Changes/Notion/2021-07-27-write-run-code-in-notion-with-the-replit-embed|Write
+  & run code in Notion with the Replit embed]]'
 - '[[Changes/Descript/2021-08-10-tab-and-shift-tab-now-work-to-cycle-through-fields-in-the-inspector|TAB
   and Shift-TAB now work to cycle through fields in the inspector]]'
 - '[[Changes/Notion/2021-08-10-buttons-across-the-notion-interface-can-now-be-highlighted-with-the-tab-key-and|Buttons
   across the Notion interface can now be highlighted with the tab key…]]'
-- '[[Changes/Raycast/2021-08-25-the-configure-command-action-panel-item-on-the-root-search-will-now-always-take|The
-  Configure Command action panel item ( ⌘ ⇧ , ) on the root search will now always…]]'
 source_release: '[[Releases/Notion/notion-2021-09-08-https-www-notion-com-releases-2021-09-08-cd974219|notion-2021-09-08-https-www-notion-com-releases-2021-09-08-cd974219]]'
 source_type: notion_changelog
 theme: editor-experience
@@ -66,6 +66,8 @@ type: change
 # Better URL properties in databases
 
 **Notion** · 2021-09-08 · [[Themes/editor-experience|Editor Experience]] · [Official source](https://www.notion.com/releases/2021-09-08) · from [[Releases/Notion/notion-2021-09-08-https-www-notion-com-releases-2021-09-08-cd974219|Acquiring Automate.io]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -77,7 +79,7 @@ type: change
 <!-- chronolog:begin region="context" -->
 ## Also in this release
 
-- [[Changes/Notion/2021-09-08-on-ios-you-can-now-close-your-mobile-keyboard-by-swiping-it-down|On iOS, you can now close your mobile keyboard by swiping it down]] · Mobile and Desktop
+- [[Changes/Notion/2021-09-08-on-ios-you-can-now-close-your-mobile-keyboard-by-swiping-it-down|On iOS, you can now close your mobile keyboard by swiping it down]] · Interface Experience
 - [[Changes/Notion/2021-09-08-now-it-s-much-easier-to-download-copy-share-images-from-ios-while-you-re-on-the|Now it's much easier to download, copy & share images from iOS while you're on the go]] · Interface Experience
 - [[Changes/Notion/2021-09-08-pages-load-faster-on-android|Pages load faster on Android 📈]] · Reliability and Performance
 - [[Changes/Notion/2021-09-08-admins-in-enterprise-plan-workspaces-can-now-generate-a-scim-api-token-in-the-se|Admins in Enterprise Plan workspaces can now generate a SCIM API token…]] · Enterprise and Administration
@@ -88,14 +90,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Editor Experience
 
-- Earlier: 2021-08-25 · Raycast · [[Changes/Raycast/2021-08-25-the-configure-command-action-panel-item-on-the-root-search-will-now-always-take|The Configure Command action panel item ( ⌘ ⇧ , ) on the root search will now always…]]
+- Earlier: 2021-08-10 · Notion · [[Changes/Notion/2021-08-10-buttons-across-the-notion-interface-can-now-be-highlighted-with-the-tab-key-and|Buttons across the Notion interface can now be highlighted with the tab key…]]
 - Later: 2021-09-10 · Raycast · [[Changes/Raycast/2021-09-10-scripts-invalid-script-encoding-is-now-detected-by-raycast-letting-the-user-re-e|Scripts : Invalid script encoding is now detected by Raycast, letting the user…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 49ad4122e64c2b7d008a1f9ec03458aa0e95e9b901f5eb4ce15a4784ba8d1ad8
+machine_hash: 41d8adf543b9f839706319bc059b06c87a77524c96d7d6d8dc473605a5fe156a
 product: devin
 product_name: Devin
 record:
@@ -60,6 +60,8 @@ type: change
 # Deduplicated File Tabs with Version Switcher
 
 **Devin** · 2026-06-19 · [[Themes/editor-experience|Editor Experience]] · Launch · [Official source](https://docs.devin.ai/release-notes/2026) · from [[Releases/Devin/devin-2026-06-19-2026-06-19-ff036602|Devin updates — 2026-06-19]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -94,7 +96,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

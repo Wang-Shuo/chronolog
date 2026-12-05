@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 53f28099107859ab5c39c1a9a4937de5ae1052631320f34bfd9019e458ec9d8d
+machine_hash: 6bd379b3a6ca8ff4544b491bdebfd11021c5373ff8d9c9974a80768b750fc1c4
 product: v0
 product_name: v0
 record:
@@ -66,6 +66,8 @@ type: change
 # Snowflake gets fewer first deploy failures, creates a missing snowflake.yml for you…
 
 **v0** · 2026-06-26 · [[Themes/collaboration|Collaboration]] · [Official source](https://v0.app/changelog#2026-06-26) · from [[Releases/v0/v0-2026-06-26-2026-06-26-0ee85750|Platform API v2, MCP chat tools, and Office file attachments]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -97,7 +99,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
+- Earliest classified record in the tracked set (unreviewed): 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

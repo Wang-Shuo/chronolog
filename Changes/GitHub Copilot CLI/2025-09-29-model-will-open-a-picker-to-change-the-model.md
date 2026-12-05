@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 545eab663bee32d738911139c678cee06fc037f4e0ca56fae2fb237cde83d81c
+machine_hash: 7d9d2ea8b41cd1f435d709ee765b6109a289ba0fadb16705c702f587b8066334
 product: github-copilot-cli
 product_name: GitHub Copilot CLI
 record:
@@ -69,6 +69,8 @@ type: change
 # `/model` will open a picker to change the model
 
 **GitHub Copilot CLI** · 2025-09-29 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://github.com/github/copilot-cli/releases/tag/v0.0.329) · from [[Releases/GitHub Copilot CLI/github-copilot-cli-2025-09-29-v0-0-329-github-250905427-a727dae6|0.0.329]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -97,7 +99,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

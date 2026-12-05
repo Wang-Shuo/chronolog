@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: c0d8f8f8cf11bd9c054dd3e360cd968676d1b532b8c1982d20f63a5f53112da6
+machine_hash: 9d94837788dd99fca241174a46edef4641bc4eabb22214b6f1bcd76671411392
 product: opencode
 product_name: OpenCode
 record:
@@ -44,10 +44,9 @@ record:
     Azure…
   type: change
 related_changes:
-- '[[Changes/Claude Code/2026-09-01-2-account-and-access-changes-in-v2-1-257|2 Account
-  and Access changes in v2.1.257]]'
 - '[[Changes/Codex CLI/2026-09-01-2-account-and-access-changes-in-rust-v0-152-0|2
   Account and Access changes in rust-v0.152.0]]'
+- '[[Changes/Krea/2026-09-01-krea-plugin-for-chatgpt|Krea plugin for ChatGPT]]'
 - '[[Changes/OpenClaw/2026-09-01-2-account-and-access-changes-in-v2026-8-2|2 Account
   and Access changes in v2026.8.2]]'
 source_release: '[[Releases/OpenCode/opencode-2026-09-01-v1-18-26-2389a2b1|opencode-2026-09-01-v1-18-26-2389a2b1]]'
@@ -62,6 +61,8 @@ type: change
 # Azure CLI sign-in now asks for the resource name directly instead of querying Azure…
 
 **OpenCode** · 2026-09-01 · [[Themes/account-access|Account and Access]] · Launch · [Official source](https://opencode.ai/changelog/v1.18.26) · from [[Releases/OpenCode/opencode-2026-09-01-v1-18-26-2389a2b1|v1.18.26]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -89,7 +90,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

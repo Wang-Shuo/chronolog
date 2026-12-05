@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: cdf34dc7f702c5bdf5b1154c4fc8a7ab41b37db63d79a534baf59020fd54506e
+machine_hash: b436a737bf0c549163b8488fbf6b77d777e07afab69b064d4fa4bf1f3cd866aa
 product: openhands
 product_name: OpenHands
 record:
@@ -60,6 +60,8 @@ type: change
 # 2 Files and Data changes in v1.18.0
 
 **OpenHands** · 2026-09-11 · [[Themes/file-data|Files and Data]] · Digest · [Official source](https://github.com/OpenHands/OpenHands/releases/tag/v1.18.0) · from [[Releases/OpenHands/openhands-2026-09-11-v1-18-0-github-387253056-164e51d7|v1.18.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -89,7 +91,7 @@ Source: https://github.com/OpenHands/OpenHands/releases/tag/v1.18.0
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-in-document-export-there-s-a-field-where-the-user-can-add-the-number-of-seconds|Timecode offset]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-in-document-export-there-s-a-field-where-the-user-can-add-the-number-of-seconds|Timecode offset]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

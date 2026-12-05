@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 229d167d52cbcebd12ba05cabd87ceb5abb54dd55ea8417a435b188fbf6a9d2a
+machine_hash: ded796595d85a5d204022bb97c197993f796135650a817e0a6bb09d916e4d41d
 product: lm-studio
 product_name: LM Studio
 record:
@@ -61,6 +61,8 @@ type: change
 # Add support for `reasoning_effort` and `reasoning_tokens` in OpenAI-compatible…
 
 **LM Studio** · 2026-03-26 · [[Themes/context-window|Context Window]] · [Official source](https://lmstudio.ai/changelog/lmstudio/lmstudio-v0.4.8) · from [[Releases/LM Studio/lm-studio-2026-03-26-0-4-8-b3a33040|LM Studio 0.4.8]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -85,7 +87,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: b3d5bcb3d1ae2b72347eb1d3f1943c9a43aa1ec2719d8d5d3c5eeb3ce2de9a23
+machine_hash: 2e5923ccccf0681022b11c6180071989f237857fcf7ba7cc5a1c37c9a0e34f53
 product: anythingllm
 product_name: AnythingLLM
 record:
@@ -64,6 +64,8 @@ type: change
 # Modify the PostgreSQL SQL connector to support querying tables from schemas other…
 
 **AnythingLLM** · 2025-08-15 · [[Themes/apps-integrations|Apps and Integrations]] · [Official source](https://github.com/Mintplex-Labs/anything-llm/releases/tag/v1.8.5) · from [[Releases/AnythingLLM/anythingllm-2025-08-15-v1-8-5-github-240123881-3d302e39|AnythingLLM v1.8.5 🎉  Mobile support + RAG improvements]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -96,7 +98,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

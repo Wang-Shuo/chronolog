@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: a1f7900116212dd431867c60eed8c7fe71b987c67f0097b3315bb8637d8a33df
+machine_hash: fdaa3a80797e6347f685aa032532da197ec82b21bf81d2a97833003b101cfe41
 product: claude
 product_name: Claude
 record:
@@ -52,7 +52,8 @@ record:
   title: Launching Salesforce in Claude (beta)
   type: change
 related_changes:
-- '[[Changes/ElevenLabs/2026-09-14-sdk-releases|SDK releases]]'
+- '[[Changes/Claude Code/2026-09-14-5-apps-and-integrations-changes-in-v2-1-271|5
+  Apps and Integrations changes in v2.1.271]]'
 - '[[Changes/Raycast/2026-09-14-store-added-update-details-showing-which-extensions-were-updated-skipped-removed|Store
   : Added update details showing which extensions were updated, skipped…]]'
 - '[[Changes/Raycast/2026-09-14-2-apps-and-integrations-changes-in-raycast-macos-2-4|2
@@ -68,6 +69,8 @@ type: change
 # Launching Salesforce in Claude (beta)
 
 **Claude** · 2026-09-15 · [[Themes/apps-integrations|Apps and Integrations]] · Launch · [Official source](https://support.claude.com/en/articles/12138966-release-notes#h_ac849f55be) · from [[Releases/Claude/claude-2026-09-15-2026-09-15-6e6a8d9f|Claude updates — 2026-09-15]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -90,7 +93,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

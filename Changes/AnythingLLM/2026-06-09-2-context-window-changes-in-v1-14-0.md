@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 09d91ef77a54d8baf3a0c1bf19c688d3192b161259513314d22a3144c9ca12db
+machine_hash: c63a1e1333b317ab664342cf9fa265e350c1485eab11665feab361b73cc0c86f
 product: anythingllm
 product_name: AnythingLLM
 record:
@@ -60,6 +60,8 @@ type: change
 # 2 Context Window changes in v1.14.0
 
 **AnythingLLM** · 2026-06-09 · [[Themes/context-window|Context Window]] · Digest · [Official source](https://github.com/Mintplex-Labs/anything-llm/releases/tag/v1.14.0) · from [[Releases/AnythingLLM/anythingllm-2026-06-09-v1-14-0-github-336352928-dfed7ccf|AnythingLLM v1.14.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -96,7 +98,7 @@ Source: https://github.com/Mintplex-Labs/anything-llm/releases/tag/v1.14.0
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

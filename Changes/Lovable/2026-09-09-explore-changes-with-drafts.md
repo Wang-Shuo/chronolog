@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 8898dbf190523b4fb68bc6193b249b5b9bc1e0483129f71e5ca85918e62447c5
+machine_hash: cc1ac67d811cec19234436e7c6eb3b996f69dbb13b0164419e38d2d557de3723
 product: lovable
 product_name: Lovable
 record:
@@ -55,10 +55,11 @@ record:
   title: Explore changes with drafts
   type: change
 related_changes:
-- '[[Changes/Devin/2026-09-09-faster-tab-switching|Faster Tab Switching]]'
 - '[[Changes/Devin/2026-09-09-desktop-tab-on-touch-devices|Desktop Tab on Touch Devices]]'
 - '[[Changes/Google Antigravity/2026-09-09-2-editor-experience-changes-in-hub-v2-13-0-introducing-new-documents|2
   Editor Experience changes in HUB v2.13.0 — Introducing new Documents…]]'
+- '[[Changes/Lovable/2026-09-09-compare-and-restore-earlier-versions-of-a-plan|Compare
+  and restore earlier versions of a plan]]'
 source_release: '[[Releases/Lovable/lovable-2026-09-09-2026-09-09-1af9b744|lovable-2026-09-09-2026-09-09-1af9b744]]'
 source_type: lovable_changelog
 theme: editor-experience
@@ -70,6 +71,8 @@ type: change
 # Explore changes with drafts
 
 **Lovable** · 2026-09-09 · [[Themes/editor-experience|Editor Experience]] · Launch · [Official source](https://docs.lovable.dev/changelog) · from [[Releases/Lovable/lovable-2026-09-09-2026-09-09-1af9b744|Lovable updates — 2026-09-09]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -81,9 +84,9 @@ type: change
 <!-- chronolog:begin region="context" -->
 ## Also in this release
 
-- [[Changes/Lovable/2026-09-09-compare-and-restore-earlier-versions-of-a-plan|Compare and restore earlier versions of a plan]] · Search and Browsing
+- [[Changes/Lovable/2026-09-09-compare-and-restore-earlier-versions-of-a-plan|Compare and restore earlier versions of a plan]] · Editor Experience
 - [[Changes/Lovable/2026-09-09-redesigned-chat-actions-menu-in-projects|Redesigned Chat actions menu in projects]] · Interface Experience
-- [[Changes/Lovable/2026-09-09-readable-previews-for-csv-and-tsv-files|Readable previews for CSV and TSV files]] · Context Window
+- [[Changes/Lovable/2026-09-09-readable-previews-for-csv-and-tsv-files|Readable previews for CSV and TSV files]] · Other changes
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
@@ -96,7 +99,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -1,24 +1,24 @@
 ---
 card_id: raycast-2020-08-03-49be90
 date: '2020-08-03'
-description: 'Raycast · 2020-08-03 · Developer Workflow: New: The update flow got
+description: 'Raycast · 2020-08-03 · Interface Experience: New: The update flow got
   nicely integrated in Raycast. New updates show up on the top of the root search
-  and can be…'
+  and can…'
 diffusion:
-  first_in_tracked: '[[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter
-    Colors]]'
+  first_in_tracked: '[[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed
+    Sidebar]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 692
+  lag_days: 477
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
-  theme: developer-workflow
+  theme: interface-experience
   tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 69dc41d935f57dd2c89f603bc3a6d7e8ebd68ebde618e41fbb67278ac8f24b63
+machine_hash: bb141d48afb79769fdd75a4e190861fc8f6a0410c61969cbb8359887d0a1ecf3
 product: raycast
 product_name: Raycast
 record:
@@ -45,20 +45,18 @@ record:
   slug: new-the-update-flow-got-nicely-integrated-in-raycast-new-updates-show-up-on-the
   source_release: raycast-2020-08-03-macos-v1-0-22-6-8a8fc10c
   source_type: raycast_changelog
-  theme: developer-workflow
-  theme_matches: []
-  theme_resolution: manual-semantic-rule-v1
+  theme: interface-experience
+  theme_resolution: semantic-boundary-review-v1
   title: 'New: The update flow got nicely integrated in Raycast'
   type: change
 related_changes:
-- '[[Changes/Notion/2020-07-02-added-grey-as-an-alternative-spelling-for-the-slash-command-gray|Added
-  /grey as an alternative spelling for the slash command /gray]]'
-- '[[Changes/Raycast/2020-08-03-new-store-your-email-address-in-the-send-feedback-command-less-typing-for-you-mo|New:
-  Store your email address in the Send Feedback command]]'
-- '[[Changes/Raycast/2020-08-03-clipboard-history|Clipboard History]]'
+- '[[Changes/Descript/2020-07-07-clicking-in-timeline-will-cancel-range-selection|Timeline]]'
+- '[[Changes/Notion/2020-07-28-streamlined-onboarding-for-users-joining-a-workspace-via-invite-link|Streamlined
+  onboarding for users joining a workspace via invite link]]'
+- '[[Changes/Raycast/2020-08-03-preferences|Preferences]]'
 source_release: '[[Releases/Raycast/raycast-2020-08-03-macos-v1-0-22-6-8a8fc10c|raycast-2020-08-03-macos-v1-0-22-6-8a8fc10c]]'
 source_type: raycast_changelog
-theme: developer-workflow
+theme: interface-experience
 title: 'New: The update flow got nicely integrated in Raycast'
 type: change
 ---
@@ -66,7 +64,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # New: The update flow got nicely integrated in Raycast
 
-**Raycast** · 2020-08-03 · [[Themes/developer-workflow|Developer Workflow]] · [Official source](https://www.raycast.com/changelog/macos-v1/0-22-6) · from [[Releases/Raycast/raycast-2020-08-03-macos-v1-0-22-6-8a8fc10c|Raycast macos-v1 0.22.6]]
+**Raycast** · 2020-08-03 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://www.raycast.com/changelog/macos-v1/0-22-6) · from [[Releases/Raycast/raycast-2020-08-03-macos-v1-0-22-6-8a8fc10c|Raycast macos-v1 0.22.6]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -83,7 +83,7 @@ type: change
 - [[Changes/Raycast/2020-08-03-preferences|Preferences]] · Interface Experience
 - [[Changes/Raycast/2020-08-03-new-store-your-email-address-in-the-send-feedback-command-less-typing-for-you-mo|New: Store your email address in the Send Feedback command]] · Developer Workflow
 - [[Changes/Raycast/2020-08-03-clipboard-history|Clipboard History]] · Developer Workflow
-- [[Changes/Raycast/2020-08-03-improvement-better-performance-and-indexing-of-the-root-search-including-a-smart|Improvement: Better performance and indexing of the root search, including a smarter…]] · Reliability and Performance
+- [[Changes/Raycast/2020-08-03-improvement-better-performance-and-indexing-of-the-root-search-including-a-smart|Improvement: Better performance and indexing of the root search, including a smarter…]] · Interface Experience
 - [[Changes/Raycast/2020-08-03-it-s-about-time-for-a-new-version-of-raycast-we-ve-rebuilt-the-app-to-make-it-fa|It’s about time for a new version of Raycast]] · Reliability and Performance
 - [[Changes/Raycast/2020-08-03-file-search|File Search]] · Reliability and Performance
 - [[Changes/Raycast/2020-08-03-powerful-calculator|Powerful Calculator]] · Pricing Model
@@ -92,16 +92,16 @@ type: change
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Developer Workflow
+## Nearby in Interface Experience
 
-- Earlier: 2020-07-02 · Notion · [[Changes/Notion/2020-07-02-added-grey-as-an-alternative-spelling-for-the-slash-command-gray|Added /grey as an alternative spelling for the slash command /gray]]
-- Later: 2020-08-25 · Raycast · [[Changes/Raycast/2020-08-25-fallback-search-suggestions|Fallback search suggestions]]
+- Earlier: 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-streamlined-onboarding-for-users-joining-a-workspace-via-invite-link|Streamlined onboarding for users joining a workspace via invite link]]
+- Later: 2020-08-17 · Raycast · [[Changes/Raycast/2020-08-17-improved-tooltip-with-shortcuts-each-key-is-now-separated-to-make-it-easy-to-lea|Improved tooltip with shortcuts]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

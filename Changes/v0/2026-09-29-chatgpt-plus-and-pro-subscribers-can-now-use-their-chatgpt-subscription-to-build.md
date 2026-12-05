@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: pricing
-machine_hash: f7ca58a5e11b2f0519e3de201e0b93ce01de7a37f54f254ca86c9e6983ee664d
+machine_hash: 338907a94166993620a02a6de875553f270dffe9d150dfc1deb9e66efc45d738
 product: v0
 product_name: v0
 record:
@@ -63,6 +63,8 @@ type: change
 # ChatGPT Plus and Pro subscribers can now use their ChatGPT subscription to build in v0
 
 **v0** · 2026-09-29 · [[Themes/pricing-model|Pricing Model]] · Pricing · [Official source](https://v0.app/changelog#2026-09-29-chatgpt-subscription) · from [[Releases/v0/v0-2026-09-29-2026-09-29-chatgpt-subscription-674fbcd7|Use your ChatGPT subscription in v0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -90,7 +92,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

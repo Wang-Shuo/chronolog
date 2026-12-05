@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 50738f7b7ae5335f8e5a8736fb1aca527ee39ca6d3a5db5f4b41bdb5a847bf60
+machine_hash: 32ff3a387039d62c8c1740c13eda195d1479f322c71dacf015515dde1041bd03
 product: heygen
 product_name: HeyGen
 record:
@@ -65,6 +65,8 @@ type: change
 # HeyGen now works as a native Slack app
 
 **HeyGen** · 2026-02-17 · [[Themes/video-generation|Video Generation]] · [Official source](https://heygen.noticeable.news/publications/heygen-is-now-in-slack) · from [[Releases/HeyGen/heygen-2026-02-17-https-heygen-noticeable-news-publications-heygen-is-now-in-slack-a984cef2|🔌 HeyGen is now in Slack]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -94,7 +96,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-10-21 · Descript · [[Changes/Descript/2020-10-21-descript-now-supports-additional-video-editing-features-to-help-you-create-profe|Descript now supports additional video editing features to help you create…]]
+- Earliest classified record in the tracked set (unreviewed): 2020-10-21 · Descript · [[Changes/Descript/2020-10-21-descript-now-supports-additional-video-editing-features-to-help-you-create-profe|Descript now supports additional video editing features to help you create…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

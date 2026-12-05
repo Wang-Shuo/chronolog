@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 474fd21a7b236f79f9264e1fd94ff8adb26f01f0c5aecf8d8465a16fe296b7bf
+machine_hash: b16a35ca658a3bab215da330bd4bee71c71c3914d392f9297e1d2e979effcc25
 product: gemini-cli
 product_name: Gemini CLI
 record:
@@ -59,6 +59,8 @@ type: change
 # Add NO_BROWSER environment variable to trigger offline oauth flow
 
 **Gemini CLI** · 2025-07-11 · [[Themes/account-access|Account and Access]] · [Official source](https://github.com/google-gemini/gemini-cli/releases/tag/v0.1.11) · from [[Releases/Gemini CLI/gemini-cli-2025-07-11-v0-1-11-github-231693324-44669df4|Release v0.1.11]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -83,7 +85,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

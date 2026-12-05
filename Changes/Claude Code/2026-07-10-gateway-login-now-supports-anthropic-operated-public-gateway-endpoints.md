@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 4c5a43ba683ea748c819be4c18220abd204e5d88fd4406074ad054b47de7c8bb
+machine_hash: 930806f54b18c85d429541bedf656afd7fef34370ff5795f934cdefa73930189
 product: claude-code
 product_name: Claude Code
 record:
@@ -42,12 +42,12 @@ record:
   title: 'Gateway: `/login` now supports Anthropic-operated public gateway endpoints'
   type: change
 related_changes:
+- '[[Changes/OpenHands/2026-07-08-feat-track-user-login-timestamps-by-saurya-in-https-github-com-openhands-openhan|feat:
+  track user login timestamps]]'
 - '[[Changes/ChatGPT/2026-07-09-we-re-deprecating-atlas-as-we-bring-browser-based-agentic-capabilities-into-chat|Retiring
   Atlas]]'
 - '[[Changes/Codex CLI/2026-07-09-5-account-and-access-changes-in-rust-v0-144-0|5
   Account and Access changes in rust-v0.144.0]]'
-- '[[Changes/Lovable/2026-07-09-workspace-invitations-expire-after-30-days|Workspace
-  invitations expire after 30 days]]'
 source_release: '[[Releases/Claude Code/claude-code-2026-07-10-v2-1-206-github-351694341-0226036e|claude-code-2026-07-10-v2-1-206-github-351694341-0226036e]]'
 source_type: github_releases
 theme: account-access
@@ -59,6 +59,8 @@ type: change
 # Gateway: `/login` now supports Anthropic-operated public gateway endpoints
 
 **Claude Code** · 2026-07-10 · [[Themes/account-access|Account and Access]] · [Official source](https://github.com/anthropics/claude-code/releases/tag/v2.1.206) · from [[Releases/Claude Code/claude-code-2026-07-10-v2-1-206-github-351694341-0226036e|v2.1.206]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -80,14 +82,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Account and Access
 
-- Earlier: 2026-07-09 · Lovable · [[Changes/Lovable/2026-07-09-workspace-invitations-expire-after-30-days|Workspace invitations expire after 30 days]]
+- Earlier: 2026-07-09 · Codex CLI · [[Changes/Codex CLI/2026-07-09-5-account-and-access-changes-in-rust-v0-144-0|5 Account and Access changes in rust-v0.144.0]]
 - Later: 2026-07-10 · GitHub Copilot CLI · [[Changes/GitHub Copilot CLI/2026-07-10-2-account-and-access-changes-in-v1-0-70|2 Account and Access changes in v1.0.70]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

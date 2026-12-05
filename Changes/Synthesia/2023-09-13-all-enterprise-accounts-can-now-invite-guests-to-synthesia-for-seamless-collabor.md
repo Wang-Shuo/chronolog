@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: eba773b22e33f02a3694d5d9ba8baee227721e596cccb57d9f24892724a7199e
+machine_hash: 9c75b2ca3c679ff7125ac78095124bda4da994a961116fc7ccc33086db9cab27
 product: synthesia
 product_name: Synthesia
 record:
@@ -58,6 +58,8 @@ type: change
 # Introducing Guest Roles
 
 **Synthesia** · 2023-09-13 · [[Themes/collaboration|Collaboration]] · Launch · [Official source](https://www.synthesia.io/updates/introducing-guest-roles) · from [[Releases/Synthesia/synthesia-2023-09-13-https-www-synthesia-io-updates-introducing-guest-roles-a1644213|Introducing Guest Roles]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -80,7 +82,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
+- Earliest classified record in the tracked set (unreviewed): 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

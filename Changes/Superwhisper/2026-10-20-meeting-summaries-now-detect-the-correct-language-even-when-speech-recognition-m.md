@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 24ec72de9810d90bf7157b4ce65f8730e26071cf584d31a52c26fe67b7448ea4
+machine_hash: fad2e718000e7745acd98bcf51ae06dad10f0f49fcdec72c49821c3978cf13bf
 product: superwhisper
 product_name: Superwhisper
 record:
@@ -59,6 +59,8 @@ type: change
 # Meeting summaries now detect the correct language even when speech recognition…
 
 **Superwhisper** · 2026-10-20 · [[Themes/meeting-notes|Meeting Notes]] · [Official source](https://superwhisper.com/changelog?platform=macos) · from [[Releases/Superwhisper/superwhisper-2026-10-20-macos-3-0-2-11dc7cb7|Superwhisper macOS 3.0.2]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -89,7 +91,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2021-06-29 · Notion · [[Changes/Notion/2021-06-29-embed-sketch-designs-excalidraw-drawings-framer-prototypes|Embed Sketch designs, Excalidraw drawings & Framer prototypes]]
+- Earliest classified record in the tracked set (unreviewed): 2021-06-29 · Notion · [[Changes/Notion/2021-06-29-embed-sketch-designs-excalidraw-drawings-framer-prototypes|Embed Sketch designs, Excalidraw drawings & Framer prototypes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

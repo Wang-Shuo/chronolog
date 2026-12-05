@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 50cc7d97962de2642fc95ecaf4cdd72c7bc2327fd69b7c8170d5102b7e60a0f0
+machine_hash: e8366fa7544aadad65e4b22fcc41bceed1d1bfe10f839e3dbf435c4ad3d9d9be
 product: devin
 product_name: Devin
 record:
@@ -65,6 +65,8 @@ type: change
 # This release also includes a range of smaller fixes and polish, including a proper…
 
 **Devin** · 2026-04-15 · [[Themes/reliability-performance|Reliability and Performance]] · [Official source](https://docs.devin.ai/release-notes/2026) · from [[Releases/Devin/devin-2026-04-15-2026-04-15-d55fb74d|Devin updates — 2026-04-15]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -79,7 +81,7 @@ type: change
 - [[Changes/Devin/2026-04-15-inline-session-rename|Inline Session Rename]] · Interface Experience
 - [[Changes/Devin/2026-04-15-pagination-and-search-for-review-settings|Pagination and Search for Review Settings]] · Enterprise and Administration
 - [[Changes/Devin/2026-04-15-granola-mcp-server|Granola MCP Server]] · Apps and Integrations
-- [[Changes/Devin/2026-04-15-acp-summarizer|ACP Summarizer]] · Agent Mode
+- [[Changes/Devin/2026-04-15-acp-summarizer|ACP Summarizer]] · Apps and Integrations
 - [[Changes/Devin/2026-04-15-faster-sidebar-session-loading|Faster Sidebar Session Loading]] · Reliability and Performance
 - [[Changes/Devin/2026-04-15-close-pr-or-convert-to-draft-in-review-ui|Close PR or Convert to Draft in Review UI]] · Developer Workflow
 - [[Changes/Devin/2026-04-15-datadog-remote-mcp-server|Datadog Remote MCP Server]] · Apps and Integrations
@@ -89,13 +91,13 @@ type: change
 ## Nearby in Reliability and Performance
 
 - Earlier: 2026-04-15 · Codex CLI · [[Changes/Codex CLI/2026-04-15-17640-fix-stability-exec-server-jif-oai|♯17640 fix: stability exec server @jif-oai]]
-- Later: 2026-04-16 · Descript · [[Changes/Descript/2026-04-16-new-transitions|New Transitions]]
+- Later: 2026-04-15 · OpenCode · [[Changes/OpenCode/2026-04-15-core-fixed-otel-header-parsing-when-a-header-value-contains|Core Fixed OTEL header parsing when a header value contains =]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

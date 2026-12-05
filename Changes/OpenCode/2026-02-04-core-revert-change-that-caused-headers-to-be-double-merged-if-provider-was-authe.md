@@ -7,7 +7,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 853da71bbfa4b5b097064298ea69aa20f1798cb6483a9b744cca5858e521a678
+machine_hash: ef1984a986077da86b62fbd47b36ebe6d560534c7c7d60791b971b98fc0c94b8
 product: opencode
 product_name: OpenCode
 record:
@@ -58,7 +58,6 @@ type: change
 
 - [[Changes/OpenCode/2026-02-04-desktop-tighten-up-session-padding-top-for-mobile|Desktop Tighten up session padding-top for mobile]] · Mobile and Desktop
 - [[Changes/OpenCode/2026-02-04-core-prioritize-opencode-config-dir-for-agents-md|Core Prioritize OPENCODE_CONFIG_DIR for AGENTS.md]] · Agent Mode
-- [[Changes/OpenCode/2026-02-04-document-the-built-in-agents|Document the built-in agents]] · Agent Mode
 - [[Changes/OpenCode/2026-02-04-terminal-restore-direct-osc52-support|Terminal Restore direct OSC52 support]] · Developer Workflow
 - [[Changes/OpenCode/2026-02-04-core-prevent-double-prefixing-of-bedrock-cross-region-inference-models|Core Prevent double-prefixing of Bedrock cross-region inference models]] · Model Support
 <!-- chronolog:end -->

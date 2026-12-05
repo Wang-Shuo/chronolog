@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 0377b7f02a7c5683d8a4341c90adafd800367d2d8065860f017f438c2af5b2bd
+machine_hash: f17fadbaced71bb2fd8bcba8757d4bedc088e8e39e09f77ec571f388a38f782d
 product: descript
 product_name: Descript
 record:
@@ -56,6 +56,8 @@ type: change
 # Timecode offset
 
 **Descript** · 2019-09-18 · [[Themes/file-data|Files and Data]] · [Official source](https://feedback.descript.com/changelog/timecode-offset) · from [[Releases/Descript/descript-2019-09-18-5d81c7b24e4e43299ad664f5-f88f5bf0|Timecode offset ]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -77,7 +79,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry among the 45 tracked products.
+- Earliest classified record among the 45 tracked products (unreviewed; not a capability launch date).
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

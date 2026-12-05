@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 2342b1fbe8c171d3be8398dd6b0128c0c369afc16bb4e8779a0c781dddba1031
+machine_hash: 0a59b0b470f4780a5de307f7b90f050e9f3f04e6cdff8765d19d9a3a684c97d1
 product: descript
 product_name: Descript
 record:
@@ -58,6 +58,8 @@ type: change
 # Increase/decrease the size of text
 
 **Descript** · 2021-06-30 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://feedback.descript.com/changelog/version-17-release) · from [[Releases/Descript/descript-2021-06-30-6390c9b14a4a0d64fa5643cc-82f9a4de|Version 17 Release]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -84,7 +86,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

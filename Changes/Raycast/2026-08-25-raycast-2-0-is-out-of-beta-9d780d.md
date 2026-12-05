@@ -1,23 +1,22 @@
 ---
 card_id: raycast-2026-08-25-9d780d
 date: '2026-08-25'
-description: "Raycast · 2026-08-25 · Voice and Audio: Raycast 2.0 is out of Beta!
-  \U0001F389"
+description: "Raycast · 2026-08-25 · Pricing Model: Raycast 2.0 is out of Beta! \U0001F389"
 diffusion:
-  first_in_tracked: '[[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support
-    for Inline Notes]]'
+  first_in_tracked: '[[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer
+    Invoices]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 2969
+  lag_days: 2967
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
-  theme: voice
+  theme: pricing-model
   tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 82ccb87054745dabb6cfa30d25fb27622f1be008d0b7de0af55e1eea5ec4a95f
+machine_hash: 38ab23619b845c12e02aef570c873929a9128faf70fb7cdb44bb978dfda5df7a
 product: raycast
 product_name: Raycast
 record:
@@ -51,19 +50,26 @@ record:
   slug: raycast-2-0-is-out-of-beta
   source_release: raycast-2026-08-25-macos-2-0-84b90475
   source_type: raycast_changelog
-  theme: voice
+  theme: pricing-model
+  theme_resolution: semantic-boundary-review-v1
+  theme_review:
+    rationale: Previously free capabilities become Pro entitlements with a trial.
+    reviewed_on: '2026-11-10'
+    reviewer: Codex · archived-evidence semantic review
+    source_sha256: 72714be0b0e06c2dcaf5aa07d91d97165df5b450864fc97ed56b97c4473ff478
+    theme: pricing-model
   title: Raycast 2.0 is out of Beta!
   type: change
 related_changes:
-- '[[Changes/Microsoft 365 Copilot/2026-08-25-use-voice-for-q-a-during-read-aloud-in-word-windows-word|Use
-  voice for Q&A during Read Aloud in Word Windows (Word)]]'
-- '[[Changes/Open WebUI/2026-08-25-4-voice-and-audio-changes-in-v0-11-1|4 Voice and
-  Audio changes in v0.11.1]]'
-- '[[Changes/Raycast/2026-08-25-dictation-added-a-word-count-to-the-details-of-each-entry-in-dictation-history|Dictation
-  : Added a word count to the details of each entry in dictation history]]'
+- '[[Changes/OpenCode/2026-08-24-removed-outdated-opencode-go-first-month-discount-messaging-and-pricing|Removed
+  outdated OpenCode Go first-month discount messaging and pricing]]'
+- '[[Changes/Dify/2026-08-25-7-pricing-model-changes-in-1-17-0|7 Pricing Model changes
+  in 1.17.0]]'
+- '[[Changes/Open WebUI/2026-08-25-2-pricing-model-changes-in-v0-11-1|2 Pricing Model
+  changes in v0.11.1]]'
 source_release: '[[Releases/Raycast/raycast-2026-08-25-macos-2-0-84b90475|raycast-2026-08-25-macos-2-0-84b90475]]'
 source_type: raycast_changelog
-theme: voice
+theme: pricing-model
 title: Raycast 2.0 is out of Beta!
 type: change
 ---
@@ -71,7 +77,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # Raycast 2.0 is out of Beta!
 
-**Raycast** · 2026-08-25 · [[Themes/voice|Voice and Audio]] · [Official source](https://www.raycast.com/changelog/macos/2-0) · from [[Releases/Raycast/raycast-2026-08-25-macos-2-0-84b90475|Raycast macos 2.0]]
+**Raycast** · 2026-08-25 · [[Themes/pricing-model|Pricing Model]] · [Official source](https://www.raycast.com/changelog/macos/2-0) · from [[Releases/Raycast/raycast-2026-08-25-macos-2-0-84b90475|Raycast macos 2.0]]
+
+Theme classification reviewed: 2026-11-10 · Codex · archived-evidence semantic review. This is not a capability launch-date review.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -104,16 +112,16 @@ type: change
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Voice and Audio
+## Nearby in Pricing Model
 
-- Earlier: 2026-08-25 · Open WebUI · [[Changes/Open WebUI/2026-08-25-4-voice-and-audio-changes-in-v0-11-1|4 Voice and Audio changes in v0.11.1]]
+- Earlier: 2026-08-25 · Open WebUI · [[Changes/Open WebUI/2026-08-25-2-pricing-model-changes-in-v0-11-1|2 Pricing Model changes in v0.11.1]]
 - Later: 2026-08-25 · Raycast · [[Changes/Raycast/2026-08-25-during-the-beta-all-of-our-pro-features-were-available-for-free-while-we-tested|During the beta, all of our Pro features were available for free while we tested…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

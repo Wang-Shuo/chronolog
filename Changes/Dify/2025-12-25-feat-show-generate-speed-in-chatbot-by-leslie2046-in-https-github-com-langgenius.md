@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 1443b0e0d9c75eab422db891c9157765ad58f0f93e000272653008995c67cae4
+machine_hash: 4f9940f4eadab680e146222a2f4956ff1df999dc135e3c660616a0147320fd0a
 product: dify
 product_name: Dify
 record:
@@ -41,10 +41,10 @@ record:
   title: 'feat: show generate speed in chatbot'
   type: change
 related_changes:
-- '[[Changes/Cursor/2025-12-22-for-this-holiday-release-we-ve-focused-entirely-on-fixing-bugs-and-improving-sta|For
-  this holiday release, we''ve focused entirely on fixing bugs and improving stability]]'
 - '[[Changes/Cursor/2025-12-22-2-reliability-and-performance-changes-in-2-3|2 Reliability
   and Performance changes in 2.3]]'
+- '[[Changes/Gemini CLI/2025-12-22-send-the-model-and-cli-version-with-the-user-agent-by-gundermanc-in-https-github|Send
+  the model and CLI version with the user agent]]'
 - '[[Changes/Windsurf/2025-12-24-swe-1-5-free|SWE-1.5 Free]]'
 source_release: '[[Releases/Dify/dify-2025-12-25-1-11-2-github-272776889-1d40e2fa|dify-2025-12-25-1-11-2-github-272776889-1d40e2fa]]'
 source_type: github_releases
@@ -57,6 +57,8 @@ type: change
 # feat: show generate speed in chatbot
 
 **Dify** · 2025-12-25 · [[Themes/reliability-performance|Reliability and Performance]] · [Official source](https://github.com/langgenius/dify/releases/tag/1.11.2) · from [[Releases/Dify/dify-2025-12-25-1-11-2-github-272776889-1d40e2fa|v1.11.2]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -94,7 +96,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

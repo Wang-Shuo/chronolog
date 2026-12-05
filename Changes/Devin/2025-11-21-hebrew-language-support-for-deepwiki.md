@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 9c98b3d727f2465ae95a12d7562b359ff7a0ed9ab69eedff8f5827a5c021c1ba
+machine_hash: 6478f5e74a04beac9abc4c292fb3b579a6b9d74156e181e3314a54d52cdbbf75
 product: devin
 product_name: Devin
 record:
@@ -45,8 +45,8 @@ record:
   title: Hebrew Language Support for DeepWiki
   type: change
 related_changes:
-- '[[Changes/Cline/2025-11-07-share-provider-information-by-barreirot-in-https-github-com-cline-cline-pull-733|Share
-  provider information]]'
+- '[[Changes/Lovable/2025-11-05-request-access-to-private-projects|Request access
+  to private projects]]'
 - '[[Changes/Notion/2025-11-14-catch-up-on-comments|Catch up on comments]]'
 - '[[Changes/Codex CLI/2025-11-19-promote-shared-helpers-for-suite-tests-6460-aibrahim|Promote
   shared helpers for suite tests (♯6460) — @aibrahim]]'
@@ -61,6 +61,8 @@ type: change
 # Hebrew Language Support for DeepWiki
 
 **Devin** · 2025-11-21 · [[Themes/collaboration|Collaboration]] · Launch · [Official source](https://docs.devin.ai/release-notes/2025) · from [[Releases/Devin/devin-2025-11-21-2025-11-21-d3d6b6ca|Devin updates — 2025-11-21]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -72,7 +74,7 @@ type: change
 <!-- chronolog:begin region="context" -->
 ## Also in this release
 
-- [[Changes/Devin/2025-11-21-enterprise-api-v2-pagination-limit-update|Enterprise API v2 Pagination Limit Update]] · Enterprise and Administration
+- [[Changes/Devin/2025-11-21-enterprise-api-v2-pagination-limit-update|Enterprise API v2 Pagination Limit Update]] · Reliability and Performance
 - [[Changes/Devin/2025-11-21-mobile-wiki-improvements|Mobile Wiki Improvements]] · Mobile and Desktop
 - [[Changes/Devin/2025-11-21-prefix-based-git-permissions|Prefix-based Git Permissions]] · Enterprise and Administration
 - [[Changes/Devin/2025-11-21-various-bug-fixes-and-performance-improvements-across-the-platform|Various bug fixes and performance improvements across the platform]] · Reliability and Performance
@@ -91,7 +93,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
+- Earliest classified record in the tracked set (unreviewed): 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

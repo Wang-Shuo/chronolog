@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 14b45ccf618cfac4e3947cf427366775ef0b752274d153307e201e3599b235a3
+machine_hash: 43416a764cead3d4ab9ebeb6f8588136d3336705712eb9b13b6e9ae2cf978acf
 product: notion
 product_name: Notion
 record:
@@ -101,6 +101,8 @@ type: change
 # Build your workspace with new templates for project management, meetings, and docs
 
 **Notion** · 2022-11-17 · [[Themes/collaboration|Collaboration]] · Launch · [Official source](https://www.notion.com/releases/2022-11-17) · from [[Releases/Notion/notion-2022-11-17-https-www-notion-com-releases-2022-11-17-23edb7c3|Notion AI + templates to build out your workspace]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -143,7 +145,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
+- Earliest classified record in the tracked set (unreviewed): 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

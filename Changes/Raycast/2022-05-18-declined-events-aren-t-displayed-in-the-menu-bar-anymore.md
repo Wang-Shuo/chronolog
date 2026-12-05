@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: acef303b61eaf2b64697098320880609f1b5ed2768ecfcf7e7f650a9b53d60b7
+machine_hash: fa7a9ea058ac897e534943bc45134d4f32f4e3b50418c0f658170fe21b5a5431
 product: raycast
 product_name: Raycast
 record:
@@ -41,12 +41,12 @@ record:
   title: Declined events aren’t displayed in the menu bar anymore
   type: change
 related_changes:
-- '[[Changes/Notion/2022-04-14-2-interface-experience-changes-in-notion-2-16-now-with-faster-databases|2
-  Interface Experience changes in Notion 2.16, now with faster databases]]'
 - '[[Changes/Notion/2022-05-03-one-property-default-add-items-from-database-b-to-database-a-without-creating-an|One
   property (default)]]'
 - '[[Changes/Raycast/2022-05-04-2-interface-experience-changes-in-raycast-macos-v1-1-34-0|2
   Interface Experience changes in Raycast macos-v1 1.34.0]]'
+- '[[Changes/Raycast/2022-05-18-various-optimizations-that-should-improve-the-app-s-cold-start-time-reduce-the-a|Various
+  optimizations that should improve the app’s cold start time, reduce…]]'
 source_release: '[[Releases/Raycast/raycast-2022-05-18-macos-v1-1-35-0-621f171b|raycast-2022-05-18-macos-v1-1-35-0-621f171b]]'
 source_type: raycast_changelog
 theme: interface-experience
@@ -58,6 +58,8 @@ type: change
 # Declined events aren’t displayed in the menu bar anymore
 
 **Raycast** · 2022-05-18 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://www.raycast.com/changelog/macos-v1/1-35-0) · from [[Releases/Raycast/raycast-2022-05-18-macos-v1-1-35-0-621f171b|Raycast macos-v1 1.35.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -69,7 +71,7 @@ type: change
 <!-- chronolog:begin region="context" -->
 ## Also in this release
 
-- [[Changes/Raycast/2022-05-18-various-optimizations-that-should-improve-the-app-s-cold-start-time-reduce-the-a|Various optimizations that should improve the app’s cold start time, reduce…]] · Reliability and Performance
+- [[Changes/Raycast/2022-05-18-various-optimizations-that-should-improve-the-app-s-cold-start-time-reduce-the-a|Various optimizations that should improve the app’s cold start time, reduce…]] · Interface Experience
 - [[Changes/Raycast/2022-05-18-team-store-added-remove-from-store-action-for-deleting-published-extensions-from|Team Store: Added “Remove from Store” action for deleting published extensions…]] · Collaboration
 - [[Changes/Raycast/2022-05-18-find-screenshots-by-text-in-images|Find screenshots by text in images]] · Developer Workflow
 - [[Changes/Raycast/2022-05-18-2-other-changes-in-raycast-macos-v1-1-35-0|2 other changes in Raycast macos-v1 1.35.0]] · Other changes
@@ -85,7 +87,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: fa7e30e1e3f98f208a9ad8b617e27d8a4c9802842b8f5a9296d765c3f526c9d5
+machine_hash: 834a9b096de74d5f3724ba4da830213bfba12b8153ce908f4aa8f74353c11ebb
 product: descript
 product_name: Descript
 record:
@@ -61,6 +61,8 @@ type: change
 # To try it, from the application menu bar, select Help > Debug > Media Engine…
 
 **Descript** · 2019-10-08 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://feedback.descript.com/changelog/new-experimental-media-engine) · from [[Releases/Descript/descript-2019-10-08-5d9bcf18fac223456081223a-e243c639|New Experimental Media Engine]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,7 +89,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

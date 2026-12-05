@@ -1,23 +1,23 @@
 ---
 card_id: raycast-2026-10-05-ee1d12
 date: '2026-10-05'
-description: 'Raycast · 2026-10-05 · Memory and Personalization: File Search : The
+description: 'Raycast · 2026-10-05 · Reliability and Performance: File Search : The
   file indexer uses about 60% less memory when it updates its index'
 diffusion:
-  first_in_tracked: '[[Changes/ChatGPT/2023-07-20-we-re-starting-to-roll-out-custom-instructions-giving-you-more-control-over-chat-37833c|Custom
-    instructions are rolling out in beta]]'
+  first_in_tracked: '[[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening
+    Projects is now much faster]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 1173
+  lag_days: 2877
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
-  theme: memory
+  theme: reliability-performance
   tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 1d199c342f327f552a9dd53890a85d34517861993cbea9db45d3cd3413ffae6c
+machine_hash: c50423b884e0532ef67247526b05b60e254259809bac458d830d576c6f77bb20
 product: raycast
 product_name: Raycast
 record:
@@ -38,20 +38,21 @@ record:
   slug: file-search-the-file-indexer-uses-about-60-less-memory-when-it-updates-its-index
   source_release: raycast-2026-10-05-windows-2-6-d311ff25
   source_type: raycast_changelog
-  theme: memory
+  theme: reliability-performance
+  theme_resolution: semantic-boundary-review-v1
   title: 'File Search : The file indexer uses about 60% less memory when it updates
     its index'
   type: change
 related_changes:
-- '[[Changes/Codex CLI/2026-10-01-49000-isolate-the-memory-startup-metadata-test-from-git-enrichment-jif-oai|♯49000
-  Isolate the memory startup metadata test from Git enrichment @jif-oai]]'
-- '[[Changes/OpenClaw/2026-10-03-2-memory-and-personalization-changes-in-v2026-9-8|2
-  Memory and Personalization changes in v2026.9.8]]'
-- '[[Changes/Raycast/2026-10-05-file-search-the-file-indexer-uses-about-60-less-memory-when-it-updates-its-index|File
-  Search : The file indexer uses about 60% less memory when it updates its index]]'
+- '[[Changes/Raycast/2026-10-05-10-reliability-and-performance-changes-in-raycast-macos-2-6|10
+  Reliability and Performance changes in Raycast macos 2.6]]'
+- '[[Changes/Raycast/2026-10-05-we-made-several-memory-and-performance-improvements-raycast-s-host-process-now-u|We
+  made several memory and performance improvements]]'
+- '[[Changes/Raycast/2026-10-05-we-made-several-memory-and-performance-improvements-raycast-s-host-process-now-u-d6328e|We
+  made several memory and performance improvements]]'
 source_release: '[[Releases/Raycast/raycast-2026-10-05-windows-2-6-d311ff25|raycast-2026-10-05-windows-2-6-d311ff25]]'
 source_type: raycast_changelog
-theme: memory
+theme: reliability-performance
 title: 'File Search : The file indexer uses about 60% less memory when it updates
   its index'
 type: change
@@ -60,7 +61,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # File Search : The file indexer uses about 60% less memory when it updates its index
 
-**Raycast** · 2026-10-05 · [[Themes/memory|Memory and Personalization]] · [Official source](https://www.raycast.com/changelog/windows/2-6) · from [[Releases/Raycast/raycast-2026-10-05-windows-2-6-d311ff25|Raycast windows 2.6]]
+**Raycast** · 2026-10-05 · [[Themes/reliability-performance|Reliability and Performance]] · [Official source](https://www.raycast.com/changelog/windows/2-6) · from [[Releases/Raycast/raycast-2026-10-05-windows-2-6-d311ff25|Raycast windows 2.6]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -84,16 +87,16 @@ type: change
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Memory and Personalization
+## Nearby in Reliability and Performance
 
-- Earlier: 2026-10-05 · Raycast · [[Changes/Raycast/2026-10-05-file-search-the-file-indexer-uses-about-60-less-memory-when-it-updates-its-index|File Search : The file indexer uses about 60% less memory when it updates its index]]
-- Later: 2026-10-07 · Codex CLI · [[Changes/Codex CLI/2026-10-07-49876-remove-personality-plumbing-from-the-tui-etraut-openai|♯49876 Remove personality plumbing from the TUI @etraut-openai]]
+- Earlier: 2026-10-05 · Raycast · [[Changes/Raycast/2026-10-05-we-made-several-memory-and-performance-improvements-raycast-s-host-process-now-u-d6328e|We made several memory and performance improvements]]
+- Later: 2026-10-06 · Claude Code · [[Changes/Claude Code/2026-10-06-improved-rendering-speed-of-long-bulleted-or-numbered-replies-they-stream-resize|Improved rendering speed of long bulleted or numbered replies]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-20 · ChatGPT · [[Changes/ChatGPT/2023-07-20-we-re-starting-to-roll-out-custom-instructions-giving-you-more-control-over-chat-37833c|Custom instructions are rolling out in beta]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

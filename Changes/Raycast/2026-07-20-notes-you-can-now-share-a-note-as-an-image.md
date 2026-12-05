@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: f3d068e3e61bcfc52b71c15d5be2d20cc8997004e43238a8f64fa11ad7dd5316
+machine_hash: 1588f24d18f5d7205517f108a749862ef29f2c79a5c85c6611b39f9a745c1de5
 product: raycast
 product_name: Raycast
 record:
@@ -60,6 +60,8 @@ type: change
 # Notes : You can now share a note as an image
 
 **Raycast** · 2026-07-20 · [[Themes/collaboration|Collaboration]] · [Official source](https://www.raycast.com/changelog/ios/1-3-3) · from [[Releases/Raycast/raycast-2026-07-20-ios-1-3-3-854f069e|Raycast ios 1.3.3]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,7 +88,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
+- Earliest classified record in the tracked set (unreviewed): 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

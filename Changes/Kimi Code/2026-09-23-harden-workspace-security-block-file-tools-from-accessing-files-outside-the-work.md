@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: a5ede153281cc3ccf491bc0c920c8238de42d0fd0f66c9cf528c63469adfe747
+machine_hash: 4d02a0838b6cc5cacc30dae44b2e9e4861c943b4d77e917b95a5862ca580c50f
 product: kimi-code
 product_name: Kimi Code
 record:
@@ -65,6 +65,8 @@ type: change
 # Harden workspace security
 
 **Kimi Code** · 2026-09-23 · [[Themes/safety-privacy|Safety and Privacy]] · [Official source](https://github.com/MoonshotAI/kimi-code/blob/main/docs/en/release-notes/changelog.md) · from [[Releases/Kimi Code/kimi-code-2026-09-23-2-1-0-1c8bbd91|Kimi Code 2.1.0 (2026-09-23)]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -91,7 +93,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

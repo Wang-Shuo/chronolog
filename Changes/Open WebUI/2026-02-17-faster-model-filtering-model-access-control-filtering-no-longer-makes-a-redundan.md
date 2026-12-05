@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 5c0aa9084d418f012b05ae7bc77be279ba469879043fd667c8ecce109b91b37f
+machine_hash: 5b1cc060841493f1947a5f603be40cceefa9dc466fba55e0a7a9fb71779c196a
 product: open-webui
 product_name: Open WebUI
 record:
@@ -63,8 +63,8 @@ record:
   title: ⚡ **Faster model filtering.** Model access control filtering no longer makes…
   type: change
 related_changes:
-- '[[Changes/GitHub Copilot CLI/2026-02-14-reduced-memory-growth-in-long-sessions-by-evicting-transient-events-after-compac|Reduced
-  memory growth in long sessions by evicting transient events after compaction]]'
+- '[[Changes/Open WebUI/2026-02-12-2-memory-and-personalization-changes-in-v0-8-0|2
+  Memory and Personalization changes in v0.8.0]]'
 - '[[Changes/Codex CLI/2026-02-17-4-memory-and-personalization-changes-in-rust-v0-102-0|4
   Memory and Personalization changes in rust-v0.102.0]]'
 - '[[Changes/GitHub Copilot CLI/2026-02-17-2-memory-and-personalization-changes-in-v0-0-411|2
@@ -80,6 +80,8 @@ type: change
 # ⚡ **Faster model filtering.** Model access control filtering no longer makes…
 
 **Open WebUI** · 2026-02-17 · [[Themes/memory|Memory and Personalization]] · [Official source](https://github.com/open-webui/open-webui/releases/tag/v0.8.3) · from [[Releases/Open WebUI/open-webui-2026-02-17-v0-8-3-github-287117379-ddae610a|v0.8.3]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -109,7 +111,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-20 · ChatGPT · [[Changes/ChatGPT/2023-07-20-we-re-starting-to-roll-out-custom-instructions-giving-you-more-control-over-chat-37833c|Custom instructions are rolling out in beta]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-20 · ChatGPT · [[Changes/ChatGPT/2023-07-20-we-re-starting-to-roll-out-custom-instructions-giving-you-more-control-over-chat-37833c|Custom instructions are rolling out in beta]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

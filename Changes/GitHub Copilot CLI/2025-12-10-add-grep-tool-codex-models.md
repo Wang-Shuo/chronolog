@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 52131ae47a121bd466e303f2909357d76c27c9970769bb13ef73f256cd9caf9a
+machine_hash: 42dcf1dae327adfab8e3134efb0d327704b9f2f3ed0777eb102e6db7af1026c1
 product: github-copilot-cli
 product_name: GitHub Copilot CLI
 record:
@@ -57,6 +57,8 @@ type: change
 # Add grep tool Codex models
 
 **GitHub Copilot CLI** · 2025-12-10 · [[Themes/model-support|Model Support]] · [Official source](https://github.com/github/copilot-cli/releases/tag/v0.0.368) · from [[Releases/GitHub Copilot CLI/github-copilot-cli-2025-12-10-v0-0-368-github-269286124-e11dbdcf|0.0.368]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -81,7 +83,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

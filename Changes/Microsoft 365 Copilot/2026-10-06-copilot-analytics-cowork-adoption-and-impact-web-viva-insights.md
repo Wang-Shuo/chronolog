@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: pricing
-machine_hash: 6e6504e69d19752139cff9224752d51f88ed00b6ca811bc05a7f21af042888af
+machine_hash: 0edace9c6e589116ca4971e827dbbcf2909e7265e3d96ab3262b3f0b52cbbaaf
 product: microsoft-365-copilot
 product_name: Microsoft 365 Copilot
 record:
@@ -69,6 +69,8 @@ type: change
 # Copilot Analytics - Cowork adoption and impact [Web] (Viva Insights)
 
 **Microsoft 365 Copilot** · 2026-10-06 · [[Themes/pricing-model|Pricing Model]] · Pricing · [Official source](https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes#october-06-2026) · from [[Releases/Microsoft 365 Copilot/microsoft-365-copilot-2026-10-06-2026-10-06-b5a5d383|Microsoft 365 Copilot updates — 2026-10-06]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -81,7 +83,7 @@ type: change
 ## Also in this release
 
 - [[Changes/Microsoft 365 Copilot/2026-10-06-reference-files-saved-in-sharepoint-libraries-and-onedrive-folders-when-creating|Reference files saved in SharePoint libraries and OneDrive folders when creating…]] · Presentation Creation
-- [[Changes/Microsoft 365 Copilot/2026-10-06-seamless-search-and-chat-integration-windows-web-microsoft-365-copilot|Seamless Search and Chat Integration Windows, Web (Microsoft 365 Copilot)]] · Apps and Integrations
+- [[Changes/Microsoft 365 Copilot/2026-10-06-seamless-search-and-chat-integration-windows-web-microsoft-365-copilot|Seamless Search and Chat Integration Windows, Web (Microsoft 365 Copilot)]] · Search and Browsing
 - [[Changes/Microsoft 365 Copilot/2026-10-06-regenerate-response-for-alternative-answers-web-microsoft-365-copilot|Regenerate response for alternative answers Web (Microsoft 365 Copilot)]] · Model Support
 - [[Changes/Microsoft 365 Copilot/2026-10-06-create-custom-skills-in-copilot-in-powerpoint-windows-powerpoint|Create custom skills in Copilot in PowerPoint Windows (PowerPoint)]] · Presentation Creation
 - [[Changes/Microsoft 365 Copilot/2026-10-06-admin-center-detailed-report-on-everyone-except-external-user-permissions-web-mi|Admin Center - detailed report on Everyone except external user permissions…]] · Enterprise and Administration
@@ -92,13 +94,13 @@ type: change
 ## Nearby in Pricing Model
 
 - Earlier: 2026-10-05 · Raycast · [[Changes/Raycast/2026-10-05-2-pricing-model-changes-in-raycast-windows-2-6|2 Pricing Model changes in Raycast windows 2.6]]
-- Later: 2026-10-07 · Lovable · [[Changes/Lovable/2026-10-07-set-credit-usage-limits-and-alerts-for-your-workspace|Set credit usage limits and alerts for your workspace]]
+- Later: 2026-10-07 · Claude · [[Changes/Claude/2026-10-07-monthly-api-credits-for-max-and-team-plans|Monthly API credits for Max and Team plans]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

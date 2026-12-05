@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: c4257457321f4d12fc5dc9b24c691c7e00c6ce067210cc2ce996d4b831a7ee4a
+machine_hash: 368c4bd6db471acbf2e7557b71528eba5cd2afe73b09d801b53a4fdb4ce90d34
 product: gemini-cli
 product_name: Gemini CLI
 record:
@@ -61,6 +61,8 @@ type: change
 # 2 Memory and Personalization changes in v0.29.0
 
 **Gemini CLI** · 2026-02-18 · [[Themes/memory|Memory and Personalization]] · Digest · [Official source](https://github.com/google-gemini/gemini-cli/releases/tag/v0.29.0) · from [[Releases/Gemini CLI/gemini-cli-2026-02-18-v0-29-0-github-287470100-0bac8990|Release v0.29.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -76,7 +78,6 @@ Source: https://github.com/google-gemini/gemini-cli/releases/tag/v0.29.0
 <!-- chronolog:begin region="context" -->
 ## Also in this release
 
-- [[Changes/Gemini CLI/2026-02-18-3-context-window-changes-in-v0-29-0|3 Context Window changes in v0.29.0]] · Context Window
 - [[Changes/Gemini CLI/2026-02-18-feat-expand-verify-release-to-macos-and-windows-by-yunaseoul-in-https-github-com|feat: expand verify-release to macOS and Windows]] · Mobile and Desktop
 - [[Changes/Gemini CLI/2026-02-18-7-developer-workflow-changes-in-v0-29-0|7 Developer Workflow changes in v0.29.0]] · Developer Workflow
 - [[Changes/Gemini CLI/2026-02-18-2-editor-experience-changes-in-v0-29-0|2 Editor Experience changes in v0.29.0]] · Editor Experience
@@ -85,8 +86,9 @@ Source: https://github.com/google-gemini/gemini-cli/releases/tag/v0.29.0
 - [[Changes/Gemini CLI/2026-02-18-5-safety-and-privacy-changes-in-v0-29-0|5 Safety and Privacy changes in v0.29.0]] · Safety and Privacy
 - [[Changes/Gemini CLI/2026-02-18-8-agent-mode-changes-in-v0-29-0|8 Agent Mode changes in v0.29.0]] · Agent Mode
 - [[Changes/Gemini CLI/2026-02-18-feat-plan-add-positive-test-case-and-update-eval-stability-policy-by-jerop-in-ht|feat(plan): add positive test case and update eval stability policy]] · Reliability and Performance
-- [[Changes/Gemini CLI/2026-02-18-11-model-support-changes-in-v0-29-0|11 Model Support changes in v0.29.0]] · Model Support
+- [[Changes/Gemini CLI/2026-02-18-3-context-window-changes-in-v0-29-0|3 other changes in v0.29.0]] · Other changes
 - [[Changes/Gemini CLI/2026-02-18-65-other-changes-in-v0-29-0|65 other changes in v0.29.0]] · Other changes
+- [[Changes/Gemini CLI/2026-02-18-11-model-support-changes-in-v0-29-0|11 other changes in v0.29.0]] · Other changes
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
@@ -99,7 +101,7 @@ Source: https://github.com/google-gemini/gemini-cli/releases/tag/v0.29.0
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-20 · ChatGPT · [[Changes/ChatGPT/2023-07-20-we-re-starting-to-roll-out-custom-instructions-giving-you-more-control-over-chat-37833c|Custom instructions are rolling out in beta]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-20 · ChatGPT · [[Changes/ChatGPT/2023-07-20-we-re-starting-to-roll-out-custom-instructions-giving-you-more-control-over-chat-37833c|Custom instructions are rolling out in beta]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

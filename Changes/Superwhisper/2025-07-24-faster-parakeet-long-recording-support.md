@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 0a54120c1cfb71f027c12d0bdf843e52ad42f2c1459552ba0d09733018956c67
+machine_hash: 739aeb3553335a5e90a35883b4398e49c13e8d90b037b09a01c674dc3762e25f
 product: superwhisper
 product_name: Superwhisper
 record:
@@ -76,6 +76,8 @@ type: change
 # Faster Parakeet & Long Recording Support
 
 **Superwhisper** · 2025-07-24 · [[Themes/reliability-performance|Reliability and Performance]] · [Official source](https://superwhisper.com/changelog?platform=macos) · from [[Releases/Superwhisper/superwhisper-2025-07-24-macos-2-2-0-ab5266bd|Superwhisper macOS 2.2.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -114,7 +116,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

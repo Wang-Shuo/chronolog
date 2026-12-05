@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 508a2c740671fa8035874a0f24d35da6373cb6313df64db7479eea740cd4d339
+machine_hash: 4f4ae721d01fb67a52850347cc99ba1449f0f811c56d525583f5a1e20d053857
 product: notion
 product_name: Notion
 record:
@@ -60,6 +60,8 @@ type: change
 # What’s on my schedule today?
 
 **Notion** · 2026-07-16 · [[Themes/automation-scheduling|Automation and Scheduling]] · [Official source](https://www.notion.com/releases/2026-07-16) · from [[Releases/Notion/notion-2026-07-16-https-www-notion-com-releases-2026-07-16-715113ba|New calendar tools for your agent]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -84,7 +86,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-change-gain-with-volume-automation|Change gain, with volume automation]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-change-gain-with-volume-automation|Change gain, with volume automation]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

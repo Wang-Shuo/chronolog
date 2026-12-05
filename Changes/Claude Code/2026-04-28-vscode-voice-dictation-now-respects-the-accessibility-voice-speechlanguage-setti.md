@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 3bd0cd51be6c9584db0236e0dca33af07b5e79bcbfb0538fd5dd31979dc96aa9
+machine_hash: 196e8a5f16ed40fa7c386eadb0e59d639a9d041095fed29f17c75afc6d4b40b2
 product: claude-code
 product_name: Claude Code
 record:
@@ -53,8 +53,8 @@ record:
   title: '[VSCode] Voice dictation now respects the `accessibility.voice.speechLanguage`…'
   type: change
 related_changes:
+- '[[Changes/ElevenLabs/2026-04-27-new-endpoints|New Endpoints]]'
 - '[[Changes/ElevenLabs/2026-04-27-elevenagents|ElevenAgents]]'
-- '[[Changes/ElevenLabs/2026-04-27-speech-to-text|Speech to Text]]'
 - '[[Changes/ElevenLabs/2026-04-27-javascript-sdk|JavaScript SDK]]'
 source_release: '[[Releases/Claude Code/claude-code-2026-04-28-v2-1-121-github-314262096-ff31d5ce|claude-code-2026-04-28-v2-1-121-github-314262096-ff31d5ce]]'
 source_type: github_releases
@@ -67,6 +67,8 @@ type: change
 # [VSCode] Voice dictation now respects the `accessibility.voice.speechLanguage`…
 
 **Claude Code** · 2026-04-28 · [[Themes/voice|Voice and Audio]] · [Official source](https://github.com/anthropics/claude-code/releases/tag/v2.1.121) · from [[Releases/Claude Code/claude-code-2026-04-28-v2-1-121-github-314262096-ff31d5ce|v2.1.121]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -98,7 +100,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

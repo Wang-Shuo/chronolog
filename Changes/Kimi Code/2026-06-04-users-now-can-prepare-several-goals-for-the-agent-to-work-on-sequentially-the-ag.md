@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: change
-machine_hash: 6fb9436f7f031b6315ec9938dde3e62647ac398b6ece3ab7f4bb218953fd5ee8
+machine_hash: f4387f3d6a9a1057235d8ce959838c644046d41ba44667a8be2ba8e0ecafcae1
 product: kimi-code
 product_name: Kimi Code
 record:
@@ -65,6 +65,8 @@ type: change
 # Users now can prepare several goals for the agent to work on sequentially
 
 **Kimi Code** · 2026-06-04 · [[Themes/agent-mode|Agent Mode]] · [Official source](https://github.com/MoonshotAI/kimi-code/blob/main/docs/en/release-notes/changelog.md) · from [[Releases/Kimi Code/kimi-code-2026-06-04-0-10-0-ed33f15c|Kimi Code 0.10.0 (2026-06-04)]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -93,7 +95,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

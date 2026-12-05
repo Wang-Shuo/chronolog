@@ -1,23 +1,12 @@
 ---
 card_id: raycast-2026-04-07-cd8052
 date: '2026-04-07'
-description: 'Raycast · 2026-04-07 · Developer Workflow: Calculator : New Calculator
-  command'
-diffusion:
-  first_in_tracked: '[[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter
-    Colors]]'
-  inference: No adoption, equivalence, or causation claim.
-  lag_days: 2765
-  relation: same-theme-chronology
-  role: later-observed
-  scope: tracked-products-only
-  theme: developer-workflow
-  tracked_products_count: 45
+description: 'Raycast · 2026-04-07 · Other changes: Calculator : New Calculator command'
 evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 36f5b2c26812b80290aba12b1ab5169be87ee7a517444c6d6b7674ef453e0276
+machine_hash: 632faa3d1c3264bf4bc6a8f785b04323146ea12f2dcaa93056e46c3b77b78f2c
 product: raycast
 product_name: Raycast
 record:
@@ -38,21 +27,19 @@ record:
   slug: calculator-new-calculator-command
   source_release: raycast-2026-04-07-ios-1-2-10-daaf4f2f
   source_type: raycast_changelog
-  theme: developer-workflow
-  theme_matches: []
-  theme_resolution: manual-semantic-rule-v1
+  theme: uncategorized
+  theme_resolution: evidence-bound-semantic-review-v1
+  theme_review:
+    rationale: A calculator launcher command is outside the current theme vocabulary.
+    reviewed_on: '2026-11-10'
+    reviewer: Codex · archived-evidence semantic review
+    source_sha256: e88650158b47b38cc620db466843c6ce4cbac70b0baebe07fe3f91df400f159c
+    theme: uncategorized
   title: 'Calculator : New Calculator command'
   type: change
-related_changes:
-- '[[Changes/OpenCode/2026-04-04-restored-git-backed-review-modes|Restored git-backed
-  review modes]]'
-- '[[Changes/OpenCode/2026-04-04-5-developer-workflow-changes-in-v1-3-15-1|5 Developer
-  Workflow changes in v1.3.15 + 1]]'
-- '[[Changes/OpenCode/2026-04-06-5-developer-workflow-changes-in-v1-3-17-1|5 Developer
-  Workflow changes in v1.3.17 + 1]]'
 source_release: '[[Releases/Raycast/raycast-2026-04-07-ios-1-2-10-daaf4f2f|raycast-2026-04-07-ios-1-2-10-daaf4f2f]]'
 source_type: raycast_changelog
-theme: developer-workflow
+theme: uncategorized
 title: 'Calculator : New Calculator command'
 type: change
 ---
@@ -60,7 +47,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # Calculator : New Calculator command
 
-**Raycast** · 2026-04-07 · [[Themes/developer-workflow|Developer Workflow]] · [Official source](https://www.raycast.com/changelog/ios/1-2-10) · from [[Releases/Raycast/raycast-2026-04-07-ios-1-2-10-daaf4f2f|Raycast ios 1.2.10]]
+**Raycast** · 2026-04-07 · Other changes · [Official source](https://www.raycast.com/changelog/ios/1-2-10) · from [[Releases/Raycast/raycast-2026-04-07-ios-1-2-10-daaf4f2f|Raycast ios 1.2.10]]
+
+Theme classification reviewed: 2026-11-10 · Codex · archived-evidence semantic review. This is not a capability launch-date review.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -77,16 +66,11 @@ type: change
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Developer Workflow
 
-- Earlier: 2026-04-06 · OpenCode · [[Changes/OpenCode/2026-04-06-5-developer-workflow-changes-in-v1-3-17-1|5 Developer Workflow changes in v1.3.17 + 1]]
-- Later: 2026-04-08 · Claude Code · [[Changes/Claude Code/2026-04-08-3-developer-workflow-changes-in-v2-1-97|3 Developer Workflow changes in v2.1.97]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
-## Related
 
-- Earliest same-theme entry in the tracked set: 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

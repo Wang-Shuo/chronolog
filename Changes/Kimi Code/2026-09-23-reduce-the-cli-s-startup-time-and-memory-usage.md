@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: f9c0b1610926448a7df50446b13419b59a2341ee6ef29a0078c575cc8db24dde
+machine_hash: cae59bb9ccd46ede9e76d73f8fe20f243b925eb3a383aa752c418f5ee208241e
 product: kimi-code
 product_name: Kimi Code
 record:
@@ -43,8 +43,8 @@ record:
   title: Reduce the CLI's startup time and memory usage
   type: change
 related_changes:
-- '[[Changes/Google Antigravity/2026-09-22-discovering-skills-and-other-customizations-is-now-dramatically-faster-on-large|Discovering
-  skills and other customizations is now dramatically faster on large…]]'
+- '[[Changes/Claude Code/2026-09-23-improved-deep-research-reliability-on-long-research-briefs-by-removing-unused-re|Improved
+  /deep-research reliability on long research briefs by removing unused…]]'
 - '[[Changes/Cursor/2026-09-23-deploy-tracking|Deploy tracking]]'
 - '[[Changes/Devin/2026-09-23-performance-improvements|Performance Improvements]]'
 source_release: '[[Releases/Kimi Code/kimi-code-2026-09-23-2-1-0-1c8bbd91|kimi-code-2026-09-23-2-1-0-1c8bbd91]]'
@@ -58,6 +58,8 @@ type: change
 # Reduce the CLI's startup time and memory usage
 
 **Kimi Code** · 2026-09-23 · [[Themes/reliability-performance|Reliability and Performance]] · [Official source](https://github.com/MoonshotAI/kimi-code/blob/main/docs/en/release-notes/changelog.md) · from [[Releases/Kimi Code/kimi-code-2026-09-23-2-1-0-1c8bbd91|Kimi Code 2.1.0 (2026-09-23)]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -84,7 +86,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

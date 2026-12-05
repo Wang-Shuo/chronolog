@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 2ddd070667da74bbeb3ed3d22e09adcf6fadb4523ee33bb08e47fb2b05bf2d8d
+machine_hash: 39c4d771a5d4360a07bcae6fa306bf7dfa281cd7b9042c54b97e4ba64fd88caf
 product: codex-cli
 product_name: Codex CLI
 record:
@@ -69,6 +69,8 @@ type: change
 # 6 Context Window changes in rust-v0.99.0
 
 **Codex CLI** · 2026-02-11 · [[Themes/context-window|Context Window]] · Digest · [Official source](https://github.com/openai/codex/releases/tag/rust-v0.99.0) · from [[Releases/Codex CLI/codex-cli-2026-02-11-rust-v0-99-0-github-285424682-f7f48016|0.99.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -113,13 +115,13 @@ Source: https://github.com/openai/codex/releases/tag/rust-v0.99.0
 ## Nearby in Context Window
 
 - Earlier: 2026-02-10 · OpenCode · [[Changes/OpenCode/2026-02-10-desktop-fix-stale-context-in-prompt-input|Desktop Fix stale context in prompt input]]
-- Later: 2026-02-11 · GitHub Copilot CLI · [[Changes/GitHub Copilot CLI/2026-02-11-expose-session-context-in-session-list-sdk-response|Expose session context in session.list SDK response]]
+- Later: 2026-02-11 · OpenCode · [[Changes/OpenCode/2026-02-11-core-ensure-compaction-is-more-reliable-by-adding-reserve-token-buffer-to-provid|Core Ensure compaction is more reliable by adding reserve token buffer to provide…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

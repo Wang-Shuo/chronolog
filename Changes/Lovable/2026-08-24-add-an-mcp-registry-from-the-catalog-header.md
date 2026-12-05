@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 03bb5caae1e0948c274b044234f736677f892ce72d0aa95adb13bed355dc9207
+machine_hash: 5d18c3084ce9332a374b38a41905f7d518123263b13a8d150cc19a75b06d50ea
 product: lovable
 product_name: Lovable
 record:
@@ -51,7 +51,8 @@ record:
   title: Add an MCP registry from the catalog header
   type: change
 related_changes:
-- '[[Changes/ElevenLabs/2026-08-24-sdk-releases|SDK Releases]]'
+- '[[Changes/Cline/2026-08-23-2-apps-and-integrations-changes-in-v4-1-15|2 Apps and
+  Integrations changes in v4.1.15]]'
 - '[[Changes/ElevenLabs/2026-08-24-javascript-sdk|JavaScript SDK]]'
 - '[[Changes/Google Antigravity/2026-08-24-model-context-protocol-mcp-and-custom-tool-execution-steps-now-display-structure|Model
   Context Protocol (MCP) and custom tool execution steps now display structured…]]'
@@ -66,6 +67,8 @@ type: change
 # Add an MCP registry from the catalog header
 
 **Lovable** · 2026-08-24 · [[Themes/apps-integrations|Apps and Integrations]] · Launch · [Official source](https://docs.lovable.dev/changelog) · from [[Releases/Lovable/lovable-2026-08-24-2026-08-24-b7c01132|Lovable updates — 2026-08-24]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -79,7 +82,7 @@ type: change
 
 - [[Changes/Lovable/2026-08-24-chat-latest-for-your-app-s-ai-features|Chat Latest for your app's AI features]] · Model Support
 - [[Changes/Lovable/2026-08-24-let-your-app-s-users-connect-their-own-github-account|Let your app's users connect their own GitHub account]] · Apps and Integrations
-- [[Changes/Lovable/2026-08-24-contact-enterprise-support-from-your-project|Contact Enterprise support from your project]] · Enterprise and Administration
+- [[Changes/Lovable/2026-08-24-contact-enterprise-support-from-your-project|Contact Enterprise support from your project]] · Projects and Workspaces
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
@@ -92,7 +95,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

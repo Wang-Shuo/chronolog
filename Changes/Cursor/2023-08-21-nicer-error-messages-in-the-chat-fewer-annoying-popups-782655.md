@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 5a5a8fdcb96c82be1e0a1105289d6ca7f0757b87a3cba489063ff18d85e1b9ad
+machine_hash: 7a9f1e5eae8567f5a037896e5b42fa9efc09e9b34ba6c9da80c4209aa5a6ef92
 product: cursor
 product_name: Cursor
 record:
@@ -61,6 +61,8 @@ type: change
 # Nicer error messages in the chat!
 
 **Cursor** · 2023-08-21 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://cursor.com/changelog/0-7-18-nightly) · from [[Releases/Cursor/cursor-2023-08-21-0-7-18-nightly-https-cursor-com-changelog-0-7-18-nightly-011c03c1|Small fixes]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -85,7 +87,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

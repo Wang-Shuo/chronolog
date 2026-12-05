@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 999b5634778262ae1f4430626f582812c70748d4c11b67567b9ba6252059937e
+machine_hash: fbdd7c1576c76147d9e548f973fb91261540d720b99da40b93f5c15e32529090
 product: ollama
 product_name: Ollama
 record:
@@ -48,6 +48,7 @@ related_changes:
   context chat: in particular, followups are now smarter!]]'
 source_release: '[[Releases/Ollama/ollama-2023-11-30-v0-1-13-github-132016464-45c6b30c|ollama-2023-11-30-v0-1-13-github-132016464-45c6b30c]]'
 source_type: github_releases
+superseded: true
 theme: context-window
 title: 'Set the context size to 16K: /set parameter num_ctx 16384'
 type: change

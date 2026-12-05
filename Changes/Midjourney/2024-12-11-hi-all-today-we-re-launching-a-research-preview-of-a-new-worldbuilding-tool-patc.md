@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 0441857be61555ab16b7350fa8665e23900f698c1e4c2a98ff2c474d90e833bc
+machine_hash: fef2e30fe29e7bd8e8e46873040e33a3c50198232e16f3f1b6abccf82aca26c1
 product: midjourney
 product_name: Midjourney
 record:
@@ -68,6 +68,8 @@ type: change
 # Hi all! Today we’re launching a research preview of a new worldbuilding tool: Patchwork
 
 **Midjourney** · 2024-12-11 · [[Themes/file-data|Files and Data]] · [Official source](https://updates.midjourney.com/patchwork-research-preview/) · from [[Releases/Midjourney/midjourney-2024-12-11-https-updates-midjourney-com-patchwork-research-preview-f3078222|Patchwork Research Preview]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -95,7 +97,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-in-document-export-there-s-a-field-where-the-user-can-add-the-number-of-seconds|Timecode offset]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-in-document-export-there-s-a-field-where-the-user-can-add-the-number-of-seconds|Timecode offset]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

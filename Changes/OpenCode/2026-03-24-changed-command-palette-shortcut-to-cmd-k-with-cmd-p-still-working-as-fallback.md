@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: a4ecc0872986197fe6b360e9945887132edf24be7556778d5bebdb614ab8ec2a
+machine_hash: 199fbdb17bb10f7392403d03e03fa46e9add547aa003a3aa2b33884cce6ae90a
 product: opencode
 product_name: OpenCode
 record:
@@ -58,6 +58,8 @@ type: change
 # Changed command palette shortcut to Cmd+K (with Cmd+P still working as fallback)
 
 **OpenCode** · 2026-03-24 · [[Themes/editor-experience|Editor Experience]] · [Official source](https://opencode.ai/changelog/v1.3.2) · from [[Releases/OpenCode/opencode-2026-03-24-v1-3-2-70706e91|v1.3.2 + 1]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -85,7 +87,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

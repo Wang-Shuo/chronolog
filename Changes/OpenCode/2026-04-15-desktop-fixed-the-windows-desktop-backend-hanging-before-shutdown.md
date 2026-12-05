@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: ef9c5649e2f52f00eb04d2e2272ecb847c9d4a4144218a3c8a23381439bdb1a7
+machine_hash: 931513c0cf0c3f0fb10bc3356698d1d0143ac015021952a1f35e9a0552357d11
 product: opencode
 product_name: OpenCode
 record:
@@ -58,6 +58,8 @@ type: change
 # Desktop Fixed the Windows desktop backend hanging before shutdown
 
 **OpenCode** · 2026-04-15 · [[Themes/mobile-desktop|Mobile and Desktop]] · [Official source](https://opencode.ai/changelog/v1.4.4) · from [[Releases/OpenCode/opencode-2026-04-15-v1-4-4-b66f2e07|v1.4.4]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,7 +89,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

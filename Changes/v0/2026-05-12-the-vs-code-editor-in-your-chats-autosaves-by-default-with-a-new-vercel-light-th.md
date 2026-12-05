@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: cb69af63893fe6a24bc51676ccb1b0b401e0571e7a80db538ca3b379e4e1e92a
+machine_hash: 0b0f05ce6bdc0ef7c6ecc19684f7112d1b63cca309cd3a052e48968cd5e75f60
 product: v0
 product_name: v0
 record:
@@ -63,6 +63,8 @@ type: change
 # The VS Code editor in your chats autosaves by default, with a new Vercel Light theme…
 
 **v0** · 2026-05-12 · [[Themes/editor-experience|Editor Experience]] · [Official source](https://v0.app/changelog#2026-05-12) · from [[Releases/v0/v0-2026-05-12-2026-05-12-83608f42|Run terminal commands with v0, faster sandboxes, and more]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -92,7 +94,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

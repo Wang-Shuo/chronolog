@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 60a25700c54cda4671d6945094e49bed04de758fd4be096fb7b7e2ec59027949
+machine_hash: 23fd70105df96901800dfe8b3d8caae1ff24a3864f802718e4f83462c6c69867
 product: google-antigravity
 product_name: Google Antigravity
 record:
@@ -68,6 +68,8 @@ type: change
 # 3 Safety and Privacy changes in HUB v2.13.0 — Introducing new Documents…
 
 **Google Antigravity** · 2026-09-09 · [[Themes/safety-privacy|Safety and Privacy]] · Digest · [Official source](https://antigravity.google/releases?tab=hub&version=2.13.0) · from [[Releases/Google Antigravity/google-antigravity-2026-09-09-rel-hub-2-13-0-0c6af7b7|HUB v2.13.0 — Introducing new Documents section and several UX enhancements for organization and control]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -105,7 +107,7 @@ Source: https://antigravity.google/releases?tab=hub&version=2.13.0
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

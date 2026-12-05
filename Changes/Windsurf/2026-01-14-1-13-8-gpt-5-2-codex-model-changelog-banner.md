@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: c2381503ea6af33d4c9b0be84d3e55863cfac893edd87c87ce63c73cb4c94066
+machine_hash: 5f67b171d23c1cb19a10752c3b0253848652c7357387eeb12ef968d3275cdc76
 product: windsurf
 product_name: Windsurf
 record:
@@ -61,6 +61,8 @@ type: change
 # 1.13.8 GPT-5.2 Codex model changelog banner
 
 **Windsurf** · 2026-01-14 · [[Themes/model-support|Model Support]] · [Official source](https://docs.devin.ai/desktop/changelog#v1-13-8) · from [[Releases/Windsurf/windsurf-2026-01-14-v1-13-8-54ec1e09|v1.13.8]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,7 +88,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

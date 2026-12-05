@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: a9ae34ba38166ad799cf4f830a63a02626ac9cd8af87f213e2da0992c5266fb0
+machine_hash: 41a55ac6c3eb3e7fa7479d3dec8c728d6f83fa4aa3d357addcb01f4d5c87b6a4
 product: google-antigravity
 product_name: Google Antigravity
 record:
@@ -60,6 +60,8 @@ type: change
 # File and network sandboxing on Windows are now supported
 
 **Google Antigravity** · 2026-09-19 · [[Themes/mobile-desktop|Mobile and Desktop]] · [Official source](https://antigravity.google/releases?tab=hub&version=2.15.1) · from [[Releases/Google Antigravity/google-antigravity-2026-09-19-rel-hub-2-15-1-619838a7|HUB v2.15.1 — Windows sandbox support]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -84,7 +86,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

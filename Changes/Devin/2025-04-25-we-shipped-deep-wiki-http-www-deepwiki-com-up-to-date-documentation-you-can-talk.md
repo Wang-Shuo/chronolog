@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 81f4b2bfaf163de972afaf3ccfcca9257c4329b1fba8a213fbbcc614700013e4
+machine_hash: 2b1fbba91ba74c6c731e415f793c4912149fca0fe257038dc028a80c3a44b100
 product: devin
 product_name: Devin
 record:
@@ -72,6 +72,8 @@ type: change
 # We shipped [Deep Wiki](http://www.deepwiki.com): Up-to-date documentation you can talk to
 
 **Devin** · 2025-04-25 · [[Themes/search-browsing|Search and Browsing]] · [Official source](https://docs.devin.ai/release-notes/2025) · from [[Releases/Devin/devin-2025-04-25-2025-04-25-d2967d56|Devin updates — 2025-04-25]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -98,7 +100,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-05-28 · Descript · [[Changes/Descript/2020-05-28-added-ability-to-batch-delete-ignore-search-results|Added ability to batch delete/ignore search results]]
+- Earliest classified record in the tracked set (unreviewed): 2020-05-28 · Descript · [[Changes/Descript/2020-05-28-added-ability-to-batch-delete-ignore-search-results|Added ability to batch delete/ignore search results]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

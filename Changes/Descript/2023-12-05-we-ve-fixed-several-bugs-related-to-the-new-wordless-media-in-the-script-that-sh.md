@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: e449190aeacde526153cca55b78a65958eac8ca8aa7235f3477db5910c770776
+machine_hash: 74e912de876dc14fc78bbbcd031fc528f8393e2ff0dffdc66da832a33df7b825
 product: descript
 product_name: Descript
 record:
@@ -73,6 +73,8 @@ type: change
 # Descript fixes several bugs related to the new wordless media in the script…
 
 **Descript** · 2023-12-05 · [[Themes/reliability-performance|Reliability and Performance]] · [Official source](https://feedback.descript.com/changelog/release-version-7821) · from [[Releases/Descript/descript-2023-12-05-656e26a9b35bd6ff6af3afdf-ae239196|Release Version 78.2.1]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,7 +88,7 @@ type: change
 
 - [[Changes/Descript/2023-12-05-ai-speaker-authorization-has-been-simplified-so-you-can-upload-a-consent-stateme|AI Speaker authorization has been simplified, so you can Upload a consent statement…]] · Safety and Privacy
 - [[Changes/Descript/2023-12-05-command-e-https-help-descript-com-hc-en-us-articles-10255582172173-keyboard-shor|Command…]] · Memory and Personalization
-- [[Changes/Descript/2023-12-05-general-updates|General Updates]] · Reliability and Performance
+- [[Changes/Descript/2023-12-05-general-updates|General Updates]] · Editor Experience
 - [[Changes/Descript/2023-12-05-ai-action-groups|AI Action groups]] · Interface Experience
 - [[Changes/Descript/2023-12-05-the-escape-key-no-longer-resets-your-tool-selection-in-previous-versions-pressin|The escape key no longer resets your Tool selection]] · Interface Experience
 - [[Changes/Descript/2023-12-05-stock-ai-speakers-can-no-longer-be-used-to-replace-overdub-pre-recorded-material|Stock AI Speakers can no longer be used to Replace → Overdub pre-recorded material]] · Other changes
@@ -102,7 +104,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

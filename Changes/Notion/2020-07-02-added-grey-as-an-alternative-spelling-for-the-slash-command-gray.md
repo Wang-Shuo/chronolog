@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: b52a2cd1c04c3e497cf1f8aef899b2022abda3dbd421d2b9a3e5162980bc522e
+machine_hash: 9aee9704079a84cd892579924c60104a4208b0820c0fbe81a30002a59e3b5458
 product: notion
 product_name: Notion
 record:
@@ -58,6 +58,8 @@ type: change
 # Added /grey as an alternative spelling for the slash command /gray
 
 **Notion** · 2020-07-02 · [[Themes/developer-workflow|Developer Workflow]] · [Official source](https://www.notion.com/releases/2020-07-02) · from [[Releases/Notion/notion-2020-07-02-https-www-notion-com-releases-2020-07-02-becb4230|July 2, 2020]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -84,7 +86,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
+- Earliest classified record in the tracked set (unreviewed): 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

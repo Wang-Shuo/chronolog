@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: b38939fcdd6856da939fbb9a9a0f5df6a3c6541f7612aa5276aa9029eb06c69a
+machine_hash: a5e342dd498e203ed501c963533b2ed899d87bf50e8b1794e1c140cd4a537f47
 product: github-copilot-cli
 product_name: GitHub Copilot CLI
 record:
@@ -56,6 +56,8 @@ type: change
 # Tab completion for path arguments in slash commands like `/cwd` and `/add-dir`
 
 **GitHub Copilot CLI** · 2025-12-30 · [[Themes/editor-experience|Editor Experience]] · [Official source](https://github.com/github/copilot-cli/releases/tag/v0.0.373) · from [[Releases/GitHub Copilot CLI/github-copilot-cli-2025-12-30-v0-0-373-github-273424977-1bfbdae6|0.0.373]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -82,7 +84,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

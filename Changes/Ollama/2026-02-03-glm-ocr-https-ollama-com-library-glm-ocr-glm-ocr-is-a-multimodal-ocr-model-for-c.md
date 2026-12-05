@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: f7922ba9adf80d82d592dce0d2a32c97f1181adaed78b46c2d11481b138a7df0
+machine_hash: 91589483f75d3993c23b40ed715449ac67424718907019430029d6fd42b2804e
 product: ollama
 product_name: Ollama
 record:
@@ -73,6 +73,8 @@ type: change
 # [GLM-OCR](https://ollama.com/library/glm-ocr): GLM-OCR is a multimodal OCR model…
 
 **Ollama** · 2026-02-03 · [[Themes/multimodal|Multimodal Input]] · [Official source](https://github.com/ollama/ollama/releases/tag/v0.15.5) · from [[Releases/Ollama/ollama-2026-02-03-v0-15-5-github-282367253-12a5b812|v0.15.5]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -101,7 +103,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

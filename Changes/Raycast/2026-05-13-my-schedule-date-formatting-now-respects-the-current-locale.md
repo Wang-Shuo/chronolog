@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: ed8f6c12ba4be50209c1095b4cfb45c802ab1f42ac2b6bcb3ac196807918bab9
+machine_hash: 60c3160be0c982652e7de374fbb679cc87c4212e84be6069bdc2ec2f575fc470
 product: raycast
 product_name: Raycast
 record:
@@ -59,6 +59,8 @@ type: change
 # My Schedule: Date formatting now respects the current locale
 
 **Raycast** · 2026-05-13 · [[Themes/automation-scheduling|Automation and Scheduling]] · [Official source](https://www.raycast.com/changelog/macos/0-59) · from [[Releases/Raycast/raycast-2026-05-13-macos-0-59-22d48e4c|Raycast macos 0.59]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -90,7 +92,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-change-gain-with-volume-automation|Change gain, with volume automation]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-change-gain-with-volume-automation|Change gain, with volume automation]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

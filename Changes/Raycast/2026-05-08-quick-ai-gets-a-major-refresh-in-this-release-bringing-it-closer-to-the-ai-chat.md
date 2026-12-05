@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: change
-machine_hash: 7a00f5e5d891324c6f683e78fbac0099d0fc2a65789cfabcdbe496ad23a9105a
+machine_hash: 1ddcb2fd181e8f5dc55f7628d636c744a35c8fb242d1657e727892bcc8f91063
 product: raycast
 product_name: Raycast
 record:
@@ -77,6 +77,8 @@ type: change
 # Quick AI gets a major refresh in this release, bringing it closer to the AI Chat…
 
 **Raycast** · 2026-05-08 · [[Themes/editor-experience|Editor Experience]] · [Official source](https://www.raycast.com/changelog/macos/0-56) · from [[Releases/Raycast/raycast-2026-05-08-macos-0-56-0dfd8c64|Raycast macos 0.56]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -109,7 +111,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

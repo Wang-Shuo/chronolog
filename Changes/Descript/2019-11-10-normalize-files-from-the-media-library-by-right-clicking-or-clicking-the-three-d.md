@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: cc54078f6703ea3f563f9fc45f5ec722d849c677a65bda30a6ab410501102449
+machine_hash: 4322fd55c109bfaf38db3aa712aa4ca696cb760ace885f5ece7bd58870413755
 product: descript
 product_name: Descript
 record:
@@ -59,6 +59,8 @@ type: change
 # Normalize file
 
 **Descript** · 2019-11-10 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://feedback.descript.com/changelog/normalize-file) · from [[Releases/Descript/descript-2019-11-10-5da4dadae41cf42b2dc71c1c-33bc830d|Normalize file]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -81,7 +83,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

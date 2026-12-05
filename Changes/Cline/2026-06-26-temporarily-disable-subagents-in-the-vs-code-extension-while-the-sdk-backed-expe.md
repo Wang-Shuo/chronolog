@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: c624932df2c0bb1b931aeb13a548c98eea97e9088235e99916e68db64b56310f
+machine_hash: 5651c4a313ac0b6abf0b1a991a071c7c1362db19771693cbf745eba5dad12bdb
 product: cline
 product_name: Cline
 record:
@@ -59,6 +59,8 @@ type: change
 # Temporarily disable subagents in the VS Code extension while the SDK-backed…
 
 **Cline** · 2026-06-26 · [[Themes/agent-mode|Agent Mode]] · [Official source](https://github.com/cline/cline/releases/tag/v4.0.0) · from [[Releases/Cline/cline-2026-06-26-v4-0-0-github-345514931-9953949f|v4.0.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -89,7 +91,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

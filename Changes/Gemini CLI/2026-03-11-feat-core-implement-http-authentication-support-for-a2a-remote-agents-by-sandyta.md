@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 41471d6862cc337cdf41e36b1e450a75842214f73e58ba9f374e29efabff6e9c
+machine_hash: f052aeff2c6e1cc571a064154588d3fdc0bb8ceab1c2dad2d0d585933dcfb059
 product: gemini-cli
 product_name: Gemini CLI
 record:
@@ -72,6 +72,8 @@ type: change
 # feat(core): implement HTTP authentication support for A2A remote agents
 
 **Gemini CLI** · 2026-03-11 · [[Themes/account-access|Account and Access]] · [Official source](https://github.com/google-gemini/gemini-cli/releases/tag/v0.33.0) · from [[Releases/Gemini CLI/gemini-cli-2026-03-11-v0-33-0-github-295447024-03392937|Release v0.33.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -105,7 +107,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 598394eb88ede27aa466152d1bae2558bcc2704f2ae20aab53681abd5e13a623
+machine_hash: 505d1bac80fb22a7d9bcdb2453f35aa79053cab788e807af9de705d4f36746a4
 product: lovable
 product_name: Lovable
 record:
@@ -66,6 +66,8 @@ type: change
 # Better reverts and ability to edit and revert your messages**
 
 **Lovable** · 2025-11-26 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://docs.lovable.dev/changelog) · from [[Releases/Lovable/lovable-2025-11-26-2025-11-26-b469983e|Lovable updates — 2025-11-26]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -81,7 +83,6 @@ type: change
 - [[Changes/Lovable/2025-11-26-design-view|Design view]] · Image Generation
 - [[Changes/Lovable/2025-11-26-low-credit-alert|Low credit alert]] · Pricing Model
 - [[Changes/Lovable/2025-11-26-ai-powered-image-generation-in-visual-edits|AI-powered image generation in Visual edits]] · Image Generation
-- [[Changes/Lovable/2025-11-26-temporary-education-logins|Temporary education logins]] · Account and Access
 - [[Changes/Lovable/2025-11-26-chat-suggestions|Chat suggestions]] · Context Window
 - [[Changes/Lovable/2025-11-26-improved-share-invite-experience|Improved share & invite experience]] · Safety and Privacy
 - [[Changes/Lovable/2025-11-26-private-projects-for-everyone|Private projects for everyone]] · Safety and Privacy
@@ -91,6 +92,7 @@ type: change
 - [[Changes/Lovable/2025-11-26-all-new-visual-edits|All new Visual edits]] · Image Generation
 - [[Changes/Lovable/2025-11-26-mcp-servers|MCP servers]] · Apps and Integrations
 - [[Changes/Lovable/2025-11-26-integrations-hub|Integrations hub]] · Apps and Integrations
+- [[Changes/Lovable/2025-11-26-temporary-education-logins|Temporary education logins]] · Other changes
 - [[Changes/Lovable/2025-11-26-figma-import-has-been-removed-due-to-quality-issues-we-re-working-on-something-n|Figma Import has been removed due to quality issues]] · Other changes
 <!-- chronolog:end -->
 
@@ -104,7 +106,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

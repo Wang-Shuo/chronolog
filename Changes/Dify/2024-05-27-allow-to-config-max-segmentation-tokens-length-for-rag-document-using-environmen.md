@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 587bb020b70d60343e05e83ddbc10501d5c1d84d6f43f79c342f699036b2f979
+machine_hash: e9f51e59fcde0b002d0f474fe6d31768d0f43ce320e46f5ede716f6a8d41d5a3
 product: dify
 product_name: Dify
 record:
@@ -39,6 +39,12 @@ record:
   source_release: dify-2024-05-27-0-6-9-github-157655872-c2725bb5
   source_type: github_releases
   theme: context-window
+  theme_review:
+    rationale: The archived excerpt supports this product/theme scope.
+    reviewed_on: '2026-11-10'
+    reviewer: Codex · archived-evidence semantic review
+    source_sha256: 41f573ff7ab9ff29a1c6ecde3310b3939980c39b9c4741f4adbd51cd339e6b38
+    theme: context-window
   title: allow to config max segmentation tokens length for RAG document using environment
     variable
   type: change
@@ -61,6 +67,8 @@ type: change
 # allow to config max segmentation tokens length for RAG document using environment variable
 
 **Dify** · 2024-05-27 · [[Themes/context-window|Context Window]] · [Official source](https://github.com/langgenius/dify/releases/tag/0.6.9) · from [[Releases/Dify/dify-2024-05-27-0-6-9-github-157655872-c2725bb5|v0.6.9 Workflow as Tool]]
+
+Theme classification reviewed: 2026-11-10 · Codex · archived-evidence semantic review. This is not a capability launch-date review.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -92,7 +100,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

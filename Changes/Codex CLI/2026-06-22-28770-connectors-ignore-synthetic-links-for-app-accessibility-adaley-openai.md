@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 61541062853405512044d3d42d0a151f7fe2285d7a324ad30b6db86abc42cc41
+machine_hash: c13c8ed3e0486e4e62b04809c33c24a54add2d97238c17158516ef9691946e9f
 product: codex-cli
 product_name: Codex CLI
 record:
@@ -68,6 +68,8 @@ type: change
 # #28770 [connectors] Ignore synthetic links for app accessibility @adaley-openai
 
 **Codex CLI** · 2026-06-22 · [[Themes/accessibility-localization|Accessibility and Localization]] · [Official source](https://github.com/openai/codex/releases/tag/rust-v0.142.0) · from [[Releases/Codex CLI/codex-cli-2026-06-22-rust-v0-142-0-github-343189954-a218ab4e|0.142.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -108,7 +110,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-11-19 · Raycast · [[Changes/Raycast/2020-11-19-improved-searching-for-localized-application-and-preference-names|Improved searching for localized application and preference names]]
+- Earliest classified record in the tracked set (unreviewed): 2020-11-19 · Raycast · [[Changes/Raycast/2020-11-19-improved-searching-for-localized-application-and-preference-names|Improved searching for localized application and preference names]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

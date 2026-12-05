@@ -7,7 +7,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 88d177aaf4b7e4e26edb010b67fec10428d5597a6edd289008ec1f6bf637eafa
+machine_hash: 04f43ae6ce218418febbe0acf916bbb9225e6f9299b69dfa878a210395c72006
 product: raycast
 product_name: Raycast
 record:
@@ -64,10 +64,10 @@ Source: https://www.raycast.com/changelog/macos-v1/1-24-0
 <!-- chronolog:begin region="context" -->
 ## Also in this release
 
-- [[Changes/Raycast/2021-09-23-new-applications-now-appear-faster-in-the-root-search|New applications now appear faster in the root search]] · Reliability and Performance
+- [[Changes/Raycast/2021-09-23-new-applications-now-appear-faster-in-the-root-search|New applications now appear faster in the root search]] · Interface Experience
 - [[Changes/Raycast/2021-09-23-the-calendars-you-have-enabled-will-now-be-backed-up-as-expected-when-you-using|The calendars you have enabled will now be backed up as expected when you using…]] · Developer Workflow
 - [[Changes/Raycast/2021-09-23-2-automation-and-scheduling-changes-in-raycast-macos-v1-1-24-0|2 Automation and Scheduling changes in Raycast macos-v1 1.24.0]] · Automation and Scheduling
-- [[Changes/Raycast/2021-09-23-macos-shortcuts|macOS Shortcuts]] · Mobile and Desktop
+- [[Changes/Raycast/2021-09-23-macos-shortcuts|macOS Shortcuts]] · Search and Browsing
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: pricing
-machine_hash: 8e2b015e13a603a1788e320453a9a580b88ab6aa311a92dc0a38cb5cf5cf5180
+machine_hash: e96876945e358f3259c1ff9746f6dafe55f419ba966c1ad2b68d7bb93f6ad9b8
 product: raycast
 product_name: Raycast
 record:
@@ -63,6 +63,8 @@ type: change
 # Cloud Sync
 
 **Raycast** · 2023-05-10 · [[Themes/pricing-model|Pricing Model]] · Pricing · [Official source](https://www.raycast.com/changelog/macos-v1/1-51-0) · from [[Releases/Raycast/raycast-2023-05-10-macos-v1-1-51-0-e2202db7|Raycast macos-v1 1.51.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -89,7 +91,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

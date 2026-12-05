@@ -1,30 +1,20 @@
 ---
 card_id: codex-cli-2026-07-29-b81c2d
 date: '2026-07-29'
-description: 'Codex CLI · 2026-07-29 · Agent Mode: 11 changes in 0.146.0 — #34451
+description: 'Codex CLI · 2026-07-29 · Other changes: 11 changes in 0.146.0 — #34451
   Attribute external agent imports by provider @copyberry'
-diffusion:
-  first_in_tracked: '[[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents,
-    new docs]]'
-  inference: No adoption, equivalence, or causation claim.
-  lag_days: 1119
-  relation: same-theme-chronology
-  role: later-observed
-  scope: tracked-products-only
-  theme: agent-mode
-  tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: d0aadd87f22fdce46e92187a23a050c45c38bb84c965b288b44672ace6e20c7d
+machine_hash: f91b820b738206d05b0b8d47a2bf8a78e0d3bedee3129e75f80483198eea72c1
 product: codex-cli
 product_name: Codex CLI
 record:
   card_id: codex-cli-2026-07-29-b81c2d
   comparison: ''
   date: '2026-07-29'
-  description: 'Codex CLI — 0.146.0: 11 Agent Mode changes'
+  description: 'Codex CLI — 0.146.0: 11 other changes'
   evidence:
   - quote: '#34451 Attribute external agent imports by provider @copyberry'
     source_release: https://github.com/openai/codex/releases/tag/rust-v0.146.0
@@ -57,27 +47,22 @@ record:
   slug: 11-agent-mode-changes-in-rust-v0-146-0
   source_release: codex-cli-2026-07-29-rust-v0-146-0-github-361463950-6d491983
   source_type: github_releases
-  theme: agent-mode
-  title: 11 Agent Mode changes in rust-v0.146.0
+  theme: uncategorized
+  theme_resolution: semantic-boundary-review-v1
+  theme_review_reason: semantic boundary requires source-context review
+  title: 11 other changes in rust-v0.146.0
   type: change
-related_changes:
-- '[[Changes/Dify/2026-07-28-24-agent-mode-changes-in-1-16-1|24 Agent Mode changes
-  in 1.16.1]]'
-- '[[Changes/Google Antigravity/2026-07-28-2-agent-mode-changes-in-hub-v2-4-3-preview-tabs-mcp|2
-  Agent Mode changes in HUB v2.4.3 — Preview tabs, MCP…]]'
-- '[[Changes/OpenHands/2026-07-28-this-release-migration-was-performed-by-an-ai-agent-openhands-on-behalf-of-the-u|This
-  release migration was performed by an AI agent (OpenHands) on behalf of the user]]'
 source_release: '[[Releases/Codex CLI/codex-cli-2026-07-29-rust-v0-146-0-github-361463950-6d491983|codex-cli-2026-07-29-rust-v0-146-0-github-361463950-6d491983]]'
 source_type: github_releases
-theme: agent-mode
-title: 11 Agent Mode changes in rust-v0.146.0
+theme: uncategorized
+title: 11 other changes in rust-v0.146.0
 type: change
 ---
 
 <!-- chronolog:begin region="header" -->
-# 11 Agent Mode changes in rust-v0.146.0
+# 11 other changes in rust-v0.146.0
 
-**Codex CLI** · 2026-07-29 · [[Themes/agent-mode|Agent Mode]] · Digest · [Official source](https://github.com/openai/codex/releases/tag/rust-v0.146.0) · from [[Releases/Codex CLI/codex-cli-2026-07-29-rust-v0-146-0-github-361463950-6d491983|0.146.0]]
+**Codex CLI** · 2026-07-29 · Other changes · Digest · [Official source](https://github.com/openai/codex/releases/tag/rust-v0.146.0) · from [[Releases/Codex CLI/codex-cli-2026-07-29-rust-v0-146-0-github-361463950-6d491983|0.146.0]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -130,16 +115,11 @@ Source: https://github.com/openai/codex/releases/tag/rust-v0.146.0
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Agent Mode
 
-- Earlier: 2026-07-28 · OpenHands · [[Changes/OpenHands/2026-07-28-this-release-migration-was-performed-by-an-ai-agent-openhands-on-behalf-of-the-u|This release migration was performed by an AI agent (OpenHands) on behalf of the user]]
-- Later: 2026-07-29 · Cursor · [[Changes/Cursor/2026-07-29-on-iphone-and-ipad-the-review-screen-now-covers-the-full-pr-comments-checks-and|A full review surface]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
-## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

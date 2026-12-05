@@ -1,30 +1,21 @@
 ---
 card_id: dify-2026-08-25-7de2d4
 date: '2026-08-25'
-description: 'Dify · 2026-08-25 · Agent Mode: 53 changes in v1.17.0 — New GenAI spans
-  surface LLM TTFT, agent ReAct steps, tool calls, and failed LLM nodes for deeper…'
-diffusion:
-  first_in_tracked: '[[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents,
-    new docs]]'
-  inference: No adoption, equivalence, or causation claim.
-  lag_days: 1146
-  relation: same-theme-chronology
-  role: later-observed
-  scope: tracked-products-only
-  theme: agent-mode
-  tracked_products_count: 45
+description: 'Dify · 2026-08-25 · Other changes: 53 changes in v1.17.0 — New GenAI
+  spans surface LLM TTFT, agent ReAct steps, tool calls, and failed LLM nodes for
+  deeper…'
 evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 74d729b34293eaa9634d7ea64b135baf7596d8e752c2b9f2ea4a79d068b31615
+machine_hash: 5214eea315b1d2e83d55bb007f9c05242333cf88ce569e9a5f93e2ad856d7b26
 product: dify
 product_name: Dify
 record:
   card_id: dify-2026-08-25-7de2d4
   comparison: ''
   date: '2026-08-25'
-  description: 'Dify — v1.17.0: 53 Agent Mode changes'
+  description: 'Dify — v1.17.0: 53 other changes'
   evidence:
   - quote: New GenAI spans surface LLM TTFT, agent ReAct steps, tool calls, and failed
       LLM nodes for deeper observability (#39339).
@@ -181,25 +172,22 @@ record:
   slug: 53-agent-mode-changes-in-1-17-0
   source_release: dify-2026-08-25-1-17-0-github-376348099-66c16161
   source_type: github_releases
-  theme: agent-mode
-  title: 53 Agent Mode changes in 1.17.0
+  theme: uncategorized
+  theme_resolution: semantic-boundary-review-v1
+  theme_review_reason: semantic boundary requires source-context review
+  title: 53 other changes in 1.17.0
   type: change
-related_changes:
-- '[[Changes/ElevenLabs/2026-08-24-elevenagents|ElevenAgents]]'
-- '[[Changes/ElevenLabs/2026-08-24-procedures|Procedures]]'
-- '[[Changes/Claude Code/2026-08-25-improved-subagent-results-a-subagent-that-stops-at-its-maxturns-limit-now-return|Improved
-  subagent results]]'
 source_release: '[[Releases/Dify/dify-2026-08-25-1-17-0-github-376348099-66c16161|dify-2026-08-25-1-17-0-github-376348099-66c16161]]'
 source_type: github_releases
-theme: agent-mode
-title: 53 Agent Mode changes in 1.17.0
+theme: uncategorized
+title: 53 other changes in 1.17.0
 type: change
 ---
 
 <!-- chronolog:begin region="header" -->
-# 53 Agent Mode changes in 1.17.0
+# 53 other changes in 1.17.0
 
-**Dify** · 2026-08-25 · [[Themes/agent-mode|Agent Mode]] · Digest · [Official source](https://github.com/langgenius/dify/releases/tag/1.17.0) · from [[Releases/Dify/dify-2026-08-25-1-17-0-github-376348099-66c16161|v1.17.0]]
+**Dify** · 2026-08-25 · Other changes · Digest · [Official source](https://github.com/langgenius/dify/releases/tag/1.17.0) · from [[Releases/Dify/dify-2026-08-25-1-17-0-github-376348099-66c16161|v1.17.0]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -325,7 +313,6 @@ Source: https://github.com/langgenius/dify/releases/tag/1.17.0
 - [[Changes/Dify/2026-08-25-4-editor-experience-changes-in-1-17-0|4 Editor Experience changes in 1.17.0]] · Editor Experience
 - [[Changes/Dify/2026-08-25-3-multimodal-input-changes-in-1-17-0|3 Multimodal Input changes in 1.17.0]] · Multimodal Input
 - [[Changes/Dify/2026-08-25-4-developer-workflow-changes-in-1-17-0|4 Developer Workflow changes in 1.17.0]] · Developer Workflow
-- [[Changes/Dify/2026-08-25-93-model-support-changes-in-1-17-0|93 Model Support changes in 1.17.0]] · Model Support
 - [[Changes/Dify/2026-08-25-13-account-and-access-changes-in-1-17-0|13 Account and Access changes in 1.17.0]] · Account and Access
 - [[Changes/Dify/2026-08-25-28-apps-and-integrations-changes-in-1-17-0|28 Apps and Integrations changes in 1.17.0]] · Apps and Integrations
 - [[Changes/Dify/2026-08-25-7-pricing-model-changes-in-1-17-0|7 Pricing Model changes in 1.17.0]] · Pricing Model
@@ -334,20 +321,16 @@ Source: https://github.com/langgenius/dify/releases/tag/1.17.0
 - [[Changes/Dify/2026-08-25-8-context-window-changes-in-1-17-0|8 Context Window changes in 1.17.0]] · Context Window
 - [[Changes/Dify/2026-08-25-9-interface-experience-changes-in-1-17-0|9 Interface Experience changes in 1.17.0]] · Interface Experience
 - [[Changes/Dify/2026-08-25-3-accessibility-and-localization-changes-in-1-17-0|3 Accessibility and Localization changes in 1.17.0]] · Accessibility and Localization
+- [[Changes/Dify/2026-08-25-93-model-support-changes-in-1-17-0|93 other changes in 1.17.0]] · Other changes
 - [[Changes/Dify/2026-08-25-351-other-changes-in-1-17-0|351 other changes in 1.17.0]] · Other changes
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Agent Mode
 
-- Earlier: 2026-08-25 · Claude Code · [[Changes/Claude Code/2026-08-25-improved-subagent-results-a-subagent-that-stops-at-its-maxturns-limit-now-return|Improved subagent results]]
-- Later: 2026-08-25 · Gemini CLI · [[Changes/Gemini CLI/2026-08-25-8-agent-mode-changes-in-v0-57-0|8 Agent Mode changes in v0.57.0]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
-## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

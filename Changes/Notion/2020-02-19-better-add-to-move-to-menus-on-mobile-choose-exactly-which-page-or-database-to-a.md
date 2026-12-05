@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: f84f1efa830baffef941f37ec07c84e72fc70acc1f0b1fbd05c2bfa1bb6716e5
+machine_hash: 40cb9fb911f1bb6349ca07ceabde76e3d186ac153484930b39ff7f8af6adb46d
 product: notion
 product_name: Notion
 record:
@@ -67,6 +67,8 @@ type: change
 # Better 'Add To' & 'Move To' menus on mobile 📥 Choose exactly which page or database…
 
 **Notion** · 2020-02-19 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://www.notion.com/releases/2020-02-19) · from [[Releases/Notion/notion-2020-02-19-https-www-notion-com-releases-2020-02-19-2f67f584|February 19, 2020]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -92,7 +94,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: d6af75fb60a5034d261fc49d2281bc847224319c5355185e35468901a930c9ad
+machine_hash: ae686d5828ea66eb09bfdf9c8b5edec168293c097f6e9f5704ac0d20d04fab93
 product: elevenlabs
 product_name: ElevenLabs
 record:
@@ -59,6 +59,8 @@ type: change
 # API Integration Triggers
 
 **ElevenLabs** · 2025-11-12 · [[Themes/apps-integrations|Apps and Integrations]] · Launch · [Official source](https://elevenlabs.io/docs/changelog/2025/11/12) · from [[Releases/ElevenLabs/elevenlabs-2025-11-12-2025-11-12-b02f262e|ElevenLabs updates — 2025-11-12]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -74,12 +76,11 @@ type: change
 - [[Changes/ElevenLabs/2025-11-12-javascript-sdk|JavaScript SDK]] · Voice and Audio
 - [[Changes/ElevenLabs/2025-11-12-speech-to-text|Speech to Text]] · Voice and Audio
 - [[Changes/ElevenLabs/2025-11-12-billing|Billing]] · Pricing Model
-- [[Changes/ElevenLabs/2025-11-12-android-sdk|Android SDK]] · Mobile and Desktop
+- [[Changes/ElevenLabs/2025-11-12-android-sdk|Android SDK]] · Voice and Audio
 - [[Changes/ElevenLabs/2025-11-12-billing-47b5b4|Billing]] · Pricing Model
 - [[Changes/ElevenLabs/2025-11-12-turn-and-conversation-configuration|Turn and Conversation Configuration]] · Agent Mode
 - [[Changes/ElevenLabs/2025-11-12-scribe-v2-realtime|Scribe v2 Realtime]] · Model Support
 - [[Changes/ElevenLabs/2025-11-12-professional-voice-cloning-pvc|Professional Voice Cloning (PVC)]] · Voice and Audio
-- [[Changes/ElevenLabs/2025-11-12-sdk-releases|SDK Releases]] · Apps and Integrations
 - [[Changes/ElevenLabs/2025-11-12-music-api|Music API]] · Voice and Audio
 - [[Changes/ElevenLabs/2025-11-12-agent-configuration|Agent Configuration]] · Agent Mode
 - [[Changes/ElevenLabs/2025-11-12-elevencreative-studio|ElevenCreative Studio]] · Voice and Audio
@@ -101,7 +102,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

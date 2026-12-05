@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: c7ec2beb7afb46f79401114f8914b9cb7a24ff23ac70b07fa888d9cf7db56248
+machine_hash: a2d53c2906357a08eacf4e28b107fbd1f6fd435efecaf7be58108385fd330647
 product: descript
 product_name: Descript
 record:
@@ -57,6 +57,8 @@ type: change
 
 **Descript** · 2019-05-28 · [[Themes/reliability-performance|Reliability and Performance]] · [Official source](https://feedback.descript.com/changelog/performance-improvements-on-long-files-with-lots-of-speaker-labels-markers) · from [[Releases/Descript/descript-2019-05-28-5d26b1092ed5326590e4e3cd-5670148e|Performance improvements on long files with lots of speaker labels / markers
 ]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -79,7 +81,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

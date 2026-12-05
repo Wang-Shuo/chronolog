@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: pricing
-machine_hash: 5dbe9ad1d95ed1769592d09c72b85cd1cc3f5e1c7703e101b10861c5aff7321b
+machine_hash: 91860383663b73de343086876de624c0f10407b29709e54cf85d02bd430e2864
 product: runway
 product_name: Runway
 record:
@@ -57,12 +57,12 @@ record:
   title: Task Cost API
   type: change
 related_changes:
+- '[[Changes/Cursor/2026-07-28-local-pricing-at-649-per-month-tax-inclusive-billed-in-inr-with-upi-or-card|Local
+  pricing at ₹649 per month, tax inclusive, billed in INR with UPI or card]]'
 - '[[Changes/Cursor/2026-07-28-we-re-introducing-cursor-start-a-new-649-monthly-plan-for-developers-in-india-ma|Cursor
   introduces Cursor Start, a new ₹649 monthly plan for developers in India…]]'
 - '[[Changes/Dify/2026-07-28-2-pricing-model-changes-in-1-16-1|2 Pricing Model changes
   in 1.16.1]]'
-- '[[Changes/ChatGPT/2026-07-29-research-rarely-happens-alone-chatgpt-for-academic-researchers-gives-faculty-and|ChatGPT
-  for Academic Researchers]]'
 source_release: '[[Releases/Runway/runway-2026-07-30-2026-07-30-task-cost-api-74049f01|runway-2026-07-30-2026-07-30-task-cost-api-74049f01]]'
 source_type: runway_changelog
 theme: pricing-model
@@ -74,6 +74,8 @@ type: change
 # Task Cost API
 
 **Runway** · 2026-07-30 · [[Themes/pricing-model|Pricing Model]] · Pricing · [Official source](https://runway.com/changelog) · from [[Releases/Runway/runway-2026-07-30-2026-07-30-task-cost-api-74049f01|Task Cost API]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -89,14 +91,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Pricing Model
 
-- Earlier: 2026-07-29 · ChatGPT · [[Changes/ChatGPT/2026-07-29-research-rarely-happens-alone-chatgpt-for-academic-researchers-gives-faculty-and|ChatGPT for Academic Researchers]]
+- Earlier: 2026-07-28 · Dify · [[Changes/Dify/2026-07-28-2-pricing-model-changes-in-1-16-1|2 Pricing Model changes in 1.16.1]]
 - Later: 2026-07-31 · Devin · [[Changes/Devin/2026-07-31-primary-billing-organization-attribution|Primary Billing Organization Attribution]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

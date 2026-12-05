@@ -1,24 +1,25 @@
 ---
 card_id: wispr-flow-2026-03-31-e74632
 date: '2026-03-31'
-description: 'Wispr Flow · 2026-03-31 · Mobile and Desktop: Browser sign-in: The "Sign
+description: 'Wispr Flow · 2026-03-31 · Account and Access: Browser sign-in: The "Sign
   in via browser" option is now available to everyone. This is especially useful if
   you…'
 diffusion:
-  first_in_tracked: '[[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command
-    + R to insert a speaker label (ctrl + R on Windows)]]'
+  first_in_tracked: "[[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign
+    into Notion with your Apple ID \U0001F5DD️ The perfect combination of speedy and
+    secure]]"
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 2697
+  lag_days: 2072
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
-  theme: mobile-desktop
+  theme: account-access
   tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 92847e864309362f2f02bb9ddcf81ec84bd866716a8674aad070bcb0b5128e09
+machine_hash: 9743a4f8bb5ad12b51fe4c71e0d008aa59c295c8d841b1deba75219f57a3e96e
 product: wispr-flow
 product_name: Wispr Flow
 record:
@@ -56,18 +57,19 @@ record:
   slug: more-desktop-updates-desktop
   source_release: wispr-flow-2026-03-31-2026-03-31-924f7741
   source_type: wispr_flow_changelog
-  theme: mobile-desktop
+  theme: account-access
+  theme_resolution: semantic-boundary-review-v1
   title: More Desktop Updates (Desktop)
   type: change
 related_changes:
-- '[[Changes/Wispr Flow/2026-03-31-adapting-to-ios-26-4-ios|Adapting to iOS 26.4 (iOS)]]'
-- '[[Changes/Wispr Flow/2026-03-31-mouse-flow-dictate-with-your-mouse-desktop|Mouse
-  Flow: Dictate With Your Mouse (Desktop)]]'
-- '[[Changes/Wispr Flow/2026-03-31-dictionary-upgrades-desktop|Dictionary Upgrades
-  (Desktop)]]'
+- '[[Changes/Codex CLI/2026-03-31-4-account-and-access-changes-in-rust-v0-118-0|4
+  Account and Access changes in rust-v0.118.0]]'
+- '[[Changes/GitHub Copilot CLI/2026-03-31-mcp-server-oauth-authentication-works-when-the-cli-runs-in-acp-mode|MCP
+  server OAuth authentication works when the CLI runs in ACP mode]]'
+- '[[Changes/Wispr Flow/2026-03-31-secure-sign-out-android|Secure Sign-Out (Android)]]'
 source_release: '[[Releases/Wispr Flow/wispr-flow-2026-03-31-2026-03-31-924f7741|wispr-flow-2026-03-31-2026-03-31-924f7741]]'
 source_type: wispr_flow_changelog
-theme: mobile-desktop
+theme: account-access
 title: More Desktop Updates (Desktop)
 type: change
 ---
@@ -75,7 +77,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # More Desktop Updates (Desktop)
 
-**Wispr Flow** · 2026-03-31 · [[Themes/mobile-desktop|Mobile and Desktop]] · Launch · [Official source](https://wisprflow.ai/whats-new#march-2026) · from [[Releases/Wispr Flow/wispr-flow-2026-03-31-2026-03-31-924f7741|Wispr Flow updates — 2026-03-31]]
+**Wispr Flow** · 2026-03-31 · [[Themes/account-access|Account and Access]] · Launch · [Official source](https://wisprflow.ai/whats-new#march-2026) · from [[Releases/Wispr Flow/wispr-flow-2026-03-31-2026-03-31-924f7741|Wispr Flow updates — 2026-03-31]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -92,33 +96,33 @@ type: change
 ## Also in this release
 
 - [[Changes/Wispr Flow/2026-03-31-android-stability-reliability-android|Android Stability & Reliability (Android)]] · Reliability and Performance
-- [[Changes/Wispr Flow/2026-03-31-shortcuts-controls-desktop|Shortcuts & Controls (Desktop)]] · Mobile and Desktop
-- [[Changes/Wispr Flow/2026-03-31-quality-of-life-improvements-android|Quality-of-Life Improvements (Android)]] · Mobile and Desktop
+- [[Changes/Wispr Flow/2026-03-31-shortcuts-controls-desktop|Shortcuts & Controls (Desktop)]] · Voice and Audio
+- [[Changes/Wispr Flow/2026-03-31-quality-of-life-improvements-android|Quality-of-Life Improvements (Android)]] · Voice and Audio
 - [[Changes/Wispr Flow/2026-03-31-desktop-stability-reliability-desktop|Desktop Stability & Reliability (Desktop)]] · Reliability and Performance
-- [[Changes/Wispr Flow/2026-03-31-secure-sign-out-android|Secure Sign-Out (Android)]] · Mobile and Desktop
-- [[Changes/Wispr Flow/2026-03-31-20-minute-dictations-desktop|20-Minute Dictations (Desktop)]] · Mobile and Desktop
-- [[Changes/Wispr Flow/2026-03-31-custom-dictionary-android|Custom Dictionary (Android)]] · Mobile and Desktop
+- [[Changes/Wispr Flow/2026-03-31-secure-sign-out-android|Secure Sign-Out (Android)]] · Account and Access
+- [[Changes/Wispr Flow/2026-03-31-20-minute-dictations-desktop|20-Minute Dictations (Desktop)]] · Voice and Audio
+- [[Changes/Wispr Flow/2026-03-31-custom-dictionary-android|Custom Dictionary (Android)]] · Voice and Audio
 - [[Changes/Wispr Flow/2026-03-31-security-privacy-desktop|Security & Privacy (Desktop)]] · Safety and Privacy
 - [[Changes/Wispr Flow/2026-03-31-language-picker-in-the-flow-bar-desktop|Language Picker in the Flow Bar (Desktop)]] · Interface Experience
-- [[Changes/Wispr Flow/2026-03-31-adapting-to-ios-26-4-ios|Adapting to iOS 26.4 (iOS)]] · Mobile and Desktop
-- [[Changes/Wispr Flow/2026-03-31-mouse-flow-dictate-with-your-mouse-desktop|Mouse Flow: Dictate With Your Mouse (Desktop)]] · Mobile and Desktop
-- [[Changes/Wispr Flow/2026-03-31-dictionary-upgrades-desktop|Dictionary Upgrades (Desktop)]] · Mobile and Desktop
+- [[Changes/Wispr Flow/2026-03-31-adapting-to-ios-26-4-ios|Adapting to iOS 26.4 (iOS)]] · Voice and Audio
+- [[Changes/Wispr Flow/2026-03-31-mouse-flow-dictate-with-your-mouse-desktop|Mouse Flow: Dictate With Your Mouse (Desktop)]] · Voice and Audio
+- [[Changes/Wispr Flow/2026-03-31-dictionary-upgrades-desktop|Dictionary Upgrades (Desktop)]] · Voice and Audio
 - [[Changes/Wispr Flow/2026-03-31-context-aware-dictation-android|Context-Aware Dictation (Android)]] · Voice and Audio
 - [[Changes/Wispr Flow/2026-03-31-banking-app-privacy-protection-50-apps-globally-android|Banking App Privacy Protection (50+ Apps Globally) (Android)]] · Safety and Privacy
 - [[Changes/Wispr Flow/2026-03-31-smarter-notifications-desktop|Smarter Notifications (Desktop)]] · Mobile and Desktop
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Mobile and Desktop
+## Nearby in Account and Access
 
-- Earlier: 2026-03-31 · Codex CLI · [[Changes/Codex CLI/2026-03-31-7-mobile-and-desktop-changes-in-rust-v0-118-0|7 Mobile and Desktop changes in rust-v0.118.0]]
-- Later: 2026-04-01 · Claude Code · [[Changes/Claude Code/2026-04-01-powershell-tool-on-windows-external-command-arguments-containing-both-a-double-q|PowerShell tool on Windows]]
+- Earlier: 2026-03-31 · GitHub Copilot CLI · [[Changes/GitHub Copilot CLI/2026-03-31-mcp-server-oauth-authentication-works-when-the-cli-runs-in-acp-mode|MCP server OAuth authentication works when the CLI runs in ACP mode]]
+- Later: 2026-04-01 · Gemini CLI · [[Changes/Gemini CLI/2026-04-01-feat-core-change-user-facing-auth-type-from-oauth2-to-oauth-by-adamfweidman-in-h|feat(core): change user-facing auth type from oauth2 to oauth]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

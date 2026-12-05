@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: aef79ba56f2fbda8af1a92b500974d2466be7f66b34b8d409a688a8a9275e806
+machine_hash: 291d2a48a9a20f6f70ddda35c3fe0dcc79ca17d3b379684e94d9c2399f06ebee
 product: github-copilot-cli
 product_name: GitHub Copilot CLI
 record:
@@ -68,7 +68,7 @@ record:
 related_changes:
 - '[[Changes/Devin/2026-10-19-devin-oncall-is-now-generally-available|Devin Oncall
   Is Now Generally Available]]'
-- '[[Changes/ElevenLabs/2026-10-19-sdk-releases|SDK releases]]'
+- '[[Changes/Devin/2026-10-19-teams-tag-mentions|Teams Tag Mentions]]'
 - '[[Changes/ElevenLabs/2026-10-19-python-sdk|Python SDK]]'
 source_release: '[[Releases/GitHub Copilot CLI/github-copilot-cli-2026-10-19-v1-0-100-github-417622960-9e2e7578|github-copilot-cli-2026-10-19-v1-0-100-github-417622960-9e2e7578]]'
 source_type: github_releases
@@ -81,6 +81,8 @@ type: change
 # 10 Apps and Integrations changes in v1.0.100
 
 **GitHub Copilot CLI** · 2026-10-19 · [[Themes/apps-integrations|Apps and Integrations]] · Digest · [Official source](https://github.com/github/copilot-cli/releases/tag/v1.0.100) · from [[Releases/GitHub Copilot CLI/github-copilot-cli-2026-10-19-v1-0-100-github-417622960-9e2e7578|1.0.100]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -138,7 +140,7 @@ Source: https://github.com/github/copilot-cli/releases/tag/v1.0.100
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

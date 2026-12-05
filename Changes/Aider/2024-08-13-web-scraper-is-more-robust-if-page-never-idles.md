@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 98f4627e093620ed4a1319084614a8034cbd036cabc0ff5be18d768966a055af
+machine_hash: 96f19715d89f55238acb5fa54e1d9d264b9d2007e93a39f38972923eee23217e
 product: aider
 product_name: Aider
 record:
@@ -59,6 +59,8 @@ type: change
 # Web scraper is more robust if page never idles
 
 **Aider** · 2024-08-13 · [[Themes/reliability-performance|Reliability and Performance]] · [Official source](https://github.com/Aider-AI/aider/releases/tag/v0.50.0) · from [[Releases/Aider/aider-2024-08-13-v0-50-0-github-170044522-4391dc3d|Aider v0.50.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,7 +89,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

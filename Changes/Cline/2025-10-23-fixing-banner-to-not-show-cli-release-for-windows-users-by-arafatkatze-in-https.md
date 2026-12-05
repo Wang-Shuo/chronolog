@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 36800f85d8863705a42cb934e791bb124ef9ce8ff99985d357cc1f3ac8ddbb62
+machine_hash: 0ab6a44ae3aefbdb6558d5f37c5c683f2a98a80ac6136c9defdee811ac433bb9
 product: cline
 product_name: Cline
 record:
@@ -61,6 +61,8 @@ type: change
 # Fixing banner to not show CLI release for windows users
 
 **Cline** · 2025-10-23 · [[Themes/mobile-desktop|Mobile and Desktop]] · [Official source](https://github.com/cline/cline/releases/tag/v3.34.0) · from [[Releases/Cline/cline-2025-10-23-v3-34-0-github-256544591-4e449228|v3.34.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -89,7 +91,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

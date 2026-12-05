@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 565ae9843e047b1bb9a1a2d48e0ff0861aa1e727893d482bc413240f1b4c3400
+machine_hash: 54e8eb136bf4ab6411821817d12748860413888acdac76492de458acc32d75e9
 product: google-antigravity
 product_name: Google Antigravity
 record:
@@ -62,6 +62,8 @@ type: change
 # Added the ability to collapse top-level sidebar sections
 
 **Google Antigravity** · 2026-08-20 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://antigravity.google/releases?tab=hub&version=2.9.1) · from [[Releases/Google Antigravity/google-antigravity-2026-08-20-rel-hub-2-9-1-30fa0814|HUB v2.9.1 — Remote Control, faster project switching, and more]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -92,7 +94,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

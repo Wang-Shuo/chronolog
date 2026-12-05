@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: pricing
-machine_hash: 30a9f349b939c1ba8272ae7be50c64d83d50b7ed38520335f0c94856f293f340
+machine_hash: 01f6f78772de763cbcf801db4c5db3ac25c5e75c265b45ca809b7eecf2077e4e
 product: opencode
 product_name: OpenCode
 record:
@@ -71,6 +71,8 @@ type: change
 # Core Prevent crashes and bad pricing data when GitHub Copilot returns models…
 
 **OpenCode** · 2026-07-09 · [[Themes/pricing-model|Pricing Model]] · Pricing · [Official source](https://opencode.ai/changelog/v1.17.18) · from [[Releases/OpenCode/opencode-2026-07-09-v1-17-18-b71f8b4a|v1.17.18 + 1]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -97,7 +99,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

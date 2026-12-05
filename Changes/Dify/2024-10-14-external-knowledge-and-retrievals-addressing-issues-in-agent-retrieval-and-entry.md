@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: change
-machine_hash: ced35f08fd24b52d76827116d29a4eae118b673e10cd36829ce03d44976b638c
+machine_hash: 63c8a72f1b8e97db405bdfa8bffe423e2e97f2ac9672be0d60cc99065cb394c0
 product: dify
 product_name: Dify
 record:
@@ -63,6 +63,8 @@ type: change
 # **External Knowledge and Retrievals:** Addressing issues in agent retrieval…
 
 **Dify** · 2024-10-14 · [[Themes/agent-mode|Agent Mode]] · [Official source](https://github.com/langgenius/dify/releases/tag/0.9.2) · from [[Releases/Dify/dify-2024-10-14-0-9-2-github-179747449-3e58ccc7|v0.9.2]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -96,7 +98,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

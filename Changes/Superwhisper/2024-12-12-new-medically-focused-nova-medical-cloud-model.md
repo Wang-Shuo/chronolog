@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: e416e9074ea9356021077ce97440adb0c7afef1a6e2fa3a9d3ef0cef5c842b97
+machine_hash: e3587c35e15aa7cfe797c4375a7223c15195f88ac1d2e786eae8ee3f382302a9
 product: superwhisper
 product_name: Superwhisper
 record:
@@ -40,6 +40,12 @@ record:
   source_release: superwhisper-2024-12-12-macos-1-43-0-672d7f69
   source_type: superwhisper_changelog
   theme: model-support
+  theme_review:
+    rationale: The archived excerpt supports this product/theme scope.
+    reviewed_on: '2026-11-10'
+    reviewer: Codex · archived-evidence semantic review
+    source_sha256: 69deb560dec7b6b262cdc9bcf18f3f91d8e9a93478d33bc223cabd4a8b6a7308
+    theme: model-support
   title: New medically focused 'Nova Medical (Cloud)' model
   type: change
 related_changes:
@@ -60,6 +66,8 @@ type: change
 # New medically focused 'Nova Medical (Cloud)' model
 
 **Superwhisper** · 2024-12-12 · [[Themes/model-support|Model Support]] · [Official source](https://superwhisper.com/changelog?platform=macos) · from [[Releases/Superwhisper/superwhisper-2024-12-12-macos-1-43-0-672d7f69|Superwhisper macOS 1.43.0]]
+
+Theme classification reviewed: 2026-11-10 · Codex · archived-evidence semantic review. This is not a capability launch-date review.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -85,7 +93,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

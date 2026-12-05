@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: d8da98f9c8603c43442bc7017f6c14a1e9818556ce9e30fc3f1aea445a948398
+machine_hash: 0d18b9a30cd88ef4bfb45f13b5a4586936d53d0315d76fa02c69696b3d7df64a
 product: gemini-cli
 product_name: Gemini CLI
 record:
@@ -58,6 +58,8 @@ type: change
 # feat(cli): include `/dir add` directories in @ autocomplete suggestions
 
 **Gemini CLI** · 2026-02-27 · [[Themes/editor-experience|Editor Experience]] · [Official source](https://github.com/google-gemini/gemini-cli/releases/tag/v0.31.0) · from [[Releases/Gemini CLI/gemini-cli-2026-02-27-v0-31-0-github-291545882-debd3ec1|Release v0.31.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -69,7 +71,6 @@ type: change
 <!-- chronolog:begin region="context" -->
 ## Also in this release
 
-- [[Changes/Gemini CLI/2026-02-27-11-model-support-changes-in-v0-31-0|11 Model Support changes in v0.31.0]] · Model Support
 - [[Changes/Gemini CLI/2026-02-27-feat-cli-add-macos-run-event-notifications-interactive-only-by-lyalindotcom-in-h|feat(cli): add macOS run-event notifications (interactive only)]] · Mobile and Desktop
 - [[Changes/Gemini CLI/2026-02-27-migrate-core-render-util-to-use-xterm-js-as-part-of-the-rendering-loop-by-jacob3|Migrate core render util to use xterm.js as part of the rendering loop]] · Automation and Scheduling
 - [[Changes/Gemini CLI/2026-02-27-feat-telemetry-add-context-breakdown-to-api-response-event-by-sandytao520-in-htt|feat(telemetry): Add context breakdown to API response event]] · Context Window
@@ -79,6 +80,7 @@ type: change
 - [[Changes/Gemini CLI/2026-02-27-2-interface-experience-changes-in-v0-31-0|2 Interface Experience changes in v0.31.0]] · Interface Experience
 - [[Changes/Gemini CLI/2026-02-27-10-apps-and-integrations-changes-in-v0-31-0|10 Apps and Integrations changes in v0.31.0]] · Apps and Integrations
 - [[Changes/Gemini CLI/2026-02-27-4-developer-workflow-changes-in-v0-31-0|4 Developer Workflow changes in v0.31.0]] · Developer Workflow
+- [[Changes/Gemini CLI/2026-02-27-11-model-support-changes-in-v0-31-0|11 other changes in v0.31.0]] · Other changes
 - [[Changes/Gemini CLI/2026-02-27-71-other-changes-in-v0-31-0|71 other changes in v0.31.0]] · Other changes
 <!-- chronolog:end -->
 
@@ -92,7 +94,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

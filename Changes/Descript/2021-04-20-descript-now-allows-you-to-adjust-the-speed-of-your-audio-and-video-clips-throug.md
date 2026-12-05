@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 65a7c455a77a1481dbb570ca5a11057cb4b7af64b92f50649369fbafe2a5fcd9
+machine_hash: 6d64d2d5e351b0b897b71b1dd16b6d364fc46569adf64f13b1f61943210958ec
 product: descript
 product_name: Descript
 record:
@@ -55,8 +55,8 @@ record:
   title: Clip Speed
   type: change
 related_changes:
-- '[[Changes/Synthesia/2021-02-26-we-ve-released-text-overlays-shape-overlays-voice-only-clips-and-support-for-up|Add
-  Text/Shape Overlays and Voice-only Clips!]]'
+- '[[Changes/Descript/2021-01-28-descript-now-officially-supports-the-transcription-glossary-when-submitting-live|Transcription
+  Glossary Support for Live Transcription]]'
 - '[[Changes/Descript/2021-03-08-descript-now-allows-you-to-replace-filler-words-in-your-audio-and-video-with-a-g|Replace
   Filler Word with Gap Clip]]'
 - '[[Changes/Descript/2021-03-23-transcription-is-faster-than-ever-the-average-file-is-transcribed-about-30-faste|Faster
@@ -72,6 +72,8 @@ type: change
 # Clip Speed
 
 **Descript** · 2021-04-20 · [[Themes/voice|Voice and Audio]] · [Official source](https://feedback.descript.com/changelog/clip-speed) · from [[Releases/Descript/descript-2021-04-20-6390c9964a4a0d64fa56406c-e26950e9|Clip Speed]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -94,7 +96,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

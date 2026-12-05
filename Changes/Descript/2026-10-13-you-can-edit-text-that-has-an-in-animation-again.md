@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 552ecbfe1a3df922666693a7cb661de014af002179b795f52da7c76d6c521ee5
+machine_hash: 23e8ff9df4abcf0ab6a3f05568bc904dd847456f265881c4f6ca831fb237896e
 product: descript
 product_name: Descript
 record:
@@ -59,6 +59,8 @@ type: change
 # You can edit text that has an In animation again
 
 **Descript** · 2026-10-13 · [[Themes/editor-experience|Editor Experience]] · [Official source](https://feedback.descript.com/changelog/release-roundupoctober-12-2026) · from [[Releases/Descript/descript-2026-10-13-6acd9a3948cc9979847dd5eb-0215acfe|Release roundup—October 12, 2026]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -88,7 +90,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

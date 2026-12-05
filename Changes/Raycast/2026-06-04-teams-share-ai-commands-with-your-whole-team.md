@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 4285411138c0e3ae214ca80b4c9a4e75fa3c41c58193c6a5f0530dad98f1b91d
+machine_hash: a4b6eb76676539f110f8c7b559304f27c92295f1a0cc45ed060568f7bff5929f
 product: raycast
 product_name: Raycast
 record:
@@ -41,8 +41,9 @@ record:
   title: 'Teams: Share AI Commands with your whole team'
   type: change
 related_changes:
+- '[[Changes/Cursor/2026-06-03-3-collaboration-changes-in-organizations-for-cursor-enterprise|3
+  Collaboration changes in Organizations for Cursor Enterprise]]'
 - '[[Changes/Cursor/2026-06-03-groups-are-a-lightweight-collection-of-users-that-can-sit-across-or-within-teams|Groups]]'
-- '[[Changes/Cursor/2026-06-03-teams|Teams]]'
 - '[[Changes/Codex CLI/2026-06-04-4-collaboration-changes-in-rust-v0-137-0|4 Collaboration
   changes in rust-v0.137.0]]'
 source_release: '[[Releases/Raycast/raycast-2026-06-04-macos-0-63-4cf00a40|raycast-2026-06-04-macos-0-63-4cf00a40]]'
@@ -56,6 +57,8 @@ type: change
 # Teams: Share AI Commands with your whole team
 
 **Raycast** · 2026-06-04 · [[Themes/collaboration|Collaboration]] · [Official source](https://www.raycast.com/changelog/macos/0-63) · from [[Releases/Raycast/raycast-2026-06-04-macos-0-63-4cf00a40|Raycast macos 0.63]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -70,7 +73,7 @@ type: change
 - [[Changes/Raycast/2026-06-04-2-interface-experience-changes-in-raycast-macos-0-63|2 Interface Experience changes in Raycast macos 0.63]] · Interface Experience
 - [[Changes/Raycast/2026-06-04-teams-share-dictation-styles-with-everyone-in-your-organization|Teams: Share Dictation Styles with everyone in your organization]] · Voice and Audio
 - [[Changes/Raycast/2026-06-04-2-reliability-and-performance-changes-in-raycast-macos-0-63|2 Reliability and Performance changes in Raycast macos 0.63]] · Reliability and Performance
-- [[Changes/Raycast/2026-06-04-root-search-improved-ranking-for-localized-apps-and-settings-when-using-the-non|Root Search: Improved ranking for localized apps and settings when using…]] · Apps and Integrations
+- [[Changes/Raycast/2026-06-04-root-search-improved-ranking-for-localized-apps-and-settings-when-using-the-non|Root Search: Improved ranking for localized apps and settings when using…]] · Interface Experience
 - [[Changes/Raycast/2026-06-04-teams-can-now-share-ai-agents-ai-commands-and-dictation-styles-across-the-organi|Teams can now share AI Agents, AI Commands, and Dictation Styles across…]] · Voice and Audio
 - [[Changes/Raycast/2026-06-04-teams-share-ai-agents-across-your-organization|Teams: Share AI Agents across your organization]] · Agent Mode
 - [[Changes/Raycast/2026-06-04-9-other-changes-in-raycast-macos-0-63|9 other changes in Raycast macos 0.63]] · Other changes
@@ -86,7 +89,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
+- Earliest classified record in the tracked set (unreviewed): 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

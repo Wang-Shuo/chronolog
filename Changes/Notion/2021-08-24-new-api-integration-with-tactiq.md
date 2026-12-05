@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 5ee17577c9339df77f03674374b53966b080bb0970175d1936369cc30dd87df0
+machine_hash: fe30d343fec17b1d70d432dabc484157b7d906e18011ad87b0fccf650a47766b
 product: notion
 product_name: Notion
 record:
@@ -49,12 +49,12 @@ record:
   title: New API integration with Tactiq
   type: change
 related_changes:
+- '[[Changes/Notion/2021-07-14-new-api-integration-with-back|New API integration with
+  Back]]'
 - '[[Changes/Notion/2021-07-27-better-access-management-for-your-api-integrations|Better
   access management for your API integrations]]'
 - '[[Changes/Notion/2021-07-27-new-api-integrations-with-neeva-n8n|New API integrations
   with Neeva & n8n]]'
-- '[[Changes/Raycast/2021-07-29-root-search-add-support-for-detecting-apps-or-preferences-via-symlinked-folders|Root
-  Search : Add support for detecting apps or preferences via symlinked folders]]'
 source_release: '[[Releases/Notion/notion-2021-08-24-https-www-notion-com-releases-2021-08-24-7ce99ce3|notion-2021-08-24-https-www-notion-com-releases-2021-08-24-7ce99ce3]]'
 source_type: notion_changelog
 theme: apps-integrations
@@ -66,6 +66,8 @@ type: change
 # New API integration with Tactiq
 
 **Notion** · 2021-08-24 · [[Themes/apps-integrations|Apps and Integrations]] · Launch · [Official source](https://www.notion.com/releases/2021-08-24) · from [[Releases/Notion/notion-2021-08-24-https-www-notion-com-releases-2021-08-24-7ce99ce3|Tactiq integration]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -81,14 +83,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Apps and Integrations
 
-- Earlier: 2021-07-29 · Raycast · [[Changes/Raycast/2021-07-29-root-search-add-support-for-detecting-apps-or-preferences-via-symlinked-folders|Root Search : Add support for detecting apps or preferences via symlinked folders]]
+- Earlier: 2021-07-27 · Notion · [[Changes/Notion/2021-07-27-new-api-integrations-with-neeva-n8n|New API integrations with Neeva & n8n]]
 - Later: 2021-08-25 · Raycast · [[Changes/Raycast/2021-08-25-disabled-apps-and-quicklinks-will-now-be-hidden-as-expected-when-you-turn-on-the|Disabled apps and quicklinks will now be hidden as expected when you turn…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

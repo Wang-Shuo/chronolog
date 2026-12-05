@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: launch
-machine_hash: bab967ce868f188f1b0fe3bd4833cd294e425af08b1abf7d24bd948852c23ec1
+machine_hash: 9ff13e1d4b6e40b9314dfabdc183424e6f78158a8f340ff43a4f38cc06a68fc1
 product: devin
 product_name: Devin
 record:
@@ -69,6 +69,8 @@ type: change
 # Preflight Checks for Automations
 
 **Devin** · 2026-09-30 · [[Themes/automation-scheduling|Automation and Scheduling]] · Launch · [Official source](https://docs.devin.ai/release-notes/2026) · from [[Releases/Devin/devin-2026-09-30-2026-09-30-863545c9|Devin updates — 2026-09-30]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,7 +88,7 @@ type: change
 - [[Changes/Devin/2026-09-30-read-only-live-shell-preview|Read-Only Live Shell Preview]] · Developer Workflow
 - [[Changes/Devin/2026-09-30-skills-only-repositories-install-as-plugins|Skills-Only Repositories Install as Plugins]] · Apps and Integrations
 - [[Changes/Devin/2026-09-30-microsoft-teams-sync-from-the-session-menu-and-clearer-setup-messaging|Microsoft Teams: Sync from the Session Menu and Clearer Setup Messaging]] · Interface Experience
-- [[Changes/Devin/2026-09-30-github-team-sync-managed-repository-access|GitHub Team Sync: Managed Repository Access]] · Collaboration
+- [[Changes/Devin/2026-09-30-github-team-sync-managed-repository-access|GitHub Team Sync: Managed Repository Access]] · Safety and Privacy
 - [[Changes/Devin/2026-09-30-environments-and-analytics|Environments and Analytics]] · Enterprise and Administration
 - [[Changes/Devin/2026-09-30-context-tab|Context Tab]] · Memory and Personalization
 - [[Changes/Devin/2026-09-30-messages-are-no-longer-lost-when-the-connection-drops|Messages Are No Longer Lost When the Connection Drops]] · Editor Experience
@@ -113,7 +115,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-change-gain-with-volume-automation|Change gain, with volume automation]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-change-gain-with-volume-automation|Change gain, with volume automation]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

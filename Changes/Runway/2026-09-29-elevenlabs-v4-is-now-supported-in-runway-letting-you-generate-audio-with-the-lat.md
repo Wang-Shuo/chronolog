@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 401171e7865e49533d45a5cdda448d76f03361da8d92bc034675a8978d285685
+machine_hash: 0a5ffc34e6ff157eadcf6614660eca3c00944e8db135ae619898c7857eb2c3ad
 product: runway
 product_name: Runway
 record:
@@ -72,6 +72,8 @@ type: change
 # ElevenLabs V4
 
 **Runway** · 2026-09-29 · [[Themes/voice|Voice and Audio]] · [Official source](https://runway.com/changelog) · from [[Releases/Runway/runway-2026-09-29-2026-09-29-elevenlabs-v4-71f9f266|ElevenLabs V4]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -94,7 +96,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

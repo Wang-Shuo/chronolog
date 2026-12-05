@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 073dc10048e2b3472e23d0fd2209c1d1e5f22f504bf4aff8c03e8bc730ca53b7
+machine_hash: ba417d0297911b1f97e4b4f1c3717cd8f15e28a133bb0786ab78df5e3aa74576
 product: cursor
 product_name: Cursor
 record:
@@ -71,6 +71,8 @@ type: change
 # With Design Mode in the Cursor browser, you can click, draw, or describe changes…
 
 **Cursor** · 2026-06-05 · [[Themes/voice|Voice and Audio]] · [Official source](https://cursor.com/changelog/design-mode-improvements) · from [[Releases/Cursor/cursor-2026-06-05-3-7-https-cursor-com-changelog-design-mode-improvements-936ff395|Design Mode Improvements]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -96,7 +98,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

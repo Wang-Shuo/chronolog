@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 543439fc63986b79ba028dcbffb760652b62a71d84aa4327126a634a20c2a8f1
+machine_hash: 3e2793bbf1c6104475f282ecc150d659e59885add8cf6750652acaeddb0505bf
 product: descript
 product_name: Descript
 record:
@@ -68,6 +68,8 @@ type: change
 # Local file storage
 
 **Descript** · 2025-03-11 · [[Themes/reliability-performance|Reliability and Performance]] · Launch · [Official source](https://feedback.descript.com/changelog/release-version-110) · from [[Releases/Descript/descript-2025-03-11-67d055ccb3acc17d9eacc9d6-c217f0c7|Release Version 110]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -95,7 +97,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

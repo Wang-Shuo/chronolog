@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 9405813b636b1edb3c2067cc34de7154b5abf5ff9af7f4b7ce05576d97f2de58
+machine_hash: 9f18ba51c391db9368e7a742950395abd1d7bfafb385e494e4c25dd468561894
 product: superwhisper
 product_name: Superwhisper
 record:
@@ -65,6 +65,8 @@ type: change
 # More stability improvements
 
 **Superwhisper** · 2025-10-08 · [[Themes/reliability-performance|Reliability and Performance]] · Launch · [Official source](https://superwhisper.com/changelog?platform=macos) · from [[Releases/Superwhisper/superwhisper-2025-10-08-macos-2-5-6-0f17dc01|Superwhisper macOS 2.5.6]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -95,7 +97,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

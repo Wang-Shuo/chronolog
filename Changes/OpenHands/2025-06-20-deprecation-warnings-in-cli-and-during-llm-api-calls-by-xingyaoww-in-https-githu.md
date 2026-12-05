@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: policy
-machine_hash: da1aabf4261f3dee0e5abedccf3c424258d57c56bba1750a8b0bd5aab5851d87
+machine_hash: d9f17ba1dfb4c4786f42ca46dfe0385abc68d6fb190d07e82762a474b5f5abc9
 product: openhands
 product_name: OpenHands
 record:
@@ -60,6 +60,8 @@ type: change
 # **Deprecation Warnings** in CLI and during LLM API calls by @xingyaoww…
 
 **OpenHands** · 2025-06-20 · [[Themes/model-support|Model Support]] · Policy · [Official source](https://github.com/OpenHands/OpenHands/releases/tag/0.45.0) · from [[Releases/OpenHands/openhands-2025-06-20-0-45-0-github-226789367-b83ab16d|0.45.0 - 2025-06-20]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,7 +89,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

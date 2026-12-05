@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: d402a2ef21e09aca562f3ece0c8f944d2da6c52d2932ce1bf5f58172a1a05483
+machine_hash: f7cac1eca9b2d434ad9b50b0da9acc464f73978158e6db459abe2ce2785c4053
 product: elevenlabs
 product_name: ElevenLabs
 record:
@@ -87,6 +87,8 @@ type: change
 # Agents Platform
 
 **ElevenLabs** · 2025-05-26 · [[Themes/agent-mode|Agent Mode]] · Launch · [Official source](https://elevenlabs.io/docs/changelog/2025/5/26) · from [[Releases/ElevenLabs/elevenlabs-2025-05-26-2025-05-26-7c8cc0ee|ElevenLabs updates — 2025-05-26]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -127,7 +129,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

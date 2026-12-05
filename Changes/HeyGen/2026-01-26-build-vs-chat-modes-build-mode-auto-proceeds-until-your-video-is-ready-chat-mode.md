@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: adb1a0cc1e6ba4176d1168435cb74816fb0c99880a62564ab707c592b01f6572
+machine_hash: dfba37ef472043120ea92a8950687a8bb786df0b4f4ef685d60e6c272a47c4bb
 product: heygen
 product_name: HeyGen
 record:
@@ -62,6 +62,8 @@ type: change
 # Build vs Chat modes Build mode auto-proceeds until your video is ready
 
 **HeyGen** · 2026-01-26 · [[Themes/multimodal|Multimodal Input]] · [Official source](https://heygen.noticeable.news/publications/introducing-our-new-video-agent) · from [[Releases/HeyGen/heygen-2026-01-26-https-heygen-noticeable-news-publications-introducing-our-new-vi-0688891b|Introducing our new Video Agent]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -89,7 +91,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

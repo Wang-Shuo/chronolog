@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: e09ec5c072877e3311977039404c11e3346e86b5d4aab375df29db3b088c9369
+machine_hash: 0b1b0c590511df459ac6da697c0f2bf8657da8b24a420c7803fd338ef16e8819
 product: open-webui
 product_name: Open WebUI
 record:
@@ -53,8 +53,8 @@ record:
   title: '> **Looking for an [Enterprise Plan](https://docs.openwebui.com/enterprise)?**'
   type: change
 related_changes:
-- '[[Changes/Devin/2026-02-06-enterprise-organization-selection|Enterprise Organization
-  Selection]]'
+- '[[Changes/Lovable/2026-02-05-default-design-templates-business-and-enterprise|Default
+  design templates (Business and Enterprise)]]'
 - '[[Changes/Codex CLI/2026-02-11-enterprise-admin-requirements-can-now-restrict-web-search-modes-and-define-netwo|Enterprise/admin
   requirements can now restrict web search modes and define network…]]'
 - '[[Changes/Claude/2026-02-12-self-serve-enterprise-plans|Self-serve Enterprise plans]]'
@@ -69,6 +69,8 @@ type: change
 # > **Looking for an [Enterprise Plan](https://docs.openwebui.com/enterprise)?**
 
 **Open WebUI** · 2026-02-12 · [[Themes/enterprise-admin|Enterprise and Administration]] · [Official source](https://github.com/open-webui/open-webui/releases/tag/v0.8.0) · from [[Releases/Open WebUI/open-webui-2026-02-12-v0-8-0-github-285910626-490914ba|v0.8.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -111,7 +113,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
+- Earliest classified record in the tracked set (unreviewed): 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

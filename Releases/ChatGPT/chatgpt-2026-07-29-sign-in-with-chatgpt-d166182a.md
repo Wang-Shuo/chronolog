@@ -2,8 +2,8 @@
 changes_count: 1
 date: '2026-07-29'
 description: 'ChatGPT release Sign in with ChatGPT on 2026-07-29: 1 tracked change
-  across Apps and Integrations'
-machine_hash: 8d0e5ba843d74ed8cf908d142d972504bb97a0a5b9f7697487ec2c1258529ae3
+  across Account and Access'
+machine_hash: 2d55c3a34556474fe37837facea4e913dc2f51abc95affeedf24019e3382e17c
 product: chatgpt
 product_name: ChatGPT
 record:
@@ -47,5 +47,5 @@ Tracked 1 card from 1 candidate line.
 
 ## Change Cards
 <!-- chronolog:begin region="cards" -->
-- [[Changes/ChatGPT/2026-07-29-we-re-beginning-to-roll-out-sign-in-with-chatgpt-across-select-plugins-and-partn|Sign in with ChatGPT]] · Apps and Integrations
+- [[Changes/ChatGPT/2026-07-29-we-re-beginning-to-roll-out-sign-in-with-chatgpt-across-select-plugins-and-partn|Sign in with ChatGPT]] · Account and Access
 <!-- chronolog:end -->

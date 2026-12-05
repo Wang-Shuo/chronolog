@@ -4,10 +4,10 @@ date: '2024-09-24'
 description: 'Suno · 2024-09-24 · Music Generation: 3 - Hover over “Edit” and click
   “Crop Song”'
 diffusion:
-  first_in_tracked: '[[Changes/Descript/2019-12-18-makes-it-easier-to-work-with-music-at-the-top-of-a-composition|Drag
-    pinned tracks into negative time -]]'
+  first_in_tracked: '[[Changes/Descript/2022-06-02-replace-script-track|Replace script
+    track]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 1742
+  lag_days: 845
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 2b3b487fac3ece7930833e80fe9a688ef673b0a16a4ecb08323ce9f126299fc0
+machine_hash: f278236181f645df8fcc7102c3f2bd308d75ec40563c6b0e73e7794926764501
 product: suno
 product_name: Suno
 record:
@@ -71,6 +71,8 @@ type: change
 # 3 - Hover over “Edit” and click “Crop Song”
 
 **Suno** · 2024-09-24 · [[Themes/music-generation|Music Generation]] · [Official source](https://suno.com/release-notes/crop-songs) · from [[Releases/Suno/suno-2024-09-24-e-crop-songs-d542bf47|Crop Songs]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -106,7 +108,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-12-18 · Descript · [[Changes/Descript/2019-12-18-makes-it-easier-to-work-with-music-at-the-top-of-a-composition|Drag pinned tracks into negative time -]]
+- Earliest classified record in the tracked set (unreviewed): 2022-06-02 · Descript · [[Changes/Descript/2022-06-02-replace-script-track|Replace script track]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

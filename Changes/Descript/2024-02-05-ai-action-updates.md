@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 74742e9d64c3a6dd34c53c7979c36b3f522b6a6e02218adbc31629e019500057
+machine_hash: 54c94f53fd134b997e5bcf0322b7dc2799d5acccc8e36c079eab92aff3bc6e76
 product: descript
 product_name: Descript
 record:
@@ -63,6 +63,8 @@ type: change
 # AI Action Updates
 
 **Descript** · 2024-02-05 · [[Themes/reliability-performance|Reliability and Performance]] · Launch · [Official source](https://feedback.descript.com/changelog/release-version-82) · from [[Releases/Descript/descript-2024-02-05-65c137d6d6ef358051aaaf61-fc6df9e1|Release Version 82]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -75,7 +77,7 @@ type: change
 ## Also in this release
 
 - [[Changes/Descript/2024-02-05-editor-updates|Editor Updates]] · Editor Experience
-- [[Changes/Descript/2024-02-05-quick-recorder-gets-a-major-upgrade-on-macos|Quick Recorder gets a major upgrade on MacOS]] · Mobile and Desktop
+- [[Changes/Descript/2024-02-05-quick-recorder-gets-a-major-upgrade-on-macos|Quick Recorder gets a major upgrade on MacOS]] · Safety and Privacy
 - [[Changes/Descript/2024-02-05-a-previous-version-of-this-changelog-mentioned-the-new-descript-labs-feature-pre|A previous version of this changelog mentioned the new Descript Labs feature prematurely]] · Other changes
 <!-- chronolog:end -->
 
@@ -89,7 +91,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

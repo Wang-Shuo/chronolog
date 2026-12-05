@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 77f12ca4c6f6af265b446c5faff31e6a31ef7289fe1d2ea4e07add7c3bbaad18
+machine_hash: 0ed491bb1b60c9e722516f3e5697694f5fb3650f410279a27199030a91668bc8
 product: opencode
 product_name: OpenCode
 record:
@@ -60,6 +60,8 @@ type: change
 # Core Rejected invalid permission and question IDs in the HTTP API
 
 **OpenCode** · 2026-05-09 · [[Themes/safety-privacy|Safety and Privacy]] · [Official source](https://opencode.ai/changelog/v1.14.44) · from [[Releases/OpenCode/opencode-2026-05-09-v1-14-44-6cb8a034|v1.14.44 + 2]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -92,7 +94,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 28a775704e126cc92da776731b775a2e290a42916a22bf2f9396e753a9803378
+machine_hash: 1a50ae190491583bd99d76a6121e8adab73e6f43036857a1104dfabd41fcf62f
 product: anythingllm
 product_name: AnythingLLM
 record:
@@ -162,6 +162,8 @@ type: change
 # 47 Model Support changes in v1.0.0
 
 **AnythingLLM** · 2024-07-26 · [[Themes/model-support|Model Support]] · Digest · [Official source](https://github.com/Mintplex-Labs/anything-llm/releases/tag/v1.0.0) · from [[Releases/AnythingLLM/anythingllm-2024-07-26-v1-0-0-github-167428396-523db21a|AnythingLLM v1.0.0 🎉]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -294,7 +296,7 @@ Source: https://github.com/Mintplex-Labs/anything-llm/releases/tag/v1.0.0
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

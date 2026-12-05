@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 99643b91ab43186dc7b703fec5f261491904fdfc528a656b13a2c6b0a523d366
+machine_hash: 12dd9631bd3de75122041a41b3c463fe9fe504ee23f8b47f6c451207910b8dab
 product: windsurf
 product_name: Windsurf
 record:
@@ -46,12 +46,12 @@ record:
   title: GPT-5-Codex is now in Windsurf!
   type: change
 related_changes:
-- '[[Changes/Ollama/2025-09-21-2-model-support-changes-in-v0-12-1|2 Model Support
-  changes in v0.12.1]]'
 - '[[Changes/Dify/2025-09-22-5-model-support-changes-in-1-9-0|5 Model Support changes
   in 1.9.0]]'
 - '[[Changes/Codex CLI/2025-09-23-2-model-support-changes-in-rust-v0-40-0|2 Model
   Support changes in rust-v0.40.0]]'
+- '[[Changes/Superwhisper/2025-09-23-macos-26-design-ultra-translation-updates|macOS
+  26 Design & Ultra Translation Updates]]'
 source_release: '[[Releases/Windsurf/windsurf-2025-09-23-v1-12-8-10005d9a|windsurf-2025-09-23-v1-12-8-10005d9a]]'
 source_type: windsurf_changelog
 theme: model-support
@@ -63,6 +63,8 @@ type: change
 # GPT-5-Codex is now in Windsurf!
 
 **Windsurf** · 2025-09-23 · [[Themes/model-support|Model Support]] · Launch · [Official source](https://docs.devin.ai/desktop/changelog#v1-12-8) · from [[Releases/Windsurf/windsurf-2025-09-23-v1-12-8-10005d9a|v1.12.8]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -82,14 +84,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Model Support
 
-- Earlier: 2025-09-23 · Codex CLI · [[Changes/Codex CLI/2025-09-23-2-model-support-changes-in-rust-v0-40-0|2 Model Support changes in rust-v0.40.0]]
-- Later: 2025-09-24 · Descript · [[Changes/Descript/2025-09-24-new-media-generation-model-selection-in-settings|New media generation model selection in Settings]]
+- Earlier: 2025-09-23 · Superwhisper · [[Changes/Superwhisper/2025-09-23-macos-26-design-ultra-translation-updates|macOS 26 Design & Ultra Translation Updates]]
+- Later: 2025-09-24 · Descript · [[Changes/Descript/2025-09-24-video-regenerate-beta-improvements|Video regenerate (beta) improvements]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

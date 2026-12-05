@@ -15,7 +15,7 @@ coverage:
 created: '2024-10-22'
 date: '2026-10-31'
 description: 'LM Studio: 64 archived releases and 206 tracked changes.'
-machine_hash: 74afaf2b39eed8294c1e769d5fd645dfd18c8d7c31227b327a1e3e435725b089
+machine_hash: 1f0e3997dc36533199c55c253f4ec597205351e09fdb415c30fcbf1ef9f50bc9
 modified: '2026-10-31'
 product: lm-studio
 product_name: LM Studio
@@ -26,13 +26,12 @@ title: LM Studio
 top_themes:
 - model-support
 - reliability-performance
-- context-window
 - interface-experience
+- context-window
 - developer-workflow
 - mobile-desktop
 - editor-experience
 - apps-integrations
-- memory
 - safety-privacy
 - account-access
 - file-data
@@ -82,14 +81,14 @@ No reviewed eras assigned yet. The release archive below is chronological.
 ## Themes
 <!-- chronolog:begin region="themes" -->
 - [[Themes/model-support|Model Support]] · 50 cards · ████████████
-- [[Themes/context-window|Context Window]] · 12 cards · ███
-- [[Themes/interface-experience|Interface Experience]] · 12 cards · ███
-- [[Themes/reliability-performance|Reliability and Performance]] · 12 cards · ███
+- [[Themes/reliability-performance|Reliability and Performance]] · 16 cards · ████
+- [[Themes/interface-experience|Interface Experience]] · 15 cards · ████
+- [[Themes/context-window|Context Window]] · 11 cards · ███
 - [[Themes/developer-workflow|Developer Workflow]] · 9 cards · ██
 - [[Themes/editor-experience|Editor Experience]] · 7 cards · ██
 - [[Themes/mobile-desktop|Mobile and Desktop]] · 7 cards · ██
 - [[Themes/apps-integrations|Apps and Integrations]] · 6 cards · █
-- Other changes · 71 cards
+- Other changes · 69 cards
 <!-- chronolog:end -->
 
 ## Recent releases
@@ -191,7 +190,7 @@ Acquisition details, how cards are made and known gaps: [[About]].
 
 **2026** · 75 cards
 
-- 2026-10-29 · Memory and Personalization: [[Changes/LM Studio/2026-10-29-mac-added-maximum-memory-and-neural-engine-prefill-controls-for-splash-models|Mac Added maximum-memory and Neural Engine Prefill controls for Splash models]]
+- 2026-10-29 · Reliability and Performance: [[Changes/LM Studio/2026-10-29-mac-added-maximum-memory-and-neural-engine-prefill-controls-for-splash-models|Mac Added maximum-memory and Neural Engine Prefill controls for Splash models]]
 - 2026-10-29 · Other changes: [[Changes/LM Studio/2026-10-29-3-other-changes-in-lm-studio-0-4-27|3 other changes in LM Studio 0.4.27]]
 - 2026-10-13 · Model Support: [[Changes/LM Studio/2026-10-13-coexistence-with-bionic-run-both-apps-together-bionic-uses-lm-studio-for-local-m|Coexistence with Bionic]]
 - 2026-10-13 · Other changes: [[Changes/LM Studio/2026-10-13-3-other-changes-in-lm-studio-0-4-26|3 other changes in LM Studio 0.4.26]]
@@ -251,7 +250,7 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2026-01-28 · Files and Data: [[Changes/LM Studio/2026-01-28-improved-pdf-rendering-quality-for-tool-requests-and-responses|Improved PDF rendering quality for tool requests and responses]]
 - 2026-01-28 · Other changes: [[Changes/LM Studio/2026-01-28-introducing-llmster-the-lm-studio-daemon|Introducing 'llmster': the LM Studio Daemon!]]
 - 2026-01-28 · Model Support: [[Changes/LM Studio/2026-01-28-19-model-support-changes-in-lm-studio-0-4-0|19 Model Support changes in LM Studio 0.4.0]]
-- 2026-01-28 · Other changes: [[Changes/LM Studio/2026-01-28-introducing-developer-mode-a-simplification-of-the-previous-developer-power-user|Introducing 🔧 Developer Mode]]
+- 2026-01-28 · Interface Experience: [[Changes/LM Studio/2026-01-28-introducing-developer-mode-a-simplification-of-the-previous-developer-power-user|Introducing 🔧 Developer Mode]]
 - 2026-01-28 · Interface Experience: [[Changes/LM Studio/2026-01-28-7-interface-experience-changes-in-lm-studio-0-4-0|7 Interface Experience changes in LM Studio 0.4.0]]
 - 2026-01-28 · Image Generation: [[Changes/LM Studio/2026-01-28-adds-download-copy-and-reveal-in-working-directory-buttons-to-generated-images-i|Adds download, copy, and reveal in working directory buttons to generated images in chat]]
 - 2026-01-28 · Reliability and Performance: [[Changes/LM Studio/2026-01-28-2-reliability-and-performance-changes-in-lm-studio-0-4-0|2 Reliability and Performance changes in LM Studio 0.4.0]]
@@ -260,7 +259,7 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2026-01-28 · Apps and Integrations: [[Changes/LM Studio/2026-01-28-updated-style-for-integrations-panel-and-select|Updated style for Integrations panel and select]]
 - 2026-01-28 · Other changes: [[Changes/LM Studio/2026-01-28-41-other-changes-in-lm-studio-0-4-0|41 other changes in LM Studio 0.4.0]]
 - 2026-01-28 · Developer Workflow: [[Changes/LM Studio/2026-01-28-4-developer-workflow-changes-in-lm-studio-0-4-0|4 Developer Workflow changes in LM Studio 0.4.0]]
-- 2026-01-28 · Context Window: [[Changes/LM Studio/2026-01-28-bring-back-context-fullness-indicator-and-current-input-token-counter|Bring back context fullness indicator and current input token counter]]
+- 2026-01-28 · Interface Experience: [[Changes/LM Studio/2026-01-28-bring-back-context-fullness-indicator-and-current-input-token-counter|Bring back context fullness indicator and current input token counter]]
 - 2026-01-28 · Safety and Privacy: [[Changes/LM Studio/2026-01-28-allow-creating-permission-tokens-without-allowed-mcp-permissions|Allow creating permission tokens without allowed MCP permissions]]
 - 2026-01-16 · Other changes: [[Changes/LM Studio/2026-01-16-3-other-changes-in-lm-studio-0-3-39|3 other changes in LM Studio 0.3.39]]
 - 2026-01-16 · Context Window: [[Changes/LM Studio/2026-01-16-output-cached-tokens-statistics-in-openai-compatible-v1-responses-rest-endpoint|Output cached_tokens statistics in OpenAI-compatible /v1/responses REST endpoint]]
@@ -293,7 +292,7 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2025-09-24 · Interface Experience: [[Changes/LM Studio/2025-09-24-new-sort-chats-sidebar-by-date-updated-date-created-or-token-count|New: Sort chats sidebar by date updated, date created, or token count]]
 - 2025-09-24 · Model Support: [[Changes/LM Studio/2025-09-24-4-model-support-changes-in-lm-studio-0-3-27|4 Model Support changes in LM Studio 0.3.27]]
 - 2025-09-24 · Other changes: [[Changes/LM Studio/2025-09-24-new-find-in-chat-cmd-ctrl-f-and-search-all-chats-cmd-ctrl-shift-f|New: Find in Chat (Cmd/Ctrl+F) and Search All Chats (Cmd/Ctrl+Shift+F)]]
-- 2025-09-24 · Memory and Personalization: [[Changes/LM Studio/2025-09-24-2-memory-and-personalization-changes-in-lm-studio-0-3-27|2 Memory and Personalization changes in LM Studio 0.3.27]]
+- 2025-09-24 · Reliability and Performance: [[Changes/LM Studio/2025-09-24-2-memory-and-personalization-changes-in-lm-studio-0-3-27|2 Reliability and Performance changes in LM Studio 0.3.27]]
 - 2025-09-15 · Context Window: [[Changes/LM Studio/2025-09-15-2-context-window-changes-in-lm-studio-0-3-26|2 Context Window changes in LM Studio 0.3.26]]
 - 2025-09-15 · Other changes: [[Changes/LM Studio/2025-09-15-4-other-changes-in-lm-studio-0-3-26|4 other changes in LM Studio 0.3.26]]
 - 2025-09-15 · Model Support: [[Changes/LM Studio/2025-09-15-2-model-support-changes-in-lm-studio-0-3-26|2 Model Support changes in LM Studio 0.3.26]]
@@ -338,7 +337,7 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2025-05-23 · Search and Browsing: [[Changes/LM Studio/2025-05-23-share-links-with-others-directly-or-on-discord-reddit-x-no-way-to-browse-presets|Share links with others directly, or on Discord / Reddit / X…]]
 - 2025-05-23 · Developer Workflow: [[Changes/LM Studio/2025-05-23-add-lms-chat-command-to-the-cli-to-chat-with-a-model-in-the-terminal-thanks-mayf-55f0b8|Add lms chat command to the CLI to chat with a model in the terminal…]]
 - 2025-05-23 · Developer Workflow: [[Changes/LM Studio/2025-05-23-add-lms-chat-command-to-the-cli-to-chat-with-a-model-in-the-terminal-thanks-mayf|Add lms chat command to the CLI to chat with a model in the terminal (Thanks @mayfer!)]]
-- 2025-05-23 · Memory and Personalization: [[Changes/LM Studio/2025-05-23-add-offload-kv-cache-to-gpu-memory-option-to-model-load-options-and-gpu-settings|Add "Offload KV Cache to GPU Memory" option to model load options and GPU settings]]
+- 2025-05-23 · Reliability and Performance: [[Changes/LM Studio/2025-05-23-add-offload-kv-cache-to-gpu-memory-option-to-model-load-options-and-gpu-settings|Add "Offload KV Cache to GPU Memory" option to model load options and GPU settings]]
 - 2025-04-24 · Model Support: [[Changes/LM Studio/2025-04-24-5-model-support-changes-in-lm-studio-0-3-15|5 Model Support changes in LM Studio 0.3.15]]
 - 2025-04-24 · Model Support: [[Changes/LM Studio/2025-04-24-support-for-glm4-models|Support for GLM4 models]]
 - 2025-04-24 · Other changes: [[Changes/LM Studio/2025-04-24-19-other-changes-in-lm-studio-0-3-15|19 other changes in LM Studio 0.3.15]]
@@ -349,7 +348,7 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2025-04-24 · Interface Experience: [[Changes/LM Studio/2025-04-24-slimmer-app-sidebar|Slimmer app sidebar]]
 - 2025-04-24 · Editor Experience: [[Changes/LM Studio/2025-04-24-3-editor-experience-changes-in-lm-studio-0-3-15|3 Editor Experience changes in LM Studio 0.3.15]]
 - 2025-03-27 · Model Support: [[Changes/LM Studio/2025-03-27-7-model-support-changes-in-lm-studio-0-3-14|7 Model Support changes in LM Studio 0.3.14]]
-- 2025-03-27 · Memory and Personalization: [[Changes/LM Studio/2025-03-27-2-memory-and-personalization-changes-in-lm-studio-0-3-14|2 Memory and Personalization changes in LM Studio 0.3.14]]
+- 2025-03-27 · Reliability and Performance: [[Changes/LM Studio/2025-03-27-2-memory-and-personalization-changes-in-lm-studio-0-3-14|2 Reliability and Performance changes in LM Studio 0.3.14]]
 - 2025-03-27 · Other changes: [[Changes/LM Studio/2025-03-27-12-other-changes-in-lm-studio-0-3-14|12 other changes in LM Studio 0.3.14]]
 - 2025-03-27 · Other changes: [[Changes/LM Studio/2025-03-27-new-advanced-gpu-controls|New: Advanced GPU Controls 🎛️]]
 - 2025-03-27 · Context Window: [[Changes/LM Studio/2025-03-27-2-context-window-changes-in-lm-studio-0-3-14|2 Context Window changes in LM Studio 0.3.14]]
@@ -366,7 +365,7 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2025-02-18 · Context Window: [[Changes/LM Studio/2025-02-18-use-the-new-visualize-accepted-draft-tokens-feature-to-watch-speculative-decodin|Use the new "Visualize accepted draft tokens" feature to watch speculative decoding…]]
 - 2025-02-18 · Other changes: [[Changes/LM Studio/2025-02-18-new-chat-appearance-expand-chat-container-to-window-width-option|New: Chat Appearance  "Expand chat container to window width" option]]
 - 2025-02-18 · Other changes: [[Changes/LM Studio/2025-02-18-10-other-changes-in-lm-studio-0-3-10|10 other changes in LM Studio 0.3.10]]
-- 2025-02-18 · Other changes: [[Changes/LM Studio/2025-02-18-new-runtime-cmd-ctrl-shift-r-page-ui|New: Runtime (cmd/ctrl + shift + R) page UI]]
+- 2025-02-18 · Interface Experience: [[Changes/LM Studio/2025-02-18-new-runtime-cmd-ctrl-shift-r-page-ui|New: Runtime (cmd/ctrl + shift + R) page UI]]
 - 2025-02-18 · Model Support: [[Changes/LM Studio/2025-02-18-new-speculative-decoding-for-llama-cpp-and-mlx-models|New: 🔮 Speculative Decoding!]]
 - 2025-01-30 · Model Support: [[Changes/LM Studio/2025-01-30-new-kv-cache-quantization-for-mlx-models-requires-mlx-engine-0-3-0|New: KV Cache Quantization for MLX models (requires mlx-engine/0.3.0)]]
 - 2025-01-30 · Other changes: [[Changes/LM Studio/2025-01-30-4-other-changes-in-lm-studio-0-3-9|4 other changes in LM Studio 0.3.9]]

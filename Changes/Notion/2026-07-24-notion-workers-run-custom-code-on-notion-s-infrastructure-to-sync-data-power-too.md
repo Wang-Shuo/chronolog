@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: d87cd8fff74a95f6d96b64753ae6af88fd6f1462708d81a815677193279e741c
+machine_hash: 34d1a94ed027a566dfeef5f34b027552509e0b02633f9aa958631ab4d1d57c64
 product: notion
 product_name: Notion
 record:
@@ -73,6 +73,8 @@ type: change
 # Notion Workers run custom code on Notion's infrastructure to sync data, power tools…
 
 **Notion** · 2026-07-24 · [[Themes/automation-scheduling|Automation and Scheduling]] · [Official source](https://www.notion.com/releases/2026-07-24) · from [[Releases/Notion/notion-2026-07-24-https-www-notion-com-releases-2026-07-24-054326b6|Workers, now in your Notion credits dashboard]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -97,7 +99,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-change-gain-with-volume-automation|Change gain, with volume automation]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-change-gain-with-volume-automation|Change gain, with volume automation]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

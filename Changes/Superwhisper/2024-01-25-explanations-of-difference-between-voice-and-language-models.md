@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 6275a0fdd72c523639311b36d9d106f128d82ade2f6179c57d95de7ee46401d7
+machine_hash: 9f421eece738f34d376e760321188c8a74af5092b5ca67828c4a3bc6f21d3457
 product: superwhisper
 product_name: Superwhisper
 record:
@@ -67,6 +67,8 @@ type: change
 # Explanations of difference between voice and language models
 
 **Superwhisper** · 2024-01-25 · [[Themes/voice|Voice and Audio]] · [Official source](https://superwhisper.com/changelog?platform=macos) · from [[Releases/Superwhisper/superwhisper-2024-01-25-macos-1-24-0-ed7ae46c|Superwhisper macOS 1.24.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -92,7 +94,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 2e96b3884b768baa7d51ab3d500a73e4a5624a2b0a807f1adbbd135658543707
+machine_hash: e10543632769d880ee8efa473ebf52a0adfe0fd33944afb0402a653dd79c223e
 product: gamma
 product_name: Gamma
 record:
@@ -42,8 +42,8 @@ record:
   title: Paste images from Google Slides and Google Docs
   type: change
 related_changes:
-- '[[Changes/Notion/2022-05-10-bring-files-from-pitch-amplitude-grid-hex-into-notion|Bring
-  files from Pitch, Amplitude, GRID & Hex into Notion]]'
+- '[[Changes/Synthesia/2021-07-09-you-can-now-import-powerpoint-presentations-and-turn-them-into-engaging-videos|Import
+  PowerPoint presentations]]'
 - '[[Changes/Descript/2022-11-15-new-properties-panel-https-help-descript-com-hc-en-us-articles-10327905838349-pr|New
   properties…]]'
 - '[[Changes/Descript/2023-08-10-scene-stepping|Scene stepping]]'
@@ -58,6 +58,8 @@ type: change
 # Paste images from Google Slides and Google Docs
 
 **Gamma** · 2024-06-12 · [[Themes/presentation-creation|Presentation Creation]] · [Official source](https://ideas.gamma.app/changelog/paste-images-from-google-slides-and-google-docs) · from [[Releases/Gamma/gamma-2024-06-12-666a1f02ec546fb08b578f1b-d3911583|Paste images from Google Slides and Google Docs]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -80,7 +82,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2021-07-09 · Synthesia · [[Changes/Synthesia/2021-07-09-you-can-now-import-powerpoint-presentations-and-turn-them-into-engaging-videos|Import PowerPoint presentations]]
+- Earliest classified record in the tracked set (unreviewed): 2021-07-09 · Synthesia · [[Changes/Synthesia/2021-07-09-you-can-now-import-powerpoint-presentations-and-turn-them-into-engaging-videos|Import PowerPoint presentations]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

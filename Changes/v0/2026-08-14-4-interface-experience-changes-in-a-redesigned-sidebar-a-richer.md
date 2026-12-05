@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 502934a1e3f36d15cb1e1c12b6c2f4515908235eb5284eb70cde476d8da1952f
+machine_hash: 0d9498804cdba7ef3249eb521709a65a8bf583f84fa2457a7bb0421edbf9fd23
 product: v0
 product_name: v0
 record:
@@ -68,6 +68,8 @@ type: change
 # 4 Interface Experience changes in A redesigned sidebar, a richer…
 
 **v0** · 2026-08-14 · [[Themes/interface-experience|Interface Experience]] · Digest · [Official source](https://v0.app/changelog#2026-08-14) · from [[Releases/v0/v0-2026-08-14-2026-08-14-e5550355|A redesigned sidebar, a richer deployment popover, and broader Usage and Activity access]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -110,7 +112,7 @@ Source: https://v0.app/changelog#2026-08-14
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

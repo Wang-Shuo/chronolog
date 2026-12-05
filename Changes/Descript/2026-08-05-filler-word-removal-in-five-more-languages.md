@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: b7a712ff00fcff3e1e271e64df40fbd1e85406f3abc3fca6eef4361a804a6476
+machine_hash: fe370ff8eb59475fd2a0840ecb9b369d9bb0a6f14f8e1a6349f4b2ea61d3accf
 product: descript
 product_name: Descript
 record:
@@ -58,6 +58,8 @@ type: change
 # Filler-word removal in five more languages
 
 **Descript** · 2026-08-05 · [[Themes/voice|Voice and Audio]] · Launch · [Official source](https://feedback.descript.com/changelog/release-round-upaugust-5th-2026) · from [[Releases/Descript/descript-2026-08-05-6a7371c25495b04db5be4841-92dbe6b5|Release round-up—August 5th, 2026]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -93,7 +95,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 7c9ee8da8935779faf82d68612766133a9f425eff246ec96dcc2df6dee68ef04
+machine_hash: 844406bf0f9d8ef72f9bc1772a6467fd2f2f4e374ac6a3f42a400e00a21f87e2
 product: cursor
 product_name: Cursor
 record:
@@ -56,6 +56,8 @@ type: change
 # Diffs in AI linter feedback
 
 **Cursor** · 2023-06-17 · [[Themes/developer-workflow|Developer Workflow]] · [Official source](https://cursor.com/changelog/0-2-34-nightly) · from [[Releases/Cursor/cursor-2023-06-17-0-2-34-nightly-https-cursor-com-changelog-0-2-34-nightly-12d24396|Diffs in AI linter feedback]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -78,7 +80,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
+- Earliest classified record in the tracked set (unreviewed): 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 540ff98c666d22142582423de2c721ef64c1521b4e48fdd89ea0cc9a125f3c47
+machine_hash: db35c55dfd2ab4a50d4b6c16e3166385eac3407a640791a5315591202c1b60b8
 product: lm-studio
 product_name: LM Studio
 record:
@@ -50,8 +50,8 @@ record:
   title: 4 Model Support changes in LM Studio 0.3.28
   type: change
 related_changes:
-- '[[Changes/Cline/2025-09-30-docs-update-documentation-for-claude-sonnet-4-5-release-by-nickbaumann98-in-http|docs:
-  update documentation for Claude Sonnet 4.5 release]]'
+- '[[Changes/Z.ai API/2025-09-30-we-ve-launched-glm-4-6-the-flagship-coding-model-showcasing-enhanced-performance|We’ve
+  launched GLM-4.6, the flagship coding model, showcasing enhanced performance…]]'
 - '[[Changes/Gemini CLI/2025-10-01-4-model-support-changes-in-v0-7-0|4 Model Support
   changes in v0.7.0]]'
 - '[[Changes/GitHub Copilot CLI/2025-10-01-improved-the-model-s-list-to-ensure-that-a-user-only-sees-models-they-have-acces|Improved
@@ -67,6 +67,8 @@ type: change
 # 4 Model Support changes in LM Studio 0.3.28
 
 **LM Studio** · 2025-10-01 · [[Themes/model-support|Model Support]] · Digest · [Official source](https://lmstudio.ai/changelog/lmstudio/lmstudio-v0.3.28) · from [[Releases/LM Studio/lm-studio-2025-10-01-0-3-28-1c214c66|LM Studio 0.3.28]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -99,7 +101,7 @@ Source: https://lmstudio.ai/changelog/lmstudio/lmstudio-v0.3.28
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

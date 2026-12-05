@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 8b810eb7f26140054df4d3c22b14ceadc3c4e4f188d1ff1a9764d36f695dd08e
+machine_hash: fa762ec92c001fbad0993b5383cbc65eeaf85e216adf9c13f8997e5861793f94
 product: aider
 product_name: Aider
 record:
@@ -61,6 +61,8 @@ type: change
 # Added ignore_permission_denied option to file watcher to prevent errors…
 
 **Aider** · 2025-03-13 · [[Themes/safety-privacy|Safety and Privacy]] · [Official source](https://github.com/Aider-AI/aider/releases/tag/v0.77.0) · from [[Releases/Aider/aider-2025-03-13-v0-77-0-github-205707771-facc801d|Aider v0.77.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -91,7 +93,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

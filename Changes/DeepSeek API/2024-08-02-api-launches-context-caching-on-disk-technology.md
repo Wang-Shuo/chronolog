@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: fa5cb2863ed0177cc07227f06655b83820209a3a0a6a20003760d4bcd0a6e73f
+machine_hash: 5ce926e98b5fc1fdae24519d2c14ed33975f23331dc49ccd8b1b306e5db34a8d
 product: deepseek-api
 product_name: DeepSeek API
 record:
@@ -63,6 +63,8 @@ type: change
 # API Launches Context Caching on Disk Technology
 
 **DeepSeek API** · 2024-08-02 · [[Themes/context-window|Context Window]] · Launch · [Official source](https://api-docs.deepseek.com/updates/#date-2024-08-02) · from [[Releases/DeepSeek API/deepseek-api-2024-08-02-2024-08-02-50433cfe|DeepSeek API updates — 2024-08-02]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,7 +89,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

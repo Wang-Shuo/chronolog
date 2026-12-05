@@ -1,23 +1,23 @@
 ---
 card_id: aider-2024-11-13-2eba8a
 date: '2024-11-13'
-description: 'Aider · 2024-11-13 · Model Support: `/web` command just adds the page
-  to the chat, without triggering an LLM response.'
+description: 'Aider · 2024-11-13 · Search and Browsing: `/web` command just adds the
+  page to the chat, without triggering an LLM response.'
 diffusion:
-  first_in_tracked: '[[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We
-    made more improvements to the ChatGPT model!]]'
+  first_in_tracked: '[[Changes/Descript/2020-05-28-added-ability-to-batch-delete-ignore-search-results|Added
+    ability to batch delete/ignore search results]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 674
+  lag_days: 1630
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
-  theme: model-support
+  theme: search-browsing
   tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 9569159f6d0b462338e11d866d33ca89193e09ff5d6a9b56f7dc6b254699ae1d
+machine_hash: ff03fc11e49c2fc1668fa0107c8f3f6ecf7187e232f8b4d329336f6c96704f91
 product: aider
 product_name: Aider
 record:
@@ -38,20 +38,27 @@ record:
   slug: web-command-just-adds-the-page-to-the-chat-without-triggering-an-llm-response
   source_release: aider-2024-11-13-v0-63-0-github-185299564-5c703ef1
   source_type: github_releases
-  theme: model-support
+  theme: search-browsing
+  theme_resolution: evidence-bound-semantic-review-v1
+  theme_review:
+    rationale: The web command adds a page to the chat; LLM is only the response recipient.
+    reviewed_on: '2026-11-10'
+    reviewer: Codex · archived-evidence semantic review
+    source_sha256: da34a5af11d6456014c8e90704dcbbeb840c791fd4e2faf6a76b09557a318467
+    theme: search-browsing
   title: '`/web` command just adds the page to the chat, without triggering an LLM
     response'
   type: change
 related_changes:
-- '[[Changes/Aider/2024-11-04-4-model-support-changes-in-v0-62-0|4 Model Support changes
-  in v0.62.0]]'
-- '[[Changes/Dify/2024-11-05-17-model-support-changes-in-0-11-0|17 Model Support changes
-  in 0.11.0]]'
-- '[[Changes/Dify/2024-11-11-6-model-support-changes-in-0-11-1|6 Model Support changes
-  in 0.11.1]]'
+- '[[Changes/AnythingLLM/2024-10-03-tavily-search-web-search-agent-support-by-shatfield4-in-https-github-com-mintple|Tavily
+  search web search agent support]]'
+- '[[Changes/Gamma/2024-10-23-browse-your-entire-workspace-s-images-while-editing-any-gamma|Browse
+  your entire workspace’s images while editing any gamma]]'
+- '[[Changes/OpenHands/2024-11-04-allow-codeact-agent-to-perform-web-browsing-by-itself-no-more-delegation-to-brow|Allow
+  CodeAct agent to perform web browsing by itself…]]'
 source_release: '[[Releases/Aider/aider-2024-11-13-v0-63-0-github-185299564-5c703ef1|aider-2024-11-13-v0-63-0-github-185299564-5c703ef1]]'
 source_type: github_releases
-theme: model-support
+theme: search-browsing
 title: /web command just adds the page to the chat, without triggering an LLM response
 type: change
 ---
@@ -59,7 +66,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # `/web` command just adds the page to the chat, without triggering an LLM response
 
-**Aider** · 2024-11-13 · [[Themes/model-support|Model Support]] · [Official source](https://github.com/Aider-AI/aider/releases/tag/v0.63.0) · from [[Releases/Aider/aider-2024-11-13-v0-63-0-github-185299564-5c703ef1|Aider v0.63.0]]
+**Aider** · 2024-11-13 · [[Themes/search-browsing|Search and Browsing]] · [Official source](https://github.com/Aider-AI/aider/releases/tag/v0.63.0) · from [[Releases/Aider/aider-2024-11-13-v0-63-0-github-185299564-5c703ef1|Aider v0.63.0]]
+
+Theme classification reviewed: 2026-11-10 · Codex · archived-evidence semantic review. This is not a capability launch-date review.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -75,16 +84,16 @@ type: change
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Model Support
+## Nearby in Search and Browsing
 
-- Earlier: 2024-11-11 · Dify · [[Changes/Dify/2024-11-11-6-model-support-changes-in-0-11-1|6 Model Support changes in 0.11.1]]
-- Later: 2024-11-15 · Ollama · [[Changes/Ollama/2024-11-15-2-model-support-changes-in-v0-4-2|2 Model Support changes in v0.4.2]]
+- Earlier: 2024-11-04 · OpenHands · [[Changes/OpenHands/2024-11-04-allow-codeact-agent-to-perform-web-browsing-by-itself-no-more-delegation-to-brow|Allow CodeAct agent to perform web browsing by itself…]]
+- Later: 2024-11-19 · Open WebUI · [[Changes/Open WebUI/2024-11-19-2-search-and-browsing-changes-in-v0-4-0|2 Search and Browsing changes in v0.4.0]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2020-05-28 · Descript · [[Changes/Descript/2020-05-28-added-ability-to-batch-delete-ignore-search-results|Added ability to batch delete/ignore search results]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

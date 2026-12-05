@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: db3c68ab424d154b19a4917a5bd77f92c66379ac875d7c0869152d8f9407ba2b
+machine_hash: c4e65fc69606395de591c3500d837400ca4079fbf360c853676f683a9df5f28a
 product: lovable
 product_name: Lovable
 record:
@@ -69,6 +69,8 @@ type: change
 # Gemini 3.7 Flash is now the default model for your app's AI features
 
 **Lovable** · 2026-08-18 · [[Themes/model-support|Model Support]] · Launch · [Official source](https://docs.lovable.dev/changelog) · from [[Releases/Lovable/lovable-2026-08-18-2026-08-18-05448a19|Lovable updates — 2026-08-18]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,13 +89,13 @@ type: change
 ## Nearby in Model Support
 
 - Earlier: 2026-08-18 · Krea · [[Changes/Krea/2026-08-18-report-open-source-model-usage-with-post-oss-usage|Report open-source model usage with POST /oss/usage]]
-- Later: 2026-08-19 · Claude Code · [[Changes/Claude Code/2026-08-19-added-anthropic-default-model-environment-variable-sets-the-model-new-sessions-s|Added ANTHROPIC_DEFAULT_MODEL environment variable]]
+- Later: 2026-08-18 · Z.ai API · [[Changes/Z.ai API/2026-08-18-stronger-coding-capabilities-glm-5-3-delivers-a-significant-improvement-in-codin|Stronger Coding Capabilities]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

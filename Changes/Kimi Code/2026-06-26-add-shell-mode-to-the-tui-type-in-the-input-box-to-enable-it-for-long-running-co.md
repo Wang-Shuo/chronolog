@@ -19,7 +19,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: a9999bf3c46ba9c1fb7f1ba6bb72055233605503df19f0c1919abf07e399b39f
+machine_hash: 456a52c5380efb9c03788b208cf16d355ba8bb2184103b388f45aaf06a3e1cbe
 product: kimi-code
 product_name: Kimi Code
 record:
@@ -77,6 +77,8 @@ type: change
 # Add shell mode to the TUI
 
 **Kimi Code** · 2026-06-26 · [[Themes/account-access|Account and Access]] · [Official source](https://github.com/MoonshotAI/kimi-code/blob/main/docs/en/release-notes/changelog.md) · from [[Releases/Kimi Code/kimi-code-2026-06-26-0-20-0-920cae87|Kimi Code 0.20.0 (2026-06-26)]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -102,13 +104,13 @@ type: change
 ## Nearby in Account and Access
 
 - Earlier: 2026-06-25 · OpenCode · [[Changes/OpenCode/2026-06-25-core-always-print-the-mcp-oauth-url-so-manual-sign-in-still-works-when-opening-t|Core Always print the MCP OAuth URL so manual sign-in still works when opening…]]
-- Later: 2026-06-26 · v0 · [[Changes/v0/2026-06-26-3-account-and-access-changes-in-platform-api-v2-mcp-chat-tools|3 Account and Access changes in Platform API v2, MCP chat tools…]]
+- Later: 2026-06-26 · Lovable · [[Changes/Lovable/2026-06-26-8-hour-session-option-for-enforced-sso|8-hour session option for enforced SSO]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

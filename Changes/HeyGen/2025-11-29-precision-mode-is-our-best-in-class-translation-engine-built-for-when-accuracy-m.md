@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: b41a425bead5b5d7bd1a72da3f5e2938e6646533b704c9c9cf63ff1289f370bd
+machine_hash: ce8883bd7c8a8a1172b4e8b561871741aaa6f0d43c75891251867d5b8049d607
 product: heygen
 product_name: HeyGen
 record:
@@ -76,6 +76,8 @@ type: change
 # Precision Mode is our best-in-class translation engine, built for when accuracy…
 
 **HeyGen** · 2025-11-29 · [[Themes/voice|Voice and Audio]] · [Official source](https://heygen.noticeable.news/publications/new-translation-engines) · from [[Releases/HeyGen/heygen-2025-11-29-https-heygen-noticeable-news-publications-new-translation-engine-fb8ee5f9|New translation engines]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -102,7 +104,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

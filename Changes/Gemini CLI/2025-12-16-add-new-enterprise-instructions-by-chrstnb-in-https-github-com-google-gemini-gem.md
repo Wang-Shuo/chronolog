@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: ce71f297a0dfcdf30c40bf824650e87b7ab95607bb5ec9011d5077361a9e9c45
+machine_hash: 9376376a81cefad09a7398754e357116b3b800784c50e99b37f27b1f0f4a73af
 product: gemini-cli
 product_name: Gemini CLI
 record:
@@ -58,6 +58,8 @@ type: change
 # Add new enterprise instructions
 
 **Gemini CLI** · 2025-12-16 · [[Themes/enterprise-admin|Enterprise and Administration]] · [Official source](https://github.com/google-gemini/gemini-cli/releases/tag/v0.21.0) · from [[Releases/Gemini CLI/gemini-cli-2025-12-16-v0-21-0-github-270848833-3e3b19fe|Release v0.21.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -89,7 +91,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
+- Earliest classified record in the tracked set (unreviewed): 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

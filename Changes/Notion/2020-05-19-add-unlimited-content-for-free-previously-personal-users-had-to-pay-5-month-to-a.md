@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: pricing
-machine_hash: 172da64fb440ffcdfe97a0f43ce184c72e127f49666d78b30f2413984e8bbfd5
+machine_hash: 964a99d1646a8c90454694b907067962b8079ec3488bebf0ffef86c775606a1a
 product: notion
 product_name: Notion
 record:
@@ -73,6 +73,8 @@ type: change
 # Add unlimited content for free 💸 Previously, personal users had to pay $5/month…
 
 **Notion** · 2020-05-19 · [[Themes/pricing-model|Pricing Model]] · Pricing · [Official source](https://www.notion.com/releases/2020-05-19) · from [[Releases/Notion/notion-2020-05-19-https-www-notion-com-releases-2020-05-19-52004e7d|Notion 2.8, now free for personal use 🤘]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -101,7 +103,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

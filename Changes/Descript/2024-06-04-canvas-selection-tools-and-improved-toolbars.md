@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: b3df3a3be5262d90ad9b1eb62b75e53cdd0ca3f679758e9643a9e7e998fe78ce
+machine_hash: 8828e355db788007d2fa5f32bd37d338f28e97aee5037211ee4ade0977f5fa7c
 product: descript
 product_name: Descript
 record:
@@ -54,11 +54,11 @@ record:
   title: Canvas selection tools and improved toolbars
   type: change
 related_changes:
-- '[[Changes/Gemini/2024-05-21-exclusive-to-gemini-advanced-data-analysis|Exclusive
-  to Gemini Advanced: Data Analysis]]'
-- '[[Changes/Descript/2024-05-22-new-labs-features|New Labs Features]]'
 - '[[Changes/Dify/2024-05-27-rag-document-segmentation-configurable-max-segmentation-tokens-length-for-rag-do|RAG
   Document Segmentation]]'
+- '[[Changes/Descript/2024-06-04-what-s-moving-where-a-high-level-overview|What’s
+  Moving Where?]]'
+- '[[Changes/Descript/2024-06-04-music|Music]]'
 source_release: '[[Releases/Descript/descript-2024-06-04-665e365f94fa1d97d3fc73dc-63f9523b|descript-2024-06-04-665e365f94fa1d97d3fc73dc-63f9523b]]'
 source_type: canny_changelog
 theme: file-data
@@ -70,6 +70,8 @@ type: change
 # Canvas selection tools and improved toolbars
 
 **Descript** · 2024-06-04 · [[Themes/file-data|Files and Data]] · Launch · [Official source](https://feedback.descript.com/changelog/descript-season-6-release-version-91) · from [[Releases/Descript/descript-2024-06-04-665e365f94fa1d97d3fc73dc-63f9523b|Descript Season 6 - Release Version 91]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -83,11 +85,11 @@ type: change
 <!-- chronolog:begin region="context" -->
 ## Also in this release
 
-- [[Changes/Descript/2024-06-04-what-s-moving-where-a-high-level-overview|What’s Moving Where?]] · Interface Experience
+- [[Changes/Descript/2024-06-04-what-s-moving-where-a-high-level-overview|What’s Moving Where?]] · Files and Data
 - [[Changes/Descript/2024-06-04-sound-good|Sound Good]] · Voice and Audio
 - [[Changes/Descript/2024-06-04-publish-to-google-drive|Publish to Google Drive]] · Collaboration
 - [[Changes/Descript/2024-06-04-introducing-underlord|Introducing Underlord]] · Interface Experience
-- [[Changes/Descript/2024-06-04-music|Music]] · Music Generation
+- [[Changes/Descript/2024-06-04-music|Music]] · Files and Data
 - [[Changes/Descript/2024-06-04-the-new-and-improved-sidebar|The new and improved sidebar]] · Interface Experience
 - [[Changes/Descript/2024-06-04-layer|Layer]] · Voice and Audio
 - [[Changes/Descript/2024-06-04-import-media-from-a-youtube-and-giphy|Import media from a YouTube and GIPHY]] · Multimodal Input
@@ -109,7 +111,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-in-document-export-there-s-a-field-where-the-user-can-add-the-number-of-seconds|Timecode offset]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-in-document-export-there-s-a-field-where-the-user-can-add-the-number-of-seconds|Timecode offset]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

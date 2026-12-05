@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 3de3fd5c89df1274637f99da155f06caa2e8918158fbfff354888ca167541bcc
+machine_hash: 977e1f4c27d599f4d48160e54131122609880d11cd8190679d54b535a00a0a95
 product: microsoft-365-copilot
 product_name: Microsoft 365 Copilot
 record:
@@ -64,6 +64,8 @@ type: change
 # Copilot Chat model selector now offers GPT-5.2 [Android, Windows, iOS, Mac…
 
 **Microsoft 365 Copilot** · 2026-01-27 · [[Themes/model-support|Model Support]] · Launch · [Official source](https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes#january-27-2026) · from [[Releases/Microsoft 365 Copilot/microsoft-365-copilot-2026-01-27-2026-01-27-d9e1a54f|Microsoft 365 Copilot updates — 2026-01-27]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -96,7 +98,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

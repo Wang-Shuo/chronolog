@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 810bec2b26db83fbeacb12c2b2ed7000ee9269da43238ec986e7c25e1138c859
+machine_hash: 2439e75fc0d3b5d28787069d3dbb77b94d1b9d829e03befa828d96ed15eebdc7
 product: runway
 product_name: Runway
 record:
@@ -45,11 +45,12 @@ record:
   title: Apps
   type: change
 related_changes:
+- '[[Changes/GitHub Copilot CLI/2025-10-10-improved-argument-input-to-mcp-servers-in-mcp-add-previously-users-had-to-use-co|Improved
+  argument input to MCP servers in /mcp add -- previously, users had to use…]]'
 - '[[Changes/ChatGPT/2025-10-13-we-re-rolling-out-two-new-ways-to-bring-slack-and-chatgpt-together-a-connector-t-be2213|Slack
   connector and app]]'
 - '[[Changes/GitHub Copilot CLI/2025-10-13-3-apps-and-integrations-changes-in-v0-0-340|3
   Apps and Integrations changes in v0.0.340]]'
-- '[[Changes/ElevenLabs/2025-10-14-sdk-releases|SDK Releases]]'
 source_release: '[[Releases/Runway/runway-2025-10-14-2025-10-14-apps-6e0a729f|runway-2025-10-14-2025-10-14-apps-6e0a729f]]'
 source_type: runway_changelog
 theme: apps-integrations
@@ -61,6 +62,8 @@ type: change
 # Apps
 
 **Runway** · 2025-10-14 · [[Themes/apps-integrations|Apps and Integrations]] · [Official source](https://runway.com/changelog) · from [[Releases/Runway/runway-2025-10-14-2025-10-14-apps-6e0a729f|Apps]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -76,14 +79,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Apps and Integrations
 
-- Earlier: 2025-10-14 · ElevenLabs · [[Changes/ElevenLabs/2025-10-14-sdk-releases|SDK Releases]]
+- Earlier: 2025-10-13 · GitHub Copilot CLI · [[Changes/GitHub Copilot CLI/2025-10-13-3-apps-and-integrations-changes-in-v0-0-340|3 Apps and Integrations changes in v0.0.340]]
 - Later: 2025-10-15 · Gemini CLI · [[Changes/Gemini CLI/2025-10-15-3-apps-and-integrations-changes-in-v0-9-0|3 Apps and Integrations changes in v0.9.0]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 9c8c7a6d192b1f117bbd74df5006e3cfa9f7b1b35a918e5b88f5f3b52d8e7059
+machine_hash: 537b8790dd4d7eb6b8f2ebda0ab5644f85a7b759be6bbfd2e9952d7458764951
 product: lm-studio
 product_name: LM Studio
 record:
@@ -62,6 +62,8 @@ type: change
 # New: Advanced speculative decoding parameters behind "All" toggle in chat sidebar
 
 **LM Studio** · 2025-03-03 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://lmstudio.ai/changelog/lmstudio/lmstudio-v0.3.11) · from [[Releases/LM Studio/lm-studio-2025-03-03-0-3-11-7ae60a0f|LM Studio 0.3.11]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -80,13 +82,13 @@ type: change
 ## Nearby in Interface Experience
 
 - Earlier: 2025-02-26 · Descript · [[Changes/Descript/2025-02-26-and-tying-all-of-these-changes-together-we-ve-added-a-new-layout-picker-https-he|And tying all of these changes together, we’ve added a new Layout…]]
-- Later: 2025-03-05 · Gamma · [[Changes/Gamma/2025-03-05-making-edits-just-got-easier-you-can-now-right-click-on-any-inline-or-accent-ima|Making edits just got easier!]]
+- Later: 2025-03-04 · AnythingLLM · [[Changes/AnythingLLM/2025-03-04-new-thinking-agent-animation-ui-by-shatfield4-in-https-github-com-mintplex-labs|New thinking/agent animation + UI]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

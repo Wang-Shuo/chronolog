@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 2c89b17a1e0bed5eccacdf8014ee425838901338a834412272ba8c265ff8ece3
+machine_hash: 16020cbbbd0a7f6996ce920aa0c7c36231e89b30019c7c2f5f363d0114bf14be
 product: raycast
 product_name: Raycast
 record:
@@ -65,6 +65,8 @@ type: change
 # Improve on-login start performance
 
 **Raycast** · 2021-08-25 · [[Themes/account-access|Account and Access]] · [Official source](https://www.raycast.com/changelog/macos-v1/1-22-0) · from [[Releases/Raycast/raycast-2021-08-25-macos-v1-1-22-0-74bc9705|Raycast macos-v1 1.22.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -78,7 +80,7 @@ type: change
 
 - [[Changes/Raycast/2021-08-25-3-developer-workflow-changes-in-raycast-macos-v1-1-22-0|3 Developer Workflow changes in Raycast macos-v1 1.22.0]] · Developer Workflow
 - [[Changes/Raycast/2021-08-25-3-interface-experience-changes-in-raycast-macos-v1-1-22-0|3 Interface Experience changes in Raycast macos-v1 1.22.0]] · Interface Experience
-- [[Changes/Raycast/2021-08-25-the-configure-command-action-panel-item-on-the-root-search-will-now-always-take|The Configure Command action panel item ( ⌘ ⇧ , ) on the root search will now always…]] · Editor Experience
+- [[Changes/Raycast/2021-08-25-the-configure-command-action-panel-item-on-the-root-search-will-now-always-take|The Configure Command action panel item ( ⌘ ⇧ , ) on the root search will now always…]] · Interface Experience
 - [[Changes/Raycast/2021-08-25-contacts-added-name-to-the-action-panel-for-more-context|Contacts: Added name to the Action Panel for more context]] · Context Window
 - [[Changes/Raycast/2021-08-25-file-search-now-prompts-for-removable-volume-access-permission-if-required-this|File search: Now prompts for "Removable Volume" access permission if required]] · Safety and Privacy
 - [[Changes/Raycast/2021-08-25-disabled-apps-and-quicklinks-will-now-be-hidden-as-expected-when-you-turn-on-the|Disabled apps and quicklinks will now be hidden as expected when you turn…]] · Apps and Integrations
@@ -95,7 +97,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

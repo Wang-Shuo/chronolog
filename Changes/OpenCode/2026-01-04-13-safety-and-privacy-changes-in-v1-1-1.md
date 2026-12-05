@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 4e1663b64a555f4f02f1240e8ac8fd1e0bee5eaba8a9bb09670fa9f48033e76c
+machine_hash: 268f06625bef9c75915fdfeddaa9a9c561e538fcddfd80d371ebe559abe66afa
 product: opencode
 product_name: OpenCode
 record:
@@ -86,6 +86,8 @@ type: change
 # 13 Safety and Privacy changes in v1.1.1
 
 **OpenCode** · 2026-01-04 · [[Themes/safety-privacy|Safety and Privacy]] · Digest · [Official source](https://opencode.ai/changelog/v1.1.1) · from [[Releases/OpenCode/opencode-2026-01-04-v1-1-1-588acaae|v1.1.1]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -146,7 +148,7 @@ Source: https://opencode.ai/changelog/v1.1.1
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

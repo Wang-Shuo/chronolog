@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: f5222300ef5412e881a2a05bc7fdf47a31cce39d163c73a9e273ec65fd23bfb5
+machine_hash: 9b6f0fb7df0c71f421dda024b4bd6143eb8ad6e9d3e61b3054d5f4910276b175
 product: aider
 product_name: Aider
 record:
@@ -55,6 +55,8 @@ type: change
 # Updated shell command prompt
 
 **Aider** · 2024-12-10 · [[Themes/agent-mode|Agent Mode]] · [Official source](https://github.com/Aider-AI/aider/releases/tag/v0.68.0) · from [[Releases/Aider/aider-2024-12-10-v0-68-0-github-190004650-ac51bb4e|Aider v0.68.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -82,7 +84,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

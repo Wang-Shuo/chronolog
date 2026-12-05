@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 99629b40644ed30358336aeaebf70f33e48acc0f16d6ad4d52a3598022d02207
+machine_hash: 8d1fbedfc43b204684175a6938c10e5da918041f86569eb2d388d1afc12a0ce9
 product: opencode
 product_name: OpenCode
 record:
@@ -59,6 +59,8 @@ type: change
 # 2 Pricing Model changes in v1.18.19
 
 **OpenCode** · 2026-08-20 · [[Themes/pricing-model|Pricing Model]] · Digest · [Official source](https://opencode.ai/changelog/v1.18.19) · from [[Releases/OpenCode/opencode-2026-08-20-v1-18-19-508fcbd5|v1.18.19]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -90,7 +92,7 @@ Source: https://opencode.ai/changelog/v1.18.19
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

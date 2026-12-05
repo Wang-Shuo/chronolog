@@ -1,24 +1,24 @@
 ---
 card_id: gemini-2024-05-23-6acdd0
 date: '2024-05-23'
-description: 'Gemini · 2024-05-23 · Enterprise and Administration: What: Available
-  today, the new Gemini Education and Gemini Education Premium add-ons give Google
-  Workspace…'
+description: 'Gemini · 2024-05-23 · Model Support: What: Available today, the new
+  Gemini Education and Gemini Education Premium add-ons give Google Workspace for
+  Education…'
 diffusion:
-  first_in_tracked: '[[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export
-    members as CSV (for Enterprise Plans) Quickly download a list of the people…]]'
+  first_in_tracked: '[[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We
+    made more improvements to the ChatGPT model!]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 1591
+  lag_days: 500
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
-  theme: enterprise-admin
+  theme: model-support
   tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 4ea1a5d16e73286b982498a3d8f388742d828f0446ad04a02165d691453a1f05
+machine_hash: 6e81df005efb1fa07191896f3f4713e8b7fc709e90b828f5e51aaa522b161348
 product: gemini
 product_name: Gemini
 record:
@@ -56,20 +56,21 @@ record:
   slug: enterprise-grade-data-protections-for-workspace-for-education-customers-is-now-a
   source_release: gemini-2024-05-23-2024-05-23-e7c92409
   source_type: gemini_changelog
-  theme: enterprise-admin
+  theme: model-support
+  theme_resolution: semantic-boundary-review-v1
   title: Enterprise-grade data protections for Workspace for Education customers is
     now…
   type: change
 related_changes:
-- "[[Changes/Open WebUI/2024-04-28-improved-admin-panel-admins-can-now-conveniently-check-users-chat-lists-and-last|\U0001F468\U0001F4BC
-  Improved Admin Panel]]"
-- "[[Changes/Open WebUI/2024-05-02-super-admin-assignment-the-first-signup-is-automatically-assigned-a-super-admin|\U0001F451
-  Super Admin Assignment]]"
-- '[[Changes/Descript/2024-05-07-new-security-tools-for-enterprise-admins|New Security
-  Tools for Enterprise Admins]]'
+- '[[Changes/Ollama/2024-05-22-5-model-support-changes-in-v0-1-39|5 Model Support
+  changes in v0.1.39]]'
+- '[[Changes/Superwhisper/2024-05-22-recordings-longer-than-30-minutes-will-now-work-with-nova-2-model|Recordings
+  longer than 30 minutes will now work with Nova 2 model]]'
+- '[[Changes/Superwhisper/2024-05-22-pro-tier-includes-gpt-4o-and-claude-sonnet|Pro
+  tier includes GPT-4o and Claude Sonnet]]'
 source_release: '[[Releases/Gemini/gemini-2024-05-23-2024-05-23-e7c92409|gemini-2024-05-23-2024-05-23-e7c92409]]'
 source_type: gemini_changelog
-theme: enterprise-admin
+theme: model-support
 title: Enterprise-grade data protections for Workspace for Education customers is
   now…
 type: change
@@ -78,7 +79,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # Enterprise-grade data protections for Workspace for Education customers is now…
 
-**Gemini** · 2024-05-23 · [[Themes/enterprise-admin|Enterprise and Administration]] · Launch · [Official source](https://gemini.google/us/release-notes/?hl=en) · from [[Releases/Gemini/gemini-2024-05-23-2024-05-23-e7c92409|Gemini updates — 2024-05-23]]
+**Gemini** · 2024-05-23 · [[Themes/model-support|Model Support]] · Launch · [Official source](https://gemini.google/us/release-notes/?hl=en) · from [[Releases/Gemini/gemini-2024-05-23-2024-05-23-e7c92409|Gemini updates — 2024-05-23]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -94,16 +97,16 @@ type: change
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Enterprise and Administration
+## Nearby in Model Support
 
-- Earlier: 2024-05-07 · Descript · [[Changes/Descript/2024-05-07-new-security-tools-for-enterprise-admins|New Security Tools for Enterprise Admins]]
-- Later: 2024-08-14 · Dify · [[Changes/Dify/2024-08-14-update-enterprise-inquiry-link-to-point-to-chatflow-by-guchenhe-in-https-github|update enterprise inquiry link to point to chatflow]]
+- Earlier: 2024-05-22 · Superwhisper · [[Changes/Superwhisper/2024-05-22-pro-tier-includes-gpt-4o-and-claude-sonnet|Pro tier includes GPT-4o and Claude Sonnet]]
+- Later: 2024-05-26 · Cursor · [[Changes/Cursor/2024-05-26-gemini-1-5-flash-is-available-in-long-context-mode|Gemini 1.5 Flash is available in long-context mode]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

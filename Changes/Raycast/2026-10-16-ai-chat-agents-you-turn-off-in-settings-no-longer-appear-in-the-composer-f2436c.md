@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: bed3bc5af3113a3b043eedf7a41ea09e63d9f55507fcd13b612ab8d0f122882d
+machine_hash: 801e56d829ee25ae0c3b8ab985841aa9075c7f83b873f8e81ae52e1f01a2dde6
 product: raycast
 product_name: Raycast
 record:
@@ -58,6 +58,8 @@ type: change
 # AI Chat : Agents you turn off in Settings no longer appear in the composer
 
 **Raycast** · 2026-10-16 · [[Themes/agent-mode|Agent Mode]] · [Official source](https://www.raycast.com/changelog/macos/2-8) · from [[Releases/Raycast/raycast-2026-10-16-macos-2-8-5f7981fc|Raycast macos 2.8]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -75,8 +77,8 @@ type: change
 - [[Changes/Raycast/2026-10-16-ai-chat-show-a-subscription-prompt-when-sending-a-message-while-signed-out-inste-343ff8|AI Chat : Show a subscription prompt when sending a message while signed out…]] · Pricing Model
 - [[Changes/Raycast/2026-10-16-ai-chat-made-mention-labels-clearer-by-distinguishing-skills-and-mcp-tools|AI Chat : Made mention labels clearer by distinguishing skills and MCP tools]] · Apps and Integrations
 - [[Changes/Raycast/2026-10-16-custom-providers-numeric-provider-api-keys-are-now-kept-exactly-as-written-and-a-5895a4|Custom Providers : Numeric provider API keys are now kept exactly as written…]] · Account and Access
-- [[Changes/Raycast/2026-10-16-this-update-is-about-speed-file-search-returns-results-up-to-6-faster-and-handle-838564|This update is about speed]] · Memory and Personalization
-- [[Changes/Raycast/2026-10-16-lighter-at-startup-raycast-uses-about-20-less-memory-at-launch-and-starts-faster|Lighter at startup : Raycast uses about 20% less memory at launch and starts faster]] · Memory and Personalization
+- [[Changes/Raycast/2026-10-16-this-update-is-about-speed-file-search-returns-results-up-to-6-faster-and-handle-838564|This update is about speed]] · Interface Experience
+- [[Changes/Raycast/2026-10-16-lighter-at-startup-raycast-uses-about-20-less-memory-at-launch-and-starts-faster|Lighter at startup : Raycast uses about 20% less memory at launch and starts faster]] · Reliability and Performance
 - [[Changes/Raycast/2026-10-16-3-interface-experience-changes-in-raycast-macos-2-8|3 Interface Experience changes in Raycast macos 2.8]] · Interface Experience
 - [[Changes/Raycast/2026-10-16-ai-chat-images-you-attach-when-using-local-models-now-stay-on-your-device-when-c-f34b5c|AI Chat : Images you attach when using local models now stay on your device…]] · Model Support
 - [[Changes/Raycast/2026-10-16-11-other-changes-in-raycast-macos-2-8|11 other changes in Raycast macos 2.8]] · Other changes
@@ -92,7 +94,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

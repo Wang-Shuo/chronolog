@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 37d1752f2b90cd9d635c5108a87e45d943222c0f228f549dc4f9346f822daf15
+machine_hash: dfa87c5c5caa9386b9839afb778d9ecd417e9ecd07b37dde5e4048c08b430609
 product: raycast
 product_name: Raycast
 record:
@@ -45,12 +45,12 @@ record:
     creating issues'
   type: change
 related_changes:
-- '[[Changes/Descript/2020-09-08-now-you-can-name-or-rename-published-pages-directly-in-the-published-pages-menu|Rename
-  Published Pages]]'
-- '[[Changes/Descript/2020-09-08-we-ve-recently-updated-our-drive-switching-view-in-the-left-hand-sidebar-of-the|Re-designed
-  Drive Switcher View]]'
 - '[[Changes/Raycast/2020-09-08-2-interface-experience-changes-in-raycast-macos-v1-0-26-3|2
   Interface Experience changes in Raycast macos-v1 0.26.3]]'
+- '[[Changes/Raycast/2020-09-16-added-escape-as-a-quick-way-to-get-to-the-root-search-from-everywhere|Added
+  ⌘ Escape as a quick way to get to the root search from everywhere]]'
+- '[[Changes/Raycast/2020-09-22-root-search-added-support-for-more-partial-search-terms-including-the-package-na|Root
+  Search: Added support for more partial search terms including the package name…]]'
 source_release: '[[Releases/Raycast/raycast-2020-09-22-macos-v1-0-28-1-c9e3e420|raycast-2020-09-22-macos-v1-0-28-1-c9e3e420]]'
 source_type: raycast_changelog
 theme: interface-experience
@@ -63,6 +63,8 @@ type: change
 # Jira: Added support for new date picker and date-time picker fields when creating issues
 
 **Raycast** · 2020-09-22 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://www.raycast.com/changelog/macos-v1/0-28-1) · from [[Releases/Raycast/raycast-2020-09-22-macos-v1-0-28-1-c9e3e420|Raycast macos-v1 0.28.1]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -76,21 +78,21 @@ type: change
 
 - [[Changes/Raycast/2020-09-22-asana|Asana]] · Mobile and Desktop
 - [[Changes/Raycast/2020-09-22-3-developer-workflow-changes-in-raycast-macos-v1-0-28-1|3 Developer Workflow changes in Raycast macos-v1 0.28.1]] · Developer Workflow
-- [[Changes/Raycast/2020-09-22-root-search-added-support-for-more-partial-search-terms-including-the-package-na|Root Search: Added support for more partial search terms including the package name…]] · Apps and Integrations
+- [[Changes/Raycast/2020-09-22-root-search-added-support-for-more-partial-search-terms-including-the-package-na|Root Search: Added support for more partial search terms including the package name…]] · Interface Experience
 - [[Changes/Raycast/2020-09-22-reminders|Reminders]] · Developer Workflow
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Interface Experience
 
-- Earlier: 2020-09-08 · Raycast · [[Changes/Raycast/2020-09-08-2-interface-experience-changes-in-raycast-macos-v1-0-26-3|2 Interface Experience changes in Raycast macos-v1 0.26.3]]
+- Earlier: 2020-09-16 · Raycast · [[Changes/Raycast/2020-09-16-added-escape-as-a-quick-way-to-get-to-the-root-search-from-everywhere|Added ⌘ Escape as a quick way to get to the root search from everywhere]]
 - Later: 2020-09-29 · Notion · [[Changes/Notion/2020-09-29-log-out-of-notion-from-all-your-devices-remotely|Log out of Notion from all your devices, remotely 📡]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

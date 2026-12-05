@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 42394223e0368320bbf85ff885abef6d21a6310e7df54129e25262d4d4388ba6
+machine_hash: 619eacb67d2fcbe76b49b471a2d2f5467fcd9e83840e7126028d3eb253826e3b
 product: midjourney
 product_name: Midjourney
 record:
@@ -62,6 +62,8 @@ type: change
 # PROMPT BAR & VIDEO
 
 **Midjourney** · 2026-10-08 · [[Themes/video-generation|Video Generation]] · Launch · [Official source](https://updates.midjourney.com/alpha-changelog-10-7-26/) · from [[Releases/Midjourney/midjourney-2026-10-08-https-updates-midjourney-com-alpha-changelog-10-7-26-cf436888|Alpha Changelog - 10/7/26]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -75,7 +77,7 @@ type: change
 
 - [[Changes/Midjourney/2026-10-08-shared-folders|SHARED FOLDERS]] · Collaboration
 - [[Changes/Midjourney/2026-10-08-thinking-mode|THINKING MODE]] · Editor Experience
-- [[Changes/Midjourney/2026-10-08-polish-bugs|POLISH & BUGS]] · Pricing Model
+- [[Changes/Midjourney/2026-10-08-polish-bugs|POLISH & BUGS]] · Interface Experience
 - [[Changes/Midjourney/2026-10-08-here-s-this-week-s-round-of-changes-on-alpha-midjourney-com-the-highlight-this-w|here's this week's round of changes on alpha.midjourney.com]] · Collaboration
 - [[Changes/Midjourney/2026-10-08-organization-improvements|ORGANIZATION IMPROVEMENTS]] · Memory and Personalization
 <!-- chronolog:end -->
@@ -90,7 +92,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-10-21 · Descript · [[Changes/Descript/2020-10-21-descript-now-supports-additional-video-editing-features-to-help-you-create-profe|Descript now supports additional video editing features to help you create…]]
+- Earliest classified record in the tracked set (unreviewed): 2020-10-21 · Descript · [[Changes/Descript/2020-10-21-descript-now-supports-additional-video-editing-features-to-help-you-create-profe|Descript now supports additional video editing features to help you create…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

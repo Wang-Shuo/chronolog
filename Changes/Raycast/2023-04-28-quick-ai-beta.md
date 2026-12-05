@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: f487253241f8f79d80ae627a09f0fd74c7b15ea5c175cdb7279f1179b0f2c89f
+machine_hash: 38a0f11e715d4976911a7bc993ec1dedc17f157509e786cf1a1843e1d03b01ce
 product: raycast
 product_name: Raycast
 record:
@@ -52,8 +52,8 @@ related_changes:
   over an error to have the AI explain it/fix it]]'
 - '[[Changes/Cursor/2023-04-16-nicer-edits-now-work-with-cmd-z|Nicer edits, now work
   with cmd-Z]]'
-- '[[Changes/Descript/2023-04-17-drawer-resizing-the-media-library-and-composition-drawers-are-now-freely-resizab|Drawer
-  resizing: The Media Library and Composition Drawers are now freely…]]'
+- '[[Changes/Synthesia/2023-04-19-you-can-now-control-the-volume-of-music-and-videos-files-in-studio|AUDIO
+  controls are here!]]'
 source_release: '[[Releases/Raycast/raycast-2023-04-28-macos-v1-1-50-0-9a5172d9|raycast-2023-04-28-macos-v1-1-50-0-9a5172d9]]'
 source_type: raycast_changelog
 theme: editor-experience
@@ -65,6 +65,8 @@ type: change
 # Quick AI Beta
 
 **Raycast** · 2023-04-28 · [[Themes/editor-experience|Editor Experience]] · Launch · [Official source](https://www.raycast.com/changelog/macos-v1/1-50-0) · from [[Releases/Raycast/raycast-2023-04-28-macos-v1-1-50-0-9a5172d9|Raycast macos-v1 1.50.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,14 +89,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Editor Experience
 
-- Earlier: 2023-04-17 · Descript · [[Changes/Descript/2023-04-17-drawer-resizing-the-media-library-and-composition-drawers-are-now-freely-resizab|Drawer resizing: The Media Library and Composition Drawers are now freely…]]
+- Earlier: 2023-04-19 · Synthesia · [[Changes/Synthesia/2023-04-19-you-can-now-control-the-volume-of-music-and-videos-files-in-studio|AUDIO controls are here!]]
 - Later: 2023-04-29 · Cursor · [[Changes/Cursor/2023-04-29-experimental-support-for-multi-file-diffs|Experimental support for multi-file diffs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

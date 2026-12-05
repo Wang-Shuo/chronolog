@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 8b427d5ea62e55c69de710550a2319c57eb3b42d78cb2ecf73a2140262a00793
+machine_hash: 7b699ef8474bbbb384ec33b9e1323c856ec0034ef83124c9f9da7be383d054f2
 product: replit
 product_name: Replit
 record:
@@ -49,10 +49,10 @@ record:
   title: Teams and Enterprise
   type: change
 related_changes:
+- '[[Changes/Open WebUI/2025-06-16-looking-for-an-enterprise-plan-https-docs-openwebui-com-enterprise-speak-with-ou|
+  Looking for an Enterprise Plan((source link)]]'
 - '[[Changes/Synthesia/2025-06-25-we-re-super-excited-to-introduce-interactivity-to-our-enterprise-customer-and-cr|Make
   your videos interactive]]'
-- '[[Changes/Devin/2025-06-26-enterprise-connected-accounts-ui|Enterprise Connected
-  Accounts UI]]'
 - '[[Changes/Replit/2025-06-27-teams-and-enterprise|Teams and Enterprise]]'
 source_release: '[[Releases/Replit/replit-2025-07-04-2025-07-04-cb49ecc5|replit-2025-07-04-2025-07-04-cb49ecc5]]'
 source_type: replit_changelog
@@ -65,6 +65,8 @@ type: change
 # Teams and Enterprise
 
 **Replit** · 2025-07-04 · [[Themes/enterprise-admin|Enterprise and Administration]] · Launch · [Official source](https://docs.replit.com/updates/2025/07/04/changelog) · from [[Releases/Replit/replit-2025-07-04-2025-07-04-cb49ecc5|Replit updates — 2025-07-04]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -94,7 +96,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
+- Earliest classified record in the tracked set (unreviewed): 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

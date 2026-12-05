@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: e8bf7fefaf0d90d808ca29067ea2d4ed640967e33cf5c42da141a7131a561a55
+machine_hash: a0150e28f72c84b0536352971f7f5b99ca3b93158ffe296ab72afc2a1458bf06
 product: openclaw
 product_name: OpenClaw
 record:
@@ -43,10 +43,10 @@ record:
     databases…
   type: change
 related_changes:
+- '[[Changes/ChatGPT/2026-10-27-you-can-learn-more-about-how-chatgpt-uses-connected-apps-here-available-to-all-c|You
+  can learn more about how ChatGPT uses connected apps here]]'
 - '[[Changes/Google Antigravity/2026-10-27-you-can-now-reopen-side-panel-tabs-you-closed-at-their-previous-position-and-scr|Reopen
   side panel tabs you closed, at their previous position and scroll point…]]'
-- '[[Changes/Microsoft 365 Copilot/2026-10-27-new-copilot-notebooks-design-in-the-microsoft-copilot-app-ios-ios-microsoft-365|New
-  Copilot Notebooks design in the Microsoft Copilot App (iOS)…]]'
 - '[[Changes/Microsoft 365 Copilot/2026-10-27-copilot-settings-in-classic-outlook-for-windows-windows-outlook|Copilot
   Settings in classic Outlook for Windows Windows (Outlook)]]'
 source_release: '[[Releases/OpenClaw/openclaw-2026-10-27-v2026-10-8-9d674f40|openclaw-2026-10-27-v2026-10-8-9d674f40]]'
@@ -60,6 +60,8 @@ type: change
 # Future macOS updates wait for the serving Gateway to exit and release its databases…
 
 **OpenClaw** · 2026-10-27 · [[Themes/mobile-desktop|Mobile and Desktop]] · [Official source](https://docs.openclaw.ai/releases/2026.10.8) · from [[Releases/OpenClaw/openclaw-2026-10-27-v2026-10-8-9d674f40|v2026.10.8]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -97,7 +99,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

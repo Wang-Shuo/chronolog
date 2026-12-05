@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: pricing
-machine_hash: bb22345fe52cb2ef70588af370351c8ef79a093fcd19ed543c8abcc1794d576b
+machine_hash: d7aeb5d069f0e2e68d5405b648da867145d3467b0ce29b92f00a96fd4c80a484
 product: runway
 product_name: Runway
 record:
@@ -80,6 +80,8 @@ type: change
 # Model Routers
 
 **Runway** · 2026-07-21 · [[Themes/pricing-model|Pricing Model]] · Pricing · [Official source](https://runway.com/changelog) · from [[Releases/Runway/runway-2026-07-21-2026-07-21-model-routers-4577d4b0|Model Routers]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -102,7 +104,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

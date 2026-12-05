@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 727cd7169ef12ff4d5ac3279fbb273df023ac226de4cdc4f2a29d9cd00ed01a9
+machine_hash: 9d1ff5cf65a8b2602842e99e613cdbcdc4dd2bada3b5c9011d49dbeee147bb12
 product: raycast
 product_name: Raycast
 record:
@@ -46,8 +46,8 @@ record:
   title: 'Window Management : Center hotkey now truly centers a window…'
   type: change
 related_changes:
-- '[[Changes/Lovable/2026-08-25-see-time-and-cost-while-lovable-works|See time and
-  cost while Lovable works]]'
+- '[[Changes/Microsoft 365 Copilot/2026-08-25-updated-copilot-notebooks-ux-web-microsoft-365-copilot|Updated
+  Copilot Notebooks UX Web (Microsoft 365 Copilot)]]'
 - '[[Changes/Microsoft 365 Copilot/2026-08-25-simplified-design-for-the-microsoft-365-copilot-app-windows-mac-web-microsoft-36|Simplified
   design for the Microsoft 365 Copilot app Windows, Mac…]]'
 - '[[Changes/Open WebUI/2026-08-25-24-interface-experience-changes-in-v0-11-1|24 Interface
@@ -63,6 +63,8 @@ type: change
 # Window Management : Center hotkey now truly centers a window…
 
 **Raycast** · 2026-08-25 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://www.raycast.com/changelog/macos/2-0) · from [[Releases/Raycast/raycast-2026-08-25-macos-2-0-84b90475|Raycast macos 2.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -78,7 +80,7 @@ type: change
 - [[Changes/Raycast/2026-08-25-2-agent-mode-changes-in-raycast-macos-2-0|2 Agent Mode changes in Raycast macos 2.0]] · Agent Mode
 - [[Changes/Raycast/2026-08-25-dictation-added-a-word-count-to-the-details-of-each-entry-in-dictation-history|Dictation : Added a word count to the details of each entry in dictation history]] · Voice and Audio
 - [[Changes/Raycast/2026-08-25-2-model-support-changes-in-raycast-macos-2-0|2 Model Support changes in Raycast macos 2.0]] · Model Support
-- [[Changes/Raycast/2026-08-25-raycast-2-0-is-out-of-beta-9d780d|Raycast 2.0 is out of Beta!]] · Voice and Audio
+- [[Changes/Raycast/2026-08-25-raycast-2-0-is-out-of-beta-9d780d|Raycast 2.0 is out of Beta!]] · Pricing Model
 - [[Changes/Raycast/2026-08-25-2-reliability-and-performance-changes-in-raycast-macos-2-0|2 Reliability and Performance changes in Raycast macos 2.0]] · Reliability and Performance
 - [[Changes/Raycast/2026-08-25-ai-improved-ocr-for-pdfs-when-retrieving-relevant-context-for-ai-conversations-c727b1|AI : Improved OCR for PDFs when retrieving relevant context for AI conversations]] · Context Window
 - [[Changes/Raycast/2026-08-25-mcp-added-loopback-oauth-redirects-so-mcp-providers-that-reject-custom-url-schem-c73eec|MCP : Added loopback OAuth redirects so MCP providers that reject custom URL…]] · Account and Access
@@ -96,7 +98,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

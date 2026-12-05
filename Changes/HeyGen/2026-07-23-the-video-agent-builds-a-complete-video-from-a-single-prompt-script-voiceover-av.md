@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: change
-machine_hash: 6eb15a836b21d970230978dfb4ca6dc311171a427563b4f51d4b82477b3cc034
+machine_hash: cb9104ac18d3a6b7a906f58dd9ade6cb3cdc7140cd661299597b0edae61a6052
 product: heygen
 product_name: HeyGen
 record:
@@ -76,6 +76,8 @@ type: change
 # The Video Agent builds a complete video from a single prompt
 
 **HeyGen** · 2026-07-23 · [[Themes/multimodal|Multimodal Input]] · [Official source](https://heygen.noticeable.news/publications/hyperframes-is-now-inside-video-agent) · from [[Releases/HeyGen/heygen-2026-07-23-https-heygen-noticeable-news-publications-hyperframes-is-now-ins-73546d6b|HyperFrames is now inside Video Agent]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -92,7 +94,7 @@ type: change
 - [[Changes/HeyGen/2026-07-23-2-agent-mode-changes-in-hyperframes-is-now-inside-video-agent|2 Agent Mode changes in HyperFrames is now inside Video Agent]] · Agent Mode
 - [[Changes/HeyGen/2026-07-23-the-agent-can-source-web-images-and-stock-or-generate-its-own-video-and-photos-a|The agent can source web images and stock, or generate its own video and photos…]] · Video Generation
 - [[Changes/HeyGen/2026-07-23-your-avatar-still-delivers-the-script-in-your-face-and-voice-no-camera-required|Your avatar still delivers the script in your face and voice, no camera required]] · Voice and Audio
-- [[Changes/HeyGen/2026-07-23-result-one-prompt-produces-a-complete-video-presenter-b-roll-captions-music-and|Result: One prompt produces a complete video: presenter, B-roll, captions, music…]] · Music Generation
+- [[Changes/HeyGen/2026-07-23-result-one-prompt-produces-a-complete-video-presenter-b-roll-captions-music-and|Result: One prompt produces a complete video: presenter, B-roll, captions, music…]] · Video Generation
 - [[Changes/HeyGen/2026-07-23-graphics-are-built-in-html-not-selected-from-preset-templates-which-makes-them-f|Graphics are built in HTML, not selected from preset templates, which makes them…]] · Other changes
 <!-- chronolog:end -->
 
@@ -106,7 +108,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

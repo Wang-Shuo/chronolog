@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 88f09cdcde8b04b2903c48039e6ea1aafc222da75a0fc3ef129b6a2eeca535d9
+machine_hash: 89c7d796dbd8c19c1cdcbed513ef82c40781ee3d4cee9babeba62809b06c4764
 product: google-antigravity
 product_name: Google Antigravity
 record:
@@ -51,6 +51,12 @@ record:
     - context
     score: 50
     theme: context-window
+  theme_review:
+    rationale: Pin and Archive commands are added to a conversation menu.
+    reviewed_on: '2026-11-10'
+    reviewer: Codex · archived-evidence semantic review
+    source_sha256: 051c0d46e625fdab884de70211f47a39832f9332713aca8ec37825041b564a15
+    theme: interface-experience
   title: The more-actions menu on conversations in the sidebar now includes Pin and
     Archive…
   type: change
@@ -72,6 +78,8 @@ type: change
 # The more-actions menu on conversations in the sidebar now includes Pin and Archive…
 
 **Google Antigravity** · 2026-10-22 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://antigravity.google/releases?tab=hub&version=2.26.0) · from [[Releases/Google Antigravity/google-antigravity-2026-10-22-rel-hub-2-26-0-335d6d26|HUB v2.26.0 — Notifications settings, docked question prompts, and conversation palette filters]]
+
+Theme classification reviewed: 2026-11-10 · Codex · archived-evidence semantic review. This is not a capability launch-date review.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -101,7 +109,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

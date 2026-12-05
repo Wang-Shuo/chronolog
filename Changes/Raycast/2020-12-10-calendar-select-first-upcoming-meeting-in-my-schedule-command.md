@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: b4df6c6b260aadd1ec23a05817bfc810d00b3f3b5cc55425ec5b23124bcd53aa
+machine_hash: a0839565bedb2642b75bc14d05ca4e1a8b585aff3373ce074f5f32ed9e8b1879
 product: raycast
 product_name: Raycast
 record:
@@ -43,7 +43,8 @@ record:
   title: 'Calendar: Select first upcoming meeting in My Schedule command'
   type: change
 related_changes:
-- '[[Changes/Raycast/2020-10-16-dashboards|Dashboards]]'
+- '[[Changes/Raycast/2020-10-07-github-check-re-run-and-cancel-workflow-runs|GitHub:
+  Check, re-run and cancel workflow runs]]'
 - '[[Changes/Raycast/2020-10-27-zoom|Zoom]]'
 - "[[Changes/Notion/2020-11-19-automate-user-and-group-provisioning-with-notion-s-scim-api|Automate
   user and group provisioning with Notion's SCIM API \U0001F501]]"
@@ -58,6 +59,8 @@ type: change
 # Calendar: Select first upcoming meeting in My Schedule command
 
 **Raycast** · 2020-12-10 · [[Themes/automation-scheduling|Automation and Scheduling]] · [Official source](https://www.raycast.com/changelog/macos-v1/1-4-0) · from [[Releases/Raycast/raycast-2020-12-10-macos-v1-1-4-0-fd682369|Raycast macos-v1 1.4.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -70,7 +73,7 @@ type: change
 ## Also in this release
 
 - [[Changes/Raycast/2020-12-10-performance-general-improvements-to-make-the-app-snappier|Performance : General improvements to make the app snappier]] · Reliability and Performance
-- [[Changes/Raycast/2020-12-10-root-search-results-with-aliases-set-are-downranked-when-the-alias-is-not-matche|Root Search : Results with aliases set are downranked when the alias is not matched]] · Search and Browsing
+- [[Changes/Raycast/2020-12-10-root-search-results-with-aliases-set-are-downranked-when-the-alias-is-not-matche|Root Search : Results with aliases set are downranked when the alias is not matched]] · Interface Experience
 - [[Changes/Raycast/2020-12-10-shortcuts-you-can-now-assign-aliases-and-hotkeys-to-apps-and-system-preferences|Shortcuts: You can now assign aliases and hotkeys to apps and system preferences]] · Apps and Integrations
 - [[Changes/Raycast/2020-12-10-3-other-changes-in-raycast-macos-v1-1-4-0|3 other changes in Raycast macos-v1 1.4.0]] · Other changes
 <!-- chronolog:end -->
@@ -85,7 +88,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-change-gain-with-volume-automation|Change gain, with volume automation]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-change-gain-with-volume-automation|Change gain, with volume automation]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

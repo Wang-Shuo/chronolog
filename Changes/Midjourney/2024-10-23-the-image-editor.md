@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 7c845a50532da909ce54786fd110bf62617a202befb2b3ef8a8584d400201010
+machine_hash: 86310319c33b1ca2526db2c480259e35905aee11a517c1295ee43283a0bad411
 product: midjourney
 product_name: Midjourney
 record:
@@ -84,6 +84,8 @@ type: change
 # The image editor
 
 **Midjourney** · 2024-10-23 · [[Themes/editor-experience|Editor Experience]] · Launch · [Official source](https://updates.midjourney.com/external-image-editor/) · from [[Releases/Midjourney/midjourney-2024-10-23-https-updates-midjourney-com-external-image-editor-08e65064|External Image Editor]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -122,7 +124,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

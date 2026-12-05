@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 8295efa73465dc6d19770dcbaad7e468556fd8574ab540d258b49b57be017a97
+machine_hash: ca677ef6174fdf873f23d14918940478a4eb7bc5ab6c5206c9ab3fd93df00d87
 product: descript
 product_name: Descript
 record:
@@ -73,6 +73,8 @@ type: change
 # Text-to-AI Video
 
 **Descript** · 2025-04-08 · [[Themes/video-generation|Video Generation]] · Launch · [Official source](https://feedback.descript.com/changelog/release-version-112) · from [[Releases/Descript/descript-2025-04-08-67f566b464be60e217c949ee-140ce254|Release Version 112]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -102,7 +104,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-10-21 · Descript · [[Changes/Descript/2020-10-21-descript-now-supports-additional-video-editing-features-to-help-you-create-profe|Descript now supports additional video editing features to help you create…]]
+- Earliest classified record in the tracked set (unreviewed): 2020-10-21 · Descript · [[Changes/Descript/2020-10-21-descript-now-supports-additional-video-editing-features-to-help-you-create-profe|Descript now supports additional video editing features to help you create…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

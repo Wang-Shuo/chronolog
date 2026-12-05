@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: e9a5febd4ede02234ce9d085fc883de5989522c15c6eb3d880ed343da2ab4358
+machine_hash: 9f22fa88625cd5e1e8fa35b6cddf8f1f793ca28ec15234b157b575d28f5beca5
 product: chatgpt
 product_name: ChatGPT
 record:
@@ -65,6 +65,8 @@ type: change
 # Dropbox connector for deep research for Plus/Pro/Team
 
 **ChatGPT** · 2025-05-15 · [[Themes/search-browsing|Search and Browsing]] · [Official source](https://help.openai.com/en/articles/6825453-chatgpt-release-notes#dropbox-connector-for-deep-research-for-plusproteam) · from [[Releases/ChatGPT/chatgpt-2025-05-15-dropbox-connector-for-deep-research-for-plus-pro-team-25e1576a|Dropbox connector for deep research for Plus/Pro/Team]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,7 +89,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-05-28 · Descript · [[Changes/Descript/2020-05-28-added-ability-to-batch-delete-ignore-search-results|Added ability to batch delete/ignore search results]]
+- Earliest classified record in the tracked set (unreviewed): 2020-05-28 · Descript · [[Changes/Descript/2020-05-28-added-ability-to-batch-delete-ignore-search-results|Added ability to batch delete/ignore search results]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

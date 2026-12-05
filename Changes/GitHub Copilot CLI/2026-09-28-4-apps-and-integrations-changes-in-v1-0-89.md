@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: f15a43bf29b578d1034ad4d118dd030ff7bcd3e05c19c8cae89912641a45bb5c
+machine_hash: 3532d35bc94781a90332f24ccc6a2601627d695af83391f6fc23d0ac21e67fe6
 product: github-copilot-cli
 product_name: GitHub Copilot CLI
 record:
@@ -51,11 +51,12 @@ record:
   title: 4 Apps and Integrations changes in v1.0.89
   type: change
 related_changes:
+- '[[Changes/Replit/2026-09-25-create-replit-apps-through-muse|Create Replit apps
+  through Muse]]'
 - '[[Changes/Claude Code/2026-09-28-8-apps-and-integrations-changes-in-v2-1-284|8
   Apps and Integrations changes in v2.1.284]]'
 - '[[Changes/Codex CLI/2026-09-28-13-apps-and-integrations-changes-in-rust-v0-158-0|13
   Apps and Integrations changes in rust-v0.158.0]]'
-- '[[Changes/ElevenLabs/2026-09-28-sdk-releases|SDK releases]]'
 source_release: '[[Releases/GitHub Copilot CLI/github-copilot-cli-2026-09-28-v1-0-89-github-398551718-87b48178|github-copilot-cli-2026-09-28-v1-0-89-github-398551718-87b48178]]'
 source_type: github_releases
 theme: apps-integrations
@@ -67,6 +68,8 @@ type: change
 # 4 Apps and Integrations changes in v1.0.89
 
 **GitHub Copilot CLI** · 2026-09-28 · [[Themes/apps-integrations|Apps and Integrations]] · Digest · [Official source](https://github.com/github/copilot-cli/releases/tag/v1.0.89) · from [[Releases/GitHub Copilot CLI/github-copilot-cli-2026-09-28-v1-0-89-github-398551718-87b48178|1.0.89]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -100,14 +103,14 @@ Source: https://github.com/github/copilot-cli/releases/tag/v1.0.89
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Apps and Integrations
 
-- Earlier: 2026-09-28 · ElevenLabs · [[Changes/ElevenLabs/2026-09-28-sdk-releases|SDK releases]]
+- Earlier: 2026-09-28 · Codex CLI · [[Changes/Codex CLI/2026-09-28-13-apps-and-integrations-changes-in-rust-v0-158-0|13 Apps and Integrations changes in rust-v0.158.0]]
 - Later: 2026-09-28 · Google Antigravity · [[Changes/Google Antigravity/2026-09-28-manage-install-plugins-in-agy|Manage & Install plugins in AGY]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: f957e15d7c7f0201ca003f77f61b834d406248bfa8243899ca9b7fc5bde7d8ff
+machine_hash: aaaaa026020a49fc8241ea32281ffc70c873f406c17d75a9348c9f28d12f6f5d
 product: anythingllm
 product_name: AnythingLLM
 record:
@@ -59,6 +59,8 @@ type: change
 # 2 Files and Data changes in v1.4.0
 
 **AnythingLLM** · 2025-01-29 · [[Themes/file-data|Files and Data]] · Digest · [Official source](https://github.com/Mintplex-Labs/anything-llm/releases/tag/v1.4.0) · from [[Releases/AnythingLLM/anythingllm-2025-01-29-v1-4-0-github-197475018-328adb20|AnythingLLM 1.4.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -74,7 +76,7 @@ Source: https://github.com/Mintplex-Labs/anything-llm/releases/tag/v1.4.0
 <!-- chronolog:begin region="context" -->
 ## Also in this release
 
-- [[Changes/AnythingLLM/2025-01-29-breakout-latex-plugin-for-delims-by-timothycarambat-in-https-github-com-mintplex|breakout latex plugin for delims]] · Apps and Integrations
+- [[Changes/AnythingLLM/2025-01-29-breakout-latex-plugin-for-delims-by-timothycarambat-in-https-github-com-mintplex|breakout latex plugin for delims]] · Developer Workflow
 - [[Changes/AnythingLLM/2025-01-29-add-vector-search-api-endpoint-by-timothycarambat-in-https-github-com-mintplex-l|Add vector search API endpoint]] · Search and Browsing
 - [[Changes/AnythingLLM/2025-01-29-audio-file-validations-by-shatfield4-in-https-github-com-mintplex-labs-anything|Audio file validations]] · Voice and Audio
 - [[Changes/AnythingLLM/2025-01-29-2-reliability-and-performance-changes-in-v1-4-0|2 Reliability and Performance changes in v1.4.0]] · Reliability and Performance
@@ -95,7 +97,7 @@ Source: https://github.com/Mintplex-Labs/anything-llm/releases/tag/v1.4.0
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-in-document-export-there-s-a-field-where-the-user-can-add-the-number-of-seconds|Timecode offset]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-in-document-export-there-s-a-field-where-the-user-can-add-the-number-of-seconds|Timecode offset]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

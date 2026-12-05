@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 4726f9b2e7d8cdbe8302b2505ae782dd54e8c939e1df9745a18c5d9ce34e4d44
+machine_hash: 273ae32c4e45fba9c0f899184330679293193a6e521dfb683c38571364e91a1a
 product: opencode
 product_name: OpenCode
 record:
@@ -58,6 +58,8 @@ type: change
 # Core Add input limit for compaction
 
 **OpenCode** · 2026-01-15 · [[Themes/context-window|Context Window]] · [Official source](https://opencode.ai/changelog/v1.1.23) · from [[Releases/OpenCode/opencode-2026-01-15-v1-1-23-b45da901|v1.1.23]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -89,7 +91,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

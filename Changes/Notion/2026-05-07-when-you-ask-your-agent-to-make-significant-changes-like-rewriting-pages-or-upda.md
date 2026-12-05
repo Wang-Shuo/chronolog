@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: change
-machine_hash: fc7f325a17b93f9efee5fe8a374859bbcc595ce53a08b6dbc1620361e57ef298
+machine_hash: 9664d9d1881f8ce0eb2f62a29d359b2b9f408119b27b1cdf341413d778465af0
 product: notion
 product_name: Notion
 record:
@@ -66,6 +66,8 @@ type: change
 # Plan Mode
 
 **Notion** · 2026-05-07 · [[Themes/agent-mode|Agent Mode]] · [Official source](https://www.notion.com/releases/2026-05-07) · from [[Releases/Notion/notion-2026-05-07-https-www-notion-com-releases-2026-05-07-1db2f2f4|Plan Mode]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -88,7 +90,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

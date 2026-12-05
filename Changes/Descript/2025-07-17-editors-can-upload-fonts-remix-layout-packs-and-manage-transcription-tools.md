@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: e7e1cd6b4090f16add12480b48da4a5be6ac515e46e8573b4f6654d254c7459e
+machine_hash: 6673de7c626a00055f7c3687c3528a60547bc75bee28ddce8e95c93ca67cdaf7
 product: descript
 product_name: Descript
 record:
@@ -60,6 +60,8 @@ type: change
 # **Editors** can upload fonts, remix layout packs, and manage transcription tools
 
 **Descript** · 2025-07-17 · [[Themes/voice|Voice and Audio]] · [Official source](https://feedback.descript.com/changelog/announcingbrand-studio-and-layout-remixing) · from [[Releases/Descript/descript-2025-07-17-68791ed11d4d86d77022ab4c-f89d5f43| Announcing—Brand studio, and layout remixing]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -90,7 +92,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

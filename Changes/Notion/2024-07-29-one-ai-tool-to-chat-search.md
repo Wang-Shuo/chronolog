@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 9c46858aff2d40c5dbcb2f089c48e0d3bebf08406489e48f8c00e8f0ce7e8487
+machine_hash: 4cc7b7709c26ab4cd97b9eb2eea2b867c68e660a3730c4f49599c94fb7bef5a1
 product: notion
 product_name: Notion
 record:
@@ -66,6 +66,8 @@ type: change
 # One AI tool to chat & search
 
 **Notion** · 2024-07-29 · [[Themes/model-support|Model Support]] · Launch · [Official source](https://www.notion.com/releases/2024-07-29) · from [[Releases/Notion/notion-2024-07-29-https-www-notion-com-releases-2024-07-29-6cd461d8|Notion 2.43: Suggested edits + new Notion AI features]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -94,7 +96,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

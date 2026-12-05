@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: b7ca2db58147793b04e24699e39e400a5c95578290770a1991700c67e559b8d2
+machine_hash: 79c4baf405ad14e83c8febd77059656a1c2792e01ae080f3ca100dd8576688a4
 product: granola
 product_name: Granola
 record:
@@ -81,6 +81,8 @@ type: change
 # Introducing Granola MCP
 
 **Granola** · 2026-02-04 · [[Themes/meeting-notes|Meeting Notes]] · Launch · [Official source](https://www.granola.ai/blog/granola-mcp) · from [[Releases/Granola/granola-2026-02-04-https-www-granola-ai-blog-granola-mcp-0d8b3ba3|Introducing Granola MCP]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -103,7 +105,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2021-06-29 · Notion · [[Changes/Notion/2021-06-29-embed-sketch-designs-excalidraw-drawings-framer-prototypes|Embed Sketch designs, Excalidraw drawings & Framer prototypes]]
+- Earliest classified record in the tracked set (unreviewed): 2021-06-29 · Notion · [[Changes/Notion/2021-06-29-embed-sketch-designs-excalidraw-drawings-framer-prototypes|Embed Sketch designs, Excalidraw drawings & Framer prototypes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

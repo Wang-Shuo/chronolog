@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: f82fdf87f22a9c8066835f6a05cff10c6ea76e698f322dc92d383d56fb6a02af
+machine_hash: b45d8e2d5551d6aab0a69fe736b5bb5c3fcb6025eb61108f48a9b95b524d32f3
 product: notion
 product_name: Notion
 record:
@@ -71,6 +71,8 @@ type: change
 # 2-step verification (a.k.a
 
 **Notion** · 2023-04-27 · [[Themes/safety-privacy|Safety and Privacy]] · Launch · [Official source](https://www.notion.com/releases/2023-04-27) · from [[Releases/Notion/notion-2023-04-27-https-www-notion-com-releases-2023-04-27-8f30da0c|Notion 2.23: Slack integration 2.0 + wiki page verification]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -98,7 +100,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

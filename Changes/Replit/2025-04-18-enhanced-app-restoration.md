@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: ccf0010536a09fc9cb0c4b10b40db9bde2776e3385fda6a309148641a1e1506d
+machine_hash: 62ebdf6315e90a8d70062b4f9aa6bc96ca41aba56d126e3c1a98d9abf0a07b61
 product: replit
 product_name: Replit
 record:
@@ -63,6 +63,8 @@ type: change
 # Enhanced app restoration
 
 **Replit** · 2025-04-18 · [[Themes/enterprise-admin|Enterprise and Administration]] · Launch · [Official source](https://docs.replit.com/updates/2025/04/18/changelog) · from [[Releases/Replit/replit-2025-04-18-2025-04-18-24c8e895|Replit updates — 2025-04-18]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -93,7 +95,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
+- Earliest classified record in the tracked set (unreviewed): 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

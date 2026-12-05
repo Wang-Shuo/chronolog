@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: launch
-machine_hash: 052a9b7a0db5e62ebe8c95130465b2e1986fb77c3fff03373745104bead555bf
+machine_hash: 706b7d82f98f81eb9c4343319f06a30649a26a8f7275e323d9d8f2fa31d00b5d
 product: replit
 product_name: Replit
 record:
@@ -54,12 +54,12 @@ record:
   title: Per-user spend limits for Enterprise workspaces
   type: change
 related_changes:
+- '[[Changes/Dify/2026-05-12-2-enterprise-and-administration-changes-in-1-14-1|2 Enterprise
+  and Administration changes in 1.14.1]]'
 - '[[Changes/Claude Code/2026-05-13-added-anthropic-workspace-id-environment-variable-for-workload-identity-federati|Added
   ANTHROPIC_WORKSPACE_ID environment variable for workload identity federation]]'
 - '[[Changes/Devin/2026-05-13-enterprise-member-invite-acknowledgement|Enterprise
   Member Invite Acknowledgement]]'
-- '[[Changes/Replit/2026-05-15-buy-enterprise-online-with-automated-sso-setup|Buy
-  Enterprise online with automated SSO setup]]'
 source_release: '[[Releases/Replit/replit-2026-05-15-2026-05-15-d142aa2e|replit-2026-05-15-2026-05-15-d142aa2e]]'
 source_type: replit_changelog
 theme: enterprise-admin
@@ -71,6 +71,8 @@ type: change
 # Per-user spend limits for Enterprise workspaces
 
 **Replit** · 2026-05-15 · [[Themes/enterprise-admin|Enterprise and Administration]] · Launch · [Official source](https://docs.replit.com/updates/2026/05/15/changelog) · from [[Releases/Replit/replit-2026-05-15-2026-05-15-d142aa2e|Replit updates — 2026-05-15]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -82,13 +84,12 @@ type: change
 <!-- chronolog:begin region="context" -->
 ## Also in this release
 
-- [[Changes/Replit/2026-05-15-buy-enterprise-online-with-automated-sso-setup|Buy Enterprise online with automated SSO setup]] · Enterprise and Administration
+- [[Changes/Replit/2026-05-15-buy-enterprise-online-with-automated-sso-setup|Buy Enterprise online with automated SSO setup]] · Pricing Model
 - [[Changes/Replit/2026-05-15-export-canvas-frames-as-pngs|Export Canvas frames as PNGs]] · Files and Data
 - [[Changes/Replit/2026-05-15-teams-and-enterprise|Teams and Enterprise]] · Enterprise and Administration
 - [[Changes/Replit/2026-05-15-integrations|Integrations]] · Apps and Integrations
 - [[Changes/Replit/2026-05-15-nine-new-connectors-ready-to-use-out-of-the-box|Nine new connectors ready to use out of the box]] · Apps and Integrations
 - [[Changes/Replit/2026-05-15-four-new-mcp-servers-in-the-directory|Four new MCP servers in the directory]] · Apps and Integrations
-- [[Changes/Replit/2026-05-15-agent|Agent]] · Agent Mode
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
@@ -101,7 +102,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
+- Earliest classified record in the tracked set (unreviewed): 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

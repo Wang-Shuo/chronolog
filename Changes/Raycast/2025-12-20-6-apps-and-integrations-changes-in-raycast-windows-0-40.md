@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 19deeefb60e6cbe184563980b7349e565a6e2f3a55e9bcdae5e9f667236ca683
+machine_hash: 9fc1515e373a7cb4fd2ea1b498558bddd3841fbc3ee5f6a1fcf81c101072c47e
 product: raycast
 product_name: Raycast
 record:
@@ -71,6 +71,8 @@ type: change
 # 6 Apps and Integrations changes in Raycast windows 0.40
 
 **Raycast** · 2025-12-20 · [[Themes/apps-integrations|Apps and Integrations]] · Digest · [Official source](https://www.raycast.com/changelog/windows/0-40) · from [[Releases/Raycast/raycast-2025-12-20-windows-0-40-c3b56258|Raycast windows 0.40]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -109,7 +111,7 @@ Source: https://www.raycast.com/changelog/windows/0-40
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

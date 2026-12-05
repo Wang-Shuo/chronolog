@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 03234996a5546735c480204a559e84c192316b7336d7f8a443df9e7706017d9d
+machine_hash: 7ddaa506813e07aebebcb43ed237abff5208d0462b3b8dc0f7e9a877516e8530
 product: open-webui
 product_name: Open WebUI
 record:
@@ -108,10 +108,10 @@ record:
   title: 12 Editor Experience changes in v0.11.1
   type: change
 related_changes:
+- '[[Changes/Dify/2026-08-25-4-editor-experience-changes-in-1-17-0|4 Editor Experience
+  changes in 1.17.0]]'
 - '[[Changes/Microsoft 365 Copilot/2026-08-25-viva-engage-private-content-in-microsoft-365-copilot-web-microsoft-365-copilot|Viva
   Engage private content in Microsoft 365 Copilot Web (Microsoft 365 Copilot)]]'
-- '[[Changes/Microsoft 365 Copilot/2026-08-25-updated-copilot-notebooks-ux-web-microsoft-365-copilot|Updated
-  Copilot Notebooks UX Web (Microsoft 365 Copilot)]]'
 - '[[Changes/Microsoft 365 Copilot/2026-08-25-unified-web-and-work-chat-experience-with-dedicated-work-iq-button-windows-web-m|Unified
   web and work chat experience with dedicated Work IQ button Windows…]]'
 source_release: '[[Releases/Open WebUI/open-webui-2026-08-25-v0-11-1-github-376725636-ce7e3a4c|open-webui-2026-08-25-v0-11-1-github-376725636-ce7e3a4c]]'
@@ -125,6 +125,8 @@ type: change
 # 12 Editor Experience changes in v0.11.1
 
 **Open WebUI** · 2026-08-25 · [[Themes/editor-experience|Editor Experience]] · Digest · [Official source](https://github.com/open-webui/open-webui/releases/tag/v0.11.1) · from [[Releases/Open WebUI/open-webui-2026-08-25-v0-11-1-github-376725636-ce7e3a4c|v0.11.1]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -194,7 +196,7 @@ Source: https://github.com/open-webui/open-webui/releases/tag/v0.11.1
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

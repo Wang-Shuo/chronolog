@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: f73eead6bef53e712aa57e4e78075da4d693888fc591d64b70b3c8bacc63ea10
+machine_hash: c7376d06dd90b4c37d1b708dd321b328d7a4a505b2a8d599712d677e7fc53a7b
 product: aider
 product_name: Aider
 record:
@@ -58,6 +58,8 @@ type: change
 # Improved performance of `--lint` on all dirty files in repo
 
 **Aider** · 2024-07-31 · [[Themes/reliability-performance|Reliability and Performance]] · [Official source](https://github.com/Aider-AI/aider/releases/tag/v0.47.0) · from [[Releases/Aider/aider-2024-07-31-v0-47-0-github-168059187-28da6242|Aider v0.47.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,7 +89,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

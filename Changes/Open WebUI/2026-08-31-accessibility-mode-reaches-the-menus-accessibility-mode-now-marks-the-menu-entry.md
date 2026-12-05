@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 752881fc43100bd24aaacc3011311ec01c59624a02b39200013f94116e9ba189
+machine_hash: 8cb309cd90f5d01f489e600f43aa1204396b95c74843c2099950923a6c8e18c2
 product: open-webui
 product_name: Open WebUI
 record:
@@ -83,6 +83,8 @@ type: change
 # ♿ **Accessibility mode reaches the menus.** Accessibility mode now marks the menu…
 
 **Open WebUI** · 2026-08-31 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://github.com/open-webui/open-webui/releases/tag/v0.11.3) · from [[Releases/Open WebUI/open-webui-2026-08-31-v0-11-3-github-379836180-c794db18|v0.11.3]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -111,7 +113,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: d6dfbd1c4ac2e2d21fef4b56e003d4aaa66d0b375f373f04c7aa847e5c60c5eb
+machine_hash: ea94c5cd2c0ad92e6b642e521dcbcdffd2c6ba905cd70afea173ef4b1f6ddf42
 product: suno
 product_name: Suno
 record:
@@ -77,6 +77,8 @@ type: change
 # Studio just leveled up
 
 **Suno** · 2026-02-16 · [[Themes/reliability-performance|Reliability and Performance]] · [Official source](https://suno.com/release-notes/studio-just-leveled-up) · from [[Releases/Suno/suno-2026-02-16-e-studio-just-leveled-up-c0c060ef|Studio just leveled up]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -99,7 +101,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

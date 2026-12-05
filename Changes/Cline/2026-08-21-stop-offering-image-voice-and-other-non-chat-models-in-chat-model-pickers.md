@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: aa0a44be3c929d8e5b66cd3afd5cdaae3af444489a2f9a0957c8cd522f936a83
+machine_hash: 88873ebfae83167adf9dc1044e141a74054c6d576d05e8cc811968bb7a9c2fc6
 product: cline
 product_name: Cline
 record:
@@ -71,6 +71,8 @@ type: change
 # Stop offering image, voice, and other non-chat models in chat model pickers
 
 **Cline** · 2026-08-21 · [[Themes/voice|Voice and Audio]] · [Official source](https://github.com/cline/cline/releases/tag/v4.1.11) · from [[Releases/Cline/cline-2026-08-21-v4-1-11-github-374187578-938b5fa5|v4.1.11]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -95,13 +97,13 @@ type: change
 ## Nearby in Voice and Audio
 
 - Earlier: 2026-08-21 · Claude Code · [[Changes/Claude Code/2026-08-21-alpine-musl-builds-native-image-paste-clipboard-and-audio-capture-add-ons-now-lo|Alpine/musl builds: native image paste, clipboard, and audio-capture add-ons now…]]
-- Later: 2026-08-24 · ElevenLabs · [[Changes/ElevenLabs/2026-08-24-python-sdk|Python SDK]]
+- Later: 2026-08-21 · Wispr Flow · [[Changes/Wispr Flow/2026-08-21-dictate-through-any-mic-including-virtual-ones-desktop|Dictate Through Any Mic, Including Virtual Ones (Desktop)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

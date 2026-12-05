@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: d7bf8a0b698caf3b217d63e7bd209dbbfcbd5bb195dd2c0a21ddfda4e1316bc8
+machine_hash: fbf931ad39cfb9213bcc676fe909aff5749f4c78d7b6d5f0b35a546b3080d9d1
 product: descript
 product_name: Descript
 record:
@@ -47,8 +47,8 @@ record:
   title: Blazing fast publishing
   type: change
 related_changes:
-- '[[Changes/Raycast/2021-09-23-new-applications-now-appear-faster-in-the-root-search|New
-  applications now appear faster in the root search]]'
+- '[[Changes/Notion/2021-09-21-pages-with-large-images-now-load-faster-on-mobile|Pages
+  with large images now load faster on mobile]]'
 - '[[Changes/Raycast/2021-11-30-improved-actionpanel-updating-performance|Improved
   ActionPanel updating performance]]'
 - '[[Changes/Raycast/2022-01-12-performance-significantly-increased-startup-speed-for-those-with-links-on-the-ap|Performance:
@@ -64,6 +64,8 @@ type: change
 # Blazing fast publishing
 
 **Descript** · 2022-01-26 · [[Themes/reliability-performance|Reliability and Performance]] · Launch · [Official source](https://feedback.descript.com/changelog/version-31-release) · from [[Releases/Descript/descript-2022-01-26-6390c9e04a4a0d64fa56499c-ee4e1bb1|Version 31 Release]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -91,7 +93,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

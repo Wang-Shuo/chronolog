@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: f91d3fbba4339833608f501c38ad26e9d7d1f415e9168f3abb8f8df9f0384335
+machine_hash: 1e6bdaf6ee0d84f3e45d7fd0cb86b50b10b6dfe25956dc9af1536674756283eb
 product: claude-code
 product_name: Claude Code
 record:
@@ -44,11 +44,12 @@ record:
   title: Improved the context-limit error to say when auto-compact is off and point…
   type: change
 related_changes:
+- '[[Changes/Claude Code/2026-08-14-improved-apps-gateway-error-forwarding-400-413-errors-from-vertex-foundry-and-cl|Improved
+  apps gateway error forwarding]]'
+- '[[Changes/v0/2026-08-14-redesigned-the-sidebar-resize-it-to-a-width-that-persists-across-sessions-chats|Redesigned
+  the sidebar]]'
 - '[[Changes/Claude Code/2026-08-17-2-context-window-changes-in-v2-1-234|2 Context
   Window changes in v2.1.234]]'
-- '[[Changes/Lovable/2026-08-17-improved-validation-for-attachment-uploads|Improved
-  validation for attachment uploads]]'
-- '[[Changes/Lovable/2026-08-17-improved-image-viewer|Improved image viewer]]'
 source_release: '[[Releases/Claude Code/claude-code-2026-08-18-v2-1-235-github-372521030-3c3fae7f|claude-code-2026-08-18-v2-1-235-github-372521030-3c3fae7f]]'
 source_type: github_releases
 theme: context-window
@@ -60,6 +61,8 @@ type: change
 # Improved the context-limit error to say when auto-compact is off and point…
 
 **Claude Code** · 2026-08-18 · [[Themes/context-window|Context Window]] · [Official source](https://github.com/anthropics/claude-code/releases/tag/v2.1.235) · from [[Releases/Claude Code/claude-code-2026-08-18-v2-1-235-github-372521030-3c3fae7f|v2.1.235]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -80,14 +83,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Context Window
 
-- Earlier: 2026-08-17 · Lovable · [[Changes/Lovable/2026-08-17-improved-image-viewer|Improved image viewer]]
+- Earlier: 2026-08-17 · Claude Code · [[Changes/Claude Code/2026-08-17-2-context-window-changes-in-v2-1-234|2 Context Window changes in v2.1.234]]
 - Later: 2026-08-18 · Codex CLI · [[Changes/Codex CLI/2026-08-18-13-context-window-changes-in-rust-v0-148-0|13 Context Window changes in rust-v0.148.0]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

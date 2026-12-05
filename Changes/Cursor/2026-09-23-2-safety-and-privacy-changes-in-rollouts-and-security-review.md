@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: d94c2a1acf33f2fd8207f2773c5ce9ba3ec0019da5c027d822725ce8bcaf94e7
+machine_hash: 0c8a664d86c72067ced66e7b178a0a1fa954503326aa793980f7ffa4753f4ab8
 product: cursor
 product_name: Cursor
 record:
@@ -65,6 +65,8 @@ type: change
 # 2 Safety and Privacy changes in Rollouts and Security Review
 
 **Cursor** · 2026-09-23 · [[Themes/safety-privacy|Safety and Privacy]] · Digest · [Official source](https://cursor.com/changelog/rollouts-and-security-reviewer) · from [[Releases/Cursor/cursor-2026-09-23-rollouts-and-security-review-https-cursor-com-changelog-rollouts-b860a5fb|Rollouts and Security Review]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -83,7 +85,7 @@ Source: https://cursor.com/changelog/rollouts-and-security-reviewer
 - [[Changes/Cursor/2026-09-23-integrations|Integrations]] · Apps and Integrations
 - [[Changes/Cursor/2026-09-23-rollouts|Rollouts]] · Developer Workflow
 - [[Changes/Cursor/2026-09-23-today-we-re-launching-two-cursor-bots-for-the-last-mile-of-shipping-code-rollout-af394f|Cursor launches two Cursor bots for the last mile of shipping code]] · Safety and Privacy
-- [[Changes/Cursor/2026-09-23-team-rules|Team rules]] · Collaboration
+- [[Changes/Cursor/2026-09-23-team-rules|Team rules]] · Safety and Privacy
 - [[Changes/Cursor/2026-09-23-security-review|Security Review]] · Safety and Privacy
 - [[Changes/Cursor/2026-09-23-findings|Findings]] · Safety and Privacy
 - [[Changes/Cursor/2026-09-23-when-rollouts-detects-a-regression-it-names-the-change-it-suspects-and-notifies|When Rollouts detects a regression, it names the change it suspects and notifies…]] · Agent Mode
@@ -102,7 +104,7 @@ Source: https://cursor.com/changelog/rollouts-and-security-reviewer
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

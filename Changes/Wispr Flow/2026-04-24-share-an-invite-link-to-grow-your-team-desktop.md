@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: b25a5fc67d5a8eea385265549cbb3ac82c11080674f4960e8fa600493f4c7de2
+machine_hash: c82998bdf1988ab27bf756c8f30861d16f35c07a7cc1dd9ee07ef840dfaa6f6b
 product: wispr-flow
 product_name: Wispr Flow
 record:
@@ -62,6 +62,8 @@ type: change
 # Share an invite link to grow your team (Desktop)
 
 **Wispr Flow** · 2026-04-24 · [[Themes/enterprise-admin|Enterprise and Administration]] · Launch · [Official source](https://wisprflow.ai/whats-new#april-2026) · from [[Releases/Wispr Flow/wispr-flow-2026-04-24-2026-04-24-4062672c|Wispr Flow updates — 2026-04-24]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -76,13 +78,13 @@ type: change
 - [[Changes/Wispr Flow/2026-04-24-less-bubble-more-screen-android|Less bubble, more screen (Android)]] · Mobile and Desktop
 - [[Changes/Wispr Flow/2026-04-24-reliability-improvements-android|Reliability improvements (Android)]] · Mobile and Desktop
 - [[Changes/Wispr Flow/2026-04-24-quick-dictation-to-notes-shortcut-ios|Quick Dictation to Notes shortcut (iOS)]] · Voice and Audio
-- [[Changes/Wispr Flow/2026-04-24-reliability-improvements-desktop|Reliability improvements (Desktop)]] · Mobile and Desktop
-- [[Changes/Wispr Flow/2026-04-24-control-how-your-transcripts-are-stored-desktop|Control how your transcripts are stored (Desktop)]] · Mobile and Desktop
+- [[Changes/Wispr Flow/2026-04-24-reliability-improvements-desktop|Reliability improvements (Desktop)]] · Account and Access
+- [[Changes/Wispr Flow/2026-04-24-control-how-your-transcripts-are-stored-desktop|Control how your transcripts are stored (Desktop)]] · Safety and Privacy
 - [[Changes/Wispr Flow/2026-04-24-cleaner-notification-tray-android|Cleaner notification tray (Android)]] · Mobile and Desktop
 - [[Changes/Wispr Flow/2026-04-24-copy-button-after-dictation-android|Copy button after dictation (Android)]] · Voice and Audio
 - [[Changes/Wispr Flow/2026-04-24-adjustable-bubble-opacity-android|Adjustable bubble opacity (Android)]] · Mobile and Desktop
-- [[Changes/Wispr Flow/2026-04-24-insights-see-how-you-use-flow-desktop|Insights: see how you use Flow (Desktop)]] · Mobile and Desktop
-- [[Changes/Wispr Flow/2026-04-24-auto-cleanup-choose-how-much-flow-edits-for-you-desktop|Auto Cleanup: choose how much Flow edits for you (Desktop)]] · Mobile and Desktop
+- [[Changes/Wispr Flow/2026-04-24-insights-see-how-you-use-flow-desktop|Insights: see how you use Flow (Desktop)]] · Voice and Audio
+- [[Changes/Wispr Flow/2026-04-24-auto-cleanup-choose-how-much-flow-edits-for-you-desktop|Auto Cleanup: choose how much Flow edits for you (Desktop)]] · Voice and Audio
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
@@ -95,7 +97,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
+- Earliest classified record in the tracked set (unreviewed): 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 20d217bfa111a045b223d1d50144024156c977bdf0edc4cc7595e82849ebe986
+machine_hash: 8d3e5f64087fb28f05346e795131f5531abcd4ba8dacbc143328964ee70b9fd6
 product: replit
 product_name: Replit
 record:
@@ -64,6 +64,8 @@ type: change
 # Connectors admin management
 
 **Replit** · 2025-10-03 · [[Themes/apps-integrations|Apps and Integrations]] · Launch · [Official source](https://docs.replit.com/updates/2025/10/03/changelog) · from [[Releases/Replit/replit-2025-10-03-2025-10-03-65f6bedb|Replit updates — 2025-10-03]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,13 +88,13 @@ type: change
 ## Nearby in Apps and Integrations
 
 - Earlier: 2025-10-03 · Codex CLI · [[Changes/Codex CLI/2025-10-03-17-apps-and-integrations-changes-in-rust-v0-44-0|17 Apps and Integrations changes in rust-v0.44.0]]
-- Later: 2025-10-06 · Lovable · [[Changes/Lovable/2025-10-06-turn-your-files-into-apps|Turn your files into apps]]
+- Later: 2025-10-06 · Lovable · [[Changes/Lovable/2025-10-06-stripe-integration|Stripe integration]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

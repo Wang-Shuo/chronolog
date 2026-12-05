@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: ca14ec57ef66195c45325827bfd4da63cc38a2dc48d580e162f31bbc9fc4d4cc
+machine_hash: c6708c88fe6d0ee3e8ad826168a0d21dbe40914b150f4b94809a60a34d129f9e
 product: claude-code
 product_name: Claude Code
 record:
@@ -43,8 +43,8 @@ record:
   title: Changed plan mode to hide the "clear context" option by default…
   type: change
 related_changes:
-- '[[Changes/GitHub Copilot CLI/2026-03-17-add-subagentstart-hook-that-fires-when-a-subagent-is-spawned-with-support-for-in|Add
-  subagentStart hook that fires when a subagent is spawned, with support…]]'
+- '[[Changes/Dify/2026-03-17-9-context-window-changes-in-1-13-1|9 Context Window changes
+  in 1.13.1]]'
 - '[[Changes/Cline/2026-03-19-respect-user-configured-context-window-in-litellm-getmodel|Respect
   user-configured context window in LiteLLM getModel()]]'
 - '[[Changes/Codex CLI/2026-03-19-14829-stack-3-4-add-current-thread-context-to-realtime-startup-aibrahim-oai|♯14829
@@ -60,6 +60,8 @@ type: change
 # Changed plan mode to hide the "clear context" option by default…
 
 **Claude Code** · 2026-03-20 · [[Themes/context-window|Context Window]] · [Official source](https://github.com/anthropics/claude-code/releases/tag/v2.1.81) · from [[Releases/Claude Code/claude-code-2026-03-20-v2-1-81-github-299621655-10d2d4fe|v2.1.81]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,7 +89,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

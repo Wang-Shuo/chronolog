@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: d90f3ece8351f123c8fe998be0b1a6a09758fa7e7cc88028fb4275c78b33abcb
+machine_hash: 902ce2eb614c0a889ccdbeb1122d04f5e7a50bae7b8b80b9be2ece5c8b447455
 product: lm-studio
 product_name: LM Studio
 record:
@@ -58,6 +58,8 @@ type: change
 # 2 Model Support changes in LM Studio 0.4.20
 
 **LM Studio** · 2026-07-22 · [[Themes/model-support|Model Support]] · Digest · [Official source](https://lmstudio.ai/changelog/lmstudio/lmstudio-v0.4.20) · from [[Releases/LM Studio/lm-studio-2026-07-22-0-4-20-1f7c6979|LM Studio 0.4.20]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,7 +88,7 @@ Source: https://lmstudio.ai/changelog/lmstudio/lmstudio-v0.4.20
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

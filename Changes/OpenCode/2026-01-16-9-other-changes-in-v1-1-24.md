@@ -7,7 +7,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 162f63d56973aca19913089105b0fb0deb6eec7f24753fb65cb57452cd87ed16
+machine_hash: 704544c148c22a0afe411629dfdaf83b6972293a601b75cc0d1ee45fdf35d6b0
 product: opencode
 product_name: OpenCode
 record:
@@ -87,13 +87,13 @@ Source: https://opencode.ai/changelog/v1.1.24
 <!-- chronolog:begin region="context" -->
 ## Also in this release
 
-- [[Changes/OpenCode/2026-01-16-3-agent-mode-changes-in-v1-1-24|3 Agent Mode changes in v1.1.24]] · Agent Mode
 - [[Changes/OpenCode/2026-01-16-17-mobile-and-desktop-changes-in-v1-1-24|17 Mobile and Desktop changes in v1.1.24]] · Mobile and Desktop
 - [[Changes/OpenCode/2026-01-16-3-apps-and-integrations-changes-in-v1-1-24|3 Apps and Integrations changes in v1.1.24]] · Apps and Integrations
 - [[Changes/OpenCode/2026-01-16-6-interface-experience-changes-in-v1-1-24|6 Interface Experience changes in v1.1.24]] · Interface Experience
 - [[Changes/OpenCode/2026-01-16-4-developer-workflow-changes-in-v1-1-24|4 Developer Workflow changes in v1.1.24]] · Developer Workflow
 - [[Changes/OpenCode/2026-01-16-2-model-support-changes-in-v1-1-24|2 Model Support changes in v1.1.24]] · Model Support
 - [[Changes/OpenCode/2026-01-16-core-add-oauth-redirect-uri-configuration-for-mcp-servers|Core Add OAuth redirect URI configuration for MCP servers]] · Account and Access
+- [[Changes/OpenCode/2026-01-16-3-agent-mode-changes-in-v1-1-24|3 other changes in v1.1.24]] · Other changes
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->

@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: policy
-machine_hash: d4f2f7eb8a5267260c4ecea8f4cf4f0ef83d557e3b256e1e93b49c2be238b496
+machine_hash: abd162ab19e2ade65dff96a159daebbbfc663b0b231a6da7f524abc7fc8021c5
 product: open-webui
 product_name: Open WebUI
 record:
@@ -74,6 +74,8 @@ type: change
 # **🔍 DuckDuckGo Rate Limit Fix**
 
 **Open WebUI** · 2024-11-19 · [[Themes/reliability-performance|Reliability and Performance]] · Policy · [Official source](https://github.com/open-webui/open-webui/releases/tag/v0.4.0) · from [[Releases/Open WebUI/open-webui-2024-11-19-v0-4-0-github-186297307-d3ef790f|v0.4.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -110,7 +112,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

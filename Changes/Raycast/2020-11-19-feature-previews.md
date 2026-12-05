@@ -1,23 +1,24 @@
 ---
 card_id: raycast-2020-11-19-39d162
 date: '2020-11-19'
-description: 'Raycast · 2020-11-19 · Editor Experience: We added a new tab to the
+description: 'Raycast · 2020-11-19 · Interface Experience: We added a new tab to the
   preferences to try out features and changes before they become officially part of
-  the app…'
+  the…'
 diffusion:
-  first_in_tracked: '[[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]'
+  first_in_tracked: '[[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed
+    Sidebar]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 739
+  lag_days: 585
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
-  theme: editor-experience
+  theme: interface-experience
   tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 2c6f34f4f8a1fc38fdc97ea428ac59d09f94b3180dbb21f82d8833752d493d05
+machine_hash: 1be2e818be175a11c69b5895d3345459fe56adacc846e35e8936eaadfaa8ef54
 product: raycast
 product_name: Raycast
 record:
@@ -49,19 +50,20 @@ record:
   slug: feature-previews
   source_release: raycast-2020-11-19-macos-v1-1-2-0-98d3e3c5
   source_type: raycast_changelog
-  theme: editor-experience
+  theme: interface-experience
+  theme_resolution: semantic-boundary-review-v1
   title: Feature Previews
   type: change
 related_changes:
-- '[[Changes/Descript/2020-05-06-published-tab-shows-all-published-pages-by-default|"Published"
-  tab shows all published pages by default]]'
-- '[[Changes/Descript/2020-11-10-we-ve-made-it-so-that-you-can-now-single-click-to-edit-a-file-name-in-the-media|Single-click
-  to edit filenames]]'
-- '[[Changes/Raycast/2020-11-11-preferences-we-ve-added-a-new-shiny-about-tab|Preferences:
-  We’ve added a new shiny About tab]]'
+- "[[Changes/Notion/2020-11-11-show-backlinks-in-a-popup-or-hide-them|Show backlinks
+  in a popup, or hide them \U0001F5EF️]]"
+- '[[Changes/Raycast/2020-11-11-2-interface-experience-changes-in-raycast-macos-v1-1-1-0|2
+  Interface Experience changes in Raycast macos-v1 1.1.0]]'
+- '[[Changes/Notion/2020-11-19-added-a-duplicate-button-to-the-menu-for-pages-within-databases-it-s-now-possibl|Added
+  a Duplicate button to the ••• menu for pages within databases]]'
 source_release: '[[Releases/Raycast/raycast-2020-11-19-macos-v1-1-2-0-98d3e3c5|raycast-2020-11-19-macos-v1-1-2-0-98d3e3c5]]'
 source_type: raycast_changelog
-theme: editor-experience
+theme: interface-experience
 title: Feature Previews
 type: change
 ---
@@ -69,7 +71,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # Feature Previews
 
-**Raycast** · 2020-11-19 · [[Themes/editor-experience|Editor Experience]] · Launch · [Official source](https://www.raycast.com/changelog/macos-v1/1-2-0) · from [[Releases/Raycast/raycast-2020-11-19-macos-v1-1-2-0-98d3e3c5|Raycast macos-v1 1.2.0]]
+**Raycast** · 2020-11-19 · [[Themes/interface-experience|Interface Experience]] · Launch · [Official source](https://www.raycast.com/changelog/macos-v1/1-2-0) · from [[Releases/Raycast/raycast-2020-11-19-macos-v1-1-2-0-98d3e3c5|Raycast macos-v1 1.2.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -94,16 +98,16 @@ type: change
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Editor Experience
+## Nearby in Interface Experience
 
-- Earlier: 2020-11-11 · Raycast · [[Changes/Raycast/2020-11-11-preferences-we-ve-added-a-new-shiny-about-tab|Preferences: We’ve added a new shiny About tab]]
-- Later: 2020-12-17 · Descript · [[Changes/Descript/2020-12-17-previously-descript-only-corrected-capitalization-and-punctuation-while-making-e|Auto-correct capitalization and punctuation while editing]]
+- Earlier: 2020-11-19 · Notion · [[Changes/Notion/2020-11-19-added-a-duplicate-button-to-the-menu-for-pages-within-databases-it-s-now-possibl|Added a Duplicate button to the ••• menu for pages within databases]]
+- Later: 2020-11-24 · Notion · [[Changes/Notion/2020-11-24-new-widgets-for-ios-14|New widgets for iOS 14 📌]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

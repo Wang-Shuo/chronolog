@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: fb1f1c6e4a71a09d328ba2bd5d79644e65a925e7ebebdf0a3f91a5f312d24109
+machine_hash: cae3647370eb5145ade759d5c766a3f9fcde6081b613eec5588366ef52b486fd
 product: descript
 product_name: Descript
 record:
@@ -67,6 +67,8 @@ type: change
 # Regenerate with Sequences
 
 **Descript** · 2024-08-14 · [[Themes/multimodal|Multimodal Input]] · Launch · [Official source](https://feedback.descript.com/changelog/descript-season-7-release-version-96) · from [[Releases/Descript/descript-2024-08-14-66bbbc3d5113288e1d0cca63-f6dbdde9|Descript Season 7 - Release Version 96]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -82,8 +84,8 @@ type: change
 - [[Changes/Descript/2024-08-14-edit-for-clarity-now-more-or-less-intense|Edit for clarity now more (or less) intense]] · Editor Experience
 - [[Changes/Descript/2024-08-14-the-title-field-has-been-added-back-to-compositions-so-you-can-update-the-title|The Title field has been added back to Compositions so you can update the title…]] · Interface Experience
 - [[Changes/Descript/2024-08-14-import-from-zoom|Import from Zoom]] · Editor Experience
-- [[Changes/Descript/2024-08-14-ai-usage-monitoring-in-settings|AI Usage monitoring in Settings]] · Pricing Model
-- [[Changes/Descript/2024-08-14-flatten-tracks-on-web-and-desktop-preview|Flatten Tracks on Web and Desktop preview]] · Mobile and Desktop
+- [[Changes/Descript/2024-08-14-ai-usage-monitoring-in-settings|AI Usage monitoring in Settings]] · Interface Experience
+- [[Changes/Descript/2024-08-14-flatten-tracks-on-web-and-desktop-preview|Flatten Tracks on Web and Desktop preview]] · Reliability and Performance
 - [[Changes/Descript/2024-08-14-we-ve-added-vp9-to-the-list-of-unsupported-https-help-descript-com-hc-en-us-arti|Descript adds VP9 to the list…]] · Multimodal Input
 - [[Changes/Descript/2024-08-14-3-other-changes-in-descript-season-7-release-version-96|3 other changes in Descript Season 7 - Release Version 96]] · Other changes
 <!-- chronolog:end -->
@@ -98,7 +100,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

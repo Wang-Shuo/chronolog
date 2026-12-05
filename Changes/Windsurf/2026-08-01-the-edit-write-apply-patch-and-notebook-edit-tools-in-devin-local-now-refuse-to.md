@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 7fa70efd772343fd0b4354b935428e54198d4e230ef2c0728aa5473e393f057c
+machine_hash: 9f5420956a45ad16aa2f77be1d4fee3ae00c7f3caa92e06efebcabc3d3a7d048
 product: windsurf
 product_name: Windsurf
 record:
@@ -62,6 +62,8 @@ type: change
 # The `edit`, `write`, `apply_patch`, and `notebook_edit` tools in Devin Local now…
 
 **Windsurf** · 2026-08-01 · [[Themes/editor-experience|Editor Experience]] · [Official source](https://docs.devin.ai/desktop/changelog#v3-6-27) · from [[Releases/Windsurf/windsurf-2026-08-01-v3-6-27-9624899b|v3.6.27]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,7 +88,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

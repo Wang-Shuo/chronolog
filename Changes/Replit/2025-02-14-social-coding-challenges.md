@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: pricing
-machine_hash: a3f2a3f284c713b2be299f10a95112120dead8f089b4583a4e336b30f31615a2
+machine_hash: d35dafff243e6f8e03d066d86becacacf6c2f8ca1e3a47613427347fa2541c52
 product: replit
 product_name: Replit
 record:
@@ -64,6 +64,8 @@ type: change
 # Social coding challenges
 
 **Replit** · 2025-02-14 · [[Themes/pricing-model|Pricing Model]] · Pricing · [Official source](https://docs.replit.com/updates/2025/02/14/changelog) · from [[Releases/Replit/replit-2025-02-14-2025-02-14-179ef4c1|Replit updates — 2025-02-14]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -79,7 +81,7 @@ type: change
 <!-- chronolog:begin region="context" -->
 ## Also in this release
 
-- [[Changes/Replit/2025-02-14-mobile-development|Mobile development]] · Mobile and Desktop
+- [[Changes/Replit/2025-02-14-mobile-development|Mobile development]] · Developer Workflow
 - [[Changes/Replit/2025-02-14-object-storage|Object Storage]] · Reliability and Performance
 - [[Changes/Replit/2025-02-14-agent-updates|Agent updates]] · Agent Mode
 <!-- chronolog:end -->
@@ -94,7 +96,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

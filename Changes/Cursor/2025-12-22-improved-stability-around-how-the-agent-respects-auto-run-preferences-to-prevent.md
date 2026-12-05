@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: change
-machine_hash: 9e3c77ce850f8d504fa45880080bbd5af8bc7c53353c18e4118985d02b3ec83e
+machine_hash: d006e5b820ee6e880ec34183ae9276da660cbb57188c7fa1ef5ea8ddc018136c
 product: cursor
 product_name: Cursor
 record:
@@ -75,6 +75,8 @@ type: change
 # Improved stability around how the agent respects auto-run preferences to prevent…
 
 **Cursor** · 2025-12-22 · [[Themes/safety-privacy|Safety and Privacy]] · [Official source](https://cursor.com/changelog/2-3) · from [[Releases/Cursor/cursor-2025-12-22-2-3-https-cursor-com-changelog-2-3-fe418465|Layout Customization and Stability Improvements]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -106,7 +108,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

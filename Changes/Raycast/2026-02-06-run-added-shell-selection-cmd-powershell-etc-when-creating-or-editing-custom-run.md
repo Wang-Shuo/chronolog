@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 796cf74891465bcd91494f9bc09c9f359d6959fb1f95b5e125f317380eb16b69
+machine_hash: fe28293bccdcb52f888888b7007c28f756dd2a7f8a5fa3df451eb49d33f9da98
 product: raycast
 product_name: Raycast
 record:
@@ -45,12 +45,12 @@ record:
     custom…'
   type: change
 related_changes:
-- '[[Changes/Lovable/2026-02-05-reorder-folders-in-the-dashboard-sidebar-via-drag-and-drop-with-support-for-nest|Reorder
-  folders in the dashboard sidebar via drag and drop, with support for nesting…]]'
 - '[[Changes/OpenCode/2026-02-05-desktop-safety-triangle-for-sidebar-hover-to-prevent-menu-from-closing|Desktop
   Safety triangle for sidebar hover to prevent menu from closing]]'
 - '[[Changes/Claude Code/2026-02-06-2-interface-experience-changes-in-v2-1-33|2 Interface
   Experience changes in v2.1.33]]'
+- '[[Changes/Devin/2026-02-06-enterprise-organization-selection|Enterprise Organization
+  Selection]]'
 source_release: '[[Releases/Raycast/raycast-2026-02-06-windows-0-44-aeeec19a|raycast-2026-02-06-windows-0-44-aeeec19a]]'
 source_type: raycast_changelog
 theme: interface-experience
@@ -63,6 +63,8 @@ type: change
 # Run : Added shell selection (CMD, PowerShell, etc.) when creating or editing custom…
 
 **Raycast** · 2026-02-06 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://www.raycast.com/changelog/windows/0-44) · from [[Releases/Raycast/raycast-2026-02-06-windows-0-44-aeeec19a|Raycast windows 0.44]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -82,14 +84,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Interface Experience
 
-- Earlier: 2026-02-06 · Claude Code · [[Changes/Claude Code/2026-02-06-2-interface-experience-changes-in-v2-1-33|2 Interface Experience changes in v2.1.33]]
+- Earlier: 2026-02-06 · Devin · [[Changes/Devin/2026-02-06-enterprise-organization-selection|Enterprise Organization Selection]]
 - Later: 2026-02-09 · ElevenLabs · [[Changes/ElevenLabs/2026-02-09-user-interface|User Interface]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

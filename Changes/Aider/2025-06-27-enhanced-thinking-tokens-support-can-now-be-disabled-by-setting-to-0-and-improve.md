@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 0dc16bae6bb66a052889c8f8940396e408f754f9b3fe414dc2ac224ff7abc8a3
+machine_hash: f1771a166b0d53690af68e0d9627dfff558e4d162dba902c7fa1e98a0953479e
 product: aider
 product_name: Aider
 record:
@@ -61,6 +61,8 @@ type: change
 # Enhanced thinking tokens support
 
 **Aider** · 2025-06-27 · [[Themes/context-window|Context Window]] · [Official source](https://github.com/Aider-AI/aider/releases/tag/v0.85.0) · from [[Releases/Aider/aider-2025-06-27-v0-85-0-github-228491827-20a4ecc7|Aider v0.85.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -72,7 +74,7 @@ type: change
 <!-- chronolog:begin region="context" -->
 ## Also in this release
 
-- [[Changes/Aider/2025-06-27-improved-github-copilot-token-handling-with-better-validation-and-error-messages|Improved GitHub Copilot token handling with better validation and error messages…]] · Editor Experience
+- [[Changes/Aider/2025-06-27-improved-github-copilot-token-handling-with-better-validation-and-error-messages|Improved GitHub Copilot token handling with better validation and error messages…]] · Account and Access
 - [[Changes/Aider/2025-06-27-2-interface-experience-changes-in-v0-85-0|2 Interface Experience changes in v0.85.0]] · Interface Experience
 - [[Changes/Aider/2025-06-27-5-model-support-changes-in-v0-85-0|5 Model Support changes in v0.85.0]] · Model Support
 - [[Changes/Aider/2025-06-27-3-developer-workflow-changes-in-v0-85-0|3 Developer Workflow changes in v0.85.0]] · Developer Workflow
@@ -91,7 +93,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

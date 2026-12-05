@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: fc866d5364c58aafb0e6c7b38877afe27b82e0f5a12e1e4ad742c133ca7977d0
+machine_hash: c7728536247b2f0592ec01055fd3361dff4ee2ef25bb5ab0aa25c52fb5374fc7
 product: gemini-cli
 product_name: Gemini CLI
 record:
@@ -80,6 +80,8 @@ type: change
 # 12 Apps and Integrations changes in v0.1.13
 
 **Gemini CLI** · 2025-07-19 · [[Themes/apps-integrations|Apps and Integrations]] · Digest · [Official source](https://github.com/google-gemini/gemini-cli/releases/tag/v0.1.13) · from [[Releases/Gemini CLI/gemini-cli-2025-07-19-v0-1-13-github-233708271-319aa8dd|Release v0.1.13]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -121,11 +123,11 @@ Source: https://github.com/google-gemini/gemini-cli/releases/tag/v0.1.13
 - [[Changes/Gemini CLI/2025-07-19-12-developer-workflow-changes-in-v0-1-13|12 Developer Workflow changes in v0.1.13]] · Developer Workflow
 - [[Changes/Gemini CLI/2025-07-19-4-model-support-changes-in-v0-1-13|4 Model Support changes in v0.1.13]] · Model Support
 - [[Changes/Gemini CLI/2025-07-19-migrate-privacy-to-new-architecture-by-abhipatel12-in-https-github-com-google-ge|Migrate /privacy to new architecture]] · Safety and Privacy
-- [[Changes/Gemini CLI/2025-07-19-2-context-window-changes-in-v0-1-13|2 Context Window changes in v0.1.13]] · Context Window
 - [[Changes/Gemini CLI/2025-07-19-3-agent-mode-changes-in-v0-1-13|3 Agent Mode changes in v0.1.13]] · Agent Mode
 - [[Changes/Gemini CLI/2025-07-19-add-numbers-to-selection-list-by-miguelsolorio-in-https-github-com-google-gemini|Add numbers to selection list]] · Interface Experience
 - [[Changes/Gemini CLI/2025-07-19-3-account-and-access-changes-in-v0-1-13|3 Account and Access changes in v0.1.13]] · Account and Access
 - [[Changes/Gemini CLI/2025-07-19-27-other-changes-in-v0-1-13|27 other changes in v0.1.13]] · Other changes
+- [[Changes/Gemini CLI/2025-07-19-2-context-window-changes-in-v0-1-13|2 other changes in v0.1.13]] · Other changes
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
@@ -138,7 +140,7 @@ Source: https://github.com/google-gemini/gemini-cli/releases/tag/v0.1.13
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

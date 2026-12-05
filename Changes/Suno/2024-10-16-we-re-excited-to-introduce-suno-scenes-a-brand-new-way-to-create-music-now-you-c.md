@@ -5,10 +5,10 @@ description: 'Suno · 2024-10-16 · Music Generation: We’re excited to introdu
   Scenes, a brand new way to create music. Now, you can turn your photos and videos
   into…'
 diffusion:
-  first_in_tracked: '[[Changes/Descript/2019-12-18-makes-it-easier-to-work-with-music-at-the-top-of-a-composition|Drag
-    pinned tracks into negative time -]]'
+  first_in_tracked: '[[Changes/Descript/2022-06-02-replace-script-track|Replace script
+    track]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 1764
+  lag_days: 867
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 7a4698c1b69fe3c535c94a5589184dc104497e1cf28a9ff9f60df01fbef5a940
+machine_hash: eac3e6b02b7cb072c1012700f34dfb11d1e7593ab5000a20576fe1f4a24e0620
 product: suno
 product_name: Suno
 record:
@@ -80,6 +80,8 @@ type: change
 # Suno introduces Suno Scenes, a brand new way to create music
 
 **Suno** · 2024-10-16 · [[Themes/music-generation|Music Generation]] · Launch · [Official source](https://suno.com/release-notes/introducing-suno-scenes) · from [[Releases/Suno/suno-2024-10-16-e-introducing-suno-scenes-b3e24cfc|Introducing Suno Scenes! 📸]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -106,7 +108,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-12-18 · Descript · [[Changes/Descript/2019-12-18-makes-it-easier-to-work-with-music-at-the-top-of-a-composition|Drag pinned tracks into negative time -]]
+- Earliest classified record in the tracked set (unreviewed): 2022-06-02 · Descript · [[Changes/Descript/2022-06-02-replace-script-track|Replace script track]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

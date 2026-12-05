@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 37e8d4db66a047d02621353c42771565b4989d9afadfa824febf49308e3d2ca5
+machine_hash: add3fd2142978795fd7c100fefff87cacc7a50cc3574f18225f67efaff0b129f
 product: kimi-code
 product_name: Kimi Code
 record:
@@ -65,6 +65,8 @@ type: change
 # Keep `kimi -p` runs alive after a turn ends while a goal is still active or a cron…
 
 **Kimi Code** · 2026-07-12 · [[Themes/automation-scheduling|Automation and Scheduling]] · [Official source](https://github.com/MoonshotAI/kimi-code/blob/main/docs/en/release-notes/changelog.md) · from [[Releases/Kimi Code/kimi-code-2026-07-12-0-23-6-0f24ae91|Kimi Code 0.23.6 (2026-07-12)]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -94,7 +96,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-change-gain-with-volume-automation|Change gain, with volume automation]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-change-gain-with-volume-automation|Change gain, with volume automation]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

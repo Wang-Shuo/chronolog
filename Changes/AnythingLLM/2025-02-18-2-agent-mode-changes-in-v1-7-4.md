@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 68edc7c22051f7302027dc1966bf28b4dd5c1bb27fef9dbb4c14319532decd54
+machine_hash: 318c8aae64ce67a894931e2a008118f1e353769fd7104f846d28b91719a99995
 product: anythingllm
 product_name: AnythingLLM
 record:
@@ -57,6 +57,8 @@ type: change
 # 2 Agent Mode changes in v1.7.4
 
 **AnythingLLM** · 2025-02-18 · [[Themes/agent-mode|Agent Mode]] · Digest · [Official source](https://github.com/Mintplex-Labs/anything-llm/releases/tag/v1.7.4) · from [[Releases/AnythingLLM/anythingllm-2025-02-18-v1-7-4-github-200811614-89a8707d|AnythingLLM v1.7.4 & the No-code Agent skill builder!]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,13 +88,13 @@ Source: https://github.com/Mintplex-Labs/anything-llm/releases/tag/v1.7.4
 ## Nearby in Agent Mode
 
 - Earlier: 2025-02-17 · ElevenLabs · [[Changes/ElevenLabs/2025-02-17-api|API]]
-- Later: 2025-02-19 · Cursor · [[Changes/Cursor/2025-02-19-agent-is-ready-agent-is-now-the-default-mode-bringing-a-more-powerful-and-unifie|Agent is ready: Agent is now the default mode, bringing a more powerful and unified…]]
+- Later: 2025-02-19 · Cursor · [[Changes/Cursor/2025-02-19-ui-refresh-phase-one-of-a-fresh-coat-of-paint-with-new-default-cursor-themes-des|UI refresh: Phase one of a fresh coat of paint with new default Cursor themes…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

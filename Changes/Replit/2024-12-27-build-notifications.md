@@ -1,23 +1,23 @@
 ---
 card_id: replit-2024-12-27-13115d
 date: '2024-12-27'
-description: 'Replit · 2024-12-27 · Voice and Audio: Agent now sends you notifications
+description: 'Replit · 2024-12-27 · Interface Experience: Agent now sends you notifications
   when it''s done working—listen for the audio notification.'
 diffusion:
-  first_in_tracked: '[[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support
-    for Inline Notes]]'
+  first_in_tracked: '[[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed
+    Sidebar]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 2363
+  lag_days: 2084
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
-  theme: voice
+  theme: interface-experience
   tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: launch
-machine_hash: 926d83227252df71650237e45b798179fbd4d6f66450f86a2a1a106a73208438
+machine_hash: 49333050f7f78c953f5492d095d6952e417e1edb8dce31401b3ac7c332948391
 product: replit
 product_name: Replit
 record:
@@ -43,29 +43,19 @@ record:
   slug: build-notifications
   source_release: replit-2024-12-27-2024-12-27-e5c636ef
   source_type: replit_changelog
-  theme: voice
-  theme_matches:
-  - matched_terms:
-    - agent
-    score: 50
-    theme: agent-mode
-  - matched_terms:
-    - audio
-    score: 50
-    theme: voice
-  theme_resolution: manual-semantic-rule-v1
+  theme: interface-experience
+  theme_resolution: semantic-boundary-review-v1
   title: Build notifications
   type: change
 related_changes:
-- '[[Changes/Dify/2024-12-16-now-video-audio-and-pdf-file-previews-are-accessible-right-within-the-chat-simpl|Now,
-  video, audio, and PDF file previews are accessible right within the chat…]]'
-- '[[Changes/Synthesia/2024-12-17-ten-small-ui-updates-that-make-everyday-editing-smoother-from-a-more-precise-col|10
-  improvements and fixes based on your feedback]]'
-- "[[Changes/Open WebUI/2024-12-27-text-to-speech-error-fixed-the-missing-argument-in-eleven-labs-get-available-voi|\U0001F399️
-  Text-to-Speech Error]]"
+- '[[Changes/Descript/2024-12-13-when-you-re-ready-to-swap-in-your-final-content-just-select-the-placeholder-laye|When
+  you’re ready to swap in your final content, just select the Placeholder layer…]]'
+- '[[Changes/Devin/2024-12-24-more-options-to-customize-devin|More options to customize
+  Devin]]'
+- '[[Changes/Aider/2024-12-26-https-aider-chat-history-html|(source link)]]'
 source_release: '[[Releases/Replit/replit-2024-12-27-2024-12-27-e5c636ef|replit-2024-12-27-2024-12-27-e5c636ef]]'
 source_type: replit_changelog
-theme: voice
+theme: interface-experience
 title: Build notifications
 type: change
 ---
@@ -73,7 +63,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # Build notifications
 
-**Replit** · 2024-12-27 · [[Themes/voice|Voice and Audio]] · Launch · [Official source](https://docs.replit.com/updates/2024/12/27/changelog) · from [[Releases/Replit/replit-2024-12-27-2024-12-27-e5c636ef|Replit updates — 2024-12-27]]
+**Replit** · 2024-12-27 · [[Themes/interface-experience|Interface Experience]] · Launch · [Official source](https://docs.replit.com/updates/2024/12/27/changelog) · from [[Releases/Replit/replit-2024-12-27-2024-12-27-e5c636ef|Replit updates — 2024-12-27]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -89,23 +81,23 @@ type: change
 
 - [[Changes/Replit/2024-12-27-integrations|Integrations]] · Apps and Integrations
 - [[Changes/Replit/2024-12-27-agent-improvements|Agent improvements]] · Agent Mode
-- [[Changes/Replit/2024-12-27-replit-teams-updates|Replit Teams updates]] · Collaboration
+- [[Changes/Replit/2024-12-27-replit-teams-updates|Replit Teams updates]] · Mobile and Desktop
 - [[Changes/Replit/2024-12-27-database-polish|Database polish]] · Agent Mode
 - [[Changes/Replit/2024-12-27-teams-and-enterprise|Teams and Enterprise]] · Enterprise and Administration
 - [[Changes/Replit/2024-12-27-happy-holidays|Happy Holidays!]] · Other changes
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Voice and Audio
+## Nearby in Interface Experience
 
-- Earlier: 2024-12-27 · Open WebUI · [[Changes/Open WebUI/2024-12-27-text-to-speech-error-fixed-the-missing-argument-in-eleven-labs-get-available-voi|🎙️ Text-to-Speech Error]]
-- Later: 2025-01-05 · Open WebUI · [[Changes/Open WebUI/2025-01-05-audio-input-echo-cancellation-audio-input-now-features-echo-cancellation-enabled|🎤 Audio Input Echo Cancellation]]
+- Earlier: 2024-12-26 · Aider · [[Changes/Aider/2024-12-26-https-aider-chat-history-html|(source link)]]
+- Later: 2024-12-31 · Open WebUI · [[Changes/Open WebUI/2024-12-31-2-interface-experience-changes-in-v0-5-3|2 Interface Experience changes in v0.5.3]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

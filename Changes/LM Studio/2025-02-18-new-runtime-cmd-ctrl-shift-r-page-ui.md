@@ -1,13 +1,23 @@
 ---
 card_id: lm-studio-2025-02-18-0beb95
 date: '2025-02-18'
-description: 'LM Studio · 2025-02-18 · Other changes: New: Runtime (cmd/ctrl + shift
-  + R) page UI'
+description: 'LM Studio · 2025-02-18 · Interface Experience: New: Runtime (cmd/ctrl
+  + shift + R) page UI'
+diffusion:
+  first_in_tracked: '[[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed
+    Sidebar]]'
+  inference: No adoption, equivalence, or causation claim.
+  lag_days: 2137
+  relation: same-theme-chronology
+  role: later-observed
+  scope: tracked-products-only
+  theme: interface-experience
+  tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 094e99eb9d92d6a4b428178469bbe31f29cc24a84d9d1353ee4929cc3012dc58
+machine_hash: 4279b524334a0d0123ae0411ae16d2b5e6d51acecc5b81108f2f530916208ce8
 product: lm-studio
 product_name: LM Studio
 record:
@@ -29,15 +39,24 @@ record:
   slug: new-runtime-cmd-ctrl-shift-r-page-ui
   source_release: lm-studio-2025-02-18-0-3-10-4e03c834
   source_type: lmstudio_changelog
-  theme: uncategorized
-  theme_matches: []
-  theme_review_reason: no_match
-  theme_suggestion: runtime-cmd
+  theme: interface-experience
+  theme_resolution: semantic-boundary-review-v1
+  theme_review:
+    rationale: A new runtime page UI is a navigation surface.
+    reviewed_on: '2026-11-10'
+    reviewer: Codex · archived-evidence semantic review
+    source_sha256: e9a39e934004990d11e627ad6ed1d85d39790d98a32ee780677d9a186ae781a5
+    theme: interface-experience
   title: 'New: Runtime (cmd/ctrl + shift + R) page UI'
   type: change
+related_changes:
+- '[[Changes/Descript/2025-02-11-add-scene-in-script-toolbar|Add scene in Script toolbar]]'
+- '[[Changes/Descript/2025-02-11-smart-transitions|Smart Transitions]]'
+- '[[Changes/AnythingLLM/2025-02-18-chore-onboarding-language-translations-by-timothycarambat-in-https-github-com-mi|CHORE
+  Onboarding language translations]]'
 source_release: '[[Releases/LM Studio/lm-studio-2025-02-18-0-3-10-4e03c834|lm-studio-2025-02-18-0-3-10-4e03c834]]'
 source_type: lmstudio_changelog
-theme: uncategorized
+theme: interface-experience
 title: 'New: Runtime (cmd/ctrl + shift + R) page UI'
 type: change
 ---
@@ -45,7 +64,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # New: Runtime (cmd/ctrl + shift + R) page UI
 
-**LM Studio** · 2025-02-18 · Other changes · [Official source](https://lmstudio.ai/changelog/lmstudio/lmstudio-v0.3.10) · from [[Releases/LM Studio/lm-studio-2025-02-18-0-3-10-4e03c834|LM Studio 0.3.10]]
+**LM Studio** · 2025-02-18 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://lmstudio.ai/changelog/lmstudio/lmstudio-v0.3.10) · from [[Releases/LM Studio/lm-studio-2025-02-18-0-3-10-4e03c834|LM Studio 0.3.10]]
+
+Theme classification reviewed: 2026-11-10 · Codex · archived-evidence semantic review. This is not a capability launch-date review.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -67,11 +88,16 @@ type: change
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
+## Nearby in Interface Experience
 
+- Earlier: 2025-02-18 · AnythingLLM · [[Changes/AnythingLLM/2025-02-18-chore-onboarding-language-translations-by-timothycarambat-in-https-github-com-mi|CHORE Onboarding language translations]]
+- Later: 2025-02-18 · Notion · [[Changes/Notion/2025-02-18-see-who-has-access-to-your-doc|See who has access to your doc 👀]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
+## Related
 
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

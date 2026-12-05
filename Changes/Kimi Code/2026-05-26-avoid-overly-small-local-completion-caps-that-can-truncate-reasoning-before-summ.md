@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: b199593745df17a2f2620cd59b86992202987e4b9071eb84e41fba24fc33c38c
+machine_hash: 16e9152197794298a1dad89a3a93dc26211546bc3b2500ce916f28009057a5a5
 product: kimi-code
 product_name: Kimi Code
 record:
@@ -58,6 +58,8 @@ type: change
 # Avoid overly small local completion caps that can truncate reasoning before…
 
 **Kimi Code** · 2026-05-26 · [[Themes/editor-experience|Editor Experience]] · [Official source](https://github.com/MoonshotAI/kimi-code/blob/main/docs/en/release-notes/changelog.md) · from [[Releases/Kimi Code/kimi-code-2026-05-26-0-3-0-92e16055|Kimi Code 0.3.0 (2026-05-26)]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,7 +89,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

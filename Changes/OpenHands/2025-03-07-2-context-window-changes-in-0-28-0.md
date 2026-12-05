@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 204dfddee612dfca67433d589884c77f12f749e5f3ee7a27473bd2885c474b2e
+machine_hash: 1b21286943d7bbdcd72a23c9d198aa8de673758ff375eb101eac00920cde73d7
 product: openhands
 product_name: OpenHands
 record:
@@ -60,6 +60,8 @@ type: change
 # 2 Context Window changes in 0.28.0
 
 **OpenHands** · 2025-03-07 · [[Themes/context-window|Context Window]] · Digest · [Official source](https://github.com/OpenHands/OpenHands/releases/tag/0.28.0) · from [[Releases/OpenHands/openhands-2025-03-07-0-28-0-github-204383834-ab2a02bd|0.28.0 - 2025-03-07]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -90,7 +92,7 @@ Source: https://github.com/OpenHands/OpenHands/releases/tag/0.28.0
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

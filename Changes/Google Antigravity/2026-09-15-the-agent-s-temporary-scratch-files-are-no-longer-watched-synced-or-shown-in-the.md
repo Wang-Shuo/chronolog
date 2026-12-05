@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: change
-machine_hash: fa33d485b635d22d9b85c798f702a9c97ee68056d4f918f66eeedd0a13317898
+machine_hash: 2a1b03d2740f5ae1e8f0cdb2af7dd76df312e7a0762213cbeec65833d841d6a4
 product: google-antigravity
 product_name: Google Antigravity
 record:
@@ -47,7 +47,7 @@ record:
   title: The agent's temporary scratch files are no longer watched, synced, or shown…
   type: change
 related_changes:
-- '[[Changes/ElevenLabs/2026-09-14-elevenagents|ElevenAgents]]'
+- '[[Changes/ElevenLabs/2026-09-14-ios-sdk|iOS SDK]]'
 - '[[Changes/ElevenLabs/2026-09-14-elevenagents-d9e798|ElevenAgents]]'
 - '[[Changes/Claude Code/2026-09-15-changed-auto-mode-on-bedrock-vertex-and-foundry-to-use-the-local-classifier-by-d|Changed
   auto mode on Bedrock, Vertex and Foundry to use the local classifier…]]'
@@ -62,6 +62,8 @@ type: change
 # The agent's temporary scratch files are no longer watched, synced, or shown…
 
 **Google Antigravity** · 2026-09-15 · [[Themes/agent-mode|Agent Mode]] · [Official source](https://antigravity.google/releases?tab=hub&version=2.14.0) · from [[Releases/Google Antigravity/google-antigravity-2026-09-15-rel-hub-2-14-0-a79096fb|HUB v2.14.0 — New Permissions System & Terminal and Git version control for Enterprise]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -75,7 +77,7 @@ type: change
 
 - [[Changes/Google Antigravity/2026-09-15-new-permissions-system-terminal-and-git-version-control-for-enterprise|New Permissions System & Terminal and Git version control for Enterprise]] · Developer Workflow
 - [[Changes/Google Antigravity/2026-09-15-enterprise-and-business-accounts-can-now-use-the-integrated-terminal-and-git-ver|Enterprise and Business accounts can now use the integrated terminal and Git version…]] · Enterprise and Administration
-- [[Changes/Google Antigravity/2026-09-15-conversations-with-very-long-histories-now-load-faster-and-use-less-memory|Conversations with very long histories now load faster and use less memory]] · Memory and Personalization
+- [[Changes/Google Antigravity/2026-09-15-conversations-with-very-long-histories-now-load-faster-and-use-less-memory|Conversations with very long histories now load faster and use less memory]] · Reliability and Performance
 - [[Changes/Google Antigravity/2026-09-15-removed-a-redundant-scan-of-your-skills-rules-and-other-customization-files-that|Removed a redundant scan of your skills, rules, and other customization files…]] · Reliability and Performance
 - [[Changes/Google Antigravity/2026-09-15-reorganized-the-conversation-menu-so-archive-and-delete-sit-together-at-the-bott|Reorganized the conversation menu so Archive and Delete sit together at the bottom…]] · Interface Experience
 - [[Changes/Google Antigravity/2026-09-15-the-command-palette-now-opens-over-a-dimmed-backdrop-with-enter-and-exit-animati|The command palette now opens over a dimmed backdrop with enter and exit animations…]] · Developer Workflow
@@ -92,7 +94,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 5d6814a8d51d301293fc37705f69991ce10f683f7f3f118c395263d28f4a9f3a
+machine_hash: a1d8a84d5c08701ac8b108ea859302f31c45cf7b75b69d8a4e82a154296287ac
 product: opencode
 product_name: OpenCode
 record:
@@ -56,6 +56,8 @@ type: change
 # Desktop Tab should select suggestion in the app
 
 **OpenCode** · 2026-01-21 · [[Themes/editor-experience|Editor Experience]] · [Official source](https://opencode.ai/changelog/v1.1.30) · from [[Releases/OpenCode/opencode-2026-01-21-v1-1-30-03eb2f7d|v1.1.30]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,7 +88,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 0f077a175f04d6cf9838d17f58f70635e42b97eadc756734ca836eb034b321e8
+machine_hash: 4efea2e60a2203508715ef67c05e4e44568475e7c407feb52a244dc1dfbe85e8
 product: anythingllm
 product_name: AnythingLLM
 record:
@@ -44,10 +44,10 @@ record:
   title: 'feat: make document sync stale-after interval configurable'
   type: change
 related_changes:
+- '[[Changes/Cursor/2026-06-04-improved-the-agent-s-ability-to-fix-canvas-type-errors|Improved
+  the agent''s ability to fix canvas type errors]]'
 - '[[Changes/Cursor/2026-06-04-0-1-6-release-and-analytics-cursor-sdk-0-1-6-documents-the-buildkite-release-pat|0.1.6
   release and analytics]]'
-- '[[Changes/ChatGPT/2026-06-08-interactive-charts-in-answers-chatgpt-can-now-turn-some-answers-into-rich-and-in|Interactive
-  charts in answers]]'
 - '[[Changes/ChatGPT/2026-06-08-full-screen-writing-blocks-for-longer-form-work-writing-blocks-now-cover-long-fo|Full-screen
   writing blocks for longer-form work]]'
 source_release: '[[Releases/AnythingLLM/anythingllm-2026-06-09-v1-14-0-github-336352928-dfed7ccf|anythingllm-2026-06-09-v1-14-0-github-336352928-dfed7ccf]]'
@@ -61,6 +61,8 @@ type: change
 # feat: make document sync stale-after interval configurable
 
 **AnythingLLM** · 2026-06-09 · [[Themes/file-data|Files and Data]] · [Official source](https://github.com/Mintplex-Labs/anything-llm/releases/tag/v1.14.0) · from [[Releases/AnythingLLM/anythingllm-2026-06-09-v1-14-0-github-336352928-dfed7ccf|AnythingLLM v1.14.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -93,7 +95,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-in-document-export-there-s-a-field-where-the-user-can-add-the-number-of-seconds|Timecode offset]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-in-document-export-there-s-a-field-where-the-user-can-add-the-number-of-seconds|Timecode offset]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

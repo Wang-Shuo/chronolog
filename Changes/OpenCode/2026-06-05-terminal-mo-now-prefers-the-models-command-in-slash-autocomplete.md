@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 7963cfc53e51534328668fcf61b9093a5ea895eb40f3fb9469500a7fa6f81a76
+machine_hash: 35ef80168d2880d3dc6bfa085de0114fba10a27fc659af5044ab378933c442f8
 product: opencode
 product_name: OpenCode
 record:
@@ -55,11 +55,11 @@ record:
   title: Terminal /mo now prefers the models command in slash autocomplete
   type: change
 related_changes:
-- '[[Changes/Devin/2026-06-05-start-a-new-session-with-this-prompt|Start a New Session
-  with This Prompt]]'
 - '[[Changes/Devin/2026-06-05-playbook-devin-mode|Playbook Devin Mode]]'
 - '[[Changes/GitHub Copilot CLI/2026-06-05-6-interface-experience-changes-in-v1-0-60|6
   Interface Experience changes in v1.0.60]]'
+- '[[Changes/Kimi Code/2026-06-05-support-multiline-edits-when-managing-upcoming-goals|Support
+  multiline edits when managing upcoming goals]]'
 source_release: '[[Releases/OpenCode/opencode-2026-06-05-v1-16-2-1b5b7f0d|opencode-2026-06-05-v1-16-2-1b5b7f0d]]'
 source_type: opencode_changelog
 theme: interface-experience
@@ -71,6 +71,8 @@ type: change
 # Terminal /mo now prefers the models command in slash autocomplete
 
 **OpenCode** · 2026-06-05 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://opencode.ai/changelog/v1.16.2) · from [[Releases/OpenCode/opencode-2026-06-05-v1-16-2-1b5b7f0d|v1.16.2]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -96,14 +98,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Interface Experience
 
-- Earlier: 2026-06-05 · GitHub Copilot CLI · [[Changes/GitHub Copilot CLI/2026-06-05-6-interface-experience-changes-in-v1-0-60|6 Interface Experience changes in v1.0.60]]
+- Earlier: 2026-06-05 · Kimi Code · [[Changes/Kimi Code/2026-06-05-support-multiline-edits-when-managing-upcoming-goals|Support multiline edits when managing upcoming goals]]
 - Later: 2026-06-05 · OpenCode · [[Changes/OpenCode/2026-06-05-2-interface-experience-changes-in-v1-16-0|2 Interface Experience changes in v1.16.0]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

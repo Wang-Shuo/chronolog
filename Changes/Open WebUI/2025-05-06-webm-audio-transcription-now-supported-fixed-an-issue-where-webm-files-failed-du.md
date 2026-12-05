@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: d8abf512f45c39a585dc0f09a92b23dec323c7dc066822cf69d1cfa135053f23
+machine_hash: bc4ce678e3051817c0c71af148ddfd8d073bb869ef4a26227d45ad22298bb35e
 product: open-webui
 product_name: Open WebUI
 record:
@@ -61,6 +61,8 @@ type: change
 # 🎧 **WebM Audio Transcription Now Supported**
 
 **Open WebUI** · 2025-05-06 · [[Themes/voice|Voice and Audio]] · [Official source](https://github.com/open-webui/open-webui/releases/tag/v0.6.7) · from [[Releases/Open WebUI/open-webui-2025-05-06-v0-6-7-github-216889065-023e7527|v0.6.7]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -93,7 +95,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: f028ed04090227bbab7685251271ec2f20e2a07cb2166e425930c8a1a84b57da
+machine_hash: 09b06616f8f5f550e5cab255d7985088be17574d9b650675a2833550b50a86ea
 product: suno
 product_name: Suno
 record:
@@ -60,6 +60,8 @@ type: change
 # We have totally overhauled Suno Studio, our browser-based generative DAW…
 
 **Suno** · 2026-08-13 · [[Themes/voice|Voice and Audio]] · [Official source](https://suno.com/release-notes/studio-2) · from [[Releases/Suno/suno-2026-08-13-e-studio-2-36efe33d|Studio 2.0 is here]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -88,7 +90,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 8005d67f5bb9e88e76eb96abb960a9303a7bdaff23cf0ec4a88297cb88d4e64b
+machine_hash: 8b409c48b4b0e9ed20b0bf7cf1f5e6778bc9534e4ae2523cd88aa802114184d6
 product: devin
 product_name: Devin
 record:
@@ -61,6 +61,8 @@ type: change
 # Reboot VM from the Sidebar
 
 **Devin** · 2026-09-16 · [[Themes/interface-experience|Interface Experience]] · Launch · [Official source](https://docs.devin.ai/release-notes/2026) · from [[Releases/Devin/devin-2026-09-16-2026-09-16-cc8072e1|Devin updates — 2026-09-16]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -75,14 +77,14 @@ type: change
 - [[Changes/Devin/2026-09-16-mcp-secrets-are-now-managed-in-the-mcp-page|MCP Secrets Are Now Managed in the MCP Page]] · Apps and Integrations
 - [[Changes/Devin/2026-09-16-security-bugs-are-always-checked-in-devin-review|Security Bugs Are Always Checked in Devin Review]] · Safety and Privacy
 - [[Changes/Devin/2026-09-16-connection-page-titles|Connection Page Titles]] · Apps and Integrations
-- [[Changes/Devin/2026-09-16-teams-improvements|Teams Improvements]] · Collaboration
+- [[Changes/Devin/2026-09-16-teams-improvements|Teams Improvements]] · Developer Workflow
 - [[Changes/Devin/2026-09-16-agent-mode-icons-in-the-sidebar|Agent Mode Icons in the Sidebar]] · Agent Mode
 - [[Changes/Devin/2026-09-16-admins-can-opt-into-allowing-automations-on-public-gitlab-repos|Admins Can Opt into Allowing Automations on Public GitLab Repos]] · Automation and Scheduling
 - [[Changes/Devin/2026-09-16-read-only-customize-view|Read-only Customize View]] · Search and Browsing
 - [[Changes/Devin/2026-09-16-blueprint-source-in-the-v3-api|Blueprint Source in the v3 API]] · Developer Workflow
 - [[Changes/Devin/2026-09-16-skipped-questions-are-shown-as-skipped|Skipped Questions Are Shown as Skipped]] · Apps and Integrations
 - [[Changes/Devin/2026-09-16-live-voice-mode|Live Voice Mode]] · Voice and Audio
-- [[Changes/Devin/2026-09-16-copied-messages-keep-their-formatting|Copied Messages Keep Their Formatting]] · Files and Data
+- [[Changes/Devin/2026-09-16-copied-messages-keep-their-formatting|Copied Messages Keep Their Formatting]] · Interface Experience
 - [[Changes/Devin/2026-09-16-slack-user-group-mention-triggers-for-automations-and-oncall|Slack User-Group Mention Triggers for Automations and Oncall]] · Automation and Scheduling
 - [[Changes/Devin/2026-09-16-install-a-personal-plugin-from-a-directory|Install a Personal Plugin from a Directory]] · Apps and Integrations
 <!-- chronolog:end -->
@@ -97,7 +99,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

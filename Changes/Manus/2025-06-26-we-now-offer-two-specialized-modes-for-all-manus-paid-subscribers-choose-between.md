@@ -1,23 +1,24 @@
 ---
 card_id: manus-2025-06-26-01d330
 date: '2025-06-26'
-description: 'Manus · 2025-06-26 · Reliability and Performance: We now offer two specialized
-  modes for all Manus paid subscribers. Choose between our Speed mode for rapid…'
+description: 'Manus · 2025-06-26 · Agent Mode: We now offer two specialized modes
+  for all Manus paid subscribers. Choose between our Speed mode for rapid results
+  or our…'
 diffusion:
-  first_in_tracked: '[[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening
-    Projects is now much faster]]'
+  first_in_tracked: '[[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents,
+    new docs]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 2411
+  lag_days: 721
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
-  theme: reliability-performance
+  theme: agent-mode
   tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 1d00df33f850f92a7e7128e69beffa63df352bc006a2ed3825bdaf4261ee4cda
+machine_hash: 7a70d828c42b52b42443ec293b8e8e007571bc05c3291704e4673f9f2b2b563e
 product: manus
 product_name: Manus
 record:
@@ -41,19 +42,23 @@ record:
   slug: we-now-offer-two-specialized-modes-for-all-manus-paid-subscribers-choose-between
   source_release: manus-2025-06-26-9rgkvlaa7i2dbtjvhkekhq-07a20207
   source_type: manus_changelog
-  theme: reliability-performance
+  theme: agent-mode
+  theme_resolution: semantic-boundary-review-v1
+  theme_review:
+    rationale: Agent mode selection controls execution tradeoffs.
+    reviewed_on: '2026-11-10'
+    reviewer: Codex · archived-evidence semantic review
+    source_sha256: 5bdf54461350e6a876ee73169d20702a4f00ddabfe74013358bef76eb7fcc8a2
+    theme: agent-mode
   title: Introducing Agent preference
   type: change
 related_changes:
-- '[[Changes/OpenHands/2025-06-24-enabled-users-to-provide-feedback-on-agent-performance-even-when-the-agent-encou|Enabled
-  users to provide feedback on agent performance even when the agent…]]'
-- '[[Changes/Cline/2025-06-26-optimized-cline-to-work-with-the-claude-4-family-of-models-resulting-in-improved|Optimized
-  Cline to work with the Claude 4 family of models, resulting in improved…]]'
-- '[[Changes/Descript/2025-06-26-the-new-timeline-turned-on-for-all-users-if-you-need-extra-time-to-get-up-to-spe|The
-  new timeline turned on for all users]]'
+- '[[Changes/ElevenLabs/2025-06-23-sdks|SDKs]]'
+- '[[Changes/ElevenLabs/2025-06-23-agents-platform-8fab02|Agents Platform]]'
+- '[[Changes/ElevenLabs/2025-06-23-agents-platform-c72fe1|Agents Platform]]'
 source_release: '[[Releases/Manus/manus-2025-06-26-9rgkvlaa7i2dbtjvhkekhq-07a20207|manus-2025-06-26-9rgkvlaa7i2dbtjvhkekhq-07a20207]]'
 source_type: manus_changelog
-theme: reliability-performance
+theme: agent-mode
 title: Introducing Agent preference
 type: change
 ---
@@ -61,7 +66,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # Introducing Agent preference
 
-**Manus** · 2025-06-26 · [[Themes/reliability-performance|Reliability and Performance]] · Launch · [Official source](https://www.manus.im/updates) · from [[Releases/Manus/manus-2025-06-26-9rgkvlaa7i2dbtjvhkekhq-07a20207|Introducing Agent preference]]
+**Manus** · 2025-06-26 · [[Themes/agent-mode|Agent Mode]] · Launch · [Official source](https://www.manus.im/updates) · from [[Releases/Manus/manus-2025-06-26-9rgkvlaa7i2dbtjvhkekhq-07a20207|Introducing Agent preference]]
+
+Theme classification reviewed: 2026-11-10 · Codex · archived-evidence semantic review. This is not a capability launch-date review.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -75,16 +82,16 @@ type: change
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Reliability and Performance
+## Nearby in Agent Mode
 
-- Earlier: 2025-06-26 · Descript · [[Changes/Descript/2025-06-26-the-new-timeline-turned-on-for-all-users-if-you-need-extra-time-to-get-up-to-spe|The new timeline turned on for all users]]
-- Later: 2025-06-27 · Aider · [[Changes/Aider/2025-06-27-3-reliability-and-performance-changes-in-v0-85-0|3 Reliability and Performance changes in v0.85.0]]
+- Earlier: 2025-06-23 · ElevenLabs · [[Changes/ElevenLabs/2025-06-23-agents-platform-c72fe1|Agents Platform]]
+- Later: 2025-06-27 · Replit · [[Changes/Replit/2025-06-27-agent-system-prompt-optimization|Agent system prompt optimization]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

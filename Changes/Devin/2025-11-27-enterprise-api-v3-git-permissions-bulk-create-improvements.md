@@ -1,23 +1,23 @@
 ---
 card_id: devin-2025-11-27-9db081
 date: '2025-11-27'
-description: 'Devin · 2025-11-27 · Enterprise and Administration: The Enterprise API
-  v3 Git Permissions bulk create endpoint now accepts up to 200 permissions per request…'
+description: 'Devin · 2025-11-27 · Safety and Privacy: The Enterprise API v3 Git Permissions
+  bulk create endpoint now accepts up to 200 permissions per request, increased…'
 diffusion:
-  first_in_tracked: '[[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export
-    members as CSV (for Enterprise Plans) Quickly download a list of the people…]]'
+  first_in_tracked: '[[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke
+    Application Access]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 2144
+  lag_days: 1948
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
-  theme: enterprise-admin
+  theme: safety-privacy
   tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 8dd6c5c294f4c6052476d21a6450e5345d4dcdea3b2ac7515e09c49d54b8e3f1
+machine_hash: dc6e1ab9ba6d86329d65e51f3a57338d29116b3de0e32fda1c33b73e6c218126
 product: devin
 product_name: Devin
 record:
@@ -55,18 +55,20 @@ record:
   slug: enterprise-api-v3-git-permissions-bulk-create-improvements
   source_release: devin-2025-11-27-2025-11-27-698fd842
   source_type: devin_changelog
-  theme: enterprise-admin
+  theme: safety-privacy
+  theme_resolution: semantic-boundary-review-v1
   title: Enterprise API v3 Git Permissions Bulk Create Improvements
   type: change
 related_changes:
-- '[[Changes/Replit/2025-11-21-teams-and-enterprise|Teams and Enterprise]]'
-- '[[Changes/Open WebUI/2025-11-24-looking-for-an-enterprise-plan-https-docs-openwebui-com-enterprise-speak-with-ou|
-  Looking for an Enterprise Plan((source link)]]'
-- '[[Changes/Cline/2025-11-27-creates-and-refactor-enterprise-docs-by-juanpflores-in-https-github-com-cline-cl|Creates
-  and Refactor Enterprise Docs]]'
+- '[[Changes/Lovable/2025-11-26-improved-share-invite-experience|Improved share &
+  invite experience]]'
+- '[[Changes/Lovable/2025-11-26-private-projects-for-everyone|Private projects for
+  everyone]]'
+- '[[Changes/Cline/2025-11-27-maint-npm-audit-fix-for-glob-package-vulnerability-by-canvrno-in-https-github-co|maint:
+  npm audit fix for glob package vulnerability]]'
 source_release: '[[Releases/Devin/devin-2025-11-27-2025-11-27-698fd842|devin-2025-11-27-2025-11-27-698fd842]]'
 source_type: devin_changelog
-theme: enterprise-admin
+theme: safety-privacy
 title: Enterprise API v3 Git Permissions Bulk Create Improvements
 type: change
 ---
@@ -74,7 +76,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # Enterprise API v3 Git Permissions Bulk Create Improvements
 
-**Devin** · 2025-11-27 · [[Themes/enterprise-admin|Enterprise and Administration]] · Launch · [Official source](https://docs.devin.ai/release-notes/2025) · from [[Releases/Devin/devin-2025-11-27-2025-11-27-698fd842|Devin updates — 2025-11-27]]
+**Devin** · 2025-11-27 · [[Themes/safety-privacy|Safety and Privacy]] · Launch · [Official source](https://docs.devin.ai/release-notes/2025) · from [[Releases/Devin/devin-2025-11-27-2025-11-27-698fd842|Devin updates — 2025-11-27]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -94,16 +98,16 @@ type: change
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Enterprise and Administration
+## Nearby in Safety and Privacy
 
-- Earlier: 2025-11-27 · Cline · [[Changes/Cline/2025-11-27-creates-and-refactor-enterprise-docs-by-juanpflores-in-https-github-com-cline-cl|Creates and Refactor Enterprise Docs]]
-- Later: 2025-12-02 · Cline · [[Changes/Cline/2025-12-02-add-enterprise-to-readme-by-reneehuang1-in-https-github-com-cline-cline-pull-758|add enterprise to readme]]
+- Earlier: 2025-11-27 · Cline · [[Changes/Cline/2025-11-27-maint-npm-audit-fix-for-glob-package-vulnerability-by-canvrno-in-https-github-co|maint: npm audit fix for glob package vulnerability]]
+- Later: 2025-12-02 · Codex CLI · [[Changes/Codex CLI/2025-12-02-9-safety-and-privacy-changes-in-rust-v0-64-0|9 Safety and Privacy changes in rust-v0.64.0]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

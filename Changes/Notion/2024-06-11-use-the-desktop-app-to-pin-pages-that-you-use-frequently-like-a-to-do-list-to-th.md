@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 6cc14331041b0f59b0e523c4d676e1c847e291d6d4a1aea044779d2c3a9140fd
+machine_hash: 491b0f7ad69a91204599068d7fe2c6cc20ef4afe926cdaf3865f48a88bb6ef2a
 product: notion
 product_name: Notion
 record:
@@ -62,6 +62,8 @@ type: change
 # Use the desktop app to pin pages that you use frequently (like a to-do list)…
 
 **Notion** · 2024-06-11 · [[Themes/editor-experience|Editor Experience]] · [Official source](https://www.notion.com/releases/2024-06-11) · from [[Releases/Notion/notion-2024-06-11-https-www-notion-com-releases-2024-06-11-cf9f7bb3|Notion 2.40: Home with calendar, navigate content, and organize your sidebar]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -89,7 +91,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: fd4078820fc6233cdb5d9f20535732c448e0f7f631319186b8b40ef71c1b74f5
+machine_hash: 9309975108f579dafff8a0e9f0fb8f245221718c2f3df1e00f1429bd013b2680
 product: github-copilot-cli
 product_name: GitHub Copilot CLI
 record:
@@ -44,8 +44,8 @@ record:
   title: 2 Account and Access changes in v1.0.16
   type: change
 related_changes:
-- '[[Changes/GitHub Copilot CLI/2026-03-31-mcp-server-oauth-authentication-works-when-the-cli-runs-in-acp-mode|MCP
-  server OAuth authentication works when the CLI runs in ACP mode]]'
+- '[[Changes/Wispr Flow/2026-03-31-more-desktop-updates-desktop|More Desktop Updates
+  (Desktop)]]'
 - '[[Changes/Gemini CLI/2026-04-01-feat-core-change-user-facing-auth-type-from-oauth2-to-oauth-by-adamfweidman-in-h|feat(core):
   change user-facing auth type from oauth2 to oauth]]'
 - '[[Changes/GitHub Copilot CLI/2026-04-01-2-account-and-access-changes-in-v1-0-15|2
@@ -61,6 +61,8 @@ type: change
 # 2 Account and Access changes in v1.0.16
 
 **GitHub Copilot CLI** · 2026-04-02 · [[Themes/account-access|Account and Access]] · Digest · [Official source](https://github.com/github/copilot-cli/releases/tag/v1.0.16) · from [[Releases/GitHub Copilot CLI/github-copilot-cli-2026-04-02-v1-0-16-github-304762704-bacdde34|1.0.16]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -91,7 +93,7 @@ Source: https://github.com/github/copilot-cli/releases/tag/v1.0.16
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: pricing
-machine_hash: 0959bb1f6346c006e1884840667264046965989f22ae95876c847610ee6ed9ba
+machine_hash: 3becd3d53d13dc16aa062448c1e94b52f1b6197ac1b2267f7cae294b762839f7
 product: notion
 product_name: Notion
 record:
@@ -59,6 +59,8 @@ type: change
 # Invoices for your Notion subscription are now more detailed and easier to read
 
 **Notion** · 2021-12-23 · [[Themes/pricing-model|Pricing Model]] · Pricing · [Official source](https://www.notion.com/releases/2021-12-23) · from [[Releases/Notion/notion-2021-12-23-https-www-notion-com-releases-2021-12-23-326bf15d|Hack week 👩🏼💻👨🏿💻🧑🏽💻]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -92,7 +94,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

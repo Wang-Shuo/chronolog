@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: aa083d5ae5123d34638dc8b855989c1d0a02b52bc998a5bdb77ca70512cc5368
+machine_hash: 0b25d7494f8c1f1d0900b61ed1efbd5308223e59ff1422abccf42dc8ab273b1d
 product: superwhisper
 product_name: Superwhisper
 record:
@@ -41,10 +41,10 @@ record:
   title: Now requires macOS 14 or later
   type: change
 related_changes:
+- '[[Changes/Kimi Code/2026-07-03-keep-automatic-background-updates-from-flashing-a-console-window-on-windows|Keep
+  automatic background updates from flashing a console window on Windows]]'
 - '[[Changes/Kimi Code/2026-07-06-3-mobile-and-desktop-changes-in-kimi-code-0-23-0|3
   Mobile and Desktop changes in Kimi Code 0.23.0]]'
-- '[[Changes/Lovable/2026-07-06-lovable-desktop-app-is-now-on-windows|Lovable Desktop
-  app is now on Windows]]'
 - '[[Changes/OpenCode/2026-07-06-14-mobile-and-desktop-changes-in-v1-17-14|14 Mobile
   and Desktop changes in v1.17.14]]'
 source_release: '[[Releases/Superwhisper/superwhisper-2026-07-06-macos-2-16-2-3305a07a|superwhisper-2026-07-06-macos-2-16-2-3305a07a]]'
@@ -58,6 +58,8 @@ type: change
 # Now requires macOS 14 or later
 
 **Superwhisper** · 2026-07-06 · [[Themes/mobile-desktop|Mobile and Desktop]] · [Official source](https://superwhisper.com/changelog?platform=macos) · from [[Releases/Superwhisper/superwhisper-2026-07-06-macos-2-16-2-3305a07a|Superwhisper macOS 2.16.2]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -69,7 +71,7 @@ type: change
 <!-- chronolog:begin region="context" -->
 ## Also in this release
 
-- [[Changes/Superwhisper/2026-07-06-agent-escape-enter-shortcuts-now-respond-only-when-the-relevant-window-is-focuse|Agent Escape/Enter shortcuts now respond only when the relevant window is focused]] · Agent Mode
+- [[Changes/Superwhisper/2026-07-06-agent-escape-enter-shortcuts-now-respond-only-when-the-relevant-window-is-focuse|Agent Escape/Enter shortcuts now respond only when the relevant window is focused]] · Interface Experience
 - [[Changes/Superwhisper/2026-07-06-improved-transcription-accuracy-with-enhanced-vocabulary-support-and-forced-alig|Improved transcription accuracy with enhanced vocabulary support and forced…]] · Voice and Audio
 - [[Changes/Superwhisper/2026-07-06-faster-pasting-time-to-paste-latency-reduced-by-300ms|Faster pasting — time to paste latency reduced by 300ms]] · Reliability and Performance
 - [[Changes/Superwhisper/2026-07-06-4-other-changes-in-superwhisper-macos-2-16-2|4 other changes in Superwhisper macOS 2.16.2]] · Other changes
@@ -79,13 +81,13 @@ type: change
 ## Nearby in Mobile and Desktop
 
 - Earlier: 2026-07-06 · OpenCode · [[Changes/OpenCode/2026-07-06-14-mobile-and-desktop-changes-in-v1-17-14|14 Mobile and Desktop changes in v1.17.14]]
-- Later: 2026-07-07 · Claude · [[Changes/Claude/2026-07-07-claude-cowork-on-web-and-mobile|Claude Cowork on web and mobile]]
+- Later: 2026-07-07 · GitHub Copilot CLI · [[Changes/GitHub Copilot CLI/2026-07-07-3-mobile-and-desktop-changes-in-v1-0-69|3 Mobile and Desktop changes in v1.0.69]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

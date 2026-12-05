@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 81c68febb48cd64c897e3f1b782b1ab785e179334c00848e0adfbeef038a5869
+machine_hash: 4f0be44c5f5ad99f335f2b41051e54a006f1603ae7c27783fdfceed2a7ca7c54
 product: v0
 product_name: v0
 record:
@@ -57,6 +57,8 @@ type: change
 # Improved preview tab interaction in the VM panel
 
 **v0** · 2026-01-29 · [[Themes/editor-experience|Editor Experience]] · [Official source](https://v0.app/changelog#2026-01-29) · from [[Releases/v0/v0-2026-01-29-2026-01-29-acd9d0ce|Bug fixes and improvements for Jan 29th]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -81,7 +83,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

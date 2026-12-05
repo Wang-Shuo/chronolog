@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 874d92a661bf3616ea1891ffdb0589f21b793cbb77ad1cd801c934a933b034de
+machine_hash: 7299e58cc229217dea4f1962fdc0f0c77ed2cd4f607c59bdfae7849c91b66f30
 product: midjourney
 product_name: Midjourney
 record:
@@ -71,6 +71,8 @@ type: change
 # Two Versions of SREF / Moodboards now available
 
 **Midjourney** · 2026-03-21 · [[Themes/reliability-performance|Reliability and Performance]] · Launch · [Official source](https://updates.midjourney.com/relax-mode-for-v8-alpha/) · from [[Releases/Midjourney/midjourney-2026-03-21-https-updates-midjourney-com-relax-mode-for-v8-alpha-e2917881|Relax mode for V8 Alpha]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -99,7 +101,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 015e4cfdc5108f07a5dd0debced7dfdaa18da4c3691043d871c3e227272d5140
+machine_hash: ec261aec918968c75d70822bd95eaed2cf7a60e911120192c1fc9412fcd83add
 product: raycast
 product_name: Raycast
 record:
@@ -56,6 +56,8 @@ type: change
 # Tag Editor : Now adjusts height correctly when loading initial content
 
 **Raycast** · 2022-10-12 · [[Themes/editor-experience|Editor Experience]] · [Official source](https://www.raycast.com/changelog/macos-v1/1-41-0) · from [[Releases/Raycast/raycast-2022-10-12-macos-v1-1-41-0-2d94e6ae|Raycast macos-v1 1.41.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -82,7 +84,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

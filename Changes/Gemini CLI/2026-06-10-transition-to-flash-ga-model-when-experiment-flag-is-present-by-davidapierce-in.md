@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 2f88385fe111419689c3b6dd38e0f200a09b7bb652359ba3713dd6d8b60ff021
+machine_hash: c2f1e830f1d446ac33314e6bda8a70cb0275b606b3cdc2f8be881bacec8573d5
 product: gemini-cli
 product_name: Gemini CLI
 record:
@@ -60,6 +60,8 @@ type: change
 # Transition to flash GA model when experiment flag is present
 
 **Gemini CLI** · 2026-06-10 · [[Themes/model-support|Model Support]] · [Official source](https://github.com/google-gemini/gemini-cli/releases/tag/v0.46.0) · from [[Releases/Gemini CLI/gemini-cli-2026-06-10-v0-46-0-github-336957753-9d3fe034|Release v0.46.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -84,7 +86,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

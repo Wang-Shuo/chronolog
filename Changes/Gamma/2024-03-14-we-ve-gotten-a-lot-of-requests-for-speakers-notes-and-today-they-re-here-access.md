@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 0eb2a8487fcbce52b75e24954ece7ead1c5ab6e8a759b775f8f2badac3164e65
+machine_hash: a6f2a870bb20e13539b8cc2f029670a62ebb0a466faca92a1843b7ff546fd55f
 product: gamma
 product_name: Gamma
 record:
@@ -68,6 +68,8 @@ type: change
 # Card notes and Presenter View
 
 **Gamma** · 2024-03-14 · [[Themes/collaboration|Collaboration]] · [Official source](https://ideas.gamma.app/changelog/card-notes-and-presenter-view) · from [[Releases/Gamma/gamma-2024-03-14-65ef8eb1d159285eaf89f479-e3d4e484|Card notes and Presenter View ]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -92,7 +94,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
+- Earliest classified record in the tracked set (unreviewed): 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

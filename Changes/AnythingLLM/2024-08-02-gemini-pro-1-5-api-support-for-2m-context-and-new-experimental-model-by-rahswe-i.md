@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 0a8fe1ddf3facaf1e988ec46d3dc53cec675fd6c1692811b51e25b7bfae0fd4e
+machine_hash: 8e39ad8395e913f04ed179dd9d3d9f63fa8042bf453c215a58eef9b04babff0a
 product: anythingllm
 product_name: AnythingLLM
 record:
@@ -72,6 +72,8 @@ type: change
 # Gemini Pro 1.5, API support for 2M context and new experimental model
 
 **AnythingLLM** · 2024-08-02 · [[Themes/model-support|Model Support]] · [Official source](https://github.com/Mintplex-Labs/anything-llm/releases/tag/v1.1.1) · from [[Releases/AnythingLLM/anythingllm-2024-08-02-v1-1-1-github-168513662-1166f81c|AnythingLLM v1.1.1]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -97,7 +99,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

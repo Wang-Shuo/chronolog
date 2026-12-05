@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: ec84e29f34d6caf4fd83e7db2c6f260addd476d3699eac07feccf82ac6e58e6e
+machine_hash: 69486caa909387da9f47bb20ec70aa49bc0ed236728601647da8be6fd9a9c17e
 product: qoder
 product_name: Qoder
 record:
@@ -39,6 +39,12 @@ record:
   source_release: qoder-2026-09-03-0-1-6-2e6fa241
   source_type: qoder_changelog
   theme: developer-workflow
+  theme_review:
+    rationale: The archived excerpt supports this product/theme scope.
+    reviewed_on: '2026-11-10'
+    reviewer: Codex · archived-evidence semantic review
+    source_sha256: 8093a04605d95ef92b304e0d487f66a2fde657c285bae8ddf3a05446c86d8ce6
+    theme: developer-workflow
   title: '**Clickable terminal links**: HTTP/HTTPS links in the terminal now open
     directly'
   type: change
@@ -60,6 +66,8 @@ type: change
 # **Clickable terminal links**: HTTP/HTTPS links in the terminal now open directly
 
 **Qoder** · 2026-09-03 · [[Themes/developer-workflow|Developer Workflow]] · [Official source](https://changelog.qoder.com/app#0.1.6) · from [[Releases/Qoder/qoder-2026-09-03-0-1-6-2e6fa241|Qoder 0.1.6]]
+
+Theme classification reviewed: 2026-11-10 · Codex · archived-evidence semantic review. This is not a capability launch-date review.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,7 +95,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
+- Earliest classified record in the tracked set (unreviewed): 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

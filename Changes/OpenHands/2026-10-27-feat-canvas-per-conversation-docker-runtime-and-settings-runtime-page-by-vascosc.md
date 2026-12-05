@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 102e067f3214a8f42f289fc2cd1f57322e45736026e075cc71f527fe1a8e3fd2
+machine_hash: 40240388924c6bd28b3447901ec97d6674cfd8cb89aa850c65c3aab558b9dffa
 product: openhands
 product_name: OpenHands
 record:
@@ -42,8 +42,8 @@ record:
   title: 'feat(canvas): per-conversation Docker runtime and Settings → Runtime page'
   type: change
 related_changes:
-- '[[Changes/Gamma/2026-10-26-previews-that-match-your-format|Previews that match
-  your format]]'
+- '[[Changes/Gamma/2026-10-26-exports-that-stay-closer-to-your-design|Exports that
+  stay closer to your design]]'
 - '[[Changes/Google Antigravity/2026-10-27-built-in-browser-and-attachments-of-any-file-type|Built-in
   browser and attachments of any file type]]'
 - '[[Changes/Google Antigravity/2026-10-27-pdf-files-now-open-in-a-built-in-pdf-viewer-both-in-the-file-viewer-and-when-an|PDF
@@ -59,6 +59,8 @@ type: change
 # feat(canvas): per-conversation Docker runtime and Settings → Runtime page
 
 **OpenHands** · 2026-10-27 · [[Themes/file-data|Files and Data]] · [Official source](https://github.com/OpenHands/OpenHands/releases/tag/v1.34.0) · from [[Releases/OpenHands/openhands-2026-10-27-v1-34-0-github-425575573-3f638892|v1.34.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -76,10 +78,10 @@ type: change
 - [[Changes/OpenHands/2026-10-27-feat-conversation-label-the-share-toggle-share-with-org-users-in-team-orgs-ohe-3|feat(conversation): label the share toggle "Share with Org users" in team orgs (OHE-3765)]] · Collaboration
 - [[Changes/OpenHands/2026-10-27-the-app-isn-t-signed-with-an-apple-developer-id-yet-so-macos-may-call-a|The app isn't signed with an Apple Developer ID yet, so macOS may call a]] · Mobile and Desktop
 - [[Changes/OpenHands/2026-10-27-feat-verify-stand-in-for-digitalocean-so-managed-agents-can-be-verified-by-enyst|feat(verify): stand in for DigitalOcean so Managed Agents can be verified]] · Agent Mode
-- [[Changes/OpenHands/2026-10-27-refactor-settings-use-existing-model-profile-theme-aliases-by-enyst-in-https-git|refactor(settings): use existing model-profile theme aliases]] · Model Support
 - [[Changes/OpenHands/2026-10-27-6-automation-and-scheduling-changes-in-v1-34-0|6 Automation and Scheduling changes in v1.34.0]] · Automation and Scheduling
 - [[Changes/OpenHands/2026-10-27-feat-sidebar-start-a-new-conversation-in-the-row-s-sandbox-ohe-3689-by-hieptl-in|feat(sidebar): start a new conversation in the row's sandbox (OHE-3689)]] · Safety and Privacy
 - [[Changes/OpenHands/2026-10-27-18-other-changes-in-v1-34-0|18 other changes in v1.34.0]] · Other changes
+- [[Changes/OpenHands/2026-10-27-refactor-settings-use-existing-model-profile-theme-aliases-by-enyst-in-https-git|refactor(settings): use existing model-profile theme aliases]] · Other changes
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
@@ -92,7 +94,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-in-document-export-there-s-a-field-where-the-user-can-add-the-number-of-seconds|Timecode offset]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-in-document-export-there-s-a-field-where-the-user-can-add-the-number-of-seconds|Timecode offset]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

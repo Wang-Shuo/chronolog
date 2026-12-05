@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 0f3d2453f33c2cbb7a2b494c2950f84445939e7fa2c1e9e74df4c15a91ef9fa2
+machine_hash: 004772f83c0c9b58aef6b6fd9a6f808b4537f9a6305670208dbc17deb9c74254
 product: cursor
 product_name: Cursor
 record:
@@ -50,12 +50,12 @@ record:
   title: Deploy tracking
   type: change
 related_changes:
-- '[[Changes/AnythingLLM/2026-09-22-x-mistral-embeddings-are-now-batched-making-large-document-embedding-significant|x
-  Mistral embeddings are now batched, making large document embedding…]]'
 - '[[Changes/Codex CLI/2026-09-22-45960-tag-memory-usage-telemetry-with-the-memory-version-jif-oai|♯45960
   Tag memory usage telemetry with the memory version @jif-oai]]'
 - '[[Changes/Google Antigravity/2026-09-22-discovering-skills-and-other-customizations-is-now-dramatically-faster-on-large|Discovering
   skills and other customizations is now dramatically faster on large…]]'
+- '[[Changes/Claude Code/2026-09-23-improved-deep-research-reliability-on-long-research-briefs-by-removing-unused-re|Improved
+  /deep-research reliability on long research briefs by removing unused…]]'
 source_release: '[[Releases/Cursor/cursor-2026-09-23-rollouts-and-security-review-https-cursor-com-changelog-rollouts-b860a5fb|cursor-2026-09-23-rollouts-and-security-review-https-cursor-com-changelog-rollouts-b860a5fb]]'
 source_type: cursor_changelog
 theme: reliability-performance
@@ -67,6 +67,8 @@ type: change
 # Deploy tracking
 
 **Cursor** · 2026-09-23 · [[Themes/reliability-performance|Reliability and Performance]] · Launch · [Official source](https://cursor.com/changelog/rollouts-and-security-reviewer) · from [[Releases/Cursor/cursor-2026-09-23-rollouts-and-security-review-https-cursor-com-changelog-rollouts-b860a5fb|Rollouts and Security Review]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -82,7 +84,7 @@ type: change
 - [[Changes/Cursor/2026-09-23-2-safety-and-privacy-changes-in-rollouts-and-security-review|2 Safety and Privacy changes in Rollouts and Security Review]] · Safety and Privacy
 - [[Changes/Cursor/2026-09-23-rollouts|Rollouts]] · Developer Workflow
 - [[Changes/Cursor/2026-09-23-today-we-re-launching-two-cursor-bots-for-the-last-mile-of-shipping-code-rollout-af394f|Cursor launches two Cursor bots for the last mile of shipping code]] · Safety and Privacy
-- [[Changes/Cursor/2026-09-23-team-rules|Team rules]] · Collaboration
+- [[Changes/Cursor/2026-09-23-team-rules|Team rules]] · Safety and Privacy
 - [[Changes/Cursor/2026-09-23-security-review|Security Review]] · Safety and Privacy
 - [[Changes/Cursor/2026-09-23-findings|Findings]] · Safety and Privacy
 - [[Changes/Cursor/2026-09-23-when-rollouts-detects-a-regression-it-names-the-change-it-suspects-and-notifies|When Rollouts detects a regression, it names the change it suspects and notifies…]] · Agent Mode
@@ -93,14 +95,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Reliability and Performance
 
-- Earlier: 2026-09-22 · Google Antigravity · [[Changes/Google Antigravity/2026-09-22-discovering-skills-and-other-customizations-is-now-dramatically-faster-on-large|Discovering skills and other customizations is now dramatically faster on large…]]
+- Earlier: 2026-09-23 · Claude Code · [[Changes/Claude Code/2026-09-23-improved-deep-research-reliability-on-long-research-briefs-by-removing-unused-re|Improved /deep-research reliability on long research briefs by removing unused…]]
 - Later: 2026-09-23 · Devin · [[Changes/Devin/2026-09-23-performance-improvements|Performance Improvements]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

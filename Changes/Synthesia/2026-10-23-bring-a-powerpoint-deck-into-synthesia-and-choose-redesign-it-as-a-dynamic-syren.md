@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 018b7ada557be87a11641930624776e66be33c01e50935301ec3a4d96f676314
+machine_hash: 0abc3e68af745bbc18c7b28642dcec11c37e904352981bab97b2de5e8b8bac23
 product: synthesia
 product_name: Synthesia
 record:
@@ -61,6 +61,8 @@ type: change
 # Turn PowerPoint decks into Syren videos
 
 **Synthesia** · 2026-10-23 · [[Themes/presentation-creation|Presentation Creation]] · [Official source](https://www.synthesia.io/updates/turn-powerpoint-decks-into-syren-videos) · from [[Releases/Synthesia/synthesia-2026-10-23-https-www-synthesia-io-updates-turn-powerpoint-decks-into-syren-6d9ac6be|Turn PowerPoint decks into Syren videos]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -77,13 +79,13 @@ type: change
 ## Nearby in Presentation Creation
 
 - Earlier: 2026-10-06 · Microsoft 365 Copilot · [[Changes/Microsoft 365 Copilot/2026-10-06-create-custom-skills-in-copilot-in-powerpoint-windows-powerpoint|Create custom skills in Copilot in PowerPoint Windows (PowerPoint)]]
-- Later: 2026-10-26 · Gamma · [[Changes/Gamma/2026-10-26-exports-that-stay-closer-to-your-design|Exports that stay closer to your design]]
+- Later: 2026-10-27 · Microsoft 365 Copilot · [[Changes/Microsoft 365 Copilot/2026-10-27-insights-new-copilot-metrics-available-web-microsoft-365-copilot|Insights - New Copilot Metrics Available Web (Microsoft 365 Copilot)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2021-07-09 · Synthesia · [[Changes/Synthesia/2021-07-09-you-can-now-import-powerpoint-presentations-and-turn-them-into-engaging-videos|Import PowerPoint presentations]]
+- Earliest classified record in the tracked set (unreviewed): 2021-07-09 · Synthesia · [[Changes/Synthesia/2021-07-09-you-can-now-import-powerpoint-presentations-and-turn-them-into-engaging-videos|Import PowerPoint presentations]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

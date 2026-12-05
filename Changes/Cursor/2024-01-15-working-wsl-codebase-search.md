@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: a668733a142aaa3e0fb5875e1231d5d4ad4a76e8e61219c4b441fd48a1f2ba62
+machine_hash: ee46e7ff499270fcbbb12e93dd8b7bd9c5a4b7554b42699ed528c48ff2ec9123
 product: cursor
 product_name: Cursor
 record:
@@ -56,6 +56,8 @@ type: change
 # Working WSL codebase search
 
 **Cursor** · 2024-01-15 · [[Themes/developer-workflow|Developer Workflow]] · [Official source](https://cursor.com/changelog/0-22-1-nightly) · from [[Releases/Cursor/cursor-2024-01-15-0-22-1-nightly-https-cursor-com-changelog-0-22-1-nightly-a39dbb5c|Cursor-Fast Model]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -81,7 +83,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
+- Earliest classified record in the tracked set (unreviewed): 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

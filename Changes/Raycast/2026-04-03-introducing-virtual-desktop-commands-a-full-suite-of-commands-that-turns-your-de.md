@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 3f0825311e7c10bd119e37bac616771cec2b33774159d04e4cfac4e0aaaf02a0
+machine_hash: bc6af101d11de4b34855d9361f6b9e7644ed8c2edf4766331ead241313bf1ab3
 product: raycast
 product_name: Raycast
 record:
@@ -71,6 +71,8 @@ type: change
 # Introducing Virtual Desktop commands a full suite of commands that turns…
 
 **Raycast** · 2026-04-03 · [[Themes/mobile-desktop|Mobile and Desktop]] · Launch · [Official source](https://www.raycast.com/changelog/windows/0-52) · from [[Releases/Raycast/raycast-2026-04-03-windows-0-52-8ff3f756|Raycast windows 0.52]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -99,7 +101,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

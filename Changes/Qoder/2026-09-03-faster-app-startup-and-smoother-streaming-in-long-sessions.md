@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 802d39a5b379a73908ca5855677741dd748f0729f7b55b18eeb2b5db7485924d
+machine_hash: 4ef5b9e855bc8ff823a09d6123d87e0552ff242b8f39f3fc8e9764e21d950a62
 product: qoder
 product_name: Qoder
 record:
@@ -57,6 +57,8 @@ type: change
 # Faster app startup and smoother streaming in long sessions
 
 **Qoder** · 2026-09-03 · [[Themes/reliability-performance|Reliability and Performance]] · [Official source](https://changelog.qoder.com/app#0.1.6) · from [[Releases/Qoder/qoder-2026-09-03-0-1-6-2e6fa241|Qoder 0.1.6]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -84,7 +86,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

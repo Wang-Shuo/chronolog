@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: change
-machine_hash: b6083cfeeb22b66ceb62cd2966fe55f65073ed86728f5d3d058f9b7e7bd90f38
+machine_hash: 47be4dd6b5c697a07f5e8c7de8e21e4129d65a799370376c2a796193343fc194
 product: openhands
 product_name: OpenHands
 record:
@@ -76,6 +76,8 @@ type: change
 # feat: always show the LLM selector; move agent-profile switching to the tools menu
 
 **OpenHands** · 2026-07-29 · [[Themes/agent-mode|Agent Mode]] · [Official source](https://github.com/OpenHands/OpenHands/releases/tag/v1.7.0) · from [[Releases/OpenHands/openhands-2026-07-29-v1-7-0-github-362088149-8fdb1e1c|v1.7.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -105,7 +107,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

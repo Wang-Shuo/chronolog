@@ -1,0 +1,15 @@
+{
+  "requested": 133,
+  "valid_predictions": 133,
+  "complete": true,
+  "mean_inference_seconds": 2.298,
+  "shared_prefix_seconds": 57.987900749998516,
+  "max_chunk_seconds": 6.228189582994673,
+  "peak_gpu_gib": 9.013563048094511,
+  "stop": null,
+  "cache_snapshot_sha256": "9f073ca8a650bac78a090c086105457e8083ef94afefa85090c758689d718f58",
+  "cache_restore_verified": true,
+  "cache_snapshot_unchanged": true,
+  "cache_state_fingerprint": "857bcd631ad92a582b515d15c8c3dab794b5b4a040ad266a41a43f106c0cfb29",
+  "runtime_probe_passed": false
+}

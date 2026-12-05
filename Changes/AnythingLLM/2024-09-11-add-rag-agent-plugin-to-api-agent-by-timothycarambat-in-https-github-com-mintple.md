@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: change
-machine_hash: 37ce7980a82a77bce61fd3570fa964f446b949f3ac60637473f9e828aaeb3c4c
+machine_hash: bb87b6d647499d49981241ae3dbe252dc3405267efb77ea90099fb2713678542
 product: anythingllm
 product_name: AnythingLLM
 record:
@@ -70,6 +70,8 @@ type: change
 # Add RAG agent plugin to API agent
 
 **AnythingLLM** · 2024-09-11 · [[Themes/apps-integrations|Apps and Integrations]] · [Official source](https://github.com/Mintplex-Labs/anything-llm/releases/tag/v1.2.2) · from [[Releases/AnythingLLM/anythingllm-2024-09-11-v1-2-2-github-174655500-05c679a6|AnythingLLM v.1.2.2  /  The custom agent skill release!]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -100,7 +102,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

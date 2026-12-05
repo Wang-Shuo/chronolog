@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 172f4d2728df936caca038035d25512df4d8c0d1f5065274af0d7e33709f500d
+machine_hash: 76705cfa0fb9bf429b40c69b271e56ae5ca38371f930f6da2aed6818f6edcf4b
 product: github-copilot-cli
 product_name: GitHub Copilot CLI
 record:
@@ -58,6 +58,8 @@ type: change
 # Show warning when repository memory fails to load
 
 **GitHub Copilot CLI** · 2026-01-22 · [[Themes/memory|Memory and Personalization]] · [Official source](https://github.com/github/copilot-cli/releases/tag/v0.0.389) · from [[Releases/GitHub Copilot CLI/github-copilot-cli-2026-01-22-v0-0-389-github-278840898-1a4f495f|0.0.389]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -89,7 +91,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-20 · ChatGPT · [[Changes/ChatGPT/2023-07-20-we-re-starting-to-roll-out-custom-instructions-giving-you-more-control-over-chat-37833c|Custom instructions are rolling out in beta]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-20 · ChatGPT · [[Changes/ChatGPT/2023-07-20-we-re-starting-to-roll-out-custom-instructions-giving-you-more-control-over-chat-37833c|Custom instructions are rolling out in beta]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

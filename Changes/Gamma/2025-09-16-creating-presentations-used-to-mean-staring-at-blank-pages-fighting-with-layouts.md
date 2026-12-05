@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: f5870e3f2e51cb8d7a846705bba7e29d24af5cd07cc3b7f59279026d1982dd9c
+machine_hash: c0dc2113b30e3543b15f6cdf759237b563c808908d9458c86fbee28d3486dfbf
 product: gamma
 product_name: Gamma
 record:
@@ -64,6 +64,8 @@ type: change
 # Creating presentations used to mean staring at blank pages, fighting with layouts…
 
 **Gamma** · 2025-09-16 · [[Themes/presentation-creation|Presentation Creation]] · [Official source](https://ideas.gamma.app/changelog/gamma-30-is-here-the-visual-storytelling-platform) · from [[Releases/Gamma/gamma-2025-09-16-690151ce8eb4dca3dafc78f1-22ee04a7|Gamma 3.0 is here: The visual storytelling platform]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,13 +88,13 @@ type: change
 ## Nearby in Presentation Creation
 
 - Earlier: 2025-08-29 · Gamma · [[Changes/Gamma/2025-08-29-automatically-send-your-gamma-to-google-drive-trigger-notifications-in-slack-whe|🚀 Automatically send your Gamma to Google Drive, trigger notifications in Slack…]]
-- Later: 2025-12-04 · Manus · [[Changes/Manus/2025-12-04-google-s-nano-banana-pro-is-now-integrated-into-manus-slides-look-for-the-icon-t|Nano Banana Pro Now in Slides]]
+- Later: 2025-10-06 · Lovable · [[Changes/Lovable/2025-10-06-turn-your-files-into-apps|Turn your files into apps]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2021-07-09 · Synthesia · [[Changes/Synthesia/2021-07-09-you-can-now-import-powerpoint-presentations-and-turn-them-into-engaging-videos|Import PowerPoint presentations]]
+- Earliest classified record in the tracked set (unreviewed): 2021-07-09 · Synthesia · [[Changes/Synthesia/2021-07-09-you-can-now-import-powerpoint-presentations-and-turn-them-into-engaging-videos|Import PowerPoint presentations]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

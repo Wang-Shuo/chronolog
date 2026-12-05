@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: c6da15526bdda564f5e5d18fe7a4442dc19a270761128467076a7a19c6fe6558
+machine_hash: a988b40c1a9febef8bec107bcf908978a36e1bdf08b16d67d86bdf0d33b85e60
 product: open-webui
 product_name: Open WebUI
 record:
@@ -80,6 +80,8 @@ type: change
 # **🔧 Pipelines Support**
 
 **Open WebUI** · 2024-06-02 · [[Themes/automation-scheduling|Automation and Scheduling]] · [Official source](https://github.com/open-webui/open-webui/releases/tag/v0.2.0) · from [[Releases/Open WebUI/open-webui-2024-06-02-v0-2-0-github-158484646-8756ba44|v0.2.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -110,7 +112,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-change-gain-with-volume-automation|Change gain, with volume automation]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-change-gain-with-volume-automation|Change gain, with volume automation]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

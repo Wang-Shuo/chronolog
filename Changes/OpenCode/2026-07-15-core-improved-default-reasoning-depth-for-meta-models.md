@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: f0465939bd8cd3bd48cdab5de1353d9990868118042978962a90021999371ff1
+machine_hash: 90fa27ee518b2f31eb35e5ac7aa8a82ac0ef5e7a4add6ecf7e3b6043b627ed03
 product: opencode
 product_name: OpenCode
 record:
@@ -58,6 +58,8 @@ type: change
 # Core Improved default reasoning depth for Meta models
 
 **OpenCode** · 2026-07-15 · [[Themes/model-support|Model Support]] · [Official source](https://opencode.ai/changelog/v1.18.2) · from [[Releases/OpenCode/opencode-2026-07-15-v1-18-2-1cf399ef|v1.18.2]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -84,7 +86,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

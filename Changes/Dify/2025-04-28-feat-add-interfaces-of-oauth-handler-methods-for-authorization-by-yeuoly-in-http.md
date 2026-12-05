@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 5098cd0551587842485a55e36a354fd36ae42efa0777524a7b17bec388a56acb
+machine_hash: 82a84b077eedf305880952a53e1fb4abbcf86a2572af377c3c6b76c89c654947
 product: dify
 product_name: Dify
 record:
@@ -60,6 +60,8 @@ type: change
 # feat: add interfaces of OAuth handler methods for authorization
 
 **Dify** · 2025-04-28 · [[Themes/account-access|Account and Access]] · [Official source](https://github.com/langgenius/dify/releases/tag/1.3.1) · from [[Releases/Dify/dify-2025-04-28-1-3-1-github-215107765-c53ec02a|v1.3.1]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -88,7 +90,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 47907b75dd6f49e60411640317c03f314e6ecebc37cefb391ec7bdec276736b7
+machine_hash: 00637182b4ec162937fdc98a2d44d569c4e9f0d4872e77d6215477378ce88771
 product: google-antigravity
 product_name: Google Antigravity
 record:
@@ -61,6 +61,8 @@ type: change
 # Rendered Markdown in artifacts and in files opened in the side pane can now…
 
 **Google Antigravity** · 2026-09-30 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://antigravity.google/releases?tab=hub&version=2.19.1) · from [[Releases/Google Antigravity/google-antigravity-2026-09-30-rel-hub-2-19-1-1ff0e7ad|HUB v2.19.1 — Message subagents directly, export Markdown as PDF, and conversation-only undo]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -89,7 +91,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

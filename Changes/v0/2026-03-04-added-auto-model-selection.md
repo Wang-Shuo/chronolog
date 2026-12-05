@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 13335ae546c6b073932cc1772b693c2cc37e142edabaf4bf9fef9a05fa721b0b
+machine_hash: 7ada712d355231fd282b62ecf58cf081f16c0cada0ee5c41f56b842fcf4eda37
 product: v0
 product_name: v0
 record:
@@ -58,6 +58,8 @@ type: change
 # Added auto model selection
 
 **v0** · 2026-03-04 · [[Themes/model-support|Model Support]] · [Official source](https://v0.app/changelog#2026-03-04) · from [[Releases/v0/v0-2026-03-04-2026-03-04-a91c7249|Bug fixes and improvements for Mar 4th]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -85,7 +87,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

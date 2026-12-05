@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: b7a1fe9cfa67402c638742a88aa8fe30c4c666ad35b776a17f7edd8a508d6780
+machine_hash: 8fe7cd8591aa7daad9776706a7e226dba3de6718218baacd3fe1d33a925eee89
 product: raycast
 product_name: Raycast
 record:
@@ -73,6 +73,8 @@ type: change
 # AI-Commands: Built-in commands now use gpt-3.5-turbo model with up to 16k context
 
 **Raycast** · 2023-07-27 · [[Themes/context-window|Context Window]] · [Official source](https://www.raycast.com/changelog/macos-v1/1-56-0) · from [[Releases/Raycast/raycast-2023-07-27-macos-v1-1-56-0-e1f75175|Raycast macos-v1 1.56.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -99,7 +101,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

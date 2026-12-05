@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 26a4b8045f55481b132b083985ca36f9de18def1f49cf377bc42d60d752425a4
+machine_hash: 6c06edc5709ee7ffb146fe2430ca37e8f1a35678fce1e4a4c85088f486d8509e
 product: midjourney
 product_name: Midjourney
 record:
@@ -48,8 +48,8 @@ record:
   title: Heya everyone, we're doing a ranking party for styles !
   type: change
 related_changes:
-- '[[Changes/LM Studio/2025-09-24-2-memory-and-personalization-changes-in-lm-studio-0-3-27|2
-  Memory and Personalization changes in LM Studio 0.3.27]]'
+- '[[Changes/Codex CLI/2025-09-23-new-review-commands-review-specific-commit-against-a-base-branch-or-custom-instr|New
+  /review commands…]]'
 - '[[Changes/ChatGPT/2025-09-25-we-re-launching-an-early-preview-of-chatgpt-pulse-for-pro-users-on-ios-and-andro-cf8064|Introducing
   ChatGPT Pulse for Pro users]]'
 - '[[Changes/ChatGPT/2025-09-29-turn-off-memory-so-chatgpt-won-t-save-and-use-memories-when-responding|Turn
@@ -65,6 +65,8 @@ type: change
 # Heya everyone, we're doing a ranking party for styles !
 
 **Midjourney** · 2025-10-02 · [[Themes/memory|Memory and Personalization]] · [Official source](https://updates.midjourney.com/style-ranking/) · from [[Releases/Midjourney/midjourney-2025-10-02-https-updates-midjourney-com-style-ranking-e632541d|Style ranking]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -95,7 +97,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-20 · ChatGPT · [[Changes/ChatGPT/2023-07-20-we-re-starting-to-roll-out-custom-instructions-giving-you-more-control-over-chat-37833c|Custom instructions are rolling out in beta]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-20 · ChatGPT · [[Changes/ChatGPT/2023-07-20-we-re-starting-to-roll-out-custom-instructions-giving-you-more-control-over-chat-37833c|Custom instructions are rolling out in beta]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

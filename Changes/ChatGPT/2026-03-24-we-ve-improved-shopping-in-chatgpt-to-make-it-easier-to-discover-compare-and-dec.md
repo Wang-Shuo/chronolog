@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 9c94d292ee4b71f463982176b0d80bfc0260482c05f95b8400a316ca93ca90ea
+machine_hash: 5fba1d8eb98f84aa08dd0cbaf0fe3fae584710efc39610c1ad7892ac45885100
 product: chatgpt
 product_name: ChatGPT
 record:
@@ -91,6 +91,8 @@ type: change
 # Shopping updates in ChatGPT
 
 **ChatGPT** · 2026-03-24 · [[Themes/search-browsing|Search and Browsing]] · [Official source](https://help.openai.com/en/articles/6825453-chatgpt-release-notes#shopping-updates-in-chatgpt) · from [[Releases/ChatGPT/chatgpt-2026-03-24-shopping-updates-in-chatgpt-4ca736aa|Shopping updates in ChatGPT]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -113,7 +115,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-05-28 · Descript · [[Changes/Descript/2020-05-28-added-ability-to-batch-delete-ignore-search-results|Added ability to batch delete/ignore search results]]
+- Earliest classified record in the tracked set (unreviewed): 2020-05-28 · Descript · [[Changes/Descript/2020-05-28-added-ability-to-batch-delete-ignore-search-results|Added ability to batch delete/ignore search results]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

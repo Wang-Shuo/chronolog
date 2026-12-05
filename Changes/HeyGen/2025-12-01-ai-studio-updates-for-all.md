@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: e352ba2db940b24fb1c797d76e92de1483332a215c6c17fc037382bdce663648
+machine_hash: 572480db811b86dba3914963d54ce9aed052f91b1e6285d781543f8261bdf756
 product: heygen
 product_name: HeyGen
 record:
@@ -57,6 +57,8 @@ type: change
 # AI Studio updates for all
 
 **HeyGen** · 2025-12-01 · [[Themes/editor-experience|Editor Experience]] · Launch · [Official source](https://heygen.noticeable.news/publications/ai-studio-updates) · from [[Releases/HeyGen/heygen-2025-12-01-https-heygen-noticeable-news-publications-ai-studio-updates-a4035392|AI Studio updates]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -82,7 +84,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

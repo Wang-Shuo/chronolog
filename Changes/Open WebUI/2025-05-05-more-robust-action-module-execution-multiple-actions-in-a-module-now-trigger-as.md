@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 4ffc3f257b0c71184dc5d8643247f43d201cbe73c25c434d3bad4e9d0da5281f
+machine_hash: 3be6cdb58a8721db31ef3711c0c9e4e795d1e82dc92a116969406d51d9b1074c
 product: open-webui
 product_name: Open WebUI
 record:
@@ -59,6 +59,8 @@ type: change
 # 🛠️ **More Robust Action Module Execution**
 
 **Open WebUI** · 2025-05-05 · [[Themes/automation-scheduling|Automation and Scheduling]] · [Official source](https://github.com/open-webui/open-webui/releases/tag/v0.6.6) · from [[Releases/Open WebUI/open-webui-2025-05-05-v0-6-6-github-216502762-5c099040|v0.6.6]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -93,7 +95,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-change-gain-with-volume-automation|Change gain, with volume automation]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-change-gain-with-volume-automation|Change gain, with volume automation]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

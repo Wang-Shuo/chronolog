@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 17a2d3e872657a9ca90c169d2f0fcc223b5337bd2616b46a01f60df07490e643
+machine_hash: 9653ff16dc621eb0e3bc775587ea50fcbf27eb2c0f6782da0dda2a7e246498df
 product: opencode
 product_name: OpenCode
 record:
@@ -64,6 +64,8 @@ type: change
 # Core Improve skills system with better prompting, fix permission requests after…
 
 **OpenCode** · 2026-02-04 · [[Themes/safety-privacy|Safety and Privacy]] · [Official source](https://opencode.ai/changelog/v1.1.50) · from [[Releases/OpenCode/opencode-2026-02-04-v1-1-50-653314f0|v1.1.50]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -95,7 +97,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

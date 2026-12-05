@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 45affecf38565bd259e56f67a2ca6a25fbee8e05e9de0b8d05da8707a87245c0
+machine_hash: 619e98eac83c504c1226e4471ad4eaa1d15b632b89e81ab0ebf9e5a07a8ee4db
 product: devin
 product_name: Devin
 record:
@@ -63,6 +63,8 @@ type: change
 # Secrets sheets
 
 **Devin** · 2026-10-09 · [[Themes/interface-experience|Interface Experience]] · Launch · [Official source](https://docs.devin.ai/release-notes/2026) · from [[Releases/Devin/devin-2026-10-09-2026-10-09-58884c93|Devin updates — 2026-10-09]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -90,22 +92,22 @@ type: change
 - [[Changes/Devin/2026-10-09-repository-agents-md-loaded-on-setup|Repository AGENTS.md loaded on setup]] · Agent Mode
 - [[Changes/Devin/2026-10-09-transcript-diff-cards-for-large-edits|Transcript diff cards for large edits]] · Editor Experience
 - [[Changes/Devin/2026-10-09-devin-wiki-in-thai|Devin Wiki in Thai]] · Enterprise and Administration
-- [[Changes/Devin/2026-10-09-user-preferences-sync-across-apps-and-devices|User preferences sync across apps and devices]] · Apps and Integrations
+- [[Changes/Devin/2026-10-09-user-preferences-sync-across-apps-and-devices|User preferences sync across apps and devices]] · Memory and Personalization
 - [[Changes/Devin/2026-10-09-failure-notification-backoff|Failure notification backoff]] · Automation and Scheduling
-- [[Changes/Devin/2026-10-09-microsoft-teams|Microsoft Teams]] · Collaboration
+- [[Changes/Devin/2026-10-09-microsoft-teams|Microsoft Teams]] · Enterprise and Administration
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Interface Experience
 
 - Earlier: 2026-10-09 · Claude Code · [[Changes/Claude Code/2026-10-09-improved-fullscreen-mode-the-link-under-the-mouse-pointer-is-now-underlined-to-s|Improved fullscreen mode]]
-- Later: 2026-10-09 · Raycast · [[Changes/Raycast/2026-10-09-4-interface-experience-changes-in-raycast-macos-2-7|4 Interface Experience changes in Raycast macos 2.7]]
+- Later: 2026-10-09 · Raycast · [[Changes/Raycast/2026-10-09-we-made-more-memory-and-performance-improvements-ai-chat-notes-and-settings-now|We made more memory and performance improvements]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

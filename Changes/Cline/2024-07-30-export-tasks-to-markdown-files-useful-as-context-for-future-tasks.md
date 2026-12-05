@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: f9ae10c8ccd306af0a00d6e687e98e245bab0314b84b902405bb22157dec1eb4
+machine_hash: d8e7c79728005d2d43305639b699b03c3517c7f7ec27ca1e6c4e11fa18155ee1
 product: cline
 product_name: Cline
 record:
@@ -58,6 +58,8 @@ type: change
 # Export tasks to markdown files (useful as context for future tasks)
 
 **Cline** · 2024-07-30 · [[Themes/context-window|Context Window]] · [Official source](https://github.com/cline/cline/releases/tag/v1.0.6) · from [[Releases/Cline/cline-2024-07-30-v1-0-6-github-167753632-3015b0d4|v1.0.6]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -82,7 +84,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 9d1830a14e6870ea3be1289c2c51d9168a70e3b70536ac88fcb0be802bb1c8a8
+machine_hash: 8ac542999f457f5c1980cf9ef4ebd6f5e5b0353a0abff48d55ddf67e9b5fe614
 product: synthesia
 product_name: Synthesia
 record:
@@ -63,6 +63,8 @@ type: change
 # Video Aspect Ratios are live!
 
 **Synthesia** · 2023-08-21 · [[Themes/video-generation|Video Generation]] · [Official source](https://www.synthesia.io/updates/video-aspect-ratios-are-live) · from [[Releases/Synthesia/synthesia-2023-08-21-https-www-synthesia-io-updates-video-aspect-ratios-are-live-ced3dc6b|Video Aspect Ratios are live!]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -85,7 +87,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-10-21 · Descript · [[Changes/Descript/2020-10-21-descript-now-supports-additional-video-editing-features-to-help-you-create-profe|Descript now supports additional video editing features to help you create…]]
+- Earliest classified record in the tracked set (unreviewed): 2020-10-21 · Descript · [[Changes/Descript/2020-10-21-descript-now-supports-additional-video-editing-features-to-help-you-create-profe|Descript now supports additional video editing features to help you create…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 1bc1f63fd7db2637df953554f9346198e4f6c3341a365ea91d2b291170e4bdfe
+machine_hash: f7ce8b862e93b07c1d1b9259e8df17d1f95c43801216fdedcae13f7d014a2b1e
 product: descript
 product_name: Descript
 record:
@@ -49,12 +49,12 @@ record:
   title: 4 Video Generation changes in Release roundup—September 24th, 2025
   type: change
 related_changes:
-- '[[Changes/Descript/2025-08-14-introducing-image-to-avatar-customization|Introducing
-  Image-to-Avatar Customization]]'
 - '[[Changes/Descript/2025-08-14-good-looking-video-any-way-you-generate-it|Good-looking
   video, any way you generate it]]'
 - '[[Changes/Descript/2025-08-29-what-is-optimize-file-size|What is "Optimize File
   Size"?]]'
+- '[[Changes/Synthesia/2025-09-15-we-re-thrilled-to-announce-that-express-2-avatars-are-live-across-all-plans-with|Express-2
+  Avatars are here]]'
 source_release: '[[Releases/Descript/descript-2025-09-24-68d436f9a25ccc2773ae3774-f0a4507e|descript-2025-09-24-68d436f9a25ccc2773ae3774-f0a4507e]]'
 source_type: canny_changelog
 theme: video-generation
@@ -66,6 +66,8 @@ type: change
 # 4 Video Generation changes in Release roundup—September 24th, 2025
 
 **Descript** · 2025-09-24 · [[Themes/video-generation|Video Generation]] · Digest · [Official source](https://feedback.descript.com/changelog/release-roundupseptember-24th-2025) · from [[Releases/Descript/descript-2025-09-24-68d436f9a25ccc2773ae3774-f0a4507e|Release roundup—September 24th, 2025]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -93,7 +95,7 @@ Source: https://feedback.descript.com/changelog/release-roundupseptember-24th-20
 - [[Changes/Descript/2025-09-24-audio-only-mode|Audio Only mode]] · Voice and Audio
 - [[Changes/Descript/2025-09-24-rooms-updates-lossless-wav-recording-audio-only-mode-and-camera-resolution-contr|Rooms updates—Lossless WAV recording, Audio-only mode, and Camera resolution…]] · Voice and Audio
 - [[Changes/Descript/2025-09-24-transcription-glossary-now-available-for-all-plans|Transcription glossary now available for all plans]] · Voice and Audio
-- [[Changes/Descript/2025-09-24-video-regenerate-beta-improvements|Video regenerate (beta) improvements]] · Voice and Audio
+- [[Changes/Descript/2025-09-24-video-regenerate-beta-improvements|Video regenerate (beta) improvements]] · Model Support
 - [[Changes/Descript/2025-09-24-new-media-generation-model-selection-in-settings|New media generation model selection in Settings]] · Model Support
 - [[Changes/Descript/2025-09-24-what-does-lossless-mean|What does lossless mean?]] · Voice and Audio
 - [[Changes/Descript/2025-09-24-these-new-controls-allow-you-to-optimize-for-your-internet-connection-by-selecti|These new controls allow you to optimize for your internet connection by selecting…]] · Interface Experience
@@ -108,14 +110,14 @@ Source: https://feedback.descript.com/changelog/release-roundupseptember-24th-20
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Video Generation
 
-- Earlier: 2025-08-29 · Descript · [[Changes/Descript/2025-08-29-what-is-optimize-file-size|What is "Optimize File Size"?]]
+- Earlier: 2025-09-15 · Synthesia · [[Changes/Synthesia/2025-09-15-we-re-thrilled-to-announce-that-express-2-avatars-are-live-across-all-plans-with|Express-2 Avatars are here]]
 - Later: 2025-10-09 · Descript · [[Changes/Descript/2025-10-09-model-picker-is-now-available-from-the-ai-tools-panel|Model picker is now available from the AI tools panel]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-10-21 · Descript · [[Changes/Descript/2020-10-21-descript-now-supports-additional-video-editing-features-to-help-you-create-profe|Descript now supports additional video editing features to help you create…]]
+- Earliest classified record in the tracked set (unreviewed): 2020-10-21 · Descript · [[Changes/Descript/2020-10-21-descript-now-supports-additional-video-editing-features-to-help-you-create-profe|Descript now supports additional video editing features to help you create…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

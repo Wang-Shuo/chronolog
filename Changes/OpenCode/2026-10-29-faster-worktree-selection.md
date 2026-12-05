@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 76984602a425adfb5f7ee137363be3c16332713c9978a137b9562b18b6355b9e
+machine_hash: 290c95681e007a6542c7002bd4105f6d626c7d45cb5a6b4c4673c75b0eb1f1ed
 product: opencode
 product_name: OpenCode
 record:
@@ -75,6 +75,8 @@ type: change
 # Faster Worktree Selection
 
 **OpenCode** · 2026-10-29 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://opencode.ai/changelog/v2.2.2) · from [[Releases/OpenCode/opencode-2026-10-29-v2-2-2-2b757877|v2.2.2]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -109,7 +111,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 75b8acd2d47f35c15825b65fda6003defa08c678d2541eb2cc05c0817f9f3bcb
+machine_hash: 28e0a07a26149ab972d85ea261af9192891615bb0255b75a25df96987c80e8f1
 product: devin
 product_name: Devin
 record:
@@ -62,6 +62,8 @@ type: change
 # Usage Analytics: PR Ratio Chart
 
 **Devin** · 2026-07-01 · [[Themes/editor-experience|Editor Experience]] · Launch · [Official source](https://docs.devin.ai/release-notes/2026) · from [[Releases/Devin/devin-2026-07-01-2026-07-01-070e4e1f|Devin updates — 2026-07-01]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -101,7 +103,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

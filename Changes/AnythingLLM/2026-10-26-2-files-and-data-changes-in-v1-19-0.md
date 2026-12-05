@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 91b63eb284602606ffcfe44f9bd6dd349c7d7ebb61db1ca8d486d6c088db584f
+machine_hash: 192662f6de165ac33fe4cd7f2f52c92b9887d69327fd42bdbaf7121f524d718c
 product: anythingllm
 product_name: AnythingLLM
 record:
@@ -61,6 +61,8 @@ type: change
 # 2 Files and Data changes in v1.19.0
 
 **AnythingLLM** · 2026-10-26 · [[Themes/file-data|Files and Data]] · Digest · [Official source](https://github.com/Mintplex-Labs/anything-llm/releases/tag/v1.19.0) · from [[Releases/AnythingLLM/anythingllm-2026-10-26-v1-19-0-github-422387962-7ad9a2a3|AnythingLLM v1.19.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -76,11 +78,11 @@ Source: https://github.com/Mintplex-Labs/anything-llm/releases/tag/v1.19.0
 <!-- chronolog:begin region="context" -->
 ## Also in this release
 
-- [[Changes/AnythingLLM/2026-10-26-2-context-window-changes-in-v1-19-0|2 Context Window changes in v1.19.0]] · Context Window
 - [[Changes/AnythingLLM/2026-10-26-6-model-support-changes-in-v1-19-0|6 Model Support changes in v1.19.0]] · Model Support
 - [[Changes/AnythingLLM/2026-10-26-chore-drop-api-key-fragments-from-web-search-error-messages-by-u00dxk2-in-https|chore: drop API key fragments from web search error messages]] · Search and Browsing
 - [[Changes/AnythingLLM/2026-10-26-apply-workspace-model-changes-to-agent-sessions-mid-thread-by-shatfield4-in-http|Apply workspace model changes to agent sessions mid-thread]] · Agent Mode
 - [[Changes/AnythingLLM/2026-10-26-support-mov-files-for-transcription-by-shatfield4-in-https-github-com-mintplex-l|Support .mov files for transcription]] · Voice and Audio
+- [[Changes/AnythingLLM/2026-10-26-2-context-window-changes-in-v1-19-0|2 other changes in v1.19.0]] · Other changes
 - [[Changes/AnythingLLM/2026-10-26-15-other-changes-in-v1-19-0|15 other changes in v1.19.0]] · Other changes
 <!-- chronolog:end -->
 
@@ -94,7 +96,7 @@ Source: https://github.com/Mintplex-Labs/anything-llm/releases/tag/v1.19.0
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-in-document-export-there-s-a-field-where-the-user-can-add-the-number-of-seconds|Timecode offset]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-in-document-export-there-s-a-field-where-the-user-can-add-the-number-of-seconds|Timecode offset]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

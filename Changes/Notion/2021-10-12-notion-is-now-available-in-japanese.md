@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 6d217b8305bec7912d7fa6d8e896050d7ed833d48d02227e4aa35518fa72a767
+machine_hash: 02d1aa78c01a2c6a2b37ee9291c6a58b668f8acf9fd58741d0ed5026e281de2d
 product: notion
 product_name: Notion
 record:
@@ -60,11 +60,11 @@ record:
   title: Notion is now available in Japanese
   type: change
 related_changes:
+- '[[Changes/Notion/2021-07-27-improved-calendar-view-on-ipad-android-tablets|Improved
+  Calendar view on iPad & Android tablets]]'
+- '[[Changes/Descript/2021-09-08-paste-attributes|Paste Attributes]]'
 - '[[Changes/Notion/2021-09-21-create-siri-shortcuts-to-your-notion-pages|Create Siri
   Shortcuts to your Notion pages]]'
-- '[[Changes/Notion/2021-09-21-find-your-notion-pages-in-search-on-iphone-ipad|Find
-  your Notion pages in Search on iPhone & iPad]]'
-- '[[Changes/Raycast/2021-09-23-macos-shortcuts|macOS Shortcuts]]'
 source_release: '[[Releases/Notion/notion-2021-10-12-https-www-notion-com-releases-2021-10-12-5b20e594|notion-2021-10-12-https-www-notion-com-releases-2021-10-12-5b20e594]]'
 source_type: notion_changelog
 theme: mobile-desktop
@@ -76,6 +76,8 @@ type: change
 # Notion is now available in Japanese
 
 **Notion** · 2021-10-12 · [[Themes/mobile-desktop|Mobile and Desktop]] · Launch · [Official source](https://www.notion.com/releases/2021-10-12) · from [[Releases/Notion/notion-2021-10-12-https-www-notion-com-releases-2021-10-12-5b20e594|Notion in Japanese 🇯🇵]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -104,14 +106,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Mobile and Desktop
 
-- Earlier: 2021-09-23 · Raycast · [[Changes/Raycast/2021-09-23-macos-shortcuts|macOS Shortcuts]]
+- Earlier: 2021-09-21 · Notion · [[Changes/Notion/2021-09-21-create-siri-shortcuts-to-your-notion-pages|Create Siri Shortcuts to your Notion pages]]
 - Later: 2021-10-19 · Notion · [[Changes/Notion/2021-10-19-better-comments-on-mobile|Better comments on mobile]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -8,7 +8,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 27f5164feb9efdc7ca06c3fe67be239eeca5847ee9d8c7b8330842265e16a345
+machine_hash: afcae483a5c4fe8ea43b70263aefafa990033c67d4149599191e6f97fb4da18f
 product: gemini-cli
 product_name: Gemini CLI
 record:
@@ -345,7 +345,6 @@ Source: https://github.com/google-gemini/gemini-cli/releases/tag/v0.29.0
 <!-- chronolog:begin region="context" -->
 ## Also in this release
 
-- [[Changes/Gemini CLI/2026-02-18-3-context-window-changes-in-v0-29-0|3 Context Window changes in v0.29.0]] · Context Window
 - [[Changes/Gemini CLI/2026-02-18-feat-expand-verify-release-to-macos-and-windows-by-yunaseoul-in-https-github-com|feat: expand verify-release to macOS and Windows]] · Mobile and Desktop
 - [[Changes/Gemini CLI/2026-02-18-7-developer-workflow-changes-in-v0-29-0|7 Developer Workflow changes in v0.29.0]] · Developer Workflow
 - [[Changes/Gemini CLI/2026-02-18-2-editor-experience-changes-in-v0-29-0|2 Editor Experience changes in v0.29.0]] · Editor Experience
@@ -355,7 +354,8 @@ Source: https://github.com/google-gemini/gemini-cli/releases/tag/v0.29.0
 - [[Changes/Gemini CLI/2026-02-18-2-memory-and-personalization-changes-in-v0-29-0|2 Memory and Personalization changes in v0.29.0]] · Memory and Personalization
 - [[Changes/Gemini CLI/2026-02-18-8-agent-mode-changes-in-v0-29-0|8 Agent Mode changes in v0.29.0]] · Agent Mode
 - [[Changes/Gemini CLI/2026-02-18-feat-plan-add-positive-test-case-and-update-eval-stability-policy-by-jerop-in-ht|feat(plan): add positive test case and update eval stability policy]] · Reliability and Performance
-- [[Changes/Gemini CLI/2026-02-18-11-model-support-changes-in-v0-29-0|11 Model Support changes in v0.29.0]] · Model Support
+- [[Changes/Gemini CLI/2026-02-18-3-context-window-changes-in-v0-29-0|3 other changes in v0.29.0]] · Other changes
+- [[Changes/Gemini CLI/2026-02-18-11-model-support-changes-in-v0-29-0|11 other changes in v0.29.0]] · Other changes
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->

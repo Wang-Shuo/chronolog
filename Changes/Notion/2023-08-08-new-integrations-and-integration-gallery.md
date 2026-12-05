@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: fa2d1dccd4a03e9c8e79b07f4b4b175eef189b5ced86891e50f265cfa627b5cf
+machine_hash: 71a2171cc01af561694c0ed61a36251af64f05946dbec6a21a69b621b273f737
 product: notion
 product_name: Notion
 record:
@@ -62,6 +62,8 @@ type: change
 # New integrations and integration gallery
 
 **Notion** · 2023-08-08 · [[Themes/apps-integrations|Apps and Integrations]] · Launch · [Official source](https://www.notion.com/releases/2023-08-08) · from [[Releases/Notion/notion-2023-08-08-https-www-notion-com-releases-2023-08-08-9256faff|Notion 2.32: new features for project management, AI, and more]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -84,13 +86,13 @@ type: change
 ## Nearby in Apps and Integrations
 
 - Earlier: 2023-07-28 · Cursor · [[Changes/Cursor/2023-07-28-more-robust-extension-handling-you-can-now-use-pre-release-extensions-again|More robust extension handling]]
-- Later: 2023-08-09 · Raycast · [[Changes/Raycast/2023-08-09-root-search-improved-app-running-indicator-to-properly-differentiate-between-app|Root Search : Improved app running indicator to properly differentiate between apps…]]
+- Later: 2023-08-10 · Ollama · [[Changes/Ollama/2023-08-10-ollama-langchain-integration-https-python-langchain-com-docs-integrations-llms-o|Ollama 🦜️🔗 LangChain…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

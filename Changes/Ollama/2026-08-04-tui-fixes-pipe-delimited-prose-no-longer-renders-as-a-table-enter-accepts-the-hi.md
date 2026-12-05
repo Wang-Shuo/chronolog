@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: cd3c753a37189f8281bc181a989c5fc1151db79c80edb12072f3ca4d4a0e02f7
+machine_hash: 3bbf6178228c4bb9ec2a06c44999ac55648cb3025785d2e89b39626f4b4d93af
 product: ollama
 product_name: Ollama
 record:
@@ -59,6 +59,8 @@ type: change
 # TUI fixes: pipe-delimited prose no longer renders as a table, Enter accepts…
 
 **Ollama** · 2026-08-04 · [[Themes/editor-experience|Editor Experience]] · [Official source](https://github.com/ollama/ollama/releases/tag/v0.32.6) · from [[Releases/Ollama/ollama-2026-08-04-v0-32-6-github-365064807-43cc54ab|v0.32.6]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,7 +88,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

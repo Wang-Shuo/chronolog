@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 495cebac23ef8a679ba2c5876b57d616af8c98f3a727cc55f0ae546b21cc7562
+machine_hash: edc5fbd73ea442ee7d7cbe43cb260b5b46fad06f6c03ee1b2bd2e590139e8462
 product: codex-cli
 product_name: Codex CLI
 record:
@@ -40,6 +40,12 @@ record:
   theme: context-window
   theme_matches: []
   theme_resolution: manual-semantic-rule-v2
+  theme_review:
+    rationale: The archived excerpt supports this product/theme scope.
+    reviewed_on: '2026-11-10'
+    reviewer: Codex · archived-evidence semantic review
+    source_sha256: a9e4384b1cd177e0e7560d810cc933ec5dbc76f89ba71a879873b9e624d2c6b3
+    theme: context-window
   title: '#6161 Include reasoning tokens in the context window calculation (#6161)'
   type: change
 related_changes:
@@ -59,6 +65,8 @@ type: change
 # #6161 Include reasoning tokens in the context window calculation (#6161)
 
 **Codex CLI** · 2025-11-04 · [[Themes/context-window|Context Window]] · [Official source](https://github.com/openai/codex/releases/tag/rust-v0.54.0) · from [[Releases/Codex CLI/codex-cli-2025-11-04-rust-v0-54-0-github-259667879-e60aafd4|0.54.0]]
+
+Theme classification reviewed: 2026-11-10 · Codex · archived-evidence semantic review. This is not a capability launch-date review.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -89,7 +97,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

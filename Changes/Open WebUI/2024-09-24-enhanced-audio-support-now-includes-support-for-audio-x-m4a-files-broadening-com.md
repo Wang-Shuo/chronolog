@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 2eaa66272cce8eff979093363554fe63fc1e15912a08afecf4368b97a6800786
+machine_hash: df5e3d9ca38b27359c4b48496fd30d289274540a130f842c198bdfd8ed7dc319
 product: open-webui
 product_name: Open WebUI
 record:
@@ -63,6 +63,8 @@ type: change
 # **🎵 Enhanced Audio Support**
 
 **Open WebUI** · 2024-09-24 · [[Themes/voice|Voice and Audio]] · [Official source](https://github.com/open-webui/open-webui/releases/tag/v0.3.24) · from [[Releases/Open WebUI/open-webui-2024-09-24-v0-3-24-github-176599575-c46b93e9|v0.3.24]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -94,7 +96,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

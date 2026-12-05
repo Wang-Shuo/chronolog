@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: dd14e68f28426d6fe12bc197402596590fcd9226e30825b5ccbd9d417526c04b
+machine_hash: 60a844c13dd8be51caf5cdd6772eac207f5ba0bd5234fce13bf553022909bf32
 product: cursor
 product_name: Cursor
 record:
@@ -61,6 +61,8 @@ type: change
 # This update patches search (Cmd/Win+Shift+F) and many extensions for and WSL and SSH users
 
 **Cursor** · 2023-07-12 · [[Themes/developer-workflow|Developer Workflow]] · [Official source](https://cursor.com/changelog/0-2-47) · from [[Releases/Cursor/cursor-2023-07-12-0-2-47-https-cursor-com-changelog-0-2-47-ee6b4a57|Patch for WSL/SSH (Search and Extensions)]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -83,7 +85,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
+- Earliest classified record in the tracked set (unreviewed): 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

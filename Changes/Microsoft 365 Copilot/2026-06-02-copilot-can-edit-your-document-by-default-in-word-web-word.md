@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: e01101742e3e9fbcd087d6a3352744f299d9a5ba0763bbeafdc7b078378f13ce
+machine_hash: b617e996de563a438eff2a66f4ede1b14fc2a9a0d35c2e5d8ad8a16bc9e702b3
 product: microsoft-365-copilot
 product_name: Microsoft 365 Copilot
 record:
@@ -65,6 +65,8 @@ type: change
 # Copilot can edit your document by default in Word [Web] (Word)
 
 **Microsoft 365 Copilot** · 2026-06-02 · [[Themes/file-data|Files and Data]] · Launch · [Official source](https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes#june-2-2026) · from [[Releases/Microsoft 365 Copilot/microsoft-365-copilot-2026-06-02-2026-06-02-2d78061d|Microsoft 365 Copilot updates — 2026-06-02]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -95,7 +97,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-in-document-export-there-s-a-field-where-the-user-can-add-the-number-of-seconds|Timecode offset]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-in-document-export-there-s-a-field-where-the-user-can-add-the-number-of-seconds|Timecode offset]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: b63e2d0e93feb7f42d6420325b6eeadec75b524fb6f56310c86bfa29372edfd5
+machine_hash: e4f855a1648091fd917a3c224840e8dfdca75179b212038e8de3a7701683527b
 product: notion
 product_name: Notion
 record:
@@ -66,6 +66,8 @@ type: change
 # Create and manage tasks right in Notion Calendar
 
 **Notion** · 2025-08-19 · [[Themes/automation-scheduling|Automation and Scheduling]] · Launch · [Official source](https://www.notion.com/releases/2025-08-19) · from [[Releases/Notion/notion-2025-08-19-https-www-notion-com-releases-2025-08-19-87113ed0|Notion 2.53: Offline mode]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -93,7 +95,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-change-gain-with-volume-automation|Change gain, with volume automation]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-change-gain-with-volume-automation|Change gain, with volume automation]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

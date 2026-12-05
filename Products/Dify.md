@@ -12,8 +12,8 @@ coverage:
   url: https://api.github.com/repos/langgenius/dify/releases
 created: '2023-05-15'
 date: '2026-11-04'
-description: 'Dify: 154 archived releases and 1101 tracked changes.'
-machine_hash: 1db3c7f896e6f0ba9208be76f3a9f5234c5f82cc9b44c65b96b80fa68615e7ed
+description: 'Dify: 154 archived releases and 1100 tracked changes.'
+machine_hash: 8f63a2cb9290e6419fa984c8d9156e8ca042e4440ee9f37686842a7051f96416
 modified: '2026-11-04'
 product: dify
 product_name: Dify
@@ -35,8 +35,8 @@ top_themes:
 - context-window
 - pricing-model
 - voice
-- accessibility-localization
 - automation-scheduling
+- accessibility-localization
 - multimodal
 - collaboration
 - enterprise-admin
@@ -45,7 +45,7 @@ top_themes:
 - image-generation
 - search-browsing
 - projects-workspaces
-verbosity_baseline: 7.15
+verbosity_baseline: 7.14
 ---
 
 <!-- chronolog:begin region="header" -->
@@ -85,20 +85,20 @@ No reviewed eras assigned yet. The release archive below is chronological.
 
 ## Themes
 <!-- chronolog:begin region="themes" -->
-- [[Themes/model-support|Model Support]] · 119 cards · ████████████
-- [[Themes/developer-workflow|Developer Workflow]] · 94 cards · █████████
-- [[Themes/apps-integrations|Apps and Integrations]] · 88 cards · █████████
-- [[Themes/file-data|Files and Data]] · 72 cards · ███████
-- [[Themes/reliability-performance|Reliability and Performance]] · 69 cards · ███████
+- [[Themes/model-support|Model Support]] · 110 cards · ████████████
+- [[Themes/developer-workflow|Developer Workflow]] · 94 cards · ██████████
+- [[Themes/apps-integrations|Apps and Integrations]] · 88 cards · ██████████
+- [[Themes/file-data|Files and Data]] · 72 cards · ████████
+- [[Themes/reliability-performance|Reliability and Performance]] · 69 cards · ████████
 - [[Themes/safety-privacy|Safety and Privacy]] · 66 cards · ███████
-- [[Themes/interface-experience|Interface Experience]] · 53 cards · █████
+- [[Themes/interface-experience|Interface Experience]] · 54 cards · ██████
 - [[Themes/editor-experience|Editor Experience]] · 49 cards · █████
-- Other changes · 157 cards
+- Other changes · 169 cards
 <!-- chronolog:end -->
 
 ## Recent releases
 <!-- chronolog:begin region="recent" -->
-- 2026-11-04 · [[Releases/Dify/dify-2026-11-04-1-19-0-github-433629888-738006ec|v1.19.0 - Trace Your Workflows, Layer by Layer]] · 18 cards
+- 2026-11-04 · [[Releases/Dify/dify-2026-11-04-1-19-0-github-433629888-738006ec|v1.19.0 - Trace Your Workflows, Layer by Layer]] · 17 cards
 - 2026-10-23 · [[Releases/Dify/dify-2026-10-23-1-18-0-github-421489030-879b0613|v1.18.0 — Smarter Agent Routing, Portable Apps, Deeper Workflow Visibility]] · 16 cards
 - 2026-09-10 · [[Releases/Dify/dify-2026-09-10-1-17-1-github-386157159-e472b6fe|v1.17.1 - Bug Fixes and Improvements]] · 19 cards
 - 2026-08-25 · [[Releases/Dify/dify-2026-08-25-1-17-0-github-376348099-66c16161|v1.17.0]] · 19 cards
@@ -281,15 +281,14 @@ Acquisition details, how cards are made and known gaps: [[About]].
 
 <!-- chronolog:begin region="changes" -->
 <details class="disclosure">
-<summary>All tracked changes (1,101 cards)</summary>
+<summary>All tracked changes (1,100 cards)</summary>
 
-**2026** · 251 cards
+**2026** · 250 cards
 
 - 2026-11-04 · Account and Access: [[Changes/Dify/2026-11-04-2-account-and-access-changes-in-1-19-0|2 Account and Access changes in 1.19.0]]
 - 2026-11-04 · Agent Mode: [[Changes/Dify/2026-11-04-14-agent-mode-changes-in-1-19-0|14 Agent Mode changes in 1.19.0]]
 - 2026-11-04 · Context Window: [[Changes/Dify/2026-11-04-6-context-window-changes-in-1-19-0|6 Context Window changes in 1.19.0]]
 - 2026-11-04 · Interface Experience: [[Changes/Dify/2026-11-04-2-interface-experience-changes-in-1-19-0|2 Interface Experience changes in 1.19.0]]
-- 2026-11-04 · Accessibility and Localization: [[Changes/Dify/2026-11-04-summary-strong-improvements-editing-accessibility-performance-and-operations-str|summarystrongImprovements · editing, accessibility, performance…]]
 - 2026-11-04 · Enterprise and Administration: [[Changes/Dify/2026-11-04-workspace-controls-enabling-or-disabling-provider-models-requires-an-owner-or-ad|Workspace controls: enabling or disabling provider models requires an owner…]]
 - 2026-11-04 · Safety and Privacy: [[Changes/Dify/2026-11-04-4-safety-and-privacy-changes-in-1-19-0|4 Safety and Privacy changes in 1.19.0]]
 - 2026-11-04 · Voice and Audio: [[Changes/Dify/2026-11-04-2-voice-and-audio-changes-in-1-19-0|2 Voice and Audio changes in 1.19.0]]
@@ -317,7 +316,7 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2026-10-23 · Model Support: [[Changes/Dify/2026-10-23-operations-archive-storage-supports-configurable-s3-addressing-style-the-api-ima|Operations: archive storage supports configurable S3 addressing style]]
 - 2026-10-23 · Context Window: [[Changes/Dify/2026-10-23-3-context-window-changes-in-1-18-0|3 Context Window changes in 1.18.0]]
 - 2026-10-23 · Accessibility and Localization: [[Changes/Dify/2026-10-23-3-accessibility-and-localization-changes-in-1-18-0|3 Accessibility and Localization changes in 1.18.0]]
-- 2026-10-23 · Memory and Personalization: [[Changes/Dify/2026-10-23-3-memory-and-personalization-changes-in-1-18-0|3 Memory and Personalization changes in 1.18.0]]
+- 2026-10-23 · Other changes: [[Changes/Dify/2026-10-23-3-memory-and-personalization-changes-in-1-18-0|3 other changes in 1.18.0]]
 - 2026-10-23 · Developer Workflow: [[Changes/Dify/2026-10-23-respect-xforward-headers-enabled-standalone-api-default-remains-false-bundled-co| /  RESPECT_XFORWARD_HEADERS_ENABLED  /  Standalone API default remains false]]
 - 2026-09-10 · Context Window: [[Changes/Dify/2026-09-10-6-context-window-changes-in-1-17-1|6 Context Window changes in 1.17.1]]
 - 2026-09-10 · Reliability and Performance: [[Changes/Dify/2026-09-10-a-plugin-could-exhaust-worker-memory-with-one-declared-number-the-blob-chunk-mer|A plugin could exhaust worker memory with one declared number. The blob chunk…]]
@@ -334,7 +333,7 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2026-09-10 · Collaboration: [[Changes/Dify/2026-09-10-3-collaboration-changes-in-1-17-1|3 Collaboration changes in 1.17.1]]
 - 2026-09-10 · Developer Workflow: [[Changes/Dify/2026-09-10-4-developer-workflow-changes-in-1-17-1|4 Developer Workflow changes in 1.17.1]]
 - 2026-09-10 · Agent Mode: [[Changes/Dify/2026-09-10-42-agent-mode-changes-in-1-17-1|42 Agent Mode changes in 1.17.1]]
-- 2026-09-10 · Model Support: [[Changes/Dify/2026-09-10-76-model-support-changes-in-1-17-1|76 Model Support changes in 1.17.1]]
+- 2026-09-10 · Other changes: [[Changes/Dify/2026-09-10-76-model-support-changes-in-1-17-1|76 other changes in 1.17.1]]
 - 2026-09-10 · Interface Experience: [[Changes/Dify/2026-09-10-8-interface-experience-changes-in-1-17-1|8 Interface Experience changes in 1.17.1]]
 - 2026-09-10 · Automation and Scheduling: [[Changes/Dify/2026-09-10-3-automation-and-scheduling-changes-in-1-17-1|3 Automation and Scheduling changes in 1.17.1]]
 - 2026-09-10 · Pricing Model: [[Changes/Dify/2026-09-10-4-pricing-model-changes-in-1-17-1|4 Pricing Model changes in 1.17.1]]
@@ -347,9 +346,9 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2026-08-25 · Other changes: [[Changes/Dify/2026-08-25-351-other-changes-in-1-17-0|351 other changes in 1.17.0]]
 - 2026-08-25 · Apps and Integrations: [[Changes/Dify/2026-08-25-28-apps-and-integrations-changes-in-1-17-0|28 Apps and Integrations changes in 1.17.0]]
 - 2026-08-25 · Account and Access: [[Changes/Dify/2026-08-25-13-account-and-access-changes-in-1-17-0|13 Account and Access changes in 1.17.0]]
-- 2026-08-25 · Model Support: [[Changes/Dify/2026-08-25-93-model-support-changes-in-1-17-0|93 Model Support changes in 1.17.0]]
+- 2026-08-25 · Other changes: [[Changes/Dify/2026-08-25-93-model-support-changes-in-1-17-0|93 other changes in 1.17.0]]
 - 2026-08-25 · Developer Workflow: [[Changes/Dify/2026-08-25-4-developer-workflow-changes-in-1-17-0|4 Developer Workflow changes in 1.17.0]]
-- 2026-08-25 · Agent Mode: [[Changes/Dify/2026-08-25-53-agent-mode-changes-in-1-17-0|53 Agent Mode changes in 1.17.0]]
+- 2026-08-25 · Other changes: [[Changes/Dify/2026-08-25-53-agent-mode-changes-in-1-17-0|53 other changes in 1.17.0]]
 - 2026-08-25 · Multimodal Input: [[Changes/Dify/2026-08-25-3-multimodal-input-changes-in-1-17-0|3 Multimodal Input changes in 1.17.0]]
 - 2026-08-25 · Editor Experience: [[Changes/Dify/2026-08-25-4-editor-experience-changes-in-1-17-0|4 Editor Experience changes in 1.17.0]]
 - 2026-08-25 · Automation and Scheduling: [[Changes/Dify/2026-08-25-feat-workflow-support-human-input-in-loop-and-iteration-by-laipz8200-in-https-gi|feat(workflow): support human input in loop and iteration]]
@@ -453,7 +452,7 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2026-04-29 · Pricing Model: [[Changes/Dify/2026-04-29-7-pricing-model-changes-in-1-14-0|7 Pricing Model changes in 1.14.0]]
 - 2026-04-29 · Editor Experience: [[Changes/Dify/2026-04-29-6-editor-experience-changes-in-1-14-0|6 Editor Experience changes in 1.14.0]]
 - 2026-04-29 · Accessibility and Localization: [[Changes/Dify/2026-04-29-2-accessibility-and-localization-changes-in-1-14-0|2 Accessibility and Localization changes in 1.14.0]]
-- 2026-04-29 · Model Support: [[Changes/Dify/2026-04-29-27-model-support-changes-in-1-14-0|27 Model Support changes in 1.14.0]]
+- 2026-04-29 · Other changes: [[Changes/Dify/2026-04-29-27-model-support-changes-in-1-14-0|27 other changes in 1.14.0]]
 - 2026-04-29 · Interface Experience: [[Changes/Dify/2026-04-29-10-interface-experience-changes-in-1-14-0|10 Interface Experience changes in 1.14.0]]
 - 2026-04-29 · Developer Workflow: [[Changes/Dify/2026-04-29-2-developer-workflow-changes-in-1-14-0|2 Developer Workflow changes in 1.14.0]]
 - 2026-04-29 · Files and Data: [[Changes/Dify/2026-04-29-13-files-and-data-changes-in-1-14-0|13 Files and Data changes in 1.14.0]]
@@ -497,7 +496,7 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2026-02-11 · Other changes: [[Changes/Dify/2026-02-11-97-other-changes-in-1-13-0|97 other changes in 1.13.0]]
 - 2026-02-11 · Accessibility and Localization: [[Changes/Dify/2026-02-11-added-dutch-nl-nl-language-support-across-backend-language-mapping-and-web-local|Added Dutch (nl-NL) language support across backend language mapping and web…]]
 - 2026-02-11 · Files and Data: [[Changes/Dify/2026-02-11-2-files-and-data-changes-in-1-13-0|2 Files and Data changes in 1.13.0]]
-- 2026-02-11 · Model Support: [[Changes/Dify/2026-02-11-2-model-support-changes-in-1-13-0|2 Model Support changes in 1.13.0]]
+- 2026-02-11 · Other changes: [[Changes/Dify/2026-02-11-2-model-support-changes-in-1-13-0|2 other changes in 1.13.0]]
 - 2026-02-11 · Developer Workflow: [[Changes/Dify/2026-02-11-please-use-the-following-command-instead-for-details-please-read-this-https-gith| Please use the following command instead]]
 - 2026-02-11 · Editor Experience: [[Changes/Dify/2026-02-11-review-edit-the-node-generates-a-ui-where-humans-can-review-ai-outputs-and-modif|Review & Edit: The node generates a UI where humans can review AI outputs…]]
 - 2026-02-11 · Pricing Model: [[Changes/Dify/2026-02-11-to-support-the-stateful-pause-resume-mechanism-required-by-hitl-and-provide-even|To support the stateful pause/resume mechanism required by HITL and provide…]]
@@ -515,7 +514,7 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2026-02-03 · Multimodal Input: [[Changes/Dify/2026-02-03-3-multimodal-input-changes-in-1-12-0|3 Multimodal Input changes in 1.12.0]]
 - 2026-02-03 · Agent Mode: [[Changes/Dify/2026-02-03-9-agent-mode-changes-in-1-12-0|9 Agent Mode changes in 1.12.0]]
 - 2026-02-03 · Files and Data: [[Changes/Dify/2026-02-03-7-files-and-data-changes-in-1-12-0|7 Files and Data changes in 1.12.0]]
-- 2026-02-03 · Model Support: [[Changes/Dify/2026-02-03-5-model-support-changes-in-1-12-0|5 Model Support changes in 1.12.0]]
+- 2026-02-03 · Other changes: [[Changes/Dify/2026-02-03-5-model-support-changes-in-1-12-0|5 other changes in 1.12.0]]
 - 2026-02-03 · Context Window: [[Changes/Dify/2026-02-03-5-context-window-changes-in-1-12-0|5 Context Window changes in 1.12.0]]
 - 2026-02-03 · Safety and Privacy: [[Changes/Dify/2026-02-03-9-safety-and-privacy-changes-in-1-12-0|9 Safety and Privacy changes in 1.12.0]]
 - 2026-02-03 · Accessibility and Localization: [[Changes/Dify/2026-02-03-chore-improve-accessibility-for-learn-more-link-by-khmandarrin-in-https-github-c|chore: improve accessibility for learn more link]]
@@ -564,7 +563,7 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2025-12-11 · Context Window: [[Changes/Dify/2025-12-11-2-context-window-changes-in-1-11-0|2 Context Window changes in 1.11.0]]
 - 2025-12-11 · Multimodal Input: [[Changes/Dify/2025-12-11-11-multimodal-input-changes-in-1-11-0|11 Multimodal Input changes in 1.11.0]]
 - 2025-12-11 · Safety and Privacy: [[Changes/Dify/2025-12-11-2-safety-and-privacy-changes-in-1-11-0|2 Safety and Privacy changes in 1.11.0]]
-- 2025-12-11 · Model Support: [[Changes/Dify/2025-12-11-9-model-support-changes-in-1-11-0|9 Model Support changes in 1.11.0]]
+- 2025-12-11 · Other changes: [[Changes/Dify/2025-12-11-9-model-support-changes-in-1-11-0|9 other changes in 1.11.0]]
 - 2025-12-11 · Interface Experience: [[Changes/Dify/2025-12-11-3-interface-experience-changes-in-1-11-0|3 Interface Experience changes in 1.11.0]]
 - 2025-12-11 · Reliability and Performance: [[Changes/Dify/2025-12-11-3-reliability-and-performance-changes-in-1-11-0|3 Reliability and Performance changes in 1.11.0]]
 - 2025-12-11 · Automation and Scheduling: [[Changes/Dify/2025-12-11-admin-api-keys-skip-csrf-automation-now-flows-smoother-than-espresso|Admin API Keys skip CSRF — automation now flows smoother than espresso]]
@@ -597,7 +596,7 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2025-11-13 · Editor Experience: [[Changes/Dify/2025-11-13-refactor-web-reuse-the-same-edit-custom-collection-modal-component-and-fix-the-p|refactor(web): reuse the same edit-custom-collection-modal component, and fix…]]
 - 2025-11-13 · Voice and Audio: [[Changes/Dify/2025-11-13-feat-add-audio-content-support-for-mcp-tools-by-ithacadream-in-https-github-com|feat: Add Audio Content Support for MCP Tools]]
 - 2025-11-13 · Apps and Integrations: [[Changes/Dify/2025-11-13-7-apps-and-integrations-changes-in-1-10-0|7 Apps and Integrations changes in 1.10.0]]
-- 2025-11-13 · Model Support: [[Changes/Dify/2025-11-13-5-model-support-changes-in-1-10-0|5 Model Support changes in 1.10.0]]
+- 2025-11-13 · Other changes: [[Changes/Dify/2025-11-13-5-model-support-changes-in-1-10-0|5 other changes in 1.10.0]]
 - 2025-11-13 · Account and Access: [[Changes/Dify/2025-11-13-chore-improve-the-user-experience-of-not-login-into-apps-by-iamjoel-in-https-git|chore: improve the user experience of not login into apps]]
 - 2025-10-22 · Model Support: [[Changes/Dify/2025-10-22-8-model-support-changes-in-1-9-2|8 Model Support changes in 1.9.2]]
 - 2025-10-22 · Apps and Integrations: [[Changes/Dify/2025-10-22-12-apps-and-integrations-changes-in-1-9-2|12 Apps and Integrations changes in 1.9.2]]
@@ -677,7 +676,7 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2025-07-28 · Interface Experience: [[Changes/Dify/2025-07-28-3-interface-experience-changes-in-1-7-1|3 Interface Experience changes in 1.7.1]]
 - 2025-07-23 · Other changes: [[Changes/Dify/2025-07-23-90-other-changes-in-1-7-0|90 other changes in 1.7.0]]
 - 2025-07-23 · Accessibility and Localization: [[Changes/Dify/2025-07-23-refactor-centralize-email-internationalization-handling-by-laipz8200-in-https-gi|refactor: centralize email internationalization handling]]
-- 2025-07-23 · Model Support: [[Changes/Dify/2025-07-23-2-model-support-changes-in-1-7-0|2 Model Support changes in 1.7.0]]
+- 2025-07-23 · Other changes: [[Changes/Dify/2025-07-23-2-model-support-changes-in-1-7-0|2 other changes in 1.7.0]]
 - 2025-07-23 · Voice and Audio: [[Changes/Dify/2025-07-23-2-voice-and-audio-changes-in-1-7-0|2 Voice and Audio changes in 1.7.0]]
 - 2025-07-23 · Interface Experience: [[Changes/Dify/2025-07-23-3-interface-experience-changes-in-1-7-0|3 Interface Experience changes in 1.7.0]]
 - 2025-07-23 · Developer Workflow: [[Changes/Dify/2025-07-23-minor-typo-fix-remove-debug-code-and-fix-typo-by-neatguycoding-in-https-github-c|minor typo fix: remove debug code and fix typo]]
@@ -737,11 +736,11 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2025-05-27 · Other changes: [[Changes/Dify/2025-05-27-47-other-changes-in-1-4-1|47 other changes in 1.4.1]]
 - 2025-05-27 · Files and Data: [[Changes/Dify/2025-05-27-3-files-and-data-changes-in-1-4-1|3 Files and Data changes in 1.4.1]]
 - 2025-05-27 · Account and Access: [[Changes/Dify/2025-05-27-refactor-consolidate-flask-login-authentication-logic-by-laipz8200-in-https-gith|refactor: Consolidate Flask-Login Authentication Logic]]
-- 2025-05-27 · Voice and Audio: [[Changes/Dify/2025-05-27-2-voice-and-audio-changes-in-1-4-1|2 Voice and Audio changes in 1.4.1]]
+- 2025-05-27 · Interface Experience: [[Changes/Dify/2025-05-27-2-voice-and-audio-changes-in-1-4-1|2 Interface Experience changes in 1.4.1]]
 - 2025-05-27 · Interface Experience: [[Changes/Dify/2025-05-27-feat-workflow-add-variable-node-jump-navigation-and-persist-node-dimensions-posi|feat(workflow): Add variable node jump navigation and persist node dimensions/position]]
 - 2025-05-27 · Developer Workflow: [[Changes/Dify/2025-05-27-2-developer-workflow-changes-in-1-4-1|2 Developer Workflow changes in 1.4.1]]
 - 2025-05-27 · Reliability and Performance: [[Changes/Dify/2025-05-27-performance-optimizations-improved-several-workflows-including-the-validation-lo|Performance Optimizations: Improved several workflows, including the validation…]]
-- 2025-05-27 · Model Support: [[Changes/Dify/2025-05-27-3-model-support-changes-in-1-4-1|3 Model Support changes in 1.4.1]]
+- 2025-05-27 · Other changes: [[Changes/Dify/2025-05-27-3-model-support-changes-in-1-4-1|3 other changes in 1.4.1]]
 - 2025-05-27 · Safety and Privacy: [[Changes/Dify/2025-05-27-3-safety-and-privacy-changes-in-1-4-1|3 Safety and Privacy changes in 1.4.1]]
 - 2025-05-15 · Automation and Scheduling: [[Changes/Dify/2025-05-15-refactor-workflow-revamp-logging-module-for-loop-iteration-nodes-by-auxpd-in-htt|refactor(workflow): revamp logging module for loop & iteration nodes]]
 - 2025-05-15 · Apps and Integrations: [[Changes/Dify/2025-05-15-5-apps-and-integrations-changes-in-1-4-0|5 Apps and Integrations changes in 1.4.0]]
@@ -1361,7 +1360,7 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2023-07-27 · Other changes: [[Changes/Dify/2023-07-27-12-other-changes-in-0-3-11|12 other changes in 0.3.11]]
 - 2023-07-27 · Developer Workflow: [[Changes/Dify/2023-07-27-add-clean-unused-dataset-command-by-johnjyong-in-https-github-com-langgenius-dif|add clean unused dataset command]]
 - 2023-07-27 · Voice and Audio: [[Changes/Dify/2023-07-27-feat-application-api-add-speech-to-text-by-zxhlyh-in-https-github-com-langgenius|Feat/application api add speech to text]]
-- 2023-07-27 · Agent Mode: [[Changes/Dify/2023-07-27-3-agent-mode-changes-in-0-3-11|3 Agent Mode changes in 0.3.11]]
+- 2023-07-27 · Other changes: [[Changes/Dify/2023-07-27-3-agent-mode-changes-in-0-3-11|3 other changes in 0.3.11]]
 - 2023-07-18 · Model Support: [[Changes/Dify/2023-07-18-feat-remove-davinci-required-model-from-azure-provider-by-takatost-in-https-gith|feat: remove davinci required model from azure provider]]
 - 2023-07-18 · Developer Workflow: [[Changes/Dify/2023-07-18-feat-add-bash-before-entrypoint-sh-in-dockerfile-by-takatost-in-https-github-com|feat: add bash before entrypoint.sh in Dockerfile]]
 - 2023-07-18 · Apps and Integrations: [[Changes/Dify/2023-07-18-feat-add-ruby-sdk-by-crazywoola-in-https-github-com-langgenius-dify-pull-583|Feat/add ruby sdk]]

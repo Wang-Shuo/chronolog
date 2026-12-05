@@ -1,23 +1,25 @@
 ---
 card_id: lovable-2025-11-05-a8cfc4
 date: '2025-11-05'
-description: 'Lovable · 2025-11-05 · Enterprise and Administration: Published projects
-  can now be set to "workspace-only" access, requiring authentication and limiting…'
+description: 'Lovable · 2025-11-05 · Account and Access: Published projects can now
+  be set to "workspace-only" access, requiring authentication and limiting access
+  to your…'
 diffusion:
-  first_in_tracked: '[[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export
-    members as CSV (for Enterprise Plans) Quickly download a list of the people…]]'
+  first_in_tracked: "[[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign
+    into Notion with your Apple ID \U0001F5DD️ The perfect combination of speedy and
+    secure]]"
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 2122
+  lag_days: 1926
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
-  theme: enterprise-admin
+  theme: account-access
   tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 0aca29067f37964d7ab365b18caf8f1c7fd0487eedd97d5927ba7fff286d37e0
+machine_hash: cf505c336d1445079f38066aa29d3239106c290419b6cb70aa274ad849980cee
 product: lovable
 product_name: Lovable
 record:
@@ -40,16 +42,20 @@ record:
   slug: workspace-only-publishing-business-enterprise-plans
   source_release: lovable-2025-11-05-2025-11-05-d6fd95df
   source_type: lovable_changelog
-  theme: enterprise-admin
+  theme: account-access
+  theme_resolution: semantic-boundary-review-v1
   title: Workspace-only publishing (Business & Enterprise plans)**
   type: change
 related_changes:
-- '[[Changes/Devin/2025-10-31-clone-repository-via-api|Clone Repository via API]]'
-- '[[Changes/Replit/2025-10-31-bulk-delete-for-organizations|Bulk delete for organizations]]'
-- '[[Changes/Replit/2025-10-31-teams-and-enterprise|Teams and Enterprise]]'
+- '[[Changes/GitHub Copilot CLI/2025-11-03-support-for-copilot-github-token-environment-variable-for-authentication-takes-p|Support
+  for COPILOT_GITHUB_TOKEN environment variable for authentication…]]'
+- '[[Changes/Codex CLI/2025-11-04-6159-fix-typo-in-error-message-for-oauth-login-6159|♯6159
+  Fix typo in error message for OAuth login (♯6159)]]'
+- '[[Changes/Gemini CLI/2025-11-04-disable-model-routing-for-oauth-users-by-mrcabbage972-in-https-github-com-google|Disable
+  model routing for oauth users]]'
 source_release: '[[Releases/Lovable/lovable-2025-11-05-2025-11-05-d6fd95df|lovable-2025-11-05-2025-11-05-d6fd95df]]'
 source_type: lovable_changelog
-theme: enterprise-admin
+theme: account-access
 title: Workspace-only publishing (Business & Enterprise plans)
 type: change
 ---
@@ -57,7 +63,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # Workspace-only publishing (Business & Enterprise plans)**
 
-**Lovable** · 2025-11-05 · [[Themes/enterprise-admin|Enterprise and Administration]] · Launch · [Official source](https://docs.lovable.dev/changelog) · from [[Releases/Lovable/lovable-2025-11-05-2025-11-05-d6fd95df|Lovable updates — 2025-11-05]]
+**Lovable** · 2025-11-05 · [[Themes/account-access|Account and Access]] · Launch · [Official source](https://docs.lovable.dev/changelog) · from [[Releases/Lovable/lovable-2025-11-05-2025-11-05-d6fd95df|Lovable updates — 2025-11-05]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -78,16 +86,16 @@ type: change
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Enterprise and Administration
+## Nearby in Account and Access
 
-- Earlier: 2025-10-31 · Replit · [[Changes/Replit/2025-10-31-teams-and-enterprise|Teams and Enterprise]]
-- Later: 2025-11-06 · Open WebUI · [[Changes/Open WebUI/2025-11-06-looking-for-an-enterprise-plan-https-docs-openwebui-com-enterprise-speak-with-ou| Looking for an Enterprise Plan((source link)]]
+- Earlier: 2025-11-04 · Gemini CLI · [[Changes/Gemini CLI/2025-11-04-disable-model-routing-for-oauth-users-by-mrcabbage972-in-https-github-com-google|Disable model routing for oauth users]]
+- Later: 2025-11-05 · Ollama · [[Changes/Ollama/2025-11-05-ollama-will-now-show-login-instructions-when-switching-to-a-cloud-model-in-inter|Ollama will now show login instructions when switching to a cloud model…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

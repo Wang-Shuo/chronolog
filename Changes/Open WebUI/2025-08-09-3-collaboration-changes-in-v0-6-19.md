@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 90e144a8bac51eef527d0474824cfc8d60c516fef50916848eaf560e26a939a4
+machine_hash: e9565d704b3eac93fd3d318b9b3e0514ebd28ebf425009fca3bee1143ec33a3d
 product: open-webui
 product_name: Open WebUI
 record:
@@ -52,10 +52,9 @@ record:
   title: 3 Collaboration changes in v0.6.19
   type: change
 related_changes:
+- '[[Changes/Claude/2025-08-01-project-sharing|Project Sharing]]'
 - '[[Changes/Cursor/2025-08-06-ai-code-tracking-api-get-commit-level-visibility-into-ai-usage-and-accepted-chan|AI
   code tracking API]]'
-- '[[Changes/Replit/2025-08-08-streamline-your-team-management-with-enhanced-scim-https-docs-replit-com-teams-i|Streamline
-  your team management with enhanced…]]'
 - '[[Changes/Replit/2025-08-08-replit-app-to-organization-transfer|Replit App to Organization
   transfer]]'
 source_release: '[[Releases/Open WebUI/open-webui-2025-08-09-v0-6-19-github-238805134-e05b9243|open-webui-2025-08-09-v0-6-19-github-238805134-e05b9243]]'
@@ -69,6 +68,8 @@ type: change
 # 3 Collaboration changes in v0.6.19
 
 **Open WebUI** · 2025-08-09 · [[Themes/collaboration|Collaboration]] · Digest · [Official source](https://github.com/open-webui/open-webui/releases/tag/v0.6.19) · from [[Releases/Open WebUI/open-webui-2025-08-09-v0-6-19-github-238805134-e05b9243|v0.6.19]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -116,7 +117,7 @@ Source: https://github.com/open-webui/open-webui/releases/tag/v0.6.19
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
+- Earliest classified record in the tracked set (unreviewed): 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

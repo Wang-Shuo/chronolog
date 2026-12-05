@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 99d134c44cb28c7bc76c35b781ba6d12901116db40a1c8865c1430d340ace826
+machine_hash: c674f67c7d781b6f4e16e9015498e4c8c6640ed793ad067c184639467e6a77ec
 product: google-antigravity
 product_name: Google Antigravity
 record:
@@ -72,6 +72,8 @@ type: change
 # 5 Interface Experience changes in HUB v2.2.1 — Antigravity Guide, audio…
 
 **Google Antigravity** · 2026-06-25 · [[Themes/interface-experience|Interface Experience]] · Digest · [Official source](https://antigravity.google/releases?tab=hub&version=2.2.1) · from [[Releases/Google Antigravity/google-antigravity-2026-06-25-rel-hub-2-2-1-521749ad|HUB v2.2.1 — Antigravity Guide, audio support, search improvements, and performance fixes]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -116,7 +118,7 @@ Source: https://antigravity.google/releases?tab=hub&version=2.2.1
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

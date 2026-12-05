@@ -2,9 +2,9 @@
 changes_count: 5
 date: '2026-06-22'
 description: 'Google Antigravity release IDE v2.1.1 — Model quota screen and agent
-  security fixes on 2026-06-22: 5 tracked changes across Safety and Privacy, Agent
-  Mode…'
-machine_hash: 84fbf8f343c8469c9241fd16f2057a8bc00a4f39c6d9f7f9f1e171da8ad6b261
+  security fixes on 2026-06-22: 5 tracked changes across Safety and Privacy, Apps
+  and…'
+machine_hash: 98827d8c4f54da068f7c83826d0d269df6954e1320fa559311cb7c702739fc7d
 product: google-antigravity
 product_name: Google Antigravity
 record:
@@ -48,6 +48,6 @@ Tracked 5 cards from 6 candidate lines.
 - [[Changes/Google Antigravity/2026-06-22-2-apps-and-integrations-changes-in-ide-v2-1-1-model-quota-screen|2 Apps and Integrations changes in IDE v2.1.1 — Model quota screen…]] · Apps and Integrations · Digest
 - [[Changes/Google Antigravity/2026-06-22-fixed-agent-permission-issue-fixed-the-bug-where-changes-to-the-agent-security-m|Fixed Agent Permission Issue]] · Safety and Privacy · Fix
 - [[Changes/Google Antigravity/2026-06-22-quota-screen-redesign-clearer-unambiguous-view-into-used-versus-remaining-credit|Quota screen redesign]] · Pricing Model · Policy
-- [[Changes/Google Antigravity/2026-06-22-new-entries-in-the-sensitive-paths-list-vscode-and-cache-are-now-recognized-as-s|New entries in the sensitive paths list]] · Agent Mode
+- [[Changes/Google Antigravity/2026-06-22-new-entries-in-the-sensitive-paths-list-vscode-and-cache-are-now-recognized-as-s|New entries in the sensitive paths list]] · Safety and Privacy
 - [[Changes/Google Antigravity/2026-06-22-model-quota-screen-and-agent-security-fixes|Model quota screen and agent security fixes]] · Safety and Privacy · Policy
 <!-- chronolog:end -->

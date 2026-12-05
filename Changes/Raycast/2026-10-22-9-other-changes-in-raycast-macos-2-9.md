@@ -8,7 +8,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: d3fa0310f353c159902331439109ee0044682002aa193b0cb7d07314048e8254
+machine_hash: e025b7e4b05abb8a86f4bfbe2af03bb76391b053bcd28e66d9a9d9c83576759d
 product: raycast
 product_name: Raycast
 record:
@@ -97,7 +97,7 @@ Source: https://www.raycast.com/changelog/macos/2-9
 - [[Changes/Raycast/2026-10-22-ai-chat-commands-sent-to-ai-chat-such-as-send-to-ai-chat-or-dictation-now-respec|AI Chat : Commands sent to AI Chat (such as Send to AI Chat or Dictation) now…]] · Voice and Audio
 - [[Changes/Raycast/2026-10-22-2-reliability-and-performance-changes-in-raycast-macos-2-9|2 Reliability and Performance changes in Raycast macos 2.9]] · Reliability and Performance
 - [[Changes/Raycast/2026-10-22-2-interface-experience-changes-in-raycast-macos-2-9|2 Interface Experience changes in Raycast macos 2.9]] · Interface Experience
-- [[Changes/Raycast/2026-10-22-this-update-brings-new-commands-useful-improvements-and-plenty-of-fixes-across-r|This update brings new commands, useful improvements, and plenty of fixes across Raycast]] · Memory and Personalization
+- [[Changes/Raycast/2026-10-22-this-update-brings-new-commands-useful-improvements-and-plenty-of-fixes-across-r|This update brings new commands, useful improvements, and plenty of fixes across Raycast]] · Interface Experience
 - [[Changes/Raycast/2026-10-22-restart-frontmost-app-new-command-that-quits-and-reopens-the-app-you-re-currentl-de4944|Restart Frontmost App : New command that quits and reopens the app you're currently using]] · Developer Workflow
 <!-- chronolog:end -->
 

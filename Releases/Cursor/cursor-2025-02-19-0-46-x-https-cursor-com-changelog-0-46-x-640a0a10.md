@@ -2,8 +2,8 @@
 changes_count: 12
 date: '2025-02-19'
 description: 'Cursor release Agent is ready and UI refresh on 2025-02-19: 12 tracked
-  changes across Agent Mode, Apps and Integrations, Editor Experience, Context Window…'
-machine_hash: 8caec8c99978796102b095f5055b16ffcdc77dabc4479cd7ec22d6b9aeae3ec9
+  changes across Agent Mode, Apps and Integrations, Editor Experience, Interface…'
+machine_hash: c99bffecde14a750fc6803c0f2f99cd39103122ece0abeebe4bdd626b2f898c5
 product: cursor
 product_name: Cursor
 record:
@@ -46,7 +46,7 @@ Tracked 12 cards from 26 candidate lines; 1 line pending review.
 - [[Changes/Cursor/2025-02-19-2-apps-and-integrations-changes-in-0-46-x|2 Apps and Integrations changes in 0.46.x]] · Apps and Integrations · Digest
 - [[Changes/Cursor/2025-02-19-ignore-files-cursorignore-now-blocks-files-from-being-added-in-chat-or-sent-up-f|Ignore files: .cursorignore now blocks files from being added in chat or sent up…]] · Editor Experience
 - [[Changes/Cursor/2025-02-19-0-46-9-memory-and-performances-fixes-composer-chat-remembers-your-last-mode-sele|0.46.9: Memory and performances fixes, composer/chat remembers your last mode…]] · Memory and Personalization
-- [[Changes/Cursor/2025-02-19-ui-refresh-phase-one-of-a-fresh-coat-of-paint-with-new-default-cursor-themes-des|UI refresh: Phase one of a fresh coat of paint with new default Cursor themes…]] · Context Window
+- [[Changes/Cursor/2025-02-19-ui-refresh-phase-one-of-a-fresh-coat-of-paint-with-new-default-cursor-themes-des|UI refresh: Phase one of a fresh coat of paint with new default Cursor themes…]] · Agent Mode
 - [[Changes/Cursor/2025-02-19-tab-rebinding-tab-suggestions-can-now-be-rebound-to-a-different-keybinding-using|Tab rebinding: Tab suggestions can now be rebound to a different keybinding using…]] · Editor Experience
 - [[Changes/Cursor/2025-02-19-agent-is-ready-agent-is-now-the-default-mode-bringing-a-more-powerful-and-unifie|Agent is ready: Agent is now the default mode, bringing a more powerful and unified…]] · Agent Mode
 - [[Changes/Cursor/2025-02-19-agent-tool-limit-upon-reaching-the-25-tool-call-limit-you-can-press-continue-to|Agent tool limit]] · Agent Mode

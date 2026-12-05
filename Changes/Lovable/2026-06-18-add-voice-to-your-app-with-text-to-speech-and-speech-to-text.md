@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: c9b53232ac1617b6fc182360652aaca2f5e49939f0115a1c7edad32add0c292d
+machine_hash: 621ec1170adf4411cd42eca142c3c2a10efb5d027459075ac3150cc867e9981a
 product: lovable
 product_name: Lovable
 record:
@@ -56,8 +56,8 @@ record:
   title: Add voice to your app with text-to-speech and speech-to-text
   type: change
 related_changes:
-- '[[Changes/Wispr Flow/2026-06-17-always-on-live-dictation-timer-ios|Always-On Live
-  Dictation Timer (iOS)]]'
+- '[[Changes/Wispr Flow/2026-06-17-a-more-reliable-wispr-flow-desktop|A more reliable
+  Wispr Flow (Desktop)]]'
 - '[[Changes/Wispr Flow/2026-06-17-never-lose-a-dictation-again-ios|Never Lose a Dictation
   Again (iOS)]]'
 - '[[Changes/ChatGPT/2026-06-18-help-with-pronunciations-chatgpt-can-now-include-text-and-audio-pronunciation-gu|Help
@@ -73,6 +73,8 @@ type: change
 # Add voice to your app with text-to-speech and speech-to-text
 
 **Lovable** · 2026-06-18 · [[Themes/voice|Voice and Audio]] · Launch · [Official source](https://docs.lovable.dev/changelog) · from [[Releases/Lovable/lovable-2026-06-18-2026-06-18-3e62b64d|Lovable updates — 2026-06-18]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -105,7 +107,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

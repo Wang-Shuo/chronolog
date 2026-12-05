@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 3a19f341563b5485b3565c1bb201d164c20e2eeb2f8fe474038d09ed4eddc5ef
+machine_hash: 07ec36eb0a1e50c3e5d594928f406ed2638ef53b20bbf2cca5415ad18e106c41
 product: raycast
 product_name: Raycast
 record:
@@ -61,6 +61,8 @@ type: change
 # AI: The AI Chat/Quick AI Web Search setting now works even if the Ask Web command…
 
 **Raycast** · 2025-05-21 · [[Themes/search-browsing|Search and Browsing]] · [Official source](https://www.raycast.com/changelog/macos-v1/1-99-0) · from [[Releases/Raycast/raycast-2025-05-21-macos-v1-1-99-0-7acb0146|Raycast macos-v1 1.99.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -88,7 +90,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-05-28 · Descript · [[Changes/Descript/2020-05-28-added-ability-to-batch-delete-ignore-search-results|Added ability to batch delete/ignore search results]]
+- Earliest classified record in the tracked set (unreviewed): 2020-05-28 · Descript · [[Changes/Descript/2020-05-28-added-ability-to-batch-delete-ignore-search-results|Added ability to batch delete/ignore search results]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

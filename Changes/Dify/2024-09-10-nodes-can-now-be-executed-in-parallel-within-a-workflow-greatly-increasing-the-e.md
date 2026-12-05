@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 8f70851dbe38d52be6b7ab782dff22554fd5c6ee5f25a56bb29a6af7f5c52014
+machine_hash: 8d0c0073f75f630757dcb1f87e86cc9cc0689d05e4ce75c6743a5ef8c877cd6b
 product: dify
 product_name: Dify
 record:
@@ -56,8 +56,8 @@ record:
   title: Nodes can now be executed in parallel within a workflow, greatly increasing…
   type: change
 related_changes:
-- "[[Changes/Open WebUI/2024-09-04-websocket-connection-prioritization-modified-socket-io-configuration-to-prefer-w|\U0001F517
-  Websocket Connection Prioritization]]"
+- "[[Changes/Open WebUI/2024-09-04-user-agent-in-comfyui-added-default-headers-in-comfyui-to-fix-access-issues-impr|\U0001F6E0️
+  User Agent in ComfyUI]]"
 - '[[Changes/Ollama/2024-09-06-2-reliability-and-performance-changes-in-v0-3-10|2
   Reliability and Performance changes in v0.3.10]]'
 - "[[Changes/Open WebUI/2024-09-07-message-re-rendering-fixed-an-issue-causing-all-response-messages-to-re-render-w|\U0001F504
@@ -73,6 +73,8 @@ type: change
 # Nodes can now be executed in parallel within a workflow, greatly increasing…
 
 **Dify** · 2024-09-10 · [[Themes/reliability-performance|Reliability and Performance]] · [Official source](https://github.com/langgenius/dify/releases/tag/0.8.0) · from [[Releases/Dify/dify-2024-09-10-0-8-0-github-174308904-2a45a31c|v0.8.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -104,7 +106,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

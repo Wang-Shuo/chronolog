@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 6a42eda4e6230974769336beeaa5bc2df2e11c612703a54266367344e3a34aea
+machine_hash: 49ff0490f8160f9562692765ad0a8581a313fef6f3d317a48ea7d830535b7604
 product: elevenlabs
 product_name: ElevenLabs
 record:
@@ -47,6 +47,7 @@ related_changes:
 - '[[Changes/ElevenLabs/2025-09-15-mcp-server|MCP Server]]'
 source_release: '[[Releases/ElevenLabs/elevenlabs-2025-09-15-2025-09-15-0a9f0a8a|elevenlabs-2025-09-15-2025-09-15-0a9f0a8a]]'
 source_type: elevenlabs_changelog
+superseded: true
 theme: apps-integrations
 title: SDK Releases
 type: change

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: af0204b62965a42a4e91648fdbc7eb029e45cd279669cba51fba6091a0a5cdcf
+machine_hash: b767702a8499960fa068d7dd191970da2973aeb081dd1980133ddc7470ebbd5a
 product: codex-cli
 product_name: Codex CLI
 record:
@@ -57,6 +57,8 @@ type: change
 # #9718 feat(tui) /personality @dylan-hurd-oai
 
 **Codex CLI** · 2026-01-27 · [[Themes/memory|Memory and Personalization]] · [Official source](https://github.com/openai/codex/releases/tag/rust-v0.92.0) · from [[Releases/Codex CLI/codex-cli-2026-01-27-rust-v0-92-0-github-280265755-5634ff7c|0.92.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -90,7 +92,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-20 · ChatGPT · [[Changes/ChatGPT/2023-07-20-we-re-starting-to-roll-out-custom-instructions-giving-you-more-control-over-chat-37833c|Custom instructions are rolling out in beta]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-20 · ChatGPT · [[Changes/ChatGPT/2023-07-20-we-re-starting-to-roll-out-custom-instructions-giving-you-more-control-over-chat-37833c|Custom instructions are rolling out in beta]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

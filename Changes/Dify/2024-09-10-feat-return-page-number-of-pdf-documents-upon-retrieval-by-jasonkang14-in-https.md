@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: d25b542f53931e980d2ede3924dda273f6a30e9dce1d62dddc0dfef8d86e60ec
+machine_hash: 67df6fcf0afc45e1fc5e2b3b27328d00b287db1463aebec6b73fcc6ee68237e7
 product: dify
 product_name: Dify
 record:
@@ -59,6 +59,8 @@ type: change
 # feat: return page number of pdf documents upon retrieval
 
 **Dify** · 2024-09-10 · [[Themes/file-data|Files and Data]] · [Official source](https://github.com/langgenius/dify/releases/tag/0.8.0) · from [[Releases/Dify/dify-2024-09-10-0-8-0-github-174308904-2a45a31c|v0.8.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -90,7 +92,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-in-document-export-there-s-a-field-where-the-user-can-add-the-number-of-seconds|Timecode offset]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-in-document-export-there-s-a-field-where-the-user-can-add-the-number-of-seconds|Timecode offset]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

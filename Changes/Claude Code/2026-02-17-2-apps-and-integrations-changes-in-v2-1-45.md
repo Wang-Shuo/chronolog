@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 4a3bf82eab36c76541c2d0baa75143087e75f28bb1752ea1288dfcb450ba4150
+machine_hash: ac0f13a17869258c15593e8ea972c545dcbb2bef70a8711b1c5202427f79e035
 product: claude-code
 product_name: Claude Code
 record:
@@ -45,8 +45,8 @@ record:
   title: 2 Apps and Integrations changes in v2.1.45
   type: change
 related_changes:
+- '[[Changes/ElevenLabs/2026-02-16-javascript-sdk|JavaScript SDK]]'
 - '[[Changes/ElevenLabs/2026-02-16-python-sdk|Python SDK]]'
-- '[[Changes/ElevenLabs/2026-02-16-sdk-releases|SDK Releases]]'
 - '[[Changes/OpenCode/2026-02-16-core-bump-gitlab-provider-and-auth-plugin-for-mid-session-token-refresh|Core
   Bump GitLab provider and auth plugin for mid-session token refresh]]'
 source_release: '[[Releases/Claude Code/claude-code-2026-02-17-v2-1-45-github-287379410-d0651fb6|claude-code-2026-02-17-v2-1-45-github-287379410-d0651fb6]]'
@@ -60,6 +60,8 @@ type: change
 # 2 Apps and Integrations changes in v2.1.45
 
 **Claude Code** · 2026-02-17 · [[Themes/apps-integrations|Apps and Integrations]] · Digest · [Official source](https://github.com/anthropics/claude-code/releases/tag/v2.1.45) · from [[Releases/Claude Code/claude-code-2026-02-17-v2-1-45-github-287379410-d0651fb6|v2.1.45]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -93,7 +95,7 @@ Source: https://github.com/anthropics/claude-code/releases/tag/v2.1.45
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

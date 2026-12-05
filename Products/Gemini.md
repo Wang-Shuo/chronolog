@@ -14,7 +14,7 @@ coverage:
 created: '2023-04-10'
 date: '2026-10-13'
 description: 'Gemini: 96 archived releases and 126 tracked changes.'
-machine_hash: b85f38b847b7fdeab679506cf3e9162c3c81a590f30ef4e57ee72b2dc5557465
+machine_hash: 78e68069b01d9e13652cff15c0e329b36438fa0e23e8f67ef2426e8ceca8b395
 modified: '2026-10-13'
 product: gemini
 product_name: Gemini
@@ -25,23 +25,24 @@ title: Gemini
 top_themes:
 - model-support
 - mobile-desktop
-- apps-integrations
-- context-window
 - file-data
+- context-window
+- apps-integrations
 - safety-privacy
 - interface-experience
 - pricing-model
 - collaboration
 - voice
-- enterprise-admin
 - image-generation
-- multimodal
-- automation-scheduling
+- enterprise-admin
 - reliability-performance
+- multimodal
+- memory
 - editor-experience
 - agent-mode
+- automation-scheduling
+- learning-tools
 - search-browsing
-- memory
 verbosity_baseline: 1.47
 ---
 
@@ -82,14 +83,15 @@ No reviewed eras assigned yet. The release archive below is chronological.
 
 ## Themes
 <!-- chronolog:begin region="themes" -->
-- [[Themes/model-support|Model Support]] · 40 cards · ████████████
+- [[Themes/model-support|Model Support]] · 41 cards · ████████████
 - [[Themes/mobile-desktop|Mobile and Desktop]] · 13 cards · ████
-- [[Themes/apps-integrations|Apps and Integrations]] · 9 cards · ███
-- [[Themes/context-window|Context Window]] · 9 cards · ███
+- [[Themes/apps-integrations|Apps and Integrations]] · 8 cards · ██
+- [[Themes/context-window|Context Window]] · 8 cards · ██
 - [[Themes/file-data|Files and Data]] · 8 cards · ██
 - [[Themes/safety-privacy|Safety and Privacy]] · 7 cards · ██
 - [[Themes/interface-experience|Interface Experience]] · 6 cards · ██
 - [[Themes/pricing-model|Pricing Model]] · 6 cards · ██
+- Other changes · 1 card
 <!-- chronolog:end -->
 
 ## Recent releases
@@ -261,7 +263,7 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2025-08-26 · Image Generation: [[Changes/Gemini/2025-08-26-reimagine-your-photos-with-a-prompt|Reimagine your photos with a prompt]]
 - 2025-08-21 · Interface Experience: [[Changes/Gemini/2025-08-21-revisit-your-conversations-you-can-now-search-your-gemini-chat-history|Revisit your conversations: You can now search your Gemini chat history]]
 - 2025-08-13 · Interface Experience: [[Changes/Gemini/2025-08-13-introducing-temporary-chat|Introducing Temporary Chat]]
-- 2025-08-06 · Reliability and Performance: [[Changes/Gemini/2025-08-06-understand-complex-topics-faster-with-integrated-visuals-and-youtube-videos|Understand Complex Topics Faster with Integrated Visuals and YouTube videos]]
+- 2025-08-06 · Learning Tools: [[Changes/Gemini/2025-08-06-understand-complex-topics-faster-with-integrated-visuals-and-youtube-videos|Understand Complex Topics Faster with Integrated Visuals and YouTube videos]]
 - 2025-08-06 · Model Support: [[Changes/Gemini/2025-08-06-students-get-one-free-year-of-google-ai-pro-in-the-us-japan-indonesia-korea-and|Students get one free year of Google AI Pro in the US, Japan, Indonesia, Korea, and Brazil]]
 - 2025-08-06 · Mobile and Desktop: [[Changes/Gemini/2025-08-06-go-beyond-the-answer-with-step-by-step-guided-learning|Go Beyond the Answer with Step-by-Step Guided Learning]]
 - 2025-08-01 · Model Support: [[Changes/Gemini/2025-08-01-solve-your-most-complex-problems-with-gemini-2-5-deep-think|Solve your most complex problems with Gemini 2.5 Deep Think]]
@@ -320,7 +322,7 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2024-09-04 · Voice and Audio: [[Changes/Gemini/2024-09-04-go-live-with-gemini|Go Live with Gemini]]
 - 2024-08-30 · Reliability and Performance: [[Changes/Gemini/2024-08-30-responses-in-gemini-became-faster|Responses in Gemini became faster]]
 - 2024-08-29 · Safety and Privacy: [[Changes/Gemini/2024-08-29-added-data-protection-for-google-workspace-for-education-users|Added data protection for Google Workspace for Education users]]
-- 2024-08-28 · Automation and Scheduling: [[Changes/Gemini/2024-08-28-gemini-advanced-and-gemini-for-google-workspace-add-on-priority-access-introduci|Gemini Advanced and Gemini for Google Workspace add-on priority access]]
+- 2024-08-28 · Memory and Personalization: [[Changes/Gemini/2024-08-28-gemini-advanced-and-gemini-for-google-workspace-add-on-priority-access-introduci|Gemini Advanced and Gemini for Google Workspace add-on priority access]]
 - 2024-08-26 · Files and Data: [[Changes/Gemini/2024-08-26-document-upload-and-data-analysis-now-available-for-gemini-for-google-workspace|Document Upload and Data Analysis now available for Gemini for Google Workspace…]]
 - 2024-08-26 · Mobile and Desktop: [[Changes/Gemini/2024-08-26-contextual-and-convenient-help-from-gemini|Contextual and convenient help from Gemini]]
 - 2024-08-15 · Model Support: [[Changes/Gemini/2024-08-15-gemini-1-5-pro-in-gemini-advanced-just-became-more-capable|Gemini 1.5 Pro in Gemini Advanced just became more capable]]
@@ -328,9 +330,9 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2024-07-25 · Model Support: [[Changes/Gemini/2024-07-25-introducing-gemini-1-5-flash-to-gemini|Introducing Gemini 1.5 Flash to Gemini]]
 - 2024-07-15 · Pricing Model: [[Changes/Gemini/2024-07-15-workspace-extensions-now-available-in-beta-for-gemini-for-google-workspace-add-o|Workspace Extensions now available in Beta for Gemini for Google Workspace add-on…]]
 - 2024-06-18 · Mobile and Desktop: [[Changes/Gemini/2024-06-18-the-gemini-mobile-app-launching-in-more-countries|The Gemini mobile app launching in more countries]]
-- 2024-06-18 · Context Window: [[Changes/Gemini/2024-06-18-gemini-advanced-features-available-in-india|Gemini Advanced features available in India]]
+- 2024-06-18 · Other changes: [[Changes/Gemini/2024-06-18-gemini-advanced-features-available-in-india|Gemini Advanced features available in India]]
 - 2024-06-05 · Mobile and Desktop: [[Changes/Gemini/2024-06-05-the-gemini-mobile-app-is-available-in-europe|The Gemini mobile app is available in Europe]]
-- 2024-05-23 · Enterprise and Administration: [[Changes/Gemini/2024-05-23-enterprise-grade-data-protections-for-workspace-for-education-customers-is-now-a|Enterprise-grade data protections for Workspace for Education customers is now…]]
+- 2024-05-23 · Model Support: [[Changes/Gemini/2024-05-23-enterprise-grade-data-protections-for-workspace-for-education-customers-is-now-a|Enterprise-grade data protections for Workspace for Education customers is now…]]
 - 2024-05-21 · Files and Data: [[Changes/Gemini/2024-05-21-exclusive-to-gemini-advanced-data-analysis|Exclusive to Gemini Advanced: Data Analysis]]
 - 2024-05-14 · Files and Data: [[Changes/Gemini/2024-05-14-exclusive-to-gemini-advanced-document-upload|Exclusive to Gemini Advanced: Document Upload]]
 - 2024-05-14 · Model Support: [[Changes/Gemini/2024-05-14-introducing-gemini-1-5-pro-to-gemini-advanced|Introducing Gemini 1.5 Pro to Gemini Advanced]]
@@ -353,7 +355,7 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2023-09-19 · Collaboration: [[Changes/Gemini/2023-09-19-build-off-of-conversations-shared-with-you|Build off of conversations shared with you]]
 - 2023-09-19 · Model Support: [[Changes/Gemini/2023-09-19-collaborate-with-bard-on-your-content-in-gmail-docs-drive|Collaborate with Bard on your content in Gmail, Docs & Drive]]
 - 2023-09-19 · Model Support: [[Changes/Gemini/2023-09-19-introducing-bard-s-most-capable-model-yet|Introducing Bard’s most capable model yet]]
-- 2023-09-19 · Apps and Integrations: [[Changes/Gemini/2023-09-19-bard-can-now-access-helpful-information-from-google-apps-and-services|Bard can now access helpful information from Google apps and services]]
+- 2023-09-19 · Reliability and Performance: [[Changes/Gemini/2023-09-19-bard-can-now-access-helpful-information-from-google-apps-and-services|Bard can now access helpful information from Google apps and services]]
 - 2023-07-13 · Collaboration: [[Changes/Gemini/2023-07-13-share-your-bard-conversations-with-others|Share your Bard conversations with others]]
 - 2023-06-07 · Files and Data: [[Changes/Gemini/2023-06-07-bard-codes-for-you-for-improved-math-and-data-analysis|Bard codes for you for improved math and data analysis]]
 - 2023-05-15 · Model Support: [[Changes/Gemini/2023-05-15-more-concise-summaries|More concise summaries]]

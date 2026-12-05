@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 2a8ff5cd4c7eabdc0a3ac12a9d2e951e8cdca6bd2bf7725e5f35b409991d3093
+machine_hash: 516a8bbcadaace7e99e7aa74f3ba92d01e1a7511b9bb2ccdd4916167df9e3522
 product: lm-studio
 product_name: LM Studio
 record:
@@ -58,6 +58,8 @@ type: change
 # Stream tool call argument tokens to the UI as they are generated
 
 **LM Studio** · 2025-06-25 · [[Themes/context-window|Context Window]] · [Official source](https://lmstudio.ai/changelog/lmstudio/lmstudio-v0.3.17) · from [[Releases/LM Studio/lm-studio-2025-06-25-0-3-17-d6975d83|LM Studio 0.3.17]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -88,7 +90,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

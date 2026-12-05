@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 553152fc99f51cc34bc04add037f8e784070ea86a8479cce80a7503b262ee71e
+machine_hash: f1965636760ece80c4f1a478afa5b65d5aa4af01242eb0eabe282edda7bb48a0
 product: dify
 product_name: Dify
 record:
@@ -61,6 +61,8 @@ type: change
 # feat: remove davinci required model from azure provider
 
 **Dify** · 2023-07-18 · [[Themes/model-support|Model Support]] · [Official source](https://github.com/langgenius/dify/releases/tag/0.3.10) · from [[Releases/Dify/dify-2023-07-18-0-3-10-github-112637329-b61295aa|Version 0.3.10]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -88,7 +90,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

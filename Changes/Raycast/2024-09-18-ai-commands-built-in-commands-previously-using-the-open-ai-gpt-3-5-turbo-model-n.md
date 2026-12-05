@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: e74db1847c69deac31c638fe13fef69cd3f415106664be41cd201f2c759ae714
+machine_hash: ec3d9258f7edbe087112b1b39207ac5bba3cafb94ab2fa939ce42b63f63f5d21
 product: raycast
 product_name: Raycast
 record:
@@ -65,6 +65,8 @@ type: change
 # AI Commands: Built-in commands previously using the Open AI GPT-3.5 Turbo model now…
 
 **Raycast** · 2024-09-18 · [[Themes/model-support|Model Support]] · [Official source](https://www.raycast.com/changelog/macos-v1/1-83-0) · from [[Releases/Raycast/raycast-2024-09-18-macos-v1-1-83-0-234a7141|Raycast macos-v1 1.83.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -90,7 +92,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 121248246697cbd76f9b5520cc7c1730cc9d9aaeff9b623595dc151ac23429b7
+machine_hash: 3cb8b8a236bbf02cb7e98a713a02e175aff17e5f844fc739f921a7d1581c0415
 product: descript
 product_name: Descript
 record:
@@ -43,12 +43,12 @@ record:
     add…
   type: change
 related_changes:
-- '[[Changes/ChatGPT/2023-01-09-stop-generating-based-on-your-feedback-we-ve-added-the-ability-to-stop-generatin|Stop
-  generating: Based on your feedback, we''ve added the ability to stop generating…]]'
 - '[[Changes/Raycast/2023-01-18-bottom-left-menu-you-can-now-click-on-the-name-of-any-command-in-the-bottom-left|Bottom-left
   menu : You can now click on the name of any command in the bottom-left…]]'
 - '[[Changes/Descript/2023-01-23-made-it-easier-to-apply-changes-from-one-scene-to-all-scenes-that-a-layer-spans|Made
   it easier to apply changes from one scene to all scenes that a layer spans]]'
+- '[[Changes/Descript/2023-01-23-moved-how-you-enable-audio-only-multitrack-recording-the-recorder-previously-had|Moved
+  how you enable audio-only multitrack recording]]'
 source_release: '[[Releases/Descript/descript-2023-02-06-63e191b91594c8609e9d9b1c-28d5324a|descript-2023-02-06-63e191b91594c8609e9d9b1c-28d5324a]]'
 source_type: canny_changelog
 theme: interface-experience
@@ -60,6 +60,8 @@ type: change
 # The "Jump to markers" menu is now on the top right of the Script when you add…
 
 **Descript** · 2023-02-06 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://feedback.descript.com/changelog/version-57-release) · from [[Releases/Descript/descript-2023-02-06-63e191b91594c8609e9d9b1c-28d5324a|Version 57 Release]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -81,14 +83,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Interface Experience
 
-- Earlier: 2023-01-23 · Descript · [[Changes/Descript/2023-01-23-made-it-easier-to-apply-changes-from-one-scene-to-all-scenes-that-a-layer-spans|Made it easier to apply changes from one scene to all scenes that a layer spans]]
+- Earlier: 2023-01-23 · Descript · [[Changes/Descript/2023-01-23-moved-how-you-enable-audio-only-multitrack-recording-the-recorder-previously-had|Moved how you enable audio-only multitrack recording]]
 - Later: 2023-02-09 · ChatGPT · [[Changes/ChatGPT/2023-02-09-as-we-recently-announced-our-plus-plan-comes-with-early-access-to-new-experiment-0e68f2|As we recently announced, our Plus plan comes with early access to new, experimental…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

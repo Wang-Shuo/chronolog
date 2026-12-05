@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: d3722852f373c0ecf88fcc23653684c9480ad85bf08495af392a78b617d4a1af
+machine_hash: 48bc167d594932df3c61b850662f66a469f44eb4bdc0cd971e9dd6ce55bd33ad
 product: raycast
 product_name: Raycast
 record:
@@ -62,6 +62,8 @@ type: change
 # My Schedule: You can now search for events by participants or only organizer if…
 
 **Raycast** · 2022-06-07 · [[Themes/automation-scheduling|Automation and Scheduling]] · [Official source](https://www.raycast.com/changelog/macos-v1/1-36-0) · from [[Releases/Raycast/raycast-2022-06-07-macos-v1-1-36-0-e142f311|Raycast macos-v1 1.36.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -88,7 +90,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-change-gain-with-volume-automation|Change gain, with volume automation]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-change-gain-with-volume-automation|Change gain, with volume automation]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

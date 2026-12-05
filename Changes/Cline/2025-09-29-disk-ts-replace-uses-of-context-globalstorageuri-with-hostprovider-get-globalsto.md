@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: f95c9a9dca50e00813443031d4e86cc81aad810fea1e66defa220e3a3e63bf2c
+machine_hash: afd9b4295f55dd7f441980b430a8bfd0674cef14c2a40e1595115b759c6ee0a0
 product: cline
 product_name: Cline
 record:
@@ -59,6 +59,8 @@ type: change
 # [disk.ts] Replace uses of context.globalStorageUri…
 
 **Cline** · 2025-09-29 · [[Themes/context-window|Context Window]] · [Official source](https://github.com/cline/cline/releases/tag/v3.32.2) · from [[Releases/Cline/cline-2025-09-29-v3-32-2-github-250891897-c4382ca3|v3.32.2]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -84,7 +86,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

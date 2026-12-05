@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: aa2a53c4dfade391498b920ed08ab49a4edfc8657e246c7af4ee622eafc52399
+machine_hash: d2536a6704a24b345436fd2206e612c3829eb05a0e2ab16735928ca7b1205d5b
 product: v0
 product_name: v0
 record:
@@ -58,6 +58,8 @@ type: change
 # Improved diff navigation with clickable file stats and auto-scrolling
 
 **v0** · 2026-03-04 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://v0.app/changelog#2026-03-04) · from [[Releases/v0/v0-2026-03-04-2026-03-04-a91c7249|Bug fixes and improvements for Mar 4th]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -85,7 +87,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

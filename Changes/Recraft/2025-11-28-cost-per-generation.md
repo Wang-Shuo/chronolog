@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: pricing
-machine_hash: dd7525ee6e8e366ed12d68597425fd067d4ed74c82cd4ec79e8a6df7a2f3a3c3
+machine_hash: 18e6b3ffb4cd757c7c8981a6c93322b7f410097145d7af8a11cd0b60cc9b7464
 product: recraft
 product_name: Recraft
 record:
@@ -63,6 +63,8 @@ type: change
 
 **Recraft** · 2025-11-28 · [[Themes/pricing-model|Pricing Model]] · Pricing · [Official source](https://feedback.recraft.ai/changelog/new-external-model-flux-2) · from [[Releases/Recraft/recraft-2025-11-28-692997c0ed54d608740ac1bb-77e895d5|New external model: Flux 2
 ]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -85,13 +87,13 @@ type: change
 ## Nearby in Pricing Model
 
 - Earlier: 2025-11-27 · ElevenLabs · [[Changes/ElevenLabs/2025-11-27-workspaces|Workspaces]]
-- Later: 2025-12-01 · DeepSeek API · [[Changes/DeepSeek API/2025-12-01-deepseek-v3-2-speciale|DeepSeek-V3.2-Speciale]]
+- Later: 2025-12-04 · Codex CLI · [[Changes/Codex CLI/2025-12-04-persisting-credits-if-new-snapshot-does-not-contain-credit-info-7490-zhao-oai|persisting credits if new snapshot does not contain credit info ♯7490 @zhao-oai]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

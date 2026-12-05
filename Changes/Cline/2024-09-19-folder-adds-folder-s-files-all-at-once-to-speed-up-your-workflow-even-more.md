@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 300a3d19991c1f1b1c1156e8fe357e99841abe59c25345a9f23742413e7534a8
+machine_hash: 6e944a02d65cca992e76d0d9c754053b91c5825de786a4d3411674c7d89cee62
 product: cline
 product_name: Cline
 record:
@@ -59,6 +59,8 @@ type: change
 # **`@folder`:** Adds folder's files all at once to speed up your workflow even more
 
 **Cline** · 2024-09-19 · [[Themes/reliability-performance|Reliability and Performance]] · [Official source](https://github.com/cline/cline/releases/tag/v1.8.0) · from [[Releases/Cline/cline-2024-09-19-v1-8-0-github-175998860-1ce361a1|v1.8.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -85,7 +87,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

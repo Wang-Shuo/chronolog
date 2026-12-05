@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: c31370acb474882f3c7c96ac8a01b7803ebaec194f764c39f9e520aeeed1e1c0
+machine_hash: 3512d4c2da5d4fbb58f70e80ec6f4bd48c2684d33412e3dca71bc9ca70aafe10
 product: descript
 product_name: Descript
 record:
@@ -60,6 +60,8 @@ type: change
 # Performance improvements on complex audio Projects
 
 **Descript** · 2019-11-10 · [[Themes/voice|Voice and Audio]] · [Official source](https://feedback.descript.com/changelog/performance-improvements-on-complex-audio-projects) · from [[Releases/Descript/descript-2019-11-10-5dc1cf8f5c07c85ff2c0ecc4-f1bc583e|Performance improvements on complex audio Projects]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -82,7 +84,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

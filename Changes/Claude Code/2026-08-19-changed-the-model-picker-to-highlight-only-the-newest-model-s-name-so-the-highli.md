@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: acffe9a061bd429d6cdce52d619029bccae9d04847fd365735e69e3a4f66fe52
+machine_hash: d122c4ce4c49899017889800c69d2387ed5724fd43a9378993262005ee986cb6
 product: claude-code
 product_name: Claude Code
 record:
@@ -57,8 +57,8 @@ record:
   title: Changed the `/model` picker to highlight only the newest model's name…
   type: change
 related_changes:
-- '[[Changes/Claude Code/2026-08-17-3-interface-experience-changes-in-v2-1-234|3 Interface
-  Experience changes in v2.1.234]]'
+- '[[Changes/Lovable/2026-08-17-copy-a-project-link-in-the-mobile-and-desktop-apps|Copy
+  a project link in the mobile and desktop apps]]'
 - '[[Changes/Codex CLI/2026-08-18-13-interface-experience-changes-in-rust-v0-148-0|13
   Interface Experience changes in rust-v0.148.0]]'
 - '[[Changes/Kimi Code/2026-08-18-2-interface-experience-changes-in-kimi-code-0-37-0|2
@@ -74,6 +74,8 @@ type: change
 # Changed the `/model` picker to highlight only the newest model's name…
 
 **Claude Code** · 2026-08-19 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://github.com/anthropics/claude-code/releases/tag/v2.1.236) · from [[Releases/Claude Code/claude-code-2026-08-19-v2-1-236-github-373272539-bbbacf79|v2.1.236]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -106,7 +108,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: cabe2f79d3a5947b511f0d38ba9c739fd20706e00197360cd32269493f9ee645
+machine_hash: 4d7d7cb7a9d090ef0119d2a86d58294c10658a401787005053c9dbcf78bbdc66
 product: dify
 product_name: Dify
 record:
@@ -61,6 +61,8 @@ type: change
 # refactor: Added project name to Docker Compose command
 
 **Dify** · 2023-08-14 · [[Themes/developer-workflow|Developer Workflow]] · [Official source](https://github.com/langgenius/dify/releases/tag/0.3.13) · from [[Releases/Dify/dify-2023-08-14-0-3-13-github-117129126-94656171|Version 0.3.13]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,7 +89,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
+- Earliest classified record in the tracked set (unreviewed): 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

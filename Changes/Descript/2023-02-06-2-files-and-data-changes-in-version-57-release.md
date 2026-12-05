@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: a625fd820f1f0ce4969a2cabd35f614b30a99fef1430bff8e775af9b8353d097
+machine_hash: 6e8c61ce784ce7b00040812e61fc77655e237cdd603804d288c2f69efc51bb76
 product: descript
 product_name: Descript
 record:
@@ -45,9 +45,9 @@ record:
   title: 2 Files and Data changes in Version 57 Release
   type: change
 related_changes:
-- "[[Changes/Notion/2021-12-23-4-files-and-data-changes-in-hack-week|4 Files and Data
-  changes in Hack week \U0001F469\U0001F3FC\U0001F4BB\U0001F468\U0001F3FF\U0001F4BB\U0001F9D1\U0001F3FD\U0001F4BB]]"
 - '[[Changes/Raycast/2022-05-04-emoji-search|Emoji Search]]'
+- '[[Changes/Descript/2022-11-15-premium-stock-media-https-help-descript-com-hc-en-us-articles-10165831753997-sto|Premium
+  stock…]]'
 - '[[Changes/Descript/2022-12-06-quality-of-life-improvements-with-storyboard-having-just-launched-to-everyone-we|Quality
   of life improvements]]'
 source_release: '[[Releases/Descript/descript-2023-02-06-63e191b91594c8609e9d9b1c-28d5324a|descript-2023-02-06-63e191b91594c8609e9d9b1c-28d5324a]]'
@@ -61,6 +61,8 @@ type: change
 # 2 Files and Data changes in Version 57 Release
 
 **Descript** · 2023-02-06 · [[Themes/file-data|Files and Data]] · Digest · [Official source](https://feedback.descript.com/changelog/version-57-release) · from [[Releases/Descript/descript-2023-02-06-63e191b91594c8609e9d9b1c-28d5324a|Version 57 Release]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -93,7 +95,7 @@ Source: https://feedback.descript.com/changelog/version-57-release
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-in-document-export-there-s-a-field-where-the-user-can-add-the-number-of-seconds|Timecode offset]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-in-document-export-there-s-a-field-where-the-user-can-add-the-number-of-seconds|Timecode offset]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

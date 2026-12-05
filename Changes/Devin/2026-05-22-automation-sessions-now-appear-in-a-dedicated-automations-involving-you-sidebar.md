@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: e0601bb926dcb9e7f4cc377290c516c19843b7a63901c1df5773b7a584f29030
+machine_hash: 7423a35d82fe48b1dae6a4ba54a95bc55c5e406270906f246abe6d84dc5604b0
 product: devin
 product_name: Devin
 record:
@@ -108,6 +108,8 @@ type: change
 # Automation sessions now appear in a dedicated "Automations involving you" sidebar…
 
 **Devin** · 2026-05-22 · [[Themes/safety-privacy|Safety and Privacy]] · [Official source](https://docs.devin.ai/release-notes/2026) · from [[Releases/Devin/devin-2026-05-22-2026-05-22-243c68d8|Devin updates — 2026-05-22]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -143,7 +145,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

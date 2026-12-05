@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: df53c31c02010fd8ba80c9f92ebd433f56b363d31ba7d4d26214179b5936481a
+machine_hash: ccf28fb1429712648693e612881e20f767ae62ce3705a8bc1fe622ff18fb5cbc
 product: claude
 product_name: Claude
 record:
@@ -67,6 +67,8 @@ type: change
 # Role-based access controls for Enterprise plans
 
 **Claude** · 2026-04-09 · [[Themes/enterprise-admin|Enterprise and Administration]] · Launch · [Official source](https://support.claude.com/en/articles/12138966-release-notes#h_088bbb47b1) · from [[Releases/Claude/claude-2026-04-09-2026-04-09-bfee8a23|Claude updates — 2026-04-09]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -91,7 +93,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
+- Earliest classified record in the tracked set (unreviewed): 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 907e780317017cb38c6b658c49f693762ea571079d5fcfc7e6c836d2d14f99b5
+machine_hash: fe85a5c6a27fd9f9dee665411db3cdb8c9b0e6c96a911f51d6e51ec9738c5e24
 product: suno
 product_name: Suno
 record:
@@ -67,6 +67,8 @@ type: change
 # 🖼️ Customize Images (Pro and Premier)
 
 **Suno** · 2024-05-22 · [[Themes/image-generation|Image Generation]] · [Official source](https://suno.com/release-notes/customize-images-pro-and-premier) · from [[Releases/Suno/suno-2024-05-22-e-customize-images-pro-and-premier-5ad3738c|🖼️ Customize Images (Pro and Premier)]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -93,7 +95,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-06-26 · Descript · [[Changes/Descript/2023-06-26-text-to-image-generation|Text-to-image generation]]
+- Earliest classified record in the tracked set (unreviewed): 2023-06-26 · Descript · [[Changes/Descript/2023-06-26-text-to-image-generation|Text-to-image generation]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

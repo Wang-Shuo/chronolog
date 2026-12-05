@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: f91cf4fb4d45129b0e2fc6780d803b75a856b2e7e89c60849cac93b10f28b268
+machine_hash: 05614d695f0fd439a370f0597ffeb3ca06e9b4c5c883a5d731a1f0fd733475e7
 product: cline
 product_name: Cline
 record:
@@ -60,6 +60,8 @@ type: change
 # feat(cli): Fixes CLI authentication redirect error
 
 **Cline** · 2025-10-16 · [[Themes/account-access|Account and Access]] · [Official source](https://github.com/cline/cline/releases/tag/v3.33.0) · from [[Releases/Cline/cline-2025-10-16-v3-33-0-github-255077310-b9a1872c|v3.33.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -90,7 +92,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

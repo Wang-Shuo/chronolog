@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 95e19db9b781927a6b72f64185df0f80f248766766864e23259cc32649f9b905
+machine_hash: 22e1dbb788db85a8288bbf0d9681c95a0b2652baafc9ce3a849e8c9b0da1f499
 product: open-webui
 product_name: Open WebUI
 record:
@@ -62,6 +62,8 @@ type: change
 # 🧑💻 **File Deletion Now Removes Related Vector Data**
 
 **Open WebUI** · 2025-07-19 · [[Themes/search-browsing|Search and Browsing]] · [Official source](https://github.com/open-webui/open-webui/releases/tag/v0.6.17) · from [[Releases/Open WebUI/open-webui-2025-07-19-v0-6-17-github-233695159-4b5cb15b|v0.6.17]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -80,7 +82,7 @@ type: change
 - [[Changes/Open WebUI/2025-07-19-4-editor-experience-changes-in-v0-6-17|4 Editor Experience changes in v0.6.17]] · Editor Experience
 - [[Changes/Open WebUI/2025-07-19-emoji-generation-error-handling-improved-error-handling-in-audio-router-and-fixe|😀 Emoji Generation Error Handling]] · Voice and Audio
 - [[Changes/Open WebUI/2025-07-19-2-reliability-and-performance-changes-in-v0-6-17|2 Reliability and Performance changes in v0.6.17]] · Reliability and Performance
-- [[Changes/Open WebUI/2025-07-19-chat-preview-in-search-when-searching-chats-instantly-preview-results-in-context|🔎 Chat Preview in Search]] · Context Window
+- [[Changes/Open WebUI/2025-07-19-chat-preview-in-search-when-searching-chats-instantly-preview-results-in-context|🔎 Chat Preview in Search]] · Collaboration
 - [[Changes/Open WebUI/2025-07-19-traceability-with-log-trace-and-span-ids-each-log-entry-now-carries-detailed-tra|🏷️ Traceability with Log Trace and Span IDs]] · Enterprise and Administration
 - [[Changes/Open WebUI/2025-07-19-user-group-add-remove-endpoints-effortlessly-add-or-remove-users-from-groups-wit|👥 User Group Add/Remove Endpoints]] · Collaboration
 - [[Changes/Open WebUI/2025-07-19-2-safety-and-privacy-changes-in-v0-6-17|2 Safety and Privacy changes in v0.6.17]] · Safety and Privacy
@@ -100,7 +102,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-05-28 · Descript · [[Changes/Descript/2020-05-28-added-ability-to-batch-delete-ignore-search-results|Added ability to batch delete/ignore search results]]
+- Earliest classified record in the tracked set (unreviewed): 2020-05-28 · Descript · [[Changes/Descript/2020-05-28-added-ability-to-batch-delete-ignore-search-results|Added ability to batch delete/ignore search results]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

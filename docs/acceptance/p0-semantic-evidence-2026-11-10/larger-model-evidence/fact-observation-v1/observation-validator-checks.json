@@ -1,0 +1,12 @@
+{
+  "valid_source_observation_accepted": true,
+  "invalid_cases_rejected": {
+    "source_binding": true,
+    "input_binding": true,
+    "length_termination": true,
+    "altered_support": true,
+    "extra_field": true,
+    "missing_json": true
+  },
+  "protocol_sha256": "b2c2103e0fc5587d2abb759299607d6f7c8891ad226c006a3904b6609b292369"
+}

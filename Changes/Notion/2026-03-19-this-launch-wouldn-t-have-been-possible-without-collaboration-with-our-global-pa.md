@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 772abe9bc3dd8336c959d5c5fa4db9da334507d39996fd691e3cc6f932525b18
+machine_hash: 048c84caa31a29cf78bea639f1b602494e776a647b0ccef898e235f5d2c4ed18
 product: notion
 product_name: Notion
 record:
@@ -69,6 +69,8 @@ type: change
 # This launch wouldn’t have been possible without collaboration with our global…
 
 **Notion** · 2026-03-19 · [[Themes/collaboration|Collaboration]] · [Official source](https://www.notion.com/releases/2026-03-19) · from [[Releases/Notion/notion-2026-03-19-https-www-notion-com-releases-2026-03-19-9ebbddde|Notion Academy & certifications, in 6 new languages]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -95,7 +97,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
+- Earliest classified record in the tracked set (unreviewed): 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

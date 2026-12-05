@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: d432c0e0e312b7bb8873cf4f03b02147c8307c5fffb615d9c4566e34fd7da222
+machine_hash: 9626762e3a37e569fea65e6db57de4a7612da97213094e9f4ef94c63aee78f91
 product: notion
 product_name: Notion
 record:
@@ -62,6 +62,8 @@ type: change
 # Mail & Calendar, now in your settings
 
 **Notion** · 2026-04-17 · [[Themes/editor-experience|Editor Experience]] · [Official source](https://www.notion.com/releases/2026-04-17) · from [[Releases/Notion/notion-2026-04-17-https-www-notion-com-releases-2026-04-17-9d00e388|Mail & Calendar, now in your settings]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -84,7 +86,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -7,7 +7,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 8375109407f7046eaeb2a988b15e787cacf532c44b5ea0d756ffe42cdcb31008
+machine_hash: 84ca87f55e23947f175f9e26c52e4cbbe6e839109b5f02999bd4b3170da65b86
 product: lm-studio
 product_name: LM Studio
 record:
@@ -57,7 +57,7 @@ type: change
 <!-- chronolog:begin region="context" -->
 ## Also in this release
 
-- [[Changes/LM Studio/2025-09-24-2-memory-and-personalization-changes-in-lm-studio-0-3-27|2 Memory and Personalization changes in LM Studio 0.3.27]] · Memory and Personalization
+- [[Changes/LM Studio/2025-09-24-2-memory-and-personalization-changes-in-lm-studio-0-3-27|2 Reliability and Performance changes in LM Studio 0.3.27]] · Reliability and Performance
 - [[Changes/LM Studio/2025-09-24-4-model-support-changes-in-lm-studio-0-3-27|4 Model Support changes in LM Studio 0.3.27]] · Model Support
 - [[Changes/LM Studio/2025-09-24-new-sort-chats-sidebar-by-date-updated-date-created-or-token-count|New: Sort chats sidebar by date updated, date created, or token count]] · Interface Experience
 - [[Changes/LM Studio/2025-09-24-improved-memory-usage-estimation-used-for-model-loading-guardrails|Improved memory usage estimation used for model loading guardrails]] · Reliability and Performance

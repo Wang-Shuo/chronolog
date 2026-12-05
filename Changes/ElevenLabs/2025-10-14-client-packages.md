@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: bf3e0c69d9e800339a137d9b7b5ee11d3b9bb80cbf943d8debcec3cc8e0aca3d
+machine_hash: 2c5f9c7a8e144beabcd8651f1245d61f87e64cf1fbfb815a103484100a16f50b
 product: elevenlabs
 product_name: ElevenLabs
 record:
@@ -53,8 +53,8 @@ record:
   title: Client Packages
   type: change
 related_changes:
-- '[[Changes/AnythingLLM/2025-10-09-10-agent-mode-changes-in-v1-9-0|10 Agent Mode
-  changes in v1.9.0]]'
+- '[[Changes/Gemini CLI/2025-10-07-2-agent-mode-changes-in-v0-8-0|2 Agent Mode changes
+  in v0.8.0]]'
 - '[[Changes/Replit/2025-10-10-webview-logging-experience|Webview logging experience]]'
 - '[[Changes/Replit/2025-10-10-agent-usage-cost-visibility|Agent usage cost visibility]]'
 source_release: '[[Releases/ElevenLabs/elevenlabs-2025-10-14-2025-10-14-d7a82a24|elevenlabs-2025-10-14-2025-10-14-d7a82a24]]'
@@ -68,6 +68,8 @@ type: change
 # Client Packages
 
 **ElevenLabs** · 2025-10-14 · [[Themes/agent-mode|Agent Mode]] · Launch · [Official source](https://elevenlabs.io/docs/changelog/2025/10/14) · from [[Releases/ElevenLabs/elevenlabs-2025-10-14-2025-10-14-d7a82a24|ElevenLabs updates — 2025-10-14]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,7 +89,6 @@ type: change
 <!-- chronolog:begin region="context" -->
 ## Also in this release
 
-- [[Changes/ElevenLabs/2025-10-14-sdk-releases|SDK Releases]] · Apps and Integrations
 - [[Changes/ElevenLabs/2025-10-14-javascript-sdk|JavaScript SDK]] · Agent Mode
 - [[Changes/ElevenLabs/2025-10-14-agents-platform|Agents Platform]] · Agent Mode
 - [[Changes/ElevenLabs/2025-10-14-python-sdk|Python SDK]] · Agent Mode
@@ -103,7 +104,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

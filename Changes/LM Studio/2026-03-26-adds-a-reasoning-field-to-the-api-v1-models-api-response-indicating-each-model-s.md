@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 7480e75c130e72f8b91ccc66731939383e0fb14f18d3a08ed18f094997eab17a
+machine_hash: a3ce20bc6cefab2e04e34d6758f91063fe4d003e161763b55d1bb0a292c51639
 product: lm-studio
 product_name: LM Studio
 record:
@@ -64,6 +64,8 @@ type: change
 # Adds a `reasoning` field to the `/api/v1/models` API response, indicating each…
 
 **LM Studio** · 2026-03-26 · [[Themes/model-support|Model Support]] · [Official source](https://lmstudio.ai/changelog/lmstudio/lmstudio-v0.4.8) · from [[Releases/LM Studio/lm-studio-2026-03-26-0-4-8-b3a33040|LM Studio 0.4.8]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -88,7 +90,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: pricing
-machine_hash: 245371b2d4f3f767e50135341d195bf131fad2be17ce943bac84e46383d7925e
+machine_hash: 1756f0fed0f577c6ad8aca947cd9587d36d4d1ad413b36281f2d10be3bee90c8
 product: cline
 product_name: Cline
 record:
@@ -61,6 +61,8 @@ type: change
 # Remove incorrect pricing display for SAP AI Core provider since it uses non-USD…
 
 **Cline** · 2025-07-09 · [[Themes/pricing-model|Pricing Model]] · Pricing · [Official source](https://github.com/cline/cline/releases/tag/v3.18.9) · from [[Releases/Cline/cline-2025-07-09-v3-18-9-github-231283585-d5f54d8b|v3.18.9]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -83,7 +85,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

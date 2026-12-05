@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 54622c9940d67cebb4f1e37552dd7105e1eba74a31ceaefeef1535ec5981fa3a
+machine_hash: 7fdaf49d51758e295a2c6119f839f51aff98b284aa295d797755bc4a9e76c796
 product: openhands
 product_name: OpenHands
 record:
@@ -62,6 +62,8 @@ type: change
 # ci(deps): bump docker/login-action from 4.6.0 to 4.7.0 in the actions group across 1…
 
 **OpenHands** · 2026-11-03 · [[Themes/account-access|Account and Access]] · [Official source](https://github.com/OpenHands/OpenHands/releases/tag/v1.35.0) · from [[Releases/OpenHands/openhands-2026-11-03-v1-35-0-github-433088800-6c59b2b0|v1.35.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -94,7 +96,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

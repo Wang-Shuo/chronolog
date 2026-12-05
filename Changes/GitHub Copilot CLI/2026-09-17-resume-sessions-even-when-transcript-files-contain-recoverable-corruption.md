@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 65ab6d3451df2ff9a45dd9a14b8410c31049181139bcf47a4c7dbf2cf81cdb0a
+machine_hash: 6cfa29732e49822c6cf14dd5c0c319f416de7bb5346ed8d3ab6ca217f276b9c1
 product: github-copilot-cli
 product_name: GitHub Copilot CLI
 record:
@@ -60,6 +60,8 @@ type: change
 # Resume sessions even when transcript files contain recoverable corruption
 
 **GitHub Copilot CLI** · 2026-09-17 · [[Themes/projects-workspaces|Projects and Workspaces]] · [Official source](https://github.com/github/copilot-cli/releases/tag/v1.0.86) · from [[Releases/GitHub Copilot CLI/github-copilot-cli-2026-09-17-v1-0-86-github-391108341-867b13f9|1.0.86]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -88,7 +90,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2022-12-15 · ChatGPT · [[Changes/ChatGPT/2022-12-15-conversation-history-you-ll-soon-be-able-to-view-past-conversations-with-chatgpt|Conversation history: You’ll soon be able to view past conversations with ChatGPT…]]
+- Earliest classified record in the tracked set (unreviewed): 2022-12-15 · ChatGPT · [[Changes/ChatGPT/2022-12-15-conversation-history-you-ll-soon-be-able-to-view-past-conversations-with-chatgpt|Conversation history: You’ll soon be able to view past conversations with ChatGPT…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

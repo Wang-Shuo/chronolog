@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: c7a27a4a4bafc6410258593751e0349661b8ba41fe36bffc76ba7dc2f80cc263
+machine_hash: 8d74b7ffd68b14fb567e69901d00ec61a63759b60333e7ba756cbf1939bd9f3e
 product: dify
 product_name: Dify
 record:
@@ -57,6 +57,8 @@ type: change
 # LLM-related nodes, including LLM and Question Classifier
 
 **Dify** · 2026-03-18 · [[Themes/model-support|Model Support]] · [Official source](https://github.com/langgenius/dify/releases/tag/1.13.2) · from [[Releases/Dify/dify-2026-03-18-1-13-2-github-298465611-74009894|v1.13.2]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -84,7 +86,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 7663d06e04a07598b4b0bac0f43ef66c1d48cf1b11c7c433f87000dc234d272f
+machine_hash: 171714466df9578e01f730b77d873285cc1fb7388ee47eb38b7ff888e44ce5bb
 product: midjourney
 product_name: Midjourney
 record:
@@ -66,6 +66,8 @@ type: change
 # Editor Showcase
 
 **Midjourney** · 2024-11-07 · [[Themes/editor-experience|Editor Experience]] · [Official source](https://updates.midjourney.com/editor-showcase/) · from [[Releases/Midjourney/midjourney-2024-11-07-https-updates-midjourney-com-editor-showcase-3757bbaf|Editor Showcase]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -90,7 +92,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

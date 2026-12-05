@@ -8,7 +8,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 77f2735fda2f48158e4602b1902aa7dbc632ef3cd3cb6f90e207d31f91cbdef5
+machine_hash: b11dd31f6d30dbb6528aaa12d2a3b801481b80cbef834b992b9007ba927aedd7
 product: raycast
 product_name: Raycast
 record:
@@ -69,7 +69,7 @@ Source: https://www.raycast.com/changelog/macos-v1/1-61-0
 
 - [[Changes/Raycast/2023-11-02-clipboard-improved-performance-on-clipboard-entries-filtering|Clipboard: Improved performance on clipboard entries filtering]] · Reliability and Performance
 - [[Changes/Raycast/2023-11-02-shortcuts-improvements|Shortcuts Improvements]] · Apps and Integrations
-- [[Changes/Raycast/2023-11-02-smarter-quick-ai|Smarter Quick AI]] · Editor Experience
+- [[Changes/Raycast/2023-11-02-smarter-quick-ai|Smarter Quick AI]] · Interface Experience
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->

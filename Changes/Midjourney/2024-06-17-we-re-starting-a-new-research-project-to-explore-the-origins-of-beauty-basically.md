@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 4415687d57b9aeeef4447190edb0247da36fe8c9b22b4699021317df553686f8
+machine_hash: abfa9f8e3857cfd660ae7282fd6973a9ff1063d3c1c3592fbf533e6f17d15739
 product: midjourney
 product_name: Midjourney
 record:
@@ -68,6 +68,8 @@ type: change
 # We're starting a new research project to explore the origins of beauty.
 
 **Midjourney** · 2024-06-17 · [[Themes/model-support|Model Support]] · [Official source](https://updates.midjourney.com/aesthetic-research-surveys/) · from [[Releases/Midjourney/midjourney-2024-06-17-https-updates-midjourney-com-aesthetic-research-surveys-83d5d3f6|Aesthetic Research Surveys]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -94,7 +96,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

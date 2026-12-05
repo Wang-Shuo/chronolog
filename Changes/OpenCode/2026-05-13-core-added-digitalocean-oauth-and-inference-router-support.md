@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 4754b8f5785d06e63cd2b27c63b1f53ae30401a0b358671f05a3eba806c3b7e3
+machine_hash: 2e06d365b55e73a8ce2f248fc59f24366dfcdc08bc93bc48fb91bfc6d4b2283d
 product: opencode
 product_name: OpenCode
 record:
@@ -61,6 +61,8 @@ type: change
 # Core Added DigitalOcean OAuth and Inference Router support
 
 **OpenCode** · 2026-05-13 · [[Themes/account-access|Account and Access]] · [Official source](https://opencode.ai/changelog/v1.14.49) · from [[Releases/OpenCode/opencode-2026-05-13-v1-14-49-e73e3778|v1.14.49]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -92,7 +94,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

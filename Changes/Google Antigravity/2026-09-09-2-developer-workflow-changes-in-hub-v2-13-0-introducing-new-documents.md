@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: d33568c0d786a532db7dbfac146ec110197eec53a78daa969d2bf40750bc48f9
+machine_hash: 3c9813fbada0d5f7594af80503353ce91c34a94a08120863b02f9c625024b7a0
 product: google-antigravity
 product_name: Google Antigravity
 record:
@@ -63,6 +63,8 @@ type: change
 # 2 Developer Workflow changes in HUB v2.13.0 — Introducing new Documents…
 
 **Google Antigravity** · 2026-09-09 · [[Themes/developer-workflow|Developer Workflow]] · Digest · [Official source](https://antigravity.google/releases?tab=hub&version=2.13.0) · from [[Releases/Google Antigravity/google-antigravity-2026-09-09-rel-hub-2-13-0-0c6af7b7|HUB v2.13.0 — Introducing new Documents section and several UX enhancements for organization and control]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -98,7 +100,7 @@ Source: https://antigravity.google/releases?tab=hub&version=2.13.0
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
+- Earliest classified record in the tracked set (unreviewed): 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

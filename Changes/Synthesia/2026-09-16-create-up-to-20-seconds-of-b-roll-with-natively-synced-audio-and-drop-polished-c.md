@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 5275b4559ae4ce7325bb0843c1f51e9308f70e6179a57a4b02624cd045d7d671
+machine_hash: a2646a039c28433e05918110ed16b50613e94a78d4538f3338380a7cdd43f528
 product: synthesia
 product_name: Synthesia
 record:
@@ -57,6 +57,8 @@ type: change
 # Generate B-roll with Flux 3 from Black Forest Labs
 
 **Synthesia** · 2026-09-16 · [[Themes/voice|Voice and Audio]] · [Official source](https://www.synthesia.io/updates/generate-b-roll-with-flux-3-from-black-forest-labs) · from [[Releases/Synthesia/synthesia-2026-09-16-https-www-synthesia-io-updates-generate-b-roll-with-flux-3-from-64112231|Generate B-roll with Flux 3 from Black Forest Labs]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -79,7 +81,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

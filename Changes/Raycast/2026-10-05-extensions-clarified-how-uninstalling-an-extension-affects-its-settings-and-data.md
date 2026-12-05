@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 1561512bd83e4104eca9e6eb4eb922a8edeed7e237eb5c6acafd55ae2d555f67
+machine_hash: 9dd718bf044fec9393e81c0401a47c2f3cc2cb729786c3583ad4c2c7e76a2f85
 product: raycast
 product_name: Raycast
 record:
@@ -45,7 +45,7 @@ record:
     and data…'
   type: change
 related_changes:
-- '[[Changes/ElevenLabs/2026-10-05-sdk-releases|SDK releases]]'
+- '[[Changes/ElevenLabs/2026-10-05-swift-sdk|Swift SDK]]'
 - '[[Changes/GitHub Copilot CLI/2026-10-05-5-apps-and-integrations-changes-in-v1-0-92|5
   Apps and Integrations changes in v1.0.92]]'
 - '[[Changes/Lovable/2026-10-05-app-chat-connectors-beehiiv-and-ramp|App + chat connectors:
@@ -62,6 +62,8 @@ type: change
 # Extensions : Clarified how uninstalling an extension affects its settings and data…
 
 **Raycast** · 2026-10-05 · [[Themes/apps-integrations|Apps and Integrations]] · [Official source](https://www.raycast.com/changelog/windows/2-6) · from [[Releases/Raycast/raycast-2026-10-05-windows-2-6-d311ff25|Raycast windows 2.6]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -80,7 +82,7 @@ type: change
 - [[Changes/Raycast/2026-10-05-2-voice-and-audio-changes-in-raycast-windows-2-6|2 Voice and Audio changes in Raycast windows 2.6]] · Voice and Audio
 - [[Changes/Raycast/2026-10-05-we-made-several-memory-and-performance-improvements-raycast-s-host-process-now-u|We made several memory and performance improvements]] · Reliability and Performance
 - [[Changes/Raycast/2026-10-05-ai-permissions-reduced-approval-interruptions-for-routine-git-and-github-workflo|AI Permissions : Reduced approval interruptions for routine Git and GitHub…]] · Developer Workflow
-- [[Changes/Raycast/2026-10-05-file-search-the-file-indexer-uses-about-60-less-memory-when-it-updates-its-index-ee1d12|File Search : The file indexer uses about 60% less memory when it updates its index]] · Memory and Personalization
+- [[Changes/Raycast/2026-10-05-file-search-the-file-indexer-uses-about-60-less-memory-when-it-updates-its-index-ee1d12|File Search : The file indexer uses about 60% less memory when it updates its index]] · Reliability and Performance
 - [[Changes/Raycast/2026-10-05-5-other-changes-in-raycast-windows-2-6|5 other changes in Raycast windows 2.6]] · Other changes
 <!-- chronolog:end -->
 
@@ -94,7 +96,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: cf77e67c940720680c46559d2356da6a74339f60c60508e873c2520bd524c5ee
+machine_hash: e7fd3b1bdc0345674200e1369ba681d424d39c1fdcf42cd14a2fd2fc3d2733ff
 product: replit
 product_name: Replit
 record:
@@ -60,6 +60,8 @@ type: change
 # Status Dot Design Update
 
 **Replit** · 2025-12-19 · [[Themes/interface-experience|Interface Experience]] · Launch · [Official source](https://docs.replit.com/updates/2025/12/19/changelog) · from [[Releases/Replit/replit-2025-12-19-2025-12-19-cb186cb0|Replit updates — 2025-12-19]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -84,7 +86,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

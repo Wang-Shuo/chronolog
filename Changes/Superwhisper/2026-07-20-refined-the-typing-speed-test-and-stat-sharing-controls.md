@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: f033fefc957c4c2c5cbc54aade216ac6e2e8deb1788c1f299a0f2ca3c66fd07d
+machine_hash: 93ad7df5874923664c71b6caff1f7492c637c7e4c0244b234804679d6daed57d
 product: superwhisper
 product_name: Superwhisper
 record:
@@ -67,6 +67,8 @@ type: change
 # Refined the typing speed test and stat sharing controls
 
 **Superwhisper** · 2026-07-20 · [[Themes/reliability-performance|Reliability and Performance]] · [Official source](https://superwhisper.com/changelog?platform=macos) · from [[Releases/Superwhisper/superwhisper-2026-07-20-macos-2-16-5-78c5252f|Superwhisper macOS 2.16.5]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -94,7 +96,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

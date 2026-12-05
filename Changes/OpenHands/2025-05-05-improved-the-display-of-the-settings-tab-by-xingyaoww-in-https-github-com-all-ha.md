@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: b3d860aef174e9fca6ab1ff03ac09afd967b955b6463e3bc04274f63114f8a73
+machine_hash: 5a23fba0d960ff29673cf337a46731fc0cbbfb13e4cf0df9fce08d8c53cc1d1d
 product: openhands
 product_name: OpenHands
 record:
@@ -57,6 +57,8 @@ type: change
 # Improved the display of the settings tab
 
 **OpenHands** · 2025-05-05 · [[Themes/editor-experience|Editor Experience]] · [Official source](https://github.com/OpenHands/OpenHands/releases/tag/0.36.1) · from [[Releases/OpenHands/openhands-2025-05-05-0-36-1-github-216594786-15b747e6|0.36.1 - 2025-05-05]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -82,7 +84,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

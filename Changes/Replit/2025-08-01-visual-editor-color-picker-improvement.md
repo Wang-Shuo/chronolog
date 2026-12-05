@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: launch
-machine_hash: a6e61defa8e9635d8f71b10fc02f3203bcd8f29be339d3652e51c85b5e395326
+machine_hash: bbd1068f2f08ce08515c17975279343badc3cb8fb0d85ecefd110bbde62d6e73
 product: replit
 product_name: Replit
 record:
@@ -74,6 +74,8 @@ type: change
 # Visual editor color picker improvement
 
 **Replit** · 2025-08-01 · [[Themes/interface-experience|Interface Experience]] · Launch · [Official source](https://docs.replit.com/updates/2025/08/01/changelog) · from [[Releases/Replit/replit-2025-08-01-2025-08-01-3bbceb1a|Replit updates — 2025-08-01]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -99,7 +101,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

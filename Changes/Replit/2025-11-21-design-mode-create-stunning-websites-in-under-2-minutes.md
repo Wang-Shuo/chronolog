@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 64ce09cea6dd8e927a4cddc07220e15628bd5a7d0810e8b44f62f9374c9287c0
+machine_hash: a0d7810fcca69531fd1080d3a8f29fdb7bd9024f3b20d54d5c6148d3a94b1618
 product: replit
 product_name: Replit
 record:
@@ -73,6 +73,8 @@ type: change
 # Design Mode: Create stunning websites in under 2 minutes
 
 **Replit** · 2025-11-21 · [[Themes/model-support|Model Support]] · Launch · [Official source](https://docs.replit.com/updates/2025/11/21/changelog) · from [[Releases/Replit/replit-2025-11-21-2025-11-21-d3d6b6ca|Replit updates — 2025-11-21]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -105,7 +107,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

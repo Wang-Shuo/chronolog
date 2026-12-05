@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 6132ab28848274d95d8239ff6b7096e9c2f95ee5f770021f2b813716820240ac
+machine_hash: bd9bd9dd8d0648de7c79b352b53abc97a6cc5b7e4870a056d4ab1bc26fdcd272
 product: raycast
 product_name: Raycast
 record:
@@ -45,12 +45,12 @@ record:
     window…'
   type: change
 related_changes:
-- '[[Changes/Notion/2022-08-11-align-images-and-other-embedded-content|Align images
-  and other embedded content]]'
-- '[[Changes/Raycast/2022-08-18-2-interface-experience-changes-in-raycast-macos-v1-1-39-0|2
-  Interface Experience changes in Raycast macos-v1 1.39.0]]'
-- '[[Changes/Raycast/2022-09-28-you-can-now-disable-the-show-events-in-menu-bar-preference-by-dragging-the-calen|Disable
-  the Show events in menu bar preference by dragging the Calendar Events Menu…]]'
+- '[[Changes/Raycast/2022-09-28-root-search-search-index-is-partially-rebuilt-after-each-triggered-search-result|Root
+  Search : Search index is partially rebuilt after each triggered search result]]'
+- '[[Changes/Raycast/2022-10-26-root-search-newly-installed-apps-and-extensions-are-up-ranked-and-get-suggested|Root
+  Search: Newly installed apps and extensions are up-ranked and get suggested]]'
+- '[[Changes/Raycast/2022-11-09-root-search-application-names-should-be-correctly-localized-even-if-spotlight-in|Root
+  Search: Application names should be correctly localized even if Spotlight…]]'
 source_release: '[[Releases/Raycast/raycast-2022-11-23-macos-v1-1-44-0-95c6743e|raycast-2022-11-23-macos-v1-1-44-0-95c6743e]]'
 source_type: raycast_changelog
 theme: interface-experience
@@ -63,6 +63,8 @@ type: change
 # Preferences : You can now edit the alias or hotkey of “Next/Previous Display” window…
 
 **Raycast** · 2022-11-23 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://www.raycast.com/changelog/macos-v1/1-44-0) · from [[Releases/Raycast/raycast-2022-11-23-macos-v1-1-44-0-95c6743e|Raycast macos-v1 1.44.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -74,22 +76,22 @@ type: change
 <!-- chronolog:begin region="context" -->
 ## Also in this release
 
-- [[Changes/Raycast/2022-11-23-export-settings-data-you-can-now-edit-and-view-the-export-password-in-the-comman|Export Settings & Data]] · Editor Experience
-- [[Changes/Raycast/2022-11-23-macos-shortcuts-improvements|macOS Shortcuts Improvements]] · Mobile and Desktop
+- [[Changes/Raycast/2022-11-23-export-settings-data-you-can-now-edit-and-view-the-export-password-in-the-comman|Export Settings & Data]] · Interface Experience
+- [[Changes/Raycast/2022-11-23-macos-shortcuts-improvements|macOS Shortcuts Improvements]] · Interface Experience
 - [[Changes/Raycast/2022-11-23-2-other-changes-in-raycast-macos-v1-1-44-0|2 other changes in Raycast macos-v1 1.44.0]] · Other changes
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Interface Experience
 
-- Earlier: 2022-09-28 · Raycast · [[Changes/Raycast/2022-09-28-you-can-now-disable-the-show-events-in-menu-bar-preference-by-dragging-the-calen|Disable the Show events in menu bar preference by dragging the Calendar Events Menu…]]
+- Earlier: 2022-11-09 · Raycast · [[Changes/Raycast/2022-11-09-root-search-application-names-should-be-correctly-localized-even-if-spotlight-in|Root Search: Application names should be correctly localized even if Spotlight…]]
 - Later: 2022-12-06 · Descript · [[Changes/Descript/2022-12-06-add-scenes-by-active-speaker-out-of-beta-use-this-feature-from-the-script-action|Add scenes by active speaker out of beta]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

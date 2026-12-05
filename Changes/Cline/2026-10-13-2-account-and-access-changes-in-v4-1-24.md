@@ -19,7 +19,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 08e7b03132bf5a2379072af635977a4469d0382d7ef96331986b16684cd68295
+machine_hash: 5bf850f1ca6cf5ead7f391cd2f49772b1b8e9b817cb2359ced75684b231bbad2
 product: cline
 product_name: Cline
 record:
@@ -63,6 +63,8 @@ type: change
 # 2 Account and Access changes in v4.1.24
 
 **Cline** · 2026-10-13 · [[Themes/account-access|Account and Access]] · Digest · [Official source](https://github.com/cline/cline/releases/tag/v4.1.24) · from [[Releases/Cline/cline-2026-10-13-v4-1-24-github-411804449-05899922|v4.1.24]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -96,7 +98,7 @@ Source: https://github.com/cline/cline/releases/tag/v4.1.24
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

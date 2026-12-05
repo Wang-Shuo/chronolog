@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: df052df5e5d609e366721d94499d45536fc9ab0f61187860e75efeaa4091a67d
+machine_hash: 177dc834c1593035b8c1106793fb4a1caada7fd56d133119dd31de4bb1afd28a
 product: cline
 product_name: Cline
 record:
@@ -62,6 +62,8 @@ type: change
 # Add collapsible MCP response panels to keep conversations focused on the main AI…
 
 **Cline** · 2025-06-10 · [[Themes/apps-integrations|Apps and Integrations]] · [Official source](https://github.com/cline/cline/releases/tag/v3.17.12) · from [[Releases/Cline/cline-2025-06-10-v3-17-12-github-224397391-8b81633a|v3.17.12]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,7 +89,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

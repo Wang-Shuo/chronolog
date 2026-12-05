@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: bf53f6e363933e60d05efdd8e2417b8327b3f0e9fe124a41903aff0ba3ae6357
+machine_hash: 18485f986c77aa6086e0ffaa664ca26a0db29f16ca9a7f1f87b6e6bef2eef17c
 product: dify
 product_name: Dify
 record:
@@ -70,6 +70,8 @@ type: change
 # Targeting Automation and Batch Processing
 
 **Dify** · 2024-04-08 · [[Themes/automation-scheduling|Automation and Scheduling]] · [Official source](https://github.com/langgenius/dify/releases/tag/0.6.0) · from [[Releases/Dify/dify-2024-04-08-0-6-0-github-150191925-0ce534e4|v0.6.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -102,7 +104,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-change-gain-with-volume-automation|Change gain, with volume automation]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-change-gain-with-volume-automation|Change gain, with volume automation]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

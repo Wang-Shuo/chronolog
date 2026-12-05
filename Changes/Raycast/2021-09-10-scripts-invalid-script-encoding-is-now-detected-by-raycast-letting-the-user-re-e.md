@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 2d890aab9945d551ff3cd52338f609ba91eb20bc50a095650ff8457f76157f97
+machine_hash: c72bf6cb2bceaa497ad5ef75047e83a0c7d6f64afc3aecb7ca4d683cac278637
 product: raycast
 product_name: Raycast
 record:
@@ -44,10 +44,10 @@ record:
     user…'
   type: change
 related_changes:
+- '[[Changes/Descript/2021-08-10-tab-and-shift-tab-now-work-to-cycle-through-fields-in-the-inspector|TAB
+  and Shift-TAB now work to cycle through fields in the inspector]]'
 - '[[Changes/Notion/2021-08-10-buttons-across-the-notion-interface-can-now-be-highlighted-with-the-tab-key-and|Buttons
   across the Notion interface can now be highlighted with the tab key…]]'
-- '[[Changes/Raycast/2021-08-25-the-configure-command-action-panel-item-on-the-root-search-will-now-always-take|The
-  Configure Command action panel item ( ⌘ ⇧ , ) on the root search will now always…]]'
 - '[[Changes/Notion/2021-09-08-better-url-properties-in-databases|Better URL properties
   in databases]]'
 source_release: '[[Releases/Raycast/raycast-2021-09-10-macos-v1-1-23-0-381279b7|raycast-2021-09-10-macos-v1-1-23-0-381279b7]]'
@@ -62,6 +62,8 @@ type: change
 # Scripts : Invalid script encoding is now detected by Raycast, letting the user…
 
 **Raycast** · 2021-09-10 · [[Themes/editor-experience|Editor Experience]] · [Official source](https://www.raycast.com/changelog/macos-v1/1-23-0) · from [[Releases/Raycast/raycast-2021-09-10-macos-v1-1-23-0-381279b7|Raycast macos-v1 1.23.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -75,7 +77,7 @@ type: change
 
 - [[Changes/Raycast/2021-09-10-2-automation-and-scheduling-changes-in-raycast-macos-v1-1-23-0|2 Automation and Scheduling changes in Raycast macos-v1 1.23.0]] · Automation and Scheduling
 - [[Changes/Raycast/2021-09-10-2-apps-and-integrations-changes-in-raycast-macos-v1-1-23-0|2 Apps and Integrations changes in Raycast macos-v1 1.23.0]] · Apps and Integrations
-- [[Changes/Raycast/2021-09-10-improved-performance-in-the-root-search|Improved performance in the root search]] · Reliability and Performance
+- [[Changes/Raycast/2021-09-10-improved-performance-in-the-root-search|Improved performance in the root search]] · Interface Experience
 - [[Changes/Raycast/2021-09-10-8-other-changes-in-raycast-macos-v1-1-23-0|8 other changes in Raycast macos-v1 1.23.0]] · Other changes
 <!-- chronolog:end -->
 
@@ -89,7 +91,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

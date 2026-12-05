@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: b0b0371a8c8b5432d1c885b67fe5088df918a22ffd90e96653f8ec912fc7b7db
+machine_hash: 4768a23927c041c7b19184cea227e27b9f8f9492e452a23e4c000bb45429cdef
 product: replit
 product_name: Replit
 record:
@@ -66,6 +66,8 @@ type: change
 # Start with Conversations
 
 **Replit** · 2026-08-21 · [[Themes/context-window|Context Window]] · Launch · [Official source](https://docs.replit.com/updates/2026/08/21/changelog) · from [[Releases/Replit/replit-2026-08-21-2026-08-21-07917b7e|Replit updates — 2026-08-21]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -79,7 +81,6 @@ type: change
 <!-- chronolog:begin region="context" -->
 ## Also in this release
 
-- [[Changes/Replit/2026-08-21-agent|Agent]] · Agent Mode
 - [[Changes/Replit/2026-08-21-run-black-box-pen-tests|Run black-box pen tests]] · Safety and Privacy
 - [[Changes/Replit/2026-08-21-automate-recurring-work-with-routines|Automate recurring work with Routines]] · Automation and Scheduling
 - [[Changes/Replit/2026-08-21-teams-and-enterprise|Teams and Enterprise]] · Enterprise and Administration
@@ -98,7 +99,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

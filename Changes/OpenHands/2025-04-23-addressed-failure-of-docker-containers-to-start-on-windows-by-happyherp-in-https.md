@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: fdf1c07e0721d969db734835b16df869da09308e7793663eae21cdf16f980241
+machine_hash: a66f93bf307a478cadb8ce87cda2fee4ce0d53683d8dba3ed9538fa7b1e6c02d
 product: openhands
 product_name: OpenHands
 record:
@@ -61,6 +61,8 @@ type: change
 # Addressed failure of Docker containers to start on Windows
 
 **OpenHands** · 2025-04-23 · [[Themes/mobile-desktop|Mobile and Desktop]] · [Official source](https://github.com/OpenHands/OpenHands/releases/tag/0.34.0) · from [[Releases/OpenHands/openhands-2025-04-23-0-34-0-github-214259369-f2d174a1|0.34.0 - 2025-04-23]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -89,7 +91,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

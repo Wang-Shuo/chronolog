@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: pricing
-machine_hash: dfb322d9853c65788e8f949fb4dc8237ff2b535ddd5f28ad778471f667ae9dc9
+machine_hash: d13afdd3561d7e766b84b7784580ab688407fc1d20b2cbb2354de64a94e2d872
 product: windsurf
 product_name: Windsurf
 record:
@@ -71,6 +71,8 @@ type: change
 # Devin Cloud
 
 **Windsurf** · 2026-08-10 · [[Themes/pricing-model|Pricing Model]] · Pricing · [Official source](https://docs.devin.ai/desktop/changelog#v3-7-16) · from [[Releases/Windsurf/windsurf-2026-08-10-v3-7-16-bb404410|v3.7.16]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -91,7 +93,7 @@ type: change
 ## Also in this release
 
 - [[Changes/Windsurf/2026-08-10-devin-local|Devin Local]] · Interface Experience
-- [[Changes/Windsurf/2026-08-10-devin-desktop|Devin Desktop]] · Mobile and Desktop
+- [[Changes/Windsurf/2026-08-10-devin-desktop|Devin Desktop]] · Developer Workflow
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
@@ -104,7 +106,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

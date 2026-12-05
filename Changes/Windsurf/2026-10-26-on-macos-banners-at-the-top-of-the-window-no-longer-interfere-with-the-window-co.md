@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: fc6c9e550a31e50006c9a623b9a5fccdc6b840bee7bdd525c50bcb5d0fd0acde
+machine_hash: 9783d9e4120578eb0d9e040d261abf85548676f829f12b7be5116b7c69d5f3f7
 product: windsurf
 product_name: Windsurf
 record:
@@ -43,9 +43,10 @@ record:
     controls
   type: change
 related_changes:
+- '[[Changes/Windsurf/2026-10-23-on-windows-wsl-distros-can-be-used-as-remote-agent-hosts-alongside-ssh-hosts-and|On
+  Windows, WSL distros can be used as remote agent hosts alongside SSH hosts…]]'
 - '[[Changes/OpenClaw/2026-10-24-2-mobile-and-desktop-changes-in-v2026-10-7|2 Mobile
   and Desktop changes in v2026.10.7]]'
-- '[[Changes/ElevenLabs/2026-10-26-android-sdk|Android SDK]]'
 - '[[Changes/ElevenLabs/2026-10-26-2-mobile-and-desktop-changes-in-elevenlabs-updates-2026-10-26|2
   Mobile and Desktop changes in ElevenLabs updates — 2026-10-26]]'
 source_release: '[[Releases/Windsurf/windsurf-2026-10-26-v3-11-228-40b60cc1|windsurf-2026-10-26-v3-11-228-40b60cc1]]'
@@ -60,6 +61,8 @@ type: change
 # On macOS, banners at the top of the window no longer interfere with the window controls
 
 **Windsurf** · 2026-10-26 · [[Themes/mobile-desktop|Mobile and Desktop]] · [Official source](https://docs.devin.ai/desktop/changelog#v3-11-228) · from [[Releases/Windsurf/windsurf-2026-10-26-v3-11-228-40b60cc1|v3.11.228]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -88,7 +91,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 1899fb5aae5909ea03b5fa40ec53b4e48ecb05ee02ec1d831e9bd68ca7512cc7
+machine_hash: 5228fabcea37da43c07883e5af2e91f579d1ae0d5b6b12a62e6f10b2c8cfe279
 product: cursor
 product_name: Cursor
 record:
@@ -59,6 +59,8 @@ type: change
 # Updated usage analytics tab
 
 **Cursor** · 2026-05-04 · [[Themes/editor-experience|Editor Experience]] · [Official source](https://cursor.com/changelog/05-04-26) · from [[Releases/Cursor/cursor-2026-05-04-model-controls-spend-management-and-usage-analytics-https-cursor-1ab41047|Model controls, spend management, and usage analytics]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -85,7 +87,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

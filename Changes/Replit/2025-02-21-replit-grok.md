@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: cd0d8bdb3445e8aef687a7c55fc31b80999d172ed16d7ca61c3eeedc44e74aef
+machine_hash: ff641cf8c74aeb378c11f1af688d819fef4858d870ce5c31487c9166b1597414
 product: replit
 product_name: Replit
 record:
@@ -62,6 +62,8 @@ type: change
 # Replit 🤝 Grok
 
 **Replit** · 2025-02-21 · [[Themes/apps-integrations|Apps and Integrations]] · Launch · [Official source](https://docs.replit.com/updates/2025/02/21/changelog) · from [[Releases/Replit/replit-2025-02-21-2025-02-21-052e1226|Replit updates — 2025-02-21]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -90,7 +92,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

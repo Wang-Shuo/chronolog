@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 90737d9b105d1601e5fc4b92e061899f9047e98e40657129200bab22c7dd1d91
+machine_hash: 4570f2c0a06eb4e95c7d29d28b7e19659e4e9673466c7ab6c4a7ddaaef666d41
 product: opencode
 product_name: OpenCode
 record:
@@ -43,12 +43,12 @@ record:
     in the same repo
   type: change
 related_changes:
+- '[[Changes/Wispr Flow/2026-04-24-reliability-improvements-android|Reliability improvements
+  (Android)]]'
+- '[[Changes/Wispr Flow/2026-04-24-cleaner-notification-tray-android|Cleaner notification
+  tray (Android)]]'
 - '[[Changes/Wispr Flow/2026-04-24-adjustable-bubble-opacity-android|Adjustable bubble
   opacity (Android)]]'
-- '[[Changes/Wispr Flow/2026-04-24-insights-see-how-you-use-flow-desktop|Insights:
-  see how you use Flow (Desktop)]]'
-- '[[Changes/Wispr Flow/2026-04-24-auto-cleanup-choose-how-much-flow-edits-for-you-desktop|Auto
-  Cleanup: choose how much Flow edits for you (Desktop)]]'
 source_release: '[[Releases/OpenCode/opencode-2026-04-28-v1-14-29-58597a67|opencode-2026-04-28-v1-14-29-58597a67]]'
 source_type: opencode_changelog
 theme: mobile-desktop
@@ -61,6 +61,8 @@ type: change
 # Desktop Per-workspace icon overrides now stay applied for subdirectories in the same repo
 
 **OpenCode** · 2026-04-28 · [[Themes/mobile-desktop|Mobile and Desktop]] · [Official source](https://opencode.ai/changelog/v1.14.29) · from [[Releases/OpenCode/opencode-2026-04-28-v1-14-29-58597a67|v1.14.29]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -83,14 +85,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Mobile and Desktop
 
-- Earlier: 2026-04-24 · Wispr Flow · [[Changes/Wispr Flow/2026-04-24-auto-cleanup-choose-how-much-flow-edits-for-you-desktop|Auto Cleanup: choose how much Flow edits for you (Desktop)]]
+- Earlier: 2026-04-24 · Wispr Flow · [[Changes/Wispr Flow/2026-04-24-adjustable-bubble-opacity-android|Adjustable bubble opacity (Android)]]
 - Later: 2026-04-29 · Cursor · [[Changes/Cursor/2026-04-29-the-agents-that-run-in-the-cursor-desktop-app-cli-and-web-app-are-now-accessible|The agents that run in the Cursor desktop app, CLI, and web app are now accessible…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

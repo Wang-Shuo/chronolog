@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 0a2e30e132c710167976feb4e87924b81dd013fcb6c330b60b5675dfacd986e0
+machine_hash: 0d449b7f5086fde4dbd6b760daa9bf67aeb81242be4295b9df93a3269f6af981
 product: v0
 product_name: v0
 record:
@@ -67,6 +67,8 @@ type: change
 # 4 Developer Workflow changes in A redesigned sidebar, a richer…
 
 **v0** · 2026-08-14 · [[Themes/developer-workflow|Developer Workflow]] · Digest · [Official source](https://v0.app/changelog#2026-08-14) · from [[Releases/v0/v0-2026-08-14-2026-08-14-e5550355|A redesigned sidebar, a richer deployment popover, and broader Usage and Activity access]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -109,7 +111,7 @@ Source: https://v0.app/changelog#2026-08-14
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
+- Earliest classified record in the tracked set (unreviewed): 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

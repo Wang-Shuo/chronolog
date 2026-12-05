@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: f3a8c3be01308cd839e1275edaad59fbbe7a939e0d620babd598f7f53bdf207b
+machine_hash: 0b8327d2feef18d5811d7645381e4eec8877855971c6c6e4e51bfdaebad6c489
 product: opencode
 product_name: OpenCode
 record:
@@ -63,6 +63,8 @@ type: change
 # 3 Developer Workflow changes in v1.4.7
 
 **OpenCode** · 2026-04-16 · [[Themes/developer-workflow|Developer Workflow]] · Digest · [Official source](https://opencode.ai/changelog/v1.4.7) · from [[Releases/OpenCode/opencode-2026-04-16-v1-4-7-dcd33aa7|v1.4.7]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -84,7 +86,7 @@ Source: https://opencode.ai/changelog/v1.4.7
 - [[Changes/OpenCode/2026-04-16-core-fixed-github-copilot-overbilling-issue|Core Fixed Github Copilot overbilling issue]] · Editor Experience
 - [[Changes/OpenCode/2026-04-16-2-apps-and-integrations-changes-in-v1-4-7|2 Apps and Integrations changes in v1.4.7]] · Apps and Integrations
 - [[Changes/OpenCode/2026-04-16-desktop-desktop-builds-now-show-a-beta-or-dev-badge-in-the-title-bar-when-applic|Desktop Desktop builds now show a Beta or Dev badge in the title bar when applicable]] · Mobile and Desktop
-- [[Changes/OpenCode/2026-04-16-core-the-bash-tool-uses-less-memory-on-large-command-output|Core The bash tool uses less memory on large command output]] · Memory and Personalization
+- [[Changes/OpenCode/2026-04-16-core-the-bash-tool-uses-less-memory-on-large-command-output|Core The bash tool uses less memory on large command output]] · Reliability and Performance
 - [[Changes/OpenCode/2026-04-16-core-workspaces-now-receive-your-auth-context-so-provider-sign-in-carries-across|Core Workspaces now receive your auth context, so provider sign-in carries across…]] · Account and Access
 - [[Changes/OpenCode/2026-04-16-4-model-support-changes-in-v1-4-7|4 Model Support changes in v1.4.7]] · Model Support
 - [[Changes/OpenCode/2026-04-16-2-other-changes-in-v1-4-7|2 other changes in v1.4.7]] · Other changes
@@ -100,7 +102,7 @@ Source: https://opencode.ai/changelog/v1.4.7
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
+- Earliest classified record in the tracked set (unreviewed): 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

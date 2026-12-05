@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: b262130dd56a24cfe461b98aa25145ee5dd06a51b34a2d2903d2786a185119c3
+machine_hash: 42fe75ffd12435778c1e70915bac6b807a2ea5f0adc125753caaf4ed92100187
 product: open-webui
 product_name: Open WebUI
 record:
@@ -47,10 +47,10 @@ record:
 related_changes:
 - '[[Changes/Gamma/2024-04-11-we-now-support-the-ability-to-set-default-permissions-on-all-gammas-you-create-s|Workspace
   default permissions and default themes]]'
-- '[[Changes/Suno/2024-04-12-5-click-save-you-can-now-share-your-suno-creations-with-the-world-more-easily|5️⃣
-  Click Save]]'
 - "[[Changes/Open WebUI/2024-04-21-share-link-copy-button-fixed-bug-where-the-copy-button-wasn-t-copying-links-in-s|\U0001F517
   Share Link Copy Button]]"
+- '[[Changes/Midjourney/2024-04-27-a-few-cool-features-in-rooms|A few cool features
+  in rooms]]'
 source_release: '[[Releases/Open WebUI/open-webui-2024-05-19-v0-1-125-github-156427993-5af04c15|open-webui-2024-05-19-v0-1-125-github-156427993-5af04c15]]'
 source_type: github_releases
 theme: collaboration
@@ -62,6 +62,8 @@ type: change
 # **👤 Shared Chat Update**: Shared chat now includes creator user information
 
 **Open WebUI** · 2024-05-19 · [[Themes/collaboration|Collaboration]] · [Official source](https://github.com/open-webui/open-webui/releases/tag/v0.1.125) · from [[Releases/Open WebUI/open-webui-2024-05-19-v0-1-125-github-156427993-5af04c15|v0.1.125]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -83,14 +85,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Collaboration
 
-- Earlier: 2024-04-21 · Open WebUI · [[Changes/Open WebUI/2024-04-21-share-link-copy-button-fixed-bug-where-the-copy-button-wasn-t-copying-links-in-s|🔗 Share Link Copy Button]]
+- Earlier: 2024-04-27 · Midjourney · [[Changes/Midjourney/2024-04-27-a-few-cool-features-in-rooms|A few cool features in rooms]]
 - Later: 2024-05-29 · Devin · [[Changes/Devin/2024-05-29-playbooks-library|Playbooks Library]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
+- Earliest classified record in the tracked set (unreviewed): 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

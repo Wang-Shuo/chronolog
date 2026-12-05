@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: e3bf4303968da0d9b80755fc72eaf5d7053dcb12d51b0ae7dca49f3439288613
+machine_hash: ac443e59d88da02ac1a5d74e0d1cae80180872aaff4c4e10d47733cbfc3b0a75
 product: descript
 product_name: Descript
 record:
@@ -66,6 +66,8 @@ type: change
 # If you prefer to opt out you can let us know by [submitting a ticket to our support…
 
 **Descript** · 2025-02-04 · [[Themes/collaboration|Collaboration]] · [Official source](https://feedback.descript.com/changelog/enterprise-users-get-ready-improved-custom-ai-speakers) · from [[Releases/Descript/descript-2025-02-04-67a23b91579cdd7886863af8-b12796a1|Enterprise users get ready - improved custom AI Speakers]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -81,7 +83,7 @@ type: change
 
 - [[Changes/Descript/2025-02-04-you-can-hear-a-before-and-after-sample-below-this-voice-was-trained-first-on-our|You can hear a before and after sample below]] · Voice and Audio
 - [[Changes/Descript/2025-02-04-these-upgrades-also-bring-faster-text-to-speech-generation-and-add-support-for-c|These upgrades also bring faster text-to-speech generation, and add support…]] · Reliability and Performance
-- [[Changes/Descript/2025-02-04-for-enterprise-users|For Enterprise users]] · Enterprise and Administration
+- [[Changes/Descript/2025-02-04-for-enterprise-users|For Enterprise users]] · Voice and Audio
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
@@ -94,7 +96,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
+- Earliest classified record in the tracked set (unreviewed): 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

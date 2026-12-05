@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: e31ec877d03f7527837f0ecfe00ef1e15ed914b2b69183df60e8322f3f86cd64
+machine_hash: abd2a40c4bc8ff8963635ab675f317f0a776e0d173bee051fef67a72d5d0e4a6
 product: opencode
 product_name: OpenCode
 record:
@@ -58,6 +58,8 @@ type: change
 # Core Document cargofmt in docs
 
 **OpenCode** · 2026-01-09 · [[Themes/file-data|Files and Data]] · [Official source](https://opencode.ai/changelog/v1.1.8) · from [[Releases/OpenCode/opencode-2026-01-09-v1-1-8-f98d35e8|v1.1.8]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,7 +89,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-in-document-export-there-s-a-field-where-the-user-can-add-the-number-of-seconds|Timecode offset]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-in-document-export-there-s-a-field-where-the-user-can-add-the-number-of-seconds|Timecode offset]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

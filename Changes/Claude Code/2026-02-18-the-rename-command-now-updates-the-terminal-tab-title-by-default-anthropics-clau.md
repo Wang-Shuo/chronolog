@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: e62b6e4078ca9d5f8d97f6a32349fe1e96ce39c2f4fa3f3c82747ff810945e02
+machine_hash: 73f26d16bd94a280d01c1f86b17b2f3d28f2ed74f67f1aa22a393e93a2c5afea
 product: claude-code
 product_name: Claude Code
 record:
@@ -68,6 +68,8 @@ type: change
 # The `/rename` command now updates the terminal tab title by default…
 
 **Claude Code** · 2026-02-18 · [[Themes/developer-workflow|Developer Workflow]] · [Official source](https://github.com/anthropics/claude-code/releases/tag/v2.1.47) · from [[Releases/Claude Code/claude-code-2026-02-18-v2-1-47-github-287886320-98b6e931|v2.1.47]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -97,7 +99,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
+- Earliest classified record in the tracked set (unreviewed): 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

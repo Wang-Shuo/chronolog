@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: a75c78940beac954c61db053b136783dba913f90b159abbef4d2e13059b29653
+machine_hash: b778210393503071ebf473a87c1094f13f777d8945b23470e53b14a6dc83e60e
 product: claude-code
 product_name: Claude Code
 record:
@@ -67,7 +67,8 @@ record:
   title: 8 Apps and Integrations changes in v2.1.280
   type: change
 related_changes:
-- '[[Changes/ElevenLabs/2026-09-21-sdk-releases|SDK releases]]'
+- '[[Changes/Devin/2026-09-21-devin-can-manage-org-and-enterprise-plugins|Devin Can
+  Manage Org and Enterprise Plugins]]'
 - '[[Changes/GitHub Copilot CLI/2026-09-21-8-apps-and-integrations-changes-in-v1-0-87|8
   Apps and Integrations changes in v1.0.87]]'
 - '[[Changes/Open WebUI/2026-09-21-3-apps-and-integrations-changes-in-v0-11-4|3 Apps
@@ -83,6 +84,8 @@ type: change
 # 8 Apps and Integrations changes in v2.1.280
 
 **Claude Code** · 2026-09-22 · [[Themes/apps-integrations|Apps and Integrations]] · Digest · [Official source](https://github.com/anthropics/claude-code/releases/tag/v2.1.280) · from [[Releases/Claude Code/claude-code-2026-09-22-v2-1-280-github-393879189-1cf5db2b|v2.1.280]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -131,7 +134,7 @@ Source: https://github.com/anthropics/claude-code/releases/tag/v2.1.280
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

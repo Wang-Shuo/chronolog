@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 82ca777f285a0eba800bedd980d0b0e56a264952ed24a47d258bb34f094c0c1a
+machine_hash: 949e03f21a4ea916110e52e3dbd296152176e90087110e6dcb51ebef1642c664
 product: elevenlabs
 product_name: ElevenLabs
 record:
@@ -76,6 +76,8 @@ type: change
 # Speech Engine
 
 **ElevenLabs** · 2026-07-06 · [[Themes/account-access|Account and Access]] · Launch · [Official source](https://elevenlabs.io/docs/changelog/2026/7/6) · from [[Releases/ElevenLabs/elevenlabs-2026-07-06-2026-07-06-2f81327c|ElevenLabs updates — 2026-07-06]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -89,7 +91,6 @@ type: change
 
 - [[Changes/ElevenLabs/2026-07-06-elevencreative-studio|ElevenCreative Studio]] · Model Support
 - [[Changes/ElevenLabs/2026-07-06-music|Music]] · Voice and Audio
-- [[Changes/ElevenLabs/2026-07-06-sdk-releases|SDK Releases]] · Apps and Integrations
 - [[Changes/ElevenLabs/2026-07-06-elevenagents|ElevenAgents]] · Apps and Integrations
 - [[Changes/ElevenLabs/2026-07-06-workspaces|Workspaces]] · Pricing Model
 - [[Changes/ElevenLabs/2026-07-06-workspaces-9376f0|Workspaces]] · Voice and Audio
@@ -111,7 +112,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

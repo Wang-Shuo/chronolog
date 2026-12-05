@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: e9554c3cf72854b3c8158e6014fe66e125f644bd59c6a7d67cfa90364f231c3f
+machine_hash: 30f20695c3ea6cc07254c7104dac666db42e3bdfead97cc1f5bf424f09aad149
 product: lovable
 product_name: Lovable
 record:
@@ -46,12 +46,12 @@ record:
   title: Type `@` or `/` to add context and skills where you type
   type: change
 related_changes:
+- '[[Changes/GitHub Copilot CLI/2026-09-16-3-context-window-changes-in-v1-0-85|3 Context
+  Window changes in v1.0.85]]'
 - '[[Changes/OpenHands/2026-09-16-test-cover-conversation-context-menu-by-aivong-openhands-in-https-github-com-ope|test:
   cover conversation context menu]]'
 - '[[Changes/Cline/2026-09-17-long-tasks-now-compact-when-they-actually-need-to-rather-than-running-out-of-roo|Long
   tasks now compact when they actually need to rather than running out of room]]'
-- '[[Changes/Codex CLI/2026-09-17-20-context-window-changes-in-rust-v0-155-0|20 Context
-  Window changes in rust-v0.155.0]]'
 source_release: '[[Releases/Lovable/lovable-2026-09-18-2026-09-18-bb95ac6d|lovable-2026-09-18-2026-09-18-bb95ac6d]]'
 source_type: lovable_changelog
 theme: context-window
@@ -63,6 +63,8 @@ type: change
 # Type `@` or `/` to add context and skills where you type
 
 **Lovable** · 2026-09-18 · [[Themes/context-window|Context Window]] · Launch · [Official source](https://docs.lovable.dev/changelog) · from [[Releases/Lovable/lovable-2026-09-18-2026-09-18-bb95ac6d|Lovable updates — 2026-09-18]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -82,14 +84,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Context Window
 
-- Earlier: 2026-09-17 · Codex CLI · [[Changes/Codex CLI/2026-09-17-20-context-window-changes-in-rust-v0-155-0|20 Context Window changes in rust-v0.155.0]]
-- Later: 2026-09-19 · OpenClaw · [[Changes/OpenClaw/2026-09-19-20-context-window-changes-in-v2026-9-5|20 Context Window changes in v2026.9.5]]
+- Earlier: 2026-09-17 · Cline · [[Changes/Cline/2026-09-17-long-tasks-now-compact-when-they-actually-need-to-rather-than-running-out-of-roo|Long tasks now compact when they actually need to rather than running out of room]]
+- Later: 2026-09-21 · Devin · [[Changes/Devin/2026-09-21-rotate-bitbucket-data-center-tokens|Rotate Bitbucket Data Center Tokens]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

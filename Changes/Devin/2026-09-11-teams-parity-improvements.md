@@ -1,24 +1,23 @@
 ---
 card_id: devin-2026-09-11-252cf5
 date: '2026-09-11'
-description: 'Devin · 2026-09-11 · Collaboration: Emoji reactions on Devin messages
-  in Teams (including channel threads) are now forwarded to the session. Devin sees
-  the…'
+description: 'Devin · 2026-09-11 · Mobile and Desktop: Emoji reactions on Devin messages
+  in Teams (including channel threads) are now forwarded to the session. Devin sees…'
 diffusion:
-  first_in_tracked: '[[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create
-    a team here: (source link)]]'
+  first_in_tracked: '[[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command
+    + R to insert a speaker label (ctrl + R on Windows)]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 2800
+  lag_days: 2861
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
-  theme: collaboration
+  theme: mobile-desktop
   tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: fff0639df980db01621ca640d4f6966dbb81e3373c08af31400d823df895db79
+machine_hash: 981265a884c24e589621c2f9a40a4807f4954403f775e72e27262cb05e34370c
 product: devin
 product_name: Devin
 record:
@@ -51,18 +50,20 @@ record:
   slug: teams-parity-improvements
   source_release: devin-2026-09-11-2026-09-11-fe1ab3d8
   source_type: devin_changelog
-  theme: collaboration
+  theme: mobile-desktop
+  theme_resolution: semantic-boundary-review-v1
   title: Teams Parity Improvements
   type: change
 related_changes:
-- '[[Changes/Devin/2026-09-09-teams-improvements|Teams Improvements]]'
-- '[[Changes/Dify/2026-09-10-3-collaboration-changes-in-1-17-1|3 Collaboration changes
-  in 1.17.1]]'
-- '[[Changes/v0/2026-09-10-new-chats-created-in-a-team-workspace-are-now-visible-to-the-team-by-default-mak|Team
-  chats are easier to discover and collaborate on]]'
+- '[[Changes/Dify/2026-09-10-skill-packages-built-on-windows-failed-with-a-misleading-error-a-skill-md-using|Skill
+  packages built on Windows failed with a misleading error. A SKILL.md…]]'
+- '[[Changes/Windsurf/2026-09-10-introducing-fusion-in-devin-desktop-and-devin-cli-https-exafunction-github-io-pu|!Introducing
+  Fusion in Devin Desktop and Devin…]]'
+- '[[Changes/Claude Code/2026-09-11-changed-skills-synced-from-claude-ai-in-cloud-sessions-to-be-named-anthropic-ski|Changed
+  skills synced from claude.ai in cloud sessions to be named…]]'
 source_release: '[[Releases/Devin/devin-2026-09-11-2026-09-11-fe1ab3d8|devin-2026-09-11-2026-09-11-fe1ab3d8]]'
 source_type: devin_changelog
-theme: collaboration
+theme: mobile-desktop
 title: Teams Parity Improvements
 type: change
 ---
@@ -70,7 +71,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # Teams Parity Improvements
 
-**Devin** · 2026-09-11 · [[Themes/collaboration|Collaboration]] · Launch · [Official source](https://docs.devin.ai/release-notes/2026) · from [[Releases/Devin/devin-2026-09-11-2026-09-11-fe1ab3d8|Devin updates — 2026-09-11]]
+**Devin** · 2026-09-11 · [[Themes/mobile-desktop|Mobile and Desktop]] · Launch · [Official source](https://docs.devin.ai/release-notes/2026) · from [[Releases/Devin/devin-2026-09-11-2026-09-11-fe1ab3d8|Devin updates — 2026-09-11]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -98,16 +101,16 @@ type: change
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Collaboration
+## Nearby in Mobile and Desktop
 
-- Earlier: 2026-09-10 · v0 · [[Changes/v0/2026-09-10-new-chats-created-in-a-team-workspace-are-now-visible-to-the-team-by-default-mak|Team chats are easier to discover and collaborate on]]
-- Later: 2026-09-11 · Lovable · [[Changes/Lovable/2026-09-11-clearer-sharing-settings-for-connections|Clearer sharing settings for connections]]
+- Earlier: 2026-09-11 · Claude Code · [[Changes/Claude Code/2026-09-11-changed-skills-synced-from-claude-ai-in-cloud-sessions-to-be-named-anthropic-ski|Changed skills synced from claude.ai in cloud sessions to be named…]]
+- Later: 2026-09-11 · OpenClaw · [[Changes/OpenClaw/2026-09-11-16-mobile-and-desktop-changes-in-v2026-9-4|16 Mobile and Desktop changes in v2026.9.4]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

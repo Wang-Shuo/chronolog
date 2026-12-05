@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 6f2463e1a9fe07339be34413a9430646cf956f43390f74d097a81c3cdc1d4465
+machine_hash: 0fcb7880fa50deda39d1e2f12a1fea0ff642544374617ea5cfc3301ced671c0d
 product: open-webui
 product_name: Open WebUI
 record:
@@ -81,6 +81,8 @@ type: change
 # 💬 Web search result display was enhanced to include titles and favicons, providing…
 
 **Open WebUI** · 2025-09-09 · [[Themes/search-browsing|Search and Browsing]] · [Official source](https://github.com/open-webui/open-webui/releases/tag/v0.6.27) · from [[Releases/Open WebUI/open-webui-2025-09-09-v0-6-27-github-245869039-35ab9819|v0.6.27]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -115,7 +117,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-05-28 · Descript · [[Changes/Descript/2020-05-28-added-ability-to-batch-delete-ignore-search-results|Added ability to batch delete/ignore search results]]
+- Earliest classified record in the tracked set (unreviewed): 2020-05-28 · Descript · [[Changes/Descript/2020-05-28-added-ability-to-batch-delete-ignore-search-results|Added ability to batch delete/ignore search results]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: d4e23f4013d33b7fa7617a0cec969bec8cf0dacd8c0a08a3cc60f4abf4435d91
+machine_hash: 498cb4d2123b7ed2888bd784f1454afebcde9eefb5c4b77d78fc4c9d9135b459
 product: raycast
 product_name: Raycast
 record:
@@ -64,6 +64,8 @@ type: change
 # 2 Model Support changes in Raycast macos-v1 1.99.0
 
 **Raycast** · 2025-05-21 · [[Themes/model-support|Model Support]] · Digest · [Official source](https://www.raycast.com/changelog/macos-v1/1-99-0) · from [[Releases/Raycast/raycast-2025-05-21-macos-v1-1-99-0-7acb0146|Raycast macos-v1 1.99.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -95,7 +97,7 @@ Source: https://www.raycast.com/changelog/macos-v1/1-99-0
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 3ec1ea8dc8800a90c622083d89ae555c4611b911d10803ca1b361322127a5119
+machine_hash: 78c031bfb581a72fe4338a9904999056fd20e8659c5c4e39a227c2a0e249ef75
 product: anythingllm
 product_name: AnythingLLM
 record:
@@ -58,6 +58,8 @@ type: change
 # 2 Reliability and Performance changes in v1.4.0
 
 **AnythingLLM** · 2025-01-29 · [[Themes/reliability-performance|Reliability and Performance]] · Digest · [Official source](https://github.com/Mintplex-Labs/anything-llm/releases/tag/v1.4.0) · from [[Releases/AnythingLLM/anythingllm-2025-01-29-v1-4-0-github-197475018-328adb20|AnythingLLM 1.4.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -73,7 +75,7 @@ Source: https://github.com/Mintplex-Labs/anything-llm/releases/tag/v1.4.0
 <!-- chronolog:begin region="context" -->
 ## Also in this release
 
-- [[Changes/AnythingLLM/2025-01-29-breakout-latex-plugin-for-delims-by-timothycarambat-in-https-github-com-mintplex|breakout latex plugin for delims]] · Apps and Integrations
+- [[Changes/AnythingLLM/2025-01-29-breakout-latex-plugin-for-delims-by-timothycarambat-in-https-github-com-mintplex|breakout latex plugin for delims]] · Developer Workflow
 - [[Changes/AnythingLLM/2025-01-29-add-vector-search-api-endpoint-by-timothycarambat-in-https-github-com-mintplex-l|Add vector search API endpoint]] · Search and Browsing
 - [[Changes/AnythingLLM/2025-01-29-audio-file-validations-by-shatfield4-in-https-github-com-mintplex-labs-anything|Audio file validations]] · Voice and Audio
 - [[Changes/AnythingLLM/2025-01-29-4-agent-mode-changes-in-v1-4-0|4 Agent Mode changes in v1.4.0]] · Agent Mode
@@ -94,7 +96,7 @@ Source: https://github.com/Mintplex-Labs/anything-llm/releases/tag/v1.4.0
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

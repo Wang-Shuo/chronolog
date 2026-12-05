@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: pricing
-machine_hash: e883dc57102904741805e4975c27d837aedf79fd7a0598e1ae80b1002fe10df7
+machine_hash: 0fb093f73e4047019a6ae5dc4dc4f5a2b03f1d7babfe722182edfd278cae4f92
 product: replit
 product_name: Replit
 record:
@@ -71,6 +71,8 @@ type: change
 # Neon database improvements
 
 **Replit** · 2025-01-03 · [[Themes/pricing-model|Pricing Model]] · Pricing · [Official source](https://docs.replit.com/updates/2025/01/03/changelog) · from [[Releases/Replit/replit-2025-01-03-2025-01-03-8a1ad12e|Replit updates — 2025-01-03]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -102,7 +104,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

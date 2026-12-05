@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 4e8b8343653ec28eb31151ba4be8d7f47ccff9e25c6a9e0afdf92722b2e36743
+machine_hash: 834285fd89dec5c3a530e13bdd7a25cf435f614d8ee5d4ea60ee7cd163f53cfa
 product: gemini
 product_name: Gemini
 record:
@@ -79,6 +79,8 @@ type: change
 # Update to 2.5 Flash in Gemini
 
 **Gemini** · 2025-09-25 · [[Themes/model-support|Model Support]] · [Official source](https://gemini.google/us/release-notes/?hl=en) · from [[Releases/Gemini/gemini-2025-09-25-2025-09-25-acfaa37d|Gemini updates — 2025-09-25]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -103,7 +105,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 41efb6f6e531e8fcbbb1adcf8e25f0841646094475981029ca341bc7422fe052
+machine_hash: 305a255d5ff275f25671707810b656386f1fecfd1483e42938d5dd998d6fc945
 product: ollama
 product_name: Ollama
 record:
@@ -46,12 +46,12 @@ record:
   title: 2 Model Support changes in v0.4.2
   type: change
 related_changes:
+- '[[Changes/Aider/2024-11-04-4-model-support-changes-in-v0-62-0|4 Model Support changes
+  in v0.62.0]]'
 - '[[Changes/Dify/2024-11-05-17-model-support-changes-in-0-11-0|17 Model Support changes
   in 0.11.0]]'
 - '[[Changes/Dify/2024-11-11-6-model-support-changes-in-0-11-1|6 Model Support changes
   in 0.11.1]]'
-- '[[Changes/Aider/2024-11-13-web-command-just-adds-the-page-to-the-chat-without-triggering-an-llm-response|/web
-  command just adds the page to the chat, without triggering an LLM response]]'
 source_release: '[[Releases/Ollama/ollama-2024-11-15-v0-4-2-github-185537432-60f0f55c|ollama-2024-11-15-v0-4-2-github-185537432-60f0f55c]]'
 source_type: github_releases
 theme: model-support
@@ -63,6 +63,8 @@ type: change
 # 2 Model Support changes in v0.4.2
 
 **Ollama** · 2024-11-15 · [[Themes/model-support|Model Support]] · Digest · [Official source](https://github.com/ollama/ollama/releases/tag/v0.4.2) · from [[Releases/Ollama/ollama-2024-11-15-v0-4-2-github-185537432-60f0f55c|v0.4.2]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,14 +88,14 @@ Source: https://github.com/ollama/ollama/releases/tag/v0.4.2
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Model Support
 
-- Earlier: 2024-11-13 · Aider · [[Changes/Aider/2024-11-13-web-command-just-adds-the-page-to-the-chat-without-triggering-an-llm-response|/web command just adds the page to the chat, without triggering an LLM response]]
+- Earlier: 2024-11-11 · Dify · [[Changes/Dify/2024-11-11-6-model-support-changes-in-0-11-1|6 Model Support changes in 0.11.1]]
 - Later: 2024-11-15 · OpenHands · [[Changes/OpenHands/2024-11-15-add-a-general-utility-that-automatically-converts-function-calling-llm-requests|Add a general utility that automatically converts function-calling LLM requests…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

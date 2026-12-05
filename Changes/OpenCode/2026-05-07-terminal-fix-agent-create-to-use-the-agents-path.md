@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: change
-machine_hash: 396a61373d84f6ce6d5496e987b8405ddb315df928e517e5af7a86c2647c1805
+machine_hash: fa4b1e9c76c56a246a1084236fa92c27763a2f46c302e554b7c71fd744e8bafd
 product: opencode
 product_name: OpenCode
 record:
@@ -70,6 +70,8 @@ type: change
 # Terminal Fix /agent create to use the /agents path
 
 **OpenCode** · 2026-05-07 · [[Themes/agent-mode|Agent Mode]] · [Official source](https://opencode.ai/changelog/v1.14.40) · from [[Releases/OpenCode/opencode-2026-05-07-v1-14-40-abdc6d92|v1.14.40]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -99,7 +101,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

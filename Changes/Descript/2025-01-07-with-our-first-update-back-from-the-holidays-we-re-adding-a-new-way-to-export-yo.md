@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: policy
-machine_hash: dc65ec957faf6abf84d490258ea99ce0baaf36319223691209447a0b41b45c3b
+machine_hash: f601a62c42cd865701d68eee469dbf8cd8aa2229223375ef6efe99858f4fe938
 product: descript
 product_name: Descript
 record:
@@ -63,6 +63,8 @@ type: change
 # With our first update back from the holidays, we’re adding a new way to export…
 
 **Descript** · 2025-01-07 · [[Themes/editor-experience|Editor Experience]] · Policy · [Official source](https://feedback.descript.com/changelog/release-version-105) · from [[Releases/Descript/descript-2025-01-07-677d554eb70df614fe452c9a-10738fe7|Release Version 105]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -89,7 +91,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 3dc2927a362d82fb98e0cca782b0e7ee339d3e5e28016dffa587e84420c55800
+machine_hash: 680459a885843d54d2cc2f092f301eebf6e305fbf3902f3f1c416c0cb301a466
 product: dify
 product_name: Dify
 record:
@@ -73,6 +73,8 @@ type: change
 # 6 Model Support changes in 0.11.1
 
 **Dify** · 2024-11-11 · [[Themes/model-support|Model Support]] · Digest · [Official source](https://github.com/langgenius/dify/releases/tag/0.11.1) · from [[Releases/Dify/dify-2024-11-11-0-11-1-github-184645691-184d9522|v0.11.1]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -109,13 +111,13 @@ Source: https://github.com/langgenius/dify/releases/tag/0.11.1
 ## Nearby in Model Support
 
 - Earlier: 2024-11-05 · Dify · [[Changes/Dify/2024-11-05-17-model-support-changes-in-0-11-0|17 Model Support changes in 0.11.0]]
-- Later: 2024-11-13 · Aider · [[Changes/Aider/2024-11-13-web-command-just-adds-the-page-to-the-chat-without-triggering-an-llm-response|/web command just adds the page to the chat, without triggering an LLM response]]
+- Later: 2024-11-15 · Ollama · [[Changes/Ollama/2024-11-15-2-model-support-changes-in-v0-4-2|2 Model Support changes in v0.4.2]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

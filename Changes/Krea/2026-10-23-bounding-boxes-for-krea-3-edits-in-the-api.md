@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 6982411ab1c4fef5d9ec95d19ddfca620af3d9a98fe86463dc62f9d62ff84405
+machine_hash: d67767d89236801c02c37260468b91cd37ef09951574dc4fe22059431482f5e1
 product: krea
 product_name: Krea
 record:
@@ -74,6 +74,8 @@ type: change
 # Bounding boxes for Krea 3 edits in the API
 
 **Krea** · 2026-10-23 · [[Themes/editor-experience|Editor Experience]] · Launch · [Official source](https://www.krea.ai/docs/changelog) · from [[Releases/Krea/krea-2026-10-23-2026-10-23-bounding-boxes-for-krea-3-edits-in-the-api-and-more-t-9e027604|Bounding boxes for Krea 3 edits in the API, and more time to migrate legacy thinking modes]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -106,7 +108,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

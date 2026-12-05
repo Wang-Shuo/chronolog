@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 5be541a120c1fe146041cb6fdb06d3de3334a09871805160c7fff476d8e95157
+machine_hash: de33de1e434490b4be538fcfb0bd806bef48c0ed78f1ff578badc69660518f72
 product: synthesia
 product_name: Synthesia
 record:
@@ -70,6 +70,8 @@ type: change
 # Upload WebP images to your videos
 
 **Synthesia** · 2026-09-29 · [[Themes/file-data|Files and Data]] · [Official source](https://www.synthesia.io/updates/upload-webp-images-to-your-videos) · from [[Releases/Synthesia/synthesia-2026-09-29-https-www-synthesia-io-updates-upload-webp-images-to-your-videos-76c40d97|Upload WebP images to your videos]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -92,7 +94,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-in-document-export-there-s-a-field-where-the-user-can-add-the-number-of-seconds|Timecode offset]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-in-document-export-there-s-a-field-where-the-user-can-add-the-number-of-seconds|Timecode offset]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

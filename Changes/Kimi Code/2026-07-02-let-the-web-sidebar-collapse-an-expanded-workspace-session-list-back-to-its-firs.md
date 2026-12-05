@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 673066429699b072f9baedf445db19b209db920508deea1fdb3576749487d52b
+machine_hash: c8da4a6f1e0030057ef245def479b22856c5879650b38a9b3d430895f150ce01
 product: kimi-code
 product_name: Kimi Code
 record:
@@ -63,6 +63,8 @@ type: change
 # Let the web sidebar collapse an expanded workspace session list back to its first page
 
 **Kimi Code** · 2026-07-02 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://github.com/MoonshotAI/kimi-code/blob/main/docs/en/release-notes/changelog.md) · from [[Releases/Kimi Code/kimi-code-2026-07-02-0-22-1-079b87c2|Kimi Code 0.22.1 (2026-07-02)]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -91,7 +93,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

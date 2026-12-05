@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 60af324355d3a499bcf51c0bb8a0677ece42798dcd0a20ecb8ac1c6e8586adee
+machine_hash: 9efe3c88fc52b529df6ea0e7a3ffe4cb39ba62a2f9b837479e4f6d984e909fec
 product: google-antigravity
 product_name: Google Antigravity
 record:
@@ -62,6 +62,8 @@ type: change
 # Persistent Sidebar Folders, Crash Fixes, and UI Enhancements
 
 **Google Antigravity** · 2026-08-12 · [[Themes/interface-experience|Interface Experience]] · Launch · [Official source](https://antigravity.google/releases?tab=hub&version=2.8.0) · from [[Releases/Google Antigravity/google-antigravity-2026-08-12-rel-hub-2-8-0-d6fba20e|HUB v2.8.0 — Persistent Sidebar Folders, Crash Fixes, and UI Enhancements]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,7 +88,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

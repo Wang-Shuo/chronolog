@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 7e6ae0a1b2ce214fbd040fc2a72fff4500f710ec282caec9ac7b3d87b5476890
+machine_hash: 23cc46c0fef4b6b7f49f648ed10b9acb9f522fdc4990535d978e2cbd73b3bb4b
 product: ollama
 product_name: Ollama
 record:
@@ -61,6 +61,8 @@ type: change
 # Improved prompt caching by decoupling it from context shift for better KV cache reuse
 
 **Ollama** · 2026-06-12 · [[Themes/context-window|Context Window]] · [Official source](https://github.com/ollama/ollama/releases/tag/v0.30.8) · from [[Releases/Ollama/ollama-2026-06-12-v0-30-8-github-338327728-6353d110|v0.30.8]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,7 +88,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

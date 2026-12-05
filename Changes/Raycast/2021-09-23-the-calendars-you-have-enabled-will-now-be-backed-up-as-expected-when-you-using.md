@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: bfbfebc124b3c34d2b0a3e8352fd84cb1256b1efe6a96355790a12d7390c1ed6
+machine_hash: 8e0edab4a371421ec91111beac6f2f2cc8751ddc977c1786c1017fd73466473f
 product: raycast
 product_name: Raycast
 record:
@@ -62,6 +62,8 @@ type: change
 # The calendars you have enabled will now be backed up as expected when you using…
 
 **Raycast** · 2021-09-23 · [[Themes/developer-workflow|Developer Workflow]] · [Official source](https://www.raycast.com/changelog/macos-v1/1-24-0) · from [[Releases/Raycast/raycast-2021-09-23-macos-v1-1-24-0-da024d10|Raycast macos-v1 1.24.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -73,9 +75,9 @@ type: change
 <!-- chronolog:begin region="context" -->
 ## Also in this release
 
-- [[Changes/Raycast/2021-09-23-new-applications-now-appear-faster-in-the-root-search|New applications now appear faster in the root search]] · Reliability and Performance
+- [[Changes/Raycast/2021-09-23-new-applications-now-appear-faster-in-the-root-search|New applications now appear faster in the root search]] · Interface Experience
 - [[Changes/Raycast/2021-09-23-2-automation-and-scheduling-changes-in-raycast-macos-v1-1-24-0|2 Automation and Scheduling changes in Raycast macos-v1 1.24.0]] · Automation and Scheduling
-- [[Changes/Raycast/2021-09-23-macos-shortcuts|macOS Shortcuts]] · Mobile and Desktop
+- [[Changes/Raycast/2021-09-23-macos-shortcuts|macOS Shortcuts]] · Search and Browsing
 - [[Changes/Raycast/2021-09-23-3-other-changes-in-raycast-macos-v1-1-24-0|3 other changes in Raycast macos-v1 1.24.0]] · Other changes
 <!-- chronolog:end -->
 
@@ -89,7 +91,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
+- Earliest classified record in the tracked set (unreviewed): 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

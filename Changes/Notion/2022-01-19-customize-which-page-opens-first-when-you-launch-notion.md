@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 29bb22fb9e9efff169987a15d65dc68adf59748cb70cc9f3b72a8b0855067ae2
+machine_hash: eb414e8093df8ceaac22c2bed1b1a6861ce3468c3e92a3d51b7bbfc1c0927804
 product: notion
 product_name: Notion
 record:
@@ -64,6 +64,8 @@ type: change
 # Customize which page opens first when you launch Notion
 
 **Notion** · 2022-01-19 · [[Themes/interface-experience|Interface Experience]] · Launch · [Official source](https://www.notion.com/releases/2022-01-19) · from [[Releases/Notion/notion-2022-01-19-https-www-notion-com-releases-2022-01-19-18740d1a|Better text editing & copy/paste ⌨️]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -91,7 +93,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

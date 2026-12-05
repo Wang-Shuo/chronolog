@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: be4c7e778e72f8c69e5912f8bbd3f044414b8ff0795ca8640fe000d642742f67
+machine_hash: a9621742e47e7617d638f259ca0719e9fbdb205130455394d3943e94da85617e
 product: dify
 product_name: Dify
 record:
@@ -62,6 +62,8 @@ type: change
 # 3 Interface Experience changes in 1.13.3
 
 **Dify** · 2026-03-27 · [[Themes/interface-experience|Interface Experience]] · Digest · [Official source](https://github.com/langgenius/dify/releases/tag/1.13.3) · from [[Releases/Dify/dify-2026-03-27-1-13-3-github-302258183-3ff73e84|v1.13.3]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -104,7 +106,7 @@ Source: https://github.com/langgenius/dify/releases/tag/1.13.3
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

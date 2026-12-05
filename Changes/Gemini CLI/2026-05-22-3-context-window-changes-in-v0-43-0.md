@@ -1,30 +1,20 @@
 ---
 card_id: gemini-cli-2026-05-22-be3e60
 date: '2026-05-22'
-description: 'Gemini CLI · 2026-05-22 · Context Window: 3 changes in Release v0.43.0
+description: 'Gemini CLI · 2026-05-22 · Other changes: 3 changes in Release v0.43.0
   — feat(context): Improvements to the snapshotter. by @joshualitt in…'
-diffusion:
-  first_in_tracked: '[[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click
-    to select a range]]'
-  inference: No adoption, equivalence, or causation claim.
-  lag_days: 2438
-  relation: same-theme-chronology
-  role: later-observed
-  scope: tracked-products-only
-  theme: context-window
-  tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 2106045c48bfa1a572e0e08f51fa670a2e039dc1aefaa66da3167c1effc635ea
+machine_hash: c44e11bc8ccbcf9c68ba4e9ca200c943d2475d7b472953c1b7ea503fa5928c84
 product: gemini-cli
 product_name: Gemini CLI
 record:
   card_id: gemini-cli-2026-05-22-be3e60
   comparison: ''
   date: '2026-05-22'
-  description: 'Gemini CLI — Release v0.43.0: 3 Context Window changes'
+  description: 'Gemini CLI — Release v0.43.0: 3 other changes'
   evidence:
   - quote: 'feat(context): Improvements to the snapshotter. by @joshualitt in https://github.com/google-gemini/gemini-cli/pull/26655'
     source_release: https://github.com/google-gemini/gemini-cli/releases/tag/v0.43.0
@@ -42,27 +32,22 @@ record:
   slug: 3-context-window-changes-in-v0-43-0
   source_release: gemini-cli-2026-05-22-v0-43-0-github-327485557-9b4df16a
   source_type: github_releases
-  theme: context-window
-  title: 3 Context Window changes in v0.43.0
+  theme: uncategorized
+  theme_resolution: semantic-boundary-review-v1
+  theme_review_reason: semantic boundary requires source-context review
+  title: 3 other changes in v0.43.0
   type: change
-related_changes:
-- '[[Changes/Raycast/2026-05-20-core-allow-running-several-instances-of-raycast-with-different-users-in-the-cont|Core:
-  Allow running several instances of Raycast with different users in the context…]]'
-- '[[Changes/Codex CLI/2026-05-21-5-context-window-changes-in-rust-v0-133-0|5 Context
-  Window changes in rust-v0.133.0]]'
-- '[[Changes/Claude Code/2026-05-22-improved-feedback-reports-to-include-the-conversation-that-happened-before-conte|Improved
-  /feedback reports to include the conversation that happened before…]]'
 source_release: '[[Releases/Gemini CLI/gemini-cli-2026-05-22-v0-43-0-github-327485557-9b4df16a|gemini-cli-2026-05-22-v0-43-0-github-327485557-9b4df16a]]'
 source_type: github_releases
-theme: context-window
-title: 3 Context Window changes in v0.43.0
+theme: uncategorized
+title: 3 other changes in v0.43.0
 type: change
 ---
 
 <!-- chronolog:begin region="header" -->
-# 3 Context Window changes in v0.43.0
+# 3 other changes in v0.43.0
 
-**Gemini CLI** · 2026-05-22 · [[Themes/context-window|Context Window]] · Digest · [Official source](https://github.com/google-gemini/gemini-cli/releases/tag/v0.43.0) · from [[Releases/Gemini CLI/gemini-cli-2026-05-22-v0-43-0-github-327485557-9b4df16a|Release v0.43.0]]
+**Gemini CLI** · 2026-05-22 · Other changes · Digest · [Official source](https://github.com/google-gemini/gemini-cli/releases/tag/v0.43.0) · from [[Releases/Gemini CLI/gemini-cli-2026-05-22-v0-43-0-github-327485557-9b4df16a|Release v0.43.0]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -93,16 +78,11 @@ Source: https://github.com/google-gemini/gemini-cli/releases/tag/v0.43.0
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Context Window
 
-- Earlier: 2026-05-22 · Claude Code · [[Changes/Claude Code/2026-05-22-improved-feedback-reports-to-include-the-conversation-that-happened-before-conte|Improved /feedback reports to include the conversation that happened before…]]
-- Later: 2026-05-22 · OpenCode · [[Changes/OpenCode/2026-05-22-core-improve-diff-viewer-empty-states-and-context-handling|Core Improve diff viewer empty states and context handling]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
-## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

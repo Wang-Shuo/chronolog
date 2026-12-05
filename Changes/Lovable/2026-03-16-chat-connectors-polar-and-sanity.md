@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 416c34568d64b7ab37499e6121a95922900bceb9a93948550d13192982ebb8c3
+machine_hash: 73221d75ac46a64907ce020502c404601b33222a4fd30330b813f0480065c51e
 product: lovable
 product_name: Lovable
 record:
@@ -59,7 +59,7 @@ record:
   title: 'Chat connectors: Polar and Sanity'
   type: change
 related_changes:
-- '[[Changes/ElevenLabs/2026-03-16-sdk-releases|SDK Releases]]'
+- '[[Changes/ElevenLabs/2026-03-16-javascript-sdk|JavaScript SDK]]'
 - '[[Changes/GitHub Copilot CLI/2026-03-16-6-apps-and-integrations-changes-in-v1-0-6|6
   Apps and Integrations changes in v1.0.6]]'
 - '[[Changes/Lovable/2026-03-16-app-connectors-twitch-twilio-linear-telegram-and-contentful|App
@@ -75,6 +75,8 @@ type: change
 # Chat connectors: Polar and Sanity
 
 **Lovable** · 2026-03-16 · [[Themes/apps-integrations|Apps and Integrations]] · Launch · [Official source](https://docs.lovable.dev/changelog) · from [[Releases/Lovable/lovable-2026-03-16-2026-03-16-c52d3abb|Lovable updates — 2026-03-16]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -114,7 +116,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

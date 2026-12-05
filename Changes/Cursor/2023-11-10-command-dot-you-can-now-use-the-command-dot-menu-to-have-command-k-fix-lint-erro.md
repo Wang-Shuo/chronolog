@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 8e19720943782fe6436cd0a45881bf45312a32b742d6dd2c637c20d4de2a5fb7
+machine_hash: 2959d1ca1a7f512c0824ae5889838f69a5ed31514e32ee014551516d1d59a84b
 product: cursor
 product_name: Cursor
 record:
@@ -61,6 +61,8 @@ type: change
 # Command-dot: you can now use the Command-dot menu to have Command-K fix lint errors inline
 
 **Cursor** · 2023-11-10 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://cursor.com/changelog/0-15-0-0-15-1) · from [[Releases/Cursor/cursor-2023-11-10-0-15-0-0-15-1-https-cursor-com-changelog-0-15-0-0-15-1-9dc9cadb|New models, Copilot++ beta]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,7 +89,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

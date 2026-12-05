@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: pricing
-machine_hash: af0cc6aee687abed86a904e4a0d76dfb47b778496b18af88a2c241a8072896e5
+machine_hash: 030a4af4f636ebb7a23fbbc0c313882b6bc1de3ace040628728c10adb1d02846
 product: descript
 product_name: Descript
 record:
@@ -65,6 +65,8 @@ type: change
 # Always show AI credits and minutes usage
 
 **Descript** · 2026-06-11 · [[Themes/pricing-model|Pricing Model]] · Pricing · [Official source](https://feedback.descript.com/changelog/release-round-upjune-11th-2026) · from [[Releases/Descript/descript-2026-06-11-6a2b3bab1b3cd1eee09fe520-f254003b|Release round-up—June 11th, 2026]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -104,7 +106,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

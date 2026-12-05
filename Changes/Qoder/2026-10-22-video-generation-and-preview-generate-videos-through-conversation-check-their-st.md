@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 883c7e2c5f0fc743c9e5da983d4756da4aeae453b86a1051f4a3f8494e8542e2
+machine_hash: 8411b3bb6acb856f13b93b00f37ae270f73a8395f580fef3b99cc52227b170e5
 product: qoder
 product_name: Qoder
 record:
@@ -46,9 +46,10 @@ record:
   title: '**Video generation and preview**'
   type: change
 related_changes:
-- '[[Changes/HeyGen/2026-10-13-heygen-video-1-0-api|HeyGen Video 1.0 API]]'
 - '[[Changes/Krea/2026-10-16-flux-3-video-in-2k-and-4k|FLUX 3 Video in 2K and 4K]]'
 - '[[Changes/Krea/2026-10-17-wan-3-0-prime-for-video|Wan 3.0 Prime for video]]'
+- '[[Changes/Synthesia/2026-10-21-preview-three-creative-directions-in-syren-before-generating-a-video-so-you-can|Choose
+  a creative direction with Moodboards]]'
 source_release: '[[Releases/Qoder/qoder-2026-10-22-0-4-9-ce83161d|qoder-2026-10-22-0-4-9-ce83161d]]'
 source_type: qoder_changelog
 theme: video-generation
@@ -60,6 +61,8 @@ type: change
 # **Video generation and preview**
 
 **Qoder** · 2026-10-22 · [[Themes/video-generation|Video Generation]] · [Official source](https://changelog.qoder.com/app#0.4.9) · from [[Releases/Qoder/qoder-2026-10-22-0-4-9-ce83161d|Qoder 0.4.9]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -82,14 +85,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Video Generation
 
-- Earlier: 2026-10-17 · Krea · [[Changes/Krea/2026-10-17-wan-3-0-prime-for-video|Wan 3.0 Prime for video]]
+- Earlier: 2026-10-21 · Synthesia · [[Changes/Synthesia/2026-10-21-preview-three-creative-directions-in-syren-before-generating-a-video-so-you-can|Choose a creative direction with Moodboards]]
 - Later: 2026-10-26 · Krea · [[Changes/Krea/2026-10-26-kling-4-0-for-video|Kling 4.0 for video]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-10-21 · Descript · [[Changes/Descript/2020-10-21-descript-now-supports-additional-video-editing-features-to-help-you-create-profe|Descript now supports additional video editing features to help you create…]]
+- Earliest classified record in the tracked set (unreviewed): 2020-10-21 · Descript · [[Changes/Descript/2020-10-21-descript-now-supports-additional-video-editing-features-to-help-you-create-profe|Descript now supports additional video editing features to help you create…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

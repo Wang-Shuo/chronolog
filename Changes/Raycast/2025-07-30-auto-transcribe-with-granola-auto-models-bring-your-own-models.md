@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: ddc3394a804f833b37e84f1866f5f592547c64a3a9365511617b2d4ffccc6d70
+machine_hash: d096795e544abcde5f08c79d668a0713e04ea73a10f2cf65d2bb61fa976f4980
 product: raycast
 product_name: Raycast
 record:
@@ -66,6 +66,8 @@ type: change
 # Auto Transcribe with Granola, Auto Models & Bring Your Own Models
 
 **Raycast** · 2025-07-30 · [[Themes/model-support|Model Support]] · Launch · [Official source](https://www.raycast.com/changelog/macos-v1/1-102-0) · from [[Releases/Raycast/raycast-2025-07-30-macos-v1-1-102-0-626a6b70|Raycast macos-v1 1.102.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -94,7 +96,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

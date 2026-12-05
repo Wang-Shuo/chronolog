@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: a13481542feeadacc37cd254dc6da29e248a6f938612f153fbd256780fee910e
+machine_hash: 429b3d03beeccccf2b1e01ea8c0fa2585e71369626b4b3f61c24f83108fab7e5
 product: cursor
 product_name: Cursor
 record:
@@ -69,6 +69,8 @@ type: change
 # 5 Reliability and Performance changes in 0.47.x
 
 **Cursor** · 2025-03-11 · [[Themes/reliability-performance|Reliability and Performance]] · Digest · [Official source](https://cursor.com/changelog/0-47-x) · from [[Releases/Cursor/cursor-2025-03-11-0-47-x-https-cursor-com-changelog-0-47-x-eebf8f2e|Reliability, Keyboard Shortcuts & Early access opt-in]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -110,7 +112,7 @@ Source: https://cursor.com/changelog/0-47-x
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

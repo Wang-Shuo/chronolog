@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 13a531d5b8ed8fe674a8d15fb5ce253125aac236a38bdcdd19ec7651b60856fc
+machine_hash: e51cb370f78fc75a3a6e6ca7aa15f8001dc82f45753e62cd9c5289d718fbc4b5
 product: raycast
 product_name: Raycast
 record:
@@ -44,9 +44,10 @@ record:
   title: 2 Apps and Integrations changes in Raycast macos 2.4
   type: change
 related_changes:
+- '[[Changes/ChatGPT/2026-09-14-you-can-change-your-health-permissions-anytime-in-settings-plugins-health-learn|You
+  can change your Health permissions anytime in Settings → Plugins → Health]]'
 - '[[Changes/Claude Code/2026-09-14-5-apps-and-integrations-changes-in-v2-1-271|5
   Apps and Integrations changes in v2.1.271]]'
-- '[[Changes/ElevenLabs/2026-09-14-sdk-releases|SDK releases]]'
 - '[[Changes/Raycast/2026-09-14-store-added-update-details-showing-which-extensions-were-updated-skipped-removed|Store
   : Added update details showing which extensions were updated, skipped…]]'
 source_release: '[[Releases/Raycast/raycast-2026-09-14-macos-2-4-2c7ef37f|raycast-2026-09-14-macos-2-4-2c7ef37f]]'
@@ -60,6 +61,8 @@ type: change
 # 2 Apps and Integrations changes in Raycast macos 2.4
 
 **Raycast** · 2026-09-14 · [[Themes/apps-integrations|Apps and Integrations]] · Digest · [Official source](https://www.raycast.com/changelog/macos/2-4) · from [[Releases/Raycast/raycast-2026-09-14-macos-2-4-2c7ef37f|Raycast macos 2.4]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -91,7 +94,7 @@ Source: https://www.raycast.com/changelog/macos/2-4
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: change
-machine_hash: 5d49d8d17e2847beec8a060644888dec9d0c3fff79b4d7f1a5983e36e373a7ba
+machine_hash: 0fb1b1b0d853b4f35228f1c620d63b54fcd9fd5cc0e4d0df44b42c7e15a3a6b0
 product: notion
 product_name: Notion
 record:
@@ -57,6 +57,12 @@ record:
     - canvas
     score: 50
     theme: file-data
+  theme_review:
+    rationale: The archived excerpt supports this product/theme scope.
+    reviewed_on: '2026-11-10'
+    reviewer: Codex · archived-evidence semantic review
+    source_sha256: 0b3c9e8fc8f52c244bf30562fe43fef87a7d4bf225eeff1dbb5e4dfd91f64362
+    theme: agent-mode
   title: Now you (and your coding agents) can write code to sync any data and build
     any agent…
   type: change
@@ -79,6 +85,8 @@ type: change
 # Now you (and your coding agents) can write code to sync any data and build any agent…
 
 **Notion** · 2026-05-13 · [[Themes/agent-mode|Agent Mode]] · [Official source](https://www.notion.com/releases/2026-05-13) · from [[Releases/Notion/notion-2026-05-13-https-www-notion-com-releases-2026-05-13-4c4a40f5|3.5: Notion Developer Platform]]
+
+Theme classification reviewed: 2026-11-10 · Codex · archived-evidence semantic review. This is not a capability launch-date review.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -112,7 +120,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

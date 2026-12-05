@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 7db1d928f8500da30645c5eecd6d2ec0736ddbf3045b5cbac825cf73d0a946fd
+machine_hash: f5bb97e731c450fe21696883c4c98a870b3e6e113159d199151f0a5a044caa32
 product: anythingllm
 product_name: AnythingLLM
 record:
@@ -62,6 +62,8 @@ type: change
 # 2 Accessibility and Localization changes in v1.0.0
 
 **AnythingLLM** · 2024-07-26 · [[Themes/accessibility-localization|Accessibility and Localization]] · Digest · [Official source](https://github.com/Mintplex-Labs/anything-llm/releases/tag/v1.0.0) · from [[Releases/AnythingLLM/anythingllm-2024-07-26-v1-0-0-github-167428396-523db21a|AnythingLLM v1.0.0 🎉]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -104,7 +106,7 @@ Source: https://github.com/Mintplex-Labs/anything-llm/releases/tag/v1.0.0
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-11-19 · Raycast · [[Changes/Raycast/2020-11-19-improved-searching-for-localized-application-and-preference-names|Improved searching for localized application and preference names]]
+- Earliest classified record in the tracked set (unreviewed): 2020-11-19 · Raycast · [[Changes/Raycast/2020-11-19-improved-searching-for-localized-application-and-preference-names|Improved searching for localized application and preference names]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

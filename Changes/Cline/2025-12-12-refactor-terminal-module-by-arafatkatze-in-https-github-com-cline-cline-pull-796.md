@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: c1f3ed62548c48b0010056be264d3fbd9162ae80dd9dc70c1c6a90a9156f6f97
+machine_hash: e216a26b841dbd95e97b9d81a54a35c8755da07b256ca594370bb80c8b03b88f
 product: cline
 product_name: Cline
 record:
@@ -57,6 +57,8 @@ type: change
 # Refactor Terminal Module
 
 **Cline** · 2025-12-12 · [[Themes/developer-workflow|Developer Workflow]] · [Official source](https://github.com/cline/cline/releases/tag/v3.42.0) · from [[Releases/Cline/cline-2025-12-12-v3-42-0-github-270042562-021fbb79|v3.42.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -82,7 +84,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
+- Earliest classified record in the tracked set (unreviewed): 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

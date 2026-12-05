@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: ff2c1a529176207b5f8f5f8ca9af8c80d53493f6e8f30b33370c086868990a81
+machine_hash: 4e0c910a63031529254cf483a0c56281dc190e9320d6237b6dc2b6cc0b52f2c6
 product: wispr-flow
 product_name: Wispr Flow
 record:
@@ -69,6 +69,8 @@ type: change
 # Smarter, Faster Backspace (iOS)
 
 **Wispr Flow** · 2026-06-17 · [[Themes/reliability-performance|Reliability and Performance]] · Launch · [Official source](https://wisprflow.ai/whats-new#june-17-2026) · from [[Releases/Wispr Flow/wispr-flow-2026-06-17-2026-06-17-95ed7bc8|Wispr Flow updates — 2026-06-17]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -80,10 +82,10 @@ type: change
 <!-- chronolog:begin region="context" -->
 ## Also in this release
 
-- [[Changes/Wispr Flow/2026-06-17-updated-data-controls-desktop|Updated data controls (Desktop)]] · Mobile and Desktop
-- [[Changes/Wispr Flow/2026-06-17-a-more-reliable-wispr-flow-desktop|A more reliable Wispr Flow (Desktop)]] · Mobile and Desktop
+- [[Changes/Wispr Flow/2026-06-17-updated-data-controls-desktop|Updated data controls (Desktop)]] · Safety and Privacy
+- [[Changes/Wispr Flow/2026-06-17-a-more-reliable-wispr-flow-desktop|A more reliable Wispr Flow (Desktop)]] · Voice and Audio
 - [[Changes/Wispr Flow/2026-06-17-one-tap-retry-for-failed-transcripts-ios|One-Tap Retry for Failed Transcripts (iOS)]] · Mobile and Desktop
-- [[Changes/Wispr Flow/2026-06-17-always-on-live-dictation-timer-ios|Always-On Live Dictation Timer (iOS)]] · Voice and Audio
+- [[Changes/Wispr Flow/2026-06-17-always-on-live-dictation-timer-ios|Always-On Live Dictation Timer (iOS)]] · Interface Experience
 - [[Changes/Wispr Flow/2026-06-17-never-lose-a-dictation-again-ios|Never Lose a Dictation Again (iOS)]] · Voice and Audio
 <!-- chronolog:end -->
 
@@ -97,7 +99,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

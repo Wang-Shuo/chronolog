@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: a595f971669f86398d07b2276c847e4699cc7d3f3d4bf39412d82af51c0cb979
+machine_hash: 1d6eb1d4aee7fba041b1af115074e54dade79b61ce101b48c365ff2d179a651b
 product: ollama
 product_name: Ollama
 record:
@@ -72,6 +72,8 @@ type: change
 # Gemma 4 MTP speculative decoding is now supported on Macs
 
 **Ollama** · 2026-05-05 · [[Themes/reliability-performance|Reliability and Performance]] · [Official source](https://github.com/ollama/ollama/releases/tag/v0.23.1) · from [[Releases/Ollama/ollama-2026-05-05-v0-23-1-github-317940314-58bff55a|v0.23.1]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -96,7 +98,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

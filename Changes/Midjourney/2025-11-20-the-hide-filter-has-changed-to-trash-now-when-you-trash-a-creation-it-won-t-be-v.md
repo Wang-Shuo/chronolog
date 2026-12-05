@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: dd0a5d6067a82d5c25b66e72b1e2a2e4949acc522b9428e0de5b7af7f4852043
+machine_hash: f7cd6fa17c9653ceb7eee63b8cb34db31c70a7b34c11ff10bd2dc9314f3f8556
 product: midjourney
 product_name: Midjourney
 record:
@@ -51,10 +51,9 @@ record:
   title: The “Hide” filter has changed to “Trash”
   type: change
 related_changes:
+- '[[Changes/Windsurf/2025-11-13-shortcuts|Shortcuts]]'
 - '[[Changes/Gemini CLI/2025-11-14-add-expected-replacements-to-smart-edit-tool-by-scidomino-in-https-github-com-go|Add
   expected_replacements to smart-edit tool]]'
-- '[[Changes/Notion/2025-11-17-create-a-two-way-sync-with-notion-calendar-and-your-databases-now-you-can-edit-t|Create
-  a two-way sync with Notion Calendar and your databases!]]'
 - '[[Changes/Codex CLI/2025-11-19-use-shared-network-gating-helper-in-chat-completion-tests-6461-aibrahim|Use
   shared network gating helper in chat completion tests (♯6461) — @aibrahim]]'
 source_release: '[[Releases/Midjourney/midjourney-2025-11-20-https-updates-midjourney-com-web-updates-3-d5daff6c|midjourney-2025-11-20-https-updates-midjourney-com-web-updates-3-d5daff6c]]'
@@ -68,6 +67,8 @@ type: change
 # The “Hide” filter has changed to “Trash”
 
 **Midjourney** · 2025-11-20 · [[Themes/editor-experience|Editor Experience]] · [Official source](https://updates.midjourney.com/web-updates-3/) · from [[Releases/Midjourney/midjourney-2025-11-20-https-updates-midjourney-com-web-updates-3-d5daff6c|Web Updates]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -94,7 +95,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 4640305726f8caff7713658ff76f5f2c79f7bbc239ba6580e1f992d883fd01dc
+machine_hash: 008fefc0310d013ef0be7ac1b1df6742ce3016b29d0467d9d574bbe77f96c87f
 product: notion
 product_name: Notion
 record:
@@ -61,6 +61,8 @@ type: change
 # On mobile, change your device language to Indonesian, Thai, or Vietnamese…
 
 **Notion** · 2025-07-22 · [[Themes/mobile-desktop|Mobile and Desktop]] · [Official source](https://www.notion.com/releases/2025-07-22) · from [[Releases/Notion/notion-2025-07-22-https-www-notion-com-releases-2025-07-22-9be1a7a6|Notion in Indonesian, Thai, and Vietnamese]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,7 +88,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

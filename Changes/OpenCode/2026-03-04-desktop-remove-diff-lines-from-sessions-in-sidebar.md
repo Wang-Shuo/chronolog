@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: ca40f0cb5838e2acd69887341ea32742fe99df33459af5adb13001e2a16abea8
+machine_hash: 6c06e09147859c41194d7a53d1ed42e89727e847b491e96a0e143697e6060f14
 product: opencode
 product_name: OpenCode
 record:
@@ -57,6 +57,8 @@ type: change
 # Desktop Remove diff lines from sessions in sidebar
 
 **OpenCode** · 2026-03-04 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://opencode.ai/changelog/v1.2.17) · from [[Releases/OpenCode/opencode-2026-03-04-v1-2-17-d26ce3c5|v1.2.17]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -83,7 +85,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

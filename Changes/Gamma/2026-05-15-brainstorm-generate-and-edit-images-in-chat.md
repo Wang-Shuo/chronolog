@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: launch
-machine_hash: 5602fcbb10d767d17e2274ec81533cbc944a6f49d45079aa3a36dc8715c4eb0f
+machine_hash: cffa0f91685ed2b12171dda1e9c6d8065b1d7ee328d4904946979400aa504e73
 product: gamma
 product_name: Gamma
 record:
@@ -84,6 +84,8 @@ type: change
 # Brainstorm, generate, and edit images in chat
 
 **Gamma** · 2026-05-15 · [[Themes/image-generation|Image Generation]] · Launch · [Official source](https://ideas.gamma.app/changelog/whats-new-in-gamma-may-15) · from [[Releases/Gamma/gamma-2026-05-15-6a07a2d3b4c145e648b34b1b-8b82c948|What's New in Gamma  /  May 15]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -110,7 +112,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-06-26 · Descript · [[Changes/Descript/2023-06-26-text-to-image-generation|Text-to-image generation]]
+- Earliest classified record in the tracked set (unreviewed): 2023-06-26 · Descript · [[Changes/Descript/2023-06-26-text-to-image-generation|Text-to-image generation]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

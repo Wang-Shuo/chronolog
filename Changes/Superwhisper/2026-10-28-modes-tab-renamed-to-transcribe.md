@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 8b8f248c670181aed3aa4af02c2ecb454bbcd0dbb4d16e54582e85c320f99602
+machine_hash: e8f8d83f401ea72b671cff8be98cbd40d71639e2e5cd0e8a625202831cc8bf72
 product: superwhisper
 product_name: Superwhisper
 record:
@@ -56,6 +56,8 @@ type: change
 # Modes tab renamed to Transcribe
 
 **Superwhisper** · 2026-10-28 · [[Themes/editor-experience|Editor Experience]] · [Official source](https://superwhisper.com/changelog?platform=macos) · from [[Releases/Superwhisper/superwhisper-2026-10-28-macos-3-1-0-4b2a6727|Superwhisper macOS 3.1.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -67,7 +69,7 @@ type: change
 <!-- chronolog:begin region="context" -->
 ## Also in this release
 
-- [[Changes/Superwhisper/2026-10-28-muffle-now-works-alongside-finetune-and-soundsource-and-steps-aside-for-backgrou|Muffle now works alongside FineTune and SoundSource, and steps aside for Background Music]] · Music Generation
+- [[Changes/Superwhisper/2026-10-28-muffle-now-works-alongside-finetune-and-soundsource-and-steps-aside-for-backgrou|Muffle now works alongside FineTune and SoundSource, and steps aside for Background Music]] · Apps and Integrations
 - [[Changes/Superwhisper/2026-10-28-2-safety-and-privacy-changes-in-superwhisper-macos-3-1-0|2 Safety and Privacy changes in Superwhisper macOS 3.1.0]] · Safety and Privacy
 - [[Changes/Superwhisper/2026-10-28-updated-app-icon-style-to-match-macos-dark-mode|Updated app icon style to match macOS dark mode]] · Mobile and Desktop
 - [[Changes/Superwhisper/2026-10-28-4-other-changes-in-superwhisper-macos-3-1-0|4 other changes in Superwhisper macOS 3.1.0]] · Other changes
@@ -83,7 +85,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

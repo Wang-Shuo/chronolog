@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 792cf6feb513bc53ad28ffba46452d7de17450d2804ec0ec82ba3a5b3032fd73
+machine_hash: f8cdbe1f2b2a9823ccda2428eed2f3a62caf9a623407b94476af41a8ce70a5fa
 product: dify
 product_name: Dify
 record:
@@ -64,6 +64,8 @@ type: change
 # **PostgreSQL Healthcheck**: Enhanced the healthcheck command to avoid fatal log…
 
 **Dify** · 2025-07-28 · [[Themes/developer-workflow|Developer Workflow]] · [Official source](https://github.com/langgenius/dify/releases/tag/1.7.1) · from [[Releases/Dify/dify-2025-07-28-1-7-1-github-235626993-47ad2206|v1.7.1]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -95,7 +97,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
+- Earliest classified record in the tracked set (unreviewed): 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

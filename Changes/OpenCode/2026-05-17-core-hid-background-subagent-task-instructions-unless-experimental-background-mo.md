@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 6326560137c086098dccf2ce4eeebba5f370bbd7f1857f2d17b04f614fd88b35
+machine_hash: bdfb5b04753c17680f08a4103d6b3ecdc87c34725ce85acd248cbc6deadf47f7
 product: opencode
 product_name: OpenCode
 record:
@@ -61,6 +61,8 @@ type: change
 # Core Hid background subagent task instructions unless experimental background mode…
 
 **OpenCode** · 2026-05-17 · [[Themes/agent-mode|Agent Mode]] · [Official source](https://opencode.ai/changelog/v1.15.4) · from [[Releases/OpenCode/opencode-2026-05-17-v1-15-4-270b6986|v1.15.4]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,7 +88,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

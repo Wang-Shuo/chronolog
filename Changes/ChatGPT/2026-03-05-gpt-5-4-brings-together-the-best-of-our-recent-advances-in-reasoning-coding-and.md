@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 06bca622e1fdab4d791d24bf10738c7785bc0c8acafc9b508126345d7fb72206
+machine_hash: b8a7b01a43fa25cb63470c358b813236efabea5c4b5f9e9c6de18d49a235e849
 product: chatgpt
 product_name: ChatGPT
 record:
@@ -112,6 +112,8 @@ type: change
 # GPT-5.4 Thinking in ChatGPT
 
 **ChatGPT** · 2026-03-05 · [[Themes/context-window|Context Window]] · [Official source](https://help.openai.com/en/articles/6825453-chatgpt-release-notes#gpt-54-thinking-in-chatgpt) · from [[Releases/ChatGPT/chatgpt-2026-03-05-gpt-5-4-thinking-in-chatgpt-df7dc812|GPT-5.4 Thinking in ChatGPT]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -134,7 +136,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

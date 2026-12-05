@@ -7,7 +7,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: c319854abdf493e8c1622345b83c053332235808583972e933414418f03bd291
+machine_hash: 24be3d57e1ca1bb95f7f1780bf21d135ea899b1232d4031824fa74b0d77c2687
 product: cline
 product_name: Cline
 record:
@@ -55,8 +55,8 @@ type: change
 <!-- chronolog:begin region="context" -->
 ## Also in this release
 
-- [[Changes/Cline/2025-11-07-share-provider-information-by-barreirot-in-https-github-com-cline-cline-pull-733|Share provider information]] · Collaboration
 - [[Changes/Cline/2025-11-07-add-mcp-tool-usage-to-glm-prompt-by-canvrno-in-https-github-com-cline-cline-pull|Add MCP tool usage to GLM prompt]] · Apps and Integrations
+- [[Changes/Cline/2025-11-07-share-provider-information-by-barreirot-in-https-github-com-cline-cline-pull-733|Share provider information]] · Other changes
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->

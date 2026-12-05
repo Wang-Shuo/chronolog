@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: f1bb795a908e9bdbbc8536b6793b8e9d63cc7f560cc4a0cc9be7038ce3a0388f
+machine_hash: 94c6fc571da1764e34894ff0f452f8ad07d8acba3a351bbbae5bec21765deafa
 product: dify
 product_name: Dify
 record:
@@ -58,6 +58,8 @@ type: change
 # We are glad to share that we're launching Dify **v1.0.0**
 
 **Dify** · 2025-02-28 · [[Themes/collaboration|Collaboration]] · [Official source](https://github.com/langgenius/dify/releases/tag/1.0.0) · from [[Releases/Dify/dify-2025-02-28-1-0-0-github-202962689-d5695ce1|v1.0.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,7 +89,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
+- Earliest classified record in the tracked set (unreviewed): 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 455ea03e7da6b8dfc776c84ffac45bd8b3fecc00336b44598a4a71b84df40fda
+machine_hash: edf2f3827113e890021bab8dd76cd0a34a9b7264d3d2ec80e86f58e43bcf747f
 product: raycast
 product_name: Raycast
 record:
@@ -70,6 +70,8 @@ type: change
 # AI Model Picker: The model information popover now only appears after changing…
 
 **Raycast** · 2024-04-24 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://www.raycast.com/changelog/macos-v1/1-72-0) · from [[Releases/Raycast/raycast-2024-04-24-macos-v1-1-72-0-babd2036|Raycast macos-v1 1.72.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -98,7 +100,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

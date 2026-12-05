@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: badc4a3c90d00070c5178645e576d1d87112c0c302b1e9ac4dac3a827b20c30f
+machine_hash: bc26e14f35682d81cc52382f7fd5729fd0f16d24aea1c02c52d07a0796cf672f
 product: aider
 product_name: Aider
 record:
@@ -59,6 +59,8 @@ type: change
 # 2 Mobile and Desktop changes in v0.8.3
 
 **Aider** · 2023-07-12 · [[Themes/mobile-desktop|Mobile and Desktop]] · Digest · [Official source](https://github.com/Aider-AI/aider/releases/tag/v0.8.3) · from [[Releases/Aider/aider-2023-07-12-v0-8-3-github-111880787-1670b688|v0.8.3]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -91,7 +93,7 @@ Source: https://github.com/Aider-AI/aider/releases/tag/v0.8.3
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

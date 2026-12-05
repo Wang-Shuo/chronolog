@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: c54f26e131a6be28a507202f3570b37ffe4dd99c207f25cf9c23a5d7d1b3e28c
+machine_hash: d4aece853bd55cb2bb1013b6789ee8e63940e7183d05c57e9b1aba551d6b257f
 product: elevenlabs
 product_name: ElevenLabs
 record:
@@ -52,9 +52,9 @@ record:
   title: New Endpoints
   type: change
 related_changes:
-- '[[Changes/ElevenLabs/2025-03-31-elevencreative-studio|ElevenCreative Studio]]'
 - '[[Changes/ElevenLabs/2025-03-31-voices|Voices]]'
 - '[[Changes/ElevenLabs/2025-03-31-voices-937176|Voices]]'
+- '[[Changes/ElevenLabs/2025-03-31-text-to-speech|Text to speech]]'
 source_release: '[[Releases/ElevenLabs/elevenlabs-2025-04-07-2025-04-07-0e7ab415|elevenlabs-2025-04-07-2025-04-07-0e7ab415]]'
 source_type: elevenlabs_changelog
 theme: voice
@@ -66,6 +66,8 @@ type: change
 # New Endpoints
 
 **ElevenLabs** · 2025-04-07 · [[Themes/voice|Voice and Audio]] · Launch · [Official source](https://elevenlabs.io/docs/changelog/2025/4/7) · from [[Releases/ElevenLabs/elevenlabs-2025-04-07-2025-04-07-0e7ab415|ElevenLabs updates — 2025-04-07]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -98,14 +100,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Voice and Audio
 
-- Earlier: 2025-03-31 · ElevenLabs · [[Changes/ElevenLabs/2025-03-31-voices-937176|Voices]]
+- Earlier: 2025-03-31 · ElevenLabs · [[Changes/ElevenLabs/2025-03-31-text-to-speech|Text to speech]]
 - Later: 2025-04-07 · Open WebUI · [[Changes/Open WebUI/2025-04-07-audio-file-upload-response-restored-resolved-an-issue-where-uploading-audio-file|🎵 Audio File Upload Response Restored]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

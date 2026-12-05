@@ -1,31 +1,21 @@
 ---
 card_id: gemini-cli-2026-04-01-7bd3ac
 date: '2026-04-01'
-description: 'Gemini CLI · 2026-04-01 · Model Support: 7 changes in Release v0.36.0
+description: 'Gemini CLI · 2026-04-01 · Other changes: 7 changes in Release v0.36.0
   — Add support for dynamic model Resolution to ModelConfigService by @kevinjwang1
   in…'
-diffusion:
-  first_in_tracked: '[[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We
-    made more improvements to the ChatGPT model!]]'
-  inference: No adoption, equivalence, or causation claim.
-  lag_days: 1178
-  relation: same-theme-chronology
-  role: later-observed
-  scope: tracked-products-only
-  theme: model-support
-  tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: c4480fd678bb77d38cf3ac5701d1e0154d5f51f451d2ae7c35a66b9223d49b82
+machine_hash: cf9e10467993be7df109fa49d2e78d783e7a48192c0fc9625a411cbba4f1d5f5
 product: gemini-cli
 product_name: Gemini CLI
 record:
   card_id: gemini-cli-2026-04-01-7bd3ac
   comparison: ''
   date: '2026-04-01'
-  description: 'Gemini CLI — Release v0.36.0: 7 Model Support changes'
+  description: 'Gemini CLI — Release v0.36.0: 7 other changes'
   evidence:
   - quote: Add support for dynamic model Resolution to ModelConfigService by @kevinjwang1
       in https://github.com/google-gemini/gemini-cli/pull/22578
@@ -56,27 +46,22 @@ record:
   slug: 7-model-support-changes-in-v0-36-0
   source_release: gemini-cli-2026-04-01-v0-36-0-github-304395807-bc719eb1
   source_type: github_releases
-  theme: model-support
-  title: 7 Model Support changes in v0.36.0
+  theme: uncategorized
+  theme_resolution: semantic-boundary-review-v1
+  theme_review_reason: semantic boundary requires source-context review
+  title: 7 other changes in v0.36.0
   type: change
-related_changes:
-- '[[Changes/HeyGen/2026-03-31-we-ll-take-footage-at-any-resolution-and-give-you-a-crisp-sharp-4k-file-powered|We’ll
-  take footage at any resolution and give you a crisp, sharp 4K file, powered…]]'
-- '[[Changes/OpenCode/2026-03-31-add-a-dedicated-system-prompt-for-kimi-models|Add
-  a dedicated system prompt for Kimi models]]'
-- '[[Changes/Claude Code/2026-04-01-usage-now-hides-redundant-current-week-sonnet-only-bar-for-pro-and-enterprise-pl|/usage
-  now hides redundant "Current week (Sonnet only)" bar for Pro and Enterprise plans]]'
 source_release: '[[Releases/Gemini CLI/gemini-cli-2026-04-01-v0-36-0-github-304395807-bc719eb1|gemini-cli-2026-04-01-v0-36-0-github-304395807-bc719eb1]]'
 source_type: github_releases
-theme: model-support
-title: 7 Model Support changes in v0.36.0
+theme: uncategorized
+title: 7 other changes in v0.36.0
 type: change
 ---
 
 <!-- chronolog:begin region="header" -->
-# 7 Model Support changes in v0.36.0
+# 7 other changes in v0.36.0
 
-**Gemini CLI** · 2026-04-01 · [[Themes/model-support|Model Support]] · Digest · [Official source](https://github.com/google-gemini/gemini-cli/releases/tag/v0.36.0) · from [[Releases/Gemini CLI/gemini-cli-2026-04-01-v0-36-0-github-304395807-bc719eb1|Release v0.36.0]]
+**Gemini CLI** · 2026-04-01 · Other changes · Digest · [Official source](https://github.com/google-gemini/gemini-cli/releases/tag/v0.36.0) · from [[Releases/Gemini CLI/gemini-cli-2026-04-01-v0-36-0-github-304395807-bc719eb1|Release v0.36.0]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -108,26 +93,21 @@ Source: https://github.com/google-gemini/gemini-cli/releases/tag/v0.36.0
 - [[Changes/Gemini CLI/2026-04-01-test-core-migrate-hook-tests-to-scheduler-by-abhipatel12-in-https-github-com-goo|test(core): migrate hook tests to scheduler]] · Automation and Scheduling
 - [[Changes/Gemini CLI/2026-04-01-feat-core-cap-jit-context-upward-traversal-at-git-root-by-sandytao520-in-https-g|feat(core): cap JIT context upward traversal at git root]] · Context Window
 - [[Changes/Gemini CLI/2026-04-01-5-apps-and-integrations-changes-in-v0-36-0|5 Apps and Integrations changes in v0.36.0]] · Apps and Integrations
-- [[Changes/Gemini CLI/2026-04-01-10-agent-mode-changes-in-v0-36-0|10 Agent Mode changes in v0.36.0]] · Agent Mode
 - [[Changes/Gemini CLI/2026-04-01-refactor-ide-replace-dynamic-undici-import-with-static-fetch-import-by-cocosheng|refactor(ide): replace dynamic undici import with static fetch import]] · Editor Experience
 - [[Changes/Gemini CLI/2026-04-01-2-interface-experience-changes-in-v0-36-0|2 Interface Experience changes in v0.36.0]] · Interface Experience
 - [[Changes/Gemini CLI/2026-04-01-feat-core-change-user-facing-auth-type-from-oauth2-to-oauth-by-adamfweidman-in-h|feat(core): change user-facing auth type from oauth2 to oauth]] · Account and Access
 - [[Changes/Gemini CLI/2026-04-01-3-developer-workflow-changes-in-v0-36-0|3 Developer Workflow changes in v0.36.0]] · Developer Workflow
 - [[Changes/Gemini CLI/2026-04-01-perf-cli-background-ide-client-to-speed-up-initialization-by-sehoon38-in-https-g|perf(cli): background IDE client to speed up initialization]] · Reliability and Performance
 - [[Changes/Gemini CLI/2026-04-01-53-other-changes-in-v0-36-0|53 other changes in v0.36.0]] · Other changes
+- [[Changes/Gemini CLI/2026-04-01-10-agent-mode-changes-in-v0-36-0|10 other changes in v0.36.0]] · Other changes
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Model Support
 
-- Earlier: 2026-04-01 · Claude Code · [[Changes/Claude Code/2026-04-01-usage-now-hides-redundant-current-week-sonnet-only-bar-for-pro-and-enterprise-pl|/usage now hides redundant "Current week (Sonnet only)" bar for Pro and Enterprise plans]]
-- Later: 2026-04-01 · GitHub Copilot CLI · [[Changes/GitHub Copilot CLI/2026-04-01-remove-support-for-gpt-5-1-codex-gpt-5-1-codex-mini-and-gpt-5-1-codex-max-models|Remove support for gpt-5.1-codex, gpt-5.1-codex-mini, and gpt-5.1-codex-max models]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
-## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

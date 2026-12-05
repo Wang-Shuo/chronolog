@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 8346bde271b29fd32fa6d04a8a72e5de74fde44c85552ffcfa57b3a6583689db
+machine_hash: 164c093799990309de75c790ff47a4be36a5286125a0aad9b0c6d2a5a685a9b5
 product: midjourney
 product_name: Midjourney
 record:
@@ -68,6 +68,8 @@ type: change
 # Other Tips and Tricks
 
 **Midjourney** · 2026-03-17 · [[Themes/memory|Memory and Personalization]] · Launch · [Official source](https://updates.midjourney.com/v8-alpha/) · from [[Releases/Midjourney/midjourney-2026-03-17-https-updates-midjourney-com-v8-alpha-8527fed9|V8 Alpha]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -95,7 +97,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-20 · ChatGPT · [[Changes/ChatGPT/2023-07-20-we-re-starting-to-roll-out-custom-instructions-giving-you-more-control-over-chat-37833c|Custom instructions are rolling out in beta]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-20 · ChatGPT · [[Changes/ChatGPT/2023-07-20-we-re-starting-to-roll-out-custom-instructions-giving-you-more-control-over-chat-37833c|Custom instructions are rolling out in beta]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

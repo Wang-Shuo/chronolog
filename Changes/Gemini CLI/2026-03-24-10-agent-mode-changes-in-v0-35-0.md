@@ -1,31 +1,21 @@
 ---
 card_id: gemini-cli-2026-03-24-540251
 date: '2026-03-24'
-description: 'Gemini CLI · 2026-03-24 · Agent Mode: 10 changes in Release v0.35.0
+description: 'Gemini CLI · 2026-03-24 · Other changes: 10 changes in Release v0.35.0
   — feat(core): simplify subagent success UI and improve early termination display
   by…'
-diffusion:
-  first_in_tracked: '[[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents,
-    new docs]]'
-  inference: No adoption, equivalence, or causation claim.
-  lag_days: 992
-  relation: same-theme-chronology
-  role: later-observed
-  scope: tracked-products-only
-  theme: agent-mode
-  tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 60ed35ab3d65d9758e0795a1f681b56309c4efe0ab49d497e284638890661c5a
+machine_hash: a297962be09b1433b3787716478431d5b6f70b9beafdceb00a58a0c145d68ee6
 product: gemini-cli
 product_name: Gemini CLI
 record:
   card_id: gemini-cli-2026-03-24-540251
   comparison: ''
   date: '2026-03-24'
-  description: 'Gemini CLI — Release v0.35.0: 10 Agent Mode changes'
+  description: 'Gemini CLI — Release v0.35.0: 10 other changes'
   evidence:
   - quote: 'feat(core): simplify subagent success UI and improve early termination
       display by @abhipatel12 in https://github.com/google-gemini/gemini-cli/pull/21917'
@@ -63,25 +53,22 @@ record:
   slug: 10-agent-mode-changes-in-v0-35-0
   source_release: gemini-cli-2026-03-24-v0-35-0-github-300868580-f6f9b621
   source_type: github_releases
-  theme: agent-mode
-  title: 10 Agent Mode changes in v0.35.0
+  theme: uncategorized
+  theme_resolution: semantic-boundary-review-v1
+  theme_review_reason: semantic boundary requires source-context review
+  title: 10 other changes in v0.35.0
   type: change
-related_changes:
-- '[[Changes/ElevenLabs/2026-03-23-elevenagents|ElevenAgents]]'
-- '[[Changes/ElevenLabs/2026-03-23-python-sdk|Python SDK]]'
-- '[[Changes/GitHub Copilot CLI/2026-03-23-2-agent-mode-changes-in-v1-0-11|2 Agent
-  Mode changes in v1.0.11]]'
 source_release: '[[Releases/Gemini CLI/gemini-cli-2026-03-24-v0-35-0-github-300868580-f6f9b621|gemini-cli-2026-03-24-v0-35-0-github-300868580-f6f9b621]]'
 source_type: github_releases
-theme: agent-mode
-title: 10 Agent Mode changes in v0.35.0
+theme: uncategorized
+title: 10 other changes in v0.35.0
 type: change
 ---
 
 <!-- chronolog:begin region="header" -->
-# 10 Agent Mode changes in v0.35.0
+# 10 other changes in v0.35.0
 
-**Gemini CLI** · 2026-03-24 · [[Themes/agent-mode|Agent Mode]] · Digest · [Official source](https://github.com/google-gemini/gemini-cli/releases/tag/v0.35.0) · from [[Releases/Gemini CLI/gemini-cli-2026-03-24-v0-35-0-github-300868580-f6f9b621|Release v0.35.0]]
+**Gemini CLI** · 2026-03-24 · Other changes · Digest · [Official source](https://github.com/google-gemini/gemini-cli/releases/tag/v0.35.0) · from [[Releases/Gemini CLI/gemini-cli-2026-03-24-v0-35-0-github-300868580-f6f9b621|Release v0.35.0]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -120,24 +107,19 @@ Source: https://github.com/google-gemini/gemini-cli/releases/tag/v0.35.0
 - [[Changes/Gemini CLI/2026-03-24-feat-skills-improve-async-pr-review-workflow-and-logging-by-mattkorwel-in-https|feat(skills): improve async-pr-review workflow and logging]] · Developer Workflow
 - [[Changes/Gemini CLI/2026-03-24-5-apps-and-integrations-changes-in-v0-35-0|5 Apps and Integrations changes in v0.35.0]] · Apps and Integrations
 - [[Changes/Gemini CLI/2026-03-24-docs-core-add-authentication-guide-for-remote-subagents-by-adamfweidman-in-https|docs(core): add authentication guide for remote subagents]] · Account and Access
-- [[Changes/Gemini CLI/2026-03-24-7-model-support-changes-in-v0-35-0|7 Model Support changes in v0.35.0]] · Model Support
 - [[Changes/Gemini CLI/2026-03-24-feat-telemetry-add-clearcut-instrumentation-for-ai-credits-billing-events-by-gsq|feat(telemetry): add Clearcut instrumentation for AI credits billing events]] · Pricing Model
 - [[Changes/Gemini CLI/2026-03-24-2-automation-and-scheduling-changes-in-v0-35-0|2 Automation and Scheduling changes in v0.35.0]] · Automation and Scheduling
 - [[Changes/Gemini CLI/2026-03-24-5-safety-and-privacy-changes-in-v0-35-0|5 Safety and Privacy changes in v0.35.0]] · Safety and Privacy
+- [[Changes/Gemini CLI/2026-03-24-7-model-support-changes-in-v0-35-0|7 other changes in v0.35.0]] · Other changes
 - [[Changes/Gemini CLI/2026-03-24-58-other-changes-in-v0-35-0|58 other changes in v0.35.0]] · Other changes
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Agent Mode
 
-- Earlier: 2026-03-23 · GitHub Copilot CLI · [[Changes/GitHub Copilot CLI/2026-03-23-2-agent-mode-changes-in-v1-0-11|2 Agent Mode changes in v1.0.11]]
-- Later: 2026-03-24 · Microsoft 365 Copilot · [[Changes/Microsoft 365 Copilot/2026-03-24-copilot-chat-recommends-installed-agents-windows-web-microsoft-365-copilot-exten|Copilot Chat recommends installed agents Windows…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
-## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

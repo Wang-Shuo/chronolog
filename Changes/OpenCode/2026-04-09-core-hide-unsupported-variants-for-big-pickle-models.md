@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: f19168cd300744adc83a1f5bd01f6770b8f7d39bf7f3aa5dc5e493bf6e0d7d7c
+machine_hash: c2b90f389276e9d50cafdc451d40fb76ddd5337b3100221b64a67f3ffafd8005
 product: opencode
 product_name: OpenCode
 record:
@@ -57,6 +57,8 @@ type: change
 # Core Hide unsupported variants for Big Pickle models
 
 **OpenCode** · 2026-04-09 · [[Themes/model-support|Model Support]] · [Official source](https://opencode.ai/changelog/v1.4.2) · from [[Releases/OpenCode/opencode-2026-04-09-v1-4-2-0980e6c4|v1.4.2 + 1]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -84,7 +86,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

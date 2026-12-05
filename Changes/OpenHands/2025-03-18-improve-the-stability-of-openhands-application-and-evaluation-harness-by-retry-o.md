@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: b2ebd27ab20d9e24b97989f7c6d0b52c603e635b0bb930c42344fd5dbc2629e2
+machine_hash: c2281d0476646768110bd4bcf7e707c033ec24664fe63095bb9275a0febc62c6
 product: openhands
 product_name: OpenHands
 record:
@@ -61,6 +61,8 @@ type: change
 # Improve the stability of OpenHands application and evaluation harness by retry…
 
 **OpenHands** · 2025-03-18 · [[Themes/reliability-performance|Reliability and Performance]] · [Official source](https://github.com/OpenHands/OpenHands/releases/tag/0.29.0) · from [[Releases/OpenHands/openhands-2025-03-18-0-29-0-github-206601563-6461cd91|0.29.0 - 2025-03-18]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,7 +88,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

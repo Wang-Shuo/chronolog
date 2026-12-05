@@ -1,23 +1,23 @@
 ---
 card_id: opencode-2026-04-16-a1e20d
 date: '2026-04-16'
-description: 'OpenCode · 2026-04-16 · Memory and Personalization: Core The bash tool
+description: 'OpenCode · 2026-04-16 · Reliability and Performance: Core The bash tool
   uses less memory on large command output.'
 diffusion:
-  first_in_tracked: '[[Changes/ChatGPT/2023-07-20-we-re-starting-to-roll-out-custom-instructions-giving-you-more-control-over-chat-37833c|Custom
-    instructions are rolling out in beta]]'
+  first_in_tracked: '[[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening
+    Projects is now much faster]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 1001
+  lag_days: 2705
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
-  theme: memory
+  theme: reliability-performance
   tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: d3e61addb25e77c8c30c5e100d3d0990f1fe1338d67db6964ec9ccc0b189f36e
+machine_hash: de97cf870c01fab625841496ae2b97a73cdebcd82daacb20157b13088b053192
 product: opencode
 product_name: OpenCode
 record:
@@ -37,19 +37,19 @@ record:
   slug: core-the-bash-tool-uses-less-memory-on-large-command-output
   source_release: opencode-2026-04-16-v1-4-7-dcd33aa7
   source_type: opencode_changelog
-  theme: memory
+  theme: reliability-performance
+  theme_resolution: semantic-boundary-review-v1
   title: Core The bash tool uses less memory on large command output
   type: change
 related_changes:
-- '[[Changes/Gemini CLI/2026-04-14-2-memory-and-personalization-changes-in-v0-38-0|2
-  Memory and Personalization changes in v0.38.0]]'
-- '[[Changes/Codex CLI/2026-04-15-9-memory-and-personalization-changes-in-rust-v0-121-0|9
-  Memory and Personalization changes in rust-v0.121.0]]'
-- '[[Changes/GitHub Copilot CLI/2026-04-16-custom-instructions-and-skills-refresh-from-disk-after-clear-or-new|Custom
-  instructions and skills refresh from disk after /clear or /new]]'
+- '[[Changes/OpenCode/2026-04-15-core-fixed-otel-header-parsing-when-a-header-value-contains|Core
+  Fixed OTEL header parsing when a header value contains =]]'
+- '[[Changes/Descript/2026-04-16-new-transitions|New Transitions]]'
+- '[[Changes/Descript/2026-04-16-we-ve-made-some-backend-improvements-that-should-result-in-better-performance-fo|We’ve
+  made some backend improvements that should result in better performance…]]'
 source_release: '[[Releases/OpenCode/opencode-2026-04-16-v1-4-7-dcd33aa7|opencode-2026-04-16-v1-4-7-dcd33aa7]]'
 source_type: opencode_changelog
-theme: memory
+theme: reliability-performance
 title: Core The bash tool uses less memory on large command output
 type: change
 ---
@@ -57,7 +57,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # Core The bash tool uses less memory on large command output
 
-**OpenCode** · 2026-04-16 · [[Themes/memory|Memory and Personalization]] · [Official source](https://opencode.ai/changelog/v1.4.7) · from [[Releases/OpenCode/opencode-2026-04-16-v1-4-7-dcd33aa7|v1.4.7]]
+**OpenCode** · 2026-04-16 · [[Themes/reliability-performance|Reliability and Performance]] · [Official source](https://opencode.ai/changelog/v1.4.7) · from [[Releases/OpenCode/opencode-2026-04-16-v1-4-7-dcd33aa7|v1.4.7]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -80,16 +82,16 @@ type: change
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Memory and Personalization
+## Nearby in Reliability and Performance
 
-- Earlier: 2026-04-16 · GitHub Copilot CLI · [[Changes/GitHub Copilot CLI/2026-04-16-custom-instructions-and-skills-refresh-from-disk-after-clear-or-new|Custom instructions and skills refresh from disk after /clear or /new]]
-- Later: 2026-04-20 · Codex CLI · [[Changes/Codex CLI/2026-04-20-4-memory-and-personalization-changes-in-rust-v0-122-0|4 Memory and Personalization changes in rust-v0.122.0]]
+- Earlier: 2026-04-16 · Descript · [[Changes/Descript/2026-04-16-we-ve-made-some-backend-improvements-that-should-result-in-better-performance-fo|We’ve made some backend improvements that should result in better performance…]]
+- Later: 2026-04-16 · Windsurf · [[Changes/Windsurf/2026-04-16-various-bug-fixes-and-performance-improvements-for-improving-windsurf-2-0-auth-e|Various bug fixes and performance improvements for improving Windsurf 2.0 auth experience]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-20 · ChatGPT · [[Changes/ChatGPT/2023-07-20-we-re-starting-to-roll-out-custom-instructions-giving-you-more-control-over-chat-37833c|Custom instructions are rolling out in beta]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 70c7e1045108c1f7f39d6671c6c6341bf4574d33bb63b0c06b2846228e04a8fd
+machine_hash: aa388e3a3e01558c2e0a32acb87d812f653e40dfaa9c7151cb7c508bd0332f4f
 product: cline
 product_name: Cline
 record:
@@ -58,6 +58,8 @@ type: change
 # feat: add AGENTS.md support
 
 **Cline** · 2025-11-13 · [[Themes/agent-mode|Agent Mode]] · [Official source](https://github.com/cline/cline/releases/tag/v3.37.0) · from [[Releases/Cline/cline-2025-11-13-v3-37-0-github-262246065-f6c1ac93|v3.37.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -89,7 +91,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

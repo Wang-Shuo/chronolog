@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: change
-machine_hash: 3f4b6bd3b194964a3fcd088d8b4e427f769e28a8232cc9d0b621f7b706013869
+machine_hash: 7cb53442efeaf325eb472d367c08c6ab5cd1e1309b41b967f2c954d746b03534
 product: cursor
 product_name: Cursor
 record:
@@ -64,6 +64,8 @@ type: change
 # The goal: you write an interface specification, and an agent writes both the tests…
 
 **Cursor** · 2023-07-10 · [[Themes/agent-mode|Agent Mode]] · [Official source](https://cursor.com/changelog/0-2-46-nightly) · from [[Releases/Cursor/cursor-2023-07-10-0-2-46-nightly-https-cursor-com-changelog-0-2-46-nightly-d5208398|Experimental: interface agent!]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -88,7 +90,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 8b682d72b6ce6a8d4c022881a6d0ff4d7e5f8588cdef13f94c79eee92e7c22c4
+machine_hash: f105d574fa4bbe42c876168808497ee9c1058e874b3bc160d5c5da2d25197358
 product: microsoft-365-copilot
 product_name: Microsoft 365 Copilot
 record:
@@ -63,6 +63,8 @@ type: change
 # OpenAI's GPT‑5.5 Instant available in Copilot Chat [Android, Windows, iOS, Mac…
 
 **Microsoft 365 Copilot** · 2026-05-19 · [[Themes/model-support|Model Support]] · Launch · [Official source](https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes#may-19-2026) · from [[Releases/Microsoft 365 Copilot/microsoft-365-copilot-2026-05-19-2026-05-19-16a11edf|Microsoft 365 Copilot updates — 2026-05-19]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -88,13 +90,13 @@ type: change
 ## Nearby in Model Support
 
 - Earlier: 2026-05-19 · HeyGen · [[Changes/HeyGen/2026-05-19-avatar-v-is-now-accessible-through-the-heygen-api-bringing-production-grade-avat|Avatar V is now accessible through the HeyGen API, bringing production-grade avatar…]]
-- Later: 2026-05-20 · Codex CLI · [[Changes/Codex CLI/2026-05-20-23069-multiagent-trim-model-visible-description-cap-to-5-models-sayan-oai|♯23069 multiagent: trim model-visible description, cap to 5 models @sayan-oai]]
+- Later: 2026-05-20 · GitHub Copilot CLI · [[Changes/GitHub Copilot CLI/2026-05-20-shell-tool-calls-succeed-even-when-the-model-omits-the-description-parameter|Shell tool calls succeed even when the model omits the description parameter]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -1,30 +1,20 @@
 ---
 card_id: gemini-cli-2025-08-02-b1bea8
 date: '2025-08-02'
-description: 'Gemini CLI · 2025-08-02 · Context Window: 3 changes in Release v0.1.16
+description: 'Gemini CLI · 2025-08-02 · Other changes: 3 changes in Release v0.1.16
   — bug(ux): update context percentage when /clear command is run by @nsalerni in…'
-diffusion:
-  first_in_tracked: '[[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click
-    to select a range]]'
-  inference: No adoption, equivalence, or causation claim.
-  lag_days: 2145
-  relation: same-theme-chronology
-  role: later-observed
-  scope: tracked-products-only
-  theme: context-window
-  tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: a3bdb67aa3390b014d989f11295be5a1ebe707ed2caa1ed9ef7041df35c68379
+machine_hash: 6c44e921137a489288dd50fe97870989d7f5bbfb2e43d7f89dfeace24ca7daad
 product: gemini-cli
 product_name: Gemini CLI
 record:
   card_id: gemini-cli-2025-08-02-b1bea8
   comparison: ''
   date: '2025-08-02'
-  description: 'Gemini CLI — Release v0.1.16: 3 Context Window changes'
+  description: 'Gemini CLI — Release v0.1.16: 3 other changes'
   evidence:
   - quote: 'bug(ux): update context percentage when /clear command is run by @nsalerni
       in https://github.com/google-gemini/gemini-cli/pull/4162'
@@ -42,27 +32,22 @@ record:
   slug: 3-context-window-changes-in-v0-1-16
   source_release: gemini-cli-2025-08-02-v0-1-16-github-237037864-b4f734b7
   source_type: github_releases
-  theme: context-window
-  title: 3 Context Window changes in v0.1.16
+  theme: uncategorized
+  theme_resolution: semantic-boundary-review-v1
+  theme_review_reason: semantic boundary requires source-context review
+  title: 3 other changes in v0.1.16
   type: change
-related_changes:
-- '[[Changes/Cline/2025-07-26-change-the-claude-code-max-output-tokens-by-barreirot-in-https-github-com-cline|Change
-  the CLAUDE_CODE_MAX_OUTPUT_TOKENS]]'
-- '[[Changes/Cursor/2025-07-29-at-the-end-of-a-conversation-you-can-now-see-how-much-of-the-context-window-is-u|View
-  context usage in Chat]]'
-- '[[Changes/Gemini CLI/2025-07-30-2-context-window-changes-in-v0-1-15|2 Context Window
-  changes in v0.1.15]]'
 source_release: '[[Releases/Gemini CLI/gemini-cli-2025-08-02-v0-1-16-github-237037864-b4f734b7|gemini-cli-2025-08-02-v0-1-16-github-237037864-b4f734b7]]'
 source_type: github_releases
-theme: context-window
-title: 3 Context Window changes in v0.1.16
+theme: uncategorized
+title: 3 other changes in v0.1.16
 type: change
 ---
 
 <!-- chronolog:begin region="header" -->
-# 3 Context Window changes in v0.1.16
+# 3 other changes in v0.1.16
 
-**Gemini CLI** · 2025-08-02 · [[Themes/context-window|Context Window]] · Digest · [Official source](https://github.com/google-gemini/gemini-cli/releases/tag/v0.1.16) · from [[Releases/Gemini CLI/gemini-cli-2025-08-02-v0-1-16-github-237037864-b4f734b7|Release v0.1.16]]
+**Gemini CLI** · 2025-08-02 · Other changes · Digest · [Official source](https://github.com/google-gemini/gemini-cli/releases/tag/v0.1.16) · from [[Releases/Gemini CLI/gemini-cli-2025-08-02-v0-1-16-github-237037864-b4f734b7|Release v0.1.16]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -88,24 +73,19 @@ Source: https://github.com/google-gemini/gemini-cli/releases/tag/v0.1.16
 - [[Changes/Gemini CLI/2025-08-02-6-agent-mode-changes-in-v0-1-16|6 Agent Mode changes in v0.1.16]] · Agent Mode
 - [[Changes/Gemini CLI/2025-08-02-2-interface-experience-changes-in-v0-1-16|2 Interface Experience changes in v0.1.16]] · Interface Experience
 - [[Changes/Gemini CLI/2025-08-02-4-safety-and-privacy-changes-in-v0-1-16|4 Safety and Privacy changes in v0.1.16]] · Safety and Privacy
-- [[Changes/Gemini CLI/2025-08-02-20-model-support-changes-in-v0-1-16|20 Model Support changes in v0.1.16]] · Model Support
 - [[Changes/Gemini CLI/2025-08-02-2-reliability-and-performance-changes-in-v0-1-16|2 Reliability and Performance changes in v0.1.16]] · Reliability and Performance
 - [[Changes/Gemini CLI/2025-08-02-2-memory-and-personalization-changes-in-v0-1-16|2 Memory and Personalization changes in v0.1.16]] · Memory and Personalization
 - [[Changes/Gemini CLI/2025-08-02-2-mobile-and-desktop-changes-in-v0-1-16|2 Mobile and Desktop changes in v0.1.16]] · Mobile and Desktop
 - [[Changes/Gemini CLI/2025-08-02-96-other-changes-in-v0-1-16|96 other changes in v0.1.16]] · Other changes
+- [[Changes/Gemini CLI/2025-08-02-20-model-support-changes-in-v0-1-16|20 other changes in v0.1.16]] · Other changes
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Context Window
 
-- Earlier: 2025-07-30 · Gemini CLI · [[Changes/Gemini CLI/2025-07-30-2-context-window-changes-in-v0-1-15|2 Context Window changes in v0.1.15]]
-- Later: 2025-08-05 · Gemini CLI · [[Changes/Gemini CLI/2025-08-05-3-context-window-changes-in-v0-1-17|3 Context Window changes in v0.1.17]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
-## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

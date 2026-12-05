@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 22a345bc39b458618468c51b8a6bff142ffa2d8220b9bcbef52161deff144d0e
+machine_hash: d747d77887597313d5c820c9db202976ecc05420a4592aee978e48bad84bf0a9
 product: v0
 product_name: v0
 record:
@@ -74,6 +74,8 @@ type: change
 # Added support for OAuth-authorized MCP servers in the platform API, with reference…
 
 **v0** · 2026-05-12 · [[Themes/account-access|Account and Access]] · [Official source](https://v0.app/changelog#2026-05-12) · from [[Releases/v0/v0-2026-05-12-2026-05-12-83608f42|Run terminal commands with v0, faster sandboxes, and more]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -103,7 +105,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

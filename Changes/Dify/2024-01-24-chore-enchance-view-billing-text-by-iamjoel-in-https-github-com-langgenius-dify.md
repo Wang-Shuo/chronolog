@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: pricing
-machine_hash: 440e3f684e6fafed7040b0b18c1307950018cc747f2d4a06fdb5f909e44cb5b3
+machine_hash: f50264a7a84c02f367bd6654406d672cebe59525d58fdf333eecc2a3d7f46d4a
 product: dify
 product_name: Dify
 record:
@@ -58,6 +58,8 @@ type: change
 # chore: enchance view billing text
 
 **Dify** · 2024-01-24 · [[Themes/pricing-model|Pricing Model]] · Pricing · [Official source](https://github.com/langgenius/dify/releases/tag/0.5.0) · from [[Releases/Dify/dify-2024-01-24-0-5-0-github-138266522-f37b973b|v0.5.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,7 +89,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

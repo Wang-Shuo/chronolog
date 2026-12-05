@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 298b9708b4b15ab473068162cab240a436b38df0d650fdd80ee2b8b77f6401cc
+machine_hash: 8ffac2aba951abede64b4d97c801b2ec9a4101728b7c0394f13f7b469ba0b836
 product: dify
 product_name: Dify
 record:
@@ -40,6 +40,12 @@ record:
   theme: file-data
   theme_matches: []
   theme_resolution: manual-semantic-rule-v1
+  theme_review:
+    rationale: The archived excerpt supports this product/theme scope.
+    reviewed_on: '2026-11-10'
+    reviewer: Codex · archived-evidence semantic review
+    source_sha256: af5b91982deb6828c3a7de7e8b030ca3370457e98191978ef0132f10c2d4f60d
+    theme: file-data
   title: update empty document caused delete exist collection
   type: change
 related_changes:
@@ -59,6 +65,8 @@ type: change
 # update empty document caused delete exist collection
 
 **Dify** · 2024-07-23 · [[Themes/file-data|Files and Data]] · [Official source](https://github.com/langgenius/dify/releases/tag/0.6.15) · from [[Releases/Dify/dify-2024-07-23-0-6-15-github-166727210-9df490d0|v0.6.15]]
+
+Theme classification reviewed: 2026-11-10 · Codex · archived-evidence semantic review. This is not a capability launch-date review.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -89,7 +97,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-in-document-export-there-s-a-field-where-the-user-can-add-the-number-of-seconds|Timecode offset]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-in-document-export-there-s-a-field-where-the-user-can-add-the-number-of-seconds|Timecode offset]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

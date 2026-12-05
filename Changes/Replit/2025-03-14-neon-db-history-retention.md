@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 27dafbc6d570f0b3f15a592c1f68f3049018db39b0f271c1c258c27e8548dd2a
+machine_hash: 3c5af1813b7e94623beef6a35635925245ce9b8ffc02b3a73ef40010e415847c
 product: replit
 product_name: Replit
 record:
@@ -63,6 +63,8 @@ type: change
 # Neon DB history retention
 
 **Replit** · 2025-03-14 · [[Themes/pricing-model|Pricing Model]] · Launch · [Official source](https://docs.replit.com/updates/2025/03/14/changelog) · from [[Releases/Replit/replit-2025-03-14-2025-03-14-667c20db|Replit updates — 2025-03-14]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -89,7 +91,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

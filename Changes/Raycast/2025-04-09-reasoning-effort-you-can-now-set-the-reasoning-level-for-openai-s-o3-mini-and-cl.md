@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: c232d3f95e1fc658383a5fe2ebab23ea72c72d09d6623145be7a8428dae4955d
+machine_hash: 036234136402447a1959c119fda0f0e707c147c744bb0e7c2203c840cb3b83b5
 product: raycast
 product_name: Raycast
 record:
@@ -67,6 +67,8 @@ type: change
 # Reasoning Effort: You can now set the reasoning level for OpenAI’s o3-mini…
 
 **Raycast** · 2025-04-09 · [[Themes/model-support|Model Support]] · [Official source](https://www.raycast.com/changelog/macos-v1/1-95-0) · from [[Releases/Raycast/raycast-2025-04-09-macos-v1-1-95-0-a1af74df|Raycast macos-v1 1.95.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -97,7 +99,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

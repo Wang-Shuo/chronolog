@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: launch
-machine_hash: 3c04a712538c2de5049391349e0c440a7398278b1ad60f8fe2ab811c172ff232
+machine_hash: dfe87cf68e5c908edde00912f92944233dbe34a7d572b26861a117635160a512
 product: elevenlabs
 product_name: ElevenLabs
 record:
@@ -72,6 +72,8 @@ type: change
 # Python SDK
 
 **ElevenLabs** · 2026-02-16 · [[Themes/apps-integrations|Apps and Integrations]] · Launch · [Official source](https://elevenlabs.io/docs/changelog/2026/2/16) · from [[Releases/ElevenLabs/elevenlabs-2026-02-16-2026-02-16-06b87f89|ElevenLabs updates — 2026-02-16]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -91,7 +93,6 @@ type: change
 - [[Changes/ElevenLabs/2026-02-16-knowledge-base|Knowledge Base]] · Files and Data
 - [[Changes/ElevenLabs/2026-02-16-new-endpoints|New Endpoints]] · Agent Mode
 - [[Changes/ElevenLabs/2026-02-16-knowledge-base-d4f24c|Knowledge Base]] · Files and Data
-- [[Changes/ElevenLabs/2026-02-16-sdk-releases|SDK Releases]] · Apps and Integrations
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
@@ -104,7 +105,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

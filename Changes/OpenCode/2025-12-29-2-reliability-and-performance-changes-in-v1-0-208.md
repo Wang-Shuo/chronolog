@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: e5c2ac9bdceabd6e4c180ea34a806b4352e166257f305e37313246642f0947c0
+machine_hash: a0707fc3026feb6615ee6f1ee1e8af3de3263681236e8abaafc297dfe49459a9
 product: opencode
 product_name: OpenCode
 record:
@@ -58,6 +58,8 @@ type: change
 # 2 Reliability and Performance changes in v1.0.208
 
 **OpenCode** · 2025-12-29 · [[Themes/reliability-performance|Reliability and Performance]] · Digest · [Official source](https://opencode.ai/changelog/v1.0.208) · from [[Releases/OpenCode/opencode-2025-12-29-v1-0-208-e49fc323|v1.0.208]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -91,7 +93,7 @@ Source: https://opencode.ai/changelog/v1.0.208
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

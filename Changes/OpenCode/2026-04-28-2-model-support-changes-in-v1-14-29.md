@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 843b856c959f0f206b8a2ebd709956c08783e4aa292e32a8208e526bfc27f1c4
+machine_hash: 34b0ba414670b2fdbdde9eb5b0e9ce4832646995de886553b8e01c959b1b25bf
 product: opencode
 product_name: OpenCode
 record:
@@ -62,6 +62,8 @@ type: change
 # 2 Model Support changes in v1.14.29
 
 **OpenCode** · 2026-04-28 · [[Themes/model-support|Model Support]] · Digest · [Official source](https://opencode.ai/changelog/v1.14.29) · from [[Releases/OpenCode/opencode-2026-04-28-v1-14-29-58597a67|v1.14.29]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -89,13 +91,13 @@ Source: https://opencode.ai/changelog/v1.14.29
 ## Nearby in Model Support
 
 - Earlier: 2026-04-28 · Ollama · [[Changes/Ollama/2026-04-28-poolside-s-first-open-weight-coding-model-laguna-xs-2-https-ollama-com-library-l|Poolside's first open-weight coding model - Laguna…]]
-- Later: 2026-04-29 · Dify · [[Changes/Dify/2026-04-29-27-model-support-changes-in-1-14-0|27 Model Support changes in 1.14.0]]
+- Later: 2026-04-29 · OpenCode · [[Changes/OpenCode/2026-04-29-4-model-support-changes-in-v1-14-30|4 Model Support changes in v1.14.30]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

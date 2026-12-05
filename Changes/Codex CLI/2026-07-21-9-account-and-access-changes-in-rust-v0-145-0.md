@@ -19,7 +19,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: afc9b81ed96b5db007f00e9c92995d27ae96362746a34cd1d4f9b7458502fcbe
+machine_hash: 7840a25c091766b6f9f51093e04d0c42eba0f8d8e040084fbc097a5bbffb6294
 product: codex-cli
 product_name: Codex CLI
 record:
@@ -77,6 +77,8 @@ type: change
 # 9 Account and Access changes in rust-v0.145.0
 
 **Codex CLI** · 2026-07-21 · [[Themes/account-access|Account and Access]] · Digest · [Official source](https://github.com/openai/codex/releases/tag/rust-v0.145.0) · from [[Releases/Codex CLI/codex-cli-2026-07-21-rust-v0-145-0-github-357545274-7be4454f|0.145.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -130,13 +132,13 @@ Source: https://github.com/openai/codex/releases/tag/rust-v0.145.0
 ## Nearby in Account and Access
 
 - Earlier: 2026-07-21 · Claude Code · [[Changes/Claude Code/2026-07-21-changed-the-login-expiry-warning-to-appear-3-days-before-expiry-instead-of-5|Changed the login-expiry warning to appear 3 days before expiry instead of 5]]
-- Later: 2026-07-21 · v0 · [[Changes/v0/2026-07-21-2-account-and-access-changes-in-slash-commands-the-shopify|2 Account and Access changes in Slash commands, the Shopify…]]
+- Later: 2026-07-21 · Lovable · [[Changes/Lovable/2026-07-21-invite-people-outside-your-workspace-to-an-internally-published-app|Invite people outside your workspace to an internally published app]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

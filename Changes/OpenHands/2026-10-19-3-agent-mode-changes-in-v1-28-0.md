@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: f3f1e888d0b577d45f445ffdd1b9cb1853ce890ffbc435d4c375fb0ded3a1740
+machine_hash: 046df3922d1041696706e9ea48053c7b718f46bf7599722d57dcd6a4a1c846f5
 product: openhands
 product_name: OpenHands
 record:
@@ -45,12 +45,11 @@ record:
   title: 3 Agent Mode changes in v1.28.0
   type: change
 related_changes:
+- '[[Changes/ElevenLabs/2026-10-19-elevenagents-ee74ab|ElevenAgents]]'
 - '[[Changes/GitHub Copilot CLI/2026-10-19-2-agent-mode-changes-in-v1-0-100|2 Agent
   Mode changes in v1.0.100]]'
 - '[[Changes/Notion/2026-10-19-we-rebuilt-our-agent-harness-again|We rebuilt our agent
   harness]]'
-- '[[Changes/Notion/2026-10-19-connect-your-chatgpt-plus-pro-or-go-plan-to-your-personal-notion-agent|Connect
-  your ChatGPT Plus, Pro, or Go plan to your personal Notion Agent]]'
 source_release: '[[Releases/OpenHands/openhands-2026-10-19-v1-28-0-github-417391290-d3015a14|openhands-2026-10-19-v1-28-0-github-417391290-d3015a14]]'
 source_type: github_releases
 theme: agent-mode
@@ -62,6 +61,8 @@ type: change
 # 3 Agent Mode changes in v1.28.0
 
 **OpenHands** · 2026-10-19 · [[Themes/agent-mode|Agent Mode]] · Digest · [Official source](https://github.com/OpenHands/OpenHands/releases/tag/v1.28.0) · from [[Releases/OpenHands/openhands-2026-10-19-v1-28-0-github-417391290-d3015a14|v1.28.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -91,14 +92,14 @@ Source: https://github.com/OpenHands/OpenHands/releases/tag/v1.28.0
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Agent Mode
 
-- Earlier: 2026-10-19 · Notion · [[Changes/Notion/2026-10-19-connect-your-chatgpt-plus-pro-or-go-plan-to-your-personal-notion-agent|Connect your ChatGPT Plus, Pro, or Go plan to your personal Notion Agent]]
+- Earlier: 2026-10-19 · Notion · [[Changes/Notion/2026-10-19-we-rebuilt-our-agent-harness-again|We rebuilt our agent harness]]
 - Later: 2026-10-19 · OpenHands · [[Changes/OpenHands/2026-10-19-chore-bump-agent-server-to-1-56-0-by-all-hands-bot-in-https-github-com-openhands|chore: bump agent-server to 1.56.0]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

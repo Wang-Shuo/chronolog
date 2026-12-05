@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 562b66e0cd1edd50ac164c20c866f595ac118e7dde34398c75f333f6a04a9866
+machine_hash: 5695f95df4fc4f346fe549e69a53d0e9d382986fd738c9ccf3b8f36a0e637e74
 product: github-copilot-cli
 product_name: GitHub Copilot CLI
 record:
@@ -48,10 +48,10 @@ record:
     login`…
   type: change
 related_changes:
-- '[[Changes/OpenCode/2026-07-28-improved-compatibility-with-newer-mcp-servers-and-oauth-flows|Improved
-  compatibility with newer MCP servers and OAuth flows]]'
-- '[[Changes/OpenCode/2026-07-28-core-honors-configured-mcp-oauth-callback-ports-in-mcp-debug|Core
-  Honors configured MCP OAuth callback ports in mcp debug]]'
+- '[[Changes/ChatGPT/2026-07-29-we-re-beginning-to-roll-out-sign-in-with-chatgpt-across-select-plugins-and-partn|Sign
+  in with ChatGPT]]'
+- '[[Changes/ChatGPT/2026-07-29-research-rarely-happens-alone-chatgpt-for-academic-researchers-gives-faculty-and|ChatGPT
+  for Academic Researchers]]'
 - '[[Changes/Codex CLI/2026-07-29-34643-migrate-login-http-construction-to-httpclient-copyberry|♯34643
   Migrate login HTTP construction to HttpClient @copyberry]]'
 source_release: '[[Releases/GitHub Copilot CLI/github-copilot-cli-2026-07-30-v1-0-77-github-362775700-9504fbee|github-copilot-cli-2026-07-30-v1-0-77-github-362775700-9504fbee]]'
@@ -65,6 +65,8 @@ type: change
 # Add a browser-based (web) OAuth login flow, now the default for `copilot login`…
 
 **GitHub Copilot CLI** · 2026-07-30 · [[Themes/account-access|Account and Access]] · [Official source](https://github.com/github/copilot-cli/releases/tag/v1.0.77) · from [[Releases/GitHub Copilot CLI/github-copilot-cli-2026-07-30-v1-0-77-github-362775700-9504fbee|1.0.77]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -91,7 +93,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

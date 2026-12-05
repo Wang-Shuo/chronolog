@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 12ef16168ab668f1a16b04cefc8d7c00ba3a7bc413ecbe0d80d4db3e9579934e
+machine_hash: b0d7643c1cc885af0eacac2441e1042f410eaea9eb8b41359ec25af72fa8d008
 product: raycast
 product_name: Raycast
 record:
@@ -65,6 +65,8 @@ type: change
 # Bring Your Own Subscriptions
 
 **Raycast** · 2026-09-11 · [[Themes/model-support|Model Support]] · Launch · [Official source](https://www.raycast.com/changelog/windows/2-3) · from [[Releases/Raycast/raycast-2026-09-11-windows-2-3-dbd3d8f1|Raycast windows 2.3]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -101,7 +103,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 641787dc5ff96d0f45cf69aaa3be442cbd00984541d564affc560014cd36689f
+machine_hash: 915e97fe16696e1ad451fdbfc045e0181f21e80d5fe789e2f246f8cd1d46a0e2
 product: ollama
 product_name: Ollama
 record:
@@ -52,8 +52,8 @@ record:
   title: Models will now be loaded immediately making even the first prompt much faster
   type: change
 related_changes:
-- '[[Changes/Superwhisper/2023-09-15-massive-performance-improvement-use-gpu-metal-for-processing|Massive
-  performance improvement, use GPU/Metal for processing]]'
+- '[[Changes/Gemini/2023-09-19-bard-can-now-access-helpful-information-from-google-apps-and-services|Bard
+  can now access helpful information from Google apps and services]]'
 - '[[Changes/Cursor/2023-09-20-we-ship-a-new-version-of-indexing-which-should-be-significantly-more-stable-than|More
   Stable Codebase Indexing]]'
 - '[[Changes/Cursor/2023-09-22-stable-version-of-indexing-this-should-be-much-more-stable-than-previous-version|Stable
@@ -69,6 +69,8 @@ type: change
 # Models will now be loaded immediately making even the first prompt much faster
 
 **Ollama** · 2023-09-22 · [[Themes/reliability-performance|Reliability and Performance]] · [Official source](https://github.com/ollama/ollama/releases/tag/v0.0.20) · from [[Releases/Ollama/ollama-2023-09-22-v0-0-20-github-122101537-44685137|v0.0.20]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -95,7 +97,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

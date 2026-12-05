@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 90c3f12913f6c0d655adbd5ab4f332558e828c90c538ec00ea27d7e97c2faaf9
+machine_hash: 61bebf9ddad8b62492c4c0655538068231b6c0d4ea5615c173681892e752ee3b
 product: runway
 product_name: Runway
 record:
@@ -60,6 +60,8 @@ type: change
 # Gen-4 Turbo
 
 **Runway** · 2025-04-07 · [[Themes/model-support|Model Support]] · [Official source](https://runway.com/changelog) · from [[Releases/Runway/runway-2025-04-07-2025-04-07-gen-4-turbo-2d50108d|Gen-4 Turbo]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -82,7 +84,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

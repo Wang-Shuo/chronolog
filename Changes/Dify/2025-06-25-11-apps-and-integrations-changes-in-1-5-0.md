@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 0b4f64652ce96d5fafb38cd9f039d46053d37c4c87cabb7197ccf2f91ccbe61d
+machine_hash: 7f784b88cb6325bee07799c24cf74874a0c0e1177f671ddf8bd082e2a6a9000b
 product: dify
 product_name: Dify
 record:
@@ -70,10 +70,9 @@ record:
   title: 11 Apps and Integrations changes in 1.5.0
   type: change
 related_changes:
-- '[[Changes/OpenHands/2025-06-20-2-apps-and-integrations-changes-in-0-45-0|2 Apps
-  and Integrations changes in 0.45.0]]'
 - '[[Changes/Raycast/2025-06-20-extensions-we-have-added-a-load-of-new-extensions-including-linear-github-notion|Extensions:
   We have added a load of new extensions, including Linear, Github…]]'
+- '[[Changes/ElevenLabs/2025-06-23-tools-migration|Tools migration]]'
 - '[[Changes/ChatGPT/2025-06-24-pro-users-are-now-able-to-use-chat-search-connectors-in-addition-to-deep-researc-9d5a85|Chat
   search connectors (Pro)]]'
 source_release: '[[Releases/Dify/dify-2025-06-25-1-5-0-github-227620290-133307f4|dify-2025-06-25-1-5-0-github-227620290-133307f4]]'
@@ -87,6 +86,8 @@ type: change
 # 11 Apps and Integrations changes in 1.5.0
 
 **Dify** · 2025-06-25 · [[Themes/apps-integrations|Apps and Integrations]] · Digest · [Official source](https://github.com/langgenius/dify/releases/tag/1.5.0) · from [[Releases/Dify/dify-2025-06-25-1-5-0-github-227620290-133307f4|v1.5.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -140,7 +141,7 @@ Source: https://github.com/langgenius/dify/releases/tag/1.5.0
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

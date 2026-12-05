@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: change
-machine_hash: 60bda3fbdaa89028dee1b13255e203665d5ff40aeb8fe5ed636103ed4ac5efb3
+machine_hash: ef119663fda9c4dd386f4268cd7b30f0cd34151b31c3f11ecc6a15751d138a2c
 product: anythingllm
 product_name: AnythingLLM
 record:
@@ -53,10 +53,10 @@ record:
   title: DuckDuckGo web search agent skill support
   type: change
 related_changes:
-- '[[Changes/Gamma/2024-10-23-browse-your-entire-workspace-s-images-while-editing-any-gamma|Browse
-  your entire workspace’s images while editing any gamma]]'
 - '[[Changes/OpenHands/2024-11-04-allow-codeact-agent-to-perform-web-browsing-by-itself-no-more-delegation-to-brow|Allow
   CodeAct agent to perform web browsing by itself…]]'
+- '[[Changes/Aider/2024-11-13-web-command-just-adds-the-page-to-the-chat-without-triggering-an-llm-response|/web
+  command just adds the page to the chat, without triggering an LLM response]]'
 - '[[Changes/Open WebUI/2024-11-19-2-search-and-browsing-changes-in-v0-4-0|2 Search
   and Browsing changes in v0.4.0]]'
 source_release: '[[Releases/AnythingLLM/anythingllm-2024-11-26-v1-3-0-github-187632039-78d2a6b9|anythingllm-2024-11-26-v1-3-0-github-187632039-78d2a6b9]]'
@@ -70,6 +70,8 @@ type: change
 # DuckDuckGo web search agent skill support
 
 **AnythingLLM** · 2024-11-26 · [[Themes/search-browsing|Search and Browsing]] · [Official source](https://github.com/Mintplex-Labs/anything-llm/releases/tag/v1.3.0) · from [[Releases/AnythingLLM/anythingllm-2024-11-26-v1-3-0-github-187632039-78d2a6b9|AnythingLLM v1.3.0  /  UI overhaul + Community Hub is live]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -101,7 +103,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-05-28 · Descript · [[Changes/Descript/2020-05-28-added-ability-to-batch-delete-ignore-search-results|Added ability to batch delete/ignore search results]]
+- Earliest classified record in the tracked set (unreviewed): 2020-05-28 · Descript · [[Changes/Descript/2020-05-28-added-ability-to-batch-delete-ignore-search-results|Added ability to batch delete/ignore search results]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

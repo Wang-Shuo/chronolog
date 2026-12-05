@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: e308a4e75c669eb5bc1f2ae0c0dd5b0b2b5745a526fc6a45b8503b6b4cb0ffa6
+machine_hash: ad4a51b7cabc34a3507eb94c2f43c30f17829fa340ec45d961c6e274da6d6996
 product: gemini-cli
 product_name: Gemini CLI
 record:
@@ -59,6 +59,8 @@ type: change
 # 2 Mobile and Desktop changes in v0.12.0
 
 **Gemini CLI** · 2025-11-04 · [[Themes/mobile-desktop|Mobile and Desktop]] · Digest · [Official source](https://github.com/google-gemini/gemini-cli/releases/tag/v0.12.0) · from [[Releases/Gemini CLI/gemini-cli-2025-11-04-v0-12-0-github-259722512-acf05c2e|Release v0.12.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -97,7 +99,7 @@ Source: https://github.com/google-gemini/gemini-cli/releases/tag/v0.12.0
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

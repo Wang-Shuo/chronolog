@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 0c31d1d33d1308a2d259a0c0f03ea7baefda84f5b7da32fb37c7ccff1db1e1b3
+machine_hash: 26a4c5238a5162f9983b63f94a0d96d1ffe1a81aa9696e112fac2d6ef708a4ae
 product: open-webui
 product_name: Open WebUI
 record:
@@ -72,6 +72,8 @@ type: change
 # **📊 Enhanced LaTeX Rendering**
 
 **Open WebUI** · 2024-09-24 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://github.com/open-webui/open-webui/releases/tag/v0.3.27) · from [[Releases/Open WebUI/open-webui-2024-09-24-v0-3-27-github-176666090-1b536982|v0.3.27]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -96,7 +98,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: change
-machine_hash: 7a1193cd697a87a91b3fadefe65ba6ab58b199c0c675ab5c38c21751534f7cba
+machine_hash: 53c87f0904cf1d52f6655bdd6fd60a9e5f993d765762563b7215a356efdfb02c
 product: anythingllm
 product_name: AnythingLLM
 record:
@@ -70,6 +70,8 @@ type: change
 # feat: add Firecrawl agent web-search provider
 
 **AnythingLLM** · 2026-10-01 · [[Themes/search-browsing|Search and Browsing]] · [Official source](https://github.com/Mintplex-Labs/anything-llm/releases/tag/v1.17.0) · from [[Releases/AnythingLLM/anythingllm-2026-10-01-v1-17-0-github-401384048-1d8cdfd1|AnythingLLM v1.17.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -101,7 +103,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-05-28 · Descript · [[Changes/Descript/2020-05-28-added-ability-to-batch-delete-ignore-search-results|Added ability to batch delete/ignore search results]]
+- Earliest classified record in the tracked set (unreviewed): 2020-05-28 · Descript · [[Changes/Descript/2020-05-28-added-ability-to-batch-delete-ignore-search-results|Added ability to batch delete/ignore search results]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

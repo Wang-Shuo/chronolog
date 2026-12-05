@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 8f0a4cdbb82f1b98a5d7e7990548e1d6e535aa28bf77897a8471e3b262b009c4
+machine_hash: 40d285962c7ab7fa0d2bd77b762c7d705203aadb088c6b3288e20c0156a8498f
 product: cline
 product_name: Cline
 record:
@@ -61,6 +61,8 @@ type: change
 # Duplicate error messages during streaming for Diff Edit tool when Parallel Tool…
 
 **Cline** · 2025-12-22 · [[Themes/editor-experience|Editor Experience]] · [Official source](https://github.com/cline/cline/releases/tag/v3.46.0) · from [[Releases/Cline/cline-2025-12-22-v3-46-0-github-272325612-60808136|v3.46.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -88,7 +90,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

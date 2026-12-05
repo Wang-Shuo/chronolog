@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 6e74a0ce138d06e315fc47dde30e38b9764602f366b89796ad7badd5da420c6d
+machine_hash: 50e91cf1e1d23d1ca9e4f88fdb4593bd9c830a812742435432ff707f27148773
 product: github-copilot-cli
 product_name: GitHub Copilot CLI
 record:
@@ -77,6 +77,8 @@ type: change
 # /research uses an orchestrator/subagent model for more thorough and reliable deep…
 
 **GitHub Copilot CLI** · 2026-05-01 · [[Themes/search-browsing|Search and Browsing]] · [Official source](https://github.com/github/copilot-cli/releases/tag/v1.0.40) · from [[Releases/GitHub Copilot CLI/github-copilot-cli-2026-05-01-v1-0-40-github-316385532-9c4aec71|1.0.40]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -111,7 +113,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-05-28 · Descript · [[Changes/Descript/2020-05-28-added-ability-to-batch-delete-ignore-search-results|Added ability to batch delete/ignore search results]]
+- Earliest classified record in the tracked set (unreviewed): 2020-05-28 · Descript · [[Changes/Descript/2020-05-28-added-ability-to-batch-delete-ignore-search-results|Added ability to batch delete/ignore search results]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

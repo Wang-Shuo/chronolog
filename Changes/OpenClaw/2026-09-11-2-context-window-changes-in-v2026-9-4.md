@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 56b49ebdadf0dfe5ccdea7c7164f69f7e72b7fb5a8d376891c5e7751ec4e8211
+machine_hash: 3572d3980f4ee69a59c349e8d60df3f957e6a185c11176990d7f50671a7fe54c
 product: openclaw
 product_name: OpenClaw
 record:
@@ -49,10 +49,10 @@ record:
   title: 2 Context Window changes in v2026.9.4
   type: change
 related_changes:
+- '[[Changes/Cursor/2026-09-10-today-we-re-launching-projects-in-cursor-projects-lets-you-take-on-larger-bodies-51d06c|Cursor
+  launches Projects]]'
 - '[[Changes/Dify/2026-09-10-6-context-window-changes-in-1-17-1|6 Context Window changes
   in 1.17.1]]'
-- '[[Changes/Lovable/2026-09-10-see-what-is-inside-a-zip-before-lovable-uses-it|See
-  what is inside a ZIP before Lovable uses it]]'
 - '[[Changes/Lovable/2026-09-11-preview-pdf-attachments-in-chat|Preview PDF attachments
   in chat]]'
 source_release: '[[Releases/OpenClaw/openclaw-2026-09-11-v2026-9-4-6cdeafb2|openclaw-2026-09-11-v2026-9-4-6cdeafb2]]'
@@ -66,6 +66,8 @@ type: change
 # 2 Context Window changes in v2026.9.4
 
 **OpenClaw** · 2026-09-11 · [[Themes/context-window|Context Window]] · Digest · [Official source](https://docs.openclaw.ai/releases/2026.9.4) · from [[Releases/OpenClaw/openclaw-2026-09-11-v2026-9-4-6cdeafb2|v2026.9.4]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -120,7 +122,7 @@ Source: https://docs.openclaw.ai/releases/2026.9.4
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

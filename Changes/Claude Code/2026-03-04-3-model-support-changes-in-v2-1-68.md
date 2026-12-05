@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 73a65aacf6130509d5e781cc72cfc67288bcf683ab5fe5af14831e9a27e667c5
+machine_hash: 19c192090b33f2313097d19c37f80eef8ba034096e034fcc8f705e7aa991a123
 product: claude-code
 product_name: Claude Code
 record:
@@ -66,6 +66,8 @@ type: change
 # 3 Model Support changes in v2.1.68
 
 **Claude Code** · 2026-03-04 · [[Themes/model-support|Model Support]] · Digest · [Official source](https://github.com/anthropics/claude-code/releases/tag/v2.1.68) · from [[Releases/Claude Code/claude-code-2026-03-04-v2-1-68-github-292908895-c7aaa3de|v2.1.68]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -94,7 +96,7 @@ Source: https://github.com/anthropics/claude-code/releases/tag/v2.1.68
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 7fb5ecc0696d7d1143366ae409ee5fdb87edbee1d694b2d7266fa6c62542fa59
+machine_hash: 6e92658a33cd3c28976738fd8ba291b55cf67ae3ad709aea1c0af78e2c2f888d
 product: gemini-cli
 product_name: Gemini CLI
 record:
@@ -62,6 +62,8 @@ type: change
 # Migrate /privacy to new architecture
 
 **Gemini CLI** · 2025-07-30 · [[Themes/safety-privacy|Safety and Privacy]] · [Official source](https://github.com/google-gemini/gemini-cli/releases/tag/v0.1.15) · from [[Releases/Gemini CLI/gemini-cli-2025-07-30-v0-1-15-github-236146632-10a2efdb|Release v0.1.15]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -78,7 +80,6 @@ type: change
 - [[Changes/Gemini CLI/2025-07-30-run-model-availability-check-in-the-background-to-speed-up-startup-by-sandytao52|Run model availability check in the background to speed up startup]] · Reliability and Performance
 - [[Changes/Gemini CLI/2025-07-30-5-account-and-access-changes-in-v0-1-15|5 Account and Access changes in v0.1.15]] · Account and Access
 - [[Changes/Gemini CLI/2025-07-30-19-editor-experience-changes-in-v0-1-15|19 Editor Experience changes in v0.1.15]] · Editor Experience
-- [[Changes/Gemini CLI/2025-07-30-2-context-window-changes-in-v0-1-15|2 Context Window changes in v0.1.15]] · Context Window
 - [[Changes/Gemini CLI/2025-07-30-19-apps-and-integrations-changes-in-v0-1-15|19 Apps and Integrations changes in v0.1.15]] · Apps and Integrations
 - [[Changes/Gemini CLI/2025-07-30-2-interface-experience-changes-in-v0-1-15|2 Interface Experience changes in v0.1.15]] · Interface Experience
 - [[Changes/Gemini CLI/2025-07-30-6-agent-mode-changes-in-v0-1-15|6 Agent Mode changes in v0.1.15]] · Agent Mode
@@ -86,6 +87,7 @@ type: change
 - [[Changes/Gemini CLI/2025-07-30-feat-memory-make-directory-search-limit-on-memory-discovery-configurable-with-se|feat(memory): make directory search limit on memory discovery configurable…]] · Memory and Personalization
 - [[Changes/Gemini CLI/2025-07-30-2-mobile-and-desktop-changes-in-v0-1-15|2 Mobile and Desktop changes in v0.1.15]] · Mobile and Desktop
 - [[Changes/Gemini CLI/2025-07-30-66-other-changes-in-v0-1-15|66 other changes in v0.1.15]] · Other changes
+- [[Changes/Gemini CLI/2025-07-30-2-context-window-changes-in-v0-1-15|2 other changes in v0.1.15]] · Other changes
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
@@ -98,7 +100,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

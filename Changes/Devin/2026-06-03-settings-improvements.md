@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: e59b41a42f920c1c6dac317031a33053994f1226b5d0d84cd55ac3a6d31a001e
+machine_hash: 541cd055046e30eb3cf063928900021eccf5d5f58236002a2f9c749b31283cf6
 product: devin
 product_name: Devin
 record:
@@ -57,12 +57,11 @@ record:
   title: Settings Improvements
   type: change
 related_changes:
-- '[[Changes/Claude Code/2026-06-03-4-safety-and-privacy-changes-in-v2-1-162|4 Safety
-  and Privacy changes in v2.1.162]]'
 - '[[Changes/Cline/2026-06-03-update-vs-code-extension-dependencies-to-resolve-security-issues-in-xmldom-xmldo|Update
   VS Code extension dependencies to resolve security issues…]]'
 - '[[Changes/Cursor/2026-06-03-enterprise-customers-can-now-manage-multiple-cursor-teams-from-one-place-with-di|Enterprise
   customers can now manage multiple Cursor teams from one place…]]'
+- '[[Changes/Cursor/2026-06-03-teams|Teams]]'
 source_release: '[[Releases/Devin/devin-2026-06-03-2026-06-03-0baffe3f|devin-2026-06-03-2026-06-03-0baffe3f]]'
 source_type: devin_changelog
 theme: safety-privacy
@@ -74,6 +73,8 @@ type: change
 # Settings Improvements
 
 **Devin** · 2026-06-03 · [[Themes/safety-privacy|Safety and Privacy]] · Launch · [Official source](https://docs.devin.ai/release-notes/2026) · from [[Releases/Devin/devin-2026-06-03-2026-06-03-0baffe3f|Devin updates — 2026-06-03]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -90,20 +91,20 @@ type: change
 - [[Changes/Devin/2026-06-03-devin-review-enrolled-users-spend-limits-and-ghes-gitlab-support|Devin Review: Enrolled Users, Spend Limits, and GHES/GitLab Support]] · Enterprise and Administration
 - [[Changes/Devin/2026-06-03-v3-api-organization-members-and-automations|V3 API: Organization Members and Automations]] · Automation and Scheduling
 - [[Changes/Devin/2026-06-03-child-sessions-tree-connector|Child Sessions: Tree Connector]] · Apps and Integrations
-- [[Changes/Devin/2026-06-03-sso-scim-jit-provisioning-and-enterprise-redirect|SSO/SCIM: JIT Provisioning and Enterprise Redirect]] · Enterprise and Administration
+- [[Changes/Devin/2026-06-03-sso-scim-jit-provisioning-and-enterprise-redirect|SSO/SCIM: JIT Provisioning and Enterprise Redirect]] · Account and Access
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Safety and Privacy
 
-- Earlier: 2026-06-03 · Cursor · [[Changes/Cursor/2026-06-03-enterprise-customers-can-now-manage-multiple-cursor-teams-from-one-place-with-di|Enterprise customers can now manage multiple Cursor teams from one place…]]
+- Earlier: 2026-06-03 · Cursor · [[Changes/Cursor/2026-06-03-teams|Teams]]
 - Later: 2026-06-04 · ChatGPT · [[Changes/ChatGPT/2026-06-04-lockdown-mode-is-now-available-to-all-logged-in-users-across-account-types-and-w|Lockdown Mode is now available to all logged-in users]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

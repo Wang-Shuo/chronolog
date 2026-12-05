@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: d49cdd89a2508b4a325110169fcd57c29f4e936d4f054270cfaedfd8be89f59e
+machine_hash: f63be15dbdb430b840cce6ae1538849dac5aabbfc5efe89352ca1323f0168f39
 product: descript
 product_name: Descript
 record:
@@ -43,8 +43,7 @@ record:
   title: Expand Canvas
   type: change
 related_changes:
-- '[[Changes/Dify/2023-09-09-feat-optimize-high-load-sql-query-of-document-segment-by-takatost-in-https-githu|feat:
-  optimize high load sql query of document segment]]'
+- '[[Changes/Descript/2023-09-18-new-add-layer-panel|New add layer panel]]'
 - '[[Changes/Dify/2023-10-11-document-segmentapi-add-get-update-delete-operate-by-charli117-in-https-github-c|document
   segmentApi Add get&update&delete operate]]'
 - '[[Changes/Dify/2023-10-12-2-files-and-data-changes-in-0-3-27|2 Files and Data changes
@@ -60,6 +59,8 @@ type: change
 # Expand Canvas
 
 **Descript** · 2023-10-31 · [[Themes/file-data|Files and Data]] · Launch · [Official source](https://feedback.descript.com/changelog/release-version-76) · from [[Releases/Descript/descript-2023-10-31-653ffa527a62af7120988567-19ddd0b4|Release Version 76]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -85,7 +86,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-in-document-export-there-s-a-field-where-the-user-can-add-the-number-of-seconds|Timecode offset]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-in-document-export-there-s-a-field-where-the-user-can-add-the-number-of-seconds|Timecode offset]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

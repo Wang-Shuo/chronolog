@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 5b7cbb5c26ccbd3dedf9ab902d2b0687db9292182d3ed3aa61a5c53a4b684d2b
+machine_hash: 0251183c286a18855615ffba4f903e7530353376ab45cccc16ed39d777bd242b
 product: replit
 product_name: Replit
 record:
@@ -66,6 +66,8 @@ type: change
 # Zendesk connector
 
 **Replit** · 2025-10-31 · [[Themes/apps-integrations|Apps and Integrations]] · Launch · [Official source](https://docs.replit.com/updates/2025/10/31/changelog) · from [[Releases/Replit/replit-2025-10-31-2025-10-31-6a35f9ae|Replit updates — 2025-10-31]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -95,7 +97,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

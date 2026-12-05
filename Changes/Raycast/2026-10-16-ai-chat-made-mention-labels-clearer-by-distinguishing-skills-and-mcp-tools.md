@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: faa9063616b34e6ec68d5a88f34cf412e6bc064a2b1eca07352cbbee6ca86eef
+machine_hash: 5ba6c7e3034b7b3f1d6f5c49c95ba836b2daad46213f06aad99b0e768048a5bb
 product: raycast
 product_name: Raycast
 record:
@@ -42,11 +42,11 @@ record:
   title: 'AI Chat : Made mention labels clearer by distinguishing skills and MCP tools'
   type: change
 related_changes:
+- '[[Changes/Krea/2026-10-16-check-your-balance-from-krea-mcp|Check your balance from
+  Krea MCP]]'
 - '[[Changes/Krea/2026-10-16-krea-3-api-resolution-and-priority|Krea 3 API resolution
   and priority]]'
 - '[[Changes/Lovable/2026-10-16-connect-your-app-to-pledge|Connect your app to Pledge]]'
-- '[[Changes/OpenClaw/2026-10-16-maintenance-warnings-completed-plugin-upgrades-stop-leaving-stale-unfinished-war|Maintenance
-  warnings]]'
 source_release: '[[Releases/Raycast/raycast-2026-10-16-macos-2-8-5f7981fc|raycast-2026-10-16-macos-2-8-5f7981fc]]'
 source_type: raycast_changelog
 theme: apps-integrations
@@ -58,6 +58,8 @@ type: change
 # AI Chat : Made mention labels clearer by distinguishing skills and MCP tools
 
 **Raycast** · 2026-10-16 · [[Themes/apps-integrations|Apps and Integrations]] · [Official source](https://www.raycast.com/changelog/macos/2-8) · from [[Releases/Raycast/raycast-2026-10-16-macos-2-8-5f7981fc|Raycast macos 2.8]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -74,8 +76,8 @@ type: change
 - [[Changes/Raycast/2026-10-16-3-reliability-and-performance-changes-in-raycast-macos-2-8|3 Reliability and Performance changes in Raycast macos 2.8]] · Reliability and Performance
 - [[Changes/Raycast/2026-10-16-ai-chat-show-a-subscription-prompt-when-sending-a-message-while-signed-out-inste-343ff8|AI Chat : Show a subscription prompt when sending a message while signed out…]] · Pricing Model
 - [[Changes/Raycast/2026-10-16-custom-providers-numeric-provider-api-keys-are-now-kept-exactly-as-written-and-a-5895a4|Custom Providers : Numeric provider API keys are now kept exactly as written…]] · Account and Access
-- [[Changes/Raycast/2026-10-16-this-update-is-about-speed-file-search-returns-results-up-to-6-faster-and-handle-838564|This update is about speed]] · Memory and Personalization
-- [[Changes/Raycast/2026-10-16-lighter-at-startup-raycast-uses-about-20-less-memory-at-launch-and-starts-faster|Lighter at startup : Raycast uses about 20% less memory at launch and starts faster]] · Memory and Personalization
+- [[Changes/Raycast/2026-10-16-this-update-is-about-speed-file-search-returns-results-up-to-6-faster-and-handle-838564|This update is about speed]] · Interface Experience
+- [[Changes/Raycast/2026-10-16-lighter-at-startup-raycast-uses-about-20-less-memory-at-launch-and-starts-faster|Lighter at startup : Raycast uses about 20% less memory at launch and starts faster]] · Reliability and Performance
 - [[Changes/Raycast/2026-10-16-3-interface-experience-changes-in-raycast-macos-2-8|3 Interface Experience changes in Raycast macos 2.8]] · Interface Experience
 - [[Changes/Raycast/2026-10-16-ai-chat-agents-you-turn-off-in-settings-no-longer-appear-in-the-composer-f2436c|AI Chat : Agents you turn off in Settings no longer appear in the composer]] · Agent Mode
 - [[Changes/Raycast/2026-10-16-ai-chat-images-you-attach-when-using-local-models-now-stay-on-your-device-when-c-f34b5c|AI Chat : Images you attach when using local models now stay on your device…]] · Model Support
@@ -85,14 +87,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Apps and Integrations
 
-- Earlier: 2026-10-16 · OpenClaw · [[Changes/OpenClaw/2026-10-16-maintenance-warnings-completed-plugin-upgrades-stop-leaving-stale-unfinished-war|Maintenance warnings]]
+- Earlier: 2026-10-16 · Lovable · [[Changes/Lovable/2026-10-16-connect-your-app-to-pledge|Connect your app to Pledge]]
 - Later: 2026-10-16 · Raycast · [[Changes/Raycast/2026-10-16-ai-chat-made-mention-labels-clearer-by-distinguishing-skills-and-mcp-tools-a49be1|AI Chat : Made mention labels clearer by distinguishing skills and MCP tools]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

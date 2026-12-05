@@ -1,30 +1,20 @@
 ---
 card_id: opencode-2026-02-03-261378
 date: '2026-02-03'
-description: 'OpenCode · 2026-02-03 · Agent Mode: 4 changes in v1.1.49 — Core Add
+description: 'OpenCode · 2026-02-03 · Other changes: 4 changes in v1.1.49 — Core Add
   User-Agent header for GitLab AI Gateway requests'
-diffusion:
-  first_in_tracked: '[[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents,
-    new docs]]'
-  inference: No adoption, equivalence, or causation claim.
-  lag_days: 943
-  relation: same-theme-chronology
-  role: later-observed
-  scope: tracked-products-only
-  theme: agent-mode
-  tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: c919ea7474523128baed9f15e29439457435479aeba65d0b19775359067114d9
+machine_hash: ea6b872eeac18924f6a78042c95c7c906d7ea9562fe3317f629b17b93a7a9d0d
 product: opencode
 product_name: OpenCode
 record:
   card_id: opencode-2026-02-03-261378
   comparison: ''
   date: '2026-02-03'
-  description: 'OpenCode — v1.1.49: 4 Agent Mode changes'
+  description: 'OpenCode — v1.1.49: 4 other changes'
   evidence:
   - quote: Core Add User-Agent header for GitLab AI Gateway requests
     source_release: https://opencode.ai/changelog/v1.1.49
@@ -43,27 +33,22 @@ record:
   slug: 4-agent-mode-changes-in-v1-1-49
   source_release: opencode-2026-02-03-v1-1-49-276829b4
   source_type: opencode_changelog
-  theme: agent-mode
-  title: 4 Agent Mode changes in v1.1.49
+  theme: uncategorized
+  theme_resolution: semantic-boundary-review-v1
+  theme_review_reason: semantic boundary requires source-context review
+  title: 4 other changes in v1.1.49
   type: change
-related_changes:
-- '[[Changes/GitHub Copilot CLI/2026-02-03-4-agent-mode-changes-in-v0-0-402|4 Agent
-  Mode changes in v0.0.402]]'
-- '[[Changes/GitHub Copilot CLI/2026-02-03-support-agents-skills-directory-for-auto-loading-skills|Support
-  .agents/skills directory for auto-loading skills]]'
-- '[[Changes/Ollama/2026-02-03-ollama-launch-will-now-work-run-subagents-when-using-ollama-launch-claude|ollama
-  launch will now work run subagents when using ollama launch claude]]'
 source_release: '[[Releases/OpenCode/opencode-2026-02-03-v1-1-49-276829b4|opencode-2026-02-03-v1-1-49-276829b4]]'
 source_type: opencode_changelog
-theme: agent-mode
-title: 4 Agent Mode changes in v1.1.49
+theme: uncategorized
+title: 4 other changes in v1.1.49
 type: change
 ---
 
 <!-- chronolog:begin region="header" -->
-# 4 Agent Mode changes in v1.1.49
+# 4 other changes in v1.1.49
 
-**OpenCode** · 2026-02-03 · [[Themes/agent-mode|Agent Mode]] · Digest · [Official source](https://opencode.ai/changelog/v1.1.49) · from [[Releases/OpenCode/opencode-2026-02-03-v1-1-49-276829b4|v1.1.49]]
+**OpenCode** · 2026-02-03 · Other changes · Digest · [Official source](https://opencode.ai/changelog/v1.1.49) · from [[Releases/OpenCode/opencode-2026-02-03-v1-1-49-276829b4|v1.1.49]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -96,16 +81,11 @@ Source: https://opencode.ai/changelog/v1.1.49
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Agent Mode
 
-- Earlier: 2026-02-03 · Ollama · [[Changes/Ollama/2026-02-03-ollama-launch-will-now-work-run-subagents-when-using-ollama-launch-claude|ollama launch will now work run subagents when using ollama launch claude]]
-- Later: 2026-02-04 · Codex CLI · [[Changes/Codex CLI/2026-02-04-4-agent-mode-changes-in-rust-v0-95-0|4 Agent Mode changes in rust-v0.95.0]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
-## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: c81ff099997b34d257371dc31842ca17914bd11947954fdcd6fb006441b07a18
+machine_hash: c3d8c17d00883bee5e11c7e6befe3a86d2ee661f21c8c5f6f5bf1cbc488cd448
 product: descript
 product_name: Descript
 record:
@@ -63,6 +63,8 @@ type: change
 # Add scene in Script toolbar
 
 **Descript** · 2025-02-11 · [[Themes/interface-experience|Interface Experience]] · Launch · [Official source](https://feedback.descript.com/changelog/release-version-108) · from [[Releases/Descript/descript-2025-02-11-67ab977b354800cdb65c181c-b474aa11|Release Version 108]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -76,7 +78,7 @@ type: change
 
 - [[Changes/Descript/2025-02-11-smart-transitions|Smart Transitions]] · Interface Experience
 - [[Changes/Descript/2025-02-11-eye-contact|Eye contact]] · Multimodal Input
-- [[Changes/Descript/2025-02-11-exclusive-to-business-and-enterprise-users-improved-custom-ai-speakers|Exclusive to Business and Enterprise users — improved custom AI speakers]] · Enterprise and Administration
+- [[Changes/Descript/2025-02-11-exclusive-to-business-and-enterprise-users-improved-custom-ai-speakers|Exclusive to Business and Enterprise users — improved custom AI speakers]] · Voice and Audio
 - [[Changes/Descript/2025-02-11-editor-updates|Editor updates]] · Editor Experience
 - [[Changes/Descript/2025-02-11-scene-toolbar|Scene toolbar]] · Files and Data
 - [[Changes/Descript/2025-02-11-translated-dubbing-and-captions-support-for-chinese-japanese-and-korean|Translated dubbing and captions support for Chinese, Japanese and Korean]] · Enterprise and Administration
@@ -93,7 +95,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

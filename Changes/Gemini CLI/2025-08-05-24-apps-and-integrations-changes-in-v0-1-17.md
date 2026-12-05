@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: e163ba89b0faa384c1d10e91207ca332acaa47241d8b0be30a670ba6781f6247
+machine_hash: 64af9bb6aa7a3a1a139672145c8dd1655d00d51780b21c4c0c2e995fa1e70015
 product: gemini-cli
 product_name: Gemini CLI
 record:
@@ -109,6 +109,8 @@ type: change
 # 24 Apps and Integrations changes in v0.1.17
 
 **Gemini CLI** · 2025-08-05 · [[Themes/apps-integrations|Apps and Integrations]] · Digest · [Official source](https://github.com/google-gemini/gemini-cli/releases/tag/v0.1.17) · from [[Releases/Gemini CLI/gemini-cli-2025-08-05-v0-1-17-github-237516230-dacc1754|Release v0.1.17]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -172,14 +174,14 @@ Source: https://github.com/google-gemini/gemini-cli/releases/tag/v0.1.17
 - [[Changes/Gemini CLI/2025-08-05-4-safety-and-privacy-changes-in-v0-1-17|4 Safety and Privacy changes in v0.1.17]] · Safety and Privacy
 - [[Changes/Gemini CLI/2025-08-05-6-agent-mode-changes-in-v0-1-17|6 Agent Mode changes in v0.1.17]] · Agent Mode
 - [[Changes/Gemini CLI/2025-08-05-2-memory-and-personalization-changes-in-v0-1-17|2 Memory and Personalization changes in v0.1.17]] · Memory and Personalization
-- [[Changes/Gemini CLI/2025-08-05-20-model-support-changes-in-v0-1-17|20 Model Support changes in v0.1.17]] · Model Support
 - [[Changes/Gemini CLI/2025-08-05-30-developer-workflow-changes-in-v0-1-17|30 Developer Workflow changes in v0.1.17]] · Developer Workflow
-- [[Changes/Gemini CLI/2025-08-05-3-context-window-changes-in-v0-1-17|3 Context Window changes in v0.1.17]] · Context Window
 - [[Changes/Gemini CLI/2025-08-05-26-editor-experience-changes-in-v0-1-17|26 Editor Experience changes in v0.1.17]] · Editor Experience
 - [[Changes/Gemini CLI/2025-08-05-6-automation-and-scheduling-changes-in-v0-1-17|6 Automation and Scheduling changes in v0.1.17]] · Automation and Scheduling
 - [[Changes/Gemini CLI/2025-08-05-6-account-and-access-changes-in-v0-1-17|6 Account and Access changes in v0.1.17]] · Account and Access
 - [[Changes/Gemini CLI/2025-08-05-2-reliability-and-performance-changes-in-v0-1-17|2 Reliability and Performance changes in v0.1.17]] · Reliability and Performance
 - [[Changes/Gemini CLI/2025-08-05-2-mobile-and-desktop-changes-in-v0-1-17|2 Mobile and Desktop changes in v0.1.17]] · Mobile and Desktop
+- [[Changes/Gemini CLI/2025-08-05-20-model-support-changes-in-v0-1-17|20 other changes in v0.1.17]] · Other changes
+- [[Changes/Gemini CLI/2025-08-05-3-context-window-changes-in-v0-1-17|3 other changes in v0.1.17]] · Other changes
 - [[Changes/Gemini CLI/2025-08-05-102-other-changes-in-v0-1-17|102 other changes in v0.1.17]] · Other changes
 <!-- chronolog:end -->
 
@@ -193,7 +195,7 @@ Source: https://github.com/google-gemini/gemini-cli/releases/tag/v0.1.17
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

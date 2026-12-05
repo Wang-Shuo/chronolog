@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: a1b4dcf62c39a82dc4f60a75ccaf1e4f05b2e7dadf0a388b8bd62763b157208b
+machine_hash: 88c23344137252dd209a1fe96a0bf57cec0732e68ac8fd92139140441633df87
 product: google-antigravity
 product_name: Google Antigravity
 record:
@@ -62,6 +62,8 @@ type: change
 # In the full-screen viewer, the comma and period keys now step a video back…
 
 **Google Antigravity** · 2026-10-15 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://antigravity.google/releases?tab=hub&version=2.24.0) · from [[Releases/Google Antigravity/google-antigravity-2026-10-15-rel-hub-2-24-0-5fa4845f|HUB v2.24.0 — Redesigned side panel, /compact, and model choice for automations]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -94,7 +96,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

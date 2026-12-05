@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 096830dd883727e4ec95a9fb21c1facf20ca3469ea05db1b07a5025c17b92644
+machine_hash: c0f76cf4c15b82f1b1cb42b256732ee9e9f815b58db0abf3550df6215baf5e7a
 product: gemini-cli
 product_name: Gemini CLI
 record:
@@ -73,8 +73,8 @@ record:
   title: 14 Apps and Integrations changes in v0.8.0
   type: change
 related_changes:
+- '[[Changes/ElevenLabs/2025-10-07-javascript-sdk|JavaScript SDK]]'
 - '[[Changes/ElevenLabs/2025-10-07-python-sdk|Python SDK]]'
-- '[[Changes/ElevenLabs/2025-10-07-sdk-releases|SDK Releases]]'
 - '[[Changes/ElevenLabs/2025-10-07-mcp-server|MCP Server]]'
 source_release: '[[Releases/Gemini CLI/gemini-cli-2025-10-07-v0-8-0-github-252858757-2ecdc728|gemini-cli-2025-10-07-v0-8-0-github-252858757-2ecdc728]]'
 source_type: github_releases
@@ -87,6 +87,8 @@ type: change
 # 14 Apps and Integrations changes in v0.8.0
 
 **Gemini CLI** · 2025-10-07 · [[Themes/apps-integrations|Apps and Integrations]] · Digest · [Official source](https://github.com/google-gemini/gemini-cli/releases/tag/v0.8.0) · from [[Releases/Gemini CLI/gemini-cli-2025-10-07-v0-8-0-github-252858757-2ecdc728|Release v0.8.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -149,7 +151,7 @@ Source: https://github.com/google-gemini/gemini-cli/releases/tag/v0.8.0
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

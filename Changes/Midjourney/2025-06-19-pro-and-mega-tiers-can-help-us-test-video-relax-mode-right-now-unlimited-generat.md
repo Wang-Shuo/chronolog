@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 0558494d3639d1aebc6fa0ed2da06bd9c779424aed820d74fb1d96ab67d421ae
+machine_hash: bfa5e40f5445eb67aff96659be9691544542f46ff5564944fadde4780fb08cfa
 product: midjourney
 product_name: Midjourney
 record:
@@ -44,8 +44,8 @@ record:
   title: Pro and Mega tiers can help us test "video relax mode" right now…
   type: change
 related_changes:
-- '[[Changes/Midjourney/2025-06-16-please-go-there-and-pick-which-video-you-like-better-midjourney-com-rank-real|Please
-  go there and pick which video you like better: midjourney.com/rank-real]]'
+- '[[Changes/Midjourney/2025-06-13-please-visit-midjourney-com-rank-video-and-help-us-rate-videos|Please
+  visit midjourney.com/rank-video and help us rate videos]]'
 - '[[Changes/Midjourney/2025-06-18-low-motion|Low motion]]'
 - '[[Changes/Midjourney/2025-06-18-high-motion|High motion]]'
 source_release: '[[Releases/Midjourney/midjourney-2025-06-19-https-updates-midjourney-com-best-ways-to-create-more-videos-c3811d2a|midjourney-2025-06-19-https-updates-midjourney-com-best-ways-to-create-more-videos-c3811d2a]]'
@@ -59,6 +59,8 @@ type: change
 # Pro and Mega tiers can help us test "video relax mode" right now…
 
 **Midjourney** · 2025-06-19 · [[Themes/multimodal|Multimodal Input]] · [Official source](https://updates.midjourney.com/best-ways-to-create-more-videos/) · from [[Releases/Midjourney/midjourney-2025-06-19-https-updates-midjourney-com-best-ways-to-create-more-videos-c3811d2a|Best ways to create more videos]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -84,7 +86,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

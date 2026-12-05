@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 33e25ec4412b770be184fe48aa05e449c625c65f894c1ab274743638c9c4414d
+machine_hash: f3879ea1b2c2d4fc4f2d85fd0f988b0f7ac2923c14583de3022bd52a3d4940ea
 product: ollama
 product_name: Ollama
 record:
@@ -59,6 +59,8 @@ type: change
 # 2 Mobile and Desktop changes in v0.1.28
 
 **Ollama** · 2024-03-01 · [[Themes/mobile-desktop|Mobile and Desktop]] · Digest · [Official source](https://github.com/ollama/ollama/releases/tag/v0.1.28) · from [[Releases/Ollama/ollama-2024-03-01-v0-1-28-github-144318153-27e5c7be|v0.1.28]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -88,7 +90,7 @@ Source: https://github.com/ollama/ollama/releases/tag/v0.1.28
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

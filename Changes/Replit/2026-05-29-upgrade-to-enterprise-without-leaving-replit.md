@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: ec6fb450fccb59b38926f82821731e251105c410811489b21dd86e0a817b3acc
+machine_hash: a236e19343cc5d761dc3d5dd2ab36d822a835a59631cb82dd0d1d689cf9bd15e
 product: replit
 product_name: Replit
 record:
@@ -50,10 +50,10 @@ record:
   title: Upgrade to Enterprise without leaving Replit
   type: change
 related_changes:
+- '[[Changes/Devin/2026-05-22-pr-review-status-api|PR Review Status API]]'
 - '[[Changes/Codex CLI/2026-05-26-23736-add-new-enterprise-requirement-gate-adams-oai|♯23736
   Add new enterprise requirement gate @adams-oai]]'
 - '[[Changes/Gamma/2026-05-29-api-delete-is-here|API delete is here]]'
-- '[[Changes/Replit/2026-05-29-teams-and-enterprise|Teams and Enterprise]]'
 source_release: '[[Releases/Replit/replit-2026-05-29-2026-05-29-e3cfe151|replit-2026-05-29-2026-05-29-e3cfe151]]'
 source_type: replit_changelog
 theme: enterprise-admin
@@ -65,6 +65,8 @@ type: change
 # Upgrade to Enterprise without leaving Replit
 
 **Replit** · 2026-05-29 · [[Themes/enterprise-admin|Enterprise and Administration]] · Launch · [Official source](https://docs.replit.com/updates/2026/05/29/changelog) · from [[Releases/Replit/replit-2026-05-29-2026-05-29-e3cfe151|Replit updates — 2026-05-29]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -76,8 +78,6 @@ type: change
 <!-- chronolog:begin region="context" -->
 ## Also in this release
 
-- [[Changes/Replit/2026-05-29-teams-and-enterprise|Teams and Enterprise]] · Enterprise and Administration
-- [[Changes/Replit/2026-05-29-agent|Agent]] · Agent Mode
 - [[Changes/Replit/2026-05-29-agent-can-generate-music-sound-effects-and-speech|Agent can generate music, sound effects, and speech]] · Agent Mode
 - [[Changes/Replit/2026-05-29-generate-media-right-on-canvas|Generate media right on Canvas]] · Files and Data
 - [[Changes/Replit/2026-05-29-billing|Billing]] · Pricing Model
@@ -95,7 +95,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
+- Earliest classified record in the tracked set (unreviewed): 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

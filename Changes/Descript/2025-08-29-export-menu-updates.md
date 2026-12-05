@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: a0615cfbe1b87af6607b3bd9164a27a4c63f49b9ae186ba6b851a9b119233d0b
+machine_hash: 6b834af2b88f94fea4bcafba78096419e5c83beab384a29a12081d3e41c54316
 product: descript
 product_name: Descript
 record:
@@ -64,6 +64,8 @@ type: change
 # Export menu updates
 
 **Descript** · 2025-08-29 · [[Themes/interface-experience|Interface Experience]] · Launch · [Official source](https://feedback.descript.com/changelog/release-roundupaugust-29th-2025) · from [[Releases/Descript/descript-2025-08-29-68b1e395b74af4d306806f9e-cb74db75|Release roundup—August 29th, 2025]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -81,7 +83,7 @@ type: change
 - [[Changes/Descript/2025-08-29-how-to-access-eleven-labs-v3|How to access Eleven Labs V3]] · Model Support
 - [[Changes/Descript/2025-08-29-what-s-new|What’s new?]] · Editor Experience
 - [[Changes/Descript/2025-08-29-what-is-optimize-file-size|What is "Optimize File Size"?]] · Video Generation
-- [[Changes/Descript/2025-08-29-new-in-ai-speakers-eleven-labs-v3|New in AI Speakers—Eleven Labs V3]] · Model Support
+- [[Changes/Descript/2025-08-29-new-in-ai-speakers-eleven-labs-v3|New in AI Speakers—Eleven Labs V3]] · Voice and Audio
 - [[Changes/Descript/2025-08-29-5-other-changes-in-release-roundup-august-29th-2025|5 other changes in Release roundup—August 29th, 2025]] · Other changes
 <!-- chronolog:end -->
 
@@ -95,7 +97,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

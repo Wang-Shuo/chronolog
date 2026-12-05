@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: c31082e0201c6c69816bb989be6302d0be1337c12ea0ab7e545138dff9951b5e
+machine_hash: 163b8079c747755a52b412e0a4c4ea8343497e04671d17cf60eea1f5b466c66a
 product: opencode
 product_name: OpenCode
 record:
@@ -59,6 +59,8 @@ type: change
 # 2 Context Window changes in v1.1.32
 
 **OpenCode** · 2026-01-22 · [[Themes/context-window|Context Window]] · Digest · [Official source](https://opencode.ai/changelog/v1.1.32) · from [[Releases/OpenCode/opencode-2026-01-22-v1-1-32-ecba0b0f|v1.1.32]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -94,7 +96,7 @@ Source: https://opencode.ai/changelog/v1.1.32
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

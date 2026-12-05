@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: b30250d8ee5e5c9eb86547f5583d6fa9ea043c31f269bc4eec9e1d21bb0df3f6
+machine_hash: 5cb7fc15d717721562d7f95ccba86061da9fd6a3ffa09e605f02a45167388594
 product: github-copilot-cli
 product_name: GitHub Copilot CLI
 record:
@@ -46,10 +46,12 @@ record:
   title: 3 Apps and Integrations changes in v1.0.79
   type: change
 related_changes:
+- '[[Changes/Google Antigravity/2026-08-07-2-apps-and-integrations-changes-in-hub-v2-6-0-faster-long-conversations|2
+  Apps and Integrations changes in HUB v2.6.0 — Faster long conversations…]]'
+- '[[Changes/Claude Code/2026-08-08-3-apps-and-integrations-changes-in-v2-1-225|3
+  Apps and Integrations changes in v2.1.225]]'
 - '[[Changes/Cline/2026-08-09-2-apps-and-integrations-changes-in-v4-1-7|2 Apps and
   Integrations changes in v4.1.7]]'
-- '[[Changes/ElevenLabs/2026-08-10-sdk-releases|SDK Releases]]'
-- '[[Changes/ElevenLabs/2026-08-10-mcp-server|MCP Server]]'
 source_release: '[[Releases/GitHub Copilot CLI/github-copilot-cli-2026-08-10-v1-0-79-github-368051224-d4fdfd9a|github-copilot-cli-2026-08-10-v1-0-79-github-368051224-d4fdfd9a]]'
 source_type: github_releases
 theme: apps-integrations
@@ -61,6 +63,8 @@ type: change
 # 3 Apps and Integrations changes in v1.0.79
 
 **GitHub Copilot CLI** · 2026-08-10 · [[Themes/apps-integrations|Apps and Integrations]] · Digest · [Official source](https://github.com/github/copilot-cli/releases/tag/v1.0.79) · from [[Releases/GitHub Copilot CLI/github-copilot-cli-2026-08-10-v1-0-79-github-368051224-d4fdfd9a|1.0.79]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -95,14 +99,14 @@ Source: https://github.com/github/copilot-cli/releases/tag/v1.0.79
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Apps and Integrations
 
-- Earlier: 2026-08-10 · ElevenLabs · [[Changes/ElevenLabs/2026-08-10-mcp-server|MCP Server]]
-- Later: 2026-08-10 · Lovable · [[Changes/Lovable/2026-08-10-agent-integrations-for-workspace-published-apps|Agent integrations for workspace-published apps]]
+- Earlier: 2026-08-09 · Cline · [[Changes/Cline/2026-08-09-2-apps-and-integrations-changes-in-v4-1-7|2 Apps and Integrations changes in v4.1.7]]
+- Later: 2026-08-10 · Lovable · [[Changes/Lovable/2026-08-10-connect-mcp-servers-from-a-registry|Connect MCP servers from a registry]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

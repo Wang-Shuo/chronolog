@@ -1,0 +1,8 @@
+{
+  "stage": "archive-import",
+  "complete": false,
+  "error": "ModuleNotFoundError: No module named feedparser",
+  "cause": "MLX experiment environment does not include the production feed parser; archive helper imported operations.code_snapshot through its optional collection dependencies",
+  "experiment_outputs_changed": false,
+  "production_files_changed": false
+}

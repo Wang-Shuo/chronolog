@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: pricing
-machine_hash: 5de6c127455e47bd29afb5d06ab06d0caaada4b92204470895195e026e45b179
+machine_hash: c059d4ec5a64b2b41dce49e68872674da9adcabf13fae2885e209e512d657950
 product: lovable
 product_name: Lovable
 record:
@@ -58,6 +58,8 @@ type: change
 # Best website design, \$3K cash winner
 
 **Lovable** · 2025-03-14 · [[Themes/pricing-model|Pricing Model]] · Pricing · [Official source](https://docs.lovable.dev/changelog) · from [[Releases/Lovable/lovable-2025-03-14-2025-03-14-667c20db|Lovable updates — 2025-03-14]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -83,7 +85,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

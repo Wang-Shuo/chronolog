@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: ba33ef1f5eaf4034bd908ea0adabc75bde7e03891451caf0f477da3fd602824f
+machine_hash: 85dffab72db46f5a0ce8146adbcb84a97eff294bff8edf58340bc1f500c49508
 product: elevenlabs
 product_name: ElevenLabs
 record:
@@ -52,9 +52,10 @@ record:
   title: ElevenCreative Studio
   type: change
 related_changes:
-- '[[Changes/Descript/2025-02-04-for-enterprise-users|For Enterprise users]]'
-- '[[Changes/Descript/2025-02-11-exclusive-to-business-and-enterprise-users-improved-custom-ai-speakers|Exclusive
-  to Business and Enterprise users — improved custom AI speakers]]'
+- '[[Changes/Devin/2025-01-16-introducing-devin-enterprise-accounts|Introducing Devin
+  enterprise accounts]]'
+- "[[Changes/Open WebUI/2025-01-22-chat-controls-permissions-admins-can-now-disable-chat-controls-access-for-users|\U0001F512
+  Chat Controls Permissions]]"
 - '[[Changes/Descript/2025-02-11-translated-dubbing-and-captions-support-for-chinese-japanese-and-korean|Translated
   dubbing and captions support for Chinese, Japanese and Korean]]'
 source_release: '[[Releases/ElevenLabs/elevenlabs-2025-03-17-2025-03-17-a3ab66ac|elevenlabs-2025-03-17-2025-03-17-a3ab66ac]]'
@@ -68,6 +69,8 @@ type: change
 # ElevenCreative Studio
 
 **ElevenLabs** · 2025-03-17 · [[Themes/enterprise-admin|Enterprise and Administration]] · Launch · [Official source](https://elevenlabs.io/docs/changelog/2025/3/17) · from [[Releases/ElevenLabs/elevenlabs-2025-03-17-2025-03-17-a3ab66ac|ElevenLabs updates — 2025-03-17]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -101,7 +104,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
+- Earliest classified record in the tracked set (unreviewed): 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

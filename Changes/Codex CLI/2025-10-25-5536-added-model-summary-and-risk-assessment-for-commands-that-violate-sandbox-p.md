@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: d68e1b9358fc8fbf647dc77a070b1d0dd48a7744650a91b62ec35a882a4cd2a0
+machine_hash: 1e6b68c23f9970a3228a1f332f651194a6eae600c753f171d357cef1f33d8475
 product: codex-cli
 product_name: Codex CLI
 record:
@@ -65,6 +65,8 @@ type: change
 # #5536 — Added model summary and risk assessment for commands that violate sandbox policy
 
 **Codex CLI** · 2025-10-25 · [[Themes/safety-privacy|Safety and Privacy]] · [Official source](https://github.com/openai/codex/releases/tag/rust-v0.50.0) · from [[Releases/Codex CLI/codex-cli-2025-10-25-rust-v0-50-0-github-257258103-01bc610d|0.50.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -91,7 +93,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

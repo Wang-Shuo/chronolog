@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 9bd3927b6d3b29236df080771e5e496ae2da5f39b300415aa42559cdd71ed267
+machine_hash: bddc0ef215252f84e19c9f28a8d1f40f8a99f9b8e4901eb33f58e4a5983c518a
 product: raycast
 product_name: Raycast
 record:
@@ -71,6 +71,8 @@ type: change
 # GPT-4 subscription : added an option to cancel a subscription on the account settings page
 
 **Raycast** · 2023-08-09 · [[Themes/model-support|Model Support]] · [Official source](https://www.raycast.com/changelog/macos-v1/1-57-0) · from [[Releases/Raycast/raycast-2023-08-09-macos-v1-1-57-0-596da490|Raycast macos-v1 1.57.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -83,7 +85,7 @@ type: change
 ## Also in this release
 
 - [[Changes/Raycast/2023-08-09-ai-continue-your-translate-command-translations-in-the-ai-chat-to-add-more-conte|AI : Continue your “Translate” command translations in the AI Chat to add more context]] · Context Window
-- [[Changes/Raycast/2023-08-09-root-search-improved-app-running-indicator-to-properly-differentiate-between-app|Root Search : Improved app running indicator to properly differentiate between apps…]] · Apps and Integrations
+- [[Changes/Raycast/2023-08-09-root-search-improved-app-running-indicator-to-properly-differentiate-between-app|Root Search : Improved app running indicator to properly differentiate between apps…]] · Interface Experience
 - [[Changes/Raycast/2023-08-09-5-other-changes-in-raycast-macos-v1-1-57-0|5 other changes in Raycast macos-v1 1.57.0]] · Other changes
 <!-- chronolog:end -->
 
@@ -97,7 +99,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

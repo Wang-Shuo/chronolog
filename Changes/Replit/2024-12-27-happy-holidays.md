@@ -6,7 +6,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 7bb882b1c4b428c3872677880bc75481c5c29d4d1339c94a1eb2fc1945610d08
+machine_hash: 1455e3a349b464b9b939fcf030045aa1d7e8b60bcf6261e81efa834de7f0efb8
 product: replit
 product_name: Replit
 record:
@@ -53,10 +53,10 @@ type: change
 <!-- chronolog:begin region="context" -->
 ## Also in this release
 
-- [[Changes/Replit/2024-12-27-build-notifications|Build notifications]] · Voice and Audio
+- [[Changes/Replit/2024-12-27-build-notifications|Build notifications]] · Interface Experience
 - [[Changes/Replit/2024-12-27-integrations|Integrations]] · Apps and Integrations
 - [[Changes/Replit/2024-12-27-agent-improvements|Agent improvements]] · Agent Mode
-- [[Changes/Replit/2024-12-27-replit-teams-updates|Replit Teams updates]] · Collaboration
+- [[Changes/Replit/2024-12-27-replit-teams-updates|Replit Teams updates]] · Mobile and Desktop
 - [[Changes/Replit/2024-12-27-database-polish|Database polish]] · Agent Mode
 - [[Changes/Replit/2024-12-27-teams-and-enterprise|Teams and Enterprise]] · Enterprise and Administration
 <!-- chronolog:end -->

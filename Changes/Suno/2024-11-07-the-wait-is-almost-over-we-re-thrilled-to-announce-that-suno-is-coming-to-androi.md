@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: d7459c7cce13ed9c7aab2febe62267202438443c7c828cebfc32bbf5a88a3b42
+machine_hash: 58d46d9208ff5eab75d130b3cb9e1e7899b217f104fbeda0ed208db5abffd10f
 product: suno
 product_name: Suno
 record:
@@ -64,6 +64,8 @@ type: change
 # Suno on Android is finally open to pre-registration!
 
 **Suno** · 2024-11-07 · [[Themes/mobile-desktop|Mobile and Desktop]] · [Official source](https://suno.com/release-notes/suno-on-android-is-finally-open-to-pre-registration) · from [[Releases/Suno/suno-2024-11-07-e-suno-on-android-is-finally-open-to-pre-registration-c16e242c|Suno on Android is finally open to pre-registration! 🎉]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -88,7 +90,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

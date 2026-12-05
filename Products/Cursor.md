@@ -13,7 +13,7 @@ created: '2023-03-14'
 date: '2026-10-20'
 description: AI code editor built on a fork of VSCodium, with local and cloud coding
   agents, tracked through the official Cursor changelog.
-machine_hash: 59c8ec166f33f896c238a4a4716a7db16d6128be1e840fe331f04e9f82a7c70c
+machine_hash: 2309beab21e6327bb1640e03559337caee3bbe71b81d6f727d6d807f51ddc046
 modified: '2026-10-20'
 product: cursor
 product_name: Cursor
@@ -25,11 +25,11 @@ top_themes:
 - agent-mode
 - editor-experience
 - developer-workflow
-- apps-integrations
 - interface-experience
+- apps-integrations
 - reliability-performance
-- context-window
 - model-support
+- context-window
 - safety-privacy
 - collaboration
 - enterprise-admin
@@ -39,8 +39,8 @@ top_themes:
 - mobile-desktop
 - projects-workspaces
 - search-browsing
-- voice
 - file-data
+- voice
 - memory
 - multimodal
 - image-generation
@@ -134,15 +134,15 @@ Representative releases:
 
 ## Themes
 <!-- chronolog:begin region="themes" -->
-- [[Themes/agent-mode|Agent Mode]] · 144 cards · ████████████
+- [[Themes/agent-mode|Agent Mode]] · 145 cards · ████████████
 - [[Themes/editor-experience|Editor Experience]] · 97 cards · ████████
 - [[Themes/developer-workflow|Developer Workflow]] · 74 cards · ██████
+- [[Themes/interface-experience|Interface Experience]] · 72 cards · ██████
 - [[Themes/apps-integrations|Apps and Integrations]] · 71 cards · ██████
-- [[Themes/interface-experience|Interface Experience]] · 69 cards · ██████
 - [[Themes/reliability-performance|Reliability and Performance]] · 64 cards · █████
-- [[Themes/context-window|Context Window]] · 52 cards · ████
-- [[Themes/model-support|Model Support]] · 48 cards · ████
-- Other changes · 41 cards
+- [[Themes/model-support|Model Support]] · 49 cards · ████
+- [[Themes/context-window|Context Window]] · 47 cards · ████
+- Other changes · 44 cards
 <!-- chronolog:end -->
 
 ## Recent releases
@@ -446,7 +446,7 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2026-10-16 · Agent Mode: [[Changes/Cursor/2026-10-16-canvases-from-cloud-agents|Canvases from cloud agents]]
 - 2026-10-16 · Reliability and Performance: [[Changes/Cursor/2026-10-16-larger-faster-environments|Larger, faster environments]]
 - 2026-10-16 · Agent Mode: [[Changes/Cursor/2026-10-16-environments-api|Environments API]]
-- 2026-10-13 · Apps and Integrations: [[Changes/Cursor/2026-10-13-apps-for-your-stack|Apps for your stack]]
+- 2026-10-13 · Safety and Privacy: [[Changes/Cursor/2026-10-13-apps-for-your-stack|Apps for your stack]]
 - 2026-10-13 · Safety and Privacy: [[Changes/Cursor/2026-10-13-origin-now-integrates-with-over-20-apps-for-deployments-ci-code-review-security-99509e|Origin now integrates with over 20 apps for deployments, CI, code review, security…]]
 - 2026-10-13 · Other changes: [[Changes/Cursor/2026-10-13-want-to-build-an-origin-app-start-with-the-publishing-guide-and-the-origin-api-r|Want to build an Origin app?]]
 - 2026-10-13 · Apps and Integrations: [[Changes/Cursor/2026-10-13-2-apps-and-integrations-changes-in-origin-app-marketplace|2 Apps and Integrations changes in Origin App Marketplace]]
@@ -461,7 +461,7 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2026-09-23 · Agent Mode: [[Changes/Cursor/2026-09-23-when-rollouts-detects-a-regression-it-names-the-change-it-suspects-and-notifies|When Rollouts detects a regression, it names the change it suspects and notifies…]]
 - 2026-09-23 · Safety and Privacy: [[Changes/Cursor/2026-09-23-findings|Findings]]
 - 2026-09-23 · Safety and Privacy: [[Changes/Cursor/2026-09-23-security-review|Security Review]]
-- 2026-09-23 · Collaboration: [[Changes/Cursor/2026-09-23-team-rules|Team rules]]
+- 2026-09-23 · Safety and Privacy: [[Changes/Cursor/2026-09-23-team-rules|Team rules]]
 - 2026-09-23 · Safety and Privacy: [[Changes/Cursor/2026-09-23-today-we-re-launching-two-cursor-bots-for-the-last-mile-of-shipping-code-rollout-af394f|Cursor launches two Cursor bots for the last mile of shipping code]]
 - 2026-09-23 · Developer Workflow: [[Changes/Cursor/2026-09-23-rollouts|Rollouts]]
 - 2026-09-23 · Safety and Privacy: [[Changes/Cursor/2026-09-23-2-safety-and-privacy-changes-in-rollouts-and-security-review|2 Safety and Privacy changes in Rollouts and Security Review]]
@@ -526,14 +526,14 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2026-07-10 · Context Window: [[Changes/Cursor/2026-07-10-side-chats|Side chats]]
 - 2026-06-30 · Collaboration: [[Changes/Cursor/2026-06-30-we-ve-expanded-team-marketplaces-to-support-team-mcps-and-organization-groups|Cursor expands team marketplaces to support Team MCPs and organization groups]]
 - 2026-06-30 · Collaboration: [[Changes/Cursor/2026-06-30-marketplace-access-by-organization-group-a2cf9b|Marketplace access by organization group]]
-- 2026-06-30 · Collaboration: [[Changes/Cursor/2026-06-30-team-mcps-in-team-marketplaces-27f9ef|Team MCPs in team marketplaces]]
+- 2026-06-30 · Apps and Integrations: [[Changes/Cursor/2026-06-30-team-mcps-in-team-marketplaces-27f9ef|Team MCPs in team marketplaces]]
 - 2026-06-29 · Agent Mode: [[Changes/Cursor/2026-06-29-cursor-for-ios-is-now-available-in-public-beta-on-all-paid-plans-launch-and-mana|Cursor for iOS is now available in public beta on all paid plans]]
 - 2026-06-29 · Agent Mode: [[Changes/Cursor/2026-06-29-live-activities-and-push-notifications|Live Activities and push notifications]]
 - 2026-06-29 · Agent Mode: [[Changes/Cursor/2026-06-29-remote-control-3ec330|Remote Control]]
 - 2026-06-29 · Agent Mode: [[Changes/Cursor/2026-06-29-cloud-agents-on-mobile-1bc371|Cloud agents on mobile]]
 - 2026-06-22 · Apps and Integrations: [[Changes/Cursor/2026-06-22-plugin-canvases|Plugin canvases]]
 - 2026-06-22 · Apps and Integrations: [[Changes/Cursor/2026-06-22-marketplace-leaderboard-654084|Marketplace leaderboard]]
-- 2026-06-22 · Collaboration: [[Changes/Cursor/2026-06-22-new-team-marketplaces|New Team Marketplaces]]
+- 2026-06-22 · Apps and Integrations: [[Changes/Cursor/2026-06-22-new-team-marketplaces|New Team Marketplaces]]
 - 2026-06-22 · Apps and Integrations: [[Changes/Cursor/2026-06-22-plugins-skills-and-mcps-let-you-customize-cursor-for-your-workflows-the-new-cust-241c4b|Plugins, skills, and MCPs let you customize Cursor for your workflows]]
 - 2026-06-18 · Memory and Personalization: [[Changes/Cursor/2026-06-18-you-can-now-delete-memory-files-in-the-ui-or-prompt-your-automation-to-delete-ou|Delete memory files in the UI, or prompt your automation to delete outdated memories…]]
 - 2026-06-18 · Automation and Scheduling: [[Changes/Cursor/2026-06-18-2-automation-and-scheduling-changes-in-06-18-26|2 Automation and Scheduling changes in 06.18.26]]
@@ -572,7 +572,7 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2026-06-04 · Reliability and Performance: [[Changes/Cursor/2026-06-04-reliability-performance-and-platform-improvements|Reliability, performance, and platform improvements]]
 - 2026-06-04 · Mobile and Desktop: [[Changes/Cursor/2026-06-04-bundled-ripgrep-local-shell-runs-use-the-bundled-platform-rg-binary-without-modi|Bundled ripgrep: Local shell runs use the bundled platform rg binary without…]]
 - 2026-06-04 · Safety and Privacy: [[Changes/Cursor/2026-06-04-custom-tools-056918|Custom tools]]
-- 2026-06-03 · Collaboration: [[Changes/Cursor/2026-06-03-teams|Teams]]
+- 2026-06-03 · Safety and Privacy: [[Changes/Cursor/2026-06-03-teams|Teams]]
 - 2026-06-03 · Safety and Privacy: [[Changes/Cursor/2026-06-03-enterprise-customers-can-now-manage-multiple-cursor-teams-from-one-place-with-di|Enterprise customers can now manage multiple Cursor teams from one place…]]
 - 2026-06-03 · Collaboration: [[Changes/Cursor/2026-06-03-groups-are-a-lightweight-collection-of-users-that-can-sit-across-or-within-teams|Groups]]
 - 2026-06-03 · Collaboration: [[Changes/Cursor/2026-06-03-3-collaboration-changes-in-organizations-for-cursor-enterprise|3 Collaboration changes in Organizations for Cursor Enterprise]]
@@ -749,7 +749,7 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2026-01-22 · Interface Experience: [[Changes/Cursor/2026-01-22-2-interface-experience-changes-in-2-4|2 Interface Experience changes in 2.4]]
 - 2026-01-22 · Agent Mode: [[Changes/Cursor/2026-01-22-subagents|Subagents]]
 - 2026-01-22 · Agent Mode: [[Changes/Cursor/2026-01-22-agents-are-solving-increasingly-complex-long-running-tasks-across-your-codebase|Agents are solving increasingly complex, long-running tasks across your codebase]]
-- 2026-01-22 · Mobile and Desktop: [[Changes/Cursor/2026-01-22-windows-notifications-now-have-accept-reject-buttons-like-macos|Windows notifications now have accept/reject buttons like MacOS]]
+- 2026-01-22 · Interface Experience: [[Changes/Cursor/2026-01-22-windows-notifications-now-have-accept-reject-buttons-like-macos|Windows notifications now have accept/reject buttons like MacOS]]
 - 2026-01-22 · Agent Mode: [[Changes/Cursor/2026-01-22-4-agent-mode-changes-in-2-4|4 Agent Mode changes in 2.4]]
 - 2026-01-22 · Account and Access: [[Changes/Cursor/2026-01-22-browser-can-now-request-local-network-permissions-fixing-authentication-flows-wi|Browser can now request local network permissions, fixing authentication flows…]]
 - 2026-01-22 · Agent Mode: [[Changes/Cursor/2026-01-22-skills|Skills]]
@@ -812,7 +812,7 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2025-12-10 · Developer Workflow: [[Changes/Cursor/2025-12-10-debug-mode|Debug Mode]]
 - 2025-12-10 · Reliability and Performance: [[Changes/Cursor/2025-12-10-2-reliability-and-performance-changes-in-2-2|2 Reliability and Performance changes in 2.2]]
 - 2025-12-10 · Developer Workflow: [[Changes/Cursor/2025-12-10-ask-mode-can-use-a-read-only-terminal-to-get-better-answers-like-checking-git-co|Ask Mode can use a read-only terminal to get better answers, like checking git commits]]
-- 2025-11-21 · Context Window: [[Changes/Cursor/2025-11-21-rules-in-home-folder-cursor-rules-will-be-included-in-context|Rules in home folder (~/.cursor/rules) will be included in context]]
+- 2025-11-21 · Other changes: [[Changes/Cursor/2025-11-21-rules-in-home-folder-cursor-rules-will-be-included-in-context|Rules in home folder (~/.cursor/rules) will be included in context]]
 - 2025-11-21 · Other changes: [[Changes/Cursor/2025-11-21-4-other-changes-in-2-1|4 other changes in 2.1]]
 - 2025-11-21 · Agent Mode: [[Changes/Cursor/2025-11-21-2-agent-mode-changes-in-2-1|2 Agent Mode changes in 2.1]]
 - 2025-11-21 · Editor Experience: [[Changes/Cursor/2025-11-21-4-editor-experience-changes-in-2-1|4 Editor Experience changes in 2.1]]
@@ -822,7 +822,7 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2025-11-21 · Enterprise and Administration: [[Changes/Cursor/2025-11-21-3-enterprise-and-administration-changes-in-2-1|3 Enterprise and Administration changes in 2.1]]
 - 2025-10-29 · Enterprise and Administration: [[Changes/Cursor/2025-10-29-sandboxed-terminals-admin-controls|Sandboxed Terminals: Admin Controls]]
 - 2025-10-29 · Context Window: [[Changes/Cursor/2025-10-29-improved-prompt-ui|Improved Prompt UI]]
-- 2025-10-29 · Collaboration: [[Changes/Cursor/2025-10-29-team-commands|Team Commands]]
+- 2025-10-29 · Context Window: [[Changes/Cursor/2025-10-29-team-commands|Team Commands]]
 - 2025-10-29 · Agent Mode: [[Changes/Cursor/2025-10-29-multi-agents-bb4f56|Multi-Agents]]
 - 2025-10-29 · Enterprise and Administration: [[Changes/Cursor/2025-10-29-hooks-cloud-distribution|Hooks: Cloud Distribution]]
 - 2025-10-29 · Model Support: [[Changes/Cursor/2025-10-29-plan-mode-in-background|Plan Mode in Background]]
@@ -882,7 +882,7 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2025-08-21 · Editor Experience: [[Changes/Cursor/2025-08-21-tab-now-aware-of-full-notebook|Tab now aware of full notebook]]
 - 2025-08-21 · Agent Mode: [[Changes/Cursor/2025-08-21-you-can-now-start-background-agents-directly-from-linear-delegate-tasks-to-curso|Run Agents in Linear]]
 - 2025-08-21 · Apps and Integrations: [[Changes/Cursor/2025-08-21-cursor-now-supports-mcp-elicitation-a-new-feature-in-the-mcp-spec-that-allows-se|Support for MCP elicitation]]
-- 2025-08-06 · Context Window: [[Changes/Cursor/2025-08-06-admin-api-for-blocklists-block-specific-files-or-directories-from-being-indexed|Admin API for blocklists]]
+- 2025-08-06 · Other changes: [[Changes/Cursor/2025-08-06-admin-api-for-blocklists-block-specific-files-or-directories-from-being-indexed|Admin API for blocklists]]
 - 2025-08-06 · Collaboration: [[Changes/Cursor/2025-08-06-ai-code-tracking-api-get-commit-level-visibility-into-ai-usage-and-accepted-chan|AI code tracking API]]
 - 2025-08-06 · Reliability and Performance: [[Changes/Cursor/2025-08-06-1-4-5-improved-performance|1.4.5: Improved performance]]
 - 2025-08-06 · Agent Mode: [[Changes/Cursor/2025-08-06-sending-messages-while-cursor-is-working-now-does-a-better-job-of-steering-the-a|More Agent steerability]]
@@ -909,7 +909,7 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2025-07-03 · Agent Mode: [[Changes/Cursor/2025-07-03-2-agent-mode-changes-in-1-2|2 Agent Mode changes in 1.2]]
 - 2025-07-03 · Model Support: [[Changes/Cursor/2025-07-03-improved-embeddings-for-semantic-search|Improved embeddings for semantic search]]
 - 2025-07-03 · Reliability and Performance: [[Changes/Cursor/2025-07-03-4-reliability-and-performance-changes-in-1-2|4 Reliability and Performance changes in 1.2]]
-- 2025-07-03 · Agent Mode: [[Changes/Cursor/2025-07-03-you-can-now-queue-follow-up-messages-for-agent-once-it-s-done-with-current-task|Queued messages]]
+- 2025-07-03 · Interface Experience: [[Changes/Cursor/2025-07-03-you-can-now-queue-follow-up-messages-for-agent-once-it-s-done-with-current-task|Queued messages]]
 - 2025-07-03 · Apps and Integrations: [[Changes/Cursor/2025-07-03-2-apps-and-integrations-changes-in-1-2|2 Apps and Integrations changes in 1.2]]
 - 2025-07-03 · Agent Mode: [[Changes/Cursor/2025-07-03-agent-to-dos-3ffa24|Agent To-dos]]
 - 2025-07-03 · Reliability and Performance: [[Changes/Cursor/2025-07-03-faster-tab|Faster Tab]]
@@ -922,7 +922,7 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2025-06-12 · Agent Mode: [[Changes/Cursor/2025-06-12-improved-background-agent-reliability|Improved Background Agent reliability]]
 - 2025-06-12 · Apps and Integrations: [[Changes/Cursor/2025-06-12-agents-understand-context-6b73fc|Agents understand context]]
 - 2025-06-12 · Model Support: [[Changes/Cursor/2025-06-12-once-connected-try-it-in-any-channel-with-cursor-and-write-a-prompt-use-the-comm|Once connected, try it in any channel with @Cursor and write a prompt]]
-- 2025-06-12 · Collaboration: [[Changes/Cursor/2025-06-12-use-cursor-where-your-team-works-3e7ca8|Use Cursor where your team works]]
+- 2025-06-12 · Agent Mode: [[Changes/Cursor/2025-06-12-use-cursor-where-your-team-works-3e7ca8|Use Cursor where your team works]]
 - 2025-06-12 · Agent Mode: [[Changes/Cursor/2025-06-12-you-can-now-launch-background-agents-directly-from-slack-by-mentioning-cursor-ag|Launch Background Agents directly from Slack by mentioning @Cursor]]
 - 2025-06-04 · Account and Access: [[Changes/Cursor/2025-06-04-mcp-one-click-install-and-oauth-support|MCP one-click install and OAuth support]]
 - 2025-06-04 · Reliability and Performance: [[Changes/Cursor/2025-06-04-faster-responses-with-parallel-tool-calls|Faster responses with parallel tool calls]]
@@ -948,7 +948,7 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2025-05-15 · Pricing Model: [[Changes/Cursor/2025-05-15-simpler-unified-pricing-6a915c|Simpler, unified pricing]]
 - 2025-05-15 · Agent Mode: [[Changes/Cursor/2025-05-15-fast-edits-for-long-files-with-agent|Fast edits for long files with Agent]]
 - 2025-05-15 · Editor Experience: [[Changes/Cursor/2025-05-15-new-tab-model|New Tab model]]
-- 2025-04-15 · Context Window: [[Changes/Cursor/2025-04-15-project-structure-in-context-beta|Project structure in context (Beta)]]
+- 2025-04-15 · Interface Experience: [[Changes/Cursor/2025-04-15-project-structure-in-context-beta|Project structure in context (Beta)]]
 - 2025-04-15 · Apps and Integrations: [[Changes/Cursor/2025-04-15-images-in-mcp|Images in MCP]]
 - 2025-04-15 · Interface Experience: [[Changes/Cursor/2025-04-15-chat-history-has-moved-into-the-command-palette-you-can-access-it-from-the-show|More accessible history]]
 - 2025-04-15 · Model Support: [[Changes/Cursor/2025-04-15-new-models|New models]]
@@ -988,7 +988,7 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2025-02-19 · Agent Mode: [[Changes/Cursor/2025-02-19-agent-tool-limit-upon-reaching-the-25-tool-call-limit-you-can-press-continue-to|Agent tool limit]]
 - 2025-02-19 · Agent Mode: [[Changes/Cursor/2025-02-19-agent-is-ready-agent-is-now-the-default-mode-bringing-a-more-powerful-and-unifie|Agent is ready: Agent is now the default mode, bringing a more powerful and unified…]]
 - 2025-02-19 · Editor Experience: [[Changes/Cursor/2025-02-19-tab-rebinding-tab-suggestions-can-now-be-rebound-to-a-different-keybinding-using|Tab rebinding: Tab suggestions can now be rebound to a different keybinding using…]]
-- 2025-02-19 · Context Window: [[Changes/Cursor/2025-02-19-ui-refresh-phase-one-of-a-fresh-coat-of-paint-with-new-default-cursor-themes-des|UI refresh: Phase one of a fresh coat of paint with new default Cursor themes…]]
+- 2025-02-19 · Agent Mode: [[Changes/Cursor/2025-02-19-ui-refresh-phase-one-of-a-fresh-coat-of-paint-with-new-default-cursor-themes-des|UI refresh: Phase one of a fresh coat of paint with new default Cursor themes…]]
 - 2025-02-19 · Memory and Personalization: [[Changes/Cursor/2025-02-19-0-46-9-memory-and-performances-fixes-composer-chat-remembers-your-last-mode-sele|0.46.9: Memory and performances fixes, composer/chat remembers your last mode…]]
 - 2025-02-19 · Editor Experience: [[Changes/Cursor/2025-02-19-ignore-files-cursorignore-now-blocks-files-from-being-added-in-chat-or-sent-up-f|Ignore files: .cursorignore now blocks files from being added in chat or sent up…]]
 - 2025-02-19 · Apps and Integrations: [[Changes/Cursor/2025-02-19-2-apps-and-integrations-changes-in-0-46-x|2 Apps and Integrations changes in 0.46.x]]
@@ -1017,7 +1017,7 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2024-10-09 · Projects and Workspaces: [[Changes/Cursor/2024-10-09-composer-history-lets-you-access-previous-composer-sessions-after-restart-you-ca|Composer history lets you access previous composer sessions after restart]]
 - 2024-10-09 · Developer Workflow: [[Changes/Cursor/2024-10-09-using-cursor-with-wsl-should-now-be-more-stable|Using cursor . with WSL should now be more stable]]
 - 2024-10-09 · Developer Workflow: [[Changes/Cursor/2024-10-09-we-have-made-slight-improvements-to-debug-with-ai-and-added-back-lint-errors-in|We have made slight improvements to Debug with AI and added back @Lint Errors in Chat]]
-- 2024-10-09 · Context Window: [[Changes/Cursor/2024-10-09-composer-now-only-applies-files-that-are-in-context-to-prevent-hallucinations|Composer now only applies files that are in context to prevent hallucinations]]
+- 2024-10-09 · Other changes: [[Changes/Cursor/2024-10-09-composer-now-only-applies-files-that-are-in-context-to-prevent-hallucinations|Composer now only applies files that are in context to prevent hallucinations]]
 - 2024-09-17 · Developer Workflow: [[Changes/Cursor/2024-09-17-we-ve-added-support-for-using-cursor-on-macs-over-remote-ssh|Cursor adds support for using Cursor on Macs over Remote SSH]]
 - 2024-09-17 · Safety and Privacy: [[Changes/Cursor/2024-09-17-this-update-fixes-the-following-security-issue-cve-2024-45599|This update fixes the following security issue: CVE-2024-45599]]
 - 2024-09-17 · Reliability and Performance: [[Changes/Cursor/2024-09-17-composer-can-now-be-added-to-the-ai-pane-this-release-also-includes-many-stabili-7b4c37|Composer can now be added to the AI pane]]
@@ -1137,7 +1137,7 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2023-09-19 · Editor Experience: [[Changes/Cursor/2023-09-19-you-can-now-alternate-between-diffs-and-texts-responses-in-cmd-k-this-can-be-hel|Inline Chat]]
 - 2023-09-17 · Apps and Integrations: [[Changes/Cursor/2023-09-17-we-point-to-a-different-marketplace-for-downloading-extensions-and-use-a-fork-of|Cursor Python and Cursor Marketplace]]
 - 2023-09-11 · Apps and Integrations: [[Changes/Cursor/2023-09-11-we-serve-extensions-now-using-cursor-s-extension-marketplace|Cursor Marketplace]]
-- 2023-09-10 · Context Window: [[Changes/Cursor/2023-09-10-ask-a-question-about-an-edit-that-the-model-with-option-enter-or-bring-in-contex|Quick question and @chat in cmd+k]]
+- 2023-09-10 · Model Support: [[Changes/Cursor/2023-09-10-ask-a-question-about-an-edit-that-the-model-with-option-enter-or-bring-in-contex|Quick question and @chat in cmd+k]]
 - 2023-09-08 · Reliability and Performance: [[Changes/Cursor/2023-09-08-following-this-update-future-updates-should-come-as-staged-rollouts-this-will-me|Staged Rollouts]]
 - 2023-09-08 · Other changes: [[Changes/Cursor/2023-09-08-2-other-changes-in-0-10-0|2 other changes in 0.10.0]]
 - 2023-09-08 · Context Window: [[Changes/Cursor/2023-09-08-long-files-in-chat|Long files in chat]]
@@ -1192,7 +1192,7 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2023-07-10 · Agent Mode: [[Changes/Cursor/2023-07-10-this-nightly-build-comes-with-experimental-interface-agent-support|This nightly build comes with experimental interface agent support!]]
 - 2023-07-07 · Apps and Integrations: [[Changes/Cursor/2023-07-07-importing-vs-code-extensions-now-takes-into-account-enabled-disabled|Importing VS Code extensions now takes into account enabled/disabled]]
 - 2023-07-07 · Apps and Integrations: [[Changes/Cursor/2023-07-07-makes-it-clearer-which-docs-are-being-looked-at-by-the-ai-c07254|Makes it clearer which docs are being looked at by the AI]]
-- 2023-07-07 · Apps and Integrations: [[Changes/Cursor/2023-07-07-improved-the-add-new-doc-experience|Improved the "@Add new doc" experience]]
+- 2023-07-07 · Files and Data: [[Changes/Cursor/2023-07-07-improved-the-add-new-doc-experience|Improved the "@Add new doc" experience]]
 - 2023-07-07 · Editor Experience: [[Changes/Cursor/2023-07-07-cmd-k-should-work-better-for-long-diffs-greater-than-100-lines-of-code|Cmd-k should work better for long diffs (greater than 100 lines of code)]]
 - 2023-07-07 · Interface Experience: [[Changes/Cursor/2023-07-07-chat-edit-tooltip-blocks-less-code-3a1e6b|Chat/Edit tooltip blocks less code]]
 - 2023-07-07 · Interface Experience: [[Changes/Cursor/2023-07-07-better-symbol-keyboard-ergonomics|Better @ symbol keyboard ergonomics]]

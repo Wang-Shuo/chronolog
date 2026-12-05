@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: c7b11648b51f0f4ff0ed473e64d32efc3f9c0102bcf94872d3cac828ee2d747b
+machine_hash: 4d5977ebf6af4dac36522ab8ddd522073a2c6ca6ebb9f29da954cf9da2e4c3fc
 product: midjourney
 product_name: Midjourney
 record:
@@ -60,6 +60,8 @@ type: change
 # To make a looping video, use --loop in the prompt
 
 **Midjourney** · 2025-07-25 · [[Themes/automation-scheduling|Automation and Scheduling]] · [Official source](https://updates.midjourney.com/looping-and-end-frame-for-video-video-in-the-discord-bot/) · from [[Releases/Midjourney/midjourney-2025-07-25-https-updates-midjourney-com-looping-and-end-frame-for-video-vid-41d087fb|Looping and End Frame for Video + Video in the Discord Bot]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -81,13 +83,13 @@ type: change
 ## Nearby in Automation and Scheduling
 
 - Earlier: 2025-07-25 · Gemini CLI · [[Changes/Gemini CLI/2025-07-25-4-automation-and-scheduling-changes-in-v0-1-14|4 Automation and Scheduling changes in v0.1.14]]
-- Later: 2025-07-28 · Granola · [[Changes/Granola/2025-07-28-granola-is-now-connected-with-zapier-so-you-can-connect-your-notes-to-over-8-000|Your meeting notes, now connected with 8,000+ apps]]
+- Later: 2025-07-30 · Gemini CLI · [[Changes/Gemini CLI/2025-07-30-4-automation-and-scheduling-changes-in-v0-1-15|4 Automation and Scheduling changes in v0.1.15]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-change-gain-with-volume-automation|Change gain, with volume automation]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-change-gain-with-volume-automation|Change gain, with volume automation]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

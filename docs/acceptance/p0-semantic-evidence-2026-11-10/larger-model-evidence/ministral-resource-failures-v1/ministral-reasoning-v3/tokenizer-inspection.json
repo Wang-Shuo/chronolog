@@ -1,0 +1,162 @@
+{
+  "complete": true,
+  "inference_performed": false,
+  "metadata_only_while_download_may_be_running": true,
+  "tokenizer_class": "TokenizersBackend",
+  "eos_token_ids": [
+    2
+  ],
+  "native_thinking_start_ids": [
+    34
+  ],
+  "native_thinking_end_ids": [
+    35
+  ],
+  "tokenizer_config": {
+    "local_files_only": true,
+    "fix_mistral_regex": true
+  },
+  "hf_regex_matches_native_tekken": true,
+  "explicit_regex_fix_leaves_pretokenizer_unchanged": true,
+  "all_frozen_prompts_roundtrip_exactly": true,
+  "full_prompt_token_lengths": {
+    "probe": {
+      "count": 6,
+      "minimum": 3106,
+      "maximum": 3348,
+      "sum": 19184
+    },
+    "validation": {
+      "count": 133,
+      "minimum": 3069,
+      "maximum": 3348,
+      "sum": 414559
+    },
+    "development": {
+      "count": 90,
+      "minimum": 3063,
+      "maximum": 3595,
+      "sum": 281413
+    }
+  },
+  "full_prompt_tokens_sha256": {
+    "probe": "b467b1712193686cc6ecd410f96eef3c5078f97d8da42fc18a4634e0cad4021e",
+    "validation": "db7bdfa23dc38024d5c2f85b913a10d83cf9a1351266936a1d25f959e05e0337",
+    "development": "098bc2a1e9a8dd6db5b9b9aa146978ba7efd4a3dff356654fe30cb131ddbca65"
+  },
+  "category_tokens": {
+    "agent-mode": [
+      1065
+    ],
+    "context-window": [
+      1066
+    ],
+    "pricing-model": [
+      1067
+    ],
+    "model-support": [
+      1068
+    ],
+    "editor-experience": [
+      1069
+    ],
+    "collaboration": [
+      1070
+    ],
+    "multimodal": [
+      1071
+    ],
+    "voice": [
+      1072
+    ],
+    "memory": [
+      1073
+    ],
+    "image-generation": [
+      1074
+    ],
+    "video-generation": [
+      1075
+    ],
+    "music-generation": [
+      1076
+    ],
+    "presentation-creation": [
+      1077
+    ],
+    "meeting-notes": [
+      1078
+    ],
+    "search-browsing": [
+      1079
+    ],
+    "apps-integrations": [
+      1080
+    ],
+    "safety-privacy": [
+      1081
+    ],
+    "enterprise-admin": [
+      1082
+    ],
+    "mobile-desktop": [
+      1083
+    ],
+    "interface-experience": [
+      1084
+    ],
+    "developer-workflow": [
+      1085
+    ],
+    "file-data": [
+      1086
+    ],
+    "account-access": [
+      1087
+    ],
+    "reliability-performance": [
+      1088
+    ],
+    "automation-scheduling": [
+      1089
+    ],
+    "projects-workspaces": [
+      1090
+    ],
+    "accessibility-localization": [
+      1097
+    ],
+    "learning-tools": [
+      1098
+    ],
+    "artifact-creation": [
+      1099
+    ],
+    "uncategorized": [
+      1100
+    ],
+    "skip": [
+      1101
+    ]
+  },
+  "versions": {
+    "mlx": "0.32.4",
+    "mlx-lm": "0.32.2",
+    "transformers": "5.22.2",
+    "tokenizers": "0.23.3",
+    "numpy": "2.4.6"
+  },
+  "artifacts_sha256": {
+    "_pipeline/semantic-lab/ministral_reasoning_v3.py": "f9540543a316dffb2248f30a0aafcaa6f299175735436f19d202b7776e9c1bc9",
+    "_pipeline/semantic-lab/generic-layerwise-v1/predictions.manifest.json": "0c890495f902f3364e10c01b5781a834f75bb086ff59e5729d09d53e7ea3c2c6",
+    "_pipeline/semantic-lab/generic-layerwise-full-v1/predictions.manifest.json": "0732cf6c71a471444f14116836e7a4f92a0f36c50fa270a63ecdf03a12f62597",
+    "_pipeline/semantic-lab/development-v31-layerwise.manifest.json": "e0d66f9f5a0afad429ad8c1df1833b1231fed7ee5594d7b73352858307f355f5",
+    "_pipeline/semantic-lab/models/ministral-3-14b-reasoning-4bit/tokenizer.json": "577575622324b2e099e2648be26bdeb5e5815ffe66d7004e9e3ddbf421db6bf1",
+    "_pipeline/semantic-lab/models/ministral-3-14b-reasoning-4bit/tokenizer_config.json": "6bf23af5b7797936ca67a9bf1d8bf06e9424b74e86ddfc9ace8e3e43bc531adf",
+    "_pipeline/semantic-lab/models/ministral-3-14b-reasoning-4bit/tekken.json": "e29d19ea32eb7e26e6c0572d57cb7f9eca0f4420e0e0fe6ae1cf3be94da1c0d6",
+    "_pipeline/semantic-lab/models/ministral-3-14b-reasoning-4bit/chat_template.jinja": "39f03c383413f531fd302c06c7e982ad98c83f0657a8339ae25478ccb81fdcda",
+    "_pipeline/semantic-lab/models/ministral-3-14b-reasoning-4bit/config.json": "2c667df2d07ad4a1cf2d1c2d9223defe3237f499cbac2bbc3043c7b309dbe6c7",
+    "_pipeline/semantic-lab/models/ministral-3-14b-reasoning-4bit/generation_config.json": "e0923390059f84a9180b00e5501778acc45ea9856cd7f2fd68208b360927c677",
+    "_pipeline/semantic-lab/models/ministral-3-14b-reasoning-4bit/special_tokens_map.json": "486a0ad6c426d698f63d5332a78923f0529789f6f0a32fbc86433cd7dcc14693"
+  }
+}

@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 3a2bf7499919ff0cbf53bd6f31e2e3eeb738f3b5daff4d02b1fd2beccb8869eb
+machine_hash: 6ccb4de142ea594c76f9b413ffba5bf01a0dc55e3ad11d12af81a660d4fdc751
 product: replit
 product_name: Replit
 record:
@@ -67,6 +67,8 @@ type: change
 # Notion integration
 
 **Replit** · 2025-05-09 · [[Themes/apps-integrations|Apps and Integrations]] · Launch · [Official source](https://docs.replit.com/updates/2025/05/09/changelog) · from [[Releases/Replit/replit-2025-05-09-2025-05-09-48bfa2be|Replit updates — 2025-05-09]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -99,7 +101,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

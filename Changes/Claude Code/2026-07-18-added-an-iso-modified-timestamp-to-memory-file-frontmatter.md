@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 76a13cf1374e63ce95ebd45e95b3501fce6da0426fe073605464840a49e70097
+machine_hash: 58b2ff3c66313356823314c79af112c72b4c346d4790101649a37ddd04723251
 product: claude-code
 product_name: Claude Code
 record:
@@ -58,6 +58,8 @@ type: change
 # Added an ISO `modified` timestamp to memory file frontmatter
 
 **Claude Code** · 2026-07-18 · [[Themes/memory|Memory and Personalization]] · [Official source](https://github.com/anthropics/claude-code/releases/tag/v2.1.214) · from [[Releases/Claude Code/claude-code-2026-07-18-v2-1-214-github-355973317-478680c5|v2.1.214]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,7 +88,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-20 · ChatGPT · [[Changes/ChatGPT/2023-07-20-we-re-starting-to-roll-out-custom-instructions-giving-you-more-control-over-chat-37833c|Custom instructions are rolling out in beta]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-20 · ChatGPT · [[Changes/ChatGPT/2023-07-20-we-re-starting-to-roll-out-custom-instructions-giving-you-more-control-over-chat-37833c|Custom instructions are rolling out in beta]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

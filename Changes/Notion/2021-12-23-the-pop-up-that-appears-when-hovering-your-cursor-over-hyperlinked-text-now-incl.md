@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 0a511fa7f1d0463e239d07156188ba0066b64df71bd591f1b5fec28bbce4294a
+machine_hash: ca60ea7d857f81ef1c0c780dd12693c6eeadaa7ef3b0ccd6fd8a3d897ea19915
 product: notion
 product_name: Notion
 record:
@@ -62,6 +62,8 @@ type: change
 # The pop-up that appears when hovering your cursor over hyperlinked text now includes…
 
 **Notion** · 2021-12-23 · [[Themes/editor-experience|Editor Experience]] · [Official source](https://www.notion.com/releases/2021-12-23) · from [[Releases/Notion/notion-2021-12-23-https-www-notion-com-releases-2021-12-23-326bf15d|Hack week 👩🏼💻👨🏿💻🧑🏽💻]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -95,7 +97,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 017deec6bb33a2ed7f4daf020024807ebd260a444dd506d536aaa6c6e59076f5
+machine_hash: 47e4d106096c5e7717fb24f536a68996443a17286f31503cb988ba9fa85b38df
 product: gemini-cli
 product_name: Gemini CLI
 record:
@@ -59,6 +59,8 @@ type: change
 # feat: add cached string width function for performance optimization
 
 **Gemini CLI** · 2025-09-24 · [[Themes/reliability-performance|Reliability and Performance]] · [Official source](https://github.com/google-gemini/gemini-cli/releases/tag/v0.6.0) · from [[Releases/Gemini CLI/gemini-cli-2025-09-24-v0-6-0-github-249519586-83671b5c|Release v0.6.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -84,13 +86,13 @@ type: change
 ## Nearby in Reliability and Performance
 
 - Earlier: 2025-09-22 · Dify · [[Changes/Dify/2025-09-22-5-reliability-and-performance-changes-in-1-9-0|5 Reliability and Performance changes in 1.9.0]]
-- Later: 2025-09-24 · LM Studio · [[Changes/LM Studio/2025-09-24-improved-memory-usage-estimation-used-for-model-loading-guardrails|Improved memory usage estimation used for model loading guardrails]]
+- Later: 2025-09-24 · LM Studio · [[Changes/LM Studio/2025-09-24-2-memory-and-personalization-changes-in-lm-studio-0-3-27|2 Reliability and Performance changes in LM Studio 0.3.27]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

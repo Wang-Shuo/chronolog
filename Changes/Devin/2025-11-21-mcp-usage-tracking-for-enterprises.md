@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 0d566156b7271ad34ebf0f46692e9925ef37c2de1f3042beeba585e182f90b95
+machine_hash: c0f53f0261407f206b1c356d262c9b99a1021b88fd47435ef0e9b6670acb2f2a
 product: devin
 product_name: Devin
 record:
@@ -63,6 +63,8 @@ type: change
 # MCP Usage Tracking for Enterprises
 
 **Devin** · 2025-11-21 · [[Themes/apps-integrations|Apps and Integrations]] · Launch · [Official source](https://docs.devin.ai/release-notes/2025) · from [[Releases/Devin/devin-2025-11-21-2025-11-21-d3d6b6ca|Devin updates — 2025-11-21]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -74,7 +76,7 @@ type: change
 <!-- chronolog:begin region="context" -->
 ## Also in this release
 
-- [[Changes/Devin/2025-11-21-enterprise-api-v2-pagination-limit-update|Enterprise API v2 Pagination Limit Update]] · Enterprise and Administration
+- [[Changes/Devin/2025-11-21-enterprise-api-v2-pagination-limit-update|Enterprise API v2 Pagination Limit Update]] · Reliability and Performance
 - [[Changes/Devin/2025-11-21-hebrew-language-support-for-deepwiki|Hebrew Language Support for DeepWiki]] · Collaboration
 - [[Changes/Devin/2025-11-21-mobile-wiki-improvements|Mobile Wiki Improvements]] · Mobile and Desktop
 - [[Changes/Devin/2025-11-21-prefix-based-git-permissions|Prefix-based Git Permissions]] · Enterprise and Administration
@@ -93,7 +95,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

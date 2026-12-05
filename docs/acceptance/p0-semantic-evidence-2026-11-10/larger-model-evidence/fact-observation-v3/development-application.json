@@ -1,0 +1,44 @@
+{
+  "purpose": "Development application fidelity only; not independent semantic quality acceptance",
+  "mode": "production shared application helper; no full-vault transaction or publication",
+  "selected_inputs": 90,
+  "exact_output_replay": true,
+  "source_fingerprints_preserved": true,
+  "editorial_reviews_supplied": 0,
+  "production_bundle_installed": false,
+  "application_report": {
+    "bundle_predictions": 90,
+    "applied": 90,
+    "retired": 6,
+    "reviewed_overrides": 0,
+    "uncovered_ordinary_cards": 0,
+    "policy_sha256": "a4d8f5ae84640dcd329646f275ebc942a5b81f07e22e2b7db608c0911c765f36",
+    "model": {
+      "name": "RepublicOfKorokke/Qwen3.5-27B-mlx-lm-3bit",
+      "revision": "214d996c2b4ff199253670b6f52045c7a0e4dd19",
+      "runtime": "mlx 0.32.4; mlx-lm 0.32.2; transformers 5.22.2; unchanged weights; layerwise; full evidence; fact-observation-v3",
+      "auxiliary_model": {
+        "name": "mlx-community/Qwen3.5-9B-4bit",
+        "revision": "8b2b98c00a6b4d291155e4890773ca8f769aee53"
+      },
+      "auxiliary_model_files_sha256": "9ab8517182e2744681c6f829bd7054d2405a7ce3d8d39fd7b7048fa855cce8c0",
+      "auxiliary_policy_sha256": "7bcd51ae64d892d8733f0f377f86e224d5edb3d47b733f597ec4e4e410914fe4",
+      "method_protocol_sha256": "be371ea22521af4605e48a6ac5323735eb07ca06b1ebc61e15260d6e7da91390",
+      "decoding": {
+        "thinking": false,
+        "temperature": 0,
+        "extractor": "greedy until model EOS, never accept length termination",
+        "classifier": "maximum single-token category logit"
+      }
+    },
+    "unused_predictions": 0
+  },
+  "bundle_sha256": "bc3fc16dc809c5fa06c7478cfd19d7e8286cd238a3474932ce7804f4d11823f1",
+  "artifacts_sha256": {
+    "_pipeline/p0-20261110/before-cards.json": "e41f698504af9df38ac8796c8fe906513aefa847ea9fdb14083fbc80702594d6",
+    "_pipeline/p0-refresh-20261110-r5-media/03-merged/releases.json": "42443ca4db13030c30cac3ca59967102023111a754aab79e53114076bb04653a",
+    "_pipeline/semantic-lab/fact-observation-v3/development-predictions.manifest.json": "16bbecd3dacb2d7cade06eebfc5bc35a4d782a675df86d9971ab9da170ec986d",
+    "_pipeline/semantic-lab/fact-observation-v3/development-predictions.jsonl": "6b62eef748ce471bdf3cccbedcfb11324dbd557305786e54bb25e361d3157315",
+    "_pipeline/semantic-lab/replay_frozen_candidates.py": "11933deb1ef15db9792617cdd6e37cd93a1e321aecc986e5cde243de9753ed2f"
+  }
+}

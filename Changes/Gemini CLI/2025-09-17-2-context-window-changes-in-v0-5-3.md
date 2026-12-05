@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: b6891870a3e622951e8dca8d60e4c93f135942edbbb7907fd5220088cf8fb9db
+machine_hash: 4134b3bb09295b1da57ed99212024686133fe80146219ffad74499bd2c183afd
 product: gemini-cli
 product_name: Gemini CLI
 record:
@@ -61,6 +61,8 @@ type: change
 # 2 Context Window changes in v0.5.3
 
 **Gemini CLI** · 2025-09-17 · [[Themes/context-window|Context Window]] · Digest · [Official source](https://github.com/google-gemini/gemini-cli/releases/tag/v0.5.3) · from [[Releases/Gemini CLI/gemini-cli-2025-09-17-v0-5-3-github-248106224-41cde85c|Release v0.5.3]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -95,7 +97,7 @@ Source: https://github.com/google-gemini/gemini-cli/releases/tag/v0.5.3
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

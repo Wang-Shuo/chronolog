@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 1db621f57630a1c9f81acff1b9496bb8c7bb34bf4d135862e41fffc389ecbfdd
+machine_hash: e4dd00669a9c98d82561f78125b6ac2a0a9d5b61a2bcb2b97c1a3b53d4173f4b
 product: suno
 product_name: Suno
 record:
@@ -60,6 +60,8 @@ type: change
 # Create infinite stem variations → Instantly generate vocals, drums, synths, and more…
 
 **Suno** · 2025-09-25 · [[Themes/voice|Voice and Audio]] · [Official source](https://suno.com/release-notes/introducing-suno-studio) · from [[Releases/Suno/suno-2025-09-25-e-introducing-suno-studio-8fa9ba67|Introducing Suno Studio]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,7 +88,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

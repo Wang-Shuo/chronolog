@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: c9ae195ef9f107677040199cde766d9b00bd7b534803f695332ed2e9c4741f91
+machine_hash: 0612ebf2f796cca0fc4007145b6c201b287f5f9a90a6db42af797a1606363dbe
 product: openhands
 product_name: OpenHands
 record:
@@ -43,10 +43,12 @@ record:
   title: 'chore: bump @openhands/extensions to 0.13.0'
   type: change
 related_changes:
-- '[[Changes/ElevenLabs/2026-08-03-mcp-server|MCP Server]]'
-- '[[Changes/ElevenLabs/2026-08-03-sdk-releases|SDK Releases]]'
+- '[[Changes/Cursor/2026-08-03-cursor-can-now-read-write-and-act-across-your-google-workspace|Google
+  Workspace Plugins]]'
 - '[[Changes/GitHub Copilot CLI/2026-08-03-4-apps-and-integrations-changes-in-v1-0-78|4
   Apps and Integrations changes in v1.0.78]]'
+- '[[Changes/GitHub Copilot CLI/2026-08-03-a-run-whose-prompt-is-piped-over-stdin-now-treats-its-sessionend-hook-the-same-w|A
+  run whose prompt is piped over stdin now treats its sessionEnd hook the same way…]]'
 source_release: '[[Releases/OpenHands/openhands-2026-08-03-v1-9-0-github-364430310-2b7bf9ea|openhands-2026-08-03-v1-9-0-github-364430310-2b7bf9ea]]'
 source_type: github_releases
 theme: apps-integrations
@@ -58,6 +60,8 @@ type: change
 # chore: bump @openhands/extensions to 0.13.0
 
 **OpenHands** · 2026-08-03 · [[Themes/apps-integrations|Apps and Integrations]] · [Official source](https://github.com/OpenHands/OpenHands/releases/tag/v1.9.0) · from [[Releases/OpenHands/openhands-2026-08-03-v1-9-0-github-364430310-2b7bf9ea|v1.9.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -77,14 +81,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Apps and Integrations
 
-- Earlier: 2026-08-03 · GitHub Copilot CLI · [[Changes/GitHub Copilot CLI/2026-08-03-4-apps-and-integrations-changes-in-v1-0-78|4 Apps and Integrations changes in v1.0.78]]
+- Earlier: 2026-08-03 · GitHub Copilot CLI · [[Changes/GitHub Copilot CLI/2026-08-03-a-run-whose-prompt-is-piped-over-stdin-now-treats-its-sessionend-hook-the-same-w|A run whose prompt is piped over stdin now treats its sessionEnd hook the same way…]]
 - Later: 2026-08-04 · ChatGPT · [[Changes/ChatGPT/2026-08-04-three-new-plugins-for-chatgpt-work-and-codex-help-students-and-educators-work-wi-e7aee9|Three new plugins for ChatGPT Work and Codex help students and educators work…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 7c89a05c004e10f24e093cf8cdec66bd7c99003ae2897375217c7b9bdb87dd1c
+machine_hash: 93d3fd25486f1b97c697b889c427b2f20ebc24715a735016c81682f7c4e1188b
 product: open-webui
 product_name: Open WebUI
 record:
@@ -76,6 +76,8 @@ type: change
 # 🧩 **Automation model detection.** The `create_automation` tool now correctly detects…
 
 **Open WebUI** · 2026-04-24 · [[Themes/automation-scheduling|Automation and Scheduling]] · [Official source](https://github.com/open-webui/open-webui/releases/tag/v0.9.2) · from [[Releases/Open WebUI/open-webui-2026-04-24-v0-9-2-github-313142735-f0842502|v0.9.2]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -108,7 +110,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-change-gain-with-volume-automation|Change gain, with volume automation]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-change-gain-with-volume-automation|Change gain, with volume automation]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

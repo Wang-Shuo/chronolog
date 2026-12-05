@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 60da85ad30f8de32039ccc0ea0115b8a1ad8e71f92d7e05cd145ad847013af63
+machine_hash: 2523c5953155664f0698600e85798f3618435cea8938d0a03999fc850c9e9117
 product: superwhisper
 product_name: Superwhisper
 record:
@@ -66,6 +66,8 @@ type: change
 # GPT-5 Models & Application Support
 
 **Superwhisper** · 2025-08-07 · [[Themes/model-support|Model Support]] · Launch · [Official source](https://superwhisper.com/changelog?platform=macos) · from [[Releases/Superwhisper/superwhisper-2025-08-07-macos-2-2-2-30f2b8a5|Superwhisper macOS 2.2.2]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -92,7 +94,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 203747b57ceae5b91b5ad29b9541958e560c36ea447a0d29bb17f1a65c5831b5
+machine_hash: b7df7c96e3314fbf3840eb9e1db2db3febdd3a5686f8d8ab12eb28d8d886f8c8
 product: elevenlabs
 product_name: ElevenLabs
 record:
@@ -55,6 +55,8 @@ type: change
 # Voice Management
 
 **ElevenLabs** · 2025-10-07 · [[Themes/voice|Voice and Audio]] · Launch · [Official source](https://elevenlabs.io/docs/changelog/2025/10/7) · from [[Releases/ElevenLabs/elevenlabs-2025-10-07-2025-10-07-a74f7acb|ElevenLabs updates — 2025-10-07]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -72,7 +74,6 @@ type: change
 - [[Changes/ElevenLabs/2025-10-07-python-sdk|Python SDK]] · Apps and Integrations
 - [[Changes/ElevenLabs/2025-10-07-agents-platform-821aa5|Agents Platform]] · Agent Mode
 - [[Changes/ElevenLabs/2025-10-07-new-llm-models|New LLM Models]] · Model Support
-- [[Changes/ElevenLabs/2025-10-07-sdk-releases|SDK Releases]] · Apps and Integrations
 - [[Changes/ElevenLabs/2025-10-07-agents-platform-f78196|Agents Platform]] · Agent Mode
 - [[Changes/ElevenLabs/2025-10-07-websocket-events|WebSocket Events]] · Agent Mode
 - [[Changes/ElevenLabs/2025-10-07-mcp-server|MCP Server]] · Apps and Integrations
@@ -88,7 +89,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

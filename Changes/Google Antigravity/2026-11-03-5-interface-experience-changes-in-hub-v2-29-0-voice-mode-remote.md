@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: d0c9ce2f22684898fbab6703d5ebe6ba837081a377a85fbd8677be9bb2c487e2
+machine_hash: f784722be70c6059e7763e885af68b367f7294325f29182680e678a2a3d7df2a
 product: google-antigravity
 product_name: Google Antigravity
 record:
@@ -74,6 +74,8 @@ type: change
 # 5 Interface Experience changes in HUB v2.29.0 — Voice mode, remote…
 
 **Google Antigravity** · 2026-11-03 · [[Themes/interface-experience|Interface Experience]] · Digest · [Official source](https://antigravity.google/releases?tab=hub&version=2.29.0) · from [[Releases/Google Antigravity/google-antigravity-2026-11-03-rel-hub-2-29-0-801b565e|HUB v2.29.0 — Voice mode, remote agents, redesigned Automations, and Jupyter notebook viewer]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -118,7 +120,7 @@ Source: https://antigravity.google/releases?tab=hub&version=2.29.0
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

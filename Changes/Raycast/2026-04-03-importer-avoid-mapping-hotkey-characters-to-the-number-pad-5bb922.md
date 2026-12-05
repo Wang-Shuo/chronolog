@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 6cf3bb5d4aabb247a9b9f1d9244faae2f45fae5a85a7f7ccaf2739889ca634da
+machine_hash: 0e4c5081bc9a851b5d827ebed66080c8938f906bfc2651d22f7f7e942e9783e6
 product: raycast
 product_name: Raycast
 record:
@@ -57,6 +57,8 @@ type: change
 # Importer : Avoid mapping hotkey characters to the number pad
 
 **Raycast** · 2026-04-03 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://www.raycast.com/changelog/windows/0-52) · from [[Releases/Raycast/raycast-2026-04-03-windows-0-52-8ff3f756|Raycast windows 0.52]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -85,7 +87,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

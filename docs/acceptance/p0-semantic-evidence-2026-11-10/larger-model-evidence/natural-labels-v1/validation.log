@@ -1,0 +1,326 @@
+{"stage": "freezing-model-files", "files": 10}
+{"stage": "verifying-model-files", "requested": 133}
+{"stage": "layerwise-embedding", "inputs": 132, "prefix_tokens": 2889, "suffix_tokens": 12634, "active_gib": 0.15674955397844315}
+{"stage": "layerwise-suffixes", "layer": 1, "completed": 32, "total": 132}
+{"stage": "layerwise-suffixes", "layer": 1, "completed": 64, "total": 132}
+{"stage": "layerwise-suffixes", "layer": 1, "completed": 96, "total": 132}
+{"stage": "layerwise-suffixes", "layer": 1, "completed": 128, "total": 132}
+{"stage": "layerwise-layer", "completed": 1, "total": 64, "elapsed_s": 6.114, "active_gib": 0.14945984818041325, "peak_gib": 0.4760942365974188}
+{"stage": "layerwise-suffixes", "layer": 2, "completed": 32, "total": 132}
+{"stage": "layerwise-suffixes", "layer": 2, "completed": 64, "total": 132}
+{"stage": "layerwise-suffixes", "layer": 2, "completed": 96, "total": 132}
+{"stage": "layerwise-suffixes", "layer": 2, "completed": 128, "total": 132}
+{"stage": "layerwise-layer", "completed": 2, "total": 64, "elapsed_s": 6.073, "active_gib": 0.14947510696947575, "peak_gib": 0.476668169721961}
+{"stage": "layerwise-suffixes", "layer": 3, "completed": 32, "total": 132}
+{"stage": "layerwise-suffixes", "layer": 3, "completed": 64, "total": 132}
+{"stage": "layerwise-suffixes", "layer": 3, "completed": 96, "total": 132}
+{"stage": "layerwise-suffixes", "layer": 3, "completed": 128, "total": 132}
+{"stage": "layerwise-layer", "completed": 3, "total": 64, "elapsed_s": 6.203, "active_gib": 0.14947510696947575, "peak_gib": 0.4843090195208788}
+{"stage": "layerwise-suffixes", "layer": 4, "completed": 32, "total": 132}
+{"stage": "layerwise-suffixes", "layer": 4, "completed": 64, "total": 132}
+{"stage": "layerwise-suffixes", "layer": 4, "completed": 96, "total": 132}
+{"stage": "layerwise-suffixes", "layer": 4, "completed": 128, "total": 132}
+{"stage": "layerwise-layer", "completed": 4, "total": 64, "elapsed_s": 6.579, "active_gib": 0.14944458939135075, "peak_gib": 0.4912268463522196}
+{"stage": "layerwise-suffixes", "layer": 5, "completed": 32, "total": 132}
+{"stage": "layerwise-suffixes", "layer": 5, "completed": 64, "total": 132}
+{"stage": "layerwise-suffixes", "layer": 5, "completed": 96, "total": 132}
+{"stage": "layerwise-suffixes", "layer": 5, "completed": 128, "total": 132}
+{"stage": "layerwise-layer", "completed": 5, "total": 64, "elapsed_s": 6.015, "active_gib": 0.14947510696947575, "peak_gib": 0.4912268463522196}
+{"stage": "layerwise-suffixes", "layer": 6, "completed": 32, "total": 132}
+{"stage": "layerwise-suffixes", "layer": 6, "completed": 64, "total": 132}
+{"stage": "layerwise-suffixes", "layer": 6, "completed": 96, "total": 132}
+{"stage": "layerwise-suffixes", "layer": 6, "completed": 128, "total": 132}
+{"stage": "layerwise-layer", "completed": 6, "total": 64, "elapsed_s": 6.052, "active_gib": 0.14950562454760075, "peak_gib": 0.4912268463522196}
+{"stage": "layerwise-suffixes", "layer": 7, "completed": 32, "total": 132}
+{"stage": "layerwise-suffixes", "layer": 7, "completed": 64, "total": 132}
+{"stage": "layerwise-suffixes", "layer": 7, "completed": 96, "total": 132}
+{"stage": "layerwise-suffixes", "layer": 7, "completed": 128, "total": 132}
+{"stage": "layerwise-layer", "completed": 7, "total": 64, "elapsed_s": 6.008, "active_gib": 0.14944458939135075, "peak_gib": 0.4912268463522196}
+{"stage": "layerwise-suffixes", "layer": 8, "completed": 32, "total": 132}
+{"stage": "layerwise-suffixes", "layer": 8, "completed": 64, "total": 132}
+{"stage": "layerwise-suffixes", "layer": 8, "completed": 96, "total": 132}
+{"stage": "layerwise-suffixes", "layer": 8, "completed": 128, "total": 132}
+{"stage": "layerwise-layer", "completed": 8, "total": 64, "elapsed_s": 6.606, "active_gib": 0.14950562454760075, "peak_gib": 0.4916388336569071}
+{"stage": "layerwise-suffixes", "layer": 9, "completed": 32, "total": 132}
+{"stage": "layerwise-suffixes", "layer": 9, "completed": 64, "total": 132}
+{"stage": "layerwise-suffixes", "layer": 9, "completed": 96, "total": 132}
+{"stage": "layerwise-suffixes", "layer": 9, "completed": 128, "total": 132}
+{"stage": "layerwise-layer", "completed": 9, "total": 64, "elapsed_s": 6.019, "active_gib": 0.14942933060228825, "peak_gib": 0.4916388336569071}
+{"stage": "layerwise-suffixes", "layer": 10, "completed": 32, "total": 132}
+{"stage": "layerwise-suffixes", "layer": 10, "completed": 64, "total": 132}
+{"stage": "layerwise-suffixes", "layer": 10, "completed": 96, "total": 132}
+{"stage": "layerwise-suffixes", "layer": 10, "completed": 128, "total": 132}
+{"stage": "layerwise-layer", "completed": 10, "total": 64, "elapsed_s": 6.022, "active_gib": 0.14945984818041325, "peak_gib": 0.4916388336569071}
+{"stage": "layerwise-suffixes", "layer": 11, "completed": 32, "total": 132}
+{"stage": "layerwise-suffixes", "layer": 11, "completed": 64, "total": 132}
+{"stage": "layerwise-suffixes", "layer": 11, "completed": 96, "total": 132}
+{"stage": "layerwise-suffixes", "layer": 11, "completed": 128, "total": 132}
+{"stage": "layerwise-layer", "completed": 11, "total": 64, "elapsed_s": 6.063, "active_gib": 0.14942933060228825, "peak_gib": 0.4916388336569071}
+{"stage": "layerwise-suffixes", "layer": 12, "completed": 32, "total": 132}
+{"stage": "layerwise-suffixes", "layer": 12, "completed": 64, "total": 132}
+{"stage": "layerwise-suffixes", "layer": 12, "completed": 96, "total": 132}
+{"stage": "layerwise-suffixes", "layer": 12, "completed": 128, "total": 132}
+{"stage": "layerwise-layer", "completed": 12, "total": 64, "elapsed_s": 6.672, "active_gib": 0.14944458939135075, "peak_gib": 0.4973571691662073}
+{"stage": "layerwise-suffixes", "layer": 13, "completed": 32, "total": 132}
+{"stage": "layerwise-suffixes", "layer": 13, "completed": 64, "total": 132}
+{"stage": "layerwise-suffixes", "layer": 13, "completed": 96, "total": 132}
+{"stage": "layerwise-suffixes", "layer": 13, "completed": 128, "total": 132}
+{"stage": "layerwise-layer", "completed": 13, "total": 64, "elapsed_s": 6.323, "active_gib": 0.14941407181322575, "peak_gib": 0.4973571691662073}
+{"stage": "layerwise-suffixes", "layer": 14, "completed": 32, "total": 132}
+{"stage": "layerwise-suffixes", "layer": 14, "completed": 64, "total": 132}
+{"stage": "layerwise-suffixes", "layer": 14, "completed": 96, "total": 132}
+{"stage": "layerwise-suffixes", "layer": 14, "completed": 128, "total": 132}
+{"stage": "layerwise-layer", "completed": 14, "total": 64, "elapsed_s": 6.103, "active_gib": 0.14949036575853825, "peak_gib": 0.4973571691662073}
+{"stage": "layerwise-suffixes", "layer": 15, "completed": 32, "total": 132}
+{"stage": "layerwise-suffixes", "layer": 15, "completed": 64, "total": 132}
+{"stage": "layerwise-suffixes", "layer": 15, "completed": 96, "total": 132}
+{"stage": "layerwise-suffixes", "layer": 15, "completed": 128, "total": 132}
+{"stage": "layerwise-layer", "completed": 15, "total": 64, "elapsed_s": 6.084, "active_gib": 0.14952088333666325, "peak_gib": 0.4973571691662073}
+{"stage": "layerwise-suffixes", "layer": 16, "completed": 32, "total": 132}
+{"stage": "layerwise-suffixes", "layer": 16, "completed": 64, "total": 132}
+{"stage": "layerwise-suffixes", "layer": 16, "completed": 96, "total": 132}
+{"stage": "layerwise-suffixes", "layer": 16, "completed": 128, "total": 132}
+{"stage": "layerwise-layer", "completed": 16, "total": 64, "elapsed_s": 6.511, "active_gib": 0.14942933060228825, "peak_gib": 0.4973571691662073}
+{"stage": "layerwise-suffixes", "layer": 17, "completed": 32, "total": 132}
+{"stage": "layerwise-suffixes", "layer": 17, "completed": 64, "total": 132}
+{"stage": "layerwise-suffixes", "layer": 17, "completed": 96, "total": 132}
+{"stage": "layerwise-suffixes", "layer": 17, "completed": 128, "total": 132}
+{"stage": "layerwise-layer", "completed": 17, "total": 64, "elapsed_s": 5.98, "active_gib": 0.14945984818041325, "peak_gib": 0.4973571691662073}
+{"stage": "layerwise-suffixes", "layer": 18, "completed": 32, "total": 132}
+{"stage": "layerwise-suffixes", "layer": 18, "completed": 64, "total": 132}
+{"stage": "layerwise-suffixes", "layer": 18, "completed": 96, "total": 132}
+{"stage": "layerwise-suffixes", "layer": 18, "completed": 128, "total": 132}
+{"stage": "layerwise-layer", "completed": 18, "total": 64, "elapsed_s": 6.059, "active_gib": 0.14947510696947575, "peak_gib": 0.4973571691662073}
+{"stage": "layerwise-suffixes", "layer": 19, "completed": 32, "total": 132}
+{"stage": "layerwise-suffixes", "layer": 19, "completed": 64, "total": 132}
+{"stage": "layerwise-suffixes", "layer": 19, "completed": 96, "total": 132}
+{"stage": "layerwise-suffixes", "layer": 19, "completed": 128, "total": 132}
+{"stage": "layerwise-layer", "completed": 19, "total": 64, "elapsed_s": 6.077, "active_gib": 0.14944458939135075, "peak_gib": 0.4973571691662073}
+{"stage": "layerwise-suffixes", "layer": 20, "completed": 32, "total": 132}
+{"stage": "layerwise-suffixes", "layer": 20, "completed": 64, "total": 132}
+{"stage": "layerwise-suffixes", "layer": 20, "completed": 96, "total": 132}
+{"stage": "layerwise-suffixes", "layer": 20, "completed": 128, "total": 132}
+{"stage": "layerwise-layer", "completed": 20, "total": 64, "elapsed_s": 6.636, "active_gib": 0.14945984818041325, "peak_gib": 0.505507530644536}
+{"stage": "layerwise-suffixes", "layer": 21, "completed": 32, "total": 132}
+{"stage": "layerwise-suffixes", "layer": 21, "completed": 64, "total": 132}
+{"stage": "layerwise-suffixes", "layer": 21, "completed": 96, "total": 132}
+{"stage": "layerwise-suffixes", "layer": 21, "completed": 128, "total": 132}
+{"stage": "layerwise-layer", "completed": 21, "total": 64, "elapsed_s": 6.084, "active_gib": 0.14944458939135075, "peak_gib": 0.505507530644536}
+{"stage": "layerwise-suffixes", "layer": 22, "completed": 32, "total": 132}
+{"stage": "layerwise-suffixes", "layer": 22, "completed": 64, "total": 132}
+{"stage": "layerwise-suffixes", "layer": 22, "completed": 96, "total": 132}
+{"stage": "layerwise-suffixes", "layer": 22, "completed": 128, "total": 132}
+{"stage": "layerwise-layer", "completed": 22, "total": 64, "elapsed_s": 6.015, "active_gib": 0.14944458939135075, "peak_gib": 0.505507530644536}
+{"stage": "layerwise-suffixes", "layer": 23, "completed": 32, "total": 132}
+{"stage": "layerwise-suffixes", "layer": 23, "completed": 64, "total": 132}
+{"stage": "layerwise-suffixes", "layer": 23, "completed": 96, "total": 132}
+{"stage": "layerwise-suffixes", "layer": 23, "completed": 128, "total": 132}
+{"stage": "layerwise-layer", "completed": 23, "total": 64, "elapsed_s": 6.01, "active_gib": 0.14941407181322575, "peak_gib": 0.505507530644536}
+{"stage": "layerwise-suffixes", "layer": 24, "completed": 32, "total": 132}
+{"stage": "layerwise-suffixes", "layer": 24, "completed": 64, "total": 132}
+{"stage": "layerwise-suffixes", "layer": 24, "completed": 96, "total": 132}
+{"stage": "layerwise-suffixes", "layer": 24, "completed": 128, "total": 132}
+{"stage": "layerwise-layer", "completed": 24, "total": 64, "elapsed_s": 6.546, "active_gib": 0.14944458939135075, "peak_gib": 0.505507530644536}
+{"stage": "layerwise-suffixes", "layer": 25, "completed": 32, "total": 132}
+{"stage": "layerwise-suffixes", "layer": 25, "completed": 64, "total": 132}
+{"stage": "layerwise-suffixes", "layer": 25, "completed": 96, "total": 132}
+{"stage": "layerwise-suffixes", "layer": 25, "completed": 128, "total": 132}
+{"stage": "layerwise-layer", "completed": 25, "total": 64, "elapsed_s": 6.05, "active_gib": 0.14945984818041325, "peak_gib": 0.505507530644536}
+{"stage": "layerwise-suffixes", "layer": 26, "completed": 32, "total": 132}
+{"stage": "layerwise-suffixes", "layer": 26, "completed": 64, "total": 132}
+{"stage": "layerwise-suffixes", "layer": 26, "completed": 96, "total": 132}
+{"stage": "layerwise-suffixes", "layer": 26, "completed": 128, "total": 132}
+{"stage": "layerwise-layer", "completed": 26, "total": 64, "elapsed_s": 6.071, "active_gib": 0.14945984818041325, "peak_gib": 0.505507530644536}
+{"stage": "layerwise-suffixes", "layer": 27, "completed": 32, "total": 132}
+{"stage": "layerwise-suffixes", "layer": 27, "completed": 64, "total": 132}
+{"stage": "layerwise-suffixes", "layer": 27, "completed": 96, "total": 132}
+{"stage": "layerwise-suffixes", "layer": 27, "completed": 128, "total": 132}
+{"stage": "layerwise-layer", "completed": 27, "total": 64, "elapsed_s": 6.11, "active_gib": 0.14942933060228825, "peak_gib": 0.505507530644536}
+{"stage": "layerwise-suffixes", "layer": 28, "completed": 32, "total": 132}
+{"stage": "layerwise-suffixes", "layer": 28, "completed": 64, "total": 132}
+{"stage": "layerwise-suffixes", "layer": 28, "completed": 96, "total": 132}
+{"stage": "layerwise-suffixes", "layer": 28, "completed": 128, "total": 132}
+{"stage": "layerwise-layer", "completed": 28, "total": 64, "elapsed_s": 6.534, "active_gib": 0.14947510696947575, "peak_gib": 0.505507530644536}
+{"stage": "layerwise-suffixes", "layer": 29, "completed": 32, "total": 132}
+{"stage": "layerwise-suffixes", "layer": 29, "completed": 64, "total": 132}
+{"stage": "layerwise-suffixes", "layer": 29, "completed": 96, "total": 132}
+{"stage": "layerwise-suffixes", "layer": 29, "completed": 128, "total": 132}
+{"stage": "layerwise-layer", "completed": 29, "total": 64, "elapsed_s": 5.922, "active_gib": 0.14945984818041325, "peak_gib": 0.505507530644536}
+{"stage": "layerwise-suffixes", "layer": 30, "completed": 32, "total": 132}
+{"stage": "layerwise-suffixes", "layer": 30, "completed": 64, "total": 132}
+{"stage": "layerwise-suffixes", "layer": 30, "completed": 96, "total": 132}
+{"stage": "layerwise-suffixes", "layer": 30, "completed": 128, "total": 132}
+{"stage": "layerwise-layer", "completed": 30, "total": 64, "elapsed_s": 5.995, "active_gib": 0.14944458939135075, "peak_gib": 0.505507530644536}
+{"stage": "layerwise-suffixes", "layer": 31, "completed": 32, "total": 132}
+{"stage": "layerwise-suffixes", "layer": 31, "completed": 64, "total": 132}
+{"stage": "layerwise-suffixes", "layer": 31, "completed": 96, "total": 132}
+{"stage": "layerwise-suffixes", "layer": 31, "completed": 128, "total": 132}
+{"stage": "layerwise-layer", "completed": 31, "total": 64, "elapsed_s": 6.058, "active_gib": 0.14944458939135075, "peak_gib": 0.505507530644536}
+{"stage": "layerwise-suffixes", "layer": 32, "completed": 32, "total": 132}
+{"stage": "layerwise-suffixes", "layer": 32, "completed": 64, "total": 132}
+{"stage": "layerwise-suffixes", "layer": 32, "completed": 96, "total": 132}
+{"stage": "layerwise-suffixes", "layer": 32, "completed": 128, "total": 132}
+{"stage": "layerwise-layer", "completed": 32, "total": 64, "elapsed_s": 6.601, "active_gib": 0.14944458939135075, "peak_gib": 0.505507530644536}
+{"stage": "layerwise-suffixes", "layer": 33, "completed": 32, "total": 132}
+{"stage": "layerwise-suffixes", "layer": 33, "completed": 64, "total": 132}
+{"stage": "layerwise-suffixes", "layer": 33, "completed": 96, "total": 132}
+{"stage": "layerwise-suffixes", "layer": 33, "completed": 128, "total": 132}
+{"stage": "layerwise-layer", "completed": 33, "total": 64, "elapsed_s": 6.072, "active_gib": 0.14944458939135075, "peak_gib": 0.505507530644536}
+{"stage": "layerwise-suffixes", "layer": 34, "completed": 32, "total": 132}
+{"stage": "layerwise-suffixes", "layer": 34, "completed": 64, "total": 132}
+{"stage": "layerwise-suffixes", "layer": 34, "completed": 96, "total": 132}
+{"stage": "layerwise-suffixes", "layer": 34, "completed": 128, "total": 132}
+{"stage": "layerwise-layer", "completed": 34, "total": 64, "elapsed_s": 6.001, "active_gib": 0.14945984818041325, "peak_gib": 0.505507530644536}
+{"stage": "layerwise-suffixes", "layer": 35, "completed": 32, "total": 132}
+{"stage": "layerwise-suffixes", "layer": 35, "completed": 64, "total": 132}
+{"stage": "layerwise-suffixes", "layer": 35, "completed": 96, "total": 132}
+{"stage": "layerwise-suffixes", "layer": 35, "completed": 128, "total": 132}
+{"stage": "layerwise-layer", "completed": 35, "total": 64, "elapsed_s": 6.032, "active_gib": 0.14942933060228825, "peak_gib": 0.505507530644536}
+{"stage": "layerwise-suffixes", "layer": 36, "completed": 32, "total": 132}
+{"stage": "layerwise-suffixes", "layer": 36, "completed": 64, "total": 132}
+{"stage": "layerwise-suffixes", "layer": 36, "completed": 96, "total": 132}
+{"stage": "layerwise-suffixes", "layer": 36, "completed": 128, "total": 132}
+{"stage": "layerwise-layer", "completed": 36, "total": 64, "elapsed_s": 6.719, "active_gib": 0.14944458939135075, "peak_gib": 0.505507530644536}
+{"stage": "layerwise-suffixes", "layer": 37, "completed": 32, "total": 132}
+{"stage": "layerwise-suffixes", "layer": 37, "completed": 64, "total": 132}
+{"stage": "layerwise-suffixes", "layer": 37, "completed": 96, "total": 132}
+{"stage": "layerwise-suffixes", "layer": 37, "completed": 128, "total": 132}
+{"stage": "layerwise-layer", "completed": 37, "total": 64, "elapsed_s": 6.001, "active_gib": 0.14942933060228825, "peak_gib": 0.505507530644536}
+{"stage": "layerwise-suffixes", "layer": 38, "completed": 32, "total": 132}
+{"stage": "layerwise-suffixes", "layer": 38, "completed": 64, "total": 132}
+{"stage": "layerwise-suffixes", "layer": 38, "completed": 96, "total": 132}
+{"stage": "layerwise-suffixes", "layer": 38, "completed": 128, "total": 132}
+{"stage": "layerwise-layer", "completed": 38, "total": 64, "elapsed_s": 6.018, "active_gib": 0.14945984818041325, "peak_gib": 0.505507530644536}
+{"stage": "layerwise-suffixes", "layer": 39, "completed": 32, "total": 132}
+{"stage": "layerwise-suffixes", "layer": 39, "completed": 64, "total": 132}
+{"stage": "layerwise-suffixes", "layer": 39, "completed": 96, "total": 132}
+{"stage": "layerwise-suffixes", "layer": 39, "completed": 128, "total": 132}
+{"stage": "layerwise-layer", "completed": 39, "total": 64, "elapsed_s": 5.99, "active_gib": 0.14941407181322575, "peak_gib": 0.505507530644536}
+{"stage": "layerwise-suffixes", "layer": 40, "completed": 32, "total": 132}
+{"stage": "layerwise-suffixes", "layer": 40, "completed": 64, "total": 132}
+{"stage": "layerwise-suffixes", "layer": 40, "completed": 96, "total": 132}
+{"stage": "layerwise-suffixes", "layer": 40, "completed": 128, "total": 132}
+{"stage": "layerwise-layer", "completed": 40, "total": 64, "elapsed_s": 6.827, "active_gib": 0.14947510696947575, "peak_gib": 0.505507530644536}
+{"stage": "layerwise-suffixes", "layer": 41, "completed": 32, "total": 132}
+{"stage": "layerwise-suffixes", "layer": 41, "completed": 64, "total": 132}
+{"stage": "layerwise-suffixes", "layer": 41, "completed": 96, "total": 132}
+{"stage": "layerwise-suffixes", "layer": 41, "completed": 128, "total": 132}
+{"stage": "layerwise-layer", "completed": 41, "total": 64, "elapsed_s": 5.97, "active_gib": 0.14942933060228825, "peak_gib": 0.505507530644536}
+{"stage": "layerwise-suffixes", "layer": 42, "completed": 32, "total": 132}
+{"stage": "layerwise-suffixes", "layer": 42, "completed": 64, "total": 132}
+{"stage": "layerwise-suffixes", "layer": 42, "completed": 96, "total": 132}
+{"stage": "layerwise-suffixes", "layer": 42, "completed": 128, "total": 132}
+{"stage": "layerwise-layer", "completed": 42, "total": 64, "elapsed_s": 6.021, "active_gib": 0.14944458939135075, "peak_gib": 0.505507530644536}
+{"stage": "layerwise-suffixes", "layer": 43, "completed": 32, "total": 132}
+{"stage": "layerwise-suffixes", "layer": 43, "completed": 64, "total": 132}
+{"stage": "layerwise-suffixes", "layer": 43, "completed": 96, "total": 132}
+{"stage": "layerwise-suffixes", "layer": 43, "completed": 128, "total": 132}
+{"stage": "layerwise-layer", "completed": 43, "total": 64, "elapsed_s": 6.044, "active_gib": 0.14949036575853825, "peak_gib": 0.505507530644536}
+{"stage": "layerwise-suffixes", "layer": 44, "completed": 32, "total": 132}
+{"stage": "layerwise-suffixes", "layer": 44, "completed": 64, "total": 132}
+{"stage": "layerwise-suffixes", "layer": 44, "completed": 96, "total": 132}
+{"stage": "layerwise-suffixes", "layer": 44, "completed": 128, "total": 132}
+{"stage": "layerwise-layer", "completed": 44, "total": 64, "elapsed_s": 6.588, "active_gib": 0.14939881302416325, "peak_gib": 0.505507530644536}
+{"stage": "layerwise-suffixes", "layer": 45, "completed": 32, "total": 132}
+{"stage": "layerwise-suffixes", "layer": 45, "completed": 64, "total": 132}
+{"stage": "layerwise-suffixes", "layer": 45, "completed": 96, "total": 132}
+{"stage": "layerwise-suffixes", "layer": 45, "completed": 128, "total": 132}
+{"stage": "layerwise-layer", "completed": 45, "total": 64, "elapsed_s": 6.063, "active_gib": 0.14947510696947575, "peak_gib": 0.505507530644536}
+{"stage": "layerwise-suffixes", "layer": 46, "completed": 32, "total": 132}
+{"stage": "layerwise-suffixes", "layer": 46, "completed": 64, "total": 132}
+{"stage": "layerwise-suffixes", "layer": 46, "completed": 96, "total": 132}
+{"stage": "layerwise-suffixes", "layer": 46, "completed": 128, "total": 132}
+{"stage": "layerwise-layer", "completed": 46, "total": 64, "elapsed_s": 6.067, "active_gib": 0.14942933060228825, "peak_gib": 0.505507530644536}
+{"stage": "layerwise-suffixes", "layer": 47, "completed": 32, "total": 132}
+{"stage": "layerwise-suffixes", "layer": 47, "completed": 64, "total": 132}
+{"stage": "layerwise-suffixes", "layer": 47, "completed": 96, "total": 132}
+{"stage": "layerwise-suffixes", "layer": 47, "completed": 128, "total": 132}
+{"stage": "layerwise-layer", "completed": 47, "total": 64, "elapsed_s": 6.013, "active_gib": 0.14942933060228825, "peak_gib": 0.505507530644536}
+{"stage": "layerwise-suffixes", "layer": 48, "completed": 32, "total": 132}
+{"stage": "layerwise-suffixes", "layer": 48, "completed": 64, "total": 132}
+{"stage": "layerwise-suffixes", "layer": 48, "completed": 96, "total": 132}
+{"stage": "layerwise-suffixes", "layer": 48, "completed": 128, "total": 132}
+{"stage": "layerwise-layer", "completed": 48, "total": 64, "elapsed_s": 6.544, "active_gib": 0.14945984818041325, "peak_gib": 0.505507530644536}
+{"stage": "layerwise-suffixes", "layer": 49, "completed": 32, "total": 132}
+{"stage": "layerwise-suffixes", "layer": 49, "completed": 64, "total": 132}
+{"stage": "layerwise-suffixes", "layer": 49, "completed": 96, "total": 132}
+{"stage": "layerwise-suffixes", "layer": 49, "completed": 128, "total": 132}
+{"stage": "layerwise-layer", "completed": 49, "total": 64, "elapsed_s": 6.038, "active_gib": 0.14944458939135075, "peak_gib": 0.505507530644536}
+{"stage": "layerwise-suffixes", "layer": 50, "completed": 32, "total": 132}
+{"stage": "layerwise-suffixes", "layer": 50, "completed": 64, "total": 132}
+{"stage": "layerwise-suffixes", "layer": 50, "completed": 96, "total": 132}
+{"stage": "layerwise-suffixes", "layer": 50, "completed": 128, "total": 132}
+{"stage": "layerwise-layer", "completed": 50, "total": 64, "elapsed_s": 6.093, "active_gib": 0.14942933060228825, "peak_gib": 0.505507530644536}
+{"stage": "layerwise-suffixes", "layer": 51, "completed": 32, "total": 132}
+{"stage": "layerwise-suffixes", "layer": 51, "completed": 64, "total": 132}
+{"stage": "layerwise-suffixes", "layer": 51, "completed": 96, "total": 132}
+{"stage": "layerwise-suffixes", "layer": 51, "completed": 128, "total": 132}
+{"stage": "layerwise-layer", "completed": 51, "total": 64, "elapsed_s": 6.045, "active_gib": 0.14945984818041325, "peak_gib": 0.505507530644536}
+{"stage": "layerwise-suffixes", "layer": 52, "completed": 32, "total": 132}
+{"stage": "layerwise-suffixes", "layer": 52, "completed": 64, "total": 132}
+{"stage": "layerwise-suffixes", "layer": 52, "completed": 96, "total": 132}
+{"stage": "layerwise-suffixes", "layer": 52, "completed": 128, "total": 132}
+{"stage": "layerwise-layer", "completed": 52, "total": 64, "elapsed_s": 6.549, "active_gib": 0.14944458939135075, "peak_gib": 0.505507530644536}
+{"stage": "layerwise-suffixes", "layer": 53, "completed": 32, "total": 132}
+{"stage": "layerwise-suffixes", "layer": 53, "completed": 64, "total": 132}
+{"stage": "layerwise-suffixes", "layer": 53, "completed": 96, "total": 132}
+{"stage": "layerwise-suffixes", "layer": 53, "completed": 128, "total": 132}
+{"stage": "layerwise-layer", "completed": 53, "total": 64, "elapsed_s": 6.018, "active_gib": 0.14944458939135075, "peak_gib": 0.505507530644536}
+{"stage": "layerwise-suffixes", "layer": 54, "completed": 32, "total": 132}
+{"stage": "layerwise-suffixes", "layer": 54, "completed": 64, "total": 132}
+{"stage": "layerwise-suffixes", "layer": 54, "completed": 96, "total": 132}
+{"stage": "layerwise-suffixes", "layer": 54, "completed": 128, "total": 132}
+{"stage": "layerwise-layer", "completed": 54, "total": 64, "elapsed_s": 6.004, "active_gib": 0.14942933060228825, "peak_gib": 0.505507530644536}
+{"stage": "layerwise-suffixes", "layer": 55, "completed": 32, "total": 132}
+{"stage": "layerwise-suffixes", "layer": 55, "completed": 64, "total": 132}
+{"stage": "layerwise-suffixes", "layer": 55, "completed": 96, "total": 132}
+{"stage": "layerwise-suffixes", "layer": 55, "completed": 128, "total": 132}
+{"stage": "layerwise-layer", "completed": 55, "total": 64, "elapsed_s": 6.07, "active_gib": 0.14947510696947575, "peak_gib": 0.505507530644536}
+{"stage": "layerwise-suffixes", "layer": 56, "completed": 32, "total": 132}
+{"stage": "layerwise-suffixes", "layer": 56, "completed": 64, "total": 132}
+{"stage": "layerwise-suffixes", "layer": 56, "completed": 96, "total": 132}
+{"stage": "layerwise-suffixes", "layer": 56, "completed": 128, "total": 132}
+{"stage": "layerwise-layer", "completed": 56, "total": 64, "elapsed_s": 6.633, "active_gib": 0.14947510696947575, "peak_gib": 0.505507530644536}
+{"stage": "layerwise-suffixes", "layer": 57, "completed": 32, "total": 132}
+{"stage": "layerwise-suffixes", "layer": 57, "completed": 64, "total": 132}
+{"stage": "layerwise-suffixes", "layer": 57, "completed": 96, "total": 132}
+{"stage": "layerwise-suffixes", "layer": 57, "completed": 128, "total": 132}
+{"stage": "layerwise-layer", "completed": 57, "total": 64, "elapsed_s": 6.012, "active_gib": 0.14944458939135075, "peak_gib": 0.505507530644536}
+{"stage": "layerwise-suffixes", "layer": 58, "completed": 32, "total": 132}
+{"stage": "layerwise-suffixes", "layer": 58, "completed": 64, "total": 132}
+{"stage": "layerwise-suffixes", "layer": 58, "completed": 96, "total": 132}
+{"stage": "layerwise-suffixes", "layer": 58, "completed": 128, "total": 132}
+{"stage": "layerwise-layer", "completed": 58, "total": 64, "elapsed_s": 6.217, "active_gib": 0.14944458939135075, "peak_gib": 0.505507530644536}
+{"stage": "layerwise-suffixes", "layer": 59, "completed": 32, "total": 132}
+{"stage": "layerwise-suffixes", "layer": 59, "completed": 64, "total": 132}
+{"stage": "layerwise-suffixes", "layer": 59, "completed": 96, "total": 132}
+{"stage": "layerwise-suffixes", "layer": 59, "completed": 128, "total": 132}
+{"stage": "layerwise-layer", "completed": 59, "total": 64, "elapsed_s": 6.008, "active_gib": 0.14945984818041325, "peak_gib": 0.505507530644536}
+{"stage": "layerwise-suffixes", "layer": 60, "completed": 32, "total": 132}
+{"stage": "layerwise-suffixes", "layer": 60, "completed": 64, "total": 132}
+{"stage": "layerwise-suffixes", "layer": 60, "completed": 96, "total": 132}
+{"stage": "layerwise-suffixes", "layer": 60, "completed": 128, "total": 132}
+{"stage": "layerwise-layer", "completed": 60, "total": 64, "elapsed_s": 6.606, "active_gib": 0.14947510696947575, "peak_gib": 0.505507530644536}
+{"stage": "layerwise-suffixes", "layer": 61, "completed": 32, "total": 132}
+{"stage": "layerwise-suffixes", "layer": 61, "completed": 64, "total": 132}
+{"stage": "layerwise-suffixes", "layer": 61, "completed": 96, "total": 132}
+{"stage": "layerwise-suffixes", "layer": 61, "completed": 128, "total": 132}
+{"stage": "layerwise-layer", "completed": 61, "total": 64, "elapsed_s": 5.925, "active_gib": 0.14945984818041325, "peak_gib": 0.505507530644536}
+{"stage": "layerwise-suffixes", "layer": 62, "completed": 32, "total": 132}
+{"stage": "layerwise-suffixes", "layer": 62, "completed": 64, "total": 132}
+{"stage": "layerwise-suffixes", "layer": 62, "completed": 96, "total": 132}
+{"stage": "layerwise-suffixes", "layer": 62, "completed": 128, "total": 132}
+{"stage": "layerwise-layer", "completed": 62, "total": 64, "elapsed_s": 6.159, "active_gib": 0.14945984818041325, "peak_gib": 0.505507530644536}
+{"stage": "layerwise-suffixes", "layer": 63, "completed": 32, "total": 132}
+{"stage": "layerwise-suffixes", "layer": 63, "completed": 64, "total": 132}
+{"stage": "layerwise-suffixes", "layer": 63, "completed": 96, "total": 132}
+{"stage": "layerwise-suffixes", "layer": 63, "completed": 128, "total": 132}
+{"stage": "layerwise-layer", "completed": 63, "total": 64, "elapsed_s": 6.041, "active_gib": 0.14945984818041325, "peak_gib": 0.505507530644536}
+{"stage": "layerwise-suffixes", "layer": 64, "completed": 32, "total": 132}
+{"stage": "layerwise-suffixes", "layer": 64, "completed": 64, "total": 132}
+{"stage": "layerwise-suffixes", "layer": 64, "completed": 96, "total": 132}
+{"stage": "layerwise-suffixes", "layer": 64, "completed": 128, "total": 132}
+{"stage": "layerwise-layer", "completed": 64, "total": 64, "elapsed_s": 6.571, "active_gib": 0.14945984818041325, "peak_gib": 0.505507530644536}
+{"stage": "batch-complete", "completed": 1, "total": 1}
+{"complete": true, "valid_predictions": 133, "stop": null}
+{"complete": true, "valid_predictions": 133, "exit_code": 0, "watchdog_stop": null, "elapsed_s": 407.596}

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 4273b68a8d5014ea86c713a352f86c71f2bf8bce375a048b028a15d403a208fe
+machine_hash: 5f970bcc9ac751460a855caddbb9aa30b22ba61285b23a352b3d11d389ae2d28
 product: descript
 product_name: Descript
 record:
@@ -58,6 +58,8 @@ type: change
 # Re-enabled Overdub on media containing video sequences
 
 **Descript** · 2023-07-27 · [[Themes/multimodal|Multimodal Input]] · [Official source](https://feedback.descript.com/changelog/patch-release-6912) · from [[Releases/Descript/descript-2023-07-27-64c1d8b959e4c10963cd75d4-835251d8|Patch Release 69.1.2]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -80,7 +82,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

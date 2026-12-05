@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: b59fd900b50fd14f118b3e76efc4b0a29781c2935d53bf485444e2c3bdcb65b4
+machine_hash: 9368cb75f21bd03989bcc7db3bbcf0dec69b252d34274e3053cc02657b903910
 product: devin
 product_name: Devin
 record:
@@ -59,6 +59,8 @@ type: change
 # "Not in" Slack Channel Conditions
 
 **Devin** · 2026-11-02 · [[Themes/automation-scheduling|Automation and Scheduling]] · Launch · [Official source](https://docs.devin.ai/release-notes/2026) · from [[Releases/Devin/devin-2026-11-02-2026-11-02-7efe9660|Devin updates — 2026-11-02]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,7 +89,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-change-gain-with-volume-automation|Change gain, with volume automation]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-change-gain-with-volume-automation|Change gain, with volume automation]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

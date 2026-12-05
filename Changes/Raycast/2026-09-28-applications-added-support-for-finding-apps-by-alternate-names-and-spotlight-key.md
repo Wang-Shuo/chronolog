@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: bcffe89734806da379706c4269441a9094b068d6ffb86fadef5d509e315091fa
+machine_hash: f5821b53b714356e626c41504b93ff8892e384644dd7fcdc83aacbe27fc7f271
 product: raycast
 product_name: Raycast
 record:
@@ -64,6 +64,8 @@ type: change
 # Applications : Added support for finding apps by alternate names and Spotlight…
 
 **Raycast** · 2026-09-28 · [[Themes/apps-integrations|Apps and Integrations]] · [Official source](https://www.raycast.com/changelog/macos/2-5) · from [[Releases/Raycast/raycast-2026-09-28-macos-2-5-b344e6c0|Raycast macos 2.5]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -92,7 +94,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

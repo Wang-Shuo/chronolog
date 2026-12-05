@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 11ee57b0184f06b0e212caf350a39909d8c5b7013514a7155e6ddaefc379299b
+machine_hash: 3ee31f614db6501dfddc6c098614ef8a3bc2c1aabff1d28318e1f9fbfaed925d
 product: opencode
 product_name: OpenCode
 record:
@@ -70,6 +70,8 @@ type: change
 # Terminal Adjust keys for uniqueness calculations to use provider/model
 
 **OpenCode** · 2025-12-31 · [[Themes/developer-workflow|Developer Workflow]] · [Official source](https://opencode.ai/changelog/v1.0.219) · from [[Releases/OpenCode/opencode-2025-12-31-v1-0-219-f7284a8f|v1.0.219]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -98,7 +100,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
+- Earliest classified record in the tracked set (unreviewed): 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

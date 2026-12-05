@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: d03cf264623a6acef498e4e58e6c3fe9adb1052d837c1349319a92849d312016
+machine_hash: 06e95e57e1d558910fd93a756bd33e1d72418a905a2db2ae23c3418bbc480c3a
 product: opencode
 product_name: OpenCode
 record:
@@ -73,6 +73,8 @@ type: change
 # Core References can include usage descriptions for agents, show up in the new docs…
 
 **OpenCode** · 2026-06-10 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://opencode.ai/changelog/v1.17.1) · from [[Releases/OpenCode/opencode-2026-06-10-v1-17-1-fdb1f343|v1.17.1]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -99,7 +101,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

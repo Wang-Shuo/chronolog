@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: ab8f5ff4402a10aa99bfe457bda867977ea73f5ca464f61665b0b30129382d69
+machine_hash: b44f7111297b5dce5be268afc763105c64e23f0abb2bc2a8f3e7fcff20cd335d
 product: gamma
 product_name: Gamma
 record:
@@ -62,6 +62,8 @@ type: change
 # Dark mode now extends to the theme panel
 
 **Gamma** · 2026-05-15 · [[Themes/editor-experience|Editor Experience]] · Launch · [Official source](https://ideas.gamma.app/changelog/whats-new-in-gamma-may-15) · from [[Releases/Gamma/gamma-2026-05-15-6a07a2d3b4c145e648b34b1b-8b82c948|What's New in Gamma  /  May 15]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -88,7 +90,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

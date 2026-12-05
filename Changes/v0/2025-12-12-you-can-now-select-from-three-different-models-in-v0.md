@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: eca3c34f822afc5ce01eae6fbda352ced983240ca329dec1040a6ba82e344139
+machine_hash: 25cb5b252684f49bcc65c6195d0c7e1e2253bc6f65aea17708e9802510751485
 product: v0
 product_name: v0
 record:
@@ -58,6 +58,8 @@ type: change
 # Select from three different models in v0
 
 **v0** · 2025-12-12 · [[Themes/model-support|Model Support]] · [Official source](https://v0.app/changelog#2025-12-12-model-selection) · from [[Releases/v0/v0-2025-12-12-2025-12-12-model-selection-efc511d2|Three new models to choose from]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -85,7 +87,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

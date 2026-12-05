@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 1653926e46529a6b2e4b15fdd17ea3ed19254698151fa25a32b9159afe00350b
+machine_hash: c755a7a0864e38287c4c4d9e1286ccd11171fb20e02d8a64d35498da0034a4ae
 product: ollama
 product_name: Ollama
 record:
@@ -59,6 +59,8 @@ type: change
 # 2 Interface Experience changes in v0.2.0
 
 **Ollama** · 2024-07-02 · [[Themes/interface-experience|Interface Experience]] · Digest · [Official source](https://github.com/ollama/ollama/releases/tag/v0.2.0) · from [[Releases/Ollama/ollama-2024-07-02-v0-2-0-github-163643882-25f7f395|v0.2.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -91,7 +93,7 @@ Source: https://github.com/ollama/ollama/releases/tag/v0.2.0
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

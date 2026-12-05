@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: fd6846b35bab8516f246f7ad5a494865ce3dcf483a9daae2bd65e0ab4d2a393c
+machine_hash: 61f1a4184285e9360ba3400ca2718e4dcf235d828d3a9784fe9253296cb51815
 product: openhands
 product_name: OpenHands
 record:
@@ -44,8 +44,8 @@ record:
   title: Display in the logs the prompt cache hit or miss for Deepseek Chat
   type: change
 related_changes:
-- '[[Changes/Cursor/2024-10-09-composer-now-only-applies-files-that-are-in-context-to-prevent-hallucinations|Composer
-  now only applies files that are in context to prevent hallucinations]]'
+- '[[Changes/AnythingLLM/2024-10-03-add-select-unselect-all-context-menu-to-directory-component-by-shatfield4-in-htt|Add
+  select/unselect all context menu to directory component]]'
 - '[[Changes/Devin/2024-10-10-a-new-home-page-designed-for-longer-prompts-and-smaller-screens|A
   new home page, designed for longer prompts and smaller screens]]'
 - '[[Changes/Dify/2024-10-14-feat-implement-refresh-tokens-by-laipz8200-in-https-github-com-langgenius-dify-p|Feat/implement-refresh-tokens]]'
@@ -60,6 +60,8 @@ type: change
 # Display in the logs the prompt cache hit or miss for Deepseek Chat
 
 **OpenHands** · 2024-10-17 · [[Themes/context-window|Context Window]] · [Official source](https://github.com/OpenHands/OpenHands/releases/tag/0.10.0) · from [[Releases/OpenHands/openhands-2024-10-17-0-10-0-github-180549988-5d32de10|0.10.0 - 2024-10-17]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -85,7 +87,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

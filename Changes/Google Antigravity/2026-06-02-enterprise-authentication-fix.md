@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 3cdddf3f9da8aee27efa95e938cc65f4dfce2ba105503c58be0324c5317a68e5
+machine_hash: 3d8564419bce6d74917798001446f3d8cec0cccbde0403d8935556dbbe4098c7
 product: google-antigravity
 product_name: Google Antigravity
 record:
@@ -59,6 +59,8 @@ type: change
 # Enterprise Authentication Fix
 
 **Google Antigravity** · 2026-06-02 · [[Themes/account-access|Account and Access]] · Launch · [Official source](https://antigravity.google/releases?tab=ide&version=2.0.4) · from [[Releases/Google Antigravity/google-antigravity-2026-06-02-rel-ide-2-0-4-8e9c66ce|IDE v2.0.4 — Enterprise Authentication Fix]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -81,7 +83,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

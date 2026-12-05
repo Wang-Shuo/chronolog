@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 1187b76102852bdac87a31ed04d12dbcff437598f88f1fcdf246299d957f2ce1
+machine_hash: 67d1666c7a212747a9585538b0e8991396ccab63e22cdac36a14ef15727b0e1f
 product: cline
 product_name: Cline
 record:
@@ -65,6 +65,8 @@ type: change
 # Fix the Claude Code provider being unusable for agentic work
 
 **Cline** · 2026-08-13 · [[Themes/safety-privacy|Safety and Privacy]] · [Official source](https://github.com/cline/cline/releases/tag/v4.1.9) · from [[Releases/Cline/cline-2026-08-13-v4-1-9-github-369742457-b48c0c59|v4.1.9]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -91,7 +93,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

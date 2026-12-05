@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 5fbe035306cabe3a1cbb160cf243f71f3435e4f318d8e8ae8591cbc3df73c8e3
+machine_hash: 1b68289a87529c4e3924c5e92b8a06e41bf6c1fb67ff077c5e8416f1dd06cacb
 product: descript
 product_name: Descript
 record:
@@ -53,12 +53,11 @@ record:
   title: New scene toolbar under the Canvas
   type: change
 related_changes:
-- '[[Changes/Dify/2024-09-10-feat-return-page-number-of-pdf-documents-upon-retrieval-by-jasonkang14-in-https|feat:
-  return page number of pdf documents upon retrieval]]'
 - '[[Changes/AnythingLLM/2024-09-11-feature-use-escape-key-to-close-documents-modal-by-timothycarambat-in-https-gith|Feature/use
   escape key to close documents modal]]'
 - "[[Changes/Open WebUI/2024-09-24-enhanced-pdf-citations-pdf-citations-now-open-at-the-associated-page-streamlinin|\U0001F4C4
   Enhanced PDF Citations]]"
+- '[[Changes/Descript/2024-09-25-additional-editor-updates|Additional editor updates]]'
 source_release: '[[Releases/Descript/descript-2024-09-25-66f1ed3467f5b0cbdcc0d155-14be1212|descript-2024-09-25-66f1ed3467f5b0cbdcc0d155-14be1212]]'
 source_type: canny_changelog
 theme: file-data
@@ -70,6 +69,8 @@ type: change
 # New scene toolbar under the Canvas
 
 **Descript** · 2024-09-25 · [[Themes/file-data|Files and Data]] · Launch · [Official source](https://feedback.descript.com/changelog/release-version-99) · from [[Releases/Descript/descript-2024-09-25-66f1ed3467f5b0cbdcc0d155-14be1212|Release Version 99]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -84,7 +85,7 @@ type: change
 ## Also in this release
 
 - [[Changes/Descript/2024-09-25-new-powers-for-enterprise-drive-admins|New powers for Enterprise Drive admins]] · Enterprise and Administration
-- [[Changes/Descript/2024-09-25-additional-editor-updates|Additional editor updates]] · Editor Experience
+- [[Changes/Descript/2024-09-25-additional-editor-updates|Additional editor updates]] · Files and Data
 - [[Changes/Descript/2024-09-25-using-remove-ignored-text-in-edit-for-clarity-will-now-close-the-underlord-sideb|Using Remove ignored text in Edit for clarity will now close the Underlord sidebar]] · Interface Experience
 <!-- chronolog:end -->
 
@@ -98,7 +99,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-in-document-export-there-s-a-field-where-the-user-can-add-the-number-of-seconds|Timecode offset]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-in-document-export-there-s-a-field-where-the-user-can-add-the-number-of-seconds|Timecode offset]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

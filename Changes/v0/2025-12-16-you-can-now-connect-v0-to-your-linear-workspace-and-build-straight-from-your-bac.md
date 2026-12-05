@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 7d90b4f89ef606511c60160fb467c47ffcdbd135cb837b5674d20c04c9ddab46
+machine_hash: 311260ca5eca5efa68bb2fe3ca8cdde4ed07dfdd561958a9d57585938b96ad8f
 product: v0
 product_name: v0
 record:
@@ -65,6 +65,8 @@ type: change
 # Connect v0 to your Linear workspace and build straight from your backlog
 
 **v0** · 2025-12-16 · [[Themes/apps-integrations|Apps and Integrations]] · [Official source](https://v0.app/changelog#2025-12-16-linear-mcp) · from [[Releases/v0/v0-2025-12-16-2025-12-16-linear-mcp-55f7d552|Linear MCP Integration]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -95,7 +97,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

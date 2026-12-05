@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: e339fee6ac2abe461f8716ba5b3a87a3a25308ab8b57b1be9733f6a960a7f415
+machine_hash: 24a8998da0a3a9c0b5c95b9bec50753789b225716c16bdfeec9a681e9ddb810a
 product: github-copilot-cli
 product_name: GitHub Copilot CLI
 record:
@@ -61,6 +61,8 @@ type: change
 # Add a pre-conversation Ctrl+E environment picker to switch between local and cloud runs
 
 **GitHub Copilot CLI** · 2026-10-05 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://github.com/github/copilot-cli/releases/tag/v1.0.92) · from [[Releases/GitHub Copilot CLI/github-copilot-cli-2026-10-05-v1-0-92-github-404054639-a6ba3455|1.0.92]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -92,13 +94,13 @@ type: change
 ## Nearby in Interface Experience
 
 - Earlier: 2026-10-05 · Devin · [[Changes/Devin/2026-10-05-keyboard-shortcuts-and-command-palette|Keyboard Shortcuts and Command Palette]]
-- Later: 2026-10-05 · Raycast · [[Changes/Raycast/2026-10-05-2-interface-experience-changes-in-raycast-windows-2-6|2 Interface Experience changes in Raycast windows 2.6]]
+- Later: 2026-10-05 · Raycast · [[Changes/Raycast/2026-10-05-root-search-added-direct-search-results-for-more-settings-including-accessibilit|Root Search : Added direct search results for more settings, including Accessibility…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

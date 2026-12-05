@@ -5,10 +5,10 @@ description: 'Suno · 2024-05-30 · Music Generation: A big thank-you to all of 
   Pro and Premier members who used v3.5 over the last week. Today, we’re excited to
   announce…'
 diffusion:
-  first_in_tracked: '[[Changes/Descript/2019-12-18-makes-it-easier-to-work-with-music-at-the-top-of-a-composition|Drag
-    pinned tracks into negative time -]]'
+  first_in_tracked: '[[Changes/Descript/2022-06-02-replace-script-track|Replace script
+    track]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 1625
+  lag_days: 728
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 1d1e087785551197f975e575ccd01535d1195b82d78efb30ed72a3386655f14f
+machine_hash: bac0cbd646c9484291b8195331f5331e30ae15768d934182bac8c0fe33eac252
 product: suno
 product_name: Suno
 record:
@@ -82,6 +82,8 @@ type: change
 # A big thank-you to all of the Pro and Premier members who used v3.5 over the last week
 
 **Suno** · 2024-05-30 · [[Themes/music-generation|Music Generation]] · [Official source](https://suno.com/release-notes/v3-5-is-available-to-everyone) · from [[Releases/Suno/suno-2024-05-30-e-v3-5-is-available-to-everyone-dd89fd7b|v3.5 is Available to Everyone]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -113,7 +115,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-12-18 · Descript · [[Changes/Descript/2019-12-18-makes-it-easier-to-work-with-music-at-the-top-of-a-composition|Drag pinned tracks into negative time -]]
+- Earliest classified record in the tracked set (unreviewed): 2022-06-02 · Descript · [[Changes/Descript/2022-06-02-replace-script-track|Replace script track]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

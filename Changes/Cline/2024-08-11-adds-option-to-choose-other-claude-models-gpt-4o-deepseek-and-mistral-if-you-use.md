@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 1a28efe91a137699fd6c2cccc0d9f3dfde8fe518c9d3f0726e16937f31f011fa
+machine_hash: d22c87bf60d4d26ff1122d6a331cb4f9dbe8b521947dab1df09f7700c69e5be6
 product: cline
 product_name: Cline
 record:
@@ -61,6 +61,8 @@ type: change
 # Adds option to choose other Claude models…
 
 **Cline** · 2024-08-11 · [[Themes/model-support|Model Support]] · [Official source](https://github.com/cline/cline/releases/tag/v1.1.1) · from [[Releases/Cline/cline-2024-08-11-v1-1-1-github-169687977-cae7895b|v1.1.1]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -85,7 +87,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

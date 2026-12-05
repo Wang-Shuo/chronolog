@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: bbaf2211374554b9149ca2b684be6c0a27ff87c23065b30527feaad107d9a613
+machine_hash: 4c12e8f036f3fd6c19dcd3e3b505a4ae1b6d31b11e4235ea9f50bb0682af3df7
 product: notion
 product_name: Notion
 record:
@@ -88,6 +88,8 @@ type: change
 # Timeline View ⏳
 
 **Notion** · 2020-11-11 · [[Themes/collaboration|Collaboration]] · Launch · [Official source](https://www.notion.com/releases/2020-11-11) · from [[Releases/Notion/notion-2020-11-11-https-www-notion-com-releases-2020-11-11-02a5341a|Notion 2.10, now with Timeline 🕗]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -135,7 +137,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
+- Earliest classified record in the tracked set (unreviewed): 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

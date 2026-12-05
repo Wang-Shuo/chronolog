@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: a13f4f0897e1c72761848e4ceff9ee411b5ce3a743beb2a14a339af7cd35001e
+machine_hash: 52d8060e68155b8f97de11ea12af6e3c80e195c29905b6364f30f9b1e01d9bb1
 product: devin
 product_name: Devin
 record:
@@ -61,6 +61,8 @@ type: change
 # New Observability Plugins
 
 **Devin** · 2026-10-14 · [[Themes/apps-integrations|Apps and Integrations]] · Launch · [Official source](https://docs.devin.ai/release-notes/2026) · from [[Releases/Devin/devin-2026-10-14-2026-10-14-aff165c6|Devin updates — 2026-10-14]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -72,7 +74,7 @@ type: change
 <!-- chronolog:begin region="context" -->
 ## Also in this release
 
-- [[Changes/Devin/2026-10-14-microsoft-teams|Microsoft Teams]] · Collaboration
+- [[Changes/Devin/2026-10-14-microsoft-teams|Microsoft Teams]] · Account and Access
 - [[Changes/Devin/2026-10-14-browser-previews-shared-to-slack|Browser Previews Shared to Slack]] · Apps and Integrations
 - [[Changes/Devin/2026-10-14-github-enterprise-server-app-permissions|GitHub Enterprise Server App Permissions]] · Enterprise and Administration
 - [[Changes/Devin/2026-10-14-manage-devin-review-permission|Manage Devin Review Permission]] · Safety and Privacy
@@ -95,7 +97,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: fd6121348d9308086ca4ed6966367325156c75517e00e09d26b19f9ac7adbe0a
+machine_hash: bda17cfff737667df0b42dee5f389654bd453af8d40016171e99a0aa7b934b6e
 product: dify
 product_name: Dify
 record:
@@ -43,11 +43,11 @@ record:
   title: 'feat: support binding context var'
   type: change
 related_changes:
+- '[[Changes/Cursor/2023-08-26-have-the-advanced-context-button-show-up-for-non-git-repos|Advanced
+  Button]]'
 - '[[Changes/Cursor/2023-08-30-for-with-codebase-chats-you-can-now-see-the-codebase-context-that-cursor-shows-g|For
   "with codebase" chats, you can now see the codebase context that Cursor shows GPT-4]]'
 - '[[Changes/Cursor/2023-09-08-long-files-in-chat|Long files in chat]]'
-- '[[Changes/Cursor/2023-09-10-ask-a-question-about-an-edit-that-the-model-with-option-enter-or-bring-in-contex|Quick
-  question and @chat in cmd+k]]'
 source_release: '[[Releases/Dify/dify-2023-09-28-0-3-24-github-122926158-0bdfbd3c|dify-2023-09-28-0-3-24-github-122926158-0bdfbd3c]]'
 source_type: github_releases
 theme: context-window
@@ -59,6 +59,8 @@ type: change
 # feat: support binding context var
 
 **Dify** · 2023-09-28 · [[Themes/context-window|Context Window]] · [Official source](https://github.com/langgenius/dify/releases/tag/0.3.24) · from [[Releases/Dify/dify-2023-09-28-0-3-24-github-122926158-0bdfbd3c|v0.3.24]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -76,14 +78,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Context Window
 
-- Earlier: 2023-09-10 · Cursor · [[Changes/Cursor/2023-09-10-ask-a-question-about-an-edit-that-the-model-with-option-enter-or-bring-in-contex|Quick question and @chat in cmd+k]]
+- Earlier: 2023-09-08 · Cursor · [[Changes/Cursor/2023-09-08-long-files-in-chat|Long files in chat]]
 - Later: 2023-11-04 · Ollama · [[Changes/Ollama/2023-11-04-3-context-window-changes-in-v0-1-8|3 Context Window changes in v0.1.8]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

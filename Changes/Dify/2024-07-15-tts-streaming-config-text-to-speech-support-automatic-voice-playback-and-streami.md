@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: c38a43acceb7285e1e516a1b50a477431e1d933d367b2dd8d379bafb3c591ee0
+machine_hash: f2003f5d5f21a8d5efa06a23d7614a20e48d7d9fc75da63fde60d514fc56f548
 product: dify
 product_name: Dify
 record:
@@ -60,6 +60,8 @@ type: change
 # **TTS Streaming Config**
 
 **Dify** · 2024-07-15 · [[Themes/voice|Voice and Audio]] · [Official source](https://github.com/langgenius/dify/releases/tag/0.6.14) · from [[Releases/Dify/dify-2024-07-15-0-6-14-github-165452649-ca4802e7|v0.6.14]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -89,7 +91,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

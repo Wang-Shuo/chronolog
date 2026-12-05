@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: c208daf7cf7d1aba7ce1537bc74dc1fa2898142a1649fdf31baab83bd4e42559
+machine_hash: e211a652f22587b2dd7375c27c6c69980877af27418e3c729434c45d0bc8162b
 product: ollama
 product_name: Ollama
 record:
@@ -72,6 +72,8 @@ type: change
 # A new version of Ollama's macOS and Windows applications are now available
 
 **Ollama** · 2025-07-02 · [[Themes/mobile-desktop|Mobile and Desktop]] · Launch · [Official source](https://github.com/ollama/ollama/releases/tag/v0.9.5) · from [[Releases/Ollama/ollama-2025-07-02-v0-9-5-github-229485359-af2d8085|v0.9.5]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -100,7 +102,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

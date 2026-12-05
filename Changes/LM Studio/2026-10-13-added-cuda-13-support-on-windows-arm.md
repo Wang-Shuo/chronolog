@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 9ff82e11cf80ea2918896924b29b570615604922614c608cdd38596682e99f9d
+machine_hash: b80a7c11ae65d12e2d3d1ae6aadba0a57c2abaaa6141f3e41695c5f0860dc118
 product: lm-studio
 product_name: LM Studio
 record:
@@ -44,9 +44,10 @@ record:
   title: Added CUDA 13 support on Windows ARM
   type: change
 related_changes:
+- '[[Changes/Google Antigravity/2026-10-12-2-mobile-and-desktop-changes-in-hub-v2-23-0-permissions-picker|2
+  Mobile and Desktop changes in HUB v2.23.0 — Permissions picker…]]'
 - '[[Changes/OpenClaw/2026-10-12-2-mobile-and-desktop-changes-in-v2026-10-2|2 Mobile
   and Desktop changes in v2026.10.2]]'
-- '[[Changes/Windsurf/2026-10-12-devin-desktop|Devin Desktop]]'
 - '[[Changes/Gemini/2026-10-13-code-prototype-and-build-with-google-antigravity-in-the-gemini-macos-app|Code,
   prototype, and build with Google Antigravity in the Gemini macOS app]]'
 source_release: '[[Releases/LM Studio/lm-studio-2026-10-13-0-4-26-aefead53|lm-studio-2026-10-13-0-4-26-aefead53]]'
@@ -60,6 +61,8 @@ type: change
 # Added CUDA 13 support on Windows ARM
 
 **LM Studio** · 2026-10-13 · [[Themes/mobile-desktop|Mobile and Desktop]] · [Official source](https://lmstudio.ai/changelog/lmstudio/lmstudio-v0.4.26) · from [[Releases/LM Studio/lm-studio-2026-10-13-0-4-26-aefead53|LM Studio 0.4.26]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -85,7 +88,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

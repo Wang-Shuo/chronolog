@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 1b73991f1285ecb98e331d04c09e8abfe277ab61a3c2506c304a76c8eef38940
+machine_hash: 53ca5a4f51a4eb9bbec95c95cd5bdb58156c94a6da4982648d3a6c36156c7b2f
 product: raycast
 product_name: Raycast
 record:
@@ -62,6 +62,8 @@ type: change
 # General: Improved Raycast memory consumption by not keeping the Settings Window in memory
 
 **Raycast** · 2025-10-10 · [[Themes/reliability-performance|Reliability and Performance]] · [Official source](https://www.raycast.com/changelog/windows/0-32) · from [[Releases/Raycast/raycast-2025-10-10-windows-0-32-e5584173|Raycast windows 0.32]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -88,7 +90,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 22423deaee6954e48240f5729d49ecd226d50642c728bc66eabd96330ee6857c
+machine_hash: 88909d95c393dd529976f00a13c4ae8d4db08de40053467f038fd3008a9e2b1b
 product: open-webui
 product_name: Open WebUI
 record:
@@ -61,6 +61,8 @@ type: change
 # **⚔️ Arena Model Access Control**
 
 **Open WebUI** · 2024-11-20 · [[Themes/model-support|Model Support]] · [Official source](https://github.com/open-webui/open-webui/releases/tag/v0.4.2) · from [[Releases/Open WebUI/open-webui-2024-11-20-v0-4-2-github-186504921-99628ea4|v0.4.2]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,7 +88,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

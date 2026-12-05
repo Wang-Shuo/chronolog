@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: d6f8fb5c6ed11185d63d8b9d2103def58ce75e3e0a01f95149b3108872c05c3e
+machine_hash: 851e7e94075144421a43e8119ee8925bd262f2dbfbad632b9e37c80b87a59cac
 product: elevenlabs
 product_name: ElevenLabs
 record:
@@ -63,6 +63,8 @@ type: change
 # 2 Interface Experience changes in ElevenLabs updates — 2026-11-02
 
 **ElevenLabs** · 2026-11-02 · [[Themes/interface-experience|Interface Experience]] · Digest · [Official source](https://elevenlabs.io/docs/changelog/2026/11/2) · from [[Releases/ElevenLabs/elevenlabs-2026-11-02-2026-11-02-7efe9660|ElevenLabs updates — 2026-11-02]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -91,7 +93,7 @@ Source: https://elevenlabs.io/docs/changelog/2026/11/2
 - [[Changes/ElevenLabs/2026-11-02-packages|Packages]] · Voice and Audio
 - [[Changes/ElevenLabs/2026-11-02-workspaces|Workspaces]] · Agent Mode
 - [[Changes/ElevenLabs/2026-11-02-2-files-and-data-changes-in-elevenlabs-updates-2026-11-02|2 Files and Data changes in ElevenLabs updates — 2026-11-02]] · Files and Data
-- [[Changes/ElevenLabs/2026-11-02-android-sdk|Android SDK]] · Mobile and Desktop
+- [[Changes/ElevenLabs/2026-11-02-android-sdk|Android SDK]] · Voice and Audio
 - [[Changes/ElevenLabs/2026-11-02-eleven-realtime-for-every-workspace|Eleven Realtime for every workspace]] · Voice and Audio
 - [[Changes/ElevenLabs/2026-11-02-noisy-environment-detection-in-the-api|Noisy environment detection in the API]] · Voice and Audio
 - [[Changes/ElevenLabs/2026-11-02-unity-sdk|Unity SDK]] · Voice and Audio
@@ -117,7 +119,7 @@ Source: https://elevenlabs.io/docs/changelog/2026/11/2
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

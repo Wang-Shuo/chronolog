@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 904381827ad4ca591b674d4f90c30913ac3ff23c2a1251d2d74f7306a21a77e8
+machine_hash: 6e1d40228a4153bfa8e898fd3e603b819ce0cb181e9375ed6e89a3669e78c822
 product: claude-code
 product_name: Claude Code
 record:
@@ -47,10 +47,10 @@ record:
     …" instead…
   type: change
 related_changes:
+- '[[Changes/ChatGPT/2026-06-18-easier-conversation-sharing-sharing-a-conversation-is-now-faster-with-a-one-clic|Easier
+  conversation sharing]]'
 - '[[Changes/Raycast/2026-06-18-introducing-in-place-behavior-for-custom-commands-in-raycast-choose-whether-to-o|Introducing
   in-place behavior for custom commands in Raycast]]'
-- '[[Changes/Raycast/2026-06-18-root-search-improved-search-latency-when-contacts-are-included-in-root-search|Root
-  Search : Improved search latency when Contacts are included in root search]]'
 - '[[Changes/Raycast/2026-06-18-core-improve-pasting-action-reliability-and-performance|Core:
   improve pasting action reliability and performance]]'
 source_release: '[[Releases/Claude Code/claude-code-2026-06-20-v2-1-185-github-342367004-9ddb0cf9|claude-code-2026-06-20-v2-1-185-github-342367004-9ddb0cf9]]'
@@ -65,6 +65,8 @@ type: change
 # The stream-stall hint now reads "Waiting for API response · will retry in …" instead…
 
 **Claude Code** · 2026-06-20 · [[Themes/reliability-performance|Reliability and Performance]] · [Official source](https://github.com/anthropics/claude-code/releases/tag/v2.1.185) · from [[Releases/Claude Code/claude-code-2026-06-20-v2-1-185-github-342367004-9ddb0cf9|v2.1.185]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,7 +89,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

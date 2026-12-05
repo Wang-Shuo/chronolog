@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: dbeea7307a6744f5ec6d32d93943225b0ab56461a60b4340cfb7ae066c766e8a
+machine_hash: e3afdbab7de2a24e217d5277d22aaa5ee94b293936292ed0047b7c09dc8fc5e6
 product: raycast
 product_name: Raycast
 record:
@@ -58,6 +58,8 @@ type: change
 # Login: Integrated single sign-on authentication
 
 **Raycast** · 2025-09-03 · [[Themes/account-access|Account and Access]] · [Official source](https://www.raycast.com/changelog/ios/1-0-12) · from [[Releases/Raycast/raycast-2025-09-03-ios-1-0-12-5e439147|Raycast ios 1.0.12]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -83,7 +85,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: launch
-machine_hash: 13b8ff07a8a65fde6b8e879214fa5dd67a6ebc0f8edfd975d100e9fed28bfe8d
+machine_hash: b8ee529d7b43d5ce41b61aecff2a54ea59091943df34739fc1e00e7355dd13d6
 product: notion
 product_name: Notion
 record:
@@ -72,6 +72,8 @@ type: change
 # Make it cute (no, really)
 
 **Notion** · 2025-09-18 · [[Themes/agent-mode|Agent Mode]] · Launch · [Official source](https://www.notion.com/releases/2025-09-18) · from [[Releases/Notion/notion-2025-09-18-https-www-notion-com-releases-2025-09-18-c029ddc5|Notion 3.0: Agents]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -105,7 +107,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

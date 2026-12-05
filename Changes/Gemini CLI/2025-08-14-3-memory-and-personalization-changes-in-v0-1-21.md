@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 8c85739b4211dbbba4e18814e3e80cedcff1ad9a7e3178e99956f9057c019165
+machine_hash: 38a0f09ef54a40ed00ab715163251cf77e03e4e6d1cdae72c35fe29f14573465
 product: gemini-cli
 product_name: Gemini CLI
 record:
@@ -64,6 +64,8 @@ type: change
 # 3 Memory and Personalization changes in v0.1.21
 
 **Gemini CLI** · 2025-08-14 · [[Themes/memory|Memory and Personalization]] · Digest · [Official source](https://github.com/google-gemini/gemini-cli/releases/tag/v0.1.21) · from [[Releases/Gemini CLI/gemini-cli-2025-08-14-v0-1-21-github-239867721-f576cbaa|Release v0.1.21]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,7 +88,6 @@ Source: https://github.com/google-gemini/gemini-cli/releases/tag/v0.1.21
 - [[Changes/Gemini CLI/2025-08-14-3-interface-experience-changes-in-v0-1-21|3 Interface Experience changes in v0.1.21]] · Interface Experience
 - [[Changes/Gemini CLI/2025-08-14-6-reliability-and-performance-changes-in-v0-1-21|6 Reliability and Performance changes in v0.1.21]] · Reliability and Performance
 - [[Changes/Gemini CLI/2025-08-14-feat-core-parse-multimodal-mcp-tool-responses-by-luccasparoni-in-https-github-co|feat(core): Parse Multimodal MCP Tool responses]] · Multimodal Input
-- [[Changes/Gemini CLI/2025-08-14-6-context-window-changes-in-v0-1-21|6 Context Window changes in v0.1.21]] · Context Window
 - [[Changes/Gemini CLI/2025-08-14-41-apps-and-integrations-changes-in-v0-1-21|41 Apps and Integrations changes in v0.1.21]] · Apps and Integrations
 - [[Changes/Gemini CLI/2025-08-14-2-mobile-and-desktop-changes-in-v0-1-21|2 Mobile and Desktop changes in v0.1.21]] · Mobile and Desktop
 - [[Changes/Gemini CLI/2025-08-14-8-automation-and-scheduling-changes-in-v0-1-21|8 Automation and Scheduling changes in v0.1.21]] · Automation and Scheduling
@@ -94,8 +95,9 @@ Source: https://github.com/google-gemini/gemini-cli/releases/tag/v0.1.21
 - [[Changes/Gemini CLI/2025-08-14-7-account-and-access-changes-in-v0-1-21|7 Account and Access changes in v0.1.21]] · Account and Access
 - [[Changes/Gemini CLI/2025-08-14-7-safety-and-privacy-changes-in-v0-1-21|7 Safety and Privacy changes in v0.1.21]] · Safety and Privacy
 - [[Changes/Gemini CLI/2025-08-14-35-editor-experience-changes-in-v0-1-21|35 Editor Experience changes in v0.1.21]] · Editor Experience
-- [[Changes/Gemini CLI/2025-08-14-28-model-support-changes-in-v0-1-21|28 Model Support changes in v0.1.21]] · Model Support
+- [[Changes/Gemini CLI/2025-08-14-6-context-window-changes-in-v0-1-21|6 other changes in v0.1.21]] · Other changes
 - [[Changes/Gemini CLI/2025-08-14-181-other-changes-in-v0-1-21|181 other changes in v0.1.21]] · Other changes
+- [[Changes/Gemini CLI/2025-08-14-28-model-support-changes-in-v0-1-21|28 other changes in v0.1.21]] · Other changes
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
@@ -108,7 +110,7 @@ Source: https://github.com/google-gemini/gemini-cli/releases/tag/v0.1.21
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-20 · ChatGPT · [[Changes/ChatGPT/2023-07-20-we-re-starting-to-roll-out-custom-instructions-giving-you-more-control-over-chat-37833c|Custom instructions are rolling out in beta]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-20 · ChatGPT · [[Changes/ChatGPT/2023-07-20-we-re-starting-to-roll-out-custom-instructions-giving-you-more-control-over-chat-37833c|Custom instructions are rolling out in beta]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

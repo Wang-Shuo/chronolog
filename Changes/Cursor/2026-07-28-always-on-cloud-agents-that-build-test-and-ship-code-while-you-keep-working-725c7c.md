@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 3e18ebd501ca183d4bde710c193e69277cc3cd9c4d4a5c292cdf8a8cad9b3eed
+machine_hash: b1b71a8aa2656e48576b1d48c6808c1330d7836861b847d73581f88844f9830a
 product: cursor
 product_name: Cursor
 record:
@@ -59,6 +59,8 @@ type: change
 # Always-on cloud agents that build, test, and ship code while you keep working
 
 **Cursor** · 2026-07-28 · [[Themes/agent-mode|Agent Mode]] · [Official source](https://cursor.com/changelog/cursor-start) · from [[Releases/Cursor/cursor-2026-07-28-cursor-start-https-cursor-com-changelog-cursor-start-386914df|Cursor Start]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -88,7 +90,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

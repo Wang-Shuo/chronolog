@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: launch
-machine_hash: bfcb2e3cde82a638ae7f5fbbc7128863f474c24257a83f7e69d124640d9e1546
+machine_hash: 6c52d56066735c85d6035fcf5f5624fe893c7525044be4a5a3228fc19e7933a8
 product: notion
 product_name: Notion
 record:
@@ -66,6 +66,8 @@ type: change
 # The best AI models, built in
 
 **Notion** · 2025-09-18 · [[Themes/model-support|Model Support]] · Launch · [Official source](https://www.notion.com/releases/2025-09-18) · from [[Releases/Notion/notion-2025-09-18-https-www-notion-com-releases-2025-09-18-c029ddc5|Notion 3.0: Agents]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -97,7 +99,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

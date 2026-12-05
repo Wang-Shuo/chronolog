@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: e532148b8806e9e557d1e6b3c62915a56cabdf2b5f00a7a738bb6b996608589f
+machine_hash: 51b8b82873644f3dc997585bae3d56b3ed02b5addbb2bd13f8024f66be03c0fe
 product: descript
 product_name: Descript
 record:
@@ -61,6 +61,8 @@ type: change
 # **Storyboard view:** Get a visual overview of every scene in your composition…
 
 **Descript** · 2025-06-26 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://feedback.descript.com/changelog/the-new-timeline-is-on) · from [[Releases/Descript/descript-2025-06-26-685dcfebdae93acd4370d711-3b49d7b8|The new timeline is ON]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -85,13 +87,13 @@ type: change
 ## Nearby in Interface Experience
 
 - Earlier: 2025-06-25 · Dify · [[Changes/Dify/2025-06-25-4-interface-experience-changes-in-1-5-0|4 Interface Experience changes in 1.5.0]]
-- Later: 2025-06-26 · Raycast · [[Changes/Raycast/2025-06-26-2-interface-experience-changes-in-raycast-windows-0-25|2 Interface Experience changes in Raycast windows 0.25]]
+- Later: 2025-06-26 · Devin · [[Changes/Devin/2025-06-26-enterprise-connected-accounts-ui|Enterprise Connected Accounts UI]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

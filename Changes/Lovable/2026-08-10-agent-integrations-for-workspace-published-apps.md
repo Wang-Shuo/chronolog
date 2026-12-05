@@ -1,24 +1,25 @@
 ---
 card_id: lovable-2026-08-10-506800
 date: '2026-08-10'
-description: 'Lovable · 2026-08-10 · Apps and Integrations: Agent integrations are
-  no longer limited to publicly published apps. On Business and Enterprise workspaces,
-  an…'
+description: 'Lovable · 2026-08-10 · Account and Access: Agent integrations are no
+  longer limited to publicly published apps. On Business and Enterprise workspaces,
+  an app…'
 diffusion:
-  first_in_tracked: '[[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If
-    you have a recording with each speaker with a different microphone, or saved…]]'
+  first_in_tracked: "[[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign
+    into Notion with your Apple ID \U0001F5DD️ The perfect combination of speedy and
+    secure]]"
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 2796
+  lag_days: 2204
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
-  theme: apps-integrations
+  theme: account-access
   tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: launch
-machine_hash: 8655df06c870c686d3856570011eaaf0a0552779788d2aa6e7e9f70bf936d329
+machine_hash: c3c8717d099b568755cfad568046acbb35359d7e2907a9b0b65d6b553eccf072
 product: lovable
 product_name: Lovable
 record:
@@ -52,27 +53,19 @@ record:
   slug: agent-integrations-for-workspace-published-apps
   source_release: lovable-2026-08-10-2026-08-10-3c63678b
   source_type: lovable_changelog
-  theme: apps-integrations
-  theme_matches:
-  - matched_terms:
-    - apps
-    - integrations
-    score: 100
-    theme: apps-integrations
-  - matched_terms:
-    - agent
-    score: 50
-    theme: agent-mode
+  theme: account-access
+  theme_resolution: semantic-boundary-review-v1
   title: Agent integrations for workspace-published apps
   type: change
 related_changes:
-- '[[Changes/ElevenLabs/2026-08-10-sdk-releases|SDK Releases]]'
-- '[[Changes/ElevenLabs/2026-08-10-mcp-server|MCP Server]]'
-- '[[Changes/GitHub Copilot CLI/2026-08-10-3-apps-and-integrations-changes-in-v1-0-79|3
-  Apps and Integrations changes in v1.0.79]]'
+- '[[Changes/Replit/2026-08-07-build-with-sso|Build with SSO]]'
+- '[[Changes/Cline/2026-08-09-2-account-and-access-changes-in-v4-1-7|2 Account and
+  Access changes in v4.1.7]]'
+- '[[Changes/GitHub Copilot CLI/2026-08-10-login-links-are-clickable-during-web-and-device-code-sign-in|Login
+  links are clickable during web and device-code sign-in]]'
 source_release: '[[Releases/Lovable/lovable-2026-08-10-2026-08-10-3c63678b|lovable-2026-08-10-2026-08-10-3c63678b]]'
 source_type: lovable_changelog
-theme: apps-integrations
+theme: account-access
 title: Agent integrations for workspace-published apps
 type: change
 ---
@@ -80,7 +73,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # Agent integrations for workspace-published apps
 
-**Lovable** · 2026-08-10 · [[Themes/apps-integrations|Apps and Integrations]] · Launch · [Official source](https://docs.lovable.dev/changelog) · from [[Releases/Lovable/lovable-2026-08-10-2026-08-10-3c63678b|Lovable updates — 2026-08-10]]
+**Lovable** · 2026-08-10 · [[Themes/account-access|Account and Access]] · Launch · [Official source](https://docs.lovable.dev/changelog) · from [[Releases/Lovable/lovable-2026-08-10-2026-08-10-3c63678b|Lovable updates — 2026-08-10]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -99,16 +94,16 @@ type: change
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Apps and Integrations
+## Nearby in Account and Access
 
-- Earlier: 2026-08-10 · GitHub Copilot CLI · [[Changes/GitHub Copilot CLI/2026-08-10-3-apps-and-integrations-changes-in-v1-0-79|3 Apps and Integrations changes in v1.0.79]]
-- Later: 2026-08-11 · Claude Code · [[Changes/Claude Code/2026-08-11-2-apps-and-integrations-changes-in-v2-1-228|2 Apps and Integrations changes in v2.1.228]]
+- Earlier: 2026-08-10 · GitHub Copilot CLI · [[Changes/GitHub Copilot CLI/2026-08-10-login-links-are-clickable-during-web-and-device-code-sign-in|Login links are clickable during web and device-code sign-in]]
+- Later: 2026-08-12 · Claude Code · [[Changes/Claude Code/2026-08-12-updated-login-to-repeat-the-claude-code-oauth-token-override-warning-after-a-suc|Updated /login to repeat the CLAUDE_CODE_OAUTH_TOKEN override warning after…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

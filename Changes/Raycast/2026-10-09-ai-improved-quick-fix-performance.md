@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 1e5838e3411f3f18c27719ea5d3cfa2f5075ea0ba3a6fcc874ff480c44a25711
+machine_hash: 84ccd3bacb07ebedb80725edf55adf71c608c1c529713cd3cb69ff04e5014c61
 product: raycast
 product_name: Raycast
 record:
@@ -40,12 +40,12 @@ record:
   title: 'AI: Improved Quick Fix performance'
   type: change
 related_changes:
-- '[[Changes/Midjourney/2026-10-08-we-re-trying-to-both-improve-performance-and-just-generally-investigate-this-dir|We''re
-  trying to both improve performance and just generally investigate…]]'
 - '[[Changes/Ollama/2026-10-08-models-downloaded-with-earlier-versions-of-ollama-are-upgraded-in-the-background|Models
   downloaded with earlier versions of Ollama are upgraded in the background…]]'
 - '[[Changes/Claude Code/2026-10-09-improved-transcript-toggle-ctrl-o-responsiveness-in-code-heavy-conversations-by|Improved
   transcript toggle (ctrl+o) responsiveness in code-heavy conversations…]]'
+- '[[Changes/Raycast/2026-10-09-file-search-improved-cpu-and-memory-utilization-file-search-should-now-use-rough|File
+  Search : Improved CPU and memory utilization]]'
 source_release: '[[Releases/Raycast/raycast-2026-10-09-windows-2-7-96930609|raycast-2026-10-09-windows-2-7-96930609]]'
 source_type: raycast_changelog
 theme: reliability-performance
@@ -57,6 +57,8 @@ type: change
 # AI: Improved Quick Fix performance
 
 **Raycast** · 2026-10-09 · [[Themes/reliability-performance|Reliability and Performance]] · [Official source](https://www.raycast.com/changelog/windows/2-7) · from [[Releases/Raycast/raycast-2026-10-09-windows-2-7-96930609|Raycast windows 2.7]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -69,7 +71,7 @@ type: change
 ## Also in this release
 
 - [[Changes/Raycast/2026-10-09-4-developer-workflow-changes-in-raycast-windows-2-7|4 Developer Workflow changes in Raycast windows 2.7]] · Developer Workflow
-- [[Changes/Raycast/2026-10-09-file-search-improved-cpu-and-memory-utilization-file-search-should-now-use-rough|File Search : Improved CPU and memory utilization]] · Memory and Personalization
+- [[Changes/Raycast/2026-10-09-file-search-improved-cpu-and-memory-utilization-file-search-should-now-use-rough|File Search : Improved CPU and memory utilization]] · Reliability and Performance
 - [[Changes/Raycast/2026-10-09-2-model-support-changes-in-raycast-windows-2-7|2 Model Support changes in Raycast windows 2.7]] · Model Support
 - [[Changes/Raycast/2026-10-09-2-automation-and-scheduling-changes-in-raycast-windows-2-7|2 Automation and Scheduling changes in Raycast windows 2.7]] · Automation and Scheduling
 - [[Changes/Raycast/2026-10-09-custom-ai-providers-you-can-now-give-custom-provider-models-raycast-s-web-search|Custom AI Providers]] · Search and Browsing
@@ -91,7 +93,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

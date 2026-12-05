@@ -7,7 +7,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 16db0a8d2fc2a09c74fe1b6b9ecf08f77b38f126793c86269fede8a7525656aa
+machine_hash: 53e884c093ff7fbf511f73850eadaa2185bc52a67c96a9e52f136572f56135a5
 product: descript
 product_name: Descript
 record:
@@ -58,7 +58,7 @@ type: change
 <!-- chronolog:begin region="context" -->
 ## Also in this release
 
-- [[Changes/Descript/2021-11-16-pause-screen-recordings-on-macos|Pause screen recordings on macOS]] · Mobile and Desktop
+- [[Changes/Descript/2021-11-16-pause-screen-recordings-on-macos|Pause screen recordings on macOS]] · Multimodal Input
 - [[Changes/Descript/2021-11-16-custom-branding|Custom branding]] · Enterprise and Administration
 - [[Changes/Descript/2021-11-16-we-fixed-some-bugs-around-duplicating-projects-and-any-example-projects-you-grab|We fixed some bugs around duplicating projects, and any example projects you grab…]] · Other changes
 <!-- chronolog:end -->

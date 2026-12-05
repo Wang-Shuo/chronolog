@@ -19,7 +19,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 93a9536ac5cb68c2f3b58e081e4eeadbad9929c042a7538cf949463e3a77f0aa
+machine_hash: d0db1083e4ad835281dfaf722038bb09ae2166e320427949835494a17057be7f
 product: notion
 product_name: Notion
 record:
@@ -72,6 +72,8 @@ type: change
 # Synced Databases, now in open beta
 
 **Notion** · 2022-06-29 · [[Themes/account-access|Account and Access]] · Launch · [Official source](https://www.notion.com/releases/2022-06-29) · from [[Releases/Notion/notion-2022-06-29-https-www-notion-com-releases-2022-06-29-e1db44dd|Notion 2.17, now with Synced Databases, status property & more]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -95,13 +97,13 @@ type: change
 ## Nearby in Account and Access
 
 - Earlier: 2021-08-25 · Raycast · [[Changes/Raycast/2021-08-25-improve-on-login-start-performance|Improve on-login start performance]]
-- Later: 2022-08-11 · Notion · [[Changes/Notion/2022-08-11-improved-reliability-of-sign-in-with-apple-on-ios|Improved reliability of Sign in with Apple on iOS]]
+- Later: 2023-03-30 · Cursor · [[Changes/Cursor/2023-03-30-ai-now-requires-login|AI now requires login]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

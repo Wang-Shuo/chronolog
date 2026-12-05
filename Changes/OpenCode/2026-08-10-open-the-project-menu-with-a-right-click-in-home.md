@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: cd185a24c4d5d7422c68ba36fc8b04de47f93db3ddb932ba980b79c95d0ba8de
+machine_hash: 33b0b7559a83388de479d65704c4d191da7077e973c6d3a0cc3d078b2b311706
 product: opencode
 product_name: OpenCode
 record:
@@ -57,6 +57,8 @@ type: change
 # Open the project menu with a right-click in Home
 
 **OpenCode** · 2026-08-10 · [[Themes/interface-experience|Interface Experience]] · Launch · [Official source](https://opencode.ai/changelog/v1.18.16) · from [[Releases/OpenCode/opencode-2026-08-10-v1-18-16-aaa17c40|v1.18.16]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -83,7 +85,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 418bca084ea46abce6d56e47498b77772938290013b2649c2602b10ba7079673
+machine_hash: 9c5760e089d152c412c6758bf887bf61bb77a4d88c69491c1617ef7466d999f5
 product: elevenlabs
 product_name: ElevenLabs
 record:
@@ -65,6 +65,8 @@ type: change
 # Text to Dialogue
 
 **ElevenLabs** · 2026-04-20 · [[Themes/file-data|Files and Data]] · Launch · [Official source](https://elevenlabs.io/docs/changelog/2026/4/20) · from [[Releases/ElevenLabs/elevenlabs-2026-04-20-2026-04-20-9278926e|ElevenLabs updates — 2026-04-20]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -77,7 +79,6 @@ type: change
 ## Also in this release
 
 - [[Changes/ElevenLabs/2026-04-20-speech-to-text|Speech to Text]] · Voice and Audio
-- [[Changes/ElevenLabs/2026-04-20-sdk-releases|SDK Releases]] · Apps and Integrations
 - [[Changes/ElevenLabs/2026-04-20-workspaces|Workspaces]] · Pricing Model
 - [[Changes/ElevenLabs/2026-04-20-elevenagents|ElevenAgents]] · Agent Mode
 - [[Changes/ElevenLabs/2026-04-20-speech-to-text-c85018|Speech to Text]] · Voice and Audio
@@ -95,7 +96,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-in-document-export-there-s-a-field-where-the-user-can-add-the-number-of-seconds|Timecode offset]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-in-document-export-there-s-a-field-where-the-user-can-add-the-number-of-seconds|Timecode offset]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

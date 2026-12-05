@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: d0946f46b4c0d77a5434280ae0d37a7483c316b000007361951804cf0559b762
+machine_hash: 1d3e8bad061b03a22e1f551f5aa8d6b5c0ae65e36915b5ea3cbcda636b522128
 product: codex-cli
 product_name: Codex CLI
 record:
@@ -41,8 +41,8 @@ record:
   title: '#12028 remove feature flag collaboration modes @aibrahim-oai'
   type: change
 related_changes:
-- '[[Changes/Microsoft 365 Copilot/2026-02-24-connect-copilot-with-monday-com-to-track-work-and-team-progress-web-microsoft-36|Connect
-  Copilot with Monday.com to track work and team progress…]]'
+- '[[Changes/Lovable/2026-02-23-external-collaborator-visibility|External collaborator
+  visibility]]'
 - '[[Changes/Notion/2026-02-24-second-they-re-designed-for-teams-create-and-share-them-together-control-all-the|Second,
   they’re designed for teams]]'
 - '[[Changes/OpenCode/2026-02-24-core-acp-both-live-and-load-share-synthetic-pending-status-preceding-actual-data|Core
@@ -58,6 +58,8 @@ type: change
 # #12028 remove feature flag collaboration modes @aibrahim-oai
 
 **Codex CLI** · 2026-02-25 · [[Themes/collaboration|Collaboration]] · [Official source](https://github.com/openai/codex/releases/tag/rust-v0.105.0) · from [[Releases/Codex CLI/codex-cli-2026-02-25-rust-v0-105-0-github-290476287-0c72d1ed|0.105.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -96,7 +98,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
+- Earliest classified record in the tracked set (unreviewed): 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

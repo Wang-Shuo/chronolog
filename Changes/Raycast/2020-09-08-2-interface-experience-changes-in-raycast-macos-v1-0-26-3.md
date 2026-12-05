@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: c7989ffbf4fa8829d1a5c5cd622ad151b3f4bce919106927df193a1159742e35
+machine_hash: bd9128f0e6a546cac81e60e5dcdc3ab8c2ecdb7c5d0a36f832df8ef12660634e
 product: raycast
 product_name: Raycast
 record:
@@ -44,12 +44,11 @@ record:
   title: 2 Interface Experience changes in Raycast macos-v1 0.26.3
   type: change
 related_changes:
-- '[[Changes/Notion/2020-09-02-polished-some-rough-edges-on-the-full-template-gallery-button-at-the-bottom-righ|Polished
-  some rough edges on the ↗ Full template gallery button at the bottom right…]]'
-- '[[Changes/Descript/2020-09-08-now-you-can-name-or-rename-published-pages-directly-in-the-published-pages-menu|Rename
-  Published Pages]]'
 - '[[Changes/Descript/2020-09-08-we-ve-recently-updated-our-drive-switching-view-in-the-left-hand-sidebar-of-the|Re-designed
   Drive Switcher View]]'
+- '[[Changes/Raycast/2020-09-08-calendar-check-your-schedule-and-join-conference-calls|Calendar:
+  Check your schedule and join conference calls]]'
+- '[[Changes/Raycast/2020-09-08-drafts|Drafts]]'
 source_release: '[[Releases/Raycast/raycast-2020-09-08-macos-v1-0-26-3-fc47ec06|raycast-2020-09-08-macos-v1-0-26-3-fc47ec06]]'
 source_type: raycast_changelog
 theme: interface-experience
@@ -61,6 +60,8 @@ type: change
 # 2 Interface Experience changes in Raycast macos-v1 0.26.3
 
 **Raycast** · 2020-09-08 · [[Themes/interface-experience|Interface Experience]] · Digest · [Official source](https://www.raycast.com/changelog/macos-v1/0-26-3) · from [[Releases/Raycast/raycast-2020-09-08-macos-v1-0-26-3-fc47ec06|Raycast macos-v1 0.26.3]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -78,8 +79,8 @@ Source: https://www.raycast.com/changelog/macos-v1/0-26-3
 
 - [[Changes/Raycast/2020-09-08-added-the-lock-screen-command-to-the-raycast-system-extension-simply-execute-the|Added the Lock Screen command to the Raycast System extension]] · Developer Workflow
 - [[Changes/Raycast/2020-09-08-3-apps-and-integrations-changes-in-raycast-macos-v1-0-26-3|3 Apps and Integrations changes in Raycast macos-v1 0.26.3]] · Apps and Integrations
-- [[Changes/Raycast/2020-09-08-calendar-check-your-schedule-and-join-conference-calls|Calendar: Check your schedule and join conference calls]] · Automation and Scheduling
-- [[Changes/Raycast/2020-09-08-drafts|Drafts]] · Developer Workflow
+- [[Changes/Raycast/2020-09-08-calendar-check-your-schedule-and-join-conference-calls|Calendar: Check your schedule and join conference calls]] · Interface Experience
+- [[Changes/Raycast/2020-09-08-drafts|Drafts]] · Interface Experience
 - [[Changes/Raycast/2020-09-08-2-other-changes-in-raycast-macos-v1-0-26-3|2 other changes in Raycast macos-v1 0.26.3]] · Other changes
 <!-- chronolog:end -->
 
@@ -87,13 +88,13 @@ Source: https://www.raycast.com/changelog/macos-v1/0-26-3
 ## Nearby in Interface Experience
 
 - Earlier: 2020-09-08 · Descript · [[Changes/Descript/2020-09-08-we-ve-recently-updated-our-drive-switching-view-in-the-left-hand-sidebar-of-the|Re-designed Drive Switcher View]]
-- Later: 2020-09-22 · Raycast · [[Changes/Raycast/2020-09-22-jira-added-support-for-new-date-picker-and-date-time-picker-fields-when-creating|Jira: Added support for new date picker and date-time picker fields when creating issues]]
+- Later: 2020-09-16 · Raycast · [[Changes/Raycast/2020-09-16-added-escape-as-a-quick-way-to-get-to-the-root-search-from-everywhere|Added ⌘ Escape as a quick way to get to the root search from everywhere]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: d0ec7e13c4d7c7f731d543ae39e92e273019e2e7b3ac819f2bdfd63f8bfe75c0
+machine_hash: c932089e7c3c282c8172f2c553980007c3ca870166aa92d443234811a28c34a5
 product: open-webui
 product_name: Open WebUI
 record:
@@ -70,6 +70,8 @@ type: change
 # **📱 Mobile Accessibility**
 
 **Open WebUI** · 2024-04-16 · [[Themes/accessibility-localization|Accessibility and Localization]] · [Official source](https://github.com/open-webui/open-webui/releases/tag/v0.1.119) · from [[Releases/Open WebUI/open-webui-2024-04-16-v0-1-119-github-151455027-5e225ace|v0.1.119]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -97,7 +99,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-11-19 · Raycast · [[Changes/Raycast/2020-11-19-improved-searching-for-localized-application-and-preference-names|Improved searching for localized application and preference names]]
+- Earliest classified record in the tracked set (unreviewed): 2020-11-19 · Raycast · [[Changes/Raycast/2020-11-19-improved-searching-for-localized-application-and-preference-names|Improved searching for localized application and preference names]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

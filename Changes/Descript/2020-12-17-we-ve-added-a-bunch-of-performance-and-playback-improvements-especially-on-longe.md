@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: acf577faaf1e4f977780828371efd46a3067168759a3b87954380e0962b6891d
+machine_hash: 3f475a2cdd0e1d48d47634e58bdafe3406b83deaa9346d8c8c4369a3f5586a04
 product: descript
 product_name: Descript
 record:
@@ -61,6 +61,8 @@ type: change
 # Descript adds a bunch of performance and playback improvements, especially on longer…
 
 **Descript** · 2020-12-17 · [[Themes/reliability-performance|Reliability and Performance]] · [Official source](https://feedback.descript.com/changelog/improvements-for-long-compositions) · from [[Releases/Descript/descript-2020-12-17-5fdb6c85751aa3699b222ab8-76e6bd04|Improvements for long compositions]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -85,7 +87,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: launch
-machine_hash: 002cdbbb35a0700f447b07725a6d013085fd687278d35b113923e141952f7009
+machine_hash: 18fd8569d61343ea30ebbec29048a701e03eec669d2d21493090420e715aad51
 product: replit
 product_name: Replit
 record:
@@ -65,6 +65,8 @@ type: change
 # Block malicious packages with Package Firewall
 
 **Replit** · 2026-06-12 · [[Themes/agent-mode|Agent Mode]] · Launch · [Official source](https://docs.replit.com/updates/2026/06/12/changelog) · from [[Releases/Replit/replit-2026-06-12-2026-06-12-d92f034f|Replit updates — 2026-06-12]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -78,7 +80,6 @@ type: change
 
 - [[Changes/Replit/2026-06-12-faster-slide-import-and-export|Faster slide import and export]] · Reliability and Performance
 - [[Changes/Replit/2026-06-12-customize-agent-with-workspace-instructions-and-skills|Customize Agent with workspace instructions and skills]] · Agent Mode
-- [[Changes/Replit/2026-06-12-agent|Agent]] · Agent Mode
 - [[Changes/Replit/2026-06-12-choose-which-production-alerts-reach-your-inbox|Choose which production alerts reach your inbox]] · Safety and Privacy
 - [[Changes/Replit/2026-06-12-add-visual-references-when-you-generate-media-on-canvas|Add visual references when you generate media on Canvas]] · Files and Data
 - [[Changes/Replit/2026-06-12-security|Security]] · Safety and Privacy
@@ -94,7 +95,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

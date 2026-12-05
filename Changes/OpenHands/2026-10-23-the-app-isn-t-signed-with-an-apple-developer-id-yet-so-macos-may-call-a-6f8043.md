@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 9b08afc155af67b40d232563f28a8277c9256e1b24a7cebc756065a1d213ea48
+machine_hash: 257f413213df68065239716375e9539e2fa5b30ecc80b4e25c23d748bf15e7df
 product: openhands
 product_name: OpenHands
 record:
@@ -59,6 +59,8 @@ type: change
 # The app isn't signed with an Apple Developer ID yet, so macOS may call a
 
 **OpenHands** · 2026-10-23 · [[Themes/mobile-desktop|Mobile and Desktop]] · [Official source](https://github.com/OpenHands/OpenHands/releases/tag/v1.33.0) · from [[Releases/OpenHands/openhands-2026-10-23-v1-33-0-github-421895037-4944fa1e|v1.33.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,7 +88,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

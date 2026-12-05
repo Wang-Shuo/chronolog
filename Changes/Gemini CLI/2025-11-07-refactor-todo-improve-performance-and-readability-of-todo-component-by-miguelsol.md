@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 33c8c891cbf854d872db90a3757c8971f6f9fb18b569255552842405e2fce710
+machine_hash: 92902df7fc6d184a59bf29bb2dfa074fdc22b8a2cf793c7e47e85d3b29e4b5ee
 product: gemini-cli
 product_name: Gemini CLI
 record:
@@ -58,6 +58,8 @@ type: change
 # refactor(todo): improve performance and readability of todo component
 
 **Gemini CLI** · 2025-11-07 · [[Themes/reliability-performance|Reliability and Performance]] · [Official source](https://github.com/google-gemini/gemini-cli/releases/tag/v0.13.0) · from [[Releases/Gemini CLI/gemini-cli-2025-11-07-v0-13-0-github-260462305-15cfa0b7|Release v0.13.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -95,7 +97,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

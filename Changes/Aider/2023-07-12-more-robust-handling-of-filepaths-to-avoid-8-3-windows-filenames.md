@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 7119f86ff24208b318d67392e264660f205e52a944f1ee6c46bd1a823b33d4f7
+machine_hash: 92f79ef31d17a2992690cfeafbdf1bda6dedce83bc1f05dc36fbc80adbf6165a
 product: aider
 product_name: Aider
 record:
@@ -59,6 +59,8 @@ type: change
 # More robust handling of filepaths, to avoid 8.3 windows filenames
 
 **Aider** · 2023-07-12 · [[Themes/reliability-performance|Reliability and Performance]] · [Official source](https://github.com/Aider-AI/aider/releases/tag/v0.8.3) · from [[Releases/Aider/aider-2023-07-12-v0-8-3-github-111880787-1670b688|v0.8.3]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,7 +89,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

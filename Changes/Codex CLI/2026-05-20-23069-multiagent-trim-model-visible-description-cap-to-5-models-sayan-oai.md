@@ -1,23 +1,13 @@
 ---
 card_id: codex-cli-2026-05-20-78b5f5
 date: '2026-05-20'
-description: 'Codex CLI · 2026-05-20 · Model Support: #23069 multiagent: trim model-visible
+description: 'Codex CLI · 2026-05-20 · Other changes: #23069 multiagent: trim model-visible
   description, cap to 5 models @sayan-oai'
-diffusion:
-  first_in_tracked: '[[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We
-    made more improvements to the ChatGPT model!]]'
-  inference: No adoption, equivalence, or causation claim.
-  lag_days: 1227
-  relation: same-theme-chronology
-  role: later-observed
-  scope: tracked-products-only
-  theme: model-support
-  tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: e3387efb2dfde9bee6440c89606f7522b8fdb3258975b06e621d7360ad18b903
+machine_hash: 2c89d0f4d6db0168759bbdba6e22748ee1f0f438776409413a287b47da4d0d5a
 product: codex-cli
 product_name: Codex CLI
 record:
@@ -39,19 +29,20 @@ record:
   slug: 23069-multiagent-trim-model-visible-description-cap-to-5-models-sayan-oai
   source_release: codex-cli-2026-05-20-rust-v0-132-0-github-325545332-3345c1c4
   source_type: github_releases
-  theme: model-support
+  theme: uncategorized
+  theme_resolution: evidence-bound-semantic-review-v1
+  theme_review:
+    rationale: The implementation note does not establish which model or multiagent
+      capability changed.
+    reviewed_on: '2026-11-10'
+    reviewer: Codex · archived-evidence semantic review
+    source_sha256: eef63bdc5503b273be60279e7ccc464b4dfdf40ee293de3dfbfbb4efcc0d6038
+    theme: uncategorized
   title: '#23069 multiagent: trim model-visible description, cap to 5 models @sayan-oai'
   type: change
-related_changes:
-- '[[Changes/HeyGen/2026-05-19-avatar-v-is-now-accessible-through-the-heygen-api-bringing-production-grade-avat|Avatar
-  V is now accessible through the HeyGen API, bringing production-grade avatar…]]'
-- '[[Changes/Microsoft 365 Copilot/2026-05-19-openai-s-gpt-5-5-thinking-available-in-copilot-chat-android-windows-ios-mac-web|OpenAI''s
-  GPT 5.5 Thinking available in Copilot Chat Android, Windows, iOS, Mac…]]'
-- '[[Changes/Microsoft 365 Copilot/2026-05-19-openai-s-gpt-5-5-instant-available-in-copilot-chat-android-windows-ios-mac-web-m|OpenAI''s
-  GPT‑5.5 Instant available in Copilot Chat Android, Windows, iOS, Mac…]]'
 source_release: '[[Releases/Codex CLI/codex-cli-2026-05-20-rust-v0-132-0-github-325545332-3345c1c4|codex-cli-2026-05-20-rust-v0-132-0-github-325545332-3345c1c4]]'
 source_type: github_releases
-theme: model-support
+theme: uncategorized
 title: '♯23069 multiagent: trim model-visible description, cap to 5 models @sayan-oai'
 type: change
 ---
@@ -59,7 +50,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # #23069 multiagent: trim model-visible description, cap to 5 models @sayan-oai
 
-**Codex CLI** · 2026-05-20 · [[Themes/model-support|Model Support]] · [Official source](https://github.com/openai/codex/releases/tag/rust-v0.132.0) · from [[Releases/Codex CLI/codex-cli-2026-05-20-rust-v0-132-0-github-325545332-3345c1c4|0.132.0]]
+**Codex CLI** · 2026-05-20 · Other changes · [Official source](https://github.com/openai/codex/releases/tag/rust-v0.132.0) · from [[Releases/Codex CLI/codex-cli-2026-05-20-rust-v0-132-0-github-325545332-3345c1c4|0.132.0]]
+
+Theme classification reviewed: 2026-11-10 · Codex · archived-evidence semantic review. This is not a capability launch-date review.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -85,16 +78,11 @@ type: change
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Model Support
 
-- Earlier: 2026-05-19 · Microsoft 365 Copilot · [[Changes/Microsoft 365 Copilot/2026-05-19-openai-s-gpt-5-5-instant-available-in-copilot-chat-android-windows-ios-mac-web-m|OpenAI's GPT‑5.5 Instant available in Copilot Chat Android, Windows, iOS, Mac…]]
-- Later: 2026-05-20 · GitHub Copilot CLI · [[Changes/GitHub Copilot CLI/2026-05-20-shell-tool-calls-succeed-even-when-the-model-omits-the-description-parameter|Shell tool calls succeed even when the model omits the description parameter]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
-## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 3894add1d54a83e7942996e715c32936c693a7e8aa3aa448cf9749c6b2611e7c
+machine_hash: b1069133227a11d4fd31342fa8ab092b368ecaaa7ac20af6baf94ad4c78ef5e7
 product: elevenlabs
 product_name: ElevenLabs
 record:
@@ -46,11 +46,12 @@ record:
   title: JavaScript SDK
   type: change
 related_changes:
+- '[[Changes/Superwhisper/2026-08-28-windows-context-menu-integration-open-with-and-show-more-options-transcribe-with|Windows
+  context menu integration "Open with..." and Show more options…]]'
 - '[[Changes/v0/2026-08-28-2-apps-and-integrations-changes-in-gpt-5-6-sol-sign-in-inside-previews|2
   Apps and Integrations changes in GPT-5.6 Sol, sign-in inside previews…]]'
 - '[[Changes/Codex CLI/2026-08-29-11-apps-and-integrations-changes-in-rust-v0-151-0|11
   Apps and Integrations changes in rust-v0.151.0]]'
-- '[[Changes/ElevenLabs/2026-08-31-sdk-releases|SDK releases]]'
 source_release: '[[Releases/ElevenLabs/elevenlabs-2026-08-31-2026-08-31-cce0450b|elevenlabs-2026-08-31-2026-08-31-cce0450b]]'
 source_type: elevenlabs_changelog
 theme: apps-integrations
@@ -62,6 +63,8 @@ type: change
 # JavaScript SDK
 
 **ElevenLabs** · 2026-08-31 · [[Themes/apps-integrations|Apps and Integrations]] · Launch · [Official source](https://elevenlabs.io/docs/changelog/2026/8/31) · from [[Releases/ElevenLabs/elevenlabs-2026-08-31-2026-08-31-cce0450b|ElevenLabs updates — 2026-08-31]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -75,10 +78,9 @@ type: change
 
 - [[Changes/ElevenLabs/2026-08-31-dubbing|Dubbing]] · Files and Data
 - [[Changes/ElevenLabs/2026-08-31-elevenlabs-cli|ElevenLabs CLI]] · Agent Mode
-- [[Changes/ElevenLabs/2026-08-31-sdk-releases|SDK releases]] · Apps and Integrations
 - [[Changes/ElevenLabs/2026-08-31-elevenagents|ElevenAgents]] · Agent Mode
 - [[Changes/ElevenLabs/2026-08-31-python-sdk|Python SDK]] · Multimodal Input
-- [[Changes/ElevenLabs/2026-08-31-android-sdk|Android SDK]] · Mobile and Desktop
+- [[Changes/ElevenLabs/2026-08-31-android-sdk|Android SDK]] · Apps and Integrations
 - [[Changes/ElevenLabs/2026-08-31-elevenagents-ca07b9|ElevenAgents]] · Multimodal Input
 <!-- chronolog:end -->
 
@@ -92,7 +94,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

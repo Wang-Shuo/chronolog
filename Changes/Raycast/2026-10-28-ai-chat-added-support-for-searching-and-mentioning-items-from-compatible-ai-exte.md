@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 6ec2ab8ea949d08b00e7fe23b41b62c5cdcb06f78d4a38686c9a36d9cc5f1d12
+machine_hash: d7e6999fec5e15772fb4f5d21b20138bc893fb4dbe8ddbd586ae7d4438ae4576
 product: raycast
 product_name: Raycast
 record:
@@ -64,6 +64,8 @@ type: change
 # AI Chat : Added support for searching and mentioning items from compatible AI…
 
 **Raycast** · 2026-10-28 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://www.raycast.com/changelog/macos/2-10) · from [[Releases/Raycast/raycast-2026-10-28-macos-2-10-11461f40|Raycast macos 2.10]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -75,7 +77,7 @@ type: change
 <!-- chronolog:begin region="context" -->
 ## Also in this release
 
-- [[Changes/Raycast/2026-10-28-ai-chat-long-chats-now-open-scroll-and-stream-replies-faster-while-using-less-me|AI Chat : Long chats now open, scroll, and stream replies faster while using less memory]] · Memory and Personalization
+- [[Changes/Raycast/2026-10-28-ai-chat-long-chats-now-open-scroll-and-stream-replies-faster-while-using-less-me|AI Chat : Long chats now open, scroll, and stream replies faster while using less memory]] · Reliability and Performance
 - [[Changes/Raycast/2026-10-28-ai-added-the-same-reasoning-effort-shortcut-to-model-preference|AI: Added the same reasoning effort shortcut to model preference]] · Model Support
 - [[Changes/Raycast/2026-10-28-my-schedule-added-missing-copy-event-attendee-actions|My Schedule: Added missing Copy Event Attendee actions]] · Automation and Scheduling
 - [[Changes/Raycast/2026-10-28-notes-hide-while-screen-recording-is-back-on-golden-gate-only-macos-27-this-will|Notes : Hide while screen recording is back on Golden Gate only (macOS 27+)…]] · Collaboration
@@ -96,7 +98,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

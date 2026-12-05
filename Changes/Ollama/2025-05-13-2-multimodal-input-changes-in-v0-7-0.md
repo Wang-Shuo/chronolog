@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 1bb643542c838940d5047f1a20462492efa64c686723c1f52a29cef0ad4223be
+machine_hash: f2f4b715f1e14378cf5f0e432f1e8f025f6c5fe05ba4112efb7d6e827010b3b7
 product: ollama
 product_name: Ollama
 record:
@@ -43,9 +43,9 @@ record:
   title: 2 Multimodal Input changes in v0.7.0
   type: change
 related_changes:
+- '[[Changes/Descript/2025-04-22-avatars|Avatars]]'
 - '[[Changes/Ollama/2025-04-26-add-support-for-meta-s-llama-4-https-ollama-com-library-llama4-multimodal-models|Add
   support for Meta''s Llama 4((source link) multimodal models]]'
-- '[[Changes/Descript/2025-05-06-new-in-home-ai-video-maker|New in Home—AI video maker]]'
 - '[[Changes/Descript/2025-05-08-in-order-to-resolve-an-issue-related-to-content-protection-the-screen-recorder-o|In
   order to resolve an issue related to content protection, the Screen recorder…]]'
 source_release: '[[Releases/Ollama/ollama-2025-05-13-v0-7-0-github-218121239-0c42c5c9|ollama-2025-05-13-v0-7-0-github-218121239-0c42c5c9]]'
@@ -59,6 +59,8 @@ type: change
 # 2 Multimodal Input changes in v0.7.0
 
 **Ollama** · 2025-05-13 · [[Themes/multimodal|Multimodal Input]] · Digest · [Official source](https://github.com/ollama/ollama/releases/tag/v0.7.0) · from [[Releases/Ollama/ollama-2025-05-13-v0-7-0-github-218121239-0c42c5c9|v0.7.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -89,7 +91,7 @@ Source: https://github.com/ollama/ollama/releases/tag/v0.7.0
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

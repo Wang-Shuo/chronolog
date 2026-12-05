@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: fe9d077ac910da526b0df19f92916b33a49c0d480b1e323d77a6f06302c7b461
+machine_hash: fa708ef19802c7aed6f8e75a8b30b68ebed9d07d3aa5c2aa069cb6caf66e7a01
 product: claude-code
 product_name: Claude Code
 record:
@@ -44,11 +44,12 @@ record:
   title: Changed skills synced from claude.ai in cloud sessions to be named…
   type: change
 related_changes:
+- '[[Changes/Superwhisper/2026-09-09-superwhisper-is-now-available-on-android-tap-the-floating-bubble-to-dictate-into|Superwhisper
+  is now available on Android]]'
 - '[[Changes/Dify/2026-09-10-skill-packages-built-on-windows-failed-with-a-misleading-error-a-skill-md-using|Skill
   packages built on Windows failed with a misleading error. A SKILL.md…]]'
 - '[[Changes/Windsurf/2026-09-10-introducing-fusion-in-devin-desktop-and-devin-cli-https-exafunction-github-io-pu|!Introducing
   Fusion in Devin Desktop and Devin…]]'
-- '[[Changes/Windsurf/2026-09-10-devin-desktop|Devin Desktop]]'
 source_release: '[[Releases/Claude Code/claude-code-2026-09-11-v2-1-269-github-387243742-288e9189|claude-code-2026-09-11-v2-1-269-github-387243742-288e9189]]'
 source_type: github_releases
 theme: mobile-desktop
@@ -60,6 +61,8 @@ type: change
 # Changed skills synced from claude.ai in cloud sessions to be named…
 
 **Claude Code** · 2026-09-11 · [[Themes/mobile-desktop|Mobile and Desktop]] · [Official source](https://github.com/anthropics/claude-code/releases/tag/v2.1.269) · from [[Releases/Claude Code/claude-code-2026-09-11-v2-1-269-github-387243742-288e9189|v2.1.269]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,14 +90,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Mobile and Desktop
 
-- Earlier: 2026-09-10 · Windsurf · [[Changes/Windsurf/2026-09-10-devin-desktop|Devin Desktop]]
-- Later: 2026-09-11 · OpenClaw · [[Changes/OpenClaw/2026-09-11-16-mobile-and-desktop-changes-in-v2026-9-4|16 Mobile and Desktop changes in v2026.9.4]]
+- Earlier: 2026-09-10 · Windsurf · [[Changes/Windsurf/2026-09-10-introducing-fusion-in-devin-desktop-and-devin-cli-https-exafunction-github-io-pu|!Introducing Fusion in Devin Desktop and Devin…]]
+- Later: 2026-09-11 · Devin · [[Changes/Devin/2026-09-11-teams-parity-improvements|Teams Parity Improvements]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

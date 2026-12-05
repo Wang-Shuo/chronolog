@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: ce83e97aad82371f84bc066062c725765f68f582daa8feb2dd40d1b1d842b26e
+machine_hash: d176da04c9a49533040541b185f82be3d393991ce2d8a4a4dc727903061ff707
 product: v0
 product_name: v0
 record:
@@ -57,6 +57,8 @@ type: change
 # Improved code-server loading speed for fresh VMs
 
 **v0** · 2026-03-12 · [[Themes/reliability-performance|Reliability and Performance]] · [Official source](https://v0.app/changelog#2026-03-12) · from [[Releases/v0/v0-2026-03-12-2026-03-12-6e6ec641|Bug fixes and improvements for Mar 12th]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -83,7 +85,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 4a1166e87784a57f516673359e398bf3587bc7526cc672cbac9815c4f47df70a
+machine_hash: 4c19e99627d4ba53ad9bc4f24544df24bd3ac88e9cd56756064d2b5e7af41d86
 product: claude-code
 product_name: Claude Code
 record:
@@ -43,7 +43,8 @@ record:
     first…'
   type: change
 related_changes:
-- '[[Changes/Replit/2026-06-05-agent|Agent]]'
+- '[[Changes/OpenCode/2026-06-05-core-running-subagents-can-now-be-sent-to-the-background-so-you-can-keep-working|Core
+  Running subagents can now be sent to the background so you can keep working]]'
 - '[[Changes/Replit/2026-06-05-improve-your-search-ranking-with-seo-agent|Improve
   your search ranking with SEO Agent]]'
 - '[[Changes/Replit/2026-06-05-sell-physical-products-with-shopify|Sell physical products
@@ -60,6 +61,8 @@ type: change
 # `claude agents`: typing a URL into the list now filters to the session whose first…
 
 **Claude Code** · 2026-06-06 · [[Themes/agent-mode|Agent Mode]] · [Official source](https://github.com/anthropics/claude-code/releases/tag/v2.1.166) · from [[Releases/Claude Code/claude-code-2026-06-06-v2-1-166-github-335118845-ef990727|v2.1.166]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,7 +90,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

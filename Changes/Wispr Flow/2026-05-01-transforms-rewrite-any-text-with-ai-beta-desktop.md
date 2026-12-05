@@ -1,23 +1,24 @@
 ---
 card_id: wispr-flow-2026-05-01-b2ad65
 date: '2026-05-01'
-description: 'Wispr Flow · 2026-05-01 · Mobile and Desktop: Transforms lets you highlight
-  any text, press a shortcut, and have Flow rewrite it using AI. It works anywhere…'
+description: 'Wispr Flow · 2026-05-01 · Pricing Model: Transforms lets you highlight
+  any text, press a shortcut, and have Flow rewrite it using AI. It works anywhere
+  Flow…'
 diffusion:
-  first_in_tracked: '[[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command
-    + R to insert a speaker label (ctrl + R on Windows)]]'
+  first_in_tracked: '[[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer
+    Invoices]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 2728
+  lag_days: 2851
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
-  theme: mobile-desktop
+  theme: pricing-model
   tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 3a40746966a9e0aa8e87186446dee94fb55ee8dc7c0858b152fbedf700f0b7f5
+machine_hash: 7ea5733cdcaf03f1a6c2e75c9fc47ce22abe0dfd0491f3b90d0c372925c1cc31
 product: wispr-flow
 product_name: Wispr Flow
 record:
@@ -121,19 +122,19 @@ record:
   slug: transforms-rewrite-any-text-with-ai-beta-desktop
   source_release: wispr-flow-2026-05-01-2026-05-01-1a235a49
   source_type: wispr_flow_changelog
-  theme: mobile-desktop
+  theme: pricing-model
+  theme_resolution: semantic-boundary-review-v1
   title: 'Transforms: Rewrite any text with AI (Beta) (Desktop)'
   type: change
 related_changes:
-- '[[Changes/Cursor/2026-04-29-the-agents-that-run-in-the-cursor-desktop-app-cli-and-web-app-are-now-accessible|The
-  agents that run in the Cursor desktop app, CLI, and web app are now accessible…]]'
-- '[[Changes/Codex CLI/2026-04-30-3-mobile-and-desktop-changes-in-rust-v0-128-0|3
-  Mobile and Desktop changes in rust-v0.128.0]]'
-- '[[Changes/Wispr Flow/2026-05-01-scratchpad-a-notepad-that-lives-on-top-of-everything-beta-desktop|Scratchpad:
-  A notepad that lives on top of everything (Beta) (Desktop)]]'
+- '[[Changes/Claude Code/2026-04-22-opentelemetry-user-prompt-events-now-include-command-name-and-command-source-for|OpenTelemetry:
+  user_prompt events now include command_name and command_source…]]'
+- '[[Changes/Lovable/2026-04-24-add-payments-to-your-app|Add payments to your app]]'
+- '[[Changes/Dify/2026-04-29-7-pricing-model-changes-in-1-14-0|7 Pricing Model changes
+  in 1.14.0]]'
 source_release: '[[Releases/Wispr Flow/wispr-flow-2026-05-01-2026-05-01-1a235a49|wispr-flow-2026-05-01-2026-05-01-1a235a49]]'
 source_type: wispr_flow_changelog
-theme: mobile-desktop
+theme: pricing-model
 title: 'Transforms: Rewrite any text with AI (Beta) (Desktop)'
 type: change
 ---
@@ -141,7 +142,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # Transforms: Rewrite any text with AI (Beta) (Desktop)
 
-**Wispr Flow** · 2026-05-01 · [[Themes/mobile-desktop|Mobile and Desktop]] · Launch · [Official source](https://wisprflow.ai/whats-new#may-1-2026) · from [[Releases/Wispr Flow/wispr-flow-2026-05-01-2026-05-01-1a235a49|Wispr Flow updates — 2026-05-01]]
+**Wispr Flow** · 2026-05-01 · [[Themes/pricing-model|Pricing Model]] · Launch · [Official source](https://wisprflow.ai/whats-new#may-1-2026) · from [[Releases/Wispr Flow/wispr-flow-2026-05-01-2026-05-01-1a235a49|Wispr Flow updates — 2026-05-01]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -199,20 +202,20 @@ type: change
 <!-- chronolog:begin region="context" -->
 ## Also in this release
 
-- [[Changes/Wispr Flow/2026-05-01-scratchpad-a-notepad-that-lives-on-top-of-everything-beta-desktop|Scratchpad: A notepad that lives on top of everything (Beta) (Desktop)]] · Mobile and Desktop
+- [[Changes/Wispr Flow/2026-05-01-scratchpad-a-notepad-that-lives-on-top-of-everything-beta-desktop|Scratchpad: A notepad that lives on top of everything (Beta) (Desktop)]] · Interface Experience
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Mobile and Desktop
+## Nearby in Pricing Model
 
-- Earlier: 2026-04-30 · Codex CLI · [[Changes/Codex CLI/2026-04-30-3-mobile-and-desktop-changes-in-rust-v0-128-0|3 Mobile and Desktop changes in rust-v0.128.0]]
-- Later: 2026-05-03 · Ollama · [[Changes/Ollama/2026-05-03-3-mobile-and-desktop-changes-in-v0-23-0|3 Mobile and Desktop changes in v0.23.0]]
+- Earlier: 2026-04-29 · Dify · [[Changes/Dify/2026-04-29-7-pricing-model-changes-in-1-14-0|7 Pricing Model changes in 1.14.0]]
+- Later: 2026-05-04 · ElevenLabs · [[Changes/ElevenLabs/2026-05-04-workspaces|Workspaces]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

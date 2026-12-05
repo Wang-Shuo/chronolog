@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 54e13d53967d016f2e1a00dd4f0bb63d239aab934c013762f0ae504d3a05a548
+machine_hash: 5f4ce561a493121423f681ead5951aed2d91801a986220f71459c0c4103e37f9
 product: dify
 product_name: Dify
 record:
@@ -96,8 +96,8 @@ record:
   title: 20 Safety and Privacy changes in 1.16.0
   type: change
 related_changes:
-- '[[Changes/Lovable/2026-07-16-choose-which-wiz-policies-run-during-security-scans|Choose
-  which Wiz policies run during security scans]]'
+- '[[Changes/Lovable/2026-07-16-reuse-your-workspace-identity-in-the-apps-you-build|Reuse
+  your workspace identity in the apps you build]]'
 - '[[Changes/Raycast/2026-07-16-apple-shortcuts-fixed-running-shortcuts-requiring-already-provided-automation-pe|Apple
   Shortcuts: Fixed running shortcuts requiring already provided automation permission]]'
 - '[[Changes/Claude Code/2026-07-17-3-safety-and-privacy-changes-in-v2-1-212|3 Safety
@@ -113,6 +113,8 @@ type: change
 # 20 Safety and Privacy changes in 1.16.0
 
 **Dify** · 2026-07-17 · [[Themes/safety-privacy|Safety and Privacy]] · Digest · [Official source](https://github.com/langgenius/dify/releases/tag/1.16.0) · from [[Releases/Dify/dify-2026-07-17-1-16-0-github-355594285-636849e9|v1.16.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -195,7 +197,7 @@ Source: https://github.com/langgenius/dify/releases/tag/1.16.0
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

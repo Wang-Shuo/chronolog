@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: fdc8a0cdbcaf4b855b42c386f6d308597be2b15db7ad88c9c8a288ffef24333c
+machine_hash: 63ca64030baaab5bb9e6662655b93fb7c6ece45a75f8b75602197d2fd15ca800
 product: cursor
 product_name: Cursor
 record:
@@ -64,6 +64,8 @@ type: change
 # Organizations
 
 **Cursor** · 2026-06-03 · [[Themes/enterprise-admin|Enterprise and Administration]] · Launch · [Official source](https://cursor.com/changelog/enterprise-organizations) · from [[Releases/Cursor/cursor-2026-06-03-organizations-for-cursor-enterprise-https-cursor-com-changelog-e-b5c7f576|Organizations for Cursor Enterprise]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -79,7 +81,7 @@ type: change
 - [[Changes/Cursor/2026-06-03-3-collaboration-changes-in-organizations-for-cursor-enterprise|3 Collaboration changes in Organizations for Cursor Enterprise]] · Collaboration
 - [[Changes/Cursor/2026-06-03-groups-are-a-lightweight-collection-of-users-that-can-sit-across-or-within-teams|Groups]] · Collaboration
 - [[Changes/Cursor/2026-06-03-enterprise-customers-can-now-manage-multiple-cursor-teams-from-one-place-with-di|Enterprise customers can now manage multiple Cursor teams from one place…]] · Safety and Privacy
-- [[Changes/Cursor/2026-06-03-teams|Teams]] · Collaboration
+- [[Changes/Cursor/2026-06-03-teams|Teams]] · Safety and Privacy
 - [[Changes/Cursor/2026-06-03-organization-level-idp-management|Organization-level IDP management]] · Other changes
 <!-- chronolog:end -->
 
@@ -93,7 +95,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
+- Earliest classified record in the tracked set (unreviewed): 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

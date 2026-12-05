@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 7841696fb81904b4ee3be95b1dbf806a7b08bef1d2abf40c3330fbedbca8dea8
+machine_hash: 460e5d977f46edb2b7f68a704a37e464b72950ad8f48d08cfed212c36b3e08ce
 product: kimi-code
 product_name: Kimi Code
 record:
@@ -67,6 +67,8 @@ type: change
 # 4 Context Window changes in Kimi Code 0.6.0
 
 **Kimi Code** · 2026-05-29 · [[Themes/context-window|Context Window]] · Digest · [Official source](https://github.com/MoonshotAI/kimi-code/blob/main/docs/en/release-notes/changelog.md) · from [[Releases/Kimi Code/kimi-code-2026-05-29-0-6-0-a089212f|Kimi Code 0.6.0 (2026-05-29)]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -104,7 +106,7 @@ Source: https://github.com/MoonshotAI/kimi-code/blob/main/docs/en/release-notes/
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

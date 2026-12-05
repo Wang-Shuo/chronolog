@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: pricing
-machine_hash: 309d4ffe2d9e848d1aabf2d656420d141bc9f1e49973204f3da0d566f0cb6024
+machine_hash: 6f6e19f164e0a668bef651e1380da48e9d4b43dfc47e2cf996e6ef2b5615a4ec
 product: replit
 product_name: Replit
 record:
@@ -62,6 +62,8 @@ type: change
 # Organization subscription cancellation
 
 **Replit** · 2025-08-29 · [[Themes/pricing-model|Pricing Model]] · Pricing · [Official source](https://docs.replit.com/updates/2025/08/29/changelog) · from [[Releases/Replit/replit-2025-08-29-2025-08-29-e2004036|Replit updates — 2025-08-29]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -89,7 +91,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

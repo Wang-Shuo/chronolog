@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: fe24f098afe187a73b3a926693aecf3cbbc7be2a37159fc32daca26227d647e3
+machine_hash: 8d8e6dcfbe875c7f0350ea60248c7ea3dc34673a53af210e1a5d27a50bc8b519
 product: lovable
 product_name: Lovable
 record:
@@ -65,6 +65,8 @@ type: change
 # Download your codebase from Git settings
 
 **Lovable** · 2026-08-14 · [[Themes/editor-experience|Editor Experience]] · Launch · [Official source](https://docs.lovable.dev/changelog) · from [[Releases/Lovable/lovable-2026-08-14-2026-08-14-e5550355|Lovable updates — 2026-08-14]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -89,7 +91,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

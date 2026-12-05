@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 19fb83563fbb6c6a8f8109858244be090aaa0bebaeaf1ca511aebf436b3d0dd9
+machine_hash: 9c76dedbd1228c7b04069db6cefb13ab9e8cb3a13a7c037983ea9dfd9d05eb75
 product: openclaw
 product_name: OpenClaw
 record:
@@ -107,10 +107,9 @@ record:
   title: 15 Memory and Personalization changes in v2026.9.7
   type: change
 related_changes:
-- '[[Changes/ChatGPT/2026-09-29-you-can-use-your-chatgpt-account-to-sign-in-to-participating-products-without-cr|Sign
-  in to other products with ChatGPT]]'
 - '[[Changes/Claude Code/2026-09-29-changed-memory-so-that-auto-memory-can-no-longer-be-turned-on-from-a-background|Changed
   /memory so that Auto-memory can no longer be turned on from a background…]]'
+- '[[Changes/Windsurf/2026-09-29-devin-desktop|Devin Desktop]]'
 - '[[Changes/Devin/2026-09-30-context-tab|Context Tab]]'
 source_release: '[[Releases/OpenClaw/openclaw-2026-09-30-v2026-9-7-3d25d2bd|openclaw-2026-09-30-v2026-9-7-3d25d2bd]]'
 source_type: openclaw_changelog
@@ -123,6 +122,8 @@ type: change
 # 15 Memory and Personalization changes in v2026.9.7
 
 **OpenClaw** · 2026-09-30 · [[Themes/memory|Memory and Personalization]] · Digest · [Official source](https://docs.openclaw.ai/releases/2026.9.7) · from [[Releases/OpenClaw/openclaw-2026-09-30-v2026-9-7-3d25d2bd|v2026.9.7]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -197,7 +198,7 @@ Source: https://docs.openclaw.ai/releases/2026.9.7
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-20 · ChatGPT · [[Changes/ChatGPT/2023-07-20-we-re-starting-to-roll-out-custom-instructions-giving-you-more-control-over-chat-37833c|Custom instructions are rolling out in beta]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-20 · ChatGPT · [[Changes/ChatGPT/2023-07-20-we-re-starting-to-roll-out-custom-instructions-giving-you-more-control-over-chat-37833c|Custom instructions are rolling out in beta]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 487d09551b485f602c0d7c1f619f359b26e3a556043e8e3ed31be7db0611c738
+machine_hash: bc98246286bb0c25b35d68ad9e34a95e2b2079469b81cf09406d6a7d0248e1b2
 product: cursor
 product_name: Cursor
 record:
@@ -45,7 +45,8 @@ record:
   title: Apply chat suggestions
   type: change
 related_changes:
-- '[[Changes/Raycast/2023-11-02-smarter-quick-ai|Smarter Quick AI]]'
+- '[[Changes/Aider/2023-10-31-2-editor-experience-changes-in-v0-16-1|2 Editor Experience
+  changes in v0.16.1]]'
 - '[[Changes/Cursor/2023-11-03-cmd-k-diffs-these-now-obey-word-wrap-you-can-also-copy-from-the-red-text|Cmd-K
   diffs: these now obey word-wrap!]]'
 - '[[Changes/Dify/2023-11-06-chore-deps-bump-word-wrap-from-1-2-3-to-1-2-5-in-web-by-dependabot-in-https-gith|chore(deps):
@@ -61,6 +62,8 @@ type: change
 # Apply chat suggestions
 
 **Cursor** · 2023-11-10 · [[Themes/editor-experience|Editor Experience]] · [Official source](https://cursor.com/changelog/0-15-0-0-15-1) · from [[Releases/Cursor/cursor-2023-11-10-0-15-0-0-15-1-https-cursor-com-changelog-0-15-0-0-15-1-9dc9cadb|New models, Copilot++ beta]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,7 +90,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

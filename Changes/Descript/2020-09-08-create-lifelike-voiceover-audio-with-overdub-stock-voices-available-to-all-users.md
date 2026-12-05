@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: cf523eceb38b133c4cd4e76718b87e02979775c811f7520e4a25b3b5a7cebf5b
+machine_hash: 6eab70af092625d00c2c6e385732d620bcd36a4d61db39daac787593bef4ec4c
 product: descript
 product_name: Descript
 record:
@@ -61,6 +61,8 @@ type: change
 # Create lifelike voiceover audio with Overdub Stock Voices, available to all users…
 
 **Descript** · 2020-09-08 · [[Themes/voice|Voice and Audio]] · [Official source](https://feedback.descript.com/changelog/overdub-stock-voices-now-available-to-all-users) · from [[Releases/Descript/descript-2020-09-08-5f56bbc1ad66386e2760b622-8a8fba5a|Overdub Stock Voices now available to all users!]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -83,7 +85,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

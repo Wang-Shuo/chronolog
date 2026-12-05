@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: e51f88fa71a5c4650c7c2cdd000abe3da29a6016520721ff86d832e07dcc9d47
+machine_hash: d47c69aa8f7f8491dcdca4c056daf0f7e34a3abafc61d3a856f5898ddb723896
 product: open-webui
 product_name: Open WebUI
 record:
@@ -136,9 +136,10 @@ record:
   title: 18 Interface Experience changes in v0.12.0
   type: change
 related_changes:
-- '[[Changes/Claude Code/2026-10-09-improved-fullscreen-mode-the-link-under-the-mouse-pointer-is-now-underlined-to-s|Improved
-  fullscreen mode]]'
-- '[[Changes/Devin/2026-10-09-secrets-sheets|Secrets sheets]]'
+- '[[Changes/Raycast/2026-10-09-we-made-more-memory-and-performance-improvements-ai-chat-notes-and-settings-now|We
+  made more memory and performance improvements]]'
+- '[[Changes/Raycast/2026-10-09-root-search-localized-application-names-should-now-correctly-be-searchable|Root
+  Search : Localized application names should now correctly be searchable]]'
 - '[[Changes/Raycast/2026-10-09-4-interface-experience-changes-in-raycast-macos-2-7|4
   Interface Experience changes in Raycast macos 2.7]]'
 source_release: '[[Releases/Open WebUI/open-webui-2026-10-10-v0-12-0-github-409209575-f076e92b|open-webui-2026-10-10-v0-12-0-github-409209575-f076e92b]]'
@@ -152,6 +153,8 @@ type: change
 # 18 Interface Experience changes in v0.12.0
 
 **Open WebUI** · 2026-10-10 · [[Themes/interface-experience|Interface Experience]] · Digest · [Official source](https://github.com/open-webui/open-webui/releases/tag/v0.12.0) · from [[Releases/Open WebUI/open-webui-2026-10-10-v0-12-0-github-409209575-f076e92b|v0.12.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -230,7 +233,7 @@ Source: https://github.com/open-webui/open-webui/releases/tag/v0.12.0
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

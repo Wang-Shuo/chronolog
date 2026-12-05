@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 9143a26033d79b25c4f09a1db93d03488d8af859d75ade2f20d40d578c2e7bed
+machine_hash: 67ec35882193148bcbb1a1eee23e94314f550d2ff3e67cbc03357a311c6f094d
 product: raycast
 product_name: Raycast
 record:
@@ -62,6 +62,8 @@ type: change
 # Clipboard History : Added an option to save Universal Clipboard items…
 
 **Raycast** · 2026-10-09 · [[Themes/mobile-desktop|Mobile and Desktop]] · [Official source](https://www.raycast.com/changelog/macos/2-7) · from [[Releases/Raycast/raycast-2026-10-09-macos-2-7-72853197|Raycast macos 2.7]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -76,29 +78,29 @@ type: change
 - [[Changes/Raycast/2026-10-09-2-voice-and-audio-changes-in-raycast-macos-2-7|2 Voice and Audio changes in Raycast macos 2.7]] · Voice and Audio
 - [[Changes/Raycast/2026-10-09-2-apps-and-integrations-changes-in-raycast-macos-2-7|2 Apps and Integrations changes in Raycast macos 2.7]] · Apps and Integrations
 - [[Changes/Raycast/2026-10-09-2-model-support-changes-in-raycast-macos-2-7|2 Model Support changes in Raycast macos 2.7]] · Model Support
-- [[Changes/Raycast/2026-10-09-we-made-more-memory-and-performance-improvements-ai-chat-notes-and-settings-now|We made more memory and performance improvements]] · Memory and Personalization
-- [[Changes/Raycast/2026-10-09-root-search-localized-application-names-should-now-correctly-be-searchable|Root Search : Localized application names should now correctly be searchable]] · Accessibility and Localization
+- [[Changes/Raycast/2026-10-09-we-made-more-memory-and-performance-improvements-ai-chat-notes-and-settings-now|We made more memory and performance improvements]] · Interface Experience
+- [[Changes/Raycast/2026-10-09-root-search-localized-application-names-should-now-correctly-be-searchable|Root Search : Localized application names should now correctly be searchable]] · Interface Experience
 - [[Changes/Raycast/2026-10-09-2-automation-and-scheduling-changes-in-raycast-macos-2-7|2 Automation and Scheduling changes in Raycast macos 2.7]] · Automation and Scheduling
-- [[Changes/Raycast/2026-10-09-2-memory-and-personalization-changes-in-raycast-macos-2-7|2 Memory and Personalization changes in Raycast macos 2.7]] · Memory and Personalization
 - [[Changes/Raycast/2026-10-09-custom-ai-providers-you-can-now-give-custom-provider-models-raycast-s-web-search-a80f41|Custom AI Providers]] · Search and Browsing
 - [[Changes/Raycast/2026-10-09-ai-made-ai-requests-smaller-so-local-models-reply-to-a-simple-message-much-faste-aebf65|AI : Made AI requests smaller, so local models reply to a simple message much faster…]] · Pricing Model
 - [[Changes/Raycast/2026-10-09-4-interface-experience-changes-in-raycast-macos-2-7|4 Interface Experience changes in Raycast macos 2.7]] · Interface Experience
 - [[Changes/Raycast/2026-10-09-send-context-to-ai|Send Context to AI]] · Context Window
 - [[Changes/Raycast/2026-10-09-3-reliability-and-performance-changes-in-raycast-macos-2-7|3 Reliability and Performance changes in Raycast macos 2.7]] · Reliability and Performance
 - [[Changes/Raycast/2026-10-09-12-other-changes-in-raycast-macos-2-7|12 other changes in Raycast macos 2.7]] · Other changes
+- [[Changes/Raycast/2026-10-09-2-memory-and-personalization-changes-in-raycast-macos-2-7|2 other changes in Raycast macos 2.7]] · Other changes
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Mobile and Desktop
 
 - Earlier: 2026-10-08 · OpenClaw · [[Changes/OpenClaw/2026-10-08-3-mobile-and-desktop-changes-in-v2026-9-9|3 Mobile and Desktop changes in v2026.9.9]]
-- Later: 2026-10-09 · Replit · [[Changes/Replit/2026-10-09-replit-desktop-windows-preview-with-microsoft-and-nvidia|Replit Desktop Windows preview with Microsoft and NVIDIA]]
+- Later: 2026-10-09 · Wispr Flow · [[Changes/Wispr Flow/2026-10-09-stuck-meeting-uploads-now-finish-on-their-own-notetaker|Stuck meeting uploads now finish on their own (Notetaker)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

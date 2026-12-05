@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 8f3c45b1efac7234d1b2cb939f34c06ab0ba9980a5f19014cafeee04e1b29283
+machine_hash: 1075cd671f76b2d719053d7f432834b3cd6d8fbc7b3b73c9bf36ad9a0a0e83b3
 product: dify
 product_name: Dify
 record:
@@ -62,6 +62,8 @@ type: change
 # Ensure *.sh are LF-style, so that they can be used directly by Docker for Windows
 
 **Dify** · 2024-07-08 · [[Themes/mobile-desktop|Mobile and Desktop]] · [Official source](https://github.com/langgenius/dify/releases/tag/0.6.13) · from [[Releases/Dify/dify-2024-07-08-0-6-13-github-164437936-9fca9505|v0.6.13]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -93,7 +95,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

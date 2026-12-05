@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: e7dbd2c64e5b992b04d9f8d90c76344524c1b0c8a74768e9175ad0d1e5076aac
+machine_hash: 84f704c0d675cc6a1ccc8e2e915a2e74badbfe0ec9f7b629a3aa89532da93721
 product: elevenlabs
 product_name: ElevenLabs
 record:
@@ -46,9 +46,9 @@ record:
   title: MCP Server
   type: change
 related_changes:
+- '[[Changes/Lovable/2025-10-06-stripe-integration|Stripe integration]]'
 - '[[Changes/ElevenLabs/2025-10-07-javascript-sdk|JavaScript SDK]]'
 - '[[Changes/ElevenLabs/2025-10-07-python-sdk|Python SDK]]'
-- '[[Changes/ElevenLabs/2025-10-07-sdk-releases|SDK Releases]]'
 source_release: '[[Releases/ElevenLabs/elevenlabs-2025-10-07-2025-10-07-a74f7acb|elevenlabs-2025-10-07-2025-10-07-a74f7acb]]'
 source_type: elevenlabs_changelog
 theme: apps-integrations
@@ -60,6 +60,8 @@ type: change
 # MCP Server
 
 **ElevenLabs** · 2025-10-07 · [[Themes/apps-integrations|Apps and Integrations]] · Launch · [Official source](https://elevenlabs.io/docs/changelog/2025/10/7) · from [[Releases/ElevenLabs/elevenlabs-2025-10-07-2025-10-07-a74f7acb|ElevenLabs updates — 2025-10-07]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -77,7 +79,6 @@ type: change
 - [[Changes/ElevenLabs/2025-10-07-python-sdk|Python SDK]] · Apps and Integrations
 - [[Changes/ElevenLabs/2025-10-07-agents-platform-821aa5|Agents Platform]] · Agent Mode
 - [[Changes/ElevenLabs/2025-10-07-new-llm-models|New LLM Models]] · Model Support
-- [[Changes/ElevenLabs/2025-10-07-sdk-releases|SDK Releases]] · Apps and Integrations
 - [[Changes/ElevenLabs/2025-10-07-voice-management-a4407c|Voice Management]] · Voice and Audio
 - [[Changes/ElevenLabs/2025-10-07-agents-platform-f78196|Agents Platform]] · Agent Mode
 - [[Changes/ElevenLabs/2025-10-07-websocket-events|WebSocket Events]] · Agent Mode
@@ -93,7 +94,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

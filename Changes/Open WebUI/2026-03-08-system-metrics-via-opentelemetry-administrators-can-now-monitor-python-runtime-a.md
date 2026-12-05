@@ -1,24 +1,24 @@
 ---
 card_id: open-webui-2026-03-08-ba0d6d
 date: '2026-03-08'
-description: "Open WebUI · 2026-03-08 · Memory and Personalization: \U0001F4E1 **System
+description: "Open WebUI · 2026-03-08 · Reliability and Performance: \U0001F4E1 **System
   metrics via OpenTelemetry.** Administrators can now monitor Python runtime and system
   metrics…"
 diffusion:
-  first_in_tracked: '[[Changes/ChatGPT/2023-07-20-we-re-starting-to-roll-out-custom-instructions-giving-you-more-control-over-chat-37833c|Custom
-    instructions are rolling out in beta]]'
+  first_in_tracked: '[[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening
+    Projects is now much faster]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 962
+  lag_days: 2666
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
-  theme: memory
+  theme: reliability-performance
   tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 0f1cef8f28730b12bbd7abcfcb11fb73e67251d9cb6239db102ced6f09c02912
+machine_hash: 3a9867d8732e8d486a5f9624bcd2be2ad1185db1cb515d2809944f00f24b5cca
 product: open-webui
 product_name: Open WebUI
 record:
@@ -42,19 +42,26 @@ record:
   slug: system-metrics-via-opentelemetry-administrators-can-now-monitor-python-runtime-a
   source_release: open-webui-2026-03-08-v0-8-9-github-294335564-7bdc11cb
   source_type: github_releases
-  theme: memory
+  theme: reliability-performance
+  theme_resolution: evidence-bound-semantic-review-v1
+  theme_review:
+    rationale: CPU, memory, garbage collection and threads are runtime metrics.
+    reviewed_on: '2026-11-10'
+    reviewer: Codex · archived-evidence semantic review
+    source_sha256: 05864386a18117bdc8e6a7809e9b6ef626e245c68a89e60239b2971b61b3f6c1
+    theme: reliability-performance
   title: "\U0001F4E1 **System metrics via OpenTelemetry.** Administrators can now
     monitor Python…"
   type: change
 related_changes:
-- '[[Changes/Claude/2026-03-02-memory-for-free-users|Memory for free users]]'
-- '[[Changes/Codex CLI/2026-03-02-6-memory-and-personalization-changes-in-rust-v0-107-0|6
-  Memory and Personalization changes in rust-v0.107.0]]'
-- '[[Changes/Codex CLI/2026-03-05-5-memory-and-personalization-changes-in-rust-v0-110-0|5
-  Memory and Personalization changes in rust-v0.110.0]]'
+- '[[Changes/OpenCode/2026-03-06-core-stop-leaking-fsmonitor-daemons-that-caused-60gb-of-committed-memory-after-r|Core
+  Stop leaking fsmonitor daemons that caused 60GB+ of committed memory after…]]'
+- '[[Changes/Devin/2026-03-07-various-bug-fixes-performance-improvements-and-visual-polish-across-the-platform|Various
+  bug fixes, performance improvements, and visual polish across the platform]]'
+- '[[Changes/OpenCode/2026-03-07-core-speed-up-share-loads|Core Speed up share loads]]'
 source_release: '[[Releases/Open WebUI/open-webui-2026-03-08-v0-8-9-github-294335564-7bdc11cb|open-webui-2026-03-08-v0-8-9-github-294335564-7bdc11cb]]'
 source_type: github_releases
-theme: memory
+theme: reliability-performance
 title: "\U0001F4E1 System metrics via OpenTelemetry. Administrators can now monitor
   Python…"
 type: change
@@ -63,7 +70,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # 📡 **System metrics via OpenTelemetry.** Administrators can now monitor Python…
 
-**Open WebUI** · 2026-03-08 · [[Themes/memory|Memory and Personalization]] · [Official source](https://github.com/open-webui/open-webui/releases/tag/v0.8.9) · from [[Releases/Open WebUI/open-webui-2026-03-08-v0-8-9-github-294335564-7bdc11cb|v0.8.9]]
+**Open WebUI** · 2026-03-08 · [[Themes/reliability-performance|Reliability and Performance]] · [Official source](https://github.com/open-webui/open-webui/releases/tag/v0.8.9) · from [[Releases/Open WebUI/open-webui-2026-03-08-v0-8-9-github-294335564-7bdc11cb|v0.8.9]]
+
+Theme classification reviewed: 2026-11-10 · Codex · archived-evidence semantic review. This is not a capability launch-date review.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -92,16 +101,16 @@ type: change
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Memory and Personalization
+## Nearby in Reliability and Performance
 
-- Earlier: 2026-03-05 · Codex CLI · [[Changes/Codex CLI/2026-03-05-5-memory-and-personalization-changes-in-rust-v0-110-0|5 Memory and Personalization changes in rust-v0.110.0]]
-- Later: 2026-03-10 · Codex CLI · [[Changes/Codex CLI/2026-03-10-13734-feat-prune-old-memories-in-db-jif-oai|♯13734 feat: prune old memories in DB @jif-oai]]
+- Earlier: 2026-03-07 · OpenCode · [[Changes/OpenCode/2026-03-07-core-speed-up-share-loads|Core Speed up share loads]]
+- Later: 2026-03-09 · Google Antigravity · [[Changes/Google Antigravity/2026-03-09-stability-and-ui-improvements|Stability and UI improvements]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-20 · ChatGPT · [[Changes/ChatGPT/2023-07-20-we-re-starting-to-roll-out-custom-instructions-giving-you-more-control-over-chat-37833c|Custom instructions are rolling out in beta]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

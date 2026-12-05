@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: d063cd5c081aee647168dd93266e42a8eac598d43860ba06e0ea1be5e90933e7
+machine_hash: a6a3555e7ee69d68e65afc8f2790108731d12fe6a2e9fb238c7ef67b47fdd38c
 product: ollama
 product_name: Ollama
 record:
@@ -71,6 +71,8 @@ type: change
 # Ollama will now provide an error instead of crashing on Windows when running models…
 
 **Ollama** · 2024-08-11 · [[Themes/reliability-performance|Reliability and Performance]] · [Official source](https://github.com/ollama/ollama/releases/tag/v0.3.5) · from [[Releases/Ollama/ollama-2024-08-11-v0-3-5-github-169681457-06f44a03|v0.3.5]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -93,7 +95,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

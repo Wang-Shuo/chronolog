@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 106f0609259374d08c18fabc00fcf07ddca5daed80c00cd727d276298d9e4e4e
+machine_hash: 4f04045818522649081808149630aebbb145179ebcfda785cd07c6f30fde4d30
 product: cursor
 product_name: Cursor
 record:
@@ -69,6 +69,8 @@ type: change
 # Inline Chat
 
 **Cursor** · 2023-09-19 · [[Themes/editor-experience|Editor Experience]] · [Official source](https://cursor.com/changelog/0-11-0) · from [[Releases/Cursor/cursor-2023-09-19-0-11-0-https-cursor-com-changelog-0-11-0-93d42f83|Inline Chat]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -91,7 +93,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -15,7 +15,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: b4dea4743057d9d80460f7d8975c540f8892b636edf9b9c09df86f1a0a6abe58
+machine_hash: 3156aa0721d236128f158c8fa5e9f7e25b5722a276801ef30221abc3021f6954
 product: descript
 product_name: Descript
 record:
@@ -67,6 +67,8 @@ type: change
 # Editor updates
 
 **Descript** · 2025-02-11 · [[Themes/editor-experience|Editor Experience]] · Launch · [Official source](https://feedback.descript.com/changelog/release-version-108) · from [[Releases/Descript/descript-2025-02-11-67ab977b354800cdb65c181c-b474aa11|Release Version 108]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -85,7 +87,7 @@ type: change
 - [[Changes/Descript/2025-02-11-add-scene-in-script-toolbar|Add scene in Script toolbar]] · Interface Experience
 - [[Changes/Descript/2025-02-11-smart-transitions|Smart Transitions]] · Interface Experience
 - [[Changes/Descript/2025-02-11-eye-contact|Eye contact]] · Multimodal Input
-- [[Changes/Descript/2025-02-11-exclusive-to-business-and-enterprise-users-improved-custom-ai-speakers|Exclusive to Business and Enterprise users — improved custom AI speakers]] · Enterprise and Administration
+- [[Changes/Descript/2025-02-11-exclusive-to-business-and-enterprise-users-improved-custom-ai-speakers|Exclusive to Business and Enterprise users — improved custom AI speakers]] · Voice and Audio
 - [[Changes/Descript/2025-02-11-scene-toolbar|Scene toolbar]] · Files and Data
 - [[Changes/Descript/2025-02-11-translated-dubbing-and-captions-support-for-chinese-japanese-and-korean|Translated dubbing and captions support for Chinese, Japanese and Korean]] · Enterprise and Administration
 - [[Changes/Descript/2025-02-11-improvements-to-working-with-scenes-and-layouts|Improvements to working with Scenes and Layouts]] · Multimodal Input
@@ -101,7 +103,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

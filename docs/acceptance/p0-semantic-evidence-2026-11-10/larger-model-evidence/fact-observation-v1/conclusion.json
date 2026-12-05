@@ -1,0 +1,13 @@
+{
+  "experiment_finished": true,
+  "probe_passed": false,
+  "valid_observations": 4,
+  "requested": 6,
+  "reason": "Two EOS-complete JSON observations changed curly apostrophes to straight apostrophes, failing the frozen exact-source excerpt requirement. No repair or second-stage inference performed.",
+  "classification_executed": false,
+  "full133_executed": false,
+  "old90_executed": false,
+  "new_independent_samples_selected": false,
+  "candidate_installed": false,
+  "protocol_sha256": "b2c2103e0fc5587d2abb759299607d6f7c8891ad226c006a3904b6609b292369"
+}

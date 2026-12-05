@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 9ee50685ac077c2948b036924390ef93cb52382e8cbddde087e796781ee79da4
+machine_hash: 46c543710db495cc42a5a2be1a00ef90722d16bb19a243ec1148a6d5ef428393
 product: descript
 product_name: Descript
 record:
@@ -58,6 +58,8 @@ type: change
 # Video and image overlays
 
 **Descript** · 2020-10-21 · [[Themes/multimodal|Multimodal Input]] · [Official source](https://feedback.descript.com/changelog/improved-video-editing-features) · from [[Releases/Descript/descript-2020-10-21-5f8e86337b0e0b1c5db62d2b-a1d26c28|Improved Video Editing Features]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -82,7 +84,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

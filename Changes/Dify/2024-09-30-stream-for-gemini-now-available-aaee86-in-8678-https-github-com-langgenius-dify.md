@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 652743f40c206c02d8388468bc2344b1ef0a7f6ac2454b1dc536cdbd6f1780fa
+machine_hash: b80ea2ecad982e0d591e38dca809421932201b97d66a01631e6ad562a94e246b
 product: dify
 product_name: Dify
 record:
@@ -59,6 +59,8 @@ type: change
 # **Stream for Gemini** now available…
 
 **Dify** · 2024-09-30 · [[Themes/model-support|Model Support]] · [Official source](https://github.com/langgenius/dify/releases/tag/0.9.0) · from [[Releases/Dify/dify-2024-09-30-0-9-0-github-177564351-208577ea|v0.9.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -93,7 +95,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

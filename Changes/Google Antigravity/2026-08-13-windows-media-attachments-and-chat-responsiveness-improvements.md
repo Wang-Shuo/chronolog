@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 5ea730857a8fcee88edcda73e1911bff2b3f7ce6a4beb4abba3c292143550754
+machine_hash: 998ea8a39da1ce476b4f6b470833dd3d453f04975ccb62f77e7c6320aeb3b18e
 product: google-antigravity
 product_name: Google Antigravity
 record:
@@ -58,6 +58,8 @@ type: change
 # Windows Media Attachments and Chat Responsiveness Improvements
 
 **Google Antigravity** · 2026-08-13 · [[Themes/reliability-performance|Reliability and Performance]] · Launch · [Official source](https://antigravity.google/releases?tab=ide&version=2.5.5) · from [[Releases/Google Antigravity/google-antigravity-2026-08-13-rel-ide-2-5-5-7171bb1c|IDE v2.5.5 — Windows Media Attachments and Chat Responsiveness Improvements]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -82,7 +84,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

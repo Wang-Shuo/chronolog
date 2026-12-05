@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 351475b55cf9a627096acc850c07a725bd350aaedf40caca7a8ac0269935a896
+machine_hash: 2d5e933ab35bad814755e71235b57bfa55c093eb2c57e155c3e1bfffc756e2ae
 product: raycast
 product_name: Raycast
 record:
@@ -66,6 +66,8 @@ type: change
 # Use the Send Focused Window to AI command, choose Screen Awareness from the @ menu…
 
 **Raycast** · 2026-08-19 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://www.raycast.com/changelog/windows/0-71) · from [[Releases/Raycast/raycast-2026-08-19-windows-0-71-774d965e|Raycast windows 0.71]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -100,7 +102,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

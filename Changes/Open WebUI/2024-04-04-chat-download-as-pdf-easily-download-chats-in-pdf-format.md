@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 05c0c4e0b23727a701c5138b9170b84a1b2ef0a6903939890d90c042a554bdc7
+machine_hash: 253993a7d7a0c1963fce89d8149085ba731113ece9ff4a2c44af431f82885b83
 product: open-webui
 product_name: Open WebUI
 record:
@@ -60,6 +60,8 @@ type: change
 # 📄 **Chat Download as PDF**: Easily download chats in PDF format
 
 **Open WebUI** · 2024-04-04 · [[Themes/file-data|Files and Data]] · [Official source](https://github.com/open-webui/open-webui/releases/tag/v0.1.117) · from [[Releases/Open WebUI/open-webui-2024-04-04-v0-1-117-github-149699471-c32be5ac|v0.1.117]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -88,7 +90,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-in-document-export-there-s-a-field-where-the-user-can-add-the-number-of-seconds|Timecode offset]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-in-document-export-there-s-a-field-where-the-user-can-add-the-number-of-seconds|Timecode offset]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

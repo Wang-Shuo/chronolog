@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 85458abe321a33b9d47b0dbae22847d4ea8441c27867a5497f3af4b9e6c2df9a
+machine_hash: 220b16cf73ed151b708871426c22825726e397a70587c8490e0c711dbe72927e
 product: microsoft-365-copilot
 product_name: Microsoft 365 Copilot
 record:
@@ -62,6 +62,8 @@ type: change
 # Graph API enhancements for custom connector relevance and UX…
 
 **Microsoft 365 Copilot** · 2026-05-19 · [[Themes/apps-integrations|Apps and Integrations]] · Launch · [Official source](https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes#may-19-2026) · from [[Releases/Microsoft 365 Copilot/microsoft-365-copilot-2026-05-19-2026-05-19-16a11edf|Microsoft 365 Copilot updates — 2026-05-19]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -93,7 +95,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

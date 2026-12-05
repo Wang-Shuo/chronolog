@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 00229a73ff433b1eac3c9d576ea3350f7809c6134cbac8c6d834a725181c26eb
+machine_hash: 06121be61e010aeb8183a8ec614a60f1892657d8d4a667c172443f1caa309eeb
 product: descript
 product_name: Descript
 record:
@@ -65,6 +65,8 @@ type: change
 # The new timeline turned on for all users
 
 **Descript** · 2025-06-26 · [[Themes/reliability-performance|Reliability and Performance]] · [Official source](https://feedback.descript.com/changelog/the-new-timeline-is-on) · from [[Releases/Descript/descript-2025-06-26-685dcfebdae93acd4370d711-3b49d7b8|The new timeline is ON]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -89,13 +91,13 @@ type: change
 ## Nearby in Reliability and Performance
 
 - Earlier: 2025-06-26 · Cline · [[Changes/Cline/2025-06-26-optimized-cline-to-work-with-the-claude-4-family-of-models-resulting-in-improved|Optimized Cline to work with the Claude 4 family of models, resulting in improved…]]
-- Later: 2025-06-26 · Manus · [[Changes/Manus/2025-06-26-we-now-offer-two-specialized-modes-for-all-manus-paid-subscribers-choose-between|Introducing Agent preference]]
+- Later: 2025-06-27 · Aider · [[Changes/Aider/2025-06-27-3-reliability-and-performance-changes-in-v0-85-0|3 Reliability and Performance changes in v0.85.0]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

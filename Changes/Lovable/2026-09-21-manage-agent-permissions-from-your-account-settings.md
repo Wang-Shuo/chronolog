@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: launch
-machine_hash: e445e4ff265141d82446ae302b6beacb7337f2fbd7c6508c5b168e96df5d4fb5
+machine_hash: a8a0ece49da7cc61ea988af6fe8634d21e7956ec3d9c367ad185ffe6cd61ad33
 product: lovable
 product_name: Lovable
 record:
@@ -68,6 +68,8 @@ type: change
 # Manage agent permissions from your account settings
 
 **Lovable** · 2026-09-21 · [[Themes/agent-mode|Agent Mode]] · Launch · [Official source](https://docs.lovable.dev/changelog) · from [[Releases/Lovable/lovable-2026-09-21-2026-09-21-6d2d4d80|Lovable updates — 2026-09-21]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -94,7 +96,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

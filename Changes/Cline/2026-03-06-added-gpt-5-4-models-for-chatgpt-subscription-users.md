@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 3c6ccd5a5b482d9483a6f3861c2110f1e9a313d3574e6bdc4f17ceac62a2ca2f
+machine_hash: c47f0cfd8aa4c6d7b88fef6872b7493b49d46e3bd3577eb8f145b97d8b666047
 product: cline
 product_name: Cline
 record:
@@ -68,6 +68,8 @@ type: change
 # Added GPT-5.4 models for ChatGPT subscription users
 
 **Cline** · 2026-03-06 · [[Themes/model-support|Model Support]] · [Official source](https://github.com/cline/cline/releases/tag/v3.71.0) · from [[Releases/Cline/cline-2026-03-06-v3-71-0-github-294051339-3a3148c3|v3.71.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -93,7 +95,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

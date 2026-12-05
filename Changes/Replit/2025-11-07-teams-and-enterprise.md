@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 5f78eeb87bf49f480e2884e981f53346266303a31c0ab23d2467f969a62cd01b
+machine_hash: f989191e8227d47ee4d3f43188c09808827338959923db9e13ea7a7ea1fcc742
 product: replit
 product_name: Replit
 record:
@@ -49,9 +49,8 @@ record:
   title: Teams and Enterprise
   type: change
 related_changes:
+- '[[Changes/Replit/2025-10-31-bulk-delete-for-organizations|Bulk delete for organizations]]'
 - '[[Changes/Replit/2025-10-31-teams-and-enterprise|Teams and Enterprise]]'
-- '[[Changes/Lovable/2025-11-05-workspace-only-publishing-business-enterprise-plans|Workspace-only
-  publishing (Business & Enterprise plans)]]'
 - '[[Changes/Open WebUI/2025-11-06-looking-for-an-enterprise-plan-https-docs-openwebui-com-enterprise-speak-with-ou|
   Looking for an Enterprise Plan((source link)]]'
 source_release: '[[Releases/Replit/replit-2025-11-07-2025-11-07-67163a16|replit-2025-11-07-2025-11-07-67163a16]]'
@@ -65,6 +64,8 @@ type: change
 # Teams and Enterprise
 
 **Replit** · 2025-11-07 · [[Themes/enterprise-admin|Enterprise and Administration]] · Launch · [Official source](https://docs.replit.com/updates/2025/11/07/changelog) · from [[Releases/Replit/replit-2025-11-07-2025-11-07-67163a16|Replit updates — 2025-11-07]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -93,7 +94,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
+- Earliest classified record in the tracked set (unreviewed): 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 5c82e4c4a7f6dc0e6224d4b57dfeb225e1d79ac692f6fd6f6cbff8fd90e9356f
+machine_hash: 0ff27b105e6a279d0c11183abad95f9d8ccc4dc858fbe6b61a4f776158a170a6
 product: lovable
 product_name: Lovable
 record:
@@ -63,6 +63,8 @@ type: change
 # Search the template and design system pickers
 
 **Lovable** · 2026-06-26 · [[Themes/interface-experience|Interface Experience]] · Launch · [Official source](https://docs.lovable.dev/changelog) · from [[Releases/Lovable/lovable-2026-06-26-2026-06-26-0ee85750|Lovable updates — 2026-06-26]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -76,7 +78,7 @@ type: change
 
 - [[Changes/Lovable/2026-06-26-comments-in-shared-app-previews|Comments in shared app previews]] · Collaboration
 - [[Changes/Lovable/2026-06-26-app-connectors-klipy-and-logo-dev|App connectors: KLIPY and Logo.dev]] · Apps and Integrations
-- [[Changes/Lovable/2026-06-26-8-hour-session-option-for-enforced-sso|8-hour session option for enforced SSO]] · Enterprise and Administration
+- [[Changes/Lovable/2026-06-26-8-hour-session-option-for-enforced-sso|8-hour session option for enforced SSO]] · Account and Access
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
@@ -89,7 +91,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -2,8 +2,8 @@
 changes_count: 1
 date: '2026-06-03'
 description: 'Krea release Ideogram v4.0 is now available in Krea on 2026-06-03: 1
-  tracked change across Interface Experience'
-machine_hash: 9a00cd407442ea403a2a5d39360626d3a94b001d1ff67b22fd16f426ded919ce
+  tracked change across Model Support'
+machine_hash: 52d64e3f77b7ac41b516c4a8a23b0b7ef69c5f880161169a4da977d47a8b3506
 product: krea
 product_name: Krea
 record:
@@ -44,5 +44,5 @@ Tracked 1 card from 1 candidate line.
 
 ## Change Cards
 <!-- chronolog:begin region="cards" -->
-- [[Changes/Krea/2026-06-03-ideogram-v4-0-is-now-available-in-krea|Ideogram v4.0 is now available in Krea]] · Interface Experience · Launch
+- [[Changes/Krea/2026-06-03-ideogram-v4-0-is-now-available-in-krea|Ideogram v4.0 is now available in Krea]] · Model Support · Launch
 <!-- chronolog:end -->

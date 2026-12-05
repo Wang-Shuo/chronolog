@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 18203739aafac96fdc92cb6417b5e66e10ca16abca828432584a9d7facbfda84
+machine_hash: 9373473c62c1f91b28c7844c4e981c789cd2c8345fc7b07c8c4a4423d2d52451
 product: descript
 product_name: Descript
 record:
@@ -69,6 +69,8 @@ type: change
 # Add context
 
 **Descript** · 2026-05-14 · [[Themes/context-window|Context Window]] · Launch · [Official source](https://feedback.descript.com/changelog/the-descript-telethon-begins-but-first-releases) · from [[Releases/Descript/descript-2026-05-14-6a05e75cbbef22ce4b0633c9-b87fafc2|The Descript Telethon begins, but first... releases]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -105,7 +107,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

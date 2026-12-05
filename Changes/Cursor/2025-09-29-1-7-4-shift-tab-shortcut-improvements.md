@@ -15,7 +15,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 702bf9b859d1bfd2b2cce9cbcd2aebebcaf2b4c571bc610cec36aadeea1866de
+machine_hash: 2baf29d689c23f5941dc0f0fbaf0ef217d2b03cc35c3d6d2c54688f0742ca71a
 product: cursor
 product_name: Cursor
 record:
@@ -56,6 +56,8 @@ type: change
 # 1.7.4: Shift+Tab shortcut improvements
 
 **Cursor** · 2025-09-29 · [[Themes/editor-experience|Editor Experience]] · [Official source](https://cursor.com/changelog/1-7) · from [[Releases/Cursor/cursor-2025-09-29-1-7-https-cursor-com-changelog-1-7-0a03c0ae|Browser Controls, Plan Mode, and Hooks]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -98,7 +100,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

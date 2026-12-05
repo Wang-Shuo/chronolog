@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: e0d7a1d9f68c43d4c68560448eaede36891e70c179431b1e849e444cf4b501a3
+machine_hash: 0650c0d109c10de76cbf18b25910bf04f72cd40cadd55a15b85a3646423f2d57
 product: anythingllm
 product_name: AnythingLLM
 record:
@@ -49,6 +49,7 @@ related_changes:
   more styles]]'
 source_release: '[[Releases/AnythingLLM/anythingllm-2025-10-09-v1-9-0-github-253490461-30425365|anythingllm-2025-10-09-v1-9-0-github-253490461-30425365]]'
 source_type: github_releases
+superseded: true
 theme: multimodal
 title: video…
 type: change
@@ -71,11 +72,11 @@ type: change
 
 - [[Changes/AnythingLLM/2025-10-09-2-files-and-data-changes-in-v1-9-0|2 Files and Data changes in v1.9.0]] · Files and Data
 - [[Changes/AnythingLLM/2025-10-09-agent-system-prompt-passthrough-user-context-awareness|Agent system prompt passthrough + user context awareness]] · Context Window
-- [[Changes/AnythingLLM/2025-10-09-10-agent-mode-changes-in-v1-9-0|10 Agent Mode changes in v1.9.0]] · Agent Mode
 - [[Changes/AnythingLLM/2025-10-09-2-apps-and-integrations-changes-in-v1-9-0|2 Apps and Integrations changes in v1.9.0]] · Apps and Integrations
 - [[Changes/AnythingLLM/2025-10-09-add-support-for-simple-sso-no-login-redirect-config-setting-by-timothycarambat-i|Add support for SIMPLE_SSO_NO_LOGIN_REDIRECT config setting]] · Account and Access
 - [[Changes/AnythingLLM/2025-10-09-7-model-support-changes-in-v1-9-0|7 Model Support changes in v1.9.0]] · Model Support
 - [[Changes/AnythingLLM/2025-10-09-28-other-changes-in-v1-9-0|28 other changes in v1.9.0]] · Other changes
+- [[Changes/AnythingLLM/2025-10-09-10-agent-mode-changes-in-v1-9-0|10 other changes in v1.9.0]] · Other changes
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->

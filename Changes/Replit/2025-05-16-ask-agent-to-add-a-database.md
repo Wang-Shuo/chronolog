@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: launch
-machine_hash: 83baf13f3ff959a9f35a53581dba4de3a732fe4ba250efdb83152c0adbc13f74
+machine_hash: add440d54a5d5e2831a843f8707f82f37dc125647f44ca0103f98063c3245e74
 product: replit
 product_name: Replit
 record:
@@ -67,6 +67,8 @@ type: change
 # Ask Agent to add a database
 
 **Replit** · 2025-05-16 · [[Themes/agent-mode|Agent Mode]] · Launch · [Official source](https://docs.replit.com/updates/2025/05/16/changelog) · from [[Releases/Replit/replit-2025-05-16-2025-05-16-6ddbb27c|Replit updates — 2025-05-16]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,7 +88,7 @@ type: change
 - [[Changes/Replit/2025-05-16-security-scans|Security scans]] · Safety and Privacy
 - [[Changes/Replit/2025-05-16-teams-and-enterprise|Teams and Enterprise]] · Enterprise and Administration
 - [[Changes/Replit/2025-05-16-replit-time-travel|Replit time travel]] · Context Window
-- [[Changes/Replit/2025-05-16-scim-for-enterprise-customers|SCIM for Enterprise customers]] · Enterprise and Administration
+- [[Changes/Replit/2025-05-16-scim-for-enterprise-customers|SCIM for Enterprise customers]] · Apps and Integrations
 - [[Changes/Replit/2025-05-16-full-screen-email-verification|Full-screen email verification]] · Interface Experience
 - [[Changes/Replit/2025-05-16-this-week-s-release-is-all-about-safety-and-security-replit-has-added-a-new-secu|This week's release is all about safety and security]] · Safety and Privacy
 <!-- chronolog:end -->
@@ -101,7 +103,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

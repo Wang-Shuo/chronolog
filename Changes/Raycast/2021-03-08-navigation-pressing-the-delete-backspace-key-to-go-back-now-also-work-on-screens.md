@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: b3f1013cabb447ec658925cf46151a64d6f959b69f9ae5f7980e5e8490169c6d
+machine_hash: 0df6d9c0664764c898d36daf5174dbd9e5cb1e5a12cb4f503dc224aef8956aa7
 product: raycast
 product_name: Raycast
 record:
@@ -61,6 +61,8 @@ type: change
 # Navigation: Pressing the delete (backspace) key to go back now also work on screens…
 
 **Raycast** · 2021-03-08 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://www.raycast.com/changelog/macos-v1/1-9-0) · from [[Releases/Raycast/raycast-2021-03-08-macos-v1-1-9-0-d997557b|Raycast macos-v1 1.9.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -76,7 +78,7 @@ type: change
 - [[Changes/Raycast/2021-03-08-calculator|Calculator]] · Context Window
 - [[Changes/Raycast/2021-03-08-added-an-action-to-duplicate-a-script-command-and-open-it-in-the-default-editor|Added an action to duplicate a script command and open it in the default editor]] · Editor Experience
 - [[Changes/Raycast/2021-03-08-new-extensions-preferences|New Extensions Preferences]] · Editor Experience
-- [[Changes/Raycast/2021-03-08-added-an-action-to-show-info-in-finder-for-apps-in-the-root-search|Added an action to show info in Finder for apps in the root search]] · Apps and Integrations
+- [[Changes/Raycast/2021-03-08-added-an-action-to-show-info-in-finder-for-apps-in-the-root-search|Added an action to show info in Finder for apps in the root search]] · Interface Experience
 - [[Changes/Raycast/2021-03-08-2-other-changes-in-raycast-macos-v1-1-9-0|2 other changes in Raycast macos-v1 1.9.0]] · Other changes
 <!-- chronolog:end -->
 
@@ -90,7 +92,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

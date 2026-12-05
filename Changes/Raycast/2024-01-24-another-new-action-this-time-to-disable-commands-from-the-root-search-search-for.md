@@ -1,23 +1,23 @@
 ---
 card_id: raycast-2024-01-24-da699d
 date: '2024-01-24'
-description: 'Raycast · 2024-01-24 · Developer Workflow: Another new action, this
+description: 'Raycast · 2024-01-24 · Interface Experience: Another new action, this
   time to disable commands from the root search. Search for “Disable Command” in any…'
 diffusion:
-  first_in_tracked: '[[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter
-    Colors]]'
+  first_in_tracked: '[[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed
+    Sidebar]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 1961
+  lag_days: 1746
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
-  theme: developer-workflow
+  theme: interface-experience
   tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: b8c74871cff6893eb6603fdd5277e0b23188be412576671f49556a38ddcfe35c
+machine_hash: 0d6f26bed39eac5fedfb73105c008d081fba76ae35bf33521a71fb92a1f4c11b
 product: raycast
 product_name: Raycast
 record:
@@ -44,20 +44,19 @@ record:
   slug: another-new-action-this-time-to-disable-commands-from-the-root-search-search-for
   source_release: raycast-2024-01-24-macos-v1-1-66-0-dbc5b8c4
   source_type: raycast_changelog
-  theme: developer-workflow
-  theme_matches: []
-  theme_resolution: manual-semantic-rule-v1
+  theme: interface-experience
+  theme_resolution: semantic-boundary-review-v1
   title: Another new action, this time to disable commands from the root search
   type: change
 related_changes:
-- '[[Changes/Dify/2024-01-11-improvement-introduce-super-linter-actions-to-check-style-for-shell-script-docke|improvement:
-  introduce Super-Linter actions to check style for shell script…]]'
-- '[[Changes/Cursor/2024-01-15-working-wsl-codebase-search|Working WSL codebase search]]'
-- '[[Changes/Ollama/2024-01-20-2-developer-workflow-changes-in-v0-1-21|2 Developer
-  Workflow changes in v0.1.21]]'
+- '[[Changes/Superwhisper/2024-01-14-onboarding-flow-activation-bug-fix|Onboarding
+  flow activation bug fix]]'
+- '[[Changes/Descript/2024-01-22-animation-curve-presets|Animation Curve Presets]]'
+- '[[Changes/Dify/2024-01-24-for-ease-of-use-tools-has-been-relocated-to-the-main-product-menu-centralizing-c|For
+  ease of use, "Tools" has been relocated to the main product menu, centralizing…]]'
 source_release: '[[Releases/Raycast/raycast-2024-01-24-macos-v1-1-66-0-dbc5b8c4|raycast-2024-01-24-macos-v1-1-66-0-dbc5b8c4]]'
 source_type: raycast_changelog
-theme: developer-workflow
+theme: interface-experience
 title: Another new action, this time to disable commands from the root search
 type: change
 ---
@@ -65,7 +64,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # Another new action, this time to disable commands from the root search
 
-**Raycast** · 2024-01-24 · [[Themes/developer-workflow|Developer Workflow]] · [Official source](https://www.raycast.com/changelog/macos-v1/1-66-0) · from [[Releases/Raycast/raycast-2024-01-24-macos-v1-1-66-0-dbc5b8c4|Raycast macos-v1 1.66.0]]
+**Raycast** · 2024-01-24 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://www.raycast.com/changelog/macos-v1/1-66-0) · from [[Releases/Raycast/raycast-2024-01-24-macos-v1-1-66-0-dbc5b8c4|Raycast macos-v1 1.66.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -82,16 +83,16 @@ type: change
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Developer Workflow
+## Nearby in Interface Experience
 
-- Earlier: 2024-01-20 · Ollama · [[Changes/Ollama/2024-01-20-2-developer-workflow-changes-in-v0-1-21|2 Developer Workflow changes in v0.1.21]]
-- Later: 2024-02-01 · Dify · [[Changes/Dify/2024-02-01-2-developer-workflow-changes-in-0-5-3|2 Developer Workflow changes in 0.5.3]]
+- Earlier: 2024-01-24 · Dify · [[Changes/Dify/2024-01-24-for-ease-of-use-tools-has-been-relocated-to-the-main-product-menu-centralizing-c|For ease of use, "Tools" has been relocated to the main product menu, centralizing…]]
+- Later: 2024-02-02 · Cursor · [[Changes/Cursor/2024-02-02-you-can-now-drag-images-into-the-command-k-prompt-bar|Drag images into the Command-K prompt bar!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

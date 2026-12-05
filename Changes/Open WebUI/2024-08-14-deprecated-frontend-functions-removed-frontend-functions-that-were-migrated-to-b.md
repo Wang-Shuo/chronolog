@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: policy
-machine_hash: f53010c90987e2b9a6199f9cb8b53cc1a70a6489c9654097943f178440d10a2b
+machine_hash: 30500105fa129203202c69363efebd68be1dad60e8a6d6885d2664258a603649
 product: open-webui
 product_name: Open WebUI
 record:
@@ -61,6 +61,8 @@ type: change
 # **🗑️ Deprecated Frontend Functions**
 
 **Open WebUI** · 2024-08-14 · [[Themes/editor-experience|Editor Experience]] · Policy · [Official source](https://github.com/open-webui/open-webui/releases/tag/v0.3.13) · from [[Releases/Open WebUI/open-webui-2024-08-14-v0-3-13-github-170247356-9f5f681e|v0.3.13]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -91,7 +93,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

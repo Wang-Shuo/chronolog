@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: bffc8ef6fd7de248a0584548eac336f233e8ae4e8b25046b36ec065737c34b32
+machine_hash: eb0bdd74c7ec2c9526c775d00ff72eade10030cafacc9930356620b336870345
 product: kimi-code
 product_name: Kimi Code
 record:
@@ -64,6 +64,8 @@ type: change
 # Consolidate web client localStorage access and split the root state store and app…
 
 **Kimi Code** · 2026-06-23 · [[Themes/developer-workflow|Developer Workflow]] · [Official source](https://github.com/MoonshotAI/kimi-code/blob/main/docs/en/release-notes/changelog.md) · from [[Releases/Kimi Code/kimi-code-2026-06-23-0-19-1-c0cf5077|Kimi Code 0.19.1 (2026-06-23)]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -88,7 +90,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
+- Earliest classified record in the tracked set (unreviewed): 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

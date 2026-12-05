@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: f4b0114cabd21f1e45705ca01a4f6d9179d67d08a63cbb34462b7488ca56cfd4
+machine_hash: 94e0d1f6fd52dab12b0b2982f5e016ecaf7b75c6cccf7c3c6614bde936344b6a
 product: raycast
 product_name: Raycast
 record:
@@ -58,6 +58,8 @@ type: change
 # Contacts: Added action to call phone number with iPhone
 
 **Raycast** · 2021-06-16 · [[Themes/mobile-desktop|Mobile and Desktop]] · [Official source](https://www.raycast.com/changelog/macos-v1/1-18-0) · from [[Releases/Raycast/raycast-2021-06-16-macos-v1-1-18-0-742e43a1|Raycast macos-v1 1.18.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -80,13 +82,13 @@ type: change
 ## Nearby in Mobile and Desktop
 
 - Earlier: 2021-05-13 · Notion · [[Changes/Notion/2021-05-13-2-mobile-and-desktop-changes-in-start-building-with-the-api|2 Mobile and Desktop changes in Start building with the API 👷🏻♀️👷🏾♂️]]
-- Later: 2021-07-14 · Notion · [[Changes/Notion/2021-07-14-brand-new-formatting-toolbar-on-ios-android|Brand new formatting toolbar on iOS & Android]]
+- Later: 2021-07-27 · Notion · [[Changes/Notion/2021-07-27-improved-calendar-view-on-ipad-android-tablets|Improved Calendar view on iPad & Android tablets]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

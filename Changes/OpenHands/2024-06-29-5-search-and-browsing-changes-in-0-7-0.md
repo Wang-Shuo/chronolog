@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: e8711d1cb9b37d738e2621c9961e10ef70ba99ba8954882d3726d7d1f2cb8275
+machine_hash: 99b42977c2c473070b3b45ab00ba02dfdc663b3c91c1dbc1ef35b06ef1f8106f
 product: openhands
 product_name: OpenHands
 record:
@@ -68,6 +68,8 @@ type: change
 # 5 Search and Browsing changes in 0.7.0
 
 **OpenHands** · 2024-06-29 · [[Themes/search-browsing|Search and Browsing]] · Digest · [Official source](https://github.com/OpenHands/OpenHands/releases/tag/0.7.0) · from [[Releases/OpenHands/openhands-2024-06-29-0-7-0-github-163149742-cace6f1a|0.7.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -111,7 +113,7 @@ Source: https://github.com/OpenHands/OpenHands/releases/tag/0.7.0
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-05-28 · Descript · [[Changes/Descript/2020-05-28-added-ability-to-batch-delete-ignore-search-results|Added ability to batch delete/ignore search results]]
+- Earliest classified record in the tracked set (unreviewed): 2020-05-28 · Descript · [[Changes/Descript/2020-05-28-added-ability-to-batch-delete-ignore-search-results|Added ability to batch delete/ignore search results]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

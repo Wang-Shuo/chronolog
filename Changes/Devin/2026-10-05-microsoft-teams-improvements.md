@@ -1,24 +1,23 @@
 ---
 card_id: devin-2026-10-05-f92493
 date: '2026-10-05'
-description: 'Devin · 2026-10-05 · Collaboration: The "Devin is working" status is
-  a compact single line showing the current step; click it to see the full worklog.
-  With…'
+description: 'Devin · 2026-10-05 · Automation and Scheduling: The "Devin is working"
+  status is a compact single line showing the current step; click it to see the full…'
 diffusion:
-  first_in_tracked: '[[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create
-    a team here: (source link)]]'
+  first_in_tracked: '[[Changes/Descript/2019-09-18-change-gain-with-volume-automation|Change
+    gain, with volume automation]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 2824
+  lag_days: 2574
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
-  theme: collaboration
+  theme: automation-scheduling
   tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 4842bb0ae77009ec9c6e7db37858d0650eca6c200118b62df66f7802112f3428
+machine_hash: 6385704de81e2fd27c760c3d6d903cecc94073fd7155b01d710a77cc7d98f834
 product: devin
 product_name: Devin
 record:
@@ -46,18 +45,20 @@ record:
   slug: microsoft-teams-improvements
   source_release: devin-2026-10-05-2026-10-05-4039c076
   source_type: devin_changelog
-  theme: collaboration
+  theme: automation-scheduling
+  theme_resolution: semantic-boundary-review-v1
   title: Microsoft Teams Improvements
   type: change
 related_changes:
-- '[[Changes/Synthesia/2026-10-01-automatically-label-every-video-your-team-creates-as-ai-generated-so-you-can-mee|Label
-  every video with an AI content watermark]]'
-- '[[Changes/Devin/2026-10-02-microsoft-teams-polish|Microsoft Teams Polish]]'
-- '[[Changes/Devin/2026-10-02-microsoft-teams-access-settings-are-enforced|Microsoft
-  Teams Access Settings Are Enforced]]'
+- '[[Changes/OpenClaw/2026-09-30-11-automation-and-scheduling-changes-in-v2026-9-7|11
+  Automation and Scheduling changes in v2026.9.7]]'
+- '[[Changes/Devin/2026-10-02-compact-automation-cards-in-chat|Compact Automation
+  Cards in Chat]]'
+- '[[Changes/Claude Code/2026-10-05-changed-background-sessions-whose-scheduled-task-is-gone-they-now-move-to-comple|Changed
+  background sessions whose scheduled task is gone]]'
 source_release: '[[Releases/Devin/devin-2026-10-05-2026-10-05-4039c076|devin-2026-10-05-2026-10-05-4039c076]]'
 source_type: devin_changelog
-theme: collaboration
+theme: automation-scheduling
 title: Microsoft Teams Improvements
 type: change
 ---
@@ -65,7 +66,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # Microsoft Teams Improvements
 
-**Devin** · 2026-10-05 · [[Themes/collaboration|Collaboration]] · Launch · [Official source](https://docs.devin.ai/release-notes/2026) · from [[Releases/Devin/devin-2026-10-05-2026-10-05-4039c076|Devin updates — 2026-10-05]]
+**Devin** · 2026-10-05 · [[Themes/automation-scheduling|Automation and Scheduling]] · Launch · [Official source](https://docs.devin.ai/release-notes/2026) · from [[Releases/Devin/devin-2026-10-05-2026-10-05-4039c076|Devin updates — 2026-10-05]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -92,16 +95,16 @@ type: change
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Collaboration
+## Nearby in Automation and Scheduling
 
-- Earlier: 2026-10-02 · Devin · [[Changes/Devin/2026-10-02-microsoft-teams-access-settings-are-enforced|Microsoft Teams Access Settings Are Enforced]]
-- Later: 2026-10-06 · v0 · [[Changes/v0/2026-10-06-personal-v0-accounts-are-now-team-workspaces-giving-everyone-access-to-v0-s-coll|Personal accounts are now team workspaces]]
+- Earlier: 2026-10-05 · Claude Code · [[Changes/Claude Code/2026-10-05-changed-background-sessions-whose-scheduled-task-is-gone-they-now-move-to-comple|Changed background sessions whose scheduled task is gone]]
+- Later: 2026-10-06 · OpenHands · [[Changes/OpenHands/2026-10-06-5-automation-and-scheduling-changes-in-v1-25-0|5 Automation and Scheduling changes in v1.25.0]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-change-gain-with-volume-automation|Change gain, with volume automation]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

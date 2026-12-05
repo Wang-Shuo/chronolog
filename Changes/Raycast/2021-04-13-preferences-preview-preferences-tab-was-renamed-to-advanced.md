@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: dc3672db20663db8a1566b48644ba4e1594f7c19e63bc89aec0ae054b46666c6
+machine_hash: afb9a00d01d0bac8fd19b57b2b3c3eeef9bcfb6b2cc45b38dae2a6e47312b944
 product: raycast
 product_name: Raycast
 record:
@@ -55,6 +55,8 @@ type: change
 # Preferences: "Preview" preferences tab was renamed to "Advanced"
 
 **Raycast** · 2021-04-13 · [[Themes/editor-experience|Editor Experience]] · [Official source](https://www.raycast.com/changelog/macos-v1/1-12-0) · from [[Releases/Raycast/raycast-2021-04-13-macos-v1-1-12-0-6107a81a|Raycast macos-v1 1.12.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -67,7 +69,7 @@ type: change
 ## Also in this release
 
 - [[Changes/Raycast/2021-04-13-3-interface-experience-changes-in-raycast-macos-v1-1-12-0|3 Interface Experience changes in Raycast macos-v1 1.12.0]] · Interface Experience
-- [[Changes/Raycast/2021-04-13-root-search-apps-that-do-not-have-a-bundle-identifier-are-now-listed-in-search-r|Root Search : Apps that do not have a "bundle identifier" are now listed in search results]] · Search and Browsing
+- [[Changes/Raycast/2021-04-13-root-search-apps-that-do-not-have-a-bundle-identifier-are-now-listed-in-search-r|Root Search : Apps that do not have a "bundle identifier" are now listed in search results]] · Interface Experience
 - [[Changes/Raycast/2021-04-13-script-commands-add-refreshtime-parameter-for-inline-scripts-to-the-create-scrip|Script Commands: Add refreshTime parameter for inline scripts…]] · Developer Workflow
 - [[Changes/Raycast/2021-04-13-2-apps-and-integrations-changes-in-raycast-macos-v1-1-12-0|2 Apps and Integrations changes in Raycast macos-v1 1.12.0]] · Apps and Integrations
 - [[Changes/Raycast/2021-04-13-12-other-changes-in-raycast-macos-v1-1-12-0|12 other changes in Raycast macos-v1 1.12.0]] · Other changes
@@ -83,7 +85,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

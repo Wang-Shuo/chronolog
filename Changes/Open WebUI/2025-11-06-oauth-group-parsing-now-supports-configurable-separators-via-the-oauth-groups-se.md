@@ -19,7 +19,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: c11c04c1b09a323c8e14ad230dd2c7707ef3c78987ec6de3bfa02b1c5c8409b2
+machine_hash: 70230d216f42e4875e01fdc44bd44aff2dc70cde002ec8b1bf0dbf7709b23349
 product: open-webui
 product_name: Open WebUI
 record:
@@ -48,10 +48,10 @@ record:
   title: "\U0001F510 OAuth group parsing now supports configurable separators…"
   type: change
 related_changes:
-- '[[Changes/Codex CLI/2025-11-04-6159-fix-typo-in-error-message-for-oauth-login-6159|♯6159
-  Fix typo in error message for OAuth login (♯6159)]]'
 - '[[Changes/Gemini CLI/2025-11-04-disable-model-routing-for-oauth-users-by-mrcabbage972-in-https-github-com-google|Disable
   model routing for oauth users]]'
+- '[[Changes/Lovable/2025-11-05-workspace-only-publishing-business-enterprise-plans|Workspace-only
+  publishing (Business & Enterprise plans)]]'
 - '[[Changes/Ollama/2025-11-05-ollama-will-now-show-login-instructions-when-switching-to-a-cloud-model-in-inter|Ollama
   will now show login instructions when switching to a cloud model…]]'
 source_release: '[[Releases/Open WebUI/open-webui-2025-11-06-v0-6-36-github-260423163-959a9797|open-webui-2025-11-06-v0-6-36-github-260423163-959a9797]]'
@@ -65,6 +65,8 @@ type: change
 # 🔐 OAuth group parsing now supports configurable separators…
 
 **Open WebUI** · 2025-11-06 · [[Themes/account-access|Account and Access]] · [Official source](https://github.com/open-webui/open-webui/releases/tag/v0.6.36) · from [[Releases/Open WebUI/open-webui-2025-11-06-v0-6-36-github-260423163-959a9797|v0.6.36]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -91,7 +93,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: c61b451b893abcc37f124d30247016f11dbb2bd40d48ad95692f1b1108a3175a
+machine_hash: be81924ad9270b422a265957377ac56da2f6df71881cac53664f580ec404bcee
 product: krea
 product_name: Krea
 record:
@@ -61,6 +61,8 @@ type: change
 # Moodboard Sharing
 
 **Krea** · 2026-05-13 · [[Themes/collaboration|Collaboration]] · Launch · [Official source](https://www.krea.ai/docs/changelog) · from [[Releases/Krea/krea-2026-05-13-2026-05-13-moodboard-sharing-fb9711b5|Moodboard Sharing]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -73,7 +75,7 @@ type: change
 ## Also in this release
 
 - [[Changes/Krea/2026-05-13-a-link-sharing-toggle-lets-you-enable-disable-access-at-any-time-shows-the-date|A Link sharing toggle lets you enable/disable access at any time (shows the date shared)]] · Collaboration
-- [[Changes/Krea/2026-05-13-recipients-can-generate-using-your-moodboard-but-not-edit-it|Recipients can generate using your moodboard, but not edit it]] · Editor Experience
+- [[Changes/Krea/2026-05-13-recipients-can-generate-using-your-moodboard-but-not-edit-it|Recipients can generate using your moodboard, but not edit it]] · Collaboration
 - [[Changes/Krea/2026-05-13-2-other-changes-in-moodboard-sharing|2 other changes in Moodboard Sharing]] · Other changes
 <!-- chronolog:end -->
 
@@ -87,7 +89,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
+- Earliest classified record in the tracked set (unreviewed): 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

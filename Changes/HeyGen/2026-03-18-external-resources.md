@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: e15230d47258c26bf515214cdb6e2aa8e05734474def690b2712b982c2d38467
+machine_hash: b52bc6f87be2a002d328efd87e634db415f30d6026dc5dedf2cc24af149e567a
 product: heygen
 product_name: HeyGen
 record:
@@ -64,6 +64,8 @@ type: change
 # External resources
 
 **HeyGen** · 2026-03-18 · [[Themes/multimodal|Multimodal Input]] · Launch · [Official source](https://heygen.noticeable.news/publications/introducing-interactive-video-experiences) · from [[Releases/HeyGen/heygen-2026-03-18-https-heygen-noticeable-news-publications-introducing-interactiv-9592428d|Introducing interactive video experiences]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -92,7 +94,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 21419c72f2c1947a998f13f02a6203069d6e99d219df49968b86de650fb8c27b
+machine_hash: 44d0a91f8ef534c47baaa65f830d87c9b66896a70da36441aa80efafac9057a1
 product: opencode
 product_name: OpenCode
 record:
@@ -58,6 +58,8 @@ type: change
 # Ensure variants for Copilot models work with maxTokens being set
 
 **OpenCode** · 2026-01-29 · [[Themes/model-support|Model Support]] · Launch · [Official source](https://opencode.ai/changelog/v1.1.41) · from [[Releases/OpenCode/opencode-2026-01-29-v1-1-41-80cd651c|v1.1.41]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -85,7 +87,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

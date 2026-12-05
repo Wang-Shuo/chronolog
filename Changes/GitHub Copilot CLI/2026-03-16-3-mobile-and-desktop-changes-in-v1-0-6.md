@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: a25136f9b4ed9439532cc37ff3c63540c00a804ba0014352dd4dd1f99b05c626
+machine_hash: e25b4f72fceae12590cee25458a6203b8b85b77ef06fc99e748853a3686df947
 product: github-copilot-cli
 product_name: GitHub Copilot CLI
 record:
@@ -46,11 +46,12 @@ record:
   title: 3 Mobile and Desktop changes in v1.0.6
   type: change
 related_changes:
+- '[[Changes/GitHub Copilot CLI/2026-03-13-2-mobile-and-desktop-changes-in-v1-0-5|2
+  Mobile and Desktop changes in v1.0.5]]'
 - '[[Changes/OpenCode/2026-03-13-9-mobile-and-desktop-changes-in-v1-2-26|9 Mobile
   and Desktop changes in v1.2.26]]'
 - '[[Changes/Codex CLI/2026-03-16-2-mobile-and-desktop-changes-in-rust-v0-115-0|2
   Mobile and Desktop changes in rust-v0.115.0]]'
-- '[[Changes/ElevenLabs/2026-03-16-ios-sdk|iOS SDK]]'
 source_release: '[[Releases/GitHub Copilot CLI/github-copilot-cli-2026-03-16-v1-0-6-github-297705118-b80b4107|github-copilot-cli-2026-03-16-v1-0-6-github-297705118-b80b4107]]'
 source_type: github_releases
 theme: mobile-desktop
@@ -62,6 +63,8 @@ type: change
 # 3 Mobile and Desktop changes in v1.0.6
 
 **GitHub Copilot CLI** · 2026-03-16 · [[Themes/mobile-desktop|Mobile and Desktop]] · Digest · [Official source](https://github.com/github/copilot-cli/releases/tag/v1.0.6) · from [[Releases/GitHub Copilot CLI/github-copilot-cli-2026-03-16-v1-0-6-github-297705118-b80b4107|1.0.6]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -94,14 +97,14 @@ Source: https://github.com/github/copilot-cli/releases/tag/v1.0.6
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Mobile and Desktop
 
-- Earlier: 2026-03-16 · ElevenLabs · [[Changes/ElevenLabs/2026-03-16-ios-sdk|iOS SDK]]
+- Earlier: 2026-03-16 · Codex CLI · [[Changes/Codex CLI/2026-03-16-2-mobile-and-desktop-changes-in-rust-v0-115-0|2 Mobile and Desktop changes in rust-v0.115.0]]
 - Later: 2026-03-16 · Manus · [[Changes/Manus/2026-03-16-download-manus-desktop-to-unlock-my-computer-giving-manus-direct-access-to-your|Bring Manus to Your Desktop]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

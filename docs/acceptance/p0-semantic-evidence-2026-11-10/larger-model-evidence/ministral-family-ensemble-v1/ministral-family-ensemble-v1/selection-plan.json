@@ -1,0 +1,38 @@
+{
+  "frozen_at": "2026-11-11T02:52:30.411275+00:00",
+  "purpose": "Limited global model-family probability mixture, development only",
+  "new_model_weight_grid": [
+    0,
+    0.25,
+    0.5,
+    0.75,
+    1
+  ],
+  "baseline": "Fixed observation-ensemble-v1 candidate: original3 direct37.5%, original4 direct37.5%, observation classification25%",
+  "new_component": "Complete, source-bound ministral-direct-layerwise-v1 conditional category probabilities",
+  "method": "For every input and category, use(1-w)*baseline_probability + w*Ministral_probability. One global w; no per-record weighting or label corrections. Deterministic non-event inputs retain their existing branch. No calibrated-confidence claim.",
+  "selection": "Highest exact main-theme agreement on original133; smaller Ministral weight breaks ties. Keep all five scores.",
+  "old90_gate": "Only a distinct selected mixture strictly above96/133, valid final receipt and exact production replay may extend to old90 with the selected weight. If necessary, compute the new component on the unchanged old90 only under this separate mixture protocol, never by declaring the failed standalone expansion passed.",
+  "expansion_minimum_exclusive": 96,
+  "disclosure": "Baseline old90 result74/90 is already known. New independent180 remains unselected. This is repeated development tuning.",
+  "ministral_validation_result_file_existed_at_freeze": false,
+  "ministral_quality_score_read_before_this_plan": false,
+  "candidate_installed": false,
+  "old_labels_changed": false,
+  "new_independent_samples_selected": false,
+  "artifacts_sha256": {
+    "_pipeline/semantic-lab/ministral-direct-layerwise-v1/protocol.json": "e7ac045ddcbae5a6ee70f4fa67d3e9568f9c2bcc9b63250c5b41f213707357f5",
+    "_pipeline/semantic-lab/ministral-direct-layerwise-v1/validation-predictions.manifest.json": "2eaacbcb3eece08c4d47a35ec631694f7e363d0f6a437a78655d1b324427942f",
+    "_pipeline/semantic-lab/expanded-training-v1/manifest.json": "00ae167d5a850efa479f9e0473870a16b71dc23309915bf4412e2de36e142884",
+    "_scripts/semantic_candidates.py": "4cfc2d67451e976de78f7a36ea4260bb670856d70bf3967b5d592406f9c2b711",
+    "_scripts/semantic_model.py": "80bd97ba0b997039f8772e6925418e54f3c5343bebfef9f694f8d9bee14d9f1a",
+    "_pipeline/semantic-lab/observation-ensemble-v1/validation.jsonl": "b86019a28ad6dbbc6c35dc0ec9a11c23e1f8769367bd828b612a5f07553bc027",
+    "_pipeline/semantic-lab/observation-ensemble-v1/validation.manifest.json": "d14418b6e114bf4f9d1257a81687fd33a52fa8857b4c78fd5603316f7393e755",
+    "_pipeline/semantic-lab/observation-ensemble-v1/validation.completion.json": "30a944e3409b5c2265f7d07e6bb40f1b0e874f9da80b626844261dad3da4380e",
+    "_pipeline/semantic-lab/observation-ensemble-v1/validation.supervisor.json": "da8a008692f5fcccf8fa053ba346793f6d69193cbf096ce7447ca846d3bb8f4d",
+    "_pipeline/semantic-lab/observation-ensemble-v1/development.jsonl": "800bd1b821bdcd346b1ccd6ce0637ef8cc17fea8a2c0aa8b6388ecc5a1180045",
+    "_pipeline/semantic-lab/observation-ensemble-v1/development.manifest.json": "537be6c1389367a79f0972d9ba714c5aa6a02b005d5c5c7b1ad1e4402209546a",
+    "_pipeline/semantic-lab/observation-ensemble-v1/development.completion.json": "7fcdf4878bb915b2a4d13764e5374d9ccd1ff9e0bbe9726c3c406066629a87ec",
+    "_pipeline/semantic-lab/observation-ensemble-v1/development.supervisor.json": "9659d7a32dd12e1c00801e2053e345b848af953a1a29cc51a71468e51367118c"
+  }
+}

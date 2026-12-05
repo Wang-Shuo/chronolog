@@ -1,23 +1,23 @@
 ---
 card_id: gemini-cli-2025-10-22-a38ffd
 date: '2025-10-22'
-description: 'Gemini CLI · 2025-10-22 · Memory and Personalization: [Part 4/6] feat(telemetry):
+description: 'Gemini CLI · 2025-10-22 · Reliability and Performance: [Part 4/6] feat(telemetry):
   add memory monitor with activity-aware recording and tests by @eLyiN in…'
 diffusion:
-  first_in_tracked: '[[Changes/ChatGPT/2023-07-20-we-re-starting-to-roll-out-custom-instructions-giving-you-more-control-over-chat-37833c|Custom
-    instructions are rolling out in beta]]'
+  first_in_tracked: '[[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening
+    Projects is now much faster]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 825
+  lag_days: 2529
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
-  theme: memory
+  theme: reliability-performance
   tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 595a6a95a2aa1aa20387c6d5f3a667ed078f0835ed980978716f7e71265c7005
+machine_hash: 5a13b44a294ef9077c9a92e152837a18f2a3b955a6fa582ab8428f4a60a28e01
 product: gemini-cli
 product_name: Gemini CLI
 record:
@@ -38,20 +38,27 @@ record:
   slug: part-4-6-feat-telemetry-add-memory-monitor-with-activity-aware-recording-and-tes
   source_release: gemini-cli-2025-10-22-v0-10-0-github-256434073-b3dd91c0
   source_type: github_releases
-  theme: memory
+  theme: reliability-performance
+  theme_resolution: evidence-bound-semantic-review-v1
+  theme_review:
+    rationale: Telemetry monitors process memory, not remembered user facts.
+    reviewed_on: '2026-11-10'
+    reviewer: Codex · archived-evidence semantic review
+    source_sha256: be824a298c20d23250977dc2e6bee4eff028822b8a3824dcecd3048259572c4e
+    theme: reliability-performance
   title: '[Part 4/6] feat(telemetry): add memory monitor with activity-aware recording
     and tests'
   type: change
 related_changes:
-- '[[Changes/ChatGPT/2025-10-08-longer-memory-for-more-personalized-responses-8c6877|Longer
-  memory for more personalized responses]]'
-- '[[Changes/ChatGPT/2025-10-14-longer-memory-for-more-personalized-responses-775c35|Longer
-  memory for more personalized responses]]'
-- '[[Changes/ChatGPT/2025-10-15-chatgpt-now-manages-saved-memories-automatically-by-keeping-the-most-relevant-de-997f64|ChatGPT
-  can now automatically manage saved memories so it’s even better…]]'
+- '[[Changes/Superwhisper/2025-10-17-wave-rendering-performance-improvements|Wave
+  rendering performance improvements]]'
+- '[[Changes/Gamma/2025-10-21-need-to-create-similar-content-with-a-consistent-structure-and-formatting|Need
+  to create similar content with a consistent structure and formatting?]]'
+- '[[Changes/Dify/2025-10-22-5-reliability-and-performance-changes-in-1-9-2|5 Reliability
+  and Performance changes in 1.9.2]]'
 source_release: '[[Releases/Gemini CLI/gemini-cli-2025-10-22-v0-10-0-github-256434073-b3dd91c0|gemini-cli-2025-10-22-v0-10-0-github-256434073-b3dd91c0]]'
 source_type: github_releases
-theme: memory
+theme: reliability-performance
 title: 'Part 4/6 feat(telemetry): add memory monitor with activity-aware recording
   and tests'
 type: change
@@ -60,7 +67,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # [Part 4/6] feat(telemetry): add memory monitor with activity-aware recording and tests
 
-**Gemini CLI** · 2025-10-22 · [[Themes/memory|Memory and Personalization]] · [Official source](https://github.com/google-gemini/gemini-cli/releases/tag/v0.10.0) · from [[Releases/Gemini CLI/gemini-cli-2025-10-22-v0-10-0-github-256434073-b3dd91c0|Release v0.10.0]]
+**Gemini CLI** · 2025-10-22 · [[Themes/reliability-performance|Reliability and Performance]] · [Official source](https://github.com/google-gemini/gemini-cli/releases/tag/v0.10.0) · from [[Releases/Gemini CLI/gemini-cli-2025-10-22-v0-10-0-github-256434073-b3dd91c0|Release v0.10.0]]
+
+Theme classification reviewed: 2026-11-10 · Codex · archived-evidence semantic review. This is not a capability launch-date review.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,16 +96,16 @@ type: change
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Memory and Personalization
+## Nearby in Reliability and Performance
 
-- Earlier: 2025-10-15 · ChatGPT · [[Changes/ChatGPT/2025-10-15-chatgpt-now-manages-saved-memories-automatically-by-keeping-the-most-relevant-de-997f64|ChatGPT can now automatically manage saved memories so it’s even better…]]
-- Later: 2025-10-23 · Claude · [[Changes/Claude/2025-10-23-claude-s-memory-on-max-and-pro-plans|Claude’s memory on Max and Pro plans]]
+- Earlier: 2025-10-22 · Dify · [[Changes/Dify/2025-10-22-5-reliability-and-performance-changes-in-1-9-2|5 Reliability and Performance changes in 1.9.2]]
+- Later: 2025-10-22 · GitHub Copilot CLI · [[Changes/GitHub Copilot CLI/2025-10-22-made-improvements-to-the-memory-footprint-of-copilot-cli-especially-when-dealing|Made improvements to the memory footprint of Copilot CLI, especially when dealing…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-20 · ChatGPT · [[Changes/ChatGPT/2023-07-20-we-re-starting-to-roll-out-custom-instructions-giving-you-more-control-over-chat-37833c|Custom instructions are rolling out in beta]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

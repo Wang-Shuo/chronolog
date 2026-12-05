@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 287f04ae96d5d022e017562549ef2b8530fcddf016c03e36422e3bc12f6976ad
+machine_hash: d17da905e2c4db8f3af7fe3623c0f1c55dcae255eeb23e7729c666973422e7eb
 product: notion
 product_name: Notion
 record:
@@ -63,6 +63,8 @@ type: change
 # Build with Replit, manage with Notion
 
 **Notion** · 2025-07-10 · [[Themes/apps-integrations|Apps and Integrations]] · Launch · [Official source](https://www.notion.com/releases/2025-07-10) · from [[Releases/Notion/notion-2025-07-10-https-www-notion-com-releases-2025-07-10-ecf58afd|Notion 2.52: Everything is database]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -77,7 +79,7 @@ type: change
 - [[Changes/Notion/2025-07-10-databases-got-a-makeover|Databases got a makeover]] · Interface Experience
 - [[Changes/Notion/2025-07-10-and-search-across-linear|and search across Linear]] · Enterprise and Administration
 - [[Changes/Notion/2025-07-10-lots-of-improvements|Lots of improvements!]] · Mobile and Desktop
-- [[Changes/Notion/2025-07-10-search-gmail-with-enterprise-search|Search Gmail with Enterprise Search]] · Enterprise and Administration
+- [[Changes/Notion/2025-07-10-search-gmail-with-enterprise-search|Search Gmail with Enterprise Search]] · Safety and Privacy
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
@@ -90,7 +92,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

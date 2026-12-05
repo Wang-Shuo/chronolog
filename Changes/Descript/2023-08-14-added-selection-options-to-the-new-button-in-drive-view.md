@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: b7e4eca204fade73913277f9cda192dcbeda058b2d2c6f5feddcafc9e1dc9e21
+machine_hash: 7e6710adbbeab7f968c05c16e8bd0579a0900c0924f66b4e2a0c0d5ef0c4b767
 product: descript
 product_name: Descript
 record:
@@ -45,7 +45,8 @@ record:
   title: Added selection options to the New button in Drive view
   type: change
 related_changes:
-- '[[Changes/Notion/2023-08-08-little-fixes-big-improvements|Little fixes = big improvements]]'
+- '[[Changes/Raycast/2023-08-09-root-search-improved-app-running-indicator-to-properly-differentiate-between-app|Root
+  Search : Improved app running indicator to properly differentiate between apps…]]'
 - '[[Changes/Descript/2023-08-10-app-header-improvements|App header improvements]]'
 - '[[Changes/Superwhisper/2023-08-12-new-settings-layout-and-ui-improvements|New settings
   layout and UI improvements]]'
@@ -60,6 +61,8 @@ type: change
 # Added selection options to the New button in Drive view
 
 **Descript** · 2023-08-14 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://feedback.descript.com/changelog/patch-release-7012) · from [[Releases/Descript/descript-2023-08-14-64daa12066c3bf09a581dd3f-bb39e86a|Patch Release 70.1.2]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -82,7 +85,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

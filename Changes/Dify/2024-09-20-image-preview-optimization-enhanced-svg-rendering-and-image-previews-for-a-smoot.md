@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: d45f3585d11b3d7177fae8f895d8a61d2586f4a8b0be2285d3d05ffaf0e2d9b0
+machine_hash: 7cad773981c63d5e7dc7b6497d65b1b27a6fb2685661b867f5823051a2502f39
 product: dify
 product_name: Dify
 record:
@@ -61,6 +61,8 @@ type: change
 # **Image Preview Optimization**
 
 **Dify** · 2024-09-20 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://github.com/langgenius/dify/releases/tag/0.8.3) · from [[Releases/Dify/dify-2024-09-20-0-8-3-github-176083684-f9381a70|v0.8.3]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -92,7 +94,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

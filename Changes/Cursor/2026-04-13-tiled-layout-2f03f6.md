@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 0f8869722905c862dc3f4ca2a6f556538f07a54709a5e36dd1cfa4522592ac69
+machine_hash: 50aedb54e9a4ce3e821d9f8b006309d72af90f2e7716a4c724fcb3489b31a167
 product: cursor
 product_name: Cursor
 record:
@@ -49,7 +49,8 @@ record:
   title: Tiled layout
   type: change
 related_changes:
-- '[[Changes/Replit/2026-04-10-agent|Agent]]'
+- '[[Changes/GitHub Copilot CLI/2026-04-10-add-mode-autopilot-and-plan-flags-to-start-the-cli-directly-in-a-specific-agent|Add
+  --mode, --autopilot, and --plan flags to start the CLI directly in a specific…]]'
 - '[[Changes/Replit/2026-04-10-recreate-any-ui-from-a-screenshot|Recreate any UI from
   a screenshot]]'
 - '[[Changes/Codex CLI/2026-04-11-4-agent-mode-changes-in-rust-v0-120-0|4 Agent Mode
@@ -65,6 +66,8 @@ type: change
 # Tiled layout
 
 **Cursor** · 2026-04-13 · [[Themes/agent-mode|Agent Mode]] · Launch · [Official source](https://cursor.com/changelog/3-1) · from [[Releases/Cursor/cursor-2026-04-13-3-1-https-cursor-com-changelog-3-1-27a51313|Tiled Layout and Upgraded Voice Input in the Agents Window]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -101,7 +104,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

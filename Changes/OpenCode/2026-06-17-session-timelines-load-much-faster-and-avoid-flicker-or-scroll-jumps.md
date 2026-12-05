@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 3c5d82b8846e4442413de2565eb3d7b357cfcdb20bf42d9a2c1221f9abf160ee
+machine_hash: 9a9640fa44b13b61c8d92b0c4f2c31081c88342639715eae552ff2d0ddc75fa2
 product: opencode
 product_name: OpenCode
 record:
@@ -58,6 +58,8 @@ type: change
 # Session timelines load much faster and avoid flicker or scroll jumps
 
 **OpenCode** · 2026-06-17 · [[Themes/reliability-performance|Reliability and Performance]] · Launch · [Official source](https://opencode.ai/changelog/v1.17.8) · from [[Releases/OpenCode/opencode-2026-06-17-v1-17-8-b3531749|v1.17.8]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,7 +88,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: f16e81aea7bd659c68612fdeb3c95c917b66325800e765cec2b708c8ad33c3f3
+machine_hash: 0cbdb3d3fbea090e662a61466c3b0f001315da7d6c30045a99a0a87c6132d728
 product: windsurf
 product_name: Windsurf
 record:
@@ -64,6 +64,8 @@ type: change
 # > **Outdated:** this entry refers to the `devin plugin` command, which has since…
 
 **Windsurf** · 2026-06-16 · [[Themes/apps-integrations|Apps and Integrations]] · [Official source](https://docs.devin.ai/desktop/changelog#v3-2-16) · from [[Releases/Windsurf/windsurf-2026-06-16-v3-2-16-684ac1d4|v3.2.16]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -92,7 +94,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

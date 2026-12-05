@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: c7ff22dd8c25103419ba04716b6a30bc7ffd079dee2aa6d98256488fe7ead7d8
+machine_hash: 7259a212e56a6911b2fd6212c8f1deb05353627f729e757d9a1411fcadc0c4c6
 product: notion
 product_name: Notion
 record:
@@ -60,6 +60,8 @@ type: change
 # Quickly find pages with better search
 
 **Notion** · 2023-12-20 · [[Themes/search-browsing|Search and Browsing]] · Launch · [Official source](https://www.notion.com/releases/2023-12-20) · from [[Releases/Notion/notion-2023-12-20-https-www-notion-com-releases-2023-12-20-24610a48|Notion 2.36: speed improvements, better search, and upgrades to web publishing]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,7 +88,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-05-28 · Descript · [[Changes/Descript/2020-05-28-added-ability-to-batch-delete-ignore-search-results|Added ability to batch delete/ignore search results]]
+- Earliest classified record in the tracked set (unreviewed): 2020-05-28 · Descript · [[Changes/Descript/2020-05-28-added-ability-to-batch-delete-ignore-search-results|Added ability to batch delete/ignore search results]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 828f1e3c92e07ff47bff34d31161dcf473cf25f79179aa5871548b821f50a1ae
+machine_hash: 56e037047dfee37ac5fb14abce30d79681b1e17d027846353e6a19f7ad81cb40
 product: raycast
 product_name: Raycast
 record:
@@ -58,6 +58,8 @@ type: change
 # Quicklinks : Added Edit, Duplicate, Disable, Delete actions in settings
 
 **Raycast** · 2026-04-03 · [[Themes/editor-experience|Editor Experience]] · [Official source](https://www.raycast.com/changelog/windows/0-52) · from [[Releases/Raycast/raycast-2026-04-03-windows-0-52-8ff3f756|Raycast windows 0.52]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,7 +88,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

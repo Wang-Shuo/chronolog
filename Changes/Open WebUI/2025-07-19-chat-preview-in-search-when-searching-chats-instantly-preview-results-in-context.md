@@ -1,24 +1,24 @@
 ---
 card_id: open-webui-2025-07-19-85b6e9
 date: '2025-07-19'
-description: "Open WebUI · 2025-07-19 · Context Window: \U0001F50E **Chat Preview
-  in Search**: When searching chats, instantly preview results in context without
-  having to open…"
+description: "Open WebUI · 2025-07-19 · Collaboration: \U0001F50E **Chat Preview in
+  Search**: When searching chats, instantly preview results in context without having
+  to open…"
 diffusion:
-  first_in_tracked: '[[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click
-    to select a range]]'
+  first_in_tracked: '[[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create
+    a team here: (source link)]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 2131
+  lag_days: 2381
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
-  theme: context-window
+  theme: collaboration
   tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: ca750e52359d92ad7c3c0dda69035ddb0fa6790bb8916670790a112623acb647
+machine_hash: 5f2b7d45be8eea04cd4dc6ece52eaa8e142f6132546c20bad576dbf75f291104
 product: open-webui
 product_name: Open WebUI
 record:
@@ -42,18 +42,20 @@ record:
   slug: chat-preview-in-search-when-searching-chats-instantly-preview-results-in-context
   source_release: open-webui-2025-07-19-v0-6-17-github-233695159-4b5cb15b
   source_type: github_releases
-  theme: context-window
+  theme: collaboration
+  theme_resolution: semantic-boundary-review-v1
   title: "\U0001F50E **Chat Preview in Search**"
   type: change
 related_changes:
-- '[[Changes/Windsurf/2025-07-17-mentioning-conversations|mentioning conversations]]'
-- '[[Changes/Ollama/2025-07-18-ollama-ps-will-now-show-the-context-length-of-loaded-models|ollama
-  ps will now show the context length of loaded models]]'
-- '[[Changes/Gemini CLI/2025-07-19-2-context-window-changes-in-v0-1-13|2 Context Window
-  changes in v0.1.13]]'
+- '[[Changes/Descript/2025-07-17-with-brand-studio-your-team-can-now-maintain-brand-consistency-without-sacrifici|With
+  Brand Studio, your team can now maintain brand consistency without sacrificing…]]'
+- '[[Changes/Descript/2025-07-17-drive-owners-can-set-default-layout-packs-and-manage-share-branding|Drive
+  owners can set default layout packs and manage share branding]]'
+- '[[Changes/Descript/2025-07-17-set-default-layout-packs-ensure-every-new-project-starts-with-your-team-s-prefer|Set
+  default layout packs - Ensure every new project starts with your team''s…]]'
 source_release: '[[Releases/Open WebUI/open-webui-2025-07-19-v0-6-17-github-233695159-4b5cb15b|open-webui-2025-07-19-v0-6-17-github-233695159-4b5cb15b]]'
 source_type: github_releases
-theme: context-window
+theme: collaboration
 title: "\U0001F50E Chat Preview in Search"
 type: change
 ---
@@ -61,7 +63,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # 🔎 **Chat Preview in Search**
 
-**Open WebUI** · 2025-07-19 · [[Themes/context-window|Context Window]] · [Official source](https://github.com/open-webui/open-webui/releases/tag/v0.6.17) · from [[Releases/Open WebUI/open-webui-2025-07-19-v0-6-17-github-233695159-4b5cb15b|v0.6.17]]
+**Open WebUI** · 2025-07-19 · [[Themes/collaboration|Collaboration]] · [Official source](https://github.com/open-webui/open-webui/releases/tag/v0.6.17) · from [[Releases/Open WebUI/open-webui-2025-07-19-v0-6-17-github-233695159-4b5cb15b|v0.6.17]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -91,16 +95,16 @@ type: change
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Context Window
+## Nearby in Collaboration
 
-- Earlier: 2025-07-19 · Gemini CLI · [[Changes/Gemini CLI/2025-07-19-2-context-window-changes-in-v0-1-13|2 Context Window changes in v0.1.13]]
-- Later: 2025-07-22 · Cline · [[Changes/Cline/2025-07-22-change-available-cerebras-models-modify-context-window-by-arafatkatze-in-https-g|Change available Cerebras models + modify context window]]
+- Earlier: 2025-07-17 · Descript · [[Changes/Descript/2025-07-17-set-default-layout-packs-ensure-every-new-project-starts-with-your-team-s-prefer|Set default layout packs - Ensure every new project starts with your team's…]]
+- Later: 2025-07-22 · Cline · [[Changes/Cline/2025-07-22-move-duplicated-code-for-loading-the-protobuf-descriptor-set-into-a-shared-util|Move duplicated code for loading the protobuf descriptor set into a shared util file]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
+- Earliest classified record in the tracked set (unreviewed): 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

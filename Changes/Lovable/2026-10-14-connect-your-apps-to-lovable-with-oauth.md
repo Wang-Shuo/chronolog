@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: a900db3ef4ec3bc346d0c37a2008144ae13ff244a7074986a09e219d30d6ab7d
+machine_hash: 3b51051f90a3a86adadab354423e15acfa7eb0321d2addbe48bb5bd0668d872a
 product: lovable
 product_name: Lovable
 record:
@@ -53,8 +53,7 @@ record:
   title: Connect your apps to Lovable with OAuth
   type: change
 related_changes:
-- '[[Changes/Claude Code/2026-10-14-improved-the-error-shown-when-a-cloud-session-is-refused-because-your-claude-ai|Improved
-  the error shown when a cloud session is refused because your claude.ai…]]'
+- '[[Changes/Devin/2026-10-14-microsoft-teams|Microsoft Teams]]'
 - '[[Changes/Devin/2026-10-14-sso-only-enterprise-members-are-routed-to-their-enterprise-sign-in|SSO-only
   Enterprise Members are Routed to Their Enterprise Sign-in]]'
 - '[[Changes/Lovable/2026-10-14-let-your-app-s-users-sign-in-with-their-lovable-account|Let
@@ -70,6 +69,8 @@ type: change
 # Connect your apps to Lovable with OAuth
 
 **Lovable** · 2026-10-14 · [[Themes/account-access|Account and Access]] · Launch · [Official source](https://docs.lovable.dev/changelog) · from [[Releases/Lovable/lovable-2026-10-14-2026-10-14-aff165c6|Lovable updates — 2026-10-14]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -99,7 +100,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

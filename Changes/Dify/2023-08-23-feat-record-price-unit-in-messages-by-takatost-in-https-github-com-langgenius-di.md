@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: pricing
-machine_hash: ac65d66c82ed786544dcbe9925ce6c4e7b21f127709a0ddf38d50a7aabc19619
+machine_hash: 299e54606edbf837decbea6e8702fb9eb18b01852552c6bd721e64a0c3caac67
 product: dify
 product_name: Dify
 record:
@@ -60,6 +60,8 @@ type: change
 # feat: record price unit in messages
 
 **Dify** · 2023-08-23 · [[Themes/pricing-model|Pricing Model]] · Pricing · [Official source](https://github.com/langgenius/dify/releases/tag/0.3.15) · from [[Releases/Dify/dify-2023-08-23-0-3-15-github-118361476-4ef25097|Version 0.3.15]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,7 +89,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

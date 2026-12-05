@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: a2e534eaa7fc6978b3d0b1ea16ddd0b5f4f151a5215369b8d2135ef18e000984
+machine_hash: dffdc90af87ab26d0bb19bc4f9b9eb80a08c1e197c7dc77dd8c4d9d99ceb03a5
 product: anythingllm
 product_name: AnythingLLM
 record:
@@ -59,6 +59,8 @@ type: change
 # Feature/use escape key to close documents modal
 
 **AnythingLLM** · 2024-09-11 · [[Themes/file-data|Files and Data]] · [Official source](https://github.com/Mintplex-Labs/anything-llm/releases/tag/v1.2.2) · from [[Releases/AnythingLLM/anythingllm-2024-09-11-v1-2-2-github-174655500-05c679a6|AnythingLLM v.1.2.2  /  The custom agent skill release!]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -89,7 +91,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-in-document-export-there-s-a-field-where-the-user-can-add-the-number-of-seconds|Timecode offset]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-in-document-export-there-s-a-field-where-the-user-can-add-the-number-of-seconds|Timecode offset]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

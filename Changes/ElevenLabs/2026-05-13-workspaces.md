@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 0832a6defcefaad3777126461c3cfeae603263cfcb0538a93fb6c51963de01ce
+machine_hash: dc3b987408fed96790d87da3bdbe1a383bff2df63b5dc0b3661ea0c4bb974be5
 product: elevenlabs
 product_name: ElevenLabs
 record:
@@ -79,6 +79,8 @@ type: change
 # Workspaces
 
 **ElevenLabs** · 2026-05-13 · [[Themes/editor-experience|Editor Experience]] · Launch · [Official source](https://elevenlabs.io/docs/changelog/2026/5/13) · from [[Releases/ElevenLabs/elevenlabs-2026-05-13-2026-05-13-1809b47f|ElevenLabs updates — 2026-05-13]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -116,7 +118,6 @@ type: change
 - [[Changes/ElevenLabs/2026-05-13-elevenagents-6f8d80|ElevenAgents]] · Files and Data
 - [[Changes/ElevenLabs/2026-05-13-packages|Packages]] · Agent Mode
 - [[Changes/ElevenLabs/2026-05-13-voice-design-b2b3bd|Voice Design]] · Voice and Audio
-- [[Changes/ElevenLabs/2026-05-13-sdk-releases|SDK Releases]] · Apps and Integrations
 - [[Changes/ElevenLabs/2026-05-13-voice-changer-cdfc87|Voice Changer]] · Voice and Audio
 <!-- chronolog:end -->
 
@@ -124,13 +125,13 @@ type: change
 ## Nearby in Editor Experience
 
 - Earlier: 2026-05-13 · Cursor · [[Changes/Cursor/2026-05-13-improved-pr-tabs-by-adding-clearer-review-states-better-reviewer-thread-visibili|Improved PR tabs by adding clearer review states, better reviewer/thread visibility…]]
-- Later: 2026-05-13 · Krea · [[Changes/Krea/2026-05-13-recipients-can-generate-using-your-moodboard-but-not-edit-it|Recipients can generate using your moodboard, but not edit it]]
+- Later: 2026-05-13 · Notion · [[Changes/Notion/2026-05-13-manage-all-connections-from-one-tab|Manage all connections from one tab]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

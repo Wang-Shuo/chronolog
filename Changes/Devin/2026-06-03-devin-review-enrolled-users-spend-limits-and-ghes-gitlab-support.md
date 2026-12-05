@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 6cb5739a45f6be729c9fdea85c5f4a0c2483508ebed63a97915c7b918143c9fd
+machine_hash: 4caccc97f4dfc8c90c1034f1ff9ecedb0d4ef945f2bd549a3c4fde3b843dd60e
 product: devin
 product_name: Devin
 record:
@@ -67,6 +67,8 @@ type: change
 # Devin Review: Enrolled Users, Spend Limits, and GHES/GitLab Support
 
 **Devin** · 2026-06-03 · [[Themes/enterprise-admin|Enterprise and Administration]] · Launch · [Official source](https://docs.devin.ai/release-notes/2026) · from [[Releases/Devin/devin-2026-06-03-2026-06-03-0baffe3f|Devin updates — 2026-06-03]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -83,7 +85,7 @@ type: change
 - [[Changes/Devin/2026-06-03-v3-api-organization-members-and-automations|V3 API: Organization Members and Automations]] · Automation and Scheduling
 - [[Changes/Devin/2026-06-03-settings-improvements|Settings Improvements]] · Safety and Privacy
 - [[Changes/Devin/2026-06-03-child-sessions-tree-connector|Child Sessions: Tree Connector]] · Apps and Integrations
-- [[Changes/Devin/2026-06-03-sso-scim-jit-provisioning-and-enterprise-redirect|SSO/SCIM: JIT Provisioning and Enterprise Redirect]] · Enterprise and Administration
+- [[Changes/Devin/2026-06-03-sso-scim-jit-provisioning-and-enterprise-redirect|SSO/SCIM: JIT Provisioning and Enterprise Redirect]] · Account and Access
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
@@ -96,7 +98,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
+- Earliest classified record in the tracked set (unreviewed): 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

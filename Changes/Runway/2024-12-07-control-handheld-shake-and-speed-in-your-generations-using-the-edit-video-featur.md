@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: b23b989626aa0d505075e525b85428645c2d3b098f79cba72991343094b6322c
+machine_hash: cc63c761563200ae35a93ea9e607bd11e33dabc92d8077b7494372b43c3db302
 product: runway
 product_name: Runway
 record:
@@ -61,6 +61,8 @@ type: change
 # Handheld camera shake in Gen-3 Alpha and Gen-3 Alpha Turbo
 
 **Runway** · 2024-12-07 · [[Themes/reliability-performance|Reliability and Performance]] · [Official source](https://runway.com/changelog) · from [[Releases/Runway/runway-2024-12-07-2024-12-07-handheld-camera-shake-in-gen-3-alpha-and-gen-3-alpha-ed0843a1|Handheld camera shake in Gen-3 Alpha and Gen-3 Alpha Turbo]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -83,7 +85,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

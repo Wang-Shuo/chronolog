@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: dc6e4d2063302d5d51a645793327e2dee6f70d167fe6b6f43fb7f6a790b1d30f
+machine_hash: a2b660092f4ec17a68389bd60e045d07e80a28507cd348c7790c4a50b79866b8
 product: codex-cli
 product_name: Codex CLI
 record:
@@ -44,9 +44,9 @@ record:
   title: 2 Apps and Integrations changes in rust-v0.40.0
   type: change
 related_changes:
+- '[[Changes/ElevenLabs/2025-09-22-javascript-sdk|JavaScript SDK]]'
 - '[[Changes/ElevenLabs/2025-09-22-python-sdk|Python SDK]]'
 - '[[Changes/ElevenLabs/2025-09-22-new-endpoints|New Endpoints]]'
-- '[[Changes/ElevenLabs/2025-09-22-sdk-releases|SDK Releases]]'
 source_release: '[[Releases/Codex CLI/codex-cli-2025-09-23-rust-v0-40-0-github-249412506-64037925|codex-cli-2025-09-23-rust-v0-40-0-github-249412506-64037925]]'
 source_type: github_releases
 theme: apps-integrations
@@ -58,6 +58,8 @@ type: change
 # 2 Apps and Integrations changes in rust-v0.40.0
 
 **Codex CLI** · 2025-09-23 · [[Themes/apps-integrations|Apps and Integrations]] · Digest · [Official source](https://github.com/openai/codex/releases/tag/rust-v0.40.0) · from [[Releases/Codex CLI/codex-cli-2025-09-23-rust-v0-40-0-github-249412506-64037925|0.40.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -85,14 +87,14 @@ Source: https://github.com/openai/codex/releases/tag/rust-v0.40.0
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Apps and Integrations
 
-- Earlier: 2025-09-22 · ElevenLabs · [[Changes/ElevenLabs/2025-09-22-sdk-releases|SDK Releases]]
+- Earlier: 2025-09-22 · ElevenLabs · [[Changes/ElevenLabs/2025-09-22-new-endpoints|New Endpoints]]
 - Later: 2025-09-24 · Gemini CLI · [[Changes/Gemini CLI/2025-09-24-5-apps-and-integrations-changes-in-v0-6-0|5 Apps and Integrations changes in v0.6.0]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: cd04c8d2ca2be78bd38ddf802300abb392f15febf092776447de45e7b3cf4c0e
+machine_hash: f4bd97bd804538216e791bd93453233097eb2f00cb4e55e47af15ef24d298bb9
 product: anythingllm
 product_name: AnythingLLM
 record:
@@ -74,8 +74,8 @@ record:
   title: 11 Model Support changes in v1.11.1
   type: change
 related_changes:
-- '[[Changes/LM Studio/2026-02-27-connect-to-remote-instances-of-lm-studio-load-your-models-and-use-them-as-if-the|Connect
-  to remote instances of LM Studio, load your models, and use them as if they…]]'
+- '[[Changes/Ollama/2026-02-27-qwen-3-5-https-ollama-com-library-qwen3-5-a-family-of-open-source-multimodal-mod|Qwen
+  3.5((source link) a family of open-source multimodal…]]'
 - '[[Changes/Ollama/2026-02-27-lfm-2-https-ollama-com-library-lfm2-lfm2-is-a-family-of-hybrid-models-designed-f|LFM
   2((source link) LFM2 is a family of hybrid models designed…]]'
 - '[[Changes/Open WebUI/2026-03-01-8-model-support-changes-in-v0-8-6|8 Model Support
@@ -91,6 +91,8 @@ type: change
 # 11 Model Support changes in v1.11.1
 
 **AnythingLLM** · 2026-03-02 · [[Themes/model-support|Model Support]] · Digest · [Official source](https://github.com/Mintplex-Labs/anything-llm/releases/tag/v1.11.1) · from [[Releases/AnythingLLM/anythingllm-2026-03-02-v1-11-1-github-292168930-c640f35f|AnythingLLM v1.11.1]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -140,7 +142,7 @@ Source: https://github.com/Mintplex-Labs/anything-llm/releases/tag/v1.11.1
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

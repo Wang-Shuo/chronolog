@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: launch
-machine_hash: b1cb3e5cf54bc68ee8f309cd6a50633de622325fafb3ae402d4733149f3e9202
+machine_hash: edc0afada2ebd1c71a514f8e53968bc1f4dbd95eab0b6520d2af1aa79e0ed22a
 product: replit
 product_name: Replit
 record:
@@ -55,8 +55,7 @@ record:
   title: Analytics dashboard for enterprise admins
   type: change
 related_changes:
-- '[[Changes/Lovable/2025-11-05-workspace-only-publishing-business-enterprise-plans|Workspace-only
-  publishing (Business & Enterprise plans)]]'
+- '[[Changes/Replit/2025-10-31-teams-and-enterprise|Teams and Enterprise]]'
 - '[[Changes/Open WebUI/2025-11-06-looking-for-an-enterprise-plan-https-docs-openwebui-com-enterprise-speak-with-ou|
   Looking for an Enterprise Plan((source link)]]'
 - '[[Changes/Replit/2025-11-07-teams-and-enterprise|Teams and Enterprise]]'
@@ -71,6 +70,8 @@ type: change
 # Analytics dashboard for enterprise admins
 
 **Replit** · 2025-11-07 · [[Themes/enterprise-admin|Enterprise and Administration]] · Launch · [Official source](https://docs.replit.com/updates/2025/11/07/changelog) · from [[Releases/Replit/replit-2025-11-07-2025-11-07-67163a16|Replit updates — 2025-11-07]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -107,7 +108,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
+- Earliest classified record in the tracked set (unreviewed): 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

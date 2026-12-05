@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 26e0cf3d5d4144e660bca5afc785cb8525da328cb152396f5981d58d346fa15b
+machine_hash: b1f62bfb4ff5599004cb942bb3288cf3b0f1ee0646423bc9a64d58d8cd2c90b4
 product: raycast
 product_name: Raycast
 record:
@@ -73,6 +73,8 @@ type: change
 # There is a brand new way to set shortcuts for your favourite commands and apps…
 
 **Raycast** · 2025-11-15 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://www.raycast.com/changelog/windows/0-36) · from [[Releases/Raycast/raycast-2025-11-15-windows-0-36-03af130d|Raycast windows 0.36]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -100,7 +102,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

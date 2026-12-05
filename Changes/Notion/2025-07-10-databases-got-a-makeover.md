@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 026c39738a705f780abe61432210f6a00551da5b7f902234c482e6fd4b1c35f1
+machine_hash: c0ca28a6d0c36d03fc64ad10e51867a7a0dc2dbcf652989b9ba5ae849251e1d9
 product: notion
 product_name: Notion
 record:
@@ -51,8 +51,8 @@ record:
   title: Databases got a makeover
   type: change
 related_changes:
-- '[[Changes/Cursor/2025-07-03-chat-rendering-bugs-resolved-toolcall-display-overflow-issues|Chat
-  rendering bugs resolved (toolcall display, overflow issues)]]'
+- '[[Changes/Cursor/2025-07-03-you-can-now-queue-follow-up-messages-for-agent-once-it-s-done-with-current-task|Queued
+  messages]]'
 - '[[Changes/AnythingLLM/2025-07-09-2-interface-experience-changes-in-v1-8-3|2 Interface
   Experience changes in v1.8.3]]'
 - '[[Changes/Dify/2025-07-10-2-interface-experience-changes-in-1-6-0|2 Interface Experience
@@ -68,6 +68,8 @@ type: change
 # Databases got a makeover
 
 **Notion** · 2025-07-10 · [[Themes/interface-experience|Interface Experience]] · Launch · [Official source](https://www.notion.com/releases/2025-07-10) · from [[Releases/Notion/notion-2025-07-10-https-www-notion-com-releases-2025-07-10-ecf58afd|Notion 2.52: Everything is database]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -81,7 +83,7 @@ type: change
 
 - [[Changes/Notion/2025-07-10-and-search-across-linear|and search across Linear]] · Enterprise and Administration
 - [[Changes/Notion/2025-07-10-lots-of-improvements|Lots of improvements!]] · Mobile and Desktop
-- [[Changes/Notion/2025-07-10-search-gmail-with-enterprise-search|Search Gmail with Enterprise Search]] · Enterprise and Administration
+- [[Changes/Notion/2025-07-10-search-gmail-with-enterprise-search|Search Gmail with Enterprise Search]] · Safety and Privacy
 - [[Changes/Notion/2025-07-10-build-with-replit-manage-with-notion|Build with Replit, manage with Notion]] · Apps and Integrations
 <!-- chronolog:end -->
 
@@ -95,7 +97,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

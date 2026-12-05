@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 6ee34f94b0712b2728b188fd870f7d4836dee21c0151a934ab8477ed3e6881aa
+machine_hash: 54d5969c11db1b62d4b3e4d965f8184dd0b779d1f6e0e2bc56ee15d49b8cfc2d
 product: opencode
 product_name: OpenCode
 record:
@@ -42,8 +42,8 @@ record:
   title: 2 Mobile and Desktop changes in v1.1.18
   type: change
 related_changes:
-- '[[Changes/Microsoft 365 Copilot/2026-01-13-access-all-your-copilot-generated-content-in-one-library-android-windows-ios-mac|Access
-  all your Copilot-generated content in one library Android, Windows, iOS…]]'
+- '[[Changes/OpenCode/2026-01-12-desktop-add-image-preview-support-for-image-attachments-in-desktop|Desktop
+  Add image preview support for image attachments in desktop]]'
 - '[[Changes/OpenCode/2026-01-13-3-mobile-and-desktop-changes-in-v1-1-17|3 Mobile
   and Desktop changes in v1.1.17]]'
 - '[[Changes/OpenCode/2026-01-13-3-mobile-and-desktop-changes-in-v1-1-16|3 Mobile
@@ -59,6 +59,8 @@ type: change
 # 2 Mobile and Desktop changes in v1.1.18
 
 **OpenCode** · 2026-01-13 · [[Themes/mobile-desktop|Mobile and Desktop]] · Digest · [Official source](https://opencode.ai/changelog/v1.1.18) · from [[Releases/OpenCode/opencode-2026-01-13-v1-1-18-cff70fb0|v1.1.18]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,7 +89,7 @@ Source: https://opencode.ai/changelog/v1.1.18
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

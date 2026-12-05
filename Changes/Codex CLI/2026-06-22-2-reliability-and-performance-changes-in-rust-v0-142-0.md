@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: b6a0edd11e781638a0ea0f9adc373f3dcdbd06f19d224da9d962eeb1dde6ade3
+machine_hash: d26fc85f44d39ee2ad2c887402fa318e00a349455844a325b48666ce8015f9fb
 product: codex-cli
 product_name: Codex CLI
 record:
@@ -42,8 +42,8 @@ record:
   title: 2 Reliability and Performance changes in rust-v0.142.0
   type: change
 related_changes:
-- '[[Changes/Raycast/2026-06-18-root-search-improved-search-latency-when-contacts-are-included-in-root-search|Root
-  Search : Improved search latency when Contacts are included in root search]]'
+- '[[Changes/Raycast/2026-06-18-introducing-in-place-behavior-for-custom-commands-in-raycast-choose-whether-to-o|Introducing
+  in-place behavior for custom commands in Raycast]]'
 - '[[Changes/Raycast/2026-06-18-core-improve-pasting-action-reliability-and-performance|Core:
   improve pasting action reliability and performance]]'
 - '[[Changes/Claude Code/2026-06-20-the-stream-stall-hint-now-reads-waiting-for-api-response-will-retry-in-instead-o|The
@@ -59,6 +59,8 @@ type: change
 # 2 Reliability and Performance changes in rust-v0.142.0
 
 **Codex CLI** · 2026-06-22 · [[Themes/reliability-performance|Reliability and Performance]] · Digest · [Official source](https://github.com/openai/codex/releases/tag/rust-v0.142.0) · from [[Releases/Codex CLI/codex-cli-2026-06-22-rust-v0-142-0-github-343189954-a218ab4e|0.142.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -103,7 +105,7 @@ Source: https://github.com/openai/codex/releases/tag/rust-v0.142.0
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

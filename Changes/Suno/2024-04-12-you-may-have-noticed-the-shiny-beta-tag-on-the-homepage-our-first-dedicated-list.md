@@ -5,10 +5,10 @@ description: 'Suno · 2024-04-12 · Music Generation: You may have noticed the s
   “Beta” tag on the homepage. Our first dedicated listening experience is now live
   here…'
 diffusion:
-  first_in_tracked: '[[Changes/Descript/2019-12-18-makes-it-easier-to-work-with-music-at-the-top-of-a-composition|Drag
-    pinned tracks into negative time -]]'
+  first_in_tracked: '[[Changes/Descript/2022-06-02-replace-script-track|Replace script
+    track]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 1577
+  lag_days: 680
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 570ea17d7e4e12e5cb4fb88fd439f123bf9b81695eca9d5bc2f01e56651c928f
+machine_hash: baadc6e6611465e175a0df1d17cf824391d968435e1a6ab93faefb4f2675c5bb
 product: suno
 product_name: Suno
 record:
@@ -46,8 +46,7 @@ record:
   title: Explore (Beta)
   type: change
 related_changes:
-- '[[Changes/Suno/2024-03-05-multi-select-actions-you-can-select-multiple-songs-and-add-them-to-a-playlist-or|Multi-select
-  actions - You can select multiple songs and add them to a playlist…]]'
+- "[[Changes/Suno/2024-02-22-faster-song-generation|\U0001F680 Faster song generation]]"
 - '[[Changes/Suno/2024-03-05-use-playlists-to-organize-your-library-create-listening-experiences-and-save-son|Use
   playlists to organize your library, create listening experiences, and save songs…]]'
 - '[[Changes/Suno/2024-04-12-we-re-also-excited-to-introduce-profiles-the-new-home-for-you-and-all-of-the-son|We’re
@@ -63,6 +62,8 @@ type: change
 # Explore (Beta)
 
 **Suno** · 2024-04-12 · [[Themes/music-generation|Music Generation]] · [Official source](https://suno.com/release-notes/explore-beta) · from [[Releases/Suno/suno-2024-04-12-e-explore-beta-c3ef5acb|Explore (Beta)]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,7 +88,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-12-18 · Descript · [[Changes/Descript/2019-12-18-makes-it-easier-to-work-with-music-at-the-top-of-a-composition|Drag pinned tracks into negative time -]]
+- Earliest classified record in the tracked set (unreviewed): 2022-06-02 · Descript · [[Changes/Descript/2022-06-02-replace-script-track|Replace script track]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -7,7 +7,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 21082b1738b35e65f42e0c715424e13bffb9cd1a90dd7bd7f0890026a39abfd9
+machine_hash: fbc67ace9bad6203b85e17502de0baf39a7dfdbfc1d3eb5ec93ef8741b3b2b45
 product: superwhisper
 product_name: Superwhisper
 record:
@@ -65,7 +65,7 @@ Source: https://superwhisper.com/changelog?platform=macos
 <!-- chronolog:begin region="context" -->
 ## Also in this release
 
-- [[Changes/Superwhisper/2026-10-28-muffle-now-works-alongside-finetune-and-soundsource-and-steps-aside-for-backgrou|Muffle now works alongside FineTune and SoundSource, and steps aside for Background Music]] · Music Generation
+- [[Changes/Superwhisper/2026-10-28-muffle-now-works-alongside-finetune-and-soundsource-and-steps-aside-for-backgrou|Muffle now works alongside FineTune and SoundSource, and steps aside for Background Music]] · Apps and Integrations
 - [[Changes/Superwhisper/2026-10-28-2-safety-and-privacy-changes-in-superwhisper-macos-3-1-0|2 Safety and Privacy changes in Superwhisper macOS 3.1.0]] · Safety and Privacy
 - [[Changes/Superwhisper/2026-10-28-updated-app-icon-style-to-match-macos-dark-mode|Updated app icon style to match macOS dark mode]] · Mobile and Desktop
 - [[Changes/Superwhisper/2026-10-28-modes-tab-renamed-to-transcribe|Modes tab renamed to Transcribe]] · Editor Experience

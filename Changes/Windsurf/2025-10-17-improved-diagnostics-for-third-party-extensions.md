@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 829778f92c7a19d4a2e901da33e221e057c9953f21946f228cd476ed9ea6e71d
+machine_hash: 985b2e3075c89fd36bdf9942b72ca381a10631d690a233ecf5a1ddc1c40854c8
 product: windsurf
 product_name: Windsurf
 record:
@@ -42,7 +42,8 @@ record:
   title: Improved diagnostics for third party extensions
   type: change
 related_changes:
-- '[[Changes/Devin/2025-10-17-gitlab-ci-cd-integration|GitLab CI/CD Integration]]'
+- '[[Changes/Devin/2025-10-17-slack-enterprise-grid-support|Slack Enterprise Grid
+  Support]]'
 - '[[Changes/Replit/2025-10-17-build-mode-redesign-for-react-apps|Build mode redesign
   for React apps]]'
 - '[[Changes/Replit/2025-10-17-clickup-integration|ClickUp integration]]'
@@ -57,6 +58,8 @@ type: change
 # Improved diagnostics for third party extensions
 
 **Windsurf** · 2025-10-17 · [[Themes/apps-integrations|Apps and Integrations]] · [Official source](https://docs.devin.ai/desktop/changelog#v1-12-21) · from [[Releases/Windsurf/windsurf-2025-10-17-v1-12-21-0eba0fbe|v1.12.21]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -79,7 +82,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

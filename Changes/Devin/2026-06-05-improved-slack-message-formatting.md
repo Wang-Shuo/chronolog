@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 64e3629cdb80e6c7022b8fc984b124ec15252432b5edf034b5d63e5f8b8b4606
+machine_hash: bb389d88b0bc71206940ffd07ee4168d029423e751f6f701ed6c30d646f3ac0d
 product: devin
 product_name: Devin
 record:
@@ -46,12 +46,12 @@ record:
   title: Improved Slack Message Formatting
   type: change
 related_changes:
+- '[[Changes/Cursor/2026-06-04-we-ve-shipped-a-batch-of-new-functionality-across-the-typescript-and-python-sdks|We''ve
+  shipped a batch of new functionality across the TypeScript and Python SDKs]]'
 - '[[Changes/Cursor/2026-06-04-2-apps-and-integrations-changes-in-custom-stores-custom-tools|2
   Apps and Integrations changes in Custom stores, custom tools…]]'
 - '[[Changes/Ollama/2026-06-04-added-cline-cli-integration-docs|Added Cline CLI integration
   docs]]'
-- '[[Changes/Raycast/2026-06-04-root-search-improved-ranking-for-localized-apps-and-settings-when-using-the-non|Root
-  Search: Improved ranking for localized apps and settings when using…]]'
 source_release: '[[Releases/Devin/devin-2026-06-05-2026-06-05-95c49499|devin-2026-06-05-2026-06-05-95c49499]]'
 source_type: devin_changelog
 theme: apps-integrations
@@ -63,6 +63,8 @@ type: change
 # Improved Slack Message Formatting
 
 **Devin** · 2026-06-05 · [[Themes/apps-integrations|Apps and Integrations]] · [Official source](https://docs.devin.ai/release-notes/2026) · from [[Releases/Devin/devin-2026-06-05-2026-06-05-95c49499|Devin updates — 2026-06-05]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -90,14 +92,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Apps and Integrations
 
-- Earlier: 2026-06-04 · Raycast · [[Changes/Raycast/2026-06-04-root-search-improved-ranking-for-localized-apps-and-settings-when-using-the-non|Root Search: Improved ranking for localized apps and settings when using…]]
+- Earlier: 2026-06-04 · Ollama · [[Changes/Ollama/2026-06-04-added-cline-cli-integration-docs|Added Cline CLI integration docs]]
 - Later: 2026-06-05 · GitHub Copilot CLI · [[Changes/GitHub Copilot CLI/2026-06-05-mcp-tools-added-or-removed-by-a-server-mid-turn-are-now-available-immediately-in|MCP tools added or removed by a server mid-turn are now available immediately…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

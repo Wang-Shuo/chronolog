@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: f14fc6adfe6c7a257085ac4c66d4b4b8626da3b706f13594de0b113935a7455a
+machine_hash: 8c8407fb23ce9e393d136fa5eb6f7d672fe7ce66c5a3a5ffb5154c47132c5a4c
 product: cline
 product_name: Cline
 record:
@@ -57,12 +57,12 @@ record:
   title: Add support for free Cline models, shown as "(free)" in the model picker…
   type: change
 related_changes:
-- '[[Changes/OpenCode/2026-07-24-core-preserve-mistral-reasoning-history-across-turns|Core
-  Preserve Mistral reasoning history across turns]]'
 - '[[Changes/Ollama/2026-07-25-quantize-draft-model-output-heads-at-the-requested-type-when-creating-speculativ|Quantize
   draft-model output heads at the requested type when creating…]]'
 - '[[Changes/Open WebUI/2026-07-27-39-model-support-changes-in-v0-11-0|39 Model Support
   changes in v0.11.0]]'
+- '[[Changes/Superwhisper/2026-07-27-new-cohere-transcribe-voice-model-on-device|New
+  Cohere Transcribe voice model (on-device)]]'
 source_release: '[[Releases/Cline/cline-2026-07-28-v4-0-12-github-361420812-64b2a6e4|cline-2026-07-28-v4-0-12-github-361420812-64b2a6e4]]'
 source_type: github_releases
 theme: model-support
@@ -74,6 +74,8 @@ type: change
 # Add support for free Cline models, shown as "(free)" in the model picker…
 
 **Cline** · 2026-07-28 · [[Themes/model-support|Model Support]] · [Official source](https://github.com/cline/cline/releases/tag/v4.0.12) · from [[Releases/Cline/cline-2026-07-28-v4-0-12-github-361420812-64b2a6e4|v4.0.12]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -91,14 +93,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Model Support
 
-- Earlier: 2026-07-27 · Open WebUI · [[Changes/Open WebUI/2026-07-27-39-model-support-changes-in-v0-11-0|39 Model Support changes in v0.11.0]]
+- Earlier: 2026-07-27 · Superwhisper · [[Changes/Superwhisper/2026-07-27-new-cohere-transcribe-voice-model-on-device|New Cohere Transcribe voice model (on-device)]]
 - Later: 2026-07-28 · Dify · [[Changes/Dify/2026-07-28-6-model-support-changes-in-1-16-1|6 Model Support changes in 1.16.1]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

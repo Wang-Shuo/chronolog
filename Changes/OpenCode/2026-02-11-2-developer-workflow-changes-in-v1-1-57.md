@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 7c4379e3b8303af640b29aec029a09666839791d20d55a985d807a41446d83c8
+machine_hash: 9866d458904284e46854c862dd01fddbd9913318ce5eabdc97eef19662cc8c0b
 product: opencode
 product_name: OpenCode
 record:
@@ -42,8 +42,8 @@ record:
   title: 2 Developer Workflow changes in v1.1.57
   type: change
 related_changes:
-- '[[Changes/Dify/2026-02-11-please-use-the-following-command-instead-for-details-please-read-this-https-gith|
-  Please use the following command instead]]'
+- '[[Changes/GitHub Copilot CLI/2026-02-11-expose-session-context-in-session-list-sdk-response|Expose
+  session context in session.list SDK response]]'
 - '[[Changes/GitHub Copilot CLI/2026-02-11-3-developer-workflow-changes-in-v0-0-407|3
   Developer Workflow changes in v0.0.407]]'
 - '[[Changes/OpenCode/2026-02-11-5-developer-workflow-changes-in-v1-1-58|5 Developer
@@ -59,6 +59,8 @@ type: change
 # 2 Developer Workflow changes in v1.1.57
 
 **OpenCode** · 2026-02-11 · [[Themes/developer-workflow|Developer Workflow]] · Digest · [Official source](https://opencode.ai/changelog/v1.1.57) · from [[Releases/OpenCode/opencode-2026-02-11-v1-1-57-af3f4391|v1.1.57]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -92,7 +94,7 @@ Source: https://opencode.ai/changelog/v1.1.57
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
+- Earliest classified record in the tracked set (unreviewed): 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

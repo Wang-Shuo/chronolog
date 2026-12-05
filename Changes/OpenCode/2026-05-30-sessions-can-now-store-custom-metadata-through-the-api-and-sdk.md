@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 628dcfa5a3e491371789983385a525db5f5dd9af163b12290152819723f7c6de
+machine_hash: 5c2943ace45464e32fcf6a83871e4057aa1b98e8b3d0fe99012bee898add9b35
 product: opencode
 product_name: OpenCode
 record:
@@ -59,6 +59,8 @@ type: change
 # Sessions can now store custom metadata through the API and SDK
 
 **OpenCode** · 2026-05-30 · [[Themes/apps-integrations|Apps and Integrations]] · Launch · [Official source](https://opencode.ai/changelog/v1.15.13) · from [[Releases/OpenCode/opencode-2026-05-30-v1-15-13-9e1a2e19|v1.15.13]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -85,7 +87,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

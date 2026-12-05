@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 03c97e621381aa686bbef5dd70f5fd4b0fd4354d3b2d840561d257ed24d312f7
+machine_hash: e284ccd8223800b7ab2110ac9d785ef297d08aa82d27a0a70982d2b216f85ab1
 product: cline
 product_name: Cline
 record:
@@ -44,8 +44,8 @@ record:
   title: Feature/Qwen Code CLI API Support with OAuth
   type: change
 related_changes:
-- "[[Changes/Open WebUI/2025-08-22-redis-user-session-reliability-fixed-a-problem-affecting-the-saving-of-user-sess|\U0001F6E1️
-  Redis User Session Reliability]]"
+- '[[Changes/Replit/2025-08-22-multiple-sso-providers-for-enterprise|Multiple SSO
+  providers for Enterprise]]'
 - '[[Changes/Codex CLI/2025-08-26-2528-fix-login-for-internal-employees|♯2528 Fix
   login for internal employees]]'
 - '[[Changes/Dify/2025-08-27-7-account-and-access-changes-in-1-8-0|7 Account and Access
@@ -61,6 +61,8 @@ type: change
 # Feature/Qwen Code CLI API Support with OAuth
 
 **Cline** · 2025-08-28 · [[Themes/account-access|Account and Access]] · [Official source](https://github.com/cline/cline/releases/tag/v3.26.6) · from [[Releases/Cline/cline-2025-08-28-v3-26-6-github-243281594-0003162a|v3.26.6]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,7 +88,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

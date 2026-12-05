@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: expansion
-machine_hash: 0ce0da4394042a58765d7ef59f3ac4b1ae6708ba1e6abb767fa5c52c4430b9d0
+machine_hash: 7dd74f9f6326e297bd2dc7e81a4c7805ec010c00470b78949bebbb7e63948456
 product: krea
 product_name: Krea
 record:
@@ -69,6 +69,8 @@ type: change
 # K2 is now available for Pro
 
 **Krea** · 2026-05-15 · [[Themes/model-support|Model Support]] · Expansion · [Official source](https://www.krea.ai/docs/changelog) · from [[Releases/Krea/krea-2026-05-15-2026-05-15-k2-is-now-available-for-pro-1adeeb58|K2 is now available for Pro]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -93,7 +95,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

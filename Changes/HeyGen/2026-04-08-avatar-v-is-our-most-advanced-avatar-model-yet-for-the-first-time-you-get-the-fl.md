@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: c96dec7db670cba7864af0618526ffbbc29bcb72411310e4c5bd414115da371d
+machine_hash: 7154a8daec19256338209bc0e49b51cc0a66124e75f0431a5cb8dd6f8bae7c33
 product: heygen
 product_name: HeyGen
 record:
@@ -59,10 +59,10 @@ record:
   title: Avatar V is our most advanced avatar model yet
   type: change
 related_changes:
-- '[[Changes/HeyGen/2026-04-02-avatar-shot-lets-you-place-your-digital-twin-in-any-cinematic-scene-powered-by-s|Avatar
-  Shot lets you place your Digital Twin in any cinematic scene]]'
 - '[[Changes/HeyGen/2026-04-06-why-we-built-this|Why we built this]]'
 - '[[Changes/ElevenLabs/2026-04-07-packages|Packages]]'
+- '[[Changes/Microsoft 365 Copilot/2026-04-07-smarter-answers-with-embedded-image-understanding-windows-microsoft-365-copilot|Smarter
+  answers with embedded image understanding…]]'
 source_release: '[[Releases/HeyGen/heygen-2026-04-08-https-heygen-noticeable-news-publications-introducing-avatar-v-d73d6177|heygen-2026-04-08-https-heygen-noticeable-news-publications-introducing-avatar-v-d73d6177]]'
 source_type: heygen_changelog
 theme: multimodal
@@ -74,6 +74,8 @@ type: change
 # Avatar V is our most advanced avatar model yet
 
 **HeyGen** · 2026-04-08 · [[Themes/multimodal|Multimodal Input]] · [Official source](https://heygen.noticeable.news/publications/introducing-avatar-v) · from [[Releases/HeyGen/heygen-2026-04-08-https-heygen-noticeable-news-publications-introducing-avatar-v-d73d6177|Introducing Avatar V]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -91,14 +93,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Multimodal Input
 
-- Earlier: 2026-04-07 · ElevenLabs · [[Changes/ElevenLabs/2026-04-07-packages|Packages]]
+- Earlier: 2026-04-07 · Microsoft 365 Copilot · [[Changes/Microsoft 365 Copilot/2026-04-07-smarter-answers-with-embedded-image-understanding-windows-microsoft-365-copilot|Smarter answers with embedded image understanding…]]
 - Later: 2026-04-16 · Descript · [[Changes/Descript/2026-04-16-new-in-gen-video-seedance-2-0|New in Gen Video—Seedance 2.0]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

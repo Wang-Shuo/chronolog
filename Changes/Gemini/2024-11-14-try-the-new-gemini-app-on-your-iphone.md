@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: f97b80a2769cc7447ac8439828398a9209c88194e10ce2ef24009cd75a5b7824
+machine_hash: e9421caef5db75dbd2b3f88bbbcf079ce24d5ddd4a9eb59418a4afc264ce3495
 product: gemini
 product_name: Gemini
 record:
@@ -73,6 +73,8 @@ type: change
 # Try the new Gemini app on your iPhone
 
 **Gemini** · 2024-11-14 · [[Themes/mobile-desktop|Mobile and Desktop]] · Launch · [Official source](https://gemini.google/us/release-notes/?hl=en) · from [[Releases/Gemini/gemini-2024-11-14-2024-11-14-ef982cd1|Gemini updates — 2024-11-14]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -97,7 +99,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

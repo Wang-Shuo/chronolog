@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 97bf719eff3abf196aac78284a87ee57b938e7099635d77f8b65cdf596386b9f
+machine_hash: 36ff9e7af875e9bbd17eae1ede0e77624ee7bcf39b06e61bbdd9d83ba87b4f0e
 product: opencode
 product_name: OpenCode
 record:
@@ -59,6 +59,8 @@ type: change
 # Desktop Added a Home tab toggle so you can quickly switch between Home and your last tab
 
 **OpenCode** · 2026-06-17 · [[Themes/editor-experience|Editor Experience]] · [Official source](https://opencode.ai/changelog/v1.17.8) · from [[Releases/OpenCode/opencode-2026-06-17-v1-17-8-b3531749|v1.17.8]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,7 +89,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

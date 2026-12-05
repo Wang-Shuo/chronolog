@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 48a9dcfbb7aca42a1d79e997a2078376dbd4bb026d5d05da276c2de68e308060
+machine_hash: 60b0760fd1014cac0fb68debcec44535aec23f2ca5bb84b1cc8d33b4b4076af3
 product: dify
 product_name: Dify
 record:
@@ -67,6 +67,8 @@ type: change
 # [Enhancing LLM Memory with Conversation Variables and Variable…
 
 **Dify** · 2024-08-14 · [[Themes/memory|Memory and Personalization]] · [Official source](https://github.com/langgenius/dify/releases/tag/0.7.0) · from [[Releases/Dify/dify-2024-08-14-0-7-0-github-170141477-acb406bb|v0.7.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -94,13 +96,13 @@ type: change
 ## Nearby in Memory and Personalization
 
 - Earlier: 2024-08-11 · Cline · [[Changes/Cline/2024-08-11-adds-option-to-add-custom-instructions-to-the-end-of-the-system-prompt|Adds option to add custom instructions to the end of the system prompt]]
-- Later: 2024-09-06 · Midjourney · [[Changes/Midjourney/2024-09-06-personalization-for-the-niji-anime-model-is-available-today|Personalization for Niji]]
+- Later: 2024-08-28 · Gemini · [[Changes/Gemini/2024-08-28-gemini-advanced-and-gemini-for-google-workspace-add-on-priority-access-introduci|Gemini Advanced and Gemini for Google Workspace add-on priority access]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-20 · ChatGPT · [[Changes/ChatGPT/2023-07-20-we-re-starting-to-roll-out-custom-instructions-giving-you-more-control-over-chat-37833c|Custom instructions are rolling out in beta]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-20 · ChatGPT · [[Changes/ChatGPT/2023-07-20-we-re-starting-to-roll-out-custom-instructions-giving-you-more-control-over-chat-37833c|Custom instructions are rolling out in beta]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

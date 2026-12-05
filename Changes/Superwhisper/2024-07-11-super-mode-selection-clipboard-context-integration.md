@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 2f79a5ff3730010bfa8bb99a7a3f3000e0212a71e94718d03f8078c36973d068
+machine_hash: 6a58d106d0b06d9d3d6f0e151d8882f1aaab90cdd161ddb0884cf2d59cc8cb49
 product: superwhisper
 product_name: Superwhisper
 record:
@@ -70,6 +70,8 @@ type: change
 # Super mode selection & clipboard context integration
 
 **Superwhisper** · 2024-07-11 · [[Themes/apps-integrations|Apps and Integrations]] · [Official source](https://superwhisper.com/changelog?platform=macos) · from [[Releases/Superwhisper/superwhisper-2024-07-11-macos-1-38-1-d4e17fe2|Superwhisper macOS 1.38.1]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -92,7 +94,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

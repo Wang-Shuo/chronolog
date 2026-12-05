@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 8c9428768c51d6d66bc218f6724c6a1d6ddc8d1589e01e83a5e5462c0f48b232
+machine_hash: 86a69045e8c1472b2965660003bcdd82440b24afa6247441263a2edbfaf220c0
 product: cline
 product_name: Cline
 record:
@@ -67,6 +67,8 @@ type: change
 # Claude's changes now appear in your file's Timeline, allowing you to easily view…
 
 **Cline** · 2024-09-05 · [[Themes/editor-experience|Editor Experience]] · [Official source](https://github.com/cline/cline/releases/tag/v1.5.27) · from [[Releases/Cline/cline-2024-09-05-v1-5-27-github-173592068-f67d96e6|v1.5.27]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -91,7 +93,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

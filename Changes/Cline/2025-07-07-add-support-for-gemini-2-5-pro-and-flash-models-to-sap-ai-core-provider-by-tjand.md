@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 33cac43f3578bed0250f7e30603b0bf957e00f83a0fb4cc712113d74dc20fc47
+machine_hash: b8b2d90b16613121850ea1acaa5548032cd8301adf46de2a65d6bf9c97840e01
 product: cline
 product_name: Cline
 record:
@@ -63,6 +63,8 @@ type: change
 # Add support for Gemini 2.5 Pro and Flash models to SAP AI Core Provider
 
 **Cline** · 2025-07-07 · [[Themes/model-support|Model Support]] · [Official source](https://github.com/cline/cline/releases/tag/v3.18.4) · from [[Releases/Cline/cline-2025-07-07-v3-18-4-github-230587345-453516dc|v3.18.4]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,7 +89,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

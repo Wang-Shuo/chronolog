@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: e394e6084700c7d6d7f627dd62e197bccc8b9e8ea5c540b9b709340344f35532
+machine_hash: 609a17a6b6d196f90bdc7db1b068b429bc9aed8d09814fb89c80cd869c841754
 product: ollama
 product_name: Ollama
 record:
@@ -76,6 +76,8 @@ type: change
 # [Qwen 2.5](https://ollama.com/library/qwen2.5): new multilingual Qwen models…
 
 **Ollama** · 2024-09-17 · [[Themes/context-window|Context Window]] · [Official source](https://github.com/ollama/ollama/releases/tag/v0.3.11) · from [[Releases/Ollama/ollama-2024-09-17-v0-3-11-github-175345659-3d0bed99|v0.3.11]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -101,7 +103,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

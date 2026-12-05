@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: change
-machine_hash: 831ab7348866be2eb2f53005d8398da39749fca9dbf1c1719db97cf15f99c095
+machine_hash: 3374c56757629f859f45ca6f8cdfc4c6283d3185a3a46bac98df32bf0f9546a8
 product: google-antigravity
 product_name: Google Antigravity
 record:
@@ -73,6 +73,8 @@ type: change
 # Attach .zip archives to a prompt, and the agent unpacks them with its tools
 
 **Google Antigravity** · 2026-10-12 · [[Themes/agent-mode|Agent Mode]] · [Official source](https://antigravity.google/releases?tab=hub&version=2.23.0) · from [[Releases/Google Antigravity/google-antigravity-2026-10-12-rel-hub-2-23-0-8df7d9dc|HUB v2.23.0 — Permissions picker, full-screen media viewer, and .zip attachments]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -106,7 +108,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

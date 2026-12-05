@@ -1,24 +1,24 @@
 ---
 card_id: cursor-2025-07-03-4a34b1
 date: '2025-07-03'
-description: 'Cursor · 2025-07-03 · Agent Mode: You can now queue follow-up messages
-  for Agent once it''s done with current task. Just type your instructions and send.
-  Once…'
+description: 'Cursor · 2025-07-03 · Interface Experience: You can now queue follow-up
+  messages for Agent once it''s done with current task. Just type your instructions
+  and…'
 diffusion:
-  first_in_tracked: '[[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents,
-    new docs]]'
+  first_in_tracked: '[[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed
+    Sidebar]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 728
+  lag_days: 2272
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
-  theme: agent-mode
+  theme: interface-experience
   tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: launch
-machine_hash: 90e7c681b461bed51010f70d904441adc8d4892fd05054dffae23db3bda1c002
+machine_hash: 601543782a51b43880dee23feab02cbb277b0d37dc53f93b4f388e5b0417d6f5
 product: cursor
 product_name: Cursor
 record:
@@ -44,17 +44,26 @@ record:
   slug: queued-messages
   source_release: cursor-2025-07-03-1-2-https-cursor-com-changelog-1-2-27872f5d
   source_type: cursor_changelog
-  theme: agent-mode
+  theme: interface-experience
+  theme_resolution: evidence-bound-semantic-review-v1
+  theme_review:
+    rationale: Queueing and reordering follow-up messages changes task input controls.
+    reviewed_on: '2026-11-10'
+    reviewer: Codex · archived-evidence semantic review
+    source_sha256: a2f021334504aec600e0c093cd25997394b8d87ef2a9ae9e00f242043b48c7fb
+    theme: interface-experience
   title: Queued messages
   type: change
 related_changes:
-- '[[Changes/Replit/2025-06-27-new-app-creation-experience|New app creation experience]]'
-- '[[Changes/Cursor/2025-07-03-let-agent-resolve-merge-conflicts|Let Agent resolve
-  merge conflicts]]'
-- '[[Changes/Cursor/2025-07-03-agent-to-dos-3ffa24|Agent To-dos]]'
+- '[[Changes/Dify/2025-07-02-2-interface-experience-changes-in-1-5-1|2 Interface Experience
+  changes in 1.5.1]]'
+- '[[Changes/OpenHands/2025-07-02-added-tooltip-for-suggested-tasks-by-hieptl-in-https-github-com-all-hands-ai-ope|Added
+  tooltip for suggested tasks]]'
+- '[[Changes/Cursor/2025-07-03-chat-rendering-bugs-resolved-toolcall-display-overflow-issues|Chat
+  rendering bugs resolved (toolcall display, overflow issues)]]'
 source_release: '[[Releases/Cursor/cursor-2025-07-03-1-2-https-cursor-com-changelog-1-2-27872f5d|cursor-2025-07-03-1-2-https-cursor-com-changelog-1-2-27872f5d]]'
 source_type: cursor_changelog
-theme: agent-mode
+theme: interface-experience
 title: Queued messages
 type: change
 ---
@@ -62,7 +71,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # Queued messages
 
-**Cursor** · 2025-07-03 · [[Themes/agent-mode|Agent Mode]] · Launch · [Official source](https://cursor.com/changelog/1-2) · from [[Releases/Cursor/cursor-2025-07-03-1-2-https-cursor-com-changelog-1-2-27872f5d|Agent Planning, Better Context & Faster Tab]]
+**Cursor** · 2025-07-03 · [[Themes/interface-experience|Interface Experience]] · Launch · [Official source](https://cursor.com/changelog/1-2) · from [[Releases/Cursor/cursor-2025-07-03-1-2-https-cursor-com-changelog-1-2-27872f5d|Agent Planning, Better Context & Faster Tab]]
+
+Theme classification reviewed: 2026-11-10 · Codex · archived-evidence semantic review. This is not a capability launch-date review.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -89,16 +100,16 @@ type: change
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Agent Mode
+## Nearby in Interface Experience
 
-- Earlier: 2025-06-27 · Replit · [[Changes/Replit/2025-06-27-new-app-creation-experience|New app creation experience]]
-- Later: 2025-07-04 · Replit · [[Changes/Replit/2025-07-04-custom-agent-instructions|Custom Agent Instructions]]
+- Earlier: 2025-07-02 · OpenHands · [[Changes/OpenHands/2025-07-02-added-tooltip-for-suggested-tasks-by-hieptl-in-https-github-com-all-hands-ai-ope|Added tooltip for suggested tasks]]
+- Later: 2025-07-09 · AnythingLLM · [[Changes/AnythingLLM/2025-07-09-2-interface-experience-changes-in-v1-8-3|2 Interface Experience changes in v1.8.3]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

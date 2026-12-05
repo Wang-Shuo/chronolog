@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: aabac7fedbbdfea06055310d8c25fb10adf7bb01f4553d540c5979644964c321
+machine_hash: 961155054ade10cfba711fb54663e940ece377a68713976cec81027cc1d916ec
 product: opencode
 product_name: OpenCode
 record:
@@ -56,6 +56,8 @@ type: change
 # Core Remove unnecessary per-message title LLM calls
 
 **OpenCode** · 2026-02-16 · [[Themes/model-support|Model Support]] · [Official source](https://opencode.ai/changelog/v1.2.6) · from [[Releases/OpenCode/opencode-2026-02-16-v1-2-6-0d6f5fda|v1.2.6]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -83,7 +85,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

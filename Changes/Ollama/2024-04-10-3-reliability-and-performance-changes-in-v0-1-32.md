@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: bf78884780e428e23574d1df6d11f12fd5a832d7b0f8479ad6d8b5e4d5ed40d6
+machine_hash: f668a275907e7f6a307c56062fac9fa1610fad7fb125fbc47b59c6eb788c17e6
 product: ollama
 product_name: Ollama
 record:
@@ -65,6 +65,8 @@ type: change
 # 3 Reliability and Performance changes in v0.1.32
 
 **Ollama** · 2024-04-10 · [[Themes/reliability-performance|Reliability and Performance]] · Digest · [Official source](https://github.com/ollama/ollama/releases/tag/v0.1.32) · from [[Releases/Ollama/ollama-2024-04-10-v0-1-32-github-150612671-ee04ba9f|v0.1.32]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -83,7 +85,6 @@ Source: https://github.com/ollama/ollama/releases/tag/v0.1.32
 ## Also in this release
 
 - [[Changes/Ollama/2024-04-10-6-model-support-changes-in-v0-1-32|6 Model Support changes in v0.1.32]] · Model Support
-- [[Changes/Ollama/2024-04-10-picture-of-ollama-levelling-up-https-github-com-ollama-ollama-assets-3325447-051|!picture of ollama levelling…]] · Other changes
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
@@ -96,7 +97,7 @@ Source: https://github.com/ollama/ollama/releases/tag/v0.1.32
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 8595da9d4a2463bce0bf6a1729d7953c0d00774deed0bd28855bd1361f31c45d
+machine_hash: 1806808fad03c011fc9210fb077da552d9899cceedccb60b3b1da70811fcbdbc
 product: descript
 product_name: Descript
 record:
@@ -73,6 +73,8 @@ type: change
 # Background noise reduction improvements
 
 **Descript** · 2026-03-02 · [[Themes/voice|Voice and Audio]] · Launch · [Official source](https://feedback.descript.com/changelog/release-roundupmarch-2nd-2026) · from [[Releases/Descript/descript-2026-03-02-69a5fea964720fb1ccd2c350-123a08f0|Release roundup—March 2nd, 2026]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -109,7 +111,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

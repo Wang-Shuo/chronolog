@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: f5535545e0f7ea5d79aaf77efbacaa5bfd5d2323225eca35dcfd8854ae45f156
+machine_hash: bccba89efce8d361d8a3e3283ae3df32d026b5b697d6d8c6fc4c9e3785ca7a48
 product: recraft
 product_name: Recraft
 record:
@@ -60,6 +60,8 @@ type: change
 # PDF export
 
 **Recraft** · 2025-08-15 · [[Themes/file-data|Files and Data]] · [Official source](https://feedback.recraft.ai/changelog/pdf-export) · from [[Releases/Recraft/recraft-2025-08-15-68af50917776aa8506cd60a2-66111b8d|PDF export]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -82,7 +84,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-in-document-export-there-s-a-field-where-the-user-can-add-the-number-of-seconds|Timecode offset]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-in-document-export-there-s-a-field-where-the-user-can-add-the-number-of-seconds|Timecode offset]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

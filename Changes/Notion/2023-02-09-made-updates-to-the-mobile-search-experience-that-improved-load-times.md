@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: d6c7117d583b64bcd330f96480cff85561981eeec85eff8489987b6cc80bcbc4
+machine_hash: 54bf586748649564a465f6b66929ae36afa47010e7ded535409bb1b882110b68
 product: notion
 product_name: Notion
 record:
@@ -41,9 +41,10 @@ record:
   title: Made updates to the mobile search experience that improved load times
   type: change
 related_changes:
-- '[[Changes/Notion/2022-12-15-tabs-in-your-desktop-app|Tabs in your desktop app]]'
-- '[[Changes/Notion/2022-12-15-always-open-links-in-your-desktop-app|Always open links
-  in your desktop app]]'
+- '[[Changes/Notion/2022-10-12-interact-with-text-in-images-on-ios|Interact with text
+  in images on iOS]]'
+- '[[Changes/Notion/2022-11-17-jump-to-your-recently-viewed-pages-on-mobile|Jump to
+  your recently viewed pages on mobile]]'
 - '[[Changes/Notion/2023-02-09-take-quick-notes-on-android|Take quick notes on Android]]'
 source_release: '[[Releases/Notion/notion-2023-02-09-https-www-notion-com-releases-2023-02-09-cab04881|notion-2023-02-09-https-www-notion-com-releases-2023-02-09-cab04881]]'
 source_type: notion_changelog
@@ -56,6 +57,8 @@ type: change
 # Made updates to the mobile search experience that improved load times
 
 **Notion** · 2023-02-09 · [[Themes/mobile-desktop|Mobile and Desktop]] · [Official source](https://www.notion.com/releases/2023-02-09) · from [[Releases/Notion/notion-2023-02-09-https-www-notion-com-releases-2023-02-09-cab04881|Notion 2.20, now with page and workspace analytics]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -78,14 +81,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Mobile and Desktop
 
-- Earlier: 2022-12-15 · Notion · [[Changes/Notion/2022-12-15-always-open-links-in-your-desktop-app|Always open links in your desktop app]]
+- Earlier: 2022-11-17 · Notion · [[Changes/Notion/2022-11-17-jump-to-your-recently-viewed-pages-on-mobile|Jump to your recently viewed pages on mobile]]
 - Later: 2023-03-14 · Cursor · [[Changes/Cursor/2023-03-14-windows-and-linux-support|Windows and Linux support 🥳]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

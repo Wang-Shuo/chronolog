@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: change
-machine_hash: 75a674d7f57703feddd4ed2d41e80ae6c68047e9760b649293d092214c72e41f
+machine_hash: adaeb78de2f12b80d6a5b8ca2e8f10da5006438a185b2e9646a1e1b6a6729c28
 product: runway
 product_name: Runway
 record:
@@ -62,6 +62,8 @@ type: change
 # Act-Two
 
 **Runway** · 2025-07-17 · [[Themes/model-support|Model Support]] · [Official source](https://runway.com/changelog) · from [[Releases/Runway/runway-2025-07-17-2025-07-17-act-two-ef78a390|Act-Two]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -84,7 +86,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

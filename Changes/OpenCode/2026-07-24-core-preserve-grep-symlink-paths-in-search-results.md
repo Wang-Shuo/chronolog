@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 1087fa033012e97c4fcb585128f6cec699f964f3f506439856cb434d22110b16
+machine_hash: 3d04ff8e8c58480e1d5908736514e2157f67643f036d369ec3ff1e0d16c485c8
 product: opencode
 product_name: OpenCode
 record:
@@ -57,6 +57,8 @@ type: change
 # Core Preserve grep symlink paths in search results
 
 **OpenCode** · 2026-07-24 · [[Themes/search-browsing|Search and Browsing]] · [Official source](https://opencode.ai/changelog/v1.18.5) · from [[Releases/OpenCode/opencode-2026-07-24-v1-18-5-afa44289|v1.18.5]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,7 +89,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-05-28 · Descript · [[Changes/Descript/2020-05-28-added-ability-to-batch-delete-ignore-search-results|Added ability to batch delete/ignore search results]]
+- Earliest classified record in the tracked set (unreviewed): 2020-05-28 · Descript · [[Changes/Descript/2020-05-28-added-ability-to-batch-delete-ignore-search-results|Added ability to batch delete/ignore search results]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

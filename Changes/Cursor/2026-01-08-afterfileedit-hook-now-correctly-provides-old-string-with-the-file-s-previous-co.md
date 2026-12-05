@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 4b2c2ffbc7fe37672b5c75815a456393856e4fba8a4aa7618d36d7fa9286dbc2
+machine_hash: d460ce1012be00247d0da518e008326468d0196b624ab8af81a3e177c89d2417
 product: cursor
 product_name: Cursor
 record:
@@ -61,6 +61,8 @@ type: change
 # afterFileEdit hook now correctly provides old_string with the file's previous…
 
 **Cursor** · 2026-01-08 · [[Themes/editor-experience|Editor Experience]] · [Official source](https://cursor.com/changelog/cli-jan-08-2026) · from [[Releases/Cursor/cursor-2026-01-08-new-cli-features-and-improved-cli-performance-https-cursor-com-c-8afb8542|New CLI Features and Improved CLI Performance]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -96,7 +98,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

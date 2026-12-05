@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: cb6d49e3f6b62fe5591336a7a6274ebb2bcaf428966981c4881e07107673c8df
+machine_hash: 41655ca4af754f919550f943d58b6629e8b67b4914194f0e9471b2d274b1d066
 product: opencode
 product_name: OpenCode
 record:
@@ -45,8 +45,8 @@ record:
   title: 3 Mobile and Desktop changes in v1.1.31
   type: change
 related_changes:
-- '[[Changes/Cursor/2026-01-22-windows-notifications-now-have-accept-reject-buttons-like-macos|Windows
-  notifications now have accept/reject buttons like MacOS]]'
+- '[[Changes/AnythingLLM/2026-01-22-3-mobile-and-desktop-changes-in-v1-10-0|3 Mobile
+  and Desktop changes in v1.10.0]]'
 - '[[Changes/GitHub Copilot CLI/2026-01-22-add-msi-installer-for-windows|Add MSI installer
   for Windows]]'
 - '[[Changes/OpenCode/2026-01-22-30-mobile-and-desktop-changes-in-v1-1-32|30 Mobile
@@ -62,6 +62,8 @@ type: change
 # 3 Mobile and Desktop changes in v1.1.31
 
 **OpenCode** · 2026-01-22 · [[Themes/mobile-desktop|Mobile and Desktop]] · Digest · [Official source](https://opencode.ai/changelog/v1.1.31) · from [[Releases/OpenCode/opencode-2026-01-22-v1-1-31-c14141e7|v1.1.31]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -94,7 +96,7 @@ Source: https://opencode.ai/changelog/v1.1.31
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

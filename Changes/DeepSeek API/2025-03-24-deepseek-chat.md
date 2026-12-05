@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 63bbc23d6c583eadb9dda7a760895ec450efc31f55e827556f3972054d33927b
+machine_hash: c15e2bc8d7117a229ba8c78a401995c0351afd81c83ac9a2cb0481b7a0de5452
 product: deepseek-api
 product_name: DeepSeek API
 record:
@@ -84,9 +84,10 @@ record:
   title: deepseek-chat
   type: change
 related_changes:
-- '[[Changes/Superwhisper/2025-03-20-speed-model-improvements|Speed & Model Improvements]]'
 - '[[Changes/Aider/2025-03-21-6-model-support-changes-in-v0-78-0|6 Model Support changes
   in v0.78.0]]'
+- '[[Changes/Aider/2025-03-21-added-commands-to-switch-between-model-types-editor-model-for-editor-model-and-w|Added
+  commands to switch between model types]]'
 - '[[Changes/Cursor/2025-03-23-2-model-support-changes-in-0-48-x|2 Model Support changes
   in 0.48.x]]'
 source_release: '[[Releases/DeepSeek API/deepseek-api-2025-03-24-2025-03-24-f58d02b9|deepseek-api-2025-03-24-2025-03-24-f58d02b9]]'
@@ -100,6 +101,8 @@ type: change
 # deepseek-chat
 
 **DeepSeek API** · 2025-03-24 · [[Themes/model-support|Model Support]] · Launch · [Official source](https://api-docs.deepseek.com/updates/#date-2025-03-24) · from [[Releases/DeepSeek API/deepseek-api-2025-03-24-2025-03-24-f58d02b9|DeepSeek API updates — 2025-03-24]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -162,7 +165,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

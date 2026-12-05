@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: a88daf23c1eaf8dd656a719dbeba2b87145b533f9a73820bb44856eb87e6bf54
+machine_hash: 0484e19ffba55d6e83c5a1ae189972d221089aa17ede61661b4de8bfd64774ad
 product: openhands
 product_name: OpenHands
 record:
@@ -60,6 +60,8 @@ type: change
 # feat(home): dismiss recommended automations rail from Home and Application settings
 
 **OpenHands** · 2026-10-20 · [[Themes/automation-scheduling|Automation and Scheduling]] · [Official source](https://github.com/OpenHands/OpenHands/releases/tag/v1.29.0) · from [[Releases/OpenHands/openhands-2026-10-20-v1-29-0-github-418940388-2427c7e4|v1.29.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,7 +89,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-change-gain-with-volume-automation|Change gain, with volume automation]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-change-gain-with-volume-automation|Change gain, with volume automation]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

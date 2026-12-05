@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: change
-machine_hash: 5e5fb7c023ce9bcddbb59cd0f362f46eb8ed49e061edf4b2645967d602d33249
+machine_hash: c71715f2f1084d0e889cedf45f56d41133588fbc40c1d964fa4854d1ab2b29fe
 product: runway
 product_name: Runway
 record:
@@ -64,6 +64,8 @@ type: change
 # Agent Brand Kits
 
 **Runway** · 2026-09-10 · [[Themes/agent-mode|Agent Mode]] · [Official source](https://runway.com/changelog) · from [[Releases/Runway/runway-2026-09-10-2026-09-10-agent-brand-kits-f4b1b412|Agent Brand Kits]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,7 +88,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: pricing
-machine_hash: 8c36157e57d65288bbe28be62ed8ff114ac928c6e3870d4334fc7aa4d1f62bab
+machine_hash: 01de753ab121adb5abbe264de539ec13d4b8898097be6d2074ddae688b9fb3d7
 product: github-copilot-cli
 product_name: GitHub Copilot CLI
 record:
@@ -75,6 +75,8 @@ type: change
 # Model picker displays actual token prices instead of dot indicators for token-based…
 
 **GitHub Copilot CLI** · 2026-05-14 · [[Themes/pricing-model|Pricing Model]] · Pricing · [Official source](https://github.com/github/copilot-cli/releases/tag/v1.0.48) · from [[Releases/GitHub Copilot CLI/github-copilot-cli-2026-05-14-v1-0-48-github-322570462-ca4cae52|1.0.48]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -103,7 +105,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

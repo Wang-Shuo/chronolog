@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 7bc6432d6fef0e37d4abf4705b8e4a316d7893b6e7844d550e83667aa9791f44
+machine_hash: b6eea6aadc3feade00f0185484bf53df119f0f23512dfd876c6d1e13ecba329c
 product: raycast
 product_name: Raycast
 record:
@@ -74,6 +74,8 @@ type: change
 # AI Chat : Dictation with Ctrl + M in the AI Chat and Quick AI composers now uses…
 
 **Raycast** · 2026-09-28 · [[Themes/voice|Voice and Audio]] · [Official source](https://www.raycast.com/changelog/windows/2-5) · from [[Releases/Raycast/raycast-2026-09-28-windows-2-5-f19ed335|Raycast windows 2.5]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -95,13 +97,13 @@ type: change
 ## Nearby in Voice and Audio
 
 - Earlier: 2026-09-28 · Raycast · [[Changes/Raycast/2026-09-28-ai-chat-dictation-with-ctrl-m-in-the-ai-chat-and-quick-ai-composers-now-uses-the|AI Chat : Dictation with Ctrl + M in the AI Chat and Quick AI composers now uses…]]
-- Later: 2026-09-28 · Wispr Flow · [[Changes/Wispr Flow/2026-09-28-scratchpad-sync-works-independently-of-dictation-storage-desktop|Scratchpad sync works independently of dictation storage (Desktop)]]
+- Later: 2026-09-28 · Wispr Flow · [[Changes/Wispr Flow/2026-09-28-a-reminder-to-add-the-languages-you-speak-desktop|A reminder to add the languages you speak (Desktop)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

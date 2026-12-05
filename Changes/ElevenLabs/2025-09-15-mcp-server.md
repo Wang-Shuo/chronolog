@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 8353d6a39f2c5a4eacc1ef55bd49624bfd96b8f79d229aa4dda2746d5aaeb7a0
+machine_hash: 308bc76d282c2e6ff443e38ef79a25613b861141693ac0f204e73fe02ac96cac
 product: elevenlabs
 product_name: ElevenLabs
 record:
@@ -59,6 +59,8 @@ type: change
 # MCP Server
 
 **ElevenLabs** · 2025-09-15 · [[Themes/apps-integrations|Apps and Integrations]] · Launch · [Official source](https://elevenlabs.io/docs/changelog/2025/9/15) · from [[Releases/ElevenLabs/elevenlabs-2025-09-15-2025-09-15-0a9f0a8a|ElevenLabs updates — 2025-09-15]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -75,7 +77,6 @@ type: change
 - [[Changes/ElevenLabs/2025-09-15-javascript-sdk|JavaScript SDK]] · Voice and Audio
 - [[Changes/ElevenLabs/2025-09-15-new-endpoints|New Endpoints]] · Voice and Audio
 - [[Changes/ElevenLabs/2025-09-15-text-to-speech|Text to Speech]] · Voice and Audio
-- [[Changes/ElevenLabs/2025-09-15-sdk-releases|SDK Releases]] · Apps and Integrations
 - [[Changes/ElevenLabs/2025-09-15-python-sdk|Python SDK]] · Account and Access
 <!-- chronolog:end -->
 
@@ -89,7 +90,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

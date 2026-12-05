@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: expansion
-machine_hash: 7374df8e9e8fac7edc501de0903b13ea9e9bfdf42c3a7db447310dd875fbd136
+machine_hash: a34ddc3bf4bdb0b9155dd2d4e8c81985d69efc75e106448eb745731d8fbaa125
 product: gemini
 product_name: Gemini
 record:
@@ -54,8 +54,7 @@ record:
   title: Expanding Workspace extensions in Beta for Google Workspace customers
   type: change
 related_changes:
-- '[[Changes/Runway/2024-09-20-workspace-analytics-now-contains-graphs-that-provide-an-overview-of-credit-usage|Credit
-  Analytics]]'
+- '[[Changes/Devin/2024-09-26-introducing-devin-for-teams|Introducing Devin for Teams]]'
 - '[[Changes/Descript/2024-10-08-subscription-management-and-checkout-improvements|Subscription
   management and checkout improvements]]'
 - '[[Changes/Gemini/2024-10-21-access-to-imagen-3-now-available-for-google-workspace-customers|Access
@@ -71,6 +70,8 @@ type: change
 # Expanding Workspace extensions in Beta for Google Workspace customers
 
 **Gemini** · 2024-10-21 · [[Themes/pricing-model|Pricing Model]] · Expansion · [Official source](https://gemini.google/us/release-notes/?hl=en) · from [[Releases/Gemini/gemini-2024-10-21-2024-10-21-3e5cd197|Gemini updates — 2024-10-21]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -97,7 +98,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: c178f420a8aa1c26f5e8074b507d6e47958d86f4ce55b4a008e4c73597dedb9f
+machine_hash: 1db661c3aa65953722c923fabba16d3ee772a0833900c2ca8f5763b4b1090d7f
 product: claude-code
 product_name: Claude Code
 record:
@@ -58,6 +58,8 @@ type: change
 # 2 Reliability and Performance changes in v2.1.73
 
 **Claude Code** · 2026-03-11 · [[Themes/reliability-performance|Reliability and Performance]] · Digest · [Official source](https://github.com/anthropics/claude-code/releases/tag/v2.1.73) · from [[Releases/Claude Code/claude-code-2026-03-11-v2-1-73-github-295814700-0abb054f|v2.1.73]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -92,7 +94,7 @@ Source: https://github.com/anthropics/claude-code/releases/tag/v2.1.73
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

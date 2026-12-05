@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: cb88e8a6f86c9c9cfcdaed710ae197389fa5bb48b127742350e46a77fe952090
+machine_hash: c32a1de8cc310bb00a46b70158ea9c6e9b593a5f87c51794fe3b39263bf38dd7
 product: raycast
 product_name: Raycast
 record:
@@ -58,6 +58,8 @@ type: change
 # MCP : Added connection error details to Manage MCP Servers
 
 **Raycast** · 2026-10-22 · [[Themes/apps-integrations|Apps and Integrations]] · [Official source](https://www.raycast.com/changelog/windows/2-9) · from [[Releases/Raycast/raycast-2026-10-22-windows-2-9-21373de7|Raycast windows 2.9]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -74,7 +76,7 @@ type: change
 - [[Changes/Raycast/2026-10-22-ai-newly-installed-extension-provided-models-are-now-searchable-in-model-pickers-a5ceb9|AI : Newly installed Extension-provided models are now searchable in model pickers]] · Model Support
 - [[Changes/Raycast/2026-10-22-ai-chat-commands-sent-to-ai-chat-such-as-send-to-ai-chat-or-dictation-now-respec-d0fe95|AI Chat : Commands sent to AI Chat (such as Send to AI Chat or Dictation) now…]] · Voice and Audio
 - [[Changes/Raycast/2026-10-22-restart-frontmost-app-new-command-that-quits-and-reopens-the-app-you-re-currentl|Restart Frontmost App : New command that quits and reopens the app you're currently using]] · Developer Workflow
-- [[Changes/Raycast/2026-10-22-this-update-brings-new-commands-useful-improvements-and-plenty-of-fixes-across-r-e70c05|This update brings new commands, useful improvements, and plenty of fixes across Raycast]] · Memory and Personalization
+- [[Changes/Raycast/2026-10-22-this-update-brings-new-commands-useful-improvements-and-plenty-of-fixes-across-r-e70c05|This update brings new commands, useful improvements, and plenty of fixes across Raycast]] · Interface Experience
 - [[Changes/Raycast/2026-10-22-9-other-changes-in-raycast-windows-2-9|9 other changes in Raycast windows 2.9]] · Other changes
 <!-- chronolog:end -->
 
@@ -88,7 +90,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

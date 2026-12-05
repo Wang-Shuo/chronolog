@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 09fc5b17fcd67e4dc9baed43218142f056dda111a223f9e8fab53f47ab884379
+machine_hash: 3e576fb5a038db75804ee42bb29015fa8061254ce43533f653d1bbd42abacb9b
 product: raycast
 product_name: Raycast
 record:
@@ -62,6 +62,8 @@ type: change
 # Extensions can now provide their own AI models to Raycast
 
 **Raycast** · 2026-09-28 · [[Themes/model-support|Model Support]] · [Official source](https://www.raycast.com/changelog/windows/2-5) · from [[Releases/Raycast/raycast-2026-09-28-windows-2-5-f19ed335|Raycast windows 2.5]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -89,7 +91,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

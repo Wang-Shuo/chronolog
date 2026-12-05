@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 10c5a6d8d45ce704b07d8274d031083f9cc8d8bfaea7157f4f82be1460222b4d
+machine_hash: 76685706f584458a64cca19441ed7bcad1ea450c1ef99a2131808fdf2cb61e22
 product: devin
 product_name: Devin
 record:
@@ -48,11 +48,11 @@ record:
   title: Install Devin as an App
   type: change
 related_changes:
-- '[[Changes/Claude Code/2026-03-06-vscode-added-spark-icon-in-vs-code-activity-bar-that-lists-all-claude-code-sessi|VSCode
-  Added spark icon in VS Code activity bar that lists all Claude Code…]]'
 - '[[Changes/OpenCode/2026-03-06-desktop-remove-keyboard-shortcut-tooltips-from-new-session-and-new-workspace-but|Desktop
   Remove keyboard shortcut tooltips from new session and new workspace buttons…]]'
 - '[[Changes/Replit/2026-03-06-ai-chat-message-truncation|AI Chat message truncation]]'
+- '[[Changes/Devin/2026-03-07-session-status-in-browser-tab|Session Status in Browser
+  Tab]]'
 source_release: '[[Releases/Devin/devin-2026-03-07-2026-03-07-7c43eb1e|devin-2026-03-07-2026-03-07-7c43eb1e]]'
 source_type: devin_changelog
 theme: interface-experience
@@ -64,6 +64,8 @@ type: change
 # Install Devin as an App
 
 **Devin** · 2026-03-07 · [[Themes/interface-experience|Interface Experience]] · Launch · [Official source](https://docs.devin.ai/release-notes/2026) · from [[Releases/Devin/devin-2026-03-07-2026-03-07-7c43eb1e|Devin updates — 2026-03-07]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -76,7 +78,7 @@ type: change
 ## Also in this release
 
 - [[Changes/Devin/2026-03-07-various-bug-fixes-performance-improvements-and-visual-polish-across-the-platform|Various bug fixes, performance improvements, and visual polish across the platform]] · Reliability and Performance
-- [[Changes/Devin/2026-03-07-session-status-in-browser-tab|Session Status in Browser Tab]] · Editor Experience
+- [[Changes/Devin/2026-03-07-session-status-in-browser-tab|Session Status in Browser Tab]] · Interface Experience
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
@@ -89,7 +91,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

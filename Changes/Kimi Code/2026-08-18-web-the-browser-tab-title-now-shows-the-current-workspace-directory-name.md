@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 9455de50b0884b75e7c59f4163b021df8bf078eef89504e24331ffbbd8079532
+machine_hash: b410340309677471a015e5a831cfca5d3d7ed517fd6d22b481b33a636c607aa0
 product: kimi-code
 product_name: Kimi Code
 record:
@@ -55,6 +55,8 @@ type: change
 # web: The browser tab title now shows the current workspace directory name
 
 **Kimi Code** · 2026-08-18 · [[Themes/editor-experience|Editor Experience]] · [Official source](https://github.com/MoonshotAI/kimi-code/blob/main/docs/en/release-notes/changelog.md) · from [[Releases/Kimi Code/kimi-code-2026-08-18-0-37-0-94e3b7dd|Kimi Code 0.37.0 (2026-08-18)]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -81,7 +83,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

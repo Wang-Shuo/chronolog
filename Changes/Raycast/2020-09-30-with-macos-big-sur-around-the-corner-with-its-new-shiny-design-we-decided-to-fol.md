@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: b3b4b99bfd14a6c937f51685c9bb5406cecc1774d06224793078a0789553325b
+machine_hash: a1b0e31c3ce203fa04de7e9d920af4e6c36fcc3e469bf3acfafba2a7e036f492
 product: raycast
 product_name: Raycast
 record:
@@ -64,6 +64,8 @@ type: change
 # 🌊With macOS Big Sur around the corner with its new shiny design, we decided…
 
 **Raycast** · 2020-09-30 · [[Themes/mobile-desktop|Mobile and Desktop]] · [Official source](https://www.raycast.com/changelog/macos-v1/0-29-0) · from [[Releases/Raycast/raycast-2020-09-30-macos-v1-0-29-0-77a0232b|Raycast macos-v1 0.29.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -89,7 +91,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 48845fa58553478e4babd3dd7dd21c6d62ee7e83f1e007f6be0d96e0905f0bc4
+machine_hash: b0b3f0bdea91948e73db97e11480316973e86578c57d10a098c1eb7a1dbd2089
 product: cursor
 product_name: Cursor
 record:
@@ -58,6 +58,8 @@ type: change
 # Better Remote Support
 
 **Cursor** · 2024-01-06 · [[Themes/developer-workflow|Developer Workflow]] · [Official source](https://cursor.com/changelog/0-21-6-nightly) · from [[Releases/Cursor/cursor-2024-01-06-0-21-6-nightly-https-cursor-com-changelog-0-21-6-nightly-197640be|Better Remote Support]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -80,7 +82,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
+- Earliest classified record in the tracked set (unreviewed): 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

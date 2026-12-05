@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: pricing
-machine_hash: e6034413fc47367bc22c333c359a5a006a8bdeae835d2f5dda44f7db591e9e11
+machine_hash: acc6be552532c09e876f8f92a2dc7c1ff01b076e6dc2babcf6ca6ebae70e2bf4
 product: krea
 product_name: Krea
 record:
@@ -73,6 +73,8 @@ type: change
 # Postpaid invoicing for enterprise billing accounts
 
 **Krea** · 2026-09-09 · [[Themes/pricing-model|Pricing Model]] · Pricing · [Official source](https://www.krea.ai/docs/changelog) · from [[Releases/Krea/krea-2026-09-09-2026-09-09-elements-in-seedance-studio-gpt-image-2-5-models-mini-abc5ae0d|Elements in Seedance Studio, GPT Image 2.5 models, MiniMax H3 Max Turbo with native 1080p, postpaid invoicing, and Kling retirements]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -105,7 +107,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

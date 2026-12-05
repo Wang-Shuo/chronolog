@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: c0c7f8b72c396fa146414d4df8e927230bcd0bd454eb6415e9c4d5ae296c73ff
+machine_hash: 4ae10e19e78837ebeb37be220d9a6537f400e6579ca3e6afdd1d8f765692ccd9
 product: codex-cli
 product_name: Codex CLI
 record:
@@ -45,7 +45,8 @@ record:
     working…'
   type: change
 related_changes:
-- '[[Changes/ElevenLabs/2025-11-12-android-sdk|Android SDK]]'
+- "[[Changes/Open WebUI/2025-11-06-chat-controls-button-is-now-properly-hidden-on-mobile-for-users-without-admin-or|\U0001F4F1
+  Chat controls button is now properly hidden on mobile for users without admin…]]"
 - '[[Changes/GitHub Copilot CLI/2025-11-12-ensure-commands-on-windows-use-powershell-when-available-fixes-https-github-com|Ensure
   ! commands on Windows use PowerShell when available…]]'
 - '[[Changes/ChatGPT/2025-11-13-we-re-piloting-group-chats-so-you-can-bring-people-and-chatgpt-into-the-same-con-21fa05|Group
@@ -62,6 +63,8 @@ type: change
 # #6387 — For npm upgrade on Windows, go through cmd.exe to get path traversal working…
 
 **Codex CLI** · 2025-11-13 · [[Themes/mobile-desktop|Mobile and Desktop]] · [Official source](https://github.com/openai/codex/releases/tag/rust-v0.58.0) · from [[Releases/Codex CLI/codex-cli-2025-11-13-rust-v0-58-0-github-262201496-2a895bfb|0.58.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -95,7 +98,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

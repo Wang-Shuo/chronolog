@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 5eb6a5b7e9ed2f21790d069b727d944a94afb5c1c9faa149bba135e6ec33b377
+machine_hash: 336d8d2b86bf1ee0271b70bd4622c367d975d84842efa0faee4a7e86e56f4f24
 product: cursor
 product_name: Cursor
 record:
@@ -58,6 +58,8 @@ type: change
 # Default-on Cursor Prediction with a new UI
 
 **Cursor** · 2024-06-08 · [[Themes/editor-experience|Editor Experience]] · [Official source](https://cursor.com/changelog/0-35-x) · from [[Releases/Cursor/cursor-2024-06-08-0-35-x-https-cursor-com-changelog-0-35-x-b4216e90|Default-on Cursor Prediction, Remote Tunnels & More Robust SSH]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -84,7 +86,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -7,7 +7,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 5c4df2c8812164920a7fa425c2deb2b35edaffab5ebb7afcb0885115fd63d656
+machine_hash: f93e94ee38c0e4e50c28366c266794ebf499b30529b9829d6a0125226ecf31b6
 product: raycast
 product_name: Raycast
 record:
@@ -79,7 +79,7 @@ Source: https://www.raycast.com/changelog/macos/2-10
 <!-- chronolog:begin region="context" -->
 ## Also in this release
 
-- [[Changes/Raycast/2026-10-28-ai-chat-long-chats-now-open-scroll-and-stream-replies-faster-while-using-less-me|AI Chat : Long chats now open, scroll, and stream replies faster while using less memory]] · Memory and Personalization
+- [[Changes/Raycast/2026-10-28-ai-chat-long-chats-now-open-scroll-and-stream-replies-faster-while-using-less-me|AI Chat : Long chats now open, scroll, and stream replies faster while using less memory]] · Reliability and Performance
 - [[Changes/Raycast/2026-10-28-ai-added-the-same-reasoning-effort-shortcut-to-model-preference|AI: Added the same reasoning effort shortcut to model preference]] · Model Support
 - [[Changes/Raycast/2026-10-28-my-schedule-added-missing-copy-event-attendee-actions|My Schedule: Added missing Copy Event Attendee actions]] · Automation and Scheduling
 - [[Changes/Raycast/2026-10-28-notes-hide-while-screen-recording-is-back-on-golden-gate-only-macos-27-this-will|Notes : Hide while screen recording is back on Golden Gate only (macOS 27+)…]] · Collaboration

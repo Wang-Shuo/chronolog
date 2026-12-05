@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 42ab300bfda2f2190da67105b09f05e4cb9f6675430390a6b1adf583abe5b995
+machine_hash: 5f80c56291848d144a84c820c7640ab6940477950d457c671a361e99a947d364
 product: descript
 product_name: Descript
 record:
@@ -44,8 +44,8 @@ record:
   title: New Keyboard Shortcut
   type: change
 related_changes:
-- '[[Changes/Raycast/2023-09-21-dynamic-placeholders-automatically-set-the-selection-in-the-right-place-when-ins|Dynamic
-  Placeholders : Automatically set the selection in the right place…]]'
+- '[[Changes/Raycast/2023-09-21-root-search-support-searching-apps-by-english-names-when-using-a-non-english-lan|Root
+  Search: Support searching apps by English names when using a non-English language]]'
 - '[[Changes/Descript/2023-10-02-new-view-options-in-drive-view|New View Options in
   Drive View]]'
 - '[[Changes/Descript/2023-10-16-docked-panels-are-now-remembered|Docked panels are
@@ -61,6 +61,8 @@ type: change
 # New Keyboard Shortcut
 
 **Descript** · 2023-10-16 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://feedback.descript.com/changelog/release-version-75) · from [[Releases/Descript/descript-2023-10-16-65243a48ec2dd97343eccd6b-ff9e32b2|Release Version 75]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -82,13 +84,13 @@ type: change
 ## Nearby in Interface Experience
 
 - Earlier: 2023-10-02 · Descript · [[Changes/Descript/2023-10-02-new-view-options-in-drive-view|New View Options in Drive View]]
-- Later: 2023-11-03 · Cursor · [[Changes/Cursor/2023-11-03-chat-scroll-we-got-rid-of-sticky-scroll-to-make-the-chat-easier-to-read|Chat scroll: we got rid of sticky scroll to make the chat easier to read]]
+- Later: 2023-11-02 · Raycast · [[Changes/Raycast/2023-11-02-smarter-quick-ai|Smarter Quick AI]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

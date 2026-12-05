@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 7f69200e42016169ecfb2b5298ee6b63663ea37f0b9175192a6b9ac051aeb8a1
+machine_hash: 3f9e82e24465d98c2fee003855348408e7c783e1a76a715cc97e3bfb7f8d6828
 product: descript
 product_name: Descript
 record:
@@ -56,6 +56,8 @@ type: change
 # command + return to insert a marker (ctrl + return on Windows)
 
 **Descript** · 2018-11-11 · [[Themes/mobile-desktop|Mobile and Desktop]] · [Official source](https://feedback.descript.com/changelog/new-keyboard-shortcuts) · from [[Releases/Descript/descript-2018-11-11-5d2804344a60f650a6153e19-1a3de455|New keyboard shortcuts]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -80,7 +82,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

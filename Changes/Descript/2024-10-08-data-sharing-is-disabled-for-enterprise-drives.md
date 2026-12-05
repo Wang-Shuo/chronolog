@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 060877e3644d5ba272add685457cba71d063a622e3585f88c2368a2cac957917
+machine_hash: 625fc27637b4f285873da1a58bc88b6f114e23b2957d610e14b2dc52e2a307c1
 product: descript
 product_name: Descript
 record:
@@ -47,8 +47,9 @@ record:
   title: Data sharing is disabled for Enterprise Drives
   type: change
 related_changes:
+- '[[Changes/Gamma/2024-09-10-we-added-a-new-way-to-share-your-gamma-creations-you-can-now-download-any-of-you|We
+  added a new way to share your Gamma creations]]'
 - '[[Changes/Notion/2024-09-25-suggests-how-it-can-help|Suggests how it can help]]'
-- '[[Changes/Devin/2024-09-26-introducing-devin-for-teams|Introducing Devin for Teams]]'
 - '[[Changes/Dify/2024-09-30-with-this-release-we-re-truly-showcasing-the-power-of-dify-we-appreciate-your-co|With
   this release, we’re truly showcasing the power of Dify!]]'
 source_release: '[[Releases/Descript/descript-2024-10-08-670564dc958faa93e6166a33-dd601db4|descript-2024-10-08-670564dc958faa93e6166a33-dd601db4]]'
@@ -62,6 +63,8 @@ type: change
 # Data sharing is disabled for Enterprise Drives
 
 **Descript** · 2024-10-08 · [[Themes/collaboration|Collaboration]] · Launch · [Official source](https://feedback.descript.com/changelog/release-version-100) · from [[Releases/Descript/descript-2024-10-08-670564dc958faa93e6166a33-dd601db4|Release Version 100]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -73,7 +76,7 @@ type: change
 <!-- chronolog:begin region="context" -->
 ## Also in this release
 
-- [[Changes/Descript/2024-10-08-editor-updates|Editor Updates]] · Editor Experience
+- [[Changes/Descript/2024-10-08-editor-updates|Editor Updates]] · Files and Data
 - [[Changes/Descript/2024-10-08-help-center-overhaul|Help center overhaul]] · Interface Experience
 - [[Changes/Descript/2024-10-08-subscription-management-and-checkout-improvements|Subscription management and checkout improvements]] · Pricing Model
 - [[Changes/Descript/2024-10-08-default-ai-speaker-setting|Default AI Speaker setting]] · Voice and Audio
@@ -89,7 +92,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
+- Earliest classified record in the tracked set (unreviewed): 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

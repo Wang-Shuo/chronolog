@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: pricing
-machine_hash: d072ebf76312eb6e39659ac362c7b75cccef4820fc0a75cbffd0e8b890a0eceb
+machine_hash: fdb0d4ec8b93ed6e7fcad34280d9fe04121913c7295098fec41fad746ded07f7
 product: lovable
 product_name: Lovable
 record:
@@ -88,6 +88,8 @@ type: change
 # Running out of credits mid-message now pauses your work
 
 **Lovable** · 2026-08-18 · [[Themes/pricing-model|Pricing Model]] · Pricing · [Official source](https://docs.lovable.dev/changelog) · from [[Releases/Lovable/lovable-2026-08-18-2026-08-18-05448a19|Lovable updates — 2026-08-18]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -112,7 +114,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

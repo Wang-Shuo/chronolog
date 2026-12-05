@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 2b23ae487f04ac72cacfaa7c224a8dfbf58a5a043fd908ee36211551fe200aa7
+machine_hash: d6bf740f1981ab519a007a06a26d6ceb8a6359e0c7d8cf9a30b69be3cb234f92
 product: google-antigravity
 product_name: Google Antigravity
 record:
@@ -62,6 +62,8 @@ type: change
 # Settings, Artifacts, and Stability
 
 **Google Antigravity** · 2026-02-19 · [[Themes/reliability-performance|Reliability and Performance]] · Launch · [Official source](https://antigravity.google/releases?tab=ide&version=1.18.3) · from [[Releases/Google Antigravity/google-antigravity-2026-02-19-rel-ide-1-18-3-953db04c|IDE v1.18.3 — Settings, Artifacts, and Stability]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -90,7 +92,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

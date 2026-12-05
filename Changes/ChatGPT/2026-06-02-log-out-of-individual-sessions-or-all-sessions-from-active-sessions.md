@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: e851cf3280c0f1fa162dbe20907f720285fb0c05ad950d91d9bd80f770b65d3c
+machine_hash: 9d20dc8055c0021b9d1a535b55eac76c99d4a5c839f5f1db4360a7e63143af2f
 product: chatgpt
 product_name: ChatGPT
 record:
@@ -44,8 +44,7 @@ record:
   title: Log out of individual sessions or all sessions from Active sessions
   type: change
 related_changes:
-- '[[Changes/GitHub Copilot CLI/2026-06-01-surface-the-underlying-reason-e-g-github-api-rate-limit-when-sdk-auth-token-vali|Surface
-  the underlying reason (e.g. GitHub API rate limit) when SDK auth-token…]]'
+- '[[Changes/Lovable/2026-06-01-improvements-and-bug-fixes|Improvements and bug fixes]]'
 - '[[Changes/Open WebUI/2026-06-01-6-account-and-access-changes-in-v0-9-6|6 Account
   and Access changes in v0.9.6]]'
 - '[[Changes/ChatGPT/2026-06-02-active-sessions-shows-sessions-known-through-session-management-including-chatgp|Active
@@ -61,6 +60,8 @@ type: change
 # Log out of individual sessions or all sessions from Active sessions
 
 **ChatGPT** · 2026-06-02 · [[Themes/account-access|Account and Access]] · [Official source](https://help.openai.com/en/articles/6825453-chatgpt-release-notes#active-account-session-controls) · from [[Releases/ChatGPT/chatgpt-2026-06-02-active-account-session-controls-0830d01c|Active account session controls]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,7 +87,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: f3d4c349c483a5a54d127879ea52e777b7f86a8d29233d0cb1edea9f1a86af7c
+machine_hash: 2a9f0ab3411cd27f1fd0431ce7e1a393597b78d1ca850f947aac8e0f3c43b726
 product: raycast
 product_name: Raycast
 record:
@@ -57,6 +57,8 @@ type: change
 # AI : Show richer error messages when completion fails in certain cases
 
 **Raycast** · 2026-06-24 · [[Themes/editor-experience|Editor Experience]] · [Official source](https://www.raycast.com/changelog/macos/0-66) · from [[Releases/Raycast/raycast-2026-06-24-macos-0-66-e0c34a97|Raycast macos 0.66]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,7 +88,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

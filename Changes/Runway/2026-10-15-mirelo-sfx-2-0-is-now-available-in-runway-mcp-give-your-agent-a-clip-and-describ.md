@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: launch
-machine_hash: deabd621be8fd5c8f52f7ae0a607394444d98c92ed9fa40a840224b216dcca1c
+machine_hash: c6c6dcaf4112f12190362d4dd53d2e7f5adf0438b7ee14d843edc4b9f11f0ece
 product: runway
 product_name: Runway
 record:
@@ -78,6 +78,8 @@ type: change
 # Mirelo SFX 2.0
 
 **Runway** · 2026-10-15 · [[Themes/voice|Voice and Audio]] · Launch · [Official source](https://runway.com/changelog) · from [[Releases/Runway/runway-2026-10-15-2026-10-15-mirelo-sfx-2-0-d6d17d35|Mirelo SFX 2.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -100,7 +102,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

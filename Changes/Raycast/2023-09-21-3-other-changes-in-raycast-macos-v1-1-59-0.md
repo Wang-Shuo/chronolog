@@ -7,7 +7,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: f061acd81cbf1e084ffa9e8dffd0b40caa239229ab92dfe7ed7a353e1104e7c5
+machine_hash: 56672a7399dfa3e4e6f2f1b90f05426977eaea790ecac7538ca7472aa01d1def
 product: raycast
 product_name: Raycast
 record:
@@ -64,7 +64,7 @@ Source: https://www.raycast.com/changelog/macos-v1/1-59-0
 
 - [[Changes/Raycast/2023-09-21-sonoma-ready|Sonoma ready]] · Interface Experience
 - [[Changes/Raycast/2023-09-21-dynamic-placeholders-automatically-set-the-selection-in-the-right-place-when-ins|Dynamic Placeholders : Automatically set the selection in the right place…]] · Interface Experience
-- [[Changes/Raycast/2023-09-21-root-search-support-searching-apps-by-english-names-when-using-a-non-english-lan|Root Search: Support searching apps by English names when using a non-English language]] · Apps and Integrations
+- [[Changes/Raycast/2023-09-21-root-search-support-searching-apps-by-english-names-when-using-a-non-english-lan|Root Search: Support searching apps by English names when using a non-English language]] · Interface Experience
 - [[Changes/Raycast/2023-09-21-my-schedule-icon-is-now-dynamically-showing-the-current-date|My Schedule: Icon is now dynamically showing the current date]] · Automation and Scheduling
 - [[Changes/Raycast/2023-09-21-scheduled-exports-pro|Scheduled Exports (Pro)]] · Automation and Scheduling
 <!-- chronolog:end -->

@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: d39ee20cd9f5e0e81eecdfc0bce6f613804c4f33a6922b691f8a2430da0d8eb0
+machine_hash: da2567a46b61eb116c80260961268dc89f8bc99594fe8ab652df5e24f5f1c73f
 product: ollama
 product_name: Ollama
 record:
@@ -58,6 +58,8 @@ type: change
 # **kimi-k2.6** (with vision support)
 
 **Ollama** · 2026-05-14 · [[Themes/multimodal|Multimodal Input]] · [Official source](https://github.com/ollama/ollama/releases/tag/v0.24.0) · from [[Releases/Ollama/ollama-2026-05-14-v0-24-0-github-322272827-9537ae42|v0.24.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -85,7 +87,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

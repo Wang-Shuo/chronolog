@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 89f46483c5817b3cab3b234b4b372a460ef4adb77d82f15ce8eb995f2b5366e7
+machine_hash: 9451655f7d1e4f6432a1f864074a0950a6fd669c118c766631a062d447ff514c
 product: anythingllm
 product_name: AnythingLLM
 record:
@@ -57,6 +57,8 @@ type: change
 # [CHORE] Onboarding language translations
 
 **AnythingLLM** · 2025-02-18 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://github.com/Mintplex-Labs/anything-llm/releases/tag/v1.7.4) · from [[Releases/AnythingLLM/anythingllm-2025-02-18-v1-7-4-github-200811614-89a8707d|AnythingLLM v1.7.4 & the No-code Agent skill builder!]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -82,13 +84,13 @@ type: change
 ## Nearby in Interface Experience
 
 - Earlier: 2025-02-11 · Descript · [[Changes/Descript/2025-02-11-smart-transitions|Smart Transitions]]
-- Later: 2025-02-18 · LM Studio · [[Changes/LM Studio/2025-02-18-turn-on-in-chat-sidebar|Turn on in chat sidebar]]
+- Later: 2025-02-18 · LM Studio · [[Changes/LM Studio/2025-02-18-new-runtime-cmd-ctrl-shift-r-page-ui|New: Runtime (cmd/ctrl + shift + R) page UI]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

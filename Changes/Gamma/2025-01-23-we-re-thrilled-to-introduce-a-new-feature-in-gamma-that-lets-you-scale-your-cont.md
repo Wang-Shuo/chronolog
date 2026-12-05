@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 71bb46c7387106449b1dc8cbaaba2554db313365516c4c588335b508c3ad36fc
+machine_hash: e6ce8e9961d2aae4f2b77099f6675af2fc68251c1a948a7e850001ffe3679826
 product: gamma
 product_name: Gamma
 record:
@@ -66,6 +66,8 @@ type: change
 # Scale your content to fit!
 
 **Gamma** · 2025-01-23 · [[Themes/presentation-creation|Presentation Creation]] · Launch · [Official source](https://ideas.gamma.app/changelog/scale-your-content-to-fit) · from [[Releases/Gamma/gamma-2025-01-23-67917807eb1c6add0f675d92-422476b5|Scale your content to fit!]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -88,7 +90,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2021-07-09 · Synthesia · [[Changes/Synthesia/2021-07-09-you-can-now-import-powerpoint-presentations-and-turn-them-into-engaging-videos|Import PowerPoint presentations]]
+- Earliest classified record in the tracked set (unreviewed): 2021-07-09 · Synthesia · [[Changes/Synthesia/2021-07-09-you-can-now-import-powerpoint-presentations-and-turn-them-into-engaging-videos|Import PowerPoint presentations]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

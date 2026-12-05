@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: pricing
-machine_hash: 9ed6be1acf5d34b300adaeb181b46055428d04eecee6ad009dd5fd722becb76d
+machine_hash: 2a44852633abae5c2e68ef4148424c666c9381be790b7622c4d0c84e3b1279f0
 product: open-webui
 product_name: Open WebUI
 record:
@@ -66,8 +66,8 @@ record:
     handles…"
   type: change
 related_changes:
-- '[[Changes/Codex CLI/2026-10-29-56495-add-paginated-channel-subscription-queries-to-the-local-message-board-feli|♯56495
-  Add paginated channel subscription queries to the local message board @felixxia-oai]]'
+- '[[Changes/Lovable/2026-10-28-get-an-email-before-your-credits-run-out|Get an email
+  before your credits run out]]'
 - '[[Changes/ElevenLabs/2026-11-02-3-pricing-model-changes-in-elevenlabs-updates-2026-11-02|3
   Pricing Model changes in ElevenLabs updates — 2026-11-02]]'
 - '[[Changes/Recraft/2026-11-02-preview-it-on-packaging-apparel-and-storefronts-at-no-extra-generation-cost|Preview
@@ -83,6 +83,8 @@ type: change
 # 🧠 **Context compaction and prompt caching.** When the same model handles…
 
 **Open WebUI** · 2026-11-03 · [[Themes/pricing-model|Pricing Model]] · Pricing · [Official source](https://github.com/open-webui/open-webui/releases/tag/v0.13.0) · from [[Releases/Open WebUI/open-webui-2026-11-03-v0-13-0-github-432661497-44290c10|v0.13.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -124,7 +126,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

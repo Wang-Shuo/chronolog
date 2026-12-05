@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 28f057421e09b57424e99753b8968d69238db5f55555de62918ab77b96ce5f8c
+machine_hash: 1acaf20a912c768ce8a7d0318050e59355e2507130b53a943f80061599170cf9
 product: github-copilot-cli
 product_name: GitHub Copilot CLI
 record:
@@ -43,11 +43,12 @@ record:
   title: 2 Interface Experience changes in v1.0.32
   type: change
 related_changes:
-- '[[Changes/Descript/2026-04-16-also-new-in-rooms|Also new in Rooms]]'
 - '[[Changes/GitHub Copilot CLI/2026-04-16-2-interface-experience-changes-in-v1-0-28|2
   Interface Experience changes in v1.0.28]]'
 - '[[Changes/Claude Code/2026-04-17-3-interface-experience-changes-in-v2-1-113|3 Interface
   Experience changes in v2.1.113]]'
+- '[[Changes/Devin/2026-04-17-this-release-also-includes-a-range-of-smaller-fixes-and-polish-sessions-now-indi|This
+  release also includes a range of smaller fixes and polish]]'
 source_release: '[[Releases/GitHub Copilot CLI/github-copilot-cli-2026-04-17-v1-0-32-github-310570906-80c72acc|github-copilot-cli-2026-04-17-v1-0-32-github-310570906-80c72acc]]'
 source_type: github_releases
 theme: interface-experience
@@ -59,6 +60,8 @@ type: change
 # 2 Interface Experience changes in v1.0.32
 
 **GitHub Copilot CLI** · 2026-04-17 · [[Themes/interface-experience|Interface Experience]] · Digest · [Official source](https://github.com/github/copilot-cli/releases/tag/v1.0.32) · from [[Releases/GitHub Copilot CLI/github-copilot-cli-2026-04-17-v1-0-32-github-310570906-80c72acc|1.0.32]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -84,14 +87,14 @@ Source: https://github.com/github/copilot-cli/releases/tag/v1.0.32
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Interface Experience
 
-- Earlier: 2026-04-17 · Claude Code · [[Changes/Claude Code/2026-04-17-3-interface-experience-changes-in-v2-1-113|3 Interface Experience changes in v2.1.113]]
+- Earlier: 2026-04-17 · Devin · [[Changes/Devin/2026-04-17-this-release-also-includes-a-range-of-smaller-fixes-and-polish-sessions-now-indi|This release also includes a range of smaller fixes and polish]]
 - Later: 2026-04-19 · OpenCode · [[Changes/OpenCode/2026-04-19-terminal-show-the-session-id-in-the-sidebar-on-non-production-channels|Terminal Show the session ID in the sidebar on non-production channels]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 05e314c3e45f2ea3737b0cb77030ba3ed4bf4ffeff4f566c250ab9bc4ad60f90
+machine_hash: 5d9b9481bfd26fdcfde6562625532bcd7443452a898609a824a55b313f252f23
 product: midjourney
 product_name: Midjourney
 record:
@@ -57,6 +57,8 @@ type: change
 # Sharing some updates that we've made over the past two weeks
 
 **Midjourney** · 2025-04-23 · [[Themes/collaboration|Collaboration]] · [Official source](https://updates.midjourney.com/editor-improvements-a/) · from [[Releases/Midjourney/midjourney-2025-04-23-https-updates-midjourney-com-editor-improvements-a-cbe424a2|Editor improvements and more]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -83,7 +85,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
+- Earliest classified record in the tracked set (unreviewed): 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

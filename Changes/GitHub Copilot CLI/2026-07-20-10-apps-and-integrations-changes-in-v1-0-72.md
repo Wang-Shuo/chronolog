@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: ff07028ae46c3d2d2830bea8df9ce3b6fb8440a8119c51a7dc54e89b41fe0d97
+machine_hash: c104122dddaa67c7ea14ee5f34503d6a2ce3daa3354e96fd94f016fae9d9bf46
 product: github-copilot-cli
 product_name: GitHub Copilot CLI
 record:
@@ -66,11 +66,11 @@ record:
   title: 10 Apps and Integrations changes in v1.0.72
   type: change
 related_changes:
+- '[[Changes/Replit/2026-07-17-integrations|Integrations]]'
 - '[[Changes/Claude Code/2026-07-18-changed-sessionstart-hooks-to-report-source-fork-when-a-session-begins-as-a-fork|Changed
   SessionStart hooks to report source "fork" when a session begins as a fork…]]'
 - '[[Changes/Claude Code/2026-07-20-background-sessions-mcp-and-install-github-app-now-park-a-needs-input-request-in|Background
   sessions: /mcp and /install-github-app now park…]]'
-- '[[Changes/ElevenLabs/2026-07-20-sdk-releases|SDK Releases]]'
 source_release: '[[Releases/GitHub Copilot CLI/github-copilot-cli-2026-07-20-v1-0-72-github-356903706-84b07b91|github-copilot-cli-2026-07-20-v1-0-72-github-356903706-84b07b91]]'
 source_type: github_releases
 theme: apps-integrations
@@ -82,6 +82,8 @@ type: change
 # 10 Apps and Integrations changes in v1.0.72
 
 **GitHub Copilot CLI** · 2026-07-20 · [[Themes/apps-integrations|Apps and Integrations]] · Digest · [Official source](https://github.com/github/copilot-cli/releases/tag/v1.0.72) · from [[Releases/GitHub Copilot CLI/github-copilot-cli-2026-07-20-v1-0-72-github-356903706-84b07b91|1.0.72]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -126,14 +128,14 @@ Source: https://github.com/github/copilot-cli/releases/tag/v1.0.72
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Apps and Integrations
 
-- Earlier: 2026-07-20 · ElevenLabs · [[Changes/ElevenLabs/2026-07-20-sdk-releases|SDK Releases]]
+- Earlier: 2026-07-20 · Claude Code · [[Changes/Claude Code/2026-07-20-background-sessions-mcp-and-install-github-app-now-park-a-needs-input-request-in|Background sessions: /mcp and /install-github-app now park…]]
 - Later: 2026-07-21 · Claude Code · [[Changes/Claude Code/2026-07-21-capped-the-frontend-design-plugin-suggestion-tip-at-3-lifetime-impressions-inste|Capped the frontend-design plugin suggestion tip at 3 lifetime impressions instead…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

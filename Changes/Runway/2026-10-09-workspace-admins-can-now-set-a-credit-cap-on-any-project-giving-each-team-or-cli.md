@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: ddd6b14cb3e2ea979ac189e9cfa0d67fef18021fa16558babd0e5452f5d2da97
+machine_hash: 3f4b469ba35f478e3a2aed2254024fa5f88e505c4404c432c078136b01b8c3d9
 product: runway
 product_name: Runway
 record:
@@ -47,8 +47,7 @@ record:
   type: change
 related_changes:
 - '[[Changes/Devin/2026-10-09-devin-wiki-in-thai|Devin Wiki in Thai]]'
-- '[[Changes/Lovable/2026-10-09-enterprise-credit-balances-now-appear-as-numbers|Enterprise
-  credit balances now appear as numbers]]'
+- '[[Changes/Devin/2026-10-09-microsoft-teams|Microsoft Teams]]'
 - '[[Changes/Lovable/2026-10-09-publish-every-app-in-your-workspace-under-your-own-domain|Publish
   every app in your workspace under your own domain]]'
 source_release: '[[Releases/Runway/runway-2026-10-09-2026-10-09-project-credit-caps-f2a52a6e|runway-2026-10-09-2026-10-09-project-credit-caps-f2a52a6e]]'
@@ -62,6 +61,8 @@ type: change
 # Project Credit Caps
 
 **Runway** · 2026-10-09 · [[Themes/enterprise-admin|Enterprise and Administration]] · [Official source](https://runway.com/changelog) · from [[Releases/Runway/runway-2026-10-09-2026-10-09-project-credit-caps-f2a52a6e|Project Credit Caps]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -84,7 +85,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
+- Earliest classified record in the tracked set (unreviewed): 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

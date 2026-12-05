@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 46d357fb7633b220eb93932799be2a6872e375b679d6fd8e6214095635ad96ff
+machine_hash: d8e8d3c56715c984eb9b10d185c8ac27596fc18c769a6a25d193ec27ff9bcae6
 product: aider
 product_name: Aider
 record:
@@ -65,6 +65,8 @@ type: change
 # Added support for `--model gpt-4-0125-preview` and OpenAI's alias…
 
 **Aider** · 2024-02-03 · [[Themes/model-support|Model Support]] · [Official source](https://github.com/Aider-AI/aider/releases/tag/v0.23.0) · from [[Releases/Aider/aider-2024-02-03-v0-23-0-github-139777047-d2a08520|v0.23.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -91,7 +93,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 38828efaf1ca506c7008c0e306a3e5c9a045f2744d4525be55d50c7ed79d3013
+machine_hash: a3075a270a57b16c1cc41e8c6894614f3d626c869d7ca2037b80fe1ed54b0c8c
 product: cline
 product_name: Cline
 record:
@@ -58,6 +58,8 @@ type: change
 # 2 Apps and Integrations changes in v3.49.0
 
 **Cline** · 2026-01-10 · [[Themes/apps-integrations|Apps and Integrations]] · Digest · [Official source](https://github.com/cline/cline/releases/tag/v3.49.0) · from [[Releases/Cline/cline-2026-01-10-v3-49-0-github-275682302-74ce1c3e|v3.49.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,7 +89,7 @@ Source: https://github.com/cline/cline/releases/tag/v3.49.0
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 1cd2f3ecd794eab56d06b000de5177448c0e45fb859320a9b427d523e6d06a8e
+machine_hash: d3162daff8c0e867f0f41f807df8ffd0016b7223174ef1ec5da821cb25f85860
 product: claude
 product_name: Claude
 record:
@@ -64,6 +64,8 @@ type: change
 # Claude Haiku 5.5 launch
 
 **Claude** · 2026-10-07 · [[Themes/model-support|Model Support]] · Launch · [Official source](https://support.claude.com/en/articles/12138966-release-notes#h_90213b2c7a) · from [[Releases/Claude/claude-2026-10-07-2026-10-07-b6b5dd50|Claude updates — 2026-10-07]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -75,7 +77,7 @@ type: change
 <!-- chronolog:begin region="context" -->
 ## Also in this release
 
-- [[Changes/Claude/2026-10-07-monthly-api-credits-for-max-and-team-plans|Monthly API credits for Max and Team plans]] · Collaboration
+- [[Changes/Claude/2026-10-07-monthly-api-credits-for-max-and-team-plans|Monthly API credits for Max and Team plans]] · Pricing Model
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
@@ -88,7 +90,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

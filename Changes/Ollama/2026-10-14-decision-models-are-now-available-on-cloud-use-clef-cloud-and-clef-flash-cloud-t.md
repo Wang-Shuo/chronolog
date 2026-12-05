@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 7d89d4bbf3e49c9a1b179cbe885f557ffed1845ed249a7f3209f26682bfd2a9d
+machine_hash: 685c05726c9ea79b9f0a18ffcb8f654fc6ccf7eadc7196fb918f1fd3f7d8e608
 product: ollama
 product_name: Ollama
 record:
@@ -43,12 +43,12 @@ record:
   title: Decision models are now available on cloud
   type: change
 related_changes:
-- '[[Changes/Claude Code/2026-10-14-2-model-support-changes-in-v2-1-299|2 Model Support
-  changes in v2.1.299]]'
 - '[[Changes/Claude Code/2026-10-14-improved-the-note-claude-3-models-get-about-an-mentioned-pdf-so-they-less-often|Improved
   the note Claude 3 models get about an @-mentioned PDF, so they less often…]]'
 - '[[Changes/GitHub Copilot CLI/2026-10-14-add-support-for-gemini-4-argon|Add support
   for Gemini 4 Argon]]'
+- '[[Changes/HeyGen/2026-10-14-heygen-voice-is-our-new-voice-model-and-the-first-built-to-adapt-to-video-it-ran|HeyGen
+  Voice is our new voice model, and the first built to adapt to video]]'
 source_release: '[[Releases/Ollama/ollama-2026-10-14-v0-40-5-github-413093320-5ea8d6c0|ollama-2026-10-14-v0-40-5-github-413093320-5ea8d6c0]]'
 source_type: github_releases
 theme: model-support
@@ -60,6 +60,8 @@ type: change
 # Decision models are now available on cloud
 
 **Ollama** · 2026-10-14 · [[Themes/model-support|Model Support]] · Launch · [Official source](https://github.com/ollama/ollama/releases/tag/v0.40.5) · from [[Releases/Ollama/ollama-2026-10-14-v0-40-5-github-413093320-5ea8d6c0|v0.40.5]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -80,14 +82,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Model Support
 
-- Earlier: 2026-10-14 · GitHub Copilot CLI · [[Changes/GitHub Copilot CLI/2026-10-14-add-support-for-gemini-4-argon|Add support for Gemini 4 Argon]]
+- Earlier: 2026-10-14 · HeyGen · [[Changes/HeyGen/2026-10-14-heygen-voice-is-our-new-voice-model-and-the-first-built-to-adapt-to-video-it-ran|HeyGen Voice is our new voice model, and the first built to adapt to video]]
 - Later: 2026-10-14 · Open WebUI · [[Changes/Open WebUI/2026-10-14-9-model-support-changes-in-v0-12-1|9 Model Support changes in v0.12.1]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

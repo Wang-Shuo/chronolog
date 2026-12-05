@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: c16f58d4e5fcc94e4568f48006801776d051bd118ceb8d984a0b01d3e9133919
+machine_hash: 211676ae423223c479a687c2891c522c83031369f93d36cabf0977486886eeb2
 product: notion
 product_name: Notion
 record:
@@ -51,10 +51,10 @@ record:
   title: Connect Notion’s “People” property in Synced Databases for GitHub and Jira
   type: change
 related_changes:
+- '[[Changes/Raycast/2022-09-28-2-apps-and-integrations-changes-in-raycast-macos-v1-1-40-0|2
+  Apps and Integrations changes in Raycast macos-v1 1.40.0]]'
 - '[[Changes/Raycast/2022-10-12-search-finder-aliases-are-now-followed-when-indexing-apps|Search
   : Finder aliases are now followed when indexing apps]]'
-- '[[Changes/Raycast/2022-10-26-root-search-newly-installed-apps-and-extensions-are-up-ranked-and-get-suggested|Root
-  Search: Newly installed apps and extensions are up-ranked and get suggested]]'
 - '[[Changes/Raycast/2022-10-26-double-tap-hotkeys|Double-Tap Hotkeys]]'
 source_release: '[[Releases/Notion/notion-2022-11-08-https-www-notion-com-releases-2022-11-08-adff0769|notion-2022-11-08-https-www-notion-com-releases-2022-11-08-adff0769]]'
 source_type: notion_changelog
@@ -67,6 +67,8 @@ type: change
 # Connect Notion’s “People” property in Synced Databases for GitHub and Jira
 
 **Notion** · 2022-11-08 · [[Themes/apps-integrations|Apps and Integrations]] · Launch · [Official source](https://www.notion.com/releases/2022-11-08) · from [[Releases/Notion/notion-2022-11-08-https-www-notion-com-releases-2022-11-08-adff0769|Recurring tasks, meeting notes, and updates]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -92,7 +94,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

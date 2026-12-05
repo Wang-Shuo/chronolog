@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 0ecbabe138fa054af94ec9986369284463f75671916dd348acabc835e06ad4dc
+machine_hash: 5e896349031f3bc6e19d059d2bf3abfddec3dd7a5c51eded1600230a966b36b0
 product: notion
 product_name: Notion
 record:
@@ -76,6 +76,8 @@ type: change
 # Editor bug bash
 
 **Notion** · 2022-09-13 · [[Themes/editor-experience|Editor Experience]] · Launch · [Official source](https://www.notion.com/releases/2022-09-13) · from [[Releases/Notion/notion-2022-09-13-https-www-notion-com-releases-2022-09-13-a4d08f0e|More improvements to editing]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -113,7 +115,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 7cef5d8b4a3b57f1e00358c0791997a0f0fe1ae1c18742518bc3a85c74f1dfa8
+machine_hash: ebee06dff9171c7953937ed0deb93c8533dcc7d2149591d0f6578e91efc5d539
 product: runway
 product_name: Runway
 record:
@@ -70,6 +70,8 @@ type: change
 # Brand Kits in Runway MCP
 
 **Runway** · 2026-09-22 · [[Themes/apps-integrations|Apps and Integrations]] · [Official source](https://runway.com/changelog) · from [[Releases/Runway/runway-2026-09-22-2026-09-22-brand-kits-in-runway-mcp-430db1f1|Brand Kits in Runway MCP]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -92,7 +94,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

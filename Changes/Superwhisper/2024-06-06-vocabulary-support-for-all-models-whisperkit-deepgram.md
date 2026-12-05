@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: b9a4e855ae8facae31af1489eed7d0812c3c0bfae7561067377e9dd0f9eb0f1f
+machine_hash: 94b17714a2f0696d58529042ff384b4537ec97a1e69657cef6e2686a87597f73
 product: superwhisper
 product_name: Superwhisper
 record:
@@ -60,6 +60,8 @@ type: change
 # Vocabulary support for all models (whisperkit/deepgram)
 
 **Superwhisper** · 2024-06-06 · [[Themes/model-support|Model Support]] · [Official source](https://superwhisper.com/changelog?platform=macos) · from [[Releases/Superwhisper/superwhisper-2024-06-06-macos-1-36-1-8ebb04b7|Superwhisper macOS 1.36.1]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -71,9 +73,9 @@ type: change
 <!-- chronolog:begin region="context" -->
 ## Also in this release
 
-- [[Changes/Superwhisper/2024-06-06-new-super-mode-experimental-still-see-launch-video|New Super mode (experimental still - see launch video)]] · Multimodal Input
 - [[Changes/Superwhisper/2024-06-06-use-system-preferred-language-in-onboarding|Use system preferred language in onboarding]] · Interface Experience
 - [[Changes/Superwhisper/2024-06-06-simplify-onboarding-steps|Simplify onboarding steps]] · Interface Experience
+- [[Changes/Superwhisper/2024-06-06-new-super-mode-experimental-still-see-launch-video|New Super mode (experimental still - see launch video)]] · Other changes
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
@@ -86,7 +88,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

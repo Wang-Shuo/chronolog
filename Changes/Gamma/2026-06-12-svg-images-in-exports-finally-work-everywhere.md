@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 0a5adff9b3729715bdc2f04a10c04de53f854d5749ff7ba4c434eadfa97de731
+machine_hash: 95408bd7371782df900102ee44719bd6dd8e1684aaffd603ab22e85374342544
 product: gamma
 product_name: Gamma
 record:
@@ -62,6 +62,8 @@ type: change
 # SVG images in exports finally work everywhere
 
 **Gamma** · 2026-06-12 · [[Themes/presentation-creation|Presentation Creation]] · Launch · [Official source](https://ideas.gamma.app/changelog/whats-new-in-gamma-june-12) · from [[Releases/Gamma/gamma-2026-06-12-6a2c5b290b6832df92986227-3446f559|What's New in Gamma  /  June 12]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -89,7 +91,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2021-07-09 · Synthesia · [[Changes/Synthesia/2021-07-09-you-can-now-import-powerpoint-presentations-and-turn-them-into-engaging-videos|Import PowerPoint presentations]]
+- Earliest classified record in the tracked set (unreviewed): 2021-07-09 · Synthesia · [[Changes/Synthesia/2021-07-09-you-can-now-import-powerpoint-presentations-and-turn-them-into-engaging-videos|Import PowerPoint presentations]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

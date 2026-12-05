@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: a8ca9501df4e5a5378588e859b8d0aeaca8644f88f169afde5bb59e7183f0b15
+machine_hash: e0f01d333c5c5c6d1db4287f7cc476ff3ec24a323fd53a8ffffac17e06488caf
 product: openhands
 product_name: OpenHands
 record:
@@ -40,9 +40,9 @@ record:
   title: Added LLM risk analyzer
   type: change
 related_changes:
+- '[[Changes/Recraft/2025-08-28-how-to-edit-with-nano-banana|How to edit with Nano
+  Banana]]'
 - '[[Changes/Descript/2025-08-29-how-to-access-eleven-labs-v3|How to access Eleven
-  Labs V3]]'
-- '[[Changes/Descript/2025-08-29-new-in-ai-speakers-eleven-labs-v3|New in AI Speakers—Eleven
   Labs V3]]'
 - '[[Changes/Codex CLI/2025-09-02-2-model-support-changes-in-rust-v0-28-0|2 Model
   Support changes in rust-v0.28.0]]'
@@ -57,6 +57,8 @@ type: change
 # Added LLM risk analyzer
 
 **OpenHands** · 2025-09-02 · [[Themes/model-support|Model Support]] · [Official source](https://github.com/OpenHands/OpenHands/releases/tag/0.55.0) · from [[Releases/OpenHands/openhands-2025-09-02-0-55-0-github-244207227-058913b0|0.55.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -82,7 +84,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

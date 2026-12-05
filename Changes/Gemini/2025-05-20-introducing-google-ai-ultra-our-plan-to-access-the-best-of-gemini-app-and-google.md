@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 966435fe9d939f82288c22e016d7e1dd6acf827a7cf12725439cb965952f3a56
+machine_hash: 2d6b1522ed9fb5d921da17b2bd7029adbf15079c89e648a7526b84ad4e7d2316
 product: gemini
 product_name: Gemini
 record:
@@ -101,6 +101,8 @@ type: change
 # Introducing Google AI Ultra, our plan to access the best of Gemini app and Google AI
 
 **Gemini** · 2025-05-20 · [[Themes/context-window|Context Window]] · Launch · [Official source](https://gemini.google/us/release-notes/?hl=en) · from [[Releases/Gemini/gemini-2025-05-20-2025-05-20-3970ada9|Gemini updates — 2025-05-20]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -134,7 +136,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

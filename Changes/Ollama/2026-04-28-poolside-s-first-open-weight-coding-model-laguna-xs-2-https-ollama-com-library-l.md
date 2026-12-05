@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 095961b11d25267f4b8d68b5c6b8e327ad6281ad0845eba4586e4d3d166a23f0
+machine_hash: cbd950fc2f27d6ff537ac36029bfc67534cb84e80a55faefc95854b826c93937
 product: ollama
 product_name: Ollama
 record:
@@ -60,6 +60,8 @@ type: change
 # Poolside's first open-weight coding model - [Laguna…
 
 **Ollama** · 2026-04-28 · [[Themes/model-support|Model Support]] · [Official source](https://github.com/ollama/ollama/releases/tag/v0.22.0) · from [[Releases/Ollama/ollama-2026-04-28-v0-22-0-github-314654769-0f036401|v0.22.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -84,7 +86,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

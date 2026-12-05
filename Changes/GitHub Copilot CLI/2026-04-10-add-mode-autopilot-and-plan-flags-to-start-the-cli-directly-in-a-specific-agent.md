@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: change
-machine_hash: 88cc0cff326e1cef857b8b40458561fc07909c96a682b170e6e6ce850b24e5de
+machine_hash: 241fb3118f0ccfbf33414f3c82398f7f4639a5755137cf49a314f35f12f3e90b
 product: github-copilot-cli
 product_name: GitHub Copilot CLI
 record:
@@ -62,6 +62,8 @@ type: change
 # Add --mode, --autopilot, and --plan flags to start the CLI directly in a specific…
 
 **GitHub Copilot CLI** · 2026-04-10 · [[Themes/agent-mode|Agent Mode]] · [Official source](https://github.com/github/copilot-cli/releases/tag/v1.0.23) · from [[Releases/GitHub Copilot CLI/github-copilot-cli-2026-04-10-v1-0-23-github-307566282-7106e30b|1.0.23]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,13 +88,13 @@ type: change
 ## Nearby in Agent Mode
 
 - Earlier: 2026-04-10 · Devin · [[Changes/Devin/2026-04-10-richer-acp-methods-and-mentions|Richer ACP Methods and @-Mentions]]
-- Later: 2026-04-10 · Replit · [[Changes/Replit/2026-04-10-agent|Agent]]
+- Later: 2026-04-10 · Replit · [[Changes/Replit/2026-04-10-recreate-any-ui-from-a-screenshot|Recreate any UI from a screenshot]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

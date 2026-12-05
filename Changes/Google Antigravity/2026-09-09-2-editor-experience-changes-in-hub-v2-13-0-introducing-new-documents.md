@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 783c259f4af6d9c7979021843f58bbe004dfcce4315d92df314549ffabebf76d
+machine_hash: 11d6863d5c7ea5bbe10fb62fab5c4ecc38ecc045d2e9d31634beccde55a47895
 product: google-antigravity
 product_name: Google Antigravity
 record:
@@ -60,6 +60,8 @@ type: change
 # 2 Editor Experience changes in HUB v2.13.0 — Introducing new Documents…
 
 **Google Antigravity** · 2026-09-09 · [[Themes/editor-experience|Editor Experience]] · Digest · [Official source](https://antigravity.google/releases?tab=hub&version=2.13.0) · from [[Releases/Google Antigravity/google-antigravity-2026-09-09-rel-hub-2-13-0-0c6af7b7|HUB v2.13.0 — Introducing new Documents section and several UX enhancements for organization and control]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -89,13 +91,13 @@ Source: https://antigravity.google/releases?tab=hub&version=2.13.0
 ## Nearby in Editor Experience
 
 - Earlier: 2026-09-09 · Devin · [[Changes/Devin/2026-09-09-desktop-tab-on-touch-devices|Desktop Tab on Touch Devices]]
-- Later: 2026-09-09 · Lovable · [[Changes/Lovable/2026-09-09-explore-changes-with-drafts|Explore changes with drafts]]
+- Later: 2026-09-09 · Lovable · [[Changes/Lovable/2026-09-09-compare-and-restore-earlier-versions-of-a-plan|Compare and restore earlier versions of a plan]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

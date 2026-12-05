@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 7d0bf62e2ac4fe136c29d89942128525e970764dd35bb9a27217872bfadac3e1
+machine_hash: a365d20b48aba05175074693490316616b562aec7aa9550fdb1ed98b12384fe1
 product: raycast
 product_name: Raycast
 record:
@@ -69,6 +69,8 @@ type: change
 # GPT-4 Everywhere on Your Mac
 
 **Raycast** · 2023-07-27 · [[Themes/model-support|Model Support]] · Launch · [Official source](https://www.raycast.com/changelog/macos-v1/1-56-0) · from [[Releases/Raycast/raycast-2023-07-27-macos-v1-1-56-0-e1f75175|Raycast macos-v1 1.56.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -97,7 +99,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: e404487b9fa79a6925b9911827e126f1428e68f877e5dc7a60ba0576f1065f8d
+machine_hash: 56b3033571b93ab78921db5a7f626a218ea586ef71ba6933c79c532656b93b1e
 product: recraft
 product_name: Recraft
 record:
@@ -58,6 +58,8 @@ type: change
 # Edit your favorite, change its colors, or ask for variations
 
 **Recraft** · 2026-11-02 · [[Themes/editor-experience|Editor Experience]] · [Official source](https://feedback.recraft.ai/changelog/meet-recraft-logo-maker) · from [[Releases/Recraft/recraft-2026-11-02-6ab265e129b3f55f3e30824e-2297fe5e|Meet Recraft Logo Maker]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -83,7 +85,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

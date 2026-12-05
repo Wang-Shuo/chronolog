@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: change
-machine_hash: 22191b4229eb637386a68d6ce38b1c191dfc1ea5e37cee012f9dafa8393f6e22
+machine_hash: 0310e423657dc2e6175ddf71953b0c188ce8337abb555daeaab0e2c4081794a6
 product: opencode
 product_name: OpenCode
 record:
@@ -43,11 +43,11 @@ record:
   title: Desktop More defensive agent access in desktop application
   type: change
 related_changes:
+- '[[Changes/Cursor/2025-12-22-this-includes-the-core-agent-layout-controls-viewing-code-diffs-and-more-we-will|This
+  includes the core agent, layout controls, viewing code diffs, and more]]'
 - '[[Changes/Lovable/2025-12-23-tasks|Tasks]]'
 - '[[Changes/Dify/2025-12-25-2-agent-mode-changes-in-1-11-2|2 Agent Mode changes in
   1.11.2]]'
-- '[[Changes/Manus/2025-12-29-manus-is-joining-meta-nothing-changes-for-you-same-team-same-product-same-commit|Manus''s
-  next step]]'
 source_release: '[[Releases/OpenCode/opencode-2025-12-30-v1-0-218-500d63f4|opencode-2025-12-30-v1-0-218-500d63f4]]'
 source_type: opencode_changelog
 theme: agent-mode
@@ -59,6 +59,8 @@ type: change
 # Desktop More defensive agent access in desktop application
 
 **OpenCode** · 2025-12-30 · [[Themes/agent-mode|Agent Mode]] · [Official source](https://opencode.ai/changelog/v1.0.218) · from [[Releases/OpenCode/opencode-2025-12-30-v1-0-218-500d63f4|v1.0.218 + 7]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -81,14 +83,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Agent Mode
 
-- Earlier: 2025-12-29 · Manus · [[Changes/Manus/2025-12-29-manus-is-joining-meta-nothing-changes-for-you-same-team-same-product-same-commit|Manus's next step]]
+- Earlier: 2025-12-25 · Dify · [[Changes/Dify/2025-12-25-2-agent-mode-changes-in-1-11-2|2 Agent Mode changes in 1.11.2]]
 - Later: 2025-12-31 · OpenCode · [[Changes/OpenCode/2025-12-31-core-add-debug-agent-subcommand-to-test-agents-in-isolation|Core Add debug agent subcommand to test agents in isolation]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 012dd7d7d58924d7f52cfaaca90589629c926e79996fdfc48660a7f1c70f2876
+machine_hash: 3667808bc230f9255583e7e227c0a20f3cd778f671fcd2b283c32597bb902826
 product: replit
 product_name: Replit
 record:
@@ -49,9 +49,8 @@ record:
   title: Teams and Enterprise
   type: change
 related_changes:
+- '[[Changes/Devin/2025-10-10-enterprise-playbooks|Enterprise Playbooks]]'
 - '[[Changes/Replit/2025-10-10-teams-and-enterprise|Teams and Enterprise]]'
-- '[[Changes/Devin/2025-10-17-slack-enterprise-grid-support|Slack Enterprise Grid
-  Support]]'
 - '[[Changes/Devin/2025-10-17-enterprise-playbooks-api-v2|Enterprise Playbooks API
   v2]]'
 source_release: '[[Releases/Replit/replit-2025-10-17-2025-10-17-32d063da|replit-2025-10-17-2025-10-17-32d063da]]'
@@ -65,6 +64,8 @@ type: change
 # Teams and Enterprise
 
 **Replit** · 2025-10-17 · [[Themes/enterprise-admin|Enterprise and Administration]] · Launch · [Official source](https://docs.replit.com/updates/2025/10/17/changelog) · from [[Releases/Replit/replit-2025-10-17-2025-10-17-32d063da|Replit updates — 2025-10-17]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -90,7 +91,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
+- Earliest classified record in the tracked set (unreviewed): 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

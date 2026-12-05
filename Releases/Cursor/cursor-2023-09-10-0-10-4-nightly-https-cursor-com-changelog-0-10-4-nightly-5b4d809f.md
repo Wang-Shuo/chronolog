@@ -2,8 +2,8 @@
 changes_count: 1
 date: '2023-09-10'
 description: 'Cursor release Quick question and @chat in cmd+k on 2023-09-10: 1 tracked
-  change across Context Window'
-machine_hash: 75ce064c3f4a39061f62118840d57dd12da288171f70d3b6951abb8b8a9bb3bb
+  change across Model Support'
+machine_hash: fbd9d2120ff497e1ac098480032edb9c50f4e5ef7a7aed6f9e0d05af077be983
 product: cursor
 product_name: Cursor
 record:
@@ -45,5 +45,5 @@ Tracked 1 card from 1 candidate line.
 
 ## Change Cards
 <!-- chronolog:begin region="cards" -->
-- [[Changes/Cursor/2023-09-10-ask-a-question-about-an-edit-that-the-model-with-option-enter-or-bring-in-contex|Quick question and @chat in cmd+k]] · Context Window
+- [[Changes/Cursor/2023-09-10-ask-a-question-about-an-edit-that-the-model-with-option-enter-or-bring-in-contex|Quick question and @chat in cmd+k]] · Model Support
 <!-- chronolog:end -->

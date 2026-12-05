@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: d6af3022faf0e055a01468a1f40fcd89cf2e0058d66185fa2ddd940315ca3ece
+machine_hash: 8f228c87b2c57e20ef2a73d26fc25765faa234e2283fa30b22c206aeb2c25998
 product: synthesia
 product_name: Synthesia
 record:
@@ -57,6 +57,8 @@ type: change
 # API V2 is now live: audio upload, custom avatars, backgrounds, and soundtracks
 
 **Synthesia** · 2021-08-20 · [[Themes/voice|Voice and Audio]] · [Official source](https://www.synthesia.io/updates/api-v2) · from [[Releases/Synthesia/synthesia-2021-08-20-https-www-synthesia-io-updates-api-v2-c1def79d|API V2]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -79,7 +81,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

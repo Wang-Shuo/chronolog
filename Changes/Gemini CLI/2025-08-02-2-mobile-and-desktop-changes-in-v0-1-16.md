@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 4cce7e96d926c7d384796ef9d7447e525fc6e4a64f1072b5fbd4e0c2da747b1e
+machine_hash: 5fd70cec236bce2eee5181aa823e214b7755c5a4d39efd3d0cf567fc11513a39
 product: gemini-cli
 product_name: Gemini CLI
 record:
@@ -58,6 +58,8 @@ type: change
 # 2 Mobile and Desktop changes in v0.1.16
 
 **Gemini CLI** · 2025-08-02 · [[Themes/mobile-desktop|Mobile and Desktop]] · Digest · [Official source](https://github.com/google-gemini/gemini-cli/releases/tag/v0.1.16) · from [[Releases/Gemini CLI/gemini-cli-2025-08-02-v0-1-16-github-237037864-b4f734b7|Release v0.1.16]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -78,14 +80,14 @@ Source: https://github.com/google-gemini/gemini-cli/releases/tag/v0.1.16
 - [[Changes/Gemini CLI/2025-08-02-5-automation-and-scheduling-changes-in-v0-1-16|5 Automation and Scheduling changes in v0.1.16]] · Automation and Scheduling
 - [[Changes/Gemini CLI/2025-08-02-26-developer-workflow-changes-in-v0-1-16|26 Developer Workflow changes in v0.1.16]] · Developer Workflow
 - [[Changes/Gemini CLI/2025-08-02-23-editor-experience-changes-in-v0-1-16|23 Editor Experience changes in v0.1.16]] · Editor Experience
-- [[Changes/Gemini CLI/2025-08-02-3-context-window-changes-in-v0-1-16|3 Context Window changes in v0.1.16]] · Context Window
 - [[Changes/Gemini CLI/2025-08-02-6-agent-mode-changes-in-v0-1-16|6 Agent Mode changes in v0.1.16]] · Agent Mode
 - [[Changes/Gemini CLI/2025-08-02-2-interface-experience-changes-in-v0-1-16|2 Interface Experience changes in v0.1.16]] · Interface Experience
 - [[Changes/Gemini CLI/2025-08-02-4-safety-and-privacy-changes-in-v0-1-16|4 Safety and Privacy changes in v0.1.16]] · Safety and Privacy
-- [[Changes/Gemini CLI/2025-08-02-20-model-support-changes-in-v0-1-16|20 Model Support changes in v0.1.16]] · Model Support
 - [[Changes/Gemini CLI/2025-08-02-2-reliability-and-performance-changes-in-v0-1-16|2 Reliability and Performance changes in v0.1.16]] · Reliability and Performance
 - [[Changes/Gemini CLI/2025-08-02-2-memory-and-personalization-changes-in-v0-1-16|2 Memory and Personalization changes in v0.1.16]] · Memory and Personalization
 - [[Changes/Gemini CLI/2025-08-02-96-other-changes-in-v0-1-16|96 other changes in v0.1.16]] · Other changes
+- [[Changes/Gemini CLI/2025-08-02-3-context-window-changes-in-v0-1-16|3 other changes in v0.1.16]] · Other changes
+- [[Changes/Gemini CLI/2025-08-02-20-model-support-changes-in-v0-1-16|20 other changes in v0.1.16]] · Other changes
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
@@ -98,7 +100,7 @@ Source: https://github.com/google-gemini/gemini-cli/releases/tag/v0.1.16
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

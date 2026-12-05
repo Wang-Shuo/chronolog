@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 95d63b0244c0635bcd52e153cdcc01dd54ab7bc082840ca990d6f1e204794648
+machine_hash: 3f1c4225ccef2d04d8d6976d19d7a12048fbe836ebeede64e6ec18021682c08a
 product: openhands
 product_name: OpenHands
 record:
@@ -59,6 +59,8 @@ type: change
 # Changes to Github Authentication
 
 **OpenHands** · 2024-12-18 · [[Themes/account-access|Account and Access]] · [Official source](https://github.com/OpenHands/OpenHands/releases/tag/0.16.0) · from [[Releases/OpenHands/openhands-2024-12-18-0-16-0-github-191542164-e194bcbc|0.16.0 - 2024-12-18]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -81,7 +83,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

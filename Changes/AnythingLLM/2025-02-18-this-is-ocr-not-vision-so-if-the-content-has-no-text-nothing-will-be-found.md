@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: fb23654df405829ee1c782cb291ac6fd5516113dfa768320f4159ab7e7b64980
+machine_hash: dd14732de88a443107833ba73ce1b76b2eb3ec736b79a60716a6977864bbab0e
 product: anythingllm
 product_name: AnythingLLM
 record:
@@ -43,8 +43,8 @@ record:
     found!_
   type: change
 related_changes:
-- '[[Changes/Dify/2024-12-16-feat-add-grok-2-1212-and-grok-2-vision-1212-by-hjlarry-in-https-github-com-langg|feat:
-  add grok-2-1212 and grok-2-vision-1212]]'
+- "[[Changes/Open WebUI/2024-12-25-quick-screen-capture-button-effortlessly-capture-your-screen-with-a-single-click|\U0001F4F8
+  Quick Screen Capture Button]]"
 - '[[Changes/Descript/2025-02-11-eye-contact|Eye contact]]'
 - '[[Changes/Descript/2025-02-11-improvements-to-working-with-scenes-and-layouts|Improvements
   to working with Scenes and Layouts]]'
@@ -59,6 +59,8 @@ type: change
 # _this is OCR, not "vision" so if the content has no text - nothing will be found!_
 
 **AnythingLLM** · 2025-02-18 · [[Themes/multimodal|Multimodal Input]] · [Official source](https://github.com/Mintplex-Labs/anything-llm/releases/tag/v1.7.4) · from [[Releases/AnythingLLM/anythingllm-2025-02-18-v1-7-4-github-200811614-89a8707d|AnythingLLM v1.7.4 & the No-code Agent skill builder!]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -90,7 +92,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: d1d1646de37a4efd5f08852c8e75bc91e7dce3dbb8a72e13c8549b3a9a5ae052
+machine_hash: acca195f07d12b854a27aa20bac8c9b0385f3e70346dd1187334df4d341ad64f
 product: opencode
 product_name: OpenCode
 record:
@@ -68,6 +68,8 @@ type: change
 # Desktop Add Cmd+[/] keybinds for session history navigation
 
 **OpenCode** · 2026-02-10 · [[Themes/projects-workspaces|Projects and Workspaces]] · [Official source](https://opencode.ai/changelog/v1.1.54) · from [[Releases/OpenCode/opencode-2026-02-10-v1-1-54-df764791|v1.1.54]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -105,7 +107,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2022-12-15 · ChatGPT · [[Changes/ChatGPT/2022-12-15-conversation-history-you-ll-soon-be-able-to-view-past-conversations-with-chatgpt|Conversation history: You’ll soon be able to view past conversations with ChatGPT…]]
+- Earliest classified record in the tracked set (unreviewed): 2022-12-15 · ChatGPT · [[Changes/ChatGPT/2022-12-15-conversation-history-you-ll-soon-be-able-to-view-past-conversations-with-chatgpt|Conversation history: You’ll soon be able to view past conversations with ChatGPT…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

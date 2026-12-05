@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 0af85ba613e71b676d2946f1d6669609c961020b2f5668e960c639c2eee233b7
+machine_hash: 7930f00888fcce6eaae3cee1ca5d113c5257edf012269d6a7f32a62e9b5c8260
 product: descript
 product_name: Descript
 record:
@@ -59,6 +59,8 @@ type: change
 # Spacebar now toggles playback / pause
 
 **Descript** · 2021-02-18 · [[Themes/editor-experience|Editor Experience]] · [Official source](https://feedback.descript.com/changelog/spacebar-now-toggles-playback-pause) · from [[Releases/Descript/descript-2021-02-18-602b97172296eb29a488b47f-b1e945f6|Spacebar now toggles playback / pause]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -81,7 +83,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

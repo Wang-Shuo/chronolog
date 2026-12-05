@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: e7585428f202f6c67560872ff707bd1f3a1989ca9399dd9034855fbe4657a5ee
+machine_hash: f83589e16d51d59b46fdbf03e95cfc67e2d85e4bedcf49ee7f7a5fbe32495a9d
 product: krea
 product_name: Krea
 record:
@@ -68,6 +68,8 @@ type: change
 # Improved stability in the Editor and 3D viewer
 
 **Krea** · 2026-10-20 · [[Themes/editor-experience|Editor Experience]] · [Official source](https://www.krea.ai/docs/changelog) · from [[Releases/Krea/krea-2026-10-20-2026-10-20-flux-3-max-video-agent-api-agent-in-blender-krea-cli-cf6b657c|FLUX 3 Max video, Agent API, Agent in Blender, Krea CLI sign-in, Krea 3 Ultra in the API, Krea 3 out of beta, and billing and reliability fixes]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -104,7 +106,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

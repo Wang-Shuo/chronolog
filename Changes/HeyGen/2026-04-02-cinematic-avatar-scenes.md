@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 3bd8e935f69c40adcaa4c36c79330947acd6b9150ec93ae9877cfa1a00941dad
+machine_hash: 987408547f99e81824f95d82b88c82d20e43dbf0c748d4ce3e90fa73a951e25e
 product: heygen
 product_name: HeyGen
 record:
@@ -62,6 +62,8 @@ type: change
 # Cinematic avatar scenes
 
 **HeyGen** · 2026-04-02 · [[Themes/video-generation|Video Generation]] · Launch · [Official source](https://heygen.noticeable.news/publications/heygen-x-seedance-2-0-is-here) · from [[Releases/HeyGen/heygen-2026-04-02-https-heygen-noticeable-news-publications-heygen-x-seedance-2-0-c0a2dc4e|HeyGen x Seedance 2.0 is here]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,7 +89,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-10-21 · Descript · [[Changes/Descript/2020-10-21-descript-now-supports-additional-video-editing-features-to-help-you-create-profe|Descript now supports additional video editing features to help you create…]]
+- Earliest classified record in the tracked set (unreviewed): 2020-10-21 · Descript · [[Changes/Descript/2020-10-21-descript-now-supports-additional-video-editing-features-to-help-you-create-profe|Descript now supports additional video editing features to help you create…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

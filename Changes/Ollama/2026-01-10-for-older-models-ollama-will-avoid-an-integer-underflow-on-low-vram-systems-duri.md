@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 381bceb7e2641d420b1634e0bd5877e487522168aed5fe74b685e9cc8da5412e
+machine_hash: 82361ebfc4976820c38f6a7c71755e0e5b139de378190e3ced4cfca66ae7277b
 product: ollama
 product_name: Ollama
 record:
@@ -71,6 +71,8 @@ type: change
 # For older models, Ollama will avoid an integer underflow on low VRAM systems during…
 
 **Ollama** · 2026-01-10 · [[Themes/reliability-performance|Reliability and Performance]] · [Official source](https://github.com/ollama/ollama/releases/tag/v0.14.0) · from [[Releases/Ollama/ollama-2026-01-10-v0-14-0-github-275351986-b7215a01|v0.14.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -98,7 +100,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

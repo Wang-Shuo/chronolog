@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: d65d1293199390c47a0c638fa415d8db027f61b22e26177d4506ce61df5ab773
+machine_hash: 242114616e364db9399cea06e523ae0b56668d596dceefa38dbe2f62d124f544
 product: devin
 product_name: Devin
 record:
@@ -61,6 +61,8 @@ type: change
 # Git Permissions UI
 
 **Devin** · 2025-06-26 · [[Themes/editor-experience|Editor Experience]] · Launch · [Official source](https://docs.devin.ai/release-notes/2025) · from [[Releases/Devin/devin-2025-06-26-2025-06-26-16aa6e6c|Devin updates — 2025-06-26]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -72,20 +74,20 @@ type: change
 <!-- chronolog:begin region="context" -->
 ## Also in this release
 
-- [[Changes/Devin/2025-06-26-enterprise-connected-accounts-ui|Enterprise Connected Accounts UI]] · Enterprise and Administration
+- [[Changes/Devin/2025-06-26-enterprise-connected-accounts-ui|Enterprise Connected Accounts UI]] · Interface Experience
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Editor Experience
 
 - Earlier: 2025-06-26 · Descript · [[Changes/Descript/2025-06-26-there-s-also-a-new-dropdown-view-menu-in-the-upper-lefthand-side-of-the-screen-r|There’s also a new dropdown View menu in the upper lefthand side of the screen…]]
-- Later: 2025-06-27 · Aider · [[Changes/Aider/2025-06-27-improved-github-copilot-token-handling-with-better-validation-and-error-messages|Improved GitHub Copilot token handling with better validation and error messages…]]
+- Later: 2025-07-01 · Gemini CLI · [[Changes/Gemini CLI/2025-07-01-2-editor-experience-changes-in-v0-1-8|2 Editor Experience changes in v0.1.8]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

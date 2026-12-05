@@ -1,0 +1,153 @@
+{
+  "configurations": [
+    {
+      "mode": "semantic",
+      "lambda": 0.0001,
+      "training": {
+        "correct": 324,
+        "count": 324,
+        "nll": 0.13054338097572327
+      },
+      "validation": {
+        "correct": 41,
+        "count": 63,
+        "nll": 1.6298761367797852
+      }
+    },
+    {
+      "mode": "semantic",
+      "lambda": 0.001,
+      "training": {
+        "correct": 236,
+        "count": 324,
+        "nll": 0.7773710489273071
+      },
+      "validation": {
+        "correct": 42,
+        "count": 63,
+        "nll": 1.4741744995117188
+      }
+    },
+    {
+      "mode": "semantic",
+      "lambda": 0.01,
+      "training": {
+        "correct": 209,
+        "count": 324,
+        "nll": 1.3375287055969238
+      },
+      "validation": {
+        "correct": 40,
+        "count": 63,
+        "nll": 1.4589192867279053
+      }
+    },
+    {
+      "mode": "semantic",
+      "lambda": 0.1,
+      "training": {
+        "correct": 208,
+        "count": 324,
+        "nll": 1.6403954029083252
+      },
+      "validation": {
+        "correct": 37,
+        "count": 63,
+        "nll": 1.5426377058029175
+      }
+    },
+    {
+      "mode": "semantic",
+      "lambda": 1.0,
+      "training": {
+        "correct": 202,
+        "count": 324,
+        "nll": 1.7496390342712402
+      },
+      "validation": {
+        "correct": 38,
+        "count": 63,
+        "nll": 1.594618558883667
+      }
+    },
+    {
+      "mode": "combined",
+      "lambda": 0.0001,
+      "training": {
+        "correct": 324,
+        "count": 324,
+        "nll": 0.09694946557283401
+      },
+      "validation": {
+        "correct": 42,
+        "count": 63,
+        "nll": 1.4754236936569214
+      }
+    },
+    {
+      "mode": "combined",
+      "lambda": 0.001,
+      "training": {
+        "correct": 255,
+        "count": 324,
+        "nll": 0.5770437717437744
+      },
+      "validation": {
+        "correct": 41,
+        "count": 63,
+        "nll": 1.3579663038253784
+      }
+    },
+    {
+      "mode": "combined",
+      "lambda": 0.01,
+      "training": {
+        "correct": 212,
+        "count": 324,
+        "nll": 1.2359099388122559
+      },
+      "validation": {
+        "correct": 40,
+        "count": 63,
+        "nll": 1.4310078620910645
+      }
+    },
+    {
+      "mode": "combined",
+      "lambda": 0.1,
+      "training": {
+        "correct": 207,
+        "count": 324,
+        "nll": 1.542032241821289
+      },
+      "validation": {
+        "correct": 39,
+        "count": 63,
+        "nll": 1.4976853132247925
+      }
+    },
+    {
+      "mode": "combined",
+      "lambda": 1.0,
+      "training": {
+        "correct": 203,
+        "count": 324,
+        "nll": 1.7267533540725708
+      },
+      "validation": {
+        "correct": 38,
+        "count": 63,
+        "nll": 1.5825703144073486
+      }
+    }
+  ],
+  "chosen": {
+    "mode": "semantic",
+    "lambda": 0.001
+  },
+  "refit_training": {
+    "correct": 277,
+    "count": 387,
+    "nll": 0.8525649309158325
+  }
+}

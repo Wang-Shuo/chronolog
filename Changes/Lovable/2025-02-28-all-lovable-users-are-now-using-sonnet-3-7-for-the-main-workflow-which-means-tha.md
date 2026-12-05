@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 019fac6f99b02a51fdf7076d238e75bfd7e54ca5db35583434cf78d83bfd70a2
+machine_hash: ab04db53a2f5b14abfc641a04b127aff9482575be934ca276366e76cefc67dd8
 product: lovable
 product_name: Lovable
 record:
@@ -62,6 +62,8 @@ type: change
 # All Lovable users are now using Sonnet 3.7 for the main workflow, which means…
 
 **Lovable** · 2025-02-28 · [[Themes/model-support|Model Support]] · [Official source](https://docs.lovable.dev/changelog) · from [[Releases/Lovable/lovable-2025-02-28-2025-02-28-81625fa9|Lovable updates — 2025-02-28]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,7 +89,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 514d83bb242c22f54b09e7cebd97533cd61d975398e85b3eca7ac4df192a2b7c
+machine_hash: 77aad6b7bfda2e2156516d013f264cf8bd45da6b80f357c34f25c3ab910bf755
 product: claude
 product_name: Claude
 record:
@@ -66,6 +66,8 @@ type: change
 # Claude Sonnet 5.5 launch
 
 **Claude** · 2026-09-28 · [[Themes/model-support|Model Support]] · Launch · [Official source](https://support.claude.com/en/articles/12138966-release-notes#h_2ca93eb100) · from [[Releases/Claude/claude-2026-09-28-2026-09-28-7fc35a6b|Claude updates — 2026-09-28]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -88,7 +90,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

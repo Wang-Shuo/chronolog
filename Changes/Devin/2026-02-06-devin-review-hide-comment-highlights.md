@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 95c5ee21a5f56851f87686ff586302ee78e49e762615744a17d25214c3e32c44
+machine_hash: 7d8a7b41bb593b23ee9e9af602687dfe7a8796d4a59061824bf71214fa9dd849
 product: devin
 product_name: Devin
 record:
@@ -63,6 +63,8 @@ type: change
 # Devin Review: Hide Comment Highlights
 
 **Devin** · 2026-02-06 · [[Themes/editor-experience|Editor Experience]] · Launch · [Official source](https://docs.devin.ai/release-notes/2026) · from [[Releases/Devin/devin-2026-02-06-2026-02-06-b4b1f73a|Devin updates — 2026-02-06]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -78,7 +80,7 @@ type: change
 - [[Changes/Devin/2026-02-06-devin-review-auto-review-settings|Devin Review: Auto-Review Settings]] · Reliability and Performance
 - [[Changes/Devin/2026-02-06-schedule-from-the-input-box|Schedule from the Input Box]] · Automation and Scheduling
 - [[Changes/Devin/2026-02-06-various-bug-fixes-and-performance-improvements-across-the-platform|Various bug fixes and performance improvements across the platform]] · Reliability and Performance
-- [[Changes/Devin/2026-02-06-enterprise-organization-selection|Enterprise Organization Selection]] · Enterprise and Administration
+- [[Changes/Devin/2026-02-06-enterprise-organization-selection|Enterprise Organization Selection]] · Interface Experience
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
@@ -91,7 +93,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

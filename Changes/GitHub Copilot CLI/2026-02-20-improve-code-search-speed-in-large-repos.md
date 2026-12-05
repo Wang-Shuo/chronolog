@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 4107d0ed5a3c0c7e14bd6582b39b7a74e015f08b8b265063b686de430b14f5d8
+machine_hash: b8a99a83efbba31dfecb08df0c93666007b1f4b5aadc0984a5c70925e31ebab2
 product: github-copilot-cli
 product_name: GitHub Copilot CLI
 record:
@@ -57,6 +57,8 @@ type: change
 # Improve code search speed in large repos
 
 **GitHub Copilot CLI** · 2026-02-20 · [[Themes/reliability-performance|Reliability and Performance]] · [Official source](https://github.com/github/copilot-cli/releases/tag/v0.0.413) · from [[Releases/GitHub Copilot CLI/github-copilot-cli-2026-02-20-v0-0-413-github-288918542-5fe1e9b1|0.0.413]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -79,13 +81,13 @@ type: change
 ## Nearby in Reliability and Performance
 
 - Earlier: 2026-02-20 · Devin · [[Changes/Devin/2026-02-20-various-bug-fixes-and-performance-improvements-across-the-platform|Various bug fixes and performance improvements across the platform]]
-- Later: 2026-02-21 · Ollama · [[Changes/Ollama/2026-02-21-improved-tokenizer-performance|Improved tokenizer performance]]
+- Later: 2026-02-20 · OpenCode · [[Changes/OpenCode/2026-02-20-core-remove-user-agent-header-assertion-from-llm-test-to-fix-failing-test|Core Remove User-Agent header assertion from LLM test to fix failing test]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

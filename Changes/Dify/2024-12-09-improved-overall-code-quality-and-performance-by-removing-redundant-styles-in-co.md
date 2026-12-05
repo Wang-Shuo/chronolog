@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 133cd0b0d7004526abc1732179ea92b7cf8010965309149020a41f3c181f2238
+machine_hash: 75f10862beeae17afe83f0072aabda364d5846a230fafb99ff0b66d0390e11f7
 product: dify
 product_name: Dify
 record:
@@ -60,6 +60,8 @@ type: change
 # Improved overall code quality and performance by removing redundant styles…
 
 **Dify** · 2024-12-09 · [[Themes/reliability-performance|Reliability and Performance]] · [Official source](https://github.com/langgenius/dify/releases/tag/0.13.2) · from [[Releases/Dify/dify-2024-12-09-0-13-2-github-189680293-b531c555|v0.13.2]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -83,13 +85,13 @@ type: change
 ## Nearby in Reliability and Performance
 
 - Earlier: 2024-12-07 · Runway · [[Changes/Runway/2024-12-07-control-handheld-shake-and-speed-in-your-generations-using-the-edit-video-featur|Handheld camera shake in Gen-3 Alpha and Gen-3 Alpha Turbo]]
-- Later: 2024-12-11 · Ollama · [[Changes/Ollama/2024-12-11-improved-memory-estimation-when-scheduling-models|Improved memory estimation when scheduling models]]
+- Later: 2024-12-10 · Descript · [[Changes/Descript/2024-12-10-new-desktop-experience|New Desktop experience]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

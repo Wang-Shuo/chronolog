@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: change
-machine_hash: fd575b9a283d743269ad0dea29c779c156e772709447fb9b885c2b7b82eb28f4
+machine_hash: 910887d7f4938d4f292a2eb2253bd887da1d159f833b68f7e6349c3aea331319
 product: cline
 product_name: Cline
 record:
@@ -62,6 +62,8 @@ type: change
 # Implement sliding window context management to keep tasks going past 200k tokens
 
 **Cline** · 2024-08-26 · [[Themes/context-window|Context Window]] · [Official source](https://github.com/cline/cline/releases/tag/v1.4.0) · from [[Releases/Cline/cline-2024-08-26-v1-4-0-github-171881713-4922216c|v1.4.0 (Preview)]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,7 +88,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 0961de97346ddce9d89c6065d14fff7a5d8302153905d1431439b5e1f232633c
+machine_hash: ee40e50c073c3aa399df42dcc6b491001516ddcf9b5dd4266a4b10a481f64e1f
 product: midjourney
 product_name: Midjourney
 record:
@@ -74,6 +74,8 @@ type: change
 # What's new in V7 vs V6.1?
 
 **Midjourney** · 2025-06-17 · [[Themes/model-support|Model Support]] · Launch · [Official source](https://updates.midjourney.com/v7-is-now-the-default-model/) · from [[Releases/Midjourney/midjourney-2025-06-17-https-updates-midjourney-com-v7-is-now-the-default-model-0e85202c|V7 is now the default model!]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -96,7 +98,6 @@ type: change
 ## Also in this release
 
 - [[Changes/Midjourney/2025-06-17-after-months-of-testing-v7-and-the-release-of-omni-reference-and-the-recent-upda|After months of testing V7 and the release of Omni-reference and the recent update…]] · Model Support
-- [[Changes/Midjourney/2025-06-17-if-you-wanna-switch-back-to-v6-1-go-under-the-web-settings-on-your-prompt-bar-or|If you wanna switch back to V6.1 go under the web settings on your prompt bar…]] · Interface Experience
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
@@ -109,7 +110,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

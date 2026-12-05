@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 6c8b29023f8006c6c5938784d0e903909664947bb375c38a21f6d2ca720d9698
+machine_hash: e682470de8a7f35ac6bf868ecedc085903aa69931d849a35989cb5235311bcde
 product: gemini-cli
 product_name: Gemini CLI
 record:
@@ -73,6 +73,8 @@ type: change
 # 6 Safety and Privacy changes in v0.39.0
 
 **Gemini CLI** · 2026-04-23 · [[Themes/safety-privacy|Safety and Privacy]] · Digest · [Official source](https://github.com/google-gemini/gemini-cli/releases/tag/v0.39.0) · from [[Releases/Gemini CLI/gemini-cli-2026-04-23-v0-39-0-github-312542426-bb57739c|Release v0.39.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -102,7 +104,7 @@ Source: https://github.com/google-gemini/gemini-cli/releases/tag/v0.39.0
 - [[Changes/Gemini CLI/2026-04-23-2-model-support-changes-in-v0-39-0|2 Model Support changes in v0.39.0]] · Model Support
 - [[Changes/Gemini CLI/2026-04-23-2-reliability-and-performance-changes-in-v0-39-0|2 Reliability and Performance changes in v0.39.0]] · Reliability and Performance
 - [[Changes/Gemini CLI/2026-04-23-4-apps-and-integrations-changes-in-v0-39-0|4 Apps and Integrations changes in v0.39.0]] · Apps and Integrations
-- [[Changes/Gemini CLI/2026-04-23-use-macos-latest-large-runner-where-applicable-by-scidomino-in-https-github-com|use macos-latest-large runner where applicable]] · Mobile and Desktop
+- [[Changes/Gemini CLI/2026-04-23-use-macos-latest-large-runner-where-applicable-by-scidomino-in-https-github-com|use macos-latest-large runner where applicable]] · Developer Workflow
 - [[Changes/Gemini CLI/2026-04-23-docs-correct-documentation-for-enforced-authentication-type-by-cocosheng-g-in-ht|docs: correct documentation for enforced authentication type]] · Account and Access
 - [[Changes/Gemini CLI/2026-04-23-4-memory-and-personalization-changes-in-v0-39-0|4 Memory and Personalization changes in v0.39.0]] · Memory and Personalization
 - [[Changes/Gemini CLI/2026-04-23-stop-showing-scrollbar-unless-we-are-in-terminalbuffer-mode-by-jacob314-in-https|Stop showing scrollbar unless we are in terminalBuffer mode]] · Interface Experience
@@ -120,7 +122,7 @@ Source: https://github.com/google-gemini/gemini-cli/releases/tag/v0.39.0
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

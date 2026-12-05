@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: dcf9f1e7adce523fcf5c0c2d4c70d5f1c96dad9a2e3f908933cea079c4cca036
+machine_hash: 37971424e7fd39a31f7176ade2a9f13c5341b46462b0f3412e7e78c71081a792
 product: opencode
 product_name: OpenCode
 record:
@@ -59,6 +59,8 @@ type: change
 # Terminal Restore direct OSC52 support
 
 **OpenCode** · 2026-02-04 · [[Themes/developer-workflow|Developer Workflow]] · [Official source](https://opencode.ai/changelog/v1.1.51) · from [[Releases/OpenCode/opencode-2026-02-04-v1-1-51-372aa0a3|v1.1.51]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -72,7 +74,6 @@ type: change
 
 - [[Changes/OpenCode/2026-02-04-desktop-tighten-up-session-padding-top-for-mobile|Desktop Tighten up session padding-top for mobile]] · Mobile and Desktop
 - [[Changes/OpenCode/2026-02-04-core-prioritize-opencode-config-dir-for-agents-md|Core Prioritize OPENCODE_CONFIG_DIR for AGENTS.md]] · Agent Mode
-- [[Changes/OpenCode/2026-02-04-document-the-built-in-agents|Document the built-in agents]] · Agent Mode
 - [[Changes/OpenCode/2026-02-04-core-prevent-double-prefixing-of-bedrock-cross-region-inference-models|Core Prevent double-prefixing of Bedrock cross-region inference models]] · Model Support
 - [[Changes/OpenCode/2026-02-04-core-revert-change-that-caused-headers-to-be-double-merged-if-provider-was-authe|Core Revert change that caused headers to be double merged if provider…]] · Other changes
 <!-- chronolog:end -->
@@ -87,7 +88,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
+- Earliest classified record in the tracked set (unreviewed): 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

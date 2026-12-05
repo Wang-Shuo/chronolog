@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 0fc8048143761ab621b2187354b373234ed4f81de865770c9ff3dd3147d7d033
+machine_hash: a11790e5a57ed480ed8b1a48f197f6e58ebd8fe05a49456ce78d2f36d943f25d
 product: microsoft-365-copilot
 product_name: Microsoft 365 Copilot
 record:
@@ -42,8 +42,7 @@ record:
   title: Generate PowerPoint grounded on a Copilot page [Web] (Microsoft Loop)
   type: change
 related_changes:
-- '[[Changes/Gamma/2025-09-16-creating-presentations-used-to-mean-staring-at-blank-pages-fighting-with-layouts|Creating
-  presentations used to mean staring at blank pages, fighting with layouts…]]'
+- '[[Changes/Lovable/2025-10-06-turn-your-files-into-apps|Turn your files into apps]]'
 - '[[Changes/Manus/2025-12-04-google-s-nano-banana-pro-is-now-integrated-into-manus-slides-look-for-the-icon-t|Nano
   Banana Pro Now in Slides]]'
 - '[[Changes/Synthesia/2026-01-23-introducing-updated-powerpoint-to-video-turn-static-slides-into-narrated-videos|Introducing
@@ -59,6 +58,8 @@ type: change
 # Generate PowerPoint grounded on a Copilot page [Web] (Microsoft Loop)
 
 **Microsoft 365 Copilot** · 2026-01-27 · [[Themes/presentation-creation|Presentation Creation]] · Launch · [Official source](https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes#january-27-2026) · from [[Releases/Microsoft 365 Copilot/microsoft-365-copilot-2026-01-27-2026-01-27-d9e1a54f|Microsoft 365 Copilot updates — 2026-01-27]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -91,7 +92,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2021-07-09 · Synthesia · [[Changes/Synthesia/2021-07-09-you-can-now-import-powerpoint-presentations-and-turn-them-into-engaging-videos|Import PowerPoint presentations]]
+- Earliest classified record in the tracked set (unreviewed): 2021-07-09 · Synthesia · [[Changes/Synthesia/2021-07-09-you-can-now-import-powerpoint-presentations-and-turn-them-into-engaging-videos|Import PowerPoint presentations]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

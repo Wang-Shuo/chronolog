@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: change
-machine_hash: 90de0fabca604784ec70164491ba803e1425abc860dc62576c2fca64f67a02a3
+machine_hash: bea3f8ee22a6703072c65aa690ac139dd1642124d9d7f1cc8327777f8f4f7eaa
 product: replit
 product_name: Replit
 record:
@@ -47,8 +47,8 @@ record:
   title: Improved international character support in screenshots
   type: change
 related_changes:
-- '[[Changes/AnythingLLM/2025-02-18-2-agent-mode-changes-in-v1-7-4|2 Agent Mode changes
-  in v1.7.4]]'
+- '[[Changes/Cursor/2025-02-19-ui-refresh-phase-one-of-a-fresh-coat-of-paint-with-new-default-cursor-themes-des|UI
+  refresh: Phase one of a fresh coat of paint with new default Cursor themes…]]'
 - '[[Changes/Cursor/2025-02-19-agent-is-ready-agent-is-now-the-default-mode-bringing-a-more-powerful-and-unifie|Agent
   is ready: Agent is now the default mode, bringing a more powerful and unified…]]'
 - '[[Changes/Cursor/2025-02-19-agent-tool-limit-upon-reaching-the-25-tool-call-limit-you-can-press-continue-to|Agent
@@ -64,6 +64,8 @@ type: change
 # Improved international character support in screenshots
 
 **Replit** · 2025-02-21 · [[Themes/agent-mode|Agent Mode]] · [Official source](https://docs.replit.com/updates/2025/02/21/changelog) · from [[Releases/Replit/replit-2025-02-21-2025-02-21-052e1226|Replit updates — 2025-02-21]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -92,7 +94,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

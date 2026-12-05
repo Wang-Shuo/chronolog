@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: pricing
-machine_hash: ce3861ffb31cad1661349e9dd686df4299f2325ff385c20de03ba1452c0332c2
+machine_hash: 1d58aa33e9528b9a95896360803375970de79fe4e3a2e82ffc5f4139453da5bf
 product: openhands
 product_name: OpenHands
 record:
@@ -69,6 +69,8 @@ type: change
 # test: strengthen LLM subscription normalization
 
 **OpenHands** · 2026-09-16 · [[Themes/pricing-model|Pricing Model]] · Pricing · [Official source](https://github.com/OpenHands/OpenHands/releases/tag/v1.19.0) · from [[Releases/OpenHands/openhands-2026-09-16-v1-19-0-github-390206611-a05af427|v1.19.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -104,7 +106,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: change
-machine_hash: d727bde9a4f399d2268ac49d950eff9db856a7ccf8069561506f3fa91280a4a4
+machine_hash: 2e00274c4792672f38529995e5b041f5191972ad4a6f0f0b0e5f41b7fc431ecd
 product: anythingllm
 product_name: AnythingLLM
 record:
@@ -58,6 +58,8 @@ type: change
 # Improve Japanese translation to maintain @agent
 
 **AnythingLLM** · 2025-05-06 · [[Themes/agent-mode|Agent Mode]] · [Official source](https://github.com/Mintplex-Labs/anything-llm/releases/tag/v1.8.1) · from [[Releases/AnythingLLM/anythingllm-2025-05-06-v1-8-1-github-216829085-b7a4214a|AnythingLLM v1.8.1]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,7 +89,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

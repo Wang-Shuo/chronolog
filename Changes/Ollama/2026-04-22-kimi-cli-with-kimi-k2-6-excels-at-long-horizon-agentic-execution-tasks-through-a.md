@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: change
-machine_hash: 708236b49a1d32c0f71479f261b8e3513fb4c78026f816120b3e606a81357a0a
+machine_hash: 30b6eb6ae1581e956701664985dca9f86cbc0ad60e1a7cdb52cf1f0309e347a4
 product: ollama
 product_name: Ollama
 record:
@@ -61,6 +61,8 @@ type: change
 # Kimi CLI with Kimi K2.6 excels at long horizon agentic execution tasks through…
 
 **Ollama** · 2026-04-22 · [[Themes/agent-mode|Agent Mode]] · [Official source](https://github.com/ollama/ollama/releases/tag/v0.21.1) · from [[Releases/Ollama/ollama-2026-04-22-v0-21-1-github-311489814-9e26ae27|v0.21.1]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -90,7 +92,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

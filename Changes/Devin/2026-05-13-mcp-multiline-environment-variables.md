@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: d0115f7600bada9fa858e1db8ac9f5d38e28b9b06125577a891f7ad6d1a2802f
+machine_hash: b653eb42c6be70428ef0853b0814b320a0587105957337d92e5bdde3692e27e8
 product: devin
 product_name: Devin
 record:
@@ -63,6 +63,8 @@ type: change
 # MCP Multiline Environment Variables
 
 **Devin** · 2026-05-13 · [[Themes/apps-integrations|Apps and Integrations]] · Launch · [Official source](https://docs.devin.ai/release-notes/2026) · from [[Releases/Devin/devin-2026-05-13-2026-05-13-1809b47f|Devin updates — 2026-05-13]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -81,20 +83,20 @@ type: change
 - [[Changes/Devin/2026-05-13-rename-context-to-skills-rules|Rename Context to Skills & Rules]] · Context Window
 - [[Changes/Devin/2026-05-13-devin-review-mobile-improvements|Devin Review Mobile Improvements]] · Mobile and Desktop
 - [[Changes/Devin/2026-05-13-sub-devin-sidebar-improvements|Sub-Devin Sidebar Improvements]] · Interface Experience
-- [[Changes/Devin/2026-05-13-share-session-on-mobile|Share Session on Mobile]] · Mobile and Desktop
+- [[Changes/Devin/2026-05-13-share-session-on-mobile|Share Session on Mobile]] · Interface Experience
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Apps and Integrations
 
 - Earlier: 2026-05-13 · Cursor · [[Changes/Cursor/2026-05-13-improved-mcp-auth-token-lifecycle-handling|Improved MCP auth token lifecycle handling]]
-- Later: 2026-05-13 · ElevenLabs · [[Changes/ElevenLabs/2026-05-13-sdk-releases|SDK Releases]]
+- Later: 2026-05-13 · HeyGen · [[Changes/HeyGen/2026-05-13-getting-started-is-easy-go-to-codex-click-on-plugins-type-in-heygen-and-click-ad|Getting started is easy]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

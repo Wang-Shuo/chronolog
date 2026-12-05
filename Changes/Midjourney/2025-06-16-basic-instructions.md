@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 91f984dd63086703780d6e2e8e8d9c2a0328857e75a63dbe8f5f6f4e354a5fed
+machine_hash: 20ecc2c77764199a9064b5e626bc42ba6950ccdfb9dddfa8d0c1209dd2b2b23d
 product: midjourney
 product_name: Midjourney
 record:
@@ -64,6 +64,8 @@ type: change
 # Basic Instructions
 
 **Midjourney** · 2025-06-16 · [[Themes/interface-experience|Interface Experience]] · Launch · [Official source](https://updates.midjourney.com/style-references-for-v7/) · from [[Releases/Midjourney/midjourney-2025-06-16-https-updates-midjourney-com-style-references-for-v7-6244cc70|Style references for V7]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -80,13 +82,13 @@ type: change
 ## Nearby in Interface Experience
 
 - Earlier: 2025-06-16 · Dify · [[Changes/Dify/2025-06-16-conversation-panel-optimization-we-ve-fine-tuned-the-width-adjustment-logic-for|Conversation Panel Optimization]]
-- Later: 2025-06-17 · Midjourney · [[Changes/Midjourney/2025-06-17-if-you-wanna-switch-back-to-v6-1-go-under-the-web-settings-on-your-prompt-bar-or|If you wanna switch back to V6.1 go under the web settings on your prompt bar…]]
+- Later: 2025-06-17 · Raycast · [[Changes/Raycast/2025-06-17-notes-added-keyboard-shortcut-for-creating-a-link-l|Notes: Added keyboard shortcut for creating a link ⌘L]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

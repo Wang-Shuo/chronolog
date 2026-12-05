@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: cfd45a83f193da8a02438dee8fe3b28ed615c50bfb6fecd69e69ad8af200c41a
+machine_hash: 450859caba9d0ba0e39529a139bde04c2b3d88addfc507d88425cc7bb1e95fcb
 product: notion
 product_name: Notion
 record:
@@ -72,6 +72,8 @@ type: change
 # Widgets & shortcuts for Android 🤖
 
 **Notion** · 2021-03-23 · [[Themes/mobile-desktop|Mobile and Desktop]] · Launch · [Official source](https://www.notion.com/releases/2021-03-23) · from [[Releases/Notion/notion-2021-03-23-https-www-notion-com-releases-2021-03-23-fc3387c0|Android widget 📱]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -103,7 +105,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

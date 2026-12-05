@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 5a813761147add489316641bab8602241aadc8a9a37eaed615d42c0122e1d505
+machine_hash: 5a84e0a9f3d09b9e43918eb55680176348037159b33cabe39c937394abde87c6
 product: lm-studio
 product_name: LM Studio
 record:
@@ -41,10 +41,10 @@ record:
   title: Chat to PDF export updated to include styled markdown
   type: change
 related_changes:
+- '[[Changes/GitHub Copilot CLI/2026-06-23-preserve-open-canvas-instances-across-reconnects-and-restarts|Preserve
+  open canvas instances across reconnects and restarts]]'
 - '[[Changes/Dify/2026-06-25-6-files-and-data-changes-in-1-15-0|6 Files and Data changes
   in 1.15.0]]'
-- '[[Changes/Ollama/2026-06-25-docs-document-max-think-level-by-parthsareen-in-https-github-com-ollama-ollama-p|docs:
-  document max think level]]'
 - '[[Changes/ChatGPT/2026-06-26-the-personal-finance-experience-in-chatgpt-is-rolling-out-to-plus-users-in-the-u|Personal
   finance in ChatGPT expands to Plus users and Android]]'
 source_release: '[[Releases/LM Studio/lm-studio-2026-06-26-0-4-17-019e1fa2|lm-studio-2026-06-26-0-4-17-019e1fa2]]'
@@ -58,6 +58,8 @@ type: change
 # Chat to PDF export updated to include styled markdown
 
 **LM Studio** · 2026-06-26 · [[Themes/file-data|Files and Data]] · [Official source](https://lmstudio.ai/changelog/lmstudio/lmstudio-v0.4.17) · from [[Releases/LM Studio/lm-studio-2026-06-26-0-4-17-019e1fa2|LM Studio 0.4.17]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -84,7 +86,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-in-document-export-there-s-a-field-where-the-user-can-add-the-number-of-seconds|Timecode offset]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-in-document-export-there-s-a-field-where-the-user-can-add-the-number-of-seconds|Timecode offset]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 19fab5bc64e0f6e28f1a4a14c86c65c9680b3dd7de4097e3435a649e30aabccf
+machine_hash: bbddef846e58917b3409c5c0fa24a1528235def3735b01c1999b81fbb4094cbc
 product: v0
 product_name: v0
 record:
@@ -59,6 +59,8 @@ type: change
 # Added sign-in dialog on public chats for logged-out users
 
 **v0** · 2026-03-04 · [[Themes/account-access|Account and Access]] · [Official source](https://v0.app/changelog#2026-03-04) · from [[Releases/v0/v0-2026-03-04-2026-03-04-a91c7249|Bug fixes and improvements for Mar 4th]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,7 +88,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

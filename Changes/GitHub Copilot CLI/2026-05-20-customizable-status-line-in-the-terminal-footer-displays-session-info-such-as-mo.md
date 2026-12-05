@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 1793e8c44384a7df382369851b545c56c9e39f77106e7e4ed06423ddb819f589
+machine_hash: 4e3344e65984bd1678157f9a501481313b4aa5ee1562839cf00d53578acd1dc7
 product: github-copilot-cli
 product_name: GitHub Copilot CLI
 record:
@@ -65,10 +65,10 @@ record:
     as model…
   type: change
 related_changes:
+- '[[Changes/Claude Code/2026-05-19-improved-the-read-tool-to-return-a-truncated-first-page-with-a-partial-view-noti|Improved
+  the Read tool to return a truncated first page with a "PARTIAL view" notice…]]'
 - '[[Changes/Claude Code/2026-05-19-the-post-survey-follow-up-hint-now-appears-after-every-non-dismiss-survey-respon|The
   post-survey follow-up hint now appears after every non-dismiss survey response…]]'
-- '[[Changes/GitHub Copilot CLI/2026-05-19-document-attachment-paths-are-included-in-context-so-the-agent-can-reference-pas|Document
-  attachment paths are included in context so the agent can reference pasted…]]'
 - '[[Changes/Microsoft 365 Copilot/2026-05-19-implicit-grounding-in-outlook-microsoft-365-copilot-chat-windows-web-microsoft-3|Implicit
   Grounding in Outlook Microsoft 365 Copilot Chat Windows…]]'
 source_release: '[[Releases/GitHub Copilot CLI/github-copilot-cli-2026-05-20-v1-0-51-github-326293635-21098fc1|github-copilot-cli-2026-05-20-v1-0-51-github-326293635-21098fc1]]'
@@ -83,6 +83,8 @@ type: change
 # Customizable status line in the terminal footer displays session info such as model…
 
 **GitHub Copilot CLI** · 2026-05-20 · [[Themes/context-window|Context Window]] · [Official source](https://github.com/github/copilot-cli/releases/tag/v1.0.51) · from [[Releases/GitHub Copilot CLI/github-copilot-cli-2026-05-20-v1-0-51-github-326293635-21098fc1|1.0.51]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -117,7 +119,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

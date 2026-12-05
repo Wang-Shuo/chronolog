@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 5b1563f4c1c6189dd5209bc47bc287f978f1fa8e24a2ce215749823a5474c377
+machine_hash: 16f1c6c640cdcee28a59d494964a3d991c6e466d91b27819da44ec0a29970e03
 product: open-webui
 product_name: Open WebUI
 record:
@@ -55,6 +55,12 @@ record:
     - automations
     score: 50
     theme: automation-scheduling
+  theme_review:
+    rationale: Automations gain access to memory tools according to user settings.
+    reviewed_on: '2026-11-10'
+    reviewer: Codex · archived-evidence semantic review
+    source_sha256: bc59c3bee7a4d26fb05f59ed4edc69b1c8d2b2c989cae39cfe6d57e801fe231b
+    theme: memory
   title: "\U0001F9E0 **Memory in automations.** Automations now get the memory tools
     when the user has…"
   type: change
@@ -76,6 +82,8 @@ type: change
 # 🧠 **Memory in automations.** Automations now get the memory tools when the user has…
 
 **Open WebUI** · 2026-10-14 · [[Themes/memory|Memory and Personalization]] · [Official source](https://github.com/open-webui/open-webui/releases/tag/v0.12.1) · from [[Releases/Open WebUI/open-webui-2026-10-14-v0-12-1-github-412917560-ae297772|v0.12.1]]
+
+Theme classification reviewed: 2026-11-10 · Codex · archived-evidence semantic review. This is not a capability launch-date review.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -114,7 +122,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-20 · ChatGPT · [[Changes/ChatGPT/2023-07-20-we-re-starting-to-roll-out-custom-instructions-giving-you-more-control-over-chat-37833c|Custom instructions are rolling out in beta]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-20 · ChatGPT · [[Changes/ChatGPT/2023-07-20-we-re-starting-to-roll-out-custom-instructions-giving-you-more-control-over-chat-37833c|Custom instructions are rolling out in beta]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

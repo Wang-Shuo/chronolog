@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: aa96ccfe35ff3fd2106a78f070905279e56d578a6a2b14918e1ae18b2da33ae2
+machine_hash: ebc29b363030731fc4be19a1b684bd414310da8199a89b654ae75e55138bd5e3
 product: raycast
 product_name: Raycast
 record:
@@ -69,6 +69,8 @@ type: change
 # Introducing Hyperkey: it turns a single key into a powerful shortcut modifier…
 
 **Raycast** · 2026-04-15 · [[Themes/interface-experience|Interface Experience]] · Launch · [Official source](https://www.raycast.com/changelog/windows/0-54) · from [[Releases/Raycast/raycast-2026-04-15-windows-0-54-6cd422a4|Raycast windows 0.54]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -91,13 +93,13 @@ type: change
 ## Nearby in Interface Experience
 
 - Earlier: 2026-04-15 · GitHub Copilot CLI · [[Changes/GitHub Copilot CLI/2026-04-15-status-bar-shows-files-and-issues-hints-while-typing-and-help-hint-when-the-slas|Status bar shows @files and ♯issues hints while typing, and /help hint…]]
-- Later: 2026-04-16 · Claude Code · [[Changes/Claude Code/2026-04-16-3-interface-experience-changes-in-v2-1-111|3 Interface Experience changes in v2.1.111]]
+- Later: 2026-04-15 · Superwhisper · [[Changes/Superwhisper/2026-04-15-tweaks-to-model-library-filtering-interface|Tweaks to model library filtering interface]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

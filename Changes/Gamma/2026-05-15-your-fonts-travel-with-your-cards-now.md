@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 08b64bf873c607cf52cbf92eae6f2f60a3589cc3e70b7db1f4f2895565731180
+machine_hash: d67bf84807b6b37d85523121c4e5ae16d45212f0c62d13e248d8248a50e4ae9e
 product: gamma
 product_name: Gamma
 record:
@@ -42,10 +42,10 @@ record:
   title: Your fonts travel with your cards now
   type: change
 related_changes:
+- '[[Changes/OpenCode/2026-03-12-core-adjust-skill-presentation-to-reduce-token-usage|Core
+  Adjust skill presentation to reduce token usage]]'
 - '[[Changes/Notion/2026-03-26-finally-a-proper-presentation-mode|Finally, a proper
   presentation mode!]]'
-- '[[Changes/AnythingLLM/2026-04-02-we-have-added-a-new-built-in-agent-for-document-generation-https-docs-anythingll|AnythingLLM
-  adds a new built-in agent for Document…]]'
 - '[[Changes/HeyGen/2026-04-02-multi-character-support|Multi-character support]]'
 source_release: '[[Releases/Gamma/gamma-2026-05-15-6a07a2d3b4c145e648b34b1b-8b82c948|gamma-2026-05-15-6a07a2d3b4c145e648b34b1b-8b82c948]]'
 source_type: gamma_changelog
@@ -58,6 +58,8 @@ type: change
 # Your fonts travel with your cards now
 
 **Gamma** · 2026-05-15 · [[Themes/presentation-creation|Presentation Creation]] · Launch · [Official source](https://ideas.gamma.app/changelog/whats-new-in-gamma-may-15) · from [[Releases/Gamma/gamma-2026-05-15-6a07a2d3b4c145e648b34b1b-8b82c948|What's New in Gamma  /  May 15]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -84,7 +86,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2021-07-09 · Synthesia · [[Changes/Synthesia/2021-07-09-you-can-now-import-powerpoint-presentations-and-turn-them-into-engaging-videos|Import PowerPoint presentations]]
+- Earliest classified record in the tracked set (unreviewed): 2021-07-09 · Synthesia · [[Changes/Synthesia/2021-07-09-you-can-now-import-powerpoint-presentations-and-turn-them-into-engaging-videos|Import PowerPoint presentations]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

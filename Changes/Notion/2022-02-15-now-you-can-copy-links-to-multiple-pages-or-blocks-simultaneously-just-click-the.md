@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 483f617c9f7bc8fc194034e67285cf85f0136527d12b3c6412dddcff7256c0b7
+machine_hash: 9d064914984c81c67984734bb431f72d609b05278cbc6bdc8acc310a32edfde5
 product: notion
 product_name: Notion
 record:
@@ -42,6 +42,12 @@ record:
   theme: interface-experience
   theme_matches: []
   theme_resolution: manual-semantic-rule-v1
+  theme_review:
+    rationale: Batch copying page/block links changes an interface action.
+    reviewed_on: '2026-11-10'
+    reviewer: Codex · archived-evidence semantic review
+    source_sha256: a1916e129ad3c3b54ecd1ca5c507c0887e8ecc7836d38a2aa4a8d5050d1905ef
+    theme: interface-experience
   title: Now you can copy links to multiple pages or blocks simultaneously
   type: change
 related_changes:
@@ -62,6 +68,8 @@ type: change
 # Now you can copy links to multiple pages or blocks simultaneously
 
 **Notion** · 2022-02-15 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://www.notion.com/releases/2022-02-15) · from [[Releases/Notion/notion-2022-02-15-https-www-notion-com-releases-2022-02-15-c99cf41f|Notion in French 🇫🇷🎊]]
+
+Theme classification reviewed: 2026-11-10 · Codex · archived-evidence semantic review. This is not a capability launch-date review.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,7 +94,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

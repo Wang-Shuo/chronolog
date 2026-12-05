@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 97e38d668968fa5bb5758368ce51a0f67db988c9ccc9b728d6bd43e33f5d49fa
+machine_hash: f994628c67b91a6909c782c1ad8475a66358e9ce7ce1333bb1392f67ccbc1105
 product: google-antigravity
 product_name: Google Antigravity
 record:
@@ -57,6 +57,8 @@ type: change
 # Performance Improvements
 
 **Google Antigravity** · 2026-01-24 · [[Themes/reliability-performance|Reliability and Performance]] · Launch · [Official source](https://antigravity.google/releases?tab=ide&version=1.15.8) · from [[Releases/Google Antigravity/google-antigravity-2026-01-24-rel-ide-1-15-8-8da901a6|IDE v1.15.8 — Performance Improvements]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -79,7 +81,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

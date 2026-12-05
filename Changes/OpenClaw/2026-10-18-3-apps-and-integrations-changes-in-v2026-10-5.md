@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 0064d6859e0a029d9e6275960aee00f5d7449621ce7cdbdc1abe24095ecd7637
+machine_hash: d66c31e5c03731339e338b80ada0482af3cd4bb2446cb13b6f52898ecb35dff0
 product: openclaw
 product_name: OpenClaw
 record:
@@ -68,6 +68,8 @@ type: change
 # 3 Apps and Integrations changes in v2026.10.5
 
 **OpenClaw** · 2026-10-18 · [[Themes/apps-integrations|Apps and Integrations]] · Digest · [Official source](https://docs.openclaw.ai/releases/2026.10.5) · from [[Releases/OpenClaw/openclaw-2026-10-18-v2026-10-5-fdda4c73|v2026.10.5]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -105,7 +107,7 @@ Source: https://docs.openclaw.ai/releases/2026.10.5
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

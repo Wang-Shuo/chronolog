@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: change
-machine_hash: 0f2ac4751e8af24625c89f4b1980ed844f4a679a150a4259621244710b8c19e1
+machine_hash: adb0edd583074b895605dfc9bf28976109acccb24770d63bceb66c72fd9f3969
 product: heygen
 product_name: HeyGen
 record:
@@ -67,6 +67,8 @@ type: change
 # Video Agent now generates cinematic footage around your Digital Twin
 
 **HeyGen** · 2026-04-06 · [[Themes/video-generation|Video Generation]] · [Official source](https://heygen.noticeable.news/publications/seedance-2-0-inside-video-agent) · from [[Releases/HeyGen/heygen-2026-04-06-https-heygen-noticeable-news-publications-seedance-2-0-inside-vi-241443d3|Seedance 2.0 inside Video Agent]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -92,7 +94,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-10-21 · Descript · [[Changes/Descript/2020-10-21-descript-now-supports-additional-video-editing-features-to-help-you-create-profe|Descript now supports additional video editing features to help you create…]]
+- Earliest classified record in the tracked set (unreviewed): 2020-10-21 · Descript · [[Changes/Descript/2020-10-21-descript-now-supports-additional-video-editing-features-to-help-you-create-profe|Descript now supports additional video editing features to help you create…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

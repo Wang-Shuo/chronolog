@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: launch
-machine_hash: be504a961f06eef095c8792f36e6e0c0843cd251adaccec78f77341a0714571b
+machine_hash: 781e611b8ff3ba62a5f7ef66804a9b3aae57dd586f0352264d1383079458db5c
 product: elevenlabs
 product_name: ElevenLabs
 record:
@@ -111,8 +111,8 @@ record:
 related_changes:
 - '[[Changes/Claude Code/2026-02-20-2-agent-mode-changes-in-v2-1-50|2 Agent Mode changes
   in v2.1.50]]'
-- '[[Changes/OpenCode/2026-02-20-core-remove-user-agent-header-assertion-from-llm-test-to-fix-failing-test|Core
-  Remove User-Agent header assertion from LLM test to fix failing test]]'
+- '[[Changes/Devin/2026-02-20-devin-review-for-github-enterprise-server|Devin Review
+  for GitHub Enterprise Server]]'
 - '[[Changes/Replit/2026-02-20-production-deployment-logs-access|Production deployment
   logs access]]'
 source_release: '[[Releases/ElevenLabs/elevenlabs-2026-02-23-2026-02-23-19067983|elevenlabs-2026-02-23-2026-02-23-19067983]]'
@@ -126,6 +126,8 @@ type: change
 # ElevenAgents
 
 **ElevenLabs** · 2026-02-23 · [[Themes/agent-mode|Agent Mode]] · Launch · [Official source](https://elevenlabs.io/docs/changelog/2026/2/23) · from [[Releases/ElevenLabs/elevenlabs-2026-02-23-2026-02-23-19067983|ElevenLabs updates — 2026-02-23]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -189,13 +191,12 @@ type: change
 
 - [[Changes/ElevenLabs/2026-02-23-javascript-sdk|JavaScript SDK]] · Voice and Audio
 - [[Changes/ElevenLabs/2026-02-23-text-to-voice|Text to Voice]] · Voice and Audio
-- [[Changes/ElevenLabs/2026-02-23-sdk-releases|SDK Releases]] · Apps and Integrations
 - [[Changes/ElevenLabs/2026-02-23-workspaces|Workspaces]] · Safety and Privacy
 - [[Changes/ElevenLabs/2026-02-23-python-sdk|Python SDK]] · Apps and Integrations
 - [[Changes/ElevenLabs/2026-02-23-music|Music]] · Collaboration
 - [[Changes/ElevenLabs/2026-02-23-removed-endpoints|Removed Endpoints]] · Voice and Audio
 - [[Changes/ElevenLabs/2026-02-23-voices|Voices]] · Voice and Audio
-- [[Changes/ElevenLabs/2026-02-23-elevenagents-f6efef|ElevenAgents]] · Account and Access
+- [[Changes/ElevenLabs/2026-02-23-elevenagents-f6efef|ElevenAgents]] · Model Support
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
@@ -208,7 +209,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

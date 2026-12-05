@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 605a741e87929a5047258e61379103e674c69de87b64c7a45c3d6f2c852c92b1
+machine_hash: 78be7f268d38f8e24f4dbe4849d99bdeb42e3b33679f325b7dd4fae515a342dd
 product: superwhisper
 product_name: Superwhisper
 record:
@@ -68,6 +68,8 @@ type: change
 # All local Whisper models are now free on macOS, giving you high-quality voice…
 
 **Superwhisper** · 2026-08-26 · [[Themes/voice|Voice and Audio]] · [Official source](https://superwhisper.com/changelog?platform=macos) · from [[Releases/Superwhisper/superwhisper-2026-08-26-macos-2-18-2-4bee5319|Superwhisper macOS 2.18.2]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -93,7 +95,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

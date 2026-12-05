@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 19d2113574734c94e7666ca547a215af120014b843bdcf03ba2f11fe700a4584
+machine_hash: b0243f02aaafafa105e56046917488f528b4316f3d5eacd2ae61ab79506b16cf
 product: descript
 product_name: Descript
 record:
@@ -90,6 +90,8 @@ type: change
 # Why choose different models?
 
 **Descript** · 2025-09-29 · [[Themes/model-support|Model Support]] · Launch · [Official source](https://feedback.descript.com/changelog/introducing-model-selection-for-underlord-including-claude-sonnet-45) · from [[Releases/Descript/descript-2025-09-29-68dad02bf39f544f21d4c249-545b5aec|Introducing model selection for Underlord including Claude Sonnet 4.5]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -132,7 +134,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

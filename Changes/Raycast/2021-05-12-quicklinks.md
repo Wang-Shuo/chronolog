@@ -1,23 +1,23 @@
 ---
 card_id: raycast-2021-05-12-df656f
 date: '2021-05-12'
-description: 'Raycast · 2021-05-12 · Developer Workflow: You''re going to love this!
+description: 'Raycast · 2021-05-12 · Interface Experience: You''re going to love this!
   Everything you need to access quickly can be a Quicklink from now. Open frequently…'
 diffusion:
-  first_in_tracked: '[[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter
-    Colors]]'
+  first_in_tracked: '[[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed
+    Sidebar]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 974
+  lag_days: 759
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
-  theme: developer-workflow
+  theme: interface-experience
   tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 060167be31c0fa2042e994afac88799a5b40791c38f36a8ee0ac950032d3ab83
+machine_hash: 6a24ed081fe8a3ce234db0c264db41397ab0f8b59efc12499dc0467ca988a433
 product: raycast
 product_name: Raycast
 record:
@@ -48,29 +48,20 @@ record:
   slug: quicklinks
   source_release: raycast-2021-05-12-macos-v1-1-14-0-14b953e6
   source_type: raycast_changelog
-  theme: developer-workflow
-  theme_matches:
-  - matched_terms:
-    - terminal
-    score: 50
-    theme: developer-workflow
-  - matched_terms:
-    - ide
-    score: 50
-    theme: editor-experience
-  theme_resolution: manual-semantic-rule-v1
+  theme: interface-experience
+  theme_resolution: semantic-boundary-review-v1
   title: Quicklinks
   type: change
 related_changes:
-- '[[Changes/Notion/2021-03-10-improved-slash-command-support-for-japanese-keyboards|Improved
-  slash command support for Japanese keyboards]]'
-- '[[Changes/Raycast/2021-04-06-2-developer-workflow-changes-in-raycast-macos-v1-1-11-0|2
-  Developer Workflow changes in Raycast macos-v1 1.11.0]]'
-- '[[Changes/Raycast/2021-04-13-script-commands-add-refreshtime-parameter-for-inline-scripts-to-the-create-scrip|Script
-  Commands: Add refreshTime parameter for inline scripts…]]'
+- '[[Changes/Raycast/2021-04-28-root-search-added-ability-to-hide-individual-applications-in-preferences-extensi|Root
+  Search : Added ability to hide individual applications in Preferences…]]'
+- '[[Changes/Raycast/2021-04-28-file-search-added-y-as-a-secondary-keyboard-shortcut-to-toggle-quick-look|File
+  Search : Added ⌘ Y as a secondary keyboard shortcut to toggle Quick Look]]'
+- '[[Changes/Raycast/2021-05-12-hotkey-recorder-it-s-now-possible-to-use-hotkeys-previously-reported-as-used-by|Hotkey
+  Recorder : It''s now possible to use hotkeys previously reported as used…]]'
 source_release: '[[Releases/Raycast/raycast-2021-05-12-macos-v1-1-14-0-14b953e6|raycast-2021-05-12-macos-v1-1-14-0-14b953e6]]'
 source_type: raycast_changelog
-theme: developer-workflow
+theme: interface-experience
 title: Quicklinks
 type: change
 ---
@@ -78,7 +69,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # Quicklinks
 
-**Raycast** · 2021-05-12 · [[Themes/developer-workflow|Developer Workflow]] · Launch · [Official source](https://www.raycast.com/changelog/macos-v1/1-14-0) · from [[Releases/Raycast/raycast-2021-05-12-macos-v1-1-14-0-14b953e6|Raycast macos-v1 1.14.0]]
+**Raycast** · 2021-05-12 · [[Themes/interface-experience|Interface Experience]] · Launch · [Official source](https://www.raycast.com/changelog/macos-v1/1-14-0) · from [[Releases/Raycast/raycast-2021-05-12-macos-v1-1-14-0-14b953e6|Raycast macos-v1 1.14.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -98,16 +91,16 @@ type: change
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Developer Workflow
+## Nearby in Interface Experience
 
-- Earlier: 2021-04-13 · Raycast · [[Changes/Raycast/2021-04-13-script-commands-add-refreshtime-parameter-for-inline-scripts-to-the-create-scrip|Script Commands: Add refreshTime parameter for inline scripts…]]
-- Later: 2021-05-19 · Raycast · [[Changes/Raycast/2021-05-19-you-can-now-paste-any-link-into-the-raycast-search-bar-and-one-of-the-results-wi|Paste any link into the Raycast search bar and one of the results will…]]
+- Earlier: 2021-04-28 · Raycast · [[Changes/Raycast/2021-04-28-file-search-added-y-as-a-secondary-keyboard-shortcut-to-toggle-quick-look|File Search : Added ⌘ Y as a secondary keyboard shortcut to toggle Quick Look]]
+- Later: 2021-05-13 · Notion · [[Changes/Notion/2021-05-13-you-can-now-set-the-language-of-a-code-block-without-leaving-your-keyboard-by-us|You can now set the language of a code block without leaving your keyboard, by using…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

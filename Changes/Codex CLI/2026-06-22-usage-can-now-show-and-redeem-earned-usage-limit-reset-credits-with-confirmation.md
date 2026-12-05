@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: pricing
-machine_hash: 313aa2bab316f1fdd47112f60da0c9da96758ede2d7300d3b4f3b572c933b7d2
+machine_hash: e991c2f24e90bb932b340d265e97da7faf978dbea42d3cdd8a8ee936c9b08c39
 product: codex-cli
 product_name: Codex CLI
 record:
@@ -45,10 +45,10 @@ record:
   title: '`/usage` can now show and redeem earned usage-limit reset credits…'
   type: change
 related_changes:
-- '[[Changes/Lovable/2026-06-18-one-credit-balance-and-clearer-usage-insights|One
-  credit balance and clearer usage insights]]'
 - '[[Changes/Lovable/2026-06-18-ask-lovable-about-your-workspace-s-credit-usage|Ask
   Lovable about your workspace’s credit usage]]'
+- '[[Changes/Krea/2026-06-19-organizations-in-private-beta-for-enterprise|Organizations
+  in private beta for enterprise]]'
 - '[[Changes/Recraft/2026-06-20-we-ve-lowered-api-pricing-across-the-recraft-v4-1-model-family|Lower
   API pricing for Recraft V4.1 models]]'
 source_release: '[[Releases/Codex CLI/codex-cli-2026-06-22-rust-v0-142-0-github-343189954-a218ab4e|codex-cli-2026-06-22-rust-v0-142-0-github-343189954-a218ab4e]]'
@@ -62,6 +62,8 @@ type: change
 # `/usage` can now show and redeem earned usage-limit reset credits…
 
 **Codex CLI** · 2026-06-22 · [[Themes/pricing-model|Pricing Model]] · Pricing · [Official source](https://github.com/openai/codex/releases/tag/rust-v0.142.0) · from [[Releases/Codex CLI/codex-cli-2026-06-22-rust-v0-142-0-github-343189954-a218ab4e|0.142.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -102,7 +104,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

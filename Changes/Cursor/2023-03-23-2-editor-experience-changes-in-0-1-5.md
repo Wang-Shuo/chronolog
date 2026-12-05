@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 4e480e8b453104137158eb6ad753cc816cabaaacbd7f82393651a561036d4dc2
+machine_hash: 10e6e2bb970aaf2d7b55b5564d1311ac3b9cf81c9b7a3e91fdedf9868b97c495
 product: cursor
 product_name: Cursor
 record:
@@ -58,6 +58,8 @@ type: change
 # 2 Editor Experience changes in 0.1.5
 
 **Cursor** · 2023-03-23 · [[Themes/editor-experience|Editor Experience]] · Digest · [Official source](https://cursor.com/changelog/0-1-5) · from [[Releases/Cursor/cursor-2023-03-23-0-1-5-https-cursor-com-changelog-0-1-5-b6aefe25|v0.1.5 (2023-03-23)]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,7 +89,7 @@ Source: https://cursor.com/changelog/0-1-5
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

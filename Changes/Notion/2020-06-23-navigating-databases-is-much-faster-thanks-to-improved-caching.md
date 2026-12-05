@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: aa211af4e261ae92b61880a53f4f4546137b8e816afdce3cd296fb04e4adb488
+machine_hash: 0e86bcfe9b621badd9fc1df10b484bc9ce793a769d69222e14c1ae33e6350ece
 product: notion
 product_name: Notion
 record:
@@ -58,6 +58,8 @@ type: change
 # Navigating databases is much faster, thanks to improved caching
 
 **Notion** · 2020-06-23 · [[Themes/reliability-performance|Reliability and Performance]] · [Official source](https://www.notion.com/releases/2020-06-23) · from [[Releases/Notion/notion-2020-06-23-https-www-notion-com-releases-2020-06-23-ebb9e82f|Underline]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -84,7 +86,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

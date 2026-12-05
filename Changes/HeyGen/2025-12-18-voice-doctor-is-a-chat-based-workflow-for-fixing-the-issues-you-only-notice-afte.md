@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 6f1de07d83e2ae4c5cb03b9801e5d0d68273e35968905fb896f7bda4d8aaae64
+machine_hash: c6db79fe234fb4b4589556bc16ab9cb5080d48b712103d968d7c91fc057f0742
 product: heygen
 product_name: HeyGen
 record:
@@ -60,6 +60,8 @@ type: change
 # Introducing Voice Doctor
 
 **HeyGen** · 2025-12-18 · [[Themes/voice|Voice and Audio]] · Launch · [Official source](https://heygen.noticeable.news/publications/voice-doctor-1) · from [[Releases/HeyGen/heygen-2025-12-18-https-heygen-noticeable-news-publications-voice-doctor-1-b10fda8a|Introducing Voice Doctor]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -84,7 +86,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

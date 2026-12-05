@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 26954195ed06a0106743992eacf442d26962fab18507a9543af3ef98b46dd09e
+machine_hash: df7402b93ed9b4b475971add38d5ebb04d1bcf1ee1d74ee69e9359c5083ce3f9
 product: manus
 product_name: Manus
 record:
@@ -45,6 +45,12 @@ record:
   source_release: manus-2025-06-09-jh99b3fm3swpe6kztqjckv-0cdd8e30
   source_type: manus_changelog
   theme: model-support
+  theme_review:
+    rationale: The archived excerpt supports this product/theme scope.
+    reviewed_on: '2026-11-10'
+    reviewer: Codex · archived-evidence semantic review
+    source_sha256: a84a3a39e36d5b869462fe6e111d9b9708c7f38fb5143347dcc4111fea040ce3
+    theme: model-support
   title: Veo3 allows for that extra visual finesse in comparison to our default model
   type: change
 related_changes:
@@ -64,6 +70,8 @@ type: change
 # Veo3 allows for that extra visual finesse in comparison to our default model
 
 **Manus** · 2025-06-09 · [[Themes/model-support|Model Support]] · [Official source](https://www.manus.im/updates) · from [[Releases/Manus/manus-2025-06-09-jh99b3fm3swpe6kztqjckv-0cdd8e30|Today, Manus Integrates Veo3!]]
+
+Theme classification reviewed: 2026-11-10 · Codex · archived-evidence semantic review. This is not a capability launch-date review.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -75,7 +83,7 @@ type: change
 <!-- chronolog:begin region="context" -->
 ## Also in this release
 
-- [[Changes/Manus/2025-06-09-manus-isn-t-just-where-you-generate-videos-it-s-where-you-craft-cinematic-experi|Manus isn't just where you generate videos — it's where you craft cinematic experiences]] · Voice and Audio
+- [[Changes/Manus/2025-06-09-manus-isn-t-just-where-you-generate-videos-it-s-where-you-craft-cinematic-experi|Manus isn't just where you generate videos — it's where you craft cinematic experiences]] · Video Generation
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
@@ -88,7 +96,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

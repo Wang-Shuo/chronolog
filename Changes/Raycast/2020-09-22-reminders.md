@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 274b453738e314847292d763c30148b2e234807ea72e1e3de73052c1682570c0
+machine_hash: 671125443931d062aca226a422db45c39fc3caf347eaa2e5205029b4727d54fb
 product: raycast
 product_name: Raycast
 record:
@@ -67,6 +67,8 @@ type: change
 # Reminders
 
 **Raycast** · 2020-09-22 · [[Themes/developer-workflow|Developer Workflow]] · Launch · [Official source](https://www.raycast.com/changelog/macos-v1/0-28-1) · from [[Releases/Raycast/raycast-2020-09-22-macos-v1-0-28-1-c9e3e420|Raycast macos-v1 0.28.1]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -82,7 +84,7 @@ type: change
 
 - [[Changes/Raycast/2020-09-22-asana|Asana]] · Mobile and Desktop
 - [[Changes/Raycast/2020-09-22-3-developer-workflow-changes-in-raycast-macos-v1-0-28-1|3 Developer Workflow changes in Raycast macos-v1 0.28.1]] · Developer Workflow
-- [[Changes/Raycast/2020-09-22-root-search-added-support-for-more-partial-search-terms-including-the-package-na|Root Search: Added support for more partial search terms including the package name…]] · Apps and Integrations
+- [[Changes/Raycast/2020-09-22-root-search-added-support-for-more-partial-search-terms-including-the-package-na|Root Search: Added support for more partial search terms including the package name…]] · Interface Experience
 - [[Changes/Raycast/2020-09-22-jira-added-support-for-new-date-picker-and-date-time-picker-fields-when-creating|Jira: Added support for new date picker and date-time picker fields when creating issues]] · Interface Experience
 <!-- chronolog:end -->
 
@@ -96,7 +98,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
+- Earliest classified record in the tracked set (unreviewed): 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

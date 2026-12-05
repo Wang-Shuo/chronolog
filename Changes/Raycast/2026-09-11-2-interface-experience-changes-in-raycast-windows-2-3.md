@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: b60ce63d547be570a85856bce3ec68f91af93f508d054b2f812d7922afcc9924
+machine_hash: a4742a7a652ca13804f3e3ee89a48cce334fa933d5dcec3f6678fb65e166c8c7
 product: raycast
 product_name: Raycast
 record:
@@ -58,6 +58,8 @@ type: change
 # 2 Interface Experience changes in Raycast windows 2.3
 
 **Raycast** · 2026-09-11 · [[Themes/interface-experience|Interface Experience]] · Digest · [Official source](https://www.raycast.com/changelog/windows/2-3) · from [[Releases/Raycast/raycast-2026-09-11-windows-2-3-dbd3d8f1|Raycast windows 2.3]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -98,7 +100,7 @@ Source: https://www.raycast.com/changelog/windows/2-3
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

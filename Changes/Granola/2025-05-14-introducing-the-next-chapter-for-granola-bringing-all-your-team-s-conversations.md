@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 40b254386ebab4b1220f993db7ce80d8ea2dfb01143fdd9f7184eae65e182a8e
+machine_hash: d0d9ce404393ec1c2cad4f917b969318d20d5fd5654c6af1af77e4a7e51a7363
 product: granola
 product_name: Granola
 record:
@@ -41,12 +41,19 @@ record:
   source_release: granola-2025-05-14-https-www-granola-ai-blog-two-dot-zero-dbd83a53
   source_type: granola_changelog
   theme: collaboration
+  theme_review:
+    rationale: Shared team conversations are the main subject.
+    reviewed_on: '2026-11-10'
+    reviewer: Codex · archived-evidence semantic review
+    source_sha256: 73bb63242a3a71cb479229334daa66ca0c10faec7ba87c12040569689694fcb0
+    theme: collaboration
   title: 'Granola 2.0: A second brain for your team'
   type: change
 related_changes:
+- '[[Changes/Descript/2025-05-09-this-patch-addresses-more-issues-related-to-project-collaboration-and-viewing-pr|This
+  patch addresses more issues related to project collaboration and viewing projects]]'
 - '[[Changes/Lovable/2025-05-09-project-visibility-settings-have-returned-to-team-workspaces-but-will-be-disable|Project
   visibility settings have returned to team workspaces, but will be disabled for now]]'
-- '[[Changes/Notion/2025-05-13-top-teams-love-notion-ai|Top teams love Notion AI]]'
 - '[[Changes/Notion/2025-05-13-research-mode-drafts-detailed-docs-in-minutes|Research
   mode drafts detailed docs in minutes]]'
 source_release: '[[Releases/Granola/granola-2025-05-14-https-www-granola-ai-blog-two-dot-zero-dbd83a53|granola-2025-05-14-https-www-granola-ai-blog-two-dot-zero-dbd83a53]]'
@@ -60,6 +67,8 @@ type: change
 # Granola 2.0: A second brain for your team
 
 **Granola** · 2025-05-14 · [[Themes/collaboration|Collaboration]] · Launch · [Official source](https://www.granola.ai/blog/two-dot-zero) · from [[Releases/Granola/granola-2025-05-14-https-www-granola-ai-blog-two-dot-zero-dbd83a53|Granola 2.0: A second brain for your team]]
+
+Theme classification reviewed: 2026-11-10 · Codex · archived-evidence semantic review. This is not a capability launch-date review.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -82,7 +91,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
+- Earliest classified record in the tracked set (unreviewed): 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

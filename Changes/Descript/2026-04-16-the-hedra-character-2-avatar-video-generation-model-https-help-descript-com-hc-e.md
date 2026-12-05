@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: efb65ed25a2c10ee365078fd49f04f5996462e5c0231d786dc62455b8ade6488
+machine_hash: 80da974188a81354745ea51d3183a3b6fc14fa953841eecfc1b304795ab0dcfd
 product: descript
 product_name: Descript
 record:
@@ -75,6 +75,8 @@ type: change
 # The Hedra Character 2 [avatar video generation…
 
 **Descript** · 2026-04-16 · [[Themes/video-generation|Video Generation]] · [Official source](https://feedback.descript.com/changelog/release-roundupapril-16th-2026) · from [[Releases/Descript/descript-2026-04-16-69e11a9bcbb8c43b6e38c002-bf103ab2|Release roundup—April 16th, 2026]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,7 +88,7 @@ type: change
 <!-- chronolog:begin region="context" -->
 ## Also in this release
 
-- [[Changes/Descript/2026-04-16-underlord-https-help-descript-com-hc-en-us-articles-36803785502221-underlord-bet|Underlord…]] · Editor Experience
+- [[Changes/Descript/2026-04-16-underlord-https-help-descript-com-hc-en-us-articles-36803785502221-underlord-bet|Underlord…]] · Model Support
 - [[Changes/Descript/2026-04-16-announcing-the-descript-customer-obsession-hackathon-telethon-may-14-15|Announcing—the Descript Customer Obsession Hackathon Telethon (May 14–15)]] · Collaboration
 - [[Changes/Descript/2026-04-16-the-api-also-supports-model-context-protocol-mcp-connections-so-you-can-take-act|The API also supports Model Context Protocol (MCP) connections so you can take…]] · Apps and Integrations
 - [[Changes/Descript/2026-04-16-descript-api-in-open-beta|Descript API in open beta]] · Developer Workflow
@@ -111,7 +113,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-10-21 · Descript · [[Changes/Descript/2020-10-21-descript-now-supports-additional-video-editing-features-to-help-you-create-profe|Descript now supports additional video editing features to help you create…]]
+- Earliest classified record in the tracked set (unreviewed): 2020-10-21 · Descript · [[Changes/Descript/2020-10-21-descript-now-supports-additional-video-editing-features-to-help-you-create-profe|Descript now supports additional video editing features to help you create…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

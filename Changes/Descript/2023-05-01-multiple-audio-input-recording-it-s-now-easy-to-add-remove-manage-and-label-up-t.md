@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 911018a4c60e715ca39215a182d497e937a75196ec17b8a94a51d920329d5c59
+machine_hash: 58cd298f94e709767c77a122f6ae821af155f20953129db4acd60fab9a51722a
 product: descript
 product_name: Descript
 record:
@@ -62,6 +62,8 @@ type: change
 # **Multiple audio input recording**
 
 **Descript** · 2023-05-01 · [[Themes/voice|Voice and Audio]] · [Official source](https://feedback.descript.com/changelog/version-63-release) · from [[Releases/Descript/descript-2023-05-01-645049ad41656608fecedbe4-93d218e2|Version 63 Release]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -90,7 +92,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

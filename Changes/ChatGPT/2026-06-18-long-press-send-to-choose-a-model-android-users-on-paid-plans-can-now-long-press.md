@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 8124c763f9fb52195619ee0ac16295d7786ecea1a824f4b074646f9b32018500
+machine_hash: 5d7e9fcd5a330365e3ea9446ce7a4d9ede8fcaa067e77b4a7f0f816a1aa4036f
 product: chatgpt
 product_name: ChatGPT
 record:
@@ -48,8 +48,8 @@ record:
   title: Long-press send to choose a model
   type: change
 related_changes:
-- '[[Changes/Midjourney/2026-06-16-use-preview-to-test-new-features|Use --preview
-  to test new features]]'
+- '[[Changes/Z.ai API/2026-06-16-achieves-open-source-sota-performance-on-coding-and-long-horizon-task-benchmarks|Achieves
+  open-source SOTA performance on coding and long-horizon task benchmarks…]]'
 - '[[Changes/Kimi Code/2026-06-17-group-the-default-model-dropdown-in-web-settings-by-provider|Group
   the default model dropdown in web settings by provider]]'
 - '[[Changes/Ollama/2026-06-17-command-a-and-north-family-models-now-run-on-apple-silicon-with-the-mlx-engine|Command
@@ -66,6 +66,8 @@ type: change
 # Long-press send to choose a model
 
 **ChatGPT** · 2026-06-18 · [[Themes/model-support|Model Support]] · Android · [Official source](https://help.openai.com/en/articles/6825453-chatgpt-release-notes#chatgpt-app-experience-updates) · from [[Releases/ChatGPT/chatgpt-2026-06-18-chatgpt-app-experience-updates-d15f55c5|ChatGPT app experience updates]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -97,7 +99,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

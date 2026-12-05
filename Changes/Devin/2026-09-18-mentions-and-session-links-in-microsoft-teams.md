@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 81de6af30c81d4d93559c99d7ff3e228966a141fa1b92c57b3f0ac027b1096ad
+machine_hash: ae508627ac8afdbb728a4ae0f084710d28621f8687b27bc3d2f8be89b659eb06
 product: devin
 product_name: Devin
 record:
@@ -46,11 +46,11 @@ record:
   title: Mentions and Session Links in Microsoft Teams
   type: change
 related_changes:
+- '[[Changes/GitHub Copilot CLI/2026-09-16-share-notes-md-now-writes-the-exported-session-to-your-home-directory-instead-of|--share=~/notes.md
+  now writes the exported session to your home directory instead…]]'
 - '[[Changes/Codex CLI/2026-09-17-44354-extract-shared-footer-hint-wrapping-in-the-tui-copyberry|♯44354
   Extract shared footer hint wrapping in the TUI @copyberry]]'
 - '[[Changes/Descript/2026-09-17-captions-redesigned|Captions, redesigned]]'
-- '[[Changes/Claude Code/2026-09-18-changed-ultrareview-in-non-interactive-sessions-to-refuse-when-the-repository-ha|Changed
-  /ultrareview in non-interactive sessions to refuse when the repository has…]]'
 source_release: '[[Releases/Devin/devin-2026-09-18-2026-09-18-bb95ac6d|devin-2026-09-18-2026-09-18-bb95ac6d]]'
 source_type: devin_changelog
 theme: collaboration
@@ -62,6 +62,8 @@ type: change
 # Mentions and Session Links in Microsoft Teams
 
 **Devin** · 2026-09-18 · [[Themes/collaboration|Collaboration]] · Launch · [Official source](https://docs.devin.ai/release-notes/2026) · from [[Releases/Devin/devin-2026-09-18-2026-09-18-bb95ac6d|Devin updates — 2026-09-18]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -83,21 +85,21 @@ type: change
 - [[Changes/Devin/2026-09-18-enterprise-api-audit-logs-pagination|Enterprise API: Audit-Logs Pagination]] · Enterprise and Administration
 - [[Changes/Devin/2026-09-18-knowledge-is-moving-to-skills|Knowledge Is Moving to Skills]] · Apps and Integrations
 - [[Changes/Devin/2026-09-18-command-palette-open-devin-review-from-a-pr-link|Command Palette: Open Devin Review from a PR Link]] · Editor Experience
-- [[Changes/Devin/2026-09-18-connect-enterprise-mcps-with-your-own-account|Connect Enterprise MCPs with Your Own Account]] · Enterprise and Administration
+- [[Changes/Devin/2026-09-18-connect-enterprise-mcps-with-your-own-account|Connect Enterprise MCPs with Your Own Account]] · Account and Access
 - [[Changes/Devin/2026-09-18-filter-sessions-by-origin|Filter Sessions by Origin]] · Interface Experience
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Collaboration
 
-- Earlier: 2026-09-18 · Claude Code · [[Changes/Claude Code/2026-09-18-changed-ultrareview-in-non-interactive-sessions-to-refuse-when-the-repository-ha|Changed /ultrareview in non-interactive sessions to refuse when the repository has…]]
+- Earlier: 2026-09-17 · Descript · [[Changes/Descript/2026-09-17-captions-redesigned|Captions, redesigned]]
 - Later: 2026-09-19 · OpenClaw · [[Changes/OpenClaw/2026-09-19-14-collaboration-changes-in-v2026-9-5|14 Collaboration changes in v2026.9.5]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
+- Earliest classified record in the tracked set (unreviewed): 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

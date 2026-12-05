@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: b55b622f8d2f081f8233c6efc2b4921022496e1c1a4835eaa15d43115dd1e41e
+machine_hash: 13e54eb35baba797038b97406a711eb97fce9fa7b9fa2c184adeaad529094857
 product: raycast
 product_name: Raycast
 record:
@@ -44,11 +44,12 @@ record:
   title: 2 Apps and Integrations changes in Raycast macos-v1 0.33.3
   type: change
 related_changes:
-- '[[Changes/Raycast/2020-10-16-favorites|Favorites]]'
+- '[[Changes/Raycast/2020-09-16-4-apps-and-integrations-changes-in-raycast-macos-v1-0-27-1|4
+  Apps and Integrations changes in Raycast macos-v1 0.27.1]]'
+- '[[Changes/Raycast/2020-10-07-jira-show-avatar-as-icon-for-the-assign-to-me-un-assign-from-me-action|Jira:
+  Show avatar as icon for the assign to me / un-assign from me action]]'
 - '[[Changes/Raycast/2020-10-16-jira-projects-and-filters-are-now-searchable-and-not-limited-to-a-fixed-number-o|Jira
   : Projects and filters are now searchable and not limited to a fixed number…]]'
-- '[[Changes/Raycast/2020-10-21-root-search-installed-chrome-apps-can-now-also-be-found-and-launched-via-root-se|Root
-  Search : Installed Chrome apps can now also be found and launched via root search]]'
 source_release: '[[Releases/Raycast/raycast-2020-10-27-macos-v1-0-33-3-244a6b18|raycast-2020-10-27-macos-v1-0-33-3-244a6b18]]'
 source_type: raycast_changelog
 theme: apps-integrations
@@ -60,6 +61,8 @@ type: change
 # 2 Apps and Integrations changes in Raycast macos-v1 0.33.3
 
 **Raycast** · 2020-10-27 · [[Themes/apps-integrations|Apps and Integrations]] · Digest · [Official source](https://www.raycast.com/changelog/macos-v1/0-33-3) · from [[Releases/Raycast/raycast-2020-10-27-macos-v1-0-33-3-244a6b18|Raycast macos-v1 0.33.3]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -83,14 +86,14 @@ Source: https://www.raycast.com/changelog/macos-v1/0-33-3
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Apps and Integrations
 
-- Earlier: 2020-10-21 · Raycast · [[Changes/Raycast/2020-10-21-root-search-installed-chrome-apps-can-now-also-be-found-and-launched-via-root-se|Root Search : Installed Chrome apps can now also be found and launched via root search]]
+- Earlier: 2020-10-16 · Raycast · [[Changes/Raycast/2020-10-16-jira-projects-and-filters-are-now-searchable-and-not-limited-to-a-fixed-number-o|Jira : Projects and filters are now searchable and not limited to a fixed number…]]
 - Later: 2020-11-02 · Synthesia · [[Changes/Synthesia/2020-11-02-zapier-enables-you-to-hook-up-synthesia-to-other-apps-and-send-users-personalize|Our Zapier integration is ready!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

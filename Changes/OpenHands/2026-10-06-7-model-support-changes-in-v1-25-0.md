@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: ecd7d2e02b12ce3c6d9abc7e83ba429181b950f60d2a71062e961e8b2bc702d1
+machine_hash: e765540b4b484d0739f16d046a3ed43fd68a3314368daf05242fb5c556d185ef
 product: openhands
 product_name: OpenHands
 record:
@@ -74,6 +74,8 @@ type: change
 # 7 Model Support changes in v1.25.0
 
 **OpenHands** · 2026-10-06 · [[Themes/model-support|Model Support]] · Digest · [Official source](https://github.com/OpenHands/OpenHands/releases/tag/v1.25.0) · from [[Releases/OpenHands/openhands-2026-10-06-v1-25-0-github-404205170-7fe522ed|v1.25.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -120,7 +122,7 @@ Source: https://github.com/OpenHands/OpenHands/releases/tag/v1.25.0
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

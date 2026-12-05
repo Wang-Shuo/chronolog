@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 2c8fc55584fff0624b5010c8bab94fa4928fe9a42764a368ca844caf4e3611ae
+machine_hash: f70991e9177aa8f54727763dd3851404c0b3be4bc461288baec408d8f3fe40bd
 product: midjourney
 product_name: Midjourney
 record:
@@ -58,6 +58,8 @@ type: change
 # The sidebar is simpler
 
 **Midjourney** · 2024-06-12 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://updates.midjourney.com/web-updates/) · from [[Releases/Midjourney/midjourney-2024-06-12-https-updates-midjourney-com-web-updates-d488b2e3|Web Updates]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -82,7 +84,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

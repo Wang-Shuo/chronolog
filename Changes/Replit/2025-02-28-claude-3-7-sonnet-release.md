@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 1408018434b83003eaa09473760c4b89cb240888d13f324cfb8655692205e599
+machine_hash: a54d79ffbd4f134df46d2f212a05072c56b380326518bd24d2e661bab770bcd0
 product: replit
 product_name: Replit
 record:
@@ -63,6 +63,8 @@ type: change
 # Claude 3.7 Sonnet release
 
 **Replit** · 2025-02-28 · [[Themes/model-support|Model Support]] · Launch · [Official source](https://docs.replit.com/updates/2025/02/28/changelog) · from [[Releases/Replit/replit-2025-02-28-2025-02-28-81625fa9|Replit updates — 2025-02-28]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -90,7 +92,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

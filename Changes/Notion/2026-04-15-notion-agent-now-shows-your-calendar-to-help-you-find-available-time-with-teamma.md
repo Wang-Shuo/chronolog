@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: change
-machine_hash: c7d380f51ba792bb94cf5a9c3f643fea4fd3bff2115a64597ec2305e115ae837
+machine_hash: 19c7054eae0a50d0857ec769d8d2130fbb14153d03b72c192dab946e8e4ef2e9
 product: notion
 product_name: Notion
 record:
@@ -46,11 +46,12 @@ record:
   title: Schedule meetings with Notion Agent
   type: change
 related_changes:
+- '[[Changes/Notion/2026-04-14-teams-and-custom-agents-working-together|Teams and
+  Custom Agents, working together]]'
 - '[[Changes/Notion/2026-04-14-ai-autofill-in-databases-powered-by-custom-agents|AI
   Autofill in databases, powered by Custom Agents]]'
 - '[[Changes/Codex CLI/2026-04-15-7-agent-mode-changes-in-rust-v0-121-0|7 Agent Mode
   changes in rust-v0.121.0]]'
-- '[[Changes/Devin/2026-04-15-acp-summarizer|ACP Summarizer]]'
 source_release: '[[Releases/Notion/notion-2026-04-15-https-www-notion-com-releases-2026-04-15-6b2a209c|notion-2026-04-15-https-www-notion-com-releases-2026-04-15-6b2a209c]]'
 source_type: notion_changelog
 theme: agent-mode
@@ -62,6 +63,8 @@ type: change
 # Schedule meetings with Notion Agent
 
 **Notion** · 2026-04-15 · [[Themes/agent-mode|Agent Mode]] · [Official source](https://www.notion.com/releases/2026-04-15) · from [[Releases/Notion/notion-2026-04-15-https-www-notion-com-releases-2026-04-15-6b2a209c|Schedule meetings with Notion Agent]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -77,14 +80,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Agent Mode
 
-- Earlier: 2026-04-15 · Devin · [[Changes/Devin/2026-04-15-acp-summarizer|ACP Summarizer]]
+- Earlier: 2026-04-15 · Codex CLI · [[Changes/Codex CLI/2026-04-15-7-agent-mode-changes-in-rust-v0-121-0|7 Agent Mode changes in rust-v0.121.0]]
 - Later: 2026-04-15 · Windsurf · [[Changes/Windsurf/2026-04-15-devin-in-windsurf|Devin in Windsurf]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

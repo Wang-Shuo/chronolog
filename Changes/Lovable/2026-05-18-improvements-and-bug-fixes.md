@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: f5d1b03336a10db5263eda2ada3b10b91ab09628d7e54a2b72d2fe3fe2442167
+machine_hash: 495b95136ccaea8f7c07ab59b6c4ccda0d7ba19615e91de3b3a18df5a74de981
 product: lovable
 product_name: Lovable
 record:
@@ -94,6 +94,8 @@ type: change
 # Improvements and bug fixes
 
 **Lovable** · 2026-05-18 · [[Themes/image-generation|Image Generation]] · [Official source](https://docs.lovable.dev/changelog) · from [[Releases/Lovable/lovable-2026-05-18-2026-05-18-640aaf83|Lovable updates — 2026-05-18]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -125,17 +127,17 @@ type: change
 - [[Changes/Lovable/2026-05-18-security-memory|Security memory]] · Memory and Personalization
 - [[Changes/Lovable/2026-05-18-wiz-security-scanning|Wiz security scanning]] · Safety and Privacy
 - [[Changes/Lovable/2026-05-18-lovable-ai-models-for-app-features|Lovable AI models for app features]] · Model Support
-- [[Changes/Lovable/2026-05-18-build-and-plan-mode-switch|Build and Plan mode switch]] · Agent Mode
 - [[Changes/Lovable/2026-05-18-draw-on-images|Draw on images]] · Context Window
 - [[Changes/Lovable/2026-05-18-workspace-skills|Workspace skills]] · Accessibility and Localization
 - [[Changes/Lovable/2026-05-18-seo-and-ai-search|SEO and AI search]] · Editor Experience
-- [[Changes/Lovable/2026-05-18-lovable-mobile-app|Lovable mobile app]] · Mobile and Desktop
+- [[Changes/Lovable/2026-05-18-lovable-mobile-app|Lovable mobile app]] · Agent Mode
 - [[Changes/Lovable/2026-05-18-app-connectors-airtable-attention-brevo-google-search-console-granola-mailgun-no|App connectors: Airtable, Attention, Brevo, Google Search Console, Granola, Mailgun…]] · Apps and Integrations
 - [[Changes/Lovable/2026-05-18-admin-and-security-updates|Admin and security updates]] · Safety and Privacy
 - [[Changes/Lovable/2026-05-18-github-button-in-editor-top-navigation-the-github-https-docs-lovable-dev-integra|GitHub button in editor top…]] · Interface Experience
-- [[Changes/Lovable/2026-05-18-tanstack-start-is-now-the-default-for-new-apps|TanStack Start is now the default for new apps]] · Apps and Integrations
+- [[Changes/Lovable/2026-05-18-tanstack-start-is-now-the-default-for-new-apps|TanStack Start is now the default for new apps]] · Model Support
 - [[Changes/Lovable/2026-05-18-improved-github-integration|Improved GitHub integration]] · Apps and Integrations
 - [[Changes/Lovable/2026-05-18-chat-with-lovable-in-telegram|Chat with Lovable in Telegram]] · Apps and Integrations
+- [[Changes/Lovable/2026-05-18-build-and-plan-mode-switch|Build and Plan mode switch]] · Other changes
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
@@ -148,7 +150,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-06-26 · Descript · [[Changes/Descript/2023-06-26-text-to-image-generation|Text-to-image generation]]
+- Earliest classified record in the tracked set (unreviewed): 2023-06-26 · Descript · [[Changes/Descript/2023-06-26-text-to-image-generation|Text-to-image generation]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

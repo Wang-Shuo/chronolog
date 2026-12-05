@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 6f31763e7184f21ccbba6f34c7c65396b849193b8e3a1638a656b6fc51071b38
+machine_hash: 6f6eaab791500f21ca788336ba6ba59aa73d89b3f835a2757bb05e8acb072201
 product: replit
 product_name: Replit
 record:
@@ -59,6 +59,8 @@ type: change
 # GPT-Codex-5.3 support in AI Integrations
 
 **Replit** · 2026-03-06 · [[Themes/apps-integrations|Apps and Integrations]] · Launch · [Official source](https://docs.replit.com/updates/2026/03/06/changelog) · from [[Releases/Replit/replit-2026-03-06-2026-03-06-63efb5ba|Replit updates — 2026-03-06]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,7 +88,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

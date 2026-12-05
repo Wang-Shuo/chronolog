@@ -1,0 +1,54 @@
+{
+  "purpose": "Development-only feature extraction; failed exact-floating-point assertion retained, successful extraction verifies all 820 native category decisions and all 90 old baseline decisions.",
+  "files": [
+    {
+      "path": "extract_expanded_features.py",
+      "sha256": "2569ce4b2c08ceed63f6e2e85c25114fa51709e0304a7aa64a13c8b853766f2f",
+      "bytes": 5002
+    },
+    {
+      "path": "extract_expanded_features_v2.py",
+      "sha256": "5099029ff55de73c0dc655494c1466f478fcfb80c9f0a51a83ae7081b7009121",
+      "bytes": 5636
+    },
+    {
+      "path": "train_final_mlp_lora.py",
+      "sha256": "93dad4704e44a362ed6398482d4aca1083291f85acf3497cb91f0a9850a97f1e",
+      "bytes": 10499
+    },
+    {
+      "path": "run_adapted_classifier.py",
+      "sha256": "c44ef9cf33677d3bdd6e790767df35513e67f0da6cd2ff0683f81bfdf5093086",
+      "bytes": 4586
+    },
+    {
+      "path": "classifier-features-v2/manifest.json",
+      "sha256": "2fecd61ba2cd32035ed0e820a476d16d5a00b32588162acd334373c7286928a3",
+      "bytes": 750997
+    },
+    {
+      "path": "classifier-features-v2.log",
+      "sha256": "e5047b7b07198f3b1c27cb59eb8ced570953778147dc720e1964a255535c2808",
+      "bytes": 462
+    },
+    {
+      "path": "classifier-features-v3/manifest.json",
+      "sha256": "7f40ad6ae5e39109a7c99903530d20242b25ff164049516eb8f182a6e6d71255",
+      "bytes": 750997
+    },
+    {
+      "path": "classifier-features-v3/completion.json",
+      "sha256": "f7d76e9c6938028da915ab4efe7106cb091f715c8eec88fa705aebec3920efb1",
+      "bytes": 584
+    },
+    {
+      "path": "classifier-features-v3.log",
+      "sha256": "a919f3376f4f5de3bd62c9ed40baf2309eb4aea7ba817503838b6692bcc9fbe1",
+      "bytes": 2453
+    }
+  ],
+  "features": {
+    "path": "_pipeline/semantic-lab/classifier-features-v3/features.npz",
+    "sha256": "bd24627d074a5d77dc6ac695d5b1ff9c87e6824674abfee8ede9b88f875a7e1c"
+  }
+}

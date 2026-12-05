@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: b69bc1bdced4e217d5238a215a921ea1d67def092051540a7dad970b16ed674b
+machine_hash: e29df5acddc1eca9478df7becb62899f843ad96e39d71f696bc96d6c48548600
 product: replit
 product_name: Replit
 record:
@@ -49,11 +49,11 @@ record:
   title: Teams and Enterprise
   type: change
 related_changes:
+- '[[Changes/Claude/2025-08-21-admin-controls-for-desktop-extensions|Admin controls
+  for desktop extensions]]'
 - '[[Changes/Open WebUI/2025-08-21-looking-for-an-enterprise-plan-https-docs-openwebui-com-enterprise-speak-with-ou|
   Looking for an Enterprise Plan((source link)]]'
 - '[[Changes/Devin/2025-08-22-enterprise-api-key-management|Enterprise API Key Management]]'
-- '[[Changes/Replit/2025-08-22-multiple-sso-providers-for-enterprise|Multiple SSO
-  providers for Enterprise]]'
 source_release: '[[Releases/Replit/replit-2025-08-22-2025-08-22-b06c1525|replit-2025-08-22-2025-08-22-b06c1525]]'
 source_type: replit_changelog
 theme: enterprise-admin
@@ -65,6 +65,8 @@ type: change
 # Teams and Enterprise
 
 **Replit** · 2025-08-22 · [[Themes/enterprise-admin|Enterprise and Administration]] · Launch · [Official source](https://docs.replit.com/updates/2025/08/22/changelog) · from [[Releases/Replit/replit-2025-08-22-2025-08-22-b06c1525|Replit updates — 2025-08-22]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -77,7 +79,7 @@ type: change
 ## Also in this release
 
 - [[Changes/Replit/2025-08-22-soc-2-type-ii-certification|SOC 2 Type II certification]] · Safety and Privacy
-- [[Changes/Replit/2025-08-22-multiple-sso-providers-for-enterprise|Multiple SSO providers for Enterprise]] · Enterprise and Administration
+- [[Changes/Replit/2025-08-22-multiple-sso-providers-for-enterprise|Multiple SSO providers for Enterprise]] · Account and Access
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
@@ -90,7 +92,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
+- Earliest classified record in the tracked set (unreviewed): 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

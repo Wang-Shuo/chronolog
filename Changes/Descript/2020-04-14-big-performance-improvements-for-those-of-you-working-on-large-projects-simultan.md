@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: fabb2e0be4c8ab8b8f79ae2dd655ac499d53bc48ef15745110ae4aef432cd198
+machine_hash: aeb740b4c623cb2197747e257d50b685468c834d1296c3620fca154ae183a303
 product: descript
 product_name: Descript
 record:
@@ -58,6 +58,8 @@ type: change
 # Big performance improvements for those of you working on large Projects…
 
 **Descript** · 2020-04-14 · [[Themes/reliability-performance|Reliability and Performance]] · [Official source](https://feedback.descript.com/changelog/bug-fixes-in-34) · from [[Releases/Descript/descript-2020-04-14-5e95470e9124e106b0d0ab9b-cf337e09|Bug fixes in 3.4]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -83,7 +85,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 507bb6bca5a1eee74095e2e4dcbc332f8ab29bfa3c384d38eef7734d9ba44cef
+machine_hash: 95821e42d8eeb252505de8d5fefb84608872beb082bae1b0efc337156ce90106
 product: google-antigravity
 product_name: Google Antigravity
 record:
@@ -45,11 +45,12 @@ record:
   title: On Windows and Linux, a left-click on the tray icon now reopens or focuses…
   type: change
 related_changes:
+- '[[Changes/Claude Code/2026-09-29-6-mobile-and-desktop-changes-in-v2-1-285|6 Mobile
+  and Desktop changes in v2.1.285]]'
 - '[[Changes/Codex CLI/2026-09-29-4-mobile-and-desktop-changes-in-rust-v0-159-0|4
   Mobile and Desktop changes in rust-v0.159.0]]'
 - '[[Changes/Codex CLI/2026-09-29-suppressed-console-windows-flashing-on-windows-when-codex-launches-background-pr|Suppressed
   console windows flashing on Windows when Codex launches background…]]'
-- '[[Changes/Windsurf/2026-09-29-devin-desktop|Devin Desktop]]'
 source_release: '[[Releases/Google Antigravity/google-antigravity-2026-09-30-rel-hub-2-19-1-1ff0e7ad|google-antigravity-2026-09-30-rel-hub-2-19-1-1ff0e7ad]]'
 source_type: antigravity_changelog
 theme: mobile-desktop
@@ -61,6 +62,8 @@ type: change
 # On Windows and Linux, a left-click on the tray icon now reopens or focuses…
 
 **Google Antigravity** · 2026-09-30 · [[Themes/mobile-desktop|Mobile and Desktop]] · [Official source](https://antigravity.google/releases?tab=hub&version=2.19.1) · from [[Releases/Google Antigravity/google-antigravity-2026-09-30-rel-hub-2-19-1-1ff0e7ad|HUB v2.19.1 — Message subagents directly, export Markdown as PDF, and conversation-only undo]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -82,14 +85,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Mobile and Desktop
 
-- Earlier: 2026-09-29 · Windsurf · [[Changes/Windsurf/2026-09-29-devin-desktop|Devin Desktop]]
+- Earlier: 2026-09-29 · Codex CLI · [[Changes/Codex CLI/2026-09-29-suppressed-console-windows-flashing-on-windows-when-codex-launches-background-pr|Suppressed console windows flashing on Windows when Codex launches background…]]
 - Later: 2026-09-30 · OpenClaw · [[Changes/OpenClaw/2026-09-30-14-mobile-and-desktop-changes-in-v2026-9-7|14 Mobile and Desktop changes in v2026.9.7]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

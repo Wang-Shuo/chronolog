@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: a975366cfdc55c7c2530b2c29a30a721c2d231a8bf7c87a998cc503eaa861d83
+machine_hash: b997a1bf3f74fbc3494423c6177d8ec8777b70f3d45744dfc1b1c616baa3b000
 product: ollama
 product_name: Ollama
 record:
@@ -63,6 +63,8 @@ type: change
 # Improved recurrent model support with per-boundary states from the gated-delta kernels
 
 **Ollama** · 2026-06-12 · [[Themes/model-support|Model Support]] · [Official source](https://github.com/ollama/ollama/releases/tag/v0.30.8) · from [[Releases/Ollama/ollama-2026-06-12-v0-30-8-github-338327728-6353d110|v0.30.8]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -88,7 +90,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

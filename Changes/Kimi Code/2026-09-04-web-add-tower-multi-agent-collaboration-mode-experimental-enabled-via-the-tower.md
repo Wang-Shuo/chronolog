@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: change
-machine_hash: 031f2c0cfb399531f6bdb471c321fb2a71dc9e235761adc7cbb27764ad51535b
+machine_hash: 554b030cd899672e5b78ff60f14190f014e12282d4094901d0f0c6503e6f651b
 product: kimi-code
 product_name: Kimi Code
 record:
@@ -74,6 +74,8 @@ type: change
 # web: Add tower multi-agent collaboration mode (experimental), enabled…
 
 **Kimi Code** · 2026-09-04 · [[Themes/collaboration|Collaboration]] · [Official source](https://github.com/MoonshotAI/kimi-code/blob/main/docs/en/release-notes/changelog.md) · from [[Releases/Kimi Code/kimi-code-2026-09-04-0-41-0-8c87ee0a|Kimi Code 0.41.0 (2026-09-04)]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -102,7 +104,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
+- Earliest classified record in the tracked set (unreviewed): 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

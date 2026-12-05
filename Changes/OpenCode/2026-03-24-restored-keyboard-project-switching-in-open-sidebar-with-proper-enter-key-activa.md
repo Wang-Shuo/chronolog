@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: dc732bdfcf86a62a3b99598d822710aa4a995d46d2bbae117b04c6ef345437d6
+machine_hash: fddf5b93523e41dfa2361a64a281a001fb998b3c7fc203add53d6b352502d19f
 product: opencode
 product_name: OpenCode
 record:
@@ -60,6 +60,8 @@ type: change
 # Restored keyboard project switching in open sidebar with proper Enter key activation
 
 **OpenCode** · 2026-03-24 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://opencode.ai/changelog/v1.3.2) · from [[Releases/OpenCode/opencode-2026-03-24-v1-3-2-70706e91|v1.3.2 + 1]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,7 +89,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

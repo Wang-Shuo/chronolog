@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 1e747f8fc4fcd5942f8c948241c43882b20a53f8e79bbd08d4a288ba54e8e9a1
+machine_hash: cd14a0c8fa375177e436df8ea8226bcd5f26e5071e771a3d264170899c2ce558
 product: lovable
 product_name: Lovable
 record:
@@ -64,6 +64,8 @@ type: change
 # Workspace viewer role (Pro+)**
 
 **Lovable** · 2025-09-01 · [[Themes/editor-experience|Editor Experience]] · Launch · [Official source](https://docs.lovable.dev/changelog) · from [[Releases/Lovable/lovable-2025-09-01-2025-09-01-b1665f28|Lovable updates — 2025-09-01]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -76,7 +78,7 @@ type: change
 ## Also in this release
 
 - [[Changes/Lovable/2025-09-01-track-your-edits-streaks|Track your edits + streaks]] · Editor Experience
-- [[Changes/Lovable/2025-09-01-smarter-seo-for-new-apps|Smarter SEO for new apps]] · Apps and Integrations
+- [[Changes/Lovable/2025-09-01-smarter-seo-for-new-apps|Smarter SEO for new apps]] · Agent Mode
 - [[Changes/Lovable/2025-09-01-security-upgrades|Security upgrades]] · Safety and Privacy
 - [[Changes/Lovable/2025-09-01-clearer-error-feedback|Clearer error feedback]] · Reliability and Performance
 - [[Changes/Lovable/2025-09-01-your-new-lovable-inbox|Your new Lovable Inbox]] · Reliability and Performance
@@ -93,7 +95,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

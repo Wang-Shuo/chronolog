@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 97f10e05523c9579a2e79a9b3c1bded47c07ff51190890059a4c5196c7eb3f20
+machine_hash: 7350ea2bd9fed32b15be90ae15aa034ef6802524029f562c8b5914d8423ab7ed
 product: dify
 product_name: Dify
 record:
@@ -58,6 +58,8 @@ type: change
 # chore: allow download audio/video through HTTP node
 
 **Dify** · 2024-08-14 · [[Themes/voice|Voice and Audio]] · [Official source](https://github.com/langgenius/dify/releases/tag/0.7.0) · from [[Releases/Dify/dify-2024-08-14-0-7-0-github-170141477-acb406bb|v0.7.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -91,7 +93,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

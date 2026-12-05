@@ -1,23 +1,24 @@
 ---
 card_id: aider-2025-03-21-bc6ff7
 date: '2025-03-21'
-description: 'Aider · 2025-03-21 · Editor Experience: Added commands to switch between
+description: 'Aider · 2025-03-21 · Model Support: Added commands to switch between
   model types: `/editor-model` for Editor Model, and `/weak-model` for Weak Model,
-  by…'
+  by csala.'
 diffusion:
-  first_in_tracked: '[[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]'
+  first_in_tracked: '[[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We
+    made more improvements to the ChatGPT model!]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 2322
+  lag_days: 802
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
-  theme: editor-experience
+  theme: model-support
   tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 09e4bc95a5ee2bb66121a99518f280cc2e8c9966165128b93aab8a58a8d44ef4
+machine_hash: 46bd9afda3ea5937c9a8492bc71aa9ddb119691d17cafd9ecd8765749c0b7fc7
 product: aider
 product_name: Aider
 record:
@@ -40,29 +41,26 @@ record:
   slug: added-commands-to-switch-between-model-types-editor-model-for-editor-model-and-w
   source_release: aider-2025-03-21-v0-78-0-github-207521806-fc6d03b9
   source_type: github_releases
-  theme: editor-experience
-  theme_matches:
-  - matched_terms:
-    - editor
-    score: 50
-    theme: editor-experience
-  - matched_terms:
-    - model
-    score: 50
+  theme: model-support
+  theme_resolution: evidence-bound-semantic-review-v1
+  theme_review:
+    rationale: Commands select model types; editor-model is a model role, not an editor
+      feature.
+    reviewed_on: '2026-11-10'
+    reviewer: Codex · archived-evidence semantic review
+    source_sha256: 9d5f8664838ad00cfa66199aff633f0018e095fada551dac2b2424de61a67c95
     theme: model-support
-  theme_resolution: manual-semantic-rule-v1
   title: Added commands to switch between model types
   type: change
 related_changes:
-- '[[Changes/Devin/2025-03-19-tag-sessions-with-custom-tags-that-you-can-filter-by-in-the-session-manager-clic|Tag
-  sessions with custom tags that you can filter by in the Session Manager]]'
-- '[[Changes/Devin/2025-03-19-easily-tag-file-name-to-reference-files-in-devin-s-input-box-so-devin-can-quickl|Easily
-  tag @file_name to reference files in Devin''s input box so Devin can quickly…]]'
-- '[[Changes/Raycast/2025-03-19-focus-added-a-toggle-in-the-extension-setting-to-allow-all-websites-in-allow-mod|Focus:
-  Added a toggle in the extension setting to allow all websites in Allow mode…]]'
+- '[[Changes/Dify/2025-03-20-2-model-support-changes-in-1-1-1|2 Model Support changes
+  in 1.1.1]]'
+- '[[Changes/Superwhisper/2025-03-20-speed-model-improvements|Speed & Model Improvements]]'
+- '[[Changes/Aider/2025-03-21-6-model-support-changes-in-v0-78-0|6 Model Support changes
+  in v0.78.0]]'
 source_release: '[[Releases/Aider/aider-2025-03-21-v0-78-0-github-207521806-fc6d03b9|aider-2025-03-21-v0-78-0-github-207521806-fc6d03b9]]'
 source_type: github_releases
-theme: editor-experience
+theme: model-support
 title: Added commands to switch between model types
 type: change
 ---
@@ -70,7 +68,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # Added commands to switch between model types
 
-**Aider** · 2025-03-21 · [[Themes/editor-experience|Editor Experience]] · [Official source](https://github.com/Aider-AI/aider/releases/tag/v0.78.0) · from [[Releases/Aider/aider-2025-03-21-v0-78-0-github-207521806-fc6d03b9|Aider v0.78.0]]
+**Aider** · 2025-03-21 · [[Themes/model-support|Model Support]] · [Official source](https://github.com/Aider-AI/aider/releases/tag/v0.78.0) · from [[Releases/Aider/aider-2025-03-21-v0-78-0-github-207521806-fc6d03b9|Aider v0.78.0]]
+
+Theme classification reviewed: 2026-11-10 · Codex · archived-evidence semantic review. This is not a capability launch-date review.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -89,16 +89,16 @@ type: change
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Editor Experience
+## Nearby in Model Support
 
-- Earlier: 2025-03-19 · Raycast · [[Changes/Raycast/2025-03-19-focus-added-a-toggle-in-the-extension-setting-to-allow-all-websites-in-allow-mod|Focus: Added a toggle in the extension setting to allow all websites in Allow mode…]]
-- Later: 2025-03-21 · Replit · [[Changes/Replit/2025-03-21-visual-editor|Visual Editor]]
+- Earlier: 2025-03-20 · Superwhisper · [[Changes/Superwhisper/2025-03-20-speed-model-improvements|Speed & Model Improvements]]
+- Later: 2025-03-23 · Cursor · [[Changes/Cursor/2025-03-23-2-model-support-changes-in-0-48-x|2 Model Support changes in 0.48.x]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

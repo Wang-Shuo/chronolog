@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 8b82520ecc60248b4db08b9d70fe09c024a9033ddcd2fbbc5ab13fd246aece18
+machine_hash: ec4e1d6d92b6c0f296d8d7c37b267f641148af8fc30f290d2d52b7f0bd8872f3
 product: github-copilot-cli
 product_name: GitHub Copilot CLI
 record:
@@ -59,6 +59,8 @@ type: change
 # Add /chronicle command with standup, tips, and improve subcommands powered…
 
 **GitHub Copilot CLI** · 2026-02-27 · [[Themes/projects-workspaces|Projects and Workspaces]] · [Official source](https://github.com/github/copilot-cli/releases/tag/v0.0.419) · from [[Releases/GitHub Copilot CLI/github-copilot-cli-2026-02-27-v0-0-419-github-291175614-4b7d865f|0.0.419]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,7 +89,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2022-12-15 · ChatGPT · [[Changes/ChatGPT/2022-12-15-conversation-history-you-ll-soon-be-able-to-view-past-conversations-with-chatgpt|Conversation history: You’ll soon be able to view past conversations with ChatGPT…]]
+- Earliest classified record in the tracked set (unreviewed): 2022-12-15 · ChatGPT · [[Changes/ChatGPT/2022-12-15-conversation-history-you-ll-soon-be-able-to-view-past-conversations-with-chatgpt|Conversation history: You’ll soon be able to view past conversations with ChatGPT…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

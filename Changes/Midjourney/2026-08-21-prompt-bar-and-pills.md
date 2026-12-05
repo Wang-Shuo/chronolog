@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 8eff6b34f39be019c8ed8f5e67b69ba9f4d663263c5d10417a5760f8cda42f70
+machine_hash: 3fe7586e0590bbfa8fa9deeb80f7f93362656eaddc8515f3e63bf7dadbbd066b
 product: midjourney
 product_name: Midjourney
 record:
@@ -79,6 +79,8 @@ type: change
 # Prompt bar and pills
 
 **Midjourney** · 2026-08-21 · [[Themes/model-support|Model Support]] · Launch · [Official source](https://updates.midjourney.com/changelog-8-20-26/) · from [[Releases/Midjourney/midjourney-2026-08-21-https-updates-midjourney-com-changelog-8-20-26-14cf073b|Changelog - 8/20/26]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -120,7 +122,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

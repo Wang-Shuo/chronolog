@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 2b59a92d1a378f67c48cc1b8311f8d4b75fec67b71d971b58f18705b3475217f
+machine_hash: 0a137cd361c6f4cdf6102442834f72c28844e22027059b0bce633f5c387f4a76
 product: raycast
 product_name: Raycast
 record:
@@ -65,6 +65,8 @@ type: change
 # AI Commands help you automate repetitive work in seconds
 
 **Raycast** · 2026-01-23 · [[Themes/automation-scheduling|Automation and Scheduling]] · [Official source](https://www.raycast.com/changelog/windows/0-42) · from [[Releases/Raycast/raycast-2026-01-23-windows-0-42-1aeeb024|Raycast windows 0.42]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -92,7 +94,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-change-gain-with-volume-automation|Change gain, with volume automation]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-change-gain-with-volume-automation|Change gain, with volume automation]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

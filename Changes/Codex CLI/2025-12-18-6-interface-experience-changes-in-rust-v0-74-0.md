@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 805659d92cc99c114859576e628da29d7e944ee5b2be193923f9c78675317877
+machine_hash: 004583f4194aa0474a0b1bccbdcbed1c0b2e39b0ecec45cd203d619dd9b07b68
 product: codex-cli
 product_name: Codex CLI
 record:
@@ -65,6 +65,8 @@ type: change
 # 6 Interface Experience changes in rust-v0.74.0
 
 **Codex CLI** · 2025-12-18 · [[Themes/interface-experience|Interface Experience]] · Digest · [Official source](https://github.com/openai/codex/releases/tag/rust-v0.74.0) · from [[Releases/Codex CLI/codex-cli-2025-12-18-rust-v0-74-0-github-271533952-972d825a|0.74.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -92,7 +94,6 @@ Source: https://github.com/openai/codex/releases/tag/rust-v0.74.0
 - [[Changes/Codex CLI/2025-12-18-7961-refactor-tui-event-loop-to-enable-dropping-recreating-crossterm-event-strea|♯7961 refactor TUI event loop to enable dropping + recreating crossterm event stream]] · Automation and Scheduling
 - [[Changes/Codex CLI/2025-12-18-2-apps-and-integrations-changes-in-rust-v0-74-0|2 Apps and Integrations changes in rust-v0.74.0]] · Apps and Integrations
 - [[Changes/Codex CLI/2025-12-18-6-model-support-changes-in-rust-v0-74-0|6 Model Support changes in rust-v0.74.0]] · Model Support
-- [[Changes/Codex CLI/2025-12-18-3-agent-mode-changes-in-rust-v0-74-0|3 Agent Mode changes in rust-v0.74.0]] · Agent Mode
 - [[Changes/Codex CLI/2025-12-18-7931-chore-persist-comments-in-edit|♯7931 chore: persist comments in edit]] · Editor Experience
 - [[Changes/Codex CLI/2025-12-18-8216-speed-and-reliability-improvements-for-setting-reads-acls|♯8216 speed and reliability improvements for setting reads ACLs]] · Reliability and Performance
 - [[Changes/Codex CLI/2025-12-18-8221-change-team-to-buisness-and-add-education|♯8221 Change “Team” to “Buisness” and add Education]] · Collaboration
@@ -100,6 +101,7 @@ Source: https://github.com/openai/codex/releases/tag/rust-v0.74.0
 - [[Changes/Codex CLI/2025-12-18-2-developer-workflow-changes-in-rust-v0-74-0|2 Developer Workflow changes in rust-v0.74.0]] · Developer Workflow
 - [[Changes/Codex CLI/2025-12-18-introducing-gpt-5-2-codex-our-latest-frontier-model-with-improvements-across-kno|Introducing gpt-5.2-codex our latest frontier model with improvements across…]] · Model Support
 - [[Changes/Codex CLI/2025-12-18-3-safety-and-privacy-changes-in-rust-v0-74-0|3 Safety and Privacy changes in rust-v0.74.0]] · Safety and Privacy
+- [[Changes/Codex CLI/2025-12-18-3-agent-mode-changes-in-rust-v0-74-0|3 other changes in rust-v0.74.0]] · Other changes
 - [[Changes/Codex CLI/2025-12-18-48-other-changes-in-rust-v0-74-0|48 other changes in rust-v0.74.0]] · Other changes
 <!-- chronolog:end -->
 
@@ -113,7 +115,7 @@ Source: https://github.com/openai/codex/releases/tag/rust-v0.74.0
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -15,7 +15,7 @@ coverage:
 created: '2025-08-01'
 date: '2026-11-05'
 description: 'Claude: 63 archived releases and 75 tracked changes.'
-machine_hash: 4699a181f4a0c1c2ad614581a7bae8175a4a4071d27bdc4432b293b46a4e5fe8
+machine_hash: 3d5bbe815e4d0a3e196bfd78ee0a681479c9c3e8aff7bd6f95be0e0b0110a2bd
 modified: '2026-11-05'
 product: claude
 product_name: Claude
@@ -27,13 +27,13 @@ top_themes:
 - model-support
 - enterprise-admin
 - apps-integrations
-- mobile-desktop
 - memory
-- collaboration
 - context-window
-- agent-mode
+- mobile-desktop
+- collaboration
 - safety-privacy
 - file-data
+- agent-mode
 - pricing-model
 - reliability-performance
 - automation-scheduling
@@ -78,13 +78,13 @@ No reviewed eras assigned yet. The release archive below is chronological.
 ## Themes
 <!-- chronolog:begin region="themes" -->
 - [[Themes/model-support|Model Support]] · 20 cards · ████████████
-- [[Themes/enterprise-admin|Enterprise and Administration]] · 13 cards · ████████
-- [[Themes/apps-integrations|Apps and Integrations]] · 9 cards · █████
-- [[Themes/mobile-desktop|Mobile and Desktop]] · 8 cards · █████
+- [[Themes/apps-integrations|Apps and Integrations]] · 12 cards · ███████
+- [[Themes/enterprise-admin|Enterprise and Administration]] · 12 cards · ███████
 - [[Themes/memory|Memory and Personalization]] · 7 cards · ████
-- [[Themes/collaboration|Collaboration]] · 4 cards · ██
 - [[Themes/context-window|Context Window]] · 4 cards · ██
+- [[Themes/mobile-desktop|Mobile and Desktop]] · 4 cards · ██
 - [[Themes/agent-mode|Agent Mode]] · 3 cards · ██
+- [[Themes/collaboration|Collaboration]] · 3 cards · ██
 <!-- chronolog:end -->
 
 ## Recent releases
@@ -188,7 +188,7 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2026-11-05 · Enterprise and Administration: [[Changes/Claude/2026-11-05-new-security-and-admin-controls-for-enterprise-plans|New security and admin controls for Enterprise plans]]
 - 2026-10-21 · Agent Mode: [[Changes/Claude/2026-10-21-claude-duet-research-preview-for-pro-and-max-plans|Claude Duet research preview for Pro and Max plans]]
 - 2026-10-07 · Model Support: [[Changes/Claude/2026-10-07-claude-haiku-5-5-launch|Claude Haiku 5.5 launch]]
-- 2026-10-07 · Collaboration: [[Changes/Claude/2026-10-07-monthly-api-credits-for-max-and-team-plans|Monthly API credits for Max and Team plans]]
+- 2026-10-07 · Pricing Model: [[Changes/Claude/2026-10-07-monthly-api-credits-for-max-and-team-plans|Monthly API credits for Max and Team plans]]
 - 2026-09-28 · Model Support: [[Changes/Claude/2026-09-28-claude-sonnet-5-5-launch|Claude Sonnet 5.5 launch]]
 - 2026-09-25 · Apps and Integrations: [[Changes/Claude/2026-09-25-build-plugins-for-claude|Build plugins for Claude]]
 - 2026-09-22 · Model Support: [[Changes/Claude/2026-09-22-claude-opus-5-5-launch|Claude Opus 5.5 launch]]
@@ -203,7 +203,7 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2026-07-14 · Enterprise and Administration: [[Changes/Claude/2026-07-14-hipaa-configuration-for-your-claude-organizations-is-now-self-serve|HIPAA configuration for your Claude organizations is now self-serve]]
 - 2026-07-10 · Memory and Personalization: [[Changes/Claude/2026-07-10-updated-memory-for-claude|Updated memory for Claude]]
 - 2026-07-09 · Memory and Personalization: [[Changes/Claude/2026-07-09-a-new-way-to-reflect-with-claude|A new way to reflect with Claude]]
-- 2026-07-07 · Mobile and Desktop: [[Changes/Claude/2026-07-07-claude-cowork-on-web-and-mobile|Claude Cowork on web and mobile]]
+- 2026-07-07 · Agent Mode: [[Changes/Claude/2026-07-07-claude-cowork-on-web-and-mobile|Claude Cowork on web and mobile]]
 - 2026-07-07 · Apps and Integrations: [[Changes/Claude/2026-07-07-write-tools-for-the-microsoft-365-connector|Write tools for the Microsoft 365 connector]]
 - 2026-07-01 · Model Support: [[Changes/Claude/2026-07-01-model-entitlements-for-enterprise-plans-beta|Model entitlements for Enterprise plans (beta)]]
 - 2026-06-30 · Model Support: [[Changes/Claude/2026-06-30-claude-sonnet-5-launch|Claude Sonnet 5 launch]]
@@ -211,7 +211,7 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2026-06-23 · Apps and Integrations: [[Changes/Claude/2026-06-23-delegate-work-to-claude-in-slack-with-claude-tag|Delegate work to Claude in Slack with Claude Tag]]
 - 2026-06-12 · Apps and Integrations: [[Changes/Claude/2026-06-12-edit-claude-s-drafts-in-place|Edit Claude’s drafts in place]]
 - 2026-06-09 · Model Support: [[Changes/Claude/2026-06-09-claude-fable-5-launch|Claude Fable 5 launch]]
-- 2026-06-02 · Enterprise and Administration: [[Changes/Claude/2026-06-02-enterprise-plans-can-manage-admin-permissions-with-custom-roles|Enterprise plans can manage admin permissions with custom roles]]
+- 2026-06-02 · Safety and Privacy: [[Changes/Claude/2026-06-02-enterprise-plans-can-manage-admin-permissions-with-custom-roles|Enterprise plans can manage admin permissions with custom roles]]
 - 2026-05-28 · Apps and Integrations: [[Changes/Claude/2026-05-28-enterprise-plans-can-manage-connector-access-with-custom-roles|Enterprise plans can manage connector access with custom roles]]
 - 2026-05-28 · Model Support: [[Changes/Claude/2026-05-28-claude-opus-4-8-launch|Claude Opus 4.8 launch]]
 - 2026-05-21 · Safety and Privacy: [[Changes/Claude/2026-05-21-claude-now-works-with-more-security-and-compliance-tools|Claude now works with more security and compliance tools]]
@@ -219,7 +219,7 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2026-04-16 · Model Support: [[Changes/Claude/2026-04-16-claude-opus-4-7-launch|Claude Opus 4.7 launch]]
 - 2026-04-09 · Mobile and Desktop: [[Changes/Claude/2026-04-09-claude-cowork-generally-available|Claude Cowork generally available]]
 - 2026-04-09 · Enterprise and Administration: [[Changes/Claude/2026-04-09-role-based-access-controls-for-enterprise-plans|Role-based access controls for Enterprise plans]]
-- 2026-03-25 · Mobile and Desktop: [[Changes/Claude/2026-03-25-interactive-apps-in-claude-for-ios-and-android|Interactive apps in Claude for iOS and Android]]
+- 2026-03-25 · Apps and Integrations: [[Changes/Claude/2026-03-25-interactive-apps-in-claude-for-ios-and-android|Interactive apps in Claude for iOS and Android]]
 - 2026-03-17 · Agent Mode: [[Changes/Claude/2026-03-17-control-cowork-from-your-phone-with-a-persistent-thread-research-preview-for-pro|Control Cowork from your phone with a persistent thread (research preview for Pro/Max)]]
 - 2026-03-11 · Context Window: [[Changes/Claude/2026-03-11-work-across-excel-and-powerpoint|Work across Excel and PowerPoint]]
 - 2026-03-02 · Memory and Personalization: [[Changes/Claude/2026-03-02-memory-for-free-users|Memory for free users]]
@@ -233,13 +233,13 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2026-01-16 · Mobile and Desktop: [[Changes/Claude/2026-01-16-cowork-research-preview-expanded-to-pro-plans|Cowork research preview expanded to Pro plans]]
 - 2026-01-16 · Model Support: [[Changes/Claude/2026-01-16-opus-4-and-4-1-deprecated-from-claude-and-claude-code|Opus 4 and 4.1 deprecated from Claude and Claude Code]]
 - 2026-01-16 · Collaboration: [[Changes/Claude/2026-01-16-claude-code-access-added-to-team-plan-standard-seats|Claude Code access added to Team plan Standard seats]]
-- 2026-01-12 · Mobile and Desktop: [[Changes/Claude/2026-01-12-cowork-research-preview-on-claude-desktop-macos-only-for-max-plans|Cowork research preview on Claude Desktop (macOS only) for Max plans]]
+- 2026-01-12 · Apps and Integrations: [[Changes/Claude/2026-01-12-cowork-research-preview-on-claude-desktop-macos-only-for-max-plans|Cowork research preview on Claude Desktop (macOS only) for Max plans]]
 - 2026-01-12 · Mobile and Desktop: [[Changes/Claude/2026-01-12-health-and-fitness-data-on-claude-mobile|Health and fitness data on Claude Mobile]]
 - 2026-01-12 · Enterprise and Administration: [[Changes/Claude/2026-01-12-hipaa-ready-enterprise-plans|HIPAA-ready Enterprise plans]]
 
 **2025** · 24 cards
 
-- 2025-12-18 · Agent Mode: [[Changes/Claude/2025-12-18-skills-for-organizations-partners-and-the-ecosystem|Skills for organizations, partners, and the ecosystem]]
+- 2025-12-18 · Apps and Integrations: [[Changes/Claude/2025-12-18-skills-for-organizations-partners-and-the-ecosystem|Skills for organizations, partners, and the ecosystem]]
 - 2025-12-18 · Enterprise and Administration: [[Changes/Claude/2025-12-18-claude-in-chrome-updates|Claude in Chrome updates]]
 - 2025-11-24 · Model Support: [[Changes/Claude/2025-11-24-claude-opus-4-5-launch|Claude Opus 4.5 launch]]
 - 2025-11-24 · Reliability and Performance: [[Changes/Claude/2025-11-24-claude-for-excel-beta-release|Claude for Excel beta release]]
@@ -248,7 +248,7 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2025-10-15 · Model Support: [[Changes/Claude/2025-10-15-claude-haiku-4-5-launch|Claude Haiku 4.5 launch]]
 - 2025-10-15 · Model Support: [[Changes/Claude/2025-10-15-claude-in-chrome-updates|Claude in Chrome updates]]
 - 2025-09-29 · Model Support: [[Changes/Claude/2025-09-29-claude-sonnet-4-5-launch|Claude Sonnet 4.5 launch]]
-- 2025-09-29 · Mobile and Desktop: [[Changes/Claude/2025-09-29-creating-and-editing-files-with-claude-for-pro-plans-and-mobile|Creating and editing files with Claude for Pro plans and mobile]]
+- 2025-09-29 · Files and Data: [[Changes/Claude/2025-09-29-creating-and-editing-files-with-claude-for-pro-plans-and-mobile|Creating and editing files with Claude for Pro plans and mobile]]
 - 2025-09-18 · Memory and Personalization: [[Changes/Claude/2025-09-18-claude-s-memory-on-enterprise-plans|Claude’s memory on Enterprise plans]]
 - 2025-09-11 · Memory and Personalization: [[Changes/Claude/2025-09-11-claude-s-memory-on-team-plans-and-incognito-chats-for-free-pro-max-and-team-plan|Claude’s memory on Team plans and incognito chats for free, Pro, Max, and Team plans]]
 - 2025-09-09 · Files and Data: [[Changes/Claude/2025-09-09-creating-and-editing-files-with-claude|Creating and editing files with Claude]]

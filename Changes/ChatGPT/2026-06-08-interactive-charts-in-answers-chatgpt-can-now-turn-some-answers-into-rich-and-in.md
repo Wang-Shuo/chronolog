@@ -1,24 +1,23 @@
 ---
 card_id: chatgpt-2026-06-08-6e32ab
 date: '2026-06-08'
-description: 'ChatGPT · 2026-06-08 · Files and Data: Interactive charts in answers:
-  ChatGPT can now turn some answers into rich and interactive bar, line, pie, and
-  scatter…'
+description: 'ChatGPT · 2026-06-08 · Artifact Creation: Interactive charts in answers:
+  ChatGPT can now turn some answers into rich and interactive bar, line, pie, and…'
 diffusion:
-  first_in_tracked: '[[Changes/Descript/2019-09-18-in-document-export-there-s-a-field-where-the-user-can-add-the-number-of-seconds|Timecode
-    offset]]'
+  first_in_tracked: '[[Changes/Notion/2022-05-10-bring-files-from-pitch-amplitude-grid-hex-into-notion|Bring
+    files from Pitch, Amplitude, GRID & Hex into Notion]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 2455
+  lag_days: 1490
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
-  theme: file-data
+  theme: artifact-creation
   tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 4ee1ab60a37bac54f2aad63839d0b99f12ecb4bcc0d114bbaba5b792335eeee6
+machine_hash: 5f51e3f70ed59ffe5d108ad51443a62fc1fad8616d52e1ee859a10f997b97195
 product: chatgpt
 product_name: ChatGPT
 record:
@@ -44,22 +43,19 @@ record:
   slug: interactive-charts-in-answers-chatgpt-can-now-turn-some-answers-into-rich-and-in
   source_release: chatgpt-2026-06-08-chatgpt-app-experience-updates-d15f55c5
   source_type: chatgpt_changelog
-  theme: file-data
-  theme_matches: []
-  theme_resolution: manual-backfill-review-v1
+  theme: artifact-creation
+  theme_resolution: semantic-boundary-review-v1
   title: Interactive charts in answers
   type: change
 related_changes:
-- '[[Changes/Cursor/2026-06-04-design-mode-is-now-available-in-canvases|Design Mode
-  in canvases]]'
-- '[[Changes/Cursor/2026-06-04-improved-the-agent-s-ability-to-fix-canvas-type-errors|Improved
-  the agent''s ability to fix canvas type errors]]'
-- '[[Changes/Cursor/2026-06-04-0-1-6-release-and-analytics-cursor-sdk-0-1-6-documents-the-buildkite-release-pat|0.1.6
-  release and analytics]]'
+- '[[Changes/Notion/2022-05-10-bring-files-from-pitch-amplitude-grid-hex-into-notion|Bring
+  files from Pitch, Amplitude, GRID & Hex into Notion]]'
+- '[[Changes/Lovable/2025-01-28-when-creating-signup-and-login-flows-lovable-builds-custom-authentication-uis-ta|When
+  creating signup and login flows, Lovable builds custom authentication UIs…]]'
 scope: Web, iOS, and Android
 source_release: '[[Releases/ChatGPT/chatgpt-2026-06-08-chatgpt-app-experience-updates-d15f55c5|chatgpt-2026-06-08-chatgpt-app-experience-updates-d15f55c5]]'
 source_type: chatgpt_changelog
-theme: file-data
+theme: artifact-creation
 title: Interactive charts in answers
 type: change
 ---
@@ -67,7 +63,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # Interactive charts in answers
 
-**ChatGPT** · 2026-06-08 · [[Themes/file-data|Files and Data]] · Web, iOS, and Android · [Official source](https://help.openai.com/en/articles/6825453-chatgpt-release-notes#chatgpt-app-experience-updates) · from [[Releases/ChatGPT/chatgpt-2026-06-08-chatgpt-app-experience-updates-d15f55c5|ChatGPT app experience updates]]
+**ChatGPT** · 2026-06-08 · [[Themes/artifact-creation|Artifact Creation]] · Web, iOS, and Android · [Official source](https://help.openai.com/en/articles/6825453-chatgpt-release-notes#chatgpt-app-experience-updates) · from [[Releases/ChatGPT/chatgpt-2026-06-08-chatgpt-app-experience-updates-d15f55c5|ChatGPT app experience updates]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -91,16 +89,16 @@ type: change
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Files and Data
+## Nearby in Artifact Creation
 
-- Earlier: 2026-06-04 · Cursor · [[Changes/Cursor/2026-06-04-0-1-6-release-and-analytics-cursor-sdk-0-1-6-documents-the-buildkite-release-pat|0.1.6 release and analytics]]
-- Later: 2026-06-09 · AnythingLLM · [[Changes/AnythingLLM/2026-06-09-feat-make-document-sync-stale-after-interval-configurable-by-sanidhyasin-in-http|feat: make document sync stale-after interval configurable]]
+- Earlier: 2025-01-28 · Lovable · [[Changes/Lovable/2025-01-28-when-creating-signup-and-login-flows-lovable-builds-custom-authentication-uis-ta|When creating signup and login flows, Lovable builds custom authentication UIs…]]
+- Later: 2026-07-09 · ChatGPT · [[Changes/ChatGPT/2026-07-09-chatgpt-sites-lets-you-turn-your-work-or-ideas-into-an-interactive-website-or-li|ChatGPT Sites lets you turn your work or ideas into an interactive website…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-in-document-export-there-s-a-field-where-the-user-can-add-the-number-of-seconds|Timecode offset]]
+- Earliest classified record in the tracked set (unreviewed): 2022-05-10 · Notion · [[Changes/Notion/2022-05-10-bring-files-from-pitch-amplitude-grid-hex-into-notion|Bring files from Pitch, Amplitude, GRID & Hex into Notion]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

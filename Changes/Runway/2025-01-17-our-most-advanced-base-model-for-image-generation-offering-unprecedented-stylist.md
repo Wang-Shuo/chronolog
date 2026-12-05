@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 6e68974f8bfda48eca75cb90ccf5051d14387a5268aa2bd1a36e340c7d37cba2
+machine_hash: af8dfa352e2c79a4b3cb8f8a28ce080024bb1671f9084517ad75b254dcef59cb
 product: runway
 product_name: Runway
 record:
@@ -73,6 +73,8 @@ type: change
 # Frames
 
 **Runway** · 2025-01-17 · [[Themes/image-generation|Image Generation]] · [Official source](https://runway.com/changelog) · from [[Releases/Runway/runway-2025-01-17-2025-01-17-frames-3145bfff|Frames]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -95,7 +97,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-06-26 · Descript · [[Changes/Descript/2023-06-26-text-to-image-generation|Text-to-image generation]]
+- Earliest classified record in the tracked set (unreviewed): 2023-06-26 · Descript · [[Changes/Descript/2023-06-26-text-to-image-generation|Text-to-image generation]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

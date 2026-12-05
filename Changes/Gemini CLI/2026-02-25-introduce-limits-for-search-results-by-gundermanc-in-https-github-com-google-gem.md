@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 42075779836a6b0b283da1d11599c1149f3b96e838d6e13cea2f7d7d382d8b89
+machine_hash: 2951469afb29bf38cd035e5fb70762900ba48578d410a7c4780751bb6e3a9ced
 product: gemini-cli
 product_name: Gemini CLI
 record:
@@ -41,9 +41,10 @@ record:
   title: Introduce limits for search results
   type: change
 related_changes:
-- '[[Changes/Replit/2026-02-20-skills-search|Skills Search]]'
 - '[[Changes/Open WebUI/2026-02-23-4-search-and-browsing-changes-in-v0-8-4|4 Search
   and Browsing changes in v0.8.4]]'
+- '[[Changes/Microsoft 365 Copilot/2026-02-24-out-of-box-filter-support-for-data-sources-in-copilot-search-web-microsoft-365-c|Out-of-box
+  filter support for data sources in Copilot Search…]]'
 - '[[Changes/Ollama/2026-02-24-ollama-s-app-will-now-allow-models-that-support-tools-to-use-web-search-capabili|Ollama''s
   app will now allow models that support tools to use web search capabilities]]'
 source_release: '[[Releases/Gemini CLI/gemini-cli-2026-02-25-v0-30-0-github-290144121-620926b3|gemini-cli-2026-02-25-v0-30-0-github-290144121-620926b3]]'
@@ -57,6 +58,8 @@ type: change
 # Introduce limits for search results
 
 **Gemini CLI** · 2026-02-25 · [[Themes/search-browsing|Search and Browsing]] · [Official source](https://github.com/google-gemini/gemini-cli/releases/tag/v0.30.0) · from [[Releases/Gemini CLI/gemini-cli-2026-02-25-v0-30-0-github-290144121-620926b3|Release v0.30.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -69,7 +72,6 @@ type: change
 ## Also in this release
 
 - [[Changes/Gemini CLI/2026-02-25-feat-plan-document-and-validate-plan-mode-policy-overrides-by-jerop-in-https-git|feat(plan): document and validate Plan Mode policy overrides]] · Files and Data
-- [[Changes/Gemini CLI/2026-02-25-8-model-support-changes-in-v0-30-0|8 Model Support changes in v0.30.0]] · Model Support
 - [[Changes/Gemini CLI/2026-02-25-2-context-window-changes-in-v0-30-0|2 Context Window changes in v0.30.0]] · Context Window
 - [[Changes/Gemini CLI/2026-02-25-enable-in-cli-extension-management-commands-for-team-by-chrstnb-in-https-github|Enable in-CLI extension management commands for team]] · Collaboration
 - [[Changes/Gemini CLI/2026-02-25-test-evals-mark-all-save-memory-evals-as-usually-passes-due-to-unreliability-by|test(evals): mark all save_memory evals as USUALLY_PASSES due to unreliability]] · Memory and Personalization
@@ -81,6 +83,7 @@ type: change
 - [[Changes/Gemini CLI/2026-02-25-feat-plan-hide-plan-write-and-edit-operations-on-plans-in-plan-mode-by-jerop-in|feat(plan): hide plan write and edit operations on plans in Plan Mode]] · Editor Experience
 - [[Changes/Gemini CLI/2026-02-25-feat-admin-add-admin-controls-documentation-by-skeshive-in-https-github-com-goog|feat(admin): Add admin controls documentation]] · Enterprise and Administration
 - [[Changes/Gemini CLI/2026-02-25-2-reliability-and-performance-changes-in-v0-30-0|2 Reliability and Performance changes in v0.30.0]] · Reliability and Performance
+- [[Changes/Gemini CLI/2026-02-25-8-model-support-changes-in-v0-30-0|8 other changes in v0.30.0]] · Other changes
 - [[Changes/Gemini CLI/2026-02-25-53-other-changes-in-v0-30-0|53 other changes in v0.30.0]] · Other changes
 <!-- chronolog:end -->
 
@@ -94,7 +97,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-05-28 · Descript · [[Changes/Descript/2020-05-28-added-ability-to-batch-delete-ignore-search-results|Added ability to batch delete/ignore search results]]
+- Earliest classified record in the tracked set (unreviewed): 2020-05-28 · Descript · [[Changes/Descript/2020-05-28-added-ability-to-batch-delete-ignore-search-results|Added ability to batch delete/ignore search results]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

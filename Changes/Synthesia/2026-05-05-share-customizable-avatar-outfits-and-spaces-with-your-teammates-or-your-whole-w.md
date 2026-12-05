@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 126048091240feffb423ff4d4d0a909c9e22a3573e412de0ff25d2988f33221f
+machine_hash: af414078f228836312c6d3c038f18373286911c67e07a67f5ae3ff1aecee8544
 product: synthesia
 product_name: Synthesia
 record:
@@ -41,6 +41,12 @@ record:
   theme: collaboration
   theme_matches: []
   theme_resolution: manual-semantic-rule-v1
+  theme_review:
+    rationale: Avatar assets can be shared with teammates or a workspace.
+    reviewed_on: '2026-11-10'
+    reviewer: Codex · archived-evidence semantic review
+    source_sha256: f6edde23292b2ce3c0cbf32b35ec7531f80b93314a69aebe642151ff0a80a0ca
+    theme: collaboration
   title: Share avatar outfits and spaces
   type: change
 related_changes:
@@ -61,6 +67,8 @@ type: change
 # Share avatar outfits and spaces
 
 **Synthesia** · 2026-05-05 · [[Themes/collaboration|Collaboration]] · [Official source](https://www.synthesia.io/updates/share-avatar-outfits-and-spaces) · from [[Releases/Synthesia/synthesia-2026-05-05-https-www-synthesia-io-updates-share-avatar-outfits-and-spaces-21122dc6|Share avatar outfits and spaces]]
+
+Theme classification reviewed: 2026-11-10 · Codex · archived-evidence semantic review. This is not a capability launch-date review.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -83,7 +91,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
+- Earliest classified record in the tracked set (unreviewed): 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

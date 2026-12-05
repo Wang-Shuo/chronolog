@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: d448f9e0ee976a79401e0cb8158eb3d37d0c64019f8f671a81a4e7ce435685e5
+machine_hash: 7faefa73bddf7633f7afd02d21849cb83c35369b731bf597efe6698609e6578e
 product: heygen
 product_name: HeyGen
 record:
@@ -65,6 +65,8 @@ type: change
 # 2 Enterprise and Administration changes in August 2026 Enterprise Releases
 
 **HeyGen** · 2026-08-07 · [[Themes/enterprise-admin|Enterprise and Administration]] · Digest · [Official source](https://heygen.noticeable.news/publications/august-2026-enterprise-releases) · from [[Releases/HeyGen/heygen-2026-08-07-https-heygen-noticeable-news-publications-august-2026-enterprise-ee1eb69b|August 2026 Enterprise Releases]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -92,7 +94,7 @@ Source: https://heygen.noticeable.news/publications/august-2026-enterprise-relea
 - [[Changes/HeyGen/2026-08-07-a-enterprise-plan-features|A) Enterprise plan features]] · Enterprise and Administration
 - [[Changes/HeyGen/2026-08-07-why-it-matters|Why it matters]] · Enterprise and Administration
 - [[Changes/HeyGen/2026-08-07-advanced-settings-redesign|Advanced settings redesign]] · Voice and Audio
-- [[Changes/HeyGen/2026-08-07-when-users-enable-generate-script-with-ai-they-can-now-specify-the-script-s-goal|When users enable Generate Script with AI , they can now specify the script’s goal…]] · Memory and Personalization
+- [[Changes/HeyGen/2026-08-07-when-users-enable-generate-script-with-ai-they-can-now-specify-the-script-s-goal|When users enable Generate Script with AI , they can now specify the script’s goal…]] · Video Generation
 - [[Changes/HeyGen/2026-08-07-why-it-matters-991e65|Why it matters]] · Enterprise and Administration
 - [[Changes/HeyGen/2026-08-07-video-podcast|Video podcast]] · Voice and Audio
 - [[Changes/HeyGen/2026-08-07-caption-clarity-in-download-modal|Caption clarity in download modal]] · Multimodal Input
@@ -113,7 +115,7 @@ Source: https://heygen.noticeable.news/publications/august-2026-enterprise-relea
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
+- Earliest classified record in the tracked set (unreviewed): 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

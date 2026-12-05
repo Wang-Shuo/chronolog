@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: pricing
-machine_hash: 5a365ac9e8404f4a5aacd02261e04e01271c8fa3c5864f93c02fabce259c70a4
+machine_hash: 513baea8c6e6f12d13f8ddbd8b1d6a3f4a1bb4993ed1e019f45841b5c8dc3db9
 product: lovable
 product_name: Lovable
 record:
@@ -74,6 +74,8 @@ type: change
 # Share your Lovable invite link from your phone
 
 **Lovable** · 2026-09-10 · [[Themes/pricing-model|Pricing Model]] · Pricing · [Official source](https://docs.lovable.dev/changelog) · from [[Releases/Lovable/lovable-2026-09-10-2026-09-10-3c3f563a|Lovable updates — 2026-09-10]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,10 +88,10 @@ type: change
 ## Also in this release
 
 - [[Changes/Lovable/2026-09-10-chat-connectors-canva-and-wispr-flow|Chat connectors: Canva and Wispr Flow]] · Apps and Integrations
-- [[Changes/Lovable/2026-09-10-lovable-mcp-now-works-with-grok|Lovable MCP now works with Grok]] · Apps and Integrations
-- [[Changes/Lovable/2026-09-10-see-what-is-inside-a-zip-before-lovable-uses-it|See what is inside a ZIP before Lovable uses it]] · Context Window
+- [[Changes/Lovable/2026-09-10-lovable-mcp-now-works-with-grok|Lovable MCP now works with Grok]] · Account and Access
 - [[Changes/Lovable/2026-09-10-sync-your-project-with-bitbucket-cloud|Sync your project with Bitbucket Cloud]] · Editor Experience
 - [[Changes/Lovable/2026-09-10-connect-your-app-to-cloudflare-api|Connect your app to Cloudflare API]] · Apps and Integrations
+- [[Changes/Lovable/2026-09-10-see-what-is-inside-a-zip-before-lovable-uses-it|See what is inside a ZIP before Lovable uses it]] · Other changes
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
@@ -102,7 +104,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

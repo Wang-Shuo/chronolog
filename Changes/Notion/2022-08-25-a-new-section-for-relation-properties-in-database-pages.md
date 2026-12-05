@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: f0f67bdcdab74bc3c1e4e0dcb40432be1904781ec229b6f8ccfde81f181ff6f6
+machine_hash: 68fab69b415f3c16dc4ce784cc2e1a824f17f4e107bdcdcd44864039fb4b0cc4
 product: notion
 product_name: Notion
 record:
@@ -75,6 +75,8 @@ type: change
 # A new section for relation properties in database pages
 
 **Notion** · 2022-08-25 · [[Themes/editor-experience|Editor Experience]] · Launch · [Official source](https://www.notion.com/releases/2022-08-25) · from [[Releases/Notion/notion-2022-08-25-https-www-notion-com-releases-2022-08-25-3c4bbec4|Easier database editing & more]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -108,7 +110,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

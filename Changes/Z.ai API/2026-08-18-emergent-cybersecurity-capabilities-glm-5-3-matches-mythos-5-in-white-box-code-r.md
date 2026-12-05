@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: fb571f93c163313502f34144989ff2826df29e1e06ebd2f2fb1f466afbaaf078
+machine_hash: 42174e747988235b20e661ba3a9fd58f5449ca151fdbc40e355f23394616e923
 product: zai-api
 product_name: Z.ai API
 record:
@@ -84,6 +84,8 @@ type: change
 # Emergent Cybersecurity Capabilities
 
 **Z.ai API** · 2026-08-18 · [[Themes/safety-privacy|Safety and Privacy]] · [Official source](https://docs.z.ai/release-notes/new-released) · from [[Releases/Z.ai API/zai-api-2026-08-18-2026-08-18-glm-5-3-941e60d2|GLM-5.3]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -95,7 +97,7 @@ type: change
 <!-- chronolog:begin region="context" -->
 ## Also in this release
 
-- [[Changes/Z.ai API/2026-08-18-stronger-coding-capabilities-glm-5-3-delivers-a-significant-improvement-in-codin|Stronger Coding Capabilities]] · Developer Workflow
+- [[Changes/Z.ai API/2026-08-18-stronger-coding-capabilities-glm-5-3-delivers-a-significant-improvement-in-codin|Stronger Coding Capabilities]] · Model Support
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
@@ -108,7 +110,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

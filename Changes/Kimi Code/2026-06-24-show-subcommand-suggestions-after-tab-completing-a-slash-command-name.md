@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: c7adb0c6e4d79a5a0ebc46070c22aee8098c0545334324dd62e720652a833eed
+machine_hash: 2bd0895b42c4ac08f2afcda8ac8349dbfdd9b150b1355c0b9dcd4aaf3fed3c7e
 product: kimi-code
 product_name: Kimi Code
 record:
@@ -57,6 +57,8 @@ type: change
 # Show subcommand suggestions after Tab-completing a slash command name
 
 **Kimi Code** · 2026-06-24 · [[Themes/editor-experience|Editor Experience]] · [Official source](https://github.com/MoonshotAI/kimi-code/blob/main/docs/en/release-notes/changelog.md) · from [[Releases/Kimi Code/kimi-code-2026-06-24-0-19-2-5e4b18ae|Kimi Code 0.19.2 (2026-06-24)]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -85,7 +87,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

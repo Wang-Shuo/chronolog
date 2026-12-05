@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 20b78f8c30c3c68adb5292da0babd6802dfb10487de9cdb7a1c8aabb7e26043f
+machine_hash: ec172c0689fdf8dcb091bb5e857efac09e8ca2c29fa05adb194c53996fb55059
 product: raycast
 product_name: Raycast
 record:
@@ -64,6 +64,8 @@ type: change
 # Disable the Show events in menu bar preference by dragging the Calendar Events Menu…
 
 **Raycast** · 2022-09-28 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://www.raycast.com/changelog/macos-v1/1-40-0) · from [[Releases/Raycast/raycast-2022-09-28-macos-v1-1-40-0-22c8b088|Raycast macos-v1 1.40.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -76,7 +78,7 @@ type: change
 ## Also in this release
 
 - [[Changes/Raycast/2022-09-28-improved-calculator|Improved Calculator]] · Reliability and Performance
-- [[Changes/Raycast/2022-09-28-root-search-search-index-is-partially-rebuilt-after-each-triggered-search-result|Root Search : Search index is partially rebuilt after each triggered search result]] · Search and Browsing
+- [[Changes/Raycast/2022-09-28-root-search-search-index-is-partially-rebuilt-after-each-triggered-search-result|Root Search : Search index is partially rebuilt after each triggered search result]] · Interface Experience
 - [[Changes/Raycast/2022-09-28-lightsaber-we-have-temporarily-removed-the-lightsaber-command|Lightsaber: We have temporarily removed the Lightsaber command]] · Developer Workflow
 - [[Changes/Raycast/2022-09-28-2-apps-and-integrations-changes-in-raycast-macos-v1-1-40-0|2 Apps and Integrations changes in Raycast macos-v1 1.40.0]] · Apps and Integrations
 - [[Changes/Raycast/2022-09-28-8-other-changes-in-raycast-macos-v1-1-40-0|8 other changes in Raycast macos-v1 1.40.0]] · Other changes
@@ -86,13 +88,13 @@ type: change
 ## Nearby in Interface Experience
 
 - Earlier: 2022-08-18 · Raycast · [[Changes/Raycast/2022-08-18-2-interface-experience-changes-in-raycast-macos-v1-1-39-0|2 Interface Experience changes in Raycast macos-v1 1.39.0]]
-- Later: 2022-11-23 · Raycast · [[Changes/Raycast/2022-11-23-preferences-you-can-now-edit-the-alias-or-hotkey-of-next-previous-display-window|Preferences : You can now edit the alias or hotkey of “Next/Previous Display” window…]]
+- Later: 2022-10-26 · Raycast · [[Changes/Raycast/2022-10-26-root-search-newly-installed-apps-and-extensions-are-up-ranked-and-get-suggested|Root Search: Newly installed apps and extensions are up-ranked and get suggested]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

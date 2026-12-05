@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 5dd4e965654d00beb6921b36d6ed1f058ed866886fa1efa3058682f4ff2c8f45
+machine_hash: 035f67ab66db7ec9933671d5d3a2ffc5adc7e2f2d301b773c137ebc89a2cc739
 product: cline
 product_name: Cline
 record:
@@ -56,6 +56,8 @@ type: change
 # Enterprise docs
 
 **Cline** · 2025-12-11 · [[Themes/enterprise-admin|Enterprise and Administration]] · [Official source](https://github.com/cline/cline/releases/tag/v3.41.0) · from [[Releases/Cline/cline-2025-12-11-v3-41-0-github-269664920-dcb387db|v3.41.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,7 +89,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
+- Earliest classified record in the tracked set (unreviewed): 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

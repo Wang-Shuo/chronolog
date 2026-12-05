@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: fe223b0862b9004ed782e4e31ce5af169972d9892814b1616f2439eb316e9108
+machine_hash: c58cefe2c19583e448d7f6a83a9f12d27ee65b6d2d47e1bddf26a12410905cd0
 product: openhands
 product_name: OpenHands
 record:
@@ -57,6 +57,8 @@ type: change
 # Added refresh button to the Changes tab
 
 **OpenHands** · 2025-12-30 · [[Themes/editor-experience|Editor Experience]] · [Official source](https://github.com/OpenHands/OpenHands/releases/tag/1.1.0) · from [[Releases/OpenHands/openhands-2025-12-30-1-1-0-github-273438720-22c53f63|1.1.0 - 2025-12-30]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -83,7 +85,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

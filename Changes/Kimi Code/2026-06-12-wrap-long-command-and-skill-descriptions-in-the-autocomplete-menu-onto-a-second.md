@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 5498ae4952ec21b59767af5796893e7803106c4f98a636710c0b299c0c4d4798
+machine_hash: 75c042a5382bae0bc37c186f4f59143acf636184094e7f22e17673215c321304
 product: kimi-code
 product_name: Kimi Code
 record:
@@ -72,6 +72,8 @@ type: change
 # Wrap long command and skill descriptions in the autocomplete menu onto a second line…
 
 **Kimi Code** · 2026-06-12 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://github.com/MoonshotAI/kimi-code/blob/main/docs/en/release-notes/changelog.md) · from [[Releases/Kimi Code/kimi-code-2026-06-12-0-14-1-5e25c990|Kimi Code 0.14.1 (2026-06-12)]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -102,7 +104,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

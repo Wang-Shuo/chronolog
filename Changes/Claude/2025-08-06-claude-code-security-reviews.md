@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 67edae75cb02dfa4482f14290622be4110bdc92cd652764dd6d0adbaeab1d826
+machine_hash: 2f612e98d17cf5404634b454c890f42988625d55253b9778f3160f3a3e97ef15
 product: claude
 product_name: Claude
 record:
@@ -64,6 +64,8 @@ type: change
 # Claude Code Security Reviews
 
 **Claude** · 2025-08-06 · [[Themes/safety-privacy|Safety and Privacy]] · Launch · [Official source](https://support.claude.com/en/articles/12138966-release-notes#h_62941e7319) · from [[Releases/Claude/claude-2025-08-06-2025-08-06-0a3b54f6|Claude updates — 2025-08-06]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -90,7 +92,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

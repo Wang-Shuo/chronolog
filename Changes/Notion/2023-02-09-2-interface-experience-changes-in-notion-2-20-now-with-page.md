@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 397afed40b233dce1d80b3fb9e794a76fdc7001231dae6fa45bd335d2e384f80
+machine_hash: 8619d8342ef4a8578f906e45651cafdda448200d631f30ac3481e8225bf31d63
 product: notion
 product_name: Notion
 record:
@@ -61,6 +61,8 @@ type: change
 # 2 Interface Experience changes in Notion 2.20, now with page…
 
 **Notion** · 2023-02-09 · [[Themes/interface-experience|Interface Experience]] · Digest · [Official source](https://www.notion.com/releases/2023-02-09) · from [[Releases/Notion/notion-2023-02-09-https-www-notion-com-releases-2023-02-09-cab04881|Notion 2.20, now with page and workspace analytics]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -94,7 +96,7 @@ Source: https://www.notion.com/releases/2023-02-09
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 0bd651bc0b3befc2b04a4a7d9847a7d4301e9fd8b2ba629535638cadd38e3753
+machine_hash: 446e296f5ba780b92fb5da5d8639de56290d4a56acf0ba0191c3fbffb4dea802
 product: v0
 product_name: v0
 record:
@@ -58,6 +58,8 @@ type: change
 # Improved chat sidebar width for better screen space
 
 **v0** · 2026-03-03 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://v0.app/changelog#2026-03-03) · from [[Releases/v0/v0-2026-03-03-2026-03-03-489f9d67|Bug fixes and improvements for Mar 3rd]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -85,7 +87,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

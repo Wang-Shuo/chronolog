@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: fe0880db2633908ccc7a582f044499b8bbe55878290c378a2279168e2c6b3053
+machine_hash: 6056b13af03085ae29ef2be3af16a0a931daf9f336a15958fcf43de48775961a
 product: v0
 product_name: v0
 record:
@@ -69,6 +69,8 @@ type: change
 # 4 Collaboration changes in Slash commands, the Shopify…
 
 **v0** · 2026-07-21 · [[Themes/collaboration|Collaboration]] · Digest · [Official source](https://v0.app/changelog#2026-07-21) · from [[Releases/v0/v0-2026-07-21-2026-07-21-009a4b0a|Slash commands, the Shopify integration, and a Snowflake reliability pass]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -92,7 +94,7 @@ Source: https://v0.app/changelog#2026-07-21
 - [[Changes/v0/2026-07-21-design-systems-personal-scope-imports-save-to-your-own-memory-the-selector-reset|Design systems: personal-scope imports save to your own memory, the selector resets…]] · Memory and Personalization
 - [[Changes/v0/2026-07-21-2-interface-experience-changes-in-slash-commands-the-shopify|2 Interface Experience changes in Slash commands, the Shopify…]] · Interface Experience
 - [[Changes/v0/2026-07-21-canceled-plans-show-the-subscription-end-date-in-the-credit-balance-and-checkout|Canceled plans show the subscription end date in the credit balance, and checkout…]] · Pricing Model
-- [[Changes/v0/2026-07-21-typed-prompts-survive-clarifying-questions-permission-approvals-and-queued-submi|Typed prompts survive clarifying questions, permission approvals, and queued…]] · Safety and Privacy
+- [[Changes/v0/2026-07-21-typed-prompts-survive-clarifying-questions-permission-approvals-and-queued-submi|Typed prompts survive clarifying questions, permission approvals, and queued…]] · Interface Experience
 - [[Changes/v0/2026-07-21-agent-auto-pushes-retry-after-rebasing-when-a-push-is-rejected-as-non-fast-forwa|Agent auto-pushes retry after rebasing when a push is rejected as non-fast-forward…]] · Agent Mode
 - [[Changes/v0/2026-07-21-enterprise-managed-users-are-surfaced-in-the-web-ui-and-their-profiles-are-alway|Enterprise Managed Users are surfaced in the web UI, and their profiles are always private]] · Enterprise and Administration
 - [[Changes/v0/2026-07-21-2-developer-workflow-changes-in-slash-commands-the-shopify|2 Developer Workflow changes in Slash commands, the Shopify…]] · Developer Workflow
@@ -110,7 +112,7 @@ Source: https://v0.app/changelog#2026-07-21
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
+- Earliest classified record in the tracked set (unreviewed): 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

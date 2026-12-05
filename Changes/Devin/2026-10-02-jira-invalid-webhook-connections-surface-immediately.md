@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 64763e6d9bda75ddf41ffda6973cf67bafe712239666ed686f5959cff3d5fc58
+machine_hash: 4595f8efb33597473103ff9f9fc5d36c0700d71f10684a9c73715680bd802163
 product: devin
 product_name: Devin
 record:
@@ -45,8 +45,8 @@ record:
   title: 'Jira: Invalid Webhook Connections Surface Immediately'
   type: change
 related_changes:
-- '[[Changes/Devin/2026-10-02-slack|Slack]]'
 - '[[Changes/Devin/2026-10-02-mcp-connect-card-in-sessions|MCP Connect Card in Sessions]]'
+- '[[Changes/Devin/2026-10-02-microsoft-teams-polish|Microsoft Teams Polish]]'
 - '[[Changes/Devin/2026-10-02-plugin-previews-before-install|Plugin Previews Before
   Install]]'
 source_release: '[[Releases/Devin/devin-2026-10-02-2026-10-02-3eeb4015|devin-2026-10-02-2026-10-02-3eeb4015]]'
@@ -60,6 +60,8 @@ type: change
 # Jira: Invalid Webhook Connections Surface Immediately
 
 **Devin** · 2026-10-02 · [[Themes/apps-integrations|Apps and Integrations]] · Launch · [Official source](https://docs.devin.ai/release-notes/2026) · from [[Releases/Devin/devin-2026-10-02-2026-10-02-3eeb4015|Devin updates — 2026-10-02]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -77,12 +79,12 @@ type: change
 - [[Changes/Devin/2026-10-02-sidebar-search-and-filters|Sidebar Search and Filters]] · Interface Experience
 - [[Changes/Devin/2026-10-02-github-comments-that-start-sessions-get-an-reaction|GitHub Comments That Start Sessions Get an 👀 Reaction]] · Developer Workflow
 - [[Changes/Devin/2026-10-02-mcp-connect-card-in-sessions|MCP Connect Card in Sessions]] · Apps and Integrations
-- [[Changes/Devin/2026-10-02-microsoft-teams-polish|Microsoft Teams Polish]] · Collaboration
+- [[Changes/Devin/2026-10-02-microsoft-teams-polish|Microsoft Teams Polish]] · Apps and Integrations
 - [[Changes/Devin/2026-10-02-test-recording-viewer-fullscreen|Test Recording Viewer Fullscreen]] · Interface Experience
 - [[Changes/Devin/2026-10-02-select-all-findings-of-a-severity|Select All Findings of a Severity]] · Safety and Privacy
 - [[Changes/Devin/2026-10-02-bitbucket-data-center-oauth-apps|Bitbucket Data Center OAuth Apps]] · Account and Access
 - [[Changes/Devin/2026-10-02-organization-and-enterprise-mcp-authentication-editors|Organization and Enterprise MCP Authentication Editors]] · Account and Access
-- [[Changes/Devin/2026-10-02-microsoft-teams-access-settings-are-enforced|Microsoft Teams Access Settings Are Enforced]] · Collaboration
+- [[Changes/Devin/2026-10-02-microsoft-teams-access-settings-are-enforced|Microsoft Teams Access Settings Are Enforced]] · Search and Browsing
 - [[Changes/Devin/2026-10-02-plugin-previews-before-install|Plugin Previews Before Install]] · Apps and Integrations
 - [[Changes/Devin/2026-10-02-outposts|Outposts]] · Editor Experience
 - [[Changes/Devin/2026-10-02-code-citations-link-to-the-file-at-the-cited-commit|Code Citations Link to the File at the Cited Commit]] · Developer Workflow
@@ -101,7 +103,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

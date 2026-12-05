@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 2e8f88918aa3c0d2dfcf0b5b386a4ea665c34b0e86987e6046ce2ce270c24e17
+machine_hash: 444cfa61ca73c8f49f96b383c5d97f64d1d48023fcdfbe07423af0c52d370061
 product: codex-cli
 product_name: Codex CLI
 record:
@@ -61,6 +61,8 @@ type: change
 # Published a version-only release with no merged pull request changes since `rust-v0.144.2`
 
 **Codex CLI** · 2026-07-13 · [[Themes/developer-workflow|Developer Workflow]] · [Official source](https://github.com/openai/codex/releases/tag/rust-v0.144.3) · from [[Releases/Codex CLI/codex-cli-2026-07-13-rust-v0-144-3-github-352954174-38c990aa|0.144.3]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -83,7 +85,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
+- Earliest classified record in the tracked set (unreviewed): 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

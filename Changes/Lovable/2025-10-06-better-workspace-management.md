@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 8a3650841bf11ac9aa91a9e7eeccaeb6c50902218c780cf9ff2f547fd800289e
+machine_hash: 6b6ab616145ea789559d5af6cd82d4c576cf88f5829c1b9b5b5a5c4760d94e53
 product: lovable
 product_name: Lovable
 record:
@@ -75,6 +75,8 @@ type: change
 # Better workspace management**
 
 **Lovable** · 2025-10-06 · [[Themes/safety-privacy|Safety and Privacy]] · [Official source](https://docs.lovable.dev/changelog) · from [[Releases/Lovable/lovable-2025-10-06-2025-10-06-d7db7508|Lovable updates — 2025-10-06]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,7 +89,7 @@ type: change
 ## Also in this release
 
 - [[Changes/Lovable/2025-10-06-lovable-cloud|Lovable Cloud]] · Account and Access
-- [[Changes/Lovable/2025-10-06-turn-your-files-into-apps|Turn your files into apps]] · Apps and Integrations
+- [[Changes/Lovable/2025-10-06-turn-your-files-into-apps|Turn your files into apps]] · Presentation Creation
 - [[Changes/Lovable/2025-10-06-voice-mode|Voice mode]] · Voice and Audio
 - [[Changes/Lovable/2025-10-06-stripe-integration|Stripe integration]] · Apps and Integrations
 - [[Changes/Lovable/2025-10-06-updated-community-resources|Updated community resources]] · Reliability and Performance
@@ -107,7 +109,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

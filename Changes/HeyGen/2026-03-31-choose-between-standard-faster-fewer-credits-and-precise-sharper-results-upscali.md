@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 9f19e0166bee1805cd876c20c36d14d04210beb7335fb1d5b37fd40a24aa2b34
+machine_hash: afc615b3a9ecfaac1ae10cdd1824e3036e1d14ddc0141200a2ebe776949f2cbe
 product: heygen
 product_name: HeyGen
 record:
@@ -59,6 +59,8 @@ type: change
 # Choose between Standard (faster, fewer credits) and Precise (sharper results)…
 
 **HeyGen** · 2026-03-31 · [[Themes/reliability-performance|Reliability and Performance]] · [Official source](https://heygen.noticeable.news/publications/enhance-any-video-to-4k-quality) · from [[Releases/HeyGen/heygen-2026-03-31-https-heygen-noticeable-news-publications-enhance-any-video-to-4-4a4556c2|Enhance any video to 4K quality]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -88,7 +90,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -8,7 +8,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: c6aa77e5613f8d11ecb68c16871eb1c192eb301becb8b06f8539f61f88535311
+machine_hash: 0bf3e41a77395667ae75c9c9df3ee74a040f614cee7ffda5e7911a5d6b7631bb
 product: lovable
 product_name: Lovable
 record:
@@ -66,7 +66,7 @@ Source: https://docs.lovable.dev/changelog
 - [[Changes/Lovable/2025-11-05-always-have-enough-cloud-ai-funds|Always have enough Cloud & AI funds]] · Pricing Model
 - [[Changes/Lovable/2025-11-05-show-the-agent-what-you-mean|Show the agent what you mean]] · Agent Mode
 - [[Changes/Lovable/2025-11-05-request-access-to-private-projects|Request access to private projects]] · Collaboration
-- [[Changes/Lovable/2025-11-05-workspace-only-publishing-business-enterprise-plans|Workspace-only publishing (Business & Enterprise plans)]] · Enterprise and Administration
+- [[Changes/Lovable/2025-11-05-workspace-only-publishing-business-enterprise-plans|Workspace-only publishing (Business & Enterprise plans)]] · Account and Access
 - [[Changes/Lovable/2025-11-05-desktop-notifications|Desktop notifications]] · Mobile and Desktop
 - [[Changes/Lovable/2025-11-05-lovable-shopify-integration|Lovable × Shopify Integration]] · Apps and Integrations
 <!-- chronolog:end -->

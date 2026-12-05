@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: pricing
-machine_hash: 771f4a12c3dedc44e4d3f96c6869eef5848c0e7709e25de5912bfd44a2ff1160
+machine_hash: d30640bb36a73acfda76c87083ae9fc39158c9469910c8b7c9f4a16bb63ac2e5
 product: krea
 product_name: Krea
 record:
@@ -42,6 +42,12 @@ record:
   source_release: krea-2026-10-16-2026-10-16-krea-3-becomes-the-default-image-model-an-mcp-balance-e1c97e46
   source_type: krea_changelog
   theme: pricing-model
+  theme_review:
+    rationale: The archived excerpt supports this product/theme scope.
+    reviewed_on: '2026-11-10'
+    reviewer: Codex · archived-evidence semantic review
+    source_sha256: cd3d522299d391dd9554819e4af881d5c47af72fcd7e315622cd5520ea42c353
+    theme: pricing-model
   title: FLUX Video Upscale pricing by output length
   type: change
 related_changes:
@@ -62,6 +68,8 @@ type: change
 # FLUX Video Upscale pricing by output length
 
 **Krea** · 2026-10-16 · [[Themes/pricing-model|Pricing Model]] · Pricing · [Official source](https://www.krea.ai/docs/changelog) · from [[Releases/Krea/krea-2026-10-16-2026-10-16-krea-3-becomes-the-default-image-model-an-mcp-balance-e1c97e46|Krea 3 becomes the default image model, an MCP balance check, Topaz Starlight Fast 3, FLUX 3 Video in 2K and 4K, a faster Agent, and Krea 3 API resolution, priority, and an SDK example]]
+
+Theme classification reviewed: 2026-11-10 · Codex · archived-evidence semantic review. This is not a capability launch-date review.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -93,7 +101,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

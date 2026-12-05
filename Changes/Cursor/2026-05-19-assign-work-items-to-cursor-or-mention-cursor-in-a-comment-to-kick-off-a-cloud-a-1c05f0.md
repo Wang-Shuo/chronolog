@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: change
-machine_hash: d689f2ee910358fc257a2b6af4ce69d6e5588df4f08dbda95ea69d3c4894775a
+machine_hash: 1e514bdb73651d81fcac8479a82f8e40d7debaf42267f770a8c1ecc51e5b2121
 product: cursor
 product_name: Cursor
 record:
@@ -69,6 +69,8 @@ type: change
 # Assign work items to Cursor, or mention @Cursor in a comment to kick off a cloud agent
 
 **Cursor** · 2026-05-19 · [[Themes/agent-mode|Agent Mode]] · [Official source](https://cursor.com/changelog/05-19-26) · from [[Releases/Cursor/cursor-2026-05-19-cursor-in-jira-https-cursor-com-changelog-05-19-26-4a0261e4|Cursor in Jira]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -96,7 +98,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: pricing
-machine_hash: 634a5392ca3b86c5effee4cf4cdf05ca61bd45153750f425819df2eb0bd6586e
+machine_hash: fe446eb4537f75165f9b04e856ce26ad1cdda923eab9fc6c7e7dbf6f9d57b279
 product: opencode
 product_name: OpenCode
 record:
@@ -58,6 +58,8 @@ type: change
 # Core Updated GitHub Copilot usage tracking for token-based billing
 
 **OpenCode** · 2026-06-05 · [[Themes/pricing-model|Pricing Model]] · Pricing · [Official source](https://opencode.ai/changelog/v1.16.0) · from [[Releases/OpenCode/opencode-2026-06-05-v1-16-0-b08173b2|v1.16.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -89,7 +91,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

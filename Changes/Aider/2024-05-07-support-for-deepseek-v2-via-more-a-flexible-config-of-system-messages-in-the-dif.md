@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 816409ebdac63af599f23dd0594f241149e218221559bacb96b758dd64936046
+machine_hash: b9623e37a9f520cff5a3f0a03f2d59951a6488a474688f86fec93a2e5dd0bee1
 product: aider
 product_name: Aider
 record:
@@ -64,6 +64,8 @@ type: change
 # Support for Deepseek-V2, via more a flexible config of system messages in the diff…
 
 **Aider** · 2024-05-07 · [[Themes/editor-experience|Editor Experience]] · [Official source](https://github.com/Aider-AI/aider/releases/tag/v0.32.0) · from [[Releases/Aider/aider-2024-05-07-v0-32-0-github-154679584-6315b9e7|v0.32.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -89,7 +91,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

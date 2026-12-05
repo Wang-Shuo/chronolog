@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 5b64f83cdefc1c8e6b11ca5d4c74100936fc4a1affecdcc3798d2ee0523173ba
+machine_hash: 0282afd08b519b0313b18d8b0720625a114d291c0d60aee66a515d91b9e9ea88
 product: raycast
 product_name: Raycast
 record:
@@ -51,9 +51,10 @@ record:
   title: 'Extensions : Restored ability to delete tokens by clicking × in tag picker'
   type: change
 related_changes:
+- '[[Changes/OpenCode/2026-04-24-added-an-experimental-http-api-endpoint-for-mcp-server-status|Added
+  an experimental HTTP API endpoint for MCP server status]]'
 - '[[Changes/Replit/2026-04-24-integrations|Integrations]]'
 - '[[Changes/Replit/2026-04-24-plaid-connector-is-live|Plaid connector is live]]'
-- '[[Changes/ElevenLabs/2026-04-27-sdk-releases|SDK Releases]]'
 source_release: '[[Releases/Raycast/raycast-2026-04-27-macos-0-55-cf37c451|raycast-2026-04-27-macos-0-55-cf37c451]]'
 source_type: raycast_changelog
 theme: apps-integrations
@@ -65,6 +66,8 @@ type: change
 # Extensions : Restored ability to delete tokens by clicking × in tag picker
 
 **Raycast** · 2026-04-27 · [[Themes/apps-integrations|Apps and Integrations]] · [Official source](https://www.raycast.com/changelog/macos/0-55) · from [[Releases/Raycast/raycast-2026-04-27-macos-0-55-cf37c451|Raycast macos 0.55]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -91,14 +94,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Apps and Integrations
 
-- Earlier: 2026-04-27 · ElevenLabs · [[Changes/ElevenLabs/2026-04-27-sdk-releases|SDK Releases]]
+- Earlier: 2026-04-24 · Replit · [[Changes/Replit/2026-04-24-plaid-connector-is-live|Plaid connector is live]]
 - Later: 2026-04-28 · Claude Code · [[Changes/Claude Code/2026-04-28-2-apps-and-integrations-changes-in-v2-1-122|2 Apps and Integrations changes in v2.1.122]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

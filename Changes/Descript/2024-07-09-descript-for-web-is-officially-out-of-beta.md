@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: a981f14de10408ccb34875669cdd88b15984609cefdef10b184d8459e65071f9
+machine_hash: 2b330d8f298fd245d37a9a8fb0715143381169d151dc3e2f9f454cc179aa7def
 product: descript
 product_name: Descript
 record:
@@ -97,6 +97,8 @@ type: change
 # Descript for Web is officially out of Beta
 
 **Descript** · 2024-07-09 · [[Themes/reliability-performance|Reliability and Performance]] · Launch · [Official source](https://feedback.descript.com/changelog/instant-performance-upgrades-with-descript-for-web-and-the-new-desktop-preview) · from [[Releases/Descript/descript-2024-07-09-668c7fa1b6ae080efebb9642-0f9361f0|Instant performance upgrades with Descript for Web and the new Desktop preview]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -149,7 +151,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

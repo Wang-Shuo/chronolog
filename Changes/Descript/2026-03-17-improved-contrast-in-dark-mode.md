@@ -1,22 +1,13 @@
 ---
 card_id: descript-2026-03-17-73c08a
 date: '2026-03-17'
-description: 'Descript · 2026-03-17 · Editor Experience: We made a set of contrast
-  adjustments in [dark…'
-diffusion:
-  first_in_tracked: '[[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]'
-  inference: No adoption, equivalence, or causation claim.
-  lag_days: 2683
-  relation: same-theme-chronology
-  role: later-observed
-  scope: tracked-products-only
-  theme: editor-experience
-  tracked_products_count: 45
+description: 'Descript · 2026-03-17 · Other changes: We made a set of contrast adjustments
+  in [dark…'
 evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 26032e3096086c34d7ba10602656abac9e1261ace0c9b1124b00eb2cc339d017
+machine_hash: f1f1e3be51cea7f26b30f819e48b7ac58cd0e44964780b1bcf14189aa19a39bf
 product: descript
 product_name: Descript
 record:
@@ -38,28 +29,14 @@ record:
   slug: improved-contrast-in-dark-mode
   source_release: descript-2026-03-17-69b3257b60b225e10f6a3a28-246aeffc
   source_type: canny_changelog
-  theme: editor-experience
-  theme_matches:
-  - matched_terms:
-    - editor
-    score: 50
-    theme: editor-experience
-  - matched_terms:
-    - menu
-    score: 50
-    theme: interface-experience
-  theme_resolution: manual-semantic-rule-v1
+  theme: uncategorized
+  theme_resolution: semantic-boundary-review-v1
+  theme_review_reason: semantic boundary requires source-context review
   title: Improved contrast in Dark mode
   type: change
-related_changes:
-- '[[Changes/v0/2026-03-16-improved-diff-statistics-formatting-with-locale-specific-number-separators|Improved
-  diff statistics formatting with locale-specific number separators]]'
-- '[[Changes/Claude Code/2026-03-17-vscode-improved-plan-preview-tab-titles-to-use-the-plan-s-heading-instead-of-cla|VSCode
-  Improved plan preview tab titles to use the plan''s heading instead…]]'
-- '[[Changes/Descript/2026-03-17-editor|Editor]]'
 source_release: '[[Releases/Descript/descript-2026-03-17-69b3257b60b225e10f6a3a28-246aeffc|descript-2026-03-17-69b3257b60b225e10f6a3a28-246aeffc]]'
 source_type: canny_changelog
-theme: editor-experience
+theme: uncategorized
 title: Improved contrast in Dark mode
 type: change
 ---
@@ -67,7 +44,7 @@ type: change
 <!-- chronolog:begin region="header" -->
 # Improved contrast in Dark mode
 
-**Descript** · 2026-03-17 · [[Themes/editor-experience|Editor Experience]] · [Official source](https://feedback.descript.com/changelog/release-roundupmarch-17th-2026) · from [[Releases/Descript/descript-2026-03-17-69b3257b60b225e10f6a3a28-246aeffc|Release roundup—March 17th, 2026]]
+**Descript** · 2026-03-17 · Other changes · [Official source](https://feedback.descript.com/changelog/release-roundupmarch-17th-2026) · from [[Releases/Descript/descript-2026-03-17-69b3257b60b225e10f6a3a28-246aeffc|Release roundup—March 17th, 2026]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -100,16 +77,11 @@ type: change
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Editor Experience
 
-- Earlier: 2026-03-17 · Claude Code · [[Changes/Claude Code/2026-03-17-vscode-improved-plan-preview-tab-titles-to-use-the-plan-s-heading-instead-of-cla|VSCode Improved plan preview tab titles to use the plan's heading instead…]]
-- Later: 2026-03-17 · Dify · [[Changes/Dify/2026-03-17-8-editor-experience-changes-in-1-13-1|8 Editor Experience changes in 1.13.1]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
-## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

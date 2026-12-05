@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: abe99456025454fd0c7c8e35ad25986cf98d79d629cb348684b9661b2ff63407
+machine_hash: bd28fc3d7626103bf7919c7d0447a5430d6c16f5cdbe8e12599238ebe84f2c50
 product: descript
 product_name: Descript
 record:
@@ -87,6 +87,8 @@ type: change
 # New in Editor—Control Multiple Layers at Once
 
 **Descript** · 2025-08-21 · [[Themes/editor-experience|Editor Experience]] · Launch · [Official source](https://feedback.descript.com/changelog/release-roundupaugust-21st-2025) · from [[Releases/Descript/descript-2025-08-21-68a75596224eda4d1a13e97b-40f44a23|Release roundup—August 21st, 2025 ]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -132,7 +134,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

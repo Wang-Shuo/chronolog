@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 0232d1ddefeb82a706488a78b8ed9344bb45be112f89b3de6b4b37fef1cc1738
+machine_hash: 5d129268f07cae90c93804a8fc2bbdf4a2b92b0fe0486ba946e255d14e8052b5
 product: runway
 product_name: Runway
 record:
@@ -47,8 +47,8 @@ record:
   title: ProRes / PNG Sequence Export
   type: change
 related_changes:
-- '[[Changes/ElevenLabs/2026-08-10-dubbing-v2-api|Dubbing v2 API]]'
 - '[[Changes/ElevenLabs/2026-08-10-javascript-sdk|JavaScript SDK]]'
+- '[[Changes/ElevenLabs/2026-08-10-android-sdk|Android SDK]]'
 - '[[Changes/ElevenLabs/2026-08-10-voices|Voices]]'
 source_release: '[[Releases/Runway/runway-2026-08-10-2026-08-10-prores-png-sequence-export-2c7de5a5|runway-2026-08-10-2026-08-10-prores-png-sequence-export-2c7de5a5]]'
 source_type: runway_changelog
@@ -61,6 +61,8 @@ type: change
 # ProRes / PNG Sequence Export
 
 **Runway** · 2026-08-10 · [[Themes/voice|Voice and Audio]] · [Official source](https://runway.com/changelog) · from [[Releases/Runway/runway-2026-08-10-2026-08-10-prores-png-sequence-export-2c7de5a5|ProRes / PNG Sequence Export]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -83,7 +85,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 71ab88f40d1cc87fdfe9b20feae0d91cf58fb9d64b766dba471a5dc4a6ff838e
+machine_hash: 1bb94f29cf1a7c64459e215c6581e8b69d3d4389039814583332fec4786d62c5
 product: lovable
 product_name: Lovable
 record:
@@ -65,6 +65,8 @@ type: change
 # Visual edits v2**
 
 **Lovable** · 2025-08-11 · [[Themes/reliability-performance|Reliability and Performance]] · Launch · [Official source](https://docs.lovable.dev/changelog) · from [[Releases/Lovable/lovable-2025-08-11-2025-08-11-96795da2|Lovable updates — 2025-08-11]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -78,7 +80,7 @@ type: change
 <!-- chronolog:begin region="context" -->
 ## Also in this release
 
-- [[Changes/Lovable/2025-08-11-lovable-business-plan|Lovable Business plan]] · Enterprise and Administration
+- [[Changes/Lovable/2025-08-11-lovable-business-plan|Lovable Business plan]] · Safety and Privacy
 - [[Changes/Lovable/2025-08-11-project-invites-workflow|Project invites workflow]] · Collaboration
 - [[Changes/Lovable/2025-08-11-real-time-analytics-on-your-lovable-apps|Real-time analytics on your Lovable apps]] · Apps and Integrations
 - [[Changes/Lovable/2025-08-11-unified-credits-bar|Unified credits bar]] · Pricing Model
@@ -101,7 +103,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

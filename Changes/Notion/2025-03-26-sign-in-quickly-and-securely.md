@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 4e38fe021f54ab96426f12b1408218bc2bf4145d010ef5d70d5df561ac3078d1
+machine_hash: 62f291d5f21787215b5f3c046408f5d0df3815f00243354651ef9a626d006c9b
 product: notion
 product_name: Notion
 record:
@@ -61,6 +61,8 @@ type: change
 # Sign in quickly and securely 💨
 
 **Notion** · 2025-03-26 · [[Themes/account-access|Account and Access]] · Launch · [Official source](https://www.notion.com/releases/2025-03-26) · from [[Releases/Notion/notion-2025-03-26-https-www-notion-com-releases-2025-03-26-3cd33458|Notion 2.49: Page verification, Notion Forms with conditional logic, and more!]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -90,7 +92,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

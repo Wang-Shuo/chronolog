@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: d3e8b7ff165b077da6dd9f4da69835c84331cdb4a98161c2303c1ff71ed74dc4
+machine_hash: f1218c1f80a00797fa2e214c38f031bdefdbdb4a537c38df7214a767e2023763
 product: anythingllm
 product_name: AnythingLLM
 record:
@@ -60,6 +60,8 @@ type: change
 # Remove illegal chars for Windows on files
 
 **AnythingLLM** · 2026-04-22 · [[Themes/mobile-desktop|Mobile and Desktop]] · [Official source](https://github.com/Mintplex-Labs/anything-llm/releases/tag/v1.12.1) · from [[Releases/AnythingLLM/anythingllm-2026-04-22-v1-12-1-github-312470230-b458415c|AnythingLLM v1.12.1]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -89,7 +91,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

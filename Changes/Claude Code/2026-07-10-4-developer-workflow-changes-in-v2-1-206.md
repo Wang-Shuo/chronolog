@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 2f47f893266611774a383d51be23948b6ec0e991026868e8d2ad727d46d83a0b
+machine_hash: 3440abf55e27b70ef044123a554e1fb4f293d75e64de14c343a15540b33a31c4
 product: claude-code
 product_name: Claude Code
 record:
@@ -67,6 +67,8 @@ type: change
 # 4 Developer Workflow changes in v2.1.206
 
 **Claude Code** · 2026-07-10 · [[Themes/developer-workflow|Developer Workflow]] · Digest · [Official source](https://github.com/anthropics/claude-code/releases/tag/v2.1.206) · from [[Releases/Claude Code/claude-code-2026-07-10-v2-1-206-github-351694341-0226036e|v2.1.206]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -103,7 +105,7 @@ Source: https://github.com/anthropics/claude-code/releases/tag/v2.1.206
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
+- Earliest classified record in the tracked set (unreviewed): 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

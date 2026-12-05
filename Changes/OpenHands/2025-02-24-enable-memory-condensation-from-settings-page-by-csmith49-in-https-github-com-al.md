@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: db0dd8b667ae78009897f481ee78c7672fe71ca20c9e7846e890a4ca7841960e
+machine_hash: ca4e9310e33687a805dab3d81f23fc7ccbd1092f7844ecb0b6aab051a46171a5
 product: openhands
 product_name: OpenHands
 record:
@@ -58,6 +58,8 @@ type: change
 # Enable memory condensation from settings page
 
 **OpenHands** · 2025-02-24 · [[Themes/memory|Memory and Personalization]] · [Official source](https://github.com/OpenHands/OpenHands/releases/tag/0.26.0) · from [[Releases/OpenHands/openhands-2025-02-24-0-26-0-github-202133631-5a109814|0.26.0 - 2025-02-24]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -77,13 +79,13 @@ type: change
 ## Nearby in Memory and Personalization
 
 - Earlier: 2025-02-19 · Cursor · [[Changes/Cursor/2025-02-19-0-46-9-memory-and-performances-fixes-composer-chat-remembers-your-last-mode-sele|0.46.9: Memory and performances fixes, composer/chat remembers your last mode…]]
-- Later: 2025-03-27 · LM Studio · [[Changes/LM Studio/2025-03-27-2-memory-and-personalization-changes-in-lm-studio-0-3-14|2 Memory and Personalization changes in LM Studio 0.3.14]]
+- Later: 2025-03-31 · Midjourney · [[Changes/Midjourney/2025-03-31-we-re-now-in-round-3-of-the-v7-image-rating-party|We're now in ROUND 3 of the V7 image rating party]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-20 · ChatGPT · [[Changes/ChatGPT/2023-07-20-we-re-starting-to-roll-out-custom-instructions-giving-you-more-control-over-chat-37833c|Custom instructions are rolling out in beta]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-20 · ChatGPT · [[Changes/ChatGPT/2023-07-20-we-re-starting-to-roll-out-custom-instructions-giving-you-more-control-over-chat-37833c|Custom instructions are rolling out in beta]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

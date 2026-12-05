@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: ab6fed01aa65f52042486d5fc3f4e3c8c6415840faf461df28af49eb51080391
+machine_hash: bd70722498233df664f10f8cf216d5421436f328a3d8f1d346a984d50395d66b
 product: opencode
 product_name: OpenCode
 record:
@@ -58,6 +58,8 @@ type: change
 # Let subagents use their own configured permissions again
 
 **OpenCode** · 2026-06-10 · [[Themes/agent-mode|Agent Mode]] · Launch · [Official source](https://opencode.ai/changelog/v1.17.2) · from [[Releases/OpenCode/opencode-2026-06-10-v1-17-2-6fc29d82|v1.17.2]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -84,7 +86,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

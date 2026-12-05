@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 4c878ddb5ce6a70c137fcb54955d926d88f2e2e644666b9bd4ec1edd159bb0d7
+machine_hash: f06667c6585d8a3489e9f20f4814484679227ca3d18be6b123af71e946571257
 product: midjourney
 product_name: Midjourney
 record:
@@ -61,6 +61,8 @@ type: change
 # Hi everybody!
 
 **Midjourney** · 2025-06-11 · [[Themes/model-support|Model Support]] · [Official source](https://updates.midjourney.com/video-rating-party-1/) · from [[Releases/Midjourney/midjourney-2025-06-11-https-updates-midjourney-com-video-rating-party-1-f4fcc445|Video rating party! Round 1]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,7 +89,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

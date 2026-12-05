@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 55a5a9270b5f5f7cda04be26a37d50ce02e8c4334726d13c6cada14e326f8a2c
+machine_hash: 14d76c1c0aaaf3aed9d30e8f084bd0eb97390e83ee8cf5fb74551c40af20dd29
 product: lovable
 product_name: Lovable
 record:
@@ -74,8 +74,9 @@ record:
   title: 'App connectors: Twitch, Twilio, Linear, Telegram, and Contentful'
   type: change
 related_changes:
+- '[[Changes/Codex CLI/2026-03-16-17-apps-and-integrations-changes-in-rust-v0-115-0|17
+  Apps and Integrations changes in rust-v0.115.0]]'
 - '[[Changes/ElevenLabs/2026-03-16-javascript-sdk|JavaScript SDK]]'
-- '[[Changes/ElevenLabs/2026-03-16-sdk-releases|SDK Releases]]'
 - '[[Changes/GitHub Copilot CLI/2026-03-16-6-apps-and-integrations-changes-in-v1-0-6|6
   Apps and Integrations changes in v1.0.6]]'
 source_release: '[[Releases/Lovable/lovable-2026-03-16-2026-03-16-c52d3abb|lovable-2026-03-16-2026-03-16-c52d3abb]]'
@@ -89,6 +90,8 @@ type: change
 # App connectors: Twitch, Twilio, Linear, Telegram, and Contentful
 
 **Lovable** · 2026-03-16 · [[Themes/apps-integrations|Apps and Integrations]] · Launch · [Official source](https://docs.lovable.dev/changelog) · from [[Releases/Lovable/lovable-2026-03-16-2026-03-16-c52d3abb|Lovable updates — 2026-03-16]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -134,7 +137,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

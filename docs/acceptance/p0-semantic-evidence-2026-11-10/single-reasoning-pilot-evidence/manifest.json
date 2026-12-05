@@ -1,0 +1,17 @@
+{
+  "status": "incomplete failed development pilot; stopped by predeclared rule",
+  "correct": 1,
+  "planned_denominator": 90,
+  "requested_pilot": 10,
+  "valid_predictions": 1,
+  "completed_inputs": 2,
+  "second_input": "reasoning budget exhausted; no valid prediction",
+  "full_run_authorized_by_pilot_rule": false,
+  "files_sha256": {
+    "single_reasoning_probe.py": "f73d47b64499c93ba1553136971d33b0affaa2415601383b869982db3e0d8e29",
+    "development-v18-single-reasoning-pilot.jsonl": "9f093020b3fb48670224de4f5d848cc2e4b0f60ac1a3d1c5794ec2ce41a086ec",
+    "development-v18-single-reasoning-pilot.manifest.json": "03887da77cc9935f149b1410d9bbcaf6ae9ce5620141d7b0e1495989339974d4",
+    "development-v18-single-reasoning-pilot.log": "2915bf7db05be60ff196e31d3676d40db487817887ea479922b08e2a2604ed16",
+    "local-model-development-v13-single-reasoning-pilot-result.json": "9b17e3dfa15ed7341deb6015e21ccd6eab2aba8e69baaa7ffc4a0bda63f38dd7"
+  }
+}

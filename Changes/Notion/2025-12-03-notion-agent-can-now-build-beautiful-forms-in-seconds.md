@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: change
-machine_hash: 066e0f229297a6ce777f66a50cfa917c9ae03a195793e06832e357f808ac9538
+machine_hash: 81443fbe3ad0f4405a2e38ec73bfdfea5de7972decb27e984b2e9f738f08e943
 product: notion
 product_name: Notion
 record:
@@ -62,6 +62,8 @@ type: change
 # Agent can build forms
 
 **Notion** · 2025-12-03 · [[Themes/agent-mode|Agent Mode]] · [Official source](https://www.notion.com/releases/2025-12-03) · from [[Releases/Notion/notion-2025-12-03-https-www-notion-com-releases-2025-12-03-caea9324|Agent can build forms]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,7 +88,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

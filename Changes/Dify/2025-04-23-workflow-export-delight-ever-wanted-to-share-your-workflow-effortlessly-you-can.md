@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: c499d860238aa9997152134a60cb8496d2bfa448a829c3fb0e56fa0e8a8e1518
+machine_hash: a326b267ce0d1b3d3be62e0c4838c1501f62e6a5f3f741c2792e00bc34cf8edd
 product: dify
 product_name: Dify
 record:
@@ -65,6 +65,8 @@ type: change
 # **Workflow Export Delight**: Ever wanted to share your workflow effortlessly?
 
 **Dify** · 2025-04-23 · [[Themes/collaboration|Collaboration]] · [Official source](https://github.com/langgenius/dify/releases/tag/1.3.0) · from [[Releases/Dify/dify-2025-04-23-1-3-0-github-214141766-8d4f18a3|v1.3.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -99,7 +101,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
+- Earliest classified record in the tracked set (unreviewed): 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

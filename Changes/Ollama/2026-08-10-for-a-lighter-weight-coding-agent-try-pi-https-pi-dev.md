@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: change
-machine_hash: d8d69bd162bac75961736d8429704a6ba9e490ad134222462f877560551703ac
+machine_hash: 7b90260a0d6752aa5f1b5b0dcb0d6f09b74ddd707220d67f979ca98780c64e89
 product: ollama
 product_name: Ollama
 record:
@@ -42,7 +42,8 @@ record:
   title: For a lighter-weight coding agent, try [Pi](https://pi.dev)
   type: change
 related_changes:
-- '[[Changes/Replit/2026-08-07-agent|Agent]]'
+- '[[Changes/OpenHands/2026-08-07-feat-add-a-typed-agent-action-for-launching-local-or-cloud-child-conversations-b|feat:
+  add a typed agent action for launching local or Cloud child conversations]]'
 - '[[Changes/Ollama/2026-08-10-muse-glimmer-is-now-available-on-all-platforms-muse-glimmer-can-power-coding-age|Muse
   Glimmer is now available on all platforms]]'
 - '[[Changes/Ollama/2026-08-10-2-agent-mode-changes-in-v0-32-7|2 Agent Mode changes
@@ -58,6 +59,8 @@ type: change
 # For a lighter-weight coding agent, try [Pi](https://pi.dev)
 
 **Ollama** · 2026-08-10 · [[Themes/agent-mode|Agent Mode]] · [Official source](https://github.com/ollama/ollama/releases/tag/v0.32.8) · from [[Releases/Ollama/ollama-2026-08-10-v0-32-8-github-368253532-6ac96d92|v0.32.8]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -84,7 +87,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: pricing
-machine_hash: 531baa694ea04f95168d0cdeeadc02b54b6a3548980e7dfaa4af28e77f7b1e73
+machine_hash: 8058ebae35a155505658075a4b85120d70e05b5fb98d4271f670b7c4716c3227
 product: anythingllm
 product_name: AnythingLLM
 record:
@@ -60,6 +60,8 @@ type: change
 # Feat/cost tracking
 
 **AnythingLLM** · 2026-08-27 · [[Themes/pricing-model|Pricing Model]] · Pricing · [Official source](https://github.com/Mintplex-Labs/anything-llm/releases/tag/v1.16.1) · from [[Releases/AnythingLLM/anythingllm-2026-08-27-v1-16-1-github-377971782-c1011544|AnythingLLM v1.16.1]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -93,7 +95,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

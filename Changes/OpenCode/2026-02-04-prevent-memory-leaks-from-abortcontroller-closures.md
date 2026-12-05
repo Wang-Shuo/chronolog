@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 9b7106d268174b04c55a2c08b9674d7fa3111c5b3233776ed70ea2beb33b5f6a
+machine_hash: a2062b7307fc06ea45817bfb96b8cc5f55acee99a51dcfee17c41f30df61eaff
 product: opencode
 product_name: OpenCode
 record:
@@ -59,6 +59,8 @@ type: change
 # Prevent memory leaks from AbortController closures
 
 **OpenCode** · 2026-02-04 · [[Themes/reliability-performance|Reliability and Performance]] · Launch · [Official source](https://opencode.ai/changelog/v1.1.50) · from [[Releases/OpenCode/opencode-2026-02-04-v1-1-50-653314f0|v1.1.50]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -90,7 +92,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

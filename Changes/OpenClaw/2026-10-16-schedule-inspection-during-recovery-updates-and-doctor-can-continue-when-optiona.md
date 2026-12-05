@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 7600bef78a511f4261e9cdee6a32f956a1609bdff8f7e63b545e30472a02546e
+machine_hash: 2dcbaeec1177d83db04b702aa35dca7fec52e53daf7c260d335f90fbce8cb122
 product: openclaw
 product_name: OpenClaw
 record:
@@ -63,6 +63,8 @@ type: change
 # Schedule inspection during recovery
 
 **OpenClaw** · 2026-10-16 · [[Themes/memory|Memory and Personalization]] · [Official source](https://docs.openclaw.ai/releases/2026.10.4) · from [[Releases/OpenClaw/openclaw-2026-10-16-v2026-10-4-c8c204e0|v2026.10.4]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -80,12 +82,12 @@ type: change
 - [[Changes/OpenClaw/2026-10-16-standalone-plugin-hooks-configured-tool-rules-and-automations-from-enabled-stand|Standalone plugin hooks]] · Automation and Scheduling
 - [[Changes/OpenClaw/2026-10-16-5-account-and-access-changes-in-v2026-10-4|5 Account and Access changes in v2026.10.4]] · Account and Access
 - [[Changes/OpenClaw/2026-10-16-manual-compaction-compact-gives-an-active-answer-up-to-60-seconds-to-finish-if-i|Manual compaction. /compact gives an active answer up to 60 seconds to finish]] · Context Window
-- [[Changes/OpenClaw/2026-10-16-maintenance-warnings-completed-plugin-upgrades-stop-leaving-stale-unfinished-war|Maintenance warnings]] · Apps and Integrations
+- [[Changes/OpenClaw/2026-10-16-maintenance-warnings-completed-plugin-upgrades-stop-leaving-stale-unfinished-war|Maintenance warnings]] · Reliability and Performance
 - [[Changes/OpenClaw/2026-10-16-node-worker-memory-limits-node-workers-can-honor-their-configured-javascript-hea|Node worker memory limits]] · Reliability and Performance
 - [[Changes/OpenClaw/2026-10-16-openai-reasoning-with-tools-fixed-tool-call-failures-and-reasoning-being-switche|OpenAI reasoning with tools]] · Model Support
 - [[Changes/OpenClaw/2026-10-16-replies-on-macos-fixed-a-macos-reply-failure-that-restarted-the-channel-and-repe|Replies on macOS]] · Mobile and Desktop
 - [[Changes/OpenClaw/2026-10-16-3-developer-workflow-changes-in-v2026-10-4|3 Developer Workflow changes in v2026.10.4]] · Developer Workflow
-- [[Changes/OpenClaw/2026-10-16-chat-refresh-after-updates-chats-stuck-on-server-updated-can-refresh-back-to-the|Chat refresh after updates]] · Editor Experience
+- [[Changes/OpenClaw/2026-10-16-chat-refresh-after-updates-chats-stuck-on-server-updated-can-refresh-back-to-the|Chat refresh after updates]] · Interface Experience
 - [[Changes/OpenClaw/2026-10-16-18-other-changes-in-v2026-10-4|18 other changes in v2026.10.4]] · Other changes
 <!-- chronolog:end -->
 
@@ -93,13 +95,13 @@ type: change
 ## Nearby in Memory and Personalization
 
 - Earlier: 2026-10-16 · Open WebUI · [[Changes/Open WebUI/2026-10-16-built-in-tools-turned-back-on-stay-on-a-built-in-tool-such-as-memory-that-is-off|🧰 Built-in tools turned back on stay on. A built-in tool such as Memory…]]
-- Later: 2026-10-16 · Raycast · [[Changes/Raycast/2026-10-16-this-update-is-about-speed-file-search-returns-results-up-to-6-faster-and-handle|This update is about speed]]
+- Later: 2026-10-18 · OpenClaw · [[Changes/OpenClaw/2026-10-18-memory-search-recognizes-more-accented-and-korean-spellings-and-keeps-keyword-se|Memory search recognizes more accented and Korean spellings and keeps keyword search…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-20 · ChatGPT · [[Changes/ChatGPT/2023-07-20-we-re-starting-to-roll-out-custom-instructions-giving-you-more-control-over-chat-37833c|Custom instructions are rolling out in beta]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-20 · ChatGPT · [[Changes/ChatGPT/2023-07-20-we-re-starting-to-roll-out-custom-instructions-giving-you-more-control-over-chat-37833c|Custom instructions are rolling out in beta]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

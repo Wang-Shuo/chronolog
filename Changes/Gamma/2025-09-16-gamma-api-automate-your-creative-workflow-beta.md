@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 4ad320c848cfb053d9fb5727ed4489ed36ee86c87e2c74ce355a1f32f5270a5d
+machine_hash: 23024b89987d80cf8123367273b55ff94f6da4a0c07af7000133f7af9aee137d
 product: gamma
 product_name: Gamma
 record:
@@ -68,6 +68,8 @@ type: change
 # Gamma API: Automate your creative workflow (Beta)
 
 **Gamma** · 2025-09-16 · [[Themes/automation-scheduling|Automation and Scheduling]] · Launch · [Official source](https://ideas.gamma.app/changelog/gamma-30-is-here-the-visual-storytelling-platform) · from [[Releases/Gamma/gamma-2025-09-16-690151ce8eb4dca3dafc78f1-22ee04a7|Gamma 3.0 is here: The visual storytelling platform]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -98,7 +100,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-change-gain-with-volume-automation|Change gain, with volume automation]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-change-gain-with-volume-automation|Change gain, with volume automation]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

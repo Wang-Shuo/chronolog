@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 11d1155a2b271dbac5b5c39bc343cf73ce637ef37fe51e163792ceb0cd898a6b
+machine_hash: 2ef86050771d590058083df5fe9cbaaac17cec19f7e1efb4d0937cfa5d5971b0
 product: github-copilot-cli
 product_name: GitHub Copilot CLI
 record:
@@ -42,10 +42,10 @@ record:
   title: 2 Memory and Personalization changes in v0.0.411
   type: change
 related_changes:
+- '[[Changes/Codex CLI/2026-02-12-6-memory-and-personalization-changes-in-rust-v0-101-0|6
+  Memory and Personalization changes in rust-v0.101.0]]'
 - '[[Changes/Open WebUI/2026-02-12-2-memory-and-personalization-changes-in-v0-8-0|2
   Memory and Personalization changes in v0.8.0]]'
-- '[[Changes/GitHub Copilot CLI/2026-02-14-reduced-memory-growth-in-long-sessions-by-evicting-transient-events-after-compac|Reduced
-  memory growth in long sessions by evicting transient events after compaction]]'
 - '[[Changes/Codex CLI/2026-02-17-4-memory-and-personalization-changes-in-rust-v0-102-0|4
   Memory and Personalization changes in rust-v0.102.0]]'
 source_release: '[[Releases/GitHub Copilot CLI/github-copilot-cli-2026-02-17-v0-0-411-github-287418065-4bbb7ff1|github-copilot-cli-2026-02-17-v0-0-411-github-287418065-4bbb7ff1]]'
@@ -59,6 +59,8 @@ type: change
 # 2 Memory and Personalization changes in v0.0.411
 
 **GitHub Copilot CLI** · 2026-02-17 · [[Themes/memory|Memory and Personalization]] · Digest · [Official source](https://github.com/github/copilot-cli/releases/tag/v0.0.411) · from [[Releases/GitHub Copilot CLI/github-copilot-cli-2026-02-17-v0-0-411-github-287418065-4bbb7ff1|0.0.411]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -94,7 +96,7 @@ Source: https://github.com/github/copilot-cli/releases/tag/v0.0.411
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-20 · ChatGPT · [[Changes/ChatGPT/2023-07-20-we-re-starting-to-roll-out-custom-instructions-giving-you-more-control-over-chat-37833c|Custom instructions are rolling out in beta]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-20 · ChatGPT · [[Changes/ChatGPT/2023-07-20-we-re-starting-to-roll-out-custom-instructions-giving-you-more-control-over-chat-37833c|Custom instructions are rolling out in beta]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

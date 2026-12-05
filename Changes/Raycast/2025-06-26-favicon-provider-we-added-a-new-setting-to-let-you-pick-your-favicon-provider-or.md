@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: f9c013021605d4b8fb68c5a0b0e6ac115d1718007b0e735e15669e10cc051e0c
+machine_hash: 33af6e13f30369090404ced1f2bd69beb928571d63ee1d91a3f0e0b7347535b9
 product: raycast
 product_name: Raycast
 record:
@@ -65,6 +65,8 @@ type: change
 # Favicon Provider: We added a new setting to let you pick your favicon provider…
 
 **Raycast** · 2025-06-26 · [[Themes/safety-privacy|Safety and Privacy]] · [Official source](https://www.raycast.com/changelog/windows/0-25) · from [[Releases/Raycast/raycast-2025-06-26-windows-0-25-3634a5f3|Raycast windows 0.25]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -91,7 +93,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

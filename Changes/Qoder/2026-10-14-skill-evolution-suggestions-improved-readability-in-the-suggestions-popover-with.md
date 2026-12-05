@@ -8,7 +8,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 8390d0aae54b4bf96e6e801f180923b9d732ad737493578365daae39d53aca01
+machine_hash: 77c42dfbd85c8bfa886f3fb4b2e1095b194303a4453619991a3546dcd7d85d74
 product: qoder
 product_name: Qoder
 record:
@@ -61,8 +61,8 @@ type: change
 
 - [[Changes/Qoder/2026-10-14-3-apps-and-integrations-changes-in-qoder-0-4-7|3 Apps and Integrations changes in Qoder 0.4.7]] · Apps and Integrations
 - [[Changes/Qoder/2026-10-14-remote-ssh-select-git-branches-in-remote-sessions-and-import-qoder-ide-task-hist|Remote SSH: Select Git branches in remote sessions and import Qoder IDE task…]] · Memory and Personalization
-- [[Changes/Qoder/2026-10-14-interactive-visualizations-agent-responses-in-local-tasks-can-now-display-intera|Interactive visualizations: Agent responses in local tasks can now display…]] · Agent Mode
-- [[Changes/Qoder/2026-10-14-locked-use-beta-on-macos-14-4-or-later-enable-locked-use-in-settings-computer-us|Locked use (Beta)]] · Enterprise and Administration
+- [[Changes/Qoder/2026-10-14-interactive-visualizations-agent-responses-in-local-tasks-can-now-display-intera|Interactive visualizations: Agent responses in local tasks can now display…]] · Artifact Creation
+- [[Changes/Qoder/2026-10-14-locked-use-beta-on-macos-14-4-or-later-enable-locked-use-in-settings-computer-us|Locked use (Beta)]] · Agent Mode
 - [[Changes/Qoder/2026-10-14-collaboration-through-conversation-accounts-with-collaboration-access-can-query|Collaboration through conversation]] · Collaboration
 - [[Changes/Qoder/2026-10-14-agent-teams-now-available-in-the-personal-edition-create-your-own-agent-team-wit|Agent Teams: Now available in the personal edition]] · Agent Mode
 <!-- chronolog:end -->

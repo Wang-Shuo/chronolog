@@ -2,8 +2,8 @@
 changes_count: 1
 date: '2021-02-26'
 description: 'Synthesia release Add Text/Shape Overlays and Voice-only Clips! on 2021-02-26:
-  1 tracked change across Voice and Audio'
-machine_hash: 301f5763f326362432b1b9bbc075f5a96a0480ba9c64c5b511a3f17248b1d9aa
+  1 tracked change across Video Generation'
+machine_hash: fa673bad5166328ff6b96aa093153b8330ed8cd722889971ffc803572c849cbf
 product: synthesia
 product_name: Synthesia
 record:
@@ -44,5 +44,5 @@ Tracked 1 card from 1 candidate line.
 
 ## Change Cards
 <!-- chronolog:begin region="cards" -->
-- [[Changes/Synthesia/2021-02-26-we-ve-released-text-overlays-shape-overlays-voice-only-clips-and-support-for-up|Add Text/Shape Overlays and Voice-only Clips!]] · Voice and Audio
+- [[Changes/Synthesia/2021-02-26-we-ve-released-text-overlays-shape-overlays-voice-only-clips-and-support-for-up|Add Text/Shape Overlays and Voice-only Clips!]] · Video Generation
 <!-- chronolog:end -->

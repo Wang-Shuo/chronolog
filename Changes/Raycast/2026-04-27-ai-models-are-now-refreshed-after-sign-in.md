@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: b50068a83026c60f421abce914c04e9f05a97a5d2da54a0211498d6853a6a394
+machine_hash: d45df461ffc39cdd7431fb874d4ebfaf74250d9877f3058c518a00a7255e999d
 product: raycast
 product_name: Raycast
 record:
@@ -51,12 +51,12 @@ record:
   title: 'AI: Models are now refreshed after sign-in'
   type: change
 related_changes:
-- '[[Changes/Gemini CLI/2026-04-23-docs-correct-documentation-for-enforced-authentication-type-by-cocosheng-g-in-ht|docs:
-  correct documentation for enforced authentication type]]'
-- '[[Changes/GitHub Copilot CLI/2026-04-23-2-account-and-access-changes-in-v1-0-35|2
-  Account and Access changes in v1.0.35]]'
+- '[[Changes/Lovable/2026-04-24-saml-2-0-single-sign-on-for-your-apps|SAML 2.0 single
+  sign-on for your apps]]'
 - '[[Changes/Open WebUI/2026-04-24-3-account-and-access-changes-in-v0-9-2|3 Account
   and Access changes in v0.9.2]]'
+- '[[Changes/Wispr Flow/2026-04-24-reliability-improvements-desktop|Reliability improvements
+  (Desktop)]]'
 source_release: '[[Releases/Raycast/raycast-2026-04-27-macos-0-55-cf37c451|raycast-2026-04-27-macos-0-55-cf37c451]]'
 source_type: raycast_changelog
 theme: account-access
@@ -68,6 +68,8 @@ type: change
 # AI: Models are now refreshed after sign-in
 
 **Raycast** · 2026-04-27 · [[Themes/account-access|Account and Access]] · [Official source](https://www.raycast.com/changelog/macos/0-55) · from [[Releases/Raycast/raycast-2026-04-27-macos-0-55-cf37c451|Raycast macos 0.55]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -94,14 +96,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Account and Access
 
-- Earlier: 2026-04-24 · Open WebUI · [[Changes/Open WebUI/2026-04-24-3-account-and-access-changes-in-v0-9-2|3 Account and Access changes in v0.9.2]]
+- Earlier: 2026-04-24 · Wispr Flow · [[Changes/Wispr Flow/2026-04-24-reliability-improvements-desktop|Reliability improvements (Desktop)]]
 - Later: 2026-04-28 · Claude Code · [[Changes/Claude Code/2026-04-28-clarified-the-mcp-message-shown-when-an-mcp-server-is-still-unauthorized-after-t|Clarified the /mcp message shown when an MCP server is still unauthorized after…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

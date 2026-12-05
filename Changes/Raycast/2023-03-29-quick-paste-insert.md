@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: c22e5d1136a0a51f4c8729cf1c05aead3d9094ec6bb93b180b268be99ad46f8b
+machine_hash: 045dee0e733008a61cf0d6c4692eeed9f6591b2d9bb7d32bbf046be728f95a9f
 product: raycast
 product_name: Raycast
 record:
@@ -66,6 +66,8 @@ type: change
 # Quick Paste/Insert
 
 **Raycast** · 2023-03-29 · [[Themes/interface-experience|Interface Experience]] · Launch · [Official source](https://www.raycast.com/changelog/macos-v1/1-49-0) · from [[Releases/Raycast/raycast-2023-03-29-macos-v1-1-49-0-6ff154d8|Raycast macos-v1 1.49.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -79,7 +81,7 @@ type: change
 
 - [[Changes/Raycast/2023-03-29-history|History]] · Mobile and Desktop
 - [[Changes/Raycast/2023-03-29-separate-window|Separate Window]] · Apps and Integrations
-- [[Changes/Raycast/2023-03-29-root-search-parallels-apps-are-now-automatically-discovered-and-can-be-opened-in|Root Search: Parallels apps are now automatically discovered and can be opened…]] · Apps and Integrations
+- [[Changes/Raycast/2023-03-29-root-search-parallels-apps-are-now-automatically-discovered-and-can-be-opened-in|Root Search: Parallels apps are now automatically discovered and can be opened…]] · Interface Experience
 - [[Changes/Raycast/2023-03-29-script-command-deeplinks-launch-any-script-command-from-outside-of-raycast-using|Script Command Deeplinks]] · Developer Workflow
 - [[Changes/Raycast/2023-03-29-9-other-changes-in-raycast-macos-v1-1-49-0|9 other changes in Raycast macos-v1 1.49.0]] · Other changes
 <!-- chronolog:end -->
@@ -94,7 +96,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

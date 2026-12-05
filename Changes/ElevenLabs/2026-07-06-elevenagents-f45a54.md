@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: policy
-machine_hash: dc1e553a8ee198b7b0ea969743ce1ff1006c6e42e4aeb18941032cf671f7d7bf
+machine_hash: c82dbd8506de7a4fae11a55ddae6ad54ccb9ea1b0f9f09c90d833fe64f076b8e
 product: elevenlabs
 product_name: ElevenLabs
 record:
@@ -94,6 +94,8 @@ type: change
 # ElevenAgents
 
 **ElevenLabs** · 2026-07-06 · [[Themes/agent-mode|Agent Mode]] · Policy · [Official source](https://elevenlabs.io/docs/changelog/2026/7/6) · from [[Releases/ElevenLabs/elevenlabs-2026-07-06-2026-07-06-2f81327c|ElevenLabs updates — 2026-07-06]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -122,7 +124,6 @@ type: change
 - [[Changes/ElevenLabs/2026-07-06-elevencreative-studio|ElevenCreative Studio]] · Model Support
 - [[Changes/ElevenLabs/2026-07-06-music|Music]] · Voice and Audio
 - [[Changes/ElevenLabs/2026-07-06-speech-engine|Speech Engine]] · Account and Access
-- [[Changes/ElevenLabs/2026-07-06-sdk-releases|SDK Releases]] · Apps and Integrations
 - [[Changes/ElevenLabs/2026-07-06-elevenagents|ElevenAgents]] · Apps and Integrations
 - [[Changes/ElevenLabs/2026-07-06-workspaces|Workspaces]] · Pricing Model
 - [[Changes/ElevenLabs/2026-07-06-workspaces-9376f0|Workspaces]] · Voice and Audio
@@ -143,7 +144,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

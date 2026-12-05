@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 3b853cc86204bb67f82cbc1903a567dcb67c48eb6da96aa3800669dd1e55612b
+machine_hash: 6dbf8e74a3a6ce13b3d9b9ce9d8bc145e5ed53302227280aa7064cb5891565aa
 product: raycast
 product_name: Raycast
 record:
@@ -66,6 +66,8 @@ type: change
 # 3 Interface Experience changes in Raycast macos 0.71
 
 **Raycast** · 2026-08-19 · [[Themes/interface-experience|Interface Experience]] · Digest · [Official source](https://www.raycast.com/changelog/macos/0-71) · from [[Releases/Raycast/raycast-2026-08-19-macos-0-71-666f2816|Raycast macos 0.71]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -105,7 +107,7 @@ Source: https://www.raycast.com/changelog/macos/0-71
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: b971539b8f9954de121105ce78827ba7b0ddbda4edc0c706597a928001fa53bf
+machine_hash: e7bcb97c2de7508589022732927a2efafd73a1ec0e57bd353877935b9fa2a3e1
 product: gamma
 product_name: Gamma
 record:
@@ -49,6 +49,12 @@ record:
     - cmd k
     score: 60
     theme: editor-experience
+  theme_review:
+    rationale: The archived excerpt supports this product/theme scope.
+    reviewed_on: '2026-11-10'
+    reviewer: Codex · archived-evidence semantic review
+    source_sha256: 00fa9a1f3ffe21f28e6ffdbd0e9c0b13fb421b36d1479098a9ffa57bd0ee6e3d
+    theme: reliability-performance
   title: Search Performance
   type: change
 related_changes:
@@ -69,6 +75,8 @@ type: change
 # Search Performance
 
 **Gamma** · 2024-02-14 · [[Themes/reliability-performance|Reliability and Performance]] · [Official source](https://ideas.gamma.app/changelog/small-enhancements) · from [[Releases/Gamma/gamma-2024-02-14-662b065a9b9bde1ebac303fc-ce90e090|Small Enhancements]]
+
+Theme classification reviewed: 2026-11-10 · Codex · archived-evidence semantic review. This is not a capability launch-date review.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -95,7 +103,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

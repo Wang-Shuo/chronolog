@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 17d31150c61f9748290908559b4a86e148ceb8de7dc2f7209b7d62e5139b8e1f
+machine_hash: 48a55f9ba687ae11d0beec323d0e0ac049b3003638d3188671cf2a5940badb13
 product: github-copilot-cli
 product_name: GitHub Copilot CLI
 record:
@@ -61,6 +61,8 @@ type: change
 # Add support for Gemini 4 Argon
 
 **GitHub Copilot CLI** · 2026-10-14 · [[Themes/model-support|Model Support]] · [Official source](https://github.com/github/copilot-cli/releases/tag/v1.0.98) · from [[Releases/GitHub Copilot CLI/github-copilot-cli-2026-10-14-v1-0-98-github-413121884-eb243e64|1.0.98]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -81,13 +83,13 @@ type: change
 ## Nearby in Model Support
 
 - Earlier: 2026-10-14 · Claude Code · [[Changes/Claude Code/2026-10-14-improved-the-note-claude-3-models-get-about-an-mentioned-pdf-so-they-less-often|Improved the note Claude 3 models get about an @-mentioned PDF, so they less often…]]
-- Later: 2026-10-14 · Ollama · [[Changes/Ollama/2026-10-14-decision-models-are-now-available-on-cloud-use-clef-cloud-and-clef-flash-cloud-t|Decision models are now available on cloud]]
+- Later: 2026-10-14 · HeyGen · [[Changes/HeyGen/2026-10-14-heygen-voice-is-our-new-voice-model-and-the-first-built-to-adapt-to-video-it-ran|HeyGen Voice is our new voice model, and the first built to adapt to video]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

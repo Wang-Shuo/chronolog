@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 854d755ac3745b4d4651b4ec28682baf3d5b677d4836c1c51d7b0e6ef28dec75
+machine_hash: ce22b9c366fe1c6e1c8c5a7deb32d43c5c8f9d25bbf1840a462a6a8fe5679cde
 product: gemini-cli
 product_name: Gemini CLI
 record:
@@ -63,6 +63,8 @@ type: change
 # perf(core): optimize token calculation and add support for multimodal tool responses
 
 **Gemini CLI** · 2026-02-10 · [[Themes/multimodal|Multimodal Input]] · [Official source](https://github.com/google-gemini/gemini-cli/releases/tag/v0.28.0) · from [[Releases/Gemini CLI/gemini-cli-2026-02-10-v0-28-0-github-285023966-1bd56186|Release v0.28.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -97,7 +99,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 59d9a5d6c208c99f1ae7b59b008e0e6fb75cf0f7ae9ce2666a8f914ee6b97b21
+machine_hash: 2361c4408af38b1d36d8eed75e3e7d7791ceb37a6b021f13cfdf74a24012c8cc
 product: gemini
 product_name: Gemini
 record:
@@ -79,6 +79,8 @@ type: change
 # Enterprise-grade data protections for Workspace customers is now available in Gemini
 
 **Gemini** · 2024-02-21 · [[Themes/enterprise-admin|Enterprise and Administration]] · Launch · [Official source](https://gemini.google/us/release-notes/?hl=en) · from [[Releases/Gemini/gemini-2024-02-21-2024-02-21-1639548e|Gemini updates — 2024-02-21]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -103,7 +105,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
+- Earliest classified record in the tracked set (unreviewed): 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

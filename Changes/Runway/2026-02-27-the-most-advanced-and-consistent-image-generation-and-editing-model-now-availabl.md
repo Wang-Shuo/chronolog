@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 49299d462ee24cf907ae75b8217708f0a703bba3b2c15e095b144bf4fbab63ab
+machine_hash: bc71c6358a3d2b762c304cdb793d2ea1575e4a23f7af6f8290afd549cae12a2e
 product: runway
 product_name: Runway
 record:
@@ -69,6 +69,8 @@ type: change
 # Nano Banana 2
 
 **Runway** · 2026-02-27 · [[Themes/image-generation|Image Generation]] · [Official source](https://runway.com/changelog) · from [[Releases/Runway/runway-2026-02-27-2026-02-27-nano-banana-2-3fb1bb9c|Nano Banana 2]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -91,7 +93,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-06-26 · Descript · [[Changes/Descript/2023-06-26-text-to-image-generation|Text-to-image generation]]
+- Earliest classified record in the tracked set (unreviewed): 2023-06-26 · Descript · [[Changes/Descript/2023-06-26-text-to-image-generation|Text-to-image generation]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

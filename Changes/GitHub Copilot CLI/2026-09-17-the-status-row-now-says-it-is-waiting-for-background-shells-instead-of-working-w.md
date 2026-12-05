@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 4fc554219500bc6052f14115cf3b8d2187d2ad241cd632be0244c0ec69388125
+machine_hash: a1b0bfbeb52ec7b3297846ea78a83dfe969875a7abb9adaf33e54c548e310486
 product: github-copilot-cli
 product_name: GitHub Copilot CLI
 record:
@@ -64,6 +64,8 @@ type: change
 # The status row now says it is waiting for background shells, instead…
 
 **GitHub Copilot CLI** · 2026-09-17 · [[Themes/developer-workflow|Developer Workflow]] · [Official source](https://github.com/github/copilot-cli/releases/tag/v1.0.86) · from [[Releases/GitHub Copilot CLI/github-copilot-cli-2026-09-17-v1-0-86-github-391108341-867b13f9|1.0.86]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -92,7 +94,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
+- Earliest classified record in the tracked set (unreviewed): 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

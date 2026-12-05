@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 1b4e8db14a488081d299eb4743e1dc0de5abee92b569db63a0501147e7cf37b2
+machine_hash: c21f9ead4379a564b5ce0911716cc54e7351c1ab6a834a8ccf89a35e11ff89d6
 product: ollama
 product_name: Ollama
 record:
@@ -75,6 +75,8 @@ type: change
 # [Granite-3.2-Vision](https://ollama.com/library/granite3.2-vision): A compact…
 
 **Ollama** · 2025-02-27 · [[Themes/file-data|Files and Data]] · [Official source](https://github.com/ollama/ollama/releases/tag/v0.5.13) · from [[Releases/Ollama/ollama-2025-02-27-v0-5-13-github-202859377-86cdb825|v0.5.13]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -102,7 +104,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-in-document-export-there-s-a-field-where-the-user-can-add-the-number-of-seconds|Timecode offset]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-in-document-export-there-s-a-field-where-the-user-can-add-the-number-of-seconds|Timecode offset]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

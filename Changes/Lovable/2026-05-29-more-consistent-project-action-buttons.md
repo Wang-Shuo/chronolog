@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: a6c5336e27d6e211628eb5440415d3359d022c766e9043ce888980cde6d7b6ba
+machine_hash: f75f9016396bfc42a611a6b0f450bad3d6054020a26e0e2117ca596fa8aa37e5
 product: lovable
 product_name: Lovable
 record:
@@ -60,6 +60,8 @@ type: change
 # More consistent project action buttons
 
 **Lovable** · 2026-05-29 · [[Themes/collaboration|Collaboration]] · Launch · [Official source](https://docs.lovable.dev/changelog) · from [[Releases/Lovable/lovable-2026-05-29-2026-05-29-e3cfe151|Lovable updates — 2026-05-29]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -82,7 +84,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
+- Earliest classified record in the tracked set (unreviewed): 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

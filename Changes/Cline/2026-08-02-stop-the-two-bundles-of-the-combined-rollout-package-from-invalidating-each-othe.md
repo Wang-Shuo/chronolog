@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: a68c3dbfef6865f483aa74a1e94b66c16e436dac33452c3b79414a77b9422557
+machine_hash: 631aaea02c4e0d21fbca3a6fcf5f718ea65be5c74f833e6f33a13a36fdba90fc
 product: cline
 product_name: Cline
 record:
@@ -73,6 +73,8 @@ type: change
 # Stop the two bundles of the combined rollout package from invalidating each other's…
 
 **Cline** · 2026-08-02 · [[Themes/collaboration|Collaboration]] · [Official source](https://github.com/cline/cline/releases/tag/v4.1.3) · from [[Releases/Cline/cline-2026-08-02-v4-1-3-github-363709138-84b1555e|v4.1.3]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -100,7 +102,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
+- Earliest classified record in the tracked set (unreviewed): 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

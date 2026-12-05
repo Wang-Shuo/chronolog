@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: launch
-machine_hash: 1e492debabda427ffb6d212ff9ad0938396937b1fc76d78e34b7774a887135b6
+machine_hash: ddf69216f55b6423c98e1dc8d6ae07317b6e44a6049d6742b4cc64d2378ef151
 product: cursor
 product_name: Cursor
 record:
@@ -67,6 +67,8 @@ type: change
 # Codebase Context v1
 
 **Cursor** · 2023-06-06 · [[Themes/context-window|Context Window]] · Launch · [Official source](https://cursor.com/changelog/0-2-26) · from [[Releases/Cursor/cursor-2023-06-06-0-2-26-https-cursor-com-changelog-0-2-26-1b7664cb|Codebase Context v1]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -91,7 +93,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

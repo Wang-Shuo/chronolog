@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: a1210d289a1541d889f2941bb63cfaa2872f26ba3cbd2d525f620578575a2a66
+machine_hash: 1f62bc3ab1d83740e64a08de02dc45bffbd4b6168bd22d5954542c45b10132b3
 product: heygen
 product_name: HeyGen
 record:
@@ -51,6 +51,7 @@ related_changes:
   from 12 templates that automatically add visual hooks pulled from your script…]]'
 source_release: '[[Releases/HeyGen/heygen-2026-02-11-https-heygen-noticeable-news-publications-introducing-edit-style-f7692b2c|heygen-2026-02-11-https-heygen-noticeable-news-publications-introducing-edit-style-f7692b2c]]'
 source_type: heygen_changelog
+superseded: true
 theme: multimodal
 title: 'How it works: Open any video → tap Edit Styles → pick a template → post'
 type: change

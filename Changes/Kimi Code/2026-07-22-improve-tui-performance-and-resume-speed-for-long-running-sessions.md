@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: c946fc8061d89d0d09bfa517839e3a6bd8d859120c025474c93d49204fc99378
+machine_hash: dac95cffe8a36a54d796a9655058128cb6c6a0d0725b235f00ba4ff16295d00e
 product: kimi-code
 product_name: Kimi Code
 record:
@@ -57,6 +57,8 @@ type: change
 # Improve TUI performance and resume speed for long-running sessions
 
 **Kimi Code** · 2026-07-22 · [[Themes/reliability-performance|Reliability and Performance]] · [Official source](https://github.com/MoonshotAI/kimi-code/blob/main/docs/en/release-notes/changelog.md) · from [[Releases/Kimi Code/kimi-code-2026-07-22-0-29-0-c6d21071|Kimi Code 0.29.0 (2026-07-22)]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,7 +89,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

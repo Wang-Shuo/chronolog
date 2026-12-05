@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: acd899416f87cde51955bdc0aa5f3a063b8cbc15629223987ee5c883d9d80e52
+machine_hash: edd74c54dfc1cdb9f00fe39cf6ecdca5871d237a778f16244debb2ffff579dd9
 product: opencode
 product_name: OpenCode
 record:
@@ -41,7 +41,8 @@ record:
   title: Core Fixed Github Copilot overbilling issue
   type: change
 related_changes:
-- '[[Changes/Descript/2026-04-16-underlord-https-help-descript-com-hc-en-us-articles-36803785502221-underlord-bet|Underlord…]]'
+- '[[Changes/Claude Code/2026-04-16-transcript-view-footer-now-shows-dump-to-scrollback-and-v-open-in-editor-shortcu|Transcript
+  view footer now shows  (dump to scrollback) and v (open in editor)…]]'
 - '[[Changes/GitHub Copilot CLI/2026-04-16-a-clear-error-message-is-displayed-when-the-configured-editor-cannot-be-launched|A
   clear error message is displayed when the configured editor cannot be launched]]'
 - '[[Changes/Ollama/2026-04-16-hermes-and-github-copilot-cli-in-ollama-launch-added-both-integrations-which-can|Hermes
@@ -57,6 +58,8 @@ type: change
 # Core Fixed Github Copilot overbilling issue
 
 **OpenCode** · 2026-04-16 · [[Themes/editor-experience|Editor Experience]] · [Official source](https://opencode.ai/changelog/v1.4.7) · from [[Releases/OpenCode/opencode-2026-04-16-v1-4-7-dcd33aa7|v1.4.7]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -71,7 +74,7 @@ type: change
 - [[Changes/OpenCode/2026-04-16-github-copilot-gpt-5-mini-now-uses-low-reasoning-effort-for-better-request-compa|GitHub Copilot gpt-5-mini now uses low reasoning effort for better request compatibility]] · Model Support
 - [[Changes/OpenCode/2026-04-16-2-apps-and-integrations-changes-in-v1-4-7|2 Apps and Integrations changes in v1.4.7]] · Apps and Integrations
 - [[Changes/OpenCode/2026-04-16-desktop-desktop-builds-now-show-a-beta-or-dev-badge-in-the-title-bar-when-applic|Desktop Desktop builds now show a Beta or Dev badge in the title bar when applicable]] · Mobile and Desktop
-- [[Changes/OpenCode/2026-04-16-core-the-bash-tool-uses-less-memory-on-large-command-output|Core The bash tool uses less memory on large command output]] · Memory and Personalization
+- [[Changes/OpenCode/2026-04-16-core-the-bash-tool-uses-less-memory-on-large-command-output|Core The bash tool uses less memory on large command output]] · Reliability and Performance
 - [[Changes/OpenCode/2026-04-16-core-workspaces-now-receive-your-auth-context-so-provider-sign-in-carries-across|Core Workspaces now receive your auth context, so provider sign-in carries across…]] · Account and Access
 - [[Changes/OpenCode/2026-04-16-3-developer-workflow-changes-in-v1-4-7|3 Developer Workflow changes in v1.4.7]] · Developer Workflow
 - [[Changes/OpenCode/2026-04-16-4-model-support-changes-in-v1-4-7|4 Model Support changes in v1.4.7]] · Model Support
@@ -88,7 +91,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

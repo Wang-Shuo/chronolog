@@ -2,8 +2,8 @@
 changes_count: 1
 date: '2025-09-15'
 description: 'Synthesia release Express-2 Avatars are here on 2025-09-15: 1 tracked
-  change across Pricing Model'
-machine_hash: 1c8873afa48a437204597b13c4ffceae699aff991b87c176e99768b89c4e1773
+  change across Video Generation'
+machine_hash: 54417df6d187a073b634f06801a7159dd43899634994a1fd9ea96a452a55cf4e
 product: synthesia
 product_name: Synthesia
 record:
@@ -44,5 +44,5 @@ Tracked 1 card from 1 candidate line.
 
 ## Change Cards
 <!-- chronolog:begin region="cards" -->
-- [[Changes/Synthesia/2025-09-15-we-re-thrilled-to-announce-that-express-2-avatars-are-live-across-all-plans-with|Express-2 Avatars are here]] · Pricing Model · Launch
+- [[Changes/Synthesia/2025-09-15-we-re-thrilled-to-announce-that-express-2-avatars-are-live-across-all-plans-with|Express-2 Avatars are here]] · Video Generation · Launch
 <!-- chronolog:end -->

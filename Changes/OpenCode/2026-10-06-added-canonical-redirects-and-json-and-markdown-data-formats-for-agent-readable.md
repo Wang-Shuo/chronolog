@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: launch
-machine_hash: 952a2ca39447178d038ae1d981d0b33b61a6b1bafe4bd2e4772eb256d2d3ec09
+machine_hash: 1193431c0245dca27e451963d807a1203938982fa511dd38bfc1fbd236eab581
 product: opencode
 product_name: OpenCode
 record:
@@ -63,6 +63,8 @@ type: change
 # Added canonical redirects and JSON and Markdown data formats for agent-readable stats
 
 **OpenCode** · 2026-10-06 · [[Themes/agent-mode|Agent Mode]] · Launch · [Official source](https://opencode.ai/changelog/v1.18.35) · from [[Releases/OpenCode/opencode-2026-10-06-v1-18-35-ba5d043d|v1.18.35]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,7 +89,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

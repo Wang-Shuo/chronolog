@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: a02931aac79a84566b735800f5e6e76fd13abc3bb9abd13adc3a3e2776a98cc1
+machine_hash: ec8b71e2ed76fba402ceab410162339fd534deabcef4a0f0d7d617983459e8b4
 product: descript
 product_name: Descript
 record:
@@ -64,6 +64,8 @@ type: change
 # A/V sync offset controls
 
 **Descript** · 2025-06-25 · [[Themes/voice|Voice and Audio]] · Launch · [Official source](https://feedback.descript.com/changelog/release-roundupjune-25th-2025) · from [[Releases/Descript/descript-2025-06-25-685c06c091f36d8569309b19-df2c2fb3|Release roundup—June 25th, 2025]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -94,7 +96,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

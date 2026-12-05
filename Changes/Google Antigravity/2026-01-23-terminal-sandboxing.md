@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: launch
-machine_hash: 7a03c8289d4708dea68c9e8b867ca39665e49e0da9657a4e13bcce8bd02aae0c
+machine_hash: c05fb95b4ec4d0cfe2ab2eda85e50b17131fe905adf6053f12abf93e6f11a6f5
 product: google-antigravity
 product_name: Google Antigravity
 record:
@@ -63,6 +63,8 @@ type: change
 # Terminal Sandboxing
 
 **Google Antigravity** · 2026-01-23 · [[Themes/developer-workflow|Developer Workflow]] · Launch · [Official source](https://antigravity.google/releases?tab=ide&version=1.15.6) · from [[Releases/Google Antigravity/google-antigravity-2026-01-23-rel-ide-1-15-6-baf884ae|IDE v1.15.6 — Terminal Sandboxing]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,7 +89,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
+- Earliest classified record in the tracked set (unreviewed): 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

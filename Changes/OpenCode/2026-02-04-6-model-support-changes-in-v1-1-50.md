@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: a6ee66da7c2113c8598b18e0052c93d204b2bd226432b995f3fe6b9e42a0d3ef
+machine_hash: 3ad18514127564d9d6643b7a05ab10bed415d39dfa5bac5a65aa63e9d42db3d9
 product: opencode
 product_name: OpenCode
 record:
@@ -51,12 +51,12 @@ record:
   title: 6 Model Support changes in v1.1.50
   type: change
 related_changes:
+- '[[Changes/Claude Code/2026-02-04-improved-system-prompts-to-more-clearly-guide-the-model-toward-using-dedicated-t|Improved
+  system prompts to more clearly guide the model toward using dedicated tools…]]'
 - '[[Changes/Codex CLI/2026-02-04-added-websocket-side-rate-limit-signaling-via-a-new-codex-rate-limits-event-with|Added
   websocket-side rate limit signaling via a new codex.rate_limits event…]]'
 - '[[Changes/Codex CLI/2026-02-04-2-model-support-changes-in-rust-v0-95-0|2 Model
   Support changes in rust-v0.95.0]]'
-- '[[Changes/Gemini CLI/2026-02-04-6-model-support-changes-in-v0-27-0|6 Model Support
-  changes in v0.27.0]]'
 source_release: '[[Releases/OpenCode/opencode-2026-02-04-v1-1-50-653314f0|opencode-2026-02-04-v1-1-50-653314f0]]'
 source_type: opencode_changelog
 theme: model-support
@@ -68,6 +68,8 @@ type: change
 # 6 Model Support changes in v1.1.50
 
 **OpenCode** · 2026-02-04 · [[Themes/model-support|Model Support]] · Digest · [Official source](https://opencode.ai/changelog/v1.1.50) · from [[Releases/OpenCode/opencode-2026-02-04-v1-1-50-653314f0|v1.1.50]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -104,14 +106,14 @@ Source: https://opencode.ai/changelog/v1.1.50
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Model Support
 
-- Earlier: 2026-02-04 · Gemini CLI · [[Changes/Gemini CLI/2026-02-04-6-model-support-changes-in-v0-27-0|6 Model Support changes in v0.27.0]]
+- Earlier: 2026-02-04 · Codex CLI · [[Changes/Codex CLI/2026-02-04-2-model-support-changes-in-rust-v0-95-0|2 Model Support changes in rust-v0.95.0]]
 - Later: 2026-02-04 · OpenCode · [[Changes/OpenCode/2026-02-04-core-prevent-double-prefixing-of-bedrock-cross-region-inference-models|Core Prevent double-prefixing of Bedrock cross-region inference models]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

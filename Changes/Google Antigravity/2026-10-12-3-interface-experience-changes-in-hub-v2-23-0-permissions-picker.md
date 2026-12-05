@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 42a00418453b5740c06f5b1cd1099d92b3950d6a2c5f7dec8684b3d4a3d71844
+machine_hash: 7941da6013e7594bc866751994cad0375f2d82410c1a7a5e5ed20b867d6cfe52
 product: google-antigravity
 product_name: Google Antigravity
 record:
@@ -68,6 +68,8 @@ type: change
 # 3 Interface Experience changes in HUB v2.23.0 — Permissions picker…
 
 **Google Antigravity** · 2026-10-12 · [[Themes/interface-experience|Interface Experience]] · Digest · [Official source](https://antigravity.google/releases?tab=hub&version=2.23.0) · from [[Releases/Google Antigravity/google-antigravity-2026-10-12-rel-hub-2-23-0-8df7d9dc|HUB v2.23.0 — Permissions picker, full-screen media viewer, and .zip attachments]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -107,7 +109,7 @@ Source: https://antigravity.google/releases?tab=hub&version=2.23.0
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

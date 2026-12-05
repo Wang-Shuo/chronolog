@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 28cbc1acc70e5fb14a2e3d199f86ad08e84196b2b09cc4a30e8a47e9935abe65
+machine_hash: 1f18ef4129078669f49409ef638cd1f7119b2b83222a03edebe87f27bc791e2e
 product: descript
 product_name: Descript
 record:
@@ -58,6 +58,8 @@ type: change
 # Improved speed of uploaded files to Descript servers
 
 **Descript** · 2021-09-03 · [[Themes/reliability-performance|Reliability and Performance]] · [Official source](https://feedback.descript.com/changelog/patch-2116) · from [[Releases/Descript/descript-2021-09-03-6390c9c34a4a0d64fa56460c-f34b6517|Patch 21.1.6]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -80,7 +82,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

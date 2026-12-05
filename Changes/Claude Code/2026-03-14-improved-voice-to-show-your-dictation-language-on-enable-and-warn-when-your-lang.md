@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 068c718ab27fb142c133ae417645bcb211b0595a75222d625b514386c91397f8
+machine_hash: 08fc4ecd2f8480684e845f0d6da5b381f07f68104a826090e7bc8b88945f2cca
 product: claude-code
 product_name: Claude Code
 record:
@@ -58,6 +58,8 @@ type: change
 # Improved `/voice` to show your dictation language on enable and warn…
 
 **Claude Code** · 2026-03-14 · [[Themes/voice|Voice and Audio]] · [Official source](https://github.com/anthropics/claude-code/releases/tag/v2.1.76) · from [[Releases/Claude Code/claude-code-2026-03-14-v2-1-76-github-296929324-94cd2ffc|v2.1.76]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -90,7 +92,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

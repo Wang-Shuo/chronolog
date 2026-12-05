@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 7758f633941883c739f64f282c24ee75601e82049c74cde12f05c62165580d8e
+machine_hash: 77d03a0e4c11c3ad129b2ffb94da274cae57a011e085a942b821aa82fcbce3ba
 product: midjourney
 product_name: Midjourney
 record:
@@ -67,6 +67,8 @@ type: change
 # We're finding in tests that this helps make the model better at prompt accuracy…
 
 **Midjourney** · 2026-10-08 · [[Themes/model-support|Model Support]] · [Official source](https://updates.midjourney.com/testing-thinking-mode/) · from [[Releases/Midjourney/midjourney-2026-10-08-https-updates-midjourney-com-testing-thinking-mode-b4049203|Testing Thinking Mode]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -96,7 +98,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

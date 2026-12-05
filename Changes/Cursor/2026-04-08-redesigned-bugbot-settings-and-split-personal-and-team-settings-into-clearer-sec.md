@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 2d83e1586dcf83ec9f717900c4a6df1908f7cf599a909c7332d1183e06742246
+machine_hash: 59d691738e3cd8cc29700db8d28e847e8d191ceb56e35355ea37091b9d598718
 product: cursor
 product_name: Cursor
 record:
@@ -43,10 +43,10 @@ record:
     sections
   type: change
 related_changes:
+- '[[Changes/Raycast/2026-04-03-3-collaboration-changes-in-raycast-windows-0-52|3
+  Collaboration changes in Raycast windows 0.52]]'
 - '[[Changes/Microsoft 365 Copilot/2026-04-07-share-onedrive-files-with-a-copilot-generated-summary-in-windows-windows-onedriv|Share
   OneDrive files with a Copilot-generated summary in Windows Windows (OneDrive)]]'
-- '[[Changes/Microsoft 365 Copilot/2026-04-07-microsoft-365-copilot-chat-available-in-teams-chats-channels-and-meetings-window|Microsoft
-  365 Copilot Chat available in Teams chats, channels, and meetings…]]'
 - '[[Changes/Notion/2026-04-07-you-can-now-share-your-notion-ai-chats-as-a-read-only-link-share-a-helpful-respo|Share
   Notion AI chats as a link]]'
 source_release: '[[Releases/Cursor/cursor-2026-04-08-bugbot-learned-rules-and-mcp-support-https-cursor-com-changelog-cba7cd11|cursor-2026-04-08-bugbot-learned-rules-and-mcp-support-https-cursor-com-changelog-cba7cd11]]'
@@ -61,6 +61,8 @@ type: change
 # Redesigned Bugbot settings, and split personal and team settings into clearer sections
 
 **Cursor** · 2026-04-08 · [[Themes/collaboration|Collaboration]] · [Official source](https://cursor.com/changelog/04-08-26) · from [[Releases/Cursor/cursor-2026-04-08-bugbot-learned-rules-and-mcp-support-https-cursor-com-changelog-cba7cd11|Bugbot Learned Rules and MCP Support]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -88,7 +90,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
+- Earliest classified record in the tracked set (unreviewed): 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

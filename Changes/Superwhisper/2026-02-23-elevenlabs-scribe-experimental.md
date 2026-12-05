@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 9e9fb1395d3708a589d038ab93988b68872a7fdad9e95cf46637c0a00ebe1066
+machine_hash: 5a44c69aae0890b502e234e9c74d8087cdcb0f5f1d0e504e682dfd081610c4c8
 product: superwhisper
 product_name: Superwhisper
 record:
@@ -73,6 +73,8 @@ type: change
 # ElevenLabs Scribe (experimental)
 
 **Superwhisper** · 2026-02-23 · [[Themes/voice|Voice and Audio]] · Launch · [Official source](https://superwhisper.com/changelog?platform=macos) · from [[Releases/Superwhisper/superwhisper-2026-02-23-macos-2-10-0-ba453341|Superwhisper macOS 2.10.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -101,7 +103,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

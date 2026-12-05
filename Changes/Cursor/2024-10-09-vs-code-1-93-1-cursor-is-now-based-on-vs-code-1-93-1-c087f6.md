@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 942635fc101a7d67452a18d86bcace56664ee5fa7b6609d5d988ea439638db8e
+machine_hash: 68e61e80cc984d5301b780368d52195c3c639911e9a265843003db897b5b94ce
 product: cursor
 product_name: Cursor
 record:
@@ -47,9 +47,10 @@ record:
   title: 'VS Code 1.93.1: Cursor is now based on VS Code 1.93.1'
   type: change
 related_changes:
+- '[[Changes/Aider/2024-09-29-3-editor-experience-changes-in-v0-58-0|3 Editor Experience
+  changes in v0.58.0]]'
 - '[[Changes/AnythingLLM/2024-10-03-1417-completion-timeout-by-timothycarambat-in-https-github-com-mintplex-labs-any|1417
   completion timeout]]'
-- '[[Changes/Descript/2024-10-08-editor-updates|Editor Updates]]'
 - '[[Changes/Cline/2024-10-09-no-more-staring-at-loading-spinners-responses-are-now-streamed-into-the-editor-a|No
   more staring at loading spinners: Responses are now streamed into the editor…]]'
 source_release: '[[Releases/Cursor/cursor-2024-10-09-0-42-x-https-cursor-com-changelog-0-42-x-71ecd9d1|cursor-2024-10-09-0-42-x-https-cursor-com-changelog-0-42-x-71ecd9d1]]'
@@ -63,6 +64,8 @@ type: change
 # VS Code 1.93.1: Cursor is now based on VS Code 1.93.1
 
 **Cursor** · 2024-10-09 · [[Themes/editor-experience|Editor Experience]] · [Official source](https://cursor.com/changelog/0-42-x) · from [[Releases/Cursor/cursor-2024-10-09-0-42-x-https-cursor-com-changelog-0-42-x-71ecd9d1|Composer History, @Lint Errors, VS Code 1.93.1]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -78,11 +81,11 @@ type: change
 <!-- chronolog:begin region="context" -->
 ## Also in this release
 
-- [[Changes/Cursor/2024-10-09-composer-now-only-applies-files-that-are-in-context-to-prevent-hallucinations|Composer now only applies files that are in context to prevent hallucinations]] · Context Window
 - [[Changes/Cursor/2024-10-09-we-have-made-slight-improvements-to-debug-with-ai-and-added-back-lint-errors-in|We have made slight improvements to Debug with AI and added back @Lint Errors in Chat]] · Developer Workflow
 - [[Changes/Cursor/2024-10-09-using-cursor-with-wsl-should-now-be-more-stable|Using cursor . with WSL should now be more stable]] · Developer Workflow
 - [[Changes/Cursor/2024-10-09-composer-history-lets-you-access-previous-composer-sessions-after-restart-you-ca|Composer history lets you access previous composer sessions after restart]] · Projects and Workspaces
 - [[Changes/Cursor/2024-10-09-update-0-42-1-0-42-5-fixes-the-following-upstream-security-issue-cve-2024-43601|UPDATE (0.42.1 - 0.42.5): Fixes the following upstream security issue: CVE-2024-43601]] · Safety and Privacy
+- [[Changes/Cursor/2024-10-09-composer-now-only-applies-files-that-are-in-context-to-prevent-hallucinations|Composer now only applies files that are in context to prevent hallucinations]] · Other changes
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
@@ -95,7 +98,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

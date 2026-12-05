@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 738249e8e3ac991242cf43c1c96df9a756b790897a2a9cb52e572e4857c2c749
+machine_hash: 98faaf3f4ff63a73ebaaccd3ffbfba072693bd0ed69777dcbe829719d35d6baf
 product: claude-code
 product_name: Claude Code
 record:
@@ -47,11 +47,12 @@ record:
   title: 3 Interface Experience changes in v2.1.111
   type: change
 related_changes:
-- '[[Changes/Devin/2026-04-15-inline-session-rename|Inline Session Rename]]'
 - '[[Changes/GitHub Copilot CLI/2026-04-15-status-bar-shows-files-and-issues-hints-while-typing-and-help-hint-when-the-slas|Status
   bar shows @files and ♯issues hints while typing, and /help hint…]]'
 - '[[Changes/Raycast/2026-04-15-introducing-hyperkey-it-turns-a-single-key-into-a-powerful-shortcut-modifier-so|Introducing
   Hyperkey: it turns a single key into a powerful shortcut modifier…]]'
+- '[[Changes/Superwhisper/2026-04-15-tweaks-to-model-library-filtering-interface|Tweaks
+  to model library filtering interface]]'
 source_release: '[[Releases/Claude Code/claude-code-2026-04-16-v2-1-111-github-309911692-a3025e78|claude-code-2026-04-16-v2-1-111-github-309911692-a3025e78]]'
 source_type: github_releases
 theme: interface-experience
@@ -63,6 +64,8 @@ type: change
 # 3 Interface Experience changes in v2.1.111
 
 **Claude Code** · 2026-04-16 · [[Themes/interface-experience|Interface Experience]] · Digest · [Official source](https://github.com/anthropics/claude-code/releases/tag/v2.1.111) · from [[Releases/Claude Code/claude-code-2026-04-16-v2-1-111-github-309911692-a3025e78|v2.1.111]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -96,14 +99,14 @@ Source: https://github.com/anthropics/claude-code/releases/tag/v2.1.111
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Interface Experience
 
-- Earlier: 2026-04-15 · Raycast · [[Changes/Raycast/2026-04-15-introducing-hyperkey-it-turns-a-single-key-into-a-powerful-shortcut-modifier-so|Introducing Hyperkey: it turns a single key into a powerful shortcut modifier…]]
+- Earlier: 2026-04-15 · Superwhisper · [[Changes/Superwhisper/2026-04-15-tweaks-to-model-library-filtering-interface|Tweaks to model library filtering interface]]
 - Later: 2026-04-16 · Descript · [[Changes/Descript/2026-04-16-drive-media-in-the-media-sidebar|Drive media in the media sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

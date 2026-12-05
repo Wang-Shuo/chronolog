@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: pricing
-machine_hash: 0e87764aef106d3826e38afb79747ff7a2b9a94b14b78d682e9570e4fcc4fd57
+machine_hash: d0202d2f929bfbb8f4479c39e7aa79b4a602b5b531ea7a292a7dcec520257913
 product: openhands
 product_name: OpenHands
 record:
@@ -61,6 +61,8 @@ type: change
 # Add cost metrics to evaluation outputs for all benchmarks
 
 **OpenHands** · 2024-06-04 · [[Themes/pricing-model|Pricing Model]] · Pricing · [Official source](https://github.com/OpenHands/OpenHands/releases/tag/0.6.1) · from [[Releases/OpenHands/openhands-2024-06-04-0-6-1-github-158811079-9345253b|0.6.1]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -89,7 +91,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

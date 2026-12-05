@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 1c149a190e4b1fb721f04e1f61a77cf7ef624140caa4d8ccf8c8cf8a8d919e1c
+machine_hash: 5d7da49cc7325dc51dba91d6d71fd5a6295b714b68e2cc792dd3863ebcc8a2ef
 product: dify
 product_name: Dify
 record:
@@ -60,6 +60,8 @@ type: change
 # 2 Memory and Personalization changes in 0.6.11
 
 **Dify** · 2024-06-14 · [[Themes/memory|Memory and Personalization]] · Digest · [Official source](https://github.com/langgenius/dify/releases/tag/0.6.11) · from [[Releases/Dify/dify-2024-06-14-0-6-11-github-160555165-620e243a|v0.6.11]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -97,7 +99,7 @@ Source: https://github.com/langgenius/dify/releases/tag/0.6.11
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-20 · ChatGPT · [[Changes/ChatGPT/2023-07-20-we-re-starting-to-roll-out-custom-instructions-giving-you-more-control-over-chat-37833c|Custom instructions are rolling out in beta]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-20 · ChatGPT · [[Changes/ChatGPT/2023-07-20-we-re-starting-to-roll-out-custom-instructions-giving-you-more-control-over-chat-37833c|Custom instructions are rolling out in beta]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

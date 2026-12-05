@@ -3,7 +3,7 @@ changes_count: 8
 date: '2026-09-15'
 description: 'Google Antigravity release HUB v2.14.0 — New Permissions System & Terminal
   and Git version control for Enterprise on 2026-09-15: 8 tracked changes across…'
-machine_hash: 1fe88f92c2d32140cd09171b4476c7b19751158d8f17b102552fe574b253b52d
+machine_hash: eaf23f96f1f60b77eb98dd5f9b6fbc435c22be7c106b46b66e23a2da9bf91316
 product: google-antigravity
 product_name: Google Antigravity
 record:
@@ -50,7 +50,7 @@ Tracked 8 cards from 29 candidate lines.
 <!-- chronolog:begin region="cards" -->
 - [[Changes/Google Antigravity/2026-09-15-new-permissions-system-terminal-and-git-version-control-for-enterprise|New Permissions System & Terminal and Git version control for Enterprise]] · Developer Workflow · Launch
 - [[Changes/Google Antigravity/2026-09-15-enterprise-and-business-accounts-can-now-use-the-integrated-terminal-and-git-ver|Enterprise and Business accounts can now use the integrated terminal and Git version…]] · Enterprise and Administration
-- [[Changes/Google Antigravity/2026-09-15-conversations-with-very-long-histories-now-load-faster-and-use-less-memory|Conversations with very long histories now load faster and use less memory]] · Memory and Personalization
+- [[Changes/Google Antigravity/2026-09-15-conversations-with-very-long-histories-now-load-faster-and-use-less-memory|Conversations with very long histories now load faster and use less memory]] · Reliability and Performance
 - [[Changes/Google Antigravity/2026-09-15-removed-a-redundant-scan-of-your-skills-rules-and-other-customization-files-that|Removed a redundant scan of your skills, rules, and other customization files…]] · Reliability and Performance
 - [[Changes/Google Antigravity/2026-09-15-reorganized-the-conversation-menu-so-archive-and-delete-sit-together-at-the-bott|Reorganized the conversation menu so Archive and Delete sit together at the bottom…]] · Interface Experience
 - [[Changes/Google Antigravity/2026-09-15-the-agent-s-temporary-scratch-files-are-no-longer-watched-synced-or-shown-in-the|The agent's temporary scratch files are no longer watched, synced, or shown…]] · Agent Mode

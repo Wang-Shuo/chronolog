@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: df70a1892dbe2075126304bdcaae999f8150c86809fb2d5687c13906493dfe5d
+machine_hash: 543514e28000081d55b5292ab3f9f52bde292b02381c9e1f3aa0a4cfff2eb2ab
 product: cursor
 product_name: Cursor
 record:
@@ -72,6 +72,8 @@ type: change
 # Model access controls
 
 **Cursor** · 2026-05-04 · [[Themes/model-support|Model Support]] · Launch · [Official source](https://cursor.com/changelog/05-04-26) · from [[Releases/Cursor/cursor-2026-05-04-model-controls-spend-management-and-usage-analytics-https-cursor-1ab41047|Model controls, spend management, and usage analytics]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -102,7 +104,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

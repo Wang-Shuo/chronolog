@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 3f411622e22a3f50129a969d2254d456f90b882df67d94edbcff1befcdb4d391
+machine_hash: edb9f15bf536346ca7020e85bac9e33d24e50d66e91de88b03e078f2eb5ce5a5
 product: lovable
 product_name: Lovable
 record:
@@ -73,6 +73,8 @@ type: change
 # Let your app's users connect their own GitHub account
 
 **Lovable** · 2026-08-24 · [[Themes/apps-integrations|Apps and Integrations]] · Launch · [Official source](https://docs.lovable.dev/changelog) · from [[Releases/Lovable/lovable-2026-08-24-2026-08-24-b7c01132|Lovable updates — 2026-08-24]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -88,7 +90,7 @@ type: change
 
 - [[Changes/Lovable/2026-08-24-chat-latest-for-your-app-s-ai-features|Chat Latest for your app's AI features]] · Model Support
 - [[Changes/Lovable/2026-08-24-add-an-mcp-registry-from-the-catalog-header|Add an MCP registry from the catalog header]] · Apps and Integrations
-- [[Changes/Lovable/2026-08-24-contact-enterprise-support-from-your-project|Contact Enterprise support from your project]] · Enterprise and Administration
+- [[Changes/Lovable/2026-08-24-contact-enterprise-support-from-your-project|Contact Enterprise support from your project]] · Projects and Workspaces
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
@@ -101,7 +103,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 24b3ffc93de3b46df60ff74f608178d8f50d69c2e95ab961860481a7867d401b
+machine_hash: 60f4dd17ab55fdca7e732b2837e608716d8ffc5b700150add890cea623fb5b86
 product: suno
 product_name: Suno
 record:
@@ -64,6 +64,8 @@ type: change
 # To access the new features, right-click on any sound in Suno, then choose Mashup…
 
 **Suno** · 2026-01-20 · [[Themes/editor-experience|Editor Experience]] · [Official source](https://suno.com/release-notes/meet-our-new-create-features-sample-mashup) · from [[Releases/Suno/suno-2026-01-20-e-meet-our-new-create-features-sample-mashup-a1f8179d|Meet our new Create features: Sample + Mashup]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -88,7 +90,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

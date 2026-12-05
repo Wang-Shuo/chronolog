@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 1af777346161780aaad1266c5d30e8bca79ddddbd699b2c3a9c5923b015cb1f0
+machine_hash: 0d932904486b4822afefb5248fd97e72ef73634af62f1bd8387e2ad17756992e
 product: devin
 product_name: Devin
 record:
@@ -61,6 +61,8 @@ type: change
 # Keyboard Shortcuts and Command Palette
 
 **Devin** · 2026-10-05 · [[Themes/interface-experience|Interface Experience]] · Launch · [Official source](https://docs.devin.ai/release-notes/2026) · from [[Releases/Devin/devin-2026-10-05-2026-10-05-4039c076|Devin updates — 2026-10-05]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -83,7 +85,7 @@ type: change
 - [[Changes/Devin/2026-10-05-pr-links-in-devin-review-follow-your-preference|PR Links in Devin Review Follow Your Preference]] · Editor Experience
 - [[Changes/Devin/2026-10-05-fetch-a-single-code-scan-via-api-and-mcp|Fetch a Single Code Scan via API and MCP]] · Apps and Integrations
 - [[Changes/Devin/2026-10-05-pr-hover-cards-in-the-owning-session|PR Hover Cards in the Owning Session]] · Developer Workflow
-- [[Changes/Devin/2026-10-05-microsoft-teams-improvements|Microsoft Teams Improvements]] · Collaboration
+- [[Changes/Devin/2026-10-05-microsoft-teams-improvements|Microsoft Teams Improvements]] · Automation and Scheduling
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
@@ -96,7 +98,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

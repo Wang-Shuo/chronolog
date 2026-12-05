@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: abd6cb04d89b6262df1d403d248531f64c75660279ca4af34a47a0b192aa8eb0
+machine_hash: 37d806d2e8dfb459cb11ed9b5b1a656047e15ad410d4a307d46da5c35152fd45
 product: aider
 product_name: Aider
 record:
@@ -44,7 +44,8 @@ record:
   title: 3 Editor Experience changes in v0.58.0
   type: change
 related_changes:
-- '[[Changes/Descript/2024-09-25-additional-editor-updates|Additional editor updates]]'
+- "[[Changes/Open WebUI/2024-09-19-enhanced-error-messaging-system-now-displays-helpful-error-messages-directly-to|\U0001F9E0
+  Enhanced Error Messaging]]"
 - '[[Changes/Notion/2024-09-25-generate-edit-docs-in-your-own-style|Generate & edit
   docs in your own style]]'
 - "[[Changes/Open WebUI/2024-09-26-chat-rename-tab-update-fixed-the-functionality-to-change-the-web-browser-s-tab-t|\U0001F3F7️
@@ -60,6 +61,8 @@ type: change
 # 3 Editor Experience changes in v0.58.0
 
 **Aider** · 2024-09-29 · [[Themes/editor-experience|Editor Experience]] · Digest · [Official source](https://github.com/Aider-AI/aider/releases/tag/v0.58.0) · from [[Releases/Aider/aider-2024-09-29-v0-58-0-github-177475417-38cf7d0f|Aider v0.58.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -93,7 +96,7 @@ Source: https://github.com/Aider-AI/aider/releases/tag/v0.58.0
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

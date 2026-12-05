@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 14ecd1a01d4eb6fa825d9dc98b7566f893f595357e999ce60174d01ba32a922e
+machine_hash: 4dc4bf0f66cfdbc0d01eabee9c06b13bbc109c352439a22c667ddc79b436d335
 product: lovable
 product_name: Lovable
 record:
@@ -63,6 +63,12 @@ record:
     - deep research
     score: 60
     theme: search-browsing
+  theme_review:
+    rationale: The archived excerpt supports this product/theme scope.
+    reviewed_on: '2026-11-10'
+    reviewer: Codex · archived-evidence semantic review
+    source_sha256: 2a7bd208f4934c6695ce9b587b241e100986adfc13831e0065d145abe0125c38
+    theme: apps-integrations
   title: Connect your app to Parallel
   type: change
 related_changes:
@@ -83,6 +89,8 @@ type: change
 # Connect your app to Parallel
 
 **Lovable** · 2026-09-22 · [[Themes/apps-integrations|Apps and Integrations]] · Launch · [Official source](https://docs.lovable.dev/changelog) · from [[Releases/Lovable/lovable-2026-09-22-2026-09-22-5ce970b0|Lovable updates — 2026-09-22]]
+
+Theme classification reviewed: 2026-11-10 · Codex · archived-evidence semantic review. This is not a capability launch-date review.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -105,7 +113,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

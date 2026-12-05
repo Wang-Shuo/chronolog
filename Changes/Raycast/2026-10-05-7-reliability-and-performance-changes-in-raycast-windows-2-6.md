@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 5acb70947a69ec7bbc6c3bfeb01bae1c7e320b7a189ebb27563c218fef2b3c47
+machine_hash: 4e4288a102a4266966c2754f0c2c439886d7da151de49df433510c9f21ff18a5
 product: raycast
 product_name: Raycast
 record:
@@ -73,6 +73,8 @@ type: change
 # 7 Reliability and Performance changes in Raycast windows 2.6
 
 **Raycast** · 2026-10-05 · [[Themes/reliability-performance|Reliability and Performance]] · Digest · [Official source](https://www.raycast.com/changelog/windows/2-6) · from [[Releases/Raycast/raycast-2026-10-05-windows-2-6-d311ff25|Raycast windows 2.6]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -105,7 +107,7 @@ Source: https://www.raycast.com/changelog/windows/2-6
 - [[Changes/Raycast/2026-10-05-2-voice-and-audio-changes-in-raycast-windows-2-6|2 Voice and Audio changes in Raycast windows 2.6]] · Voice and Audio
 - [[Changes/Raycast/2026-10-05-we-made-several-memory-and-performance-improvements-raycast-s-host-process-now-u|We made several memory and performance improvements]] · Reliability and Performance
 - [[Changes/Raycast/2026-10-05-ai-permissions-reduced-approval-interruptions-for-routine-git-and-github-workflo|AI Permissions : Reduced approval interruptions for routine Git and GitHub…]] · Developer Workflow
-- [[Changes/Raycast/2026-10-05-file-search-the-file-indexer-uses-about-60-less-memory-when-it-updates-its-index-ee1d12|File Search : The file indexer uses about 60% less memory when it updates its index]] · Memory and Personalization
+- [[Changes/Raycast/2026-10-05-file-search-the-file-indexer-uses-about-60-less-memory-when-it-updates-its-index-ee1d12|File Search : The file indexer uses about 60% less memory when it updates its index]] · Reliability and Performance
 - [[Changes/Raycast/2026-10-05-5-other-changes-in-raycast-windows-2-6|5 other changes in Raycast windows 2.6]] · Other changes
 <!-- chronolog:end -->
 
@@ -113,13 +115,13 @@ Source: https://www.raycast.com/changelog/windows/2-6
 ## Nearby in Reliability and Performance
 
 - Earlier: 2026-10-05 · Claude Code · [[Changes/Claude Code/2026-10-05-2-reliability-and-performance-changes-in-v2-1-290|2 Reliability and Performance changes in v2.1.290]]
-- Later: 2026-10-05 · Raycast · [[Changes/Raycast/2026-10-05-10-reliability-and-performance-changes-in-raycast-macos-2-6|10 Reliability and Performance changes in Raycast macos 2.6]]
+- Later: 2026-10-05 · Raycast · [[Changes/Raycast/2026-10-05-file-search-the-file-indexer-uses-about-60-less-memory-when-it-updates-its-index|File Search : The file indexer uses about 60% less memory when it updates its index]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

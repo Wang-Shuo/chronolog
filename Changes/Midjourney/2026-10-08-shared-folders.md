@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 382b702556cc527190709f9bf272a7ddee748315353f9f93cf67ce49f3cff802
+machine_hash: 9e62366145db08004de95e90bc5fb28c34ae2bcb530898ef8c54d322d2062994
 product: midjourney
 product_name: Midjourney
 record:
@@ -58,9 +58,10 @@ record:
   title: SHARED FOLDERS
   type: change
 related_changes:
+- '[[Changes/v0/2026-10-06-personal-v0-accounts-are-now-team-workspaces-giving-everyone-access-to-v0-s-coll|Personal
+  accounts are now team workspaces]]'
 - '[[Changes/Codex CLI/2026-10-07-2-collaboration-changes-in-rust-v0-161-0|2 Collaboration
   changes in rust-v0.161.0]]'
-- '[[Changes/Devin/2026-10-07-microsoft-teams|Microsoft Teams]]'
 - '[[Changes/Codex CLI/2026-10-08-2-collaboration-changes-in-rust-v0-162-0|2 Collaboration
   changes in rust-v0.162.0]]'
 source_release: '[[Releases/Midjourney/midjourney-2026-10-08-https-updates-midjourney-com-alpha-changelog-10-7-26-cf436888|midjourney-2026-10-08-https-updates-midjourney-com-alpha-changelog-10-7-26-cf436888]]'
@@ -74,6 +75,8 @@ type: change
 # SHARED FOLDERS
 
 **Midjourney** · 2026-10-08 · [[Themes/collaboration|Collaboration]] · Launch · [Official source](https://updates.midjourney.com/alpha-changelog-10-7-26/) · from [[Releases/Midjourney/midjourney-2026-10-08-https-updates-midjourney-com-alpha-changelog-10-7-26-cf436888|Alpha Changelog - 10/7/26]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -89,7 +92,7 @@ type: change
 
 - [[Changes/Midjourney/2026-10-08-thinking-mode|THINKING MODE]] · Editor Experience
 - [[Changes/Midjourney/2026-10-08-prompt-bar-video|PROMPT BAR & VIDEO]] · Video Generation
-- [[Changes/Midjourney/2026-10-08-polish-bugs|POLISH & BUGS]] · Pricing Model
+- [[Changes/Midjourney/2026-10-08-polish-bugs|POLISH & BUGS]] · Interface Experience
 - [[Changes/Midjourney/2026-10-08-here-s-this-week-s-round-of-changes-on-alpha-midjourney-com-the-highlight-this-w|here's this week's round of changes on alpha.midjourney.com]] · Collaboration
 - [[Changes/Midjourney/2026-10-08-organization-improvements|ORGANIZATION IMPROVEMENTS]] · Memory and Personalization
 <!-- chronolog:end -->
@@ -104,7 +107,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
+- Earliest classified record in the tracked set (unreviewed): 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 57357a111c3c6b1086a79730cd2ab32975440ecaf92c0156879c204948eab79c
+machine_hash: 286c4d71dce856818b593c7a4887476ec92ebf9ad5ee244997dda928299afd48
 product: descript
 product_name: Descript
 record:
@@ -49,7 +49,8 @@ record:
     see our…'
   type: change
 related_changes:
-- '[[Changes/Raycast/2022-05-04-emoji-search|Emoji Search]]'
+- '[[Changes/Descript/2022-11-15-premium-stock-media-https-help-descript-com-hc-en-us-articles-10165831753997-sto|Premium
+  stock…]]'
 - '[[Changes/Descript/2022-12-06-quality-of-life-improvements-with-storyboard-having-just-launched-to-everyone-we|Quality
   of life improvements]]'
 - '[[Changes/Descript/2023-02-06-2-files-and-data-changes-in-version-57-release|2
@@ -66,6 +67,8 @@ type: change
 # **Canvas toolbar**: When selecting media layers in the canvas, you'll now see our…
 
 **Descript** · 2023-02-21 · [[Themes/file-data|Files and Data]] · [Official source](https://feedback.descript.com/changelog/version-58-release) · from [[Releases/Descript/descript-2023-02-21-63f548b5edfa71375d3f58e1-41e64e91|Version 58 Release]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -97,7 +100,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-in-document-export-there-s-a-field-where-the-user-can-add-the-number-of-seconds|Timecode offset]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-in-document-export-there-s-a-field-where-the-user-can-add-the-number-of-seconds|Timecode offset]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: pricing
-machine_hash: 67453453c800d885d959adf8238164def93a6657990c90d920736e1aefba18ca
+machine_hash: d410870be44161abd56112779e7f143b486a47844c49a8f159cf5fcf07056d22
 product: replit
 product_name: Replit
 record:
@@ -65,6 +65,8 @@ type: change
 # Lower prices across Replit Cloud
 
 **Replit** · 2026-07-24 · [[Themes/pricing-model|Pricing Model]] · Pricing · [Official source](https://docs.replit.com/updates/2026/07/24/changelog) · from [[Releases/Replit/replit-2026-07-24-2026-07-24-b0f18b89|Replit updates — 2026-07-24]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -93,7 +95,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

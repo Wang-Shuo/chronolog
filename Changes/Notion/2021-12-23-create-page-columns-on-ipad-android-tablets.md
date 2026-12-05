@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: a0b73fa73400f02ca199832c1326d7baefac693b8ace199ba471700a5fe641b7
+machine_hash: 96f1a18e11702aba090a9ce0af7ed84442cc1314dae1c7706d03755acd8c3d42
 product: notion
 product_name: Notion
 record:
@@ -65,6 +65,8 @@ type: change
 # Create page columns on iPad & Android tablets
 
 **Notion** · 2021-12-23 · [[Themes/mobile-desktop|Mobile and Desktop]] · Launch · [Official source](https://www.notion.com/releases/2021-12-23) · from [[Releases/Notion/notion-2021-12-23-https-www-notion-com-releases-2021-12-23-326bf15d|Hack week 👩🏼💻👨🏿💻🧑🏽💻]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -100,7 +102,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

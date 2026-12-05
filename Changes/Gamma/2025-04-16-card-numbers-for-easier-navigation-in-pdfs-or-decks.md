@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 6d9acc8d4d0df30fc9766b8810c0510e31fe8910510152e46b1a64656bf5059a
+machine_hash: dc4f45884d4038dcb08c2f0a6b84278269b6241e298e2fd80c9e3ee05b25a9d2
 product: gamma
 product_name: Gamma
 record:
@@ -41,12 +41,12 @@ record:
   title: '**Card numbers** for easier navigation in PDFs or decks'
   type: change
 related_changes:
-- '[[Changes/Cline/2025-04-09-add-cmd-keyboard-shortcut-to-add-selected-text-to-cline|Add
-  CMD+'' keyboard shortcut to add selected text to Cline]]'
 - "[[Changes/Open WebUI/2025-04-13-translation-updates-across-multiple-languages-refined-catalan-russian-chinese-si|\U0001F30D
   Translation Updates Across Multiple Languages]]"
 - '[[Changes/Cursor/2025-04-15-chat-history-has-moved-into-the-command-palette-you-can-access-it-from-the-show|More
   accessible history]]'
+- '[[Changes/Cursor/2025-04-15-project-structure-in-context-beta|Project structure
+  in context (Beta)]]'
 source_release: '[[Releases/Gamma/gamma-2025-04-16-67f6ac04e794198f0f9b0893-c9980f64|gamma-2025-04-16-67f6ac04e794198f0f9b0893-c9980f64]]'
 source_type: gamma_changelog
 theme: interface-experience
@@ -58,6 +58,8 @@ type: change
 # **Card numbers** for easier navigation in PDFs or decks
 
 **Gamma** · 2025-04-16 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://ideas.gamma.app/changelog/now-available-for-pro-users-card-headers-footers) · from [[Releases/Gamma/gamma-2025-04-16-67f6ac04e794198f0f9b0893-c9980f64|Now available for Pro users: card headers & footers!]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -73,14 +75,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Interface Experience
 
-- Earlier: 2025-04-15 · Cursor · [[Changes/Cursor/2025-04-15-chat-history-has-moved-into-the-command-palette-you-can-access-it-from-the-show|More accessible history]]
+- Earlier: 2025-04-15 · Cursor · [[Changes/Cursor/2025-04-15-project-structure-in-context-beta|Project structure in context (Beta)]]
 - Later: 2025-04-18 · AnythingLLM · [[Changes/AnythingLLM/2025-04-18-2-interface-experience-changes-in-v1-8-0|2 Interface Experience changes in v1.8.0]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

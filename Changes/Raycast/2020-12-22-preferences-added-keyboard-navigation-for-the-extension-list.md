@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 705c384543800348b6838d3a27fe403c2db50bef080fa0e666ded5c242e9c94f
+machine_hash: dbc78d21ecc0b20259946172f2a14a6c3e4cf45d36ded8af04ee00e762763403
 product: raycast
 product_name: Raycast
 record:
@@ -43,12 +43,11 @@ record:
     list'
   type: change
 related_changes:
-- '[[Changes/Raycast/2020-11-11-2-interface-experience-changes-in-raycast-macos-v1-1-1-0|2
-  Interface Experience changes in Raycast macos-v1 1.1.0]]'
-- '[[Changes/Notion/2020-11-19-added-a-duplicate-button-to-the-menu-for-pages-within-databases-it-s-now-possibl|Added
-  a Duplicate button to the ••• menu for pages within databases]]'
+- "[[Changes/Notion/2020-11-24-new-widgets-for-ios-14|New widgets for iOS 14 \U0001F4CC]]"
 - '[[Changes/Raycast/2020-12-02-navigation-typing-alias-space-expands-associated-command-now-e-g-if-you-assign-f|Navigation:
   Typing alias + space expands associated command now]]'
+- '[[Changes/Raycast/2020-12-10-root-search-results-with-aliases-set-are-downranked-when-the-alias-is-not-matche|Root
+  Search : Results with aliases set are downranked when the alias is not matched]]'
 source_release: '[[Releases/Raycast/raycast-2020-12-22-macos-v1-1-5-1-4c6cb0a5|raycast-2020-12-22-macos-v1-1-5-1-4c6cb0a5]]'
 source_type: raycast_changelog
 theme: interface-experience
@@ -60,6 +59,8 @@ type: change
 # Preferences : Added keyboard navigation ( ⌥ + ↑ / ↓ ) for the extension list
 
 **Raycast** · 2020-12-22 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://www.raycast.com/changelog/macos-v1/1-5-1) · from [[Releases/Raycast/raycast-2020-12-22-macos-v1-1-5-1-4c6cb0a5|Raycast macos-v1 1.5.1]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -84,14 +85,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Interface Experience
 
-- Earlier: 2020-12-02 · Raycast · [[Changes/Raycast/2020-12-02-navigation-typing-alias-space-expands-associated-command-now-e-g-if-you-assign-f|Navigation: Typing alias + space expands associated command now]]
+- Earlier: 2020-12-10 · Raycast · [[Changes/Raycast/2020-12-10-root-search-results-with-aliases-set-are-downranked-when-the-alias-is-not-matche|Root Search : Results with aliases set are downranked when the alias is not matched]]
 - Later: 2021-01-20 · Raycast · [[Changes/Raycast/2021-01-20-window-management-added-a-command-to-toggle-fullscreen|Window Management: Added a command to toggle fullscreen]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

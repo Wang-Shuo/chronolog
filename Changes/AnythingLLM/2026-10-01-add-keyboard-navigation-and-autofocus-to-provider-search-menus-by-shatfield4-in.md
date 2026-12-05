@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 22f715f261641c4283994e6e5cc82a661153890a75bcd9441c538df0c45506ae
+machine_hash: 7b6d1e841a701126f2abae397e56142fe3be6c1913ce4e6004e81e361273cea0
 product: anythingllm
 product_name: AnythingLLM
 record:
@@ -59,6 +59,8 @@ type: change
 # Add keyboard navigation and autofocus to provider search menus
 
 **AnythingLLM** · 2026-10-01 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://github.com/Mintplex-Labs/anything-llm/releases/tag/v1.17.0) · from [[Releases/AnythingLLM/anythingllm-2026-10-01-v1-17-0-github-401384048-1d8cdfd1|AnythingLLM v1.17.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -90,7 +92,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

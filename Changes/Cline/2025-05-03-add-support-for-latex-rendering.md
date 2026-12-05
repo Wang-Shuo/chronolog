@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: b9d94f80b20f5d81bdd38be84ba27ddc0f3e0e4fc61b36aa5121c654f9f0ed30
+machine_hash: 7d979fa6855d32d3ef5eec5196fb7c511d4121d4c014fb7eb3076c6c4807b5a3
 product: cline
 product_name: Cline
 record:
@@ -58,6 +58,8 @@ type: change
 # Add support for LaTeX rendering
 
 **Cline** · 2025-05-03 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://github.com/cline/cline/releases/tag/v3.14.0) · from [[Releases/Cline/cline-2025-05-03-v3-14-0-github-216283929-7acb459c|v3.14.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -85,7 +87,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

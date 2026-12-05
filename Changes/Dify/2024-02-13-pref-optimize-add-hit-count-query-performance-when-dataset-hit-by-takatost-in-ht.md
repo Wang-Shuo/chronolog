@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: ce366b213c3b05c8b698177520c70798875dac177c9442775a5c88b4b1000b7c
+machine_hash: 0a15aa647463dc3fe1e50ce0175cee2224e6377f6c249bd02e6534c8f5213031
 product: dify
 product_name: Dify
 record:
@@ -58,6 +58,8 @@ type: change
 # pref: optimize add hit count query performance when dataset hit
 
 **Dify** · 2024-02-13 · [[Themes/reliability-performance|Reliability and Performance]] · [Official source](https://github.com/langgenius/dify/releases/tag/0.5.5) · from [[Releases/Dify/dify-2024-02-13-0-5-5-github-141734357-775b8760|v0.5.5]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -83,7 +85,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

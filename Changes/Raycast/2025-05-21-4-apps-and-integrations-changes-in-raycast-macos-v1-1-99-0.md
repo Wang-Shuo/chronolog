@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: ac97a260605f9d1eef399e49e9f8d2e3b0396cad5225da65f099f2a3a5f8aa5f
+machine_hash: 80bae12361068b27a33df8b77a2cf276c564b52ff460dbcb7108377e431fb7db
 product: raycast
 product_name: Raycast
 record:
@@ -47,10 +47,9 @@ record:
   title: 4 Apps and Integrations changes in Raycast macos-v1 1.99.0
   type: change
 related_changes:
-- '[[Changes/Dify/2025-05-15-5-apps-and-integrations-changes-in-1-4-0|5 Apps and Integrations
-  changes in 1.4.0]]'
 - '[[Changes/Cline/2025-05-16-add-tailwind-css-intellisense-to-the-recommended-extensions-list|Add
   Tailwind CSS IntelliSense to the recommended extensions list]]'
+- '[[Changes/Replit/2025-05-16-scim-for-enterprise-customers|SCIM for Enterprise customers]]'
 - '[[Changes/Open WebUI/2025-05-19-2-apps-and-integrations-changes-in-v0-6-10|2 Apps
   and Integrations changes in v0.6.10]]'
 source_release: '[[Releases/Raycast/raycast-2025-05-21-macos-v1-1-99-0-7acb0146|raycast-2025-05-21-macos-v1-1-99-0-7acb0146]]'
@@ -64,6 +63,8 @@ type: change
 # 4 Apps and Integrations changes in Raycast macos-v1 1.99.0
 
 **Raycast** · 2025-05-21 · [[Themes/apps-integrations|Apps and Integrations]] · Digest · [Official source](https://www.raycast.com/changelog/macos-v1/1-99-0) · from [[Releases/Raycast/raycast-2025-05-21-macos-v1-1-99-0-7acb0146|Raycast macos-v1 1.99.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -99,7 +100,7 @@ Source: https://www.raycast.com/changelog/macos-v1/1-99-0
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 5f5650f3c22ee152113373ceea312a8bdf7b4e7042b17e9bab633024b33073fb
+machine_hash: 9c4242fa2d20716066feb01ccf6afbb568ac127e3c380968db20353043575fa4
 product: elevenlabs
 product_name: ElevenLabs
 record:
@@ -55,10 +55,12 @@ record:
   title: ConvAI packages
   type: change
 related_changes:
-- '[[Changes/ElevenLabs/2025-08-20-speech-to-text|Speech to Text]]'
-- '[[Changes/Runway/2025-08-20-change-the-voice-of-your-performances-directly-from-within-the-act-two-interface|Voices]]'
+- '[[Changes/Superwhisper/2025-08-20-media-pause-super-mode-improvements|Media Pause
+  & Super Mode Improvements]]'
 - '[[Changes/Open WebUI/2025-08-21-2-voice-and-audio-changes-in-v0-6-23|2 Voice and
   Audio changes in v0.6.23]]'
+- '[[Changes/Descript/2025-08-29-new-in-ai-speakers-eleven-labs-v3|New in AI Speakers—Eleven
+  Labs V3]]'
 source_release: '[[Releases/ElevenLabs/elevenlabs-2025-09-01-2025-09-01-b1665f28|elevenlabs-2025-09-01-2025-09-01-b1665f28]]'
 source_type: elevenlabs_changelog
 theme: voice
@@ -70,6 +72,8 @@ type: change
 # ConvAI packages
 
 **ElevenLabs** · 2025-09-01 · [[Themes/voice|Voice and Audio]] · Launch · [Official source](https://elevenlabs.io/docs/changelog/2025/9/1) · from [[Releases/ElevenLabs/elevenlabs-2025-09-01-2025-09-01-b1665f28|ElevenLabs updates — 2025-09-01]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -83,7 +87,6 @@ type: change
 
 - [[Changes/ElevenLabs/2025-09-01-python-sdk|Python SDK]] · Automation and Scheduling
 - [[Changes/ElevenLabs/2025-09-01-javascript-sdk|JavaScript SDK]] · Automation and Scheduling
-- [[Changes/ElevenLabs/2025-09-01-sdk-releases|SDK Releases]] · Apps and Integrations
 - [[Changes/ElevenLabs/2025-09-01-mcp-server|MCP Server]] · Apps and Integrations
 - [[Changes/ElevenLabs/2025-09-01-sound-effects|Sound Effects]] · Automation and Scheduling
 - [[Changes/ElevenLabs/2025-09-01-agents-platform|Agents Platform]] · Agent Mode
@@ -94,14 +97,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Voice and Audio
 
-- Earlier: 2025-08-21 · Open WebUI · [[Changes/Open WebUI/2025-08-21-2-voice-and-audio-changes-in-v0-6-23|2 Voice and Audio changes in v0.6.23]]
+- Earlier: 2025-08-29 · Descript · [[Changes/Descript/2025-08-29-new-in-ai-speakers-eleven-labs-v3|New in AI Speakers—Eleven Labs V3]]
 - Later: 2025-09-08 · ElevenLabs · [[Changes/ElevenLabs/2025-09-08-javascript-sdk|JavaScript SDK]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

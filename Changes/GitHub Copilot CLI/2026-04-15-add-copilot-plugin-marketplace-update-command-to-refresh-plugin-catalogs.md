@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 80306c60d595090c15f95bb5936d45bbb54e55bb3d9a7ea2a2496baddf665e1c
+machine_hash: d5feb58aa20c8ae5e7cb9ac517a6fd5c10c0a511542f6a430b6a1354f345e455
 product: github-copilot-cli
 product_name: GitHub Copilot CLI
 record:
@@ -41,9 +41,8 @@ record:
   title: Add `copilot plugin marketplace update` command to refresh plugin catalogs
   type: change
 related_changes:
-- '[[Changes/Codex CLI/2026-04-15-9-apps-and-integrations-changes-in-rust-v0-121-0|9
-  Apps and Integrations changes in rust-v0.121.0]]'
 - '[[Changes/Devin/2026-04-15-granola-mcp-server|Granola MCP Server]]'
+- '[[Changes/Devin/2026-04-15-acp-summarizer|ACP Summarizer]]'
 - '[[Changes/Devin/2026-04-15-datadog-remote-mcp-server|Datadog Remote MCP Server]]'
 source_release: '[[Releases/GitHub Copilot CLI/github-copilot-cli-2026-04-15-v1-0-27-github-309117007-13c9ef47|github-copilot-cli-2026-04-15-v1-0-27-github-309117007-13c9ef47]]'
 source_type: github_releases
@@ -56,6 +55,8 @@ type: change
 # Add `copilot plugin marketplace update` command to refresh plugin catalogs
 
 **GitHub Copilot CLI** · 2026-04-15 · [[Themes/apps-integrations|Apps and Integrations]] · [Official source](https://github.com/github/copilot-cli/releases/tag/v1.0.27) · from [[Releases/GitHub Copilot CLI/github-copilot-cli-2026-04-15-v1-0-27-github-309117007-13c9ef47|1.0.27]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -82,7 +83,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

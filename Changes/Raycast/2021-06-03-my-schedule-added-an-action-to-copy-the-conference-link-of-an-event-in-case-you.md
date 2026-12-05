@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 948683a2cae1911615d872c8900bd8ed90031d0c76abae97df2e7bf3e8894281
+machine_hash: 315a48251c4240b2cd6161c20f403edcfab2537466687c1275f541a702f78fdd
 product: raycast
 product_name: Raycast
 record:
@@ -63,6 +63,8 @@ type: change
 # My Schedule: Added an action to copy the conference link of an event in case you…
 
 **Raycast** · 2021-06-03 · [[Themes/automation-scheduling|Automation and Scheduling]] · [Official source](https://www.raycast.com/changelog/macos-v1/1-17-0) · from [[Releases/Raycast/raycast-2021-06-03-macos-v1-1-17-0-425d3a4d|Raycast macos-v1 1.17.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -90,7 +92,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-change-gain-with-volume-automation|Change gain, with volume automation]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-change-gain-with-volume-automation|Change gain, with volume automation]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

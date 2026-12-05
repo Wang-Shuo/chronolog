@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 9db4b7c08af8a473afb880fd07a66cbb8924a36b9aa50e7b96ff8758f72cd760
+machine_hash: e111f5bfd21dba6c8f000ce48e52f5f28890d990da40d2a52ca0ae67ec4cd22b
 product: descript
 product_name: Descript
 record:
@@ -59,6 +59,8 @@ type: change
 # **Transcription enhancements**: We improved transcription at sentence boundaries
 
 **Descript** · 2023-05-01 · [[Themes/voice|Voice and Audio]] · [Official source](https://feedback.descript.com/changelog/version-63-release) · from [[Releases/Descript/descript-2023-05-01-645049ad41656608fecedbe4-93d218e2|Version 63 Release]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,7 +89,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

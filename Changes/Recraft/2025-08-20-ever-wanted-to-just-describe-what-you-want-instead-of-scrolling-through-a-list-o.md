@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: e109e9522031032af50d400802210484b821f70856e8341b519f0f58db254038
+machine_hash: 609cf79f672909ea18b01c7701ce3fbc08c1ebdef656a71110c5ccdf28fe9b85
 product: recraft
 product_name: Recraft
 record:
@@ -69,6 +69,8 @@ type: change
 # Ever wanted to just describe what you want instead of scrolling through a list…
 
 **Recraft** · 2025-08-20 · [[Themes/image-generation|Image Generation]] · [Official source](https://feedback.recraft.ai/changelog/recraft-now-understands-you-better) · from [[Releases/Recraft/recraft-2025-08-20-68b01c7d0528da2e7b5e09b8-dcaed601|Recraft now understands you better]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -95,7 +97,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-06-26 · Descript · [[Changes/Descript/2023-06-26-text-to-image-generation|Text-to-image generation]]
+- Earliest classified record in the tracked set (unreviewed): 2023-06-26 · Descript · [[Changes/Descript/2023-06-26-text-to-image-generation|Text-to-image generation]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

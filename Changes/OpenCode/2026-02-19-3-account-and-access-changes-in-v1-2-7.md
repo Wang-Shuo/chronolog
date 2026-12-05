@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 7f6de9b0c7d90710b733c3460012cbfd6d2ff754d6fe89cf7032b24b3376a66c
+machine_hash: b107a389458696e360d4fdb826dcfd2f0a628bee5057e77ec5683283e911d58c
 product: opencode
 product_name: OpenCode
 record:
@@ -63,6 +63,8 @@ type: change
 # 3 Account and Access changes in v1.2.7
 
 **OpenCode** · 2026-02-19 · [[Themes/account-access|Account and Access]] · Digest · [Official source](https://opencode.ai/changelog/v1.2.7) · from [[Releases/OpenCode/opencode-2026-02-19-v1-2-7-da02ddd2|v1.2.7]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -97,13 +99,13 @@ Source: https://opencode.ai/changelog/v1.2.7
 ## Nearby in Account and Access
 
 - Earlier: 2026-02-19 · Claude Code · [[Changes/Claude Code/2026-02-19-improved-performance-by-caching-authentication-failures-for-http-and-sse-mcp-ser|Improved performance by caching authentication failures for HTTP and SSE MCP…]]
-- Later: 2026-02-23 · ElevenLabs · [[Changes/ElevenLabs/2026-02-23-elevenagents-f6efef|ElevenAgents]]
+- Later: 2026-02-23 · Open WebUI · [[Changes/Open WebUI/2026-02-23-3-account-and-access-changes-in-v0-8-4|3 Account and Access changes in v0.8.4]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

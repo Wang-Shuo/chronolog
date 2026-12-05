@@ -4,10 +4,10 @@ date: '2024-12-06'
 description: 'Suno · 2024-12-06 · Music Generation: Create music from anywhere and
   share with your friends, all from your mobile device!'
 diffusion:
-  first_in_tracked: '[[Changes/Descript/2019-12-18-makes-it-easier-to-work-with-music-at-the-top-of-a-composition|Drag
-    pinned tracks into negative time -]]'
+  first_in_tracked: '[[Changes/Descript/2022-06-02-replace-script-track|Replace script
+    track]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 1815
+  lag_days: 918
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: c336e0733bbf4abd16d407f1fecbfece49dadde2fd79205453c0973e8140253e
+machine_hash: 02bb0ad9815bf99005c95617c9c5e5cebf404e4ada3ccca610a207ff0340b851
 product: suno
 product_name: Suno
 record:
@@ -61,6 +61,8 @@ type: change
 # Create music from anywhere and share with your friends, all from your mobile device!
 
 **Suno** · 2024-12-06 · [[Themes/music-generation|Music Generation]] · [Official source](https://suno.com/release-notes/suno-is-now-available-on-android) · from [[Releases/Suno/suno-2024-12-06-e-suno-is-now-available-on-android-f3391984|Suno is now available on Android 💚]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,7 +88,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-12-18 · Descript · [[Changes/Descript/2019-12-18-makes-it-easier-to-work-with-music-at-the-top-of-a-composition|Drag pinned tracks into negative time -]]
+- Earliest classified record in the tracked set (unreviewed): 2022-06-02 · Descript · [[Changes/Descript/2022-06-02-replace-script-track|Replace script track]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

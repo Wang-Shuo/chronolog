@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: bc50d6a07c36f5510161aee93f0a76b3ee8040535653343aaf9859c1df6c7375
+machine_hash: 15dbd7e0194d4b0ff9444a523624c71c33eb89f59a897491f648ed2760223ff0
 product: v0
 product_name: v0
 record:
@@ -60,6 +60,8 @@ type: change
 # Improved Snowflake deployment error messages for permission issues
 
 **v0** · 2026-03-12 · [[Themes/safety-privacy|Safety and Privacy]] · [Official source](https://v0.app/changelog#2026-03-12) · from [[Releases/v0/v0-2026-03-12-2026-03-12-6e6ec641|Bug fixes and improvements for Mar 12th]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,7 +88,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

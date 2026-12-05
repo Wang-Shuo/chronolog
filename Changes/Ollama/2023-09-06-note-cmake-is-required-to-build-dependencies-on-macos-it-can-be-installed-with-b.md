@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 99a15f914aba93d8d2310e0618a125b49750d2070de823e6bcbb1835b8b44582
+machine_hash: e165d42cc34d4a3d04319023eb0cc182d444c1b59a0e7a50aacfe39d21aa5178
 product: ollama
 product_name: Ollama
 record:
@@ -62,6 +62,8 @@ type: change
 # Note: `cmake` is required to build dependencies
 
 **Ollama** · 2023-09-06 · [[Themes/mobile-desktop|Mobile and Desktop]] · [Official source](https://github.com/ollama/ollama/releases/tag/v0.0.18) · from [[Releases/Ollama/ollama-2023-09-06-v0-0-18-github-119511791-813ccabf|v0.0.18]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -82,13 +84,13 @@ type: change
 ## Nearby in Mobile and Desktop
 
 - Earlier: 2023-07-25 · ChatGPT · [[Changes/ChatGPT/2023-07-25-chatgpt-for-android-is-now-available-for-download-in-the-united-states-india-ban-6b21e9|Introducing the ChatGPT app for Android]]
-- Later: 2023-09-18 · Descript · [[Changes/Descript/2023-09-18-new-add-layer-panel|New add layer panel]]
+- Later: 2023-10-13 · Ollama · [[Changes/Ollama/2023-10-13-ollama-for-macos-will-now-always-update-to-the-latest-version-even-if-earlier-up|Ollama for macOS will now always update to the latest version, even if earlier…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

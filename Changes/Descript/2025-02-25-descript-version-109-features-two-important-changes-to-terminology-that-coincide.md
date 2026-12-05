@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 8b7f462f21fb29335e3e1e0a0ab0cff680e7550ac27ddca00e9c579cef663312
+machine_hash: a0f6289d93c844cd598c00b829a692f4a09125e4b4cfbba27c5ec71913333a9c
 product: descript
 product_name: Descript
 record:
@@ -62,6 +62,8 @@ type: change
 # Descript Version 109 features two important changes to terminology that coincide…
 
 **Descript** · 2025-02-25 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://feedback.descript.com/changelog/release-version-109) · from [[Releases/Descript/descript-2025-02-25-67bde093ca243fdab541e3f6-d25f4f75|Release Version 109]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -88,7 +90,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

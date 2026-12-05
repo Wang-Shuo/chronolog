@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 94343c97fef52af11e99613eb2cafb415bf7ffaf4f22787dc94a076f75958f2c
+machine_hash: 29f4476b951b04b7d4d475628fc8e089329ed4382b8a485f000eb68d5a7b6ee2
 product: qoder
 product_name: Qoder
 record:
@@ -62,6 +62,8 @@ type: change
 # **Plan execution**: Improves the descriptions and presentation…
 
 **Qoder** · 2026-11-06 · [[Themes/presentation-creation|Presentation Creation]] · [Official source](https://changelog.qoder.com/app#0.5.6) · from [[Releases/Qoder/qoder-2026-11-06-0-5-6-380e4610|Qoder 0.5.6]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,7 +89,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2021-07-09 · Synthesia · [[Changes/Synthesia/2021-07-09-you-can-now-import-powerpoint-presentations-and-turn-them-into-engaging-videos|Import PowerPoint presentations]]
+- Earliest classified record in the tracked set (unreviewed): 2021-07-09 · Synthesia · [[Changes/Synthesia/2021-07-09-you-can-now-import-powerpoint-presentations-and-turn-them-into-engaging-videos|Import PowerPoint presentations]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

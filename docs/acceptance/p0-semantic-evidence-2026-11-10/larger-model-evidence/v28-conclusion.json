@@ -1,0 +1,33 @@
+{
+  "complete": true,
+  "requested": 133,
+  "correct": 8,
+  "agreement": 0.06015037593984962,
+  "predicted_theme_counts": {
+    "memory": 50,
+    "agent-mode": 54,
+    "mobile-desktop": 13,
+    "voice": 14,
+    "skip": 1,
+    "multimodal": 1
+  },
+  "exact_application_replay": true,
+  "reviewed_overrides": 0,
+  "uncovered_ordinary_cards": 0,
+  "source_fingerprints_preserved": true,
+  "old_90_expanded": false,
+  "new_180_selected": false,
+  "quality_gate_passed": false,
+  "cause_limit": "The low-bit classifier output fails; application replay faithfully reproduces it. This does not isolate quantization, FP16, or KV precision as the sole cause.",
+  "artifact_sha256": {
+    "validation-v28-residency.manifest.json": "b13b774c973427ad4dca33da40653172b0a972ab6001b12b60eee53ef7d34832",
+    "validation-v28-residency.log": "50ed057a2a69bd9ba1f29955f7577ab0f295204579735c2d50d9574c269126f5",
+    "validation-v28-residency.completion.json": "670a7655334043683cb9d12666b94ac1f8acceb253903fa34701192c89501cd7",
+    "validation-v28-residency.supervisor.json": "d02da8c458cdd8c5fd85e400027e82c8b46ca2e55923870b6de4a1b06d960b5c",
+    "validation-v28-residency.jsonl": "c0587c00278613eea0112e80d8e5385ce32b0545bab3af69b51ebfc85384950d",
+    "validation-v28-residency-result.json": "f0d9a3460481ac4c92975c0db2803638bf421780cba673e33b45a079fe841341",
+    "validation-v28-residency-application.json": "40d0a7ba1d7731664af9a45297e08d3560d36fb618399ea213211bea786b0062",
+    "validation-v28-residency-application.bundle.json": "050ffc82a0f37f1c5b8fd95a88b4a59cb77f1d64d9b9bc267b83c538f55b7705",
+    "validation-v28-residency-application.log": "3e117c588fece6a7748b47103dc23f5c83f4776a4ec2d7497bf8fe51405e982f"
+  }
+}

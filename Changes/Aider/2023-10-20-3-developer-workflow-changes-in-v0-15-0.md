@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 2e6971dfe27432355ac37e5056bb219dc662a7defb751ad38b3e86d4fc5f1a8f
+machine_hash: ac6d694ddf4e700bacdad4bf04325a95f03b7e4b7d9fc5d7a137e68686c46091
 product: aider
 product_name: Aider
 record:
@@ -65,6 +65,8 @@ type: change
 # 3 Developer Workflow changes in v0.15.0
 
 **Aider** · 2023-10-20 · [[Themes/developer-workflow|Developer Workflow]] · Digest · [Official source](https://github.com/Aider-AI/aider/releases/tag/v0.15.0) · from [[Releases/Aider/aider-2023-10-20-v0-15-0-github-126041111-86576afe|v0.15.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -95,7 +97,7 @@ Source: https://github.com/Aider-AI/aider/releases/tag/v0.15.0
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
+- Earliest classified record in the tracked set (unreviewed): 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 10172a886414a4eebd28effcf0e3e02578383fcc0e9d6555eeee2f782820bb17
+machine_hash: 80921a4ac6fb0bd34f1f28f51d593b0bd99576929d150d35889287c5148c8c31
 product: ollama
 product_name: Ollama
 record:
@@ -63,6 +63,8 @@ type: change
 # Disabled Claude Code's "tokens left" token-countdown system message, which Ollama…
 
 **Ollama** · 2026-08-21 · [[Themes/context-window|Context Window]] · [Official source](https://github.com/ollama/ollama/releases/tag/v0.33.0) · from [[Releases/Ollama/ollama-2026-08-21-v0-33-0-github-374711587-19296eb8|v0.33.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -89,7 +91,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

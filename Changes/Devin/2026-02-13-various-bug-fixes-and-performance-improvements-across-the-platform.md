@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: f2bea7b8a00e02b4da1044609542bd94e9127f0a431b74598130b1356c31a058
+machine_hash: ff058c27688dfb62982263632c661b51faa0ef20061e9c46072d1889637a92f8
 product: devin
 product_name: Devin
 record:
@@ -41,10 +41,10 @@ record:
   title: Various bug fixes and performance improvements across the platform
   type: change
 related_changes:
+- '[[Changes/OpenCode/2026-02-12-desktop-add-diff-virtualization-to-improve-performance-for-large-diffs|Desktop
+  Add diff virtualization to improve performance for large diffs]]'
 - '[[Changes/Windsurf/2026-02-12-addressed-multiple-memory-leaks|Addressed multiple
   memory leaks]]'
-- '[[Changes/Z.ai API/2026-02-12-designed-for-complex-system-engineering-and-long-range-agent-tasks-glm-5-shifts|Designed
-  for complex system engineering and long-range Agent tasks, GLM-5 shifts…]]'
 - '[[Changes/ChatGPT/2026-02-13-performance-improvements-we-ve-made-multiple-performance-enhancements-to-improve|Performance
   improvements]]'
 source_release: '[[Releases/Devin/devin-2026-02-13-2026-02-13-6a679506|devin-2026-02-13-2026-02-13-6a679506]]'
@@ -58,6 +58,8 @@ type: change
 # Various bug fixes and performance improvements across the platform
 
 **Devin** · 2026-02-13 · [[Themes/reliability-performance|Reliability and Performance]] · [Official source](https://docs.devin.ai/release-notes/2026) · from [[Releases/Devin/devin-2026-02-13-2026-02-13-6a679506|Devin updates — 2026-02-13]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,7 +89,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

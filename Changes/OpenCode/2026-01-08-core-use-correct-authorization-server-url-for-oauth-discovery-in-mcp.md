@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: a0e0d85a6d5da7af05a85d11af9891a2e4c582247f69f9d0826263e7e7bdf8e0
+machine_hash: 8bc03b4bcd39e6c2c6d3dfb86caef3ab45ec0fc40e3373435d30fc784be38d04
 product: opencode
 product_name: OpenCode
 record:
@@ -69,6 +69,8 @@ type: change
 # Core Use correct authorization server URL for OAuth discovery in MCP
 
 **OpenCode** · 2026-01-08 · [[Themes/account-access|Account and Access]] · [Official source](https://opencode.ai/changelog/v1.1.7) · from [[Releases/OpenCode/opencode-2026-01-08-v1-1-7-2cbf88f3|v1.1.7]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -99,7 +101,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

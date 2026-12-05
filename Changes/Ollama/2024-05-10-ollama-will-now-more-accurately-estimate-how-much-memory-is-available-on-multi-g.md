@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 951489b83a0dd31a2a150788fc2b24034b4ed33e67d787eb3db518d21ad22dbc
+machine_hash: ec0ac5e99d46e80fef3218d2d94459935e330262491e3e60accadceb2cb6b1b2
 product: ollama
 product_name: Ollama
 record:
@@ -72,6 +72,8 @@ type: change
 # Ollama will now more accurately estimate how much memory is available on multi-GPU…
 
 **Ollama** · 2024-05-10 · [[Themes/reliability-performance|Reliability and Performance]] · [Official source](https://github.com/ollama/ollama/releases/tag/v0.1.35) · from [[Releases/Ollama/ollama-2024-05-10-v0-1-35-github-155045759-efae2ff7|v0.1.35]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -97,7 +99,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

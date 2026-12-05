@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: cba79af344d0a5219043b09ef0ac80157ae69c6c3ff771de46e80cf86d1ab2f6
+machine_hash: 75382d556306b5ea3debb9d7b205c56a41fc1a1b8ece3552054ce63407cf2b77
 product: raycast
 product_name: Raycast
 record:
@@ -63,6 +63,8 @@ type: change
 # AI : Newly installed Extension-provided models are now searchable in model pickers
 
 **Raycast** · 2026-10-22 · [[Themes/model-support|Model Support]] · [Official source](https://www.raycast.com/changelog/windows/2-9) · from [[Releases/Raycast/raycast-2026-10-22-windows-2-9-21373de7|Raycast windows 2.9]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -79,7 +81,7 @@ type: change
 - [[Changes/Raycast/2026-10-22-mcp-added-connection-error-details-to-manage-mcp-servers-86f1e4|MCP : Added connection error details to Manage MCP Servers]] · Apps and Integrations
 - [[Changes/Raycast/2026-10-22-ai-chat-commands-sent-to-ai-chat-such-as-send-to-ai-chat-or-dictation-now-respec-d0fe95|AI Chat : Commands sent to AI Chat (such as Send to AI Chat or Dictation) now…]] · Voice and Audio
 - [[Changes/Raycast/2026-10-22-restart-frontmost-app-new-command-that-quits-and-reopens-the-app-you-re-currentl|Restart Frontmost App : New command that quits and reopens the app you're currently using]] · Developer Workflow
-- [[Changes/Raycast/2026-10-22-this-update-brings-new-commands-useful-improvements-and-plenty-of-fixes-across-r-e70c05|This update brings new commands, useful improvements, and plenty of fixes across Raycast]] · Memory and Personalization
+- [[Changes/Raycast/2026-10-22-this-update-brings-new-commands-useful-improvements-and-plenty-of-fixes-across-r-e70c05|This update brings new commands, useful improvements, and plenty of fixes across Raycast]] · Interface Experience
 - [[Changes/Raycast/2026-10-22-9-other-changes-in-raycast-windows-2-9|9 other changes in Raycast windows 2.9]] · Other changes
 <!-- chronolog:end -->
 
@@ -93,7 +95,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

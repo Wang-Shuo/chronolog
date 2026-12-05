@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 0121dece012246444303d8a5d9d40bbaa48aac136f828794d1378776afe64687
+machine_hash: 26f2a1fbe9b6c5cbdab0e830e54f2fa8536007a9c7da57413f0e56d179f49e71
 product: anythingllm
 product_name: AnythingLLM
 record:
@@ -73,7 +73,8 @@ record:
   title: 10 Agent Mode changes in v1.13.0
   type: change
 related_changes:
-- '[[Changes/Replit/2026-05-22-agent|Agent]]'
+- '[[Changes/Replit/2026-05-22-agent-settings-stay-yours-in-shared-projects|Agent
+  settings stay yours in shared projects]]'
 - '[[Changes/GitHub Copilot CLI/2026-05-23-custom-agents-support-opt-in-deferred-tool-loading-via-deferred-tool-loading-in|Custom
   agents support opt-in deferred tool loading via deferred-tool-loading…]]'
 - '[[Changes/ElevenLabs/2026-05-25-elevenagents|ElevenAgents]]'
@@ -88,6 +89,8 @@ type: change
 # 10 Agent Mode changes in v1.13.0
 
 **AnythingLLM** · 2026-05-26 · [[Themes/agent-mode|Agent Mode]] · Digest · [Official source](https://github.com/Mintplex-Labs/anything-llm/releases/tag/v1.13.0) · from [[Releases/AnythingLLM/anythingllm-2026-05-26-v1-13-0-github-328428142-e51170a3|AnythingLLM v1.13.0 - A Hybrid AI Experience]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -139,7 +142,7 @@ Source: https://github.com/Mintplex-Labs/anything-llm/releases/tag/v1.13.0
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

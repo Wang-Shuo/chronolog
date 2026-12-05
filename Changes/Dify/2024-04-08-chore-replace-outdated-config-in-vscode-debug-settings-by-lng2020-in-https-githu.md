@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 2313e901904c618874f96085614f974e57a1743adfb52ec496b1d0ab3cfcc6ca
+machine_hash: 8db48efc5802109b08715ccb2d717fb87072aca497630316ee4588c92f063336
 product: dify
 product_name: Dify
 record:
@@ -61,6 +61,8 @@ type: change
 # chore: replace outdated config in vscode debug settings
 
 **Dify** · 2024-04-08 · [[Themes/developer-workflow|Developer Workflow]] · [Official source](https://github.com/langgenius/dify/releases/tag/0.6.0) · from [[Releases/Dify/dify-2024-04-08-0-6-0-github-150191925-0ce534e4|v0.6.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -93,7 +95,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
+- Earliest classified record in the tracked set (unreviewed): 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

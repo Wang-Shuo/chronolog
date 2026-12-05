@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: change
-machine_hash: ae940a8731d1330ce3e50b84a32559fcffae8da216e67faf362389e1dd607f09
+machine_hash: 4dec8849c4da7ab5a9946cabc30e23e69e9a52cd432cf83456fc06c17c53c5d2
 product: claude-code
 product_name: Claude Code
 record:
@@ -54,9 +54,10 @@ record:
   title: Improved background agent behavior
   type: change
 related_changes:
+- '[[Changes/GitHub Copilot CLI/2026-03-13-send-follow-up-messages-to-background-agents-with-the-write-agent-tool-for-multi|Send
+  follow-up messages to background agents with the write_agent tool…]]'
 - '[[Changes/HeyGen/2026-03-13-you-can-now-select-a-style-before-generating-a-video-in-video-agent-giving-you-c|Select
   a Style before generating a video in Video Agent, giving you control over…]]'
-- '[[Changes/Replit/2026-03-13-agent|Agent]]'
 - '[[Changes/Replit/2026-03-13-introducing-replit-agent-4|Introducing Replit Agent
   4]]'
 source_release: '[[Releases/Claude Code/claude-code-2026-03-14-v2-1-76-github-296929324-94cd2ffc|claude-code-2026-03-14-v2-1-76-github-296929324-94cd2ffc]]'
@@ -70,6 +71,8 @@ type: change
 # Improved background agent behavior
 
 **Claude Code** · 2026-03-14 · [[Themes/agent-mode|Agent Mode]] · [Official source](https://github.com/anthropics/claude-code/releases/tag/v2.1.76) · from [[Releases/Claude Code/claude-code-2026-03-14-v2-1-76-github-296929324-94cd2ffc|v2.1.76]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -102,7 +105,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

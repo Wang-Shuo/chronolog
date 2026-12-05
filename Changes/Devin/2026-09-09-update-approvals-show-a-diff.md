@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: b91218712c349edddd6d187b35a1e190a040dac4c6f121a19ae14cec24f49eea
+machine_hash: 6a37041fb159ee6d3afd581cb3e32c3a6efe3c7d00461bd35f61d01049adcad0
 product: devin
 product_name: Devin
 record:
@@ -62,6 +62,8 @@ type: change
 # Update Approvals Show a Diff
 
 **Devin** · 2026-09-09 · [[Themes/automation-scheduling|Automation and Scheduling]] · [Official source](https://docs.devin.ai/release-notes/2026) · from [[Releases/Devin/devin-2026-09-09-2026-09-09-1af9b744|Devin updates — 2026-09-09]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -77,7 +79,7 @@ type: change
 - [[Changes/Devin/2026-09-09-marketplace-updates|Marketplace Updates]] · Apps and Integrations
 - [[Changes/Devin/2026-09-09-open-changes-and-pr-files-as-diffs|Open Changes and PR Files as Diffs]] · Editor Experience
 - [[Changes/Devin/2026-09-09-slack-controls-in-the-sidebar|Slack Controls in the Sidebar]] · Interface Experience
-- [[Changes/Devin/2026-09-09-sync-to-teams-from-the-webapp|Sync to Teams from the Webapp]] · Collaboration
+- [[Changes/Devin/2026-09-09-sync-to-teams-from-the-webapp|Sync to Teams from the Webapp]] · Interface Experience
 - [[Changes/Devin/2026-09-09-faster-tab-switching|Faster Tab Switching]] · Editor Experience
 - [[Changes/Devin/2026-09-09-desktop-tab-on-touch-devices|Desktop Tab on Touch Devices]] · Editor Experience
 - [[Changes/Devin/2026-09-09-grayed-out-templates|Grayed-Out Templates]] · Apps and Integrations
@@ -105,7 +107,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-change-gain-with-volume-automation|Change gain, with volume automation]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-change-gain-with-volume-automation|Change gain, with volume automation]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: pricing
-machine_hash: f288886447e0bb05492f0b07e9705f1aaed2f39888f7bcffd626fadacad2da0e
+machine_hash: 1dfae4dd1157c72b28381ee23831b6a2ff4b8759e800e40a802120bebc64f066
 product: descript
 product_name: Descript
 record:
@@ -58,6 +58,8 @@ type: change
 # [add custom billing…
 
 **Descript** · 2023-02-06 · [[Themes/pricing-model|Pricing Model]] · Pricing · [Official source](https://feedback.descript.com/changelog/version-57-release) · from [[Releases/Descript/descript-2023-02-06-63e191b91594c8609e9d9b1c-28d5324a|Version 57 Release]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,7 +88,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

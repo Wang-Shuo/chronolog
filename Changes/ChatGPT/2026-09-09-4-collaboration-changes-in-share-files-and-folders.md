@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: a985eb1d12a377423907d31deb92b2f84b3ca646d8130014f03725c88e337c83
+machine_hash: d99089d3f08be9700a768a6e5f9a1b48a8b4fa175e6eb163ddda74e5a9181ad4
 product: chatgpt
 product_name: ChatGPT
 record:
@@ -51,12 +51,12 @@ record:
   title: 4 Collaboration changes in Share files and folders…
   type: change
 related_changes:
+- '[[Changes/OpenClaw/2026-09-05-9-collaboration-changes-in-v2026-9-2|9 Collaboration
+  changes in v2026.9.2]]'
+- '[[Changes/ChatGPT/2026-09-08-share-a-prompt-share-the-prompt-for-a-generated-image-so-others-can-create-their|Share
+  a prompt]]'
 - '[[Changes/OpenClaw/2026-09-08-4-collaboration-changes-in-v2026-9-3|4 Collaboration
   changes in v2026.9.3]]'
-- '[[Changes/Raycast/2026-09-08-root-search-apps-can-now-be-found-by-their-executable-name-or-execution-alias-e|Root
-  Search : Apps can now be found by their executable name or execution alias…]]'
-- '[[Changes/Raycast/2026-09-08-root-search-apps-sharing-a-name-are-now-disambiguated-in-search-and-app-pickers|Root
-  Search : Apps sharing a name are now disambiguated in search and app pickers]]'
 source_release: '[[Releases/ChatGPT/chatgpt-2026-09-09-share-files-and-folders-from-your-library-37c26e4d|chatgpt-2026-09-09-share-files-and-folders-from-your-library-37c26e4d]]'
 source_type: chatgpt_changelog
 theme: collaboration
@@ -68,6 +68,8 @@ type: change
 # 4 Collaboration changes in Share files and folders…
 
 **ChatGPT** · 2026-09-09 · [[Themes/collaboration|Collaboration]] · Digest · [Official source](https://help.openai.com/en/articles/6825453-chatgpt-release-notes#share-files-and-folders-from-your-library) · from [[Releases/ChatGPT/chatgpt-2026-09-09-share-files-and-folders-from-your-library-37c26e4d|Share files and folders from your Library]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -94,14 +96,14 @@ Source: https://help.openai.com/en/articles/6825453-chatgpt-release-notes#share-
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Collaboration
 
-- Earlier: 2026-09-08 · Raycast · [[Changes/Raycast/2026-09-08-root-search-apps-sharing-a-name-are-now-disambiguated-in-search-and-app-pickers|Root Search : Apps sharing a name are now disambiguated in search and app pickers]]
+- Earlier: 2026-09-08 · OpenClaw · [[Changes/OpenClaw/2026-09-08-4-collaboration-changes-in-v2026-9-3|4 Collaboration changes in v2026.9.3]]
 - Later: 2026-09-09 · Codex CLI · [[Changes/Codex CLI/2026-09-09-6-collaboration-changes-in-rust-v0-154-0|6 Collaboration changes in rust-v0.154.0]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
+- Earliest classified record in the tracked set (unreviewed): 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

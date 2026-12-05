@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: f4a4de68cf5983ccc172ab5d4bf4343bed3f07dc0f4b2d7182cb4796a4fc7db1
+machine_hash: 047a788c20be7d98fff78b3000aa29ed819e324252a4fe1dbcf55ea604e57d28
 product: superwhisper
 product_name: Superwhisper
 record:
@@ -58,6 +58,8 @@ type: change
 # Whisper Models are now free for everyone!
 
 **Superwhisper** · 2026-08-26 · [[Themes/model-support|Model Support]] · [Official source](https://superwhisper.com/changelog?platform=ios) · from [[Releases/Superwhisper/superwhisper-2026-08-26-ios-2-21-de719edd|Superwhisper iOS 2.21]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -82,7 +84,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

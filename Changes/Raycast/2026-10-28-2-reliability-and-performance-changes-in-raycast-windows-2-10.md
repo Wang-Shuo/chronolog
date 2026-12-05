@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 0dd9c9040f305d57469f4d1cd18315c2ae5952d7b63cad38b339fbd3b475ee08
+machine_hash: 8d2c5ba890f3dac16e81fcfe53b8551d544043d6ca24653106ec26f6d484cb0d
 product: raycast
 product_name: Raycast
 record:
@@ -43,12 +43,12 @@ record:
   title: 2 Reliability and Performance changes in Raycast windows 2.10
   type: change
 related_changes:
-- '[[Changes/Google Antigravity/2026-10-27-improved-performance-while-responses-stream-in-and-when-switching-between-conver|Improved
-  performance while responses stream in and when switching between conversations]]'
 - '[[Changes/Ollama/2026-10-27-faster-prompt-processing-on-apple-silicon-for-gemma-4-flint-and-laguna-models|Faster
   prompt processing on Apple silicon for Gemma 4, Flint and Laguna models]]'
 - '[[Changes/OpenCode/2026-10-27-6-reliability-and-performance-changes-in-v2-2-0|6
   Reliability and Performance changes in v2.2.0]]'
+- '[[Changes/Raycast/2026-10-28-ai-chat-long-chats-now-open-scroll-and-stream-replies-faster-while-using-less-me|AI
+  Chat : Long chats now open, scroll, and stream replies faster while using less memory]]'
 source_release: '[[Releases/Raycast/raycast-2026-10-28-windows-2-10-cece0cf8|raycast-2026-10-28-windows-2-10-cece0cf8]]'
 source_type: raycast_changelog
 theme: reliability-performance
@@ -60,6 +60,8 @@ type: change
 # 2 Reliability and Performance changes in Raycast windows 2.10
 
 **Raycast** · 2026-10-28 · [[Themes/reliability-performance|Reliability and Performance]] · Digest · [Official source](https://www.raycast.com/changelog/windows/2-10) · from [[Releases/Raycast/raycast-2026-10-28-windows-2-10-cece0cf8|Raycast windows 2.10]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -80,7 +82,7 @@ Source: https://www.raycast.com/changelog/windows/2-10
 - [[Changes/Raycast/2026-10-28-ai-chat-improved-attachment-layout-and-keyboard-tab-order-in-composer|AI Chat : Improved attachment layout and keyboard tab order in composer]] · Editor Experience
 - [[Changes/Raycast/2026-10-28-ai-added-the-same-reasoning-effort-shortcut-to-model-preference-838a1e|AI: Added the same reasoning effort shortcut to model preference]] · Model Support
 - [[Changes/Raycast/2026-10-28-ai-chat-added-support-for-searching-and-mentioning-items-from-compatible-ai-exte-d73de9|AI Chat : Added support for searching and mentioning items from compatible AI…]] · Interface Experience
-- [[Changes/Raycast/2026-10-28-ai-chat-long-chats-now-open-scroll-and-stream-replies-faster-while-using-less-me-e1c669|AI Chat : Long chats now open, scroll, and stream replies faster while using less memory]] · Memory and Personalization
+- [[Changes/Raycast/2026-10-28-ai-chat-long-chats-now-open-scroll-and-stream-replies-faster-while-using-less-me-e1c669|AI Chat : Long chats now open, scroll, and stream replies faster while using less memory]] · Reliability and Performance
 - [[Changes/Raycast/2026-10-28-ai-chat-improved-ctrl-p-search-and-show-chat-statuses-while-browsing|AI Chat : Improved ctrl+P search and show chat statuses while browsing]] · Search and Browsing
 - [[Changes/Raycast/2026-10-28-8-other-changes-in-raycast-windows-2-10|8 other changes in Raycast windows 2.10]] · Other changes
 - [[Changes/Raycast/2026-10-28-system-actions-seek-forward-10-seconds-and-seek-backward-10-seconds-are-now-avai|System Actions : Seek Forward 10 Seconds and Seek Backward 10 Seconds are now…]] · Other changes
@@ -89,14 +91,14 @@ Source: https://www.raycast.com/changelog/windows/2-10
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Reliability and Performance
 
-- Earlier: 2026-10-27 · OpenCode · [[Changes/OpenCode/2026-10-27-6-reliability-and-performance-changes-in-v2-2-0|6 Reliability and Performance changes in v2.2.0]]
+- Earlier: 2026-10-28 · Raycast · [[Changes/Raycast/2026-10-28-ai-chat-long-chats-now-open-scroll-and-stream-replies-faster-while-using-less-me|AI Chat : Long chats now open, scroll, and stream replies faster while using less memory]]
 - Later: 2026-10-28 · Raycast · [[Changes/Raycast/2026-10-28-search-improved-performance-of-translation-queries|Search : Improved performance of translation queries]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

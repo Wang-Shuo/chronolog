@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 9605178658b75ff22780ed0df63b33a224494b40cd5b9a2e31978c83edea5b96
+machine_hash: 54aa5c96289c5133b4ab8873e229e6b69b775e06686b40ffc54d7d276d2a38eb
 product: lovable
 product_name: Lovable
 record:
@@ -48,11 +48,11 @@ record:
   title: 'Chat connectors: Sentry MCP'
   type: change
 related_changes:
+- '[[Changes/Lovable/2026-04-24-business-app-connectors-asana-ashby-hubspot|Business
+  app connectors: Asana, Ashby, HubSpot]]'
 - '[[Changes/Lovable/2026-04-24-connector-updates|Connector updates]]'
 - '[[Changes/Lovable/2026-04-24-productivity-app-connectors-google-workspace-microsoft-365|Productivity
   app connectors: Google Workspace, Microsoft 365]]'
-- '[[Changes/Lovable/2026-04-24-saml-2-0-single-sign-on-for-your-apps|SAML 2.0 single
-  sign-on for your apps]]'
 source_release: '[[Releases/Lovable/lovable-2026-04-24-2026-04-24-4062672c|lovable-2026-04-24-2026-04-24-4062672c]]'
 source_type: lovable_changelog
 theme: apps-integrations
@@ -64,6 +64,8 @@ type: change
 # Chat connectors: Sentry MCP
 
 **Lovable** · 2026-04-24 · [[Themes/apps-integrations|Apps and Integrations]] · Launch · [Official source](https://docs.lovable.dev/changelog) · from [[Releases/Lovable/lovable-2026-04-24-2026-04-24-4062672c|Lovable updates — 2026-04-24]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -91,9 +93,9 @@ type: change
 - [[Changes/Lovable/2026-04-24-knowledge-and-content-app-connectors-fireflies-gemini-enterprise-wordpress|Knowledge and content app connectors: Fireflies, Gemini Enterprise, WordPress]] · Model Support
 - [[Changes/Lovable/2026-04-24-labs-tab-the-labs-tab-has-been-removed-from-settings-github-branch-switching-is|Labs tab. The Labs tab has been removed from settings]] · Editor Experience
 - [[Changes/Lovable/2026-04-24-productivity-app-connectors-google-workspace-microsoft-365|Productivity app connectors: Google Workspace, Microsoft 365]] · Apps and Integrations
-- [[Changes/Lovable/2026-04-24-saml-2-0-single-sign-on-for-your-apps|SAML 2.0 single sign-on for your apps]] · Apps and Integrations
+- [[Changes/Lovable/2026-04-24-saml-2-0-single-sign-on-for-your-apps|SAML 2.0 single sign-on for your apps]] · Account and Access
 - [[Changes/Lovable/2026-04-24-workspace-provisioning|Workspace provisioning]] · Enterprise and Administration
-- [[Changes/Lovable/2026-04-24-lovable-desktop-app|Lovable desktop app]] · Mobile and Desktop
+- [[Changes/Lovable/2026-04-24-lovable-desktop-app|Lovable desktop app]] · Apps and Integrations
 - [[Changes/Lovable/2026-04-24-public-project-visibility-public-project-visibility-has-been-removed-all-public|Public project visibility. Public project visibility has been removed]] · Other changes
 <!-- chronolog:end -->
 
@@ -107,7 +109,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

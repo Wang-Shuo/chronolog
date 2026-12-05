@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 42d2daecf3c186ad67e31b495abdcd64371a64eff6a4271e41954b18a63afed6
+machine_hash: 3577a1d71815b6771999094be936af53f741630cfeff20238e0611af193acb46
 product: claude-code
 product_name: Claude Code
 record:
@@ -45,10 +45,10 @@ record:
   title: 'Remote Control: resuming a conversation whose session was deleted from claude.ai…'
   type: change
 related_changes:
-- '[[Changes/Cline/2026-08-09-2-account-and-access-changes-in-v4-1-7|2 Account and
-  Access changes in v4.1.7]]'
 - '[[Changes/GitHub Copilot CLI/2026-08-10-login-links-are-clickable-during-web-and-device-code-sign-in|Login
   links are clickable during web and device-code sign-in]]'
+- '[[Changes/Lovable/2026-08-10-agent-integrations-for-workspace-published-apps|Agent
+  integrations for workspace-published apps]]'
 - '[[Changes/Claude Code/2026-08-12-updated-login-to-repeat-the-claude-code-oauth-token-override-warning-after-a-suc|Updated
   /login to repeat the CLAUDE_CODE_OAUTH_TOKEN override warning after…]]'
 source_release: '[[Releases/Claude Code/claude-code-2026-08-13-v2-1-232-github-370225682-71e478db|claude-code-2026-08-13-v2-1-232-github-370225682-71e478db]]'
@@ -62,6 +62,8 @@ type: change
 # Remote Control: resuming a conversation whose session was deleted from claude.ai…
 
 **Claude Code** · 2026-08-13 · [[Themes/account-access|Account and Access]] · [Official source](https://github.com/anthropics/claude-code/releases/tag/v2.1.232) · from [[Releases/Claude Code/claude-code-2026-08-13-v2-1-232-github-370225682-71e478db|v2.1.232]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -98,7 +100,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

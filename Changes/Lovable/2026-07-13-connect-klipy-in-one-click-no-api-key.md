@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 1819dbd7db4e068f097807c3c4124f97f778ca49cf1acdc43707d9abb48f5b93
+machine_hash: ada71210a707df25ee22799d5470bbd922ca3bbd4fecff1bc416e57a38f6fcef
 product: lovable
 product_name: Lovable
 record:
@@ -62,11 +62,12 @@ record:
   title: Connect KLIPY in one click, no API key
   type: change
 related_changes:
+- '[[Changes/Claude Code/2026-07-11-2-apps-and-integrations-changes-in-v2-1-207|2
+  Apps and Integrations changes in v2.1.207]]'
 - '[[Changes/Ollama/2026-07-11-2-apps-and-integrations-changes-in-v0-32-0|2 Apps and
   Integrations changes in v0.32.0]]'
 - '[[Changes/Kimi Code/2026-07-12-update-the-webbridge-install-page-link-opened-from-the-plugins-panel|Update
   the WebBridge install page link opened from the /plugins panel]]'
-- '[[Changes/ElevenLabs/2026-07-13-sdk-releases|SDK Releases]]'
 source_release: '[[Releases/Lovable/lovable-2026-07-13-2026-07-13-a5dee32c|lovable-2026-07-13-2026-07-13-a5dee32c]]'
 source_type: lovable_changelog
 theme: apps-integrations
@@ -78,6 +79,8 @@ type: change
 # Connect KLIPY in one click, no API key
 
 **Lovable** · 2026-07-13 · [[Themes/apps-integrations|Apps and Integrations]] · Launch · [Official source](https://docs.lovable.dev/changelog) · from [[Releases/Lovable/lovable-2026-07-13-2026-07-13-a5dee32c|Lovable updates — 2026-07-13]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -100,14 +103,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Apps and Integrations
 
-- Earlier: 2026-07-13 · ElevenLabs · [[Changes/ElevenLabs/2026-07-13-sdk-releases|SDK Releases]]
+- Earlier: 2026-07-12 · Kimi Code · [[Changes/Kimi Code/2026-07-12-update-the-webbridge-install-page-link-opened-from-the-plugins-panel|Update the WebBridge install page link opened from the /plugins panel]]
 - Later: 2026-07-13 · OpenClaw · [[Changes/OpenClaw/2026-07-13-213-apps-and-integrations-changes-in-v2026-7-1|213 Apps and Integrations changes in v2026.7.1]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

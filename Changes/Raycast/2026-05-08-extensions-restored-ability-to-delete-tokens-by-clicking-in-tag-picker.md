@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: ba5708ad721b2c8a8e1aa316aa00487dba7405af080e77eabf22fc10be00a352
+machine_hash: 4450916b702d24d5c819204e986d30e5d5fe9c87e6eff5e61e2a750a479c64df
 product: raycast
 product_name: Raycast
 record:
@@ -68,6 +68,8 @@ type: change
 # Extensions : Restored ability to delete tokens by clicking × in tag picker
 
 **Raycast** · 2026-05-08 · [[Themes/apps-integrations|Apps and Integrations]] · [Official source](https://www.raycast.com/changelog/windows/0-56) · from [[Releases/Raycast/raycast-2026-05-08-windows-0-56-c24b4d33|Raycast windows 0.56]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -99,7 +101,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

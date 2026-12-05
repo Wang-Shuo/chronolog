@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 43a35869120874f2034bdd41464de2ac8c8fbe2c43e3219897809f1ec81a84e0
+machine_hash: b79c4eb42bbb9b94f979e2e73923dac654fa3d0c5b7b30af1171e762f81ff1ae
 product: descript
 product_name: Descript
 record:
@@ -42,10 +42,10 @@ record:
   title: Theater mode for published pages
   type: change
 related_changes:
-- '[[Changes/Descript/2020-10-02-we-ve-added-a-new-clip-properties-menu-in-the-track-inspector-which-allows-you-t|Clip
-  Properties Menu Accessible]]'
 - '[[Changes/Raycast/2020-10-21-root-search-added-initial-command-suggestions-based-on-the-onboarding-selections|Root
   Search : Added initial command suggestions based on the onboarding selections]]'
+- '[[Changes/Raycast/2020-10-21-root-search-installed-chrome-apps-can-now-also-be-found-and-launched-via-root-se|Root
+  Search : Installed Chrome apps can now also be found and launched via root search]]'
 - '[[Changes/Descript/2020-11-10-now-you-can-drag-a-file-on-to-a-selection-of-text-to-make-sure-that-the-length-o|Drag
   file onto a selection]]'
 source_release: '[[Releases/Descript/descript-2020-11-10-5faad2de4a44d16165c89dbf-f69f363d|descript-2020-11-10-5faad2de4a44d16165c89dbf-f69f363d]]'
@@ -59,6 +59,8 @@ type: change
 # Theater mode for published pages
 
 **Descript** · 2020-11-10 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://feedback.descript.com/changelog/theater-mode-for-published-pages) · from [[Releases/Descript/descript-2020-11-10-5faad2de4a44d16165c89dbf-f69f363d|Theater mode for published pages]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -81,7 +83,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

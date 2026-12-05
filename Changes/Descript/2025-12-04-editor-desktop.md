@@ -15,7 +15,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: da40366ff17b5f76bb67590ae8a484d7ab6edbc4018f365b0695c1367ea736e8
+machine_hash: c38f56916cc12356ee7c7e77cc7b8e3e47cbd4b112852fc84f1729f488a9b62f
 product: descript
 product_name: Descript
 record:
@@ -54,6 +54,8 @@ type: change
 # Editor - Desktop
 
 **Descript** · 2025-12-04 · [[Themes/editor-experience|Editor Experience]] · Launch · [Official source](https://feedback.descript.com/changelog/release-roundupdecember-4th-2025) · from [[Releases/Descript/descript-2025-12-04-6930e3d143084a3405d0352d-695ede77|Release roundup—December 4th, 2025]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -67,7 +69,7 @@ type: change
 
 - [[Changes/Descript/2025-12-04-new-generative-video-and-image-models|New generative video and image models]] · Model Support
 - [[Changes/Descript/2025-12-04-advanced-video-generation-from-learn-descript|Advanced video generation from Learn Descript]] · Video Generation
-- [[Changes/Descript/2025-12-04-get-a-creative-plan-before-underlord-starts-editing|Get a creative plan before Underlord starts editing]] · Reliability and Performance
+- [[Changes/Descript/2025-12-04-get-a-creative-plan-before-underlord-starts-editing|Get a creative plan before Underlord starts editing]] · Pricing Model
 - [[Changes/Descript/2025-12-04-editor|Editor]] · Editor Experience
 - [[Changes/Descript/2025-12-04-kling-01-for-video-generation|Kling 01 for video generation]] · Video Generation
 - [[Changes/Descript/2025-12-04-lip-sync-for-translated-videos|Lip sync for translated videos]] · Voice and Audio
@@ -84,7 +86,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

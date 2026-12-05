@@ -7,7 +7,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 321e4cf6e55a14c2b21d80a4f9578fcbfcd7d86f3dc2995423312e2cfb647fe8
+machine_hash: a2579212856a63be137839761e0103947acd8d29caaa5f681ddb9570ff89c9f4
 product: raycast
 product_name: Raycast
 record:
@@ -96,7 +96,7 @@ Source: https://www.raycast.com/changelog/windows/2-2
 - [[Changes/Raycast/2026-09-08-window-management-apps-launched-by-a-custom-layout-can-now-be-given-command-line|Window Management : Apps launched by a custom layout can now be given command-line…]] · Apps and Integrations
 - [[Changes/Raycast/2026-09-08-run-added-run-in-shell-and-run-in-shell-as-administrator-actions-plus-a-shell-pr|Run : Added Run in Shell and Run in Shell as Administrator actions, plus a Shell…]] · Enterprise and Administration
 - [[Changes/Raycast/2026-09-08-bring-your-own-model-brings-three-familiar-ways-to-use-your-preferred-ai-models-ad9a1b|Bring Your Own Model brings three familiar ways to use your preferred AI models back…]] · Model Support
-- [[Changes/Raycast/2026-09-08-root-search-apps-can-now-be-found-by-their-executable-name-or-execution-alias-e|Root Search : Apps can now be found by their executable name or execution alias…]] · Collaboration
+- [[Changes/Raycast/2026-09-08-root-search-apps-can-now-be-found-by-their-executable-name-or-execution-alias-e|Root Search : Apps can now be found by their executable name or execution alias…]] · Interface Experience
 - [[Changes/Raycast/2026-09-08-window-management-added-create-layout-from-current-windows-command-allowing-for-e8862a|Window Management : Added Create Layout From Current Windows command allowing…]] · Editor Experience
 <!-- chronolog:end -->
 

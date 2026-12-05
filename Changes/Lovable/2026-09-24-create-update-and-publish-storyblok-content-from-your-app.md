@@ -1,23 +1,24 @@
 ---
 card_id: lovable-2026-09-24-c13b05
 date: '2026-09-24'
-description: 'Lovable · 2026-09-24 · Apps and Integrations: The [Storyblok connector](https://docs.lovable.dev/integrations/storyblok.md)
+description: 'Lovable · 2026-09-24 · Account and Access: The [Storyblok connector](https://docs.lovable.dev/integrations/storyblok.md)
   now offers a **Management API**…'
 diffusion:
-  first_in_tracked: '[[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If
-    you have a recording with each speaker with a different microphone, or saved…]]'
+  first_in_tracked: "[[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign
+    into Notion with your Apple ID \U0001F5DD️ The perfect combination of speedy and
+    secure]]"
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 2841
+  lag_days: 2249
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
-  theme: apps-integrations
+  theme: account-access
   tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 319c838d5254d972a9dabbf07c0e3172b3a81775f3f8f8600e9adf4ea6565b91
+machine_hash: 697c2da22e2d99361a2603362365c13414421ff386d96a281c29db6a1cac2543
 product: lovable
 product_name: Lovable
 record:
@@ -46,29 +47,20 @@ record:
   slug: create-update-and-publish-storyblok-content-from-your-app
   source_release: lovable-2026-09-24-2026-09-24-0b7a99b5
   source_type: lovable_changelog
-  theme: apps-integrations
-  theme_matches:
-  - matched_terms:
-    - connector
-    - integrations
-    score: 100
-    theme: apps-integrations
-  - matched_terms:
-    - sign in
-    score: 60
-    theme: account-access
+  theme: account-access
+  theme_resolution: semantic-boundary-review-v1
   title: Create, update, and publish Storyblok content from your app
   type: change
 related_changes:
-- '[[Changes/Qoder/2026-09-23-mcp-configuration-added-a-custom-timeout-setting-so-you-can-adjust-the-wait-time|MCP
-  configuration: Added a custom timeout setting so you can adjust the wait…]]'
-- '[[Changes/Runway/2026-09-23-runway-mcp-is-now-available-on-cursor-s-marketplace-making-it-easy-to-bring-runw|Runway
-  MCP on Cursor]]'
-- '[[Changes/Claude Code/2026-09-24-8-apps-and-integrations-changes-in-v2-1-282|8
-  Apps and Integrations changes in v2.1.282]]'
+- '[[Changes/Devin/2026-09-23-bring-your-own-oauth-setup-guides-for-microsoft-365-and-google-workspace-mcps|Bring-Your-Own
+  OAuth Setup Guides for Microsoft 365 and Google Workspace MCPs]]'
+- '[[Changes/OpenClaw/2026-09-23-17-account-and-access-changes-in-v2026-9-6|17 Account
+  and Access changes in v2026.9.6]]'
+- '[[Changes/Qoder/2026-09-23-network-proxy-added-support-for-http-https-proxy-urls-containing-a-username-and|Network
+  proxy: Added support for HTTP/HTTPS proxy URLs containing a username…]]'
 source_release: '[[Releases/Lovable/lovable-2026-09-24-2026-09-24-0b7a99b5|lovable-2026-09-24-2026-09-24-0b7a99b5]]'
 source_type: lovable_changelog
-theme: apps-integrations
+theme: account-access
 title: Create, update, and publish Storyblok content from your app
 type: change
 ---
@@ -76,7 +68,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # Create, update, and publish Storyblok content from your app
 
-**Lovable** · 2026-09-24 · [[Themes/apps-integrations|Apps and Integrations]] · Launch · [Official source](https://docs.lovable.dev/changelog) · from [[Releases/Lovable/lovable-2026-09-24-2026-09-24-0b7a99b5|Lovable updates — 2026-09-24]]
+**Lovable** · 2026-09-24 · [[Themes/account-access|Account and Access]] · Launch · [Official source](https://docs.lovable.dev/changelog) · from [[Releases/Lovable/lovable-2026-09-24-2026-09-24-0b7a99b5|Lovable updates — 2026-09-24]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -92,16 +86,16 @@ type: change
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Apps and Integrations
+## Nearby in Account and Access
 
-- Earlier: 2026-09-24 · Claude Code · [[Changes/Claude Code/2026-09-24-8-apps-and-integrations-changes-in-v2-1-282|8 Apps and Integrations changes in v2.1.282]]
-- Later: 2026-09-25 · Claude · [[Changes/Claude/2026-09-25-build-plugins-for-claude|Build plugins for Claude]]
+- Earlier: 2026-09-23 · Qoder · [[Changes/Qoder/2026-09-23-network-proxy-added-support-for-http-https-proxy-urls-containing-a-username-and|Network proxy: Added support for HTTP/HTTPS proxy URLs containing a username…]]
+- Later: 2026-09-25 · Codex CLI · [[Changes/Codex CLI/2026-09-25-5-account-and-access-changes-in-rust-v0-157-0|5 Account and Access changes in rust-v0.157.0]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

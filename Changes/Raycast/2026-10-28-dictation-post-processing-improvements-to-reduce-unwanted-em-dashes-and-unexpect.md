@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 248da3399bae994a0be08dd4640d03fa1e76e1be47385656d4bd19c68d3c7695
+machine_hash: f8cb731815addb4a7a0bca4b6f62985c7c64ce191bd16a86dff42a391f2a3f82
 product: raycast
 product_name: Raycast
 record:
@@ -59,6 +59,8 @@ type: change
 # Dictation: Post-processing improvements to reduce unwanted em dashes and unexpected…
 
 **Raycast** · 2026-10-28 · [[Themes/voice|Voice and Audio]] · [Official source](https://www.raycast.com/changelog/windows/2-10) · from [[Releases/Raycast/raycast-2026-10-28-windows-2-10-cece0cf8|Raycast windows 2.10]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -75,7 +77,7 @@ type: change
 - [[Changes/Raycast/2026-10-28-ai-chat-improved-attachment-layout-and-keyboard-tab-order-in-composer|AI Chat : Improved attachment layout and keyboard tab order in composer]] · Editor Experience
 - [[Changes/Raycast/2026-10-28-ai-added-the-same-reasoning-effort-shortcut-to-model-preference-838a1e|AI: Added the same reasoning effort shortcut to model preference]] · Model Support
 - [[Changes/Raycast/2026-10-28-ai-chat-added-support-for-searching-and-mentioning-items-from-compatible-ai-exte-d73de9|AI Chat : Added support for searching and mentioning items from compatible AI…]] · Interface Experience
-- [[Changes/Raycast/2026-10-28-ai-chat-long-chats-now-open-scroll-and-stream-replies-faster-while-using-less-me-e1c669|AI Chat : Long chats now open, scroll, and stream replies faster while using less memory]] · Memory and Personalization
+- [[Changes/Raycast/2026-10-28-ai-chat-long-chats-now-open-scroll-and-stream-replies-faster-while-using-less-me-e1c669|AI Chat : Long chats now open, scroll, and stream replies faster while using less memory]] · Reliability and Performance
 - [[Changes/Raycast/2026-10-28-ai-chat-improved-ctrl-p-search-and-show-chat-statuses-while-browsing|AI Chat : Improved ctrl+P search and show chat statuses while browsing]] · Search and Browsing
 - [[Changes/Raycast/2026-10-28-8-other-changes-in-raycast-windows-2-10|8 other changes in Raycast windows 2.10]] · Other changes
 - [[Changes/Raycast/2026-10-28-system-actions-seek-forward-10-seconds-and-seek-backward-10-seconds-are-now-avai|System Actions : Seek Forward 10 Seconds and Seek Backward 10 Seconds are now…]] · Other changes
@@ -91,7 +93,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

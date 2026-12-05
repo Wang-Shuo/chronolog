@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 9c11947f41c200f8988b56cef4ce724d31d504fcdcff3e82f498c44ca7445ac4
+machine_hash: c08557e29baa0cc55404a79fdcd204e643297ab02e0dc1065c54e932e7c86d4e
 product: openclaw
 product_name: OpenClaw
 record:
@@ -64,6 +64,8 @@ type: change
 # 2 Safety and Privacy changes in v2026.10.4
 
 **OpenClaw** · 2026-10-16 · [[Themes/safety-privacy|Safety and Privacy]] · Digest · [Official source](https://docs.openclaw.ai/releases/2026.10.4) · from [[Releases/OpenClaw/openclaw-2026-10-16-v2026-10-4-c8c204e0|v2026.10.4]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -85,12 +87,12 @@ Source: https://docs.openclaw.ai/releases/2026.10.4
 - [[Changes/OpenClaw/2026-10-16-5-account-and-access-changes-in-v2026-10-4|5 Account and Access changes in v2026.10.4]] · Account and Access
 - [[Changes/OpenClaw/2026-10-16-schedule-inspection-during-recovery-updates-and-doctor-can-continue-when-optiona|Schedule inspection during recovery]] · Memory and Personalization
 - [[Changes/OpenClaw/2026-10-16-manual-compaction-compact-gives-an-active-answer-up-to-60-seconds-to-finish-if-i|Manual compaction. /compact gives an active answer up to 60 seconds to finish]] · Context Window
-- [[Changes/OpenClaw/2026-10-16-maintenance-warnings-completed-plugin-upgrades-stop-leaving-stale-unfinished-war|Maintenance warnings]] · Apps and Integrations
+- [[Changes/OpenClaw/2026-10-16-maintenance-warnings-completed-plugin-upgrades-stop-leaving-stale-unfinished-war|Maintenance warnings]] · Reliability and Performance
 - [[Changes/OpenClaw/2026-10-16-node-worker-memory-limits-node-workers-can-honor-their-configured-javascript-hea|Node worker memory limits]] · Reliability and Performance
 - [[Changes/OpenClaw/2026-10-16-openai-reasoning-with-tools-fixed-tool-call-failures-and-reasoning-being-switche|OpenAI reasoning with tools]] · Model Support
 - [[Changes/OpenClaw/2026-10-16-replies-on-macos-fixed-a-macos-reply-failure-that-restarted-the-channel-and-repe|Replies on macOS]] · Mobile and Desktop
 - [[Changes/OpenClaw/2026-10-16-3-developer-workflow-changes-in-v2026-10-4|3 Developer Workflow changes in v2026.10.4]] · Developer Workflow
-- [[Changes/OpenClaw/2026-10-16-chat-refresh-after-updates-chats-stuck-on-server-updated-can-refresh-back-to-the|Chat refresh after updates]] · Editor Experience
+- [[Changes/OpenClaw/2026-10-16-chat-refresh-after-updates-chats-stuck-on-server-updated-can-refresh-back-to-the|Chat refresh after updates]] · Interface Experience
 - [[Changes/OpenClaw/2026-10-16-18-other-changes-in-v2026-10-4|18 other changes in v2026.10.4]] · Other changes
 <!-- chronolog:end -->
 
@@ -104,7 +106,7 @@ Source: https://docs.openclaw.ai/releases/2026.10.4
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

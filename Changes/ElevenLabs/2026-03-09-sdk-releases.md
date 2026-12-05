@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 23ff18657d5ba14e570b540a8d340b9d468a3b169411324d0317479efcf4d91c
+machine_hash: 36ed9cafbdc2c66ec31999e2209197c2ae648ce61dbab77eb0173843c4e5bcea
 product: elevenlabs
 product_name: ElevenLabs
 record:
@@ -49,6 +49,7 @@ related_changes:
   MCP toggling in TUI]]'
 source_release: '[[Releases/ElevenLabs/elevenlabs-2026-03-09-2026-03-09-ae721d55|elevenlabs-2026-03-09-2026-03-09-ae721d55]]'
 source_type: elevenlabs_changelog
+superseded: true
 theme: apps-integrations
 title: SDK Releases
 type: change

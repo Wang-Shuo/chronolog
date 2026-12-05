@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 5bf81822bec511f18709425cff63052ab5110f8fada361a43c540bed68ca8ea0
+machine_hash: c813951b7e7f0709422fc429879a8e8a56d5de5eb4be220fedfa5a0fd0682002
 product: dify
 product_name: Dify
 record:
@@ -63,6 +63,8 @@ type: change
 # Our expansion into text-to-image capabilities marks a significant step in our…
 
 **Dify** · 2024-01-24 · [[Themes/multimodal|Multimodal Input]] · [Official source](https://github.com/langgenius/dify/releases/tag/0.5.0) · from [[Releases/Dify/dify-2024-01-24-0-5-0-github-138266522-f37b973b|v0.5.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -92,7 +94,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

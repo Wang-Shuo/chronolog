@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 933ad94638dd1a4d43965713aa332b50c141285874725db4d436b8af85c52c08
+machine_hash: c23bd25b26265493f6647e74b5055829dabf9eb218f36f81ff362920dd7dae43
 product: raycast
 product_name: Raycast
 record:
@@ -43,10 +43,10 @@ record:
     easier…'
   type: change
 related_changes:
+- '[[Changes/OpenCode/2026-08-21-desktop-keep-file-search-results-visible-while-the-next-search-is-loading|Desktop
+  Keep file search results visible while the next search is loading]]'
 - '[[Changes/Microsoft 365 Copilot/2026-08-25-copilot-chat-available-when-using-copilot-search-windows-web-microsoft-365-copil|Copilot
   Chat available when using Copilot Search Windows, Web (Microsoft 365 Copilot)]]'
-- '[[Changes/Microsoft 365 Copilot/2026-08-25-open-outlook-emails-within-copilot-chat-windows-mac-web-microsoft-365-copilot|Open
-  Outlook emails within Copilot Chat Windows, Mac, Web (Microsoft 365 Copilot)]]'
 - '[[Changes/Open WebUI/2026-08-25-5-search-and-browsing-changes-in-v0-11-1|5 Search
   and Browsing changes in v0.11.1]]'
 source_release: '[[Releases/Raycast/raycast-2026-08-25-windows-2-0-327831d3|raycast-2026-08-25-windows-2-0-327831d3]]'
@@ -61,6 +61,8 @@ type: change
 # AI : Ask User Question tool can be collapsed to make browsing conversation easier…
 
 **Raycast** · 2026-08-25 · [[Themes/search-browsing|Search and Browsing]] · [Official source](https://www.raycast.com/changelog/windows/2-0) · from [[Releases/Raycast/raycast-2026-08-25-windows-2-0-327831d3|Raycast windows 2.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -80,7 +82,7 @@ type: change
 - [[Changes/Raycast/2026-08-25-raycast-2-0-is-out-of-beta|Raycast 2.0 is out of Beta!]] · Mobile and Desktop
 - [[Changes/Raycast/2026-08-25-2-model-support-changes-in-raycast-windows-2-0|2 Model Support changes in Raycast windows 2.0]] · Model Support
 - [[Changes/Raycast/2026-08-25-to-help-with-the-transition-signing-in-gives-you-a-7-day-free-trial-of-pro-inclu|To help with the transition, signing in gives you a 7 day free trial of Pro…]] · Model Support
-- [[Changes/Raycast/2026-08-25-during-the-beta-all-of-our-pro-features-were-available-for-free-while-we-tested|During the beta, all of our Pro features were available for free while we tested…]] · Voice and Audio
+- [[Changes/Raycast/2026-08-25-during-the-beta-all-of-our-pro-features-were-available-for-free-while-we-tested|During the beta, all of our Pro features were available for free while we tested…]] · Pricing Model
 - [[Changes/Raycast/2026-08-25-2-apps-and-integrations-changes-in-raycast-windows-2-0|2 Apps and Integrations changes in Raycast windows 2.0]] · Apps and Integrations
 - [[Changes/Raycast/2026-08-25-5-voice-and-audio-changes-in-raycast-windows-2-0|5 Voice and Audio changes in Raycast windows 2.0]] · Voice and Audio
 - [[Changes/Raycast/2026-08-25-5-other-changes-in-raycast-windows-2-0|5 other changes in Raycast windows 2.0]] · Other changes
@@ -96,7 +98,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-05-28 · Descript · [[Changes/Descript/2020-05-28-added-ability-to-batch-delete-ignore-search-results|Added ability to batch delete/ignore search results]]
+- Earliest classified record in the tracked set (unreviewed): 2020-05-28 · Descript · [[Changes/Descript/2020-05-28-added-ability-to-batch-delete-ignore-search-results|Added ability to batch delete/ignore search results]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

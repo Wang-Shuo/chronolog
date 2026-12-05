@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 502e063c39dd27668e3d318bbfebf2a54833ce8adbb70840268e204e3acbbc62
+machine_hash: f4ff1f65705588979457c0bde23778bada0c05d768ed8be5e9595c60249fcdac
 product: raycast
 product_name: Raycast
 record:
@@ -73,6 +73,8 @@ type: change
 # AI Chat : Dictation with Ctrl + M in the AI Chat and Quick AI composers now uses…
 
 **Raycast** · 2026-09-28 · [[Themes/voice|Voice and Audio]] · [Official source](https://www.raycast.com/changelog/macos/2-5) · from [[Releases/Raycast/raycast-2026-09-28-macos-2-5-b344e6c0|Raycast macos 2.5]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -101,7 +103,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

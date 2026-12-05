@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: a22b96753556db8ec989da6dcefba80489a85e62e60bc7ad7d164d8334458637
+machine_hash: 970deb45d657e3445a82f94566c06b4331496c90176f4b66a0bcefce73e187e3
 product: dify
 product_name: Dify
 record:
@@ -73,6 +73,8 @@ type: change
 # test: add integration tests for app card operations, list browsing, and create app flows
 
 **Dify** · 2026-03-17 · [[Themes/search-browsing|Search and Browsing]] · [Official source](https://github.com/langgenius/dify/releases/tag/1.13.1) · from [[Releases/Dify/dify-2026-03-17-1-13-1-github-297876307-84187197|v1.13.1]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -112,7 +114,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-05-28 · Descript · [[Changes/Descript/2020-05-28-added-ability-to-batch-delete-ignore-search-results|Added ability to batch delete/ignore search results]]
+- Earliest classified record in the tracked set (unreviewed): 2020-05-28 · Descript · [[Changes/Descript/2020-05-28-added-ability-to-batch-delete-ignore-search-results|Added ability to batch delete/ignore search results]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

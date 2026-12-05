@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 1fbe62bb7e869cc9bd5a347d199fa335e545e395b129d82b5a46457143d23c4b
+machine_hash: 325aaf1fd53462d2c565f576affbe1b1bf3a1ad43d5d911c189d269ea2cd7a0a
 product: claude-code
 product_name: Claude Code
 record:
@@ -69,6 +69,8 @@ type: change
 # Changed default effort level from medium to high for API-key…
 
 **Claude Code** · 2026-04-07 · [[Themes/enterprise-admin|Enterprise and Administration]] · [Official source](https://github.com/anthropics/claude-code/releases/tag/v2.1.94) · from [[Releases/Claude Code/claude-code-2026-04-07-v2-1-94-github-306300914-5622fba4|v2.1.94]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -96,7 +98,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
+- Earliest classified record in the tracked set (unreviewed): 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

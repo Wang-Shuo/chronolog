@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: fd660541384fbcec85aa6fddc55dc9f3b744b1c0f6d23b3e2adc02322b1b668f
+machine_hash: 8bf08487cb7668b17a29d4bd2f6ca82857d79394b514884fcacbe7617019f719
 product: cursor
 product_name: Cursor
 record:
@@ -44,10 +44,10 @@ record:
   title: Stable Indexing v0.1
   type: change
 related_changes:
-- '[[Changes/Superwhisper/2023-09-15-resolve-performance-regression|Resolve performance
-  regression]]'
 - '[[Changes/Superwhisper/2023-09-15-massive-performance-improvement-use-gpu-metal-for-processing|Massive
   performance improvement, use GPU/Metal for processing]]'
+- '[[Changes/Gemini/2023-09-19-bard-can-now-access-helpful-information-from-google-apps-and-services|Bard
+  can now access helpful information from Google apps and services]]'
 - '[[Changes/Cursor/2023-09-20-we-ship-a-new-version-of-indexing-which-should-be-significantly-more-stable-than|More
   Stable Codebase Indexing]]'
 source_release: '[[Releases/Cursor/cursor-2023-09-22-0-11-5-nightly-https-cursor-com-changelog-0-11-5-nightly-4046a4e1|cursor-2023-09-22-0-11-5-nightly-https-cursor-com-changelog-0-11-5-nightly-4046a4e1]]'
@@ -61,6 +61,8 @@ type: change
 # Stable Indexing v0.1
 
 **Cursor** · 2023-09-22 · [[Themes/reliability-performance|Reliability and Performance]] · [Official source](https://cursor.com/changelog/0-11-5-nightly) · from [[Releases/Cursor/cursor-2023-09-22-0-11-5-nightly-https-cursor-com-changelog-0-11-5-nightly-4046a4e1|Stable Indexing v0.1]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -83,7 +85,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 3617c6db6907bc020d7cbbb19d7a68919d829112e2138dfb4642cdbc0d6c8bd9
+machine_hash: 116b79733108b24f0eb5fc4c710aa0b4abeb6e40a00be4019dc6ee2c0915260d
 product: codex-cli
 product_name: Codex CLI
 record:
@@ -53,11 +53,10 @@ record:
   title: '#14410 Make collab model metadata accurate on completion @aibrahim-oai'
   type: change
 related_changes:
+- '[[Changes/Devin/2026-03-13-session-list-improvements|Session List Improvements]]'
 - '[[Changes/Devin/2026-03-13-structured-output-modal|Structured Output Modal]]'
 - '[[Changes/OpenCode/2026-03-13-6-interface-experience-changes-in-v1-2-26|6 Interface
   Experience changes in v1.2.26]]'
-- '[[Changes/Ollama/2026-03-14-or-using-openclaw-s-onboarding|Or using OpenClaw’s
-  onboarding]]'
 source_release: '[[Releases/Codex CLI/codex-cli-2026-03-16-rust-v0-115-0-github-297641413-c704d9db|codex-cli-2026-03-16-rust-v0-115-0-github-297641413-c704d9db]]'
 source_type: github_releases
 theme: interface-experience
@@ -69,6 +68,8 @@ type: change
 # #14410 Make collab model metadata accurate on completion @aibrahim-oai
 
 **Codex CLI** · 2026-03-16 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://github.com/openai/codex/releases/tag/rust-v0.115.0) · from [[Releases/Codex CLI/codex-cli-2026-03-16-rust-v0-115-0-github-297641413-c704d9db|0.115.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -96,14 +97,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Interface Experience
 
-- Earlier: 2026-03-14 · Ollama · [[Changes/Ollama/2026-03-14-or-using-openclaw-s-onboarding|Or using OpenClaw’s onboarding]]
+- Earlier: 2026-03-13 · OpenCode · [[Changes/OpenCode/2026-03-13-6-interface-experience-changes-in-v1-2-26|6 Interface Experience changes in v1.2.26]]
 - Later: 2026-03-16 · GitHub Copilot CLI · [[Changes/GitHub Copilot CLI/2026-03-16-show-friendlier-error-messages-and-provide-keyboard-shortcut-to-open-event-links|Show friendlier error messages and provide keyboard shortcut to open event links…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 9f01b420345e961aeb23e8a6c60b4890fb5b68c364b112c2a31a04ce5cd88a37
+machine_hash: 1e2730e2b68e966e6e8338eca932630a708149a212359a6c7b6603add07a6260
 product: descript
 product_name: Descript
 record:
@@ -90,6 +90,8 @@ type: change
 # **Timeline reflects layer order**
 
 **Descript** · 2023-05-31 · [[Themes/file-data|Files and Data]] · [Official source](https://feedback.descript.com/changelog/version-65-release) · from [[Releases/Descript/descript-2023-05-31-647676233b52ad094d8a2d93-3440a3c3|Version 65 Release]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -125,7 +127,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-in-document-export-there-s-a-field-where-the-user-can-add-the-number-of-seconds|Timecode offset]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-in-document-export-there-s-a-field-where-the-user-can-add-the-number-of-seconds|Timecode offset]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

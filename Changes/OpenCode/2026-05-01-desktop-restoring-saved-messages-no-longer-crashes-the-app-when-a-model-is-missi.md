@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: af567195c88c97f2526f85ca633608a47b63f70838dea1cb59c1e10a23101113
+machine_hash: 23d0c95b995c6ad5c5b59594d2dda912b52ad2d164dbf9ec14d825394b9df3af
 product: opencode
 product_name: OpenCode
 record:
@@ -63,6 +63,8 @@ type: change
 # Desktop Restoring saved messages no longer crashes the app when a model is missing
 
 **OpenCode** · 2026-05-01 · [[Themes/model-support|Model Support]] · [Official source](https://opencode.ai/changelog/v1.14.31) · from [[Releases/OpenCode/opencode-2026-05-01-v1-14-31-1997f248|v1.14.31]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -88,7 +90,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

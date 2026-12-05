@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: fb94c906f39b4fe2573dea946e33b96590d2c28f4e3c1467c13b63a3f82dc9e3
+machine_hash: 6c200f2e3f42367418a05f2d0fb91bf35d4eca7479f123de05ae5c52f95175c5
 product: ollama
 product_name: Ollama
 record:
@@ -60,6 +60,8 @@ type: change
 # The `ollama/ollama` container image will now start running almost immediately…
 
 **Ollama** · 2024-09-17 · [[Themes/reliability-performance|Reliability and Performance]] · [Official source](https://github.com/ollama/ollama/releases/tag/v0.3.11) · from [[Releases/Ollama/ollama-2024-09-17-v0-3-11-github-175345659-3d0bed99|v0.3.11]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -85,7 +87,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

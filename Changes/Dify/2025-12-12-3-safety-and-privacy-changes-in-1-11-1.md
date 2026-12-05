@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: c1963ec2ee9794a34a4d10e4963eda870114e5cc774e5cf1cd72e9eb7cb72901
+machine_hash: 12f84c944705f543403747630426129dcaf16d67737fb3252ff7280aa15dc81b
 product: dify
 product_name: Dify
 record:
@@ -49,8 +49,8 @@ record:
   title: 3 Safety and Privacy changes in 1.11.1
   type: change
 related_changes:
-- '[[Changes/Gemini CLI/2025-12-09-add-consent-flag-to-link-command-by-kevinjwang1-in-https-github-com-google-gemin|Add
-  consent flag to Link command]]'
+- '[[Changes/v0/2025-12-09-v0-has-now-automatically-updated-every-react2shell-vulnerable-project-deployed-w|React2Shell
+  Vulnerability Patch]]'
 - '[[Changes/Codex CLI/2025-12-10-5-safety-and-privacy-changes-in-rust-v0-69-0|5 Safety
   and Privacy changes in rust-v0.69.0]]'
 - '[[Changes/Dify/2025-12-11-2-safety-and-privacy-changes-in-1-11-0|2 Safety and Privacy
@@ -66,6 +66,8 @@ type: change
 # 3 Safety and Privacy changes in 1.11.1
 
 **Dify** · 2025-12-12 · [[Themes/safety-privacy|Safety and Privacy]] · Digest · [Official source](https://github.com/langgenius/dify/releases/tag/1.11.1) · from [[Releases/Dify/dify-2025-12-12-1-11-1-github-269775785-2add8858|v1.11.1]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -100,7 +102,7 @@ Source: https://github.com/langgenius/dify/releases/tag/1.11.1
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

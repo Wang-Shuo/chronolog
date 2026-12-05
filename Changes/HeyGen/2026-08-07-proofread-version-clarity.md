@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 459c9b3201be769946cf49a0e3f489a2b2d5e74358dcbcfd6f2612ff6a16f50f
+machine_hash: 020e0dcf77cb7c21da79a5c255f8a0a42cfc6ffa5425e48b86a664594fc026a3
 product: heygen
 product_name: HeyGen
 record:
@@ -56,9 +56,9 @@ record:
   title: Proofread version clarity
   type: change
 related_changes:
+- '[[Changes/Ollama/2026-08-04-tui-fixes-pipe-delimited-prose-no-longer-renders-as-a-table-enter-accepts-the-hi|TUI
+  fixes: pipe-delimited prose no longer renders as a table, Enter accepts…]]'
 - '[[Changes/Descript/2026-08-05-editor|Editor]]'
-- '[[Changes/OpenHands/2026-08-05-chore-deps-bump-monaco-editor-from-0-55-1-to-0-56-0-in-the-monaco-group-across-1|chore(deps):
-  bump monaco-editor from 0.55.1 to 0.56.0 in the monaco group across 1…]]'
 - '[[Changes/Google Antigravity/2026-08-07-2-editor-experience-changes-in-hub-v2-6-0-faster-long-conversations|2
   Editor Experience changes in HUB v2.6.0 — Faster long conversations…]]'
 source_release: '[[Releases/HeyGen/heygen-2026-08-07-https-heygen-noticeable-news-publications-august-2026-enterprise-ee1eb69b|heygen-2026-08-07-https-heygen-noticeable-news-publications-august-2026-enterprise-ee1eb69b]]'
@@ -72,6 +72,8 @@ type: change
 # Proofread version clarity
 
 **HeyGen** · 2026-08-07 · [[Themes/editor-experience|Editor Experience]] · Launch · [Official source](https://heygen.noticeable.news/publications/august-2026-enterprise-releases) · from [[Releases/HeyGen/heygen-2026-08-07-https-heygen-noticeable-news-publications-august-2026-enterprise-ee1eb69b|August 2026 Enterprise Releases]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -97,7 +99,7 @@ type: change
 - [[Changes/HeyGen/2026-08-07-a-enterprise-plan-features|A) Enterprise plan features]] · Enterprise and Administration
 - [[Changes/HeyGen/2026-08-07-why-it-matters|Why it matters]] · Enterprise and Administration
 - [[Changes/HeyGen/2026-08-07-advanced-settings-redesign|Advanced settings redesign]] · Voice and Audio
-- [[Changes/HeyGen/2026-08-07-when-users-enable-generate-script-with-ai-they-can-now-specify-the-script-s-goal|When users enable Generate Script with AI , they can now specify the script’s goal…]] · Memory and Personalization
+- [[Changes/HeyGen/2026-08-07-when-users-enable-generate-script-with-ai-they-can-now-specify-the-script-s-goal|When users enable Generate Script with AI , they can now specify the script’s goal…]] · Video Generation
 - [[Changes/HeyGen/2026-08-07-why-it-matters-991e65|Why it matters]] · Enterprise and Administration
 - [[Changes/HeyGen/2026-08-07-video-podcast|Video podcast]] · Voice and Audio
 - [[Changes/HeyGen/2026-08-07-caption-clarity-in-download-modal|Caption clarity in download modal]] · Multimodal Input
@@ -118,7 +120,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

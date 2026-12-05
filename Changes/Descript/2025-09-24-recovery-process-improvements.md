@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 9008b37fd1e552e440e15d8bf4898f4d64f0cc09671ea3eb6c2653c4036d6930
+machine_hash: 33acbc4e054a366c71c472e79ea982588d8c4c8767a0d5ddc3df4c0e51a1a5c5
 product: descript
 product_name: Descript
 record:
@@ -55,8 +55,8 @@ record:
   title: Recovery Process Improvements
   type: change
 related_changes:
-- '[[Changes/Windsurf/2025-09-16-made-improvements-to-the-sign-up-onboarding-flow|Made
-  improvements to the sign up onboarding flow]]'
+- '[[Changes/Granola/2025-09-17-now-there-s-an-easier-way-to-stay-in-the-loop-with-your-team-s-conversations-whe|Shared
+  with me: a new way to keep up-to-date with important conversations]]'
 - '[[Changes/Open WebUI/2025-09-17-5-interface-experience-changes-in-v0-6-29|5 Interface
   Experience changes in v0.6.29]]'
 - '[[Changes/Dify/2025-09-22-feat-add-circular-scrolling-to-gotoanything-command-menu-by-lyzno1-in-https-gith|feat:
@@ -72,6 +72,8 @@ type: change
 # Recovery Process Improvements
 
 **Descript** · 2025-09-24 · [[Themes/interface-experience|Interface Experience]] · Launch · [Official source](https://feedback.descript.com/changelog/release-roundupseptember-24th-2025) · from [[Releases/Descript/descript-2025-09-24-68d436f9a25ccc2773ae3774-f0a4507e|Release roundup—September 24th, 2025]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -101,7 +103,7 @@ type: change
 - [[Changes/Descript/2025-09-24-4-video-generation-changes-in-release-roundup-september-24th-2025|4 Video Generation changes in Release roundup—September 24th, 2025]] · Video Generation
 - [[Changes/Descript/2025-09-24-rooms-updates-lossless-wav-recording-audio-only-mode-and-camera-resolution-contr|Rooms updates—Lossless WAV recording, Audio-only mode, and Camera resolution…]] · Voice and Audio
 - [[Changes/Descript/2025-09-24-transcription-glossary-now-available-for-all-plans|Transcription glossary now available for all plans]] · Voice and Audio
-- [[Changes/Descript/2025-09-24-video-regenerate-beta-improvements|Video regenerate (beta) improvements]] · Voice and Audio
+- [[Changes/Descript/2025-09-24-video-regenerate-beta-improvements|Video regenerate (beta) improvements]] · Model Support
 - [[Changes/Descript/2025-09-24-new-media-generation-model-selection-in-settings|New media generation model selection in Settings]] · Model Support
 - [[Changes/Descript/2025-09-24-what-does-lossless-mean|What does lossless mean?]] · Voice and Audio
 - [[Changes/Descript/2025-09-24-these-new-controls-allow-you-to-optimize-for-your-internet-connection-by-selecti|These new controls allow you to optimize for your internet connection by selecting…]] · Interface Experience
@@ -123,7 +125,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

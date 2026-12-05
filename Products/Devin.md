@@ -16,7 +16,7 @@ coverage:
 created: '2024-05-13'
 date: '2026-11-02'
 description: 'Devin: 129 archived releases and 951 tracked changes.'
-machine_hash: 080b789d59f2a461b562774cc0e04e83704a2341c1071397dfe5a007656bda2e
+machine_hash: 3542edd30ecf0863bf33d00dfe1ba071cde0bff492da83a47b7ab387c7e8a233
 modified: '2026-11-02'
 product: devin
 product_name: Devin
@@ -27,18 +27,18 @@ title: Devin
 top_themes:
 - apps-integrations
 - interface-experience
-- enterprise-admin
 - editor-experience
+- enterprise-admin
 - automation-scheduling
 - developer-workflow
-- collaboration
 - reliability-performance
 - safety-privacy
+- collaboration
 - agent-mode
 - account-access
 - context-window
-- mobile-desktop
 - pricing-model
+- mobile-desktop
 - model-support
 - search-browsing
 - accessibility-localization
@@ -87,15 +87,15 @@ No reviewed eras assigned yet. The release archive below is chronological.
 
 ## Themes
 <!-- chronolog:begin region="themes" -->
-- [[Themes/apps-integrations|Apps and Integrations]] · 197 cards · ████████████
-- [[Themes/interface-experience|Interface Experience]] · 106 cards · ██████
-- [[Themes/enterprise-admin|Enterprise and Administration]] · 103 cards · ██████
-- [[Themes/editor-experience|Editor Experience]] · 100 cards · ██████
-- [[Themes/automation-scheduling|Automation and Scheduling]] · 77 cards · █████
-- [[Themes/developer-workflow|Developer Workflow]] · 72 cards · ████
-- [[Themes/collaboration|Collaboration]] · 56 cards · ███
-- [[Themes/reliability-performance|Reliability and Performance]] · 50 cards · ███
-- Other changes · 6 cards
+- [[Themes/apps-integrations|Apps and Integrations]] · 202 cards · ████████████
+- [[Themes/interface-experience|Interface Experience]] · 116 cards · ███████
+- [[Themes/editor-experience|Editor Experience]] · 99 cards · ██████
+- [[Themes/enterprise-admin|Enterprise and Administration]] · 94 cards · ██████
+- [[Themes/automation-scheduling|Automation and Scheduling]] · 78 cards · █████
+- [[Themes/developer-workflow|Developer Workflow]] · 74 cards · ████
+- [[Themes/reliability-performance|Reliability and Performance]] · 51 cards · ███
+- [[Themes/safety-privacy|Safety and Privacy]] · 48 cards · ███
+- Other changes · 8 cards
 <!-- chronolog:end -->
 
 ## Recent releases
@@ -276,7 +276,7 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2026-10-30 · Enterprise and Administration: [[Changes/Devin/2026-10-30-budgets|Budgets]]
 - 2026-10-30 · Editor Experience: [[Changes/Devin/2026-10-30-files-tab-improvements|Files Tab Improvements]]
 - 2026-10-30 · Apps and Integrations: [[Changes/Devin/2026-10-30-personal-plugins-live-reload-into-running-sessions|Personal Plugins Live-Reload into Running Sessions]]
-- 2026-10-30 · Model Support: [[Changes/Devin/2026-10-30-typed-finding-tags|Typed Finding Tags]]
+- 2026-10-30 · Other changes: [[Changes/Devin/2026-10-30-typed-finding-tags|Typed Finding Tags]]
 - 2026-10-30 · Apps and Integrations: [[Changes/Devin/2026-10-30-remediation-and-search-in-the-api-and-devin-mcp|Remediation and Search in the API and Devin MCP]]
 - 2026-10-30 · Editor Experience: [[Changes/Devin/2026-10-30-rendered-previews-for-markdown-and-patch-files-from-devin-s-machine|Rendered Previews for Markdown and Patch Files from Devin's Machine]]
 - 2026-10-30 · Collaboration: [[Changes/Devin/2026-10-30-share-a-private-reply-with-the-chat|Share a Private Reply with the Chat]]
@@ -319,7 +319,7 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2026-10-21 · Enterprise and Administration: [[Changes/Devin/2026-10-21-request-access-link-for-repositories-not-yet-in-devin|Request-access Link for Repositories Not Yet in Devin]]
 - 2026-10-19 · Collaboration: [[Changes/Devin/2026-10-19-clearer-group-chat-permissions|Clearer Group-chat Permissions]]
 - 2026-10-19 · Collaboration: [[Changes/Devin/2026-10-19-recover-a-crashed-session-from-teams|Recover a Crashed Session from Teams]]
-- 2026-10-19 · Collaboration: [[Changes/Devin/2026-10-19-teams-tag-mentions|Teams Tag Mentions]]
+- 2026-10-19 · Apps and Integrations: [[Changes/Devin/2026-10-19-teams-tag-mentions|Teams Tag Mentions]]
 - 2026-10-19 · Developer Workflow: [[Changes/Devin/2026-10-19-clearer-notice-for-unreviewed-changes|Clearer Notice for Unreviewed Changes]]
 - 2026-10-19 · Apps and Integrations: [[Changes/Devin/2026-10-19-devin-oncall-is-now-generally-available|Devin Oncall Is Now Generally Available]]
 - 2026-10-19 · Collaboration: [[Changes/Devin/2026-10-19-teams-admin-alerts|Teams Admin Alerts]]
@@ -338,7 +338,7 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2026-10-16 · Editor Experience: [[Changes/Devin/2026-10-16-command-palette-finds-archived-sessions|Command Palette Finds Archived Sessions]]
 - 2026-10-16 · Account and Access: [[Changes/Devin/2026-10-16-saml-single-logout-on-sign-out|SAML Single Logout on Sign-out]]
 - 2026-10-16 · Apps and Integrations: [[Changes/Devin/2026-10-16-google-calendar-suggest-meeting-times|Google Calendar: Suggest Meeting Times]]
-- 2026-10-16 · Collaboration: [[Changes/Devin/2026-10-16-microsoft-teams-separate-direct-messages-and-group-chats-access-settings|Microsoft Teams: Separate Direct Messages and Group Chats Access Settings]]
+- 2026-10-16 · Enterprise and Administration: [[Changes/Devin/2026-10-16-microsoft-teams-separate-direct-messages-and-group-chats-access-settings|Microsoft Teams: Separate Direct Messages and Group Chats Access Settings]]
 - 2026-10-16 · Editor Experience: [[Changes/Devin/2026-10-16-git-tools-for-issues-labels-assignees-and-branch-protection|Git Tools for Issues, Labels, Assignees and Branch Protection]]
 - 2026-10-14 · Accessibility and Localization: [[Changes/Devin/2026-10-14-chat-width-preference|Chat Width Preference]]
 - 2026-10-14 · Account and Access: [[Changes/Devin/2026-10-14-sso-only-enterprise-members-are-routed-to-their-enterprise-sign-in|SSO-only Enterprise Members are Routed to Their Enterprise Sign-in]]
@@ -351,10 +351,10 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2026-10-14 · Apps and Integrations: [[Changes/Devin/2026-10-14-new-observability-plugins|New Observability Plugins]]
 - 2026-10-14 · Enterprise and Administration: [[Changes/Devin/2026-10-14-github-enterprise-server-app-permissions|GitHub Enterprise Server App Permissions]]
 - 2026-10-14 · Apps and Integrations: [[Changes/Devin/2026-10-14-browser-previews-shared-to-slack|Browser Previews Shared to Slack]]
-- 2026-10-14 · Collaboration: [[Changes/Devin/2026-10-14-microsoft-teams|Microsoft Teams]]
-- 2026-10-09 · Collaboration: [[Changes/Devin/2026-10-09-microsoft-teams|Microsoft Teams]]
+- 2026-10-14 · Account and Access: [[Changes/Devin/2026-10-14-microsoft-teams|Microsoft Teams]]
+- 2026-10-09 · Enterprise and Administration: [[Changes/Devin/2026-10-09-microsoft-teams|Microsoft Teams]]
 - 2026-10-09 · Automation and Scheduling: [[Changes/Devin/2026-10-09-failure-notification-backoff|Failure notification backoff]]
-- 2026-10-09 · Apps and Integrations: [[Changes/Devin/2026-10-09-user-preferences-sync-across-apps-and-devices|User preferences sync across apps and devices]]
+- 2026-10-09 · Memory and Personalization: [[Changes/Devin/2026-10-09-user-preferences-sync-across-apps-and-devices|User preferences sync across apps and devices]]
 - 2026-10-09 · Enterprise and Administration: [[Changes/Devin/2026-10-09-devin-wiki-in-thai|Devin Wiki in Thai]]
 - 2026-10-09 · Editor Experience: [[Changes/Devin/2026-10-09-transcript-diff-cards-for-large-edits|Transcript diff cards for large edits]]
 - 2026-10-09 · Agent Mode: [[Changes/Devin/2026-10-09-repository-agents-md-loaded-on-setup|Repository AGENTS.md loaded on setup]]
@@ -377,7 +377,7 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2026-10-07 · Files and Data: [[Changes/Devin/2026-10-07-slack|Slack]]
 - 2026-10-07 · Editor Experience: [[Changes/Devin/2026-10-07-preview-chips-are-links|Preview Chips Are Links]]
 - 2026-10-07 · Interface Experience: [[Changes/Devin/2026-10-07-notification-inbox|Notification Inbox]]
-- 2026-10-07 · Collaboration: [[Changes/Devin/2026-10-07-microsoft-teams|Microsoft Teams]]
+- 2026-10-07 · Interface Experience: [[Changes/Devin/2026-10-07-microsoft-teams|Microsoft Teams]]
 - 2026-10-07 · Safety and Privacy: [[Changes/Devin/2026-10-07-devin-review-permissions|Devin Review Permissions]]
 - 2026-10-07 · Developer Workflow: [[Changes/Devin/2026-10-07-private-key-strings-are-redacted-more-aggressively|Private Key Strings Are Redacted More Aggressively]]
 - 2026-10-07 · Editor Experience: [[Changes/Devin/2026-10-07-analytics|Analytics]]
@@ -386,7 +386,7 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2026-10-07 · Apps and Integrations: [[Changes/Devin/2026-10-07-refreshed-plugin-rows-and-logos|Refreshed Plugin Rows and Logos]]
 - 2026-10-07 · Safety and Privacy: [[Changes/Devin/2026-10-07-security-profiles-teams-group-chats|Security Profiles: Teams Group Chats]]
 - 2026-10-07 · Apps and Integrations: [[Changes/Devin/2026-10-07-issue-card-titles-link-to-the-issue|Issue Card Titles Link to the Issue]]
-- 2026-10-05 · Collaboration: [[Changes/Devin/2026-10-05-microsoft-teams-improvements|Microsoft Teams Improvements]]
+- 2026-10-05 · Automation and Scheduling: [[Changes/Devin/2026-10-05-microsoft-teams-improvements|Microsoft Teams Improvements]]
 - 2026-10-05 · Developer Workflow: [[Changes/Devin/2026-10-05-pr-hover-cards-in-the-owning-session|PR Hover Cards in the Owning Session]]
 - 2026-10-05 · Apps and Integrations: [[Changes/Devin/2026-10-05-fetch-a-single-code-scan-via-api-and-mcp|Fetch a Single Code Scan via API and MCP]]
 - 2026-10-05 · Editor Experience: [[Changes/Devin/2026-10-05-pr-links-in-devin-review-follow-your-preference|PR Links in Devin Review Follow Your Preference]]
@@ -406,12 +406,12 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2026-10-02 · Apps and Integrations: [[Changes/Devin/2026-10-02-jira-invalid-webhook-connections-surface-immediately|Jira: Invalid Webhook Connections Surface Immediately]]
 - 2026-10-02 · Editor Experience: [[Changes/Devin/2026-10-02-outposts|Outposts]]
 - 2026-10-02 · Apps and Integrations: [[Changes/Devin/2026-10-02-plugin-previews-before-install|Plugin Previews Before Install]]
-- 2026-10-02 · Collaboration: [[Changes/Devin/2026-10-02-microsoft-teams-access-settings-are-enforced|Microsoft Teams Access Settings Are Enforced]]
+- 2026-10-02 · Search and Browsing: [[Changes/Devin/2026-10-02-microsoft-teams-access-settings-are-enforced|Microsoft Teams Access Settings Are Enforced]]
 - 2026-10-02 · Account and Access: [[Changes/Devin/2026-10-02-organization-and-enterprise-mcp-authentication-editors|Organization and Enterprise MCP Authentication Editors]]
 - 2026-10-02 · Account and Access: [[Changes/Devin/2026-10-02-bitbucket-data-center-oauth-apps|Bitbucket Data Center OAuth Apps]]
 - 2026-10-02 · Safety and Privacy: [[Changes/Devin/2026-10-02-select-all-findings-of-a-severity|Select All Findings of a Severity]]
 - 2026-10-02 · Interface Experience: [[Changes/Devin/2026-10-02-test-recording-viewer-fullscreen|Test Recording Viewer Fullscreen]]
-- 2026-10-02 · Collaboration: [[Changes/Devin/2026-10-02-microsoft-teams-polish|Microsoft Teams Polish]]
+- 2026-10-02 · Apps and Integrations: [[Changes/Devin/2026-10-02-microsoft-teams-polish|Microsoft Teams Polish]]
 - 2026-10-02 · Apps and Integrations: [[Changes/Devin/2026-10-02-mcp-connect-card-in-sessions|MCP Connect Card in Sessions]]
 - 2026-10-02 · Developer Workflow: [[Changes/Devin/2026-10-02-github-comments-that-start-sessions-get-an-reaction|GitHub Comments That Start Sessions Get an 👀 Reaction]]
 - 2026-10-02 · Interface Experience: [[Changes/Devin/2026-10-02-sidebar-search-and-filters|Sidebar Search and Filters]]
@@ -432,7 +432,7 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2026-09-30 · Memory and Personalization: [[Changes/Devin/2026-09-30-context-tab|Context Tab]]
 - 2026-09-30 · Enterprise and Administration: [[Changes/Devin/2026-09-30-environments-and-analytics|Environments and Analytics]]
 - 2026-09-30 · Automation and Scheduling: [[Changes/Devin/2026-09-30-preflight-checks-for-automations|Preflight Checks for Automations]]
-- 2026-09-30 · Collaboration: [[Changes/Devin/2026-09-30-github-team-sync-managed-repository-access|GitHub Team Sync: Managed Repository Access]]
+- 2026-09-30 · Safety and Privacy: [[Changes/Devin/2026-09-30-github-team-sync-managed-repository-access|GitHub Team Sync: Managed Repository Access]]
 - 2026-09-30 · Interface Experience: [[Changes/Devin/2026-09-30-microsoft-teams-sync-from-the-session-menu-and-clearer-setup-messaging|Microsoft Teams: Sync from the Session Menu and Clearer Setup Messaging]]
 - 2026-09-30 · Apps and Integrations: [[Changes/Devin/2026-09-30-skills-only-repositories-install-as-plugins|Skills-Only Repositories Install as Plugins]]
 - 2026-09-30 · Developer Workflow: [[Changes/Devin/2026-09-30-read-only-live-shell-preview|Read-Only Live Shell Preview]]
@@ -442,7 +442,7 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2026-09-30 · Interface Experience: [[Changes/Devin/2026-09-30-session-menu-polish|Session Menu Polish]]
 - 2026-09-25 · Apps and Integrations: [[Changes/Devin/2026-09-25-devin-can-target-a-specific-uploaded-plugin|Devin Can Target a Specific Uploaded Plugin]]
 - 2026-09-25 · Context Window: [[Changes/Devin/2026-09-25-child-sessions-start-with-their-parent-s-context|Child Sessions Start with Their Parent's Context]]
-- 2026-09-25 · Collaboration: [[Changes/Devin/2026-09-25-microsoft-teams-approve-network-access-from-the-card|Microsoft Teams: Approve Network Access from the Card]]
+- 2026-09-25 · Safety and Privacy: [[Changes/Devin/2026-09-25-microsoft-teams-approve-network-access-from-the-card|Microsoft Teams: Approve Network Access from the Card]]
 - 2026-09-25 · Developer Workflow: [[Changes/Devin/2026-09-25-azure-devops-pipeline-logs-and-self-hosted-servers|Azure DevOps: Pipeline Logs and Self-Hosted Servers]]
 - 2026-09-25 · Apps and Integrations: [[Changes/Devin/2026-09-25-pr-link-hover-card-opens-the-owning-session|PR Link Hover Card Opens the Owning Session]]
 - 2026-09-25 · Apps and Integrations: [[Changes/Devin/2026-09-25-enterprise-plugins-settings-page|Enterprise Plugins Settings Page]]
@@ -503,7 +503,7 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2026-09-21 · Developer Workflow: [[Changes/Devin/2026-09-21-azure-devops-improvements|Azure DevOps Improvements]]
 - 2026-09-21 · Editor Experience: [[Changes/Devin/2026-09-21-file-tree-smart-diffs-and-open-in-editor-in-the-pr-tab|File Tree, Smart Diffs, and Open in Editor in the PR Tab]]
 - 2026-09-21 · Apps and Integrations: [[Changes/Devin/2026-09-21-personal-mcp-servers-are-private|Personal MCP Servers Are Private]]
-- 2026-09-21 · Agent Mode: [[Changes/Devin/2026-09-21-shell-command-durations-in-the-worklog|Shell Command Durations in the Worklog]]
+- 2026-09-21 · Developer Workflow: [[Changes/Devin/2026-09-21-shell-command-durations-in-the-worklog|Shell Command Durations in the Worklog]]
 - 2026-09-21 · Editor Experience: [[Changes/Devin/2026-09-21-npx-devin-review-cli-retired|npx devin-review CLI Retired]]
 - 2026-09-21 · Apps and Integrations: [[Changes/Devin/2026-09-21-google-workspace-mcps-through-plugins|Google Workspace MCPs Through Plugins]]
 - 2026-09-21 · Developer Workflow: [[Changes/Devin/2026-09-21-devin-review-for-bitbucket-data-center|Devin Review for Bitbucket Data Center]]
@@ -511,7 +511,7 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2026-09-21 · Agent Mode: [[Changes/Devin/2026-09-21-swe-2-research-preview-in-the-agent-selector|SWE-2 Research Preview in the Agent Selector]]
 - 2026-09-21 · Apps and Integrations: [[Changes/Devin/2026-09-21-required-and-available-to-install-plugins|Required and Available-to-Install Plugins]]
 - 2026-09-18 · Interface Experience: [[Changes/Devin/2026-09-18-filter-sessions-by-origin|Filter Sessions by Origin]]
-- 2026-09-18 · Enterprise and Administration: [[Changes/Devin/2026-09-18-connect-enterprise-mcps-with-your-own-account|Connect Enterprise MCPs with Your Own Account]]
+- 2026-09-18 · Account and Access: [[Changes/Devin/2026-09-18-connect-enterprise-mcps-with-your-own-account|Connect Enterprise MCPs with Your Own Account]]
 - 2026-09-18 · Editor Experience: [[Changes/Devin/2026-09-18-command-palette-open-devin-review-from-a-pr-link|Command Palette: Open Devin Review from a PR Link]]
 - 2026-09-18 · Apps and Integrations: [[Changes/Devin/2026-09-18-knowledge-is-moving-to-skills|Knowledge Is Moving to Skills]]
 - 2026-09-18 · Enterprise and Administration: [[Changes/Devin/2026-09-18-enterprise-api-audit-logs-pagination|Enterprise API: Audit-Logs Pagination]]
@@ -525,7 +525,7 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2026-09-18 · Safety and Privacy: [[Changes/Devin/2026-09-18-email-notifications-for-enterprise-and-security-profile-organizations|Email Notifications for Enterprise and Security-Profile Organizations]]
 - 2026-09-16 · Apps and Integrations: [[Changes/Devin/2026-09-16-install-a-personal-plugin-from-a-directory|Install a Personal Plugin from a Directory]]
 - 2026-09-16 · Automation and Scheduling: [[Changes/Devin/2026-09-16-slack-user-group-mention-triggers-for-automations-and-oncall|Slack User-Group Mention Triggers for Automations and Oncall]]
-- 2026-09-16 · Files and Data: [[Changes/Devin/2026-09-16-copied-messages-keep-their-formatting|Copied Messages Keep Their Formatting]]
+- 2026-09-16 · Interface Experience: [[Changes/Devin/2026-09-16-copied-messages-keep-their-formatting|Copied Messages Keep Their Formatting]]
 - 2026-09-16 · Voice and Audio: [[Changes/Devin/2026-09-16-live-voice-mode|Live Voice Mode]]
 - 2026-09-16 · Apps and Integrations: [[Changes/Devin/2026-09-16-skipped-questions-are-shown-as-skipped|Skipped Questions Are Shown as Skipped]]
 - 2026-09-16 · Developer Workflow: [[Changes/Devin/2026-09-16-blueprint-source-in-the-v3-api|Blueprint Source in the v3 API]]
@@ -533,7 +533,7 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2026-09-16 · Search and Browsing: [[Changes/Devin/2026-09-16-read-only-customize-view|Read-only Customize View]]
 - 2026-09-16 · Automation and Scheduling: [[Changes/Devin/2026-09-16-admins-can-opt-into-allowing-automations-on-public-gitlab-repos|Admins Can Opt into Allowing Automations on Public GitLab Repos]]
 - 2026-09-16 · Agent Mode: [[Changes/Devin/2026-09-16-agent-mode-icons-in-the-sidebar|Agent Mode Icons in the Sidebar]]
-- 2026-09-16 · Collaboration: [[Changes/Devin/2026-09-16-teams-improvements|Teams Improvements]]
+- 2026-09-16 · Developer Workflow: [[Changes/Devin/2026-09-16-teams-improvements|Teams Improvements]]
 - 2026-09-16 · Apps and Integrations: [[Changes/Devin/2026-09-16-connection-page-titles|Connection Page Titles]]
 - 2026-09-16 · Safety and Privacy: [[Changes/Devin/2026-09-16-security-bugs-are-always-checked-in-devin-review|Security Bugs Are Always Checked in Devin Review]]
 - 2026-09-16 · Apps and Integrations: [[Changes/Devin/2026-09-16-mcp-secrets-are-now-managed-in-the-mcp-page|MCP Secrets Are Now Managed in the MCP Page]]
@@ -549,7 +549,7 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2026-09-11 · Editor Experience: [[Changes/Devin/2026-09-11-customize-editor-improvements|Customize Editor Improvements]]
 - 2026-09-11 · Editor Experience: [[Changes/Devin/2026-09-11-clearer-machine-startup-in-the-computer-tab|Clearer Machine Startup in the Computer Tab]]
 - 2026-09-11 · Developer Workflow: [[Changes/Devin/2026-09-11-azure-devops-citations|Azure DevOps Citations]]
-- 2026-09-11 · Collaboration: [[Changes/Devin/2026-09-11-teams-parity-improvements|Teams Parity Improvements]]
+- 2026-09-11 · Mobile and Desktop: [[Changes/Devin/2026-09-11-teams-parity-improvements|Teams Parity Improvements]]
 - 2026-09-11 · Automation and Scheduling: [[Changes/Devin/2026-09-11-pagerduty-integration-for-oncall-and-automations|PagerDuty Integration for Oncall and Automations]]
 - 2026-09-09 · Automation and Scheduling: [[Changes/Devin/2026-09-09-regex-matching-in-text-fields|Regex Matching in Text Fields]]
 - 2026-09-09 · Mobile and Desktop: [[Changes/Devin/2026-09-09-git-bash-on-windows|Git Bash on Windows]]
@@ -567,7 +567,7 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2026-09-09 · Apps and Integrations: [[Changes/Devin/2026-09-09-grayed-out-templates|Grayed-Out Templates]]
 - 2026-09-09 · Editor Experience: [[Changes/Devin/2026-09-09-desktop-tab-on-touch-devices|Desktop Tab on Touch Devices]]
 - 2026-09-09 · Editor Experience: [[Changes/Devin/2026-09-09-faster-tab-switching|Faster Tab Switching]]
-- 2026-09-09 · Collaboration: [[Changes/Devin/2026-09-09-sync-to-teams-from-the-webapp|Sync to Teams from the Webapp]]
+- 2026-09-09 · Interface Experience: [[Changes/Devin/2026-09-09-sync-to-teams-from-the-webapp|Sync to Teams from the Webapp]]
 - 2026-09-09 · Interface Experience: [[Changes/Devin/2026-09-09-slack-controls-in-the-sidebar|Slack Controls in the Sidebar]]
 - 2026-09-09 · Editor Experience: [[Changes/Devin/2026-09-09-open-changes-and-pr-files-as-diffs|Open Changes and PR Files as Diffs]]
 - 2026-09-09 · Apps and Integrations: [[Changes/Devin/2026-09-09-marketplace-updates|Marketplace Updates]]
@@ -592,7 +592,7 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2026-08-28 · Interface Experience: [[Changes/Devin/2026-08-28-multi-select-tag-filters|Multi-Select Tag Filters]]
 - 2026-08-28 · Editor Experience: [[Changes/Devin/2026-08-28-split-editor-groups-in-the-session-workspace|Split Editor Groups in the Session Workspace]]
 - 2026-08-28 · Pricing Model: [[Changes/Devin/2026-08-28-code-scan-history|Code Scan History]]
-- 2026-08-28 · Safety and Privacy: [[Changes/Devin/2026-08-28-new-org-permission-manage-personal-automations|New Org Permission: Manage Personal Automations]]
+- 2026-08-28 · Enterprise and Administration: [[Changes/Devin/2026-08-28-new-org-permission-manage-personal-automations|New Org Permission: Manage Personal Automations]]
 - 2026-08-26 · Accessibility and Localization: [[Changes/Devin/2026-08-26-accessibility-improvements|Accessibility Improvements]]
 - 2026-08-26 · Automation and Scheduling: [[Changes/Devin/2026-08-26-support-jira-previous-status-automation-triggers|Support Jira previous\status Automation Triggers]]
 - 2026-08-26 · Enterprise and Administration: [[Changes/Devin/2026-08-26-batch-remediation-via-v3-api|Batch Remediation via v3 API]]
@@ -790,7 +790,7 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2026-06-10 · Apps and Integrations: [[Changes/Devin/2026-06-10-echo-message-to-slack-toggle|Echo Message to Slack Toggle]]
 - 2026-06-10 · Developer Workflow: [[Changes/Devin/2026-06-10-devin-review-pending-pr-reviews-canceled-on-new-commits|Devin Review: Pending PR Reviews Canceled on New Commits]]
 - 2026-06-10 · Enterprise and Administration: [[Changes/Devin/2026-06-10-success-confirmation-after-org-creation|Success Confirmation After Org Creation]]
-- 2026-06-10 · Collaboration: [[Changes/Devin/2026-06-10-sent-from-slack-teams-linear-indicator|"Sent from Slack/Teams/Linear" Indicator]]
+- 2026-06-10 · Apps and Integrations: [[Changes/Devin/2026-06-10-sent-from-slack-teams-linear-indicator|"Sent from Slack/Teams/Linear" Indicator]]
 - 2026-06-10 · Apps and Integrations: [[Changes/Devin/2026-06-10-improved-slack-message-rendering|Improved Slack Message Rendering]]
 - 2026-06-05 · Apps and Integrations: [[Changes/Devin/2026-06-05-jira-webhook-failure-recovery|Jira Webhook Failure Recovery]]
 - 2026-06-05 · Automation and Scheduling: [[Changes/Devin/2026-06-05-prompt-to-reconnect-linear|Prompt to Reconnect Linear]]
@@ -804,7 +804,7 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2026-06-05 · Interface Experience: [[Changes/Devin/2026-06-05-start-a-new-session-with-this-prompt|Start a New Session with This Prompt]]
 - 2026-06-05 · Interface Experience: [[Changes/Devin/2026-06-05-session-counts-on-collapsed-sidebar|Session Counts on Collapsed Sidebar]]
 - 2026-06-05 · Pricing Model: [[Changes/Devin/2026-06-05-configurable-auto-reload-threshold|Configurable Auto-Reload Threshold]]
-- 2026-06-03 · Enterprise and Administration: [[Changes/Devin/2026-06-03-sso-scim-jit-provisioning-and-enterprise-redirect|SSO/SCIM: JIT Provisioning and Enterprise Redirect]]
+- 2026-06-03 · Account and Access: [[Changes/Devin/2026-06-03-sso-scim-jit-provisioning-and-enterprise-redirect|SSO/SCIM: JIT Provisioning and Enterprise Redirect]]
 - 2026-06-03 · Apps and Integrations: [[Changes/Devin/2026-06-03-child-sessions-tree-connector|Child Sessions: Tree Connector]]
 - 2026-06-03 · Safety and Privacy: [[Changes/Devin/2026-06-03-settings-improvements|Settings Improvements]]
 - 2026-06-03 · Automation and Scheduling: [[Changes/Devin/2026-06-03-v3-api-organization-members-and-automations|V3 API: Organization Members and Automations]]
@@ -843,7 +843,7 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2026-05-17 · Collaboration: [[Changes/Devin/2026-05-17-copyable-organization-id|Copyable Organization ID]]
 - 2026-05-17 · Enterprise and Administration: [[Changes/Devin/2026-05-17-default-member-roles|Default Member Roles]]
 - 2026-05-17 · Apps and Integrations: [[Changes/Devin/2026-05-17-slack-improvements|Slack Improvements]]
-- 2026-05-13 · Mobile and Desktop: [[Changes/Devin/2026-05-13-share-session-on-mobile|Share Session on Mobile]]
+- 2026-05-13 · Interface Experience: [[Changes/Devin/2026-05-13-share-session-on-mobile|Share Session on Mobile]]
 - 2026-05-13 · Interface Experience: [[Changes/Devin/2026-05-13-sub-devin-sidebar-improvements|Sub-Devin Sidebar Improvements]]
 - 2026-05-13 · Apps and Integrations: [[Changes/Devin/2026-05-13-mcp-multiline-environment-variables|MCP Multiline Environment Variables]]
 - 2026-05-13 · Mobile and Desktop: [[Changes/Devin/2026-05-13-devin-review-mobile-improvements|Devin Review Mobile Improvements]]
@@ -885,7 +885,7 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2026-04-22 · Interface Experience: [[Changes/Devin/2026-04-22-sso-connection-picker|SSO Connection Picker]]
 - 2026-04-22 · Apps and Integrations: [[Changes/Devin/2026-04-22-mcp-auth-status-feedback|MCP Auth Status Feedback]]
 - 2026-04-22 · Reliability and Performance: [[Changes/Devin/2026-04-22-merge-time-reduction-in-review|Merge Time Reduction in Review]]
-- 2026-04-17 · Context Window: [[Changes/Devin/2026-04-17-this-release-also-includes-a-range-of-smaller-fixes-and-polish-sessions-now-indi|This release also includes a range of smaller fixes and polish]]
+- 2026-04-17 · Interface Experience: [[Changes/Devin/2026-04-17-this-release-also-includes-a-range-of-smaller-fixes-and-polish-sessions-now-indi|This release also includes a range of smaller fixes and polish]]
 - 2026-04-17 · Enterprise and Administration: [[Changes/Devin/2026-04-17-secure-mode-description|Secure Mode Description]]
 - 2026-04-17 · Enterprise and Administration: [[Changes/Devin/2026-04-17-github-enterprise-server-in-review|GitHub Enterprise Server in Review]]
 - 2026-04-17 · Enterprise and Administration: [[Changes/Devin/2026-04-17-idp-groups-management|IDP Groups Management]]
@@ -896,11 +896,11 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2026-04-15 · Reliability and Performance: [[Changes/Devin/2026-04-15-this-release-also-includes-a-range-of-smaller-fixes-and-polish-including-a-prope|This release also includes a range of smaller fixes and polish, including a proper…]]
 - 2026-04-15 · Developer Workflow: [[Changes/Devin/2026-04-15-close-pr-or-convert-to-draft-in-review-ui|Close PR or Convert to Draft in Review UI]]
 - 2026-04-15 · Reliability and Performance: [[Changes/Devin/2026-04-15-faster-sidebar-session-loading|Faster Sidebar Session Loading]]
-- 2026-04-15 · Agent Mode: [[Changes/Devin/2026-04-15-acp-summarizer|ACP Summarizer]]
+- 2026-04-15 · Apps and Integrations: [[Changes/Devin/2026-04-15-acp-summarizer|ACP Summarizer]]
 - 2026-04-15 · Apps and Integrations: [[Changes/Devin/2026-04-15-granola-mcp-server|Granola MCP Server]]
 - 2026-04-15 · Enterprise and Administration: [[Changes/Devin/2026-04-15-pagination-and-search-for-review-settings|Pagination and Search for Review Settings]]
 - 2026-04-15 · Interface Experience: [[Changes/Devin/2026-04-15-inline-session-rename|Inline Session Rename]]
-- 2026-04-10 · Context Window: [[Changes/Devin/2026-04-10-knowledge-search-auto-expand|Knowledge Search Auto-Expand]]
+- 2026-04-10 · Other changes: [[Changes/Devin/2026-04-10-knowledge-search-auto-expand|Knowledge Search Auto-Expand]]
 - 2026-04-10 · Account and Access: [[Changes/Devin/2026-04-10-this-release-also-includes-a-range-of-smaller-fixes-and-polish-across-the-webapp|This release also includes a range of smaller fixes and polish across the webapp…]]
 - 2026-04-10 · Apps and Integrations: [[Changes/Devin/2026-04-10-amplitude-mcp-server|Amplitude MCP Server]]
 - 2026-04-10 · Account and Access: [[Changes/Devin/2026-04-10-one-click-mcp-oauth-install|One-Click MCP OAuth Install]]
@@ -953,7 +953,7 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2026-04-01 · Developer Workflow: [[Changes/Devin/2026-04-01-pr-resuming|PR Resuming]]
 - 2026-04-01 · Apps and Integrations: [[Changes/Devin/2026-04-01-slack-thread-permissions|Slack Thread Permissions]]
 - 2026-04-01 · Reliability and Performance: [[Changes/Devin/2026-04-01-devin-review-improvements|Devin Review Improvements]]
-- 2026-04-01 · Collaboration: [[Changes/Devin/2026-04-01-add-or-create-team|Add or Create Team]]
+- 2026-04-01 · Apps and Integrations: [[Changes/Devin/2026-04-01-add-or-create-team|Add or Create Team]]
 - 2026-03-27 · Apps and Integrations: [[Changes/Devin/2026-03-27-redesigned-integration-settings|Redesigned Integration Settings]]
 - 2026-03-27 · Interface Experience: [[Changes/Devin/2026-03-27-inline-file-previews|Inline File Previews]]
 - 2026-03-27 · Agent Mode: [[Changes/Devin/2026-03-27-preview-agent-toggle|Preview Agent Toggle]]
@@ -974,12 +974,12 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2026-03-11 · Enterprise and Administration: [[Changes/Devin/2026-03-11-idp-groups-in-enterprise-settings|IdP Groups in Enterprise Settings]]
 - 2026-03-11 · Automation and Scheduling: [[Changes/Devin/2026-03-11-schedule-run-as-user|Schedule: Run as User]]
 - 2026-03-07 · Interface Experience: [[Changes/Devin/2026-03-07-install-devin-as-an-app|Install Devin as an App]]
-- 2026-03-07 · Editor Experience: [[Changes/Devin/2026-03-07-session-status-in-browser-tab|Session Status in Browser Tab]]
+- 2026-03-07 · Interface Experience: [[Changes/Devin/2026-03-07-session-status-in-browser-tab|Session Status in Browser Tab]]
 - 2026-03-07 · Reliability and Performance: [[Changes/Devin/2026-03-07-various-bug-fixes-performance-improvements-and-visual-polish-across-the-platform|Various bug fixes, performance improvements, and visual polish across the platform]]
 - 2026-02-27 · Developer Workflow: [[Changes/Devin/2026-02-27-devin-review-github-commit-status-checks|Devin Review: GitHub Commit Status Checks]]
 - 2026-02-27 · Automation and Scheduling: [[Changes/Devin/2026-02-27-repository-selection-for-schedules|Repository Selection for Schedules]]
 - 2026-02-24 · Mobile and Desktop: [[Changes/Devin/2026-02-24-full-desktop-testing|Full Desktop Testing]]
-- 2026-02-20 · Enterprise and Administration: [[Changes/Devin/2026-02-20-devin-review-for-github-enterprise-server|Devin Review for GitHub Enterprise Server]]
+- 2026-02-20 · Agent Mode: [[Changes/Devin/2026-02-20-devin-review-for-github-enterprise-server|Devin Review for GitHub Enterprise Server]]
 - 2026-02-20 · Reliability and Performance: [[Changes/Devin/2026-02-20-various-bug-fixes-and-performance-improvements-across-the-platform|Various bug fixes and performance improvements across the platform]]
 - 2026-02-13 · Reliability and Performance: [[Changes/Devin/2026-02-13-various-bug-fixes-and-performance-improvements-across-the-platform|Various bug fixes and performance improvements across the platform]]
 - 2026-02-13 · Developer Workflow: [[Changes/Devin/2026-02-13-devin-review-batch-comments|Devin Review: Batch Comments]]
@@ -988,7 +988,7 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2026-02-13 · Interface Experience: [[Changes/Devin/2026-02-13-settings-search|Settings Search]]
 - 2026-02-13 · Interface Experience: [[Changes/Devin/2026-02-13-devin-fast-mode|Devin Fast Mode]]
 - 2026-02-13 · Safety and Privacy: [[Changes/Devin/2026-02-13-secure-mode-for-all-organizations|Secure Mode for All Organizations]]
-- 2026-02-06 · Enterprise and Administration: [[Changes/Devin/2026-02-06-enterprise-organization-selection|Enterprise Organization Selection]]
+- 2026-02-06 · Interface Experience: [[Changes/Devin/2026-02-06-enterprise-organization-selection|Enterprise Organization Selection]]
 - 2026-02-06 · Reliability and Performance: [[Changes/Devin/2026-02-06-various-bug-fixes-and-performance-improvements-across-the-platform|Various bug fixes and performance improvements across the platform]]
 - 2026-02-06 · Automation and Scheduling: [[Changes/Devin/2026-02-06-schedule-from-the-input-box|Schedule from the Input Box]]
 - 2026-02-06 · Editor Experience: [[Changes/Devin/2026-02-06-devin-review-hide-comment-highlights|Devin Review: Hide Comment Highlights]]
@@ -1027,7 +1027,7 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2025-12-05 · Apps and Integrations: [[Changes/Devin/2025-12-05-various-bug-fixes-and-performance-improvements-across-the-webapp-ui-slack-integr|Various bug fixes and performance improvements across the webapp UI, Slack…]]
 - 2025-12-05 · Enterprise and Administration: [[Changes/Devin/2025-12-05-enterprise-hypervisors-capacity-utilization|Enterprise Hypervisors Capacity Utilization]]
 - 2025-12-05 · Enterprise and Administration: [[Changes/Devin/2025-12-05-enterprise-api-v3-updates|Enterprise API v3 Updates]]
-- 2025-11-27 · Enterprise and Administration: [[Changes/Devin/2025-11-27-enterprise-api-v3-git-permissions-bulk-create-improvements|Enterprise API v3 Git Permissions Bulk Create Improvements]]
+- 2025-11-27 · Safety and Privacy: [[Changes/Devin/2025-11-27-enterprise-api-v3-git-permissions-bulk-create-improvements|Enterprise API v3 Git Permissions Bulk Create Improvements]]
 - 2025-11-21 · Apps and Integrations: [[Changes/Devin/2025-11-21-mcp-usage-tracking-for-enterprises|MCP Usage Tracking for Enterprises]]
 - 2025-11-21 · Collaboration: [[Changes/Devin/2025-11-21-steerable-wiki-now-default|Steerable Wiki Now Default]]
 - 2025-11-21 · Interface Experience: [[Changes/Devin/2025-11-21-wiki-branch-selection|Wiki Branch Selection]]
@@ -1035,7 +1035,7 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2025-11-21 · Enterprise and Administration: [[Changes/Devin/2025-11-21-prefix-based-git-permissions|Prefix-based Git Permissions]]
 - 2025-11-21 · Mobile and Desktop: [[Changes/Devin/2025-11-21-mobile-wiki-improvements|Mobile Wiki Improvements]]
 - 2025-11-21 · Collaboration: [[Changes/Devin/2025-11-21-hebrew-language-support-for-deepwiki|Hebrew Language Support for DeepWiki]]
-- 2025-11-21 · Enterprise and Administration: [[Changes/Devin/2025-11-21-enterprise-api-v2-pagination-limit-update|Enterprise API v2 Pagination Limit Update]]
+- 2025-11-21 · Reliability and Performance: [[Changes/Devin/2025-11-21-enterprise-api-v2-pagination-limit-update|Enterprise API v2 Pagination Limit Update]]
 - 2025-11-07 · Reliability and Performance: [[Changes/Devin/2025-11-07-direct-attachment-download|Direct Attachment Download]]
 - 2025-11-07 · Apps and Integrations: [[Changes/Devin/2025-11-07-redshift-mcp-production-ready|Redshift MCP Production Ready]]
 - 2025-11-07 · Reliability and Performance: [[Changes/Devin/2025-11-07-various-bug-fixes-and-performance-improvements-across-the-platform|Various bug fixes and performance improvements across the platform]]
@@ -1059,10 +1059,10 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2025-10-17 · Other changes: [[Changes/Devin/2025-10-17-3-other-changes-in-devin-updates-2025-10-17|3 other changes in Devin updates — 2025-10-17]]
 - 2025-10-17 · Enterprise and Administration: [[Changes/Devin/2025-10-17-enterprise-playbooks-api-v2|Enterprise Playbooks API v2]]
 - 2025-10-17 · Collaboration: [[Changes/Devin/2025-10-17-steerable-wiki-for-github-and-gitlab|Steerable Wiki for GitHub and Gitlab]]
-- 2025-10-17 · Enterprise and Administration: [[Changes/Devin/2025-10-17-slack-enterprise-grid-support|Slack Enterprise Grid Support]]
+- 2025-10-17 · Apps and Integrations: [[Changes/Devin/2025-10-17-slack-enterprise-grid-support|Slack Enterprise Grid Support]]
 - 2025-10-17 · Apps and Integrations: [[Changes/Devin/2025-10-17-gitlab-ci-cd-integration|GitLab CI/CD Integration]]
 - 2025-10-10 · Enterprise and Administration: [[Changes/Devin/2025-10-10-enterprise-playbooks|Enterprise Playbooks]]
-- 2025-10-10 · Enterprise and Administration: [[Changes/Devin/2025-10-10-enterprise-knowledge-management|Enterprise Knowledge Management]]
+- 2025-10-10 · Context Window: [[Changes/Devin/2025-10-10-enterprise-knowledge-management|Enterprise Knowledge Management]]
 - 2025-10-10 · Reliability and Performance: [[Changes/Devin/2025-10-10-various-bug-fixes-including-improvements-to-steerable-deepwiki-configuration-rep|Various bug fixes including improvements to steerable DeepWiki configuration…]]
 - 2025-10-10 · Collaboration: [[Changes/Devin/2025-10-10-knowledge-sharing-by-default|Knowledge Sharing by Default]]
 - 2025-10-03 · Agent Mode: [[Changes/Devin/2025-10-03-agent-dropdown-improvements|Agent Dropdown Improvements]]
@@ -1085,7 +1085,7 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2025-09-12 · Apps and Integrations: [[Changes/Devin/2025-09-12-slack-ux-improvements|Slack UX improvements]]
 - 2025-09-12 · Collaboration: [[Changes/Devin/2025-09-12-api-v2-knowledge-sharing|API v2 knowledge sharing]]
 - 2025-09-12 · Apps and Integrations: [[Changes/Devin/2025-09-12-integrations-page-access|Integrations page access]]
-- 2025-09-12 · Enterprise and Administration: [[Changes/Devin/2025-09-12-enterprise-settings-reorganization|Enterprise Settings reorganization]]
+- 2025-09-12 · Interface Experience: [[Changes/Devin/2025-09-12-enterprise-settings-reorganization|Enterprise Settings reorganization]]
 - 2025-09-05 · Enterprise and Administration: [[Changes/Devin/2025-09-05-enterprise-dashboard-enhancements|Enterprise Dashboard Enhancements]]
 - 2025-09-05 · Apps and Integrations: [[Changes/Devin/2025-09-05-enhanced-mcp-configuration|Enhanced MCP Configuration]]
 - 2025-09-05 · Enterprise and Administration: [[Changes/Devin/2025-09-05-enterprise-infrastructure-management|Enterprise Infrastructure Management]]
@@ -1105,7 +1105,7 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2025-08-12 · Reliability and Performance: [[Changes/Devin/2025-08-12-various-reliability-performance-and-usability-improvements-across-the-app|Various reliability, performance, and usability improvements across the app]]
 - 2025-08-12 · Apps and Integrations: [[Changes/Devin/2025-08-12-improved-integration-for-slack|Improved Integration for Slack]]
 - 2025-08-12 · Apps and Integrations: [[Changes/Devin/2025-08-12-enhanced-mcp-marketplace|Enhanced MCP Marketplace]]
-- 2025-08-12 · Enterprise and Administration: [[Changes/Devin/2025-08-12-enterprise-logout-access|Enterprise Logout Access]]
+- 2025-08-12 · Interface Experience: [[Changes/Devin/2025-08-12-enterprise-logout-access|Enterprise Logout Access]]
 - 2025-08-12 · Enterprise and Administration: [[Changes/Devin/2025-08-12-enhanced-enterprise-consumption-dashboard|Enhanced Enterprise Consumption Dashboard]]
 - 2025-08-08 · Reliability and Performance: [[Changes/Devin/2025-08-08-various-reliability-performance-and-usability-improvements-across-the-app|Various reliability, performance, and usability improvements across the app]]
 - 2025-08-08 · Model Support: [[Changes/Devin/2025-08-08-gpt-5-preview-access|GPT-5 Preview Access]]
@@ -1130,7 +1130,7 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2025-07-28 · Apps and Integrations: [[Changes/Devin/2025-07-28-mcp-model-context-protocol-marketplace|MCP (Model Context Protocol) Marketplace]]
 - 2025-07-28 · Apps and Integrations: [[Changes/Devin/2025-07-28-inline-secrets-management-for-mcp-configurations|Inline Secrets Management for MCP Configurations]]
 - 2025-06-26 · Editor Experience: [[Changes/Devin/2025-06-26-git-permissions-ui|Git Permissions UI]]
-- 2025-06-26 · Enterprise and Administration: [[Changes/Devin/2025-06-26-enterprise-connected-accounts-ui|Enterprise Connected Accounts UI]]
+- 2025-06-26 · Interface Experience: [[Changes/Devin/2025-06-26-enterprise-connected-accounts-ui|Enterprise Connected Accounts UI]]
 - 2025-06-11 · Apps and Integrations: [[Changes/Devin/2025-06-11-devin-can-now-open-prs-using-your-github-username|Devin can now open PRs using your GitHub username]]
 - 2025-05-22 · Apps and Integrations: [[Changes/Devin/2025-05-22-deepwiki-mcp-server|DeepWiki MCP Server]]
 - 2025-05-15 · Editor Experience: [[Changes/Devin/2025-05-15-enhanced-codebase-intelligence-deepwiki-built-in|Enhanced Codebase Intelligence (DeepWiki Built-in)]]
@@ -1190,9 +1190,9 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2024-10-10 · Context Window: [[Changes/Devin/2024-10-10-a-new-home-page-designed-for-longer-prompts-and-smaller-screens|A new home page, designed for longer prompts and smaller screens]]
 - 2024-10-10 · Account and Access: [[Changes/Devin/2024-10-10-we-ve-migrated-our-authentication-system-to-auth0|We've migrated our authentication system to Auth0]]
 - 2024-10-10 · Interface Experience: [[Changes/Devin/2024-10-10-faster-session-and-workspace-navigation|Faster session and workspace navigation]]
-- 2024-09-26 · Collaboration: [[Changes/Devin/2024-09-26-introducing-devin-for-teams|Introducing Devin for Teams]]
+- 2024-09-26 · Pricing Model: [[Changes/Devin/2024-09-26-introducing-devin-for-teams|Introducing Devin for Teams]]
 - 2024-09-03 · Collaboration: [[Changes/Devin/2024-09-03-let-devin-create-devins-with-multidevin|Let Devin create Devins with MultiDevin]]
-- 2024-09-03 · Enterprise and Administration: [[Changes/Devin/2024-09-03-enterprise-vpc-deployment|Enterprise VPC Deployment]]
+- 2024-09-03 · Safety and Privacy: [[Changes/Devin/2024-09-03-enterprise-vpc-deployment|Enterprise VPC Deployment]]
 - 2024-09-03 · Editor Experience: [[Changes/Devin/2024-09-03-send-devin-code-reviews-in-product|Send Devin code reviews in product]]
 - 2024-09-03 · Mobile and Desktop: [[Changes/Devin/2024-09-03-devin-responds-to-comments-on-prs|Devin responds to comments on PRs]]
 - 2024-07-15 · Mobile and Desktop: [[Changes/Devin/2024-07-15-devin-mobile-improvements|Devin Mobile Improvements]]

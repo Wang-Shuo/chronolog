@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 0101c94ada2263c417bfde88feccb3266b62da275f8fe99b716e6ae05f58a839
+machine_hash: 5e5aff6f413dfdc234e1cad97c4531e071dc3ef55973bd884265178a9512834c
 product: v0
 product_name: v0
 record:
@@ -68,6 +68,8 @@ type: change
 # 4 Pricing Model changes in GPT-5.6 Sol, sign-in inside previews…
 
 **v0** · 2026-08-28 · [[Themes/pricing-model|Pricing Model]] · Digest · [Official source](https://v0.app/changelog#2026-08-28) · from [[Releases/v0/v0-2026-08-28-2026-08-28-1fac4f32|GPT-5.6 Sol, sign-in inside previews, and zero-config AI Gateway for generated apps]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -110,7 +112,7 @@ Source: https://v0.app/changelog#2026-08-28
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

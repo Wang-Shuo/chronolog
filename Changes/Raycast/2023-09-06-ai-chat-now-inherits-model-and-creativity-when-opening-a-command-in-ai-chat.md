@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: d818e5cfcc0cf706cc890c498bb92d27a060e7b07a74e2e7a3f90451afc11735
+machine_hash: 4cdb4021f7145370062c9a8d81bbea3e685263f06f8bdb454444feb142b945cd
 product: raycast
 product_name: Raycast
 record:
@@ -62,6 +62,8 @@ type: change
 # AI: Chat now inherits model and creativity when opening a command in AI Chat
 
 **Raycast** · 2023-09-06 · [[Themes/model-support|Model Support]] · [Official source](https://www.raycast.com/changelog/macos-v1/1-58-0) · from [[Releases/Raycast/raycast-2023-09-06-macos-v1-1-58-0-7c096730|Raycast macos-v1 1.58.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -81,13 +83,13 @@ type: change
 ## Nearby in Model Support
 
 - Earlier: 2023-09-06 · Ollama · [[Changes/Ollama/2023-09-06-5-model-support-changes-in-v0-0-18|5 Model Support changes in v0.0.18]]
-- Later: 2023-09-11 · Ollama · [[Changes/Ollama/2023-09-11-ability-to-import-and-use-gguf-file-type-models|Ability to import and use GGUF file type models]]
+- Later: 2023-09-10 · Cursor · [[Changes/Cursor/2023-09-10-ask-a-question-about-an-edit-that-the-model-with-option-enter-or-bring-in-contex|Quick question and @chat in cmd+k]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

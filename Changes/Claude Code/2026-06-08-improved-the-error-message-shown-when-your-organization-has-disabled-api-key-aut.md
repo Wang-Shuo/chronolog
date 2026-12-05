@@ -19,7 +19,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: cf20df080c900762e95f00be8c721a5c40e5785146b410f01167a4104cf5c957
+machine_hash: 3b55f9a2607548a6cd4bf726b484868e79539edde033956cd3dd2d7f6ad60921
 product: claude-code
 product_name: Claude Code
 record:
@@ -46,10 +46,10 @@ record:
     key…
   type: change
 related_changes:
-- '[[Changes/Kimi Code/2026-06-04-keep-managed-oauth-credentials-scoped-to-their-configured-authentication-and-api|Keep
-  managed OAuth credentials scoped to their configured authentication and API endpoints]]'
 - '[[Changes/GitHub Copilot CLI/2026-06-05-mcp-oauth-re-authentication-no-longer-fails-with-an-address-in-use-error-when-a|MCP
   OAuth re-authentication no longer fails with an address-in-use error…]]'
+- '[[Changes/Replit/2026-06-05-build-data-apps-on-microsoft-fabric|Build data apps
+  on Microsoft Fabric]]'
 - '[[Changes/Windsurf/2026-06-06-increased-proxy-authentication-timeout|Increased
   proxy authentication timeout]]'
 source_release: '[[Releases/Claude Code/claude-code-2026-06-08-v2-1-169-github-336158564-d513d69d|claude-code-2026-06-08-v2-1-169-github-336158564-d513d69d]]'
@@ -63,6 +63,8 @@ type: change
 # Improved the error message shown when your organization has disabled API key…
 
 **Claude Code** · 2026-06-08 · [[Themes/account-access|Account and Access]] · [Official source](https://github.com/anthropics/claude-code/releases/tag/v2.1.169) · from [[Releases/Claude Code/claude-code-2026-06-08-v2-1-169-github-336158564-d513d69d|v2.1.169]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -97,7 +99,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

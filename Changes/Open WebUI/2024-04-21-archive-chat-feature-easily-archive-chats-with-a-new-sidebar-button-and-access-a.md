@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: ed9598bd31a6b8e728ef0f5deebd197774d81e592d5386bcb5ee446ca13686ae
+machine_hash: d86454c8d287c00ae72b2a7d36f4c589340bd3344f42d5f73bcf1c24cf8f0dce
 product: open-webui
 product_name: Open WebUI
 record:
@@ -46,12 +46,12 @@ record:
   title: "**\U0001F4E6 Archive Chat Feature**"
   type: change
 related_changes:
-- '[[Changes/Cursor/2024-04-12-cursor-help-pane-beta-you-can-also-ask-cursor-about-cursor-the-cursor-help-pane|Cursor
-  Help Pane (Beta): You can also ask Cursor about Cursor!]]'
 - '[[Changes/Dify/2024-04-16-chore-improve-reference-variable-picker-user-experience-by-iamjoel-in-https-gith|chore:
   improve reference variable picker user experience]]'
 - '[[Changes/Open WebUI/2024-04-16-2-interface-experience-changes-in-v0-1-119|2 Interface
   Experience changes in v0.1.119]]'
+- '[[Changes/Superwhisper/2024-04-19-rename-speakers-tab-to-segments|Rename speakers
+  tab to Segments]]'
 source_release: '[[Releases/Open WebUI/open-webui-2024-04-21-v0-1-120-github-152066358-632d00b7|open-webui-2024-04-21-v0-1-120-github-152066358-632d00b7]]'
 source_type: github_releases
 theme: interface-experience
@@ -63,6 +63,8 @@ type: change
 # **📦 Archive Chat Feature**
 
 **Open WebUI** · 2024-04-21 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://github.com/open-webui/open-webui/releases/tag/v0.1.120) · from [[Releases/Open WebUI/open-webui-2024-04-21-v0-1-120-github-152066358-632d00b7|v0.1.120]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -82,14 +84,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Interface Experience
 
-- Earlier: 2024-04-16 · Open WebUI · [[Changes/Open WebUI/2024-04-16-2-interface-experience-changes-in-v0-1-119|2 Interface Experience changes in v0.1.119]]
+- Earlier: 2024-04-19 · Superwhisper · [[Changes/Superwhisper/2024-04-19-rename-speakers-tab-to-segments|Rename speakers tab to Segments]]
 - Later: 2024-04-23 · Descript · [[Changes/Descript/2024-04-23-range-selection-behavior|Range selection behavior]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

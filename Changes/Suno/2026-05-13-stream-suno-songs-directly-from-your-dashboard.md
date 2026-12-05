@@ -4,10 +4,10 @@ date: '2026-05-13'
 description: 'Suno · 2026-05-13 · Music Generation: Stream Suno songs directly from
   your dashboard'
 diffusion:
-  first_in_tracked: '[[Changes/Descript/2019-12-18-makes-it-easier-to-work-with-music-at-the-top-of-a-composition|Drag
-    pinned tracks into negative time -]]'
+  first_in_tracked: '[[Changes/Descript/2022-06-02-replace-script-track|Replace script
+    track]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 2338
+  lag_days: 1441
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 66ebb4fbec5e9f4dfa51fc8657c04f5d4407efb79e070c08d371dc069f9571f9
+machine_hash: 8cf207fb477b5d43ee99128e8baf0628e5d187cc08dc6455ba8a9d359cae3a00
 product: suno
 product_name: Suno
 record:
@@ -60,6 +60,8 @@ type: change
 # Stream Suno songs directly from your dashboard
 
 **Suno** · 2026-05-13 · [[Themes/music-generation|Music Generation]] · [Official source](https://suno.com/release-notes/android-auto-and-carplay-integration) · from [[Releases/Suno/suno-2026-05-13-e-android-auto-and-carplay-integration-d4563416|Android Auto and CarPlay Integration]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -85,7 +87,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-12-18 · Descript · [[Changes/Descript/2019-12-18-makes-it-easier-to-work-with-music-at-the-top-of-a-composition|Drag pinned tracks into negative time -]]
+- Earliest classified record in the tracked set (unreviewed): 2022-06-02 · Descript · [[Changes/Descript/2022-06-02-replace-script-track|Replace script track]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

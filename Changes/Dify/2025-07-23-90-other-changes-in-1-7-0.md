@@ -7,7 +7,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 62af0e353a56a8be7254e29356410738d9efe232f9aa1552c942e963ee8f2e89
+machine_hash: d985ab51867fee81071128b17112daa695ac9e4d5e25b03d81212f859007c694
 product: dify
 product_name: Dify
 record:
@@ -459,8 +459,8 @@ Source: https://github.com/langgenius/dify/releases/tag/1.7.0
 - [[Changes/Dify/2025-07-23-minor-typo-fix-remove-debug-code-and-fix-typo-by-neatguycoding-in-https-github-c|minor typo fix: remove debug code and fix typo]] · Developer Workflow
 - [[Changes/Dify/2025-07-23-3-interface-experience-changes-in-1-7-0|3 Interface Experience changes in 1.7.0]] · Interface Experience
 - [[Changes/Dify/2025-07-23-2-voice-and-audio-changes-in-1-7-0|2 Voice and Audio changes in 1.7.0]] · Voice and Audio
-- [[Changes/Dify/2025-07-23-2-model-support-changes-in-1-7-0|2 Model Support changes in 1.7.0]] · Model Support
 - [[Changes/Dify/2025-07-23-refactor-centralize-email-internationalization-handling-by-laipz8200-in-https-gi|refactor: centralize email internationalization handling]] · Accessibility and Localization
+- [[Changes/Dify/2025-07-23-2-model-support-changes-in-1-7-0|2 other changes in 1.7.0]] · Other changes
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->

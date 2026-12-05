@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: policy
-machine_hash: b6d752e095b05b02f0e21d6692f6670facdbbcbaaa2f6aefd53515d23e1da99b
+machine_hash: 9919d233e6bf2acb8ca16b9bcf4896772b9070440aa0a83d6ad2721175b50467
 product: heygen
 product_name: HeyGen
 record:
@@ -57,8 +57,7 @@ record:
   title: Member usage limits and requests
   type: change
 related_changes:
-- '[[Changes/Google Antigravity/2026-10-12-when-antigravity-gets-a-specific-reason-for-an-error-such-as-a-model-your-admini|When
-  Antigravity gets a specific reason for an error, such as a model…]]'
+- '[[Changes/Windsurf/2026-10-12-devin-desktop|Devin Desktop]]'
 - '[[Changes/Descript/2026-10-13-get-a-recording-without-booking-a-call|Get a recording
   without booking a call]]'
 - '[[Changes/HeyGen/2026-10-13-request-more-capacity|Request more capacity]]'
@@ -73,6 +72,8 @@ type: change
 # Member usage limits and requests
 
 **HeyGen** · 2026-10-13 · [[Themes/enterprise-admin|Enterprise and Administration]] · Policy · [Official source](https://heygen.noticeable.news/publications/october-2026-enterprise-web-releases) · from [[Releases/HeyGen/heygen-2026-10-13-https-heygen-noticeable-news-publications-october-2026-enterpris-4784ae14|October 2026 Enterprise Web Releases]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -124,7 +125,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
+- Earliest classified record in the tracked set (unreviewed): 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

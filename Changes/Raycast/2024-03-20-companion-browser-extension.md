@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 73ccf82fc5b7dc985dad2de7c2ed99cbbdb05779fb5718ce0b5b42600dca3663
+machine_hash: abecae5eabd2e1dc42af7f1acde4e57f4083437a89615f88f1ff4a281c4abaa0
 product: raycast
 product_name: Raycast
 record:
@@ -79,6 +79,8 @@ type: change
 # Companion Browser Extension
 
 **Raycast** · 2024-03-20 · [[Themes/context-window|Context Window]] · Launch · [Official source](https://www.raycast.com/changelog/macos-v1/1-70-0) · from [[Releases/Raycast/raycast-2024-03-20-macos-v1-1-70-0-31d6fd56|Raycast macos-v1 1.70.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -106,7 +108,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

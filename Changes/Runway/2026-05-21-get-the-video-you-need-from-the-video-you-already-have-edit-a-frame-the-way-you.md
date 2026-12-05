@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: dcc99a97b764c3907a0ce1e10025f3e95d0992b149ee32e8072918b075415ad9
+machine_hash: d72271fae613ba3901b016298c1ed46cd273bf5e1d4c424f23a467b648990b31
 product: runway
 product_name: Runway
 record:
@@ -73,6 +73,8 @@ type: change
 # Aleph 2.0 & Edit Studio
 
 **Runway** · 2026-05-21 · [[Themes/multimodal|Multimodal Input]] · [Official source](https://runway.com/changelog) · from [[Releases/Runway/runway-2026-05-21-2026-05-21-aleph-2-0-edit-studio-263627e6|Aleph 2.0 & Edit Studio]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -95,7 +97,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

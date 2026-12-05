@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: c3515d831f049230cacded6c2d0dbcd9b20842fc77cc727a25fb02c27b2d2947
+machine_hash: 4c517cc58d9118719b55739c4826b54f7f7263ed5e69a8cf1fd41e4ba1c0b799
 product: midjourney
 product_name: Midjourney
 record:
@@ -77,6 +77,8 @@ type: change
 # Model Personalization Requirements
 
 **Midjourney** · 2024-06-12 · [[Themes/memory|Memory and Personalization]] · Launch · [Official source](https://updates.midjourney.com/personalization/) · from [[Releases/Midjourney/midjourney-2024-06-12-https-updates-midjourney-com-personalization-504703f9|Personalization (--p)]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -108,7 +110,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-20 · ChatGPT · [[Changes/ChatGPT/2023-07-20-we-re-starting-to-roll-out-custom-instructions-giving-you-more-control-over-chat-37833c|Custom instructions are rolling out in beta]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-20 · ChatGPT · [[Changes/ChatGPT/2023-07-20-we-re-starting-to-roll-out-custom-instructions-giving-you-more-control-over-chat-37833c|Custom instructions are rolling out in beta]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

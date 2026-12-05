@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: launch
-machine_hash: d0e653385cfb112a8f98d19eaf0040ee44d8e5aada1586f58ccc7635714616df
+machine_hash: c83aff73a2e0cd95def9c4f167f65d71e043c88ce1e3e23fdc84057a3c273417
 product: elevenlabs
 product_name: ElevenLabs
 record:
@@ -66,6 +66,8 @@ type: change
 # Python SDK
 
 **ElevenLabs** · 2026-03-09 · [[Themes/agent-mode|Agent Mode]] · Launch · [Official source](https://elevenlabs.io/docs/changelog/2026/3/9) · from [[Releases/ElevenLabs/elevenlabs-2026-03-09-2026-03-09-ae721d55|ElevenLabs updates — 2026-03-09]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -83,7 +85,6 @@ type: change
 - [[Changes/ElevenLabs/2026-03-09-voices|Voices]] · Voice and Audio
 - [[Changes/ElevenLabs/2026-03-09-speech-to-text|Speech to Text]] · Voice and Audio
 - [[Changes/ElevenLabs/2026-03-09-elevenagents-63860d|ElevenAgents]] · Agent Mode
-- [[Changes/ElevenLabs/2026-03-09-sdk-releases|SDK Releases]] · Apps and Integrations
 - [[Changes/ElevenLabs/2026-03-09-saml-sso-for-ios-and-android-enterprise-customers-using-saml-based-identity-prov|SAML SSO for iOS and Android]] · Account and Access
 - [[Changes/ElevenLabs/2026-03-09-elevencreative-studio|ElevenCreative Studio]] · Agent Mode
 - [[Changes/ElevenLabs/2026-03-09-packages|Packages]] · Safety and Privacy
@@ -104,7 +105,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

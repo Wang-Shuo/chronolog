@@ -1,24 +1,14 @@
 ---
 card_id: gemini-2024-06-18-2579df
 date: '2024-06-18'
-description: 'Gemini · 2024-06-18 · Context Window: What: We’re making more Gemini
+description: 'Gemini · 2024-06-18 · Other changes: What: We’re making more Gemini
   Advanced features available in India, including Google’s next-generation model,
   1.5 Pro…'
-diffusion:
-  first_in_tracked: '[[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click
-    to select a range]]'
-  inference: No adoption, equivalence, or causation claim.
-  lag_days: 1735
-  relation: same-theme-chronology
-  role: later-observed
-  scope: tracked-products-only
-  theme: context-window
-  tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: expansion
-machine_hash: 2ddb3ba558b5b0ae35c72fe15701fa4c192f6fcf6acefb29d2abfd0c42d68a7f
+machine_hash: 93a1feaba0073a3deeb0bce2f317d0575ac1783958e0d2a12bb91d0f891980c1
 product: gemini
 product_name: Gemini
 record:
@@ -49,34 +39,20 @@ record:
   slug: gemini-advanced-features-available-in-india
   source_release: gemini-2024-06-18-2024-06-18-33742b91
   source_type: gemini_changelog
-  theme: context-window
-  theme_matches:
-  - matched_terms:
-    - context window
-    - context
-    score: 170
-    theme: context-window
-  - matched_terms:
-    - documents
-    score: 50
-    theme: file-data
-  - matched_terms:
-    - model
-    score: 50
-    theme: model-support
-  theme_resolution: manual-semantic-rule-v2
+  theme: uncategorized
+  theme_resolution: evidence-bound-semantic-review-v1
+  theme_review:
+    rationale: The regional rollout bundles models, files and context capacity without
+      a single primary capability.
+    reviewed_on: '2026-11-10'
+    reviewer: Codex · archived-evidence semantic review
+    source_sha256: 82cfc2d047d6bd6553876ac37ea850cbd9726e23e6519572d1818b57cb886fb2
+    theme: uncategorized
   title: Gemini Advanced features available in India
   type: change
-related_changes:
-- "[[Changes/Open WebUI/2024-06-10-rag-implementation-updated-the-rag-retrieval-augmented-generation-implementation|\U0001F4DD
-  RAG Implementation]]"
-- '[[Changes/Ollama/2024-06-15-2-context-window-changes-in-v0-1-45|2 Context Window
-  changes in v0.1.45]]'
-- '[[Changes/Aider/2024-06-17-2-context-window-changes-in-v0-38-0|2 Context Window
-  changes in v0.38.0]]'
 source_release: '[[Releases/Gemini/gemini-2024-06-18-2024-06-18-33742b91|gemini-2024-06-18-2024-06-18-33742b91]]'
 source_type: gemini_changelog
-theme: context-window
+theme: uncategorized
 title: Gemini Advanced features available in India
 type: change
 ---
@@ -84,7 +60,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # Gemini Advanced features available in India
 
-**Gemini** · 2024-06-18 · [[Themes/context-window|Context Window]] · Expansion · [Official source](https://gemini.google/us/release-notes/?hl=en) · from [[Releases/Gemini/gemini-2024-06-18-2024-06-18-33742b91|Gemini updates — 2024-06-18]]
+**Gemini** · 2024-06-18 · Other changes · Expansion · [Official source](https://gemini.google/us/release-notes/?hl=en) · from [[Releases/Gemini/gemini-2024-06-18-2024-06-18-33742b91|Gemini updates — 2024-06-18]]
+
+Theme classification reviewed: 2026-11-10 · Codex · archived-evidence semantic review. This is not a capability launch-date review.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -102,16 +80,11 @@ type: change
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Context Window
 
-- Earlier: 2024-06-17 · Aider · [[Changes/Aider/2024-06-17-2-context-window-changes-in-v0-38-0|2 Context Window changes in v0.38.0]]
-- Later: 2024-06-24 · Aider · [[Changes/Aider/2024-06-24-improved-error-info-for-token-limit-errors|Improved error info for token limit errors]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
-## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

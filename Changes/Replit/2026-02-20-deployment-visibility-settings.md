@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 0ce285941cac68923d869e523255a8711591583c97c6b485b57f6af3b1b2103f
+machine_hash: dfd53e1e00817c8345c0c26b6ecefa976d50e86e96da2a2d95430dcc1a8fee9d
 product: replit
 product_name: Replit
 record:
@@ -46,10 +46,10 @@ record:
   title: Deployment visibility settings
   type: change
 related_changes:
+- '[[Changes/Claude/2026-02-13-analytics-api-for-enterprise-plans|Analytics API for
+  Enterprise plans]]'
 - '[[Changes/Replit/2026-02-13-teams-and-enterprise|Teams and Enterprise]]'
 - '[[Changes/Replit/2026-02-13-user-group-level-budgets|User/group level budgets]]'
-- '[[Changes/Devin/2026-02-20-devin-review-for-github-enterprise-server|Devin Review
-  for GitHub Enterprise Server]]'
 source_release: '[[Releases/Replit/replit-2026-02-20-2026-02-20-4b4b553e|replit-2026-02-20-2026-02-20-4b4b553e]]'
 source_type: replit_changelog
 theme: enterprise-admin
@@ -61,6 +61,8 @@ type: change
 # Deployment visibility settings
 
 **Replit** · 2026-02-20 · [[Themes/enterprise-admin|Enterprise and Administration]] · Launch · [Official source](https://docs.replit.com/updates/2026/02/20/changelog) · from [[Releases/Replit/replit-2026-02-20-2026-02-20-4b4b553e|Replit updates — 2026-02-20]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -84,14 +86,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Enterprise and Administration
 
-- Earlier: 2026-02-20 · Devin · [[Changes/Devin/2026-02-20-devin-review-for-github-enterprise-server|Devin Review for GitHub Enterprise Server]]
+- Earlier: 2026-02-13 · Replit · [[Changes/Replit/2026-02-13-user-group-level-budgets|User/group level budgets]]
 - Later: 2026-02-23 · Lovable · [[Changes/Lovable/2026-02-23-admin-controls-for-app-connectors|Admin controls for app connectors]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
+- Earliest classified record in the tracked set (unreviewed): 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 81b21a58bbc6cb2831eb3c4bccc8b223bd984b62dc92b7e18d52708ecf2aad12
+machine_hash: 5d68b57045f9800d5a49ead62cb602bc0b706afe55177510a3009bbec4222144
 product: claude-code
 product_name: Claude Code
 record:
@@ -44,12 +44,12 @@ record:
   title: Improved a mod's `Image` to draw inside tmux with `allow-passthrough`…
   type: change
 related_changes:
-- '[[Changes/Qoder/2026-10-22-sidebar-customization-reorder-navigation-entries-move-them-between-sections-and|Sidebar
-  customization: Reorder navigation entries, move them between sections…]]'
-- '[[Changes/Raycast/2026-10-22-2-interface-experience-changes-in-raycast-windows-2-9|2
-  Interface Experience changes in Raycast windows 2.9]]'
 - '[[Changes/Raycast/2026-10-22-2-interface-experience-changes-in-raycast-macos-2-9|2
   Interface Experience changes in Raycast macos 2.9]]'
+- '[[Changes/Raycast/2026-10-22-this-update-brings-new-commands-useful-improvements-and-plenty-of-fixes-across-r|This
+  update brings new commands, useful improvements, and plenty of fixes across Raycast]]'
+- '[[Changes/Raycast/2026-10-22-this-update-brings-new-commands-useful-improvements-and-plenty-of-fixes-across-r-e70c05|This
+  update brings new commands, useful improvements, and plenty of fixes across Raycast]]'
 source_release: '[[Releases/Claude Code/claude-code-2026-10-23-v2-1-310-github-422315867-36b541d2|claude-code-2026-10-23-v2-1-310-github-422315867-36b541d2]]'
 source_type: github_releases
 theme: interface-experience
@@ -61,6 +61,8 @@ type: change
 # Improved a mod's `Image` to draw inside tmux with `allow-passthrough`…
 
 **Claude Code** · 2026-10-23 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://github.com/anthropics/claude-code/releases/tag/v2.1.310) · from [[Releases/Claude Code/claude-code-2026-10-23-v2-1-310-github-422315867-36b541d2|v2.1.310]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -84,14 +86,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Interface Experience
 
-- Earlier: 2026-10-22 · Raycast · [[Changes/Raycast/2026-10-22-2-interface-experience-changes-in-raycast-macos-2-9|2 Interface Experience changes in Raycast macos 2.9]]
+- Earlier: 2026-10-22 · Raycast · [[Changes/Raycast/2026-10-22-this-update-brings-new-commands-useful-improvements-and-plenty-of-fixes-across-r-e70c05|This update brings new commands, useful improvements, and plenty of fixes across Raycast]]
 - Later: 2026-10-23 · Codex CLI · [[Changes/Codex CLI/2026-10-23-9-interface-experience-changes-in-rust-v0-164-0|9 Interface Experience changes in rust-v0.164.0]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 6249fac19a1c7f1cc338b8c0184b76c60ec2c9e9d565cae62d16e585c04159d6
+machine_hash: 013c49bce39d8cb7bb27482823440fe494eb372b4a8455242e157c042da47137
 product: open-webui
 product_name: Open WebUI
 record:
@@ -68,6 +68,8 @@ type: change
 # 3 Model Support changes in v0.6.11
 
 **Open WebUI** · 2025-05-26 · [[Themes/model-support|Model Support]] · Digest · [Official source](https://github.com/open-webui/open-webui/releases/tag/v0.6.11) · from [[Releases/Open WebUI/open-webui-2025-05-26-v0-6-11-github-221095369-94c4d4cc|v0.6.11]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -105,13 +107,13 @@ Source: https://github.com/open-webui/open-webui/releases/tag/v0.6.11
 ## Nearby in Model Support
 
 - Earlier: 2025-05-23 · Replit · [[Changes/Replit/2025-05-23-sonnet-4-in-agent|Sonnet 4 in Agent]]
-- Later: 2025-05-27 · Dify · [[Changes/Dify/2025-05-27-3-model-support-changes-in-1-4-1|3 Model Support changes in 1.4.1]]
+- Later: 2025-05-28 · Cline · [[Changes/Cline/2025-05-28-2-model-support-changes-in-v3-17-6|2 Model Support changes in v3.17.6]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

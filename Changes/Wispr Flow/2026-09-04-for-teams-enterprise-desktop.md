@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 31ef2452f8b836d15c26c951b1f810ab398ef86a15d4f19cf65e327b8b91c850
+machine_hash: 4f16a99d77fb3b840762253407b5fe3a87102cd01a2393ad44757de61c1fe801
 product: wispr-flow
 product_name: Wispr Flow
 record:
@@ -69,6 +69,8 @@ type: change
 # For Teams & Enterprise (Desktop)
 
 **Wispr Flow** · 2026-09-04 · [[Themes/enterprise-admin|Enterprise and Administration]] · Launch · [Official source](https://wisprflow.ai/whats-new#september-4-2026) · from [[Releases/Wispr Flow/wispr-flow-2026-09-04-2026-09-04-ccf2eec3|Wispr Flow updates — 2026-09-04]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -84,7 +86,7 @@ type: change
 <!-- chronolog:begin region="context" -->
 ## Also in this release
 
-- [[Changes/Wispr Flow/2026-09-04-import-your-otter-transcripts-to-notetaker-desktop|Import Your Otter Transcripts to Notetaker (Desktop)]] · Mobile and Desktop
+- [[Changes/Wispr Flow/2026-09-04-import-your-otter-transcripts-to-notetaker-desktop|Import Your Otter Transcripts to Notetaker (Desktop)]] · Voice and Audio
 - [[Changes/Wispr Flow/2026-09-04-a-smoother-sign-in-handoff-android|A Smoother Sign-In Handoff (Android)]] · Account and Access
 - [[Changes/Wispr Flow/2026-09-04-quality-of-life-improvements-desktop|Quality-of-Life Improvements (Desktop)]] · Mobile and Desktop
 <!-- chronolog:end -->
@@ -99,7 +101,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
+- Earliest classified record in the tracked set (unreviewed): 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

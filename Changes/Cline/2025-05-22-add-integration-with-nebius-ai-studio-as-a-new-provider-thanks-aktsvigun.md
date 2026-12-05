@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 0099b5b67cd9a40ecf9f73cdd8ccd427e9d4cf5ab794cef9a687dfd92e38beb8
+machine_hash: 0cfdeca79fb7c7e33fdeaaac91f3317bb9dc8ac9ca781ba873c2777b1a4b7960
 product: cline
 product_name: Cline
 record:
@@ -43,8 +43,7 @@ record:
   title: Add integration with Nebius AI Studio as a new provider (Thanks @Aktsvigun!)
   type: change
 related_changes:
-- '[[Changes/Cline/2025-05-16-add-tailwind-css-intellisense-to-the-recommended-extensions-list|Add
-  Tailwind CSS IntelliSense to the recommended extensions list]]'
+- '[[Changes/Replit/2025-05-16-scim-for-enterprise-customers|SCIM for Enterprise customers]]'
 - '[[Changes/Open WebUI/2025-05-19-2-apps-and-integrations-changes-in-v0-6-10|2 Apps
   and Integrations changes in v0.6.10]]'
 - '[[Changes/Raycast/2025-05-21-4-apps-and-integrations-changes-in-raycast-macos-v1-1-99-0|4
@@ -60,6 +59,8 @@ type: change
 # Add integration with Nebius AI Studio as a new provider (Thanks @Aktsvigun!)
 
 **Cline** · 2025-05-22 · [[Themes/apps-integrations|Apps and Integrations]] · [Official source](https://github.com/cline/cline/releases/tag/v3.17.0) · from [[Releases/Cline/cline-2025-05-22-v3-17-0-github-220457349-75a64834|v3.17.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,7 +87,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

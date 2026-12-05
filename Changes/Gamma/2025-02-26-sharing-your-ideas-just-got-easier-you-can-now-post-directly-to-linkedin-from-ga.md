@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 5a886c76a23b4cab75a55f6c1e425a6b1ba071aba21696e38897b2467c282c40
+machine_hash: e083aecfd67b47c1afcba65a98608ec6e7bb2019d1f7e09694f3456934a98567
 product: gamma
 product_name: Gamma
 record:
@@ -73,6 +73,8 @@ type: change
 # Post directly to LinkedIn 🚀
 
 **Gamma** · 2025-02-26 · [[Themes/file-data|Files and Data]] · [Official source](https://ideas.gamma.app/changelog/post-directly-to-linkedin) · from [[Releases/Gamma/gamma-2025-02-26-67b7ad7b8ae64eb7517299cc-0bb3e4de|Post directly to LinkedIn 🚀]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -95,7 +97,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-in-document-export-there-s-a-field-where-the-user-can-add-the-number-of-seconds|Timecode offset]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-in-document-export-there-s-a-field-where-the-user-can-add-the-number-of-seconds|Timecode offset]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: launch
-machine_hash: e4ea98105cca031f1cbf90d1a02b94190ccf7e290565ef400a082f3d3e9c8c48
+machine_hash: 012458052091a2e838b932ff2c7869eb5959d36941c65803ed18e14e970eb423
 product: replit
 product_name: Replit
 record:
@@ -61,8 +61,8 @@ related_changes:
   Migrate agent.ts from Bun.file() to Filesystem module]]'
 - '[[Changes/Claude Code/2026-02-20-2-agent-mode-changes-in-v2-1-50|2 Agent Mode changes
   in v2.1.50]]'
-- '[[Changes/OpenCode/2026-02-20-core-remove-user-agent-header-assertion-from-llm-test-to-fix-failing-test|Core
-  Remove User-Agent header assertion from LLM test to fix failing test]]'
+- '[[Changes/Devin/2026-02-20-devin-review-for-github-enterprise-server|Devin Review
+  for GitHub Enterprise Server]]'
 source_release: '[[Releases/Replit/replit-2026-02-20-2026-02-20-4b4b553e|replit-2026-02-20-2026-02-20-4b4b553e]]'
 source_type: replit_changelog
 theme: agent-mode
@@ -74,6 +74,8 @@ type: change
 # Production deployment logs access
 
 **Replit** · 2026-02-20 · [[Themes/agent-mode|Agent Mode]] · Launch · [Official source](https://docs.replit.com/updates/2026/02/20/changelog) · from [[Releases/Replit/replit-2026-02-20-2026-02-20-4b4b553e|Replit updates — 2026-02-20]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -97,14 +99,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Agent Mode
 
-- Earlier: 2026-02-20 · OpenCode · [[Changes/OpenCode/2026-02-20-core-remove-user-agent-header-assertion-from-llm-test-to-fix-failing-test|Core Remove User-Agent header assertion from LLM test to fix failing test]]
+- Earlier: 2026-02-20 · Devin · [[Changes/Devin/2026-02-20-devin-review-for-github-enterprise-server|Devin Review for GitHub Enterprise Server]]
 - Later: 2026-02-23 · ElevenLabs · [[Changes/ElevenLabs/2026-02-23-elevenagents|ElevenAgents]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

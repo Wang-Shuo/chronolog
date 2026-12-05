@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: f673b7efc791f26693c11d8bc215509ed7152fe9fed082f7e7d88fe21f595d83
+machine_hash: 683e72030122da39be23cbad5e7e1064f3a3f93115053ea45f6c0a7431279ef1
 product: lm-studio
 product_name: LM Studio
 record:
@@ -60,6 +60,8 @@ type: change
 # Update dependencies to support macOS 26
 
 **LM Studio** · 2025-11-04 · [[Themes/mobile-desktop|Mobile and Desktop]] · [Official source](https://lmstudio.ai/changelog/lmstudio/lmstudio-v0.3.31) · from [[Releases/LM Studio/lm-studio-2025-11-04-0-3-31-e276ddb1|LM Studio 0.3.31]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -83,13 +85,13 @@ type: change
 ## Nearby in Mobile and Desktop
 
 - Earlier: 2025-11-04 · Gemini CLI · [[Changes/Gemini CLI/2025-11-04-2-mobile-and-desktop-changes-in-v0-12-0|2 Mobile and Desktop changes in v0.12.0]]
-- Later: 2025-11-05 · ElevenLabs · [[Changes/ElevenLabs/2025-11-05-android-sdk|Android SDK]]
+- Later: 2025-11-05 · Lovable · [[Changes/Lovable/2025-11-05-desktop-notifications|Desktop notifications]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

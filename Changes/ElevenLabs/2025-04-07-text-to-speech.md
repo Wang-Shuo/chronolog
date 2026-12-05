@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 160660348f48ca0f3239ec1adb5dc3a7b6da4304240674812fe5c10d5b0cacae
+machine_hash: 6e05d22f5840f768fb66697b1fb0946207f71bf193ea0ddee5850a6400367c00
 product: elevenlabs
 product_name: ElevenLabs
 record:
@@ -48,7 +48,8 @@ record:
   title: Text to speech
   type: change
 related_changes:
-- '[[Changes/Windsurf/2025-04-02-misc|Misc]]'
+- '[[Changes/Open WebUI/2025-04-01-2-apps-and-integrations-changes-in-v0-6-0|2 Apps
+  and Integrations changes in v0.6.0]]'
 - '[[Changes/Cline/2025-04-04-add-a-tab-for-configuring-local-mcp-servers|Add a tab
   for configuring local MCP Servers]]'
 - '[[Changes/Lovable/2025-04-04-upgraded-the-stripe-integration-https-docs-lovable-dev-integrations-stripe-md|Upgraded
@@ -64,6 +65,8 @@ type: change
 # Text to speech
 
 **ElevenLabs** · 2025-04-07 · [[Themes/apps-integrations|Apps and Integrations]] · Launch · [Official source](https://elevenlabs.io/docs/changelog/2025/4/7) · from [[Releases/ElevenLabs/elevenlabs-2025-04-07-2025-04-07-0e7ab415|ElevenLabs updates — 2025-04-07]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -97,7 +100,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

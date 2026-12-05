@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: f1cd68c9f29cfdb7122355b6d659c7deb3bac1b750349dcd68aefc0eebbe4068
+machine_hash: 84bd830a3240e14835139ec940078d3ac123c706b7600a462d2796c7fa1eb0c2
 product: notion
 product_name: Notion
 record:
@@ -74,6 +74,8 @@ type: change
 # 3 Interface Experience changes in Notion 2.8, now free for personal use 🤘
 
 **Notion** · 2020-05-19 · [[Themes/interface-experience|Interface Experience]] · Digest · [Official source](https://www.notion.com/releases/2020-05-19) · from [[Releases/Notion/notion-2020-05-19-https-www-notion-com-releases-2020-05-19-52004e7d|Notion 2.8, now free for personal use 🤘]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -108,7 +110,7 @@ Source: https://www.notion.com/releases/2020-05-19
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

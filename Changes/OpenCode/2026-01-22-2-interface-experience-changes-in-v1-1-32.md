@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 5d81a583c48eb87a60c34b73565fa2c637e7180a38101043ed3962f5ecbb1ef3
+machine_hash: 5b104e9f75fde02d4de24e41cb5a57fcbb61cc3fd688a007b151c8f97ce5aeae
 product: opencode
 product_name: OpenCode
 record:
@@ -42,10 +42,10 @@ record:
   title: 2 Interface Experience changes in v1.1.32
   type: change
 related_changes:
-- '[[Changes/AnythingLLM/2026-01-22-3-interface-experience-changes-in-v1-10-0|3 Interface
-  Experience changes in v1.10.0]]'
 - '[[Changes/Codex CLI/2026-01-22-improved-slash-command-selection-by-prioritizing-exact-and-prefix-matches-over-f|Improved
   slash-command selection by prioritizing exact and prefix matches over fuzzy…]]'
+- '[[Changes/Cursor/2026-01-22-windows-notifications-now-have-accept-reject-buttons-like-macos|Windows
+  notifications now have accept/reject buttons like MacOS]]'
 - '[[Changes/Cursor/2026-01-22-2-interface-experience-changes-in-2-4|2 Interface Experience
   changes in 2.4]]'
 source_release: '[[Releases/OpenCode/opencode-2026-01-22-v1-1-32-ecba0b0f|opencode-2026-01-22-v1-1-32-ecba0b0f]]'
@@ -59,6 +59,8 @@ type: change
 # 2 Interface Experience changes in v1.1.32
 
 **OpenCode** · 2026-01-22 · [[Themes/interface-experience|Interface Experience]] · Digest · [Official source](https://opencode.ai/changelog/v1.1.32) · from [[Releases/OpenCode/opencode-2026-01-22-v1-1-32-ecba0b0f|v1.1.32]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -94,7 +96,7 @@ Source: https://opencode.ai/changelog/v1.1.32
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: b0461e86a23ae8531f6453fb25a66ac6fa8942675e61d09714578ef2e4c3ad25
+machine_hash: a059f75337fa1321835595d9caea203812819994fd567c9043e0670e69cb0865
 product: notion
 product_name: Notion
 record:
@@ -73,6 +73,8 @@ type: change
 # Chat about anything
 
 **Notion** · 2024-09-25 · [[Themes/model-support|Model Support]] · Launch · [Official source](https://www.notion.com/releases/2024-09-25) · from [[Releases/Notion/notion-2024-09-25-https-www-notion-com-releases-2024-09-25-0d476962|Notion 2.45: Meet the new Notion AI]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -101,7 +103,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

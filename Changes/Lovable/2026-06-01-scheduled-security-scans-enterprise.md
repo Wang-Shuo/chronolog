@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: a27ea0c51f01302d10a446dcc56973ad82ef51b6f54b4f46c82efe68c4e3d47e
+machine_hash: 153c5c790e214d03ef46183028d7ba06b6a40ce1a52e5f557bc23221e0bd9b00
 product: lovable
 product_name: Lovable
 record:
@@ -49,9 +49,10 @@ record:
   title: Scheduled security scans (Enterprise)
   type: change
 related_changes:
+- '[[Changes/Codex CLI/2026-06-01-11-safety-and-privacy-changes-in-rust-v0-136-0|11
+  Safety and Privacy changes in rust-v0.136.0]]'
 - '[[Changes/Lovable/2026-06-01-automatic-fixes-for-basic-scan-findings|Automatic
   fixes for Basic scan findings]]'
-- '[[Changes/Lovable/2026-06-01-improvements-and-bug-fixes|Improvements and bug fixes]]'
 - '[[Changes/Lovable/2026-06-01-security-scan-profiles|Security scan profiles]]'
 source_release: '[[Releases/Lovable/lovable-2026-06-01-2026-06-01-63e7e167|lovable-2026-06-01-2026-06-01-63e7e167]]'
 source_type: lovable_changelog
@@ -64,6 +65,8 @@ type: change
 # Scheduled security scans (Enterprise)
 
 **Lovable** · 2026-06-01 · [[Themes/safety-privacy|Safety and Privacy]] · Launch · [Official source](https://docs.lovable.dev/changelog) · from [[Releases/Lovable/lovable-2026-06-01-2026-06-01-63e7e167|Lovable updates — 2026-06-01]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -79,7 +82,7 @@ type: change
 
 - [[Changes/Lovable/2026-06-01-app-connector-salesforce|App connector: Salesforce]] · Apps and Integrations
 - [[Changes/Lovable/2026-06-01-automatic-fixes-for-basic-scan-findings|Automatic fixes for Basic scan findings]] · Safety and Privacy
-- [[Changes/Lovable/2026-06-01-improvements-and-bug-fixes|Improvements and bug fixes]] · Safety and Privacy
+- [[Changes/Lovable/2026-06-01-improvements-and-bug-fixes|Improvements and bug fixes]] · Account and Access
 - [[Changes/Lovable/2026-06-01-security-scan-profiles|Security scan profiles]] · Safety and Privacy
 <!-- chronolog:end -->
 
@@ -93,7 +96,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

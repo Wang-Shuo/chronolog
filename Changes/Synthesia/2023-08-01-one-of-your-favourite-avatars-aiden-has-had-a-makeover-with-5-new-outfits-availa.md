@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: db40c014c2afa6e72daac427b69e2cf19c4e0eccac596529f6aea47ec274d69c
+machine_hash: 999f9ee8c257ee0630ecf16295ceb0f14e5c26056db45e404894f3e459ae5c82
 product: synthesia
 product_name: Synthesia
 record:
@@ -61,6 +61,8 @@ type: change
 # New outfits for Aiden
 
 **Synthesia** · 2023-08-01 · [[Themes/enterprise-admin|Enterprise and Administration]] · [Official source](https://www.synthesia.io/updates/new-outfits-for-aiden) · from [[Releases/Synthesia/synthesia-2023-08-01-https-www-synthesia-io-updates-new-outfits-for-aiden-3625b7d0|New outfits for Aiden]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -83,7 +85,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
+- Earliest classified record in the tracked set (unreviewed): 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

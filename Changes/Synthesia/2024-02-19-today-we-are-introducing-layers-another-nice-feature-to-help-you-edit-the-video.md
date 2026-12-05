@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 7ff4779c5391c56c8cae6a4933e2410359c208184f6e307c98359d5205c54085
+machine_hash: a76fee6f231caf5ef197f4698b4ab911e8cd2176efbc67dc241f37ca028fad66
 product: synthesia
 product_name: Synthesia
 record:
@@ -61,6 +61,8 @@ type: change
 # Layers: now easier to select and edit
 
 **Synthesia** · 2024-02-19 · [[Themes/multimodal|Multimodal Input]] · Launch · [Official source](https://www.synthesia.io/updates/layers-now-easier-to-select-and-edit) · from [[Releases/Synthesia/synthesia-2024-02-19-https-www-synthesia-io-updates-layers-now-easier-to-select-and-e-3dcab00f|Layers: now easier to select and edit]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -83,7 +85,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

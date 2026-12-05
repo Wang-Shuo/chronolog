@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 50041edf350e6a322bcd3cb758cdc0e350aff243de6a1d9058e5791ca2dfb4ce
+machine_hash: f0897989f70fa3ddcb2ff63acb371b0addcddb6f6e04dbbf11c2eee33d690bf3
 product: aider
 product_name: Aider
 record:
@@ -40,12 +40,19 @@ record:
   theme: mobile-desktop
   theme_matches: []
   theme_resolution: manual-semantic-rule-v1
+  theme_review:
+    rationale: The archived excerpt supports this product/theme scope.
+    reviewed_on: '2026-11-10'
+    reviewer: Codex · archived-evidence semantic review
+    source_sha256: 35a1b0a8bbc38593e4f91a0f7fcc89b5b604ba3c907d11bae792792e5fb95ed2
+    theme: mobile-desktop
   title: Improved environment variable setup messages on Windows
   type: change
 related_changes:
+- '[[Changes/Suno/2024-12-06-exciting-news-try-v4-for-free-when-you-download-the-mobile-app-now-available-on|Exciting
+  news!]]'
 - '[[Changes/Suno/2024-12-06-this-is-the-first-version-of-suno-for-android-we-wanted-to-get-it-into-your-hand|This
   is the first version of Suno for Android]]'
-- '[[Changes/Descript/2024-12-10-new-desktop-experience|New Desktop experience]]'
 - '[[Changes/OpenHands/2024-12-12-make-layout-responsive-for-mobile-devices-by-tofarr-in-https-github-com-all-hand|Make
   layout responsive for mobile devices]]'
 source_release: '[[Releases/Aider/aider-2024-12-26-v0-70-0-github-192422417-0fd50011|aider-2024-12-26-v0-70-0-github-192422417-0fd50011]]'
@@ -59,6 +66,8 @@ type: change
 # Improved environment variable setup messages on Windows
 
 **Aider** · 2024-12-26 · [[Themes/mobile-desktop|Mobile and Desktop]] · [Official source](https://github.com/Aider-AI/aider/releases/tag/v0.70.0) · from [[Releases/Aider/aider-2024-12-26-v0-70-0-github-192422417-0fd50011|Aider v0.70.0]]
+
+Theme classification reviewed: 2026-11-10 · Codex · archived-evidence semantic review. This is not a capability launch-date review.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -80,13 +89,13 @@ type: change
 ## Nearby in Mobile and Desktop
 
 - Earlier: 2024-12-12 · OpenHands · [[Changes/OpenHands/2024-12-12-make-layout-responsive-for-mobile-devices-by-tofarr-in-https-github-com-all-hand|Make layout responsive for mobile devices]]
-- Later: 2025-01-05 · Open WebUI · [[Changes/Open WebUI/2025-01-05-native-notifications-for-channel-messages-stay-informed-with-integrated-desktop|📣 Native Notifications for Channel Messages]]
+- Later: 2024-12-27 · Replit · [[Changes/Replit/2024-12-27-replit-teams-updates|Replit Teams updates]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

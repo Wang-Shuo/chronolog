@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: b8689dd4e3c134d963816c3f0d453ef43bfe7d3333100885e8be570a30f2f669
+machine_hash: 737e6eb3cb79ce7ea02ad38c033d57bcb6dda8f9947f0ced3833da00b93d460b
 product: cline
 product_name: Cline
 record:
@@ -49,12 +49,11 @@ record:
     Hub…
   type: change
 related_changes:
-- '[[Changes/Claude Code/2026-08-13-pasted-and-clipboard-images-are-read-without-blocking-the-event-loop|Pasted
-  and clipboard images are read without blocking the event loop]]'
 - '[[Changes/OpenHands/2026-08-13-chore-bump-sdk-deps-software-agent-sdk-1-42-1-automation-1-7-1-typescript-client|chore:
   bump SDK deps…]]'
 - '[[Changes/Suno/2026-08-13-automation-change-your-effect-parameters-over-time-to-breathe-life-into-your-fin|Automation:
   Change your effect parameters over time to breathe life into your final mix]]'
+- '[[Changes/Windsurf/2026-08-13-devin-desktop|Devin Desktop]]'
 source_release: '[[Releases/Cline/cline-2026-08-14-v4-1-10-github-370718211-daf3638f|cline-2026-08-14-v4-1-10-github-370718211-daf3638f]]'
 source_type: github_releases
 theme: automation-scheduling
@@ -67,6 +66,8 @@ type: change
 # Stop two Cline installations on different builds from shutting each other's Hub…
 
 **Cline** · 2026-08-14 · [[Themes/automation-scheduling|Automation and Scheduling]] · [Official source](https://github.com/cline/cline/releases/tag/v4.1.10) · from [[Releases/Cline/cline-2026-08-14-v4-1-10-github-370718211-daf3638f|v4.1.10]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,14 +88,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Automation and Scheduling
 
-- Earlier: 2026-08-13 · Suno · [[Changes/Suno/2026-08-13-automation-change-your-effect-parameters-over-time-to-breathe-life-into-your-fin|Automation: Change your effect parameters over time to breathe life into your final mix]]
+- Earlier: 2026-08-13 · Windsurf · [[Changes/Windsurf/2026-08-13-devin-desktop|Devin Desktop]]
 - Later: 2026-08-14 · Devin · [[Changes/Devin/2026-08-14-in-page-search-in-automations|In-Page Search in Automations]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-change-gain-with-volume-automation|Change gain, with volume automation]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-change-gain-with-volume-automation|Change gain, with volume automation]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

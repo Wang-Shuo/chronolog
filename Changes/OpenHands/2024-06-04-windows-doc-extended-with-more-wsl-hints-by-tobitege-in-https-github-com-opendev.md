@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: d62c53a68ce312c815ae7108268eb2f1feeb3286fb185ef64ecbb2431f74f8a0
+machine_hash: c48359dd79f2bd986f9737eba75ed6dceca30eee19b0bd7db967f2778ec4d59b
 product: openhands
 product_name: OpenHands
 record:
@@ -57,6 +57,8 @@ type: change
 # Windows doc extended with more WSL hints
 
 **OpenHands** · 2024-06-04 · [[Themes/developer-workflow|Developer Workflow]] · [Official source](https://github.com/OpenHands/OpenHands/releases/tag/0.6.1) · from [[Releases/OpenHands/openhands-2024-06-04-0-6-1-github-158811079-9345253b|0.6.1]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -85,7 +87,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
+- Earliest classified record in the tracked set (unreviewed): 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

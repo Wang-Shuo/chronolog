@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 62703345ca84ec11ee3c09366c452866835038535cec3abde5089a3337ab5509
+machine_hash: b334a2f16c3f3609f9f8a0310b35db133ef4a917d2cee1a697bb3ff8682cc4e5
 product: github-copilot-cli
 product_name: GitHub Copilot CLI
 record:
@@ -52,8 +52,8 @@ record:
   title: 4 Developer Workflow changes in v1.0.79
   type: change
 related_changes:
-- '[[Changes/Claude Code/2026-08-07-added-a-cancel-and-confirm-step-when-removing-an-unavailable-paste-changes-a-com|Added
-  a cancel-and-confirm step when removing an unavailable paste changes…]]'
+- '[[Changes/Claude Code/2026-08-07-changed-the-bash-tool-description-to-always-note-that-command-output-is-displaye|Changed
+  the Bash tool description to always note that command output is displayed…]]'
 - '[[Changes/Codex CLI/2026-08-07-15-developer-workflow-changes-in-rust-v0-147-0|15
   Developer Workflow changes in rust-v0.147.0]]'
 - '[[Changes/Cline/2026-08-09-include-files-that-were-untracked-when-a-snapshot-was-taken-in-checkpoint-diffs|Include
@@ -69,6 +69,8 @@ type: change
 # 4 Developer Workflow changes in v1.0.79
 
 **GitHub Copilot CLI** · 2026-08-10 · [[Themes/developer-workflow|Developer Workflow]] · Digest · [Official source](https://github.com/github/copilot-cli/releases/tag/v1.0.79) · from [[Releases/GitHub Copilot CLI/github-copilot-cli-2026-08-10-v1-0-79-github-368051224-d4fdfd9a|1.0.79]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -106,13 +108,13 @@ Source: https://github.com/github/copilot-cli/releases/tag/v1.0.79
 ## Nearby in Developer Workflow
 
 - Earlier: 2026-08-09 · Cline · [[Changes/Cline/2026-08-09-include-files-that-were-untracked-when-a-snapshot-was-taken-in-checkpoint-diffs|Include files that were untracked when a snapshot was taken in checkpoint diffs…]]
-- Later: 2026-08-11 · Gemini CLI · [[Changes/Gemini CLI/2026-08-11-4-developer-workflow-changes-in-v0-55-1|4 Developer Workflow changes in v0.55.1]]
+- Later: 2026-08-10 · Windsurf · [[Changes/Windsurf/2026-08-10-devin-desktop|Devin Desktop]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
+- Earliest classified record in the tracked set (unreviewed): 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

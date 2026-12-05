@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 892de67b211f394934f93ec5e4707d4dc40222c5aa2d030394347615fb1e0cf3
+machine_hash: 54186d5b7a445a9a5e79814c8835848854dfcb90de425c0bdbcc2dfd45ea01e1
 product: claude-code
 product_name: Claude Code
 record:
@@ -43,9 +43,10 @@ record:
     channels…
   type: change
 related_changes:
+- '[[Changes/Codex CLI/2026-01-25-3-apps-and-integrations-changes-in-rust-v0-90-0|3
+  Apps and Integrations changes in rust-v0.90.0]]'
 - '[[Changes/OpenCode/2026-01-25-2-apps-and-integrations-changes-in-v1-1-35|2 Apps
   and Integrations changes in v1.1.35]]'
-- '[[Changes/ElevenLabs/2026-01-26-sdk-releases|SDK Releases]]'
 - '[[Changes/GitHub Copilot CLI/2026-01-26-3-apps-and-integrations-changes-in-v0-0-395|3
   Apps and Integrations changes in v0.0.395]]'
 source_release: '[[Releases/Claude Code/claude-code-2026-01-27-v2-1-20-github-280123443-38431f59|claude-code-2026-01-27-v2-1-20-github-280123443-38431f59]]'
@@ -59,6 +60,8 @@ type: change
 # Changed the `/commit-push-pr` skill to automatically post PR URLs to Slack channels…
 
 **Claude Code** · 2026-01-27 · [[Themes/apps-integrations|Apps and Integrations]] · [Official source](https://github.com/anthropics/claude-code/releases/tag/v2.1.20) · from [[Releases/Claude Code/claude-code-2026-01-27-v2-1-20-github-280123443-38431f59|v2.1.20]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -88,7 +91,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 3318568d29fa22267113293d220eb31aadfcfd5a932902cf7871c57b84842709
+machine_hash: 630d29b5d346c7a7c7877b534c87b24429807098486a2a7dae0346d49736a9ae
 product: openhands
 product_name: OpenHands
 record:
@@ -56,6 +56,8 @@ type: change
 # docs(agents): add a repository map clarifying what belongs where
 
 **OpenHands** · 2026-08-17 · [[Themes/agent-mode|Agent Mode]] · [Official source](https://github.com/OpenHands/OpenHands/releases/tag/v1.14.0) · from [[Releases/OpenHands/openhands-2026-08-17-v1-14-0-github-371966965-402951e4|v1.14.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -77,13 +79,13 @@ type: change
 ## Nearby in Agent Mode
 
 - Earlier: 2026-08-17 · ElevenLabs · [[Changes/ElevenLabs/2026-08-17-elevenagents-fdc84e|ElevenAgents]]
-- Later: 2026-08-18 · Codex CLI · [[Changes/Codex CLI/2026-08-18-12-agent-mode-changes-in-rust-v0-148-0|12 Agent Mode changes in rust-v0.148.0]]
+- Later: 2026-08-18 · Kimi Code · [[Changes/Kimi Code/2026-08-18-2-agent-mode-changes-in-kimi-code-0-37-0|2 Agent Mode changes in Kimi Code 0.37.0]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

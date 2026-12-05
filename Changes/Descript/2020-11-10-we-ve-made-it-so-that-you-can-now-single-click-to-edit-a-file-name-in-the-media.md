@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 2f064fb2fc3fee733e032da63f6b0008a4004e4bf069329dc897151b5a39c0e7
+machine_hash: 3a791a5cb774003f57f87149fda25a5746a742fad27b20ac2dbd8015be9a45f2
 product: descript
 product_name: Descript
 record:
@@ -60,6 +60,8 @@ type: change
 # Single-click to edit filenames
 
 **Descript** · 2020-11-10 · [[Themes/editor-experience|Editor Experience]] · [Official source](https://feedback.descript.com/changelog/single-click-to-edit-filenames) · from [[Releases/Descript/descript-2020-11-10-5faad3594a44d16165c8a48f-86c0ced7|Single-click to edit filenames]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -82,7 +84,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

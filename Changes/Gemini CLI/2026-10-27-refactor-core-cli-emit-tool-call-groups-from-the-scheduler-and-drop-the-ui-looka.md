@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: af31a849315f91492222ab92a2936a8e71ab02f3f755653c17f07d926792a2ea
+machine_hash: 413a3bd32d3d42daf01fa3f15a8c084d12c540c90ac6e1aa586cda36d718c1b8
 product: gemini-cli
 product_name: Gemini CLI
 record:
@@ -61,6 +61,8 @@ type: change
 # refactor(core,cli): emit tool call groups from the scheduler and drop the UI lookahead
 
 **Gemini CLI** · 2026-10-27 · [[Themes/automation-scheduling|Automation and Scheduling]] · [Official source](https://github.com/google-gemini/gemini-cli/releases/tag/v0.66.0) · from [[Releases/Gemini CLI/gemini-cli-2026-10-27-v0-66-0-github-425948678-1df8e1c2|Release v0.66.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,7 +89,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-change-gain-with-volume-automation|Change gain, with volume automation]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-change-gain-with-volume-automation|Change gain, with volume automation]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

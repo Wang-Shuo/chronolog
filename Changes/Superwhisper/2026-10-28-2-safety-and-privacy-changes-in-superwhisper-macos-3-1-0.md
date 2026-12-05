@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: f19e24db783848af97d5e562f47ef1a2aaee84b490179b1316221fb707fc700f
+machine_hash: 355125a8f5a4683c42d694bf43e19d70dcd7d8215ea8fad43858fd25e5664f16
 product: superwhisper
 product_name: Superwhisper
 record:
@@ -59,6 +59,8 @@ type: change
 # 2 Safety and Privacy changes in Superwhisper macOS 3.1.0
 
 **Superwhisper** · 2026-10-28 · [[Themes/safety-privacy|Safety and Privacy]] · Digest · [Official source](https://superwhisper.com/changelog?platform=macos) · from [[Releases/Superwhisper/superwhisper-2026-10-28-macos-3-1-0-4b2a6727|Superwhisper macOS 3.1.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -74,7 +76,7 @@ Source: https://superwhisper.com/changelog?platform=macos
 <!-- chronolog:begin region="context" -->
 ## Also in this release
 
-- [[Changes/Superwhisper/2026-10-28-muffle-now-works-alongside-finetune-and-soundsource-and-steps-aside-for-backgrou|Muffle now works alongside FineTune and SoundSource, and steps aside for Background Music]] · Music Generation
+- [[Changes/Superwhisper/2026-10-28-muffle-now-works-alongside-finetune-and-soundsource-and-steps-aside-for-backgrou|Muffle now works alongside FineTune and SoundSource, and steps aside for Background Music]] · Apps and Integrations
 - [[Changes/Superwhisper/2026-10-28-updated-app-icon-style-to-match-macos-dark-mode|Updated app icon style to match macOS dark mode]] · Mobile and Desktop
 - [[Changes/Superwhisper/2026-10-28-modes-tab-renamed-to-transcribe|Modes tab renamed to Transcribe]] · Editor Experience
 - [[Changes/Superwhisper/2026-10-28-4-other-changes-in-superwhisper-macos-3-1-0|4 other changes in Superwhisper macOS 3.1.0]] · Other changes
@@ -90,7 +92,7 @@ Source: https://superwhisper.com/changelog?platform=macos
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

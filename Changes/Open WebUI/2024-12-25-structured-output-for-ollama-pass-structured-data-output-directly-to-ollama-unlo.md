@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 53dcccbd0f0da58f51f4461b5b642b35269ec1bf4a8b05129e6dd09eafaac36d
+machine_hash: 558475d7f75b93e936de7c3fb6e9b73cfd72fe4aaba734771591fe0d03066062
 product: open-webui
 product_name: Open WebUI
 record:
@@ -63,6 +63,8 @@ type: change
 # **✅ Structured Output for Ollama**
 
 **Open WebUI** · 2024-12-25 · [[Themes/automation-scheduling|Automation and Scheduling]] · [Official source](https://github.com/open-webui/open-webui/releases/tag/v0.5.0) · from [[Releases/Open WebUI/open-webui-2024-12-25-v0-5-0-github-192314599-7712f16c|v0.5.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -82,7 +84,7 @@ type: change
 - [[Changes/Open WebUI/2024-12-25-notification-webhook-integration-get-alerts-via-webhooks-even-when-your-tab-is-c|🌐 Notification Webhook Integration]] · Apps and Integrations
 - [[Changes/Open WebUI/2024-12-25-true-asynchronous-chat-support-create-chats-navigate-away-and-return-anytime-wit|💬 True Asynchronous Chat Support]] · Agent Mode
 - [[Changes/Open WebUI/2024-12-25-2-reliability-and-performance-changes-in-v0-5-0|2 Reliability and Performance changes in v0.5.0]] · Reliability and Performance
-- [[Changes/Open WebUI/2024-12-25-quick-screen-capture-button-effortlessly-capture-your-screen-with-a-single-click|📸 Quick Screen Capture Button]] · Interface Experience
+- [[Changes/Open WebUI/2024-12-25-quick-screen-capture-button-effortlessly-capture-your-screen-with-a-single-click|📸 Quick Screen Capture Button]] · Multimodal Input
 - [[Changes/Open WebUI/2024-12-25-oauth-management-for-user-groups-enable-group-level-management-via-oauth-integra|🛠️ OAuth Management for User Groups]] · Account and Access
 - [[Changes/Open WebUI/2024-12-25-9-other-changes-in-v0-5-0|9 other changes in v0.5.0]] · Other changes
 <!-- chronolog:end -->
@@ -97,7 +99,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-change-gain-with-volume-automation|Change gain, with volume automation]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-change-gain-with-volume-automation|Change gain, with volume automation]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

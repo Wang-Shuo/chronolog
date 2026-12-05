@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 6603895df77a733464fccfb45d06d689858ef0ed4c8d40c9110e4af9dc3111f2
+machine_hash: 3372d361b76b9033796f05c3a11c2eede1f5ec5ab46f8442a859844255b4e741
 product: google-antigravity
 product_name: Google Antigravity
 record:
@@ -65,6 +65,8 @@ type: change
 # Permission prompts for commands that run a program from an installed plugin now show…
 
 **Google Antigravity** · 2026-10-12 · [[Themes/safety-privacy|Safety and Privacy]] · [Official source](https://antigravity.google/releases?tab=hub&version=2.23.0) · from [[Releases/Google Antigravity/google-antigravity-2026-10-12-rel-hub-2-23-0-8df7d9dc|HUB v2.23.0 — Permissions picker, full-screen media viewer, and .zip attachments]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -98,7 +100,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

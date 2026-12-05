@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 181530197e313b2fb6ab34064b292f4012d067512577550947425bebfe6bc7fa
+machine_hash: 4e4e12bebc19a975cd1f55e3f7717593fe3c04c4f71918e808760b18cc5892bb
 product: lm-studio
 product_name: LM Studio
 record:
@@ -63,6 +63,8 @@ type: change
 # Coexistence with Bionic
 
 **LM Studio** · 2026-10-13 · [[Themes/model-support|Model Support]] · [Official source](https://lmstudio.ai/changelog/lmstudio/lmstudio-v0.4.26) · from [[Releases/LM Studio/lm-studio-2026-10-13-0-4-26-aefead53|LM Studio 0.4.26]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -88,7 +90,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

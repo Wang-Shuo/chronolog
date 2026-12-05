@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: b165057fbe9de0946706078c45e6afd80b01797def7519d8342b7a13c8cce46b
+machine_hash: b00caceaf8492c67307af17aa0a757f7890921120952f4441ad39d8ec465ff8e
 product: notion
 product_name: Notion
 record:
@@ -47,10 +47,10 @@ record:
   title: "Log out of Notion from all your devices, remotely \U0001F4E1"
   type: change
 related_changes:
-- '[[Changes/Descript/2020-09-08-we-ve-recently-updated-our-drive-switching-view-in-the-left-hand-sidebar-of-the|Re-designed
-  Drive Switcher View]]'
-- '[[Changes/Raycast/2020-09-08-2-interface-experience-changes-in-raycast-macos-v1-0-26-3|2
-  Interface Experience changes in Raycast macos-v1 0.26.3]]'
+- '[[Changes/Raycast/2020-09-16-added-escape-as-a-quick-way-to-get-to-the-root-search-from-everywhere|Added
+  ⌘ Escape as a quick way to get to the root search from everywhere]]'
+- '[[Changes/Raycast/2020-09-22-root-search-added-support-for-more-partial-search-terms-including-the-package-na|Root
+  Search: Added support for more partial search terms including the package name…]]'
 - '[[Changes/Raycast/2020-09-22-jira-added-support-for-new-date-picker-and-date-time-picker-fields-when-creating|Jira:
   Added support for new date picker and date-time picker fields when creating issues]]'
 source_release: '[[Releases/Notion/notion-2020-09-29-https-www-notion-com-releases-2020-09-29-aa9896a3|notion-2020-09-29-https-www-notion-com-releases-2020-09-29-aa9896a3]]'
@@ -64,6 +64,8 @@ type: change
 # Log out of Notion from all your devices, remotely 📡
 
 **Notion** · 2020-09-29 · [[Themes/interface-experience|Interface Experience]] · Launch · [Official source](https://www.notion.com/releases/2020-09-29) · from [[Releases/Notion/notion-2020-09-29-https-www-notion-com-releases-2020-09-29-aa9896a3|September 29, 2020]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -89,7 +91,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

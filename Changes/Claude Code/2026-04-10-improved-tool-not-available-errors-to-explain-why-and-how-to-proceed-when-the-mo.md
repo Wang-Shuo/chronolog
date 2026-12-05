@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 9bf6f031cd579fa0dafa2bcf1347e1ca9317bb3c0cd89e1adbd033446cb53451
+machine_hash: 9a4b01e0c66dd8bb389f3ac97318e8cf436187313de260408300cd32d9f9b530
 product: claude-code
 product_name: Claude Code
 record:
@@ -57,10 +57,10 @@ record:
     the model…
   type: change
 related_changes:
+- '[[Changes/OpenCode/2026-04-06-core-fix-output-token-totals-when-reasoning-tokens-are-reported-separately|Core
+  Fix output token totals when reasoning tokens are reported separately]]'
 - '[[Changes/Claude Code/2026-04-08-improved-context-low-warning-to-show-as-a-transient-footer-notification-instead|Improved
   context-low warning to show as a transient footer notification instead…]]'
-- '[[Changes/Gemini CLI/2026-04-08-5-context-window-changes-in-v0-37-0|5 Context Window
-  changes in v0.37.0]]'
 - '[[Changes/Claude Code/2026-04-09-added-exclude-dynamic-system-prompt-sections-flag-to-print-mode-for-improved-cro|Added
   --exclude-dynamic-system-prompt-sections flag to print mode for improved…]]'
 source_release: '[[Releases/Claude Code/claude-code-2026-04-10-v2-1-101-github-307692858-ffcdf642|claude-code-2026-04-10-v2-1-101-github-307692858-ffcdf642]]'
@@ -75,6 +75,8 @@ type: change
 # Improved tool-not-available errors to explain why and how to proceed when the model…
 
 **Claude Code** · 2026-04-10 · [[Themes/context-window|Context Window]] · [Official source](https://github.com/anthropics/claude-code/releases/tag/v2.1.101) · from [[Releases/Claude Code/claude-code-2026-04-10-v2-1-101-github-307692858-ffcdf642|v2.1.101]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -106,7 +108,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

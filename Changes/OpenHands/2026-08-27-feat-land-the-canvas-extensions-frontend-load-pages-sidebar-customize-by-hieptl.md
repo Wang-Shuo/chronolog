@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 63ce12c3de4df7d948967cc4536f98143d951b0f89e72347f9538a63a2316f74
+machine_hash: 93ab92e7a259f045510584179f2fcd0b22433fe13b837f468de77733a242ff6d
 product: openhands
 product_name: OpenHands
 record:
@@ -69,6 +69,8 @@ type: change
 # feat: land the Canvas Extensions frontend (load pages, sidebar, customize)
 
 **OpenHands** · 2026-08-27 · [[Themes/apps-integrations|Apps and Integrations]] · [Official source](https://github.com/OpenHands/OpenHands/releases/tag/v1.16.0) · from [[Releases/OpenHands/openhands-2026-08-27-v1-16-0-github-378032404-772fe69a|v1.16.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -99,7 +101,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

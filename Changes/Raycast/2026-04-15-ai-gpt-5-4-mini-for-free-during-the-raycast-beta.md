@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 444c3255a2e3a258adf0604bf85272f76a85f0e00a6c32fbd390ef437b608d16
+machine_hash: 22510a6a47c6cf02184a018cf3d0643fc63905666a884be8dea8450662a25b7c
 product: raycast
 product_name: Raycast
 record:
@@ -59,6 +59,8 @@ type: change
 # AI : GPT-5.4 Mini for free during the Raycast Beta
 
 **Raycast** · 2026-04-15 · [[Themes/model-support|Model Support]] · [Official source](https://www.raycast.com/changelog/macos/0-54) · from [[Releases/Raycast/raycast-2026-04-15-macos-0-54-68b8d5f4|Raycast macos 0.54]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -85,7 +87,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 403d569006624d9aa729de3b2112ce2a6bc042b39aeeb990544ba02490b36497
+machine_hash: 279c389c32cb81e562d23f363f023d12aa065519fd3c0ecb42fd9397ed964dbb
 product: lovable
 product_name: Lovable
 record:
@@ -52,9 +52,9 @@ record:
   title: Find, buy, and connect a domain from chat
   type: change
 related_changes:
-- '[[Changes/GitHub Copilot CLI/2026-08-27-2-enterprise-and-administration-changes-in-v1-0-81|2
-  Enterprise and Administration changes in v1.0.81]]'
 - '[[Changes/Krea/2026-08-27-workspace-usage-api|Workspace usage API]]'
+- '[[Changes/Devin/2026-08-28-new-org-permission-manage-personal-automations|New Org
+  Permission: Manage Personal Automations]]'
 - '[[Changes/Wispr Flow/2026-08-28-for-teams-enterprise-desktop|For Teams & Enterprise:
   (Desktop)]]'
 source_release: '[[Releases/Lovable/lovable-2026-09-01-2026-09-01-13cb07e2|lovable-2026-09-01-2026-09-01-13cb07e2]]'
@@ -68,6 +68,8 @@ type: change
 # Find, buy, and connect a domain from chat
 
 **Lovable** · 2026-09-01 · [[Themes/enterprise-admin|Enterprise and Administration]] · Launch · [Official source](https://docs.lovable.dev/changelog) · from [[Releases/Lovable/lovable-2026-09-01-2026-09-01-13cb07e2|Lovable updates — 2026-09-01]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -94,7 +96,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
+- Earliest classified record in the tracked set (unreviewed): 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

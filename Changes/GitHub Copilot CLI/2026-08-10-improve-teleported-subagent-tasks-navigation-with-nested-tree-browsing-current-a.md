@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 9efa7ca4b0b49b8c7e67cd1638c3e502f5030301ad3faa8731a8fa0f6075565d
+machine_hash: f2b5a7521841ad1e7f18f24d95dfc57a7982c5114c8ed8d190aa5d475c8b9b39
 product: github-copilot-cli
 product_name: GitHub Copilot CLI
 record:
@@ -75,6 +75,8 @@ type: change
 # Improve teleported subagent /tasks navigation with nested tree browsing, current/all…
 
 **GitHub Copilot CLI** · 2026-08-10 · [[Themes/search-browsing|Search and Browsing]] · [Official source](https://github.com/github/copilot-cli/releases/tag/v1.0.79) · from [[Releases/GitHub Copilot CLI/github-copilot-cli-2026-08-10-v1-0-79-github-368051224-d4fdfd9a|1.0.79]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -104,13 +106,13 @@ type: change
 ## Nearby in Search and Browsing
 
 - Earlier: 2026-08-07 · Codex CLI · [[Changes/Codex CLI/2026-08-07-3-search-and-browsing-changes-in-rust-v0-147-0|3 Search and Browsing changes in rust-v0.147.0]]
-- Later: 2026-08-13 · AnythingLLM · [[Changes/AnythingLLM/2026-08-13-feat-agents-add-you-com-as-web-search-provider-by-souravrajvi0-in-https-github-c|feat(agents): add You.com as web search provider]]
+- Later: 2026-08-11 · Microsoft 365 Copilot · [[Changes/Microsoft 365 Copilot/2026-08-11-sharepoint-authoritative-sites-windows-web-microsoft-365-sharepoint|SharePoint: Authoritative Sites Windows, Web (Microsoft 365 SharePoint)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-05-28 · Descript · [[Changes/Descript/2020-05-28-added-ability-to-batch-delete-ignore-search-results|Added ability to batch delete/ignore search results]]
+- Earliest classified record in the tracked set (unreviewed): 2020-05-28 · Descript · [[Changes/Descript/2020-05-28-added-ability-to-batch-delete-ignore-search-results|Added ability to batch delete/ignore search results]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

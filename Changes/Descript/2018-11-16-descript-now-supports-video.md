@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: f811a75c59de5df5f2af7e47ac12cd62b5179753b1a41e92d7e7a5494a915474
+machine_hash: 8de63131daae8352c6dd60a61728b1187c342b7b22eb4776af6cd13889db4f97
 product: descript
 product_name: Descript
 record:
@@ -51,6 +51,8 @@ type: change
 # Video Playback
 
 **Descript** · 2018-11-16 · [[Themes/multimodal|Multimodal Input]] · [Official source](https://feedback.descript.com/changelog/video-playback) · from [[Releases/Descript/descript-2018-11-16-5d2803b310d49551660723e3-2823939b|Video Playback]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -72,7 +74,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry among the 45 tracked products.
+- Earliest classified record among the 45 tracked products (unreviewed; not a capability launch date).
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

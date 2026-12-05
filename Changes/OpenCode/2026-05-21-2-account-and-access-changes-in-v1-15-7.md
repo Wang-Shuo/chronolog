@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 79818fe14a34324ccaaef3b6185833f03dbfa88ebd6e5224b3c014f57c4ed6ba
+machine_hash: 5758b4b84b6934e19de4dfb7daa613cc9e2c44831732c1335bf94b59876e1d29
 product: opencode
 product_name: OpenCode
 record:
@@ -61,6 +61,8 @@ type: change
 # 2 Account and Access changes in v1.15.7
 
 **OpenCode** · 2026-05-21 · [[Themes/account-access|Account and Access]] · Digest · [Official source](https://opencode.ai/changelog/v1.15.7) · from [[Releases/OpenCode/opencode-2026-05-21-v1-15-7-c97f7bbf|v1.15.7]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -95,7 +97,7 @@ Source: https://opencode.ai/changelog/v1.15.7
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

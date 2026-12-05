@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 3b1af3228b12b7e5c6b2cb79d772e38847b36f3e70b3ee741a9b7247e47d6be4
+machine_hash: 70ec56d849b031dad104ab3c3546be2ff5344a3a5c99571920da29fe8afe2494
 product: anythingllm
 product_name: AnythingLLM
 record:
@@ -64,6 +64,8 @@ type: change
 # 3 Voice and Audio changes in v1.0.0
 
 **AnythingLLM** · 2024-07-26 · [[Themes/voice|Voice and Audio]] · Digest · [Official source](https://github.com/Mintplex-Labs/anything-llm/releases/tag/v1.0.0) · from [[Releases/AnythingLLM/anythingllm-2024-07-26-v1-0-0-github-167428396-523db21a|AnythingLLM v1.0.0 🎉]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -108,7 +110,7 @@ Source: https://github.com/Mintplex-Labs/anything-llm/releases/tag/v1.0.0
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

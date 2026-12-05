@@ -1,22 +1,13 @@
 ---
 card_id: codex-cli-2025-09-03-45a61b
 date: '2025-09-03'
-description: 'Codex CLI · 2025-09-03 · Agent Mode: [#3089] Docs: update link to https://agents.md/'
-diffusion:
-  first_in_tracked: '[[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents,
-    new docs]]'
-  inference: No adoption, equivalence, or causation claim.
-  lag_days: 790
-  relation: same-theme-chronology
-  role: later-observed
-  scope: tracked-products-only
-  theme: agent-mode
-  tracked_products_count: 45
+description: 'Codex CLI · 2025-09-03 · Other changes: [#3089] Docs: update link to
+  https://agents.md/'
 evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: c668b83191e6bc7d82126ad72a24fc8197d9504e1e683becd309471fc29f76d1
+machine_hash: 1c4bc60ee86aa8be02c2afcbb23c4ec7f8f3b9cc91863c7ed9d6ec7e52835096
 product: codex-cli
 product_name: Codex CLI
 record:
@@ -35,17 +26,14 @@ record:
   slug: 3089-docs-update-link-to-https-agents-md
   source_release: codex-cli-2025-09-03-rust-v0-29-0-github-244361437-fe9adbc1
   source_type: github_releases
-  theme: agent-mode
+  theme: uncategorized
+  theme_resolution: semantic-boundary-review-v1
+  theme_review_reason: semantic boundary requires source-context review
   title: '[#3089] Docs: update link to https://agents.md/'
   type: change
-related_changes:
-- '[[Changes/ElevenLabs/2025-09-01-agents-platform|Agents Platform]]'
-- '[[Changes/ElevenLabs/2025-09-01-agents-platform-e79cb5|Agents Platform]]'
-- '[[Changes/Codex CLI/2025-09-02-4-agent-mode-changes-in-rust-v0-28-0|4 Agent Mode
-  changes in rust-v0.28.0]]'
 source_release: '[[Releases/Codex CLI/codex-cli-2025-09-03-rust-v0-29-0-github-244361437-fe9adbc1|codex-cli-2025-09-03-rust-v0-29-0-github-244361437-fe9adbc1]]'
 source_type: github_releases
-theme: agent-mode
+theme: uncategorized
 title: '♯3089 Docs: update link to (source link)'
 type: change
 ---
@@ -53,7 +41,7 @@ type: change
 <!-- chronolog:begin region="header" -->
 # [#3089] Docs: update link to https://agents.md/
 
-**Codex CLI** · 2025-09-03 · [[Themes/agent-mode|Agent Mode]] · [Official source](https://github.com/openai/codex/releases/tag/rust-v0.29.0) · from [[Releases/Codex CLI/codex-cli-2025-09-03-rust-v0-29-0-github-244361437-fe9adbc1|0.29.0]]
+**Codex CLI** · 2025-09-03 · Other changes · [Official source](https://github.com/openai/codex/releases/tag/rust-v0.29.0) · from [[Releases/Codex CLI/codex-cli-2025-09-03-rust-v0-29-0-github-244361437-fe9adbc1|0.29.0]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -72,16 +60,11 @@ type: change
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Agent Mode
 
-- Earlier: 2025-09-02 · Codex CLI · [[Changes/Codex CLI/2025-09-02-4-agent-mode-changes-in-rust-v0-28-0|4 Agent Mode changes in rust-v0.28.0]]
-- Later: 2025-09-04 · Gemini CLI · [[Changes/Gemini CLI/2025-09-04-feat-subagent-enable-incremental-output-streaming-by-allenhutchison-in-https-git|feat(subagent): Enable incremental output streaming]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
-## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

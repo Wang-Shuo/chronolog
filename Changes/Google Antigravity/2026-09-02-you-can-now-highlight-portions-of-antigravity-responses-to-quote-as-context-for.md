@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: c7b34ad9f8a7db4e37f7195cf7fa2d7fa281ba959a39f5b7fdc018c31f71f51a
+machine_hash: 3db63ef0a3e2eb4b1bb37d83533089b315590d5d3adb40454b1e86b14c79168b
 product: google-antigravity
 product_name: Google Antigravity
 record:
@@ -62,6 +62,8 @@ type: change
 # Highlight portions of Antigravity responses to quote as context for follow-up prompts
 
 **Google Antigravity** · 2026-09-02 · [[Themes/context-window|Context Window]] · [Official source](https://antigravity.google/releases?tab=hub&version=2.12.0) · from [[Releases/Google Antigravity/google-antigravity-2026-09-02-rel-hub-2-12-0-738d6e80|HUB v2.12.0 — Quoting, /boost, and improved Settings]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -93,7 +95,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

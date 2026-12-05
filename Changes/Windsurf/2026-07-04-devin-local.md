@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: launch
-machine_hash: 2f14b432d9aeede8ee4ee8e5ad54840fecc8eba4407a3189e0b9d80a61fe81e8
+machine_hash: 70083e59bde1f8c4fa2717110f643cab9efb7db399e1ca80f6f9290fdfedea13
 product: windsurf
 product_name: Windsurf
 record:
@@ -69,6 +69,8 @@ type: change
 # Devin Local
 
 **Windsurf** · 2026-07-04 · [[Themes/editor-experience|Editor Experience]] · Launch · [Official source](https://docs.devin.ai/desktop/changelog#v3-4-22) · from [[Releases/Windsurf/windsurf-2026-07-04-v3-4-22-cbfcfc79|v3.4.22]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -88,7 +90,7 @@ type: change
 <!-- chronolog:begin region="context" -->
 ## Also in this release
 
-- [[Changes/Windsurf/2026-07-04-devin-desktop|Devin Desktop]] · Mobile and Desktop
+- [[Changes/Windsurf/2026-07-04-devin-desktop|Devin Desktop]] · Agent Mode
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
@@ -101,7 +103,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

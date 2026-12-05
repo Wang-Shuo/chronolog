@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 3196e8800f46c66980d3a1f29ddc8dadecb5d76cd1043aad59f06b8c0c863f5d
+machine_hash: 2dcdf9557f1dc568d6fe3b70d55920eb954b1b92924201ae8e0c0ec1fc682e4f
 product: notion
 product_name: Notion
 record:
@@ -43,6 +43,12 @@ record:
   source_release: notion-2020-01-14-https-www-notion-com-releases-2020-01-14-e42cbd41
   source_type: notion_changelog
   theme: collaboration
+  theme_review:
+    rationale: The archived excerpt supports this product/theme scope.
+    reviewed_on: '2026-11-10'
+    reviewer: Codex · archived-evidence semantic review
+    source_sha256: 687a3ab1240b83a54270d7f704aef5bad8171bab9d0f5072979dfed1f11d48d5
+    theme: collaboration
   title: Added new warning messages for actions that might impact your whole team
   type: change
 related_changes:
@@ -63,6 +69,8 @@ type: change
 # Added new warning messages for actions that might impact your whole team
 
 **Notion** · 2020-01-14 · [[Themes/collaboration|Collaboration]] · [Official source](https://www.notion.com/releases/2020-01-14) · from [[Releases/Notion/notion-2020-01-14-https-www-notion-com-releases-2020-01-14-e42cbd41|Notion 2.7 🎊]]
+
+Theme classification reviewed: 2026-11-10 · Codex · archived-evidence semantic review. This is not a capability launch-date review.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -92,7 +100,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
+- Earliest classified record in the tracked set (unreviewed): 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

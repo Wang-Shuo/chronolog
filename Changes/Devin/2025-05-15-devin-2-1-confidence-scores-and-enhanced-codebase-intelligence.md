@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 00ccc986b21b015d66e4078c0e888f633cf63237ee759e5c055a0957edc84b2e
+machine_hash: 17542ce89139f6ecfd0578b52976d6b66d84340578142f2ee3284b0c4010f1f4
 product: devin
 product_name: Devin
 record:
@@ -61,6 +61,8 @@ type: change
 # **Devin 2.1**: Confidence Scores 🟢 🟡 🔴 and enhanced codebase intelligence
 
 **Devin** · 2025-05-15 · [[Themes/editor-experience|Editor Experience]] · [Official source](https://docs.devin.ai/release-notes/2025) · from [[Releases/Devin/devin-2025-05-15-2025-05-15-7bde1a7e|Devin updates — 2025-05-15]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,7 +89,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: fd74bbedb9419e565271692eb560b5452e0a3cca72eb0814a22aa8197c005632
+machine_hash: a23844327a7d3cdbd25094f729ba0095aae0bf552ac9219db387aa0642a58c1b
 product: openhands
 product_name: OpenHands
 record:
@@ -66,6 +66,8 @@ type: change
 # Introduced optional vi-style keybindings for confirmation prompts navigating menus…
 
 **OpenHands** · 2025-06-24 · [[Themes/developer-workflow|Developer Workflow]] · [Official source](https://github.com/OpenHands/OpenHands/releases/tag/0.46.0) · from [[Releases/OpenHands/openhands-2025-06-24-0-46-0-github-227487806-26e67ef7|0.46.0 - 2025-06-24]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -92,7 +94,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
+- Earliest classified record in the tracked set (unreviewed): 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

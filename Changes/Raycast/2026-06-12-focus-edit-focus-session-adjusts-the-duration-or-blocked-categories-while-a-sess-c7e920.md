@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: ef408bfeb5c37db9f7493667b70895e9da0d14df280e7fef461b07f8de765b9e
+machine_hash: f9ff1f3e1c5a4946d07d1f49c43903bcef1c8ed50e5afed88809268c9cb3ae27
 product: raycast
 product_name: Raycast
 record:
@@ -62,6 +62,8 @@ type: change
 # Focus: Edit Focus Session adjusts the duration or blocked categories while a session…
 
 **Raycast** · 2026-06-12 · [[Themes/editor-experience|Editor Experience]] · [Official source](https://www.raycast.com/changelog/macos/0-64) · from [[Releases/Raycast/raycast-2026-06-12-macos-0-64-6923fe2e|Raycast macos 0.64]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -94,7 +96,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

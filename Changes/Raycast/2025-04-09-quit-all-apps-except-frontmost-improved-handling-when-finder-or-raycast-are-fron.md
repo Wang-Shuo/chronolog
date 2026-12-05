@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: d7dae6ec6c79c21509d982942839c7040d50069a1cf791ef29924fe895d99e71
+machine_hash: 1166fa12a61c905e5a4714973e12118ac3c721fe7074a93334b8589a0d3742fd
 product: raycast
 product_name: Raycast
 record:
@@ -59,6 +59,8 @@ type: change
 # Quit All Apps Except Frontmost
 
 **Raycast** · 2025-04-09 · [[Themes/apps-integrations|Apps and Integrations]] · [Official source](https://www.raycast.com/changelog/macos-v1/1-95-0) · from [[Releases/Raycast/raycast-2025-04-09-macos-v1-1-95-0-a1af74df|Raycast macos-v1 1.95.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -83,13 +85,13 @@ type: change
 ## Nearby in Apps and Integrations
 
 - Earlier: 2025-04-09 · Dify · [[Changes/Dify/2025-04-09-6-apps-and-integrations-changes-in-1-2-0|6 Apps and Integrations changes in 1.2.0]]
-- Later: 2025-04-10 · Raycast · [[Changes/Raycast/2025-04-10-following-snippets-we-re-now-releasing-the-first-iteration-of-quicklinks-a-power|Following snippets, we’re now releasing the first iteration of Quicklinks]]
+- Later: 2025-04-11 · Replit · [[Changes/Replit/2025-04-11-app-idea-generator-for-logged-out-visitors|App idea generator for logged-out visitors]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

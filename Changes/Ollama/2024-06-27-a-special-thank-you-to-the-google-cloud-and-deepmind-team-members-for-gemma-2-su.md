@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 30a1aa075c51bdfbcbec4219a7cdc8ddc560fed4a4cb11df28f3af453d36880e
+machine_hash: 3b462d96e2a35c701c3e4017703f1d6471bd51d3b5c0265a7cc4e22680d7d4e3
 product: ollama
 product_name: Ollama
 record:
@@ -62,6 +62,8 @@ type: change
 # A special thank you to the Google Cloud and DeepMind team members for Gemma 2 support
 
 **Ollama** · 2024-06-27 · [[Themes/collaboration|Collaboration]] · [Official source](https://github.com/ollama/ollama/releases/tag/v0.1.47) · from [[Releases/Ollama/ollama-2024-06-27-v0-1-47-github-162695424-8a7142b7|v0.1.47]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -74,7 +76,6 @@ type: change
 ## Also in this release
 
 - [[Changes/Ollama/2024-06-27-added-support-for-google-gemma-2-models-9b-and-27b|Added support for Google Gemma 2 models (9B and 27B)]] · Model Support
-- [[Changes/Ollama/2024-06-27-ollama-gemma-2-illustration-https-github-com-ollama-ollama-assets-3325447-3dc55e|!Ollama Gemma 2…]] · Other changes
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
@@ -87,7 +88,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
+- Earliest classified record in the tracked set (unreviewed): 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: a83ce5d4bafe3e8d5e2a8aee67298a4ae1aac29fb591a2b6ac5cd34c664c72f2
+machine_hash: 9601d0acf41323ea3f6a7d3076b7bc9bc1f3c885f474ab49077550baa59a3bee
 product: raycast
 product_name: Raycast
 record:
@@ -61,6 +61,8 @@ type: change
 # Calculator : A lot of improvements around fractions, time unit phrases, clock times…
 
 **Raycast** · 2021-01-20 · [[Themes/reliability-performance|Reliability and Performance]] · [Official source](https://www.raycast.com/changelog/macos-v1/1-6-0) · from [[Releases/Raycast/raycast-2021-01-20-macos-v1-1-6-0-ed4d6996|Raycast macos-v1 1.6.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -88,7 +90,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

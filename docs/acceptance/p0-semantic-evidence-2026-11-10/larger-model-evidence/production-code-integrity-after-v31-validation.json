@@ -1,0 +1,18 @@
+{
+  "recorded_at": "2026-11-10T21:21:52.611193+00:00",
+  "checked_files": {
+    "_scripts/semantic_candidates.py": true,
+    "_scripts/package_semantic_candidates.py": true,
+    "_scripts/pipeline.py": true,
+    "_scripts/run_pipeline.py": true,
+    "_scripts/run_semantic_classification.py": true,
+    "tests/test_semantic_candidates.py": true,
+    "_scripts/themes.yaml": true,
+    "_scripts/semantic_model.py": true,
+    "_scripts/semantic_text.py": true
+  },
+  "all_unchanged": true,
+  "reference": "candidate-application-verification-v1.json",
+  "candidate_bundle_installed": false,
+  "scope": "Same nine production/application-contract files and tests as the 736-pass/r10 record; not a new full test suite or archive census."
+}

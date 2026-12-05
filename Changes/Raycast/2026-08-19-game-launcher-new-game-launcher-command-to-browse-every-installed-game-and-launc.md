@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: b430f83adca4110b8d26b25c7cd77f6d3a16c2c628de6a7a220bb9ae1431795e
+machine_hash: faf62a1d8d4c7d8645ba7e162322a808e2b0abd2d38a5796df78613cea349314
 product: raycast
 product_name: Raycast
 record:
@@ -61,6 +61,8 @@ type: change
 # Game Launcher : New Game Launcher command to browse every installed game…
 
 **Raycast** · 2026-08-19 · [[Themes/search-browsing|Search and Browsing]] · [Official source](https://www.raycast.com/changelog/windows/0-71) · from [[Releases/Raycast/raycast-2026-08-19-windows-0-71-774d965e|Raycast windows 0.71]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -93,7 +95,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-05-28 · Descript · [[Changes/Descript/2020-05-28-added-ability-to-batch-delete-ignore-search-results|Added ability to batch delete/ignore search results]]
+- Earliest classified record in the tracked set (unreviewed): 2020-05-28 · Descript · [[Changes/Descript/2020-05-28-added-ability-to-batch-delete-ignore-search-results|Added ability to batch delete/ignore search results]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

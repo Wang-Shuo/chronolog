@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 774f6f48825048e260a3fb899d7c10d95c17fcde0579ecd086b239ee3581e5d1
+machine_hash: ceb2ce8240fa58e3f63eed93cdb524b6ecf8af68a80b1db95f774378148b2aaf
 product: descript
 product_name: Descript
 record:
@@ -42,8 +42,8 @@ record:
   title: '[Locked…'
   type: change
 related_changes:
-- '[[Changes/Microsoft 365 Copilot/2026-04-07-smarter-answers-with-embedded-image-understanding-windows-microsoft-365-copilot|Smarter
-  answers with embedded image understanding…]]'
+- '[[Changes/Lovable/2026-04-02-generate-files-and-analyze-data|Generate files and
+  analyze data]]'
 - '[[Changes/Cursor/2026-04-13-plan-tabs-now-get-the-same-document-behaviors-as-files-support-for-reliable-load|Plan
   tabs now get the same document behaviors as files]]'
 - '[[Changes/Cursor/2026-04-15-cursor-can-now-respond-by-creating-interactive-canvases-c4a1d3|Cursor
@@ -59,6 +59,8 @@ type: change
 # [Locked…
 
 **Descript** · 2026-04-16 · [[Themes/file-data|Files and Data]] · [Official source](https://feedback.descript.com/changelog/release-roundupapril-16th-2026) · from [[Releases/Descript/descript-2026-04-16-69e11a9bcbb8c43b6e38c002-bf103ab2|Release roundup—April 16th, 2026]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -71,7 +73,7 @@ type: change
 ## Also in this release
 
 - [[Changes/Descript/2026-04-16-the-hedra-character-2-avatar-video-generation-model-https-help-descript-com-hc-e|The Hedra Character 2 avatar video generation…]] · Video Generation
-- [[Changes/Descript/2026-04-16-underlord-https-help-descript-com-hc-en-us-articles-36803785502221-underlord-bet|Underlord…]] · Editor Experience
+- [[Changes/Descript/2026-04-16-underlord-https-help-descript-com-hc-en-us-articles-36803785502221-underlord-bet|Underlord…]] · Model Support
 - [[Changes/Descript/2026-04-16-announcing-the-descript-customer-obsession-hackathon-telethon-may-14-15|Announcing—the Descript Customer Obsession Hackathon Telethon (May 14–15)]] · Collaboration
 - [[Changes/Descript/2026-04-16-the-api-also-supports-model-context-protocol-mcp-connections-so-you-can-take-act|The API also supports Model Context Protocol (MCP) connections so you can take…]] · Apps and Integrations
 - [[Changes/Descript/2026-04-16-descript-api-in-open-beta|Descript API in open beta]] · Developer Workflow
@@ -95,7 +97,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-in-document-export-there-s-a-field-where-the-user-can-add-the-number-of-seconds|Timecode offset]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-in-document-export-there-s-a-field-where-the-user-can-add-the-number-of-seconds|Timecode offset]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

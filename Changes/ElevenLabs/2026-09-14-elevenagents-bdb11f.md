@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 1e66c249cad51cf3376ac762ee401f074f8136a9f922e74ae85466a0f6b0920a
+machine_hash: 6bc0cb6e2463b0ae7efc5851b416d8da305ab1b799a880f82f413d256742ccf2
 product: elevenlabs
 product_name: ElevenLabs
 record:
@@ -83,6 +83,8 @@ type: change
 # ElevenAgents
 
 **ElevenLabs** · 2026-09-14 · [[Themes/voice|Voice and Audio]] · Launch · [Official source](https://elevenlabs.io/docs/changelog/2026/9/14) · from [[Releases/ElevenLabs/elevenlabs-2026-09-14-2026-09-14-583c2a71|ElevenLabs updates — 2026-09-14]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -98,10 +100,9 @@ type: change
 <!-- chronolog:begin region="context" -->
 ## Also in this release
 
-- [[Changes/ElevenLabs/2026-09-14-sdk-releases|SDK releases]] · Apps and Integrations
 - [[Changes/ElevenLabs/2026-09-14-packages|Packages]] · Voice and Audio
 - [[Changes/ElevenLabs/2026-09-14-elevenagents|ElevenAgents]] · Agent Mode
-- [[Changes/ElevenLabs/2026-09-14-ios-sdk|iOS SDK]] · Mobile and Desktop
+- [[Changes/ElevenLabs/2026-09-14-ios-sdk|iOS SDK]] · Agent Mode
 - [[Changes/ElevenLabs/2026-09-14-javascript-sdk|JavaScript SDK]] · Model Support
 - [[Changes/ElevenLabs/2026-09-14-python-sdk|Python SDK]] · Model Support
 - [[Changes/ElevenLabs/2026-09-14-music|Music]] · Multimodal Input
@@ -119,7 +120,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: pricing
-machine_hash: 4c9cd5c1aaa635cd3c6b6de7f91f0e649d4bb083cceb485af0f79f8a66f5cc75
+machine_hash: a5f886af495e36c4853c0e0f2d5df13d60a0965af5c105647929ccdc15e04e8c
 product: elevenlabs
 product_name: ElevenLabs
 record:
@@ -55,6 +55,8 @@ type: change
 # [Get user subscription](https://elevenlabs.io/docs/api-reference/user/subscription/get)
 
 **ElevenLabs** · 2025-11-21 · [[Themes/pricing-model|Pricing Model]] · Pricing · [Official source](https://elevenlabs.io/docs/changelog/2025/11/21) · from [[Releases/ElevenLabs/elevenlabs-2025-11-21-2025-11-21-d3d6b6ca|ElevenLabs updates — 2025-11-21]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -66,7 +68,6 @@ type: change
 <!-- chronolog:begin region="context" -->
 ## Also in this release
 
-- [[Changes/ElevenLabs/2025-11-21-generate-single-use-token-https-elevenlabs-io-docs-api-reference-tokens-create|Generate single-use token((source link)]] · Context Window
 - [[Changes/ElevenLabs/2025-11-21-python-sdk|Python SDK]] · Model Support
 - [[Changes/ElevenLabs/2025-11-21-text-to-speech|Text to Speech]] · Voice and Audio
 - [[Changes/ElevenLabs/2025-11-21-voice-management|Voice Management]] · Voice and Audio
@@ -74,10 +75,10 @@ type: change
 - [[Changes/ElevenLabs/2025-11-21-elevencreative-studio|ElevenCreative Studio]] · Voice and Audio
 - [[Changes/ElevenLabs/2025-11-21-javascript-sdk|JavaScript SDK]] · Model Support
 - [[Changes/ElevenLabs/2025-11-21-packages|Packages]] · Apps and Integrations
-- [[Changes/ElevenLabs/2025-11-21-sdk-releases|SDK Releases]] · Apps and Integrations
 - [[Changes/ElevenLabs/2025-11-21-4-voice-and-audio-changes-in-elevenlabs-updates-2025-11-21|4 Voice and Audio changes in ElevenLabs updates — 2025-11-21]] · Voice and Audio
 - [[Changes/ElevenLabs/2025-11-21-agents-platform-bffd62|Agents Platform]] · Agent Mode
 - [[Changes/ElevenLabs/2025-11-21-speech-to-text|Speech to Text]] · Voice and Audio
+- [[Changes/ElevenLabs/2025-11-21-generate-single-use-token-https-elevenlabs-io-docs-api-reference-tokens-create|Generate single-use token((source link)]] · Other changes
 - [[Changes/ElevenLabs/2025-11-21-5-other-changes-in-elevenlabs-updates-2025-11-21|5 other changes in ElevenLabs updates — 2025-11-21]] · Other changes
 <!-- chronolog:end -->
 
@@ -91,7 +92,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

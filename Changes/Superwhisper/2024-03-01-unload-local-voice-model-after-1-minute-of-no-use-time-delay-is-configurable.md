@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: e0da465abdcdcc1d10baf37dd3fdee7bc59d8be6d73d8423a3bc2ec7a62b6546
+machine_hash: 6f8f63c3f36e28d90b08de77985d62a7b5f20f4c5fa950fecd4c169cd7acba67
 product: superwhisper
 product_name: Superwhisper
 record:
@@ -69,6 +69,8 @@ type: change
 # Unload local voice model after 1 minute of no use, time delay is configurable
 
 **Superwhisper** · 2024-03-01 · [[Themes/voice|Voice and Audio]] · [Official source](https://superwhisper.com/changelog?platform=macos) · from [[Releases/Superwhisper/superwhisper-2024-03-01-macos-1-28-0-09b9b0ff|Superwhisper macOS 1.28.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -91,7 +93,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

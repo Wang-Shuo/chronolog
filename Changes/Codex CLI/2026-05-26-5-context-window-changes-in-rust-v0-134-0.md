@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 94a2f093c2a2d9a4bdcf362c1ce03307a21db74ed62571ab22ec4203e2c2520d
+machine_hash: 254e19487afd384316a399d181e1edb5e869bed18b1fe32f96237b22bf5103dd
 product: codex-cli
 product_name: Codex CLI
 record:
@@ -52,8 +52,8 @@ record:
   title: 5 Context Window changes in rust-v0.134.0
   type: change
 related_changes:
-- '[[Changes/Gemini CLI/2026-05-22-3-context-window-changes-in-v0-43-0|3 Context Window
-  changes in v0.43.0]]'
+- '[[Changes/Claude Code/2026-05-22-improved-feedback-reports-to-include-the-conversation-that-happened-before-conte|Improved
+  /feedback reports to include the conversation that happened before…]]'
 - '[[Changes/OpenCode/2026-05-22-core-improve-diff-viewer-empty-states-and-context-handling|Core
   Improve diff viewer empty states and context handling]]'
 - '[[Changes/GitHub Copilot CLI/2026-05-23-4-context-window-changes-in-v1-0-52|4 Context
@@ -69,6 +69,8 @@ type: change
 # 5 Context Window changes in rust-v0.134.0
 
 **Codex CLI** · 2026-05-26 · [[Themes/context-window|Context Window]] · Digest · [Official source](https://github.com/openai/codex/releases/tag/rust-v0.134.0) · from [[Releases/Codex CLI/codex-cli-2026-05-26-rust-v0-134-0-github-329640454-7be6059e|0.134.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -110,7 +112,7 @@ Source: https://github.com/openai/codex/releases/tag/rust-v0.134.0
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

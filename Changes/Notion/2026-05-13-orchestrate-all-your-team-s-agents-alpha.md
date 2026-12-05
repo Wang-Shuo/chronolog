@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: launch
-machine_hash: aa4fa9a0564865db34525f52048dba0879ef9ac99aab84a123bbd0dd85bc3ce5
+machine_hash: 21713633e91775670e026b087ae82762ef37f39842541a519c9ac0d0666e1292
 product: notion
 product_name: Notion
 record:
@@ -73,6 +73,8 @@ type: change
 # Orchestrate all your team’s agents (Alpha)
 
 **Notion** · 2026-05-13 · [[Themes/agent-mode|Agent Mode]] · Launch · [Official source](https://www.notion.com/releases/2026-05-13) · from [[Releases/Notion/notion-2026-05-13-https-www-notion-com-releases-2026-05-13-4c4a40f5|3.5: Notion Developer Platform]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -110,7 +112,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 8b5c078c28211830fb77f6b8cee06cd24f07af6c10672091166be32541624373
+machine_hash: ab47ffd481ec6e1493545837271b2343e4c97af27ac057f619b9d410a1686ce7
 product: notion
 product_name: Notion
 record:
@@ -66,6 +66,8 @@ type: change
 # Search across even more tools …
 
 **Notion** · 2025-05-13 · [[Themes/apps-integrations|Apps and Integrations]] · Launch · [Official source](https://www.notion.com/releases/2025-05-13) · from [[Releases/Notion/notion-2025-05-13-https-www-notion-com-releases-2025-05-13-2fb69023|Notion 2.51: AI Meeting Notes, Enterprise Search & more]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -79,7 +81,7 @@ type: change
 
 - [[Changes/Notion/2025-05-13-leave-the-note-taking-to-us-with-ai-meeting-notes|Leave the note-taking to us, with AI meeting notes]] · Meeting Notes
 - [[Changes/Notion/2025-05-13-chat-directly-with-the-latest-ai-models|Chat directly with the latest AI models]] · Model Support
-- [[Changes/Notion/2025-05-13-top-teams-love-notion-ai|Top teams love Notion AI]] · Collaboration
+- [[Changes/Notion/2025-05-13-top-teams-love-notion-ai|Top teams love Notion AI]] · Developer Workflow
 - [[Changes/Notion/2025-05-13-research-mode-drafts-detailed-docs-in-minutes|Research mode drafts detailed docs in minutes]] · Collaboration
 - [[Changes/Notion/2025-05-13-find-anything-with-enterprise-search|Find anything with enterprise search]] · Enterprise and Administration
 - [[Changes/Notion/2025-05-13-new-plans-with-all-in-one-ai-pricing|New plans with all-in-one AI pricing]] · Pricing Model
@@ -96,7 +98,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

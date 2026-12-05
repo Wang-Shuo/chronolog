@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 7c09a87dfe98f0df88141191d42576d4faa65705437f278f359b59e18cf064e3
+machine_hash: a88bf41ea4fe3dc5aee3e7075dab5ba2d4c66b97fc5f83f1bbd04eeda6e61a47
 product: claude
 product_name: Claude
 record:
@@ -75,6 +75,8 @@ type: change
 # Smart reports (beta)
 
 **Claude** · 2026-09-10 · [[Themes/enterprise-admin|Enterprise and Administration]] · Launch · [Official source](https://support.claude.com/en/articles/12138966-release-notes#h_431d85b345) · from [[Releases/Claude/claude-2026-09-10-2026-09-10-3c3f563a|Claude updates — 2026-09-10]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -97,7 +99,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
+- Earliest classified record in the tracked set (unreviewed): 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

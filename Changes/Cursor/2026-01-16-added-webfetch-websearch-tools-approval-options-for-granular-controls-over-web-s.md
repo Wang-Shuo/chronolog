@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 8497a36b6a8239cb32a9722f3ba3ae88cccd26b0856b6457c95860a4e0be223f
+machine_hash: 614f63fdfd056b4bf2a31e3c1619e8a37a16bf1481f15b869c3d1bd6d2e81a44
 product: cursor
 product_name: Cursor
 record:
@@ -73,6 +73,8 @@ type: change
 # Added WebFetch, WebSearch tools, & approval options for granular controls over web…
 
 **Cursor** · 2026-01-16 · [[Themes/search-browsing|Search and Browsing]] · [Official source](https://cursor.com/changelog/cli-jan-16-2026) · from [[Releases/Cursor/cursor-2026-01-16-cli-agent-modes-and-cloud-handoff-https-cursor-com-changelog-cli-becd78b5|CLI Agent Modes and Cloud Handoff]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -108,7 +110,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-05-28 · Descript · [[Changes/Descript/2020-05-28-added-ability-to-batch-delete-ignore-search-results|Added ability to batch delete/ignore search results]]
+- Earliest classified record in the tracked set (unreviewed): 2020-05-28 · Descript · [[Changes/Descript/2020-05-28-added-ability-to-batch-delete-ignore-search-results|Added ability to batch delete/ignore search results]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

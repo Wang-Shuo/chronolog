@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: f9f86319f0811f15e3cc16bca58357c0a2008d0c3f898cec2eef961830a60f7b
+machine_hash: 2f74e30af22107525bcc36315ce56e319ee0861ac2dd48fc8d879b14670db5b1
 product: raycast
 product_name: Raycast
 record:
@@ -41,8 +41,8 @@ record:
   title: 'AI: Added action to go parent chat in title menu'
   type: change
 related_changes:
-- '[[Changes/Codex CLI/2026-01-22-improved-slash-command-selection-by-prioritizing-exact-and-prefix-matches-over-f|Improved
-  slash-command selection by prioritizing exact and prefix matches over fuzzy…]]'
+- '[[Changes/Cursor/2026-01-22-windows-notifications-now-have-accept-reject-buttons-like-macos|Windows
+  notifications now have accept/reject buttons like MacOS]]'
 - '[[Changes/Cursor/2026-01-22-2-interface-experience-changes-in-2-4|2 Interface Experience
   changes in 2.4]]'
 - '[[Changes/OpenCode/2026-01-22-2-interface-experience-changes-in-v1-1-32|2 Interface
@@ -58,6 +58,8 @@ type: change
 # AI: Added action to go parent chat in title menu
 
 **Raycast** · 2026-01-23 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://www.raycast.com/changelog/ios/1-2-5) · from [[Releases/Raycast/raycast-2026-01-23-ios-1-2-5-5f0be754|Raycast ios 1.2.5]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -84,7 +86,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

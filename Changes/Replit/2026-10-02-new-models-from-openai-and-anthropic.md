@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: launch
-machine_hash: 1b010d1d1c406a357773bc512be525fe3d8681b18099520ee1e17a88bd17e82d
+machine_hash: e7650a79f08293e773425442c86d562080a3de30ce1df60fcdb2a98fb130bf0c
 product: replit
 product_name: Replit
 record:
@@ -66,6 +66,8 @@ type: change
 # New models from OpenAI and Anthropic
 
 **Replit** · 2026-10-02 · [[Themes/model-support|Model Support]] · Launch · [Official source](https://docs.replit.com/updates/2026/10/02/changelog) · from [[Releases/Replit/replit-2026-10-02-2026-10-02-3eeb4015|Replit updates — 2026-10-02]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -94,7 +96,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

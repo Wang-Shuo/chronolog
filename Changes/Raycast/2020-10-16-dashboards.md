@@ -1,23 +1,23 @@
 ---
 card_id: raycast-2020-10-16-ebe934
 date: '2020-10-16'
-description: 'Raycast · 2020-10-16 · Automation and Scheduling: Want to take a quick
-  glance on how many pull requests need your attention or how your stock portfolio…'
+description: 'Raycast · 2020-10-16 · Interface Experience: Want to take a quick glance
+  on how many pull requests need your attention or how your stock portfolio performs?!…'
 diffusion:
-  first_in_tracked: '[[Changes/Descript/2019-09-18-change-gain-with-volume-automation|Change
-    gain, with volume automation]]'
+  first_in_tracked: '[[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed
+    Sidebar]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 394
+  lag_days: 551
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
-  theme: automation-scheduling
+  theme: interface-experience
   tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: fcf3b40c10e5f8f83b04ef79f94492abd0c5dff97bdbaf82c7a2a51036e1bcb8
+machine_hash: 302ba2b8c1e1ed597355cb417476f56e8113d55ff8316850c0d5c326311167f1
 product: raycast
 product_name: Raycast
 record:
@@ -52,21 +52,19 @@ record:
   slug: dashboards
   source_release: raycast-2020-10-16-macos-v1-0-31-0-ca7eddc3
   source_type: raycast_changelog
-  theme: automation-scheduling
-  theme_matches: []
-  theme_resolution: manual-semantic-rule-v1
+  theme: interface-experience
+  theme_resolution: semantic-boundary-review-v1
   title: Dashboards
   type: change
 related_changes:
-- '[[Changes/Raycast/2020-09-08-calendar-check-your-schedule-and-join-conference-calls|Calendar:
-  Check your schedule and join conference calls]]'
-- '[[Changes/Raycast/2020-09-16-added-an-action-to-delete-events-and-event-series-in-the-my-schedule-command|Added
-  an action to delete events and event series in the My Schedule command]]'
-- '[[Changes/Raycast/2020-10-07-github-check-re-run-and-cancel-workflow-runs|GitHub:
-  Check, re-run and cancel workflow runs]]'
+- '[[Changes/Raycast/2020-10-16-command-w-now-also-pops-to-the-root-search-in-addition-to-closing-the-raycast-wi|Command
+  W now also pops to the root search in addition to closing the Raycast window]]'
+- '[[Changes/Raycast/2020-10-16-favorites|Favorites]]'
+- '[[Changes/Raycast/2020-10-16-improved-performance-of-the-root-search|Improved performance
+  of the root search]]'
 source_release: '[[Releases/Raycast/raycast-2020-10-16-macos-v1-0-31-0-ca7eddc3|raycast-2020-10-16-macos-v1-0-31-0-ca7eddc3]]'
 source_type: raycast_changelog
-theme: automation-scheduling
+theme: interface-experience
 title: Dashboards
 type: change
 ---
@@ -74,7 +72,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # Dashboards
 
-**Raycast** · 2020-10-16 · [[Themes/automation-scheduling|Automation and Scheduling]] · Launch · [Official source](https://www.raycast.com/changelog/macos-v1/0-31-0) · from [[Releases/Raycast/raycast-2020-10-16-macos-v1-0-31-0-ca7eddc3|Raycast macos-v1 0.31.0]]
+**Raycast** · 2020-10-16 · [[Themes/interface-experience|Interface Experience]] · Launch · [Official source](https://www.raycast.com/changelog/macos-v1/0-31-0) · from [[Releases/Raycast/raycast-2020-10-16-macos-v1-0-31-0-ca7eddc3|Raycast macos-v1 0.31.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -88,25 +88,25 @@ type: change
 <!-- chronolog:begin region="context" -->
 ## Also in this release
 
-- [[Changes/Raycast/2020-10-16-command-w-now-also-pops-to-the-root-search-in-addition-to-closing-the-raycast-wi|Command W now also pops to the root search in addition to closing the Raycast window]] · Developer Workflow
-- [[Changes/Raycast/2020-10-16-favorites|Favorites]] · Apps and Integrations
+- [[Changes/Raycast/2020-10-16-command-w-now-also-pops-to-the-root-search-in-addition-to-closing-the-raycast-wi|Command W now also pops to the root search in addition to closing the Raycast window]] · Interface Experience
+- [[Changes/Raycast/2020-10-16-favorites|Favorites]] · Interface Experience
 - [[Changes/Raycast/2020-10-16-jira-projects-and-filters-are-now-searchable-and-not-limited-to-a-fixed-number-o|Jira : Projects and filters are now searchable and not limited to a fixed number…]] · Apps and Integrations
-- [[Changes/Raycast/2020-10-16-improved-performance-of-the-root-search|Improved performance of the root search]] · Reliability and Performance
+- [[Changes/Raycast/2020-10-16-improved-performance-of-the-root-search|Improved performance of the root search]] · Interface Experience
 - [[Changes/Raycast/2020-10-16-important-we-changed-permission-scopes-required-to-use-github-so-you-will-be-ask|⚠️ Important: We changed permission scopes required to use GitHub so you will…]] · Safety and Privacy
 - [[Changes/Raycast/2020-10-16-2-other-changes-in-raycast-macos-v1-0-31-0|2 other changes in Raycast macos-v1 0.31.0]] · Other changes
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Automation and Scheduling
+## Nearby in Interface Experience
 
-- Earlier: 2020-10-07 · Raycast · [[Changes/Raycast/2020-10-07-github-check-re-run-and-cancel-workflow-runs|GitHub: Check, re-run and cancel workflow runs]]
-- Later: 2020-10-27 · Raycast · [[Changes/Raycast/2020-10-27-zoom|Zoom]]
+- Earlier: 2020-10-02 · Descript · [[Changes/Descript/2020-10-02-we-ve-added-a-new-clip-properties-menu-in-the-track-inspector-which-allows-you-t|Clip Properties Menu Accessible]]
+- Later: 2020-10-21 · Raycast · [[Changes/Raycast/2020-10-21-root-search-added-initial-command-suggestions-based-on-the-onboarding-selections|Root Search : Added initial command suggestions based on the onboarding selections]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-change-gain-with-volume-automation|Change gain, with volume automation]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

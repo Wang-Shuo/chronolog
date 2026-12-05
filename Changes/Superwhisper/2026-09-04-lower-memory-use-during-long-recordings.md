@@ -1,23 +1,23 @@
 ---
 card_id: superwhisper-2026-09-04-eca065
 date: '2026-09-04'
-description: 'Superwhisper · 2026-09-04 · Memory and Personalization: Lower memory
+description: 'Superwhisper · 2026-09-04 · Reliability and Performance: Lower memory
   use during long recordings'
 diffusion:
-  first_in_tracked: '[[Changes/ChatGPT/2023-07-20-we-re-starting-to-roll-out-custom-instructions-giving-you-more-control-over-chat-37833c|Custom
-    instructions are rolling out in beta]]'
+  first_in_tracked: '[[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening
+    Projects is now much faster]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 1142
+  lag_days: 2846
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
-  theme: memory
+  theme: reliability-performance
   tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 78601dfb9b3dbc29c561b039ff8c265a2c51cb15728d5ead90b877b63d39f33b
+machine_hash: e8f9c3d2b2b8c2d705e5cceff5ab560f76cf082df63b413f9ec95cdaf5629665
 product: superwhisper
 product_name: Superwhisper
 record:
@@ -37,19 +37,20 @@ record:
   slug: lower-memory-use-during-long-recordings
   source_release: superwhisper-2026-09-04-ios-2-22-2183bbfd
   source_type: superwhisper_changelog
-  theme: memory
+  theme: reliability-performance
+  theme_resolution: semantic-boundary-review-v1
   title: Lower memory use during long recordings
   type: change
 related_changes:
-- '[[Changes/OpenClaw/2026-09-01-4-memory-and-personalization-changes-in-v2026-8-2|4
-  Memory and Personalization changes in v2026.8.2]]'
-- '[[Changes/OpenClaw/2026-09-03-19-memory-and-personalization-changes-in-v2026-9-1|19
-  Memory and Personalization changes in v2026.9.1]]'
-- '[[Changes/GitHub Copilot CLI/2026-09-04-long-running-sessions-on-linux-return-freed-memory-to-the-system-instead-of-hold|Long-running
-  sessions on Linux return freed memory to the system instead of holding…]]'
+- '[[Changes/OpenClaw/2026-09-03-on-linux-managed-local-model-and-embedding-services-are-preferred-as-the-out-of|On
+  Linux, managed local model and embedding services are preferred…]]'
+- '[[Changes/Qoder/2026-09-03-faster-app-startup-and-smoother-streaming-in-long-sessions|Faster
+  app startup and smoother streaming in long sessions]]'
+- '[[Changes/Claude Code/2026-09-04-improved-streaming-performance-already-rendered-blocks-are-no-longer-re-checked|Improved
+  streaming performance]]'
 source_release: '[[Releases/Superwhisper/superwhisper-2026-09-04-ios-2-22-2183bbfd|superwhisper-2026-09-04-ios-2-22-2183bbfd]]'
 source_type: superwhisper_changelog
-theme: memory
+theme: reliability-performance
 title: Lower memory use during long recordings
 type: change
 ---
@@ -57,7 +58,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # Lower memory use during long recordings
 
-**Superwhisper** · 2026-09-04 · [[Themes/memory|Memory and Personalization]] · [Official source](https://superwhisper.com/changelog?platform=ios) · from [[Releases/Superwhisper/superwhisper-2026-09-04-ios-2-22-2183bbfd|Superwhisper iOS 2.22]]
+**Superwhisper** · 2026-09-04 · [[Themes/reliability-performance|Reliability and Performance]] · [Official source](https://superwhisper.com/changelog?platform=ios) · from [[Releases/Superwhisper/superwhisper-2026-09-04-ios-2-22-2183bbfd|Superwhisper iOS 2.22]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -73,16 +76,16 @@ type: change
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Memory and Personalization
+## Nearby in Reliability and Performance
 
-- Earlier: 2026-09-04 · GitHub Copilot CLI · [[Changes/GitHub Copilot CLI/2026-09-04-long-running-sessions-on-linux-return-freed-memory-to-the-system-instead-of-hold|Long-running sessions on Linux return freed memory to the system instead of holding…]]
-- Later: 2026-09-05 · OpenClaw · [[Changes/OpenClaw/2026-09-05-21-memory-and-personalization-changes-in-v2026-9-2|21 Memory and Personalization changes in v2026.9.2]]
+- Earlier: 2026-09-04 · Claude Code · [[Changes/Claude Code/2026-09-04-improved-streaming-performance-already-rendered-blocks-are-no-longer-re-checked|Improved streaming performance]]
+- Later: 2026-09-05 · Ollama · [[Changes/Ollama/2026-09-05-this-release-also-improves-structured-output-performance-on-apple-silicon-adds-s|This release also improves structured output performance on Apple Silicon, adds…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-20 · ChatGPT · [[Changes/ChatGPT/2023-07-20-we-re-starting-to-roll-out-custom-instructions-giving-you-more-control-over-chat-37833c|Custom instructions are rolling out in beta]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

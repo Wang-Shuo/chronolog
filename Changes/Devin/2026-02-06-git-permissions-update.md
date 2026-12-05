@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: f47dd26d5e243dc094621f13205815bd14a8a753a2c4c4ffb96ea0b4ff525c0b
+machine_hash: 98732268b1bcafed3414c3c1740aff1426680e9d3b56dde2e50d012b084d27c2
 product: devin
 product_name: Devin
 record:
@@ -60,6 +60,8 @@ type: change
 # Git Permissions Update
 
 **Devin** · 2026-02-06 · [[Themes/developer-workflow|Developer Workflow]] · Launch · [Official source](https://docs.devin.ai/release-notes/2026) · from [[Releases/Devin/devin-2026-02-06-2026-02-06-b4b1f73a|Devin updates — 2026-02-06]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -75,7 +77,7 @@ type: change
 - [[Changes/Devin/2026-02-06-devin-review-hide-comment-highlights|Devin Review: Hide Comment Highlights]] · Editor Experience
 - [[Changes/Devin/2026-02-06-schedule-from-the-input-box|Schedule from the Input Box]] · Automation and Scheduling
 - [[Changes/Devin/2026-02-06-various-bug-fixes-and-performance-improvements-across-the-platform|Various bug fixes and performance improvements across the platform]] · Reliability and Performance
-- [[Changes/Devin/2026-02-06-enterprise-organization-selection|Enterprise Organization Selection]] · Enterprise and Administration
+- [[Changes/Devin/2026-02-06-enterprise-organization-selection|Enterprise Organization Selection]] · Interface Experience
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
@@ -88,7 +90,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
+- Earliest classified record in the tracked set (unreviewed): 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

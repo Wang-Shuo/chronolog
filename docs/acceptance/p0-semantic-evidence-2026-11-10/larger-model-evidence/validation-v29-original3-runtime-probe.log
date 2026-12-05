@@ -1,0 +1,5 @@
+{"stage": "verifying_model_files", "split": "runtime-probe", "requested": 6}
+{"stage": "loaded", "elapsed_s": 11.524, "active_gib": 9.942473895847797, "memory_limit_bytes": 11381663334}
+{"stage": "selected-output-head", "rows": 31, "active_before_gib": 9.942474011331797, "active_after_gib": 9.934914890676737}
+{"stage": "read-only-residency", "zero_copy": true, "sample_stride_bytes": 16384, "view_bytes": 10666921664, "initial_touch_s": 13.191, "wired_api_used": false}
+{"exit_code": -15, "watchdog_stop": "no progress heartbeat within fixed timeout", "elapsed_s": 123.876}

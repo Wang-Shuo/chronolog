@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: aabb8126594089fffb96ae8f46300e89580b05dcb7d3dbde3483d288e96dd98c
+machine_hash: 181ea6776f0ce8390877e8cd28f909916f506dab873b0e11df188e4ef69046e5
 product: dify
 product_name: Dify
 record:
@@ -59,6 +59,8 @@ type: change
 # Feature/newnew workflow loop node
 
 **Dify** · 2025-03-11 · [[Themes/automation-scheduling|Automation and Scheduling]] · [Official source](https://github.com/langgenius/dify/releases/tag/1.0.1) · from [[Releases/Dify/dify-2025-03-11-1-0-1-github-204980295-9e378bef|v1.0.1]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -91,7 +93,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-change-gain-with-volume-automation|Change gain, with volume automation]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-change-gain-with-volume-automation|Change gain, with volume automation]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

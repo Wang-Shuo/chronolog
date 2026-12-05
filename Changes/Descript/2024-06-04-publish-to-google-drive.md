@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 97317d30e4ca7d92923bae09101135628e32f8311cafe3bbaec3cb71f325689e
+machine_hash: 1f102700334c7103a998e3f87524c8905989e5418f70076ba23123bed85b08db
 product: descript
 product_name: Descript
 record:
@@ -70,6 +70,8 @@ type: change
 # Publish to Google Drive
 
 **Descript** · 2024-06-04 · [[Themes/collaboration|Collaboration]] · Launch · [Official source](https://feedback.descript.com/changelog/descript-season-6-release-version-91) · from [[Releases/Descript/descript-2024-06-04-665e365f94fa1d97d3fc73dc-63f9523b|Descript Season 6 - Release Version 91]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -81,10 +83,10 @@ type: change
 <!-- chronolog:begin region="context" -->
 ## Also in this release
 
-- [[Changes/Descript/2024-06-04-what-s-moving-where-a-high-level-overview|What’s Moving Where?]] · Interface Experience
+- [[Changes/Descript/2024-06-04-what-s-moving-where-a-high-level-overview|What’s Moving Where?]] · Files and Data
 - [[Changes/Descript/2024-06-04-sound-good|Sound Good]] · Voice and Audio
 - [[Changes/Descript/2024-06-04-introducing-underlord|Introducing Underlord]] · Interface Experience
-- [[Changes/Descript/2024-06-04-music|Music]] · Music Generation
+- [[Changes/Descript/2024-06-04-music|Music]] · Files and Data
 - [[Changes/Descript/2024-06-04-the-new-and-improved-sidebar|The new and improved sidebar]] · Interface Experience
 - [[Changes/Descript/2024-06-04-layer|Layer]] · Voice and Audio
 - [[Changes/Descript/2024-06-04-canvas-selection-tools-and-improved-toolbars|Canvas selection tools and improved toolbars]] · Files and Data
@@ -107,7 +109,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
+- Earliest classified record in the tracked set (unreviewed): 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

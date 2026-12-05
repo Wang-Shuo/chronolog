@@ -2,8 +2,8 @@
 changes_count: 1
 date: '2026-01-15'
 description: 'Granola release Sign in with Microsoft is here on 2026-01-15: 1 tracked
-  change across Collaboration'
-machine_hash: 90e7e2555b31d4b9aa8c2e9fae314b936350a64e0cd0cefc8541a94360fe64ed
+  change across Account and Access'
+machine_hash: 225dfa66ddb3e9b9a30f6ea5dfc214b0d7e0e43c12570c2bd83f9922bffeb2fc
 product: granola
 product_name: Granola
 record:
@@ -44,5 +44,5 @@ Tracked 1 card from 1 candidate line.
 
 ## Change Cards
 <!-- chronolog:begin region="cards" -->
-- [[Changes/Granola/2026-01-15-granola-now-works-seamlessly-for-the-tens-of-millions-of-people-who-work-on-team|Sign in with Microsoft is here]] · Collaboration
+- [[Changes/Granola/2026-01-15-granola-now-works-seamlessly-for-the-tens-of-millions-of-people-who-work-on-team|Sign in with Microsoft is here]] · Account and Access
 <!-- chronolog:end -->

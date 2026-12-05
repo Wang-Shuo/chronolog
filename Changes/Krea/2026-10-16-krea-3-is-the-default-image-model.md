@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 4bfa323a6dd4ce4549e7ee5f4b7e59a17178b08d0961d1e0e17d8df12f319228
+machine_hash: a078d7a4e28c8e0b0208ef467da1aad7d404fd810ddbe19d6ad77c6b8ebf1437
 product: krea
 product_name: Krea
 record:
@@ -66,6 +66,8 @@ type: change
 # Krea 3 is the default image model
 
 **Krea** · 2026-10-16 · [[Themes/model-support|Model Support]] · Launch · [Official source](https://www.krea.ai/docs/changelog) · from [[Releases/Krea/krea-2026-10-16-2026-10-16-krea-3-becomes-the-default-image-model-an-mcp-balance-e1c97e46|Krea 3 becomes the default image model, an MCP balance check, Topaz Starlight Fast 3, FLUX 3 Video in 2K and 4K, a faster Agent, and Krea 3 API resolution, priority, and an SDK example]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -97,7 +99,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

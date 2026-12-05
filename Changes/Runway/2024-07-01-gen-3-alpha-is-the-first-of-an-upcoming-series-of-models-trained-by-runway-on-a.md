@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: change
-machine_hash: 5e17f3bbc1210da6c8ee6625ca6f40ee1260250977bec321f49e0fb17d7be24a
+machine_hash: 7f62d32d7298ea5f9ffc11e8e71b57f4e2620236292d7fcfacfc2187973a8348
 product: runway
 product_name: Runway
 record:
@@ -57,9 +57,9 @@ record:
   title: Gen-3 Alpha Text to Video
   type: change
 related_changes:
+- '[[Changes/Descript/2024-06-04-import-media-from-a-youtube-and-giphy|Import media
+  from a YouTube and GIPHY]]'
 - '[[Changes/Descript/2024-06-04-media|Media]]'
-- '[[Changes/Superwhisper/2024-06-06-new-super-mode-experimental-still-see-launch-video|New
-  Super mode (experimental still - see launch video)]]'
 - '[[Changes/Raycast/2024-06-19-calendar-you-can-now-join-facetime-and-chorus-ai-video-meetings-right-from-rayca|Calendar:
   You can now join FaceTime and chorus.ai video meetings right from Raycast]]'
 source_release: '[[Releases/Runway/runway-2024-07-01-2024-07-01-gen-3-alpha-text-to-video-e16db971|runway-2024-07-01-2024-07-01-gen-3-alpha-text-to-video-e16db971]]'
@@ -73,6 +73,8 @@ type: change
 # Gen-3 Alpha Text to Video
 
 **Runway** · 2024-07-01 · [[Themes/multimodal|Multimodal Input]] · [Official source](https://runway.com/changelog) · from [[Releases/Runway/runway-2024-07-01-2024-07-01-gen-3-alpha-text-to-video-e16db971|Gen-3 Alpha Text to Video]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -95,7 +97,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 408641d030ff35bfb374c2f1486025a3d4a3783ada7c72352f5c7ba70709c90e
+machine_hash: 72a94181c5f06dd8bbc6ec2f1a6a0d360db2aa7a4299ca110d57f39c92fae489
 product: wispr-flow
 product_name: Wispr Flow
 record:
@@ -49,10 +49,12 @@ record:
   title: Snippets now support rich text formatting (Desktop)
   type: change
 related_changes:
+- '[[Changes/Cursor/2026-07-29-cursor-for-ipad-is-now-available-on-all-paid-plans-ce68be|Cursor
+  for iPad is now available on all paid plans]]'
+- '[[Changes/Devin/2026-07-29-session-organization-improvements|Session Organization
+  Improvements]]'
 - '[[Changes/Microsoft 365 Copilot/2026-07-29-list-email-attachments-in-microsoft-365-copilot-android-windows-ios-mac-web-micr|List
   email attachments in Microsoft 365 Copilot Android, Windows, iOS, Mac…]]'
-- '[[Changes/Windsurf/2026-07-29-devin-desktop|Devin Desktop]]'
-- '[[Changes/Windsurf/2026-07-29-devin-desktop-9e1a9d|Devin Desktop]]'
 source_release: '[[Releases/Wispr Flow/wispr-flow-2026-07-29-2026-07-29-599fab6b|wispr-flow-2026-07-29-2026-07-29-599fab6b]]'
 source_type: wispr_flow_changelog
 theme: mobile-desktop
@@ -64,6 +66,8 @@ type: change
 # Snippets now support rich text formatting (Desktop)
 
 **Wispr Flow** · 2026-07-29 · [[Themes/mobile-desktop|Mobile and Desktop]] · Launch · [Official source](https://wisprflow.ai/whats-new#july-29-2026) · from [[Releases/Wispr Flow/wispr-flow-2026-07-29-2026-07-29-599fab6b|Wispr Flow updates — 2026-07-29]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -82,14 +86,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Mobile and Desktop
 
-- Earlier: 2026-07-29 · Windsurf · [[Changes/Windsurf/2026-07-29-devin-desktop-9e1a9d|Devin Desktop]]
+- Earlier: 2026-07-29 · Microsoft 365 Copilot · [[Changes/Microsoft 365 Copilot/2026-07-29-list-email-attachments-in-microsoft-365-copilot-android-windows-ios-mac-web-micr|List email attachments in Microsoft 365 Copilot Android, Windows, iOS, Mac…]]
 - Later: 2026-07-30 · Notion · [[Changes/Notion/2026-07-30-try-it-by-going-to-settings-preferences-appearance-available-on-desktop-and-web|Try it by going to Settings  Preferences  Appearance]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

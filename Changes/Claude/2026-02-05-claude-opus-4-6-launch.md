@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 63d37431b6bc324adf0880a2a85dd0bad58e1679f193123574376e4b82f3e126
+machine_hash: 84115ebc9396d0852af21fd69e96f54b5b807d4ded8e53e2b0c3b3fc271d5165
 product: claude
 product_name: Claude
 record:
@@ -47,8 +47,8 @@ record:
   title: Claude Opus 4.6 launch
   type: change
 related_changes:
-- '[[Changes/Gemini CLI/2026-02-04-6-model-support-changes-in-v0-27-0|6 Model Support
-  changes in v0.27.0]]'
+- '[[Changes/Codex CLI/2026-02-04-2-model-support-changes-in-rust-v0-95-0|2 Model
+  Support changes in rust-v0.95.0]]'
 - '[[Changes/OpenCode/2026-02-04-6-model-support-changes-in-v1-1-50|6 Model Support
   changes in v1.1.50]]'
 - '[[Changes/OpenCode/2026-02-04-core-prevent-double-prefixing-of-bedrock-cross-region-inference-models|Core
@@ -64,6 +64,8 @@ type: change
 # Claude Opus 4.6 launch
 
 **Claude** · 2026-02-05 · [[Themes/model-support|Model Support]] · Launch · [Official source](https://support.claude.com/en/articles/12138966-release-notes#h_1376eb5946) · from [[Releases/Claude/claude-2026-02-05-2026-02-05-46bfa67d|Claude updates — 2026-02-05]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -88,7 +90,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

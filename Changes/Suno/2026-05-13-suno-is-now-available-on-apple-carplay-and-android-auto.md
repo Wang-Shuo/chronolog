@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: expansion
-machine_hash: 8036d7619a2817e76138d32d191d09b07d4eae069d2448ed0783d047d0eee1a7
+machine_hash: 9ebf24dc4a5976427cd447f4f0dfd85b1ca0984830402d98dbf8a4308c00e7ed
 product: suno
 product_name: Suno
 record:
@@ -47,7 +47,8 @@ record:
   title: Suno is now available on Apple CarPlay and Android Auto
   type: change
 related_changes:
-- '[[Changes/Devin/2026-05-13-share-session-on-mobile|Share Session on Mobile]]'
+- '[[Changes/Devin/2026-05-13-devin-review-mobile-improvements|Devin Review Mobile
+  Improvements]]'
 - '[[Changes/Ollama/2026-05-13-laguna-xs-2-is-not-yet-supported-on-windows-linux|laguna-xs.2
   is not yet supported on Windows/Linux]]'
 - '[[Changes/OpenCode/2026-05-13-6-mobile-and-desktop-changes-in-v1-14-49|6 Mobile
@@ -63,6 +64,8 @@ type: change
 # Suno is now available on Apple CarPlay and Android Auto
 
 **Suno** · 2026-05-13 · [[Themes/mobile-desktop|Mobile and Desktop]] · Expansion · [Official source](https://suno.com/release-notes/android-auto-and-carplay-integration) · from [[Releases/Suno/suno-2026-05-13-e-android-auto-and-carplay-integration-d4563416|Android Auto and CarPlay Integration]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -94,7 +97,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

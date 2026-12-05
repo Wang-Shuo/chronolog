@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: e43bfe4825f0fe167e29c1605b6bbb65ffea81b6440a42b64bcb7ae89c26bf7e
+machine_hash: 030aaa8bbf5972f2fafc35366ca33b8ee4a59544cbd90cfc2fd084419e84f0ac
 product: codex-cli
 product_name: Codex CLI
 record:
@@ -59,6 +59,8 @@ type: change
 # 3 Mobile and Desktop changes in rust-v0.145.0
 
 **Codex CLI** · 2026-07-21 · [[Themes/mobile-desktop|Mobile and Desktop]] · Digest · [Official source](https://github.com/openai/codex/releases/tag/rust-v0.145.0) · from [[Releases/Codex CLI/codex-cli-2026-07-21-rust-v0-145-0-github-357545274-7be4454f|0.145.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -100,13 +102,13 @@ Source: https://github.com/openai/codex/releases/tag/rust-v0.145.0
 ## Nearby in Mobile and Desktop
 
 - Earlier: 2026-07-20 · OpenCode · [[Changes/OpenCode/2026-07-20-7-mobile-and-desktop-changes-in-v1-18-4|7 Mobile and Desktop changes in v1.18.4]]
-- Later: 2026-07-24 · Lovable · [[Changes/Lovable/2026-07-24-open-projects-in-background-tabs-on-desktop|Open projects in background tabs on desktop]]
+- Later: 2026-07-24 · OpenCode · [[Changes/OpenCode/2026-07-24-15-mobile-and-desktop-changes-in-v1-18-5|15 Mobile and Desktop changes in v1.18.5]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

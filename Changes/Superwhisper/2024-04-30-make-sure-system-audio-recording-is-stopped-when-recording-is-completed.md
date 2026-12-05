@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: a4c808ab1fc9abf99abbc4dc91d86ebb5b6d293668859e733a1190dac9548d20
+machine_hash: aee9ed97883a172813464f054a01c2db272e52fb313c6404d46dbb16cdb0fba4
 product: superwhisper
 product_name: Superwhisper
 record:
@@ -41,8 +41,8 @@ record:
   title: Make sure system audio recording is stopped when recording is completed
   type: change
 related_changes:
-- '[[Changes/Midjourney/2024-04-27-a-few-cool-features-in-rooms|A few cool features
-  in rooms]]'
+- '[[Changes/Dify/2024-04-25-2-voice-and-audio-changes-in-0-6-5|2 Voice and Audio
+  changes in 0.6.5]]'
 - '[[Changes/Midjourney/2024-04-27-room-plans-hopefully-next-week|Room plans (hopefully
   next week)]]'
 - '[[Changes/Superwhisper/2024-04-30-add-mute-while-recording-options-in-audio-settings|Add
@@ -58,6 +58,8 @@ type: change
 # Make sure system audio recording is stopped when recording is completed
 
 **Superwhisper** · 2024-04-30 · [[Themes/voice|Voice and Audio]] · [Official source](https://superwhisper.com/changelog?platform=macos) · from [[Releases/Superwhisper/superwhisper-2024-04-30-macos-1-34-0-a045a5f3|Superwhisper macOS 1.34.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -83,7 +85,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

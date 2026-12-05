@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: a9e4f1db911fadf8e1adffff623318ae3ae9b854ee883689492f7e15ac42785f
+machine_hash: b9983ec261772e40bc8393267ec414ff66fa501d911407c5119846bf523cb3cc
 product: elevenlabs
 product_name: ElevenLabs
 record:
@@ -115,6 +115,8 @@ type: change
 # ElevenAgents
 
 **ElevenLabs** · 2026-05-13 · [[Themes/file-data|Files and Data]] · Launch · [Official source](https://elevenlabs.io/docs/changelog/2026/5/13) · from [[Releases/ElevenLabs/elevenlabs-2026-05-13-2026-05-13-1809b47f|ElevenLabs updates — 2026-05-13]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -179,7 +181,6 @@ type: change
 - [[Changes/ElevenLabs/2026-05-13-python-sdk|Python SDK]] · Voice and Audio
 - [[Changes/ElevenLabs/2026-05-13-packages|Packages]] · Agent Mode
 - [[Changes/ElevenLabs/2026-05-13-voice-design-b2b3bd|Voice Design]] · Voice and Audio
-- [[Changes/ElevenLabs/2026-05-13-sdk-releases|SDK Releases]] · Apps and Integrations
 - [[Changes/ElevenLabs/2026-05-13-voice-changer-cdfc87|Voice Changer]] · Voice and Audio
 - [[Changes/ElevenLabs/2026-05-13-workspaces|Workspaces]] · Editor Experience
 <!-- chronolog:end -->
@@ -194,7 +195,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-in-document-export-there-s-a-field-where-the-user-can-add-the-number-of-seconds|Timecode offset]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-in-document-export-there-s-a-field-where-the-user-can-add-the-number-of-seconds|Timecode offset]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

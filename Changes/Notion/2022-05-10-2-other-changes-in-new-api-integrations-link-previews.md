@@ -7,7 +7,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 683d7b8a7d01ba513e44c26e44c285ce37789380d701a504c03d3e38294e3339
+machine_hash: 005fa2d1e51c2abb24933fb0f6b6a0996b88178bae6c6e04c0dc6be2810b313d
 product: notion
 product_name: Notion
 record:
@@ -59,7 +59,7 @@ Source: https://www.notion.com/releases/2022-05-10
 <!-- chronolog:begin region="context" -->
 ## Also in this release
 
-- [[Changes/Notion/2022-05-10-bring-files-from-pitch-amplitude-grid-hex-into-notion|Bring files from Pitch, Amplitude, GRID & Hex into Notion]] · Presentation Creation
+- [[Changes/Notion/2022-05-10-bring-files-from-pitch-amplitude-grid-hex-into-notion|Bring files from Pitch, Amplitude, GRID & Hex into Notion]] · Artifact Creation
 - [[Changes/Notion/2022-05-10-integrate-your-workspace-with-census-rootly-bardeen-ai|Integrate your workspace with Census, Rootly & Bardeen.ai]] · Search and Browsing
 <!-- chronolog:end -->
 

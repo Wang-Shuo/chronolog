@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: ddc6b66469c4f40d12d7c5e5fbc473594febd63b26d86758eb10869c2a34804b
+machine_hash: 1c49946be5424e852162d6bb8e51037c92e095f74970eff63917711045c07046
 product: lovable
 product_name: Lovable
 record:
@@ -64,6 +64,8 @@ type: change
 # Project invites workflow**
 
 **Lovable** · 2025-08-11 · [[Themes/collaboration|Collaboration]] · Launch · [Official source](https://docs.lovable.dev/changelog) · from [[Releases/Lovable/lovable-2025-08-11-2025-08-11-96795da2|Lovable updates — 2025-08-11]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -75,7 +77,7 @@ type: change
 <!-- chronolog:begin region="context" -->
 ## Also in this release
 
-- [[Changes/Lovable/2025-08-11-lovable-business-plan|Lovable Business plan]] · Enterprise and Administration
+- [[Changes/Lovable/2025-08-11-lovable-business-plan|Lovable Business plan]] · Safety and Privacy
 - [[Changes/Lovable/2025-08-11-real-time-analytics-on-your-lovable-apps|Real-time analytics on your Lovable apps]] · Apps and Integrations
 - [[Changes/Lovable/2025-08-11-visual-edits-v2|Visual edits v2]] · Reliability and Performance
 - [[Changes/Lovable/2025-08-11-unified-credits-bar|Unified credits bar]] · Pricing Model
@@ -98,7 +100,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
+- Earliest classified record in the tracked set (unreviewed): 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

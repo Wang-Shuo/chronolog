@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: dddb6590f4f5888a24f453315814610af5dc67c2a292ef147bf4197c9a69a3b4
+machine_hash: d3935b2cacab251b9c4a89db2faa21ec07f7db20be5c9c7546e2307d2bd6b73d
 product: replit
 product_name: Replit
 record:
@@ -60,6 +60,8 @@ type: change
 # 3 Editor Experience changes in Replit updates — 2024-12-13
 
 **Replit** · 2024-12-13 · [[Themes/editor-experience|Editor Experience]] · Digest · [Official source](https://docs.replit.com/updates/2024/12/13/changelog) · from [[Releases/Replit/replit-2024-12-13-2024-12-13-bc147372|Replit updates — 2024-12-13]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -98,7 +100,7 @@ Source: https://docs.replit.com/updates/2024/12/13/changelog
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

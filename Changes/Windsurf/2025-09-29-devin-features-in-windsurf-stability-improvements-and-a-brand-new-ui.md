@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: b84be7a8ce39ff6034c864eb99085c20e013c83d1404b01912d35deaea9b9139
+machine_hash: 6adc12ea1416f1bef725c85d080a538d1bd489225633a9dda39df837a77bb055
 product: windsurf
 product_name: Windsurf
 record:
@@ -78,6 +78,8 @@ type: change
 # Devin features in Windsurf, stability improvements, and a brand new UI
 
 **Windsurf** · 2025-09-29 · [[Themes/reliability-performance|Reliability and Performance]] · Launch · [Official source](https://docs.devin.ai/desktop/changelog#v1-12-1) · from [[Releases/Windsurf/windsurf-2025-09-29-v1-12-1-c1918eb7|v1.12.1]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -108,13 +110,13 @@ type: change
 ## Nearby in Reliability and Performance
 
 - Earlier: 2025-09-29 · Dify · [[Changes/Dify/2025-09-29-3-reliability-and-performance-changes-in-1-9-1|3 Reliability and Performance changes in 1.9.1]]
-- Later: 2025-09-30 · Z.ai API · [[Changes/Z.ai API/2025-09-30-we-ve-launched-glm-4-6-the-flagship-coding-model-showcasing-enhanced-performance|We’ve launched GLM-4.6, the flagship coding model, showcasing enhanced performance…]]
+- Later: 2025-10-01 · Gemini CLI · [[Changes/Gemini CLI/2025-10-01-2-reliability-and-performance-changes-in-v0-7-0|2 Reliability and Performance changes in v0.7.0]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

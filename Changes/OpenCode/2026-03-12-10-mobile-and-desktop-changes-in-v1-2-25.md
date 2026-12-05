@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 5e5cd7471e60d8fc9e21fbcfd35d8113d97cb21b1d9fe7dc8800f9e9ae215a1a
+machine_hash: 2c1edff51b45764dc8cc54c2fc71dca324099254188d59e1affc8c91b5fc30e6
 product: opencode
 product_name: OpenCode
 record:
@@ -76,6 +76,8 @@ type: change
 # 10 Mobile and Desktop changes in v1.2.25
 
 **OpenCode** · 2026-03-12 · [[Themes/mobile-desktop|Mobile and Desktop]] · Digest · [Official source](https://opencode.ai/changelog/v1.2.25) · from [[Releases/OpenCode/opencode-2026-03-12-v1-2-25-4fca2d35|v1.2.25]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -132,7 +134,7 @@ Source: https://opencode.ai/changelog/v1.2.25
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

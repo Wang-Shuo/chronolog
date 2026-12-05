@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: a2371bc5e36d9c0e3911692333e72479ecd2ee9f0c0aeb6f676ddfd6d33aad29
+machine_hash: bbe2fbd380aef11afda94bbfb364b30a9e999f4dbc907be58e4613864f7a1d8e
 product: descript
 product_name: Descript
 record:
@@ -65,6 +65,8 @@ type: change
 # Screen Recorder
 
 **Descript** · 2020-10-21 · [[Themes/mobile-desktop|Mobile and Desktop]] · [Official source](https://feedback.descript.com/changelog/screen-recorder) · from [[Releases/Descript/descript-2020-10-21-5f8e859eda3b20621f98f30f-7a03b4c1|Screen Recorder]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -89,7 +91,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 001010ac0b225845cb3bf5fa765a11225e578823170cab9ba72feb782b5cb5a7
+machine_hash: 46fba2414b99a54bf4942d7ae8defdf070ec7d9bc79cf05bf32fda41973d21de
 product: recraft
 product_name: Recraft
 record:
@@ -60,6 +60,8 @@ type: change
 # Cost per generation
 
 **Recraft** · 2026-04-24 · [[Themes/image-generation|Image Generation]] · Launch · [Official source](https://feedback.recraft.ai/changelog/new-image-model-gpt-image-2) · from [[Releases/Recraft/recraft-2026-04-24-69ee86cdfe8b4b7e36db7f38-6d6bf0c2|New image model: GPT Image 2]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -88,7 +90,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-06-26 · Descript · [[Changes/Descript/2023-06-26-text-to-image-generation|Text-to-image generation]]
+- Earliest classified record in the tracked set (unreviewed): 2023-06-26 · Descript · [[Changes/Descript/2023-06-26-text-to-image-generation|Text-to-image generation]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

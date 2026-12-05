@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 74809dbf4af601a0ce408e1d7903d97f84107ec2f095c1f3ccf62d42cf013bdf
+machine_hash: 4ec176a8c55ae4e0449a95537b8ae90cd8d519f656bb83195c19826d6eb4e637
 product: gemini-cli
 product_name: Gemini CLI
 record:
@@ -56,6 +56,8 @@ type: change
 # 2 Agent Mode changes in v0.14.0
 
 **Gemini CLI** · 2025-11-12 · [[Themes/agent-mode|Agent Mode]] · Digest · [Official source](https://github.com/google-gemini/gemini-cli/releases/tag/v0.14.0) · from [[Releases/Gemini CLI/gemini-cli-2025-11-12-v0-14-0-github-261593844-1781244e|Release v0.14.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,7 +88,7 @@ Source: https://github.com/google-gemini/gemini-cli/releases/tag/v0.14.0
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

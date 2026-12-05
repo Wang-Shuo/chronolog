@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 041552b87bbce8aa87c3e93332ebcd1e7dca758278411f73e24aa9c665cf8b52
+machine_hash: d6f9f1298ada84c5f1b5e0921ad5d3b0f80be4e25c2c2da338e160da7f72b919
 product: runway
 product_name: Runway
 record:
@@ -59,6 +59,8 @@ type: change
 # Redesigned Sidebar
 
 **Runway** · 2024-07-09 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://runway.com/changelog) · from [[Releases/Runway/runway-2024-07-09-2024-07-09-redesigned-sidebar-be297935|Redesigned Sidebar]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -81,7 +83,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 02259c314b1209cf31e8b391355df71c485216ace32e0515f05ebe0d12e6004a
+machine_hash: 96c5b0629f525100d87c931b85d6385bfe9f9ee4c05cb2b6c5628d2679944d61
 product: ollama
 product_name: Ollama
 record:
@@ -62,6 +62,8 @@ type: change
 # Clearer error messages when cloud access fails
 
 **Ollama** · 2026-10-14 · [[Themes/account-access|Account and Access]] · [Official source](https://github.com/ollama/ollama/releases/tag/v0.40.5) · from [[Releases/Ollama/ollama-2026-10-14-v0-40-5-github-413093320-5ea8d6c0|v0.40.5]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -89,7 +91,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

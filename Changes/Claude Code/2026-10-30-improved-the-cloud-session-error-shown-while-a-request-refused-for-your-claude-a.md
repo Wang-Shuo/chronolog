@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: a30b9a54afc933d9ab687e0c4d440c7ad07665c400bad3c27c9a624bf1eb0c83
+machine_hash: b588001aa57a93cc2ed65fcaf4876b626c9cca626b4291f415e590151ab181f4
 product: claude-code
 product_name: Claude Code
 record:
@@ -44,12 +44,12 @@ record:
   title: Improved the cloud session error shown while a request refused for your claude.ai…
   type: change
 related_changes:
-- '[[Changes/Lovable/2026-10-29-log-in-with-one-click-using-google|Log in with one
-  click using Google]]'
 - '[[Changes/OpenClaw/2026-10-29-google-sign-in-client-secrets-are-now-masked-in-console-and-log-tail-output-raw|Google
   sign-in client secrets are now masked in console and log-tail output]]'
 - '[[Changes/Raycast/2026-10-29-ai-chat-offer-browser-sign-in-for-mcp-email-links|AI
   Chat: Offer browser sign-in for MCP email links]]'
+- '[[Changes/ChatGPT/2026-10-30-account-switching-is-rolling-out-to-the-chatgpt-ios-and-android-apps-you-can-sta|Account
+  switching on iOS and Android]]'
 source_release: '[[Releases/Claude Code/claude-code-2026-10-30-v2-1-314-github-428518421-b7ac83d7|claude-code-2026-10-30-v2-1-314-github-428518421-b7ac83d7]]'
 source_type: github_releases
 theme: account-access
@@ -61,6 +61,8 @@ type: change
 # Improved the cloud session error shown while a request refused for your claude.ai…
 
 **Claude Code** · 2026-10-30 · [[Themes/account-access|Account and Access]] · [Official source](https://github.com/anthropics/claude-code/releases/tag/v2.1.314) · from [[Releases/Claude Code/claude-code-2026-10-30-v2-1-314-github-428518421-b7ac83d7|v2.1.314]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,14 +89,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Account and Access
 
-- Earlier: 2026-10-29 · Raycast · [[Changes/Raycast/2026-10-29-ai-chat-offer-browser-sign-in-for-mcp-email-links|AI Chat: Offer browser sign-in for MCP email links]]
+- Earlier: 2026-10-30 · ChatGPT · [[Changes/ChatGPT/2026-10-30-account-switching-is-rolling-out-to-the-chatgpt-ios-and-android-apps-you-can-sta|Account switching on iOS and Android]]
 - Later: 2026-10-30 · OpenCode · [[Changes/OpenCode/2026-10-30-use-claude-code-in-opencode|Use Claude Code in OpenCode]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

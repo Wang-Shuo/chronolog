@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 9eb7bb4f835725d2f866a2cd7e073ddb80077393467630d2ac2b903bc6eb6656
+machine_hash: 39633d8525cfda96ca7698c7c81c34fd51528a490aa816f31ae715da51bbb722
 product: v0
 product_name: v0
 record:
@@ -58,6 +58,8 @@ type: change
 # Improved Git workflow UI on mobile devices
 
 **v0** · 2026-01-28 · [[Themes/mobile-desktop|Mobile and Desktop]] · [Official source](https://v0.app/changelog#2026-01-28) · from [[Releases/v0/v0-2026-01-28-2026-01-28-27ea870c|Bug fixes and improvements for Jan 28th]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -83,7 +85,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

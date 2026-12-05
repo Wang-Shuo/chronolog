@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: e69d3dbf98914b8bf583b5aa4f95217a897a03da7879149778233d11d8228665
+machine_hash: c562b2ebe4e3019b6df3ea9ab00a5c295dc4020fd606843cc53c0cb4f7b3573a
 product: heygen
 product_name: HeyGen
 record:
@@ -64,6 +64,8 @@ type: change
 # Upload a video (MP4, MOV, or WEBM), and it detects and removes
 
 **HeyGen** · 2026-06-08 · [[Themes/multimodal|Multimodal Input]] · [Official source](https://heygen.noticeable.news/publications/introducing-speech-cleanup) · from [[Releases/HeyGen/heygen-2026-06-08-https-heygen-noticeable-news-publications-introducing-speech-cle-f2468f36|Introducing Speech Cleanup]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -94,7 +96,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

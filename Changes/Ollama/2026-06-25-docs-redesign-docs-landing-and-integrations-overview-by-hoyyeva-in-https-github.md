@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: b7d17d4ec71cacbb4c4e61f53f1c6546f611761b65ce13eff3d68f5e7643f651
+machine_hash: e8301388e2e785eeb13660db1a02d716087808069d8b80ce7b5abc461bc1a2a3
 product: ollama
 product_name: Ollama
 record:
@@ -58,6 +58,8 @@ type: change
 # docs: redesign docs landing and integrations overview
 
 **Ollama** · 2026-06-25 · [[Themes/apps-integrations|Apps and Integrations]] · [Official source](https://github.com/ollama/ollama/releases/tag/v0.30.11) · from [[Releases/Ollama/ollama-2026-06-25-v0-30-11-github-344434965-aea66c2d|v0.30.11]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -69,7 +71,6 @@ type: change
 <!-- chronolog:begin region="context" -->
 ## Also in this release
 
-- [[Changes/Ollama/2026-06-25-docs-document-max-think-level-by-parthsareen-in-https-github-com-ollama-ollama-p|docs: document max think level]] · Files and Data
 - [[Changes/Ollama/2026-06-25-3-model-support-changes-in-v0-30-11|3 Model Support changes in v0.30.11]] · Model Support
 - [[Changes/Ollama/2026-06-25-llm-size-mmproj-offload-by-projector-memory-by-dhiltgen-in-https-github-com-olla|llm: size mmproj offload by projector memory]] · Reliability and Performance
 - [[Changes/Ollama/2026-06-25-10-other-changes-in-v0-30-11|10 other changes in v0.30.11]] · Other changes
@@ -85,7 +86,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

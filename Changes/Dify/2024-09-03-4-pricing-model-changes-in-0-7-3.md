@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 5efea235c00d8aa888fa8b84cdc4f4f005d22bf10095d495df5377a5f247db77
+machine_hash: c166e7e0cfdd5274fca86fd766c06ad0ab5057804bd13ad27b70943f01647c59
 product: dify
 product_name: Dify
 record:
@@ -49,10 +49,10 @@ record:
   title: 4 Pricing Model changes in 0.7.3
   type: change
 related_changes:
+- '[[Changes/Suno/2024-08-12-effective-immediately-all-pro-premier-creators-will-receive-50-free-credits-per|Pro
+  / Premier creators now get 50 credits per day]]'
 - '[[Changes/Aider/2024-08-13-improved-token-and-cost-reporting-for-infinite-output|Improved
   token and cost reporting for infinite output]]'
-- '[[Changes/Descript/2024-08-14-ai-usage-monitoring-in-settings|AI Usage monitoring
-  in Settings]]'
 - '[[Changes/Aider/2024-08-20-improved-cost-estimate-logic-for-caching|Improved cost
   estimate logic for caching]]'
 source_release: '[[Releases/Dify/dify-2024-09-03-0-7-3-github-173123686-c526228f|dify-2024-09-03-0-7-3-github-173123686-c526228f]]'
@@ -66,6 +66,8 @@ type: change
 # 4 Pricing Model changes in 0.7.3
 
 **Dify** · 2024-09-03 · [[Themes/pricing-model|Pricing Model]] · Digest · [Official source](https://github.com/langgenius/dify/releases/tag/0.7.3) · from [[Releases/Dify/dify-2024-09-03-0-7-3-github-173123686-c526228f|v0.7.3]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -104,7 +106,7 @@ Source: https://github.com/langgenius/dify/releases/tag/0.7.3
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

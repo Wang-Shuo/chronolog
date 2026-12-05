@@ -1,24 +1,24 @@
 ---
 card_id: gamma-2026-10-26-ee0e9b
 date: '2026-10-26'
-description: 'Gamma · 2026-10-26 · Presentation Creation: PowerPoint exports better
-  preserve custom fonts in multilingual text, equations, and table emoji and layouts.
-  Tall…'
+description: 'Gamma · 2026-10-26 · Files and Data: PowerPoint exports better preserve
+  custom fonts in multilingual text, equations, and table emoji and layouts. Tall
+  charts…'
 diffusion:
-  first_in_tracked: '[[Changes/Synthesia/2021-07-09-you-can-now-import-powerpoint-presentations-and-turn-them-into-engaging-videos|Import
-    PowerPoint presentations]]'
+  first_in_tracked: '[[Changes/Descript/2019-09-18-in-document-export-there-s-a-field-where-the-user-can-add-the-number-of-seconds|Timecode
+    offset]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 1935
+  lag_days: 2595
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
-  theme: presentation-creation
+  theme: file-data
   tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: c80166b91a70b731942c3182b59da78d3c6125aece6f598950c0a4f735739aee
+machine_hash: e32db98bff7a738ffa6fd8f629b4ee77e642bc11a1d7cded5645fc87f7729833
 product: gamma
 product_name: Gamma
 record:
@@ -43,19 +43,27 @@ record:
   slug: exports-that-stay-closer-to-your-design
   source_release: gamma-2026-10-26-6adfa60dfb9f73d63d1f52fd-593d6949
   source_type: gamma_changelog
-  theme: presentation-creation
+  theme: file-data
+  theme_resolution: evidence-bound-semantic-review-v1
+  theme_review:
+    rationale: Export fidelity to PowerPoint and Slides improves; the change is file
+      conversion/output rather than new slide creation.
+    reviewed_on: '2026-11-11'
+    reviewer: Codex · archived-evidence semantic review
+    source_sha256: 8f91547488b30d14ab1373f374b38ec6513705230c871bb9035027fd7d97e1b2
+    theme: file-data
   title: Exports that stay closer to your design
   type: change
 related_changes:
-- '[[Changes/Microsoft 365 Copilot/2026-10-06-reference-files-saved-in-sharepoint-libraries-and-onedrive-folders-when-creating|Reference
-  files saved in SharePoint libraries and OneDrive folders when creating…]]'
-- '[[Changes/Microsoft 365 Copilot/2026-10-06-create-custom-skills-in-copilot-in-powerpoint-windows-powerpoint|Create
-  custom skills in Copilot in PowerPoint Windows (PowerPoint)]]'
-- '[[Changes/Synthesia/2026-10-23-bring-a-powerpoint-deck-into-synthesia-and-choose-redesign-it-as-a-dynamic-syren|Turn
-  PowerPoint decks into Syren videos]]'
+- '[[Changes/AnythingLLM/2026-10-26-2-files-and-data-changes-in-v1-19-0|2 Files and
+  Data changes in v1.19.0]]'
+- '[[Changes/Claude Code/2026-10-26-improved-the-artifact-tool-s-choice-between-a-page-and-a-document-explainers-and|Improved
+  the Artifact tool''s choice between a page and a document]]'
+- '[[Changes/Gamma/2026-10-26-previews-that-match-your-format|Previews that match
+  your format]]'
 source_release: '[[Releases/Gamma/gamma-2026-10-26-6adfa60dfb9f73d63d1f52fd-593d6949|gamma-2026-10-26-6adfa60dfb9f73d63d1f52fd-593d6949]]'
 source_type: gamma_changelog
-theme: presentation-creation
+theme: file-data
 title: Exports that stay closer to your design
 type: change
 ---
@@ -63,7 +71,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # Exports that stay closer to your design
 
-**Gamma** · 2026-10-26 · [[Themes/presentation-creation|Presentation Creation]] · Launch · [Official source](https://ideas.gamma.app/changelog/whats-new-in-gamma-septemberoctober-2026) · from [[Releases/Gamma/gamma-2026-10-26-6adfa60dfb9f73d63d1f52fd-593d6949|What’s new in Gamma  /  September–October 2026]]
+**Gamma** · 2026-10-26 · [[Themes/file-data|Files and Data]] · Launch · [Official source](https://ideas.gamma.app/changelog/whats-new-in-gamma-septemberoctober-2026) · from [[Releases/Gamma/gamma-2026-10-26-6adfa60dfb9f73d63d1f52fd-593d6949|What’s new in Gamma  /  September–October 2026]]
+
+Theme classification reviewed: 2026-11-11 · Codex · archived-evidence semantic review. This is not a capability launch-date review.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -81,16 +91,16 @@ type: change
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Presentation Creation
+## Nearby in Files and Data
 
-- Earlier: 2026-10-23 · Synthesia · [[Changes/Synthesia/2026-10-23-bring-a-powerpoint-deck-into-synthesia-and-choose-redesign-it-as-a-dynamic-syren|Turn PowerPoint decks into Syren videos]]
-- Later: 2026-10-27 · Microsoft 365 Copilot · [[Changes/Microsoft 365 Copilot/2026-10-27-insights-new-copilot-metrics-available-web-microsoft-365-copilot|Insights - New Copilot Metrics Available Web (Microsoft 365 Copilot)]]
+- Earlier: 2026-10-26 · Claude Code · [[Changes/Claude Code/2026-10-26-improved-the-artifact-tool-s-choice-between-a-page-and-a-document-explainers-and|Improved the Artifact tool's choice between a page and a document]]
+- Later: 2026-10-27 · Google Antigravity · [[Changes/Google Antigravity/2026-10-27-built-in-browser-and-attachments-of-any-file-type|Built-in browser and attachments of any file type]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2021-07-09 · Synthesia · [[Changes/Synthesia/2021-07-09-you-can-now-import-powerpoint-presentations-and-turn-them-into-engaging-videos|Import PowerPoint presentations]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-in-document-export-there-s-a-field-where-the-user-can-add-the-number-of-seconds|Timecode offset]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

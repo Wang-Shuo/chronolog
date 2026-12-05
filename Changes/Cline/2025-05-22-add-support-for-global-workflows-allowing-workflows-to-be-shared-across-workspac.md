@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 8e28fbd42508c8819cb68b385c369241e2ed764e59ab4b91ae7b1fc6c0145f09
+machine_hash: a97e9b6f1c9a4380d7a18983a52f4ea54ba255233b87995cc518d25f76bde44d
 product: cline
 product_name: Cline
 record:
@@ -47,10 +47,11 @@ record:
     workspaces…
   type: change
 related_changes:
+- '[[Changes/Cline/2025-05-16-add-collapsible-recent-task-list-allowing-users-to-hide-their-task-history-when|Add
+  collapsible recent task list, allowing users to hide their task history…]]'
 - '[[Changes/Replit/2025-05-16-viewer-seats-for-replit-teams|Viewer seats for Replit
   Teams]]'
 - '[[Changes/ElevenLabs/2025-05-19-voices|Voices]]'
-- '[[Changes/Descript/2025-05-20-drive-invite-links|Drive invite links]]'
 source_release: '[[Releases/Cline/cline-2025-05-22-v3-17-2-github-220508945-79432c34|cline-2025-05-22-v3-17-2-github-220508945-79432c34]]'
 source_type: github_releases
 theme: collaboration
@@ -62,6 +63,8 @@ type: change
 # Add support for global workflows, allowing workflows to be shared across workspaces…
 
 **Cline** · 2025-05-22 · [[Themes/collaboration|Collaboration]] · [Official source](https://github.com/cline/cline/releases/tag/v3.17.2) · from [[Releases/Cline/cline-2025-05-22-v3-17-2-github-220508945-79432c34|v3.17.2]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -79,14 +82,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Collaboration
 
-- Earlier: 2025-05-20 · Descript · [[Changes/Descript/2025-05-20-drive-invite-links|Drive invite links]]
+- Earlier: 2025-05-19 · ElevenLabs · [[Changes/ElevenLabs/2025-05-19-voices|Voices]]
 - Later: 2025-05-23 · Replit · [[Changes/Replit/2025-05-23-team-member-app-transfers|Team member app transfers]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
+- Earliest classified record in the tracked set (unreviewed): 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -7,7 +7,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: ea9079a20746f62c760d1f02aed813b967ae53d69d68735baf45d80b6547d8be
+machine_hash: 0d64b77697ba60cc054664bab4ef39a18cbb8de2f38f310941d8daa4af142354
 product: descript
 product_name: Descript
 record:
@@ -76,7 +76,7 @@ Source: https://feedback.descript.com/changelog/release-roundupapril-16th-2026
 ## Also in this release
 
 - [[Changes/Descript/2026-04-16-the-hedra-character-2-avatar-video-generation-model-https-help-descript-com-hc-e|The Hedra Character 2 avatar video generation…]] · Video Generation
-- [[Changes/Descript/2026-04-16-underlord-https-help-descript-com-hc-en-us-articles-36803785502221-underlord-bet|Underlord…]] · Editor Experience
+- [[Changes/Descript/2026-04-16-underlord-https-help-descript-com-hc-en-us-articles-36803785502221-underlord-bet|Underlord…]] · Model Support
 - [[Changes/Descript/2026-04-16-announcing-the-descript-customer-obsession-hackathon-telethon-may-14-15|Announcing—the Descript Customer Obsession Hackathon Telethon (May 14–15)]] · Collaboration
 - [[Changes/Descript/2026-04-16-the-api-also-supports-model-context-protocol-mcp-connections-so-you-can-take-act|The API also supports Model Context Protocol (MCP) connections so you can take…]] · Apps and Integrations
 - [[Changes/Descript/2026-04-16-descript-api-in-open-beta|Descript API in open beta]] · Developer Workflow

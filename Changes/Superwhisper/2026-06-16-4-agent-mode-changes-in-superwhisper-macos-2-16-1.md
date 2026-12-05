@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 238df7ddc6fc0fb0bb89e2ba9c120859e65306e09450ae4f0ba302a4864a04a3
+machine_hash: 141f72218bae3d4c670cf47c16d357dbb95251cb8989ced4778708080961b2ac
 product: superwhisper
 product_name: Superwhisper
 record:
@@ -63,6 +63,8 @@ type: change
 # 4 Agent Mode changes in Superwhisper macOS 2.16.1
 
 **Superwhisper** · 2026-06-16 · [[Themes/agent-mode|Agent Mode]] · Digest · [Official source](https://superwhisper.com/changelog?platform=macos) · from [[Releases/Superwhisper/superwhisper-2026-06-16-macos-2-16-1-224c45c2|Superwhisper macOS 2.16.1]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -96,7 +98,7 @@ Source: https://superwhisper.com/changelog?platform=macos
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

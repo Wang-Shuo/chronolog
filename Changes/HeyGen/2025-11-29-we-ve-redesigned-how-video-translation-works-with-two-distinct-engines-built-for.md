@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 69066872b8d7200e549f51edeb67c3effb96a7aa0cd9b2ee33953113d8e652a4
+machine_hash: 33a90bb409c55260acbd2bbb2f0a65aca29bd74c7fc895be30581668c2e67981
 product: heygen
 product_name: HeyGen
 record:
@@ -60,6 +60,8 @@ type: change
 # We've redesigned how video translation works with two distinct engines built…
 
 **HeyGen** · 2025-11-29 · [[Themes/multimodal|Multimodal Input]] · [Official source](https://heygen.noticeable.news/publications/new-translation-engines) · from [[Releases/HeyGen/heygen-2025-11-29-https-heygen-noticeable-news-publications-new-translation-engine-fb8ee5f9|New translation engines]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,7 +88,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

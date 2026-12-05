@@ -1,24 +1,13 @@
 ---
 card_id: google-antigravity-2026-08-07-a5c81a
 date: '2026-08-07'
-description: 'Google Antigravity · 2026-08-07 · Apps and Integrations: Conversations
-  with long histories now open faster, improved custom hooks and subagents behavior,
-  and…'
-diffusion:
-  first_in_tracked: '[[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If
-    you have a recording with each speaker with a different microphone, or saved…]]'
-  inference: No adoption, equivalence, or causation claim.
-  lag_days: 2793
-  relation: same-theme-chronology
-  role: later-observed
-  scope: tracked-products-only
-  theme: apps-integrations
-  tracked_products_count: 45
+description: 'Google Antigravity · 2026-08-07 · Other changes: Conversations with
+  long histories now open faster, improved custom hooks and subagents behavior, and…'
 evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 985b295d0d34f8407167c4655e084e578c4e74e4a9e13d2d6b989baf04ace9d6
+machine_hash: 107f8a0d31a3e6abc187efed1428f3e9053b64d78e2e6e99fa3d79586cf752cb
 product: google-antigravity
 product_name: Google Antigravity
 record:
@@ -44,32 +33,20 @@ record:
   slug: faster-long-conversations-more-reliable-hooks-and-subagents
   source_release: google-antigravity-2026-08-07-rel-hub-2-6-0-1cc55d28
   source_type: antigravity_changelog
-  theme: apps-integrations
-  theme_matches:
-  - matched_terms:
-    - subagents
-    score: 50
-    theme: agent-mode
-  - matched_terms:
-    - administrator
-    score: 50
-    theme: enterprise-admin
-  - matched_terms:
-    - faster
-    score: 50
-    theme: reliability-performance
-  theme_resolution: manual-semantic-rule-v1
+  theme: uncategorized
+  theme_resolution: evidence-bound-semantic-review-v1
+  theme_review:
+    rationale: The summary combines conversation loading, hooks/subagents, administrator
+      policy enforcement and several interface fixes without one primary event.
+    reviewed_on: '2026-11-11'
+    reviewer: Codex · archived-evidence semantic review
+    source_sha256: 750731c4ffda4550250e0fcca3bbbfa810a6d5c3063e1c046819f574521354bb
+    theme: uncategorized
   title: Faster long conversations, more reliable hooks and subagents
   type: change
-related_changes:
-- '[[Changes/Devin/2026-08-07-request-channel-access-from-slack|Request Channel Access
-  from Slack]]'
-- '[[Changes/Devin/2026-08-07-mcp-connection-improvements|MCP Connection Improvements]]'
-- '[[Changes/Google Antigravity/2026-08-07-2-apps-and-integrations-changes-in-hub-v2-6-0-faster-long-conversations|2
-  Apps and Integrations changes in HUB v2.6.0 — Faster long conversations…]]'
 source_release: '[[Releases/Google Antigravity/google-antigravity-2026-08-07-rel-hub-2-6-0-1cc55d28|google-antigravity-2026-08-07-rel-hub-2-6-0-1cc55d28]]'
 source_type: antigravity_changelog
-theme: apps-integrations
+theme: uncategorized
 title: Faster long conversations, more reliable hooks and subagents
 type: change
 ---
@@ -77,7 +54,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # Faster long conversations, more reliable hooks and subagents
 
-**Google Antigravity** · 2026-08-07 · [[Themes/apps-integrations|Apps and Integrations]] · [Official source](https://antigravity.google/releases?tab=hub&version=2.6.0) · from [[Releases/Google Antigravity/google-antigravity-2026-08-07-rel-hub-2-6-0-1cc55d28|HUB v2.6.0 — Faster long conversations, more reliable hooks and subagents]]
+**Google Antigravity** · 2026-08-07 · Other changes · [Official source](https://antigravity.google/releases?tab=hub&version=2.6.0) · from [[Releases/Google Antigravity/google-antigravity-2026-08-07-rel-hub-2-6-0-1cc55d28|HUB v2.6.0 — Faster long conversations, more reliable hooks and subagents]]
+
+Theme classification reviewed: 2026-11-11 · Codex · archived-evidence semantic review. This is not a capability launch-date review.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -101,16 +80,11 @@ type: change
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Apps and Integrations
 
-- Earlier: 2026-08-07 · Devin · [[Changes/Devin/2026-08-07-mcp-connection-improvements|MCP Connection Improvements]]
-- Later: 2026-08-08 · Claude Code · [[Changes/Claude Code/2026-08-08-3-apps-and-integrations-changes-in-v2-1-225|3 Apps and Integrations changes in v2.1.225]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
-## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

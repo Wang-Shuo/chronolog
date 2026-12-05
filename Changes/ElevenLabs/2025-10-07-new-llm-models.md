@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 0cbb07197d0db52acd98840e8792ccc99a3bf994f8eedcc312dcb49149dd8d51
+machine_hash: fef7d9782753de297ef23d29b8d95263073021fa518dbec46710d6d80aa25090
 product: elevenlabs
 product_name: ElevenLabs
 record:
@@ -69,6 +69,8 @@ type: change
 # New LLM Models
 
 **ElevenLabs** · 2025-10-07 · [[Themes/model-support|Model Support]] · Launch · [Official source](https://elevenlabs.io/docs/changelog/2025/10/7) · from [[Releases/ElevenLabs/elevenlabs-2025-10-07-2025-10-07-a74f7acb|ElevenLabs updates — 2025-10-07]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -93,7 +95,6 @@ type: change
 - [[Changes/ElevenLabs/2025-10-07-voice-management|Voice Management]] · Voice and Audio
 - [[Changes/ElevenLabs/2025-10-07-python-sdk|Python SDK]] · Apps and Integrations
 - [[Changes/ElevenLabs/2025-10-07-agents-platform-821aa5|Agents Platform]] · Agent Mode
-- [[Changes/ElevenLabs/2025-10-07-sdk-releases|SDK Releases]] · Apps and Integrations
 - [[Changes/ElevenLabs/2025-10-07-voice-management-a4407c|Voice Management]] · Voice and Audio
 - [[Changes/ElevenLabs/2025-10-07-agents-platform-f78196|Agents Platform]] · Agent Mode
 - [[Changes/ElevenLabs/2025-10-07-websocket-events|WebSocket Events]] · Agent Mode
@@ -110,7 +111,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

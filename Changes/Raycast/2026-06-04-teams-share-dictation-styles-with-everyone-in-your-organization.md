@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 37ff9901bf6c6d21a5b4ecd28c1b99635d4dc855c68eaac2c56176b1a6760c2a
+machine_hash: b220980f95503c9a57c60f8109a05f95eb953b226218ae27c73cc8b77e9dc1e6
 product: raycast
 product_name: Raycast
 record:
@@ -58,6 +58,8 @@ type: change
 # Teams: Share Dictation Styles with everyone in your organization
 
 **Raycast** · 2026-06-04 · [[Themes/voice|Voice and Audio]] · [Official source](https://www.raycast.com/changelog/macos/0-63) · from [[Releases/Raycast/raycast-2026-06-04-macos-0-63-4cf00a40|Raycast macos 0.63]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -72,7 +74,7 @@ type: change
 - [[Changes/Raycast/2026-06-04-2-interface-experience-changes-in-raycast-macos-0-63|2 Interface Experience changes in Raycast macos 0.63]] · Interface Experience
 - [[Changes/Raycast/2026-06-04-teams-share-ai-commands-with-your-whole-team|Teams: Share AI Commands with your whole team]] · Collaboration
 - [[Changes/Raycast/2026-06-04-2-reliability-and-performance-changes-in-raycast-macos-0-63|2 Reliability and Performance changes in Raycast macos 0.63]] · Reliability and Performance
-- [[Changes/Raycast/2026-06-04-root-search-improved-ranking-for-localized-apps-and-settings-when-using-the-non|Root Search: Improved ranking for localized apps and settings when using…]] · Apps and Integrations
+- [[Changes/Raycast/2026-06-04-root-search-improved-ranking-for-localized-apps-and-settings-when-using-the-non|Root Search: Improved ranking for localized apps and settings when using…]] · Interface Experience
 - [[Changes/Raycast/2026-06-04-teams-can-now-share-ai-agents-ai-commands-and-dictation-styles-across-the-organi|Teams can now share AI Agents, AI Commands, and Dictation Styles across…]] · Voice and Audio
 - [[Changes/Raycast/2026-06-04-teams-share-ai-agents-across-your-organization|Teams: Share AI Agents across your organization]] · Agent Mode
 - [[Changes/Raycast/2026-06-04-9-other-changes-in-raycast-macos-0-63|9 other changes in Raycast macos 0.63]] · Other changes
@@ -88,7 +90,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

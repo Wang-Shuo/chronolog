@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 1f803407c366d3a3b6240755aa7e4da07a392687a28540db7beb58eda754555c
+machine_hash: b32f75e3e9ba843d1de493f8e45820bf3bcc73ca69aba518aca5499f79f5dac6
 product: ollama
 product_name: Ollama
 record:
@@ -60,6 +60,8 @@ type: change
 # Improved performance when sending follow up messages in `ollama run` or via the API
 
 **Ollama** · 2024-01-03 · [[Themes/reliability-performance|Reliability and Performance]] · [Official source](https://github.com/ollama/ollama/releases/tag/v0.1.18) · from [[Releases/Ollama/ollama-2024-01-03-v0-1-18-github-134950093-b924051a|v0.1.18]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -85,7 +87,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

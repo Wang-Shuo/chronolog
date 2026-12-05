@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 21b310c49d0d489f250b39fcc30bbf8cf3ddd6964ea7867c39325ea3e053b479
+machine_hash: acc4c4ce236f2cac54333689cd48b3ed45d09a8aaa3ade200980df55a9040c3b
 product: elevenlabs
 product_name: ElevenLabs
 record:
@@ -60,6 +60,8 @@ type: change
 # Python SDK
 
 **ElevenLabs** · 2026-08-31 · [[Themes/multimodal|Multimodal Input]] · Launch · [Official source](https://elevenlabs.io/docs/changelog/2026/8/31) · from [[Releases/ElevenLabs/elevenlabs-2026-08-31-2026-08-31-cce0450b|ElevenLabs updates — 2026-08-31]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -73,10 +75,9 @@ type: change
 
 - [[Changes/ElevenLabs/2026-08-31-dubbing|Dubbing]] · Files and Data
 - [[Changes/ElevenLabs/2026-08-31-elevenlabs-cli|ElevenLabs CLI]] · Agent Mode
-- [[Changes/ElevenLabs/2026-08-31-sdk-releases|SDK releases]] · Apps and Integrations
 - [[Changes/ElevenLabs/2026-08-31-elevenagents|ElevenAgents]] · Agent Mode
 - [[Changes/ElevenLabs/2026-08-31-javascript-sdk|JavaScript SDK]] · Apps and Integrations
-- [[Changes/ElevenLabs/2026-08-31-android-sdk|Android SDK]] · Mobile and Desktop
+- [[Changes/ElevenLabs/2026-08-31-android-sdk|Android SDK]] · Apps and Integrations
 - [[Changes/ElevenLabs/2026-08-31-elevenagents-ca07b9|ElevenAgents]] · Multimodal Input
 <!-- chronolog:end -->
 
@@ -90,7 +91,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

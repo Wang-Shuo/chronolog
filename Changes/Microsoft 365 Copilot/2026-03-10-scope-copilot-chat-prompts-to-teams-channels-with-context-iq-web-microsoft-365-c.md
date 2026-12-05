@@ -1,24 +1,24 @@
 ---
 card_id: microsoft-365-copilot-2026-03-10-358d1c
 date: '2026-03-10'
-description: 'Microsoft 365 Copilot · 2026-03-10 · Context Window: You can now search
+description: 'Microsoft 365 Copilot · 2026-03-10 · Collaboration: You can now search
   for and select Microsoft Teams channels in Context IQ to ground Copilot Chat prompts
   in…'
 diffusion:
-  first_in_tracked: '[[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click
-    to select a range]]'
+  first_in_tracked: '[[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create
+    a team here: (source link)]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 2365
+  lag_days: 2615
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
-  theme: context-window
+  theme: collaboration
   tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 5854adcf61c76ff7edef226e21fc3ade748cb4b584f5e9e59fd6e74495bfa0e8
+machine_hash: 505e1c681e0fb8615d2e472372f205ed5e72100da94a2a0d0c845e7ded846581
 product: microsoft-365-copilot
 product_name: Microsoft 365 Copilot
 record:
@@ -41,19 +41,20 @@ record:
   slug: scope-copilot-chat-prompts-to-teams-channels-with-context-iq-web-microsoft-365-c
   source_release: microsoft-365-copilot-2026-03-10-2026-03-10-6ec3223f
   source_type: m365_copilot_changelog
-  theme: context-window
+  theme: collaboration
+  theme_resolution: semantic-boundary-review-v1
   title: Scope Copilot Chat prompts to Teams channels with Context IQ…
   type: change
 related_changes:
-- '[[Changes/Open WebUI/2026-03-08-2-context-window-changes-in-v0-8-9|2 Context Window
-  changes in v0.8.9]]'
-- '[[Changes/OpenCode/2026-03-09-core-send-context-1m-2025-08-07-beta-header-to-gitlab-to-enable-1m-context-windo|Core
-  Send context-1m-2025-08-07 beta header to GitLab to enable 1M context window]]'
-- '[[Changes/Codex CLI/2026-03-10-4-context-window-changes-in-rust-v0-113-0|4 Context
-  Window changes in rust-v0.113.0]]'
+- '[[Changes/OpenCode/2026-03-08-core-allow-beta-channel-to-share-database-with-stable-channel|Core
+  Allow beta channel to share database with stable channel]]'
+- "[[Changes/Open WebUI/2026-03-09-teams-webhook-crash-fixed-a-typeerror-crash-in-the-teams-webhook-handler-when-us|\U0001F4E8
+  Teams webhook crash. Fixed a TypeError crash in the Teams webhook handler…]]"
+- '[[Changes/Codex CLI/2026-03-10-14117-feat-otel-centralize-otel-metric-names-and-shared-tag-builders-owenlin0|♯14117
+  feat(otel): Centralize OTEL metric names and shared tag builders @owenlin0]]'
 source_release: '[[Releases/Microsoft 365 Copilot/microsoft-365-copilot-2026-03-10-2026-03-10-6ec3223f|microsoft-365-copilot-2026-03-10-2026-03-10-6ec3223f]]'
 source_type: m365_copilot_changelog
-theme: context-window
+theme: collaboration
 title: Scope Copilot Chat prompts to Teams channels with Context IQ…
 type: change
 ---
@@ -61,7 +62,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # Scope Copilot Chat prompts to Teams channels with Context IQ…
 
-**Microsoft 365 Copilot** · 2026-03-10 · [[Themes/context-window|Context Window]] · Launch · [Official source](https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes#march-10-2026) · from [[Releases/Microsoft 365 Copilot/microsoft-365-copilot-2026-03-10-2026-03-10-6ec3223f|Microsoft 365 Copilot updates — 2026-03-10]]
+**Microsoft 365 Copilot** · 2026-03-10 · [[Themes/collaboration|Collaboration]] · Launch · [Official source](https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes#march-10-2026) · from [[Releases/Microsoft 365 Copilot/microsoft-365-copilot-2026-03-10-2026-03-10-6ec3223f|Microsoft 365 Copilot updates — 2026-03-10]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -85,16 +88,16 @@ type: change
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Context Window
+## Nearby in Collaboration
 
-- Earlier: 2026-03-10 · Codex CLI · [[Changes/Codex CLI/2026-03-10-4-context-window-changes-in-rust-v0-113-0|4 Context Window changes in rust-v0.113.0]]
-- Later: 2026-03-10 · Notion · [[Changes/Notion/2026-03-10-dashboard-views-are-a-new-database-view-for-better-visibility-and-context-this-l|Visualize progress with dashboard views]]
+- Earlier: 2026-03-10 · Codex CLI · [[Changes/Codex CLI/2026-03-10-14117-feat-otel-centralize-otel-metric-names-and-shared-tag-builders-owenlin0|♯14117 feat(otel): Centralize OTEL metric names and shared tag builders @owenlin0]]
+- Later: 2026-03-11 · GitHub Copilot CLI · [[Changes/GitHub Copilot CLI/2026-03-11-session-export-header-renders-each-field-on-its-own-line-in-shared-gists|Session export header renders each field on its own line in shared gists]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
+- Earliest classified record in the tracked set (unreviewed): 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

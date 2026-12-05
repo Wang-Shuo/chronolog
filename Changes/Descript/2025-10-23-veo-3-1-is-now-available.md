@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: e7c4ca37f2c06f9c0d96a93321a1f4decc6e2a9f279607ae4fac636fb5ba8e40
+machine_hash: b5c6fbda33f61b0947517a56c2b36f030d4e6b2286c5d121e408d0365846e8a4
 product: descript
 product_name: Descript
 record:
@@ -74,6 +74,8 @@ type: change
 # Veo 3.1 is now available
 
 **Descript** · 2025-10-23 · [[Themes/video-generation|Video Generation]] · Launch · [Official source](https://feedback.descript.com/changelog/release-roundupoctober-23rd-2025) · from [[Releases/Descript/descript-2025-10-23-68faa249aae7b47cd5e72ea1-b70e43a4|Release roundup—October 23rd, 2025]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -104,7 +106,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-10-21 · Descript · [[Changes/Descript/2020-10-21-descript-now-supports-additional-video-editing-features-to-help-you-create-profe|Descript now supports additional video editing features to help you create…]]
+- Earliest classified record in the tracked set (unreviewed): 2020-10-21 · Descript · [[Changes/Descript/2020-10-21-descript-now-supports-additional-video-editing-features-to-help-you-create-profe|Descript now supports additional video editing features to help you create…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

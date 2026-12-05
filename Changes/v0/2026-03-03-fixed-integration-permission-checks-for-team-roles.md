@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: fix
-machine_hash: c9813f15f6995b63006bc8da41c58602336061ea26dea8da0a2ecf5125a19d46
+machine_hash: 7d03c9740e2f58641e4b64442e1c850e2e876d7d1236d46e070599d49d8c0544
 product: v0
 product_name: v0
 record:
@@ -62,6 +62,8 @@ type: change
 # Fixed integration permission checks for team roles
 
 **v0** · 2026-03-03 · [[Themes/safety-privacy|Safety and Privacy]] · Fix · [Official source](https://v0.app/changelog#2026-03-03) · from [[Releases/v0/v0-2026-03-03-2026-03-03-489f9d67|Bug fixes and improvements for Mar 3rd]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -89,7 +91,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

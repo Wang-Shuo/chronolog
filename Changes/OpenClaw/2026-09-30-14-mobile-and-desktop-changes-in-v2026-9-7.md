@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: aa8e2df45aa2c631f65bd93b8669f1cddab6125d0cf84a54b6d44d0c616db3ab
+machine_hash: 50dbb1af787fc8eee357ca55eb4b56488335b9e8725e5cef33edad85e3129d3d
 product: openclaw
 product_name: OpenClaw
 record:
@@ -109,9 +109,10 @@ record:
   title: 14 Mobile and Desktop changes in v2026.9.7
   type: change
 related_changes:
+- '[[Changes/Codex CLI/2026-09-29-4-mobile-and-desktop-changes-in-rust-v0-159-0|4
+  Mobile and Desktop changes in rust-v0.159.0]]'
 - '[[Changes/Codex CLI/2026-09-29-suppressed-console-windows-flashing-on-windows-when-codex-launches-background-pr|Suppressed
   console windows flashing on Windows when Codex launches background…]]'
-- '[[Changes/Windsurf/2026-09-29-devin-desktop|Devin Desktop]]'
 - '[[Changes/Google Antigravity/2026-09-30-on-windows-and-linux-a-left-click-on-the-tray-icon-now-reopens-or-focuses-the-an|On
   Windows and Linux, a left-click on the tray icon now reopens or focuses…]]'
 source_release: '[[Releases/OpenClaw/openclaw-2026-09-30-v2026-9-7-3d25d2bd|openclaw-2026-09-30-v2026-9-7-3d25d2bd]]'
@@ -125,6 +126,8 @@ type: change
 # 14 Mobile and Desktop changes in v2026.9.7
 
 **OpenClaw** · 2026-09-30 · [[Themes/mobile-desktop|Mobile and Desktop]] · Digest · [Official source](https://docs.openclaw.ai/releases/2026.9.7) · from [[Releases/OpenClaw/openclaw-2026-09-30-v2026-9-7-3d25d2bd|v2026.9.7]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -197,7 +200,7 @@ Source: https://docs.openclaw.ai/releases/2026.9.7
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

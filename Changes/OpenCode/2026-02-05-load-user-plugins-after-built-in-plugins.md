@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: b1ff7c4e1c5da283ff9730881b989e208c99484ff3e3f27b2e0a527404485544
+machine_hash: 7d3dee5ed1a0c786b1863a4c120398820e08189974d2083010301f851e6d745e
 product: opencode
 product_name: OpenCode
 record:
@@ -57,6 +57,8 @@ type: change
 # Load user plugins after built-in plugins
 
 **OpenCode** · 2026-02-05 · [[Themes/apps-integrations|Apps and Integrations]] · Launch · [Official source](https://opencode.ai/changelog/v1.1.53) · from [[Releases/OpenCode/opencode-2026-02-05-v1-1-53-1191d0ef|v1.1.53]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -85,7 +87,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

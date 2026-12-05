@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: change
-machine_hash: bf31d717d8e0ac2bcf2900da8990dc4b24979659e3c0054da82b83ec211cba97
+machine_hash: 95371541b51d1125a0e24611dff970640c8df0ecb61252dad7283bca320201f6
 product: chatgpt
 product_name: ChatGPT
 record:
@@ -58,6 +58,14 @@ record:
     score: 50
     theme: agent-mode
   theme_resolution: manual-semantic-rule-v2
+  theme_review:
+    rationale: 'Capability evidence also supports this primary theme: Delegate longer
+      research and artifact-creation tasks across connected apps and files to ChatGPT
+      Work.'
+    reviewed_on: '2026-11-10'
+    reviewer: Codex · archived-evidence semantic review
+    source_sha256: a7e9afd938716424af4f5293ed2358f3bd3ab66d8fd439037e982cb990873771
+    theme: agent-mode
   title: ChatGPT Work is an agent for longer, more involved tasks
   type: change
 related_changes:
@@ -78,6 +86,8 @@ type: change
 # ChatGPT Work is an agent for longer, more involved tasks
 
 **ChatGPT** · 2026-07-09 · [[Themes/agent-mode|Agent Mode]] · [Official source](https://help.openai.com/en/articles/6825453-chatgpt-release-notes#introducing-chatgpt-work) · from [[Releases/ChatGPT/chatgpt-2026-07-09-introducing-chatgpt-work-eff9f272|Introducing ChatGPT Work]]
+
+Theme classification reviewed: 2026-11-10 · Codex · archived-evidence semantic review. This is not a capability launch-date review.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -104,7 +114,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

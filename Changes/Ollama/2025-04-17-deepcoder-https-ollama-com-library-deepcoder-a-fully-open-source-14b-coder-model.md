@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: d72af78bd23fcc840600145f78c3598ff040b1d4c18af3b858ab5468e8bc729b
+machine_hash: 2c2028999bf826b9336893c09c722c32948e3590f859171c787bca2689bdccd5
 product: ollama
 product_name: Ollama
 record:
@@ -64,6 +64,8 @@ type: change
 # [DeepCoder](https://ollama.com/library/deepcoder): a fully open-Source 14B coder…
 
 **Ollama** · 2025-04-17 · [[Themes/model-support|Model Support]] · [Official source](https://github.com/ollama/ollama/releases/tag/v0.6.6) · from [[Releases/Ollama/ollama-2025-04-17-v0-6-6-github-212992425-44f7b6e3|v0.6.6]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -90,7 +92,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

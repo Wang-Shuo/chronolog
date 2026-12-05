@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 574d68981a54517fb4db700579d10ff87fd12c91699b074c25f48718d6c0012d
+machine_hash: 6ff3a360f7065c836b1812870223cd64bc34b0f6c0dd1b001eeb189d9e8fe34a
 product: dify
 product_name: Dify
 record:
@@ -45,8 +45,9 @@ record:
   title: 'feat: generation support gpt4'
   type: change
 related_changes:
-- '[[Changes/Gemini/2023-05-15-more-concise-summaries|More concise summaries]]'
 - '[[Changes/Cursor/2023-05-20-upgrades-to-gpt-4-e59675|Upgrades to GPT-4]]'
+- '[[Changes/ChatGPT/2023-05-24-you-can-now-disable-your-chat-history-on-ios-conversations-started-on-your-devic|Disable
+  chat history on iOS]]'
 - '[[Changes/Dify/2023-05-25-feat-gpt4-max-token-set-to-8k-by-iamjoel-in-https-github-com-langgenius-dify-pul|feat:
   gpt4 max token set to 8k]]'
 source_release: '[[Releases/Dify/dify-2023-05-25-0-3-0-github-104256881-0c46da34|dify-2023-05-25-0-3-0-github-104256881-0c46da34]]'
@@ -60,6 +61,8 @@ type: change
 # feat: generation support gpt4
 
 **Dify** · 2023-05-25 · [[Themes/model-support|Model Support]] · [Official source](https://github.com/langgenius/dify/releases/tag/0.3.0) · from [[Releases/Dify/dify-2023-05-25-0-3-0-github-104256881-0c46da34|Version 0.3.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -84,7 +87,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

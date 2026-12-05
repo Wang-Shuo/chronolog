@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 4fbd0e4537337918d5bafe2786f0d97a2b7f622b51ff64a91f9bbb845c31f71e
+machine_hash: b9aae8bac3d5878a1d7a6d3b9046501dd65dee7c4b344b6b4158e8a7c4a759ad
 product: claude-code
 product_name: Claude Code
 record:
@@ -63,6 +63,8 @@ type: change
 # Added support for full-width (zenkaku) space input from Japanese IME in checkbox selection
 
 **Claude Code** · 2026-02-04 · [[Themes/accessibility-localization|Accessibility and Localization]] · [Official source](https://github.com/anthropics/claude-code/releases/tag/v2.1.31) · from [[Releases/Claude Code/claude-code-2026-02-04-v2-1-31-github-282782741-04ea99e1|v2.1.31]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -91,7 +93,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-11-19 · Raycast · [[Changes/Raycast/2020-11-19-improved-searching-for-localized-application-and-preference-names|Improved searching for localized application and preference names]]
+- Earliest classified record in the tracked set (unreviewed): 2020-11-19 · Raycast · [[Changes/Raycast/2020-11-19-improved-searching-for-localized-application-and-preference-names|Improved searching for localized application and preference names]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

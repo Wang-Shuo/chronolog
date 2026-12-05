@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: pricing
-machine_hash: b908a0561339425e169513d88e2913bc9480ca154cb3a1e615ffae4ebcf44abc
+machine_hash: bba22e9a46fb6384f8ec30badcb3f60e31ab02409b6b5c84d7d815a1b9fc71d5
 product: devin
 product_name: Devin
 record:
@@ -61,6 +61,8 @@ type: change
 # Code Scan History
 
 **Devin** · 2026-08-28 · [[Themes/pricing-model|Pricing Model]] · Pricing · [Official source](https://docs.devin.ai/release-notes/2026) · from [[Releases/Devin/devin-2026-08-28-2026-08-28-1fac4f32|Devin updates — 2026-08-28]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -72,7 +74,7 @@ type: change
 <!-- chronolog:begin region="context" -->
 ## Also in this release
 
-- [[Changes/Devin/2026-08-28-new-org-permission-manage-personal-automations|New Org Permission: Manage Personal Automations]] · Safety and Privacy
+- [[Changes/Devin/2026-08-28-new-org-permission-manage-personal-automations|New Org Permission: Manage Personal Automations]] · Enterprise and Administration
 - [[Changes/Devin/2026-08-28-split-editor-groups-in-the-session-workspace|Split Editor Groups in the Session Workspace]] · Editor Experience
 - [[Changes/Devin/2026-08-28-multi-select-tag-filters|Multi-Select Tag Filters]] · Interface Experience
 - [[Changes/Devin/2026-08-28-authentication|Authentication]] · Account and Access
@@ -91,7 +93,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

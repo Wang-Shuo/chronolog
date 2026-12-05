@@ -1,24 +1,14 @@
 ---
 card_id: heygen-2026-10-13-4e36a8
 date: '2026-10-13'
-description: 'HeyGen · 2026-10-13 · Voice and Audio: Here''s what''s new in the HeyGen
+description: 'HeyGen · 2026-10-13 · Other changes: Here''s what''s new in the HeyGen
   API this month. The HeyGen Video API is live, you can now create templates through
   the…'
-diffusion:
-  first_in_tracked: '[[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support
-    for Inline Notes]]'
-  inference: No adoption, equivalence, or causation claim.
-  lag_days: 3018
-  relation: same-theme-chronology
-  role: later-observed
-  scope: tracked-products-only
-  theme: voice
-  tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: change
-machine_hash: d58cb574b4c11897f88ce1bd4ba22e18cd9af40dc3f30ad67f2b31ce2a2e01da
+machine_hash: b33d06cbe1cd4cd21d33f54d79485b7dca49d9b67f69bfe12ed8e31b34f7a4db
 product: heygen
 product_name: HeyGen
 record:
@@ -48,27 +38,20 @@ record:
   slug: here-s-what-s-new-in-the-heygen-api-this-month-the-heygen-video-api-is-live-you
   source_release: heygen-2026-10-13-https-heygen-noticeable-news-publications-october-2026-enterpris-cc77e6d1
   source_type: heygen_changelog
-  theme: voice
-  theme_matches:
-  - matched_terms:
-    - voice
-    score: 110
-    theme: voice
-  - matched_terms:
-    - agent
-    score: 50
-    theme: agent-mode
+  theme: uncategorized
+  theme_resolution: evidence-bound-semantic-review-v1
+  theme_review:
+    rationale: A bundled API summary spans video, templates, voice and editing; no
+      single primary capability is justified.
+    reviewed_on: '2026-11-10'
+    reviewer: Codex · archived-evidence semantic review
+    source_sha256: a7dcf134a53e9f2c318cafeca067b5ec2f9b6a5647cdc0272a163abd1e43fdfc
+    theme: uncategorized
   title: Here's what's new in the HeyGen API this month
   type: change
-related_changes:
-- '[[Changes/Descript/2026-10-13-ai-voice-clones-sound-more-like-the-real-thing|AI
-  voice clones sound more like the real thing]]'
-- '[[Changes/HeyGen/2026-10-13-voice-tuning-sliders|Voice-tuning sliders]]'
-- '[[Changes/HeyGen/2026-10-13-heygen-voice-professional-voice-clone|HeyGen Voice:
-  Professional Voice Clone]]'
 source_release: '[[Releases/HeyGen/heygen-2026-10-13-https-heygen-noticeable-news-publications-october-2026-enterpris-cc77e6d1|heygen-2026-10-13-https-heygen-noticeable-news-publications-october-2026-enterpris-cc77e6d1]]'
 source_type: heygen_changelog
-theme: voice
+theme: uncategorized
 title: Here's what's new in the HeyGen API this month
 type: change
 ---
@@ -76,7 +59,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # Here's what's new in the HeyGen API this month
 
-**HeyGen** · 2026-10-13 · [[Themes/voice|Voice and Audio]] · [Official source](https://heygen.noticeable.news/publications/october-2026-enterprise-api-releases) · from [[Releases/HeyGen/heygen-2026-10-13-https-heygen-noticeable-news-publications-october-2026-enterpris-cc77e6d1|October 2026 Enterprise API Releases]]
+**HeyGen** · 2026-10-13 · Other changes · [Official source](https://heygen.noticeable.news/publications/october-2026-enterprise-api-releases) · from [[Releases/HeyGen/heygen-2026-10-13-https-heygen-noticeable-news-publications-october-2026-enterpris-cc77e6d1|October 2026 Enterprise API Releases]]
+
+Theme classification reviewed: 2026-11-10 · Codex · archived-evidence semantic review. This is not a capability launch-date review.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -99,16 +84,11 @@ type: change
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Voice and Audio
 
-- Earlier: 2026-10-13 · HeyGen · [[Changes/HeyGen/2026-10-13-voice-tuning-sliders|Voice-tuning sliders]]
-- Later: 2026-10-13 · HeyGen · [[Changes/HeyGen/2026-10-13-orca-similarity-and-delivery-presets|Orca similarity and delivery presets]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
-## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

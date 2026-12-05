@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 7ed0bbb2886e4b6cfc28b050cc1ac2612c98e7fc5cd40fc2b56f4d4aab9015ea
+machine_hash: 11134ba969858157fd323caa7ca18cf55cb5644ffcb0557a14e2497fb6d6f090
 product: notion
 product_name: Notion
 record:
@@ -42,8 +42,10 @@ record:
   title: Try it by going to Settings > Preferences > Appearance
   type: change
 related_changes:
-- '[[Changes/Windsurf/2026-07-29-devin-desktop|Devin Desktop]]'
-- '[[Changes/Windsurf/2026-07-29-devin-desktop-9e1a9d|Devin Desktop]]'
+- '[[Changes/Devin/2026-07-29-session-organization-improvements|Session Organization
+  Improvements]]'
+- '[[Changes/Microsoft 365 Copilot/2026-07-29-list-email-attachments-in-microsoft-365-copilot-android-windows-ios-mac-web-micr|List
+  email attachments in Microsoft 365 Copilot Android, Windows, iOS, Mac…]]'
 - '[[Changes/Wispr Flow/2026-07-29-snippets-now-support-rich-text-formatting-desktop|Snippets
   now support rich text formatting (Desktop)]]'
 source_release: '[[Releases/Notion/notion-2026-07-30-https-www-notion-com-releases-2026-07-30-f65bd89c|notion-2026-07-30-https-www-notion-com-releases-2026-07-30-f65bd89c]]'
@@ -57,6 +59,8 @@ type: change
 # Try it by going to Settings > Preferences > Appearance
 
 **Notion** · 2026-07-30 · [[Themes/mobile-desktop|Mobile and Desktop]] · [Official source](https://www.notion.com/releases/2026-07-30) · from [[Releases/Notion/notion-2026-07-30-https-www-notion-com-releases-2026-07-30-f65bd89c|High contrast mode]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -81,7 +85,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

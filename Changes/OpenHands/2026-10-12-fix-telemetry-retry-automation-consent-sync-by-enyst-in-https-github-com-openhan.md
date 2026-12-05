@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: fadc1e4242940c84b5e80048dfd5a000341e34dcba92f7feb7eff3d66892ec5d
+machine_hash: 77a2c0c9057671c1714bdc824bbe7b43a7a5358f45152da54da42ee2e60080ce
 product: openhands
 product_name: OpenHands
 record:
@@ -60,6 +60,8 @@ type: change
 # fix(telemetry): retry automation consent sync
 
 **OpenHands** · 2026-10-12 · [[Themes/safety-privacy|Safety and Privacy]] · [Official source](https://github.com/OpenHands/OpenHands/releases/tag/v1.27.0) · from [[Releases/OpenHands/openhands-2026-10-12-v1-27-0-github-410728945-cac9a43e|v1.27.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -89,7 +91,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

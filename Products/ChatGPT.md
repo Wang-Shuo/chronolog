@@ -15,7 +15,7 @@ created: '2022-12-15'
 date: '2026-10-30'
 description: OpenAI's conversational AI assistant, tracked through the official ChatGPT
   release notes in the OpenAI Help Center.
-machine_hash: b1a0eb2ca42e5b2ab4373fda98d630d4066fb9c14e2edf6a3ebf1c9a110adc4c
+machine_hash: 62a4471c5691f72f27040f25903d4285136c24c8c5cbb20b4c7b45976b5e94b9
 modified: '2026-10-30'
 product: chatgpt
 product_name: ChatGPT
@@ -26,8 +26,8 @@ title: ChatGPT
 top_themes:
 - model-support
 - mobile-desktop
-- memory
 - voice
+- memory
 - apps-integrations
 - interface-experience
 - search-browsing
@@ -38,8 +38,8 @@ top_themes:
 - image-generation
 - safety-privacy
 - enterprise-admin
-- context-window
 - account-access
+- context-window
 - automation-scheduling
 - editor-experience
 - projects-workspaces
@@ -47,8 +47,8 @@ top_themes:
 - multimodal
 - learning-tools
 - developer-workflow
-- accessibility-localization
 - artifact-creation
+- accessibility-localization
 verbosity_baseline: 1.71
 ---
 
@@ -134,14 +134,14 @@ Representative releases:
 
 ## Themes
 <!-- chronolog:begin region="themes" -->
-- [[Themes/model-support|Model Support]] · 85 cards · ████████████
-- [[Themes/mobile-desktop|Mobile and Desktop]] · 47 cards · ███████
-- [[Themes/memory|Memory and Personalization]] · 45 cards · ██████
+- [[Themes/model-support|Model Support]] · 86 cards · ████████████
+- [[Themes/mobile-desktop|Mobile and Desktop]] · 45 cards · ██████
 - [[Themes/voice|Voice and Audio]] · 45 cards · ██████
-- [[Themes/apps-integrations|Apps and Integrations]] · 42 cards · ██████
-- [[Themes/interface-experience|Interface Experience]] · 31 cards · ████
-- [[Themes/search-browsing|Search and Browsing]] · 25 cards · ████
-- [[Themes/pricing-model|Pricing Model]] · 23 cards · ███
+- [[Themes/memory|Memory and Personalization]] · 44 cards · ██████
+- [[Themes/apps-integrations|Apps and Integrations]] · 41 cards · ██████
+- [[Themes/interface-experience|Interface Experience]] · 32 cards · ████
+- [[Themes/search-browsing|Search and Browsing]] · 25 cards · ███
+- [[Themes/pricing-model|Pricing Model]] · 22 cards · ███
 - Other changes · 3 cards
 <!-- chronolog:end -->
 
@@ -484,7 +484,7 @@ Acquisition details, how cards are made and known gaps: [[About]].
 
 **2026** · 273 cards
 
-- 2026-10-30 · Memory and Personalization: [[Changes/ChatGPT/2026-10-30-account-switching-is-rolling-out-to-the-chatgpt-ios-and-android-apps-you-can-sta|Account switching on iOS and Android]]
+- 2026-10-30 · Account and Access: [[Changes/ChatGPT/2026-10-30-account-switching-is-rolling-out-to-the-chatgpt-ios-and-android-apps-you-can-sta|Account switching on iOS and Android]]
 - 2026-10-28 · Safety and Privacy: [[Changes/ChatGPT/2026-10-28-texting-your-dot-is-starting-to-roll-out-in-beta-to-pro-users-in-the-u-s|Texting your dot]]
 - 2026-10-28 · Pricing Model: [[Changes/ChatGPT/2026-10-28-eligible-chatgpt-pro-and-business-subscribers-can-activate-promotional-api-credi|API credits for eligible ChatGPT Pro and Business plans]]
 - 2026-10-27 · Mobile and Desktop: [[Changes/ChatGPT/2026-10-27-you-can-learn-more-about-how-chatgpt-uses-connected-apps-here-available-to-all-c|You can learn more about how ChatGPT uses connected apps here]]
@@ -601,8 +601,8 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2026-08-04 · Apps and Integrations: [[Changes/ChatGPT/2026-08-04-three-new-plugins-for-chatgpt-work-and-codex-help-students-and-educators-work-wi-e7aee9|Three new plugins for ChatGPT Work and Codex help students and educators work…]]
 - 2026-08-04 · Context Window: [[Changes/ChatGPT/2026-08-04-if-you-paste-more-than-10k-characters-into-the-composer-chatgpt-will-automatical-1bd022|If you paste more than 10k characters into the composer, ChatGPT will automatically…]]
 - 2026-07-31 · Image Generation: [[Changes/ChatGPT/2026-07-31-on-august-30-2026-we-re-retiring-the-official-dall-e-gpt-in-chatgpt-we-encourage|Retiring the DALL·E GPT]]
-- 2026-07-29 · Pricing Model: [[Changes/ChatGPT/2026-07-29-research-rarely-happens-alone-chatgpt-for-academic-researchers-gives-faculty-and|ChatGPT for Academic Researchers]]
-- 2026-07-29 · Apps and Integrations: [[Changes/ChatGPT/2026-07-29-we-re-beginning-to-roll-out-sign-in-with-chatgpt-across-select-plugins-and-partn|Sign in with ChatGPT]]
+- 2026-07-29 · Account and Access: [[Changes/ChatGPT/2026-07-29-research-rarely-happens-alone-chatgpt-for-academic-researchers-gives-faculty-and|ChatGPT for Academic Researchers]]
+- 2026-07-29 · Account and Access: [[Changes/ChatGPT/2026-07-29-we-re-beginning-to-roll-out-sign-in-with-chatgpt-across-select-plugins-and-partn|Sign in with ChatGPT]]
 - 2026-07-23 · Voice and Audio: [[Changes/ChatGPT/2026-07-23-chatgpt-voice-is-now-available-in-work-and-codex-in-the-chatgpt-desktop-app-star|ChatGPT Voice in Work and Codex on desktop]]
 - 2026-07-23 · Files and Data: [[Changes/ChatGPT/2026-07-23-we-re-starting-to-roll-out-a-new-health-experience-in-chatgpt-logged-in-free-go-b62f3b|We’re starting to roll out a new health experience in ChatGPT]]
 - 2026-07-23 · Safety and Privacy: [[Changes/ChatGPT/2026-07-23-health-is-built-with-layered-privacy-and-security-safeguards-connected-medical-r|Health is built with layered privacy and security safeguards]]
@@ -664,7 +664,7 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2026-06-08 · Model Support: [[Changes/ChatGPT/2026-06-08-long-press-send-to-choose-a-model-users-on-paid-plans-can-now-long-press-the-sen|Long-press send to choose a model]]
 - 2026-06-08 · Interface Experience: [[Changes/ChatGPT/2026-06-08-table-of-contents-in-longer-conversations-conversations-longer-than-five-respons|Table of contents in longer conversations]]
 - 2026-06-08 · Mobile and Desktop: [[Changes/ChatGPT/2026-06-08-cleaner-edit-message-flow-android-now-makes-it-clearer-when-you-re-editing-a-pre|Cleaner edit-message flow]]
-- 2026-06-08 · Files and Data: [[Changes/ChatGPT/2026-06-08-interactive-charts-in-answers-chatgpt-can-now-turn-some-answers-into-rich-and-in|Interactive charts in answers]]
+- 2026-06-08 · Artifact Creation: [[Changes/ChatGPT/2026-06-08-interactive-charts-in-answers-chatgpt-can-now-turn-some-answers-into-rich-and-in|Interactive charts in answers]]
 - 2026-06-08 · Interface Experience: [[Changes/ChatGPT/2026-06-08-improvement-to-charts-table-of-contents-and-full-screen-writing-also-fixes-long|Improvement to charts, table of contents and full screen writing]]
 - 2026-06-08 · Enterprise and Administration: [[Changes/ChatGPT/2026-06-08-send-an-email-directly-from-within-a-chat-if-you-ve-connected-gmail-or-outlook-y|Send an email directly from within a chat]]
 - 2026-06-04 · Memory and Personalization: [[Changes/ChatGPT/2026-06-04-we-ve-upgraded-memory-so-chatgpt-can-better-keep-your-context-up-to-date-helping-9a48f3|Memory that stays more up to date]]
@@ -933,7 +933,7 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2024-12-12 · Voice and Audio: [[Changes/ChatGPT/2024-12-12-video-and-screenshare-in-our-latest-mobile-apps-we-are-starting-to-roll-out-real|Video and screenshare]]
 - 2024-12-10 · Files and Data: [[Changes/ChatGPT/2024-12-10-today-we-made-canvas-available-in-4o-by-default-for-all-users-free-and-paid-addi-5aaec4|Canvas]]
 - 2024-11-22 · Interface Experience: [[Changes/ChatGPT/2024-11-22-sidebar-redesign-e6413a|Sidebar redesign]]
-- 2024-11-22 · Mobile and Desktop: [[Changes/ChatGPT/2024-11-22-improved-mobile-web-experience|Improved Mobile Web Experience]]
+- 2024-11-22 · Interface Experience: [[Changes/ChatGPT/2024-11-22-improved-mobile-web-experience|Improved Mobile Web Experience]]
 - 2024-11-22 · Other changes: [[Changes/ChatGPT/2024-11-22-6-other-changes-in-updates-to-the-chatgpt-web-experience|6 other changes in Updates to the ChatGPT Web experience]]
 - 2024-11-22 · Files and Data: [[Changes/ChatGPT/2024-11-22-the-sidebar-when-pinned-can-now-stay-open-with-an-active-canvas-if-enough-space|The sidebar when pinned can now stay open with an active Canvas if enough space…]]
 - 2024-11-22 · Image Generation: [[Changes/ChatGPT/2024-11-22-dall-e-focused-view-has-an-updated-layout|DALL-E focused view has an updated layout]]
@@ -947,7 +947,7 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2024-04-29 · Memory and Personalization: [[Changes/ChatGPT/2024-04-29-memory-is-now-available-to-all-chatgpt-plus-users-except-in-europe-korea-where-w-4db29a|Memory is now available to Plus users]]
 - 2024-04-01 · Account and Access: [[Changes/ChatGPT/2024-04-01-we-re-making-it-easier-for-people-to-experience-the-benefits-of-ai-without-needi|Start using ChatGPT instantly]]
 - 2024-02-13 · Memory and Personalization: [[Changes/ChatGPT/2024-02-13-we-re-testing-memory-with-chatgpt-remembering-things-you-discuss-across-all-chat-9872c8|Memory and new controls for ChatGPT]]
-- 2024-01-10 · Collaboration: [[Changes/ChatGPT/2024-01-10-we-re-launching-a-new-chatgpt-plan-for-teams-of-all-sizes-which-provides-a-secur-c68432|Use ChatGPT alongside your team]]
+- 2024-01-10 · Safety and Privacy: [[Changes/ChatGPT/2024-01-10-we-re-launching-a-new-chatgpt-plan-for-teams-of-all-sizes-which-provides-a-secur-c68432|Use ChatGPT alongside your team]]
 - 2024-01-10 · Apps and Integrations: [[Changes/ChatGPT/2024-01-10-the-store-features-a-diverse-range-of-gpts-developed-by-our-partners-and-the-com-71db32|Discover what’s trending in the GPT Store]]
 
 **2023** · 47 cards
@@ -976,7 +976,7 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2023-06-22 · Search and Browsing: [[Changes/ChatGPT/2023-06-22-search-history-improvements-tapping-on-a-search-result-takes-you-directly-to-the|Search History Improvements]]
 - 2023-06-22 · Model Support: [[Changes/ChatGPT/2023-06-22-browsing-plus-users-can-now-use-browsing-to-get-comprehensive-answers-and-curren|Browsing: Plus users can now use Browsing to get comprehensive answers and current…]]
 - 2023-05-24 · Apps and Integrations: [[Changes/ChatGPT/2023-05-24-browse-with-bing-we-ve-integrated-the-browsing-feature-currently-in-beta-for-pai|Bing Plugin]]
-- 2023-05-24 · Mobile and Desktop: [[Changes/ChatGPT/2023-05-24-you-can-now-disable-your-chat-history-on-ios-conversations-started-on-your-devic|Disable chat history on iOS]]
+- 2023-05-24 · Model Support: [[Changes/ChatGPT/2023-05-24-you-can-now-disable-your-chat-history-on-ios-conversations-started-on-your-devic|Disable chat history on iOS]]
 - 2023-05-24 · Collaboration: [[Changes/ChatGPT/2023-05-24-shared-links|Shared Links]]
 - 2023-05-24 · Mobile and Desktop: [[Changes/ChatGPT/2023-05-24-good-news-we-re-expanding-availability-of-the-chatgpt-app-for-ios-to-more-countr-1a3e7f|ChatGPT app for iOS in more countries]]
 - 2023-05-12 · Apps and Integrations: [[Changes/ChatGPT/2023-05-12-in-the-plugins-dropdown-click-plugin-store-to-install-and-enable-new-plugins|In the “Plugins” dropdown, click “Plugin Store” to install and enable new plugins]]

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: f3be4e464c48b9309942f9ce69cd35918e13db2dbe0057654c9e53d5e887374c
+machine_hash: eee9b7ddd3f958a508632e92c69082b3a918e36ea7fe26706d4ed87c2fea585b
 product: microsoft-365-copilot
 product_name: Microsoft 365 Copilot
 record:
@@ -60,6 +60,8 @@ type: change
 # Copilot uses enterprise assets hosted on Adobe Experience Manager when creating…
 
 **Microsoft 365 Copilot** · 2026-08-11 · [[Themes/presentation-creation|Presentation Creation]] · Launch · [Official source](https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes#august-11-2026) · from [[Releases/Microsoft 365 Copilot/microsoft-365-copilot-2026-08-11-2026-08-11-f4ffa740|Microsoft 365 Copilot updates — 2026-08-11]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -78,7 +80,7 @@ type: change
 - [[Changes/Microsoft 365 Copilot/2026-08-11-outlook-prepare-for-meetings-with-copilot-in-classic-outlook-for-windows-windows|Outlook: Prepare for meetings with Copilot in classic Outlook for Windows…]] · Mobile and Desktop
 - [[Changes/Microsoft 365 Copilot/2026-08-11-planner-agent-in-group-based-basic-plans-windows-mac-web-microsoft-365-copilot|Planner Agent in group-based basic plans Windows, Mac, Web (Microsoft 365 Copilot)]] · Agent Mode
 - [[Changes/Microsoft 365 Copilot/2026-08-11-servicenow-connectors-support-role-based-permissions-web-microsoft-365-copilot-e|ServiceNow connectors support role-based permissions…]] · Apps and Integrations
-- [[Changes/Microsoft 365 Copilot/2026-08-11-sharepoint-authoritative-sites-windows-web-microsoft-365-sharepoint|SharePoint: Authoritative Sites Windows, Web (Microsoft 365 SharePoint)]] · Editor Experience
+- [[Changes/Microsoft 365 Copilot/2026-08-11-sharepoint-authoritative-sites-windows-web-microsoft-365-sharepoint|SharePoint: Authoritative Sites Windows, Web (Microsoft 365 SharePoint)]] · Search and Browsing
 - [[Changes/Microsoft 365 Copilot/2026-08-11-reference-web-sources-when-creating-a-presentation-with-copilot-in-powerpoint-we|Reference web sources when creating a presentation with Copilot in PowerPoint Web…]] · Presentation Creation
 - [[Changes/Microsoft 365 Copilot/2026-08-11-create-a-presentation-with-copilot-in-powerpoint-directly-from-the-powerpoint-we|Create a presentation with Copilot in PowerPoint directly from the PowerPoint Web…]] · Presentation Creation
 - [[Changes/Microsoft 365 Copilot/2026-08-11-choose-anthropic-models-when-editing-with-copilot-in-word-web-word|Choose Anthropic models when editing with Copilot in Word Web (Word)]] · Model Support
@@ -94,7 +96,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2021-07-09 · Synthesia · [[Changes/Synthesia/2021-07-09-you-can-now-import-powerpoint-presentations-and-turn-them-into-engaging-videos|Import PowerPoint presentations]]
+- Earliest classified record in the tracked set (unreviewed): 2021-07-09 · Synthesia · [[Changes/Synthesia/2021-07-09-you-can-now-import-powerpoint-presentations-and-turn-them-into-engaging-videos|Import PowerPoint presentations]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

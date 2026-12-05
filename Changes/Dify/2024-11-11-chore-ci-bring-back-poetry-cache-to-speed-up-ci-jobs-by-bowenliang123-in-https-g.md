@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 09c6497a71ecdf137ab6cee5b68e0eb9e25fa21280aaa2888ccce914fe21a4e7
+machine_hash: 21314007d49c780814cc8b53641ba0bbdf7b81d886487e7750525e9936ff58c6
 product: dify
 product_name: Dify
 record:
@@ -59,6 +59,8 @@ type: change
 # chore(ci): bring back poetry cache to speed up CI jobs
 
 **Dify** · 2024-11-11 · [[Themes/reliability-performance|Reliability and Performance]] · [Official source](https://github.com/langgenius/dify/releases/tag/0.11.1) · from [[Releases/Dify/dify-2024-11-11-0-11-1-github-184645691-184d9522|v0.11.1]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -89,7 +91,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

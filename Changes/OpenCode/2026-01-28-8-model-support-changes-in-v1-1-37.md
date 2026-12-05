@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: b8e9921b5fc211db9396d5124299034a0eff7d3aa69c9724f432019e8016a970
+machine_hash: 52b3bd78d9db7a42d31cc88e841d8036c9aaecccac843b7a78d3568b8d2ed28d
 product: opencode
 product_name: OpenCode
 record:
@@ -55,10 +55,10 @@ record:
   title: 8 Model Support changes in v1.1.37
   type: change
 related_changes:
+- '[[Changes/Ollama/2026-01-27-new-ollama-launch-clawdbot-command-for-launching-clawdbot-using-ollama-models|New
+  ollama launch clawdbot command for launching Clawdbot using Ollama models]]'
 - '[[Changes/Cline/2026-01-28-2-model-support-changes-in-v3-55-0|2 Model Support changes
   in v3.55.0]]'
-- '[[Changes/Gemini CLI/2026-01-28-4-model-support-changes-in-v0-26-0|4 Model Support
-  changes in v0.26.0]]'
 - '[[Changes/LM Studio/2026-01-28-19-model-support-changes-in-lm-studio-0-4-0|19 Model
   Support changes in LM Studio 0.4.0]]'
 source_release: '[[Releases/OpenCode/opencode-2026-01-28-v1-1-37-997d5baa|opencode-2026-01-28-v1-1-37-997d5baa]]'
@@ -72,6 +72,8 @@ type: change
 # 8 Model Support changes in v1.1.37
 
 **OpenCode** · 2026-01-28 · [[Themes/model-support|Model Support]] · Digest · [Official source](https://opencode.ai/changelog/v1.1.37) · from [[Releases/OpenCode/opencode-2026-01-28-v1-1-37-997d5baa|v1.1.37]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -123,7 +125,7 @@ Source: https://opencode.ai/changelog/v1.1.37
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

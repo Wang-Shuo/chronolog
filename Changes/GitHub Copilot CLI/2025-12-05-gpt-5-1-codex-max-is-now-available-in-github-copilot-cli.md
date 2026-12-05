@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: c4d74d397540f8602d4284550879eab4c99ee7c360703ec8be84b5b166aceac9
+machine_hash: 3aa8d7e05684497632a8b6f2b4a0a36a37002c18923ab9b2be89042cc4ba27f2
 product: github-copilot-cli
 product_name: GitHub Copilot CLI
 record:
@@ -59,6 +59,8 @@ type: change
 # GPT-5.1-Codex-Max is now available in GitHub Copilot CLI
 
 **GitHub Copilot CLI** · 2025-12-05 · [[Themes/model-support|Model Support]] · Launch · [Official source](https://github.com/github/copilot-cli/releases/tag/v0.0.367) · from [[Releases/GitHub Copilot CLI/github-copilot-cli-2025-12-05-v0-0-367-github-267625182-f5a4bc72|0.0.367]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -81,7 +83,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

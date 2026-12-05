@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: launch
-machine_hash: 0f6b5c0673376d01a31d7a2cf92ec31d43eb89e6cedff2f09f0a9a450a4fa639
+machine_hash: 3f0f48f9f68c47b760205261de9e2d2db8a81708ed69d2a23be72ba4a45e5649
 product: replit
 product_name: Replit
 record:
@@ -74,6 +74,8 @@ type: change
 # Find your first customers with Growth Skills
 
 **Replit** · 2026-08-28 · [[Themes/agent-mode|Agent Mode]] · Launch · [Official source](https://docs.replit.com/updates/2026/08/28/changelog) · from [[Releases/Replit/replit-2026-08-28-2026-08-28-1fac4f32|Replit updates — 2026-08-28]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -91,7 +93,6 @@ type: change
 - [[Changes/Replit/2026-08-28-customize-connectors|Customize connectors]] · Apps and Integrations
 - [[Changes/Replit/2026-08-28-intelligent-model-routing-for-enterprise|Intelligent model routing for Enterprise]] · Model Support
 - [[Changes/Replit/2026-08-28-integrations|Integrations]] · Apps and Integrations
-- [[Changes/Replit/2026-08-28-agent|Agent]] · Agent Mode
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
@@ -104,7 +105,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

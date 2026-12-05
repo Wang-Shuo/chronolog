@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: ab5b345076d4b5ff048c4287f600c182e0d032393cef23fb713e6878adc72c3d
+machine_hash: 072a619b13ef562f84d2ef111f27a1271e8287261c1e6b5dc13747f88ad90723
 product: descript
 product_name: Descript
 record:
@@ -44,8 +44,7 @@ record:
   title: Video recordings now upload while recording on macOS
   type: change
 related_changes:
-- '[[Changes/Descript/2021-11-16-pause-screen-recordings-on-macos|Pause screen recordings
-  on macOS]]'
+- '[[Changes/Notion/2021-10-19-better-comments-on-mobile|Better comments on mobile]]'
 - '[[Changes/Raycast/2021-11-30-window-management-added-previous-desktop-next-desktop-and-reasonable-size-comman|Window
   Management: Added "Previous Desktop", "Next Desktop" and "Reasonable Size" commands]]'
 - '[[Changes/Descript/2021-12-21-webcam-recording-now-supported-on-windows-early-access-feature|Webcam
@@ -61,6 +60,8 @@ type: change
 # Video recordings now upload while recording on macOS
 
 **Descript** · 2021-12-21 · [[Themes/mobile-desktop|Mobile and Desktop]] · Launch · [Official source](https://feedback.descript.com/changelog/version-29-release) · from [[Releases/Descript/descript-2021-12-21-6390c9dd4a4a0d64fa56493c-14de707a|Version 29 Release]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,7 +87,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

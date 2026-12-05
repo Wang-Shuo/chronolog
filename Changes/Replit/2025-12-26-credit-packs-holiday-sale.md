@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 700924087e2feb4b21591f483d63a73d68ae6e67180ca60963637d2c296c0d07
+machine_hash: bd299ab513ebc723b1b262ba60be38d881b8ea501e6ab455420641e3743db155
 product: replit
 product_name: Replit
 record:
@@ -62,6 +62,8 @@ type: change
 # Credit packs holiday sale
 
 **Replit** · 2025-12-26 · [[Themes/pricing-model|Pricing Model]] · Launch · [Official source](https://docs.replit.com/updates/2025/12/26/changelog) · from [[Releases/Replit/replit-2025-12-26-2025-12-26-e8b48049|Replit updates — 2025-12-26]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -91,7 +93,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

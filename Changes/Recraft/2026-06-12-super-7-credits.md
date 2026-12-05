@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: pricing
-machine_hash: ae9afa49b1c1ca17b0776a65d0c14bf11739e70814a31dc499fc97b3f1ec0910
+machine_hash: 9ca8950b1754e4fac9a0e7e62cf935dd003768bcf4975ec351b59c334e5296e1
 product: recraft
 product_name: Recraft
 record:
@@ -39,6 +39,12 @@ record:
   theme: pricing-model
   theme_matches: []
   theme_resolution: manual-semantic-rule-v1
+  theme_review:
+    rationale: The archived excerpt supports this product/theme scope.
+    reviewed_on: '2026-11-10'
+    reviewer: Codex · archived-evidence semantic review
+    source_sha256: 520b598b0acc77a0d2a533803064ef1ade673a6db9c0080b2267dfc6dbf2807e
+    theme: pricing-model
   title: 'Super: 7 credits'
   type: change
 related_changes:
@@ -59,6 +65,8 @@ type: change
 # Super: 7 credits
 
 **Recraft** · 2026-06-12 · [[Themes/pricing-model|Pricing Model]] · Pricing · [Official source](https://feedback.recraft.ai/changelog/new-image-generation-models-krea-2-ideogram-v4-and-cosmos-3) · from [[Releases/Recraft/recraft-2026-06-12-6a303908e57a150d2c19ade7-47825bd0|New image generation models: Krea 2, Ideogram V4, and Cosmos 3]]
+
+Theme classification reviewed: 2026-11-10 · Codex · archived-evidence semantic review. This is not a capability launch-date review.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -89,7 +97,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

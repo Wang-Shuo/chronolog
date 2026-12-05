@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: b60ca6734e63c14b16efaa529339f79ca39a4b69b60abc6baa611160a8f4b5c6
+machine_hash: 67ea407abaa85b831fb1696823b72c99b9d827c5560964ab82eeccbb881a94ac
 product: claude-code
 product_name: Claude Code
 record:
@@ -44,9 +44,8 @@ record:
   title: Changed auto mode on Bedrock, Vertex and Foundry to use the local classifier…
   type: change
 related_changes:
-- '[[Changes/Claude Code/2026-09-14-7-agent-mode-changes-in-v2-1-271|7 Agent Mode
-  changes in v2.1.271]]'
 - '[[Changes/ElevenLabs/2026-09-14-elevenagents|ElevenAgents]]'
+- '[[Changes/ElevenLabs/2026-09-14-ios-sdk|iOS SDK]]'
 - '[[Changes/ElevenLabs/2026-09-14-elevenagents-d9e798|ElevenAgents]]'
 source_release: '[[Releases/Claude Code/claude-code-2026-09-15-v2-1-273-github-389362239-6ea37826|claude-code-2026-09-15-v2-1-273-github-389362239-6ea37826]]'
 source_type: github_releases
@@ -59,6 +58,8 @@ type: change
 # Changed auto mode on Bedrock, Vertex and Foundry to use the local classifier…
 
 **Claude Code** · 2026-09-15 · [[Themes/agent-mode|Agent Mode]] · [Official source](https://github.com/anthropics/claude-code/releases/tag/v2.1.273) · from [[Releases/Claude Code/claude-code-2026-09-15-v2-1-273-github-389362239-6ea37826|v2.1.273]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -94,7 +95,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

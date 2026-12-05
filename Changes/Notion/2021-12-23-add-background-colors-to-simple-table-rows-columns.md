@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: f39f3ca676476111cfa8f37ce92e2c571d926a86bddb29699df7939c92b8c179
+machine_hash: 3618f964dc22f60d530e2d730396a894e8bca059666a8e9d1a537d8f820b9e72
 product: notion
 product_name: Notion
 record:
@@ -65,6 +65,8 @@ type: change
 # Add background colors to simple table rows & columns
 
 **Notion** · 2021-12-23 · [[Themes/interface-experience|Interface Experience]] · Launch · [Official source](https://www.notion.com/releases/2021-12-23) · from [[Releases/Notion/notion-2021-12-23-https-www-notion-com-releases-2021-12-23-326bf15d|Hack week 👩🏼💻👨🏿💻🧑🏽💻]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -98,7 +100,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 8e52409dabf7e7c1ce3b6520f5310597234795b4bd674706363b008161e726f3
+machine_hash: 4f5ae91d071d3d2f51bb552006d1db2e2c8645107bcfcd7dc19adde1c48e0310
 product: github-copilot-cli
 product_name: GitHub Copilot CLI
 record:
@@ -47,11 +47,12 @@ record:
     instead…'
   type: change
 related_changes:
-- '[[Changes/Notion/2026-09-15-take-your-team-s-skills-to-claude-code-codex-cursor-and-more|Take
-  your team’s skills to Claude Code, Codex, Cursor, and more]]'
+- '[[Changes/OpenClaw/2026-09-11-3-collaboration-changes-in-v2026-9-4|3 Collaboration
+  changes in v2026.9.4]]'
+- '[[Changes/Raycast/2026-09-11-2-collaboration-changes-in-raycast-macos-2-3|2 Collaboration
+  changes in Raycast macos 2.3]]'
 - '[[Changes/Notion/2026-09-15-you-know-how-some-people-are-really-good-at-prompting-ai-or-they-ve-figured-out|You
   know how some people are really good at prompting AI?]]'
-- '[[Changes/Devin/2026-09-16-teams-improvements|Teams Improvements]]'
 source_release: '[[Releases/GitHub Copilot CLI/github-copilot-cli-2026-09-16-v1-0-85-github-389603482-889a46d9|github-copilot-cli-2026-09-16-v1-0-85-github-389603482-889a46d9]]'
 source_type: github_releases
 theme: collaboration
@@ -63,6 +64,8 @@ type: change
 # `--share=~/notes.md` now writes the exported session to your home directory instead…
 
 **GitHub Copilot CLI** · 2026-09-16 · [[Themes/collaboration|Collaboration]] · [Official source](https://github.com/github/copilot-cli/releases/tag/v1.0.85) · from [[Releases/GitHub Copilot CLI/github-copilot-cli-2026-09-16-v1-0-85-github-389603482-889a46d9|1.0.85]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -96,14 +99,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Collaboration
 
-- Earlier: 2026-09-16 · Devin · [[Changes/Devin/2026-09-16-teams-improvements|Teams Improvements]]
+- Earlier: 2026-09-15 · Notion · [[Changes/Notion/2026-09-15-you-know-how-some-people-are-really-good-at-prompting-ai-or-they-ve-figured-out|You know how some people are really good at prompting AI?]]
 - Later: 2026-09-17 · Codex CLI · [[Changes/Codex CLI/2026-09-17-44354-extract-shared-footer-hint-wrapping-in-the-tui-copyberry|♯44354 Extract shared footer hint wrapping in the TUI @copyberry]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
+- Earliest classified record in the tracked set (unreviewed): 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

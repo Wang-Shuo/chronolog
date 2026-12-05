@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: launch
-machine_hash: de809a90b86f24c7b80d07802cda004025a9621adf06f7bf29f641a9f7e60c3a
+machine_hash: baed4f825b032addc65f69a8a756776a55744c5c2b3b3c2911ddf1f35b469d84
 product: devin
 product_name: Devin
 record:
@@ -55,10 +55,11 @@ record:
   title: Agent Mode Icons in the Sidebar
   type: change
 related_changes:
-- '[[Changes/Notion/2026-09-15-and-a-few-more|And a few more…]]'
 - '[[Changes/Notion/2026-09-15-custom-agents-can-do-the-post-meeting-work-for-you|Custom
   Agents can do the post-meeting work for you]]'
 - '[[Changes/Notion/2026-09-15-on-the-go-use-the-notion-agents-ios-app|On the go?]]'
+- '[[Changes/Runway/2026-09-15-you-can-now-mention-agent-directly-in-comments-on-any-asset-page-collaborate-and|Agent
+  in Asset Comments]]'
 source_release: '[[Releases/Devin/devin-2026-09-16-2026-09-16-cc8072e1|devin-2026-09-16-2026-09-16-cc8072e1]]'
 source_type: devin_changelog
 theme: agent-mode
@@ -70,6 +71,8 @@ type: change
 # Agent Mode Icons in the Sidebar
 
 **Devin** · 2026-09-16 · [[Themes/agent-mode|Agent Mode]] · Launch · [Official source](https://docs.devin.ai/release-notes/2026) · from [[Releases/Devin/devin-2026-09-16-2026-09-16-cc8072e1|Devin updates — 2026-09-16]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -84,14 +87,14 @@ type: change
 - [[Changes/Devin/2026-09-16-mcp-secrets-are-now-managed-in-the-mcp-page|MCP Secrets Are Now Managed in the MCP Page]] · Apps and Integrations
 - [[Changes/Devin/2026-09-16-security-bugs-are-always-checked-in-devin-review|Security Bugs Are Always Checked in Devin Review]] · Safety and Privacy
 - [[Changes/Devin/2026-09-16-connection-page-titles|Connection Page Titles]] · Apps and Integrations
-- [[Changes/Devin/2026-09-16-teams-improvements|Teams Improvements]] · Collaboration
+- [[Changes/Devin/2026-09-16-teams-improvements|Teams Improvements]] · Developer Workflow
 - [[Changes/Devin/2026-09-16-admins-can-opt-into-allowing-automations-on-public-gitlab-repos|Admins Can Opt into Allowing Automations on Public GitLab Repos]] · Automation and Scheduling
 - [[Changes/Devin/2026-09-16-read-only-customize-view|Read-only Customize View]] · Search and Browsing
 - [[Changes/Devin/2026-09-16-reboot-vm-from-the-sidebar|Reboot VM from the Sidebar]] · Interface Experience
 - [[Changes/Devin/2026-09-16-blueprint-source-in-the-v3-api|Blueprint Source in the v3 API]] · Developer Workflow
 - [[Changes/Devin/2026-09-16-skipped-questions-are-shown-as-skipped|Skipped Questions Are Shown as Skipped]] · Apps and Integrations
 - [[Changes/Devin/2026-09-16-live-voice-mode|Live Voice Mode]] · Voice and Audio
-- [[Changes/Devin/2026-09-16-copied-messages-keep-their-formatting|Copied Messages Keep Their Formatting]] · Files and Data
+- [[Changes/Devin/2026-09-16-copied-messages-keep-their-formatting|Copied Messages Keep Their Formatting]] · Interface Experience
 - [[Changes/Devin/2026-09-16-slack-user-group-mention-triggers-for-automations-and-oncall|Slack User-Group Mention Triggers for Automations and Oncall]] · Automation and Scheduling
 - [[Changes/Devin/2026-09-16-install-a-personal-plugin-from-a-directory|Install a Personal Plugin from a Directory]] · Apps and Integrations
 <!-- chronolog:end -->
@@ -99,14 +102,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Agent Mode
 
-- Earlier: 2026-09-15 · Notion · [[Changes/Notion/2026-09-15-on-the-go-use-the-notion-agents-ios-app|On the go?]]
+- Earlier: 2026-09-15 · Runway · [[Changes/Runway/2026-09-15-you-can-now-mention-agent-directly-in-comments-on-any-asset-page-collaborate-and|Agent in Asset Comments]]
 - Later: 2026-09-16 · GitHub Copilot CLI · [[Changes/GitHub Copilot CLI/2026-09-16-2-agent-mode-changes-in-v1-0-85|2 Agent Mode changes in v1.0.85]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

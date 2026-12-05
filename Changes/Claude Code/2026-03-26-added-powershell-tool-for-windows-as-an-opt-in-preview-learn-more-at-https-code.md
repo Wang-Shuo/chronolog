@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: e520144391b91a059e8da1c804f2ead08bba85de172c46fc98693e7200cf5bb2
+machine_hash: 51656b68b7a8e7cc48abe8e521c592b84d2eb712766d753f58e6f809908f8963
 product: claude-code
 product_name: Claude Code
 record:
@@ -43,10 +43,10 @@ record:
   title: Added PowerShell tool for Windows as an opt-in preview
   type: change
 related_changes:
+- '[[Changes/Microsoft 365 Copilot/2026-03-24-scatter-image-effect-android-windows-ios-mac-web-microsoft-365-copilot-app|Scatter
+  image effect Android, Windows, iOS, Mac, Web (Microsoft 365 Copilot app)]]'
 - '[[Changes/Microsoft 365 Copilot/2026-03-24-delegate-calendar-search-in-microsoft-365-copilot-android-windows-ios-mac-web-mi|Delegate
   calendar search in Microsoft 365 Copilot Android, Windows, iOS, Mac…]]'
-- '[[Changes/Claude/2026-03-25-interactive-apps-in-claude-for-ios-and-android|Interactive
-  apps in Claude for iOS and Android]]'
 - '[[Changes/ChatGPT/2026-03-26-users-can-now-choose-to-share-their-device-location-so-chatgpt-can-provide-more-7907ed|Location
   Sharing]]'
 source_release: '[[Releases/Claude Code/claude-code-2026-03-26-v2-1-84-github-301540101-d02104aa|claude-code-2026-03-26-v2-1-84-github-301540101-d02104aa]]'
@@ -60,6 +60,8 @@ type: change
 # Added PowerShell tool for Windows as an opt-in preview
 
 **Claude Code** · 2026-03-26 · [[Themes/mobile-desktop|Mobile and Desktop]] · [Official source](https://github.com/anthropics/claude-code/releases/tag/v2.1.84) · from [[Releases/Claude Code/claude-code-2026-03-26-v2-1-84-github-301540101-d02104aa|v2.1.84]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -93,7 +95,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

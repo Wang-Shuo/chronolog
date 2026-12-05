@@ -1,23 +1,23 @@
 ---
 card_id: github-copilot-cli-2026-05-11-4e1102
 date: '2026-05-11'
-description: 'GitHub Copilot CLI · 2026-05-11 · Agent Mode: agentStop hook now fires
-  correctly when the agent stops via task_complete'
+description: 'GitHub Copilot CLI · 2026-05-11 · Apps and Integrations: agentStop hook
+  now fires correctly when the agent stops via task_complete'
 diffusion:
-  first_in_tracked: '[[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents,
-    new docs]]'
+  first_in_tracked: '[[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If
+    you have a recording with each speaker with a different microphone, or saved…]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 1040
+  lag_days: 2705
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
-  theme: agent-mode
+  theme: apps-integrations
   tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: change
-machine_hash: e565f3e7bcf0bcbbce9e1a70d92cbeb3b1397870305caeb42f671f58a162ec6e
+machine_hash: 696608a7cbb14c71e70b184be5afec3ba855629eef815c66d5aeb491d50666de
 product: github-copilot-cli
 product_name: GitHub Copilot CLI
 record:
@@ -39,19 +39,26 @@ record:
   slug: agentstop-hook-now-fires-correctly-when-the-agent-stops-via-task-complete
   source_release: github-copilot-cli-2026-05-11-v1-0-45-github-320681555-97d8cd0a
   source_type: github_releases
-  theme: agent-mode
+  theme: apps-integrations
+  theme_resolution: evidence-bound-semantic-review-v1
+  theme_review:
+    rationale: A hook event firing is integration behavior, not new autonomy.
+    reviewed_on: '2026-11-10'
+    reviewer: Codex · archived-evidence semantic review
+    source_sha256: 11b0aa6702ca1c63bf55b954dcac2b7dd984d16e5448da8fc9d3761c62212aff
+    theme: apps-integrations
   title: agentStop hook now fires correctly when the agent stops via task_complete
   type: change
 related_changes:
-- '[[Changes/OpenCode/2026-05-10-core-fixed-a-plan-mode-security-bypass-where-subagents-could-ignore-parent-agent|Core
-  Fixed a Plan Mode security bypass where subagents could ignore parent-agent…]]'
-- '[[Changes/Claude Code/2026-05-11-2-agent-mode-changes-in-v2-1-139|2 Agent Mode
-  changes in v2.1.139]]'
-- '[[Changes/Cursor/2026-05-11-mention-cursor-in-any-teams-channel-to-delegate-a-task-to-a-cloud-agent-or-pull-d30c31|Mention
-  @Cursor in any Teams channel to delegate a task to a cloud agent or pull…]]'
+- '[[Changes/Claude Code/2026-05-11-added-goal-command-set-a-completion-condition-and-claude-keeps-working-across-tu|Added
+  /goal command]]'
+- '[[Changes/Claude Code/2026-05-11-8-apps-and-integrations-changes-in-v2-1-139|8
+  Apps and Integrations changes in v2.1.139]]'
+- '[[Changes/Cursor/2026-05-11-get-started-by-installing-the-integration-in-the-cursor-dashboard-learn-more-in|Get
+  started by installing the integration in the Cursor dashboard]]'
 source_release: '[[Releases/GitHub Copilot CLI/github-copilot-cli-2026-05-11-v1-0-45-github-320681555-97d8cd0a|github-copilot-cli-2026-05-11-v1-0-45-github-320681555-97d8cd0a]]'
 source_type: github_releases
-theme: agent-mode
+theme: apps-integrations
 title: agentStop hook now fires correctly when the agent stops via task_complete
 type: change
 ---
@@ -59,7 +66,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # agentStop hook now fires correctly when the agent stops via task_complete
 
-**GitHub Copilot CLI** · 2026-05-11 · [[Themes/agent-mode|Agent Mode]] · [Official source](https://github.com/github/copilot-cli/releases/tag/v1.0.45) · from [[Releases/GitHub Copilot CLI/github-copilot-cli-2026-05-11-v1-0-45-github-320681555-97d8cd0a|1.0.45]]
+**GitHub Copilot CLI** · 2026-05-11 · [[Themes/apps-integrations|Apps and Integrations]] · [Official source](https://github.com/github/copilot-cli/releases/tag/v1.0.45) · from [[Releases/GitHub Copilot CLI/github-copilot-cli-2026-05-11-v1-0-45-github-320681555-97d8cd0a|1.0.45]]
+
+Theme classification reviewed: 2026-11-10 · Codex · archived-evidence semantic review. This is not a capability launch-date review.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -79,16 +88,16 @@ type: change
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Agent Mode
+## Nearby in Apps and Integrations
 
-- Earlier: 2026-05-11 · Cursor · [[Changes/Cursor/2026-05-11-mention-cursor-in-any-teams-channel-to-delegate-a-task-to-a-cloud-agent-or-pull-d30c31|Mention @Cursor in any Teams channel to delegate a task to a cloud agent or pull…]]
-- Later: 2026-05-12 · Claude Code · [[Changes/Claude Code/2026-05-12-2-agent-mode-changes-in-v2-1-140|2 Agent Mode changes in v2.1.140]]
+- Earlier: 2026-05-11 · Cursor · [[Changes/Cursor/2026-05-11-get-started-by-installing-the-integration-in-the-cursor-dashboard-learn-more-in|Get started by installing the integration in the Cursor dashboard]]
+- Later: 2026-05-12 · Claude Code · [[Changes/Claude Code/2026-05-12-plugins-now-warn-when-a-default-component-folder-e-g-commands-is-silently-ignore|Plugins now warn when a default component folder (e.g. commands/) is silently…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

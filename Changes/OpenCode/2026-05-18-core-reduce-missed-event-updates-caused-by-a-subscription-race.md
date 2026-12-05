@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: pricing
-machine_hash: 09c265b273b39b532d66e9cb3534fef26e163b2f9f4f9e78ebb713246b735505
+machine_hash: 6f555e383a4ee5625f8f28afa1f3e46feec6e69afb5112e7882d7deac021d333
 product: opencode
 product_name: OpenCode
 record:
@@ -41,8 +41,8 @@ record:
   title: Core Reduce missed /event updates caused by a subscription race
   type: change
 related_changes:
-- '[[Changes/OpenCode/2026-05-15-core-added-the-required-billing-origin-header-for-nvidia-endpoints|Core
-  Added the required billing origin header for NVIDIA endpoints]]'
+- '[[Changes/Replit/2026-05-15-buy-enterprise-online-with-automated-sso-setup|Buy
+  Enterprise online with automated SSO setup]]'
 - '[[Changes/Cursor/2026-05-18-fast-default-3-00-m-input-15-00-m-output-tokens|Fast
   (default): $3.00/M input, $15.00/M output tokens]]'
 - '[[Changes/Cursor/2026-05-18-standard-0-50-m-input-2-50-m-output-tokens|Standard:
@@ -58,6 +58,8 @@ type: change
 # Core Reduce missed /event updates caused by a subscription race
 
 **OpenCode** · 2026-05-18 · [[Themes/pricing-model|Pricing Model]] · Pricing · [Official source](https://opencode.ai/changelog/v1.15.5) · from [[Releases/OpenCode/opencode-2026-05-18-v1-15-5-b07958f1|v1.15.5]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,7 +88,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

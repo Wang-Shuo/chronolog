@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 2499c799101b1683175fb08126f00f5a4c78051b6535d9f1720927401b2414ff
+machine_hash: 980467259af700da20e59aab9b7211a83bed13d3e58989e16c13d0586648e3ee
 product: cline
 product_name: Cline
 record:
@@ -44,8 +44,8 @@ record:
   title: Add new slash command menu letting you type…
   type: change
 related_changes:
-- '[[Changes/Cursor/2025-04-15-chat-history-has-moved-into-the-command-palette-you-can-access-it-from-the-show|More
-  accessible history]]'
+- '[[Changes/Cursor/2025-04-15-project-structure-in-context-beta|Project structure
+  in context (Beta)]]'
 - '[[Changes/Gamma/2025-04-16-card-numbers-for-easier-navigation-in-pdfs-or-decks|Card
   numbers for easier navigation in PDFs or decks]]'
 - '[[Changes/AnythingLLM/2025-04-18-2-interface-experience-changes-in-v1-8-0|2 Interface
@@ -61,6 +61,8 @@ type: change
 # Add new slash command menu letting you type…
 
 **Cline** · 2025-04-19 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://github.com/cline/cline/releases/tag/v3.13.0) · from [[Releases/Cline/cline-2025-04-19-v3-13-0-github-213455478-f5b1cb21|v3.13.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -83,13 +85,13 @@ type: change
 ## Nearby in Interface Experience
 
 - Earlier: 2025-04-18 · AnythingLLM · [[Changes/AnythingLLM/2025-04-18-2-interface-experience-changes-in-v1-8-0|2 Interface Experience changes in v1.8.0]]
-- Later: 2025-04-22 · Gamma · [[Changes/Gamma/2025-04-22-just-right-click-from-the-filmstrip-or-tap-the-menu-on-a-card-and-choose-copy-to|Just right-click from the filmstrip or tap the ... menu on a card and choose…]]
+- Later: 2025-04-23 · Dify · [[Changes/Dify/2025-04-23-2-interface-experience-changes-in-1-3-0|2 Interface Experience changes in 1.3.0]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

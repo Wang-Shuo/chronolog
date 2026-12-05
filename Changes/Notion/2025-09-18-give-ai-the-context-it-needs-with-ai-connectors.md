@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: launch
-machine_hash: d6bb1dfb1637257e7b38d7fabd192da52973011952df98cc755024fa78b63215
+machine_hash: 25a84f508167b450ac7cf138e5e5b70331310a43f8d64f17918b174c84d92abc
 product: notion
 product_name: Notion
 record:
@@ -69,10 +69,10 @@ record:
   title: Give AI the context it needs with AI connectors
   type: change
 related_changes:
+- '[[Changes/Devin/2025-09-05-enterprise-dashboard-enhancements|Enterprise Dashboard
+  Enhancements]]'
 - '[[Changes/Open WebUI/2025-09-09-looking-for-an-enterprise-plan-https-docs-openwebui-com-enterprise-speak-with-ou|
   Looking for an Enterprise Plan((source link)]]'
-- '[[Changes/Devin/2025-09-12-enterprise-settings-reorganization|Enterprise Settings
-  reorganization]]'
 - '[[Changes/Open WebUI/2025-09-17-looking-for-an-enterprise-plan-https-docs-openwebui-com-enterprise-speak-with-ou|
   Looking for an Enterprise Plan((source link)]]'
 source_release: '[[Releases/Notion/notion-2025-09-18-https-www-notion-com-releases-2025-09-18-c029ddc5|notion-2025-09-18-https-www-notion-com-releases-2025-09-18-c029ddc5]]'
@@ -86,6 +86,8 @@ type: change
 # Give AI the context it needs with AI connectors
 
 **Notion** · 2025-09-18 · [[Themes/enterprise-admin|Enterprise and Administration]] · Launch · [Official source](https://www.notion.com/releases/2025-09-18) · from [[Releases/Notion/notion-2025-09-18-https-www-notion-com-releases-2025-09-18-c029ddc5|Notion 3.0: Agents]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -119,7 +121,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
+- Earliest classified record in the tracked set (unreviewed): 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

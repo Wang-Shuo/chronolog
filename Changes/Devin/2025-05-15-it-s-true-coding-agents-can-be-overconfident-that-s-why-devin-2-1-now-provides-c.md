@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: ba37ed7d906c4e7b82b9c13ebd5992b9cda98ccd3a21726b6090694c7d6171d0
+machine_hash: e76d932a8a532ea430a4cc9e3ae1b6c22f6fda364ea482189d54eabeffa3c9c2
 product: devin
 product_name: Devin
 record:
@@ -61,6 +61,8 @@ type: change
 # It's true: coding agents can be overconfident
 
 **Devin** · 2025-05-15 · [[Themes/agent-mode|Agent Mode]] · [Official source](https://docs.devin.ai/release-notes/2025) · from [[Releases/Devin/devin-2025-05-15-2025-05-15-7bde1a7e|Devin updates — 2025-05-15]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,7 +89,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

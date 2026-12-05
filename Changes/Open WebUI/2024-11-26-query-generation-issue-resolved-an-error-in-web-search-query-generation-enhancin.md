@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 7f49b6a83bf37161a732de069c85d56f9e4c969aaa37a0b71fc6de67494b566b
+machine_hash: 7ca88fa13b9ce9f246a593fac1ebee962484c2d8a77d5becd7f051526cc1eaa6
 product: open-webui
 product_name: Open WebUI
 record:
@@ -44,8 +44,8 @@ record:
   title: "**\U0001F50D Query Generation Issue**"
   type: change
 related_changes:
-- '[[Changes/OpenHands/2024-11-04-allow-codeact-agent-to-perform-web-browsing-by-itself-no-more-delegation-to-brow|Allow
-  CodeAct agent to perform web browsing by itself…]]'
+- '[[Changes/Aider/2024-11-13-web-command-just-adds-the-page-to-the-chat-without-triggering-an-llm-response|/web
+  command just adds the page to the chat, without triggering an LLM response]]'
 - '[[Changes/Open WebUI/2024-11-19-2-search-and-browsing-changes-in-v0-4-0|2 Search
   and Browsing changes in v0.4.0]]'
 - '[[Changes/AnythingLLM/2024-11-26-duckduckgo-web-search-agent-skill-support-by-shatfield4-in-https-github-com-mint|DuckDuckGo
@@ -61,6 +61,8 @@ type: change
 # **🔍 Query Generation Issue**
 
 **Open WebUI** · 2024-11-26 · [[Themes/search-browsing|Search and Browsing]] · [Official source](https://github.com/open-webui/open-webui/releases/tag/v0.4.5) · from [[Releases/Open WebUI/open-webui-2024-11-26-v0-4-5-github-187496129-7fdc81ab|v0.4.5]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,7 +89,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-05-28 · Descript · [[Changes/Descript/2020-05-28-added-ability-to-batch-delete-ignore-search-results|Added ability to batch delete/ignore search results]]
+- Earliest classified record in the tracked set (unreviewed): 2020-05-28 · Descript · [[Changes/Descript/2020-05-28-added-ability-to-batch-delete-ignore-search-results|Added ability to batch delete/ignore search results]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

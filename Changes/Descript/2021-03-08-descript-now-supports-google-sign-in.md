@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: f0830d7091a3b0705fa75db37140fbc8de1c2bc31a32d7a05c2f688e65cc8486
+machine_hash: 94e3c3666fa853fc9316a70db9918c29d8f27e5d837cc0867a20cb909d02dcb3
 product: descript
 product_name: Descript
 record:
@@ -57,6 +57,8 @@ type: change
 # Google Auth
 
 **Descript** · 2021-03-08 · [[Themes/account-access|Account and Access]] · [Official source](https://feedback.descript.com/changelog/google-auth) · from [[Releases/Descript/descript-2021-03-08-6042cbf995c51c5bbff12425-391884f1|Google Auth]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -79,7 +81,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

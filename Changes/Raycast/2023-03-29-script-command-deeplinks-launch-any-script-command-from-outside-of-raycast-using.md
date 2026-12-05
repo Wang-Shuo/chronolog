@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 5ab0e0f259d71d547e5567654ecbbe55d1b252ac6b4ef3141a7e2334bc912bd7
+machine_hash: bb8e67613a1e49d560d51e4a3012a6270038fcaab95940b47808a73935d78b35
 product: raycast
 product_name: Raycast
 record:
@@ -62,6 +62,8 @@ type: change
 # Script Command Deeplinks
 
 **Raycast** · 2023-03-29 · [[Themes/developer-workflow|Developer Workflow]] · [Official source](https://www.raycast.com/changelog/macos-v1/1-49-0) · from [[Releases/Raycast/raycast-2023-03-29-macos-v1-1-49-0-6ff154d8|Raycast macos-v1 1.49.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -76,7 +78,7 @@ type: change
 - [[Changes/Raycast/2023-03-29-history|History]] · Mobile and Desktop
 - [[Changes/Raycast/2023-03-29-separate-window|Separate Window]] · Apps and Integrations
 - [[Changes/Raycast/2023-03-29-quick-paste-insert|Quick Paste/Insert]] · Interface Experience
-- [[Changes/Raycast/2023-03-29-root-search-parallels-apps-are-now-automatically-discovered-and-can-be-opened-in|Root Search: Parallels apps are now automatically discovered and can be opened…]] · Apps and Integrations
+- [[Changes/Raycast/2023-03-29-root-search-parallels-apps-are-now-automatically-discovered-and-can-be-opened-in|Root Search: Parallels apps are now automatically discovered and can be opened…]] · Interface Experience
 - [[Changes/Raycast/2023-03-29-9-other-changes-in-raycast-macos-v1-1-49-0|9 other changes in Raycast macos-v1 1.49.0]] · Other changes
 <!-- chronolog:end -->
 
@@ -90,7 +92,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
+- Earliest classified record in the tracked set (unreviewed): 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

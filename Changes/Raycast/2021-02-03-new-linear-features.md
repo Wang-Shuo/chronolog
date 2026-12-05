@@ -19,7 +19,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 7ed1ac908e02e9a1abaa94ba8e26f7a5eae7354119853a4a90ddd9f743753493
+machine_hash: c51e93557bf2a2a218633322bab7165851293e023dc661cdb606ee643ca8dc39
 product: raycast
 product_name: Raycast
 record:
@@ -81,6 +81,8 @@ type: change
 # New Linear Features
 
 **Raycast** · 2021-02-03 · [[Themes/account-access|Account and Access]] · Launch · [Official source](https://www.raycast.com/changelog/macos-v1/1-7-0) · from [[Releases/Raycast/raycast-2021-02-03-macos-v1-1-7-0-c77ab0a7|Raycast macos-v1 1.7.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -114,7 +116,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

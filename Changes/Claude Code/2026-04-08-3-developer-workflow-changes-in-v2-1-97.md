@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 859031db8959b8a80d2bd232192c2f82fd9651feb8416c00c23bef821c9da79b
+machine_hash: 7e20dec02216631ddcc61f93fd4a8a0d91c1bd7fb2911290416b98443fa1daaa
 product: claude-code
 product_name: Claude Code
 record:
@@ -47,12 +47,12 @@ record:
   title: 3 Developer Workflow changes in v2.1.97
   type: change
 related_changes:
+- '[[Changes/OpenCode/2026-04-04-restored-git-backed-review-modes|Restored git-backed
+  review modes]]'
 - '[[Changes/OpenCode/2026-04-04-5-developer-workflow-changes-in-v1-3-15-1|5 Developer
   Workflow changes in v1.3.15 + 1]]'
 - '[[Changes/OpenCode/2026-04-06-5-developer-workflow-changes-in-v1-3-17-1|5 Developer
   Workflow changes in v1.3.17 + 1]]'
-- '[[Changes/Raycast/2026-04-07-calculator-new-calculator-command|Calculator : New
-  Calculator command]]'
 source_release: '[[Releases/Claude Code/claude-code-2026-04-08-v2-1-97-github-306811434-0f57bf33|claude-code-2026-04-08-v2-1-97-github-306811434-0f57bf33]]'
 source_type: github_releases
 theme: developer-workflow
@@ -64,6 +64,8 @@ type: change
 # 3 Developer Workflow changes in v2.1.97
 
 **Claude Code** · 2026-04-08 · [[Themes/developer-workflow|Developer Workflow]] · Digest · [Official source](https://github.com/anthropics/claude-code/releases/tag/v2.1.97) · from [[Releases/Claude Code/claude-code-2026-04-08-v2-1-97-github-306811434-0f57bf33|v2.1.97]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -92,14 +94,14 @@ Source: https://github.com/anthropics/claude-code/releases/tag/v2.1.97
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Developer Workflow
 
-- Earlier: 2026-04-07 · Raycast · [[Changes/Raycast/2026-04-07-calculator-new-calculator-command|Calculator : New Calculator command]]
+- Earlier: 2026-04-06 · OpenCode · [[Changes/OpenCode/2026-04-06-5-developer-workflow-changes-in-v1-3-17-1|5 Developer Workflow changes in v1.3.17 + 1]]
 - Later: 2026-04-08 · Cursor · [[Changes/Cursor/2026-04-08-bugbot-learned-rules-9e5cac|Bugbot Learned Rules]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
+- Earliest classified record in the tracked set (unreviewed): 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

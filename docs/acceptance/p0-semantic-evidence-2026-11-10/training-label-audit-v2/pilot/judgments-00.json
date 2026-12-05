@@ -1,0 +1,68 @@
+[
+  {
+    "index": 0,
+    "proposed_theme": "collaboration",
+    "status": "clear",
+    "reason": "The announced behavior is recipients sharing and using a moodboard with limited edit permissions."
+  },
+  {
+    "index": 1,
+    "proposed_theme": "uncategorized",
+    "status": "clear",
+    "reason": "The excerpt bundles prompt-context removal and git checkpoint controls with no single dominant capability."
+  },
+  {
+    "index": 2,
+    "proposed_theme": "video-generation",
+    "status": "clear",
+    "reason": "Video backgrounds are a newly available video-production asset."
+  },
+  {
+    "index": 3,
+    "proposed_theme": "music-generation",
+    "status": "clear",
+    "reason": "Both features create new music by combining songs or starting from an audio sample."
+  },
+  {
+    "index": 4,
+    "proposed_theme": "mobile-desktop",
+    "status": "clear",
+    "reason": "The primary event is launch of a native Apple Watch client."
+  },
+  {
+    "index": 5,
+    "proposed_theme": "pricing-model",
+    "status": "clear",
+    "reason": "The entire quoted change specifies the per-generation credit charge; the named model is context."
+  },
+  {
+    "index": 6,
+    "proposed_theme": "memory",
+    "status": "clear",
+    "reason": "Generated persistent memories, their content and automatic creation behavior all change."
+  },
+  {
+    "index": 7,
+    "proposed_theme": "uncategorized",
+    "status": "needs-independent-adjudication",
+    "reason": "The annual-celebration sentence suggests a meeting-note recap but does not specify a concrete delivered behavior; insufficient evidence versus a meeting-notes feature needs adjudication."
+  },
+  {
+    "index": 8,
+    "proposed_theme": "reliability-performance",
+    "status": "clear",
+    "reason": "Retry recovery now terminates instead of waiting indefinitely; spend-limit errors are the trigger, not a billing change."
+  },
+  {
+    "index": 9,
+    "proposed_theme": "model-support",
+    "status": "clear",
+    "reason": "Enterprise users gain access to a named reasoning model; ADC is the access mechanism."
+  },
+  {
+    "index": 10,
+    "proposed_theme": "artifact-creation",
+    "status": "clear",
+    "reason": "The builder generates authentication interfaces in the created app; this is not the tracked products own login flow."
+  }
+]

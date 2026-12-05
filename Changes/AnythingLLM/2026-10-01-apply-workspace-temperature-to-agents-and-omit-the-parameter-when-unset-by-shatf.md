@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: afa65d229bf4238ab98803d05d347695a769838e6c4bbc0bc6aa7bc5bd79eb71
+machine_hash: 765eac3a113293a13aaf8dfda2af584c6e45a11689ced6862075cbc9fb2fab09
 product: anythingllm
 product_name: AnythingLLM
 record:
@@ -59,6 +59,8 @@ type: change
 # Apply workspace temperature to agents and omit the parameter when unset
 
 **AnythingLLM** · 2026-10-01 · [[Themes/agent-mode|Agent Mode]] · [Official source](https://github.com/Mintplex-Labs/anything-llm/releases/tag/v1.17.0) · from [[Releases/AnythingLLM/anythingllm-2026-10-01-v1-17-0-github-401384048-1d8cdfd1|AnythingLLM v1.17.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -90,7 +92,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -7,7 +7,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: fbf754945af5df18e61798e52a251c5eaf269e5886ce86eef9bce255993d1ebf
+machine_hash: 507841aa77eb20c0fd87f5a898861b14e5f5572e60be7aa0c8e63d5219a3920d
 product: lm-studio
 product_name: LM Studio
 record:
@@ -96,11 +96,11 @@ Source: https://lmstudio.ai/changelog/lmstudio/lmstudio-v0.3.10
 ## Also in this release
 
 - [[Changes/LM Studio/2025-02-18-new-speculative-decoding-for-llama-cpp-and-mlx-models|New: 🔮 Speculative Decoding!]] · Model Support
+- [[Changes/LM Studio/2025-02-18-new-runtime-cmd-ctrl-shift-r-page-ui|New: Runtime (cmd/ctrl + shift + R) page UI]] · Interface Experience
 - [[Changes/LM Studio/2025-02-18-use-the-new-visualize-accepted-draft-tokens-feature-to-watch-speculative-decodin|Use the new "Visualize accepted draft tokens" feature to watch speculative decoding…]] · Context Window
 - [[Changes/LM Studio/2025-02-18-speculative-decoding-is-a-technique-that-can-speed-up-token-generation-by-up-to|Speculative Decoding is a technique that can speed up token generation by up…]] · Reliability and Performance
 - [[Changes/LM Studio/2025-02-18-6-model-support-changes-in-lm-studio-0-3-10|6 Model Support changes in LM Studio 0.3.10]] · Model Support
 - [[Changes/LM Studio/2025-02-18-turn-on-in-chat-sidebar|Turn on in chat sidebar]] · Interface Experience
-- [[Changes/LM Studio/2025-02-18-new-runtime-cmd-ctrl-shift-r-page-ui|New: Runtime (cmd/ctrl + shift + R) page UI]] · Other changes
 - [[Changes/LM Studio/2025-02-18-new-chat-appearance-expand-chat-container-to-window-width-option|New: Chat Appearance  "Expand chat container to window width" option]] · Other changes
 <!-- chronolog:end -->
 

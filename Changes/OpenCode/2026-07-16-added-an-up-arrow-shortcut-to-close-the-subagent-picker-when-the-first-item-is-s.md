@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: bc409795f7717ca90f8e1d94cd29f60dc8bd08ca9cd704c6bfce4ba536d89701
+machine_hash: 497576927d4cce3be232001cf6dbbb33c87c2be3c7c2caad1b13f3f76a3086b2
 product: opencode
 product_name: OpenCode
 record:
@@ -71,6 +71,8 @@ type: change
 # Added an Up Arrow shortcut to close the subagent picker when the first item is selected
 
 **OpenCode** · 2026-07-16 · [[Themes/interface-experience|Interface Experience]] · Launch · [Official source](https://opencode.ai/changelog/v1.18.3) · from [[Releases/OpenCode/opencode-2026-07-16-v1-18-3-44d1809b|v1.18.3]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -97,7 +99,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

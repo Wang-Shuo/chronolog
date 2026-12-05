@@ -1,30 +1,21 @@
 ---
 card_id: kimi-code-2026-07-14-132913
 date: '2026-07-14'
-description: 'Kimi Code · 2026-07-14 · Agent Mode: 4 changes in Kimi Code 0.24.0 (2026-07-14)
-  — Rewrite repeated-tool-call reminders to redirect the agent toward a different…'
-diffusion:
-  first_in_tracked: '[[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents,
-    new docs]]'
-  inference: No adoption, equivalence, or causation claim.
-  lag_days: 1104
-  relation: same-theme-chronology
-  role: later-observed
-  scope: tracked-products-only
-  theme: agent-mode
-  tracked_products_count: 45
+description: 'Kimi Code · 2026-07-14 · Other changes: 4 changes in Kimi Code 0.24.0
+  (2026-07-14) — Rewrite repeated-tool-call reminders to redirect the agent toward
+  a…'
 evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: d55c63db6111b2e0e2aba4250ba0503ab245353fd527a5b715dd23968fea9c31
+machine_hash: 03e1e74a175bc91550659bfb7b2fa07b359582e8f52aaa917f03318c61d19a79
 product: kimi-code
 product_name: Kimi Code
 record:
   card_id: kimi-code-2026-07-14-132913
   comparison: ''
   date: '2026-07-14'
-  description: 'Kimi Code — Kimi Code 0.24.0 (2026-07-14): 4 Agent Mode changes'
+  description: 'Kimi Code — Kimi Code 0.24.0 (2026-07-14): 4 other changes'
   evidence:
   - quote: Rewrite repeated-tool-call reminders to redirect the agent toward a different
       action instead of prohibiting the call.
@@ -45,27 +36,22 @@ record:
   slug: 4-agent-mode-changes-in-kimi-code-0-24-0
   source_release: kimi-code-2026-07-14-0-24-0-eaa79501
   source_type: kimi_code_changelog
-  theme: agent-mode
-  title: 4 Agent Mode changes in Kimi Code 0.24.0
+  theme: uncategorized
+  theme_resolution: semantic-boundary-review-v1
+  theme_review_reason: semantic boundary requires source-context review
+  title: 4 other changes in Kimi Code 0.24.0
   type: change
-related_changes:
-- '[[Changes/OpenClaw/2026-07-13-132-agent-mode-changes-in-v2026-7-1|132 Agent Mode
-  changes in v2026.7.1]]'
-- '[[Changes/Claude Code/2026-07-14-4-agent-mode-changes-in-v2-1-208|4 Agent Mode
-  changes in v2.1.208]]'
-- '[[Changes/Claude Code/2026-07-14-3-agent-mode-changes-in-v2-1-210|3 Agent Mode
-  changes in v2.1.210]]'
 source_release: '[[Releases/Kimi Code/kimi-code-2026-07-14-0-24-0-eaa79501|kimi-code-2026-07-14-0-24-0-eaa79501]]'
 source_type: kimi_code_changelog
-theme: agent-mode
-title: 4 Agent Mode changes in Kimi Code 0.24.0
+theme: uncategorized
+title: 4 other changes in Kimi Code 0.24.0
 type: change
 ---
 
 <!-- chronolog:begin region="header" -->
-# 4 Agent Mode changes in Kimi Code 0.24.0
+# 4 other changes in Kimi Code 0.24.0
 
-**Kimi Code** · 2026-07-14 · [[Themes/agent-mode|Agent Mode]] · Digest · [Official source](https://github.com/MoonshotAI/kimi-code/blob/main/docs/en/release-notes/changelog.md) · from [[Releases/Kimi Code/kimi-code-2026-07-14-0-24-0-eaa79501|Kimi Code 0.24.0 (2026-07-14)]]
+**Kimi Code** · 2026-07-14 · Other changes · Digest · [Official source](https://github.com/MoonshotAI/kimi-code/blob/main/docs/en/release-notes/changelog.md) · from [[Releases/Kimi Code/kimi-code-2026-07-14-0-24-0-eaa79501|Kimi Code 0.24.0 (2026-07-14)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -93,16 +79,11 @@ Source: https://github.com/MoonshotAI/kimi-code/blob/main/docs/en/release-notes/
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Agent Mode
 
-- Earlier: 2026-07-14 · Claude Code · [[Changes/Claude Code/2026-07-14-3-agent-mode-changes-in-v2-1-210|3 Agent Mode changes in v2.1.210]]
-- Later: 2026-07-14 · Lovable · [[Changes/Lovable/2026-07-14-see-images-videos-and-files-the-agent-works-with-in-chat|See images, videos, and files the agent works with in chat]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
-## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

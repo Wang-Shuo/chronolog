@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 5515302c3ed154751a5d54871ebcb9fd5f4ac6f3000db74aa9acc2a0c65033e1
+machine_hash: 8ba33cd50f7a9ecf44aeaca2a112ede3100fae107435094ea4a4bb232965b940
 product: v0
 product_name: v0
 record:
@@ -68,6 +68,8 @@ type: change
 # Build with Glean via MCP
 
 **v0** · 2025-12-22 · [[Themes/context-window|Context Window]] · [Official source](https://v0.app/changelog#2025-12-22-glean-mcp) · from [[Releases/v0/v0-2025-12-22-2025-12-22-glean-mcp-b6692389|Build with Glean via MCP]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -100,7 +102,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

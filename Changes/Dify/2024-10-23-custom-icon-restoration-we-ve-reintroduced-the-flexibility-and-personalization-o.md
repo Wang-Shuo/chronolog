@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: c38b76a3adb5657f8e48e038c951c7ffa0677921758b9af09d66615704190bb7
+machine_hash: 591470231121a4524b5b3ab6670c94f1061e52cce2ceef8fb3cf23a8c505bdc9
 product: dify
 product_name: Dify
 record:
@@ -44,10 +44,10 @@ record:
   title: '**Custom Icon Restoration**'
   type: change
 related_changes:
-- '[[Changes/Cline/2024-08-11-adds-option-to-add-custom-instructions-to-the-end-of-the-system-prompt|Adds
-  option to add custom instructions to the end of the system prompt]]'
 - '[[Changes/Dify/2024-08-14-enhancing-llm-memory-with-conversation-variables-and-variable-assigners-https-di|Enhancing
   LLM Memory with Conversation Variables and Variable…]]'
+- '[[Changes/Gemini/2024-08-28-gemini-advanced-and-gemini-for-google-workspace-add-on-priority-access-introduci|Gemini
+  Advanced and Gemini for Google Workspace add-on priority access]]'
 - '[[Changes/Midjourney/2024-09-06-personalization-for-the-niji-anime-model-is-available-today|Personalization
   for Niji]]'
 source_release: '[[Releases/Dify/dify-2024-10-23-0-10-1-github-181515566-42cf5148|dify-2024-10-23-0-10-1-github-181515566-42cf5148]]'
@@ -61,6 +61,8 @@ type: change
 # **Custom Icon Restoration**
 
 **Dify** · 2024-10-23 · [[Themes/memory|Memory and Personalization]] · [Official source](https://github.com/langgenius/dify/releases/tag/0.10.1) · from [[Releases/Dify/dify-2024-10-23-0-10-1-github-181515566-42cf5148|v0.10.1]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -93,7 +95,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-20 · ChatGPT · [[Changes/ChatGPT/2023-07-20-we-re-starting-to-roll-out-custom-instructions-giving-you-more-control-over-chat-37833c|Custom instructions are rolling out in beta]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-20 · ChatGPT · [[Changes/ChatGPT/2023-07-20-we-re-starting-to-roll-out-custom-instructions-giving-you-more-control-over-chat-37833c|Custom instructions are rolling out in beta]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 946ebe351cea678f72d6fec2c8a02b60c16dc52a861bfda11b818787e7b07ca2
+machine_hash: 7045c22993607ebec28a81eeb9c15e66e1332733a8149ee91377dfd91174f56f
 product: raycast
 product_name: Raycast
 record:
@@ -58,6 +58,8 @@ type: change
 # 2 Editor Experience changes in Raycast macos-v1 1.95.0
 
 **Raycast** · 2025-04-09 · [[Themes/editor-experience|Editor Experience]] · Digest · [Official source](https://www.raycast.com/changelog/macos-v1/1-95-0) · from [[Releases/Raycast/raycast-2025-04-09-macos-v1-1-95-0-a1af74df|Raycast macos-v1 1.95.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -92,7 +94,7 @@ Source: https://www.raycast.com/changelog/macos-v1/1-95-0
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

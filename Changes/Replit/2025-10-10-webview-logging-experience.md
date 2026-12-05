@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: launch
-machine_hash: d4ea3fab15aed7c3673ba5a76c52dc4a8d5dad7f803bbfdba7b15aea2508f226
+machine_hash: c09e0f379a1dd9724eb93eb9e0c67dd5e74cc9d29320117a1434f806ee1771db
 product: replit
 product_name: Replit
 record:
@@ -54,11 +54,10 @@ record:
   title: Webview logging experience
   type: change
 related_changes:
+- '[[Changes/ElevenLabs/2025-10-07-agents-platform-f78196|Agents Platform]]'
 - '[[Changes/ElevenLabs/2025-10-07-websocket-events|WebSocket Events]]'
 - '[[Changes/Gemini CLI/2025-10-07-2-agent-mode-changes-in-v0-8-0|2 Agent Mode changes
   in v0.8.0]]'
-- '[[Changes/AnythingLLM/2025-10-09-10-agent-mode-changes-in-v1-9-0|10 Agent Mode
-  changes in v1.9.0]]'
 source_release: '[[Releases/Replit/replit-2025-10-10-2025-10-10-6e646996|replit-2025-10-10-2025-10-10-6e646996]]'
 source_type: replit_changelog
 theme: agent-mode
@@ -70,6 +69,8 @@ type: change
 # Webview logging experience
 
 **Replit** · 2025-10-10 · [[Themes/agent-mode|Agent Mode]] · Launch · [Official source](https://docs.replit.com/updates/2025/10/10/changelog) · from [[Releases/Replit/replit-2025-10-10-2025-10-10-6e646996|Replit updates — 2025-10-10]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -85,7 +86,7 @@ type: change
 - [[Changes/Replit/2025-10-10-github-import-improvements|GitHub import improvements]] · Reliability and Performance
 - [[Changes/Replit/2025-10-10-teams-and-enterprise|Teams and Enterprise]] · Enterprise and Administration
 - [[Changes/Replit/2025-10-10-agent-usage-cost-visibility|Agent usage cost visibility]] · Agent Mode
-- [[Changes/Replit/2025-10-10-support-seat-access-for-teams|Support seat access for teams]] · Collaboration
+- [[Changes/Replit/2025-10-10-support-seat-access-for-teams|Support seat access for teams]] · Safety and Privacy
 - [[Changes/Replit/2025-10-10-dependency-vulnerability-scanning|Dependency vulnerability scanning]] · Safety and Privacy
 - [[Changes/Replit/2025-10-10-faster-agent-stopping|Faster agent stopping]] · Reliability and Performance
 <!-- chronolog:end -->
@@ -93,14 +94,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Agent Mode
 
-- Earlier: 2025-10-09 · AnythingLLM · [[Changes/AnythingLLM/2025-10-09-10-agent-mode-changes-in-v1-9-0|10 Agent Mode changes in v1.9.0]]
+- Earlier: 2025-10-07 · Gemini CLI · [[Changes/Gemini CLI/2025-10-07-2-agent-mode-changes-in-v0-8-0|2 Agent Mode changes in v0.8.0]]
 - Later: 2025-10-14 · ElevenLabs · [[Changes/ElevenLabs/2025-10-14-client-packages|Client Packages]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

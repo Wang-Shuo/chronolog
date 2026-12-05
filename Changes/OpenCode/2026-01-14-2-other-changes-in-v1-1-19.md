@@ -7,7 +7,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: a423fa3afdf51f43f8ebc0a5421a2ff72f19965a3756013d100e84871a1c7753
+machine_hash: da9de6cc55b3154c037ac4ea4163c048721bca3a0a25f2e09c0c51762b0c95ce
 product: opencode
 product_name: OpenCode
 record:
@@ -62,8 +62,8 @@ Source: https://opencode.ai/changelog/v1.1.19
 - [[Changes/OpenCode/2026-01-14-2-mobile-and-desktop-changes-in-v1-1-19|2 Mobile and Desktop changes in v1.1.19]] · Mobile and Desktop
 - [[Changes/OpenCode/2026-01-14-terminal-tweak-external-directory-permission-rendering-in-tui|Terminal Tweak external directory permission rendering in TUI]] · Safety and Privacy
 - [[Changes/OpenCode/2026-01-14-do-not-allow-agent-to-ask-custom-less-questions|Do not allow agent to ask custom-less questions]] · Agent Mode
-- [[Changes/OpenCode/2026-01-14-3-agent-mode-changes-in-v1-1-19|3 Agent Mode changes in v1.1.19]] · Agent Mode
 - [[Changes/OpenCode/2026-01-14-2-model-support-changes-in-v1-1-19|2 Model Support changes in v1.1.19]] · Model Support
+- [[Changes/OpenCode/2026-01-14-3-agent-mode-changes-in-v1-1-19|3 other changes in v1.1.19]] · Other changes
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->

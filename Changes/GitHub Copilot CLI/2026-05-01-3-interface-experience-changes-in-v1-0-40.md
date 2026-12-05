@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 29caa35fff604b5720053e1e66f2860cd919286fedaa7a7e5fc1314a27b923f7
+machine_hash: 100cbda305070717bde1504bc80436749eea597b113ad435aaa7289df8b1de8f
 product: github-copilot-cli
 product_name: GitHub Copilot CLI
 record:
@@ -63,6 +63,8 @@ type: change
 # 3 Interface Experience changes in v1.0.40
 
 **GitHub Copilot CLI** · 2026-05-01 · [[Themes/interface-experience|Interface Experience]] · Digest · [Official source](https://github.com/github/copilot-cli/releases/tag/v1.0.40) · from [[Releases/GitHub Copilot CLI/github-copilot-cli-2026-05-01-v1-0-40-github-316385532-9c4aec71|1.0.40]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -97,13 +99,13 @@ Source: https://github.com/github/copilot-cli/releases/tag/v1.0.40
 ## Nearby in Interface Experience
 
 - Earlier: 2026-04-30 · Raycast · [[Changes/Raycast/2026-04-30-snippets-quickly-create-snippets-from-ai-chat-composer-or-notes-through-the-edit|Snippets: Quickly create snippets from AI chat, composer or notes through the edit menu]]
-- Later: 2026-05-04 · Claude Code · [[Changes/Claude Code/2026-05-04-bare-color-no-args-now-picks-a-random-session-color|Bare /color (no args) now picks a random session color]]
+- Later: 2026-05-01 · Wispr Flow · [[Changes/Wispr Flow/2026-05-01-scratchpad-a-notepad-that-lives-on-top-of-everything-beta-desktop|Scratchpad: A notepad that lives on top of everything (Beta) (Desktop)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

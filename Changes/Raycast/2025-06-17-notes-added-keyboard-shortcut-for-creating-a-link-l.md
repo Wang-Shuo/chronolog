@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 2fb86e86d7ce2f7b545cbc5b902d1d42caf790466acf5022aad4433e2b7a2bf1
+machine_hash: dac1382cb5d4e31fd7386a21486786fd38b4f34965debaf193e10aaa24ac49ae
 product: raycast
 product_name: Raycast
 record:
@@ -41,11 +41,11 @@ record:
   title: 'Notes: Added keyboard shortcut for creating a link [⌘L]'
   type: change
 related_changes:
+- '[[Changes/Raycast/2025-06-11-apps-can-also-be-minimised-with-the-hotkey|Apps can
+  also be minimised with the hotkey]]'
 - '[[Changes/Dify/2025-06-16-conversation-panel-optimization-we-ve-fine-tuned-the-width-adjustment-logic-for|Conversation
   Panel Optimization]]'
 - '[[Changes/Midjourney/2025-06-16-basic-instructions|Basic Instructions]]'
-- '[[Changes/Midjourney/2025-06-17-if-you-wanna-switch-back-to-v6-1-go-under-the-web-settings-on-your-prompt-bar-or|If
-  you wanna switch back to V6.1 go under the web settings on your prompt bar…]]'
 source_release: '[[Releases/Raycast/raycast-2025-06-17-ios-1-0-5-1e976569|raycast-2025-06-17-ios-1-0-5-1e976569]]'
 source_type: raycast_changelog
 theme: interface-experience
@@ -57,6 +57,8 @@ type: change
 # Notes: Added keyboard shortcut for creating a link [⌘L]
 
 **Raycast** · 2025-06-17 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://www.raycast.com/changelog/ios/1-0-5) · from [[Releases/Raycast/raycast-2025-06-17-ios-1-0-5-1e976569|Raycast ios 1.0.5]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -80,14 +82,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Interface Experience
 
-- Earlier: 2025-06-17 · Midjourney · [[Changes/Midjourney/2025-06-17-if-you-wanna-switch-back-to-v6-1-go-under-the-web-settings-on-your-prompt-bar-or|If you wanna switch back to V6.1 go under the web settings on your prompt bar…]]
+- Earlier: 2025-06-16 · Midjourney · [[Changes/Midjourney/2025-06-16-basic-instructions|Basic Instructions]]
 - Later: 2025-06-17 · Recraft · [[Changes/Recraft/2025-06-17-to-rename-an-existing-style-just-click-on-the-style-and-select-rename-style-in-t|Rename custom styles]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

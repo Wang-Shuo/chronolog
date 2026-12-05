@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: f5b52b741eea352522a8e8697de586880c659f2721cafbb2126822215ef4cbb7
+machine_hash: cfc0bd2ea4cf1c3981126379c3b224ff71e4fb181d4bb822a36980de64b0cdcc
 product: dify
 product_name: Dify
 record:
@@ -72,6 +72,8 @@ type: change
 # 5 Interface Experience changes in 1.8.0
 
 **Dify** · 2025-08-27 · [[Themes/interface-experience|Interface Experience]] · Digest · [Official source](https://github.com/langgenius/dify/releases/tag/1.8.0) · from [[Releases/Dify/dify-2025-08-27-1-8-0-github-242787340-c7104f29|v1.8.0 - Async workflows meet multi-model management with OAuth-powered integrations.]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -117,7 +119,7 @@ Source: https://github.com/langgenius/dify/releases/tag/1.8.0
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 22051fe14eae26964bebefa97cd2ddb3f660ee4d92d460db84722c7b8683c9b3
+machine_hash: 13a4c3ee1df1ab682ea9580a9821b2883e478083eb4c79caf88fc5bbbd6eb9ae
 product: replit
 product_name: Replit
 record:
@@ -60,6 +60,8 @@ type: change
 # Escape key for Visual Select/Edit mode
 
 **Replit** · 2025-10-10 · [[Themes/editor-experience|Editor Experience]] · Launch · [Official source](https://docs.replit.com/updates/2025/10/10/changelog) · from [[Releases/Replit/replit-2025-10-10-2025-10-10-6e646996|Replit updates — 2025-10-10]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -75,7 +77,7 @@ type: change
 - [[Changes/Replit/2025-10-10-github-import-improvements|GitHub import improvements]] · Reliability and Performance
 - [[Changes/Replit/2025-10-10-teams-and-enterprise|Teams and Enterprise]] · Enterprise and Administration
 - [[Changes/Replit/2025-10-10-agent-usage-cost-visibility|Agent usage cost visibility]] · Agent Mode
-- [[Changes/Replit/2025-10-10-support-seat-access-for-teams|Support seat access for teams]] · Collaboration
+- [[Changes/Replit/2025-10-10-support-seat-access-for-teams|Support seat access for teams]] · Safety and Privacy
 - [[Changes/Replit/2025-10-10-dependency-vulnerability-scanning|Dependency vulnerability scanning]] · Safety and Privacy
 - [[Changes/Replit/2025-10-10-faster-agent-stopping|Faster agent stopping]] · Reliability and Performance
 <!-- chronolog:end -->
@@ -90,7 +92,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

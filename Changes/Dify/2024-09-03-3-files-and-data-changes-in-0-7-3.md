@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: fa7799664010c43dee6871e1a9fe01d6ad1b2b7f65d10ac296b2732f11dc0233
+machine_hash: 90a5fc9f330bd2a0dace44d92c202c00f3e79d8f36b33e2f617881508b173241
 product: dify
 product_name: Dify
 record:
@@ -64,6 +64,8 @@ type: change
 # 3 Files and Data changes in 0.7.3
 
 **Dify** · 2024-09-03 · [[Themes/file-data|Files and Data]] · Digest · [Official source](https://github.com/langgenius/dify/releases/tag/0.7.3) · from [[Releases/Dify/dify-2024-09-03-0-7-3-github-173123686-c526228f|v0.7.3]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -100,7 +102,7 @@ Source: https://github.com/langgenius/dify/releases/tag/0.7.3
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-in-document-export-there-s-a-field-where-the-user-can-add-the-number-of-seconds|Timecode offset]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-in-document-export-there-s-a-field-where-the-user-can-add-the-number-of-seconds|Timecode offset]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

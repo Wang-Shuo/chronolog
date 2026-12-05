@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 74aee942f9a26d72706019c9a11f6ce8423d2d92c2b7ca1d29fb104421649fb1
+machine_hash: 7e9e30fb3b32f0d6eca2f8d4b2ab9324241ee50bb8a2e03db21415bd0f360449
 product: synthesia
 product_name: Synthesia
 record:
@@ -64,6 +64,8 @@ type: change
 # Add 2+ avatars in the scene [Dialogue Feature]
 
 **Synthesia** · 2024-02-06 · [[Themes/collaboration|Collaboration]] · [Official source](https://www.synthesia.io/updates/add-2-avatars-in-the-scene-dialogue-feature) · from [[Releases/Synthesia/synthesia-2024-02-06-https-www-synthesia-io-updates-add-2-avatars-in-the-scene-dialog-160b2a04|Add 2+ avatars in the scene Dialogue Feature]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,7 +88,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
+- Earliest classified record in the tracked set (unreviewed): 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

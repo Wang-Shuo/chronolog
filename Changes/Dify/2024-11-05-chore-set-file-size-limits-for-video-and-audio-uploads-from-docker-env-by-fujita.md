@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 8e538aef05ac70720e8ccc0ecd68267cd869237eca0bccb715851fed1c17c992
+machine_hash: 2b11a7466190a725dcb68226e5cf79abb38d2b3d8fae7f44b28fa5f6ebf07d58
 product: dify
 product_name: Dify
 record:
@@ -58,6 +58,8 @@ type: change
 # chore: Set file size limits for video and audio uploads from docker env
 
 **Dify** · 2024-11-05 · [[Themes/voice|Voice and Audio]] · [Official source](https://github.com/langgenius/dify/releases/tag/0.11.0) · from [[Releases/Dify/dify-2024-11-05-0-11-0-github-183549613-86c3ffa3|v0.11.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -91,7 +93,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 19da6695a5e669b0fb8569aa7d22393025af278dc737307236e78c5ce89bb46a
+machine_hash: 80329d86cf877c6bb7ad4c8ef1cb7c84054cdeac3adb1e5f0b7a17b1c1ecbf08
 product: claude-code
 product_name: Claude Code
 record:
@@ -41,8 +41,8 @@ record:
   title: Improved the Remote Control spawn mode selection prompt with better context
   type: change
 related_changes:
-- '[[Changes/Microsoft 365 Copilot/2026-03-10-scope-copilot-chat-prompts-to-teams-channels-with-context-iq-web-microsoft-365-c|Scope
-  Copilot Chat prompts to Teams channels with Context IQ…]]'
+- '[[Changes/Codex CLI/2026-03-10-4-context-window-changes-in-rust-v0-113-0|4 Context
+  Window changes in rust-v0.113.0]]'
 - '[[Changes/Notion/2026-03-10-dashboard-views-are-a-new-database-view-for-better-visibility-and-context-this-l|Visualize
   progress with dashboard views]]'
 - '[[Changes/Claude/2026-03-11-work-across-excel-and-powerpoint|Work across Excel
@@ -58,6 +58,8 @@ type: change
 # Improved the Remote Control spawn mode selection prompt with better context
 
 **Claude Code** · 2026-03-11 · [[Themes/context-window|Context Window]] · [Official source](https://github.com/anthropics/claude-code/releases/tag/v2.1.73) · from [[Releases/Claude Code/claude-code-2026-03-11-v2-1-73-github-295814700-0abb054f|v2.1.73]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -88,7 +90,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

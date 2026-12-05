@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 09ca869e137b897ca578d5e5b58264ee64dc7d1bf9e85a77edeacd9230502343
+machine_hash: cce415bc2b6965f8237962ec263867333f1b30800824e78299988563e1fbec29
 product: dify
 product_name: Dify
 record:
@@ -49,12 +49,12 @@ record:
   title: 4 Model Support changes in 1.5.1
   type: change
 related_changes:
-- '[[Changes/Gemini CLI/2025-06-28-release-notes-for-0-1-6-at-https-github-com-google-gemini-gemini-cli-discussions|Release
-  Notes for 0.1.6 at (source link)]]'
+- '[[Changes/Aider/2025-06-27-5-model-support-changes-in-v0-85-0|5 Model Support changes
+  in v0.85.0]]'
+- '[[Changes/Ollama/2025-06-27-the-directory-in-which-models-are-stored-can-now-be-modified-this-allows-models|The
+  directory in which models are stored can now be modified!]]'
 - '[[Changes/Cline/2025-06-29-2-model-support-changes-in-v3-18-1|2 Model Support changes
   in v3.18.1]]'
-- '[[Changes/Gemini CLI/2025-07-01-5-model-support-changes-in-v0-1-8|5 Model Support
-  changes in v0.1.8]]'
 source_release: '[[Releases/Dify/dify-2025-07-02-1-5-1-github-229337831-98a41487|dify-2025-07-02-1-5-1-github-229337831-98a41487]]'
 source_type: github_releases
 theme: model-support
@@ -66,6 +66,8 @@ type: change
 # 4 Model Support changes in 1.5.1
 
 **Dify** · 2025-07-02 · [[Themes/model-support|Model Support]] · Digest · [Official source](https://github.com/langgenius/dify/releases/tag/1.5.1) · from [[Releases/Dify/dify-2025-07-02-1-5-1-github-229337831-98a41487|v1.5.1]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -96,14 +98,14 @@ Source: https://github.com/langgenius/dify/releases/tag/1.5.1
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Model Support
 
-- Earlier: 2025-07-01 · Gemini CLI · [[Changes/Gemini CLI/2025-07-01-5-model-support-changes-in-v0-1-8|5 Model Support changes in v0.1.8]]
-- Later: 2025-07-02 · Gemini CLI · [[Changes/Gemini CLI/2025-07-02-2-model-support-changes-in-v0-1-9|2 Model Support changes in v0.1.9]]
+- Earlier: 2025-06-29 · Cline · [[Changes/Cline/2025-06-29-2-model-support-changes-in-v3-18-1|2 Model Support changes in v3.18.1]]
+- Later: 2025-07-02 · Ollama · [[Changes/Ollama/2025-07-02-the-directory-in-which-models-are-stored-can-now-be-modified-this-allows-models|The directory in which models are stored can now be modified!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

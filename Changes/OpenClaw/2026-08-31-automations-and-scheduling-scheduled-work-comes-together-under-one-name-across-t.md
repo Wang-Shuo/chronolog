@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: change
-machine_hash: 0b12f275d5b2d7b5dc4424dc79630106c9c594c3e03feb2bb4eab761df396154
+machine_hash: f1656cb32073bc8d090b07f5a675ea0d91c20762ff12ad25552a4c142efd2af2
 product: openclaw
 product_name: OpenClaw
 record:
@@ -73,6 +73,8 @@ type: change
 # Automations and Scheduling - Scheduled work comes together under one name across…
 
 **OpenClaw** · 2026-08-31 · [[Themes/automation-scheduling|Automation and Scheduling]] · [Official source](https://docs.openclaw.ai/releases/2026.8.1) · from [[Releases/OpenClaw/openclaw-2026-08-31-v2026-8-1-8b97785d|v2026.8.1]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -105,7 +107,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-change-gain-with-volume-automation|Change gain, with volume automation]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-change-gain-with-volume-automation|Change gain, with volume automation]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

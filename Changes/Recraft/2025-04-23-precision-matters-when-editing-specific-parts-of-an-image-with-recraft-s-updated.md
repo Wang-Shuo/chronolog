@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 2c63136d852fee92322f696872f982a382d3210b9ef6bffcee9a4ababd85b50c
+machine_hash: d4a381f4ecfc4a0342da56702451de44ef0ac07ae0e7239db584af70e34a6270
 product: recraft
 product_name: Recraft
 record:
@@ -49,10 +49,10 @@ record:
   title: Updated selection panel
   type: change
 related_changes:
+- '[[Changes/AnythingLLM/2025-04-18-2-interface-experience-changes-in-v1-8-0|2 Interface
+  Experience changes in v1.8.0]]'
 - '[[Changes/Cline/2025-04-19-add-new-slash-command-menu-letting-you-type-to-do-quick-actions-like-creating-ne|Add
   new slash command menu letting you type…]]'
-- '[[Changes/Gamma/2025-04-22-just-right-click-from-the-filmstrip-or-tap-the-menu-on-a-card-and-choose-copy-to|Just
-  right-click from the filmstrip or tap the ... menu on a card and choose…]]'
 - '[[Changes/Dify/2025-04-23-2-interface-experience-changes-in-1-3-0|2 Interface Experience
   changes in 1.3.0]]'
 source_release: '[[Releases/Recraft/recraft-2025-04-23-68af3589ae7ea76ef5608373-78d10554|recraft-2025-04-23-68af3589ae7ea76ef5608373-78d10554]]'
@@ -66,6 +66,8 @@ type: change
 # Updated selection panel
 
 **Recraft** · 2025-04-23 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://feedback.recraft.ai/changelog/updated-selection-panel) · from [[Releases/Recraft/recraft-2025-04-23-68af3589ae7ea76ef5608373-78d10554|Updated selection panel]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -88,7 +90,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

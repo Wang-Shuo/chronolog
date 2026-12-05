@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 9d2988a5fc4a7fe2cf154a2c927bc4e8fbee99fb18dd1d67c9c9cdd43b0101b2
+machine_hash: 01b41629bd2d1dc44a912e22563dab95cccaab97e56915e91f10e25843209bd9
 product: lovable
 product_name: Lovable
 record:
@@ -73,6 +73,8 @@ type: change
 # Log out everywhere
 
 **Lovable** · 2026-08-26 · [[Themes/safety-privacy|Safety and Privacy]] · Launch · [Official source](https://docs.lovable.dev/changelog) · from [[Releases/Lovable/lovable-2026-08-26-2026-08-26-bad08262|Lovable updates — 2026-08-26]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -84,7 +86,7 @@ type: change
 <!-- chronolog:begin region="context" -->
 ## Also in this release
 
-- [[Changes/Lovable/2026-08-26-add-your-app-to-slack-as-an-agent|Add your app to Slack as an agent]] · Agent Mode
+- [[Changes/Lovable/2026-08-26-add-your-app-to-slack-as-an-agent|Add your app to Slack as an agent]] · Apps and Integrations
 - [[Changes/Lovable/2026-08-26-record-who-is-behind-each-commit-lovable-pushes|Record who is behind each commit Lovable pushes]] · Enterprise and Administration
 - [[Changes/Lovable/2026-08-26-connect-github-api-by-signing-in-with-your-github-account|Connect GitHub API by signing in with your GitHub account]] · Apps and Integrations
 - [[Changes/Lovable/2026-08-26-lovable-works-up-to-10-hours-on-a-single-message|Lovable works up to 10 hours on a single message]] · Pricing Model
@@ -104,7 +106,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

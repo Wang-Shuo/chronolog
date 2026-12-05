@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 21d9ed313d7387f54e9abbeebd27e5d6780b2c538f877b12e154ca08eecd8ccb
+machine_hash: dd4b07a24684ea5e32270615e0fcc063ca6a2ea260cc6ac1bdcb0ee66b2ce645
 product: raycast
 product_name: Raycast
 record:
@@ -67,6 +67,8 @@ type: change
 # The wait is over. Cloud Sync beta is here
 
 **Raycast** · 2026-07-16 · [[Themes/mobile-desktop|Mobile and Desktop]] · [Official source](https://www.raycast.com/changelog/macos/0-69) · from [[Releases/Raycast/raycast-2026-07-16-macos-0-69-aa9bbacf|Raycast macos 0.69]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -102,7 +104,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

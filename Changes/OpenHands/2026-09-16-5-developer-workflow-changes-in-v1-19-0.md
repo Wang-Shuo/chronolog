@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: bedd9c7d7e4685acf529dddd33dc917cd6615e561c959cb1d5e5de41df89f565
+machine_hash: 125a9408479b4798c6926023a0250b464f06a28b975f7cb42e695d2cc3c88eb2
 product: openhands
 product_name: OpenHands
 record:
@@ -48,8 +48,7 @@ record:
   title: 5 Developer Workflow changes in v1.19.0
   type: change
 related_changes:
-- '[[Changes/Kimi Code/2026-09-15-add-native-clipboard-support-on-linux-x11-so-copying-from-the-tui-no-longer-depe|Add
-  native clipboard support on Linux X11, so copying from the TUI no longer depends…]]'
+- '[[Changes/Devin/2026-09-16-teams-improvements|Teams Improvements]]'
 - '[[Changes/Devin/2026-09-16-blueprint-source-in-the-v3-api|Blueprint Source in the
   v3 API]]'
 - '[[Changes/GitHub Copilot CLI/2026-09-16-6-developer-workflow-changes-in-v1-0-85|6
@@ -65,6 +64,8 @@ type: change
 # 5 Developer Workflow changes in v1.19.0
 
 **OpenHands** · 2026-09-16 · [[Themes/developer-workflow|Developer Workflow]] · Digest · [Official source](https://github.com/OpenHands/OpenHands/releases/tag/v1.19.0) · from [[Releases/OpenHands/openhands-2026-09-16-v1-19-0-github-390206611-a05af427|v1.19.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -110,7 +111,7 @@ Source: https://github.com/OpenHands/OpenHands/releases/tag/v1.19.0
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
+- Earliest classified record in the tracked set (unreviewed): 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

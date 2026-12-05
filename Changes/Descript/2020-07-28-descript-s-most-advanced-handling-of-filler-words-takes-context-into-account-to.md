@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: c62a9169589829262a8b08c61f0c08b9545425c3c20c9b2a5190a6722200f1a1
+machine_hash: a661a2167ff9bb5c015074a0b912cf71bc8a003b5af3019617b6ae556dbcea78
 product: descript
 product_name: Descript
 record:
@@ -60,6 +60,8 @@ type: change
 # Filler Words Pro
 
 **Descript** · 2020-07-28 · [[Themes/context-window|Context Window]] · [Official source](https://feedback.descript.com/changelog/filler-words-pro) · from [[Releases/Descript/descript-2020-07-28-5f1a8f390ab2a046d22cf10f-468f1f5e|Filler Words Pro]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -82,7 +84,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

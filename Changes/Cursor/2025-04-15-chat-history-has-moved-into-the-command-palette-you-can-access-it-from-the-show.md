@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: b84d9ddcd326fcb23866cdabb061df4f788659f2b410353c42eb81a16542e299
+machine_hash: e6af1240b32d4019a9a8934ce363cf98951b0c93b6787b41f22da5e7e2c40311
 product: cursor
 product_name: Cursor
 record:
@@ -46,10 +46,10 @@ record:
   title: More accessible history
   type: change
 related_changes:
-- '[[Changes/Superwhisper/2025-04-04-full-screen-support-stability-improvements|Full-screen
-  Support & Stability Improvements]]'
-- '[[Changes/Cline/2025-04-09-add-cmd-keyboard-shortcut-to-add-selected-text-to-cline|Add
-  CMD+'' keyboard shortcut to add selected text to Cline]]'
+- '[[Changes/Raycast/2025-04-10-you-can-now-access-the-info-panel-of-a-file-in-root-search-through-a-new-quick-a|Access
+  the info panel of a file in root search through a new quick action Show…]]'
+- '[[Changes/Raycast/2025-04-10-following-snippets-we-re-now-releasing-the-first-iteration-of-quicklinks-a-power|Following
+  snippets, we’re now releasing the first iteration of Quicklinks]]'
 - "[[Changes/Open WebUI/2025-04-13-translation-updates-across-multiple-languages-refined-catalan-russian-chinese-si|\U0001F30D
   Translation Updates Across Multiple Languages]]"
 source_release: '[[Releases/Cursor/cursor-2025-04-15-0-49-https-cursor-com-changelog-0-49-3e16488f|cursor-2025-04-15-0-49-https-cursor-com-changelog-0-49-3e16488f]]'
@@ -63,6 +63,8 @@ type: change
 # More accessible history
 
 **Cursor** · 2025-04-15 · [[Themes/interface-experience|Interface Experience]] · Launch · [Official source](https://cursor.com/changelog/0-49) · from [[Releases/Cursor/cursor-2025-04-15-0-49-https-cursor-com-changelog-0-49-3e16488f|Rules generation, improved agent terminal and MCP images]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -79,7 +81,7 @@ type: change
 - [[Changes/Cursor/2025-04-15-improved-agent-terminal-control|Improved agent terminal control]] · Developer Workflow
 - [[Changes/Cursor/2025-04-15-new-models|New models]] · Model Support
 - [[Changes/Cursor/2025-04-15-images-in-mcp|Images in MCP]] · Apps and Integrations
-- [[Changes/Cursor/2025-04-15-project-structure-in-context-beta|Project structure in context (Beta)]] · Context Window
+- [[Changes/Cursor/2025-04-15-project-structure-in-context-beta|Project structure in context (Beta)]] · Interface Experience
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
@@ -92,7 +94,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 5ebce56900d8c43a71c4309a1e0dbb716f0820a197357b7beaf070d8698291aa
+machine_hash: c08f8eb549b92304133074ed03c7cc6f9a2fd36143f60e109449078e18cef1fe
 product: opencode
 product_name: OpenCode
 record:
@@ -71,6 +71,8 @@ type: change
 # Terminal GitHub pull request reviews now include the pull request number and URL…
 
 **OpenCode** · 2026-08-04 · [[Themes/developer-workflow|Developer Workflow]] · [Official source](https://opencode.ai/changelog/v1.18.13) · from [[Releases/OpenCode/opencode-2026-08-04-v1-18-13-ea757111|v1.18.13]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -96,7 +98,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
+- Earliest classified record in the tracked set (unreviewed): 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

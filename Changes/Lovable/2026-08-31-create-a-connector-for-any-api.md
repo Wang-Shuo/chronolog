@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: dc93ffaffde09ad13d153e1f885a3436b3a06969e840bedbd1ba2ac20f5f92db
+machine_hash: e343151f0e3837050e5f9a3e6a0aa34ba810dd9713b7dda7da22ad2feb0d3049
 product: lovable
 product_name: Lovable
 record:
@@ -53,8 +53,8 @@ record:
 related_changes:
 - '[[Changes/Codex CLI/2026-08-29-11-apps-and-integrations-changes-in-rust-v0-151-0|11
   Apps and Integrations changes in rust-v0.151.0]]'
-- '[[Changes/ElevenLabs/2026-08-31-sdk-releases|SDK releases]]'
 - '[[Changes/ElevenLabs/2026-08-31-javascript-sdk|JavaScript SDK]]'
+- '[[Changes/ElevenLabs/2026-08-31-android-sdk|Android SDK]]'
 source_release: '[[Releases/Lovable/lovable-2026-08-31-2026-08-31-cce0450b|lovable-2026-08-31-2026-08-31-cce0450b]]'
 source_type: lovable_changelog
 theme: apps-integrations
@@ -66,6 +66,8 @@ type: change
 # Create a connector for any API
 
 **Lovable** · 2026-08-31 · [[Themes/apps-integrations|Apps and Integrations]] · Launch · [Official source](https://docs.lovable.dev/changelog) · from [[Releases/Lovable/lovable-2026-08-31-2026-08-31-cce0450b|Lovable updates — 2026-08-31]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -83,14 +85,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Apps and Integrations
 
-- Earlier: 2026-08-31 · ElevenLabs · [[Changes/ElevenLabs/2026-08-31-javascript-sdk|JavaScript SDK]]
+- Earlier: 2026-08-31 · ElevenLabs · [[Changes/ElevenLabs/2026-08-31-android-sdk|Android SDK]]
 - Later: 2026-08-31 · OpenClaw · [[Changes/OpenClaw/2026-08-31-2-apps-and-integrations-changes-in-v2026-8-1|2 Apps and Integrations changes in v2026.8.1]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

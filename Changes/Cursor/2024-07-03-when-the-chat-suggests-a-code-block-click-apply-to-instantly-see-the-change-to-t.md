@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 09bb495843a224cc16b447f883a879a6e7aa0e2c4ccd2f76a73b05a10be12efd
+machine_hash: 5bba23e5b9b913f55de0bc6a13045dcd13927f6d3a11f35074874b536c0d4704
 product: cursor
 product_name: Cursor
 record:
@@ -63,6 +63,8 @@ type: change
 # When the chat suggests a code block, click "Apply" to instantly see the change…
 
 **Cursor** · 2024-07-03 · [[Themes/developer-workflow|Developer Workflow]] · [Official source](https://cursor.com/changelog/0-36-x) · from [[Releases/Cursor/cursor-2024-07-03-0-36-x-https-cursor-com-changelog-0-36-x-526adbdf|Instant Applies, Docs Management]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,7 +89,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
+- Earliest classified record in the tracked set (unreviewed): 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

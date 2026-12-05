@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 4ecdf547669f1a4c774c5e8583d7f212555404b27dfcb810ab0c649339744b1b
+machine_hash: 752ec0e20ff4e4ff0dfdad5cd8d47c34094128062a16396a8ae7a74634055f30
 product: open-webui
 product_name: Open WebUI
 record:
@@ -91,10 +91,10 @@ record:
   title: 9 Model Support changes in v0.12.1
   type: change
 related_changes:
-- '[[Changes/Claude Code/2026-10-14-improved-the-note-claude-3-models-get-about-an-mentioned-pdf-so-they-less-often|Improved
-  the note Claude 3 models get about an @-mentioned PDF, so they less often…]]'
 - '[[Changes/GitHub Copilot CLI/2026-10-14-add-support-for-gemini-4-argon|Add support
   for Gemini 4 Argon]]'
+- '[[Changes/HeyGen/2026-10-14-heygen-voice-is-our-new-voice-model-and-the-first-built-to-adapt-to-video-it-ran|HeyGen
+  Voice is our new voice model, and the first built to adapt to video]]'
 - '[[Changes/Ollama/2026-10-14-decision-models-are-now-available-on-cloud-use-clef-cloud-and-clef-flash-cloud-t|Decision
   models are now available on cloud]]'
 source_release: '[[Releases/Open WebUI/open-webui-2026-10-14-v0-12-1-github-412917560-ae297772|open-webui-2026-10-14-v0-12-1-github-412917560-ae297772]]'
@@ -108,6 +108,8 @@ type: change
 # 9 Model Support changes in v0.12.1
 
 **Open WebUI** · 2026-10-14 · [[Themes/model-support|Model Support]] · Digest · [Official source](https://github.com/open-webui/open-webui/releases/tag/v0.12.1) · from [[Releases/Open WebUI/open-webui-2026-10-14-v0-12-1-github-412917560-ae297772|v0.12.1]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -164,7 +166,7 @@ Source: https://github.com/open-webui/open-webui/releases/tag/v0.12.1
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

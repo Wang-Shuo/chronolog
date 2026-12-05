@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 58fd31794be345a7f88f3ae2cc9f92e08b2a499fca5f7b715de87c828584c335
+machine_hash: 2a649e249ea81b219424007e1e9099a8f0d89003240d2f2866d06621dd43e5c4
 product: google-antigravity
 product_name: Google Antigravity
 record:
@@ -62,6 +62,8 @@ type: change
 # Reopen side panel tabs you closed, at their previous position and scroll point…
 
 **Google Antigravity** · 2026-10-27 · [[Themes/mobile-desktop|Mobile and Desktop]] · [Official source](https://antigravity.google/releases?tab=hub&version=2.28.0) · from [[Releases/Google Antigravity/google-antigravity-2026-10-27-rel-hub-2-28-0-7ce90829|HUB v2.28.0 — Built-in browser and attachments of any file type]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -89,13 +91,13 @@ type: change
 ## Nearby in Mobile and Desktop
 
 - Earlier: 2026-10-27 · ChatGPT · [[Changes/ChatGPT/2026-10-27-you-can-learn-more-about-how-chatgpt-uses-connected-apps-here-available-to-all-c|You can learn more about how ChatGPT uses connected apps here]]
-- Later: 2026-10-27 · Microsoft 365 Copilot · [[Changes/Microsoft 365 Copilot/2026-10-27-new-copilot-notebooks-design-in-the-microsoft-copilot-app-ios-ios-microsoft-365|New Copilot Notebooks design in the Microsoft Copilot App (iOS)…]]
+- Later: 2026-10-27 · Microsoft 365 Copilot · [[Changes/Microsoft 365 Copilot/2026-10-27-copilot-settings-in-classic-outlook-for-windows-windows-outlook|Copilot Settings in classic Outlook for Windows Windows (Outlook)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

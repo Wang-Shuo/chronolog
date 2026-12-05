@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: a89a91e508d4cbd70bca0c8c3ec573c95f29d865105b9644b86272029716e9b2
+machine_hash: c2011563b0e0cb7cee9a27e271ff7b5e3b0d6774ef24449201d3cdf303f8f03b
 product: heygen
 product_name: HeyGen
 record:
@@ -64,8 +64,8 @@ record:
   title: Video Translation Flow Re-Design
   type: change
 related_changes:
-- '[[Changes/AnythingLLM/2026-06-25-3-multimodal-input-changes-in-v1-15-0|3 Multimodal
-  Input changes in v1.15.0]]'
+- '[[Changes/GitHub Copilot CLI/2026-06-23-clear-queued-tool-images-when-vision-is-disabled|Clear
+  queued tool images when vision is disabled]]'
 - '[[Changes/Kimi Code/2026-06-29-support-the-anthropic-compatible-protocol-for-kimi-code-including-video-input|Support
   the Anthropic-compatible protocol for Kimi Code, including video input]]'
 - '[[Changes/Microsoft 365 Copilot/2026-07-01-multimodal-capture-in-copilot-notebooks-iphone-ios-onenote|Multimodal
@@ -81,6 +81,8 @@ type: change
 # Video Translation Flow Re-Design
 
 **HeyGen** · 2026-07-08 · [[Themes/multimodal|Multimodal Input]] · Launch · [Official source](https://heygen.noticeable.news/publications/july-2026-enterprise-releases) · from [[Releases/HeyGen/heygen-2026-07-08-https-heygen-noticeable-news-publications-july-2026-enterprise-r-27a9b7ed|July 2026 Enterprise Releases]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -127,7 +129,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

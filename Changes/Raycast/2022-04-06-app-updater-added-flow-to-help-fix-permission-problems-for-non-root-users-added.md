@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: c66cd51af03e43f345673818583265eb2773eeefc6794bbe770bdb223174658b
+machine_hash: 9ba48b1cb1a5451bbaa9daa7f1fb5522e9a57ab0364a198240c9c01984a27d44
 product: raycast
 product_name: Raycast
 record:
@@ -63,6 +63,8 @@ type: change
 # App Updater: added flow to help fix permission problems for non-root users, added…
 
 **Raycast** · 2022-04-06 · [[Themes/safety-privacy|Safety and Privacy]] · [Official source](https://www.raycast.com/changelog/macos-v1/1-32-0) · from [[Releases/Raycast/raycast-2022-04-06-macos-v1-1-32-0-f774a723|Raycast macos-v1 1.32.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -74,7 +76,7 @@ type: change
 <!-- chronolog:begin region="context" -->
 ## Also in this release
 
-- [[Changes/Raycast/2022-04-06-root-search-improved-the-performance-of-indexing-apps-and-preferences|Root Search : Improved the performance of indexing apps and preferences]] · Reliability and Performance
+- [[Changes/Raycast/2022-04-06-root-search-improved-the-performance-of-indexing-apps-and-preferences|Root Search : Improved the performance of indexing apps and preferences]] · Interface Experience
 - [[Changes/Raycast/2022-04-06-upcoming-calendar-events-in-the-menu-bar|Upcoming calendar events in the menu bar]] · Interface Experience
 - [[Changes/Raycast/2022-04-06-app-uninstaller-more-accurately-detects-relevant-files|App Uninstaller : More accurately detects relevant files]] · Other changes
 <!-- chronolog:end -->
@@ -89,7 +91,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

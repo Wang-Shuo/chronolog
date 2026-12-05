@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 85f727cd6d03f684467f39ba3b3efd5f34bba6d240c536a527121b55734ade02
+machine_hash: 495957ff56121b1a0d6c723debeeffd55942dbf3f22bef0f50d9f6e20212adae
 product: chatgpt
 product_name: ChatGPT
 record:
@@ -76,6 +76,8 @@ type: change
 # Google Drive app unification
 
 **ChatGPT** · 2026-03-25 · [[Themes/apps-integrations|Apps and Integrations]] · [Official source](https://help.openai.com/en/articles/6825453-chatgpt-release-notes#google-drive-app-unification) · from [[Releases/ChatGPT/chatgpt-2026-03-25-google-drive-app-unification-4e5cfa13|Google Drive app unification]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -92,13 +94,13 @@ type: change
 ## Nearby in Apps and Integrations
 
 - Earlier: 2026-03-24 · Microsoft 365 Copilot · [[Changes/Microsoft 365 Copilot/2026-03-24-connect-copilot-to-smartsheet-for-project-and-task-management-web-microsoft-365|Connect Copilot to Smartsheet for project and task management…]]
-- Later: 2026-03-25 · Claude Code · [[Changes/Claude Code/2026-03-25-6-apps-and-integrations-changes-in-v2-1-83|6 Apps and Integrations changes in v2.1.83]]
+- Later: 2026-03-25 · Claude · [[Changes/Claude/2026-03-25-interactive-apps-in-claude-for-ios-and-android|Interactive apps in Claude for iOS and Android]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -1,0 +1,11 @@
+{
+  "requested": 3,
+  "valid_predictions": 0,
+  "complete": false,
+  "mean_inference_seconds": 0.0,
+  "shared_prefix_seconds": null,
+  "max_chunk_seconds": 38.07917287499731,
+  "peak_gpu_gib": 9.437183687463403,
+  "stop": "RuntimeError: prefill stage exceeds fixed time limit",
+  "runtime_probe_passed": false
+}

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 033da1c3d7b17dbc77d1e1950c2afb5ffd193b19627cb204e981c3c69e064532
+machine_hash: 56ba0b547603cac0a09cfb4f7ed9182588e19d3b94dd93b6abcc203edff72120
 product: lm-studio
 product_name: LM Studio
 record:
@@ -41,6 +41,12 @@ record:
   source_release: lm-studio-2026-08-12-0-4-21-eb29a050
   source_type: lmstudio_changelog
   theme: enterprise-admin
+  theme_review:
+    rationale: The archived excerpt supports this product/theme scope.
+    reviewed_on: '2026-11-10'
+    reviewer: Codex · archived-evidence semantic review
+    source_sha256: 1725a2ae7a341f960de5f9d3cf032642fb39439801feb9148af4f5437e8bc471
+    theme: enterprise-admin
   title: Support for local server API key in enterprise internal network endpoint
     mode
   type: change
@@ -61,6 +67,8 @@ type: change
 # Support for local server API key in enterprise internal network endpoint mode
 
 **LM Studio** · 2026-08-12 · [[Themes/enterprise-admin|Enterprise and Administration]] · [Official source](https://lmstudio.ai/changelog/lmstudio/lmstudio-v0.4.21) · from [[Releases/LM Studio/lm-studio-2026-08-12-0-4-21-eb29a050|LM Studio 0.4.21]]
+
+Theme classification reviewed: 2026-11-10 · Codex · archived-evidence semantic review. This is not a capability launch-date review.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,7 +94,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
+- Earliest classified record in the tracked set (unreviewed): 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

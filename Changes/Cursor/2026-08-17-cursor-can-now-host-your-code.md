@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: ea4190f81a69edd133c3663ea2496ae68083054a61da201581e8764a782f4ed8
+machine_hash: 5d1650686887418dd813745f9c6aade62d89f0588ddbe1667382dca89be6689e
 product: cursor
 product_name: Cursor
 record:
@@ -71,6 +71,8 @@ type: change
 # Cursor can now host your code
 
 **Cursor** · 2026-08-17 · [[Themes/search-browsing|Search and Browsing]] · [Official source](https://cursor.com/changelog/origin-code-hosting) · from [[Releases/Cursor/cursor-2026-08-17-origin-code-hosting-https-cursor-com-changelog-origin-code-hosti-ed3a9195|Origin Code Hosting]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -101,7 +103,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-05-28 · Descript · [[Changes/Descript/2020-05-28-added-ability-to-batch-delete-ignore-search-results|Added ability to batch delete/ignore search results]]
+- Earliest classified record in the tracked set (unreviewed): 2020-05-28 · Descript · [[Changes/Descript/2020-05-28-added-ability-to-batch-delete-ignore-search-results|Added ability to batch delete/ignore search results]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

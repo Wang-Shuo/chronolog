@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: f0843b8edea8ceaccdc1ece4c9e02a5aadaf19b0b35e950ca46d6ff8d9ebd92a
+machine_hash: 5aec72d16f9af66abf28967864e7eff08730e3f4c3d90e83ae07ea96cc33adff
 product: openhands
 product_name: OpenHands
 record:
@@ -43,8 +43,7 @@ record:
   title: Introduced a new Changes tab to show modifications made by OpenHands
   type: change
 related_changes:
-- '[[Changes/Cline/2025-04-19-add-ability-to-edit-past-messages-with-options-to-restore-your-workspace-back-to|Add
-  ability to edit past messages, with options to restore your workspace back…]]'
+- '[[Changes/Descript/2025-04-22-agent-underlord|Agent Underlord]]'
 - '[[Changes/Dify/2025-04-23-2-editor-experience-changes-in-1-3-0|2 Editor Experience
   changes in 1.3.0]]'
 - '[[Changes/Midjourney/2025-04-23-lots-of-editor-improvements|Lots of editor improvements]]'
@@ -59,6 +58,8 @@ type: change
 # Introduced a new Changes tab to show modifications made by OpenHands
 
 **OpenHands** · 2025-04-23 · [[Themes/editor-experience|Editor Experience]] · [Official source](https://github.com/OpenHands/OpenHands/releases/tag/0.34.0) · from [[Releases/OpenHands/openhands-2025-04-23-0-34-0-github-214259369-f2d174a1|0.34.0 - 2025-04-23]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,7 +88,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

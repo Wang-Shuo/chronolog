@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 2fc46b600b28b48f5542655bb01f133f3b2fc5023450fbf2818747fced620348
+machine_hash: 751866af920376325aec8b7397e9c86cbbabee37a6db9d13d00312a9f3c81280
 product: openhands
 product_name: OpenHands
 record:
@@ -60,6 +60,8 @@ type: change
 # test: PLTF-1269 replace test_should_ naming with test_verb_noun_context convention
 
 **OpenHands** · 2026-07-06 · [[Themes/context-window|Context Window]] · [Official source](https://github.com/OpenHands/OpenHands/releases/tag/1.9.0) · from [[Releases/OpenHands/openhands-2026-07-06-1-9-0-github-349633843-8010776a|1.9.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -95,7 +97,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

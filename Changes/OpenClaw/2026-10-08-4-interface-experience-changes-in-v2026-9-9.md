@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 106099758de6dd816bcf48add82004c145525f1ac8d5a87be729e59a2a18ac74
+machine_hash: 513688ce4e8bcfc13b616a0ce20af7c417efe0ccd14fe2b4b5d63e57561838d5
 product: openclaw
 product_name: OpenClaw
 record:
@@ -71,12 +71,11 @@ record:
   title: 4 Interface Experience changes in v2026.9.9
   type: change
 related_changes:
-- '[[Changes/GitHub Copilot CLI/2026-10-08-clicking-a-sessions-sidebar-row-now-reliably-switches-sessions-during-split-view|Clicking
-  a Sessions sidebar row now reliably switches sessions during split-view…]]'
 - '[[Changes/Google Antigravity/2026-10-08-sidebar-drag-and-drop-ui-extensions-and-localized-conversation-timestamps|Sidebar
   drag-and-drop, UI Extensions, and localized conversation timestamps]]'
 - '[[Changes/Google Antigravity/2026-10-08-you-can-now-drag-and-drop-conversations-between-sections-in-the-sidebar-to-organ|Drag
   and drop conversations between sections in the sidebar to organize your projects]]'
+- '[[Changes/Midjourney/2026-10-08-polish-bugs|POLISH & BUGS]]'
 source_release: '[[Releases/OpenClaw/openclaw-2026-10-08-v2026-9-9-933614cc|openclaw-2026-10-08-v2026-9-9-933614cc]]'
 source_type: openclaw_changelog
 theme: interface-experience
@@ -88,6 +87,8 @@ type: change
 # 4 Interface Experience changes in v2026.9.9
 
 **OpenClaw** · 2026-10-08 · [[Themes/interface-experience|Interface Experience]] · Digest · [Official source](https://docs.openclaw.ai/releases/2026.9.9) · from [[Releases/OpenClaw/openclaw-2026-10-08-v2026-9-9-933614cc|v2026.9.9]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -128,14 +129,14 @@ Source: https://docs.openclaw.ai/releases/2026.9.9
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Interface Experience
 
-- Earlier: 2026-10-08 · Google Antigravity · [[Changes/Google Antigravity/2026-10-08-you-can-now-drag-and-drop-conversations-between-sections-in-the-sidebar-to-organ|Drag and drop conversations between sections in the sidebar to organize your projects]]
+- Earlier: 2026-10-08 · Midjourney · [[Changes/Midjourney/2026-10-08-polish-bugs|POLISH & BUGS]]
 - Later: 2026-10-08 · OpenHands · [[Changes/OpenHands/2026-10-08-test-e2e-open-commits-from-the-tabs-pane-s-own-menu-by-enyst-in-https-github-com|test(e2e): open Commits from the tabs pane's own menu]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: change
-machine_hash: c5464ce111b95fe719b5b5ee93b86280dc7518baa0e971a4336aad95998056fb
+machine_hash: 516d58292050d3fbe97127ad85aec575ef48a12bd4a43fc3acfbae00d7ddad26
 product: runway
 product_name: Runway
 record:
@@ -76,6 +76,8 @@ type: change
 # Timeline in Agent
 
 **Runway** · 2026-07-09 · [[Themes/video-generation|Video Generation]] · [Official source](https://runway.com/changelog) · from [[Releases/Runway/runway-2026-07-09-2026-07-09-timeline-in-agent-b24e8204|Timeline in Agent]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -98,7 +100,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-10-21 · Descript · [[Changes/Descript/2020-10-21-descript-now-supports-additional-video-editing-features-to-help-you-create-profe|Descript now supports additional video editing features to help you create…]]
+- Earliest classified record in the tracked set (unreviewed): 2020-10-21 · Descript · [[Changes/Descript/2020-10-21-descript-now-supports-additional-video-editing-features-to-help-you-create-profe|Descript now supports additional video editing features to help you create…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

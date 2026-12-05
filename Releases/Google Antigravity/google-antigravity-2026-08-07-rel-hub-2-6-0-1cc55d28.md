@@ -2,8 +2,8 @@
 changes_count: 10
 date: '2026-08-07'
 description: 'Google Antigravity release HUB v2.6.0 — Faster long conversations, more
-  reliable hooks and subagents on 2026-08-07: 10 tracked changes across Apps and…'
-machine_hash: b1cca22f532ff913776c7a599f8cdf76ede37d79965109192d8773eb75e2d7f0
+  reliable hooks and subagents on 2026-08-07: 10 tracked changes across Interface…'
+machine_hash: ced10e23e77263c7df1b2e15e1dbce356377fd914353f7251006f447fdaf6a66
 product: google-antigravity
 product_name: Google Antigravity
 record:
@@ -52,9 +52,9 @@ Tracked 10 cards from 31 candidate lines.
 - [[Changes/Google Antigravity/2026-08-07-2-apps-and-integrations-changes-in-hub-v2-6-0-faster-long-conversations|2 Apps and Integrations changes in HUB v2.6.0 — Faster long conversations…]] · Apps and Integrations · Digest
 - [[Changes/Google Antigravity/2026-08-07-conversations-started-by-background-automations-no-longer-disappear-from-the-sid|Conversations started by background automations no longer disappear from the sidebar list]] · Automation and Scheduling
 - [[Changes/Google Antigravity/2026-08-07-2-editor-experience-changes-in-hub-v2-6-0-faster-long-conversations|2 Editor Experience changes in HUB v2.6.0 — Faster long conversations…]] · Editor Experience · Digest
-- [[Changes/Google Antigravity/2026-08-07-faster-long-conversations-more-reliable-hooks-and-subagents|Faster long conversations, more reliable hooks and subagents]] · Apps and Integrations
 - [[Changes/Google Antigravity/2026-08-07-2-interface-experience-changes-in-hub-v2-6-0-faster-long-conversations|2 Interface Experience changes in HUB v2.6.0 — Faster long conversations…]] · Interface Experience · Digest
 - [[Changes/Google Antigravity/2026-08-07-2-agent-mode-changes-in-hub-v2-6-0-faster-long-conversations|2 Agent Mode changes in HUB v2.6.0 — Faster long conversations…]] · Agent Mode · Digest
 - [[Changes/Google Antigravity/2026-08-07-steps-waiting-on-your-input-now-show-the-icon-for-the-tool-involved-including-in|Steps waiting on your input now show the icon for the tool involved, including…]] · Safety and Privacy
+- [[Changes/Google Antigravity/2026-08-07-faster-long-conversations-more-reliable-hooks-and-subagents|Faster long conversations, more reliable hooks and subagents]] · Other changes
 - [[Changes/Google Antigravity/2026-08-07-6-other-changes-in-hub-v2-6-0-faster-long-conversations|6 other changes in HUB v2.6.0 — Faster long conversations…]] · Other changes · Digest
 <!-- chronolog:end -->

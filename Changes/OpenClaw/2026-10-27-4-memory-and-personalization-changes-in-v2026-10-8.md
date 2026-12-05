@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: dd64e1bf0f55ed1c16bbe9ee44da2a7e940fbe306b09baed19dcc70277637ccc
+machine_hash: b82f164b6e6fe444bee1cf427fb1e1b16d978b4cc503dcd8de7400a23754ea93
 product: openclaw
 product_name: OpenClaw
 record:
@@ -50,8 +50,8 @@ record:
   title: 4 Memory and Personalization changes in v2026.10.8
   type: change
 related_changes:
-- '[[Changes/Dify/2026-10-23-3-memory-and-personalization-changes-in-1-18-0|3 Memory
-  and Personalization changes in 1.18.0]]'
+- '[[Changes/Codex CLI/2026-10-23-4-memory-and-personalization-changes-in-rust-v0-164-0|4
+  Memory and Personalization changes in rust-v0.164.0]]'
 - '[[Changes/OpenClaw/2026-10-24-2-memory-and-personalization-changes-in-v2026-10-7|2
   Memory and Personalization changes in v2026.10.7]]'
 - '[[Changes/Codex CLI/2026-10-27-5-memory-and-personalization-changes-in-rust-v0-165-0|5
@@ -67,6 +67,8 @@ type: change
 # 4 Memory and Personalization changes in v2026.10.8
 
 **OpenClaw** · 2026-10-27 · [[Themes/memory|Memory and Personalization]] · Digest · [Official source](https://docs.openclaw.ai/releases/2026.10.8) · from [[Releases/OpenClaw/openclaw-2026-10-27-v2026-10-8-9d674f40|v2026.10.8]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -112,7 +114,7 @@ Source: https://docs.openclaw.ai/releases/2026.10.8
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-20 · ChatGPT · [[Changes/ChatGPT/2023-07-20-we-re-starting-to-roll-out-custom-instructions-giving-you-more-control-over-chat-37833c|Custom instructions are rolling out in beta]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-20 · ChatGPT · [[Changes/ChatGPT/2023-07-20-we-re-starting-to-roll-out-custom-instructions-giving-you-more-control-over-chat-37833c|Custom instructions are rolling out in beta]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

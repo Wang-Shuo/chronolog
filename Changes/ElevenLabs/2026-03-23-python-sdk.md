@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: launch
-machine_hash: 8d5d10a24c08c62d2f91fa2eafe7a2ef5326c22b165adfb468ecc528529e33ce
+machine_hash: 032da398aad42a887a8852b367e09ecc62176d29087844f4b94990444bc342d3
 product: elevenlabs
 product_name: ElevenLabs
 record:
@@ -50,9 +50,9 @@ record:
   title: Python SDK
   type: change
 related_changes:
-- '[[Changes/Replit/2026-03-20-empty-project-creation|Empty project creation]]'
 - '[[Changes/OpenCode/2026-03-22-ui-ux-improvements-agent-skill-ordering-more-consistent-ai-responses-with-improv|UI/UX
   Improvements Agent & Skill Ordering]]'
+- '[[Changes/ElevenLabs/2026-03-23-ios-sdk|iOS SDK]]'
 - '[[Changes/ElevenLabs/2026-03-23-elevenagents|ElevenAgents]]'
 source_release: '[[Releases/ElevenLabs/elevenlabs-2026-03-23-2026-03-23-c7dac693|elevenlabs-2026-03-23-2026-03-23-c7dac693]]'
 source_type: elevenlabs_changelog
@@ -65,6 +65,8 @@ type: change
 # Python SDK
 
 **ElevenLabs** · 2026-03-23 · [[Themes/agent-mode|Agent Mode]] · Launch · [Official source](https://elevenlabs.io/docs/changelog/2026/3/23) · from [[Releases/ElevenLabs/elevenlabs-2026-03-23-2026-03-23-c7dac693|ElevenLabs updates — 2026-03-23]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -78,12 +80,11 @@ type: change
 
 - [[Changes/ElevenLabs/2026-03-23-speech-to-text|Speech to Text]] · Voice and Audio
 - [[Changes/ElevenLabs/2026-03-23-packages|Packages]] · Multimodal Input
-- [[Changes/ElevenLabs/2026-03-23-ios-sdk|iOS SDK]] · Mobile and Desktop
+- [[Changes/ElevenLabs/2026-03-23-ios-sdk|iOS SDK]] · Agent Mode
 - [[Changes/ElevenLabs/2026-03-23-workspaces|Workspaces]] · Apps and Integrations
 - [[Changes/ElevenLabs/2026-03-23-new-schemas|New Schemas]] · Model Support
 - [[Changes/ElevenLabs/2026-03-23-packages-v1-0-0-release-candidate|Packages v1.0.0 Release Candidate]] · Reliability and Performance
 - [[Changes/ElevenLabs/2026-03-23-elevenagents|ElevenAgents]] · Agent Mode
-- [[Changes/ElevenLabs/2026-03-23-sdk-releases|SDK Releases]] · Apps and Integrations
 - [[Changes/ElevenLabs/2026-03-23-javascript-sdk|JavaScript SDK]] · Multimodal Input
 <!-- chronolog:end -->
 
@@ -97,7 +98,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

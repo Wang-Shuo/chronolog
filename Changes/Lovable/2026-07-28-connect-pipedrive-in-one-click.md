@@ -1,23 +1,13 @@
 ---
 card_id: lovable-2026-07-28-a025be
 date: '2026-07-28'
-description: 'Lovable · 2026-07-28 · Apps and Integrations: You can now connect [Pipedrive](https://docs.lovable.dev/integrations/pipedrive.md)
-  by signing in with your…'
-diffusion:
-  first_in_tracked: '[[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If
-    you have a recording with each speaker with a different microphone, or saved…]]'
-  inference: No adoption, equivalence, or causation claim.
-  lag_days: 2783
-  relation: same-theme-chronology
-  role: later-observed
-  scope: tracked-products-only
-  theme: apps-integrations
-  tracked_products_count: 45
+description: 'Lovable · 2026-07-28 · Other changes: You can now connect [Pipedrive](https://docs.lovable.dev/integrations/pipedrive.md)
+  by signing in with your Pipedrive…'
 evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 8fb3977f38b470ee98a23ca180f580763ba498d9cefcc91b110ff1e312f5d90d
+machine_hash: 66f9e930cc75a2878f1e250d03aa2f49b1b8db5bccda454799b695113bc5e06d
 product: lovable
 product_name: Lovable
 record:
@@ -48,19 +38,14 @@ record:
   slug: connect-pipedrive-in-one-click
   source_release: lovable-2026-07-28-2026-07-28-7feb441b
   source_type: lovable_changelog
-  theme: apps-integrations
+  theme: uncategorized
+  theme_resolution: semantic-boundary-review-v1
+  theme_review_reason: semantic boundary requires source-context review
   title: Connect Pipedrive in one click
   type: change
-related_changes:
-- '[[Changes/Google Antigravity/2026-07-28-preview-tabs-mcp-timeouts-file-attachments-and-performance-fixes|Preview
-  tabs, MCP timeouts, file attachments, and performance fixes]]'
-- '[[Changes/Lovable/2026-07-28-upgrade-an-older-project-to-tanstack-start|Upgrade
-  an older project to TanStack Start]]'
-- '[[Changes/Lovable/2026-07-28-app-chat-connectors-google-analytics-and-xero|App
-  + chat connectors: Google Analytics and Xero]]'
 source_release: '[[Releases/Lovable/lovable-2026-07-28-2026-07-28-7feb441b|lovable-2026-07-28-2026-07-28-7feb441b]]'
 source_type: lovable_changelog
-theme: apps-integrations
+theme: uncategorized
 title: Connect Pipedrive in one click
 type: change
 ---
@@ -68,7 +53,7 @@ type: change
 <!-- chronolog:begin region="header" -->
 # Connect Pipedrive in one click
 
-**Lovable** · 2026-07-28 · [[Themes/apps-integrations|Apps and Integrations]] · Launch · [Official source](https://docs.lovable.dev/changelog) · from [[Releases/Lovable/lovable-2026-07-28-2026-07-28-7feb441b|Lovable updates — 2026-07-28]]
+**Lovable** · 2026-07-28 · Other changes · Launch · [Official source](https://docs.lovable.dev/changelog) · from [[Releases/Lovable/lovable-2026-07-28-2026-07-28-7feb441b|Lovable updates — 2026-07-28]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -85,16 +70,11 @@ type: change
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Apps and Integrations
 
-- Earlier: 2026-07-28 · Google Antigravity · [[Changes/Google Antigravity/2026-07-28-preview-tabs-mcp-timeouts-file-attachments-and-performance-fixes|Preview tabs, MCP timeouts, file attachments, and performance fixes]]
-- Later: 2026-07-28 · OpenCode · [[Changes/OpenCode/2026-07-28-2-apps-and-integrations-changes-in-v1-18-8|2 Apps and Integrations changes in v1.18.8]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
-## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

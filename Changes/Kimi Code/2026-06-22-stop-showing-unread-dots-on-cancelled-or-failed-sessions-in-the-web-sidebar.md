@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: a83f47996b4b0cb0fa2b272d1f5abc129919bf23a8586caeadd86dac85599b11
+machine_hash: 45bbd6c585632916974ef260a6e4ae6e26c24e62fb550f35681c7e3baba7976e
 product: kimi-code
 product_name: Kimi Code
 record:
@@ -41,7 +41,8 @@ record:
   title: Stop showing unread dots on cancelled or failed sessions in the web sidebar
   type: change
 related_changes:
-- '[[Changes/Devin/2026-06-19-devin-review-for-gitlab|Devin Review for GitLab]]'
+- '[[Changes/v0/2026-06-19-annotations-mode-lets-you-click-elements-in-the-preview-to-drop-numbered-comment|Annotations
+  mode lets you click elements in the preview to drop numbered comments…]]'
 - '[[Changes/v0/2026-06-19-view-only-members-can-download-a-chat-s-code-as-a-zip-from-the-project-menu|View-only
   members can download a chat''s code as a ZIP from the project menu]]'
 - '[[Changes/Codex CLI/2026-06-22-4-interface-experience-changes-in-rust-v0-142-0|4
@@ -57,6 +58,8 @@ type: change
 # Stop showing unread dots on cancelled or failed sessions in the web sidebar
 
 **Kimi Code** · 2026-06-22 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://github.com/MoonshotAI/kimi-code/blob/main/docs/en/release-notes/changelog.md) · from [[Releases/Kimi Code/kimi-code-2026-06-22-0-19-0-b83b2066|Kimi Code 0.19.0 (2026-06-22)]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,7 +89,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

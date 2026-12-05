@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 17ef421c21077dd61abd185716b81dea516cde1150c361007d8f14f14f500765
+machine_hash: 3913b7a8fb2fd7378e3b0e904126b4302748572aabf0c23ecdae282f50c20b37
 product: cursor
 product_name: Cursor
 record:
@@ -63,6 +63,8 @@ type: change
 # VS Code 1.86.2
 
 **Cursor** · 2024-02-23 · [[Themes/editor-experience|Editor Experience]] · [Official source](https://cursor.com/changelog/0-28-x) · from [[Releases/Cursor/cursor-2024-02-23-0-28-x-https-cursor-com-changelog-0-28-x-60ff5b5b|VS Code 1.86.2]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -85,7 +87,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

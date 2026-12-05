@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: e7f9950d469e3735d5fa6dda8b6e978adb35d3eb18e4c341d13b9aa482927b01
+machine_hash: 5983cc30b495c2de21f70ceec71461fe3be43bc0abaec8613682ceb29fa6d08d
 product: opencode
 product_name: OpenCode
 record:
@@ -42,12 +42,12 @@ record:
   title: Core Provider configs and API responses now accept models marked as active
   type: change
 related_changes:
+- '[[Changes/GitHub Copilot CLI/2026-05-08-3-model-support-changes-in-v1-0-44|3 Model
+  Support changes in v1.0.44]]'
 - '[[Changes/Open WebUI/2026-05-09-9-model-support-changes-in-v0-9-3|9 Model Support
   changes in v0.9.3]]'
 - '[[Changes/OpenCode/2026-05-09-3-model-support-changes-in-v1-14-44-2|3 Model Support
   changes in v1.14.44 + 2]]'
-- '[[Changes/Open WebUI/2026-05-10-3-model-support-changes-in-v0-9-5|3 Model Support
-  changes in v0.9.5]]'
 source_release: '[[Releases/OpenCode/opencode-2026-05-10-v1-14-45-9f426cd9|opencode-2026-05-10-v1-14-45-9f426cd9]]'
 source_type: opencode_changelog
 theme: model-support
@@ -59,6 +59,8 @@ type: change
 # Core Provider configs and API responses now accept models marked as active
 
 **OpenCode** · 2026-05-10 · [[Themes/model-support|Model Support]] · [Official source](https://opencode.ai/changelog/v1.14.45) · from [[Releases/OpenCode/opencode-2026-05-10-v1-14-45-9f426cd9|v1.14.45]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -81,14 +83,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Model Support
 
-- Earlier: 2026-05-10 · Open WebUI · [[Changes/Open WebUI/2026-05-10-3-model-support-changes-in-v0-9-5|3 Model Support changes in v0.9.5]]
+- Earlier: 2026-05-09 · OpenCode · [[Changes/OpenCode/2026-05-09-3-model-support-changes-in-v1-14-44-2|3 Model Support changes in v1.14.44 + 2]]
 - Later: 2026-05-11 · Claude Code · [[Changes/Claude Code/2026-05-11-compaction-prompt-now-asks-the-model-to-preserve-sensitive-user-instructions|Compaction prompt now asks the model to preserve sensitive user instructions]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 53927b69bd3639118eb3eb06c80f6a6bd04e41f6bda189577a3b4cc5332bf369
+machine_hash: 19d421f14c17a17c17dd08ce8f8947956b7286ebdf0b3e018ee73257cf8d9ef2
 product: gemini-cli
 product_name: Gemini CLI
 record:
@@ -42,7 +42,8 @@ record:
   title: 'feat(core): enhance shell command validation and add core tools allowlist'
   type: change
 related_changes:
-- '[[Changes/Replit/2026-05-01-agent|Agent]]'
+- '[[Changes/Replit/2026-05-01-replit-app-monitoring-keeps-an-eye-on-your-published-apps|Replit
+  App Monitoring keeps an eye on your published apps]]'
 - '[[Changes/Claude Code/2026-05-04-auto-mode-when-the-classifier-can-t-evaluate-an-action-the-error-now-includes-a|Auto
   mode: when the classifier can''t evaluate an action, the error now includes…]]'
 - '[[Changes/OpenCode/2026-05-04-core-improve-shell-command-handling-for-bash-powershell-and-cmd-sessions|Core
@@ -58,6 +59,8 @@ type: change
 # feat(core): enhance shell command validation and add core tools allowlist
 
 **Gemini CLI** · 2026-05-05 · [[Themes/agent-mode|Agent Mode]] · [Official source](https://github.com/google-gemini/gemini-cli/releases/tag/v0.41.0) · from [[Releases/Gemini CLI/gemini-cli-2026-05-05-v0-41-0-github-318058458-3befafe6|Release v0.41.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,7 +90,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

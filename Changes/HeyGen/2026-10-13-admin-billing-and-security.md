@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 60d7a00752519373962a679df20ede3528c92f8f5c1a056a4325faa59ff45560
+machine_hash: 00de7b6f613750fbd8a7c1f59448211444a3206e55c09b4792b2d67f391eba15
 product: heygen
 product_name: HeyGen
 record:
@@ -50,10 +50,9 @@ record:
   title: Admin, billing and security
   type: change
 related_changes:
-- '[[Changes/OpenHands/2026-10-12-fix-telemetry-retry-automation-consent-sync-by-enyst-in-https-github-com-openhan|fix(telemetry):
-  retry automation consent sync]]'
 - '[[Changes/Cursor/2026-10-13-origin-now-integrates-with-over-20-apps-for-deployments-ci-code-review-security-99509e|Origin
   now integrates with over 20 apps for deployments, CI, code review, security…]]'
+- '[[Changes/Cursor/2026-10-13-apps-for-your-stack|Apps for your stack]]'
 - '[[Changes/GitHub Copilot CLI/2026-10-13-3-safety-and-privacy-changes-in-v1-0-97|3
   Safety and Privacy changes in v1.0.97]]'
 source_release: '[[Releases/HeyGen/heygen-2026-10-13-https-heygen-noticeable-news-publications-october-2026-enterpris-4784ae14|heygen-2026-10-13-https-heygen-noticeable-news-publications-october-2026-enterpris-4784ae14]]'
@@ -67,6 +66,8 @@ type: change
 # Admin, billing and security
 
 **HeyGen** · 2026-10-13 · [[Themes/safety-privacy|Safety and Privacy]] · Launch · [Official source](https://heygen.noticeable.news/publications/october-2026-enterprise-web-releases) · from [[Releases/HeyGen/heygen-2026-10-13-https-heygen-noticeable-news-publications-october-2026-enterpris-4784ae14|October 2026 Enterprise Web Releases]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -112,7 +113,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

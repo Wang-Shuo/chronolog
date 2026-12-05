@@ -7,7 +7,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 400eadb83da86a7ca4e4f18fcfeedfffd09d6905d7a8f73b1f1fd168de60a9a6
+machine_hash: 0360b6e290d6511509eb6452b2754c5d3ee0832a1ec4e5e30c2e7bc49949fb9c
 product: github-copilot-cli
 product_name: GitHub Copilot CLI
 record:
@@ -58,7 +58,7 @@ type: change
 - [[Changes/GitHub Copilot CLI/2026-05-06-2-interface-experience-changes-in-v1-0-43|2 Interface Experience changes in v1.0.43]] · Interface Experience
 - [[Changes/GitHub Copilot CLI/2026-05-06-mcp-server-child-processes-e-g-started-via-npx-or-uvx-are-now-fully-terminated-w|MCP server child processes (e.g. started via npx or uvx) are now fully terminated…]] · Apps and Integrations
 - [[Changes/GitHub Copilot CLI/2026-05-06-show-download-progress-when-running-the-update-command|Show download progress when running the update command]] · Developer Workflow
-- [[Changes/GitHub Copilot CLI/2026-05-06-protect-against-rce-from-malicious-bare-repositories-nested-inside-a-project-for|Protect against RCE from malicious bare repositories nested inside a project…]] · Safety and Privacy
+- [[Changes/GitHub Copilot CLI/2026-05-06-protect-against-rce-from-malicious-bare-repositories-nested-inside-a-project-for|Protect against RCE from malicious bare repositories nested inside a project…]] · Other changes
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->

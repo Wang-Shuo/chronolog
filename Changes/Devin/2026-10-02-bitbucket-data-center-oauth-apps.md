@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 04085003a86a7710f6f585243d66b8611ebe949218bdd0aa3d68749a51dbee1a
+machine_hash: deb2eb44af19e2e8b6c9141d8c5fea0e595a33672663274f595449d06540a04e
 product: devin
 product_name: Devin
 record:
@@ -65,6 +65,8 @@ type: change
 # Bitbucket Data Center OAuth Apps
 
 **Devin** · 2026-10-02 · [[Themes/account-access|Account and Access]] · Launch · [Official source](https://docs.devin.ai/release-notes/2026) · from [[Releases/Devin/devin-2026-10-02-2026-10-02-3eeb4015|Devin updates — 2026-10-02]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -82,11 +84,11 @@ type: change
 - [[Changes/Devin/2026-10-02-sidebar-search-and-filters|Sidebar Search and Filters]] · Interface Experience
 - [[Changes/Devin/2026-10-02-github-comments-that-start-sessions-get-an-reaction|GitHub Comments That Start Sessions Get an 👀 Reaction]] · Developer Workflow
 - [[Changes/Devin/2026-10-02-mcp-connect-card-in-sessions|MCP Connect Card in Sessions]] · Apps and Integrations
-- [[Changes/Devin/2026-10-02-microsoft-teams-polish|Microsoft Teams Polish]] · Collaboration
+- [[Changes/Devin/2026-10-02-microsoft-teams-polish|Microsoft Teams Polish]] · Apps and Integrations
 - [[Changes/Devin/2026-10-02-test-recording-viewer-fullscreen|Test Recording Viewer Fullscreen]] · Interface Experience
 - [[Changes/Devin/2026-10-02-select-all-findings-of-a-severity|Select All Findings of a Severity]] · Safety and Privacy
 - [[Changes/Devin/2026-10-02-organization-and-enterprise-mcp-authentication-editors|Organization and Enterprise MCP Authentication Editors]] · Account and Access
-- [[Changes/Devin/2026-10-02-microsoft-teams-access-settings-are-enforced|Microsoft Teams Access Settings Are Enforced]] · Collaboration
+- [[Changes/Devin/2026-10-02-microsoft-teams-access-settings-are-enforced|Microsoft Teams Access Settings Are Enforced]] · Search and Browsing
 - [[Changes/Devin/2026-10-02-plugin-previews-before-install|Plugin Previews Before Install]] · Apps and Integrations
 - [[Changes/Devin/2026-10-02-outposts|Outposts]] · Editor Experience
 - [[Changes/Devin/2026-10-02-jira-invalid-webhook-connections-surface-immediately|Jira: Invalid Webhook Connections Surface Immediately]] · Apps and Integrations
@@ -106,7 +108,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

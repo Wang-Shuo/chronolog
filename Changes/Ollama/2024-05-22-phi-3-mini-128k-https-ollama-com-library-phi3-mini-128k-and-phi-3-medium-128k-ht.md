@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: b986d06fa8f86cd61357381ac37b46b6dcb6ac72ea34322c3f6ab4dc36a9d028
+machine_hash: 481929d6b7b9f6f091c1f7c7e1ccee9a54c9b672279dd7dd6dadee84b47c4db3
 product: ollama
 product_name: Ollama
 record:
@@ -75,6 +75,8 @@ type: change
 # [Phi-3 Mini 128K](https://ollama.com/library/phi3:mini-128k) and [Phi-3 Medium…
 
 **Ollama** · 2024-05-22 · [[Themes/context-window|Context Window]] · [Official source](https://github.com/ollama/ollama/releases/tag/v0.1.39) · from [[Releases/Ollama/ollama-2024-05-22-v0-1-39-github-156776386-fd903deb|v0.1.39]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -102,7 +104,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

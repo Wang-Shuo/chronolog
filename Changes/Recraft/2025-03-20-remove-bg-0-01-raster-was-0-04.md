@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: pricing
-machine_hash: b0f43ed2f04ea64dfee0c5a0877397a2b6eb2abbc9510da36a286c1fd9811992
+machine_hash: 7f2b21273a1afab9097c6bcf8e659cae75674da6486ba25517ea42f77d357f4a
 product: recraft
 product_name: Recraft
 record:
@@ -58,6 +58,8 @@ type: change
 # Remove BG – $0.01 (raster) (was $0.04)
 
 **Recraft** · 2025-03-20 · [[Themes/pricing-model|Pricing Model]] · Pricing · [Official source](https://feedback.recraft.ai/changelog/new-api-pricing) · from [[Releases/Recraft/recraft-2025-03-20-68af31ed1c1b60b5f20b5f71-a1ca2ffc|New API pricing]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -88,7 +90,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: bc68c766d8a1a93dca59093f9bf1443085e961f0106f983bb56d5bbcb96c5462
+machine_hash: e0b72d0cd9928865cd703415b9b9eac62fc93283d90d86fda700f98d87dae453
 product: raycast
 product_name: Raycast
 record:
@@ -60,6 +60,8 @@ type: change
 # 2 Developer Workflow changes in Raycast macos 2.6
 
 **Raycast** · 2026-10-05 · [[Themes/developer-workflow|Developer Workflow]] · Digest · [Official source](https://www.raycast.com/changelog/macos/2-6) · from [[Releases/Raycast/raycast-2026-10-05-macos-2-6-9acb3bc3|Raycast macos 2.6]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -75,9 +77,9 @@ Source: https://www.raycast.com/changelog/macos/2-6
 <!-- chronolog:begin region="context" -->
 ## Also in this release
 
-- [[Changes/Raycast/2026-10-05-file-search-the-file-indexer-uses-about-60-less-memory-when-it-updates-its-index|File Search : The file indexer uses about 60% less memory when it updates its index]] · Memory and Personalization
+- [[Changes/Raycast/2026-10-05-file-search-the-file-indexer-uses-about-60-less-memory-when-it-updates-its-index|File Search : The file indexer uses about 60% less memory when it updates its index]] · Reliability and Performance
 - [[Changes/Raycast/2026-10-05-2-pricing-model-changes-in-raycast-macos-2-6|2 Pricing Model changes in Raycast macos 2.6]] · Pricing Model
-- [[Changes/Raycast/2026-10-05-root-search-added-direct-search-results-for-more-settings-including-accessibilit|Root Search : Added direct search results for more settings, including Accessibility…]] · Accessibility and Localization
+- [[Changes/Raycast/2026-10-05-root-search-added-direct-search-results-for-more-settings-including-accessibilit|Root Search : Added direct search results for more settings, including Accessibility…]] · Interface Experience
 - [[Changes/Raycast/2026-10-05-auto-model|Auto Model]] · Model Support
 - [[Changes/Raycast/2026-10-05-extensions-clarified-how-uninstalling-an-extension-affects-its-settings-and-data-af387a|Extensions : Clarified how uninstalling an extension affects its settings and data…]] · Apps and Integrations
 - [[Changes/Raycast/2026-10-05-10-reliability-and-performance-changes-in-raycast-macos-2-6|10 Reliability and Performance changes in Raycast macos 2.6]] · Reliability and Performance
@@ -96,7 +98,7 @@ Source: https://www.raycast.com/changelog/macos/2-6
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
+- Earliest classified record in the tracked set (unreviewed): 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

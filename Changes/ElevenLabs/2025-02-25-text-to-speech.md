@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 6332a91df548ab4d5ab7477bf1d0e8454c072577f6a32e5accb7ab137da758ed
+machine_hash: d5b8d38fee286bc5fa046259f5ead63eaf2fe7d86eb871ba786d90a6e828fdf8
 product: elevenlabs
 product_name: ElevenLabs
 record:
@@ -58,6 +58,8 @@ type: change
 # Text to Speech
 
 **ElevenLabs** · 2025-02-25 · [[Themes/reliability-performance|Reliability and Performance]] · Launch · [Official source](https://elevenlabs.io/docs/changelog/2025/2/25) · from [[Releases/ElevenLabs/elevenlabs-2025-02-25-2025-02-25-89199815|ElevenLabs updates — 2025-02-25]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,7 +89,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 29ce98db3efe175387b8fc13beeeff5d9780d0fbc8a268d6223eff2d55abaa1f
+machine_hash: 562e7d808ea49311a6fade6ba3525e66a2a27cd6af9a715fdb630575010ac9c5
 product: aider
 product_name: Aider
 record:
@@ -58,6 +58,8 @@ type: change
 # 2 Editor Experience changes in v0.60.0
 
 **Aider** · 2024-10-22 · [[Themes/editor-experience|Editor Experience]] · Digest · [Official source](https://github.com/Aider-AI/aider/releases/tag/v0.60.0) · from [[Releases/Aider/aider-2024-10-22-v0-60-0-github-181319954-34f01211|v0.60.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,7 +89,7 @@ Source: https://github.com/Aider-AI/aider/releases/tag/v0.60.0
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

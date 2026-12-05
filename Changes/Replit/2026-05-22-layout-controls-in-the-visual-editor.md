@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: launch
-machine_hash: 33cfdef14f74dab2c9e361ed86a9f04a36cc6733f4708b9f9b47c5be2ce25c56
+machine_hash: 66bae0f5a2448d14bd059c7adb387326cfc0c1a5281576cde508624bc756b6ae
 product: replit
 product_name: Replit
 record:
@@ -70,6 +70,8 @@ type: change
 # Layout controls in the Visual Editor
 
 **Replit** · 2026-05-22 · [[Themes/editor-experience|Editor Experience]] · Launch · [Official source](https://docs.replit.com/updates/2026/05/22/changelog) · from [[Releases/Replit/replit-2026-05-22-2026-05-22-243c68d8|Replit updates — 2026-05-22]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,7 +89,6 @@ type: change
 - [[Changes/Replit/2026-05-22-agent-settings-stay-yours-in-shared-projects|Agent settings stay yours in shared projects]] · Agent Mode
 - [[Changes/Replit/2026-05-22-integrations|Integrations]] · Apps and Integrations
 - [[Changes/Replit/2026-05-22-cleaner-task-settings-dropdown|Cleaner task settings dropdown]] · Automation and Scheduling
-- [[Changes/Replit/2026-05-22-agent|Agent]] · Agent Mode
 - [[Changes/Replit/2026-05-22-two-new-connectors-quiver-ai-and-browserbase|Two new connectors: Quiver AI and Browserbase]] · Apps and Integrations
 <!-- chronolog:end -->
 
@@ -101,7 +102,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

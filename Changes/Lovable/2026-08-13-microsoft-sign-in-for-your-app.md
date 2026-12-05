@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 3b2f3b226c4f9f720f9b3a7a5b6813bcc4fa10825206db2b1a78b596969cbd49
+machine_hash: b80a06d4cc1768d0cd406a9dd6ace44a48292c5dddd8c0921d0f586247a502c3
 product: lovable
 product_name: Lovable
 record:
@@ -56,8 +56,8 @@ record:
   title: Microsoft sign-in for your app
   type: change
 related_changes:
-- '[[Changes/GitHub Copilot CLI/2026-08-10-login-links-are-clickable-during-web-and-device-code-sign-in|Login
-  links are clickable during web and device-code sign-in]]'
+- '[[Changes/Lovable/2026-08-10-agent-integrations-for-workspace-published-apps|Agent
+  integrations for workspace-published apps]]'
 - '[[Changes/Claude Code/2026-08-12-updated-login-to-repeat-the-claude-code-oauth-token-override-warning-after-a-suc|Updated
   /login to repeat the CLAUDE_CODE_OAUTH_TOKEN override warning after…]]'
 - '[[Changes/Claude Code/2026-08-13-remote-control-resuming-a-conversation-whose-session-was-deleted-from-claude-ai|Remote
@@ -73,6 +73,8 @@ type: change
 # Microsoft sign-in for your app
 
 **Lovable** · 2026-08-13 · [[Themes/account-access|Account and Access]] · Launch · [Official source](https://docs.lovable.dev/changelog) · from [[Releases/Lovable/lovable-2026-08-13-2026-08-13-bf09d366|Lovable updates — 2026-08-13]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -84,7 +86,7 @@ type: change
 <!-- chronolog:begin region="context" -->
 ## Also in this release
 
-- [[Changes/Lovable/2026-08-13-build-dashboards-from-your-snowflake-semantic-views|Build dashboards from your Snowflake semantic views]] · Apps and Integrations
+- [[Changes/Lovable/2026-08-13-build-dashboards-from-your-snowflake-semantic-views|Build dashboards from your Snowflake semantic views]] · Collaboration
 - [[Changes/Lovable/2026-08-13-open-projects-from-links-in-the-command-palette|Open projects from links in the command palette]] · Editor Experience
 - [[Changes/Lovable/2026-08-13-image-editing-with-openai-models-for-your-app-s-ai-features|Image editing with OpenAI models for your app's AI features]] · Model Support
 <!-- chronolog:end -->
@@ -99,7 +101,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

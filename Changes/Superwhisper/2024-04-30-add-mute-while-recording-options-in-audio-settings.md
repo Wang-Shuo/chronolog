@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 4db957173e5835f8d79c3162b18dd8f9d79404461f10d3559d80d2a0bf2b9713
+machine_hash: 15df38706fea8a963b0f4f7ebf9afcc98dcd3aca53d2bd9da8c76323a6606fcf
 product: superwhisper
 product_name: Superwhisper
 record:
@@ -41,10 +41,10 @@ record:
   title: Add "Mute while recording" options in audio settings
   type: change
 related_changes:
+- '[[Changes/Runway/2024-04-16-use-lip-sync-audio-to-video-directly-from-within-the-gen-2-tool|Lip
+  Sync in Gen-2]]'
 - '[[Changes/Dify/2024-04-25-2-voice-and-audio-changes-in-0-6-5|2 Voice and Audio
   changes in 0.6.5]]'
-- '[[Changes/Midjourney/2024-04-27-a-few-cool-features-in-rooms|A few cool features
-  in rooms]]'
 - '[[Changes/Midjourney/2024-04-27-room-plans-hopefully-next-week|Room plans (hopefully
   next week)]]'
 source_release: '[[Releases/Superwhisper/superwhisper-2024-04-30-macos-1-34-0-a045a5f3|superwhisper-2024-04-30-macos-1-34-0-a045a5f3]]'
@@ -58,6 +58,8 @@ type: change
 # Add "Mute while recording" options in audio settings
 
 **Superwhisper** · 2024-04-30 · [[Themes/voice|Voice and Audio]] · [Official source](https://superwhisper.com/changelog?platform=macos) · from [[Releases/Superwhisper/superwhisper-2024-04-30-macos-1-34-0-a045a5f3|Superwhisper macOS 1.34.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -83,7 +85,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

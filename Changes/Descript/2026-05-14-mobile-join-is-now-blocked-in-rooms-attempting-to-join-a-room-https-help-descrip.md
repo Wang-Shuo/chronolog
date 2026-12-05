@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 9ca9278cfb2864262b17a013ccf6d6970241bc36cf777bfb36d7d01e7306993d
+machine_hash: 9465ff29b6e78abf9374aa3e32478e26936c978cbe1d056b98c97408dc1a5ac1
 product: descript
 product_name: Descript
 record:
@@ -62,6 +62,8 @@ type: change
 # **Mobile join is now blocked in Rooms.** Attempting to join…
 
 **Descript** · 2026-05-14 · [[Themes/mobile-desktop|Mobile and Desktop]] · [Official source](https://feedback.descript.com/changelog/the-descript-telethon-begins-but-first-releases) · from [[Releases/Descript/descript-2026-05-14-6a05e75cbbef22ce4b0633c9-b87fafc2|The Descript Telethon begins, but first... releases]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -96,7 +98,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

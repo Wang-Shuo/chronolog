@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: fc6cad73b857432ae312915aa9bc05dcd6ea84b41144695cf3642c84b40b2f53
+machine_hash: b103d34ea4ba8b3431a2b123e7f45978f63e4f4ed683a29047180b32135eb9db
 product: google-antigravity
 product_name: Google Antigravity
 record:
@@ -65,6 +65,8 @@ type: change
 # Question prompts and permission requests now dock above the message box instead…
 
 **Google Antigravity** · 2026-10-22 · [[Themes/safety-privacy|Safety and Privacy]] · [Official source](https://antigravity.google/releases?tab=hub&version=2.26.0) · from [[Releases/Google Antigravity/google-antigravity-2026-10-22-rel-hub-2-26-0-335d6d26|HUB v2.26.0 — Notifications settings, docked question prompts, and conversation palette filters]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -94,7 +96,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

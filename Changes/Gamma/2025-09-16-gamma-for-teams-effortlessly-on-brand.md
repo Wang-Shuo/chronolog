@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 4c20e54a88d81c875de22e9ef3803210e12230ce90cf22c04efa41540083b8a3
+machine_hash: 52f261f5399119175ad7fcc4983c6af422df9754164610fe19f594689a1b7584
 product: gamma
 product_name: Gamma
 record:
@@ -50,11 +50,11 @@ record:
   title: 'Gamma for teams: Effortlessly on-brand'
   type: change
 related_changes:
+- '[[Changes/ElevenLabs/2025-09-08-backward-compatible-changes|Backward Compatible
+  Changes]]'
 - '[[Changes/Devin/2025-09-12-api-v2-knowledge-sharing|API v2 knowledge sharing]]'
 - '[[Changes/Manus/2025-09-12-collaborate-with-your-team-in-real-time-stay-on-the-latest-version-and-keep-work|Introducing
   Manus collaboration]]'
-- '[[Changes/Recraft/2025-09-12-we-ve-added-the-ability-to-seamlessly-switch-between-a-personal-account-and-a-te|Personal
-  & Team Workspace switcher]]'
 source_release: '[[Releases/Gamma/gamma-2025-09-16-690151ce8eb4dca3dafc78f1-22ee04a7|gamma-2025-09-16-690151ce8eb4dca3dafc78f1-22ee04a7]]'
 source_type: gamma_changelog
 theme: collaboration
@@ -66,6 +66,8 @@ type: change
 # Gamma for teams: Effortlessly on-brand
 
 **Gamma** · 2025-09-16 · [[Themes/collaboration|Collaboration]] · Launch · [Official source](https://ideas.gamma.app/changelog/gamma-30-is-here-the-visual-storytelling-platform) · from [[Releases/Gamma/gamma-2025-09-16-690151ce8eb4dca3dafc78f1-22ee04a7|Gamma 3.0 is here: The visual storytelling platform]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -93,14 +95,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Collaboration
 
-- Earlier: 2025-09-12 · Recraft · [[Changes/Recraft/2025-09-12-we-ve-added-the-ability-to-seamlessly-switch-between-a-personal-account-and-a-te|Personal & Team Workspace switcher]]
-- Later: 2025-09-17 · Granola · [[Changes/Granola/2025-09-17-now-there-s-an-easier-way-to-stay-in-the-loop-with-your-team-s-conversations-whe|Shared with me: a new way to keep up-to-date with important conversations]]
+- Earlier: 2025-09-12 · Manus · [[Changes/Manus/2025-09-12-collaborate-with-your-team-in-real-time-stay-on-the-latest-version-and-keep-work|Introducing Manus collaboration]]
+- Later: 2025-09-17 · Open WebUI · [[Changes/Open WebUI/2025-09-17-channel-message-input-now-supports-direct-paste-functionality-for-images-and-fil|📎 Channel message input now supports direct paste functionality for images and files…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
+- Earliest classified record in the tracked set (unreviewed): 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

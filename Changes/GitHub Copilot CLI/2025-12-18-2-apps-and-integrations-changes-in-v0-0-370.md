@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 94bdf20d4d3afd6426d7a666f744a7f7ff75585404e95fd3c32a6019dae89728
+machine_hash: cc82b5624609689e29f0dc2f192ccf6a0a60e2c07eace669fd8acc2d223be790
 product: github-copilot-cli
 product_name: GitHub Copilot CLI
 record:
@@ -43,10 +43,10 @@ record:
   title: 2 Apps and Integrations changes in v0.0.370
   type: change
 related_changes:
-- '[[Changes/v0/2025-12-16-you-can-now-connect-v0-to-your-linear-workspace-and-build-straight-from-your-bac|Connect
-  v0 to your Linear workspace and build straight from your backlog]]'
 - '[[Changes/ChatGPT/2025-12-18-you-can-now-browse-and-add-approved-apps-in-the-new-app-directory-apps-let-you-w|Introducing
   the app directory in ChatGPT]]'
+- '[[Changes/Claude/2025-12-18-skills-for-organizations-partners-and-the-ecosystem|Skills
+  for organizations, partners, and the ecosystem]]'
 - '[[Changes/Codex CLI/2025-12-18-2-apps-and-integrations-changes-in-rust-v0-74-0|2
   Apps and Integrations changes in rust-v0.74.0]]'
 source_release: '[[Releases/GitHub Copilot CLI/github-copilot-cli-2025-12-18-v0-0-370-github-271488760-c35693f4|github-copilot-cli-2025-12-18-v0-0-370-github-271488760-c35693f4]]'
@@ -60,6 +60,8 @@ type: change
 # 2 Apps and Integrations changes in v0.0.370
 
 **GitHub Copilot CLI** · 2025-12-18 · [[Themes/apps-integrations|Apps and Integrations]] · Digest · [Official source](https://github.com/github/copilot-cli/releases/tag/v0.0.370) · from [[Releases/GitHub Copilot CLI/github-copilot-cli-2025-12-18-v0-0-370-github-271488760-c35693f4|0.0.370]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -93,7 +95,7 @@ Source: https://github.com/github/copilot-cli/releases/tag/v0.0.370
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

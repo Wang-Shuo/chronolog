@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 4cfa18cd91072ac551e46d9f64f851b3530a8d198ebb78f3a1234ad8d3ab8a35
+machine_hash: 0f2d3ce5da9e2735b7c1e423b36021397eb0876c31f83f347d5b548fb670b823
 product: gemini-cli
 product_name: Gemini CLI
 record:
@@ -60,6 +60,8 @@ type: change
 # Support rendering function calls and responses when sharing chat to markdown
 
 **Gemini CLI** · 2025-10-01 · [[Themes/collaboration|Collaboration]] · [Official source](https://github.com/google-gemini/gemini-cli/releases/tag/v0.7.0) · from [[Releases/Gemini CLI/gemini-cli-2025-10-01-v0-7-0-github-251548156-78585420|Release v0.7.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -91,7 +93,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
+- Earliest classified record in the tracked set (unreviewed): 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

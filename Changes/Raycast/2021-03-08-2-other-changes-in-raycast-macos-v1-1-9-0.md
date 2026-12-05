@@ -8,7 +8,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 29fc7ccf332b84962111c0e054184ef0ff11a19f3701d30b0aded5164a0be87c
+machine_hash: e3d54960d0f27d4653243994799011930aa07625e6793e0230576b7fd7794798
 product: raycast
 product_name: Raycast
 record:
@@ -66,7 +66,7 @@ Source: https://www.raycast.com/changelog/macos-v1/1-9-0
 - [[Changes/Raycast/2021-03-08-calculator|Calculator]] · Context Window
 - [[Changes/Raycast/2021-03-08-added-an-action-to-duplicate-a-script-command-and-open-it-in-the-default-editor|Added an action to duplicate a script command and open it in the default editor]] · Editor Experience
 - [[Changes/Raycast/2021-03-08-new-extensions-preferences|New Extensions Preferences]] · Editor Experience
-- [[Changes/Raycast/2021-03-08-added-an-action-to-show-info-in-finder-for-apps-in-the-root-search|Added an action to show info in Finder for apps in the root search]] · Apps and Integrations
+- [[Changes/Raycast/2021-03-08-added-an-action-to-show-info-in-finder-for-apps-in-the-root-search|Added an action to show info in Finder for apps in the root search]] · Interface Experience
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->

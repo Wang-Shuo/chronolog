@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 227c6be8828df4800009e5490334014608913a453467fb8e4f10cc76a1513d15
+machine_hash: a2fc2db97adac6b07ebef0c7eff22f207ff46fbca9fc3e158673122fe87fcb60
 product: raycast
 product_name: Raycast
 record:
@@ -63,6 +63,8 @@ type: change
 # AI Chat : Commands sent to AI Chat (such as Send to AI Chat or Dictation) now…
 
 **Raycast** · 2026-10-22 · [[Themes/voice|Voice and Audio]] · [Official source](https://www.raycast.com/changelog/macos/2-9) · from [[Releases/Raycast/raycast-2026-10-22-macos-2-9-da1edb0b|Raycast macos 2.9]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -79,7 +81,7 @@ type: change
 - [[Changes/Raycast/2026-10-22-mcp-added-connection-error-details-to-manage-mcp-servers|MCP : Added connection error details to Manage MCP Servers]] · Apps and Integrations
 - [[Changes/Raycast/2026-10-22-2-reliability-and-performance-changes-in-raycast-macos-2-9|2 Reliability and Performance changes in Raycast macos 2.9]] · Reliability and Performance
 - [[Changes/Raycast/2026-10-22-2-interface-experience-changes-in-raycast-macos-2-9|2 Interface Experience changes in Raycast macos 2.9]] · Interface Experience
-- [[Changes/Raycast/2026-10-22-this-update-brings-new-commands-useful-improvements-and-plenty-of-fixes-across-r|This update brings new commands, useful improvements, and plenty of fixes across Raycast]] · Memory and Personalization
+- [[Changes/Raycast/2026-10-22-this-update-brings-new-commands-useful-improvements-and-plenty-of-fixes-across-r|This update brings new commands, useful improvements, and plenty of fixes across Raycast]] · Interface Experience
 - [[Changes/Raycast/2026-10-22-restart-frontmost-app-new-command-that-quits-and-reopens-the-app-you-re-currentl-de4944|Restart Frontmost App : New command that quits and reopens the app you're currently using]] · Developer Workflow
 - [[Changes/Raycast/2026-10-22-9-other-changes-in-raycast-macos-2-9|9 other changes in Raycast macos 2.9]] · Other changes
 <!-- chronolog:end -->
@@ -94,7 +96,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: f183df9422dd6461dda34f2e73c428199c821c4fb55de5ab46dc36d3e7145138
+machine_hash: d130fdde1b8bb072bc8b632eb27ea7ce68c2d1d87562f3155e37c8f5fdaf9d76
 product: raycast
 product_name: Raycast
 record:
@@ -62,6 +62,8 @@ type: change
 # Dictation : Added support for function keys and single-tap modifiers as hotkeys
 
 **Raycast** · 2026-05-12 · [[Themes/voice|Voice and Audio]] · [Official source](https://www.raycast.com/changelog/macos/0-58) · from [[Releases/Raycast/raycast-2026-05-12-macos-0-58-4818a535|Raycast macos 0.58]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -75,7 +77,7 @@ type: change
 
 - [[Changes/Raycast/2026-05-12-clipboard-history-improved-color-categorization-when-copying-unqualified-hex-cod|Clipboard History : Improved color categorization when copying unqualified hex codes…]] · Apps and Integrations
 - [[Changes/Raycast/2026-05-12-clipboard-history-improved-rendering-performance-of-long-unbroken-strings-in-tex|Clipboard History : Improved rendering performance of long unbroken strings in text…]] · Reliability and Performance
-- [[Changes/Raycast/2026-05-12-root-search-simplified-file-browsing-ux-by-automatically-moving-into-file-search|Root Search : Simplified file browsing UX by automatically moving into File Search]] · Search and Browsing
+- [[Changes/Raycast/2026-05-12-root-search-simplified-file-browsing-ux-by-automatically-moving-into-file-search|Root Search : Simplified file browsing UX by automatically moving into File Search]] · Interface Experience
 - [[Changes/Raycast/2026-05-12-2-other-changes-in-raycast-macos-0-58|2 other changes in Raycast macos 0.58]] · Other changes
 <!-- chronolog:end -->
 
@@ -89,7 +91,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

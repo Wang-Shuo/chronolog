@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 9ce8392ae6c0e6388121904bbf7c7fe94af5a9d08314fd76da41aa29126b918e
+machine_hash: 36dabe7edd2e7c3e408a5f2e68d75952b9dceaee3355a701ea7ad702aab3423d
 product: wispr-flow
 product_name: Wispr Flow
 record:
@@ -44,10 +44,10 @@ record:
   title: Flow warns you when your mic picks up no sound (Desktop)
   type: change
 related_changes:
+- '[[Changes/OpenClaw/2026-10-08-3-mobile-and-desktop-changes-in-v2026-9-9|3 Mobile
+  and Desktop changes in v2026.9.9]]'
 - '[[Changes/Raycast/2026-10-09-clipboard-history-added-an-option-to-save-universal-clipboard-items-from-your-ip|Clipboard
   History : Added an option to save Universal Clipboard items…]]'
-- '[[Changes/Replit/2026-10-09-replit-desktop-windows-preview-with-microsoft-and-nvidia|Replit
-  Desktop Windows preview with Microsoft and NVIDIA]]'
 - '[[Changes/Wispr Flow/2026-10-09-stuck-meeting-uploads-now-finish-on-their-own-notetaker|Stuck
   meeting uploads now finish on their own (Notetaker)]]'
 source_release: '[[Releases/Wispr Flow/wispr-flow-2026-10-09-2026-10-09-58884c93|wispr-flow-2026-10-09-2026-10-09-58884c93]]'
@@ -61,6 +61,8 @@ type: change
 # Flow warns you when your mic picks up no sound (Desktop)
 
 **Wispr Flow** · 2026-10-09 · [[Themes/mobile-desktop|Mobile and Desktop]] · Launch · [Official source](https://wisprflow.ai/whats-new#wispr-changelog-2026-10-05) · from [[Releases/Wispr Flow/wispr-flow-2026-10-09-2026-10-09-58884c93|Wispr Flow updates — 2026-10-09]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -84,14 +86,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Mobile and Desktop
 
-- Earlier: 2026-10-09 · Replit · [[Changes/Replit/2026-10-09-replit-desktop-windows-preview-with-microsoft-and-nvidia|Replit Desktop Windows preview with Microsoft and NVIDIA]]
+- Earlier: 2026-10-09 · Raycast · [[Changes/Raycast/2026-10-09-clipboard-history-added-an-option-to-save-universal-clipboard-items-from-your-ip|Clipboard History : Added an option to save Universal Clipboard items…]]
 - Later: 2026-10-10 · Open WebUI · [[Changes/Open WebUI/2026-10-10-3-mobile-and-desktop-changes-in-v0-12-0|3 Mobile and Desktop changes in v0.12.0]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: launch
-machine_hash: fca43ccb80d428ea494291a52e35b03704c7501728c7d1e2b491eb2b9a203820
+machine_hash: 4f102798ab1c2053c64855c1fd18716f5d234d6093b5985b241f2928aa9fa20f
 product: elevenlabs
 product_name: ElevenLabs
 record:
@@ -63,6 +63,8 @@ type: change
 # JavaScript SDK
 
 **ElevenLabs** · 2026-03-09 · [[Themes/agent-mode|Agent Mode]] · Launch · [Official source](https://elevenlabs.io/docs/changelog/2026/3/9) · from [[Releases/ElevenLabs/elevenlabs-2026-03-09-2026-03-09-ae721d55|ElevenLabs updates — 2026-03-09]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -81,7 +83,6 @@ type: change
 - [[Changes/ElevenLabs/2026-03-09-voices|Voices]] · Voice and Audio
 - [[Changes/ElevenLabs/2026-03-09-speech-to-text|Speech to Text]] · Voice and Audio
 - [[Changes/ElevenLabs/2026-03-09-elevenagents-63860d|ElevenAgents]] · Agent Mode
-- [[Changes/ElevenLabs/2026-03-09-sdk-releases|SDK Releases]] · Apps and Integrations
 - [[Changes/ElevenLabs/2026-03-09-saml-sso-for-ios-and-android-enterprise-customers-using-saml-based-identity-prov|SAML SSO for iOS and Android]] · Account and Access
 - [[Changes/ElevenLabs/2026-03-09-elevencreative-studio|ElevenCreative Studio]] · Agent Mode
 - [[Changes/ElevenLabs/2026-03-09-packages|Packages]] · Safety and Privacy
@@ -101,7 +102,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

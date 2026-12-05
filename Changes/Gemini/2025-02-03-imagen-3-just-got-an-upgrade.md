@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: ea2ce8e13146d38d7a3dcb3cf1dba294eeff208589a671f7e109d0269d612d63
+machine_hash: af8d67dc6263ebf0067ffb18a1e2ecebf93d07e743151a813421a7b81306d565
 product: gemini
 product_name: Gemini
 record:
@@ -83,6 +83,8 @@ type: change
 # Imagen 3 just got an upgrade
 
 **Gemini** · 2025-02-03 · [[Themes/image-generation|Image Generation]] · Launch · [Official source](https://gemini.google/us/release-notes/?hl=en) · from [[Releases/Gemini/gemini-2025-02-03-2025-02-03-1e78251c|Gemini updates — 2025-02-03]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -107,7 +109,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-06-26 · Descript · [[Changes/Descript/2023-06-26-text-to-image-generation|Text-to-image generation]]
+- Earliest classified record in the tracked set (unreviewed): 2023-06-26 · Descript · [[Changes/Descript/2023-06-26-text-to-image-generation|Text-to-image generation]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

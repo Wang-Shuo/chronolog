@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 176a687d839416d8f45a83474ad9c501f5dd3a1d1056c1790e4d2009ca478cef
+machine_hash: ab879b16bcb61cc365a839e097d22cdf997ec4a4eb7b6f2faaffbb3b56cfbe7c
 product: aider
 product_name: Aider
 record:
@@ -60,6 +60,8 @@ type: change
 # Anonymous, opt-in [analytics](https://aider.chat/docs/more/analytics.html) with no…
 
 **Aider** · 2024-11-01 · [[Themes/collaboration|Collaboration]] · [Official source](https://github.com/Aider-AI/aider/releases/tag/v0.61.0) · from [[Releases/Aider/aider-2024-11-01-v0-61-0-github-183132939-fbce404d|Aider v0.61.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,7 +88,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
+- Earliest classified record in the tracked set (unreviewed): 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

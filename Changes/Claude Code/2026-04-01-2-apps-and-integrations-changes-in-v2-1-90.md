@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: dbaac6fdee268062ef11f461c97e9317e802fd4721303b7362f74c6b706cadd3
+machine_hash: 0a7b04eb047fac3229a27bc767cb2a0bddeb3d495dbdabe97cdb9d17e6ccf523
 product: claude-code
 product_name: Claude Code
 record:
@@ -61,6 +61,8 @@ type: change
 # 2 Apps and Integrations changes in v2.1.90
 
 **Claude Code** · 2026-04-01 · [[Themes/apps-integrations|Apps and Integrations]] · Digest · [Official source](https://github.com/anthropics/claude-code/releases/tag/v2.1.90) · from [[Releases/Claude Code/claude-code-2026-04-01-v2-1-90-github-304453197-996aad1b|v2.1.90]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,13 +89,13 @@ Source: https://github.com/anthropics/claude-code/releases/tag/v2.1.90
 ## Nearby in Apps and Integrations
 
 - Earlier: 2026-04-01 · Claude Code · [[Changes/Claude Code/2026-04-01-3-apps-and-integrations-changes-in-v2-1-89|3 Apps and Integrations changes in v2.1.89]]
-- Later: 2026-04-01 · Devin · [[Changes/Devin/2026-04-01-slack-thread-permissions|Slack Thread Permissions]]
+- Later: 2026-04-01 · Devin · [[Changes/Devin/2026-04-01-add-or-create-team|Add or Create Team]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

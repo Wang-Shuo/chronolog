@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: a430962351e3259e37cbc51940968a1b144f545c2dfc32d239217b48b2a9cbe2
+machine_hash: d48194464578ced3438f04c3408357221cfa40911c28829a6e6c43448856b224
 product: ollama
 product_name: Ollama
 record:
@@ -54,11 +54,11 @@ record:
   title: Ollama's app will now allow models that support tools to use web search capabilities
   type: change
 related_changes:
-- '[[Changes/Codex CLI/2026-02-17-11224-chore-clarify-web-search-deprecation-notices-and-consolidate-tests-sayan-o|♯11224
-  chore: clarify web_search deprecation notices and consolidate tests @sayan-oai]]'
 - '[[Changes/Replit/2026-02-20-skills-search|Skills Search]]'
 - '[[Changes/Open WebUI/2026-02-23-4-search-and-browsing-changes-in-v0-8-4|4 Search
   and Browsing changes in v0.8.4]]'
+- '[[Changes/Microsoft 365 Copilot/2026-02-24-out-of-box-filter-support-for-data-sources-in-copilot-search-web-microsoft-365-c|Out-of-box
+  filter support for data sources in Copilot Search…]]'
 source_release: '[[Releases/Ollama/ollama-2026-02-24-v0-17-1-github-289729999-4cd9fc05|ollama-2026-02-24-v0-17-1-github-289729999-4cd9fc05]]'
 source_type: github_releases
 theme: search-browsing
@@ -70,6 +70,8 @@ type: change
 # Ollama's app will now allow models that support tools to use web search capabilities
 
 **Ollama** · 2026-02-24 · [[Themes/search-browsing|Search and Browsing]] · [Official source](https://github.com/ollama/ollama/releases/tag/v0.17.1) · from [[Releases/Ollama/ollama-2026-02-24-v0-17-1-github-289729999-4cd9fc05|v0.17.1]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -89,14 +91,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Search and Browsing
 
-- Earlier: 2026-02-23 · Open WebUI · [[Changes/Open WebUI/2026-02-23-4-search-and-browsing-changes-in-v0-8-4|4 Search and Browsing changes in v0.8.4]]
+- Earlier: 2026-02-24 · Microsoft 365 Copilot · [[Changes/Microsoft 365 Copilot/2026-02-24-out-of-box-filter-support-for-data-sources-in-copilot-search-web-microsoft-365-c|Out-of-box filter support for data sources in Copilot Search…]]
 - Later: 2026-02-25 · Gemini CLI · [[Changes/Gemini CLI/2026-02-25-introduce-limits-for-search-results-by-gundermanc-in-https-github-com-google-gem|Introduce limits for search results]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-05-28 · Descript · [[Changes/Descript/2020-05-28-added-ability-to-batch-delete-ignore-search-results|Added ability to batch delete/ignore search results]]
+- Earliest classified record in the tracked set (unreviewed): 2020-05-28 · Descript · [[Changes/Descript/2020-05-28-added-ability-to-batch-delete-ignore-search-results|Added ability to batch delete/ignore search results]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

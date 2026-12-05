@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: ed5f04192d72eb81cbcfbe4cf384a22cc7b73ebeb8c04aa2d6f2e7fc87cba2c5
+machine_hash: e47185923ef72d69a73aa9da2e89f6f9f03dc3f3f9a0898851693dc20c74d810
 product: raycast
 product_name: Raycast
 record:
@@ -47,8 +47,8 @@ record:
   title: Share Quicklinks in Your Team (Beta)
   type: change
 related_changes:
+- '[[Changes/Descript/2022-02-23-improvements-bug-fixes|Improvements & bug fixes]]'
 - '[[Changes/Notion/2022-03-15-streamlined-new-design|Streamlined new design]]'
-- '[[Changes/Raycast/2022-05-04-raycast-for-teams-beta|Raycast for Teams (Beta)]]'
 - '[[Changes/Raycast/2022-05-18-team-store-added-remove-from-store-action-for-deleting-published-extensions-from|Team
   Store: Added “Remove from Store” action for deleting published extensions…]]'
 source_release: '[[Releases/Raycast/raycast-2022-06-07-macos-v1-1-36-0-e142f311|raycast-2022-06-07-macos-v1-1-36-0-e142f311]]'
@@ -62,6 +62,8 @@ type: change
 # Share Quicklinks in Your Team (Beta)
 
 **Raycast** · 2022-06-07 · [[Themes/collaboration|Collaboration]] · Launch · [Official source](https://www.raycast.com/changelog/macos-v1/1-36-0) · from [[Releases/Raycast/raycast-2022-06-07-macos-v1-1-36-0-e142f311|Raycast macos-v1 1.36.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -90,7 +92,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
+- Earliest classified record in the tracked set (unreviewed): 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

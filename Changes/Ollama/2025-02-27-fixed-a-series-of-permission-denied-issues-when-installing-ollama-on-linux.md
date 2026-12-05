@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: fix
-machine_hash: 5d4b0c2acac854912497e0c58e4ff6fba06b05084f9b914d5637f87340bfb8ce
+machine_hash: 365230c46c5a80002ad4a53ca9434a0297ef57734a430788d424054e50145ace
 product: ollama
 product_name: Ollama
 record:
@@ -61,6 +61,8 @@ type: change
 # Fixed a series of `permission denied` issues when installing Ollama on Linux
 
 **Ollama** · 2025-02-27 · [[Themes/safety-privacy|Safety and Privacy]] · Fix · [Official source](https://github.com/ollama/ollama/releases/tag/v0.5.13) · from [[Releases/Ollama/ollama-2025-02-27-v0-5-13-github-202859377-86cdb825|v0.5.13]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -88,7 +90,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

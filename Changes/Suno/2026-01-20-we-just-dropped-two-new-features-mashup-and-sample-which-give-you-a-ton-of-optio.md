@@ -5,10 +5,10 @@ description: 'Suno · 2026-01-20 · Music Generation: We just dropped two new fe
   Mashup and Sample, which give you a ton of options when you want to take your songs
   to…'
 diffusion:
-  first_in_tracked: '[[Changes/Descript/2019-12-18-makes-it-easier-to-work-with-music-at-the-top-of-a-composition|Drag
-    pinned tracks into negative time -]]'
+  first_in_tracked: '[[Changes/Descript/2022-06-02-replace-script-track|Replace script
+    track]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 2225
+  lag_days: 1328
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 1645a749b6978cda2feaeb6d7a29fe3ed72e100957e0142b6b4ef29a85d2d0b8
+machine_hash: c55df1ad45c915d61cac04d0db80e0a192baa714b7c634184955a283ea19a1e8
 product: suno
 product_name: Suno
 record:
@@ -55,6 +55,12 @@ record:
   theme: music-generation
   theme_matches: []
   theme_resolution: manual-semantic-rule-v2
+  theme_review:
+    rationale: The archived excerpt supports this product/theme scope.
+    reviewed_on: '2026-11-10'
+    reviewer: Codex · archived-evidence semantic review
+    source_sha256: ae1c60feb37fe4b7bf8cb67b78be37e88a7ade4b78bd4555052510c3e44510ea
+    theme: music-generation
   title: We just dropped two new features
   type: change
 related_changes:
@@ -75,6 +81,8 @@ type: change
 # We just dropped two new features
 
 **Suno** · 2026-01-20 · [[Themes/music-generation|Music Generation]] · [Official source](https://suno.com/release-notes/meet-our-new-create-features-sample-mashup) · from [[Releases/Suno/suno-2026-01-20-e-meet-our-new-create-features-sample-mashup-a1f8179d|Meet our new Create features: Sample + Mashup]]
+
+Theme classification reviewed: 2026-11-10 · Codex · archived-evidence semantic review. This is not a capability launch-date review.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -103,7 +111,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-12-18 · Descript · [[Changes/Descript/2019-12-18-makes-it-easier-to-work-with-music-at-the-top-of-a-composition|Drag pinned tracks into negative time -]]
+- Earliest classified record in the tracked set (unreviewed): 2022-06-02 · Descript · [[Changes/Descript/2022-06-02-replace-script-track|Replace script track]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

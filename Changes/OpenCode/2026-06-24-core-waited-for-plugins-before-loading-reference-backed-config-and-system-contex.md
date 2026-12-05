@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 8385551a081bb727c432d1c06fe5a6d93703d039772225e691567aca2b733d6c
+machine_hash: 89dd61c45783de441bbca3318dbbb2d3d3f464ac754760be654a21f09b308113
 product: opencode
 product_name: OpenCode
 record:
@@ -70,6 +70,8 @@ type: change
 # Core Waited for plugins before loading reference-backed config and system context
 
 **OpenCode** · 2026-06-24 · [[Themes/context-window|Context Window]] · [Official source](https://opencode.ai/changelog/v1.17.10) · from [[Releases/OpenCode/opencode-2026-06-24-v1-17-10-f309a338|v1.17.10]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -102,7 +104,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

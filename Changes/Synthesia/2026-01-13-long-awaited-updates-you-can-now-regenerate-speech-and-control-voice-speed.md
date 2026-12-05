@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: afb04190539e473fe41ffe4157536d5f90b6c4397435d0329cd0600979f35662
+machine_hash: df6c5def3dc3d92632e63657d8add958d8cc744e02ad5402c28ca2d8ba522640
 product: synthesia
 product_name: Synthesia
 record:
@@ -65,6 +65,8 @@ type: change
 # Long-awaited updates: you can now regenerate speech and control voice speed
 
 **Synthesia** · 2026-01-13 · [[Themes/voice|Voice and Audio]] · [Official source](https://www.synthesia.io/updates/get-the-voice-right-regenerate-speech-and-adjust-voice-speed) · from [[Releases/Synthesia/synthesia-2026-01-13-https-www-synthesia-io-updates-get-the-voice-right-regenerate-sp-a57313be|Get the voice right: regenerate speech and adjust voice speed]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,7 +89,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

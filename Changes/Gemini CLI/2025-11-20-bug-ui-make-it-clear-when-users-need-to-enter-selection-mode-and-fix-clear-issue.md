@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: f83641fc7dc80f1bcf197543c7081de06a28bd03b5148313e50e17d18f6e320f
+machine_hash: ebc59d1081ed226f6a81b6d00ef8eadbbe706ebdb67d2a0c3f339bebb29b373c
 product: gemini-cli
 product_name: Gemini CLI
 record:
@@ -63,6 +63,8 @@ type: change
 # bug(ui) make it clear when users need to enter selection mode and fix clear issue
 
 **Gemini CLI** · 2025-11-20 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://github.com/google-gemini/gemini-cli/releases/tag/v0.17.0) · from [[Releases/Gemini CLI/gemini-cli-2025-11-20-v0-17-0-github-264144730-908dc66b|Release v0.17.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -91,7 +93,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

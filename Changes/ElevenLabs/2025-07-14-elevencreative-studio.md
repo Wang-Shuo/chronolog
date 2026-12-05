@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: bcb20c44c51da1e8d6bc73a776669b4b5fa293e04ca8dffa46bee3b99242a203
+machine_hash: c69fd84357cda22c9cb375690f87b7a218667ee43ed250a5fa12fc0452fb94ee
 product: elevenlabs
 product_name: ElevenLabs
 record:
@@ -65,6 +65,8 @@ type: change
 # ElevenCreative Studio
 
 **ElevenLabs** · 2025-07-14 · [[Themes/memory|Memory and Personalization]] · Launch · [Official source](https://elevenlabs.io/docs/changelog/2025/7/14) · from [[Releases/ElevenLabs/elevenlabs-2025-07-14-2025-07-14-80d77c89|ElevenLabs updates — 2025-07-14]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -94,7 +96,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-20 · ChatGPT · [[Changes/ChatGPT/2023-07-20-we-re-starting-to-roll-out-custom-instructions-giving-you-more-control-over-chat-37833c|Custom instructions are rolling out in beta]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-20 · ChatGPT · [[Changes/ChatGPT/2023-07-20-we-re-starting-to-roll-out-custom-instructions-giving-you-more-control-over-chat-37833c|Custom instructions are rolling out in beta]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

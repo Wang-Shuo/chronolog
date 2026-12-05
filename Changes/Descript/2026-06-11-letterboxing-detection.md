@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 5cb458f32b29dd7df3de718c366c7d08de6f32800716bee8a64e972a8ac43c9f
+machine_hash: 191686eba384f109dfc6fc7879c5252ca1209a1d79e79888123f4fa41518a155
 product: descript
 product_name: Descript
 record:
@@ -63,6 +63,8 @@ type: change
 # Letterboxing detection
 
 **Descript** · 2026-06-11 · [[Themes/editor-experience|Editor Experience]] · Launch · [Official source](https://feedback.descript.com/changelog/release-round-upjune-11th-2026) · from [[Releases/Descript/descript-2026-06-11-6a2b3bab1b3cd1eee09fe520-f254003b|Release round-up—June 11th, 2026]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -102,7 +104,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

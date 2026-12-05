@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: pricing
-machine_hash: 67b2f3acdd445c1b338b4005d32d49327db0dc6cb1a54b22dfd299e208d2fe9b
+machine_hash: 305069ac5467d1a3ff0a1d695c0c30ba9ac82dad7200fee7b38faac37633f23e
 product: raycast
 product_name: Raycast
 record:
@@ -49,6 +49,13 @@ record:
   source_release: raycast-2026-09-11-windows-2-3-dbd3d8f1
   source_type: raycast_changelog
   theme: pricing-model
+  theme_review:
+    rationale: Plans change to usage-based charging and add Max; existing prices remain
+      unchanged.
+    reviewed_on: '2026-11-10'
+    reviewer: Codex · archived-evidence semantic review
+    source_sha256: 77e3a6bfeff0437c583b2e7db5cc14dd9303343c9e7da2fe6704d8dd5f97810c
+    theme: pricing-model
   title: Tasks like these cost more to run than a single question, which is why this
     release…
   type: change
@@ -71,6 +78,8 @@ type: change
 # Tasks like these cost more to run than a single question, which is why this release…
 
 **Raycast** · 2026-09-11 · [[Themes/pricing-model|Pricing Model]] · Pricing · [Official source](https://www.raycast.com/changelog/windows/2-3) · from [[Releases/Raycast/raycast-2026-09-11-windows-2-3-dbd3d8f1|Raycast windows 2.3]]
+
+Theme classification reviewed: 2026-11-10 · Codex · archived-evidence semantic review. This is not a capability launch-date review.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -109,7 +118,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

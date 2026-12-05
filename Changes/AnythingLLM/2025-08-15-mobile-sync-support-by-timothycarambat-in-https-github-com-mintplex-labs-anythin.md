@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 0fb12584d31fc92e8b644535eb82d8ae661aef91b721ac713fb0e0b2bf06b5f7
+machine_hash: 223a6687955020dd946bd38dc96681aae2e799c415feaacc495c779d17d0bcc7
 product: anythingllm
 product_name: AnythingLLM
 record:
@@ -60,6 +60,8 @@ type: change
 # Mobile sync support
 
 **AnythingLLM** · 2025-08-15 · [[Themes/mobile-desktop|Mobile and Desktop]] · [Official source](https://github.com/Mintplex-Labs/anything-llm/releases/tag/v1.8.5) · from [[Releases/AnythingLLM/anythingllm-2025-08-15-v1-8-5-github-240123881-3d302e39|AnythingLLM v1.8.5 🎉  Mobile support + RAG improvements]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -92,7 +94,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

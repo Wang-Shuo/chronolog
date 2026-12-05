@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: f2e06bc565766bd3d3afb876c0f3bf0660c259f11e5283d19f3e8f3cb9bbeae7
+machine_hash: 3b34c2f5e967184ec388cc2daffb9f9e414c49a03db3d5696dfb123733205d30
 product: openhands
 product_name: OpenHands
 record:
@@ -42,12 +42,12 @@ record:
   title: 'feat: add linux desktop installer build (CI + deb maintainer fix)'
   type: change
 related_changes:
+- '[[Changes/Codex CLI/2026-08-26-39811-restrict-macos-preference-reads-to-full-disk-policies-copyberry|♯39811
+  Restrict macOS preference reads to full-disk policies @copyberry]]'
 - '[[Changes/AnythingLLM/2026-08-27-3-mobile-and-desktop-changes-in-v1-16-1|3 Mobile
   and Desktop changes in v1.16.1]]'
 - '[[Changes/GitHub Copilot CLI/2026-08-27-sandboxed-builds-on-windows-create-their-scratch-caches-on-first-run-so-cargo-go|Sandboxed
   builds on Windows create their scratch caches on first run, so cargo, go…]]'
-- '[[Changes/Kimi Code/2026-08-27-web-improve-mobile-ui-styling|web: Improve mobile
-  UI styling]]'
 source_release: '[[Releases/OpenHands/openhands-2026-08-27-v1-16-0-github-378032404-772fe69a|openhands-2026-08-27-v1-16-0-github-378032404-772fe69a]]'
 source_type: github_releases
 theme: mobile-desktop
@@ -59,6 +59,8 @@ type: change
 # feat: add linux desktop installer build (CI + deb maintainer fix)
 
 **OpenHands** · 2026-08-27 · [[Themes/mobile-desktop|Mobile and Desktop]] · [Official source](https://github.com/OpenHands/OpenHands/releases/tag/v1.16.0) · from [[Releases/OpenHands/openhands-2026-08-27-v1-16-0-github-378032404-772fe69a|v1.16.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -82,14 +84,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Mobile and Desktop
 
-- Earlier: 2026-08-27 · Kimi Code · [[Changes/Kimi Code/2026-08-27-web-improve-mobile-ui-styling|web: Improve mobile UI styling]]
-- Later: 2026-08-27 · Qoder · [[Changes/Qoder/2026-08-27-works-in-real-environments-with-browser-use-and-computer-use-qoder-can-operate-w|Works in real environments]]
+- Earlier: 2026-08-27 · GitHub Copilot CLI · [[Changes/GitHub Copilot CLI/2026-08-27-sandboxed-builds-on-windows-create-their-scratch-caches-on-first-run-so-cargo-go|Sandboxed builds on Windows create their scratch caches on first run, so cargo, go…]]
+- Later: 2026-08-28 · Gamma · [[Changes/Gamma/2026-08-28-gamma-is-now-on-ios-and-android|Gamma is now on iOS and Android]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: c68c584e7a8176bb1747ac3c986fb0c5657fa8ba3fa685654713ee2a8d5cb922
+machine_hash: 151df08ca3f643c4f6ee9dee37123421de03735aa10260d4722791968d77c39b
 product: heygen
 product_name: HeyGen
 record:
@@ -76,6 +76,8 @@ type: change
 # Introducing the redesigned homepage
 
 **HeyGen** · 2026-02-20 · [[Themes/multimodal|Multimodal Input]] · Launch · [Official source](https://heygen.noticeable.news/publications/introducing-the-redesigned-homepage) · from [[Releases/HeyGen/heygen-2026-02-20-https-heygen-noticeable-news-publications-introducing-the-redesi-4467e2aa|Introducing the redesigned homepage]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -98,7 +100,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

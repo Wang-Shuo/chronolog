@@ -1,24 +1,24 @@
 ---
 card_id: cursor-2025-04-15-f001dd
 date: '2025-04-15'
-description: 'Cursor · 2025-04-15 · Context Window: We’re introducing an option to
-  include project structure in context, which adds your directory structure to the
-  prompt…'
+description: 'Cursor · 2025-04-15 · Interface Experience: We’re introducing an option
+  to include project structure in context, which adds your directory structure to
+  the…'
 diffusion:
-  first_in_tracked: '[[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click
-    to select a range]]'
+  first_in_tracked: '[[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed
+    Sidebar]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 2036
+  lag_days: 2193
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
-  theme: context-window
+  theme: interface-experience
   tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: launch
-machine_hash: 7a9a8f88abb4104486f7b54177f4e9bb992075c698a859a65919bb5ab8963677
+machine_hash: f26160bd33c8f4fb074918f2c0c3599ec2ca6c0e71faf22ae2cf6204c4f4ebe2
 product: cursor
 product_name: Cursor
 record:
@@ -46,19 +46,20 @@ record:
   slug: project-structure-in-context-beta
   source_release: cursor-2025-04-15-0-49-https-cursor-com-changelog-0-49-3e16488f
   source_type: cursor_changelog
-  theme: context-window
+  theme: interface-experience
+  theme_resolution: semantic-boundary-review-v1
   title: Project structure in context (Beta)
   type: change
 related_changes:
-- '[[Changes/Cline/2025-04-13-use-improved-context-management|Use improved context
-  management]]'
-- '[[Changes/Cline/2025-04-14-2-context-window-changes-in-v3-12-2|2 Context Window
-  changes in v3.12.2]]'
-- '[[Changes/Cursor/2025-04-15-automated-and-improved-rules-15afc6|Automated and improved
-  rules]]'
+- '[[Changes/Raycast/2025-04-10-following-snippets-we-re-now-releasing-the-first-iteration-of-quicklinks-a-power|Following
+  snippets, we’re now releasing the first iteration of Quicklinks]]'
+- "[[Changes/Open WebUI/2025-04-13-translation-updates-across-multiple-languages-refined-catalan-russian-chinese-si|\U0001F30D
+  Translation Updates Across Multiple Languages]]"
+- '[[Changes/Cursor/2025-04-15-chat-history-has-moved-into-the-command-palette-you-can-access-it-from-the-show|More
+  accessible history]]'
 source_release: '[[Releases/Cursor/cursor-2025-04-15-0-49-https-cursor-com-changelog-0-49-3e16488f|cursor-2025-04-15-0-49-https-cursor-com-changelog-0-49-3e16488f]]'
 source_type: cursor_changelog
-theme: context-window
+theme: interface-experience
 title: Project structure in context (Beta)
 type: change
 ---
@@ -66,7 +67,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # Project structure in context (Beta)
 
-**Cursor** · 2025-04-15 · [[Themes/context-window|Context Window]] · Launch · [Official source](https://cursor.com/changelog/0-49) · from [[Releases/Cursor/cursor-2025-04-15-0-49-https-cursor-com-changelog-0-49-3e16488f|Rules generation, improved agent terminal and MCP images]]
+**Cursor** · 2025-04-15 · [[Themes/interface-experience|Interface Experience]] · Launch · [Official source](https://cursor.com/changelog/0-49) · from [[Releases/Cursor/cursor-2025-04-15-0-49-https-cursor-com-changelog-0-49-3e16488f|Rules generation, improved agent terminal and MCP images]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,16 +90,16 @@ type: change
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Context Window
+## Nearby in Interface Experience
 
-- Earlier: 2025-04-14 · Cline · [[Changes/Cline/2025-04-14-2-context-window-changes-in-v3-12-2|2 Context Window changes in v3.12.2]]
-- Later: 2025-04-17 · Ollama · [[Changes/Ollama/2025-04-17-ibm-granite-3-3-https-ollama-com-library-granite3-3-2b-and-8b-models-with-128k-c|IBM Granite 3.3((source link)]]
+- Earlier: 2025-04-13 · Open WebUI · [[Changes/Open WebUI/2025-04-13-translation-updates-across-multiple-languages-refined-catalan-russian-chinese-si|🌍 Translation Updates Across Multiple Languages]]
+- Later: 2025-04-16 · Gamma · [[Changes/Gamma/2025-04-16-card-numbers-for-easier-navigation-in-pdfs-or-decks|Card numbers for easier navigation in PDFs or decks]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

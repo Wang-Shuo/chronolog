@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 08db03581c9f90a12847f9a09c5ddfa92df25f701fd12c82aaae953a5809c9ad
+machine_hash: daeb4c02ddd6e269fc5ad0f2cfd935674c0430843add46d0485ca0d9b7fbefab
 product: microsoft-365-copilot
 product_name: Microsoft 365 Copilot
 record:
@@ -44,12 +44,11 @@ record:
   title: Implicit Grounding in Outlook Microsoft 365 Copilot Chat [Windows…
   type: change
 related_changes:
+- '[[Changes/Lovable/2026-05-18-draw-on-images|Draw on images]]'
 - '[[Changes/Claude Code/2026-05-19-improved-the-read-tool-to-return-a-truncated-first-page-with-a-partial-view-noti|Improved
   the Read tool to return a truncated first page with a "PARTIAL view" notice…]]'
 - '[[Changes/Claude Code/2026-05-19-the-post-survey-follow-up-hint-now-appears-after-every-non-dismiss-survey-respon|The
   post-survey follow-up hint now appears after every non-dismiss survey response…]]'
-- '[[Changes/GitHub Copilot CLI/2026-05-19-document-attachment-paths-are-included-in-context-so-the-agent-can-reference-pas|Document
-  attachment paths are included in context so the agent can reference pasted…]]'
 source_release: '[[Releases/Microsoft 365 Copilot/microsoft-365-copilot-2026-05-19-2026-05-19-16a11edf|microsoft-365-copilot-2026-05-19-2026-05-19-16a11edf]]'
 source_type: m365_copilot_changelog
 theme: context-window
@@ -61,6 +60,8 @@ type: change
 # Implicit Grounding in Outlook Microsoft 365 Copilot Chat [Windows…
 
 **Microsoft 365 Copilot** · 2026-05-19 · [[Themes/context-window|Context Window]] · Launch · [Official source](https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes#may-19-2026) · from [[Releases/Microsoft 365 Copilot/microsoft-365-copilot-2026-05-19-2026-05-19-16a11edf|Microsoft 365 Copilot updates — 2026-05-19]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -85,14 +86,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Context Window
 
-- Earlier: 2026-05-19 · GitHub Copilot CLI · [[Changes/GitHub Copilot CLI/2026-05-19-document-attachment-paths-are-included-in-context-so-the-agent-can-reference-pas|Document attachment paths are included in context so the agent can reference pasted…]]
+- Earlier: 2026-05-19 · Claude Code · [[Changes/Claude Code/2026-05-19-the-post-survey-follow-up-hint-now-appears-after-every-non-dismiss-survey-respon|The post-survey follow-up hint now appears after every non-dismiss survey response…]]
 - Later: 2026-05-20 · GitHub Copilot CLI · [[Changes/GitHub Copilot CLI/2026-05-20-customizable-status-line-in-the-terminal-footer-displays-session-info-such-as-mo|Customizable status line in the terminal footer displays session info such as model…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

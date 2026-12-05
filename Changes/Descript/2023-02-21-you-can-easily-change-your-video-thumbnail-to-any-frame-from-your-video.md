@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: e614eddf9677502076bc180d7396746de171fd53c128d992f5e6fc2569d7c90d
+machine_hash: fdd9173dbfe4208cf1d6e037fec96ce8a41c1dc9b3383f37fd48c975b3a37d2e
 product: descript
 product_name: Descript
 record:
@@ -60,6 +60,8 @@ type: change
 # You can easily change your video thumbnail to any frame from your video
 
 **Descript** · 2023-02-21 · [[Themes/multimodal|Multimodal Input]] · [Official source](https://feedback.descript.com/changelog/version-58-release) · from [[Releases/Descript/descript-2023-02-21-63f548b5edfa71375d3f58e1-41e64e91|Version 58 Release]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -91,7 +93,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

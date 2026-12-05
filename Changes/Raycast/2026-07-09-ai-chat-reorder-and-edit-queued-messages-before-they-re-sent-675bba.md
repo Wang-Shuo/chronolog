@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: b3af83458165443a6eaebc121b1fe251081c2716e6edb5d307640abf22e4b531
+machine_hash: cbffaddf049d8cba59135c5481edcffd979caf6f819e070ea8386d7339409f7e
 product: raycast
 product_name: Raycast
 record:
@@ -59,6 +59,8 @@ type: change
 # AI Chat : Reorder and edit queued messages before they're sent
 
 **Raycast** · 2026-07-09 · [[Themes/editor-experience|Editor Experience]] · [Official source](https://www.raycast.com/changelog/windows/0-68) · from [[Releases/Raycast/raycast-2026-07-09-windows-0-68-0faac2dd|Raycast windows 0.68]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -71,10 +73,10 @@ type: change
 ## Also in this release
 
 - [[Changes/Raycast/2026-07-09-2-reliability-and-performance-changes-in-raycast-windows-0-68|2 Reliability and Performance changes in Raycast windows 0.68]] · Reliability and Performance
-- [[Changes/Raycast/2026-07-09-applications-app-search-scopes-now-discover-shortcut-files-lnk-so-apps-reference|Applications : App search scopes now discover shortcut files (.lnk), so apps…]] · Apps and Integrations
+- [[Changes/Raycast/2026-07-09-applications-app-search-scopes-now-discover-shortcut-files-lnk-so-apps-reference|Applications : App search scopes now discover shortcut files (.lnk), so apps…]] · Interface Experience
 - [[Changes/Raycast/2026-07-09-you-can-now-edit-any-message-you-ve-sent-in-ai-chat-just-hit-the-edit-button-use-a64a2e|Edit any message you've sent in AI Chat]] · Interface Experience
 - [[Changes/Raycast/2026-07-09-ai-chat-edit-previously-sent-messages-via-the-edit-button-hotkey-or-by-pressing|AI Chat : Edit previously sent messages via the edit button, hotkey, or by pressing…]] · Interface Experience
-- [[Changes/Raycast/2026-07-09-root-search-removed-tab-to-browse-on-file-search-items-to-improve-consistency-ar-fe8486|Root Search : Removed Tab to browse on file search items to improve consistency…]] · Search and Browsing
+- [[Changes/Raycast/2026-07-09-root-search-removed-tab-to-browse-on-file-search-items-to-improve-consistency-ar-fe8486|Root Search : Removed Tab to browse on file search items to improve consistency…]] · Interface Experience
 - [[Changes/Raycast/2026-07-09-12-other-changes-in-raycast-windows-0-68|12 other changes in Raycast windows 0.68]] · Other changes
 <!-- chronolog:end -->
 
@@ -82,13 +84,13 @@ type: change
 ## Nearby in Editor Experience
 
 - Earlier: 2026-07-09 · Raycast · [[Changes/Raycast/2026-07-09-ai-chat-reorder-and-edit-queued-messages-before-they-re-sent|AI Chat : Reorder and edit queued messages before they're sent]]
-- Later: 2026-07-10 · Claude Code · [[Changes/Claude Code/2026-07-10-added-a-doctor-check-that-proposes-trimming-checked-in-claude-md-files-by-cuttin|Added a /doctor check that proposes trimming checked-in CLAUDE.md files…]]
+- Later: 2026-07-09 · Suno · [[Changes/Suno/2026-07-09-nothing-gets-lost|Nothing gets lost]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

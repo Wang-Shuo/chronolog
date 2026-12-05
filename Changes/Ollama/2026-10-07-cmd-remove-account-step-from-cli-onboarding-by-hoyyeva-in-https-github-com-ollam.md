@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 12203155e49e5e95b74dd3e6ec295801fd5cac6110ddc5d6e2fd55f256ca0f9f
+machine_hash: c68ebb9913c623a16576a7d08a55b9f2b682effcec1b7a02aa68bdfe74019aea
 product: ollama
 product_name: Ollama
 record:
@@ -58,6 +58,8 @@ type: change
 # cmd: remove account step from CLI onboarding
 
 **Ollama** · 2026-10-07 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://github.com/ollama/ollama/releases/tag/v0.40.1) · from [[Releases/Ollama/ollama-2026-10-07-v0-40-1-github-406237079-5c84232c|v0.40.1]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -83,7 +85,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

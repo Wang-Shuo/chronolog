@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 7fb70d937eb014439f2f334d3985ea3d17cc2017cb794e03b6a3fcccf6b9dfbb
+machine_hash: f424fe6261bb7e99e4dcaf30eb933cb9bb413a6edafaaf9ac644f947f73472a8
 product: opencode
 product_name: OpenCode
 record:
@@ -42,8 +42,8 @@ record:
   title: Desktop Added middle-click to open sessions in a new tab
   type: change
 related_changes:
-- '[[Changes/Lovable/2026-07-10-see-project-status-in-your-browser-tab|See project
-  status in your browser tab]]'
+- '[[Changes/GitHub Copilot CLI/2026-07-10-2-editor-experience-changes-in-v1-0-70|2
+  Editor Experience changes in v1.0.70]]'
 - '[[Changes/Kimi Code/2026-07-12-web-keep-the-server-access-token-for-up-to-7-days-across-tab-close-and-browser-r|web:
   Keep the server access token for up to 7 days across tab close and browser…]]'
 - '[[Changes/OpenClaw/2026-07-13-21-editor-experience-changes-in-v2026-7-1|21 Editor
@@ -59,6 +59,8 @@ type: change
 # Desktop Added middle-click to open sessions in a new tab
 
 **OpenCode** · 2026-07-13 · [[Themes/editor-experience|Editor Experience]] · [Official source](https://opencode.ai/changelog/v1.17.20) · from [[Releases/OpenCode/opencode-2026-07-13-v1-17-20-71b89dbf|v1.17.20 + 1]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -89,7 +91,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

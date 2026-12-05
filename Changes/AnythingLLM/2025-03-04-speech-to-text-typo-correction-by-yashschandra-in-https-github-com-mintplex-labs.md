@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 26a3e05ba82df4938d725b3db056750399d7f0d573ce55c778dcae8ae9b164af
+machine_hash: 00b880405f15bb4196e929f6e51182cf3fa89fede601fc1848a80c8d498b1b4f
 product: anythingllm
 product_name: AnythingLLM
 record:
@@ -56,6 +56,8 @@ type: change
 # speech to text typo correction
 
 **AnythingLLM** · 2025-03-04 · [[Themes/voice|Voice and Audio]] · [Official source](https://github.com/Mintplex-Labs/anything-llm/releases/tag/v1.7.5) · from [[Releases/AnythingLLM/anythingllm-2025-03-04-v1-7-5-github-203716721-eb07c9b9|AnythingLLM v1.7.5]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -68,7 +70,7 @@ type: change
 ## Also in this release
 
 - [[Changes/AnythingLLM/2025-03-04-4-model-support-changes-in-v1-7-5|4 Model Support changes in v1.7.5]] · Model Support
-- [[Changes/AnythingLLM/2025-03-04-new-thinking-agent-animation-ui-by-shatfield4-in-https-github-com-mintplex-labs|New thinking/agent animation + UI]] · Agent Mode
+- [[Changes/AnythingLLM/2025-03-04-new-thinking-agent-animation-ui-by-shatfield4-in-https-github-com-mintplex-labs|New thinking/agent animation + UI]] · Interface Experience
 - [[Changes/AnythingLLM/2025-03-04-2-files-and-data-changes-in-v1-7-5|2 Files and Data changes in v1.7.5]] · Files and Data
 - [[Changes/AnythingLLM/2025-03-04-more-localization-and-language-support|More localization and language support]] · Accessibility and Localization
 - [[Changes/AnythingLLM/2025-03-04-14-other-changes-in-v1-7-5|14 other changes in v1.7.5]] · Other changes
@@ -84,7 +86,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -1,23 +1,24 @@
 ---
 card_id: devin-2026-02-06-abb8af
 date: '2026-02-06'
-description: 'Devin · 2026-02-06 · Enterprise and Administration: The enterprise landing
-  page has been redesigned with a cleaner organization list, member counts, and…'
+description: 'Devin · 2026-02-06 · Interface Experience: The enterprise landing page
+  has been redesigned with a cleaner organization list, member counts, and sorting
+  options…'
 diffusion:
-  first_in_tracked: '[[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export
-    members as CSV (for Enterprise Plans) Quickly download a list of the people…]]'
+  first_in_tracked: '[[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed
+    Sidebar]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 2215
+  lag_days: 2490
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
-  theme: enterprise-admin
+  theme: interface-experience
   tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 0ebc5d604cfc69430b04b0a99793ce51030bf295327c0feccbc6235154f1e592
+machine_hash: 0172a8b2c5a078b7abdc733c930a0ef5e90aa15acd7873cf099c9503e7cfa4ae
 product: devin
 product_name: Devin
 record:
@@ -39,19 +40,20 @@ record:
   slug: enterprise-organization-selection
   source_release: devin-2026-02-06-2026-02-06-b4b1f73a
   source_type: devin_changelog
-  theme: enterprise-admin
+  theme: interface-experience
+  theme_resolution: semantic-boundary-review-v1
   title: Enterprise Organization Selection
   type: change
 related_changes:
-- '[[Changes/Gemini CLI/2026-01-28-feat-admin-implement-admin-controls-polling-and-restart-prompt-by-skeshive-in-ht|feat(admin):
-  implement admin controls polling and restart prompt]]'
-- '[[Changes/Dify/2026-02-03-2-enterprise-and-administration-changes-in-1-12-0|2 Enterprise
-  and Administration changes in 1.12.0]]'
-- '[[Changes/Lovable/2026-02-05-default-design-templates-business-and-enterprise|Default
-  design templates (Business and Enterprise)]]'
+- '[[Changes/Lovable/2026-02-05-reorder-folders-in-the-dashboard-sidebar-via-drag-and-drop-with-support-for-nest|Reorder
+  folders in the dashboard sidebar via drag and drop, with support for nesting…]]'
+- '[[Changes/OpenCode/2026-02-05-desktop-safety-triangle-for-sidebar-hover-to-prevent-menu-from-closing|Desktop
+  Safety triangle for sidebar hover to prevent menu from closing]]'
+- '[[Changes/Claude Code/2026-02-06-2-interface-experience-changes-in-v2-1-33|2 Interface
+  Experience changes in v2.1.33]]'
 source_release: '[[Releases/Devin/devin-2026-02-06-2026-02-06-b4b1f73a|devin-2026-02-06-2026-02-06-b4b1f73a]]'
 source_type: devin_changelog
-theme: enterprise-admin
+theme: interface-experience
 title: Enterprise Organization Selection
 type: change
 ---
@@ -59,7 +61,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # Enterprise Organization Selection
 
-**Devin** · 2026-02-06 · [[Themes/enterprise-admin|Enterprise and Administration]] · Launch · [Official source](https://docs.devin.ai/release-notes/2026) · from [[Releases/Devin/devin-2026-02-06-2026-02-06-b4b1f73a|Devin updates — 2026-02-06]]
+**Devin** · 2026-02-06 · [[Themes/interface-experience|Interface Experience]] · Launch · [Official source](https://docs.devin.ai/release-notes/2026) · from [[Releases/Devin/devin-2026-02-06-2026-02-06-b4b1f73a|Devin updates — 2026-02-06]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -79,16 +83,16 @@ type: change
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Enterprise and Administration
+## Nearby in Interface Experience
 
-- Earlier: 2026-02-05 · Lovable · [[Changes/Lovable/2026-02-05-default-design-templates-business-and-enterprise|Default design templates (Business and Enterprise)]]
-- Later: 2026-02-11 · Codex CLI · [[Changes/Codex CLI/2026-02-11-enterprise-admin-requirements-can-now-restrict-web-search-modes-and-define-netwo|Enterprise/admin requirements can now restrict web search modes and define network…]]
+- Earlier: 2026-02-06 · Claude Code · [[Changes/Claude Code/2026-02-06-2-interface-experience-changes-in-v2-1-33|2 Interface Experience changes in v2.1.33]]
+- Later: 2026-02-06 · Raycast · [[Changes/Raycast/2026-02-06-run-added-shell-selection-cmd-powershell-etc-when-creating-or-editing-custom-run|Run : Added shell selection (CMD, PowerShell, etc.) when creating or editing custom…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

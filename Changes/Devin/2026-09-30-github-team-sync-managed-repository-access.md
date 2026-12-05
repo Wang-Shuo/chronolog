@@ -1,24 +1,23 @@
 ---
 card_id: devin-2026-09-30-49ae75
 date: '2026-09-30'
-description: 'Devin · 2026-09-30 · Collaboration: On connections where repository
-  access is synced from GitHub, the access list shows which GitHub team or role grants
-  each…'
+description: 'Devin · 2026-09-30 · Safety and Privacy: On connections where repository
+  access is synced from GitHub, the access list shows which GitHub team or role grants…'
 diffusion:
-  first_in_tracked: '[[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create
-    a team here: (source link)]]'
+  first_in_tracked: '[[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke
+    Application Access]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 2819
+  lag_days: 2255
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
-  theme: collaboration
+  theme: safety-privacy
   tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 8e3f6c431ae4705afbd017d12cc15260ba8a597fb377cd3d7bcca14589bbbf4a
+machine_hash: 8e3a751af5ebe56ff022415d4316ebfc13803ff8a95a8d3f664bdd3c6ef41847
 product: devin
 product_name: Devin
 record:
@@ -58,19 +57,20 @@ record:
   slug: github-team-sync-managed-repository-access
   source_release: devin-2026-09-30-2026-09-30-863545c9
   source_type: devin_changelog
-  theme: collaboration
+  theme: safety-privacy
+  theme_resolution: semantic-boundary-review-v1
   title: 'GitHub Team Sync: Managed Repository Access'
   type: change
 related_changes:
-- '[[Changes/ChatGPT/2026-09-29-your-chatgpt-profile-now-brings-together-your-bio-activity-and-sites-you-choose-09d5dd|Share
-  your profile and showcase your Sites]]'
-- '[[Changes/ChatGPT/2026-09-29-space-brings-your-pages-files-and-related-work-together-in-chatgpt-create-a-spac|Organize
-  your work in ChatGPT Space]]'
-- '[[Changes/Codex CLI/2026-09-29-2-collaboration-changes-in-rust-v0-159-0|2 Collaboration
-  changes in rust-v0.159.0]]'
+- '[[Changes/Codex CLI/2026-09-29-3-safety-and-privacy-changes-in-rust-v0-159-0|3
+  Safety and Privacy changes in rust-v0.159.0]]'
+- '[[Changes/Claude Code/2026-09-30-4-safety-and-privacy-changes-in-v2-1-286|4 Safety
+  and Privacy changes in v2.1.286]]'
+- '[[Changes/Codex CLI/2026-09-30-2-safety-and-privacy-changes-in-rust-v0-159-3|2
+  Safety and Privacy changes in rust-v0.159.3]]'
 source_release: '[[Releases/Devin/devin-2026-09-30-2026-09-30-863545c9|devin-2026-09-30-2026-09-30-863545c9]]'
 source_type: devin_changelog
-theme: collaboration
+theme: safety-privacy
 title: 'GitHub Team Sync: Managed Repository Access'
 type: change
 ---
@@ -78,7 +78,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # GitHub Team Sync: Managed Repository Access
 
-**Devin** · 2026-09-30 · [[Themes/collaboration|Collaboration]] · Launch · [Official source](https://docs.devin.ai/release-notes/2026) · from [[Releases/Devin/devin-2026-09-30-2026-09-30-863545c9|Devin updates — 2026-09-30]]
+**Devin** · 2026-09-30 · [[Themes/safety-privacy|Safety and Privacy]] · Launch · [Official source](https://docs.devin.ai/release-notes/2026) · from [[Releases/Devin/devin-2026-09-30-2026-09-30-863545c9|Devin updates — 2026-09-30]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -114,16 +116,16 @@ type: change
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Collaboration
+## Nearby in Safety and Privacy
 
-- Earlier: 2026-09-29 · Codex CLI · [[Changes/Codex CLI/2026-09-29-2-collaboration-changes-in-rust-v0-159-0|2 Collaboration changes in rust-v0.159.0]]
-- Later: 2026-09-30 · OpenClaw · [[Changes/OpenClaw/2026-09-30-10-collaboration-changes-in-v2026-9-7|10 Collaboration changes in v2026.9.7]]
+- Earlier: 2026-09-30 · Codex CLI · [[Changes/Codex CLI/2026-09-30-2-safety-and-privacy-changes-in-rust-v0-159-3|2 Safety and Privacy changes in rust-v0.159.3]]
+- Later: 2026-09-30 · GitHub Copilot CLI · [[Changes/GitHub Copilot CLI/2026-09-30-permission-prompts-remain-answerable-after-resuming-interrupted-sessions|Permission prompts remain answerable after resuming interrupted sessions]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

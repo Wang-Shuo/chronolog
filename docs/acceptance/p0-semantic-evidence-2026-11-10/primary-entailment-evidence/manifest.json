@@ -1,0 +1,17 @@
+{
+  "status": "pilot gate failed; not expanded",
+  "pilot_requested": 20,
+  "valid": 20,
+  "correct": 10,
+  "baseline_same_inputs_correct": 11,
+  "full_grouped_validation_size": 133,
+  "complete": false,
+  "files_sha256": {
+    "primary_entailment_classifier.py": "55841798c2a5edccafca2ed32e3571948f6b723bc7ab31c68efd4a1b6e8df2a6",
+    "score_grouped_validation.py": "6cca830f744e88a45f02fec30cc20e22bba75fa462cf2c0d15ba0e6a402b5d60",
+    "validation-v20-entailment-pilot.jsonl": "54b0afd724155ed46ead6a7fd7314d7976b1899940d07ca2c1f424744f9551bc",
+    "validation-v20-entailment-pilot.manifest.json": "05fb70db50c5468b67986ec9504366a42d20cda87ce8c5da14f017ca5271311a",
+    "validation-v20-entailment-pilot.log": "ce145d2b79e8f8dcdfff978402802d2077fbc51220eb79b8660239737048cfa8",
+    "validation-v20-entailment-pilot-result.json": "205d4c0cd42d2ab15f7226af77348c14f588a8ad32c2800a734c5294caf80ee5"
+  }
+}

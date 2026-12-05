@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: pricing
-machine_hash: 6a8c0009c8706a38d0fdaf2bb7905f92bac32bb7a3e02c584ea750ee2635d77b
+machine_hash: 5f3e2f062b6cef11453dadbe00aad54690e39cde19cec514f9073b3dbe657afe
 product: cline
 product_name: Cline
 record:
@@ -56,6 +56,8 @@ type: change
 # Codex-5.3 through ChatGPT subscription
 
 **Cline** · 2026-02-05 · [[Themes/pricing-model|Pricing Model]] · Pricing · [Official source](https://github.com/cline/cline/releases/tag/v3.57.0) · from [[Releases/Cline/cline-2026-02-05-v3-57-0-github-283519671-3f414ec4|v3.57.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -81,7 +83,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 9761de8e47854d6b76f3ca72777c3413170d5783d604a50efe1fefeb359ac47c
+machine_hash: 9168775967ff45df84b6db1319c0b9c4b1cf053695e9afd8b270348f86eca802
 product: descript
 product_name: Descript
 record:
@@ -59,6 +59,8 @@ type: change
 # Project Access, Publish and Export features consolidated into the Share menu
 
 **Descript** · 2020-04-14 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://feedback.descript.com/changelog/project-access-publish-and-export-features-consolidated-into-the-share-menu) · from [[Releases/Descript/descript-2020-04-14-5e95372d38773b3da12635cc-7e565743|Project Access, Publish and Export features consolidated into the Share menu.]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -81,7 +83,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

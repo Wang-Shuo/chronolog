@@ -1,22 +1,22 @@
 ---
 card_id: descript-2025-07-15-35e5db
 date: '2025-07-15'
-description: 'Descript · 2025-07-15 · Mobile and Desktop: We’ve added a new…'
+description: 'Descript · 2025-07-15 · Multimodal Input: We’ve added a new…'
 diffusion:
-  first_in_tracked: '[[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command
-    + R to insert a speaker label (ctrl + R on Windows)]]'
+  first_in_tracked: '[[Changes/Descript/2018-11-16-descript-now-supports-video|Video
+    Playback]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 2438
+  lag_days: 2433
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
-  theme: mobile-desktop
+  theme: multimodal
   tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 41c9944a9c0a3f9b32c598b2d38a526670ce6570932261bab6934584f257171f
+machine_hash: 75971ac6e5740e610ccac24e733713953174233eff6b84d3a32871cb03ea5aa6
 product: descript
 product_name: Descript
 record:
@@ -47,18 +47,19 @@ record:
   slug: new-in-labs-upload-from-mobile
   source_release: descript-2025-07-15-6876a4379c30e0e186778b10-1f0cb94b
   source_type: canny_changelog
-  theme: mobile-desktop
+  theme: multimodal
+  theme_resolution: semantic-boundary-review-v1
   title: New in Labs—Upload from Mobile
   type: change
 related_changes:
-- '[[Changes/Notion/2025-07-10-lots-of-improvements|Lots of improvements!]]'
-- '[[Changes/Gemini CLI/2025-07-11-don-t-enforce-leading-slash-since-that-s-not-true-on-windows-by-scidomino-in-htt|Don''t
-  enforce leading slash since that''s not true on Windows]]'
-- "[[Changes/Open WebUI/2025-07-14-seamless-iphone-image-uploads-effortlessly-upload-photos-from-iphones-and-other|\U0001F4F7
-  Seamless iPhone Image Uploads]]"
+- '[[Changes/Descript/2025-06-26-starting-today-we-re-toggling-the-new-timeline-experience-on-in-labs-for-everyon|Starting
+  today, we’re toggling the new timeline experience ON in Labs for everyone]]'
+- '[[Changes/ElevenLabs/2025-06-30-elevencreative-studio|ElevenCreative Studio]]'
+- '[[Changes/Gemini CLI/2025-07-11-feature-commands-refactor-slash-command-vision-for-the-future-by-abhipatel12-in|feature(commands)
+  - Refactor Slash Command + Vision For the Future]]'
 source_release: '[[Releases/Descript/descript-2025-07-15-6876a4379c30e0e186778b10-1f0cb94b|descript-2025-07-15-6876a4379c30e0e186778b10-1f0cb94b]]'
 source_type: canny_changelog
-theme: mobile-desktop
+theme: multimodal
 title: New in Labs—Upload from Mobile
 type: change
 ---
@@ -66,7 +67,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # New in Labs—Upload from Mobile
 
-**Descript** · 2025-07-15 · [[Themes/mobile-desktop|Mobile and Desktop]] · Launch · [Official source](https://feedback.descript.com/changelog/release-roundupjuly-15th-2025) · from [[Releases/Descript/descript-2025-07-15-6876a4379c30e0e186778b10-1f0cb94b|Release Roundup—July 15th, 2025]]
+**Descript** · 2025-07-15 · [[Themes/multimodal|Multimodal Input]] · Launch · [Official source](https://feedback.descript.com/changelog/release-roundupjuly-15th-2025) · from [[Releases/Descript/descript-2025-07-15-6876a4379c30e0e186778b10-1f0cb94b|Release Roundup—July 15th, 2025]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -83,16 +86,16 @@ type: change
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Mobile and Desktop
+## Nearby in Multimodal Input
 
-- Earlier: 2025-07-14 · Open WebUI · [[Changes/Open WebUI/2025-07-14-seamless-iphone-image-uploads-effortlessly-upload-photos-from-iphones-and-other|📷 Seamless iPhone Image Uploads]]
-- Later: 2025-07-16 · ChatGPT · [[Changes/ChatGPT/2025-07-16-record-mode-is-now-available-to-chatgpt-plus-users-globally-in-the-macos-desktop|Record mode is now available to ChatGPT Plus users globally in the macOS desktop app]]
+- Earlier: 2025-07-11 · Gemini CLI · [[Changes/Gemini CLI/2025-07-11-feature-commands-refactor-slash-command-vision-for-the-future-by-abhipatel12-in|feature(commands) - Refactor Slash Command + Vision For the Future]]
+- Later: 2025-07-16 · Cline · [[Changes/Cline/2025-07-16-add-vision-capability-to-moonshot-v1-by-saoudrizwan-in-https-github-com-cline-cl|Add vision capability to moonshot v1]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

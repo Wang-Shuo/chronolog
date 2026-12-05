@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: change
-machine_hash: 89cb8bacbaf0cbdc35a4a8edf43cd8bc641c74fb1e61491c9d95dc1eb811a1e3
+machine_hash: 8b00493b97787b4139146ac104e9464ca8eaa311b902391efba54a716ab1ff60
 product: kimi-code
 product_name: Kimi Code
 record:
@@ -48,7 +48,7 @@ record:
   title: Stop showing a failed swarm for `AgentSwarm` calls rejected before any subagent…
   type: change
 related_changes:
-- '[[Changes/ElevenLabs/2026-10-26-elevenagents|ElevenAgents]]'
+- '[[Changes/ElevenLabs/2026-10-26-android-sdk|Android SDK]]'
 - '[[Changes/ElevenLabs/2026-10-26-9-agent-mode-changes-in-elevenlabs-updates-2026-10-26|9
   Agent Mode changes in ElevenLabs updates — 2026-10-26]]'
 - '[[Changes/Google Antigravity/2026-10-26-added-drag-and-drop-support-for-files-or-screenshots-directly-onto-the-agent-pan|Added
@@ -64,6 +64,8 @@ type: change
 # Stop showing a failed swarm for `AgentSwarm` calls rejected before any subagent…
 
 **Kimi Code** · 2026-10-26 · [[Themes/agent-mode|Agent Mode]] · [Official source](https://github.com/MoonshotAI/kimi-code/blob/main/docs/en/release-notes/changelog.md) · from [[Releases/Kimi Code/kimi-code-2026-10-26-2-3-3-b18ae519|Kimi Code 2.3.3 (2026-10-26)]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -75,7 +77,7 @@ type: change
 <!-- chronolog:begin region="context" -->
 ## Also in this release
 
-- [[Changes/Kimi Code/2026-10-26-merge-the-two-repeated-permission-mode-notice-lines-in-the-swarm-and-goal-start|Merge the two repeated permission-mode notice lines in the swarm and goal start…]] · Safety and Privacy
+- [[Changes/Kimi Code/2026-10-26-merge-the-two-repeated-permission-mode-notice-lines-in-the-swarm-and-goal-start|Merge the two repeated permission-mode notice lines in the swarm and goal start…]] · Interface Experience
 - [[Changes/Kimi Code/2026-10-26-update-model-switch-confirmation-prompts|Update model switch confirmation prompts]] · Model Support
 - [[Changes/Kimi Code/2026-10-26-2-other-changes-in-kimi-code-2-3-3|2 other changes in Kimi Code 2.3.3]] · Other changes
 <!-- chronolog:end -->
@@ -90,7 +92,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

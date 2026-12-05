@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: c10bf5b1fe7aaa5f6f7f67c33571a5b34d80aa4f942b5554340662fb532ff5ac
+machine_hash: 8ced4b91722b1f70263ccf82c62050b32831b05a3f122a81c5ef04f25afb74bd
 product: aider
 product_name: Aider
 record:
@@ -40,6 +40,12 @@ record:
   theme: developer-workflow
   theme_matches: []
   theme_resolution: manual-semantic-rule-v1
+  theme_review:
+    rationale: The archived excerpt supports this product/theme scope.
+    reviewed_on: '2026-11-10'
+    reviewer: Codex · archived-evidence semantic review
+    source_sha256: 442f240809a5a5ab8d8a0ab0087637ea4454e1d50c1fcd6f8cf3cc37d817d8cc
+    theme: developer-workflow
   title: Added `/git` command to run git from inside aider chats
   type: change
 related_changes:
@@ -60,6 +66,8 @@ type: change
 # Added `/git` command to run git from inside aider chats
 
 **Aider** · 2023-07-24 · [[Themes/developer-workflow|Developer Workflow]] · [Official source](https://github.com/Aider-AI/aider/releases/tag/v0.10.1) · from [[Releases/Aider/aider-2023-07-24-v0-10-1-github-113366215-859a2687|v0.10.1]]
+
+Theme classification reviewed: 2026-11-10 · Codex · archived-evidence semantic review. This is not a capability launch-date review.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -88,7 +96,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
+- Earliest classified record in the tracked set (unreviewed): 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

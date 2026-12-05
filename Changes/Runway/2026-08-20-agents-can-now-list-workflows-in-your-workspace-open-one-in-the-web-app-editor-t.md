@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 7e5f2582733fe3b07fa4344aa7f0b2b6ec58f1a64cf77f992529c850fb0d536f
+machine_hash: e1da33f193d8ebc4b64be46a9053ef7ef0a5b223659662ac01ace2fd054e69e3
 product: runway
 product_name: Runway
 record:
@@ -54,10 +54,10 @@ record:
   title: Workflow Support in Runway MCP
   type: change
 related_changes:
+- '[[Changes/Codex CLI/2026-08-20-5-editor-experience-changes-in-rust-v0-149-0|5 Editor
+  Experience changes in rust-v0.149.0]]'
 - '[[Changes/Google Antigravity/2026-08-20-hovering-over-a-file-s-comment-count-pill-now-previews-all-comments-on-that-file|Hovering
   over a file''s comment count pill now previews all comments on that file…]]'
-- '[[Changes/HeyGen/2026-08-20-your-avatar-doesn-t-have-to-be-stuck-with-the-day-you-recorded-it-edit-look-lets|Your
-  avatar doesn''t have to be stuck with the day you recorded it]]'
 - '[[Changes/Kimi Code/2026-08-20-edit-and-write-now-require-reading-an-existing-file-before-modifying-it|Edit
   and Write now require reading an existing file before modifying it]]'
 source_release: '[[Releases/Runway/runway-2026-08-20-2026-08-20-workflow-support-in-runway-mcp-a2e43648|runway-2026-08-20-2026-08-20-workflow-support-in-runway-mcp-a2e43648]]'
@@ -71,6 +71,8 @@ type: change
 # Workflow Support in Runway MCP
 
 **Runway** · 2026-08-20 · [[Themes/editor-experience|Editor Experience]] · [Official source](https://runway.com/changelog) · from [[Releases/Runway/runway-2026-08-20-2026-08-20-workflow-support-in-runway-mcp-a2e43648|Workflow Support in Runway MCP]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -93,7 +95,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

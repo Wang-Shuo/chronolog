@@ -16,7 +16,7 @@ coverage:
 created: '2018-07-07'
 date: '2026-11-06'
 description: 'Descript: 534 archived releases and 794 tracked changes.'
-machine_hash: bf96e9f6353a4d11aa98261105a753ae82886959c56704e8daafaa0e9bd9e468
+machine_hash: 82cdd4ecdbb6b4d0271e2b5a79319f713ef2258025cddde5b134a23bc5e2cd04
 modified: '2026-11-06'
 product: descript
 product_name: Descript
@@ -26,29 +26,29 @@ tags:
 title: Descript
 top_themes:
 - voice
-- editor-experience
 - interface-experience
+- editor-experience
 - multimodal
 - reliability-performance
-- collaboration
-- mobile-desktop
-- pricing-model
 - file-data
+- collaboration
+- pricing-model
+- mobile-desktop
 - video-generation
-- enterprise-admin
 - model-support
+- enterprise-admin
 - apps-integrations
 - search-browsing
 - image-generation
 - context-window
-- music-generation
 - safety-privacy
 - automation-scheduling
 - account-access
 - developer-workflow
+- music-generation
 - presentation-creation
-- agent-mode
 - memory
+- agent-mode
 verbosity_baseline: 2.91
 ---
 
@@ -90,14 +90,14 @@ No reviewed eras assigned yet. The release archive below is chronological.
 ## Themes
 <!-- chronolog:begin region="themes" -->
 - [[Themes/voice|Voice and Audio]] · 145 cards · ████████████
-- [[Themes/editor-experience|Editor Experience]] · 113 cards · █████████
-- [[Themes/interface-experience|Interface Experience]] · 112 cards · █████████
-- [[Themes/multimodal|Multimodal Input]] · 68 cards · ██████
-- [[Themes/reliability-performance|Reliability and Performance]] · 44 cards · ████
-- [[Themes/collaboration|Collaboration]] · 34 cards · ███
-- [[Themes/mobile-desktop|Mobile and Desktop]] · 32 cards · ███
+- [[Themes/interface-experience|Interface Experience]] · 113 cards · █████████
+- [[Themes/editor-experience|Editor Experience]] · 111 cards · █████████
+- [[Themes/multimodal|Multimodal Input]] · 69 cards · ██████
+- [[Themes/reliability-performance|Reliability and Performance]] · 43 cards · ████
+- [[Themes/file-data|Files and Data]] · 35 cards · ███
+- [[Themes/collaboration|Collaboration]] · 33 cards · ███
 - [[Themes/pricing-model|Pricing Model]] · 29 cards · ██
-- Other changes · 45 cards
+- Other changes · 50 cards
 <!-- chronolog:end -->
 
 ## Recent releases
@@ -770,7 +770,7 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2026-04-16 · Developer Workflow: [[Changes/Descript/2026-04-16-descript-api-in-open-beta|Descript API in open beta]]
 - 2026-04-16 · Apps and Integrations: [[Changes/Descript/2026-04-16-the-api-also-supports-model-context-protocol-mcp-connections-so-you-can-take-act|The API also supports Model Context Protocol (MCP) connections so you can take…]]
 - 2026-04-16 · Collaboration: [[Changes/Descript/2026-04-16-announcing-the-descript-customer-obsession-hackathon-telethon-may-14-15|Announcing—the Descript Customer Obsession Hackathon Telethon (May 14–15)]]
-- 2026-04-16 · Editor Experience: [[Changes/Descript/2026-04-16-underlord-https-help-descript-com-hc-en-us-articles-36803785502221-underlord-bet|Underlord…]]
+- 2026-04-16 · Model Support: [[Changes/Descript/2026-04-16-underlord-https-help-descript-com-hc-en-us-articles-36803785502221-underlord-bet|Underlord…]]
 - 2026-04-16 · Video Generation: [[Changes/Descript/2026-04-16-the-hedra-character-2-avatar-video-generation-model-https-help-descript-com-hc-e|The Hedra Character 2 avatar video generation…]]
 - 2026-03-17 · Video Generation: [[Changes/Descript/2026-03-17-media-generation-a-single-place-to-generate-images-and-video|Media generation: a single place to generate images and video]]
 - 2026-03-17 · Voice and Audio: [[Changes/Descript/2026-03-17-pacing-and-intonation-are-better-preserved-so-regenerated-audio-blends-more-smoo|Pacing and intonation are better preserved, so regenerated audio blends more…]]
@@ -783,7 +783,7 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2026-03-17 · Voice and Audio: [[Changes/Descript/2026-03-17-media-library-files-now-transcribe-automatically|Media Library files now transcribe automatically]]
 - 2026-03-17 · Model Support: [[Changes/Descript/2026-03-17-improved-regenerate-model|Improved Regenerate model]]
 - 2026-03-17 · Editor Experience: [[Changes/Descript/2026-03-17-underlord-links-now-take-you-to-the-right-spot-in-your-project|Underlord links now take you to the right spot in your project]]
-- 2026-03-17 · Editor Experience: [[Changes/Descript/2026-03-17-improved-contrast-in-dark-mode|Improved contrast in Dark mode]]
+- 2026-03-17 · Other changes: [[Changes/Descript/2026-03-17-improved-contrast-in-dark-mode|Improved contrast in Dark mode]]
 - 2026-03-17 · Interface Experience: [[Changes/Descript/2026-03-17-translation-and-regenerate|Translation and regenerate]]
 - 2026-03-17 · Editor Experience: [[Changes/Descript/2026-03-17-editor|Editor]]
 - 2026-03-17 · Image Generation: [[Changes/Descript/2026-03-17-generated-avatar-images-are-now-saved-in-your-project-files|Generated avatar images are now saved in your project files]]
@@ -837,7 +837,7 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2025-12-04 · Editor Experience: [[Changes/Descript/2025-12-04-editor-desktop|Editor - Desktop]]
 - 2025-12-04 · Video Generation: [[Changes/Descript/2025-12-04-kling-01-for-video-generation|Kling 01 for video generation]]
 - 2025-12-04 · Editor Experience: [[Changes/Descript/2025-12-04-editor|Editor]]
-- 2025-12-04 · Reliability and Performance: [[Changes/Descript/2025-12-04-get-a-creative-plan-before-underlord-starts-editing|Get a creative plan before Underlord starts editing]]
+- 2025-12-04 · Pricing Model: [[Changes/Descript/2025-12-04-get-a-creative-plan-before-underlord-starts-editing|Get a creative plan before Underlord starts editing]]
 - 2025-12-04 · Video Generation: [[Changes/Descript/2025-12-04-advanced-video-generation-from-learn-descript|Advanced video generation from Learn Descript]]
 - 2025-12-04 · Model Support: [[Changes/Descript/2025-12-04-new-generative-video-and-image-models|New generative video and image models]]
 - 2025-11-21 · Voice and Audio: [[Changes/Descript/2025-11-21-better-audio-duration-matching-for-translation-dubbing|Better audio duration matching for translation dubbing]]
@@ -883,7 +883,7 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2025-09-24 · Interface Experience: [[Changes/Descript/2025-09-24-these-new-controls-allow-you-to-optimize-for-your-internet-connection-by-selecti|These new controls allow you to optimize for your internet connection by selecting…]]
 - 2025-09-24 · Voice and Audio: [[Changes/Descript/2025-09-24-what-does-lossless-mean|What does lossless mean?]]
 - 2025-09-24 · Model Support: [[Changes/Descript/2025-09-24-new-media-generation-model-selection-in-settings|New media generation model selection in Settings]]
-- 2025-09-24 · Voice and Audio: [[Changes/Descript/2025-09-24-video-regenerate-beta-improvements|Video regenerate (beta) improvements]]
+- 2025-09-24 · Model Support: [[Changes/Descript/2025-09-24-video-regenerate-beta-improvements|Video regenerate (beta) improvements]]
 - 2025-09-24 · Voice and Audio: [[Changes/Descript/2025-09-24-transcription-glossary-now-available-for-all-plans|Transcription glossary now available for all plans]]
 - 2025-09-24 · Voice and Audio: [[Changes/Descript/2025-09-24-rooms-updates-lossless-wav-recording-audio-only-mode-and-camera-resolution-contr|Rooms updates—Lossless WAV recording, Audio-only mode, and Camera resolution…]]
 - 2025-09-24 · Video Generation: [[Changes/Descript/2025-09-24-4-video-generation-changes-in-release-roundup-september-24th-2025|4 Video Generation changes in Release roundup—September 24th, 2025]]
@@ -894,7 +894,7 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2025-09-24 · Multimodal Input: [[Changes/Descript/2025-09-24-turn-into-video-transform-still-images-into-dynamic-videos|Turn into video—Transform still Images into dynamic videos]]
 - 2025-09-24 · Interface Experience: [[Changes/Descript/2025-09-24-recovery-process-improvements|Recovery Process Improvements]]
 - 2025-09-24 · Multimodal Input: [[Changes/Descript/2025-09-24-what-s-improved|What's improved]]
-- 2025-08-29 · Model Support: [[Changes/Descript/2025-08-29-new-in-ai-speakers-eleven-labs-v3|New in AI Speakers—Eleven Labs V3]]
+- 2025-08-29 · Voice and Audio: [[Changes/Descript/2025-08-29-new-in-ai-speakers-eleven-labs-v3|New in AI Speakers—Eleven Labs V3]]
 - 2025-08-29 · Video Generation: [[Changes/Descript/2025-08-29-what-is-optimize-file-size|What is "Optimize File Size"?]]
 - 2025-08-29 · Editor Experience: [[Changes/Descript/2025-08-29-what-s-new|What’s new?]]
 - 2025-08-29 · Interface Experience: [[Changes/Descript/2025-08-29-export-menu-updates|Export menu updates]]
@@ -933,7 +933,7 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2025-07-17 · Collaboration: [[Changes/Descript/2025-07-17-with-brand-studio-your-team-can-now-maintain-brand-consistency-without-sacrifici|With Brand Studio, your team can now maintain brand consistency without sacrificing…]]
 - 2025-07-15 · Voice and Audio: [[Changes/Descript/2025-07-15-ducking-is-now-lower-audio-of-other-layers|Ducking is now “Lower audio of other layers”]]
 - 2025-07-15 · Editor Experience: [[Changes/Descript/2025-07-15-editor-updates|Editor updates]]
-- 2025-07-15 · Mobile and Desktop: [[Changes/Descript/2025-07-15-new-in-labs-upload-from-mobile|New in Labs—Upload from Mobile]]
+- 2025-07-15 · Multimodal Input: [[Changes/Descript/2025-07-15-new-in-labs-upload-from-mobile|New in Labs—Upload from Mobile]]
 - 2025-06-26 · Interface Experience: [[Changes/Descript/2025-06-26-improved-timeline-tools-access-tools-from-the-toolbar-by-toggling-on-advanced-ti|Improved timeline tools: Access tools from the toolbar by toggling on Advanced…]]
 - 2025-06-26 · Voice and Audio: [[Changes/Descript/2025-06-26-simplified-timeline-indicators-comments-audio-and-other-elements-are-now-shown-w|Simplified timeline indicators: Comments, audio, and other elements are now…]]
 - 2025-06-26 · Mobile and Desktop: [[Changes/Descript/2025-06-26-if-you-re-on-desktop-we-also-release-an-update-that-requires-a-restart-it-fixes|If you're on Desktop, we also release an update that requires a restart]]
@@ -957,20 +957,20 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2025-05-20 · Image Generation: [[Changes/Descript/2025-05-20-improved-image-generation|Improved image generation]]
 - 2025-05-20 · Video Generation: [[Changes/Descript/2025-05-20-avatar-update|Avatar update]]
 - 2025-05-20 · Interface Experience: [[Changes/Descript/2025-05-20-new-in-labs-a-new-timeline-experience|New in Labs—a new Timeline experience]]
-- 2025-05-20 · Collaboration: [[Changes/Descript/2025-05-20-drive-invite-links|Drive invite links]]
+- 2025-05-20 · Other changes: [[Changes/Descript/2025-05-20-drive-invite-links|Drive invite links]]
 - 2025-05-20 · Multimodal Input: [[Changes/Descript/2025-05-20-ai-video-maker-updates|AI video maker updates]]
 - 2025-05-09 · Collaboration: [[Changes/Descript/2025-05-09-this-patch-addresses-more-issues-related-to-project-collaboration-and-viewing-pr|This patch addresses more issues related to project collaboration and viewing projects]]
 - 2025-05-08 · Multimodal Input: [[Changes/Descript/2025-05-08-in-order-to-resolve-an-issue-related-to-content-protection-the-screen-recorder-o|In order to resolve an issue related to content protection, the Screen recorder…]]
 - 2025-05-06 · Editor Experience: [[Changes/Descript/2025-05-06-editor-updates|Editor updates]]
 - 2025-05-06 · Voice and Audio: [[Changes/Descript/2025-05-06-custom-speaker-quality-improvements|Custom speaker quality improvements]]
 - 2025-05-06 · Editor Experience: [[Changes/Descript/2025-05-06-rooms-bug-fixes|Rooms bug fixes]]
-- 2025-05-06 · Multimodal Input: [[Changes/Descript/2025-05-06-new-in-home-ai-video-maker|New in Home—AI video maker]]
+- 2025-05-06 · Files and Data: [[Changes/Descript/2025-05-06-new-in-home-ai-video-maker|New in Home—AI video maker]]
 - 2025-05-06 · Mobile and Desktop: [[Changes/Descript/2025-05-06-screen-recorder-updates|Screen recorder updates]]
 - 2025-04-29 · Video Generation: [[Changes/Descript/2025-04-29-the-process-is-simple-write-your-script-select-an-avatar-from-our-gallery-or-cre|The process is simple]]
 - 2025-04-29 · Video Generation: [[Changes/Descript/2025-04-29-announcing-descript-season-9-which-is-all-about-avatars-https-www-descript-com-a|Announcing Descript Season 9, which is all about…]]
 - 2025-04-29 · Collaboration: [[Changes/Descript/2025-04-29-join-ceo-andrew-and-the-team-for-a-live-demonstration-of-avatars|Join CEO Andrew and the team for a live demonstration of Avatars]]
 - 2025-04-22 · Voice and Audio: [[Changes/Descript/2025-04-22-transcription-provider-selection|Transcription provider selection]]
-- 2025-04-22 · Agent Mode: [[Changes/Descript/2025-04-22-agent-underlord|Agent Underlord]]
+- 2025-04-22 · Editor Experience: [[Changes/Descript/2025-04-22-agent-underlord|Agent Underlord]]
 - 2025-04-22 · Voice and Audio: [[Changes/Descript/2025-04-22-13-new-stock-speakers|13 New stock speakers]]
 - 2025-04-22 · Multimodal Input: [[Changes/Descript/2025-04-22-avatars|Avatars]]
 - 2025-04-22 · Multimodal Input: [[Changes/Descript/2025-04-22-import-from-youtube-is-back|Import from YouTube is back]]
@@ -1002,12 +1002,12 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2025-02-11 · Enterprise and Administration: [[Changes/Descript/2025-02-11-translated-dubbing-and-captions-support-for-chinese-japanese-and-korean|Translated dubbing and captions support for Chinese, Japanese and Korean]]
 - 2025-02-11 · Files and Data: [[Changes/Descript/2025-02-11-scene-toolbar|Scene toolbar]]
 - 2025-02-11 · Editor Experience: [[Changes/Descript/2025-02-11-editor-updates|Editor updates]]
-- 2025-02-11 · Enterprise and Administration: [[Changes/Descript/2025-02-11-exclusive-to-business-and-enterprise-users-improved-custom-ai-speakers|Exclusive to Business and Enterprise users — improved custom AI speakers]]
+- 2025-02-11 · Voice and Audio: [[Changes/Descript/2025-02-11-exclusive-to-business-and-enterprise-users-improved-custom-ai-speakers|Exclusive to Business and Enterprise users — improved custom AI speakers]]
 - 2025-02-11 · Multimodal Input: [[Changes/Descript/2025-02-11-eye-contact|Eye contact]]
 - 2025-02-11 · Interface Experience: [[Changes/Descript/2025-02-11-smart-transitions|Smart Transitions]]
 - 2025-02-11 · Interface Experience: [[Changes/Descript/2025-02-11-add-scene-in-script-toolbar|Add scene in Script toolbar]]
 - 2025-02-04 · Collaboration: [[Changes/Descript/2025-02-04-if-you-prefer-to-opt-out-you-can-let-us-know-by-submitting-a-ticket-to-our-suppo|If you prefer to opt out you can let us know by submitting a ticket to our support…]]
-- 2025-02-04 · Enterprise and Administration: [[Changes/Descript/2025-02-04-for-enterprise-users|For Enterprise users]]
+- 2025-02-04 · Voice and Audio: [[Changes/Descript/2025-02-04-for-enterprise-users|For Enterprise users]]
 - 2025-02-04 · Reliability and Performance: [[Changes/Descript/2025-02-04-these-upgrades-also-bring-faster-text-to-speech-generation-and-add-support-for-c|These upgrades also bring faster text-to-speech generation, and add support…]]
 - 2025-02-04 · Voice and Audio: [[Changes/Descript/2025-02-04-you-can-hear-a-before-and-after-sample-below-this-voice-was-trained-first-on-our|You can hear a before and after sample below]]
 - 2025-01-28 · Voice and Audio: [[Changes/Descript/2025-01-28-auto-detect-transcription-language|Auto-detect transcription language]]
@@ -1022,7 +1022,7 @@ Acquisition details, how cards are made and known gaps: [[About]].
 
 - 2024-12-13 · Interface Experience: [[Changes/Descript/2024-12-13-when-you-re-ready-to-swap-in-your-final-content-just-select-the-placeholder-laye|When you’re ready to swap in your final content, just select the Placeholder layer…]]
 - 2024-12-13 · Files and Data: [[Changes/Descript/2024-12-13-we-ve-added-a-new-layer-type-in-the-elements-panel-called-placeholder-https-help|Descript adds a new layer type in the Elements panel called…]]
-- 2024-12-10 · Mobile and Desktop: [[Changes/Descript/2024-12-10-new-desktop-experience|New Desktop experience]]
+- 2024-12-10 · Reliability and Performance: [[Changes/Descript/2024-12-10-new-desktop-experience|New Desktop experience]]
 - 2024-12-10 · Editor Experience: [[Changes/Descript/2024-12-10-editor-updates|Editor updates]]
 - 2024-11-19 · Editor Experience: [[Changes/Descript/2024-11-19-editor-updates|Editor updates]]
 - 2024-11-19 · Apps and Integrations: [[Changes/Descript/2024-11-19-you-can-add-status-page-updates-to-your-slack-workspace-using-the-the-subscribe|You can add status page updates to your Slack workspace using the the Subscribe to Updates]]
@@ -1038,11 +1038,11 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2024-10-08 · Voice and Audio: [[Changes/Descript/2024-10-08-default-ai-speaker-setting|Default AI Speaker setting]]
 - 2024-10-08 · Pricing Model: [[Changes/Descript/2024-10-08-subscription-management-and-checkout-improvements|Subscription management and checkout improvements]]
 - 2024-10-08 · Interface Experience: [[Changes/Descript/2024-10-08-help-center-overhaul|Help center overhaul]]
-- 2024-10-08 · Editor Experience: [[Changes/Descript/2024-10-08-editor-updates|Editor Updates]]
+- 2024-10-08 · Files and Data: [[Changes/Descript/2024-10-08-editor-updates|Editor Updates]]
 - 2024-10-08 · Collaboration: [[Changes/Descript/2024-10-08-data-sharing-is-disabled-for-enterprise-drives|Data sharing is disabled for Enterprise Drives]]
 - 2024-09-25 · Files and Data: [[Changes/Descript/2024-09-25-new-scene-toolbar-under-the-canvas|New scene toolbar under the Canvas]]
 - 2024-09-25 · Interface Experience: [[Changes/Descript/2024-09-25-using-remove-ignored-text-in-edit-for-clarity-will-now-close-the-underlord-sideb|Using Remove ignored text in Edit for clarity will now close the Underlord sidebar]]
-- 2024-09-25 · Editor Experience: [[Changes/Descript/2024-09-25-additional-editor-updates|Additional editor updates]]
+- 2024-09-25 · Files and Data: [[Changes/Descript/2024-09-25-additional-editor-updates|Additional editor updates]]
 - 2024-09-25 · Enterprise and Administration: [[Changes/Descript/2024-09-25-new-powers-for-enterprise-drive-admins|New powers for Enterprise Drive admins]]
 - 2024-09-10 · Editor Experience: [[Changes/Descript/2024-09-10-edit-for-clarity-w-ai-speech|Edit for clarity w/ AI speech]]
 - 2024-09-10 · Editor Experience: [[Changes/Descript/2024-09-10-editor-updates|Editor updates]]
@@ -1053,8 +1053,8 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2024-08-27 · Editor Experience: [[Changes/Descript/2024-08-27-general-editor-updates|General Editor updates]]
 - 2024-08-27 · Multimodal Input: [[Changes/Descript/2024-08-27-improved-aliasing-issues-when-downscaling-images-and-video|Improved aliasing issues when downscaling images and video]]
 - 2024-08-14 · Multimodal Input: [[Changes/Descript/2024-08-14-we-ve-added-vp9-to-the-list-of-unsupported-https-help-descript-com-hc-en-us-arti|Descript adds VP9 to the list…]]
-- 2024-08-14 · Mobile and Desktop: [[Changes/Descript/2024-08-14-flatten-tracks-on-web-and-desktop-preview|Flatten Tracks on Web and Desktop preview]]
-- 2024-08-14 · Pricing Model: [[Changes/Descript/2024-08-14-ai-usage-monitoring-in-settings|AI Usage monitoring in Settings]]
+- 2024-08-14 · Reliability and Performance: [[Changes/Descript/2024-08-14-flatten-tracks-on-web-and-desktop-preview|Flatten Tracks on Web and Desktop preview]]
+- 2024-08-14 · Interface Experience: [[Changes/Descript/2024-08-14-ai-usage-monitoring-in-settings|AI Usage monitoring in Settings]]
 - 2024-08-14 · Editor Experience: [[Changes/Descript/2024-08-14-import-from-zoom|Import from Zoom]]
 - 2024-08-14 · Multimodal Input: [[Changes/Descript/2024-08-14-regenerate-with-sequences|Regenerate with Sequences]]
 - 2024-08-14 · Interface Experience: [[Changes/Descript/2024-08-14-the-title-field-has-been-added-back-to-compositions-so-you-can-update-the-title|The Title field has been added back to Compositions so you can update the title…]]
@@ -1085,11 +1085,11 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2024-06-04 · Files and Data: [[Changes/Descript/2024-06-04-canvas-selection-tools-and-improved-toolbars|Canvas selection tools and improved toolbars]]
 - 2024-06-04 · Voice and Audio: [[Changes/Descript/2024-06-04-layer|Layer]]
 - 2024-06-04 · Interface Experience: [[Changes/Descript/2024-06-04-the-new-and-improved-sidebar|The new and improved sidebar]]
-- 2024-06-04 · Music Generation: [[Changes/Descript/2024-06-04-music|Music]]
+- 2024-06-04 · Files and Data: [[Changes/Descript/2024-06-04-music|Music]]
 - 2024-06-04 · Interface Experience: [[Changes/Descript/2024-06-04-introducing-underlord|Introducing Underlord]]
 - 2024-06-04 · Collaboration: [[Changes/Descript/2024-06-04-publish-to-google-drive|Publish to Google Drive]]
 - 2024-06-04 · Voice and Audio: [[Changes/Descript/2024-06-04-sound-good|Sound Good]]
-- 2024-06-04 · Interface Experience: [[Changes/Descript/2024-06-04-what-s-moving-where-a-high-level-overview|What’s Moving Where?]]
+- 2024-06-04 · Files and Data: [[Changes/Descript/2024-06-04-what-s-moving-where-a-high-level-overview|What’s Moving Where?]]
 - 2024-05-22 · Editor Experience: [[Changes/Descript/2024-05-22-welcome-to-version-90-of-descript|Welcome to version 90 of Descript]]
 - 2024-05-22 · Interface Experience: [[Changes/Descript/2024-05-22-automatic-speaker-detection|Automatic Speaker Detection]]
 - 2024-05-22 · Files and Data: [[Changes/Descript/2024-05-22-new-labs-features|New Labs Features]]
@@ -1116,7 +1116,7 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2024-02-20 · Mobile and Desktop: [[Changes/Descript/2024-02-20-quick-recorder-issues-when-using-screen-time-on-macos|Quick Recorder issues when using Screen Time on MacOS]]
 - 2024-02-20 · Editor Experience: [[Changes/Descript/2024-02-20-editor-updates|Editor Updates]]
 - 2024-02-07 · Other changes: [[Changes/Descript/2024-02-07-this-patch-also-fixes-an-issue-that-prevented-some-users-from-loading-the-web-ap|This patch also fixes an issue that prevented some users from loading the web app]]
-- 2024-02-05 · Mobile and Desktop: [[Changes/Descript/2024-02-05-quick-recorder-gets-a-major-upgrade-on-macos|Quick Recorder gets a major upgrade on MacOS]]
+- 2024-02-05 · Safety and Privacy: [[Changes/Descript/2024-02-05-quick-recorder-gets-a-major-upgrade-on-macos|Quick Recorder gets a major upgrade on MacOS]]
 - 2024-02-05 · Reliability and Performance: [[Changes/Descript/2024-02-05-ai-action-updates|AI Action Updates]]
 - 2024-02-05 · Other changes: [[Changes/Descript/2024-02-05-a-previous-version-of-this-changelog-mentioned-the-new-descript-labs-feature-pre|A previous version of this changelog mentioned the new Descript Labs feature prematurely]]
 - 2024-02-05 · Editor Experience: [[Changes/Descript/2024-02-05-editor-updates|Editor Updates]]
@@ -1141,7 +1141,7 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2023-12-06 · Editor Experience: [[Changes/Descript/2023-12-06-sometimes-you-need-a-few-sometimes-you-need-a-few-tries-before-sometimes-you-nee|New AI Action: Remove Retakes]]
 - 2023-12-05 · Interface Experience: [[Changes/Descript/2023-12-05-the-escape-key-no-longer-resets-your-tool-selection-in-previous-versions-pressin|The escape key no longer resets your Tool selection]]
 - 2023-12-05 · Interface Experience: [[Changes/Descript/2023-12-05-ai-action-groups|AI Action groups]]
-- 2023-12-05 · Reliability and Performance: [[Changes/Descript/2023-12-05-general-updates|General Updates]]
+- 2023-12-05 · Editor Experience: [[Changes/Descript/2023-12-05-general-updates|General Updates]]
 - 2023-12-05 · Other changes: [[Changes/Descript/2023-12-05-stock-ai-speakers-can-no-longer-be-used-to-replace-overdub-pre-recorded-material|Stock AI Speakers can no longer be used to Replace → Overdub pre-recorded material]]
 - 2023-12-05 · Memory and Personalization: [[Changes/Descript/2023-12-05-command-e-https-help-descript-com-hc-en-us-articles-10255582172173-keyboard-shor|Command…]]
 - 2023-12-05 · Safety and Privacy: [[Changes/Descript/2023-12-05-ai-speaker-authorization-has-been-simplified-so-you-can-upload-a-consent-stateme|AI Speaker authorization has been simplified, so you can Upload a consent statement…]]
@@ -1155,7 +1155,7 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2023-10-17 · Voice and Audio: [[Changes/Descript/2023-10-17-speaker-label-dropdown-revamp|Speaker label dropdown revamp]]
 - 2023-10-17 · Voice and Audio: [[Changes/Descript/2023-10-17-overdub-generation-improvements|Overdub generation improvements]]
 - 2023-10-17 · Voice and Audio: [[Changes/Descript/2023-10-17-instant-speaker-creation|Instant speaker creation]]
-- 2023-10-17 · Reliability and Performance: [[Changes/Descript/2023-10-17-a-major-advancement-in-speed-quality-of-ai-speech|A major advancement in speed & quality of AI speech]]
+- 2023-10-17 · Voice and Audio: [[Changes/Descript/2023-10-17-a-major-advancement-in-speed-quality-of-ai-speech|A major advancement in speed & quality of AI speech]]
 - 2023-10-16 · Interface Experience: [[Changes/Descript/2023-10-16-new-keyboard-shortcut-forward-back-keyboard-shortcuts-for-navigating-between-com|New Keyboard Shortcut]]
 - 2023-10-16 · Other changes: [[Changes/Descript/2023-10-16-2-other-changes-in-release-version-75|2 other changes in Release Version 75]]
 - 2023-10-16 · Safety and Privacy: [[Changes/Descript/2023-10-16-set-default-privacy-for-published-pages-https-help-descript-com-hc-en-us-article|Set Default Privacy for Published…]]
@@ -1165,7 +1165,7 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2023-09-28 · Voice and Audio: [[Changes/Descript/2023-09-28-repair-audio-drift-added-a-new-file-repair-tool-https-help-descript-com-hc-en-us| Repair audio drift: Added a new file repair…]]
 - 2023-09-28 · Voice and Audio: [[Changes/Descript/2023-09-28-this-tool-can-be-used-to-address-problems-with-audio-drift-in-an-audio-or-video|This tool can be used to address problems with audio drift in an audio or video file…]]
 - 2023-09-18 · Multimodal Input: [[Changes/Descript/2023-09-18-4k-video-recording-in-squadcast-beta|4K video recording in SquadCast (beta)]]
-- 2023-09-18 · Mobile and Desktop: [[Changes/Descript/2023-09-18-new-add-layer-panel|New add layer panel]]
+- 2023-09-18 · Files and Data: [[Changes/Descript/2023-09-18-new-add-layer-panel|New add layer panel]]
 - 2023-09-18 · Editor Experience: [[Changes/Descript/2023-09-18-other-tweaks-fixes|Other tweaks & fixes]]
 - 2023-09-18 · Multimodal Input: [[Changes/Descript/2023-09-18-word-gap-improvements|Word gap improvements]]
 - 2023-09-18 · Multimodal Input: [[Changes/Descript/2023-09-18-add-layers-to-a-selection-with-the-new-button|Add layers to a selection with the new “+” button]]
@@ -1214,7 +1214,7 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2023-04-17 · Voice and Audio: [[Changes/Descript/2023-04-17-adding-video-to-audio-only-compositions-when-adding-video-files-to-an-audio-only|Adding video to audio-only compositions]]
 - 2023-04-17 · Voice and Audio: [[Changes/Descript/2023-04-17-working-with-ranges-clips-you-can-now-adjust-duration-and-audio-for-any-range-or|Working with ranges & clips]]
 - 2023-04-17 · Interface Experience: [[Changes/Descript/2023-04-17-duplicate-to-now-copies-over-the-layout-and-all-overlapping-layers-from-the-orig|Duplicate to…: Now copies over the layout and all overlapping layers…]]
-- 2023-04-17 · Editor Experience: [[Changes/Descript/2023-04-17-drawer-resizing-the-media-library-and-composition-drawers-are-now-freely-resizab|Drawer resizing: The Media Library and Composition Drawers are now freely…]]
+- 2023-04-17 · Other changes: [[Changes/Descript/2023-04-17-drawer-resizing-the-media-library-and-composition-drawers-are-now-freely-resizab|Drawer resizing: The Media Library and Composition Drawers are now freely…]]
 - 2023-04-17 · Apps and Integrations: [[Changes/Descript/2023-04-17-edit-in-descript-projects-created-via-edit-in-descript-integrations-https-help-d|Edit in Descript]]
 - 2023-04-03 · Voice and Audio: [[Changes/Descript/2023-04-03-vu-meter-now-turns-yellow-or-red-as-your-audio-approaches-or-begins-to-clip|VU meter: Now turns yellow or red as your audio approaches or begins to clip]]
 - 2023-04-03 · Interface Experience: [[Changes/Descript/2023-04-03-search-highlights-you-can-now-search-for-highlights-even-without-entering-a-sear|Search highlights: You can now search for highlights even without entering…]]
@@ -1247,7 +1247,7 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2023-01-23 · Voice and Audio: [[Changes/Descript/2023-01-23-added-the-ability-to-record-computer-audio-on-windows|Added the ability to record computer audio on Windows]]
 - 2023-01-23 · Voice and Audio: [[Changes/Descript/2023-01-23-improved-the-audio-recorder-stability-in-descript|Improved the audio recorder stability in Descript]]
 - 2023-01-23 · Reliability and Performance: [[Changes/Descript/2023-01-23-unmodified-quick-recordings-published-to-a-web-link-are-now-processed-and-ready|Unmodified quick recordings published to a web link are now processed and ready…]]
-- 2023-01-23 · Voice and Audio: [[Changes/Descript/2023-01-23-moved-how-you-enable-audio-only-multitrack-recording-the-recorder-previously-had|Moved how you enable audio-only multitrack recording]]
+- 2023-01-23 · Interface Experience: [[Changes/Descript/2023-01-23-moved-how-you-enable-audio-only-multitrack-recording-the-recorder-previously-had|Moved how you enable audio-only multitrack recording]]
 - 2023-01-23 · Interface Experience: [[Changes/Descript/2023-01-23-made-it-easier-to-apply-changes-from-one-scene-to-all-scenes-that-a-layer-spans|Made it easier to apply changes from one scene to all scenes that a layer spans]]
 
 **2022** · 29 cards
@@ -1261,7 +1261,7 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2022-11-15 · Editor Experience: [[Changes/Descript/2022-11-15-multitrack-screen-recording-https-help-descript-com-hc-en-us-articles-1016588157|Multitrack screen…]]
 - 2022-11-15 · Multimodal Input: [[Changes/Descript/2022-11-15-green-screen-https-help-descript-com-hc-en-us-articles-10327693275405-green-scre|Green…]]
 - 2022-11-15 · Video Generation: [[Changes/Descript/2022-11-15-the-all-new-version-of-descript|The all-new version of Descript]]
-- 2022-11-15 · Music Generation: [[Changes/Descript/2022-11-15-premium-stock-media-https-help-descript-com-hc-en-us-articles-10165831753997-sto|Premium stock…]]
+- 2022-11-15 · Files and Data: [[Changes/Descript/2022-11-15-premium-stock-media-https-help-descript-com-hc-en-us-articles-10165831753997-sto|Premium stock…]]
 - 2022-11-15 · Presentation Creation: [[Changes/Descript/2022-11-15-new-properties-panel-https-help-descript-com-hc-en-us-articles-10327905838349-pr|New properties…]]
 - 2022-11-12 · Reliability and Performance: [[Changes/Descript/2022-11-12-note-windows-7-reached-end-of-life-status-eol-unsupported-by-microsoft-on-januar|Note: Windows 7 reached "end of life" status (EOL / unsupported) by Microsoft…]]
 - 2022-06-02 · Editor Experience: [[Changes/Descript/2022-06-02-removal-of-pages-tab-with-this-update-we-ve-removed-the-pages-tab-in-the-drive-v|Removal of Pages tab: With this update we've removed the "Pages" tab in the Drive View]]
@@ -1288,11 +1288,11 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2021-12-21 · Mobile and Desktop: [[Changes/Descript/2021-12-21-video-recordings-now-upload-while-recording-on-macos|Video recordings now upload while recording on macOS]]
 - 2021-12-21 · Mobile and Desktop: [[Changes/Descript/2021-12-21-webcam-recording-now-supported-on-windows-early-access-feature|Webcam recording now supported on Windows (early access feature)]]
 - 2021-12-07 · Other changes: [[Changes/Descript/2021-12-07-2-other-changes-in-version-28-release|2 other changes in Version 28 Release]]
-- 2021-12-07 · Voice and Audio: [[Changes/Descript/2021-12-07-create-your-own-santa-audiogram-with-his-voice|Create your own Santa Audiogram with his voice]]
+- 2021-12-07 · Other changes: [[Changes/Descript/2021-12-07-create-your-own-santa-audiogram-with-his-voice|Create your own Santa Audiogram with his voice]]
 - 2021-12-07 · Multimodal Input: [[Changes/Descript/2021-12-07-users-experiencing-unexpected-performance-issues-high-cpu-usage-or-spinning-fans|Users experiencing unexpected performance issues, high CPU usage, or spinning fans…]]
 - 2021-11-16 · Other changes: [[Changes/Descript/2021-11-16-we-fixed-some-bugs-around-duplicating-projects-and-any-example-projects-you-grab|We fixed some bugs around duplicating projects, and any example projects you grab…]]
 - 2021-11-16 · Enterprise and Administration: [[Changes/Descript/2021-11-16-custom-branding|Custom branding]]
-- 2021-11-16 · Mobile and Desktop: [[Changes/Descript/2021-11-16-pause-screen-recordings-on-macos|Pause screen recordings on macOS]]
+- 2021-11-16 · Multimodal Input: [[Changes/Descript/2021-11-16-pause-screen-recordings-on-macos|Pause screen recordings on macOS]]
 - 2021-11-16 · Other changes: [[Changes/Descript/2021-11-16-you-can-now-toggle-whether-your-published-pages-show-the-author-from-the-publish|Toggle whether your published pages show the author from the publish settings on the page]]
 - 2021-11-02 · Collaboration: [[Changes/Descript/2021-11-02-progress-bar-clips|Progress bar clips]]
 - 2021-11-02 · Other changes: [[Changes/Descript/2021-11-02-2-other-changes-in-version-26-release|2 other changes in Version 26 Release]]
@@ -1423,7 +1423,7 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2020-04-14 · Interface Experience: [[Changes/Descript/2020-04-14-ignore-cmd-delete|Keyboard Shortcut Updates]]
 - 2020-04-14 · Voice and Audio: [[Changes/Descript/2020-04-14-convert-overdub-to-normal-audio|Convert Overdub to normal audio]]
 - 2020-04-14 · Interface Experience: [[Changes/Descript/2020-04-14-we-added-a-new-comments-sidebar-that-lets-you-view-your-archived-comments|We added a new Comments sidebar that lets you view your archived comments]]
-- 2020-04-14 · Voice and Audio: [[Changes/Descript/2020-04-14-more-info-http-help-descript-com-en-articles-3337734-recording-audio-with-descri|More info: (source link)]]
+- 2020-04-14 · Other changes: [[Changes/Descript/2020-04-14-more-info-http-help-descript-com-en-articles-3337734-recording-audio-with-descri|More info: (source link)]]
 - 2020-04-14 · Editor Experience: [[Changes/Descript/2020-04-14-we-automatically-and-invisibly-add-5ms-fades-crossfades-between-clips-the-only-t|We automatically (and invisibly) add 5ms fades/crossfades between clips]]
 - 2020-04-14 · Interface Experience: [[Changes/Descript/2020-04-14-while-correcting-text-the-caret-and-text-selection-color-is-green-making-it-more|While Correcting Text, the caret and text selection color is green, making it more…]]
 - 2020-04-14 · Interface Experience: [[Changes/Descript/2020-04-14-better-keyboard-shortcut-for-insertion|Better keyboard shortcut for insertion]]
@@ -1433,7 +1433,7 @@ Acquisition details, how cards are made and known gaps: [[About]].
 
 **2019** · 32 cards
 
-- 2019-12-18 · Music Generation: [[Changes/Descript/2019-12-18-makes-it-easier-to-work-with-music-at-the-top-of-a-composition|Drag pinned tracks into negative time -]]
+- 2019-12-18 · Editor Experience: [[Changes/Descript/2019-12-18-makes-it-easier-to-work-with-music-at-the-top-of-a-composition|Drag pinned tracks into negative time -]]
 - 2019-12-18 · Reliability and Performance: [[Changes/Descript/2019-12-18-drive-search-is-faster|Drive search is faster]]
 - 2019-12-18 · Voice and Audio: [[Changes/Descript/2019-12-18-now-you-can-add-add-track-level-effects-in-descript-use-our-compressor-to-smooth|Now you can add add track-level effects in Descript]]
 - 2019-11-10 · Voice and Audio: [[Changes/Descript/2019-11-10-we-overhauled-our-audio-playback-engine-you-ll-notice-that-playback-is-much-snap|Performance improvements on complex audio Projects]]

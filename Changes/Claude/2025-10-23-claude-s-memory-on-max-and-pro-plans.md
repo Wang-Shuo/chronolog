@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 14cb8840898ec70e2302c5fd375335d32ac3eed8e39a4705b1fd949525950a65
+machine_hash: 2d00349762a207d8d4424df3d463003c421872272a16cb63b4f116249a9808e5
 product: claude
 product_name: Claude
 record:
@@ -44,12 +44,12 @@ record:
   title: Claude’s memory on Max and Pro plans
   type: change
 related_changes:
+- '[[Changes/ChatGPT/2025-10-08-longer-memory-for-more-personalized-responses-8c6877|Longer
+  memory for more personalized responses]]'
 - '[[Changes/ChatGPT/2025-10-14-longer-memory-for-more-personalized-responses-775c35|Longer
   memory for more personalized responses]]'
 - '[[Changes/ChatGPT/2025-10-15-chatgpt-now-manages-saved-memories-automatically-by-keeping-the-most-relevant-de-997f64|ChatGPT
   can now automatically manage saved memories so it’s even better…]]'
-- '[[Changes/Gemini CLI/2025-10-22-part-4-6-feat-telemetry-add-memory-monitor-with-activity-aware-recording-and-tes|Part
-  4/6 feat(telemetry): add memory monitor with activity-aware recording and tests]]'
 source_release: '[[Releases/Claude/claude-2025-10-23-2025-10-23-3e038ca3|claude-2025-10-23-2025-10-23-3e038ca3]]'
 source_type: claude_changelog
 theme: memory
@@ -61,6 +61,8 @@ type: change
 # Claude’s memory on Max and Pro plans
 
 **Claude** · 2025-10-23 · [[Themes/memory|Memory and Personalization]] · Launch · [Official source](https://support.claude.com/en/articles/12138966-release-notes#h_7cb25ceb17) · from [[Releases/Claude/claude-2025-10-23-2025-10-23-3e038ca3|Claude updates — 2025-10-23]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -76,14 +78,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Memory and Personalization
 
-- Earlier: 2025-10-22 · Gemini CLI · [[Changes/Gemini CLI/2025-10-22-part-4-6-feat-telemetry-add-memory-monitor-with-activity-aware-recording-and-tes|Part 4/6 feat(telemetry): add memory monitor with activity-aware recording and tests]]
+- Earlier: 2025-10-15 · ChatGPT · [[Changes/ChatGPT/2025-10-15-chatgpt-now-manages-saved-memories-automatically-by-keeping-the-most-relevant-de-997f64|ChatGPT can now automatically manage saved memories so it’s even better…]]
 - Later: 2025-10-24 · Superwhisper · [[Changes/Superwhisper/2025-10-24-record-from-system-audio-now-uses-less-data-memory|Record from system audio now uses less data & memory]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-20 · ChatGPT · [[Changes/ChatGPT/2023-07-20-we-re-starting-to-roll-out-custom-instructions-giving-you-more-control-over-chat-37833c|Custom instructions are rolling out in beta]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-20 · ChatGPT · [[Changes/ChatGPT/2023-07-20-we-re-starting-to-roll-out-custom-instructions-giving-you-more-control-over-chat-37833c|Custom instructions are rolling out in beta]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

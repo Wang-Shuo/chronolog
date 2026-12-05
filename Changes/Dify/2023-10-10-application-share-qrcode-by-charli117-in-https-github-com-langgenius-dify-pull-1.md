@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 2417a9ae01a9224a5cdcf52b51a03abe6108c2cbe29c35e9d416defaf9ed2f73
+machine_hash: e7d242987653079273e153816553e07825fbdec7d303510db4764e0b66ad1835
 product: dify
 product_name: Dify
 record:
@@ -58,6 +58,8 @@ type: change
 # Application share qrcode
 
 **Dify** · 2023-10-10 · [[Themes/collaboration|Collaboration]] · [Official source](https://github.com/langgenius/dify/releases/tag/0.3.25) · from [[Releases/Dify/dify-2023-10-10-0-3-25-github-124361579-f33ff236|v0.3.25]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -84,7 +86,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
+- Earliest classified record in the tracked set (unreviewed): 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

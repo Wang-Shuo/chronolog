@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 3c7fd001bfd9ae0e2b26b8602d49505db9a1d1f04a49fca6d8a740e2c81f6bac
+machine_hash: b2290d4e04986629a9d7240280b8af59b0345ac7fdd70bdb991730d541e2fb5e
 product: claude-code
 product_name: Claude Code
 record:
@@ -48,10 +48,9 @@ record:
   title: 3 Reliability and Performance changes in v2.1.208
   type: change
 related_changes:
+- '[[Changes/ElevenLabs/2026-07-13-packages|Packages]]'
 - '[[Changes/Google Antigravity/2026-07-13-streamlined-startup-performance-by-optimizing-file-watching-and-the-application|Streamlined
   startup performance by optimizing file watching and the application…]]'
-- '[[Changes/Google Antigravity/2026-07-13-queued-messages-plain-text-files-support-and-stability-improvements|Queued
-  messages, plain text files support, and stability improvements]]'
 - '[[Changes/OpenClaw/2026-07-13-38-reliability-and-performance-changes-in-v2026-7-1|38
   Reliability and Performance changes in v2026.7.1]]'
 source_release: '[[Releases/Claude Code/claude-code-2026-07-14-v2-1-208-github-353442054-2756b984|claude-code-2026-07-14-v2-1-208-github-353442054-2756b984]]'
@@ -65,6 +64,8 @@ type: change
 # 3 Reliability and Performance changes in v2.1.208
 
 **Claude Code** · 2026-07-14 · [[Themes/reliability-performance|Reliability and Performance]] · Digest · [Official source](https://github.com/anthropics/claude-code/releases/tag/v2.1.208) · from [[Releases/Claude Code/claude-code-2026-07-14-v2-1-208-github-353442054-2756b984|v2.1.208]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -102,7 +103,7 @@ Source: https://github.com/anthropics/claude-code/releases/tag/v2.1.208
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

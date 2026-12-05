@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 550baf5fd4ead3da48e24dbe3611a25472c480151da1d52435db2ad4ed0c9fed
+machine_hash: dfb409e263508eb2a99ef43e3efb8fdd53bb665987bdb17373b0126aad5b863c
 product: ollama
 product_name: Ollama
 record:
@@ -46,8 +46,8 @@ record:
   title: Caches resolved model metadata between requests, cutting time-to-first-token…
   type: change
 related_changes:
-- '[[Changes/Lovable/2026-08-18-gemini-3-7-flash-is-now-the-default-model-for-your-app-s-ai-features|Gemini
-  3.7 Flash is now the default model for your app''s AI features]]'
+- '[[Changes/Z.ai API/2026-08-18-stronger-coding-capabilities-glm-5-3-delivers-a-significant-improvement-in-codin|Stronger
+  Coding Capabilities]]'
 - '[[Changes/Claude Code/2026-08-19-added-anthropic-default-model-environment-variable-sets-the-model-new-sessions-s|Added
   ANTHROPIC_DEFAULT_MODEL environment variable]]'
 - '[[Changes/Devin/2026-08-19-model-degradation-notifications|Model Degradation Notifications]]'
@@ -62,6 +62,8 @@ type: change
 # Caches resolved model metadata between requests, cutting time-to-first-token…
 
 **Ollama** · 2026-08-19 · [[Themes/model-support|Model Support]] · [Official source](https://github.com/ollama/ollama/releases/tag/v0.32.15) · from [[Releases/Ollama/ollama-2026-08-19-v0-32-15-github-373215105-3ab1cb25|v0.32.15]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,7 +89,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

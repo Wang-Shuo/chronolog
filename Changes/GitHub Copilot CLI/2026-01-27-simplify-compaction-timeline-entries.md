@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: b39146f7aa890ea763212d4401afe3d8b5f824590c767379629df71fd765a037
+machine_hash: 0ca539f7b1b6cfb49676e22c2633a5c80cef1977e90b5bd9cb3b0e6f241d727e
 product: github-copilot-cli
 product_name: GitHub Copilot CLI
 record:
@@ -42,10 +42,10 @@ record:
   title: Simplify compaction timeline entries
   type: change
 related_changes:
+- '[[Changes/GitHub Copilot CLI/2026-01-23-show-conversation-compaction-status-as-timeline-messages-instead-of-header-indic|Show
+  conversation compaction status as timeline messages instead of header indicator]]'
 - '[[Changes/GitHub Copilot CLI/2026-01-24-3-context-window-changes-in-v0-0-394|3
   Context Window changes in v0.0.394]]'
-- '[[Changes/OpenCode/2026-01-25-3-context-window-changes-in-v1-1-35|3 Context Window
-  changes in v1.1.35]]'
 - '[[Changes/Cline/2026-01-27-strip-notebook-cell-outputs-when-extracting-text-content-from-jupyter-notebooks|Strip
   notebook cell outputs when extracting text content from Jupyter notebooks…]]'
 source_release: '[[Releases/GitHub Copilot CLI/github-copilot-cli-2026-01-27-v0-0-396-github-280451648-9f8ebbe0|github-copilot-cli-2026-01-27-v0-0-396-github-280451648-9f8ebbe0]]'
@@ -59,6 +59,8 @@ type: change
 # Simplify compaction timeline entries
 
 **GitHub Copilot CLI** · 2026-01-27 · [[Themes/context-window|Context Window]] · [Official source](https://github.com/github/copilot-cli/releases/tag/v0.0.396) · from [[Releases/GitHub Copilot CLI/github-copilot-cli-2026-01-27-v0-0-396-github-280451648-9f8ebbe0|0.0.396]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -89,7 +91,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

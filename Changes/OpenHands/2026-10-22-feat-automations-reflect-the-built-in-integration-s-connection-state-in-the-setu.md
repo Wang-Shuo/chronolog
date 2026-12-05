@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: de8a484df94e4f87e175263663a692f5f5996449c1e5b667c4795d878502cae6
+machine_hash: f2cf24b0e49a7a5b83066302c08ec72fdcafd58b8aad18379b0f2323295ea603
 product: openhands
 product_name: OpenHands
 record:
@@ -73,6 +73,8 @@ type: change
 # feat(automations): reflect the built-in integration's connection state in the setup…
 
 **OpenHands** · 2026-10-22 · [[Themes/automation-scheduling|Automation and Scheduling]] · [Official source](https://github.com/OpenHands/OpenHands/releases/tag/v1.30.0) · from [[Releases/OpenHands/openhands-2026-10-22-v1-30-0-github-420204793-c18c6270|v1.30.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -99,7 +101,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-change-gain-with-volume-automation|Change gain, with volume automation]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-change-gain-with-volume-automation|Change gain, with volume automation]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

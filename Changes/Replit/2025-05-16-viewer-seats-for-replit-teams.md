@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 1cff5c232fbf07701b2204dab5223af35c7e3c2297abd9bfdedeb477e0d33d8a
+machine_hash: ace032fd5afbe6a0a8744a9665f157d7074ef4fb189b3b4e0afb2204a9f3b64c
 product: replit
 product_name: Replit
 record:
@@ -45,6 +45,12 @@ record:
   source_release: replit-2025-05-16-2025-05-16-6ddbb27c
   source_type: replit_changelog
   theme: collaboration
+  theme_review:
+    rationale: Viewer seats provide read-only collaboration rights.
+    reviewed_on: '2026-11-10'
+    reviewer: Codex · archived-evidence semantic review
+    source_sha256: 258025d306ad615c79cac24482b32bf23ae1c4863d8774654d9c29d9d1bb7448
+    theme: collaboration
   title: Viewer seats for Replit Teams
   type: change
 related_changes:
@@ -65,6 +71,8 @@ type: change
 # Viewer seats for Replit Teams
 
 **Replit** · 2025-05-16 · [[Themes/collaboration|Collaboration]] · Launch · [Official source](https://docs.replit.com/updates/2025/05/16/changelog) · from [[Releases/Replit/replit-2025-05-16-2025-05-16-6ddbb27c|Replit updates — 2025-05-16]]
+
+Theme classification reviewed: 2026-11-10 · Codex · archived-evidence semantic review. This is not a capability launch-date review.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -84,7 +92,7 @@ type: change
 - [[Changes/Replit/2025-05-16-teams-and-enterprise|Teams and Enterprise]] · Enterprise and Administration
 - [[Changes/Replit/2025-05-16-replit-time-travel|Replit time travel]] · Context Window
 - [[Changes/Replit/2025-05-16-ask-agent-to-add-a-database|Ask Agent to add a database]] · Agent Mode
-- [[Changes/Replit/2025-05-16-scim-for-enterprise-customers|SCIM for Enterprise customers]] · Enterprise and Administration
+- [[Changes/Replit/2025-05-16-scim-for-enterprise-customers|SCIM for Enterprise customers]] · Apps and Integrations
 - [[Changes/Replit/2025-05-16-full-screen-email-verification|Full-screen email verification]] · Interface Experience
 - [[Changes/Replit/2025-05-16-this-week-s-release-is-all-about-safety-and-security-replit-has-added-a-new-secu|This week's release is all about safety and security]] · Safety and Privacy
 <!-- chronolog:end -->
@@ -99,7 +107,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
+- Earliest classified record in the tracked set (unreviewed): 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: a59210f90fab70d5c0895a0a921ef5ee1bc0dbfd8bc1dbb53ec325eca45afb4e
+machine_hash: 8bc6818d598f7d6fa1f038519f762d57c584625443085b826d367d566d281c7c
 product: codex-cli
 product_name: Codex CLI
 record:
@@ -63,7 +63,8 @@ record:
   title: 11 Agent Mode changes in rust-v0.140.0
   type: change
 related_changes:
-- '[[Changes/Replit/2026-06-12-agent|Agent]]'
+- '[[Changes/Replit/2026-06-12-customize-agent-with-workspace-instructions-and-skills|Customize
+  Agent with workspace instructions and skills]]'
 - '[[Changes/GitHub Copilot CLI/2026-06-13-4-agent-mode-changes-in-v1-0-62|4 Agent
   Mode changes in v1.0.62]]'
 - '[[Changes/Claude Code/2026-06-15-2-agent-mode-changes-in-v2-1-178|2 Agent Mode
@@ -79,6 +80,8 @@ type: change
 # 11 Agent Mode changes in rust-v0.140.0
 
 **Codex CLI** · 2026-06-15 · [[Themes/agent-mode|Agent Mode]] · Digest · [Official source](https://github.com/openai/codex/releases/tag/rust-v0.140.0) · from [[Releases/Codex CLI/codex-cli-2026-06-15-rust-v0-140-0-github-339797498-eb64f8cb|0.140.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -142,7 +145,7 @@ Source: https://github.com/openai/codex/releases/tag/rust-v0.140.0
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

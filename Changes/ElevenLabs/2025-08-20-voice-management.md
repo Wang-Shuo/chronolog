@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 2cc1f54cbb3903db6917c1cb5cefe3c9fb74fea131604319572cf4136d29f195
+machine_hash: c8cf5481bcf8a1493500a13d60d5c981b470ce453b6b77fe5b6cae74ec9a7828
 product: elevenlabs
 product_name: ElevenLabs
 record:
@@ -71,6 +71,8 @@ type: change
 # Voice Management
 
 **ElevenLabs** · 2025-08-20 · [[Themes/voice|Voice and Audio]] · Launch · [Official source](https://elevenlabs.io/docs/changelog/2025/8/20) · from [[Releases/ElevenLabs/elevenlabs-2025-08-20-2025-08-20-8e826e02|ElevenLabs updates — 2025-08-20]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -104,7 +106,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

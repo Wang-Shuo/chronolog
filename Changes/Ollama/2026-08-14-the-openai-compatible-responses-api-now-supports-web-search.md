@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: a6db0499ade2a1947a63bc08a6534c4a80990297e52f6115d3ab6c0e585d77f0
+machine_hash: af66ecd5bac32551df066c55adc95ab5812a4f9471fc4acca60ae739d4418f7d
 product: ollama
 product_name: Ollama
 record:
@@ -41,8 +41,8 @@ record:
   title: The OpenAI-compatible Responses API now supports web search
   type: change
 related_changes:
-- '[[Changes/GitHub Copilot CLI/2026-08-10-improve-teleported-subagent-tasks-navigation-with-nested-tree-browsing-current-a|Improve
-  teleported subagent /tasks navigation with nested tree browsing, current/all…]]'
+- '[[Changes/Microsoft 365 Copilot/2026-08-11-sharepoint-authoritative-sites-windows-web-microsoft-365-sharepoint|SharePoint:
+  Authoritative Sites Windows, Web (Microsoft 365 SharePoint)]]'
 - '[[Changes/AnythingLLM/2026-08-13-feat-agents-add-you-com-as-web-search-provider-by-souravrajvi0-in-https-github-c|feat(agents):
   add You.com as web search provider]]'
 - '[[Changes/ChatGPT/2026-08-13-if-you-have-the-google-drive-plugin-connected-you-can-now-see-and-browse-your-go-97f18f|If
@@ -58,6 +58,8 @@ type: change
 # The OpenAI-compatible Responses API now supports web search
 
 **Ollama** · 2026-08-14 · [[Themes/search-browsing|Search and Browsing]] · [Official source](https://github.com/ollama/ollama/releases/tag/v0.32.11) · from [[Releases/Ollama/ollama-2026-08-14-v0-32-11-github-370267645-42ac6b6c|v0.32.11]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -83,7 +85,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-05-28 · Descript · [[Changes/Descript/2020-05-28-added-ability-to-batch-delete-ignore-search-results|Added ability to batch delete/ignore search results]]
+- Earliest classified record in the tracked set (unreviewed): 2020-05-28 · Descript · [[Changes/Descript/2020-05-28-added-ability-to-batch-delete-ignore-search-results|Added ability to batch delete/ignore search results]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

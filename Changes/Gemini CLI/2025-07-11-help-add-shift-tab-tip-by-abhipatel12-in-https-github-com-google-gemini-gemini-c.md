@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 7b702b730f6d5694b6b5c1a27401021435624069c9608e1bfd9cd6e31130c9f0
+machine_hash: cef27141e11dd20973d143600fbac5bce2b88a7b2899e4f685540115dfc8d4d1
 product: gemini-cli
 product_name: Gemini CLI
 record:
@@ -57,6 +57,8 @@ type: change
 # help: add shift+tab tip
 
 **Gemini CLI** · 2025-07-11 · [[Themes/editor-experience|Editor Experience]] · [Official source](https://github.com/google-gemini/gemini-cli/releases/tag/v0.1.10) · from [[Releases/Gemini CLI/gemini-cli-2025-07-11-v0-1-10-github-231320517-434b29eb|Release v0.1.10]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -88,7 +90,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

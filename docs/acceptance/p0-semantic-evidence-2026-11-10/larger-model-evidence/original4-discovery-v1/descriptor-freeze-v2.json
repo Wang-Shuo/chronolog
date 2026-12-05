@@ -1,0 +1,4 @@
+{
+  "descriptor_script_sha256": "2f758b9d5eafd78125128e0340d1f539b25ac99907b94f1c8b783ceca5e6b2a0",
+  "change": "Index text tensors separately from unused vision tensors, matching native mlx-lm text sanitization. Verify all stored bytes and preserve source files; no quality inference from partial download."
+}

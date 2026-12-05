@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 2a8788c120ac4f428184241d56b703c793a9e9075a571fc5fcbbfc652ab06a70
+machine_hash: 46beebda6a6c616999df0c30c4a0aba2a752b12e1cea19e852f770ee4c1aa424
 product: descript
 product_name: Descript
 record:
@@ -71,6 +71,8 @@ type: change
 # Full suite of audio effects
 
 **Descript** · 2021-10-07 · [[Themes/voice|Voice and Audio]] · Launch · [Official source](https://feedback.descript.com/changelog/version-24-release) · from [[Releases/Descript/descript-2021-10-07-6390c9cd4a4a0d64fa56472c-f35f9385|Version 24 Release]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -103,7 +105,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

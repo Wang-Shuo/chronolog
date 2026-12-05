@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: a73644ecee37617bc5fbcf9e60b7183919d173354afa089b04e30519367227b9
+machine_hash: 870ec714d6ae1b4f652a3ae0a621968929880625802cb8fc344873146544e99b
 product: chatgpt
 product_name: ChatGPT
 record:
@@ -66,6 +66,8 @@ type: change
 # Canvas sharing
 
 **ChatGPT** · 2025-02-06 · [[Themes/file-data|Files and Data]] · [Official source](https://help.openai.com/en/articles/6825453-chatgpt-release-notes#canvas-sharing) · from [[Releases/ChatGPT/chatgpt-2025-02-06-canvas-sharing-5abe3818|Canvas sharing]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -90,7 +92,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-in-document-export-there-s-a-field-where-the-user-can-add-the-number-of-seconds|Timecode offset]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-in-document-export-there-s-a-field-where-the-user-can-add-the-number-of-seconds|Timecode offset]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

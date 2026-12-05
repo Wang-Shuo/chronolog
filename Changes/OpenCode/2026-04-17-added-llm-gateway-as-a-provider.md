@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 1295c78e9f69cb0862bb76de9f4b23df7a8396391ad9d07bd885ad0eaa9a0ef1
+machine_hash: 031d74c50fa1c930a56bce1c8a72cdfea147eae4e1925583b838836b5c42c23d
 product: opencode
 product_name: OpenCode
 record:
@@ -61,6 +61,8 @@ type: change
 # Added LLM Gateway as a provider
 
 **OpenCode** · 2026-04-17 · [[Themes/model-support|Model Support]] · Launch · [Official source](https://opencode.ai/changelog/v1.4.9) · from [[Releases/OpenCode/opencode-2026-04-17-v1-4-9-48265699|v1.4.9]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -88,7 +90,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

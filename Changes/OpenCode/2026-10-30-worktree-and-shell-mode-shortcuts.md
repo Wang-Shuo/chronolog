@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: eca58adb23fa161d86fca7722843a36a84cc130aa06da44de1e54d525acf0f31
+machine_hash: 17eaeb3616899e59af4a0cc1b0a7f2f4a835b4a9770e4ac5b3c59fe296fb3988
 product: opencode
 product_name: OpenCode
 record:
@@ -61,6 +61,8 @@ type: change
 # Worktree and Shell Mode Shortcuts
 
 **OpenCode** · 2026-10-30 · [[Themes/developer-workflow|Developer Workflow]] · Launch · [Official source](https://opencode.ai/changelog/v2.2.5) · from [[Releases/OpenCode/opencode-2026-10-30-v2-2-5-7ac090eb|v2.2.5]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -92,7 +94,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
+- Earliest classified record in the tracked set (unreviewed): 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

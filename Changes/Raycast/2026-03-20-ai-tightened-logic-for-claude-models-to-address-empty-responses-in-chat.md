@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 433231d5849e3acb25dead2262d03a158a8bce8a68cfbe466e15c613fc637dad
+machine_hash: 088511fc3158615b1fceaaafb190a8f8184e9a5683103f5554c151b3b650f695
 product: raycast
 product_name: Raycast
 record:
@@ -58,6 +58,8 @@ type: change
 # AI: Tightened logic for Claude models to address empty responses in chat
 
 **Raycast** · 2026-03-20 · [[Themes/model-support|Model Support]] · [Official source](https://www.raycast.com/changelog/ios/1-2-9) · from [[Releases/Raycast/raycast-2026-03-20-ios-1-2-9-922b6f5d|Raycast ios 1.2.9]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -83,7 +85,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

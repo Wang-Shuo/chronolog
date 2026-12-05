@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 388294b0630011acbaec30c4c8e52adf8698bbbacd35656bf0b036a65f3a5078
+machine_hash: fe4718d0def4e5fefa665a60ac643e5aa14b5f5bdc5a2c4e00fe299e07ba409c
 product: cline
 product_name: Cline
 record:
@@ -42,12 +42,12 @@ record:
   title: 2 Model Support changes in v3.48.0
   type: change
 related_changes:
+- '[[Changes/Cursor/2026-01-08-use-the-new-agent-models-command-list-models-flag-or-models-slash-command-to-lis|Model
+  list and selection]]'
 - '[[Changes/GitHub Copilot CLI/2026-01-08-large-tool-outputs-are-written-to-disk-and-models-are-encouraged-to-use-efficien|Large
   tool outputs are written to disk and models are encouraged to use efficient…]]'
 - '[[Changes/OpenCode/2026-01-08-2-model-support-changes-in-v1-1-7|2 Model Support
   changes in v1.1.7]]'
-- '[[Changes/Claude Code/2026-01-09-merged-slash-commands-and-skills-simplifying-the-mental-model-with-no-change-in|Merged
-  slash commands and skills, simplifying the mental model with no change in behavior]]'
 source_release: '[[Releases/Cline/cline-2026-01-09-v3-48-0-github-275594973-5b3ea2b9|cline-2026-01-09-v3-48-0-github-275594973-5b3ea2b9]]'
 source_type: github_releases
 theme: model-support
@@ -59,6 +59,8 @@ type: change
 # 2 Model Support changes in v3.48.0
 
 **Cline** · 2026-01-09 · [[Themes/model-support|Model Support]] · Digest · [Official source](https://github.com/cline/cline/releases/tag/v3.48.0) · from [[Releases/Cline/cline-2026-01-09-v3-48-0-github-275594973-5b3ea2b9|v3.48.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -82,14 +84,14 @@ Source: https://github.com/cline/cline/releases/tag/v3.48.0
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Model Support
 
-- Earlier: 2026-01-09 · Claude Code · [[Changes/Claude Code/2026-01-09-merged-slash-commands-and-skills-simplifying-the-mental-model-with-no-change-in|Merged slash commands and skills, simplifying the mental model with no change in behavior]]
+- Earlier: 2026-01-08 · OpenCode · [[Changes/OpenCode/2026-01-08-2-model-support-changes-in-v1-1-7|2 Model Support changes in v1.1.7]]
 - Later: 2026-01-09 · Codex CLI · [[Changes/Codex CLI/2026-01-09-4-model-support-changes-in-rust-v0-80-0|4 Model Support changes in rust-v0.80.0]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

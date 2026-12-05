@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: b19166a7e1cd958b3ade5ea34bf28d4a56d1ae981ff8be588fda6700d0d0e9bf
+machine_hash: a92cf5030a3ff92eda353c0b2ef9f6320150c716272437d619b1e8cd611c5f90
 product: dify
 product_name: Dify
 record:
@@ -60,8 +60,7 @@ record:
   title: 8 Editor Experience changes in 1.13.1
   type: change
 related_changes:
-- '[[Changes/Descript/2026-03-17-improved-contrast-in-dark-mode|Improved contrast
-  in Dark mode]]'
+- '[[Changes/Descript/2026-03-17-editor|Editor]]'
 - '[[Changes/Descript/2026-03-17-underlord-links-now-take-you-to-the-right-spot-in-your-project|Underlord
   links now take you to the right spot in your project]]'
 - '[[Changes/Descript/2026-03-17-create-a-scene|Create a scene]]'
@@ -76,6 +75,8 @@ type: change
 # 8 Editor Experience changes in 1.13.1
 
 **Dify** · 2026-03-17 · [[Themes/editor-experience|Editor Experience]] · Digest · [Official source](https://github.com/langgenius/dify/releases/tag/1.13.1) · from [[Releases/Dify/dify-2026-03-17-1-13-1-github-297876307-84187197|v1.13.1]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -131,7 +132,7 @@ Source: https://github.com/langgenius/dify/releases/tag/1.13.1
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: change
-machine_hash: b3974219de48b24fe9780481e7af03e48f500cc92a1770f7d46c8c56f529993b
+machine_hash: 330332af43d1829d77207cb93a5329fa7ac86c1b36808cb04534e2d7efc8ddac
 product: kimi-code
 product_name: Kimi Code
 record:
@@ -58,10 +58,10 @@ record:
     about…
   type: change
 related_changes:
-- '[[Changes/OpenClaw/2026-10-29-2-agent-mode-changes-in-v2026-10-9|2 Agent Mode changes
-  in v2026.10.9]]'
 - '[[Changes/OpenCode/2026-10-29-core-add-opt-in-scheduled-prompts-through-schedule-agent-tools-and-experimental|Core
   Add opt-in scheduled prompts through /schedule , agent tools…]]'
+- '[[Changes/OpenCode/2026-10-29-keep-working-toward-a-goal|Keep Working Toward a
+  Goal]]'
 - '[[Changes/Claude Code/2026-10-30-3-agent-mode-changes-in-v2-1-314|3 Agent Mode
   changes in v2.1.314]]'
 source_release: '[[Releases/Kimi Code/kimi-code-2026-10-30-2-4-1-9ca5ad92|kimi-code-2026-10-30-2-4-1-9ca5ad92]]'
@@ -75,6 +75,8 @@ type: change
 # A single file read by the agent now returns at most 100,000 characters or about…
 
 **Kimi Code** · 2026-10-30 · [[Themes/agent-mode|Agent Mode]] · [Official source](https://github.com/MoonshotAI/kimi-code/blob/main/docs/en/release-notes/changelog.md) · from [[Releases/Kimi Code/kimi-code-2026-10-30-2-4-1-9ca5ad92|Kimi Code 2.4.1 (2026-10-30)]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -99,7 +101,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

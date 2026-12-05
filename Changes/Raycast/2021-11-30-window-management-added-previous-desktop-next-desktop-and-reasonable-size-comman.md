@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 67c82a79266766342047e85f461dec01e38b4de2579dbd0979074acc9b31f97a
+machine_hash: 6f1161d7f75fddf94bedde686dc794db797821ce3d8c41f45414ebfa71494865
 product: raycast
 product_name: Raycast
 record:
@@ -43,11 +43,11 @@ record:
     Size" commands'
   type: change
 related_changes:
+- '[[Changes/Notion/2021-10-12-notion-is-now-available-in-japanese|Notion is now available
+  in Japanese]]'
 - '[[Changes/Notion/2021-10-12-the-ios-android-apps-now-include-pinch-to-zoom-support-for-images|The
   iOS & Android apps now include pinch-to-zoom support for images]]'
 - '[[Changes/Notion/2021-10-19-better-comments-on-mobile|Better comments on mobile]]'
-- '[[Changes/Descript/2021-11-16-pause-screen-recordings-on-macos|Pause screen recordings
-  on macOS]]'
 source_release: '[[Releases/Raycast/raycast-2021-11-30-macos-v1-1-26-0-49ca1b70|raycast-2021-11-30-macos-v1-1-26-0-49ca1b70]]'
 source_type: raycast_changelog
 theme: mobile-desktop
@@ -60,6 +60,8 @@ type: change
 # Window Management: Added "Previous Desktop", "Next Desktop" and "Reasonable Size" commands
 
 **Raycast** · 2021-11-30 · [[Themes/mobile-desktop|Mobile and Desktop]] · [Official source](https://www.raycast.com/changelog/macos-v1/1-26-0) · from [[Releases/Raycast/raycast-2021-11-30-macos-v1-1-26-0-49ca1b70|Raycast macos-v1 1.26.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -82,14 +84,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Mobile and Desktop
 
-- Earlier: 2021-11-16 · Descript · [[Changes/Descript/2021-11-16-pause-screen-recordings-on-macos|Pause screen recordings on macOS]]
+- Earlier: 2021-10-19 · Notion · [[Changes/Notion/2021-10-19-better-comments-on-mobile|Better comments on mobile]]
 - Later: 2021-12-21 · Descript · [[Changes/Descript/2021-12-21-webcam-recording-now-supported-on-windows-early-access-feature|Webcam recording now supported on Windows (early access feature)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

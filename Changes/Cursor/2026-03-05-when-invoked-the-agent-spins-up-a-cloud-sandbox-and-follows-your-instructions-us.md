@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: change
-machine_hash: a5b95d4ffdf26fe397c07123c4e18600fce8e49803eab5607c6cba5dc1d506fe
+machine_hash: 39f69199852623b372dbdebace83e32f8f9cf5dca129f754987a7ee19017da61
 product: cursor
 product_name: Cursor
 record:
@@ -81,6 +81,8 @@ type: change
 # When invoked, the agent spins up a cloud sandbox and follows your instructions using…
 
 **Cursor** · 2026-03-05 · [[Themes/safety-privacy|Safety and Privacy]] · [Official source](https://cursor.com/changelog/03-05-26) · from [[Releases/Cursor/cursor-2026-03-05-automations-https-cursor-com-changelog-03-05-26-be367422|Automations]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -106,7 +108,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

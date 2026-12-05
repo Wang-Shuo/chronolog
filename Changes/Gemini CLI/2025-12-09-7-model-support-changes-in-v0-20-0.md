@@ -1,30 +1,20 @@
 ---
 card_id: gemini-cli-2025-12-09-a11b7d
 date: '2025-12-09'
-description: 'Gemini CLI · 2025-12-09 · Model Support: 7 changes in Release v0.20.0
+description: 'Gemini CLI · 2025-12-09 · Other changes: 7 changes in Release v0.20.0
   — Update error codes when process exiting the gemini cli by @megha1188 in…'
-diffusion:
-  first_in_tracked: '[[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We
-    made more improvements to the ChatGPT model!]]'
-  inference: No adoption, equivalence, or causation claim.
-  lag_days: 1065
-  relation: same-theme-chronology
-  role: later-observed
-  scope: tracked-products-only
-  theme: model-support
-  tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 6599f34d8018fc8739b45362c794949ca033e804b65dd53313009efe8912dc26
+machine_hash: 51379163d8721f6108c3a5442ed277adbce58d5babf9eaf2d9dacd8bf3c12f5c
 product: gemini-cli
 product_name: Gemini CLI
 record:
   card_id: gemini-cli-2025-12-09-a11b7d
   comparison: ''
   date: '2025-12-09'
-  description: 'Gemini CLI — Release v0.20.0: 7 Model Support changes'
+  description: 'Gemini CLI — Release v0.20.0: 7 other changes'
   evidence:
   - quote: Update error codes when process exiting the gemini cli by @megha1188 in
       https://github.com/google-gemini/gemini-cli/pull/13728
@@ -53,27 +43,22 @@ record:
   slug: 7-model-support-changes-in-v0-20-0
   source_release: gemini-cli-2025-12-09-v0-20-0-github-268880631-841db492
   source_type: github_releases
-  theme: model-support
-  title: 7 Model Support changes in v0.20.0
+  theme: uncategorized
+  theme_resolution: semantic-boundary-review-v1
+  theme_review_reason: semantic boundary requires source-context review
+  title: 7 other changes in v0.20.0
   type: change
-related_changes:
-- '[[Changes/Raycast/2025-12-05-4-model-support-changes-in-raycast-ios-1-2-0|4 Model
-  Support changes in Raycast ios 1.2.0]]'
-- '[[Changes/AnythingLLM/2025-12-09-6-model-support-changes-in-v1-9-1|6 Model Support
-  changes in v1.9.1]]'
-- '[[Changes/Codex CLI/2025-12-09-8-model-support-changes-in-rust-v0-66-0|8 Model
-  Support changes in rust-v0.66.0]]'
 source_release: '[[Releases/Gemini CLI/gemini-cli-2025-12-09-v0-20-0-github-268880631-841db492|gemini-cli-2025-12-09-v0-20-0-github-268880631-841db492]]'
 source_type: github_releases
-theme: model-support
-title: 7 Model Support changes in v0.20.0
+theme: uncategorized
+title: 7 other changes in v0.20.0
 type: change
 ---
 
 <!-- chronolog:begin region="header" -->
-# 7 Model Support changes in v0.20.0
+# 7 other changes in v0.20.0
 
-**Gemini CLI** · 2025-12-09 · [[Themes/model-support|Model Support]] · Digest · [Official source](https://github.com/google-gemini/gemini-cli/releases/tag/v0.20.0) · from [[Releases/Gemini CLI/gemini-cli-2025-12-09-v0-20-0-github-268880631-841db492|Release v0.20.0]]
+**Gemini CLI** · 2025-12-09 · Other changes · Digest · [Official source](https://github.com/google-gemini/gemini-cli/releases/tag/v0.20.0) · from [[Releases/Gemini CLI/gemini-cli-2025-12-09-v0-20-0-github-268880631-841db492|Release v0.20.0]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -108,16 +93,11 @@ Source: https://github.com/google-gemini/gemini-cli/releases/tag/v0.20.0
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Model Support
 
-- Earlier: 2025-12-09 · Codex CLI · [[Changes/Codex CLI/2025-12-09-8-model-support-changes-in-rust-v0-66-0|8 Model Support changes in rust-v0.66.0]]
-- Later: 2025-12-09 · LM Studio · [[Changes/LM Studio/2025-12-09-support-for-essentialai-s-rnj-1-model|Support for EssentialAI's rnj-1 model]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
-## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

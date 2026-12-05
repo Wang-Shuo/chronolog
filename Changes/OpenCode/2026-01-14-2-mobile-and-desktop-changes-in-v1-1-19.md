@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 213d2de6a9cc5c67da227329067a2232953884b4111c7f42620ef0e97d2eeb14
+machine_hash: f59059e019ff0a629e9f2917e5d66e94ca681c47fbc2fb6282ae2f9b167d6b98
 product: opencode
 product_name: OpenCode
 record:
@@ -60,6 +60,8 @@ type: change
 # 2 Mobile and Desktop changes in v1.1.19
 
 **OpenCode** · 2026-01-14 · [[Themes/mobile-desktop|Mobile and Desktop]] · Digest · [Official source](https://opencode.ai/changelog/v1.1.19) · from [[Releases/OpenCode/opencode-2026-01-14-v1-1-19-fb9c869d|v1.1.19]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -79,9 +81,9 @@ Source: https://opencode.ai/changelog/v1.1.19
 - [[Changes/OpenCode/2026-01-14-3-apps-and-integrations-changes-in-v1-1-19|3 Apps and Integrations changes in v1.1.19]] · Apps and Integrations
 - [[Changes/OpenCode/2026-01-14-terminal-tweak-external-directory-permission-rendering-in-tui|Terminal Tweak external directory permission rendering in TUI]] · Safety and Privacy
 - [[Changes/OpenCode/2026-01-14-do-not-allow-agent-to-ask-custom-less-questions|Do not allow agent to ask custom-less questions]] · Agent Mode
-- [[Changes/OpenCode/2026-01-14-3-agent-mode-changes-in-v1-1-19|3 Agent Mode changes in v1.1.19]] · Agent Mode
 - [[Changes/OpenCode/2026-01-14-2-model-support-changes-in-v1-1-19|2 Model Support changes in v1.1.19]] · Model Support
 - [[Changes/OpenCode/2026-01-14-2-other-changes-in-v1-1-19|2 other changes in v1.1.19]] · Other changes
+- [[Changes/OpenCode/2026-01-14-3-agent-mode-changes-in-v1-1-19|3 other changes in v1.1.19]] · Other changes
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
@@ -94,7 +96,7 @@ Source: https://opencode.ai/changelog/v1.1.19
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

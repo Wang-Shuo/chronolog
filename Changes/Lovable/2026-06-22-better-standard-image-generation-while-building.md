@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 023a9507a836ff445c08a1ddfcb45959e1e117dfd74b32b6db833062804ffc8f
+machine_hash: e106c4212cf9ee9e59b2affbf6937845239f9c247d55b3f3ac0c61730fa13966
 product: lovable
 product_name: Lovable
 record:
@@ -62,6 +62,8 @@ type: change
 # Better standard image generation while building
 
 **Lovable** · 2026-06-22 · [[Themes/image-generation|Image Generation]] · [Official source](https://docs.lovable.dev/changelog) · from [[Releases/Lovable/lovable-2026-06-22-2026-06-22-645b32b5|Lovable updates — 2026-06-22]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -90,7 +92,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-06-26 · Descript · [[Changes/Descript/2023-06-26-text-to-image-generation|Text-to-image generation]]
+- Earliest classified record in the tracked set (unreviewed): 2023-06-26 · Descript · [[Changes/Descript/2023-06-26-text-to-image-generation|Text-to-image generation]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

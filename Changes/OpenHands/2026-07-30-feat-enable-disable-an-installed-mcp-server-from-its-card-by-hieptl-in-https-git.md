@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 914a5df5fd3121df1de4318cf808a96fe86d154a28d1203005722f25cf40710f
+machine_hash: e6e4cd878bb49e5daa650a8fb5f6925cf831a87b14bba4cadda5556cb4b32bc0
 product: openhands
 product_name: OpenHands
 record:
@@ -42,8 +42,7 @@ record:
   title: 'feat: enable/disable an installed MCP server from its card'
   type: change
 related_changes:
-- '[[Changes/Microsoft 365 Copilot/2026-07-29-admins-can-now-edit-user-mappings-and-query-filters-for-servicenow-connector-web|Admins
-  can now edit user mappings and query filters for ServiceNow Connector…]]'
+- '[[Changes/Windsurf/2026-07-29-devin-desktop|Devin Desktop]]'
 - '[[Changes/GitHub Copilot CLI/2026-07-30-2-apps-and-integrations-changes-in-v1-0-76|2
   Apps and Integrations changes in v1.0.76]]'
 - '[[Changes/Kimi Code/2026-07-30-plugins-can-contribute-system-prompt-instructions-through-systemprompt-or-system|Plugins
@@ -59,6 +58,8 @@ type: change
 # feat: enable/disable an installed MCP server from its card
 
 **OpenHands** · 2026-07-30 · [[Themes/apps-integrations|Apps and Integrations]] · [Official source](https://github.com/OpenHands/OpenHands/releases/tag/v1.8.0) · from [[Releases/OpenHands/openhands-2026-07-30-v1-8-0-github-362592144-c13618f5|v1.8.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -83,7 +84,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

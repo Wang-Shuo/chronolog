@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 123318d24a4ef596ae13e61604973f84d68d0835428833be50d1eeb62d6956c6
+machine_hash: 7a3a9f45514c7a14fa5e5ef0ec381512d18d7d3f1f237155d236e6097cc7e9f5
 product: kimi-code
 product_name: Kimi Code
 record:
@@ -58,6 +58,8 @@ type: change
 # web: Recover chat streaming after a stale background-tab WebSocket instead…
 
 **Kimi Code** · 2026-07-07 · [[Themes/editor-experience|Editor Experience]] · [Official source](https://github.com/MoonshotAI/kimi-code/blob/main/docs/en/release-notes/changelog.md) · from [[Releases/Kimi Code/kimi-code-2026-07-07-0-23-1-243faeb3|Kimi Code 0.23.1 (2026-07-07)]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -85,7 +87,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 6461990ccbb7b173bbc5feca0aed46a5a46559c54f8e23a0b35cf1959d5f5914
+machine_hash: 8043687565e08902d538a6102d6ea035ac7f54827a1715c7abf033ad26d30d84
 product: dify
 product_name: Dify
 record:
@@ -50,10 +50,10 @@ record:
   title: 4 Reliability and Performance changes in 0.9.0
   type: change
 related_changes:
+- '[[Changes/Open WebUI/2024-09-24-2-reliability-and-performance-changes-in-v0-3-24|2
+  Reliability and Performance changes in v0.3.24]]'
 - "[[Changes/Open WebUI/2024-09-24-event-loop-error-resolution-addressed-a-critical-error-where-a-missing-running-e|\U0001F504
   Event Loop Error Resolution]]"
-- '[[Changes/Runway/2024-09-27-edit-generations-by-trimming-reversing-and-adjusting-video-speed|Generative
-  Video time editing]]'
 - '[[Changes/Dify/2024-09-30-2-reliability-and-performance-changes-in-0-9-1|2 Reliability
   and Performance changes in 0.9.1]]'
 source_release: '[[Releases/Dify/dify-2024-09-30-0-9-0-github-177564351-208577ea|dify-2024-09-30-0-9-0-github-177564351-208577ea]]'
@@ -67,6 +67,8 @@ type: change
 # 4 Reliability and Performance changes in 0.9.0
 
 **Dify** · 2024-09-30 · [[Themes/reliability-performance|Reliability and Performance]] · Digest · [Official source](https://github.com/langgenius/dify/releases/tag/0.9.0) · from [[Releases/Dify/dify-2024-09-30-0-9-0-github-177564351-208577ea|v0.9.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -109,7 +111,7 @@ Source: https://github.com/langgenius/dify/releases/tag/0.9.0
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 1803fc6d21ec88a28e4e20c3d4af91ef6f75dee8eadaa10f6fda1b47d38b5d4d
+machine_hash: 1dee5fd2896f8073d8dcbe7b20e2923443a9bdf239d6b39718f9a73d540efbb3
 product: descript
 product_name: Descript
 record:
@@ -67,6 +67,8 @@ type: change
 # New art style in AI video maker and Quick design
 
 **Descript** · 2025-06-25 · [[Themes/interface-experience|Interface Experience]] · Launch · [Official source](https://feedback.descript.com/changelog/release-roundupjune-25th-2025) · from [[Releases/Descript/descript-2025-06-25-685c06c091f36d8569309b19-df2c2fb3|Release roundup—June 25th, 2025]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -95,7 +97,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

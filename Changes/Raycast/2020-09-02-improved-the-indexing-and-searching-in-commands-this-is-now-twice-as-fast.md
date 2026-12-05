@@ -7,7 +7,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 9656c791022d0434bfc18f3979a01a6dbddf805e1a659944c9864d350ca46821
+machine_hash: 7e5858a201b974e8ee65d9b7e027a005f4ed9125a7b1b298f3268c1d3b906a00
 product: raycast
 product_name: Raycast
 record:
@@ -57,7 +57,7 @@ type: change
 
 - [[Changes/Raycast/2020-09-02-improved-the-scrolling-performance-in-jira-lists|Improved the scrolling performance in Jira lists]] · Reliability and Performance
 - [[Changes/Raycast/2020-09-02-github-create-pull-requests|GitHub: Create pull requests]] · Apps and Integrations
-- [[Changes/Raycast/2020-09-02-jira-global-search-for-issues|Jira: Global search for issues]] · Apps and Integrations
+- [[Changes/Raycast/2020-09-02-jira-global-search-for-issues|Jira: Global search for issues]] · Interface Experience
 - [[Changes/Raycast/2020-09-02-jira-my-filters|Jira: My filters]] · Apps and Integrations
 - [[Changes/Raycast/2020-09-02-2-apps-and-integrations-changes-in-raycast-macos-v1-0-25-1|2 Apps and Integrations changes in Raycast macos-v1 0.25.1]] · Apps and Integrations
 <!-- chronolog:end -->

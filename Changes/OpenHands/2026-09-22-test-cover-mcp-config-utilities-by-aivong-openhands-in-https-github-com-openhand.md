@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 0b3d01377bc06700dbbab7512dd27b1bc6efdada2aebcb06618587d26557697c
+machine_hash: ed5a4f7d26a98cd08ec3c26a815eefda789b682db16f6a853a7710d9b1cce4dd
 product: openhands
 product_name: OpenHands
 record:
@@ -57,6 +57,8 @@ type: change
 # test: cover MCP config utilities
 
 **OpenHands** · 2026-09-22 · [[Themes/apps-integrations|Apps and Integrations]] · [Official source](https://github.com/OpenHands/OpenHands/releases/tag/v1.21.0) · from [[Releases/OpenHands/openhands-2026-09-22-v1-21-0-github-393402961-64a1cf92|v1.21.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,7 +88,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

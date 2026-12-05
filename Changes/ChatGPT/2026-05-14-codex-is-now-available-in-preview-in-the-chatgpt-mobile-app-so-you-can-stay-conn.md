@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: expansion
-machine_hash: 383bea7a03c65cda78ed898397d3be7c257b2cd3602254fa78951afb728688a6
+machine_hash: 02fe183445b58b4def8270989631bc1ebba23cf7e9b020ed9953d6f1f6d09d11
 product: chatgpt
 product_name: ChatGPT
 record:
@@ -107,6 +107,8 @@ type: change
 # Codex remote access from the ChatGPT mobile app
 
 **ChatGPT** · 2026-05-14 · [[Themes/projects-workspaces|Projects and Workspaces]] · Expansion · [Official source](https://help.openai.com/en/articles/6825453-chatgpt-release-notes#codex-remote-access-from-the-chatgpt-mobile-app) · from [[Releases/ChatGPT/chatgpt-2026-05-14-codex-remote-access-from-the-chatgpt-mobile-app-50be5441|Codex remote access from the ChatGPT mobile app]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -129,7 +131,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2022-12-15 · ChatGPT · [[Changes/ChatGPT/2022-12-15-conversation-history-you-ll-soon-be-able-to-view-past-conversations-with-chatgpt|Conversation history: You’ll soon be able to view past conversations with ChatGPT…]]
+- Earliest classified record in the tracked set (unreviewed): 2022-12-15 · ChatGPT · [[Changes/ChatGPT/2022-12-15-conversation-history-you-ll-soon-be-able-to-view-past-conversations-with-chatgpt|Conversation history: You’ll soon be able to view past conversations with ChatGPT…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

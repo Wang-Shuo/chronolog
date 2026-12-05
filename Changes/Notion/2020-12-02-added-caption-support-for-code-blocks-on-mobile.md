@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 713d4a40e1ee7ca46df98781dde775fbb0dcf78b812baf787dd88f34ae421a85
+machine_hash: c89ff1da037198c10d88af95d906110f0d0ff08d753e9202588e827fad6df4e0
 product: notion
 product_name: Notion
 record:
@@ -43,9 +43,10 @@ record:
   title: Added caption support for code blocks on mobile
   type: change
 related_changes:
+- '[[Changes/Raycast/2020-10-21-file-search-added-more-actions-to-copy-files-and-file-names-show-info-in-the-fin|File
+  Search: Added more actions to copy files and file names, show info…]]'
 - '[[Changes/Raycast/2020-11-19-we-now-prevent-the-app-from-silently-being-terminated-by-macos-under-certain-con|We
   now prevent the app from silently being terminated by macOS under certain conditions]]'
-- "[[Changes/Notion/2020-11-24-new-widgets-for-ios-14|New widgets for iOS 14 \U0001F4CC]]"
 - "[[Changes/Notion/2020-12-02-mac-app-for-apple-silicon|Mac App for Apple Silicon
   \U0001F4BB]]"
 source_release: '[[Releases/Notion/notion-2020-12-02-https-www-notion-com-releases-2020-12-02-55a10472|notion-2020-12-02-https-www-notion-com-releases-2020-12-02-55a10472]]'
@@ -59,6 +60,8 @@ type: change
 # Added caption support for code blocks on mobile
 
 **Notion** · 2020-12-02 · [[Themes/mobile-desktop|Mobile and Desktop]] · [Official source](https://www.notion.com/releases/2020-12-02) · from [[Releases/Notion/notion-2020-12-02-https-www-notion-com-releases-2020-12-02-55a10472|Switch from Confluence 📘]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -77,14 +80,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Mobile and Desktop
 
-- Earlier: 2020-11-24 · Notion · [[Changes/Notion/2020-11-24-new-widgets-for-ios-14|New widgets for iOS 14 📌]]
+- Earlier: 2020-11-19 · Raycast · [[Changes/Raycast/2020-11-19-we-now-prevent-the-app-from-silently-being-terminated-by-macos-under-certain-con|We now prevent the app from silently being terminated by macOS under certain conditions]]
 - Later: 2020-12-17 · Descript · [[Changes/Descript/2020-12-17-descript-now-has-support-for-macos-big-sur-this-comes-by-way-of-a-brand-new-vide|Big Sur Support and Performance Improvements]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

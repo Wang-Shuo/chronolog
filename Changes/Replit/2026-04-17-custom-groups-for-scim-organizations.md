@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: a3f22e78b3a5cfdca75a2a8aba8435c56bd926e0034c5bb576d7ca95cad0190a
+machine_hash: 56f8ba0d7411ab37901c0b6155259bf1a1421b592d76cf152169e22ac7e980a9
 product: replit
 product_name: Replit
 record:
@@ -68,6 +68,8 @@ type: change
 # Custom groups for SCIM organizations
 
 **Replit** · 2026-04-17 · [[Themes/safety-privacy|Safety and Privacy]] · Launch · [Official source](https://docs.replit.com/updates/2026/04/17/changelog) · from [[Releases/Replit/replit-2026-04-17-2026-04-17-97599a7a|Replit updates — 2026-04-17]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -83,7 +85,6 @@ type: change
 
 - [[Changes/Replit/2026-04-17-agent-suggests-follow-up-tasks|Agent suggests follow-up tasks]] · Agent Mode
 - [[Changes/Replit/2026-04-17-teams-and-enterprise|Teams and Enterprise]] · Enterprise and Administration
-- [[Changes/Replit/2026-04-17-agent|Agent]] · Agent Mode
 - [[Changes/Replit/2026-04-17-new-agent-modes-dropdown|New Agent modes dropdown]] · Agent Mode
 - [[Changes/Replit/2026-04-17-claude-opus-4-7-powers-power-mode|Claude Opus 4.7 powers Power mode]] · Model Support
 - [[Changes/Replit/2026-04-17-replit-agent-on-google-cloud-marketplace|Replit Agent on Google Cloud Marketplace]] · Agent Mode
@@ -100,7 +101,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

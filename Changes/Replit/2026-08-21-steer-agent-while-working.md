@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: launch
-machine_hash: 041c40adf30a2e2efe2340edc4b11518b00f825c27ae5e47dabe63b443c71aaa
+machine_hash: e02bb0b01ed97a04a8a013413b762e449e958df7ccdae822dce70437cd14dc91
 product: replit
 product_name: Replit
 record:
@@ -53,10 +53,11 @@ record:
   title: Steer Agent while working
   type: change
 related_changes:
+- '[[Changes/OpenCode/2026-08-21-core-surface-resumable-subagent-failures-instead-of-returning-an-empty-result|Core
+  Surface resumable subagent failures instead of returning an empty result]]'
 - '[[Changes/OpenHands/2026-08-21-feat-add-llm-provider-connections-ui-local-agent-server-by-juanmichelini-in-http|feat:
   add LLM provider-connections UI (local agent-server)]]'
 - '[[Changes/Recraft/2026-08-21-chat-the-agentic-mode|Chat, the agentic mode]]'
-- '[[Changes/Replit/2026-08-21-agent|Agent]]'
 source_release: '[[Releases/Replit/replit-2026-08-21-2026-08-21-07917b7e|replit-2026-08-21-2026-08-21-07917b7e]]'
 source_type: replit_changelog
 theme: agent-mode
@@ -68,6 +69,8 @@ type: change
 # Steer Agent while working
 
 **Replit** · 2026-08-21 · [[Themes/agent-mode|Agent Mode]] · Launch · [Official source](https://docs.replit.com/updates/2026/08/21/changelog) · from [[Releases/Replit/replit-2026-08-21-2026-08-21-07917b7e|Replit updates — 2026-08-21]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -81,7 +84,6 @@ type: change
 <!-- chronolog:begin region="context" -->
 ## Also in this release
 
-- [[Changes/Replit/2026-08-21-agent|Agent]] · Agent Mode
 - [[Changes/Replit/2026-08-21-run-black-box-pen-tests|Run black-box pen tests]] · Safety and Privacy
 - [[Changes/Replit/2026-08-21-automate-recurring-work-with-routines|Automate recurring work with Routines]] · Automation and Scheduling
 - [[Changes/Replit/2026-08-21-teams-and-enterprise|Teams and Enterprise]] · Enterprise and Administration
@@ -100,7 +102,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

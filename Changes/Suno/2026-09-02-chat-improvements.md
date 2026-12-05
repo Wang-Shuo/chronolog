@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: dbd0f526ba89a15bd08fc567b2cece8caba92400ff788ec5398180fb04f2623b
+machine_hash: 03b553ea0194dd28154b67620ca3030aeb010051b249c0850e6ab121f5d295e6
 product: suno
 product_name: Suno
 record:
@@ -62,6 +62,8 @@ type: change
 # Chat improvements
 
 **Suno** · 2026-09-02 · [[Themes/reliability-performance|Reliability and Performance]] · Launch · [Official source](https://suno.com/release-notes/studio-updates-sept26) · from [[Releases/Suno/suno-2026-09-02-e-studio-updates-sept26-eab89043|Updates to Suno Studio]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -89,7 +91,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

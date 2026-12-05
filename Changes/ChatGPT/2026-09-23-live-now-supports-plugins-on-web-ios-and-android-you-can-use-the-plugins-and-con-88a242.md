@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: df63c5f6c03b871fa75f8b369a346fb3bd8111b494a1e3096d7efe8c4cee66c7
+machine_hash: 3533b67f2e91436af6c47f859a8af3b38b844d0448c46796c4068ddf94f4d474
 product: chatgpt
 product_name: ChatGPT
 record:
@@ -81,6 +81,8 @@ type: change
 # Use plugins in Voice and get work done by speaking
 
 **ChatGPT** · 2026-09-23 · [[Themes/voice|Voice and Audio]] · [Official source](https://help.openai.com/en/articles/6825453-chatgpt-release-notes#use-plugins-in-voice-and-get-work-done-by-speaking) · from [[Releases/ChatGPT/chatgpt-2026-09-23-use-plugins-in-voice-and-get-work-done-by-speaking-fa63def1|Use plugins in Voice and get work done by speaking]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -101,13 +103,13 @@ type: change
 ## Nearby in Voice and Audio
 
 - Earlier: 2026-09-22 · Google Antigravity · [[Changes/Google Antigravity/2026-09-22-right-clicking-an-image-caption-or-an-enlarged-image-no-longer-pops-open-the-thu|Right-clicking an image caption or an enlarged image no longer pops open…]]
-- Later: 2026-09-23 · OpenClaw · [[Changes/OpenClaw/2026-09-23-18-voice-and-audio-changes-in-v2026-9-6|18 Voice and Audio changes in v2026.9.6]]
+- Later: 2026-09-23 · Microsoft 365 Copilot · [[Changes/Microsoft 365 Copilot/2026-09-23-find-meetings-based-on-topics-and-keywords-android-windows-ios-mac-microsoft-365|Find meetings based on topics and keywords Android, Windows, iOS…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

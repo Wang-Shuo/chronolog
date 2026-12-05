@@ -1,24 +1,23 @@
 ---
 card_id: claude-code-2026-09-04-b7c741
 date: '2026-09-04'
-description: 'Claude Code · 2026-09-04 · Context Window: Added `/skill-doctor` to
-  show which loaded skills go unused and what they cost in context, so you can prune
-  them'
+description: 'Claude Code · 2026-09-04 · Pricing Model: Added `/skill-doctor` to show
+  which loaded skills go unused and what they cost in context, so you can prune them'
 diffusion:
-  first_in_tracked: '[[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click
-    to select a range]]'
+  first_in_tracked: '[[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer
+    Invoices]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 2543
+  lag_days: 2977
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
-  theme: context-window
+  theme: pricing-model
   tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: c7c83317033e9ebc3aba69b4a3f26ba1fe15052648191b74e3252f6f0b6cf25e
+machine_hash: 0597ecbb107384df77974bca6e97c9876fe6172a2c9c6be3b05df78899416539
 product: claude-code
 product_name: Claude Code
 record:
@@ -39,20 +38,21 @@ record:
   slug: added-skill-doctor-to-show-which-loaded-skills-go-unused-and-what-they-cost-in-c
   source_release: claude-code-2026-09-04-v2-1-261-github-382913543-2cb10519
   source_type: github_releases
-  theme: context-window
+  theme: pricing-model
+  theme_resolution: semantic-boundary-review-v1
   title: Added `/skill-doctor` to show which loaded skills go unused and what they
     cost…
   type: change
 related_changes:
-- '[[Changes/Codex CLI/2026-09-03-6-context-window-changes-in-rust-v0-153-0|6 Context
-  Window changes in rust-v0.153.0]]'
-- '[[Changes/OpenClaw/2026-09-03-11-context-window-changes-in-v2026-9-1|11 Context
-  Window changes in v2026.9.1]]'
-- '[[Changes/Claude Code/2026-09-04-changed-context-token-counting-to-use-a-local-estimate-when-the-token-counting-a|Changed
-  /context token counting to use a local estimate when the token-counting…]]'
+- '[[Changes/OpenClaw/2026-09-01-usage-and-status-views-now-carry-cumulative-output-token-totals-through-tool-cal|Usage
+  and status views now carry cumulative output-token totals through tool calls…]]'
+- '[[Changes/Cline/2026-09-02-cost-estimates-no-longer-appear-in-task-history-for-subscription-billed-tasks-cl|Cost
+  estimates no longer appear in task history for subscription-billed tasks…]]'
+- '[[Changes/Codex CLI/2026-09-03-41944-https-github-com-openai-codex-pull-41944-emit-turn-cost-telemetry-for-chat|♯41944((source
+  link) Emit turn cost telemetry…]]'
 source_release: '[[Releases/Claude Code/claude-code-2026-09-04-v2-1-261-github-382913543-2cb10519|claude-code-2026-09-04-v2-1-261-github-382913543-2cb10519]]'
 source_type: github_releases
-theme: context-window
+theme: pricing-model
 title: Added /skill-doctor to show which loaded skills go unused and what they cost…
 type: change
 ---
@@ -60,7 +60,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # Added `/skill-doctor` to show which loaded skills go unused and what they cost…
 
-**Claude Code** · 2026-09-04 · [[Themes/context-window|Context Window]] · [Official source](https://github.com/anthropics/claude-code/releases/tag/v2.1.261) · from [[Releases/Claude Code/claude-code-2026-09-04-v2-1-261-github-382913543-2cb10519|v2.1.261]]
+**Claude Code** · 2026-09-04 · [[Themes/pricing-model|Pricing Model]] · [Official source](https://github.com/anthropics/claude-code/releases/tag/v2.1.261) · from [[Releases/Claude Code/claude-code-2026-09-04-v2-1-261-github-382913543-2cb10519|v2.1.261]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -85,16 +87,16 @@ type: change
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Context Window
+## Nearby in Pricing Model
 
-- Earlier: 2026-09-03 · OpenClaw · [[Changes/OpenClaw/2026-09-03-11-context-window-changes-in-v2026-9-1|11 Context Window changes in v2026.9.1]]
-- Later: 2026-09-04 · Kimi Code · [[Changes/Kimi Code/2026-09-04-remind-the-model-of-its-context-budget-before-automatic-compaction-and-after-com|Remind the model of its context budget before automatic compaction, and after…]]
+- Earlier: 2026-09-03 · Codex CLI · [[Changes/Codex CLI/2026-09-03-41944-https-github-com-openai-codex-pull-41944-emit-turn-cost-telemetry-for-chat|♯41944((source link) Emit turn cost telemetry…]]
+- Later: 2026-09-05 · OpenClaw · [[Changes/OpenClaw/2026-09-05-3-pricing-model-changes-in-v2026-9-2|3 Pricing Model changes in v2026.9.2]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

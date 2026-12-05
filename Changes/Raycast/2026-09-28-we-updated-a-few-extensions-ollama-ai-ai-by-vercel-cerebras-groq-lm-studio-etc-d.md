@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: bcacd8515c67667cbd853e94ec1609f7ea8fe9e05ee770505dbbeba95fcb7224
+machine_hash: d47904c3ab7d15297ee3cb6fc5e618b7ff1f9aabee94d37e12b12bb4959d732e
 product: raycast
 product_name: Raycast
 record:
@@ -65,6 +65,8 @@ type: change
 # We updated a few extensions: Ollama AI , AI by Vercel , Cerebras , Groq , LM Studio , etc
 
 **Raycast** · 2026-09-28 · [[Themes/apps-integrations|Apps and Integrations]] · [Official source](https://www.raycast.com/changelog/windows/2-5) · from [[Releases/Raycast/raycast-2026-09-28-windows-2-5-f19ed335|Raycast windows 2.5]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -92,7 +94,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

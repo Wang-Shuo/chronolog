@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: f6a1d610e92591decf39f730f32b391402cf1f4cf18a2071c36578999b644635
+machine_hash: d0edd8756819747c356b9923b9bd96f9aa6ddf382805fce2e97719e50926e413
 product: ollama
 product_name: Ollama
 record:
@@ -58,9 +58,10 @@ record:
     (MoE)…
   type: change
 related_changes:
+- '[[Changes/Ollama/2023-11-30-improved-progress-bar-when-running-ollama-pull-with-a-simpler-design-that-displa|Improved
+  progress bar when running ollama pull with a simpler design that displays…]]'
 - '[[Changes/Descript/2023-12-05-we-ve-fixed-several-bugs-related-to-the-new-wordless-media-in-the-script-that-sh|Descript
   fixes several bugs related to the new wordless media in the script…]]'
-- '[[Changes/Descript/2023-12-05-general-updates|General Updates]]'
 - '[[Changes/Superwhisper/2023-12-13-performance-improvements-for-file-reading|Performance
   improvements for file reading]]'
 source_release: '[[Releases/Ollama/ollama-2023-12-14-v0-1-16-github-133879039-fcdcc323|ollama-2023-12-14-v0-1-16-github-133879039-fcdcc323]]'
@@ -75,6 +76,8 @@ type: change
 # Ollama adds support Mixtral and other models based on its Mixture of Experts (MoE)…
 
 **Ollama** · 2023-12-14 · [[Themes/reliability-performance|Reliability and Performance]] · Launch · [Official source](https://github.com/ollama/ollama/releases/tag/v0.1.16) · from [[Releases/Ollama/ollama-2023-12-14-v0-1-16-github-133879039-fcdcc323|v0.1.16]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -99,7 +102,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

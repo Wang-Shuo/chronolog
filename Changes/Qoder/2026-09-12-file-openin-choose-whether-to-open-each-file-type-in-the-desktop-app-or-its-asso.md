@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: eb717d978805551ace03a326d7c9d376216cb3ecac96815a1702432f093e1589
+machine_hash: f280b076ca0f22bd0d0f0115be8a3fbae20af3285b1bd1bbe4adb1c9b260972b
 product: qoder
 product_name: Qoder
 record:
@@ -62,6 +62,8 @@ type: change
 # File openin: Choose whether to open each file type in the desktop app…
 
 **Qoder** · 2026-09-12 · [[Themes/mobile-desktop|Mobile and Desktop]] · [Official source](https://changelog.qoder.com/app#0.2.5) · from [[Releases/Qoder/qoder-2026-09-12-0-2-5-3d17b336|Qoder 0.2.5]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -74,7 +76,7 @@ type: change
 ## Also in this release
 
 - [[Changes/Qoder/2026-09-12-file-review-reduced-cpu-usage-when-multiple-code-diffs-are-expanded-alongside-an|File review: Reduced CPU usage when multiple code diffs are expanded alongside…]] · Developer Workflow
-- [[Changes/Qoder/2026-09-12-creative-achievements-your-profile-now-includes-credits-and-activity-stats-along|Creative achievements: Your profile now includes Credits and activity stats, along…]] · Pricing Model
+- [[Changes/Qoder/2026-09-12-creative-achievements-your-profile-now-includes-credits-and-activity-stats-along|Creative achievements: Your profile now includes Credits and activity stats, along…]] · Interface Experience
 - [[Changes/Qoder/2026-09-12-real-time-voice-improved-connection-stability-reducing-the-likelihood-of-unexpec|Real-time voice: Improved connection stability, reducing the likelihood…]] · Voice and Audio
 <!-- chronolog:end -->
 
@@ -88,7 +90,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

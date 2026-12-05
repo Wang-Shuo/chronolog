@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 0810a5bcc6e655ab7bd7f973ddbe168fc0e35fdb05ac4eb8cc512c8d2398c99c
+machine_hash: 62552be8124f9ee5dc442cfc006df616ab8d02c4478d99dd8be6d013b86959c6
 product: runway
 product_name: Runway
 record:
@@ -48,12 +48,12 @@ record:
   title: MiniMax Hailuo 3.0
   type: change
 related_changes:
-- '[[Changes/Runway/2026-07-21-two-new-lightweight-seedance-2-0-tiers-are-now-available-through-runway-mcp-seed|Seedance
-  2.0 Mini and Fast]]'
 - '[[Changes/Runway/2026-07-22-runway-mcp-now-supports-seedance-2-0-video-generation-in-4k-resolution-just-expl|Seedance
   2.0 4K]]'
 - '[[Changes/HeyGen/2026-07-23-the-agent-can-source-web-images-and-stock-or-generate-its-own-video-and-photos-a|The
   agent can source web images and stock, or generate its own video and photos…]]'
+- '[[Changes/HeyGen/2026-07-23-result-one-prompt-produces-a-complete-video-presenter-b-roll-captions-music-and|Result:
+  One prompt produces a complete video: presenter, B-roll, captions, music…]]'
 source_release: '[[Releases/Runway/runway-2026-08-05-2026-08-05-minimax-hailuo-3-0-d38cf93d|runway-2026-08-05-2026-08-05-minimax-hailuo-3-0-d38cf93d]]'
 source_type: runway_changelog
 theme: video-generation
@@ -65,6 +65,8 @@ type: change
 # MiniMax Hailuo 3.0
 
 **Runway** · 2026-08-05 · [[Themes/video-generation|Video Generation]] · [Official source](https://runway.com/changelog) · from [[Releases/Runway/runway-2026-08-05-2026-08-05-minimax-hailuo-3-0-d38cf93d|MiniMax Hailuo 3.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -80,14 +82,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Video Generation
 
-- Earlier: 2026-07-23 · HeyGen · [[Changes/HeyGen/2026-07-23-the-agent-can-source-web-images-and-stock-or-generate-its-own-video-and-photos-a|The agent can source web images and stock, or generate its own video and photos…]]
+- Earlier: 2026-07-23 · HeyGen · [[Changes/HeyGen/2026-07-23-result-one-prompt-produces-a-complete-video-presenter-b-roll-captions-music-and|Result: One prompt produces a complete video: presenter, B-roll, captions, music…]]
 - Later: 2026-08-07 · HeyGen · [[Changes/HeyGen/2026-08-07-we-ve-added-new-customization-options-to-generate-script-with-ai-in-the-ppt-pdf|HeyGen adds new customization options to Generate Script with AI in the PPT/PDF…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-10-21 · Descript · [[Changes/Descript/2020-10-21-descript-now-supports-additional-video-editing-features-to-help-you-create-profe|Descript now supports additional video editing features to help you create…]]
+- Earliest classified record in the tracked set (unreviewed): 2020-10-21 · Descript · [[Changes/Descript/2020-10-21-descript-now-supports-additional-video-editing-features-to-help-you-create-profe|Descript now supports additional video editing features to help you create…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

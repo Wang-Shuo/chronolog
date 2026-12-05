@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: af908642004a82094af663e53077a71fb1ed4f29003606d1bb32d0a0e11b0b47
+machine_hash: b74b8117c152726214a1ea041430723083c9829d8bb3aa95ab1024935aaf2d1a
 product: notion
 product_name: Notion
 record:
@@ -67,6 +67,8 @@ type: change
 # New AI connectors: Salesforce and Box
 
 **Notion** · 2026-04-14 · [[Themes/apps-integrations|Apps and Integrations]] · Launch · [Official source](https://www.notion.com/releases/2026-04-14) · from [[Releases/Notion/notion-2026-04-14-https-www-notion-com-releases-2026-04-14-ea5c0ba5|Notion 3.4, part 2]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -99,7 +101,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

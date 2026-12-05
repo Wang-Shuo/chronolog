@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 822fd2e529463fb6430f137ac5de7062f6dae93fb4ad90129ec3887b9ba5c2bd
+machine_hash: 145b980a63ff705d68b19664693d6b56b5953a45b56ff4bd33097d79899f1749
 product: elevenlabs
 product_name: ElevenLabs
 record:
@@ -113,6 +113,8 @@ type: change
 # 8 Agent Mode changes in ElevenLabs updates — 2026-11-02
 
 **ElevenLabs** · 2026-11-02 · [[Themes/agent-mode|Agent Mode]] · Digest · [Official source](https://elevenlabs.io/docs/changelog/2026/11/2) · from [[Releases/ElevenLabs/elevenlabs-2026-11-02-2026-11-02-7efe9660|ElevenLabs updates — 2026-11-02]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -153,7 +155,7 @@ Source: https://elevenlabs.io/docs/changelog/2026/11/2
 - [[Changes/ElevenLabs/2026-11-02-packages|Packages]] · Voice and Audio
 - [[Changes/ElevenLabs/2026-11-02-workspaces|Workspaces]] · Agent Mode
 - [[Changes/ElevenLabs/2026-11-02-2-files-and-data-changes-in-elevenlabs-updates-2026-11-02|2 Files and Data changes in ElevenLabs updates — 2026-11-02]] · Files and Data
-- [[Changes/ElevenLabs/2026-11-02-android-sdk|Android SDK]] · Mobile and Desktop
+- [[Changes/ElevenLabs/2026-11-02-android-sdk|Android SDK]] · Voice and Audio
 - [[Changes/ElevenLabs/2026-11-02-eleven-realtime-for-every-workspace|Eleven Realtime for every workspace]] · Voice and Audio
 - [[Changes/ElevenLabs/2026-11-02-noisy-environment-detection-in-the-api|Noisy environment detection in the API]] · Voice and Audio
 - [[Changes/ElevenLabs/2026-11-02-unity-sdk|Unity SDK]] · Voice and Audio
@@ -179,7 +181,7 @@ Source: https://elevenlabs.io/docs/changelog/2026/11/2
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

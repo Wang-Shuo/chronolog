@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: b5e4881a138ee1d81ab5aa57981a12f142bbbedfbf8130487a633058d1ec260b
+machine_hash: 58ee52879d1d79cc659cc5c815bc6d5ea04c2348893c8418231389b53e720337
 product: claude-code
 product_name: Claude Code
 record:
@@ -48,10 +48,10 @@ record:
 related_changes:
 - '[[Changes/Claude Code/2026-04-20-resume-on-large-sessions-is-significantly-faster-up-to-67-on-40mb-sessions-and-h|/resume
   on large sessions is significantly faster (up to 67% on 40MB+ sessions)…]]'
-- '[[Changes/Granola/2026-04-21-granola-chat-is-rebuilt-to-be-agentic-faster-across-your-notes-team-space-and-wh|Granola
-  Chat just got smarter]]'
 - '[[Changes/Open WebUI/2026-04-21-24-reliability-and-performance-changes-in-v0-9-0|24
   Reliability and Performance changes in v0.9.0]]'
+- '[[Changes/Windsurf/2026-04-21-improved-reliability-of-devin-cloud-connections-in-windsurf|Improved
+  reliability of Devin Cloud connections in Windsurf]]'
 source_release: '[[Releases/Claude Code/claude-code-2026-04-22-v2-1-117-github-311984967-1d917373|claude-code-2026-04-22-v2-1-117-github-311984967-1d917373]]'
 source_type: github_releases
 theme: reliability-performance
@@ -63,6 +63,8 @@ type: change
 # 2 Reliability and Performance changes in v2.1.117
 
 **Claude Code** · 2026-04-22 · [[Themes/reliability-performance|Reliability and Performance]] · Digest · [Official source](https://github.com/anthropics/claude-code/releases/tag/v2.1.117) · from [[Releases/Claude Code/claude-code-2026-04-22-v2-1-117-github-311984967-1d917373|v2.1.117]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -89,14 +91,14 @@ Source: https://github.com/anthropics/claude-code/releases/tag/v2.1.117
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Reliability and Performance
 
-- Earlier: 2026-04-21 · Open WebUI · [[Changes/Open WebUI/2026-04-21-24-reliability-and-performance-changes-in-v0-9-0|24 Reliability and Performance changes in v0.9.0]]
+- Earlier: 2026-04-21 · Windsurf · [[Changes/Windsurf/2026-04-21-improved-reliability-of-devin-cloud-connections-in-windsurf|Improved reliability of Devin Cloud connections in Windsurf]]
 - Later: 2026-04-22 · Devin · [[Changes/Devin/2026-04-22-merge-time-reduction-in-review|Merge Time Reduction in Review]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

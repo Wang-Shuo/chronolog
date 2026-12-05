@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: a47f874953322c5ed2086480aa60447794844c7aac8b65d1de8d5aca6e512d6c
+machine_hash: 31a1da62292bbd4a0fad3f2dcb16f85c42dea0e557b6c6323376df5cd9e9662e
 product: claude-code
 product_name: Claude Code
 record:
@@ -58,8 +58,8 @@ record:
   title: 5 Apps and Integrations changes in v2.1.269
   type: change
 related_changes:
-- '[[Changes/Lovable/2026-09-10-lovable-mcp-now-works-with-grok|Lovable MCP now works
-  with Grok]]'
+- '[[Changes/Lovable/2026-09-10-chat-connectors-canva-and-wispr-flow|Chat connectors:
+  Canva and Wispr Flow]]'
 - '[[Changes/Lovable/2026-09-10-connect-your-app-to-cloudflare-api|Connect your app
   to Cloudflare API]]'
 - '[[Changes/ChatGPT/2026-09-11-we-re-planning-to-retire-custom-gpts-across-chatgpt-plans-and-provide-a-migratio|Planned
@@ -75,6 +75,8 @@ type: change
 # 5 Apps and Integrations changes in v2.1.269
 
 **Claude Code** · 2026-09-11 · [[Themes/apps-integrations|Apps and Integrations]] · Digest · [Official source](https://github.com/anthropics/claude-code/releases/tag/v2.1.269) · from [[Releases/Claude Code/claude-code-2026-09-11-v2-1-269-github-387243742-288e9189|v2.1.269]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -119,7 +121,7 @@ Source: https://github.com/anthropics/claude-code/releases/tag/v2.1.269
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

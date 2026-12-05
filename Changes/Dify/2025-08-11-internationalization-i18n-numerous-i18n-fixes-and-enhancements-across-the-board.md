@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 3c740b6983f713a48a32ffb42ef2c4b2181a214fda0dd9ac8fca42adc556a312
+machine_hash: 54ee6a6457c75ed253c23a3a504a397477fced6f5518d536f4856045a813c59f
 product: dify
 product_name: Dify
 record:
@@ -62,6 +62,8 @@ type: change
 # **Internationalization (i18n)**: Numerous i18n fixes and enhancements across the board
 
 **Dify** · 2025-08-11 · [[Themes/accessibility-localization|Accessibility and Localization]] · [Official source](https://github.com/langgenius/dify/releases/tag/1.7.2) · from [[Releases/Dify/dify-2025-08-11-1-7-2-github-238903756-6cc5a2a0|v1.7.2]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -96,7 +98,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-11-19 · Raycast · [[Changes/Raycast/2020-11-19-improved-searching-for-localized-application-and-preference-names|Improved searching for localized application and preference names]]
+- Earliest classified record in the tracked set (unreviewed): 2020-11-19 · Raycast · [[Changes/Raycast/2020-11-19-improved-searching-for-localized-application-and-preference-names|Improved searching for localized application and preference names]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: change
-machine_hash: 4243c8803dd9d9f06b94c316198b7854206a2de093b2cd0fd875a23898d417f8
+machine_hash: f23cfedaa402900f1de6e53db41164d7be1c9f5689271a77df5ec8a134679801
 product: runway
 product_name: Runway
 record:
@@ -64,6 +64,8 @@ type: change
 # Agent 2.0
 
 **Runway** · 2026-06-25 · [[Themes/agent-mode|Agent Mode]] · [Official source](https://runway.com/changelog) · from [[Releases/Runway/runway-2026-06-25-2026-06-25-agent-2-0-1992bb5f|Agent 2.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,7 +88,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

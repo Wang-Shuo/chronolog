@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 5897463d1748527d048e4713363dda5239164ff8e24954e61078c3e7d0b62d5d
+machine_hash: 9f67bef69b55bf14755ec5812e65746c6d1c1dcc6ad7fe844b06003692e6cd70
 product: descript
 product_name: Descript
 record:
@@ -58,9 +58,10 @@ record:
   title: Docked panels are now remembered
   type: change
 related_changes:
-- '[[Changes/Raycast/2023-09-21-sonoma-ready|Sonoma ready]]'
 - '[[Changes/Raycast/2023-09-21-dynamic-placeholders-automatically-set-the-selection-in-the-right-place-when-ins|Dynamic
   Placeholders : Automatically set the selection in the right place…]]'
+- '[[Changes/Raycast/2023-09-21-root-search-support-searching-apps-by-english-names-when-using-a-non-english-lan|Root
+  Search: Support searching apps by English names when using a non-English language]]'
 - '[[Changes/Descript/2023-10-02-new-view-options-in-drive-view|New View Options in
   Drive View]]'
 source_release: '[[Releases/Descript/descript-2023-10-16-65243a48ec2dd97343eccd6b-ff9e32b2|descript-2023-10-16-65243a48ec2dd97343eccd6b-ff9e32b2]]'
@@ -74,6 +75,8 @@ type: change
 # Docked panels are now remembered
 
 **Descript** · 2023-10-16 · [[Themes/interface-experience|Interface Experience]] · Launch · [Official source](https://feedback.descript.com/changelog/release-version-75) · from [[Releases/Descript/descript-2023-10-16-65243a48ec2dd97343eccd6b-ff9e32b2|Release Version 75]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -99,13 +102,13 @@ type: change
 ## Nearby in Interface Experience
 
 - Earlier: 2023-10-02 · Descript · [[Changes/Descript/2023-10-02-new-view-options-in-drive-view|New View Options in Drive View]]
-- Later: 2023-11-03 · Cursor · [[Changes/Cursor/2023-11-03-chat-scroll-we-got-rid-of-sticky-scroll-to-make-the-chat-easier-to-read|Chat scroll: we got rid of sticky scroll to make the chat easier to read]]
+- Later: 2023-11-02 · Raycast · [[Changes/Raycast/2023-11-02-smarter-quick-ai|Smarter Quick AI]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

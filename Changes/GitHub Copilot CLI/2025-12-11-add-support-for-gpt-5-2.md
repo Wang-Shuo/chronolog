@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 75d4824df69aeb40e9aa961bca484bb585693435701fb00a44ba4615e335423d
+machine_hash: e89fc083bd775af231ffc08e1beb5117eca3dbf61f4a3dc06a8d4ed057478d2e
 product: github-copilot-cli
 product_name: GitHub Copilot CLI
 record:
@@ -43,12 +43,12 @@ record:
   title: Add support for GPT-5.2
   type: change
 related_changes:
+- '[[Changes/ChatGPT/2025-12-11-today-we-re-releasing-gpt-5-2-the-next-upgrade-to-the-gpt-5-series-gpt-5-2-is-sm|Today,
+  we’re releasing GPT-5.2, the next upgrade to the GPT-5 series]]'
 - '[[Changes/Cline/2025-12-11-11-model-support-changes-in-v3-41-0|11 Model Support
   changes in v3.41.0]]'
 - '[[Changes/Codex CLI/2025-12-11-introducing-gpt-5-2-our-latest-frontier-model-with-improvements-across-knowledge|Introducing
   gpt-5.2 our latest frontier model with improvements across knowledge…]]'
-- '[[Changes/Dify/2025-12-11-9-model-support-changes-in-1-11-0|9 Model Support changes
-  in 1.11.0]]'
 source_release: '[[Releases/GitHub Copilot CLI/github-copilot-cli-2025-12-11-v0-0-369-github-269660183-56b3d6bc|github-copilot-cli-2025-12-11-v0-0-369-github-269660183-56b3d6bc]]'
 source_type: github_releases
 theme: model-support
@@ -60,6 +60,8 @@ type: change
 # Add support for GPT-5.2
 
 **GitHub Copilot CLI** · 2025-12-11 · [[Themes/model-support|Model Support]] · [Official source](https://github.com/github/copilot-cli/releases/tag/v0.0.369) · from [[Releases/GitHub Copilot CLI/github-copilot-cli-2025-12-11-v0-0-369-github-269660183-56b3d6bc|0.0.369]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -75,14 +77,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Model Support
 
-- Earlier: 2025-12-11 · Dify · [[Changes/Dify/2025-12-11-9-model-support-changes-in-1-11-0|9 Model Support changes in 1.11.0]]
+- Earlier: 2025-12-11 · Codex CLI · [[Changes/Codex CLI/2025-12-11-introducing-gpt-5-2-our-latest-frontier-model-with-improvements-across-knowledge|Introducing gpt-5.2 our latest frontier model with improvements across knowledge…]]
 - Later: 2025-12-11 · Runway · [[Changes/Runway/2025-12-11-introducing-gen-4-5-the-world-s-best-video-model-now-available-for-all-paid-plan|Gen-4.5]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

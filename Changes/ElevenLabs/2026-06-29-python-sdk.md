@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 6b561d6b8fe4dc4c0a89c47b1b7b91bc899b259c5284a3dc94ac8822002e5354
+machine_hash: 73cb5375a90193cec815bbe11a7e7d0232f8a315f3020e297c5d9623813660b9
 product: elevenlabs
 product_name: ElevenLabs
 record:
@@ -58,10 +58,9 @@ record:
   title: Python SDK
   type: change
 related_changes:
-- '[[Changes/Claude Code/2026-06-26-improved-voice-mode-on-linux-now-distinguishes-no-microphone-from-sox-not-instal|Improved
-  voice mode on Linux]]'
 - '[[Changes/ElevenLabs/2026-06-29-speech-to-text|Speech to Text]]'
 - '[[Changes/ElevenLabs/2026-06-29-javascript-sdk|JavaScript SDK]]'
+- '[[Changes/ElevenLabs/2026-06-29-android-sdk|Android SDK]]'
 source_release: '[[Releases/ElevenLabs/elevenlabs-2026-06-29-2026-06-29-7be10e9c|elevenlabs-2026-06-29-2026-06-29-7be10e9c]]'
 source_type: elevenlabs_changelog
 theme: voice
@@ -73,6 +72,8 @@ type: change
 # Python SDK
 
 **ElevenLabs** · 2026-06-29 · [[Themes/voice|Voice and Audio]] · Launch · [Official source](https://elevenlabs.io/docs/changelog/2026/6/29) · from [[Releases/ElevenLabs/elevenlabs-2026-06-29-2026-06-29-7be10e9c|ElevenLabs updates — 2026-06-29]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -88,9 +89,8 @@ type: change
 - [[Changes/ElevenLabs/2026-06-29-elevenagents|ElevenAgents]] · Agent Mode
 - [[Changes/ElevenLabs/2026-06-29-workspaces|Workspaces]] · Model Support
 - [[Changes/ElevenLabs/2026-06-29-ios-sdk|iOS SDK]] · Mobile and Desktop
-- [[Changes/ElevenLabs/2026-06-29-sdk-releases|SDK Releases]] · Apps and Integrations
 - [[Changes/ElevenLabs/2026-06-29-javascript-sdk|JavaScript SDK]] · Voice and Audio
-- [[Changes/ElevenLabs/2026-06-29-android-sdk|Android SDK]] · Mobile and Desktop
+- [[Changes/ElevenLabs/2026-06-29-android-sdk|Android SDK]] · Voice and Audio
 - [[Changes/ElevenLabs/2026-06-29-elevenagents-a80e26|ElevenAgents]] · Agent Mode
 - [[Changes/ElevenLabs/2026-06-29-speech-to-text-b8f62a|Speech to Text]] · Voice and Audio
 - [[Changes/ElevenLabs/2026-06-29-text-to-speech|Text to Speech]] · Model Support
@@ -108,7 +108,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

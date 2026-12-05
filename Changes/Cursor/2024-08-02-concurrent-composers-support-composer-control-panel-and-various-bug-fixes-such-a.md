@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: fa4d1579483c51011b0898677af59a229cbb24d39186c71a444ebba85d411ba3
+machine_hash: 353240df95b5786b8adde7064bd5f19a80b80d0477dd245cecc29aed4958ab57
 product: cursor
 product_name: Cursor
 record:
@@ -66,6 +66,8 @@ type: change
 # Concurrent composers support, composer control panel, and various bug fixes such…
 
 **Cursor** · 2024-08-02 · [[Themes/agent-mode|Agent Mode]] · [Official source](https://cursor.com/changelog/0-39-x) · from [[Releases/Cursor/cursor-2024-08-02-0-39-x-https-cursor-com-changelog-0-39-x-db22c405|Faster Cursor Tab, More Composer improvements]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -91,7 +93,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

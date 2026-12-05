@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: c1ae9994879fbf614ab8be2962a747854f91ed52718ce78853f6c4aea4169c66
+machine_hash: f849f1bd43426e3e31f7895fdde1821d485af7826f17a5cb8266b66ee34fc038
 product: notion
 product_name: Notion
 record:
@@ -59,6 +59,8 @@ type: change
 # Duplicated items are now appended with automatically incrementing numbers instead…
 
 **Notion** · 2022-01-19 · [[Themes/meeting-notes|Meeting Notes]] · [Official source](https://www.notion.com/releases/2022-01-19) · from [[Releases/Notion/notion-2022-01-19-https-www-notion-com-releases-2022-01-19-18740d1a|Better text editing & copy/paste ⌨️]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,7 +88,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2021-06-29 · Notion · [[Changes/Notion/2021-06-29-embed-sketch-designs-excalidraw-drawings-framer-prototypes|Embed Sketch designs, Excalidraw drawings & Framer prototypes]]
+- Earliest classified record in the tracked set (unreviewed): 2021-06-29 · Notion · [[Changes/Notion/2021-06-29-embed-sketch-designs-excalidraw-drawings-framer-prototypes|Embed Sketch designs, Excalidraw drawings & Framer prototypes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

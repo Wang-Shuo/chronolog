@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: change
-machine_hash: 2f22228b2c312a1c69cf98a837ff81f0bb640e94342ddc0008b76322f13504a2
+machine_hash: 39c81a9d7a8c510cc26e10e53079da762a3723db187b09e2fa0574182d20f29e
 product: google-antigravity
 product_name: Google Antigravity
 record:
@@ -75,6 +75,8 @@ type: change
 # Choose the agent's permissions preset from a picker in the message box
 
 **Google Antigravity** · 2026-10-12 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://antigravity.google/releases?tab=hub&version=2.23.0) · from [[Releases/Google Antigravity/google-antigravity-2026-10-12-rel-hub-2-23-0-8df7d9dc|HUB v2.23.0 — Permissions picker, full-screen media viewer, and .zip attachments]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -108,7 +110,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

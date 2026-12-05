@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: bdad1321e8efd2ded199190c95df4f4a2ea492166835a00c31ec7473167e1865
+machine_hash: 026e33848acf43931191e2a539e4b6b56f62a0b93214c791977ad5ea92070167
 product: kimi-code
 product_name: Kimi Code
 record:
@@ -54,10 +54,10 @@ record:
     picker''s…'
   type: change
 related_changes:
-- '[[Changes/GitHub Copilot CLI/2026-07-10-4-interface-experience-changes-in-v1-0-70|4
-  Interface Experience changes in v1.0.70]]'
 - '[[Changes/Kimi Code/2026-07-10-2-interface-experience-changes-in-kimi-code-0-23-4|2
   Interface Experience changes in Kimi Code 0.23.4]]'
+- '[[Changes/Lovable/2026-07-10-see-project-status-in-your-browser-tab|See project
+  status in your browser tab]]'
 - '[[Changes/Claude Code/2026-07-11-improved-agent-view-pasting-the-same-text-again-now-expands-the-collapsed-pasted|Improved
   agent view]]'
 source_release: '[[Releases/Kimi Code/kimi-code-2026-07-12-0-23-6-0f24ae91|kimi-code-2026-07-12-0-23-6-0f24ae91]]'
@@ -71,6 +71,8 @@ type: change
 # web: Add workspaces by typing an absolute path directly in the workspace picker's…
 
 **Kimi Code** · 2026-07-12 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://github.com/MoonshotAI/kimi-code/blob/main/docs/en/release-notes/changelog.md) · from [[Releases/Kimi Code/kimi-code-2026-07-12-0-23-6-0f24ae91|Kimi Code 0.23.6 (2026-07-12)]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -94,13 +96,13 @@ type: change
 ## Nearby in Interface Experience
 
 - Earlier: 2026-07-11 · Claude Code · [[Changes/Claude Code/2026-07-11-improved-agent-view-pasting-the-same-text-again-now-expands-the-collapsed-pasted|Improved agent view]]
-- Later: 2026-07-13 · Google Antigravity · [[Changes/Google Antigravity/2026-07-13-added-support-for-attaching-and-rendering-plain-text-txt-files-in-conversations|Added support for attaching and rendering plain text (.txt) files in conversations…]]
+- Later: 2026-07-13 · Google Antigravity · [[Changes/Google Antigravity/2026-07-13-queued-messages-plain-text-files-support-and-stability-improvements|Queued messages, plain text files support, and stability improvements]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

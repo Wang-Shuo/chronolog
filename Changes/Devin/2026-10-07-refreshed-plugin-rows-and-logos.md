@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 65986f21f6a565ea676cf9274c9a378e73cbd85dbaf7cd68a1bf9b56da8a7dac
+machine_hash: d0810eb8142c91516b53e1ee72fe0c583e3a747ffe1444bb897ccaa48a4c09d3
 product: devin
 product_name: Devin
 record:
@@ -66,6 +66,8 @@ type: change
 # Refreshed Plugin Rows and Logos
 
 **Devin** · 2026-10-07 · [[Themes/apps-integrations|Apps and Integrations]] · Launch · [Official source](https://docs.devin.ai/release-notes/2026) · from [[Releases/Devin/devin-2026-10-07-2026-10-07-b6b5dd50|Devin updates — 2026-10-07]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -84,7 +86,7 @@ type: change
 - [[Changes/Devin/2026-10-07-analytics|Analytics]] · Editor Experience
 - [[Changes/Devin/2026-10-07-private-key-strings-are-redacted-more-aggressively|Private Key Strings Are Redacted More Aggressively]] · Developer Workflow
 - [[Changes/Devin/2026-10-07-devin-review-permissions|Devin Review Permissions]] · Safety and Privacy
-- [[Changes/Devin/2026-10-07-microsoft-teams|Microsoft Teams]] · Collaboration
+- [[Changes/Devin/2026-10-07-microsoft-teams|Microsoft Teams]] · Interface Experience
 - [[Changes/Devin/2026-10-07-notification-inbox|Notification Inbox]] · Interface Experience
 - [[Changes/Devin/2026-10-07-preview-chips-are-links|Preview Chips Are Links]] · Editor Experience
 - [[Changes/Devin/2026-10-07-slack|Slack]] · Files and Data
@@ -102,7 +104,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

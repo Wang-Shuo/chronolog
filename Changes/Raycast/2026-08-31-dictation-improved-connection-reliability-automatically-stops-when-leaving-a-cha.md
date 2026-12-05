@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: aa5f5b3dedda8f99171428f971916db8aa0c7fc003da7042742a6a7a1672529d
+machine_hash: 2e012c1c20d1f30c7fa69ed9a5b5967200819050b644349e18693ca8b99c590d
 product: raycast
 product_name: Raycast
 record:
@@ -59,6 +59,8 @@ type: change
 # Dictation : Improved connection reliability, automatically stops when leaving…
 
 **Raycast** · 2026-08-31 · [[Themes/voice|Voice and Audio]] · [Official source](https://www.raycast.com/changelog/ios/1-3-6) · from [[Releases/Raycast/raycast-2026-08-31-ios-1-3-6-3c7112fa|Raycast ios 1.3.6]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -88,7 +90,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 0893c0ebce049337ad882fff1465ca577d851f396076823665436736e71ef875
+machine_hash: 24dcca9f7731b7cc0475a0b93a05cc17c6e6b9f98e5d63e67423d666e4fcaa86
 product: wispr-flow
 product_name: Wispr Flow
 record:
@@ -45,12 +45,12 @@ record:
   title: Quality-of-Life Improvements (Desktop)
   type: change
 related_changes:
+- '[[Changes/OpenClaw/2026-09-03-10-mobile-and-desktop-changes-in-v2026-9-1|10 Mobile
+  and Desktop changes in v2026.9.1]]'
 - '[[Changes/Superwhisper/2026-09-03-many-other-macos-27-fixes|Many other macOS 27
   fixes]]'
 - '[[Changes/OpenCode/2026-09-04-desktop-increase-the-open-in-app-icon-size-for-better-visibility|Desktop
   Increase the open-in app icon size for better visibility]]'
-- '[[Changes/Wispr Flow/2026-09-04-import-your-otter-transcripts-to-notetaker-desktop|Import
-  Your Otter Transcripts to Notetaker (Desktop)]]'
 source_release: '[[Releases/Wispr Flow/wispr-flow-2026-09-04-2026-09-04-ccf2eec3|wispr-flow-2026-09-04-2026-09-04-ccf2eec3]]'
 source_type: wispr_flow_changelog
 theme: mobile-desktop
@@ -62,6 +62,8 @@ type: change
 # Quality-of-Life Improvements (Desktop)
 
 **Wispr Flow** · 2026-09-04 · [[Themes/mobile-desktop|Mobile and Desktop]] · Launch · [Official source](https://wisprflow.ai/whats-new#september-4-2026) · from [[Releases/Wispr Flow/wispr-flow-2026-09-04-2026-09-04-ccf2eec3|Wispr Flow updates — 2026-09-04]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -74,7 +76,7 @@ type: change
 ## Also in this release
 
 - [[Changes/Wispr Flow/2026-09-04-for-teams-enterprise-desktop|For Teams & Enterprise (Desktop)]] · Enterprise and Administration
-- [[Changes/Wispr Flow/2026-09-04-import-your-otter-transcripts-to-notetaker-desktop|Import Your Otter Transcripts to Notetaker (Desktop)]] · Mobile and Desktop
+- [[Changes/Wispr Flow/2026-09-04-import-your-otter-transcripts-to-notetaker-desktop|Import Your Otter Transcripts to Notetaker (Desktop)]] · Voice and Audio
 - [[Changes/Wispr Flow/2026-09-04-a-smoother-sign-in-handoff-android|A Smoother Sign-In Handoff (Android)]] · Account and Access
 <!-- chronolog:end -->
 
@@ -88,7 +90,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

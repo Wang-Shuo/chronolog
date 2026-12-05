@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 9b23d712c30a9126d8f40ea875ed302dcd7b85906054036d1fb3957aa88cbc40
+machine_hash: 3b3309653e47e9d2e2588a38a1fe17fad3b9f718c165b7298f75fb43f040b085
 product: v0
 product_name: v0
 record:
@@ -62,6 +62,8 @@ type: change
 # 2 Pricing Model changes in Platform API v2, MCP chat tools…
 
 **v0** · 2026-06-26 · [[Themes/pricing-model|Pricing Model]] · Digest · [Official source](https://v0.app/changelog#2026-06-26) · from [[Releases/v0/v0-2026-06-26-2026-06-26-0ee85750|Platform API v2, MCP chat tools, and Office file attachments]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -97,7 +99,7 @@ Source: https://v0.app/changelog#2026-06-26
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

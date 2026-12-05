@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 8914d00d22221e07c79e35569447ddbb1e542af4df79b5b16ee10f65bef53673
+machine_hash: 4b3f999c9b7e0f3e9b85c396ecb9c879fcbfdc1e803501a94a1694f7dd62f0ce
 product: devin
 product_name: Devin
 record:
@@ -45,11 +45,11 @@ record:
   title: Prefix-based Git Permissions
   type: change
 related_changes:
+- '[[Changes/Dify/2025-11-13-chore-remove-unused-enterprise-bot-from-the-readme-by-crazywoola-in-https-github|chore:
+  remove unused enterprise bot from the readme]]'
 - '[[Changes/v0/2025-11-17-we-launched-a-new-enterprise-page|Enterprise]]'
 - '[[Changes/Cursor/2025-11-21-3-enterprise-and-administration-changes-in-2-1|3 Enterprise
   and Administration changes in 2.1]]'
-- '[[Changes/Devin/2025-11-21-enterprise-api-v2-pagination-limit-update|Enterprise
-  API v2 Pagination Limit Update]]'
 source_release: '[[Releases/Devin/devin-2025-11-21-2025-11-21-d3d6b6ca|devin-2025-11-21-2025-11-21-d3d6b6ca]]'
 source_type: devin_changelog
 theme: enterprise-admin
@@ -61,6 +61,8 @@ type: change
 # Prefix-based Git Permissions
 
 **Devin** · 2025-11-21 · [[Themes/enterprise-admin|Enterprise and Administration]] · Launch · [Official source](https://docs.devin.ai/release-notes/2025) · from [[Releases/Devin/devin-2025-11-21-2025-11-21-d3d6b6ca|Devin updates — 2025-11-21]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -72,7 +74,7 @@ type: change
 <!-- chronolog:begin region="context" -->
 ## Also in this release
 
-- [[Changes/Devin/2025-11-21-enterprise-api-v2-pagination-limit-update|Enterprise API v2 Pagination Limit Update]] · Enterprise and Administration
+- [[Changes/Devin/2025-11-21-enterprise-api-v2-pagination-limit-update|Enterprise API v2 Pagination Limit Update]] · Reliability and Performance
 - [[Changes/Devin/2025-11-21-hebrew-language-support-for-deepwiki|Hebrew Language Support for DeepWiki]] · Collaboration
 - [[Changes/Devin/2025-11-21-mobile-wiki-improvements|Mobile Wiki Improvements]] · Mobile and Desktop
 - [[Changes/Devin/2025-11-21-various-bug-fixes-and-performance-improvements-across-the-platform|Various bug fixes and performance improvements across the platform]] · Reliability and Performance
@@ -91,7 +93,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
+- Earliest classified record in the tracked set (unreviewed): 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

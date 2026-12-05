@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: pricing
-machine_hash: 055e5f9a3a98b9243288c6aacdd54a585c04fad0a8c11d4a7b9fcc4b27a0b117
+machine_hash: ce8dc116c00fedcc43711bf8b659ee613c415c758ea15279873f0531ad3a4b84
 product: manus
 product_name: Manus
 record:
@@ -59,6 +59,8 @@ type: change
 # A one-time bonus of 1,000 credits for all users
 
 **Manus** · 2025-05-11 · [[Themes/pricing-model|Pricing Model]] · Pricing · [Official source](https://www.manus.im/updates) · from [[Releases/Manus/manus-2025-05-11-vyg8gncichygagygbwqajc-c152fe75|Introducing additional free access to Manus]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -84,7 +86,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: b45f8dce1fcddc26905a9f13cbff34b41a641dd2b58cc6884f266dcb61cf9f4f
+machine_hash: bf933c9db1666a0bb4c4ade4494be620da816b6e3e02375aaac11b30e6685f90
 product: openclaw
 product_name: OpenClaw
 record:
@@ -64,6 +64,8 @@ type: change
 # Security release: v2026.10.6 adds remediations for the eMudhra certificate compromise
 
 **OpenClaw** · 2026-10-22 · [[Themes/safety-privacy|Safety and Privacy]] · [Official source](https://docs.openclaw.ai/releases/2026.10.6) · from [[Releases/OpenClaw/openclaw-2026-10-22-v2026-10-6-56379f53|v2026.10.6]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -106,7 +108,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

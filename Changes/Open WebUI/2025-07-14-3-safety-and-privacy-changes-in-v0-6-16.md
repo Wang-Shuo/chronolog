@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: c9e96a2111948355beab2545951afd27958abf39a3e7418d5a794ce4a81fb637
+machine_hash: 5ad47ca8836c2c5bd4ebcf1ce77a19abbdc3abae6a20ee9a196aba6aa672c84b
 product: open-webui
 product_name: Open WebUI
 record:
@@ -52,8 +52,8 @@ record:
   title: 3 Safety and Privacy changes in v0.6.16
   type: change
 related_changes:
-- '[[Changes/Codex CLI/2025-07-08-adds-support-for-a-sandbox-flag-and-makes-some-breaking-changes-to-config-toml-a|Adds
-  support for a --sandbox flag and makes some breaking changes to config.toml…]]'
+- '[[Changes/Notion/2025-07-10-search-gmail-with-enterprise-search|Search Gmail with
+  Enterprise Search]]'
 - '[[Changes/Gemini CLI/2025-07-11-update-terms-of-service-and-privacy-notice-for-clarity-by-jkcinouye-in-https-git|Update
   Terms of Service and Privacy Notice for clarity]]'
 - '[[Changes/Replit/2025-07-11-deployment-privacy-indicators|Deployment privacy indicators]]'
@@ -68,6 +68,8 @@ type: change
 # 3 Safety and Privacy changes in v0.6.16
 
 **Open WebUI** · 2025-07-14 · [[Themes/safety-privacy|Safety and Privacy]] · Digest · [Official source](https://github.com/open-webui/open-webui/releases/tag/v0.6.16) · from [[Releases/Open WebUI/open-webui-2025-07-14-v0-6-16-github-232298341-b0885edf|v0.6.16]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -112,7 +114,7 @@ Source: https://github.com/open-webui/open-webui/releases/tag/v0.6.16
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

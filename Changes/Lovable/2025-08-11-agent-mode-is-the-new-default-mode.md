@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: launch
-machine_hash: a9b026d395891e8be520a671d0eb142e8657e9502b66aac567fff5e40f0274dc
+machine_hash: bf86fff04a13b8c3c9c9e23e2fac1524502a30475eef1d8b40ac7bf9dc8378b5
 product: lovable
 product_name: Lovable
 record:
@@ -68,6 +68,8 @@ type: change
 # Agent Mode is the new default mode**
 
 **Lovable** · 2025-08-11 · [[Themes/agent-mode|Agent Mode]] · Launch · [Official source](https://docs.lovable.dev/changelog) · from [[Releases/Lovable/lovable-2025-08-11-2025-08-11-96795da2|Lovable updates — 2025-08-11]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -81,7 +83,7 @@ type: change
 <!-- chronolog:begin region="context" -->
 ## Also in this release
 
-- [[Changes/Lovable/2025-08-11-lovable-business-plan|Lovable Business plan]] · Enterprise and Administration
+- [[Changes/Lovable/2025-08-11-lovable-business-plan|Lovable Business plan]] · Safety and Privacy
 - [[Changes/Lovable/2025-08-11-project-invites-workflow|Project invites workflow]] · Collaboration
 - [[Changes/Lovable/2025-08-11-real-time-analytics-on-your-lovable-apps|Real-time analytics on your Lovable apps]] · Apps and Integrations
 - [[Changes/Lovable/2025-08-11-visual-edits-v2|Visual edits v2]] · Reliability and Performance
@@ -104,7 +106,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

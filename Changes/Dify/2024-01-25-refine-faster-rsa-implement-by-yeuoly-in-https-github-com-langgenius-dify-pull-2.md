@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 74992243cecf75fcd4fade1d76c095d8878a3933a01ef4288ff08d67749b5843
+machine_hash: 63b9dd77383bc97795b6f8bae0455b5b268073cf9b31f894de65cac4948025e5
 product: dify
 product_name: Dify
 record:
@@ -57,6 +57,8 @@ type: change
 # refine: faster rsa implement
 
 **Dify** · 2024-01-25 · [[Themes/reliability-performance|Reliability and Performance]] · [Official source](https://github.com/langgenius/dify/releases/tag/0.5.1) · from [[Releases/Dify/dify-2024-01-25-0-5-1-github-138569774-95222c7f|v0.5.1]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -84,7 +86,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

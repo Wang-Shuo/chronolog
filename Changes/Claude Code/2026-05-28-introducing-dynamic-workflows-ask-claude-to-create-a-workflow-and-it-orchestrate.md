@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 92ad2c03c2c8c3558f9edbb4c8bcd90eae673ad9b18a4a6e1f2e7303da408118
+machine_hash: 72ed67b7e1a6cd59ca0d5b19f8cecd3afc31a5cb6109a125a91e562ba53691fb
 product: claude-code
 product_name: Claude Code
 record:
@@ -43,6 +43,13 @@ record:
   source_release: claude-code-2026-05-28-v2-1-154-github-330944050-782cdfc9
   source_type: github_releases
   theme: agent-mode
+  theme_review:
+    rationale: 'Capability evidence also supports this primary theme: Orchestrate
+      background dynamic workflows across tens to hundreds of agents.'
+    reviewed_on: '2026-11-10'
+    reviewer: Codex · archived-evidence semantic review
+    source_sha256: f0c591000c7f4010cb7cc30a79e0b1801547882b76702148d952799e25fb7aa4
+    theme: agent-mode
   title: Introducing dynamic workflows
   type: change
 related_changes:
@@ -62,6 +69,8 @@ type: change
 # Introducing dynamic workflows
 
 **Claude Code** · 2026-05-28 · [[Themes/agent-mode|Agent Mode]] · Launch · [Official source](https://github.com/anthropics/claude-code/releases/tag/v2.1.154) · from [[Releases/Claude Code/claude-code-2026-05-28-v2-1-154-github-330944050-782cdfc9|v2.1.154]]
+
+Theme classification reviewed: 2026-11-10 · Codex · archived-evidence semantic review. This is not a capability launch-date review.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -94,7 +103,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

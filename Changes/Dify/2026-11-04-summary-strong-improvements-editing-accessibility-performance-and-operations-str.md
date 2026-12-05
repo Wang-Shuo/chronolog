@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: da3f85001e8156920f3b9b403be1a4c08d4cb6355c740c82e3cfd8246e20796c
+machine_hash: df8157d566830a7eabb85778079d3342f5a8e9e2d9def3d170bd67cb44d9e2ec
 product: dify
 product_name: Dify
 record:
@@ -60,6 +60,7 @@ related_changes:
   Accessibility improvements. Screen reader users now hear a name for every…]]'
 source_release: '[[Releases/Dify/dify-2026-11-04-1-19-0-github-433629888-738006ec|dify-2026-11-04-1-19-0-github-433629888-738006ec]]'
 source_type: github_releases
+superseded: true
 theme: accessibility-localization
 title: summarystrongImprovements · editing, accessibility, performance…
 type: change

@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 417d670cba9fedf481938ce2b984ec04af695269f70eda6f84b46b809ee20131
+machine_hash: e8c3d7f86ba5607d0b1dd0114a8a2dc4f0234d73ef9bd35e036c9acc78b54016
 product: devin
 product_name: Devin
 record:
@@ -75,6 +75,8 @@ type: change
 # Faster Tab Switching
 
 **Devin** · 2026-09-09 · [[Themes/editor-experience|Editor Experience]] · [Official source](https://docs.devin.ai/release-notes/2026) · from [[Releases/Devin/devin-2026-09-09-2026-09-09-1af9b744|Devin updates — 2026-09-09]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -90,7 +92,7 @@ type: change
 - [[Changes/Devin/2026-09-09-marketplace-updates|Marketplace Updates]] · Apps and Integrations
 - [[Changes/Devin/2026-09-09-open-changes-and-pr-files-as-diffs|Open Changes and PR Files as Diffs]] · Editor Experience
 - [[Changes/Devin/2026-09-09-slack-controls-in-the-sidebar|Slack Controls in the Sidebar]] · Interface Experience
-- [[Changes/Devin/2026-09-09-sync-to-teams-from-the-webapp|Sync to Teams from the Webapp]] · Collaboration
+- [[Changes/Devin/2026-09-09-sync-to-teams-from-the-webapp|Sync to Teams from the Webapp]] · Interface Experience
 - [[Changes/Devin/2026-09-09-desktop-tab-on-touch-devices|Desktop Tab on Touch Devices]] · Editor Experience
 - [[Changes/Devin/2026-09-09-grayed-out-templates|Grayed-Out Templates]] · Apps and Integrations
 - [[Changes/Devin/2026-09-09-composer-code-chips|Composer Code Chips]] · Interface Experience
@@ -118,7 +120,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 3f094f9c7607eee71f6f96c25c6306f9954b46f581bbcc3ef9746bd3e48ecb7b
+machine_hash: ad6e89efd31f45cc703e6d2e85849dac4b4068ae9083f67d32969bf4ff94c5be
 product: google-antigravity
 product_name: Google Antigravity
 record:
@@ -66,6 +66,8 @@ type: change
 # 3 Agent Mode changes in HUB v2.15.0 — Custom agent controls…
 
 **Google Antigravity** · 2026-09-18 · [[Themes/agent-mode|Agent Mode]] · Digest · [Official source](https://antigravity.google/releases?tab=hub&version=2.15.0) · from [[Releases/Google Antigravity/google-antigravity-2026-09-18-rel-hub-2-15-0-48b37e09|HUB v2.15.0 — Custom agent controls and keyboard navigation]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -101,7 +103,7 @@ Source: https://antigravity.google/releases?tab=hub&version=2.15.0
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

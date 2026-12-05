@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 3fac80c8eb469810301f424af2786a9e66deedce033f8c18962f1435b029118a
+machine_hash: a2814bae28350651a9b8ed88fc2d23ecffb65fdb9e7c9e659fcfabda78c31baa
 product: cline
 product_name: Cline
 record:
@@ -72,6 +72,8 @@ type: change
 # Add Cerebras as a new API provider with 5 high-performance models including…
 
 **Cline** · 2025-05-28 · [[Themes/reliability-performance|Reliability and Performance]] · [Official source](https://github.com/cline/cline/releases/tag/v3.17.6) · from [[Releases/Cline/cline-2025-05-28-v3-17-6-github-221411446-d46f957a|v3.17.6]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -99,7 +101,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: e5a57db3dc6ef418b3612eaf656a620381dbf724dfef5b2332249e92c06558dd
+machine_hash: fcbbfb4a77bb7b25b0c61dde55926bfe50227da7beff67054b52d37412d81986
 product: replit
 product_name: Replit
 record:
@@ -67,6 +67,8 @@ type: change
 # Plaid connector is live
 
 **Replit** · 2026-04-24 · [[Themes/apps-integrations|Apps and Integrations]] · Launch · [Official source](https://docs.replit.com/updates/2026/04/24/changelog) · from [[Releases/Replit/replit-2026-04-24-2026-04-24-4062672c|Replit updates — 2026-04-24]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -81,24 +83,23 @@ type: change
 ## Also in this release
 
 - [[Changes/Replit/2026-04-24-integrations|Integrations]] · Apps and Integrations
-- [[Changes/Replit/2026-04-24-agent|Agent]] · Agent Mode
 - [[Changes/Replit/2026-04-24-cve-auto-protect-patches-critical-vulnerabilities-automatically|CVE Auto-Protect patches critical vulnerabilities automatically]] · Agent Mode
-- [[Changes/Replit/2026-04-24-add-a-mobile-app-to-older-projects|Add a mobile app to older projects]] · Mobile and Desktop
+- [[Changes/Replit/2026-04-24-add-a-mobile-app-to-older-projects|Add a mobile app to older projects]] · Agent Mode
 - [[Changes/Replit/2026-04-24-security-agent-reviews-your-whole-codebase|Security Agent reviews your whole codebase]] · Model Support
-- [[Changes/Replit/2026-04-24-preview-on-an-ios-simulator-or-android-emulator|Preview on an iOS Simulator or Android Emulator]] · Mobile and Desktop
+- [[Changes/Replit/2026-04-24-preview-on-an-ios-simulator-or-android-emulator|Preview on an iOS Simulator or Android Emulator]] · Agent Mode
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Apps and Integrations
 
 - Earlier: 2026-04-24 · OpenCode · [[Changes/OpenCode/2026-04-24-added-an-experimental-http-api-endpoint-for-mcp-server-status|Added an experimental HTTP API endpoint for MCP server status]]
-- Later: 2026-04-27 · ElevenLabs · [[Changes/ElevenLabs/2026-04-27-sdk-releases|SDK Releases]]
+- Later: 2026-04-27 · Raycast · [[Changes/Raycast/2026-04-27-extensions-restored-ability-to-delete-tokens-by-clicking-in-tag-picker|Extensions : Restored ability to delete tokens by clicking × in tag picker]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

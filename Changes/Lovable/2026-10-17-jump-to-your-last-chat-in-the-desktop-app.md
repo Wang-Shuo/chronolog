@@ -1,23 +1,23 @@
 ---
 card_id: lovable-2026-10-17-523a6d
 date: '2026-10-17'
-description: 'Lovable · 2026-10-17 · Mobile and Desktop: In the [Lovable desktop app](https://docs.lovable.dev/integrations/desktop-app.md#keyboard-shortcuts),
-  tap…'
+description: 'Lovable · 2026-10-17 · Interface Experience: In the [Lovable desktop
+  app](https://docs.lovable.dev/integrations/desktop-app.md#keyboard-shortcuts), tap…'
 diffusion:
-  first_in_tracked: '[[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command
-    + R to insert a speaker label (ctrl + R on Windows)]]'
+  first_in_tracked: '[[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed
+    Sidebar]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 2897
+  lag_days: 2743
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
-  theme: mobile-desktop
+  theme: interface-experience
   tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 12c5e5080d2fa9b2bd3bc5e388f99411c5d9269ffbe959d0bede379506c42a60
+machine_hash: a71bde91713f1a227deaff7fdde87179d3f882c6119d8383ac8c5feb1d0695e6
 product: lovable
 product_name: Lovable
 record:
@@ -42,19 +42,20 @@ record:
   slug: jump-to-your-last-chat-in-the-desktop-app
   source_release: lovable-2026-10-17-2026-10-17-2905e67c
   source_type: lovable_changelog
-  theme: mobile-desktop
+  theme: interface-experience
+  theme_resolution: semantic-boundary-review-v1
   title: Jump to your last chat in the desktop app
   type: change
 related_changes:
-- '[[Changes/ChatGPT/2026-10-16-present-or-export-present-directly-from-chatgpt-on-the-web-export-to-powerpoint|Present
-  or export. Present directly from ChatGPT]]'
-- '[[Changes/Lovable/2026-10-16-removed-tabs-in-the-desktop-app|Removed: tabs in the
-  desktop app]]'
-- '[[Changes/OpenClaw/2026-10-16-replies-on-macos-fixed-a-macos-reply-failure-that-restarted-the-channel-and-repe|Replies
-  on macOS]]'
+- '[[Changes/Raycast/2026-10-16-3-interface-experience-changes-in-raycast-macos-2-8|3
+  Interface Experience changes in Raycast macos 2.8]]'
+- '[[Changes/v0/2026-10-16-2-interface-experience-changes-in-downloads-in-the-code-tab-new-ios|2
+  Interface Experience changes in Downloads in the Code tab, new iOS…]]'
+- '[[Changes/v0/2026-10-16-team-avatar-changes-show-immediately-in-the-scope-switcher-instead-of-a-cached-i|Team
+  avatar changes show immediately in the scope switcher instead of a cached image]]'
 source_release: '[[Releases/Lovable/lovable-2026-10-17-2026-10-17-2905e67c|lovable-2026-10-17-2026-10-17-2905e67c]]'
 source_type: lovable_changelog
-theme: mobile-desktop
+theme: interface-experience
 title: Jump to your last chat in the desktop app
 type: change
 ---
@@ -62,7 +63,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # Jump to your last chat in the desktop app
 
-**Lovable** · 2026-10-17 · [[Themes/mobile-desktop|Mobile and Desktop]] · Launch · [Official source](https://docs.lovable.dev/changelog) · from [[Releases/Lovable/lovable-2026-10-17-2026-10-17-2905e67c|Lovable updates — 2026-10-17]]
+**Lovable** · 2026-10-17 · [[Themes/interface-experience|Interface Experience]] · Launch · [Official source](https://docs.lovable.dev/changelog) · from [[Releases/Lovable/lovable-2026-10-17-2026-10-17-2905e67c|Lovable updates — 2026-10-17]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -78,16 +81,16 @@ type: change
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Mobile and Desktop
+## Nearby in Interface Experience
 
-- Earlier: 2026-10-16 · OpenClaw · [[Changes/OpenClaw/2026-10-16-replies-on-macos-fixed-a-macos-reply-failure-that-restarted-the-channel-and-repe|Replies on macOS]]
-- Later: 2026-10-19 · Claude Code · [[Changes/Claude Code/2026-10-19-windows-improved-git-command-start-up-with-a-standard-git-for-windows-install-by|Windows: Improved git command start-up with a standard Git for Windows install…]]
+- Earlier: 2026-10-16 · v0 · [[Changes/v0/2026-10-16-team-avatar-changes-show-immediately-in-the-scope-switcher-instead-of-a-cached-i|Team avatar changes show immediately in the scope switcher instead of a cached image]]
+- Later: 2026-10-18 · OpenClaw · [[Changes/OpenClaw/2026-10-18-openclaw-2026-10-5-refreshes-the-sidebar-adds-saved-versions-and-undo-to-skill-w|OpenClaw 2026.10.5 refreshes the sidebar, adds saved versions and Undo to Skill…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

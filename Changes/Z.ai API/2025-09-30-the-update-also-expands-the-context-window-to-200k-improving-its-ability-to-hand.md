@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: change
-machine_hash: e9006aefd736886e54846da56b678f25eb367993d335b1236255f4204ac7fcd4
+machine_hash: 8cd955b762837b1310d8be898a121418cbb2078a989e0b998f7a6f119cab6133
 product: zai-api
 product_name: Z.ai API
 record:
@@ -58,6 +58,12 @@ record:
     score: 50
     theme: model-support
   theme_resolution: manual-semantic-rule-v2
+  theme_review:
+    rationale: The archived excerpt supports this product/theme scope.
+    reviewed_on: '2026-11-10'
+    reviewer: Codex · archived-evidence semantic review
+    source_sha256: f049f5f08f8f3cc50dc1e716490efc95058e1661ef84a8a963b7f811179090bf
+    theme: context-window
   title: The update also expands the context window to 200K, improving its ability
     to handle…
   type: change
@@ -80,6 +86,8 @@ type: change
 # The update also expands the context window to 200K, improving its ability to handle…
 
 **Z.ai API** · 2025-09-30 · [[Themes/context-window|Context Window]] · [Official source](https://docs.z.ai/release-notes/new-released) · from [[Releases/Z.ai API/zai-api-2025-09-30-2025-09-30-glm-4-6-beb29588|GLM-4.6]]
+
+Theme classification reviewed: 2026-11-10 · Codex · archived-evidence semantic review. This is not a capability launch-date review.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -91,7 +99,7 @@ type: change
 <!-- chronolog:begin region="context" -->
 ## Also in this release
 
-- [[Changes/Z.ai API/2025-09-30-we-ve-launched-glm-4-6-the-flagship-coding-model-showcasing-enhanced-performance|We’ve launched GLM-4.6, the flagship coding model, showcasing enhanced performance…]] · Reliability and Performance
+- [[Changes/Z.ai API/2025-09-30-we-ve-launched-glm-4-6-the-flagship-coding-model-showcasing-enhanced-performance|We’ve launched GLM-4.6, the flagship coding model, showcasing enhanced performance…]] · Model Support
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
@@ -104,7 +112,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

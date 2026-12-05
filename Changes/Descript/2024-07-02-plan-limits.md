@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: policy
-machine_hash: 854b088ad1815104aed1c9ab878cf6afe747c2cfafeb3af6c402eff05e6b6229
+machine_hash: 06046a51dece07341bbd1d33f335c02fd51c6bc04c023d616f5a2087ba327cd0
 product: descript
 product_name: Descript
 record:
@@ -82,6 +82,8 @@ type: change
 # Plan limits
 
 **Descript** · 2024-07-02 · [[Themes/pricing-model|Pricing Model]] · Policy · [Official source](https://feedback.descript.com/changelog/release-version-93) · from [[Releases/Descript/descript-2024-07-02-668418cb98cc7426793646c1-467c3990|Release Version 93]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -125,7 +127,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

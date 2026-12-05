@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 346c6f5b11852531e4a0e4026d323a1858c23eb684758a4373d0043787c3c51e
+machine_hash: d32b8bb2284680e90ca67c1e3e144f83a5443401fff9902c5626eb85e3d5bf3a
 product: windsurf
 product_name: Windsurf
 record:
@@ -57,6 +57,8 @@ type: change
 # Removed the Explain sparkle button from the editor breadcrumbs
 
 **Windsurf** · 2026-06-16 · [[Themes/editor-experience|Editor Experience]] · [Official source](https://docs.devin.ai/desktop/changelog#v3-2-16) · from [[Releases/Windsurf/windsurf-2026-06-16-v3-2-16-684ac1d4|v3.2.16]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -85,7 +87,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

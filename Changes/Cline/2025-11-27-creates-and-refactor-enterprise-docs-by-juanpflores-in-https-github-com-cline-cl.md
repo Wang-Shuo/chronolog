@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 74231285034dfb8646bf18a86fc094322cbac9b62868ea0bf4a8f43464b0a1e2
+machine_hash: c9b8dbafc77049a30c134c412a4a743ce19844d704e4eb2b7bb849f60772e01c
 product: cline
 product_name: Cline
 record:
@@ -47,6 +47,7 @@ related_changes:
   Looking for an Enterprise Plan((source link)]]'
 source_release: '[[Releases/Cline/cline-2025-11-27-v3-38-3-github-265611552-4d743450|cline-2025-11-27-v3-38-3-github-265611552-4d743450]]'
 source_type: github_releases
+superseded: true
 theme: enterprise-admin
 title: Creates and Refactor Enterprise Docs
 type: change

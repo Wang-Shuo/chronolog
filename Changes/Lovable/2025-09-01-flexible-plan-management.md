@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: pricing
-machine_hash: 53aba2f80e4e5d9ba15f3dfd4e963f9033521ba1da35e3feb6e82ab639602b7a
+machine_hash: 89eed21ca7919120141e37b97b007ca97fa88d315ba0557c773d314616cd679c
 product: lovable
 product_name: Lovable
 record:
@@ -63,6 +63,8 @@ type: change
 # Flexible plan management**
 
 **Lovable** · 2025-09-01 · [[Themes/pricing-model|Pricing Model]] · Pricing · [Official source](https://docs.lovable.dev/changelog) · from [[Releases/Lovable/lovable-2025-09-01-2025-09-01-b1665f28|Lovable updates — 2025-09-01]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -75,7 +77,7 @@ type: change
 ## Also in this release
 
 - [[Changes/Lovable/2025-09-01-track-your-edits-streaks|Track your edits + streaks]] · Editor Experience
-- [[Changes/Lovable/2025-09-01-smarter-seo-for-new-apps|Smarter SEO for new apps]] · Apps and Integrations
+- [[Changes/Lovable/2025-09-01-smarter-seo-for-new-apps|Smarter SEO for new apps]] · Agent Mode
 - [[Changes/Lovable/2025-09-01-security-upgrades|Security upgrades]] · Safety and Privacy
 - [[Changes/Lovable/2025-09-01-clearer-error-feedback|Clearer error feedback]] · Reliability and Performance
 - [[Changes/Lovable/2025-09-01-your-new-lovable-inbox|Your new Lovable Inbox]] · Reliability and Performance
@@ -86,13 +88,13 @@ type: change
 ## Nearby in Pricing Model
 
 - Earlier: 2025-08-29 · Suno · [[Changes/Suno/2025-08-29-help-shape-suno-s-future-by-using-listen-rank-a-new-feature-to-rate-clips-by-oth|Listen and Rank, Earn Free Credits!]]
-- Later: 2025-09-15 · Synthesia · [[Changes/Synthesia/2025-09-15-we-re-thrilled-to-announce-that-express-2-avatars-are-live-across-all-plans-with|Express-2 Avatars are here]]
+- Later: 2025-09-12 · Recraft · [[Changes/Recraft/2025-09-12-we-ve-added-the-ability-to-seamlessly-switch-between-a-personal-account-and-a-te|Personal & Team Workspace switcher]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

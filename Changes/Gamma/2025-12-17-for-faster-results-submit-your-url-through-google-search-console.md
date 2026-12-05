@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: de857f031ba58968acfca131527e519e767d7adf7778954f1b60a66b9773821d
+machine_hash: e9e63d42e2da8d3c13fe69e506ea27a67c8e1cc13ca806eb7a75f61078e548b3
 product: gamma
 product_name: Gamma
 record:
@@ -58,6 +58,8 @@ type: change
 # For faster results, submit your URL through Google Search Console
 
 **Gamma** · 2025-12-17 · [[Themes/reliability-performance|Reliability and Performance]] · [Official source](https://ideas.gamma.app/changelog/make-your-gamma-site-discoverable-on-google) · from [[Releases/Gamma/gamma-2025-12-17-694320f324488379ae62f7aa-7c5b2aeb|Make your Gamma site discoverable on Google]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -83,7 +85,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

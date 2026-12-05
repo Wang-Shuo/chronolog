@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: d2a8c636f27f251f132854a92447f1f1bb31a79396fb4084d0881175c022312a
+machine_hash: bda102a7995e2280f5078d2462f5c8d4523fb1534408987f2b8b240886a6cd35
 product: raycast
 product_name: Raycast
 record:
@@ -41,12 +41,12 @@ record:
   title: 'UI : Aligned date picker icon/indicator treatment with other selects'
   type: change
 related_changes:
-- '[[Changes/Kimi Code/2026-07-02-let-the-web-sidebar-collapse-an-expanded-workspace-session-list-back-to-its-firs|Let
-  the web sidebar collapse an expanded workspace session list back to its first page]]'
-- '[[Changes/Raycast/2026-07-02-ai-added-support-to-search-for-providers-in-model-picker|AI:
-  Added support to search for providers in model picker]]'
 - '[[Changes/Claude Code/2026-07-03-changed-askuserquestion-dialogs-to-no-longer-auto-continue-by-default-opt-into-a|Changed
   AskUserQuestion dialogs to no longer auto-continue by default]]'
+- '[[Changes/Raycast/2026-07-03-file-search-you-can-now-search-contents-of-text-documents-from-within-file-searc|File
+  Search : You can now search contents of text documents from within File Search…]]'
+- '[[Changes/Raycast/2026-07-03-file-search-can-now-help-you-find-files-by-their-text-contents|File
+  Search can now help you find files by their text contents]]'
 source_release: '[[Releases/Raycast/raycast-2026-07-03-windows-0-67-6799247d|raycast-2026-07-03-windows-0-67-6799247d]]'
 source_type: raycast_changelog
 theme: interface-experience
@@ -58,6 +58,8 @@ type: change
 # UI : Aligned date picker icon/indicator treatment with other selects
 
 **Raycast** · 2026-07-03 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://www.raycast.com/changelog/windows/0-67) · from [[Releases/Raycast/raycast-2026-07-03-windows-0-67-6799247d|Raycast windows 0.67]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -71,9 +73,9 @@ type: change
 
 - [[Changes/Raycast/2026-07-03-store-added-ability-to-filter-by-extensions-which-have-ai-extensions|Store : Added ability to filter by extensions which have AI extensions]] · Apps and Integrations
 - [[Changes/Raycast/2026-07-03-windows-management-you-can-now-minimize-current-window-with-the-minimize-command|Windows Management : You can now minimize current window with the Minimize command]] · Developer Workflow
-- [[Changes/Raycast/2026-07-03-file-search-can-now-help-you-find-files-by-their-text-contents-662015|File Search can now help you find files by their text contents]] · Files and Data
+- [[Changes/Raycast/2026-07-03-file-search-can-now-help-you-find-files-by-their-text-contents-662015|File Search can now help you find files by their text contents]] · Interface Experience
 - [[Changes/Raycast/2026-07-03-hotkeys-you-can-now-assign-copilot-key-as-hyper-key|Hotkeys : You can now assign Copilot key as Hyper key]] · Editor Experience
-- [[Changes/Raycast/2026-07-03-file-search-you-can-now-search-contents-of-text-documents-from-within-file-searc-8dbcea|File Search : You can now search contents of text documents from within File Search…]] · Files and Data
+- [[Changes/Raycast/2026-07-03-file-search-you-can-now-search-contents-of-text-documents-from-within-file-searc-8dbcea|File Search : You can now search contents of text documents from within File Search…]] · Interface Experience
 - [[Changes/Raycast/2026-07-03-dictation-push-to-talk-support|Dictation : Push-to-talk support]] · Voice and Audio
 - [[Changes/Raycast/2026-07-03-file-search-new-file-search-index-backend-which-should-improve-indexing-and-sear-f1c1fb|File Search : New File Search index backend, which should improve indexing…]] · Reliability and Performance
 - [[Changes/Raycast/2026-07-03-13-other-changes-in-raycast-windows-0-67|13 other changes in Raycast windows 0.67]] · Other changes
@@ -82,14 +84,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Interface Experience
 
-- Earlier: 2026-07-03 · Claude Code · [[Changes/Claude Code/2026-07-03-changed-askuserquestion-dialogs-to-no-longer-auto-continue-by-default-opt-into-a|Changed AskUserQuestion dialogs to no longer auto-continue by default]]
+- Earlier: 2026-07-03 · Raycast · [[Changes/Raycast/2026-07-03-file-search-can-now-help-you-find-files-by-their-text-contents|File Search can now help you find files by their text contents]]
 - Later: 2026-07-03 · Raycast · [[Changes/Raycast/2026-07-03-ui-aligned-date-picker-icon-indicator-treatment-with-other-selects-cf97f3|UI : Aligned date picker icon/indicator treatment with other selects]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: f20dde0f82816b582836c1298afae072a32d57748d096aa142538ad83549eb7b
+machine_hash: 4556d4561592f42c2e0f8db1238459b22c09e3fb3dceb9852ef812cda6c34f96
 product: google-antigravity
 product_name: Google Antigravity
 record:
@@ -64,6 +64,8 @@ type: change
 # Disabled the Git Push action in repositories without a configured remote, and added…
 
 **Google Antigravity** · 2026-08-26 · [[Themes/developer-workflow|Developer Workflow]] · [Official source](https://antigravity.google/releases?tab=hub&version=2.11.0) · from [[Releases/Google Antigravity/google-antigravity-2026-08-26-rel-hub-2-11-0-9dbc2d81|HUB v2.11.0 — Generative UI and UI improvements]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -94,7 +96,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
+- Earliest classified record in the tracked set (unreviewed): 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

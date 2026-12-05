@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: f6efcd63c6dae15557794e4683ade70b61a812778fc2d194694343378f585178
+machine_hash: df15bd79d65efb0511284b00c0fdabe613f0df4c27639e69d24fbc9fbd507008
 product: codex-cli
 product_name: Codex CLI
 record:
@@ -129,7 +129,8 @@ record:
   title: 44 Apps and Integrations changes in rust-v0.145.0
   type: change
 related_changes:
-- '[[Changes/ElevenLabs/2026-07-20-sdk-releases|SDK Releases]]'
+- '[[Changes/Claude Code/2026-07-20-background-sessions-mcp-and-install-github-app-now-park-a-needs-input-request-in|Background
+  sessions: /mcp and /install-github-app now park…]]'
 - '[[Changes/GitHub Copilot CLI/2026-07-20-10-apps-and-integrations-changes-in-v1-0-72|10
   Apps and Integrations changes in v1.0.72]]'
 - '[[Changes/Claude Code/2026-07-21-capped-the-frontend-design-plugin-suggestion-tip-at-3-lifetime-impressions-inste|Capped
@@ -145,6 +146,8 @@ type: change
 # 44 Apps and Integrations changes in rust-v0.145.0
 
 **Codex CLI** · 2026-07-21 · [[Themes/apps-integrations|Apps and Integrations]] · Digest · [Official source](https://github.com/openai/codex/releases/tag/rust-v0.145.0) · from [[Releases/Codex CLI/codex-cli-2026-07-21-rust-v0-145-0-github-357545274-7be4454f|0.145.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -274,7 +277,7 @@ Source: https://github.com/openai/codex/releases/tag/rust-v0.145.0
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

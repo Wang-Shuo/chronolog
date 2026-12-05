@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 6496f9f83984aa0083c91c416a12caa04a50070da853407b46465308cbc9f4fa
+machine_hash: 7a639a16f03af345e8f623464eb097cda0de9104847eea62128d885c8342a8df
 product: cursor
 product_name: Cursor
 record:
@@ -60,6 +60,8 @@ type: change
 # /models removed. Use /model to see all models or select a model
 
 **Cursor** · 2026-01-16 · [[Themes/model-support|Model Support]] · [Official source](https://cursor.com/changelog/cli-jan-16-2026) · from [[Releases/Cursor/cursor-2026-01-16-cli-agent-modes-and-cloud-handoff-https-cursor-com-changelog-cli-becd78b5|CLI Agent Modes and Cloud Handoff]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -95,7 +97,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

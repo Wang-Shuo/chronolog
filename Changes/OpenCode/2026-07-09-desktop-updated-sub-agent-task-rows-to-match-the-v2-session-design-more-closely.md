@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: change
-machine_hash: cd072b3790a17f17aab4fd5f1eb98b614a124c7e7fc226b5f0921e2716d9b651
+machine_hash: fc1017ae4d85a8d7545f4927852151b3c606d9385664c789b0c106b11cbf8155
 product: opencode
 product_name: OpenCode
 record:
@@ -61,6 +61,8 @@ type: change
 # Desktop Updated sub-agent task rows to match the v2 session design more closely
 
 **OpenCode** · 2026-07-09 · [[Themes/agent-mode|Agent Mode]] · [Official source](https://opencode.ai/changelog/v1.17.18) · from [[Releases/OpenCode/opencode-2026-07-09-v1-17-18-b71f8b4a|v1.17.18 + 1]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,7 +89,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

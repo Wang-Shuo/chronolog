@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 16e62a416afd9209382a6abe30406905a76b11585d6861f7aaa22047e91ffb2a
+machine_hash: 5a9a5ac039ae7d99f837022cc601b0bd74b89413898e6d930f02ae8096737cf1
 product: v0
 product_name: v0
 record:
@@ -64,6 +64,8 @@ type: change
 # 3 Interface Experience changes in Claude Opus 5, direct Figma inspection…
 
 **v0** · 2026-07-31 · [[Themes/interface-experience|Interface Experience]] · Digest · [Official source](https://v0.app/changelog#2026-07-31) · from [[Releases/v0/v0-2026-07-31-2026-07-31-9665255c|Claude Opus 5, direct Figma inspection, and composer prompt history]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -98,7 +100,7 @@ Source: https://v0.app/changelog#2026-07-31
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

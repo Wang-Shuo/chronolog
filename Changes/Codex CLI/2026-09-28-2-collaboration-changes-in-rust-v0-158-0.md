@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: bb9f17289bf60dce72dba6f98b1a0ad76f85e1b331b734d7716309fd7f69dee1
+machine_hash: 1afb42a10b8e3ec166185fd8357fecb8809e09355fb8005db468f2014fb71cc0
 product: codex-cli
 product_name: Codex CLI
 record:
@@ -42,10 +42,10 @@ record:
   title: 2 Collaboration changes in rust-v0.158.0
   type: change
 related_changes:
+- '[[Changes/Devin/2026-09-25-microsoft-teams-attachments-links-and-defaults|Microsoft
+  Teams: Attachments, Links and Defaults]]'
 - '[[Changes/Devin/2026-09-25-microsoft-teams-one-tap-answers-and-reactions|Microsoft
   Teams: One-Tap Answers and Reactions]]'
-- '[[Changes/Devin/2026-09-25-microsoft-teams-approve-network-access-from-the-card|Microsoft
-  Teams: Approve Network Access from the Card]]'
 - '[[Changes/Claude Code/2026-09-28-2-collaboration-changes-in-v2-1-284|2 Collaboration
   changes in v2.1.284]]'
 source_release: '[[Releases/Codex CLI/codex-cli-2026-09-28-rust-v0-158-0-github-397962047-f52f49e7|codex-cli-2026-09-28-rust-v0-158-0-github-397962047-f52f49e7]]'
@@ -59,6 +59,8 @@ type: change
 # 2 Collaboration changes in rust-v0.158.0
 
 **Codex CLI** · 2026-09-28 · [[Themes/collaboration|Collaboration]] · Digest · [Official source](https://github.com/openai/codex/releases/tag/rust-v0.158.0) · from [[Releases/Codex CLI/codex-cli-2026-09-28-rust-v0-158-0-github-397962047-f52f49e7|0.158.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -101,7 +103,7 @@ Source: https://github.com/openai/codex/releases/tag/rust-v0.158.0
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
+- Earliest classified record in the tracked set (unreviewed): 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -1,24 +1,24 @@
 ---
 card_id: lovable-2026-05-18-d61e43
 date: '2026-05-18'
-description: 'Lovable · 2026-05-18 · Apps and Integrations: New Lovable apps created
-  from May 13, 2026 use TanStack Start with server-side rendering by default, except
-  on…'
+description: 'Lovable · 2026-05-18 · Model Support: New Lovable apps created from
+  May 13, 2026 use TanStack Start with server-side rendering by default, except on
+  Enterprise…'
 diffusion:
-  first_in_tracked: '[[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If
-    you have a recording with each speaker with a different microphone, or saved…]]'
+  first_in_tracked: '[[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We
+    made more improvements to the ChatGPT model!]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 2712
+  lag_days: 1225
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
-  theme: apps-integrations
+  theme: model-support
   tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 5d91cc53f22fb095cce9accb8baade930ee830c48e65d3b542bddcc518b93f95
+machine_hash: 1d4f513ab5a79d2eccb764adeb16b8eed9ef0b3ad71df7ea998745dd5a97633c
 product: lovable
 product_name: Lovable
 record:
@@ -51,18 +51,20 @@ record:
   slug: tanstack-start-is-now-the-default-for-new-apps
   source_release: lovable-2026-05-18-2026-05-18-640aaf83
   source_type: lovable_changelog
-  theme: apps-integrations
+  theme: model-support
+  theme_resolution: semantic-boundary-review-v1
   title: TanStack Start is now the default for new apps
   type: change
 related_changes:
-- '[[Changes/Lovable/2026-05-18-lovable-mcp-server-research-preview|Lovable MCP server
-  (research preview)]]'
-- '[[Changes/Lovable/2026-05-18-chat-connectors-heygen|Chat connectors: HeyGen]]'
-- '[[Changes/Lovable/2026-05-18-app-connectors-airtable-attention-brevo-google-search-console-granola-mailgun-no|App
-  connectors: Airtable, Attention, Brevo, Google Search Console, Granola, Mailgun…]]'
+- '[[Changes/Cursor/2026-05-18-composer-2-5-includes-double-usage-for-the-first-week-see-our-model-docs-for-ful|Composer
+  2.5 includes double usage for the first week]]'
+- '[[Changes/Cursor/2026-05-18-it-s-a-substantial-improvement-in-intelligence-and-behavior-over-composer-2-it-i|It''s
+  a substantial improvement in intelligence and behavior over Composer 2]]'
+- '[[Changes/Lovable/2026-05-18-lovable-ai-models-for-app-features|Lovable AI models
+  for app features]]'
 source_release: '[[Releases/Lovable/lovable-2026-05-18-2026-05-18-640aaf83|lovable-2026-05-18-2026-05-18-640aaf83]]'
 source_type: lovable_changelog
-theme: apps-integrations
+theme: model-support
 title: TanStack Start is now the default for new apps
 type: change
 ---
@@ -70,7 +72,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # TanStack Start is now the default for new apps
 
-**Lovable** · 2026-05-18 · [[Themes/apps-integrations|Apps and Integrations]] · Launch · [Official source](https://docs.lovable.dev/changelog) · from [[Releases/Lovable/lovable-2026-05-18-2026-05-18-640aaf83|Lovable updates — 2026-05-18]]
+**Lovable** · 2026-05-18 · [[Themes/model-support|Model Support]] · Launch · [Official source](https://docs.lovable.dev/changelog) · from [[Releases/Lovable/lovable-2026-05-18-2026-05-18-640aaf83|Lovable updates — 2026-05-18]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -90,30 +94,30 @@ type: change
 - [[Changes/Lovable/2026-05-18-security-memory|Security memory]] · Memory and Personalization
 - [[Changes/Lovable/2026-05-18-wiz-security-scanning|Wiz security scanning]] · Safety and Privacy
 - [[Changes/Lovable/2026-05-18-lovable-ai-models-for-app-features|Lovable AI models for app features]] · Model Support
-- [[Changes/Lovable/2026-05-18-build-and-plan-mode-switch|Build and Plan mode switch]] · Agent Mode
 - [[Changes/Lovable/2026-05-18-draw-on-images|Draw on images]] · Context Window
 - [[Changes/Lovable/2026-05-18-workspace-skills|Workspace skills]] · Accessibility and Localization
 - [[Changes/Lovable/2026-05-18-seo-and-ai-search|SEO and AI search]] · Editor Experience
-- [[Changes/Lovable/2026-05-18-lovable-mobile-app|Lovable mobile app]] · Mobile and Desktop
+- [[Changes/Lovable/2026-05-18-lovable-mobile-app|Lovable mobile app]] · Agent Mode
 - [[Changes/Lovable/2026-05-18-app-connectors-airtable-attention-brevo-google-search-console-granola-mailgun-no|App connectors: Airtable, Attention, Brevo, Google Search Console, Granola, Mailgun…]] · Apps and Integrations
 - [[Changes/Lovable/2026-05-18-admin-and-security-updates|Admin and security updates]] · Safety and Privacy
 - [[Changes/Lovable/2026-05-18-github-button-in-editor-top-navigation-the-github-https-docs-lovable-dev-integra|GitHub button in editor top…]] · Interface Experience
 - [[Changes/Lovable/2026-05-18-improvements-and-bug-fixes|Improvements and bug fixes]] · Image Generation
 - [[Changes/Lovable/2026-05-18-improved-github-integration|Improved GitHub integration]] · Apps and Integrations
 - [[Changes/Lovable/2026-05-18-chat-with-lovable-in-telegram|Chat with Lovable in Telegram]] · Apps and Integrations
+- [[Changes/Lovable/2026-05-18-build-and-plan-mode-switch|Build and Plan mode switch]] · Other changes
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Apps and Integrations
+## Nearby in Model Support
 
-- Earlier: 2026-05-18 · ElevenLabs · [[Changes/ElevenLabs/2026-05-18-sdk-releases|SDK Releases]]
-- Later: 2026-05-18 · OpenCode · [[Changes/OpenCode/2026-05-18-core-fix-plugin-tools-using-ask-so-tool-calls-complete-correctly|Core Fix plugin tools using ask so tool calls complete correctly]]
+- Earlier: 2026-05-18 · Cursor · [[Changes/Cursor/2026-05-18-it-s-a-substantial-improvement-in-intelligence-and-behavior-over-composer-2-it-i|It's a substantial improvement in intelligence and behavior over Composer 2]]
+- Later: 2026-05-19 · Claude Code · [[Changes/Claude Code/2026-05-19-resumed-sessions-now-keep-the-model-they-were-using-instead-of-picking-up-anothe|Resumed sessions now keep the model they were using instead of picking up another…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

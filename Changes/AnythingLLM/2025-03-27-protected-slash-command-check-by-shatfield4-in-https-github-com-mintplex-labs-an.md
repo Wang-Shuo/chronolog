@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: a063762fb5dfed43c78635f89245ba54a8b2e2d01eb00aed16658d96aa74a167
+machine_hash: 30bc21669a18999d1be3b70d99be6459379984d7a7413b9bb668ad4bf6a4a126
 product: anythingllm
 product_name: AnythingLLM
 record:
@@ -60,6 +60,8 @@ type: change
 # Protected slash command check
 
 **AnythingLLM** · 2025-03-27 · [[Themes/developer-workflow|Developer Workflow]] · [Official source](https://github.com/Mintplex-Labs/anything-llm/releases/tag/v1.7.8) · from [[Releases/AnythingLLM/anythingllm-2025-03-27-v1-7-8-github-208793104-bed838b8|AnythingLLM v1.7.8]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -81,13 +83,13 @@ type: change
 ## Nearby in Developer Workflow
 
 - Earlier: 2025-03-25 · OpenHands · [[Changes/OpenHands/2025-03-25-reduce-bash-soft-timeout-from-30-to-10-seconds-by-xingyaoww-in-https-github-com|Reduce bash SOFT timeout from 30 to 10 seconds]]
-- Later: 2025-03-27 · Raycast · [[Changes/Raycast/2025-03-27-there-is-now-a-new-quick-open-command-that-opens-any-url-passed-to-root-search|There is now a new Quick Open command that opens any URL passed to root search]]
+- Later: 2025-03-31 · Aider · [[Changes/Aider/2025-03-31-2-developer-workflow-changes-in-v0-80-0|2 Developer Workflow changes in v0.80.0]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
+- Earliest classified record in the tracked set (unreviewed): 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

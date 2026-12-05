@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 0ddcdd42986ce07d4058f0ff0ea84c748a25e614ea089b98bba2876c1e0c45fc
+machine_hash: 78efa676d637f0f5d0917583897ff0b6c01058602e152972517737e93aa59a61
 product: gemini-cli
 product_name: Gemini CLI
 record:
@@ -40,6 +40,12 @@ record:
   theme: safety-privacy
   theme_matches: []
   theme_resolution: manual-semantic-rule-v2
+  theme_review:
+    rationale: The archived excerpt supports this product/theme scope.
+    reviewed_on: '2026-11-10'
+    reviewer: Codex · archived-evidence semantic review
+    source_sha256: b93c0be60cba22d7defe5d35e817c9dada7cf852ef89ea1b966962188c81762a
+    theme: safety-privacy
   title: Add consent flag to Link command
   type: change
 related_changes:
@@ -60,6 +66,8 @@ type: change
 # Add consent flag to Link command
 
 **Gemini CLI** · 2025-12-09 · [[Themes/safety-privacy|Safety and Privacy]] · [Official source](https://github.com/google-gemini/gemini-cli/releases/tag/v0.20.0) · from [[Releases/Gemini CLI/gemini-cli-2025-12-09-v0-20-0-github-268880631-841db492|Release v0.20.0]]
+
+Theme classification reviewed: 2026-11-10 · Codex · archived-evidence semantic review. This is not a capability launch-date review.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -74,8 +82,8 @@ type: change
 - [[Changes/Gemini CLI/2025-12-09-feat-a2a-urgent-fix-process-modelinfo-agent-message-by-cocosheng-g-in-https-gith|feat(a2a): Urgent fix - Process modelInfo agent message]] · Agent Mode
 - [[Changes/Gemini CLI/2025-12-09-8-apps-and-integrations-changes-in-v0-20-0|8 Apps and Integrations changes in v0.20.0]] · Apps and Integrations
 - [[Changes/Gemini CLI/2025-12-09-feat-core-implement-jit-context-manager-and-setting-by-sandytao520-in-https-gith|feat(core): Implement JIT context manager and setting]] · Context Window
-- [[Changes/Gemini CLI/2025-12-09-7-model-support-changes-in-v0-20-0|7 Model Support changes in v0.20.0]] · Model Support
 - [[Changes/Gemini CLI/2025-12-09-feat-core-add-configurable-inactivity-timeout-for-shell-commands-by-galz10-in-ht|feat(core): Add configurable inactivity timeout for shell commands]] · Developer Workflow
+- [[Changes/Gemini CLI/2025-12-09-7-model-support-changes-in-v0-20-0|7 other changes in v0.20.0]] · Other changes
 - [[Changes/Gemini CLI/2025-12-09-23-other-changes-in-v0-20-0|23 other changes in v0.20.0]] · Other changes
 <!-- chronolog:end -->
 
@@ -83,13 +91,13 @@ type: change
 ## Nearby in Safety and Privacy
 
 - Earlier: 2025-12-09 · Codex CLI · [[Changes/Codex CLI/2025-12-09-3-safety-and-privacy-changes-in-rust-v0-66-0|3 Safety and Privacy changes in rust-v0.66.0]]
-- Later: 2025-12-10 · Codex CLI · [[Changes/Codex CLI/2025-12-10-5-safety-and-privacy-changes-in-rust-v0-69-0|5 Safety and Privacy changes in rust-v0.69.0]]
+- Later: 2025-12-09 · v0 · [[Changes/v0/2025-12-09-v0-has-now-automatically-updated-every-react2shell-vulnerable-project-deployed-w|React2Shell Vulnerability Patch]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

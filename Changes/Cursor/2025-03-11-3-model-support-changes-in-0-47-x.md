@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: c605a99a02a71f99c0ffd6f5922d863d4b8eb26f814dbc440b176dcc562f2598
+machine_hash: 9653cfe08614d9a67a1b10c541c3c375a65699f3e1617c668f6067215d98b310
 product: cursor
 product_name: Cursor
 record:
@@ -63,6 +63,8 @@ type: change
 # 3 Model Support changes in 0.47.x
 
 **Cursor** · 2025-03-11 · [[Themes/model-support|Model Support]] · Digest · [Official source](https://cursor.com/changelog/0-47-x) · from [[Releases/Cursor/cursor-2025-03-11-0-47-x-https-cursor-com-changelog-0-47-x-eebf8f2e|Reliability, Keyboard Shortcuts & Early access opt-in]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -100,7 +102,7 @@ Source: https://cursor.com/changelog/0-47-x
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

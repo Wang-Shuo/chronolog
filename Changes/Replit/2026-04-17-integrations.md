@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 6c1c1e5ebc7b806bc01807fc8955cc83f5afe75020a6de4eaf0eb92512665dae
+machine_hash: de96faa4d19b1013e9fb942715abde1b2fa8c3606122ee9cc59b6f2493fff472
 product: replit
 product_name: Replit
 record:
@@ -56,6 +56,8 @@ type: change
 # Integrations
 
 **Replit** · 2026-04-17 · [[Themes/apps-integrations|Apps and Integrations]] · Launch · [Official source](https://docs.replit.com/updates/2026/04/17/changelog) · from [[Releases/Replit/replit-2026-04-17-2026-04-17-97599a7a|Replit updates — 2026-04-17]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -70,7 +72,6 @@ type: change
 - [[Changes/Replit/2026-04-17-custom-groups-for-scim-organizations|Custom groups for SCIM organizations]] · Safety and Privacy
 - [[Changes/Replit/2026-04-17-agent-suggests-follow-up-tasks|Agent suggests follow-up tasks]] · Agent Mode
 - [[Changes/Replit/2026-04-17-teams-and-enterprise|Teams and Enterprise]] · Enterprise and Administration
-- [[Changes/Replit/2026-04-17-agent|Agent]] · Agent Mode
 - [[Changes/Replit/2026-04-17-new-agent-modes-dropdown|New Agent modes dropdown]] · Agent Mode
 - [[Changes/Replit/2026-04-17-claude-opus-4-7-powers-power-mode|Claude Opus 4.7 powers Power mode]] · Model Support
 - [[Changes/Replit/2026-04-17-replit-agent-on-google-cloud-marketplace|Replit Agent on Google Cloud Marketplace]] · Agent Mode
@@ -86,7 +87,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

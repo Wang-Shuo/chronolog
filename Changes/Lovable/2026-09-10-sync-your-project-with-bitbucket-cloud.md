@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 1654da71fe27fe023d74ee87b6714b824613b9d7cab9871110498f70446fa27f
+machine_hash: 87927c81d1e6b2331645122e260b74d9a909e603be2e70b92feb86dcd27ba611
 product: lovable
 product_name: Lovable
 record:
@@ -74,6 +74,8 @@ type: change
 # Sync your project with Bitbucket Cloud
 
 **Lovable** · 2026-09-10 · [[Themes/editor-experience|Editor Experience]] · Launch · [Official source](https://docs.lovable.dev/changelog) · from [[Releases/Lovable/lovable-2026-09-10-2026-09-10-3c3f563a|Lovable updates — 2026-09-10]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,10 +88,10 @@ type: change
 ## Also in this release
 
 - [[Changes/Lovable/2026-09-10-chat-connectors-canva-and-wispr-flow|Chat connectors: Canva and Wispr Flow]] · Apps and Integrations
-- [[Changes/Lovable/2026-09-10-lovable-mcp-now-works-with-grok|Lovable MCP now works with Grok]] · Apps and Integrations
-- [[Changes/Lovable/2026-09-10-see-what-is-inside-a-zip-before-lovable-uses-it|See what is inside a ZIP before Lovable uses it]] · Context Window
+- [[Changes/Lovable/2026-09-10-lovable-mcp-now-works-with-grok|Lovable MCP now works with Grok]] · Account and Access
 - [[Changes/Lovable/2026-09-10-share-your-lovable-invite-link-from-your-phone|Share your Lovable invite link from your phone]] · Pricing Model
 - [[Changes/Lovable/2026-09-10-connect-your-app-to-cloudflare-api|Connect your app to Cloudflare API]] · Apps and Integrations
+- [[Changes/Lovable/2026-09-10-see-what-is-inside-a-zip-before-lovable-uses-it|See what is inside a ZIP before Lovable uses it]] · Other changes
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
@@ -102,7 +104,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

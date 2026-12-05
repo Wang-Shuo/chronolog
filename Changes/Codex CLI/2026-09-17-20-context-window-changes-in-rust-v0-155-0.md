@@ -1,30 +1,20 @@
 ---
 card_id: codex-cli-2026-09-17-d60e56
 date: '2026-09-17'
-description: 'Codex CLI · 2026-09-17 · Context Window: 20 changes in 0.155.0 — Accepted
+description: 'Codex CLI · 2026-09-17 · Other changes: 20 changes in 0.155.0 — Accepted
   prompts are now saved even when compaction fails before a turn starts. (#44487)'
-diffusion:
-  first_in_tracked: '[[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click
-    to select a range]]'
-  inference: No adoption, equivalence, or causation claim.
-  lag_days: 2556
-  relation: same-theme-chronology
-  role: later-observed
-  scope: tracked-products-only
-  theme: context-window
-  tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: d29451d255e32652089d3585e2eec8f94b15ba015c92660dec4791ecfd556fc5
+machine_hash: a74d0a46b3a8d3799fecb162a9624dc8c410152f79d6241bf800e8b4c4ebaad2
 product: codex-cli
 product_name: Codex CLI
 record:
   card_id: codex-cli-2026-09-17-d60e56
   comparison: ''
   date: '2026-09-17'
-  description: 'Codex CLI — 0.155.0: 20 Context Window changes'
+  description: 'Codex CLI — 0.155.0: 20 other changes'
   evidence:
   - quote: Accepted prompts are now saved even when compaction fails before a turn
       starts. (#44487)
@@ -81,27 +71,22 @@ record:
   slug: 20-context-window-changes-in-rust-v0-155-0
   source_release: codex-cli-2026-09-17-rust-v0-155-0-github-391114314-ca085512
   source_type: github_releases
-  theme: context-window
-  title: 20 Context Window changes in rust-v0.155.0
+  theme: uncategorized
+  theme_resolution: semantic-boundary-review-v1
+  theme_review_reason: semantic boundary requires source-context review
+  title: 20 other changes in rust-v0.155.0
   type: change
-related_changes:
-- '[[Changes/GitHub Copilot CLI/2026-09-16-3-context-window-changes-in-v1-0-85|3 Context
-  Window changes in v1.0.85]]'
-- '[[Changes/OpenHands/2026-09-16-test-cover-conversation-context-menu-by-aivong-openhands-in-https-github-com-ope|test:
-  cover conversation context menu]]'
-- '[[Changes/Cline/2026-09-17-long-tasks-now-compact-when-they-actually-need-to-rather-than-running-out-of-roo|Long
-  tasks now compact when they actually need to rather than running out of room]]'
 source_release: '[[Releases/Codex CLI/codex-cli-2026-09-17-rust-v0-155-0-github-391114314-ca085512|codex-cli-2026-09-17-rust-v0-155-0-github-391114314-ca085512]]'
 source_type: github_releases
-theme: context-window
-title: 20 Context Window changes in rust-v0.155.0
+theme: uncategorized
+title: 20 other changes in rust-v0.155.0
 type: change
 ---
 
 <!-- chronolog:begin region="header" -->
-# 20 Context Window changes in rust-v0.155.0
+# 20 other changes in rust-v0.155.0
 
-**Codex CLI** · 2026-09-17 · [[Themes/context-window|Context Window]] · Digest · [Official source](https://github.com/openai/codex/releases/tag/rust-v0.155.0) · from [[Releases/Codex CLI/codex-cli-2026-09-17-rust-v0-155-0-github-391114314-ca085512|0.155.0]]
+**Codex CLI** · 2026-09-17 · Other changes · Digest · [Official source](https://github.com/openai/codex/releases/tag/rust-v0.155.0) · from [[Releases/Codex CLI/codex-cli-2026-09-17-rust-v0-155-0-github-391114314-ca085512|0.155.0]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -170,16 +155,11 @@ Source: https://github.com/openai/codex/releases/tag/rust-v0.155.0
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Context Window
 
-- Earlier: 2026-09-17 · Cline · [[Changes/Cline/2026-09-17-long-tasks-now-compact-when-they-actually-need-to-rather-than-running-out-of-roo|Long tasks now compact when they actually need to rather than running out of room]]
-- Later: 2026-09-18 · Lovable · [[Changes/Lovable/2026-09-18-type-or-to-add-context-and-skills-where-you-type|Type @ or / to add context and skills where you type]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
-## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

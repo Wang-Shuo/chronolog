@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 912e07e5676cf41384e03f3698bbf3f263b258e42cf9c564a7ea920a55e74d28
+machine_hash: b8c7a5cb68ed2c3525ba64129f70952890ec36031600a883cde86a1179e4a68c
 product: devin
 product_name: Devin
 record:
@@ -68,6 +68,8 @@ type: change
 # Attachment Classification by Sensitivity Label
 
 **Devin** · 2026-10-19 · [[Themes/enterprise-admin|Enterprise and Administration]] · Launch · [Official source](https://docs.devin.ai/release-notes/2026) · from [[Releases/Devin/devin-2026-10-19-2026-10-19-dd219c14|Devin updates — 2026-10-19]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,7 +88,7 @@ type: change
 - [[Changes/Devin/2026-10-19-teams-admin-alerts|Teams Admin Alerts]] · Collaboration
 - [[Changes/Devin/2026-10-19-devin-oncall-is-now-generally-available|Devin Oncall Is Now Generally Available]] · Apps and Integrations
 - [[Changes/Devin/2026-10-19-clearer-notice-for-unreviewed-changes|Clearer Notice for Unreviewed Changes]] · Developer Workflow
-- [[Changes/Devin/2026-10-19-teams-tag-mentions|Teams Tag Mentions]] · Collaboration
+- [[Changes/Devin/2026-10-19-teams-tag-mentions|Teams Tag Mentions]] · Apps and Integrations
 - [[Changes/Devin/2026-10-19-recover-a-crashed-session-from-teams|Recover a Crashed Session from Teams]] · Collaboration
 - [[Changes/Devin/2026-10-19-clearer-group-chat-permissions|Clearer Group-chat Permissions]] · Collaboration
 <!-- chronolog:end -->
@@ -101,7 +103,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
+- Earliest classified record in the tracked set (unreviewed): 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

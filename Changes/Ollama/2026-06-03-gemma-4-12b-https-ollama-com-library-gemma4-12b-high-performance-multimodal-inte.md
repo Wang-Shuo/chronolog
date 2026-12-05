@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 96a688496b537048edc52e517378afe0db082d5d664eaa170f233d16c3521845
+machine_hash: 41577d4a8f205d80ef308ab2a546fa912ce3b50b930a681e540a692b7f4e6e5d
 product: ollama
 product_name: Ollama
 record:
@@ -69,6 +69,8 @@ type: change
 # [Gemma 4 12B](https://ollama.com/library/gemma4:12b)
 
 **Ollama** · 2026-06-03 · [[Themes/multimodal|Multimodal Input]] · [Official source](https://github.com/ollama/ollama/releases/tag/v0.30.3) · from [[Releases/Ollama/ollama-2026-06-03-v0-30-3-github-333844544-2ef6ad44|v0.30.3]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -93,7 +95,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

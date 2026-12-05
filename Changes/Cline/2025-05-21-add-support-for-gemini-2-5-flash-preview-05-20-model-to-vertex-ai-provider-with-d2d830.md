@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 47b4b5778723ab41740a9a11e5d93fd5ff4124f96b0d638bbf3f0a8d51dd78ab
+machine_hash: 41cda92250e7b3f02789746eb19097ffd78ad3c6fe55af97b8dccb01290dbd80
 product: cline
 product_name: Cline
 record:
@@ -73,6 +73,8 @@ type: change
 # Add support for Gemini 2.5 Flash Preview 05-20 model to Vertex AI provider…
 
 **Cline** · 2025-05-21 · [[Themes/context-window|Context Window]] · [Official source](https://github.com/cline/cline/releases/tag/v3.16.3) · from [[Releases/Cline/cline-2025-05-21-v3-16-3-github-220188760-3dddbf0f|v3.16.3]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -98,7 +100,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: bfd2e98474237fe9b27d186cfab2da2606cef60b13f3b1a86db11348b22d4a07
+machine_hash: 144f8eea3a8e48bc686b356cc5f5c7b1b524ca938e70001e81a809dbcea75f4a
 product: lovable
 product_name: Lovable
 record:
@@ -47,8 +47,8 @@ record:
   title: Updated community resources**
   type: change
 related_changes:
-- '[[Changes/Z.ai API/2025-09-30-we-ve-launched-glm-4-6-the-flagship-coding-model-showcasing-enhanced-performance|We’ve
-  launched GLM-4.6, the flagship coding model, showcasing enhanced performance…]]'
+- '[[Changes/Windsurf/2025-09-29-devin-features-in-windsurf-stability-improvements-and-a-brand-new-ui|Devin
+  features in Windsurf, stability improvements, and a brand new UI]]'
 - '[[Changes/Gemini CLI/2025-10-01-2-reliability-and-performance-changes-in-v0-7-0|2
   Reliability and Performance changes in v0.7.0]]'
 - '[[Changes/Devin/2025-10-03-ongoing-stability-improvements-and-bug-fixes|Ongoing
@@ -64,6 +64,8 @@ type: change
 # Updated community resources**
 
 **Lovable** · 2025-10-06 · [[Themes/reliability-performance|Reliability and Performance]] · [Official source](https://docs.lovable.dev/changelog) · from [[Releases/Lovable/lovable-2025-10-06-2025-10-06-d7db7508|Lovable updates — 2025-10-06]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -76,7 +78,7 @@ type: change
 ## Also in this release
 
 - [[Changes/Lovable/2025-10-06-lovable-cloud|Lovable Cloud]] · Account and Access
-- [[Changes/Lovable/2025-10-06-turn-your-files-into-apps|Turn your files into apps]] · Apps and Integrations
+- [[Changes/Lovable/2025-10-06-turn-your-files-into-apps|Turn your files into apps]] · Presentation Creation
 - [[Changes/Lovable/2025-10-06-voice-mode|Voice mode]] · Voice and Audio
 - [[Changes/Lovable/2025-10-06-stripe-integration|Stripe integration]] · Apps and Integrations
 - [[Changes/Lovable/2025-10-06-better-workspace-management|Better workspace management]] · Safety and Privacy
@@ -96,7 +98,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

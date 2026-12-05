@@ -7,7 +7,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 875c1bee6b5a91019cc0387c8f38a00c60560cfae6343bb04f91c7350261884b
+machine_hash: b762a69b8c44a0d6335efe887d231b5442fa9e84471c0eb2e297a15869e73104
 product: codex-cli
 product_name: Codex CLI
 record:
@@ -130,9 +130,9 @@ Source: https://github.com/openai/codex/releases/tag/rust-v0.29.0
 ## Also in this release
 
 - [[Changes/Codex CLI/2025-09-03-3071-use-experimental-reasoning-summary|♯3071 Use experimental reasoning summary]] · Model Support
-- [[Changes/Codex CLI/2025-09-03-3089-docs-update-link-to-https-agents-md|♯3089 Docs: update link to (source link)]] · Agent Mode
 - [[Changes/Codex CLI/2025-09-03-3061-show-loading-state-when-search-results-are-pending|♯3061 Show loading state when @ search results are pending]] · Search and Browsing
 - [[Changes/Codex CLI/2025-09-03-2-mobile-and-desktop-changes-in-rust-v0-29-0|2 Mobile and Desktop changes in rust-v0.29.0]] · Mobile and Desktop
+- [[Changes/Codex CLI/2025-09-03-3089-docs-update-link-to-https-agents-md|♯3089 Docs: update link to (source link)]] · Other changes
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->

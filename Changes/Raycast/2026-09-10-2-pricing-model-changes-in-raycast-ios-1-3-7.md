@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 4258cf838aa07194c597ec67f3253336850747a2d0becf1ebbaec94f474be228
+machine_hash: b75c5c4c8dadcb07d58fd495e3f9de514b1e477e8b1e680ef02b20c7c3e37508
 product: raycast
 product_name: Raycast
 record:
@@ -62,6 +62,8 @@ type: change
 # 2 Pricing Model changes in Raycast ios 1.3.7
 
 **Raycast** · 2026-09-10 · [[Themes/pricing-model|Pricing Model]] · Digest · [Official source](https://www.raycast.com/changelog/ios/1-3-7) · from [[Releases/Raycast/raycast-2026-09-10-ios-1-3-7-b3823ae4|Raycast ios 1.3.7]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -94,7 +96,7 @@ Source: https://www.raycast.com/changelog/ios/1-3-7
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: f9126273237d1d5df241f95c75b32646edc4d7f690214e93bb908558023f1efa
+machine_hash: a1810ae410120c3bbafab7c0b913a96a041da032e805ea9fcbb545a734a3fba9
 product: heygen
 product_name: HeyGen
 record:
@@ -62,6 +62,8 @@ type: change
 # Turn any URL, PDF, or topic into a publishable two-host video episode in minutes
 
 **HeyGen** · 2026-07-29 · [[Themes/multimodal|Multimodal Input]] · [Official source](https://heygen.noticeable.news/publications/introducing-video-podcast-in-heygen-apps) · from [[Releases/HeyGen/heygen-2026-07-29-https-heygen-noticeable-news-publications-introducing-video-podc-65edd984|Introducing Video Podcast in HeyGen Apps]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -90,7 +92,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

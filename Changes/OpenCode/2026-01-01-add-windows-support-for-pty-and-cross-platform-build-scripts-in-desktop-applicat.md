@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 21dc40c9144648def6cc0f535f9e2752f1719f69181165bd0d6a27c049bd61c2
+machine_hash: 059188e23123491fbdbbacd179ecddc5e51e44478d416264269b3af98f07b4c8
 product: opencode
 product_name: OpenCode
 record:
@@ -61,6 +61,8 @@ type: change
 # Add Windows support for PTY and cross-platform build scripts in desktop application
 
 **OpenCode** · 2026-01-01 · [[Themes/mobile-desktop|Mobile and Desktop]] · Launch · [Official source](https://opencode.ai/changelog/v1.0.223) · from [[Releases/OpenCode/opencode-2026-01-01-v1-0-223-00deb836|v1.0.223 + 1]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -88,7 +90,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

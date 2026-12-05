@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: d994edaf968ab6ac1679fc5af41efd9fa82af7d646817a1fd6bfd23ec696a283
+machine_hash: 0a1644f38f36b020451fd6ca205a766bab22af67959482cd802c228d80cfdcc0
 product: heygen
 product_name: HeyGen
 record:
@@ -66,6 +66,8 @@ type: change
 # Voice delivery controls
 
 **HeyGen** · 2026-01-20 · [[Themes/voice|Voice and Audio]] · [Official source](https://heygen.noticeable.news/publications/updated-script-panel) · from [[Releases/HeyGen/heygen-2026-01-20-https-heygen-noticeable-news-publications-updated-script-panel-891bb335|Updated Script Panel]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -91,7 +93,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

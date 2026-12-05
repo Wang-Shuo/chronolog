@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 39942b66690035b909a47d0edd0a18c1d32a3c96a6b2f909499118a1a52bc81f
+machine_hash: 8bfb90ded6753c6b9382150c9bb02a2219424b1251111a69692c8b7cbfed18bd
 product: open-webui
 product_name: Open WebUI
 record:
@@ -41,8 +41,8 @@ record:
   title: "\U0001F512 **Security Patches**: Applied necessary security patches"
   type: change
 related_changes:
-- '[[Changes/Raycast/2024-01-10-grabbing-your-text-selection-is-now-faster-when-accessibility-permission-is-enab|Grabbing
-  your text selection is now faster when accessibility permission is enabled]]'
+- '[[Changes/Descript/2024-02-05-quick-recorder-gets-a-major-upgrade-on-macos|Quick
+  Recorder gets a major upgrade on MacOS]]'
 - '[[Changes/Dify/2024-02-28-2-safety-and-privacy-changes-in-0-5-7|2 Safety and Privacy
   changes in 0.5.7]]'
 - '[[Changes/Superwhisper/2024-03-13-if-user-has-completed-onboarding-do-not-continue-prompting-for-accessiblity-perm|If
@@ -58,6 +58,8 @@ type: change
 # 🔒 **Security Patches**: Applied necessary security patches
 
 **Open WebUI** · 2024-04-04 · [[Themes/safety-privacy|Safety and Privacy]] · [Official source](https://github.com/open-webui/open-webui/releases/tag/v0.1.117) · from [[Releases/Open WebUI/open-webui-2024-04-04-v0-1-117-github-149699471-c32be5ac|v0.1.117]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,7 +88,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

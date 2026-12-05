@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: e6c4d71dfbd608837657c074c9c7e18949b3d39aefd4e7eb106f2fd40f5129ea
+machine_hash: ecd84d7b6baca02afcbce28f6137f6ef676cd489b4eec2109293727e7dae6881
 product: ollama
 product_name: Ollama
 record:
@@ -57,6 +57,8 @@ type: change
 # README: add oxi to community integrations
 
 **Ollama** · 2026-10-08 · [[Themes/apps-integrations|Apps and Integrations]] · [Official source](https://github.com/ollama/ollama/releases/tag/v0.40.2) · from [[Releases/Ollama/ollama-2026-10-08-v0-40-2-github-407063639-d2785d50|v0.40.2]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -84,7 +86,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

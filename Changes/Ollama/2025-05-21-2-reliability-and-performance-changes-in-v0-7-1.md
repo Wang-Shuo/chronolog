@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 5244cdffa350b6797d24490846f6d48644827b178a5da41e9e8a6663f9657a89
+machine_hash: 0a56731df5f8fe6e0e63f4e6ebcfccda4858f2a72ab4bc14338843b54b005d1b
 product: ollama
 product_name: Ollama
 record:
@@ -59,6 +59,8 @@ type: change
 # 2 Reliability and Performance changes in v0.7.1
 
 **Ollama** · 2025-05-21 · [[Themes/reliability-performance|Reliability and Performance]] · Digest · [Official source](https://github.com/ollama/ollama/releases/tag/v0.7.1) · from [[Releases/Ollama/ollama-2025-05-21-v0-7-1-github-220192658-4b7cc997|v0.7.1]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -82,13 +84,13 @@ Source: https://github.com/ollama/ollama/releases/tag/v0.7.1
 ## Nearby in Reliability and Performance
 
 - Earlier: 2025-05-19 · Open WebUI · [[Changes/Open WebUI/2025-05-19-admin-signup-logic-admin-self-signup-experience-and-validation-flow-is-smoother|✍️ Admin Signup Logic]]
-- Later: 2025-05-23 · Replit · [[Changes/Replit/2025-05-23-faster-agent-responses|Faster Agent responses]]
+- Later: 2025-05-23 · LM Studio · [[Changes/LM Studio/2025-05-23-add-offload-kv-cache-to-gpu-memory-option-to-model-load-options-and-gpu-settings|Add "Offload KV Cache to GPU Memory" option to model load options and GPU settings]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

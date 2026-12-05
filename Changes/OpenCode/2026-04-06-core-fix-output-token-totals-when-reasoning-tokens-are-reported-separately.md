@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: f0d69823ae3a03bdfe0b7c8e5eed27703add3e6df4cd162e8170544fd4622370
+machine_hash: 7f77b21a98ba2ce620c973c168a4d0140181575713e0bc1c2e299f3576527e72
 product: opencode
 product_name: OpenCode
 record:
@@ -58,6 +58,8 @@ type: change
 # Core Fix output token totals when reasoning tokens are reported separately
 
 **OpenCode** · 2026-04-06 · [[Themes/context-window|Context Window]] · [Official source](https://opencode.ai/changelog/v1.3.17) · from [[Releases/OpenCode/opencode-2026-04-06-v1-3-17-b9ca7e8d|v1.3.17 + 1]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,7 +88,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

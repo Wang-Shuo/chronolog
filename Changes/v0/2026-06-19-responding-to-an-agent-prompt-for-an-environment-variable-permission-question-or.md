@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: change
-machine_hash: 3d5bdde5af56a9d68367a96cd0dd7f51f3cfb06d65d3850d3b7a915f36995d46
+machine_hash: 296c2ea36269d18fd903c6278504e6da082eb8a33f07c7ff0d27216d694e7e01
 product: v0
 product_name: v0
 record:
@@ -66,6 +66,8 @@ type: change
 # Responding to an agent prompt for an environment variable, permission, question…
 
 **v0** · 2026-06-19 · [[Themes/safety-privacy|Safety and Privacy]] · [Official source](https://v0.app/changelog#2026-06-19) · from [[Releases/v0/v0-2026-06-19-2026-06-19-ff036602|Annotations mode, in-form questions, and wallet checkout]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -77,7 +79,7 @@ type: change
 <!-- chronolog:begin region="context" -->
 ## Also in this release
 
-- [[Changes/v0/2026-06-19-annotations-mode-lets-you-click-elements-in-the-preview-to-drop-numbered-comment|Annotations mode lets you click elements in the preview to drop numbered comments…]] · Agent Mode
+- [[Changes/v0/2026-06-19-annotations-mode-lets-you-click-elements-in-the-preview-to-drop-numbered-comment|Annotations mode lets you click elements in the preview to drop numbered comments…]] · Interface Experience
 - [[Changes/v0/2026-06-19-removed-the-enhance-prompt-button-from-the-composer-since-the-models-ask-clarify|Removed the Enhance Prompt button from the composer, since the models ask clarifying…]] · Model Support
 - [[Changes/v0/2026-06-19-anonymous-users-opening-a-shared-or-public-chat-are-no-longer-redirected-to-sign|Anonymous users opening a shared or public chat are no longer redirected to sign…]] · Account and Access
 - [[Changes/v0/2026-06-19-inspect-on-vercel-and-analytics-stay-disabled-until-a-deployment-has-an-inspecto|Inspect on Vercel and Analytics stay disabled until a deployment has an inspector…]] · Editor Experience
@@ -97,7 +99,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

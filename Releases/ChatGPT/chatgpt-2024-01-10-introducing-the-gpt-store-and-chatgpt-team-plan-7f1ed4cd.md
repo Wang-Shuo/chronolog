@@ -2,8 +2,8 @@
 changes_count: 2
 date: '2024-01-10'
 description: 'ChatGPT release Introducing the GPT Store and ChatGPT Team plan on 2024-01-10:
-  2 tracked changes across Apps and Integrations, Collaboration'
-machine_hash: 610cf695ae53ca75f1a0cea4e1128967349bd91c16dae1aacd7948deb3b7fbf6
+  2 tracked changes across Apps and Integrations, Safety and Privacy'
+machine_hash: 3891fff91c66bf57379c5a837ae4def473ea7e8b2c0660eed0b6fd8985bd7fcf
 product: chatgpt
 product_name: ChatGPT
 record:
@@ -44,5 +44,5 @@ Tracked 2 cards from 2 candidate lines.
 ## Change Cards
 <!-- chronolog:begin region="cards" -->
 - [[Changes/ChatGPT/2024-01-10-the-store-features-a-diverse-range-of-gpts-developed-by-our-partners-and-the-com-71db32|Discover what’s trending in the GPT Store]] · Apps and Integrations · Launch
-- [[Changes/ChatGPT/2024-01-10-we-re-launching-a-new-chatgpt-plan-for-teams-of-all-sizes-which-provides-a-secur-c68432|Use ChatGPT alongside your team]] · Collaboration · Launch
+- [[Changes/ChatGPT/2024-01-10-we-re-launching-a-new-chatgpt-plan-for-teams-of-all-sizes-which-provides-a-secur-c68432|Use ChatGPT alongside your team]] · Safety and Privacy · Launch
 <!-- chronolog:end -->

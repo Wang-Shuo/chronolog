@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 9e69e1315cccf9ebf3d410de217dd4432ecffdfe953cdfe1d22663609864f97a
+machine_hash: f35f9eabb6c9e71eff36ad864ec4acd798f0bf7c858f21b263cbf517f78442ce
 product: descript
 product_name: Descript
 record:
@@ -50,6 +50,8 @@ type: change
 # Change gain, with volume automation
 
 **Descript** · 2019-09-18 · [[Themes/automation-scheduling|Automation and Scheduling]] · [Official source](https://feedback.descript.com/changelog/timeline-updates) · from [[Releases/Descript/descript-2019-09-18-5d81d20c4e4e43299ad67279-cdf91bcc|Timeline updates]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -73,7 +75,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry among the 45 tracked products.
+- Earliest classified record among the 45 tracked products (unreviewed; not a capability launch date).
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: bf72de90fefdfa85ee8f1c4bc2489ce22ac0942665172f7b4307dc0fb1e35686
+machine_hash: 8265a81a9a0fc8dcae48e2bc91bfd4e8a0113d3bbad4087d9c75db5837e9a80a
 product: heygen
 product_name: HeyGen
 record:
@@ -74,6 +74,8 @@ type: change
 # Admins can choose whether new avatars are public or private by default
 
 **HeyGen** · 2026-08-07 · [[Themes/collaboration|Collaboration]] · [Official source](https://heygen.noticeable.news/publications/august-2026-enterprise-releases) · from [[Releases/HeyGen/heygen-2026-08-07-https-heygen-noticeable-news-publications-august-2026-enterprise-ee1eb69b|August 2026 Enterprise Releases]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -97,7 +99,7 @@ type: change
 - [[Changes/HeyGen/2026-08-07-a-enterprise-plan-features|A) Enterprise plan features]] · Enterprise and Administration
 - [[Changes/HeyGen/2026-08-07-why-it-matters|Why it matters]] · Enterprise and Administration
 - [[Changes/HeyGen/2026-08-07-advanced-settings-redesign|Advanced settings redesign]] · Voice and Audio
-- [[Changes/HeyGen/2026-08-07-when-users-enable-generate-script-with-ai-they-can-now-specify-the-script-s-goal|When users enable Generate Script with AI , they can now specify the script’s goal…]] · Memory and Personalization
+- [[Changes/HeyGen/2026-08-07-when-users-enable-generate-script-with-ai-they-can-now-specify-the-script-s-goal|When users enable Generate Script with AI , they can now specify the script’s goal…]] · Video Generation
 - [[Changes/HeyGen/2026-08-07-why-it-matters-991e65|Why it matters]] · Enterprise and Administration
 - [[Changes/HeyGen/2026-08-07-video-podcast|Video podcast]] · Voice and Audio
 - [[Changes/HeyGen/2026-08-07-caption-clarity-in-download-modal|Caption clarity in download modal]] · Multimodal Input
@@ -118,7 +120,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
+- Earliest classified record in the tracked set (unreviewed): 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

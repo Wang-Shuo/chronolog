@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: e337c5243d78f958e9b644adbe6314557a723a83e9041469374b1c2a95297d3d
+machine_hash: 41082da578cd11c690301fbdb0a474e5a2ff052832015b1ea34d2904f8512db9
 product: opencode
 product_name: OpenCode
 record:
@@ -66,6 +66,8 @@ type: change
 # 5 Model Support changes in v1.0.219
 
 **OpenCode** · 2025-12-31 · [[Themes/model-support|Model Support]] · Digest · [Official source](https://opencode.ai/changelog/v1.0.219) · from [[Releases/OpenCode/opencode-2025-12-31-v1-0-219-f7284a8f|v1.0.219]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -104,7 +106,7 @@ Source: https://opencode.ai/changelog/v1.0.219
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

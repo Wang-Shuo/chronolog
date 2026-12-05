@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 5d9a1d36b230e64c353de47ddf1eddff5bbf0485da7286dca2730d5dfba105fd
+machine_hash: c77364130cd98434ce91e6cde9ebea9875b71848708c2cb2bd16a37930b78055
 product: heygen
 product_name: HeyGen
 record:
@@ -63,6 +63,8 @@ type: change
 # 2 Voice and Audio changes in Introducing HeyGen Voice…
 
 **HeyGen** · 2026-10-28 · [[Themes/voice|Voice and Audio]] · Digest · [Official source](https://heygen.noticeable.news/publications/introducing-heygen-voice-speech-to-speech) · from [[Releases/HeyGen/heygen-2026-10-28-https-heygen-noticeable-news-publications-introducing-heygen-voi-26b51f40|Introducing HeyGen Voice Speech-to-Speech]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -93,7 +95,7 @@ Source: https://heygen.noticeable.news/publications/introducing-heygen-voice-spe
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

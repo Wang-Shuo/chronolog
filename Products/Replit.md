@@ -14,8 +14,8 @@ coverage:
   url: https://docs.replit.com/updates
 created: '2024-12-13'
 date: '2026-10-30'
-description: 'Replit: 99 archived releases and 476 tracked changes.'
-machine_hash: 2df8a60beca18c5a45b9f357b17191a620faa69ebe481e1ac2a7806af8e250a3
+description: 'Replit: 99 archived releases and 457 tracked changes.'
+machine_hash: a962050b770945d49459eab584028f81fbc06bf0f5c625ee07ce65a2c7f9d0c4
 modified: '2026-10-30'
 product: replit
 product_name: Replit
@@ -24,29 +24,28 @@ tags:
 - product
 title: Replit
 top_themes:
-- agent-mode
 - apps-integrations
+- agent-mode
 - enterprise-admin
 - reliability-performance
 - safety-privacy
 - pricing-model
 - collaboration
-- mobile-desktop
 - model-support
 - editor-experience
+- mobile-desktop
 - account-access
 - interface-experience
 - search-browsing
 - context-window
-- automation-scheduling
 - developer-workflow
-- voice
+- automation-scheduling
 - image-generation
+- voice
 - file-data
 - projects-workspaces
-- multimodal
 - memory
-verbosity_baseline: 4.86
+verbosity_baseline: 4.66
 ---
 
 <!-- chronolog:begin region="header" -->
@@ -86,14 +85,14 @@ No reviewed eras assigned yet. The release archive below is chronological.
 
 ## Themes
 <!-- chronolog:begin region="themes" -->
-- [[Themes/agent-mode|Agent Mode]] · 98 cards · ████████████
-- [[Themes/apps-integrations|Apps and Integrations]] · 94 cards · ████████████
-- [[Themes/enterprise-admin|Enterprise and Administration]] · 62 cards · ████████
-- [[Themes/reliability-performance|Reliability and Performance]] · 31 cards · ████
-- [[Themes/safety-privacy|Safety and Privacy]] · 28 cards · ███
-- [[Themes/pricing-model|Pricing Model]] · 24 cards · ███
-- [[Themes/collaboration|Collaboration]] · 22 cards · ███
-- [[Themes/mobile-desktop|Mobile and Desktop]] · 19 cards · ██
+- [[Themes/apps-integrations|Apps and Integrations]] · 91 cards · ████████████
+- [[Themes/agent-mode|Agent Mode]] · 86 cards · ███████████
+- [[Themes/enterprise-admin|Enterprise and Administration]] · 59 cards · ████████
+- [[Themes/reliability-performance|Reliability and Performance]] · 32 cards · ████
+- [[Themes/safety-privacy|Safety and Privacy]] · 30 cards · ████
+- [[Themes/pricing-model|Pricing Model]] · 27 cards · ████
+- [[Themes/collaboration|Collaboration]] · 19 cards · ███
+- [[Themes/model-support|Model Support]] · 19 cards · ███
 - Other changes · 7 cards
 <!-- chronolog:end -->
 
@@ -108,7 +107,7 @@ No reviewed eras assigned yet. The release archive below is chronological.
 - 2026-09-18 · [[Releases/Replit/replit-2026-09-18-2026-09-18-bb95ac6d|Replit updates — 2026-09-18]] · 2 cards
 - 2026-09-11 · [[Releases/Replit/replit-2026-09-11-2026-09-11-fe1ab3d8|Replit updates — 2026-09-11]] · 3 cards
 - 2026-09-04 · [[Releases/Replit/replit-2026-09-04-2026-09-04-ccf2eec3|Replit updates — 2026-09-04]] · 1 card
-- 2026-08-28 · [[Releases/Replit/replit-2026-08-28-2026-08-28-1fac4f32|Replit updates — 2026-08-28]] · 6 cards
+- 2026-08-28 · [[Releases/Replit/replit-2026-08-28-2026-08-28-1fac4f32|Replit updates — 2026-08-28]] · 5 cards
 <!-- chronolog:end -->
 
 ## Coverage
@@ -227,15 +226,15 @@ Acquisition details, how cards are made and known gaps: [[About]].
 
 <!-- chronolog:begin region="changes" -->
 <details class="disclosure">
-<summary>All tracked changes (476 cards)</summary>
+<summary>All tracked changes (457 cards)</summary>
 
-**2026** · 211 cards
+**2026** · 193 cards
 
 - 2026-10-30 · Agent Mode: [[Changes/Replit/2026-10-30-message-and-create-chats-with-agent|Message and create chats with Agent]]
 - 2026-10-30 · Agent Mode: [[Changes/Replit/2026-10-30-contribute-to-your-company-codebase-with-cloud-agents|Contribute to your company codebase with Cloud Agents]]
 - 2026-10-30 · Model Support: [[Changes/Replit/2026-10-30-gpt-6-1-terra-in-the-model-selector|GPT-6.1 Terra in the model selector]]
 - 2026-10-23 · Agent Mode: [[Changes/Replit/2026-10-23-create-and-update-skills-with-agent|Create and update skills with Agent]]
-- 2026-10-23 · Apps and Integrations: [[Changes/Replit/2026-10-23-keep-your-apps-running-when-credits-run-out|Keep your apps running when credits run out]]
+- 2026-10-23 · Pricing Model: [[Changes/Replit/2026-10-23-keep-your-apps-running-when-credits-run-out|Keep your apps running when credits run out]]
 - 2026-10-23 · Collaboration: [[Changes/Replit/2026-10-23-chat-and-asset-sharing|Chat and asset sharing]]
 - 2026-10-23 · Agent Mode: [[Changes/Replit/2026-10-23-monitoring-agent|Monitoring Agent]]
 - 2026-10-23 · Agent Mode: [[Changes/Replit/2026-10-23-stripe-atlas-on-replit|Stripe Atlas on Replit]]
@@ -243,13 +242,13 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2026-10-16 · Model Support: [[Changes/Replit/2026-10-16-claude-haiku-5-5-in-the-model-selector|Claude Haiku 5.5 in the model selector]]
 - 2026-10-16 · Search and Browsing: [[Changes/Replit/2026-10-16-find-a-replit-solutions-partner|Find a Replit Solutions Partner]]
 - 2026-10-09 · Context Window: [[Changes/Replit/2026-10-09-work-across-projects-from-a-chat|Work across projects from a chat]]
-- 2026-10-09 · Mobile and Desktop: [[Changes/Replit/2026-10-09-replit-desktop-windows-preview-with-microsoft-and-nvidia|Replit Desktop Windows preview with Microsoft and NVIDIA]]
+- 2026-10-09 · Safety and Privacy: [[Changes/Replit/2026-10-09-replit-desktop-windows-preview-with-microsoft-and-nvidia|Replit Desktop Windows preview with Microsoft and NVIDIA]]
 - 2026-10-09 · Automation and Scheduling: [[Changes/Replit/2026-10-09-create-and-manage-tiktok-ads|Create and manage TikTok Ads]]
 - 2026-10-02 · Interface Experience: [[Changes/Replit/2026-10-02-new-settings-page|New Settings page]]
 - 2026-10-02 · Enterprise and Administration: [[Changes/Replit/2026-10-02-workspace-settings|Workspace settings]]
 - 2026-10-02 · Model Support: [[Changes/Replit/2026-10-02-new-models-from-openai-and-anthropic|New models from OpenAI and Anthropic]]
 - 2026-10-02 · Apps and Integrations: [[Changes/Replit/2026-10-02-jev-is-now-available-through-replit-ai-integrations|Jev is now available through Replit AI Integrations]]
-- 2026-09-25 · Apps and Integrations: [[Changes/Replit/2026-09-25-build-apps-for-meta-devices|Build apps for Meta devices]]
+- 2026-09-25 · Agent Mode: [[Changes/Replit/2026-09-25-build-apps-for-meta-devices|Build apps for Meta devices]]
 - 2026-09-25 · Safety and Privacy: [[Changes/Replit/2026-09-25-control-access-to-design-systems-and-slide-templates|Control access to design systems and slide templates]]
 - 2026-09-25 · Apps and Integrations: [[Changes/Replit/2026-09-25-create-replit-apps-through-muse|Create Replit apps through Muse]]
 - 2026-09-25 · Apps and Integrations: [[Changes/Replit/2026-09-25-build-and-test-airwallex-integrations|Build and test Airwallex integrations]]
@@ -260,7 +259,6 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2026-09-11 · Apps and Integrations: [[Changes/Replit/2026-09-11-use-replit-from-desktop-mcp-clients|Use Replit from desktop MCP clients]]
 - 2026-09-11 · Apps and Integrations: [[Changes/Replit/2026-09-11-use-managed-postgresql-in-databricks-apps|Use managed PostgreSQL in Databricks Apps]]
 - 2026-09-04 · Agent Mode: [[Changes/Replit/2026-09-04-understand-app-usage-with-project-analytics|Understand app usage with Project Analytics]]
-- 2026-08-28 · Agent Mode: [[Changes/Replit/2026-08-28-agent|Agent]]
 - 2026-08-28 · Apps and Integrations: [[Changes/Replit/2026-08-28-integrations|Integrations]]
 - 2026-08-28 · Agent Mode: [[Changes/Replit/2026-08-28-find-your-first-customers-with-growth-skills|Find your first customers with Growth Skills]]
 - 2026-08-28 · Model Support: [[Changes/Replit/2026-08-28-intelligent-model-routing-for-enterprise|Intelligent model routing for Enterprise]]
@@ -273,7 +271,6 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2026-08-21 · Enterprise and Administration: [[Changes/Replit/2026-08-21-teams-and-enterprise|Teams and Enterprise]]
 - 2026-08-21 · Automation and Scheduling: [[Changes/Replit/2026-08-21-automate-recurring-work-with-routines|Automate recurring work with Routines]]
 - 2026-08-21 · Safety and Privacy: [[Changes/Replit/2026-08-21-run-black-box-pen-tests|Run black-box pen tests]]
-- 2026-08-21 · Agent Mode: [[Changes/Replit/2026-08-21-agent|Agent]]
 - 2026-08-14 · Interface Experience: [[Changes/Replit/2026-08-14-choose-a-workspace-region|Choose a workspace region]]
 - 2026-08-14 · Enterprise and Administration: [[Changes/Replit/2026-08-14-teams-and-enterprise|Teams and Enterprise]]
 - 2026-08-14 · Apps and Integrations: [[Changes/Replit/2026-08-14-integrations|Integrations]]
@@ -284,14 +281,12 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2026-08-14 · Apps and Integrations: [[Changes/Replit/2026-08-14-connect-more-mcp-servers|Connect more MCP servers]]
 - 2026-08-14 · Account and Access: [[Changes/Replit/2026-08-14-migrate-to-clerk-auth|Migrate to Clerk Auth]]
 - 2026-08-07 · Enterprise and Administration: [[Changes/Replit/2026-08-07-teams-and-enterprise|Teams and Enterprise]]
-- 2026-08-07 · Agent Mode: [[Changes/Replit/2026-08-07-agent|Agent]]
 - 2026-08-07 · Safety and Privacy: [[Changes/Replit/2026-08-07-security-scan-while-you-build|Security scan while you build]]
 - 2026-08-07 · Account and Access: [[Changes/Replit/2026-08-07-build-with-sso|Build with SSO]]
 - 2026-08-07 · Pricing Model: [[Changes/Replit/2026-08-07-move-projects-between-workspaces|Move projects between workspaces]]
 - 2026-07-31 · Model Support: [[Changes/Replit/2026-07-31-choose-agent-s-primary-model|Choose Agent's primary model]]
 - 2026-07-31 · Projects and Workspaces: [[Changes/Replit/2026-07-31-a-rebuilt-usage-page|A rebuilt usage page]]
 - 2026-07-31 · Enterprise and Administration: [[Changes/Replit/2026-07-31-stay-signed-in-longer|Stay signed in longer]]
-- 2026-07-31 · Agent Mode: [[Changes/Replit/2026-07-31-agent|Agent]]
 - 2026-07-31 · Apps and Integrations: [[Changes/Replit/2026-07-31-connect-more-mcp-servers|Connect more MCP servers]]
 - 2026-07-31 · Pricing Model: [[Changes/Replit/2026-07-31-billing|Billing]]
 - 2026-07-31 · Enterprise and Administration: [[Changes/Replit/2026-07-31-teams-and-enterprise|Teams and Enterprise]]
@@ -310,14 +305,13 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2026-07-03 · Agent Mode: [[Changes/Replit/2026-07-03-sell-in-your-app-with-whop|Sell in your app with Whop]]
 - 2026-07-03 · Apps and Integrations: [[Changes/Replit/2026-07-03-integrations|Integrations]]
 - 2026-07-03 · Pricing Model: [[Changes/Replit/2026-07-03-billing|Billing]]
-- 2026-07-03 · Mobile and Desktop: [[Changes/Replit/2026-07-03-the-redesigned-replit-desktop-app|The redesigned Replit Desktop App]]
+- 2026-07-03 · Agent Mode: [[Changes/Replit/2026-07-03-the-redesigned-replit-desktop-app|The redesigned Replit Desktop App]]
 - 2026-07-03 · Pricing Model: [[Changes/Replit/2026-07-03-downgrade-from-pro-to-core-in-one-step|Downgrade from Pro to Core in one step]]
 - 2026-06-26 · Enterprise and Administration: [[Changes/Replit/2026-06-26-multiple-workspaces-for-scim-customers|Multiple workspaces for SCIM customers]]
 - 2026-06-26 · Apps and Integrations: [[Changes/Replit/2026-06-26-use-replit-from-slack|Use Replit from Slack]]
 - 2026-06-26 · Apps and Integrations: [[Changes/Replit/2026-06-26-a-new-integrations-experience|A new Integrations experience]]
 - 2026-06-26 · Enterprise and Administration: [[Changes/Replit/2026-06-26-teams-and-enterprise|Teams and Enterprise]]
 - 2026-06-26 · Apps and Integrations: [[Changes/Replit/2026-06-26-integrations|Integrations]]
-- 2026-06-19 · Agent Mode: [[Changes/Replit/2026-06-19-agent|Agent]]
 - 2026-06-19 · Enterprise and Administration: [[Changes/Replit/2026-06-19-invite-external-guests-to-enterprise-workspaces|Invite external guests to Enterprise workspaces]]
 - 2026-06-19 · Apps and Integrations: [[Changes/Replit/2026-06-19-use-replit-from-claude|Use Replit from Claude]]
 - 2026-06-19 · Apps and Integrations: [[Changes/Replit/2026-06-19-new-mcp-servers-apollo-and-black-forest-labs|New MCP servers: Apollo and Black Forest Labs]]
@@ -327,7 +321,6 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2026-06-12 · Safety and Privacy: [[Changes/Replit/2026-06-12-security|Security]]
 - 2026-06-12 · Files and Data: [[Changes/Replit/2026-06-12-add-visual-references-when-you-generate-media-on-canvas|Add visual references when you generate media on Canvas]]
 - 2026-06-12 · Safety and Privacy: [[Changes/Replit/2026-06-12-choose-which-production-alerts-reach-your-inbox|Choose which production alerts reach your inbox]]
-- 2026-06-12 · Agent Mode: [[Changes/Replit/2026-06-12-agent|Agent]]
 - 2026-06-12 · Agent Mode: [[Changes/Replit/2026-06-12-customize-agent-with-workspace-instructions-and-skills|Customize Agent with workspace instructions and skills]]
 - 2026-06-12 · Agent Mode: [[Changes/Replit/2026-06-12-block-malicious-packages-with-package-firewall|Block malicious packages with Package Firewall]]
 - 2026-06-12 · Reliability and Performance: [[Changes/Replit/2026-06-12-faster-slide-import-and-export|Faster slide import and export]]
@@ -336,53 +329,44 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2026-06-05 · Pricing Model: [[Changes/Replit/2026-06-05-billing|Billing]]
 - 2026-06-05 · Apps and Integrations: [[Changes/Replit/2026-06-05-integrations|Integrations]]
 - 2026-06-05 · Agent Mode: [[Changes/Replit/2026-06-05-improve-your-search-ranking-with-seo-agent|Improve your search ranking with SEO Agent]]
-- 2026-06-05 · Agent Mode: [[Changes/Replit/2026-06-05-agent|Agent]]
-- 2026-06-05 · Apps and Integrations: [[Changes/Replit/2026-06-05-build-data-apps-on-microsoft-fabric|Build data apps on Microsoft Fabric]]
+- 2026-06-05 · Account and Access: [[Changes/Replit/2026-06-05-build-data-apps-on-microsoft-fabric|Build data apps on Microsoft Fabric]]
 - 2026-05-29 · Apps and Integrations: [[Changes/Replit/2026-05-29-integrations|Integrations]]
 - 2026-05-29 · Pricing Model: [[Changes/Replit/2026-05-29-generate-3d-models-with-the-tripo3d-connector|Generate 3D models with the Tripo3D connector]]
 - 2026-05-29 · Pricing Model: [[Changes/Replit/2026-05-29-billing|Billing]]
 - 2026-05-29 · Files and Data: [[Changes/Replit/2026-05-29-generate-media-right-on-canvas|Generate media right on Canvas]]
 - 2026-05-29 · Enterprise and Administration: [[Changes/Replit/2026-05-29-upgrade-to-enterprise-without-leaving-replit|Upgrade to Enterprise without leaving Replit]]
 - 2026-05-29 · Agent Mode: [[Changes/Replit/2026-05-29-agent-can-generate-music-sound-effects-and-speech|Agent can generate music, sound effects, and speech]]
-- 2026-05-29 · Agent Mode: [[Changes/Replit/2026-05-29-agent|Agent]]
-- 2026-05-29 · Enterprise and Administration: [[Changes/Replit/2026-05-29-teams-and-enterprise|Teams and Enterprise]]
 - 2026-05-22 · Apps and Integrations: [[Changes/Replit/2026-05-22-two-new-connectors-quiver-ai-and-browserbase|Two new connectors: Quiver AI and Browserbase]]
-- 2026-05-22 · Agent Mode: [[Changes/Replit/2026-05-22-agent|Agent]]
 - 2026-05-22 · Automation and Scheduling: [[Changes/Replit/2026-05-22-cleaner-task-settings-dropdown|Cleaner task settings dropdown]]
 - 2026-05-22 · Apps and Integrations: [[Changes/Replit/2026-05-22-integrations|Integrations]]
 - 2026-05-22 · Editor Experience: [[Changes/Replit/2026-05-22-layout-controls-in-the-visual-editor|Layout controls in the Visual Editor]]
 - 2026-05-22 · Agent Mode: [[Changes/Replit/2026-05-22-agent-settings-stay-yours-in-shared-projects|Agent settings stay yours in shared projects]]
 - 2026-05-22 · Agent Mode: [[Changes/Replit/2026-05-22-agent-suggests-power-mode-when-you-re-stuck|Agent suggests Power Mode when you're stuck]]
-- 2026-05-15 · Agent Mode: [[Changes/Replit/2026-05-15-agent|Agent]]
 - 2026-05-15 · Apps and Integrations: [[Changes/Replit/2026-05-15-four-new-mcp-servers-in-the-directory|Four new MCP servers in the directory]]
 - 2026-05-15 · Apps and Integrations: [[Changes/Replit/2026-05-15-nine-new-connectors-ready-to-use-out-of-the-box|Nine new connectors ready to use out of the box]]
 - 2026-05-15 · Apps and Integrations: [[Changes/Replit/2026-05-15-integrations|Integrations]]
 - 2026-05-15 · Enterprise and Administration: [[Changes/Replit/2026-05-15-teams-and-enterprise|Teams and Enterprise]]
 - 2026-05-15 · Enterprise and Administration: [[Changes/Replit/2026-05-15-per-user-spend-limits-for-enterprise-workspaces|Per-user spend limits for Enterprise workspaces]]
 - 2026-05-15 · Files and Data: [[Changes/Replit/2026-05-15-export-canvas-frames-as-pngs|Export Canvas frames as PNGs]]
-- 2026-05-15 · Enterprise and Administration: [[Changes/Replit/2026-05-15-buy-enterprise-online-with-automated-sso-setup|Buy Enterprise online with automated SSO setup]]
+- 2026-05-15 · Pricing Model: [[Changes/Replit/2026-05-15-buy-enterprise-online-with-automated-sso-setup|Buy Enterprise online with automated SSO setup]]
 - 2026-05-08 · Apps and Integrations: [[Changes/Replit/2026-05-08-speaker-notes-and-presenter-view-in-slide-decks|Speaker notes and Presenter view in Slide Decks]]
 - 2026-05-08 · Safety and Privacy: [[Changes/Replit/2026-05-08-workspace-security-center-2-0|Workspace Security Center 2.0]]
 - 2026-05-08 · Agent Mode: [[Changes/Replit/2026-05-08-agent-accepts-svg-uploads|Agent accepts SVG uploads]]
-- 2026-05-08 · Agent Mode: [[Changes/Replit/2026-05-08-agent|Agent]]
 - 2026-05-08 · Context Window: [[Changes/Replit/2026-05-08-external-access-tokens-for-private-deployments|External access tokens for Private Deployments]]
 - 2026-05-08 · Agent Mode: [[Changes/Replit/2026-05-08-new-animated-icons-for-agent-modes|New animated icons for Agent modes]]
 - 2026-05-08 · Account and Access: [[Changes/Replit/2026-05-08-private-publishing-for-everyone|Private publishing for everyone]]
-- 2026-05-01 · Apps and Integrations: [[Changes/Replit/2026-05-01-replit-app-monitoring-keeps-an-eye-on-your-published-apps|Replit App Monitoring keeps an eye on your published apps]]
-- 2026-05-01 · Agent Mode: [[Changes/Replit/2026-05-01-agent|Agent]]
+- 2026-05-01 · Agent Mode: [[Changes/Replit/2026-05-01-replit-app-monitoring-keeps-an-eye-on-your-published-apps|Replit App Monitoring keeps an eye on your published apps]]
 - 2026-05-01 · Agent Mode: [[Changes/Replit/2026-05-01-create-full-slide-decks-with-agent|Create full Slide Decks with Agent]]
-- 2026-04-24 · Mobile and Desktop: [[Changes/Replit/2026-04-24-preview-on-an-ios-simulator-or-android-emulator|Preview on an iOS Simulator or Android Emulator]]
+- 2026-04-24 · Agent Mode: [[Changes/Replit/2026-04-24-preview-on-an-ios-simulator-or-android-emulator|Preview on an iOS Simulator or Android Emulator]]
 - 2026-04-24 · Model Support: [[Changes/Replit/2026-04-24-security-agent-reviews-your-whole-codebase|Security Agent reviews your whole codebase]]
-- 2026-04-24 · Mobile and Desktop: [[Changes/Replit/2026-04-24-add-a-mobile-app-to-older-projects|Add a mobile app to older projects]]
+- 2026-04-24 · Agent Mode: [[Changes/Replit/2026-04-24-add-a-mobile-app-to-older-projects|Add a mobile app to older projects]]
 - 2026-04-24 · Apps and Integrations: [[Changes/Replit/2026-04-24-plaid-connector-is-live|Plaid connector is live]]
 - 2026-04-24 · Agent Mode: [[Changes/Replit/2026-04-24-cve-auto-protect-patches-critical-vulnerabilities-automatically|CVE Auto-Protect patches critical vulnerabilities automatically]]
-- 2026-04-24 · Agent Mode: [[Changes/Replit/2026-04-24-agent|Agent]]
 - 2026-04-24 · Apps and Integrations: [[Changes/Replit/2026-04-24-integrations|Integrations]]
 - 2026-04-17 · Apps and Integrations: [[Changes/Replit/2026-04-17-integrations|Integrations]]
 - 2026-04-17 · Agent Mode: [[Changes/Replit/2026-04-17-replit-agent-on-google-cloud-marketplace|Replit Agent on Google Cloud Marketplace]]
 - 2026-04-17 · Model Support: [[Changes/Replit/2026-04-17-claude-opus-4-7-powers-power-mode|Claude Opus 4.7 powers Power mode]]
 - 2026-04-17 · Agent Mode: [[Changes/Replit/2026-04-17-new-agent-modes-dropdown|New Agent modes dropdown]]
-- 2026-04-17 · Agent Mode: [[Changes/Replit/2026-04-17-agent|Agent]]
 - 2026-04-17 · Enterprise and Administration: [[Changes/Replit/2026-04-17-teams-and-enterprise|Teams and Enterprise]]
 - 2026-04-17 · Agent Mode: [[Changes/Replit/2026-04-17-agent-suggests-follow-up-tasks|Agent suggests follow-up tasks]]
 - 2026-04-17 · Safety and Privacy: [[Changes/Replit/2026-04-17-custom-groups-for-scim-organizations|Custom groups for SCIM organizations]]
@@ -391,19 +375,16 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2026-04-10 · Pricing Model: [[Changes/Replit/2026-04-10-razorpay-payments-for-india|Razorpay payments for India]]
 - 2026-04-10 · Apps and Integrations: [[Changes/Replit/2026-04-10-databricks-apps-integration|Databricks Apps integration]]
 - 2026-04-10 · Apps and Integrations: [[Changes/Replit/2026-04-10-connectors-available-on-all-paid-plans|Connectors available on all paid plans]]
-- 2026-04-10 · Agent Mode: [[Changes/Replit/2026-04-10-agent|Agent]]
 - 2026-04-10 · Reliability and Performance: [[Changes/Replit/2026-04-10-choose-where-your-app-runs-with-publishing-geography|Choose where your app runs with publishing geography]]
 - 2026-04-10 · Apps and Integrations: [[Changes/Replit/2026-04-10-revenuecat-app-store-connect-sync|RevenueCat App Store Connect sync]]
 - 2026-04-10 · Pricing Model: [[Changes/Replit/2026-04-10-past-invoices-in-usage-page|Past invoices in usage page]]
 - 2026-04-03 · Image Generation: [[Changes/Replit/2026-04-03-stock-and-ai-generated-images-in-library|Stock and AI-generated images in Library]]
-- 2026-04-03 · Agent Mode: [[Changes/Replit/2026-04-03-agent|Agent]]
 - 2026-03-27 · Reliability and Performance: [[Changes/Replit/2026-03-27-application-level-analytics|Application-level analytics]]
 - 2026-03-20 · Enterprise and Administration: [[Changes/Replit/2026-03-20-enterprise-audit-log-portal|Enterprise Audit Log Portal]]
 - 2026-03-20 · Mobile and Desktop: [[Changes/Replit/2026-03-20-replit-pwa-on-microsoft-app-store|Replit PWA on Microsoft App Store]]
 - 2026-03-20 · Agent Mode: [[Changes/Replit/2026-03-20-empty-project-creation|Empty project creation]]
 - 2026-03-20 · Enterprise and Administration: [[Changes/Replit/2026-03-20-teams-and-enterprise|Teams and Enterprise]]
 - 2026-03-13 · Agent Mode: [[Changes/Replit/2026-03-13-introducing-replit-agent-4|Introducing Replit Agent 4]]
-- 2026-03-13 · Agent Mode: [[Changes/Replit/2026-03-13-agent|Agent]]
 - 2026-03-06 · Interface Experience: [[Changes/Replit/2026-03-06-ai-chat-message-truncation|AI Chat message truncation]]
 - 2026-03-06 · Apps and Integrations: [[Changes/Replit/2026-03-06-revenuecat-integration-now-generally-available|RevenueCat integration now generally available]]
 - 2026-03-06 · Enterprise and Administration: [[Changes/Replit/2026-03-06-teams-and-enterprise|Teams and Enterprise]]
@@ -436,14 +417,14 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2026-01-23 · Automation and Scheduling: [[Changes/Replit/2026-01-23-web-search-in-agent-automations|Web search in Agent automations]]
 - 2026-01-16 · Safety and Privacy: [[Changes/Replit/2026-01-16-node-js-security-patch|Node.js security patch]]
 - 2026-01-16 · Agent Mode: [[Changes/Replit/2026-01-16-redesigned-tool-calls-ui-in-agent-chat|Redesigned tool calls UI in Agent chat]]
-- 2026-01-16 · Mobile and Desktop: [[Changes/Replit/2026-01-16-mobile-apps-on-replit|Mobile Apps on Replit]]
+- 2026-01-16 · Pricing Model: [[Changes/Replit/2026-01-16-mobile-apps-on-replit|Mobile Apps on Replit]]
 - 2026-01-09 · Apps and Integrations: [[Changes/Replit/2026-01-09-made-with-replit-badge|Made with Replit badge]]
 - 2026-01-09 · Agent Mode: [[Changes/Replit/2026-01-09-ai-command-in-shell|AI command in Shell]]
 - 2026-01-09 · Apps and Integrations: [[Changes/Replit/2026-01-09-private-apps-for-free-accounts|Private apps for free accounts]]
 - 2026-01-09 · Automation and Scheduling: [[Changes/Replit/2026-01-09-automation-preview-for-agent-users|Automation preview for Agent users]]
 - 2026-01-02 · Collaboration: [[Changes/Replit/2026-01-02-the-replit-team-is-spending-time-with-friends-and-family-to-celebrate-the-holida|Replit updates — 2026-01-02]]
 
-**2025** · 243 cards
+**2025** · 242 cards
 
 - 2025-12-26 · Pricing Model: [[Changes/Replit/2025-12-26-credit-packs-holiday-sale|Credit packs holiday sale]]
 - 2025-12-26 · Reliability and Performance: [[Changes/Replit/2025-12-26-fast-build|Fast Build]]
@@ -495,7 +476,7 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2025-10-17 · Apps and Integrations: [[Changes/Replit/2025-10-17-build-mode-redesign-for-react-apps|Build mode redesign for React apps]]
 - 2025-10-10 · Reliability and Performance: [[Changes/Replit/2025-10-10-faster-agent-stopping|Faster agent stopping]]
 - 2025-10-10 · Safety and Privacy: [[Changes/Replit/2025-10-10-dependency-vulnerability-scanning|Dependency vulnerability scanning]]
-- 2025-10-10 · Collaboration: [[Changes/Replit/2025-10-10-support-seat-access-for-teams|Support seat access for teams]]
+- 2025-10-10 · Safety and Privacy: [[Changes/Replit/2025-10-10-support-seat-access-for-teams|Support seat access for teams]]
 - 2025-10-10 · Agent Mode: [[Changes/Replit/2025-10-10-agent-usage-cost-visibility|Agent usage cost visibility]]
 - 2025-10-10 · Enterprise and Administration: [[Changes/Replit/2025-10-10-teams-and-enterprise|Teams and Enterprise]]
 - 2025-10-10 · Reliability and Performance: [[Changes/Replit/2025-10-10-github-import-improvements|GitHub import improvements]]
@@ -532,7 +513,7 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2025-08-29 · Safety and Privacy: [[Changes/Replit/2025-08-29-security-rating-improvement|Security rating improvement]]
 - 2025-08-29 · Agent Mode: [[Changes/Replit/2025-08-29-agent-infrastructure-upgrades|Agent infrastructure upgrades]]
 - 2025-08-22 · Enterprise and Administration: [[Changes/Replit/2025-08-22-teams-and-enterprise|Teams and Enterprise]]
-- 2025-08-22 · Enterprise and Administration: [[Changes/Replit/2025-08-22-multiple-sso-providers-for-enterprise|Multiple SSO providers for Enterprise]]
+- 2025-08-22 · Account and Access: [[Changes/Replit/2025-08-22-multiple-sso-providers-for-enterprise|Multiple SSO providers for Enterprise]]
 - 2025-08-22 · Safety and Privacy: [[Changes/Replit/2025-08-22-soc-2-type-ii-certification|SOC 2 Type II certification]]
 - 2025-08-15 · Reliability and Performance: [[Changes/Replit/2025-08-15-this-week-was-focused-on-bug-fixes-and-performance-improvements|This week was focused on bug fixes and performance improvements]]
 - 2025-08-15 · Other changes: [[Changes/Replit/2025-08-15-we-re-gearing-up-for-something-big-stay-tuned|We're gearing up for something big, stay tuned!]]
@@ -540,7 +521,7 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2025-08-08 · Mobile and Desktop: [[Changes/Replit/2025-08-08-live-activities-on-ios|Live activities on iOS]]
 - 2025-08-08 · Collaboration: [[Changes/Replit/2025-08-08-replit-app-to-organization-transfer|Replit App to Organization transfer]]
 - 2025-08-08 · Enterprise and Administration: [[Changes/Replit/2025-08-08-enterprise|Enterprise]]
-- 2025-08-08 · Collaboration: [[Changes/Replit/2025-08-08-streamline-your-team-management-with-enhanced-scim-https-docs-replit-com-teams-i|Streamline your team management with enhanced…]]
+- 2025-08-08 · Enterprise and Administration: [[Changes/Replit/2025-08-08-streamline-your-team-management-with-enhanced-scim-https-docs-replit-com-teams-i|Streamline your team management with enhanced…]]
 - 2025-08-08 · Image Generation: [[Changes/Replit/2025-08-08-image-generation-full-rollout|Image generation full rollout]]
 - 2025-08-08 · Other changes: [[Changes/Replit/2025-08-08-platform|Platform]]
 - 2025-08-08 · Context Window: [[Changes/Replit/2025-08-08-improved-filesystem-search|Improved filesystem search]]
@@ -600,7 +581,7 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2025-05-23 · Safety and Privacy: [[Changes/Replit/2025-05-23-private-development-urls|Private Development URLs]]
 - 2025-05-16 · Safety and Privacy: [[Changes/Replit/2025-05-16-this-week-s-release-is-all-about-safety-and-security-replit-has-added-a-new-secu|This week's release is all about safety and security]]
 - 2025-05-16 · Interface Experience: [[Changes/Replit/2025-05-16-full-screen-email-verification|Full-screen email verification]]
-- 2025-05-16 · Enterprise and Administration: [[Changes/Replit/2025-05-16-scim-for-enterprise-customers|SCIM for Enterprise customers]]
+- 2025-05-16 · Apps and Integrations: [[Changes/Replit/2025-05-16-scim-for-enterprise-customers|SCIM for Enterprise customers]]
 - 2025-05-16 · Agent Mode: [[Changes/Replit/2025-05-16-ask-agent-to-add-a-database|Ask Agent to add a database]]
 - 2025-05-16 · Context Window: [[Changes/Replit/2025-05-16-replit-time-travel|Replit time travel]]
 - 2025-05-16 · Enterprise and Administration: [[Changes/Replit/2025-05-16-teams-and-enterprise|Teams and Enterprise]]
@@ -635,7 +616,6 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2025-04-04 · Reliability and Performance: [[Changes/Replit/2025-04-04-assistant-performance-improvements|Assistant performance improvements]]
 - 2025-03-28 · Pricing Model: [[Changes/Replit/2025-03-28-invoice-threshold-update|Invoice threshold update]]
 - 2025-03-28 · Agent Mode: [[Changes/Replit/2025-03-28-agent-v2-is-now-available|Agent v2 is now available]]
-- 2025-03-28 · Multimodal Input: [[Changes/Replit/2025-03-28-deeplearningai-course-launch|DeepLearningAI course launch]]
 - 2025-03-21 · Agent Mode: [[Changes/Replit/2025-03-21-agent-timeline-messages|Agent timeline messages]]
 - 2025-03-21 · Editor Experience: [[Changes/Replit/2025-03-21-visual-editor|Visual Editor]]
 - 2025-03-14 · Reliability and Performance: [[Changes/Replit/2025-03-14-web-view-performance-improvements|Web View performance improvements]]
@@ -656,8 +636,8 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2025-02-14 · Pricing Model: [[Changes/Replit/2025-02-14-social-coding-challenges|Social coding challenges]]
 - 2025-02-14 · Agent Mode: [[Changes/Replit/2025-02-14-agent-updates|Agent updates]]
 - 2025-02-14 · Reliability and Performance: [[Changes/Replit/2025-02-14-object-storage|Object Storage]]
-- 2025-02-14 · Mobile and Desktop: [[Changes/Replit/2025-02-14-mobile-development|Mobile development]]
-- 2025-02-07 · Mobile and Desktop: [[Changes/Replit/2025-02-07-replit-mobile|Replit Mobile]]
+- 2025-02-14 · Developer Workflow: [[Changes/Replit/2025-02-14-mobile-development|Mobile development]]
+- 2025-02-07 · Reliability and Performance: [[Changes/Replit/2025-02-07-replit-mobile|Replit Mobile]]
 - 2025-02-07 · Reliability and Performance: [[Changes/Replit/2025-02-07-improved-database-viewer|Improved database viewer]]
 - 2025-02-07 · Agent Mode: [[Changes/Replit/2025-02-07-new-replit-app-cover-pages|New Replit App cover pages]]
 - 2025-02-07 · Agent Mode: [[Changes/Replit/2025-02-07-agent-is-now-free-to-try|Agent is now free to try]]
@@ -694,10 +674,10 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2024-12-27 · Enterprise and Administration: [[Changes/Replit/2024-12-27-teams-and-enterprise|Teams and Enterprise]]
 - 2024-12-27 · Agent Mode: [[Changes/Replit/2024-12-27-database-polish|Database polish]]
 - 2024-12-27 · Other changes: [[Changes/Replit/2024-12-27-happy-holidays|Happy Holidays!]]
-- 2024-12-27 · Collaboration: [[Changes/Replit/2024-12-27-replit-teams-updates|Replit Teams updates]]
+- 2024-12-27 · Mobile and Desktop: [[Changes/Replit/2024-12-27-replit-teams-updates|Replit Teams updates]]
 - 2024-12-27 · Agent Mode: [[Changes/Replit/2024-12-27-agent-improvements|Agent improvements]]
 - 2024-12-27 · Apps and Integrations: [[Changes/Replit/2024-12-27-integrations|Integrations]]
-- 2024-12-27 · Voice and Audio: [[Changes/Replit/2024-12-27-build-notifications|Build notifications]]
+- 2024-12-27 · Interface Experience: [[Changes/Replit/2024-12-27-build-notifications|Build notifications]]
 - 2024-12-20 · Other changes: [[Changes/Replit/2024-12-20-updates-have-been-rolling-out-straight-into-the-holiday-season-before-getting-in|Updates have been rolling out straight into the holiday season]]
 - 2024-12-20 · Agent Mode: [[Changes/Replit/2024-12-20-recommendation-system|Recommendation system]]
 - 2024-12-20 · Agent Mode: [[Changes/Replit/2024-12-20-database-notifications|Database notifications]]

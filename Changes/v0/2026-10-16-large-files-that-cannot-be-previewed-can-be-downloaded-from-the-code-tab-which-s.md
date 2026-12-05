@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: c756b96a43c4ebdbb5047d8398cdcb229f6a4a9153e0aa6088e53c225cdeae79
+machine_hash: e4fccb201145bbc488d6212d8f267842914ea44aad7005836a0d2d2295ba2b97
 product: v0
 product_name: v0
 record:
@@ -42,12 +42,12 @@ record:
   title: Large files that cannot be previewed can be downloaded from the Code tab…
   type: change
 related_changes:
+- '[[Changes/Lovable/2026-10-16-larger-document-previews-in-the-files-tab|Larger document
+  previews in the Files tab]]'
 - '[[Changes/Lovable/2026-10-16-formatted-markdown-previews-in-the-files-tab|Formatted
   Markdown previews in the Files tab]]'
 - '[[Changes/Open WebUI/2026-10-16-2-editor-experience-changes-in-v0-12-3|2 Editor
   Experience changes in v0.12.3]]'
-- '[[Changes/OpenClaw/2026-10-16-chat-refresh-after-updates-chats-stuck-on-server-updated-can-refresh-back-to-the|Chat
-  refresh after updates]]'
 source_release: '[[Releases/v0/v0-2026-10-16-2026-10-16-3443a38d|v0-2026-10-16-2026-10-16-3443a38d]]'
 source_type: v0_changelog
 theme: editor-experience
@@ -59,6 +59,8 @@ type: change
 # Large files that cannot be previewed can be downloaded from the Code tab…
 
 **v0** · 2026-10-16 · [[Themes/editor-experience|Editor Experience]] · [Official source](https://v0.app/changelog#2026-10-16) · from [[Releases/v0/v0-2026-10-16-2026-10-16-3443a38d|Downloads in the Code tab, new iOS pickers, and preview fixes]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -72,7 +74,7 @@ type: change
 
 - [[Changes/v0/2026-10-16-integration-icons-no-longer-fail-to-load-in-project-settings|Integration icons no longer fail to load in project settings]] · Apps and Integrations
 - [[Changes/v0/2026-10-16-2-interface-experience-changes-in-downloads-in-the-code-tab-new-ios|2 Interface Experience changes in Downloads in the Code tab, new iOS…]] · Interface Experience
-- [[Changes/v0/2026-10-16-team-avatar-changes-show-immediately-in-the-scope-switcher-instead-of-a-cached-i|Team avatar changes show immediately in the scope switcher instead of a cached image]] · Collaboration
+- [[Changes/v0/2026-10-16-team-avatar-changes-show-immediately-in-the-scope-switcher-instead-of-a-cached-i|Team avatar changes show immediately in the scope switcher instead of a cached image]] · Interface Experience
 - [[Changes/v0/2026-10-16-members-with-a-scheduled-ending-or-cancelled-premium-subscription-keep-their-rem|Members with a scheduled-ending or cancelled Premium subscription keep…]] · Pricing Model
 - [[Changes/v0/2026-10-16-gemini-4-requests-no-longer-fail-when-run-at-higher-effort-levels|Gemini 4 requests no longer fail when run at higher effort levels]] · Model Support
 - [[Changes/v0/2026-10-16-polished-the-design-mode-canvas-toolbar-and-panel-with-crisper-selection-real-fo|Polished the Design Mode canvas, toolbar, and panel, with crisper selection, real…]] · Files and Data
@@ -82,14 +84,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Editor Experience
 
-- Earlier: 2026-10-16 · OpenClaw · [[Changes/OpenClaw/2026-10-16-chat-refresh-after-updates-chats-stuck-on-server-updated-can-refresh-back-to-the|Chat refresh after updates]]
+- Earlier: 2026-10-16 · Open WebUI · [[Changes/Open WebUI/2026-10-16-2-editor-experience-changes-in-v0-12-3|2 Editor Experience changes in v0.12.3]]
 - Later: 2026-10-17 · Lovable · [[Changes/Lovable/2026-10-17-request-a-higher-workspace-role|Request a higher workspace role]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

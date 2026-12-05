@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: c3655f74cfd9eb6d0a273bfd1d04dee1a9738ff98f8141311e0def5ca2469c5b
+machine_hash: c816b1ded4be0d17f5462ef0ee940a5725ba3154fbb329dc273e643baa23a1ca
 product: claude-code
 product_name: Claude Code
 record:
@@ -46,10 +46,10 @@ record:
     to a Slack…'
   type: change
 related_changes:
+- '[[Changes/Claude Code/2026-09-15-improved-artifact-database-writes-an-update-can-now-remove-a-single-field-instea|Improved
+  artifact database writes]]'
 - '[[Changes/Claude/2026-09-16-create-designs-decks-and-docs-in-any-conversation|Create
   designs, decks, and docs in any conversation]]'
-- '[[Changes/Devin/2026-09-16-copied-messages-keep-their-formatting|Copied Messages
-  Keep Their Formatting]]'
 - '[[Changes/OpenHands/2026-09-16-feat-track-authenticated-canvas-arrivals-by-neubig-in-https-github-com-openhands|feat:
   track authenticated Canvas arrivals]]'
 source_release: '[[Releases/Claude Code/claude-code-2026-09-17-v2-1-274-github-390317660-0d9c7c5d|claude-code-2026-09-17-v2-1-274-github-390317660-0d9c7c5d]]'
@@ -64,6 +64,8 @@ type: change
 # [Claude Tag] Removed the repeated guest-attribution note Claude appended to a Slack…
 
 **Claude Code** · 2026-09-17 · [[Themes/file-data|Files and Data]] · [Official source](https://github.com/anthropics/claude-code/releases/tag/v2.1.274) · from [[Releases/Claude Code/claude-code-2026-09-17-v2-1-274-github-390317660-0d9c7c5d|v2.1.274]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -100,7 +102,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-in-document-export-there-s-a-field-where-the-user-can-add-the-number-of-seconds|Timecode offset]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-in-document-export-there-s-a-field-where-the-user-can-add-the-number-of-seconds|Timecode offset]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

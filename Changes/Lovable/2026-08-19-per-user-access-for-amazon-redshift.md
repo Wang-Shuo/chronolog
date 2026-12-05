@@ -1,23 +1,24 @@
 ---
 card_id: lovable-2026-08-19-560c13
 date: '2026-08-19'
-description: 'Lovable · 2026-08-19 · Apps and Integrations: Each user of your published
+description: 'Lovable · 2026-08-19 · Account and Access: Each user of your published
   app can now [query Amazon Redshift as…'
 diffusion:
-  first_in_tracked: '[[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If
-    you have a recording with each speaker with a different microphone, or saved…]]'
+  first_in_tracked: "[[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign
+    into Notion with your Apple ID \U0001F5DD️ The perfect combination of speedy and
+    secure]]"
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 2805
+  lag_days: 2213
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
-  theme: apps-integrations
+  theme: account-access
   tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 74bf374562b872c9c91d6da6e2b2dd3ad346220478b4d43cff9a63b027e8d27f
+machine_hash: 625576075ec2d114fb9973f9d0e16ecf9f3a823bee730683de57c2e8c24da4c9
 product: lovable
 product_name: Lovable
 record:
@@ -45,29 +46,20 @@ record:
   slug: per-user-access-for-amazon-redshift
   source_release: lovable-2026-08-19-2026-08-19-776e1b54
   source_type: lovable_changelog
-  theme: apps-integrations
-  theme_matches:
-  - matched_terms:
-    - connector
-    - connectors
-    - integrations
-    score: 150
-    theme: apps-integrations
-  - matched_terms:
-    - sign in
-    score: 60
-    theme: account-access
+  theme: account-access
+  theme_resolution: semantic-boundary-review-v1
   title: Per-user access for Amazon Redshift
   type: change
 related_changes:
-- '[[Changes/Devin/2026-08-19-new-mcp-marketplace-entry|New MCP Marketplace Entry]]'
-- '[[Changes/Devin/2026-08-19-slack-mute-moves-the-session-to-the-webapp|Slack Mute
-  Moves the Session to the Webapp]]'
-- '[[Changes/Kimi Code/2026-08-19-make-several-refinements-and-internal-improvements-see-the-changelog-on-github-h|Make
-  several refinements and internal improvements]]'
+- '[[Changes/v0/2026-08-14-expired-sessions-recover-instead-of-dropping-you-into-a-personal-only-or-logged|Expired
+  sessions recover instead of dropping you into a personal-only or logged-out…]]'
+- '[[Changes/Claude Code/2026-08-17-2-account-and-access-changes-in-v2-1-234|2 Account
+  and Access changes in v2.1.234]]'
+- '[[Changes/Codex CLI/2026-08-18-16-account-and-access-changes-in-rust-v0-148-0|16
+  Account and Access changes in rust-v0.148.0]]'
 source_release: '[[Releases/Lovable/lovable-2026-08-19-2026-08-19-776e1b54|lovable-2026-08-19-2026-08-19-776e1b54]]'
 source_type: lovable_changelog
-theme: apps-integrations
+theme: account-access
 title: Per-user access for Amazon Redshift
 type: change
 ---
@@ -75,7 +67,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # Per-user access for Amazon Redshift
 
-**Lovable** · 2026-08-19 · [[Themes/apps-integrations|Apps and Integrations]] · Launch · [Official source](https://docs.lovable.dev/changelog) · from [[Releases/Lovable/lovable-2026-08-19-2026-08-19-776e1b54|Lovable updates — 2026-08-19]]
+**Lovable** · 2026-08-19 · [[Themes/account-access|Account and Access]] · Launch · [Official source](https://docs.lovable.dev/changelog) · from [[Releases/Lovable/lovable-2026-08-19-2026-08-19-776e1b54|Lovable updates — 2026-08-19]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -94,16 +88,16 @@ type: change
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Apps and Integrations
+## Nearby in Account and Access
 
-- Earlier: 2026-08-19 · Kimi Code · [[Changes/Kimi Code/2026-08-19-make-several-refinements-and-internal-improvements-see-the-changelog-on-github-h|Make several refinements and internal improvements]]
-- Later: 2026-08-19 · Raycast · [[Changes/Raycast/2026-08-19-2-apps-and-integrations-changes-in-raycast-windows-0-71|2 Apps and Integrations changes in Raycast windows 0.71]]
+- Earlier: 2026-08-18 · Codex CLI · [[Changes/Codex CLI/2026-08-18-16-account-and-access-changes-in-rust-v0-148-0|16 Account and Access changes in rust-v0.148.0]]
+- Later: 2026-08-20 · Codex CLI · [[Changes/Codex CLI/2026-08-20-8-account-and-access-changes-in-rust-v0-149-0|8 Account and Access changes in rust-v0.149.0]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

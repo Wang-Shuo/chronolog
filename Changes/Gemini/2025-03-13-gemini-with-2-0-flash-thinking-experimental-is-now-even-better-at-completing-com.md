@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: e81d4a17c3e1b365926b90456ef68db70643e68956f3d2a121b3a6164bac7b1d
+machine_hash: 68006e0b0469f48ae37b0410e79296c05fad55b8efdbb532a12c3d8ee6551731
 product: gemini
 product_name: Gemini
 record:
@@ -78,6 +78,8 @@ type: change
 # Gemini with 2.0 Flash Thinking (experimental) is now even better at completing…
 
 **Gemini** · 2025-03-13 · [[Themes/apps-integrations|Apps and Integrations]] · Launch · [Official source](https://gemini.google/us/release-notes/?hl=en) · from [[Releases/Gemini/gemini-2025-03-13-2025-03-13-af613e5f|Gemini updates — 2025-03-13]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -108,7 +110,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

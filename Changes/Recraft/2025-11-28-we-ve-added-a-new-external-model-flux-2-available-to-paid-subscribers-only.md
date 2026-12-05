@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 3cfa3667d758335bcde606fa3123e2f3082529f6713141e18e56fe2e26e94bc6
+machine_hash: 5b059cdb605523baa8f6d11db9fa7fe3d64afd6ac4f4fc7a2d6f68c2751b15f8
 product: recraft
 product_name: Recraft
 record:
@@ -63,6 +63,8 @@ type: change
 
 **Recraft** · 2025-11-28 · [[Themes/model-support|Model Support]] · [Official source](https://feedback.recraft.ai/changelog/new-external-model-flux-2) · from [[Releases/Recraft/recraft-2025-11-28-692997c0ed54d608740ac1bb-77e895d5|New external model: Flux 2
 ]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -81,13 +83,13 @@ type: change
 ## Nearby in Model Support
 
 - Earlier: 2025-11-27 · ElevenLabs · [[Changes/ElevenLabs/2025-11-27-4-model-support-changes-in-elevenlabs-updates-2025-11-27|4 Model Support changes in ElevenLabs updates — 2025-11-27]]
-- Later: 2025-12-01 · Superwhisper · [[Changes/Superwhisper/2025-12-01-enterprise-organization-models-and-feature-gating|Enterprise organization models and feature gating]]
+- Later: 2025-12-01 · DeepSeek API · [[Changes/DeepSeek API/2025-12-01-deepseek-v3-2-speciale|DeepSeek-V3.2-Speciale]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

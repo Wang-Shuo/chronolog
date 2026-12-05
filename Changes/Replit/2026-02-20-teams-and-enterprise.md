@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 7e35edf7c4cd29def0a3017ee1a53ebeeb840645e2737b13c5006157ce86d482
+machine_hash: 7710a94f47acdae0e577de313e500dc89ea37cba06be04c5024d493caf2d56cb
 product: replit
 product_name: Replit
 record:
@@ -49,9 +49,8 @@ record:
   title: Teams and Enterprise
   type: change
 related_changes:
+- '[[Changes/Replit/2026-02-13-teams-and-enterprise|Teams and Enterprise]]'
 - '[[Changes/Replit/2026-02-13-user-group-level-budgets|User/group level budgets]]'
-- '[[Changes/Devin/2026-02-20-devin-review-for-github-enterprise-server|Devin Review
-  for GitHub Enterprise Server]]'
 - '[[Changes/Replit/2026-02-20-deployment-visibility-settings|Deployment visibility
   settings]]'
 source_release: '[[Releases/Replit/replit-2026-02-20-2026-02-20-4b4b553e|replit-2026-02-20-2026-02-20-4b4b553e]]'
@@ -65,6 +64,8 @@ type: change
 # Teams and Enterprise
 
 **Replit** · 2026-02-20 · [[Themes/enterprise-admin|Enterprise and Administration]] · Launch · [Official source](https://docs.replit.com/updates/2026/02/20/changelog) · from [[Releases/Replit/replit-2026-02-20-2026-02-20-4b4b553e|Replit updates — 2026-02-20]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -88,14 +89,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Enterprise and Administration
 
-- Earlier: 2026-02-20 · Devin · [[Changes/Devin/2026-02-20-devin-review-for-github-enterprise-server|Devin Review for GitHub Enterprise Server]]
+- Earlier: 2026-02-13 · Replit · [[Changes/Replit/2026-02-13-user-group-level-budgets|User/group level budgets]]
 - Later: 2026-02-23 · Lovable · [[Changes/Lovable/2026-02-23-admin-controls-for-app-connectors|Admin controls for app connectors]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
+- Earliest classified record in the tracked set (unreviewed): 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

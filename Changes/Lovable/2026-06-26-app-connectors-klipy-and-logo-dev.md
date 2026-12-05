@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: c06264b5b308624094dfc42b21b1d5f7bf20231a242bf98f3ce9c4615b3bcf33
+machine_hash: 559ed1eb2d26d0378263fb95f19374125af635e2c2a25b68f4f7f24b985e4d8e
 product: lovable
 product_name: Lovable
 record:
@@ -70,6 +70,8 @@ type: change
 # App connectors: KLIPY and Logo.dev
 
 **Lovable** · 2026-06-26 · [[Themes/apps-integrations|Apps and Integrations]] · Launch · [Official source](https://docs.lovable.dev/changelog) · from [[Releases/Lovable/lovable-2026-06-26-2026-06-26-0ee85750|Lovable updates — 2026-06-26]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,7 +89,7 @@ type: change
 
 - [[Changes/Lovable/2026-06-26-comments-in-shared-app-previews|Comments in shared app previews]] · Collaboration
 - [[Changes/Lovable/2026-06-26-search-the-template-and-design-system-pickers|Search the template and design system pickers]] · Interface Experience
-- [[Changes/Lovable/2026-06-26-8-hour-session-option-for-enforced-sso|8-hour session option for enforced SSO]] · Enterprise and Administration
+- [[Changes/Lovable/2026-06-26-8-hour-session-option-for-enforced-sso|8-hour session option for enforced SSO]] · Account and Access
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
@@ -100,7 +102,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

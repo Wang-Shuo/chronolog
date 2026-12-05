@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: b76d276c32980ca328c0b17d8a01382ec59cda9a68376b0db5cbb4b20f63a665
+machine_hash: a24a483767e5e7254b76ac14d048e3d2cc8061f877d2eccb78f724d6eaa07c04
 product: gemini-cli
 product_name: Gemini CLI
 record:
@@ -39,6 +39,12 @@ record:
   source_release: gemini-cli-2026-01-21-v0-25-0-github-278507155-65088397
   source_type: github_releases
   theme: memory
+  theme_review:
+    rationale: An explicit /memory command is a product memory interface.
+    reviewed_on: '2026-11-10'
+    reviewer: Codex · archived-evidence semantic review
+    source_sha256: 4f3b3246c3c5aa9e31e11c586a832d1f313237bb492103f7c14740d96aa05e2e
+    theme: memory
   title: 'feat(a2a): Introduce /memory command for a2a server'
   type: change
 related_changes:
@@ -58,6 +64,8 @@ type: change
 # feat(a2a): Introduce /memory command for a2a server
 
 **Gemini CLI** · 2026-01-21 · [[Themes/memory|Memory and Personalization]] · [Official source](https://github.com/google-gemini/gemini-cli/releases/tag/v0.25.0) · from [[Releases/Gemini CLI/gemini-cli-2026-01-21-v0-25-0-github-278507155-65088397|Release v0.25.0]]
+
+Theme classification reviewed: 2026-11-10 · Codex · archived-evidence semantic review. This is not a capability launch-date review.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -91,7 +99,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-20 · ChatGPT · [[Changes/ChatGPT/2023-07-20-we-re-starting-to-roll-out-custom-instructions-giving-you-more-control-over-chat-37833c|Custom instructions are rolling out in beta]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-20 · ChatGPT · [[Changes/ChatGPT/2023-07-20-we-re-starting-to-roll-out-custom-instructions-giving-you-more-control-over-chat-37833c|Custom instructions are rolling out in beta]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

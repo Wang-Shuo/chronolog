@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: a6537ca781af8bc3c6f5fe09e070634157a0da23d7c5cd8dab25336c42702902
+machine_hash: 61e7765403bf89b8ebbb4a0eebcda63b90b09bafd80c0edb0b291c5f2ec29f2c
 product: dify
 product_name: Dify
 record:
@@ -62,6 +62,8 @@ type: change
 # 2 Pricing Model changes in 1.16.1
 
 **Dify** · 2026-07-28 · [[Themes/pricing-model|Pricing Model]] · Digest · [Official source](https://github.com/langgenius/dify/releases/tag/1.16.1) · from [[Releases/Dify/dify-2026-07-28-1-16-1-github-360820489-855a9365|v1.16.1 - Bug Fixes and Security Enhancements]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -101,13 +103,13 @@ Source: https://github.com/langgenius/dify/releases/tag/1.16.1
 ## Nearby in Pricing Model
 
 - Earlier: 2026-07-28 · Cursor · [[Changes/Cursor/2026-07-28-we-re-introducing-cursor-start-a-new-649-monthly-plan-for-developers-in-india-ma|Cursor introduces Cursor Start, a new ₹649 monthly plan for developers in India…]]
-- Later: 2026-07-29 · ChatGPT · [[Changes/ChatGPT/2026-07-29-research-rarely-happens-alone-chatgpt-for-academic-researchers-gives-faculty-and|ChatGPT for Academic Researchers]]
+- Later: 2026-07-30 · Runway · [[Changes/Runway/2026-07-30-api-responses-now-include-the-credit-cost-of-each-task-both-while-running-as-an|Task Cost API]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 84f22a57069eba57c8f5b81b85a5fc8165c1599cfd5fb5ba51a592d031d5b9a3
+machine_hash: 2a1e01c1f5ba22f834f55208baa029cf8e34b34242647963846e71a97abc7e4f
 product: gemini
 product_name: Gemini
 record:
@@ -72,6 +72,8 @@ type: change
 # Document Upload and Data Analysis now available for Gemini for Google Workspace…
 
 **Gemini** · 2024-08-26 · [[Themes/file-data|Files and Data]] · Launch · [Official source](https://gemini.google/us/release-notes/?hl=en) · from [[Releases/Gemini/gemini-2024-08-26-2024-08-26-b4a7fc10|Gemini updates — 2024-08-26]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -98,7 +100,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-in-document-export-there-s-a-field-where-the-user-can-add-the-number-of-seconds|Timecode offset]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-in-document-export-there-s-a-field-where-the-user-can-add-the-number-of-seconds|Timecode offset]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: dfe73a7326eecbfbd467dbeaebec43f7cc173e3ed019aa1d9d94d763a51f1953
+machine_hash: 1fddf28ea85d4804f9c8bf57f60c14134190d929e61219bcdb2dd7d9585a9f6f
 product: raycast
 product_name: Raycast
 record:
@@ -61,6 +61,8 @@ type: change
 # 2 Reliability and Performance changes in Raycast windows 0.59
 
 **Raycast** · 2026-05-13 · [[Themes/reliability-performance|Reliability and Performance]] · Digest · [Official source](https://www.raycast.com/changelog/windows/0-59) · from [[Releases/Raycast/raycast-2026-05-13-windows-0-59-8d0a1920|Raycast windows 0.59]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -91,7 +93,7 @@ Source: https://www.raycast.com/changelog/windows/0-59
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -1,23 +1,23 @@
 ---
 card_id: raycast-2025-03-27-c4f8da
 date: '2025-03-27'
-description: 'Raycast · 2025-03-27 · Developer Workflow: There is now a new Quick
+description: 'Raycast · 2025-03-27 · Interface Experience: There is now a new Quick
   Open command that opens any URL passed to root search'
 diffusion:
-  first_in_tracked: '[[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter
-    Colors]]'
+  first_in_tracked: '[[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed
+    Sidebar]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 2389
+  lag_days: 2174
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
-  theme: developer-workflow
+  theme: interface-experience
   tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: f139fc526aba0f87de3c47446421e671c6772d705a3684996d5ce3d1a947ba50
+machine_hash: 23e29a79f604270f91d0dd83c73df364eedcd5cb30ce8daf22bff693f21753c0
 product: raycast
 product_name: Raycast
 record:
@@ -40,21 +40,20 @@ record:
   slug: there-is-now-a-new-quick-open-command-that-opens-any-url-passed-to-root-search
   source_release: raycast-2025-03-27-windows-0-20-c31762fc
   source_type: raycast_changelog
-  theme: developer-workflow
-  theme_matches: []
-  theme_resolution: manual-semantic-rule-v1
+  theme: interface-experience
+  theme_resolution: semantic-boundary-review-v1
   title: There is now a new Quick Open command that opens any URL passed to root search
   type: change
 related_changes:
-- '[[Changes/Dify/2025-03-24-stop-the-service-command-please-execute-in-the-docker-directory|Stop
-  the service, Command, please execute in the docker directory]]'
-- '[[Changes/OpenHands/2025-03-25-reduce-bash-soft-timeout-from-30-to-10-seconds-by-xingyaoww-in-https-github-com|Reduce
-  bash SOFT timeout from 30 to 10 seconds]]'
-- '[[Changes/AnythingLLM/2025-03-27-protected-slash-command-check-by-shatfield4-in-https-github-com-mintplex-labs-an|Protected
-  slash command check]]'
+- '[[Changes/AnythingLLM/2025-03-27-persist-images-attached-in-api-requests-to-the-ui-for-rendering-by-timothycaramb|Persist
+  images attached in API requests to the UI for rendering]]'
+- '[[Changes/Raycast/2025-03-27-you-can-now-customise-the-emoji-picker-s-columns-primary-action-and-skin-tone-th|Customise
+  the Emoji Picker’s columns, primary action, and skin tone through…]]'
+- '[[Changes/Raycast/2025-03-27-you-can-now-assign-a-hotkey-to-any-command-not-just-applications|Assign
+  a hotkey to any command, not just applications]]'
 source_release: '[[Releases/Raycast/raycast-2025-03-27-windows-0-20-c31762fc|raycast-2025-03-27-windows-0-20-c31762fc]]'
 source_type: raycast_changelog
-theme: developer-workflow
+theme: interface-experience
 title: There is now a new Quick Open command that opens any URL passed to root search
 type: change
 ---
@@ -62,7 +61,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # There is now a new Quick Open command that opens any URL passed to root search
 
-**Raycast** · 2025-03-27 · [[Themes/developer-workflow|Developer Workflow]] · [Official source](https://www.raycast.com/changelog/windows/0-20) · from [[Releases/Raycast/raycast-2025-03-27-windows-0-20-c31762fc|Raycast windows 0.20]]
+**Raycast** · 2025-03-27 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://www.raycast.com/changelog/windows/0-20) · from [[Releases/Raycast/raycast-2025-03-27-windows-0-20-c31762fc|Raycast windows 0.20]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -82,16 +83,16 @@ type: change
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Developer Workflow
+## Nearby in Interface Experience
 
-- Earlier: 2025-03-27 · AnythingLLM · [[Changes/AnythingLLM/2025-03-27-protected-slash-command-check-by-shatfield4-in-https-github-com-mintplex-labs-an|Protected slash command check]]
-- Later: 2025-03-31 · Aider · [[Changes/Aider/2025-03-31-2-developer-workflow-changes-in-v0-80-0|2 Developer Workflow changes in v0.80.0]]
+- Earlier: 2025-03-27 · AnythingLLM · [[Changes/AnythingLLM/2025-03-27-persist-images-attached-in-api-requests-to-the-ui-for-rendering-by-timothycaramb|Persist images attached in API requests to the UI for rendering]]
+- Later: 2025-03-31 · Aider · [[Changes/Aider/2025-03-31-2-interface-experience-changes-in-v0-80-0|2 Interface Experience changes in v0.80.0]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

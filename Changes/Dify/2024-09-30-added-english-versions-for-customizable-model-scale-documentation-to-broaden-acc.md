@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: adbb33596ae2c80f83dd529543f1c00924bef4d7084ee768fd25113a8e361c2a
+machine_hash: 0ca64a88fd25076855dc28c24d8b111a23a5ec5ba35d7f6428a37fb5419c96b9
 product: dify
 product_name: Dify
 record:
@@ -51,6 +51,12 @@ record:
     score: 50
     theme: model-support
   theme_resolution: manual-semantic-rule-v1
+  theme_review:
+    rationale: English documentation expands language availability.
+    reviewed_on: '2026-11-10'
+    reviewer: Codex · archived-evidence semantic review
+    source_sha256: 97d6de885c51687ee979b7eaed71d9bc69c98c1f99ed84478f829fc2c64d6095
+    theme: accessibility-localization
   title: Added English versions for customizable model scale documentation to broaden…
   type: change
 related_changes:
@@ -71,6 +77,8 @@ type: change
 # Added English versions for customizable model scale documentation to broaden…
 
 **Dify** · 2024-09-30 · [[Themes/accessibility-localization|Accessibility and Localization]] · [Official source](https://github.com/langgenius/dify/releases/tag/0.9.0) · from [[Releases/Dify/dify-2024-09-30-0-9-0-github-177564351-208577ea|v0.9.0]]
+
+Theme classification reviewed: 2026-11-10 · Codex · archived-evidence semantic review. This is not a capability launch-date review.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -105,7 +113,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-11-19 · Raycast · [[Changes/Raycast/2020-11-19-improved-searching-for-localized-application-and-preference-names|Improved searching for localized application and preference names]]
+- Earliest classified record in the tracked set (unreviewed): 2020-11-19 · Raycast · [[Changes/Raycast/2020-11-19-improved-searching-for-localized-application-and-preference-names|Improved searching for localized application and preference names]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

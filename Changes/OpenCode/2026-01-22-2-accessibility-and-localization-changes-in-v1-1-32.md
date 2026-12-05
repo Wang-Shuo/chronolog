@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: ab9dcef1452a037e5a5a8965dafe79290c4817bc9494f4b1542efe3168e03219
+machine_hash: 09b52ca0dbf07c675af2e8541b6c89727a6f35b3e97cd310aa85ab3a946f38b8
 product: opencode
 product_name: OpenCode
 record:
@@ -59,6 +59,8 @@ type: change
 # 2 Accessibility and Localization changes in v1.1.32
 
 **OpenCode** · 2026-01-22 · [[Themes/accessibility-localization|Accessibility and Localization]] · Digest · [Official source](https://opencode.ai/changelog/v1.1.32) · from [[Releases/OpenCode/opencode-2026-01-22-v1-1-32-ecba0b0f|v1.1.32]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -94,7 +96,7 @@ Source: https://opencode.ai/changelog/v1.1.32
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-11-19 · Raycast · [[Changes/Raycast/2020-11-19-improved-searching-for-localized-application-and-preference-names|Improved searching for localized application and preference names]]
+- Earliest classified record in the tracked set (unreviewed): 2020-11-19 · Raycast · [[Changes/Raycast/2020-11-19-improved-searching-for-localized-application-and-preference-names|Improved searching for localized application and preference names]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 08eb3731ed7902e0f1158eedd43400d1a2b4c9feaeafbbeb8b0ffc897afa1bcd
+machine_hash: 764c88db72c0fca7f33e83d055f19c97146a8f58bdd8f71b83a4d3873ea4e743
 product: midjourney
 product_name: Midjourney
 record:
@@ -62,6 +62,8 @@ type: change
 # We did surveys before releasing our first image model and we still lost money our…
 
 **Midjourney** · 2025-06-16 · [[Themes/model-support|Model Support]] · [Official source](https://updates.midjourney.com/real-video-ranking/) · from [[Releases/Midjourney/midjourney-2025-06-16-https-updates-midjourney-com-real-video-ranking-17b59fd1|Real video ranking]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -73,7 +75,6 @@ type: change
 <!-- chronolog:begin region="context" -->
 ## Also in this release
 
-- [[Changes/Midjourney/2025-06-16-please-go-there-and-pick-which-video-you-like-better-midjourney-com-rank-real|Please go there and pick which video you like better: midjourney.com/rank-real]] · Multimodal Input
 - [[Changes/Midjourney/2025-06-16-hi-everybody-we-re-getting-closer-to-a-video-model-release-but-we-still-need-you|Hi everybody]] · Model Support
 - [[Changes/Midjourney/2025-06-16-we-also-need-your-help-figuring-out-how-to-price-this-release-we-are-extremely-c|We also need your help figuring out how to price this release!]] · Pricing Model
 - [[Changes/Midjourney/2025-06-16-this-first-survey-is-also-a-little-weird-but-it-s-focused-on-helping-us-figure-o|This first survey is also a little weird but it's focused on helping us figure out…]] · Pricing Model
@@ -90,7 +91,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

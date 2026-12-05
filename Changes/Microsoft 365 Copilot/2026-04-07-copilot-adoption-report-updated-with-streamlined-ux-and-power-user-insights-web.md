@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 2bdba7fb7eca8f7b51ae7bebc45fe7a8d090cf4beabe2faaf4a1ad076c7c7726
+machine_hash: b1349108dba052fb9d55a0c6745fdc9fe1b4da77737343878a2a9d87fca4fc07
 product: microsoft-365-copilot
 product_name: Microsoft 365 Copilot
 record:
@@ -65,6 +65,8 @@ type: change
 # Copilot adoption report updated with streamlined UX and power user insights…
 
 **Microsoft 365 Copilot** · 2026-04-07 · [[Themes/editor-experience|Editor Experience]] · Launch · [Official source](https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes#april-7-2026) · from [[Releases/Microsoft 365 Copilot/microsoft-365-copilot-2026-04-07-2026-04-07-1ced55b5|Microsoft 365 Copilot updates — 2026-04-07]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -76,12 +78,12 @@ type: change
 <!-- chronolog:begin region="context" -->
 ## Also in this release
 
-- [[Changes/Microsoft 365 Copilot/2026-04-07-smarter-answers-with-embedded-image-understanding-windows-microsoft-365-copilot|Smarter answers with embedded image understanding…]] · Files and Data
+- [[Changes/Microsoft 365 Copilot/2026-04-07-smarter-answers-with-embedded-image-understanding-windows-microsoft-365-copilot|Smarter answers with embedded image understanding…]] · Multimodal Input
 - [[Changes/Microsoft 365 Copilot/2026-04-07-code-interpreter-now-works-on-files-found-via-chat-search-microsoft-365-copilot|Code interpreter now works on files found via Chat search…]] · Search and Browsing
 - [[Changes/Microsoft 365 Copilot/2026-04-07-share-onedrive-files-with-a-copilot-generated-summary-in-windows-windows-onedriv|Share OneDrive files with a Copilot-generated summary in Windows Windows (OneDrive)]] · Collaboration
 - [[Changes/Microsoft 365 Copilot/2026-04-07-fewer-confirmation-prompts-for-copilot-actions-web-microsoft-365-copilot-extensi|Fewer confirmation prompts for Copilot actions Web (Microsoft 365 Copilot extensibility)]] · Safety and Privacy
 - [[Changes/Microsoft 365 Copilot/2026-04-07-edit-scheduled-prompts-for-copilot-windows-mac-web-microsoft-365-copilot-chat|Edit scheduled prompts for Copilot Windows, Mac, Web (Microsoft 365 Copilot chat)]] · Automation and Scheduling
-- [[Changes/Microsoft 365 Copilot/2026-04-07-microsoft-365-copilot-chat-available-in-teams-chats-channels-and-meetings-window|Microsoft 365 Copilot Chat available in Teams chats, channels, and meetings…]] · Collaboration
+- [[Changes/Microsoft 365 Copilot/2026-04-07-microsoft-365-copilot-chat-available-in-teams-chats-channels-and-meetings-window|Microsoft 365 Copilot Chat available in Teams chats, channels, and meetings…]] · Apps and Integrations
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
@@ -94,7 +96,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

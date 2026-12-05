@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 4d1b8929f20fe5937f8ff7963342f4dddb86877d305ff98038deddc6eedbc92a
+machine_hash: 16b6aab06472133115a7861bc7a16b924f07095a80b5c4ed875aab98edc035c4
 product: gemini-cli
 product_name: Gemini CLI
 record:
@@ -56,6 +56,8 @@ type: change
 # feat(core): add telemetry for subagent execution
 
 **Gemini CLI** · 2025-10-22 · [[Themes/agent-mode|Agent Mode]] · [Official source](https://github.com/google-gemini/gemini-cli/releases/tag/v0.10.0) · from [[Releases/Gemini CLI/gemini-cli-2025-10-22-v0-10-0-github-256434073-b3dd91c0|Release v0.10.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -74,7 +76,7 @@ type: change
 - [[Changes/Gemini CLI/2025-10-22-7-apps-and-integrations-changes-in-v0-10-0|7 Apps and Integrations changes in v0.10.0]] · Apps and Integrations
 - [[Changes/Gemini CLI/2025-10-22-2-safety-and-privacy-changes-in-v0-10-0|2 Safety and Privacy changes in v0.10.0]] · Safety and Privacy
 - [[Changes/Gemini CLI/2025-10-22-2-context-window-changes-in-v0-10-0|2 Context Window changes in v0.10.0]] · Context Window
-- [[Changes/Gemini CLI/2025-10-22-part-4-6-feat-telemetry-add-memory-monitor-with-activity-aware-recording-and-tes|Part 4/6 feat(telemetry): add memory monitor with activity-aware recording and tests]] · Memory and Personalization
+- [[Changes/Gemini CLI/2025-10-22-part-4-6-feat-telemetry-add-memory-monitor-with-activity-aware-recording-and-tes|Part 4/6 feat(telemetry): add memory monitor with activity-aware recording and tests]] · Reliability and Performance
 - [[Changes/Gemini CLI/2025-10-22-2-interface-experience-changes-in-v0-10-0|2 Interface Experience changes in v0.10.0]] · Interface Experience
 - [[Changes/Gemini CLI/2025-10-22-4-editor-experience-changes-in-v0-10-0|4 Editor Experience changes in v0.10.0]] · Editor Experience
 - [[Changes/Gemini CLI/2025-10-22-show-notification-in-screen-reader-mode-by-chrstnb-in-https-github-com-google-ge|Show notification in screen reader mode]] · Accessibility and Localization
@@ -91,7 +93,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: fd707f121e905d7def3ea15327ccb44c26cd1a6d2c8496d7b24a0d0150ed753d
+machine_hash: 1b131d0222f623909a30dfd8ee9eeb9f1e8d7766c3f47fabc6ce6c7d705bfb41
 product: ollama
 product_name: Ollama
 record:
@@ -42,6 +42,12 @@ record:
   source_release: ollama-2024-03-10-v0-1-29-github-145649608-bc5ebf86
   source_type: github_releases
   theme: model-support
+  theme_review:
+    rationale: The archived excerpt supports this product/theme scope.
+    reviewed_on: '2026-11-10'
+    reviewer: Codex · archived-evidence semantic review
+    source_sha256: 2c3c0fb8ff1079fc274d1d38c604af933c08bf5a84bd92fa4959d399b929701a
+    theme: model-support
   title: Experimental support for importing Safetensors models using…
   type: change
 related_changes:
@@ -62,6 +68,8 @@ type: change
 # Experimental support for importing Safetensors models using…
 
 **Ollama** · 2024-03-10 · [[Themes/model-support|Model Support]] · [Official source](https://github.com/ollama/ollama/releases/tag/v0.1.29) · from [[Releases/Ollama/ollama-2024-03-10-v0-1-29-github-145649608-bc5ebf86|v0.1.29]]
+
+Theme classification reviewed: 2026-11-10 · Codex · archived-evidence semantic review. This is not a capability launch-date review.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -88,7 +96,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

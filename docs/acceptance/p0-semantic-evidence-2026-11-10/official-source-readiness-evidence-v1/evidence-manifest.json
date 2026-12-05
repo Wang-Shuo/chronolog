@@ -1,0 +1,145 @@
+{
+  "complete": true,
+  "scope": "Read-only official-source availability and current quota audit; all prior failures preserved",
+  "copied_files": {
+    "official-source-readiness-v1/deepseek-api/report.json": {
+      "source": "_pipeline/semantic-lab/official-source-readiness-v1/deepseek-api/report.json",
+      "sha256": "c1fd8523cb90226d52112b7716d9f8fef10ffcf9731b35343dbd7e134512a110"
+    },
+    "official-source-readiness-v1/development-exclusions-before.json": {
+      "source": "_pipeline/semantic-lab/official-source-readiness-v1/development-exclusions-before.json",
+      "sha256": "5b0fa5e23d74a6a7f10467ff9d3b9c9da89149f108e18d0ef10764e94ee49ed3"
+    },
+    "official-source-readiness-v1/exclusion-registration.json": {
+      "source": "_pipeline/semantic-lab/official-source-readiness-v1/exclusion-registration.json",
+      "sha256": "59dea6249e77b7c0926d81438d0b4163951078a1e63fad1017fdddda33967aed"
+    },
+    "official-source-readiness-v1/granola/report.json": {
+      "source": "_pipeline/semantic-lab/official-source-readiness-v1/granola/report.json",
+      "sha256": "4771c35367a1b030132639bcbb65a564f748a678381c4ba8e98a18402a26aa3f"
+    },
+    "official-source-readiness-v1/incidental-path-exposure.json": {
+      "source": "_pipeline/semantic-lab/official-source-readiness-v1/incidental-path-exposure.json",
+      "sha256": "10dd96d7c061d6d0ca888c2f7e8a9049176386cada701538671008e9f2c4f443"
+    },
+    "official-source-readiness-v1/protocol.json": {
+      "source": "_pipeline/semantic-lab/official-source-readiness-v1/protocol.json",
+      "sha256": "97a9b681b1b41c4489cd20cb16368429a7ec51bd5e902f6a19dbcc379dbaf7e4"
+    },
+    "official-source-readiness-v1/result.json": {
+      "source": "_pipeline/semantic-lab/official-source-readiness-v1/result.json",
+      "sha256": "c78f04febd8664ce2ae6d6beeeb7b047294e0b0cf4fe146dd27b5daba861564a"
+    },
+    "official-source-readiness-v1/run.log": {
+      "source": "_pipeline/semantic-lab/official-source-readiness-v1/run.log",
+      "sha256": "c78f04febd8664ce2ae6d6beeeb7b047294e0b0cf4fe146dd27b5daba861564a"
+    },
+    "official-source-readiness-v2/deepseek-api/new-ordinary-candidates.json": {
+      "source": "_pipeline/semantic-lab/official-source-readiness-v2/deepseek-api/new-ordinary-candidates.json",
+      "sha256": "d533c9e16636d13bff16317601b2593b01ce2f2cd875cd0b168276937bc458cc"
+    },
+    "official-source-readiness-v2/deepseek-api/parsed-releases.json": {
+      "source": "_pipeline/semantic-lab/official-source-readiness-v2/deepseek-api/parsed-releases.json",
+      "sha256": "7ac079a2bd0a3388aaf75b1224c1406ceee0703046ccc98a33a781471467ee02"
+    },
+    "official-source-readiness-v2/deepseek-api/report.json": {
+      "source": "_pipeline/semantic-lab/official-source-readiness-v2/deepseek-api/report.json",
+      "sha256": "e547f3789741ec8c84fe69db24b86213b03100513368e5004100e011e1e835c2"
+    },
+    "official-source-readiness-v2/deepseek-api/response.html": {
+      "source": "_pipeline/semantic-lab/official-source-readiness-v2/deepseek-api/response.html",
+      "sha256": "87061f0b988b0c03ed46107bcd8d36228049f83359257b34ce58af821466e6e7"
+    },
+    "official-source-readiness-v2/granola/new-ordinary-candidates.json": {
+      "source": "_pipeline/semantic-lab/official-source-readiness-v2/granola/new-ordinary-candidates.json",
+      "sha256": "d533c9e16636d13bff16317601b2593b01ce2f2cd875cd0b168276937bc458cc"
+    },
+    "official-source-readiness-v2/granola/parsed-releases.json": {
+      "source": "_pipeline/semantic-lab/official-source-readiness-v2/granola/parsed-releases.json",
+      "sha256": "7306c3880e5335d0f9beb1a59a786b29fefdc3d1939646c5e32c6e81b69ba148"
+    },
+    "official-source-readiness-v2/granola/report.json": {
+      "source": "_pipeline/semantic-lab/official-source-readiness-v2/granola/report.json",
+      "sha256": "dbe346a235b5f0a35109da07aea4ead5dbc33e0effc5d6e6aef89a288d8bbb82"
+    },
+    "official-source-readiness-v2/granola/response.html": {
+      "source": "_pipeline/semantic-lab/official-source-readiness-v2/granola/response.html",
+      "sha256": "47d39f6f3f0451b7a7737549a83e577b1a0c47fc8ade5c4f20c8636ee7c6784b"
+    },
+    "official-source-readiness-v2/protocol.json": {
+      "source": "_pipeline/semantic-lab/official-source-readiness-v2/protocol.json",
+      "sha256": "8294544d3919b20db343bca21fdc29ea748d62d4cda17789d40be63c89d87414"
+    },
+    "official-source-readiness-v2/result.json": {
+      "source": "_pipeline/semantic-lab/official-source-readiness-v2/result.json",
+      "sha256": "4e3240076021e5d917f3776e0a7a3e806510f8cf8fd17d5f0e2c67d73e26983f"
+    },
+    "official-source-readiness-v2/run.log": {
+      "source": "_pipeline/semantic-lab/official-source-readiness-v2/run.log",
+      "sha256": "4e3240076021e5d917f3776e0a7a3e806510f8cf8fd17d5f0e2c67d73e26983f"
+    },
+    "official-source-readiness-v3/conclusion.json": {
+      "source": "_pipeline/semantic-lab/official-source-readiness-v3/conclusion.json",
+      "sha256": "4ac615cb79e77a7a9ced660f8e000bdc16035d9e4c785125708dab491a34f6dd"
+    },
+    "official-source-readiness-v3/current-exclusion-ids.json": {
+      "source": "_pipeline/semantic-lab/official-source-readiness-v3/current-exclusion-ids.json",
+      "sha256": "f86dee8af973d796e5327a0f3395c167d36616916c6d0ac3bb2fb712670b54c7"
+    },
+    "official-source-readiness-v3/new-ordinary-records.json": {
+      "source": "_pipeline/semantic-lab/official-source-readiness-v3/new-ordinary-records.json",
+      "sha256": "74920ec8f07168382a19797d5b14861ca82b4a5d7a01d01a408ac26244830baa"
+    },
+    "official-source-readiness-v3/proposed-population-metadata.json": {
+      "source": "_pipeline/semantic-lab/official-source-readiness-v3/proposed-population-metadata.json",
+      "sha256": "2364c924f7acd5b17638291a520d13e2287a420b9a4a9e2f26036f4306c85c62"
+    },
+    "official-source-readiness-v3/protocol.json": {
+      "source": "_pipeline/semantic-lab/official-source-readiness-v3/protocol.json",
+      "sha256": "e4baf60f78cbf8e5b73e44489297f7b527f263b6c514914e4eeb1bb05666ed4a"
+    },
+    "official-source-readiness-v3/result.json": {
+      "source": "_pipeline/semantic-lab/official-source-readiness-v3/result.json",
+      "sha256": "ebab0b6f7f04192708bbff9aabaf2a3262244481bd7eea12b0b3d23067371d73"
+    },
+    "official-source-readiness-v3/verification.json": {
+      "source": "_pipeline/semantic-lab/official-source-readiness-v3/verification.json",
+      "sha256": "e3d5ab7fc1cca8e1e9677b82017f45a03a1a051f52bc3ac9c088a90259c131e6"
+    },
+    "official-source-readiness-v3/run.log": {
+      "source": "_pipeline/semantic-lab/official-source-readiness-v3-run.log",
+      "sha256": "15313b6dbd8ba20ab6e18ee8c39e1d5edf57f3f7b7e5eb6ac0a51e47373c4800"
+    },
+    "code/official_source_readiness_v1.py": {
+      "source": "_pipeline/semantic-lab/official_source_readiness_v1.py",
+      "sha256": "9b72c9f2706501be0fbbd3d6ddbab34f69408c0dba72e4202181452b45d9cacb"
+    },
+    "code/official_source_readiness_v2.py": {
+      "source": "_pipeline/semantic-lab/official_source_readiness_v2.py",
+      "sha256": "858654c28875cd7065a47bd6ac0f19412c915c3201f6ef1029d5d9eaaffb508d"
+    },
+    "code/official_source_readiness_v3.py": {
+      "source": "_pipeline/semantic-lab/official_source_readiness_v3.py",
+      "sha256": "462f30b0f8533f437020c09808bd3b2f81e91e22682d9cbbfc7c642d16e6423d"
+    },
+    "code/verify_official_source_readiness_v3.py": {
+      "source": "_pipeline/semantic-lab/verify_official_source_readiness_v3.py",
+      "sha256": "722d633efc1dac05a70c0d73ce6e11edf0cf3df61f479a00985da6cae01ed270"
+    },
+    "code/archive_official_source_readiness_v1.py": {
+      "source": "_pipeline/semantic-lab/archive_official_source_readiness_v1.py",
+      "sha256": "57b3a2c2cbf078ad05699ecee3819bf6b0a42c2238d67fc7f6e1b40fcc59ab08"
+    },
+    "historical-raw-collections/deepseek-api.json.gz": {
+      "source": "_pipeline/product-expansion-20/complete-collection.json.gz",
+      "sha256": "ca49ffb72007efb4b006c28043812f99264472b210592f98a4569a61eefb1a8f"
+    },
+    "historical-raw-collections/granola.json.gz": {
+      "source": "_pipeline/trending-products-2026-11-07-r1/collection.json.gz",
+      "sha256": "bce86b37a66248b52d168a951cbdb133ab48a98497ad2e33f1c92dd7cf676d04"
+    }
+  },
+  "archive_file_count": 34,
+  "new_independent_sample_selected": false,
+  "whole_population_metadata_role": "proposed-population-metadata.json is a full population metadata ledger, never an exposure/exclusion source"
+}

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: a6f212af8890a948487ecf9b9ed21686a96d65597c6caf68486b577282de0d10
+machine_hash: ab49d7c6a2e9f915ce6bf274856d1c900e7f1f73001d024d28b7fefe3aaedebf
 product: runway
 product_name: Runway
 record:
@@ -42,6 +42,12 @@ record:
   theme: video-generation
   theme_matches: []
   theme_resolution: manual-semantic-rule-v2
+  theme_review:
+    rationale: The archived excerpt supports this product/theme scope.
+    reviewed_on: '2026-11-10'
+    reviewer: Codex · archived-evidence semantic review
+    source_sha256: b3d36448dfd84dcf32f6ddc8b819917d4017fd56d7cfb780220a7b1b17b1c69f
+    theme: video-generation
   title: Middle keyframes in Gen-3 Alpha Turbo
   type: change
 related_changes:
@@ -62,6 +68,8 @@ type: change
 # Middle keyframes in Gen-3 Alpha Turbo
 
 **Runway** · 2024-12-19 · [[Themes/video-generation|Video Generation]] · [Official source](https://runway.com/changelog) · from [[Releases/Runway/runway-2024-12-19-2024-12-19-middle-keyframes-in-gen-3-alpha-turbo-78bb6784|Middle keyframes in Gen-3 Alpha Turbo]]
+
+Theme classification reviewed: 2026-11-10 · Codex · archived-evidence semantic review. This is not a capability launch-date review.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -84,7 +92,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-10-21 · Descript · [[Changes/Descript/2020-10-21-descript-now-supports-additional-video-editing-features-to-help-you-create-profe|Descript now supports additional video editing features to help you create…]]
+- Earliest classified record in the tracked set (unreviewed): 2020-10-21 · Descript · [[Changes/Descript/2020-10-21-descript-now-supports-additional-video-editing-features-to-help-you-create-profe|Descript now supports additional video editing features to help you create…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

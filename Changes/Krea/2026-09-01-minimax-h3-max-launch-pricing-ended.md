@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: pricing
-machine_hash: 1ddf82609ab5de4bee2f0de029fd446cf0d63f6747598502687e472b8461e69e
+machine_hash: 7b7d41837acea275d0ba2cb68571605a41b4ba0f4ee103a9c120599eade4f993
 product: krea
 product_name: Krea
 record:
@@ -64,6 +64,8 @@ type: change
 # MiniMax H3 Max launch pricing ended
 
 **Krea** · 2026-09-01 · [[Themes/pricing-model|Pricing Model]] · Pricing · [Official source](https://www.krea.ai/docs/changelog) · from [[Releases/Krea/krea-2026-09-01-2026-09-01-krea-in-chatgpt-reference-to-video-for-minimax-h3-max-453759ff|Krea in ChatGPT, reference-to-video for MiniMax H3 Max, and the Reve retirement]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -76,7 +78,7 @@ type: change
 ## Also in this release
 
 - [[Changes/Krea/2026-09-01-reve-retired|Reve retired]] · Model Support
-- [[Changes/Krea/2026-09-01-krea-plugin-for-chatgpt|Krea plugin for ChatGPT]] · Apps and Integrations
+- [[Changes/Krea/2026-09-01-krea-plugin-for-chatgpt|Krea plugin for ChatGPT]] · Account and Access
 - [[Changes/Krea/2026-09-01-reference-to-video-for-minimax-h3-max|Reference-to-video for MiniMax H3 Max]] · Voice and Audio
 <!-- chronolog:end -->
 
@@ -90,7 +92,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

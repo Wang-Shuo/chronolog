@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: launch
-machine_hash: 02080556c51b65779c0473d11a74f0dd1d189f8d31e02c9438b4ad36db1a7b50
+machine_hash: afbd2354778880cd898da387e218665e4f7fa63dcd76c19dfb5b684776a55304
 product: elevenlabs
 product_name: ElevenLabs
 record:
@@ -78,6 +78,8 @@ type: change
 # Introducing Speech Engine
 
 **ElevenLabs** · 2026-05-25 · [[Themes/voice|Voice and Audio]] · Launch · [Official source](https://elevenlabs.io/docs/changelog/2026/5/25) · from [[Releases/ElevenLabs/elevenlabs-2026-05-25-2026-05-25-1b6f860f|ElevenLabs updates — 2026-05-25]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -95,7 +97,6 @@ type: change
 - [[Changes/ElevenLabs/2026-05-25-music|Music]] · Automation and Scheduling
 - [[Changes/ElevenLabs/2026-05-25-music-5f1ccf|Music]] · Multimodal Input
 - [[Changes/ElevenLabs/2026-05-25-javascript-sdk|JavaScript SDK]] · Apps and Integrations
-- [[Changes/ElevenLabs/2026-05-25-sdk-releases|SDK Releases]] · Apps and Integrations
 - [[Changes/ElevenLabs/2026-05-25-packages|Packages]] · Voice and Audio
 - [[Changes/ElevenLabs/2026-05-25-elevenagents|ElevenAgents]] · Agent Mode
 <!-- chronolog:end -->
@@ -110,7 +111,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

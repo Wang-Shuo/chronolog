@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: f0ca297493faa8a4b5a42f8bbb9c91d08e03d0abef1bdbad12d5e32e3210a82b
+machine_hash: 47fbca25f4c0bf6f7107e1533142f18d833fa6da6f25569969b19b52d31950c6
 product: devin
 product_name: Devin
 record:
@@ -64,6 +64,8 @@ type: change
 # Explain and Search Missing Repositories on GitHub
 
 **Devin** · 2026-10-16 · [[Themes/interface-experience|Interface Experience]] · Launch · [Official source](https://docs.devin.ai/release-notes/2026) · from [[Releases/Devin/devin-2026-10-16-2026-10-16-3443a38d|Devin updates — 2026-10-16]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -76,7 +78,7 @@ type: change
 ## Also in this release
 
 - [[Changes/Devin/2026-10-16-git-tools-for-issues-labels-assignees-and-branch-protection|Git Tools for Issues, Labels, Assignees and Branch Protection]] · Editor Experience
-- [[Changes/Devin/2026-10-16-microsoft-teams-separate-direct-messages-and-group-chats-access-settings|Microsoft Teams: Separate Direct Messages and Group Chats Access Settings]] · Collaboration
+- [[Changes/Devin/2026-10-16-microsoft-teams-separate-direct-messages-and-group-chats-access-settings|Microsoft Teams: Separate Direct Messages and Group Chats Access Settings]] · Enterprise and Administration
 - [[Changes/Devin/2026-10-16-google-calendar-suggest-meeting-times|Google Calendar: Suggest Meeting Times]] · Apps and Integrations
 - [[Changes/Devin/2026-10-16-saml-single-logout-on-sign-out|SAML Single Logout on Sign-out]] · Account and Access
 - [[Changes/Devin/2026-10-16-command-palette-finds-archived-sessions|Command Palette Finds Archived Sessions]] · Editor Experience
@@ -92,13 +94,13 @@ type: change
 ## Nearby in Interface Experience
 
 - Earlier: 2026-10-15 · Google Antigravity · [[Changes/Google Antigravity/2026-10-15-in-the-full-screen-viewer-the-comma-and-period-keys-now-step-a-video-back-or-for|In the full-screen viewer, the comma and period keys now step a video back…]]
-- Later: 2026-10-16 · Open WebUI · [[Changes/Open WebUI/2026-10-16-4-interface-experience-changes-in-v0-12-3|4 Interface Experience changes in v0.12.3]]
+- Later: 2026-10-16 · Lovable · [[Changes/Lovable/2026-10-16-removed-tabs-in-the-desktop-app|Removed: tabs in the desktop app]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

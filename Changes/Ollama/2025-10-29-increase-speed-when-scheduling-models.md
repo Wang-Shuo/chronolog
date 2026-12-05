@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: f8e35f5513d26ba179280b5f2660e1c5dec7488da210c73003b407e998cb5e65
+machine_hash: 20076a304e8412c6b83e9ca675b82811c4f891806a1b368b0dde82762156468d
 product: ollama
 product_name: Ollama
 record:
@@ -66,6 +66,8 @@ type: change
 # Increase speed when scheduling models
 
 **Ollama** · 2025-10-29 · [[Themes/reliability-performance|Reliability and Performance]] · [Official source](https://github.com/ollama/ollama/releases/tag/v0.12.7) · from [[Releases/Ollama/ollama-2025-10-29-v0-12-7-github-258015795-16a5140f|v0.12.7]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -91,7 +93,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

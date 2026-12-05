@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: a495099c408361ca86469f4a487a50cf29f9aac41363af60fcd6bbe0e4e4ec10
+machine_hash: 4b4ec91891d9ca04d00c9d8255a4ed3ab5b63dca9bf46559a6dfc81ee1535035
 product: cline
 product_name: Cline
 record:
@@ -43,8 +43,8 @@ record:
   title: 'refactor: setup e2e tests to use shared mock server'
   type: change
 related_changes:
-- '[[Changes/Descript/2025-07-17-set-default-layout-packs-ensure-every-new-project-starts-with-your-team-s-prefer|Set
-  default layout packs - Ensure every new project starts with your team''s…]]'
+- "[[Changes/Open WebUI/2025-07-19-chat-preview-in-search-when-searching-chats-instantly-preview-results-in-context|\U0001F50E
+  Chat Preview in Search]]"
 - "[[Changes/Open WebUI/2025-07-19-user-group-add-remove-endpoints-effortlessly-add-or-remove-users-from-groups-wit|\U0001F465
   User Group Add/Remove Endpoints]]"
 - '[[Changes/Cline/2025-07-22-move-duplicated-code-for-loading-the-protobuf-descriptor-set-into-a-shared-util|Move
@@ -60,6 +60,8 @@ type: change
 # refactor: setup e2e tests to use shared mock server
 
 **Cline** · 2025-07-31 · [[Themes/collaboration|Collaboration]] · [Official source](https://github.com/cline/cline/releases/tag/v3.20.3) · from [[Releases/Cline/cline-2025-07-31-v3-20-3-github-236462952-0ca11a50|v3.20.3]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -90,7 +92,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
+- Earliest classified record in the tracked set (unreviewed): 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

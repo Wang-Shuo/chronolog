@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 473bf725f577364c31e8b4bb61d2f8c5d7072a2047901c6c6968883fd21f6948
+machine_hash: 0e51dd94b16b8ee4e49121c1a9bdb69a08d04ee59be5fbf16e1b96fc289a0083
 product: raycast
 product_name: Raycast
 record:
@@ -64,6 +64,8 @@ type: change
 # 3 Developer Workflow changes in Raycast macos-v1 0.30.0
 
 **Raycast** · 2020-10-07 · [[Themes/developer-workflow|Developer Workflow]] · Digest · [Official source](https://www.raycast.com/changelog/macos-v1/0-30-0) · from [[Releases/Raycast/raycast-2020-10-07-macos-v1-0-30-0-8fd0b0d1|Raycast macos-v1 0.30.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -92,13 +94,13 @@ Source: https://www.raycast.com/changelog/macos-v1/0-30-0
 ## Nearby in Developer Workflow
 
 - Earlier: 2020-09-30 · Raycast · [[Changes/Raycast/2020-09-30-3-developer-workflow-changes-in-raycast-macos-v1-0-29-0|3 Developer Workflow changes in Raycast macos-v1 0.29.0]]
-- Later: 2020-10-16 · Raycast · [[Changes/Raycast/2020-10-16-command-w-now-also-pops-to-the-root-search-in-addition-to-closing-the-raycast-wi|Command W now also pops to the root search in addition to closing the Raycast window]]
+- Later: 2020-10-21 · Raycast · [[Changes/Raycast/2020-10-21-2-developer-workflow-changes-in-raycast-macos-v1-0-32-2|2 Developer Workflow changes in Raycast macos-v1 0.32.2]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
+- Earliest classified record in the tracked set (unreviewed): 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

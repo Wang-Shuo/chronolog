@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: f11e470a36841977599d25bd684f9711201144cc578da1a92ad22d582953ff69
+machine_hash: 46004418f2af1eb27ec6c5cfb845fabb633e32c0fc15796439ca568cf9ade163
 product: replit
 product_name: Replit
 record:
@@ -78,6 +78,8 @@ type: change
 # Workflows
 
 **Replit** · 2024-12-20 · [[Themes/developer-workflow|Developer Workflow]] · Launch · [Official source](https://docs.replit.com/updates/2024/12/20/changelog) · from [[Releases/Replit/replit-2024-12-20-2024-12-20-d175030c|Replit updates — 2024-12-20]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -117,7 +119,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
+- Earliest classified record in the tracked set (unreviewed): 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

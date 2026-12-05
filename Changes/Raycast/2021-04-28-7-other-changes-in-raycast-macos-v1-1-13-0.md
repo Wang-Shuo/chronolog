@@ -8,7 +8,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: cc57dff23e0ab84a8645030b0fff2db2104cc9439b7660c4e2eb3a23c20610ef
+machine_hash: dd3462ef08e1345213ad5f1ecf7470ed313c2ba0d7aeb251a01ea85ab73f5223
 product: raycast
 product_name: Raycast
 record:
@@ -81,8 +81,8 @@ Source: https://www.raycast.com/changelog/macos-v1/1-13-0
 <!-- chronolog:begin region="context" -->
 ## Also in this release
 
-- [[Changes/Raycast/2021-04-28-root-search-when-you-have-multiple-apps-with-the-same-name-in-different-paths-we|Root Search : When you have multiple apps with the same name in different paths, we…]] · Context Window
-- [[Changes/Raycast/2021-04-28-root-search-added-ability-to-hide-individual-applications-in-preferences-extensi|Root Search : Added ability to hide individual applications in Preferences…]] · Apps and Integrations
+- [[Changes/Raycast/2021-04-28-root-search-when-you-have-multiple-apps-with-the-same-name-in-different-paths-we|Root Search : When you have multiple apps with the same name in different paths, we…]] · Interface Experience
+- [[Changes/Raycast/2021-04-28-root-search-added-ability-to-hide-individual-applications-in-preferences-extensi|Root Search : Added ability to hide individual applications in Preferences…]] · Interface Experience
 - [[Changes/Raycast/2021-04-28-file-search-added-y-as-a-secondary-keyboard-shortcut-to-toggle-quick-look|File Search : Added ⌘ Y as a secondary keyboard shortcut to toggle Quick Look]] · Interface Experience
 <!-- chronolog:end -->
 

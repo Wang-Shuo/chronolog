@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: a90cc1a612f5128870ba2d86ec5dd557a48a9952f0b13261f0d4351f6f560e2d
+machine_hash: 6a9cff029c1adaedfea599239a93eaa928d9f30f3bac57b7796173f1aa91e07b
 product: devin
 product_name: Devin
 record:
@@ -60,6 +60,8 @@ type: change
 # API v2 knowledge sharing
 
 **Devin** · 2025-09-12 · [[Themes/collaboration|Collaboration]] · Launch · [Official source](https://docs.devin.ai/release-notes/2025) · from [[Releases/Devin/devin-2025-09-12-2025-09-12-019d2e90|Devin updates — 2025-09-12]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -71,7 +73,7 @@ type: change
 <!-- chronolog:begin region="context" -->
 ## Also in this release
 
-- [[Changes/Devin/2025-09-12-enterprise-settings-reorganization|Enterprise Settings reorganization]] · Enterprise and Administration
+- [[Changes/Devin/2025-09-12-enterprise-settings-reorganization|Enterprise Settings reorganization]] · Interface Experience
 - [[Changes/Devin/2025-09-12-integrations-page-access|Integrations page access]] · Apps and Integrations
 - [[Changes/Devin/2025-09-12-slack-ux-improvements|Slack UX improvements]] · Apps and Integrations
 <!-- chronolog:end -->
@@ -86,7 +88,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
+- Earliest classified record in the tracked set (unreviewed): 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

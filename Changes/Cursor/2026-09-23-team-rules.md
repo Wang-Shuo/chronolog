@@ -1,24 +1,23 @@
 ---
 card_id: cursor-2026-09-23-afeefc
 date: '2026-09-23'
-description: 'Cursor · 2026-09-23 · Collaboration: Add rules for your codebase, such
-  as which client external calls must go through or which tables are never queried
-  from a…'
+description: 'Cursor · 2026-09-23 · Safety and Privacy: Add rules for your codebase,
+  such as which client external calls must go through or which tables are never queried…'
 diffusion:
-  first_in_tracked: '[[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create
-    a team here: (source link)]]'
+  first_in_tracked: '[[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke
+    Application Access]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 2812
+  lag_days: 2248
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
-  theme: collaboration
+  theme: safety-privacy
   tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: a8a3f486604a15829ecdd2ce0c77f5e946ec21815c073c9d098c9073df062fa0
+machine_hash: 3d059beafd9c45bf2f1a08ef1e2fd140ce6cb93118e1bea505eb2d8b33746cbc
 product: cursor
 product_name: Cursor
 record:
@@ -41,19 +40,20 @@ record:
   slug: team-rules
   source_release: cursor-2026-09-23-rollouts-and-security-review-https-cursor-com-changelog-rollouts-b860a5fb
   source_type: cursor_changelog
-  theme: collaboration
+  theme: safety-privacy
+  theme_resolution: semantic-boundary-review-v1
   title: Team rules
   type: change
 related_changes:
-- '[[Changes/Codex CLI/2026-09-22-9-collaboration-changes-in-rust-v0-156-0|9 Collaboration
-  changes in rust-v0.156.0]]'
-- '[[Changes/OpenHands/2026-09-22-test-strengthen-shared-utility-behavior-by-aivong-openhands-in-https-github-com|test:
-  strengthen shared utility behavior]]'
-- '[[Changes/Synthesia/2026-09-22-share-the-base-person-for-an-avatar-with-teammates-or-your-whole-workspace-so-th|Share
-  customizable avatars with your team]]'
+- '[[Changes/Claude Code/2026-09-23-12-safety-and-privacy-changes-in-v2-1-281|12 Safety
+  and Privacy changes in v2.1.281]]'
+- '[[Changes/Cursor/2026-09-23-2-safety-and-privacy-changes-in-rollouts-and-security-review|2
+  Safety and Privacy changes in Rollouts and Security Review]]'
+- '[[Changes/Cursor/2026-09-23-today-we-re-launching-two-cursor-bots-for-the-last-mile-of-shipping-code-rollout-af394f|Cursor
+  launches two Cursor bots for the last mile of shipping code]]'
 source_release: '[[Releases/Cursor/cursor-2026-09-23-rollouts-and-security-review-https-cursor-com-changelog-rollouts-b860a5fb|cursor-2026-09-23-rollouts-and-security-review-https-cursor-com-changelog-rollouts-b860a5fb]]'
 source_type: cursor_changelog
-theme: collaboration
+theme: safety-privacy
 title: Team rules
 type: change
 ---
@@ -61,7 +61,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # Team rules
 
-**Cursor** · 2026-09-23 · [[Themes/collaboration|Collaboration]] · Launch · [Official source](https://cursor.com/changelog/rollouts-and-security-reviewer) · from [[Releases/Cursor/cursor-2026-09-23-rollouts-and-security-review-https-cursor-com-changelog-rollouts-b860a5fb|Rollouts and Security Review]]
+**Cursor** · 2026-09-23 · [[Themes/safety-privacy|Safety and Privacy]] · Launch · [Official source](https://cursor.com/changelog/rollouts-and-security-reviewer) · from [[Releases/Cursor/cursor-2026-09-23-rollouts-and-security-review-https-cursor-com-changelog-rollouts-b860a5fb|Rollouts and Security Review]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,16 +88,16 @@ type: change
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Collaboration
+## Nearby in Safety and Privacy
 
-- Earlier: 2026-09-22 · Synthesia · [[Changes/Synthesia/2026-09-22-share-the-base-person-for-an-avatar-with-teammates-or-your-whole-workspace-so-th|Share customizable avatars with your team]]
-- Later: 2026-09-23 · OpenClaw · [[Changes/OpenClaw/2026-09-23-16-collaboration-changes-in-v2026-9-6|16 Collaboration changes in v2026.9.6]]
+- Earlier: 2026-09-23 · Claude Code · [[Changes/Claude Code/2026-09-23-12-safety-and-privacy-changes-in-v2-1-281|12 Safety and Privacy changes in v2.1.281]]
+- Later: 2026-09-23 · Devin · [[Changes/Devin/2026-09-23-microsoft-teams-without-tenant-wide-admin-consent|Microsoft Teams Without Tenant-Wide Admin Consent]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

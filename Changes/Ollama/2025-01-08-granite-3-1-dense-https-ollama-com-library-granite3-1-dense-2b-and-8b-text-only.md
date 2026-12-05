@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: d50f5a7de8e0524b7bd84d215825c02c288bf9729097f40f9e4421adcac3a912
+machine_hash: aefe22271428fe29d7ed4d9afa294df0b6917092835038ace2f8b3728d493b0a
 product: ollama
 product_name: Ollama
 record:
@@ -72,6 +72,8 @@ type: change
 # [Granite 3.1 Dense](https://ollama.com/library/granite3.1-dense)
 
 **Ollama** · 2025-01-08 · [[Themes/reliability-performance|Reliability and Performance]] · [Official source](https://github.com/ollama/ollama/releases/tag/v0.5.5) · from [[Releases/Ollama/ollama-2025-01-08-v0-5-5-github-193800987-48cb1ade|v0.5.5]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -99,7 +101,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

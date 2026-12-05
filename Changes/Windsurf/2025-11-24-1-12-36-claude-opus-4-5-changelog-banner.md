@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: e216a362bb5cb4333160f37ae805aea6f218023b02374bdeabc5dc00d5642b57
+machine_hash: e8bedc010843fe477a099c383f58aadb39566c8b5d13bdd868ee570cea612bfd
 product: windsurf
 product_name: Windsurf
 record:
@@ -59,6 +59,8 @@ type: change
 # 1.12.36 Claude Opus 4.5 changelog banner
 
 **Windsurf** · 2025-11-24 · [[Themes/model-support|Model Support]] · [Official source](https://docs.devin.ai/desktop/changelog#v1-12-36) · from [[Releases/Windsurf/windsurf-2025-11-24-v1-12-36-60d34f35|v1.12.36]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -83,7 +85,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

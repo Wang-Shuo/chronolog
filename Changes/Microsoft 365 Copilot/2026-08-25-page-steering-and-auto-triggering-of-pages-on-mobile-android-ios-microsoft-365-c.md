@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: ec9cdca2b2cbbc0bd844f33d9ec79a45276022a90eb87042ddc0e6def874182c
+machine_hash: c5185b01c77bb8e0814228cad7e2b35799d4cff48bd34993299ae57c26727b60
 product: microsoft-365-copilot
 product_name: Microsoft 365 Copilot
 record:
@@ -64,6 +64,8 @@ type: change
 # Page steering and auto-triggering of pages on mobile [Android…
 
 **Microsoft 365 Copilot** · 2026-08-25 · [[Themes/mobile-desktop|Mobile and Desktop]] · Launch · [Official source](https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes#august-25-2026) · from [[Releases/Microsoft 365 Copilot/microsoft-365-copilot-2026-08-25-2026-08-25-2f630735|Microsoft 365 Copilot updates — 2026-08-25]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -79,15 +81,15 @@ type: change
 - [[Changes/Microsoft 365 Copilot/2026-08-25-select-models-when-using-researcher-in-copilot-chat-windows-web-microsoft-365-co|Select models when using Researcher in Copilot Chat Windows…]] · Model Support
 - [[Changes/Microsoft 365 Copilot/2026-08-25-viva-engage-private-content-in-microsoft-365-copilot-web-microsoft-365-copilot|Viva Engage private content in Microsoft 365 Copilot Web (Microsoft 365 Copilot)]] · Editor Experience
 - [[Changes/Microsoft 365 Copilot/2026-08-25-reference-an-email-with-when-using-copilot-in-powerpoint-to-create-a-presentatio|Reference an email with when using Copilot in PowerPoint to create a presentation…]] · Presentation Creation
-- [[Changes/Microsoft 365 Copilot/2026-08-25-updated-copilot-notebooks-ux-web-microsoft-365-copilot|Updated Copilot Notebooks UX Web (Microsoft 365 Copilot)]] · Editor Experience
+- [[Changes/Microsoft 365 Copilot/2026-08-25-updated-copilot-notebooks-ux-web-microsoft-365-copilot|Updated Copilot Notebooks UX Web (Microsoft 365 Copilot)]] · Interface Experience
 - [[Changes/Microsoft 365 Copilot/2026-08-25-outlook-emails-in-copilot-notebooks-windows-web-microsoft-365-copilot|Outlook Emails in Copilot Notebooks Windows, Web (Microsoft 365 Copilot)]] · Context Window
 - [[Changes/Microsoft 365 Copilot/2026-08-25-scheduling-with-copilot-chat-in-classic-outlook-for-windows-windows-outlook|Scheduling with Copilot chat in classic Outlook for Windows Windows (Outlook)]] · Automation and Scheduling
 - [[Changes/Microsoft 365 Copilot/2026-08-25-simplified-design-for-the-microsoft-365-copilot-app-windows-mac-web-microsoft-36|Simplified design for the Microsoft 365 Copilot app Windows, Mac…]] · Interface Experience
 - [[Changes/Microsoft 365 Copilot/2026-08-25-explain-slide-selection-during-powerpoint-live-with-microsoft-365-copilot-window|Explain slide selection during PowerPoint Live with Microsoft 365 Copilot…]] · Presentation Creation
 - [[Changes/Microsoft 365 Copilot/2026-08-25-use-voice-for-q-a-during-read-aloud-in-word-windows-word|Use voice for Q&A during Read Aloud in Word Windows (Word)]] · Voice and Audio
 - [[Changes/Microsoft 365 Copilot/2026-08-25-copilot-chat-available-when-using-copilot-search-windows-web-microsoft-365-copil|Copilot Chat available when using Copilot Search Windows, Web (Microsoft 365 Copilot)]] · Search and Browsing
-- [[Changes/Microsoft 365 Copilot/2026-08-25-generate-and-edit-images-in-copilot-cowork-android-windows-ios-mac-web-microsoft|Generate and edit images in Copilot Cowork Android, Windows, iOS, Mac…]] · Mobile and Desktop
-- [[Changes/Microsoft 365 Copilot/2026-08-25-open-outlook-emails-within-copilot-chat-windows-mac-web-microsoft-365-copilot|Open Outlook emails within Copilot Chat Windows, Mac, Web (Microsoft 365 Copilot)]] · Search and Browsing
+- [[Changes/Microsoft 365 Copilot/2026-08-25-generate-and-edit-images-in-copilot-cowork-android-windows-ios-mac-web-microsoft|Generate and edit images in Copilot Cowork Android, Windows, iOS, Mac…]] · Model Support
+- [[Changes/Microsoft 365 Copilot/2026-08-25-open-outlook-emails-within-copilot-chat-windows-mac-web-microsoft-365-copilot|Open Outlook emails within Copilot Chat Windows, Mac, Web (Microsoft 365 Copilot)]] · Apps and Integrations
 - [[Changes/Microsoft 365 Copilot/2026-08-25-enable-sonnet-5-in-models-menu-web-word|Enable Sonnet 5 in models menu Web (Word)]] · Model Support
 - [[Changes/Microsoft 365 Copilot/2026-08-25-teams-meetings-in-copilot-notebooks-android-windows-ios-web-onenote|Teams Meetings in Copilot Notebooks Android, Windows, iOS, Web (OneNote)]] · Mobile and Desktop
 - [[Changes/Microsoft 365 Copilot/2026-08-25-unified-web-and-work-chat-experience-with-dedicated-work-iq-button-windows-web-m|Unified web and work chat experience with dedicated Work IQ button Windows…]] · Editor Experience
@@ -104,7 +106,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

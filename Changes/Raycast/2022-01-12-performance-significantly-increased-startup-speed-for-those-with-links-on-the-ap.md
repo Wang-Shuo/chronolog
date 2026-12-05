@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: f47949dfc807811952e8fa53a56a46a82a0ff2f99f852f5d3f948e8b40429e80
+machine_hash: ed91c1e61549350bebc6be21b4048736eacf6c581eccdf9912a8c43c442b6bf5
 product: raycast
 product_name: Raycast
 record:
@@ -42,10 +42,10 @@ record:
   title: 'Performance: Significantly increased startup speed for those with links…'
   type: change
 related_changes:
+- "[[Changes/Notion/2021-09-08-pages-load-faster-on-android|Pages load faster on Android
+  \U0001F4C8]]"
 - '[[Changes/Notion/2021-09-21-pages-with-large-images-now-load-faster-on-mobile|Pages
   with large images now load faster on mobile]]'
-- '[[Changes/Raycast/2021-09-23-new-applications-now-appear-faster-in-the-root-search|New
-  applications now appear faster in the root search]]'
 - '[[Changes/Raycast/2021-11-30-improved-actionpanel-updating-performance|Improved
   ActionPanel updating performance]]'
 source_release: '[[Releases/Raycast/raycast-2022-01-12-macos-v1-1-27-0-9800cae0|raycast-2022-01-12-macos-v1-1-27-0-9800cae0]]'
@@ -59,6 +59,8 @@ type: change
 # Performance: Significantly increased startup speed for those with links…
 
 **Raycast** · 2022-01-12 · [[Themes/reliability-performance|Reliability and Performance]] · [Official source](https://www.raycast.com/changelog/macos-v1/1-27-0) · from [[Releases/Raycast/raycast-2022-01-12-macos-v1-1-27-0-9800cae0|Raycast macos-v1 1.27.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -88,7 +90,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

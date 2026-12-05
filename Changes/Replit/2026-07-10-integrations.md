@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: a46b5995753d34f162f01d61bbcc7da90fbb3299345e33ad319c99ab16de2fc5
+machine_hash: 4cef56305436de29a776d37f33b1b00f1fdd7609aa37e3f625305cbb2ae2731b
 product: replit
 product_name: Replit
 record:
@@ -39,10 +39,10 @@ record:
   title: Integrations
   type: change
 related_changes:
+- '[[Changes/Lovable/2026-07-09-connect-bigquery-with-your-google-account|Connect
+  BigQuery with your Google account]]'
 - '[[Changes/OpenHands/2026-07-09-chore-bump-sdk-packages-to-v1-34-0-by-all-hands-bot-in-https-github-com-openhand|chore:
   bump SDK packages to v1.34.0]]'
-- '[[Changes/Raycast/2026-07-09-applications-app-search-scopes-now-discover-shortcut-files-lnk-so-apps-reference|Applications
-  : App search scopes now discover shortcut files (.lnk), so apps…]]'
 - '[[Changes/GitHub Copilot CLI/2026-07-10-9-apps-and-integrations-changes-in-v1-0-70|9
   Apps and Integrations changes in v1.0.70]]'
 source_release: '[[Releases/Replit/replit-2026-07-10-2026-07-10-b0b0aa18|replit-2026-07-10-2026-07-10-b0b0aa18]]'
@@ -56,6 +56,8 @@ type: change
 # Integrations
 
 **Replit** · 2026-07-10 · [[Themes/apps-integrations|Apps and Integrations]] · Launch · [Official source](https://docs.replit.com/updates/2026/07/10/changelog) · from [[Releases/Replit/replit-2026-07-10-2026-07-10-b0b0aa18|Replit updates — 2026-07-10]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -81,7 +83,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 9a4d9be03fa363cd26e1b6bec4c800b6b353a6eb9c246f64987c78b2ace49ed8
+machine_hash: 15c52cfb17f68404c835830d081b9df5557a149f29c18b78241e34dbd3c1d282
 product: cursor
 product_name: Cursor
 record:
@@ -68,6 +68,8 @@ type: change
 # New models: you can plug in your API key to try out the newest gpt-4 and gpt-3 turbo…
 
 **Cursor** · 2023-11-10 · [[Themes/model-support|Model Support]] · [Official source](https://cursor.com/changelog/0-15-0-0-15-1) · from [[Releases/Cursor/cursor-2023-11-10-0-15-0-0-15-1-https-cursor-com-changelog-0-15-0-0-15-1-9dc9cadb|New models, Copilot++ beta]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -94,7 +96,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 6f8744045c9190c892dda76814887578556012b2e1a4a53095dfc5ac32a63dfe
+machine_hash: 2e1b7920ee62fba8506946a66c1bd631fe42a9eedca9a9ec27333e05528bb2a7
 product: raycast
 product_name: Raycast
 record:
@@ -59,6 +59,8 @@ type: change
 # Deeplinks: Removed security alert showing when opening a deeplink from quicklink
 
 **Raycast** · 2024-12-04 · [[Themes/safety-privacy|Safety and Privacy]] · [Official source](https://www.raycast.com/changelog/macos-v1/1-87-0) · from [[Releases/Raycast/raycast-2024-12-04-macos-v1-1-87-0-3b02229c|Raycast macos-v1 1.87.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -84,7 +86,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

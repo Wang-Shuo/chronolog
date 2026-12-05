@@ -1,30 +1,20 @@
 ---
 card_id: openclaw-2026-09-19-859365
 date: '2026-09-19'
-description: 'OpenClaw · 2026-09-19 · Memory and Personalization: 31 changes in v2026.9.5
-  — Once you agree on your new agent''s name and personality, setup can offer four…'
-diffusion:
-  first_in_tracked: '[[Changes/ChatGPT/2023-07-20-we-re-starting-to-roll-out-custom-instructions-giving-you-more-control-over-chat-37833c|Custom
-    instructions are rolling out in beta]]'
-  inference: No adoption, equivalence, or causation claim.
-  lag_days: 1157
-  relation: same-theme-chronology
-  role: later-observed
-  scope: tracked-products-only
-  theme: memory
-  tracked_products_count: 45
+description: 'OpenClaw · 2026-09-19 · Other changes: 31 changes in v2026.9.5 — Once
+  you agree on your new agent''s name and personality, setup can offer four matching…'
 evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: f7d2e2bdaee71117cb0b28f6e90c6921280fc0cae5c441a2e0272c0e9ce17cb5
+machine_hash: d75afb5032985e2a0543e9ad00af6289941b5ea50b48494b4eb0ed4c6f87041d
 product: openclaw
 product_name: OpenClaw
 record:
   card_id: openclaw-2026-09-19-859365
   comparison: ''
   date: '2026-09-19'
-  description: 'OpenClaw — v2026.9.5: 31 Memory and Personalization changes'
+  description: 'OpenClaw — v2026.9.5: 31 other changes'
   evidence:
   - quote: Once you agree on your new agent's name and personality, setup can offer
       four matching portraits and save the one you choose. You'll need an available
@@ -204,27 +194,22 @@ record:
   slug: 31-memory-and-personalization-changes-in-v2026-9-5
   source_release: openclaw-2026-09-19-v2026-9-5-506f537c
   source_type: openclaw_changelog
-  theme: memory
-  title: 31 Memory and Personalization changes in v2026.9.5
+  theme: uncategorized
+  theme_resolution: semantic-boundary-review-v1
+  theme_review_reason: semantic boundary requires source-context review
+  title: 31 other changes in v2026.9.5
   type: change
-related_changes:
-- '[[Changes/Claude Code/2026-09-17-vscode-added-viewing-editing-and-deleting-a-saved-memory-inside-the-memory-dialo|VSCode
-  Added viewing, editing and deleting a saved memory inside the Memory dialog]]'
-- '[[Changes/Claude Code/2026-09-17-vscode-added-memory-and-instructions-entries-to-the-customize-menu-memory-shows|VSCode
-  Added Memory and Instructions entries to the Customize menu]]'
-- '[[Changes/Codex CLI/2026-09-17-7-memory-and-personalization-changes-in-rust-v0-155-0|7
-  Memory and Personalization changes in rust-v0.155.0]]'
 source_release: '[[Releases/OpenClaw/openclaw-2026-09-19-v2026-9-5-506f537c|openclaw-2026-09-19-v2026-9-5-506f537c]]'
 source_type: openclaw_changelog
-theme: memory
-title: 31 Memory and Personalization changes in v2026.9.5
+theme: uncategorized
+title: 31 other changes in v2026.9.5
 type: change
 ---
 
 <!-- chronolog:begin region="header" -->
-# 31 Memory and Personalization changes in v2026.9.5
+# 31 other changes in v2026.9.5
 
-**OpenClaw** · 2026-09-19 · [[Themes/memory|Memory and Personalization]] · Digest · [Official source](https://docs.openclaw.ai/releases/2026.9.5) · from [[Releases/OpenClaw/openclaw-2026-09-19-v2026-9-5-506f537c|v2026.9.5]]
+**OpenClaw** · 2026-09-19 · Other changes · Digest · [Official source](https://docs.openclaw.ai/releases/2026.9.5) · from [[Releases/OpenClaw/openclaw-2026-09-19-v2026-9-5-506f537c|v2026.9.5]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -298,7 +283,6 @@ Source: https://docs.openclaw.ai/releases/2026.9.5
 <!-- chronolog:begin region="context" -->
 ## Also in this release
 
-- [[Changes/OpenClaw/2026-09-19-20-context-window-changes-in-v2026-9-5|20 Context Window changes in v2026.9.5]] · Context Window
 - [[Changes/OpenClaw/2026-09-19-14-collaboration-changes-in-v2026-9-5|14 Collaboration changes in v2026.9.5]] · Collaboration
 - [[Changes/OpenClaw/2026-09-19-the-browser-sidebar-gains-a-download-file-button-for-the-image-video-or-document|The Browser sidebar gains a Download file button for the image, video, or document…]] · Multimodal Input
 - [[Changes/OpenClaw/2026-09-19-29-developer-workflow-changes-in-v2026-9-5|29 Developer Workflow changes in v2026.9.5]] · Developer Workflow
@@ -315,7 +299,7 @@ Source: https://docs.openclaw.ai/releases/2026.9.5
 - [[Changes/OpenClaw/2026-09-19-you-can-now-install-the-cli-on-freebsd-with-install-cli-sh-using-system-node-and|Install the CLI on FreeBSD with install-cli.sh using system Node and npm]] · Enterprise and Administration
 - [[Changes/OpenClaw/2026-09-19-6-pricing-model-changes-in-v2026-9-5|6 Pricing Model changes in v2026.9.5]] · Pricing Model
 - [[Changes/OpenClaw/2026-09-19-28-account-and-access-changes-in-v2026-9-5|28 Account and Access changes in v2026.9.5]] · Account and Access
-- [[Changes/OpenClaw/2026-09-19-you-can-now-ask-btw-side-questions-about-photos-attached-to-the-current-message|Ask /btw side questions about photos attached to the current message when using…]] · Apps and Integrations
+- [[Changes/OpenClaw/2026-09-19-you-can-now-ask-btw-side-questions-about-photos-attached-to-the-current-message|Ask /btw side questions about photos attached to the current message when using…]] · Multimodal Input
 - [[Changes/OpenClaw/2026-09-19-52-apps-and-integrations-changes-in-v2026-9-5|52 Apps and Integrations changes in v2026.9.5]] · Apps and Integrations
 - [[Changes/OpenClaw/2026-09-19-23-mobile-and-desktop-changes-in-v2026-9-5|23 Mobile and Desktop changes in v2026.9.5]] · Mobile and Desktop
 - [[Changes/OpenClaw/2026-09-19-6-search-and-browsing-changes-in-v2026-9-5|6 Search and Browsing changes in v2026.9.5]] · Search and Browsing
@@ -324,20 +308,16 @@ Source: https://docs.openclaw.ai/releases/2026.9.5
 - [[Changes/OpenClaw/2026-09-19-7-files-and-data-changes-in-v2026-9-5|7 Files and Data changes in v2026.9.5]] · Files and Data
 - [[Changes/OpenClaw/2026-09-19-15-voice-and-audio-changes-in-v2026-9-5|15 Voice and Audio changes in v2026.9.5]] · Voice and Audio
 - [[Changes/OpenClaw/2026-09-19-shared-helpers-consolidate-repeated-implementation-including-preparation-and-res|Shared helpers consolidate repeated implementation, including preparation…]] · Video Generation
+- [[Changes/OpenClaw/2026-09-19-20-context-window-changes-in-v2026-9-5|20 other changes in v2026.9.5]] · Other changes
 - [[Changes/OpenClaw/2026-09-19-171-other-changes-in-v2026-9-5|171 other changes in v2026.9.5]] · Other changes
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Memory and Personalization
 
-- Earlier: 2026-09-17 · Codex CLI · [[Changes/Codex CLI/2026-09-17-7-memory-and-personalization-changes-in-rust-v0-155-0|7 Memory and Personalization changes in rust-v0.155.0]]
-- Later: 2026-09-21 · GitHub Copilot CLI · [[Changes/GitHub Copilot CLI/2026-09-21-tear-down-the-processes-an-internal-git-command-started-when-it-times-out-so-a-s|Tear down the processes an internal git command started when it times out, so a slow…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
-## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-20 · ChatGPT · [[Changes/ChatGPT/2023-07-20-we-re-starting-to-roll-out-custom-instructions-giving-you-more-control-over-chat-37833c|Custom instructions are rolling out in beta]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

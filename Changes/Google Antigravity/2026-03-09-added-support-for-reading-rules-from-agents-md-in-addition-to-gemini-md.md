@@ -1,23 +1,23 @@
 ---
 card_id: google-antigravity-2026-03-09-0240cd
 date: '2026-03-09'
-description: 'Google Antigravity · 2026-03-09 · Model Support: Added support for reading
-  rules from AGENTS.md in addition to GEMINI.md.'
+description: 'Google Antigravity · 2026-03-09 · Projects and Workspaces: Added support
+  for reading rules from AGENTS.md in addition to GEMINI.md.'
 diffusion:
-  first_in_tracked: '[[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We
-    made more improvements to the ChatGPT model!]]'
+  first_in_tracked: '[[Changes/ChatGPT/2022-12-15-conversation-history-you-ll-soon-be-able-to-view-past-conversations-with-chatgpt|Conversation
+    history: You’ll soon be able to view past conversations with ChatGPT…]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 1155
+  lag_days: 1180
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
-  theme: model-support
+  theme: projects-workspaces
   tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 7c77edf6fbef1131454b1256e2fd5606795837801301c23d70754467d9e5a165
+machine_hash: 89f95c6d751e888a723790100611c0c87adace4417a73838b94669e83cfbae44
 product: google-antigravity
 product_name: Google Antigravity
 record:
@@ -39,28 +39,20 @@ record:
   slug: added-support-for-reading-rules-from-agents-md-in-addition-to-gemini-md
   source_release: google-antigravity-2026-03-09-rel-ide-1-20-5-5e14c087
   source_type: antigravity_changelog
-  theme: model-support
-  theme_matches:
-  - matched_terms:
-    - agents
-    score: 50
-    theme: agent-mode
-  - matched_terms:
-    - gemini
-    score: 50
-    theme: model-support
-  theme_resolution: manual-semantic-rule-v2
+  theme: projects-workspaces
+  theme_resolution: semantic-boundary-review-v1
   title: Added support for reading rules from AGENTS.md in addition to GEMINI.md
   type: change
 related_changes:
-- '[[Changes/Codex CLI/2026-03-08-13617-update-models-json-aibrahim-oai|♯13617 Update
-  models.json @aibrahim-oai]]'
-- '[[Changes/Open WebUI/2026-03-08-9-model-support-changes-in-v0-8-9|9 Model Support
-  changes in v0.8.9]]'
-- '[[Changes/ElevenLabs/2026-03-09-elevenagents|ElevenAgents]]'
+- '[[Changes/ChatGPT/2026-02-25-sources-from-chats-save-useful-chatgpt-responses-into-your-project-so-great-outp|Sources
+  from chats]]'
+- '[[Changes/GitHub Copilot CLI/2026-02-27-add-chronicle-command-with-standup-tips-and-improve-subcommands-powered-by-sessi|Add
+  /chronicle command with standup, tips, and improve subcommands powered…]]'
+- '[[Changes/Claude Code/2026-03-06-improved-rename-to-work-while-claude-is-processing-instead-of-being-silently-que|Improved
+  /rename to work while Claude is processing, instead of being silently queued]]'
 source_release: '[[Releases/Google Antigravity/google-antigravity-2026-03-09-rel-ide-1-20-5-5e14c087|google-antigravity-2026-03-09-rel-ide-1-20-5-5e14c087]]'
 source_type: antigravity_changelog
-theme: model-support
+theme: projects-workspaces
 title: Added support for reading rules from AGENTS.md in addition to GEMINI.md
 type: change
 ---
@@ -68,7 +60,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # Added support for reading rules from AGENTS.md in addition to GEMINI.md
 
-**Google Antigravity** · 2026-03-09 · [[Themes/model-support|Model Support]] · [Official source](https://antigravity.google/releases?tab=ide&version=1.20.5) · from [[Releases/Google Antigravity/google-antigravity-2026-03-09-rel-ide-1-20-5-5e14c087|IDE v1.20.5 — Stability and UI improvements]]
+**Google Antigravity** · 2026-03-09 · [[Themes/projects-workspaces|Projects and Workspaces]] · [Official source](https://antigravity.google/releases?tab=ide&version=1.20.5) · from [[Releases/Google Antigravity/google-antigravity-2026-03-09-rel-ide-1-20-5-5e14c087|IDE v1.20.5 — Stability and UI improvements]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,16 +81,16 @@ type: change
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Model Support
+## Nearby in Projects and Workspaces
 
-- Earlier: 2026-03-09 · ElevenLabs · [[Changes/ElevenLabs/2026-03-09-elevenagents|ElevenAgents]]
-- Later: 2026-03-09 · Open WebUI · [[Changes/Open WebUI/2026-03-09-3-model-support-changes-in-v0-8-10|3 Model Support changes in v0.8.10]]
+- Earlier: 2026-03-06 · Claude Code · [[Changes/Claude Code/2026-03-06-improved-rename-to-work-while-claude-is-processing-instead-of-being-silently-que|Improved /rename to work while Claude is processing, instead of being silently queued]]
+- Later: 2026-03-13 · OpenCode · [[Changes/OpenCode/2026-03-13-2-projects-and-workspaces-changes-in-v1-2-26|2 Projects and Workspaces changes in v1.2.26]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2022-12-15 · ChatGPT · [[Changes/ChatGPT/2022-12-15-conversation-history-you-ll-soon-be-able-to-view-past-conversations-with-chatgpt|Conversation history: You’ll soon be able to view past conversations with ChatGPT…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

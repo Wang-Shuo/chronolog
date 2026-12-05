@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: ce54416accb1bd68e4ad77ecf59256c0f0ce8cb45863acffabf7d955a9325d1e
+machine_hash: 004be6411a4af06ac0b6c19e1a2eba32f6b72faf34d9442e3c2f5442e9a47ca2
 product: ollama
 product_name: Ollama
 record:
@@ -47,6 +47,7 @@ related_changes:
   Experience changes in v1.2.26]]'
 source_release: '[[Releases/Ollama/ollama-2026-03-14-v0-18-0-github-296861801-d01e9dff|ollama-2026-03-14-v0-18-0-github-296861801-d01e9dff]]'
 source_type: github_releases
+superseded: true
 theme: interface-experience
 title: Or using OpenClaw’s onboarding
 type: change

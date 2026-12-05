@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 8d9724cdb1b5e5c35df5aea99355272c7e9b798c760fb314aace9603b90298e8
+machine_hash: be47cfa68d2e13a0d73f8ccb3bc8131052c133d84e033c1b11cf144cd08cba0e
 product: opencode
 product_name: OpenCode
 record:
@@ -60,6 +60,8 @@ type: change
 # Core Added support for OpenAI-based GitLab Duo models
 
 **OpenCode** · 2026-01-23 · [[Themes/model-support|Model Support]] · [Official source](https://opencode.ai/changelog/v1.1.34) · from [[Releases/OpenCode/opencode-2026-01-23-v1-1-34-a2cc17c4|v1.1.34 + 1]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,7 +89,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

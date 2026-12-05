@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: eb3dddd12c52516a26b5f463f64d78643af9b98d7c1683f0644b1ae54644654d
+machine_hash: 8ef8f9969050e78a6197cd9588c0a7d0fce131010693ed3eba9e53a3db02f47f
 product: opencode
 product_name: OpenCode
 record:
@@ -60,6 +60,8 @@ type: change
 # Core Keep recent turns after compaction instead of folding them into the summary
 
 **OpenCode** · 2026-05-13 · [[Themes/context-window|Context Window]] · [Official source](https://opencode.ai/changelog/v1.14.49) · from [[Releases/OpenCode/opencode-2026-05-13-v1-14-49-e73e3778|v1.14.49]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -91,7 +93,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

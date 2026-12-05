@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 5490490e821ed5444aed8ea14e7c10df4c1d07bb55ae9d8cb2e611ac3742333c
+machine_hash: 954109f69d848e1aaec1d44fa1d2aa655135479d58d30628289ac6143624076b
 product: replit
 product_name: Replit
 record:
@@ -61,6 +61,8 @@ type: change
 # Build Beautiful Apps
 
 **Replit** · 2024-12-13 · [[Themes/apps-integrations|Apps and Integrations]] · Launch · [Official source](https://docs.replit.com/updates/2024/12/13/changelog) · from [[Releases/Replit/replit-2024-12-13-2024-12-13-bc147372|Replit updates — 2024-12-13]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -93,7 +95,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

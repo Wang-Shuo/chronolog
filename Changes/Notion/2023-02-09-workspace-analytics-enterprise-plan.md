@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: dd3283966745d6ae82353bbe3e0b04ff587c3d0deb0f3ba3d2fdf6291a4636f4
+machine_hash: 4b31f85c47ae3240707878d5d72a7978cfaac479b4339f85456f16887b039b0f
 product: notion
 product_name: Notion
 record:
@@ -64,6 +64,8 @@ type: change
 # Workspace Analytics (Enterprise plan)
 
 **Notion** · 2023-02-09 · [[Themes/enterprise-admin|Enterprise and Administration]] · Launch · [Official source](https://www.notion.com/releases/2023-02-09) · from [[Releases/Notion/notion-2023-02-09-https-www-notion-com-releases-2023-02-09-cab04881|Notion 2.20, now with page and workspace analytics]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -95,7 +97,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
+- Earliest classified record in the tracked set (unreviewed): 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 7188c75b64304a77bf9ea388ac1e886ffcbb1108ba668ce2b8b8a52f38e662d1
+machine_hash: 9c2727a913b5051c0925c4348709462b513e7aacdc80c5ef05e2dd2beb36d1b5
 product: raycast
 product_name: Raycast
 record:
@@ -51,7 +51,7 @@ record:
   title: 'Bonus: Rayfie'
   type: change
 related_changes:
-- '[[Changes/Raycast/2022-05-04-raycast-for-teams-beta|Raycast for Teams (Beta)]]'
+- '[[Changes/Notion/2022-03-15-streamlined-new-design|Streamlined new design]]'
 - '[[Changes/Raycast/2022-05-18-team-store-added-remove-from-store-action-for-deleting-published-extensions-from|Team
   Store: Added “Remove from Store” action for deleting published extensions…]]'
 - '[[Changes/Raycast/2022-06-07-share-quicklinks-in-your-team-beta|Share Quicklinks
@@ -67,6 +67,8 @@ type: change
 # Bonus: Rayfie
 
 **Raycast** · 2022-06-29 · [[Themes/collaboration|Collaboration]] · Launch · [Official source](https://www.raycast.com/changelog/macos-v1/1-37-0) · from [[Releases/Raycast/raycast-2022-06-29-macos-v1-1-37-0-169a40e5|Raycast macos-v1 1.37.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -99,7 +101,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
+- Earliest classified record in the tracked set (unreviewed): 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

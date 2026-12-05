@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 1a99e69961c7a90db6f9ad0577392cd0c877e8f1ad6207a5d2798559562a2ccf
+machine_hash: 6c46daf365aa42596fa0a0317c7366001bd3a55d50d2ffd03afb6b9321a50aff
 product: gemini-cli
 product_name: Gemini CLI
 record:
@@ -69,6 +69,8 @@ type: change
 # docs: update project context and pr-creator workflow
 
 **Gemini CLI** · 2026-01-28 · [[Themes/projects-workspaces|Projects and Workspaces]] · [Official source](https://github.com/google-gemini/gemini-cli/releases/tag/v0.26.0) · from [[Releases/Gemini CLI/gemini-cli-2026-01-28-v0-26-0-github-280517876-a39d31c9|Release v0.26.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -83,12 +85,12 @@ type: change
 - [[Changes/Gemini CLI/2026-01-28-8-developer-workflow-changes-in-v0-26-0|8 Developer Workflow changes in v0.26.0]] · Developer Workflow
 - [[Changes/Gemini CLI/2026-01-28-8-agent-mode-changes-in-v0-26-0|8 Agent Mode changes in v0.26.0]] · Agent Mode
 - [[Changes/Gemini CLI/2026-01-28-12-automation-and-scheduling-changes-in-v0-26-0|12 Automation and Scheduling changes in v0.26.0]] · Automation and Scheduling
-- [[Changes/Gemini CLI/2026-01-28-4-model-support-changes-in-v0-26-0|4 Model Support changes in v0.26.0]] · Model Support
 - [[Changes/Gemini CLI/2026-01-28-remove-missing-sidebar-item-by-chrstnb-in-https-github-com-google-gemini-gemini|Remove missing sidebar item]] · Interface Experience
 - [[Changes/Gemini CLI/2026-01-28-4-apps-and-integrations-changes-in-v0-26-0|4 Apps and Integrations changes in v0.26.0]] · Apps and Integrations
 - [[Changes/Gemini CLI/2026-01-28-feat-core-enhanced-anchored-iterative-context-compression-with-self-verification|feat(core): enhanced anchored iterative context compression with self-verification]] · Context Window
 - [[Changes/Gemini CLI/2026-01-28-feat-admin-implement-admin-controls-polling-and-restart-prompt-by-skeshive-in-ht|feat(admin): implement admin controls polling and restart prompt]] · Enterprise and Administration
 - [[Changes/Gemini CLI/2026-01-28-3-safety-and-privacy-changes-in-v0-26-0|3 Safety and Privacy changes in v0.26.0]] · Safety and Privacy
+- [[Changes/Gemini CLI/2026-01-28-4-model-support-changes-in-v0-26-0|4 other changes in v0.26.0]] · Other changes
 - [[Changes/Gemini CLI/2026-01-28-48-other-changes-in-v0-26-0|48 other changes in v0.26.0]] · Other changes
 <!-- chronolog:end -->
 
@@ -102,7 +104,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2022-12-15 · ChatGPT · [[Changes/ChatGPT/2022-12-15-conversation-history-you-ll-soon-be-able-to-view-past-conversations-with-chatgpt|Conversation history: You’ll soon be able to view past conversations with ChatGPT…]]
+- Earliest classified record in the tracked set (unreviewed): 2022-12-15 · ChatGPT · [[Changes/ChatGPT/2022-12-15-conversation-history-you-ll-soon-be-able-to-view-past-conversations-with-chatgpt|Conversation history: You’ll soon be able to view past conversations with ChatGPT…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

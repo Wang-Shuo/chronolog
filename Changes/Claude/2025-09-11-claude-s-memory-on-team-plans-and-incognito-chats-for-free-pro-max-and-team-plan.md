@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 80e287e412e84ffa3281053795920fea956f364ac2d5377cb52b1baa76ddaf48
+machine_hash: 691e7f84fbbf706d12cf4ac198faa4217022f768620a25362e9d9f470b4d1f1a
 product: claude
 product_name: Claude
 record:
@@ -71,6 +71,8 @@ type: change
 # Claude’s memory on Team plans and incognito chats for free, Pro, Max, and Team plans
 
 **Claude** · 2025-09-11 · [[Themes/memory|Memory and Personalization]] · Launch · [Official source](https://support.claude.com/en/articles/12138966-release-notes#h_15c9fdd1b5) · from [[Releases/Claude/claude-2025-09-11-2025-09-11-9d709104|Claude updates — 2025-09-11]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -99,7 +101,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-20 · ChatGPT · [[Changes/ChatGPT/2023-07-20-we-re-starting-to-roll-out-custom-instructions-giving-you-more-control-over-chat-37833c|Custom instructions are rolling out in beta]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-20 · ChatGPT · [[Changes/ChatGPT/2023-07-20-we-re-starting-to-roll-out-custom-instructions-giving-you-more-control-over-chat-37833c|Custom instructions are rolling out in beta]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

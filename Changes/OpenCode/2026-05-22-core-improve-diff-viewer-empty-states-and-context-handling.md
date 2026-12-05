@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 484ec160d4138c0810516d00cb8cb4f000c546d871ca744cfb44bd0a61975fc0
+machine_hash: c5213c87c86750a4b12fda5c18ff959418d51ee833fe6f65bf863937bcea3030
 product: opencode
 product_name: OpenCode
 record:
@@ -41,12 +41,12 @@ record:
   title: Core Improve diff viewer empty states and context handling
   type: change
 related_changes:
+- '[[Changes/Raycast/2026-05-20-core-allow-running-several-instances-of-raycast-with-different-users-in-the-cont|Core:
+  Allow running several instances of Raycast with different users in the context…]]'
 - '[[Changes/Codex CLI/2026-05-21-5-context-window-changes-in-rust-v0-133-0|5 Context
   Window changes in rust-v0.133.0]]'
 - '[[Changes/Claude Code/2026-05-22-improved-feedback-reports-to-include-the-conversation-that-happened-before-conte|Improved
   /feedback reports to include the conversation that happened before…]]'
-- '[[Changes/Gemini CLI/2026-05-22-3-context-window-changes-in-v0-43-0|3 Context Window
-  changes in v0.43.0]]'
 source_release: '[[Releases/OpenCode/opencode-2026-05-22-v1-15-9-488e3668|opencode-2026-05-22-v1-15-9-488e3668]]'
 source_type: opencode_changelog
 theme: context-window
@@ -58,6 +58,8 @@ type: change
 # Core Improve diff viewer empty states and context handling
 
 **OpenCode** · 2026-05-22 · [[Themes/context-window|Context Window]] · [Official source](https://opencode.ai/changelog/v1.15.9) · from [[Releases/OpenCode/opencode-2026-05-22-v1-15-9-488e3668|v1.15.9]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -83,14 +85,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Context Window
 
-- Earlier: 2026-05-22 · Gemini CLI · [[Changes/Gemini CLI/2026-05-22-3-context-window-changes-in-v0-43-0|3 Context Window changes in v0.43.0]]
+- Earlier: 2026-05-22 · Claude Code · [[Changes/Claude Code/2026-05-22-improved-feedback-reports-to-include-the-conversation-that-happened-before-conte|Improved /feedback reports to include the conversation that happened before…]]
 - Later: 2026-05-23 · GitHub Copilot CLI · [[Changes/GitHub Copilot CLI/2026-05-23-4-context-window-changes-in-v1-0-52|4 Context Window changes in v1.0.52]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

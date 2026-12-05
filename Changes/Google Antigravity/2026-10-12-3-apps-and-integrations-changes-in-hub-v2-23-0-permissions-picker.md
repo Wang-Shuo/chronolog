@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: a99d44e0146e579c055ec05459b626111f9d7a0f43e32d0edf3921194a643b03
+machine_hash: 27f5efe957efa8e1ca5b2534c33eb49476edeb3229060a736f78eb2c7b41af89
 product: google-antigravity
 product_name: Google Antigravity
 record:
@@ -50,11 +50,12 @@ record:
   title: 3 Apps and Integrations changes in HUB v2.23.0 — Permissions picker…
   type: change
 related_changes:
+- '[[Changes/Open WebUI/2026-10-10-7-apps-and-integrations-changes-in-v0-12-0|7 Apps
+  and Integrations changes in v0.12.0]]'
 - '[[Changes/OpenClaw/2026-10-10-96-apps-and-integrations-changes-in-v2026-10-1|96
   Apps and Integrations changes in v2026.10.1]]'
 - '[[Changes/Ollama/2026-10-11-ollama-launch-claude-no-longer-shows-a-warning-about-claude-connectors-by-hoyyev|ollama
   launch claude no longer shows a warning about Claude connectors]]'
-- '[[Changes/ElevenLabs/2026-10-12-sdk-releases|SDK releases]]'
 source_release: '[[Releases/Google Antigravity/google-antigravity-2026-10-12-rel-hub-2-23-0-8df7d9dc|google-antigravity-2026-10-12-rel-hub-2-23-0-8df7d9dc]]'
 source_type: antigravity_changelog
 theme: apps-integrations
@@ -66,6 +67,8 @@ type: change
 # 3 Apps and Integrations changes in HUB v2.23.0 — Permissions picker…
 
 **Google Antigravity** · 2026-10-12 · [[Themes/apps-integrations|Apps and Integrations]] · Digest · [Official source](https://antigravity.google/releases?tab=hub&version=2.23.0) · from [[Releases/Google Antigravity/google-antigravity-2026-10-12-rel-hub-2-23-0-8df7d9dc|HUB v2.23.0 — Permissions picker, full-screen media viewer, and .zip attachments]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -98,14 +101,14 @@ Source: https://antigravity.google/releases?tab=hub&version=2.23.0
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Apps and Integrations
 
-- Earlier: 2026-10-12 · ElevenLabs · [[Changes/ElevenLabs/2026-10-12-sdk-releases|SDK releases]]
+- Earlier: 2026-10-11 · Ollama · [[Changes/Ollama/2026-10-11-ollama-launch-claude-no-longer-shows-a-warning-about-claude-connectors-by-hoyyev|ollama launch claude no longer shows a warning about Claude connectors]]
 - Later: 2026-10-12 · Lovable · [[Changes/Lovable/2026-10-12-connect-your-app-to-loops|Connect your app to Loops]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

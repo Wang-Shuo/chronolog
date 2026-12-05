@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 20ef81281c58dba6556e5ea30b3dea7807eec0acaca9fd807449775525aebf79
+machine_hash: 0b13f4610265d84f650ebceba9cb4e52bec3d2d05c0cf9b3eb2227ed40b0a332
 product: descript
 product_name: Descript
 record:
@@ -50,12 +50,12 @@ record:
   title: Eye contact
   type: change
 related_changes:
-- '[[Changes/Midjourney/2024-12-11-to-learn-more-about-how-to-use-patchwork-read-through-the-user-guide-and-watch-t|To
-  learn more about how to use Patchwork, read through the user guide and watch…]]'
 - '[[Changes/ChatGPT/2024-12-12-use-the-controls-at-the-bottom-of-the-screen-like-the-camera-button-below-to-get|Use
   the controls at the bottom of the screen, like the camera button below, to get started]]'
 - '[[Changes/Dify/2024-12-16-feat-add-grok-2-1212-and-grok-2-vision-1212-by-hjlarry-in-https-github-com-langg|feat:
   add grok-2-1212 and grok-2-vision-1212]]'
+- "[[Changes/Open WebUI/2024-12-25-quick-screen-capture-button-effortlessly-capture-your-screen-with-a-single-click|\U0001F4F8
+  Quick Screen Capture Button]]"
 source_release: '[[Releases/Descript/descript-2025-02-11-67ab977b354800cdb65c181c-b474aa11|descript-2025-02-11-67ab977b354800cdb65c181c-b474aa11]]'
 source_type: canny_changelog
 theme: multimodal
@@ -67,6 +67,8 @@ type: change
 # Eye contact
 
 **Descript** · 2025-02-11 · [[Themes/multimodal|Multimodal Input]] · Launch · [Official source](https://feedback.descript.com/changelog/release-version-108) · from [[Releases/Descript/descript-2025-02-11-67ab977b354800cdb65c181c-b474aa11|Release Version 108]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -80,7 +82,7 @@ type: change
 
 - [[Changes/Descript/2025-02-11-add-scene-in-script-toolbar|Add scene in Script toolbar]] · Interface Experience
 - [[Changes/Descript/2025-02-11-smart-transitions|Smart Transitions]] · Interface Experience
-- [[Changes/Descript/2025-02-11-exclusive-to-business-and-enterprise-users-improved-custom-ai-speakers|Exclusive to Business and Enterprise users — improved custom AI speakers]] · Enterprise and Administration
+- [[Changes/Descript/2025-02-11-exclusive-to-business-and-enterprise-users-improved-custom-ai-speakers|Exclusive to Business and Enterprise users — improved custom AI speakers]] · Voice and Audio
 - [[Changes/Descript/2025-02-11-editor-updates|Editor updates]] · Editor Experience
 - [[Changes/Descript/2025-02-11-scene-toolbar|Scene toolbar]] · Files and Data
 - [[Changes/Descript/2025-02-11-translated-dubbing-and-captions-support-for-chinese-japanese-and-korean|Translated dubbing and captions support for Chinese, Japanese and Korean]] · Enterprise and Administration
@@ -90,14 +92,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Multimodal Input
 
-- Earlier: 2024-12-16 · Dify · [[Changes/Dify/2024-12-16-feat-add-grok-2-1212-and-grok-2-vision-1212-by-hjlarry-in-https-github-com-langg|feat: add grok-2-1212 and grok-2-vision-1212]]
+- Earlier: 2024-12-25 · Open WebUI · [[Changes/Open WebUI/2024-12-25-quick-screen-capture-button-effortlessly-capture-your-screen-with-a-single-click|📸 Quick Screen Capture Button]]
 - Later: 2025-02-18 · AnythingLLM · [[Changes/AnythingLLM/2025-02-18-this-is-ocr-not-vision-so-if-the-content-has-no-text-nothing-will-be-found|this is OCR, not "vision" so if the content has no text - nothing will be found!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

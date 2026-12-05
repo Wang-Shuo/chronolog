@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 949fecab43ab51aa08b80ec0f73623fdf105ecf5daea92d3fd93ed5ea7af2b0b
+machine_hash: c09d24711c94acb861e5f9937a1573cf263cb41530a47b3975094b92f72c198b
 product: ollama
 product_name: Ollama
 record:
@@ -73,6 +73,8 @@ type: change
 # A new command is now available: `ollama ps`
 
 **Ollama** · 2024-05-15 · [[Themes/reliability-performance|Reliability and Performance]] · Launch · [Official source](https://github.com/ollama/ollama/releases/tag/v0.1.38) · from [[Releases/Ollama/ollama-2024-05-15-v0-1-38-github-155764609-cc812676|v0.1.38]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -99,7 +101,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

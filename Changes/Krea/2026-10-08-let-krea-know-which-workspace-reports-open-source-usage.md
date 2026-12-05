@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: pricing
-machine_hash: 0077b0d3fadfe93c7a86aad5e2b1f4b93b3ed27abb2c9e23430b3b212bf84dc0
+machine_hash: 6c064ef0722eab0fc9b2499aef1d8cb071b471e7f6d1513117f0f11132b6f63f
 product: krea
 product_name: Krea
 record:
@@ -60,10 +60,10 @@ record:
   title: Let Krea know which workspace reports open-source usage
   type: change
 related_changes:
-- '[[Changes/Raycast/2026-10-05-2-pricing-model-changes-in-raycast-windows-2-6|2 Pricing
-  Model changes in Raycast windows 2.6]]'
 - '[[Changes/Microsoft 365 Copilot/2026-10-06-copilot-analytics-cowork-adoption-and-impact-web-viva-insights|Copilot
   Analytics - Cowork adoption and impact Web (Viva Insights)]]'
+- '[[Changes/Claude/2026-10-07-monthly-api-credits-for-max-and-team-plans|Monthly
+  API credits for Max and Team plans]]'
 - '[[Changes/Lovable/2026-10-07-set-credit-usage-limits-and-alerts-for-your-workspace|Set
   credit usage limits and alerts for your workspace]]'
 source_release: '[[Releases/Krea/krea-2026-10-08-2026-10-08-workspace-onboarding-step-for-open-source-usage-repor-019d6e8e|krea-2026-10-08-2026-10-08-workspace-onboarding-step-for-open-source-usage-repor-019d6e8e]]'
@@ -77,6 +77,8 @@ type: change
 # Let Krea know which workspace reports open-source usage
 
 **Krea** · 2026-10-08 · [[Themes/pricing-model|Pricing Model]] · Pricing · [Official source](https://www.krea.ai/docs/changelog) · from [[Releases/Krea/krea-2026-10-08-2026-10-08-workspace-onboarding-step-for-open-source-usage-repor-019d6e8e|Workspace onboarding step for open-source usage reporting]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -93,13 +95,13 @@ type: change
 ## Nearby in Pricing Model
 
 - Earlier: 2026-10-07 · Lovable · [[Changes/Lovable/2026-10-07-set-credit-usage-limits-and-alerts-for-your-workspace|Set credit usage limits and alerts for your workspace]]
-- Later: 2026-10-08 · Midjourney · [[Changes/Midjourney/2026-10-08-polish-bugs|POLISH & BUGS]]
+- Later: 2026-10-08 · OpenClaw · [[Changes/OpenClaw/2026-10-08-claude-haiku-5-5-you-can-select-haiku-5-5-through-the-anthropic-api-and-claude-c|Claude Haiku 5.5. You can select Haiku 5.5 through the Anthropic API and Claude CLI]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

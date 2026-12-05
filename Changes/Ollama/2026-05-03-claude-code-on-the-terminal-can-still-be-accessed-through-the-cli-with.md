@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 8ad153cc79eebef1b0867405253f824b4d66bd9ff2f187296c653096c9a81689
+machine_hash: e0d61435dff024f3c2281d4ff9b2ea0432302086d3bc359531024f0152001d69
 product: ollama
 product_name: Ollama
 record:
@@ -58,6 +58,8 @@ type: change
 # Claude Code on the terminal can still be accessed through the CLI with
 
 **Ollama** · 2026-05-03 · [[Themes/developer-workflow|Developer Workflow]] · [Official source](https://github.com/ollama/ollama/releases/tag/v0.23.0) · from [[Releases/Ollama/ollama-2026-05-03-v0-23-0-github-316795929-a73ed73c|v0.23.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -85,7 +87,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
+- Earliest classified record in the tracked set (unreviewed): 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

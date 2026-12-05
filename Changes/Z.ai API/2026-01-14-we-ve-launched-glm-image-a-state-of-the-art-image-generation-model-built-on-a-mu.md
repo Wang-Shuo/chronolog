@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 5ef14d6ad687235e762437b729eab5b260a7acc85d58624b305b26a07d1f72cd
+machine_hash: c45a5b4a4e423048a8be4344a175bb28af60b9d9824b0da5449a224fdfe79d0e
 product: zai-api
 product_name: Z.ai API
 record:
@@ -80,6 +80,8 @@ type: change
 # We’ve launched GLM-Image, a state-of-the-art image generation model built…
 
 **Z.ai API** · 2026-01-14 · [[Themes/image-generation|Image Generation]] · [Official source](https://docs.z.ai/release-notes/new-released) · from [[Releases/Z.ai API/zai-api-2026-01-14-2026-01-14-glm-image-870d9bec|GLM-Image]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -91,7 +93,7 @@ type: change
 <!-- chronolog:begin region="context" -->
 ## Also in this release
 
-- [[Changes/Z.ai API/2026-01-14-the-update-significantly-enhances-performance-in-knowledge-intensive-scenarios-w|The update significantly enhances performance in knowledge-intensive scenarios…]] · Reliability and Performance
+- [[Changes/Z.ai API/2026-01-14-the-update-significantly-enhances-performance-in-knowledge-intensive-scenarios-w|The update significantly enhances performance in knowledge-intensive scenarios…]] · Image Generation
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
@@ -104,7 +106,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-06-26 · Descript · [[Changes/Descript/2023-06-26-text-to-image-generation|Text-to-image generation]]
+- Earliest classified record in the tracked set (unreviewed): 2023-06-26 · Descript · [[Changes/Descript/2023-06-26-text-to-image-generation|Text-to-image generation]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

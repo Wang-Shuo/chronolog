@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 3bda43b2a26b27461b7a579a76c9fc60a3dfe4bac08568b69e5591345c7e9ede
+machine_hash: 8f5adfa4807e2bfcd5ca83b6a06232b1f042f98e1c27676bbfc303f28a02e19c
 product: heygen
 product_name: HeyGen
 record:
@@ -60,6 +60,8 @@ type: change
 # Pronunciation redesign: Add and manage glossaries directly in the panel
 
 **HeyGen** · 2026-01-20 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://heygen.noticeable.news/publications/updated-script-panel) · from [[Releases/HeyGen/heygen-2026-01-20-https-heygen-noticeable-news-publications-updated-script-panel-891bb335|Updated Script Panel]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -85,7 +87,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

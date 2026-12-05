@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 70db4363d6224e24a5af4e6b7fd4781bf98e0fb8604514c9621c6940b3a601b5
+machine_hash: 78eafbe9c563f091ec0f290e6335172e9430ed1a5ac78240e66228df571c035c
 product: open-webui
 product_name: Open WebUI
 record:
@@ -64,6 +64,8 @@ type: change
 # **🔄 Event Loop Error Resolution**
 
 **Open WebUI** · 2024-09-24 · [[Themes/reliability-performance|Reliability and Performance]] · [Official source](https://github.com/open-webui/open-webui/releases/tag/v0.3.26) · from [[Releases/Open WebUI/open-webui-2024-09-24-v0-3-26-github-176630293-a94a07bc|v0.3.26]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -80,13 +82,13 @@ type: change
 ## Nearby in Reliability and Performance
 
 - Earlier: 2024-09-24 · Open WebUI · [[Changes/Open WebUI/2024-09-24-2-reliability-and-performance-changes-in-v0-3-24|2 Reliability and Performance changes in v0.3.24]]
-- Later: 2024-09-27 · Runway · [[Changes/Runway/2024-09-27-edit-generations-by-trimming-reversing-and-adjusting-video-speed|Generative Video time editing]]
+- Later: 2024-09-30 · Dify · [[Changes/Dify/2024-09-30-2-reliability-and-performance-changes-in-0-9-1|2 Reliability and Performance changes in 0.9.1]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: ce6a9b23f04fb2db3b0182889c3db4ae34d2193412e342a59fd46d3b1d819e5c
+machine_hash: c21ba8ed286a3c7f8d681c3e3f08e17362928c0e54b97162a05cf016da13d305
 product: replit
 product_name: Replit
 record:
@@ -76,6 +76,8 @@ type: change
 # Create and manage TikTok Ads
 
 **Replit** · 2026-10-09 · [[Themes/automation-scheduling|Automation and Scheduling]] · Launch · [Official source](https://docs.replit.com/updates/2026/10/09/changelog) · from [[Releases/Replit/replit-2026-10-09-2026-10-09-58884c93|Replit updates — 2026-10-09]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -91,7 +93,7 @@ type: change
 <!-- chronolog:begin region="context" -->
 ## Also in this release
 
-- [[Changes/Replit/2026-10-09-replit-desktop-windows-preview-with-microsoft-and-nvidia|Replit Desktop Windows preview with Microsoft and NVIDIA]] · Mobile and Desktop
+- [[Changes/Replit/2026-10-09-replit-desktop-windows-preview-with-microsoft-and-nvidia|Replit Desktop Windows preview with Microsoft and NVIDIA]] · Safety and Privacy
 - [[Changes/Replit/2026-10-09-work-across-projects-from-a-chat|Work across projects from a chat]] · Context Window
 <!-- chronolog:end -->
 
@@ -105,7 +107,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-change-gain-with-volume-automation|Change gain, with volume automation]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-change-gain-with-volume-automation|Change gain, with volume automation]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

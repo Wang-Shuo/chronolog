@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: change
-machine_hash: efc0f5c6a708ed6a156794750be689a80ccf35f11b537735affb46393dd33485
+machine_hash: 1bd934f2e63512c050bfc41aa471b0ff82c33277133235450de30a98f8724a3d
 product: cursor
 product_name: Cursor
 record:
@@ -63,6 +63,8 @@ type: change
 # .cursor/rules: Users can write several repository-level rules to disk…
 
 **Cursor** · 2025-01-23 · [[Themes/agent-mode|Agent Mode]] · [Official source](https://cursor.com/changelog/0-45-x) · from [[Releases/Cursor/cursor-2025-01-23-0-45-x-https-cursor-com-changelog-0-45-x-c162d228|.cursor/rules, Better Codebase Understanding, New Tab Model]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -94,7 +96,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: launch
-machine_hash: 2be2253037eec52631716230564896743bd257bc017fcf488a07faeef32af775
+machine_hash: 4f453661453bc4f9cbfdf3e4f9da27c0cdf5c4a92c697c092cb7506fe4f66e52
 product: elevenlabs
 product_name: ElevenLabs
 record:
@@ -68,12 +68,12 @@ record:
   title: Python SDK
   type: change
 related_changes:
-- '[[Changes/Google Antigravity/2026-08-20-large-binary-attachments-returned-by-connected-mcp-tools-images-pdfs-and-audio-a|Large
-  binary attachments returned by connected MCP tools]]'
-- '[[Changes/Claude Code/2026-08-21-alpine-musl-builds-native-image-paste-clipboard-and-audio-capture-add-ons-now-lo|Alpine/musl
-  builds: native image paste, clipboard, and audio-capture add-ons now…]]'
 - '[[Changes/Cline/2026-08-21-stop-offering-image-voice-and-other-non-chat-models-in-chat-model-pickers|Stop
   offering image, voice, and other non-chat models in chat model pickers]]'
+- '[[Changes/Wispr Flow/2026-08-21-dictate-through-any-mic-including-virtual-ones-desktop|Dictate
+  Through Any Mic, Including Virtual Ones (Desktop)]]'
+- '[[Changes/Wispr Flow/2026-08-21-reports-that-never-get-lost-android|Reports That
+  Never Get Lost (Android)]]'
 source_release: '[[Releases/ElevenLabs/elevenlabs-2026-08-24-2026-08-24-b7c01132|elevenlabs-2026-08-24-2026-08-24-b7c01132]]'
 source_type: elevenlabs_changelog
 theme: voice
@@ -85,6 +85,8 @@ type: change
 # Python SDK
 
 **ElevenLabs** · 2026-08-24 · [[Themes/voice|Voice and Audio]] · Launch · [Official source](https://elevenlabs.io/docs/changelog/2026/8/24) · from [[Releases/ElevenLabs/elevenlabs-2026-08-24-2026-08-24-b7c01132|ElevenLabs updates — 2026-08-24]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -96,7 +98,6 @@ type: change
 <!-- chronolog:begin region="context" -->
 ## Also in this release
 
-- [[Changes/ElevenLabs/2026-08-24-sdk-releases|SDK Releases]] · Apps and Integrations
 - [[Changes/ElevenLabs/2026-08-24-swift-sdk|Swift SDK]] · Pricing Model
 - [[Changes/ElevenLabs/2026-08-24-javascript-sdk|JavaScript SDK]] · Apps and Integrations
 - [[Changes/ElevenLabs/2026-08-24-elevenagents|ElevenAgents]] · Agent Mode
@@ -109,14 +110,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Voice and Audio
 
-- Earlier: 2026-08-21 · Cline · [[Changes/Cline/2026-08-21-stop-offering-image-voice-and-other-non-chat-models-in-chat-model-pickers|Stop offering image, voice, and other non-chat models in chat model pickers]]
+- Earlier: 2026-08-21 · Wispr Flow · [[Changes/Wispr Flow/2026-08-21-reports-that-never-get-lost-android|Reports That Never Get Lost (Android)]]
 - Later: 2026-08-24 · Google Antigravity · [[Changes/Google Antigravity/2026-08-24-embedded-terminals-git-version-control-and-audio-attachments|Embedded Terminals, Git Version Control, and Audio Attachments]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: aee492987106d5a0ebb5b60f0587f319398d4094a9aa138da621f831a0a21eae
+machine_hash: c1b48cdbb8bf8b2bbb6e1206d7e92b7b0588b28644733836774b7bc0d3f98c35
 product: codex-cli
 product_name: Codex CLI
 record:
@@ -73,6 +73,8 @@ type: change
 # UX fixes: corrected reasoning display, preserved review footer context after…
 
 **Codex CLI** · 2025-11-20 · [[Themes/context-window|Context Window]] · [Official source](https://github.com/openai/codex/releases/tag/rust-v0.61.0) · from [[Releases/Codex CLI/codex-cli-2025-11-20-rust-v0-61-0-github-264047822-0c996f88|0.61.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -94,13 +96,13 @@ type: change
 ## Nearby in Context Window
 
 - Earlier: 2025-11-19 · Codex CLI · [[Changes/Codex CLI/2025-11-19-6-context-window-changes-in-rust-v0-59-0|6 Context Window changes in rust-v0.59.0]]
-- Later: 2025-11-21 · Cursor · [[Changes/Cursor/2025-11-21-rules-in-home-folder-cursor-rules-will-be-included-in-context|Rules in home folder (~/.cursor/rules) will be included in context]]
+- Later: 2025-11-21 · Windsurf · [[Changes/Windsurf/2025-11-21-fast-context|Fast Context]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

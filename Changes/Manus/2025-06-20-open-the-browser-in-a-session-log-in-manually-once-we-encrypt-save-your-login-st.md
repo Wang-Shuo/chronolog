@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 0ca85235fc17f44b07a6913a67a4891d932688a2c7e1ca7799723d610c15eded
+machine_hash: 16f7256f11afc90a7ba90be5868ca5e9d54e6843fe5a662523b77b2a32018f6b
 product: manus
 product_name: Manus
 record:
@@ -72,6 +72,8 @@ type: change
 # Introducing Manus Cloud Browser
 
 **Manus** · 2025-06-20 · [[Themes/safety-privacy|Safety and Privacy]] · Launch · [Official source](https://www.manus.im/updates) · from [[Releases/Manus/manus-2025-06-20-sbzep8qbtsbg2zdm2qzv6l-c22fa3c3|Introducing Manus Cloud Browser]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -94,7 +96,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

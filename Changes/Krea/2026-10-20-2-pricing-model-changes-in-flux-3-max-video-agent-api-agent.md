@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: da10f1575e3ad1a7154f770c37138b5f4b6ed2ec8c4c3861999d4b4e533c613a
+machine_hash: b9daaa79b905633b447e90e076aece666d8afa5150205fdadcc4fa25dd390ad1
 product: krea
 product_name: Krea
 record:
@@ -45,12 +45,12 @@ record:
   title: 2 Pricing Model changes in FLUX 3 Max video, Agent API, Agent…
   type: change
 related_changes:
-- '[[Changes/Krea/2026-10-17-corrected-api-pricing-details-see-api-keys-and-billing-https-www-krea-ai-docs-de|Corrected
-  API pricing details]]'
 - '[[Changes/GitHub Copilot CLI/2026-10-19-complete-usage-reporting-no-longer-shows-partial-status-or-phantom-unattributed|Complete
   usage reporting no longer shows partial status or phantom unattributed…]]'
 - '[[Changes/Notion/2026-10-19-your-credits-go-about-10-further|Your credits go about
   10× further]]'
+- '[[Changes/Notion/2026-10-19-connect-your-chatgpt-plus-pro-or-go-plan-to-your-personal-notion-agent|Connect
+  your ChatGPT Plus, Pro, or Go plan to your personal Notion Agent]]'
 source_release: '[[Releases/Krea/krea-2026-10-20-2026-10-20-flux-3-max-video-agent-api-agent-in-blender-krea-cli-cf6b657c|krea-2026-10-20-2026-10-20-flux-3-max-video-agent-api-agent-in-blender-krea-cli-cf6b657c]]'
 source_type: krea_changelog
 theme: pricing-model
@@ -62,6 +62,8 @@ type: change
 # 2 Pricing Model changes in FLUX 3 Max video, Agent API, Agent…
 
 **Krea** · 2026-10-20 · [[Themes/pricing-model|Pricing Model]] · Digest · [Official source](https://www.krea.ai/docs/changelog) · from [[Releases/Krea/krea-2026-10-20-2026-10-20-flux-3-max-video-agent-api-agent-in-blender-krea-cli-cf6b657c|FLUX 3 Max video, Agent API, Agent in Blender, Krea CLI sign-in, Krea 3 Ultra in the API, Krea 3 out of beta, and billing and reliability fixes]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -95,14 +97,14 @@ Source: https://www.krea.ai/docs/changelog
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Pricing Model
 
-- Earlier: 2026-10-19 · Notion · [[Changes/Notion/2026-10-19-your-credits-go-about-10-further|Your credits go about 10× further]]
+- Earlier: 2026-10-19 · Notion · [[Changes/Notion/2026-10-19-connect-your-chatgpt-plus-pro-or-go-plan-to-your-personal-notion-agent|Connect your ChatGPT Plus, Pro, or Go plan to your personal Notion Agent]]
 - Later: 2026-10-21 · ChatGPT · [[Changes/ChatGPT/2026-10-21-you-can-now-use-momo-to-pay-for-chatgpt-go-plus-and-pro-subscriptions-purchased|MoMo payments in Vietnam]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

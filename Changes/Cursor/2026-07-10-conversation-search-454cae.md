@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: launch
-machine_hash: 619ccb042ccc6601ee9fd02d0927ae6731e27cde6b4e8382dd96fd716eee6269
+machine_hash: 3be9e7fc7e78fe82c49278ea39b537ffff5412675d2c1cd8cfbd7a2332879954
 product: cursor
 product_name: Cursor
 record:
@@ -74,10 +74,10 @@ record:
   title: Conversation search
   type: change
 related_changes:
-- '[[Changes/Raycast/2026-07-09-you-can-now-edit-any-message-you-ve-sent-in-ai-chat-just-hit-the-edit-button-use-a64a2e|Edit
-  any message you''ve sent in AI Chat]]'
 - '[[Changes/Raycast/2026-07-09-ai-chat-edit-previously-sent-messages-via-the-edit-button-hotkey-or-by-pressing|AI
   Chat : Edit previously sent messages via the edit button, hotkey, or by pressing…]]'
+- '[[Changes/Raycast/2026-07-09-root-search-removed-tab-to-browse-on-file-search-items-to-improve-consistency-ar-fe8486|Root
+  Search : Removed Tab to browse on file search items to improve consistency…]]'
 - '[[Changes/Suno/2026-07-09-real-writing-environment|Real writing environment]]'
 source_release: '[[Releases/Cursor/cursor-2026-07-10-3-11-https-cursor-com-changelog-side-chat-c762410d|cursor-2026-07-10-3-11-https-cursor-com-changelog-side-chat-c762410d]]'
 source_type: cursor_changelog
@@ -90,6 +90,8 @@ type: change
 # Conversation search
 
 **Cursor** · 2026-07-10 · [[Themes/interface-experience|Interface Experience]] · Launch · [Official source](https://cursor.com/changelog/side-chat) · from [[Releases/Cursor/cursor-2026-07-10-3-11-https-cursor-com-changelog-side-chat-c762410d|Side Chats and Conversation Search]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -121,7 +123,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

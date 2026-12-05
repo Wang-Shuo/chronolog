@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: policy
-machine_hash: 28d825878e1536bc43dcf6a993da13535d5896f1636db8680aa36877176867dd
+machine_hash: a3bc1daa59fd57c72e60ea3e6bff63cc8b45c98f057ee56e13cb8d0cb865c661
 product: openhands
 product_name: OpenHands
 record:
@@ -58,6 +58,8 @@ type: change
 # arch: deprecating recall action and `search_memory`
 
 **OpenHands** · 2024-07-13 · [[Themes/memory|Memory and Personalization]] · Policy · [Official source](https://github.com/OpenHands/OpenHands/releases/tag/0.8.0) · from [[Releases/OpenHands/openhands-2024-07-13-0-8-0-github-165308599-8532f458|0.8.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,7 +89,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-20 · ChatGPT · [[Changes/ChatGPT/2023-07-20-we-re-starting-to-roll-out-custom-instructions-giving-you-more-control-over-chat-37833c|Custom instructions are rolling out in beta]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-20 · ChatGPT · [[Changes/ChatGPT/2023-07-20-we-re-starting-to-roll-out-custom-instructions-giving-you-more-control-over-chat-37833c|Custom instructions are rolling out in beta]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: dfbe50ebb79df9a8595ca9923dd74fa5b218a3ac4f3144b21cf915441672da01
+machine_hash: 10c1dd4f7f509a21c1454ff09ff243b493a79f903e7aed32b57f506b9d487325
 product: raycast
 product_name: Raycast
 record:
@@ -61,7 +61,8 @@ record:
   title: 'GitHub: Create pull requests'
   type: change
 related_changes:
-- '[[Changes/Raycast/2020-08-17-smarter-root-search|Smarter Root Search]]'
+- '[[Changes/Raycast/2020-08-03-improvement-all-forms-like-the-jira-create-issue-command-follow-the-same-structu|Improvement:
+  All forms, like the Jira Create Issue command, follow the same…]]'
 - '[[Changes/Raycast/2020-08-17-jira-epics-sub-tasks-and-custom-fields|Jira: Epics,
   sub-tasks and custom fields]]'
 - '[[Changes/Raycast/2020-08-25-3-apps-and-integrations-changes-in-raycast-macos-v1-0-24-3|3
@@ -77,6 +78,8 @@ type: change
 # GitHub: Create pull requests
 
 **Raycast** · 2020-09-02 · [[Themes/apps-integrations|Apps and Integrations]] · Launch · [Official source](https://www.raycast.com/changelog/macos-v1/0-25-1) · from [[Releases/Raycast/raycast-2020-09-02-macos-v1-0-25-1-f0a66f68|Raycast macos-v1 0.25.1]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -89,7 +92,7 @@ type: change
 ## Also in this release
 
 - [[Changes/Raycast/2020-09-02-improved-the-scrolling-performance-in-jira-lists|Improved the scrolling performance in Jira lists]] · Reliability and Performance
-- [[Changes/Raycast/2020-09-02-jira-global-search-for-issues|Jira: Global search for issues]] · Apps and Integrations
+- [[Changes/Raycast/2020-09-02-jira-global-search-for-issues|Jira: Global search for issues]] · Interface Experience
 - [[Changes/Raycast/2020-09-02-jira-my-filters|Jira: My filters]] · Apps and Integrations
 - [[Changes/Raycast/2020-09-02-2-apps-and-integrations-changes-in-raycast-macos-v1-0-25-1|2 Apps and Integrations changes in Raycast macos-v1 0.25.1]] · Apps and Integrations
 - [[Changes/Raycast/2020-09-02-improved-the-indexing-and-searching-in-commands-this-is-now-twice-as-fast|Improved the indexing and searching in commands]] · Other changes
@@ -105,7 +108,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

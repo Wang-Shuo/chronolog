@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: c89100c34e42ad53c681cfc3fd38535a16a900199a112007f2a6e56799593dbb
+machine_hash: 1173f177387c0cca565fdef7941c7aa34463c05b7cb40671e4530d02c62824cd
 product: anythingllm
 product_name: AnythingLLM
 record:
@@ -64,6 +64,8 @@ type: change
 # 4 Model Support changes in v1.7.5
 
 **AnythingLLM** · 2025-03-04 · [[Themes/model-support|Model Support]] · Digest · [Official source](https://github.com/Mintplex-Labs/anything-llm/releases/tag/v1.7.5) · from [[Releases/AnythingLLM/anythingllm-2025-03-04-v1-7-5-github-203716721-eb07c9b9|AnythingLLM v1.7.5]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -83,7 +85,7 @@ Source: https://github.com/Mintplex-Labs/anything-llm/releases/tag/v1.7.5
 <!-- chronolog:begin region="context" -->
 ## Also in this release
 
-- [[Changes/AnythingLLM/2025-03-04-new-thinking-agent-animation-ui-by-shatfield4-in-https-github-com-mintplex-labs|New thinking/agent animation + UI]] · Agent Mode
+- [[Changes/AnythingLLM/2025-03-04-new-thinking-agent-animation-ui-by-shatfield4-in-https-github-com-mintplex-labs|New thinking/agent animation + UI]] · Interface Experience
 - [[Changes/AnythingLLM/2025-03-04-speech-to-text-typo-correction-by-yashschandra-in-https-github-com-mintplex-labs|speech to text typo correction]] · Voice and Audio
 - [[Changes/AnythingLLM/2025-03-04-2-files-and-data-changes-in-v1-7-5|2 Files and Data changes in v1.7.5]] · Files and Data
 - [[Changes/AnythingLLM/2025-03-04-more-localization-and-language-support|More localization and language support]] · Accessibility and Localization
@@ -100,7 +102,7 @@ Source: https://github.com/Mintplex-Labs/anything-llm/releases/tag/v1.7.5
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: launch
-machine_hash: bddab3bc2a5bd98625491b510716bfa4e6ec40493fb9d84c988547fadd44c2dc
+machine_hash: 49bca8f2ff654ef369620350b84857cf2470db59a4e6e2d2dc6955a011fb959f
 product: google-antigravity
 product_name: Google Antigravity
 record:
@@ -81,6 +81,8 @@ type: change
 # Quoting, /boost, and improved Settings
 
 **Google Antigravity** · 2026-09-02 · [[Themes/interface-experience|Interface Experience]] · Launch · [Official source](https://antigravity.google/releases?tab=hub&version=2.12.0) · from [[Releases/Google Antigravity/google-antigravity-2026-09-02-rel-hub-2-12-0-738d6e80|HUB v2.12.0 — Quoting, /boost, and improved Settings]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -112,7 +114,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

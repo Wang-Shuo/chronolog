@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 5a58ee6eec37ecf3a95e345389b009e28336934c8f389fbbb857435a988a4e54
+machine_hash: c9f944a65a5af5958e5f5822ea9ba63303f6412a75156205183cf9fb87da1c96
 product: chatgpt
 product_name: ChatGPT
 record:
@@ -57,6 +57,12 @@ record:
   theme: file-data
   theme_matches: []
   theme_resolution: manual-semantic-rule-v2
+  theme_review:
+    rationale: The main capability brings health records and data into the assistant.
+    reviewed_on: '2026-11-10'
+    reviewer: Codex · archived-evidence semantic review
+    source_sha256: 9bb8831aee88332bff3a964928cd1f93ea1c3ca2d8b912653a5a89364efd3a62
+    theme: file-data
   title: We’re starting to roll out a new health experience in ChatGPT
   type: change
 related_changes:
@@ -77,6 +83,8 @@ type: change
 # We’re starting to roll out a new health experience in ChatGPT
 
 **ChatGPT** · 2026-07-23 · [[Themes/file-data|Files and Data]] · [Official source](https://help.openai.com/en/articles/6825453-chatgpt-release-notes#health-in-chatgpt) · from [[Releases/ChatGPT/chatgpt-2026-07-23-health-in-chatgpt-4cb3bdf6|Health in ChatGPT]]
+
+Theme classification reviewed: 2026-11-10 · Codex · archived-evidence semantic review. This is not a capability launch-date review.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -103,7 +111,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-in-document-export-there-s-a-field-where-the-user-can-add-the-number-of-seconds|Timecode offset]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-in-document-export-there-s-a-field-where-the-user-can-add-the-number-of-seconds|Timecode offset]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

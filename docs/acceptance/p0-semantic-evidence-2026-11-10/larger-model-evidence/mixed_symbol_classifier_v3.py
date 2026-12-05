@@ -1,0 +1,218 @@
+"""Bounded development inference with the frozen 27B mixed-quantization model.
+
+Every prefill chunk reports progress. A parent watchdog also bounds native calls.
+Full evidence, original labels, and the 31-symbol policy are preserved.
+"""
+import argparse
+import copy
+import hashlib
+import json
+import os
+import selectors
+import subprocess
+import sys
+import time
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[2]
+sys.path.insert(0, str(ROOT))
+from _scripts.semantic_candidates import classification_contract
+from _scripts.semantic_model import prediction_record, write_new_json
+
+LAB = ROOT / '_pipeline/semantic-lab'
+RUNTIME_PROTOCOL = LAB/'mixed-quantization-v1/protocol-v2.json'
+
+
+def sha(path):
+    with path.open('rb') as f:
+        return hashlib.file_digest(f, 'sha256').hexdigest()
+
+
+def emit(value):
+    print(json.dumps(value), flush=True)
+
+
+def supervise(args, limits):
+    cmd = [sys.executable, str(Path(__file__).resolve()), '--worker', '--split', args.split,
+           '--output', str(args.output)]
+    process = subprocess.Popen(cmd, stdout=subprocess.PIPE, stderr=subprocess.STDOUT, bufsize=0)
+    select = selectors.DefaultSelector(); select.register(process.stdout, selectors.EVENT_READ)
+    began = last = time.monotonic(); reason = None
+    total_limit = limits['probe_total_timeout_seconds'] if args.split == 'runtime-probe' else 3*3600
+    while process.poll() is None:
+        for key, _ in select.select(timeout=1):
+            chunk = os.read(key.fileobj.fileno(), 65536)
+            if chunk:
+                sys.stdout.buffer.write(chunk); sys.stdout.buffer.flush(); last = time.monotonic()
+        if time.monotonic()-last > limits['supervisor_heartbeat_timeout_seconds']:
+            reason = 'no progress heartbeat within fixed timeout'
+        if time.monotonic()-began > total_limit:
+            reason = 'fixed total runtime limit exceeded'
+        if reason:
+            process.terminate()
+            try:
+                process.wait(timeout=10)
+            except subprocess.TimeoutExpired:
+                process.kill(); process.wait()
+            break
+    remaining = process.stdout.read()
+    if remaining:
+        sys.stdout.buffer.write(remaining); sys.stdout.buffer.flush()
+    select.close()
+    record = {'exit_code': process.returncode, 'watchdog_stop': reason,
+              'elapsed_s': round(time.monotonic()-began, 3)}
+    write_new_json(args.output.with_suffix('.supervisor.json'), record)
+    if not args.output.with_suffix('.completion.json').exists():
+        rows = args.output.read_text().splitlines() if args.output.exists() else []
+        write_new_json(args.output.with_suffix('.completion.json'), {
+            'complete': False, 'runtime_probe_passed': False, 'valid_predictions': len(rows),
+            'stop': reason or 'worker exited without completion record', 'supervisor': record})
+    emit(record)
+    return process.returncode or (2 if reason else 0)
+
+
+def work(args, plan):
+    limits = plan['runtime_probe']
+    base_path = LAB/'expanded-training-v1/manifest.json'; base = json.loads(base_path.read_text())
+    model_path = LAB/'models/qwen3.5-27b-mlp2-other3-v2'
+    derivation_path = model_path/'derivation.json'; derivation = json.loads(derivation_path.read_text())
+    assert derivation['complete'] and derivation['tensor_bytes'] == plan['expected_tensor_bytes']
+    assert derivation['protocol_sha256'] == sha(LAB/'mixed-quantization-v1/protocol.json')
+    if args.split == 'validation':
+        probe = json.loads((LAB/'validation-v24-mixed-runtime-probe.completion.json').read_text())
+        assert probe['runtime_probe_passed'], 'Resource probe must pass before expansion.'
+    if args.split == 'development':
+        gate = json.loads((LAB/'validation-v24-mixed-result.json').read_text())
+        assert gate['complete'] and gate['predeclared_expansion_gate_passed']
+    pre_path = LAB/'final-mlp-lora-v1/training-manifest.json'
+    pre_ids = set(json.loads(pre_path.read_text())['preclassified_skip_ids'])
+    if args.split == 'development':
+        rows = base['inputs']
+    else:
+        valid_ids = set(base['validation_ids'])
+        rows = [r for r in base['training_inputs'] if r['card_id'] in valid_ids]
+        rows.sort(key=lambda r: hashlib.sha256(('larger-model-runtime-v1|'+r['card_id']).encode()).hexdigest())
+        if args.split == 'runtime-probe':
+            rows = rows[:3]
+    requests = [{'id': i, **{k:r[k] for k in ('card_id','source_sha256','input_sha256','input')},
+                 'preclassified': 'skip' if r['card_id'] in pre_ids else None} for i,r in enumerate(rows)]
+    policy=base['policy']; names=list(base['label_mapping'])
+    identity={'name':'Qwen3.5-27B local MLP2-other3 derivation', 'revision':sha(derivation_path),
+              'runtime':'mlx-lm 0.32.2; mlx 0.32.4; BF16 reconstruction of pinned 3bit MLP followed by 2bit affine quantization; runtime BF16 parameters cast to FP16, FP32 state unchanged',
+              'decoding':{'thinking':False,'temperature':0,'decision':'maximum logit among 31 allowed single-token labels'}}
+    manifest={'purpose':'development','split':args.split,'policy':policy,
+              'policy_sha256':hashlib.sha256(policy.encode()).hexdigest(),'inputs':requests,
+              'model':identity,'label_mapping':base['label_mapping'],
+              'model_files_sha256':derivation['files_sha256'],
+              'classification_contract_sha256':classification_contract(ROOT),
+              'training_manifest_sha256':sha(base_path),'preclassification_manifest_sha256':sha(pre_path),
+              'derivation_sha256':sha(derivation_path),'protocol':plan,
+              'runner_sha256':sha(Path(__file__)),'dry_run':False,
+              'input_file_sha256':base['input_file_sha256'],'release_file_sha256':base['release_file_sha256']}
+    write_new_json(args.output.with_suffix('.manifest.json'),manifest)
+    emit({'stage':'verifying_model_files','split':args.split,'requested':len(requests)})
+    for filename, expected in derivation['files_sha256'].items():
+        assert sha(model_path/filename)==expected,filename
+    import mlx.core as mx
+    from mlx_lm import load
+    from mlx_lm.models.cache import make_prompt_cache
+    device=mx.device_info()
+    limit=min(limits['max_gpu_peak_bytes'],device['max_recommended_working_set_size'])
+    mx.set_memory_limit(limit); mx.set_cache_limit(256*1024**2); mx.set_wired_limit(limit)
+    completed=0; seconds=0.; prefix_seconds=None; stop=None; max_chunk=0.
+    try:
+        began=time.monotonic()
+        model,tok=load(str(model_path),tokenizer_config={'local_files_only':True})
+        model.set_dtype(mx.float16,predicate=lambda dtype:dtype==mx.bfloat16)
+        mx.eval(model.parameters()); mx.clear_cache()
+        emit({'stage':'loaded','elapsed_s':round(time.monotonic()-began,3),
+              'active_gib':mx.get_active_memory()/1024**3,'memory_limit_bytes':limit})
+        if mx.get_peak_memory()>limit:
+            raise RuntimeError('model load exceeds fixed memory limit')
+        def template(data):
+            return tok.apply_chat_template([{'role':'system','content':policy},
+                        {'role':'user','content':json.dumps(data,ensure_ascii=False)}],
+                        tokenize=True,return_dict=False,add_generation_prompt=True,enable_thinking=False)
+        prompts=[template(r['input']) for r in requests]
+        sentinel=template({'sentinel':'CHRONOLOG_POLICY_BOUNDARY'}); prefix=[]
+        for i,token in enumerate(sentinel):
+            if not all(i<len(p) and p[i]==token for p in prompts):
+                break
+            prefix.append(token)
+        tokens=[tok.encode(base['label_mapping'][name],add_special_tokens=False) for name in names]
+        assert all(len(t)==1 for t in tokens) and len({t[0] for t in tokens})==len(names)
+        label_ids=mx.array([t[0] for t in tokens])
+        def forward(token_ids,cache,stage,deadline):
+            nonlocal max_chunk
+            started=time.monotonic()
+            for offset in range(0,len(token_ids),limits['chunk_tokens']):
+                began_chunk=time.monotonic()
+                hidden=model.model(mx.array(token_ids[offset:offset+limits['chunk_tokens']])[None],cache=cache)
+                mx.eval(hidden,[c.state for c in cache])
+                elapsed=time.monotonic()-began_chunk; max_chunk=max(max_chunk,elapsed)
+                emit({'stage':stage,'tokens_done':min(offset+limits['chunk_tokens'],len(token_ids)),
+                      'tokens_total':len(token_ids),'chunk_s':round(elapsed,3),
+                      'stage_s':round(time.monotonic()-started,3),'peak_gib':mx.get_peak_memory()/1024**3})
+                if elapsed>limits['max_chunk_seconds']:
+                    raise RuntimeError('prefill chunk exceeds fixed time limit')
+                if time.monotonic()-started>deadline:
+                    raise RuntimeError('prefill stage exceeds fixed time limit')
+                if mx.get_peak_memory()>limit:
+                    raise RuntimeError('prefill exceeds fixed memory limit')
+            return model.language_model.lm_head(hidden[:,-1])[0,label_ids]
+        shared=make_prompt_cache(model); began=time.monotonic()
+        forward(prefix,shared,'shared-prefix',limits['max_shared_prefix_seconds'])
+        prefix_seconds=time.monotonic()-began
+        with args.output.open('x') as output:
+            for r,prompt in zip(requests,prompts):
+                began=time.monotonic(); probabilities=[]
+                if r['preclassified']:
+                    theme='skip'
+                else:
+                    cache=copy.deepcopy(shared)
+                    logits=forward(prompt[len(prefix):],cache,'input-'+str(r['id']),limits['max_input_seconds'])
+                    probs=mx.softmax(logits.astype(mx.float32)); mx.eval(probs)
+                    assert bool(mx.all(mx.isfinite(probs)).item()),'nonfinite label scores'
+                    probabilities=probs.tolist();theme=names[max(range(len(names)),key=lambda i:probabilities[i])]
+                    del cache,logits,probs
+                elapsed=time.monotonic()-began
+                if elapsed>limits['max_input_seconds'] or mx.get_peak_memory()>limit:
+                    raise RuntimeError('input exceeds fixed runtime or memory limit')
+                result={'theme':theme,'reason':'Frozen mixed-quantization model with unchanged full-evidence symbolic policy; automated candidate only.'}
+                row={'ids':[r['id']],'predictions':[prediction_record(r,result,policy,identity)],
+                     'conditional_category_probabilities':probabilities,'elapsed_s':round(elapsed,3),
+                     'peak_gpu_gib':mx.get_peak_memory()/1024**3}
+                output.write(json.dumps(row,ensure_ascii=False)+'\n');output.flush()
+                completed+=1;seconds+=elapsed
+                emit({'stage':'prediction','completed':completed,'total':len(requests),'elapsed_s':round(elapsed,3)})
+                mx.clear_cache()
+    except Exception as exc:
+        stop=type(exc).__name__+': '+str(exc)
+        emit({'stage':'stopped','reason':stop})
+    finally:
+        mean=seconds/max(completed,1)
+        result={'requested':len(requests),'valid_predictions':completed,'complete':completed==len(requests) and not stop,
+                'mean_inference_seconds':round(mean,3),'shared_prefix_seconds':prefix_seconds,
+                'max_chunk_seconds':max_chunk,'peak_gpu_gib':mx.get_peak_memory()/1024**3,'stop':stop,
+                'runtime_probe_passed':args.split=='runtime-probe' and completed==3 and not stop
+                                       and mean<=limits['max_mean_input_seconds']}
+        write_new_json(args.output.with_suffix('.completion.json'),result);emit(result)
+    return 2 if stop else 0
+
+
+def main():
+    parser=argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--split',choices=['runtime-probe','validation','development'],required=True)
+    parser.add_argument('--output',type=Path,required=True)
+    parser.add_argument('--worker',action='store_true',help=argparse.SUPPRESS)
+    args=parser.parse_args()
+    assert not args.output.exists() and not args.output.with_suffix('.manifest.json').exists()
+    plan=json.loads(RUNTIME_PROTOCOL.read_text())
+    freeze=json.loads((LAB/'mixed-quantization-v1/inference-freeze-v3.json').read_text())
+    assert freeze['runner_sha256']==sha(Path(__file__))
+    assert freeze['protocol_sha256']==sha(RUNTIME_PROTOCOL)
+    return work(args,plan) if args.worker else supervise(args,plan['runtime_probe'])
+
+
+if __name__=='__main__':
+    raise SystemExit(main())

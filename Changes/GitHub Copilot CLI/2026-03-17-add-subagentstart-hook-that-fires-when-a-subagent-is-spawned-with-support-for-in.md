@@ -1,24 +1,23 @@
 ---
 card_id: github-copilot-cli-2026-03-17-2dcfb2
 date: '2026-03-17'
-description: 'GitHub Copilot CLI · 2026-03-17 · Context Window: Add subagentStart
-  hook that fires when a subagent is spawned, with support for injecting additional
-  context…'
+description: 'GitHub Copilot CLI · 2026-03-17 · Apps and Integrations: Add subagentStart
+  hook that fires when a subagent is spawned, with support for injecting additional…'
 diffusion:
-  first_in_tracked: '[[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click
-    to select a range]]'
+  first_in_tracked: '[[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If
+    you have a recording with each speaker with a different microphone, or saved…]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 2372
+  lag_days: 2650
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
-  theme: context-window
+  theme: apps-integrations
   tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: c477be2ab241f1da9388cfe9b5156d5cfa60ed05ee54a21ee50f7ed440e3f5f7
+machine_hash: ac3e00ff7b56088382cde64cf65edbc1016defeb55f67c7113916205a3cdc9f6
 product: github-copilot-cli
 product_name: GitHub Copilot CLI
 record:
@@ -42,29 +41,20 @@ record:
   slug: add-subagentstart-hook-that-fires-when-a-subagent-is-spawned-with-support-for-in
   source_release: github-copilot-cli-2026-03-17-v1-0-7-github-298086450-3846932e
   source_type: github_releases
-  theme: context-window
-  theme_matches:
-  - matched_terms:
-    - subagent
-    score: 50
-    theme: agent-mode
-  - matched_terms:
-    - context
-    score: 50
-    theme: context-window
-  theme_resolution: manual-semantic-rule-v1
+  theme: apps-integrations
+  theme_resolution: semantic-boundary-review-v1
   title: Add subagentStart hook that fires when a subagent is spawned, with support…
   type: change
 related_changes:
-- '[[Changes/Ollama/2026-03-14-ollama-will-now-ensure-context-compaction-occurs-at-the-correct-context-length-f|Ollama
-  will now ensure context compaction occurs at the correct context length…]]'
-- '[[Changes/Codex CLI/2026-03-16-2-context-window-changes-in-rust-v0-115-0|2 Context
-  Window changes in rust-v0.115.0]]'
-- '[[Changes/Dify/2026-03-17-9-context-window-changes-in-1-13-1|9 Context Window changes
-  in 1.13.1]]'
+- '[[Changes/Dify/2026-03-17-27-apps-and-integrations-changes-in-1-13-1|27 Apps and
+  Integrations changes in 1.13.1]]'
+- '[[Changes/Gemini CLI/2026-03-17-4-apps-and-integrations-changes-in-v0-34-0|4 Apps
+  and Integrations changes in v0.34.0]]'
+- '[[Changes/GitHub Copilot CLI/2026-03-17-add-experimental-sdk-session-apis-to-list-and-manage-skills-mcp-servers-and-plug|Add
+  experimental SDK session APIs to list and manage skills, MCP servers…]]'
 source_release: '[[Releases/GitHub Copilot CLI/github-copilot-cli-2026-03-17-v1-0-7-github-298086450-3846932e|github-copilot-cli-2026-03-17-v1-0-7-github-298086450-3846932e]]'
 source_type: github_releases
-theme: context-window
+theme: apps-integrations
 title: Add subagentStart hook that fires when a subagent is spawned, with support…
 type: change
 ---
@@ -72,7 +62,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # Add subagentStart hook that fires when a subagent is spawned, with support…
 
-**GitHub Copilot CLI** · 2026-03-17 · [[Themes/context-window|Context Window]] · [Official source](https://github.com/github/copilot-cli/releases/tag/v1.0.7) · from [[Releases/GitHub Copilot CLI/github-copilot-cli-2026-03-17-v1-0-7-github-298086450-3846932e|1.0.7]]
+**GitHub Copilot CLI** · 2026-03-17 · [[Themes/apps-integrations|Apps and Integrations]] · [Official source](https://github.com/github/copilot-cli/releases/tag/v1.0.7) · from [[Releases/GitHub Copilot CLI/github-copilot-cli-2026-03-17-v1-0-7-github-298086450-3846932e|1.0.7]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -94,16 +86,16 @@ type: change
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Context Window
+## Nearby in Apps and Integrations
 
-- Earlier: 2026-03-17 · Dify · [[Changes/Dify/2026-03-17-9-context-window-changes-in-1-13-1|9 Context Window changes in 1.13.1]]
-- Later: 2026-03-19 · Cline · [[Changes/Cline/2026-03-19-respect-user-configured-context-window-in-litellm-getmodel|Respect user-configured context window in LiteLLM getModel()]]
+- Earlier: 2026-03-17 · Gemini CLI · [[Changes/Gemini CLI/2026-03-17-4-apps-and-integrations-changes-in-v0-34-0|4 Apps and Integrations changes in v0.34.0]]
+- Later: 2026-03-17 · Ollama · [[Changes/Ollama/2026-03-17-docker-containers-spin-up-an-integration-as-a-pipeline-step-to-run-evals-test-pr|Docker/containers: spin up an integration as a pipeline step to run evals, test…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

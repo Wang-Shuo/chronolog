@@ -8,7 +8,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: e3458416042814af14fff509da8e3b040b137afbab84024a22f2dbaf242a27e5
+machine_hash: 52eb3a7ccee19a82c86990fef0729de34ab3e9bf4a00a5a85210729355746ddb
 product: kimi-code
 product_name: Kimi Code
 record:
@@ -63,7 +63,7 @@ Source: https://github.com/MoonshotAI/kimi-code/blob/main/docs/en/release-notes/
 <!-- chronolog:begin region="context" -->
 ## Also in this release
 
-- [[Changes/Kimi Code/2026-06-18-redesign-the-web-oauth-login-dialog-so-the-order-of-steps-is-unambiguous|Redesign the web OAuth login dialog so the order of steps is unambiguous]] · Account and Access
+- [[Changes/Kimi Code/2026-06-18-redesign-the-web-oauth-login-dialog-so-the-order-of-steps-is-unambiguous|Redesign the web OAuth login dialog so the order of steps is unambiguous]] · Interface Experience
 - [[Changes/Kimi Code/2026-06-18-2-interface-experience-changes-in-kimi-code-0-18-0|2 Interface Experience changes in Kimi Code 0.18.0]] · Interface Experience
 - [[Changes/Kimi Code/2026-06-18-add-reload-suggestion-in-plugin-change-hints|Add /reload suggestion in plugin-change hints]] · Apps and Integrations
 <!-- chronolog:end -->

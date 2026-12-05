@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 351bf1e09ede0ee3692fc1c792005a055ed1d5ddc767c3c5fda7c0e460e28831
+machine_hash: eb9998bbb6b767dae9b124da5655484344bc3fa2405255c9cfb95a989dd40653
 product: opencode
 product_name: OpenCode
 record:
@@ -41,12 +41,12 @@ record:
   title: Core Emit PROMPT_TOO_LARGE error when GitHub context overflows
   type: change
 related_changes:
+- '[[Changes/AnythingLLM/2026-02-18-2-context-window-changes-in-v1-11-0|2 Context
+  Window changes in v1.11.0]]'
 - '[[Changes/Codex CLI/2026-02-18-2-context-window-changes-in-rust-v0-104-0|2 Context
   Window changes in rust-v0.104.0]]'
 - '[[Changes/Cursor/2026-02-18-cli-now-stores-conversation-transcripts-that-the-agent-can-use-as-context|CLI
   now stores conversation transcripts that the agent can use as context]]'
-- '[[Changes/Gemini CLI/2026-02-18-3-context-window-changes-in-v0-29-0|3 Context Window
-  changes in v0.29.0]]'
 source_release: '[[Releases/OpenCode/opencode-2026-02-19-v1-2-7-da02ddd2|opencode-2026-02-19-v1-2-7-da02ddd2]]'
 source_type: opencode_changelog
 theme: context-window
@@ -58,6 +58,8 @@ type: change
 # Core Emit PROMPT_TOO_LARGE error when GitHub context overflows
 
 **OpenCode** · 2026-02-19 · [[Themes/context-window|Context Window]] · [Official source](https://opencode.ai/changelog/v1.2.7) · from [[Releases/OpenCode/opencode-2026-02-19-v1-2-7-da02ddd2|v1.2.7]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -85,14 +87,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Context Window
 
-- Earlier: 2026-02-18 · Gemini CLI · [[Changes/Gemini CLI/2026-02-18-3-context-window-changes-in-v0-29-0|3 Context Window changes in v0.29.0]]
+- Earlier: 2026-02-18 · Cursor · [[Changes/Cursor/2026-02-18-cli-now-stores-conversation-transcripts-that-the-agent-can-use-as-context|CLI now stores conversation transcripts that the agent can use as context]]
 - Later: 2026-02-20 · ChatGPT · [[Changes/ChatGPT/2026-02-20-chatgpt-now-has-a-total-context-window-length-of-256k-tokens-128k-input-and-128k|Expanded context window for Thinking]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

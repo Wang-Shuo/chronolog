@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: a21eb677098965b0fc81aed8b920d03aa5d9bb5e7ac386743723c1745a85e23e
+machine_hash: c9b65251dea71ce91add36d9857fe0dc4c39fd8ab6671e6e2e6d057c04410448
 product: descript
 product_name: Descript
 record:
@@ -67,6 +67,8 @@ type: change
 # Unlimited Overdub voices
 
 **Descript** · 2021-08-24 · [[Themes/voice|Voice and Audio]] · Launch · [Official source](https://feedback.descript.com/changelog/version-21-release) · from [[Releases/Descript/descript-2021-08-24-6390c9bd4a4a0d64fa56454c-6699b120|Version 21 Release]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -95,7 +97,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

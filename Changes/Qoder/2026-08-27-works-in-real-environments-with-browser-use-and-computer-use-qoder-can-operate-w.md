@@ -1,24 +1,24 @@
 ---
 card_id: qoder-2026-08-27-3419e7
 date: '2026-08-27'
-description: 'Qoder · 2026-08-27 · Mobile and Desktop: **Works in real environments**:
-  With Browser Use and Computer Use, Qoder can operate websites and desktop apps just
-  as…'
+description: 'Qoder · 2026-08-27 · Agent Mode: **Works in real environments**: With
+  Browser Use and Computer Use, Qoder can operate websites and desktop apps just as
+  you…'
 diffusion:
-  first_in_tracked: '[[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command
-    + R to insert a speaker label (ctrl + R on Windows)]]'
+  first_in_tracked: '[[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents,
+    new docs]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 2846
+  lag_days: 1148
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
-  theme: mobile-desktop
+  theme: agent-mode
   tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 098946a0b1be8bc981aae68cd4e32a5e5d589ad47707a98120dff47bcaeddb76
+machine_hash: 0c5474b442c6bbdc7590a3313938488e41358f7e3f5fb098991be35bd54034b5
 product: qoder
 product_name: Qoder
 record:
@@ -41,29 +41,26 @@ record:
   slug: works-in-real-environments-with-browser-use-and-computer-use-qoder-can-operate-w
   source_release: qoder-2026-08-27-0-1-0-908a5947
   source_type: qoder_changelog
-  theme: mobile-desktop
-  theme_matches:
-  - matched_terms:
-    - apps
-    score: 50
-    theme: apps-integrations
-  - matched_terms:
-    - desktop
-    score: 50
-    theme: mobile-desktop
-  theme_resolution: manual-semantic-rule-v1
+  theme: agent-mode
+  theme_resolution: semantic-boundary-review-v1
+  theme_review:
+    rationale: Operating websites and desktop apps is computer-use execution.
+    reviewed_on: '2026-11-10'
+    reviewer: Codex · archived-evidence semantic review
+    source_sha256: f78c06491225df04f4a76e796f9e19a4f77f38afc72d8d1a8a3fe3ee82aa6c49
+    theme: agent-mode
   title: '**Works in real environments**'
   type: change
 related_changes:
-- '[[Changes/GitHub Copilot CLI/2026-08-27-sandboxed-builds-on-windows-create-their-scratch-caches-on-first-run-so-cargo-go|Sandboxed
-  builds on Windows create their scratch caches on first run, so cargo, go…]]'
-- '[[Changes/Kimi Code/2026-08-27-web-improve-mobile-ui-styling|web: Improve mobile
-  UI styling]]'
-- '[[Changes/OpenHands/2026-08-27-feat-add-linux-desktop-installer-build-ci-deb-maintainer-fix-by-georgeglarson-in|feat:
-  add linux desktop installer build (CI + deb maintainer fix)]]'
+- '[[Changes/GitHub Copilot CLI/2026-08-27-8-agent-mode-changes-in-v1-0-81|8 Agent
+  Mode changes in v1.0.81]]'
+- '[[Changes/Kimi Code/2026-08-27-4-agent-mode-changes-in-kimi-code-0-39-0|4 Agent
+  Mode changes in Kimi Code 0.39.0]]'
+- '[[Changes/OpenHands/2026-08-27-4-agent-mode-changes-in-v1-16-0|4 Agent Mode changes
+  in v1.16.0]]'
 source_release: '[[Releases/Qoder/qoder-2026-08-27-0-1-0-908a5947|qoder-2026-08-27-0-1-0-908a5947]]'
 source_type: qoder_changelog
-theme: mobile-desktop
+theme: agent-mode
 title: Works in real environments
 type: change
 ---
@@ -71,7 +68,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # **Works in real environments**
 
-**Qoder** · 2026-08-27 · [[Themes/mobile-desktop|Mobile and Desktop]] · [Official source](https://changelog.qoder.com/app#0.1.0) · from [[Releases/Qoder/qoder-2026-08-27-0-1-0-908a5947|Qoder 0.1.0]]
+**Qoder** · 2026-08-27 · [[Themes/agent-mode|Agent Mode]] · [Official source](https://changelog.qoder.com/app#0.1.0) · from [[Releases/Qoder/qoder-2026-08-27-0-1-0-908a5947|Qoder 0.1.0]]
+
+Theme classification reviewed: 2026-11-10 · Codex · archived-evidence semantic review. This is not a capability launch-date review.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -83,7 +82,6 @@ type: change
 <!-- chronolog:begin region="context" -->
 ## Also in this release
 
-- [[Changes/Qoder/2026-08-27-as-coding-becomes-a-universal-capability-a-coding-agent-gives-anyone-the-power-t|As Coding becomes a universal capability, a coding agent gives anyone the power…]] · Agent Mode
 - [[Changes/Qoder/2026-08-27-harness-for-complex-tasks-qoder-s-harness-keeps-planning-execution-verification|Harness for complex tasks]] · Safety and Privacy
 - [[Changes/Qoder/2026-08-27-an-ecosystem-that-connects-with-70-plugins-20-000-skills-and-40-connectors-qoder|An ecosystem that connects]] · Collaboration
 - [[Changes/Qoder/2026-08-27-hello-world|Hello, World!]] · Agent Mode
@@ -93,16 +91,16 @@ type: change
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Mobile and Desktop
+## Nearby in Agent Mode
 
-- Earlier: 2026-08-27 · OpenHands · [[Changes/OpenHands/2026-08-27-feat-add-linux-desktop-installer-build-ci-deb-maintainer-fix-by-georgeglarson-in|feat: add linux desktop installer build (CI + deb maintainer fix)]]
-- Later: 2026-08-28 · Gamma · [[Changes/Gamma/2026-08-28-gamma-is-now-on-ios-and-android|Gamma is now on iOS and Android]]
+- Earlier: 2026-08-27 · OpenHands · [[Changes/OpenHands/2026-08-27-4-agent-mode-changes-in-v1-16-0|4 Agent Mode changes in v1.16.0]]
+- Later: 2026-08-28 · Claude Code · [[Changes/Claude Code/2026-08-28-4-agent-mode-changes-in-v2-1-251|4 Agent Mode changes in v2.1.251]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

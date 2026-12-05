@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 441ff23406e30be7caf1ef8bbd0b8a324b209e653934b71332e8c44c7a28270d
+machine_hash: 2536580d69450b41e6180ce44154a89942d1cad28304f514d1722abb38627688
 product: v0
 product_name: v0
 record:
@@ -63,6 +63,8 @@ type: change
 # 3 Interface Experience changes in Changelog update
 
 **v0** · 2026-06-08 · [[Themes/interface-experience|Interface Experience]] · Digest · [Official source](https://v0.app/changelog#2026-06-08) · from [[Releases/v0/v0-2026-06-08-2026-06-08-4f50e6b2|Changelog update]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -101,7 +103,7 @@ Source: https://v0.app/changelog#2026-06-08
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

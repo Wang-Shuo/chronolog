@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: expansion
-machine_hash: 1d6a300a61dc095b031dabe00f53c816681b078545aea944295dfb10a1c3f52f
+machine_hash: 59086a4a0e4979ad88a89b46c5d1e67d976a5d82841fb554cbe82d3fdfd51416
 product: claude
 product_name: Claude
 record:
@@ -60,6 +60,8 @@ type: change
 # Cowork research preview expanded to Pro plans
 
 **Claude** · 2026-01-16 · [[Themes/mobile-desktop|Mobile and Desktop]] · Expansion · [Official source](https://support.claude.com/en/articles/12138966-release-notes#h_f2dfe03b6d) · from [[Releases/Claude/claude-2026-01-16-2026-01-16-d287c407|Claude updates — 2026-01-16]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -85,7 +87,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

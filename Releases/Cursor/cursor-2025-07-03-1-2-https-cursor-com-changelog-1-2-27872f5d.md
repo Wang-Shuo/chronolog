@@ -2,8 +2,8 @@
 changes_count: 13
 date: '2025-07-03'
 description: 'Cursor release Agent Planning, Better Context & Faster Tab on 2025-07-03:
-  13 tracked changes across Agent Mode, Reliability and Performance, Apps and…'
-machine_hash: 72d2cc1ad4c62f3aaf481cf5e54231f0a7fb2f9c0cbaf0069f34ea305b41d920
+  13 tracked changes across Agent Mode, Interface Experience, Reliability and…'
+machine_hash: 8674697ce3ce3216a0f41f1d7b992c6c0adf8a568cce5f8ec365454b3ecfdff2
 product: cursor
 product_name: Cursor
 record:
@@ -49,7 +49,7 @@ Tracked 13 cards from 32 candidate lines.
 - [[Changes/Cursor/2025-07-03-faster-tab|Faster Tab]] · Reliability and Performance
 - [[Changes/Cursor/2025-07-03-agent-to-dos-3ffa24|Agent To-dos]] · Agent Mode · Launch
 - [[Changes/Cursor/2025-07-03-2-apps-and-integrations-changes-in-1-2|2 Apps and Integrations changes in 1.2]] · Apps and Integrations · Digest
-- [[Changes/Cursor/2025-07-03-you-can-now-queue-follow-up-messages-for-agent-once-it-s-done-with-current-task|Queued messages]] · Agent Mode · Launch
+- [[Changes/Cursor/2025-07-03-you-can-now-queue-follow-up-messages-for-agent-once-it-s-done-with-current-task|Queued messages]] · Interface Experience · Launch
 - [[Changes/Cursor/2025-07-03-4-reliability-and-performance-changes-in-1-2|4 Reliability and Performance changes in 1.2]] · Reliability and Performance · Digest
 - [[Changes/Cursor/2025-07-03-improved-embeddings-for-semantic-search|Improved embeddings for semantic search]] · Model Support
 - [[Changes/Cursor/2025-07-03-2-agent-mode-changes-in-1-2|2 Agent Mode changes in 1.2]] · Agent Mode · Digest

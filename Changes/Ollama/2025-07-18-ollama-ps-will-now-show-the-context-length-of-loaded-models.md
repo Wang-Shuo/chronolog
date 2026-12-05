@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 9b6b93a6663f856f0721044adcdb57ee24cb575fc12cc69f6bf651ac6091e80c
+machine_hash: 9da44b9568fef39fc0edc01467b35148be33ef51109eee0fc8a9146432af01e6
 product: ollama
 product_name: Ollama
 record:
@@ -67,6 +67,8 @@ type: change
 # `ollama ps` will now show the context length of loaded models
 
 **Ollama** · 2025-07-18 · [[Themes/context-window|Context Window]] · [Official source](https://github.com/ollama/ollama/releases/tag/v0.10.0) · from [[Releases/Ollama/ollama-2025-07-18-v0-10-0-github-232966667-37d57ef9|v0.10.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,13 +89,13 @@ type: change
 ## Nearby in Context Window
 
 - Earlier: 2025-07-17 · Windsurf · [[Changes/Windsurf/2025-07-17-mentioning-conversations|mentioning conversations]]
-- Later: 2025-07-19 · Gemini CLI · [[Changes/Gemini CLI/2025-07-19-2-context-window-changes-in-v0-1-13|2 Context Window changes in v0.1.13]]
+- Later: 2025-07-22 · Cline · [[Changes/Cline/2025-07-22-change-available-cerebras-models-modify-context-window-by-arafatkatze-in-https-g|Change available Cerebras models + modify context window]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

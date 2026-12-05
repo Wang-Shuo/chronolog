@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: e8b1cb335835bcbff8760b3c4979052514a2bc99844a21b727cb75896f978553
+machine_hash: 99295682259062668d4c9fc9a66903b33a50cb09fee57fd36162928074027c4e
 product: ollama
 product_name: Ollama
 record:
@@ -76,6 +76,8 @@ type: change
 # Ollama can now generate [speech](https://docs.ollama.com/capabilities/speech) on macOS
 
 **Ollama** · 2026-10-24 · [[Themes/voice|Voice and Audio]] · [Official source](https://github.com/ollama/ollama/releases/tag/v0.40.11) · from [[Releases/Ollama/ollama-2026-10-24-v0-40-11-github-422414238-db17e15f|v0.40.11]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -100,7 +102,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

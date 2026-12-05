@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: launch
-machine_hash: 23fffdb5c295d84744d8cbaf6120648ae5d05c1b02529ac6453e1d7324b63a39
+machine_hash: 6cd50384f0e9fc04bc06d16d0c432f5eadbc487a560f2ae832442df5f60b4881
 product: notion
 product_name: Notion
 record:
@@ -70,6 +70,8 @@ type: change
 # Agent analyzes comments and CSVs
 
 **Notion** · 2025-11-17 · [[Themes/agent-mode|Agent Mode]] · Launch · [Official source](https://www.notion.com/releases/2025-11-17) · from [[Releases/Notion/notion-2025-11-17-https-www-notion-com-releases-2025-11-17-54454143|Notion 3.1]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -83,7 +85,7 @@ type: change
 
 - [[Changes/Notion/2025-11-17-finally-pages-are-loading-15-faster-it-s-a-strong-start-to-3-0|Finally, pages are loading 15% faster]] · Reliability and Performance
 - [[Changes/Notion/2025-11-17-meeting-notes-also-got-its-biggest-upgrade-including-a-new-home-in-your-sidebar|Meeting notes also got its biggest upgrade, including a new home in your sidebar]] · Meeting Notes
-- [[Changes/Notion/2025-11-17-create-a-two-way-sync-with-notion-calendar-and-your-databases-now-you-can-edit-t|Create a two-way sync with Notion Calendar and your databases!]] · Editor Experience
+- [[Changes/Notion/2025-11-17-create-a-two-way-sync-with-notion-calendar-and-your-databases-now-you-can-edit-t|Create a two-way sync with Notion Calendar and your databases!]] · Apps and Integrations
 - [[Changes/Notion/2025-11-17-your-calendar-is-now-searchable|Your calendar is now searchable]] · Agent Mode
 - [[Changes/Notion/2025-11-17-stay-on-the-lookout-for-seasonal-agent-accessories-like-these-for-halloween|Stay on the lookout for seasonal Agent accessories— like these for Halloween!]] · Agent Mode
 - [[Changes/Notion/2025-11-17-get-the-full-context-from-meeting-summaries|Get the full context from meeting summaries]] · Meeting Notes
@@ -107,7 +109,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

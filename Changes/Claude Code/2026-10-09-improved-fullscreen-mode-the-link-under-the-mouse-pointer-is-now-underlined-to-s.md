@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: d1de60dbfd1f173ae2efa146356a6e313ccb61db28e5ba1dcbb7628e2cc19e5d
+machine_hash: 7c0153ed9ba8c86f31be8efa7b5f99dbfc699aefa0009c757fcaa066b80677e2
 product: claude-code
 product_name: Claude Code
 record:
@@ -42,8 +42,7 @@ record:
   title: Improved fullscreen mode
   type: change
 related_changes:
-- '[[Changes/Google Antigravity/2026-10-08-you-can-now-drag-and-drop-conversations-between-sections-in-the-sidebar-to-organ|Drag
-  and drop conversations between sections in the sidebar to organize your projects]]'
+- '[[Changes/Midjourney/2026-10-08-polish-bugs|POLISH & BUGS]]'
 - '[[Changes/OpenClaw/2026-10-08-4-interface-experience-changes-in-v2026-9-9|4 Interface
   Experience changes in v2026.9.9]]'
 - '[[Changes/OpenHands/2026-10-08-test-e2e-open-commits-from-the-tabs-pane-s-own-menu-by-enyst-in-https-github-com|test(e2e):
@@ -59,6 +58,8 @@ type: change
 # Improved fullscreen mode
 
 **Claude Code** · 2026-10-09 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://github.com/anthropics/claude-code/releases/tag/v2.1.296) · from [[Releases/Claude Code/claude-code-2026-10-09-v2-1-296-github-408141042-fd950e7a|v2.1.296]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -93,7 +94,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

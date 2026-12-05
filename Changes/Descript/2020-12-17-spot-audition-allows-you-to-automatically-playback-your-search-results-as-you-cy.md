@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: dc2282a9ca73b71593299e8c63458dd848f3960bd07dccaa77757647f8b25585
+machine_hash: b671d1dc9a983bd80cd3bbc82e749db49a4312d935bf867efea748278f669e8b
 product: descript
 product_name: Descript
 record:
@@ -46,8 +46,6 @@ related_changes:
   ability to batch delete/ignore search results]]'
 - '[[Changes/Descript/2020-12-10-we-ve-updated-pages-to-not-be-indexed-by-search-engines-anymore-this-will-preven|Pages
   are not indexable by search engines]]'
-- '[[Changes/Raycast/2020-12-10-root-search-results-with-aliases-set-are-downranked-when-the-alias-is-not-matche|Root
-  Search : Results with aliases set are downranked when the alias is not matched]]'
 source_release: '[[Releases/Descript/descript-2020-12-17-5fdb6490afc7d65b0f5b1018-119423e7|descript-2020-12-17-5fdb6490afc7d65b0f5b1018-119423e7]]'
 source_type: canny_changelog
 theme: search-browsing
@@ -59,6 +57,8 @@ type: change
 # Spot Audition search results
 
 **Descript** · 2020-12-17 · [[Themes/search-browsing|Search and Browsing]] · [Official source](https://feedback.descript.com/changelog/spot-audition-search-results) · from [[Releases/Descript/descript-2020-12-17-5fdb6490afc7d65b0f5b1018-119423e7|Spot Audition search results]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -74,14 +74,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Search and Browsing
 
-- Earlier: 2020-12-10 · Raycast · [[Changes/Raycast/2020-12-10-root-search-results-with-aliases-set-are-downranked-when-the-alias-is-not-matche|Root Search : Results with aliases set are downranked when the alias is not matched]]
+- Earlier: 2020-12-10 · Descript · [[Changes/Descript/2020-12-10-we-ve-updated-pages-to-not-be-indexed-by-search-engines-anymore-this-will-preven|Pages are not indexable by search engines]]
 - Later: 2020-12-22 · Raycast · [[Changes/Raycast/2020-12-22-browser-bookmarks|Browser Bookmarks]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-05-28 · Descript · [[Changes/Descript/2020-05-28-added-ability-to-batch-delete-ignore-search-results|Added ability to batch delete/ignore search results]]
+- Earliest classified record in the tracked set (unreviewed): 2020-05-28 · Descript · [[Changes/Descript/2020-05-28-added-ability-to-batch-delete-ignore-search-results|Added ability to batch delete/ignore search results]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

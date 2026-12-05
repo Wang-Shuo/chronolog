@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 8de1ebae4bd4622507071028c7a410d600a0a430aa6855eb1f43bc1b6d25401b
+machine_hash: 51834d1d5562ebb790bfb3c32634c30e19aa49753fadb3debb73185c8e4a2155
 product: midjourney
 product_name: Midjourney
 record:
@@ -59,6 +59,8 @@ type: change
 # SEARCH & ARCHIVE
 
 **Midjourney** · 2026-09-24 · [[Themes/search-browsing|Search and Browsing]] · Launch · [Official source](https://updates.midjourney.com/alpha-changelog-9-23-26/) · from [[Releases/Midjourney/midjourney-2026-09-24-https-updates-midjourney-com-alpha-changelog-9-23-26-13be90be|Alpha Changelog - 9/23/26]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -89,7 +91,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-05-28 · Descript · [[Changes/Descript/2020-05-28-added-ability-to-batch-delete-ignore-search-results|Added ability to batch delete/ignore search results]]
+- Earliest classified record in the tracked set (unreviewed): 2020-05-28 · Descript · [[Changes/Descript/2020-05-28-added-ability-to-batch-delete-ignore-search-results|Added ability to batch delete/ignore search results]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 6ebfce68d8ba3f11577377d6d828eebbc7ca1b88bfd4d70210494046ff880e58
+machine_hash: 11f317140ecc5d4c40032afeabcb13c639ed4366c09b38071588d2fb20649766
 product: aider
 product_name: Aider
 record:
@@ -41,12 +41,11 @@ record:
   title: https://aider.chat/HISTORY.html
   type: change
 related_changes:
+- '[[Changes/Midjourney/2024-12-11-action-bar|Action Bar]]'
 - '[[Changes/Descript/2024-12-13-when-you-re-ready-to-swap-in-your-final-content-just-select-the-placeholder-laye|When
   you’re ready to swap in your final content, just select the Placeholder layer…]]'
 - '[[Changes/Devin/2024-12-24-more-options-to-customize-devin|More options to customize
   Devin]]'
-- "[[Changes/Open WebUI/2024-12-25-quick-screen-capture-button-effortlessly-capture-your-screen-with-a-single-click|\U0001F4F8
-  Quick Screen Capture Button]]"
 source_release: '[[Releases/Aider/aider-2024-12-26-v0-70-0-github-192422417-0fd50011|aider-2024-12-26-v0-70-0-github-192422417-0fd50011]]'
 source_type: github_releases
 theme: interface-experience
@@ -58,6 +57,8 @@ type: change
 # https://aider.chat/HISTORY.html
 
 **Aider** · 2024-12-26 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://github.com/Aider-AI/aider/releases/tag/v0.70.0) · from [[Releases/Aider/aider-2024-12-26-v0-70-0-github-192422417-0fd50011|Aider v0.70.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -78,14 +79,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Interface Experience
 
-- Earlier: 2024-12-25 · Open WebUI · [[Changes/Open WebUI/2024-12-25-quick-screen-capture-button-effortlessly-capture-your-screen-with-a-single-click|📸 Quick Screen Capture Button]]
-- Later: 2024-12-31 · Open WebUI · [[Changes/Open WebUI/2024-12-31-2-interface-experience-changes-in-v0-5-3|2 Interface Experience changes in v0.5.3]]
+- Earlier: 2024-12-24 · Devin · [[Changes/Devin/2024-12-24-more-options-to-customize-devin|More options to customize Devin]]
+- Later: 2024-12-27 · Replit · [[Changes/Replit/2024-12-27-build-notifications|Build notifications]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

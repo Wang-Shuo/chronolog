@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: de105db7dd8ea38a6dc5e095bd69ba838b65c620e04db2e99ce3501cffa92c0d
+machine_hash: 18a36617fcc8c9dd4365140d30b5efd71ade28ab732f875739bd4b8f6aaf418c
 product: cursor
 product_name: Cursor
 record:
@@ -73,6 +73,8 @@ type: change
 # For "with codebase" chats, you can now see the codebase context that Cursor shows GPT-4
 
 **Cursor** · 2023-08-30 · [[Themes/context-window|Context Window]] · [Official source](https://cursor.com/changelog/0-9-0) · from [[Releases/Cursor/cursor-2023-08-30-0-9-0-https-cursor-com-changelog-0-9-0-1c913df4|Auditable codebase context, VS Code left bar]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -98,7 +100,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

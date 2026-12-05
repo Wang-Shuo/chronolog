@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 3dce9730640454d7fbbcc92523bbd68c16939707bb178730c56487c37eb25c39
+machine_hash: 00bef8e17a32d06913a274e3273dd4093c8f2ae6a753ddd373422617a977eae8
 product: replit
 product_name: Replit
 record:
@@ -63,6 +63,8 @@ type: change
 # Use managed PostgreSQL in Databricks Apps
 
 **Replit** · 2026-09-11 · [[Themes/apps-integrations|Apps and Integrations]] · Launch · [Official source](https://docs.replit.com/updates/2026/09/11/changelog) · from [[Releases/Replit/replit-2026-09-11-2026-09-11-fe1ab3d8|Replit updates — 2026-09-11]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -88,7 +90,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

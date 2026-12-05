@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: c839e5526b0749db1cae8a36d3fe88d9ca6b8a1621128ba20e0257d46c278312
+machine_hash: 2a0bb300bb1e3c4fd95beb6a1ecfc2a00201c958187b4572fe533d3aeaff3f0c
 product: raycast
 product_name: Raycast
 record:
@@ -66,6 +66,8 @@ type: change
 # Capture Window : New Capture Window command to capture a Raycast window to share…
 
 **Raycast** · 2026-06-24 · [[Themes/developer-workflow|Developer Workflow]] · [Official source](https://www.raycast.com/changelog/windows/0-66) · from [[Releases/Raycast/raycast-2026-06-24-windows-0-66-30683fde|Raycast windows 0.66]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -95,7 +97,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
+- Earliest classified record in the tracked set (unreviewed): 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

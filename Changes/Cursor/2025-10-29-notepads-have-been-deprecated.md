@@ -6,7 +6,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: policy
-machine_hash: 8b301a166c040bdeed80f51255ac6b55c2ad452bc9088db860e1303a77c311d2
+machine_hash: b34f7e584063e8f6c9a03e435f1320c96829bf74a8c7f6d88b6997598c7ab0e8
 product: cursor
 product_name: Cursor
 record:
@@ -72,7 +72,7 @@ type: change
 - [[Changes/Cursor/2025-10-29-plan-mode-in-background|Plan Mode in Background]] · Model Support
 - [[Changes/Cursor/2025-10-29-hooks-cloud-distribution|Hooks: Cloud Distribution]] · Enterprise and Administration
 - [[Changes/Cursor/2025-10-29-multi-agents-bb4f56|Multi-Agents]] · Agent Mode
-- [[Changes/Cursor/2025-10-29-team-commands|Team Commands]] · Collaboration
+- [[Changes/Cursor/2025-10-29-team-commands|Team Commands]] · Context Window
 - [[Changes/Cursor/2025-10-29-improved-prompt-ui|Improved Prompt UI]] · Context Window
 - [[Changes/Cursor/2025-10-29-sandboxed-terminals-admin-controls|Sandboxed Terminals: Admin Controls]] · Enterprise and Administration
 <!-- chronolog:end -->

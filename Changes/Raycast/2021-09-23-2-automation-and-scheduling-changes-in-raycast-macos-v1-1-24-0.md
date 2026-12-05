@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 5689640a13c0d2ecbaef564a111349fab774f0eebcb42d5456ae596bc2ba20e6
+machine_hash: 0856465822fc0ae39c20fde51a7c5309f6d430a4543b6c5319179f38407ba4d4
 product: raycast
 product_name: Raycast
 record:
@@ -63,6 +63,8 @@ type: change
 # 2 Automation and Scheduling changes in Raycast macos-v1 1.24.0
 
 **Raycast** · 2021-09-23 · [[Themes/automation-scheduling|Automation and Scheduling]] · Digest · [Official source](https://www.raycast.com/changelog/macos-v1/1-24-0) · from [[Releases/Raycast/raycast-2021-09-23-macos-v1-1-24-0-da024d10|Raycast macos-v1 1.24.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -78,9 +80,9 @@ Source: https://www.raycast.com/changelog/macos-v1/1-24-0
 <!-- chronolog:begin region="context" -->
 ## Also in this release
 
-- [[Changes/Raycast/2021-09-23-new-applications-now-appear-faster-in-the-root-search|New applications now appear faster in the root search]] · Reliability and Performance
+- [[Changes/Raycast/2021-09-23-new-applications-now-appear-faster-in-the-root-search|New applications now appear faster in the root search]] · Interface Experience
 - [[Changes/Raycast/2021-09-23-the-calendars-you-have-enabled-will-now-be-backed-up-as-expected-when-you-using|The calendars you have enabled will now be backed up as expected when you using…]] · Developer Workflow
-- [[Changes/Raycast/2021-09-23-macos-shortcuts|macOS Shortcuts]] · Mobile and Desktop
+- [[Changes/Raycast/2021-09-23-macos-shortcuts|macOS Shortcuts]] · Search and Browsing
 - [[Changes/Raycast/2021-09-23-3-other-changes-in-raycast-macos-v1-1-24-0|3 other changes in Raycast macos-v1 1.24.0]] · Other changes
 <!-- chronolog:end -->
 
@@ -94,7 +96,7 @@ Source: https://www.raycast.com/changelog/macos-v1/1-24-0
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-change-gain-with-volume-automation|Change gain, with volume automation]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-change-gain-with-volume-automation|Change gain, with volume automation]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

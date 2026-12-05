@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: c060b324ab9755e0c6a4bc4675f1c72870e95bfbcd2a7e81de99dbb006ee4342
+machine_hash: 7516a2f14aa56f6b883abc42e145c516ff3cbaea1851223ed81ba072654f001c
 product: notion
 product_name: Notion
 record:
@@ -56,6 +56,8 @@ type: change
 # Export members as CSV (for Enterprise Plans) Quickly download a list of the people…
 
 **Notion** · 2020-01-14 · [[Themes/enterprise-admin|Enterprise and Administration]] · [Official source](https://www.notion.com/releases/2020-01-14) · from [[Releases/Notion/notion-2020-01-14-https-www-notion-com-releases-2020-01-14-e42cbd41|Notion 2.7 🎊]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -84,7 +86,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry among the 45 tracked products.
+- Earliest classified record among the 45 tracked products (unreviewed; not a capability launch date).
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

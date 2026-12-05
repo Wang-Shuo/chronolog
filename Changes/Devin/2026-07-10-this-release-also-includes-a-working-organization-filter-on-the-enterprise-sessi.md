@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: f9e4df0941f2f75c51f2d46b5babcaa81d73bd32c88e4e0a86da1878d1101d36
+machine_hash: a30e9338fdcbd564816a069972615f21264048fd3ce8ab204e7940259a7e1beb
 product: devin
 product_name: Devin
 record:
@@ -50,8 +50,8 @@ related_changes:
   web and mobile, Enterprise and Edu workspaces have a two-week preview period]]'
 - '[[Changes/ChatGPT/2026-07-09-in-enterprise-workspaces-public-publishing-is-off-by-default-and-must-be-enabled|In
   Enterprise workspaces, public publishing is off by default and must be enabled…]]'
-- '[[Changes/Lovable/2026-07-09-enterprise-member-profiles-are-now-private-by-default|Enterprise
-  member profiles are now private by default]]'
+- '[[Changes/Lovable/2026-07-09-workspace-invitations-expire-after-30-days|Workspace
+  invitations expire after 30 days]]'
 source_release: '[[Releases/Devin/devin-2026-07-10-2026-07-10-b0b0aa18|devin-2026-07-10-2026-07-10-b0b0aa18]]'
 source_type: devin_changelog
 theme: enterprise-admin
@@ -64,6 +64,8 @@ type: change
 # This release also includes a working organization filter on the enterprise sessions…
 
 **Devin** · 2026-07-10 · [[Themes/enterprise-admin|Enterprise and Administration]] · [Official source](https://docs.devin.ai/release-notes/2026) · from [[Releases/Devin/devin-2026-07-10-2026-07-10-b0b0aa18|Devin updates — 2026-07-10]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -84,14 +86,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Enterprise and Administration
 
-- Earlier: 2026-07-09 · Lovable · [[Changes/Lovable/2026-07-09-enterprise-member-profiles-are-now-private-by-default|Enterprise member profiles are now private by default]]
+- Earlier: 2026-07-09 · Lovable · [[Changes/Lovable/2026-07-09-workspace-invitations-expire-after-30-days|Workspace invitations expire after 30 days]]
 - Later: 2026-07-10 · GitHub Copilot CLI · [[Changes/GitHub Copilot CLI/2026-07-10-long-running-sessions-refresh-enterprise-managed-settings-hourly|Long-running sessions refresh enterprise managed settings hourly]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
+- Earliest classified record in the tracked set (unreviewed): 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

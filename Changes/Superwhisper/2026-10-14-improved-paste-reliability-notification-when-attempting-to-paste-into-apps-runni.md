@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 4d97ff4663382a225981b60da88ded680bba2a14ddabb630eb7be53a8baeb473
+machine_hash: fb91206cbf27fe3e16920b124dd9a8bfd70d9e4fc72501cd84aa7251029fe3e6
 product: superwhisper
 product_name: Superwhisper
 record:
@@ -43,12 +43,12 @@ record:
     running…
   type: change
 related_changes:
+- '[[Changes/Devin/2026-10-14-github-enterprise-server-app-permissions|GitHub Enterprise
+  Server App Permissions]]'
 - "[[Changes/Open WebUI/2026-10-14-translated-model-prompt-suggestions-editing-the-prompt-suggestions-of-a-model-th|\U0001F4AC
   Translated model prompt suggestions. Editing the prompt suggestions of a model…]]"
 - "[[Changes/Open WebUI/2026-10-14-scim-cannot-delete-admins-an-identity-provider-can-no-longer-delete-administrato|\U0001F46E
   SCIM cannot delete admins. An identity provider can no longer delete…]]"
-- '[[Changes/Qoder/2026-10-14-locked-use-beta-on-macos-14-4-or-later-enable-locked-use-in-settings-computer-us|Locked
-  use (Beta)]]'
 source_release: '[[Releases/Superwhisper/superwhisper-2026-10-14-windows-1-6-8-dc0a7375|superwhisper-2026-10-14-windows-1-6-8-dc0a7375]]'
 source_type: superwhisper_changelog
 theme: enterprise-admin
@@ -61,6 +61,8 @@ type: change
 # Improved paste reliability + notification when attempting to paste into apps running…
 
 **Superwhisper** · 2026-10-14 · [[Themes/enterprise-admin|Enterprise and Administration]] · [Official source](https://superwhisper.com/changelog?platform=windows) · from [[Releases/Superwhisper/superwhisper-2026-10-14-windows-1-6-8-dc0a7375|Superwhisper Windows 1.6.8]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -78,14 +80,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Enterprise and Administration
 
-- Earlier: 2026-10-14 · Qoder · [[Changes/Qoder/2026-10-14-locked-use-beta-on-macos-14-4-or-later-enable-locked-use-in-settings-computer-us|Locked use (Beta)]]
+- Earlier: 2026-10-14 · Open WebUI · [[Changes/Open WebUI/2026-10-14-scim-cannot-delete-admins-an-identity-provider-can-no-longer-delete-administrato|👮 SCIM cannot delete admins. An identity provider can no longer delete…]]
 - Later: 2026-10-15 · ChatGPT · [[Changes/ChatGPT/2026-10-15-applications-are-now-open-to-labs-at-u-s-universities-if-you-re-a-principal-inve|Applications are now open to labs at U.S. universities]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
+- Earliest classified record in the tracked set (unreviewed): 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 0a8fdc42dabea1ab56e5bb196a790ea54718c4721fb56941389f4dfd34706f09
+machine_hash: f722c8bdc8092e80956742e4fb0ad686667ae3c2f5cab1974646bf9735d33649
 product: lm-studio
 product_name: LM Studio
 record:
@@ -74,6 +74,8 @@ type: change
 # [MLX] mlx-engine v1.8.1 significantly improves performance and adds parallel…
 
 **LM Studio** · 2026-05-13 · [[Themes/reliability-performance|Reliability and Performance]] · [Official source](https://lmstudio.ai/changelog/lmstudio/lmstudio-v0.4.13) · from [[Releases/LM Studio/lm-studio-2026-05-13-0-4-13-560fb596|LM Studio 0.4.13]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -96,7 +98,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

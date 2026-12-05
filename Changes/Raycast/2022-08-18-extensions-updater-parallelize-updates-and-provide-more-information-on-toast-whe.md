@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 2bb9c2ae1cc7d30b9e3d8f65a63079382d96e96c015a5fdd7b885061d6cc633e
+machine_hash: 6905b2f196a8a6183e4c6d89aaee6befc90e0ee4fa020b86ed547c027c2853e3
 product: raycast
 product_name: Raycast
 record:
@@ -46,9 +46,9 @@ record:
     toast…'
   type: change
 related_changes:
+- '[[Changes/Raycast/2022-02-23-2-apps-and-integrations-changes-in-raycast-macos-v1-1-29-0|2
+  Apps and Integrations changes in Raycast macos-v1 1.29.0]]'
 - '[[Changes/Raycast/2022-03-24-rich-extension-metadata|Rich Extension Metadata]]'
-- '[[Changes/Raycast/2022-03-24-root-search-running-app-activity-indicator-now-respects-dock-s-show-indicator-fo|Root
-  Search: Running app activity indicator now respects Dock’s…]]'
 - '[[Changes/Notion/2022-07-20-better-inline-link-previews|Better inline link previews]]'
 source_release: '[[Releases/Raycast/raycast-2022-08-18-macos-v1-1-39-0-43884639|raycast-2022-08-18-macos-v1-1-39-0-43884639]]'
 source_type: raycast_changelog
@@ -61,6 +61,8 @@ type: change
 # Extensions Updater: Parallelize updates and provide more information on toast…
 
 **Raycast** · 2022-08-18 · [[Themes/apps-integrations|Apps and Integrations]] · [Official source](https://www.raycast.com/changelog/macos-v1/1-39-0) · from [[Releases/Raycast/raycast-2022-08-18-macos-v1-1-39-0-43884639|Raycast macos-v1 1.39.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,7 +89,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

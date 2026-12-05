@@ -1,0 +1,5 @@
+{"stage": "verifying-pinned-checkpoint"}
+[transformers] `tokenizer_class` is `LlamaTokenizer` but `tokenizer.json` is ByteLevel; loading `TokenizersBackend`. Set `tokenizer_class` to `TokenizersBackend` in `tokenizer_config.json`.
+{"stage": "model-loaded", "active_gpu_gib": 7.075969137251377}
+{"stage": "prefix-plan-ready", "tokens": 3026, "cache_strategy": "recompute full prefix per record; one cache only"}
+{"complete": false, "exit_code": -15, "watchdog_stop": "fixed free-disk reserve crossed", "elapsed_s": 18.502, "free_disk_bytes": 4638212096}

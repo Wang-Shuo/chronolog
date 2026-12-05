@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: f298b132d2e366427eb179407af9adcc2142e2a7429cddac6b0a4f8f3450a622
+machine_hash: 665e1d8864e0661a80d5f61de8af91b7d372d090bfa0b0dbad7889a53710001d
 product: elevenlabs
 product_name: ElevenLabs
 record:
@@ -48,10 +48,11 @@ record:
   title: JavaScript SDK
   type: change
 related_changes:
+- '[[Changes/OpenCode/2026-04-06-extensions-fix-plugin-installs-from-npm-aliases-and-git-urls-including-windows-c|Extensions
+  Fix plugin installs from npm aliases and git URLs, including Windows…]]'
 - '[[Changes/Claude Code/2026-04-07-5-apps-and-integrations-changes-in-v2-1-94|5 Apps
   and Integrations changes in v2.1.94]]'
 - '[[Changes/ElevenLabs/2026-04-07-python-sdk|Python SDK]]'
-- '[[Changes/ElevenLabs/2026-04-07-sdk-releases|SDK Releases]]'
 source_release: '[[Releases/ElevenLabs/elevenlabs-2026-04-07-2026-04-07-1ced55b5|elevenlabs-2026-04-07-2026-04-07-1ced55b5]]'
 source_type: elevenlabs_changelog
 theme: apps-integrations
@@ -63,6 +64,8 @@ type: change
 # JavaScript SDK
 
 **ElevenLabs** · 2026-04-07 · [[Themes/apps-integrations|Apps and Integrations]] · Launch · [Official source](https://elevenlabs.io/docs/changelog/2026/4/7) · from [[Releases/ElevenLabs/elevenlabs-2026-04-07-2026-04-07-1ced55b5|ElevenLabs updates — 2026-04-07]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -78,7 +81,6 @@ type: change
 - [[Changes/ElevenLabs/2026-04-07-new-endpoints|New Endpoints]] · Agent Mode
 - [[Changes/ElevenLabs/2026-04-07-python-sdk|Python SDK]] · Apps and Integrations
 - [[Changes/ElevenLabs/2026-04-07-voices|Voices]] · Voice and Audio
-- [[Changes/ElevenLabs/2026-04-07-sdk-releases|SDK Releases]] · Apps and Integrations
 - [[Changes/ElevenLabs/2026-04-07-voices-5fda10|Voices]] · Voice and Audio
 - [[Changes/ElevenLabs/2026-04-07-elevenagents|ElevenAgents]] · Agent Mode
 - [[Changes/ElevenLabs/2026-04-07-packages|Packages]] · Multimodal Input
@@ -97,7 +99,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

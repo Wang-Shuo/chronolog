@@ -30,6 +30,10 @@ def main() -> None:
     parser.add_argument("--timezone", default="Asia/Shanghai")
     parser.add_argument("--reconcile", action="store_true")
     parser.add_argument("--recover-only", action="store_true")
+    parser.add_argument("--refresh", action="store_true",
+                        help="Repair and rebuild the durable archive without fetching sources")
+    parser.add_argument("--semantic-candidates", type=Path,
+                        help="Replay a frozen offline candidate bundle; defaults to _scripts/semantic_candidates.json when installed")
     args = parser.parse_args()
     if args.collection and (args.fixture or args.backfill or args.snapshot or args.limit):
         parser.error("--collection cannot be combined with live/fixture collection options")
@@ -51,6 +55,8 @@ def main() -> None:
             limit=args.limit, snapshot_paths=parse_snapshot_args(args.snapshot),
             today=args.today, timezone=args.timezone, reconcile=args.reconcile,
             collection=read_json(args.collection) if args.collection else None,
+            refresh=args.refresh,
+            semantic_candidates=args.semantic_candidates,
         )
         print(f"{result['status']}: {args.run_id}; changed files: {result['changed_files']}")
     except (Exception, KeyboardInterrupt) as exc:

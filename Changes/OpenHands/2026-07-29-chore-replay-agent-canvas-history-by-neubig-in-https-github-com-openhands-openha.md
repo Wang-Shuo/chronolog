@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: change
-machine_hash: cccef14a7ed0ec3efdd6ac1a5152aeb2d9b266a175a0841da378fb9a48411b36
+machine_hash: e549159720be6ccd15f9e05d780e44e885f8728363461ea4fa90d1a2047e3ee0
 product: openhands
 product_name: OpenHands
 record:
@@ -70,6 +70,8 @@ type: change
 # chore: replay Agent Canvas history
 
 **OpenHands** · 2026-07-29 · [[Themes/file-data|Files and Data]] · [Official source](https://github.com/OpenHands/OpenHands/releases/tag/v1.7.0) · from [[Releases/OpenHands/openhands-2026-07-29-v1-7-0-github-362088149-8fdb1e1c|v1.7.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -99,7 +101,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-in-document-export-there-s-a-field-where-the-user-can-add-the-number-of-seconds|Timecode offset]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-in-document-export-there-s-a-field-where-the-user-can-add-the-number-of-seconds|Timecode offset]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

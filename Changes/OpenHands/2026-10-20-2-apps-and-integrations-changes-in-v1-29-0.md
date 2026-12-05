@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: a7d7f82f8947c899b2a224158d34acbf58c13a5ca7eeee8b3a84cfa3da3a47e2
+machine_hash: 5afbe69a1b75663ed8eaa6e931a1aff3dce093621110f3faa2d6d7b01b32f040
 product: openhands
 product_name: OpenHands
 record:
@@ -43,10 +43,10 @@ record:
   title: 2 Apps and Integrations changes in v1.29.0
   type: change
 related_changes:
+- '[[Changes/Google Antigravity/2026-10-20-plugin-sidebar-badges-window-shortcuts-and-reliability-fixes|Plugin
+  sidebar badges, window shortcuts, and reliability fixes]]'
 - '[[Changes/Google Antigravity/2026-10-20-project-folders-managed-by-ui-plugins-now-display-a-dedicated-plugin-badge-in-th|Project
   folders managed by UI plugins now display a dedicated plugin badge in the sidebar]]'
-- '[[Changes/Lovable/2026-10-20-let-lovable-create-your-supabase-project|Let Lovable
-  create your Supabase project]]'
 - '[[Changes/Lovable/2026-10-20-app-chat-connectors-llamaparse-platform-and-n8n|App
   + chat connectors: LlamaParse Platform and n8n]]'
 source_release: '[[Releases/OpenHands/openhands-2026-10-20-v1-29-0-github-418940388-2427c7e4|openhands-2026-10-20-v1-29-0-github-418940388-2427c7e4]]'
@@ -60,6 +60,8 @@ type: change
 # 2 Apps and Integrations changes in v1.29.0
 
 **OpenHands** · 2026-10-20 · [[Themes/apps-integrations|Apps and Integrations]] · Digest · [Official source](https://github.com/OpenHands/OpenHands/releases/tag/v1.29.0) · from [[Releases/OpenHands/openhands-2026-10-20-v1-29-0-github-418940388-2427c7e4|v1.29.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -91,7 +93,7 @@ Source: https://github.com/OpenHands/OpenHands/releases/tag/v1.29.0
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

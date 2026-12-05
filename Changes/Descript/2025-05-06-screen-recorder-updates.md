@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: d98f1a19fa59bf05b4dbd43426ee00155834b72def20fc736e68c62eb377e72e
+machine_hash: 39ecf079a066154cb4323e41c0222857daabb04c5e80e5aab8e7a27ee518a032
 product: descript
 product_name: Descript
 record:
@@ -45,9 +45,10 @@ record:
   title: Screen recorder updates
   type: change
 related_changes:
+- '[[Changes/OpenHands/2025-04-23-addressed-failure-of-docker-containers-to-start-on-windows-by-happyherp-in-https|Addressed
+  failure of Docker containers to start on Windows]]'
 - '[[Changes/Windsurf/2025-04-29-reduced-errors-for-edit-tool-calls-for-windows|Reduced
   errors for edit tool calls for Windows]]'
-- '[[Changes/Raycast/2025-04-30-raycast-for-ios-is-here|Raycast for iOS is here]]'
 - '[[Changes/OpenHands/2025-05-05-made-small-tweaks-for-mobile-styles-by-rbren-in-https-github-com-all-hands-ai-op|Made
   small tweaks for mobile styles]]'
 source_release: '[[Releases/Descript/descript-2025-05-06-68156e35817977d45976ec98-d702eeed|descript-2025-05-06-68156e35817977d45976ec98-d702eeed]]'
@@ -61,6 +62,8 @@ type: change
 # Screen recorder updates
 
 **Descript** · 2025-05-06 · [[Themes/mobile-desktop|Mobile and Desktop]] · Launch · [Official source](https://feedback.descript.com/changelog/release-version-114) · from [[Releases/Descript/descript-2025-05-06-68156e35817977d45976ec98-d702eeed|Release Version 114]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -74,7 +77,7 @@ type: change
 <!-- chronolog:begin region="context" -->
 ## Also in this release
 
-- [[Changes/Descript/2025-05-06-new-in-home-ai-video-maker|New in Home—AI video maker]] · Multimodal Input
+- [[Changes/Descript/2025-05-06-new-in-home-ai-video-maker|New in Home—AI video maker]] · Files and Data
 - [[Changes/Descript/2025-05-06-rooms-bug-fixes|Rooms bug fixes]] · Editor Experience
 - [[Changes/Descript/2025-05-06-custom-speaker-quality-improvements|Custom speaker quality improvements]] · Voice and Audio
 - [[Changes/Descript/2025-05-06-editor-updates|Editor updates]] · Editor Experience
@@ -90,7 +93,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

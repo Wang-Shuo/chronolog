@@ -7,7 +7,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 55a22f2a216109a7b2bc4818a3659dffe22171da23cd5657eece17289605046e
+machine_hash: 21fbf3c6f6765be0f4c6ad346c01cd74d2b6a7d6f87b6e1dc260066670ac2fd3
 product: raycast
 product_name: Raycast
 record:
@@ -67,7 +67,7 @@ Source: https://www.raycast.com/changelog/macos-v1/1-31-0
 - [[Changes/Raycast/2022-03-24-memory-set-a-lower-cache-size-for-images-this-may-reduce-the-app-s-memory-footpr|Memory: Set a lower cache size for images]] · Reliability and Performance
 - [[Changes/Raycast/2022-03-24-2-interface-experience-changes-in-raycast-macos-v1-1-31-0|2 Interface Experience changes in Raycast macos-v1 1.31.0]] · Interface Experience
 - [[Changes/Raycast/2022-03-24-rich-extension-metadata|Rich Extension Metadata]] · Apps and Integrations
-- [[Changes/Raycast/2022-03-24-root-search-running-app-activity-indicator-now-respects-dock-s-show-indicator-fo|Root Search: Running app activity indicator now respects Dock’s…]] · Apps and Integrations
+- [[Changes/Raycast/2022-03-24-root-search-running-app-activity-indicator-now-respects-dock-s-show-indicator-fo|Root Search: Running app activity indicator now respects Dock’s…]] · Interface Experience
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->

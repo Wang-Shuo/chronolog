@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 5828932b86f2e5b742ed94e406a367c5b629db47b66bf1ebcd3d36c9b3759049
+machine_hash: 1875a92cb0efdc2d72e78fa1e8d63ad5e8447c960e6841ed134abc8a31e61c0a
 product: open-webui
 product_name: Open WebUI
 record:
@@ -119,8 +119,7 @@ record:
   title: 15 Reliability and Performance changes in v0.6.19
   type: change
 related_changes:
-- '[[Changes/Gemini/2025-08-06-understand-complex-topics-faster-with-integrated-visuals-and-youtube-videos|Understand
-  Complex Topics Faster with Integrated Visuals and YouTube videos]]'
+- '[[Changes/Devin/2025-08-06-diff-file-header-copy|Diff File Header Copy]]'
 - '[[Changes/Gemini CLI/2025-08-06-4-reliability-and-performance-changes-in-v0-1-18|4
   Reliability and Performance changes in v0.1.18]]'
 - '[[Changes/Devin/2025-08-08-various-reliability-performance-and-usability-improvements-across-the-app|Various
@@ -136,6 +135,8 @@ type: change
 # 15 Reliability and Performance changes in v0.6.19
 
 **Open WebUI** · 2025-08-09 · [[Themes/reliability-performance|Reliability and Performance]] · Digest · [Official source](https://github.com/open-webui/open-webui/releases/tag/v0.6.19) · from [[Releases/Open WebUI/open-webui-2025-08-09-v0-6-19-github-238805134-e05b9243|v0.6.19]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -207,7 +208,7 @@ Source: https://github.com/open-webui/open-webui/releases/tag/v0.6.19
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

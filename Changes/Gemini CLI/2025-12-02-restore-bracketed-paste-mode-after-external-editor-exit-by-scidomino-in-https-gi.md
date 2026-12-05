@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 7b13298b4f83dbfbd90b49499e0d7c1a49c68c2fef0f8e78523281adc3ddc2e2
+machine_hash: 9b6579c5086d687ee18aedb4e5a2f25069cc8fa297c8bdb4af014a98646cd8aa
 product: gemini-cli
 product_name: Gemini CLI
 record:
@@ -58,6 +58,8 @@ type: change
 # Restore bracketed paste mode after external editor exit
 
 **Gemini CLI** · 2025-12-02 · [[Themes/editor-experience|Editor Experience]] · [Official source](https://github.com/google-gemini/gemini-cli/releases/tag/v0.19.0) · from [[Releases/Gemini CLI/gemini-cli-2025-12-02-v0-19-0-github-266913113-a3199048|Release v0.19.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -71,7 +73,7 @@ type: change
 
 - [[Changes/Gemini CLI/2025-12-02-9-apps-and-integrations-changes-in-v0-19-0|9 Apps and Integrations changes in v0.19.0]] · Apps and Integrations
 - [[Changes/Gemini CLI/2025-12-02-5-model-support-changes-in-v0-19-0|5 Model Support changes in v0.19.0]] · Model Support
-- [[Changes/Gemini CLI/2025-12-02-improve-code-coverage-for-cli-src-ui-privacy-package-by-megha1188-in-https-githu|Improve code coverage for cli/src/ui/privacy package]] · Safety and Privacy
+- [[Changes/Gemini CLI/2025-12-02-improve-code-coverage-for-cli-src-ui-privacy-package-by-megha1188-in-https-githu|Improve code coverage for cli/src/ui/privacy package]] · Developer Workflow
 - [[Changes/Gemini CLI/2025-12-02-4-developer-workflow-changes-in-v0-19-0|4 Developer Workflow changes in v0.19.0]] · Developer Workflow
 - [[Changes/Gemini CLI/2025-12-02-26-other-changes-in-v0-19-0|26 other changes in v0.19.0]] · Other changes
 <!-- chronolog:end -->
@@ -86,7 +88,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

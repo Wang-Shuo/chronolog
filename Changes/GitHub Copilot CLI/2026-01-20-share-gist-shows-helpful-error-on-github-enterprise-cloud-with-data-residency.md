@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: a8ddde5ac0a0541062e6ba133fb6a2630cf7e4b4086ab7bacb0809b1ea7eebcb
+machine_hash: e54393683ca4db6f2f2f72888015efcd8991c335411f649c62b1ec60a49879cf
 product: github-copilot-cli
 product_name: GitHub Copilot CLI
 record:
@@ -59,6 +59,8 @@ type: change
 # `/share gist` shows helpful error on GitHub Enterprise Cloud with data residency
 
 **GitHub Copilot CLI** · 2026-01-20 · [[Themes/enterprise-admin|Enterprise and Administration]] · [Official source](https://github.com/github/copilot-cli/releases/tag/v0.0.388) · from [[Releases/GitHub Copilot CLI/github-copilot-cli-2026-01-20-v0-0-388-github-278408057-d1caf6ed|0.0.388]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -85,7 +87,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
+- Earliest classified record in the tracked set (unreviewed): 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

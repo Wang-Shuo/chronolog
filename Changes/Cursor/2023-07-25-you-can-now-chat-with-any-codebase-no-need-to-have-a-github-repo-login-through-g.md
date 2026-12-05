@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: dd8141dd9e86d31dd104fdf42729953bb15d71ffd3c073ead0948d5c8b306a3e
+machine_hash: 155b06257f6a69985f8079fe3fc3c00410ce32160f8fcb61dc454a3f405955fd
 product: cursor
 product_name: Cursor
 record:
@@ -59,6 +59,8 @@ type: change
 # "with codebase" for all codebases!
 
 **Cursor** · 2023-07-25 · [[Themes/account-access|Account and Access]] · [Official source](https://cursor.com/changelog/0-4-0) · from [[Releases/Cursor/cursor-2023-07-25-0-4-0-https-cursor-com-changelog-0-4-0-5b417e1b|"with codebase" for all codebases!]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -81,7 +83,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

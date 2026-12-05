@@ -1,24 +1,24 @@
 ---
 card_id: open-webui-2024-09-04-99748d
 date: '2024-09-04'
-description: "Open WebUI · 2024-09-04 · Agent Mode: **\U0001F6E0️ User Agent in ComfyUI**:
-  Added default headers in ComfyUI to fix access issues, improving reliability in
-  network…"
+description: "Open WebUI · 2024-09-04 · Reliability and Performance: **\U0001F6E0️
+  User Agent in ComfyUI**: Added default headers in ComfyUI to fix access issues,
+  improving…"
 diffusion:
-  first_in_tracked: '[[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents,
-    new docs]]'
+  first_in_tracked: '[[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening
+    Projects is now much faster]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 426
+  lag_days: 2116
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
-  theme: agent-mode
+  theme: reliability-performance
   tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: change
-machine_hash: 17827eb5a2f4020315f4e304758596847668b4f93f0c4ecc487929cc2efd122a
+machine_hash: 6aa5137d8baca0c4a07426148621710daae96948c8152bab5ed8cfa257aef9e6
 product: open-webui
 product_name: Open WebUI
 record:
@@ -42,19 +42,26 @@ record:
   slug: user-agent-in-comfyui-added-default-headers-in-comfyui-to-fix-access-issues-impr
   source_release: open-webui-2024-09-04-v0-3-17-github-173470375-c2cf3822
   source_type: github_releases
-  theme: agent-mode
+  theme: reliability-performance
+  theme_resolution: semantic-boundary-review-v1
+  theme_review:
+    rationale: The User Agent is an HTTP header for ComfyUI network access.
+    reviewed_on: '2026-11-10'
+    reviewer: Codex · archived-evidence semantic review
+    source_sha256: 82ac048dd1b14c56dd68bb53cd410c4935deb68b86a818d69e56309aaeb09105
+    theme: reliability-performance
   title: "**\U0001F6E0️ User Agent in ComfyUI**"
   type: change
 related_changes:
-- '[[Changes/OpenHands/2024-08-23-4-agent-mode-changes-in-0-9-0|4 Agent Mode changes
-  in 0.9.0]]'
-- '[[Changes/Aider/2024-08-27-improved-shell-command-prompting|Improved shell command
-  prompting]]'
-- '[[Changes/OpenHands/2024-08-29-specialize-codeact-into-micro-agents-by-xingyaoww-in-https-github-com-all-hands|Specialize
-  CodeAct into micro agents]]'
+- '[[Changes/Dify/2024-08-26-feat-speed-up-the-docker-build-for-dify-api-for-chinese-developers-by-erigo-in-h|feat:
+  speed up the Docker build for dify-api for Chinese developers]]'
+- '[[Changes/Gemini/2024-08-30-responses-in-gemini-became-faster|Responses in Gemini
+  became faster]]'
+- "[[Changes/Open WebUI/2024-09-04-websocket-connection-prioritization-modified-socket-io-configuration-to-prefer-w|\U0001F517
+  Websocket Connection Prioritization]]"
 source_release: '[[Releases/Open WebUI/open-webui-2024-09-04-v0-3-17-github-173470375-c2cf3822|open-webui-2024-09-04-v0-3-17-github-173470375-c2cf3822]]'
 source_type: github_releases
-theme: agent-mode
+theme: reliability-performance
 title: "\U0001F6E0️ User Agent in ComfyUI"
 type: change
 ---
@@ -62,7 +69,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # **🛠️ User Agent in ComfyUI**
 
-**Open WebUI** · 2024-09-04 · [[Themes/agent-mode|Agent Mode]] · [Official source](https://github.com/open-webui/open-webui/releases/tag/v0.3.17) · from [[Releases/Open WebUI/open-webui-2024-09-04-v0-3-17-github-173470375-c2cf3822|v0.3.17]]
+**Open WebUI** · 2024-09-04 · [[Themes/reliability-performance|Reliability and Performance]] · [Official source](https://github.com/open-webui/open-webui/releases/tag/v0.3.17) · from [[Releases/Open WebUI/open-webui-2024-09-04-v0-3-17-github-173470375-c2cf3822|v0.3.17]]
+
+Theme classification reviewed: 2026-11-10 · Codex · archived-evidence semantic review. This is not a capability launch-date review.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -83,16 +92,16 @@ type: change
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Agent Mode
+## Nearby in Reliability and Performance
 
-- Earlier: 2024-08-29 · OpenHands · [[Changes/OpenHands/2024-08-29-specialize-codeact-into-micro-agents-by-xingyaoww-in-https-github-com-all-hands|Specialize CodeAct into micro agents]]
-- Later: 2024-09-04 · OpenHands · [[Changes/OpenHands/2024-09-04-files-display-updated-content-after-agent-edit-by-amanape-in-https-github-com-al|Files display updated content after agent edit]]
+- Earlier: 2024-08-30 · Gemini · [[Changes/Gemini/2024-08-30-responses-in-gemini-became-faster|Responses in Gemini became faster]]
+- Later: 2024-09-06 · Ollama · [[Changes/Ollama/2024-09-06-2-reliability-and-performance-changes-in-v0-3-10|2 Reliability and Performance changes in v0.3.10]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

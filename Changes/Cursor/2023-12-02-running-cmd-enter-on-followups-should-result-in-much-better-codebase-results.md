@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 15a9e6c230f89df18764ef4df8be0be52fdf7b6ccb16d10e7b18000c86ac6767
+machine_hash: 8fe773582603d74c088d3a167880877f42e6ea5dca7bea40ac5ee54ba1c4e3d5
 product: cursor
 product_name: Cursor
 record:
@@ -59,6 +59,8 @@ type: change
 # Smarter Followups
 
 **Cursor** · 2023-12-02 · [[Themes/editor-experience|Editor Experience]] · [Official source](https://cursor.com/changelog/0-18-3-nightly) · from [[Releases/Cursor/cursor-2023-12-02-0-18-3-nightly-https-cursor-com-changelog-0-18-3-nightly-ccda9a54|Smarter Followups]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -75,13 +77,13 @@ type: change
 ## Nearby in Editor Experience
 
 - Earlier: 2023-11-30 · Cursor · [[Changes/Cursor/2023-11-30-more-reliable-copilot-changes-less-flashing-better-highlighting-of-what-s-new|More reliable Copilot++ changes: less flashing, better highlighting of what's new]]
-- Later: 2023-12-06 · Descript · [[Changes/Descript/2023-12-06-sometimes-you-need-a-few-sometimes-you-need-a-few-tries-before-sometimes-you-nee|New AI Action: Remove Retakes]]
+- Later: 2023-12-05 · Descript · [[Changes/Descript/2023-12-05-general-updates|General Updates]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

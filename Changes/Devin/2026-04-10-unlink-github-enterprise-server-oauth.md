@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 15c762edeef6ff2954268728cd381cc1d5988daa3598f05a030dd498054b423f
+machine_hash: f0b7aa4d0f793d0a167d842efdcfad7a4bc27a28f71ae81e004bbddb87d24056
 product: devin
 product_name: Devin
 record:
@@ -61,6 +61,8 @@ type: change
 # Unlink GitHub Enterprise Server OAuth
 
 **Devin** · 2026-04-10 · [[Themes/account-access|Account and Access]] · Launch · [Official source](https://docs.devin.ai/release-notes/2026) · from [[Releases/Devin/devin-2026-04-10-2026-04-10-5fcce17c|Devin updates — 2026-04-10]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -84,7 +86,7 @@ type: change
 - [[Changes/Devin/2026-04-10-one-click-mcp-oauth-install|One-Click MCP OAuth Install]] · Account and Access
 - [[Changes/Devin/2026-04-10-amplitude-mcp-server|Amplitude MCP Server]] · Apps and Integrations
 - [[Changes/Devin/2026-04-10-this-release-also-includes-a-range-of-smaller-fixes-and-polish-across-the-webapp|This release also includes a range of smaller fixes and polish across the webapp…]] · Account and Access
-- [[Changes/Devin/2026-04-10-knowledge-search-auto-expand|Knowledge Search Auto-Expand]] · Context Window
+- [[Changes/Devin/2026-04-10-knowledge-search-auto-expand|Knowledge Search Auto-Expand]] · Other changes
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
@@ -97,7 +99,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

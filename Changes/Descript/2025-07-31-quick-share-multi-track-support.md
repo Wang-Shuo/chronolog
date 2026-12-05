@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 92bcccef4a7264a6529c375e1c9398a295b7d088c2be1ed4de4a4e93a297c067
+machine_hash: 547863d61ca46d3b052add0aba89656dfaf00827d7fa47a20c293a7a33b1782c
 product: descript
 product_name: Descript
 record:
@@ -69,6 +69,8 @@ type: change
 # Quick Share & multi-track support
 
 **Descript** · 2025-07-31 · [[Themes/collaboration|Collaboration]] · Launch · [Official source](https://feedback.descript.com/changelog/release-roundupjuly-31st-2025) · from [[Releases/Descript/descript-2025-07-31-688bbf021a0bafe843472e0e-c36eb6f1|Release Roundup—July 31st, 2025]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -102,7 +104,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
+- Earliest classified record in the tracked set (unreviewed): 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

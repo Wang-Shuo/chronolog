@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 98838b2a7e6271008b0c9286df1b64b56964fdf81e33ad2954e73d516d758113
+machine_hash: bbfab1938fc1fa259e125e65dfea919e3c9731b1d715e5300ca88cbc58789a7b
 product: midjourney
 product_name: Midjourney
 record:
@@ -61,6 +61,8 @@ type: change
 # Thank you so much for your help!
 
 **Midjourney** · 2026-02-17 · [[Themes/collaboration|Collaboration]] · Launch · [Official source](https://updates.midjourney.com/v8-rating-party-round-2/) · from [[Releases/Midjourney/midjourney-2026-02-17-https-updates-midjourney-com-v8-rating-party-round-2-7386fd6b|V8 Rating Party! (Round 2)]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,7 +88,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
+- Earliest classified record in the tracked set (unreviewed): 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

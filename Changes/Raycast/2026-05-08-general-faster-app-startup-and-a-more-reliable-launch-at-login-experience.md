@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 8e6dc326d737d666f1ee05a346559994b210c5f05e1a04e8290fa15fb6f707a0
+machine_hash: d76767663ddead56cd7c37d3fe3ce62e265b6dce15a5a0d4b71d9036c55cb716
 product: raycast
 product_name: Raycast
 record:
@@ -69,6 +69,8 @@ type: change
 # General : Faster app startup and a more reliable launch-at-login experience
 
 **Raycast** · 2026-05-08 · [[Themes/account-access|Account and Access]] · [Official source](https://www.raycast.com/changelog/windows/0-56) · from [[Releases/Raycast/raycast-2026-05-08-windows-0-56-c24b4d33|Raycast windows 0.56]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -100,7 +102,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -1,0 +1,8 @@
+{
+  "attempt_finished": true,
+  "numerical_check_passed": false,
+  "finding": "Native two-layer diagnostic loaded; cache hashing failed on scalar metadata. No semantic result. Failure retained.",
+  "original_model_preserved": true,
+  "quality_score_not_computed": true,
+  "candidate_installed": false
+}

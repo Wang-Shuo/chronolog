@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 13f05cbedacd156c68b3013f86a6ed8359e18a56daa30adfc23afd9376a9d785
+machine_hash: 28de1fcf65a19ccc928e759f6fe7c16089c85c5aefae8208c74351431607f0a8
 product: cursor
 product_name: Cursor
 record:
@@ -63,6 +63,8 @@ type: change
 # AI Previews: this is an experimental new code reading feature
 
 **Cursor** · 2024-02-09 · [[Themes/editor-experience|Editor Experience]] · [Official source](https://cursor.com/changelog/0-26) · from [[Releases/Cursor/cursor-2024-02-09-0-26-https-cursor-com-changelog-0-26-9569782c|AI Previews Beta]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -89,7 +91,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

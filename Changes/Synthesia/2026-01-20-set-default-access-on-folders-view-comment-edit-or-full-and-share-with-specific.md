@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 10311876f7517930953f1bd084d509018785fb92bbdaa0675de09c2fc4508818
+machine_hash: 03cc59a1aa209891fd50171490f52e6454b5e7c75cb8c83e9e26ea9639ed3714
 product: synthesia
 product_name: Synthesia
 record:
@@ -62,6 +62,8 @@ type: change
 # Control access with folder sharing
 
 **Synthesia** · 2026-01-20 · [[Themes/collaboration|Collaboration]] · [Official source](https://www.synthesia.io/updates/control-access-with-folder-sharing) · from [[Releases/Synthesia/synthesia-2026-01-20-https-www-synthesia-io-updates-control-access-with-folder-sharin-e592b497|Control access with folder sharing]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -84,7 +86,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
+- Earliest classified record in the tracked set (unreviewed): 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

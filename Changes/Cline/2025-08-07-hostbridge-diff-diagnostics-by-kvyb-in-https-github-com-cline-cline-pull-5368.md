@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 179afc9563b86fde831888ad99d18b9e2ed8675fe879c115482365d443677c77
+machine_hash: 1d674856923a774e2d3bcf2e9a9f87742ddd6839d4150b64e677a770e92eb98f
 product: cline
 product_name: Cline
 record:
@@ -58,6 +58,8 @@ type: change
 # Hostbridge diff diagnostics
 
 **Cline** · 2025-08-07 · [[Themes/editor-experience|Editor Experience]] · [Official source](https://github.com/cline/cline/releases/tag/v3.21.0) · from [[Releases/Cline/cline-2025-08-07-v3-21-0-github-238386590-c54d764a|v3.21.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -83,7 +85,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

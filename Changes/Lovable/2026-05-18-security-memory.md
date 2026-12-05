@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: c1639561a7af1ebb1803d55ecc42f17b3cd68c3a56731969fe1116e0d7ee3c50
+machine_hash: 30e8c7697402dc9197f9049669411a1672c2d3535a843d331b232a4f1d197a92
 product: lovable
 product_name: Lovable
 record:
@@ -83,6 +83,8 @@ type: change
 # Security memory
 
 **Lovable** · 2026-05-18 · [[Themes/memory|Memory and Personalization]] · Launch · [Official source](https://docs.lovable.dev/changelog) · from [[Releases/Lovable/lovable-2026-05-18-2026-05-18-640aaf83|Lovable updates — 2026-05-18]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -101,18 +103,18 @@ type: change
 - [[Changes/Lovable/2026-05-18-speed-tab-the-standalone-speed-tab-has-been-removed-speed-and-lighthouse-checks|Speed tab. The standalone Speed tab has been removed]] · Reliability and Performance
 - [[Changes/Lovable/2026-05-18-wiz-security-scanning|Wiz security scanning]] · Safety and Privacy
 - [[Changes/Lovable/2026-05-18-lovable-ai-models-for-app-features|Lovable AI models for app features]] · Model Support
-- [[Changes/Lovable/2026-05-18-build-and-plan-mode-switch|Build and Plan mode switch]] · Agent Mode
 - [[Changes/Lovable/2026-05-18-draw-on-images|Draw on images]] · Context Window
 - [[Changes/Lovable/2026-05-18-workspace-skills|Workspace skills]] · Accessibility and Localization
 - [[Changes/Lovable/2026-05-18-seo-and-ai-search|SEO and AI search]] · Editor Experience
-- [[Changes/Lovable/2026-05-18-lovable-mobile-app|Lovable mobile app]] · Mobile and Desktop
+- [[Changes/Lovable/2026-05-18-lovable-mobile-app|Lovable mobile app]] · Agent Mode
 - [[Changes/Lovable/2026-05-18-app-connectors-airtable-attention-brevo-google-search-console-granola-mailgun-no|App connectors: Airtable, Attention, Brevo, Google Search Console, Granola, Mailgun…]] · Apps and Integrations
 - [[Changes/Lovable/2026-05-18-admin-and-security-updates|Admin and security updates]] · Safety and Privacy
 - [[Changes/Lovable/2026-05-18-github-button-in-editor-top-navigation-the-github-https-docs-lovable-dev-integra|GitHub button in editor top…]] · Interface Experience
 - [[Changes/Lovable/2026-05-18-improvements-and-bug-fixes|Improvements and bug fixes]] · Image Generation
-- [[Changes/Lovable/2026-05-18-tanstack-start-is-now-the-default-for-new-apps|TanStack Start is now the default for new apps]] · Apps and Integrations
+- [[Changes/Lovable/2026-05-18-tanstack-start-is-now-the-default-for-new-apps|TanStack Start is now the default for new apps]] · Model Support
 - [[Changes/Lovable/2026-05-18-improved-github-integration|Improved GitHub integration]] · Apps and Integrations
 - [[Changes/Lovable/2026-05-18-chat-with-lovable-in-telegram|Chat with Lovable in Telegram]] · Apps and Integrations
+- [[Changes/Lovable/2026-05-18-build-and-plan-mode-switch|Build and Plan mode switch]] · Other changes
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
@@ -125,7 +127,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-20 · ChatGPT · [[Changes/ChatGPT/2023-07-20-we-re-starting-to-roll-out-custom-instructions-giving-you-more-control-over-chat-37833c|Custom instructions are rolling out in beta]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-20 · ChatGPT · [[Changes/ChatGPT/2023-07-20-we-re-starting-to-roll-out-custom-instructions-giving-you-more-control-over-chat-37833c|Custom instructions are rolling out in beta]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

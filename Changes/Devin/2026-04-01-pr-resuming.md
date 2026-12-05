@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 431c32cfc407c5c963ca65e1ff54ce28a6fd6dfcaedf6d5975e242abd3a2626a
+machine_hash: 37b63abf14c1bd5d9cb0380cc51640eeec5a27a3af8f3bbfd2d00628ab700a02
 product: devin
 product_name: Devin
 record:
@@ -62,6 +62,8 @@ type: change
 # PR Resuming
 
 **Devin** · 2026-04-01 · [[Themes/developer-workflow|Developer Workflow]] · Launch · [Official source](https://docs.devin.ai/release-notes/2026) · from [[Releases/Devin/devin-2026-04-01-2026-04-01-d4336c3f|Devin updates — 2026-04-01]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -73,7 +75,7 @@ type: change
 <!-- chronolog:begin region="context" -->
 ## Also in this release
 
-- [[Changes/Devin/2026-04-01-add-or-create-team|Add or Create Team]] · Collaboration
+- [[Changes/Devin/2026-04-01-add-or-create-team|Add or Create Team]] · Apps and Integrations
 - [[Changes/Devin/2026-04-01-devin-review-improvements|Devin Review Improvements]] · Reliability and Performance
 - [[Changes/Devin/2026-04-01-slack-thread-permissions|Slack Thread Permissions]] · Apps and Integrations
 - [[Changes/Devin/2026-04-01-ghes-improvements|GHES Improvements]] · Enterprise and Administration
@@ -95,7 +97,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
+- Earliest classified record in the tracked set (unreviewed): 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

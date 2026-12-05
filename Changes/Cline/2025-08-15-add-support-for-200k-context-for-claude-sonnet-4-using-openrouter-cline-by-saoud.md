@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: change
-machine_hash: 8df8408b5f92c713a5deed8af28c86ac4392fc9c29d0f4dd29b8ce232727e940
+machine_hash: a1ca59633a5bfa4ac4951f0de08e419dbf3ed75d6302dfa986461d37edd8b806
 product: cline
 product_name: Cline
 record:
@@ -72,6 +72,8 @@ type: change
 # Add support for 200k context for claude sonnet 4 using openrouter/cline
 
 **Cline** · 2025-08-15 · [[Themes/model-support|Model Support]] · [Official source](https://github.com/cline/cline/releases/tag/v3.25.0) · from [[Releases/Cline/cline-2025-08-15-v3-25-0-github-240134710-d0776390|v3.25.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -97,7 +99,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

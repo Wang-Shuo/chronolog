@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 864443dfce7782e03bb1d97e3b9c418297d3040d48092861d4c116ed016b56bb
+machine_hash: cba6ff96c961eb5cdebefc61d1f2c23a17830a2519cc9c15fce1f4920bbc37a3
 product: aider
 product_name: Aider
 record:
@@ -60,6 +60,8 @@ type: change
 # Added new `editor-diff`, `editor-whole`, and `editor-diff-fenced` edit formats
 
 **Aider** · 2025-04-14 · [[Themes/editor-experience|Editor Experience]] · [Official source](https://github.com/Aider-AI/aider/releases/tag/v0.82.0) · from [[Releases/Aider/aider-2025-04-14-v0-82-0-github-212339053-266589e6|Aider v0.82.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -85,7 +87,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

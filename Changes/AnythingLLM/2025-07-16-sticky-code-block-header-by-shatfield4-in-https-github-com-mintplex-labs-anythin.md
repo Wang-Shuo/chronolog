@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 7b0cdb78dc61e213f32fd567acbcd14b86274de69f198eedc7fe451d32001fdd
+machine_hash: a91c41a03eb5a17543011a11b70167ab466d2b872353b6053e1d3043bb825126
 product: anythingllm
 product_name: AnythingLLM
 record:
@@ -60,6 +60,8 @@ type: change
 # Sticky code block header
 
 **AnythingLLM** · 2025-07-16 · [[Themes/developer-workflow|Developer Workflow]] · [Official source](https://github.com/Mintplex-Labs/anything-llm/releases/tag/v1.8.4) · from [[Releases/AnythingLLM/anythingllm-2025-07-16-v1-8-4-github-232934165-ae93a018|AnythingLLM 1.8.4]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,7 +88,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
+- Earliest classified record in the tracked set (unreviewed): 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

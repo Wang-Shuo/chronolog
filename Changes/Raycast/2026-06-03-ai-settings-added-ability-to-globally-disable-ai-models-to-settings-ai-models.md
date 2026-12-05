@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: e8ccc0156b2f83a8f78e208599a20bb260b1fced13a673d5ddcacd60ab6e3eec
+machine_hash: 799348eba08f88b1afb8d9d84c8727700a79cdbfdce9c014502ccaa7823cb3d2
 product: raycast
 product_name: Raycast
 record:
@@ -43,7 +43,8 @@ record:
     AI > Models'
   type: change
 related_changes:
-- '[[Changes/Cline/2026-06-03-add-minimax-m3-model-support|Add MiniMax M3 model support]]'
+- '[[Changes/Krea/2026-06-03-ideogram-v4-0-is-now-available-in-krea|Ideogram v4.0
+  is now available in Krea]]'
 - '[[Changes/Ollama/2026-06-03-ollama-create-experimental-now-respects-requires-in-modelfiles-for-mlx-based-mod|ollama
   create --experimental now respects REQUIRES in Modelfiles for MLX-based models]]'
 - '[[Changes/Ollama/2026-06-03-2-model-support-changes-in-v0-30-2|2 Model Support
@@ -59,6 +60,8 @@ type: change
 # AI Settings : Added ability to globally disable AI models to Settings > AI > Models
 
 **Raycast** · 2026-06-03 · [[Themes/model-support|Model Support]] · [Official source](https://www.raycast.com/changelog/macos/0-62) · from [[Releases/Raycast/raycast-2026-06-03-macos-0-62-96f02585|Raycast macos 0.62]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -71,7 +74,7 @@ type: change
 ## Also in this release
 
 - [[Changes/Raycast/2026-06-03-store-added-support-for-filtering-by-installed-extensions-5de3b0|Store : Added support for filtering by “Installed” extensions]] · Apps and Integrations
-- [[Changes/Raycast/2026-06-03-file-search-added-open-in-finder-command-when-entering-a-file-path-in-the-root-s|File Search : Added “Open In Finder” command when entering a file path in the root search]] · Developer Workflow
+- [[Changes/Raycast/2026-06-03-file-search-added-open-in-finder-command-when-entering-a-file-path-in-the-root-s|File Search : Added “Open In Finder” command when entering a file path in the root search]] · Interface Experience
 - [[Changes/Raycast/2026-06-03-contacts-improve-performance-when-loading-large-numbers-of-contacts|Contacts: Improve performance when loading large numbers of contacts]] · Reliability and Performance
 - [[Changes/Raycast/2026-06-03-dictation-the-hotkey-for-accepting-cancelling-dictation-can-now-be-configured-to|Dictation : The hotkey for accepting/cancelling dictation can now be configured…]] · Voice and Audio
 - [[Changes/Raycast/2026-06-03-emoji-picker-search-screenshots-add-zoom-support-to-customize-grid-size|Emoji Picker & Search Screenshots: Add zoom support to customize grid size]] · Interface Experience
@@ -88,7 +91,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

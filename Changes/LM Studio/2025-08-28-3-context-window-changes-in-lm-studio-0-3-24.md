@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 3f534c37e324727ed5f51e28f22077f1bc1fdee29de9e130de3fb14ecd97f01e
+machine_hash: ee64e8d7eddcdeb5fa816e794630b299407328cbac5b2ae8ba8741b591f2cffe
 product: lm-studio
 product_name: LM Studio
 record:
@@ -64,6 +64,8 @@ type: change
 # 3 Context Window changes in LM Studio 0.3.24
 
 **LM Studio** · 2025-08-28 · [[Themes/context-window|Context Window]] · Digest · [Official source](https://lmstudio.ai/changelog/lmstudio/lmstudio-v0.3.24) · from [[Releases/LM Studio/lm-studio-2025-08-28-0-3-24-eebb2358|LM Studio 0.3.24]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -96,7 +98,7 @@ Source: https://lmstudio.ai/changelog/lmstudio/lmstudio-v0.3.24
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

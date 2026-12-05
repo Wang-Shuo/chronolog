@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 04a7571d515730fa50f47bbd4e7cdf578b967319ff2b669b048dc5ca16069832
+machine_hash: 0b3adc7c8c8b43b5733bd5b2b3ef82377ff13aa63a23f0363493bb0c692d22e2
 product: notion
 product_name: Notion
 record:
@@ -65,6 +65,8 @@ type: change
 # A few more improvements
 
 **Notion** · 2024-10-24 · [[Themes/reliability-performance|Reliability and Performance]] · Launch · [Official source](https://www.notion.com/releases/2024-10-24) · from [[Releases/Notion/notion-2024-10-24-https-www-notion-com-releases-2024-10-24-3455a764|Notion 2.46: Forms, Mail, layouts, new automations, and more!]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -95,7 +97,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

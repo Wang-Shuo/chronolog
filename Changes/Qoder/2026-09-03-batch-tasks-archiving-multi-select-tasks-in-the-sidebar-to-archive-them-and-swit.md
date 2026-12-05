@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: f79ab8765c4c5185d5395d6d1101bc91dc4ed00df4da02834eaf2271acd272f5
+machine_hash: 2777ae79f5b8ed2756b38f97c460debf6c56efd36f4654d234ddbd318743faf3
 product: qoder
 product_name: Qoder
 record:
@@ -58,6 +58,8 @@ type: change
 # **Batch tasks archiving**
 
 **Qoder** · 2026-09-03 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://changelog.qoder.com/app#0.1.6) · from [[Releases/Qoder/qoder-2026-09-03-0-1-6-2e6fa241|Qoder 0.1.6]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -85,7 +87,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

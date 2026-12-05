@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 1642df9ecfbda76f1da3859de3033afc4526df0fc625e0ec5e607d811e54d918
+machine_hash: c38c28d1ccb5ac496493d0cb330f913bfe4bd85c433668fd1f4c8982007db80f
 product: cline
 product_name: Cline
 record:
@@ -58,6 +58,8 @@ type: change
 # Pass max_tokens to moonshot provider
 
 **Cline** · 2025-09-18 · [[Themes/context-window|Context Window]] · [Official source](https://github.com/cline/cline/releases/tag/v3.29.2) · from [[Releases/Cline/cline-2025-09-18-v3-29-2-github-248452238-4d5bfb04|v3.29.2]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -82,7 +84,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

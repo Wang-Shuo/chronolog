@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: eba8c8b853a05935f29a1b9e1ecb8e620fd28a6ef317cb9746deaaab0ca79b4c
+machine_hash: 99a713948fdb6a5983f57720000f59fe7b366f9d1ed88d9cef572ba604fbd75e
 product: raycast
 product_name: Raycast
 record:
@@ -59,6 +59,8 @@ type: change
 # 2 Multimodal Input changes in Raycast macos-v1 1.48.0
 
 **Raycast** · 2023-02-22 · [[Themes/multimodal|Multimodal Input]] · Digest · [Official source](https://www.raycast.com/changelog/macos-v1/1-48-0) · from [[Releases/Raycast/raycast-2023-02-22-macos-v1-1-48-0-64319174|Raycast macos-v1 1.48.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -89,7 +91,7 @@ Source: https://www.raycast.com/changelog/macos-v1/1-48-0
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

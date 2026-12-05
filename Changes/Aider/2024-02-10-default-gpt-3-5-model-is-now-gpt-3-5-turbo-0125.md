@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 6d397fc2513b579a501ef59609bab5c1a28d39e7ece3eb9aab527ef30c9e8cc4
+machine_hash: 7b23b4949828bfcbd44c9ae37de0622bc72e2723ad75d7cd52b0d964ecc671f8
 product: aider
 product_name: Aider
 record:
@@ -58,6 +58,8 @@ type: change
 # Default GPT 3.5 model is now `gpt-3.5-turbo-0125`
 
 **Aider** · 2024-02-10 · [[Themes/model-support|Model Support]] · [Official source](https://github.com/Aider-AI/aider/releases/tag/v0.24.0) · from [[Releases/Aider/aider-2024-02-10-v0-24-0-github-141383144-b580d44c|v0.24.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -83,7 +85,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

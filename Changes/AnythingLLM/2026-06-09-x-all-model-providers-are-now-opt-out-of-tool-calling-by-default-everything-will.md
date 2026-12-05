@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 5f4647b14cd89b0195c9832f85150f5b44b0a6b38bf565bcae66fdc15a19b857
+machine_hash: b550bb02ca231945f675d6f2d474a7f4782a11fb938a6feed540da0611918b90
 product: anythingllm
 product_name: AnythingLLM
 record:
@@ -61,9 +61,10 @@ record:
   title: '[x] All model providers are now *opt-out* of tool calling by default'
   type: change
 related_changes:
-- '[[Changes/Krea/2026-06-04-introducing-krea-2-turbo|Introducing Krea 2 Turbo]]'
 - '[[Changes/Raycast/2026-06-04-2-reliability-and-performance-changes-in-raycast-macos-0-63|2
   Reliability and Performance changes in Raycast macos 0.63]]'
+- '[[Changes/Wispr Flow/2026-06-04-an-update-on-wispr-flow-reliability-desktop|An
+  Update on Wispr Flow Reliability (Desktop)]]'
 - '[[Changes/Ollama/2026-06-05-gemma-4-qat-weights-https-ollama-com-library-gemma4-the-gemma-4-family-is-now-op|Gemma
   4 QAT weights((source link)]]'
 source_release: '[[Releases/AnythingLLM/anythingllm-2026-06-09-v1-14-0-github-336352928-dfed7ccf|anythingllm-2026-06-09-v1-14-0-github-336352928-dfed7ccf]]'
@@ -77,6 +78,8 @@ type: change
 # [x] All model providers are now *opt-out* of tool calling by default
 
 **AnythingLLM** · 2026-06-09 · [[Themes/reliability-performance|Reliability and Performance]] · [Official source](https://github.com/Mintplex-Labs/anything-llm/releases/tag/v1.14.0) · from [[Releases/AnythingLLM/anythingllm-2026-06-09-v1-14-0-github-336352928-dfed7ccf|AnythingLLM v1.14.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -109,7 +112,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

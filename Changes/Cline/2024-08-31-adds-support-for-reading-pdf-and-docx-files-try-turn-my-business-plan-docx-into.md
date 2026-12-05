@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: ae73edd4449b446c0d34dd635ea0613b1783eb4d5fe65c0511b5c71f005dd2c5
+machine_hash: 3ec3324cd83927ea2de2c57f98ab45ec7788c00aa3abd88901ea8258615b3ca2
 product: cline
 product_name: Cline
 record:
@@ -44,8 +44,8 @@ record:
   title: Adds support for reading .pdf and .docx files…
   type: change
 related_changes:
-- '[[Changes/Gemini/2024-05-23-enterprise-grade-data-protections-for-workspace-for-education-customers-is-now-a|Enterprise-grade
-  data protections for Workspace for Education customers is now…]]'
+- '[[Changes/Descript/2024-05-07-new-security-tools-for-enterprise-admins|New Security
+  Tools for Enterprise Admins]]'
 - '[[Changes/Dify/2024-08-14-update-enterprise-inquiry-link-to-point-to-chatflow-by-guchenhe-in-https-github|update
   enterprise inquiry link to point to chatflow]]'
 - '[[Changes/Descript/2024-08-27-ai-usage-dashboard-admin-view|AI Usage dashboard
@@ -61,6 +61,8 @@ type: change
 # Adds support for reading .pdf and .docx files…
 
 **Cline** · 2024-08-31 · [[Themes/enterprise-admin|Enterprise and Administration]] · [Official source](https://github.com/cline/cline/releases/tag/v1.5.4) · from [[Releases/Cline/cline-2024-08-31-v1-5-4-github-172880694-4fe15a62|v1.5.4]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -77,13 +79,13 @@ type: change
 ## Nearby in Enterprise and Administration
 
 - Earlier: 2024-08-27 · Descript · [[Changes/Descript/2024-08-27-ai-usage-dashboard-admin-view|AI Usage dashboard admin view]]
-- Later: 2024-09-03 · Devin · [[Changes/Devin/2024-09-03-enterprise-vpc-deployment|Enterprise VPC Deployment]]
+- Later: 2024-09-25 · Descript · [[Changes/Descript/2024-09-25-new-powers-for-enterprise-drive-admins|New powers for Enterprise Drive admins]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
+- Earliest classified record in the tracked set (unreviewed): 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

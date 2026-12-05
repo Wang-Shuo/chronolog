@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: c5348f034cc4f8c407f75c6dd759f3510b18292383cdf9c3fb35230e8e62643a
+machine_hash: 12e2d3debff88483af90ffde9b9250847c1581ef1cf5b468d1fcedb39ee639bb
 product: claude-code
 product_name: Claude Code
 record:
@@ -45,8 +45,8 @@ record:
     fullscreen mode
   type: change
 related_changes:
-- '[[Changes/Kimi Code/2026-07-12-web-add-workspaces-by-typing-an-absolute-path-directly-in-the-workspace-picker-s|web:
-  Add workspaces by typing an absolute path directly in the workspace picker''s…]]'
+- '[[Changes/Google Antigravity/2026-07-13-queued-messages-plain-text-files-support-and-stability-improvements|Queued
+  messages, plain text files support, and stability improvements]]'
 - '[[Changes/Google Antigravity/2026-07-13-added-support-for-attaching-and-rendering-plain-text-txt-files-in-conversations|Added
   support for attaching and rendering plain text (.txt) files in conversations…]]'
 - '[[Changes/OpenClaw/2026-07-13-64-interface-experience-changes-in-v2026-7-1|64 Interface
@@ -63,6 +63,8 @@ type: change
 # Added mouse-click support for multi-select menus and "Other" input rows in fullscreen mode
 
 **Claude Code** · 2026-07-14 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://github.com/anthropics/claude-code/releases/tag/v2.1.208) · from [[Releases/Claude Code/claude-code-2026-07-14-v2-1-208-github-353442054-2756b984|v2.1.208]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -94,7 +96,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: ee2ee4c0cc927409f3a50d44ad193a8239e5b88e2c728f6633879ae7f166ab71
+machine_hash: 3a10def9056437645f991aa08ea1ff296c0ca506a0fcb0492c6ef77bae842127
 product: gemini-cli
 product_name: Gemini CLI
 record:
@@ -42,11 +42,10 @@ record:
   title: 'feat(voice): implement real-time voice mode with cloud and local backends'
   type: change
 related_changes:
-- '[[Changes/Claude Code/2026-04-28-vscode-voice-dictation-now-respects-the-accessibility-voice-speechlanguage-setti|VSCode
-  Voice dictation now respects the accessibility.voice.speechLanguage…]]'
 - '[[Changes/Claude Code/2026-04-28-voice-mode-keybindings-bound-to-caps-lock-now-show-an-error-since-terminals-don|Voice
   mode: keybindings bound to Caps Lock now show an error since terminals don''t…]]'
 - '[[Changes/ElevenLabs/2026-05-04-packages|Packages]]'
+- '[[Changes/ElevenLabs/2026-05-04-android-sdk|Android SDK]]'
 source_release: '[[Releases/Gemini CLI/gemini-cli-2026-05-05-v0-41-0-github-318058458-3befafe6|gemini-cli-2026-05-05-v0-41-0-github-318058458-3befafe6]]'
 source_type: github_releases
 theme: voice
@@ -58,6 +57,8 @@ type: change
 # feat(voice): implement real-time voice mode with cloud and local backends
 
 **Gemini CLI** · 2026-05-05 · [[Themes/voice|Voice and Audio]] · [Official source](https://github.com/google-gemini/gemini-cli/releases/tag/v0.41.0) · from [[Releases/Gemini CLI/gemini-cli-2026-05-05-v0-41-0-github-318058458-3befafe6|Release v0.41.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -80,14 +81,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Voice and Audio
 
-- Earlier: 2026-05-04 · ElevenLabs · [[Changes/ElevenLabs/2026-05-04-packages|Packages]]
+- Earlier: 2026-05-04 · ElevenLabs · [[Changes/ElevenLabs/2026-05-04-android-sdk|Android SDK]]
 - Later: 2026-05-08 · Raycast · [[Changes/Raycast/2026-05-08-dictation-brings-fast-accurate-voice-to-text-to-raycast-on-mac-press-your-hotkey|Dictation brings fast, accurate voice-to-text to Raycast on Mac]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

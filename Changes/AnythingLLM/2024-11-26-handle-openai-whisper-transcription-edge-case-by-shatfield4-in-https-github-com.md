@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: eeadb844213a96aa1ecf419c89bb84090e6821b01e4a01bf919fa2fdff87d62a
+machine_hash: 256854296514a1d82118e273902f3912461d9ecfa611345611e7067bb7257acc
 product: anythingllm
 product_name: AnythingLLM
 record:
@@ -58,6 +58,8 @@ type: change
 # Handle OpenAI whisper transcription edge case
 
 **AnythingLLM** · 2024-11-26 · [[Themes/voice|Voice and Audio]] · [Official source](https://github.com/Mintplex-Labs/anything-llm/releases/tag/v1.3.0) · from [[Releases/AnythingLLM/anythingllm-2024-11-26-v1-3-0-github-187632039-78d2a6b9|AnythingLLM v1.3.0  /  UI overhaul + Community Hub is live]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -89,7 +91,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 43e244577ca505edf290f1d631e9c9e5e6f32add953fce2052dfca51846db389
+machine_hash: cb8e91f9b90d5176fe6f3bd13a2f8faeb14198ce0608ff38961820c693acf1b1
 product: github-copilot-cli
 product_name: GitHub Copilot CLI
 record:
@@ -59,6 +59,8 @@ type: change
 # 2 Reliability and Performance changes in v0.0.411
 
 **GitHub Copilot CLI** · 2026-02-17 · [[Themes/reliability-performance|Reliability and Performance]] · Digest · [Official source](https://github.com/github/copilot-cli/releases/tag/v0.0.411) · from [[Releases/GitHub Copilot CLI/github-copilot-cli-2026-02-17-v0-0-411-github-287418065-4bbb7ff1|0.0.411]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -94,7 +96,7 @@ Source: https://github.com/github/copilot-cli/releases/tag/v0.0.411
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

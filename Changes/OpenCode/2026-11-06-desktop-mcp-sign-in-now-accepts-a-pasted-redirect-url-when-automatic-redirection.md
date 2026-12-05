@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 1f6dd514f4a456d82c543a03cc84aa1efeb47e7f2a93694022dab0f11c1fd9be
+machine_hash: 4b4e852f8f3bf48e65803cfaefc73e4754a63117ee21f4160e3702634b5ba32b
 product: opencode
 product_name: OpenCode
 record:
@@ -53,8 +53,8 @@ record:
   title: Desktop MCP sign-in now accepts a pasted redirect URL when automatic redirection…
   type: change
 related_changes:
-- '[[Changes/Qoder/2026-11-05-ssh-and-wsl-improves-connection-management-and-workspace-creation-including-dire|SSH
-  and WSL: Improves connection management and workspace creation, including…]]'
+- '[[Changes/OpenClaw/2026-11-05-4-account-and-access-changes-in-v2026-11-1|4 Account
+  and Access changes in v2026.11.1]]'
 - '[[Changes/Codex CLI/2026-11-06-5-account-and-access-changes-in-rust-v0-167-0|5
   Account and Access changes in rust-v0.167.0]]'
 - '[[Changes/GitHub Copilot CLI/2026-11-06-23-account-and-access-changes-in-v1-0-106|23
@@ -70,6 +70,8 @@ type: change
 # Desktop MCP sign-in now accepts a pasted redirect URL when automatic redirection…
 
 **OpenCode** · 2026-11-06 · [[Themes/account-access|Account and Access]] · [Official source](https://opencode.ai/changelog/v2.2.6) · from [[Releases/OpenCode/opencode-2026-11-06-v2-2-6-b1ac172e|v2.2.6]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -105,7 +107,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

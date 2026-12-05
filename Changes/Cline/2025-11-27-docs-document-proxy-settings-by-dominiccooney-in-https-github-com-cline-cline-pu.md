@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: e5348215f3d6cfa73008129f11430296bd344741989afa6f4c6d73b885a4c04f
+machine_hash: bb6a67f5fef4f67793bb7e9bcac8522f76157d2326f4bb5cefcde85d2d9b2a1a
 product: cline
 product_name: Cline
 record:
@@ -60,6 +60,8 @@ type: change
 # docs: Document proxy settings
 
 **Cline** · 2025-11-27 · [[Themes/file-data|Files and Data]] · [Official source](https://github.com/cline/cline/releases/tag/v3.38.3) · from [[Releases/Cline/cline-2025-11-27-v3-38-3-github-265611552-4d743450|v3.38.3]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -73,7 +75,6 @@ type: change
 
 - [[Changes/Cline/2025-11-27-feat-hooks-implement-taskcomplete-hook-by-candieduniverse-in-https-github-com-cl|feat(hooks): Implement TaskComplete hook]] · Apps and Integrations
 - [[Changes/Cline/2025-11-27-12-model-support-changes-in-v3-38-3|12 Model Support changes in v3.38.3]] · Model Support
-- [[Changes/Cline/2025-11-27-creates-and-refactor-enterprise-docs-by-juanpflores-in-https-github-com-cline-cl|Creates and Refactor Enterprise Docs]] · Enterprise and Administration
 - [[Changes/Cline/2025-11-27-feat-update-cerebras-models-and-speed-by-sebastiand-cerebras-in-https-github-com|feat: update Cerebras models and speed]] · Reliability and Performance
 - [[Changes/Cline/2025-11-27-2-editor-experience-changes-in-v3-38-3|2 Editor Experience changes in v3.38.3]] · Editor Experience
 - [[Changes/Cline/2025-11-27-maint-npm-audit-fix-for-glob-package-vulnerability-by-canvrno-in-https-github-co|maint: npm audit fix for glob package vulnerability]] · Safety and Privacy
@@ -91,7 +92,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-in-document-export-there-s-a-field-where-the-user-can-add-the-number-of-seconds|Timecode offset]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-in-document-export-there-s-a-field-where-the-user-can-add-the-number-of-seconds|Timecode offset]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

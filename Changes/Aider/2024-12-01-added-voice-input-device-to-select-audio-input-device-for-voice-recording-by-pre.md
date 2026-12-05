@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 42bdfd3b9ec99ca24e88d69a6f8f56f981595350b36d0f431622058b057322cc
+machine_hash: c6ab3b0cf330a693be58d8adf239ff3a67471d2ce1befa59fbae7b57d33de5a1
 product: aider
 product_name: Aider
 record:
@@ -61,6 +61,8 @@ type: change
 # Added `--voice-input-device` to select audio input device for voice recording, by @preynal
 
 **Aider** · 2024-12-01 · [[Themes/voice|Voice and Audio]] · [Official source](https://github.com/Aider-AI/aider/releases/tag/v0.66.0) · from [[Releases/Aider/aider-2024-12-01-v0-66-0-github-188357801-0e641110|Aider v0.66.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -88,7 +90,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

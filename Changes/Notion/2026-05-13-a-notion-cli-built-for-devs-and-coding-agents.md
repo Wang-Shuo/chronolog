@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 76a3ef2ebb62d4a243e85b12ff46eaeb8e8135a0662ae8da5b22c271fd9a0c66
+machine_hash: 3205216dbd1639af15811e0735dbda59820fa63a00e70eced49ff2f413fcb552
 product: notion
 product_name: Notion
 record:
@@ -67,6 +67,8 @@ type: change
 # A Notion CLI, built for devs and coding agents
 
 **Notion** · 2026-05-13 · [[Themes/agent-mode|Agent Mode]] · Launch · [Official source](https://www.notion.com/releases/2026-05-13) · from [[Releases/Notion/notion-2026-05-13-https-www-notion-com-releases-2026-05-13-4c4a40f5|3.5: Notion Developer Platform]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -100,7 +102,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

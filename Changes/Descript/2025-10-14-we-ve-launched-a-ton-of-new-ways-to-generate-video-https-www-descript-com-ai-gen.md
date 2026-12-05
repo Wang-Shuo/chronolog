@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 0db4b98d9efda979ce09b9762be5c120dd47956cee87cd3fe2fc9510fd54b129
+machine_hash: 3bacdf921eb7fdbf0999458e4edad60a85f6e703056adf154555a51304f70c97
 product: descript
 product_name: Descript
 record:
@@ -49,6 +49,12 @@ record:
   theme: video-generation
   theme_matches: []
   theme_resolution: manual-semantic-rule-v2
+  theme_review:
+    rationale: The archived excerpt supports this product/theme scope.
+    reviewed_on: '2026-11-10'
+    reviewer: Codex · archived-evidence semantic review
+    source_sha256: 65c3940c09f61a8377efc9aa8d3d908500c54f8c4cb2aaf874317b9ce999df3f
+    theme: video-generation
   title: We’ve launched a ton of new ways to [generate…
   type: change
 related_changes:
@@ -68,6 +74,8 @@ type: change
 # We’ve launched a ton of new ways to [generate…
 
 **Descript** · 2025-10-14 · [[Themes/video-generation|Video Generation]] · [Official source](https://feedback.descript.com/changelog/descript-season-11-generative-video-workflows-in-descript) · from [[Releases/Descript/descript-2025-10-14-68ee6f9dba654d8837fc6993-94d95427|Descript Season 11: Generative video workflows in Descript]]
+
+Theme classification reviewed: 2026-11-10 · Codex · archived-evidence semantic review. This is not a capability launch-date review.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -94,7 +102,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-10-21 · Descript · [[Changes/Descript/2020-10-21-descript-now-supports-additional-video-editing-features-to-help-you-create-profe|Descript now supports additional video editing features to help you create…]]
+- Earliest classified record in the tracked set (unreviewed): 2020-10-21 · Descript · [[Changes/Descript/2020-10-21-descript-now-supports-additional-video-editing-features-to-help-you-create-profe|Descript now supports additional video editing features to help you create…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

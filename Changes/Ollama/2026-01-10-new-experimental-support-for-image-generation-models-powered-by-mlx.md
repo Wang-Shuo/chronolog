@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 716815faf308075c4aa4a147ba4635ae072ae53115efb4849c779226bac82751
+machine_hash: 70f7cd26bf185b5031eec0825542387ec5b90add917df6417afe8c4b6e52e8b3
 product: ollama
 product_name: Ollama
 record:
@@ -69,6 +69,8 @@ type: change
 # New experimental support for image generation models, powered by MLX
 
 **Ollama** · 2026-01-10 · [[Themes/image-generation|Image Generation]] · [Official source](https://github.com/ollama/ollama/releases/tag/v0.14.0) · from [[Releases/Ollama/ollama-2026-01-10-v0-14-0-github-275351986-b7215a01|v0.14.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -96,7 +98,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-06-26 · Descript · [[Changes/Descript/2023-06-26-text-to-image-generation|Text-to-image generation]]
+- Earliest classified record in the tracked set (unreviewed): 2023-06-26 · Descript · [[Changes/Descript/2023-06-26-text-to-image-generation|Text-to-image generation]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

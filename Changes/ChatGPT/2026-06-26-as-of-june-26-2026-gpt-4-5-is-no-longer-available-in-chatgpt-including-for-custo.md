@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: policy
-machine_hash: adf0962a55841e604c44156cd27bd724c5d9688fd53f2a74e33c597f59ffd300
+machine_hash: d0bd2ae833d772ae048eb82142f3d1215c8accc994fc8e759afdc4eeb6f1e5bf
 product: chatgpt
 product_name: ChatGPT
 record:
@@ -66,6 +66,8 @@ type: change
 # Retiring GPT-4.5
 
 **ChatGPT** · 2026-06-26 · [[Themes/model-support|Model Support]] · Policy · [Official source](https://help.openai.com/en/articles/6825453-chatgpt-release-notes#retiring-gpt-45) · from [[Releases/ChatGPT/chatgpt-2026-06-26-retiring-gpt-4-5-41879baf|Retiring GPT-4.5]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -88,7 +90,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

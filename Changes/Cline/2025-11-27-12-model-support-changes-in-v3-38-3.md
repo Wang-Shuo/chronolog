@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 0dee921720a2628715bf7537a5743689d2c6ebcf7c8265c09a5bd7d860c16c72
+machine_hash: 047b31c369785652e33cc87fe3ff2c735ab509185674dcbae9a26789bf315440
 product: cline
 product_name: Cline
 record:
@@ -86,6 +86,8 @@ type: change
 # 12 Model Support changes in v3.38.3
 
 **Cline** · 2025-11-27 · [[Themes/model-support|Model Support]] · Digest · [Official source](https://github.com/cline/cline/releases/tag/v3.38.3) · from [[Releases/Cline/cline-2025-11-27-v3-38-3-github-265611552-4d743450|v3.38.3]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -122,7 +124,6 @@ Source: https://github.com/cline/cline/releases/tag/v3.38.3
 ## Also in this release
 
 - [[Changes/Cline/2025-11-27-feat-hooks-implement-taskcomplete-hook-by-candieduniverse-in-https-github-com-cl|feat(hooks): Implement TaskComplete hook]] · Apps and Integrations
-- [[Changes/Cline/2025-11-27-creates-and-refactor-enterprise-docs-by-juanpflores-in-https-github-com-cline-cl|Creates and Refactor Enterprise Docs]] · Enterprise and Administration
 - [[Changes/Cline/2025-11-27-feat-update-cerebras-models-and-speed-by-sebastiand-cerebras-in-https-github-com|feat: update Cerebras models and speed]] · Reliability and Performance
 - [[Changes/Cline/2025-11-27-docs-document-proxy-settings-by-dominiccooney-in-https-github-com-cline-cline-pu|docs: Document proxy settings]] · Files and Data
 - [[Changes/Cline/2025-11-27-2-editor-experience-changes-in-v3-38-3|2 Editor Experience changes in v3.38.3]] · Editor Experience
@@ -141,7 +142,7 @@ Source: https://github.com/cline/cline/releases/tag/v3.38.3
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

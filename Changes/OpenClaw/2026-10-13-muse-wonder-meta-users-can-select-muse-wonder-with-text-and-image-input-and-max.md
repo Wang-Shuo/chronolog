@@ -1,24 +1,23 @@
 ---
 card_id: openclaw-2026-10-13-75bafa
 date: '2026-10-13'
-description: 'OpenClaw · 2026-10-13 · Multimodal Input: Muse Wonder. Meta users can
-  select Muse Wonder with text and image input and max thinking. Spark 1.3 Standard
-  also…'
+description: 'OpenClaw · 2026-10-13 · Model Support: Muse Wonder. Meta users can select
+  Muse Wonder with text and image input and max thinking. Spark 1.3 Standard also…'
 diffusion:
-  first_in_tracked: '[[Changes/Descript/2018-11-16-descript-now-supports-video|Video
-    Playback]]'
+  first_in_tracked: '[[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We
+    made more improvements to the ChatGPT model!]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 2888
+  lag_days: 1373
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
-  theme: multimodal
+  theme: model-support
   tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 52eb7684762f8c934d8a14503cff70cfea7f46240ceb4fb1dfac396673f48c33
+machine_hash: b35a72976f9d42c2f4818ddc620ac1f3a77f151956dbe497d9bbc2ed41bdf431
 product: openclaw
 product_name: OpenClaw
 record:
@@ -44,19 +43,27 @@ record:
   slug: muse-wonder-meta-users-can-select-muse-wonder-with-text-and-image-input-and-max
   source_release: openclaw-2026-10-13-v2026-10-3-54cedb60
   source_type: openclaw_changelog
-  theme: multimodal
+  theme: model-support
+  theme_resolution: evidence-bound-semantic-review-v1
+  theme_review:
+    rationale: Adds selection of the named Muse Wonder model; its text/image inputs
+      and thinking levels describe the model being added.
+    reviewed_on: '2026-11-11'
+    reviewer: Codex · archived-evidence semantic review
+    source_sha256: 42aac3189cc020aa6fa521d21e039f5a6fc73cd6304a53525a25b26ffbfe93dd
+    theme: model-support
   title: Muse Wonder. Meta users can select Muse Wonder with text and image input
     and max thinking
   type: change
 related_changes:
-- '[[Changes/HeyGen/2026-10-13-smaller-improvements|Smaller improvements]]'
-- '[[Changes/HeyGen/2026-10-13-create-templates-through-the-api|Create templates through
-  the API]]'
-- '[[Changes/HeyGen/2026-10-13-here-s-what-s-new-in-heygen-this-month-admins-can-now-set-usage-limits-for-each|Here''s
-  what''s new in HeyGen this month]]'
+- '[[Changes/LM Studio/2026-10-13-coexistence-with-bionic-run-both-apps-together-bionic-uses-lm-studio-for-local-m|Coexistence
+  with Bionic]]'
+- '[[Changes/Lovable/2026-10-13-gemini-4-argon-for-your-app-s-ai-features|Gemini 4
+  Argon for your app''s AI features]]'
+- '[[Changes/Notion/2026-10-13-new-week-new-models|New week, new models]]'
 source_release: '[[Releases/OpenClaw/openclaw-2026-10-13-v2026-10-3-54cedb60|openclaw-2026-10-13-v2026-10-3-54cedb60]]'
 source_type: openclaw_changelog
-theme: multimodal
+theme: model-support
 title: Muse Wonder. Meta users can select Muse Wonder with text and image input and
   max thinking
 type: change
@@ -65,7 +72,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # Muse Wonder. Meta users can select Muse Wonder with text and image input and max thinking
 
-**OpenClaw** · 2026-10-13 · [[Themes/multimodal|Multimodal Input]] · [Official source](https://docs.openclaw.ai/releases/2026.10.3) · from [[Releases/OpenClaw/openclaw-2026-10-13-v2026-10-3-54cedb60|v2026.10.3]]
+**OpenClaw** · 2026-10-13 · [[Themes/model-support|Model Support]] · [Official source](https://docs.openclaw.ai/releases/2026.10.3) · from [[Releases/OpenClaw/openclaw-2026-10-13-v2026-10-3-54cedb60|v2026.10.3]]
+
+Theme classification reviewed: 2026-11-11 · Codex · archived-evidence semantic review. This is not a capability launch-date review.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -90,16 +99,16 @@ type: change
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Multimodal Input
+## Nearby in Model Support
 
-- Earlier: 2026-10-13 · HeyGen · [[Changes/HeyGen/2026-10-13-here-s-what-s-new-in-heygen-this-month-admins-can-now-set-usage-limits-for-each|Here's what's new in HeyGen this month]]
-- Later: 2026-10-19 · ElevenLabs · [[Changes/ElevenLabs/2026-10-19-video-to-music|Video to Music]]
+- Earlier: 2026-10-13 · Notion · [[Changes/Notion/2026-10-13-new-week-new-models|New week, new models]]
+- Later: 2026-10-14 · Claude Code · [[Changes/Claude Code/2026-10-14-2-model-support-changes-in-v2-1-299|2 Model Support changes in v2.1.299]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

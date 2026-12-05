@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: f8926ba5c0df6c2957e4b0f8aba15467a8dd56e8eafad256f88195799f2bfe9d
+machine_hash: 481696c32b7a4653db8085cb0603328e59c1e63cc82f5dddeb83b216924ad10f
 product: gemini-cli
 product_name: Gemini CLI
 record:
@@ -62,6 +62,8 @@ type: change
 # feat: Update permissions command to support modifying trust for other…
 
 **Gemini CLI** · 2025-11-20 · [[Themes/developer-workflow|Developer Workflow]] · [Official source](https://github.com/google-gemini/gemini-cli/releases/tag/v0.17.0) · from [[Releases/Gemini CLI/gemini-cli-2025-11-20-v0-17-0-github-264144730-908dc66b|Release v0.17.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -90,7 +92,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
+- Earliest classified record in the tracked set (unreviewed): 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -1,23 +1,23 @@
 ---
 card_id: raycast-2026-09-08-fe217f
 date: '2026-09-08'
-description: 'Raycast · 2026-09-08 · Collaboration: Root Search : Apps sharing a name
-  are now disambiguated in search and app pickers'
+description: 'Raycast · 2026-09-08 · Interface Experience: Root Search : Apps sharing
+  a name are now disambiguated in search and app pickers'
 diffusion:
-  first_in_tracked: '[[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create
-    a team here: (source link)]]'
+  first_in_tracked: '[[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed
+    Sidebar]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 2797
+  lag_days: 2704
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
-  theme: collaboration
+  theme: interface-experience
   tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: e78c55002399d2a54d58282e550b2fe3b9a3a282391f4390a55e2b95ffac5821
+machine_hash: 13e163551579787bbd4830606d6e5cf7834ce3a2205b67f004498baeaa01b7a5
 product: raycast
 product_name: Raycast
 record:
@@ -38,20 +38,21 @@ record:
   slug: root-search-apps-sharing-a-name-are-now-disambiguated-in-search-and-app-pickers
   source_release: raycast-2026-09-08-macos-2-2-d2755462
   source_type: raycast_changelog
-  theme: collaboration
+  theme: interface-experience
+  theme_resolution: semantic-boundary-review-v1
   title: 'Root Search : Apps sharing a name are now disambiguated in search and app
     pickers'
   type: change
 related_changes:
-- '[[Changes/ChatGPT/2026-09-08-share-a-prompt-share-the-prompt-for-a-generated-image-so-others-can-create-their|Share
-  a prompt]]'
-- '[[Changes/OpenClaw/2026-09-08-4-collaboration-changes-in-v2026-9-3|4 Collaboration
-  changes in v2026.9.3]]'
+- '[[Changes/ChatGPT/2026-09-08-edit-and-comment-on-mobile-open-a-generated-image-full-screen-to-edit-it-or-add|Edit
+  and comment]]'
+- '[[Changes/OpenClaw/2026-09-08-11-interface-experience-changes-in-v2026-9-3|11 Interface
+  Experience changes in v2026.9.3]]'
 - '[[Changes/Raycast/2026-09-08-root-search-apps-can-now-be-found-by-their-executable-name-or-execution-alias-e|Root
   Search : Apps can now be found by their executable name or execution alias…]]'
 source_release: '[[Releases/Raycast/raycast-2026-09-08-macos-2-2-d2755462|raycast-2026-09-08-macos-2-2-d2755462]]'
 source_type: raycast_changelog
-theme: collaboration
+theme: interface-experience
 title: 'Root Search : Apps sharing a name are now disambiguated in search and app
   pickers'
 type: change
@@ -60,7 +61,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # Root Search : Apps sharing a name are now disambiguated in search and app pickers
 
-**Raycast** · 2026-09-08 · [[Themes/collaboration|Collaboration]] · [Official source](https://www.raycast.com/changelog/macos/2-2) · from [[Releases/Raycast/raycast-2026-09-08-macos-2-2-d2755462|Raycast macos 2.2]]
+**Raycast** · 2026-09-08 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://www.raycast.com/changelog/macos/2-2) · from [[Releases/Raycast/raycast-2026-09-08-macos-2-2-d2755462|Raycast macos 2.2]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -80,16 +83,16 @@ type: change
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Collaboration
+## Nearby in Interface Experience
 
 - Earlier: 2026-09-08 · Raycast · [[Changes/Raycast/2026-09-08-root-search-apps-can-now-be-found-by-their-executable-name-or-execution-alias-e|Root Search : Apps can now be found by their executable name or execution alias…]]
-- Later: 2026-09-09 · ChatGPT · [[Changes/ChatGPT/2026-09-09-4-collaboration-changes-in-share-files-and-folders|4 Collaboration changes in Share files and folders…]]
+- Later: 2026-09-08 · Windsurf · [[Changes/Windsurf/2026-09-08-devin-desktop|Devin Desktop]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

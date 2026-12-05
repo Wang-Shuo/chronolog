@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: a24f71f4bd0f830cc32c9c5d4de06aef6769e1c909027739070e755eeaef0e24
+machine_hash: 7ef1fa651c06cd6ab877ac3ef71c8d3ffc883af5d5bb18ec6ded8723952d0140
 product: claude-code
 product_name: Claude Code
 record:
@@ -42,8 +42,8 @@ record:
   title: Claude in Chrome
   type: change
 related_changes:
-- '[[Changes/HeyGen/2026-08-20-your-avatar-doesn-t-have-to-be-stuck-with-the-day-you-recorded-it-edit-look-lets|Your
-  avatar doesn''t have to be stuck with the day you recorded it]]'
+- '[[Changes/Google Antigravity/2026-08-20-hovering-over-a-file-s-comment-count-pill-now-previews-all-comments-on-that-file|Hovering
+  over a file''s comment count pill now previews all comments on that file…]]'
 - '[[Changes/Kimi Code/2026-08-20-edit-and-write-now-require-reading-an-existing-file-before-modifying-it|Edit
   and Write now require reading an existing file before modifying it]]'
 - '[[Changes/Runway/2026-08-20-agents-can-now-list-workflows-in-your-workspace-open-one-in-the-web-app-editor-t|Workflow
@@ -59,6 +59,8 @@ type: change
 # Claude in Chrome
 
 **Claude Code** · 2026-08-21 · [[Themes/editor-experience|Editor Experience]] · [Official source](https://github.com/anthropics/claude-code/releases/tag/v2.1.239) · from [[Releases/Claude Code/claude-code-2026-08-21-v2-1-239-github-374556322-5f6b8918|v2.1.239]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -94,7 +96,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

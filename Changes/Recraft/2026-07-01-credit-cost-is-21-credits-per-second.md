@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: pricing
-machine_hash: f4a780f9f0e1797e62e75a53f697cd52d8d63c09777d8b6e2928cb892a4dbf9c
+machine_hash: 08dc63ea96c4f2991294c93a116d656aba034c8c49f64d9f3b73ad0cbe4df119
 product: recraft
 product_name: Recraft
 record:
@@ -43,12 +43,12 @@ record:
   title: Credit cost is 21 credits per second
   type: change
 related_changes:
+- '[[Changes/GitHub Copilot CLI/2026-06-30-configure-subagent-concurrency-and-depth-limits-in-settings-usage-based-billing|Configure
+  subagent concurrency and depth limits in /settings (usage-based billing users)]]'
 - '[[Changes/GitHub Copilot CLI/2026-06-30-require-session-limits-to-be-at-least-30-ai-credits|Require
   session limits to be at least 30 AI credits]]'
 - '[[Changes/OpenClaw/2026-06-30-when-a-codex-subscription-reaches-its-usage-limit-openclaw-now-moves-to-configur|When
   a Codex subscription reaches its usage limit, OpenClaw now moves to configured…]]'
-- '[[Changes/OpenCode/2026-06-30-sdk-add-a-live-event-subscription-stream|SDK Add
-  a live event subscription stream]]'
 source_release: '[[Releases/Recraft/recraft-2026-07-01-6a6cfaf1ff7be2932127643a-4a5c1eff|recraft-2026-07-01-6a6cfaf1ff7be2932127643a-4a5c1eff]]'
 source_type: canny_changelog
 theme: pricing-model
@@ -60,6 +60,8 @@ type: change
 # Credit cost is 21 credits per second
 
 **Recraft** · 2026-07-01 · [[Themes/pricing-model|Pricing Model]] · Pricing · [Official source](https://feedback.recraft.ai/changelog/new-video-generation-model-gemini-omni-flash) · from [[Releases/Recraft/recraft-2026-07-01-6a6cfaf1ff7be2932127643a-4a5c1eff|New video generation model: Gemini Omni Flash]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -77,14 +79,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Pricing Model
 
-- Earlier: 2026-06-30 · OpenCode · [[Changes/OpenCode/2026-06-30-sdk-add-a-live-event-subscription-stream|SDK Add a live event subscription stream]]
+- Earlier: 2026-06-30 · OpenClaw · [[Changes/OpenClaw/2026-06-30-when-a-codex-subscription-reaches-its-usage-limit-openclaw-now-moves-to-configur|When a Codex subscription reaches its usage limit, OpenClaw now moves to configured…]]
 - Later: 2026-07-01 · Recraft · [[Changes/Recraft/2026-07-01-cost-7-credits-per-generation|Cost: 7 credits per generation]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

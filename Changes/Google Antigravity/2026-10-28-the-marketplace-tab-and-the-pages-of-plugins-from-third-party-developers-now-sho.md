@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 1d111e23b1f97ee0c8e943118fc0b621016ee80b75a658ab85aaa5bb8c6029b4
+machine_hash: bf96293598801bbad658b261eee1c5a5bbc1671eecdb2e5a69434ff21c29c68d
 product: google-antigravity
 product_name: Google Antigravity
 record:
@@ -83,6 +83,8 @@ type: change
 # The Marketplace tab and the pages of plugins from third party developers now show…
 
 **Google Antigravity** · 2026-10-28 · [[Themes/safety-privacy|Safety and Privacy]] · [Official source](https://antigravity.google/releases?tab=hub&version=2.28.1) · from [[Releases/Google Antigravity/google-antigravity-2026-10-28-rel-hub-2-28-1-7097502c|HUB v2.28.1 — Conversation navigator and third party tools notice]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -109,7 +111,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 72fa6eb517016a86b40f183d62583c3e5345b111389d4c40f0c03fec59682ace
+machine_hash: 9f2afa9dbdbe388b6ed40b1b74a6dce4cc274b3d2bfe4d319b5b8d562cd6fad3
 product: ollama
 product_name: Ollama
 record:
@@ -60,6 +60,8 @@ type: change
 # **MLX runner adds logprobs support** for compatible models
 
 **Ollama** · 2026-04-22 · [[Themes/model-support|Model Support]] · [Official source](https://github.com/ollama/ollama/releases/tag/v0.21.1) · from [[Releases/Ollama/ollama-2026-04-22-v0-21-1-github-311489814-9e26ae27|v0.21.1]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -89,7 +91,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

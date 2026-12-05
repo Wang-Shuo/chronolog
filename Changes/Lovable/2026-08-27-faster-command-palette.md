@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 8cbd1996df602c997b12437b3b3ba524d2581c57df7fdf3a7bbe275d03f74fac
+machine_hash: 749867e11ac41c53b265859a9ce29267a512006b3c17411822317f7c08da534e
 product: lovable
 product_name: Lovable
 record:
@@ -62,6 +62,8 @@ type: change
 # Faster command palette
 
 **Lovable** · 2026-08-27 · [[Themes/reliability-performance|Reliability and Performance]] · [Official source](https://docs.lovable.dev/changelog) · from [[Releases/Lovable/lovable-2026-08-27-2026-08-27-825db483|Lovable updates — 2026-08-27]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,7 +88,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: fba71a6386cde0f08803fd881fa2074b5eb6c765c56552d6a3fa22baf203f4f6
+machine_hash: af9c48be075ce83b43096a304da06b3356b14a25e1444dc522127fd5440e7d99
 product: raycast
 product_name: Raycast
 record:
@@ -43,12 +43,12 @@ record:
     improve…'
   type: change
 related_changes:
+- '[[Changes/Raycast/2020-11-19-improved-searching-for-localized-application-and-preference-names|Improved
+  searching for localized application and preference names]]'
 - '[[Changes/Raycast/2022-02-09-window-management-moving-and-resizing-windows-now-works-correctly-when-enhanced|Window
   Management: Moving and resizing windows now works correctly…]]'
 - '[[Changes/Raycast/2022-10-26-ventura-settings-improved-compatibility-with-settings-in-ventura-including-suppo|Ventura
   Settings: Improved compatibility with settings in Ventura, including support…]]'
-- '[[Changes/Raycast/2022-11-09-root-search-application-names-should-be-correctly-localized-even-if-spotlight-in|Root
-  Search: Application names should be correctly localized even if Spotlight…]]'
 source_release: '[[Releases/Raycast/raycast-2023-05-24-macos-v1-1-52-0-82b204b7|raycast-2023-05-24-macos-v1-1-52-0-82b204b7]]'
 source_type: raycast_changelog
 theme: accessibility-localization
@@ -60,6 +60,8 @@ type: change
 # Theme Studio: The color indicators in the inspector now have borders to improve…
 
 **Raycast** · 2023-05-24 · [[Themes/accessibility-localization|Accessibility and Localization]] · [Official source](https://www.raycast.com/changelog/macos-v1/1-52-0) · from [[Releases/Raycast/raycast-2023-05-24-macos-v1-1-52-0-82b204b7|Raycast macos-v1 1.52.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -81,14 +83,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Accessibility and Localization
 
-- Earlier: 2022-11-09 · Raycast · [[Changes/Raycast/2022-11-09-root-search-application-names-should-be-correctly-localized-even-if-spotlight-in|Root Search: Application names should be correctly localized even if Spotlight…]]
+- Earlier: 2022-10-26 · Raycast · [[Changes/Raycast/2022-10-26-ventura-settings-improved-compatibility-with-settings-in-ventura-including-suppo|Ventura Settings: Improved compatibility with settings in Ventura, including support…]]
 - Later: 2023-08-17 · Superwhisper · [[Changes/Superwhisper/2023-08-17-new-accessibility-installation-dialog-and-confirmation-flow|New accessibility installation dialog and confirmation flow]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-11-19 · Raycast · [[Changes/Raycast/2020-11-19-improved-searching-for-localized-application-and-preference-names|Improved searching for localized application and preference names]]
+- Earliest classified record in the tracked set (unreviewed): 2020-11-19 · Raycast · [[Changes/Raycast/2020-11-19-improved-searching-for-localized-application-and-preference-names|Improved searching for localized application and preference names]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

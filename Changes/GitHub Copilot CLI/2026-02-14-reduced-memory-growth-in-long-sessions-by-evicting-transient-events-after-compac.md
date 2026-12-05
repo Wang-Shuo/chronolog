@@ -1,23 +1,23 @@
 ---
 card_id: github-copilot-cli-2026-02-14-755a25
 date: '2026-02-14'
-description: 'GitHub Copilot CLI · 2026-02-14 · Memory and Personalization: Reduced
+description: 'GitHub Copilot CLI · 2026-02-14 · Reliability and Performance: Reduced
   memory growth in long sessions by evicting transient events after compaction'
 diffusion:
-  first_in_tracked: '[[Changes/ChatGPT/2023-07-20-we-re-starting-to-roll-out-custom-instructions-giving-you-more-control-over-chat-37833c|Custom
-    instructions are rolling out in beta]]'
+  first_in_tracked: '[[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening
+    Projects is now much faster]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 940
+  lag_days: 2644
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
-  theme: memory
+  theme: reliability-performance
   tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: df173ffccba66b3a4d64f7cb035e0ada4a777f551aa451ee20325ffac04fdd1e
+machine_hash: 8b2fb2d5f9bcdbf58e379754d5b40d07f4298ee4555ffaea82296c38a1611ee2
 product: github-copilot-cli
 product_name: GitHub Copilot CLI
 record:
@@ -38,20 +38,21 @@ record:
   slug: reduced-memory-growth-in-long-sessions-by-evicting-transient-events-after-compac
   source_release: github-copilot-cli-2026-02-14-v0-0-410-github-286297809-871b7096
   source_type: github_releases
-  theme: memory
+  theme: reliability-performance
+  theme_resolution: semantic-boundary-review-v1
   title: Reduced memory growth in long sessions by evicting transient events after
     compaction
   type: change
 related_changes:
-- '[[Changes/Codex CLI/2026-02-12-11-memory-and-personalization-changes-in-rust-v0-100-0|11
-  Memory and Personalization changes in rust-v0.100.0]]'
-- '[[Changes/Codex CLI/2026-02-12-6-memory-and-personalization-changes-in-rust-v0-101-0|6
-  Memory and Personalization changes in rust-v0.101.0]]'
-- '[[Changes/Open WebUI/2026-02-12-2-memory-and-personalization-changes-in-v0-8-0|2
-  Memory and Personalization changes in v0.8.0]]'
+- '[[Changes/ChatGPT/2026-02-13-performance-improvements-we-ve-made-multiple-performance-enhancements-to-improve|Performance
+  improvements]]'
+- '[[Changes/Devin/2026-02-13-various-bug-fixes-and-performance-improvements-across-the-platform|Various
+  bug fixes and performance improvements across the platform]]'
+- '[[Changes/Superwhisper/2026-02-13-whisper-model-stability-improvements|Whisper
+  model stability improvements]]'
 source_release: '[[Releases/GitHub Copilot CLI/github-copilot-cli-2026-02-14-v0-0-410-github-286297809-871b7096|github-copilot-cli-2026-02-14-v0-0-410-github-286297809-871b7096]]'
 source_type: github_releases
-theme: memory
+theme: reliability-performance
 title: Reduced memory growth in long sessions by evicting transient events after compaction
 type: change
 ---
@@ -59,7 +60,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # Reduced memory growth in long sessions by evicting transient events after compaction
 
-**GitHub Copilot CLI** · 2026-02-14 · [[Themes/memory|Memory and Personalization]] · [Official source](https://github.com/github/copilot-cli/releases/tag/v0.0.410) · from [[Releases/GitHub Copilot CLI/github-copilot-cli-2026-02-14-v0-0-410-github-286297809-871b7096|0.0.410]]
+**GitHub Copilot CLI** · 2026-02-14 · [[Themes/reliability-performance|Reliability and Performance]] · [Official source](https://github.com/github/copilot-cli/releases/tag/v0.0.410) · from [[Releases/GitHub Copilot CLI/github-copilot-cli-2026-02-14-v0-0-410-github-286297809-871b7096|0.0.410]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -80,16 +83,16 @@ type: change
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Memory and Personalization
+## Nearby in Reliability and Performance
 
-- Earlier: 2026-02-12 · Open WebUI · [[Changes/Open WebUI/2026-02-12-2-memory-and-personalization-changes-in-v0-8-0|2 Memory and Personalization changes in v0.8.0]]
-- Later: 2026-02-17 · Codex CLI · [[Changes/Codex CLI/2026-02-17-4-memory-and-personalization-changes-in-rust-v0-102-0|4 Memory and Personalization changes in rust-v0.102.0]]
+- Earlier: 2026-02-13 · Superwhisper · [[Changes/Superwhisper/2026-02-13-whisper-model-stability-improvements|Whisper model stability improvements]]
+- Later: 2026-02-14 · Open WebUI · [[Changes/Open WebUI/2026-02-14-2-reliability-and-performance-changes-in-v0-8-1|2 Reliability and Performance changes in v0.8.1]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-20 · ChatGPT · [[Changes/ChatGPT/2023-07-20-we-re-starting-to-roll-out-custom-instructions-giving-you-more-control-over-chat-37833c|Custom instructions are rolling out in beta]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

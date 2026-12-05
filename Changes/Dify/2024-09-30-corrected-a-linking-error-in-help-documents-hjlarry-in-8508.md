@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 9369d139c3870441334a4f300d61a78700cc8f3bc78caf5299b46a24eeee63ad
+machine_hash: 8962c175d5d34f61d4bcbe65cf7fc4e91b3617fe17a8e44279abecf69f233597
 product: dify
 product_name: Dify
 record:
@@ -41,8 +41,7 @@ record:
   title: 'Corrected a linking error in help documents (@hjlarry in #8508)'
   type: change
 related_changes:
-- "[[Changes/Open WebUI/2024-09-24-enhanced-pdf-citations-pdf-citations-now-open-at-the-associated-page-streamlinin|\U0001F4C4
-  Enhanced PDF Citations]]"
+- '[[Changes/Descript/2024-09-25-additional-editor-updates|Additional editor updates]]'
 - '[[Changes/Descript/2024-09-25-new-scene-toolbar-under-the-canvas|New scene toolbar
   under the Canvas]]'
 - '[[Changes/Notion/2024-09-25-analyze-pdfs-images|Analyze PDFs & images]]'
@@ -57,6 +56,8 @@ type: change
 # Corrected a linking error in help documents (@hjlarry in #8508)
 
 **Dify** · 2024-09-30 · [[Themes/file-data|Files and Data]] · [Official source](https://github.com/langgenius/dify/releases/tag/0.9.0) · from [[Releases/Dify/dify-2024-09-30-0-9-0-github-177564351-208577ea|v0.9.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -91,7 +92,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-in-document-export-there-s-a-field-where-the-user-can-add-the-number-of-seconds|Timecode offset]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-in-document-export-there-s-a-field-where-the-user-can-add-the-number-of-seconds|Timecode offset]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

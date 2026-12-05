@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 8f6eaacbf050b85d884554996c0e55d82078eba10bb84cb5d7519352891ae1a6
+machine_hash: 5ffce59280abd71c9bfd3cb28b4fbac476aafeeb35be4dd06fe235f5d4e456a2
 product: descript
 product_name: Descript
 record:
@@ -60,6 +60,8 @@ type: change
 # Final Cut Pro Export
 
 **Descript** · 2018-12-11 · [[Themes/editor-experience|Editor Experience]] · [Official source](https://feedback.descript.com/changelog/final-cut-pro-export) · from [[Releases/Descript/descript-2018-12-11-5d28032b4a60f650a6153dea-bf4c9ad3|Final Cut Pro Export]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -82,7 +84,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

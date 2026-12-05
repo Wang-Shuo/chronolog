@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: c9e55bf164f96a8e51c832fc70b6a0a447806b1cb3b34b0ee1e3944d529bcd7b
+machine_hash: 5092f4ef6f6cea6d60107e6aed7e3fbab269e0ee236a7420ff3ce6b175d3b7b2
 product: notion
 product_name: Notion
 record:
@@ -74,6 +74,8 @@ type: change
 # 3 Interface Experience changes in Better iPad app
 
 **Notion** · 2020-04-07 · [[Themes/interface-experience|Interface Experience]] · Digest · [Official source](https://www.notion.com/releases/2020-04-07) · from [[Releases/Notion/notion-2020-04-07-https-www-notion-com-releases-2020-04-07-0bb317c7|Better iPad app]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -107,7 +109,7 @@ Source: https://www.notion.com/releases/2020-04-07
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -1,23 +1,23 @@
 ---
 card_id: elevenlabs-2025-04-21-222db4
 date: '2025-04-21'
-description: 'ElevenLabs · 2025-04-21 · Agent Mode: **New LLM Models**: Added support
+description: 'ElevenLabs · 2025-04-21 · Model Support: **New LLM Models**: Added support
   for new GPT-4.1 models: `gpt-4.1`, `gpt-4.1-mini`, and `gpt-4.1-nano`…'
 diffusion:
-  first_in_tracked: '[[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents,
-    new docs]]'
+  first_in_tracked: '[[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We
+    made more improvements to the ChatGPT model!]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 655
+  lag_days: 833
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
-  theme: agent-mode
+  theme: model-support
   tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: launch
-machine_hash: 1fe6ce78bf44504b6f74c72097f9903ea1aae55891fd22ef74e9c172da734249
+machine_hash: dbad7903134f9339a682bde85d3d8ca1de118aa15699d4214439a576b103c16f
 product: elevenlabs
 product_name: ElevenLabs
 record:
@@ -44,19 +44,20 @@ record:
   slug: agents-platform
   source_release: elevenlabs-2025-04-21-2025-04-21-267edd3b
   source_type: elevenlabs_changelog
-  theme: agent-mode
+  theme: model-support
+  theme_resolution: semantic-boundary-review-v1
   title: Agents Platform
   type: change
 related_changes:
-- '[[Changes/Cursor/2025-04-15-reviewing-agent-generated-code-is-now-easier-with-a-built-in-diff-view-at-the-en|Making
-  reviews easier]]'
-- '[[Changes/AnythingLLM/2025-04-18-3-agent-mode-changes-in-v1-8-0|3 Agent Mode changes
-  in v1.8.0]]'
-- '[[Changes/Replit/2025-04-18-streamlined-agent-progress-ux|Streamlined Agent progress
-  UX]]'
+- '[[Changes/AnythingLLM/2025-04-18-4-model-support-changes-in-v1-8-0|4 Model Support
+  changes in v1.8.0]]'
+- '[[Changes/Cline/2025-04-19-4-model-support-changes-in-v3-13-0|4 Model Support changes
+  in v3.13.0]]'
+- '[[Changes/Gemini/2025-04-19-update-to-2-0-flash-in-gemini|Update to 2.0 Flash in
+  Gemini]]'
 source_release: '[[Releases/ElevenLabs/elevenlabs-2025-04-21-2025-04-21-267edd3b|elevenlabs-2025-04-21-2025-04-21-267edd3b]]'
 source_type: elevenlabs_changelog
-theme: agent-mode
+theme: model-support
 title: Agents Platform
 type: change
 ---
@@ -64,7 +65,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # Agents Platform
 
-**ElevenLabs** · 2025-04-21 · [[Themes/agent-mode|Agent Mode]] · Launch · [Official source](https://elevenlabs.io/docs/changelog/2025/4/21) · from [[Releases/ElevenLabs/elevenlabs-2025-04-21-2025-04-21-267edd3b|ElevenLabs updates — 2025-04-21]]
+**ElevenLabs** · 2025-04-21 · [[Themes/model-support|Model Support]] · Launch · [Official source](https://elevenlabs.io/docs/changelog/2025/4/21) · from [[Releases/ElevenLabs/elevenlabs-2025-04-21-2025-04-21-267edd3b|ElevenLabs updates — 2025-04-21]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -85,16 +88,16 @@ type: change
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Agent Mode
+## Nearby in Model Support
 
-- Earlier: 2025-04-18 · Replit · [[Changes/Replit/2025-04-18-streamlined-agent-progress-ux|Streamlined Agent progress UX]]
-- Later: 2025-04-22 · Descript · [[Changes/Descript/2025-04-22-agent-underlord|Agent Underlord]]
+- Earlier: 2025-04-19 · Gemini · [[Changes/Gemini/2025-04-19-update-to-2-0-flash-in-gemini|Update to 2.0 Flash in Gemini]]
+- Later: 2025-04-23 · Dify · [[Changes/Dify/2025-04-23-4-model-support-changes-in-1-3-0|4 Model Support changes in 1.3.0]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: bc882b5e3d9d4b748e8443a3321310d1627734cd7df08b2da9f4c27a34d04dd4
+machine_hash: 54809a9df10b5a22ea84a86aafcb3873513723004be21b50ed75df9795e7bd77
 product: v0
 product_name: v0
 record:
@@ -58,6 +58,8 @@ type: change
 # Added branch picker for Vercel deployments
 
 **v0** · 2026-02-11 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://v0.app/changelog#2026-02-11) · from [[Releases/v0/v0-2026-02-11-2026-02-11-e3ce8548|Bug fixes and improvements for Feb 11th]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -82,7 +84,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

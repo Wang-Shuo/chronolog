@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: ab91d3d885354aadfac6ac1e65cc03906bbd911fba3b193a57f3e43d71f67d4e
+machine_hash: fa1ddbee435a84f0d7e61f0eb09256a347ec2e6e0868fe325f7c87c581981cdc
 product: windsurf
 product_name: Windsurf
 record:
@@ -41,8 +41,8 @@ record:
   title: 1.12.43 GPT-5.2 changelog banner
   type: change
 related_changes:
-- '[[Changes/Dify/2025-12-11-9-model-support-changes-in-1-11-0|9 Model Support changes
-  in 1.11.0]]'
+- '[[Changes/Codex CLI/2025-12-11-introducing-gpt-5-2-our-latest-frontier-model-with-improvements-across-knowledge|Introducing
+  gpt-5.2 our latest frontier model with improvements across knowledge…]]'
 - '[[Changes/GitHub Copilot CLI/2025-12-11-add-support-for-gpt-5-2|Add support for
   GPT-5.2]]'
 - '[[Changes/Runway/2025-12-11-introducing-gen-4-5-the-world-s-best-video-model-now-available-for-all-paid-plan|Gen-4.5]]'
@@ -57,6 +57,8 @@ type: change
 # 1.12.43 GPT-5.2 changelog banner
 
 **Windsurf** · 2025-12-11 · [[Themes/model-support|Model Support]] · [Official source](https://docs.devin.ai/desktop/changelog#v1-12-43) · from [[Releases/Windsurf/windsurf-2025-12-11-v1-12-43-cfbc6ff7|v1.12.43]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -82,7 +84,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -19,7 +19,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 13a746246fb3e33cc7c7fe5c2c7374018c4a91c0e82d017b9ed50d29facadc33
+machine_hash: 4ceba8bdec204ca019f314127d6eda84a46b5752ad474965d6ef7a7d8f9f1927
 product: open-webui
 product_name: Open WebUI
 record:
@@ -57,11 +57,12 @@ record:
   title: 3 Account and Access changes in v0.8.4
   type: change
 related_changes:
+- '[[Changes/AnythingLLM/2026-02-18-new-login-page-ui-by-shatfield4-in-https-github-com-mintplex-labs-anything-llm-p|New
+  login page UI]]'
 - '[[Changes/Claude Code/2026-02-19-improved-performance-by-caching-authentication-failures-for-http-and-sse-mcp-ser|Improved
   performance by caching authentication failures for HTTP and SSE MCP…]]'
 - '[[Changes/OpenCode/2026-02-19-3-account-and-access-changes-in-v1-2-7|3 Account
   and Access changes in v1.2.7]]'
-- '[[Changes/ElevenLabs/2026-02-23-elevenagents-f6efef|ElevenAgents]]'
 source_release: '[[Releases/Open WebUI/open-webui-2026-02-23-v0-8-4-github-289302856-177fc54c|open-webui-2026-02-23-v0-8-4-github-289302856-177fc54c]]'
 source_type: github_releases
 theme: account-access
@@ -73,6 +74,8 @@ type: change
 # 3 Account and Access changes in v0.8.4
 
 **Open WebUI** · 2026-02-23 · [[Themes/account-access|Account and Access]] · Digest · [Official source](https://github.com/open-webui/open-webui/releases/tag/v0.8.4) · from [[Releases/Open WebUI/open-webui-2026-02-23-v0-8-4-github-289302856-177fc54c|v0.8.4]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -109,14 +112,14 @@ Source: https://github.com/open-webui/open-webui/releases/tag/v0.8.4
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Account and Access
 
-- Earlier: 2026-02-23 · ElevenLabs · [[Changes/ElevenLabs/2026-02-23-elevenagents-f6efef|ElevenAgents]]
+- Earlier: 2026-02-19 · OpenCode · [[Changes/OpenCode/2026-02-19-3-account-and-access-changes-in-v1-2-7|3 Account and Access changes in v1.2.7]]
 - Later: 2026-02-25 · Codex CLI · [[Changes/Codex CLI/2026-02-25-3-account-and-access-changes-in-rust-v0-105-0|3 Account and Access changes in rust-v0.105.0]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

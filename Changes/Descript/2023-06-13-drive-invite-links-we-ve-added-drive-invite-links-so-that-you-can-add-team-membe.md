@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 8215841f168395c8667b8798075310083f4c9f6085950fb61ba85d3f94f1ed45
+machine_hash: d521286149d2daa0da2eb2f384621b6ab7b640970dc87ed3df8ba194d12f091c
 product: descript
 product_name: Descript
 record:
@@ -71,6 +71,8 @@ type: change
 # **Drive Invite links**
 
 **Descript** · 2023-06-13 · [[Themes/enterprise-admin|Enterprise and Administration]] · [Official source](https://feedback.descript.com/changelog/version-66-release) · from [[Releases/Descript/descript-2023-06-13-6487c2cf2398630910585901-ad99a9ee|Version 66 Release]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -97,7 +99,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
+- Earliest classified record in the tracked set (unreviewed): 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

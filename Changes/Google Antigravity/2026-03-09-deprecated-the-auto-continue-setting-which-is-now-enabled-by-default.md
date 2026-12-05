@@ -7,7 +7,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: policy
-machine_hash: b0024abeaa9b7879278fdee5b543c9ccb7dcbccd6299f42dc85c39b1fada9a5f
+machine_hash: 41ede77c6286b628b7757395b7a862e759f760e653feef3113bfcb36ccac810c
 product: google-antigravity
 product_name: Google Antigravity
 record:
@@ -55,7 +55,7 @@ type: change
 <!-- chronolog:begin region="context" -->
 ## Also in this release
 
-- [[Changes/Google Antigravity/2026-03-09-added-support-for-reading-rules-from-agents-md-in-addition-to-gemini-md|Added support for reading rules from AGENTS.md in addition to GEMINI.md]] · Model Support
+- [[Changes/Google Antigravity/2026-03-09-added-support-for-reading-rules-from-agents-md-in-addition-to-gemini-md|Added support for reading rules from AGENTS.md in addition to GEMINI.md]] · Projects and Workspaces
 - [[Changes/Google Antigravity/2026-03-09-removed-command-support|Removed Command support]] · Developer Workflow
 - [[Changes/Google Antigravity/2026-03-09-stability-and-ui-improvements|Stability and UI improvements]] · Reliability and Performance
 - [[Changes/Google Antigravity/2026-03-09-improved-conversation-load-times-especially-for-long-conversations|Improved conversation load times, especially for long conversations]] · Other changes

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: da476bbf758d2546715c1cb2daca886ae71f5a631840f62219faf2e0f8c6a201
+machine_hash: 78c134acc7147b251a87702cf12c144a702934d7eb308ff9bd4950a6f76f147f
 product: dify
 product_name: Dify
 record:
@@ -59,6 +59,8 @@ type: change
 # 2 Voice and Audio changes in 0.6.7
 
 **Dify** · 2024-05-09 · [[Themes/voice|Voice and Audio]] · Digest · [Official source](https://github.com/langgenius/dify/releases/tag/0.6.7) · from [[Releases/Dify/dify-2024-05-09-0-6-7-github-154885497-ccce31f0|v0.6.7]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -93,7 +95,7 @@ Source: https://github.com/langgenius/dify/releases/tag/0.6.7
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

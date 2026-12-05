@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: f08a5b2b6db366267c30ed1ea06354b8f98297194e8e20314b17b0865ab8ee53
+machine_hash: 5d62c98cd32a6f8b2aa1d3a7eb7def92e15d8a8aebccdfe6d736996cd0f0f8e0
 product: cursor
 product_name: Cursor
 record:
@@ -82,6 +82,8 @@ type: change
 # Admins can now create a team marketplace without connecting a repository first
 
 **Cursor** · 2026-05-01 · [[Themes/collaboration|Collaboration]] · [Official source](https://cursor.com/changelog/05-01-26) · from [[Releases/Cursor/cursor-2026-05-01-team-marketplace-updates-https-cursor-com-changelog-05-01-26-3036cead|Team Marketplace Updates]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -114,7 +116,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
+- Earliest classified record in the tracked set (unreviewed): 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

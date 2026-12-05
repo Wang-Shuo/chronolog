@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 71be0626161fc4440adfa2d639d48f18f49625c450f219c6b551c6773c9fa16f
+machine_hash: 0df19e36d77caec1f7ae2b42560c363f2656bc1b5197cbda48132438b44bdea5
 product: claude
 product_name: Claude
 record:
@@ -43,6 +43,12 @@ record:
   source_release: claude-2026-06-09-2026-06-09-9ed8ab97
   source_type: claude_changelog
   theme: model-support
+  theme_review:
+    rationale: The archived excerpt supports this product/theme scope.
+    reviewed_on: '2026-11-10'
+    reviewer: Codex · archived-evidence semantic review
+    source_sha256: d466b7050f19718bc0c2d4a601a677343ad421dfd9b79e29cc724a7854b212ae
+    theme: model-support
   title: Claude Fable 5 launch
   type: change
 related_changes:
@@ -63,6 +69,8 @@ type: change
 # Claude Fable 5 launch
 
 **Claude** · 2026-06-09 · [[Themes/model-support|Model Support]] · Launch · [Official source](https://support.claude.com/en/articles/12138966-release-notes#h_1ffae8aad0) · from [[Releases/Claude/claude-2026-06-09-2026-06-09-9ed8ab97|Claude updates — 2026-06-09]]
+
+Theme classification reviewed: 2026-11-10 · Codex · archived-evidence semantic review. This is not a capability launch-date review.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -85,7 +93,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

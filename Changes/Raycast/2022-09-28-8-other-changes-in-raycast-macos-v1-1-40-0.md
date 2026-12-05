@@ -7,7 +7,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 23558e97660eb8f81666ae4f95423267dbdd315490e1c5bb11bc98d02962aa61
+machine_hash: 6a73b9306ac51293f628743180973e04ca718df38947fe43b496b16b8e2ccb17
 product: raycast
 product_name: Raycast
 record:
@@ -91,7 +91,7 @@ Source: https://www.raycast.com/changelog/macos-v1/1-40-0
 
 - [[Changes/Raycast/2022-09-28-you-can-now-disable-the-show-events-in-menu-bar-preference-by-dragging-the-calen|Disable the Show events in menu bar preference by dragging the Calendar Events Menu…]] · Interface Experience
 - [[Changes/Raycast/2022-09-28-improved-calculator|Improved Calculator]] · Reliability and Performance
-- [[Changes/Raycast/2022-09-28-root-search-search-index-is-partially-rebuilt-after-each-triggered-search-result|Root Search : Search index is partially rebuilt after each triggered search result]] · Search and Browsing
+- [[Changes/Raycast/2022-09-28-root-search-search-index-is-partially-rebuilt-after-each-triggered-search-result|Root Search : Search index is partially rebuilt after each triggered search result]] · Interface Experience
 - [[Changes/Raycast/2022-09-28-lightsaber-we-have-temporarily-removed-the-lightsaber-command|Lightsaber: We have temporarily removed the Lightsaber command]] · Developer Workflow
 - [[Changes/Raycast/2022-09-28-2-apps-and-integrations-changes-in-raycast-macos-v1-1-40-0|2 Apps and Integrations changes in Raycast macos-v1 1.40.0]] · Apps and Integrations
 <!-- chronolog:end -->

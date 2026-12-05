@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: a59bac397b6d95686ecdade59d41704e83b5cc69d1dbead2776de2a3d1dec7ca
+machine_hash: a4075ed9e919464d24f17ec393a75dbb46bbc71e8103f24e34168f7f467d1b33
 product: notion
 product_name: Notion
 record:
@@ -63,6 +63,8 @@ type: change
 # Build trust with verified pages
 
 **Notion** · 2025-03-26 · [[Themes/search-browsing|Search and Browsing]] · Launch · [Official source](https://www.notion.com/releases/2025-03-26) · from [[Releases/Notion/notion-2025-03-26-https-www-notion-com-releases-2025-03-26-3cd33458|Notion 2.49: Page verification, Notion Forms with conditional logic, and more!]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -92,7 +94,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-05-28 · Descript · [[Changes/Descript/2020-05-28-added-ability-to-batch-delete-ignore-search-results|Added ability to batch delete/ignore search results]]
+- Earliest classified record in the tracked set (unreviewed): 2020-05-28 · Descript · [[Changes/Descript/2020-05-28-added-ability-to-batch-delete-ignore-search-results|Added ability to batch delete/ignore search results]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

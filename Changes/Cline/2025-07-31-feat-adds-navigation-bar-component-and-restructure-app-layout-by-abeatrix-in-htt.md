@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 03312354a5c9c3c28f73cf9c2ecb39aa399331bbe719c6f97241a52721227bd8
+machine_hash: 691df37103bd5cd9f7b56546ecbe898bda59f4a3f03915e71c7a446bce536f82
 product: cline
 product_name: Cline
 record:
@@ -42,8 +42,8 @@ record:
   title: 'feat: adds navigation bar component and restructure app layout'
   type: change
 related_changes:
-- '[[Changes/Gemini CLI/2025-07-25-2-interface-experience-changes-in-v0-1-14|2 Interface
-  Experience changes in v0.1.14]]'
+- '[[Changes/Raycast/2025-07-25-root-search-relaxed-auto-activating-of-aliased-commands-when-pressing-space-afte|Root
+  Search : Relaxed auto-activating of aliased commands when pressing…]]'
 - '[[Changes/Dify/2025-07-28-3-interface-experience-changes-in-1-7-1|3 Interface Experience
   changes in 1.7.1]]'
 - '[[Changes/Gemini CLI/2025-07-30-2-interface-experience-changes-in-v0-1-15|2 Interface
@@ -59,6 +59,8 @@ type: change
 # feat: adds navigation bar component and restructure app layout
 
 **Cline** · 2025-07-31 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://github.com/cline/cline/releases/tag/v3.20.3) · from [[Releases/Cline/cline-2025-07-31-v3-20-3-github-236462952-0ca11a50|v3.20.3]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -89,7 +91,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

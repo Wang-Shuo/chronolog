@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 1c314f889ea4accc4933c101a41677d9c4d12d13e1017778f0bca210492b30d5
+machine_hash: 9e501077be7717757095983fa22c0fbb7fee39f871938a6dcb44a2c486dedb2a
 product: replit
 product_name: Replit
 record:
@@ -49,10 +49,9 @@ record:
   title: Teams and Enterprise
   type: change
 related_changes:
+- '[[Changes/v0/2025-11-17-we-launched-a-new-enterprise-page|Enterprise]]'
 - '[[Changes/Cursor/2025-11-21-3-enterprise-and-administration-changes-in-2-1|3 Enterprise
   and Administration changes in 2.1]]'
-- '[[Changes/Devin/2025-11-21-enterprise-api-v2-pagination-limit-update|Enterprise
-  API v2 Pagination Limit Update]]'
 - '[[Changes/Devin/2025-11-21-prefix-based-git-permissions|Prefix-based Git Permissions]]'
 source_release: '[[Releases/Replit/replit-2025-11-21-2025-11-21-d3d6b6ca|replit-2025-11-21-2025-11-21-d3d6b6ca]]'
 source_type: replit_changelog
@@ -65,6 +64,8 @@ type: change
 # Teams and Enterprise
 
 **Replit** · 2025-11-21 · [[Themes/enterprise-admin|Enterprise and Administration]] · Launch · [Official source](https://docs.replit.com/updates/2025/11/21/changelog) · from [[Releases/Replit/replit-2025-11-21-2025-11-21-d3d6b6ca|Replit updates — 2025-11-21]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -95,7 +96,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
+- Earliest classified record in the tracked set (unreviewed): 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

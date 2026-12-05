@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 8e1105c612db25adbc314abdc54af6627f94b0936bbbcf559fa95b90284c9b1a
+machine_hash: cb3b15dbb52e856a651edc786246fc44858757d3421127efeb9fe33bb49b9c71
 product: microsoft-365-copilot
 product_name: Microsoft 365 Copilot
 record:
@@ -61,6 +61,8 @@ type: change
 # Query Miro boards and diagrams with Copilot connectors…
 
 **Microsoft 365 Copilot** · 2026-02-10 · [[Themes/apps-integrations|Apps and Integrations]] · Launch · [Official source](https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes#february-10-2026) · from [[Releases/Microsoft 365 Copilot/microsoft-365-copilot-2026-02-10-2026-02-10-f68cbb6a|Microsoft 365 Copilot updates — 2026-02-10]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -91,7 +93,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

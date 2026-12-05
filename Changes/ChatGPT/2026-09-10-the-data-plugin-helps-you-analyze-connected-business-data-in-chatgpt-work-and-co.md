@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: b98f3b68a44a44e9bef9478dcdaf6c3980af34a311e6a2dd0118927accfec308
+machine_hash: 92d0b20ca4dafe6d868e9a59dce226056040248425f9730233b97a0557c63d98
 product: chatgpt
 product_name: ChatGPT
 record:
@@ -80,6 +80,8 @@ type: change
 # Data plugin in ChatGPT Work and Codex
 
 **ChatGPT** · 2026-09-10 · [[Themes/apps-integrations|Apps and Integrations]] · [Official source](https://help.openai.com/en/articles/6825453-chatgpt-release-notes#data-plugin-in-chatgpt-work-and-codex) · from [[Releases/ChatGPT/chatgpt-2026-09-10-data-plugin-in-chatgpt-work-and-codex-a8ab26d9|Data plugin in ChatGPT Work and Codex]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -102,7 +104,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

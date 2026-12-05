@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 0310b057511ac3974082d0fc9da573679d6c32fba6d21f28a6a82759cb7be073
+machine_hash: 1e430e9c40634f69effa743875bbb5f9a555713193919ab309fa8935ae318e61
 product: chatgpt
 product_name: ChatGPT
 record:
@@ -55,8 +55,8 @@ record:
   title: Improved camera and photo uploads
   type: change
 related_changes:
-- '[[Changes/Wispr Flow/2026-06-17-a-more-reliable-wispr-flow-desktop|A more reliable
-  Wispr Flow (Desktop)]]'
+- '[[Changes/OpenCode/2026-06-17-desktop-the-new-desktop-file-and-folder-picker-is-faster-and-easier-to-navigate|Desktop
+  The new desktop file and folder picker is faster and easier to navigate…]]'
 - '[[Changes/Wispr Flow/2026-06-17-one-tap-retry-for-failed-transcripts-ios|One-Tap
   Retry for Failed Transcripts (iOS)]]'
 - '[[Changes/ChatGPT/2026-06-18-updated-composer-and-tools-menu-the-composer-in-android-now-has-inline-mentions|Updated
@@ -73,6 +73,8 @@ type: change
 # Improved camera and photo uploads
 
 **ChatGPT** · 2026-06-18 · [[Themes/mobile-desktop|Mobile and Desktop]] · iOS · [Official source](https://help.openai.com/en/articles/6825453-chatgpt-release-notes#chatgpt-app-experience-updates) · from [[Releases/ChatGPT/chatgpt-2026-06-18-chatgpt-app-experience-updates-d15f55c5|ChatGPT app experience updates]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -104,7 +106,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

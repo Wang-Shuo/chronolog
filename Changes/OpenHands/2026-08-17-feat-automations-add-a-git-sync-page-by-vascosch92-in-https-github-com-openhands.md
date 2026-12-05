@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 5fb5bb32f205fd2e5c76332e8df401972b01f10e3962d95d6ff9e74764ac8dac
+machine_hash: 2dec097c79268435cca7c509311ef858c7352991dad5d4d52bcc3b3e29d233c2
 product: openhands
 product_name: OpenHands
 record:
@@ -41,8 +41,7 @@ record:
   title: 'feat(automations): add a Git Sync page'
   type: change
 related_changes:
-- '[[Changes/Suno/2026-08-13-automation-change-your-effect-parameters-over-time-to-breathe-life-into-your-fin|Automation:
-  Change your effect parameters over time to breathe life into your final mix]]'
+- '[[Changes/Windsurf/2026-08-13-devin-desktop|Devin Desktop]]'
 - '[[Changes/Cline/2026-08-14-stop-two-cline-installations-on-different-builds-from-shutting-each-other-s-hub|Stop
   two Cline installations on different builds from shutting each other''s Hub…]]'
 - '[[Changes/Devin/2026-08-14-in-page-search-in-automations|In-Page Search in Automations]]'
@@ -57,6 +56,8 @@ type: change
 # feat(automations): add a Git Sync page
 
 **OpenHands** · 2026-08-17 · [[Themes/automation-scheduling|Automation and Scheduling]] · [Official source](https://github.com/OpenHands/OpenHands/releases/tag/v1.14.0) · from [[Releases/OpenHands/openhands-2026-08-17-v1-14-0-github-371966965-402951e4|v1.14.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -84,7 +85,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-change-gain-with-volume-automation|Change gain, with volume automation]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-change-gain-with-volume-automation|Change gain, with volume automation]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

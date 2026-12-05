@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 47a84feeb8b8fe6e0a5ba8fca8525eb6579891715597f225f40b3575613394be
+machine_hash: 68513134c926f7fcdbaf52a5f3723dcc478a18c23b2b6f8ef6f1ede506b730d6
 product: midjourney
 product_name: Midjourney
 record:
@@ -65,6 +65,8 @@ type: change
 # We're now letting you generate videos in smaller batches
 
 **Midjourney** · 2025-08-13 · [[Themes/video-generation|Video Generation]] · Launch · [Official source](https://updates.midjourney.com/new-video-options-and-a-home-for-moodboards/) · from [[Releases/Midjourney/midjourney-2025-08-13-https-updates-midjourney-com-new-video-options-and-a-home-for-mo-6507ae11|New video options and a home for moodboards]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -96,7 +98,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-10-21 · Descript · [[Changes/Descript/2020-10-21-descript-now-supports-additional-video-editing-features-to-help-you-create-profe|Descript now supports additional video editing features to help you create…]]
+- Earliest classified record in the tracked set (unreviewed): 2020-10-21 · Descript · [[Changes/Descript/2020-10-21-descript-now-supports-additional-video-editing-features-to-help-you-create-profe|Descript now supports additional video editing features to help you create…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

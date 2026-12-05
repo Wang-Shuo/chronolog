@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: a90da0932fcc24a1f1b9d986ce9c776ac28ff5cb24ceae84d43ea2e95f24e445
+machine_hash: c7b1a4b2978e34f7eebaabb7a492e69ab99a633fddafb12eb60e37e2bed93a15
 product: lovable
 product_name: Lovable
 record:
@@ -66,6 +66,8 @@ type: change
 # External collaborator visibility
 
 **Lovable** · 2026-02-23 · [[Themes/collaboration|Collaboration]] · Launch · [Official source](https://docs.lovable.dev/changelog) · from [[Releases/Lovable/lovable-2026-02-23-2026-02-23-19067983|Lovable updates — 2026-02-23]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -98,13 +100,13 @@ type: change
 ## Nearby in Collaboration
 
 - Earlier: 2026-02-23 · ElevenLabs · [[Changes/ElevenLabs/2026-02-23-music|Music]]
-- Later: 2026-02-24 · Microsoft 365 Copilot · [[Changes/Microsoft 365 Copilot/2026-02-24-connect-copilot-with-monday-com-to-track-work-and-team-progress-web-microsoft-36|Connect Copilot with Monday.com to track work and team progress…]]
+- Later: 2026-02-24 · Notion · [[Changes/Notion/2026-02-24-second-they-re-designed-for-teams-create-and-share-them-together-control-all-the|Second, they’re designed for teams]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
+- Earliest classified record in the tracked set (unreviewed): 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

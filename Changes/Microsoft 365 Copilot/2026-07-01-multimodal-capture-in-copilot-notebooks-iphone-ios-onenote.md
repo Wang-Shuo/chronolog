@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: da567d9a291c899131cc3b9a54597f625ec0b9b45658b659e9124b9f69c021a2
+machine_hash: 49f6bd2f05c92729a1ef09f213f80e11299efb6e48bafc9fcee65c81915ecef8
 product: microsoft-365-copilot
 product_name: Microsoft 365 Copilot
 record:
@@ -49,10 +49,9 @@ record:
   title: Multimodal capture in Copilot Notebooks (iPhone) [iOS] (OneNote)
   type: change
 related_changes:
+- '[[Changes/Runway/2026-06-18-trim-stitch-reorder-and-export-a-final-video-all-in-one-place|Studio]]'
 - '[[Changes/GitHub Copilot CLI/2026-06-23-clear-queued-tool-images-when-vision-is-disabled|Clear
   queued tool images when vision is disabled]]'
-- '[[Changes/AnythingLLM/2026-06-25-3-multimodal-input-changes-in-v1-15-0|3 Multimodal
-  Input changes in v1.15.0]]'
 - '[[Changes/Kimi Code/2026-06-29-support-the-anthropic-compatible-protocol-for-kimi-code-including-video-input|Support
   the Anthropic-compatible protocol for Kimi Code, including video input]]'
 source_release: '[[Releases/Microsoft 365 Copilot/microsoft-365-copilot-2026-07-01-2026-07-01-070e4e1f|microsoft-365-copilot-2026-07-01-2026-07-01-070e4e1f]]'
@@ -66,6 +65,8 @@ type: change
 # Multimodal capture in Copilot Notebooks (iPhone) [iOS] (OneNote)
 
 **Microsoft 365 Copilot** · 2026-07-01 · [[Themes/multimodal|Multimodal Input]] · Launch · [Official source](https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes#july-01-2026) · from [[Releases/Microsoft 365 Copilot/microsoft-365-copilot-2026-07-01-2026-07-01-070e4e1f|Microsoft 365 Copilot updates — 2026-07-01]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -85,7 +86,7 @@ type: change
 - [[Changes/Microsoft 365 Copilot/2026-07-01-mind-maps-in-copilot-notebooks-windows-web-microsoft-365-copilot-app|Mind maps in Copilot Notebooks Windows, Web (Microsoft 365 Copilot app)]] · Editor Experience
 - [[Changes/Microsoft 365 Copilot/2026-07-01-quickly-launch-the-microsoft-365-copilot-app-on-your-ios-device-ios-microsoft-36|Quickly launch the Microsoft 365 Copilot app on your iOS device…]] · Mobile and Desktop
 - [[Changes/Microsoft 365 Copilot/2026-07-01-apply-brand-kit-and-style-to-visual-creations-in-copilot-chat-windows-mac-web-mi|Apply brand kit and style to visual creations in Copilot chat Windows, Mac…]] · Editor Experience
-- [[Changes/Microsoft 365 Copilot/2026-07-01-copilot-search-matches-on-people-s-department-web-microsoft-365-copilot-app|Copilot Search Matches on People's Department Web (Microsoft 365 Copilot app)]] · Editor Experience
+- [[Changes/Microsoft 365 Copilot/2026-07-01-copilot-search-matches-on-people-s-department-web-microsoft-365-copilot-app|Copilot Search Matches on People's Department Web (Microsoft 365 Copilot app)]] · Search and Browsing
 - [[Changes/Microsoft 365 Copilot/2026-07-01-share-agents-to-teams-web-microsoft-365-copilot-studio|Share agents to Teams Web (Microsoft 365 Copilot Studio)]] · Agent Mode
 - [[Changes/Microsoft 365 Copilot/2026-07-01-reuse-content-and-style-from-existing-powerpoint-presentations-with-copilot-in-p|Reuse content and style from existing PowerPoint presentations with Copilot…]] · Presentation Creation
 - [[Changes/Microsoft 365 Copilot/2026-07-01-open-word-excel-and-powerpoint-and-pdf-files-in-copilot-chat-windows-mac-web-mic|Open Word, Excel, and PowerPoint, and PDF files in Copilot Chat Windows, Mac…]] · Presentation Creation
@@ -94,7 +95,7 @@ type: change
 - [[Changes/Microsoft 365 Copilot/2026-07-01-copilot-notebook-in-onenote-for-iphone-and-ipad-ios-onenote|Copilot Notebook in OneNote for iPhone and iPad iOS (OneNote)]] · Mobile and Desktop
 - [[Changes/Microsoft 365 Copilot/2026-07-01-reference-a-teams-meeting-or-chat-when-creating-a-presentation-with-agent-mode-i|Reference a Teams meeting or chat when creating a presentation with Agent Mode…]] · Agent Mode
 - [[Changes/Microsoft 365 Copilot/2026-07-01-edit-capability-for-selecting-permission-reading-option-for-existing-servicenow|Edit capability for selecting permission reading option for existing ServiceNow…]] · Safety and Privacy
-- [[Changes/Microsoft 365 Copilot/2026-07-01-copilot-chat-in-outlook-expands-to-reason-over-inbox-calendar-and-enterprise-dat|Copilot Chat in Outlook expands to reason over inbox, calendar, and enterprise data…]] · Mobile and Desktop
+- [[Changes/Microsoft 365 Copilot/2026-07-01-copilot-chat-in-outlook-expands-to-reason-over-inbox-calendar-and-enterprise-dat|Copilot Chat in Outlook expands to reason over inbox, calendar, and enterprise data…]] · Enterprise and Administration
 - [[Changes/Microsoft 365 Copilot/2026-07-01-scheduled-prompts-for-agents-windows-mac-web-microsoft-365-copilot-app|Scheduled prompts for Agents Windows, Mac, Web (Microsoft 365 Copilot app)]] · Agent Mode
 - [[Changes/Microsoft 365 Copilot/2026-07-01-create-word-documents-from-copilot-notebooks-windows-web-microsoft-365-copilot-a|Create Word documents from Copilot Notebooks Windows, Web (Microsoft 365 Copilot app)]] · Files and Data
 - [[Changes/Microsoft 365 Copilot/2026-07-01-real-time-voice-interactions-with-audio-overview-web-word|Real-time voice interactions with Audio Overview Web (Word)]] · Voice and Audio
@@ -115,7 +116,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

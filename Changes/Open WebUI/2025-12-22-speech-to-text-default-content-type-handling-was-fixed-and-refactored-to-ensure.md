@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 4b88dd8ca978f1398e98785b4f67047d6283cd1fe8600a89025db50c31d8cf2c
+machine_hash: a9450f33e3a4dea0235722283381769198935dc2b3db8e7ba3a1128130188c94
 product: open-webui
 product_name: Open WebUI
 record:
@@ -65,6 +65,8 @@ type: change
 # 🎙️ **Speech-to-Text default content type handling** was fixed and refactored…
 
 **Open WebUI** · 2025-12-22 · [[Themes/voice|Voice and Audio]] · [Official source](https://github.com/open-webui/open-webui/releases/tag/v0.6.43) · from [[Releases/Open WebUI/open-webui-2025-12-22-v0-6-43-github-272105254-8107703e|v0.6.43]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -90,7 +92,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -5,10 +5,10 @@ description: 'Suno · 2026-07-31 · Music Generation: Create cover art for your 
   by iterating on images with text. Drop an image into Suno and tweak using a text
   prompt…'
 diffusion:
-  first_in_tracked: '[[Changes/Descript/2019-12-18-makes-it-easier-to-work-with-music-at-the-top-of-a-composition|Drag
-    pinned tracks into negative time -]]'
+  first_in_tracked: '[[Changes/Descript/2022-06-02-replace-script-track|Replace script
+    track]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 2417
+  lag_days: 1520
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 716adf2dba028c2879aff855f0f5d36a5eb98ac933a8fa5b657008238f57f5c9
+machine_hash: 998a4bc0657932b01958b4732ee6b005cf756ca1cee634797d7a2108818cba2c
 product: suno
 product_name: Suno
 record:
@@ -49,12 +49,12 @@ record:
   title: Songs that look as good as they sound
   type: change
 related_changes:
+- '[[Changes/Suno/2026-07-15-record-using-your-voice-or-type-in-your-song-lyrics-using-your-keyboard|Record
+  using your voice or type in your song lyrics using your keyboard]]'
 - '[[Changes/Suno/2026-07-15-suno-now-lives-in-your-imessage-keyboard-ios-users-can-create-and-send-songs-and|Suno
   now lives in your iMessage keyboard. iOS users can create and send songs…]]'
 - '[[Changes/Suno/2026-07-20-drag-the-new-duration-slider-in-the-create-form-to-pick-your-song-length|Duration
   Slider on Web]]'
-- '[[Changes/HeyGen/2026-07-23-result-one-prompt-produces-a-complete-video-presenter-b-roll-captions-music-and|Result:
-  One prompt produces a complete video: presenter, B-roll, captions, music…]]'
 source_release: '[[Releases/Suno/suno-2026-07-31-e-cover-art-improvements-a3c3f5d0|suno-2026-07-31-e-cover-art-improvements-a3c3f5d0]]'
 source_type: suno_changelog
 theme: music-generation
@@ -66,6 +66,8 @@ type: change
 # Songs that look as good as they sound
 
 **Suno** · 2026-07-31 · [[Themes/music-generation|Music Generation]] · Launch · [Official source](https://suno.com/release-notes/cover-art-improvements) · from [[Releases/Suno/suno-2026-07-31-e-cover-art-improvements-a3c3f5d0|Cover Art Improvements]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -81,14 +83,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Music Generation
 
-- Earlier: 2026-07-23 · HeyGen · [[Changes/HeyGen/2026-07-23-result-one-prompt-produces-a-complete-video-presenter-b-roll-captions-music-and|Result: One prompt produces a complete video: presenter, B-roll, captions, music…]]
+- Earlier: 2026-07-20 · Suno · [[Changes/Suno/2026-07-20-drag-the-new-duration-slider-in-the-create-form-to-pick-your-song-length|Duration Slider on Web]]
 - Later: 2026-08-07 · Suno · [[Changes/Suno/2026-08-07-we-brought-voices-to-both-ios-and-android-record-your-voice-once-and-use-it-on-a|We brought Voices to both iOS and Android]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-12-18 · Descript · [[Changes/Descript/2019-12-18-makes-it-easier-to-work-with-music-at-the-top-of-a-composition|Drag pinned tracks into negative time -]]
+- Earliest classified record in the tracked set (unreviewed): 2022-06-02 · Descript · [[Changes/Descript/2022-06-02-replace-script-track|Replace script track]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

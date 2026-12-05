@@ -1,23 +1,23 @@
 ---
 card_id: devin-2026-09-16-1e28dc
 date: '2026-09-16'
-description: 'Devin · 2026-09-16 · Collaboration: Devin sessions attached to Microsoft
-  Teams format replies for Teams (tabular data is sent as file attachments), include…'
+description: 'Devin · 2026-09-16 · Developer Workflow: Devin sessions attached to
+  Microsoft Teams format replies for Teams (tabular data is sent as file attachments)…'
 diffusion:
-  first_in_tracked: '[[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create
-    a team here: (source link)]]'
+  first_in_tracked: '[[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter
+    Colors]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 2805
+  lag_days: 2927
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
-  theme: collaboration
+  theme: developer-workflow
   tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 57bf7cdd1fbbfdc9a71f8839e9c1ea6df9df9f7e99aa2a395fe82cbfc38ce72b
+machine_hash: 44ebc7fb1f2f53c64c1907b89ff50926c2c7610a763831043ea642d018cd0320
 product: devin
 product_name: Devin
 record:
@@ -51,19 +51,20 @@ record:
   slug: teams-improvements
   source_release: devin-2026-09-16-2026-09-16-cc8072e1
   source_type: devin_changelog
-  theme: collaboration
+  theme: developer-workflow
+  theme_resolution: semantic-boundary-review-v1
   title: Teams Improvements
   type: change
 related_changes:
-- '[[Changes/Notion/2026-09-15-every-ai-skill-your-team-needs-in-one-library|Every
-  AI skill your team needs, in one library]]'
-- '[[Changes/Notion/2026-09-15-take-your-team-s-skills-to-claude-code-codex-cursor-and-more|Take
-  your team’s skills to Claude Code, Codex, Cursor, and more]]'
-- '[[Changes/Notion/2026-09-15-you-know-how-some-people-are-really-good-at-prompting-ai-or-they-ve-figured-out|You
-  know how some people are really good at prompting AI?]]'
+- '[[Changes/Google Antigravity/2026-09-15-new-permissions-system-terminal-and-git-version-control-for-enterprise|New
+  Permissions System & Terminal and Git version control for Enterprise]]'
+- '[[Changes/Google Antigravity/2026-09-15-the-command-palette-now-opens-over-a-dimmed-backdrop-with-enter-and-exit-animati|The
+  command palette now opens over a dimmed backdrop with enter and exit animations…]]'
+- '[[Changes/Kimi Code/2026-09-15-add-native-clipboard-support-on-linux-x11-so-copying-from-the-tui-no-longer-depe|Add
+  native clipboard support on Linux X11, so copying from the TUI no longer depends…]]'
 source_release: '[[Releases/Devin/devin-2026-09-16-2026-09-16-cc8072e1|devin-2026-09-16-2026-09-16-cc8072e1]]'
 source_type: devin_changelog
-theme: collaboration
+theme: developer-workflow
 title: Teams Improvements
 type: change
 ---
@@ -71,7 +72,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # Teams Improvements
 
-**Devin** · 2026-09-16 · [[Themes/collaboration|Collaboration]] · Launch · [Official source](https://docs.devin.ai/release-notes/2026) · from [[Releases/Devin/devin-2026-09-16-2026-09-16-cc8072e1|Devin updates — 2026-09-16]]
+**Devin** · 2026-09-16 · [[Themes/developer-workflow|Developer Workflow]] · Launch · [Official source](https://docs.devin.ai/release-notes/2026) · from [[Releases/Devin/devin-2026-09-16-2026-09-16-cc8072e1|Devin updates — 2026-09-16]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -93,22 +96,22 @@ type: change
 - [[Changes/Devin/2026-09-16-blueprint-source-in-the-v3-api|Blueprint Source in the v3 API]] · Developer Workflow
 - [[Changes/Devin/2026-09-16-skipped-questions-are-shown-as-skipped|Skipped Questions Are Shown as Skipped]] · Apps and Integrations
 - [[Changes/Devin/2026-09-16-live-voice-mode|Live Voice Mode]] · Voice and Audio
-- [[Changes/Devin/2026-09-16-copied-messages-keep-their-formatting|Copied Messages Keep Their Formatting]] · Files and Data
+- [[Changes/Devin/2026-09-16-copied-messages-keep-their-formatting|Copied Messages Keep Their Formatting]] · Interface Experience
 - [[Changes/Devin/2026-09-16-slack-user-group-mention-triggers-for-automations-and-oncall|Slack User-Group Mention Triggers for Automations and Oncall]] · Automation and Scheduling
 - [[Changes/Devin/2026-09-16-install-a-personal-plugin-from-a-directory|Install a Personal Plugin from a Directory]] · Apps and Integrations
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Collaboration
+## Nearby in Developer Workflow
 
-- Earlier: 2026-09-15 · Notion · [[Changes/Notion/2026-09-15-you-know-how-some-people-are-really-good-at-prompting-ai-or-they-ve-figured-out|You know how some people are really good at prompting AI?]]
-- Later: 2026-09-16 · GitHub Copilot CLI · [[Changes/GitHub Copilot CLI/2026-09-16-share-notes-md-now-writes-the-exported-session-to-your-home-directory-instead-of|--share=~/notes.md now writes the exported session to your home directory instead…]]
+- Earlier: 2026-09-15 · Kimi Code · [[Changes/Kimi Code/2026-09-15-add-native-clipboard-support-on-linux-x11-so-copying-from-the-tui-no-longer-depe|Add native clipboard support on Linux X11, so copying from the TUI no longer depends…]]
+- Later: 2026-09-16 · GitHub Copilot CLI · [[Changes/GitHub Copilot CLI/2026-09-16-6-developer-workflow-changes-in-v1-0-85|6 Developer Workflow changes in v1.0.85]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

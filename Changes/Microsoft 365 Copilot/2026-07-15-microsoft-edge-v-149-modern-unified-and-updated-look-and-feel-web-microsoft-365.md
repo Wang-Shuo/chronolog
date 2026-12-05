@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 5d54203d56b5b2cb1ba497c21a87a8e2ca62f99365a426493895006251ed9afd
+machine_hash: f5e326359b765868a3b8a4a0c0504063508841225ce03b7369b961e65e434d10
 product: microsoft-365-copilot
 product_name: Microsoft 365 Copilot
 record:
@@ -65,6 +65,8 @@ type: change
 # Microsoft Edge: v.149 - Modern, unified, and updated Look and Feel…
 
 **Microsoft 365 Copilot** · 2026-07-15 · [[Themes/editor-experience|Editor Experience]] · Launch · [Official source](https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes#july-15-2026) · from [[Releases/Microsoft 365 Copilot/microsoft-365-copilot-2026-07-15-2026-07-15-41bc4811|Microsoft 365 Copilot updates — 2026-07-15]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -94,7 +96,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

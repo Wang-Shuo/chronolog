@@ -8,7 +8,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 1f8e08af5390a808088fc6b5cd2bc832d30189280dfdb7d3bbe5c73431b66ce8
+machine_hash: 002630563c75c3c6d8acab35ce193808d571a3802b5631153827ec6c2eaca43e
 product: raycast
 product_name: Raycast
 record:
@@ -62,7 +62,7 @@ Source: https://www.raycast.com/changelog/macos-v1/0-23-0
 - [[Changes/Raycast/2020-08-17-quick-actions-got-more-responsive-in-jira-lists-to-allow-faster-transitioning-of|Quick actions got more responsive in Jira lists to allow faster transitioning…]] · Reliability and Performance
 - [[Changes/Raycast/2020-08-17-added-login-for-jira-via-the-preferences-window|Added login for Jira via the preferences window]] · Account and Access
 - [[Changes/Raycast/2020-08-17-improved-tooltip-with-shortcuts-each-key-is-now-separated-to-make-it-easy-to-lea|Improved tooltip with shortcuts]] · Interface Experience
-- [[Changes/Raycast/2020-08-17-smarter-root-search|Smarter Root Search]] · Apps and Integrations
+- [[Changes/Raycast/2020-08-17-smarter-root-search|Smarter Root Search]] · Interface Experience
 - [[Changes/Raycast/2020-08-17-jira-epics-sub-tasks-and-custom-fields|Jira: Epics, sub-tasks and custom fields]] · Apps and Integrations
 <!-- chronolog:end -->
 

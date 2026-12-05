@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: ab5733c6c2d625a0f88e1b292a2fb09167a608fd47850cb5c71d2e499ba48ce1
+machine_hash: cb549fbe201e6697f2fe7454960655a69f1217eba80d9dcc25657012e6cd982f
 product: cursor
 product_name: Cursor
 record:
@@ -46,10 +46,10 @@ record:
   title: Cursor Router is our intelligent model router
   type: change
 related_changes:
-- '[[Changes/Gemini/2026-07-21-3-6-flash-an-upgraded-model-for-your-daily-life|3.6
-  Flash: An upgraded model for your daily life]]'
 - '[[Changes/Lovable/2026-07-21-gemini-3-6-flash-for-your-app-s-ai-features|Gemini
   3.6 Flash for your app''s AI features]]'
+- '[[Changes/Runway/2026-07-21-two-new-lightweight-seedance-2-0-tiers-are-now-available-through-runway-mcp-seed|Seedance
+  2.0 Mini and Fast]]'
 - '[[Changes/Claude Code/2026-07-22-added-an-announcement-when-fast-mode-changes-as-a-result-of-switching-models-via|Added
   an announcement when fast mode changes as a result of switching models…]]'
 source_release: '[[Releases/Cursor/cursor-2026-07-22-cursor-router-https-cursor-com-changelog-router-af8c2ac4|cursor-2026-07-22-cursor-router-https-cursor-com-changelog-router-af8c2ac4]]'
@@ -63,6 +63,8 @@ type: change
 # Cursor Router is our intelligent model router
 
 **Cursor** · 2026-07-22 · [[Themes/model-support|Model Support]] · [Official source](https://cursor.com/changelog/router) · from [[Releases/Cursor/cursor-2026-07-22-cursor-router-https-cursor-com-changelog-router-af8c2ac4|Cursor Router]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -93,7 +95,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: ed6ef34595189045ea93f49b7c3c5614f4d51a445f8f4b46d017f1015f6280a4
+machine_hash: c2115c0399b8508105937ccd9002f5f40d93daaf767d7b8b3192ab6b45e2195d
 product: lovable
 product_name: Lovable
 record:
@@ -54,7 +54,8 @@ record:
   title: 'App connector: Salesforce'
   type: change
 related_changes:
-- '[[Changes/ElevenLabs/2026-06-01-sdk-releases|SDK Releases]]'
+- '[[Changes/Codex CLI/2026-06-01-20-apps-and-integrations-changes-in-rust-v0-136-0|20
+  Apps and Integrations changes in rust-v0.136.0]]'
 - '[[Changes/ElevenLabs/2026-06-01-elevenagents|ElevenAgents]]'
 - '[[Changes/GitHub Copilot CLI/2026-06-01-5-apps-and-integrations-changes-in-v1-0-57|5
   Apps and Integrations changes in v1.0.57]]'
@@ -69,6 +70,8 @@ type: change
 # App connector: Salesforce
 
 **Lovable** · 2026-06-01 · [[Themes/apps-integrations|Apps and Integrations]] · Launch · [Official source](https://docs.lovable.dev/changelog) · from [[Releases/Lovable/lovable-2026-06-01-2026-06-01-63e7e167|Lovable updates — 2026-06-01]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -83,7 +86,7 @@ type: change
 ## Also in this release
 
 - [[Changes/Lovable/2026-06-01-automatic-fixes-for-basic-scan-findings|Automatic fixes for Basic scan findings]] · Safety and Privacy
-- [[Changes/Lovable/2026-06-01-improvements-and-bug-fixes|Improvements and bug fixes]] · Safety and Privacy
+- [[Changes/Lovable/2026-06-01-improvements-and-bug-fixes|Improvements and bug fixes]] · Account and Access
 - [[Changes/Lovable/2026-06-01-security-scan-profiles|Security scan profiles]] · Safety and Privacy
 - [[Changes/Lovable/2026-06-01-scheduled-security-scans-enterprise|Scheduled security scans (Enterprise)]] · Safety and Privacy
 <!-- chronolog:end -->
@@ -98,7 +101,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

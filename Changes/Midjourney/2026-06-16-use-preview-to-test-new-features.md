@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: a972ee6285fae04b6f2d69c0a79224926c1195fc09722fc8c5b31a8a8f944fad
+machine_hash: 3fd54de75c911ff2447707b84de7c26633217644ac8b08ed11ec81aeb56c3bc0
 product: midjourney
 product_name: Midjourney
 record:
@@ -71,6 +71,8 @@ type: change
 # Use --preview to test new features
 
 **Midjourney** · 2026-06-16 · [[Themes/model-support|Model Support]] · Launch · [Official source](https://updates.midjourney.com/draft-mode-for-v8-1-and-new-feature-previews/) · from [[Releases/Midjourney/midjourney-2026-06-16-https-updates-midjourney-com-draft-mode-for-v8-1-and-new-feature-da647b3a|Draft mode for V8.1 and new feature previews]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -91,13 +93,13 @@ type: change
 ## Nearby in Model Support
 
 - Earlier: 2026-06-15 · Kimi Code · [[Changes/Kimi Code/2026-06-15-2-model-support-changes-in-kimi-code-0-15-0|2 Model Support changes in Kimi Code 0.15.0]]
-- Later: 2026-06-17 · Kimi Code · [[Changes/Kimi Code/2026-06-17-group-the-default-model-dropdown-in-web-settings-by-provider|Group the default model dropdown in web settings by provider]]
+- Later: 2026-06-16 · Z.ai API · [[Changes/Z.ai API/2026-06-16-achieves-open-source-sota-performance-on-coding-and-long-horizon-task-benchmarks|Achieves open-source SOTA performance on coding and long-horizon task benchmarks…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

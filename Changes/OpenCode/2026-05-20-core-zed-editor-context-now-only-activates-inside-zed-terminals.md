@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 117408d65823b97b36526d53e39ed6bd7d2672f8dae91a2bdf637fb61658457c
+machine_hash: 9d55b4a6e36540c8425940205a4a5595616460dec1fbcff03da0f9f855e6c1d9
 product: opencode
 product_name: OpenCode
 record:
@@ -51,8 +51,8 @@ record:
   title: Core Zed editor context now only activates inside Zed terminals
   type: change
 related_changes:
-- '[[Changes/GitHub Copilot CLI/2026-05-19-document-attachment-paths-are-included-in-context-so-the-agent-can-reference-pas|Document
-  attachment paths are included in context so the agent can reference pasted…]]'
+- '[[Changes/Claude Code/2026-05-19-the-post-survey-follow-up-hint-now-appears-after-every-non-dismiss-survey-respon|The
+  post-survey follow-up hint now appears after every non-dismiss survey response…]]'
 - '[[Changes/Microsoft 365 Copilot/2026-05-19-implicit-grounding-in-outlook-microsoft-365-copilot-chat-windows-web-microsoft-3|Implicit
   Grounding in Outlook Microsoft 365 Copilot Chat Windows…]]'
 - '[[Changes/GitHub Copilot CLI/2026-05-20-customizable-status-line-in-the-terminal-footer-displays-session-info-such-as-mo|Customizable
@@ -68,6 +68,8 @@ type: change
 # Core Zed editor context now only activates inside Zed terminals
 
 **OpenCode** · 2026-05-20 · [[Themes/context-window|Context Window]] · [Official source](https://opencode.ai/changelog/v1.15.6) · from [[Releases/OpenCode/opencode-2026-05-20-v1-15-6-eb9820d5|v1.15.6]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -102,7 +104,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

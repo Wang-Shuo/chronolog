@@ -3,7 +3,7 @@ changes_count: 9
 date: '2026-10-24'
 description: Krea release Audio tool and voice cloning for everyone, Nodes Apps management,
   workspace usage by member, model retirements including ChatGPT Image, bounding…
-machine_hash: a99061382a860a125f4ea46f8327504937036360067f8887ffaba74e2095a249
+machine_hash: 9d3f9e3172efb125cd9ba543c9659e5c0607a44cdeafcf7d2265de526c65f85f
 product: krea
 product_name: Krea
 record:
@@ -51,7 +51,7 @@ Tracked 9 cards from 35 candidate lines; 5 lines pending review.
 ## Change Cards
 <!-- chronolog:begin region="cards" -->
 - [[Changes/Krea/2026-10-24-workspace-usage-by-member|Workspace usage by member]] · Pricing Model · Pricing
-- [[Changes/Krea/2026-10-24-video-upscale-picks-up-where-you-left-off|Video upscale picks up where you left off]] · Multimodal Input · Launch
+- [[Changes/Krea/2026-10-24-video-upscale-picks-up-where-you-left-off|Video upscale picks up where you left off]] · Reliability and Performance · Launch
 - [[Changes/Krea/2026-10-24-chatgpt-image-retired|ChatGPT Image retired]] · Image Generation · Policy
 - [[Changes/Krea/2026-10-24-reuse-parameters-on-the-video-tool-no-longer-crashes|Reuse parameters on the Video tool no longer crashes]] · Multimodal Input
 - [[Changes/Krea/2026-10-24-audio-tool-and-voice-cloning-for-everyone|Audio tool and voice cloning for everyone]] · Voice and Audio · Launch

@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 2c1664281d232a25e3f5a679fc2c4f1eb6f4a5eca3f9c866e5970e1d84cc255c
+machine_hash: 8aae0f87c593015c8af731da739c81fc560c7e146a19fbb41f5aebf91b659030
 product: replit
 product_name: Replit
 record:
@@ -55,6 +55,8 @@ type: change
 # Integrations
 
 **Replit** · 2026-07-03 · [[Themes/apps-integrations|Apps and Integrations]] · Launch · [Official source](https://docs.replit.com/updates/2026/07/03/changelog) · from [[Releases/Replit/replit-2026-07-03-2026-07-03-1318c060|Replit updates — 2026-07-03]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -67,7 +69,7 @@ type: change
 ## Also in this release
 
 - [[Changes/Replit/2026-07-03-downgrade-from-pro-to-core-in-one-step|Downgrade from Pro to Core in one step]] · Pricing Model
-- [[Changes/Replit/2026-07-03-the-redesigned-replit-desktop-app|The redesigned Replit Desktop App]] · Mobile and Desktop
+- [[Changes/Replit/2026-07-03-the-redesigned-replit-desktop-app|The redesigned Replit Desktop App]] · Agent Mode
 - [[Changes/Replit/2026-07-03-billing|Billing]] · Pricing Model
 - [[Changes/Replit/2026-07-03-sell-in-your-app-with-whop|Sell in your app with Whop]] · Agent Mode
 <!-- chronolog:end -->
@@ -82,7 +84,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

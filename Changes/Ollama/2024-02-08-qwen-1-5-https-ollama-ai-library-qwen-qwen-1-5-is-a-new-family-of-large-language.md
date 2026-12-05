@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: da25e9f73d0cc684aeed00c841fd331236993a443faca5165f6bd97ec53c5940
+machine_hash: c06470c73416489453fad0813166b80813c4909600edb17c872a421d4fadee79
 product: ollama
 product_name: Ollama
 record:
@@ -63,6 +63,8 @@ type: change
 # [Qwen 1.5](https://ollama.ai/library/qwen): Qwen 1.5 is a new family of large…
 
 **Ollama** · 2024-02-08 · [[Themes/model-support|Model Support]] · [Official source](https://github.com/ollama/ollama/releases/tag/v0.1.24) · from [[Releases/Ollama/ollama-2024-02-08-v0-1-24-github-140452510-40e59f00|v0.1.24]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,7 +89,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

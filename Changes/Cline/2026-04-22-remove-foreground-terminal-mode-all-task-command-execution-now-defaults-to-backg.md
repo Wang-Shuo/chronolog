@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 7fa762190a56473d08ed16af4f47e6575e97ad0df488ef363e72ea34ba7e7b12
+machine_hash: f5cd1ca4d90137cb9f500eabaa9aadc93b60b13a3f5e21f543950d4a8fdf92f2
 product: cline
 product_name: Cline
 record:
@@ -62,6 +62,8 @@ type: change
 # Remove foreground terminal mode
 
 **Cline** · 2026-04-22 · [[Themes/developer-workflow|Developer Workflow]] · [Official source](https://github.com/cline/cline/releases/tag/v3.80.0) · from [[Releases/Cline/cline-2026-04-22-v3-80-0-github-312385304-eee3574e|v3.80.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -88,7 +90,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
+- Earliest classified record in the tracked set (unreviewed): 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

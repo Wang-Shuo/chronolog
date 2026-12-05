@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: change
-machine_hash: 03b7dd99515af7f46d4257b8790a7cab38f58fd088e04560a828a2e7e88c05d0
+machine_hash: 579225de2215d7f6d6bb444fc2b7f95416848e2f4179208fec552b188cc19761
 product: openhands
 product_name: OpenHands
 record:
@@ -71,6 +71,8 @@ type: change
 # feat: tag Agent Canvas telemetry by deployment kind (OSS-13530)
 
 **OpenHands** · 2026-09-23 · [[Themes/file-data|Files and Data]] · [Official source](https://github.com/OpenHands/OpenHands/releases/tag/v1.23.0) · from [[Releases/OpenHands/openhands-2026-09-23-v1-23-0-github-394895769-626c8feb|v1.23.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -97,7 +99,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-in-document-export-there-s-a-field-where-the-user-can-add-the-number-of-seconds|Timecode offset]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-in-document-export-there-s-a-field-where-the-user-can-add-the-number-of-seconds|Timecode offset]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

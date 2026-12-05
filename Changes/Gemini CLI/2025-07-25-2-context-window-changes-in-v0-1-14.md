@@ -1,30 +1,20 @@
 ---
 card_id: gemini-cli-2025-07-25-407ab8
 date: '2025-07-25'
-description: 'Gemini CLI · 2025-07-25 · Context Window: 2 changes in Release v0.1.14
+description: 'Gemini CLI · 2025-07-25 · Other changes: 2 changes in Release v0.1.14
   — bug(ux): update context percentage when /clear command is run by @nsalerni in…'
-diffusion:
-  first_in_tracked: '[[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click
-    to select a range]]'
-  inference: No adoption, equivalence, or causation claim.
-  lag_days: 2137
-  relation: same-theme-chronology
-  role: later-observed
-  scope: tracked-products-only
-  theme: context-window
-  tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 70da06ebc40b47e9223863591dff1d2665ecc44af0eb08fc860d93b32750779c
+machine_hash: d45190db1067571e47221ac9ef22cc6d0deef559044a29967c625617d4d66ebc
 product: gemini-cli
 product_name: Gemini CLI
 record:
   card_id: gemini-cli-2025-07-25-407ab8
   comparison: ''
   date: '2025-07-25'
-  description: 'Gemini CLI — Release v0.1.14: 2 Context Window changes'
+  description: 'Gemini CLI — Release v0.1.14: 2 other changes'
   evidence:
   - quote: 'bug(ux): update context percentage when /clear command is run by @nsalerni
       in https://github.com/google-gemini/gemini-cli/pull/4162'
@@ -40,27 +30,22 @@ record:
   slug: 2-context-window-changes-in-v0-1-14
   source_release: gemini-cli-2025-07-25-v0-1-14-github-235287807-631ef7fa
   source_type: github_releases
-  theme: context-window
-  title: 2 Context Window changes in v0.1.14
+  theme: uncategorized
+  theme_resolution: semantic-boundary-review-v1
+  theme_review_reason: semantic boundary requires source-context review
+  title: 2 other changes in v0.1.14
   type: change
-related_changes:
-- '[[Changes/Gemini CLI/2025-07-19-2-context-window-changes-in-v0-1-13|2 Context Window
-  changes in v0.1.13]]'
-- "[[Changes/Open WebUI/2025-07-19-chat-preview-in-search-when-searching-chats-instantly-preview-results-in-context|\U0001F50E
-  Chat Preview in Search]]"
-- '[[Changes/Cline/2025-07-22-change-available-cerebras-models-modify-context-window-by-arafatkatze-in-https-g|Change
-  available Cerebras models + modify context window]]'
 source_release: '[[Releases/Gemini CLI/gemini-cli-2025-07-25-v0-1-14-github-235287807-631ef7fa|gemini-cli-2025-07-25-v0-1-14-github-235287807-631ef7fa]]'
 source_type: github_releases
-theme: context-window
-title: 2 Context Window changes in v0.1.14
+theme: uncategorized
+title: 2 other changes in v0.1.14
 type: change
 ---
 
 <!-- chronolog:begin region="header" -->
-# 2 Context Window changes in v0.1.14
+# 2 other changes in v0.1.14
 
-**Gemini CLI** · 2025-07-25 · [[Themes/context-window|Context Window]] · Digest · [Official source](https://github.com/google-gemini/gemini-cli/releases/tag/v0.1.14) · from [[Releases/Gemini CLI/gemini-cli-2025-07-25-v0-1-14-github-235287807-631ef7fa|Release v0.1.14]]
+**Gemini CLI** · 2025-07-25 · Other changes · Digest · [Official source](https://github.com/google-gemini/gemini-cli/releases/tag/v0.1.14) · from [[Releases/Gemini CLI/gemini-cli-2025-07-25-v0-1-14-github-235287807-631ef7fa|Release v0.1.14]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -92,16 +77,11 @@ Source: https://github.com/google-gemini/gemini-cli/releases/tag/v0.1.14
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Context Window
 
-- Earlier: 2025-07-22 · Cline · [[Changes/Cline/2025-07-22-change-available-cerebras-models-modify-context-window-by-arafatkatze-in-https-g|Change available Cerebras models + modify context window]]
-- Later: 2025-07-26 · Cline · [[Changes/Cline/2025-07-26-change-the-claude-code-max-output-tokens-by-barreirot-in-https-github-com-cline|Change the CLAUDE_CODE_MAX_OUTPUT_TOKENS]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
-## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 142c8feee2a259b1658c82dbe511637369cbbd58789a99e36ad400591dc0313c
+machine_hash: bab3719da77cbafa39333d969852e561e51a1ec7f430663b4eddb399a0d8339d
 product: notion
 product_name: Notion
 record:
@@ -65,6 +65,8 @@ type: change
 # Introducing: Tools & Craft, the Notion blog
 
 **Notion** · 2021-03-10 · [[Themes/collaboration|Collaboration]] · Launch · [Official source](https://www.notion.com/releases/2021-03-10) · from [[Releases/Notion/notion-2021-03-10-https-www-notion-com-releases-2021-03-10-8743b25a|Organize your shared pages 🧹]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -94,7 +96,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
+- Earliest classified record in the tracked set (unreviewed): 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

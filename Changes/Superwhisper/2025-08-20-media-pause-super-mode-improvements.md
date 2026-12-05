@@ -1,23 +1,23 @@
 ---
 card_id: superwhisper-2025-08-20-4330c9
 date: '2025-08-20'
-description: 'Superwhisper · 2025-08-20 · Music Generation: Pause music/video while
+description: 'Superwhisper · 2025-08-20 · Voice and Audio: Pause music/video while
   recording now works perfectly for sources'
 diffusion:
-  first_in_tracked: '[[Changes/Descript/2019-12-18-makes-it-easier-to-work-with-music-at-the-top-of-a-composition|Drag
-    pinned tracks into negative time -]]'
+  first_in_tracked: '[[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support
+    for Inline Notes]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 2072
+  lag_days: 2599
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
-  theme: music-generation
+  theme: voice
   tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 160b1e73bc29f1c7952a17b3d9a68fbc447fb5c5f81796a62dfd852eedc612bb
+machine_hash: 4ed0e1ec1f6ef73f9021cb6777e0f1992e6b6e6a1d8066b07bd1d3d6182c9344
 product: superwhisper
 product_name: Superwhisper
 record:
@@ -40,19 +40,23 @@ record:
   slug: media-pause-super-mode-improvements
   source_release: superwhisper-2025-08-20-macos-2-2-4-490b2112
   source_type: superwhisper_changelog
-  theme: music-generation
+  theme: voice
+  theme_resolution: evidence-bound-semantic-review-v1
+  theme_review:
+    rationale: Playback is paused during recording, unrelated to creating songs.
+    reviewed_on: '2026-11-10'
+    reviewer: Codex · archived-evidence semantic review
+    source_sha256: 9a522dd54abf76d695711440ae4ff293659e196ad80a8343889d506bb01e88ff
+    theme: voice
   title: Media Pause & Super Mode Improvements
   type: change
 related_changes:
-- '[[Changes/Suno/2025-06-03-stem-extraction-splits-your-track-into-up-to-12-clean-stems-vocals-drums-bass-an|Stem
-  Extraction : splits your track into up to 12 clean stems—vocals, drums, bass…]]'
-- '[[Changes/Suno/2025-06-03-extended-uploads-lets-you-bring-in-full-songs-up-to-8-mins-and-start-building-fr|Extended
-  Uploads : lets you bring in full songs (up to 8 mins) and start building…]]'
-- '[[Changes/Suno/2025-06-03-song-editor-you-can-reorder-rewrite-and-remake-your-track-section-by-section-dir|Song
-  Editor : you can reorder, rewrite, and remake your track section by section…]]'
+- '[[Changes/ElevenLabs/2025-08-20-voice-management|Voice Management]]'
+- '[[Changes/ElevenLabs/2025-08-20-speech-to-text|Speech to Text]]'
+- '[[Changes/Runway/2025-08-20-change-the-voice-of-your-performances-directly-from-within-the-act-two-interface|Voices]]'
 source_release: '[[Releases/Superwhisper/superwhisper-2025-08-20-macos-2-2-4-490b2112|superwhisper-2025-08-20-macos-2-2-4-490b2112]]'
 source_type: superwhisper_changelog
-theme: music-generation
+theme: voice
 title: Media Pause & Super Mode Improvements
 type: change
 ---
@@ -60,7 +64,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # Media Pause & Super Mode Improvements
 
-**Superwhisper** · 2025-08-20 · [[Themes/music-generation|Music Generation]] · Launch · [Official source](https://superwhisper.com/changelog?platform=macos) · from [[Releases/Superwhisper/superwhisper-2025-08-20-macos-2-2-4-490b2112|Superwhisper macOS 2.2.4]]
+**Superwhisper** · 2025-08-20 · [[Themes/voice|Voice and Audio]] · Launch · [Official source](https://superwhisper.com/changelog?platform=macos) · from [[Releases/Superwhisper/superwhisper-2025-08-20-macos-2-2-4-490b2112|Superwhisper macOS 2.2.4]]
+
+Theme classification reviewed: 2026-11-10 · Codex · archived-evidence semantic review. This is not a capability launch-date review.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -76,16 +82,16 @@ type: change
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Music Generation
+## Nearby in Voice and Audio
 
-- Earlier: 2025-06-03 · Suno · [[Changes/Suno/2025-06-03-song-editor-you-can-reorder-rewrite-and-remake-your-track-section-by-section-dir|Song Editor : you can reorder, rewrite, and remake your track section by section…]]
-- Later: 2025-09-22 · Suno · [[Changes/Suno/2025-09-22-introducing-hooks-a-new-way-to-bring-your-suno-songs-to-life-through-short-form|Introducing Hooks!]]
+- Earlier: 2025-08-20 · Runway · [[Changes/Runway/2025-08-20-change-the-voice-of-your-performances-directly-from-within-the-act-two-interface|Voices]]
+- Later: 2025-08-21 · Open WebUI · [[Changes/Open WebUI/2025-08-21-2-voice-and-audio-changes-in-v0-6-23|2 Voice and Audio changes in v0.6.23]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-12-18 · Descript · [[Changes/Descript/2019-12-18-makes-it-easier-to-work-with-music-at-the-top-of-a-composition|Drag pinned tracks into negative time -]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: fb2a23541b80bc078d30401eff7e98b9a68891fd77472a612fdaf20bc0f49ffd
+machine_hash: 553a3616a849624f7c32b71041b0c5c7e35f720c7175dc22c20e3c7504c8bdbf
 product: elevenlabs
 product_name: ElevenLabs
 record:
@@ -49,6 +49,7 @@ related_changes:
   Manage Org and Enterprise Plugins]]'
 source_release: '[[Releases/ElevenLabs/elevenlabs-2026-09-21-2026-09-21-6d2d4d80|elevenlabs-2026-09-21-2026-09-21-6d2d4d80]]'
 source_type: elevenlabs_changelog
+superseded: true
 theme: apps-integrations
 title: SDK releases
 type: change

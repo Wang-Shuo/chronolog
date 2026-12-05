@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 0685cf686c257afad61e039e2148ed2d3d820113e4ff2d364c62465143f92172
+machine_hash: 538ff2cd978d71e250baaf1cd3cc3af68724ed182a514e3bc430b047ba5a3509
 product: lovable
 product_name: Lovable
 record:
@@ -73,6 +73,8 @@ type: change
 # GPT Image 2.5 Flare and Sunburst for your app's AI features
 
 **Lovable** · 2026-09-15 · [[Themes/image-generation|Image Generation]] · Launch · [Official source](https://docs.lovable.dev/changelog) · from [[Releases/Lovable/lovable-2026-09-15-2026-09-15-6e6a8d9f|Lovable updates — 2026-09-15]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -99,7 +101,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-06-26 · Descript · [[Changes/Descript/2023-06-26-text-to-image-generation|Text-to-image generation]]
+- Earliest classified record in the tracked set (unreviewed): 2023-06-26 · Descript · [[Changes/Descript/2023-06-26-text-to-image-generation|Text-to-image generation]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

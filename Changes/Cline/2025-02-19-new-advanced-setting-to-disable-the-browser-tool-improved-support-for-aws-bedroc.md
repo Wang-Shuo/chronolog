@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 6dd83772886f897466e53217f25ecc25495736a81ae5f7524dc398422bc28b68
+machine_hash: bc98840a810f608573a23fc96939286ee5cd3ff9dcd41370b2b173c853c1c98f
 product: cline
 product_name: Cline
 record:
@@ -79,6 +79,8 @@ type: change
 # New advanced setting to disable the browser tool, improved support for AWS Bedrock…
 
 **Cline** · 2025-02-19 · [[Themes/context-window|Context Window]] · [Official source](https://github.com/cline/cline/releases/tag/v3.4.0) · from [[Releases/Cline/cline-2025-02-19-v3-4-0-github-201249725-2b8f1358|v3.4.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -99,13 +101,13 @@ type: change
 ## Nearby in Context Window
 
 - Earlier: 2025-02-18 · LM Studio · [[Changes/LM Studio/2025-02-18-use-the-new-visualize-accepted-draft-tokens-feature-to-watch-speculative-decodin|Use the new "Visualize accepted draft tokens" feature to watch speculative decoding…]]
-- Later: 2025-02-19 · Cursor · [[Changes/Cursor/2025-02-19-ui-refresh-phase-one-of-a-fresh-coat-of-paint-with-new-default-cursor-themes-des|UI refresh: Phase one of a fresh coat of paint with new default Cursor themes…]]
+- Later: 2025-02-20 · Gemini · [[Changes/Gemini/2025-02-20-document-upload-is-now-available-to-all-gemini-users|Document upload is now available to all Gemini users]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

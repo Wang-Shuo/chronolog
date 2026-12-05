@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 158359a7dae069bb2c2c675f8428add3d1e0cc4731199e4b4eb999f9b393e4d4
+machine_hash: a8b081f2806bb26f8882d7e777e48cf37650e72d402df1faed609fa42e1b290c
 product: gemini-cli
 product_name: Gemini CLI
 record:
@@ -73,6 +73,8 @@ type: change
 # 7 Developer Workflow changes in v0.7.0
 
 **Gemini CLI** · 2025-10-01 · [[Themes/developer-workflow|Developer Workflow]] · Digest · [Official source](https://github.com/google-gemini/gemini-cli/releases/tag/v0.7.0) · from [[Releases/Gemini CLI/gemini-cli-2025-10-01-v0-7-0-github-251548156-78585420|Release v0.7.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -118,7 +120,7 @@ Source: https://github.com/google-gemini/gemini-cli/releases/tag/v0.7.0
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
+- Earliest classified record in the tracked set (unreviewed): 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

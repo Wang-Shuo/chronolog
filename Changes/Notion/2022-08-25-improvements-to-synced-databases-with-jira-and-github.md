@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 01e46aff5ab6c7a4ad03256d4cd104a7f987b1eb307335ef81e19a7821b911e1
+machine_hash: c68d97bfb1db00797998cba78373fa4b1834f522df0da70307b75918a3adc2f8
 product: notion
 product_name: Notion
 record:
@@ -59,8 +59,7 @@ record:
   title: Improvements to Synced Databases with Jira and GitHub
   type: change
 related_changes:
-- '[[Changes/Raycast/2022-03-24-root-search-running-app-activity-indicator-now-respects-dock-s-show-indicator-fo|Root
-  Search: Running app activity indicator now respects Dock’s…]]'
+- '[[Changes/Raycast/2022-03-24-rich-extension-metadata|Rich Extension Metadata]]'
 - '[[Changes/Notion/2022-07-20-better-inline-link-previews|Better inline link previews]]'
 - '[[Changes/Raycast/2022-08-18-extensions-updater-parallelize-updates-and-provide-more-information-on-toast-whe|Extensions
   Updater: Parallelize updates and provide more information on toast…]]'
@@ -75,6 +74,8 @@ type: change
 # Improvements to Synced Databases with Jira and GitHub
 
 **Notion** · 2022-08-25 · [[Themes/apps-integrations|Apps and Integrations]] · [Official source](https://www.notion.com/releases/2022-08-25) · from [[Releases/Notion/notion-2022-08-25-https-www-notion-com-releases-2022-08-25-3c4bbec4|Easier database editing & more]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -106,7 +107,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

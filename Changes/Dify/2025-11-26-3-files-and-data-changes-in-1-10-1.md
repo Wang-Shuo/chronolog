@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 0f7526158ae8fcd683d341925b43fc828ed234c02868b284d4d38f117338c843
+machine_hash: 03b5bd058d17beb069ce17b8b92d39251b5b9e37b6cf3f28f74b571b5697459a
 product: dify
 product_name: Dify
 record:
@@ -66,6 +66,8 @@ type: change
 # 3 Files and Data changes in 1.10.1
 
 **Dify** · 2025-11-26 · [[Themes/file-data|Files and Data]] · Digest · [Official source](https://github.com/langgenius/dify/releases/tag/1.10.1) · from [[Releases/Dify/dify-2025-11-26-1-10-1-github-265397441-2aafa784|v1.10.1 – Multi-Database Era Begins: MySQL Joins the Family]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -106,7 +108,7 @@ Source: https://github.com/langgenius/dify/releases/tag/1.10.1
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-in-document-export-there-s-a-field-where-the-user-can-add-the-number-of-seconds|Timecode offset]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-in-document-export-there-s-a-field-where-the-user-can-add-the-number-of-seconds|Timecode offset]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

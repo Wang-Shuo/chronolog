@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: change
-machine_hash: 2d7795bd63819bbe24e62b554711286e298b7546be11a9f5d4337bd8971acd7c
+machine_hash: c978d63d1e3c3aafb95db503f84e484756f427fd5a6d26a9489bd4b7378b58d6
 product: anythingllm
 product_name: AnythingLLM
 record:
@@ -70,6 +70,8 @@ type: change
 # Agent system prompt passthrough + user context awareness
 
 **AnythingLLM** · 2025-10-09 · [[Themes/context-window|Context Window]] · [Official source](https://github.com/Mintplex-Labs/anything-llm/releases/tag/v1.9.0) · from [[Releases/AnythingLLM/anythingllm-2025-10-09-v1-9-0-github-253490461-30425365|AnythingLLM v1.9.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -82,12 +84,11 @@ type: change
 ## Also in this release
 
 - [[Changes/AnythingLLM/2025-10-09-2-files-and-data-changes-in-v1-9-0|2 Files and Data changes in v1.9.0]] · Files and Data
-- [[Changes/AnythingLLM/2025-10-09-video-src-https-github-com-user-attachments-assets-fbbfab37-e1b0-442b-b7d4-277aa|video…]] · Multimodal Input
-- [[Changes/AnythingLLM/2025-10-09-10-agent-mode-changes-in-v1-9-0|10 Agent Mode changes in v1.9.0]] · Agent Mode
 - [[Changes/AnythingLLM/2025-10-09-2-apps-and-integrations-changes-in-v1-9-0|2 Apps and Integrations changes in v1.9.0]] · Apps and Integrations
 - [[Changes/AnythingLLM/2025-10-09-add-support-for-simple-sso-no-login-redirect-config-setting-by-timothycarambat-i|Add support for SIMPLE_SSO_NO_LOGIN_REDIRECT config setting]] · Account and Access
 - [[Changes/AnythingLLM/2025-10-09-7-model-support-changes-in-v1-9-0|7 Model Support changes in v1.9.0]] · Model Support
 - [[Changes/AnythingLLM/2025-10-09-28-other-changes-in-v1-9-0|28 other changes in v1.9.0]] · Other changes
+- [[Changes/AnythingLLM/2025-10-09-10-agent-mode-changes-in-v1-9-0|10 other changes in v1.9.0]] · Other changes
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
@@ -100,7 +101,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

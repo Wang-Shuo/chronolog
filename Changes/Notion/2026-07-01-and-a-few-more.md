@@ -1,24 +1,24 @@
 ---
 card_id: notion-2026-07-01-99258c
 date: '2026-07-01'
-description: 'Notion · 2026-07-01 · Agent Mode: Custom Agents for Slack Enterprise
-  Grid : Custom Agents now work across your full Slack org. Talk to your sales rep
-  or learn…'
+description: 'Notion · 2026-07-01 · Apps and Integrations: Custom Agents for Slack
+  Enterprise Grid : Custom Agents now work across your full Slack org. Talk to your
+  sales…'
 diffusion:
-  first_in_tracked: '[[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents,
-    new docs]]'
+  first_in_tracked: '[[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If
+    you have a recording with each speaker with a different microphone, or saved…]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 1091
+  lag_days: 2756
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
-  theme: agent-mode
+  theme: apps-integrations
   tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 35c3c3657fef6e8b3119de31c3ab73ffc3efd1f75846bbbbff8e4982198f9de1
+machine_hash: da9811ff4f6dd2e6cbe80f230b9b12f10b479fc6bc01610448a952d39b9c59c0
 product: notion
 product_name: Notion
 record:
@@ -58,19 +58,20 @@ record:
   slug: and-a-few-more
   source_release: notion-2026-07-01-https-www-notion-com-releases-2026-07-01-6813fa59
   source_type: notion_changelog
-  theme: agent-mode
+  theme: apps-integrations
+  theme_resolution: semantic-boundary-review-v1
   title: And a few more …
   type: change
 related_changes:
-- '[[Changes/Microsoft 365 Copilot/2026-07-01-customize-employee-self-service-agent-landing-page-web-microsoft-365-copilot-app|Customize
-  employee self-service agent landing page Web (Microsoft 365 Copilot app)]]'
-- '[[Changes/Notion/2026-07-01-add-interactive-html-blocks-to-your-notion-docs|Add
-  interactive HTML blocks to your Notion docs]]'
-- '[[Changes/Notion/2026-07-01-your-notion-agents-now-speak-microsoft|Your Notion
-  Agents now speak Microsoft]]'
+- '[[Changes/Krea/2026-07-01-media-url-inputs-are-consistent-across-the-api|Media
+  URL inputs are consistent across the API]]'
+- '[[Changes/Krea/2026-07-01-choose-a-workspace-when-connecting-to-mcp|Choose a workspace
+  when connecting to MCP]]'
+- '[[Changes/Notion/2026-07-01-five-new-mcp-connections-for-custom-agents|Five new
+  MCP connections for Custom Agents]]'
 source_release: '[[Releases/Notion/notion-2026-07-01-https-www-notion-com-releases-2026-07-01-6813fa59|notion-2026-07-01-https-www-notion-com-releases-2026-07-01-6813fa59]]'
 source_type: notion_changelog
-theme: agent-mode
+theme: apps-integrations
 title: And a few more …
 type: change
 ---
@@ -78,7 +79,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # And a few more …
 
-**Notion** · 2026-07-01 · [[Themes/agent-mode|Agent Mode]] · Launch · [Official source](https://www.notion.com/releases/2026-07-01) · from [[Releases/Notion/notion-2026-07-01-https-www-notion-com-releases-2026-07-01-6813fa59|Notion 3.6: External Agents, HTML blocks, and more]]
+**Notion** · 2026-07-01 · [[Themes/apps-integrations|Apps and Integrations]] · Launch · [Official source](https://www.notion.com/releases/2026-07-01) · from [[Releases/Notion/notion-2026-07-01-https-www-notion-com-releases-2026-07-01-6813fa59|Notion 3.6: External Agents, HTML blocks, and more]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -113,16 +116,16 @@ type: change
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Agent Mode
+## Nearby in Apps and Integrations
 
-- Earlier: 2026-07-01 · Microsoft 365 Copilot · [[Changes/Microsoft 365 Copilot/2026-07-01-customize-employee-self-service-agent-landing-page-web-microsoft-365-copilot-app|Customize employee self-service agent landing page Web (Microsoft 365 Copilot app)]]
-- Later: 2026-07-02 · Runway · [[Changes/Runway/2026-07-02-introducing-agent-skills-build-an-ad-campaign-create-a-commercial-localize-your|Runway Agent Skills]]
+- Earlier: 2026-07-01 · Krea · [[Changes/Krea/2026-07-01-choose-a-workspace-when-connecting-to-mcp|Choose a workspace when connecting to MCP]]
+- Later: 2026-07-02 · Claude Code · [[Changes/Claude Code/2026-07-02-stacked-slash-skill-invocations-like-skill-a-skill-b-do-xyz-now-load-all-leading|Stacked slash-skill invocations like /skill-a /skill-b do XYZ now load all leading…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

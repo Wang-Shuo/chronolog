@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 0e2c0235f34fb6b6932d275fbb9c40691b0ad79a7564283d0f6914c123acb7ea
+machine_hash: f8b3e3438472419ee4a923fb5cd1b42fd37e0c09013e1fe6a3c827095e80a922
 product: google-antigravity
 product_name: Google Antigravity
 record:
@@ -63,6 +63,8 @@ type: change
 # This release fixes the license picker shown during onboarding, which could grow…
 
 **Google Antigravity** · 2026-10-13 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://antigravity.google/releases?tab=hub&version=2.23.1) · from [[Releases/Google Antigravity/google-antigravity-2026-10-13-rel-hub-2-23-1-cadd0e13|HUB v2.23.1 — Fix for the license picker during sign-in]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -85,7 +87,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

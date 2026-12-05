@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: afbc2946a6891e6a9a634cef984db1892b1e841e309e81eed5d8387d0e9628dc
+machine_hash: deda77b11f0d3f4a0ce094c7d59f8e7139eaf805455a063073250b281279d1b1
 product: midjourney
 product_name: Midjourney
 record:
@@ -64,6 +64,8 @@ type: change
 # We're trying to both improve performance and just generally investigate…
 
 **Midjourney** · 2026-10-08 · [[Themes/reliability-performance|Reliability and Performance]] · [Official source](https://updates.midjourney.com/testing-thinking-mode/) · from [[Releases/Midjourney/midjourney-2026-10-08-https-updates-midjourney-com-testing-thinking-mode-b4049203|Testing Thinking Mode]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -93,7 +95,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

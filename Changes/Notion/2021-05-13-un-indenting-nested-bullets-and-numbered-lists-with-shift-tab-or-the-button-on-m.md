@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: f1e213c0bbc48f7c29ab0dabd587f6e2ee601fcdcfa1b51bb577d6b2aa1042ab
+machine_hash: 189f033195cb003c0b2039ccd2b52c980e079da38a02dec747ef693d5e777f12
 product: notion
 product_name: Notion
 record:
@@ -66,6 +66,8 @@ type: change
 # Un-indenting nested bullets and numbered lists with Shift + Tab or the |← button…
 
 **Notion** · 2021-05-13 · [[Themes/editor-experience|Editor Experience]] · [Official source](https://www.notion.com/releases/2021-05-13) · from [[Releases/Notion/notion-2021-05-13-https-www-notion-com-releases-2021-05-13-33c4406d|Start building with the API 👷🏻♀️👷🏾♂️]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -96,7 +98,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

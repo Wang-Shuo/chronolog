@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: policy
-machine_hash: 492cebf2f949f576fd99c437bdc17476fb3df8963eb6cfa0e2a456543eac22d5
+machine_hash: 3f400ae7aef24e32d6a38a0204830c7e30ea5778dce643b02f3e41da70072f0f
 product: google-antigravity
 product_name: Google Antigravity
 record:
@@ -67,12 +67,12 @@ record:
   title: Model quota screen and agent security fixes
   type: change
 related_changes:
-- '[[Changes/Claude Code/2026-06-22-2-safety-and-privacy-changes-in-v2-1-186|2 Safety
-  and Privacy changes in v2.1.186]]'
 - '[[Changes/Codex CLI/2026-06-22-12-safety-and-privacy-changes-in-rust-v0-142-0|12
   Safety and Privacy changes in rust-v0.142.0]]'
 - '[[Changes/Google Antigravity/2026-06-22-fixed-agent-permission-issue-fixed-the-bug-where-changes-to-the-agent-security-m|Fixed
   Agent Permission Issue]]'
+- '[[Changes/Google Antigravity/2026-06-22-new-entries-in-the-sensitive-paths-list-vscode-and-cache-are-now-recognized-as-s|New
+  entries in the sensitive paths list]]'
 source_release: '[[Releases/Google Antigravity/google-antigravity-2026-06-22-rel-ide-2-1-1-6777845b|google-antigravity-2026-06-22-rel-ide-2-1-1-6777845b]]'
 source_type: antigravity_changelog
 theme: safety-privacy
@@ -84,6 +84,8 @@ type: change
 # Model quota screen and agent security fixes
 
 **Google Antigravity** · 2026-06-22 · [[Themes/safety-privacy|Safety and Privacy]] · Policy · [Official source](https://antigravity.google/releases?tab=ide&version=2.1.1) · from [[Releases/Google Antigravity/google-antigravity-2026-06-22-rel-ide-2-1-1-6777845b|IDE v2.1.1 — Model quota screen and agent security fixes]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -98,7 +100,7 @@ type: change
 - [[Changes/Google Antigravity/2026-06-22-2-apps-and-integrations-changes-in-ide-v2-1-1-model-quota-screen|2 Apps and Integrations changes in IDE v2.1.1 — Model quota screen…]] · Apps and Integrations
 - [[Changes/Google Antigravity/2026-06-22-fixed-agent-permission-issue-fixed-the-bug-where-changes-to-the-agent-security-m|Fixed Agent Permission Issue]] · Safety and Privacy
 - [[Changes/Google Antigravity/2026-06-22-quota-screen-redesign-clearer-unambiguous-view-into-used-versus-remaining-credit|Quota screen redesign]] · Pricing Model
-- [[Changes/Google Antigravity/2026-06-22-new-entries-in-the-sensitive-paths-list-vscode-and-cache-are-now-recognized-as-s|New entries in the sensitive paths list]] · Agent Mode
+- [[Changes/Google Antigravity/2026-06-22-new-entries-in-the-sensitive-paths-list-vscode-and-cache-are-now-recognized-as-s|New entries in the sensitive paths list]] · Safety and Privacy
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
@@ -111,7 +113,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

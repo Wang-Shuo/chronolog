@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: launch
-machine_hash: bd6715cc1b826516b260b54d91e4f8f2889563a84612583f11c53ac10834e2bd
+machine_hash: d47ba9ef2a51d3893fb31bf899af148be987d9e5ae8b1e97270b006e94c7e2fe
 product: notion
 product_name: Notion
 record:
@@ -85,6 +85,8 @@ type: change
 # Your Notion Agent has new Skills, integrations … and you can talk to it!
 
 **Notion** · 2026-04-14 · [[Themes/developer-workflow|Developer Workflow]] · Launch · [Official source](https://www.notion.com/releases/2026-04-14) · from [[Releases/Notion/notion-2026-04-14-https-www-notion-com-releases-2026-04-14-ea5c0ba5|Notion 3.4, part 2]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -125,7 +127,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
+- Earliest classified record in the tracked set (unreviewed): 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

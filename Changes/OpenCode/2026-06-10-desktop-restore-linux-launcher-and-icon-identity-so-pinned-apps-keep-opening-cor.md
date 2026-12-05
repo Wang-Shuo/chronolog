@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: bdd946f8ee056ffc761d7a4cfcf7545a52b647dd75674c029ba4bb536ecc5915
+machine_hash: 071bf989362d2a34451a9202af3eff07de61d2422b4258d314fbecba02669761
 product: opencode
 product_name: OpenCode
 record:
@@ -71,6 +71,8 @@ type: change
 # Desktop Restore Linux launcher and icon identity so pinned apps keep opening correctly
 
 **OpenCode** · 2026-06-10 · [[Themes/mobile-desktop|Mobile and Desktop]] · [Official source](https://opencode.ai/changelog/v1.17.2) · from [[Releases/OpenCode/opencode-2026-06-10-v1-17-2-6fc29d82|v1.17.2]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -97,7 +99,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

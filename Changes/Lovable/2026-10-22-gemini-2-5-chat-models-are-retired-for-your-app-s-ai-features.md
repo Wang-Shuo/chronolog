@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: policy
-machine_hash: 75803728823cfd3d42d92d2e51135e868e9879880bd6f7dc4875c83a9391459e
+machine_hash: 3e603a1a734c15388e6f6eb7234183b2a193aa0afed24adb50a6e785ca132c06
 product: lovable
 product_name: Lovable
 record:
@@ -77,6 +77,8 @@ type: change
 # Gemini 2.5 chat models are retired for your app's AI features
 
 **Lovable** · 2026-10-22 · [[Themes/model-support|Model Support]] · Policy · [Official source](https://docs.lovable.dev/changelog) · from [[Releases/Lovable/lovable-2026-10-22-2026-10-22-f21f7743|Lovable updates — 2026-10-22]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -101,7 +103,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

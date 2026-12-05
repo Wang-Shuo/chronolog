@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: launch
-machine_hash: b9b5bf1192eff184b11c1e70c44a075ba3b1e0f397bac35971a87691e124bd17
+machine_hash: a06082d8894c34444e1e08af03b2860773198d08d1dd58971f2c7c3d286b60ea
 product: replit
 product_name: Replit
 record:
@@ -64,6 +64,8 @@ type: change
 # Node.js security patch
 
 **Replit** · 2026-01-16 · [[Themes/safety-privacy|Safety and Privacy]] · Launch · [Official source](https://docs.replit.com/updates/2026/01/16/changelog) · from [[Releases/Replit/replit-2026-01-16-2026-01-16-d287c407|Replit updates — 2026-01-16]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -75,7 +77,7 @@ type: change
 <!-- chronolog:begin region="context" -->
 ## Also in this release
 
-- [[Changes/Replit/2026-01-16-mobile-apps-on-replit|Mobile Apps on Replit]] · Mobile and Desktop
+- [[Changes/Replit/2026-01-16-mobile-apps-on-replit|Mobile Apps on Replit]] · Pricing Model
 - [[Changes/Replit/2026-01-16-redesigned-tool-calls-ui-in-agent-chat|Redesigned tool calls UI in Agent chat]] · Agent Mode
 <!-- chronolog:end -->
 
@@ -89,7 +91,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

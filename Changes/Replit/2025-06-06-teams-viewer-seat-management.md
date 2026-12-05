@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 19965e1dd8ec384c243dcd0a010581dbc3a260438875ff4a3c50c635481b3315
+machine_hash: 83e596d17fea3be91d395f5c5228a2c7d3e1c5cb526b08ca100d28aa6dabae23
 product: replit
 product_name: Replit
 record:
@@ -64,6 +64,8 @@ type: change
 # Teams viewer seat management
 
 **Replit** · 2025-06-06 · [[Themes/collaboration|Collaboration]] · Launch · [Official source](https://docs.replit.com/updates/2025/06/06/changelog) · from [[Releases/Replit/replit-2025-06-06-2025-06-06-4525a97e|Replit updates — 2025-06-06]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -91,7 +93,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
+- Earliest classified record in the tracked set (unreviewed): 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

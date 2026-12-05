@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 72c4f108101b5131d07576720b0f8db9c10a5b72bf8e81a75e06ade0586408be
+machine_hash: 6edf749eebc0269b5c23ffade80aa65cf5fccda10341acb721820923945b3229
 product: elevenlabs
 product_name: ElevenLabs
 record:
@@ -43,10 +43,10 @@ record:
   title: Speech to Text
   type: change
 related_changes:
-- '[[Changes/Superwhisper/2026-03-31-2-voice-and-audio-changes-in-superwhisper-windows-1-3-5|2
-  Voice and Audio changes in Superwhisper Windows 1.3.5]]'
-- '[[Changes/Superwhisper/2026-03-31-add-vad-state-reset-should-resolve-repeated-no-voice-found-errors|Add
-  VAD state reset, should resolve repeated "no voice found" errors]]'
+- '[[Changes/Wispr Flow/2026-03-31-mouse-flow-dictate-with-your-mouse-desktop|Mouse
+  Flow: Dictate With Your Mouse (Desktop)]]'
+- '[[Changes/Wispr Flow/2026-03-31-dictionary-upgrades-desktop|Dictionary Upgrades
+  (Desktop)]]'
 - '[[Changes/Wispr Flow/2026-03-31-context-aware-dictation-android|Context-Aware Dictation
   (Android)]]'
 source_release: '[[Releases/ElevenLabs/elevenlabs-2026-04-01-2026-04-01-d4336c3f|elevenlabs-2026-04-01-2026-04-01-d4336c3f]]'
@@ -60,6 +60,8 @@ type: change
 # Speech to Text
 
 **ElevenLabs** · 2026-04-01 · [[Themes/voice|Voice and Audio]] · Launch · [Official source](https://elevenlabs.io/docs/changelog/2026/4/1) · from [[Releases/ElevenLabs/elevenlabs-2026-04-01-2026-04-01-d4336c3f|ElevenLabs updates — 2026-04-01]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -77,13 +79,12 @@ type: change
 - [[Changes/ElevenLabs/2026-04-01-elevenagents|ElevenAgents]] · Agent Mode
 - [[Changes/ElevenLabs/2026-04-01-elevenagents-2b20f8|ElevenAgents]] · Apps and Integrations
 - [[Changes/ElevenLabs/2026-04-01-javascript-sdk|JavaScript SDK]] · Multimodal Input
-- [[Changes/ElevenLabs/2026-04-01-packages|Packages]] · Agent Mode
-- [[Changes/ElevenLabs/2026-04-01-voices|Voices]] · Voice and Audio
+- [[Changes/ElevenLabs/2026-04-01-packages|Packages]] · Apps and Integrations
+- [[Changes/ElevenLabs/2026-04-01-voices|Voices]] · Collaboration
 - [[Changes/ElevenLabs/2026-04-01-voices-7b77ff|Voices]] · Voice and Audio
 - [[Changes/ElevenLabs/2026-04-01-speech-to-text-8868d1|Speech to Text]] · Voice and Audio
 - [[Changes/ElevenLabs/2026-04-01-new-endpoints|New Endpoints]] · Agent Mode
 - [[Changes/ElevenLabs/2026-04-01-music|Music]] · Multimodal Input
-- [[Changes/ElevenLabs/2026-04-01-sdk-releases|SDK Releases]] · Apps and Integrations
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
@@ -96,7 +97,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

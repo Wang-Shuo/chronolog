@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 5225ebf014667dfb7f266940a6a6b3a0077964d5b0b9bb93d23bf3c141dfb2fb
+machine_hash: 0829c3845aa0bb860117fe58afcc3cb46118514a40a880e81ddb445ee4b08796
 product: raycast
 product_name: Raycast
 record:
@@ -48,10 +48,10 @@ record:
   title: 3 Interface Experience changes in Raycast macos 2.6
   type: change
 related_changes:
-- '[[Changes/Devin/2026-10-05-keyboard-shortcuts-and-command-palette|Keyboard Shortcuts
-  and Command Palette]]'
 - '[[Changes/GitHub Copilot CLI/2026-10-05-add-a-pre-conversation-ctrl-e-environment-picker-to-switch-between-local-and-clo|Add
   a pre-conversation Ctrl+E environment picker to switch between local and cloud runs]]'
+- '[[Changes/Raycast/2026-10-05-root-search-added-direct-search-results-for-more-settings-including-accessibilit|Root
+  Search : Added direct search results for more settings, including Accessibility…]]'
 - '[[Changes/Raycast/2026-10-05-2-interface-experience-changes-in-raycast-windows-2-6|2
   Interface Experience changes in Raycast windows 2.6]]'
 source_release: '[[Releases/Raycast/raycast-2026-10-05-macos-2-6-9acb3bc3|raycast-2026-10-05-macos-2-6-9acb3bc3]]'
@@ -65,6 +65,8 @@ type: change
 # 3 Interface Experience changes in Raycast macos 2.6
 
 **Raycast** · 2026-10-05 · [[Themes/interface-experience|Interface Experience]] · Digest · [Official source](https://www.raycast.com/changelog/macos/2-6) · from [[Releases/Raycast/raycast-2026-10-05-macos-2-6-9acb3bc3|Raycast macos 2.6]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -82,9 +84,9 @@ Source: https://www.raycast.com/changelog/macos/2-6
 <!-- chronolog:begin region="context" -->
 ## Also in this release
 
-- [[Changes/Raycast/2026-10-05-file-search-the-file-indexer-uses-about-60-less-memory-when-it-updates-its-index|File Search : The file indexer uses about 60% less memory when it updates its index]] · Memory and Personalization
+- [[Changes/Raycast/2026-10-05-file-search-the-file-indexer-uses-about-60-less-memory-when-it-updates-its-index|File Search : The file indexer uses about 60% less memory when it updates its index]] · Reliability and Performance
 - [[Changes/Raycast/2026-10-05-2-pricing-model-changes-in-raycast-macos-2-6|2 Pricing Model changes in Raycast macos 2.6]] · Pricing Model
-- [[Changes/Raycast/2026-10-05-root-search-added-direct-search-results-for-more-settings-including-accessibilit|Root Search : Added direct search results for more settings, including Accessibility…]] · Accessibility and Localization
+- [[Changes/Raycast/2026-10-05-root-search-added-direct-search-results-for-more-settings-including-accessibilit|Root Search : Added direct search results for more settings, including Accessibility…]] · Interface Experience
 - [[Changes/Raycast/2026-10-05-auto-model|Auto Model]] · Model Support
 - [[Changes/Raycast/2026-10-05-2-developer-workflow-changes-in-raycast-macos-2-6|2 Developer Workflow changes in Raycast macos 2.6]] · Developer Workflow
 - [[Changes/Raycast/2026-10-05-extensions-clarified-how-uninstalling-an-extension-affects-its-settings-and-data-af387a|Extensions : Clarified how uninstalling an extension affects its settings and data…]] · Apps and Integrations
@@ -103,7 +105,7 @@ Source: https://www.raycast.com/changelog/macos/2-6
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

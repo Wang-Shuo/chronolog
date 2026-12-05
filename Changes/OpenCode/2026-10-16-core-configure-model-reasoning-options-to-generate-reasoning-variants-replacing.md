@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: aaadbc55d5542e8efd777d920011d1af1000d8725a6a2c21c7b3eb6e7f5a3ea8
+machine_hash: 362dd3fdd367a7785ceb34c9a2f9af4a943996fadf2386f93e76465a0a67b74e
 product: opencode
 product_name: OpenCode
 record:
@@ -63,6 +63,8 @@ type: change
 # Core Configure model reasoning options to generate reasoning variants, replacing…
 
 **OpenCode** · 2026-10-16 · [[Themes/model-support|Model Support]] · [Official source](https://opencode.ai/changelog/v1.19.3) · from [[Releases/OpenCode/opencode-2026-10-16-v1-19-3-4b0c6ce1|v1.19.3 + 1]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,7 +89,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

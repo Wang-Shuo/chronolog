@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 67944587410b6e55a504018339d8e929cac53805a72efec6e49511d6690e3a72
+machine_hash: b190a41f9156a75a5a87de55a49a278d6a9be5ec7dd02099b3664c690dd6ed3c
 product: cursor
 product_name: Cursor
 record:
@@ -60,6 +60,8 @@ type: change
 # API Key input box is now a password type
 
 **Cursor** · 2023-08-30 · [[Themes/safety-privacy|Safety and Privacy]] · [Official source](https://cursor.com/changelog/0-9-0) · from [[Releases/Cursor/cursor-2023-08-30-0-9-0-https-cursor-com-changelog-0-9-0-1c913df4|Auditable codebase context, VS Code left bar]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -85,7 +87,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

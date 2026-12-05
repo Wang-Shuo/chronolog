@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 393c6966e4fa0fadfc8554df8ef23f5782d1cc569f7c7ac525c9a88e91918b60
+machine_hash: 5c841e6dd6e64623e108df476d86dc4d56dc934b696e605174eeabf39b8b63b0
 product: opencode
 product_name: OpenCode
 record:
@@ -73,6 +73,8 @@ type: change
 # Core GPT-5.5 with OpenAI OAuth now uses the correct context limits to avoid…
 
 **OpenCode** · 2026-04-25 · [[Themes/model-support|Model Support]] · [Official source](https://opencode.ai/changelog/v1.14.25) · from [[Releases/OpenCode/opencode-2026-04-25-v1-14-25-1d475c00|v1.14.25]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -98,7 +100,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

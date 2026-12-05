@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 22679a63942354b970b615e80897d841cfb6bfbfea614d1f5b97b5aade358376
+machine_hash: 47d6dd99005923aeb4ee6e2dc2a42dfdd4bb68742c83d3616df5b94fe78683f8
 product: chatgpt
 product_name: ChatGPT
 record:
@@ -69,6 +69,8 @@ type: change
 # Improved display and faster streaming of conversations and message menu actions
 
 **ChatGPT** · 2025-03-18 · [[Themes/reliability-performance|Reliability and Performance]] · [Official source](https://help.openai.com/en/articles/6825453-chatgpt-release-notes#ios-app) · from [[Releases/ChatGPT/chatgpt-2025-03-18-ios-app-6a42bb0f|iOS App]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -95,7 +97,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

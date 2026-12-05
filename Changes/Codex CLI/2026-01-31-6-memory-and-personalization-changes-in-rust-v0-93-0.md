@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: bbfbdfb325f829ccc68abbedb458132f0975a40e12b49d636f580f55599fe603
+machine_hash: ff3963612f98707e082649cff9893b2365a2155861cdc576016434c4353ae6d3
 product: codex-cli
 product_name: Codex CLI
 record:
@@ -50,12 +50,11 @@ record:
   title: 6 Memory and Personalization changes in rust-v0.93.0
   type: change
 related_changes:
-- '[[Changes/Microsoft 365 Copilot/2026-01-27-improve-relevance-and-personalization-by-connecting-user-identities-across-data|Improve
-  relevance and personalization by connecting user identities across data…]]'
 - '[[Changes/OpenCode/2026-01-28-2-memory-and-personalization-changes-in-v1-1-37|2
   Memory and Personalization changes in v1.1.37]]'
 - '[[Changes/GitHub Copilot CLI/2026-01-30-better-handle-large-results-from-grep-and-glob-tools-to-avoid-memory-issues|Better
   handle large results from grep and glob tools to avoid memory issues]]'
+- '[[Changes/Windsurf/2026-01-30-arena-mode|Arena Mode]]'
 source_release: '[[Releases/Codex CLI/codex-cli-2026-01-31-rust-v0-93-0-github-281755443-684a63d8|codex-cli-2026-01-31-rust-v0-93-0-github-281755443-684a63d8]]'
 source_type: github_releases
 theme: memory
@@ -67,6 +66,8 @@ type: change
 # 6 Memory and Personalization changes in rust-v0.93.0
 
 **Codex CLI** · 2026-01-31 · [[Themes/memory|Memory and Personalization]] · Digest · [Official source](https://github.com/openai/codex/releases/tag/rust-v0.93.0) · from [[Releases/Codex CLI/codex-cli-2026-01-31-rust-v0-93-0-github-281755443-684a63d8|0.93.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -110,14 +111,14 @@ Source: https://github.com/openai/codex/releases/tag/rust-v0.93.0
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Memory and Personalization
 
-- Earlier: 2026-01-30 · GitHub Copilot CLI · [[Changes/GitHub Copilot CLI/2026-01-30-better-handle-large-results-from-grep-and-glob-tools-to-avoid-memory-issues|Better handle large results from grep and glob tools to avoid memory issues]]
+- Earlier: 2026-01-30 · Windsurf · [[Changes/Windsurf/2026-01-30-arena-mode|Arena Mode]]
 - Later: 2026-02-02 · Codex CLI · [[Changes/Codex CLI/2026-02-02-7-memory-and-personalization-changes-in-rust-v0-94-0|7 Memory and Personalization changes in rust-v0.94.0]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-20 · ChatGPT · [[Changes/ChatGPT/2023-07-20-we-re-starting-to-roll-out-custom-instructions-giving-you-more-control-over-chat-37833c|Custom instructions are rolling out in beta]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-20 · ChatGPT · [[Changes/ChatGPT/2023-07-20-we-re-starting-to-roll-out-custom-instructions-giving-you-more-control-over-chat-37833c|Custom instructions are rolling out in beta]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

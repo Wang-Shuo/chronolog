@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: f419745f5a6f1b9d5a56ae8fcf89b7ddb71b7e3f03d04c9fdbcd0bf567d2dc57
+machine_hash: 0180958b269586681eae6fb983ce671c54ac75ac2947b30114fff011ba5d2975
 product: github-copilot-cli
 product_name: GitHub Copilot CLI
 record:
@@ -58,6 +58,8 @@ type: change
 # Add /compact, /context, /usage, and /env slash commands for ACP sessions
 
 **GitHub Copilot CLI** · 2026-04-28 · [[Themes/context-window|Context Window]] · [Official source](https://github.com/github/copilot-cli/releases/tag/v1.0.39) · from [[Releases/GitHub Copilot CLI/github-copilot-cli-2026-04-28-v1-0-39-github-314909937-07cfd993|1.0.39]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -85,7 +87,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

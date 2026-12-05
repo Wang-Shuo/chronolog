@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: bf00534ab9879c59878b87102b4b473a4c539afe33d92733de9aae6590ba3571
+machine_hash: 090b1f03289c48d810bc0b22c47e19ab85fa017968efc268022688e0718c6010
 product: qoder
 product_name: Qoder
 record:
@@ -61,6 +61,8 @@ type: change
 # Improved the hook mechanism for Enterprise usage analytics, making statistics more…
 
 **Qoder** · 2026-09-26 · [[Themes/enterprise-admin|Enterprise and Administration]] · [Official source](https://changelog.qoder.com/app#0.4.3) · from [[Releases/Qoder/qoder-2026-09-26-0-4-3-c7382901|Qoder 0.4.3]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -83,7 +85,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
+- Earliest classified record in the tracked set (unreviewed): 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: d535d9761828203d47ee39703ef6623dd0b54989887990fb66b7a3d43a198845
+machine_hash: ca24a68a3e7b00c5184c09be3edb7fa252194c5b588e79ae743823c5a2bd66e9
 product: devin
 product_name: Devin
 record:
@@ -62,6 +62,8 @@ type: change
 # Network Access Request Outcomes in Teams
 
 **Devin** · 2026-10-30 · [[Themes/collaboration|Collaboration]] · Launch · [Official source](https://docs.devin.ai/release-notes/2026) · from [[Releases/Devin/devin-2026-10-30-2026-10-30-8c94fa6c|Devin updates — 2026-10-30]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -81,7 +83,6 @@ type: change
 - [[Changes/Devin/2026-10-30-share-a-private-reply-with-the-chat|Share a Private Reply with the Chat]] · Collaboration
 - [[Changes/Devin/2026-10-30-rendered-previews-for-markdown-and-patch-files-from-devin-s-machine|Rendered Previews for Markdown and Patch Files from Devin's Machine]] · Editor Experience
 - [[Changes/Devin/2026-10-30-remediation-and-search-in-the-api-and-devin-mcp|Remediation and Search in the API and Devin MCP]] · Apps and Integrations
-- [[Changes/Devin/2026-10-30-typed-finding-tags|Typed Finding Tags]] · Model Support
 - [[Changes/Devin/2026-10-30-personal-plugins-live-reload-into-running-sessions|Personal Plugins Live-Reload into Running Sessions]] · Apps and Integrations
 - [[Changes/Devin/2026-10-30-files-tab-improvements|Files Tab Improvements]] · Editor Experience
 - [[Changes/Devin/2026-10-30-budgets|Budgets]] · Enterprise and Administration
@@ -89,6 +90,7 @@ type: change
 - [[Changes/Devin/2026-10-30-new-security-connections-sonarqube-linear-and-vanta|New Security Connections: SonarQube, Linear and Vanta]] · Safety and Privacy
 - [[Changes/Devin/2026-10-30-header-scripts-for-mcp-servers-on-the-session-machine|Header Scripts for MCP Servers on the Session Machine]] · Apps and Integrations
 - [[Changes/Devin/2026-10-30-personal-access-tokens-default-to-approval-required|Personal Access Tokens Default to Approval Required]] · Context Window
+- [[Changes/Devin/2026-10-30-typed-finding-tags|Typed Finding Tags]] · Other changes
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
@@ -101,7 +103,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
+- Earliest classified record in the tracked set (unreviewed): 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

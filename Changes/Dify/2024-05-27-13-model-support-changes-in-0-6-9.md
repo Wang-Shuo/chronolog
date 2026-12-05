@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: d1794564eecdd6fed040f7e86e3867bb2569727b4d9d979eaa74af4252cf9d47
+machine_hash: 1e7ab4a7ed5408791ee783175d2ca5c15430edea18f46f72fe1f51ec5353b11e
 product: dify
 product_name: Dify
 record:
@@ -71,8 +71,8 @@ record:
   title: 13 Model Support changes in 0.6.9
   type: change
 related_changes:
-- '[[Changes/Superwhisper/2024-05-22-pro-tier-includes-gpt-4o-and-claude-sonnet|Pro
-  tier includes GPT-4o and Claude Sonnet]]'
+- '[[Changes/Gemini/2024-05-23-enterprise-grade-data-protections-for-workspace-for-education-customers-is-now-a|Enterprise-grade
+  data protections for Workspace for Education customers is now…]]'
 - '[[Changes/Cursor/2024-05-26-gemini-1-5-flash-is-available-in-long-context-mode|Gemini
   1.5 Flash is available in long-context mode]]'
 - '[[Changes/Cursor/2024-05-26-gpt-4o-in-interpreter-mode|GPT-4o in Interpreter Mode]]'
@@ -87,6 +87,8 @@ type: change
 # 13 Model Support changes in 0.6.9
 
 **Dify** · 2024-05-27 · [[Themes/model-support|Model Support]] · Digest · [Official source](https://github.com/langgenius/dify/releases/tag/0.6.9) · from [[Releases/Dify/dify-2024-05-27-0-6-9-github-157655872-c2725bb5|v0.6.9 Workflow as Tool]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -144,7 +146,7 @@ Source: https://github.com/langgenius/dify/releases/tag/0.6.9
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

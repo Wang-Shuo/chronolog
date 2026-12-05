@@ -2,9 +2,9 @@
 changes_count: 9
 date: '2026-10-13'
 description: 'HeyGen release October 2026 Enterprise API Releases on 2026-10-13: 9
-  tracked changes across Voice and Audio, Video Generation, Agent Mode, Enterprise
+  tracked changes across Video Generation, Voice and Audio, Agent Mode, Enterprise
   and…'
-machine_hash: 028fe3c6cc187e4fc15c49a4264d6038a3312f2e36170feb259ce10766f1c538
+machine_hash: 5783650d3592e9cd406f7b81c95424dc100f98b64ed04d98b1ea5e12545ddc69
 product: heygen
 product_name: HeyGen
 record:
@@ -50,11 +50,11 @@ Tracked 9 cards from 18 candidate lines; 8 lines pending review.
 <!-- chronolog:begin region="cards" -->
 - [[Changes/HeyGen/2026-10-13-edit-specific-scenes-in-video-agent|Edit specific scenes in Video Agent]] · Agent Mode · Launch
 - [[Changes/HeyGen/2026-10-13-heygen-voice-professional-voice-clone|HeyGen Voice: Professional Voice Clone]] · Voice and Audio · Launch
-- [[Changes/HeyGen/2026-10-13-here-s-what-s-new-in-the-heygen-api-this-month-the-heygen-video-api-is-live-you|Here's what's new in the HeyGen API this month]] · Voice and Audio
 - [[Changes/HeyGen/2026-10-13-folders|Folders]] · Video Generation · Launch
 - [[Changes/HeyGen/2026-10-13-look-packs-over-the-api|Look Packs over the API]] · Enterprise and Administration · Launch
 - [[Changes/HeyGen/2026-10-13-create-templates-through-the-api|Create templates through the API]] · Multimodal Input · Launch
 - [[Changes/HeyGen/2026-10-13-elevenlabs-v4-for-speech|ElevenLabs v4 for speech]] · Model Support · Launch
 - [[Changes/HeyGen/2026-10-13-good-to-know|Good to know]] · Voice and Audio · Launch
 - [[Changes/HeyGen/2026-10-13-heygen-video-1-0-api|HeyGen Video 1.0 API]] · Video Generation · Launch
+- [[Changes/HeyGen/2026-10-13-here-s-what-s-new-in-the-heygen-api-this-month-the-heygen-video-api-is-live-you|Here's what's new in the HeyGen API this month]] · Other changes
 <!-- chronolog:end -->

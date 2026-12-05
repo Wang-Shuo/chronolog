@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 0821f961285fb875ff2625793c9674df58f02f430042d9aff96acf396b226012
+machine_hash: 84e8a416aaad31c04415b3ca33a06a1fbfd263591c698f3a5023053f345fd752
 product: anythingllm
 product_name: AnythingLLM
 record:
@@ -43,10 +43,10 @@ record:
   title: 2 Interface Experience changes in v1.8.0
   type: change
 related_changes:
-- "[[Changes/Open WebUI/2025-04-13-translation-updates-across-multiple-languages-refined-catalan-russian-chinese-si|\U0001F30D
-  Translation Updates Across Multiple Languages]]"
 - '[[Changes/Cursor/2025-04-15-chat-history-has-moved-into-the-command-palette-you-can-access-it-from-the-show|More
   accessible history]]'
+- '[[Changes/Cursor/2025-04-15-project-structure-in-context-beta|Project structure
+  in context (Beta)]]'
 - '[[Changes/Gamma/2025-04-16-card-numbers-for-easier-navigation-in-pdfs-or-decks|Card
   numbers for easier navigation in PDFs or decks]]'
 source_release: '[[Releases/AnythingLLM/anythingllm-2025-04-18-v1-8-0-github-213149945-df001105|anythingllm-2025-04-18-v1-8-0-github-213149945-df001105]]'
@@ -60,6 +60,8 @@ type: change
 # 2 Interface Experience changes in v1.8.0
 
 **AnythingLLM** · 2025-04-18 · [[Themes/interface-experience|Interface Experience]] · Digest · [Official source](https://github.com/Mintplex-Labs/anything-llm/releases/tag/v1.8.0) · from [[Releases/AnythingLLM/anythingllm-2025-04-18-v1-8-0-github-213149945-df001105|AnythingLLM v1.8.0  /  MCP support & UI refresh]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -92,7 +94,7 @@ Source: https://github.com/Mintplex-Labs/anything-llm/releases/tag/v1.8.0
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 1c99b346f93f266235f40b9aa85569632b9683bd75025da100496b1d326bcfc8
+machine_hash: 6297956cbb693ad141c27a5c0f2ab17c1eb9abd3713b4d3981ec9ba6501ab0df
 product: notion
 product_name: Notion
 record:
@@ -59,6 +59,8 @@ type: change
 # Streamlined onboarding for users joining a workspace via invite link
 
 **Notion** · 2020-07-28 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://www.notion.com/releases/2020-07-28) · from [[Releases/Notion/notion-2020-07-28-https-www-notion-com-releases-2020-07-28-3450c910|Sign in with Apple 🍎]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -85,7 +87,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

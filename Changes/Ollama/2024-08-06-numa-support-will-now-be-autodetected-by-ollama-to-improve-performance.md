@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: fae61da7e816d774237a1817bd0a41dac4ae133a6568cf5ab5031042c8e545e5
+machine_hash: 3d9f873407a1356f51a586e5353d14adf143d664d369300ab2a013509600162c
 product: ollama
 product_name: Ollama
 record:
@@ -60,6 +60,8 @@ type: change
 # NUMA support will now be autodetected by Ollama to improve performance
 
 **Ollama** · 2024-08-06 · [[Themes/reliability-performance|Reliability and Performance]] · [Official source](https://github.com/ollama/ollama/releases/tag/v0.3.4) · from [[Releases/Ollama/ollama-2024-08-06-v0-3-4-github-168823160-b230b3cc|v0.3.4]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,7 +88,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

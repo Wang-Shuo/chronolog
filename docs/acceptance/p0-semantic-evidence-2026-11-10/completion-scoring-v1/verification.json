@@ -1,0 +1,59 @@
+{
+  "complete": true,
+  "purpose": "Real133-output scorer and packager consistency regression; negative receipts are synthetic test fixtures, not real model failures",
+  "valid_run_correct": 92,
+  "sample_size": 133,
+  "real_successful_receipt_accepted": true,
+  "packaged_bundle_unchanged_after_helper_extraction": true,
+  "failure_cases": [
+    {
+      "case": "missing",
+      "complete": false,
+      "threshold_met": false,
+      "error": "missing, failed, or mismatched model completion receipt",
+      "all133_denominator_preserved": true,
+      "packaging_rejected": true
+    },
+    {
+      "case": "worker_failed",
+      "complete": false,
+      "threshold_met": false,
+      "error": "missing, failed, or mismatched model completion receipt",
+      "all133_denominator_preserved": true,
+      "packaging_rejected": true
+    },
+    {
+      "case": "watchdog",
+      "complete": false,
+      "threshold_met": false,
+      "error": "missing, failed, or mismatched model completion receipt",
+      "all133_denominator_preserved": true,
+      "packaging_rejected": true
+    },
+    {
+      "case": "output_changed",
+      "complete": false,
+      "threshold_met": false,
+      "error": "missing, failed, or mismatched model completion receipt",
+      "all133_denominator_preserved": true,
+      "packaging_rejected": true
+    }
+  ],
+  "changed_code_after_r11_build": [
+    "_scripts/score_semantic_classification.py",
+    "_scripts/semantic_candidates.py",
+    "tests/test_semantic_model.py"
+  ],
+  "publication_templates_and_archive_unchanged": true,
+  "candidate_installed": false,
+  "new_independent_samples_selected": false,
+  "artifacts_sha256": {
+    "_scripts/semantic_candidates.py": "4cfc2d67451e976de78f7a36ea4260bb670856d70bf3967b5d592406f9c2b711",
+    "tests/test_semantic_model.py": "306694537a0e6236e992845302d44cb0bb7e1194f97c208fa52b4f8fc904fc40",
+    "_scripts/score_semantic_classification.py": "1510e48fceab40a86081af184294d1c5f083f305cc549a562a66250d7d32f56f",
+    "_pipeline/semantic-lab/generic-layerwise-full-v1/predictions.manifest.json": "0732cf6c71a471444f14116836e7a4f92a0f36c50fa270a63ecdf03a12f62597",
+    "_pipeline/semantic-lab/generic-layerwise-full-v1/predictions.jsonl": "94cd35ffe6f21d475c062de04864becb39b75cdadb13d0851bbe468ace632d16",
+    "_pipeline/semantic-lab/generic-layerwise-full-v1/predictions.completion.json": "67ae0c540e6666541757a9a9a910e16144320eb16cd5f11f4fcb9b0d5860463d",
+    "_pipeline/semantic-lab/expanded-training-v1/manifest.json": "00ae167d5a850efa479f9e0473870a16b71dc23309915bf4412e2de36e142884"
+  }
+}

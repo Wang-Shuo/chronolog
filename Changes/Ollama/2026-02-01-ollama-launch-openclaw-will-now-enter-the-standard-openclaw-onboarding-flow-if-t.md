@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: a821198e545f844ad7546962c37bd2ab9b8457c9db3cd3bc6b15f9f4cc1bb221
+machine_hash: b526770ac1ef954914608670d30c51334377dd5543dea9de28f4687835be6fec
 product: ollama
 product_name: Ollama
 record:
@@ -63,6 +63,8 @@ type: change
 # `ollama launch openclaw` will now enter the standard OpenClaw onboarding flow if…
 
 **Ollama** · 2026-02-01 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://github.com/ollama/ollama/releases/tag/v0.15.4) · from [[Releases/Ollama/ollama-2026-02-01-v0-15-4-github-281987726-2d6f883c|v0.15.4]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -85,7 +87,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

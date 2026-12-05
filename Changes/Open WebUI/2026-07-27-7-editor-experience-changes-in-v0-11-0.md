@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: a935c0f3b4eb48137e557b611e6711e78cd603d44c837992772f31f79597c07f
+machine_hash: 7a54eb6a04532df0db8852d4fe5fd3567f2cfa52667da4c826f2d365b06d997d
 product: open-webui
 product_name: Open WebUI
 record:
@@ -75,12 +75,12 @@ record:
   title: 7 Editor Experience changes in v0.11.0
   type: change
 related_changes:
-- '[[Changes/GitHub Copilot CLI/2026-07-23-show-tab-in-settings-footer-to-switch-scope-tabs|Show
-  Tab in /settings footer to switch scope tabs]]'
 - '[[Changes/Recraft/2026-07-23-you-can-now-edit-vectors-directly-in-recraft-studio-without-exporting-them-to-an|Edit
   vectors directly in Recraft Studio, without exporting them to another tool]]'
 - '[[Changes/Devin/2026-07-24-this-release-also-includes-many-smaller-fixes-and-improvements-including-faster|This
   release also includes many smaller fixes and improvements, including faster…]]'
+- '[[Changes/Lovable/2026-07-24-open-projects-in-background-tabs-on-desktop|Open projects
+  in background tabs on desktop]]'
 source_release: '[[Releases/Open WebUI/open-webui-2026-07-27-v0-11-0-github-360322252-5f18424f|open-webui-2026-07-27-v0-11-0-github-360322252-5f18424f]]'
 source_type: github_releases
 theme: editor-experience
@@ -92,6 +92,8 @@ type: change
 # 7 Editor Experience changes in v0.11.0
 
 **Open WebUI** · 2026-07-27 · [[Themes/editor-experience|Editor Experience]] · Digest · [Official source](https://github.com/open-webui/open-webui/releases/tag/v0.11.0) · from [[Releases/Open WebUI/open-webui-2026-07-27-v0-11-0-github-360322252-5f18424f|v0.11.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -122,7 +124,6 @@ Source: https://github.com/open-webui/open-webui/releases/tag/v0.11.0
 - [[Changes/Open WebUI/2026-07-27-4-voice-and-audio-changes-in-v0-11-0|4 Voice and Audio changes in v0.11.0]] · Voice and Audio
 - [[Changes/Open WebUI/2026-07-27-62-developer-workflow-changes-in-v0-11-0|62 Developer Workflow changes in v0.11.0]] · Developer Workflow
 - [[Changes/Open WebUI/2026-07-27-19-interface-experience-changes-in-v0-11-0|19 Interface Experience changes in v0.11.0]] · Interface Experience
-- [[Changes/Open WebUI/2026-07-27-7-memory-and-personalization-changes-in-v0-11-0|7 Memory and Personalization changes in v0.11.0]] · Memory and Personalization
 - [[Changes/Open WebUI/2026-07-27-sub-agents-administrators-can-now-enable-sub-agents-which-let-a-model-hand-parts|🤖 Sub-agents. Administrators can now enable sub-agents, which let a model hand…]] · Agent Mode
 - [[Changes/Open WebUI/2026-07-27-media-types-an-extraction-engine-may-handle-administrators-can-now-list-which-im|🖼️ Media types an extraction engine may handle. Administrators can now list…]] · Multimodal Input
 - [[Changes/Open WebUI/2026-07-27-15-account-and-access-changes-in-v0-11-0|15 Account and Access changes in v0.11.0]] · Account and Access
@@ -137,20 +138,21 @@ Source: https://github.com/open-webui/open-webui/releases/tag/v0.11.0
 - [[Changes/Open WebUI/2026-07-27-9-files-and-data-changes-in-v0-11-0|9 Files and Data changes in v0.11.0]] · Files and Data
 - [[Changes/Open WebUI/2026-07-27-39-model-support-changes-in-v0-11-0|39 Model Support changes in v0.11.0]] · Model Support
 - [[Changes/Open WebUI/2026-07-27-2-mobile-and-desktop-changes-in-v0-11-0|2 Mobile and Desktop changes in v0.11.0]] · Mobile and Desktop
+- [[Changes/Open WebUI/2026-07-27-7-memory-and-personalization-changes-in-v0-11-0|7 other changes in v0.11.0]] · Other changes
 - [[Changes/Open WebUI/2026-07-27-42-other-changes-in-v0-11-0|42 other changes in v0.11.0]] · Other changes
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Editor Experience
 
-- Earlier: 2026-07-24 · Devin · [[Changes/Devin/2026-07-24-this-release-also-includes-many-smaller-fixes-and-improvements-including-faster|This release also includes many smaller fixes and improvements, including faster…]]
+- Earlier: 2026-07-24 · Lovable · [[Changes/Lovable/2026-07-24-open-projects-in-background-tabs-on-desktop|Open projects in background tabs on desktop]]
 - Later: 2026-07-28 · Dify · [[Changes/Dify/2026-07-28-feat-web-locate-workflow-nodes-by-node-id-in-the-workflow-editor-by-ruanimal-in|feat(web): locate workflow nodes by node_id in the workflow editor]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

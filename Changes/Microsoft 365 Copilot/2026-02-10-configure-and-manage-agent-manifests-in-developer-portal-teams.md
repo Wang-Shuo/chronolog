@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: launch
-machine_hash: 51d3ce90ad52b303d9ca0071cb106ba073122b8d100478e544cac19ce97c0098
+machine_hash: ff173c9c1c18ca0f08a72554e1b92ba6fcfc861c808d12f617e9816072fa9f6b
 product: microsoft-365-copilot
 product_name: Microsoft 365 Copilot
 record:
@@ -65,6 +65,8 @@ type: change
 # Configure and manage agent manifests in Developer Portal (Teams)
 
 **Microsoft 365 Copilot** · 2026-02-10 · [[Themes/agent-mode|Agent Mode]] · Launch · [Official source](https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes#february-10-2026) · from [[Releases/Microsoft 365 Copilot/microsoft-365-copilot-2026-02-10-2026-02-10-f68cbb6a|Microsoft 365 Copilot updates — 2026-02-10]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -95,7 +97,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

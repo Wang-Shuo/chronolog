@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: change
-machine_hash: 28a110e6fc7838b6f2332a7dc1993e6807e758730d1e8173a16a395c40a2553c
+machine_hash: f4c9ba3de91d3327e8ef9f79605145e72277f48018d476e87c944661f4b8dfa0
 product: notion
 product_name: Notion
 record:
@@ -51,8 +51,8 @@ record:
   title: Search your Asana tasks and projects from Notion
   type: change
 related_changes:
-- '[[Changes/OpenCode/2026-02-03-4-agent-mode-changes-in-v1-1-49|4 Agent Mode changes
-  in v1.1.49]]'
+- '[[Changes/Ollama/2026-02-03-ollama-launch-will-now-work-run-subagents-when-using-ollama-launch-claude|ollama
+  launch will now work run subagents when using ollama launch claude]]'
 - '[[Changes/Codex CLI/2026-02-04-4-agent-mode-changes-in-rust-v0-95-0|4 Agent Mode
   changes in rust-v0.95.0]]'
 - '[[Changes/Gemini CLI/2026-02-04-15-agent-mode-changes-in-v0-27-0|15 Agent Mode
@@ -68,6 +68,8 @@ type: change
 # Search your Asana tasks and projects from Notion
 
 **Notion** · 2026-02-04 · [[Themes/agent-mode|Agent Mode]] · [Official source](https://www.notion.com/releases/2026-02-04) · from [[Releases/Notion/notion-2026-02-04-https-www-notion-com-releases-2026-02-04-e8463c46|Search your Asana tasks and projects from Notion]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -92,7 +94,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

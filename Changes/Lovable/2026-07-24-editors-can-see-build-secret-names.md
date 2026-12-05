@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: bafb84bfe426f40b08b2e9401e17cb24201a5f5012d8cd42b4a119585297f98e
+machine_hash: 946588ccaeabea85bebb44c412d50dfb229eaba6cdf9854d881791f344b36ce2
 product: lovable
 product_name: Lovable
 record:
@@ -62,6 +62,8 @@ type: change
 # Editors can see build secret names
 
 **Lovable** · 2026-07-24 · [[Themes/enterprise-admin|Enterprise and Administration]] · Launch · [Official source](https://docs.lovable.dev/changelog) · from [[Releases/Lovable/lovable-2026-07-24-2026-07-24-b0f18b89|Lovable updates — 2026-07-24]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -73,7 +75,7 @@ type: change
 <!-- chronolog:begin region="context" -->
 ## Also in this release
 
-- [[Changes/Lovable/2026-07-24-open-projects-in-background-tabs-on-desktop|Open projects in background tabs on desktop]] · Mobile and Desktop
+- [[Changes/Lovable/2026-07-24-open-projects-in-background-tabs-on-desktop|Open projects in background tabs on desktop]] · Editor Experience
 - [[Changes/Lovable/2026-07-24-report-abuse-and-submit-appeals-with-guided-forms|Report abuse and submit appeals with guided forms]] · Account and Access
 <!-- chronolog:end -->
 
@@ -87,7 +89,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
+- Earliest classified record in the tracked set (unreviewed): 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

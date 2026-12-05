@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 1eb90bcbab55d601ffb56858c8f31e55799e305e3dab0a6c1f29a101757dee02
+machine_hash: ba3f8a87e7e8f90b0ee43e1ed84e0416ce395e0ea52c28bcdb58efc0701fbc2e
 product: raycast
 product_name: Raycast
 record:
@@ -57,6 +57,8 @@ type: change
 # Search Menu Items: You can now pin menu items
 
 **Raycast** · 2024-02-21 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://www.raycast.com/changelog/macos-v1/1-68-0) · from [[Releases/Raycast/raycast-2024-02-21-macos-v1-1-68-0-1cd16522|Raycast macos-v1 1.68.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -84,7 +86,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

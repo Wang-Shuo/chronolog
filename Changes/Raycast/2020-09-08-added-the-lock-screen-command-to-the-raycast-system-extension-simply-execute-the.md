@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: eb4ad1324a7804ebb5968a860aa4d2a2adb5c2fec433eaf533f7e93cd4fb92ef
+machine_hash: cd65850986941c15777a825a0519855b3384ca7659292b5a19c7e8a680efd87f
 product: raycast
 product_name: Raycast
 record:
@@ -46,7 +46,7 @@ record:
   title: Added the Lock Screen command to the Raycast System extension
   type: change
 related_changes:
-- '[[Changes/Raycast/2020-08-25-fallback-search-suggestions|Fallback search suggestions]]'
+- '[[Changes/Raycast/2020-08-03-clipboard-history|Clipboard History]]'
 - '[[Changes/Notion/2020-09-02-new-slash-command-shortcut-create-a-link-to-page-block-with-the-slash-command-lt|New
   slash command shortcut]]'
 - '[[Changes/Descript/2020-09-08-descript-s-new-command-palette-conductor-allows-you-to-quickly-access-a-host-of|Speed
@@ -62,6 +62,8 @@ type: change
 # Added the Lock Screen command to the Raycast System extension
 
 **Raycast** · 2020-09-08 · [[Themes/developer-workflow|Developer Workflow]] · [Official source](https://www.raycast.com/changelog/macos-v1/0-26-3) · from [[Releases/Raycast/raycast-2020-09-08-macos-v1-0-26-3-fc47ec06|Raycast macos-v1 0.26.3]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -74,8 +76,8 @@ type: change
 ## Also in this release
 
 - [[Changes/Raycast/2020-09-08-3-apps-and-integrations-changes-in-raycast-macos-v1-0-26-3|3 Apps and Integrations changes in Raycast macos-v1 0.26.3]] · Apps and Integrations
-- [[Changes/Raycast/2020-09-08-calendar-check-your-schedule-and-join-conference-calls|Calendar: Check your schedule and join conference calls]] · Automation and Scheduling
-- [[Changes/Raycast/2020-09-08-drafts|Drafts]] · Developer Workflow
+- [[Changes/Raycast/2020-09-08-calendar-check-your-schedule-and-join-conference-calls|Calendar: Check your schedule and join conference calls]] · Interface Experience
+- [[Changes/Raycast/2020-09-08-drafts|Drafts]] · Interface Experience
 - [[Changes/Raycast/2020-09-08-2-interface-experience-changes-in-raycast-macos-v1-0-26-3|2 Interface Experience changes in Raycast macos-v1 0.26.3]] · Interface Experience
 - [[Changes/Raycast/2020-09-08-2-other-changes-in-raycast-macos-v1-0-26-3|2 other changes in Raycast macos-v1 0.26.3]] · Other changes
 <!-- chronolog:end -->
@@ -90,7 +92,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
+- Earliest classified record in the tracked set (unreviewed): 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

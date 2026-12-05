@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 645a63330c743d62cb84eafb4661afc7fc4ac869c1babecd9c587841d9ece4a2
+machine_hash: 2e68392148c61b8bb4b5da5c43d11c38a9662f21a912bf070ed419fd64392caf
 product: raycast
 product_name: Raycast
 record:
@@ -61,6 +61,8 @@ type: change
 # Quicklinks: Shared Quicklink hotkeys and aliases should no longer be reset…
 
 **Raycast** · 2026-04-27 · [[Themes/collaboration|Collaboration]] · [Official source](https://www.raycast.com/changelog/windows/0-55) · from [[Releases/Raycast/raycast-2026-04-27-windows-0-55-35781314|Raycast windows 0.55]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -89,7 +91,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
+- Earliest classified record in the tracked set (unreviewed): 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

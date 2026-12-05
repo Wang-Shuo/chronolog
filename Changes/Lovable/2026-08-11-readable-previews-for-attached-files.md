@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 2843465ae63f47c7c12f3eaa477e1bdcc16d162fb12f29261cad490e91cb04ce
+machine_hash: 58ad2fc195504383b2699369926f6ef3e6a0b71938afd9d4faf26c0199475020
 product: lovable
 product_name: Lovable
 record:
@@ -79,6 +79,8 @@ type: change
 # Readable previews for attached files
 
 **Lovable** · 2026-08-11 · [[Themes/context-window|Context Window]] · Launch · [Official source](https://docs.lovable.dev/changelog) · from [[Releases/Lovable/lovable-2026-08-11-2026-08-11-f4ffa740|Lovable updates — 2026-08-11]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -103,7 +105,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

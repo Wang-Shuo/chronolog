@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 8a0ce00ca2c84c944c2f0b6d82a0708cfad21807f154897efa95fa386afbfba7
+machine_hash: bf1bdafd4c39ef48e620722de2a3f0575335414f720642f05a7496f266611ede
 product: cursor
 product_name: Cursor
 record:
@@ -56,6 +56,8 @@ type: change
 # Rarely, pressing Enter in the editor does nothing
 
 **Cursor** · 2023-05-06 · [[Themes/editor-experience|Editor Experience]] · [Official source](https://cursor.com/changelog/0-2-10) · from [[Releases/Cursor/cursor-2023-05-06-0-2-10-https-cursor-com-changelog-0-2-10-2b3f5ce5|Crucial Bug Fixes (2023-05-06)]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -78,7 +80,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

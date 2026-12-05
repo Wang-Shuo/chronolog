@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: d226b447924591386621113680d1bb03810d2b15334e12fbcd60ee4fa68c6de4
+machine_hash: 272717e4f34682093a0e977024afcbb9d8b9c7c94ea9d5e69212e59c614ce4ba
 product: openhands
 product_name: OpenHands
 record:
@@ -58,6 +58,8 @@ type: change
 # CI: For colima, modify CPU count and memory
 
 **OpenHands** · 2024-07-05 · [[Themes/memory|Memory and Personalization]] · [Official source](https://github.com/OpenHands/OpenHands/releases/tag/0.7.1) · from [[Releases/OpenHands/openhands-2024-07-05-0-7-1-github-164186278-78b5a72a|0.7.1]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,7 +89,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-20 · ChatGPT · [[Changes/ChatGPT/2023-07-20-we-re-starting-to-roll-out-custom-instructions-giving-you-more-control-over-chat-37833c|Custom instructions are rolling out in beta]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-20 · ChatGPT · [[Changes/ChatGPT/2023-07-20-we-re-starting-to-roll-out-custom-instructions-giving-you-more-control-over-chat-37833c|Custom instructions are rolling out in beta]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

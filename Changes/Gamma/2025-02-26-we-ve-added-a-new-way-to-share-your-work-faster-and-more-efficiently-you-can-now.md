@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: e603745564e6a5d29d0cfaa7053e003f9b099ad4a3f62ee4aebbdd53f6550172
+machine_hash: c2b644cbcee0fd2b9728d37d26d376bf7536323c8a988157b21d9ec7a23b8f14
 product: gamma
 product_name: Gamma
 record:
@@ -77,6 +77,8 @@ type: change
 # Export to Google Slides
 
 **Gamma** · 2025-02-26 · [[Themes/reliability-performance|Reliability and Performance]] · [Official source](https://ideas.gamma.app/changelog/export-to-google-slides) · from [[Releases/Gamma/gamma-2025-02-26-67bf52950e489a4f31d4932c-3c964ea9|Export to Google Slides ]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -101,7 +103,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

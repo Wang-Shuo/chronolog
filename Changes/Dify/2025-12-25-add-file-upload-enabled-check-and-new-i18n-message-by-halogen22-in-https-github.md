@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 98039a7bc971135c13cc9326989d00ab3b003d2006c20ab53bc68db8e89184c2
+machine_hash: f0ab730b732d0706c888c58057ffb85d99c765fbb442792b3d9ed25f2301ef1b
 product: dify
 product_name: Dify
 record:
@@ -40,14 +40,19 @@ record:
   source_release: dify-2025-12-25-1-11-2-github-272776889-1d40e2fa
   source_type: github_releases
   theme: file-data
+  theme_review:
+    rationale: The archived excerpt supports this product/theme scope.
+    reviewed_on: '2026-11-10'
+    reviewer: Codex · archived-evidence semantic review
+    source_sha256: 45e0999aa8388cedd5a90d77c79f7512d1f301669498052c785bbd1b62ad5568
+    theme: file-data
   title: Add file upload enabled check and new i18n message
   type: change
 related_changes:
+- '[[Changes/ElevenLabs/2025-12-15-knowledge-base|Knowledge Base]]'
 - '[[Changes/ElevenLabs/2025-12-15-new-endpoints|New Endpoints]]'
 - '[[Changes/Open WebUI/2025-12-21-6-files-and-data-changes-in-v0-6-42|6 Files and
   Data changes in v0.6.42]]'
-- '[[Changes/Z.ai API/2025-12-22-the-update-brings-open-source-sota-performance-on-major-coding-and-reasoning-ben|The
-  update brings open-source SOTA performance on major coding and reasoning…]]'
 source_release: '[[Releases/Dify/dify-2025-12-25-1-11-2-github-272776889-1d40e2fa|dify-2025-12-25-1-11-2-github-272776889-1d40e2fa]]'
 source_type: github_releases
 theme: file-data
@@ -59,6 +64,8 @@ type: change
 # Add file upload enabled check and new i18n message
 
 **Dify** · 2025-12-25 · [[Themes/file-data|Files and Data]] · [Official source](https://github.com/langgenius/dify/releases/tag/1.11.2) · from [[Releases/Dify/dify-2025-12-25-1-11-2-github-272776889-1d40e2fa|v1.11.2]]
+
+Theme classification reviewed: 2026-11-10 · Codex · archived-evidence semantic review. This is not a capability launch-date review.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -89,14 +96,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Files and Data
 
-- Earlier: 2025-12-22 · Z.ai API · [[Changes/Z.ai API/2025-12-22-the-update-brings-open-source-sota-performance-on-major-coding-and-reasoning-ben|The update brings open-source SOTA performance on major coding and reasoning…]]
+- Earlier: 2025-12-21 · Open WebUI · [[Changes/Open WebUI/2025-12-21-6-files-and-data-changes-in-v0-6-42|6 Files and Data changes in v0.6.42]]
 - Later: 2026-01-09 · Cline · [[Changes/Cline/2026-01-09-revert-8341-due-to-regressions-in-diff-view-document-truncation-see-8423-8429|Revert ♯8341 due to regressions in diff view/document truncation (see ♯8423, ♯8429)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-in-document-export-there-s-a-field-where-the-user-can-add-the-number-of-seconds|Timecode offset]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-in-document-export-there-s-a-field-where-the-user-can-add-the-number-of-seconds|Timecode offset]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 6eb676ba425ce7d21e2186976b9477d136bb9a1b4aa4ad4d001cd7190b2f428a
+machine_hash: 4b2da88ab079168df519b9baf828521add2ef0fd64d463def75bbb4d7b08168d
 product: chatgpt
 product_name: ChatGPT
 record:
@@ -40,8 +40,8 @@ record:
   title: 'Pro: Microsoft Teams and GitHub'
   type: change
 related_changes:
-- '[[Changes/Replit/2025-08-08-streamline-your-team-management-with-enhanced-scim-https-docs-replit-com-teams-i|Streamline
-  your team management with enhanced…]]'
+- '[[Changes/Cursor/2025-08-06-ai-code-tracking-api-get-commit-level-visibility-into-ai-usage-and-accepted-chan|AI
+  code tracking API]]'
 - '[[Changes/Replit/2025-08-08-replit-app-to-organization-transfer|Replit App to Organization
   transfer]]'
 - '[[Changes/Open WebUI/2025-08-09-3-collaboration-changes-in-v0-6-19|3 Collaboration
@@ -57,6 +57,8 @@ type: change
 # Pro: Microsoft Teams and GitHub
 
 **ChatGPT** · 2025-08-11 · [[Themes/collaboration|Collaboration]] · [Official source](https://help.openai.com/en/articles/6825453-chatgpt-release-notes#additional-connectors-for-plus-and-pro) · from [[Releases/ChatGPT/chatgpt-2025-08-11-additional-connectors-for-plus-and-pro-6d22248a|Additional connectors for Plus and Pro]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -82,7 +84,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
+- Earliest classified record in the tracked set (unreviewed): 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

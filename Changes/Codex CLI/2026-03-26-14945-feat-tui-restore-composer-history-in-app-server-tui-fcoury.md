@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: f5d1db161458bbfe9a8f4ea9133860f613a98d4ca50e36c2550a0e62f918021f
+machine_hash: 5ddf06ac99b11108b2e20d5741f4a996efc62ab62f6b238d15f9a8527e2e4d6e
 product: codex-cli
 product_name: Codex CLI
 record:
@@ -43,12 +43,12 @@ record:
   title: '#14945 feat(tui): restore composer history in app-server tui @fcoury'
   type: change
 related_changes:
-- '[[Changes/Claude Code/2026-03-14-added-n-name-name-cli-flag-to-set-a-display-name-for-the-session-at-startup|Added
-  -n / --name name CLI flag to set a display name for the session at startup]]'
 - '[[Changes/GitHub Copilot CLI/2026-03-17-session-resume-no-longer-fails-with-session-file-is-corrupted-for-sessions-creat|Session
   resume no longer fails with ''Session file is corrupted'' for sessions created…]]'
 - '[[Changes/GitHub Copilot CLI/2026-03-20-session-history-is-no-longer-lost-when-exiting-via-quit-ctrl-c-or-restart|Session
   history is no longer lost when exiting via /quit, Ctrl+C, or restart]]'
+- '[[Changes/Google Antigravity/2026-03-25-added-support-for-reading-rules-from-agents-md-in-addition-to-gemini-md|Added
+  support for reading rules from AGENTS.md in addition to GEMINI.md]]'
 source_release: '[[Releases/Codex CLI/codex-cli-2026-03-26-rust-v0-117-0-github-302123790-7cb322b6|codex-cli-2026-03-26-rust-v0-117-0-github-302123790-7cb322b6]]'
 source_type: github_releases
 theme: projects-workspaces
@@ -60,6 +60,8 @@ type: change
 # #14945 feat(tui): restore composer history in app-server tui @fcoury
 
 **Codex CLI** · 2026-03-26 · [[Themes/projects-workspaces|Projects and Workspaces]] · [Official source](https://github.com/openai/codex/releases/tag/rust-v0.117.0) · from [[Releases/Codex CLI/codex-cli-2026-03-26-rust-v0-117-0-github-302123790-7cb322b6|0.117.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -94,14 +96,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Projects and Workspaces
 
-- Earlier: 2026-03-20 · GitHub Copilot CLI · [[Changes/GitHub Copilot CLI/2026-03-20-session-history-is-no-longer-lost-when-exiting-via-quit-ctrl-c-or-restart|Session history is no longer lost when exiting via /quit, Ctrl+C, or restart]]
+- Earlier: 2026-03-25 · Google Antigravity · [[Changes/Google Antigravity/2026-03-25-added-support-for-reading-rules-from-agents-md-in-addition-to-gemini-md|Added support for reading rules from AGENTS.md in addition to GEMINI.md]]
 - Later: 2026-04-07 · Claude Code · [[Changes/Claude Code/2026-04-07-improved-resume-to-resume-sessions-from-other-worktrees-of-the-same-repo-directl|Improved --resume to resume sessions from other worktrees of the same repo…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2022-12-15 · ChatGPT · [[Changes/ChatGPT/2022-12-15-conversation-history-you-ll-soon-be-able-to-view-past-conversations-with-chatgpt|Conversation history: You’ll soon be able to view past conversations with ChatGPT…]]
+- Earliest classified record in the tracked set (unreviewed): 2022-12-15 · ChatGPT · [[Changes/ChatGPT/2022-12-15-conversation-history-you-ll-soon-be-able-to-view-past-conversations-with-chatgpt|Conversation history: You’ll soon be able to view past conversations with ChatGPT…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

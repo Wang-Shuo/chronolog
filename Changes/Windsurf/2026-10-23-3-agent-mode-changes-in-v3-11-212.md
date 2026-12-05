@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: eb727567d78e5ed559eab15d7eaec5d8f756b1aafafcc35362694a9f1b70e2fb
+machine_hash: 5bf5d0f591d030a31d1822bc1ca16571a66da18a9afcfdeb49cc05ddb8ba1a3c
 product: windsurf
 product_name: Windsurf
 record:
@@ -63,6 +63,8 @@ type: change
 # 3 Agent Mode changes in v3.11.212
 
 **Windsurf** · 2026-10-23 · [[Themes/agent-mode|Agent Mode]] · Digest · [Official source](https://docs.devin.ai/desktop/changelog#v3-11-212) · from [[Releases/Windsurf/windsurf-2026-10-23-v3-11-212-ce285b20|v3.11.212]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -100,7 +102,7 @@ Source: https://docs.devin.ai/desktop/changelog#v3-11-212
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

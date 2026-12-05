@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 5e7f9703db79e03b8b5f4ba92c991e18ad213d81ed7688a89c38d31226f6383d
+machine_hash: 55cd530bc68c541915c1075f19d7c5e9cabfa25296d41c591f223de84eab7b14
 product: anythingllm
 product_name: AnythingLLM
 record:
@@ -43,8 +43,8 @@ record:
   title: Flag to disable login UI and endpoints for credentialed auth
   type: change
 related_changes:
-- '[[Changes/Dify/2025-06-25-3-account-and-access-changes-in-1-5-0|3 Account and Access
-  changes in 1.5.0]]'
+- '[[Changes/Aider/2025-06-27-improved-github-copilot-token-handling-with-better-validation-and-error-messages|Improved
+  GitHub Copilot token handling with better validation and error messages…]]'
 - '[[Changes/Gemini CLI/2025-07-01-rename-authtype-login-with-google-personal-login-with-google-by-scidomino-in-htt|Rename
   AuthType LOGIN_WITH_GOOGLE_PERSONAL - LOGIN_WITH_GOOGLE]]'
 - '[[Changes/Raycast/2025-07-02-login-support-for-2fa|Login: Support for 2FA]]'
@@ -59,6 +59,8 @@ type: change
 # Flag to disable login UI and endpoints for credentialed auth
 
 **AnythingLLM** · 2025-07-09 · [[Themes/account-access|Account and Access]] · [Official source](https://github.com/Mintplex-Labs/anything-llm/releases/tag/v1.8.3) · from [[Releases/AnythingLLM/anythingllm-2025-07-09-v1-8-3-github-231253181-6d98acc1|AnythingLLM v1.8.3]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,7 +89,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

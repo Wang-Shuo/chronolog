@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: change
-machine_hash: 5331b01f23217ee9eba7de50089a27e799bdaa8392d143ca33f3a4d140b339c9
+machine_hash: 8dd641a895c7213fa149fd85b71976ccac36aaa32c051df7465ef475ae1a7735
 product: gemini-cli
 product_name: Gemini CLI
 record:
@@ -60,6 +60,8 @@ type: change
 # feat(a2a): Urgent fix - Process modelInfo agent message
 
 **Gemini CLI** · 2025-12-09 · [[Themes/agent-mode|Agent Mode]] · [Official source](https://github.com/google-gemini/gemini-cli/releases/tag/v0.20.0) · from [[Releases/Gemini CLI/gemini-cli-2025-12-09-v0-20-0-github-268880631-841db492|Release v0.20.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -74,8 +76,8 @@ type: change
 - [[Changes/Gemini CLI/2025-12-09-add-consent-flag-to-link-command-by-kevinjwang1-in-https-github-com-google-gemin|Add consent flag to Link command]] · Safety and Privacy
 - [[Changes/Gemini CLI/2025-12-09-8-apps-and-integrations-changes-in-v0-20-0|8 Apps and Integrations changes in v0.20.0]] · Apps and Integrations
 - [[Changes/Gemini CLI/2025-12-09-feat-core-implement-jit-context-manager-and-setting-by-sandytao520-in-https-gith|feat(core): Implement JIT context manager and setting]] · Context Window
-- [[Changes/Gemini CLI/2025-12-09-7-model-support-changes-in-v0-20-0|7 Model Support changes in v0.20.0]] · Model Support
 - [[Changes/Gemini CLI/2025-12-09-feat-core-add-configurable-inactivity-timeout-for-shell-commands-by-galz10-in-ht|feat(core): Add configurable inactivity timeout for shell commands]] · Developer Workflow
+- [[Changes/Gemini CLI/2025-12-09-7-model-support-changes-in-v0-20-0|7 other changes in v0.20.0]] · Other changes
 - [[Changes/Gemini CLI/2025-12-09-23-other-changes-in-v0-20-0|23 other changes in v0.20.0]] · Other changes
 <!-- chronolog:end -->
 
@@ -83,13 +85,13 @@ type: change
 ## Nearby in Agent Mode
 
 - Earlier: 2025-12-09 · Codex CLI · [[Changes/Codex CLI/2025-12-09-7729-feat-add-is-mutating-detection-for-shell-command-handler-jif-oai|♯7729 feat: add is-mutating detection for shell command handler @jif-oai]]
-- Later: 2025-12-09 · v0 · [[Changes/v0/2025-12-09-v0-has-now-automatically-updated-every-react2shell-vulnerable-project-deployed-w|React2Shell Vulnerability Patch]]
+- Later: 2025-12-10 · Cursor · [[Changes/Cursor/2025-12-10-plan-mode-now-supports-inline-mermaid-diagrams-allowing-the-agent-to-automatical|Plan Mode improvements]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

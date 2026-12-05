@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 4f70192842e3997cfc1a5cd0dcfa5fd9c7a2dabe446ee562f9d70cbf8d3db565
+machine_hash: e0fc488e70041f94007d2d09dda0684ab14fb89ed360be9c4314480894f27abf
 product: dify
 product_name: Dify
 record:
@@ -43,11 +43,10 @@ record:
   title: Returned 400 instead of 500 when `file` field is missing from audio-to-text…
   type: change
 related_changes:
+- '[[Changes/ElevenLabs/2026-07-27-javascript-sdk|JavaScript SDK]]'
 - '[[Changes/ElevenLabs/2026-07-27-voices|Voices]]'
 - '[[Changes/Open WebUI/2026-07-27-4-voice-and-audio-changes-in-v0-11-0|4 Voice and
   Audio changes in v0.11.0]]'
-- '[[Changes/Superwhisper/2026-07-27-new-cohere-transcribe-voice-model-on-device|New
-  Cohere Transcribe voice model (on-device)]]'
 source_release: '[[Releases/Dify/dify-2026-07-28-1-16-1-github-360820489-855a9365|dify-2026-07-28-1-16-1-github-360820489-855a9365]]'
 source_type: github_releases
 theme: voice
@@ -59,6 +58,8 @@ type: change
 # Returned 400 instead of 500 when `file` field is missing from audio-to-text…
 
 **Dify** · 2026-07-28 · [[Themes/voice|Voice and Audio]] · [Official source](https://github.com/langgenius/dify/releases/tag/1.16.1) · from [[Releases/Dify/dify-2026-07-28-1-16-1-github-360820489-855a9365|v1.16.1 - Bug Fixes and Security Enhancements]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -93,14 +94,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Voice and Audio
 
-- Earlier: 2026-07-27 · Superwhisper · [[Changes/Superwhisper/2026-07-27-new-cohere-transcribe-voice-model-on-device|New Cohere Transcribe voice model (on-device)]]
+- Earlier: 2026-07-27 · Open WebUI · [[Changes/Open WebUI/2026-07-27-4-voice-and-audio-changes-in-v0-11-0|4 Voice and Audio changes in v0.11.0]]
 - Later: 2026-07-28 · Raycast · [[Changes/Raycast/2026-07-28-2-voice-and-audio-changes-in-raycast-ios-1-3-4|2 Voice and Audio changes in Raycast ios 1.3.4]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

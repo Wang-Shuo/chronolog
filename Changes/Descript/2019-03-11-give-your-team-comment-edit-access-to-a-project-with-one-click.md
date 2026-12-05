@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 3dbc94ef5c0295335feba39cccba95c17b0b3269ba3651e276fa88da9effac21
+machine_hash: a7de197be9e97d0bd8b7dd72bdf8cf572c52e8528418aa2a56e17685a9d4d3c1
 product: descript
 product_name: Descript
 record:
@@ -54,6 +54,8 @@ type: change
 # Team Project Sharing
 
 **Descript** · 2019-03-11 · [[Themes/collaboration|Collaboration]] · [Official source](https://feedback.descript.com/changelog/team-project-sharing) · from [[Releases/Descript/descript-2019-03-11-5d2800a39e586c7465ceeaad-80296fe9|Team Project Sharing]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -76,7 +78,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
+- Earliest classified record in the tracked set (unreviewed): 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

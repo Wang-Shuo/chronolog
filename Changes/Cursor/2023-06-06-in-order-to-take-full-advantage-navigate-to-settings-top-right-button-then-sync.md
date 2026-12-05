@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: d86c7561763ddb304e9ad8ac974ddcb61e9d3b55a4c2cad7579f71dc243c2900
+machine_hash: 68329408e5606109086330bedc906ab6606d33d3352a8cdedf9b99b01d376926
 product: cursor
 product_name: Cursor
 record:
@@ -60,6 +60,8 @@ type: change
 # In order to take full advantage, navigate to Settings (top right button), then…
 
 **Cursor** · 2023-06-06 · [[Themes/editor-experience|Editor Experience]] · [Official source](https://cursor.com/changelog/0-2-27) · from [[Releases/Cursor/cursor-2023-06-06-0-2-27-https-cursor-com-changelog-0-2-27-f949eba0|Codebase Context v2]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,7 +88,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -7,7 +7,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 10f1264f191c051a3f01e8a2492e3a02773041a42f8a85666ee667a111764ba2
+machine_hash: 83381204240af4ab83b9b3ae1b4f024a26e509e51d62cff1f6fe7416806eeaa8
 product: raycast
 product_name: Raycast
 record:
@@ -79,7 +79,7 @@ Source: https://www.raycast.com/changelog/windows/2-1
 <!-- chronolog:begin region="context" -->
 ## Also in this release
 
-- [[Changes/Raycast/2026-09-01-root-search-tab-now-performs-primary-action-if-ai-or-tab-to-quick-ai-is-disabled|Root Search : Tab now performs primary action if AI or Tab to Quick AI is disabled]] · Editor Experience
+- [[Changes/Raycast/2026-09-01-root-search-tab-now-performs-primary-action-if-ai-or-tab-to-quick-ai-is-disabled|Root Search : Tab now performs primary action if AI or Tab to Quick AI is disabled]] · Interface Experience
 - [[Changes/Raycast/2026-09-01-3-interface-experience-changes-in-raycast-windows-2-1|3 Interface Experience changes in Raycast windows 2.1]] · Interface Experience
 - [[Changes/Raycast/2026-09-01-your-favorite-emojis-are-now-just-a-away-type-followed-by-an-emoji-name-to-open|Your favorite emojis are now just a : away]] · Interface Experience
 - [[Changes/Raycast/2026-09-01-extensions-restored-raycast-api-1-x-compatibility|Extensions : Restored @raycast/api 1.x compatibility]] · Apps and Integrations

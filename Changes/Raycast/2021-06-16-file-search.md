@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: d9fe2ffa828f8fa4e5fd0f86e79885d83cec55c97c9ce6e77e10d250686cf9e5
+machine_hash: d6a5dcf1d69f89dd0410403152183765bfe47eb3d90a91b8c007c64e61720ba9
 product: raycast
 product_name: Raycast
 record:
@@ -69,6 +69,8 @@ type: change
 # File Search
 
 **Raycast** · 2021-06-16 · [[Themes/interface-experience|Interface Experience]] · Launch · [Official source](https://www.raycast.com/changelog/macos-v1/1-18-0) · from [[Releases/Raycast/raycast-2021-06-16-macos-v1-1-18-0-742e43a1|Raycast macos-v1 1.18.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -97,7 +99,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

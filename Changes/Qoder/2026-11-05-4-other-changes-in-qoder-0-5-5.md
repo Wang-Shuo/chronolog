@@ -7,7 +7,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: e5637ad978fe8fcfef7f715ae5fbc081d38dc40de811e70582b4c7076cf0b633
+machine_hash: 5d6f92004075a60cc47a738707e202f892f49349a0aa0a60240d103bb23cab7c
 product: qoder
 product_name: Qoder
 record:
@@ -73,7 +73,7 @@ Source: https://changelog.qoder.com/app#0.5.5
 ## Also in this release
 
 - [[Changes/Qoder/2026-11-05-local-extension-installation-install-plugins-and-skills-by-dragging-or-pasting-f|Local extension installation: Install plugins and Skills by dragging or pasting files]] · Safety and Privacy
-- [[Changes/Qoder/2026-11-05-ssh-and-wsl-improves-connection-management-and-workspace-creation-including-dire|SSH and WSL: Improves connection management and workspace creation, including…]] · Account and Access
+- [[Changes/Qoder/2026-11-05-ssh-and-wsl-improves-connection-management-and-workspace-creation-including-dire|SSH and WSL: Improves connection management and workspace creation, including…]] · Developer Workflow
 - [[Changes/Qoder/2026-11-05-cross-device-automations-use-the-slash-menu-in-a-connected-device-conversation-t|Cross-device automations: Use the slash menu in a connected-device conversation…]] · Automation and Scheduling
 - [[Changes/Qoder/2026-11-05-enterprise-approval-controls-enterprise-policies-can-restrict-full-access-and-au|Enterprise approval controls]] · Enterprise and Administration
 - [[Changes/Qoder/2026-11-05-model-selection-new-tasks-can-default-to-an-available-free-official-model-when-t|Model selection: New tasks can default to an available free official model…]] · Pricing Model

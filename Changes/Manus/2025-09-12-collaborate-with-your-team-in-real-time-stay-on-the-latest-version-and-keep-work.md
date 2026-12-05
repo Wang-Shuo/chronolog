@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 29437392d48c1476a6e62c0a94e26e57fd5f34b26836d5bac0caaae6d865b722
+machine_hash: 26915d4b0369beb83b4ab47ef9612131fca92eb1bca7b9328b5d837ca5d30875
 product: manus
 product_name: Manus
 record:
@@ -40,6 +40,12 @@ record:
   source_release: manus-2025-09-12-mux5rnw2mzxtuhcdmhbjvo-934dabdc
   source_type: manus_changelog
   theme: collaboration
+  theme_review:
+    rationale: The archived excerpt supports this product/theme scope.
+    reviewed_on: '2026-11-10'
+    reviewer: Codex · archived-evidence semantic review
+    source_sha256: 73fb4a1c4aeff26d1f6a252d440625e100d84e845c16cf5c8d7e4c8b6eb27282
+    theme: collaboration
   title: Introducing Manus collaboration
   type: change
 related_changes:
@@ -59,6 +65,8 @@ type: change
 # Introducing Manus collaboration
 
 **Manus** · 2025-09-12 · [[Themes/collaboration|Collaboration]] · Launch · [Official source](https://www.manus.im/updates) · from [[Releases/Manus/manus-2025-09-12-mux5rnw2mzxtuhcdmhbjvo-934dabdc|Introducing Manus collaboration]]
+
+Theme classification reviewed: 2026-11-10 · Codex · archived-evidence semantic review. This is not a capability launch-date review.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -75,13 +83,13 @@ type: change
 ## Nearby in Collaboration
 
 - Earlier: 2025-09-12 · Devin · [[Changes/Devin/2025-09-12-api-v2-knowledge-sharing|API v2 knowledge sharing]]
-- Later: 2025-09-12 · Recraft · [[Changes/Recraft/2025-09-12-we-ve-added-the-ability-to-seamlessly-switch-between-a-personal-account-and-a-te|Personal & Team Workspace switcher]]
+- Later: 2025-09-16 · Gamma · [[Changes/Gamma/2025-09-16-gamma-for-teams-effortlessly-on-brand|Gamma for teams: Effortlessly on-brand]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
+- Earliest classified record in the tracked set (unreviewed): 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

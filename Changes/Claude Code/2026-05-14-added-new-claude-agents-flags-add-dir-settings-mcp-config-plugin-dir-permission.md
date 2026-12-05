@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 95400b71203da6fdf0e69ed6090dca0296316c96101e3b497fa4b93f8f5c52ea
+machine_hash: d81f4f1f4024999f65c2f28c481145993c938432a3d938f52d2ada32de46e077
 product: claude-code
 product_name: Claude Code
 record:
@@ -78,6 +78,8 @@ type: change
 # Added new `claude agents` flags
 
 **Claude Code** · 2026-05-14 · [[Themes/safety-privacy|Safety and Privacy]] · [Official source](https://github.com/anthropics/claude-code/releases/tag/v2.1.142) · from [[Releases/Claude Code/claude-code-2026-05-14-v2-1-142-github-322792825-ffda4d4f|v2.1.142]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -105,7 +107,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

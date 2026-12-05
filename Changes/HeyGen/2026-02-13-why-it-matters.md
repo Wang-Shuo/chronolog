@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 37c838608fbf1517a2441b1311d7d24d2857bd0ca42f564b76f9e7e8e287d512
+machine_hash: 6581e20f3302423d0531b43902742412ce557627eae91353a8794f9521df3ebc
 product: heygen
 product_name: HeyGen
 record:
@@ -66,6 +66,8 @@ type: change
 # Why it matters
 
 **HeyGen** · 2026-02-13 · [[Themes/apps-integrations|Apps and Integrations]] · Launch · [Official source](https://heygen.noticeable.news/publications/heygen-is-now-a-native-app-in-chatgpt) · from [[Releases/HeyGen/heygen-2026-02-13-https-heygen-noticeable-news-publications-heygen-is-now-a-native-500b7759|HeyGen is now a native app in ChatGPT]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -93,7 +95,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

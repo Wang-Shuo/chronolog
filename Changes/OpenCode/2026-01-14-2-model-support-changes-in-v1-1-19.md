@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: f1c2e9d6de7d5ec9cc33a71fd48be763b9c2b538b7651f244ff5ee707ace12e2
+machine_hash: 079162a81d2b20c1fd3f3c3ad3ffdfd238e3882796d9767fdea0a19a492b751c
 product: opencode
 product_name: OpenCode
 record:
@@ -59,6 +59,8 @@ type: change
 # 2 Model Support changes in v1.1.19
 
 **OpenCode** · 2026-01-14 · [[Themes/model-support|Model Support]] · Digest · [Official source](https://opencode.ai/changelog/v1.1.19) · from [[Releases/OpenCode/opencode-2026-01-14-v1-1-19-fb9c869d|v1.1.19]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -79,8 +81,8 @@ Source: https://opencode.ai/changelog/v1.1.19
 - [[Changes/OpenCode/2026-01-14-2-mobile-and-desktop-changes-in-v1-1-19|2 Mobile and Desktop changes in v1.1.19]] · Mobile and Desktop
 - [[Changes/OpenCode/2026-01-14-terminal-tweak-external-directory-permission-rendering-in-tui|Terminal Tweak external directory permission rendering in TUI]] · Safety and Privacy
 - [[Changes/OpenCode/2026-01-14-do-not-allow-agent-to-ask-custom-less-questions|Do not allow agent to ask custom-less questions]] · Agent Mode
-- [[Changes/OpenCode/2026-01-14-3-agent-mode-changes-in-v1-1-19|3 Agent Mode changes in v1.1.19]] · Agent Mode
 - [[Changes/OpenCode/2026-01-14-2-other-changes-in-v1-1-19|2 other changes in v1.1.19]] · Other changes
+- [[Changes/OpenCode/2026-01-14-3-agent-mode-changes-in-v1-1-19|3 other changes in v1.1.19]] · Other changes
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
@@ -93,7 +95,7 @@ Source: https://opencode.ai/changelog/v1.1.19
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: c2f49e674f099d060c8aac448831bde0812aa16c9681d02080ccd7bbfbd7e742
+machine_hash: c8a664b96461bd2c23e8f99014e753dc00b3cbc5551af0ef9ec03277b98705df
 product: synthesia
 product_name: Synthesia
 record:
@@ -61,6 +61,8 @@ type: change
 # Analytics for your videos
 
 **Synthesia** · 2023-08-23 · [[Themes/multimodal|Multimodal Input]] · [Official source](https://www.synthesia.io/updates/analytics-for-your-videos) · from [[Releases/Synthesia/synthesia-2023-08-23-https-www-synthesia-io-updates-analytics-for-your-videos-5769362f|Analytics for your videos]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -83,7 +85,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

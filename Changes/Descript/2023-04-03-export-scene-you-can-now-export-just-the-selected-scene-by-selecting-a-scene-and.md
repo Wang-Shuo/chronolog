@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 7d9a0320c32889581b2e467a286977f69a39d15250200a6e00b994750cb0be26
+machine_hash: a938a250de69b668a121e0abd3e691cffd63c1ca4386ebf0a60eba298be88b0e
 product: descript
 product_name: Descript
 record:
@@ -47,9 +47,9 @@ record:
     a scene…'
   type: change
 related_changes:
-- '[[Changes/Cursor/2023-03-27-changes-autoupdate-to-notify-you-when-there-s-a-new-version|Changes
-  autoupdate to notify you when there''s a new version]]'
 - '[[Changes/Raycast/2023-03-29-quick-paste-insert|Quick Paste/Insert]]'
+- '[[Changes/Raycast/2023-03-29-root-search-parallels-apps-are-now-automatically-discovered-and-can-be-opened-in|Root
+  Search: Parallels apps are now automatically discovered and can be opened…]]'
 - '[[Changes/Cursor/2023-03-30-cleaned-up-chat-styling|Cleaned up chat styling]]'
 source_release: '[[Releases/Descript/descript-2023-04-03-642b4b58d4e427111084d8d3-b4b64d98|descript-2023-04-03-642b4b58d4e427111084d8d3-b4b64d98]]'
 source_type: canny_changelog
@@ -62,6 +62,8 @@ type: change
 # **Export scene**: You can now export just the selected scene by selecting a scene…
 
 **Descript** · 2023-04-03 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://feedback.descript.com/changelog/version-61-release) · from [[Releases/Descript/descript-2023-04-03-642b4b58d4e427111084d8d3-b4b64d98|Version 61 Release]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,7 +89,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

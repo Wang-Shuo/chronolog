@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 821284350623df90e83748f7cdf94c4d20a8a6e41c0b914ccc4f778cf25381b2
+machine_hash: a43bcebfb3c4c19f56fae9c2d1c44e872efe6228e59429cdbb819789e149535e
 product: gemini-cli
 product_name: Gemini CLI
 record:
@@ -102,6 +102,8 @@ type: change
 # 19 Editor Experience changes in v0.1.14
 
 **Gemini CLI** · 2025-07-25 · [[Themes/editor-experience|Editor Experience]] · Digest · [Official source](https://github.com/google-gemini/gemini-cli/releases/tag/v0.1.14) · from [[Releases/Gemini CLI/gemini-cli-2025-07-25-v0-1-14-github-235287807-631ef7fa|Release v0.1.14]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -154,7 +156,6 @@ Source: https://github.com/google-gemini/gemini-cli/releases/tag/v0.1.14
 - [[Changes/Gemini CLI/2025-07-25-11-model-support-changes-in-v0-1-14|11 Model Support changes in v0.1.14]] · Model Support
 - [[Changes/Gemini CLI/2025-07-25-5-agent-mode-changes-in-v0-1-14|5 Agent Mode changes in v0.1.14]] · Agent Mode
 - [[Changes/Gemini CLI/2025-07-25-run-model-availability-check-in-the-background-to-speed-up-startup-by-sandytao52|Run model availability check in the background to speed up startup]] · Reliability and Performance
-- [[Changes/Gemini CLI/2025-07-25-2-context-window-changes-in-v0-1-14|2 Context Window changes in v0.1.14]] · Context Window
 - [[Changes/Gemini CLI/2025-07-25-migrate-privacy-to-new-architecture-by-abhipatel12-in-https-github-com-google-ge|Migrate /privacy to new architecture]] · Safety and Privacy
 - [[Changes/Gemini CLI/2025-07-25-4-account-and-access-changes-in-v0-1-14|4 Account and Access changes in v0.1.14]] · Account and Access
 - [[Changes/Gemini CLI/2025-07-25-18-apps-and-integrations-changes-in-v0-1-14|18 Apps and Integrations changes in v0.1.14]] · Apps and Integrations
@@ -163,6 +164,7 @@ Source: https://github.com/google-gemini/gemini-cli/releases/tag/v0.1.14
 - [[Changes/Gemini CLI/2025-07-25-16-developer-workflow-changes-in-v0-1-14|16 Developer Workflow changes in v0.1.14]] · Developer Workflow
 - [[Changes/Gemini CLI/2025-07-25-4-automation-and-scheduling-changes-in-v0-1-14|4 Automation and Scheduling changes in v0.1.14]] · Automation and Scheduling
 - [[Changes/Gemini CLI/2025-07-25-feat-memory-make-directory-search-limit-on-memory-discovery-configurable-with-se|feat(memory): make directory search limit on memory discovery configurable…]] · Memory and Personalization
+- [[Changes/Gemini CLI/2025-07-25-2-context-window-changes-in-v0-1-14|2 other changes in v0.1.14]] · Other changes
 - [[Changes/Gemini CLI/2025-07-25-57-other-changes-in-v0-1-14|57 other changes in v0.1.14]] · Other changes
 <!-- chronolog:end -->
 
@@ -176,7 +178,7 @@ Source: https://github.com/google-gemini/gemini-cli/releases/tag/v0.1.14
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

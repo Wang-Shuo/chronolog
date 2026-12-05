@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 0334aab95d8d911ea203fb6e9eb2dc76d2918db85ac048f3a89ecf083e9b5c6f
+machine_hash: d25861a01e63e5b083051c3541179a55b66977d044f3e3ad2e1332285d44ff60
 product: runway
 product_name: Runway
 record:
@@ -65,6 +65,8 @@ type: change
 # Expand Video in Gen-3 Alpha Turbo
 
 **Runway** · 2024-11-22 · [[Themes/multimodal|Multimodal Input]] · [Official source](https://runway.com/changelog) · from [[Releases/Runway/runway-2024-11-22-2024-11-22-expand-video-in-gen-3-alpha-turbo-df5fc1f5|Expand Video in Gen-3 Alpha Turbo]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,7 +89,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -1,23 +1,23 @@
 ---
 card_id: microsoft-365-copilot-2026-02-24-83b985
 date: '2026-02-24'
-description: 'Microsoft 365 Copilot · 2026-02-24 · Enterprise and Administration:
-  IT admins can customize filters for data sources in Copilot Search without additional…'
+description: 'Microsoft 365 Copilot · 2026-02-24 · Search and Browsing: IT admins
+  can customize filters for data sources in Copilot Search without additional development…'
 diffusion:
-  first_in_tracked: '[[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export
-    members as CSV (for Enterprise Plans) Quickly download a list of the people…]]'
+  first_in_tracked: '[[Changes/Descript/2020-05-28-added-ability-to-batch-delete-ignore-search-results|Added
+    ability to batch delete/ignore search results]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 2233
+  lag_days: 2098
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
-  theme: enterprise-admin
+  theme: search-browsing
   tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 83884d9e6fea1de1dadfccf1e1e233a8b2d8985c62fd1efefc500915f779a917
+machine_hash: abd18c310873e96ccc8118e8569a0e9fc36f0d74e66b89f191b3569f04b062c8
 product: microsoft-365-copilot
 product_name: Microsoft 365 Copilot
 record:
@@ -41,18 +41,19 @@ record:
   slug: out-of-box-filter-support-for-data-sources-in-copilot-search-web-microsoft-365-c
   source_release: microsoft-365-copilot-2026-02-24-2026-02-24-b56af4f2
   source_type: m365_copilot_changelog
-  theme: enterprise-admin
+  theme: search-browsing
+  theme_resolution: semantic-boundary-review-v1
   title: Out-of-box filter support for data sources in Copilot Search…
   type: change
 related_changes:
-- '[[Changes/Lovable/2026-02-23-admin-controls-for-app-connectors|Admin controls for
-  app connectors]]'
-- '[[Changes/Lovable/2026-02-23-scim-provisioning|SCIM provisioning]]'
-- "[[Changes/Open WebUI/2026-02-23-file-access-control-respect-the-files-list-and-search-endpoints-now-properly-res|\U0001F5C4️
-  File access control respect. The files list and search endpoints now properly…]]"
+- '[[Changes/Codex CLI/2026-02-17-11224-chore-clarify-web-search-deprecation-notices-and-consolidate-tests-sayan-o|♯11224
+  chore: clarify web_search deprecation notices and consolidate tests @sayan-oai]]'
+- '[[Changes/Replit/2026-02-20-skills-search|Skills Search]]'
+- '[[Changes/Open WebUI/2026-02-23-4-search-and-browsing-changes-in-v0-8-4|4 Search
+  and Browsing changes in v0.8.4]]'
 source_release: '[[Releases/Microsoft 365 Copilot/microsoft-365-copilot-2026-02-24-2026-02-24-b56af4f2|microsoft-365-copilot-2026-02-24-2026-02-24-b56af4f2]]'
 source_type: m365_copilot_changelog
-theme: enterprise-admin
+theme: search-browsing
 title: Out-of-box filter support for data sources in Copilot Search…
 type: change
 ---
@@ -60,7 +61,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # Out-of-box filter support for data sources in Copilot Search…
 
-**Microsoft 365 Copilot** · 2026-02-24 · [[Themes/enterprise-admin|Enterprise and Administration]] · Launch · [Official source](https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes#february-24-2026) · from [[Releases/Microsoft 365 Copilot/microsoft-365-copilot-2026-02-24-2026-02-24-b56af4f2|Microsoft 365 Copilot updates — 2026-02-24]]
+**Microsoft 365 Copilot** · 2026-02-24 · [[Themes/search-browsing|Search and Browsing]] · Launch · [Official source](https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes#february-24-2026) · from [[Releases/Microsoft 365 Copilot/microsoft-365-copilot-2026-02-24-2026-02-24-b56af4f2|Microsoft 365 Copilot updates — 2026-02-24]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -81,21 +84,21 @@ type: change
 - [[Changes/Microsoft 365 Copilot/2026-02-24-scope-grounding-for-declarative-agents-to-specific-data-sources-windows-web-micr|Scope grounding for declarative agents to specific data sources Windows…]] · Agent Mode
 - [[Changes/Microsoft 365 Copilot/2026-02-24-use-copilot-to-get-a-detailed-and-contextual-explanation-web-windows-mac-powerpo|Use Copilot to get a detailed and contextual explanation Web, Windows, Mac (PowerPoint)]] · Presentation Creation
 - [[Changes/Microsoft 365 Copilot/2026-02-24-connect-copilot-with-jira-data-center-to-manage-engineering-tasks-web-microsoft|Connect Copilot with Jira Data Center to manage engineering tasks…]] · Apps and Integrations
-- [[Changes/Microsoft 365 Copilot/2026-02-24-connect-copilot-with-monday-com-to-track-work-and-team-progress-web-microsoft-36|Connect Copilot with Monday.com to track work and team progress…]] · Collaboration
+- [[Changes/Microsoft 365 Copilot/2026-02-24-connect-copilot-with-monday-com-to-track-work-and-team-progress-web-microsoft-36|Connect Copilot with Monday.com to track work and team progress…]] · Apps and Integrations
 - [[Changes/Microsoft 365 Copilot/2026-02-24-connect-copilot-with-azure-file-share-web-microsoft-365-copilot-extensibility|Connect Copilot with Azure File Share Web (Microsoft 365 Copilot extensibility)]] · Apps and Integrations
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Enterprise and Administration
+## Nearby in Search and Browsing
 
-- Earlier: 2026-02-23 · Open WebUI · [[Changes/Open WebUI/2026-02-23-file-access-control-respect-the-files-list-and-search-endpoints-now-properly-res|🗄️ File access control respect. The files list and search endpoints now properly…]]
-- Later: 2026-02-25 · Gemini CLI · [[Changes/Gemini CLI/2026-02-25-feat-admin-add-admin-controls-documentation-by-skeshive-in-https-github-com-goog|feat(admin): Add admin controls documentation]]
+- Earlier: 2026-02-23 · Open WebUI · [[Changes/Open WebUI/2026-02-23-4-search-and-browsing-changes-in-v0-8-4|4 Search and Browsing changes in v0.8.4]]
+- Later: 2026-02-24 · Ollama · [[Changes/Ollama/2026-02-24-ollama-s-app-will-now-allow-models-that-support-tools-to-use-web-search-capabili|Ollama's app will now allow models that support tools to use web search capabilities]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
+- Earliest classified record in the tracked set (unreviewed): 2020-05-28 · Descript · [[Changes/Descript/2020-05-28-added-ability-to-batch-delete-ignore-search-results|Added ability to batch delete/ignore search results]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

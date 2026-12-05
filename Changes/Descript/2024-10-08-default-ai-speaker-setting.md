@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 144fd1a47762ce2e86a66617a1c4001814254d420f5ed2846263e3c7213e0d90
+machine_hash: 082fb713e745e09b44b2551addf3f4eca0cfefa94d77fd3a295b03b33dbfd344
 product: descript
 product_name: Descript
 record:
@@ -49,8 +49,8 @@ record:
   title: Default AI Speaker setting
   type: change
 related_changes:
-- '[[Changes/Synthesia/2024-09-26-record-your-screen-in-one-take-then-turn-it-into-a-polished-synthesia-video-with|Try
-  our new AI Screen Recorder]]'
+- "[[Changes/Open WebUI/2024-09-25-call-url-parameter-fix-corrected-functionality-for-call-url-search-parameter-ens|\U0001F4DE
+  'Call' URL Parameter Fix]]"
 - '[[Changes/Aider/2024-09-29-new-voice-format-switch-to-send-voice-audio-as-wav-mp3-webm-by-mbailey|New
   --voice-format switch to send voice audio as wav/mp3/webm, by @mbailey]]'
 - '[[Changes/Open WebUI/2024-10-07-2-voice-and-audio-changes-in-v0-3-31|2 Voice and
@@ -66,6 +66,8 @@ type: change
 # Default AI Speaker setting
 
 **Descript** · 2024-10-08 · [[Themes/voice|Voice and Audio]] · Launch · [Official source](https://feedback.descript.com/changelog/release-version-100) · from [[Releases/Descript/descript-2024-10-08-670564dc958faa93e6166a33-dd601db4|Release Version 100]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -78,7 +80,7 @@ type: change
 ## Also in this release
 
 - [[Changes/Descript/2024-10-08-data-sharing-is-disabled-for-enterprise-drives|Data sharing is disabled for Enterprise Drives]] · Collaboration
-- [[Changes/Descript/2024-10-08-editor-updates|Editor Updates]] · Editor Experience
+- [[Changes/Descript/2024-10-08-editor-updates|Editor Updates]] · Files and Data
 - [[Changes/Descript/2024-10-08-help-center-overhaul|Help center overhaul]] · Interface Experience
 - [[Changes/Descript/2024-10-08-subscription-management-and-checkout-improvements|Subscription management and checkout improvements]] · Pricing Model
 <!-- chronolog:end -->
@@ -93,7 +95,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 453c7a865366305c9250fa006b773a8c8033d9e48e0459511f6f5345f1342737
+machine_hash: ee627da4d85d7cb5bd35aa05758cb20e0b4089e6b0e183c0c0a781614226614b
 product: raycast
 product_name: Raycast
 record:
@@ -41,7 +41,7 @@ record:
   title: 'Teams: Share AI Commands with your whole team'
   type: change
 related_changes:
-- '[[Changes/Cursor/2026-06-03-teams|Teams]]'
+- '[[Changes/Cursor/2026-06-03-groups-are-a-lightweight-collection-of-users-that-can-sit-across-or-within-teams|Groups]]'
 - '[[Changes/Codex CLI/2026-06-04-4-collaboration-changes-in-rust-v0-137-0|4 Collaboration
   changes in rust-v0.137.0]]'
 - '[[Changes/Raycast/2026-06-04-teams-share-ai-commands-with-your-whole-team|Teams:
@@ -57,6 +57,8 @@ type: change
 # Teams: Share AI Commands with your whole team
 
 **Raycast** · 2026-06-04 · [[Themes/collaboration|Collaboration]] · [Official source](https://www.raycast.com/changelog/windows/0-63) · from [[Releases/Raycast/raycast-2026-06-04-windows-0-63-9d57679b|Raycast windows 0.63]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -83,7 +85,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
+- Earliest classified record in the tracked set (unreviewed): 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

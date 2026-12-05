@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 354f1c713a1f04bbcd5411b3af3c6bc803c01ef8e89718660ff8cff13834ee5a
+machine_hash: ad76ad89b7d228ac8410127f2a5bd65e7c94d509eacd7f3df2db8373268fe04e
 product: ollama
 product_name: Ollama
 record:
@@ -72,6 +72,8 @@ type: change
 # Ollama will now ensure context compaction occurs at the correct context length…
 
 **Ollama** · 2026-03-14 · [[Themes/context-window|Context Window]] · [Official source](https://github.com/ollama/ollama/releases/tag/v0.18.0) · from [[Releases/Ollama/ollama-2026-03-14-v0-18-0-github-296861801-d01e9dff|v0.18.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -85,7 +87,6 @@ type: change
 
 - [[Changes/Ollama/2026-03-14-3-model-support-changes-in-v0-18-0|3 Model Support changes in v0.18.0]] · Model Support
 - [[Changes/Ollama/2026-03-14-ollama-can-now-be-selected-as-an-authentication-and-model-provider-during-opencl|Ollama can now be selected as an authentication and model provider during OpenClaw…]] · Account and Access
-- [[Changes/Ollama/2026-03-14-or-using-openclaw-s-onboarding|Or using OpenClaw’s onboarding]] · Interface Experience
 - [[Changes/Ollama/2026-03-14-4-reliability-and-performance-changes-in-v0-18-0|4 Reliability and Performance changes in v0.18.0]] · Reliability and Performance
 - [[Changes/Ollama/2026-03-14-7-other-changes-in-v0-18-0|7 other changes in v0.18.0]] · Other changes
 <!-- chronolog:end -->
@@ -100,7 +101,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

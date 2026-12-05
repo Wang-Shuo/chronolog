@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: ba0365ad9d4c0dbf35b7c96c2ff029b8f9601ef3d6fd72fe649ca3b48cbb561a
+machine_hash: 52bdc8f64c11b1beb8928ed1df778dc80a34435aa456802ba5ca6c6e12b5db64
 product: qoder
 product_name: Qoder
 record:
@@ -79,6 +79,8 @@ type: change
 # **An ecosystem that connects**
 
 **Qoder** · 2026-08-27 · [[Themes/collaboration|Collaboration]] · [Official source](https://changelog.qoder.com/app#0.1.0) · from [[Releases/Qoder/qoder-2026-08-27-0-1-0-908a5947|Qoder 0.1.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -90,8 +92,7 @@ type: change
 <!-- chronolog:begin region="context" -->
 ## Also in this release
 
-- [[Changes/Qoder/2026-08-27-as-coding-becomes-a-universal-capability-a-coding-agent-gives-anyone-the-power-t|As Coding becomes a universal capability, a coding agent gives anyone the power…]] · Agent Mode
-- [[Changes/Qoder/2026-08-27-works-in-real-environments-with-browser-use-and-computer-use-qoder-can-operate-w|Works in real environments]] · Mobile and Desktop
+- [[Changes/Qoder/2026-08-27-works-in-real-environments-with-browser-use-and-computer-use-qoder-can-operate-w|Works in real environments]] · Agent Mode
 - [[Changes/Qoder/2026-08-27-harness-for-complex-tasks-qoder-s-harness-keeps-planning-execution-verification|Harness for complex tasks]] · Safety and Privacy
 - [[Changes/Qoder/2026-08-27-hello-world|Hello, World!]] · Agent Mode
 - [[Changes/Qoder/2026-08-27-act-proactive-qoder-does-more-than-respond-to-instructions-it-proactively-brings|Act Proactive: Qoder does more than respond to instructions]] · Automation and Scheduling
@@ -109,7 +110,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
+- Earliest classified record in the tracked set (unreviewed): 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

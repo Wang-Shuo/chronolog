@@ -7,7 +7,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: a71b30aed6abe17fe279ee9379815b3cf0310aab41cd301efb70d6b9b31a046c
+machine_hash: a2029a07475864a22bead1bd53e2953bca5ee90e09367bc8f372d140034c6c24
 product: heygen
 product_name: HeyGen
 record:
@@ -90,7 +90,6 @@ Source: https://heygen.noticeable.news/publications/june-2026-enterprise-release
 - [[Changes/HeyGen/2026-06-02-new-brand-section|New Brand section]] · Enterprise and Administration
 - [[Changes/HeyGen/2026-06-02-7-enterprise-and-administration-changes-in-june-2026-enterprise-releases|7 Enterprise and Administration changes in June 2026 Enterprise Releases]] · Enterprise and Administration
 - [[Changes/HeyGen/2026-06-02-voices-tab-refresh|Voices tab refresh]] · Editor Experience
-- [[Changes/HeyGen/2026-06-02-workspace-controls|Workspace controls]] · Enterprise and Administration
 - [[Changes/HeyGen/2026-06-02-we-ve-redesigned-the-organization-experience-by-consolidating-the-previous-membe|We've redesigned the Organization experience by consolidating the previous Members…]] · Editor Experience
 - [[Changes/HeyGen/2026-06-02-ai-governance-provides-a-centralized-place-for-admins-to-manage-how-ai-powered-f|AI Governance – Provides a centralized place for admins to manage how AI-powered…]] · Model Support
 - [[Changes/HeyGen/2026-06-02-the-organization-tab-now-begins-with-a-team-overview-section-where-admins-can-vi|The Organization tab now begins with a Team Overview section, where admins can view…]] · Collaboration

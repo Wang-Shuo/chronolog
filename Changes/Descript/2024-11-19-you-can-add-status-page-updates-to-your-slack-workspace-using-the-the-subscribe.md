@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 9fdd52684b793da69797b09d47858fbba16e1669324c9108abb1616dc9c00899
+machine_hash: e24f808156cef2e4e26fd72e0eb6685fb4374bb3964206570eafc1cb3c2d4537
 product: descript
 product_name: Descript
 record:
@@ -65,6 +65,8 @@ type: change
 # You can add status page updates to your Slack workspace using the the Subscribe to Updates
 
 **Descript** · 2024-11-19 · [[Themes/apps-integrations|Apps and Integrations]] · [Official source](https://feedback.descript.com/changelog/updates-to-the-descript-status-page) · from [[Releases/Descript/descript-2024-11-19-673cc1ed8bbb8ac293f18697-9122a4c5|Updates to the Descript status page]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,7 +89,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

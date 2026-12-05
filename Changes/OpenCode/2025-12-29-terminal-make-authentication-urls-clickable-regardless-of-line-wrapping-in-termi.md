@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: c85aaefc2c015831c0437956d4ce637edb52e9b714b300f65d9f3ab3889564a2
+machine_hash: 77386d103053b343a99d048b0d87d1edb45bf3e0899851db88820961d2ffe2fa
 product: opencode
 product_name: OpenCode
 record:
@@ -50,6 +50,12 @@ record:
     score: 50
     theme: developer-workflow
   theme_resolution: manual-semantic-rule-v1
+  theme_review:
+    rationale: The archived excerpt supports this product/theme scope.
+    reviewed_on: '2026-11-10'
+    reviewer: Codex · archived-evidence semantic review
+    source_sha256: 6b3c5f79ffd4b546e4c7179a0774a849351c59ace63920cfabaaae492ac0debf
+    theme: account-access
   title: Terminal Make authentication URLs clickable regardless of line wrapping in
     terminal…
   type: change
@@ -72,6 +78,8 @@ type: change
 # Terminal Make authentication URLs clickable regardless of line wrapping in terminal…
 
 **OpenCode** · 2025-12-29 · [[Themes/account-access|Account and Access]] · [Official source](https://opencode.ai/changelog/v1.0.208) · from [[Releases/OpenCode/opencode-2025-12-29-v1-0-208-e49fc323|v1.0.208]]
+
+Theme classification reviewed: 2026-11-10 · Codex · archived-evidence semantic review. This is not a capability launch-date review.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -101,7 +109,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

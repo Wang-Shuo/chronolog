@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: dcfd8c490bf5e1926f1c20389b02fd5d9066500ea99490f0add733dc145142fb
+machine_hash: 22ea0c39b3fe36425fbfa68e5d1035d2650b5e6993bee852b32d766895f5952a
 product: gamma
 product_name: Gamma
 record:
@@ -60,6 +60,8 @@ type: change
 # Gamma improves our gradient picker 👍
 
 **Gamma** · 2024-07-23 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://ideas.gamma.app/changelog/new-themes-advanced-theme-editing) · from [[Releases/Gamma/gamma-2024-07-23-669fdf96d3472661f5e2d341-19227961|New themes + advanced theme editing]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,7 +88,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

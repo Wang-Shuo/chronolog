@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 7f5bd3444c5c74ae23ef418c18f9563de96b960c8ed5adeaeaf89830b757fa14
+machine_hash: 791ddd84013c21bae90c0859934f91564ad6f75d218c1565ce5eb0edf970f968
 product: deepseek-api
 product_name: DeepSeek API
 record:
@@ -105,6 +105,8 @@ type: change
 # DeepSeek-V4-Pro Update
 
 **DeepSeek API** · 2026-08-13 · [[Themes/model-support|Model Support]] · Launch · [Official source](https://api-docs.deepseek.com/updates/#date-2026-08-13) · from [[Releases/DeepSeek API/deepseek-api-2026-08-13-2026-08-13-bf09d366|DeepSeek API updates — 2026-08-13]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -151,13 +153,13 @@ type: change
 ## Nearby in Model Support
 
 - Earlier: 2026-08-13 · AnythingLLM · [[Changes/AnythingLLM/2026-08-13-5-model-support-changes-in-v1-16-0|5 Model Support changes in v1.16.0]]
-- Later: 2026-08-13 · Kimi Code · [[Changes/Kimi Code/2026-08-13-set-kimi-code-experimental-secondary-model-1-or-the-master-flag-kimi-code-experi|Set KIMI_CODE_EXPERIMENTAL_SECONDARY_MODEL=1…]]
+- Later: 2026-08-13 · Lovable · [[Changes/Lovable/2026-08-13-image-editing-with-openai-models-for-your-app-s-ai-features|Image editing with OpenAI models for your app's AI features]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 1b526ce125ef6bb04d62f0695eac0166dc89db9bd965a5b15f235e30602c540b
+machine_hash: 09e35da2e5a017e2cecfbb36dc815fbc70578de55955f829abf275f889b65b3c
 product: dify
 product_name: Dify
 record:
@@ -42,11 +42,11 @@ record:
   title: 2 Developer Workflow changes in 0.5.3
   type: change
 related_changes:
+- '[[Changes/Dify/2024-01-11-improvement-introduce-super-linter-actions-to-check-style-for-shell-script-docke|improvement:
+  introduce Super-Linter actions to check style for shell script…]]'
 - '[[Changes/Cursor/2024-01-15-working-wsl-codebase-search|Working WSL codebase search]]'
 - '[[Changes/Ollama/2024-01-20-2-developer-workflow-changes-in-v0-1-21|2 Developer
   Workflow changes in v0.1.21]]'
-- '[[Changes/Raycast/2024-01-24-another-new-action-this-time-to-disable-commands-from-the-root-search-search-for|Another
-  new action, this time to disable commands from the root search]]'
 source_release: '[[Releases/Dify/dify-2024-02-01-0-5-3-github-139471716-c501b05b|dify-2024-02-01-0-5-3-github-139471716-c501b05b]]'
 source_type: github_releases
 theme: developer-workflow
@@ -58,6 +58,8 @@ type: change
 # 2 Developer Workflow changes in 0.5.3
 
 **Dify** · 2024-02-01 · [[Themes/developer-workflow|Developer Workflow]] · Digest · [Official source](https://github.com/langgenius/dify/releases/tag/0.5.3) · from [[Releases/Dify/dify-2024-02-01-0-5-3-github-139471716-c501b05b|v0.5.3]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -84,14 +86,14 @@ Source: https://github.com/langgenius/dify/releases/tag/0.5.3
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Developer Workflow
 
-- Earlier: 2024-01-24 · Raycast · [[Changes/Raycast/2024-01-24-another-new-action-this-time-to-disable-commands-from-the-root-search-search-for|Another new action, this time to disable commands from the root search]]
+- Earlier: 2024-01-20 · Ollama · [[Changes/Ollama/2024-01-20-2-developer-workflow-changes-in-v0-1-21|2 Developer Workflow changes in v0.1.21]]
 - Later: 2024-02-02 · Ollama · [[Changes/Ollama/2024-02-02-ollama-serve-will-now-print-prompt-when-ollama-debug-1-is-set|ollama serve will now print prompt when OLLAMA_DEBUG=1 is set]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
+- Earliest classified record in the tracked set (unreviewed): 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

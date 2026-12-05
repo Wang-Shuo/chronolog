@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: e31f63e0e7dfc52034e742c14ba9c321c3278b2777551554c1792bb6286883a6
+machine_hash: e04961ed98524e35dfa6a905be5aa18f067994c27105daad3cb591ea80d69479
 product: descript
 product_name: Descript
 record:
@@ -56,6 +56,8 @@ type: change
 # **Viewers** can browse Brand Studio but cannot make changes
 
 **Descript** · 2025-07-17 · [[Themes/search-browsing|Search and Browsing]] · [Official source](https://feedback.descript.com/changelog/announcingbrand-studio-and-layout-remixing) · from [[Releases/Descript/descript-2025-07-17-68791ed11d4d86d77022ab4c-f89d5f43| Announcing—Brand studio, and layout remixing]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,7 +88,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-05-28 · Descript · [[Changes/Descript/2020-05-28-added-ability-to-batch-delete-ignore-search-results|Added ability to batch delete/ignore search results]]
+- Earliest classified record in the tracked set (unreviewed): 2020-05-28 · Descript · [[Changes/Descript/2020-05-28-added-ability-to-batch-delete-ignore-search-results|Added ability to batch delete/ignore search results]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

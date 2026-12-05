@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: e7843ed4a29b44f3c03308db81d1d1ecbc028cae041962003b1e4fa558515f09
+machine_hash: 52aa31166052f5715ebedd48608dce33bf75091ea379241a24e2151c45631f0b
 product: chatgpt
 product_name: ChatGPT
 record:
@@ -55,7 +55,7 @@ record:
   title: Healthcare Public Data in ChatGPT for Clinicians
   type: change
 related_changes:
-- '[[Changes/ElevenLabs/2026-08-31-javascript-sdk|JavaScript SDK]]'
+- '[[Changes/ElevenLabs/2026-08-31-android-sdk|Android SDK]]'
 - '[[Changes/Lovable/2026-08-31-create-a-connector-for-any-api|Create a connector
   for any API]]'
 - '[[Changes/OpenClaw/2026-08-31-2-apps-and-integrations-changes-in-v2026-8-1|2 Apps
@@ -71,6 +71,8 @@ type: change
 # Healthcare Public Data in ChatGPT for Clinicians
 
 **ChatGPT** · 2026-09-01 · [[Themes/apps-integrations|Apps and Integrations]] · [Official source](https://help.openai.com/en/articles/6825453-chatgpt-release-notes#healthcare-public-data-in-chatgpt-for-clinicians) · from [[Releases/ChatGPT/chatgpt-2026-09-01-healthcare-public-data-in-chatgpt-for-clinicians-d90a3c8e|Healthcare Public Data in ChatGPT for Clinicians]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -93,7 +95,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

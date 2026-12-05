@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 89494a7e7f69f67c793d7aa01a9a5409cd8cb93d1d7bfaf8c1078fee7d397d22
+machine_hash: 8b4b3ed4a8db9387995833c7444cd0e90f698dcffedf18b2f82d5625e79e15f8
 product: runway
 product_name: Runway
 record:
@@ -59,6 +59,8 @@ type: change
 # Runway API
 
 **Runway** · 2024-09-16 · [[Themes/model-support|Model Support]] · [Official source](https://runway.com/changelog) · from [[Releases/Runway/runway-2024-09-16-2024-09-16-runway-api-ffdc0e6d|Runway API]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -81,7 +83,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: e7eb9c7ee4714958ecb2471ec4d049c1feb6c6c68f83c587b0d1676ddf069553
+machine_hash: e8fe93b0ffa5bb486af6d21334154d4827904793ed09816c3170580450857c3a
 product: claude-code
 product_name: Claude Code
 record:
@@ -59,6 +59,8 @@ type: change
 # Improved transcript toggle (ctrl+o) responsiveness in code-heavy conversations…
 
 **Claude Code** · 2026-10-09 · [[Themes/reliability-performance|Reliability and Performance]] · [Official source](https://github.com/anthropics/claude-code/releases/tag/v2.1.296) · from [[Releases/Claude Code/claude-code-2026-10-09-v2-1-296-github-408141042-fd950e7a|v2.1.296]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,13 +89,13 @@ type: change
 ## Nearby in Reliability and Performance
 
 - Earlier: 2026-10-08 · Ollama · [[Changes/Ollama/2026-10-08-models-downloaded-with-earlier-versions-of-ollama-are-upgraded-in-the-background|Models downloaded with earlier versions of Ollama are upgraded in the background…]]
-- Later: 2026-10-09 · Raycast · [[Changes/Raycast/2026-10-09-ai-improved-quick-fix-performance|AI: Improved Quick Fix performance]]
+- Later: 2026-10-09 · Raycast · [[Changes/Raycast/2026-10-09-file-search-improved-cpu-and-memory-utilization-file-search-should-now-use-rough|File Search : Improved CPU and memory utilization]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

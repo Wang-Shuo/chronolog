@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 866d37e76212c245143a53aaafc0143042479b06b2f5fb898fdb1c19996bd279
+machine_hash: ad5864a4f6dc9d01ada9a94b2caf400eade76fa426ada00ef57f9c67efb5415d
 product: ollama
 product_name: Ollama
 record:
@@ -58,6 +58,8 @@ type: change
 # Performance on certain Intel Xeon processors should now be restored
 
 **Ollama** · 2025-02-20 · [[Themes/reliability-performance|Reliability and Performance]] · [Official source](https://github.com/ollama/ollama/releases/tag/v0.5.12) · from [[Releases/Ollama/ollama-2025-02-20-v0-5-12-github-201458894-d35b3e98|v0.5.12]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -84,7 +86,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 991839a71d83f6ffb7108b61f17248829e8f4aa26681bd22cd7af7d52687c5a8
+machine_hash: 5d9134f000a286ec0466d114499bbe9d822db35b6d0f34fed1d1d589148fcf27
 product: cursor
 product_name: Cursor
 record:
@@ -38,6 +38,12 @@ record:
   source_release: cursor-2024-11-24-0-43-x-https-cursor-com-changelog-0-43-x-18aee492
   source_type: cursor_changelog
   theme: reliability-performance
+  theme_review:
+    rationale: The archived excerpt supports this product/theme scope.
+    reviewed_on: '2026-11-10'
+    reviewer: Codex · archived-evidence semantic review
+    source_sha256: d96af4c23d18c6aa1918adfb7476a222e5f65b16aa2749c28e17b20f1da7e1f4
+    theme: reliability-performance
   title: Several performance improvements
   type: change
 related_changes:
@@ -58,6 +64,8 @@ type: change
 # Several performance improvements
 
 **Cursor** · 2024-11-24 · [[Themes/reliability-performance|Reliability and Performance]] · [Official source](https://cursor.com/changelog/0-43-x) · from [[Releases/Cursor/cursor-2024-11-24-0-43-x-https-cursor-com-changelog-0-43-x-18aee492|New Composer UI, Agent, Commit Messages]]
+
+Theme classification reviewed: 2026-11-10 · Codex · archived-evidence semantic review. This is not a capability launch-date review.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -83,7 +91,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

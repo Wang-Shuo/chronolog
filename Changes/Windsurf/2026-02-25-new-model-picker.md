@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 5ac8c1e2cb0adfcdf9a5787dcd0c5a599b8effdacb40237b7d65f6eb0ec53217
+machine_hash: cb0cd3b909309acf8eca471aad39480017eff8aee0a9a5233d8f410af366b582
 product: windsurf
 product_name: Windsurf
 record:
@@ -58,10 +58,10 @@ record:
   title: New Model Picker
   type: change
 related_changes:
+- '[[Changes/Ollama/2026-02-24-2-model-support-changes-in-v0-17-1|2 Model Support
+  changes in v0.17.1]]'
 - '[[Changes/Codex CLI/2026-02-25-6-model-support-changes-in-rust-v0-105-0|6 Model
   Support changes in rust-v0.105.0]]'
-- '[[Changes/Gemini CLI/2026-02-25-8-model-support-changes-in-v0-30-0|8 Model Support
-  changes in v0.30.0]]'
 - '[[Changes/LM Studio/2026-02-25-2-model-support-changes-in-lm-studio-0-4-5|2 Model
   Support changes in LM Studio 0.4.5]]'
 source_release: '[[Releases/Windsurf/windsurf-2026-02-25-v1-9566-9-555da888|windsurf-2026-02-25-v1-9566-9-555da888]]'
@@ -75,6 +75,8 @@ type: change
 # New Model Picker
 
 **Windsurf** · 2026-02-25 · [[Themes/model-support|Model Support]] · Launch · [Official source](https://docs.devin.ai/desktop/changelog#v1-9566-9) · from [[Releases/Windsurf/windsurf-2026-02-25-v1-9566-9-555da888|v1.9566.9]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -103,7 +105,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

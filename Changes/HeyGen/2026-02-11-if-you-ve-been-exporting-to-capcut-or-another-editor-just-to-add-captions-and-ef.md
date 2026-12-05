@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 322b2e9e90a17e49d457e9ceb4d5a7e691407a6d62d233d06ce962302d683bc5
+machine_hash: ea1c267d94794a41a4d6d1ba8d3a68c48ce831732f15fcec4b48b2ff3898ea7b
 product: heygen
 product_name: HeyGen
 record:
@@ -62,6 +62,8 @@ type: change
 # If you've been exporting to CapCut or another editor just to add captions…
 
 **HeyGen** · 2026-02-11 · [[Themes/editor-experience|Editor Experience]] · [Official source](https://heygen.noticeable.news/publications/introducing-edit-styles-for-heygen-mobile) · from [[Releases/HeyGen/heygen-2026-02-11-https-heygen-noticeable-news-publications-introducing-edit-style-f7692b2c|Introducing Edit Styles for HeyGen Mobile]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -76,7 +78,6 @@ type: change
 ## Also in this release
 
 - [[Changes/HeyGen/2026-02-11-pick-from-12-templates-that-automatically-add-visual-hooks-pulled-from-your-scri|Pick from 12 templates that automatically add visual hooks pulled from your script…]] · Multimodal Input
-- [[Changes/HeyGen/2026-02-11-how-it-works-open-any-video-tap-edit-styles-pick-a-template-post|How it works: Open any video → tap Edit Styles → pick a template → post]] · Multimodal Input
 - [[Changes/HeyGen/2026-02-11-turn-your-avatar-videos-into-post-ready-content-in-seconds|Turn your avatar videos into post-ready content in seconds]] · Video Generation
 - [[Changes/HeyGen/2026-02-11-what-s-new-12-templates-4-visual-hooks-8-caption-styles-automatic-hook-extractio|What's new: → 12 templates (4 visual hooks + 8 caption styles) → Automatic hook…]] · Video Generation
 <!-- chronolog:end -->
@@ -91,7 +92,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

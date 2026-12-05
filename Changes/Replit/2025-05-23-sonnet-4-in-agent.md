@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: launch
-machine_hash: bb0bc7981262947f96a3884f436398cf14d28f5f915800f703f17169d7184f29
+machine_hash: 99caef5446f1f43c12fa31cee0575e1b5137ff29cdbfbc035fd25b0e037fb5cd
 product: replit
 product_name: Replit
 record:
@@ -70,6 +70,8 @@ type: change
 # Sonnet 4 in Agent
 
 **Replit** · 2025-05-23 · [[Themes/model-support|Model Support]] · Launch · [Official source](https://docs.replit.com/updates/2025/05/23/changelog) · from [[Releases/Replit/replit-2025-05-23-2025-05-23-071101e9|Replit updates — 2025-05-23]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -99,7 +101,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

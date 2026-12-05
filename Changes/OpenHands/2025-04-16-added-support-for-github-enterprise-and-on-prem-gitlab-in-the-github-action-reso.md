@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: d63d6700fe9b272979e5859d0aefebb7c22ac4cfafc4a2b093a258a1145a59d3
+machine_hash: fe62c853ad029e415ac16aeedecada0d13ea56da4ee48bfde7c45887bf4bb7f5
 product: openhands
 product_name: OpenHands
 record:
@@ -64,6 +64,8 @@ type: change
 # Added support for GitHub Enterprise and on-prem GitLab in the GitHub Action resolver
 
 **OpenHands** · 2025-04-16 · [[Themes/enterprise-admin|Enterprise and Administration]] · [Official source](https://github.com/OpenHands/OpenHands/releases/tag/0.33.0) · from [[Releases/OpenHands/openhands-2025-04-16-0-33-0-github-212925112-8094af39|0.33.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -91,7 +93,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
+- Earliest classified record in the tracked set (unreviewed): 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 95a2913bc9d6ce2273a3028f7756e535b87c0e8dd024b7e818585b12cb7612b6
+machine_hash: e31d151ff2e8ae12dc4219aa2ddd163f55e28774d8bec0ac75186b4a0f80b03f
 product: devin
 product_name: Devin
 record:
@@ -56,6 +56,8 @@ type: change
 # Devin Review Mobile Improvements
 
 **Devin** · 2026-05-13 · [[Themes/mobile-desktop|Mobile and Desktop]] · Launch · [Official source](https://docs.devin.ai/release-notes/2026) · from [[Releases/Devin/devin-2026-05-13-2026-05-13-1809b47f|Devin updates — 2026-05-13]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -74,7 +76,7 @@ type: change
 - [[Changes/Devin/2026-05-13-rename-context-to-skills-rules|Rename Context to Skills & Rules]] · Context Window
 - [[Changes/Devin/2026-05-13-mcp-multiline-environment-variables|MCP Multiline Environment Variables]] · Apps and Integrations
 - [[Changes/Devin/2026-05-13-sub-devin-sidebar-improvements|Sub-Devin Sidebar Improvements]] · Interface Experience
-- [[Changes/Devin/2026-05-13-share-session-on-mobile|Share Session on Mobile]] · Mobile and Desktop
+- [[Changes/Devin/2026-05-13-share-session-on-mobile|Share Session on Mobile]] · Interface Experience
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
@@ -87,7 +89,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

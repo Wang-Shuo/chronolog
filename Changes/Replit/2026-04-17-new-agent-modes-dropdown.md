@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: launch
-machine_hash: f3a3812636a401bf08b0cdf0aba577516895c9b681f36687e71cee6fb25adcd8
+machine_hash: ce605615ef22f0ad194071b833a94b70c6455dfd43dd172c3611eb92626a58ab
 product: replit
 product_name: Replit
 record:
@@ -64,11 +64,12 @@ record:
   title: New Agent modes dropdown
   type: change
 related_changes:
+- '[[Changes/Claude Code/2026-04-17-subagents-that-stall-mid-stream-now-fail-with-a-clear-error-after-10-minutes-ins|Subagents
+  that stall mid-stream now fail with a clear error after 10 minutes instead…]]'
 - '[[Changes/GitHub Copilot CLI/2026-04-17-attach-supported-document-files-to-prompts-for-the-agent-to-read-and-reason-abou|Attach
   supported document files to prompts for the agent to read and reason about]]'
 - '[[Changes/Replit/2026-04-17-agent-suggests-follow-up-tasks|Agent suggests follow-up
   tasks]]'
-- '[[Changes/Replit/2026-04-17-agent|Agent]]'
 source_release: '[[Releases/Replit/replit-2026-04-17-2026-04-17-97599a7a|replit-2026-04-17-2026-04-17-97599a7a]]'
 source_type: replit_changelog
 theme: agent-mode
@@ -80,6 +81,8 @@ type: change
 # New Agent modes dropdown
 
 **Replit** · 2026-04-17 · [[Themes/agent-mode|Agent Mode]] · Launch · [Official source](https://docs.replit.com/updates/2026/04/17/changelog) · from [[Releases/Replit/replit-2026-04-17-2026-04-17-97599a7a|Replit updates — 2026-04-17]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -104,7 +107,6 @@ type: change
 - [[Changes/Replit/2026-04-17-custom-groups-for-scim-organizations|Custom groups for SCIM organizations]] · Safety and Privacy
 - [[Changes/Replit/2026-04-17-agent-suggests-follow-up-tasks|Agent suggests follow-up tasks]] · Agent Mode
 - [[Changes/Replit/2026-04-17-teams-and-enterprise|Teams and Enterprise]] · Enterprise and Administration
-- [[Changes/Replit/2026-04-17-agent|Agent]] · Agent Mode
 - [[Changes/Replit/2026-04-17-claude-opus-4-7-powers-power-mode|Claude Opus 4.7 powers Power mode]] · Model Support
 - [[Changes/Replit/2026-04-17-replit-agent-on-google-cloud-marketplace|Replit Agent on Google Cloud Marketplace]] · Agent Mode
 - [[Changes/Replit/2026-04-17-integrations|Integrations]] · Apps and Integrations
@@ -120,7 +122,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

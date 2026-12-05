@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: fff08ee92e83c92974b9a7fe205f8b97a3cd604f2e43b90dbac7ec47ddf29a13
+machine_hash: 9ce6ace6ad9ab92eaf5686466c6e96407bc28c9ecf5938272e6b7bee2d4c752a
 product: v0
 product_name: v0
 record:
@@ -62,6 +62,8 @@ type: change
 # 2 Interface Experience changes in Claude Opus 4.7 Fast, agent browser…
 
 **v0** · 2026-05-15 · [[Themes/interface-experience|Interface Experience]] · Digest · [Official source](https://v0.app/changelog#2026-05-15) · from [[Releases/v0/v0-2026-05-15-2026-05-15-d142aa2e|Claude Opus 4.7 Fast, agent browser screenshots, and more]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -98,7 +100,7 @@ Source: https://v0.app/changelog#2026-05-15
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

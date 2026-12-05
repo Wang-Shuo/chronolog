@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 35d6c563b4306df2a7ea6132cc9bbd1d25e1ea0b73455513cd1bd4dff6ab3276
+machine_hash: 2afddada3df811bddf66d90a0372b9616eca46f941483bcdba5c9d6a0d77944d
 product: lovable
 product_name: Lovable
 record:
@@ -61,12 +61,12 @@ record:
   title: Connect GitHub API by signing in with your GitHub account
   type: change
 related_changes:
-- '[[Changes/Codex CLI/2026-08-26-24-apps-and-integrations-changes-in-rust-v0-150-0|24
-  Apps and Integrations changes in rust-v0.150.0]]'
 - '[[Changes/Devin/2026-08-26-smarter-mention-routing-in-slack-threads|Smarter @mention
   Routing in Slack Threads]]'
 - '[[Changes/Devin/2026-08-26-default-working-org-for-slack-channel-sessions|Default
   Working Org for Slack Channel Sessions]]'
+- '[[Changes/Lovable/2026-08-26-add-your-app-to-slack-as-an-agent|Add your app to
+  Slack as an agent]]'
 source_release: '[[Releases/Lovable/lovable-2026-08-26-2026-08-26-bad08262|lovable-2026-08-26-2026-08-26-bad08262]]'
 source_type: lovable_changelog
 theme: apps-integrations
@@ -78,6 +78,8 @@ type: change
 # Connect GitHub API by signing in with your GitHub account
 
 **Lovable** · 2026-08-26 · [[Themes/apps-integrations|Apps and Integrations]] · Launch · [Official source](https://docs.lovable.dev/changelog) · from [[Releases/Lovable/lovable-2026-08-26-2026-08-26-bad08262|Lovable updates — 2026-08-26]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -89,7 +91,7 @@ type: change
 <!-- chronolog:begin region="context" -->
 ## Also in this release
 
-- [[Changes/Lovable/2026-08-26-add-your-app-to-slack-as-an-agent|Add your app to Slack as an agent]] · Agent Mode
+- [[Changes/Lovable/2026-08-26-add-your-app-to-slack-as-an-agent|Add your app to Slack as an agent]] · Apps and Integrations
 - [[Changes/Lovable/2026-08-26-record-who-is-behind-each-commit-lovable-pushes|Record who is behind each commit Lovable pushes]] · Enterprise and Administration
 - [[Changes/Lovable/2026-08-26-lovable-works-up-to-10-hours-on-a-single-message|Lovable works up to 10 hours on a single message]] · Pricing Model
 - [[Changes/Lovable/2026-08-26-log-out-everywhere|Log out everywhere]] · Safety and Privacy
@@ -109,7 +111,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

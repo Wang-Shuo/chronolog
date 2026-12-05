@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: c0831eca1e077751e455cb6504a29a4c997160426da74f3ac53f8a4b92a1512a
+machine_hash: 6a45de1109a1194b2bed1c5f924130aae01f28269c2bf17260434b3846e6f8e1
 product: ollama
 product_name: Ollama
 record:
@@ -71,6 +71,8 @@ type: change
 # [Mistral-Large-3](https://ollama.com/library/mistral-large-3): A general-purpose…
 
 **Ollama** · 2025-11-27 · [[Themes/multimodal|Multimodal Input]] · [Official source](https://github.com/ollama/ollama/releases/tag/v0.13.1) · from [[Releases/Ollama/ollama-2025-11-27-v0-13-1-github-264480768-c0d77ba7|v0.13.1]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -95,7 +97,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

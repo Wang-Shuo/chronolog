@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: fda2588b5b2743fd7e2c1b956478a0e8649db7d7f54af8148e11a1e67d6c120d
+machine_hash: a4dd5fe4fa19f516adcaf60b154c5b0b2a891c9684a0f883a15a5d91911619df
 product: notion
 product_name: Notion
 record:
@@ -88,6 +88,8 @@ type: change
 # Reintroducing synced databases
 
 **Notion** · 2026-10-13 · [[Themes/meeting-notes|Meeting Notes]] · Launch · [Official source](https://www.notion.com/releases/2026-10-13) · from [[Releases/Notion/notion-2026-10-13-https-www-notion-com-releases-2026-10-13-a75e0ec7|Notion 3.8: Context for your agents]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -120,7 +122,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2021-06-29 · Notion · [[Changes/Notion/2021-06-29-embed-sketch-designs-excalidraw-drawings-framer-prototypes|Embed Sketch designs, Excalidraw drawings & Framer prototypes]]
+- Earliest classified record in the tracked set (unreviewed): 2021-06-29 · Notion · [[Changes/Notion/2021-06-29-embed-sketch-designs-excalidraw-drawings-framer-prototypes|Embed Sketch designs, Excalidraw drawings & Framer prototypes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

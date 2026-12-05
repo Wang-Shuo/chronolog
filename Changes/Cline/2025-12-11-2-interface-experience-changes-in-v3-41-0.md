@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 11a9610abca8f0cae589affa2b6948d3b0f824f0f9df2ec8ff4d8457f2355cc5
+machine_hash: e3e84cfc7ad3008e4dbf1ee808c103aa074a177bf21376def958609e7139b08f
 product: cline
 product_name: Cline
 record:
@@ -57,6 +57,8 @@ type: change
 # 2 Interface Experience changes in v3.41.0
 
 **Cline** · 2025-12-11 · [[Themes/interface-experience|Interface Experience]] · Digest · [Official source](https://github.com/cline/cline/releases/tag/v3.41.0) · from [[Releases/Cline/cline-2025-12-11-v3-41-0-github-269664920-dcb387db|v3.41.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -92,7 +94,7 @@ Source: https://github.com/cline/cline/releases/tag/v3.41.0
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -7,7 +7,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 45a0243ed19f5c303b6ba3f4c41324ff09ad59378101f72a8a2716d7defa022e
+machine_hash: 979f9fffe131f98eacef17f71c5687ebe09330cde5ca2a7c5d6e45aebdf9a452
 product: gemini-cli
 product_name: Gemini CLI
 record:
@@ -125,7 +125,7 @@ Source: https://github.com/google-gemini/gemini-cli/releases/tag/v0.44.0
 - [[Changes/Gemini CLI/2026-05-27-4-safety-and-privacy-changes-in-v0-44-0|4 Safety and Privacy changes in v0.44.0]] · Safety and Privacy
 - [[Changes/Gemini CLI/2026-05-27-docs-extensions-clarify-env-var-sanitization-policy-for-mcp-and-ext-by-galz10-in|docs(extensions): clarify env var sanitization policy for MCP and ext…]] · Apps and Integrations
 - [[Changes/Gemini CLI/2026-05-27-4-agent-mode-changes-in-v0-44-0|4 Agent Mode changes in v0.44.0]] · Agent Mode
-- [[Changes/Gemini CLI/2026-05-27-refactor-decouple-auto-model-description-and-configuration-from-releasechannel-b|refactor: decouple auto model description and configuration from releaseChannel]] · Model Support
+- [[Changes/Gemini CLI/2026-05-27-refactor-decouple-auto-model-description-and-configuration-from-releasechannel-b|refactor: decouple auto model description and configuration from releaseChannel]] · Developer Workflow
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: d9da42cf2546a1653a078634b34e43f4b9ac19e50cde6c77dc04b1fc133119a9
+machine_hash: f52e5b65f4da26ab215433ce70ac9c05a650a6073e15abecf0002508e360b315
 product: ollama
 product_name: Ollama
 record:
@@ -59,6 +59,8 @@ type: change
 # Pasting multi-line strings will now work on Windows
 
 **Ollama** · 2024-03-26 · [[Themes/mobile-desktop|Mobile and Desktop]] · [Official source](https://github.com/ollama/ollama/releases/tag/v0.1.30) · from [[Releases/Ollama/ollama-2024-03-26-v0-1-30-github-148399532-ce68a454|v0.1.30]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -85,7 +87,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

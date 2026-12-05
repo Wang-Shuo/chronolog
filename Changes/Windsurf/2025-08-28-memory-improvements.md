@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 27f37b876df9f7a1d90f28a3c30730b64502c9939c5d2aba077884aa0bdd8d79
+machine_hash: 79105e2c643a440e1871bf084293236ffbd879d68862601982a69e3beaae112b
 product: windsurf
 product_name: Windsurf
 record:
@@ -56,6 +56,8 @@ type: change
 # Memory improvements
 
 **Windsurf** · 2025-08-28 · [[Themes/memory|Memory and Personalization]] · [Official source](https://docs.devin.ai/desktop/changelog#v1-12-3) · from [[Releases/Windsurf/windsurf-2025-08-28-v1-12-3-4b69ca31|v1.12.3]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -78,7 +80,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-20 · ChatGPT · [[Changes/ChatGPT/2023-07-20-we-re-starting-to-roll-out-custom-instructions-giving-you-more-control-over-chat-37833c|Custom instructions are rolling out in beta]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-20 · ChatGPT · [[Changes/ChatGPT/2023-07-20-we-re-starting-to-roll-out-custom-instructions-giving-you-more-control-over-chat-37833c|Custom instructions are rolling out in beta]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

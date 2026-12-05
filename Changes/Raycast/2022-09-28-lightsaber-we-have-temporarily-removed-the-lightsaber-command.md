@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: b618031abe03e98ec873f1068b21a7d9e5ba20338215b0d9e0632dcd4a6af7fb
+machine_hash: f67415e736bbbc40a16d73f45ca4f7d587ff9d72041af9b91552d6c9bc3af73a
 product: raycast
 product_name: Raycast
 record:
@@ -60,6 +60,8 @@ type: change
 # Lightsaber: We have temporarily removed the Lightsaber command
 
 **Raycast** · 2022-09-28 · [[Themes/developer-workflow|Developer Workflow]] · [Official source](https://www.raycast.com/changelog/macos-v1/1-40-0) · from [[Releases/Raycast/raycast-2022-09-28-macos-v1-1-40-0-22c8b088|Raycast macos-v1 1.40.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -73,7 +75,7 @@ type: change
 
 - [[Changes/Raycast/2022-09-28-you-can-now-disable-the-show-events-in-menu-bar-preference-by-dragging-the-calen|Disable the Show events in menu bar preference by dragging the Calendar Events Menu…]] · Interface Experience
 - [[Changes/Raycast/2022-09-28-improved-calculator|Improved Calculator]] · Reliability and Performance
-- [[Changes/Raycast/2022-09-28-root-search-search-index-is-partially-rebuilt-after-each-triggered-search-result|Root Search : Search index is partially rebuilt after each triggered search result]] · Search and Browsing
+- [[Changes/Raycast/2022-09-28-root-search-search-index-is-partially-rebuilt-after-each-triggered-search-result|Root Search : Search index is partially rebuilt after each triggered search result]] · Interface Experience
 - [[Changes/Raycast/2022-09-28-2-apps-and-integrations-changes-in-raycast-macos-v1-1-40-0|2 Apps and Integrations changes in Raycast macos-v1 1.40.0]] · Apps and Integrations
 - [[Changes/Raycast/2022-09-28-8-other-changes-in-raycast-macos-v1-1-40-0|8 other changes in Raycast macos-v1 1.40.0]] · Other changes
 <!-- chronolog:end -->
@@ -88,7 +90,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
+- Earliest classified record in the tracked set (unreviewed): 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 5d99beacfd5d869737b3610590bf59cc7913020208f93fc718c2d5f474e40681
+machine_hash: 26b7c17f85d12144ff67ebfd0a3a446174831c946091fd2a8374a8e32243a975
 product: opencode
 product_name: OpenCode
 record:
@@ -41,10 +41,10 @@ record:
   title: Core Prevent double-prefixing of Bedrock cross-region inference models
   type: change
 related_changes:
+- '[[Changes/Codex CLI/2026-02-04-added-websocket-side-rate-limit-signaling-via-a-new-codex-rate-limits-event-with|Added
+  websocket-side rate limit signaling via a new codex.rate_limits event…]]'
 - '[[Changes/Codex CLI/2026-02-04-2-model-support-changes-in-rust-v0-95-0|2 Model
   Support changes in rust-v0.95.0]]'
-- '[[Changes/Gemini CLI/2026-02-04-6-model-support-changes-in-v0-27-0|6 Model Support
-  changes in v0.27.0]]'
 - '[[Changes/OpenCode/2026-02-04-6-model-support-changes-in-v1-1-50|6 Model Support
   changes in v1.1.50]]'
 source_release: '[[Releases/OpenCode/opencode-2026-02-04-v1-1-51-372aa0a3|opencode-2026-02-04-v1-1-51-372aa0a3]]'
@@ -58,6 +58,8 @@ type: change
 # Core Prevent double-prefixing of Bedrock cross-region inference models
 
 **OpenCode** · 2026-02-04 · [[Themes/model-support|Model Support]] · [Official source](https://opencode.ai/changelog/v1.1.51) · from [[Releases/OpenCode/opencode-2026-02-04-v1-1-51-372aa0a3|v1.1.51]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -71,7 +73,6 @@ type: change
 
 - [[Changes/OpenCode/2026-02-04-desktop-tighten-up-session-padding-top-for-mobile|Desktop Tighten up session padding-top for mobile]] · Mobile and Desktop
 - [[Changes/OpenCode/2026-02-04-core-prioritize-opencode-config-dir-for-agents-md|Core Prioritize OPENCODE_CONFIG_DIR for AGENTS.md]] · Agent Mode
-- [[Changes/OpenCode/2026-02-04-document-the-built-in-agents|Document the built-in agents]] · Agent Mode
 - [[Changes/OpenCode/2026-02-04-terminal-restore-direct-osc52-support|Terminal Restore direct OSC52 support]] · Developer Workflow
 - [[Changes/OpenCode/2026-02-04-core-revert-change-that-caused-headers-to-be-double-merged-if-provider-was-authe|Core Revert change that caused headers to be double merged if provider…]] · Other changes
 <!-- chronolog:end -->
@@ -86,7 +87,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

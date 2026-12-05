@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 899cc3ee6034f65d67135f134f7c7bc9ac6b662d15d6e296a8468ec9649a0f04
+machine_hash: a98edabf3b3db44612a17336bf08a5323bde2be6dea3143fa56bbe061cf8a1dd
 product: chatgpt
 product_name: ChatGPT
 record:
@@ -63,10 +63,9 @@ record:
   title: ChatGPT returns to WhatsApp in the EEA
   type: change
 related_changes:
-- '[[Changes/ChatGPT/2026-07-08-we-re-rolling-out-a-new-chatgpt-voice-experience-chatgpt-voice-is-now-powered-by|Introducing
-  GPT-Live-1 in ChatGPT Voice]]'
 - '[[Changes/Synthesia/2026-07-09-explore-stock-voices-by-language-preview-with-your-own-script-and-download-audio|Explore
   the new Voices page]]'
+- '[[Changes/Wispr Flow/2026-07-09-canadian-english-desktop|Canadian English (Desktop)]]'
 - '[[Changes/Superwhisper/2026-07-10-improved-sound-effects-with-cleaner-audio-now-sounds-good-even-at-high-volume-on|Improved
   sound effects with cleaner audio, now sounds good even at high volume…]]'
 source_release: '[[Releases/ChatGPT/chatgpt-2026-07-13-chatgpt-returns-to-whatsapp-in-the-eea-ce61ee08|chatgpt-2026-07-13-chatgpt-returns-to-whatsapp-in-the-eea-ce61ee08]]'
@@ -80,6 +79,8 @@ type: change
 # ChatGPT returns to WhatsApp in the EEA
 
 **ChatGPT** · 2026-07-13 · [[Themes/voice|Voice and Audio]] · [Official source](https://help.openai.com/en/articles/6825453-chatgpt-release-notes#chatgpt-returns-to-whatsapp-in-the-eea) · from [[Releases/ChatGPT/chatgpt-2026-07-13-chatgpt-returns-to-whatsapp-in-the-eea-ce61ee08|ChatGPT returns to WhatsApp in the EEA]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -102,7 +103,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

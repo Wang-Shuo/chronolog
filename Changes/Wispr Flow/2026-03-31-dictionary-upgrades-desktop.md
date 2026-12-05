@@ -1,24 +1,24 @@
 ---
 card_id: wispr-flow-2026-03-31-c78128
 date: '2026-03-31'
-description: 'Wispr Flow · 2026-03-31 · Mobile and Desktop: As custom dictionaries
-  grow, it gets harder to find and manage the words that matter most. This month we
-  added…'
+description: 'Wispr Flow · 2026-03-31 · Voice and Audio: As custom dictionaries grow,
+  it gets harder to find and manage the words that matter most. This month we added
+  three…'
 diffusion:
-  first_in_tracked: '[[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command
-    + R to insert a speaker label (ctrl + R on Windows)]]'
+  first_in_tracked: '[[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support
+    for Inline Notes]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 2697
+  lag_days: 2822
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
-  theme: mobile-desktop
+  theme: voice
   tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 95e14785de6fdc9efa2b9836f17d1341cbbe5fd211e9c127b75b56c4b7a7a537
+machine_hash: cd08fba0ed8052d511df00fe3ff2c69efd8705640e18608f397615b36537feff
 product: wispr-flow
 product_name: Wispr Flow
 record:
@@ -53,7 +53,14 @@ record:
   slug: dictionary-upgrades-desktop
   source_release: wispr-flow-2026-03-31-2026-03-31-924f7741
   source_type: wispr_flow_changelog
-  theme: mobile-desktop
+  theme: voice
+  theme_resolution: evidence-bound-semantic-review-v1
+  theme_review:
+    rationale: Dictionary priorities and duplicate handling improve transcription.
+    reviewed_on: '2026-11-10'
+    reviewer: Codex · archived-evidence semantic review
+    source_sha256: 51791410be847d67cb333f3a047ceef668ad00d394fb71e9c39c5cfe8b2c67a2
+    theme: voice
   title: Dictionary Upgrades (Desktop)
   type: change
 related_changes:
@@ -63,7 +70,7 @@ related_changes:
   Flow: Dictate With Your Mouse (Desktop)]]'
 source_release: '[[Releases/Wispr Flow/wispr-flow-2026-03-31-2026-03-31-924f7741|wispr-flow-2026-03-31-2026-03-31-924f7741]]'
 source_type: wispr_flow_changelog
-theme: mobile-desktop
+theme: voice
 title: Dictionary Upgrades (Desktop)
 type: change
 ---
@@ -71,7 +78,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # Dictionary Upgrades (Desktop)
 
-**Wispr Flow** · 2026-03-31 · [[Themes/mobile-desktop|Mobile and Desktop]] · Launch · [Official source](https://wisprflow.ai/whats-new#march-2026) · from [[Releases/Wispr Flow/wispr-flow-2026-03-31-2026-03-31-924f7741|Wispr Flow updates — 2026-03-31]]
+**Wispr Flow** · 2026-03-31 · [[Themes/voice|Voice and Audio]] · Launch · [Official source](https://wisprflow.ai/whats-new#march-2026) · from [[Releases/Wispr Flow/wispr-flow-2026-03-31-2026-03-31-924f7741|Wispr Flow updates — 2026-03-31]]
+
+Theme classification reviewed: 2026-11-10 · Codex · archived-evidence semantic review. This is not a capability launch-date review.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -94,33 +103,33 @@ type: change
 ## Also in this release
 
 - [[Changes/Wispr Flow/2026-03-31-android-stability-reliability-android|Android Stability & Reliability (Android)]] · Reliability and Performance
-- [[Changes/Wispr Flow/2026-03-31-shortcuts-controls-desktop|Shortcuts & Controls (Desktop)]] · Mobile and Desktop
-- [[Changes/Wispr Flow/2026-03-31-quality-of-life-improvements-android|Quality-of-Life Improvements (Android)]] · Mobile and Desktop
+- [[Changes/Wispr Flow/2026-03-31-shortcuts-controls-desktop|Shortcuts & Controls (Desktop)]] · Voice and Audio
+- [[Changes/Wispr Flow/2026-03-31-quality-of-life-improvements-android|Quality-of-Life Improvements (Android)]] · Voice and Audio
 - [[Changes/Wispr Flow/2026-03-31-desktop-stability-reliability-desktop|Desktop Stability & Reliability (Desktop)]] · Reliability and Performance
-- [[Changes/Wispr Flow/2026-03-31-secure-sign-out-android|Secure Sign-Out (Android)]] · Mobile and Desktop
-- [[Changes/Wispr Flow/2026-03-31-20-minute-dictations-desktop|20-Minute Dictations (Desktop)]] · Mobile and Desktop
-- [[Changes/Wispr Flow/2026-03-31-custom-dictionary-android|Custom Dictionary (Android)]] · Mobile and Desktop
+- [[Changes/Wispr Flow/2026-03-31-secure-sign-out-android|Secure Sign-Out (Android)]] · Account and Access
+- [[Changes/Wispr Flow/2026-03-31-20-minute-dictations-desktop|20-Minute Dictations (Desktop)]] · Voice and Audio
+- [[Changes/Wispr Flow/2026-03-31-custom-dictionary-android|Custom Dictionary (Android)]] · Voice and Audio
 - [[Changes/Wispr Flow/2026-03-31-security-privacy-desktop|Security & Privacy (Desktop)]] · Safety and Privacy
 - [[Changes/Wispr Flow/2026-03-31-language-picker-in-the-flow-bar-desktop|Language Picker in the Flow Bar (Desktop)]] · Interface Experience
-- [[Changes/Wispr Flow/2026-03-31-adapting-to-ios-26-4-ios|Adapting to iOS 26.4 (iOS)]] · Mobile and Desktop
-- [[Changes/Wispr Flow/2026-03-31-mouse-flow-dictate-with-your-mouse-desktop|Mouse Flow: Dictate With Your Mouse (Desktop)]] · Mobile and Desktop
+- [[Changes/Wispr Flow/2026-03-31-adapting-to-ios-26-4-ios|Adapting to iOS 26.4 (iOS)]] · Voice and Audio
+- [[Changes/Wispr Flow/2026-03-31-mouse-flow-dictate-with-your-mouse-desktop|Mouse Flow: Dictate With Your Mouse (Desktop)]] · Voice and Audio
 - [[Changes/Wispr Flow/2026-03-31-context-aware-dictation-android|Context-Aware Dictation (Android)]] · Voice and Audio
 - [[Changes/Wispr Flow/2026-03-31-banking-app-privacy-protection-50-apps-globally-android|Banking App Privacy Protection (50+ Apps Globally) (Android)]] · Safety and Privacy
-- [[Changes/Wispr Flow/2026-03-31-more-desktop-updates-desktop|More Desktop Updates (Desktop)]] · Mobile and Desktop
+- [[Changes/Wispr Flow/2026-03-31-more-desktop-updates-desktop|More Desktop Updates (Desktop)]] · Account and Access
 - [[Changes/Wispr Flow/2026-03-31-smarter-notifications-desktop|Smarter Notifications (Desktop)]] · Mobile and Desktop
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Mobile and Desktop
+## Nearby in Voice and Audio
 
-- Earlier: 2026-03-31 · Codex CLI · [[Changes/Codex CLI/2026-03-31-7-mobile-and-desktop-changes-in-rust-v0-118-0|7 Mobile and Desktop changes in rust-v0.118.0]]
-- Later: 2026-04-01 · Claude Code · [[Changes/Claude Code/2026-04-01-powershell-tool-on-windows-external-command-arguments-containing-both-a-double-q|PowerShell tool on Windows]]
+- Earlier: 2026-03-31 · Superwhisper · [[Changes/Superwhisper/2026-03-31-add-vad-state-reset-should-resolve-repeated-no-voice-found-errors|Add VAD state reset, should resolve repeated "no voice found" errors]]
+- Later: 2026-04-01 · ElevenLabs · [[Changes/ElevenLabs/2026-04-01-speech-to-text|Speech to Text]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 75492d729f4e102620926ed47cc23cc4fa5972a3f2b89e04a237cef202468f03
+machine_hash: fd4952e65bb94a4524d2e22b2546445d426e7f9edd2528beb8816483130c890e
 product: dify
 product_name: Dify
 record:
@@ -65,6 +65,8 @@ type: change
 # 3 Safety and Privacy changes in 0.15.5
 
 **Dify** · 2025-03-24 · [[Themes/safety-privacy|Safety and Privacy]] · Digest · [Official source](https://github.com/langgenius/dify/releases/tag/0.15.5) · from [[Releases/Dify/dify-2025-03-24-0-15-5-github-207787297-7a3552b5|v0.15.5]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -95,7 +97,7 @@ Source: https://github.com/langgenius/dify/releases/tag/0.15.5
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

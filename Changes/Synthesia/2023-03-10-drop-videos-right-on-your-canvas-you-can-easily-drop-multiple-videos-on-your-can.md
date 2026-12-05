@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 5fc3e6b41b5e449ed8a2375713ca8e021cc2e5bbd80383ade23dba59d0a08a5d
+machine_hash: 23095c7d67a24b32bd6245411adcf562163789c92fcef628ec2533fbfa6aa7aa
 product: synthesia
 product_name: Synthesia
 record:
@@ -60,6 +60,8 @@ type: change
 # Video-to-canvas
 
 **Synthesia** · 2023-03-10 · [[Themes/file-data|Files and Data]] · [Official source](https://www.synthesia.io/updates/video-to-canvas) · from [[Releases/Synthesia/synthesia-2023-03-10-https-www-synthesia-io-updates-video-to-canvas-3b18b57b|Video-to-canvas]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -82,7 +84,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-in-document-export-there-s-a-field-where-the-user-can-add-the-number-of-seconds|Timecode offset]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-in-document-export-there-s-a-field-where-the-user-can-add-the-number-of-seconds|Timecode offset]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

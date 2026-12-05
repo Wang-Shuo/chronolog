@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 3b3ff50f0a39c5390180b071dab8360d82cf373dd3fac6c901f2e381cd5eb911
+machine_hash: 9ab3fedfc051bea4484f51ac44b120a4bb649748e6850c40da3d6f55bcb315b0
 product: replit
 product_name: Replit
 record:
@@ -64,6 +64,8 @@ type: change
 # Full-screen email verification
 
 **Replit** · 2025-05-16 · [[Themes/interface-experience|Interface Experience]] · Launch · [Official source](https://docs.replit.com/updates/2025/05/16/changelog) · from [[Releases/Replit/replit-2025-05-16-2025-05-16-6ddbb27c|Replit updates — 2025-05-16]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,7 +88,7 @@ type: change
 - [[Changes/Replit/2025-05-16-teams-and-enterprise|Teams and Enterprise]] · Enterprise and Administration
 - [[Changes/Replit/2025-05-16-replit-time-travel|Replit time travel]] · Context Window
 - [[Changes/Replit/2025-05-16-ask-agent-to-add-a-database|Ask Agent to add a database]] · Agent Mode
-- [[Changes/Replit/2025-05-16-scim-for-enterprise-customers|SCIM for Enterprise customers]] · Enterprise and Administration
+- [[Changes/Replit/2025-05-16-scim-for-enterprise-customers|SCIM for Enterprise customers]] · Apps and Integrations
 - [[Changes/Replit/2025-05-16-this-week-s-release-is-all-about-safety-and-security-replit-has-added-a-new-secu|This week's release is all about safety and security]] · Safety and Privacy
 <!-- chronolog:end -->
 
@@ -100,7 +102,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

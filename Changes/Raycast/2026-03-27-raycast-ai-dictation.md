@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 0e4d6eac6ad2d444ca87a9844865df1270c4cae7b378af61972e1b7086ce5504
+machine_hash: 80d3383b66985aca74d2d1d69c8ed463efa94f2201912dc23c4f37b7881b65c5
 product: raycast
 product_name: Raycast
 record:
@@ -56,6 +56,8 @@ type: change
 # Raycast AI: Dictation
 
 **Raycast** · 2026-03-27 · [[Themes/voice|Voice and Audio]] · [Official source](https://www.raycast.com/changelog/macos/0-51) · from [[Releases/Raycast/raycast-2026-03-27-macos-0-51-f8c9b4ea|Raycast macos 0.51]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -88,7 +90,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

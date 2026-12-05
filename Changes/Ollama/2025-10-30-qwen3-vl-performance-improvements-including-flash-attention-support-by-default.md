@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 69e92b8aba525e5b433f0be19dc22daaa0fbe3b610a35e165e4d1f2da0505eb9
+machine_hash: d20ddc791aba2232bb7506536afe184dc727a54e8e6205f675e200b8361ef732
 product: ollama
 product_name: Ollama
 record:
@@ -62,6 +62,8 @@ type: change
 # `qwen3-vl` performance improvements, including flash attention support by default
 
 **Ollama** · 2025-10-30 · [[Themes/reliability-performance|Reliability and Performance]] · [Official source](https://github.com/ollama/ollama/releases/tag/v0.12.8) · from [[Releases/Ollama/ollama-2025-10-30-v0-12-8-github-258643744-89d256c9|v0.12.8]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -88,7 +90,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

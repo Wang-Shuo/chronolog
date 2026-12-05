@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: d092e976e855afab7feef472d7dc9226a40fe6c579e4b32da374db79a42e2612
+machine_hash: 1f2f5aa1a8059d1288ec381ea7b6b9bfa2c57e1ae4d6d8f9363e1de69ed2ff52
 product: windsurf
 product_name: Windsurf
 record:
@@ -78,6 +78,8 @@ type: change
 # Cascade Dedicated Terminal (Beta)
 
 **Windsurf** · 2025-12-24 · [[Themes/developer-workflow|Developer Workflow]] · Launch · [Official source](https://docs.devin.ai/desktop/changelog#v1-13-3) · from [[Releases/Windsurf/windsurf-2025-12-24-v1-13-3-cac9d5c1|v1.13.3]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -112,7 +114,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
+- Earliest classified record in the tracked set (unreviewed): 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

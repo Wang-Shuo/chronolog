@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 5da2a7eb95f57edd20b8f330f876cb90de81b86481842c5cca7b09814e04c288
+machine_hash: 3546172993c8767833ae6a75cea1e17093cce5d8c1efe1bfe1bb3b9f83c2777a
 product: windsurf
 product_name: Windsurf
 record:
@@ -59,6 +59,8 @@ type: change
 # A dropped connection during sign-in no longer signs you out
 
 **Windsurf** · 2026-10-26 · [[Themes/account-access|Account and Access]] · [Official source](https://docs.devin.ai/desktop/changelog#v3-11-228) · from [[Releases/Windsurf/windsurf-2026-10-26-v3-11-228-40b60cc1|v3.11.228]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,7 +89,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

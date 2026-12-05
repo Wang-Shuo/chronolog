@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: a3ce4b72bb865a636bb55837226710fe0f11d9065d0a47573cfabd196d2a8179
+machine_hash: bdf9131c99e11a816cfdf16478a45d0bb31fcbb0cb8f950c4ec04939c48e41d2
 product: cursor
 product_name: Cursor
 record:
@@ -71,6 +71,8 @@ type: change
 # Auto-review Run Mode
 
 **Cursor** · 2026-05-29 · [[Themes/agent-mode|Agent Mode]] · [Official source](https://cursor.com/changelog/auto-review) · from [[Releases/Cursor/cursor-2026-05-29-3-6-https-cursor-com-changelog-auto-review-c5d7c919|Auto-review Run Mode]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -97,7 +99,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 13a4463c473aa8fdf14d1928717f1b87ff44057fbf3232ee4abc2dde901c8330
+machine_hash: 3124d25a2da3c9bfc1d84e4eff0f8fd4e9a081e21a3c5cfb3baafc6cd07400fb
 product: notion
 product_name: Notion
 record:
@@ -64,6 +64,8 @@ type: change
 # Suggested edits
 
 **Notion** · 2024-07-29 · [[Themes/editor-experience|Editor Experience]] · Launch · [Official source](https://www.notion.com/releases/2024-07-29) · from [[Releases/Notion/notion-2024-07-29-https-www-notion-com-releases-2024-07-29-6cd461d8|Notion 2.43: Suggested edits + new Notion AI features]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -92,7 +94,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

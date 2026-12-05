@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: a0884ed61d8ee2900d189a03c797072d7221808f189bc76108a0649c75a415c9
+machine_hash: 4ecbe673c9d291f9c052161493fc14ca301af3f3c03f9100007f37750888e1a4
 product: cline
 product_name: Cline
 record:
@@ -73,6 +73,8 @@ type: change
 # Polished the model picker UI with checkmarks for selected models, tooltips…
 
 **Cline** · 2025-12-17 · [[Themes/model-support|Model Support]] · [Official source](https://github.com/cline/cline/releases/tag/v3.44.2) · from [[Releases/Cline/cline-2025-12-17-v3-44-2-github-271127302-325aa080|v3.44.2]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -97,7 +99,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

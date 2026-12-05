@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 7881bc408c474ad61df9ee71892ec381d062533806f81029aa60902bc955762e
+machine_hash: a64c5c021877415091ff7341a5be82a6c42406866a0d5ffe8ea5f76bc5397513
 product: superwhisper
 product_name: Superwhisper
 record:
@@ -68,6 +68,8 @@ type: change
 # Parakeet Japanese voice model
 
 **Superwhisper** · 2026-07-13 · [[Themes/voice|Voice and Audio]] · [Official source](https://superwhisper.com/changelog?platform=ios) · from [[Releases/Superwhisper/superwhisper-2026-07-13-ios-2-17-2dbd4ee0|Superwhisper iOS 2.17]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -92,7 +94,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: expansion
-machine_hash: f5e4275178635aab5beb16aa4f567e579ac015ff28d8e479e31b1eb9d5f4aabb
+machine_hash: 913baaf5ab0d48bf925b93d97a84320330ef1028598f3b3e86e0a3f1ecda0148
 product: claude-code
 product_name: Claude Code
 record:
@@ -40,6 +40,13 @@ record:
   source_release: claude-code-2026-07-11-v2-1-207-github-352355755-d77b8e91
   source_type: github_releases
   theme: agent-mode
+  theme_review:
+    rationale: 'Capability evidence also supports this primary theme: Remove Auto
+      mode opt-in on Bedrock, Vertex AI and Foundry.'
+    reviewed_on: '2026-11-10'
+    reviewer: Codex · archived-evidence semantic review
+    source_sha256: 5a583de092a57347d1bd8ce37f4df10daa9473bfec51aef5153f2146118062a2
+    theme: agent-mode
   title: Auto mode is now available without `CLAUDE_CODE_ENABLE_AUTO_MODE` opt-in
     on Bedrock…
   type: change
@@ -60,6 +67,8 @@ type: change
 # Auto mode is now available without `CLAUDE_CODE_ENABLE_AUTO_MODE` opt-in on Bedrock…
 
 **Claude Code** · 2026-07-11 · [[Themes/agent-mode|Agent Mode]] · Expansion · [Official source](https://github.com/anthropics/claude-code/releases/tag/v2.1.207) · from [[Releases/Claude Code/claude-code-2026-07-11-v2-1-207-github-352355755-d77b8e91|v2.1.207]]
+
+Theme classification reviewed: 2026-11-10 · Codex · archived-evidence semantic review. This is not a capability launch-date review.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -88,7 +97,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

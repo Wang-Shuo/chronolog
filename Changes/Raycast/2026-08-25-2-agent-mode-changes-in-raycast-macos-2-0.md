@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 6ee1755c48e385276b3ce9900505045f309b73b34037e00d98d2645a8525b958
+machine_hash: 92eddb388dde4820e0beacd936460d802ce9fd18b6325a7b18ad4e8a5a1e88d6
 product: raycast
 product_name: Raycast
 record:
@@ -63,6 +63,8 @@ type: change
 # 2 Agent Mode changes in Raycast macos 2.0
 
 **Raycast** · 2026-08-25 · [[Themes/agent-mode|Agent Mode]] · Digest · [Official source](https://www.raycast.com/changelog/macos/2-0) · from [[Releases/Raycast/raycast-2026-08-25-macos-2-0-84b90475|Raycast macos 2.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -82,7 +84,7 @@ Source: https://www.raycast.com/changelog/macos/2-0
 - [[Changes/Raycast/2026-08-25-ai-ask-user-question-tool-can-be-collapsed-to-make-browsing-conversation-easier-72fc8d|AI : Ask User Question tool can be collapsed to make browsing conversation easier…]] · Search and Browsing
 - [[Changes/Raycast/2026-08-25-dictation-added-a-word-count-to-the-details-of-each-entry-in-dictation-history|Dictation : Added a word count to the details of each entry in dictation history]] · Voice and Audio
 - [[Changes/Raycast/2026-08-25-2-model-support-changes-in-raycast-macos-2-0|2 Model Support changes in Raycast macos 2.0]] · Model Support
-- [[Changes/Raycast/2026-08-25-raycast-2-0-is-out-of-beta-9d780d|Raycast 2.0 is out of Beta!]] · Voice and Audio
+- [[Changes/Raycast/2026-08-25-raycast-2-0-is-out-of-beta-9d780d|Raycast 2.0 is out of Beta!]] · Pricing Model
 - [[Changes/Raycast/2026-08-25-2-reliability-and-performance-changes-in-raycast-macos-2-0|2 Reliability and Performance changes in Raycast macos 2.0]] · Reliability and Performance
 - [[Changes/Raycast/2026-08-25-ai-improved-ocr-for-pdfs-when-retrieving-relevant-context-for-ai-conversations-c727b1|AI : Improved OCR for PDFs when retrieving relevant context for AI conversations]] · Context Window
 - [[Changes/Raycast/2026-08-25-mcp-added-loopback-oauth-redirects-so-mcp-providers-that-reject-custom-url-schem-c73eec|MCP : Added loopback OAuth redirects so MCP providers that reject custom URL…]] · Account and Access
@@ -100,7 +102,7 @@ Source: https://www.raycast.com/changelog/macos/2-0
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

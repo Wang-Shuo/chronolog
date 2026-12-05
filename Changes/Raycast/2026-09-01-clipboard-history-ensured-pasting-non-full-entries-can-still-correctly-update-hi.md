@@ -7,7 +7,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 32235e6843740507b1f8b54703c169f35421e8a4dcf7246de25026140f5a495f
+machine_hash: b09e529b80df4f70c294c6aacf17d11c75a476174046c7d98ab0568cfedcd2d3
 product: raycast
 product_name: Raycast
 record:
@@ -57,7 +57,7 @@ type: change
 <!-- chronolog:begin region="context" -->
 ## Also in this release
 
-- [[Changes/Raycast/2026-09-01-root-search-tab-now-performs-primary-action-if-ai-or-tab-to-quick-ai-is-disabled-2c4967|Root Search : Tab now performs primary action if AI or Tab to Quick AI is disabled]] · Editor Experience
+- [[Changes/Raycast/2026-09-01-root-search-tab-now-performs-primary-action-if-ai-or-tab-to-quick-ai-is-disabled-2c4967|Root Search : Tab now performs primary action if AI or Tab to Quick AI is disabled]] · Interface Experience
 - [[Changes/Raycast/2026-09-01-3-interface-experience-changes-in-raycast-macos-2-1|3 Interface Experience changes in Raycast macos 2.1]] · Interface Experience
 - [[Changes/Raycast/2026-09-01-your-favorite-emojis-are-now-just-a-away-type-followed-by-an-emoji-name-to-open-ef74c6|Your favorite emojis are now just a : away]] · Interface Experience
 <!-- chronolog:end -->

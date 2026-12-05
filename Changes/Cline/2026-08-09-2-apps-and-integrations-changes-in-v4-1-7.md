@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: b0da137160fb7bcc6671a5e6cd7740646f52764227f513b68d58e72b26c65e03
+machine_hash: 96de195d81a283cd6a69ce5cc914e73b61e4826f61e021f686711dc7784f3381
 product: cline
 product_name: Cline
 record:
@@ -45,10 +45,9 @@ record:
   title: 2 Apps and Integrations changes in v4.1.7
   type: change
 related_changes:
+- '[[Changes/Devin/2026-08-07-mcp-connection-improvements|MCP Connection Improvements]]'
 - '[[Changes/Google Antigravity/2026-08-07-2-apps-and-integrations-changes-in-hub-v2-6-0-faster-long-conversations|2
   Apps and Integrations changes in HUB v2.6.0 — Faster long conversations…]]'
-- '[[Changes/Google Antigravity/2026-08-07-faster-long-conversations-more-reliable-hooks-and-subagents|Faster
-  long conversations, more reliable hooks and subagents]]'
 - '[[Changes/Claude Code/2026-08-08-3-apps-and-integrations-changes-in-v2-1-225|3
   Apps and Integrations changes in v2.1.225]]'
 source_release: '[[Releases/Cline/cline-2026-08-09-v4-1-7-github-367373350-886ff444|cline-2026-08-09-v4-1-7-github-367373350-886ff444]]'
@@ -62,6 +61,8 @@ type: change
 # 2 Apps and Integrations changes in v4.1.7
 
 **Cline** · 2026-08-09 · [[Themes/apps-integrations|Apps and Integrations]] · Digest · [Official source](https://github.com/cline/cline/releases/tag/v4.1.7) · from [[Releases/Cline/cline-2026-08-09-v4-1-7-github-367373350-886ff444|v4.1.7]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -91,13 +92,13 @@ Source: https://github.com/cline/cline/releases/tag/v4.1.7
 ## Nearby in Apps and Integrations
 
 - Earlier: 2026-08-08 · Claude Code · [[Changes/Claude Code/2026-08-08-3-apps-and-integrations-changes-in-v2-1-225|3 Apps and Integrations changes in v2.1.225]]
-- Later: 2026-08-10 · ElevenLabs · [[Changes/ElevenLabs/2026-08-10-sdk-releases|SDK Releases]]
+- Later: 2026-08-10 · GitHub Copilot CLI · [[Changes/GitHub Copilot CLI/2026-08-10-3-apps-and-integrations-changes-in-v1-0-79|3 Apps and Integrations changes in v1.0.79]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

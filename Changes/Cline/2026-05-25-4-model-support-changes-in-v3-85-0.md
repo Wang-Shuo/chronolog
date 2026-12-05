@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 6525812c4d1a6a5e8cd92d35d0398db41383d7f783bf82012c74bcf10df7385b
+machine_hash: 0ec29326cef1408c67565111fb50a21ff49fc27c74cd6ed318cbf3d8e4c827f6
 product: cline
 product_name: Cline
 record:
@@ -63,6 +63,8 @@ type: change
 # 4 Model Support changes in v3.85.0
 
 **Cline** · 2026-05-25 · [[Themes/model-support|Model Support]] · Digest · [Official source](https://github.com/cline/cline/releases/tag/v3.85.0) · from [[Releases/Cline/cline-2026-05-25-v3-85-0-github-329008379-9b345c1b|v3.85.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -96,7 +98,7 @@ Source: https://github.com/cline/cline/releases/tag/v3.85.0
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

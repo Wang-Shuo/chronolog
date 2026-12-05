@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: change
-machine_hash: 41a01943f8175ff96cf76afb7fece512727979b380d28931536614adab6c88f2
+machine_hash: 2983566fccd58a2dc9159e3fc15f6610e307e122f927a6a5f79f890e0856b425
 product: kimi-code
 product_name: Kimi Code
 record:
@@ -66,6 +66,8 @@ type: change
 # In auto permission mode, plan exits are now marked as auto-approved instead…
 
 **Kimi Code** · 2026-07-14 · [[Themes/safety-privacy|Safety and Privacy]] · [Official source](https://github.com/MoonshotAI/kimi-code/blob/main/docs/en/release-notes/changelog.md) · from [[Releases/Kimi Code/kimi-code-2026-07-14-0-24-0-eaa79501|Kimi Code 0.24.0 (2026-07-14)]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -77,10 +79,10 @@ type: change
 <!-- chronolog:begin region="context" -->
 ## Also in this release
 
-- [[Changes/Kimi Code/2026-07-14-4-agent-mode-changes-in-kimi-code-0-24-0|4 Agent Mode changes in Kimi Code 0.24.0]] · Agent Mode
 - [[Changes/Kimi Code/2026-07-14-web-add-session-export-run-export-or-pick-export-session-from-a-session-s-more-m|web: Add session export: run /export or pick Export session from a session's more…]] · Interface Experience
 - [[Changes/Kimi Code/2026-07-14-show-the-provider-s-actual-rejection-message-instead-of-a-misleading-re-login-pr|Show the provider's actual rejection message instead of a misleading re-login prompt…]] · Account and Access
 - [[Changes/Kimi Code/2026-07-14-move-foreground-bash-commands-that-hit-their-timeout-to-the-background-instead-o|Move foreground Bash commands that hit their timeout to the background instead…]] · Editor Experience
+- [[Changes/Kimi Code/2026-07-14-4-agent-mode-changes-in-kimi-code-0-24-0|4 other changes in Kimi Code 0.24.0]] · Other changes
 - [[Changes/Kimi Code/2026-07-14-6-other-changes-in-kimi-code-0-24-0|6 other changes in Kimi Code 0.24.0]] · Other changes
 <!-- chronolog:end -->
 
@@ -94,7 +96,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

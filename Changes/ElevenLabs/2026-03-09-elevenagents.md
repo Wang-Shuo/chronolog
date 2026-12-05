@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: launch
-machine_hash: 36581ee73d0f0b237db632e86a81b12648b9e8b4e22b0fc12606ceae260734cb
+machine_hash: 3ffd1085bad965909621e7f6266c9a6c1e969362c51c7203b36ff9f188fcea4c
 product: elevenlabs
 product_name: ElevenLabs
 record:
@@ -104,6 +104,8 @@ type: change
 # ElevenAgents
 
 **ElevenLabs** · 2026-03-09 · [[Themes/model-support|Model Support]] · Launch · [Official source](https://elevenlabs.io/docs/changelog/2026/3/9) · from [[Releases/ElevenLabs/elevenlabs-2026-03-09-2026-03-09-ae721d55|ElevenLabs updates — 2026-03-09]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -131,7 +133,6 @@ type: change
 - [[Changes/ElevenLabs/2026-03-09-voices|Voices]] · Voice and Audio
 - [[Changes/ElevenLabs/2026-03-09-speech-to-text|Speech to Text]] · Voice and Audio
 - [[Changes/ElevenLabs/2026-03-09-elevenagents-63860d|ElevenAgents]] · Agent Mode
-- [[Changes/ElevenLabs/2026-03-09-sdk-releases|SDK Releases]] · Apps and Integrations
 - [[Changes/ElevenLabs/2026-03-09-saml-sso-for-ios-and-android-enterprise-customers-using-saml-based-identity-prov|SAML SSO for iOS and Android]] · Account and Access
 - [[Changes/ElevenLabs/2026-03-09-elevencreative-studio|ElevenCreative Studio]] · Agent Mode
 - [[Changes/ElevenLabs/2026-03-09-packages|Packages]] · Safety and Privacy
@@ -146,13 +147,13 @@ type: change
 ## Nearby in Model Support
 
 - Earlier: 2026-03-08 · Open WebUI · [[Changes/Open WebUI/2026-03-08-9-model-support-changes-in-v0-8-9|9 Model Support changes in v0.8.9]]
-- Later: 2026-03-09 · Google Antigravity · [[Changes/Google Antigravity/2026-03-09-added-support-for-reading-rules-from-agents-md-in-addition-to-gemini-md|Added support for reading rules from AGENTS.md in addition to GEMINI.md]]
+- Later: 2026-03-09 · Open WebUI · [[Changes/Open WebUI/2026-03-09-3-model-support-changes-in-v0-8-10|3 Model Support changes in v0.8.10]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

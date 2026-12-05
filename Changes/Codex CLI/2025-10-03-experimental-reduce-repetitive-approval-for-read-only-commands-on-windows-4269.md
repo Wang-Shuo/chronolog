@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: d9763947986f7f508368853654425e7c9c45ef4386670ecf952f342b0d636b9f
+machine_hash: 941dabec126a7c0c126473e75f7e19ff92fa2bd89d6e2943712188488ecdcbf5
 product: codex-cli
 product_name: Codex CLI
 record:
@@ -45,10 +45,10 @@ record:
     (#4269)
   type: change
 related_changes:
-- '[[Changes/Superwhisper/2025-09-23-macos-26-design-ultra-translation-updates|macOS
-  26 Design & Ultra Translation Updates]]'
-- '[[Changes/Claude/2025-09-29-creating-and-editing-files-with-claude-for-pro-plans-and-mobile|Creating
-  and editing files with Claude for Pro plans and mobile]]'
+- '[[Changes/ChatGPT/2025-09-17-the-thinking-time-toggle-is-live-today-on-chatgpt-com-settings-you-choose-on-the|The
+  thinking-time toggle is live today on chatgpt.com]]'
+- '[[Changes/Raycast/2025-09-18-app-icons-updated-custom-app-icons-with-a-nested-concentric-border-to-align-with|App
+  Icons : Updated custom app icons with a nested concentric border to align…]]'
 - '[[Changes/Cline/2025-10-01-2-mobile-and-desktop-changes-in-v3-32-6|2 Mobile and
   Desktop changes in v3.32.6]]'
 source_release: '[[Releases/Codex CLI/codex-cli-2025-10-03-rust-v0-44-0-github-252055554-66c49f37|codex-cli-2025-10-03-rust-v0-44-0-github-252055554-66c49f37]]'
@@ -63,6 +63,8 @@ type: change
 # (experimental) Reduce repetitive approval for read-only commands on Windows (#4269)
 
 **Codex CLI** · 2025-10-03 · [[Themes/mobile-desktop|Mobile and Desktop]] · [Official source](https://github.com/openai/codex/releases/tag/rust-v0.44.0) · from [[Releases/Codex CLI/codex-cli-2025-10-03-rust-v0-44-0-github-252055554-66c49f37|0.44.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -97,7 +99,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 66ab88657f01706d3ea9f2012cf5ef782e666f9d94cdd5dfa254981e7ad49a08
+machine_hash: 21c6c6abfb50ba2be2d1e7af23de0753217aed37efcd4333857c7485b877c32a
 product: descript
 product_name: Descript
 record:
@@ -48,8 +48,6 @@ record:
 related_changes:
 - '[[Changes/Synthesia/2021-07-09-you-can-now-import-powerpoint-presentations-and-turn-them-into-engaging-videos|Import
   PowerPoint presentations]]'
-- '[[Changes/Notion/2022-05-10-bring-files-from-pitch-amplitude-grid-hex-into-notion|Bring
-  files from Pitch, Amplitude, GRID & Hex into Notion]]'
 source_release: '[[Releases/Descript/descript-2022-11-15-6390ca244a4a0d64fa5651e3-75c38e8c|descript-2022-11-15-6390ca244a4a0d64fa5651e3-75c38e8c]]'
 source_type: canny_changelog
 theme: presentation-creation
@@ -61,6 +59,8 @@ type: change
 # [New properties…
 
 **Descript** · 2022-11-15 · [[Themes/presentation-creation|Presentation Creation]] · [Official source](https://feedback.descript.com/changelog/version-52-release) · from [[Releases/Descript/descript-2022-11-15-6390ca244a4a0d64fa5651e3-75c38e8c|Version 52 Release]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -72,7 +72,7 @@ type: change
 <!-- chronolog:begin region="context" -->
 ## Also in this release
 
-- [[Changes/Descript/2022-11-15-premium-stock-media-https-help-descript-com-hc-en-us-articles-10165831753997-sto|Premium stock…]] · Music Generation
+- [[Changes/Descript/2022-11-15-premium-stock-media-https-help-descript-com-hc-en-us-articles-10165831753997-sto|Premium stock…]] · Files and Data
 - [[Changes/Descript/2022-11-15-the-all-new-version-of-descript|The all-new version of Descript]] · Video Generation
 - [[Changes/Descript/2022-11-15-green-screen-https-help-descript-com-hc-en-us-articles-10327693275405-green-scre|Green…]] · Multimodal Input
 - [[Changes/Descript/2022-11-15-multitrack-screen-recording-https-help-descript-com-hc-en-us-articles-1016588157|Multitrack screen…]] · Editor Experience
@@ -82,14 +82,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Presentation Creation
 
-- Earlier: 2022-05-10 · Notion · [[Changes/Notion/2022-05-10-bring-files-from-pitch-amplitude-grid-hex-into-notion|Bring files from Pitch, Amplitude, GRID & Hex into Notion]]
+- Earlier: 2021-07-09 · Synthesia · [[Changes/Synthesia/2021-07-09-you-can-now-import-powerpoint-presentations-and-turn-them-into-engaging-videos|Import PowerPoint presentations]]
 - Later: 2023-08-10 · Descript · [[Changes/Descript/2023-08-10-scene-stepping|Scene stepping]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2021-07-09 · Synthesia · [[Changes/Synthesia/2021-07-09-you-can-now-import-powerpoint-presentations-and-turn-them-into-engaging-videos|Import PowerPoint presentations]]
+- Earliest classified record in the tracked set (unreviewed): 2021-07-09 · Synthesia · [[Changes/Synthesia/2021-07-09-you-can-now-import-powerpoint-presentations-and-turn-them-into-engaging-videos|Import PowerPoint presentations]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

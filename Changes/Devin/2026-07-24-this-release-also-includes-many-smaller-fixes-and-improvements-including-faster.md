@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 4b0a9be81491dcd0dece55e8c7fde3c927ea30ce6544a5e168a16a318ed67603
+machine_hash: 3dbb4bfe3f4a4629bfa0701004b50e9490710925d589ef1b577d66a1d794c981
 product: devin
 product_name: Devin
 record:
@@ -63,7 +63,8 @@ record:
     faster…
   type: change
 related_changes:
-- '[[Changes/Devin/2026-07-22-code-scan-profile-filters|Code Scan Profile Filters]]'
+- '[[Changes/Lovable/2026-07-22-bulk-edit-your-shopify-catalog-in-one-approval|Bulk-edit
+  your Shopify catalog in one approval]]'
 - '[[Changes/GitHub Copilot CLI/2026-07-23-show-tab-in-settings-footer-to-switch-scope-tabs|Show
   Tab in /settings footer to switch scope tabs]]'
 - '[[Changes/Recraft/2026-07-23-you-can-now-edit-vectors-directly-in-recraft-studio-without-exporting-them-to-an|Edit
@@ -79,6 +80,8 @@ type: change
 # This release also includes many smaller fixes and improvements, including faster…
 
 **Devin** · 2026-07-24 · [[Themes/editor-experience|Editor Experience]] · [Official source](https://docs.devin.ai/release-notes/2026) · from [[Releases/Devin/devin-2026-07-24-2026-07-24-b0f18b89|Devin updates — 2026-07-24]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -103,13 +106,13 @@ type: change
 ## Nearby in Editor Experience
 
 - Earlier: 2026-07-23 · Recraft · [[Changes/Recraft/2026-07-23-you-can-now-edit-vectors-directly-in-recraft-studio-without-exporting-them-to-an|Edit vectors directly in Recraft Studio, without exporting them to another tool]]
-- Later: 2026-07-27 · Open WebUI · [[Changes/Open WebUI/2026-07-27-7-editor-experience-changes-in-v0-11-0|7 Editor Experience changes in v0.11.0]]
+- Later: 2026-07-24 · Lovable · [[Changes/Lovable/2026-07-24-open-projects-in-background-tabs-on-desktop|Open projects in background tabs on desktop]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 6c1e2f95f99f61fc0f839a14127716c49ee7de556377b3a77675b818b5c86eb6
+machine_hash: f80dd6e790e31e16ef3e927c8af569f47b4ab1728b48cb4faa5ed3a31a3cd8bd
 product: descript
 product_name: Descript
 record:
@@ -61,6 +61,8 @@ type: change
 # Clip Properties Menu Accessible
 
 **Descript** · 2020-10-02 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://feedback.descript.com/changelog/clip-properties-menu-accessible) · from [[Releases/Descript/descript-2020-10-02-5f777547c109b23b69065498-3dc8a498|Clip Properties Menu Accessible]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -77,13 +79,13 @@ type: change
 ## Nearby in Interface Experience
 
 - Earlier: 2020-09-30 · Raycast · [[Changes/Raycast/2020-09-30-improved-date-picker-to-match-more-autocompletions-and-show-time-in-hint|Improved date picker to match more autocompletions and show time in hint]]
-- Later: 2020-10-21 · Raycast · [[Changes/Raycast/2020-10-21-root-search-added-initial-command-suggestions-based-on-the-onboarding-selections|Root Search : Added initial command suggestions based on the onboarding selections]]
+- Later: 2020-10-16 · Raycast · [[Changes/Raycast/2020-10-16-command-w-now-also-pops-to-the-root-search-in-addition-to-closing-the-raycast-wi|Command W now also pops to the root search in addition to closing the Raycast window]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

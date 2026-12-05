@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: f56a02f9fc2cf2d87a61f4064cabad1bbcf31b247630adb2d3cd3eb0c84e7067
+machine_hash: 4f984d572d335a22d3b9f2925e8794737a278111ddf4fe96adb7a9d5f91b3371
 product: ollama
 product_name: Ollama
 record:
@@ -70,6 +70,8 @@ type: change
 # Logs will now include better memory estimate debug information when running models…
 
 **Ollama** · 2025-05-27 · [[Themes/reliability-performance|Reliability and Performance]] · [Official source](https://github.com/ollama/ollama/releases/tag/v0.8.0) · from [[Releases/Ollama/ollama-2025-05-27-v0-8-0-github-221356340-52b0edc6|v0.8.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -94,7 +96,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

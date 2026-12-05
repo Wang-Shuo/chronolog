@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 741fe90917bc0b81b43ed215de190eb6fc6812d914f226499cfdf084e7eeb3e5
+machine_hash: f0329cc6bb1764646b3cd3745791bc7011eb1a10dcca70e6a1e9fb9523c5d919
 product: runway
 product_name: Runway
 record:
@@ -61,6 +61,8 @@ type: change
 # Vertical videos in Gen-3 Alpha Turbo
 
 **Runway** · 2024-09-20 · [[Themes/video-generation|Video Generation]] · Launch · [Official source](https://runway.com/changelog) · from [[Releases/Runway/runway-2024-09-20-2024-09-20-vertical-videos-in-gen-3-alpha-turbo-300e6a97|Vertical videos in Gen-3 Alpha Turbo]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -77,13 +79,13 @@ type: change
 ## Nearby in Video Generation
 
 - Earlier: 2024-09-13 · Runway · [[Changes/Runway/2024-09-13-video-to-video-represents-a-new-control-mechanism-for-precise-movement-expressiv|Video to Video in Gen-3 Alpha]]
-- Later: 2024-10-24 · Runway · [[Changes/Runway/2024-10-24-export-your-video-generations-as-gifs-from-the-gen-2-gen-3-alpha-and-gen-3-alpha|Generative Video GIF exports]]
+- Later: 2024-09-26 · Synthesia · [[Changes/Synthesia/2024-09-26-record-your-screen-in-one-take-then-turn-it-into-a-polished-synthesia-video-with|Try our new AI Screen Recorder]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-10-21 · Descript · [[Changes/Descript/2020-10-21-descript-now-supports-additional-video-editing-features-to-help-you-create-profe|Descript now supports additional video editing features to help you create…]]
+- Earliest classified record in the tracked set (unreviewed): 2020-10-21 · Descript · [[Changes/Descript/2020-10-21-descript-now-supports-additional-video-editing-features-to-help-you-create-profe|Descript now supports additional video editing features to help you create…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: a7769a0297519c55b0a0bca9a72ae5480a1248e8bb95fb45393632f59b68f113
+machine_hash: 93e89f7751c749de3df81230f77726807f1c6d0cddf10909e7c035e940f52a1f
 product: kimi-code
 product_name: Kimi Code
 record:
@@ -57,6 +57,8 @@ type: change
 # Make the web chat input grow with its content and add an expandable editor…
 
 **Kimi Code** · 2026-06-26 · [[Themes/editor-experience|Editor Experience]] · [Official source](https://github.com/MoonshotAI/kimi-code/blob/main/docs/en/release-notes/changelog.md) · from [[Releases/Kimi Code/kimi-code-2026-06-26-0-20-1-b7b3200e|Kimi Code 0.20.1 (2026-06-26)]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -85,7 +87,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

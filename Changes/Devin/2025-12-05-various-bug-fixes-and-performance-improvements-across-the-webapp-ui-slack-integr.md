@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: c1000b251d48864d749b0cb387cedf0d7421ec0a2d46afda95f937c8056b14e3
+machine_hash: d14f8023c53fef70df66f99d5a54f35b8a185dc56fc37efff6e1ebdec52c9305
 product: devin
 product_name: Devin
 record:
@@ -70,6 +70,8 @@ type: change
 # Various bug fixes and performance improvements across the webapp UI, Slack…
 
 **Devin** · 2025-12-05 · [[Themes/apps-integrations|Apps and Integrations]] · [Official source](https://docs.devin.ai/release-notes/2025) · from [[Releases/Devin/devin-2025-12-05-2025-12-05-a5f5ba3b|Devin updates — 2025-12-05]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -91,13 +93,13 @@ type: change
 ## Nearby in Apps and Integrations
 
 - Earlier: 2025-12-04 · Runway · [[Changes/Runway/2025-12-04-turn-your-workflows-into-apps-you-can-share-with-your-workspace|Publish Workflows as Apps]]
-- Later: 2025-12-08 · ElevenLabs · [[Changes/ElevenLabs/2025-12-08-sdk-releases|SDK Releases]]
+- Later: 2025-12-08 · ElevenLabs · [[Changes/ElevenLabs/2025-12-08-javascript-sdk|JavaScript SDK]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

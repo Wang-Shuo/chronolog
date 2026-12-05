@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 94aec06ccd5aa55dececccb949f5763b2d5f9f1e36e34efc2088a3921304d98c
+machine_hash: 9e05071027a74d6bc8e149c6834471396726449e0a12e64f864690024bcf7c4d
 product: notion
 product_name: Notion
 record:
@@ -65,6 +65,8 @@ type: change
 # Workflows in one click
 
 **Notion** · 2025-02-18 · [[Themes/meeting-notes|Meeting Notes]] · Launch · [Official source](https://www.notion.com/releases/2025-02-18) · from [[Releases/Notion/notion-2025-02-18-https-www-notion-com-releases-2025-02-18-f4276bfc|Notion 2.48: Set up Notion in one click, Calendar updates, and more]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -92,7 +94,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2021-06-29 · Notion · [[Changes/Notion/2021-06-29-embed-sketch-designs-excalidraw-drawings-framer-prototypes|Embed Sketch designs, Excalidraw drawings & Framer prototypes]]
+- Earliest classified record in the tracked set (unreviewed): 2021-06-29 · Notion · [[Changes/Notion/2021-06-29-embed-sketch-designs-excalidraw-drawings-framer-prototypes|Embed Sketch designs, Excalidraw drawings & Framer prototypes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

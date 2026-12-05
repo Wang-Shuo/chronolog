@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: f40ee4b37fb594baccbf3cad264bf4141b60fe57c67e8e7870e2f8a945257e52
+machine_hash: b739086577aa228b147866aa5c3ed294ef86121562619868c2dca92da665f6ee
 product: raycast
 product_name: Raycast
 record:
@@ -75,6 +75,8 @@ type: change
 # Raycast Wrapped 2024
 
 **Raycast** · 2024-12-16 · [[Themes/apps-integrations|Apps and Integrations]] · Launch · [Official source](https://www.raycast.com/changelog/macos-v1/1-88-0) · from [[Releases/Raycast/raycast-2024-12-16-macos-v1-1-88-0-61a540cc|Raycast macos-v1 1.88.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -105,7 +107,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

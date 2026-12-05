@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: f77838870bbfad29c0f1fb45c77c5430c9cbe482d196010b7fef90ac3ca76423
+machine_hash: 2619b7d6f416348fa2561d7c9789b525acb1f52297d724f45d9d66a322c53f25
 product: superwhisper
 product_name: Superwhisper
 record:
@@ -39,12 +39,12 @@ record:
   title: Security fixes
   type: change
 related_changes:
-- '[[Changes/Cline/2026-10-26-starting-or-resuming-a-cloud-sandbox-shows-a-progress-card-with-the-repo-branch|Starting
-  or resuming a cloud sandbox shows a progress card with the repo, branch…]]'
+- '[[Changes/Open WebUI/2026-10-25-10-safety-and-privacy-changes-in-v0-12-4|10 Safety
+  and Privacy changes in v0.12.4]]'
+- '[[Changes/Claude Code/2026-10-26-changed-startup-warnings-about-permission-rules-in-settings-files-to-show-once-p|Changed
+  startup warnings about permission rules in settings files to show once per…]]'
 - '[[Changes/ElevenLabs/2026-10-26-voice-cloning-permissions-members-without-the-create-instant-voice-clone-or-crea|Voice
   cloning permissions]]'
-- '[[Changes/Kimi Code/2026-10-26-merge-the-two-repeated-permission-mode-notice-lines-in-the-swarm-and-goal-start|Merge
-  the two repeated permission-mode notice lines in the swarm and goal start…]]'
 source_release: '[[Releases/Superwhisper/superwhisper-2026-10-26-windows-1-6-9-3da9cbfd|superwhisper-2026-10-26-windows-1-6-9-3da9cbfd]]'
 source_type: superwhisper_changelog
 theme: safety-privacy
@@ -56,6 +56,8 @@ type: change
 # Security fixes
 
 **Superwhisper** · 2026-10-26 · [[Themes/safety-privacy|Safety and Privacy]] · [Official source](https://superwhisper.com/changelog?platform=windows) · from [[Releases/Superwhisper/superwhisper-2026-10-26-windows-1-6-9-3da9cbfd|Superwhisper Windows 1.6.9]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -73,14 +75,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Safety and Privacy
 
-- Earlier: 2026-10-26 · Kimi Code · [[Changes/Kimi Code/2026-10-26-merge-the-two-repeated-permission-mode-notice-lines-in-the-swarm-and-goal-start|Merge the two repeated permission-mode notice lines in the swarm and goal start…]]
+- Earlier: 2026-10-26 · ElevenLabs · [[Changes/ElevenLabs/2026-10-26-voice-cloning-permissions-members-without-the-create-instant-voice-clone-or-crea|Voice cloning permissions]]
 - Later: 2026-10-27 · Claude Code · [[Changes/Claude Code/2026-10-27-changed-claude-code-to-stop-sending-the-claude-code-safety-event-opentelemetry-e|Changed Claude Code to stop sending the claude_code.safety_event OpenTelemetry event]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

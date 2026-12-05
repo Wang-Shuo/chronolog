@@ -1,30 +1,20 @@
 ---
 card_id: dify-2025-11-13-0c83ad
 date: '2025-11-13'
-description: 'Dify · 2025-11-13 · Model Support: 5 changes in v1.10.0 - Event-Driven
+description: 'Dify · 2025-11-13 · Other changes: 5 changes in v1.10.0 - Event-Driven
   Workflows — feat: add draft trigger detection to app model and UI by @zhsama in…'
-diffusion:
-  first_in_tracked: '[[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We
-    made more improvements to the ChatGPT model!]]'
-  inference: No adoption, equivalence, or causation claim.
-  lag_days: 1039
-  relation: same-theme-chronology
-  role: later-observed
-  scope: tracked-products-only
-  theme: model-support
-  tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 4ee63f556899cd9d0c1b97a814b1d5a6f96711b9b3e352f909284325eb3cb0db
+machine_hash: 30aa64e965b637bb030e0b3e86d088d9cb6a4c09467facd514ca346f918146fd
 product: dify
 product_name: Dify
 record:
   card_id: dify-2025-11-13-0c83ad
   comparison: ''
   date: '2025-11-13'
-  description: 'Dify — v1.10.0 - Event-Driven Workflows: 5 Model Support changes'
+  description: 'Dify — v1.10.0 - Event-Driven Workflows: 5 other changes'
   evidence:
   - quote: 'feat: add draft trigger detection to app model and UI by @zhsama in https://github.com/langgenius/dify/pull/28163'
     source_release: https://github.com/langgenius/dify/releases/tag/1.10.0
@@ -47,27 +37,22 @@ record:
   slug: 5-model-support-changes-in-1-10-0
   source_release: dify-2025-11-13-1-10-0-github-262130588-ef271481
   source_type: github_releases
-  theme: model-support
-  title: 5 Model Support changes in 1.10.0
+  theme: uncategorized
+  theme_resolution: semantic-boundary-review-v1
+  theme_review_reason: semantic boundary requires source-context review
+  title: 5 other changes in 1.10.0
   type: change
-related_changes:
-- '[[Changes/Ollama/2025-11-12-ollama-will-now-prefer-dedicated-gpus-over-igpus-when-scheduling-models|Ollama
-  will now prefer dedicated GPUs over iGPUs when scheduling models]]'
-- '[[Changes/Cline/2025-11-13-8-model-support-changes-in-v3-37-0|8 Model Support changes
-  in v3.37.0]]'
-- '[[Changes/Codex CLI/2025-11-13-11-model-support-changes-in-rust-v0-58-0|11 Model
-  Support changes in rust-v0.58.0]]'
 source_release: '[[Releases/Dify/dify-2025-11-13-1-10-0-github-262130588-ef271481|dify-2025-11-13-1-10-0-github-262130588-ef271481]]'
 source_type: github_releases
-theme: model-support
-title: 5 Model Support changes in 1.10.0
+theme: uncategorized
+title: 5 other changes in 1.10.0
 type: change
 ---
 
 <!-- chronolog:begin region="header" -->
-# 5 Model Support changes in 1.10.0
+# 5 other changes in 1.10.0
 
-**Dify** · 2025-11-13 · [[Themes/model-support|Model Support]] · Digest · [Official source](https://github.com/langgenius/dify/releases/tag/1.10.0) · from [[Releases/Dify/dify-2025-11-13-1-10-0-github-262130588-ef271481|v1.10.0 - Event-Driven Workflows]]
+**Dify** · 2025-11-13 · Other changes · Digest · [Official source](https://github.com/langgenius/dify/releases/tag/1.10.0) · from [[Releases/Dify/dify-2025-11-13-1-10-0-github-262130588-ef271481|v1.10.0 - Event-Driven Workflows]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -103,16 +88,11 @@ Source: https://github.com/langgenius/dify/releases/tag/1.10.0
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Model Support
 
-- Earlier: 2025-11-13 · Codex CLI · [[Changes/Codex CLI/2025-11-13-11-model-support-changes-in-rust-v0-58-0|11 Model Support changes in rust-v0.58.0]]
-- Later: 2025-11-13 · GitHub Copilot CLI · [[Changes/GitHub Copilot CLI/2025-11-13-gpt-5-1-gpt-5-1-codex-and-gpt-5-1-codex-mini-are-now-available-in-github-copilot|GPT-5.1, GPT-5.1-Codex, and GPT-5.1-Codex-Mini are now available in GitHub Copilot CLI]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
-## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 14034fb46a8d0e1ada61187470e10c5429dc29b939e46dc13a14586a9778186f
+machine_hash: 9a63fb858b49761053ca4aceed43739ca3587951c701987ed084278b82c31db7
 product: anythingllm
 product_name: AnythingLLM
 record:
@@ -73,6 +73,8 @@ type: change
 # This is, we believe, a fundamental shift in how AI assistants work
 
 **AnythingLLM** · 2026-05-26 · [[Themes/safety-privacy|Safety and Privacy]] · [Official source](https://github.com/Mintplex-Labs/anything-llm/releases/tag/v1.13.0) · from [[Releases/AnythingLLM/anythingllm-2026-05-26-v1-13-0-github-328428142-e51170a3|AnythingLLM v1.13.0 - A Hybrid AI Experience]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -104,7 +106,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

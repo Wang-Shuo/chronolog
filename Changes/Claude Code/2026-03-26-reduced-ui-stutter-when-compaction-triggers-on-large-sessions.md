@@ -1,23 +1,23 @@
 ---
 card_id: claude-code-2026-03-26-a40ae1
 date: '2026-03-26'
-description: 'Claude Code · 2026-03-26 · Context Window: Reduced UI stutter when compaction
-  triggers on large sessions'
+description: 'Claude Code · 2026-03-26 · Reliability and Performance: Reduced UI stutter
+  when compaction triggers on large sessions'
 diffusion:
-  first_in_tracked: '[[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click
-    to select a range]]'
+  first_in_tracked: '[[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening
+    Projects is now much faster]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 2381
+  lag_days: 2684
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
-  theme: context-window
+  theme: reliability-performance
   tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 4a117a8fda5b093d3502431f674175421e42702e9d0546afae7f6c4add7fe176
+machine_hash: 67e412b05c9f818d4a0225999bbcaa80bce55c1830b00ceff9b67b6be0f55c84
 product: claude-code
 product_name: Claude Code
 record:
@@ -37,21 +37,26 @@ record:
   slug: reduced-ui-stutter-when-compaction-triggers-on-large-sessions
   source_release: claude-code-2026-03-26-v2-1-85-github-302129484-6eb9dcd7
   source_type: github_releases
-  theme: context-window
-  theme_matches: []
-  theme_resolution: manual-semantic-rule-v1
+  theme: reliability-performance
+  theme_resolution: semantic-boundary-review-v1
+  theme_review:
+    rationale: UI stutter is runtime responsiveness; compaction is the trigger.
+    reviewed_on: '2026-11-10'
+    reviewer: Codex · archived-evidence semantic review
+    source_sha256: 5ee1f0dd940e3446308cded4839e99483509ad5e068f4cd16ca22eda5a192bbd
+    theme: reliability-performance
   title: Reduced UI stutter when compaction triggers on large sessions
   type: change
 related_changes:
-- '[[Changes/Gemini CLI/2026-03-24-2-context-window-changes-in-v0-35-0|2 Context Window
-  changes in v0.35.0]]'
-- '[[Changes/ChatGPT/2026-03-25-starting-today-for-chatgpt-plus-pro-and-business-users-long-pastes-are-handled-d|Large
-  pastes are now handled as attachments]]'
-- '[[Changes/Open WebUI/2026-03-25-3-context-window-changes-in-v0-8-11|3 Context Window
-  changes in v0.8.11]]'
+- '[[Changes/Open WebUI/2026-03-25-5-reliability-and-performance-changes-in-v0-8-11|5
+  Reliability and Performance changes in v0.8.11]]'
+- '[[Changes/Claude Code/2026-03-26-2-reliability-and-performance-changes-in-v2-1-84|2
+  Reliability and Performance changes in v2.1.84]]'
+- '[[Changes/Claude Code/2026-03-26-improved-scroll-performance-with-large-transcripts-by-replacing-wasm-yoga-layout|Improved
+  scroll performance with large transcripts by replacing WASM yoga-layout…]]'
 source_release: '[[Releases/Claude Code/claude-code-2026-03-26-v2-1-85-github-302129484-6eb9dcd7|claude-code-2026-03-26-v2-1-85-github-302129484-6eb9dcd7]]'
 source_type: github_releases
-theme: context-window
+theme: reliability-performance
 title: Reduced UI stutter when compaction triggers on large sessions
 type: change
 ---
@@ -59,7 +64,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # Reduced UI stutter when compaction triggers on large sessions
 
-**Claude Code** · 2026-03-26 · [[Themes/context-window|Context Window]] · [Official source](https://github.com/anthropics/claude-code/releases/tag/v2.1.85) · from [[Releases/Claude Code/claude-code-2026-03-26-v2-1-85-github-302129484-6eb9dcd7|v2.1.85]]
+**Claude Code** · 2026-03-26 · [[Themes/reliability-performance|Reliability and Performance]] · [Official source](https://github.com/anthropics/claude-code/releases/tag/v2.1.85) · from [[Releases/Claude Code/claude-code-2026-03-26-v2-1-85-github-302129484-6eb9dcd7|v2.1.85]]
+
+Theme classification reviewed: 2026-11-10 · Codex · archived-evidence semantic review. This is not a capability launch-date review.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -82,16 +89,16 @@ type: change
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Context Window
+## Nearby in Reliability and Performance
 
-- Earlier: 2026-03-25 · Open WebUI · [[Changes/Open WebUI/2026-03-25-3-context-window-changes-in-v0-8-11|3 Context Window changes in v0.8.11]]
-- Later: 2026-03-26 · Claude Code · [[Changes/Claude Code/2026-03-26-2-context-window-changes-in-v2-1-84|2 Context Window changes in v2.1.84]]
+- Earlier: 2026-03-26 · Claude Code · [[Changes/Claude Code/2026-03-26-2-reliability-and-performance-changes-in-v2-1-84|2 Reliability and Performance changes in v2.1.84]]
+- Later: 2026-03-26 · GitHub Copilot CLI · [[Changes/GitHub Copilot CLI/2026-03-26-cli-no-longer-crashes-with-out-of-memory-errors-when-running-shell-commands-that|CLI no longer crashes with out-of-memory errors when running shell commands…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

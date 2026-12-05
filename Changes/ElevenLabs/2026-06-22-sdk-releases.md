@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: b39c473f822f11f70ec3b7b4011760822c8fe7160c6538e06952f393f9c7c600
+machine_hash: ec3698703212363f513848eb5642416c470a99ad6bc35ea07aa65f0c746dbc3b
 product: elevenlabs
 product_name: ElevenLabs
 record:
@@ -46,6 +46,7 @@ related_changes:
 - '[[Changes/ElevenLabs/2026-06-22-python-sdk|Python SDK]]'
 source_release: '[[Releases/ElevenLabs/elevenlabs-2026-06-22-2026-06-22-645b32b5|elevenlabs-2026-06-22-2026-06-22-645b32b5]]'
 source_type: elevenlabs_changelog
+superseded: true
 theme: apps-integrations
 title: SDK Releases
 type: change

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 1788baa8b45eaec877079f1ca7198ff64daa30f9ac42e8882424524ccee12406
+machine_hash: 3c12e205750aed2cf4f0a204ae737627a7ff5347d73ae5720e6618c44cdf735b
 product: raycast
 product_name: Raycast
 record:
@@ -41,10 +41,10 @@ record:
   title: 'Search : Improved performance of translation queries'
   type: change
 related_changes:
-- '[[Changes/Ollama/2026-10-27-faster-prompt-processing-on-apple-silicon-for-gemma-4-flint-and-laguna-models|Faster
-  prompt processing on Apple silicon for Gemma 4, Flint and Laguna models]]'
 - '[[Changes/OpenCode/2026-10-27-6-reliability-and-performance-changes-in-v2-2-0|6
   Reliability and Performance changes in v2.2.0]]'
+- '[[Changes/Raycast/2026-10-28-ai-chat-long-chats-now-open-scroll-and-stream-replies-faster-while-using-less-me|AI
+  Chat : Long chats now open, scroll, and stream replies faster while using less memory]]'
 - '[[Changes/Raycast/2026-10-28-2-reliability-and-performance-changes-in-raycast-windows-2-10|2
   Reliability and Performance changes in Raycast windows 2.10]]'
 source_release: '[[Releases/Raycast/raycast-2026-10-28-macos-2-10-11461f40|raycast-2026-10-28-macos-2-10-11461f40]]'
@@ -58,6 +58,8 @@ type: change
 # Search : Improved performance of translation queries
 
 **Raycast** · 2026-10-28 · [[Themes/reliability-performance|Reliability and Performance]] · [Official source](https://www.raycast.com/changelog/macos/2-10) · from [[Releases/Raycast/raycast-2026-10-28-macos-2-10-11461f40|Raycast macos 2.10]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -69,7 +71,7 @@ type: change
 <!-- chronolog:begin region="context" -->
 ## Also in this release
 
-- [[Changes/Raycast/2026-10-28-ai-chat-long-chats-now-open-scroll-and-stream-replies-faster-while-using-less-me|AI Chat : Long chats now open, scroll, and stream replies faster while using less memory]] · Memory and Personalization
+- [[Changes/Raycast/2026-10-28-ai-chat-long-chats-now-open-scroll-and-stream-replies-faster-while-using-less-me|AI Chat : Long chats now open, scroll, and stream replies faster while using less memory]] · Reliability and Performance
 - [[Changes/Raycast/2026-10-28-ai-added-the-same-reasoning-effort-shortcut-to-model-preference|AI: Added the same reasoning effort shortcut to model preference]] · Model Support
 - [[Changes/Raycast/2026-10-28-my-schedule-added-missing-copy-event-attendee-actions|My Schedule: Added missing Copy Event Attendee actions]] · Automation and Scheduling
 - [[Changes/Raycast/2026-10-28-notes-hide-while-screen-recording-is-back-on-golden-gate-only-macos-27-this-will|Notes : Hide while screen recording is back on Golden Gate only (macOS 27+)…]] · Collaboration
@@ -84,13 +86,13 @@ type: change
 ## Nearby in Reliability and Performance
 
 - Earlier: 2026-10-28 · Raycast · [[Changes/Raycast/2026-10-28-2-reliability-and-performance-changes-in-raycast-windows-2-10|2 Reliability and Performance changes in Raycast windows 2.10]]
-- Later: 2026-10-29 · Open WebUI · [[Changes/Open WebUI/2026-10-29-2-reliability-and-performance-changes-in-v0-12-5|2 Reliability and Performance changes in v0.12.5]]
+- Later: 2026-10-28 · Raycast · [[Changes/Raycast/2026-10-28-ai-chat-long-chats-now-open-scroll-and-stream-replies-faster-while-using-less-me-e1c669|AI Chat : Long chats now open, scroll, and stream replies faster while using less memory]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

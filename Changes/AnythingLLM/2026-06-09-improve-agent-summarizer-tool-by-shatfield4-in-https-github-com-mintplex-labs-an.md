@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: change
-machine_hash: 0e298ac75ce9bbd4984c716c96b66757cd82194c1014d42cce5d1939a483760c
+machine_hash: 9ea79cf21498856f3e7deff839fac2429820098293f583f653f55a5b27b2ade4
 product: anythingllm
 product_name: AnythingLLM
 record:
@@ -59,6 +59,8 @@ type: change
 # Improve agent summarizer tool
 
 **AnythingLLM** · 2026-06-09 · [[Themes/agent-mode|Agent Mode]] · [Official source](https://github.com/Mintplex-Labs/anything-llm/releases/tag/v1.14.0) · from [[Releases/AnythingLLM/anythingllm-2026-06-09-v1-14-0-github-336352928-dfed7ccf|AnythingLLM v1.14.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -91,7 +93,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

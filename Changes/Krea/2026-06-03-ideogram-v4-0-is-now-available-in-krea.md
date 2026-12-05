@@ -1,23 +1,24 @@
 ---
 card_id: krea-2026-06-03-ab7a97
 date: '2026-06-03'
-description: 'Krea · 2026-06-03 · Interface Experience: Ideogram v4.0 is now available
-  in Krea, with 2K native resolution, excellent text rendering, and support for JSON…'
+description: 'Krea · 2026-06-03 · Model Support: Ideogram v4.0 is now available in
+  Krea, with 2K native resolution, excellent text rendering, and support for JSON
+  prompts.'
 diffusion:
-  first_in_tracked: '[[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed
-    Sidebar]]'
+  first_in_tracked: '[[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We
+    made more improvements to the ChatGPT model!]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 2607
+  lag_days: 1241
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
-  theme: interface-experience
+  theme: model-support
   tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: c41aa4ef07ab341c86ff545943c9a7367a238458bc32e0f984629b82f46a9089
+machine_hash: a75ff7c9f9abd41b4d24fc79845da353b28859c52481b51ef35dd91898606341
 product: krea
 product_name: Krea
 record:
@@ -41,21 +42,25 @@ record:
   slug: ideogram-v4-0-is-now-available-in-krea
   source_release: krea-2026-06-03-2026-06-03-ideogram-v4-0-is-now-available-in-krea-6116723c
   source_type: krea_changelog
-  theme: interface-experience
-  theme_matches: []
-  theme_resolution: manual-semantic-rule-v1
+  theme: model-support
+  theme_resolution: evidence-bound-semantic-review-v1
+  theme_review:
+    rationale: The named Ideogram model becomes available.
+    reviewed_on: '2026-11-10'
+    reviewer: Codex · archived-evidence semantic review
+    source_sha256: 5234bdbfe01e9ccc4fb7fa514d70476cd048ac6741a5801b94982147a6a05dcf
+    theme: model-support
   title: Ideogram v4.0 is now available in Krea
   type: change
 related_changes:
-- '[[Changes/Claude Code/2026-06-03-clicking-a-slash-command-in-the-autocomplete-menu-now-fills-it-into-your-prompt|Clicking
-  a slash command in the autocomplete menu now fills it into your prompt…]]'
-- '[[Changes/Devin/2026-06-03-persisted-orange-sidebar-indicator-for-quota-suspended-sessions-made-question-an|Persisted
-  orange sidebar indicator for quota-suspended sessions]]'
-- '[[Changes/Kimi Code/2026-06-03-2-interface-experience-changes-in-kimi-code-0-9-0|2
-  Interface Experience changes in Kimi Code 0.9.0]]'
+- '[[Changes/Microsoft 365 Copilot/2026-06-02-use-microsoft-365-copilot-in-model-driven-apps-work-iq-web-microsoft-copilot-app|Use
+  Microsoft 365 Copilot in model‑driven apps (Work IQ) Web (Microsoft Copilot app)]]'
+- '[[Changes/Claude Code/2026-06-03-2-model-support-changes-in-v2-1-162|2 Model Support
+  changes in v2.1.162]]'
+- '[[Changes/Cline/2026-06-03-add-minimax-m3-model-support|Add MiniMax M3 model support]]'
 source_release: '[[Releases/Krea/krea-2026-06-03-2026-06-03-ideogram-v4-0-is-now-available-in-krea-6116723c|krea-2026-06-03-2026-06-03-ideogram-v4-0-is-now-available-in-krea-6116723c]]'
 source_type: krea_changelog
-theme: interface-experience
+theme: model-support
 title: Ideogram v4.0 is now available in Krea
 type: change
 ---
@@ -63,7 +68,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # Ideogram v4.0 is now available in Krea
 
-**Krea** · 2026-06-03 · [[Themes/interface-experience|Interface Experience]] · Launch · [Official source](https://www.krea.ai/docs/changelog) · from [[Releases/Krea/krea-2026-06-03-2026-06-03-ideogram-v4-0-is-now-available-in-krea-6116723c|Ideogram v4.0 is now available in Krea]]
+**Krea** · 2026-06-03 · [[Themes/model-support|Model Support]] · Launch · [Official source](https://www.krea.ai/docs/changelog) · from [[Releases/Krea/krea-2026-06-03-2026-06-03-ideogram-v4-0-is-now-available-in-krea-6116723c|Ideogram v4.0 is now available in Krea]]
+
+Theme classification reviewed: 2026-11-10 · Codex · archived-evidence semantic review. This is not a capability launch-date review.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -77,16 +84,16 @@ type: change
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Interface Experience
+## Nearby in Model Support
 
-- Earlier: 2026-06-03 · Kimi Code · [[Changes/Kimi Code/2026-06-03-2-interface-experience-changes-in-kimi-code-0-9-0|2 Interface Experience changes in Kimi Code 0.9.0]]
-- Later: 2026-06-03 · Raycast · [[Changes/Raycast/2026-06-03-emoji-picker-search-screenshots-add-zoom-support-to-customize-grid-size|Emoji Picker & Search Screenshots: Add zoom support to customize grid size]]
+- Earlier: 2026-06-03 · Cline · [[Changes/Cline/2026-06-03-add-minimax-m3-model-support|Add MiniMax M3 model support]]
+- Later: 2026-06-03 · Ollama · [[Changes/Ollama/2026-06-03-ollama-create-experimental-now-respects-requires-in-modelfiles-for-mlx-based-mod|ollama create --experimental now respects REQUIRES in Modelfiles for MLX-based models]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

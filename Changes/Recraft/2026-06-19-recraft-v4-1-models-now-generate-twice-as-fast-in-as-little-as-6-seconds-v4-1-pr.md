@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 285058392ddb1731e19522500ead0d6e007477afea87d28b66088bb64f88078d
+machine_hash: 81034a08411e32a2bf3ef880e51130335c6fd0198bac4a4f03650f7e9a0d5a57
 product: recraft
 product_name: Recraft
 record:
@@ -61,6 +61,8 @@ type: change
 # Faster generations
 
 **Recraft** · 2026-06-19 · [[Themes/model-support|Model Support]] · [Official source](https://feedback.recraft.ai/changelog/faster-generations) · from [[Releases/Recraft/recraft-2026-06-19-6a6cf6b191ecbba55ff9e394-5f5cbde4|Faster generations]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -83,7 +85,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

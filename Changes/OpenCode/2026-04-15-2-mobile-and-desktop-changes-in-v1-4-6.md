@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 6b657849f627cb952e04775e2ea5710a957fc64532d633c2aeac40d9d6ff31b0
+machine_hash: 124ef1a51a65892772eba234baca241d78190c355dc46e9b634e2be2666b97cb
 product: opencode
 product_name: OpenCode
 record:
@@ -60,6 +60,8 @@ type: change
 # 2 Mobile and Desktop changes in v1.4.6
 
 **OpenCode** · 2026-04-15 · [[Themes/mobile-desktop|Mobile and Desktop]] · Digest · [Official source](https://opencode.ai/changelog/v1.4.6) · from [[Releases/OpenCode/opencode-2026-04-15-v1-4-6-fcea31d1|v1.4.6]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -75,7 +77,7 @@ Source: https://opencode.ai/changelog/v1.4.6
 <!-- chronolog:begin region="context" -->
 ## Also in this release
 
-- [[Changes/OpenCode/2026-04-15-core-fixed-otel-header-parsing-when-a-header-value-contains|Core Fixed OTEL header parsing when a header value contains =]] · Other changes
+- [[Changes/OpenCode/2026-04-15-core-fixed-otel-header-parsing-when-a-header-value-contains|Core Fixed OTEL header parsing when a header value contains =]] · Reliability and Performance
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
@@ -88,7 +90,7 @@ Source: https://opencode.ai/changelog/v1.4.6
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

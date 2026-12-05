@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: e66066c39fa9dd6a9fcc9d95983046b288c7ffa8ee38000ef9b25b6e5e281a31
+machine_hash: b0bc946a1b9e199ee4b983ee8b28debd456357b1c27b1b478f54a7e123f08e98
 product: ollama
 product_name: Ollama
 record:
@@ -42,8 +42,8 @@ record:
   title: OpenClaw integration improvements for gateway checks
   type: change
 related_changes:
-- '[[Changes/ChatGPT/2026-03-25-google-s-file-connectors-in-chatgpt-are-now-unified-under-google-drive-providing|Google
-  Drive app unification]]'
+- '[[Changes/Claude/2026-03-25-interactive-apps-in-claude-for-ios-and-android|Interactive
+  apps in Claude for iOS and Android]]'
 - '[[Changes/Claude Code/2026-03-25-6-apps-and-integrations-changes-in-v2-1-83|6 Apps
   and Integrations changes in v2.1.83]]'
 - '[[Changes/Google Antigravity/2026-03-25-linux-sandboxing-and-mcp-improvements|Linux
@@ -59,6 +59,8 @@ type: change
 # OpenClaw integration improvements for gateway checks
 
 **Ollama** · 2026-03-25 · [[Themes/apps-integrations|Apps and Integrations]] · [Official source](https://github.com/ollama/ollama/releases/tag/v0.18.3) · from [[Releases/Ollama/ollama-2026-03-25-v0-18-3-github-300946692-78775bca|v0.18.3]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -85,7 +87,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

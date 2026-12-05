@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 623bbd2fd4f7c7ee0ff68804b5bfbbb086d233d1a45e6e70d1c67cd3b33f37a5
+machine_hash: 003ad3aef864c636b00970521bd352344e0a82640ce985a03236ee349ed04617
 product: kimi-code
 product_name: Kimi Code
 record:
@@ -55,12 +55,12 @@ record:
   title: Remind the model of its context budget before automatic compaction, and after…
   type: change
 related_changes:
+- '[[Changes/Codex CLI/2026-09-03-6-context-window-changes-in-rust-v0-153-0|6 Context
+  Window changes in rust-v0.153.0]]'
 - '[[Changes/OpenClaw/2026-09-03-11-context-window-changes-in-v2026-9-1|11 Context
   Window changes in v2026.9.1]]'
 - '[[Changes/Claude Code/2026-09-04-changed-context-token-counting-to-use-a-local-estimate-when-the-token-counting-a|Changed
   /context token counting to use a local estimate when the token-counting…]]'
-- '[[Changes/Claude Code/2026-09-04-added-skill-doctor-to-show-which-loaded-skills-go-unused-and-what-they-cost-in-c|Added
-  /skill-doctor to show which loaded skills go unused and what they cost…]]'
 source_release: '[[Releases/Kimi Code/kimi-code-2026-09-04-0-41-0-8c87ee0a|kimi-code-2026-09-04-0-41-0-8c87ee0a]]'
 source_type: kimi_code_changelog
 theme: context-window
@@ -72,6 +72,8 @@ type: change
 # Remind the model of its context budget before automatic compaction, and after…
 
 **Kimi Code** · 2026-09-04 · [[Themes/context-window|Context Window]] · [Official source](https://github.com/MoonshotAI/kimi-code/blob/main/docs/en/release-notes/changelog.md) · from [[Releases/Kimi Code/kimi-code-2026-09-04-0-41-0-8c87ee0a|Kimi Code 0.41.0 (2026-09-04)]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -93,14 +95,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Context Window
 
-- Earlier: 2026-09-04 · Claude Code · [[Changes/Claude Code/2026-09-04-added-skill-doctor-to-show-which-loaded-skills-go-unused-and-what-they-cost-in-c|Added /skill-doctor to show which loaded skills go unused and what they cost…]]
+- Earlier: 2026-09-04 · Claude Code · [[Changes/Claude Code/2026-09-04-changed-context-token-counting-to-use-a-local-estimate-when-the-token-counting-a|Changed /context token counting to use a local estimate when the token-counting…]]
 - Later: 2026-09-05 · OpenClaw · [[Changes/OpenClaw/2026-09-05-15-context-window-changes-in-v2026-9-2|15 Context Window changes in v2026.9.2]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

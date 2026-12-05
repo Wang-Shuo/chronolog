@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: e5b64bb9418243ca1984889f1f4c322d20dbfb8628b66b786322ee6d7d5fa406
+machine_hash: 5e550d21df149bc7d6edf0b85472a559cdd03f934831ac196937752eec1d2353
 product: v0
 product_name: v0
 record:
@@ -59,6 +59,8 @@ type: change
 # Sign in with Apple
 
 **v0** · 2025-11-18 · [[Themes/account-access|Account and Access]] · [Official source](https://v0.app/changelog#2025-11-18-sign-in-with-apple) · from [[Releases/v0/v0-2025-11-18-2025-11-18-sign-in-with-apple-69aca68f|Sign in with Apple]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -81,7 +83,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

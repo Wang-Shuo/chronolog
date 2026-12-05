@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 45f81586f463bb5a56f999a53f3619d711432e38d3b2e5d10eeb2205f944b280
+machine_hash: 8e43a4b2384f49e81c85e57fc41c97ff3f1575063c13e57a5d4de8adfbbbdbdf
 product: synthesia
 product_name: Synthesia
 record:
@@ -60,6 +60,8 @@ type: change
 # Make your videos interactive
 
 **Synthesia** · 2025-06-25 · [[Themes/enterprise-admin|Enterprise and Administration]] · [Official source](https://www.synthesia.io/updates/make-your-videos-interactive) · from [[Releases/Synthesia/synthesia-2025-06-25-https-www-synthesia-io-updates-make-your-videos-interactive-f171c57e|Make your videos interactive]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -76,13 +78,13 @@ type: change
 ## Nearby in Enterprise and Administration
 
 - Earlier: 2025-06-16 · Open WebUI · [[Changes/Open WebUI/2025-06-16-looking-for-an-enterprise-plan-https-docs-openwebui-com-enterprise-speak-with-ou| Looking for an Enterprise Plan((source link)]]
-- Later: 2025-06-26 · Devin · [[Changes/Devin/2025-06-26-enterprise-connected-accounts-ui|Enterprise Connected Accounts UI]]
+- Later: 2025-06-27 · Replit · [[Changes/Replit/2025-06-27-teams-and-enterprise|Teams and Enterprise]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
+- Earliest classified record in the tracked set (unreviewed): 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

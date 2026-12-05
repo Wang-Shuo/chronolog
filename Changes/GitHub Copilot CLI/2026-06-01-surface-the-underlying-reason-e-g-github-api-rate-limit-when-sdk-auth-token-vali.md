@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: policy
-machine_hash: 2997a4453ace6defb0d293f22c6da7a05d8410e44956d96299b88b49d95ef431
+machine_hash: 7eea34071eec9f56112a011e5cd7658ff34add4f356a907ada8de615fdd6da17
 product: github-copilot-cli
 product_name: GitHub Copilot CLI
 record:
@@ -63,6 +63,8 @@ type: change
 # Surface the underlying reason (e.g. GitHub API rate limit) when SDK auth-token…
 
 **GitHub Copilot CLI** · 2026-06-01 · [[Themes/account-access|Account and Access]] · Policy · [Official source](https://github.com/github/copilot-cli/releases/tag/v1.0.57) · from [[Releases/GitHub Copilot CLI/github-copilot-cli-2026-06-01-v1-0-57-github-332702409-1dd8346d|1.0.57]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -89,13 +91,13 @@ type: change
 ## Nearby in Account and Access
 
 - Earlier: 2026-05-27 · OpenCode · [[Changes/OpenCode/2026-05-27-core-digitalocean-inference-now-uses-your-oauth-token-directly-instead-of-creati|Core DigitalOcean inference now uses your OAuth token directly instead of creating a MAK]]
-- Later: 2026-06-01 · Open WebUI · [[Changes/Open WebUI/2026-06-01-6-account-and-access-changes-in-v0-9-6|6 Account and Access changes in v0.9.6]]
+- Later: 2026-06-01 · Lovable · [[Changes/Lovable/2026-06-01-improvements-and-bug-fixes|Improvements and bug fixes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

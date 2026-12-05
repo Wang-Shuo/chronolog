@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: f6ac9dc77ed11048177512242a1e8eb26ef89f3f15fa00ddd578eaf11177123f
+machine_hash: 93cf0d6bccb18034afe2bfead325f95bf8649e3fab59004665d57bb70bac1e2c
 product: cline
 product_name: Cline
 record:
@@ -96,6 +96,8 @@ type: change
 # 10 Model Support changes in v4.1.26
 
 **Cline** · 2026-10-26 · [[Themes/model-support|Model Support]] · Digest · [Official source](https://github.com/cline/cline/releases/tag/v4.1.26) · from [[Releases/Cline/cline-2026-10-26-v4-1-26-github-424033561-1dc8e551|v4.1.26]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -127,7 +129,7 @@ Source: https://github.com/cline/cline/releases/tag/v4.1.26
 <!-- chronolog:begin region="context" -->
 ## Also in this release
 
-- [[Changes/Cline/2026-10-26-starting-or-resuming-a-cloud-sandbox-shows-a-progress-card-with-the-repo-branch|Starting or resuming a cloud sandbox shows a progress card with the repo, branch…]] · Safety and Privacy
+- [[Changes/Cline/2026-10-26-starting-or-resuming-a-cloud-sandbox-shows-a-progress-card-with-the-repo-branch|Starting or resuming a cloud sandbox shows a progress card with the repo, branch…]] · Interface Experience
 - [[Changes/Cline/2026-10-26-starting-a-command-no-longer-moves-keyboard-focus-into-the-terminal-so-text-you|Starting a command no longer moves keyboard focus into the terminal, so text you're…]] · Developer Workflow
 - [[Changes/Cline/2026-10-26-auto-compaction-no-longer-runs-for-models-with-an-unknown-context-limit-and-it-n|Auto-compaction no longer runs for models with an unknown context limit, and it no…]] · Context Window
 - [[Changes/Cline/2026-10-26-5-other-changes-in-v4-1-26|5 other changes in v4.1.26]] · Other changes
@@ -143,7 +145,7 @@ Source: https://github.com/cline/cline/releases/tag/v4.1.26
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

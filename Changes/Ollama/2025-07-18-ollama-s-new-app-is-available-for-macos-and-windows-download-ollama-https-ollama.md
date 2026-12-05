@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 70606b36a40997e424bb0c56cc657588c97bd7e13215aeacaa548c74fe7e27b5
+machine_hash: b3049eb136d87c5b8db33c180f6f95751e9306ca9ae3b5e4497c3593f54cee4c
 product: ollama
 product_name: Ollama
 record:
@@ -43,10 +43,10 @@ record:
   title: Ollama's new app is available for macOS and Windows
   type: change
 related_changes:
+- '[[Changes/Gemini CLI/2025-07-11-don-t-enforce-leading-slash-since-that-s-not-true-on-windows-by-scidomino-in-htt|Don''t
+  enforce leading slash since that''s not true on Windows]]'
 - "[[Changes/Open WebUI/2025-07-14-seamless-iphone-image-uploads-effortlessly-upload-photos-from-iphones-and-other|\U0001F4F7
   Seamless iPhone Image Uploads]]"
-- '[[Changes/Descript/2025-07-15-new-in-labs-upload-from-mobile|New in Labs—Upload
-  from Mobile]]'
 - '[[Changes/ChatGPT/2025-07-16-record-mode-is-now-available-to-chatgpt-plus-users-globally-in-the-macos-desktop|Record
   mode is now available to ChatGPT Plus users globally in the macOS desktop app]]'
 source_release: '[[Releases/Ollama/ollama-2025-07-18-v0-10-0-github-232966667-37d57ef9|ollama-2025-07-18-v0-10-0-github-232966667-37d57ef9]]'
@@ -60,6 +60,8 @@ type: change
 # Ollama's new app is available for macOS and Windows
 
 **Ollama** · 2025-07-18 · [[Themes/mobile-desktop|Mobile and Desktop]] · [Official source](https://github.com/ollama/ollama/releases/tag/v0.10.0) · from [[Releases/Ollama/ollama-2025-07-18-v0-10-0-github-232966667-37d57ef9|v0.10.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,7 +88,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -1,30 +1,20 @@
 ---
 card_id: opencode-2026-01-16-4f8589
 date: '2026-01-16'
-description: 'OpenCode · 2026-01-16 · Agent Mode: 3 changes in v1.1.24 — Core Set
+description: 'OpenCode · 2026-01-16 · Other changes: 3 changes in v1.1.24 — Core Set
   OpenCode as user agent for most inference requests'
-diffusion:
-  first_in_tracked: '[[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents,
-    new docs]]'
-  inference: No adoption, equivalence, or causation claim.
-  lag_days: 925
-  relation: same-theme-chronology
-  role: later-observed
-  scope: tracked-products-only
-  theme: agent-mode
-  tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 069c880c975703ce6151f4ec1fa956937da3392d89cd3a22aab03a5c12553828
+machine_hash: bdd573db14fb906a8f115e3f5d9aaa2aa6c32680df895b9f3e0b4e0b8f3fd9b3
 product: opencode
 product_name: OpenCode
 record:
   card_id: opencode-2026-01-16-4f8589
   comparison: ''
   date: '2026-01-16'
-  description: 'OpenCode — v1.1.24: 3 Agent Mode changes'
+  description: 'OpenCode — v1.1.24: 3 other changes'
   evidence:
   - quote: Core Set OpenCode as user agent for most inference requests
     source_release: https://opencode.ai/changelog/v1.1.24
@@ -40,26 +30,22 @@ record:
   slug: 3-agent-mode-changes-in-v1-1-24
   source_release: opencode-2026-01-16-v1-1-24-47fd5949
   source_type: opencode_changelog
-  theme: agent-mode
-  title: 3 Agent Mode changes in v1.1.24
+  theme: uncategorized
+  theme_resolution: semantic-boundary-review-v1
+  theme_review_reason: semantic boundary requires source-context review
+  title: 3 other changes in v1.1.24
   type: change
-related_changes:
-- '[[Changes/GitHub Copilot CLI/2026-01-16-2-agent-mode-changes-in-v0-0-384|2 Agent
-  Mode changes in v0.0.384]]'
-- '[[Changes/Lovable/2026-01-16-smarter-agent-capabilities|Smarter agent capabilities]]'
-- '[[Changes/Lovable/2026-01-16-vitest-is-now-included-in-the-react-template-enabling-the-agent-to-write-and-run|Vitest
-  is now included in the React template, enabling the agent to write…]]'
 source_release: '[[Releases/OpenCode/opencode-2026-01-16-v1-1-24-47fd5949|opencode-2026-01-16-v1-1-24-47fd5949]]'
 source_type: opencode_changelog
-theme: agent-mode
-title: 3 Agent Mode changes in v1.1.24
+theme: uncategorized
+title: 3 other changes in v1.1.24
 type: change
 ---
 
 <!-- chronolog:begin region="header" -->
-# 3 Agent Mode changes in v1.1.24
+# 3 other changes in v1.1.24
 
-**OpenCode** · 2026-01-16 · [[Themes/agent-mode|Agent Mode]] · Digest · [Official source](https://opencode.ai/changelog/v1.1.24) · from [[Releases/OpenCode/opencode-2026-01-16-v1-1-24-47fd5949|v1.1.24]]
+**OpenCode** · 2026-01-16 · Other changes · Digest · [Official source](https://opencode.ai/changelog/v1.1.24) · from [[Releases/OpenCode/opencode-2026-01-16-v1-1-24-47fd5949|v1.1.24]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,16 +73,11 @@ Source: https://opencode.ai/changelog/v1.1.24
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Agent Mode
 
-- Earlier: 2026-01-16 · Lovable · [[Changes/Lovable/2026-01-16-vitest-is-now-included-in-the-react-template-enabling-the-agent-to-write-and-run|Vitest is now included in the React template, enabling the agent to write…]]
-- Later: 2026-01-16 · Replit · [[Changes/Replit/2026-01-16-redesigned-tool-calls-ui-in-agent-chat|Redesigned tool calls UI in Agent chat]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
-## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

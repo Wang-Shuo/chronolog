@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: pricing
-machine_hash: d71d7326058ead509c8a313b056a50a4a2705564214b4eb4cac8a648466dbfba
+machine_hash: fdb38370dde6e32e3ca4199bb97c486ef2742103116c5bacc313ba10992f96cc
 product: midjourney
 product_name: Midjourney
 record:
@@ -66,6 +66,8 @@ type: change
 # So we want to give you some quick tips on how to get the best possible value…
 
 **Midjourney** · 2025-06-19 · [[Themes/pricing-model|Pricing Model]] · Pricing · [Official source](https://updates.midjourney.com/best-ways-to-create-more-videos/) · from [[Releases/Midjourney/midjourney-2025-06-19-https-updates-midjourney-com-best-ways-to-create-more-videos-c3811d2a|Best ways to create more videos]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -95,7 +97,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

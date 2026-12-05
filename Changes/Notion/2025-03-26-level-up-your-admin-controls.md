@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 9c136f83f4315264529b43a311a72bc611b9ea8670fb704c6250ab86d0bc1979
+machine_hash: bbcee79fad6f98a1d1a16d10e0b5fc0e3e0b6272c812745ef4e2bf8b3a3aec54
 product: notion
 product_name: Notion
 record:
@@ -62,6 +62,8 @@ type: change
 # Level up your admin controls
 
 **Notion** · 2025-03-26 · [[Themes/enterprise-admin|Enterprise and Administration]] · Launch · [Official source](https://www.notion.com/releases/2025-03-26) · from [[Releases/Notion/notion-2025-03-26-https-www-notion-com-releases-2025-03-26-3cd33458|Notion 2.49: Page verification, Notion Forms with conditional logic, and more!]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -91,7 +93,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
+- Earliest classified record in the tracked set (unreviewed): 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: c827eacd16a5b5e97c61c10f80f2150fb736d9d0243611d1b1991ab120c697cb
+machine_hash: 384c7281bdd302a3aed37c0580890026285092dabaca72552d3298da543e459a
 product: replit
 product_name: Replit
 record:
@@ -62,6 +62,8 @@ type: change
 # Create Replit apps through Muse
 
 **Replit** · 2026-09-25 · [[Themes/apps-integrations|Apps and Integrations]] · Launch · [Official source](https://docs.replit.com/updates/2026/09/25/changelog) · from [[Releases/Replit/replit-2026-09-25-2026-09-25-5a45f4f9|Replit updates — 2026-09-25]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -76,7 +78,7 @@ type: change
 - [[Changes/Replit/2026-09-25-build-with-new-openai-and-anthropic-models|Build with new OpenAI and Anthropic models]] · Model Support
 - [[Changes/Replit/2026-09-25-build-and-test-airwallex-integrations|Build and test Airwallex integrations]] · Apps and Integrations
 - [[Changes/Replit/2026-09-25-control-access-to-design-systems-and-slide-templates|Control access to design systems and slide templates]] · Safety and Privacy
-- [[Changes/Replit/2026-09-25-build-apps-for-meta-devices|Build apps for Meta devices]] · Apps and Integrations
+- [[Changes/Replit/2026-09-25-build-apps-for-meta-devices|Build apps for Meta devices]] · Agent Mode
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
@@ -89,7 +91,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

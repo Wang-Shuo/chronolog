@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: b892c7dcd8a3eb94ce9ff0cbf5b4190e2ecc195d19abc42719b7f178fd422a95
+machine_hash: 099f05047b38e4a95406c5c8f7b895c016b57103d60be5089472f6a42903446b
 product: notion
 product_name: Notion
 record:
@@ -50,10 +50,10 @@ record:
   title: Capture notes with new iOS shortcuts
   type: change
 related_changes:
+- '[[Changes/Gemini/2024-11-14-try-the-new-gemini-app-on-your-iphone|Try the new Gemini
+  app on your iPhone]]'
 - '[[Changes/ChatGPT/2024-11-19-starting-today-we-re-beginning-to-roll-out-advanced-voice-mode-on-web-already-av-3d4db6|Advanced
   Voice for ChatGPT Web]]'
-- '[[Changes/ChatGPT/2024-11-22-improved-mobile-web-experience|Improved Mobile Web
-  Experience]]'
 - '[[Changes/Runway/2024-11-25-use-act-one-in-the-runway-ios-mobile-app-to-generate-expressive-character-perfor|Act-One
   in iOS]]'
 source_release: '[[Releases/Notion/notion-2024-12-05-https-www-notion-com-releases-2024-12-05-73ff5e1f|notion-2024-12-05-https-www-notion-com-releases-2024-12-05-73ff5e1f]]'
@@ -67,6 +67,8 @@ type: change
 # Capture notes with new iOS shortcuts
 
 **Notion** · 2024-12-05 · [[Themes/mobile-desktop|Mobile and Desktop]] · Launch · [Official source](https://www.notion.com/releases/2024-12-05) · from [[Releases/Notion/notion-2024-12-05-https-www-notion-com-releases-2024-12-05-73ff5e1f|2.47: More automations, answers from GitHub, and easy Calendar scheduling]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -95,7 +97,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

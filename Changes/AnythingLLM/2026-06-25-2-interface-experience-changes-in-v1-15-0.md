@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 7ece43e3bcd2e0f69a8fc996b6080d8c8afc30301ccf99ed08cb88a80eb7512d
+machine_hash: a85f05fc1b1846cc5558387b16bc91aa2a7d67084084b9fde80eb27e6de7ce2f
 product: anythingllm
 product_name: AnythingLLM
 record:
@@ -60,6 +60,8 @@ type: change
 # 2 Interface Experience changes in v1.15.0
 
 **AnythingLLM** · 2026-06-25 · [[Themes/interface-experience|Interface Experience]] · Digest · [Official source](https://github.com/Mintplex-Labs/anything-llm/releases/tag/v1.15.0) · from [[Releases/AnythingLLM/anythingllm-2026-06-25-v1-15-0-github-345036070-b23b8c38|AnythingLLM v1.15.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -76,7 +78,6 @@ Source: https://github.com/Mintplex-Labs/anything-llm/releases/tag/v1.15.0
 ## Also in this release
 
 - [[Changes/AnythingLLM/2026-06-25-2-editor-experience-changes-in-v1-15-0|2 Editor Experience changes in v1.15.0]] · Editor Experience
-- [[Changes/AnythingLLM/2026-06-25-3-multimodal-input-changes-in-v1-15-0|3 Multimodal Input changes in v1.15.0]] · Multimodal Input
 - [[Changes/AnythingLLM/2026-06-25-2-agent-mode-changes-in-v1-15-0|2 Agent Mode changes in v1.15.0]] · Agent Mode
 - [[Changes/AnythingLLM/2026-06-25-3-voice-and-audio-changes-in-v1-15-0|3 Voice and Audio changes in v1.15.0]] · Voice and Audio
 - [[Changes/AnythingLLM/2026-06-25-9-other-changes-in-v1-15-0|9 other changes in v1.15.0]] · Other changes
@@ -92,7 +93,7 @@ Source: https://github.com/Mintplex-Labs/anything-llm/releases/tag/v1.15.0
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

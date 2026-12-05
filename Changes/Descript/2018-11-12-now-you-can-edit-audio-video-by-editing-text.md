@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: bba7a4874cf2cdd25256a215cbbfe6f2ebcaad7669c352b4460fa66f85f9b7ec
+machine_hash: 82255405e22326b378758021ae8b04e4ed018274543366ba211d3b12affd957f
 product: descript
 product_name: Descript
 record:
@@ -60,6 +60,8 @@ type: change
 # Audio/Video Editing
 
 **Descript** · 2018-11-12 · [[Themes/voice|Voice and Audio]] · [Official source](https://feedback.descript.com/changelog/audiovideo-editing) · from [[Releases/Descript/descript-2018-11-12-5d2803ed9e586c7465ceecf8-1105b818|Audio/Video Editing]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -84,7 +86,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

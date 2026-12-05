@@ -3,7 +3,7 @@ created: '2023-06-26'
 date: '2026-11-06'
 description: Cross-product timeline of Image Generation changes in AnythingLLM, ChatGPT,
   Cline, Codex CLI, Cursor, Descript, Dify, ElevenLabs, Gamma, Gemini, GitHub Copilot…
-machine_hash: 711cde6f2beb00bdaa8166434d9a6c86c809d131d5d9fe1d0ff2275e3d578491
+machine_hash: feffaa24e5f2fb64a8dde07c2439f76420f29dfb4d33c2624c3ead2c2352c53b
 modified: '2026-11-06'
 products_involved:
 - AnythingLLM
@@ -49,7 +49,9 @@ title: Image Generation
 <!-- chronolog:begin region="header" -->
 # Image Generation
 
-184 tracked changes across AnythingLLM, ChatGPT, Cline, Codex CLI, Cursor, Descript, Dify, ElevenLabs, Gamma, Gemini, GitHub Copilot CLI, HeyGen, Krea, LM Studio, Lovable, Manus, Microsoft 365 Copilot, Midjourney, Notion, Ollama, Open WebUI, OpenClaw, OpenCode, Raycast, Recraft, Replit, Runway, Suno, Synthesia, Z.ai API and v0 · 2023-06-26 → 2026-11-06 · OpenClaw averages 18.4 cards per release, Microsoft 365 Copilot 11.2, ElevenLabs 8.1, Codex CLI 8.0, Open WebUI 7.6, AnythingLLM 7.3, Dify 7.2, GitHub Copilot CLI 6.3, OpenCode 6.0, HeyGen 5.3, Raycast 5.2, Replit 4.9, Cursor 4.0, Lovable 3.9, Notion 3.6, LM Studio 3.3, Cline 3.0, Krea 3.0, Ollama 3.0, Descript 2.9, v0 2.9, Midjourney 2.7, Suno 2.1, Z.ai API 2.1, Recraft 1.8, Gamma 1.8, ChatGPT 1.7, Gemini 1.5, Manus 1.2, Runway 1.0, Synthesia 1.0
+186 tracked changes across AnythingLLM, ChatGPT, Cline, Codex CLI, Cursor, Descript, Dify, ElevenLabs, Gamma, Gemini, GitHub Copilot CLI, HeyGen, Krea, LM Studio, Lovable, Manus, Microsoft 365 Copilot, Midjourney, Notion, Ollama, Open WebUI, OpenClaw, OpenCode, Raycast, Recraft, Replit, Runway, Suno, Synthesia, Z.ai API and v0 · 2023-06-26 → 2026-11-06 · OpenClaw averages 18.4 cards per release, Microsoft 365 Copilot 11.2, Codex CLI 8.0, Open WebUI 7.6, ElevenLabs 7.5, AnythingLLM 7.2, Dify 7.1, GitHub Copilot CLI 6.3, OpenCode 6.0, Raycast 5.2, HeyGen 5.2, Replit 4.7, Cursor 4.0, Lovable 3.9, Notion 3.6, LM Studio 3.3, Krea 3.0, Cline 3.0, Descript 2.9, Ollama 2.9, v0 2.9, Midjourney 2.7, Suno 2.1, Z.ai API 2.1, Recraft 1.8, Gamma 1.7, ChatGPT 1.7, Gemini 1.5, Manus 1.2, Runway 1.0, Synthesia 1.0
+
+Theme classification: **3 reviewed** · **183 unreviewed candidates**. Classification review does not establish first availability or equivalent capabilities.
 <!-- chronolog:end -->
 
 ## Research summary
@@ -59,23 +61,46 @@ Explore the dated evidence below.
 
 ## Key moments
 <!-- chronolog:begin region="moments" -->
-Selected automatically from launches and standalone announcements.
+No capability evidence has been verified for this theme. Use the timeline to inspect unreviewed archive records.
 
-| Quarter | AnythingLLM | ChatGPT | Cline | Codex CLI | Cursor | Descript | Dify | ElevenLabs | Gamma | Gemini | GitHub Copilot CLI | HeyGen | Krea | LM Studio | Lovable | Manus | Microsoft 365 Copilot | Midjourney | Notion | Ollama | Open WebUI | OpenClaw | OpenCode | Raycast | Recraft | Replit | Runway | Suno | Synthesia | Z.ai API | v0 |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| **First in archive** | <time datetime="2026-08-13">2026-08-13</time> [[Changes/AnythingLLM/2026-08-13-3-image-generation-changes-in-v1-16-0\|3 Image Generation changes in v1.16.0]] | <time datetime="2024-08-08">2024-08-08</time> [[Changes/ChatGPT/2024-08-08-we-re-rolling-out-the-ability-for-chatgpt-free-users-to-create-up-to-two-images-2c505c\|DALL·E 3 for ChatGPT Free users]] | <time datetime="2026-08-21">2026-08-21</time> [[Changes/Cline/2026-08-21-let-models-that-support-it-generate-images-during-a-task-generated-images-render\|Let models that support it generate images during a task]] | <time datetime="2026-03-05">2026-03-05</time> [[Changes/Codex CLI/2026-03-05-expanded-image-workflow-support-for-clients-including-client-side-handling-of-im\|Expanded image workflow support for clients, including client-side handling…]] | <time datetime="2026-01-22">2026-01-22</time> [[Changes/Cursor/2026-01-22-image-generation\|Image generation]] | <time datetime="2023-06-26">2023-06-26</time> [[Changes/Descript/2023-06-26-text-to-image-generation\|Text-to-image generation]] | <time datetime="2024-03-19">2024-03-19</time> [[Changes/Dify/2024-03-19-2-image-generation-changes-in-0-5-10\|2 Image Generation changes in 0.5.10]] | <time datetime="2026-09-21">2026-09-21</time> [[Changes/ElevenLabs/2026-09-21-image-and-video\|Image and video]] | <time datetime="2024-04-25">2024-04-25</time> [[Changes/Gamma/2024-04-25-this-month-s-release-is-packed-with-ai-improvements-across-the-board-faster-imag\|AI Updates]] | <time datetime="2025-02-03">2025-02-03</time> [[Changes/Gemini/2025-02-03-imagen-3-just-got-an-upgrade\|Imagen 3 just got an upgrade]] | <time datetime="2026-11-06">2026-11-06</time> [[Changes/GitHub Copilot CLI/2026-11-06-2-image-generation-changes-in-v1-0-106\|2 Image Generation changes in v1.0.106]] | <time datetime="2026-01-26">2026-01-26</time> [[Changes/HeyGen/2026-01-26-smarter-decision-making-small-requests-quick-clips-avatar-tweaks-image-generatio\|Smarter decision-making Small requests…]] | <time datetime="2026-09-09">2026-09-09</time> [[Changes/Krea/2026-09-09-gpt-image-2-5-flare-and-gpt-image-2-5-sunburst\|GPT Image 2.5 Flare and GPT Image 2.5 Sunburst]] | <time datetime="2026-01-28">2026-01-28</time> [[Changes/LM Studio/2026-01-28-adds-download-copy-and-reveal-in-working-directory-buttons-to-generated-images-i\|Adds download, copy, and reveal in working directory buttons to generated images in chat]] | <time datetime="2025-11-26">2025-11-26</time> [[Changes/Lovable/2025-11-26-design-view\|Design view]] | <time datetime="2025-05-16">2025-05-16</time> [[Changes/Manus/2025-05-16-manus-doesn-t-just-generate-images-it-understands-your-intent-plans-a-solution-a\|Manus image generation]] | <time datetime="2026-06-16">2026-06-16</time> [[Changes/Microsoft 365 Copilot/2026-06-16-black-forest-lab-s-flux-2-flex-model-is-available-in-powerpoint-for-microsoft-36\|Black Forest Lab's FLUX.2 Flex model is available in PowerPoint for Microsoft 365…]] | <time datetime="2025-05-29">2025-05-29</time> [[Changes/Midjourney/2025-05-29-midjourney-v7-image-generation-is-now-40-faster\|Midjourney V7 image generation is now ~40% faster!]] | <time datetime="2026-03-26">2026-03-26</time> [[Changes/Notion/2026-03-26-generate-images-charts-slides-diagrams\|Generate images, charts, slides, diagrams]] | <time datetime="2026-01-10">2026-01-10</time> [[Changes/Ollama/2026-01-10-new-experimental-support-for-image-generation-models-powered-by-mlx\|New experimental support for image generation models, powered by MLX]] | <time datetime="2024-03-10">2024-03-10</time> [[Changes/Open WebUI/2024-03-10-dall-e-integration-introduced-dall-e-integration-for-image-generation-alongside\|🎨 DALL-E Integration]] | <time datetime="2026-06-30">2026-06-30</time> [[Changes/OpenClaw/2026-06-30-generated-images-from-a-remote-codex-app-server-now-arrive-as-attachments-instea\|Generated images from a remote Codex app-server now arrive as attachments instead…]] | <time datetime="2026-10-29">2026-10-29</time> [[Changes/OpenCode/2026-10-29-generate-images\|Generate Images]] | <time datetime="2024-05-15">2024-05-15</time> [[Changes/Raycast/2024-05-15-image-generation\|Image Generation]] | <time datetime="2025-07-09">2025-07-09</time> [[Changes/Recraft/2025-07-09-recraft-now-supports-the-model-context-protocol-letting-you-generate-images-dire\|Recraft now supports the Model Context Protocol, letting you generate images…]] | <time datetime="2025-08-08">2025-08-08</time> [[Changes/Replit/2025-08-08-image-generation-full-rollout\|Image generation full rollout]] | <time datetime="2025-01-17">2025-01-17</time> [[Changes/Runway/2025-01-17-our-most-advanced-base-model-for-image-generation-offering-unprecedented-stylist\|Frames]] | <time datetime="2024-05-22">2024-05-22</time> [[Changes/Suno/2024-05-22-pro-and-premier-members-now-have-the-ability-to-upload-profile-cover-and-playlis\|🖼️ Customize Images (Pro and Premier)]] | <time datetime="2025-11-26">2025-11-26</time> [[Changes/Synthesia/2025-11-26-we-just-added-image-generation-to-synthesia-try-the-latest-genai-models-they-re\|Create any images with FLUX.2 & Nanobanana Pro]] | <time datetime="2026-01-14">2026-01-14</time> [[Changes/Z.ai API/2026-01-14-we-ve-launched-glm-image-a-state-of-the-art-image-generation-model-built-on-a-mu\|We’ve launched GLM-Image, a state-of-the-art image generation model built…]] | <time datetime="2026-03-16">2026-03-16</time> [[Changes/v0/2026-03-16-added-image-generation-capability-to-the-plan-agent\|Added image generation capability to the Plan agent]] |
-| 2026 Q4 | · | · | · | · | · | · | · | · | · | · | · | · | <time datetime="2026-10-15">2026-10-15</time> [[Changes/Krea/2026-10-15-krea-3-api-in-early-access\|Krea 3 API in early access]] | · | · | · | · | · | · | · | · | · | <time datetime="2026-10-29">2026-10-29</time> [[Changes/OpenCode/2026-10-29-image-generation-by-default\|Image Generation by Default]]<br><time datetime="2026-10-29">2026-10-29</time> [[Changes/OpenCode/2026-10-29-generate-images\|Generate Images]] | · | · | · | · | · | · | · | · |
-| 2026 Q3 | · | · | · | · | · | · | · | <time datetime="2026-09-28">2026-09-28</time> [[Changes/ElevenLabs/2026-09-28-flows\|Flows]]<br><time datetime="2026-09-21">2026-09-21</time> [[Changes/ElevenLabs/2026-09-21-image-and-video\|Image and video]] | · | · | · | · | <time datetime="2026-09-09">2026-09-09</time> [[Changes/Krea/2026-09-09-gpt-image-2-5-flare-and-gpt-image-2-5-sunburst\|GPT Image 2.5 Flare and GPT Image 2.5 Sunburst]] | · | <time datetime="2026-09-15">2026-09-15</time> [[Changes/Lovable/2026-09-15-gpt-image-2-5-flare-and-sunburst-for-your-app-s-ai-features\|GPT Image 2.5 Flare and Sunburst for your app's AI features]]<br><time datetime="2026-07-08">2026-07-08</time> [[Changes/Lovable/2026-07-08-images-lovable-generates-are-labeled-as-ai-generated\|Images Lovable generates are labeled as AI-generated]] | · | · | <time datetime="2026-09-24">2026-09-24</time> [[Changes/Midjourney/2026-09-24-create-feed\|CREATE FEED]] | · | · | · | · | · | · | · | · | <time datetime="2026-07-10">2026-07-10</time> [[Changes/Runway/2026-07-10-nano-banana-2-lite-is-now-available-in-tool-mode-on-mobile-with-support-for-up-t\|Nano Banana 2 Lite]] | · | · | · | · |
-| 2026 Q2 | · | <time datetime="2026-04-21">2026-04-21</time> [[Changes/ChatGPT/2026-04-21-we-re-introducing-chatgpt-images-2-0-our-new-image-generation-model-in-chatgpt-c\|ChatGPT Images 2.0 in ChatGPT]] | · | <time datetime="2026-04-20">2026-04-20</time> [[Changes/Codex CLI/2026-04-20-tool-discovery-and-image-generation-are-now-enabled-by-default-with-higher-detai\|Tool discovery and image generation are now enabled by default, with higher-detail…]] | · | <time datetime="2026-05-14">2026-05-14</time> [[Changes/Descript/2026-05-14-gpt-image-2-in-image-generation\|GPT Image 2 in image generation]] | · | · | <time datetime="2026-05-15">2026-05-15</time> [[Changes/Gamma/2026-05-15-brainstorm-generate-and-edit-images-in-chat\|Brainstorm, generate, and edit images in chat]] | · | · | · | archive begins <time datetime="2026-04-14">2026-04-14</time> | · | · | · | <time datetime="2026-06-16">2026-06-16</time> [[Changes/Microsoft 365 Copilot/2026-06-16-black-forest-lab-s-flux-2-flex-model-is-available-in-powerpoint-for-microsoft-36\|Black Forest Lab's FLUX.2 Flex model is available in PowerPoint for Microsoft 365…]] | · | · | · | · | archive begins <time datetime="2026-06-30">2026-06-30</time> | · | · | <time datetime="2026-04-24">2026-04-24</time> [[Changes/Recraft/2026-04-24-cost-per-generation\|Cost per generation]] | <time datetime="2026-04-03">2026-04-03</time> [[Changes/Replit/2026-04-03-stock-and-ai-generated-images-in-library\|Stock and AI-generated images in Library]] | · | · | · | · | · |
-| 2026 Q1 | · | · | · | · | <time datetime="2026-01-22">2026-01-22</time> [[Changes/Cursor/2026-01-22-image-generation\|Image generation]] | <time datetime="2026-03-17">2026-03-17</time> [[Changes/Descript/2026-03-17-generated-avatar-images-are-now-saved-in-your-project-files\|Generated avatar images are now saved in your project files]]<br><time datetime="2026-03-02">2026-03-02</time> [[Changes/Descript/2026-03-02-new-in-image-generation-nano-banana-2\|New in image generation—Nano Banana 2]] | · | · | · | · | · | · | <span class="not-archived">not archived</span> | · | <time datetime="2026-03-16">2026-03-16</time> [[Changes/Lovable/2026-03-16-image-generation-updates\|Image generation updates]] | · | archive begins <time datetime="2026-01-13">2026-01-13</time> | · | <time datetime="2026-03-26">2026-03-26</time> [[Changes/Notion/2026-03-26-generate-images-charts-slides-diagrams\|Generate images, charts, slides, diagrams]] | · | · | <span class="not-archived">not archived</span> | · | · | · | <time datetime="2026-02-20">2026-02-20</time> [[Changes/Replit/2026-02-20-video-stack\|Video Stack]] | · | · | · | · | · |
-| 2025 Q4 | · | · | · | · | · | · | · | · | · | · | · | archive begins <time datetime="2025-11-29">2025-11-29</time> | <span class="not-archived">not archived</span> | · | · | · | <span class="not-archived">not archived</span> | · | · | · | · | <span class="not-archived">not archived</span> | archive begins <time datetime="2025-12-19">2025-12-19</time> | · | <time datetime="2025-12-20">2025-12-20</time> [[Changes/Recraft/2025-12-20-cost-per-generation\|Cost per generation]] | · | · | · | · | · | archive begins <time datetime="2025-10-01">2025-10-01</time> |
-| 2025 Q3 | · | · | · | · | · | · | · | · | · | <time datetime="2025-08-26">2025-08-26</time> [[Changes/Gemini/2025-08-26-reimagine-your-photos-with-a-prompt\|Reimagine your photos with a prompt]] | archive begins <time datetime="2025-09-26">2025-09-26</time> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | · | · | · | <span class="not-archived">not archived</span> | · | · | · | · | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | · | · | <time datetime="2025-08-08">2025-08-08</time> [[Changes/Replit/2025-08-08-image-generation-full-rollout\|Image generation full rollout]] | · | · | · | archive begins <time datetime="2025-09-30">2025-09-30</time> | <span class="not-archived">not archived</span> |
-| 2025 Q2 | · | · | · | archive begins <time datetime="2025-06-30">2025-06-30</time> | · | · | · | · | · | <time datetime="2025-05-20">2025-05-20</time> [[Changes/Gemini/2025-05-20-image-generation-just-got-an-upgrade\|Image generation just got an upgrade]] | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | · | · | archive begins <time datetime="2025-05-11">2025-05-11</time> | <span class="not-archived">not archived</span> | <time datetime="2025-05-29">2025-05-29</time> [[Changes/Midjourney/2025-05-29-midjourney-v7-image-generation-is-now-40-faster\|Midjourney V7 image generation is now ~40% faster!]] | · | · | · | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | · | · | · | · | · | · | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> |
-| 2025 Q1 | · | · | · | <span class="not-archived">not archived</span> | · | · | · | · | · | <time datetime="2025-02-03">2025-02-03</time> [[Changes/Gemini/2025-02-03-imagen-3-just-got-an-upgrade\|Imagen 3 just got an upgrade]] | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | · | · | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | · | · | · | · | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | · | archive begins <time datetime="2025-01-10">2025-01-10</time> | · | · | · | · | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> |
-| 2024 Q3 → 2024 Q4 | archive begins <time datetime="2024-07-26">2024-07-26</time> | · | archive begins <time datetime="2024-07-28">2024-07-28</time> | <span class="not-archived">not archived</span> | · | · | · | archive begins <time datetime="2024-10-13">2024-10-13</time> | · | · | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | archive begins <time datetime="2024-10-22">2024-10-22</time> | archive begins <time datetime="2024-12-03">2024-12-03</time> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | · | · | · | · | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | · | <span class="not-archived">not archived</span> | archive begins <time datetime="2024-12-13">2024-12-13</time> | · | · | · | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> |
-| 2024 Q2 | <span class="not-archived">not archived</span> | · | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | · | · | · | <span class="not-archived">not archived</span> | · | · | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | · | · | · | · | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <time datetime="2024-05-15">2024-05-15</time> [[Changes/Raycast/2024-05-15-image-generation\|Image Generation]] | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | · | · | · | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> |
+<details class="disclosure">
+<summary>Earliest classified records (unreviewed archive index)</summary>
 
-First in archive: each product's earliest tracked change in this theme. "·" marks a quarter without a key moment, and "not archived" a quarter before the product's archive begins. Archives begin: AnythingLLM 2024-07-26 · ChatGPT 2022-12-15 · Cline 2024-07-28 · Codex CLI 2025-06-30 · Cursor 2023-03-14 · Descript 2018-07-07 · Dify 2023-05-15 · ElevenLabs 2024-10-13 · Gamma 2024-02-14 · Gemini 2023-04-10 · GitHub Copilot CLI 2025-09-26 · HeyGen 2025-11-29 · Krea 2026-04-14 · LM Studio 2024-10-22 · Lovable 2024-12-03 · Manus 2025-05-11 · Microsoft 365 Copilot 2026-01-13 · Midjourney 2024-03-07 · Notion 2020-01-09 · Ollama 2023-07-08 · Open WebUI 2024-02-23 · OpenClaw 2026-06-30 · OpenCode 2025-12-19 · Raycast 2020-08-03 · Recraft 2025-01-10 · Replit 2024-12-13 · Runway 2024-01-08 · Suno 2023-12-23 · Synthesia 2020-10-13 · Z.ai API 2025-09-30 · v0 2025-10-01.
+These are the earliest records assigned to this theme, including fixes and digests. Classification alone does not verify a capability or its first availability.
+
+- AnythingLLM: 2026-08-13 · [[Changes/AnythingLLM/2026-08-13-3-image-generation-changes-in-v1-16-0|3 Image Generation changes in v1.16.0]]
+- ChatGPT: 2024-08-08 · [[Changes/ChatGPT/2024-08-08-we-re-rolling-out-the-ability-for-chatgpt-free-users-to-create-up-to-two-images-2c505c|DALL·E 3 for ChatGPT Free users]]
+- Cline: 2026-08-21 · [[Changes/Cline/2026-08-21-let-models-that-support-it-generate-images-during-a-task-generated-images-render|Let models that support it generate images during a task]]
+- Codex CLI: 2026-03-05 · [[Changes/Codex CLI/2026-03-05-expanded-image-workflow-support-for-clients-including-client-side-handling-of-im|Expanded image workflow support for clients, including client-side handling…]]
+- Cursor: 2026-01-22 · [[Changes/Cursor/2026-01-22-image-generation|Image generation]]
+- Descript: 2023-06-26 · [[Changes/Descript/2023-06-26-text-to-image-generation|Text-to-image generation]]
+- Dify: 2024-03-19 · [[Changes/Dify/2024-03-19-2-image-generation-changes-in-0-5-10|2 Image Generation changes in 0.5.10]]
+- ElevenLabs: 2026-09-21 · [[Changes/ElevenLabs/2026-09-21-image-and-video|Image and video]]
+- Gamma: 2024-04-25 · [[Changes/Gamma/2024-04-25-this-month-s-release-is-packed-with-ai-improvements-across-the-board-faster-imag|AI Updates]]
+- Gemini: 2025-02-03 · [[Changes/Gemini/2025-02-03-imagen-3-just-got-an-upgrade|Imagen 3 just got an upgrade]]
+- GitHub Copilot CLI: 2026-11-06 · [[Changes/GitHub Copilot CLI/2026-11-06-2-image-generation-changes-in-v1-0-106|2 Image Generation changes in v1.0.106]]
+- HeyGen: 2026-01-26 · [[Changes/HeyGen/2026-01-26-smarter-decision-making-small-requests-quick-clips-avatar-tweaks-image-generatio|Smarter decision-making Small requests…]]
+- Krea: 2026-09-09 · [[Changes/Krea/2026-09-09-gpt-image-2-5-flare-and-gpt-image-2-5-sunburst|GPT Image 2.5 Flare and GPT Image 2.5 Sunburst]]
+- LM Studio: 2026-01-28 · [[Changes/LM Studio/2026-01-28-adds-download-copy-and-reveal-in-working-directory-buttons-to-generated-images-i|Adds download, copy, and reveal in working directory buttons to generated images in chat]]
+- Lovable: 2025-11-26 · [[Changes/Lovable/2025-11-26-design-view|Design view]]
+- Manus: 2025-05-16 · [[Changes/Manus/2025-05-16-manus-doesn-t-just-generate-images-it-understands-your-intent-plans-a-solution-a|Manus image generation]]
+- Microsoft 365 Copilot: 2026-06-16 · [[Changes/Microsoft 365 Copilot/2026-06-16-black-forest-lab-s-flux-2-flex-model-is-available-in-powerpoint-for-microsoft-36|Black Forest Lab's FLUX.2 Flex model is available in PowerPoint for Microsoft 365…]]
+- Midjourney: 2025-05-29 · [[Changes/Midjourney/2025-05-29-midjourney-v7-image-generation-is-now-40-faster|Midjourney V7 image generation is now ~40% faster!]]
+- Notion: 2026-03-26 · [[Changes/Notion/2026-03-26-generate-images-charts-slides-diagrams|Generate images, charts, slides, diagrams]]
+- Ollama: 2026-01-10 · [[Changes/Ollama/2026-01-10-new-experimental-support-for-image-generation-models-powered-by-mlx|New experimental support for image generation models, powered by MLX]]
+- Open WebUI: 2024-03-10 · [[Changes/Open WebUI/2024-03-10-dall-e-integration-introduced-dall-e-integration-for-image-generation-alongside|🎨 DALL-E Integration]]
+- OpenClaw: 2026-06-30 · [[Changes/OpenClaw/2026-06-30-generated-images-from-a-remote-codex-app-server-now-arrive-as-attachments-instea|Generated images from a remote Codex app-server now arrive as attachments instead…]]
+- OpenCode: 2026-10-29 · [[Changes/OpenCode/2026-10-29-generate-images|Generate Images]]
+- Raycast: 2024-05-15 · [[Changes/Raycast/2024-05-15-image-generation|Image Generation]]
+- Recraft: 2025-07-09 · [[Changes/Recraft/2025-07-09-recraft-now-supports-the-model-context-protocol-letting-you-generate-images-dire|Recraft now supports the Model Context Protocol, letting you generate images…]]
+- Replit: 2025-08-08 · [[Changes/Replit/2025-08-08-image-generation-full-rollout|Image generation full rollout]]
+- Runway: 2025-01-17 · [[Changes/Runway/2025-01-17-our-most-advanced-base-model-for-image-generation-offering-unprecedented-stylist|Frames]]
+- Suno: 2024-05-22 · [[Changes/Suno/2024-05-22-pro-and-premier-members-now-have-the-ability-to-upload-profile-cover-and-playlis|🖼️ Customize Images (Pro and Premier)]]
+- Synthesia: 2025-11-26 · [[Changes/Synthesia/2025-11-26-we-just-added-image-generation-to-synthesia-try-the-latest-genai-models-they-re|Create any images with FLUX.2 & Nanobanana Pro]]
+- Z.ai API: 2026-01-14 · [[Changes/Z.ai API/2026-01-14-we-ve-launched-glm-image-a-state-of-the-art-image-generation-model-built-on-a-mu|We’ve launched GLM-Image, a state-of-the-art image generation model built…]]
+- v0: 2026-03-16 · [[Changes/v0/2026-03-16-added-image-generation-capability-to-the-plan-agent|Added image generation capability to the Plan agent]]
+
+</details>
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="scope" -->
@@ -89,10 +114,6 @@ Scope: tracked-products-only. Entries show same-theme chronology; they do not es
 
 ## Timeline
 <!-- chronolog:begin region="timeline" -->
-<div class="timeline">
-
-Launches, expansions, pricing and policy changes and standalone announcements come first in each year; fixes, digests and other changes are folded beneath them.
-
 <fieldset class="timeline-filter">
 <legend>Show</legend>
 <label><input type="radio" name="timeline-product" id="tl-only-all" checked> All</label>
@@ -129,8 +150,43 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 <label><input type="radio" name="timeline-product" id="tl-only-31"> v0</label>
 </fieldset>
 
+### Reviewed classifications
+
+<div class="timeline">
+
+Launches, expansions, pricing and policy changes and standalone announcements come first in each year; fixes, digests and other changes are folded beneath them.
+
+<details class="disclosure" open>
+<summary>2026 · 3 entries (Recraft 2 · Z.ai API 1)</summary>
+
+**2026-11**
+
+- 2026-11-05 · <span class="tl-product tl-p25">**Recraft**</span> · [[Changes/Recraft/2026-11-05-generate-at-1k-or-2k-then-edit-upscale-or-vectorize-right-on-your-project-canvas|Generate at 1K or 2K, then edit, upscale, or vectorize right on your project canvas]] · Change
+
+**2026-07**
+
+- 2026-07-01 · <span class="tl-product tl-p25">**Recraft**</span> · [[Changes/Recraft/2026-07-01-we-ve-added-nano-banana-2-lite-for-image-generation-in-recraft-studio-available|Recraft adds Nano Banana 2 Lite for image generation in Recraft Studio]] · Change
+
+**2026-01**
+
+- 2026-01-14 · <span class="tl-product tl-p30">**Z.ai API**</span> · [[Changes/Z.ai API/2026-01-14-the-update-significantly-enhances-performance-in-knowledge-intensive-scenarios-w|The update significantly enhances performance in knowledge-intensive scenarios…]] · Change
+
+</details>
+
+</div>
+
 <details class="disclosure">
-<summary>2026 · 104 entries (AnythingLLM 3 · ChatGPT 3 · Cline 1 · Codex CLI 23 · Cursor 1 · Descript 3 · ElevenLabs 3 · Gamma 1 · GitHub Copilot CLI 1 · HeyGen 2 · Krea 3 · LM Studio 1 · Lovable 5 · Microsoft 365 Copilot 1 · Midjourney 2 · Notion 1 · Ollama 6 · Open WebUI 16 · OpenClaw 6 · OpenCode 4 · Raycast 2 · Recraft 8 · Replit 2 · Runway 3 · Z.ai API 1 · v0 2)</summary>
+
+<summary>Unreviewed archive candidates · 183</summary>
+
+These automatic theme suggestions may be incorrect. Use their official excerpts to assess relevance; they are excluded from the reviewed timeline and capability comparison.
+
+<div class="timeline">
+
+Launches, expansions, pricing and policy changes and standalone announcements come first in each year; fixes, digests and other changes are folded beneath them.
+
+<details class="disclosure">
+<summary>2026 · 103 entries (AnythingLLM 3 · ChatGPT 3 · Cline 1 · Codex CLI 23 · Cursor 1 · Descript 3 · ElevenLabs 3 · Gamma 1 · GitHub Copilot CLI 1 · HeyGen 2 · Krea 3 · LM Studio 1 · Lovable 5 · Microsoft 365 Copilot 1 · Midjourney 2 · Notion 1 · Ollama 6 · Open WebUI 16 · OpenClaw 6 · OpenCode 4 · Raycast 2 · Recraft 7 · Replit 2 · Runway 3 · Z.ai API 1 · v0 2)</summary>
 
 **2026-10**
 
@@ -187,7 +243,7 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 - 2026-01-22 · <span class="tl-product tl-p5">**Cursor**</span> · [[Changes/Cursor/2026-01-22-image-generation|Image generation]] · Launch
 
 <details class="disclosure">
-<summary>Fixes, digests and other changes · 77 (AnythingLLM 3 · ChatGPT 1 · Cline 1 · Codex CLI 22 · GitHub Copilot CLI 1 · HeyGen 2 · LM Studio 1 · Lovable 2 · Midjourney 1 · Ollama 6 · Open WebUI 16 · OpenClaw 6 · OpenCode 2 · Raycast 2 · Recraft 6 · Runway 2 · Z.ai API 1 · v0 2)</summary>
+<summary>Fixes, digests and other changes · 76 (AnythingLLM 3 · ChatGPT 1 · Cline 1 · Codex CLI 22 · GitHub Copilot CLI 1 · HeyGen 2 · LM Studio 1 · Lovable 2 · Midjourney 1 · Ollama 6 · Open WebUI 16 · OpenClaw 6 · OpenCode 2 · Raycast 2 · Recraft 5 · Runway 2 · Z.ai API 1 · v0 2)</summary>
 
 **2026-11**
 
@@ -244,7 +300,6 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 - 2026-07-13 · <span class="tl-product tl-p22">**OpenClaw**</span> · [[Changes/OpenClaw/2026-07-13-7-image-generation-changes-in-v2026-7-1|7 Image Generation changes in v2026.7.1]] · Digest
 - 2026-07-09 · <span class="tl-product tl-p4">**Codex CLI**</span> · [[Changes/Codex CLI/2026-07-09-31596-use-the-image-generation-extension-by-default-won-openai|♯31596 Use the image generation extension by default @won-openai]] · Change
 - 2026-07-08 · <span class="tl-product tl-p4">**Codex CLI**</span> · [[Changes/Codex CLI/2026-07-08-3-image-generation-changes-in-rust-v0-143-0|3 Image Generation changes in rust-v0.143.0]] · Digest
-- 2026-07-01 · <span class="tl-product tl-p25">**Recraft**</span> · [[Changes/Recraft/2026-07-01-we-ve-added-nano-banana-2-lite-for-image-generation-in-recraft-studio-available|Recraft adds Nano Banana 2 Lite for image generation in Recraft Studio]] · Change
 
 **2026-06**
 
@@ -499,4 +554,6 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 </details>
 
 </div>
+
+</details>
 <!-- chronolog:end -->

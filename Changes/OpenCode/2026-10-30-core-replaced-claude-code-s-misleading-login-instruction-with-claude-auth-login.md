@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 8beacbe568577233b82c2f25ffa6f7d16ba699b954a119854e5dfc93ca8c5d37
+machine_hash: 465755fb78e5c45d2a6f2e191035f91b056b94de514ba8baa2782c4e6b1d3a72
 product: opencode
 product_name: OpenCode
 record:
@@ -44,8 +44,8 @@ record:
     login
   type: change
 related_changes:
-- '[[Changes/Raycast/2026-10-29-ai-chat-offer-browser-sign-in-for-mcp-email-links|AI
-  Chat: Offer browser sign-in for MCP email links]]'
+- '[[Changes/ChatGPT/2026-10-30-account-switching-is-rolling-out-to-the-chatgpt-ios-and-android-apps-you-can-sta|Account
+  switching on iOS and Android]]'
 - '[[Changes/Claude Code/2026-10-30-improved-the-cloud-session-error-shown-while-a-request-refused-for-your-claude-a|Improved
   the cloud session error shown while a request refused for your claude.ai…]]'
 - '[[Changes/OpenCode/2026-10-30-use-claude-code-in-opencode|Use Claude Code in OpenCode]]'
@@ -61,6 +61,8 @@ type: change
 # Core Replaced Claude Code’s misleading /login instruction with claude auth login
 
 **OpenCode** · 2026-10-30 · [[Themes/account-access|Account and Access]] · [Official source](https://opencode.ai/changelog/v2.2.4) · from [[Releases/OpenCode/opencode-2026-10-30-v2-2-4-aa4b8502|v2.2.4]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -94,7 +96,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

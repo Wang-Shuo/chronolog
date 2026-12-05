@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: expansion
-machine_hash: ac606afe43553dfabf912b4eea8fa81e9e4de1071c09e8e597ab82bd5e0c1447
+machine_hash: ec570a42068cceba40b39649310f9b4572c9352a1b46c83dd9db93498500ae3f
 product: claude
 product_name: Claude
 record:
@@ -78,6 +78,8 @@ type: change
 # Claude for Excel beta release
 
 **Claude** · 2025-11-24 · [[Themes/reliability-performance|Reliability and Performance]] · Expansion · [Official source](https://support.claude.com/en/articles/12138966-release-notes#h_39421a1c59) · from [[Releases/Claude/claude-2025-11-24-2025-11-24-cdb8bf98|Claude updates — 2025-11-24]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -103,7 +105,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

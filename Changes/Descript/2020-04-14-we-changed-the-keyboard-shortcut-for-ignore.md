@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: fdceac7612e69b8fd7af29148c59f008702beda453f03d28629bbc52f908726c
+machine_hash: d76f99bb20e39fe5e8d3e862dfb9cbbbddf92d56f30dac04bc248c4dcbe26325
 product: descript
 product_name: Descript
 record:
@@ -57,6 +57,8 @@ type: change
 # We changed the keyboard shortcut for "Ignore"
 
 **Descript** · 2020-04-14 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://feedback.descript.com/changelog/bug-fixes-in-34) · from [[Releases/Descript/descript-2020-04-14-5e95470e9124e106b0d0ab9b-cf337e09|Bug fixes in 3.4]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -82,7 +84,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

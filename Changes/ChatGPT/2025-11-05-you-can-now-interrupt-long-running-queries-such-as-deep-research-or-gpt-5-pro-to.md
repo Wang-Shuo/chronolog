@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: a28991fc4f95d72adc506ed1b0b2dc2cea64302ba5b67c8f590bf32a80eca82a
+machine_hash: d3cf9e6581aad74507ba864b8a5590fc0b6151334b5564b96876ea4423f6c2b3
 product: chatgpt
 product_name: ChatGPT
 record:
@@ -85,6 +85,8 @@ type: change
 # Interrupt ChatGPT
 
 **ChatGPT** · 2025-11-05 · [[Themes/model-support|Model Support]] · [Official source](https://help.openai.com/en/articles/6825453-chatgpt-release-notes#interrupt-chatgpt) · from [[Releases/ChatGPT/chatgpt-2025-11-05-interrupt-chatgpt-f1320118|Interrupt ChatGPT]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -107,7 +109,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

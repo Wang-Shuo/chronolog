@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: launch
-machine_hash: 5be3768cde200071c140841df1c0a1f80cd79b802f80ac51f45b0b2a13bb9220
+machine_hash: 69bb93044a2464cef58ae731bfa50697654218f8326f86a356ea5ffe9b4b9894
 product: replit
 product_name: Replit
 record:
@@ -51,11 +51,12 @@ record:
   title: Improve your search ranking with SEO Agent
   type: change
 related_changes:
+- '[[Changes/Kimi Code/2026-06-05-use-a-fixed-30-minute-timeout-for-subagents-and-show-concise-resume-instructions|Use
+  a fixed 30-minute timeout for subagents and show concise resume instructions…]]'
 - '[[Changes/OpenCode/2026-06-05-core-added-skill-discovery-and-file-based-agent-loading|Core
   Added skill discovery and file-based agent loading]]'
 - '[[Changes/OpenCode/2026-06-05-core-running-subagents-can-now-be-sent-to-the-background-so-you-can-keep-working|Core
   Running subagents can now be sent to the background so you can keep working]]'
-- '[[Changes/Replit/2026-06-05-agent|Agent]]'
 source_release: '[[Releases/Replit/replit-2026-06-05-2026-06-05-95c49499|replit-2026-06-05-2026-06-05-95c49499]]'
 source_type: replit_changelog
 theme: agent-mode
@@ -67,6 +68,8 @@ type: change
 # Improve your search ranking with SEO Agent
 
 **Replit** · 2026-06-05 · [[Themes/agent-mode|Agent Mode]] · Launch · [Official source](https://docs.replit.com/updates/2026/06/05/changelog) · from [[Releases/Replit/replit-2026-06-05-2026-06-05-95c49499|Replit updates — 2026-06-05]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -80,8 +83,7 @@ type: change
 <!-- chronolog:begin region="context" -->
 ## Also in this release
 
-- [[Changes/Replit/2026-06-05-build-data-apps-on-microsoft-fabric|Build data apps on Microsoft Fabric]] · Apps and Integrations
-- [[Changes/Replit/2026-06-05-agent|Agent]] · Agent Mode
+- [[Changes/Replit/2026-06-05-build-data-apps-on-microsoft-fabric|Build data apps on Microsoft Fabric]] · Account and Access
 - [[Changes/Replit/2026-06-05-integrations|Integrations]] · Apps and Integrations
 - [[Changes/Replit/2026-06-05-billing|Billing]] · Pricing Model
 - [[Changes/Replit/2026-06-05-use-stripe-in-collaborative-workspaces|Use Stripe in collaborative workspaces]] · Collaboration
@@ -98,7 +100,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

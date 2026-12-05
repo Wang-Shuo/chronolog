@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 44cf72d576588859e3b3e6d1a4e7a2ab6519a82bc441d7d6e87fca3244cf00e5
+machine_hash: da8fafe1c78cfd965677fd5b853210b2d32135a031c0afcb6a91eb2f7847a8c3
 product: devin
 product_name: Devin
 record:
@@ -82,6 +82,8 @@ type: change
 # Devin Review for Bitbucket Data Center
 
 **Devin** · 2026-09-21 · [[Themes/developer-workflow|Developer Workflow]] · Launch · [Official source](https://docs.devin.ai/release-notes/2026) · from [[Releases/Devin/devin-2026-09-21-2026-09-21-6d2d4d80|Devin updates — 2026-09-21]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -98,7 +100,7 @@ type: change
 - [[Changes/Devin/2026-09-21-microsoft-365-mcp-servers-and-plugins|Microsoft 365 MCP Servers and Plugins]] · Apps and Integrations
 - [[Changes/Devin/2026-09-21-google-workspace-mcps-through-plugins|Google Workspace MCPs Through Plugins]] · Apps and Integrations
 - [[Changes/Devin/2026-09-21-npx-devin-review-cli-retired|npx devin-review CLI Retired]] · Editor Experience
-- [[Changes/Devin/2026-09-21-shell-command-durations-in-the-worklog|Shell Command Durations in the Worklog]] · Agent Mode
+- [[Changes/Devin/2026-09-21-shell-command-durations-in-the-worklog|Shell Command Durations in the Worklog]] · Developer Workflow
 - [[Changes/Devin/2026-09-21-personal-mcp-servers-are-private|Personal MCP Servers Are Private]] · Apps and Integrations
 - [[Changes/Devin/2026-09-21-file-tree-smart-diffs-and-open-in-editor-in-the-pr-tab|File Tree, Smart Diffs, and Open in Editor in the PR Tab]] · Editor Experience
 - [[Changes/Devin/2026-09-21-azure-devops-improvements|Azure DevOps Improvements]] · Developer Workflow
@@ -119,7 +121,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
+- Earliest classified record in the tracked set (unreviewed): 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

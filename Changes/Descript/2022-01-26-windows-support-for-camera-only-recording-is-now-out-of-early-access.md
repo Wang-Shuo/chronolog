@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 09b1556865a3ef57efa54140138d6d1b9dc21a08e692d45cd86eeb47fd06562c
+machine_hash: a039575d05bcd918e2ae53c0ac281cd8c54703203f2a022844c914c072065856
 product: descript
 product_name: Descript
 record:
@@ -60,6 +60,8 @@ type: change
 # Windows support for camera-only recording is now out of early access
 
 **Descript** · 2022-01-26 · [[Themes/multimodal|Multimodal Input]] · [Official source](https://feedback.descript.com/changelog/version-31-release) · from [[Releases/Descript/descript-2022-01-26-6390c9e04a4a0d64fa56499c-ee4e1bb1|Version 31 Release]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,7 +89,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

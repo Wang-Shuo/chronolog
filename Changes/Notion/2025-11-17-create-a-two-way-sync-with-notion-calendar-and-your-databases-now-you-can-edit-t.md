@@ -1,22 +1,23 @@
 ---
 card_id: notion-2025-11-17-59f4ba
 date: '2025-11-17'
-description: 'Notion · 2025-11-17 · Editor Experience: Create a two-way sync with
-  Notion Calendar and your databases! Now you can edit text properties , like descriptions…'
+description: 'Notion · 2025-11-17 · Apps and Integrations: Create a two-way sync with
+  Notion Calendar and your databases! Now you can edit text properties , like…'
 diffusion:
-  first_in_tracked: '[[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]'
+  first_in_tracked: '[[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If
+    you have a recording with each speaker with a different microphone, or saved…]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 2563
+  lag_days: 2530
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
-  theme: editor-experience
+  theme: apps-integrations
   tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 7ff88fafac9bddb63aa6ae0b10d3a2c2389c1f4cd5568e1180affbf0ecff8636
+machine_hash: 6391bf82acb376010232db4371f9f7ebd66b930e47c39cb7b5d95d6dd453f423
 product: notion
 product_name: Notion
 record:
@@ -37,20 +38,24 @@ record:
   slug: create-a-two-way-sync-with-notion-calendar-and-your-databases-now-you-can-edit-t
   source_release: notion-2025-11-17-https-www-notion-com-releases-2025-11-17-54454143
   source_type: notion_changelog
-  theme: editor-experience
-  theme_matches: []
-  theme_resolution: manual-semantic-rule-v1
+  theme: apps-integrations
+  theme_resolution: semantic-boundary-review-v1
+  theme_review:
+    rationale: Two-way Calendar/database sync is the announced integration.
+    reviewed_on: '2026-11-10'
+    reviewer: Codex · archived-evidence semantic review
+    source_sha256: 60c5ae65cd66048f1b70f1069112d01c64375a163b1b1e95ba18e8e1df0fc053
+    theme: apps-integrations
   title: Create a two-way sync with Notion Calendar and your databases!
   type: change
 related_changes:
-- '[[Changes/Dify/2025-11-13-refactor-web-reuse-the-same-edit-custom-collection-modal-component-and-fix-the-p|refactor(web):
-  reuse the same edit-custom-collection-modal component, and fix…]]'
-- '[[Changes/Windsurf/2025-11-13-shortcuts|Shortcuts]]'
-- '[[Changes/Gemini CLI/2025-11-14-add-expected-replacements-to-smart-edit-tool-by-scidomino-in-https-github-com-go|Add
-  expected_replacements to smart-edit tool]]'
+- '[[Changes/Windsurf/2025-11-13-mcp-improvements|MCP Improvements]]'
+- '[[Changes/Gemini CLI/2025-11-14-3-apps-and-integrations-changes-in-v0-15-0|3 Apps
+  and Integrations changes in v0.15.0]]'
+- '[[Changes/Replit/2025-11-16-azure-marketplace-integration|Azure Marketplace integration]]'
 source_release: '[[Releases/Notion/notion-2025-11-17-https-www-notion-com-releases-2025-11-17-54454143|notion-2025-11-17-https-www-notion-com-releases-2025-11-17-54454143]]'
 source_type: notion_changelog
-theme: editor-experience
+theme: apps-integrations
 title: Create a two-way sync with Notion Calendar and your databases!
 type: change
 ---
@@ -58,7 +63,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # Create a two-way sync with Notion Calendar and your databases!
 
-**Notion** · 2025-11-17 · [[Themes/editor-experience|Editor Experience]] · [Official source](https://www.notion.com/releases/2025-11-17) · from [[Releases/Notion/notion-2025-11-17-https-www-notion-com-releases-2025-11-17-54454143|Notion 3.1]]
+**Notion** · 2025-11-17 · [[Themes/apps-integrations|Apps and Integrations]] · [Official source](https://www.notion.com/releases/2025-11-17) · from [[Releases/Notion/notion-2025-11-17-https-www-notion-com-releases-2025-11-17-54454143|Notion 3.1]]
+
+Theme classification reviewed: 2026-11-10 · Codex · archived-evidence semantic review. This is not a capability launch-date review.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,16 +94,16 @@ type: change
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Editor Experience
+## Nearby in Apps and Integrations
 
-- Earlier: 2025-11-14 · Gemini CLI · [[Changes/Gemini CLI/2025-11-14-add-expected-replacements-to-smart-edit-tool-by-scidomino-in-https-github-com-go|Add expected_replacements to smart-edit tool]]
-- Later: 2025-11-19 · Codex CLI · [[Changes/Codex CLI/2025-11-19-use-shared-network-gating-helper-in-chat-completion-tests-6461-aibrahim|Use shared network gating helper in chat completion tests (♯6461) — @aibrahim]]
+- Earlier: 2025-11-16 · Replit · [[Changes/Replit/2025-11-16-azure-marketplace-integration|Azure Marketplace integration]]
+- Later: 2025-11-18 · Cline · [[Changes/Cline/2025-11-18-feat-upgrade-sap-ai-sdk-js-packages-major-version-by-yuvalman-in-https-github-co|feat: upgrade sap ai-sdk-js packages major version]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

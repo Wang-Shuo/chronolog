@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 2ebf0f57ac34e57e0d6cc31c0e8b2a8c0a0783bf0c0c03be2ec6a51f22481e21
+machine_hash: 2a4b56d5de8d852499262667e05c1681db9fa8bb8f7ecb704d6dc9f572d5f08c
 product: open-webui
 product_name: Open WebUI
 record:
@@ -54,12 +54,12 @@ record:
   title: 3 Reliability and Performance changes in v0.12.4
   type: change
 related_changes:
-- '[[Changes/Claude Code/2026-10-23-improved-memory-use-of-non-interactive-sessions-p-agent-sdk-during-compaction-wh|Improved
-  memory use of non-interactive sessions (-p, Agent SDK) during compaction…]]'
 - '[[Changes/Codex CLI/2026-10-23-2-reliability-and-performance-changes-in-rust-v0-164-0|2
   Reliability and Performance changes in rust-v0.164.0]]'
 - '[[Changes/Dify/2026-10-23-2-reliability-and-performance-changes-in-1-18-0|2 Reliability
   and Performance changes in 1.18.0]]'
+- '[[Changes/Krea/2026-10-24-video-upscale-picks-up-where-you-left-off|Video upscale
+  picks up where you left off]]'
 source_release: '[[Releases/Open WebUI/open-webui-2026-10-25-v0-12-4-github-423239437-ffa84a79|open-webui-2026-10-25-v0-12-4-github-423239437-ffa84a79]]'
 source_type: github_releases
 theme: reliability-performance
@@ -71,6 +71,8 @@ type: change
 # 3 Reliability and Performance changes in v0.12.4
 
 **Open WebUI** · 2026-10-25 · [[Themes/reliability-performance|Reliability and Performance]] · Digest · [Official source](https://github.com/open-webui/open-webui/releases/tag/v0.12.4) · from [[Releases/Open WebUI/open-webui-2026-10-25-v0-12-4-github-423239437-ffa84a79|v0.12.4]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -107,14 +109,14 @@ Source: https://github.com/open-webui/open-webui/releases/tag/v0.12.4
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Reliability and Performance
 
-- Earlier: 2026-10-23 · Dify · [[Changes/Dify/2026-10-23-2-reliability-and-performance-changes-in-1-18-0|2 Reliability and Performance changes in 1.18.0]]
+- Earlier: 2026-10-24 · Krea · [[Changes/Krea/2026-10-24-video-upscale-picks-up-where-you-left-off|Video upscale picks up where you left off]]
 - Later: 2026-10-26 · Google Antigravity · [[Changes/Google Antigravity/2026-10-26-2-reliability-and-performance-changes-in-ide-v2-6-0-gemini-4-argon-refreshed|2 Reliability and Performance changes in IDE v2.6.0 — Gemini 4 Argon, Refreshed…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: bc678df6b373eeee5ad83ce902d43059fec7b2b5516cf8caecfcf45132e058ee
+machine_hash: 6decb1635b33155f3c4d9172a6544c18366466d9a15ab3afe0bc4e86c855f0f0
 product: dify
 product_name: Dify
 record:
@@ -60,6 +60,8 @@ type: change
 # minor typo fix: remove debug code and fix typo
 
 **Dify** · 2025-07-23 · [[Themes/developer-workflow|Developer Workflow]] · [Official source](https://github.com/langgenius/dify/releases/tag/1.7.0) · from [[Releases/Dify/dify-2025-07-23-1-7-0-github-234517527-27158f09|v1.7.0 - Tool OAuth & Plugin Auto-Upgrade Enhanced]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -79,8 +81,8 @@ type: change
 - [[Changes/Dify/2025-07-23-2-agent-mode-changes-in-1-7-0|2 Agent Mode changes in 1.7.0]] · Agent Mode
 - [[Changes/Dify/2025-07-23-3-interface-experience-changes-in-1-7-0|3 Interface Experience changes in 1.7.0]] · Interface Experience
 - [[Changes/Dify/2025-07-23-2-voice-and-audio-changes-in-1-7-0|2 Voice and Audio changes in 1.7.0]] · Voice and Audio
-- [[Changes/Dify/2025-07-23-2-model-support-changes-in-1-7-0|2 Model Support changes in 1.7.0]] · Model Support
 - [[Changes/Dify/2025-07-23-refactor-centralize-email-internationalization-handling-by-laipz8200-in-https-gi|refactor: centralize email internationalization handling]] · Accessibility and Localization
+- [[Changes/Dify/2025-07-23-2-model-support-changes-in-1-7-0|2 other changes in 1.7.0]] · Other changes
 - [[Changes/Dify/2025-07-23-90-other-changes-in-1-7-0|90 other changes in 1.7.0]] · Other changes
 <!-- chronolog:end -->
 
@@ -94,7 +96,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
+- Earliest classified record in the tracked set (unreviewed): 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: cfe323a08f02392238699f2f45588652ad7979145021477e81fd324e4bd30a60
+machine_hash: a40b3530b3c96ea4d6597bc48cc8cc6211f1724ba4f845c46f74c5713ca522f6
 product: ollama
 product_name: Ollama
 record:
@@ -55,10 +55,10 @@ record:
   title: Increasing context size with `num_ctx` will now work…
   type: change
 related_changes:
+- '[[Changes/Cursor/2023-11-27-folders-you-can-now-use-the-symbol-to-reference-specific-folders-we-ll-try-to-pi|@
+  folders: You can now use the @ symbol to reference specific folders!]]'
 - '[[Changes/Cursor/2023-11-30-better-context-chat-in-particular-followups-are-now-smarter|Better
   context chat: in particular, followups are now smarter!]]'
-- '[[Changes/Ollama/2023-11-30-set-the-context-size-to-16k-set-parameter-num-ctx-16384|Set
-  the context size to 16K: /set parameter num_ctx 16384]]'
 - '[[Changes/Notion/2023-12-20-properties-now-with-descriptions|Properties, now with
   descriptions]]'
 source_release: '[[Releases/Ollama/ollama-2024-01-08-v0-1-19-github-136251159-ba95b46b|ollama-2024-01-08-v0-1-19-github-136251159-ba95b46b]]'
@@ -72,6 +72,8 @@ type: change
 # Increasing context size with `num_ctx` will now work…
 
 **Ollama** · 2024-01-08 · [[Themes/context-window|Context Window]] · [Official source](https://github.com/ollama/ollama/releases/tag/v0.1.19) · from [[Releases/Ollama/ollama-2024-01-08-v0-1-19-github-136251159-ba95b46b|v0.1.19]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -97,7 +99,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

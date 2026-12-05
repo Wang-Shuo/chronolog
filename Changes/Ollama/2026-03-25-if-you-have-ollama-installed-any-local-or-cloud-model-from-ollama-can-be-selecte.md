@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 830281338321f9459a1332eb45197f7b3138134870e1a446aeee648dc02b9c33
+machine_hash: 229126d2bc78f47b80f64ef91bb0bf3d7a6b86f51188ba0c4c7632f07ecd413a
 product: ollama
 product_name: Ollama
 record:
@@ -45,12 +45,11 @@ record:
     selected…
   type: change
 related_changes:
+- '[[Changes/OpenCode/2026-03-22-3-model-support-changes-in-v1-3-0|3 Model Support
+  changes in v1.3.0]]'
+- '[[Changes/ElevenLabs/2026-03-23-new-schemas|New Schemas]]'
 - '[[Changes/GitHub Copilot CLI/2026-03-23-ensure-models-appear-in-picker-correctly-display-model-names-where-possible|Ensure
   models appear in picker correctly, display model names where possible]]'
-- '[[Changes/Gemini CLI/2026-03-24-7-model-support-changes-in-v0-35-0|7 Model Support
-  changes in v0.35.0]]'
-- '[[Changes/Google Antigravity/2026-03-25-added-support-for-reading-rules-from-agents-md-in-addition-to-gemini-md|Added
-  support for reading rules from AGENTS.md in addition to GEMINI.md]]'
 source_release: '[[Releases/Ollama/ollama-2026-03-25-v0-18-3-github-300946692-78775bca|ollama-2026-03-25-v0-18-3-github-300946692-78775bca]]'
 source_type: github_releases
 theme: model-support
@@ -62,6 +61,8 @@ type: change
 # If you have Ollama installed, any local or cloud model from Ollama can be selected…
 
 **Ollama** · 2026-03-25 · [[Themes/model-support|Model Support]] · [Official source](https://github.com/ollama/ollama/releases/tag/v0.18.3) · from [[Releases/Ollama/ollama-2026-03-25-v0-18-3-github-300946692-78775bca|v0.18.3]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -81,14 +82,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Model Support
 
-- Earlier: 2026-03-25 · Google Antigravity · [[Changes/Google Antigravity/2026-03-25-added-support-for-reading-rules-from-agents-md-in-addition-to-gemini-md|Added support for reading rules from AGENTS.md in addition to GEMINI.md]]
+- Earlier: 2026-03-23 · GitHub Copilot CLI · [[Changes/GitHub Copilot CLI/2026-03-23-ensure-models-appear-in-picker-correctly-display-model-names-where-possible|Ensure models appear in picker correctly, display model names where possible]]
 - Later: 2026-03-25 · Open WebUI · [[Changes/Open WebUI/2026-03-25-23-model-support-changes-in-v0-8-11|23 Model Support changes in v0.8.11]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

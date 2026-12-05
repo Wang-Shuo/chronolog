@@ -4,10 +4,10 @@ date: '2026-07-20'
 description: 'Suno · 2026-07-20 · Music Generation: Drag the new Duration slider in
   the Create form to pick your song length.'
 diffusion:
-  first_in_tracked: '[[Changes/Descript/2019-12-18-makes-it-easier-to-work-with-music-at-the-top-of-a-composition|Drag
-    pinned tracks into negative time -]]'
+  first_in_tracked: '[[Changes/Descript/2022-06-02-replace-script-track|Replace script
+    track]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 2406
+  lag_days: 1509
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 2ba6a60619c5b235f3d3de0e55ef5dc1febf5cbdcd8faff00f58c87bad56d79a
+machine_hash: 1484fa4c37f3b616b9868d150f28f2c7c0ba1e0b28599ef95f3f659cb5567a3a
 product: suno
 product_name: Suno
 record:
@@ -62,6 +62,8 @@ type: change
 # Duration Slider on Web
 
 **Suno** · 2026-07-20 · [[Themes/music-generation|Music Generation]] · [Official source](https://suno.com/release-notes/duration-slider-on-web) · from [[Releases/Suno/suno-2026-07-20-e-duration-slider-on-web-80696867|Duration Slider on Web]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -78,13 +80,13 @@ type: change
 ## Nearby in Music Generation
 
 - Earlier: 2026-07-15 · Suno · [[Changes/Suno/2026-07-15-suno-now-lives-in-your-imessage-keyboard-ios-users-can-create-and-send-songs-and|Suno now lives in your iMessage keyboard. iOS users can create and send songs…]]
-- Later: 2026-07-23 · HeyGen · [[Changes/HeyGen/2026-07-23-result-one-prompt-produces-a-complete-video-presenter-b-roll-captions-music-and|Result: One prompt produces a complete video: presenter, B-roll, captions, music…]]
+- Later: 2026-07-31 · Suno · [[Changes/Suno/2026-07-31-songs-that-look-as-good-as-they-sound|Songs that look as good as they sound]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-12-18 · Descript · [[Changes/Descript/2019-12-18-makes-it-easier-to-work-with-music-at-the-top-of-a-composition|Drag pinned tracks into negative time -]]
+- Earliest classified record in the tracked set (unreviewed): 2022-06-02 · Descript · [[Changes/Descript/2022-06-02-replace-script-track|Replace script track]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

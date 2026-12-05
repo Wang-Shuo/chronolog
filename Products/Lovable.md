@@ -14,7 +14,7 @@ coverage:
 created: '2024-12-03'
 date: '2026-11-04'
 description: 'Lovable: 156 archived releases and 592 tracked changes.'
-machine_hash: 8d8a9539285d744e9ae0787f56d7f455c28c2c497e1f280cd2f0400ece03981a
+machine_hash: 6a20b06a12da60d6eab651714f895108d0feb014ce62d6fc6c7e6cc280eff709
 modified: '2026-11-04'
 product: lovable
 product_name: Lovable
@@ -29,20 +29,23 @@ top_themes:
 - interface-experience
 - editor-experience
 - model-support
+- account-access
 - pricing-model
 - reliability-performance
-- account-access
 - collaboration
 - agent-mode
-- mobile-desktop
 - context-window
+- mobile-desktop
 - image-generation
 - voice
 - search-browsing
 - file-data
 - automation-scheduling
 - memory
+- artifact-creation
+- presentation-creation
 - accessibility-localization
+- projects-workspaces
 verbosity_baseline: 3.87
 ---
 
@@ -83,15 +86,15 @@ No reviewed eras assigned yet. The release archive below is chronological.
 
 ## Themes
 <!-- chronolog:begin region="themes" -->
-- [[Themes/apps-integrations|Apps and Integrations]] · 134 cards · ████████████
-- [[Themes/enterprise-admin|Enterprise and Administration]] · 64 cards · ██████
-- [[Themes/safety-privacy|Safety and Privacy]] · 51 cards · █████
-- [[Themes/interface-experience|Interface Experience]] · 47 cards · ████
-- [[Themes/editor-experience|Editor Experience]] · 45 cards · ████
+- [[Themes/apps-integrations|Apps and Integrations]] · 120 cards · ████████████
+- [[Themes/enterprise-admin|Enterprise and Administration]] · 61 cards · ██████
+- [[Themes/safety-privacy|Safety and Privacy]] · 53 cards · █████
+- [[Themes/interface-experience|Interface Experience]] · 52 cards · █████
+- [[Themes/editor-experience|Editor Experience]] · 47 cards · █████
 - [[Themes/model-support|Model Support]] · 44 cards · ████
-- [[Themes/pricing-model|Pricing Model]] · 34 cards · ███
-- [[Themes/reliability-performance|Reliability and Performance]] · 30 cards · ███
-- Other changes · 16 cards
+- [[Themes/account-access|Account and Access]] · 37 cards · ████
+- [[Themes/pricing-model|Pricing Model]] · 35 cards · ████
+- Other changes · 23 cards
 <!-- chronolog:end -->
 
 ## Recent releases
@@ -318,12 +321,12 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2026-10-20 · Interface Experience: [[Changes/Lovable/2026-10-20-redesigned-more-menu|Redesigned More menu]]
 - 2026-10-20 · Apps and Integrations: [[Changes/Lovable/2026-10-20-app-chat-connectors-llamaparse-platform-and-n8n|App + chat connectors: LlamaParse Platform and n8n]]
 - 2026-10-20 · Enterprise and Administration: [[Changes/Lovable/2026-10-20-group-your-workspaces-into-an-organization|Group your workspaces into an organization]]
-- 2026-10-20 · Apps and Integrations: [[Changes/Lovable/2026-10-20-let-lovable-create-your-supabase-project|Let Lovable create your Supabase project]]
+- 2026-10-20 · Other changes: [[Changes/Lovable/2026-10-20-let-lovable-create-your-supabase-project|Let Lovable create your Supabase project]]
 - 2026-10-19 · Apps and Integrations: [[Changes/Lovable/2026-10-19-connect-your-app-to-cube|Connect your app to Cube]]
 - 2026-10-19 · Voice and Audio: [[Changes/Lovable/2026-10-19-faster-dictation|Faster dictation]]
 - 2026-10-18 · Enterprise and Administration: [[Changes/Lovable/2026-10-18-request-edit-access-to-a-project-you-can-only-view|Request edit access to a project you can only view]]
 - 2026-10-17 · Editor Experience: [[Changes/Lovable/2026-10-17-request-a-higher-workspace-role|Request a higher workspace role]]
-- 2026-10-17 · Mobile and Desktop: [[Changes/Lovable/2026-10-17-jump-to-your-last-chat-in-the-desktop-app|Jump to your last chat in the desktop app]]
+- 2026-10-17 · Interface Experience: [[Changes/Lovable/2026-10-17-jump-to-your-last-chat-in-the-desktop-app|Jump to your last chat in the desktop app]]
 - 2026-10-16 · Apps and Integrations: [[Changes/Lovable/2026-10-16-connect-your-app-to-pledge|Connect your app to Pledge]]
 - 2026-10-16 · Safety and Privacy: [[Changes/Lovable/2026-10-16-require-approval-or-block-publishing-with-workspace-policies|Require approval or block publishing with workspace policies]]
 - 2026-10-16 · Voice and Audio: [[Changes/Lovable/2026-10-16-gpt-transcribe-for-your-app-s-speech-to-text-features|GPT Transcribe for your app's speech-to-text features]]
@@ -332,7 +335,7 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2026-10-16 · Safety and Privacy: [[Changes/Lovable/2026-10-16-lovable-writes-and-runs-tests-for-the-rules-you-change|Lovable writes and runs tests for the rules you change]]
 - 2026-10-16 · Account and Access: [[Changes/Lovable/2026-10-16-add-oidc-sign-in-to-your-app|Add OIDC sign-in to your app]]
 - 2026-10-16 · Pricing Model: [[Changes/Lovable/2026-10-16-review-publish-requests-and-findings-in-the-action-center|Review publish requests and findings in the Action center]]
-- 2026-10-16 · Mobile and Desktop: [[Changes/Lovable/2026-10-16-removed-tabs-in-the-desktop-app|Removed: tabs in the desktop app]]
+- 2026-10-16 · Interface Experience: [[Changes/Lovable/2026-10-16-removed-tabs-in-the-desktop-app|Removed: tabs in the desktop app]]
 - 2026-10-15 · Model Support: [[Changes/Lovable/2026-10-15-gpt-6-1-sol-for-your-app-s-ai-features|GPT-6.1 Sol for your app's AI features]]
 - 2026-10-15 · Account and Access: [[Changes/Lovable/2026-10-15-login-pages-include-sign-in-with-lovable-by-default|Login pages include Sign in with Lovable by default]]
 - 2026-10-15 · Files and Data: [[Changes/Lovable/2026-10-15-select-and-sort-files-faster-in-the-files-tab|Select and sort files faster in the Files tab]]
@@ -356,7 +359,7 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2026-10-12 · Apps and Integrations: [[Changes/Lovable/2026-10-12-connect-your-app-to-loops|Connect your app to Loops]]
 - 2026-10-09 · Enterprise and Administration: [[Changes/Lovable/2026-10-09-publish-every-app-in-your-workspace-under-your-own-domain|Publish every app in your workspace under your own domain]]
 - 2026-10-09 · Apps and Integrations: [[Changes/Lovable/2026-10-09-generate-a-secret-that-another-app-also-needs|Generate a secret that another app also needs]]
-- 2026-10-09 · Enterprise and Administration: [[Changes/Lovable/2026-10-09-enterprise-credit-balances-now-appear-as-numbers|Enterprise credit balances now appear as numbers]]
+- 2026-10-09 · Pricing Model: [[Changes/Lovable/2026-10-09-enterprise-credit-balances-now-appear-as-numbers|Enterprise credit balances now appear as numbers]]
 - 2026-10-09 · Pricing Model: [[Changes/Lovable/2026-10-09-get-a-warning-before-your-credits-run-out|Get a warning before your credits run out]]
 - 2026-10-08 · Enterprise and Administration: [[Changes/Lovable/2026-10-08-publish-to-invited-people-only-on-free-and-pro-plans|Publish to invited people only on Free and Pro plans]]
 - 2026-10-08 · Apps and Integrations: [[Changes/Lovable/2026-10-08-chat-connectors-loom|Chat connectors: Loom]]
@@ -377,12 +380,12 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2026-10-01 · Safety and Privacy: [[Changes/Lovable/2026-10-01-keep-your-workspace-s-ai-processing-in-the-eu|Keep your workspace's AI processing in the EU]]
 - 2026-10-01 · Enterprise and Administration: [[Changes/Lovable/2026-10-01-restrict-an-api-key-to-approved-ip-addresses|Restrict an API key to approved IP addresses]]
 - 2026-09-30 · Safety and Privacy: [[Changes/Lovable/2026-09-30-rotate-your-cloud-database-password-from-chat|Rotate your Cloud database password from chat]]
-- 2026-09-29 · Apps and Integrations: [[Changes/Lovable/2026-09-29-lovable-mcp-now-works-with-muse-by-meta|Lovable MCP now works with Muse by Meta]]
+- 2026-09-29 · Account and Access: [[Changes/Lovable/2026-09-29-lovable-mcp-now-works-with-muse-by-meta|Lovable MCP now works with Muse by Meta]]
 - 2026-09-25 · Safety and Privacy: [[Changes/Lovable/2026-09-25-account-settings-have-moved-to-their-own-dialog|Account settings have moved to their own dialog]]
 - 2026-09-25 · Editor Experience: [[Changes/Lovable/2026-09-25-open-cited-web-sources-from-an-answer|Open cited web sources from an answer]]
 - 2026-09-25 · Apps and Integrations: [[Changes/Lovable/2026-09-25-app-chat-connectors-discord-and-google-business-profile|App + chat connectors: Discord and Google Business Profile]]
 - 2026-09-25 · Model Support: [[Changes/Lovable/2026-09-25-gpt-6-sol-and-gpt-6-luna-for-your-app-s-ai-features|GPT-6 Sol and GPT-6 Luna for your app's AI features]]
-- 2026-09-24 · Apps and Integrations: [[Changes/Lovable/2026-09-24-create-update-and-publish-storyblok-content-from-your-app|Create, update, and publish Storyblok content from your app]]
+- 2026-09-24 · Account and Access: [[Changes/Lovable/2026-09-24-create-update-and-publish-storyblok-content-from-your-app|Create, update, and publish Storyblok content from your app]]
 - 2026-09-24 · Enterprise and Administration: [[Changes/Lovable/2026-09-24-see-which-credit-limit-applies-to-each-member-in-the-people-export|See which credit limit applies to each member in the People export]]
 - 2026-09-23 · Apps and Integrations: [[Changes/Lovable/2026-09-23-typo-tolerant-connector-search|Typo-tolerant connector search]]
 - 2026-09-23 · Interface Experience: [[Changes/Lovable/2026-09-23-redesigned-projects-page|Redesigned Projects page]]
@@ -412,7 +415,7 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2026-09-15 · Model Support: [[Changes/Lovable/2026-09-15-removed-workspace-level-ai-model-training-setting|Removed: workspace-level AI model training setting]]
 - 2026-09-15 · Mobile and Desktop: [[Changes/Lovable/2026-09-15-connect-your-app-to-whatsapp-business|Connect your app to WhatsApp Business]]
 - 2026-09-11 · Collaboration: [[Changes/Lovable/2026-09-11-clearer-sharing-settings-for-connections|Clearer sharing settings for connections]]
-- 2026-09-11 · Apps and Integrations: [[Changes/Lovable/2026-09-11-connect-other-mcp-clients-to-the-lovable-mcp-server|Connect other MCP clients to the Lovable MCP server]]
+- 2026-09-11 · Account and Access: [[Changes/Lovable/2026-09-11-connect-other-mcp-clients-to-the-lovable-mcp-server|Connect other MCP clients to the Lovable MCP server]]
 - 2026-09-11 · Enterprise and Administration: [[Changes/Lovable/2026-09-11-edit-an-sso-provider-s-connection-settings|Edit an SSO provider's connection settings]]
 - 2026-09-11 · Enterprise and Administration: [[Changes/Lovable/2026-09-11-lock-workspace-membership-to-your-identity-provider|Lock workspace membership to your identity provider]]
 - 2026-09-11 · Context Window: [[Changes/Lovable/2026-09-11-preview-pdf-attachments-in-chat|Preview PDF attachments in chat]]
@@ -422,13 +425,13 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2026-09-10 · Apps and Integrations: [[Changes/Lovable/2026-09-10-connect-your-app-to-cloudflare-api|Connect your app to Cloudflare API]]
 - 2026-09-10 · Editor Experience: [[Changes/Lovable/2026-09-10-sync-your-project-with-bitbucket-cloud|Sync your project with Bitbucket Cloud]]
 - 2026-09-10 · Pricing Model: [[Changes/Lovable/2026-09-10-share-your-lovable-invite-link-from-your-phone|Share your Lovable invite link from your phone]]
-- 2026-09-10 · Context Window: [[Changes/Lovable/2026-09-10-see-what-is-inside-a-zip-before-lovable-uses-it|See what is inside a ZIP before Lovable uses it]]
-- 2026-09-10 · Apps and Integrations: [[Changes/Lovable/2026-09-10-lovable-mcp-now-works-with-grok|Lovable MCP now works with Grok]]
+- 2026-09-10 · Other changes: [[Changes/Lovable/2026-09-10-see-what-is-inside-a-zip-before-lovable-uses-it|See what is inside a ZIP before Lovable uses it]]
+- 2026-09-10 · Account and Access: [[Changes/Lovable/2026-09-10-lovable-mcp-now-works-with-grok|Lovable MCP now works with Grok]]
 - 2026-09-10 · Apps and Integrations: [[Changes/Lovable/2026-09-10-chat-connectors-canva-and-wispr-flow|Chat connectors: Canva and Wispr Flow]]
-- 2026-09-09 · Context Window: [[Changes/Lovable/2026-09-09-readable-previews-for-csv-and-tsv-files|Readable previews for CSV and TSV files]]
+- 2026-09-09 · Other changes: [[Changes/Lovable/2026-09-09-readable-previews-for-csv-and-tsv-files|Readable previews for CSV and TSV files]]
 - 2026-09-09 · Interface Experience: [[Changes/Lovable/2026-09-09-redesigned-chat-actions-menu-in-projects|Redesigned Chat actions menu in projects]]
 - 2026-09-09 · Editor Experience: [[Changes/Lovable/2026-09-09-explore-changes-with-drafts|Explore changes with drafts]]
-- 2026-09-09 · Search and Browsing: [[Changes/Lovable/2026-09-09-compare-and-restore-earlier-versions-of-a-plan|Compare and restore earlier versions of a plan]]
+- 2026-09-09 · Editor Experience: [[Changes/Lovable/2026-09-09-compare-and-restore-earlier-versions-of-a-plan|Compare and restore earlier versions of a plan]]
 - 2026-09-08 · Editor Experience: [[Changes/Lovable/2026-09-08-project-files-no-longer-copy-automatically-during-a-remix|Project files no longer copy automatically during a remix]]
 - 2026-09-08 · Account and Access: [[Changes/Lovable/2026-09-08-lovable-signs-in-to-test-pages-behind-your-app-s-login|Lovable signs in to test pages behind your app's login]]
 - 2026-09-08 · Model Support: [[Changes/Lovable/2026-09-08-gpt-6-astra-gemini-3-8-flash-and-gemini-3-5-transcribe-for-your-app-s-ai-feature|GPT-6 Astra, Gemini 3.8 Flash, and Gemini 3.5 Transcribe for your app's AI features]]
@@ -464,11 +467,11 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2026-08-26 · Pricing Model: [[Changes/Lovable/2026-08-26-lovable-works-up-to-10-hours-on-a-single-message|Lovable works up to 10 hours on a single message]]
 - 2026-08-26 · Apps and Integrations: [[Changes/Lovable/2026-08-26-connect-github-api-by-signing-in-with-your-github-account|Connect GitHub API by signing in with your GitHub account]]
 - 2026-08-26 · Enterprise and Administration: [[Changes/Lovable/2026-08-26-record-who-is-behind-each-commit-lovable-pushes|Record who is behind each commit Lovable pushes]]
-- 2026-08-26 · Agent Mode: [[Changes/Lovable/2026-08-26-add-your-app-to-slack-as-an-agent|Add your app to Slack as an agent]]
+- 2026-08-26 · Apps and Integrations: [[Changes/Lovable/2026-08-26-add-your-app-to-slack-as-an-agent|Add your app to Slack as an agent]]
 - 2026-08-25 · Mobile and Desktop: [[Changes/Lovable/2026-08-25-filter-audit-logs-by-client|Filter audit logs by client]]
 - 2026-08-25 · Enterprise and Administration: [[Changes/Lovable/2026-08-25-only-free-and-pro-projects-are-eligible-for-linkedin-skills|Only Free and Pro projects are eligible for LinkedIn skills]]
 - 2026-08-25 · Interface Experience: [[Changes/Lovable/2026-08-25-see-time-and-cost-while-lovable-works|See time and cost while Lovable works]]
-- 2026-08-24 · Enterprise and Administration: [[Changes/Lovable/2026-08-24-contact-enterprise-support-from-your-project|Contact Enterprise support from your project]]
+- 2026-08-24 · Projects and Workspaces: [[Changes/Lovable/2026-08-24-contact-enterprise-support-from-your-project|Contact Enterprise support from your project]]
 - 2026-08-24 · Apps and Integrations: [[Changes/Lovable/2026-08-24-let-your-app-s-users-connect-their-own-github-account|Let your app's users connect their own GitHub account]]
 - 2026-08-24 · Apps and Integrations: [[Changes/Lovable/2026-08-24-add-an-mcp-registry-from-the-catalog-header|Add an MCP registry from the catalog header]]
 - 2026-08-24 · Model Support: [[Changes/Lovable/2026-08-24-chat-latest-for-your-app-s-ai-features|Chat Latest for your app's AI features]]
@@ -481,16 +484,16 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2026-08-19 · Context Window: [[Changes/Lovable/2026-08-19-design-systems-on-all-paid-plans|Design systems on all paid plans]]
 - 2026-08-19 · Apps and Integrations: [[Changes/Lovable/2026-08-19-lovable-can-use-your-connected-service-account-while-building|Lovable can use your connected service account while building]]
 - 2026-08-19 · Reliability and Performance: [[Changes/Lovable/2026-08-19-faster-preview-loading|Faster preview loading]]
-- 2026-08-19 · Apps and Integrations: [[Changes/Lovable/2026-08-19-per-user-access-for-amazon-redshift|Per-user access for Amazon Redshift]]
+- 2026-08-19 · Account and Access: [[Changes/Lovable/2026-08-19-per-user-access-for-amazon-redshift|Per-user access for Amazon Redshift]]
 - 2026-08-18 · Model Support: [[Changes/Lovable/2026-08-18-gemini-3-7-flash-is-now-the-default-model-for-your-app-s-ai-features|Gemini 3.7 Flash is now the default model for your app's AI features]]
 - 2026-08-18 · Pricing Model: [[Changes/Lovable/2026-08-18-running-out-of-credits-mid-message-now-pauses-your-work|Running out of credits mid-message now pauses your work]]
 - 2026-08-17 · Model Support: [[Changes/Lovable/2026-08-17-gemini-3-7-flash-for-your-app-s-ai-features|Gemini 3.7 Flash for your app's AI features]]
-- 2026-08-17 · Mobile and Desktop: [[Changes/Lovable/2026-08-17-copy-a-project-link-in-the-mobile-and-desktop-apps|Copy a project link in the mobile and desktop apps]]
+- 2026-08-17 · Interface Experience: [[Changes/Lovable/2026-08-17-copy-a-project-link-in-the-mobile-and-desktop-apps|Copy a project link in the mobile and desktop apps]]
 - 2026-08-17 · Pricing Model: [[Changes/Lovable/2026-08-17-credit-check-ins-for-long-running-messages-beta|Credit check-ins for long-running messages (beta)]]
-- 2026-08-17 · Context Window: [[Changes/Lovable/2026-08-17-improved-image-viewer|Improved image viewer]]
+- 2026-08-17 · Other changes: [[Changes/Lovable/2026-08-17-improved-image-viewer|Improved image viewer]]
 - 2026-08-17 · Enterprise and Administration: [[Changes/Lovable/2026-08-17-trust-center-is-now-disabled-by-default|Trust center is now disabled by default]]
 - 2026-08-17 · Safety and Privacy: [[Changes/Lovable/2026-08-17-workspace-insights-is-now-security-insights|Workspace insights is now Security insights]]
-- 2026-08-17 · Context Window: [[Changes/Lovable/2026-08-17-improved-validation-for-attachment-uploads|Improved validation for attachment uploads]]
+- 2026-08-17 · Enterprise and Administration: [[Changes/Lovable/2026-08-17-improved-validation-for-attachment-uploads|Improved validation for attachment uploads]]
 - 2026-08-16 · Enterprise and Administration: [[Changes/Lovable/2026-08-16-set-member-credit-limits-in-bulk-with-a-csv|Set member credit limits in bulk with a CSV]]
 - 2026-08-16 · Apps and Integrations: [[Changes/Lovable/2026-08-16-lovable-mcp-updates|Lovable MCP updates]]
 - 2026-08-16 · Mobile and Desktop: [[Changes/Lovable/2026-08-16-attach-a-figma-file-in-chat|Attach a Figma file in chat]]
@@ -498,19 +501,19 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2026-08-14 · Editor Experience: [[Changes/Lovable/2026-08-14-download-your-codebase-from-git-settings|Download your codebase from Git settings]]
 - 2026-08-13 · Model Support: [[Changes/Lovable/2026-08-13-image-editing-with-openai-models-for-your-app-s-ai-features|Image editing with OpenAI models for your app's AI features]]
 - 2026-08-13 · Editor Experience: [[Changes/Lovable/2026-08-13-open-projects-from-links-in-the-command-palette|Open projects from links in the command palette]]
-- 2026-08-13 · Apps and Integrations: [[Changes/Lovable/2026-08-13-build-dashboards-from-your-snowflake-semantic-views|Build dashboards from your Snowflake semantic views]]
+- 2026-08-13 · Collaboration: [[Changes/Lovable/2026-08-13-build-dashboards-from-your-snowflake-semantic-views|Build dashboards from your Snowflake semantic views]]
 - 2026-08-13 · Account and Access: [[Changes/Lovable/2026-08-13-microsoft-sign-in-for-your-app|Microsoft sign-in for your app]]
 - 2026-08-12 · Apps and Integrations: [[Changes/Lovable/2026-08-12-unpublish-several-projects-at-once|Unpublish several projects at once]]
 - 2026-08-11 · Context Window: [[Changes/Lovable/2026-08-11-readable-previews-for-attached-files|Readable previews for attached files]]
 - 2026-08-11 · Safety and Privacy: [[Changes/Lovable/2026-08-11-limit-on-free-fixes|Limit on free fixes]]
 - 2026-08-10 · Apps and Integrations: [[Changes/Lovable/2026-08-10-connect-mcp-servers-from-a-registry|Connect MCP servers from a registry]]
-- 2026-08-10 · Apps and Integrations: [[Changes/Lovable/2026-08-10-agent-integrations-for-workspace-published-apps|Agent integrations for workspace-published apps]]
+- 2026-08-10 · Account and Access: [[Changes/Lovable/2026-08-10-agent-integrations-for-workspace-published-apps|Agent integrations for workspace-published apps]]
 - 2026-08-10 · Safety and Privacy: [[Changes/Lovable/2026-08-10-security-scan-setting-removed-from-workspace-settings|Security scan setting removed from workspace settings]]
 - 2026-08-07 · Enterprise and Administration: [[Changes/Lovable/2026-08-07-unlimited-email-invites-on-paid-plans|Unlimited email invites on paid plans]]
 - 2026-08-07 · Safety and Privacy: [[Changes/Lovable/2026-08-07-trust-center-for-your-published-app|Trust Center for your published app]]
 - 2026-08-07 · Model Support: [[Changes/Lovable/2026-08-07-veo-3-1-video-models-for-your-app-s-ai-features|Veo 3.1 video models for your app's AI features]]
 - 2026-08-07 · Model Support: [[Changes/Lovable/2026-08-07-reworked-ai-model-training-settings|Reworked AI model training settings]]
-- 2026-08-06 · Model Support: [[Changes/Lovable/2026-08-06-show-the-ai-s-thinking-in-your-app|Show the AI's thinking in your app]]
+- 2026-08-06 · Interface Experience: [[Changes/Lovable/2026-08-06-show-the-ai-s-thinking-in-your-app|Show the AI's thinking in your app]]
 - 2026-08-03 · Interface Experience: [[Changes/Lovable/2026-08-03-revise-a-plan-by-highlighting-the-part-you-want-changed|Revise a plan by highlighting the part you want changed]]
 - 2026-07-31 · Apps and Integrations: [[Changes/Lovable/2026-07-31-lovable-mcp-updates|Lovable MCP updates]]
 - 2026-07-31 · Model Support: [[Changes/Lovable/2026-07-31-opt-out-of-ai-model-training|Opt out of AI model training]]
@@ -519,27 +522,27 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2026-07-30 · Editor Experience: [[Changes/Lovable/2026-07-30-change-the-owner-of-several-projects-at-once|Change the owner of several projects at once]]
 - 2026-07-29 · Apps and Integrations: [[Changes/Lovable/2026-07-29-app-chat-connectors-amazon-redshift-and-microsoft-fabric|App + chat connectors: Amazon Redshift and Microsoft Fabric]]
 - 2026-07-29 · Safety and Privacy: [[Changes/Lovable/2026-07-29-fewer-false-alarms-in-dependency-scans|Fewer false alarms in dependency scans]]
-- 2026-07-28 · Apps and Integrations: [[Changes/Lovable/2026-07-28-connect-pipedrive-in-one-click|Connect Pipedrive in one click]]
+- 2026-07-28 · Other changes: [[Changes/Lovable/2026-07-28-connect-pipedrive-in-one-click|Connect Pipedrive in one click]]
 - 2026-07-28 · Apps and Integrations: [[Changes/Lovable/2026-07-28-app-chat-connectors-google-analytics-and-xero|App + chat connectors: Google Analytics and Xero]]
 - 2026-07-28 · Apps and Integrations: [[Changes/Lovable/2026-07-28-upgrade-an-older-project-to-tanstack-start|Upgrade an older project to TanStack Start]]
-- 2026-07-27 · Apps and Integrations: [[Changes/Lovable/2026-07-27-pick-your-shopify-store-from-a-list|Pick your Shopify store from a list]]
+- 2026-07-27 · Account and Access: [[Changes/Lovable/2026-07-27-pick-your-shopify-store-from-a-list|Pick your Shopify store from a list]]
 - 2026-07-27 · Apps and Integrations: [[Changes/Lovable/2026-07-27-connect-your-app-to-posthog|Connect your app to PostHog]]
 - 2026-07-25 · Context Window: [[Changes/Lovable/2026-07-25-leaked-api-keys-are-revoked-automatically|Leaked API keys are revoked automatically]]
 - 2026-07-24 · Enterprise and Administration: [[Changes/Lovable/2026-07-24-editors-can-see-build-secret-names|Editors can see build secret names]]
 - 2026-07-24 · Account and Access: [[Changes/Lovable/2026-07-24-report-abuse-and-submit-appeals-with-guided-forms|Report abuse and submit appeals with guided forms]]
-- 2026-07-24 · Mobile and Desktop: [[Changes/Lovable/2026-07-24-open-projects-in-background-tabs-on-desktop|Open projects in background tabs on desktop]]
+- 2026-07-24 · Editor Experience: [[Changes/Lovable/2026-07-24-open-projects-in-background-tabs-on-desktop|Open projects in background tabs on desktop]]
 - 2026-07-23 · Apps and Integrations: [[Changes/Lovable/2026-07-23-recommended-connectors-in-search|Recommended connectors in search]]
 - 2026-07-23 · Apps and Integrations: [[Changes/Lovable/2026-07-23-let-your-app-s-users-connect-their-own-notion|Let your app's users connect their own Notion]]
 - 2026-07-23 · Safety and Privacy: [[Changes/Lovable/2026-07-23-payments-is-always-visible-in-your-project|Payments is always visible in your project]]
 - 2026-07-22 · Apps and Integrations: [[Changes/Lovable/2026-07-22-lovable-mcp-is-now-a-codex-plugin|Lovable MCP is now a Codex plugin]]
 - 2026-07-22 · Model Support: [[Changes/Lovable/2026-07-22-gemini-3-6-flash-is-now-the-default-model-for-your-app-s-ai|Gemini 3.6 Flash is now the default model for your app's AI]]
-- 2026-07-22 · Apps and Integrations: [[Changes/Lovable/2026-07-22-bulk-edit-your-shopify-catalog-in-one-approval|Bulk-edit your Shopify catalog in one approval]]
+- 2026-07-22 · Editor Experience: [[Changes/Lovable/2026-07-22-bulk-edit-your-shopify-catalog-in-one-approval|Bulk-edit your Shopify catalog in one approval]]
 - 2026-07-21 · Model Support: [[Changes/Lovable/2026-07-21-gemini-3-6-flash-for-your-app-s-ai-features|Gemini 3.6 Flash for your app's AI features]]
 - 2026-07-21 · Apps and Integrations: [[Changes/Lovable/2026-07-21-app-connectors-apify-and-tally|App connectors: Apify and Tally]]
-- 2026-07-21 · Interface Experience: [[Changes/Lovable/2026-07-21-invite-people-outside-your-workspace-to-an-internally-published-app|Invite people outside your workspace to an internally published app]]
+- 2026-07-21 · Account and Access: [[Changes/Lovable/2026-07-21-invite-people-outside-your-workspace-to-an-internally-published-app|Invite people outside your workspace to an internally published app]]
 - 2026-07-17 · Interface Experience: [[Changes/Lovable/2026-07-17-redesigned-workspace-menu|Redesigned workspace menu]]
 - 2026-07-16 · Apps and Integrations: [[Changes/Lovable/2026-07-16-connect-your-app-to-apollo-io|Connect your app to Apollo.io]]
-- 2026-07-16 · Apps and Integrations: [[Changes/Lovable/2026-07-16-reuse-your-workspace-identity-in-the-apps-you-build|Reuse your workspace identity in the apps you build]]
+- 2026-07-16 · Safety and Privacy: [[Changes/Lovable/2026-07-16-reuse-your-workspace-identity-in-the-apps-you-build|Reuse your workspace identity in the apps you build]]
 - 2026-07-16 · Safety and Privacy: [[Changes/Lovable/2026-07-16-choose-which-wiz-policies-run-during-security-scans|Choose which Wiz policies run during security scans]]
 - 2026-07-15 · Account and Access: [[Changes/Lovable/2026-07-15-password-reset-is-unavailable-for-accounts-without-a-password|Password reset is unavailable for accounts without a password]]
 - 2026-07-15 · Account and Access: [[Changes/Lovable/2026-07-15-email-alerts-for-sign-ins-from-a-new-device-and-country|Email alerts for sign-ins from a new device and country]]
@@ -554,12 +557,12 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2026-07-13 · Apps and Integrations: [[Changes/Lovable/2026-07-13-connect-klipy-in-one-click-no-api-key|Connect KLIPY in one click, no API key]]
 - 2026-07-13 · Pricing Model: [[Changes/Lovable/2026-07-13-functions-usage-is-now-labeled-compute|Functions usage is now labeled Compute]]
 - 2026-07-13 · Safety and Privacy: [[Changes/Lovable/2026-07-13-redesigned-settings|Redesigned settings]]
-- 2026-07-10 · Editor Experience: [[Changes/Lovable/2026-07-10-see-project-status-in-your-browser-tab|See project status in your browser tab]]
+- 2026-07-10 · Interface Experience: [[Changes/Lovable/2026-07-10-see-project-status-in-your-browser-tab|See project status in your browser tab]]
 - 2026-07-10 · Account and Access: [[Changes/Lovable/2026-07-10-sign-in-to-lovable-from-your-identity-provider-s-portal|Sign in to Lovable from your identity provider's portal]]
 - 2026-07-09 · Editor Experience: [[Changes/Lovable/2026-07-09-improved-image-gallery-in-the-files-tab|Improved image gallery in the Files tab]]
-- 2026-07-09 · Account and Access: [[Changes/Lovable/2026-07-09-workspace-invitations-expire-after-30-days|Workspace invitations expire after 30 days]]
+- 2026-07-09 · Enterprise and Administration: [[Changes/Lovable/2026-07-09-workspace-invitations-expire-after-30-days|Workspace invitations expire after 30 days]]
 - 2026-07-09 · Apps and Integrations: [[Changes/Lovable/2026-07-09-connect-bigquery-with-your-google-account|Connect BigQuery with your Google account]]
-- 2026-07-09 · Enterprise and Administration: [[Changes/Lovable/2026-07-09-enterprise-member-profiles-are-now-private-by-default|Enterprise member profiles are now private by default]]
+- 2026-07-09 · Safety and Privacy: [[Changes/Lovable/2026-07-09-enterprise-member-profiles-are-now-private-by-default|Enterprise member profiles are now private by default]]
 - 2026-07-09 · Apps and Integrations: [[Changes/Lovable/2026-07-09-approve-connector-actions-before-they-run|Approve connector actions before they run]]
 - 2026-07-09 · Apps and Integrations: [[Changes/Lovable/2026-07-09-app-connectors-dbt-semantic-layer-and-clickhouse|App connectors: dbt Semantic Layer and ClickHouse]]
 - 2026-07-08 · Enterprise and Administration: [[Changes/Lovable/2026-07-08-workspace-insights-now-on-business-plans|Workspace insights now on Business plans]]
@@ -576,7 +579,7 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2026-07-07 · Apps and Integrations: [[Changes/Lovable/2026-07-07-app-connector-github-api|App connector: GitHub API]]
 - 2026-07-07 · Interface Experience: [[Changes/Lovable/2026-07-07-reorder-folders-shared-with-you|Reorder folders shared with you]]
 - 2026-07-07 · Enterprise and Administration: [[Changes/Lovable/2026-07-07-restrict-workspace-access-by-sso-group|Restrict workspace access by SSO group]]
-- 2026-07-06 · Mobile and Desktop: [[Changes/Lovable/2026-07-06-lovable-desktop-app-is-now-on-windows|Lovable Desktop app is now on Windows]]
+- 2026-07-06 · Apps and Integrations: [[Changes/Lovable/2026-07-06-lovable-desktop-app-is-now-on-windows|Lovable Desktop app is now on Windows]]
 - 2026-07-06 · Account and Access: [[Changes/Lovable/2026-07-06-recover-access-when-an-sso-provider-is-removed|Recover access when an SSO provider is removed]]
 - 2026-07-03 · Enterprise and Administration: [[Changes/Lovable/2026-07-03-workspace-admins-and-owners-can-transfer-projects-again|Workspace admins and owners can transfer projects again]]
 - 2026-07-02 · Apps and Integrations: [[Changes/Lovable/2026-07-02-app-connector-wordpress-self-hosted|App connector: WordPress (self-hosted)]]
@@ -585,9 +588,9 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2026-06-30 · Enterprise and Administration: [[Changes/Lovable/2026-06-30-project-monitoring-beta|Project monitoring (Beta)]]
 - 2026-06-30 · Reliability and Performance: [[Changes/Lovable/2026-06-30-faster-ai-responses-in-your-app-with-openai-priority-processing|Faster AI responses in your app with OpenAI priority processing]]
 - 2026-06-29 · Safety and Privacy: [[Changes/Lovable/2026-06-29-set-a-default-data-hosting-region-for-new-projects|Set a default data hosting region for new projects]]
-- 2026-06-29 · Mobile and Desktop: [[Changes/Lovable/2026-06-29-fewer-taps-to-attach-images-on-mobile|Fewer taps to attach images on mobile]]
+- 2026-06-29 · Interface Experience: [[Changes/Lovable/2026-06-29-fewer-taps-to-attach-images-on-mobile|Fewer taps to attach images on mobile]]
 - 2026-06-29 · Apps and Integrations: [[Changes/Lovable/2026-06-29-app-connector-x|App connector: X]]
-- 2026-06-26 · Enterprise and Administration: [[Changes/Lovable/2026-06-26-8-hour-session-option-for-enforced-sso|8-hour session option for enforced SSO]]
+- 2026-06-26 · Account and Access: [[Changes/Lovable/2026-06-26-8-hour-session-option-for-enforced-sso|8-hour session option for enforced SSO]]
 - 2026-06-26 · Apps and Integrations: [[Changes/Lovable/2026-06-26-app-connectors-klipy-and-logo-dev|App connectors: KLIPY and Logo.dev]]
 - 2026-06-26 · Interface Experience: [[Changes/Lovable/2026-06-26-search-the-template-and-design-system-pickers|Search the template and design system pickers]]
 - 2026-06-26 · Collaboration: [[Changes/Lovable/2026-06-26-comments-in-shared-app-previews|Comments in shared app previews]]
@@ -598,7 +601,7 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2026-06-24 · Apps and Integrations: [[Changes/Lovable/2026-06-24-lovable-mcp-updates|Lovable MCP updates]]
 - 2026-06-23 · Collaboration: [[Changes/Lovable/2026-06-23-a-more-compact-show-toolbar-button|A more compact Show toolbar button]]
 - 2026-06-23 · Safety and Privacy: [[Changes/Lovable/2026-06-23-restrict-external-collaborators-without-enforcing-sso|Restrict external collaborators without enforcing SSO]]
-- 2026-06-23 · Apps and Integrations: [[Changes/Lovable/2026-06-23-set-up-okta-sso-and-scim-from-the-okta-app-catalog|Set up Okta SSO and SCIM from the Okta app catalog]]
+- 2026-06-23 · Enterprise and Administration: [[Changes/Lovable/2026-06-23-set-up-okta-sso-and-scim-from-the-okta-app-catalog|Set up Okta SSO and SCIM from the Okta app catalog]]
 - 2026-06-23 · Enterprise and Administration: [[Changes/Lovable/2026-06-23-workspace-insights-for-enterprise-governance|Workspace insights for Enterprise governance]]
 - 2026-06-22 · Image Generation: [[Changes/Lovable/2026-06-22-better-standard-image-generation-while-building|Better standard image generation while building]]
 - 2026-06-22 · Apps and Integrations: [[Changes/Lovable/2026-06-22-aikido-penetration-testing-is-now-available-on-all-plans|Aikido penetration testing is now available on all plans]]
@@ -640,7 +643,7 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2026-06-02 · Collaboration: [[Changes/Lovable/2026-06-02-cleaner-project-collaborator-icons|Cleaner project collaborator icons]]
 - 2026-06-01 · Safety and Privacy: [[Changes/Lovable/2026-06-01-scheduled-security-scans-enterprise|Scheduled security scans (Enterprise)]]
 - 2026-06-01 · Safety and Privacy: [[Changes/Lovable/2026-06-01-security-scan-profiles|Security scan profiles]]
-- 2026-06-01 · Safety and Privacy: [[Changes/Lovable/2026-06-01-improvements-and-bug-fixes|Improvements and bug fixes]]
+- 2026-06-01 · Account and Access: [[Changes/Lovable/2026-06-01-improvements-and-bug-fixes|Improvements and bug fixes]]
 - 2026-06-01 · Safety and Privacy: [[Changes/Lovable/2026-06-01-automatic-fixes-for-basic-scan-findings|Automatic fixes for Basic scan findings]]
 - 2026-06-01 · Apps and Integrations: [[Changes/Lovable/2026-06-01-app-connector-salesforce|App connector: Salesforce]]
 - 2026-05-29 · Collaboration: [[Changes/Lovable/2026-05-29-more-consistent-project-action-buttons|More consistent project action buttons]]
@@ -660,26 +663,26 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2026-05-21 · Model Support: [[Changes/Lovable/2026-05-21-gemini-3-5-flash-for-ai-features-in-your-app|Gemini 3.5 Flash for AI features in your app]]
 - 2026-05-18 · Apps and Integrations: [[Changes/Lovable/2026-05-18-chat-with-lovable-in-telegram|Chat with Lovable in Telegram]]
 - 2026-05-18 · Apps and Integrations: [[Changes/Lovable/2026-05-18-improved-github-integration|Improved GitHub integration]]
-- 2026-05-18 · Apps and Integrations: [[Changes/Lovable/2026-05-18-tanstack-start-is-now-the-default-for-new-apps|TanStack Start is now the default for new apps]]
+- 2026-05-18 · Model Support: [[Changes/Lovable/2026-05-18-tanstack-start-is-now-the-default-for-new-apps|TanStack Start is now the default for new apps]]
 - 2026-05-18 · Image Generation: [[Changes/Lovable/2026-05-18-improvements-and-bug-fixes|Improvements and bug fixes]]
 - 2026-05-18 · Interface Experience: [[Changes/Lovable/2026-05-18-github-button-in-editor-top-navigation-the-github-https-docs-lovable-dev-integra|GitHub button in editor top…]]
 - 2026-05-18 · Safety and Privacy: [[Changes/Lovable/2026-05-18-admin-and-security-updates|Admin and security updates]]
 - 2026-05-18 · Apps and Integrations: [[Changes/Lovable/2026-05-18-app-connectors-airtable-attention-brevo-google-search-console-granola-mailgun-no|App connectors: Airtable, Attention, Brevo, Google Search Console, Granola, Mailgun…]]
-- 2026-05-18 · Mobile and Desktop: [[Changes/Lovable/2026-05-18-lovable-mobile-app|Lovable mobile app]]
+- 2026-05-18 · Agent Mode: [[Changes/Lovable/2026-05-18-lovable-mobile-app|Lovable mobile app]]
 - 2026-05-18 · Editor Experience: [[Changes/Lovable/2026-05-18-seo-and-ai-search|SEO and AI search]]
 - 2026-05-18 · Accessibility and Localization: [[Changes/Lovable/2026-05-18-workspace-skills|Workspace skills]]
 - 2026-05-18 · Context Window: [[Changes/Lovable/2026-05-18-draw-on-images|Draw on images]]
-- 2026-05-18 · Agent Mode: [[Changes/Lovable/2026-05-18-build-and-plan-mode-switch|Build and Plan mode switch]]
+- 2026-05-18 · Other changes: [[Changes/Lovable/2026-05-18-build-and-plan-mode-switch|Build and Plan mode switch]]
 - 2026-05-18 · Model Support: [[Changes/Lovable/2026-05-18-lovable-ai-models-for-app-features|Lovable AI models for app features]]
 - 2026-05-18 · Safety and Privacy: [[Changes/Lovable/2026-05-18-wiz-security-scanning|Wiz security scanning]]
 - 2026-05-18 · Memory and Personalization: [[Changes/Lovable/2026-05-18-security-memory|Security memory]]
 - 2026-05-18 · Reliability and Performance: [[Changes/Lovable/2026-05-18-speed-tab-the-standalone-speed-tab-has-been-removed-speed-and-lighthouse-checks|Speed tab. The standalone Speed tab has been removed]]
 - 2026-05-18 · Apps and Integrations: [[Changes/Lovable/2026-05-18-chat-connectors-heygen|Chat connectors: HeyGen]]
 - 2026-05-18 · Apps and Integrations: [[Changes/Lovable/2026-05-18-lovable-mcp-server-research-preview|Lovable MCP server (research preview)]]
-- 2026-04-24 · Mobile and Desktop: [[Changes/Lovable/2026-04-24-lovable-desktop-app|Lovable desktop app]]
+- 2026-04-24 · Apps and Integrations: [[Changes/Lovable/2026-04-24-lovable-desktop-app|Lovable desktop app]]
 - 2026-04-24 · Enterprise and Administration: [[Changes/Lovable/2026-04-24-workspace-provisioning|Workspace provisioning]]
 - 2026-04-24 · Apps and Integrations: [[Changes/Lovable/2026-04-24-chat-connectors-sentry-mcp|Chat connectors: Sentry MCP]]
-- 2026-04-24 · Apps and Integrations: [[Changes/Lovable/2026-04-24-saml-2-0-single-sign-on-for-your-apps|SAML 2.0 single sign-on for your apps]]
+- 2026-04-24 · Account and Access: [[Changes/Lovable/2026-04-24-saml-2-0-single-sign-on-for-your-apps|SAML 2.0 single sign-on for your apps]]
 - 2026-04-24 · Apps and Integrations: [[Changes/Lovable/2026-04-24-productivity-app-connectors-google-workspace-microsoft-365|Productivity app connectors: Google Workspace, Microsoft 365]]
 - 2026-04-24 · Editor Experience: [[Changes/Lovable/2026-04-24-labs-tab-the-labs-tab-has-been-removed-from-settings-github-branch-switching-is|Labs tab. The Labs tab has been removed from settings]]
 - 2026-04-24 · Model Support: [[Changes/Lovable/2026-04-24-knowledge-and-content-app-connectors-fireflies-gemini-enterprise-wordpress|Knowledge and content app connectors: Fireflies, Gemini Enterprise, WordPress]]
@@ -791,14 +794,14 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2025-11-26 · Safety and Privacy: [[Changes/Lovable/2025-11-26-improved-share-invite-experience|Improved share & invite experience]]
 - 2025-11-26 · Interface Experience: [[Changes/Lovable/2025-11-26-better-reverts-and-ability-to-edit-and-revert-your-messages|Better reverts and ability to edit and revert your messages]]
 - 2025-11-26 · Context Window: [[Changes/Lovable/2025-11-26-chat-suggestions|Chat suggestions]]
-- 2025-11-26 · Account and Access: [[Changes/Lovable/2025-11-26-temporary-education-logins|Temporary education logins]]
+- 2025-11-26 · Other changes: [[Changes/Lovable/2025-11-26-temporary-education-logins|Temporary education logins]]
 - 2025-11-26 · Image Generation: [[Changes/Lovable/2025-11-26-ai-powered-image-generation-in-visual-edits|AI-powered image generation in Visual edits]]
 - 2025-11-26 · Pricing Model: [[Changes/Lovable/2025-11-26-low-credit-alert|Low credit alert]]
 - 2025-11-26 · Image Generation: [[Changes/Lovable/2025-11-26-design-view|Design view]]
 - 2025-11-26 · Apps and Integrations: [[Changes/Lovable/2025-11-26-shopify-integration-improvements|Shopify integration improvements]]
 - 2025-11-05 · Apps and Integrations: [[Changes/Lovable/2025-11-05-lovable-shopify-integration|Lovable × Shopify Integration]]
 - 2025-11-05 · Mobile and Desktop: [[Changes/Lovable/2025-11-05-desktop-notifications|Desktop notifications]]
-- 2025-11-05 · Enterprise and Administration: [[Changes/Lovable/2025-11-05-workspace-only-publishing-business-enterprise-plans|Workspace-only publishing (Business & Enterprise plans)]]
+- 2025-11-05 · Account and Access: [[Changes/Lovable/2025-11-05-workspace-only-publishing-business-enterprise-plans|Workspace-only publishing (Business & Enterprise plans)]]
 - 2025-11-05 · Collaboration: [[Changes/Lovable/2025-11-05-request-access-to-private-projects|Request access to private projects]]
 - 2025-11-05 · Other changes: [[Changes/Lovable/2025-11-05-3-other-changes-in-lovable-updates-2025-11-05|3 other changes in Lovable updates — 2025-11-05]]
 - 2025-11-05 · Agent Mode: [[Changes/Lovable/2025-11-05-show-the-agent-what-you-mean|Show the agent what you mean]]
@@ -811,14 +814,14 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2025-10-06 · Safety and Privacy: [[Changes/Lovable/2025-10-06-better-workspace-management|Better workspace management]]
 - 2025-10-06 · Apps and Integrations: [[Changes/Lovable/2025-10-06-stripe-integration|Stripe integration]]
 - 2025-10-06 · Voice and Audio: [[Changes/Lovable/2025-10-06-voice-mode|Voice mode]]
-- 2025-10-06 · Apps and Integrations: [[Changes/Lovable/2025-10-06-turn-your-files-into-apps|Turn your files into apps]]
+- 2025-10-06 · Presentation Creation: [[Changes/Lovable/2025-10-06-turn-your-files-into-apps|Turn your files into apps]]
 - 2025-10-06 · Account and Access: [[Changes/Lovable/2025-10-06-lovable-cloud|Lovable Cloud]]
 - 2025-09-01 · Pricing Model: [[Changes/Lovable/2025-09-01-flexible-plan-management|Flexible plan management]]
 - 2025-09-01 · Editor Experience: [[Changes/Lovable/2025-09-01-workspace-viewer-role-pro|Workspace viewer role (Pro+)]]
 - 2025-09-01 · Reliability and Performance: [[Changes/Lovable/2025-09-01-your-new-lovable-inbox|Your new Lovable Inbox]]
 - 2025-09-01 · Reliability and Performance: [[Changes/Lovable/2025-09-01-clearer-error-feedback|Clearer error feedback]]
 - 2025-09-01 · Safety and Privacy: [[Changes/Lovable/2025-09-01-security-upgrades|Security upgrades]]
-- 2025-09-01 · Apps and Integrations: [[Changes/Lovable/2025-09-01-smarter-seo-for-new-apps|Smarter SEO for new apps]]
+- 2025-09-01 · Agent Mode: [[Changes/Lovable/2025-09-01-smarter-seo-for-new-apps|Smarter SEO for new apps]]
 - 2025-09-01 · Editor Experience: [[Changes/Lovable/2025-09-01-track-your-edits-streaks|Track your edits + streaks]]
 - 2025-08-11 · Context Window: [[Changes/Lovable/2025-08-11-reconnecting-orgs-with-invalid-tokens-is-now-seamless|Reconnecting orgs with invalid tokens is now seamless]]
 - 2025-08-11 · Editor Experience: [[Changes/Lovable/2025-08-11-upgraded-people-tab|Upgraded people tab]]
@@ -831,7 +834,7 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2025-08-11 · Apps and Integrations: [[Changes/Lovable/2025-08-11-real-time-analytics-on-your-lovable-apps|Real-time analytics on your Lovable apps]]
 - 2025-08-11 · Other changes: [[Changes/Lovable/2025-08-11-you-can-now-disconnect-a-project-from-legacy-supabase-when-disconnecting-the-org|Disconnect a project from legacy Supabase when disconnecting the org]]
 - 2025-08-11 · Collaboration: [[Changes/Lovable/2025-08-11-project-invites-workflow|Project invites workflow]]
-- 2025-08-11 · Enterprise and Administration: [[Changes/Lovable/2025-08-11-lovable-business-plan|Lovable Business plan]]
+- 2025-08-11 · Safety and Privacy: [[Changes/Lovable/2025-08-11-lovable-business-plan|Lovable Business plan]]
 - 2025-06-26 · Mobile and Desktop: [[Changes/Lovable/2025-06-26-improvements|Improvements]]
 - 2025-06-26 · Collaboration: [[Changes/Lovable/2025-06-26-spotlight|Spotlight]]
 - 2025-06-04 · Safety and Privacy: [[Changes/Lovable/2025-06-04-security|Security]]
@@ -870,7 +873,7 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2025-02-12 · Model Support: [[Changes/Lovable/2025-02-12-increased-capacity-for-llm-calls-reducing-the-risk-of-mid-process-rate-limits|Increased capacity for LLM calls, reducing the risk of mid-process rate limits]]
 - 2025-02-07 · Reliability and Performance: [[Changes/Lovable/2025-02-07-from-python-to-go-https-lovable-dev-blog-from-python-to-go-for-stability-respons|From Python to Go((source link) for stability…]]
 - 2025-01-28 · Apps and Integrations: [[Changes/Lovable/2025-01-28-support-for-resend-has-improved-with-the-transition-to-the-node-sdk|Support for Resend has improved with the transition to the Node SDK]]
-- 2025-01-28 · Account and Access: [[Changes/Lovable/2025-01-28-when-creating-signup-and-login-flows-lovable-builds-custom-authentication-uis-ta|When creating signup and login flows, Lovable builds custom authentication UIs…]]
+- 2025-01-28 · Artifact Creation: [[Changes/Lovable/2025-01-28-when-creating-signup-and-login-flows-lovable-builds-custom-authentication-uis-ta|When creating signup and login flows, Lovable builds custom authentication UIs…]]
 - 2025-01-18 · Safety and Privacy: [[Changes/Lovable/2025-01-18-sandbox-issues-are-resolved-and-the-service-is-fully-operational-again|Sandbox issues are resolved, and the service is fully operational again]]
 - 2025-01-06 · Apps and Integrations: [[Changes/Lovable/2025-01-06-github-integration-outage-https-lovable-dev-news-github-incident-2025-01-02|GitHub Integration Outage((source link)]]
 - 2025-01-06 · Editor Experience: [[Changes/Lovable/2025-01-06-edit-with-lovable-badge-enabled-for-all-users|“Edit with Lovable” Badge enabled for all users]]

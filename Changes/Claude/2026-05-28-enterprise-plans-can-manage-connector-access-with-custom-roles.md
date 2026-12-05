@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 5a37025fd7499b93d09b4d216fbc65f458dd52b6d22b184285678d306947220d
+machine_hash: 995e99b2d9d7f5ac4767269956b8810dee4d2e67800940da9919e54a73d1a1bf
 product: claude
 product_name: Claude
 record:
@@ -64,6 +64,8 @@ type: change
 # Enterprise plans can manage connector access with custom roles
 
 **Claude** · 2026-05-28 · [[Themes/apps-integrations|Apps and Integrations]] · Launch · [Official source](https://support.claude.com/en/articles/12138966-release-notes#h_a467350ea5) · from [[Releases/Claude/claude-2026-05-28-2026-05-28-4c96572a|Claude updates — 2026-05-28]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -88,7 +90,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

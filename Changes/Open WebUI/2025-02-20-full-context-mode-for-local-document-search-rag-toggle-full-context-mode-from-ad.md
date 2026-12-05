@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 10044a7c122fce8b6526eeac46c3548f0935e1fc05c9013804dbc54b512f0a15
+machine_hash: c9bbaae28bbcfd24b869e87dcdcfffcd3137cc2778afb51361f0d34db316e5be
 product: open-webui
 product_name: Open WebUI
 record:
@@ -61,10 +61,10 @@ record:
   title: "**\U0001F4C4 Full Context Mode for Local Document Search (RAG)**"
   type: change
 related_changes:
+- '[[Changes/LM Studio/2025-02-18-use-the-new-visualize-accepted-draft-tokens-feature-to-watch-speculative-decodin|Use
+  the new "Visualize accepted draft tokens" feature to watch speculative decoding…]]'
 - '[[Changes/Cline/2025-02-19-new-advanced-setting-to-disable-the-browser-tool-improved-support-for-aws-bedroc|New
   advanced setting to disable the browser tool, improved support for AWS Bedrock…]]'
-- '[[Changes/Cursor/2025-02-19-ui-refresh-phase-one-of-a-fresh-coat-of-paint-with-new-default-cursor-themes-des|UI
-  refresh: Phase one of a fresh coat of paint with new default Cursor themes…]]'
 - '[[Changes/Gemini/2025-02-20-document-upload-is-now-available-to-all-gemini-users|Document
   upload is now available to all Gemini users]]'
 source_release: '[[Releases/Open WebUI/open-webui-2025-02-20-v0-5-15-github-201382514-b512c8e3|open-webui-2025-02-20-v0-5-15-github-201382514-b512c8e3]]'
@@ -78,6 +78,8 @@ type: change
 # **📄 Full Context Mode for Local Document Search (RAG)**
 
 **Open WebUI** · 2025-02-20 · [[Themes/context-window|Context Window]] · [Official source](https://github.com/open-webui/open-webui/releases/tag/v0.5.15) · from [[Releases/Open WebUI/open-webui-2025-02-20-v0-5-15-github-201382514-b512c8e3|v0.5.15]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -106,7 +108,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

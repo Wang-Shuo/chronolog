@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: e1dba9af11c4941acb0a2ea9ed27a8ae72e9399b157c920e14bd65ae6f9ce64d
+machine_hash: aaa30da738909441d29be43616197ca29c927247a820f2b7135ecb62bdd79792
 product: dify
 product_name: Dify
 record:
@@ -63,6 +63,8 @@ type: change
 # Synced FileUploader context with props to fix inconsistent file parameters in cached…
 
 **Dify** · 2025-09-29 · [[Themes/context-window|Context Window]] · [Official source](https://github.com/langgenius/dify/releases/tag/1.9.1) · from [[Releases/Dify/dify-2025-09-29-1-9-1-github-250763685-c4c319df|v1.9.1 – 1,000 Contributors, Infinite Gratitude]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -94,7 +96,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

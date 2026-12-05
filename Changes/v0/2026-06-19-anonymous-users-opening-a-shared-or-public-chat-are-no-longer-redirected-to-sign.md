@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 4487dd2ac42e77030f4c40813a9397260165b25e6aa7381f723aed1c2665f8f7
+machine_hash: e7184e8d3c45708e2f9a846d1037e30c7c5c6c4a21fdba31efaf6c00ccf59387
 product: v0
 product_name: v0
 record:
@@ -45,10 +45,10 @@ record:
     to sign…
   type: change
 related_changes:
+- '[[Changes/OpenCode/2026-06-17-2-account-and-access-changes-in-v1-17-8|2 Account
+  and Access changes in v1.17.8]]'
 - '[[Changes/Codex CLI/2026-06-18-28257-support-staging-oauth-client-id-overrides-apanasenko-oai|♯28257
   Support staging OAuth client ID overrides @apanasenko-oai]]'
-- '[[Changes/Kimi Code/2026-06-18-redesign-the-web-oauth-login-dialog-so-the-order-of-steps-is-unambiguous|Redesign
-  the web OAuth login dialog so the order of steps is unambiguous]]'
 - '[[Changes/Devin/2026-06-19-gitlab-user-identity-linking|GitLab User Identity Linking]]'
 source_release: '[[Releases/v0/v0-2026-06-19-2026-06-19-ff036602|v0-2026-06-19-2026-06-19-ff036602]]'
 source_type: v0_changelog
@@ -62,6 +62,8 @@ type: change
 # Anonymous users opening a shared or public chat are no longer redirected to sign…
 
 **v0** · 2026-06-19 · [[Themes/account-access|Account and Access]] · [Official source](https://v0.app/changelog#2026-06-19) · from [[Releases/v0/v0-2026-06-19-2026-06-19-ff036602|Annotations mode, in-form questions, and wallet checkout]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -74,7 +76,7 @@ type: change
 ## Also in this release
 
 - [[Changes/v0/2026-06-19-responding-to-an-agent-prompt-for-an-environment-variable-permission-question-or|Responding to an agent prompt for an environment variable, permission, question…]] · Safety and Privacy
-- [[Changes/v0/2026-06-19-annotations-mode-lets-you-click-elements-in-the-preview-to-drop-numbered-comment|Annotations mode lets you click elements in the preview to drop numbered comments…]] · Agent Mode
+- [[Changes/v0/2026-06-19-annotations-mode-lets-you-click-elements-in-the-preview-to-drop-numbered-comment|Annotations mode lets you click elements in the preview to drop numbered comments…]] · Interface Experience
 - [[Changes/v0/2026-06-19-removed-the-enhance-prompt-button-from-the-composer-since-the-models-ask-clarify|Removed the Enhance Prompt button from the composer, since the models ask clarifying…]] · Model Support
 - [[Changes/v0/2026-06-19-inspect-on-vercel-and-analytics-stay-disabled-until-a-deployment-has-an-inspecto|Inspect on Vercel and Analytics stay disabled until a deployment has an inspector…]] · Editor Experience
 - [[Changes/v0/2026-06-19-4-collaboration-changes-in-annotations-mode-in-form-questions|4 Collaboration changes in Annotations mode, in-form questions…]] · Collaboration
@@ -93,7 +95,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

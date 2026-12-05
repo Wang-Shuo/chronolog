@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: f3764909653231aef3053455e0fe7b915a9511e23500263c201c921af5b9cf90
+machine_hash: ea2f753f6c7a44681c0f1b9d6bbef564470c5f7ad18cdbe042f0bb35fe8786f2
 product: lm-studio
 product_name: LM Studio
 record:
@@ -56,6 +56,8 @@ type: change
 # Security hardening
 
 **LM Studio** · 2026-06-08 · [[Themes/safety-privacy|Safety and Privacy]] · [Official source](https://lmstudio.ai/changelog/lmstudio/lmstudio-v0.4.16) · from [[Releases/LM Studio/lm-studio-2026-06-08-0-4-16-1cb33f2a|LM Studio 0.4.16]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -83,7 +85,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: c7bbadb90082ae1b2c2e2061022b366a30904d153edd64842675481ffb9b1da9
+machine_hash: 6fa56cafbbc678ad4c31dfa7aa363c3c10969501f66ca77374ad293decdd73cf
 product: notion
 product_name: Notion
 record:
@@ -61,6 +61,8 @@ type: change
 # Database views that are grouped by the select , status , multi-select , person…
 
 **Notion** · 2024-06-11 · [[Themes/reliability-performance|Reliability and Performance]] · [Official source](https://www.notion.com/releases/2024-06-11) · from [[Releases/Notion/notion-2024-06-11-https-www-notion-com-releases-2024-06-11-cf9f7bb3|Notion 2.40: Home with calendar, navigate content, and organize your sidebar]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -88,7 +90,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

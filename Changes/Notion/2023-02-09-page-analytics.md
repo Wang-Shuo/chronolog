@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 68dac4401e15d06015026994d2fcd473c7d92afcf9d8f41014d06ed484294cb4
+machine_hash: 8908a3f675764c5b93d3a0313a8f3003ffb3b697b955a83a1549378f3a59a02c
 product: notion
 product_name: Notion
 record:
@@ -57,8 +57,8 @@ record:
   title: Page Analytics
   type: change
 related_changes:
-- '[[Changes/Descript/2023-01-23-made-it-easier-to-apply-changes-from-one-scene-to-all-scenes-that-a-layer-spans|Made
-  it easier to apply changes from one scene to all scenes that a layer spans]]'
+- '[[Changes/Descript/2023-01-23-moved-how-you-enable-audio-only-multitrack-recording-the-recorder-previously-had|Moved
+  how you enable audio-only multitrack recording]]'
 - '[[Changes/Descript/2023-02-06-the-jump-to-markers-menu-is-now-on-the-top-right-of-the-script-when-you-add-mark|The
   "Jump to markers" menu is now on the top right of the Script when you add…]]'
 - '[[Changes/ChatGPT/2023-02-09-as-we-recently-announced-our-plus-plan-comes-with-early-access-to-new-experiment-0e68f2|As
@@ -74,6 +74,8 @@ type: change
 # Page Analytics
 
 **Notion** · 2023-02-09 · [[Themes/interface-experience|Interface Experience]] · Launch · [Official source](https://www.notion.com/releases/2023-02-09) · from [[Releases/Notion/notion-2023-02-09-https-www-notion-com-releases-2023-02-09-cab04881|Notion 2.20, now with page and workspace analytics]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -103,7 +105,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

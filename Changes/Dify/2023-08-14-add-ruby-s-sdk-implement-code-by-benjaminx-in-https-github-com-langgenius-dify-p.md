@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 190936082903b7864ecf4357b5f9a5f033faa38194bd9742d2af86093af34be4
+machine_hash: dfe13eb4550a7804d0821eef1a71ede56655c0d98517d3b900ba1d44e173b5b6
 product: dify
 product_name: Dify
 record:
@@ -43,10 +43,10 @@ record:
   title: Add Ruby's SDK implement code
   type: change
 related_changes:
+- '[[Changes/Cursor/2023-07-28-more-robust-extension-handling-you-can-now-use-pre-release-extensions-again|More
+  robust extension handling]]'
 - '[[Changes/Notion/2023-08-08-new-integrations-and-integration-gallery|New integrations
   and integration gallery]]'
-- '[[Changes/Raycast/2023-08-09-root-search-improved-app-running-indicator-to-properly-differentiate-between-app|Root
-  Search : Improved app running indicator to properly differentiate between apps…]]'
 - "[[Changes/Ollama/2023-08-10-ollama-langchain-integration-https-python-langchain-com-docs-integrations-llms-o|Ollama
   \U0001F99C️\U0001F517 LangChain…]]"
 source_release: '[[Releases/Dify/dify-2023-08-14-0-3-13-github-117129126-94656171|dify-2023-08-14-0-3-13-github-117129126-94656171]]'
@@ -60,6 +60,8 @@ type: change
 # Add Ruby's SDK implement code
 
 **Dify** · 2023-08-14 · [[Themes/apps-integrations|Apps and Integrations]] · [Official source](https://github.com/langgenius/dify/releases/tag/0.3.13) · from [[Releases/Dify/dify-2023-08-14-0-3-13-github-117129126-94656171|Version 0.3.13]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,7 +88,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: edbb3c5a54edd06e0664514e79bded0775cf68990ca3283d5a31f3bd79ea7462
+machine_hash: c57b98388ea0f7b6df56a334edbfbe5fbd308855338b4034ec39e5343495f0f0
 product: opencode
 product_name: OpenCode
 record:
@@ -59,6 +59,8 @@ type: change
 # Core Fix Azure Anthropic model resolution when using the Anthropic SDK
 
 **OpenCode** · 2026-05-04 · [[Themes/model-support|Model Support]] · [Official source](https://opencode.ai/changelog/v1.14.34) · from [[Releases/OpenCode/opencode-2026-05-04-v1-14-34-e9ee3a7c|v1.14.34]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -90,7 +92,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

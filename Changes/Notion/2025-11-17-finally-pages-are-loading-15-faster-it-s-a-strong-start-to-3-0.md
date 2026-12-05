@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 075bbd88f8c6a580630675cefdc4e274729180cc6aaac41a0a6afb2e512296ad
+machine_hash: 26f2123bdc64fb7575b5aac48188174b454c02ae5d31cab4ba4c2b9f50cc79ed
 product: notion
 product_name: Notion
 record:
@@ -58,6 +58,8 @@ type: change
 # Finally, pages are loading 15% faster
 
 **Notion** · 2025-11-17 · [[Themes/reliability-performance|Reliability and Performance]] · [Official source](https://www.notion.com/releases/2025-11-17) · from [[Releases/Notion/notion-2025-11-17-https-www-notion-com-releases-2025-11-17-54454143|Notion 3.1]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -70,7 +72,7 @@ type: change
 ## Also in this release
 
 - [[Changes/Notion/2025-11-17-meeting-notes-also-got-its-biggest-upgrade-including-a-new-home-in-your-sidebar|Meeting notes also got its biggest upgrade, including a new home in your sidebar]] · Meeting Notes
-- [[Changes/Notion/2025-11-17-create-a-two-way-sync-with-notion-calendar-and-your-databases-now-you-can-edit-t|Create a two-way sync with Notion Calendar and your databases!]] · Editor Experience
+- [[Changes/Notion/2025-11-17-create-a-two-way-sync-with-notion-calendar-and-your-databases-now-you-can-edit-t|Create a two-way sync with Notion Calendar and your databases!]] · Apps and Integrations
 - [[Changes/Notion/2025-11-17-your-calendar-is-now-searchable|Your calendar is now searchable]] · Agent Mode
 - [[Changes/Notion/2025-11-17-stay-on-the-lookout-for-seasonal-agent-accessories-like-these-for-halloween|Stay on the lookout for seasonal Agent accessories— like these for Halloween!]] · Agent Mode
 - [[Changes/Notion/2025-11-17-get-the-full-context-from-meeting-summaries|Get the full context from meeting summaries]] · Meeting Notes
@@ -95,7 +97,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

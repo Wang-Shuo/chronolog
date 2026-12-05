@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: e0cdf56f850f9cd2c4577cab049492143095a7f62fce9a7287ab44ebba5d4802
+machine_hash: 5f3caf250fb66291019fc18b30cd3195abb6cd90549a2200986257a1a645074c
 product: synthesia
 product_name: Synthesia
 record:
@@ -60,6 +60,8 @@ type: change
 # Voice Cloning: your voice in 29 languages
 
 **Synthesia** · 2024-05-07 · [[Themes/voice|Voice and Audio]] · [Official source](https://www.synthesia.io/updates/voice-cloning-your-voice-in-29-languages) · from [[Releases/Synthesia/synthesia-2024-05-07-https-www-synthesia-io-updates-voice-cloning-your-voice-in-29-la-69945fc6|Voice Cloning: your voice in 29 languages]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -82,7 +84,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 5901a799acac31eebaa7e890a2c596e31d37adbf462735502819f32c1bc6e1bb
+machine_hash: 3480b65a57cb3744d90f69f4c1a1c375c92a8d780db71ec97abdebf48d3903d5
 product: github-copilot-cli
 product_name: GitHub Copilot CLI
 record:
@@ -42,11 +42,9 @@ record:
   title: 2 Agent Mode changes in v1.0.67
   type: change
 related_changes:
+- '[[Changes/ElevenLabs/2026-06-29-elevenagents|ElevenAgents]]'
+- '[[Changes/ElevenLabs/2026-06-29-elevenagents-a80e26|ElevenAgents]]'
 - '[[Changes/ElevenLabs/2026-06-29-elevenagents-d1c29a|ElevenAgents]]'
-- '[[Changes/Kimi Code/2026-06-29-add-kimi-code-custom-headers-for-custom-outbound-llm-request-headers-and-send-th|Add
-  KIMI_CODE_CUSTOM_HEADERS for custom outbound LLM request headers, and send…]]'
-- "[[Changes/Open WebUI/2026-06-29-client-user-agent-forwarded-to-model-backends-the-browser-s-user-agent-is-now-pa|\U0001FAAA
-  Client User-Agent forwarded to model backends. The browser's User-Agent is now…]]"
 source_release: '[[Releases/GitHub Copilot CLI/github-copilot-cli-2026-06-30-v1-0-67-github-347129452-cdc0d10f|github-copilot-cli-2026-06-30-v1-0-67-github-347129452-cdc0d10f]]'
 source_type: github_releases
 theme: agent-mode
@@ -58,6 +56,8 @@ type: change
 # 2 Agent Mode changes in v1.0.67
 
 **GitHub Copilot CLI** · 2026-06-30 · [[Themes/agent-mode|Agent Mode]] · Digest · [Official source](https://github.com/github/copilot-cli/releases/tag/v1.0.67) · from [[Releases/GitHub Copilot CLI/github-copilot-cli-2026-06-30-v1-0-67-github-347129452-cdc0d10f|1.0.67]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -85,14 +85,14 @@ Source: https://github.com/github/copilot-cli/releases/tag/v1.0.67
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Agent Mode
 
-- Earlier: 2026-06-29 · Open WebUI · [[Changes/Open WebUI/2026-06-29-client-user-agent-forwarded-to-model-backends-the-browser-s-user-agent-is-now-pa|🪪 Client User-Agent forwarded to model backends. The browser's User-Agent is now…]]
+- Earlier: 2026-06-29 · ElevenLabs · [[Changes/ElevenLabs/2026-06-29-elevenagents-d1c29a|ElevenAgents]]
 - Later: 2026-06-30 · GitHub Copilot CLI · [[Changes/GitHub Copilot CLI/2026-06-30-8-agent-mode-changes-in-v1-0-66|8 Agent Mode changes in v1.0.66]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

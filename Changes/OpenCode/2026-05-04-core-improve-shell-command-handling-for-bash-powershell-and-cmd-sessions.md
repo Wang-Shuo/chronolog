@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 62cc3ee6e159ca6f8fe3c6623c05b378afa0b59977cec87d8236273948aa95b2
+machine_hash: 84809639c87f9de7c2d8a0e2fa8a7cc32aca943d9bdc1f7541aa3baab62c2a98
 product: opencode
 product_name: OpenCode
 record:
@@ -43,7 +43,8 @@ record:
 related_changes:
 - '[[Changes/Replit/2026-05-01-create-full-slide-decks-with-agent|Create full Slide
   Decks with Agent]]'
-- '[[Changes/Replit/2026-05-01-agent|Agent]]'
+- '[[Changes/Replit/2026-05-01-replit-app-monitoring-keeps-an-eye-on-your-published-apps|Replit
+  App Monitoring keeps an eye on your published apps]]'
 - '[[Changes/Claude Code/2026-05-04-auto-mode-when-the-classifier-can-t-evaluate-an-action-the-error-now-includes-a|Auto
   mode: when the classifier can''t evaluate an action, the error now includes…]]'
 source_release: '[[Releases/OpenCode/opencode-2026-05-04-v1-14-34-e9ee3a7c|opencode-2026-05-04-v1-14-34-e9ee3a7c]]'
@@ -57,6 +58,8 @@ type: change
 # Core Improve shell command handling for Bash, PowerShell, and cmd sessions
 
 **OpenCode** · 2026-05-04 · [[Themes/agent-mode|Agent Mode]] · [Official source](https://opencode.ai/changelog/v1.14.34) · from [[Releases/OpenCode/opencode-2026-05-04-v1-14-34-e9ee3a7c|v1.14.34]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -88,7 +91,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 8cba781508817942b879b6b4dc6abb40ba60c10d5d2c21f3956ffc4cc749dad6
+machine_hash: 481cc4280b6b25e663da05625e2dedebda80ebebef23e64183564bf8e2d0e082
 product: devin
 product_name: Devin
 record:
@@ -46,9 +46,10 @@ record:
   title: Git Bash on Windows
   type: change
 related_changes:
+- '[[Changes/Qoder/2026-09-08-mobile-remote-control-once-enabled-you-can-use-your-phone-to-create-and-run-task|Mobile
+  Remote Control]]'
 - '[[Changes/Qoder/2026-09-08-mobile-remote-control-is-supported|Mobile remote control
   is supported]]'
-- '[[Changes/Windsurf/2026-09-08-devin-desktop|Devin Desktop]]'
 - '[[Changes/Codex CLI/2026-09-09-6-mobile-and-desktop-changes-in-rust-v0-154-0|6
   Mobile and Desktop changes in rust-v0.154.0]]'
 source_release: '[[Releases/Devin/devin-2026-09-09-2026-09-09-1af9b744|devin-2026-09-09-2026-09-09-1af9b744]]'
@@ -62,6 +63,8 @@ type: change
 # Git Bash on Windows
 
 **Devin** · 2026-09-09 · [[Themes/mobile-desktop|Mobile and Desktop]] · Launch · [Official source](https://docs.devin.ai/release-notes/2026) · from [[Releases/Devin/devin-2026-09-09-2026-09-09-1af9b744|Devin updates — 2026-09-09]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -77,7 +80,7 @@ type: change
 - [[Changes/Devin/2026-09-09-marketplace-updates|Marketplace Updates]] · Apps and Integrations
 - [[Changes/Devin/2026-09-09-open-changes-and-pr-files-as-diffs|Open Changes and PR Files as Diffs]] · Editor Experience
 - [[Changes/Devin/2026-09-09-slack-controls-in-the-sidebar|Slack Controls in the Sidebar]] · Interface Experience
-- [[Changes/Devin/2026-09-09-sync-to-teams-from-the-webapp|Sync to Teams from the Webapp]] · Collaboration
+- [[Changes/Devin/2026-09-09-sync-to-teams-from-the-webapp|Sync to Teams from the Webapp]] · Interface Experience
 - [[Changes/Devin/2026-09-09-faster-tab-switching|Faster Tab Switching]] · Editor Experience
 - [[Changes/Devin/2026-09-09-desktop-tab-on-touch-devices|Desktop Tab on Touch Devices]] · Editor Experience
 - [[Changes/Devin/2026-09-09-grayed-out-templates|Grayed-Out Templates]] · Apps and Integrations
@@ -105,7 +108,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

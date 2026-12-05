@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 65569cea724c655dd2b20ded4036335be7ed47036aa37854f5e0339ddf4bae9e
+machine_hash: f7670588816eed1e46a2eed4344e9e80c2406f04f2b45e8a25cef19306d94482
 product: raycast
 product_name: Raycast
 record:
@@ -57,6 +57,8 @@ type: change
 # Store : Ensured search results show instantly when cached
 
 **Raycast** · 2026-05-08 · [[Themes/search-browsing|Search and Browsing]] · [Official source](https://www.raycast.com/changelog/macos/0-57) · from [[Releases/Raycast/raycast-2026-05-08-macos-0-57-0bde5a1b|Raycast macos 0.57]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -89,7 +91,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-05-28 · Descript · [[Changes/Descript/2020-05-28-added-ability-to-batch-delete-ignore-search-results|Added ability to batch delete/ignore search results]]
+- Earliest classified record in the tracked set (unreviewed): 2020-05-28 · Descript · [[Changes/Descript/2020-05-28-added-ability-to-batch-delete-ignore-search-results|Added ability to batch delete/ignore search results]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: launch
-machine_hash: 1602d60e1541eea956f54cb894b1098d1e5707b7c68954ce5300696c6aed9617
+machine_hash: 07914e512029f01fcf13f9a1e88355fe751ba3530b8851cefa6d38326e2fc67a
 product: replit
 product_name: Replit
 record:
@@ -69,6 +69,8 @@ type: change
 # Add visual references when you generate media on Canvas
 
 **Replit** · 2026-06-12 · [[Themes/file-data|Files and Data]] · Launch · [Official source](https://docs.replit.com/updates/2026/06/12/changelog) · from [[Releases/Replit/replit-2026-06-12-2026-06-12-d92f034f|Replit updates — 2026-06-12]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -85,7 +87,6 @@ type: change
 - [[Changes/Replit/2026-06-12-faster-slide-import-and-export|Faster slide import and export]] · Reliability and Performance
 - [[Changes/Replit/2026-06-12-block-malicious-packages-with-package-firewall|Block malicious packages with Package Firewall]] · Agent Mode
 - [[Changes/Replit/2026-06-12-customize-agent-with-workspace-instructions-and-skills|Customize Agent with workspace instructions and skills]] · Agent Mode
-- [[Changes/Replit/2026-06-12-agent|Agent]] · Agent Mode
 - [[Changes/Replit/2026-06-12-choose-which-production-alerts-reach-your-inbox|Choose which production alerts reach your inbox]] · Safety and Privacy
 - [[Changes/Replit/2026-06-12-security|Security]] · Safety and Privacy
 <!-- chronolog:end -->
@@ -100,7 +101,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-in-document-export-there-s-a-field-where-the-user-can-add-the-number-of-seconds|Timecode offset]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-in-document-export-there-s-a-field-where-the-user-can-add-the-number-of-seconds|Timecode offset]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

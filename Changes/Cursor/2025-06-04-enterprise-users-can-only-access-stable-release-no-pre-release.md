@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 58f24b38bb7bc530e13d778bf71941638ab5d8eab763d7590bf4cb12196a37ff
+machine_hash: c87fa72b5f7e0b47b47cdb864721ef67fb6668f2b27e4b904f9d419ca4beb448
 product: cursor
 product_name: Cursor
 record:
@@ -56,6 +56,8 @@ type: change
 # Enterprise users can only access stable release (no pre-release)
 
 **Cursor** · 2025-06-04 · [[Themes/enterprise-admin|Enterprise and Administration]] · [Official source](https://cursor.com/changelog/1-0) · from [[Releases/Cursor/cursor-2025-06-04-1-0-https-cursor-com-changelog-1-0-237767ca|Bugbot, Background Agent access to everyone, and one-click MCP install]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,13 +89,13 @@ type: change
 ## Nearby in Enterprise and Administration
 
 - Earlier: 2025-05-30 · Replit · [[Changes/Replit/2025-05-30-scim-provisioning-streamlined|SCIM provisioning streamlined]]
-- Later: 2025-06-06 · Replit · [[Changes/Replit/2025-06-06-teams-and-enterprise|Teams and Enterprise]]
+- Later: 2025-06-04 · Synthesia · [[Changes/Synthesia/2025-06-04-today-we-re-excited-to-roll-out-three-enterprise-grade-upgrades-that-help-you-wo|Enterprise Update: Avatar Sharing, Bulk Actions & JIT Provisioning]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
+- Earliest classified record in the tracked set (unreviewed): 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 2dc314e9779dbc5a624c577abb0d29a6a8388f6ee1d553e46af70df9673b5138
+machine_hash: 3e3cd8cfd4fd051e5e3ace5c09b49b09319956baca542f7609c5abec842d78cc
 product: aider
 product_name: Aider
 record:
@@ -64,6 +64,8 @@ type: change
 # 3 Interface Experience changes in v0.78.0
 
 **Aider** · 2025-03-21 · [[Themes/interface-experience|Interface Experience]] · Digest · [Official source](https://github.com/Aider-AI/aider/releases/tag/v0.78.0) · from [[Releases/Aider/aider-2025-03-21-v0-78-0-github-207521806-fc6d03b9|Aider v0.78.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -83,7 +85,7 @@ Source: https://github.com/Aider-AI/aider/releases/tag/v0.78.0
 
 - [[Changes/Aider/2025-03-21-added-git-commit-verify-flag-default-false-to-control-whether-git-commit-hooks-a|Added --git-commit-verify flag (default]] · Apps and Integrations
 - [[Changes/Aider/2025-03-21-6-model-support-changes-in-v0-78-0|6 Model Support changes in v0.78.0]] · Model Support
-- [[Changes/Aider/2025-03-21-added-commands-to-switch-between-model-types-editor-model-for-editor-model-and-w|Added commands to switch between model types]] · Editor Experience
+- [[Changes/Aider/2025-03-21-added-commands-to-switch-between-model-types-editor-model-for-editor-model-and-w|Added commands to switch between model types]] · Model Support
 - [[Changes/Aider/2025-03-21-6-other-changes-in-v0-78-0|6 other changes in v0.78.0]] · Other changes
 <!-- chronolog:end -->
 
@@ -97,7 +99,7 @@ Source: https://github.com/Aider-AI/aider/releases/tag/v0.78.0
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

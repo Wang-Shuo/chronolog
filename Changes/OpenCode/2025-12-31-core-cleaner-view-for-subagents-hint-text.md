@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 6845854cf267f2cac87f37b8a88490559b05f93142d27768489f467de968220e
+machine_hash: efa217dd9871ea407580479a9e1593f4b5911793dc3866aafa4c03511c0fa0b3
 product: opencode
 product_name: OpenCode
 record:
@@ -40,8 +40,8 @@ record:
   title: Core Cleaner view for subagents hint text
   type: change
 related_changes:
-- '[[Changes/Manus/2025-12-29-manus-is-joining-meta-nothing-changes-for-you-same-team-same-product-same-commit|Manus''s
-  next step]]'
+- '[[Changes/Dify/2025-12-25-2-agent-mode-changes-in-1-11-2|2 Agent Mode changes in
+  1.11.2]]'
 - '[[Changes/OpenCode/2025-12-30-desktop-more-defensive-agent-access-in-desktop-application|Desktop
   More defensive agent access in desktop application]]'
 - '[[Changes/OpenCode/2025-12-31-core-add-debug-agent-subcommand-to-test-agents-in-isolation|Core
@@ -57,6 +57,8 @@ type: change
 # Core Cleaner view for subagents hint text
 
 **OpenCode** · 2025-12-31 · [[Themes/agent-mode|Agent Mode]] · [Official source](https://opencode.ai/changelog/v1.0.219) · from [[Releases/OpenCode/opencode-2025-12-31-v1-0-219-f7284a8f|v1.0.219]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -85,7 +87,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 0b3889e2aca60f8cc69906c21fc4de44ccbec53707fc043006eae21c9b931c2d
+machine_hash: 5de34630490417cde23af4f306583e3b9dc40acaf66f65a94d8e3a5dc801c5c7
 product: descript
 product_name: Descript
 record:
@@ -64,6 +64,8 @@ type: change
 # Revoke Application Access
 
 **Descript** · 2020-07-28 · [[Themes/safety-privacy|Safety and Privacy]] · [Official source](https://feedback.descript.com/changelog/revoke-application-access) · from [[Releases/Descript/descript-2020-07-28-5f1a93793acd5f4b6a57516f-2472500e|Revoke Application Access]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -85,7 +87,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry among the 45 tracked products.
+- Earliest classified record among the 45 tracked products (unreviewed; not a capability launch date).
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

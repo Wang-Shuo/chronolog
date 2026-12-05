@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 56231aadaf7f3c514110f848851cfa86f6a75676d981737df50a5644773326a3
+machine_hash: 917988e6745db1e190a3516a0166e769df93d0037e18813cc0b710a3dec061b6
 product: granola
 product_name: Granola
 record:
@@ -63,6 +63,8 @@ type: change
 # Granola for Apple Watch
 
 **Granola** · 2026-07-28 · [[Themes/mobile-desktop|Mobile and Desktop]] · Launch · [Official source](https://www.granola.ai/blog/granola-for-apple-watch) · from [[Releases/Granola/granola-2026-07-28-https-www-granola-ai-blog-granola-for-apple-watch-33722624|Granola for Apple Watch]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -85,7 +87,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

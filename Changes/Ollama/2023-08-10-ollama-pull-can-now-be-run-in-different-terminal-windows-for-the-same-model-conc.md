@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 2057689156ec202573ef831d40b790cdee0f4d6ad2c4aee685def5fdd7449b4a
+machine_hash: e2fd25b75d0c06fbb2ea0ac41d3f3ca11ee6034290446cfc4bc143ca97d69692
 product: ollama
 product_name: Ollama
 record:
@@ -72,6 +72,8 @@ type: change
 # `ollama pull` can now be run in different terminal windows for the same model concurrently
 
 **Ollama** · 2023-08-10 · [[Themes/developer-workflow|Developer Workflow]] · [Official source](https://github.com/ollama/ollama/releases/tag/v0.0.14) · from [[Releases/Ollama/ollama-2023-08-10-v0-0-14-github-115991991-1d94f37b|v0.0.14]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -99,7 +101,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
+- Earliest classified record in the tracked set (unreviewed): 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

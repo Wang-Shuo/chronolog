@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 5e9b75a92a05b8d5cacb163d26a28d4ec3bc9ee618081b5956c3e2c48f1e4cba
+machine_hash: a5921f0102c63a6de35fa801e44a311ee6995a782a85ef96fb196558849b55d5
 product: lovable
 product_name: Lovable
 record:
@@ -65,6 +65,8 @@ type: change
 # Design view**
 
 **Lovable** · 2025-11-26 · [[Themes/image-generation|Image Generation]] · Launch · [Official source](https://docs.lovable.dev/changelog) · from [[Releases/Lovable/lovable-2025-11-26-2025-11-26-b469983e|Lovable updates — 2025-11-26]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -79,7 +81,6 @@ type: change
 - [[Changes/Lovable/2025-11-26-shopify-integration-improvements|Shopify integration improvements]] · Apps and Integrations
 - [[Changes/Lovable/2025-11-26-low-credit-alert|Low credit alert]] · Pricing Model
 - [[Changes/Lovable/2025-11-26-ai-powered-image-generation-in-visual-edits|AI-powered image generation in Visual edits]] · Image Generation
-- [[Changes/Lovable/2025-11-26-temporary-education-logins|Temporary education logins]] · Account and Access
 - [[Changes/Lovable/2025-11-26-chat-suggestions|Chat suggestions]] · Context Window
 - [[Changes/Lovable/2025-11-26-better-reverts-and-ability-to-edit-and-revert-your-messages|Better reverts and ability to edit and revert your messages]] · Interface Experience
 - [[Changes/Lovable/2025-11-26-improved-share-invite-experience|Improved share & invite experience]] · Safety and Privacy
@@ -90,6 +91,7 @@ type: change
 - [[Changes/Lovable/2025-11-26-all-new-visual-edits|All new Visual edits]] · Image Generation
 - [[Changes/Lovable/2025-11-26-mcp-servers|MCP servers]] · Apps and Integrations
 - [[Changes/Lovable/2025-11-26-integrations-hub|Integrations hub]] · Apps and Integrations
+- [[Changes/Lovable/2025-11-26-temporary-education-logins|Temporary education logins]] · Other changes
 - [[Changes/Lovable/2025-11-26-figma-import-has-been-removed-due-to-quality-issues-we-re-working-on-something-n|Figma Import has been removed due to quality issues]] · Other changes
 <!-- chronolog:end -->
 
@@ -103,7 +105,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-06-26 · Descript · [[Changes/Descript/2023-06-26-text-to-image-generation|Text-to-image generation]]
+- Earliest classified record in the tracked set (unreviewed): 2023-06-26 · Descript · [[Changes/Descript/2023-06-26-text-to-image-generation|Text-to-image generation]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

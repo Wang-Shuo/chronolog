@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 526fe0bdac938c2459798575e3aea1a2d38e4c1c640a6d65c078a9e3efe269fe
+machine_hash: 3409109b391f3b7b8dee26774395f508db6526ac76dd2fc66326751eb0ba285b
 product: descript
 product_name: Descript
 record:
@@ -74,6 +74,8 @@ type: change
 # Move projects to starred folders
 
 **Descript** · 2024-07-16 · [[Themes/interface-experience|Interface Experience]] · Launch · [Official source](https://feedback.descript.com/changelog/release-version-94) · from [[Releases/Descript/descript-2024-07-16-6696a8f5b4bfbbdd0e357e35-249bec50|Release Version 94]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -105,7 +107,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

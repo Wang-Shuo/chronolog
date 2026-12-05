@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 26b33dcb215dd1a54a209a49617425548b1ec97edfb5436bd70b451b328a4587
+machine_hash: a9ee40f009e1ce4848d4a01764cd65aa8bcca55307453201b4cec9f8446d5412
 product: opencode
 product_name: OpenCode
 record:
@@ -61,6 +61,8 @@ type: change
 # Enable Claude 3.5 Sonnet (new) model support
 
 **OpenCode** · 2026-02-05 · [[Themes/model-support|Model Support]] · Launch · [Official source](https://opencode.ai/changelog/v1.1.52) · from [[Releases/OpenCode/opencode-2026-02-05-v1-1-52-a6ae0cb1|v1.1.52]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -90,7 +92,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

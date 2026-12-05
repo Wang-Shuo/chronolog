@@ -1,24 +1,23 @@
 ---
 card_id: raycast-2022-05-04-daedce
 date: '2022-05-04'
-description: 'Raycast · 2022-05-04 · Collaboration: Together with our community ,
-  we built up a developer platform to create, share and discover productivity tools.
-  Now…'
+description: 'Raycast · 2022-05-04 · Reliability and Performance: Together with our
+  community , we built up a developer platform to create, share and discover productivity…'
 diffusion:
-  first_in_tracked: '[[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create
-    a team here: (source link)]]'
+  first_in_tracked: '[[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening
+    Projects is now much faster]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 1209
+  lag_days: 1262
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
-  theme: collaboration
+  theme: reliability-performance
   tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 34929dbdca3541b19c4cb95ca68e38527523e85f20f3e99a36fa43d3425977d9
+machine_hash: 86b9d79eec12672c964fd1c25603e429a3654dedb72731effb8d4bf865d17c7b
 product: raycast
 product_name: Raycast
 record:
@@ -48,17 +47,20 @@ record:
   slug: raycast-for-teams-beta
   source_release: raycast-2022-05-04-macos-v1-1-34-0-5f6dae84
   source_type: raycast_changelog
-  theme: collaboration
+  theme: reliability-performance
+  theme_resolution: semantic-boundary-review-v1
   title: Raycast for Teams (Beta)
   type: change
 related_changes:
-- '[[Changes/Raycast/2022-02-09-store-discover-top-extensions|Store: Discover top
-  extensions]]'
-- '[[Changes/Descript/2022-02-23-improvements-bug-fixes|Improvements & bug fixes]]'
-- '[[Changes/Notion/2022-03-15-streamlined-new-design|Streamlined new design]]'
+- '[[Changes/Raycast/2022-03-24-memory-set-a-lower-cache-size-for-images-this-may-reduce-the-app-s-memory-footpr|Memory:
+  Set a lower cache size for images]]'
+- '[[Changes/Notion/2022-04-14-if-you-think-of-notion-like-a-kitchen-our-engineers-are-constantly-cooking-up-ne|If
+  you think of Notion like a kitchen, our engineers are constantly cooking up new…]]'
+- '[[Changes/Notion/2022-04-14-large-databases-load-2-5-faster|Large databases load
+  2.5× faster]]'
 source_release: '[[Releases/Raycast/raycast-2022-05-04-macos-v1-1-34-0-5f6dae84|raycast-2022-05-04-macos-v1-1-34-0-5f6dae84]]'
 source_type: raycast_changelog
-theme: collaboration
+theme: reliability-performance
 title: Raycast for Teams (Beta)
 type: change
 ---
@@ -66,7 +68,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # Raycast for Teams (Beta)
 
-**Raycast** · 2022-05-04 · [[Themes/collaboration|Collaboration]] · Launch · [Official source](https://www.raycast.com/changelog/macos-v1/1-34-0) · from [[Releases/Raycast/raycast-2022-05-04-macos-v1-1-34-0-5f6dae84|Raycast macos-v1 1.34.0]]
+**Raycast** · 2022-05-04 · [[Themes/reliability-performance|Reliability and Performance]] · Launch · [Official source](https://www.raycast.com/changelog/macos-v1/1-34-0) · from [[Releases/Raycast/raycast-2022-05-04-macos-v1-1-34-0-5f6dae84|Raycast macos-v1 1.34.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,16 +91,16 @@ type: change
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Collaboration
+## Nearby in Reliability and Performance
 
-- Earlier: 2022-03-15 · Notion · [[Changes/Notion/2022-03-15-streamlined-new-design|Streamlined new design]]
-- Later: 2022-05-18 · Raycast · [[Changes/Raycast/2022-05-18-team-store-added-remove-from-store-action-for-deleting-published-extensions-from|Team Store: Added “Remove from Store” action for deleting published extensions…]]
+- Earlier: 2022-04-14 · Notion · [[Changes/Notion/2022-04-14-large-databases-load-2-5-faster|Large databases load 2.5× faster]]
+- Later: 2022-06-29 · Raycast · [[Changes/Raycast/2022-06-29-you-can-now-opt-in-to-create-a-quicklink-even-faster-as-we-automatically-fill-th|Opt-in to create a Quicklink even faster as we automatically fill the form based…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

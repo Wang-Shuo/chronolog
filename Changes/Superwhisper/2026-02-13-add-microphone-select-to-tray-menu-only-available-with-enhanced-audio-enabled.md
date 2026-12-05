@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 44da6b2ca207209344fa01b6069aa1f592fa2ebbf5e19f03276f7612e01d88d1
+machine_hash: a7f8dfc802974e3b0f582fdcb312b4b0b49b5a393122b26b6235a5a15d0f75fb
 product: superwhisper
 product_name: Superwhisper
 record:
@@ -69,6 +69,8 @@ type: change
 # Add microphone select to tray menu (only available with Enhanced Audio enabled)
 
 **Superwhisper** · 2026-02-13 · [[Themes/voice|Voice and Audio]] · [Official source](https://superwhisper.com/changelog?platform=windows) · from [[Releases/Superwhisper/superwhisper-2026-02-13-windows-1-1-9-09f59b9d|Superwhisper Windows 1.1.9]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -95,7 +97,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

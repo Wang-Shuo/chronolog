@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 7f0e72a65375efb69933c1487a076c251611b0b390eb6c5811b29bf2e0242304
+machine_hash: 29b1df3d6314e2679a52cc05c71a2af7b10f707891b4861c334f196513f6f26a
 product: elevenlabs
 product_name: ElevenLabs
 record:
@@ -70,6 +70,8 @@ type: change
 # Text to Dialogue
 
 **ElevenLabs** · 2026-06-08 · [[Themes/enterprise-admin|Enterprise and Administration]] · Launch · [Official source](https://elevenlabs.io/docs/changelog/2026/6/8) · from [[Releases/ElevenLabs/elevenlabs-2026-06-08-2026-06-08-4f50e6b2|ElevenLabs updates — 2026-06-08]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -83,7 +85,6 @@ type: change
 
 - [[Changes/ElevenLabs/2026-06-08-elevenagents|ElevenAgents]] · Agent Mode
 - [[Changes/ElevenLabs/2026-06-08-speech-to-text|Speech to Text]] · Voice and Audio
-- [[Changes/ElevenLabs/2026-06-08-sdk-releases|SDK Releases]] · Apps and Integrations
 - [[Changes/ElevenLabs/2026-06-08-python-sdk|Python SDK]] · Model Support
 - [[Changes/ElevenLabs/2026-06-08-text-to-speech|Text to Speech]] · Model Support
 - [[Changes/ElevenLabs/2026-06-08-javascript-sdk|JavaScript SDK]] · Model Support
@@ -100,7 +101,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
+- Earliest classified record in the tracked set (unreviewed): 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 056e5ec6b4e6940773fe414573600e79c6c85b5f4155ca41217bfb325bb9b411
+machine_hash: b27edba93dc09f7c2ec8b5d204e3994616a47bfe0e4d0a9341be67d171ff016b
 product: notion
 product_name: Notion
 record:
@@ -71,6 +71,8 @@ type: change
 # API integrations
 
 **Notion** · 2021-09-21 · [[Themes/apps-integrations|Apps and Integrations]] · Launch · [Official source](https://www.notion.com/releases/2021-09-21) · from [[Releases/Notion/notion-2021-09-21-https-www-notion-com-releases-2021-09-21-529023d6|Notion 2.12, now with better comments 💬]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -89,7 +91,7 @@ type: change
 - [[Changes/Notion/2021-09-21-pages-with-large-images-now-load-faster-on-mobile|Pages with large images now load faster on mobile]] · Reliability and Performance
 - [[Changes/Notion/2021-09-21-create-siri-shortcuts-to-your-notion-pages|Create Siri Shortcuts to your Notion pages]] · Mobile and Desktop
 - [[Changes/Notion/2021-09-21-better-comments|Better comments]] · Collaboration
-- [[Changes/Notion/2021-09-21-find-your-notion-pages-in-search-on-iphone-ipad|Find your Notion pages in Search on iPhone & iPad]] · Mobile and Desktop
+- [[Changes/Notion/2021-09-21-find-your-notion-pages-in-search-on-iphone-ipad|Find your Notion pages in Search on iPhone & iPad]] · Search and Browsing
 - [[Changes/Notion/2021-09-21-3-other-changes-in-notion-2-12-now-with-better-comments|3 other changes in Notion 2.12, now with better comments 💬]] · Other changes
 - [[Changes/Notion/2021-09-21-you-can-now-include-the-dynamic-mention-me-within-database-templates|Include the dynamic mention @me within database templates]] · Other changes
 <!-- chronolog:end -->
@@ -104,7 +106,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

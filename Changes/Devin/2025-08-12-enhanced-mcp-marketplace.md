@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 3fab7aafcd4b8f844d85f768af8e236e5252c10514de4b8eab61e7c7585deb38
+machine_hash: cf38dcbd128e8adf14803b5643d4583596b2d5050e4c9cbd8e6bc813a28208ec
 product: devin
 product_name: Devin
 record:
@@ -55,6 +55,8 @@ type: change
 # Enhanced MCP Marketplace
 
 **Devin** · 2025-08-12 · [[Themes/apps-integrations|Apps and Integrations]] · Launch · [Official source](https://docs.devin.ai/release-notes/2025) · from [[Releases/Devin/devin-2025-08-12-2025-08-12-ee606d1b|Devin updates — 2025-08-12]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -67,7 +69,7 @@ type: change
 ## Also in this release
 
 - [[Changes/Devin/2025-08-12-enhanced-enterprise-consumption-dashboard|Enhanced Enterprise Consumption Dashboard]] · Enterprise and Administration
-- [[Changes/Devin/2025-08-12-enterprise-logout-access|Enterprise Logout Access]] · Enterprise and Administration
+- [[Changes/Devin/2025-08-12-enterprise-logout-access|Enterprise Logout Access]] · Interface Experience
 - [[Changes/Devin/2025-08-12-improved-integration-for-slack|Improved Integration for Slack]] · Apps and Integrations
 - [[Changes/Devin/2025-08-12-various-reliability-performance-and-usability-improvements-across-the-app|Various reliability, performance, and usability improvements across the app]] · Reliability and Performance
 - [[Changes/Devin/2025-08-12-vpc-repo-indexing|VPC Repo Indexing]] · Safety and Privacy
@@ -83,7 +85,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

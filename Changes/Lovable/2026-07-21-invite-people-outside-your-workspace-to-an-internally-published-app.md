@@ -1,24 +1,25 @@
 ---
 card_id: lovable-2026-07-21-0ca4fc
 date: '2026-07-21'
-description: 'Lovable · 2026-07-21 · Interface Experience: On the Business and Enterprise
+description: 'Lovable · 2026-07-21 · Account and Access: On the Business and Enterprise
   plans, the [publish](https://docs.lovable.dev/features/publish.md) dialog has a
   new…'
 diffusion:
-  first_in_tracked: '[[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed
-    Sidebar]]'
+  first_in_tracked: "[[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign
+    into Notion with your Apple ID \U0001F5DD️ The perfect combination of speedy and
+    secure]]"
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 2655
+  lag_days: 2184
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
-  theme: interface-experience
+  theme: account-access
   tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: cee16e0218918871b807c2d85743d798eae07e57baffee74791f4944d2dfeeeb
+machine_hash: 791a2c3067ab76d501e5eac28925ee259bd5feff394ba00e2379ca9cf94a1bd4
 product: lovable
 product_name: Lovable
 record:
@@ -60,19 +61,20 @@ record:
   slug: invite-people-outside-your-workspace-to-an-internally-published-app
   source_release: lovable-2026-07-21-2026-07-21-009a4b0a
   source_type: lovable_changelog
-  theme: interface-experience
+  theme: account-access
+  theme_resolution: semantic-boundary-review-v1
   title: Invite people outside your workspace to an internally published app
   type: change
 related_changes:
-- '[[Changes/Superwhisper/2026-07-20-you-can-now-transcribe-mov-video-files-directly-from-the-file-picker|Transcribe
-  .mov video files directly from the file picker]]'
-- '[[Changes/Superwhisper/2026-07-20-2-interface-experience-changes-in-superwhisper-macos-2-16-5|2
-  Interface Experience changes in Superwhisper macOS 2.16.5]]'
-- '[[Changes/Codex CLI/2026-07-21-18-interface-experience-changes-in-rust-v0-145-0|18
-  Interface Experience changes in rust-v0.145.0]]'
+- '[[Changes/Kimi Code/2026-07-20-allow-acp-sessions-to-start-with-configured-non-oauth-model-credentials-instead|Allow
+  ACP sessions to start with configured non-OAuth model credentials instead…]]'
+- '[[Changes/Claude Code/2026-07-21-changed-the-login-expiry-warning-to-appear-3-days-before-expiry-instead-of-5|Changed
+  the login-expiry warning to appear 3 days before expiry instead of 5]]'
+- '[[Changes/Codex CLI/2026-07-21-9-account-and-access-changes-in-rust-v0-145-0|9
+  Account and Access changes in rust-v0.145.0]]'
 source_release: '[[Releases/Lovable/lovable-2026-07-21-2026-07-21-009a4b0a|lovable-2026-07-21-2026-07-21-009a4b0a]]'
 source_type: lovable_changelog
-theme: interface-experience
+theme: account-access
 title: Invite people outside your workspace to an internally published app
 type: change
 ---
@@ -80,7 +82,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # Invite people outside your workspace to an internally published app
 
-**Lovable** · 2026-07-21 · [[Themes/interface-experience|Interface Experience]] · Launch · [Official source](https://docs.lovable.dev/changelog) · from [[Releases/Lovable/lovable-2026-07-21-2026-07-21-009a4b0a|Lovable updates — 2026-07-21]]
+**Lovable** · 2026-07-21 · [[Themes/account-access|Account and Access]] · Launch · [Official source](https://docs.lovable.dev/changelog) · from [[Releases/Lovable/lovable-2026-07-21-2026-07-21-009a4b0a|Lovable updates — 2026-07-21]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -101,16 +105,16 @@ type: change
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Interface Experience
+## Nearby in Account and Access
 
-- Earlier: 2026-07-21 · Codex CLI · [[Changes/Codex CLI/2026-07-21-18-interface-experience-changes-in-rust-v0-145-0|18 Interface Experience changes in rust-v0.145.0]]
-- Later: 2026-07-21 · v0 · [[Changes/v0/2026-07-21-2-interface-experience-changes-in-slash-commands-the-shopify|2 Interface Experience changes in Slash commands, the Shopify…]]
+- Earlier: 2026-07-21 · Codex CLI · [[Changes/Codex CLI/2026-07-21-9-account-and-access-changes-in-rust-v0-145-0|9 Account and Access changes in rust-v0.145.0]]
+- Later: 2026-07-21 · v0 · [[Changes/v0/2026-07-21-2-account-and-access-changes-in-slash-commands-the-shopify|2 Account and Access changes in Slash commands, the Shopify…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

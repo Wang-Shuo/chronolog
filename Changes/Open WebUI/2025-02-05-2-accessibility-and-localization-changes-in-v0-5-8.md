@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 90a6a852d525425baede21f4e882e331c99806bca5b342174049bd9f44a25ebb
+machine_hash: cc03b31590b80b607e91e1ed22bfc1455ce0c902c3a50f19b43b2b7ccf98b78c
 product: open-webui
 product_name: Open WebUI
 record:
@@ -62,6 +62,8 @@ type: change
 # 2 Accessibility and Localization changes in v0.5.8
 
 **Open WebUI** · 2025-02-05 · [[Themes/accessibility-localization|Accessibility and Localization]] · Digest · [Official source](https://github.com/open-webui/open-webui/releases/tag/v0.5.8) · from [[Releases/Open WebUI/open-webui-2025-02-05-v0-5-8-github-198528853-726db0ce|v0.5.8]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -98,7 +100,7 @@ Source: https://github.com/open-webui/open-webui/releases/tag/v0.5.8
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-11-19 · Raycast · [[Changes/Raycast/2020-11-19-improved-searching-for-localized-application-and-preference-names|Improved searching for localized application and preference names]]
+- Earliest classified record in the tracked set (unreviewed): 2020-11-19 · Raycast · [[Changes/Raycast/2020-11-19-improved-searching-for-localized-application-and-preference-names|Improved searching for localized application and preference names]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 886b8cfc7dcf53fbd83206d1940dd18c465bda03ae5ef44a9900bec758ab715c
+machine_hash: 0e845af03e15f9c797168886f7bbc7d942d69e4ec80a4f53d9ccc94e9a670d27
 product: google-antigravity
 product_name: Google Antigravity
 record:
@@ -70,6 +70,8 @@ type: change
 # Several overall UX improvements for performance, accessibility, and project configurations
 
 **Google Antigravity** · 2026-08-26 · [[Themes/accessibility-localization|Accessibility and Localization]] · [Official source](https://antigravity.google/releases?tab=hub&version=2.11.0) · from [[Releases/Google Antigravity/google-antigravity-2026-08-26-rel-hub-2-11-0-9dbc2d81|HUB v2.11.0 — Generative UI and UI improvements]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -100,7 +102,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-11-19 · Raycast · [[Changes/Raycast/2020-11-19-improved-searching-for-localized-application-and-preference-names|Improved searching for localized application and preference names]]
+- Earliest classified record in the tracked set (unreviewed): 2020-11-19 · Raycast · [[Changes/Raycast/2020-11-19-improved-searching-for-localized-application-and-preference-names|Improved searching for localized application and preference names]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

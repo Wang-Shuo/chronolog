@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 9c9f8fa74f106a62a503ad8e96df2ceb6f75113f3a8a28bc044b56254c05e659
+machine_hash: 80cb9f4567009ee497e7cfda844e3b477a5591b33cb349fd19fe31e13c1ba348
 product: notion
 product_name: Notion
 record:
@@ -62,6 +62,8 @@ type: change
 # Report page option 🚩
 
 **Notion** · 2021-04-29 · [[Themes/collaboration|Collaboration]] · Launch · [Official source](https://www.notion.com/releases/2021-04-29) · from [[Releases/Notion/notion-2021-04-29-https-www-notion-com-releases-2021-04-29-ac42cb6d|Safari web clipper ✂️]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,7 +88,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
+- Earliest classified record in the tracked set (unreviewed): 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

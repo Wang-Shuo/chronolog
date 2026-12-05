@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: a3f982051cb643efa601bbe2a09c7e325a57e476770f57e3150a3ba1f7b15580
+machine_hash: 29ef4484a4cdffa9167acf0bc6fd5e58c0a2b001b4e332c2cfa395e5dec73c52
 product: kimi-code
 product_name: Kimi Code
 record:
@@ -58,6 +58,8 @@ type: change
 # Reduce event-loop stalls and GC churn in sessions with many concurrent subagents
 
 **Kimi Code** · 2026-09-15 · [[Themes/agent-mode|Agent Mode]] · [Official source](https://github.com/MoonshotAI/kimi-code/blob/main/docs/en/release-notes/changelog.md) · from [[Releases/Kimi Code/kimi-code-2026-09-15-0-43-1-839890e5|Kimi Code 0.43.1 (2026-09-15)]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -83,7 +85,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 4fff5807e83e0251fb8b2c8c6ee9deec4966f0b8b096968caedfac9f8c66aeab
+machine_hash: 4f1a9e9536aa93487da92b36eb6a145764e46a93414c409b48bc42f4df11ce6d
 product: microsoft-365-copilot
 product_name: Microsoft 365 Copilot
 record:
@@ -62,6 +62,8 @@ type: change
 # Bring your own Microsoft Foundry agents into Microsoft 365 Copilot…
 
 **Microsoft 365 Copilot** · 2026-01-27 · [[Themes/agent-mode|Agent Mode]] · Launch · [Official source](https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes#january-27-2026) · from [[Releases/Microsoft 365 Copilot/microsoft-365-copilot-2026-01-27-2026-01-27-d9e1a54f|Microsoft 365 Copilot updates — 2026-01-27]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -94,7 +96,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

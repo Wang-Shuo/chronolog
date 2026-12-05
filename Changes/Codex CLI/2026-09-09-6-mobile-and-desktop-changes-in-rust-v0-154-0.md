@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 6c8f8187221bf9192f04fb3bbcb485c6bcb3042c9208359e4cb6f20753f9ce67
+machine_hash: 20934c00dc486d9012a56bd89e8800ff5338f49c6d0579ef36b52ee1ee0e1080
 product: codex-cli
 product_name: Codex CLI
 record:
@@ -51,11 +51,12 @@ record:
   title: 6 Mobile and Desktop changes in rust-v0.154.0
   type: change
 related_changes:
+- '[[Changes/OpenClaw/2026-09-08-10-mobile-and-desktop-changes-in-v2026-9-3|10 Mobile
+  and Desktop changes in v2026.9.3]]'
 - '[[Changes/Qoder/2026-09-08-mobile-remote-control-once-enabled-you-can-use-your-phone-to-create-and-run-task|Mobile
   Remote Control]]'
 - '[[Changes/Qoder/2026-09-08-mobile-remote-control-is-supported|Mobile remote control
   is supported]]'
-- '[[Changes/Windsurf/2026-09-08-devin-desktop|Devin Desktop]]'
 source_release: '[[Releases/Codex CLI/codex-cli-2026-09-09-rust-v0-154-0-github-385887902-ee241ff1|codex-cli-2026-09-09-rust-v0-154-0-github-385887902-ee241ff1]]'
 source_type: github_releases
 theme: mobile-desktop
@@ -67,6 +68,8 @@ type: change
 # 6 Mobile and Desktop changes in rust-v0.154.0
 
 **Codex CLI** · 2026-09-09 · [[Themes/mobile-desktop|Mobile and Desktop]] · Digest · [Official source](https://github.com/openai/codex/releases/tag/rust-v0.154.0) · from [[Releases/Codex CLI/codex-cli-2026-09-09-rust-v0-154-0-github-385887902-ee241ff1|0.154.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -111,14 +114,14 @@ Source: https://github.com/openai/codex/releases/tag/rust-v0.154.0
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Mobile and Desktop
 
-- Earlier: 2026-09-08 · Windsurf · [[Changes/Windsurf/2026-09-08-devin-desktop|Devin Desktop]]
+- Earlier: 2026-09-08 · Qoder · [[Changes/Qoder/2026-09-08-mobile-remote-control-is-supported|Mobile remote control is supported]]
 - Later: 2026-09-09 · Devin · [[Changes/Devin/2026-09-09-git-bash-on-windows|Git Bash on Windows]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

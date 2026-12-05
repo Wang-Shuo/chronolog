@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 359fdb420c99b7224ff5a7f70a60d31323a49feff558093dc0c11a1822b70381
+machine_hash: 2c405a00489f5792b8cfcd3e406bb64de531b9bb701be84d23bde370fc93da5f
 product: raycast
 product_name: Raycast
 record:
@@ -69,6 +69,8 @@ type: change
 # Clipboard History
 
 **Raycast** · 2020-08-03 · [[Themes/developer-workflow|Developer Workflow]] · Launch · [Official source](https://www.raycast.com/changelog/macos-v1/0-22-6) · from [[Releases/Raycast/raycast-2020-08-03-macos-v1-0-22-6-8a8fc10c|Raycast macos-v1 0.22.6]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -84,8 +86,8 @@ type: change
 - [[Changes/Raycast/2020-08-03-jira-extension|Jira Extension]] · Reliability and Performance
 - [[Changes/Raycast/2020-08-03-preferences|Preferences]] · Interface Experience
 - [[Changes/Raycast/2020-08-03-new-store-your-email-address-in-the-send-feedback-command-less-typing-for-you-mo|New: Store your email address in the Send Feedback command]] · Developer Workflow
-- [[Changes/Raycast/2020-08-03-new-the-update-flow-got-nicely-integrated-in-raycast-new-updates-show-up-on-the|New: The update flow got nicely integrated in Raycast]] · Developer Workflow
-- [[Changes/Raycast/2020-08-03-improvement-better-performance-and-indexing-of-the-root-search-including-a-smart|Improvement: Better performance and indexing of the root search, including a smarter…]] · Reliability and Performance
+- [[Changes/Raycast/2020-08-03-new-the-update-flow-got-nicely-integrated-in-raycast-new-updates-show-up-on-the|New: The update flow got nicely integrated in Raycast]] · Interface Experience
+- [[Changes/Raycast/2020-08-03-improvement-better-performance-and-indexing-of-the-root-search-including-a-smart|Improvement: Better performance and indexing of the root search, including a smarter…]] · Interface Experience
 - [[Changes/Raycast/2020-08-03-it-s-about-time-for-a-new-version-of-raycast-we-ve-rebuilt-the-app-to-make-it-fa|It’s about time for a new version of Raycast]] · Reliability and Performance
 - [[Changes/Raycast/2020-08-03-file-search|File Search]] · Reliability and Performance
 - [[Changes/Raycast/2020-08-03-powerful-calculator|Powerful Calculator]] · Pricing Model
@@ -97,13 +99,13 @@ type: change
 ## Nearby in Developer Workflow
 
 - Earlier: 2020-07-02 · Notion · [[Changes/Notion/2020-07-02-added-grey-as-an-alternative-spelling-for-the-slash-command-gray|Added /grey as an alternative spelling for the slash command /gray]]
-- Later: 2020-08-25 · Raycast · [[Changes/Raycast/2020-08-25-fallback-search-suggestions|Fallback search suggestions]]
+- Later: 2020-09-02 · Notion · [[Changes/Notion/2020-09-02-new-slash-command-shortcut-create-a-link-to-page-block-with-the-slash-command-lt|New slash command shortcut]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
+- Earliest classified record in the tracked set (unreviewed): 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

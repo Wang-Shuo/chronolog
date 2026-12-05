@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: ae0be3eab61cc4b022491f372ddf1154ecb1445715749e7fa79eaf1736b2a625
+machine_hash: 3c9ae729631cd88fba441a16b835d1192d21342f932b0263c08c10f4b8ca362c
 product: descript
 product_name: Descript
 record:
@@ -69,6 +69,8 @@ type: change
 # Descript Creator Plan
 
 **Descript** · 2020-07-28 · [[Themes/voice|Voice and Audio]] · [Official source](https://feedback.descript.com/changelog/descript-creator-plan) · from [[Releases/Descript/descript-2020-07-28-5f1a8f0d0ab2a046d22cef22-2eb79e50|Descript Creator Plan]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -91,7 +93,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

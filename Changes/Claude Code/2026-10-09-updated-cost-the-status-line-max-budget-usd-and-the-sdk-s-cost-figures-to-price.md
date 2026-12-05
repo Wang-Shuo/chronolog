@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: pricing
-machine_hash: 5272d041dc2908eeb59efc5709c13789bb187369ed336bb4b44279ce1f9f5716
+machine_hash: b5aee371e445e6f062d108bb23e46f2bc2826b9ffc6e78fab958fa343964a67a
 product: claude-code
 product_name: Claude Code
 record:
@@ -55,12 +55,20 @@ record:
     score: 50
     theme: model-support
   theme_resolution: manual-semantic-rule-v2
+  theme_review:
+    rationale: 'Capability evidence also supports this primary theme: Update displayed
+      Sonnet 5.5 cache-read estimates from $0.20 to $0.10 per million tokens.'
+    reviewed_on: '2026-11-10'
+    reviewer: Codex · archived-evidence semantic review
+    source_sha256: b30a68193fb7006ddaa3b87fa152fd6c401456d474b0c084b38761da59b395c4
+    theme: pricing-model
   title: Updated `/cost`, the status line, `--max-budget-usd` and the SDK's cost figures…
   type: change
 related_changes:
+- '[[Changes/Lovable/2026-10-07-set-credit-usage-limits-and-alerts-for-your-workspace|Set
+  credit usage limits and alerts for your workspace]]'
 - '[[Changes/Krea/2026-10-08-let-krea-know-which-workspace-reports-open-source-usage|Let
   Krea know which workspace reports open-source usage]]'
-- '[[Changes/Midjourney/2026-10-08-polish-bugs|POLISH & BUGS]]'
 - '[[Changes/OpenClaw/2026-10-08-claude-haiku-5-5-you-can-select-haiku-5-5-through-the-anthropic-api-and-claude-c|Claude
   Haiku 5.5. You can select Haiku 5.5 through the Anthropic API and Claude CLI]]'
 source_release: '[[Releases/Claude Code/claude-code-2026-10-09-v2-1-296-github-408141042-fd950e7a|claude-code-2026-10-09-v2-1-296-github-408141042-fd950e7a]]'
@@ -74,6 +82,8 @@ type: change
 # Updated `/cost`, the status line, `--max-budget-usd` and the SDK's cost figures…
 
 **Claude Code** · 2026-10-09 · [[Themes/pricing-model|Pricing Model]] · Pricing · [Official source](https://github.com/anthropics/claude-code/releases/tag/v2.1.296) · from [[Releases/Claude Code/claude-code-2026-10-09-v2-1-296-github-408141042-fd950e7a|v2.1.296]]
+
+Theme classification reviewed: 2026-11-10 · Codex · archived-evidence semantic review. This is not a capability launch-date review.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -108,7 +118,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

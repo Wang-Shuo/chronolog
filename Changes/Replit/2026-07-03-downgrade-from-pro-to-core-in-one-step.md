@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: pricing
-machine_hash: 42f79b8e15a3b7edbf9fa9ea425a423b607da40e67b4aecfe030c58c320d33bd
+machine_hash: a97ccd490d926ec87071717394fe55029c41878ae07c4f8a096ca83dc6630b54
 product: replit
 product_name: Replit
 record:
@@ -66,6 +66,8 @@ type: change
 # Downgrade from Pro to Core in one step
 
 **Replit** · 2026-07-03 · [[Themes/pricing-model|Pricing Model]] · Pricing · [Official source](https://docs.replit.com/updates/2026/07/03/changelog) · from [[Releases/Replit/replit-2026-07-03-2026-07-03-1318c060|Replit updates — 2026-07-03]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -77,7 +79,7 @@ type: change
 <!-- chronolog:begin region="context" -->
 ## Also in this release
 
-- [[Changes/Replit/2026-07-03-the-redesigned-replit-desktop-app|The redesigned Replit Desktop App]] · Mobile and Desktop
+- [[Changes/Replit/2026-07-03-the-redesigned-replit-desktop-app|The redesigned Replit Desktop App]] · Agent Mode
 - [[Changes/Replit/2026-07-03-billing|Billing]] · Pricing Model
 - [[Changes/Replit/2026-07-03-integrations|Integrations]] · Apps and Integrations
 - [[Changes/Replit/2026-07-03-sell-in-your-app-with-whop|Sell in your app with Whop]] · Agent Mode
@@ -93,7 +95,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

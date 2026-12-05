@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 610728b8914e8cdf3b6932f6ab8e0e5ca13c176cbbea81ae1040a08fd375bc7f
+machine_hash: e70115444f27faa7ae0203779633ae2f6b033c7b2624f203cfdd508a1ec20a3c
 product: raycast
 product_name: Raycast
 record:
@@ -71,6 +71,8 @@ type: change
 # Introducing: AI Extensions
 
 **Raycast** · 2025-02-26 · [[Themes/apps-integrations|Apps and Integrations]] · Launch · [Official source](https://www.raycast.com/changelog/macos-v1/1-93-0) · from [[Releases/Raycast/raycast-2025-02-26-macos-v1-1-93-0-e9e2b4d5|Raycast macos-v1 1.93.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -101,7 +103,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

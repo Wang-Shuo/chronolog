@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 28f15b0ce5e089857ab032f245de0ccbf91c44ccbaaac63ee7f4a89378ae0a8f
+machine_hash: b8e357791aaa03530ed95c825d1acaf136286cf99832a5292afad3e644364db4
 product: midjourney
 product_name: Midjourney
 record:
@@ -79,6 +79,8 @@ type: change
 # WHAT YOU SAID
 
 **Midjourney** · 2026-10-02 · [[Themes/interface-experience|Interface Experience]] · Launch · [Official source](https://updates.midjourney.com/alpha-changelog-10-1-26/) · from [[Releases/Midjourney/midjourney-2026-10-02-https-updates-midjourney-com-alpha-changelog-10-1-26-83e7ba5a|Alpha Changelog - 10/1/26]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -107,7 +109,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

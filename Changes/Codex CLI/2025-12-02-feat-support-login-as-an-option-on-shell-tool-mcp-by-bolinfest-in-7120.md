@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: f61dca12eab23305d20ee036658c600b079407913dd6da4827d81bc133a5e5f6
+machine_hash: 5501cb055a81a1472ce9c1bdf6269d5e121f8970517dc5675fc1b1271106c055
 product: codex-cli
 product_name: Codex CLI
 record:
@@ -54,9 +54,10 @@ record:
   title: 'feat: support login as an option on shell-tool-mcp by @bolinfest in #7120'
   type: change
 related_changes:
+- '[[Changes/Dify/2025-11-26-feat-implement-rfc-compliant-oauth-discovery-with-dynamic-scope-selection-for-mc|feat:
+  implement RFC-compliant OAuth discovery with dynamic scope selection for MCP…]]'
 - '[[Changes/Google Antigravity/2025-11-26-added-better-error-states-for-onboarding-users-during-authentication-flow|Added
   better error states for onboarding users during authentication flow]]'
-- '[[Changes/Lovable/2025-11-26-temporary-education-logins|Temporary education logins]]'
 - '[[Changes/Raycast/2025-11-27-authentication-removed-the-required-login-step-before-getting-started|Authentication
   : Removed the required login step before getting started]]'
 source_release: '[[Releases/Codex CLI/codex-cli-2025-12-02-rust-v0-64-0-github-266901625-82376886|codex-cli-2025-12-02-rust-v0-64-0-github-266901625-82376886]]'
@@ -70,6 +71,8 @@ type: change
 # feat: support login as an option on shell-tool-mcp by @bolinfest in #7120
 
 **Codex CLI** · 2025-12-02 · [[Themes/account-access|Account and Access]] · [Official source](https://github.com/openai/codex/releases/tag/rust-v0.64.0) · from [[Releases/Codex CLI/codex-cli-2025-12-02-rust-v0-64-0-github-266901625-82376886|0.64.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -103,7 +106,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

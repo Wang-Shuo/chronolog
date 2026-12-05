@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 3b1f2c5ca33d3081256abb199b3ddd6cc3e547b275fb2675e307a3da346716fa
+machine_hash: 143efc32b956baf6110bb3bc690e31574474c1f9ea0ac0c84578ddcd606fb7be
 product: raycast
 product_name: Raycast
 record:
@@ -58,6 +58,8 @@ type: change
 # AI: Hide AI models from chat, accessible from settings
 
 **Raycast** · 2025-09-12 · [[Themes/model-support|Model Support]] · [Official source](https://www.raycast.com/changelog/ios/1-0-13) · from [[Releases/Raycast/raycast-2025-09-12-ios-1-0-13-b5c9c471|Raycast ios 1.0.13]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -84,7 +86,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

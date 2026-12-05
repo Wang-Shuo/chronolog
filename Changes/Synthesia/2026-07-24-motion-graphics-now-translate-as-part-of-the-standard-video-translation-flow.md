@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 3439f82e6487826d1d5d215b4c9b86245869b9c0d4d75098521858edbaeebfe8
+machine_hash: 620d81467a2146c2fbe4a5a48ae81f368a06b99077ccaaed132215b397bb6244
 product: synthesia
 product_name: Synthesia
 record:
@@ -61,6 +61,8 @@ type: change
 # Translate motion graphics automatically
 
 **Synthesia** · 2026-07-24 · [[Themes/multimodal|Multimodal Input]] · [Official source](https://www.synthesia.io/updates/translate-motion-graphics-automatically) · from [[Releases/Synthesia/synthesia-2026-07-24-https-www-synthesia-io-updates-translate-motion-graphics-automat-d90e585c|Translate motion graphics automatically]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -83,7 +85,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

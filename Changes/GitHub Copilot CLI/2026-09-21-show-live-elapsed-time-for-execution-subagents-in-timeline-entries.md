@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 76859a1950fd74beb4cf351fc55c58f021a82e3cf9fed9045460472fe43df20c
+machine_hash: e17087329e424539b7d2dd15eb67c926b47c534b7887d9487d8fc969ce5cc0fb
 product: github-copilot-cli
 product_name: GitHub Copilot CLI
 record:
@@ -41,8 +41,8 @@ record:
   title: Show live elapsed time for execution subagents in timeline entries
   type: change
 related_changes:
-- '[[Changes/Devin/2026-09-21-shell-command-durations-in-the-worklog|Shell Command
-  Durations in the Worklog]]'
+- '[[Changes/Devin/2026-09-21-swe-2-research-preview-in-the-agent-selector|SWE-2 Research
+  Preview in the Agent Selector]]'
 - '[[Changes/ElevenLabs/2026-09-21-elevenagents|ElevenAgents]]'
 - '[[Changes/ElevenLabs/2026-09-21-elevenagents-d15bdd|ElevenAgents]]'
 source_release: '[[Releases/GitHub Copilot CLI/github-copilot-cli-2026-09-21-v1-0-87-github-393077593-9fe949ec|github-copilot-cli-2026-09-21-v1-0-87-github-393077593-9fe949ec]]'
@@ -56,6 +56,8 @@ type: change
 # Show live elapsed time for execution subagents in timeline entries
 
 **GitHub Copilot CLI** · 2026-09-21 · [[Themes/agent-mode|Agent Mode]] · [Official source](https://github.com/github/copilot-cli/releases/tag/v1.0.87) · from [[Releases/GitHub Copilot CLI/github-copilot-cli-2026-09-21-v1-0-87-github-393077593-9fe949ec|1.0.87]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -88,7 +90,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 52cc835101c2a63593508f34decbbcb86279fbc4a781fd3b35922eeca49b9efa
+machine_hash: 8f4e8cc7d7bf3211485c811c47562bcd0c12256f8ccb05d5a9da76c7781eefd1
 product: cursor
 product_name: Cursor
 record:
@@ -52,7 +52,8 @@ record:
   title: AI Linting
   type: change
 related_changes:
-- '[[Changes/Cursor/2023-05-20-upgrades-to-gpt-4-e59675|Upgrades to GPT-4]]'
+- '[[Changes/ChatGPT/2023-05-24-you-can-now-disable-your-chat-history-on-ios-conversations-started-on-your-devic|Disable
+  chat history on iOS]]'
 - '[[Changes/Dify/2023-05-25-feat-gpt4-max-token-set-to-8k-by-iamjoel-in-https-github-com-langgenius-dify-pul|feat:
   gpt4 max token set to 8k]]'
 - '[[Changes/Dify/2023-05-25-feat-generation-support-gpt4-by-iamjoel-in-https-github-com-langgenius-dify-pull|feat:
@@ -68,6 +69,8 @@ type: change
 # AI Linting
 
 **Cursor** · 2023-06-01 · [[Themes/model-support|Model Support]] · [Official source](https://cursor.com/changelog/0-2-23) · from [[Releases/Cursor/cursor-2023-06-01-0-2-23-https-cursor-com-changelog-0-2-23-23c82096|AI Linting (2023-06-01)]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -90,7 +93,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

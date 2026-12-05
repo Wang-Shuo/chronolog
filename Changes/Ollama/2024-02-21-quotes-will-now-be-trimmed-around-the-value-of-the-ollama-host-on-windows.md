@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 50986baca5da7045db6810d7753fc07bc638a9bf77878afb12fb7d9e12b500f8
+machine_hash: 86a18f4d00fcfbbd02dc3de3a8ef4f26eb09043f541e15c58426c2255dd13177
 product: ollama
 product_name: Ollama
 record:
@@ -43,8 +43,8 @@ record:
   title: Quotes will now be trimmed around the value of the `OLLAMA_HOST` on Windows
   type: change
 related_changes:
-- '[[Changes/Descript/2024-02-05-quick-recorder-gets-a-major-upgrade-on-macos|Quick
-  Recorder gets a major upgrade on MacOS]]'
+- '[[Changes/Aider/2024-01-04-prevent-false-auto-commits-on-windows-by-ctoth|Prevent
+  false auto-commits on Windows, by @ctoth]]'
 - '[[Changes/Ollama/2024-02-14-ollama-on-windows-is-now-available-in-preview|Ollama
   on Windows is now available in preview]]'
 - '[[Changes/Descript/2024-02-20-quick-recorder-issues-when-using-screen-time-on-macos|Quick
@@ -60,6 +60,8 @@ type: change
 # Quotes will now be trimmed around the value of the `OLLAMA_HOST` on Windows
 
 **Ollama** · 2024-02-21 · [[Themes/mobile-desktop|Mobile and Desktop]] · [Official source](https://github.com/ollama/ollama/releases/tag/v0.1.26) · from [[Releases/Ollama/ollama-2024-02-21-v0-1-26-github-142898859-bef18741|v0.1.26]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -85,7 +87,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

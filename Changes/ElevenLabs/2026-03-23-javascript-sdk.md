@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 47f7a2aefe6872efc3f18911230610e3990fe815fad42806be21c47bae01ed62
+machine_hash: 2980f7d1127f1dc4dc570f9a1a4f59a1efe21badbdf805d20ab297cf52bddab0
 product: elevenlabs
 product_name: ElevenLabs
 record:
@@ -61,6 +61,8 @@ type: change
 # JavaScript SDK
 
 **ElevenLabs** · 2026-03-23 · [[Themes/multimodal|Multimodal Input]] · Launch · [Official source](https://elevenlabs.io/docs/changelog/2026/3/23) · from [[Releases/ElevenLabs/elevenlabs-2026-03-23-2026-03-23-c7dac693|ElevenLabs updates — 2026-03-23]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -74,12 +76,11 @@ type: change
 
 - [[Changes/ElevenLabs/2026-03-23-speech-to-text|Speech to Text]] · Voice and Audio
 - [[Changes/ElevenLabs/2026-03-23-packages|Packages]] · Multimodal Input
-- [[Changes/ElevenLabs/2026-03-23-ios-sdk|iOS SDK]] · Mobile and Desktop
+- [[Changes/ElevenLabs/2026-03-23-ios-sdk|iOS SDK]] · Agent Mode
 - [[Changes/ElevenLabs/2026-03-23-workspaces|Workspaces]] · Apps and Integrations
 - [[Changes/ElevenLabs/2026-03-23-new-schemas|New Schemas]] · Model Support
 - [[Changes/ElevenLabs/2026-03-23-packages-v1-0-0-release-candidate|Packages v1.0.0 Release Candidate]] · Reliability and Performance
 - [[Changes/ElevenLabs/2026-03-23-elevenagents|ElevenAgents]] · Agent Mode
-- [[Changes/ElevenLabs/2026-03-23-sdk-releases|SDK Releases]] · Apps and Integrations
 - [[Changes/ElevenLabs/2026-03-23-python-sdk|Python SDK]] · Agent Mode
 <!-- chronolog:end -->
 
@@ -93,7 +94,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

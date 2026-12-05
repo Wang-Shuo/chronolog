@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: f8616702be46030931792f503b687fd702169f9aec3c9b3a23974ce56aa099c0
+machine_hash: bcac627147e3d0adf918f28fe9f826698e1340ca0572b4891e6033549571e221
 product: runway
 product_name: Runway
 record:
@@ -57,6 +57,8 @@ type: change
 # Publish Workflows as Apps
 
 **Runway** · 2025-12-04 · [[Themes/apps-integrations|Apps and Integrations]] · [Official source](https://runway.com/changelog) · from [[Releases/Runway/runway-2025-12-04-2025-12-04-publish-workflows-as-apps-879ac774|Publish Workflows as Apps]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -79,7 +81,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

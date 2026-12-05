@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 6511590172b423329b5dd49ecb977b8c6923af8dc136f3621d873ba310ec9869
+machine_hash: 08f3898af63a22c60262bf28316d0e53d40a04ac02708c2899f7c9d2e113ab46
 product: lm-studio
 product_name: LM Studio
 record:
@@ -60,6 +60,8 @@ type: change
 # [Developer] Moved logging options to the Developer Logs panel header (••• menu)
 
 **LM Studio** · 2025-01-30 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://lmstudio.ai/changelog/lmstudio/lmstudio-v0.3.9) · from [[Releases/LM Studio/lm-studio-2025-01-30-0-3-9-82c1097f|LM Studio 0.3.9]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -95,7 +97,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

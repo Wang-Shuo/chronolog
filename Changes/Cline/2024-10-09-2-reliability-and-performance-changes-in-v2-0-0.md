@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: dd04a71af2adaa9c5f9d86a81619c509d026a471774467f4f96f3787a747a396
+machine_hash: 311b11ef7381e81ad97aa021bae2a82ba761009c225f62b9dc6cfcf6ef4de1af
 product: cline
 product_name: Cline
 record:
@@ -66,6 +66,8 @@ type: change
 # 2 Reliability and Performance changes in v2.0.0
 
 **Cline** · 2024-10-09 · [[Themes/reliability-performance|Reliability and Performance]] · Digest · [Official source](https://github.com/cline/cline/releases/tag/v2.0.0) · from [[Releases/Cline/cline-2024-10-09-v2-0-0-github-179063623-cccde13e|v2.0.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -97,7 +99,7 @@ Source: https://github.com/cline/cline/releases/tag/v2.0.0
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

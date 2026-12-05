@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: launch
-machine_hash: ee58ad4b1d6b8428c684972381ee5ca1045dbffd388954b990af614e9dc65cce
+machine_hash: 3cc4e6af2c74849a44c0bb9aa84ecf913ed117e720dae9bda6979334a90ff925
 product: replit
 product_name: Replit
 record:
@@ -76,6 +76,8 @@ type: change
 # Plan mode improvements
 
 **Replit** · 2025-10-24 · [[Themes/reliability-performance|Reliability and Performance]] · Launch · [Official source](https://docs.replit.com/updates/2025/10/24/changelog) · from [[Releases/Replit/replit-2025-10-24-2025-10-24-e335466b|Replit updates — 2025-10-24]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -102,7 +104,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

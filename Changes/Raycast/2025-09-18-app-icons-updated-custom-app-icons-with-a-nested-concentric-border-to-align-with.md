@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 931351e352862109b3bd0022ba58119248fc05fefb410e794434607d229fee0f
+machine_hash: 04eb781f0ebfb6ba0976ab1ca0a5998efec0e187340439eeb6a26cd4ce933e28
 product: raycast
 product_name: Raycast
 record:
@@ -46,7 +46,8 @@ record:
     align…'
   type: change
 related_changes:
-- '[[Changes/Raycast/2025-09-15-macos-tahoe-ready|macOS Tahoe Ready]]'
+- '[[Changes/Raycast/2025-09-12-misc-updated-design-and-support-for-ios-26|Misc: Updated
+  design and support for iOS 26]]'
 - '[[Changes/Superwhisper/2025-09-15-tahoe-icon-claude-improvements|Tahoe Icon & Claude
   Improvements]]'
 - '[[Changes/ChatGPT/2025-09-17-the-thinking-time-toggle-is-live-today-on-chatgpt-com-settings-you-choose-on-the|The
@@ -62,6 +63,8 @@ type: change
 # App Icons : Updated custom app icons with a nested concentric border to align…
 
 **Raycast** · 2025-09-18 · [[Themes/mobile-desktop|Mobile and Desktop]] · [Official source](https://www.raycast.com/changelog/ios/1-0-15) · from [[Releases/Raycast/raycast-2025-09-18-ios-1-0-15-b8cd78a4|Raycast ios 1.0.15]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -81,13 +84,13 @@ type: change
 ## Nearby in Mobile and Desktop
 
 - Earlier: 2025-09-17 · ChatGPT · [[Changes/ChatGPT/2025-09-17-the-thinking-time-toggle-is-live-today-on-chatgpt-com-settings-you-choose-on-the|The thinking-time toggle is live today on chatgpt.com]]
-- Later: 2025-09-23 · Superwhisper · [[Changes/Superwhisper/2025-09-23-macos-26-design-ultra-translation-updates|macOS 26 Design & Ultra Translation Updates]]
+- Later: 2025-10-01 · Cline · [[Changes/Cline/2025-10-01-2-mobile-and-desktop-changes-in-v3-32-6|2 Mobile and Desktop changes in v3.32.6]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 1afbbe06015e4f9a4735632d365ccca0c738281e5b1e9780027fdcb0a3ae0808
+machine_hash: f17628cb8f2f420482ac02fc73a6cd9f97987be6d53c5e298259444f6b1abae5
 product: microsoft-365-copilot
 product_name: Microsoft 365 Copilot
 record:
@@ -60,6 +60,8 @@ type: change
 # Plan and build solutions on SharePoint with Copilot in SharePoint…
 
 **Microsoft 365 Copilot** · 2026-07-29 · [[Themes/editor-experience|Editor Experience]] · Launch · [Official source](https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes#july-29-2026) · from [[Releases/Microsoft 365 Copilot/microsoft-365-copilot-2026-07-29-2026-07-29-599fab6b|Microsoft 365 Copilot updates — 2026-07-29]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -92,7 +94,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

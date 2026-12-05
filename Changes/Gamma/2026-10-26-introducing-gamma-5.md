@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: launch
-machine_hash: 3be457d513990acefd33c6a82031307f65c07f72d2aa444eba2a5e438007c174
+machine_hash: 6df82d9a896416c3aa2cdcae1a3d7a0b9f61d74d5a72a76d306f7e32fa00a526
 product: gamma
 product_name: Gamma
 record:
@@ -91,6 +91,8 @@ type: change
 # Introducing Gamma 5
 
 **Gamma** · 2026-10-26 · [[Themes/apps-integrations|Apps and Integrations]] · Launch · [Official source](https://ideas.gamma.app/changelog/whats-new-in-gamma-septemberoctober-2026) · from [[Releases/Gamma/gamma-2026-10-26-6adfa60dfb9f73d63d1f52fd-593d6949|What’s new in Gamma  /  September–October 2026]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -104,7 +106,7 @@ type: change
 
 - [[Changes/Gamma/2026-10-26-previews-that-match-your-format|Previews that match your format]] · Files and Data
 - [[Changes/Gamma/2026-10-26-clearer-credit-balances|Clearer credit balances]] · Pricing Model
-- [[Changes/Gamma/2026-10-26-exports-that-stay-closer-to-your-design|Exports that stay closer to your design]] · Presentation Creation
+- [[Changes/Gamma/2026-10-26-exports-that-stay-closer-to-your-design|Exports that stay closer to your design]] · Files and Data
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
@@ -117,7 +119,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

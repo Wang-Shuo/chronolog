@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 97b44cb0d6c522c20d7b42a6a0c454302581245e8cf8b40fa3ba81962dc27845
+machine_hash: 537413e0e78806193b93c9950c1e048352339ed69381292bd6695104334a6e42
 product: devin
 product_name: Devin
 record:
@@ -49,10 +49,10 @@ record:
   title: 'Bitbucket Data Center: Comments, Reviewers and Decline'
   type: change
 related_changes:
+- '[[Changes/Claude Code/2026-09-22-vscode-changed-open-in-new-tab-to-open-claude-beside-the-editor-group-you-are-wo|VSCode
+  Changed "Open in New Tab" to open Claude beside the editor group you…]]'
 - '[[Changes/Codex CLI/2026-09-22-6-editor-experience-changes-in-rust-v0-156-0|6 Editor
   Experience changes in rust-v0.156.0]]'
-- '[[Changes/GitHub Copilot CLI/2026-09-22-in-the-sessions-tab-rows-you-can-dismiss-now-take-x-then-x-again-to-confirm-a-lo|In
-  the Sessions tab, rows you can dismiss now take x then x again to confirm]]'
 - '[[Changes/Google Antigravity/2026-09-22-prompt-actions-in-interactive-widgets-and-html-artifacts-now-fill-in-and-focus-t|Prompt
   actions in interactive widgets and HTML artifacts now fill in and focus…]]'
 source_release: '[[Releases/Devin/devin-2026-09-23-2026-09-23-6719e501|devin-2026-09-23-2026-09-23-6719e501]]'
@@ -66,6 +66,8 @@ type: change
 # Bitbucket Data Center: Comments, Reviewers and Decline
 
 **Devin** · 2026-09-23 · [[Themes/editor-experience|Editor Experience]] · Launch · [Official source](https://docs.devin.ai/release-notes/2026) · from [[Releases/Devin/devin-2026-09-23-2026-09-23-6719e501|Devin updates — 2026-09-23]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -109,7 +111,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

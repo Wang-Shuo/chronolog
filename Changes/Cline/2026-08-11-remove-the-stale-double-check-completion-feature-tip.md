@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: cae2e619a9bcf3ea127e51443f265829d17d9e15882bb44e79f8e18b24d58706
+machine_hash: 754c8c1c92f33b2fddc9f420ffe5b3703a06626079feeb85d2dad70b13e81da7
 product: cline
 product_name: Cline
 record:
@@ -57,6 +57,8 @@ type: change
 # Remove the stale "Double-Check Completion" feature tip
 
 **Cline** · 2026-08-11 · [[Themes/editor-experience|Editor Experience]] · [Official source](https://github.com/cline/cline/releases/tag/v4.1.8) · from [[Releases/Cline/cline-2026-08-11-v4-1-8-github-368323449-3edb942e|v4.1.8]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -85,7 +87,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: d33468787de63812ae66bcf4e3a5ad37c5d20dab7bc80c33d51b7a56e28dbc2c
+machine_hash: 3c5554466bbca6cf30a22ef66b7322c3c261560037ec0e0e127f09a23c7b693a
 product: gemini-cli
 product_name: Gemini CLI
 record:
@@ -66,10 +66,10 @@ record:
   title: 11 Model Support changes in v0.1.14
   type: change
 related_changes:
+- '[[Changes/LM Studio/2025-07-22-added-think-toggle-button-into-chat-input-for-models-that-support-turning-thinki|Added
+  "Think" toggle button into chat input for models that support turning thinking…]]'
 - '[[Changes/Cline/2025-07-23-adding-support-for-new-models-qwen-3-models-on-qwen-provider-by-arafatkatze-in-h|Adding
   support for new models Qwen 3 models on Qwen provider]]'
-- '[[Changes/Dify/2025-07-23-2-model-support-changes-in-1-7-0|2 Model Support changes
-  in 1.7.0]]'
 - '[[Changes/OpenHands/2025-07-24-2-model-support-changes-in-0-50-0|2 Model Support
   changes in 0.50.0]]'
 source_release: '[[Releases/Gemini CLI/gemini-cli-2025-07-25-v0-1-14-github-235287807-631ef7fa|gemini-cli-2025-07-25-v0-1-14-github-235287807-631ef7fa]]'
@@ -83,6 +83,8 @@ type: change
 # 11 Model Support changes in v0.1.14
 
 **Gemini CLI** · 2025-07-25 · [[Themes/model-support|Model Support]] · Digest · [Official source](https://github.com/google-gemini/gemini-cli/releases/tag/v0.1.14) · from [[Releases/Gemini CLI/gemini-cli-2025-07-25-v0-1-14-github-235287807-631ef7fa|Release v0.1.14]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -118,7 +120,6 @@ Source: https://github.com/google-gemini/gemini-cli/releases/tag/v0.1.14
 
 - [[Changes/Gemini CLI/2025-07-25-5-agent-mode-changes-in-v0-1-14|5 Agent Mode changes in v0.1.14]] · Agent Mode
 - [[Changes/Gemini CLI/2025-07-25-run-model-availability-check-in-the-background-to-speed-up-startup-by-sandytao52|Run model availability check in the background to speed up startup]] · Reliability and Performance
-- [[Changes/Gemini CLI/2025-07-25-2-context-window-changes-in-v0-1-14|2 Context Window changes in v0.1.14]] · Context Window
 - [[Changes/Gemini CLI/2025-07-25-migrate-privacy-to-new-architecture-by-abhipatel12-in-https-github-com-google-ge|Migrate /privacy to new architecture]] · Safety and Privacy
 - [[Changes/Gemini CLI/2025-07-25-4-account-and-access-changes-in-v0-1-14|4 Account and Access changes in v0.1.14]] · Account and Access
 - [[Changes/Gemini CLI/2025-07-25-18-apps-and-integrations-changes-in-v0-1-14|18 Apps and Integrations changes in v0.1.14]] · Apps and Integrations
@@ -128,6 +129,7 @@ Source: https://github.com/google-gemini/gemini-cli/releases/tag/v0.1.14
 - [[Changes/Gemini CLI/2025-07-25-16-developer-workflow-changes-in-v0-1-14|16 Developer Workflow changes in v0.1.14]] · Developer Workflow
 - [[Changes/Gemini CLI/2025-07-25-4-automation-and-scheduling-changes-in-v0-1-14|4 Automation and Scheduling changes in v0.1.14]] · Automation and Scheduling
 - [[Changes/Gemini CLI/2025-07-25-feat-memory-make-directory-search-limit-on-memory-discovery-configurable-with-se|feat(memory): make directory search limit on memory discovery configurable…]] · Memory and Personalization
+- [[Changes/Gemini CLI/2025-07-25-2-context-window-changes-in-v0-1-14|2 other changes in v0.1.14]] · Other changes
 - [[Changes/Gemini CLI/2025-07-25-57-other-changes-in-v0-1-14|57 other changes in v0.1.14]] · Other changes
 <!-- chronolog:end -->
 
@@ -141,7 +143,7 @@ Source: https://github.com/google-gemini/gemini-cli/releases/tag/v0.1.14
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

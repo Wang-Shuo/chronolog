@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: ac9b355b5bfbdc5f9566b6c76b44b06fdab9cb287b85f2b533d99e7ee497432e
+machine_hash: b585ebf272ffb65bc83804cecfbc7dfc27e8acffa32d29993a5eba2e7cff142a
 product: notion
 product_name: Notion
 record:
@@ -82,6 +82,8 @@ type: change
 # More improvements
 
 **Notion** · 2026-01-20 · [[Themes/reliability-performance|Reliability and Performance]] · Launch · [Official source](https://www.notion.com/releases/2026-01-20) · from [[Releases/Notion/notion-2026-01-20-https-www-notion-com-releases-2026-01-20-e5d5e3a0|Notion 3.2: Mobile AI, new models, people directory]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -123,7 +125,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

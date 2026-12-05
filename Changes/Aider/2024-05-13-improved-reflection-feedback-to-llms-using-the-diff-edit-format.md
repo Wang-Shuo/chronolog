@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: ee8a0ba8bc2808bcabbd09bcbf4ac173b644a2679ca5877a38d1329c7458ceae
+machine_hash: 8b65a0054c5b075806b857abc3456988015aec8314de0a326542b7ddcec039ed
 product: aider
 product_name: Aider
 record:
@@ -59,6 +59,8 @@ type: change
 # Improved reflection feedback to LLMs using the diff edit format
 
 **Aider** · 2024-05-13 · [[Themes/editor-experience|Editor Experience]] · [Official source](https://github.com/Aider-AI/aider/releases/tag/v0.35.0) · from [[Releases/Aider/aider-2024-05-13-v0-35-0-github-155558453-42e8504a|v0.35.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -85,7 +87,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

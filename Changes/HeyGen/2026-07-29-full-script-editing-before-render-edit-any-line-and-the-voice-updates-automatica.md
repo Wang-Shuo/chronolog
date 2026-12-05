@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: b50dcc3f7162a8b23eccbb3f351cabcba2181cd78fbaaf59e4dd06dcc525141f
+machine_hash: 9e56b23aadd5b4bf9cac64f07fdf4df9457873f8478baa1ac9f448c236c39726
 product: heygen
 product_name: HeyGen
 record:
@@ -60,6 +60,8 @@ type: change
 # Full script editing before render: Edit any line and the voice updates automatically
 
 **HeyGen** · 2026-07-29 · [[Themes/voice|Voice and Audio]] · [Official source](https://heygen.noticeable.news/publications/introducing-video-podcast-in-heygen-apps) · from [[Releases/HeyGen/heygen-2026-07-29-https-heygen-noticeable-news-publications-introducing-video-podc-65edd984|Introducing Video Podcast in HeyGen Apps]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -88,7 +90,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 26218424e633b06e18e8b1770e5ba2a2a6d15961d0f7961bd2016011c152b93f
+machine_hash: 06a6c8f98307f9488a9d7ecb5630e9951a6b4b48f187488f43bf7d4b686f3b99
 product: cursor
 product_name: Cursor
 record:
@@ -43,10 +43,11 @@ record:
   title: Extension marketplace supports custom URLs
   type: change
 related_changes:
-- '[[Changes/Devin/2025-07-28-slack-thread-mode-preference|Slack Thread Mode Preference]]'
 - '[[Changes/Dify/2025-07-28-2-apps-and-integrations-changes-in-1-7-1|2 Apps and Integrations
   changes in 1.7.1]]'
 - '[[Changes/ElevenLabs/2025-07-28-sdks|SDKs]]'
+- '[[Changes/Granola/2025-07-28-granola-is-now-connected-with-zapier-so-you-can-connect-your-notes-to-over-8-000|Your
+  meeting notes, now connected with 8,000+ apps]]'
 source_release: '[[Releases/Cursor/cursor-2025-07-29-1-3-https-cursor-com-changelog-1-3-d153efc3|cursor-2025-07-29-1-3-https-cursor-com-changelog-1-3-d153efc3]]'
 source_type: cursor_changelog
 theme: apps-integrations
@@ -58,6 +59,8 @@ type: change
 # Extension marketplace supports custom URLs
 
 **Cursor** · 2025-07-29 · [[Themes/apps-integrations|Apps and Integrations]] · [Official source](https://cursor.com/changelog/1-3) · from [[Releases/Cursor/cursor-2025-07-29-1-3-https-cursor-com-changelog-1-3-d153efc3|Shared terminal with Agent, context usage in chat, and faster edits]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -84,14 +87,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Apps and Integrations
 
-- Earlier: 2025-07-28 · ElevenLabs · [[Changes/ElevenLabs/2025-07-28-sdks|SDKs]]
+- Earlier: 2025-07-28 · Granola · [[Changes/Granola/2025-07-28-granola-is-now-connected-with-zapier-so-you-can-connect-your-notes-to-over-8-000|Your meeting notes, now connected with 8,000+ apps]]
 - Later: 2025-07-30 · Gemini CLI · [[Changes/Gemini CLI/2025-07-30-19-apps-and-integrations-changes-in-v0-1-15|19 Apps and Integrations changes in v0.1.15]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

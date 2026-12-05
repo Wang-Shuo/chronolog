@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: cf299b914a0b24b287f894825ab6503e976a0ea3f8b212671febf36b9c96129c
+machine_hash: 9851b527ababf517472dd2030fc1f501b15acce196f0b0b91b903719a24f920a
 product: openhands
 product_name: OpenHands
 record:
@@ -59,6 +59,8 @@ type: change
 # Added OAuth 2.0 Device Flow for CLI authentication
 
 **OpenHands** · 2025-12-30 · [[Themes/account-access|Account and Access]] · [Official source](https://github.com/OpenHands/OpenHands/releases/tag/1.1.0) · from [[Releases/OpenHands/openhands-2025-12-30-1-1-0-github-273438720-22c53f63|1.1.0 - 2025-12-30]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -85,7 +87,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

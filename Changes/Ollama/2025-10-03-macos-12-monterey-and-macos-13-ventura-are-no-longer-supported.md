@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: policy
-machine_hash: e7f45e650956b012b2f61a91bc6559989b1bac4c468e7bc78f802fc251908626
+machine_hash: 07f2e3e45f61b2e8d88bf2f081e62bdf24feb73b1372017ef45db91f75e11a1d
 product: ollama
 product_name: Ollama
 record:
@@ -41,8 +41,8 @@ record:
   title: macOS 12 Monterey and macOS 13 Ventura are no longer supported
   type: change
 related_changes:
-- '[[Changes/Claude/2025-09-29-creating-and-editing-files-with-claude-for-pro-plans-and-mobile|Creating
-  and editing files with Claude for Pro plans and mobile]]'
+- '[[Changes/Raycast/2025-09-18-app-icons-updated-custom-app-icons-with-a-nested-concentric-border-to-align-with|App
+  Icons : Updated custom app icons with a nested concentric border to align…]]'
 - '[[Changes/Cline/2025-10-01-2-mobile-and-desktop-changes-in-v3-32-6|2 Mobile and
   Desktop changes in v3.32.6]]'
 - '[[Changes/Codex CLI/2025-10-03-experimental-reduce-repetitive-approval-for-read-only-commands-on-windows-4269|(experimental)
@@ -58,6 +58,8 @@ type: change
 # macOS 12 Monterey and macOS 13 Ventura are no longer supported
 
 **Ollama** · 2025-10-03 · [[Themes/mobile-desktop|Mobile and Desktop]] · Policy · [Official source](https://github.com/ollama/ollama/releases/tag/v0.12.4) · from [[Releases/Ollama/ollama-2025-10-03-v0-12-4-github-251905539-120d775a|v0.12.4]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -84,7 +86,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

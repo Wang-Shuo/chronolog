@@ -7,7 +7,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: e6879de2d7958f5c2cb151bf1933b81111dc0c53ff6fc1eb0c3b08c909dd9205
+machine_hash: 47110c709fba951005dfb52c22bd368fa21bd3c91b7972bde0a702a5c00bb621
 product: descript
 product_name: Descript
 record:
@@ -82,7 +82,7 @@ Source: https://feedback.descript.com/changelog/release-roundupseptember-24th-20
 - [[Changes/Descript/2025-09-24-4-video-generation-changes-in-release-roundup-september-24th-2025|4 Video Generation changes in Release roundup—September 24th, 2025]] · Video Generation
 - [[Changes/Descript/2025-09-24-rooms-updates-lossless-wav-recording-audio-only-mode-and-camera-resolution-contr|Rooms updates—Lossless WAV recording, Audio-only mode, and Camera resolution…]] · Voice and Audio
 - [[Changes/Descript/2025-09-24-transcription-glossary-now-available-for-all-plans|Transcription glossary now available for all plans]] · Voice and Audio
-- [[Changes/Descript/2025-09-24-video-regenerate-beta-improvements|Video regenerate (beta) improvements]] · Voice and Audio
+- [[Changes/Descript/2025-09-24-video-regenerate-beta-improvements|Video regenerate (beta) improvements]] · Model Support
 - [[Changes/Descript/2025-09-24-new-media-generation-model-selection-in-settings|New media generation model selection in Settings]] · Model Support
 - [[Changes/Descript/2025-09-24-what-does-lossless-mean|What does lossless mean?]] · Voice and Audio
 - [[Changes/Descript/2025-09-24-these-new-controls-allow-you-to-optimize-for-your-internet-connection-by-selecti|These new controls allow you to optimize for your internet connection by selecting…]] · Interface Experience

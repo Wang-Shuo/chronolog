@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: a34ab50f5f8bd8b8280332dbb680486d11e7cc78f771f1391c89c7b23d67b898
+machine_hash: 75ffd50a56d6b83d072854e8f854d3f9661bc2c6bc7f9a9e806c992c8927657c
 product: runway
 product_name: Runway
 record:
@@ -41,6 +41,12 @@ record:
   theme: video-generation
   theme_matches: []
   theme_resolution: manual-semantic-rule-v2
+  theme_review:
+    rationale: The archived excerpt supports this product/theme scope.
+    reviewed_on: '2026-11-10'
+    reviewer: Codex · archived-evidence semantic review
+    source_sha256: fd9fc32c69926f053f82ed0f096e54d06da202b98ae067334d0c0bcd2007af29
+    theme: video-generation
   title: Restyle Video
   type: change
 related_changes:
@@ -61,6 +67,8 @@ type: change
 # Restyle Video
 
 **Runway** · 2025-03-06 · [[Themes/video-generation|Video Generation]] · [Official source](https://runway.com/changelog) · from [[Releases/Runway/runway-2025-03-06-2025-03-06-restyle-video-1da0b66d|Restyle Video]]
+
+Theme classification reviewed: 2026-11-10 · Codex · archived-evidence semantic review. This is not a capability launch-date review.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -83,7 +91,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-10-21 · Descript · [[Changes/Descript/2020-10-21-descript-now-supports-additional-video-editing-features-to-help-you-create-profe|Descript now supports additional video editing features to help you create…]]
+- Earliest classified record in the tracked set (unreviewed): 2020-10-21 · Descript · [[Changes/Descript/2020-10-21-descript-now-supports-additional-video-editing-features-to-help-you-create-profe|Descript now supports additional video editing features to help you create…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

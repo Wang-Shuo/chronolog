@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: pricing
-machine_hash: e031a5b6546dd533ab9a1a49205469bb5803ae7189edf3266bd30cd8b3e0f84c
+machine_hash: b74521c6572bda29eec024e7ba5e021edb10875e6f6f7496c9b85c51a29b8baa
 product: notion
 product_name: Notion
 record:
@@ -48,6 +48,12 @@ record:
   source_release: notion-2021-04-21-https-www-notion-com-releases-2021-04-21-ceb95a15
   source_type: notion_changelog
   theme: pricing-model
+  theme_review:
+    rationale: Apple Pay and Google Pay become subscription payment methods.
+    reviewed_on: '2026-11-10'
+    reviewer: Codex · archived-evidence semantic review
+    source_sha256: 907c65a838f33d667721385dcd0f46451cc12b09a35b3ceabac223a8589d08e7
+    theme: pricing-model
   title: "Upgrade with Apple Pay & Google Pay \U0001F4B3"
   type: change
 related_changes:
@@ -67,6 +73,8 @@ type: change
 # Upgrade with Apple Pay & Google Pay 💳
 
 **Notion** · 2021-04-21 · [[Themes/pricing-model|Pricing Model]] · Pricing · [Official source](https://www.notion.com/releases/2021-04-21) · from [[Releases/Notion/notion-2021-04-21-https-www-notion-com-releases-2021-04-21-ceb95a15|Notion is faster and more reliable 🐇]]
+
+Theme classification reviewed: 2026-11-10 · Codex · archived-evidence semantic review. This is not a capability launch-date review.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -97,7 +105,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

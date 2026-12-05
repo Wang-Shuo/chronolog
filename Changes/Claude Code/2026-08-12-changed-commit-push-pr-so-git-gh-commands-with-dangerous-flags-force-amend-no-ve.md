@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 093edf088e5f016a35be373023ce9fd0b3e6d0bbb6ed6e2546c64e88f052c3e0
+machine_hash: fc77d116419eb5e94f04d38bd1545ede476356efcb5f7cf102d6a7d39b3fada6
 product: claude-code
 product_name: Claude Code
 record:
@@ -45,10 +45,9 @@ record:
   title: Changed `/commit-push-pr` so git/gh commands with dangerous flags…
   type: change
 related_changes:
-- '[[Changes/Cline/2026-08-09-include-files-that-were-untracked-when-a-snapshot-was-taken-in-checkpoint-diffs|Include
-  files that were untracked when a snapshot was taken in checkpoint diffs…]]'
 - '[[Changes/GitHub Copilot CLI/2026-08-10-4-developer-workflow-changes-in-v1-0-79|4
   Developer Workflow changes in v1.0.79]]'
+- '[[Changes/Windsurf/2026-08-10-devin-desktop|Devin Desktop]]'
 - '[[Changes/Gemini CLI/2026-08-11-4-developer-workflow-changes-in-v0-55-1|4 Developer
   Workflow changes in v0.55.1]]'
 source_release: '[[Releases/Claude Code/claude-code-2026-08-12-v2-1-229-github-369475532-b063933d|claude-code-2026-08-12-v2-1-229-github-369475532-b063933d]]'
@@ -62,6 +61,8 @@ type: change
 # Changed `/commit-push-pr` so git/gh commands with dangerous flags…
 
 **Claude Code** · 2026-08-12 · [[Themes/developer-workflow|Developer Workflow]] · [Official source](https://github.com/anthropics/claude-code/releases/tag/v2.1.229) · from [[Releases/Claude Code/claude-code-2026-08-12-v2-1-229-github-369475532-b063933d|v2.1.229]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -93,7 +94,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
+- Earliest classified record in the tracked set (unreviewed): 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

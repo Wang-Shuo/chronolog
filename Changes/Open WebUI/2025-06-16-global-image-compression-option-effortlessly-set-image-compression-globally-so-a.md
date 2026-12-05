@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 7643d12f6e47e9e27f26cae582afc4201f6eea406e0d409f5a574bf3af19d3a9
+machine_hash: 05d2c8166539ec2405f3faf909f0abf80cf0f074c9749d17ad834a74630ee3d5
 product: open-webui
 product_name: Open WebUI
 record:
@@ -47,8 +47,8 @@ record:
   title: "\U0001F5BC️ **Global Image Compression Option**"
   type: change
 related_changes:
-- '[[Changes/Cursor/2025-06-12-use-cursor-where-your-team-works-3e7ca8|Use Cursor
-  where your team works]]'
+- '[[Changes/ChatGPT/2025-06-12-starting-today-we-re-adding-several-updates-to-projects-in-chatgpt-to-help-you-d|Starting
+  today, we’re adding several updates to projects in ChatGPT to help you do…]]'
 - '[[Changes/Replit/2025-06-13-teams-members-page-improvements|Teams members page
   improvements]]'
 - '[[Changes/Replit/2025-06-13-organization-app-sharing-improvement|Organization app
@@ -64,6 +64,8 @@ type: change
 # 🖼️ **Global Image Compression Option**
 
 **Open WebUI** · 2025-06-16 · [[Themes/collaboration|Collaboration]] · [Official source](https://github.com/open-webui/open-webui/releases/tag/v0.6.15) · from [[Releases/Open WebUI/open-webui-2025-06-16-v0-6-15-github-225589258-f1066959|v0.6.15]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -99,7 +101,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
+- Earliest classified record in the tracked set (unreviewed): 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

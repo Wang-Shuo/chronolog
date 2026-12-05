@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 9f356c08adcac620c080ebbd27095f28bfbc126a785318dfb43eb60384be34f4
+machine_hash: 48e52286a13b43bc409b497c5aff4cba482658e37b927a22ea3da4f3f0a3dc74
 product: cursor
 product_name: Cursor
 record:
@@ -40,8 +40,8 @@ record:
   title: 0.48.2 - Allows users to accept/reject file edited in another chat tab
   type: change
 related_changes:
-- '[[Changes/Aider/2025-03-21-added-commands-to-switch-between-model-types-editor-model-for-editor-model-and-w|Added
-  commands to switch between model types]]'
+- '[[Changes/Raycast/2025-03-19-focus-added-a-toggle-in-the-extension-setting-to-allow-all-websites-in-allow-mod|Focus:
+  Added a toggle in the extension setting to allow all websites in Allow mode…]]'
 - '[[Changes/Replit/2025-03-21-visual-editor|Visual Editor]]'
 - '[[Changes/Cline/2025-03-23-add-fix-with-cline-code-action-when-you-see-a-lightbulb-icon-in-your-editor-you|Add
   Fix with Cline code action - when you see a lightbulb icon in your editor, you…]]'
@@ -56,6 +56,8 @@ type: change
 # 0.48.2 - Allows users to accept/reject file edited in another chat tab
 
 **Cursor** · 2025-03-23 · [[Themes/editor-experience|Editor Experience]] · [Official source](https://cursor.com/changelog/0-48-x) · from [[Releases/Cursor/cursor-2025-03-23-0-48-x-https-cursor-com-changelog-0-48-x-7b3e771b|Chat tabs, Custom modes & Faster indexing]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -94,7 +96,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

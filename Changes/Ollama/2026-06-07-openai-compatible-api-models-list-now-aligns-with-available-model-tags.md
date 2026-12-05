@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: a6a1dba985f2c1067f35d8f25695616498f769f7b5c36ffd1e304cf81366b021
+machine_hash: e65e4a411a3787cd57c363a4080054be4f6998d7c8200082cdcd276f8a0c0952
 product: ollama
 product_name: Ollama
 record:
@@ -60,6 +60,8 @@ type: change
 # OpenAI-compatible API models list now aligns with available model tags
 
 **Ollama** · 2026-06-07 · [[Themes/model-support|Model Support]] · [Official source](https://github.com/ollama/ollama/releases/tag/v0.30.7) · from [[Releases/Ollama/ollama-2026-06-07-v0-30-7-github-335267984-96c79b41|v0.30.7]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,7 +88,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

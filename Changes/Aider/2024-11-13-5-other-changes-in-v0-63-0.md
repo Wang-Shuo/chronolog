@@ -7,7 +7,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: b7d4753bc1ac1006697169c906f19f75eda3d8ddf9a62fa682873d2e7adf0645
+machine_hash: f042186dddc9ab22e51e246a0f452519d77d5ea7b784f7f62505e9efd7fab943
 product: aider
 product_name: Aider
 record:
@@ -69,7 +69,7 @@ Source: https://github.com/Aider-AI/aider/releases/tag/v0.63.0
 <!-- chronolog:begin region="context" -->
 ## Also in this release
 
-- [[Changes/Aider/2024-11-13-web-command-just-adds-the-page-to-the-chat-without-triggering-an-llm-response|/web command just adds the page to the chat, without triggering an LLM response]] · Model Support
+- [[Changes/Aider/2024-11-13-web-command-just-adds-the-page-to-the-chat-without-triggering-an-llm-response|/web command just adds the page to the chat, without triggering an LLM response]] · Search and Browsing
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->

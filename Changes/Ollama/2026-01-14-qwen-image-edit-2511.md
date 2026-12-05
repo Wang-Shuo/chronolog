@@ -15,7 +15,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 0a4678ecdfd436f6171f9f59fe2dd34e6bd4f465c56774d24f96e5bf759562a0
+machine_hash: f64597486711430d44573f9b9cb4591612d2afa587f8e396519286d0a4cd0006
 product: ollama
 product_name: Ollama
 record:
@@ -57,6 +57,8 @@ type: change
 # Qwen-Image-Edit-2511
 
 **Ollama** · 2026-01-14 · [[Themes/editor-experience|Editor Experience]] · [Official source](https://github.com/ollama/ollama/releases/tag/v0.14.1) · from [[Releases/Ollama/ollama-2026-01-14-v0-14-1-github-276825791-f06d0e6e|v0.14.1]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -83,7 +85,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

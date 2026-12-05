@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 0c6ff55937f3b214a469204e7ce4515d2c1f4a9975132076fc56215d475d27cb
+machine_hash: a1aa5dfebc8f60005e6eccabb3313a4aac4314d85bd91870ca20094772eadc70
 product: midjourney
 product_name: Midjourney
 record:
@@ -66,6 +66,8 @@ type: change
 # How to use it / how does it work
 
 **Midjourney** · 2024-03-07 · [[Themes/reliability-performance|Reliability and Performance]] · Launch · [Official source](https://updates.midjourney.com/launching-v6-turbo/) · from [[Releases/Midjourney/midjourney-2024-03-07-https-updates-midjourney-com-launching-v6-turbo-e6b53f93|Launching V6 Turbo]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -96,7 +98,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

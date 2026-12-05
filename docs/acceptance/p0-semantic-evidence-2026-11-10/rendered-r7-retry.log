@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "/Users/wangshuo/SideProjects/chronolog/docs/acceptance/p0-semantic-evidence-2026-11-10/verify_rendered.py", line 56, in <module>
+    assert soup.select_one('meta[name="description"]')['content']==case['new_description'],path
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: _pipeline/p0-verification-20261110-r7/site/Changes/Dify/2023-07-27-3-agent-mode-changes-in-0-3-11.html

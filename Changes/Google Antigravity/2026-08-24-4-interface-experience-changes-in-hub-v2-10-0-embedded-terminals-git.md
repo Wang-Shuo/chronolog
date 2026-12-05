@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 19ee5c9bb05e586c5fa3cf121102794fff3e58e0ff8de202d5dbb44d6b4a324d
+machine_hash: fb1d2ccbc43e8d27f71aa528566e24f7f9018c65792897cf9ab63fb0d5501fd7
 product: google-antigravity
 product_name: Google Antigravity
 record:
@@ -52,11 +52,11 @@ record:
   title: 4 Interface Experience changes in HUB v2.10.0 — Embedded Terminals, Git…
   type: change
 related_changes:
-- '[[Changes/OpenCode/2026-08-21-core-preserve-cerebras-max-completion-tokens-without-applying-an-extra-output-ca|Core
-  Preserve Cerebras max_completion_tokens without applying an extra output cap]]'
 - '[[Changes/OpenHands/2026-08-21-2-interface-experience-changes-in-v1-15-0|2 Interface
   Experience changes in v1.15.0]]'
 - '[[Changes/Windsurf/2026-08-21-devin-cloud|Devin Cloud]]'
+- '[[Changes/Wispr Flow/2026-08-21-shortcuts-controls-desktop|Shortcuts & Controls
+  (Desktop)]]'
 source_release: '[[Releases/Google Antigravity/google-antigravity-2026-08-24-rel-hub-2-10-0-bac68ed9|google-antigravity-2026-08-24-rel-hub-2-10-0-bac68ed9]]'
 source_type: antigravity_changelog
 theme: interface-experience
@@ -68,6 +68,8 @@ type: change
 # 4 Interface Experience changes in HUB v2.10.0 — Embedded Terminals, Git…
 
 **Google Antigravity** · 2026-08-24 · [[Themes/interface-experience|Interface Experience]] · Digest · [Official source](https://antigravity.google/releases?tab=hub&version=2.10.0) · from [[Releases/Google Antigravity/google-antigravity-2026-08-24-rel-hub-2-10-0-bac68ed9|HUB v2.10.0 — Embedded Terminals, Git Version Control, and Audio Attachments]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -99,14 +101,14 @@ Source: https://antigravity.google/releases?tab=hub&version=2.10.0
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Interface Experience
 
-- Earlier: 2026-08-21 · Windsurf · [[Changes/Windsurf/2026-08-21-devin-cloud|Devin Cloud]]
+- Earlier: 2026-08-21 · Wispr Flow · [[Changes/Wispr Flow/2026-08-21-shortcuts-controls-desktop|Shortcuts & Controls (Desktop)]]
 - Later: 2026-08-25 · Dify · [[Changes/Dify/2026-08-25-9-interface-experience-changes-in-1-17-0|9 Interface Experience changes in 1.17.0]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

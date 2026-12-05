@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: b1e715d420f2f7c1473830c4d6f37877e02b6e6f8b1215b4146d488dc134f396
+machine_hash: 163ee0e3c4a30955ae60a3a86468fe098c1256874c119e7329c258dd25b3ca30
 product: cline
 product_name: Cline
 record:
@@ -62,6 +62,8 @@ type: change
 # New terminal emulator!
 
 **Cline** · 2024-09-02 · [[Themes/developer-workflow|Developer Workflow]] · [Official source](https://github.com/cline/cline/releases/tag/v1.5.13) · from [[Releases/Cline/cline-2024-09-02-v1-5-13-github-173007696-0d5bbba5|v1.5.13]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,7 +88,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
+- Earliest classified record in the tracked set (unreviewed): 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: pricing
-machine_hash: 72c3581dec069274dead5d6258a1c4bb70d0e4ffb478742660b6b1a3b93e6c8b
+machine_hash: b3804a3ef782638132dd807b53da04a67e7cb04f93edc224358eccf482747921
 product: descript
 product_name: Descript
 record:
@@ -56,6 +56,8 @@ type: change
 # Team subscriptions give you centralized billing and user account management
 
 **Descript** · 2019-01-11 · [[Themes/pricing-model|Pricing Model]] · Pricing · [Official source](https://feedback.descript.com/changelog/teams) · from [[Releases/Descript/descript-2019-01-11-5d2802749e586c7465ceebe1-7f6b5e52|Teams]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -80,7 +82,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

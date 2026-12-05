@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 9fd35924fb44f8d9b660c956e8b266f3f994d8e0042afa8ce9a7e7980e0cf225
+machine_hash: 45ead53b75cf6148cfce20ad054e095962a049ddd0a68b101d768ff1da0f9400
 product: notion
 product_name: Notion
 record:
@@ -71,6 +71,8 @@ type: change
 # Add Custom Agents to private Slack channels
 
 **Notion** · 2026-05-01 · [[Themes/apps-integrations|Apps and Integrations]] · [Official source](https://www.notion.com/releases/2026-05-01) · from [[Releases/Notion/notion-2026-05-01-https-www-notion-com-releases-2026-05-01-d0e54917|Add Custom Agents to private Slack channels]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -93,7 +95,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

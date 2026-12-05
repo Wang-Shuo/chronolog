@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 9fd1b42ee317adc3eb937c1118345ca9792615e4c45574da7a9ee9a6d7247716
+machine_hash: ffa8797018e8e28bd605042a88d2e4214311dc1b22cf5f2dc171bbe969f5c6b4
 product: gemini-cli
 product_name: Gemini CLI
 record:
@@ -37,6 +37,12 @@ record:
   source_release: gemini-cli-2025-11-26-v0-18-0-github-265323405-bd13d891
   source_type: github_releases
   theme: editor-experience
+  theme_review:
+    rationale: The archived excerpt supports this product/theme scope.
+    reviewed_on: '2026-11-10'
+    reviewer: Codex · archived-evidence semantic review
+    source_sha256: c942f95436354e9a078f8f422db986d5522cc63ff2146334eedda6206b3ced69
+    theme: editor-experience
   title: Restore keyboard mode when exiting the editor
   type: change
 related_changes:
@@ -55,6 +61,8 @@ type: change
 # Restore keyboard mode when exiting the editor
 
 **Gemini CLI** · 2025-11-26 · [[Themes/editor-experience|Editor Experience]] · [Official source](https://github.com/google-gemini/gemini-cli/releases/tag/v0.18.0) · from [[Releases/Gemini CLI/gemini-cli-2025-11-26-v0-18-0-github-265323405-bd13d891|Release v0.18.0]]
+
+Theme classification reviewed: 2026-11-10 · Codex · archived-evidence semantic review. This is not a capability launch-date review.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -84,7 +92,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 60cf86fcb1832ee21e03871748704f465e49cc84267a53ff7c7fe28024863807
+machine_hash: c8c9a3ac901c8250416ada4df431d8398f666384dfbd7eeb9e7f5fbe05fa5353
 product: raycast
 product_name: Raycast
 record:
@@ -67,6 +67,8 @@ type: change
 # Calculator History
 
 **Raycast** · 2022-11-09 · [[Themes/developer-workflow|Developer Workflow]] · Launch · [Official source](https://www.raycast.com/changelog/macos-v1/1-43-0) · from [[Releases/Raycast/raycast-2022-11-09-macos-v1-1-43-0-3c4ac50e|Raycast macos-v1 1.43.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -78,7 +80,7 @@ type: change
 <!-- chronolog:begin region="context" -->
 ## Also in this release
 
-- [[Changes/Raycast/2022-11-09-root-search-application-names-should-be-correctly-localized-even-if-spotlight-in|Root Search: Application names should be correctly localized even if Spotlight…]] · Accessibility and Localization
+- [[Changes/Raycast/2022-11-09-root-search-application-names-should-be-correctly-localized-even-if-spotlight-in|Root Search: Application names should be correctly localized even if Spotlight…]] · Interface Experience
 - [[Changes/Raycast/2022-11-09-screenshots-new-paste-recent-screenshot-command-to-paste-the-recent-screenshot-t|Screenshots: New Paste Recent Screenshot command to paste the recent screenshot…]] · Developer Workflow
 - [[Changes/Raycast/2022-11-09-4-other-changes-in-raycast-macos-v1-1-43-0|4 other changes in Raycast macos-v1 1.43.0]] · Other changes
 <!-- chronolog:end -->
@@ -93,7 +95,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
+- Earliest classified record in the tracked set (unreviewed): 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

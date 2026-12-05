@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: baa588f46fb99d62b23931b16cb06cd81be9e3f757c88dad2988374d109b2072
+machine_hash: d0d077a1026812e079e2bc45df44f4d5af45c8aa50a7af56c840b4b28ff6adce
 product: krea
 product_name: Krea
 record:
@@ -61,6 +61,8 @@ type: change
 # The Krea 3 home page no longer crashes when you open Image, Video, or Enhancer
 
 **Krea** · 2026-10-26 · [[Themes/multimodal|Multimodal Input]] · [Official source](https://www.krea.ai/docs/changelog) · from [[Releases/Krea/krea-2026-10-26-2026-10-26-kling-4-0-for-video-krea-for-touchdesigner-more-agent-17704a61|Kling 4.0 for video, Krea for TouchDesigner, more Agent plugins, open tools for signed-out visitors, 9 free Krea 3 images, signed webhooks, and fixes]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -94,7 +96,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

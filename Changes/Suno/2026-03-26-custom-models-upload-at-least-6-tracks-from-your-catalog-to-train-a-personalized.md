@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: eec7617782f217cbc2375a44b1cb13c0be42ffcb04355039ed231b70f7529739
+machine_hash: 94b42739e303115a7dbc31a9974a87651c027c83af1f8f8c3dd91570841b09dc
 product: suno
 product_name: Suno
 record:
@@ -60,6 +60,8 @@ type: change
 # Custom Models Upload at least 6 tracks from your catalog to train a personalized…
 
 **Suno** · 2026-03-26 · [[Themes/model-support|Model Support]] · [Official source](https://suno.com/release-notes/introducing-v5-5-voices-custom-models-and-my-taste) · from [[Releases/Suno/suno-2026-03-26-e-introducing-v5-5-voices-custom-models-and-my-taste-e9756704|Introducing v5.5: Voices, Custom Models, and My Taste]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,7 +88,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

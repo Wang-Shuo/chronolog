@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: c11a9d1ab378a4efa2a27f0f4d6d50154beb2011aacc31c946bbbbf8ce8a0f5c
+machine_hash: 34a41cfdc6aa542ddc316d493e67dc2bb181abcf41a76525b14218c5e5f91ae0
 product: midjourney
 product_name: Midjourney
 record:
@@ -63,6 +63,8 @@ type: change
 # We've really appreciated your video ratings the last two days
 
 **Midjourney** · 2025-06-13 · [[Themes/multimodal|Multimodal Input]] · [Official source](https://updates.midjourney.com/video-rating-party-round-2/) · from [[Releases/Midjourney/midjourney-2025-06-13-https-updates-midjourney-com-video-rating-party-round-2-dd82829b|Video rating party! Round 2]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -83,13 +85,13 @@ type: change
 ## Nearby in Multimodal Input
 
 - Earlier: 2025-06-11 · Midjourney · [[Changes/Midjourney/2025-06-11-please-visit-https-www-midjourney-com-rank-video-and-help-us-rate-videos|Please visit (source link) and help us rate videos]]
-- Later: 2025-06-16 · Midjourney · [[Changes/Midjourney/2025-06-16-please-go-there-and-pick-which-video-you-like-better-midjourney-com-rank-real|Please go there and pick which video you like better: midjourney.com/rank-real]]
+- Later: 2025-06-18 · Midjourney · [[Changes/Midjourney/2025-06-18-low-motion|Low motion]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

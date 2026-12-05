@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: change
-machine_hash: 8ab18934e5ac29f5dd36f959adcea701963ec9d75a19872ca59c881414476ed9
+machine_hash: 6407c10baa6646ae4a782bd0d03c4d777ff52e45e4381906ea623a95aff043c9
 product: v0
 product_name: v0
 record:
@@ -62,6 +62,8 @@ type: change
 # Improved how large inputs are stored in the agent's filesystem for better recall
 
 **v0** · 2026-01-08 · [[Themes/agent-mode|Agent Mode]] · [Official source](https://v0.app/changelog#2026-01-08-bug-fixes) · from [[Releases/v0/v0-2026-01-08-2026-01-08-bug-fixes-965907a3|Bug fixes and improvements for Jan 8th]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -88,7 +90,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

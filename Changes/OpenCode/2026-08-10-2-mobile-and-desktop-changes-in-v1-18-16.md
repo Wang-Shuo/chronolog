@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 769732adf1376e01730ccb4caf7729a465011b0a7be5d65aa9cebca43ff56769
+machine_hash: 2a523cb24ad267b957e148338cfa48148728fb6bc4f4cbd692851ecc4d11499c
 product: opencode
 product_name: OpenCode
 record:
@@ -43,9 +43,10 @@ record:
   title: 2 Mobile and Desktop changes in v1.18.16
   type: change
 related_changes:
+- '[[Changes/Cline/2026-08-09-fall-back-to-the-session-cwd-or-desktop-for-mention-file-search-in-empty-windows|Fall
+  back to the session cwd or Desktop for @-mention file search in empty windows]]'
 - '[[Changes/ChatGPT/2026-08-10-chatgpt-can-now-help-you-find-available-restaurant-reservations-with-opentable-r|Restaurant
   reservations in ChatGPT]]'
-- '[[Changes/ElevenLabs/2026-08-10-android-sdk|Android SDK]]'
 - '[[Changes/GitHub Copilot CLI/2026-08-10-2-mobile-and-desktop-changes-in-v1-0-79|2
   Mobile and Desktop changes in v1.0.79]]'
 source_release: '[[Releases/OpenCode/opencode-2026-08-10-v1-18-16-aaa17c40|opencode-2026-08-10-v1-18-16-aaa17c40]]'
@@ -59,6 +60,8 @@ type: change
 # 2 Mobile and Desktop changes in v1.18.16
 
 **OpenCode** · 2026-08-10 · [[Themes/mobile-desktop|Mobile and Desktop]] · Digest · [Official source](https://opencode.ai/changelog/v1.18.16) · from [[Releases/OpenCode/opencode-2026-08-10-v1-18-16-aaa17c40|v1.18.16]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -83,13 +86,13 @@ Source: https://opencode.ai/changelog/v1.18.16
 ## Nearby in Mobile and Desktop
 
 - Earlier: 2026-08-10 · GitHub Copilot CLI · [[Changes/GitHub Copilot CLI/2026-08-10-2-mobile-and-desktop-changes-in-v1-0-79|2 Mobile and Desktop changes in v1.0.79]]
-- Later: 2026-08-10 · Windsurf · [[Changes/Windsurf/2026-08-10-devin-desktop|Devin Desktop]]
+- Later: 2026-08-11 · Microsoft 365 Copilot · [[Changes/Microsoft 365 Copilot/2026-08-11-outlook-copilot-provides-coaching-feedback-in-chat-as-you-draft-edit-and-format|Outlook: Copilot provides coaching feedback in chat as you draft, edit, and format…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

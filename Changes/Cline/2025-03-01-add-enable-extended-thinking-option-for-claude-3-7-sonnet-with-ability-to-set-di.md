@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: b5c85e83dc208798f3a534b1bbc53372f3eb4993cea767eaf4801941e47193dd
+machine_hash: 60caefe44dcd8e40fae3caa7cdc4826121ef5506fd7e117e7fe880e12cbb8294
 product: cline
 product_name: Cline
 record:
@@ -62,6 +62,8 @@ type: change
 # Add 'Enable extended thinking' option for Claude 3.7 Sonnet, with ability to set…
 
 **Cline** · 2025-03-01 · [[Themes/model-support|Model Support]] · [Official source](https://github.com/cline/cline/releases/tag/v3.5.0) · from [[Releases/Cline/cline-2025-03-01-v3-5-0-github-203165377-15dc26a5|v3.5.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,7 +89,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

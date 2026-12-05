@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: d6fb1d247cb6283e3f27eb17129512d47fff95a909ab9ee57e8b7d66330377ac
+machine_hash: 5808fd710ac125e2956cb608595389c1fca70893a4828a5e04939120a3dd8645
 product: ollama
 product_name: Ollama
 record:
@@ -58,6 +58,8 @@ type: change
 # Aligned the desktop app's launch page with `ollama launch` integrations
 
 **Ollama** · 2026-04-28 · [[Themes/apps-integrations|Apps and Integrations]] · [Official source](https://github.com/ollama/ollama/releases/tag/v0.22.1) · from [[Releases/Ollama/ollama-2026-04-28-v0-22-1-github-314810836-c19458b1|v0.22.1]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -83,7 +85,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

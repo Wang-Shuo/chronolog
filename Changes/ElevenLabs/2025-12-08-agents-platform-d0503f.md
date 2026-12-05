@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: launch
-machine_hash: 81d9383c89816d1920ce33d12929b4ff83358e95c4705ff5c1529bb2c8c113eb
+machine_hash: 693b3b486aa6069c2a1095f114f403276b05c3b988bdac7340125c625e678ee6
 product: elevenlabs
 product_name: ElevenLabs
 record:
@@ -45,10 +45,9 @@ record:
   title: Agents Platform
   type: change
 related_changes:
-- '[[Changes/Replit/2025-12-05-build-full-stack-mobile-apps-with-agent|Build full-stack
-  mobile apps with Agent]]'
 - '[[Changes/ElevenLabs/2025-12-08-agents-platform|Agents Platform]]'
 - '[[Changes/ElevenLabs/2025-12-08-new-endpoints|New Endpoints]]'
+- '[[Changes/ElevenLabs/2025-12-08-ios-sdk|iOS SDK]]'
 source_release: '[[Releases/ElevenLabs/elevenlabs-2025-12-08-2025-12-08-7be8ac95|elevenlabs-2025-12-08-2025-12-08-7be8ac95]]'
 source_type: elevenlabs_changelog
 theme: agent-mode
@@ -60,6 +59,8 @@ type: change
 # Agents Platform
 
 **ElevenLabs** · 2025-12-08 · [[Themes/agent-mode|Agent Mode]] · Launch · [Official source](https://elevenlabs.io/docs/changelog/2025/12/8) · from [[Releases/ElevenLabs/elevenlabs-2025-12-08-2025-12-08-7be8ac95|ElevenLabs updates — 2025-12-08]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -81,8 +82,7 @@ type: change
 - [[Changes/ElevenLabs/2025-12-08-webhook-tools|Webhook Tools]] · Account and Access
 - [[Changes/ElevenLabs/2025-12-08-new-endpoints|New Endpoints]] · Agent Mode
 - [[Changes/ElevenLabs/2025-12-08-elevencreative-studio|ElevenCreative Studio]] · Voice and Audio
-- [[Changes/ElevenLabs/2025-12-08-ios-sdk|iOS SDK]] · Mobile and Desktop
-- [[Changes/ElevenLabs/2025-12-08-sdk-releases|SDK Releases]] · Apps and Integrations
+- [[Changes/ElevenLabs/2025-12-08-ios-sdk|iOS SDK]] · Agent Mode
 - [[Changes/ElevenLabs/2025-12-08-javascript-sdk|JavaScript SDK]] · Apps and Integrations
 - [[Changes/ElevenLabs/2025-12-08-python-sdk|Python SDK]] · Apps and Integrations
 - [[Changes/ElevenLabs/2025-12-08-lists-and-sorting|Lists and Sorting]] · Agent Mode
@@ -98,7 +98,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

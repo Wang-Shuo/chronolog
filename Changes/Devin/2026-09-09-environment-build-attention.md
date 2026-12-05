@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 7c745500f5ecec1d6206603eec09a19e012a97986d399a1f6033bc5312409f1d
+machine_hash: 9eb8aebbdf0a3236e6eebd7313eae244f459d07871142ceed1d77d87e5491fc9
 product: devin
 product_name: Devin
 record:
@@ -64,6 +64,8 @@ type: change
 # Environment Build Attention
 
 **Devin** · 2026-09-09 · [[Themes/enterprise-admin|Enterprise and Administration]] · Launch · [Official source](https://docs.devin.ai/release-notes/2026) · from [[Releases/Devin/devin-2026-09-09-2026-09-09-1af9b744|Devin updates — 2026-09-09]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -78,7 +80,7 @@ type: change
 - [[Changes/Devin/2026-09-09-marketplace-updates|Marketplace Updates]] · Apps and Integrations
 - [[Changes/Devin/2026-09-09-open-changes-and-pr-files-as-diffs|Open Changes and PR Files as Diffs]] · Editor Experience
 - [[Changes/Devin/2026-09-09-slack-controls-in-the-sidebar|Slack Controls in the Sidebar]] · Interface Experience
-- [[Changes/Devin/2026-09-09-sync-to-teams-from-the-webapp|Sync to Teams from the Webapp]] · Collaboration
+- [[Changes/Devin/2026-09-09-sync-to-teams-from-the-webapp|Sync to Teams from the Webapp]] · Interface Experience
 - [[Changes/Devin/2026-09-09-faster-tab-switching|Faster Tab Switching]] · Editor Experience
 - [[Changes/Devin/2026-09-09-desktop-tab-on-touch-devices|Desktop Tab on Touch Devices]] · Editor Experience
 - [[Changes/Devin/2026-09-09-grayed-out-templates|Grayed-Out Templates]] · Apps and Integrations
@@ -107,7 +109,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
+- Earliest classified record in the tracked set (unreviewed): 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

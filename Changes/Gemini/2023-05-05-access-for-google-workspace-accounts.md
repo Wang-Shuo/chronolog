@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 5aeb4272f67389d439022aa76a8d4ea8e989a64cf24ae7153736384867fbac97
+machine_hash: a022a83ea05bd8a74ca5651c9bf14dc0a6b220dc33833b8105a38ffaf50557cf
 product: gemini
 product_name: Gemini
 record:
@@ -63,6 +63,8 @@ type: change
 # Access for Google Workspace accounts
 
 **Gemini** · 2023-05-05 · [[Themes/enterprise-admin|Enterprise and Administration]] · Launch · [Official source](https://gemini.google/us/release-notes/?hl=en) · from [[Releases/Gemini/gemini-2023-05-05-2023-05-05-05b9970a|Gemini updates — 2023-05-05]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,7 +89,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
+- Earliest classified record in the tracked set (unreviewed): 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

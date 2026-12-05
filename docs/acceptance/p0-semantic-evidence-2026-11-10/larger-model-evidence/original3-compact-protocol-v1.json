@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "frozen_at": "2026-11-10T20:38:52.975360+00:00",
+  "purpose": "Development comparison restoring original 3bit decoder values; no independent sample selected",
+  "source_revision": "214d996c2b4ff199253670b6f52045c7a0e4dd19",
+  "compiler_sha256": "95e79db62667c04db0197b77ab549de16fda773f06c0fa8a41d2ec669c797bf4",
+  "training_manifest_sha256": "00ae167d5a850efa479f9e0473870a16b71dc23309915bf4412e2de36e142884",
+  "input_scope": "Union of already used 133 validation and old 90 development inputs; full original policy, template sentinel, label tokens and configured special IDs. Expected labels are never read for token selection.",
+  "method": "Copy all original 3bit body tensors byte-for-byte. Select identical original embedding/head rows for a sorted, complete token union; remap every input token explicitly. Reject unknown tokens rather than truncate or substitute. Retain only the 31 original label head rows in the runner. No additional quantization or fitted weights.",
+  "maximum_retained_vocabulary": 16384,
+  "maximum_tensor_bytes": 10758893076,
+  "runtime": "FP16 arithmetic as in prior experiments; 32-token chunks; read-only zero-copy CPU page touches. Preserve standard FP16 KV cache and FP32 recurrent states. Save the pristine shared prefix cache, free it, then reload one copy per input; verify lossless cache state restoration.",
+  "runtime_probe": {
+    "inputs": "Same fixed 3 short validation inputs plus same 3 longest-by-complete-JSON-length validation inputs as v27/v28",
+    "expected_inputs": 6,
+    "chunk_tokens": 32,
+    "max_chunk_seconds": 45,
+    "max_shared_prefix_seconds": 240,
+    "max_input_seconds": 120,
+    "max_mean_input_seconds": 30,
+    "max_gpu_peak_bytes": 11381663334,
+    "supervisor_heartbeat_timeout_seconds": 90,
+    "probe_total_timeout_seconds": 660
+  },
+  "expansion": "Only complete runtime probe within bounds permits all 133 validation. Only all 133 valid and >87 exact unchanged-label matches permits old 90 development. Independent 180 remains unselected.",
+  "original_labels_changed": false,
+  "new_holdout_selected": false
+}

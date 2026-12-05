@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 4a4e45a849fe898514e26f49b099eacdb4bf1474409e013bbb7a933be657c564
+machine_hash: 7e39f1535fc7239e7b5a35639d979a22cf61e71532fe7f5e8f5212b260fc0cc5
 product: synthesia
 product_name: Synthesia
 record:
@@ -61,6 +61,8 @@ type: change
 # New Avatars: Wendy & Katie
 
 **Synthesia** · 2023-08-08 · [[Themes/video-generation|Video Generation]] · [Official source](https://www.synthesia.io/updates/new-avatars-wendy-and-katie) · from [[Releases/Synthesia/synthesia-2023-08-08-https-www-synthesia-io-updates-new-avatars-wendy-and-katie-e5693f42|New Avatars: Wendy & Katie]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -83,7 +85,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-10-21 · Descript · [[Changes/Descript/2020-10-21-descript-now-supports-additional-video-editing-features-to-help-you-create-profe|Descript now supports additional video editing features to help you create…]]
+- Earliest classified record in the tracked set (unreviewed): 2020-10-21 · Descript · [[Changes/Descript/2020-10-21-descript-now-supports-additional-video-editing-features-to-help-you-create-profe|Descript now supports additional video editing features to help you create…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

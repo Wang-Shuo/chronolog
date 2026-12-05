@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 13111a6e97b85bfd73a810c38e2691354fa91dff6da06a0f5d36b08e3c6dab5f
+machine_hash: d798e79ea8c0bcd5448c8caff1136ab73437a9c91db4c6be93a9aea07447dfc9
 product: raycast
 product_name: Raycast
 record:
@@ -63,6 +63,8 @@ type: change
 # System Actions : New Toggle Camera Mute command to quickly block or restore camera…
 
 **Raycast** · 2026-10-09 · [[Themes/multimodal|Multimodal Input]] · [Official source](https://www.raycast.com/changelog/windows/2-7) · from [[Releases/Raycast/raycast-2026-10-09-windows-2-7-96930609|Raycast windows 2.7]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -75,7 +77,7 @@ type: change
 ## Also in this release
 
 - [[Changes/Raycast/2026-10-09-4-developer-workflow-changes-in-raycast-windows-2-7|4 Developer Workflow changes in Raycast windows 2.7]] · Developer Workflow
-- [[Changes/Raycast/2026-10-09-file-search-improved-cpu-and-memory-utilization-file-search-should-now-use-rough|File Search : Improved CPU and memory utilization]] · Memory and Personalization
+- [[Changes/Raycast/2026-10-09-file-search-improved-cpu-and-memory-utilization-file-search-should-now-use-rough|File Search : Improved CPU and memory utilization]] · Reliability and Performance
 - [[Changes/Raycast/2026-10-09-2-model-support-changes-in-raycast-windows-2-7|2 Model Support changes in Raycast windows 2.7]] · Model Support
 - [[Changes/Raycast/2026-10-09-2-automation-and-scheduling-changes-in-raycast-windows-2-7|2 Automation and Scheduling changes in Raycast windows 2.7]] · Automation and Scheduling
 - [[Changes/Raycast/2026-10-09-custom-ai-providers-you-can-now-give-custom-provider-models-raycast-s-web-search|Custom AI Providers]] · Search and Browsing
@@ -97,7 +99,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

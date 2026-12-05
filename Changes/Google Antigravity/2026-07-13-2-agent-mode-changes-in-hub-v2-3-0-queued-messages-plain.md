@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: d3dd79853f8b6140ee0e13e84196e4e0d7d866b3a77b51912fa9915124aed78b
+machine_hash: 643201530cf7ea8168ed3faabfb4a8ba984a8305d8f69fdda3369e1ff3afec3e
 product: google-antigravity
 product_name: Google Antigravity
 record:
@@ -60,6 +60,8 @@ type: change
 # 2 Agent Mode changes in HUB v2.3.0 — Queued messages, plain…
 
 **Google Antigravity** · 2026-07-13 · [[Themes/agent-mode|Agent Mode]] · Digest · [Official source](https://antigravity.google/releases?tab=hub&version=2.3.0) · from [[Releases/Google Antigravity/google-antigravity-2026-07-13-rel-hub-2-3-0-3267f493|HUB v2.3.0 — Queued messages, plain text files support, and stability improvements]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -77,7 +79,7 @@ Source: https://antigravity.google/releases?tab=hub&version=2.3.0
 
 - [[Changes/Google Antigravity/2026-07-13-refined-command-permission-prompting-with-strict-literal-matching-relaxed-redire|Refined command permission prompting with strict literal matching, relaxed…]] · Safety and Privacy
 - [[Changes/Google Antigravity/2026-07-13-streamlined-startup-performance-by-optimizing-file-watching-and-the-application|Streamlined startup performance by optimizing file watching and the application…]] · Reliability and Performance
-- [[Changes/Google Antigravity/2026-07-13-queued-messages-plain-text-files-support-and-stability-improvements|Queued messages, plain text files support, and stability improvements]] · Reliability and Performance
+- [[Changes/Google Antigravity/2026-07-13-queued-messages-plain-text-files-support-and-stability-improvements|Queued messages, plain text files support, and stability improvements]] · Interface Experience
 - [[Changes/Google Antigravity/2026-07-13-added-support-for-attaching-and-rendering-plain-text-txt-files-in-conversations|Added support for attaching and rendering plain text (.txt) files in conversations…]] · Interface Experience
 - [[Changes/Google Antigravity/2026-07-13-3-other-changes-in-hub-v2-3-0-queued-messages-plain|3 other changes in HUB v2.3.0 — Queued messages, plain…]] · Other changes
 <!-- chronolog:end -->
@@ -92,7 +94,7 @@ Source: https://antigravity.google/releases?tab=hub&version=2.3.0
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

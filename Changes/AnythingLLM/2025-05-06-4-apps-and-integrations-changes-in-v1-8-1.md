@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: ff705095b06f952300f90347ccb4c26250fb091627ba5ef15d904bf8058c4fe2
+machine_hash: 9704d208ca626de01e25691b21c96503dcc74503181ee164634bef360c0a2c96
 product: anythingllm
 product_name: AnythingLLM
 record:
@@ -65,6 +65,8 @@ type: change
 # 4 Apps and Integrations changes in v1.8.1
 
 **AnythingLLM** · 2025-05-06 · [[Themes/apps-integrations|Apps and Integrations]] · Digest · [Official source](https://github.com/Mintplex-Labs/anything-llm/releases/tag/v1.8.1) · from [[Releases/AnythingLLM/anythingllm-2025-05-06-v1-8-1-github-216829085-b7a4214a|AnythingLLM v1.8.1]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -96,13 +98,13 @@ Source: https://github.com/Mintplex-Labs/anything-llm/releases/tag/v1.8.1
 ## Nearby in Apps and Integrations
 
 - Earlier: 2025-05-05 · Open WebUI · [[Changes/Open WebUI/2025-05-05-2-apps-and-integrations-changes-in-v0-6-6|2 Apps and Integrations changes in v0.6.6]]
-- Later: 2025-05-07 · Windsurf · [[Changes/Windsurf/2025-05-07-cascade-plugins|Cascade Plugins]]
+- Later: 2025-05-06 · Windsurf · [[Changes/Windsurf/2025-05-06-teams-windsurf-reviews|Teams: Windsurf Reviews]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

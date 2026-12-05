@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: c65d20dfb71ded2fd0fb9d301bb3a40208944baff58743a443e043f87441f9f8
+machine_hash: 47f4976b338649cd108287149201ced784017670b5ad13bea19d55e76377b899
 product: lovable
 product_name: Lovable
 record:
@@ -47,8 +47,8 @@ record:
   title: Request edit access to a project you can only view
   type: change
 related_changes:
-- '[[Changes/Lovable/2026-10-15-export-audit-logs-to-your-siem-or-cloud-storage|Export
-  audit logs to your SIEM or cloud storage]]'
+- '[[Changes/Devin/2026-10-16-microsoft-teams-separate-direct-messages-and-group-chats-access-settings|Microsoft
+  Teams: Separate Direct Messages and Group Chats Access Settings]]'
 - '[[Changes/Open WebUI/2026-10-16-2-enterprise-and-administration-changes-in-v0-12-3|2
   Enterprise and Administration changes in v0.12.3]]'
 - '[[Changes/Replit/2026-10-16-bring-your-own-cloud-to-replit|Bring Your Own Cloud
@@ -64,6 +64,8 @@ type: change
 # Request edit access to a project you can only view
 
 **Lovable** · 2026-10-18 · [[Themes/enterprise-admin|Enterprise and Administration]] · Launch · [Official source](https://docs.lovable.dev/changelog) · from [[Releases/Lovable/lovable-2026-10-18-2026-10-18-7b6bfb80|Lovable updates — 2026-10-18]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,7 +88,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
+- Earliest classified record in the tracked set (unreviewed): 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

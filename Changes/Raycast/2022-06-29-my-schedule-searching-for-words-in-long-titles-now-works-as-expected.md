@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: af8e949d0edd0b3cb9b950c4c331b5a7b192d7585105d1810ef0e9cf314546d4
+machine_hash: b446a0dede3f76614b0e21578d1af0012bb5c9fd5c5dbd8aec4fcdc3a10ea4af
 product: raycast
 product_name: Raycast
 record:
@@ -59,6 +59,8 @@ type: change
 # My Schedule: Searching for words in long titles now works as expected
 
 **Raycast** · 2022-06-29 · [[Themes/automation-scheduling|Automation and Scheduling]] · [Official source](https://www.raycast.com/changelog/macos-v1/1-37-0) · from [[Releases/Raycast/raycast-2022-06-29-macos-v1-1-37-0-169a40e5|Raycast macos-v1 1.37.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -89,7 +91,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-change-gain-with-volume-automation|Change gain, with volume automation]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-change-gain-with-volume-automation|Change gain, with volume automation]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

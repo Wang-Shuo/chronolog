@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: change
-machine_hash: e35dc80e6f279abdc9c7220b3ca332bd7eebd36b4c589c70777e3c44125d9c9f
+machine_hash: e08ff09471508ab70d6ce5a32fe8b2240f8d9633d667faf5d1c7d1215d6c8a7f
 product: openhands
 product_name: OpenHands
 record:
@@ -44,7 +44,7 @@ record:
   title: Ensured PRs opened by agent is properly tracked in conversation metadata
   type: change
 related_changes:
-- '[[Changes/ElevenLabs/2025-06-08-agents-platform-5c0653|Agents Platform]]'
+- '[[Changes/ElevenLabs/2025-06-08-agents-platform|Agents Platform]]'
 - '[[Changes/ElevenLabs/2025-06-08-agents-platform-ce4a03|Agents Platform]]'
 - '[[Changes/AnythingLLM/2025-06-10-4-agent-mode-changes-in-v1-8-2|4 Agent Mode changes
   in v1.8.2]]'
@@ -59,6 +59,8 @@ type: change
 # Ensured PRs opened by agent is properly tracked in conversation metadata
 
 **OpenHands** · 2025-06-10 · [[Themes/agent-mode|Agent Mode]] · [Official source](https://github.com/OpenHands/OpenHands/releases/tag/0.42.0) · from [[Releases/OpenHands/openhands-2025-06-10-0-42-0-github-224437594-6a2ec2b8|0.42.0 - 2025-06-10]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -85,7 +87,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

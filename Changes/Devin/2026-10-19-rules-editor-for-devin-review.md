@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 628c72bacf88c87758db60480a978c8c7315cd85df2b98cacb84a1187cd960e9
+machine_hash: a8c20fc5ab6e10c423417bb0ad3333d0ebacb720393df331fdb9e33e3c597495
 product: devin
 product_name: Devin
 record:
@@ -45,8 +45,8 @@ record:
   title: Rules Editor for Devin Review
   type: change
 related_changes:
-- '[[Changes/OpenClaw/2026-10-16-chat-refresh-after-updates-chats-stuck-on-server-updated-can-refresh-back-to-the|Chat
-  refresh after updates]]'
+- '[[Changes/Open WebUI/2026-10-16-2-editor-experience-changes-in-v0-12-3|2 Editor
+  Experience changes in v0.12.3]]'
 - '[[Changes/v0/2026-10-16-large-files-that-cannot-be-previewed-can-be-downloaded-from-the-code-tab-which-s|Large
   files that cannot be previewed can be downloaded from the Code tab…]]'
 - '[[Changes/Lovable/2026-10-17-request-a-higher-workspace-role|Request a higher workspace
@@ -62,6 +62,8 @@ type: change
 # Rules Editor for Devin Review
 
 **Devin** · 2026-10-19 · [[Themes/editor-experience|Editor Experience]] · Launch · [Official source](https://docs.devin.ai/release-notes/2026) · from [[Releases/Devin/devin-2026-10-19-2026-10-19-dd219c14|Devin updates — 2026-10-19]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -80,7 +82,7 @@ type: change
 - [[Changes/Devin/2026-10-19-teams-admin-alerts|Teams Admin Alerts]] · Collaboration
 - [[Changes/Devin/2026-10-19-devin-oncall-is-now-generally-available|Devin Oncall Is Now Generally Available]] · Apps and Integrations
 - [[Changes/Devin/2026-10-19-clearer-notice-for-unreviewed-changes|Clearer Notice for Unreviewed Changes]] · Developer Workflow
-- [[Changes/Devin/2026-10-19-teams-tag-mentions|Teams Tag Mentions]] · Collaboration
+- [[Changes/Devin/2026-10-19-teams-tag-mentions|Teams Tag Mentions]] · Apps and Integrations
 - [[Changes/Devin/2026-10-19-recover-a-crashed-session-from-teams|Recover a Crashed Session from Teams]] · Collaboration
 - [[Changes/Devin/2026-10-19-clearer-group-chat-permissions|Clearer Group-chat Permissions]] · Collaboration
 <!-- chronolog:end -->
@@ -95,7 +97,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

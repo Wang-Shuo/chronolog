@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 96ed903dba86506b441f30f5c125037f569d1b3196c95b3da4ab934426043e6d
+machine_hash: 5133142bd957c74a8bab57db2bac31eee9730c1f55faaf7190b3728278642e62
 product: notion
 product_name: Notion
 record:
@@ -61,6 +61,8 @@ type: change
 # Archive lets you mark pages as outdated to keep your workspace clean and improve…
 
 **Notion** · 2026-03-27 · [[Themes/search-browsing|Search and Browsing]] · [Official source](https://www.notion.com/releases/2026-03-27) · from [[Releases/Notion/notion-2026-03-27-https-www-notion-com-releases-2026-03-27-f7973af9|Archive outdated pages to keep your workspace fresh]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -85,7 +87,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-05-28 · Descript · [[Changes/Descript/2020-05-28-added-ability-to-batch-delete-ignore-search-results|Added ability to batch delete/ignore search results]]
+- Earliest classified record in the tracked set (unreviewed): 2020-05-28 · Descript · [[Changes/Descript/2020-05-28-added-ability-to-batch-delete-ignore-search-results|Added ability to batch delete/ignore search results]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

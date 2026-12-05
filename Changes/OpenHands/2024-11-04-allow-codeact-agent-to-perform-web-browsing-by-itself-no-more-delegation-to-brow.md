@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: change
-machine_hash: 25274e44259cae9ed744fbd61d60ca807ac75d2d85eae8a6b69f4470bad4036b
+machine_hash: 1acd137388ee0b90f379f730652b33367f3c6b34ad31ae7432878e59ff816556
 product: openhands
 product_name: OpenHands
 record:
@@ -72,6 +72,8 @@ type: change
 # Allow CodeAct agent to perform web browsing by itself…
 
 **OpenHands** · 2024-11-04 · [[Themes/search-browsing|Search and Browsing]] · [Official source](https://github.com/OpenHands/OpenHands/releases/tag/0.12.2) · from [[Releases/OpenHands/openhands-2024-11-04-0-12-2-github-183467199-1f374fc8|0.12.2]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -91,13 +93,13 @@ type: change
 ## Nearby in Search and Browsing
 
 - Earlier: 2024-10-23 · Gamma · [[Changes/Gamma/2024-10-23-browse-your-entire-workspace-s-images-while-editing-any-gamma|Browse your entire workspace’s images while editing any gamma]]
-- Later: 2024-11-19 · Open WebUI · [[Changes/Open WebUI/2024-11-19-2-search-and-browsing-changes-in-v0-4-0|2 Search and Browsing changes in v0.4.0]]
+- Later: 2024-11-13 · Aider · [[Changes/Aider/2024-11-13-web-command-just-adds-the-page-to-the-chat-without-triggering-an-llm-response|/web command just adds the page to the chat, without triggering an LLM response]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-05-28 · Descript · [[Changes/Descript/2020-05-28-added-ability-to-batch-delete-ignore-search-results|Added ability to batch delete/ignore search results]]
+- Earliest classified record in the tracked set (unreviewed): 2020-05-28 · Descript · [[Changes/Descript/2020-05-28-added-ability-to-batch-delete-ignore-search-results|Added ability to batch delete/ignore search results]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

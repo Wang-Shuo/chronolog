@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: pricing
-machine_hash: 2b19e9d855c09c75beef4d20663ad0b08ff1d186b745c2dd0c8cd3543d9b88eb
+machine_hash: 8a87927f595009aeb63d262428bd5f06892280e95be57a156a8294f0c551873b
 product: v0
 product_name: v0
 record:
@@ -43,8 +43,7 @@ record:
 related_changes:
 - '[[Changes/Lovable/2026-01-16-build-credit-top-ups|Build credit top-ups]]'
 - '[[Changes/Lovable/2026-01-16-lovable-bonuses|Lovable bonuses]]'
-- '[[Changes/OpenCode/2026-01-19-core-use-single-global-event-subscription-and-route-by-session-id-in-acp|Core
-  Use single global event subscription and route by session ID in ACP]]'
+- '[[Changes/Replit/2026-01-16-mobile-apps-on-replit|Mobile Apps on Replit]]'
 source_release: '[[Releases/v0/v0-2026-01-19-2026-01-19-0e264fd7|v0-2026-01-19-2026-01-19-0e264fd7]]'
 source_type: v0_changelog
 theme: pricing-model
@@ -56,6 +55,8 @@ type: change
 # Improved pricing structure
 
 **v0** · 2026-01-19 · [[Themes/pricing-model|Pricing Model]] · Pricing · [Official source](https://v0.app/changelog#2026-01-19) · from [[Releases/v0/v0-2026-01-19-2026-01-19-0e264fd7|Bug fixes and improvements for Jan 19th]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -73,14 +74,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Pricing Model
 
-- Earlier: 2026-01-19 · OpenCode · [[Changes/OpenCode/2026-01-19-core-use-single-global-event-subscription-and-route-by-session-id-in-acp|Core Use single global event subscription and route by session ID in ACP]]
+- Earlier: 2026-01-16 · Replit · [[Changes/Replit/2026-01-16-mobile-apps-on-replit|Mobile Apps on Replit]]
 - Later: 2026-01-27 · Suno · [[Changes/Suno/2026-01-27-to-try-it-for-yourself-go-to-create-choose-sounds-from-the-custom-dropdown-and-m|To try it for yourself, go to Create, choose Sounds from the Custom dropdown…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

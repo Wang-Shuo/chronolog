@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: ba2553ce234affe081eea7cbc807810b98e4874a24c69125ea4ecc8c99106e53
+machine_hash: 224b2179a1a720c3447a0273f24330db82caac11bb18d11f83bc90ba8d861680
 product: elevenlabs
 product_name: ElevenLabs
 record:
@@ -48,6 +48,7 @@ related_changes:
   context to Agent]]'
 source_release: '[[Releases/ElevenLabs/elevenlabs-2026-07-27-2026-07-27-29809f38|elevenlabs-2026-07-27-2026-07-27-29809f38]]'
 source_type: elevenlabs_changelog
+superseded: true
 theme: apps-integrations
 title: SDK Releases
 type: change

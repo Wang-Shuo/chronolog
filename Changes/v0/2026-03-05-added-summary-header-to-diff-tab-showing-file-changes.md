@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: c9bdd35b78f78e4794f26ee931941ee1c1e5f310338a3305319b62382c43b01b
+machine_hash: 07881abbfd6a8062eeb08e192d1d2ba2dd3af8beb21018c4787b6b99a5199bcd
 product: v0
 product_name: v0
 record:
@@ -57,6 +57,8 @@ type: change
 # Added summary header to diff tab showing file changes
 
 **v0** · 2026-03-05 · [[Themes/editor-experience|Editor Experience]] · [Official source](https://v0.app/changelog#2026-03-05) · from [[Releases/v0/v0-2026-03-05-2026-03-05-b2f44e37|Bug fixes and improvements for Mar 5th]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -81,7 +83,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

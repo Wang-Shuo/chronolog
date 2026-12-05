@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 8cc49a97dc3e5a49641b448e7b0bd855c165830e509fd96f2cc128830ba18b82
+machine_hash: 1da1ab11babd844e6779242ede90b28f4ba7d8b73478506678a929030577bb8c
 product: cursor
 product_name: Cursor
 record:
@@ -59,6 +59,8 @@ type: change
 # UPDATE (0.33.1–0.33.3): Fix to settings toggles, fix to Copilot++ diffbox…
 
 **Cursor** · 2024-05-03 · [[Themes/reliability-performance|Reliability and Performance]] · [Official source](https://cursor.com/changelog/0-33-x) · from [[Releases/Cursor/cursor-2024-05-03-0-33-x-https-cursor-com-changelog-0-33-x-f8df9c65|Networking Stability, Command-K Autoselect]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -84,7 +86,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

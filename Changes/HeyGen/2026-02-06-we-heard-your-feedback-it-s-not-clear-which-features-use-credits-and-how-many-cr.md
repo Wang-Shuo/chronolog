@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 4ae47c1c2eceaef74180ae12b2ca5272248877b97dd27531bfe441cb6520723d
+machine_hash: 0b696d3f6388c2894ed4872af471f54726ca0f2bd0f6d6f330007cfe57216390
 product: heygen
 product_name: HeyGen
 record:
@@ -66,6 +66,8 @@ type: change
 # We heard your feedback
 
 **HeyGen** · 2026-02-06 · [[Themes/video-generation|Video Generation]] · [Official source](https://heygen.noticeable.news/publications/updates-to-premium-features-and-credits) · from [[Releases/HeyGen/heygen-2026-02-06-https-heygen-noticeable-news-publications-updates-to-premium-fea-0e6f4b88|Updates to premium features and credits]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -100,7 +102,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-10-21 · Descript · [[Changes/Descript/2020-10-21-descript-now-supports-additional-video-editing-features-to-help-you-create-profe|Descript now supports additional video editing features to help you create…]]
+- Earliest classified record in the tracked set (unreviewed): 2020-10-21 · Descript · [[Changes/Descript/2020-10-21-descript-now-supports-additional-video-editing-features-to-help-you-create-profe|Descript now supports additional video editing features to help you create…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

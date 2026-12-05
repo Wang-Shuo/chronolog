@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: afb65b7f1ec3ca192aa667b89aa6cdd2f3ed8f9186897b82ff47675ae9fddf5b
+machine_hash: c9b90f1b405f16d02c7f5b0423c6f6b94437ff7e585a20d53acd1d9e40f9a2ee
 product: replit
 product_name: Replit
 record:
@@ -61,6 +61,8 @@ type: change
 # Claude Haiku 5.5 in the model selector
 
 **Replit** · 2026-10-16 · [[Themes/model-support|Model Support]] · Launch · [Official source](https://docs.replit.com/updates/2026/10/16/changelog) · from [[Releases/Replit/replit-2026-10-16-2026-10-16-3443a38d|Replit updates — 2026-10-16]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,7 +88,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

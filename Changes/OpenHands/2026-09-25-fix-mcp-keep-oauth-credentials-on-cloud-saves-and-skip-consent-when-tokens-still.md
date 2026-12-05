@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: b83a7842af671a05f09c795ad0b069e0a9adfafab5c8211bd57d615f21edd1ff
+machine_hash: 545b6aeb14b48d7af2dbe9e07d5b4a636fb4d4ba071d3e619ecc36417dd3b541
 product: openhands
 product_name: OpenHands
 record:
@@ -53,14 +53,20 @@ record:
     score: 50
     theme: context-window
   theme_resolution: manual-semantic-rule-v2
+  theme_review:
+    rationale: The archived excerpt supports this product/theme scope.
+    reviewed_on: '2026-11-10'
+    reviewer: Codex · archived-evidence semantic review
+    source_sha256: 5ffcc9f26cd329b3b84fb1224d0d1a943d2de89c8fbd2cb20637fe02edc59e6b
+    theme: safety-privacy
   title: 'fix(mcp): keep OAuth credentials on cloud saves and skip consent when tokens
     still work'
   type: change
 related_changes:
-- '[[Changes/Devin/2026-09-25-github-enterprise-server-role-mirroring-and-team-sync|GitHub
-  Enterprise Server: Role Mirroring and Team Sync]]'
 - '[[Changes/Devin/2026-09-25-runtime-validation-evidence-in-scan-reports|Runtime-Validation
   Evidence in Scan Reports]]'
+- '[[Changes/Devin/2026-09-25-microsoft-teams-approve-network-access-from-the-card|Microsoft
+  Teams: Approve Network Access from the Card]]'
 - '[[Changes/Lovable/2026-09-25-account-settings-have-moved-to-their-own-dialog|Account
   settings have moved to their own dialog]]'
 source_release: '[[Releases/OpenHands/openhands-2026-09-25-v1-24-0-github-396708686-384650c4|openhands-2026-09-25-v1-24-0-github-396708686-384650c4]]'
@@ -75,6 +81,8 @@ type: change
 # fix(mcp): keep OAuth credentials on cloud saves and skip consent when tokens still work
 
 **OpenHands** · 2026-09-25 · [[Themes/safety-privacy|Safety and Privacy]] · [Official source](https://github.com/OpenHands/OpenHands/releases/tag/v1.24.0) · from [[Releases/OpenHands/openhands-2026-09-25-v1-24-0-github-396708686-384650c4|v1.24.0]]
+
+Theme classification reviewed: 2026-11-10 · Codex · archived-evidence semantic review. This is not a capability launch-date review.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -104,7 +112,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 6c040b7b31434b98a440db3538c6813c37060f0dd717c54e689952a5e14b1cb7
+machine_hash: 4f9eb6e6bdf33cfe4efa82e75f517c13c1adfbd7c91e2ef6f88ea67838074cc0
 product: notion
 product_name: Notion
 record:
@@ -42,12 +42,11 @@ record:
   title: Properties, now with descriptions
   type: change
 related_changes:
+- '[[Changes/Cursor/2023-11-24-you-can-now-folder-in-the-chat-to-chat-with-a-folder-let-us-know-what-you-think|@folder]]'
 - '[[Changes/Cursor/2023-11-27-folders-you-can-now-use-the-symbol-to-reference-specific-folders-we-ll-try-to-pi|@
   folders: You can now use the @ symbol to reference specific folders!]]'
 - '[[Changes/Cursor/2023-11-30-better-context-chat-in-particular-followups-are-now-smarter|Better
   context chat: in particular, followups are now smarter!]]'
-- '[[Changes/Ollama/2023-11-30-set-the-context-size-to-16k-set-parameter-num-ctx-16384|Set
-  the context size to 16K: /set parameter num_ctx 16384]]'
 source_release: '[[Releases/Notion/notion-2023-12-20-https-www-notion-com-releases-2023-12-20-24610a48|notion-2023-12-20-https-www-notion-com-releases-2023-12-20-24610a48]]'
 source_type: notion_changelog
 theme: context-window
@@ -59,6 +58,8 @@ type: change
 # Properties, now with descriptions
 
 **Notion** · 2023-12-20 · [[Themes/context-window|Context Window]] · Launch · [Official source](https://www.notion.com/releases/2023-12-20) · from [[Releases/Notion/notion-2023-12-20-https-www-notion-com-releases-2023-12-20-24610a48|Notion 2.36: speed improvements, better search, and upgrades to web publishing]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -78,14 +79,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Context Window
 
-- Earlier: 2023-11-30 · Ollama · [[Changes/Ollama/2023-11-30-set-the-context-size-to-16k-set-parameter-num-ctx-16384|Set the context size to 16K: /set parameter num_ctx 16384]]
+- Earlier: 2023-11-30 · Cursor · [[Changes/Cursor/2023-11-30-better-context-chat-in-particular-followups-are-now-smarter|Better context chat: in particular, followups are now smarter!]]
 - Later: 2024-01-08 · Ollama · [[Changes/Ollama/2024-01-08-increasing-context-size-with-num-ctx-will-now-work-up-to-a-model-s-supported-con|Increasing context size with num_ctx will now work…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

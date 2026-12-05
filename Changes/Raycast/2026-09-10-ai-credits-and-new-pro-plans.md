@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: pricing
-machine_hash: 4b0cb83e112b8268bd1780d4faabc828f500bf56ce2800d15dd75c9be874c581
+machine_hash: 8c068e3f8fa46c98e62e7825debad39c38cc6ae71da5111a28754c0017d7e313
 product: raycast
 product_name: Raycast
 record:
@@ -82,6 +82,8 @@ type: change
 # AI Credits and New Pro Plans
 
 **Raycast** · 2026-09-10 · [[Themes/pricing-model|Pricing Model]] · Pricing · [Official source](https://www.raycast.com/changelog/ios/1-3-7) · from [[Releases/Raycast/raycast-2026-09-10-ios-1-3-7-b3823ae4|Raycast ios 1.3.7]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -112,7 +114,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

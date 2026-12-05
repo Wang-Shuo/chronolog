@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 887f2d6158fde721802cfe012f987f6d2d57d3bf51ab95f48d27531eba494e76
+machine_hash: c834f475e65f0da2ba95a842bf132026379d9db6ad9f55f8728f3338f217a1d2
 product: devin
 product_name: Devin
 record:
@@ -59,6 +59,8 @@ type: change
 # Inline Session Rename
 
 **Devin** · 2026-04-15 · [[Themes/interface-experience|Interface Experience]] · Launch · [Official source](https://docs.devin.ai/release-notes/2026) · from [[Releases/Devin/devin-2026-04-15-2026-04-15-d55fb74d|Devin updates — 2026-04-15]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -72,7 +74,7 @@ type: change
 
 - [[Changes/Devin/2026-04-15-pagination-and-search-for-review-settings|Pagination and Search for Review Settings]] · Enterprise and Administration
 - [[Changes/Devin/2026-04-15-granola-mcp-server|Granola MCP Server]] · Apps and Integrations
-- [[Changes/Devin/2026-04-15-acp-summarizer|ACP Summarizer]] · Agent Mode
+- [[Changes/Devin/2026-04-15-acp-summarizer|ACP Summarizer]] · Apps and Integrations
 - [[Changes/Devin/2026-04-15-faster-sidebar-session-loading|Faster Sidebar Session Loading]] · Reliability and Performance
 - [[Changes/Devin/2026-04-15-close-pr-or-convert-to-draft-in-review-ui|Close PR or Convert to Draft in Review UI]] · Developer Workflow
 - [[Changes/Devin/2026-04-15-this-release-also-includes-a-range-of-smaller-fixes-and-polish-including-a-prope|This release also includes a range of smaller fixes and polish, including a proper…]] · Reliability and Performance
@@ -89,7 +91,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

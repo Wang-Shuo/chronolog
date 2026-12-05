@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 9de0666e662350f8870716fc07e230c91121e27b01de1af589072c9efa07f8e6
+machine_hash: 286308d30846e63f784485fe1365cb879a81acb533210eff2dad7946d4158816
 product: cline
 product_name: Cline
 record:
@@ -47,10 +47,10 @@ record:
     diffs…
   type: change
 related_changes:
-- '[[Changes/Claude Code/2026-08-06-2-developer-workflow-changes-in-v2-1-223|2 Developer
-  Workflow changes in v2.1.223]]'
 - '[[Changes/Claude Code/2026-08-07-added-a-cancel-and-confirm-step-when-removing-an-unavailable-paste-changes-a-com|Added
   a cancel-and-confirm step when removing an unavailable paste changes…]]'
+- '[[Changes/Claude Code/2026-08-07-changed-the-bash-tool-description-to-always-note-that-command-output-is-displaye|Changed
+  the Bash tool description to always note that command output is displayed…]]'
 - '[[Changes/Codex CLI/2026-08-07-15-developer-workflow-changes-in-rust-v0-147-0|15
   Developer Workflow changes in rust-v0.147.0]]'
 source_release: '[[Releases/Cline/cline-2026-08-09-v4-1-7-github-367373350-886ff444|cline-2026-08-09-v4-1-7-github-367373350-886ff444]]'
@@ -64,6 +64,8 @@ type: change
 # Include files that were untracked when a snapshot was taken in checkpoint diffs…
 
 **Cline** · 2026-08-09 · [[Themes/developer-workflow|Developer Workflow]] · [Official source](https://github.com/cline/cline/releases/tag/v4.1.7) · from [[Releases/Cline/cline-2026-08-09-v4-1-7-github-367373350-886ff444|v4.1.7]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -95,7 +97,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
+- Earliest classified record in the tracked set (unreviewed): 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

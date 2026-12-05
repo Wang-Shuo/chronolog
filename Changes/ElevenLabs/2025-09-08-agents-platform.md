@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: launch
-machine_hash: d51b20a3bc1565b05e86ec052e87a020665d0a9978120921cdd274e6eee1db24
+machine_hash: de7b699e2b54505af64777e9bf1c9a9b7d44caf21087892aca595a8efd6005cc
 product: elevenlabs
 product_name: ElevenLabs
 record:
@@ -63,6 +63,8 @@ type: change
 # Agents Platform
 
 **ElevenLabs** · 2025-09-08 · [[Themes/agent-mode|Agent Mode]] · Launch · [Official source](https://elevenlabs.io/docs/changelog/2025/9/8) · from [[Releases/ElevenLabs/elevenlabs-2025-09-08-2025-09-08-1e56b219|ElevenLabs updates — 2025-09-08]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -80,20 +82,19 @@ type: change
 - [[Changes/ElevenLabs/2025-09-08-text-to-speech|Text to Speech]] · Voice and Audio
 - [[Changes/ElevenLabs/2025-09-08-backward-compatible-changes|Backward Compatible Changes]] · Collaboration
 - [[Changes/ElevenLabs/2025-09-08-new-endpoints|New Endpoints]] · Voice and Audio
-- [[Changes/ElevenLabs/2025-09-08-sdk-releases|SDK Releases]] · Apps and Integrations
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Agent Mode
 
 - Earlier: 2025-09-05 · Replit · [[Changes/Replit/2025-09-05-plan-mode|Plan mode]]
-- Later: 2025-09-09 · OpenHands · [[Changes/OpenHands/2025-09-09-2-agent-mode-changes-in-0-56-0|2 Agent Mode changes in 0.56.0]]
+- Later: 2025-09-09 · OpenHands · [[Changes/OpenHands/2025-09-09-added-new-microagent-management-feature-by-hieptl-in-https-github-com-all-hands|Added new microagent management feature]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

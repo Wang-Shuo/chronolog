@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 4db3a815ee8b979c9df3a092294ed6000e1701ab8178485dba451db85b322e1e
+machine_hash: c61dbd7d8f4140f0565bbed9ded54feeabacc1452abef8b4eec7aaea6ff95c54
 product: dify
 product_name: Dify
 record:
@@ -71,6 +71,8 @@ type: change
 # 5 Files and Data changes in 1.11.0
 
 **Dify** · 2025-12-11 · [[Themes/file-data|Files and Data]] · Digest · [Official source](https://github.com/langgenius/dify/releases/tag/1.11.0) · from [[Releases/Dify/dify-2025-12-11-1-11-0-github-269442254-945416fa|v1.11.0 - Your knowledge base just went from mono to full HD]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -100,12 +102,12 @@ Source: https://github.com/langgenius/dify/releases/tag/1.11.0
 - [[Changes/Dify/2025-12-11-admin-api-keys-skip-csrf-automation-now-flows-smoother-than-espresso|Admin API Keys skip CSRF — automation now flows smoother than espresso]] · Automation and Scheduling
 - [[Changes/Dify/2025-12-11-3-reliability-and-performance-changes-in-1-11-0|3 Reliability and Performance changes in 1.11.0]] · Reliability and Performance
 - [[Changes/Dify/2025-12-11-3-interface-experience-changes-in-1-11-0|3 Interface Experience changes in 1.11.0]] · Interface Experience
-- [[Changes/Dify/2025-12-11-9-model-support-changes-in-1-11-0|9 Model Support changes in 1.11.0]] · Model Support
 - [[Changes/Dify/2025-12-11-2-safety-and-privacy-changes-in-1-11-0|2 Safety and Privacy changes in 1.11.0]] · Safety and Privacy
 - [[Changes/Dify/2025-12-11-11-multimodal-input-changes-in-1-11-0|11 Multimodal Input changes in 1.11.0]] · Multimodal Input
 - [[Changes/Dify/2025-12-11-2-context-window-changes-in-1-11-0|2 Context Window changes in 1.11.0]] · Context Window
 - [[Changes/Dify/2025-12-11-2-agent-mode-changes-in-1-11-0|2 Agent Mode changes in 1.11.0]] · Agent Mode
 - [[Changes/Dify/2025-12-11-186-other-changes-in-1-11-0|186 other changes in 1.11.0]] · Other changes
+- [[Changes/Dify/2025-12-11-9-model-support-changes-in-1-11-0|9 other changes in 1.11.0]] · Other changes
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
@@ -118,7 +120,7 @@ Source: https://github.com/langgenius/dify/releases/tag/1.11.0
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-in-document-export-there-s-a-field-where-the-user-can-add-the-number-of-seconds|Timecode offset]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-in-document-export-there-s-a-field-where-the-user-can-add-the-number-of-seconds|Timecode offset]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

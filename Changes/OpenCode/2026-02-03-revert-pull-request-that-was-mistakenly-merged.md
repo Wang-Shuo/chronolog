@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 6ea25768451b7833978035e7909cc7a2cba58b3d664585143624d6d1bacedaa1
+machine_hash: a09581abc1dfd3ddc861643fd727e643f497be60d532bfa7fdeddd793595960b
 product: opencode
 product_name: OpenCode
 record:
@@ -57,6 +57,8 @@ type: change
 # Revert pull request that was mistakenly merged
 
 **OpenCode** · 2026-02-03 · [[Themes/developer-workflow|Developer Workflow]] · Launch · [Official source](https://opencode.ai/changelog/v1.1.49) · from [[Releases/OpenCode/opencode-2026-02-03-v1-1-49-276829b4|v1.1.49]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -68,7 +70,6 @@ type: change
 <!-- chronolog:begin region="context" -->
 ## Also in this release
 
-- [[Changes/OpenCode/2026-02-03-4-agent-mode-changes-in-v1-1-49|4 Agent Mode changes in v1.1.49]] · Agent Mode
 - [[Changes/OpenCode/2026-02-03-5-model-support-changes-in-v1-1-49|5 Model Support changes in v1.1.49]] · Model Support
 - [[Changes/OpenCode/2026-02-03-desktop-add-project-context-menu-on-right-click|Desktop Add project context menu on right-click]] · Projects and Workspaces
 - [[Changes/OpenCode/2026-02-03-2-apps-and-integrations-changes-in-v1-1-49|2 Apps and Integrations changes in v1.1.49]] · Apps and Integrations
@@ -77,6 +78,7 @@ type: change
 - [[Changes/OpenCode/2026-02-03-desktop-use-static-language-names-in-thai-localization|Desktop Use static language names in Thai localization]] · Accessibility and Localization
 - [[Changes/OpenCode/2026-02-03-2-editor-experience-changes-in-v1-1-49|2 Editor Experience changes in v1.1.49]] · Editor Experience
 - [[Changes/OpenCode/2026-02-03-18-mobile-and-desktop-changes-in-v1-1-49|18 Mobile and Desktop changes in v1.1.49]] · Mobile and Desktop
+- [[Changes/OpenCode/2026-02-03-4-agent-mode-changes-in-v1-1-49|4 other changes in v1.1.49]] · Other changes
 - [[Changes/OpenCode/2026-02-03-17-other-changes-in-v1-1-49|17 other changes in v1.1.49]] · Other changes
 <!-- chronolog:end -->
 
@@ -90,7 +92,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
+- Earliest classified record in the tracked set (unreviewed): 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

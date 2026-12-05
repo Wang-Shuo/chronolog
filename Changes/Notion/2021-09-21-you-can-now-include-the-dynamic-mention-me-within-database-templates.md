@@ -7,7 +7,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 62b9368a98c3d78b5d88d507e80c7cf98059d838c28f024ed2be2737ff006950
+machine_hash: 94958e6ac76c02d3adaad74134a8c7fe7b0c95fce4164ece095189028abf6b4f
 product: notion
 product_name: Notion
 record:
@@ -59,7 +59,7 @@ type: change
 - [[Changes/Notion/2021-09-21-pages-with-large-images-now-load-faster-on-mobile|Pages with large images now load faster on mobile]] · Reliability and Performance
 - [[Changes/Notion/2021-09-21-create-siri-shortcuts-to-your-notion-pages|Create Siri Shortcuts to your Notion pages]] · Mobile and Desktop
 - [[Changes/Notion/2021-09-21-better-comments|Better comments]] · Collaboration
-- [[Changes/Notion/2021-09-21-find-your-notion-pages-in-search-on-iphone-ipad|Find your Notion pages in Search on iPhone & iPad]] · Mobile and Desktop
+- [[Changes/Notion/2021-09-21-find-your-notion-pages-in-search-on-iphone-ipad|Find your Notion pages in Search on iPhone & iPad]] · Search and Browsing
 - [[Changes/Notion/2021-09-21-3-other-changes-in-notion-2-12-now-with-better-comments|3 other changes in Notion 2.12, now with better comments 💬]] · Other changes
 <!-- chronolog:end -->
 

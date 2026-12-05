@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 3bd7ce96e2a931902635c45ecebe60dedaed77a71082ac86a341caf9465516e0
+machine_hash: 77b3dc5e0a402a25aedb24b909343750c4ad61441824cdc679ae222e7de470a8
 product: devin
 product_name: Devin
 record:
@@ -45,10 +45,9 @@ record:
   title: Enterprise Playbooks
   type: change
 related_changes:
+- '[[Changes/Devin/2025-10-03-create-organization-page|Create Organization Page]]'
 - '[[Changes/Devin/2025-10-03-steerable-deepwiki|Steerable DeepWiki]]'
 - '[[Changes/Replit/2025-10-03-teams-and-enterprise|Teams and Enterprise]]'
-- '[[Changes/Devin/2025-10-10-enterprise-knowledge-management|Enterprise Knowledge
-  Management]]'
 source_release: '[[Releases/Devin/devin-2025-10-10-2025-10-10-6e646996|devin-2025-10-10-2025-10-10-6e646996]]'
 source_type: devin_changelog
 theme: enterprise-admin
@@ -60,6 +59,8 @@ type: change
 # Enterprise Playbooks
 
 **Devin** · 2025-10-10 · [[Themes/enterprise-admin|Enterprise and Administration]] · Launch · [Official source](https://docs.devin.ai/release-notes/2025) · from [[Releases/Devin/devin-2025-10-10-2025-10-10-6e646996|Devin updates — 2025-10-10]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -73,7 +74,7 @@ type: change
 
 - [[Changes/Devin/2025-10-10-knowledge-sharing-by-default|Knowledge Sharing by Default]] · Collaboration
 - [[Changes/Devin/2025-10-10-various-bug-fixes-including-improvements-to-steerable-deepwiki-configuration-rep|Various bug fixes including improvements to steerable DeepWiki configuration…]] · Reliability and Performance
-- [[Changes/Devin/2025-10-10-enterprise-knowledge-management|Enterprise Knowledge Management]] · Enterprise and Administration
+- [[Changes/Devin/2025-10-10-enterprise-knowledge-management|Enterprise Knowledge Management]] · Context Window
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
@@ -86,7 +87,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
+- Earliest classified record in the tracked set (unreviewed): 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: da7ff280f9407267335cef00a69b4ef08e7e004e3f353cb80bf1b96e8887c429
+machine_hash: 232bde73b749cd501510938ee850e0175eec1e581e42f7244537cfbe3bb3deeb
 product: cline
 product_name: Cline
 record:
@@ -56,6 +56,8 @@ type: change
 # Use context-aware task manager for quick auth
 
 **Cline** · 2025-11-06 · [[Themes/context-window|Context Window]] · [Official source](https://github.com/cline/cline/releases/tag/v3.36.0) · from [[Releases/Cline/cline-2025-11-06-v3-36-0-github-260111710-dee57321|v3.36.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -83,7 +85,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

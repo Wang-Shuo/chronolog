@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 54ca6c98cfac6eddb73959ce861c5274294a91a964cb916fc13f8bee1262e43b
+machine_hash: a38c67ca639a9b5b09547fce0ef5c6d09fbf317a9a781c5410c4e9b181786e54
 product: notion
 product_name: Notion
 record:
@@ -62,6 +62,8 @@ type: change
 # Better Databases with quick filters, the redesigned Teams sidebar, and Synced…
 
 **Notion** · 2022-03-03 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://www.notion.com/releases/2022-03-03) · from [[Releases/Notion/notion-2022-03-03-https-www-notion-com-releases-2022-03-03-d0d45a81|Connect your tools with the API 🧰]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,7 +89,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

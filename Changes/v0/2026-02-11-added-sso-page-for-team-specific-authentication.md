@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 3690044a485b75ab6ad7b7a3ebbbffc15fc1aca33c9fa0e3f9b562428edcf390
+machine_hash: 1731b0815d47550e3d400a51c9bba5c2c5625a1d7e66ce511cf1fab305b6cfa0
 product: v0
 product_name: v0
 record:
@@ -59,6 +59,8 @@ type: change
 # Added SSO page for team-specific authentication
 
 **v0** · 2026-02-11 · [[Themes/account-access|Account and Access]] · [Official source](https://v0.app/changelog#2026-02-11) · from [[Releases/v0/v0-2026-02-11-2026-02-11-e3ce8548|Bug fixes and improvements for Feb 11th]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -83,7 +85,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: baf15de0a720495c4ec288108dc007de43e12e4bdb9e9e715df5ab888b94fb05
+machine_hash: 4af7379be3ab3ce2312b05d4ad184799c499de7a88787a97db12bee99648ab8c
 product: chatgpt
 product_name: ChatGPT
 record:
@@ -98,6 +98,8 @@ type: change
 # File Library in ChatGPT
 
 **ChatGPT** · 2026-03-23 · [[Themes/search-browsing|Search and Browsing]] · [Official source](https://help.openai.com/en/articles/6825453-chatgpt-release-notes#file-library-in-chatgpt) · from [[Releases/ChatGPT/chatgpt-2026-03-23-file-library-in-chatgpt-7107c619|File Library in ChatGPT]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -120,7 +122,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-05-28 · Descript · [[Changes/Descript/2020-05-28-added-ability-to-batch-delete-ignore-search-results|Added ability to batch delete/ignore search results]]
+- Earliest classified record in the tracked set (unreviewed): 2020-05-28 · Descript · [[Changes/Descript/2020-05-28-added-ability-to-batch-delete-ignore-search-results|Added ability to batch delete/ignore search results]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

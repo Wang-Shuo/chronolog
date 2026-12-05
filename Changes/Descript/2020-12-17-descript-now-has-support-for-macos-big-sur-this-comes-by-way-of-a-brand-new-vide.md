@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 865375a8743eadcb0fa85e49cda9a88d320bdb24e4416d9b246280ba32dcab5c
+machine_hash: 60b11bf5291ab991f33cbb80b659030db2cd8c228ffae8ea88f93b26c9db2bcf
 product: descript
 product_name: Descript
 record:
@@ -48,7 +48,8 @@ record:
   title: Big Sur Support and Performance Improvements
   type: change
 related_changes:
-- "[[Changes/Notion/2020-11-24-new-widgets-for-ios-14|New widgets for iOS 14 \U0001F4CC]]"
+- '[[Changes/Raycast/2020-11-19-we-now-prevent-the-app-from-silently-being-terminated-by-macos-under-certain-con|We
+  now prevent the app from silently being terminated by macOS under certain conditions]]'
 - "[[Changes/Notion/2020-12-02-mac-app-for-apple-silicon|Mac App for Apple Silicon
   \U0001F4BB]]"
 - '[[Changes/Notion/2020-12-02-added-caption-support-for-code-blocks-on-mobile|Added
@@ -64,6 +65,8 @@ type: change
 # Big Sur Support and Performance Improvements
 
 **Descript** · 2020-12-17 · [[Themes/mobile-desktop|Mobile and Desktop]] · [Official source](https://feedback.descript.com/changelog/big-sur-support-and-performance-improvements) · from [[Releases/Descript/descript-2020-12-17-5fdb7f48751aa3699b232a0b-7c327b7e|Big Sur Support and Performance Improvements]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,7 +89,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

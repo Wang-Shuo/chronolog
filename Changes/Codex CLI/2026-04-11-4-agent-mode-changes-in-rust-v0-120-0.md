@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 40d6176437aeff4b1f6fd2731f216408daf82d7e815ea5c409af38b7456cf844
+machine_hash: d4ec864e5d423bcb54b55efd93650e94dfb86c37dc4d5d6a6988468886b4484d
 product: codex-cli
 product_name: Codex CLI
 record:
@@ -48,9 +48,10 @@ record:
   title: 4 Agent Mode changes in rust-v0.120.0
   type: change
 related_changes:
+- '[[Changes/Devin/2026-04-10-richer-acp-methods-and-mentions|Richer ACP Methods and
+  @-Mentions]]'
 - '[[Changes/GitHub Copilot CLI/2026-04-10-add-mode-autopilot-and-plan-flags-to-start-the-cli-directly-in-a-specific-agent|Add
   --mode, --autopilot, and --plan flags to start the CLI directly in a specific…]]'
-- '[[Changes/Replit/2026-04-10-agent|Agent]]'
 - '[[Changes/Replit/2026-04-10-recreate-any-ui-from-a-screenshot|Recreate any UI from
   a screenshot]]'
 source_release: '[[Releases/Codex CLI/codex-cli-2026-04-11-rust-v0-120-0-github-307789275-437473b9|codex-cli-2026-04-11-rust-v0-120-0-github-307789275-437473b9]]'
@@ -64,6 +65,8 @@ type: change
 # 4 Agent Mode changes in rust-v0.120.0
 
 **Codex CLI** · 2026-04-11 · [[Themes/agent-mode|Agent Mode]] · Digest · [Official source](https://github.com/openai/codex/releases/tag/rust-v0.120.0) · from [[Releases/Codex CLI/codex-cli-2026-04-11-rust-v0-120-0-github-307789275-437473b9|0.120.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -102,7 +105,7 @@ Source: https://github.com/openai/codex/releases/tag/rust-v0.120.0
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

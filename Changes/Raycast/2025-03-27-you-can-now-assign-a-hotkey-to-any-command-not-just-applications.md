@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 8fbd3311e531f6bfd61be1e3ef6a1c7aa32d42b6797cbaf7fb0860a4bc5f7f47
+machine_hash: c5dcb1643d9dd812c039abeb8d72236b91354be30070d7a48a63af682cc401b8
 product: raycast
 product_name: Raycast
 record:
@@ -57,6 +57,8 @@ type: change
 # Assign a hotkey to any command, not just applications
 
 **Raycast** · 2025-03-27 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://www.raycast.com/changelog/windows/0-20) · from [[Releases/Raycast/raycast-2025-03-27-windows-0-20-c31762fc|Raycast windows 0.20]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -69,7 +71,7 @@ type: change
 ## Also in this release
 
 - [[Changes/Raycast/2025-03-27-you-can-now-customise-the-emoji-picker-s-columns-primary-action-and-skin-tone-th|Customise the Emoji Picker’s columns, primary action, and skin tone through…]] · Interface Experience
-- [[Changes/Raycast/2025-03-27-there-is-now-a-new-quick-open-command-that-opens-any-url-passed-to-root-search|There is now a new Quick Open command that opens any URL passed to root search]] · Developer Workflow
+- [[Changes/Raycast/2025-03-27-there-is-now-a-new-quick-open-command-that-opens-any-url-passed-to-root-search|There is now a new Quick Open command that opens any URL passed to root search]] · Interface Experience
 - [[Changes/Raycast/2025-03-27-there-are-new-system-commands-for-controlling-audio-playback|There are new system commands for controlling audio playback]] · Voice and Audio
 - [[Changes/Raycast/2025-03-27-6-other-changes-in-raycast-windows-0-20|6 other changes in Raycast windows 0.20]] · Other changes
 - [[Changes/Raycast/2025-03-27-you-can-now-find-a-check-for-updates-button-inside-about-settings|Find a Check For Updates button inside About settings]] · Other changes
@@ -85,7 +87,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

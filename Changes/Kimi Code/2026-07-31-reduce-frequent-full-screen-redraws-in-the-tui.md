@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 014fa68c87453aabf76ac13bd1a92457d47c48a2a1e02df926bef0478314c17a
+machine_hash: 773f2e9ccd7bb1f86cdb6e947a05b933a746179290d6c5b77a06558152d190b4
 product: kimi-code
 product_name: Kimi Code
 record:
@@ -57,6 +57,8 @@ type: change
 # Reduce frequent full-screen redraws in the TUI
 
 **Kimi Code** · 2026-07-31 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://github.com/MoonshotAI/kimi-code/blob/main/docs/en/release-notes/changelog.md) · from [[Releases/Kimi Code/kimi-code-2026-07-31-0-31-1-b6be4cd6|Kimi Code 0.31.1 (2026-07-31)]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -83,7 +85,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

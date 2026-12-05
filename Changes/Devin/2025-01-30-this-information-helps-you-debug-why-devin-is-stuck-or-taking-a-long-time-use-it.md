@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 463f9f641a0f6cca3bd5dad7cc90aebd9983a40a28010ce4bf325d90d5ab16e7
+machine_hash: 27c7ad0f141dbfa1e86447b2e113a9fa7cd16fb32095b4a5341123b1fd4e191b
 product: devin
 product_name: Devin
 record:
@@ -50,12 +50,12 @@ record:
   title: This information helps you debug why Devin is stuck or taking a long time
   type: change
 related_changes:
-- '[[Changes/Replit/2025-01-17-assistant-inline-shell-commands|Assistant inline shell
-  commands]]'
 - '[[Changes/Dify/2025-01-22-stop-the-service-command-please-execute-in-the-docker-directory|Stop
   the service，Command, please execute in the docker directory]]'
 - '[[Changes/Cursor/2025-01-23-update-0-45-12-13-update-infrastructure-improvements-the-f1-check-for-updates-co|UPDATE
   (0.45.12-13): Update infrastructure improvements]]'
+- '[[Changes/AnythingLLM/2025-01-29-breakout-latex-plugin-for-delims-by-timothycarambat-in-https-github-com-mintplex|breakout
+  latex plugin for delims]]'
 source_release: '[[Releases/Devin/devin-2025-01-30-2025-01-30-a3d58baf|devin-2025-01-30-2025-01-30-a3d58baf]]'
 source_type: devin_changelog
 theme: developer-workflow
@@ -67,6 +67,8 @@ type: change
 # This information helps you debug why Devin is stuck or taking a long time
 
 **Devin** · 2025-01-30 · [[Themes/developer-workflow|Developer Workflow]] · [Official source](https://docs.devin.ai/release-notes/2025) · from [[Releases/Devin/devin-2025-01-30-2025-01-30-a3d58baf|Devin updates — 2025-01-30]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -84,14 +86,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Developer Workflow
 
-- Earlier: 2025-01-23 · Cursor · [[Changes/Cursor/2025-01-23-update-0-45-12-13-update-infrastructure-improvements-the-f1-check-for-updates-co|UPDATE (0.45.12-13): Update infrastructure improvements]]
+- Earlier: 2025-01-29 · AnythingLLM · [[Changes/AnythingLLM/2025-01-29-breakout-latex-plugin-for-delims-by-timothycarambat-in-https-github-com-mintplex|breakout latex plugin for delims]]
 - Later: 2025-01-30 · LM Studio · [[Changes/LM Studio/2025-01-30-for-command-line-use-lms-load-ttl|For command line use: lms load --ttl ]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
+- Earliest classified record in the tracked set (unreviewed): 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

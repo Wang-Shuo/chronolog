@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: b87a2df9bd928d398e910c55ba6b8e484fa0604c1750d46b6e232cbab6ee3473
+machine_hash: 1ddc911ada6987259acc14c287c553da42bfb2e8a00e075be0f24e58bef01bd7
 product: anythingllm
 product_name: AnythingLLM
 record:
@@ -52,7 +52,7 @@ record:
   title: 5 Agent Mode changes in v1.9.1
   type: change
 related_changes:
-- '[[Changes/ElevenLabs/2025-12-08-new-endpoints|New Endpoints]]'
+- '[[Changes/ElevenLabs/2025-12-08-ios-sdk|iOS SDK]]'
 - '[[Changes/ElevenLabs/2025-12-08-agents-platform-d0503f|Agents Platform]]'
 - '[[Changes/ElevenLabs/2025-12-08-lists-and-sorting|Lists and Sorting]]'
 source_release: '[[Releases/AnythingLLM/anythingllm-2025-12-09-v1-9-1-github-268887125-1fc8f959|anythingllm-2025-12-09-v1-9-1-github-268887125-1fc8f959]]'
@@ -66,6 +66,8 @@ type: change
 # 5 Agent Mode changes in v1.9.1
 
 **AnythingLLM** · 2025-12-09 · [[Themes/agent-mode|Agent Mode]] · Digest · [Official source](https://github.com/Mintplex-Labs/anything-llm/releases/tag/v1.9.1) · from [[Releases/AnythingLLM/anythingllm-2025-12-09-v1-9-1-github-268887125-1fc8f959|AnythingLLM 1.9.1]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -107,7 +109,7 @@ Source: https://github.com/Mintplex-Labs/anything-llm/releases/tag/v1.9.1
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

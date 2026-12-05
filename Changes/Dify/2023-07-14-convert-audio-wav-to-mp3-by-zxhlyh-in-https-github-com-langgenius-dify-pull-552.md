@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: b01fa24b28d5756b7dec8a48f81344263c473a7db6356dd662c3434a6253efd5
+machine_hash: e0dfefded3e7acb2f6081902a6c5a0129b8c036a00e25383a6002571004c16fa
 product: dify
 product_name: Dify
 record:
@@ -56,6 +56,8 @@ type: change
 # convert audio wav to mp3
 
 **Dify** · 2023-07-14 · [[Themes/voice|Voice and Audio]] · [Official source](https://github.com/langgenius/dify/releases/tag/0.3.8) · from [[Releases/Dify/dify-2023-07-14-0-3-8-github-112198241-55c9356b|Version 0.3.8]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -82,7 +84,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

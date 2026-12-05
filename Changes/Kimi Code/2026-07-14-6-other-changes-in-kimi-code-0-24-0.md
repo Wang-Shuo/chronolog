@@ -7,7 +7,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 96dd66c457bc364ad56e7b0a32aedc41923580e994767a92f02b0f591c0695cf
+machine_hash: 473db264e051eb4c5e561c4f7dd2c97bcdf082d2999ada21f6e65c7d99e57de0
 product: kimi-code
 product_name: Kimi Code
 record:
@@ -79,11 +79,11 @@ Source: https://github.com/MoonshotAI/kimi-code/blob/main/docs/en/release-notes/
 <!-- chronolog:begin region="context" -->
 ## Also in this release
 
-- [[Changes/Kimi Code/2026-07-14-4-agent-mode-changes-in-kimi-code-0-24-0|4 Agent Mode changes in Kimi Code 0.24.0]] · Agent Mode
 - [[Changes/Kimi Code/2026-07-14-web-add-session-export-run-export-or-pick-export-session-from-a-session-s-more-m|web: Add session export: run /export or pick Export session from a session's more…]] · Interface Experience
 - [[Changes/Kimi Code/2026-07-14-in-auto-permission-mode-plan-exits-are-now-marked-as-auto-approved-instead-of-us|In auto permission mode, plan exits are now marked as auto-approved instead…]] · Safety and Privacy
 - [[Changes/Kimi Code/2026-07-14-show-the-provider-s-actual-rejection-message-instead-of-a-misleading-re-login-pr|Show the provider's actual rejection message instead of a misleading re-login prompt…]] · Account and Access
 - [[Changes/Kimi Code/2026-07-14-move-foreground-bash-commands-that-hit-their-timeout-to-the-background-instead-o|Move foreground Bash commands that hit their timeout to the background instead…]] · Editor Experience
+- [[Changes/Kimi Code/2026-07-14-4-agent-mode-changes-in-kimi-code-0-24-0|4 other changes in Kimi Code 0.24.0]] · Other changes
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->

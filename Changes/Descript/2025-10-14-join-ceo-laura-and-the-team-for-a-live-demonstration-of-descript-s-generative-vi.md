@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 30503bda9adbe02883535f13b977ceaf38954fba982ea4d048eb93ca553392e6
+machine_hash: 4859c1607e5b42de13d616e617815b8f1e58b168190cc3e32b0d08fe608bdc17
 product: descript
 product_name: Descript
 record:
@@ -45,11 +45,11 @@ record:
     video…
   type: change
 related_changes:
+- '[[Changes/Gemini CLI/2025-10-01-support-rendering-function-calls-and-responses-when-sharing-chat-to-markdown-by|Support
+  rendering function calls and responses when sharing chat to markdown]]'
 - '[[Changes/GitHub Copilot CLI/2025-10-07-significantly-reduced-token-consumption-round-trips-per-problem-and-time-to-resu|Significantly
   reduced token consumption, round trips per problem, and time to result]]'
 - '[[Changes/Devin/2025-10-10-knowledge-sharing-by-default|Knowledge Sharing by Default]]'
-- '[[Changes/Replit/2025-10-10-support-seat-access-for-teams|Support seat access for
-  teams]]'
 source_release: '[[Releases/Descript/descript-2025-10-14-68ee6f9dba654d8837fc6993-94d95427|descript-2025-10-14-68ee6f9dba654d8837fc6993-94d95427]]'
 source_type: canny_changelog
 theme: collaboration
@@ -62,6 +62,8 @@ type: change
 # Join CEO Laura and the team for a live demonstration of Descript's generative video…
 
 **Descript** · 2025-10-14 · [[Themes/collaboration|Collaboration]] · [Official source](https://feedback.descript.com/changelog/descript-season-11-generative-video-workflows-in-descript) · from [[Releases/Descript/descript-2025-10-14-68ee6f9dba654d8837fc6993-94d95427|Descript Season 11: Generative video workflows in Descript]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -81,14 +83,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Collaboration
 
-- Earlier: 2025-10-10 · Replit · [[Changes/Replit/2025-10-10-support-seat-access-for-teams|Support seat access for teams]]
+- Earlier: 2025-10-10 · Devin · [[Changes/Devin/2025-10-10-knowledge-sharing-by-default|Knowledge Sharing by Default]]
 - Later: 2025-10-17 · Devin · [[Changes/Devin/2025-10-17-steerable-wiki-for-github-and-gitlab|Steerable Wiki for GitHub and Gitlab]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
+- Earliest classified record in the tracked set (unreviewed): 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

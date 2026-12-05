@@ -3,10 +3,10 @@ card_id: suno-2025-09-23-944b5f
 date: '2025-09-23'
 description: 'Suno · 2025-09-23 · Music Generation: Here’s what’s better :'
 diffusion:
-  first_in_tracked: '[[Changes/Descript/2019-12-18-makes-it-easier-to-work-with-music-at-the-top-of-a-composition|Drag
-    pinned tracks into negative time -]]'
+  first_in_tracked: '[[Changes/Descript/2022-06-02-replace-script-track|Replace script
+    track]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 2106
+  lag_days: 1209
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 25856cac09413ffb571204f7bee05a3b5cc38fd27d57bcea683777608ecd4d79
+machine_hash: 2066516d5935904e1451f864d46f0c8d2816e0c9613a38d00002ee1e4acc464d
 product: suno
 product_name: Suno
 record:
@@ -54,10 +54,10 @@ record:
   title: Here’s what’s better
   type: change
 related_changes:
+- '[[Changes/Suno/2025-06-03-extended-uploads-lets-you-bring-in-full-songs-up-to-8-mins-and-start-building-fr|Extended
+  Uploads : lets you bring in full songs (up to 8 mins) and start building…]]'
 - '[[Changes/Suno/2025-06-03-song-editor-you-can-reorder-rewrite-and-remake-your-track-section-by-section-dir|Song
   Editor : you can reorder, rewrite, and remake your track section by section…]]'
-- '[[Changes/Superwhisper/2025-08-20-media-pause-super-mode-improvements|Media Pause
-  & Super Mode Improvements]]'
 - '[[Changes/Suno/2025-09-22-introducing-hooks-a-new-way-to-bring-your-suno-songs-to-life-through-short-form|Introducing
   Hooks!]]'
 source_release: '[[Releases/Suno/suno-2025-09-23-e-introducing-v5-the-world-s-best-music-model-abb43ae4|suno-2025-09-23-e-introducing-v5-the-world-s-best-music-model-abb43ae4]]'
@@ -71,6 +71,8 @@ type: change
 # Here’s what’s better
 
 **Suno** · 2025-09-23 · [[Themes/music-generation|Music Generation]] · [Official source](https://suno.com/release-notes/introducing-v5-the-world-s-best-music-model) · from [[Releases/Suno/suno-2025-09-23-e-introducing-v5-the-world-s-best-music-model-abb43ae4|Introducing v5 - the world's best music model]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -105,7 +107,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-12-18 · Descript · [[Changes/Descript/2019-12-18-makes-it-easier-to-work-with-music-at-the-top-of-a-composition|Drag pinned tracks into negative time -]]
+- Earliest classified record in the tracked set (unreviewed): 2022-06-02 · Descript · [[Changes/Descript/2022-06-02-replace-script-track|Replace script track]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

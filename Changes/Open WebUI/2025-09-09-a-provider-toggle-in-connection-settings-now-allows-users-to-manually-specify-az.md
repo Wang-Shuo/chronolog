@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 0ee419ad6ecdcd85365a5eedac47aacb2317b6e88994a56510e8a30e9514c770
+machine_hash: 1ce11fff086a5822923cc41d42ecde5294c0018ed51701fbe363337f62980bcd
 product: open-webui
 product_name: Open WebUI
 record:
@@ -45,7 +45,7 @@ record:
     specify…
   type: change
 related_changes:
-- '[[Changes/ElevenLabs/2025-09-08-sdk-releases|SDK Releases]]'
+- '[[Changes/ElevenLabs/2025-09-08-mcp-server|MCP Server]]'
 - '[[Changes/Granola/2025-09-08-with-new-people-and-companies-views-plus-attio-and-zapier-integrations|Three
   new features to help you build better customer relationships]]'
 - '[[Changes/Gemini CLI/2025-09-09-5-apps-and-integrations-changes-in-v0-4-0|5 Apps
@@ -61,6 +61,8 @@ type: change
 # ☁️ A provider toggle in connection settings now allows users to manually specify…
 
 **Open WebUI** · 2025-09-09 · [[Themes/apps-integrations|Apps and Integrations]] · [Official source](https://github.com/open-webui/open-webui/releases/tag/v0.6.27) · from [[Releases/Open WebUI/open-webui-2025-09-09-v0-6-27-github-245869039-35ab9819|v0.6.27]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -95,7 +97,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 46fb72ab5575121b2ebbb9cf456d9579b138d08800cb22772eb205f0c4528a35
+machine_hash: 5357e23445fc4ea3c1387bcb33d30a56854d5bb9e3d6e4a029705a79dfb5100d
 product: descript
 product_name: Descript
 record:
@@ -63,6 +63,8 @@ type: change
 # Double-click to select a range
 
 **Descript** · 2019-09-18 · [[Themes/context-window|Context Window]] · [Official source](https://feedback.descript.com/changelog/timeline-updates) · from [[Releases/Descript/descript-2019-09-18-5d81d20c4e4e43299ad67279-cdf91bcc|Timeline updates]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -90,7 +92,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry among the 45 tracked products.
+- Earliest classified record among the 45 tracked products (unreviewed; not a capability launch date).
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

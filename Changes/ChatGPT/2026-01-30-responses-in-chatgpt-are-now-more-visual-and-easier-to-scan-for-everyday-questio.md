@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 82d23ad3cb8356ac34611a7551f9b6a7da6f5682477b81beea33a9de753eb10e
+machine_hash: ce10bd2d9b81b62610a291830735ababdc11695a39a94534d0da240ead599582
 product: chatgpt
 product_name: ChatGPT
 record:
@@ -71,6 +71,8 @@ type: change
 # More visual responses
 
 **ChatGPT** · 2026-01-30 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://help.openai.com/en/articles/6825453-chatgpt-release-notes#more-visual-responses) · from [[Releases/ChatGPT/chatgpt-2026-01-30-more-visual-responses-d2d2073c|More visual responses]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -93,7 +95,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

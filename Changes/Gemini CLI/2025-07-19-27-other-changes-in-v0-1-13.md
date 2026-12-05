@@ -7,7 +7,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: e8db6ba2c24640a3f1dc46cdbcf2be04c5c1e6d15b8d5256d542f40db11ba704
+machine_hash: 917f73b319340a0eb3cf463267121798c5812ad84fcbb3dfc4f015cbd08daa7d
 product: gemini-cli
 product_name: Gemini CLI
 record:
@@ -176,10 +176,10 @@ Source: https://github.com/google-gemini/gemini-cli/releases/tag/v0.1.13
 - [[Changes/Gemini CLI/2025-07-19-12-apps-and-integrations-changes-in-v0-1-13|12 Apps and Integrations changes in v0.1.13]] · Apps and Integrations
 - [[Changes/Gemini CLI/2025-07-19-4-model-support-changes-in-v0-1-13|4 Model Support changes in v0.1.13]] · Model Support
 - [[Changes/Gemini CLI/2025-07-19-migrate-privacy-to-new-architecture-by-abhipatel12-in-https-github-com-google-ge|Migrate /privacy to new architecture]] · Safety and Privacy
-- [[Changes/Gemini CLI/2025-07-19-2-context-window-changes-in-v0-1-13|2 Context Window changes in v0.1.13]] · Context Window
 - [[Changes/Gemini CLI/2025-07-19-3-agent-mode-changes-in-v0-1-13|3 Agent Mode changes in v0.1.13]] · Agent Mode
 - [[Changes/Gemini CLI/2025-07-19-add-numbers-to-selection-list-by-miguelsolorio-in-https-github-com-google-gemini|Add numbers to selection list]] · Interface Experience
 - [[Changes/Gemini CLI/2025-07-19-3-account-and-access-changes-in-v0-1-13|3 Account and Access changes in v0.1.13]] · Account and Access
+- [[Changes/Gemini CLI/2025-07-19-2-context-window-changes-in-v0-1-13|2 other changes in v0.1.13]] · Other changes
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: f932842b5795e70777273030d70eacb6089890ed3b9bff06e9ea8c1825b08852
+machine_hash: 7c96ccbc5d18a61eae27bf7e076b5eff84f0673e813a97b86c8a2618447ef1dc
 product: chatgpt
 product_name: ChatGPT
 record:
@@ -53,7 +53,8 @@ record:
     decreases…
   type: change
 related_changes:
-- '[[Changes/ElevenLabs/2025-06-01-speech-to-text|Speech to Text]]'
+- "[[Changes/Open WebUI/2025-05-28-reliable-read-aloud-text-to-speech-read-aloud-now-works-seamlessly-across-messag|\U0001F50A
+  Reliable Read Aloud (Text-to-Speech)]]"
 - '[[Changes/Descript/2025-06-05-regenerate-video-beta|Regenerate video (beta)]]'
 - '[[Changes/ChatGPT/2025-06-07-we-re-upgrading-advanced-voice-in-chatgpt-for-paid-users-with-significant-enhanc-ad0b3e|We''re
   upgrading Advanced Voice in ChatGPT for paid users with significant…]]'
@@ -68,6 +69,8 @@ type: change
 # In testing, we've observed that this update may occasionally cause minor decreases…
 
 **ChatGPT** · 2025-06-07 · [[Themes/voice|Voice and Audio]] · [Official source](https://help.openai.com/en/articles/6825453-chatgpt-release-notes#updates-to-advanced-voice-mode-for-paid-users) · from [[Releases/ChatGPT/chatgpt-2025-06-07-updates-to-advanced-voice-mode-for-paid-users-55969446|Updates to Advanced Voice Mode for paid users]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,13 +89,13 @@ type: change
 ## Nearby in Voice and Audio
 
 - Earlier: 2025-06-05 · Descript · [[Changes/Descript/2025-06-05-regenerate-video-beta|Regenerate video (beta)]]
-- Later: 2025-06-09 · Manus · [[Changes/Manus/2025-06-09-manus-isn-t-just-where-you-generate-videos-it-s-where-you-craft-cinematic-experi|Manus isn't just where you generate videos — it's where you craft cinematic experiences]]
+- Later: 2025-06-10 · Open WebUI · [[Changes/Open WebUI/2025-06-10-2-voice-and-audio-changes-in-v0-6-14|2 Voice and Audio changes in v0.6.14]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

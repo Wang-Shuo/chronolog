@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: f0925c0fe888e74969364e6e542c146d1f3887dc8881d709e4b305a68b5c6507
+machine_hash: bb7cebd533a4f08126ddc249282c5a6050ce73c7de17fcbf2977b06f5670df00
 product: openhands
 product_name: OpenHands
 record:
@@ -59,6 +59,8 @@ type: change
 # 2 Context Window changes in 0.52.0
 
 **OpenHands** · 2025-08-13 · [[Themes/context-window|Context Window]] · Digest · [Official source](https://github.com/OpenHands/OpenHands/releases/tag/0.52.0) · from [[Releases/OpenHands/openhands-2025-08-13-0-52-0-github-239694560-820ac3ef|0.52.0 - 2025-08-13]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -84,13 +86,13 @@ Source: https://github.com/OpenHands/OpenHands/releases/tag/0.52.0
 ## Nearby in Context Window
 
 - Earlier: 2025-08-13 · Cline · [[Changes/Cline/2025-08-13-5-context-window-changes-in-v3-24-0|5 Context Window changes in v3.24.0]]
-- Later: 2025-08-14 · Gemini CLI · [[Changes/Gemini CLI/2025-08-14-6-context-window-changes-in-v0-1-21|6 Context Window changes in v0.1.21]]
+- Later: 2025-08-15 · AnythingLLM · [[Changes/AnythingLLM/2025-08-15-3-context-window-changes-in-v1-8-5|3 Context Window changes in v1.8.5]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

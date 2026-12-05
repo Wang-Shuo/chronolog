@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 3e17d0299ec153e2310934a487d8e8a5f0a1e794a35dd9e6a4c80946c0f64515
+machine_hash: 1332ed3652262936799be5b7728ee21a00c7e7f8eab1b24c791e7c2cfdbf8b58
 product: claude
 product_name: Claude
 record:
@@ -60,6 +60,8 @@ type: change
 # Ability to search past conversations
 
 **Claude** · 2025-08-11 · [[Themes/context-window|Context Window]] · Launch · [Official source](https://support.claude.com/en/articles/12138966-release-notes#h_c1c4a54f72) · from [[Releases/Claude/claude-2025-08-11-2025-08-11-96795da2|Claude updates — 2025-08-11]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -82,7 +84,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

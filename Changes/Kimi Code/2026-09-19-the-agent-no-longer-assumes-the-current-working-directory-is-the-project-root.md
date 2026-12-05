@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: change
-machine_hash: 717caeee505e70ba58ef2b640671d477e5047e1833956ed082705cc85ad5b0a6
+machine_hash: 679416cf5ac365d6b92d4c0cd5294fa27804d48152d9f870c49089eca0c646df
 product: kimi-code
 product_name: Kimi Code
 record:
@@ -45,10 +45,10 @@ record:
     root
   type: change
 related_changes:
-- '[[Changes/Qoder/2026-09-18-response-annotations-enable-this-feature-in-settings-experimental-features-to-se|Response
-  annotations: Enable this feature in Settings-Experimental Features…]]'
 - '[[Changes/Replit/2026-09-18-connect-custom-apis-to-agent|Connect custom APIs to
   Agent]]'
+- '[[Changes/Claude Code/2026-09-19-changed-auto-mode-for-claude-api-and-enterprise-users-and-on-bedrock-vertex-foun|Changed
+  auto mode for Claude API and Enterprise users, and on Bedrock, Vertex…]]'
 - '[[Changes/Claude Code/2026-09-19-added-an-auto-mode-server-row-to-status-showing-whether-this-session-s-auto-mode|Added
   an Auto mode server row to /status showing whether this session''s auto…]]'
 source_release: '[[Releases/Kimi Code/kimi-code-2026-09-19-2-0-2-eb337468|kimi-code-2026-09-19-2-0-2-eb337468]]'
@@ -62,6 +62,8 @@ type: change
 # The agent no longer assumes the current working directory is the project root
 
 **Kimi Code** · 2026-09-19 · [[Themes/agent-mode|Agent Mode]] · [Official source](https://github.com/MoonshotAI/kimi-code/blob/main/docs/en/release-notes/changelog.md) · from [[Releases/Kimi Code/kimi-code-2026-09-19-2-0-2-eb337468|Kimi Code 2.0.2 (2026-09-19)]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,7 +88,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

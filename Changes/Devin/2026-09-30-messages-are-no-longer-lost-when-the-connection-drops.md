@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 065ab0a3f8863451afa9ef845ec0d27deaef67360447db149e5e8c2e312315e6
+machine_hash: d80acb6321f4e42ae7b9c43b0c3c7a70c0029479d02e4b3309c21b6ba54a4237
 product: devin
 product_name: Devin
 record:
@@ -62,6 +62,8 @@ type: change
 # Messages Are No Longer Lost When the Connection Drops
 
 **Devin** · 2026-09-30 · [[Themes/editor-experience|Editor Experience]] · Launch · [Official source](https://docs.devin.ai/release-notes/2026) · from [[Releases/Devin/devin-2026-09-30-2026-09-30-863545c9|Devin updates — 2026-09-30]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -79,7 +81,7 @@ type: change
 - [[Changes/Devin/2026-09-30-read-only-live-shell-preview|Read-Only Live Shell Preview]] · Developer Workflow
 - [[Changes/Devin/2026-09-30-skills-only-repositories-install-as-plugins|Skills-Only Repositories Install as Plugins]] · Apps and Integrations
 - [[Changes/Devin/2026-09-30-microsoft-teams-sync-from-the-session-menu-and-clearer-setup-messaging|Microsoft Teams: Sync from the Session Menu and Clearer Setup Messaging]] · Interface Experience
-- [[Changes/Devin/2026-09-30-github-team-sync-managed-repository-access|GitHub Team Sync: Managed Repository Access]] · Collaboration
+- [[Changes/Devin/2026-09-30-github-team-sync-managed-repository-access|GitHub Team Sync: Managed Repository Access]] · Safety and Privacy
 - [[Changes/Devin/2026-09-30-preflight-checks-for-automations|Preflight Checks for Automations]] · Automation and Scheduling
 - [[Changes/Devin/2026-09-30-environments-and-analytics|Environments and Analytics]] · Enterprise and Administration
 - [[Changes/Devin/2026-09-30-context-tab|Context Tab]] · Memory and Personalization
@@ -106,7 +108,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

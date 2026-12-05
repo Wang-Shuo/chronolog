@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 68e42c26434a1c687a74a95644103ef32dcb329d1d5111bf6b254f7d19a42725
+machine_hash: 75a9bf7dce599f5b7355f7aec87f92d5ef8f99e775edad24cfa2324c21ad58f9
 product: replit
 product_name: Replit
 record:
@@ -64,6 +64,8 @@ type: change
 # Faster user deletion in CLUI
 
 **Replit** · 2025-09-19 · [[Themes/reliability-performance|Reliability and Performance]] · [Official source](https://docs.replit.com/updates/2025/09/19/changelog) · from [[Releases/Replit/replit-2025-09-19-2025-09-19-b0d6c042|Replit updates — 2025-09-19]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -95,7 +97,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: change
-machine_hash: 5f473606ebb1d384dbc0ac9f9c7920086b0da3245ddab015796b817df91ae1de
+machine_hash: 7c4f7466c646ace8e34603c14f95300540d10a2e6677dd7c01b3b03ac76bb1fc
 product: gemini-cli
 product_name: Gemini CLI
 record:
@@ -72,6 +72,8 @@ type: change
 # [SSR Agent] Issue Fix (19239): Update /clear command docs to include context reset
 
 **Gemini CLI** · 2026-08-25 · [[Themes/context-window|Context Window]] · [Official source](https://github.com/google-gemini/gemini-cli/releases/tag/v0.57.0) · from [[Releases/Gemini CLI/gemini-cli-2026-08-25-v0-57-0-github-376624905-82c95bfa|Release v0.57.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -101,7 +103,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

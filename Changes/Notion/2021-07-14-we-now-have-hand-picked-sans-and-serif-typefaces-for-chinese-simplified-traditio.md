@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: e07e071927a0b588d00397805a57c946e682b90cee7dfe2c55720b000f6012c8
+machine_hash: 35d3aec6f57cab2bc607240eccb6be074f415438f35456b51f66c4399ccf1b1f
 product: notion
 product_name: Notion
 record:
@@ -59,6 +59,8 @@ type: change
 # We now have hand-picked sans and serif typefaces for Chinese…
 
 **Notion** · 2021-07-14 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://www.notion.com/releases/2021-07-14) · from [[Releases/Notion/notion-2021-07-14-https-www-notion-com-releases-2021-07-14-f11936cb|Better mobile apps & public pages 🌐]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -71,7 +73,7 @@ type: change
 ## Also in this release
 
 - [[Changes/Notion/2021-07-14-new-api-integration-with-back|New API integration with Back]] · Apps and Integrations
-- [[Changes/Notion/2021-07-14-brand-new-formatting-toolbar-on-ios-android|Brand new formatting toolbar on iOS & Android]] · Mobile and Desktop
+- [[Changes/Notion/2021-07-14-brand-new-formatting-toolbar-on-ios-android|Brand new formatting toolbar on iOS & Android]] · Reliability and Performance
 - [[Changes/Notion/2021-07-14-better-quote-blocks|Better quote blocks]] · Interface Experience
 - [[Changes/Notion/2021-07-14-public-pages-are-now-hosted-at-yourdomain-notion-site|Public pages are now hosted at yourdomain.notion.site]] · Collaboration
 - [[Changes/Notion/2021-07-14-syntax-highlighting-for-julia-is-now-supported-in-code-blocks|Syntax highlighting for Julia is now supported in code blocks]] · Other changes
@@ -87,7 +89,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

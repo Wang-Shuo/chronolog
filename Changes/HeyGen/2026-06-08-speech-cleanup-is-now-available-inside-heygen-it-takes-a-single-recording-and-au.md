@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: b83e757fdcb0d81c909a8e39088815960226ed0bea9f95778fa99a97cf611939
+machine_hash: 113b4111c07fb0681ba7072f4424f17057e96462c7143dfefa537bb5edd7366b
 product: heygen
 product_name: HeyGen
 record:
@@ -63,6 +63,8 @@ type: change
 # Speech Cleanup is now available inside HeyGen
 
 **HeyGen** · 2026-06-08 · [[Themes/editor-experience|Editor Experience]] · Launch · [Official source](https://heygen.noticeable.news/publications/introducing-speech-cleanup) · from [[Releases/HeyGen/heygen-2026-06-08-https-heygen-noticeable-news-publications-introducing-speech-cle-f2468f36|Introducing Speech Cleanup]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -89,7 +91,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

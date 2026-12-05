@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 4aa1bced15f96d0ce63b3b48e969f6025905c3579cf8a5e005907adf33c149bc
+machine_hash: 6c06d21f60af69c4a9c1b05a1316620d8ee4656f9d6592ee5ecf1c981007af55
 product: chatgpt
 product_name: ChatGPT
 record:
@@ -55,6 +55,8 @@ type: change
 # We made more improvements to the ChatGPT model!
 
 **ChatGPT** · 2023-01-09 · [[Themes/model-support|Model Support]] · [Official source](https://help.openai.com/en/articles/6825453-chatgpt-release-notes#updates-to-chatgpt) · from [[Releases/ChatGPT/chatgpt-2023-01-09-updates-to-chatgpt-0d776ee3|Updates to ChatGPT]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -78,7 +80,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry among the 45 tracked products.
+- Earliest classified record among the 45 tracked products (unreviewed; not a capability launch date).
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

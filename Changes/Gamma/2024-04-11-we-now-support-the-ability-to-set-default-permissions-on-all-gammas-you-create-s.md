@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 3d1fc2e6850bb120abe2df0cafaa7b813dcc4a71daf559c11763e33a16ac5095
+machine_hash: 8abf84f389d646ae16f5f87a08337f0b82c2cdf1f0e67b2871c0c19a25a6cb68
 product: gamma
 product_name: Gamma
 record:
@@ -69,6 +69,8 @@ type: change
 # Workspace default permissions and default themes
 
 **Gamma** · 2024-04-11 · [[Themes/collaboration|Collaboration]] · [Official source](https://ideas.gamma.app/changelog/workspace-default-permissions-and-default-themes) · from [[Releases/Gamma/gamma-2024-04-11-65f34d6ace97a0bc19f191a2-30111ebe|Workspace default permissions and default themes]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,13 +89,13 @@ type: change
 ## Nearby in Collaboration
 
 - Earlier: 2024-04-04 · Open WebUI · [[Changes/Open WebUI/2024-04-04-local-chat-sharing-share-chat-links-seamlessly-between-users|🗨️ Local Chat Sharing: Share chat links seamlessly between users]]
-- Later: 2024-04-12 · Suno · [[Changes/Suno/2024-04-12-5-click-save-you-can-now-share-your-suno-creations-with-the-world-more-easily|5️⃣ Click Save]]
+- Later: 2024-04-21 · Open WebUI · [[Changes/Open WebUI/2024-04-21-share-link-copy-button-fixed-bug-where-the-copy-button-wasn-t-copying-links-in-s|🔗 Share Link Copy Button]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
+- Earliest classified record in the tracked set (unreviewed): 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

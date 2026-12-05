@@ -2,8 +2,8 @@
 changes_count: 4
 date: '2026-07-09'
 description: 'Suno release Lyrics improvements on Web on 2026-07-09: 4 tracked changes
-  across Music Generation, Interface Experience'
-machine_hash: 81c6180ead5f24526d5af21428b9e521481d0d2f9a5ab3c6d850cae7a8442554
+  across Music Generation, Editor Experience, Interface Experience'
+machine_hash: de0da8e3b3604e3642b6375af16bd917e75c49431dc1956b8740a288677d384d
 product: suno
 product_name: Suno
 record:
@@ -45,7 +45,7 @@ Tracked 4 cards from 6 candidate lines.
 ## Change Cards
 <!-- chronolog:begin region="cards" -->
 - [[Changes/Suno/2026-07-09-real-writing-environment|Real writing environment]] · Interface Experience · Launch
-- [[Changes/Suno/2026-07-09-nothing-gets-lost|Nothing gets lost]] · Music Generation · Launch
+- [[Changes/Suno/2026-07-09-nothing-gets-lost|Nothing gets lost]] · Editor Experience · Launch
 - [[Changes/Suno/2026-07-09-more-creative-control|More creative control]] · Music Generation · Launch
 - [[Changes/Suno/2026-07-09-we-ve-redesigned-lyrics-so-that-it-s-even-easier-to-draft-and-iterate|We've redesigned lyrics so that it's even easier to draft and iterate]] · Music Generation · Launch
 <!-- chronolog:end -->

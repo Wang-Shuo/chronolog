@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: c48ad1f7c72387284b6154da962f0a7903d9b2322530e4ae0a8113e1b0e5c9ab
+machine_hash: 8d4a764a40f404d4935df3c43a854a92191890ac92d3a4dbc225c4207971f287
 product: midjourney
 product_name: Midjourney
 record:
@@ -64,6 +64,8 @@ type: change
 # We're testing a new "Thinking Mode" for image generation on our Alpha website…
 
 **Midjourney** · 2026-10-08 · [[Themes/image-generation|Image Generation]] · [Official source](https://updates.midjourney.com/testing-thinking-mode/) · from [[Releases/Midjourney/midjourney-2026-10-08-https-updates-midjourney-com-testing-thinking-mode-b4049203|Testing Thinking Mode]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -91,7 +93,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-06-26 · Descript · [[Changes/Descript/2023-06-26-text-to-image-generation|Text-to-image generation]]
+- Earliest classified record in the tracked set (unreviewed): 2023-06-26 · Descript · [[Changes/Descript/2023-06-26-text-to-image-generation|Text-to-image generation]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

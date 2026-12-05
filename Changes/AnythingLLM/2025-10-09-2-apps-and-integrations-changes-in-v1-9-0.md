@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 1ca1d9f65dce7ac465597b3d7e948353b81a31ee51e84f242366c0a8683eab1b
+machine_hash: 997df5aa6a21bbee2df697223efa98d12a778b64e69e2ecae8b781529d26acb7
 product: anythingllm
 product_name: AnythingLLM
 record:
@@ -60,6 +60,8 @@ type: change
 # 2 Apps and Integrations changes in v1.9.0
 
 **AnythingLLM** · 2025-10-09 · [[Themes/apps-integrations|Apps and Integrations]] · Digest · [Official source](https://github.com/Mintplex-Labs/anything-llm/releases/tag/v1.9.0) · from [[Releases/AnythingLLM/anythingllm-2025-10-09-v1-9-0-github-253490461-30425365|AnythingLLM v1.9.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -76,12 +78,11 @@ Source: https://github.com/Mintplex-Labs/anything-llm/releases/tag/v1.9.0
 ## Also in this release
 
 - [[Changes/AnythingLLM/2025-10-09-2-files-and-data-changes-in-v1-9-0|2 Files and Data changes in v1.9.0]] · Files and Data
-- [[Changes/AnythingLLM/2025-10-09-video-src-https-github-com-user-attachments-assets-fbbfab37-e1b0-442b-b7d4-277aa|video…]] · Multimodal Input
 - [[Changes/AnythingLLM/2025-10-09-agent-system-prompt-passthrough-user-context-awareness|Agent system prompt passthrough + user context awareness]] · Context Window
-- [[Changes/AnythingLLM/2025-10-09-10-agent-mode-changes-in-v1-9-0|10 Agent Mode changes in v1.9.0]] · Agent Mode
 - [[Changes/AnythingLLM/2025-10-09-add-support-for-simple-sso-no-login-redirect-config-setting-by-timothycarambat-i|Add support for SIMPLE_SSO_NO_LOGIN_REDIRECT config setting]] · Account and Access
 - [[Changes/AnythingLLM/2025-10-09-7-model-support-changes-in-v1-9-0|7 Model Support changes in v1.9.0]] · Model Support
 - [[Changes/AnythingLLM/2025-10-09-28-other-changes-in-v1-9-0|28 other changes in v1.9.0]] · Other changes
+- [[Changes/AnythingLLM/2025-10-09-10-agent-mode-changes-in-v1-9-0|10 other changes in v1.9.0]] · Other changes
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
@@ -94,7 +95,7 @@ Source: https://github.com/Mintplex-Labs/anything-llm/releases/tag/v1.9.0
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

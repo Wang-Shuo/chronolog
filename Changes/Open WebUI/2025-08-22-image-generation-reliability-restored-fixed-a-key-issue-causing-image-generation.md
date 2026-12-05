@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 96db7b0e9b7dbc3cef483d4e20acaf217f67507326710b4c85d4af767abff706
+machine_hash: 2d4cc30322409b570d3334a4bbe4d73e6d13e21716b8e256a6d88b6c06fc82c7
 product: open-webui
 product_name: Open WebUI
 record:
@@ -59,6 +59,8 @@ type: change
 # 🖼️ **Image Generation Reliability Restored**
 
 **Open WebUI** · 2025-08-22 · [[Themes/image-generation|Image Generation]] · [Official source](https://github.com/open-webui/open-webui/releases/tag/v0.6.25) · from [[Releases/Open WebUI/open-webui-2025-08-22-v0-6-25-github-241837805-ec9fa1f8|v0.6.25]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -83,7 +85,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-06-26 · Descript · [[Changes/Descript/2023-06-26-text-to-image-generation|Text-to-image generation]]
+- Earliest classified record in the tracked set (unreviewed): 2023-06-26 · Descript · [[Changes/Descript/2023-06-26-text-to-image-generation|Text-to-image generation]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

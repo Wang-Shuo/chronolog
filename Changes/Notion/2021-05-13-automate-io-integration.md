@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: d53b1ba060f829cb5af860075fdb93afdf71cb1247beac9d5020625849515214
+machine_hash: e777ac7111ee5e08e1f32b5c3a09f7589d4a6bda368b1dafa612c0b37a62aba5
 product: notion
 product_name: Notion
 record:
@@ -80,6 +80,8 @@ type: change
 # Automate.io integration
 
 **Notion** · 2021-05-13 · [[Themes/automation-scheduling|Automation and Scheduling]] · Launch · [Official source](https://www.notion.com/releases/2021-05-13) · from [[Releases/Notion/notion-2021-05-13-https-www-notion-com-releases-2021-05-13-33c4406d|Start building with the API 👷🏻♀️👷🏾♂️]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -112,7 +114,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-change-gain-with-volume-automation|Change gain, with volume automation]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-change-gain-with-volume-automation|Change gain, with volume automation]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

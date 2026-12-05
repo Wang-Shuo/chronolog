@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: ca3904b4775f7df6ca7227c8d2e53567d559f865629ca42f9eedc7988701213e
+machine_hash: c01afab512bb77910a184bf148dd6af2889d4ec22bb030b50e7c6b6767b72aff
 product: cursor
 product_name: Cursor
 record:
@@ -59,6 +59,8 @@ type: change
 # 2 Agent Mode changes in 2.3
 
 **Cursor** · 2025-12-22 · [[Themes/agent-mode|Agent Mode]] · Digest · [Official source](https://cursor.com/changelog/2-3) · from [[Releases/Cursor/cursor-2025-12-22-2-3-https-cursor-com-changelog-2-3-fe418465|Layout Customization and Stability Improvements]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -88,13 +90,13 @@ Source: https://cursor.com/changelog/2-3
 ## Nearby in Agent Mode
 
 - Earlier: 2025-12-19 · Devin · [[Changes/Devin/2025-12-19-computer-use-setting-update|Computer Use Setting Update]]
-- Later: 2025-12-22 · Gemini CLI · [[Changes/Gemini CLI/2025-12-22-send-the-model-and-cli-version-with-the-user-agent-by-gundermanc-in-https-github|Send the model and CLI version with the user agent]]
+- Later: 2025-12-23 · Lovable · [[Changes/Lovable/2025-12-23-tasks|Tasks]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

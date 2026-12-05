@@ -1,0 +1,11 @@
+{
+  "requested": 3,
+  "valid_predictions": 3,
+  "complete": true,
+  "mean_inference_seconds": 3.398,
+  "shared_prefix_seconds": 52.43142829200224,
+  "max_chunk_seconds": 5.444798374999664,
+  "peak_gpu_gib": 9.202433312311769,
+  "stop": null,
+  "runtime_probe_passed": true
+}

@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: change
-machine_hash: 2676739e64895f3f6084a1175b4999866288ba5a45befe5fb3c184bfdf0e746a
+machine_hash: 99093a9d3d7675a55050af6e2a5cf96980b550ebb41d92791997684425c1735c
 product: openhands
 product_name: OpenHands
 record:
@@ -80,6 +80,8 @@ type: change
 # Users can now define a different LLM as a custom LLM config named with a predefined name
 
 **OpenHands** · 2025-01-22 · [[Themes/editor-experience|Editor Experience]] · [Official source](https://github.com/OpenHands/OpenHands/releases/tag/0.21.0) · from [[Releases/OpenHands/openhands-2025-01-22-0-21-0-github-196131705-25b6d08c|0.21.0 - 2025-01-22]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -106,7 +108,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

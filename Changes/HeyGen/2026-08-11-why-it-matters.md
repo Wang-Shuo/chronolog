@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: launch
-machine_hash: 956aaf631270e8f2883a1bb1131a2e09d97d6ec6996f33b8a476f98a01a2533b
+machine_hash: d7a8a56f1a338dd8d6dcdf365f828311f37bb580aa3e73950c9adbbcd619116d
 product: heygen
 product_name: HeyGen
 record:
@@ -69,6 +69,8 @@ type: change
 # Why it matters
 
 **HeyGen** · 2026-08-11 · [[Themes/agent-mode|Agent Mode]] · Launch · [Official source](https://heygen.noticeable.news/publications/introducing-heygen-for-real-estate) · from [[Releases/HeyGen/heygen-2026-08-11-https-heygen-noticeable-news-publications-introducing-heygen-for-becf48a9|Introducing HeyGen for Real Estate]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -97,7 +99,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

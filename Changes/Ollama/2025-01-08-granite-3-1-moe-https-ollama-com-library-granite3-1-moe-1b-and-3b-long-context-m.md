@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 2a9267092ae2544639e1179edd9822082f937b94832f66e52697e045bf76324f
+machine_hash: 589837467b531eb432d8445b48e93de9e0d280c5637901b7e7f9465e99c423f6
 product: ollama
 product_name: Ollama
 record:
@@ -75,6 +75,8 @@ type: change
 # [Granite 3.1 MoE](https://ollama.com/library/granite3.1-moe)
 
 **Ollama** · 2025-01-08 · [[Themes/context-window|Context Window]] · [Official source](https://github.com/ollama/ollama/releases/tag/v0.5.5) · from [[Releases/Ollama/ollama-2025-01-08-v0-5-5-github-193800987-48cb1ade|v0.5.5]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -102,7 +104,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

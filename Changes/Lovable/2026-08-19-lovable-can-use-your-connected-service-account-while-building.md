@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: c1c3917f6fd9a127eae056a8255b715d57f05f5e38730b47ed111a216b3aa8a0
+machine_hash: b7b9dd20abffc630cd81ef40a4b086805edd5093fa011715152e6f6011a4c55e
 product: lovable
 product_name: Lovable
 record:
@@ -68,12 +68,11 @@ record:
   title: Lovable can use your connected service account while building
   type: change
 related_changes:
+- '[[Changes/Claude Code/2026-08-19-sigterm-in-print-sdk-mode-no-longer-records-an-interrupted-turn-or-synthetic-too|SIGTERM
+  in print/SDK mode no longer records an interrupted turn or synthetic tool…]]'
+- '[[Changes/Devin/2026-08-19-new-mcp-marketplace-entry|New MCP Marketplace Entry]]'
 - '[[Changes/Devin/2026-08-19-slack-mute-moves-the-session-to-the-webapp|Slack Mute
   Moves the Session to the Webapp]]'
-- '[[Changes/Kimi Code/2026-08-19-make-several-refinements-and-internal-improvements-see-the-changelog-on-github-h|Make
-  several refinements and internal improvements]]'
-- '[[Changes/Lovable/2026-08-19-per-user-access-for-amazon-redshift|Per-user access
-  for Amazon Redshift]]'
 source_release: '[[Releases/Lovable/lovable-2026-08-19-2026-08-19-776e1b54|lovable-2026-08-19-2026-08-19-776e1b54]]'
 source_type: lovable_changelog
 theme: apps-integrations
@@ -85,6 +84,8 @@ type: change
 # Lovable can use your connected service account while building
 
 **Lovable** · 2026-08-19 · [[Themes/apps-integrations|Apps and Integrations]] · Launch · [Official source](https://docs.lovable.dev/changelog) · from [[Releases/Lovable/lovable-2026-08-19-2026-08-19-776e1b54|Lovable updates — 2026-08-19]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -96,7 +97,7 @@ type: change
 <!-- chronolog:begin region="context" -->
 ## Also in this release
 
-- [[Changes/Lovable/2026-08-19-per-user-access-for-amazon-redshift|Per-user access for Amazon Redshift]] · Apps and Integrations
+- [[Changes/Lovable/2026-08-19-per-user-access-for-amazon-redshift|Per-user access for Amazon Redshift]] · Account and Access
 - [[Changes/Lovable/2026-08-19-faster-preview-loading|Faster preview loading]] · Reliability and Performance
 - [[Changes/Lovable/2026-08-19-design-systems-on-all-paid-plans|Design systems on all paid plans]] · Context Window
 - [[Changes/Lovable/2026-08-19-a-simpler-publish-dialog|A simpler Publish dialog]] · Safety and Privacy
@@ -105,14 +106,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Apps and Integrations
 
-- Earlier: 2026-08-19 · Kimi Code · [[Changes/Kimi Code/2026-08-19-make-several-refinements-and-internal-improvements-see-the-changelog-on-github-h|Make several refinements and internal improvements]]
+- Earlier: 2026-08-19 · Devin · [[Changes/Devin/2026-08-19-slack-mute-moves-the-session-to-the-webapp|Slack Mute Moves the Session to the Webapp]]
 - Later: 2026-08-19 · Raycast · [[Changes/Raycast/2026-08-19-2-apps-and-integrations-changes-in-raycast-windows-0-71|2 Apps and Integrations changes in Raycast windows 0.71]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

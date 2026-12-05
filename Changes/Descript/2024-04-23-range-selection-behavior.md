@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 5c248206235fbb2c2f940cf56a5cd297011eda9ba95e4978569967f410d22d9b
+machine_hash: e2e6dba637025ce690ea8c408b25221415f319a385b49fb3aff63515f6c32ba5
 product: descript
 product_name: Descript
 record:
@@ -46,10 +46,10 @@ record:
   title: Range selection behavior
   type: change
 related_changes:
-- '[[Changes/Dify/2024-04-16-chore-improve-reference-variable-picker-user-experience-by-iamjoel-in-https-gith|chore:
-  improve reference variable picker user experience]]'
 - '[[Changes/Open WebUI/2024-04-16-2-interface-experience-changes-in-v0-1-119|2 Interface
   Experience changes in v0.1.119]]'
+- '[[Changes/Superwhisper/2024-04-19-rename-speakers-tab-to-segments|Rename speakers
+  tab to Segments]]'
 - "[[Changes/Open WebUI/2024-04-21-archive-chat-feature-easily-archive-chats-with-a-new-sidebar-button-and-access-a|\U0001F4E6
   Archive Chat Feature]]"
 source_release: '[[Releases/Descript/descript-2024-04-23-6627c4e6570c0cf1d595cd80-89974f83|descript-2024-04-23-6627c4e6570c0cf1d595cd80-89974f83]]'
@@ -63,6 +63,8 @@ type: change
 # Range selection behavior
 
 **Descript** · 2024-04-23 · [[Themes/interface-experience|Interface Experience]] · Launch · [Official source](https://feedback.descript.com/changelog/release-version-88) · from [[Releases/Descript/descript-2024-04-23-6627c4e6570c0cf1d595cd80-89974f83|Release Version 88]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -85,7 +87,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

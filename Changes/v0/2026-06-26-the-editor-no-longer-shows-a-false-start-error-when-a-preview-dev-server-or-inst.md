@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: c8bac877097461a204ddc28ee3a19a2fbbde922b8f332f228a9ee68ffb45a725
+machine_hash: d16dc93fb79d707d8c311ea20068a11990bfa936e5949636ef21d1b0dd8a2ef0
 product: v0
 product_name: v0
 record:
@@ -59,6 +59,8 @@ type: change
 # The editor no longer shows a false start error when a preview, dev server…
 
 **v0** · 2026-06-26 · [[Themes/editor-experience|Editor Experience]] · [Official source](https://v0.app/changelog#2026-06-26) · from [[Releases/v0/v0-2026-06-26-2026-06-26-0ee85750|Platform API v2, MCP chat tools, and Office file attachments]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -90,7 +92,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

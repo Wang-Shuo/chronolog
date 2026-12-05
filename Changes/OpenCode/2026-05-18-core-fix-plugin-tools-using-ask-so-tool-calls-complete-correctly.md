@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 8af50ae800e377d781e1f0f719ac8a1907b9bb15ffe74d1d8ff56f19fe39c8c8
+machine_hash: 9b1668bf8405b83d6e210156ffb6df9d4b312850d62c60f5e6c12ceb1de3aa35
 product: opencode
 product_name: OpenCode
 record:
@@ -38,11 +38,17 @@ record:
   source_release: opencode-2026-05-18-v1-15-5-b07958f1
   source_type: opencode_changelog
   theme: apps-integrations
+  theme_review:
+    rationale: The archived excerpt supports this product/theme scope.
+    reviewed_on: '2026-11-10'
+    reviewer: Codex · archived-evidence semantic review
+    source_sha256: 1a879bb2dd41f090fa38fb6f7d7fdb50f24175a8d5a368bbbb16fb486a98f3ea
+    theme: apps-integrations
   title: Core Fix plugin tools using ask so tool calls complete correctly
   type: change
 related_changes:
-- '[[Changes/Lovable/2026-05-18-tanstack-start-is-now-the-default-for-new-apps|TanStack
-  Start is now the default for new apps]]'
+- '[[Changes/Lovable/2026-05-18-app-connectors-airtable-attention-brevo-google-search-console-granola-mailgun-no|App
+  connectors: Airtable, Attention, Brevo, Google Search Console, Granola, Mailgun…]]'
 - '[[Changes/Lovable/2026-05-18-improved-github-integration|Improved GitHub integration]]'
 - '[[Changes/Lovable/2026-05-18-chat-with-lovable-in-telegram|Chat with Lovable in
   Telegram]]'
@@ -57,6 +63,8 @@ type: change
 # Core Fix plugin tools using ask so tool calls complete correctly
 
 **OpenCode** · 2026-05-18 · [[Themes/apps-integrations|Apps and Integrations]] · [Official source](https://opencode.ai/changelog/v1.15.5) · from [[Releases/OpenCode/opencode-2026-05-18-v1-15-5-b07958f1|v1.15.5]]
+
+Theme classification reviewed: 2026-11-10 · Codex · archived-evidence semantic review. This is not a capability launch-date review.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -85,7 +93,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

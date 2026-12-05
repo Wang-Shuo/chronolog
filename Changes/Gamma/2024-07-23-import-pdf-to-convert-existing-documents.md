@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 95ed130addb61e14d3b6cf351a5cc45ba6346cbb08041b5605cfd65dbca7cf42
+machine_hash: 6bc510f140d434ac4665cf579b807c7adfb768ac7f1e97fe0f7322b7a1db0e0d
 product: gamma
 product_name: Gamma
 record:
@@ -58,6 +58,8 @@ type: change
 # **Import PDF** to convert existing documents
 
 **Gamma** · 2024-07-23 · [[Themes/file-data|Files and Data]] · [Official source](https://ideas.gamma.app/changelog/import-pdf-webpage-and-images) · from [[Releases/Gamma/gamma-2024-07-23-669fde9a40fed206d51aba3b-350a7bff|Import PDF, webpage, and images]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -80,7 +82,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-in-document-export-there-s-a-field-where-the-user-can-add-the-number-of-seconds|Timecode offset]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-in-document-export-there-s-a-field-where-the-user-can-add-the-number-of-seconds|Timecode offset]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

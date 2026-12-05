@@ -4,10 +4,10 @@ date: '2026-10-28'
 description: 'Suno · 2026-10-28 · Music Generation: Start from your audio: Upload
   a voice memo or a loop and turn into a full song'
 diffusion:
-  first_in_tracked: '[[Changes/Descript/2019-12-18-makes-it-easier-to-work-with-music-at-the-top-of-a-composition|Drag
-    pinned tracks into negative time -]]'
+  first_in_tracked: '[[Changes/Descript/2022-06-02-replace-script-track|Replace script
+    track]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 2506
+  lag_days: 1609
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 30ce16c3e8d437b624c4b28358e6e4cfb8d42496384033814074b0e25e624bdd
+machine_hash: eef5a45470078feefcad71752f4a4250d43e04fff4d05720870c4ecc14511958
 product: suno
 product_name: Suno
 record:
@@ -72,6 +72,8 @@ type: change
 # Start from your audio: Upload a voice memo or a loop and turn into a full song
 
 **Suno** · 2026-10-28 · [[Themes/music-generation|Music Generation]] · [Official source](https://suno.com/release-notes/suno-mcp-beta) · from [[Releases/Suno/suno-2026-10-28-e-suno-mcp-beta-860ffd96|Suno MCP (beta)]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -92,13 +94,13 @@ type: change
 ## Nearby in Music Generation
 
 - Earlier: 2026-10-23 · Suno · [[Changes/Suno/2026-10-23-iphone-duo-support-new-phone-same-suno-the-app-is-now-built-to-fit-the-iphone-du|Updates for Suno on iOS]]
-- Later: 2026-10-28 · Superwhisper · [[Changes/Superwhisper/2026-10-28-muffle-now-works-alongside-finetune-and-soundsource-and-steps-aside-for-backgrou|Muffle now works alongside FineTune and SoundSource, and steps aside for Background Music]]
+- Later: 2026-11-06 · Suno · [[Changes/Suno/2026-11-06-a-new-prompt-every-day-to-inspire-your-next-song|A new prompt every day, to inspire your next song]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-12-18 · Descript · [[Changes/Descript/2019-12-18-makes-it-easier-to-work-with-music-at-the-top-of-a-composition|Drag pinned tracks into negative time -]]
+- Earliest classified record in the tracked set (unreviewed): 2022-06-02 · Descript · [[Changes/Descript/2022-06-02-replace-script-track|Replace script track]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

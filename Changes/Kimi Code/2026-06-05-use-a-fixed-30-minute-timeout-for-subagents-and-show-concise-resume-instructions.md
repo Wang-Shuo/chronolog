@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 4f99cdeb5938d74ec6424456956efdad403eaf4dc52f9cb7970a58926f39cf38
+machine_hash: c9cb63fa0e459fca40c1cf94560695a65e52db049437e8f8f8890fa77eb1e442
 product: kimi-code
 product_name: Kimi Code
 record:
@@ -59,6 +59,8 @@ type: change
 # Use a fixed 30-minute timeout for subagents and show concise resume instructions…
 
 **Kimi Code** · 2026-06-05 · [[Themes/agent-mode|Agent Mode]] · [Official source](https://github.com/MoonshotAI/kimi-code/blob/main/docs/en/release-notes/changelog.md) · from [[Releases/Kimi Code/kimi-code-2026-06-05-0-11-0-96565a16|Kimi Code 0.11.0 (2026-06-05)]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -71,7 +73,7 @@ type: change
 ## Also in this release
 
 - [[Changes/Kimi Code/2026-06-05-4-model-support-changes-in-kimi-code-0-11-0|4 Model Support changes in Kimi Code 0.11.0]] · Model Support
-- [[Changes/Kimi Code/2026-06-05-support-multiline-edits-when-managing-upcoming-goals|Support multiline edits when managing upcoming goals]] · Editor Experience
+- [[Changes/Kimi Code/2026-06-05-support-multiline-edits-when-managing-upcoming-goals|Support multiline edits when managing upcoming goals]] · Interface Experience
 - [[Changes/Kimi Code/2026-06-05-show-unknown-command-instead-of-too-many-arguments-when-an-invalid-subcommand-is|Show "unknown command" instead of "too many arguments" when an invalid subcommand…]] · Developer Workflow
 - [[Changes/Kimi Code/2026-06-05-10-other-changes-in-kimi-code-0-11-0|10 other changes in Kimi Code 0.11.0]] · Other changes
 <!-- chronolog:end -->
@@ -86,7 +88,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

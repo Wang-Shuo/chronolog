@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 19ab87c659e56e5db2b613c761bc608d6c738262c8b2316858027ee402998e91
+machine_hash: e88f62ef5b11ef638d0c731401e83f69b3662528b3e1e819a839ae00879795a1
 product: ollama
 product_name: Ollama
 record:
@@ -69,6 +69,8 @@ type: change
 # Models using web search can now perform up to ten searches per response, up from three
 
 **Ollama** · 2026-09-29 · [[Themes/search-browsing|Search and Browsing]] · [Official source](https://github.com/ollama/ollama/releases/tag/v0.35.1) · from [[Releases/Ollama/ollama-2026-09-29-v0-35-1-github-399431834-a0bca098|v0.35.1]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -95,7 +97,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-05-28 · Descript · [[Changes/Descript/2020-05-28-added-ability-to-batch-delete-ignore-search-results|Added ability to batch delete/ignore search results]]
+- Earliest classified record in the tracked set (unreviewed): 2020-05-28 · Descript · [[Changes/Descript/2020-05-28-added-ability-to-batch-delete-ignore-search-results|Added ability to batch delete/ignore search results]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

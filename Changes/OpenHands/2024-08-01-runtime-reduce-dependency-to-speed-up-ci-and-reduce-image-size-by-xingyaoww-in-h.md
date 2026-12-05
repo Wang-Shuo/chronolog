@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 55e8ed7ed9bdf7bf8593c0e4e85dd73b43cc277ed65734db9fd7f2cbeb78b438
+machine_hash: c97ae7336e078ed185f86ae72a31f9f3f25b3b8fee9fd80734f1d970520d1d4d
 product: openhands
 product_name: OpenHands
 record:
@@ -59,6 +59,8 @@ type: change
 # [Runtime] Reduce dependency to speed up CI and reduce image size
 
 **OpenHands** · 2024-08-01 · [[Themes/reliability-performance|Reliability and Performance]] · [Official source](https://github.com/OpenHands/OpenHands/releases/tag/0.8.3) · from [[Releases/OpenHands/openhands-2024-08-01-0-8-3-github-168304067-dfbe22ff|0.8.3]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,7 +89,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

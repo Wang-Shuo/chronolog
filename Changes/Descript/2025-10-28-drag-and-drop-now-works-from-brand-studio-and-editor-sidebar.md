@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: ae47c91c50d7b7e035403866e1fa6b25fa4b8cdd823c2100b5045da36d3680c3
+machine_hash: a74e5b41aede9f6920e12223729a5b8ad79dc1e850f229b5d9eba6b55c7bbaa9
 product: descript
 product_name: Descript
 record:
@@ -67,6 +67,8 @@ type: change
 # Drag and drop now works from Brand Studio and Editor sidebar
 
 **Descript** · 2025-10-28 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://feedback.descript.com/changelog/newbrand-studio-updates-and-sora-2) · from [[Releases/Descript/descript-2025-10-28-69011cafb870a7b6c53a3ff5-5b47667d|New—Brand studio updates and Sora 2]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -95,7 +97,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

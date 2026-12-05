@@ -1,23 +1,13 @@
 ---
 card_id: elevenlabs-2026-10-19-522f48
 date: '2026-10-19'
-description: 'ElevenLabs · 2026-10-19 · Voice and Audio: [Create transcript](https://elevenlabs.io/docs/api-reference/speech-to-text/convert)
+description: 'ElevenLabs · 2026-10-19 · Other changes: [Create transcript](https://elevenlabs.io/docs/api-reference/speech-to-text/convert)
   and [Get…'
-diffusion:
-  first_in_tracked: '[[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support
-    for Inline Notes]]'
-  inference: No adoption, equivalence, or causation claim.
-  lag_days: 3024
-  relation: same-theme-chronology
-  role: later-observed
-  scope: tracked-products-only
-  theme: voice
-  tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: d6266efe095514080a5dec602d5d4cb7877b6051e85b17a9d72f1191ee4585b7
+machine_hash: 362c2a0d9d7f40e9b724d48ead9d7026365fdb4d6e3e088e769e63876919e0c8
 product: elevenlabs
 product_name: ElevenLabs
 record:
@@ -42,19 +32,14 @@ record:
   slug: speech-to-text
   source_release: elevenlabs-2026-10-19-2026-10-19-dd219c14
   source_type: elevenlabs_changelog
-  theme: voice
+  theme: uncategorized
+  theme_resolution: semantic-boundary-review-v1
+  theme_review_reason: semantic boundary requires source-context review
   title: Speech to Text
   type: change
-related_changes:
-- '[[Changes/OpenClaw/2026-10-16-discord-voice-changes-you-can-change-voices-and-continue-asking-for-agent-checks|Discord
-  voice changes]]'
-- '[[Changes/Raycast/2026-10-16-2-voice-and-audio-changes-in-raycast-macos-2-8|2 Voice
-  and Audio changes in Raycast macos 2.8]]'
-- '[[Changes/Raycast/2026-10-16-dictation-settings-are-now-organised-better-making-it-easier-to-find-exactly-wha|Dictation:
-  Settings are now organised better, making it easier to find exactly what…]]'
 source_release: '[[Releases/ElevenLabs/elevenlabs-2026-10-19-2026-10-19-dd219c14|elevenlabs-2026-10-19-2026-10-19-dd219c14]]'
 source_type: elevenlabs_changelog
-theme: voice
+theme: uncategorized
 title: Speech to Text
 type: change
 ---
@@ -62,7 +47,7 @@ type: change
 <!-- chronolog:begin region="header" -->
 # Speech to Text
 
-**ElevenLabs** · 2026-10-19 · [[Themes/voice|Voice and Audio]] · Launch · [Official source](https://elevenlabs.io/docs/changelog/2026/10/19) · from [[Releases/ElevenLabs/elevenlabs-2026-10-19-2026-10-19-dd219c14|ElevenLabs updates — 2026-10-19]]
+**ElevenLabs** · 2026-10-19 · Other changes · Launch · [Official source](https://elevenlabs.io/docs/changelog/2026/10/19) · from [[Releases/ElevenLabs/elevenlabs-2026-10-19-2026-10-19-dd219c14|ElevenLabs updates — 2026-10-19]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -74,7 +59,6 @@ type: change
 <!-- chronolog:begin region="context" -->
 ## Also in this release
 
-- [[Changes/ElevenLabs/2026-10-19-sdk-releases|SDK releases]] · Apps and Integrations
 - [[Changes/ElevenLabs/2026-10-19-music-and-sound-effects|Music and Sound Effects]] · Enterprise and Administration
 - [[Changes/ElevenLabs/2026-10-19-eleven-realtime|Eleven Realtime]] · Voice and Audio
 - [[Changes/ElevenLabs/2026-10-19-elevenagents|ElevenAgents]] · Voice and Audio
@@ -90,16 +74,11 @@ type: change
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Voice and Audio
 
-- Earlier: 2026-10-16 · Raycast · [[Changes/Raycast/2026-10-16-dictation-settings-are-now-organised-better-making-it-easier-to-find-exactly-wha|Dictation: Settings are now organised better, making it easier to find exactly what…]]
-- Later: 2026-10-19 · GitHub Copilot CLI · [[Changes/GitHub Copilot CLI/2026-10-19-voice-dictation-no-longer-inserts-language-markers-like-en-us-into-transcript-te|Voice dictation no longer inserts language markers like en-US into transcript text]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
-## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

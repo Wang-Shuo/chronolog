@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: dbc4b41575718a5b07fa5a0cc92ef0a0ab805059bea0a9a9c3677526daf8fb75
+machine_hash: e6b8e3e41ae35db64057b73468e68958d8c1acf56014fa97790a94393428f6b3
 product: notion
 product_name: Notion
 record:
@@ -89,6 +89,8 @@ type: change
 # Sync any data source (Beta)
 
 **Notion** · 2026-05-13 · [[Themes/context-window|Context Window]] · Launch · [Official source](https://www.notion.com/releases/2026-05-13) · from [[Releases/Notion/notion-2026-05-13-https-www-notion-com-releases-2026-05-13-4c4a40f5|3.5: Notion Developer Platform]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -126,7 +128,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

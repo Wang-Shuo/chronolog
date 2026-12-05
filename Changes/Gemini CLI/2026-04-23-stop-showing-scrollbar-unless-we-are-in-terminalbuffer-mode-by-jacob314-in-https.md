@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 36accd3596eced3cee087dfe5ccc2a85067cf583d40b7e9eef2f9dd1db789b89
+machine_hash: 87e85c5c61b75fdc1dd4b95c08833a70f2c19e7e21d0893a9b9340ed120aaf6b
 product: gemini-cli
 product_name: Gemini CLI
 record:
@@ -61,6 +61,8 @@ type: change
 # Stop showing scrollbar unless we are in terminalBuffer mode
 
 **Gemini CLI** · 2026-04-23 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://github.com/google-gemini/gemini-cli/releases/tag/v0.39.0) · from [[Releases/Gemini CLI/gemini-cli-2026-04-23-v0-39-0-github-312542426-bb57739c|Release v0.39.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -79,7 +81,7 @@ type: change
 - [[Changes/Gemini CLI/2026-04-23-2-model-support-changes-in-v0-39-0|2 Model Support changes in v0.39.0]] · Model Support
 - [[Changes/Gemini CLI/2026-04-23-2-reliability-and-performance-changes-in-v0-39-0|2 Reliability and Performance changes in v0.39.0]] · Reliability and Performance
 - [[Changes/Gemini CLI/2026-04-23-4-apps-and-integrations-changes-in-v0-39-0|4 Apps and Integrations changes in v0.39.0]] · Apps and Integrations
-- [[Changes/Gemini CLI/2026-04-23-use-macos-latest-large-runner-where-applicable-by-scidomino-in-https-github-com|use macos-latest-large runner where applicable]] · Mobile and Desktop
+- [[Changes/Gemini CLI/2026-04-23-use-macos-latest-large-runner-where-applicable-by-scidomino-in-https-github-com|use macos-latest-large runner where applicable]] · Developer Workflow
 - [[Changes/Gemini CLI/2026-04-23-docs-correct-documentation-for-enforced-authentication-type-by-cocosheng-g-in-ht|docs: correct documentation for enforced authentication type]] · Account and Access
 - [[Changes/Gemini CLI/2026-04-23-4-memory-and-personalization-changes-in-v0-39-0|4 Memory and Personalization changes in v0.39.0]] · Memory and Personalization
 - [[Changes/Gemini CLI/2026-04-23-chore-core-increase-codebase-investigator-turn-limits-to-50-by-abhipatel12-in-ht|chore(core): increase codebase investigator turn limits to 50]] · Editor Experience
@@ -96,7 +98,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

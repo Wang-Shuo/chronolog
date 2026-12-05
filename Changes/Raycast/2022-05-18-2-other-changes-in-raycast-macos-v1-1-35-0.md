@@ -8,7 +8,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 5c7b58897d51ab52e58b2290ff6c4f9e0c6bc3512bbc3e9a166306f85d308fe1
+machine_hash: 988ad9c5ec1ba5cec5d420e6c62d72b802a275b410a65ff0593bf223911353f1
 product: raycast
 product_name: Raycast
 record:
@@ -60,7 +60,7 @@ Source: https://www.raycast.com/changelog/macos-v1/1-35-0
 <!-- chronolog:begin region="context" -->
 ## Also in this release
 
-- [[Changes/Raycast/2022-05-18-various-optimizations-that-should-improve-the-app-s-cold-start-time-reduce-the-a|Various optimizations that should improve the app’s cold start time, reduce…]] · Reliability and Performance
+- [[Changes/Raycast/2022-05-18-various-optimizations-that-should-improve-the-app-s-cold-start-time-reduce-the-a|Various optimizations that should improve the app’s cold start time, reduce…]] · Interface Experience
 - [[Changes/Raycast/2022-05-18-declined-events-aren-t-displayed-in-the-menu-bar-anymore|Declined events aren’t displayed in the menu bar anymore]] · Interface Experience
 - [[Changes/Raycast/2022-05-18-team-store-added-remove-from-store-action-for-deleting-published-extensions-from|Team Store: Added “Remove from Store” action for deleting published extensions…]] · Collaboration
 - [[Changes/Raycast/2022-05-18-find-screenshots-by-text-in-images|Find screenshots by text in images]] · Developer Workflow

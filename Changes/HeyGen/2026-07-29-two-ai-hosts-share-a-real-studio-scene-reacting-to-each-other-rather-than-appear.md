@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: b995422c549299934f5c9a7435df032231320be9638580842ecbaeeb2a1d3cda
+machine_hash: 166bca720d315e59a24aef34d03b648cab2368244f9a9b2e69da117e36feed9b
 product: heygen
 product_name: HeyGen
 record:
@@ -63,6 +63,8 @@ type: change
 # Two AI hosts share a real studio scene, reacting to each other rather than appearing…
 
 **HeyGen** · 2026-07-29 · [[Themes/collaboration|Collaboration]] · [Official source](https://heygen.noticeable.news/publications/introducing-video-podcast-in-heygen-apps) · from [[Releases/HeyGen/heygen-2026-07-29-https-heygen-noticeable-news-publications-introducing-video-podc-65edd984|Introducing Video Podcast in HeyGen Apps]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -91,7 +93,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
+- Earliest classified record in the tracked set (unreviewed): 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

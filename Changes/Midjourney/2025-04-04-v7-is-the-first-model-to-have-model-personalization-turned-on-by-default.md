@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 727d9cfc7af55a9aa64b485c435c5205c72b523be24c45c7de1c58263b8482cc
+machine_hash: ba547cd152c9378a447105716aa68b7f329d8a6127c569d47388302d264cd229
 product: midjourney
 product_name: Midjourney
 record:
@@ -74,8 +74,8 @@ record:
   title: V7 is the first model to have model personalization turned on by default
   type: change
 related_changes:
-- '[[Changes/LM Studio/2025-03-27-2-memory-and-personalization-changes-in-lm-studio-0-3-14|2
-  Memory and Personalization changes in LM Studio 0.3.14]]'
+- '[[Changes/OpenHands/2025-02-24-enable-memory-condensation-from-settings-page-by-csmith49-in-https-github-com-al|Enable
+  memory condensation from settings page]]'
 - '[[Changes/Midjourney/2025-03-31-we-re-now-in-round-3-of-the-v7-image-rating-party|We''re
   now in ROUND 3 of the V7 image rating party]]'
 - '[[Changes/Windsurf/2025-04-02-improvements-to-memories|Improvements to Memories]]'
@@ -90,6 +90,8 @@ type: change
 # V7 is the first model to have model personalization turned on by default
 
 **Midjourney** · 2025-04-04 · [[Themes/memory|Memory and Personalization]] · Launch · [Official source](https://updates.midjourney.com/v7-alpha/) · from [[Releases/Midjourney/midjourney-2025-04-04-https-updates-midjourney-com-v7-alpha-46eca73c|V7 Alpha]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -123,7 +125,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-20 · ChatGPT · [[Changes/ChatGPT/2023-07-20-we-re-starting-to-roll-out-custom-instructions-giving-you-more-control-over-chat-37833c|Custom instructions are rolling out in beta]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-20 · ChatGPT · [[Changes/ChatGPT/2023-07-20-we-re-starting-to-roll-out-custom-instructions-giving-you-more-control-over-chat-37833c|Custom instructions are rolling out in beta]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

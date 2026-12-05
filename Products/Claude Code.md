@@ -14,7 +14,7 @@ created: '2025-12-19'
 date: '2026-10-31'
 description: Anthropic's coding agent for the terminal and IDEs, tracked through its
   official GitHub releases from v2.0.73 (2025-12-19).
-machine_hash: 2ecbb8d498b05e56ed3775776e4cfeb8fc8bbaf00abb00789df0fea305b71302
+machine_hash: f0c5efa16b6f192275c983324dbb557162d2189919d15e13059b6b3f328d4e3b
 modified: '2026-10-31'
 product: claude-code
 product_name: Claude Code
@@ -116,15 +116,15 @@ Representative releases:
 
 ## Themes
 <!-- chronolog:begin region="themes" -->
-- [[Themes/apps-integrations|Apps and Integrations]] · 158 cards · ████████████
-- [[Themes/safety-privacy|Safety and Privacy]] · 149 cards · ███████████
-- [[Themes/developer-workflow|Developer Workflow]] · 138 cards · ██████████
-- [[Themes/interface-experience|Interface Experience]] · 128 cards · ██████████
+- [[Themes/apps-integrations|Apps and Integrations]] · 157 cards · ████████████
+- [[Themes/safety-privacy|Safety and Privacy]] · 150 cards · ███████████
+- [[Themes/developer-workflow|Developer Workflow]] · 140 cards · ███████████
+- [[Themes/interface-experience|Interface Experience]] · 129 cards · ██████████
 - [[Themes/agent-mode|Agent Mode]] · 126 cards · ██████████
-- [[Themes/model-support|Model Support]] · 96 cards · ███████
-- [[Themes/reliability-performance|Reliability and Performance]] · 82 cards · ██████
-- [[Themes/context-window|Context Window]] · 74 cards · ██████
-- Other changes · 132 cards
+- [[Themes/model-support|Model Support]] · 92 cards · ███████
+- [[Themes/reliability-performance|Reliability and Performance]] · 85 cards · ██████
+- [[Themes/context-window|Context Window]] · 72 cards · ██████
+- Other changes · 134 cards
 <!-- chronolog:end -->
 
 ## Recent releases
@@ -643,7 +643,7 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2026-09-29 · Memory and Personalization: [[Changes/Claude Code/2026-09-29-changed-memory-so-that-auto-memory-can-no-longer-be-turned-on-from-a-background|Changed /memory so that Auto-memory can no longer be turned on from a background…]]
 - 2026-09-29 · Other changes: [[Changes/Claude Code/2026-09-29-10-other-changes-in-v2-1-285|10 other changes in v2.1.285]]
 - 2026-09-29 · Safety and Privacy: [[Changes/Claude Code/2026-09-29-9-safety-and-privacy-changes-in-v2-1-285|9 Safety and Privacy changes in v2.1.285]]
-- 2026-09-29 · Agent Mode: [[Changes/Claude Code/2026-09-29-2-agent-mode-changes-in-v2-1-285|2 Agent Mode changes in v2.1.285]]
+- 2026-09-29 · Other changes: [[Changes/Claude Code/2026-09-29-2-agent-mode-changes-in-v2-1-285|2 other changes in v2.1.285]]
 - 2026-09-29 · Editor Experience: [[Changes/Claude Code/2026-09-29-2-editor-experience-changes-in-v2-1-285|2 Editor Experience changes in v2.1.285]]
 - 2026-09-29 · Account and Access: [[Changes/Claude Code/2026-09-29-changed-team-and-enterprise-sessions-and-sessions-whose-sign-in-plan-claude-code|Changed Team and Enterprise sessions, and sessions whose sign-in plan Claude Code…]]
 - 2026-09-29 · Reliability and Performance: [[Changes/Claude Code/2026-09-29-fixed-the-powershell-tool-s-permission-check-skipping-deny-and-ask-rules-and-cac|Fixed the PowerShell tool's permission check skipping deny and ask rules…]]
@@ -693,7 +693,7 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2026-09-23 · Accessibility and Localization: [[Changes/Claude Code/2026-09-23-improved-screen-reader-output-in-mcp-a-disabled-server-is-read-as-off-instead-of|Improved screen-reader output in /mcp]]
 - 2026-09-23 · Safety and Privacy: [[Changes/Claude Code/2026-09-23-12-safety-and-privacy-changes-in-v2-1-281|12 Safety and Privacy changes in v2.1.281]]
 - 2026-09-23 · Other changes: [[Changes/Claude Code/2026-09-23-13-other-changes-in-v2-1-281|13 other changes in v2.1.281]]
-- 2026-09-23 · Search and Browsing: [[Changes/Claude Code/2026-09-23-improved-deep-research-reliability-on-long-research-briefs-by-removing-unused-re|Improved /deep-research reliability on long research briefs by removing unused…]]
+- 2026-09-23 · Reliability and Performance: [[Changes/Claude Code/2026-09-23-improved-deep-research-reliability-on-long-research-briefs-by-removing-unused-re|Improved /deep-research reliability on long research briefs by removing unused…]]
 - 2026-09-23 · Apps and Integrations: [[Changes/Claude Code/2026-09-23-17-apps-and-integrations-changes-in-v2-1-281|17 Apps and Integrations changes in v2.1.281]]
 - 2026-09-23 · Interface Experience: [[Changes/Claude Code/2026-09-23-4-interface-experience-changes-in-v2-1-281|4 Interface Experience changes in v2.1.281]]
 - 2026-09-23 · Mobile and Desktop: [[Changes/Claude Code/2026-09-23-2-mobile-and-desktop-changes-in-v2-1-281|2 Mobile and Desktop changes in v2.1.281]]
@@ -713,7 +713,7 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2026-09-22 · Pricing Model: [[Changes/Claude Code/2026-09-22-improved-cost-cache-miss-causes-to-name-thinking-mode-and-thinking-display-chang|Improved /cost cache-miss causes to name thinking mode and thinking display changes]]
 - 2026-09-22 · Apps and Integrations: [[Changes/Claude Code/2026-09-22-8-apps-and-integrations-changes-in-v2-1-280|8 Apps and Integrations changes in v2.1.280]]
 - 2026-09-19 · Agent Mode: [[Changes/Claude Code/2026-09-19-added-an-auto-mode-server-row-to-status-showing-whether-this-session-s-auto-mode|Added an Auto mode server row to /status showing whether this session's auto…]]
-- 2026-09-19 · Pricing Model: [[Changes/Claude Code/2026-09-19-changed-auto-mode-for-claude-api-and-enterprise-users-and-on-bedrock-vertex-foun|Changed auto mode for Claude API and Enterprise users, and on Bedrock, Vertex…]]
+- 2026-09-19 · Agent Mode: [[Changes/Claude Code/2026-09-19-changed-auto-mode-for-claude-api-and-enterprise-users-and-on-bedrock-vertex-foun|Changed auto mode for Claude API and Enterprise users, and on Bedrock, Vertex…]]
 - 2026-09-18 · Model Support: [[Changes/Claude Code/2026-09-18-changed-fable-to-always-appear-in-model-on-the-anthropic-api-it-is-greyed-out-on|Changed Fable to always appear in /model on the Anthropic API]]
 - 2026-09-18 · Agent Mode: [[Changes/Claude Code/2026-09-18-4-agent-mode-changes-in-v2-1-277|4 Agent Mode changes in v2.1.277]]
 - 2026-09-18 · Mobile and Desktop: [[Changes/Claude Code/2026-09-18-claude-code-on-the-web-changed-the-admin-claude-code-setting-labeled-web-to-clou|Claude Code on the web Changed the admin Claude Code setting labeled…]]
@@ -723,7 +723,7 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2026-09-18 · Pricing Model: [[Changes/Claude Code/2026-09-18-vscode-added-the-session-s-cost-and-token-usage-to-the-account-usage-dialog-and|VSCode Added the session's cost and token usage to the Account & usage dialog…]]
 - 2026-09-18 · Editor Experience: [[Changes/Claude Code/2026-09-18-2-editor-experience-changes-in-v2-1-277|2 Editor Experience changes in v2.1.277]]
 - 2026-09-18 · Safety and Privacy: [[Changes/Claude Code/2026-09-18-4-safety-and-privacy-changes-in-v2-1-277|4 Safety and Privacy changes in v2.1.277]]
-- 2026-09-18 · Collaboration: [[Changes/Claude Code/2026-09-18-changed-ultrareview-in-non-interactive-sessions-to-refuse-when-the-repository-ha|Changed /ultrareview in non-interactive sessions to refuse when the repository has…]]
+- 2026-09-18 · Developer Workflow: [[Changes/Claude Code/2026-09-18-changed-ultrareview-in-non-interactive-sessions-to-refuse-when-the-repository-ha|Changed /ultrareview in non-interactive sessions to refuse when the repository has…]]
 - 2026-09-18 · Enterprise and Administration: [[Changes/Claude Code/2026-09-18-2-enterprise-and-administration-changes-in-v2-1-277|2 Enterprise and Administration changes in v2.1.277]]
 - 2026-09-18 · Other changes: [[Changes/Claude Code/2026-09-18-7-other-changes-in-v2-1-277|7 other changes in v2.1.277]]
 - 2026-09-17 · Reliability and Performance: [[Changes/Claude Code/2026-09-17-added-a-visible-warning-when-memory-usage-is-critical-with-steps-to-free-memory|Added a visible warning when memory usage is critical, with steps to free memory…]]
@@ -736,7 +736,7 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2026-09-17 · Mobile and Desktop: [[Changes/Claude Code/2026-09-17-improved-the-desktop-error-when-claude-desktop-does-not-open-it-now-says-why-and|Improved the /desktop error when Claude Desktop does not open]]
 - 2026-09-17 · Account and Access: [[Changes/Claude Code/2026-09-17-added-the-signed-in-account-to-claude-apps-gateway-sign-in-when-the-gateway-name|Added the signed-in account to Claude apps gateway sign-in]]
 - 2026-09-17 · Developer Workflow: [[Changes/Claude Code/2026-09-17-2-developer-workflow-changes-in-v2-1-275|2 Developer Workflow changes in v2.1.275]]
-- 2026-09-17 · Model Support: [[Changes/Claude Code/2026-09-17-added-a-send-now-key-ctrl-enter-or-ctrl-x-ctrl-s-that-interrupts-the-current-tur|Added a send-now key (ctrl+enter, or ctrl+x ctrl+s) that interrupts the current turn…]]
+- 2026-09-17 · Interface Experience: [[Changes/Claude Code/2026-09-17-added-a-send-now-key-ctrl-enter-or-ctrl-x-ctrl-s-that-interrupts-the-current-tur|Added a send-now key (ctrl+enter, or ctrl+x ctrl+s) that interrupts the current turn…]]
 - 2026-09-17 · Enterprise and Administration: [[Changes/Claude Code/2026-09-17-claude-tag-improved-claude-s-notices-in-enterprise-grid-channels-shared-across-w|Claude Tag Improved Claude's notices in Enterprise Grid channels shared across…]]
 - 2026-09-17 · Memory and Personalization: [[Changes/Claude Code/2026-09-17-vscode-added-memory-and-instructions-entries-to-the-customize-menu-memory-shows|VSCode Added Memory and Instructions entries to the Customize menu]]
 - 2026-09-17 · Safety and Privacy: [[Changes/Claude Code/2026-09-17-7-safety-and-privacy-changes-in-v2-1-275|7 Safety and Privacy changes in v2.1.275]]
@@ -821,7 +821,7 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2026-09-08 · Safety and Privacy: [[Changes/Claude Code/2026-09-08-3-safety-and-privacy-changes-in-v2-1-265|3 Safety and Privacy changes in v2.1.265]]
 - 2026-09-04 · Model Support: [[Changes/Claude Code/2026-09-04-improved-the-model-picker-and-the-vs-code-model-pill-to-show-a-model-s-name-inst|Improved the /model picker and the VS Code model pill to show a model's name…]]
 - 2026-09-04 · Safety and Privacy: [[Changes/Claude Code/2026-09-04-4-safety-and-privacy-changes-in-v2-1-261|4 Safety and Privacy changes in v2.1.261]]
-- 2026-09-04 · Context Window: [[Changes/Claude Code/2026-09-04-added-skill-doctor-to-show-which-loaded-skills-go-unused-and-what-they-cost-in-c|Added /skill-doctor to show which loaded skills go unused and what they cost…]]
+- 2026-09-04 · Pricing Model: [[Changes/Claude Code/2026-09-04-added-skill-doctor-to-show-which-loaded-skills-go-unused-and-what-they-cost-in-c|Added /skill-doctor to show which loaded skills go unused and what they cost…]]
 - 2026-09-04 · Context Window: [[Changes/Claude Code/2026-09-04-changed-context-token-counting-to-use-a-local-estimate-when-the-token-counting-a|Changed /context token counting to use a local estimate when the token-counting…]]
 - 2026-09-04 · Account and Access: [[Changes/Claude Code/2026-09-04-2-account-and-access-changes-in-v2-1-261|2 Account and Access changes in v2.1.261]]
 - 2026-09-04 · Apps and Integrations: [[Changes/Claude Code/2026-09-04-vscode-added-an-add-server-form-and-a-remove-action-to-the-mcp-servers-dialog-so|VSCode Added an Add server form and a Remove action to the MCP servers dialog…]]
@@ -988,7 +988,7 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2026-08-08 · Other changes: [[Changes/Claude Code/2026-08-08-added-gateway-spend-limit-support-to-claude-code-s-usage-warning-the-limit-reach|Added gateway spend-limit support to Claude Code's usage warning]]
 - 2026-08-08 · Apps and Integrations: [[Changes/Claude Code/2026-08-08-3-apps-and-integrations-changes-in-v2-1-225|3 Apps and Integrations changes in v2.1.225]]
 - 2026-08-08 · Safety and Privacy: [[Changes/Claude Code/2026-08-08-2-safety-and-privacy-changes-in-v2-1-225|2 Safety and Privacy changes in v2.1.225]]
-- 2026-08-07 · Model Support: [[Changes/Claude Code/2026-08-07-changed-the-bash-tool-description-to-always-note-that-command-output-is-displaye|Changed the Bash tool description to always note that command output is displayed…]]
+- 2026-08-07 · Developer Workflow: [[Changes/Claude Code/2026-08-07-changed-the-bash-tool-description-to-always-note-that-command-output-is-displaye|Changed the Bash tool description to always note that command output is displayed…]]
 - 2026-08-07 · Safety and Privacy: [[Changes/Claude Code/2026-08-07-2-safety-and-privacy-changes-in-v2-1-224|2 Safety and Privacy changes in v2.1.224]]
 - 2026-08-07 · Agent Mode: [[Changes/Claude Code/2026-08-07-removed-the-200-subagent-per-session-spawn-cap-long-running-sessions-no-longer-r|Removed the 200-subagent-per-session spawn cap]]
 - 2026-08-07 · Other changes: [[Changes/Claude Code/2026-08-07-3-other-changes-in-v2-1-224|3 other changes in v2.1.224]]
@@ -1003,7 +1003,7 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2026-08-06 · Context Window: [[Changes/Claude Code/2026-08-06-2-context-window-changes-in-v2-1-223|2 Context Window changes in v2.1.223]]
 - 2026-08-06 · Developer Workflow: [[Changes/Claude Code/2026-08-06-2-developer-workflow-changes-in-v2-1-223|2 Developer Workflow changes in v2.1.223]]
 - 2026-08-04 · Safety and Privacy: [[Changes/Claude Code/2026-08-04-7-safety-and-privacy-changes-in-v2-1-221|7 Safety and Privacy changes in v2.1.221]]
-- 2026-08-04 · Model Support: [[Changes/Claude Code/2026-08-04-improved-the-refusal-when-claude-tries-to-invoke-a-skill-with-disable-model-invo|Improved the refusal when Claude tries to invoke a skill with disable-model-invocation]]
+- 2026-08-04 · Safety and Privacy: [[Changes/Claude Code/2026-08-04-improved-the-refusal-when-claude-tries-to-invoke-a-skill-with-disable-model-invo|Improved the refusal when Claude tries to invoke a skill with disable-model-invocation]]
 - 2026-08-04 · Pricing Model: [[Changes/Claude Code/2026-08-04-changed-fast-mode-to-report-on-the-stream-when-usage-credits-run-out-mid-session|Changed fast mode to report on the stream when usage credits run out mid-session…]]
 - 2026-08-04 · Developer Workflow: [[Changes/Claude Code/2026-08-04-3-developer-workflow-changes-in-v2-1-221|3 Developer Workflow changes in v2.1.221]]
 - 2026-08-04 · Interface Experience: [[Changes/Claude Code/2026-08-04-vscode-added-focus-view-a-chat-menu-toggle-that-hides-tool-activity-behind-an-ex|VSCode Added Focus view]]
@@ -1544,7 +1544,7 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2026-04-01 · Model Support: [[Changes/Claude Code/2026-04-01-usage-now-hides-redundant-current-week-sonnet-only-bar-for-pro-and-enterprise-pl|/usage now hides redundant "Current week (Sonnet only)" bar for Pro and Enterprise plans]]
 - 2026-04-01 · Apps and Integrations: [[Changes/Claude Code/2026-04-01-3-apps-and-integrations-changes-in-v2-1-89|3 Apps and Integrations changes in v2.1.89]]
 - 2026-03-27 · Context Window: [[Changes/Claude Code/2026-03-27-3-context-window-changes-in-v2-1-86|3 Context Window changes in v2.1.86]]
-- 2026-03-27 · Apps and Integrations: [[Changes/Claude Code/2026-03-27-reduced-startup-event-loop-stalls-when-many-claude-ai-mcp-connectors-are-configu|Reduced startup event-loop stalls when many claude.ai MCP connectors are configured…]]
+- 2026-03-27 · Reliability and Performance: [[Changes/Claude Code/2026-03-27-reduced-startup-event-loop-stalls-when-many-claude-ai-mcp-connectors-are-configu|Reduced startup event-loop stalls when many claude.ai MCP connectors are configured…]]
 - 2026-03-27 · Interface Experience: [[Changes/Claude Code/2026-03-27-changed-skills-menu-to-sort-alphabetically-for-easier-scanning|Changed /skills menu to sort alphabetically for easier scanning]]
 - 2026-03-27 · Agent Mode: [[Changes/Claude Code/2026-03-27-auto-mode-now-shows-unavailable-for-your-plan-when-disabled-by-plan-restrictions|Auto mode now shows "unavailable for your plan" when disabled by plan restrictions…]]
 - 2026-03-27 · Memory and Personalization: [[Changes/Claude Code/2026-03-27-memory-filenames-in-the-saved-n-memories-notice-now-highlight-on-hover-and-open|Memory filenames in the "Saved N memories" notice now highlight on hover and open on click]]
@@ -1558,7 +1558,7 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2026-03-26 · Context Window: [[Changes/Claude Code/2026-03-26-2-context-window-changes-in-v2-1-84|2 Context Window changes in v2.1.84]]
 - 2026-03-26 · Apps and Integrations: [[Changes/Claude Code/2026-03-26-4-apps-and-integrations-changes-in-v2-1-85|4 Apps and Integrations changes in v2.1.85]]
 - 2026-03-26 · Agent Mode: [[Changes/Claude Code/2026-03-26-2-agent-mode-changes-in-v2-1-84|2 Agent Mode changes in v2.1.84]]
-- 2026-03-26 · Context Window: [[Changes/Claude Code/2026-03-26-reduced-ui-stutter-when-compaction-triggers-on-large-sessions|Reduced UI stutter when compaction triggers on large sessions]]
+- 2026-03-26 · Reliability and Performance: [[Changes/Claude Code/2026-03-26-reduced-ui-stutter-when-compaction-triggers-on-large-sessions|Reduced UI stutter when compaction triggers on large sessions]]
 - 2026-03-26 · Mobile and Desktop: [[Changes/Claude Code/2026-03-26-added-powershell-tool-for-windows-as-an-opt-in-preview-learn-more-at-https-code|Added PowerShell tool for Windows as an opt-in preview]]
 - 2026-03-26 · Interface Experience: [[Changes/Claude Code/2026-03-26-improved-mention-file-autocomplete-performance-on-large-repositories|Improved @-mention file autocomplete performance on large repositories]]
 - 2026-03-26 · Voice and Audio: [[Changes/Claude Code/2026-03-26-slash-commands-unavailable-for-the-current-auth-setup-voice-mobile-chrome-upgrad|Slash commands unavailable for the current auth setup…]]
@@ -1822,7 +1822,7 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2026-01-09 · Interface Experience: [[Changes/Claude Code/2026-01-09-2-interface-experience-changes-in-v2-1-3|2 Interface Experience changes in v2.1.3]]
 - 2026-01-09 · Apps and Integrations: [[Changes/Claude Code/2026-01-09-2-apps-and-integrations-changes-in-v2-1-2|2 Apps and Integrations changes in v2.1.2]]
 - 2026-01-09 · Other changes: [[Changes/Claude Code/2026-01-09-changed-tool-hook-execution-timeout-from-60-seconds-to-10-minutes|Changed tool hook execution timeout from 60 seconds to 10 minutes]]
-- 2026-01-09 · Model Support: [[Changes/Claude Code/2026-01-09-merged-slash-commands-and-skills-simplifying-the-mental-model-with-no-change-in|Merged slash commands and skills, simplifying the mental model with no change in behavior]]
+- 2026-01-09 · Other changes: [[Changes/Claude Code/2026-01-09-merged-slash-commands-and-skills-simplifying-the-mental-model-with-no-change-in|Merged slash commands and skills, simplifying the mental model with no change in behavior]]
 
 **2025** · 10 cards
 

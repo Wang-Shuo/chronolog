@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 98bbc765ddc2af1903a62226533366c1c88bb8df1512930c92024667a58d21f2
+machine_hash: 494a1f8e982309269a4a95ac29c627b47e631f9b3cc75deb4e3d35ed64cb75f6
 product: cline
 product_name: Cline
 record:
@@ -58,6 +58,8 @@ type: change
 # Improve slash command functionality
 
 **Cline** · 2025-04-24 · [[Themes/developer-workflow|Developer Workflow]] · [Official source](https://github.com/cline/cline/releases/tag/v3.13.2) · from [[Releases/Cline/cline-2025-04-24-v3-13-2-github-214623274-8a6a3c52|v3.13.2]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -84,7 +86,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
+- Earliest classified record in the tracked set (unreviewed): 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

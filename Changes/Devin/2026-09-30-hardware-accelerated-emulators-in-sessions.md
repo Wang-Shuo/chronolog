@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: d81e88531431fd394f55618b9da0951b46ebd4150b5f6656037d30ba7442894b
+machine_hash: 6535816a506f56d94b548ef8d743b51cc48f2d43b6ecd316042aedce1850c55c
 product: devin
 product_name: Devin
 record:
@@ -46,12 +46,12 @@ record:
   title: Hardware-Accelerated Emulators in Sessions
   type: change
 related_changes:
-- '[[Changes/Codex CLI/2026-09-29-3-safety-and-privacy-changes-in-rust-v0-159-0|3
-  Safety and Privacy changes in rust-v0.159.0]]'
 - '[[Changes/Claude Code/2026-09-30-4-safety-and-privacy-changes-in-v2-1-286|4 Safety
   and Privacy changes in v2.1.286]]'
 - '[[Changes/Codex CLI/2026-09-30-2-safety-and-privacy-changes-in-rust-v0-159-3|2
   Safety and Privacy changes in rust-v0.159.3]]'
+- '[[Changes/Devin/2026-09-30-github-team-sync-managed-repository-access|GitHub Team
+  Sync: Managed Repository Access]]'
 source_release: '[[Releases/Devin/devin-2026-09-30-2026-09-30-863545c9|devin-2026-09-30-2026-09-30-863545c9]]'
 source_type: devin_changelog
 theme: safety-privacy
@@ -63,6 +63,8 @@ type: change
 # Hardware-Accelerated Emulators in Sessions
 
 **Devin** · 2026-09-30 · [[Themes/safety-privacy|Safety and Privacy]] · Launch · [Official source](https://docs.devin.ai/release-notes/2026) · from [[Releases/Devin/devin-2026-09-30-2026-09-30-863545c9|Devin updates — 2026-09-30]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -80,7 +82,7 @@ type: change
 - [[Changes/Devin/2026-09-30-read-only-live-shell-preview|Read-Only Live Shell Preview]] · Developer Workflow
 - [[Changes/Devin/2026-09-30-skills-only-repositories-install-as-plugins|Skills-Only Repositories Install as Plugins]] · Apps and Integrations
 - [[Changes/Devin/2026-09-30-microsoft-teams-sync-from-the-session-menu-and-clearer-setup-messaging|Microsoft Teams: Sync from the Session Menu and Clearer Setup Messaging]] · Interface Experience
-- [[Changes/Devin/2026-09-30-github-team-sync-managed-repository-access|GitHub Team Sync: Managed Repository Access]] · Collaboration
+- [[Changes/Devin/2026-09-30-github-team-sync-managed-repository-access|GitHub Team Sync: Managed Repository Access]] · Safety and Privacy
 - [[Changes/Devin/2026-09-30-preflight-checks-for-automations|Preflight Checks for Automations]] · Automation and Scheduling
 - [[Changes/Devin/2026-09-30-environments-and-analytics|Environments and Analytics]] · Enterprise and Administration
 - [[Changes/Devin/2026-09-30-context-tab|Context Tab]] · Memory and Personalization
@@ -107,7 +109,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

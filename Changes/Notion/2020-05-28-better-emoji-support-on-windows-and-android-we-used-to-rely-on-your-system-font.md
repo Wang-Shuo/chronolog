@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: f9bab881f02748004ae9be4d1940c00b043bb570cf76767f89f2311672859159
+machine_hash: c29a76b6b0fe86d42bca99873c8284aa11f3faa0c53c33783b02af66fbed358b
 product: notion
 product_name: Notion
 record:
@@ -71,6 +71,8 @@ type: change
 # Better emoji support on Windows and Android 🙈 We used to rely on your system font…
 
 **Notion** · 2020-05-28 · [[Themes/mobile-desktop|Mobile and Desktop]] · [Official source](https://www.notion.com/releases/2020-05-28) · from [[Releases/Notion/notion-2020-05-28-https-www-notion-com-releases-2020-05-28-76176f80|Database filters & emojis 🤓]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -97,7 +99,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

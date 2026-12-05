@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: ab3fdcea015ab1348bcbf9cbf8a91842b6535fde418132e58572c60b9370ea27
+machine_hash: 56b24a0147daa20f063904d07434d4781f72387e079d9abd0ad0a60727d0b4aa
 product: midjourney
 product_name: Midjourney
 record:
@@ -59,6 +59,8 @@ type: change
 # HD video generation is now available for Standard Plan users
 
 **Midjourney** · 2025-08-13 · [[Themes/video-generation|Video Generation]] · Launch · [Official source](https://updates.midjourney.com/new-video-options-and-a-home-for-moodboards/) · from [[Releases/Midjourney/midjourney-2025-08-13-https-updates-midjourney-com-new-video-options-and-a-home-for-mo-6507ae11|New video options and a home for moodboards]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,7 +88,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-10-21 · Descript · [[Changes/Descript/2020-10-21-descript-now-supports-additional-video-editing-features-to-help-you-create-profe|Descript now supports additional video editing features to help you create…]]
+- Earliest classified record in the tracked set (unreviewed): 2020-10-21 · Descript · [[Changes/Descript/2020-10-21-descript-now-supports-additional-video-editing-features-to-help-you-create-profe|Descript now supports additional video editing features to help you create…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

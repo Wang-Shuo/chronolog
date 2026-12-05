@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 6f4fb5fc1359dbc87a0595c2f4459cbc54750fbc246dfdbb442f02c76f42db3e
+machine_hash: c8747e85ededbd41b95f8f830e97efff5d1942b2b8850de7bc5c4d5ff146704d
 product: devin
 product_name: Devin
 record:
@@ -62,6 +62,8 @@ type: change
 # Child Sessions Show in the Sidebar Across the Archive Split
 
 **Devin** · 2026-10-14 · [[Themes/interface-experience|Interface Experience]] · Launch · [Official source](https://docs.devin.ai/release-notes/2026) · from [[Releases/Devin/devin-2026-10-14-2026-10-14-aff165c6|Devin updates — 2026-10-14]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -73,7 +75,7 @@ type: change
 <!-- chronolog:begin region="context" -->
 ## Also in this release
 
-- [[Changes/Devin/2026-10-14-microsoft-teams|Microsoft Teams]] · Collaboration
+- [[Changes/Devin/2026-10-14-microsoft-teams|Microsoft Teams]] · Account and Access
 - [[Changes/Devin/2026-10-14-browser-previews-shared-to-slack|Browser Previews Shared to Slack]] · Apps and Integrations
 - [[Changes/Devin/2026-10-14-github-enterprise-server-app-permissions|GitHub Enterprise Server App Permissions]] · Enterprise and Administration
 - [[Changes/Devin/2026-10-14-new-observability-plugins|New Observability Plugins]] · Apps and Integrations
@@ -96,7 +98,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

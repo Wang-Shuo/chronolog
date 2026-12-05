@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 6b9d031f1360386d4b8210a5deda798ec109f43692836e8a2ef9c2020115762f
+machine_hash: a5fa5f7c8ba8fc3c63e269da64f4ac7bbe5d1c8a1c234f6b347ca18933bf028c
 product: krea
 product_name: Krea
 record:
@@ -64,6 +64,8 @@ type: change
 # Bounding boxes and regional edits work with Krea 3 Ultra
 
 **Krea** · 2026-10-24 · [[Themes/editor-experience|Editor Experience]] · Launch · [Official source](https://www.krea.ai/docs/changelog) · from [[Releases/Krea/krea-2026-10-24-2026-10-24-audio-tool-and-voice-cloning-for-everyone-nodes-apps-ec55257e|Audio tool and voice cloning for everyone, Nodes Apps management, workspace usage by member, model retirements including ChatGPT Image, bounding boxes and regional edits with Krea 3 Ultra and Zero Data Retention, and video fixes]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -76,7 +78,7 @@ type: change
 ## Also in this release
 
 - [[Changes/Krea/2026-10-24-workspace-usage-by-member|Workspace usage by member]] · Pricing Model
-- [[Changes/Krea/2026-10-24-video-upscale-picks-up-where-you-left-off|Video upscale picks up where you left off]] · Multimodal Input
+- [[Changes/Krea/2026-10-24-video-upscale-picks-up-where-you-left-off|Video upscale picks up where you left off]] · Reliability and Performance
 - [[Changes/Krea/2026-10-24-chatgpt-image-retired|ChatGPT Image retired]] · Image Generation
 - [[Changes/Krea/2026-10-24-reuse-parameters-on-the-video-tool-no-longer-crashes|Reuse parameters on the Video tool no longer crashes]] · Multimodal Input
 - [[Changes/Krea/2026-10-24-audio-tool-and-voice-cloning-for-everyone|Audio tool and voice cloning for everyone]] · Voice and Audio
@@ -95,7 +97,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

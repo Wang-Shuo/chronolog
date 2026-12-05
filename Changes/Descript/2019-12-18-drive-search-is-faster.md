@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 9e8f81d81cca87be8648912973a7ce986b22a2725a37233f991f67a3212b1272
+machine_hash: 2993f35dab4a4214eba469530a91587808eee611715532371e5606a38085cee0
 product: descript
 product_name: Descript
 record:
@@ -57,6 +57,8 @@ type: change
 # Drive search is faster
 
 **Descript** · 2019-12-18 · [[Themes/reliability-performance|Reliability and Performance]] · [Official source](https://feedback.descript.com/changelog/drive-search-is-faster) · from [[Releases/Descript/descript-2019-12-18-5dfa86646959334ca0c63229-4a17659c|Drive search is faster]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -79,7 +81,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

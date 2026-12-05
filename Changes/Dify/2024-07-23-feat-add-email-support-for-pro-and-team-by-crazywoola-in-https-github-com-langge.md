@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: ce42f0a67d65897c132e4ce0fefe2b0d9927814079a8863831317bf84615a51d
+machine_hash: 60c630b699b0a2f2b35fc555977ad8057c1566a2c3601de8c4bc9e2eceefac39
 product: dify
 product_name: Dify
 record:
@@ -60,6 +60,8 @@ type: change
 # Feat/add email support for pro and team
 
 **Dify** · 2024-07-23 · [[Themes/collaboration|Collaboration]] · [Official source](https://github.com/langgenius/dify/releases/tag/0.6.15) · from [[Releases/Dify/dify-2024-07-23-0-6-15-github-166727210-9df490d0|v0.6.15]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -90,7 +92,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
+- Earliest classified record in the tracked set (unreviewed): 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

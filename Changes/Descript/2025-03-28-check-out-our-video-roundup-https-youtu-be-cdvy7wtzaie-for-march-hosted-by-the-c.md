@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 2ebf2ac82a57bff1cfe7a9a57e41cc4216d30938bfd8b85e094cdb194d666762
+machine_hash: c50b455dbbd6479da7af33dcb396e90717f8d3aa2d49751cb7ac829b9f73f37a
 product: descript
 product_name: Descript
 record:
@@ -61,6 +61,8 @@ type: change
 # Descript's March Roundup
 
 **Descript** · 2025-03-28 · [[Themes/multimodal|Multimodal Input]] · [Official source](https://feedback.descript.com/changelog/descripts-march-roundup) · from [[Releases/Descript/descript-2025-03-28-67e716e38f232f6d8bfe2dc6-554a693e|Descript's March Roundup]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -77,13 +79,13 @@ type: change
 ## Nearby in Multimodal Input
 
 - Earlier: 2025-03-11 · Synthesia · [[Changes/Synthesia/2025-03-11-check-updated-video-analytics-quickly-understand-how-your-videos-perform-right-i|New Video Analytics is here]]
-- Later: 2025-03-28 · Replit · [[Changes/Replit/2025-03-28-deeplearningai-course-launch|DeepLearningAI course launch]]
+- Later: 2025-04-08 · Descript · [[Changes/Descript/2025-04-08-new-in-elements-placeholder-layers|New in Elements—placeholder layers]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

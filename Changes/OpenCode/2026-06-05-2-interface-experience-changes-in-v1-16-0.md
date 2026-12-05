@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 33e27196d74f08134eff0cdb054cf65c67f5b64c16137805bc5d35ae6a66be17
+machine_hash: 6ea96a9beacedc0353f8c6e2c1a9cf97c86b397f6283e238f2b0ede94451474f
 product: opencode
 product_name: OpenCode
 record:
@@ -42,9 +42,10 @@ record:
   title: 2 Interface Experience changes in v1.16.0
   type: change
 related_changes:
-- '[[Changes/Devin/2026-06-05-playbook-devin-mode|Playbook Devin Mode]]'
 - '[[Changes/GitHub Copilot CLI/2026-06-05-6-interface-experience-changes-in-v1-0-60|6
   Interface Experience changes in v1.0.60]]'
+- '[[Changes/Kimi Code/2026-06-05-support-multiline-edits-when-managing-upcoming-goals|Support
+  multiline edits when managing upcoming goals]]'
 - '[[Changes/OpenCode/2026-06-05-terminal-mo-now-prefers-the-models-command-in-slash-autocomplete|Terminal
   /mo now prefers the models command in slash autocomplete]]'
 source_release: '[[Releases/OpenCode/opencode-2026-06-05-v1-16-0-b08173b2|opencode-2026-06-05-v1-16-0-b08173b2]]'
@@ -58,6 +59,8 @@ type: change
 # 2 Interface Experience changes in v1.16.0
 
 **OpenCode** · 2026-06-05 · [[Themes/interface-experience|Interface Experience]] · Digest · [Official source](https://opencode.ai/changelog/v1.16.0) · from [[Releases/OpenCode/opencode-2026-06-05-v1-16-0-b08173b2|v1.16.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -93,7 +96,7 @@ Source: https://opencode.ai/changelog/v1.16.0
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

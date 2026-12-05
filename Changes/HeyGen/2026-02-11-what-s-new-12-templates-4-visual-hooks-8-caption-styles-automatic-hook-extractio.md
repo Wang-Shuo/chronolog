@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: ddb5ff89f35088dc3a739f6ee9d8701d241b4df678da6943715e59a72d2484b7
+machine_hash: 9eee8633454d40f5335b64d294c2231f53eac50df1c446fffd1c97a8ca550ff9
 product: heygen
 product_name: HeyGen
 record:
@@ -70,6 +70,8 @@ type: change
 # What's new: → 12 templates (4 visual hooks + 8 caption styles) → Automatic hook…
 
 **HeyGen** · 2026-02-11 · [[Themes/video-generation|Video Generation]] · [Official source](https://heygen.noticeable.news/publications/introducing-edit-styles-for-heygen-mobile) · from [[Releases/HeyGen/heygen-2026-02-11-https-heygen-noticeable-news-publications-introducing-edit-style-f7692b2c|Introducing Edit Styles for HeyGen Mobile]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -83,7 +85,6 @@ type: change
 
 - [[Changes/HeyGen/2026-02-11-pick-from-12-templates-that-automatically-add-visual-hooks-pulled-from-your-scri|Pick from 12 templates that automatically add visual hooks pulled from your script…]] · Multimodal Input
 - [[Changes/HeyGen/2026-02-11-if-you-ve-been-exporting-to-capcut-or-another-editor-just-to-add-captions-and-ef|If you've been exporting to CapCut or another editor just to add captions…]] · Editor Experience
-- [[Changes/HeyGen/2026-02-11-how-it-works-open-any-video-tap-edit-styles-pick-a-template-post|How it works: Open any video → tap Edit Styles → pick a template → post]] · Multimodal Input
 - [[Changes/HeyGen/2026-02-11-turn-your-avatar-videos-into-post-ready-content-in-seconds|Turn your avatar videos into post-ready content in seconds]] · Video Generation
 <!-- chronolog:end -->
 
@@ -97,7 +98,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-10-21 · Descript · [[Changes/Descript/2020-10-21-descript-now-supports-additional-video-editing-features-to-help-you-create-profe|Descript now supports additional video editing features to help you create…]]
+- Earliest classified record in the tracked set (unreviewed): 2020-10-21 · Descript · [[Changes/Descript/2020-10-21-descript-now-supports-additional-video-editing-features-to-help-you-create-profe|Descript now supports additional video editing features to help you create…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: ea4ae4df522ef83af4c976aa9ac54623a6fab20746691b63546493e278c4f39c
+machine_hash: 321093d3e839eaf789589183b3654fa9c547f190729cac42c75850a961b8a57f
 product: descript
 product_name: Descript
 record:
@@ -79,6 +79,8 @@ type: change
 # Desktop Preview
 
 **Descript** · 2024-07-09 · [[Themes/mobile-desktop|Mobile and Desktop]] · Launch · [Official source](https://feedback.descript.com/changelog/instant-performance-upgrades-with-descript-for-web-and-the-new-desktop-preview) · from [[Releases/Descript/descript-2024-07-09-668c7fa1b6ae080efebb9642-0f9361f0|Instant performance upgrades with Descript for Web and the new Desktop preview]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -111,7 +113,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 3b687415638baaae25b6c58c622566a04e517dfceb998dcfc762177178e76747
+machine_hash: 4e9f24e2c0e00bd621e58e3b7f9e2652c37e9cd183d5dfb84f387e86968b923f
 product: descript
 product_name: Descript
 record:
@@ -61,6 +61,8 @@ type: change
 # Optimized Edit Boundaries with Filler Word Removal
 
 **Descript** · 2021-02-18 · [[Themes/editor-experience|Editor Experience]] · [Official source](https://feedback.descript.com/changelog/optimized-edit-boundaries-with-filler-word-removal) · from [[Releases/Descript/descript-2021-02-18-602b977f7022253637e53c40-ec9cde34|Optimized Edit Boundaries with Filler Word Removal]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -83,7 +85,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

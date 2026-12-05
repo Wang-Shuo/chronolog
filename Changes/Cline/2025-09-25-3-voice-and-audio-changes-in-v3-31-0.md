@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: ad79f971ba88b49bbd80d8a7b546bf0d12eadef4dfac4adcd8b5ac5873b9d809
+machine_hash: e1df83218636b3edca213de7a71cd4bf9bab1c752c1c4b0427b8d37132ee2785
 product: cline
 product_name: Cline
 record:
@@ -59,6 +59,8 @@ type: change
 # 3 Voice and Audio changes in v3.31.0
 
 **Cline** · 2025-09-25 · [[Themes/voice|Voice and Audio]] · Digest · [Official source](https://github.com/cline/cline/releases/tag/v3.31.0) · from [[Releases/Cline/cline-2025-09-25-v3-31-0-github-249851716-699f2598|v3.31.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -92,7 +94,7 @@ Source: https://github.com/cline/cline/releases/tag/v3.31.0
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

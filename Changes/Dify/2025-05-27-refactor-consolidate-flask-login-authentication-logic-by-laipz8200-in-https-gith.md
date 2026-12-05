@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: a8d23ef3d487b4ce94ef4e020f191a0e36bd6ffe9d8f0af97e5bc1156e56b65e
+machine_hash: f4276c57015435ea810c73aa5ab04caa79498328ed8418c8913b3add7ee1d572
 product: dify
 product_name: Dify
 record:
@@ -60,6 +60,8 @@ type: change
 # refactor: Consolidate Flask-Login Authentication Logic
 
 **Dify** · 2025-05-27 · [[Themes/account-access|Account and Access]] · [Official source](https://github.com/langgenius/dify/releases/tag/1.4.1) · from [[Releases/Dify/dify-2025-05-27-1-4-1-github-221175130-8bd5e73e|v1.4.1]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -72,13 +74,13 @@ type: change
 ## Also in this release
 
 - [[Changes/Dify/2025-05-27-3-safety-and-privacy-changes-in-1-4-1|3 Safety and Privacy changes in 1.4.1]] · Safety and Privacy
-- [[Changes/Dify/2025-05-27-3-model-support-changes-in-1-4-1|3 Model Support changes in 1.4.1]] · Model Support
 - [[Changes/Dify/2025-05-27-performance-optimizations-improved-several-workflows-including-the-validation-lo|Performance Optimizations: Improved several workflows, including the validation…]] · Reliability and Performance
 - [[Changes/Dify/2025-05-27-2-developer-workflow-changes-in-1-4-1|2 Developer Workflow changes in 1.4.1]] · Developer Workflow
 - [[Changes/Dify/2025-05-27-feat-workflow-add-variable-node-jump-navigation-and-persist-node-dimensions-posi|feat(workflow): Add variable node jump navigation and persist node dimensions/position]] · Interface Experience
-- [[Changes/Dify/2025-05-27-2-voice-and-audio-changes-in-1-4-1|2 Voice and Audio changes in 1.4.1]] · Voice and Audio
+- [[Changes/Dify/2025-05-27-2-voice-and-audio-changes-in-1-4-1|2 Interface Experience changes in 1.4.1]] · Interface Experience
 - [[Changes/Dify/2025-05-27-3-files-and-data-changes-in-1-4-1|3 Files and Data changes in 1.4.1]] · Files and Data
 - [[Changes/Dify/2025-05-27-5-apps-and-integrations-changes-in-1-4-1|5 Apps and Integrations changes in 1.4.1]] · Apps and Integrations
+- [[Changes/Dify/2025-05-27-3-model-support-changes-in-1-4-1|3 other changes in 1.4.1]] · Other changes
 - [[Changes/Dify/2025-05-27-47-other-changes-in-1-4-1|47 other changes in 1.4.1]] · Other changes
 <!-- chronolog:end -->
 
@@ -92,7 +94,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

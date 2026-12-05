@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 4899f03a65722c257221ee5ac203217daad53079564399a07696d0d154fd130a
+machine_hash: 1fa915346336f7f65196495f31ac39d62f9ff2fe7374b63218c134c955d8a916
 product: raycast
 product_name: Raycast
 record:
@@ -64,6 +64,8 @@ type: change
 # Run : Searching Run Commands now matches the command text itself, not just its name…
 
 **Raycast** · 2026-09-08 · [[Themes/developer-workflow|Developer Workflow]] · [Official source](https://www.raycast.com/changelog/windows/2-2) · from [[Releases/Raycast/raycast-2026-09-08-windows-2-2-d49d222b|Raycast windows 2.2]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -79,7 +81,7 @@ type: change
 - [[Changes/Raycast/2026-09-08-window-management-apps-launched-by-a-custom-layout-can-now-be-given-command-line|Window Management : Apps launched by a custom layout can now be given command-line…]] · Apps and Integrations
 - [[Changes/Raycast/2026-09-08-run-added-run-in-shell-and-run-in-shell-as-administrator-actions-plus-a-shell-pr|Run : Added Run in Shell and Run in Shell as Administrator actions, plus a Shell…]] · Enterprise and Administration
 - [[Changes/Raycast/2026-09-08-bring-your-own-model-brings-three-familiar-ways-to-use-your-preferred-ai-models-ad9a1b|Bring Your Own Model brings three familiar ways to use your preferred AI models back…]] · Model Support
-- [[Changes/Raycast/2026-09-08-root-search-apps-can-now-be-found-by-their-executable-name-or-execution-alias-e|Root Search : Apps can now be found by their executable name or execution alias…]] · Collaboration
+- [[Changes/Raycast/2026-09-08-root-search-apps-can-now-be-found-by-their-executable-name-or-execution-alias-e|Root Search : Apps can now be found by their executable name or execution alias…]] · Interface Experience
 - [[Changes/Raycast/2026-09-08-window-management-added-create-layout-from-current-windows-command-allowing-for-e8862a|Window Management : Added Create Layout From Current Windows command allowing…]] · Editor Experience
 - [[Changes/Raycast/2026-09-08-9-other-changes-in-raycast-windows-2-2|9 other changes in Raycast windows 2.2]] · Other changes
 <!-- chronolog:end -->
@@ -94,7 +96,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
+- Earliest classified record in the tracked set (unreviewed): 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

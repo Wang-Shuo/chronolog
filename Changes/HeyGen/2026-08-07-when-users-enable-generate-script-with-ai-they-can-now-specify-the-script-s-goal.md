@@ -1,23 +1,23 @@
 ---
 card_id: heygen-2026-08-07-8c3018
 date: '2026-08-07'
-description: 'HeyGen · 2026-08-07 · Memory and Personalization: When users enable
-  Generate Script with AI , they can now specify the script’s goal, length per slide…'
+description: 'HeyGen · 2026-08-07 · Video Generation: When users enable Generate Script
+  with AI , they can now specify the script’s goal, length per slide, audience, tone…'
 diffusion:
-  first_in_tracked: '[[Changes/ChatGPT/2023-07-20-we-re-starting-to-roll-out-custom-instructions-giving-you-more-control-over-chat-37833c|Custom
-    instructions are rolling out in beta]]'
+  first_in_tracked: '[[Changes/Descript/2020-10-21-descript-now-supports-additional-video-editing-features-to-help-you-create-profe|Descript
+    now supports additional video editing features to help you create…]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 1114
+  lag_days: 2116
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
-  theme: memory
+  theme: video-generation
   tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 002abf3eea1125760775a859d5606a62edf4ea004b3114a4d5ae0ca2974664d1
+machine_hash: 8ece57bc1dee2c006e4ec63baf0b929381737bf5eaad374683d12409a223e19f
 product: heygen
 product_name: HeyGen
 record:
@@ -40,20 +40,28 @@ record:
   slug: when-users-enable-generate-script-with-ai-they-can-now-specify-the-script-s-goal
   source_release: heygen-2026-08-07-https-heygen-noticeable-news-publications-august-2026-enterprise-ee1eb69b
   source_type: heygen_changelog
-  theme: memory
+  theme: video-generation
+  theme_resolution: evidence-bound-semantic-review-v1
+  theme_review:
+    rationale: Custom instructions are one-time inputs to generating a video script,
+      not persistent personalization.
+    reviewed_on: '2026-11-10'
+    reviewer: Codex · archived-evidence semantic review
+    source_sha256: d585df4b3495739e53ea8f1dbd04b387286cf785fe6ace084fa0439be2409405
+    theme: video-generation
   title: When users enable Generate Script with AI , they can now specify the script’s
     goal…
   type: change
 related_changes:
-- '[[Changes/GitHub Copilot CLI/2026-07-30-a-userpromptsubmitted-hook-returning-a-non-string-value-for-modifiedprompt-modif|A
-  userPromptSubmitted hook returning a non-string value for modifiedPrompt…]]'
-- '[[Changes/Cline/2026-07-31-remove-vestigial-mcp-server-key-machinery-from-mcphub-native-mcp-tool-calls-now|Remove
-  vestigial MCP server-key machinery from McpHub]]'
-- '[[Changes/Codex CLI/2026-08-07-36140-wait-for-memory-consolidation-shutdown-before-finishing-jobs-copyberry|♯36140
-  Wait for memory consolidation shutdown before finishing jobs @copyberry]]'
+- '[[Changes/HeyGen/2026-07-23-result-one-prompt-produces-a-complete-video-presenter-b-roll-captions-music-and|Result:
+  One prompt produces a complete video: presenter, B-roll, captions, music…]]'
+- '[[Changes/Runway/2026-08-05-minimax-hailuo-3-0-is-now-live-on-runway-dev-generate-video-from-text-image-or-v|MiniMax
+  Hailuo 3.0]]'
+- '[[Changes/HeyGen/2026-08-07-we-ve-added-new-customization-options-to-generate-script-with-ai-in-the-ppt-pdf|HeyGen
+  adds new customization options to Generate Script with AI in the PPT/PDF…]]'
 source_release: '[[Releases/HeyGen/heygen-2026-08-07-https-heygen-noticeable-news-publications-august-2026-enterprise-ee1eb69b|heygen-2026-08-07-https-heygen-noticeable-news-publications-august-2026-enterprise-ee1eb69b]]'
 source_type: heygen_changelog
-theme: memory
+theme: video-generation
 title: When users enable Generate Script with AI , they can now specify the script’s
   goal…
 type: change
@@ -62,7 +70,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # When users enable Generate Script with AI , they can now specify the script’s goal…
 
-**HeyGen** · 2026-08-07 · [[Themes/memory|Memory and Personalization]] · [Official source](https://heygen.noticeable.news/publications/august-2026-enterprise-releases) · from [[Releases/HeyGen/heygen-2026-08-07-https-heygen-noticeable-news-publications-august-2026-enterprise-ee1eb69b|August 2026 Enterprise Releases]]
+**HeyGen** · 2026-08-07 · [[Themes/video-generation|Video Generation]] · [Official source](https://heygen.noticeable.news/publications/august-2026-enterprise-releases) · from [[Releases/HeyGen/heygen-2026-08-07-https-heygen-noticeable-news-publications-august-2026-enterprise-ee1eb69b|August 2026 Enterprise Releases]]
+
+Theme classification reviewed: 2026-11-10 · Codex · archived-evidence semantic review. This is not a capability launch-date review.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -98,16 +108,16 @@ type: change
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Memory and Personalization
+## Nearby in Video Generation
 
-- Earlier: 2026-08-07 · Codex CLI · [[Changes/Codex CLI/2026-08-07-36140-wait-for-memory-consolidation-shutdown-before-finishing-jobs-copyberry|♯36140 Wait for memory consolidation shutdown before finishing jobs @copyberry]]
-- Later: 2026-08-13 · Claude Code · [[Changes/Claude Code/2026-08-13-cowork-sessions-no-longer-inline-external-imports-from-user-scope-memory-files|Cowork sessions no longer inline external @-imports from user-scope memory files]]
+- Earlier: 2026-08-05 · Runway · [[Changes/Runway/2026-08-05-minimax-hailuo-3-0-is-now-live-on-runway-dev-generate-video-from-text-image-or-v|MiniMax Hailuo 3.0]]
+- Later: 2026-08-13 · Recraft · [[Changes/Recraft/2026-08-13-we-ve-added-seedance-2-5-for-video-generation-in-recraft-studio-generate-clips-u|Recraft adds Seedance 2.5 for video generation in Recraft Studio]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-20 · ChatGPT · [[Changes/ChatGPT/2023-07-20-we-re-starting-to-roll-out-custom-instructions-giving-you-more-control-over-chat-37833c|Custom instructions are rolling out in beta]]
+- Earliest classified record in the tracked set (unreviewed): 2020-10-21 · Descript · [[Changes/Descript/2020-10-21-descript-now-supports-additional-video-editing-features-to-help-you-create-profe|Descript now supports additional video editing features to help you create…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

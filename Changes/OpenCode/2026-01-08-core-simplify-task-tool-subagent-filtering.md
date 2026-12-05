@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 2dacb21f0b79c759e706de4e237cee3b739ec33d7dcc7cb3d4fc78ec10450797
+machine_hash: aaca49ac799e6c25c37c2b3a66ae2395aa3f395e1a4e741e8bf2d03bd38f15d5
 product: opencode
 product_name: OpenCode
 record:
@@ -57,6 +57,8 @@ type: change
 # Core Simplify task tool subagent filtering
 
 **OpenCode** · 2026-01-08 · [[Themes/agent-mode|Agent Mode]] · [Official source](https://opencode.ai/changelog/v1.1.7) · from [[Releases/OpenCode/opencode-2026-01-08-v1-1-7-2cbf88f3|v1.1.7]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,7 +89,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

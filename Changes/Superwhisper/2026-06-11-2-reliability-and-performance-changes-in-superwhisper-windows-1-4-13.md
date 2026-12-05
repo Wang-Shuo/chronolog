@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 8ea555f800cdff4f4c57c149d92b0526a8141ddb361385c0d4b4fa6cc279f6c0
+machine_hash: 30e350803034406f3eec217b69369ed788a113cf8ad8d31aeeb5ce2245654c53
 product: superwhisper
 product_name: Superwhisper
 record:
@@ -61,6 +61,8 @@ type: change
 # 2 Reliability and Performance changes in Superwhisper Windows 1.4.13
 
 **Superwhisper** · 2026-06-11 · [[Themes/reliability-performance|Reliability and Performance]] · Digest · [Official source](https://superwhisper.com/changelog?platform=windows) · from [[Releases/Superwhisper/superwhisper-2026-06-11-windows-1-4-13-01ae81a8|Superwhisper Windows 1.4.13]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -91,7 +93,7 @@ Source: https://superwhisper.com/changelog?platform=windows
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

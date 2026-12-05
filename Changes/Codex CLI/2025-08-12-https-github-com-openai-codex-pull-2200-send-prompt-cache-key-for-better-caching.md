@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 9b58440cbcdb90b8a22d58b24d043e5e002afb8393eef5ecd95233a26377a889
+machine_hash: d71d0b7a7d094cf146ed8a4ded6d046b5d760b5079aad8bf3846a59f231c2265
 product: codex-cli
 product_name: Codex CLI
 record:
@@ -61,6 +61,8 @@ type: change
 # https://github.com/openai/codex/pull/2200 send prompt cache key for better caching…
 
 **Codex CLI** · 2025-08-12 · [[Themes/context-window|Context Window]] · [Official source](https://github.com/openai/codex/releases/tag/rust-v0.21.0) · from [[Releases/Codex CLI/codex-cli-2025-08-12-rust-v0-21-0-github-239240731-76e29b83|0.21.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -89,7 +91,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

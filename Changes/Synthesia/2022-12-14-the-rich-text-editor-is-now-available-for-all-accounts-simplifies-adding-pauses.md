@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 1b020de6f202b15cf7ba36b72965b8bdc0cc428098b224e7d2c25059c54b2c2c
+machine_hash: 25fc9b8a29d48aff524dda5daa806b13a0e345d30fd2a7d9aebdfc553ad5eda2
 product: synthesia
 product_name: Synthesia
 record:
@@ -41,11 +41,11 @@ record:
   title: Rich Text Editor
   type: change
 related_changes:
+- '[[Changes/Descript/2022-11-15-multitrack-screen-recording-https-help-descript-com-hc-en-us-articles-1016588157|Multitrack
+  screen…]]'
 - '[[Changes/Notion/2022-11-17-notion-ai-in-private-alpha|Notion AI (in private alpha)]]'
 - '[[Changes/Notion/2022-11-17-made-it-easier-to-edit-links-whether-you-re-linking-to-a-notion-page-or-a-url-we|Made
   it easier to edit links, whether you’re linking to a Notion page or a URL]]'
-- '[[Changes/Raycast/2022-11-23-export-settings-data-you-can-now-edit-and-view-the-export-password-in-the-comman|Export
-  Settings & Data]]'
 source_release: '[[Releases/Synthesia/synthesia-2022-12-14-https-www-synthesia-io-updates-rich-text-editor-3c1bdb99|synthesia-2022-12-14-https-www-synthesia-io-updates-rich-text-editor-3c1bdb99]]'
 source_type: synthesia_changelog
 theme: editor-experience
@@ -57,6 +57,8 @@ type: change
 # Rich Text Editor
 
 **Synthesia** · 2022-12-14 · [[Themes/editor-experience|Editor Experience]] · Launch · [Official source](https://www.synthesia.io/updates/rich-text-editor) · from [[Releases/Synthesia/synthesia-2022-12-14-https-www-synthesia-io-updates-rich-text-editor-3c1bdb99|Rich Text Editor]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -72,14 +74,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Editor Experience
 
-- Earlier: 2022-11-23 · Raycast · [[Changes/Raycast/2022-11-23-export-settings-data-you-can-now-edit-and-view-the-export-password-in-the-comman|Export Settings & Data]]
-- Later: 2022-12-15 · Notion · [[Changes/Notion/2022-12-15-easier-edits-for-databases-in-list-view|Easier edits for databases in List view]]
+- Earlier: 2022-11-17 · Notion · [[Changes/Notion/2022-11-17-made-it-easier-to-edit-links-whether-you-re-linking-to-a-notion-page-or-a-url-we|Made it easier to edit links, whether you’re linking to a Notion page or a URL]]
+- Later: 2022-12-15 · Notion · [[Changes/Notion/2022-12-15-tabs-in-your-desktop-app|Tabs in your desktop app]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

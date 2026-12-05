@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: ba6c8e68e5806f5ff483d6e7abd30c3b03f59c0997c134ae12709c30d82482b9
+machine_hash: 2edcf076a44b28d472aa920311cf788cdbeab3a016df8d266969d39981b22538
 product: opencode
 product_name: OpenCode
 record:
@@ -61,6 +61,8 @@ type: change
 # Desktop Fixed sidebar project avatars to fall back to icon.url when no override is set
 
 **OpenCode** · 2026-04-21 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://opencode.ai/changelog/v1.14.20) · from [[Releases/OpenCode/opencode-2026-04-21-v1-14-20-914ccdfd|v1.14.20]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -89,7 +91,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

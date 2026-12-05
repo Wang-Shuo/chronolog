@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: e91ec9d2eb5cf0154e5dc0358ed83346c05c15d0680e1322b125bd481447e76a
+machine_hash: 4040943097030fdee7e476d62fadf7fb04fa268ffd56ffee7df4aa271805bcb0
 product: opencode
 product_name: OpenCode
 record:
@@ -60,6 +60,8 @@ type: change
 # 3 Editor Experience changes in v1.17.14
 
 **OpenCode** · 2026-07-06 · [[Themes/editor-experience|Editor Experience]] · Digest · [Official source](https://opencode.ai/changelog/v1.17.14) · from [[Releases/OpenCode/opencode-2026-07-06-v1-17-14-6f861196|v1.17.14]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -96,7 +98,7 @@ Source: https://opencode.ai/changelog/v1.17.14
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

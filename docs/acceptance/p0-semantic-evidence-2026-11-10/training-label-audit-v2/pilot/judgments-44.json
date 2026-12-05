@@ -1,0 +1,68 @@
+[
+  {
+    "index": 44,
+    "proposed_theme": "pricing-model",
+    "status": "clear",
+    "reason": "The product adds local payment methods and recurring-subscription billing through Razorpay."
+  },
+  {
+    "index": 45,
+    "proposed_theme": "interface-experience",
+    "status": "clear",
+    "reason": "Role editing opens a dedicated modal instead of cycling roles; permission policy itself is unchanged."
+  },
+  {
+    "index": 46,
+    "proposed_theme": "video-generation",
+    "status": "clear",
+    "reason": "Generated B-roll gains selectable output resolutions; speed and credit management are benefits."
+  },
+  {
+    "index": 47,
+    "proposed_theme": "safety-privacy",
+    "status": "clear",
+    "reason": "The changed feature is the tool-execution sandbox and its isolation/runtime requirements; Windows is compatibility context."
+  },
+  {
+    "index": 48,
+    "proposed_theme": "uncategorized",
+    "status": "clear",
+    "reason": "The summary combines conversation loading, hooks/subagents, administrator policy enforcement and several interface fixes without one primary event."
+  },
+  {
+    "index": 49,
+    "proposed_theme": "voice",
+    "status": "clear",
+    "reason": "The new AI Speakers feature changes voice training and speech generation quality; no specific named AI model launch is identified."
+  },
+  {
+    "index": 50,
+    "proposed_theme": "interface-experience",
+    "status": "clear",
+    "reason": "Already-shared notes gain a dedicated navigation view; the excerpt does not change sharing capability or permissions."
+  },
+  {
+    "index": 51,
+    "proposed_theme": "interface-experience",
+    "status": "needs-independent-adjudication",
+    "reason": "UI and repository-selection preferences now sync between clients; whether general application preferences count as Memory and Personalization is not explicit enough in the current boundary."
+  },
+  {
+    "index": 52,
+    "proposed_theme": "projects-workspaces",
+    "status": "clear",
+    "reason": "Persistent conversation sessions gain date-organized storage to make sessions easier to find; filesystem performance is a supporting benefit."
+  },
+  {
+    "index": 53,
+    "proposed_theme": "artifact-creation",
+    "status": "clear",
+    "reason": "Canvas gains interactive web pages and working apps with persistence and shared data; these are generated runnable artifacts."
+  },
+  {
+    "index": 54,
+    "proposed_theme": "automation-scheduling",
+    "status": "clear",
+    "reason": "Reusable node workflows orchestrate existing image steps and run them together; the new capability is multi-step workflow orchestration."
+  }
+]

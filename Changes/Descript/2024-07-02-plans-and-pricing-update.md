@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: pricing
-machine_hash: afefb54e0d18835eccb0d9ed744451e647cab27fd92dee6db99c389ca8b7d3dd
+machine_hash: a9a00738fab0ed75ba93d436eb902b933b508267d15d792b62390528d499f416
 product: descript
 product_name: Descript
 record:
@@ -82,6 +82,8 @@ type: change
 # Plans and Pricing Update
 
 **Descript** · 2024-07-02 · [[Themes/pricing-model|Pricing Model]] · Pricing · [Official source](https://feedback.descript.com/changelog/release-version-93) · from [[Releases/Descript/descript-2024-07-02-668418cb98cc7426793646c1-467c3990|Release Version 93]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -117,7 +119,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

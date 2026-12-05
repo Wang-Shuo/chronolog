@@ -1,23 +1,23 @@
 ---
 card_id: lovable-2026-07-16-7a8a53
 date: '2026-07-16'
-description: 'Lovable · 2026-07-16 · Apps and Integrations: Apps you build for your
-  team can now [recognize the signed-in Lovable user…'
+description: 'Lovable · 2026-07-16 · Safety and Privacy: Apps you build for your team
+  can now [recognize the signed-in Lovable user…'
 diffusion:
-  first_in_tracked: '[[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If
-    you have a recording with each speaker with a different microphone, or saved…]]'
+  first_in_tracked: '[[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke
+    Application Access]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 2771
+  lag_days: 2179
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
-  theme: apps-integrations
+  theme: safety-privacy
   tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 1b039b3dabcae1d08c9d66a88d304fb502e7bad0a4820a915c7c40a26fdd657a
+machine_hash: d9cebc2c20c57e357b67ef41f571f35394ec40dd2a3d06e060a6a685eb2f4db2
 product: lovable
 product_name: Lovable
 record:
@@ -53,19 +53,20 @@ record:
   slug: reuse-your-workspace-identity-in-the-apps-you-build
   source_release: lovable-2026-07-16-2026-07-16-04f2b906
   source_type: lovable_changelog
-  theme: apps-integrations
+  theme: safety-privacy
+  theme_resolution: semantic-boundary-review-v1
   title: Reuse your workspace identity in the apps you build
   type: change
 related_changes:
-- '[[Changes/Microsoft 365 Copilot/2026-07-15-access-agents-with-model-context-protocol-in-office-apps-web-microsoft-365-copil|Access
-  agents with Model Context Protocol in Office apps…]]'
-- '[[Changes/Suno/2026-07-15-tap-the-icon-and-find-suno-in-your-imessage-app-extensions|Tap
-  the + icon and find Suno in your iMessage app extensions]]'
-- '[[Changes/GitHub Copilot CLI/2026-07-16-16-apps-and-integrations-changes-in-v1-0-71|16
-  Apps and Integrations changes in v1.0.71]]'
+- '[[Changes/Lovable/2026-07-15-automatically-delete-abandoned-projects|Automatically
+  delete abandoned projects]]'
+- '[[Changes/GitHub Copilot CLI/2026-07-16-2-safety-and-privacy-changes-in-v1-0-71|2
+  Safety and Privacy changes in v1.0.71]]'
+- '[[Changes/Lovable/2026-07-16-choose-which-wiz-policies-run-during-security-scans|Choose
+  which Wiz policies run during security scans]]'
 source_release: '[[Releases/Lovable/lovable-2026-07-16-2026-07-16-04f2b906|lovable-2026-07-16-2026-07-16-04f2b906]]'
 source_type: lovable_changelog
-theme: apps-integrations
+theme: safety-privacy
 title: Reuse your workspace identity in the apps you build
 type: change
 ---
@@ -73,7 +74,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # Reuse your workspace identity in the apps you build
 
-**Lovable** · 2026-07-16 · [[Themes/apps-integrations|Apps and Integrations]] · Launch · [Official source](https://docs.lovable.dev/changelog) · from [[Releases/Lovable/lovable-2026-07-16-2026-07-16-04f2b906|Lovable updates — 2026-07-16]]
+**Lovable** · 2026-07-16 · [[Themes/safety-privacy|Safety and Privacy]] · Launch · [Official source](https://docs.lovable.dev/changelog) · from [[Releases/Lovable/lovable-2026-07-16-2026-07-16-04f2b906|Lovable updates — 2026-07-16]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -92,16 +95,16 @@ type: change
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Apps and Integrations
+## Nearby in Safety and Privacy
 
-- Earlier: 2026-07-16 · GitHub Copilot CLI · [[Changes/GitHub Copilot CLI/2026-07-16-16-apps-and-integrations-changes-in-v1-0-71|16 Apps and Integrations changes in v1.0.71]]
-- Later: 2026-07-16 · Raycast · [[Changes/Raycast/2026-07-16-2-apps-and-integrations-changes-in-raycast-macos-0-69|2 Apps and Integrations changes in Raycast macos 0.69]]
+- Earlier: 2026-07-16 · GitHub Copilot CLI · [[Changes/GitHub Copilot CLI/2026-07-16-2-safety-and-privacy-changes-in-v1-0-71|2 Safety and Privacy changes in v1.0.71]]
+- Later: 2026-07-16 · Raycast · [[Changes/Raycast/2026-07-16-apple-shortcuts-fixed-running-shortcuts-requiring-already-provided-automation-pe|Apple Shortcuts: Fixed running shortcuts requiring already provided automation permission]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 33d993aa174bd91d238f7cec81526a4c8b5779d15a80c0abe8dcec4b80a89930
+machine_hash: 7f64bd084654fe16f10118a90d247fca55a8ca3dcf6c6ebd48556352fd62e81e
 product: gemini-cli
 product_name: Gemini CLI
 record:
@@ -45,8 +45,8 @@ record:
   title: 2 Model Support changes in v0.53.0
   type: change
 related_changes:
-- '[[Changes/Open WebUI/2026-07-27-39-model-support-changes-in-v0-11-0|39 Model Support
-  changes in v0.11.0]]'
+- '[[Changes/Superwhisper/2026-07-27-new-cohere-transcribe-voice-model-on-device|New
+  Cohere Transcribe voice model (on-device)]]'
 - '[[Changes/Cline/2026-07-28-add-support-for-free-cline-models-shown-as-free-in-the-model-picker-with-a-dedic|Add
   support for free Cline models, shown as "(free)" in the model picker…]]'
 - '[[Changes/Dify/2026-07-28-6-model-support-changes-in-1-16-1|6 Model Support changes
@@ -62,6 +62,8 @@ type: change
 # 2 Model Support changes in v0.53.0
 
 **Gemini CLI** · 2026-07-28 · [[Themes/model-support|Model Support]] · Digest · [Official source](https://github.com/google-gemini/gemini-cli/releases/tag/v0.53.0) · from [[Releases/Gemini CLI/gemini-cli-2026-07-28-v0-53-0-github-361395136-ca91763a|Release v0.53.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -91,7 +93,7 @@ Source: https://github.com/google-gemini/gemini-cli/releases/tag/v0.53.0
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

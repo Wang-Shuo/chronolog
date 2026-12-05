@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 2e17954966ebb4a8a9ab8e2d879377d75fabab9ccfeab171fe8ac73abee59e6e
+machine_hash: c821e6f87eda1416a184aaf89e4cb0f163ce9998bcb0c353259f8d3bff3db196
 product: descript
 product_name: Descript
 record:
@@ -62,6 +62,8 @@ type: change
 # Transcription Glossary Support for Live Transcription
 
 **Descript** · 2021-01-28 · [[Themes/voice|Voice and Audio]] · [Official source](https://feedback.descript.com/changelog/transcription-glossary-support-for-live-transcription) · from [[Releases/Descript/descript-2021-01-28-601209bb7fee3248c40121c4-8eeebaa2|Transcription Glossary Support for Live Transcription]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -80,13 +82,13 @@ type: change
 ## Nearby in Voice and Audio
 
 - Earlier: 2020-12-17 · Descript · [[Changes/Descript/2020-12-17-descript-now-allows-you-to-add-uncommon-technical-or-commonly-misspelled-words-t|Transcription Glossary]]
-- Later: 2021-02-26 · Synthesia · [[Changes/Synthesia/2021-02-26-we-ve-released-text-overlays-shape-overlays-voice-only-clips-and-support-for-up|Add Text/Shape Overlays and Voice-only Clips!]]
+- Later: 2021-03-08 · Descript · [[Changes/Descript/2021-03-08-descript-now-allows-you-to-replace-filler-words-in-your-audio-and-video-with-a-g|Replace Filler Word with Gap Clip]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

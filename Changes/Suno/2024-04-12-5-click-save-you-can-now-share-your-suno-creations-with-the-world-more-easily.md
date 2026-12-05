@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: f8d586305160389e90ea565314775b8198851dcf4b8b4b6a2383c425537cff23
+machine_hash: 5986f4fb728f04427ce8245a80d02070589e3744acf649f00b22314501c692ab
 product: suno
 product_name: Suno
 record:
@@ -52,6 +52,7 @@ related_changes:
   default permissions and default themes]]'
 source_release: '[[Releases/Suno/suno-2024-04-12-e-profiles-1e03c03f|suno-2024-04-12-e-profiles-1e03c03f]]'
 source_type: suno_changelog
+superseded: true
 theme: collaboration
 title: 5️⃣ Click Save
 type: change

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 3d16f5a1be6ad3ab4ea16e71982430d3c2f942318599476c7d20d3cf014cb833
+machine_hash: 93b0cd5176655e8dbbace8ee37a3c1701aeb5c0482810dcc31eaeaffb90e75f6
 product: ollama
 product_name: Ollama
 record:
@@ -69,6 +69,8 @@ type: change
 # Faster prompt processing on Apple silicon for Gemma 4, Flint and Laguna models
 
 **Ollama** · 2026-10-27 · [[Themes/reliability-performance|Reliability and Performance]] · [Official source](https://github.com/ollama/ollama/releases/tag/v0.40.12) · from [[Releases/Ollama/ollama-2026-10-27-v0-40-12-github-424898500-14e64d40|v0.40.12]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -96,7 +98,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

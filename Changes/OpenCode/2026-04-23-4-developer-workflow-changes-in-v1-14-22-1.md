@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 40f03092be710dbf957a02cffed0fa2a13b6e0b43ad60bb3340f64da05685150
+machine_hash: d245e695378e7028c816b54b789e3a9be35b47d727f76391f39e5a79d679a911
 product: opencode
 product_name: OpenCode
 record:
@@ -47,8 +47,8 @@ record:
   title: 4 Developer Workflow changes in v1.14.22 + 1
   type: change
 related_changes:
-- '[[Changes/Gemini CLI/2026-04-23-3-developer-workflow-changes-in-v0-39-0|3 Developer
-  Workflow changes in v0.39.0]]'
+- '[[Changes/Gemini CLI/2026-04-23-use-macos-latest-large-runner-where-applicable-by-scidomino-in-https-github-com|use
+  macos-latest-large runner where applicable]]'
 - '[[Changes/GitHub Copilot CLI/2026-04-23-4-developer-workflow-changes-in-v1-0-35|4
   Developer Workflow changes in v1.0.35]]'
 - '[[Changes/OpenCode/2026-04-23-support-pull-diagnostics-from-lsp-servers-that-use-them|Support
@@ -64,6 +64,8 @@ type: change
 # 4 Developer Workflow changes in v1.14.22 + 1
 
 **OpenCode** · 2026-04-23 · [[Themes/developer-workflow|Developer Workflow]] · Digest · [Official source](https://opencode.ai/changelog/v1.14.22) · from [[Releases/OpenCode/opencode-2026-04-23-v1-14-22-f8578b78|v1.14.22 + 1]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -101,7 +103,7 @@ Source: https://opencode.ai/changelog/v1.14.22
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
+- Earliest classified record in the tracked set (unreviewed): 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

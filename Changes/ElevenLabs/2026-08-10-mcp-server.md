@@ -1,23 +1,13 @@
 ---
 card_id: elevenlabs-2026-08-10-fe22be
 date: '2026-08-10'
-description: 'ElevenLabs · 2026-08-10 · Apps and Integrations: [v0.12.2](https://github.com/elevenlabs/elevenlabs-mcp/releases/tag/v0.12.2)
-  - Fixed an issue with path…'
-diffusion:
-  first_in_tracked: '[[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If
-    you have a recording with each speaker with a different microphone, or saved…]]'
-  inference: No adoption, equivalence, or causation claim.
-  lag_days: 2796
-  relation: same-theme-chronology
-  role: later-observed
-  scope: tracked-products-only
-  theme: apps-integrations
-  tracked_products_count: 45
+description: 'ElevenLabs · 2026-08-10 · Other changes: [v0.12.2](https://github.com/elevenlabs/elevenlabs-mcp/releases/tag/v0.12.2)
+  - Fixed an issue with path traversal.'
 evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: ad9839886673e086e76dfb4ec81139f6332c5137fc60f0655cb8bfb71e3440af
+machine_hash: 2a96332027d2da0d7771963ae203d5b82f4466c3cece523076658fa921680cc3
 product: elevenlabs
 product_name: ElevenLabs
 record:
@@ -38,18 +28,14 @@ record:
   slug: mcp-server
   source_release: elevenlabs-2026-08-10-2026-08-10-3c63678b
   source_type: elevenlabs_changelog
-  theme: apps-integrations
+  theme: uncategorized
+  theme_resolution: semantic-boundary-review-v1
+  theme_review_reason: semantic boundary requires source-context review
   title: MCP Server
   type: change
-related_changes:
-- '[[Changes/Claude Code/2026-08-08-3-apps-and-integrations-changes-in-v2-1-225|3
-  Apps and Integrations changes in v2.1.225]]'
-- '[[Changes/Cline/2026-08-09-2-apps-and-integrations-changes-in-v4-1-7|2 Apps and
-  Integrations changes in v4.1.7]]'
-- '[[Changes/ElevenLabs/2026-08-10-sdk-releases|SDK Releases]]'
 source_release: '[[Releases/ElevenLabs/elevenlabs-2026-08-10-2026-08-10-3c63678b|elevenlabs-2026-08-10-2026-08-10-3c63678b]]'
 source_type: elevenlabs_changelog
-theme: apps-integrations
+theme: uncategorized
 title: MCP Server
 type: change
 ---
@@ -57,7 +43,7 @@ type: change
 <!-- chronolog:begin region="header" -->
 # MCP Server
 
-**ElevenLabs** · 2026-08-10 · [[Themes/apps-integrations|Apps and Integrations]] · Launch · [Official source](https://elevenlabs.io/docs/changelog/2026/8/10) · from [[Releases/ElevenLabs/elevenlabs-2026-08-10-2026-08-10-3c63678b|ElevenLabs updates — 2026-08-10]]
+**ElevenLabs** · 2026-08-10 · Other changes · Launch · [Official source](https://elevenlabs.io/docs/changelog/2026/8/10) · from [[Releases/ElevenLabs/elevenlabs-2026-08-10-2026-08-10-3c63678b|ElevenLabs updates — 2026-08-10]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -70,24 +56,18 @@ type: change
 ## Also in this release
 
 - [[Changes/ElevenLabs/2026-08-10-python-sdk|Python SDK]] · Voice and Audio
-- [[Changes/ElevenLabs/2026-08-10-sdk-releases|SDK Releases]] · Apps and Integrations
 - [[Changes/ElevenLabs/2026-08-10-dubbing-v2-api|Dubbing v2 API]] · Voice and Audio
 - [[Changes/ElevenLabs/2026-08-10-javascript-sdk|JavaScript SDK]] · Voice and Audio
-- [[Changes/ElevenLabs/2026-08-10-android-sdk|Android SDK]] · Mobile and Desktop
+- [[Changes/ElevenLabs/2026-08-10-android-sdk|Android SDK]] · Voice and Audio
 - [[Changes/ElevenLabs/2026-08-10-voices|Voices]] · Voice and Audio
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Apps and Integrations
 
-- Earlier: 2026-08-09 · Cline · [[Changes/Cline/2026-08-09-2-apps-and-integrations-changes-in-v4-1-7|2 Apps and Integrations changes in v4.1.7]]
-- Later: 2026-08-10 · GitHub Copilot CLI · [[Changes/GitHub Copilot CLI/2026-08-10-3-apps-and-integrations-changes-in-v1-0-79|3 Apps and Integrations changes in v1.0.79]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
-## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

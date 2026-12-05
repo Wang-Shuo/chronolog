@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: b76fbb19a8575fa7c3fb8c4e95c8aa810ac405a4c66218326e827d7bd0399482
+machine_hash: 48cf56de937e6ab00c4d69607378700f1416720164de5da48a4caea9db0bbd1d
 product: opencode
 product_name: OpenCode
 record:
@@ -60,6 +60,8 @@ type: change
 # Core Fixed the HTTP API OpenAPI document route
 
 **OpenCode** · 2026-05-09 · [[Themes/file-data|Files and Data]] · [Official source](https://opencode.ai/changelog/v1.14.44) · from [[Releases/OpenCode/opencode-2026-05-09-v1-14-44-6cb8a034|v1.14.44 + 2]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -92,7 +94,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-in-document-export-there-s-a-field-where-the-user-can-add-the-number-of-seconds|Timecode offset]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-in-document-export-there-s-a-field-where-the-user-can-add-the-number-of-seconds|Timecode offset]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

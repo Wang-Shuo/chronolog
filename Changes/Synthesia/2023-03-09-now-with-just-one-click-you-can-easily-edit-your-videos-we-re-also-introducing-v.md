@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: ed3796436df843ee522be286027e7e90db9f32e8f9ff8b1ca4b4c398962b56e3
+machine_hash: 7a400e5cfecaefc8748b1da63bc6846ece972422ae76ba35ad2e14c856e1e1e8
 product: synthesia
 product_name: Synthesia
 record:
@@ -61,6 +61,8 @@ type: change
 # The EDIT Button is here!
 
 **Synthesia** · 2023-03-09 · [[Themes/multimodal|Multimodal Input]] · [Official source](https://www.synthesia.io/updates/the-edit-button-is-here) · from [[Releases/Synthesia/synthesia-2023-03-09-https-www-synthesia-io-updates-the-edit-button-is-here-c356a57e|The EDIT Button is here!]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -83,7 +85,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

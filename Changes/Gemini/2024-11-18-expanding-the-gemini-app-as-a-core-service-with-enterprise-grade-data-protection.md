@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: expansion
-machine_hash: e70f0410edda7541d60fa10efb3fc9a4cec865da67e607f8cbbde90819203c44
+machine_hash: 41cb93478b83819afdc108997437763637da5d06ba2abf52f5cc5e9c6616993d
 product: gemini
 product_name: Gemini
 record:
@@ -64,6 +64,8 @@ type: change
 # Expanding the Gemini app as a core service with enterprise-grade data protection…
 
 **Gemini** · 2024-11-18 · [[Themes/safety-privacy|Safety and Privacy]] · Expansion · [Official source](https://gemini.google/us/release-notes/?hl=en) · from [[Releases/Gemini/gemini-2024-11-18-2024-11-18-53b5dc98|Gemini updates — 2024-11-18]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -88,7 +90,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

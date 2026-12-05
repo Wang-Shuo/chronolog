@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 70ad073b97619ac4140e8b29222800778acee4f8c3d3727dea32bcc83690c862
+machine_hash: 3b9432dd0b873a89fd491934e4033cd109d98e8b93f52a107efed1576c385df2
 product: midjourney
 product_name: Midjourney
 record:
@@ -68,6 +68,8 @@ type: change
 # These videos are even more wonky and messed up than the last bunch
 
 **Midjourney** · 2025-06-13 · [[Themes/model-support|Model Support]] · [Official source](https://updates.midjourney.com/video-rating-party-round-2/) · from [[Releases/Midjourney/midjourney-2025-06-13-https-updates-midjourney-com-video-rating-party-round-2-dd82829b|Video rating party! Round 2]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -96,7 +98,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

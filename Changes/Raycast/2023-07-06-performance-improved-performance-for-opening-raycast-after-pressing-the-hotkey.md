@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 6426a2c60d8cc5a192952b1b4b978f6ef47d887aff3c18dc0c57f71595d2c48a
+machine_hash: c9d961f40fcebeb2de993239fee1f5813b83605e744f9eb25886524b15d20435
 product: raycast
 product_name: Raycast
 record:
@@ -70,6 +70,8 @@ type: change
 # Performance: Improved performance for opening Raycast after pressing the hotkey
 
 **Raycast** · 2023-07-06 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://www.raycast.com/changelog/macos-v1/1-55-0) · from [[Releases/Raycast/raycast-2023-07-06-macos-v1-1-55-0-e602fe8d|Raycast macos-v1 1.55.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -97,7 +99,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

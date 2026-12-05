@@ -1,24 +1,23 @@
 ---
 card_id: windsurf-2026-08-21-bbd69b
 date: '2026-08-21'
-description: 'Windsurf · 2026-08-21 · Mobile and Desktop: The Agent Command Center
-  now follows whichever space is selected instead of being tied to one folder, converts
-  an…'
+description: 'Windsurf · 2026-08-21 · Enterprise and Administration: The Agent Command
+  Center now follows whichever space is selected instead of being tied to one folder…'
 diffusion:
-  first_in_tracked: '[[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command
-    + R to insert a speaker label (ctrl + R on Windows)]]'
+  first_in_tracked: '[[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export
+    members as CSV (for Enterprise Plans) Quickly download a list of the people…]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 2840
+  lag_days: 2411
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
-  theme: mobile-desktop
+  theme: enterprise-admin
   tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: launch
-machine_hash: d0e854ddd3831b6c6795a570ff1b62d471b463848777033589610e4d2def4c9e
+machine_hash: 99021b75c72e95750427abeeedd8c2ca5f171a2d147902cb999bcbf7ec8aa75d
 product: windsurf
 product_name: Windsurf
 record:
@@ -69,19 +68,19 @@ record:
   slug: devin-desktop
   source_release: windsurf-2026-08-21-v3-8-20-0d306190
   source_type: windsurf_changelog
-  theme: mobile-desktop
+  theme: enterprise-admin
+  theme_resolution: semantic-boundary-review-v1
   title: Devin Desktop
   type: change
 related_changes:
-- '[[Changes/Claude Code/2026-08-21-windows-cross-session-messaging-is-now-available-so-claude-code-sessions-across|Windows:
-  cross-session messaging is now available, so Claude Code sessions across…]]'
-- '[[Changes/Ollama/2026-08-21-developers-can-now-easily-configure-claude-desktop-to-seamlessly-work-with-ollam|Developers
-  can now easily configure Claude Desktop to seamlessly work with Ollama…]]'
-- '[[Changes/OpenCode/2026-08-21-desktop-register-the-archive-session-command-in-both-desktop-layouts|Desktop
-  Register the archive session command in both desktop layouts]]'
+- '[[Changes/Devin/2026-08-21-replace-secret-values-in-place|Replace Secret Values
+  in Place]]'
+- '[[Changes/Replit/2026-08-21-teams-and-enterprise|Teams and Enterprise]]'
+- '[[Changes/Replit/2026-08-21-control-agent-models-across-workspaces|Control Agent
+  models across Workspaces]]'
 source_release: '[[Releases/Windsurf/windsurf-2026-08-21-v3-8-20-0d306190|windsurf-2026-08-21-v3-8-20-0d306190]]'
 source_type: windsurf_changelog
-theme: mobile-desktop
+theme: enterprise-admin
 title: Devin Desktop
 type: change
 ---
@@ -89,7 +88,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # Devin Desktop
 
-**Windsurf** · 2026-08-21 · [[Themes/mobile-desktop|Mobile and Desktop]] · Launch · [Official source](https://docs.devin.ai/desktop/changelog#v3-8-20) · from [[Releases/Windsurf/windsurf-2026-08-21-v3-8-20-0d306190|v3.8.20]]
+**Windsurf** · 2026-08-21 · [[Themes/enterprise-admin|Enterprise and Administration]] · Launch · [Official source](https://docs.devin.ai/desktop/changelog#v3-8-20) · from [[Releases/Windsurf/windsurf-2026-08-21-v3-8-20-0d306190|v3.8.20]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -123,16 +124,16 @@ type: change
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Mobile and Desktop
+## Nearby in Enterprise and Administration
 
-- Earlier: 2026-08-21 · OpenCode · [[Changes/OpenCode/2026-08-21-desktop-register-the-archive-session-command-in-both-desktop-layouts|Desktop Register the archive session command in both desktop layouts]]
-- Later: 2026-08-21 · Wispr Flow · [[Changes/Wispr Flow/2026-08-21-quality-of-life-improvements-desktop|Quality-of-Life Improvements (Desktop)]]
+- Earlier: 2026-08-21 · Replit · [[Changes/Replit/2026-08-21-control-agent-models-across-workspaces|Control Agent models across Workspaces]]
+- Later: 2026-08-21 · Wispr Flow · [[Changes/Wispr Flow/2026-08-21-for-teams-enterprise-desktop|For Teams & Enterprise (Desktop)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

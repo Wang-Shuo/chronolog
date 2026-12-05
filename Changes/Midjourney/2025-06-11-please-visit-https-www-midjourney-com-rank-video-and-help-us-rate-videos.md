@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 14a35e822a983a49c9cbe97475d6dcc63970263a536e3d5286575a39b9b444d9
+machine_hash: e1e42f11d159ef2a9985a655964775a517f66f94b1773e102bb391b87ccf788f
 product: midjourney
 product_name: Midjourney
 record:
@@ -59,6 +59,8 @@ type: change
 # Please visit https://www.midjourney.com/rank-video and help us rate videos
 
 **Midjourney** · 2025-06-11 · [[Themes/multimodal|Multimodal Input]] · [Official source](https://updates.midjourney.com/video-rating-party-1/) · from [[Releases/Midjourney/midjourney-2025-06-11-https-updates-midjourney-com-video-rating-party-1-f4fcc445|Video rating party! Round 1]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -85,7 +87,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

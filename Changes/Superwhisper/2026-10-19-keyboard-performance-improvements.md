@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 30431f6a73d95c83c8b04ebdc845ef97a4dbf61771e5e7b9cee281724e51ed98
+machine_hash: 646302e13b4570321f66d8fc39c427230cf4e8396c7e8e674c436627a0462d44
 product: superwhisper
 product_name: Superwhisper
 record:
@@ -40,8 +40,8 @@ record:
   title: Keyboard performance improvements
   type: change
 related_changes:
-- '[[Changes/Raycast/2026-10-16-4-reliability-and-performance-changes-in-raycast-windows-2-8|4
-  Reliability and Performance changes in Raycast windows 2.8]]'
+- '[[Changes/Raycast/2026-10-16-lighter-at-startup-raycast-uses-about-20-less-memory-at-launch-and-starts-faster-bbc58a|Lighter
+  at startup : Raycast uses about 20% less memory at launch and starts faster]]'
 - '[[Changes/Claude Code/2026-10-19-2-reliability-and-performance-changes-in-v2-1-304|2
   Reliability and Performance changes in v2.1.304]]'
 - '[[Changes/Notion/2026-10-19-they-can-work-on-tasks-for-up-to-24-hours-and-chats-load-up-to-50-faster-on-mobi|They
@@ -57,6 +57,8 @@ type: change
 # Keyboard performance improvements
 
 **Superwhisper** · 2026-10-19 · [[Themes/reliability-performance|Reliability and Performance]] · [Official source](https://superwhisper.com/changelog?platform=ios) · from [[Releases/Superwhisper/superwhisper-2026-10-19-ios-2-26-b66d91ec|Superwhisper iOS 2.26]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -79,7 +81,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

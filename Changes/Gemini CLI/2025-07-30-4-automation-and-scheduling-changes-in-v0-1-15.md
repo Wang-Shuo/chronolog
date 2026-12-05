@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 42a30d2346ac0f60182be8ccfc60d05f226c3ea8a78921cd4d1c0ed4081c03c2
+machine_hash: 8d8a8ab920957fe96a390cc938db043e8360cbc2fe681d7faca9226017bdfc61
 product: gemini-cli
 product_name: Gemini CLI
 record:
@@ -48,12 +48,12 @@ record:
   title: 4 Automation and Scheduling changes in v0.1.15
   type: change
 related_changes:
+- '[[Changes/Cline/2025-07-22-automate-announcement-display-for-major-minor-releases-by-kvyb-in-https-github-c|automate
+  announcement display for major.minor releases]]'
 - '[[Changes/Gemini CLI/2025-07-25-4-automation-and-scheduling-changes-in-v0-1-14|4
   Automation and Scheduling changes in v0.1.14]]'
 - '[[Changes/Midjourney/2025-07-25-to-make-a-looping-video-use-loop-in-the-prompt|To
   make a looping video, use --loop in the prompt]]'
-- '[[Changes/Granola/2025-07-28-granola-is-now-connected-with-zapier-so-you-can-connect-your-notes-to-over-8-000|Your
-  meeting notes, now connected with 8,000+ apps]]'
 source_release: '[[Releases/Gemini CLI/gemini-cli-2025-07-30-v0-1-15-github-236146632-10a2efdb|gemini-cli-2025-07-30-v0-1-15-github-236146632-10a2efdb]]'
 source_type: github_releases
 theme: automation-scheduling
@@ -65,6 +65,8 @@ type: change
 # 4 Automation and Scheduling changes in v0.1.15
 
 **Gemini CLI** · 2025-07-30 · [[Themes/automation-scheduling|Automation and Scheduling]] · Digest · [Official source](https://github.com/google-gemini/gemini-cli/releases/tag/v0.1.15) · from [[Releases/Gemini CLI/gemini-cli-2025-07-30-v0-1-15-github-236146632-10a2efdb|Release v0.1.15]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -88,7 +90,6 @@ Source: https://github.com/google-gemini/gemini-cli/releases/tag/v0.1.15
 - [[Changes/Gemini CLI/2025-07-30-run-model-availability-check-in-the-background-to-speed-up-startup-by-sandytao52|Run model availability check in the background to speed up startup]] · Reliability and Performance
 - [[Changes/Gemini CLI/2025-07-30-5-account-and-access-changes-in-v0-1-15|5 Account and Access changes in v0.1.15]] · Account and Access
 - [[Changes/Gemini CLI/2025-07-30-19-editor-experience-changes-in-v0-1-15|19 Editor Experience changes in v0.1.15]] · Editor Experience
-- [[Changes/Gemini CLI/2025-07-30-2-context-window-changes-in-v0-1-15|2 Context Window changes in v0.1.15]] · Context Window
 - [[Changes/Gemini CLI/2025-07-30-19-apps-and-integrations-changes-in-v0-1-15|19 Apps and Integrations changes in v0.1.15]] · Apps and Integrations
 - [[Changes/Gemini CLI/2025-07-30-2-interface-experience-changes-in-v0-1-15|2 Interface Experience changes in v0.1.15]] · Interface Experience
 - [[Changes/Gemini CLI/2025-07-30-6-agent-mode-changes-in-v0-1-15|6 Agent Mode changes in v0.1.15]] · Agent Mode
@@ -97,19 +98,20 @@ Source: https://github.com/google-gemini/gemini-cli/releases/tag/v0.1.15
 - [[Changes/Gemini CLI/2025-07-30-feat-memory-make-directory-search-limit-on-memory-discovery-configurable-with-se|feat(memory): make directory search limit on memory discovery configurable…]] · Memory and Personalization
 - [[Changes/Gemini CLI/2025-07-30-2-mobile-and-desktop-changes-in-v0-1-15|2 Mobile and Desktop changes in v0.1.15]] · Mobile and Desktop
 - [[Changes/Gemini CLI/2025-07-30-66-other-changes-in-v0-1-15|66 other changes in v0.1.15]] · Other changes
+- [[Changes/Gemini CLI/2025-07-30-2-context-window-changes-in-v0-1-15|2 other changes in v0.1.15]] · Other changes
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Automation and Scheduling
 
-- Earlier: 2025-07-28 · Granola · [[Changes/Granola/2025-07-28-granola-is-now-connected-with-zapier-so-you-can-connect-your-notes-to-over-8-000|Your meeting notes, now connected with 8,000+ apps]]
+- Earlier: 2025-07-25 · Midjourney · [[Changes/Midjourney/2025-07-25-to-make-a-looping-video-use-loop-in-the-prompt|To make a looping video, use --loop in the prompt]]
 - Later: 2025-08-02 · Gemini CLI · [[Changes/Gemini CLI/2025-08-02-5-automation-and-scheduling-changes-in-v0-1-16|5 Automation and Scheduling changes in v0.1.16]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-change-gain-with-volume-automation|Change gain, with volume automation]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-change-gain-with-volume-automation|Change gain, with volume automation]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

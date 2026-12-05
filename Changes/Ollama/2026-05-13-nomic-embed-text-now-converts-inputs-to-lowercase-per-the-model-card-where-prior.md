@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: f8271954b8fa4234970afaab7c2ee38ecf17fcf20b76f21665ea10efe9f705d9
+machine_hash: 8b10a8f91316a53c6cdf9942e87b0807a3dc1508456b4d11e7cad057550d8d0e
 product: ollama
 product_name: Ollama
 record:
@@ -62,6 +62,8 @@ type: change
 # `nomic-embed-text` now converts inputs to lowercase per the model card where prior…
 
 **Ollama** · 2026-05-13 · [[Themes/model-support|Model Support]] · [Official source](https://github.com/ollama/ollama/releases/tag/v0.30.0) · from [[Releases/Ollama/ollama-2026-05-13-v0-30-0-github-318756375-d8b4dd12|v0.30.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -88,7 +90,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -7,7 +7,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 0e1ae080e863303fb4db74cbc951cb7ad8ef0a1774ed945a8e622148436423f3
+machine_hash: c19baacc6162bae3f2fca81ab6eb9f853b3f6d9c35cbf959817bc493bfe2bafa
 product: lovable
 product_name: Lovable
 record:
@@ -56,7 +56,7 @@ type: change
 <!-- chronolog:begin region="context" -->
 ## Also in this release
 
-- [[Changes/Lovable/2025-08-11-lovable-business-plan|Lovable Business plan]] · Enterprise and Administration
+- [[Changes/Lovable/2025-08-11-lovable-business-plan|Lovable Business plan]] · Safety and Privacy
 - [[Changes/Lovable/2025-08-11-project-invites-workflow|Project invites workflow]] · Collaboration
 - [[Changes/Lovable/2025-08-11-real-time-analytics-on-your-lovable-apps|Real-time analytics on your Lovable apps]] · Apps and Integrations
 - [[Changes/Lovable/2025-08-11-visual-edits-v2|Visual edits v2]] · Reliability and Performance

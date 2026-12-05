@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 5108abca899b35b3c6f0938526245d3ebf9a463547734d9cd1868633fd1ab53e
+machine_hash: 2cb8d2aff3b54ccd5846e8c034dc669584845f6269e0c417303542f44324e4fb
 product: descript
 product_name: Descript
 record:
@@ -65,6 +65,8 @@ type: change
 # Import media from a YouTube and GIPHY
 
 **Descript** · 2024-06-04 · [[Themes/multimodal|Multimodal Input]] · Launch · [Official source](https://feedback.descript.com/changelog/descript-season-6-release-version-91) · from [[Releases/Descript/descript-2024-06-04-665e365f94fa1d97d3fc73dc-63f9523b|Descript Season 6 - Release Version 91]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -76,11 +78,11 @@ type: change
 <!-- chronolog:begin region="context" -->
 ## Also in this release
 
-- [[Changes/Descript/2024-06-04-what-s-moving-where-a-high-level-overview|What’s Moving Where?]] · Interface Experience
+- [[Changes/Descript/2024-06-04-what-s-moving-where-a-high-level-overview|What’s Moving Where?]] · Files and Data
 - [[Changes/Descript/2024-06-04-sound-good|Sound Good]] · Voice and Audio
 - [[Changes/Descript/2024-06-04-publish-to-google-drive|Publish to Google Drive]] · Collaboration
 - [[Changes/Descript/2024-06-04-introducing-underlord|Introducing Underlord]] · Interface Experience
-- [[Changes/Descript/2024-06-04-music|Music]] · Music Generation
+- [[Changes/Descript/2024-06-04-music|Music]] · Files and Data
 - [[Changes/Descript/2024-06-04-the-new-and-improved-sidebar|The new and improved sidebar]] · Interface Experience
 - [[Changes/Descript/2024-06-04-layer|Layer]] · Voice and Audio
 - [[Changes/Descript/2024-06-04-canvas-selection-tools-and-improved-toolbars|Canvas selection tools and improved toolbars]] · Files and Data
@@ -96,13 +98,13 @@ type: change
 ## Nearby in Multimodal Input
 
 - Earlier: 2024-05-08 · Raycast · [[Changes/Raycast/2024-05-08-open-camera-added-a-setting-to-exclude-wallpaper-from-the-photo|Open Camera: Added a setting to exclude wallpaper from the photo]]
-- Later: 2024-06-06 · Superwhisper · [[Changes/Superwhisper/2024-06-06-new-super-mode-experimental-still-see-launch-video|New Super mode (experimental still - see launch video)]]
+- Later: 2024-06-19 · Raycast · [[Changes/Raycast/2024-06-19-calendar-you-can-now-join-facetime-and-chorus-ai-video-meetings-right-from-rayca|Calendar: You can now join FaceTime and chorus.ai video meetings right from Raycast]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

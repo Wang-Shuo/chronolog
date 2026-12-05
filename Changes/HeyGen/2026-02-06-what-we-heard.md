@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: pricing
-machine_hash: 526219705ff35bddbd4043ad4ca1589f6a1ebd1b3fc9c6f7ac59177e28c565c5
+machine_hash: 5e9b60ba98ad64b751f58f195fbb5a68c51aeee711333c8fcb34de3335badd8b
 product: heygen
 product_name: HeyGen
 record:
@@ -64,6 +64,8 @@ type: change
 # What we heard
 
 **HeyGen** · 2026-02-06 · [[Themes/pricing-model|Pricing Model]] · Pricing · [Official source](https://heygen.noticeable.news/publications/updates-to-premium-features-and-credits) · from [[Releases/HeyGen/heygen-2026-02-06-https-heygen-noticeable-news-publications-updates-to-premium-fea-0e6f4b88|Updates to premium features and credits]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -98,7 +100,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

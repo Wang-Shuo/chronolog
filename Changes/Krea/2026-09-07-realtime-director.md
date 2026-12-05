@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: cabf6d38bafb70fa2fe3fafa0e02376e8ccd4e85a13212c2d8e597f7522ca486
+machine_hash: cdbc2fe49bc3748b64addb197d1c71bae9e8de73592db7bd3f213df4d5f2d888
 product: krea
 product_name: Krea
 record:
@@ -76,6 +76,8 @@ type: change
 # Realtime Director
 
 **Krea** · 2026-09-07 · [[Themes/multimodal|Multimodal Input]] · Launch · [Official source](https://www.krea.ai/docs/changelog) · from [[Releases/Krea/krea-2026-09-07-2026-09-07-realtime-director-soft-launch-upfront-compute-estimat-91ee6ead|Realtime Director soft launch, upfront compute estimates, SSO auto-join, and a sign-in fix]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -110,7 +112,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

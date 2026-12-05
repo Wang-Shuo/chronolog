@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 9a2511064484dcf54aa6cad8bdbed3ac667aded4fa2ef251cd0470e51ef42950
+machine_hash: da14b08bc4e0bf4b37b38d7964d13e719d4910c7540373ad36662abbda30ba01
 product: midjourney
 product_name: Midjourney
 record:
@@ -59,6 +59,8 @@ type: change
 # we’re releasing V6.1 of our Midjourney Image Model today!
 
 **Midjourney** · 2024-07-30 · [[Themes/model-support|Model Support]] · Launch · [Official source](https://updates.midjourney.com/version-6-1/) · from [[Releases/Midjourney/midjourney-2024-07-30-https-updates-midjourney-com-version-6-1-50c9fddc|Version 6.1]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -84,7 +86,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

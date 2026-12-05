@@ -8,7 +8,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 264b2f0f02aee54a10d53ce37fb82c0076012108bee7a4343f5e98b644949269
+machine_hash: 5aff22a788d3298ae50c9cc386aded2b6640b4880372a3b4ca1c4aedf2c4b256
 product: raycast
 product_name: Raycast
 record:
@@ -78,7 +78,7 @@ Source: https://www.raycast.com/changelog/windows/0-20
 
 - [[Changes/Raycast/2025-03-27-you-can-now-customise-the-emoji-picker-s-columns-primary-action-and-skin-tone-th|Customise the Emoji Picker’s columns, primary action, and skin tone through…]] · Interface Experience
 - [[Changes/Raycast/2025-03-27-you-can-now-assign-a-hotkey-to-any-command-not-just-applications|Assign a hotkey to any command, not just applications]] · Interface Experience
-- [[Changes/Raycast/2025-03-27-there-is-now-a-new-quick-open-command-that-opens-any-url-passed-to-root-search|There is now a new Quick Open command that opens any URL passed to root search]] · Developer Workflow
+- [[Changes/Raycast/2025-03-27-there-is-now-a-new-quick-open-command-that-opens-any-url-passed-to-root-search|There is now a new Quick Open command that opens any URL passed to root search]] · Interface Experience
 - [[Changes/Raycast/2025-03-27-there-are-new-system-commands-for-controlling-audio-playback|There are new system commands for controlling audio playback]] · Voice and Audio
 - [[Changes/Raycast/2025-03-27-you-can-now-find-a-check-for-updates-button-inside-about-settings|Find a Check For Updates button inside About settings]] · Other changes
 <!-- chronolog:end -->

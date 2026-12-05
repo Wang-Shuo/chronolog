@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: c10c45ed4829973226f652b5f7df404ad06b88028a661202a8a4e930530bdef7
+machine_hash: 44d777e181773bb917767185695d7a82e508c69208640f69052ca93e5d68bb9a
 product: replit
 product_name: Replit
 record:
@@ -63,6 +63,8 @@ type: change
 # Faster slide import and export
 
 **Replit** · 2026-06-12 · [[Themes/reliability-performance|Reliability and Performance]] · [Official source](https://docs.replit.com/updates/2026/06/12/changelog) · from [[Releases/Replit/replit-2026-06-12-2026-06-12-d92f034f|Replit updates — 2026-06-12]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -78,7 +80,6 @@ type: change
 
 - [[Changes/Replit/2026-06-12-block-malicious-packages-with-package-firewall|Block malicious packages with Package Firewall]] · Agent Mode
 - [[Changes/Replit/2026-06-12-customize-agent-with-workspace-instructions-and-skills|Customize Agent with workspace instructions and skills]] · Agent Mode
-- [[Changes/Replit/2026-06-12-agent|Agent]] · Agent Mode
 - [[Changes/Replit/2026-06-12-choose-which-production-alerts-reach-your-inbox|Choose which production alerts reach your inbox]] · Safety and Privacy
 - [[Changes/Replit/2026-06-12-add-visual-references-when-you-generate-media-on-canvas|Add visual references when you generate media on Canvas]] · Files and Data
 - [[Changes/Replit/2026-06-12-security|Security]] · Safety and Privacy
@@ -94,7 +95,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

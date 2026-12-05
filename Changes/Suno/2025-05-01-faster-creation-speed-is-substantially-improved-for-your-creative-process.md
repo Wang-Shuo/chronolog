@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: bf5121ae024a4fb502a349c1ed4fddfe93f6502a755fdadd0c7282f001bf94ad
+machine_hash: 314d577683bd27dc01b12f93009799d48bf12949e414b19e9ef1bc78ea5b3565
 product: suno
 product_name: Suno
 record:
@@ -57,6 +57,8 @@ type: change
 # Faster creation — Speed is substantially improved for your creative process
 
 **Suno** · 2025-05-01 · [[Themes/reliability-performance|Reliability and Performance]] · [Official source](https://suno.com/release-notes/v4-5-levels-up-creativity) · from [[Releases/Suno/suno-2025-05-01-e-v4-5-levels-up-creativity-c1350db5|v4.5 levels up creativity. 🔥]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -81,7 +83,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

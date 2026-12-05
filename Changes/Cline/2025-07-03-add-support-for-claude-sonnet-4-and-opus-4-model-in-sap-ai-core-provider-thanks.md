@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 86d1483d77afd6742b7b64acd3d4d97746f9180cff23b5bf2e6109cbb22133be
+machine_hash: f8cb66264bfb6e9db16c1eacbf25819a4d5cf089e627da3d05169eb1c592fe7a
 product: cline
 product_name: Cline
 record:
@@ -46,8 +46,8 @@ record:
   title: Add support for Claude Sonnet 4 and Opus 4 model in SAP AI Core provider…
   type: change
 related_changes:
-- '[[Changes/Gemini CLI/2025-07-02-2-model-support-changes-in-v0-1-9|2 Model Support
-  changes in v0.1.9]]'
+- '[[Changes/Dify/2025-07-02-4-model-support-changes-in-1-5-1|4 Model Support changes
+  in 1.5.1]]'
 - '[[Changes/Ollama/2025-07-02-the-directory-in-which-models-are-stored-can-now-be-modified-this-allows-models|The
   directory in which models are stored can now be modified!]]'
 - '[[Changes/OpenHands/2025-07-02-updating-llm-settings-are-now-applied-to-existing-conversations-after-stopping-a|Updating
@@ -63,6 +63,8 @@ type: change
 # Add support for Claude Sonnet 4 and Opus 4 model in SAP AI Core provider…
 
 **Cline** · 2025-07-03 · [[Themes/model-support|Model Support]] · [Official source](https://github.com/cline/cline/releases/tag/v3.18.2) · from [[Releases/Cline/cline-2025-07-03-v3-18-2-github-229613422-5a13c7ba|v3.18.2]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,7 +89,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

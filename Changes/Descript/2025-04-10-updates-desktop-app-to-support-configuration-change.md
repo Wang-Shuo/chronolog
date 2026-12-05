@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: e32e2205359560d4fa274a8359190c3f73fd5fe69ff7df038dd98f2493e09fea
+machine_hash: 2598805cad95cbb8d8cb839467ba64a59095e15f9814f9a8e69e4abba289aecf
 product: descript
 product_name: Descript
 record:
@@ -60,6 +60,8 @@ type: change
 # Updates desktop app to support configuration change
 
 **Descript** · 2025-04-10 · [[Themes/mobile-desktop|Mobile and Desktop]] · [Official source](https://feedback.descript.com/changelog/patch-release-11202) · from [[Releases/Descript/descript-2025-04-10-67f8519c8ffb1416956dbeb4-aaa05150|Patch Release 112.0.2]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -82,7 +84,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: b584a2c25af29793818bd1cd1fb3b01b8e91190c322d68ff959261da53743aa6
+machine_hash: 5cd9f6772cc2596476cdd7577c9c84fb55bdd7a21d45d5d74808b9df02bfb1f4
 product: openhands
 product_name: OpenHands
 record:
@@ -42,8 +42,8 @@ record:
   title: 'feat(desktop): universal macOS DMG with per-arch bundled runtimes'
   type: change
 related_changes:
-- '[[Changes/Microsoft 365 Copilot/2026-09-23-delegate-complex-work-with-copilot-cowork-android-windows-ios-mac-web-microsoft|Delegate
-  complex work with Copilot Cowork Android, Windows, iOS, Mac…]]'
+- '[[Changes/Microsoft 365 Copilot/2026-09-23-additional-outlook-triage-actions-in-copilot-android-windows-ios-mac-web-microso|Additional
+  Outlook triage actions in Copilot Android, Windows, iOS, Mac…]]'
 - '[[Changes/Microsoft 365 Copilot/2026-09-23-carplay-support-for-the-microsoft-copilot-app-ios-microsoft-365-copilot-app|CarPlay
   support for the Microsoft Copilot app iOS (Microsoft 365 Copilot app)]]'
 - '[[Changes/OpenClaw/2026-09-23-16-mobile-and-desktop-changes-in-v2026-9-6|16 Mobile
@@ -59,6 +59,8 @@ type: change
 # feat(desktop): universal macOS DMG with per-arch bundled runtimes
 
 **OpenHands** · 2026-09-23 · [[Themes/mobile-desktop|Mobile and Desktop]] · [Official source](https://github.com/OpenHands/OpenHands/releases/tag/v1.23.0) · from [[Releases/OpenHands/openhands-2026-09-23-v1-23-0-github-394895769-626c8feb|v1.23.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -85,7 +87,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

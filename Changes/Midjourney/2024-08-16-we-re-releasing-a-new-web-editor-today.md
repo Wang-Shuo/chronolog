@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: ba85f4481639c6ba2fc97451cbfda1d141a3bf2c3c550cc0630adf0f00bde96a
+machine_hash: c3203bda1f77c73c427b209e86356de4ecd9f9f7d92c90596e57c982743a71b6
 product: midjourney
 product_name: Midjourney
 record:
@@ -64,6 +64,8 @@ type: change
 # We're releasing a new web editor today!
 
 **Midjourney** · 2024-08-16 · [[Themes/editor-experience|Editor Experience]] · Launch · [Official source](https://updates.midjourney.com/image-editor/) · from [[Releases/Midjourney/midjourney-2024-08-16-https-updates-midjourney-com-image-editor-86125a58|Image Editor and More]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,7 +88,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

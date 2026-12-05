@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 000c2eeb21e5287a675341b266e1eaa053f59c8ab862a3bbd07e6e8b19c694e2
+machine_hash: e5ae612c4d94ea9986320a3b9923eba6ac1663367a2f6ce06838b4b437dbfa17
 product: raycast
 product_name: Raycast
 record:
@@ -60,6 +60,8 @@ type: change
 # 2 Interface Experience changes in Raycast macos-v1 1.34.0
 
 **Raycast** · 2022-05-04 · [[Themes/interface-experience|Interface Experience]] · Digest · [Official source](https://www.raycast.com/changelog/macos-v1/1-34-0) · from [[Releases/Raycast/raycast-2022-05-04-macos-v1-1-34-0-5f6dae84|Raycast macos-v1 1.34.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -77,7 +79,7 @@ Source: https://www.raycast.com/changelog/macos-v1/1-34-0
 
 - [[Changes/Raycast/2022-05-04-emoji-search|Emoji Search]] · Files and Data
 - [[Changes/Raycast/2022-05-04-added-a-new-action-to-annotate-images-with-cleanshot-x-in-the-search-screenshots|Added a new action to annotate images with CleanShot X in the Search Screenshots…]] · Developer Workflow
-- [[Changes/Raycast/2022-05-04-raycast-for-teams-beta|Raycast for Teams (Beta)]] · Collaboration
+- [[Changes/Raycast/2022-05-04-raycast-for-teams-beta|Raycast for Teams (Beta)]] · Reliability and Performance
 - [[Changes/Raycast/2022-05-04-3-other-changes-in-raycast-macos-v1-1-34-0|3 other changes in Raycast macos-v1 1.34.0]] · Other changes
 <!-- chronolog:end -->
 
@@ -85,13 +87,13 @@ Source: https://www.raycast.com/changelog/macos-v1/1-34-0
 ## Nearby in Interface Experience
 
 - Earlier: 2022-05-03 · Notion · [[Changes/Notion/2022-05-03-one-property-default-add-items-from-database-b-to-database-a-without-creating-an|One property (default)]]
-- Later: 2022-05-18 · Raycast · [[Changes/Raycast/2022-05-18-declined-events-aren-t-displayed-in-the-menu-bar-anymore|Declined events aren’t displayed in the menu bar anymore]]
+- Later: 2022-05-18 · Raycast · [[Changes/Raycast/2022-05-18-various-optimizations-that-should-improve-the-app-s-cold-start-time-reduce-the-a|Various optimizations that should improve the app’s cold start time, reduce…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

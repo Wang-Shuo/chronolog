@@ -1,24 +1,24 @@
 ---
 card_id: microsoft-365-copilot-2026-07-01-9d0e19
 date: '2026-07-01'
-description: 'Microsoft 365 Copilot · 2026-07-01 · Mobile and Desktop: Copilot Chat
-  in Outlook for affected users will expand from reasoning over a single email thread
-  to…'
+description: 'Microsoft 365 Copilot · 2026-07-01 · Enterprise and Administration:
+  Copilot Chat in Outlook for affected users will expand from reasoning over a single
+  email…'
 diffusion:
-  first_in_tracked: '[[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command
-    + R to insert a speaker label (ctrl + R on Windows)]]'
+  first_in_tracked: '[[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export
+    members as CSV (for Enterprise Plans) Quickly download a list of the people…]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 2789
+  lag_days: 2360
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
-  theme: mobile-desktop
+  theme: enterprise-admin
   tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 7c9817ba3be3e9196415074b912eac03d56c08265a95fb2dd4901fbdbba5d7c8
+machine_hash: 2b43a3645e50f68367d70558dd0eb4993e336726b113ea8746a6dfeacd0639fe
 product: microsoft-365-copilot
 product_name: Microsoft 365 Copilot
 record:
@@ -45,30 +45,20 @@ record:
   slug: copilot-chat-in-outlook-expands-to-reason-over-inbox-calendar-and-enterprise-dat
   source_release: microsoft-365-copilot-2026-07-01-2026-07-01-070e4e1f
   source_type: m365_copilot_changelog
-  theme: mobile-desktop
-  theme_matches:
-  - matched_terms:
-    - android
-    - ios
-    score: 100
-    theme: mobile-desktop
-  - matched_terms:
-    - enterprise
-    score: 50
-    theme: enterprise-admin
+  theme: enterprise-admin
+  theme_resolution: semantic-boundary-review-v1
   title: Copilot Chat in Outlook expands to reason over inbox, calendar, and enterprise
     data…
   type: change
 related_changes:
-- '[[Changes/Microsoft 365 Copilot/2026-07-01-quickly-launch-the-microsoft-365-copilot-app-on-your-ios-device-ios-microsoft-36|Quickly
-  launch the Microsoft 365 Copilot app on your iOS device…]]'
-- '[[Changes/Microsoft 365 Copilot/2026-07-01-enable-watermarks-for-ai-generated-content-for-microsoft-365-copilot-android-win|Enable
-  watermarks for AI-generated content for Microsoft 365 Copilot Android…]]'
-- '[[Changes/Microsoft 365 Copilot/2026-07-01-copilot-notebook-in-onenote-for-iphone-and-ipad-ios-onenote|Copilot
-  Notebook in OneNote for iPhone and iPad iOS (OneNote)]]'
+- '[[Changes/OpenCode/2026-06-30-desktop-add-workspace-controls-when-starting-a-new-session|Desktop
+  Add workspace controls when starting a new session]]'
+- '[[Changes/Devin/2026-07-01-acu-limit-audit-trail|ACU Limit Audit Trail]]'
+- '[[Changes/Lovable/2026-07-01-restrict-who-can-download-project-code|Restrict who
+  can download project code]]'
 source_release: '[[Releases/Microsoft 365 Copilot/microsoft-365-copilot-2026-07-01-2026-07-01-070e4e1f|microsoft-365-copilot-2026-07-01-2026-07-01-070e4e1f]]'
 source_type: m365_copilot_changelog
-theme: mobile-desktop
+theme: enterprise-admin
 title: Copilot Chat in Outlook expands to reason over inbox, calendar, and enterprise
   data…
 type: change
@@ -77,7 +67,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # Copilot Chat in Outlook expands to reason over inbox, calendar, and enterprise data…
 
-**Microsoft 365 Copilot** · 2026-07-01 · [[Themes/mobile-desktop|Mobile and Desktop]] · Launch · [Official source](https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes#july-01-2026) · from [[Releases/Microsoft 365 Copilot/microsoft-365-copilot-2026-07-01-2026-07-01-070e4e1f|Microsoft 365 Copilot updates — 2026-07-01]]
+**Microsoft 365 Copilot** · 2026-07-01 · [[Themes/enterprise-admin|Enterprise and Administration]] · Launch · [Official source](https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes#july-01-2026) · from [[Releases/Microsoft 365 Copilot/microsoft-365-copilot-2026-07-01-2026-07-01-070e4e1f|Microsoft 365 Copilot updates — 2026-07-01]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -97,7 +89,7 @@ type: change
 - [[Changes/Microsoft 365 Copilot/2026-07-01-mind-maps-in-copilot-notebooks-windows-web-microsoft-365-copilot-app|Mind maps in Copilot Notebooks Windows, Web (Microsoft 365 Copilot app)]] · Editor Experience
 - [[Changes/Microsoft 365 Copilot/2026-07-01-quickly-launch-the-microsoft-365-copilot-app-on-your-ios-device-ios-microsoft-36|Quickly launch the Microsoft 365 Copilot app on your iOS device…]] · Mobile and Desktop
 - [[Changes/Microsoft 365 Copilot/2026-07-01-apply-brand-kit-and-style-to-visual-creations-in-copilot-chat-windows-mac-web-mi|Apply brand kit and style to visual creations in Copilot chat Windows, Mac…]] · Editor Experience
-- [[Changes/Microsoft 365 Copilot/2026-07-01-copilot-search-matches-on-people-s-department-web-microsoft-365-copilot-app|Copilot Search Matches on People's Department Web (Microsoft 365 Copilot app)]] · Editor Experience
+- [[Changes/Microsoft 365 Copilot/2026-07-01-copilot-search-matches-on-people-s-department-web-microsoft-365-copilot-app|Copilot Search Matches on People's Department Web (Microsoft 365 Copilot app)]] · Search and Browsing
 - [[Changes/Microsoft 365 Copilot/2026-07-01-share-agents-to-teams-web-microsoft-365-copilot-studio|Share agents to Teams Web (Microsoft 365 Copilot Studio)]] · Agent Mode
 - [[Changes/Microsoft 365 Copilot/2026-07-01-reuse-content-and-style-from-existing-powerpoint-presentations-with-copilot-in-p|Reuse content and style from existing PowerPoint presentations with Copilot…]] · Presentation Creation
 - [[Changes/Microsoft 365 Copilot/2026-07-01-open-word-excel-and-powerpoint-and-pdf-files-in-copilot-chat-windows-mac-web-mic|Open Word, Excel, and PowerPoint, and PDF files in Copilot Chat Windows, Mac…]] · Presentation Creation
@@ -118,16 +110,16 @@ type: change
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Mobile and Desktop
+## Nearby in Enterprise and Administration
 
-- Earlier: 2026-07-01 · Granola · [[Changes/Granola/2026-07-01-now-android-users-can-take-notes-anywhere-leave-the-laptop-behind-and-take-notes|Granola for Android is here!]]
-- Later: 2026-07-01 · OpenCode · [[Changes/OpenCode/2026-07-01-5-mobile-and-desktop-changes-in-v1-17-13|5 Mobile and Desktop changes in v1.17.13]]
+- Earlier: 2026-07-01 · Lovable · [[Changes/Lovable/2026-07-01-restrict-who-can-download-project-code|Restrict who can download project code]]
+- Later: 2026-07-03 · Lovable · [[Changes/Lovable/2026-07-03-workspace-admins-and-owners-can-transfer-projects-again|Workspace admins and owners can transfer projects again]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

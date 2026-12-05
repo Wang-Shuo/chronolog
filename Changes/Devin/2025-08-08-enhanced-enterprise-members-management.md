@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: b6853e800d3d4946a95264446786b7af5f01db11c96fc47ac243a92f5b37a75d
+machine_hash: d4cf255f687694556d5154849f4e3f71f4e5de8c30c094614a108f7b09f0be15
 product: devin
 product_name: Devin
 record:
@@ -59,6 +59,8 @@ type: change
 # Enhanced Enterprise Members Management
 
 **Devin** · 2025-08-08 · [[Themes/enterprise-admin|Enterprise and Administration]] · Launch · [Official source](https://docs.devin.ai/release-notes/2025) · from [[Releases/Devin/devin-2025-08-08-2025-08-08-cb053c3d|Devin updates — 2025-08-08]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -80,13 +82,13 @@ type: change
 ## Nearby in Enterprise and Administration
 
 - Earlier: 2025-08-06 · Devin · [[Changes/Devin/2025-08-06-enterprise-members-overhaul|Enterprise Members Overhaul]]
-- Later: 2025-08-08 · Replit · [[Changes/Replit/2025-08-08-enterprise|Enterprise]]
+- Later: 2025-08-08 · Replit · [[Changes/Replit/2025-08-08-streamline-your-team-management-with-enhanced-scim-https-docs-replit-com-teams-i|Streamline your team management with enhanced…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
+- Earliest classified record in the tracked set (unreviewed): 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

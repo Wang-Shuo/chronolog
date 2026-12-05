@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: launch
-machine_hash: 817d6f156fd559df191d287bcb3c657617aa8df917300979e953a0caaccdc4da
+machine_hash: c7e32b63d07f147b53e4f3661b6b9cc17209d1baee5b26738f11e0a3f33bffc5
 product: lovable
 product_name: Lovable
 record:
@@ -80,6 +80,8 @@ type: change
 # Automatic fixes for Basic scan findings
 
 **Lovable** · 2026-06-01 · [[Themes/safety-privacy|Safety and Privacy]] · Launch · [Official source](https://docs.lovable.dev/changelog) · from [[Releases/Lovable/lovable-2026-06-01-2026-06-01-63e7e167|Lovable updates — 2026-06-01]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -96,7 +98,7 @@ type: change
 ## Also in this release
 
 - [[Changes/Lovable/2026-06-01-app-connector-salesforce|App connector: Salesforce]] · Apps and Integrations
-- [[Changes/Lovable/2026-06-01-improvements-and-bug-fixes|Improvements and bug fixes]] · Safety and Privacy
+- [[Changes/Lovable/2026-06-01-improvements-and-bug-fixes|Improvements and bug fixes]] · Account and Access
 - [[Changes/Lovable/2026-06-01-security-scan-profiles|Security scan profiles]] · Safety and Privacy
 - [[Changes/Lovable/2026-06-01-scheduled-security-scans-enterprise|Scheduled security scans (Enterprise)]] · Safety and Privacy
 <!-- chronolog:end -->
@@ -111,7 +113,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

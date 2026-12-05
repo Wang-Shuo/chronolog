@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 1baf40de11836ef25865461f01879517770770f78996252d0d080b2f08b6c09f
+machine_hash: 47e935fd7559fa71d979b540387c6b2eb8794083e2ec908402ee76112a18d195
 product: anythingllm
 product_name: AnythingLLM
 record:
@@ -66,6 +66,8 @@ type: change
 # 3 Automation and Scheduling changes in v1.13.0
 
 **AnythingLLM** · 2026-05-26 · [[Themes/automation-scheduling|Automation and Scheduling]] · Digest · [Official source](https://github.com/Mintplex-Labs/anything-llm/releases/tag/v1.13.0) · from [[Releases/AnythingLLM/anythingllm-2026-05-26-v1-13-0-github-328428142-e51170a3|AnythingLLM v1.13.0 - A Hybrid AI Experience]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -103,7 +105,7 @@ Source: https://github.com/Mintplex-Labs/anything-llm/releases/tag/v1.13.0
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-change-gain-with-volume-automation|Change gain, with volume automation]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-change-gain-with-volume-automation|Change gain, with volume automation]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

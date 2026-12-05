@@ -1,23 +1,23 @@
 ---
 card_id: kimi-code-2026-08-27-79c7d9
 date: '2026-08-27'
-description: 'Kimi Code · 2026-08-27 · Mobile and Desktop: web: Improve mobile UI
+description: 'Kimi Code · 2026-08-27 · Interface Experience: web: Improve mobile UI
   styling.'
 diffusion:
-  first_in_tracked: '[[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command
-    + R to insert a speaker label (ctrl + R on Windows)]]'
+  first_in_tracked: '[[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed
+    Sidebar]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 2846
+  lag_days: 2692
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
-  theme: mobile-desktop
+  theme: interface-experience
   tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: aec634375d1f4e43cf0111c41eee2dc4adaec9d4e7f703cb39d3355440c637c5
+machine_hash: 2061c19836a610dcf499b5cbe5b06468d5b0c02bd8e45756910a3349af131490
 product: kimi-code
 product_name: Kimi Code
 record:
@@ -37,19 +37,26 @@ record:
   slug: web-improve-mobile-ui-styling
   source_release: kimi-code-2026-08-27-0-39-0-fcb1a786
   source_type: kimi_code_changelog
-  theme: mobile-desktop
+  theme: interface-experience
+  theme_resolution: evidence-bound-semantic-review-v1
+  theme_review:
+    rationale: Mobile UI styling is an interface change, not a new platform.
+    reviewed_on: '2026-11-10'
+    reviewer: Codex · archived-evidence semantic review
+    source_sha256: 984e6cdd656fe9b22cc21a8779caaecf2b0d35cb134fca6eb3e4d7ab2db9f313
+    theme: interface-experience
   title: 'web: Improve mobile UI styling'
   type: change
 related_changes:
-- '[[Changes/Codex CLI/2026-08-26-39811-restrict-macos-preference-reads-to-full-disk-policies-copyberry|♯39811
-  Restrict macOS preference reads to full-disk policies @copyberry]]'
-- '[[Changes/AnythingLLM/2026-08-27-3-mobile-and-desktop-changes-in-v1-16-1|3 Mobile
-  and Desktop changes in v1.16.1]]'
-- '[[Changes/GitHub Copilot CLI/2026-08-27-sandboxed-builds-on-windows-create-their-scratch-caches-on-first-run-so-cargo-go|Sandboxed
-  builds on Windows create their scratch caches on first run, so cargo, go…]]'
+- '[[Changes/Claude Code/2026-08-27-2-interface-experience-changes-in-v2-1-248|2 Interface
+  Experience changes in v2.1.248]]'
+- '[[Changes/GitHub Copilot CLI/2026-08-27-3-interface-experience-changes-in-v1-0-81|3
+  Interface Experience changes in v1.0.81]]'
+- '[[Changes/Kimi Code/2026-08-27-web-revamp-the-right-sidebar-as-a-multi-tab-panel|web:
+  Revamp the right sidebar as a multi-tab panel]]'
 source_release: '[[Releases/Kimi Code/kimi-code-2026-08-27-0-39-0-fcb1a786|kimi-code-2026-08-27-0-39-0-fcb1a786]]'
 source_type: kimi_code_changelog
-theme: mobile-desktop
+theme: interface-experience
 title: 'web: Improve mobile UI styling'
 type: change
 ---
@@ -57,7 +64,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # web: Improve mobile UI styling
 
-**Kimi Code** · 2026-08-27 · [[Themes/mobile-desktop|Mobile and Desktop]] · [Official source](https://github.com/MoonshotAI/kimi-code/blob/main/docs/en/release-notes/changelog.md) · from [[Releases/Kimi Code/kimi-code-2026-08-27-0-39-0-fcb1a786|Kimi Code 0.39.0 (2026-08-27)]]
+**Kimi Code** · 2026-08-27 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://github.com/MoonshotAI/kimi-code/blob/main/docs/en/release-notes/changelog.md) · from [[Releases/Kimi Code/kimi-code-2026-08-27-0-39-0-fcb1a786|Kimi Code 0.39.0 (2026-08-27)]]
+
+Theme classification reviewed: 2026-11-10 · Codex · archived-evidence semantic review. This is not a capability launch-date review.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -77,16 +86,16 @@ type: change
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Mobile and Desktop
+## Nearby in Interface Experience
 
-- Earlier: 2026-08-27 · GitHub Copilot CLI · [[Changes/GitHub Copilot CLI/2026-08-27-sandboxed-builds-on-windows-create-their-scratch-caches-on-first-run-so-cargo-go|Sandboxed builds on Windows create their scratch caches on first run, so cargo, go…]]
-- Later: 2026-08-27 · OpenHands · [[Changes/OpenHands/2026-08-27-feat-add-linux-desktop-installer-build-ci-deb-maintainer-fix-by-georgeglarson-in|feat: add linux desktop installer build (CI + deb maintainer fix)]]
+- Earlier: 2026-08-27 · GitHub Copilot CLI · [[Changes/GitHub Copilot CLI/2026-08-27-3-interface-experience-changes-in-v1-0-81|3 Interface Experience changes in v1.0.81]]
+- Later: 2026-08-27 · Midjourney · [[Changes/Midjourney/2026-08-27-drag-images-into-the-prompt-bar-under-attach-to-prompt|Drag images into the prompt bar under "attach to prompt”]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: d6d9af58c4d42168228bc45820a0b30d2f1b80527d79a1db8224a8b4125648a9
+machine_hash: 64993192ec522e0383a1cfb95ce2631a3ecf68c4f522ec2a0269b7a7e255bb2a
 product: descript
 product_name: Descript
 record:
@@ -57,6 +57,8 @@ type: change
 # Better keyboard shortcut for insertion
 
 **Descript** · 2020-04-14 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://feedback.descript.com/changelog/overdub) · from [[Releases/Descript/descript-2020-04-14-5e954c97547d220f5c84fafc-54b39c0e|Overdub]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -79,7 +81,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -1,23 +1,23 @@
 ---
 card_id: windsurf-2025-05-06-1e84a3
 date: '2025-05-06'
-description: 'Windsurf · 2025-05-06 · Collaboration: Teams users can connect their
-  Netlify account via Windsurf settings'
+description: 'Windsurf · 2025-05-06 · Enterprise and Administration: Teams users can
+  connect their Netlify account via Windsurf settings'
 diffusion:
-  first_in_tracked: '[[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create
-    a team here: (source link)]]'
+  first_in_tracked: '[[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export
+    members as CSV (for Enterprise Plans) Quickly download a list of the people…]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 2307
+  lag_days: 1939
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
-  theme: collaboration
+  theme: enterprise-admin
   tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 7a47c5a73d3ab00ae105555a8b8f2f93f5ee916b0ff66a093832d43d7cdd8ee8
+machine_hash: 110d023dd351aa4d8c7c8b1122162fed5f0508fd1c4462c81daf0ed835daf7de
 product: windsurf
 product_name: Windsurf
 record:
@@ -44,18 +44,19 @@ record:
   slug: teams-deploys
   source_release: windsurf-2025-05-06-v1-8-0-8970184c
   source_type: windsurf_changelog
-  theme: collaboration
+  theme: enterprise-admin
+  theme_resolution: semantic-boundary-review-v1
   title: Teams Deploys
   type: change
 related_changes:
-- "[[Changes/Open WebUI/2025-05-06-notes-feature-access-fixed-for-non-admins-fixed-an-issue-preventing-non-admin-us|\U0001F4DD
-  Notes Feature Access Fixed for Non-Admins]]"
-- '[[Changes/Recraft/2025-05-06-step-3-reuse-and-share-styles|Step 3: Reuse and share
-  styles]]'
+- '[[Changes/Open WebUI/2025-05-05-looking-for-an-enterprise-plan-https-docs-openwebui-com-enterprise-speak-with-ou|
+  Looking for an Enterprise Plan((source link)]]'
+- "[[Changes/Open WebUI/2025-05-06-custom-azure-tts-api-url-support-added-you-can-now-define-a-custom-azure-text-to|\U0001F310
+  Custom Azure TTS API URL Support Added]]"
 - '[[Changes/Windsurf/2025-05-06-teams-knowledge|Teams: Knowledge]]'
 source_release: '[[Releases/Windsurf/windsurf-2025-05-06-v1-8-0-8970184c|windsurf-2025-05-06-v1-8-0-8970184c]]'
 source_type: windsurf_changelog
-theme: collaboration
+theme: enterprise-admin
 title: Teams Deploys
 type: change
 ---
@@ -63,7 +64,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # Teams Deploys
 
-**Windsurf** · 2025-05-06 · [[Themes/collaboration|Collaboration]] · Launch · [Official source](https://docs.devin.ai/desktop/changelog#v1-8-0) · from [[Releases/Windsurf/windsurf-2025-05-06-v1-8-0-8970184c|v1.8.0]]
+**Windsurf** · 2025-05-06 · [[Themes/enterprise-admin|Enterprise and Administration]] · Launch · [Official source](https://docs.devin.ai/desktop/changelog#v1-8-0) · from [[Releases/Windsurf/windsurf-2025-05-06-v1-8-0-8970184c|v1.8.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -81,24 +84,24 @@ type: change
 <!-- chronolog:begin region="context" -->
 ## Also in this release
 
-- [[Changes/Windsurf/2025-05-06-teams-knowledge|Teams: Knowledge]] · Collaboration
-- [[Changes/Windsurf/2025-05-06-teams-analytics|Teams Analytics]] · Collaboration
-- [[Changes/Windsurf/2025-05-06-teams-windsurf-reviews|Teams: Windsurf Reviews]] · Collaboration
+- [[Changes/Windsurf/2025-05-06-teams-knowledge|Teams: Knowledge]] · Enterprise and Administration
+- [[Changes/Windsurf/2025-05-06-teams-analytics|Teams Analytics]] · Model Support
+- [[Changes/Windsurf/2025-05-06-teams-windsurf-reviews|Teams: Windsurf Reviews]] · Apps and Integrations
 - [[Changes/Windsurf/2025-05-06-teams-features|Teams Features]] · Collaboration
 - [[Changes/Windsurf/2025-05-06-teams-conversation-sharing|Teams: Conversation Sharing]] · Collaboration
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Collaboration
+## Nearby in Enterprise and Administration
 
-- Earlier: 2025-05-06 · Recraft · [[Changes/Recraft/2025-05-06-step-3-reuse-and-share-styles|Step 3: Reuse and share styles]]
-- Later: 2025-05-07 · Midjourney · [[Changes/Midjourney/2025-05-07-we-re-preparing-to-do-a-new-community-idea-ranking-activity-later-this-week-befo|Share your ideas!]]
+- Earlier: 2025-05-06 · Open WebUI · [[Changes/Open WebUI/2025-05-06-custom-azure-tts-api-url-support-added-you-can-now-define-a-custom-azure-text-to|🌐 Custom Azure TTS API URL Support Added]]
+- Later: 2025-05-09 · Replit · [[Changes/Replit/2025-05-09-teams-and-enterprise|Teams and Enterprise]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
+- Earliest classified record in the tracked set (unreviewed): 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

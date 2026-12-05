@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: fix
-machine_hash: f41fb1ecee10252748ba3450d1de753cafa6455180f2eeafa32d664d35f69c46
+machine_hash: e668c8cc77f76f3d231d7591b50e5773d784fd0657cb12c71551dc32e171a77e
 product: openhands
 product_name: OpenHands
 record:
@@ -59,6 +59,8 @@ type: change
 # fix: consume consent-aware website PostHog handoff
 
 **OpenHands** · 2026-10-06 · [[Themes/safety-privacy|Safety and Privacy]] · Fix · [Official source](https://github.com/OpenHands/OpenHands/releases/tag/v1.25.0) · from [[Releases/OpenHands/openhands-2026-10-06-v1-25-0-github-404205170-7fe522ed|v1.25.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -91,7 +93,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

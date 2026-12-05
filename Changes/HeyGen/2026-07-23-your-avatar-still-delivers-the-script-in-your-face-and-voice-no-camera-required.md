@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: d1fc2ea7314ab3897c7a711a7f56dc52a8f475e3e3ab3150d9e02f94258ff604
+machine_hash: 3fd86c9fa7ca997cd2c9a0638509ae1e73214399cd7e5372596c2176b6f6594e
 product: heygen
 product_name: HeyGen
 record:
@@ -67,6 +67,8 @@ type: change
 # Your avatar still delivers the script in your face and voice, no camera required
 
 **HeyGen** · 2026-07-23 · [[Themes/voice|Voice and Audio]] · [Official source](https://heygen.noticeable.news/publications/hyperframes-is-now-inside-video-agent) · from [[Releases/HeyGen/heygen-2026-07-23-https-heygen-noticeable-news-publications-hyperframes-is-now-ins-73546d6b|HyperFrames is now inside Video Agent]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -81,7 +83,7 @@ type: change
 - [[Changes/HeyGen/2026-07-23-the-video-agent-builds-a-complete-video-from-a-single-prompt-script-voiceover-av|The Video Agent builds a complete video from a single prompt]] · Multimodal Input
 - [[Changes/HeyGen/2026-07-23-2-agent-mode-changes-in-hyperframes-is-now-inside-video-agent|2 Agent Mode changes in HyperFrames is now inside Video Agent]] · Agent Mode
 - [[Changes/HeyGen/2026-07-23-the-agent-can-source-web-images-and-stock-or-generate-its-own-video-and-photos-a|The agent can source web images and stock, or generate its own video and photos…]] · Video Generation
-- [[Changes/HeyGen/2026-07-23-result-one-prompt-produces-a-complete-video-presenter-b-roll-captions-music-and|Result: One prompt produces a complete video: presenter, B-roll, captions, music…]] · Music Generation
+- [[Changes/HeyGen/2026-07-23-result-one-prompt-produces-a-complete-video-presenter-b-roll-captions-music-and|Result: One prompt produces a complete video: presenter, B-roll, captions, music…]] · Video Generation
 - [[Changes/HeyGen/2026-07-23-graphics-are-built-in-html-not-selected-from-preset-templates-which-makes-them-f|Graphics are built in HTML, not selected from preset templates, which makes them…]] · Other changes
 <!-- chronolog:end -->
 
@@ -95,7 +97,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

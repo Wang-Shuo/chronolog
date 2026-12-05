@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 5ab29618e328d660226b73b5963fd876b96f5b6ee7132e8e79be7f947856ec89
+machine_hash: 4266290d4198b08345dd276780f17eeb705e7c47fe53e787f7f9befaf08f26b5
 product: dify
 product_name: Dify
 record:
@@ -57,6 +57,8 @@ type: change
 # improve: menu collapse readability
 
 **Dify** · 2024-05-09 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://github.com/langgenius/dify/releases/tag/0.6.7) · from [[Releases/Dify/dify-2024-05-09-0-6-7-github-154885497-ccce31f0|v0.6.7]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,7 +89,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

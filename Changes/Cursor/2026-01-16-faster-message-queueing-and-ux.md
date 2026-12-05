@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 9402c04bcadc79cd90266aaea8a7d2b50ecf6b047a8f43ac801e6ce5742d165b
+machine_hash: 370af45d254fe3b5db614c79a2fdcd080bc5a26730fdefdb802d39f2898a5803
 product: cursor
 product_name: Cursor
 record:
@@ -41,12 +41,12 @@ record:
   title: Faster message queueing and UX
   type: change
 related_changes:
+- '[[Changes/v0/2026-01-14-improved-chat-performance-and-responsiveness|Improved chat
+  performance and responsiveness]]'
 - '[[Changes/v0/2026-01-14-improved-front-end-performance-across-the-application|Improved
   front-end performance across the application]]'
 - '[[Changes/Windsurf/2026-01-14-2-reliability-and-performance-changes-in-v1-13-8|2
   Reliability and Performance changes in v1.13.8]]'
-- '[[Changes/Z.ai API/2026-01-14-the-update-significantly-enhances-performance-in-knowledge-intensive-scenarios-w|The
-  update significantly enhances performance in knowledge-intensive scenarios…]]'
 source_release: '[[Releases/Cursor/cursor-2026-01-16-cli-agent-modes-and-cloud-handoff-https-cursor-com-changelog-cli-becd78b5|cursor-2026-01-16-cli-agent-modes-and-cloud-handoff-https-cursor-com-changelog-cli-becd78b5]]'
 source_type: cursor_changelog
 theme: reliability-performance
@@ -58,6 +58,8 @@ type: change
 # Faster message queueing and UX
 
 **Cursor** · 2026-01-16 · [[Themes/reliability-performance|Reliability and Performance]] · [Official source](https://cursor.com/changelog/cli-jan-16-2026) · from [[Releases/Cursor/cursor-2026-01-16-cli-agent-modes-and-cloud-handoff-https-cursor-com-changelog-cli-becd78b5|CLI Agent Modes and Cloud Handoff]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -93,7 +95,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

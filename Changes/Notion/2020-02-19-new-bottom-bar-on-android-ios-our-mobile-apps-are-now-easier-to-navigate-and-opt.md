@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: f88128b3abefa545ea1a4cfba02f894bf3451c2aeceb6e0455abe6095e637e07
+machine_hash: 3f9fe80e2b6aa01b9a05ffbe3e28679e33ba380f619ad890f8f005a52521a3c0
 product: notion
 product_name: Notion
 record:
@@ -76,6 +76,8 @@ type: change
 # New bottom bar on Android & iOS 🔔 Our mobile apps are now easier to navigate…
 
 **Notion** · 2020-02-19 · [[Themes/mobile-desktop|Mobile and Desktop]] · [Official source](https://www.notion.com/releases/2020-02-19) · from [[Releases/Notion/notion-2020-02-19-https-www-notion-com-releases-2020-02-19-2f67f584|February 19, 2020]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -101,7 +103,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 00f1154f65380ddac9154ff26f206feeb7ce118138d15909215b70c5fc7a5908
+machine_hash: 735ce539f220382b83c27afd8e806e7ff3ebf46879d56cfa997e6be76a29a14d
 product: superwhisper
 product_name: Superwhisper
 record:
@@ -62,6 +62,8 @@ type: change
 # Custom Mode Icons & Audio Device Enhancements
 
 **Superwhisper** · 2025-09-10 · [[Themes/voice|Voice and Audio]] · Launch · [Official source](https://superwhisper.com/changelog?platform=macos) · from [[Releases/Superwhisper/superwhisper-2025-09-10-macos-2-4-0-05d11e31|Superwhisper macOS 2.4.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -90,7 +92,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

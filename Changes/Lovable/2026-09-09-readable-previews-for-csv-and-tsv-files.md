@@ -1,24 +1,14 @@
 ---
 card_id: lovable-2026-09-09-b2a6a9
 date: '2026-09-09'
-description: 'Lovable · 2026-09-09 · Context Window: CSV and TSV files you [attach
+description: 'Lovable · 2026-09-09 · Other changes: CSV and TSV files you [attach
   in chat](https://docs.lovable.dev/features/projects/chat.md#attach-files-as-context)
   now…'
-diffusion:
-  first_in_tracked: '[[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click
-    to select a range]]'
-  inference: No adoption, equivalence, or causation claim.
-  lag_days: 2548
-  relation: same-theme-chronology
-  role: later-observed
-  scope: tracked-products-only
-  theme: context-window
-  tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: d9c7c6a0aaacbeeae5c70fbf80ca45221da6ae92737774f3ec8daf3ac63f899e
+machine_hash: dcb5c3b5a3f21b440b3031c2feed9aeb3dadca67d748d4dd43d101b3e32061d2
 product: lovable
 product_name: Lovable
 record:
@@ -44,19 +34,14 @@ record:
   slug: readable-previews-for-csv-and-tsv-files
   source_release: lovable-2026-09-09-2026-09-09-1af9b744
   source_type: lovable_changelog
-  theme: context-window
+  theme: uncategorized
+  theme_resolution: semantic-boundary-review-v1
+  theme_review_reason: semantic boundary requires source-context review
   title: Readable previews for CSV and TSV files
   type: change
-related_changes:
-- '[[Changes/Claude Code/2026-09-09-improved-prompt-cache-stability-subagents-and-sessions-started-with-system-promp|Improved
-  prompt-cache stability]]'
-- '[[Changes/Codex CLI/2026-09-09-17-context-window-changes-in-rust-v0-154-0|17 Context
-  Window changes in rust-v0.154.0]]'
-- '[[Changes/Kimi Code/2026-09-09-web-support-permanently-deleting-sessions-from-the-session-row-context-menu-with|web:
-  Support permanently deleting sessions from the session row context menu…]]'
 source_release: '[[Releases/Lovable/lovable-2026-09-09-2026-09-09-1af9b744|lovable-2026-09-09-2026-09-09-1af9b744]]'
 source_type: lovable_changelog
-theme: context-window
+theme: uncategorized
 title: Readable previews for CSV and TSV files
 type: change
 ---
@@ -64,7 +49,7 @@ type: change
 <!-- chronolog:begin region="header" -->
 # Readable previews for CSV and TSV files
 
-**Lovable** · 2026-09-09 · [[Themes/context-window|Context Window]] · Launch · [Official source](https://docs.lovable.dev/changelog) · from [[Releases/Lovable/lovable-2026-09-09-2026-09-09-1af9b744|Lovable updates — 2026-09-09]]
+**Lovable** · 2026-09-09 · Other changes · Launch · [Official source](https://docs.lovable.dev/changelog) · from [[Releases/Lovable/lovable-2026-09-09-2026-09-09-1af9b744|Lovable updates — 2026-09-09]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -76,22 +61,17 @@ type: change
 <!-- chronolog:begin region="context" -->
 ## Also in this release
 
-- [[Changes/Lovable/2026-09-09-compare-and-restore-earlier-versions-of-a-plan|Compare and restore earlier versions of a plan]] · Search and Browsing
+- [[Changes/Lovable/2026-09-09-compare-and-restore-earlier-versions-of-a-plan|Compare and restore earlier versions of a plan]] · Editor Experience
 - [[Changes/Lovable/2026-09-09-explore-changes-with-drafts|Explore changes with drafts]] · Editor Experience
 - [[Changes/Lovable/2026-09-09-redesigned-chat-actions-menu-in-projects|Redesigned Chat actions menu in projects]] · Interface Experience
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Context Window
 
-- Earlier: 2026-09-09 · Kimi Code · [[Changes/Kimi Code/2026-09-09-web-support-permanently-deleting-sessions-from-the-session-row-context-menu-with|web: Support permanently deleting sessions from the session row context menu…]]
-- Later: 2026-09-10 · Cursor · [[Changes/Cursor/2026-09-10-you-shouldn-t-have-to-onboard-an-agent-every-time-you-start-a-task-each-project|Shared context]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
-## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

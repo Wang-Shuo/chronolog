@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: fb5d9e8aceb90fe8d5dfb6ccbbb0956d5124352a32526b67b865f23c5d1fb360
+machine_hash: f8a1a4b7ffd3c6e6da8cc3d567462aa0041751d60f80bdaea59673cd288f8045
 product: descript
 product_name: Descript
 record:
@@ -70,6 +70,8 @@ type: change
 # **Using** **Overdub & Regenerate with Videos**
 
 **Descript** · 2023-08-22 · [[Themes/voice|Voice and Audio]] · [Official source](https://feedback.descript.com/changelog/release-version-71) · from [[Releases/Descript/descript-2023-08-22-64e51d957de238097a7bdd9c-4db80053|Release Version 71]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -98,7 +100,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: cc623d16e3484f1678ae02ca2d09d257b403e2c7c9936a03198f06264aad918c
+machine_hash: 4e2a44741bc3bc7a72e22e1898f02cf9288daa6ad519383dd6507d400f8b56a0
 product: notion
 product_name: Notion
 record:
@@ -58,6 +58,8 @@ type: change
 # Buttons across the Notion interface can now be highlighted with the tab key…
 
 **Notion** · 2021-08-10 · [[Themes/editor-experience|Editor Experience]] · [Official source](https://www.notion.com/releases/2021-08-10) · from [[Releases/Notion/notion-2021-08-10-https-www-notion-com-releases-2021-08-10-30ee755d|SOC 2 compliance 🔒]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -77,13 +79,13 @@ type: change
 ## Nearby in Editor Experience
 
 - Earlier: 2021-08-10 · Descript · [[Changes/Descript/2021-08-10-tab-and-shift-tab-now-work-to-cycle-through-fields-in-the-inspector|TAB and Shift-TAB now work to cycle through fields in the inspector]]
-- Later: 2021-08-25 · Raycast · [[Changes/Raycast/2021-08-25-the-configure-command-action-panel-item-on-the-root-search-will-now-always-take|The Configure Command action panel item ( ⌘ ⇧ , ) on the root search will now always…]]
+- Later: 2021-09-08 · Notion · [[Changes/Notion/2021-09-08-better-url-properties-in-databases|Better URL properties in databases]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

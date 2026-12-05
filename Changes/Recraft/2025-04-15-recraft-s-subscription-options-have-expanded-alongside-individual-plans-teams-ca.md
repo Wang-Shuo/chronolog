@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: pricing
-machine_hash: 218b8e11a6a2da80e08bef452f6e4be09a5e3bb367a57adf327b189ac7e1ea3c
+machine_hash: f61902d97eabc314144c1a67d78744c27d950d1fe9706fa04bd248b446117ae2
 product: recraft
 product_name: Recraft
 record:
@@ -65,6 +65,8 @@ type: change
 # Recraft’s subscription options have expanded
 
 **Recraft** · 2025-04-15 · [[Themes/pricing-model|Pricing Model]] · Pricing · [Official source](https://feedback.recraft.ai/changelog/recraft-teams) · from [[Releases/Recraft/recraft-2025-04-15-68af34177d0624740ff99796-aea2a036|Recraft Teams]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -89,7 +91,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

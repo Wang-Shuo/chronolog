@@ -1,23 +1,24 @@
 ---
 card_id: devin-2026-06-03-e8c0c9
 date: '2026-06-03'
-description: 'Devin · 2026-06-03 · Enterprise and Administration: SSO just-in-time
-  provisioning can now be toggled on or off, with group sync gated separately. SSO-only…'
+description: 'Devin · 2026-06-03 · Account and Access: SSO just-in-time provisioning
+  can now be toggled on or off, with group sync gated separately. SSO-only enterprise…'
 diffusion:
-  first_in_tracked: '[[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export
-    members as CSV (for Enterprise Plans) Quickly download a list of the people…]]'
+  first_in_tracked: "[[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign
+    into Notion with your Apple ID \U0001F5DD️ The perfect combination of speedy and
+    secure]]"
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 2332
+  lag_days: 2136
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
-  theme: enterprise-admin
+  theme: account-access
   tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: f7abc24e8821aaba0b4b71ed847bd138bb69fb9bcb107aec7838fab0c67a9063
+machine_hash: c53936d1795c80d9570954aa81c9b69857c57883b8e7c854efcc7c3127cac104
 product: devin
 product_name: Devin
 record:
@@ -40,18 +41,20 @@ record:
   slug: sso-scim-jit-provisioning-and-enterprise-redirect
   source_release: devin-2026-06-03-2026-06-03-0baffe3f
   source_type: devin_changelog
-  theme: enterprise-admin
+  theme: account-access
+  theme_resolution: semantic-boundary-review-v1
   title: 'SSO/SCIM: JIT Provisioning and Enterprise Redirect'
   type: change
 related_changes:
-- '[[Changes/Cursor/2026-06-03-admins-can-move-users-between-teams-through-the-dashboard-api-or-csv|Admins
-  can move users between teams through the dashboard, API, or CSV]]'
-- '[[Changes/Cursor/2026-06-03-an-organization-is-the-top-level-container-for-your-company-s-identity-administr|Organizations]]'
-- '[[Changes/Devin/2026-06-03-devin-review-enrolled-users-spend-limits-and-ghes-gitlab-support|Devin
-  Review: Enrolled Users, Spend Limits, and GHES/GitLab Support]]'
+- '[[Changes/Claude Code/2026-06-02-added-a-prompt-before-writing-to-shell-startup-files-zshenv-zlogin-bash-login-an|Added
+  a prompt before writing to shell startup files…]]'
+- '[[Changes/Google Antigravity/2026-06-02-enterprise-authentication-fix|Enterprise
+  Authentication Fix]]'
+- '[[Changes/Kimi Code/2026-06-02-clarify-kimi-platform-api-key-login-labels-and-prompt-details|Clarify
+  Kimi Platform API key login labels and prompt details]]'
 source_release: '[[Releases/Devin/devin-2026-06-03-2026-06-03-0baffe3f|devin-2026-06-03-2026-06-03-0baffe3f]]'
 source_type: devin_changelog
-theme: enterprise-admin
+theme: account-access
 title: 'SSO/SCIM: JIT Provisioning and Enterprise Redirect'
 type: change
 ---
@@ -59,7 +62,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # SSO/SCIM: JIT Provisioning and Enterprise Redirect
 
-**Devin** · 2026-06-03 · [[Themes/enterprise-admin|Enterprise and Administration]] · Launch · [Official source](https://docs.devin.ai/release-notes/2026) · from [[Releases/Devin/devin-2026-06-03-2026-06-03-0baffe3f|Devin updates — 2026-06-03]]
+**Devin** · 2026-06-03 · [[Themes/account-access|Account and Access]] · Launch · [Official source](https://docs.devin.ai/release-notes/2026) · from [[Releases/Devin/devin-2026-06-03-2026-06-03-0baffe3f|Devin updates — 2026-06-03]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -80,16 +85,16 @@ type: change
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Enterprise and Administration
+## Nearby in Account and Access
 
-- Earlier: 2026-06-03 · Cursor · [[Changes/Cursor/2026-06-03-an-organization-is-the-top-level-container-for-your-company-s-identity-administr|Organizations]]
-- Later: 2026-06-04 · ChatGPT · [[Changes/ChatGPT/2026-06-04-we-re-beginning-to-roll-out-ads-for-users-on-free-and-go-plans-in-the-uk-plus-pr|Rolling out ads in the UK]]
+- Earlier: 2026-06-02 · Kimi Code · [[Changes/Kimi Code/2026-06-02-clarify-kimi-platform-api-key-login-labels-and-prompt-details|Clarify Kimi Platform API key login labels and prompt details]]
+- Later: 2026-06-04 · Kimi Code · [[Changes/Kimi Code/2026-06-04-keep-managed-oauth-credentials-scoped-to-their-configured-authentication-and-api|Keep managed OAuth credentials scoped to their configured authentication and API endpoints]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

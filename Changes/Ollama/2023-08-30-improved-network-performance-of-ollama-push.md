@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 5cd9eed423fb8296e1bcf2eba8342bab3594603f5597264d491309b07e89a665
+machine_hash: 17b0d78e748b416cc26344db2562cf0cb51e04ad575d8968045125ddc7a15c19
 product: ollama
 product_name: Ollama
 record:
@@ -57,6 +57,8 @@ type: change
 # Improved network performance of `ollama push`
 
 **Ollama** · 2023-08-30 · [[Themes/reliability-performance|Reliability and Performance]] · [Official source](https://github.com/ollama/ollama/releases/tag/v0.0.17) · from [[Releases/Ollama/ollama-2023-08-30-v0-0-17-github-119101486-4a0f1606|v0.0.17]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -81,7 +83,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

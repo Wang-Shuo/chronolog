@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 8cb5ae0fdb65871ca1538c6879c8a163b168de89621fc70dd559b6271d2f6e9e
+machine_hash: ac10071ea1de323521dc42cc4a722ffc9cd28145588ceced5ad61d9138af5cb5
 product: descript
 product_name: Descript
 record:
@@ -56,6 +56,8 @@ type: change
 # Guest transcriptions now adhere to the host’s transcription settings
 
 **Descript** · 2024-10-10 · [[Themes/voice|Voice and Audio]] · [Official source](https://feedback.descript.com/changelog/rooms-beta-progress-update) · from [[Releases/Descript/descript-2024-10-10-6707098f3b81b493fa60dc1a-c901d569|Rooms beta — progress update]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -83,7 +85,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

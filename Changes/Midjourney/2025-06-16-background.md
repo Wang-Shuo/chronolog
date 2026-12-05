@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 512a128c0ab2992224258efdfbcd29a0a05371267bf6b9411b708ea3ea86d935
+machine_hash: 78af35f0a072e6d3d55a2ec74e0bc1541bc8f29fa18520d29404ec8ac04cd554
 product: midjourney
 product_name: Midjourney
 record:
@@ -71,6 +71,8 @@ type: change
 # Background
 
 **Midjourney** · 2025-06-16 · [[Themes/model-support|Model Support]] · Launch · [Official source](https://updates.midjourney.com/video-pricing-survey/) · from [[Releases/Midjourney/midjourney-2025-06-16-https-updates-midjourney-com-video-pricing-survey-45bcdd8d|Video pricing survey]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -97,7 +99,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

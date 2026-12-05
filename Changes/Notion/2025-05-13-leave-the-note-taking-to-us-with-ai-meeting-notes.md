@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: b8078742d41ce0b0d0bd8383d0484417b055b9dfe3690ee4619a6deca59dfa97
+machine_hash: 50f7c0f7f9533ad5122a037082b5d855c2793061f8c98f81c2d24b5803eb5af6
 product: notion
 product_name: Notion
 record:
@@ -64,6 +64,8 @@ type: change
 # Leave the note-taking to us, with AI meeting notes
 
 **Notion** · 2025-05-13 · [[Themes/meeting-notes|Meeting Notes]] · Launch · [Official source](https://www.notion.com/releases/2025-05-13) · from [[Releases/Notion/notion-2025-05-13-https-www-notion-com-releases-2025-05-13-2fb69023|Notion 2.51: AI Meeting Notes, Enterprise Search & more]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -76,7 +78,7 @@ type: change
 ## Also in this release
 
 - [[Changes/Notion/2025-05-13-chat-directly-with-the-latest-ai-models|Chat directly with the latest AI models]] · Model Support
-- [[Changes/Notion/2025-05-13-top-teams-love-notion-ai|Top teams love Notion AI]] · Collaboration
+- [[Changes/Notion/2025-05-13-top-teams-love-notion-ai|Top teams love Notion AI]] · Developer Workflow
 - [[Changes/Notion/2025-05-13-research-mode-drafts-detailed-docs-in-minutes|Research mode drafts detailed docs in minutes]] · Collaboration
 - [[Changes/Notion/2025-05-13-search-across-even-more-tools|Search across even more tools …]] · Apps and Integrations
 - [[Changes/Notion/2025-05-13-find-anything-with-enterprise-search|Find anything with enterprise search]] · Enterprise and Administration
@@ -94,7 +96,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2021-06-29 · Notion · [[Changes/Notion/2021-06-29-embed-sketch-designs-excalidraw-drawings-framer-prototypes|Embed Sketch designs, Excalidraw drawings & Framer prototypes]]
+- Earliest classified record in the tracked set (unreviewed): 2021-06-29 · Notion · [[Changes/Notion/2021-06-29-embed-sketch-designs-excalidraw-drawings-framer-prototypes|Embed Sketch designs, Excalidraw drawings & Framer prototypes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

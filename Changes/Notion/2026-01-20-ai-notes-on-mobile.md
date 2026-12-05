@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 4b92f576587c85a95f874495ac0e90e2e1674abdaac62dccd0552d424727bdcf
+machine_hash: b17798d9e33fa1ee9810098c7bd2a1bf54e16cbc914be2ba8f604473b45b1d4e
 product: notion
 product_name: Notion
 record:
@@ -49,7 +49,8 @@ record:
   title: AI Notes on mobile
   type: change
 related_changes:
-- '[[Changes/Replit/2026-01-16-mobile-apps-on-replit|Mobile Apps on Replit]]'
+- '[[Changes/OpenCode/2026-01-16-17-mobile-and-desktop-changes-in-v1-1-24|17 Mobile
+  and Desktop changes in v1.1.24]]'
 - '[[Changes/OpenCode/2026-01-19-50-mobile-and-desktop-changes-in-v1-1-26|50 Mobile
   and Desktop changes in v1.1.26]]'
 - '[[Changes/Midjourney/2026-01-20-improved-layout-for-mobile-and-tablets-with-long-prompts|Improved
@@ -65,6 +66,8 @@ type: change
 # AI Notes on mobile
 
 **Notion** · 2026-01-20 · [[Themes/mobile-desktop|Mobile and Desktop]] · Launch · [Official source](https://www.notion.com/releases/2026-01-20) · from [[Releases/Notion/notion-2026-01-20-https-www-notion-com-releases-2026-01-20-e5d5e3a0|Notion 3.2: Mobile AI, new models, people directory]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -94,7 +97,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

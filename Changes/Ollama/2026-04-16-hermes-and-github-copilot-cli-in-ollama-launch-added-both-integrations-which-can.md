@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 6604deff863c970684d64d269eb49df6a2be30b9761b92c784c871676b4f1e91
+machine_hash: e85a47aa5bd83c2fae1fa4dd4d44a99671322d61fc3f002ce7fc3d946ed16ac6
 product: ollama
 product_name: Ollama
 record:
@@ -54,9 +54,10 @@ record:
   title: '**Hermes and GitHub Copilot CLI in `ollama launch`.** Added both integrations…'
   type: change
 related_changes:
+- '[[Changes/Raycast/2026-04-15-general-improve-keyboard-handling-for-ime-input-method-editor-commonly-used-for|General
+  : Improve keyboard handling for IME (Input Method Editor) commonly used…]]'
 - '[[Changes/Claude Code/2026-04-16-transcript-view-footer-now-shows-dump-to-scrollback-and-v-open-in-editor-shortcu|Transcript
   view footer now shows  (dump to scrollback) and v (open in editor)…]]'
-- '[[Changes/Descript/2026-04-16-underlord-https-help-descript-com-hc-en-us-articles-36803785502221-underlord-bet|Underlord…]]'
 - '[[Changes/GitHub Copilot CLI/2026-04-16-a-clear-error-message-is-displayed-when-the-configured-editor-cannot-be-launched|A
   clear error message is displayed when the configured editor cannot be launched]]'
 source_release: '[[Releases/Ollama/ollama-2026-04-16-v0-21-0-github-310055812-cddcf12c|ollama-2026-04-16-v0-21-0-github-310055812-cddcf12c]]'
@@ -70,6 +71,8 @@ type: change
 # **Hermes and GitHub Copilot CLI in `ollama launch`.** Added both integrations…
 
 **Ollama** · 2026-04-16 · [[Themes/editor-experience|Editor Experience]] · [Official source](https://github.com/ollama/ollama/releases/tag/v0.21.0) · from [[Releases/Ollama/ollama-2026-04-16-v0-21-0-github-310055812-cddcf12c|v0.21.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -97,7 +100,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

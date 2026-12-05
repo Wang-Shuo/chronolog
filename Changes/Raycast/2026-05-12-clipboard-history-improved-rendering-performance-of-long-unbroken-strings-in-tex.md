@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: ca862cf5a1456b4f9bcf8da0b994f44e8c1bd16c2393f4937f3a4a573bed9b0f
+machine_hash: 03fb0ef32b1eab5f114f3ba41e08dd580382b6263181e118f4dbee968f5590e9
 product: raycast
 product_name: Raycast
 record:
@@ -61,6 +61,8 @@ type: change
 # Clipboard History : Improved rendering performance of long unbroken strings in text…
 
 **Raycast** · 2026-05-12 · [[Themes/reliability-performance|Reliability and Performance]] · [Official source](https://www.raycast.com/changelog/macos/0-58) · from [[Releases/Raycast/raycast-2026-05-12-macos-0-58-4818a535|Raycast macos 0.58]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -73,7 +75,7 @@ type: change
 ## Also in this release
 
 - [[Changes/Raycast/2026-05-12-clipboard-history-improved-color-categorization-when-copying-unqualified-hex-cod|Clipboard History : Improved color categorization when copying unqualified hex codes…]] · Apps and Integrations
-- [[Changes/Raycast/2026-05-12-root-search-simplified-file-browsing-ux-by-automatically-moving-into-file-search|Root Search : Simplified file browsing UX by automatically moving into File Search]] · Search and Browsing
+- [[Changes/Raycast/2026-05-12-root-search-simplified-file-browsing-ux-by-automatically-moving-into-file-search|Root Search : Simplified file browsing UX by automatically moving into File Search]] · Interface Experience
 - [[Changes/Raycast/2026-05-12-dictation-added-support-for-function-keys-and-single-tap-modifiers-as-hotkeys|Dictation : Added support for function keys and single-tap modifiers as hotkeys]] · Voice and Audio
 - [[Changes/Raycast/2026-05-12-2-other-changes-in-raycast-macos-0-58|2 other changes in Raycast macos 0.58]] · Other changes
 <!-- chronolog:end -->
@@ -88,7 +90,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

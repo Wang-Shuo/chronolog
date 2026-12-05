@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: db62f437015586326d879c86b91b5e7aab5ba3fb1f79198acd5727602f647fba
+machine_hash: 5ef55815c68a4085c595450c8bc0b38e0b08621668c1252350221ae2761fb68c
 product: notion
 product_name: Notion
 record:
@@ -74,6 +74,8 @@ type: change
 # And there’s a lot more
 
 **Notion** · 2026-07-01 · [[Themes/meeting-notes|Meeting Notes]] · [Official source](https://www.notion.com/releases/2026-07-01) · from [[Releases/Notion/notion-2026-07-01-https-www-notion-com-releases-2026-07-01-6813fa59|Notion 3.6: External Agents, HTML blocks, and more]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -90,7 +92,7 @@ type: change
 - [[Changes/Notion/2026-07-01-five-new-mcp-connections-for-custom-agents|Five new MCP connections for Custom Agents]] · Apps and Integrations
 - [[Changes/Notion/2026-07-01-your-notion-agents-now-speak-microsoft|Your Notion Agents now speak Microsoft]] · Agent Mode
 - [[Changes/Notion/2026-07-01-smarter-meeting-summaries-with-speaker-labels|Smarter meeting summaries with speaker labels]] · Meeting Notes
-- [[Changes/Notion/2026-07-01-and-a-few-more|And a few more …]] · Agent Mode
+- [[Changes/Notion/2026-07-01-and-a-few-more|And a few more …]] · Apps and Integrations
 - [[Changes/Notion/2026-07-01-track-custom-agent-actions-in-the-audit-log|Track Custom Agent actions in the audit log]] · Agent Mode
 - [[Changes/Notion/2026-07-01-your-agents-shouldn-t-be-stuck-in-one-off-chats-now-you-can-bring-multiple-agent|Your agents shouldn’t be stuck in one-off chats]] · Collaboration
 - [[Changes/Notion/2026-07-01-orchestrate-external-agents-claude-cursor-and-more-soon|Orchestrate External Agents (Claude, Cursor, and more soon)]] · Agent Mode
@@ -107,7 +109,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2021-06-29 · Notion · [[Changes/Notion/2021-06-29-embed-sketch-designs-excalidraw-drawings-framer-prototypes|Embed Sketch designs, Excalidraw drawings & Framer prototypes]]
+- Earliest classified record in the tracked set (unreviewed): 2021-06-29 · Notion · [[Changes/Notion/2021-06-29-embed-sketch-designs-excalidraw-drawings-framer-prototypes|Embed Sketch designs, Excalidraw drawings & Framer prototypes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

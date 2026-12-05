@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: bf98f7fc7ad1957203eb4ebde1399700b58f2f56a036ac1168f85e6cf2dae92f
+machine_hash: de909599e7f79ac816a2797f6dfee4db30a3cfd9c10f943ce8004d99f6188a41
 product: openhands
 product_name: OpenHands
 record:
@@ -59,6 +59,8 @@ type: change
 # refactor(automations): express the activity track height in CSS
 
 **OpenHands** · 2026-10-22 · [[Themes/automation-scheduling|Automation and Scheduling]] · [Official source](https://github.com/OpenHands/OpenHands/releases/tag/v1.30.1) · from [[Releases/OpenHands/openhands-2026-10-22-v1-30-1-github-420407032-fb2ceba2|v1.30.1]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,7 +88,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-change-gain-with-volume-automation|Change gain, with volume automation]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-change-gain-with-volume-automation|Change gain, with volume automation]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

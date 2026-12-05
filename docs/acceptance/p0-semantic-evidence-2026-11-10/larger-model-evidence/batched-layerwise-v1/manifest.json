@@ -1,0 +1,14 @@
+{
+  "complete": true,
+  "artifacts_sha256": {
+    "verification-freeze.json": "c3fd28770a0e626576b86a9531ff47fdd52a2ff4e8c43f1ce0bdfe1c9703bc1d",
+    "verify_batched_layerwise_v1.py": "a05362a591332588e7f59ef23e7f4a7a46103f20b367e0b0e6d1a8315bd61bf4",
+    "supervisor.json": "2dbb393d86269b64e4d512be3fa95bbe53b4dfd26c2a9365c2ca5f4d22572382",
+    "equivalence.json": "a4dd04a958d2ddebbc99fe950573bd47e961fb0acb1dddba6a9589c7d791d76d",
+    "batched_layerwise_model_v1.py": "e6fbfc252d06fd41400baf396b24008eb062d528e469cc579e25a133684733bf",
+    "manifest.json": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "verification.log": "dfb3f55f233ae9ccdc6aacf90a85099b93a9c382a6a14c2c95c0c01c83c65ebe",
+    "conclusion.json": "3b9a0bfcc8edf4d3e3045f2a99e2f5da0712d2360f527bf030f0a1c0316ba1ee",
+    "run_batched_verification_v1.py": "c9b9ea5dd6614ea8e833d0b827b4f2480cb01b74627448be54889728b62eda11"
+  }
+}

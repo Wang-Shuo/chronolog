@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 38ca816da77589214536fd34367048b758ca642e7b10e3da5c87e6cd30ddcbf3
+machine_hash: 7426143d8dbf868d7c59b8d87ec59c7e7fb3c2e7f204415bb94f190363a96fef
 product: gemini
 product_name: Gemini
 record:
@@ -111,6 +111,8 @@ type: change
 # Gemini gets personal, with tailored help based on your Search history
 
 **Gemini** · 2025-03-13 · [[Themes/safety-privacy|Safety and Privacy]] · Launch · [Official source](https://gemini.google/us/release-notes/?hl=en) · from [[Releases/Gemini/gemini-2025-03-13-2025-03-13-af613e5f|Gemini updates — 2025-03-13]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -141,7 +143,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 95c03525990331447b8d5d27c0008e7998d97c85f8e5eadd1a8c9ad05513636d
+machine_hash: 386f55a88ef368082967365f6e58eefc0dab0fa794ca040e76c75d3eb0f681f1
 product: replit
 product_name: Replit
 record:
@@ -44,10 +44,10 @@ record:
   title: Fast Mode now available to everyone
   type: change
 related_changes:
-- '[[Changes/Codex CLI/2025-11-19-native-compaction-support-added-first-class-support-for-compaction-improving-per|Native
-  Compaction Support]]'
 - '[[Changes/Ollama/2025-11-19-3-reliability-and-performance-changes-in-v0-13-0|3
   Reliability and Performance changes in v0.13.0]]'
+- '[[Changes/Devin/2025-11-21-enterprise-api-v2-pagination-limit-update|Enterprise
+  API v2 Pagination Limit Update]]'
 - '[[Changes/Devin/2025-11-21-various-bug-fixes-and-performance-improvements-across-the-platform|Various
   bug fixes and performance improvements across the platform]]'
 source_release: '[[Releases/Replit/replit-2025-11-21-2025-11-21-d3d6b6ca|replit-2025-11-21-2025-11-21-d3d6b6ca]]'
@@ -61,6 +61,8 @@ type: change
 # Fast Mode now available to everyone
 
 **Replit** · 2025-11-21 · [[Themes/reliability-performance|Reliability and Performance]] · Launch · [Official source](https://docs.replit.com/updates/2025/11/21/changelog) · from [[Releases/Replit/replit-2025-11-21-2025-11-21-d3d6b6ca|Replit updates — 2025-11-21]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -91,7 +93,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

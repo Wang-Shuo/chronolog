@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: f48622902ec1e524ac04db0247d8f68c48eb17277358d4e7ee344f73deb0f680
+machine_hash: 7621c82437b75f3223023cba17d70b08e3d19c16530c4cd4a55b404633605652
 product: descript
 product_name: Descript
 record:
@@ -51,12 +51,12 @@ record:
   title: New media generation model selection in Settings
   type: change
 related_changes:
-- '[[Changes/Dify/2025-09-22-5-model-support-changes-in-1-9-0|5 Model Support changes
-  in 1.9.0]]'
-- '[[Changes/Codex CLI/2025-09-23-2-model-support-changes-in-rust-v0-40-0|2 Model
-  Support changes in rust-v0.40.0]]'
+- '[[Changes/Superwhisper/2025-09-23-macos-26-design-ultra-translation-updates|macOS
+  26 Design & Ultra Translation Updates]]'
 - '[[Changes/Windsurf/2025-09-23-gpt-5-codex-is-now-in-windsurf|GPT-5-Codex is now
   in Windsurf!]]'
+- '[[Changes/Descript/2025-09-24-video-regenerate-beta-improvements|Video regenerate
+  (beta) improvements]]'
 source_release: '[[Releases/Descript/descript-2025-09-24-68d436f9a25ccc2773ae3774-f0a4507e|descript-2025-09-24-68d436f9a25ccc2773ae3774-f0a4507e]]'
 source_type: canny_changelog
 theme: model-support
@@ -68,6 +68,8 @@ type: change
 # New media generation model selection in Settings
 
 **Descript** · 2025-09-24 · [[Themes/model-support|Model Support]] · Launch · [Official source](https://feedback.descript.com/changelog/release-roundupseptember-24th-2025) · from [[Releases/Descript/descript-2025-09-24-68d436f9a25ccc2773ae3774-f0a4507e|Release roundup—September 24th, 2025]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -90,7 +92,7 @@ type: change
 - [[Changes/Descript/2025-09-24-4-video-generation-changes-in-release-roundup-september-24th-2025|4 Video Generation changes in Release roundup—September 24th, 2025]] · Video Generation
 - [[Changes/Descript/2025-09-24-rooms-updates-lossless-wav-recording-audio-only-mode-and-camera-resolution-contr|Rooms updates—Lossless WAV recording, Audio-only mode, and Camera resolution…]] · Voice and Audio
 - [[Changes/Descript/2025-09-24-transcription-glossary-now-available-for-all-plans|Transcription glossary now available for all plans]] · Voice and Audio
-- [[Changes/Descript/2025-09-24-video-regenerate-beta-improvements|Video regenerate (beta) improvements]] · Voice and Audio
+- [[Changes/Descript/2025-09-24-video-regenerate-beta-improvements|Video regenerate (beta) improvements]] · Model Support
 - [[Changes/Descript/2025-09-24-what-does-lossless-mean|What does lossless mean?]] · Voice and Audio
 - [[Changes/Descript/2025-09-24-these-new-controls-allow-you-to-optimize-for-your-internet-connection-by-selecti|These new controls allow you to optimize for your internet connection by selecting…]] · Interface Experience
 - [[Changes/Descript/2025-09-24-for-paid-subscribers|For paid subscribers]] · Pricing Model
@@ -111,7 +113,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

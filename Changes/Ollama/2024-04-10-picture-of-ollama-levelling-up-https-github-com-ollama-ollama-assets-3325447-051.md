@@ -6,7 +6,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 8e5bb57f45cfbb698da30430c037a848c5b29c65ec44f1f4909fadbd6d11d4dd
+machine_hash: 8736d5f986191f56c3759fbc0c4cbba76a874f887ee68c1af9242fe373b0c3a8
 product: ollama
 product_name: Ollama
 record:
@@ -33,6 +33,7 @@ record:
   type: change
 source_release: '[[Releases/Ollama/ollama-2024-04-10-v0-1-32-github-150612671-ee04ba9f|ollama-2024-04-10-v0-1-32-github-150612671-ee04ba9f]]'
 source_type: github_releases
+superseded: true
 theme: uncategorized
 title: '!picture of ollama levelling…'
 type: change

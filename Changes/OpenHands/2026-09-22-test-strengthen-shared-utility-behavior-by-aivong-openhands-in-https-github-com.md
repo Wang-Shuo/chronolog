@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: eb4432cb88bccccdfad08eb3a09075fd09d84af0805e5a9292416f635b1ad3f1
+machine_hash: f66f2097579c61d49321da82eb5fdd88eb7592357beb3c91e92416fdcfac296f
 product: openhands
 product_name: OpenHands
 record:
@@ -60,6 +60,8 @@ type: change
 # test: strengthen shared utility behavior
 
 **OpenHands** · 2026-09-22 · [[Themes/collaboration|Collaboration]] · [Official source](https://github.com/OpenHands/OpenHands/releases/tag/v1.21.0) · from [[Releases/OpenHands/openhands-2026-09-22-v1-21-0-github-393402961-64a1cf92|v1.21.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -89,7 +91,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
+- Earliest classified record in the tracked set (unreviewed): 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

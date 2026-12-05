@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: cf778ef7fc70e78db875d515a62d0751fd22a1193ae3be1022e9e4b99210c85f
+machine_hash: e0b58d08187e7b37779f2590c36892d4fd3d78a812b2aae39d59b569c845eb62
 product: opencode
 product_name: OpenCode
 record:
@@ -79,6 +79,8 @@ type: change
 # 12 Developer Workflow changes in v1.1.49
 
 **OpenCode** · 2026-02-03 · [[Themes/developer-workflow|Developer Workflow]] · Digest · [Official source](https://opencode.ai/changelog/v1.1.49) · from [[Releases/OpenCode/opencode-2026-02-03-v1-1-49-276829b4|v1.1.49]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -115,7 +117,6 @@ Source: https://opencode.ai/changelog/v1.1.49
 ## Also in this release
 
 - [[Changes/OpenCode/2026-02-03-revert-pull-request-that-was-mistakenly-merged|Revert pull request that was mistakenly merged]] · Developer Workflow
-- [[Changes/OpenCode/2026-02-03-4-agent-mode-changes-in-v1-1-49|4 Agent Mode changes in v1.1.49]] · Agent Mode
 - [[Changes/OpenCode/2026-02-03-5-model-support-changes-in-v1-1-49|5 Model Support changes in v1.1.49]] · Model Support
 - [[Changes/OpenCode/2026-02-03-desktop-add-project-context-menu-on-right-click|Desktop Add project context menu on right-click]] · Projects and Workspaces
 - [[Changes/OpenCode/2026-02-03-2-apps-and-integrations-changes-in-v1-1-49|2 Apps and Integrations changes in v1.1.49]] · Apps and Integrations
@@ -123,6 +124,7 @@ Source: https://opencode.ai/changelog/v1.1.49
 - [[Changes/OpenCode/2026-02-03-desktop-use-static-language-names-in-thai-localization|Desktop Use static language names in Thai localization]] · Accessibility and Localization
 - [[Changes/OpenCode/2026-02-03-2-editor-experience-changes-in-v1-1-49|2 Editor Experience changes in v1.1.49]] · Editor Experience
 - [[Changes/OpenCode/2026-02-03-18-mobile-and-desktop-changes-in-v1-1-49|18 Mobile and Desktop changes in v1.1.49]] · Mobile and Desktop
+- [[Changes/OpenCode/2026-02-03-4-agent-mode-changes-in-v1-1-49|4 other changes in v1.1.49]] · Other changes
 - [[Changes/OpenCode/2026-02-03-17-other-changes-in-v1-1-49|17 other changes in v1.1.49]] · Other changes
 <!-- chronolog:end -->
 
@@ -136,7 +138,7 @@ Source: https://opencode.ai/changelog/v1.1.49
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
+- Earliest classified record in the tracked set (unreviewed): 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

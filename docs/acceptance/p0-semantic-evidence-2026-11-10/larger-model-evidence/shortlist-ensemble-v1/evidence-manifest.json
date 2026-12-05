@@ -1,0 +1,23 @@
+{
+  "recorded_at": "2026-11-11T03:44:40.548342+00:00",
+  "source_files_sha256": {
+    "_pipeline/semantic-lab/archive_shortlist_results_v1.py": "456ed4fa9d5858816582404669663677399c47e7ced139da8a8be3b53732f40a",
+    "_pipeline/semantic-lab/shortlist_ensemble_v1.py": "db30890e76eb4afff46c86dfb75c3d52cffabe830e1aaabe976b56ab9f671847",
+    "_pipeline/semantic-lab/shortlist-ensemble-v1/conclusion.json": "fd91d8592c0d422e922557da9931dffe18055736e0117f61da85c12670d45b7e",
+    "_pipeline/semantic-lab/shortlist-ensemble-v1/protocol.json": "50e29a4c185b591007de1885dae3d557075240b4c765531e789e32591ec4d3d0",
+    "_pipeline/semantic-lab/shortlist-ensemble-v1/selection-plan.json": "0e16b8290d8b5eba02b77c598f5f2e40e420fb6ec155a92c6fcbbdb12826011d",
+    "_pipeline/semantic-lab/shortlist-ensemble-v1/validation-result.json": "c590b1d8b54bd5d4ca663fcdef6a911874a777abb8e909c9a852a30846d0bb65"
+  },
+  "archived_files_sha256": {
+    "docs/acceptance/p0-semantic-evidence-2026-11-10/larger-model-evidence/shortlist-ensemble-v1/archive_shortlist_results_v1.py": "456ed4fa9d5858816582404669663677399c47e7ced139da8a8be3b53732f40a",
+    "docs/acceptance/p0-semantic-evidence-2026-11-10/larger-model-evidence/shortlist-ensemble-v1/shortlist_ensemble_v1.py": "db30890e76eb4afff46c86dfb75c3d52cffabe830e1aaabe976b56ab9f671847",
+    "docs/acceptance/p0-semantic-evidence-2026-11-10/larger-model-evidence/shortlist-ensemble-v1/shortlist-ensemble-v1/conclusion.json": "fd91d8592c0d422e922557da9931dffe18055736e0117f61da85c12670d45b7e",
+    "docs/acceptance/p0-semantic-evidence-2026-11-10/larger-model-evidence/shortlist-ensemble-v1/shortlist-ensemble-v1/protocol.json": "50e29a4c185b591007de1885dae3d557075240b4c765531e789e32591ec4d3d0",
+    "docs/acceptance/p0-semantic-evidence-2026-11-10/larger-model-evidence/shortlist-ensemble-v1/shortlist-ensemble-v1/selection-plan.json": "0e16b8290d8b5eba02b77c598f5f2e40e420fb6ec155a92c6fcbbdb12826011d",
+    "docs/acceptance/p0-semantic-evidence-2026-11-10/larger-model-evidence/shortlist-ensemble-v1/shortlist-ensemble-v1/validation-result.json": "c590b1d8b54bd5d4ca663fcdef6a911874a777abb8e909c9a852a30846d0bb65"
+  },
+  "copied_files_verified": 6,
+  "candidate_installed": false,
+  "new_independent_samples_selected": false,
+  "limitation": "Repeated development experiments, not independent acceptance."
+}

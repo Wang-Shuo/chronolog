@@ -1,31 +1,21 @@
 ---
 card_id: gemini-cli-2026-04-08-cd5af8
 date: '2026-04-08'
-description: 'Gemini CLI · 2026-04-08 · Context Window: 5 changes in Release v0.37.0
+description: 'Gemini CLI · 2026-04-08 · Other changes: 5 changes in Release v0.37.0
   — feat(context): add configurable memoryBoundaryMarkers setting by @SandyTao520
   in…'
-diffusion:
-  first_in_tracked: '[[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click
-    to select a range]]'
-  inference: No adoption, equivalence, or causation claim.
-  lag_days: 2394
-  relation: same-theme-chronology
-  role: later-observed
-  scope: tracked-products-only
-  theme: context-window
-  tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: ee2bdf8b824c3d7b9c051e9d6ce1af4df3380dd6cfbefdecf96f5a216c910fb2
+machine_hash: 379a24c82e186773d371528de373097440f7dae1c4a02a1d6f90a541e6128a24
 product: gemini-cli
 product_name: Gemini CLI
 record:
   card_id: gemini-cli-2026-04-08-cd5af8
   comparison: ''
   date: '2026-04-08'
-  description: 'Gemini CLI — Release v0.37.0: 5 Context Window changes'
+  description: 'Gemini CLI — Release v0.37.0: 5 other changes'
   evidence:
   - quote: 'feat(context): add configurable memoryBoundaryMarkers setting by @SandyTao520
       in https://github.com/google-gemini/gemini-cli/pull/24020'
@@ -50,27 +40,22 @@ record:
   slug: 5-context-window-changes-in-v0-37-0
   source_release: gemini-cli-2026-04-08-v0-37-0-github-306699346-f88de07d
   source_type: github_releases
-  theme: context-window
-  title: 5 Context Window changes in v0.37.0
+  theme: uncategorized
+  theme_resolution: semantic-boundary-review-v1
+  theme_review_reason: semantic boundary requires source-context review
+  title: 5 other changes in v0.37.0
   type: change
-related_changes:
-- '[[Changes/GitHub Copilot CLI/2026-04-06-slash-command-timeline-entries-now-include-the-command-name-e-g-review-plan-for|Slash
-  command timeline entries now include the command name (e.g., "Review", "Plan")…]]'
-- '[[Changes/OpenCode/2026-04-06-core-fix-output-token-totals-when-reasoning-tokens-are-reported-separately|Core
-  Fix output token totals when reasoning tokens are reported separately]]'
-- '[[Changes/Claude Code/2026-04-08-improved-context-low-warning-to-show-as-a-transient-footer-notification-instead|Improved
-  context-low warning to show as a transient footer notification instead…]]'
 source_release: '[[Releases/Gemini CLI/gemini-cli-2026-04-08-v0-37-0-github-306699346-f88de07d|gemini-cli-2026-04-08-v0-37-0-github-306699346-f88de07d]]'
 source_type: github_releases
-theme: context-window
-title: 5 Context Window changes in v0.37.0
+theme: uncategorized
+title: 5 other changes in v0.37.0
 type: change
 ---
 
 <!-- chronolog:begin region="header" -->
-# 5 Context Window changes in v0.37.0
+# 5 other changes in v0.37.0
 
-**Gemini CLI** · 2026-04-08 · [[Themes/context-window|Context Window]] · Digest · [Official source](https://github.com/google-gemini/gemini-cli/releases/tag/v0.37.0) · from [[Releases/Gemini CLI/gemini-cli-2026-04-08-v0-37-0-github-306699346-f88de07d|Release v0.37.0]]
+**Gemini CLI** · 2026-04-08 · Other changes · Digest · [Official source](https://github.com/google-gemini/gemini-cli/releases/tag/v0.37.0) · from [[Releases/Gemini CLI/gemini-cli-2026-04-08-v0-37-0-github-306699346-f88de07d|Release v0.37.0]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -106,16 +91,11 @@ Source: https://github.com/google-gemini/gemini-cli/releases/tag/v0.37.0
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Context Window
 
-- Earlier: 2026-04-08 · Claude Code · [[Changes/Claude Code/2026-04-08-improved-context-low-warning-to-show-as-a-transient-footer-notification-instead|Improved context-low warning to show as a transient footer notification instead…]]
-- Later: 2026-04-09 · Claude Code · [[Changes/Claude Code/2026-04-09-added-exclude-dynamic-system-prompt-sections-flag-to-print-mode-for-improved-cro|Added --exclude-dynamic-system-prompt-sections flag to print mode for improved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
-## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 9ef7816812cfe92384eb38b54996c9d4e86e86cdcc16c55d504957f821038460
+machine_hash: efeedeff0f5ad1756550670061a657a9c9edfd19d22b90ee0a7f9422f16dca66
 product: raycast
 product_name: Raycast
 record:
@@ -63,6 +63,8 @@ type: change
 # AI : Tool call permission description is parsed as Markdown, allowing for richer content
 
 **Raycast** · 2026-06-12 · [[Themes/safety-privacy|Safety and Privacy]] · [Official source](https://www.raycast.com/changelog/macos/0-64) · from [[Releases/Raycast/raycast-2026-06-12-macos-0-64-6923fe2e|Raycast macos 0.64]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -95,7 +97,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

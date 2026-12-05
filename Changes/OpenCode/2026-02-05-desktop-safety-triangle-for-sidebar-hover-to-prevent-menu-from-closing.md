@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 62a74ecc2c32ea9c8f8dbb28c99657bfef55f7f087ec0bb51b2beb291d5cbf5b
+machine_hash: ddb66d6c9197891c380ff762ee38293ee45e465367dc811db36c01a3be9d0eae
 product: opencode
 product_name: OpenCode
 record:
@@ -68,6 +68,8 @@ type: change
 # Desktop Safety triangle for sidebar hover to prevent menu from closing
 
 **OpenCode** · 2026-02-05 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://opencode.ai/changelog/v1.1.52) · from [[Releases/OpenCode/opencode-2026-02-05-v1-1-52-a6ae0cb1|v1.1.52]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -97,7 +99,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

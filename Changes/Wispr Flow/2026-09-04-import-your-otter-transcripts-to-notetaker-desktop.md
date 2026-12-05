@@ -1,24 +1,23 @@
 ---
 card_id: wispr-flow-2026-09-04-87b998
 date: '2026-09-04'
-description: 'Wispr Flow · 2026-09-04 · Mobile and Desktop: You can now bring your
-  Otter.ai meeting transcripts straight into Wispr Flow. Just drop in your Otter export
-  and…'
+description: 'Wispr Flow · 2026-09-04 · Voice and Audio: You can now bring your Otter.ai
+  meeting transcripts straight into Wispr Flow. Just drop in your Otter export and…'
 diffusion:
-  first_in_tracked: '[[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command
-    + R to insert a speaker label (ctrl + R on Windows)]]'
+  first_in_tracked: '[[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support
+    for Inline Notes]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 2854
+  lag_days: 2979
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
-  theme: mobile-desktop
+  theme: voice
   tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 796dce3cd7a277921745495e48a1b1b7f7100c73790a4c74f1e8d7741f84ea1c
+machine_hash: 60b7849b1dc74d82e9bc7446879c9d07533e2e565293c4bd84180a9dd375c896
 product: wispr-flow
 product_name: Wispr Flow
 record:
@@ -51,19 +50,20 @@ record:
   slug: import-your-otter-transcripts-to-notetaker-desktop
   source_release: wispr-flow-2026-09-04-2026-09-04-ccf2eec3
   source_type: wispr_flow_changelog
-  theme: mobile-desktop
+  theme: voice
+  theme_resolution: semantic-boundary-review-v1
   title: Import Your Otter Transcripts to Notetaker (Desktop)
   type: change
 related_changes:
-- '[[Changes/OpenClaw/2026-09-03-10-mobile-and-desktop-changes-in-v2026-9-1|10 Mobile
-  and Desktop changes in v2026.9.1]]'
-- '[[Changes/Superwhisper/2026-09-03-many-other-macos-27-fixes|Many other macOS 27
-  fixes]]'
-- '[[Changes/OpenCode/2026-09-04-desktop-increase-the-open-in-app-icon-size-for-better-visibility|Desktop
-  Increase the open-in app icon size for better visibility]]'
+- '[[Changes/HeyGen/2026-09-04-voices-settings-in-ai-studio|Voices settings in AI
+  Studio]]'
+- '[[Changes/HeyGen/2026-09-04-cartesia-sonic-3-6-voice-model|Cartesia Sonic 3.6 voice
+  model]]'
+- '[[Changes/HeyGen/2026-09-04-avatar-retirement-and-replacement|Avatar retirement
+  and replacement]]'
 source_release: '[[Releases/Wispr Flow/wispr-flow-2026-09-04-2026-09-04-ccf2eec3|wispr-flow-2026-09-04-2026-09-04-ccf2eec3]]'
 source_type: wispr_flow_changelog
-theme: mobile-desktop
+theme: voice
 title: Import Your Otter Transcripts to Notetaker (Desktop)
 type: change
 ---
@@ -71,7 +71,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # Import Your Otter Transcripts to Notetaker (Desktop)
 
-**Wispr Flow** · 2026-09-04 · [[Themes/mobile-desktop|Mobile and Desktop]] · Launch · [Official source](https://wisprflow.ai/whats-new#september-4-2026) · from [[Releases/Wispr Flow/wispr-flow-2026-09-04-2026-09-04-ccf2eec3|Wispr Flow updates — 2026-09-04]]
+**Wispr Flow** · 2026-09-04 · [[Themes/voice|Voice and Audio]] · Launch · [Official source](https://wisprflow.ai/whats-new#september-4-2026) · from [[Releases/Wispr Flow/wispr-flow-2026-09-04-2026-09-04-ccf2eec3|Wispr Flow updates — 2026-09-04]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -93,16 +95,16 @@ type: change
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Mobile and Desktop
+## Nearby in Voice and Audio
 
-- Earlier: 2026-09-04 · OpenCode · [[Changes/OpenCode/2026-09-04-desktop-increase-the-open-in-app-icon-size-for-better-visibility|Desktop Increase the open-in app icon size for better visibility]]
-- Later: 2026-09-05 · OpenClaw · [[Changes/OpenClaw/2026-09-05-10-mobile-and-desktop-changes-in-v2026-9-2|10 Mobile and Desktop changes in v2026.9.2]]
+- Earlier: 2026-09-04 · HeyGen · [[Changes/HeyGen/2026-09-04-avatar-retirement-and-replacement|Avatar retirement and replacement]]
+- Later: 2026-09-05 · OpenClaw · [[Changes/OpenClaw/2026-09-05-17-voice-and-audio-changes-in-v2026-9-2|17 Voice and Audio changes in v2026.9.2]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

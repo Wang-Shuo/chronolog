@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 89312d4aaf94c6d9d7fe0f1b38d41943415770e3efd6822df595216ffd0f75e4
+machine_hash: 6fc3f9d5e16336486853b4dacb18fff730fe70f1fd58bc74ab7adaecd74f0bcf
 product: heygen
 product_name: HeyGen
 record:
@@ -60,6 +60,8 @@ type: change
 # 800M+ ChatGPT users can now create production-grade videos without leaving…
 
 **HeyGen** · 2026-02-13 · [[Themes/video-generation|Video Generation]] · [Official source](https://heygen.noticeable.news/publications/heygen-is-now-a-native-app-in-chatgpt) · from [[Releases/HeyGen/heygen-2026-02-13-https-heygen-noticeable-news-publications-heygen-is-now-a-native-500b7759|HeyGen is now a native app in ChatGPT]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,7 +89,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-10-21 · Descript · [[Changes/Descript/2020-10-21-descript-now-supports-additional-video-editing-features-to-help-you-create-profe|Descript now supports additional video editing features to help you create…]]
+- Earliest classified record in the tracked set (unreviewed): 2020-10-21 · Descript · [[Changes/Descript/2020-10-21-descript-now-supports-additional-video-editing-features-to-help-you-create-profe|Descript now supports additional video editing features to help you create…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

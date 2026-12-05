@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: a08594be56e8a9e46de28486dfc138d8d9a467ae45ae2ed0369a9fd6072d2919
+machine_hash: 13c396f01eb8273e68ad0f74c9b8d6bbe3be10ef9a00ea1cff36de74d1fddb62
 product: suno
 product_name: Suno
 record:
@@ -57,6 +57,8 @@ type: change
 # Update your mobile app for the latest updates
 
 **Suno** · 2026-08-07 · [[Themes/mobile-desktop|Mobile and Desktop]] · [Official source](https://suno.com/release-notes/updates-to-voices) · from [[Releases/Suno/suno-2026-08-07-e-updates-to-voices-f1709b3a|Updates to Voices]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -81,7 +83,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

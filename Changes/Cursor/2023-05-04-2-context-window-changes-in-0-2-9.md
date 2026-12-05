@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: a00f223b964661c7a1e37d4fd7fbb0e57640ee760b516a9647840f3951abfbe8
+machine_hash: 8d3af33293b9ca6a614d9b67298fe9f9684dcbad94192eae2664e65200ebe95e
 product: cursor
 product_name: Cursor
 record:
@@ -65,6 +65,8 @@ type: change
 # 2 Context Window changes in 0.2.9
 
 **Cursor** · 2023-05-04 · [[Themes/context-window|Context Window]] · Digest · [Official source](https://cursor.com/changelog/0-2-9) · from [[Releases/Cursor/cursor-2023-05-04-0-2-9-https-cursor-com-changelog-0-2-9-fbb1587c|Enhanced Features & Improvements (2023-05-04)]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -96,7 +98,7 @@ Source: https://cursor.com/changelog/0-2-9
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 6251230142c76f3a3e8ad4ef1a7cd317569b6fba171d48eecc1ccba499d3768c
+machine_hash: 7ba8b1dcf4153960d86d4b3d0dc36457b2399af4d3588f2eb771f952c7c43bac
 product: raycast
 product_name: Raycast
 record:
@@ -57,6 +57,8 @@ type: change
 # Teams : Create and Manage Webhook Commands
 
 **Raycast** · 2026-03-27 · [[Themes/collaboration|Collaboration]] · [Official source](https://www.raycast.com/changelog/macos/0-51) · from [[Releases/Raycast/raycast-2026-03-27-macos-0-51-f8c9b4ea|Raycast macos 0.51]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -89,7 +91,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
+- Earliest classified record in the tracked set (unreviewed): 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

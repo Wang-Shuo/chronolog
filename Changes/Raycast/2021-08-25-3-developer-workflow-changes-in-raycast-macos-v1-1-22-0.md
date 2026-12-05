@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: b7b15fb7585c45b3dbdde81d281ac81c2a00278f2365dbaa6184fa8f04796bf6
+machine_hash: fa274186714d7ac1b44561624c6d8028beb32cb60c92fba8be585567ee9163d1
 product: raycast
 product_name: Raycast
 record:
@@ -63,6 +63,8 @@ type: change
 # 3 Developer Workflow changes in Raycast macos-v1 1.22.0
 
 **Raycast** · 2021-08-25 · [[Themes/developer-workflow|Developer Workflow]] · Digest · [Official source](https://www.raycast.com/changelog/macos-v1/1-22-0) · from [[Releases/Raycast/raycast-2021-08-25-macos-v1-1-22-0-74bc9705|Raycast macos-v1 1.22.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -81,7 +83,7 @@ Source: https://www.raycast.com/changelog/macos-v1/1-22-0
 ## Also in this release
 
 - [[Changes/Raycast/2021-08-25-3-interface-experience-changes-in-raycast-macos-v1-1-22-0|3 Interface Experience changes in Raycast macos-v1 1.22.0]] · Interface Experience
-- [[Changes/Raycast/2021-08-25-the-configure-command-action-panel-item-on-the-root-search-will-now-always-take|The Configure Command action panel item ( ⌘ ⇧ , ) on the root search will now always…]] · Editor Experience
+- [[Changes/Raycast/2021-08-25-the-configure-command-action-panel-item-on-the-root-search-will-now-always-take|The Configure Command action panel item ( ⌘ ⇧ , ) on the root search will now always…]] · Interface Experience
 - [[Changes/Raycast/2021-08-25-contacts-added-name-to-the-action-panel-for-more-context|Contacts: Added name to the Action Panel for more context]] · Context Window
 - [[Changes/Raycast/2021-08-25-improve-on-login-start-performance|Improve on-login start performance]] · Account and Access
 - [[Changes/Raycast/2021-08-25-file-search-now-prompts-for-removable-volume-access-permission-if-required-this|File search: Now prompts for "Removable Volume" access permission if required]] · Safety and Privacy
@@ -99,7 +101,7 @@ Source: https://www.raycast.com/changelog/macos-v1/1-22-0
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
+- Earliest classified record in the tracked set (unreviewed): 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

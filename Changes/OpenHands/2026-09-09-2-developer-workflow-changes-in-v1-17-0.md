@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 8c8b3f343d0ae4742423c28d9f6ce8405d4d3f97d33d4ee8fde8a86351b17b09
+machine_hash: c2f35e5b936e404f79154885fcc5fca600ca64d42a9f45376347a167b4f96bbb
 product: openhands
 product_name: OpenHands
 record:
@@ -60,6 +60,8 @@ type: change
 # 2 Developer Workflow changes in v1.17.0
 
 **OpenHands** · 2026-09-09 · [[Themes/developer-workflow|Developer Workflow]] · Digest · [Official source](https://github.com/OpenHands/OpenHands/releases/tag/v1.17.0) · from [[Releases/OpenHands/openhands-2026-09-09-v1-17-0-github-385787922-b4569793|v1.17.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -92,7 +94,7 @@ Source: https://github.com/OpenHands/OpenHands/releases/tag/v1.17.0
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
+- Earliest classified record in the tracked set (unreviewed): 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

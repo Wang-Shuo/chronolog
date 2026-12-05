@@ -7,7 +7,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 872b016ad6fbeac0627b6e00e8edcfd13d715c4c55b6ab64b82828d996d5f396
+machine_hash: d9d6765ff55bf0c795596555f90eff0073ab55ba622fcc78fbae739786c49413
 product: raycast
 product_name: Raycast
 record:
@@ -99,7 +99,7 @@ Source: https://www.raycast.com/changelog/windows/0-62
 ## Also in this release
 
 - [[Changes/Raycast/2026-06-03-store-added-support-for-filtering-by-installed-extensions|Store : Added support for filtering by “Installed” extensions]] · Apps and Integrations
-- [[Changes/Raycast/2026-06-03-file-search-added-open-in-file-explorer-command-when-entering-a-file-path-in-the|File Search : Added “Open In File Explorer” command when entering a file path…]] · Developer Workflow
+- [[Changes/Raycast/2026-06-03-file-search-added-open-in-file-explorer-command-when-entering-a-file-path-in-the|File Search : Added “Open In File Explorer” command when entering a file path…]] · Interface Experience
 - [[Changes/Raycast/2026-06-03-2-interface-experience-changes-in-raycast-windows-0-62|2 Interface Experience changes in Raycast windows 0.62]] · Interface Experience
 <!-- chronolog:end -->
 

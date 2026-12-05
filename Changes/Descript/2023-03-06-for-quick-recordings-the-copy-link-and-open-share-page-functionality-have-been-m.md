@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 600848332c4777e6bfc415f5f7c7117ec181b998258ee5bfc22c9caddb9ee746
+machine_hash: 90f9bd576b760b782a02cc78bdcd6cd6371606c9a3eddd0bc273d37883899df9
 product: descript
 product_name: Descript
 record:
@@ -63,6 +63,8 @@ type: change
 # For quick recordings, the copy link and open share page functionality have been…
 
 **Descript** · 2023-03-06 · [[Themes/collaboration|Collaboration]] · [Official source](https://feedback.descript.com/changelog/version-59-release) · from [[Releases/Descript/descript-2023-03-06-64064357b78c0a451541c0be-6a0feeb9|Version 59 Release]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -90,7 +92,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
+- Earliest classified record in the tracked set (unreviewed): 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

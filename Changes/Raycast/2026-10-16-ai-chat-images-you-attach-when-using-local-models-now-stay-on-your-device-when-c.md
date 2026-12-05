@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: d8ff771c37dde8d263845f3fe46769b13fd73950cec64319c4eed0e6fc04fe09
+machine_hash: 395edf9973ec7381cb3d362ff517a2daa3c23969101508a8c62b5462df682a4a
 product: raycast
 product_name: Raycast
 record:
@@ -61,6 +61,8 @@ type: change
 # AI Chat : Images you attach when using local models now stay on your device…
 
 **Raycast** · 2026-10-16 · [[Themes/model-support|Model Support]] · [Official source](https://www.raycast.com/changelog/windows/2-8) · from [[Releases/Raycast/raycast-2026-10-16-windows-2-8-bbe2969f|Raycast windows 2.8]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -75,12 +77,12 @@ type: change
 - [[Changes/Raycast/2026-10-16-ai-chat-show-a-subscription-prompt-when-sending-a-message-while-signed-out-inste|AI Chat : Show a subscription prompt when sending a message while signed out…]] · Pricing Model
 - [[Changes/Raycast/2026-10-16-3-interface-experience-changes-in-raycast-windows-2-8|3 Interface Experience changes in Raycast windows 2.8]] · Interface Experience
 - [[Changes/Raycast/2026-10-16-custom-providers-numeric-provider-api-keys-are-now-kept-exactly-as-written-and-a|Custom Providers : Numeric provider API keys are now kept exactly as written…]] · Account and Access
-- [[Changes/Raycast/2026-10-16-this-update-is-about-speed-file-search-returns-results-up-to-6-faster-and-handle|This update is about speed]] · Memory and Personalization
+- [[Changes/Raycast/2026-10-16-this-update-is-about-speed-file-search-returns-results-up-to-6-faster-and-handle|This update is about speed]] · Interface Experience
 - [[Changes/Raycast/2026-10-16-ai-skills-browse-installed-extension-skills-in-ai-settings-8d0d0e|AI Skills : Browse installed extension skills in AI settings]] · Search and Browsing
 - [[Changes/Raycast/2026-10-16-ai-chat-made-mention-labels-clearer-by-distinguishing-skills-and-mcp-tools-a49be1|AI Chat : Made mention labels clearer by distinguishing skills and MCP tools]] · Apps and Integrations
 - [[Changes/Raycast/2026-10-16-4-reliability-and-performance-changes-in-raycast-windows-2-8|4 Reliability and Performance changes in Raycast windows 2.8]] · Reliability and Performance
 - [[Changes/Raycast/2026-10-16-ai-chat-agents-you-turn-off-in-settings-no-longer-appear-in-the-composer|AI Chat : Agents you turn off in Settings no longer appear in the composer]] · Agent Mode
-- [[Changes/Raycast/2026-10-16-lighter-at-startup-raycast-uses-about-20-less-memory-at-launch-and-starts-faster-bbc58a|Lighter at startup : Raycast uses about 20% less memory at launch and starts faster]] · Memory and Personalization
+- [[Changes/Raycast/2026-10-16-lighter-at-startup-raycast-uses-about-20-less-memory-at-launch-and-starts-faster-bbc58a|Lighter at startup : Raycast uses about 20% less memory at launch and starts faster]] · Reliability and Performance
 - [[Changes/Raycast/2026-10-16-dictation-settings-are-now-organised-better-making-it-easier-to-find-exactly-wha|Dictation: Settings are now organised better, making it easier to find exactly what…]] · Voice and Audio
 - [[Changes/Raycast/2026-10-16-11-other-changes-in-raycast-windows-2-8|11 other changes in Raycast windows 2.8]] · Other changes
 <!-- chronolog:end -->
@@ -95,7 +97,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

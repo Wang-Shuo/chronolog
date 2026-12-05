@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: cbb2b3eec11f46631ca2ebd795a005b76245812c3d873640674cecb06201bec7
+machine_hash: 0ffca25a76da3ac8f17f3b3aa60cac74557780006b47d0ec8ce82b5ffb64e525
 product: cursor
 product_name: Cursor
 record:
@@ -43,11 +43,11 @@ record:
   title: Drag images into the Command-K prompt bar!
   type: change
 related_changes:
-- '[[Changes/Superwhisper/2024-01-14-onboarding-flow-activation-bug-fix|Onboarding
-  flow activation bug fix]]'
 - '[[Changes/Descript/2024-01-22-animation-curve-presets|Animation Curve Presets]]'
 - '[[Changes/Dify/2024-01-24-for-ease-of-use-tools-has-been-relocated-to-the-main-product-menu-centralizing-c|For
   ease of use, "Tools" has been relocated to the main product menu, centralizing…]]'
+- '[[Changes/Raycast/2024-01-24-another-new-action-this-time-to-disable-commands-from-the-root-search-search-for|Another
+  new action, this time to disable commands from the root search]]'
 source_release: '[[Releases/Cursor/cursor-2024-02-02-0-25-x-https-cursor-com-changelog-0-25-x-29976ab7|cursor-2024-02-02-0-25-x-https-cursor-com-changelog-0-25-x-29976ab7]]'
 source_type: cursor_changelog
 theme: interface-experience
@@ -59,6 +59,8 @@ type: change
 # Drag images into the Command-K prompt bar!
 
 **Cursor** · 2024-02-02 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://cursor.com/changelog/0-25-x) · from [[Releases/Cursor/cursor-2024-02-02-0-25-x-https-cursor-com-changelog-0-25-x-29976ab7|Command-K Vision Support]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -78,14 +80,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Interface Experience
 
-- Earlier: 2024-01-24 · Dify · [[Changes/Dify/2024-01-24-for-ease-of-use-tools-has-been-relocated-to-the-main-product-menu-centralizing-c|For ease of use, "Tools" has been relocated to the main product menu, centralizing…]]
+- Earlier: 2024-01-24 · Raycast · [[Changes/Raycast/2024-01-24-another-new-action-this-time-to-disable-commands-from-the-root-search-search-for|Another new action, this time to disable commands from the root search]]
 - Later: 2024-02-07 · Raycast · [[Changes/Raycast/2024-02-07-application-hotkey-improved-the-behavior-for-minimized-applications|Application Hotkey : improved the behavior for minimized applications]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

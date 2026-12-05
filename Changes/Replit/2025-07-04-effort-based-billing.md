@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: pricing
-machine_hash: 7fc3f7d37c8fe662214a95d2382c427987091926345c539adddb7f2d895c942a
+machine_hash: de711af66d85d847d24ffb7c15fae73079ae945111e1b03ec8b5bfe34bea08fa
 product: replit
 product_name: Replit
 record:
@@ -64,6 +64,8 @@ type: change
 # Effort-based billing
 
 **Replit** · 2025-07-04 · [[Themes/pricing-model|Pricing Model]] · Pricing · [Official source](https://docs.replit.com/updates/2025/07/04/changelog) · from [[Releases/Replit/replit-2025-07-04-2025-07-04-cb49ecc5|Replit updates — 2025-07-04]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -93,7 +95,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

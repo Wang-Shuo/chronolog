@@ -8,7 +8,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 071cb53352895ba104c8b8f70b7e069482762b8e894c807dac60eebbdcee7891
+machine_hash: e927e6832af0c04f531975076a335033cd42955be5fcd87ffe0d7fd42b12f375
 product: raycast
 product_name: Raycast
 record:
@@ -68,7 +68,7 @@ Source: https://www.raycast.com/changelog/macos-v1/1-43-0
 <!-- chronolog:begin region="context" -->
 ## Also in this release
 
-- [[Changes/Raycast/2022-11-09-root-search-application-names-should-be-correctly-localized-even-if-spotlight-in|Root Search: Application names should be correctly localized even if Spotlight…]] · Accessibility and Localization
+- [[Changes/Raycast/2022-11-09-root-search-application-names-should-be-correctly-localized-even-if-spotlight-in|Root Search: Application names should be correctly localized even if Spotlight…]] · Interface Experience
 - [[Changes/Raycast/2022-11-09-calculator-history|Calculator History]] · Developer Workflow
 - [[Changes/Raycast/2022-11-09-screenshots-new-paste-recent-screenshot-command-to-paste-the-recent-screenshot-t|Screenshots: New Paste Recent Screenshot command to paste the recent screenshot…]] · Developer Workflow
 <!-- chronolog:end -->

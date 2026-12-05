@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 55c6172f6138958ef4ea6207299b2644e52334903fbd9e06136be4f4c67ae652
+machine_hash: a66dd678eac4897a57424bf354da438b7413c34f95953bfb8bc79289a49a6450
 product: google-antigravity
 product_name: Google Antigravity
 record:
@@ -60,6 +60,8 @@ type: change
 # Improved UI responsiveness for chat interactions, including creating conversations…
 
 **Google Antigravity** · 2026-02-19 · [[Themes/reliability-performance|Reliability and Performance]] · [Official source](https://antigravity.google/releases?tab=ide&version=1.18.3) · from [[Releases/Google Antigravity/google-antigravity-2026-02-19-rel-ide-1-18-3-953db04c|IDE v1.18.3 — Settings, Artifacts, and Stability]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -88,7 +90,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

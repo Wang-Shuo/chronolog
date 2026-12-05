@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 150452d93a0ce034dc9e87959fbf0a3e9c4a2d40a479407cd7a9428385411fae
+machine_hash: 40787b387dfac571119654bf46dee5de42c30a8e1c9b1d25ce09d6d7a0c4cbc0
 product: raycast
 product_name: Raycast
 record:
@@ -62,6 +62,8 @@ type: change
 # Focus: Use Pause Focus Session , Resume Focus Session and Complete Focus Session…
 
 **Raycast** · 2026-06-12 · [[Themes/projects-workspaces|Projects and Workspaces]] · [Official source](https://www.raycast.com/changelog/macos/0-64) · from [[Releases/Raycast/raycast-2026-06-12-macos-0-64-6923fe2e|Raycast macos 0.64]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -94,7 +96,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2022-12-15 · ChatGPT · [[Changes/ChatGPT/2022-12-15-conversation-history-you-ll-soon-be-able-to-view-past-conversations-with-chatgpt|Conversation history: You’ll soon be able to view past conversations with ChatGPT…]]
+- Earliest classified record in the tracked set (unreviewed): 2022-12-15 · ChatGPT · [[Changes/ChatGPT/2022-12-15-conversation-history-you-ll-soon-be-able-to-view-past-conversations-with-chatgpt|Conversation history: You’ll soon be able to view past conversations with ChatGPT…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: launch
-machine_hash: 35418489419f543027d5aa468b9fec92e6994678e73b920969fc53c5bba67a26
+machine_hash: 2e2141fc70dfdec5864f28381b88a2b6ca0e5f2f75a915007125db24d1361ae7
 product: cursor
 product_name: Cursor
 record:
@@ -50,8 +50,8 @@ record:
   title: Deploy agents wherever you need them
   type: change
 related_changes:
-- '[[Changes/Notion/2026-10-19-connect-your-chatgpt-plus-pro-or-go-plan-to-your-personal-notion-agent|Connect
-  your ChatGPT Plus, Pro, or Go plan to your personal Notion Agent]]'
+- '[[Changes/Notion/2026-10-19-we-rebuilt-our-agent-harness-again|We rebuilt our agent
+  harness]]'
 - '[[Changes/OpenHands/2026-10-19-3-agent-mode-changes-in-v1-28-0|3 Agent Mode changes
   in v1.28.0]]'
 - '[[Changes/OpenHands/2026-10-19-chore-bump-agent-server-to-1-56-0-by-all-hands-bot-in-https-github-com-openhands|chore:
@@ -67,6 +67,8 @@ type: change
 # Deploy agents wherever you need them
 
 **Cursor** · 2026-10-20 · [[Themes/agent-mode|Agent Mode]] · Launch · [Official source](https://cursor.com/changelog/agent-sdk) · from [[Releases/Cursor/cursor-2026-10-20-agent-sdk-https-cursor-com-changelog-agent-sdk-00fcb04c|Agent SDK]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -95,7 +97,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

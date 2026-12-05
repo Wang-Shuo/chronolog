@@ -1,24 +1,14 @@
 ---
 card_id: zai-api-2025-12-22-d06c76
 date: '2025-12-22'
-description: 'Z.ai API · 2025-12-22 · Files and Data: The update brings open-source
+description: 'Z.ai API · 2025-12-22 · Other changes: The update brings open-source
   SOTA performance on major coding and reasoning benchmarks, enhanced agentic coding
   for…'
-diffusion:
-  first_in_tracked: '[[Changes/Descript/2019-09-18-in-document-export-there-s-a-field-where-the-user-can-add-the-number-of-seconds|Timecode
-    offset]]'
-  inference: No adoption, equivalence, or causation claim.
-  lag_days: 2287
-  relation: same-theme-chronology
-  role: later-observed
-  scope: tracked-products-only
-  theme: file-data
-  tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: change
-machine_hash: 36e79178fc2f815a7dd0a65ad770073b2610d321ef5a138d40d50600c6696e42
+machine_hash: d659fc9120f9a896ab970cdfbcce5a69fd42819ce0c05fa14e67a15c3f734672
 product: zai-api
 product_name: Z.ai API
 record:
@@ -44,31 +34,20 @@ record:
   slug: the-update-brings-open-source-sota-performance-on-major-coding-and-reasoning-ben
   source_release: zai-api-2025-12-22-2025-12-22-glm-4-7-e7dab162
   source_type: zai_changelog
-  theme: file-data
-  theme_matches:
-  - matched_terms:
-    - agentic
-    score: 50
-    theme: agent-mode
-  - matched_terms:
-    - llm
-    score: 50
-    theme: model-support
-  - matched_terms:
-    - performance
-    score: 50
-    theme: reliability-performance
-  theme_resolution: manual-semantic-rule-v1
+  theme: uncategorized
+  theme_resolution: evidence-bound-semantic-review-v1
+  theme_review:
+    rationale: A broad model-quality summary combines coding and documents without
+      establishing a single primary capability.
+    reviewed_on: '2026-11-10'
+    reviewer: Codex · archived-evidence semantic review
+    source_sha256: 29df7b05b6cc38fc01fefc430405247e6074c90be78fbffae161faaaae26f763
+    theme: uncategorized
   title: The update brings open-source SOTA performance on major coding and reasoning…
   type: change
-related_changes:
-- '[[Changes/ElevenLabs/2025-12-15-knowledge-base|Knowledge Base]]'
-- '[[Changes/ElevenLabs/2025-12-15-new-endpoints|New Endpoints]]'
-- '[[Changes/Open WebUI/2025-12-21-6-files-and-data-changes-in-v0-6-42|6 Files and
-  Data changes in v0.6.42]]'
 source_release: '[[Releases/Z.ai API/zai-api-2025-12-22-2025-12-22-glm-4-7-e7dab162|zai-api-2025-12-22-2025-12-22-glm-4-7-e7dab162]]'
 source_type: zai_changelog
-theme: file-data
+theme: uncategorized
 title: The update brings open-source SOTA performance on major coding and reasoning…
 type: change
 ---
@@ -76,7 +55,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # The update brings open-source SOTA performance on major coding and reasoning…
 
-**Z.ai API** · 2025-12-22 · [[Themes/file-data|Files and Data]] · [Official source](https://docs.z.ai/release-notes/new-released) · from [[Releases/Z.ai API/zai-api-2025-12-22-2025-12-22-glm-4-7-e7dab162|GLM-4.7]]
+**Z.ai API** · 2025-12-22 · Other changes · [Official source](https://docs.z.ai/release-notes/new-released) · from [[Releases/Z.ai API/zai-api-2025-12-22-2025-12-22-glm-4-7-e7dab162|GLM-4.7]]
+
+Theme classification reviewed: 2026-11-10 · Codex · archived-evidence semantic review. This is not a capability launch-date review.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -92,16 +73,11 @@ type: change
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Files and Data
 
-- Earlier: 2025-12-21 · Open WebUI · [[Changes/Open WebUI/2025-12-21-6-files-and-data-changes-in-v0-6-42|6 Files and Data changes in v0.6.42]]
-- Later: 2025-12-25 · Dify · [[Changes/Dify/2025-12-25-add-file-upload-enabled-check-and-new-i18n-message-by-halogen22-in-https-github|Add file upload enabled check and new i18n message]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
-## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-in-document-export-there-s-a-field-where-the-user-can-add-the-number-of-seconds|Timecode offset]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

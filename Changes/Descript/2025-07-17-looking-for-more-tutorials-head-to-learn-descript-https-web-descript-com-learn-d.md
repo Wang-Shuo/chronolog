@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 054fe53ab68c8481b6633c0b6892be4cd05f56428994612a63af7b9ebfebeb8c
+machine_hash: 13839400e226a0c7ab67add3209d9372fa9e4a06646158355a1eca2f9420cb33
 product: descript
 product_name: Descript
 record:
@@ -59,8 +59,7 @@ record:
   title: Looking for more tutorials?
   type: change
 related_changes:
-- '[[Changes/Notion/2025-07-10-search-gmail-with-enterprise-search|Search Gmail with
-  Enterprise Search]]'
+- '[[Changes/Notion/2025-07-10-and-search-across-linear|and search across Linear]]'
 - '[[Changes/Open WebUI/2025-07-14-looking-for-an-enterprise-plan-https-docs-openwebui-com-enterprise-speak-with-ou|
   Looking for an Enterprise Plan((source link)]]'
 - '[[Changes/Midjourney/2025-07-16-we-re-starting-to-investigate-opening-up-an-enterprise-api-for-people-to-start-i|Enterprise
@@ -76,6 +75,8 @@ type: change
 # Looking for more tutorials?
 
 **Descript** · 2025-07-17 · [[Themes/enterprise-admin|Enterprise and Administration]] · [Official source](https://feedback.descript.com/changelog/announcingbrand-studio-and-layout-remixing) · from [[Releases/Descript/descript-2025-07-17-68791ed11d4d86d77022ab4c-f89d5f43| Announcing—Brand studio, and layout remixing]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -110,7 +111,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
+- Earliest classified record in the tracked set (unreviewed): 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

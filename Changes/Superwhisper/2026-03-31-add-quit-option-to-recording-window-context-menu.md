@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 2a1fccf1ec27a52b506fee51b3f62a797b38cb60935d2d0d9b21b69114d66d2d
+machine_hash: 20bde5605bf067dcceb317f0e2f9ed75b5aa0c6b0070bbfbb922697a89002683
 product: superwhisper
 product_name: Superwhisper
 record:
@@ -68,6 +68,8 @@ type: change
 # Add quit option to recording window context menu
 
 **Superwhisper** · 2026-03-31 · [[Themes/context-window|Context Window]] · [Official source](https://superwhisper.com/changelog?platform=windows) · from [[Releases/Superwhisper/superwhisper-2026-03-31-windows-1-3-6-8ffda89e|Superwhisper Windows 1.3.6]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -93,7 +95,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

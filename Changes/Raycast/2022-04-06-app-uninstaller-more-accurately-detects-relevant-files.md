@@ -7,7 +7,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 2afa15e56048d3dfdd2373780bfc3a66bebe7bd12226a438155a0a97ba7aa802
+machine_hash: 2f197bd2c7b967f5ab8b520bdb599516900819d98c3818ba494259e605e7f0df
 product: raycast
 product_name: Raycast
 record:
@@ -55,7 +55,7 @@ type: change
 <!-- chronolog:begin region="context" -->
 ## Also in this release
 
-- [[Changes/Raycast/2022-04-06-root-search-improved-the-performance-of-indexing-apps-and-preferences|Root Search : Improved the performance of indexing apps and preferences]] · Reliability and Performance
+- [[Changes/Raycast/2022-04-06-root-search-improved-the-performance-of-indexing-apps-and-preferences|Root Search : Improved the performance of indexing apps and preferences]] · Interface Experience
 - [[Changes/Raycast/2022-04-06-upcoming-calendar-events-in-the-menu-bar|Upcoming calendar events in the menu bar]] · Interface Experience
 - [[Changes/Raycast/2022-04-06-app-updater-added-flow-to-help-fix-permission-problems-for-non-root-users-added|App Updater: added flow to help fix permission problems for non-root users, added…]] · Safety and Privacy
 <!-- chronolog:end -->

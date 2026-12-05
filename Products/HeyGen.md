@@ -14,8 +14,8 @@ coverage:
   url: https://heygen.noticeable.news/
 created: '2025-11-29'
 date: '2026-10-28'
-description: 'HeyGen: 47 archived releases and 247 tracked changes.'
-machine_hash: 10ad87f82806afcc6750bb4b68bc737345b149cbd10fc2eec5c41fa86984674a
+description: 'HeyGen: 47 archived releases and 245 tracked changes.'
+machine_hash: 6038f33ff1f525d3c69236cb4a3cdcf2656231af5e3860491a707d9fc2ce9456
 modified: '2026-10-28'
 product: heygen
 product_name: HeyGen
@@ -24,10 +24,10 @@ tags:
 - product
 title: HeyGen
 top_themes:
-- voice
 - multimodal
-- enterprise-admin
+- voice
 - video-generation
+- enterprise-admin
 - editor-experience
 - agent-mode
 - pricing-model
@@ -40,12 +40,11 @@ top_themes:
 - search-browsing
 - image-generation
 - presentation-creation
-- memory
 - mobile-desktop
 - automation-scheduling
 - file-data
-- music-generation
-verbosity_baseline: 5.26
+- memory
+verbosity_baseline: 5.21
 ---
 
 <!-- chronolog:begin region="header" -->
@@ -85,15 +84,15 @@ No reviewed eras assigned yet. The release archive below is chronological.
 
 ## Themes
 <!-- chronolog:begin region="themes" -->
-- [[Themes/multimodal|Multimodal Input]] · 46 cards · ████████████
-- [[Themes/voice|Voice and Audio]] · 46 cards · ████████████
-- [[Themes/enterprise-admin|Enterprise and Administration]] · 23 cards · ██████
-- [[Themes/video-generation|Video Generation]] · 21 cards · █████
-- [[Themes/editor-experience|Editor Experience]] · 17 cards · ████
+- [[Themes/multimodal|Multimodal Input]] · 45 cards · ████████████
+- [[Themes/voice|Voice and Audio]] · 44 cards · ████████████
+- [[Themes/video-generation|Video Generation]] · 24 cards · ██████
+- [[Themes/enterprise-admin|Enterprise and Administration]] · 22 cards · ██████
 - [[Themes/agent-mode|Agent Mode]] · 16 cards · ████
+- [[Themes/editor-experience|Editor Experience]] · 16 cards · ████
 - [[Themes/pricing-model|Pricing Model]] · 15 cards · ████
 - [[Themes/collaboration|Collaboration]] · 9 cards · ██
-- Other changes · 11 cards
+- Other changes · 12 cards
 <!-- chronolog:end -->
 
 ## Recent releases
@@ -174,9 +173,9 @@ Acquisition details, how cards are made and known gaps: [[About]].
 
 <!-- chronolog:begin region="changes" -->
 <details class="disclosure">
-<summary>All tracked changes (247 cards)</summary>
+<summary>All tracked changes (245 cards)</summary>
 
-**2026** · 230 cards
+**2026** · 228 cards
 
 - 2026-10-28 · Voice and Audio: [[Changes/HeyGen/2026-10-28-why-it-matters|Why it matters]]
 - 2026-10-28 · Voice and Audio: [[Changes/HeyGen/2026-10-28-you-can-now-record-a-line-on-your-phone-or-laptop-and-get-it-back-in-your-heygen|Record a line on your phone or laptop and get it back in your HeyGen Voice]]
@@ -188,7 +187,7 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2026-10-14 · Voice and Audio: [[Changes/HeyGen/2026-10-14-use-your-voice-in-other-languages|Use your voice in other languages]]
 - 2026-10-14 · Voice and Audio: [[Changes/HeyGen/2026-10-14-go-further-with-professional-voice-clone|Go further with Professional Voice Clone]]
 - 2026-10-14 · Voice and Audio: [[Changes/HeyGen/2026-10-14-match-your-voice-to-the-scene-with-adaptive-mode|Match your voice to the scene with Adaptive Mode]]
-- 2026-10-14 · Voice and Audio: [[Changes/HeyGen/2026-10-14-heygen-voice-is-our-new-voice-model-and-the-first-built-to-adapt-to-video-it-ran|HeyGen Voice is our new voice model, and the first built to adapt to video]]
+- 2026-10-14 · Model Support: [[Changes/HeyGen/2026-10-14-heygen-voice-is-our-new-voice-model-and-the-first-built-to-adapt-to-video-it-ran|HeyGen Voice is our new voice model, and the first built to adapt to video]]
 - 2026-10-14 · Voice and Audio: [[Changes/HeyGen/2026-10-14-create-your-voice-from-a-short-recording|Create your voice from a short recording]]
 - 2026-10-13 · Video Generation: [[Changes/HeyGen/2026-10-13-heygen-video-1-0-api|HeyGen Video 1.0 API]]
 - 2026-10-13 · Pricing Model: [[Changes/HeyGen/2026-10-13-video-translate-one-submit-button|Video Translate: One submit button]]
@@ -213,7 +212,7 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2026-10-13 · Video Generation: [[Changes/HeyGen/2026-10-13-folders|Folders]]
 - 2026-10-13 · Agent Mode: [[Changes/HeyGen/2026-10-13-video-agent|Video Agent]]
 - 2026-10-13 · Enterprise and Administration: [[Changes/HeyGen/2026-10-13-member-usage-limits-and-requests|Member usage limits and requests]]
-- 2026-10-13 · Voice and Audio: [[Changes/HeyGen/2026-10-13-here-s-what-s-new-in-the-heygen-api-this-month-the-heygen-video-api-is-live-you|Here's what's new in the HeyGen API this month]]
+- 2026-10-13 · Other changes: [[Changes/HeyGen/2026-10-13-here-s-what-s-new-in-the-heygen-api-this-month-the-heygen-video-api-is-live-you|Here's what's new in the HeyGen API this month]]
 - 2026-10-13 · Agent Mode: [[Changes/HeyGen/2026-10-13-default-voiceover-is-now-elevenlabs-v4|Default voiceover is now ElevenLabs v4]]
 - 2026-10-13 · Collaboration: [[Changes/HeyGen/2026-10-13-voices-page|Voices page]]
 - 2026-10-13 · Agent Mode: [[Changes/HeyGen/2026-10-13-collaborate-in-video-agent|Collaborate in Video Agent]]
@@ -245,7 +244,7 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2026-09-04 · Voice and Audio: [[Changes/HeyGen/2026-09-04-template-controls|Template controls]]
 - 2026-08-20 · Other changes: [[Changes/HeyGen/2026-08-20-5-other-changes-in-introducing-edit-look|5 other changes in Introducing Edit Look]]
 - 2026-08-20 · Multimodal Input: [[Changes/HeyGen/2026-08-20-why-it-matters|Why it matters]]
-- 2026-08-20 · Editor Experience: [[Changes/HeyGen/2026-08-20-your-avatar-doesn-t-have-to-be-stuck-with-the-day-you-recorded-it-edit-look-lets|Your avatar doesn't have to be stuck with the day you recorded it]]
+- 2026-08-20 · Video Generation: [[Changes/HeyGen/2026-08-20-your-avatar-doesn-t-have-to-be-stuck-with-the-day-you-recorded-it-edit-look-lets|Your avatar doesn't have to be stuck with the day you recorded it]]
 - 2026-08-11 · Agent Mode: [[Changes/HeyGen/2026-08-11-why-it-matters|Why it matters]]
 - 2026-08-11 · Other changes: [[Changes/HeyGen/2026-08-11-2-other-changes-in-introducing-heygen-for-real-estate|2 other changes in Introducing HeyGen for Real Estate]]
 - 2026-08-11 · Multimodal Input: [[Changes/HeyGen/2026-08-11-turn-any-local-market-knowledge-into-a-professional-on-brand-video-in-minutes-no|Turn any local market knowledge into a professional, on-brand video in minutes, no…]]
@@ -258,7 +257,7 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2026-08-07 · Voice and Audio: [[Changes/HeyGen/2026-08-07-video-podcast|Video podcast]]
 - 2026-08-07 · Other changes: [[Changes/HeyGen/2026-08-07-these-selections-are-used-to-generate-a-script-that-better-matches-the-intended|These selections are used to generate a script that better matches the intended use…]]
 - 2026-08-07 · Enterprise and Administration: [[Changes/HeyGen/2026-08-07-why-it-matters-991e65|Why it matters]]
-- 2026-08-07 · Memory and Personalization: [[Changes/HeyGen/2026-08-07-when-users-enable-generate-script-with-ai-they-can-now-specify-the-script-s-goal|When users enable Generate Script with AI , they can now specify the script’s goal…]]
+- 2026-08-07 · Video Generation: [[Changes/HeyGen/2026-08-07-when-users-enable-generate-script-with-ai-they-can-now-specify-the-script-s-goal|When users enable Generate Script with AI , they can now specify the script’s goal…]]
 - 2026-08-07 · Voice and Audio: [[Changes/HeyGen/2026-08-07-advanced-settings-redesign|Advanced settings redesign]]
 - 2026-08-07 · Enterprise and Administration: [[Changes/HeyGen/2026-08-07-why-it-matters|Why it matters]]
 - 2026-08-07 · Enterprise and Administration: [[Changes/HeyGen/2026-08-07-a-enterprise-plan-features|A) Enterprise plan features]]
@@ -278,7 +277,7 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2026-07-29 · Voice and Audio: [[Changes/HeyGen/2026-07-29-why-it-matters|Why it matters]]
 - 2026-07-29 · Collaboration: [[Changes/HeyGen/2026-07-29-two-ai-hosts-share-a-real-studio-scene-reacting-to-each-other-rather-than-appear|Two AI hosts share a real studio scene, reacting to each other rather than appearing…]]
 - 2026-07-29 · Voice and Audio: [[Changes/HeyGen/2026-07-29-full-script-editing-before-render-edit-any-line-and-the-voice-updates-automatica|Full script editing before render: Edit any line and the voice updates automatically]]
-- 2026-07-23 · Music Generation: [[Changes/HeyGen/2026-07-23-result-one-prompt-produces-a-complete-video-presenter-b-roll-captions-music-and|Result: One prompt produces a complete video: presenter, B-roll, captions, music…]]
+- 2026-07-23 · Video Generation: [[Changes/HeyGen/2026-07-23-result-one-prompt-produces-a-complete-video-presenter-b-roll-captions-music-and|Result: One prompt produces a complete video: presenter, B-roll, captions, music…]]
 - 2026-07-23 · Voice and Audio: [[Changes/HeyGen/2026-07-23-your-avatar-still-delivers-the-script-in-your-face-and-voice-no-camera-required|Your avatar still delivers the script in your face and voice, no camera required]]
 - 2026-07-23 · Other changes: [[Changes/HeyGen/2026-07-23-graphics-are-built-in-html-not-selected-from-preset-templates-which-makes-them-f|Graphics are built in HTML, not selected from preset templates, which makes them…]]
 - 2026-07-23 · Video Generation: [[Changes/HeyGen/2026-07-23-the-agent-can-source-web-images-and-stock-or-generate-its-own-video-and-photos-a|The agent can source web images and stock, or generate its own video and photos…]]
@@ -315,7 +314,6 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2026-06-02 · Collaboration: [[Changes/HeyGen/2026-06-02-the-organization-tab-now-begins-with-a-team-overview-section-where-admins-can-vi|The Organization tab now begins with a Team Overview section, where admins can view…]]
 - 2026-06-02 · Model Support: [[Changes/HeyGen/2026-06-02-ai-governance-provides-a-centralized-place-for-admins-to-manage-how-ai-powered-f|AI Governance – Provides a centralized place for admins to manage how AI-powered…]]
 - 2026-06-02 · Editor Experience: [[Changes/HeyGen/2026-06-02-we-ve-redesigned-the-organization-experience-by-consolidating-the-previous-membe|We've redesigned the Organization experience by consolidating the previous Members…]]
-- 2026-06-02 · Enterprise and Administration: [[Changes/HeyGen/2026-06-02-workspace-controls|Workspace controls]]
 - 2026-06-02 · Other changes: [[Changes/HeyGen/2026-06-02-8-other-changes-in-june-2026-enterprise-releases|8 other changes in June 2026 Enterprise Releases]]
 - 2026-06-02 · Editor Experience: [[Changes/HeyGen/2026-06-02-voices-tab-refresh|Voices tab refresh]]
 - 2026-06-02 · Enterprise and Administration: [[Changes/HeyGen/2026-06-02-7-enterprise-and-administration-changes-in-june-2026-enterprise-releases|7 Enterprise and Administration changes in June 2026 Enterprise Releases]]
@@ -381,7 +379,6 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2026-02-11 · Video Generation: [[Changes/HeyGen/2026-02-11-what-s-new-12-templates-4-visual-hooks-8-caption-styles-automatic-hook-extractio|What's new: → 12 templates (4 visual hooks + 8 caption styles) → Automatic hook…]]
 - 2026-02-11 · Video Generation: [[Changes/HeyGen/2026-02-11-turn-your-avatar-videos-into-post-ready-content-in-seconds|Turn your avatar videos into post-ready content in seconds]]
 - 2026-02-11 · Pricing Model: [[Changes/HeyGen/2026-02-11-heygen-for-business-plan-users-can-now-access-all-integrations-hubspot-clay-zapi|Integrations no longer require a separate API plan]]
-- 2026-02-11 · Multimodal Input: [[Changes/HeyGen/2026-02-11-how-it-works-open-any-video-tap-edit-styles-pick-a-template-post|How it works: Open any video → tap Edit Styles → pick a template → post]]
 - 2026-02-11 · Editor Experience: [[Changes/HeyGen/2026-02-11-if-you-ve-been-exporting-to-capcut-or-another-editor-just-to-add-captions-and-ef|If you've been exporting to CapCut or another editor just to add captions…]]
 - 2026-02-11 · Multimodal Input: [[Changes/HeyGen/2026-02-11-pick-from-12-templates-that-automatically-add-visual-hooks-pulled-from-your-scri|Pick from 12 templates that automatically add visual hooks pulled from your script…]]
 - 2026-02-06 · Pricing Model: [[Changes/HeyGen/2026-02-06-try-it-now|Try it now]]

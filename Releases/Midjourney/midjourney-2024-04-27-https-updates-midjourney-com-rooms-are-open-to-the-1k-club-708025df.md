@@ -2,8 +2,8 @@
 changes_count: 3
 date: '2024-04-27'
 description: 'Midjourney release Rooms Are Open to the 1K Club on 2024-04-27: 3 tracked
-  changes across Voice and Audio, Context Window'
-machine_hash: 6eec068ea8195b5b0285db662a8266e0f238a29cbd75b8dccf46bbf65bd5422c
+  changes across Collaboration, Context Window, Voice and Audio'
+machine_hash: 1b7e860b80275925bae2bd5b34349931fc53cfa1f4e4bf4d929b23069092508f
 product: midjourney
 product_name: Midjourney
 record:
@@ -45,7 +45,7 @@ Tracked 3 cards from 19 candidate lines; 8 lines pending review.
 
 ## Change Cards
 <!-- chronolog:begin region="cards" -->
-- [[Changes/Midjourney/2024-04-27-a-few-cool-features-in-rooms|A few cool features in rooms]] · Voice and Audio · Launch
+- [[Changes/Midjourney/2024-04-27-a-few-cool-features-in-rooms|A few cool features in rooms]] · Collaboration · Launch
 - [[Changes/Midjourney/2024-04-27-room-plans-hopefully-next-week|Room plans (hopefully next week)]] · Voice and Audio · Launch
 - [[Changes/Midjourney/2024-04-27-some-high-level-plans-right-now-around-rooms-as-context|Some high level plans right now around rooms as context]] · Context Window · Launch
 <!-- chronolog:end -->

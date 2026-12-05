@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: ffe7aaa34ada37592c4159f877088cf8bf416c022865bd2f0738d179f3b4b22b
+machine_hash: 7efef87b5f4b73c06628345f0c43ee459ae02a3ee04dffa08527ef3702ac590b
 product: heygen
 product_name: HeyGen
 record:
@@ -65,6 +65,8 @@ type: change
 # Call on your HeyGen avatars, swap looks, edit scenes, and generate polished videos…
 
 **HeyGen** · 2026-05-13 · [[Themes/video-generation|Video Generation]] · [Official source](https://heygen.noticeable.news/publications/heygen-is-now-built-into-codex) · from [[Releases/HeyGen/heygen-2026-05-13-https-heygen-noticeable-news-publications-heygen-is-now-built-in-a80d4768|HeyGen is now built into Codex]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -92,7 +94,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-10-21 · Descript · [[Changes/Descript/2020-10-21-descript-now-supports-additional-video-editing-features-to-help-you-create-profe|Descript now supports additional video editing features to help you create…]]
+- Earliest classified record in the tracked set (unreviewed): 2020-10-21 · Descript · [[Changes/Descript/2020-10-21-descript-now-supports-additional-video-editing-features-to-help-you-create-profe|Descript now supports additional video editing features to help you create…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 05703971196912001bb047b6aefa7fbbc929668962645776436bd8867986a8aa
+machine_hash: 8dba859500f78c86b3538e89ba621b707f4a152bd03200f0a6bb110daaebfb98
 product: notion
 product_name: Notion
 record:
@@ -73,6 +73,8 @@ type: change
 # Instant answers from Slack, Google Drive, Salesforce, Jira, and more
 
 **Notion** · 2024-06-18 · [[Themes/apps-integrations|Apps and Integrations]] · Launch · [Official source](https://www.notion.com/releases/2024-06-18) · from [[Releases/Notion/notion-2024-06-18-https-www-notion-com-releases-2024-06-18-c96212a2|Notion 2.41: Notion AI now with Slack, GPT-4, and more!]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -99,7 +101,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

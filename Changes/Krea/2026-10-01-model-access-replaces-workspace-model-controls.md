@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: fb4c2225d64b0fc7b7fcf536c513f03e19a3e660c76713e07f75a3e11567cdbd
+machine_hash: 4f2e5979ce692888efaac723b37670bac08578bdc2b39bd8149d2e76d03e8270
 product: krea
 product_name: Krea
 record:
@@ -78,6 +78,8 @@ type: change
 # Model Access replaces workspace model controls
 
 **Krea** · 2026-10-01 · [[Themes/model-support|Model Support]] · Launch · [Official source](https://www.krea.ai/docs/changelog) · from [[Releases/Krea/krea-2026-10-01-2026-10-01-model-access-moves-to-manage-with-organization-wide-r-c0b68d19|Model Access moves to Manage with organization-wide rules]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -110,7 +112,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

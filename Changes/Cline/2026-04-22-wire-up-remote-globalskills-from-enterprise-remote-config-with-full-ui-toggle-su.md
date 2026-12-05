@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 1c45c86d639bbb50fe32734284ba967450421fe3a4078295232bc9d2b42aa08c
+machine_hash: c15a42083e682af5954dc2aef5f52b349e14350de5e8807bba425c85db0d9a04
 product: cline
 product_name: Cline
 record:
@@ -66,6 +66,8 @@ type: change
 # Wire up remote `globalSkills` from enterprise remote config with full UI, toggle…
 
 **Cline** · 2026-04-22 · [[Themes/apps-integrations|Apps and Integrations]] · [Official source](https://github.com/cline/cline/releases/tag/v3.80.0) · from [[Releases/Cline/cline-2026-04-22-v3-80-0-github-312385304-eee3574e|v3.80.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -92,7 +94,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

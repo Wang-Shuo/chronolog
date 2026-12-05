@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: c687d663ba79f7643aa1b39ca10f14dffca17fe1f6c950a587dd9a2342c8ee78
+machine_hash: 45dfe7ae960223cb015e9ffa7e5533aecaafbbd1b5672b257256c7a717fc3fa3
 product: aider
 product_name: Aider
 record:
@@ -61,6 +61,8 @@ type: change
 # Added `/think-tokens` command to set thinking token budget with support…
 
 **Aider** · 2025-03-13 · [[Themes/context-window|Context Window]] · [Official source](https://github.com/Aider-AI/aider/releases/tag/v0.77.0) · from [[Releases/Aider/aider-2025-03-13-v0-77-0-github-205707771-facc801d|Aider v0.77.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -91,7 +93,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

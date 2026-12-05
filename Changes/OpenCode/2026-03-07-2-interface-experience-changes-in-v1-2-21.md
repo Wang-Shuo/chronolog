@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: aa40086ec9ccfd67e92c9913f1123f0271943e98715b31c12879f97664dcb352
+machine_hash: 954ba5e766d1ef383bc093d59bf66db10cbe33c3f2034d80c16117bdb490f24f
 product: opencode
 product_name: OpenCode
 record:
@@ -44,9 +44,9 @@ record:
   title: 2 Interface Experience changes in v1.2.21
   type: change
 related_changes:
-- '[[Changes/OpenCode/2026-03-06-desktop-remove-keyboard-shortcut-tooltips-from-new-session-and-new-workspace-but|Desktop
-  Remove keyboard shortcut tooltips from new session and new workspace buttons…]]'
 - '[[Changes/Replit/2026-03-06-ai-chat-message-truncation|AI Chat message truncation]]'
+- '[[Changes/Devin/2026-03-07-session-status-in-browser-tab|Session Status in Browser
+  Tab]]'
 - '[[Changes/Devin/2026-03-07-install-devin-as-an-app|Install Devin as an App]]'
 source_release: '[[Releases/OpenCode/opencode-2026-03-07-v1-2-21-72375855|opencode-2026-03-07-v1-2-21-72375855]]'
 source_type: opencode_changelog
@@ -59,6 +59,8 @@ type: change
 # 2 Interface Experience changes in v1.2.21
 
 **OpenCode** · 2026-03-07 · [[Themes/interface-experience|Interface Experience]] · Digest · [Official source](https://opencode.ai/changelog/v1.2.21) · from [[Releases/OpenCode/opencode-2026-03-07-v1-2-21-72375855|v1.2.21]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -94,7 +96,7 @@ Source: https://opencode.ai/changelog/v1.2.21
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: e770e8c087d999c009c22561e83611245027dbbc2da7e16f8d71d52c44f91e29
+machine_hash: ca72ffc5cc2afdd63f1dbe0f9bcbacbf283b4eb37cc0e10283bfedac04db9031
 product: descript
 product_name: Descript
 record:
@@ -80,6 +80,8 @@ type: change
 # New admin controls for transcription glossary and do not translate lists**
 
 **Descript** · 2025-12-20 · [[Themes/enterprise-admin|Enterprise and Administration]] · Launch · [Official source](https://feedback.descript.com/changelog/release-roundupdecember-20th-2025) · from [[Releases/Descript/descript-2025-12-20-6945e963a88aa53ad74ae6ad-f9e37c73|Release roundup—December 20th, 2025]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -108,7 +110,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
+- Earliest classified record in the tracked set (unreviewed): 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

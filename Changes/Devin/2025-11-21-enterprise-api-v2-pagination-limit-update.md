@@ -1,23 +1,23 @@
 ---
 card_id: devin-2025-11-21-024a5f
 date: '2025-11-21'
-description: 'Devin · 2025-11-21 · Enterprise and Administration: The maximum pagination
+description: 'Devin · 2025-11-21 · Reliability and Performance: The maximum pagination
   limit for Enterprise API v2 query parameters has been reduced from 1000 to 200 for…'
 diffusion:
-  first_in_tracked: '[[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export
-    members as CSV (for Enterprise Plans) Quickly download a list of the people…]]'
+  first_in_tracked: '[[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening
+    Projects is now much faster]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 2138
+  lag_days: 2559
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
-  theme: enterprise-admin
+  theme: reliability-performance
   tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 0e121dc74ac1c6d05fdde3cc14c2ee55b5b4358cc4f0302c03f30095c9f70a11
+machine_hash: 73c1219e41350f81666754d34872bd6505975ff441058212382f8d0079c9a962
 product: devin
 product_name: Devin
 record:
@@ -47,18 +47,20 @@ record:
   slug: enterprise-api-v2-pagination-limit-update
   source_release: devin-2025-11-21-2025-11-21-d3d6b6ca
   source_type: devin_changelog
-  theme: enterprise-admin
+  theme: reliability-performance
+  theme_resolution: semantic-boundary-review-v1
   title: Enterprise API v2 Pagination Limit Update
   type: change
 related_changes:
-- '[[Changes/Dify/2025-11-13-chore-remove-unused-enterprise-bot-from-the-readme-by-crazywoola-in-https-github|chore:
-  remove unused enterprise bot from the readme]]'
-- '[[Changes/v0/2025-11-17-we-launched-a-new-enterprise-page|Enterprise]]'
-- '[[Changes/Cursor/2025-11-21-3-enterprise-and-administration-changes-in-2-1|3 Enterprise
-  and Administration changes in 2.1]]'
+- '[[Changes/Notion/2025-11-17-less-load-time-more-work-time|Less load time, more
+  work time]]'
+- '[[Changes/Codex CLI/2025-11-19-native-compaction-support-added-first-class-support-for-compaction-improving-per|Native
+  Compaction Support]]'
+- '[[Changes/Ollama/2025-11-19-3-reliability-and-performance-changes-in-v0-13-0|3
+  Reliability and Performance changes in v0.13.0]]'
 source_release: '[[Releases/Devin/devin-2025-11-21-2025-11-21-d3d6b6ca|devin-2025-11-21-2025-11-21-d3d6b6ca]]'
 source_type: devin_changelog
-theme: enterprise-admin
+theme: reliability-performance
 title: Enterprise API v2 Pagination Limit Update
 type: change
 ---
@@ -66,7 +68,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # Enterprise API v2 Pagination Limit Update
 
-**Devin** · 2025-11-21 · [[Themes/enterprise-admin|Enterprise and Administration]] · Launch · [Official source](https://docs.devin.ai/release-notes/2025) · from [[Releases/Devin/devin-2025-11-21-2025-11-21-d3d6b6ca|Devin updates — 2025-11-21]]
+**Devin** · 2025-11-21 · [[Themes/reliability-performance|Reliability and Performance]] · Launch · [Official source](https://docs.devin.ai/release-notes/2025) · from [[Releases/Devin/devin-2025-11-21-2025-11-21-d3d6b6ca|Devin updates — 2025-11-21]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -94,16 +98,16 @@ type: change
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Enterprise and Administration
+## Nearby in Reliability and Performance
 
-- Earlier: 2025-11-21 · Cursor · [[Changes/Cursor/2025-11-21-3-enterprise-and-administration-changes-in-2-1|3 Enterprise and Administration changes in 2.1]]
-- Later: 2025-11-21 · Replit · [[Changes/Replit/2025-11-21-teams-and-enterprise|Teams and Enterprise]]
+- Earlier: 2025-11-19 · Ollama · [[Changes/Ollama/2025-11-19-3-reliability-and-performance-changes-in-v0-13-0|3 Reliability and Performance changes in v0.13.0]]
+- Later: 2025-11-21 · Replit · [[Changes/Replit/2025-11-21-fast-mode-now-available-to-everyone|Fast Mode now available to everyone]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

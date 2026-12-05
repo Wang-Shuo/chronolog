@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 88eef0610177a6bd2e0b8f4a66ea4864f1e00ba60a62360781822d4d5e49ec68
+machine_hash: 3071911ae0d0a5d81bb73aeac4f5fdb4fe5c19c0413d8393fda3c111fe6851e3
 product: openhands
 product_name: OpenHands
 record:
@@ -38,6 +38,12 @@ record:
   source_release: openhands-2025-07-02-0-48-0-github-229531654-8c83a404
   source_type: github_releases
   theme: apps-integrations
+  theme_review:
+    rationale: The archived excerpt supports this product/theme scope.
+    reviewed_on: '2026-11-10'
+    reviewer: Codex · archived-evidence semantic review
+    source_sha256: a35aa57b96b750eb1487403082e9bf1d5d84c760a7c68b7b61d0dc5f618d87ed
+    theme: apps-integrations
   title: Disabled Jupyter plugin by default in CLI runtime
   type: change
 related_changes:
@@ -58,6 +64,8 @@ type: change
 # Disabled Jupyter plugin by default in CLI runtime
 
 **OpenHands** · 2025-07-02 · [[Themes/apps-integrations|Apps and Integrations]] · [Official source](https://github.com/OpenHands/OpenHands/releases/tag/0.48.0) · from [[Releases/OpenHands/openhands-2025-07-02-0-48-0-github-229531654-8c83a404|0.48.0 - 2025-07-02]]
+
+Theme classification reviewed: 2026-11-10 · Codex · archived-evidence semantic review. This is not a capability launch-date review.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -84,7 +92,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 0bb77bb1b03281505ffc0c2ff36804417de4cc22329ce3fcee3abe259e367b65
+machine_hash: 66a366b1c95034d84b7093faffa0d40881ec29592b6b95cb4d084d42ac2ddcc7
 product: chatgpt
 product_name: ChatGPT
 record:
@@ -56,9 +56,9 @@ record:
   title: Group chats in ChatGPT
   type: change
 related_changes:
+- '[[Changes/Lovable/2025-11-05-desktop-notifications|Desktop notifications]]'
 - "[[Changes/Open WebUI/2025-11-06-chat-controls-button-is-now-properly-hidden-on-mobile-for-users-without-admin-or|\U0001F4F1
   Chat controls button is now properly hidden on mobile for users without admin…]]"
-- '[[Changes/ElevenLabs/2025-11-12-android-sdk|Android SDK]]'
 - '[[Changes/GitHub Copilot CLI/2025-11-12-ensure-commands-on-windows-use-powershell-when-available-fixes-https-github-com|Ensure
   ! commands on Windows use PowerShell when available…]]'
 source_release: '[[Releases/ChatGPT/chatgpt-2025-11-13-group-chats-in-chatgpt-8a8193ad|chatgpt-2025-11-13-group-chats-in-chatgpt-8a8193ad]]'
@@ -72,6 +72,8 @@ type: change
 # Group chats in ChatGPT
 
 **ChatGPT** · 2025-11-13 · [[Themes/mobile-desktop|Mobile and Desktop]] · [Official source](https://help.openai.com/en/articles/6825453-chatgpt-release-notes#group-chats-in-chatgpt) · from [[Releases/ChatGPT/chatgpt-2025-11-13-group-chats-in-chatgpt-8a8193ad|Group chats in ChatGPT]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -94,7 +96,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

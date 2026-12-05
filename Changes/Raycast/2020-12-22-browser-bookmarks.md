@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: a5039c8c439c8491f1c4204b94986ded68f3d6bf2eb138d903aea68cb00e69a0
+machine_hash: 31306130180bc769750fb7896a0e2954e673c0b1642c5799eb2938ca0e88f2f1
 product: raycast
 product_name: Raycast
 record:
@@ -52,10 +52,10 @@ record:
   title: Browser Bookmarks
   type: change
 related_changes:
+- '[[Changes/Descript/2020-05-28-added-ability-to-batch-delete-ignore-search-results|Added
+  ability to batch delete/ignore search results]]'
 - '[[Changes/Descript/2020-12-10-we-ve-updated-pages-to-not-be-indexed-by-search-engines-anymore-this-will-preven|Pages
   are not indexable by search engines]]'
-- '[[Changes/Raycast/2020-12-10-root-search-results-with-aliases-set-are-downranked-when-the-alias-is-not-matche|Root
-  Search : Results with aliases set are downranked when the alias is not matched]]'
 - '[[Changes/Descript/2020-12-17-spot-audition-allows-you-to-automatically-playback-your-search-results-as-you-cy|Spot
   Audition search results]]'
 source_release: '[[Releases/Raycast/raycast-2020-12-22-macos-v1-1-5-1-4c6cb0a5|raycast-2020-12-22-macos-v1-1-5-1-4c6cb0a5]]'
@@ -69,6 +69,8 @@ type: change
 # Browser Bookmarks
 
 **Raycast** · 2020-12-22 · [[Themes/search-browsing|Search and Browsing]] · Launch · [Official source](https://www.raycast.com/changelog/macos-v1/1-5-1) · from [[Releases/Raycast/raycast-2020-12-22-macos-v1-1-5-1-4c6cb0a5|Raycast macos-v1 1.5.1]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -100,7 +102,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-05-28 · Descript · [[Changes/Descript/2020-05-28-added-ability-to-batch-delete-ignore-search-results|Added ability to batch delete/ignore search results]]
+- Earliest classified record in the tracked set (unreviewed): 2020-05-28 · Descript · [[Changes/Descript/2020-05-28-added-ability-to-batch-delete-ignore-search-results|Added ability to batch delete/ignore search results]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

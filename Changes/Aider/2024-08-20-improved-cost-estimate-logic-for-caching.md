@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: pricing
-machine_hash: 391f2f15c0ebc4c0b92097087d7d27bafaa0dce0fbcfc9d77c839d8c01a0ac24
+machine_hash: c9305d134fc552c61c8d1ffd6cfe5ab229ea81e9594ff44d821e40a81f70853f
 product: aider
 product_name: Aider
 record:
@@ -39,15 +39,21 @@ record:
   theme: pricing-model
   theme_matches: []
   theme_resolution: manual-semantic-rule-v1
+  theme_review:
+    rationale: The client adjusts cost estimates; this does not establish a provider
+      price change.
+    reviewed_on: '2026-11-10'
+    reviewer: Codex · archived-evidence semantic review
+    source_sha256: 48957e4dffc3add312b670ff2efde88fe939802c42d002b5b1b14a3c04ddbb1f
+    theme: pricing-model
   title: Improved cost estimate logic for caching
   type: change
 related_changes:
+- '[[Changes/Descript/2024-07-31-underlord-usage-limits|Underlord usage limits]]'
 - '[[Changes/Suno/2024-08-12-effective-immediately-all-pro-premier-creators-will-receive-50-free-credits-per|Pro
   / Premier creators now get 50 credits per day]]'
 - '[[Changes/Aider/2024-08-13-improved-token-and-cost-reporting-for-infinite-output|Improved
   token and cost reporting for infinite output]]'
-- '[[Changes/Descript/2024-08-14-ai-usage-monitoring-in-settings|AI Usage monitoring
-  in Settings]]'
 source_release: '[[Releases/Aider/aider-2024-08-20-v0-51-0-github-171109140-6ace7052|aider-2024-08-20-v0-51-0-github-171109140-6ace7052]]'
 source_type: github_releases
 theme: pricing-model
@@ -59,6 +65,8 @@ type: change
 # Improved cost estimate logic for caching
 
 **Aider** · 2024-08-20 · [[Themes/pricing-model|Pricing Model]] · Pricing · [Official source](https://github.com/Aider-AI/aider/releases/tag/v0.51.0) · from [[Releases/Aider/aider-2024-08-20-v0-51-0-github-171109140-6ace7052|Aider v0.51.0]]
+
+Theme classification reviewed: 2026-11-10 · Codex · archived-evidence semantic review. This is not a capability launch-date review.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -78,14 +86,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Pricing Model
 
-- Earlier: 2024-08-14 · Descript · [[Changes/Descript/2024-08-14-ai-usage-monitoring-in-settings|AI Usage monitoring in Settings]]
+- Earlier: 2024-08-13 · Aider · [[Changes/Aider/2024-08-13-improved-token-and-cost-reporting-for-infinite-output|Improved token and cost reporting for infinite output]]
 - Later: 2024-09-03 · Dify · [[Changes/Dify/2024-09-03-4-pricing-model-changes-in-0-7-3|4 Pricing Model changes in 0.7.3]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -2,9 +2,9 @@
 changes_count: 5
 date: '2026-10-19'
 description: 'Notion release Agents, rebuilt to do more for less on 2026-10-19: 5
-  tracked changes across Agent Mode, Model Support, Pricing Model, Reliability and
+  tracked changes across Pricing Model, Agent Mode, Model Support, Reliability and
   Performance'
-machine_hash: 7105cbd0b1c95fd56ecf41ccfb7a1c2cbc423a9b1708182027ff0fff9d1a0e02
+machine_hash: 582da4e56bda440bc923a7b50b621d2ec4430f95d215ff0c62ffc5ca640e6c52
 product: notion
 product_name: Notion
 record:
@@ -51,5 +51,5 @@ Tracked 5 cards from 20 candidate lines; 1 line pending review.
 - [[Changes/Notion/2026-10-19-they-can-work-on-tasks-for-up-to-24-hours-and-chats-load-up-to-50-faster-on-mobi|They can work on tasks for up to 24 hours]] · Reliability and Performance
 - [[Changes/Notion/2026-10-19-your-credits-go-about-10-further|Your credits go about 10× further]] · Pricing Model · Pricing
 - [[Changes/Notion/2026-10-19-we-rebuilt-our-agent-harness-again|We rebuilt our agent harness]] · Agent Mode
-- [[Changes/Notion/2026-10-19-connect-your-chatgpt-plus-pro-or-go-plan-to-your-personal-notion-agent|Connect your ChatGPT Plus, Pro, or Go plan to your personal Notion Agent]] · Agent Mode
+- [[Changes/Notion/2026-10-19-connect-your-chatgpt-plus-pro-or-go-plan-to-your-personal-notion-agent|Connect your ChatGPT Plus, Pro, or Go plan to your personal Notion Agent]] · Pricing Model
 <!-- chronolog:end -->

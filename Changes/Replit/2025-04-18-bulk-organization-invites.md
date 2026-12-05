@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 83c5b07943c222e273e189d6dc48d8e3b0fab54f86dc8190052488327b7e2187
+machine_hash: 10ff7875aa03891c568107238d7f0e76d00d8cd85b238f43bcfe490277c7d221
 product: replit
 product_name: Replit
 record:
@@ -60,6 +60,8 @@ type: change
 # Bulk organization invites
 
 **Replit** · 2025-04-18 · [[Themes/collaboration|Collaboration]] · Launch · [Official source](https://docs.replit.com/updates/2025/04/18/changelog) · from [[Releases/Replit/replit-2025-04-18-2025-04-18-24c8e895|Replit updates — 2025-04-18]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -90,7 +92,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
+- Earliest classified record in the tracked set (unreviewed): 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

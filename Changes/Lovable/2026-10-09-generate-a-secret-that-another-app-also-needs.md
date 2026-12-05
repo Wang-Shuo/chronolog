@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 2f347d1c7c26ae30958e046798ae06c1b16d00ed7bbb6c65ad79d5320bfb7f53
+machine_hash: 836979d484eb10c6709e9d43162c47d9577e6097666b4fa08ab227001f8b85af
 product: lovable
 product_name: Lovable
 record:
@@ -52,9 +52,8 @@ record:
   title: Generate a secret that another app also needs
   type: change
 related_changes:
+- '[[Changes/Devin/2026-10-09-microsoft-365-mcp|Microsoft 365 MCP]]'
 - '[[Changes/Devin/2026-10-09-atlassian-mcp-v2-endpoint|Atlassian MCP v2 endpoint]]'
-- '[[Changes/Devin/2026-10-09-user-preferences-sync-across-apps-and-devices|User preferences
-  sync across apps and devices]]'
 - '[[Changes/GitHub Copilot CLI/2026-10-09-managed-plugin-setup-retries-hourly-or-after-policy-changes-instead-of-on-every|Managed
   plugin setup retries hourly or after policy changes instead of on every…]]'
 source_release: '[[Releases/Lovable/lovable-2026-10-09-2026-10-09-58884c93|lovable-2026-10-09-2026-10-09-58884c93]]'
@@ -68,6 +67,8 @@ type: change
 # Generate a secret that another app also needs
 
 **Lovable** · 2026-10-09 · [[Themes/apps-integrations|Apps and Integrations]] · Launch · [Official source](https://docs.lovable.dev/changelog) · from [[Releases/Lovable/lovable-2026-10-09-2026-10-09-58884c93|Lovable updates — 2026-10-09]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -80,7 +81,7 @@ type: change
 ## Also in this release
 
 - [[Changes/Lovable/2026-10-09-get-a-warning-before-your-credits-run-out|Get a warning before your credits run out]] · Pricing Model
-- [[Changes/Lovable/2026-10-09-enterprise-credit-balances-now-appear-as-numbers|Enterprise credit balances now appear as numbers]] · Enterprise and Administration
+- [[Changes/Lovable/2026-10-09-enterprise-credit-balances-now-appear-as-numbers|Enterprise credit balances now appear as numbers]] · Pricing Model
 - [[Changes/Lovable/2026-10-09-publish-every-app-in-your-workspace-under-your-own-domain|Publish every app in your workspace under your own domain]] · Enterprise and Administration
 <!-- chronolog:end -->
 
@@ -94,7 +95,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

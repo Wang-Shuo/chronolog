@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 8f0325a34f2fbe23778a5fb1cd2c5337ad6beb0781669a9895100f7cd0d3448c
+machine_hash: 9178ff25c99f0b1a35cf18c77be343c85da17e252de6741e87c9b3db3e2f7065
 product: google-antigravity
 product_name: Google Antigravity
 record:
@@ -65,6 +65,8 @@ type: change
 # Added a Windows Subsystem for Linux (WSL) section to Application Settings…
 
 **Google Antigravity** · 2026-09-22 · [[Themes/developer-workflow|Developer Workflow]] · [Official source](https://antigravity.google/releases?tab=hub&version=2.16.0) · from [[Releases/Google Antigravity/google-antigravity-2026-09-22-rel-hub-2-16-0-5fa56be3|HUB v2.16.0 — Windows Subsystem for Linux, Office attachments, and live subagent cards]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -95,7 +97,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
+- Earliest classified record in the tracked set (unreviewed): 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

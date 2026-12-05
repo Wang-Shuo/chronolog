@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 8921f81c8c2a111383d25d31397d0f44494829ed1d3476e760ea7def21ac3ce5
+machine_hash: 9d9b3f278eb5c95f1b7f62681e2e223d410310352b04ad1844e133f53ffb2bc1
 product: gemini
 product_name: Gemini
 record:
@@ -66,6 +66,8 @@ type: change
 # Share your Bard conversations with others
 
 **Gemini** · 2023-07-13 · [[Themes/collaboration|Collaboration]] · Launch · [Official source](https://gemini.google/us/release-notes/?hl=en) · from [[Releases/Gemini/gemini-2023-07-13-2023-07-13-2b718b64|Gemini updates — 2023-07-13]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -90,7 +92,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
+- Earliest classified record in the tracked set (unreviewed): 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 8a814d8665b81ab5446d060731f24e75a0151c00085898737709a9cfe8bd2f65
+machine_hash: da4fa9b235b2082a5b7f8ad87603640eddd426f70ae5b4165680396cc40e962d
 product: suno
 product_name: Suno
 record:
@@ -46,10 +46,10 @@ record:
     plugins…'
   type: change
 related_changes:
+- '[[Changes/Claude Code/2026-08-13-4-apps-and-integrations-changes-in-v2-1-232|4
+  Apps and Integrations changes in v2.1.232]]'
 - '[[Changes/Cline/2026-08-13-these-land-through-sdk-v0-0-74-and-therefore-apply-to-windows-running-the-sdk-bu|These
   land through SDK v0.0.74 and therefore apply to windows running the SDK…]]'
-- '[[Changes/Lovable/2026-08-13-build-dashboards-from-your-snowflake-semantic-views|Build
-  dashboards from your Snowflake semantic views]]'
 - '[[Changes/Runway/2026-08-13-ideogram-s-latest-image-model-is-now-available-in-runway-mcp-as-ideogram-4-for-t|Ideogram
   4.0]]'
 source_release: '[[Releases/Suno/suno-2026-08-13-e-studio-2-36efe33d|suno-2026-08-13-e-studio-2-36efe33d]]'
@@ -63,6 +63,8 @@ type: change
 # Chat bar: Generate instruments and vocals, create new and totally unique plugins…
 
 **Suno** · 2026-08-13 · [[Themes/apps-integrations|Apps and Integrations]] · [Official source](https://suno.com/release-notes/studio-2) · from [[Releases/Suno/suno-2026-08-13-e-studio-2-36efe33d|Studio 2.0 is here]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -91,7 +93,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

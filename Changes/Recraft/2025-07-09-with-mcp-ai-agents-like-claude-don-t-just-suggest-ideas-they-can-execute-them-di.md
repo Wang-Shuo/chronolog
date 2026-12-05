@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: d8e4cedb44ca2af4f53844963860f29280fa552b0fa3508884f97a296fae2ccb
+machine_hash: daf1d376de85958c023a8cc317bb2a421bb800026cb8144848426018e411387f
 product: recraft
 product_name: Recraft
 record:
@@ -76,6 +76,8 @@ type: change
 # With MCP, AI agents like Claude don’t just suggest ideas
 
 **Recraft** · 2025-07-09 · [[Themes/apps-integrations|Apps and Integrations]] · [Official source](https://feedback.recraft.ai/changelog/recraft-joins-the-mcp-ecosystem) · from [[Releases/Recraft/recraft-2025-07-09-68af43afa6834477bd66abac-ecd2098c|Recraft joins the MCP ecosystem]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -100,7 +102,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

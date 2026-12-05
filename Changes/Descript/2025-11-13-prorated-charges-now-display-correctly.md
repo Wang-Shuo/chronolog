@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: pricing
-machine_hash: 7745d2d8a1ede8e9f54b4339f0a7867cdd450f298f757f22472ffd00cdfede45
+machine_hash: aa922e21dda75b305655a896211c8bd1b7df6d0aad76903bb797a912ef66fba4
 product: descript
 product_name: Descript
 record:
@@ -63,6 +63,8 @@ type: change
 # Prorated charges now display correctly**
 
 **Descript** · 2025-11-13 · [[Themes/pricing-model|Pricing Model]] · Pricing · [Official source](https://feedback.descript.com/changelog/release-roundupnovember-13th-2025) · from [[Releases/Descript/descript-2025-11-13-691658ced8f8d2f0ab30f22e-2e1c6f11|Release roundup—November 13th, 2025]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -90,7 +92,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

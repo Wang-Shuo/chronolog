@@ -1,23 +1,22 @@
 ---
 card_id: notion-2022-12-15-410c6a
 date: '2022-12-15'
-description: 'Notion · 2022-12-15 · Mobile and Desktop: Switch back and forth between
-  your projects, docs & wiki in Notion’s Mac or Windows app, without the added…'
+description: 'Notion · 2022-12-15 · Editor Experience: Switch back and forth between
+  your projects, docs & wiki in Notion’s Mac or Windows app, without the added distraction…'
 diffusion:
-  first_in_tracked: '[[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command
-    + R to insert a speaker label (ctrl + R on Windows)]]'
+  first_in_tracked: '[[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]'
   inference: No adoption, equivalence, or causation claim.
   lag_days: 1495
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
-  theme: mobile-desktop
+  theme: editor-experience
   tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: ef9d6518f5ce54d3635cd4570148db087528d6d84efdb5203e2c913096aee9b3
+machine_hash: 7ef624cf40d6f07a99c0611ac9151ed55fec11709e78e308c9feeb0c21288aa5
 product: notion
 product_name: Notion
 record:
@@ -48,18 +47,19 @@ record:
   slug: tabs-in-your-desktop-app
   source_release: notion-2022-12-15-https-www-notion-com-releases-2022-12-15-5b2f522b
   source_type: notion_changelog
-  theme: mobile-desktop
+  theme: editor-experience
+  theme_resolution: semantic-boundary-review-v1
   title: Tabs in your desktop app
   type: change
 related_changes:
-- '[[Changes/Notion/2022-10-12-interact-with-text-in-images-on-ios|Interact with text
-  in images on iOS]]'
-- '[[Changes/Notion/2022-11-17-jump-to-your-recently-viewed-pages-on-mobile|Jump to
-  your recently viewed pages on mobile]]'
-- '[[Changes/Raycast/2022-11-23-macos-shortcuts-improvements|macOS Shortcuts Improvements]]'
+- '[[Changes/Notion/2022-11-17-notion-ai-in-private-alpha|Notion AI (in private alpha)]]'
+- '[[Changes/Notion/2022-11-17-made-it-easier-to-edit-links-whether-you-re-linking-to-a-notion-page-or-a-url-we|Made
+  it easier to edit links, whether you’re linking to a Notion page or a URL]]'
+- '[[Changes/Synthesia/2022-12-14-the-rich-text-editor-is-now-available-for-all-accounts-simplifies-adding-pauses|Rich
+  Text Editor]]'
 source_release: '[[Releases/Notion/notion-2022-12-15-https-www-notion-com-releases-2022-12-15-5b2f522b|notion-2022-12-15-https-www-notion-com-releases-2022-12-15-5b2f522b]]'
 source_type: notion_changelog
-theme: mobile-desktop
+theme: editor-experience
 title: Tabs in your desktop app
 type: change
 ---
@@ -67,7 +67,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # Tabs in your desktop app
 
-**Notion** · 2022-12-15 · [[Themes/mobile-desktop|Mobile and Desktop]] · Launch · [Official source](https://www.notion.com/releases/2022-12-15) · from [[Releases/Notion/notion-2022-12-15-https-www-notion-com-releases-2022-12-15-5b2f522b|Notion 2.19, now with subtasks & dependencies]]
+**Notion** · 2022-12-15 · [[Themes/editor-experience|Editor Experience]] · Launch · [Official source](https://www.notion.com/releases/2022-12-15) · from [[Releases/Notion/notion-2022-12-15-https-www-notion-com-releases-2022-12-15-5b2f522b|Notion 2.19, now with subtasks & dependencies]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -89,21 +91,21 @@ type: change
 
 - [[Changes/Notion/2022-12-15-easier-edits-for-databases-in-list-view|Easier edits for databases in List view]] · Editor Experience
 - [[Changes/Notion/2022-12-15-dependencies|Dependencies]] · Editor Experience
-- [[Changes/Notion/2022-12-15-always-open-links-in-your-desktop-app|Always open links in your desktop app]] · Mobile and Desktop
+- [[Changes/Notion/2022-12-15-always-open-links-in-your-desktop-app|Always open links in your desktop app]] · Reliability and Performance
 - [[Changes/Notion/2022-12-15-google-sso-google-scim-gusto-scim-are-now-supported|Google SSO, Google SCIM & Gusto SCIM are now supported]] · Other changes
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Mobile and Desktop
+## Nearby in Editor Experience
 
-- Earlier: 2022-11-23 · Raycast · [[Changes/Raycast/2022-11-23-macos-shortcuts-improvements|macOS Shortcuts Improvements]]
-- Later: 2023-02-09 · Notion · [[Changes/Notion/2023-02-09-take-quick-notes-on-android|Take quick notes on Android]]
+- Earlier: 2022-12-14 · Synthesia · [[Changes/Synthesia/2022-12-14-the-rich-text-editor-is-now-available-for-all-accounts-simplifies-adding-pauses|Rich Text Editor]]
+- Later: 2022-12-15 · Raycast · [[Changes/Raycast/2022-12-15-system-settings-are-now-grouped-separately-from-applications-under-the-extension|System Settings are now grouped separately from Applications under the Extensions…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

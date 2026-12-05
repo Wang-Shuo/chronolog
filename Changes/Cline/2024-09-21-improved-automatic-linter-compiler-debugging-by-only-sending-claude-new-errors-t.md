@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 7604609bf2635c4ff1e056827549043d57abdb6bba2d753a5d78b10d6224f7cc
+machine_hash: a969375577a7635883ece5866f109b7e2ead06f51a339062e123e2bf8195e894
 product: cline
 product_name: Cline
 record:
@@ -62,6 +62,8 @@ type: change
 # Improved automatic linter/compiler debugging by only sending Claude new errors…
 
 **Cline** · 2024-09-21 · [[Themes/developer-workflow|Developer Workflow]] · [Official source](https://github.com/cline/cline/releases/tag/v1.9.0) · from [[Releases/Cline/cline-2024-09-21-v1-9-0-github-176245101-991e177a|v1.9.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,7 +88,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
+- Earliest classified record in the tracked set (unreviewed): 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

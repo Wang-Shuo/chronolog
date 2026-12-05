@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: cd88e0112453e2596a10576b867332bb316e9c34075f5bacf5368a9bbe7412fe
+machine_hash: 170a015dbe6020d0fed05b1789a71c8dd835fc55b138fdae963739ee0ff48952
 product: v0
 product_name: v0
 record:
@@ -46,10 +46,10 @@ record:
   title: 2 Safety and Privacy changes in GPT-5.6 Sol, sign-in inside previews…
   type: change
 related_changes:
+- '[[Changes/Qoder/2026-08-27-harness-for-complex-tasks-qoder-s-harness-keeps-planning-execution-verification|Harness
+  for complex tasks]]'
 - '[[Changes/Claude Code/2026-08-28-6-safety-and-privacy-changes-in-v2-1-251|6 Safety
   and Privacy changes in v2.1.251]]'
-- '[[Changes/Devin/2026-08-28-new-org-permission-manage-personal-automations|New Org
-  Permission: Manage Personal Automations]]'
 - '[[Changes/Kimi Code/2026-08-28-web-fix-switching-the-permission-mode-in-one-session-changing-it-for-every-sessi|web:
   Fix switching the permission mode in one session changing it for every session]]'
 source_release: '[[Releases/v0/v0-2026-08-28-2026-08-28-1fac4f32|v0-2026-08-28-2026-08-28-1fac4f32]]'
@@ -63,6 +63,8 @@ type: change
 # 2 Safety and Privacy changes in GPT-5.6 Sol, sign-in inside previews…
 
 **v0** · 2026-08-28 · [[Themes/safety-privacy|Safety and Privacy]] · Digest · [Official source](https://v0.app/changelog#2026-08-28) · from [[Releases/v0/v0-2026-08-28-2026-08-28-1fac4f32|GPT-5.6 Sol, sign-in inside previews, and zero-config AI Gateway for generated apps]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -101,7 +103,7 @@ Source: https://v0.app/changelog#2026-08-28
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

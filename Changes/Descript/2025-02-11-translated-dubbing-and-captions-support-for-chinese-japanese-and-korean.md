@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 83a9f314674d07c988ad100470231fdc8de1f5780265894c2961f876c6cd518d
+machine_hash: 5761bad6070295aaf97f471fe6044f15fd00d3fbc18e2ccc8005c1187fbf1a64
 product: descript
 product_name: Descript
 record:
@@ -48,11 +48,11 @@ record:
   title: Translated dubbing and captions support for Chinese, Japanese and Korean
   type: change
 related_changes:
+- '[[Changes/Replit/2025-01-10-teams-and-enterprise|Teams and Enterprise]]'
+- '[[Changes/Devin/2025-01-16-introducing-devin-enterprise-accounts|Introducing Devin
+  enterprise accounts]]'
 - "[[Changes/Open WebUI/2025-01-22-chat-controls-permissions-admins-can-now-disable-chat-controls-access-for-users|\U0001F512
   Chat Controls Permissions]]"
-- '[[Changes/Descript/2025-02-04-for-enterprise-users|For Enterprise users]]'
-- '[[Changes/Descript/2025-02-11-exclusive-to-business-and-enterprise-users-improved-custom-ai-speakers|Exclusive
-  to Business and Enterprise users — improved custom AI speakers]]'
 source_release: '[[Releases/Descript/descript-2025-02-11-67ab977b354800cdb65c181c-b474aa11|descript-2025-02-11-67ab977b354800cdb65c181c-b474aa11]]'
 source_type: canny_changelog
 theme: enterprise-admin
@@ -64,6 +64,8 @@ type: change
 # Translated dubbing and captions support for Chinese, Japanese and Korean
 
 **Descript** · 2025-02-11 · [[Themes/enterprise-admin|Enterprise and Administration]] · Launch · [Official source](https://feedback.descript.com/changelog/release-version-108) · from [[Releases/Descript/descript-2025-02-11-67ab977b354800cdb65c181c-b474aa11|Release Version 108]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -78,7 +80,7 @@ type: change
 - [[Changes/Descript/2025-02-11-add-scene-in-script-toolbar|Add scene in Script toolbar]] · Interface Experience
 - [[Changes/Descript/2025-02-11-smart-transitions|Smart Transitions]] · Interface Experience
 - [[Changes/Descript/2025-02-11-eye-contact|Eye contact]] · Multimodal Input
-- [[Changes/Descript/2025-02-11-exclusive-to-business-and-enterprise-users-improved-custom-ai-speakers|Exclusive to Business and Enterprise users — improved custom AI speakers]] · Enterprise and Administration
+- [[Changes/Descript/2025-02-11-exclusive-to-business-and-enterprise-users-improved-custom-ai-speakers|Exclusive to Business and Enterprise users — improved custom AI speakers]] · Voice and Audio
 - [[Changes/Descript/2025-02-11-editor-updates|Editor updates]] · Editor Experience
 - [[Changes/Descript/2025-02-11-scene-toolbar|Scene toolbar]] · Files and Data
 - [[Changes/Descript/2025-02-11-improvements-to-working-with-scenes-and-layouts|Improvements to working with Scenes and Layouts]] · Multimodal Input
@@ -87,14 +89,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Enterprise and Administration
 
-- Earlier: 2025-02-04 · Descript · [[Changes/Descript/2025-02-04-for-enterprise-users|For Enterprise users]]
+- Earlier: 2025-01-22 · Open WebUI · [[Changes/Open WebUI/2025-01-22-chat-controls-permissions-admins-can-now-disable-chat-controls-access-for-users|🔒 Chat Controls Permissions]]
 - Later: 2025-03-17 · ElevenLabs · [[Changes/ElevenLabs/2025-03-17-elevencreative-studio|ElevenCreative Studio]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
+- Earliest classified record in the tracked set (unreviewed): 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 92ff5f1b16ddb0dcc007dd1f68b01f2386d13dfb7a95e2e468bd3003dfcdd8e4
+machine_hash: 2f374aab5a951d49a0a26ad0d08cf22e2ba3b0e9480e3e03856e53a39e809c8e
 product: github-copilot-cli
 product_name: GitHub Copilot CLI
 record:
@@ -43,10 +43,9 @@ record:
   title: 2 Editor Experience changes in v1.0.70
   type: change
 related_changes:
-- '[[Changes/Raycast/2026-07-09-ai-chat-reorder-and-edit-queued-messages-before-they-re-sent|AI
-  Chat : Reorder and edit queued messages before they''re sent]]'
 - '[[Changes/Raycast/2026-07-09-ai-chat-reorder-and-edit-queued-messages-before-they-re-sent-675bba|AI
   Chat : Reorder and edit queued messages before they''re sent]]'
+- '[[Changes/Suno/2026-07-09-nothing-gets-lost|Nothing gets lost]]'
 - '[[Changes/Claude Code/2026-07-10-added-a-doctor-check-that-proposes-trimming-checked-in-claude-md-files-by-cuttin|Added
   a /doctor check that proposes trimming checked-in CLAUDE.md files…]]'
 source_release: '[[Releases/GitHub Copilot CLI/github-copilot-cli-2026-07-10-v1-0-70-github-351853788-0192ae35|github-copilot-cli-2026-07-10-v1-0-70-github-351853788-0192ae35]]'
@@ -60,6 +59,8 @@ type: change
 # 2 Editor Experience changes in v1.0.70
 
 **GitHub Copilot CLI** · 2026-07-10 · [[Themes/editor-experience|Editor Experience]] · Digest · [Official source](https://github.com/github/copilot-cli/releases/tag/v1.0.70) · from [[Releases/GitHub Copilot CLI/github-copilot-cli-2026-07-10-v1-0-70-github-351853788-0192ae35|1.0.70]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -91,13 +92,13 @@ Source: https://github.com/github/copilot-cli/releases/tag/v1.0.70
 ## Nearby in Editor Experience
 
 - Earlier: 2026-07-10 · Claude Code · [[Changes/Claude Code/2026-07-10-added-a-doctor-check-that-proposes-trimming-checked-in-claude-md-files-by-cuttin|Added a /doctor check that proposes trimming checked-in CLAUDE.md files…]]
-- Later: 2026-07-10 · Lovable · [[Changes/Lovable/2026-07-10-see-project-status-in-your-browser-tab|See project status in your browser tab]]
+- Later: 2026-07-12 · Kimi Code · [[Changes/Kimi Code/2026-07-12-web-keep-the-server-access-token-for-up-to-7-days-across-tab-close-and-browser-r|web: Keep the server access token for up to 7 days across tab close and browser…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: launch
-machine_hash: 18ea7e3b916dab0d4a20387846bede9db0abb01e4c14c8323e72d92afe35c242
+machine_hash: 3c303898bfb3d497695fa5e659cf4f055b8b19c9649ba123e104721c90b0275e
 product: replit
 product_name: Replit
 record:
@@ -57,8 +57,8 @@ record:
   title: Fast Build
   type: change
 related_changes:
-- '[[Changes/Cursor/2025-12-22-2-reliability-and-performance-changes-in-2-3|2 Reliability
-  and Performance changes in 2.3]]'
+- '[[Changes/Gemini CLI/2025-12-22-send-the-model-and-cli-version-with-the-user-agent-by-gundermanc-in-https-github|Send
+  the model and CLI version with the user agent]]'
 - '[[Changes/Windsurf/2025-12-24-swe-1-5-free|SWE-1.5 Free]]'
 - '[[Changes/Dify/2025-12-25-feat-show-generate-speed-in-chatbot-by-leslie2046-in-https-github-com-langgenius|feat:
   show generate speed in chatbot]]'
@@ -73,6 +73,8 @@ type: change
 # Fast Build
 
 **Replit** · 2025-12-26 · [[Themes/reliability-performance|Reliability and Performance]] · Launch · [Official source](https://docs.replit.com/updates/2025/12/26/changelog) · from [[Releases/Replit/replit-2025-12-26-2025-12-26-e8b48049|Replit updates — 2025-12-26]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -102,7 +104,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

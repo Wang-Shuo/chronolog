@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 63710d17a8f90be0edd06282203e289861aad18bbf5c53fce72d941d8ef07320
+machine_hash: 5a1d9298b6420dedf222a233d040f76096ac0a075f7e9a28d3cb52e8996d4e5f
 product: v0
 product_name: v0
 record:
@@ -61,6 +61,8 @@ type: change
 # Integration Wizard
 
 **v0** · 2025-10-31 · [[Themes/apps-integrations|Apps and Integrations]] · [Official source](https://v0.app/changelog#2025-10-31-integration-wizard) · from [[Releases/v0/v0-2025-10-31-2025-10-31-integration-wizard-b3b15dc5|Integration Wizard]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -83,7 +85,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 3b6e2a3a76c1e6a680477b1bec63e489d0aa2e9399fc9a08567b76cb44d87896
+machine_hash: 42b2f6edf786f9aaf3fc678f9f1aeb255a9207b370d2006f0bca94c321443a02
 product: opencode
 product_name: OpenCode
 record:
@@ -58,6 +58,8 @@ type: change
 # Core Sessions now persist system context updates during long-running conversations
 
 **OpenCode** · 2026-06-05 · [[Themes/context-window|Context Window]] · [Official source](https://opencode.ai/changelog/v1.16.2) · from [[Releases/OpenCode/opencode-2026-06-05-v1-16-2-1b5b7f0d|v1.16.2]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -90,7 +92,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

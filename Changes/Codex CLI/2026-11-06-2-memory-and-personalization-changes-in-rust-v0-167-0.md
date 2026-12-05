@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 4242ebeddb38aa47ebdcb8b121d9c309c5aa4bec8f82ee0fd9ad599d24763db4
+machine_hash: 116674262721b34aa5b6ec5fced3190d44a5d41796547d2a1c2b33218eac0c46
 product: codex-cli
 product_name: Codex CLI
 record:
@@ -43,8 +43,8 @@ record:
   title: 2 Memory and Personalization changes in rust-v0.167.0
   type: change
 related_changes:
-- '[[Changes/OpenClaw/2026-11-03-15-memory-and-personalization-changes-in-v2026-10-10|15
-  Memory and Personalization changes in v2026.10.10]]'
+- '[[Changes/Lovable/2026-10-30-lovable-remembers-what-you-tell-it|Lovable remembers
+  what you tell it]]'
 - '[[Changes/Lovable/2026-11-04-dreaming-lovable-keeps-its-memory-up-to-date|Dreaming:
   Lovable keeps its memory up to date]]'
 - '[[Changes/OpenClaw/2026-11-05-5-memory-and-personalization-changes-in-v2026-11-1|5
@@ -60,6 +60,8 @@ type: change
 # 2 Memory and Personalization changes in rust-v0.167.0
 
 **Codex CLI** · 2026-11-06 · [[Themes/memory|Memory and Personalization]] · Digest · [Official source](https://github.com/openai/codex/releases/tag/rust-v0.167.0) · from [[Releases/Codex CLI/codex-cli-2026-11-06-rust-v0-167-0-github-435979892-a2e140bc|0.167.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -100,7 +102,7 @@ Source: https://github.com/openai/codex/releases/tag/rust-v0.167.0
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-20 · ChatGPT · [[Changes/ChatGPT/2023-07-20-we-re-starting-to-roll-out-custom-instructions-giving-you-more-control-over-chat-37833c|Custom instructions are rolling out in beta]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-20 · ChatGPT · [[Changes/ChatGPT/2023-07-20-we-re-starting-to-roll-out-custom-instructions-giving-you-more-control-over-chat-37833c|Custom instructions are rolling out in beta]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

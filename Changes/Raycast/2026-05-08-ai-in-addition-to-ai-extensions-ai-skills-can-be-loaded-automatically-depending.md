@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: ab5f23cc8054d0f589d909156700c952f0526027346205551d4d19397e1e5788
+machine_hash: a69a83f050db7b68b4d7ae52d9bf630b540a9221276969e0fd99b6dfa925d767
 product: raycast
 product_name: Raycast
 record:
@@ -65,6 +65,8 @@ type: change
 # AI : In addition to AI Extensions, AI Skills can be loaded automatically depending…
 
 **Raycast** · 2026-05-08 · [[Themes/agent-mode|Agent Mode]] · [Official source](https://www.raycast.com/changelog/macos/0-56) · from [[Releases/Raycast/raycast-2026-05-08-macos-0-56-0dfd8c64|Raycast macos 0.56]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -95,7 +97,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 19cac697ff9897fd0a792d258ccfde1080cb4895a007dcefa0dd1ad8c8557cf8
+machine_hash: 057aacd2ecfc96e242b54d7c71ae6f552230ceff2033688c21506ee6491bf329
 product: kimi-code
 product_name: Kimi Code
 record:
@@ -73,6 +73,8 @@ type: change
 # Add the `KIMI_CODE_PERMISSION_MODE_REMINDER` environment variable
 
 **Kimi Code** · 2026-09-14 · [[Themes/safety-privacy|Safety and Privacy]] · [Official source](https://github.com/MoonshotAI/kimi-code/blob/main/docs/en/release-notes/changelog.md) · from [[Releases/Kimi Code/kimi-code-2026-09-14-0-43-0-90f39217|Kimi Code 0.43.0 (2026-09-14)]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -99,7 +101,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

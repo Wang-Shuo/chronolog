@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 6e23d7c4a4f77881a3eb5b47e41dcdf27092cf415d9a8339f6d3de1b0d7ba9e0
+machine_hash: 80b357445a7b70facd68f804a2df6df1537a54460fbad07ab34a5113d19368f1
 product: raycast
 product_name: Raycast
 record:
@@ -73,6 +73,8 @@ type: change
 # Extensions API & Store Beta
 
 **Raycast** · 2021-10-13 · [[Themes/apps-integrations|Apps and Integrations]] · Launch · [Official source](https://www.raycast.com/changelog/macos-v1/1-25-0) · from [[Releases/Raycast/raycast-2021-10-13-macos-v1-1-25-0-fb22d58d|Raycast macos-v1 1.25.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -92,8 +94,8 @@ type: change
 
 - [[Changes/Raycast/2021-10-13-command-1-9-shortcuts-now-work-as-expected-in-the-search-menu-items-command|Command + 1...9 shortcuts now work as expected in the Search Menu Items command]] · Interface Experience
 - [[Changes/Raycast/2021-10-13-you-can-now-use-search-browser-bookmark-as-a-fallback-command|Use Search Browser Bookmark as a Fallback Command]] · Developer Workflow
+- [[Changes/Raycast/2021-10-13-you-can-now-navigate-to-any-extension-in-preferences-directly-from-the-root-sear|Navigate to any extension in Preferences directly from the root search using the new…]] · Interface Experience
 - [[Changes/Raycast/2021-10-13-the-calculator-now-automatically-handles-daylight-times-when-working-with-easter|The Calculator now automatically handles daylight times when working with Eastern…]] · Other changes
-- [[Changes/Raycast/2021-10-13-you-can-now-navigate-to-any-extension-in-preferences-directly-from-the-root-sear|Navigate to any extension in Preferences directly from the root search using the new…]] · Other changes
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
@@ -106,7 +108,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

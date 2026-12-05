@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 09ecffd9a6db23e497256ada8806ab3c08cffc829d47b98f6b3fc9e5f11605f3
+machine_hash: 9dd7adb46b344cad72f2bf435d2a3f9e478bfa4f252bbe471acb754c6d9fc1dd
 product: cline
 product_name: Cline
 record:
@@ -61,6 +61,8 @@ type: change
 # Improve checkpoints loading performance and display warning for large projects not…
 
 **Cline** · 2025-03-15 · [[Themes/reliability-performance|Reliability and Performance]] · [Official source](https://github.com/cline/cline/releases/tag/v3.7.0) · from [[Releases/Cline/cline-2025-03-15-v3-7-0-github-205975498-6f743ff7|v3.7.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,7 +88,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

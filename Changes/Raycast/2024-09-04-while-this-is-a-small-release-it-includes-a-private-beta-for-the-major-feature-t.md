@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: change
-machine_hash: 1d78131c24d3caf30a54576162bbe520ac89c9886f0c2ea9b74545400dc603f2
+machine_hash: 006d364e3809967290b06d7b4164588b0e4b7295fdae234b8845dccb4d4c4b6c
 product: raycast
 product_name: Raycast
 record:
@@ -72,6 +72,8 @@ type: change
 # While this is a small release, it includes a private beta for the major feature…
 
 **Raycast** · 2024-09-04 · [[Themes/apps-integrations|Apps and Integrations]] · [Official source](https://www.raycast.com/changelog/macos-v1/1-82-0) · from [[Releases/Raycast/raycast-2024-09-04-macos-v1-1-82-0-cba1afe1|Raycast macos-v1 1.82.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -96,7 +98,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

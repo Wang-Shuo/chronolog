@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: f923ed61ade995f117d719321bba15951adb649aefad1639067db7138cd83fdf
+machine_hash: 8781eafacdc389d025618a88998b131a7710e510fd767f1a6a2e4392b4873023
 product: lovable
 product_name: Lovable
 record:
@@ -60,6 +60,8 @@ type: change
 # Better commit messages**
 
 **Lovable** · 2025-11-26 · [[Themes/search-browsing|Search and Browsing]] · [Official source](https://docs.lovable.dev/changelog) · from [[Releases/Lovable/lovable-2025-11-26-2025-11-26-b469983e|Lovable updates — 2025-11-26]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -75,7 +77,6 @@ type: change
 - [[Changes/Lovable/2025-11-26-design-view|Design view]] · Image Generation
 - [[Changes/Lovable/2025-11-26-low-credit-alert|Low credit alert]] · Pricing Model
 - [[Changes/Lovable/2025-11-26-ai-powered-image-generation-in-visual-edits|AI-powered image generation in Visual edits]] · Image Generation
-- [[Changes/Lovable/2025-11-26-temporary-education-logins|Temporary education logins]] · Account and Access
 - [[Changes/Lovable/2025-11-26-chat-suggestions|Chat suggestions]] · Context Window
 - [[Changes/Lovable/2025-11-26-better-reverts-and-ability-to-edit-and-revert-your-messages|Better reverts and ability to edit and revert your messages]] · Interface Experience
 - [[Changes/Lovable/2025-11-26-improved-share-invite-experience|Improved share & invite experience]] · Safety and Privacy
@@ -85,6 +86,7 @@ type: change
 - [[Changes/Lovable/2025-11-26-all-new-visual-edits|All new Visual edits]] · Image Generation
 - [[Changes/Lovable/2025-11-26-mcp-servers|MCP servers]] · Apps and Integrations
 - [[Changes/Lovable/2025-11-26-integrations-hub|Integrations hub]] · Apps and Integrations
+- [[Changes/Lovable/2025-11-26-temporary-education-logins|Temporary education logins]] · Other changes
 - [[Changes/Lovable/2025-11-26-figma-import-has-been-removed-due-to-quality-issues-we-re-working-on-something-n|Figma Import has been removed due to quality issues]] · Other changes
 <!-- chronolog:end -->
 
@@ -98,7 +100,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-05-28 · Descript · [[Changes/Descript/2020-05-28-added-ability-to-batch-delete-ignore-search-results|Added ability to batch delete/ignore search results]]
+- Earliest classified record in the tracked set (unreviewed): 2020-05-28 · Descript · [[Changes/Descript/2020-05-28-added-ability-to-batch-delete-ignore-search-results|Added ability to batch delete/ignore search results]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

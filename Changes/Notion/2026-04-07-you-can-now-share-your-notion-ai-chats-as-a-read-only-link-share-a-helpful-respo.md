@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 1691b07e26484ec182bb86702ea5855e07214b4b9c2737133fcf05347d8a82ff
+machine_hash: 0ac6bc81506778ea5cc9186667bc2272830e49ad0c36dd323413ca9e1cea703e
 product: notion
 product_name: Notion
 record:
@@ -50,12 +50,11 @@ record:
   title: Share Notion AI chats as a link
   type: change
 related_changes:
+- '[[Changes/Devin/2026-04-03-organization-terminology|Organization Terminology]]'
 - '[[Changes/Raycast/2026-04-03-3-collaboration-changes-in-raycast-windows-0-52|3
   Collaboration changes in Raycast windows 0.52]]'
 - '[[Changes/Microsoft 365 Copilot/2026-04-07-share-onedrive-files-with-a-copilot-generated-summary-in-windows-windows-onedriv|Share
   OneDrive files with a Copilot-generated summary in Windows Windows (OneDrive)]]'
-- '[[Changes/Microsoft 365 Copilot/2026-04-07-microsoft-365-copilot-chat-available-in-teams-chats-channels-and-meetings-window|Microsoft
-  365 Copilot Chat available in Teams chats, channels, and meetings…]]'
 source_release: '[[Releases/Notion/notion-2026-04-07-https-www-notion-com-releases-2026-04-07-31f409b8|notion-2026-04-07-https-www-notion-com-releases-2026-04-07-31f409b8]]'
 source_type: notion_changelog
 theme: collaboration
@@ -67,6 +66,8 @@ type: change
 # Share Notion AI chats as a link
 
 **Notion** · 2026-04-07 · [[Themes/collaboration|Collaboration]] · [Official source](https://www.notion.com/releases/2026-04-07) · from [[Releases/Notion/notion-2026-04-07-https-www-notion-com-releases-2026-04-07-31f409b8|Share Notion AI chats as a link]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -84,14 +85,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Collaboration
 
-- Earlier: 2026-04-07 · Microsoft 365 Copilot · [[Changes/Microsoft 365 Copilot/2026-04-07-microsoft-365-copilot-chat-available-in-teams-chats-channels-and-meetings-window|Microsoft 365 Copilot Chat available in Teams chats, channels, and meetings…]]
+- Earlier: 2026-04-07 · Microsoft 365 Copilot · [[Changes/Microsoft 365 Copilot/2026-04-07-share-onedrive-files-with-a-copilot-generated-summary-in-windows-windows-onedriv|Share OneDrive files with a Copilot-generated summary in Windows Windows (OneDrive)]]
 - Later: 2026-04-08 · Cursor · [[Changes/Cursor/2026-04-08-redesigned-bugbot-settings-and-split-personal-and-team-settings-into-clearer-sec|Redesigned Bugbot settings, and split personal and team settings into clearer sections]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
+- Earliest classified record in the tracked set (unreviewed): 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

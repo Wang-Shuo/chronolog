@@ -1,23 +1,24 @@
 ---
 card_id: granola-2026-01-15-04b5db
 date: '2026-01-15'
-description: 'Granola · 2026-01-15 · Collaboration: Granola now works seamlessly for
-  the tens of millions of people who work on Teams and Outlook.'
+description: 'Granola · 2026-01-15 · Account and Access: Granola now works seamlessly
+  for the tens of millions of people who work on Teams and Outlook.'
 diffusion:
-  first_in_tracked: '[[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create
-    a team here: (source link)]]'
+  first_in_tracked: "[[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign
+    into Notion with your Apple ID \U0001F5DD️ The perfect combination of speedy and
+    secure]]"
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 2561
+  lag_days: 1997
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
-  theme: collaboration
+  theme: account-access
   tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 8cd33e08b2f67f8fe1e680913386cdb2f40764c05e22dc3b6cb0053d12969eaf
+machine_hash: 112f078e4ad9dcc8d3be6cf17ff02a17c41a8b938db8109cb53025d85edfada3
 product: granola
 product_name: Granola
 record:
@@ -38,19 +39,27 @@ record:
   slug: granola-now-works-seamlessly-for-the-tens-of-millions-of-people-who-work-on-team
   source_release: granola-2026-01-15-https-www-granola-ai-updates-sign-in-with-microsoft-8c2274f0
   source_type: granola_changelog
-  theme: collaboration
+  theme: account-access
+  theme_resolution: evidence-bound-semantic-review-v1
+  theme_review:
+    rationale: The official title explicitly announces Microsoft sign-in; Teams and
+      Outlook identify its audience.
+    reviewed_on: '2026-11-10'
+    reviewer: Codex · archived-evidence semantic review
+    source_sha256: 74c911fc4b8487e6900592cf484908f8ab0d18637716d73789eb3a4d10ce6413
+    theme: account-access
   title: Sign in with Microsoft is here
   type: change
 related_changes:
-- '[[Changes/OpenCode/2026-01-11-core-extract-external-directory-validation-to-shared-utility-to-reduce-code-dupl|Core
-  Extract external directory validation to shared utility to reduce code…]]'
-- '[[Changes/Microsoft 365 Copilot/2026-01-13-connect-microsoft-365-copilot-with-guru-for-enhanced-insights-web-microsoft-365|Connect
-  Microsoft 365 Copilot with Guru for enhanced insights…]]'
-- '[[Changes/Codex CLI/2026-01-15-2-collaboration-changes-in-rust-v0-85-0|2 Collaboration
-  changes in rust-v0.85.0]]'
+- '[[Changes/Codex CLI/2026-01-14-2-account-and-access-changes-in-rust-v0-81-0|2 Account
+  and Access changes in rust-v0.81.0]]'
+- '[[Changes/OpenCode/2026-01-14-core-skip-duplicate-system-prompt-for-codex-oauth-sessions|Core
+  Skip duplicate system prompt for Codex OAuth sessions]]'
+- '[[Changes/Dify/2026-01-15-redirect-after-login-we-ve-sorted-out-the-login-redirects-to-bring-you-back-to-y|Redirect
+  After Login]]'
 source_release: '[[Releases/Granola/granola-2026-01-15-https-www-granola-ai-updates-sign-in-with-microsoft-8c2274f0|granola-2026-01-15-https-www-granola-ai-updates-sign-in-with-microsoft-8c2274f0]]'
 source_type: granola_changelog
-theme: collaboration
+theme: account-access
 title: Sign in with Microsoft is here
 type: change
 ---
@@ -58,7 +67,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # Sign in with Microsoft is here
 
-**Granola** · 2026-01-15 · [[Themes/collaboration|Collaboration]] · [Official source](https://www.granola.ai/updates/sign-in-with-microsoft) · from [[Releases/Granola/granola-2026-01-15-https-www-granola-ai-updates-sign-in-with-microsoft-8c2274f0|Sign in with Microsoft is here]]
+**Granola** · 2026-01-15 · [[Themes/account-access|Account and Access]] · [Official source](https://www.granola.ai/updates/sign-in-with-microsoft) · from [[Releases/Granola/granola-2026-01-15-https-www-granola-ai-updates-sign-in-with-microsoft-8c2274f0|Sign in with Microsoft is here]]
+
+Theme classification reviewed: 2026-11-10 · Codex · archived-evidence semantic review. This is not a capability launch-date review.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -72,16 +83,16 @@ type: change
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Collaboration
+## Nearby in Account and Access
 
-- Earlier: 2026-01-15 · Codex CLI · [[Changes/Codex CLI/2026-01-15-2-collaboration-changes-in-rust-v0-85-0|2 Collaboration changes in rust-v0.85.0]]
-- Later: 2026-01-16 · Claude · [[Changes/Claude/2026-01-16-claude-code-access-added-to-team-plan-standard-seats|Claude Code access added to Team plan Standard seats]]
+- Earlier: 2026-01-15 · Dify · [[Changes/Dify/2026-01-15-redirect-after-login-we-ve-sorted-out-the-login-redirects-to-bring-you-back-to-y|Redirect After Login]]
+- Later: 2026-01-16 · Cursor · [[Changes/Cursor/2026-01-16-one-click-mcp-authentication|One-click MCP authentication]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

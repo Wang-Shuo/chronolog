@@ -1,23 +1,22 @@
 ---
 card_id: lovable-2026-09-09-067944
 date: '2026-09-09'
-description: 'Lovable · 2026-09-09 · Search and Browsing: When Lovable revises a plan,
+description: 'Lovable · 2026-09-09 · Editor Experience: When Lovable revises a plan,
   it now [keeps the earlier…'
 diffusion:
-  first_in_tracked: '[[Changes/Descript/2020-05-28-added-ability-to-batch-delete-ignore-search-results|Added
-    ability to batch delete/ignore search results]]'
+  first_in_tracked: '[[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 2295
+  lag_days: 2859
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
-  theme: search-browsing
+  theme: editor-experience
   tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 513a6ba1541df8fa4eec4e396069511bcc5ac93d9a9d8f39ee2ac3bbe9b8cbcc
+machine_hash: 42f738edc52e2c6b4e1526ce8f55944d6a453242c6e11ec1568cb9cf6308d08a
 product: lovable
 product_name: Lovable
 record:
@@ -43,19 +42,18 @@ record:
   slug: compare-and-restore-earlier-versions-of-a-plan
   source_release: lovable-2026-09-09-2026-09-09-1af9b744
   source_type: lovable_changelog
-  theme: search-browsing
+  theme: editor-experience
+  theme_resolution: semantic-boundary-review-v1
   title: Compare and restore earlier versions of a plan
   type: change
 related_changes:
-- '[[Changes/OpenClaw/2026-09-05-4-search-and-browsing-changes-in-v2026-9-2|4 Search
-  and Browsing changes in v2026.9.2]]'
-- '[[Changes/OpenClaw/2026-09-08-3-search-and-browsing-changes-in-v2026-9-3|3 Search
-  and Browsing changes in v2026.9.3]]'
-- '[[Changes/Codex CLI/2026-09-09-experimental-worktree-support-lets-you-create-isolated-checkouts-for-new-or-fork|Experimental
-  worktree support lets you create isolated checkouts for new or forked…]]'
+- '[[Changes/Devin/2026-09-09-faster-tab-switching|Faster Tab Switching]]'
+- '[[Changes/Devin/2026-09-09-desktop-tab-on-touch-devices|Desktop Tab on Touch Devices]]'
+- '[[Changes/Google Antigravity/2026-09-09-2-editor-experience-changes-in-hub-v2-13-0-introducing-new-documents|2
+  Editor Experience changes in HUB v2.13.0 — Introducing new Documents…]]'
 source_release: '[[Releases/Lovable/lovable-2026-09-09-2026-09-09-1af9b744|lovable-2026-09-09-2026-09-09-1af9b744]]'
 source_type: lovable_changelog
-theme: search-browsing
+theme: editor-experience
 title: Compare and restore earlier versions of a plan
 type: change
 ---
@@ -63,7 +61,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # Compare and restore earlier versions of a plan
 
-**Lovable** · 2026-09-09 · [[Themes/search-browsing|Search and Browsing]] · Launch · [Official source](https://docs.lovable.dev/changelog) · from [[Releases/Lovable/lovable-2026-09-09-2026-09-09-1af9b744|Lovable updates — 2026-09-09]]
+**Lovable** · 2026-09-09 · [[Themes/editor-experience|Editor Experience]] · Launch · [Official source](https://docs.lovable.dev/changelog) · from [[Releases/Lovable/lovable-2026-09-09-2026-09-09-1af9b744|Lovable updates — 2026-09-09]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -77,20 +77,20 @@ type: change
 
 - [[Changes/Lovable/2026-09-09-explore-changes-with-drafts|Explore changes with drafts]] · Editor Experience
 - [[Changes/Lovable/2026-09-09-redesigned-chat-actions-menu-in-projects|Redesigned Chat actions menu in projects]] · Interface Experience
-- [[Changes/Lovable/2026-09-09-readable-previews-for-csv-and-tsv-files|Readable previews for CSV and TSV files]] · Context Window
+- [[Changes/Lovable/2026-09-09-readable-previews-for-csv-and-tsv-files|Readable previews for CSV and TSV files]] · Other changes
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Search and Browsing
+## Nearby in Editor Experience
 
-- Earlier: 2026-09-09 · Codex CLI · [[Changes/Codex CLI/2026-09-09-experimental-worktree-support-lets-you-create-isolated-checkouts-for-new-or-fork|Experimental worktree support lets you create isolated checkouts for new or forked…]]
-- Later: 2026-09-10 · ChatGPT · [[Changes/ChatGPT/2026-09-10-box-dropbox-and-sharepoint-now-join-google-drive-in-chatgpt-library-once-connect|Box, Dropbox, and SharePoint now join Google Drive in ChatGPT Library]]
+- Earlier: 2026-09-09 · Google Antigravity · [[Changes/Google Antigravity/2026-09-09-2-editor-experience-changes-in-hub-v2-13-0-introducing-new-documents|2 Editor Experience changes in HUB v2.13.0 — Introducing new Documents…]]
+- Later: 2026-09-10 · Claude Code · [[Changes/Claude Code/2026-09-10-added-browser-tab-icons-for-published-artifacts-chosen-by-claude-to-match-each-p|Added browser-tab icons for published artifacts, chosen by Claude to match each page]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-05-28 · Descript · [[Changes/Descript/2020-05-28-added-ability-to-batch-delete-ignore-search-results|Added ability to batch delete/ignore search results]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

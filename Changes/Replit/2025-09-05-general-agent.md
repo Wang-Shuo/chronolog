@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: launch
-machine_hash: 28b287a5349518f2707bbab016efd6eb63e13512ca822c79cf8162768dabb10e
+machine_hash: 5700fb4740269b99fa8ddeaf6a7d247ad1c89045e07d679efff813ae0c7b2b51
 product: replit
 product_name: Replit
 record:
@@ -50,8 +50,8 @@ record:
   title: General Agent
   type: change
 related_changes:
-- '[[Changes/Codex CLI/2025-09-03-3089-docs-update-link-to-https-agents-md|♯3089 Docs:
-  update link to (source link)]]'
+- '[[Changes/Codex CLI/2025-09-02-4-agent-mode-changes-in-rust-v0-28-0|4 Agent Mode
+  changes in rust-v0.28.0]]'
 - '[[Changes/Gemini CLI/2025-09-04-feat-subagent-enable-incremental-output-streaming-by-allenhutchison-in-https-git|feat(subagent):
   Enable incremental output streaming]]'
 - '[[Changes/Codex CLI/2025-09-05-3-agent-mode-changes-in-rust-v0-30-0|3 Agent Mode
@@ -67,6 +67,8 @@ type: change
 # General Agent
 
 **Replit** · 2025-09-05 · [[Themes/agent-mode|Agent Mode]] · Launch · [Official source](https://docs.replit.com/updates/2025/09/05/changelog) · from [[Releases/Replit/replit-2025-09-05-2025-09-05-8d902215|Replit updates — 2025-09-05]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -92,7 +94,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

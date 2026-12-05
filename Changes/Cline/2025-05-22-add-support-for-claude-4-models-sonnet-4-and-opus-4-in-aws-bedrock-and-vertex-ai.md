@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 65296c72cc5f13d885bf38c413eac1661b0cba3d8458ede09a5e3917a835816c
+machine_hash: 4e9701822b180abff80782c2e7a56913aacce95b56751d9740cc2bef79269780
 product: cline
 product_name: Cline
 record:
@@ -64,6 +64,8 @@ type: change
 # Add support for Claude 4 models (Sonnet 4 and Opus 4) in AWS Bedrock and Vertex AI…
 
 **Cline** · 2025-05-22 · [[Themes/model-support|Model Support]] · [Official source](https://github.com/cline/cline/releases/tag/v3.17.2) · from [[Releases/Cline/cline-2025-05-22-v3-17-2-github-220508945-79432c34|v3.17.2]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -88,7 +90,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

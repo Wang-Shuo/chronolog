@@ -8,7 +8,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 9cd26c0e85d784c767a2f37f738fd68845717badf6b90c82c8ce7a8c2e930e99
+machine_hash: 6891e85f785471d8911e2b9d82d28657e201267c781950f784b27a6b369fa103
 product: raycast
 product_name: Raycast
 record:
@@ -67,7 +67,7 @@ Source: https://www.raycast.com/changelog/macos-v1/1-34-0
 - [[Changes/Raycast/2022-05-04-2-interface-experience-changes-in-raycast-macos-v1-1-34-0|2 Interface Experience changes in Raycast macos-v1 1.34.0]] · Interface Experience
 - [[Changes/Raycast/2022-05-04-emoji-search|Emoji Search]] · Files and Data
 - [[Changes/Raycast/2022-05-04-added-a-new-action-to-annotate-images-with-cleanshot-x-in-the-search-screenshots|Added a new action to annotate images with CleanShot X in the Search Screenshots…]] · Developer Workflow
-- [[Changes/Raycast/2022-05-04-raycast-for-teams-beta|Raycast for Teams (Beta)]] · Collaboration
+- [[Changes/Raycast/2022-05-04-raycast-for-teams-beta|Raycast for Teams (Beta)]] · Reliability and Performance
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->

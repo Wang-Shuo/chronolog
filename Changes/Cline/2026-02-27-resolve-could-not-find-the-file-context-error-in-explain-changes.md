@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 0259153b5e8472910528bc55ac68ef874ad03d11a3616c59fe1bf231415b6893
+machine_hash: 88a7706ff7c2fc75538b7d3a3ca8c9711f1cfe4e49702eb18c450c8e6e84d1fe
 product: cline
 product_name: Cline
 record:
@@ -58,6 +58,8 @@ type: change
 # Resolve "Could not find the file context" error in Explain Changes
 
 **Cline** · 2026-02-27 · [[Themes/context-window|Context Window]] · [Official source](https://github.com/cline/cline/releases/tag/v3.68.0) · from [[Releases/Cline/cline-2026-02-27-v3-68-0-github-291160626-3850ed1e|v3.68.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -84,7 +86,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 566efc57295249a623fd1c0f7586d02262c75156454ab6017332d47721bc9227
+machine_hash: d3cef6718e87a5de77b700824963a6a3608536a0f4ff68fa5870d553a8d982d3
 product: synthesia
 product_name: Synthesia
 record:
@@ -61,6 +61,8 @@ type: change
 # Color picker
 
 **Synthesia** · 2021-08-17 · [[Themes/multimodal|Multimodal Input]] · [Official source](https://www.synthesia.io/updates/color-picker-2021) · from [[Releases/Synthesia/synthesia-2021-08-17-https-www-synthesia-io-updates-color-picker-2021-742f73d2|Color picker]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -83,7 +85,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

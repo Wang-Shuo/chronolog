@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: pricing
-machine_hash: c21a763ef036af79799c5e9fde80d07f1032b256d7013623efbce38a7af58e1b
+machine_hash: 3253a58543938021b7ecb078336bbd5c5f5c2fe78de51f38763a847ed29d39d6
 product: v0
 product_name: v0
 record:
@@ -59,6 +59,8 @@ type: change
 # Daily Credits
 
 **v0** · 2025-11-05 · [[Themes/pricing-model|Pricing Model]] · Pricing · [Official source](https://v0.app/changelog#2025-11-05-daily-credits) · from [[Releases/v0/v0-2025-11-05-2025-11-05-daily-credits-76e74764|Daily Credits]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -81,7 +83,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

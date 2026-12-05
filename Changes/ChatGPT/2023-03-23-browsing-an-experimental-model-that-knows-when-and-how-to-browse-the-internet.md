@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 799bb622d017501ab64fe92d68e4c1b8fd4ab167bb1c23b6919f8b3928161837
+machine_hash: e4322d28addd9c9980db681bb393d2316a4678516c8c6cfbd1fb306d352938e3
 product: chatgpt
 product_name: ChatGPT
 record:
@@ -54,10 +54,10 @@ record:
   title: 'Browsing: An experimental model that knows when and how to browse the internet'
   type: change
 related_changes:
+- '[[Changes/Notion/2022-05-10-integrate-your-workspace-with-census-rootly-bardeen-ai|Integrate
+  your workspace with Census, Rootly & Bardeen.ai]]'
 - '[[Changes/Notion/2022-09-13-browse-through-a-page-s-images-from-one-place|Browse
   through a page’s images from one place]]'
-- '[[Changes/Raycast/2022-09-28-root-search-search-index-is-partially-rebuilt-after-each-triggered-search-result|Root
-  Search : Search index is partially rebuilt after each triggered search result]]'
 - '[[Changes/Raycast/2023-02-01-flight-tracker-don-t-show-it-when-the-flight-number-matches-aliases-quicklinks-n|Flight
   Tracker: Don’t show it when the flight number matches aliases, Quicklinks…]]'
 source_release: '[[Releases/ChatGPT/chatgpt-2023-03-23-introducing-plugins-in-chatgpt-8c6badc8|chatgpt-2023-03-23-introducing-plugins-in-chatgpt-8c6badc8]]'
@@ -71,6 +71,8 @@ type: change
 # Browsing: An experimental model that knows when and how to browse the internet
 
 **ChatGPT** · 2023-03-23 · [[Themes/search-browsing|Search and Browsing]] · [Official source](https://help.openai.com/en/articles/6825453-chatgpt-release-notes#introducing-plugins-in-chatgpt) · from [[Releases/ChatGPT/chatgpt-2023-03-23-introducing-plugins-in-chatgpt-8c6badc8|Introducing plugins in ChatGPT]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -97,7 +99,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-05-28 · Descript · [[Changes/Descript/2020-05-28-added-ability-to-batch-delete-ignore-search-results|Added ability to batch delete/ignore search results]]
+- Earliest classified record in the tracked set (unreviewed): 2020-05-28 · Descript · [[Changes/Descript/2020-05-28-added-ability-to-batch-delete-ignore-search-results|Added ability to batch delete/ignore search results]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

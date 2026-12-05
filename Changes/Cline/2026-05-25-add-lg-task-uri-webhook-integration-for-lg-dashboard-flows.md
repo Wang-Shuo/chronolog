@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: c0d9eff91c7c93322da84d71f99ca43e147259e7f14b34f2eb232738fd6f9b30
+machine_hash: 24564b6cf2737f80f9ea5ed181162e3a73d49f308942818ae05d84dcf473f7e3
 product: cline
 product_name: Cline
 record:
@@ -59,6 +59,8 @@ type: change
 # Add `/lg-task` URI webhook integration for LG dashboard flows
 
 **Cline** · 2026-05-25 · [[Themes/apps-integrations|Apps and Integrations]] · [Official source](https://github.com/cline/cline/releases/tag/v3.85.0) · from [[Releases/Cline/cline-2026-05-25-v3-85-0-github-329008379-9b345c1b|v3.85.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -84,7 +86,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

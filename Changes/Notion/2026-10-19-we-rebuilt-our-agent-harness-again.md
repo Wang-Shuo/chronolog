@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: change
-machine_hash: 22c0f3610ba2a3ed9ea2fa5a841586fee9333887c1be8e794c5badc86568a770
+machine_hash: e46e300576388bfd415eec86b641bfd69194fd5ffd2472cc18ddbb2a48b6f016
 product: notion
 product_name: Notion
 record:
@@ -60,6 +60,8 @@ type: change
 # We rebuilt our agent harness
 
 **Notion** · 2026-10-19 · [[Themes/agent-mode|Agent Mode]] · [Official source](https://www.notion.com/releases/2026-10-19) · from [[Releases/Notion/notion-2026-10-19-https-www-notion-com-releases-2026-10-19-b6a62bdc|Agents, rebuilt to do more for less]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -76,7 +78,7 @@ type: change
 - [[Changes/Notion/2026-10-19-meet-auto-our-upgraded-model-router|Meet Auto, our upgraded model router 🔀]] · Model Support
 - [[Changes/Notion/2026-10-19-they-can-work-on-tasks-for-up-to-24-hours-and-chats-load-up-to-50-faster-on-mobi|They can work on tasks for up to 24 hours]] · Reliability and Performance
 - [[Changes/Notion/2026-10-19-your-credits-go-about-10-further|Your credits go about 10× further]] · Pricing Model
-- [[Changes/Notion/2026-10-19-connect-your-chatgpt-plus-pro-or-go-plan-to-your-personal-notion-agent|Connect your ChatGPT Plus, Pro, or Go plan to your personal Notion Agent]] · Agent Mode
+- [[Changes/Notion/2026-10-19-connect-your-chatgpt-plus-pro-or-go-plan-to-your-personal-notion-agent|Connect your ChatGPT Plus, Pro, or Go plan to your personal Notion Agent]] · Pricing Model
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
@@ -89,7 +91,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

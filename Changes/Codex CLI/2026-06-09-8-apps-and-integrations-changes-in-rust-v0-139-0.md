@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: c32e66cc57c16f8dc84a38a80b60c5e7cc7fe6d2f7770658e41b0ca6fb7cef39
+machine_hash: a193dc994c96496e0a8365124113bfee41c740045b2a900d74dca7c385009935
 product: codex-cli
 product_name: Codex CLI
 record:
@@ -59,7 +59,8 @@ record:
   title: 8 Apps and Integrations changes in rust-v0.139.0
   type: change
 related_changes:
-- '[[Changes/ElevenLabs/2026-06-08-sdk-releases|SDK Releases]]'
+- '[[Changes/Codex CLI/2026-06-08-19-apps-and-integrations-changes-in-rust-v0-138-0|19
+  Apps and Integrations changes in rust-v0.138.0]]'
 - '[[Changes/v0/2026-06-08-4-apps-and-integrations-changes-in-changelog-update|4 Apps
   and Integrations changes in Changelog update]]'
 - '[[Changes/AnythingLLM/2026-06-09-apply-universal-sdk-timeout-by-timothycarambat-in-https-github-com-mintplex-labs|apply
@@ -75,6 +76,8 @@ type: change
 # 8 Apps and Integrations changes in rust-v0.139.0
 
 **Codex CLI** · 2026-06-09 · [[Themes/apps-integrations|Apps and Integrations]] · Digest · [Official source](https://github.com/openai/codex/releases/tag/rust-v0.139.0) · from [[Releases/Codex CLI/codex-cli-2026-06-09-rust-v0-139-0-github-336847772-eda0ee6f|0.139.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -124,7 +127,7 @@ Source: https://github.com/openai/codex/releases/tag/rust-v0.139.0
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: change
-machine_hash: e8be2f841a68579b74f21e6d5e38cf4abc1aac9a7e20c4351a933f6681253b52
+machine_hash: 65d8a188934c92e1b07f7676710b8b6d189321b27683014c2a11f4d9666ec424
 product: v0
 product_name: v0
 record:
@@ -42,12 +42,12 @@ record:
   title: Improved agent error handling
   type: change
 related_changes:
+- '[[Changes/Codex CLI/2026-01-14-2-agent-mode-changes-in-rust-v0-81-0|2 Agent Mode
+  changes in rust-v0.81.0]]'
 - '[[Changes/Gemini CLI/2026-01-14-10-agent-mode-changes-in-v0-24-0|10 Agent Mode
   changes in v0.24.0]]'
 - '[[Changes/OpenCode/2026-01-14-do-not-allow-agent-to-ask-custom-less-questions|Do
   not allow agent to ask custom-less questions]]'
-- '[[Changes/OpenCode/2026-01-14-3-agent-mode-changes-in-v1-1-19|3 Agent Mode changes
-  in v1.1.19]]'
 source_release: '[[Releases/v0/v0-2026-01-14-2026-01-14-cce49812|v0-2026-01-14-2026-01-14-cce49812]]'
 source_type: v0_changelog
 theme: agent-mode
@@ -59,6 +59,8 @@ type: change
 # Improved agent error handling
 
 **v0** · 2026-01-14 · [[Themes/agent-mode|Agent Mode]] · [Official source](https://v0.app/changelog#2026-01-14) · from [[Releases/v0/v0-2026-01-14-2026-01-14-cce49812|Bug fixes and improvements for Jan 14th]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -78,14 +80,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Agent Mode
 
-- Earlier: 2026-01-14 · OpenCode · [[Changes/OpenCode/2026-01-14-3-agent-mode-changes-in-v1-1-19|3 Agent Mode changes in v1.1.19]]
+- Earlier: 2026-01-14 · OpenCode · [[Changes/OpenCode/2026-01-14-do-not-allow-agent-to-ask-custom-less-questions|Do not allow agent to ask custom-less questions]]
 - Later: 2026-01-15 · Codex CLI · [[Changes/Codex CLI/2026-01-15-9275-feat-add-agent-roles-to-collab-tools-jif-oai|♯9275 feat: add agent roles to collab tools @jif-oai]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

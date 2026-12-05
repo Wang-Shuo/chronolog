@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: c22a7af9dc7d244bad1e4eb2c4ca89d4b363ad718bae92d0e84f61d61ea7094b
+machine_hash: 13e570560e3e26089d54c2f322d302fc2c8fb0b4b504fb15fd64e2888d05f67f
 product: raycast
 product_name: Raycast
 record:
@@ -61,6 +61,8 @@ type: change
 # AI : Continue your “Translate” command translations in the AI Chat to add more context
 
 **Raycast** · 2023-08-09 · [[Themes/context-window|Context Window]] · [Official source](https://www.raycast.com/changelog/macos-v1/1-57-0) · from [[Releases/Raycast/raycast-2023-08-09-macos-v1-1-57-0-596da490|Raycast macos-v1 1.57.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -73,7 +75,7 @@ type: change
 ## Also in this release
 
 - [[Changes/Raycast/2023-08-09-gpt-4-subscription-added-an-option-to-cancel-a-subscription-on-the-account-setti|GPT-4 subscription : added an option to cancel a subscription on the account settings page]] · Model Support
-- [[Changes/Raycast/2023-08-09-root-search-improved-app-running-indicator-to-properly-differentiate-between-app|Root Search : Improved app running indicator to properly differentiate between apps…]] · Apps and Integrations
+- [[Changes/Raycast/2023-08-09-root-search-improved-app-running-indicator-to-properly-differentiate-between-app|Root Search : Improved app running indicator to properly differentiate between apps…]] · Interface Experience
 - [[Changes/Raycast/2023-08-09-5-other-changes-in-raycast-macos-v1-1-57-0|5 other changes in Raycast macos-v1 1.57.0]] · Other changes
 <!-- chronolog:end -->
 
@@ -87,7 +89,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

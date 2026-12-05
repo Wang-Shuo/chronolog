@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: d99384ba827220119557862ba45cb0cd8dcba1c8ffc97e540fd9c3775fa5009e
+machine_hash: 3df30551381a33d205906ec121d4c178d71f6e307b6174e330408b3b79e4553c
 product: opencode
 product_name: OpenCode
 record:
@@ -59,6 +59,8 @@ type: change
 # Redesigned the diff viewer with a file tree and refreshed layout
 
 **OpenCode** · 2026-05-22 · [[Themes/editor-experience|Editor Experience]] · Launch · [Official source](https://opencode.ai/changelog/v1.15.9) · from [[Releases/OpenCode/opencode-2026-05-22-v1-15-9-488e3668|v1.15.9]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -91,7 +93,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

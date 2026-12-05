@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 37f87711938963ab5c19fd7c59b406763132339839c1a7d219c9a9df4531af14
+machine_hash: d3cf8c13dd9ca6f962bad03d34a9b6da5d39ed491caf5169691e6fd8f7a8b4f2
 product: dify
 product_name: Dify
 record:
@@ -65,6 +65,8 @@ type: change
 # **Enhanced Prompt Handling in Workflows:** Added vision support in prompts for more…
 
 **Dify** · 2024-10-28 · [[Themes/multimodal|Multimodal Input]] · [Official source](https://github.com/langgenius/dify/releases/tag/0.10.2) · from [[Releases/Dify/dify-2024-10-28-0-10-2-github-182221061-a0360387|v0.10.2]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -96,7 +98,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

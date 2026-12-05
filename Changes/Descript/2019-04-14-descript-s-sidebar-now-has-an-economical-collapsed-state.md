@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 8a7e0626e0e0afcd0a2d12bbf7fc8779e1883bdf943f472c5f2739643a8a4b52
+machine_hash: 1dd8857b9006a6cab8a15c88a20edc1ca4a0dae26807ebea2cdd46e2cb63ea45
 product: descript
 product_name: Descript
 record:
@@ -51,6 +51,8 @@ type: change
 # Collapsed Sidebar
 
 **Descript** · 2019-04-14 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://feedback.descript.com/changelog/collapsed-sidebar) · from [[Releases/Descript/descript-2019-04-14-5d27ff5ee4e70b72d4ed9d63-fdd48a07|Collapsed Sidebar]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -72,7 +74,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry among the 45 tracked products.
+- Earliest classified record among the 45 tracked products (unreviewed; not a capability launch date).
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

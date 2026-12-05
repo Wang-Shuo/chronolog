@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 1dbe1da0b3e8f7f2cee0f6753717e9bb180521e15ca2b351b5321d5c26b1ce0a
+machine_hash: 31e5eb324b118e2bda5997ed0260398a778ed190087c560da158d00780ba4312
 product: windsurf
 product_name: Windsurf
 record:
@@ -59,6 +59,8 @@ type: change
 # Addressed multiple memory leaks
 
 **Windsurf** · 2026-02-12 · [[Themes/reliability-performance|Reliability and Performance]] · [Official source](https://docs.devin.ai/desktop/changelog#v1-9552-21) · from [[Releases/Windsurf/windsurf-2026-02-12-v1-9552-21-a7b8c5ab|v1.9552.21]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -70,7 +72,7 @@ type: change
 <!-- chronolog:begin region="context" -->
 ## Also in this release
 
-- [[Changes/Windsurf/2026-02-12-enterprise-team-improvements|Enterprise & Team Improvements]] · Collaboration
+- [[Changes/Windsurf/2026-02-12-enterprise-team-improvements|Enterprise & Team Improvements]] · Account and Access
 - [[Changes/Windsurf/2026-02-12-improved-rtl-language-rendering-in-todo-lists|Improved RTL language rendering in todo lists]] · Interface Experience
 <!-- chronolog:end -->
 
@@ -78,13 +80,13 @@ type: change
 ## Nearby in Reliability and Performance
 
 - Earlier: 2026-02-12 · OpenCode · [[Changes/OpenCode/2026-02-12-desktop-add-diff-virtualization-to-improve-performance-for-large-diffs|Desktop Add diff virtualization to improve performance for large diffs]]
-- Later: 2026-02-12 · Z.ai API · [[Changes/Z.ai API/2026-02-12-designed-for-complex-system-engineering-and-long-range-agent-tasks-glm-5-shifts|Designed for complex system engineering and long-range Agent tasks, GLM-5 shifts…]]
+- Later: 2026-02-13 · ChatGPT · [[Changes/ChatGPT/2026-02-13-performance-improvements-we-ve-made-multiple-performance-enhancements-to-improve|Performance improvements]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

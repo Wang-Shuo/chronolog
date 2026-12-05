@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 00673f6e9f0ca2ec41a9bca801bf18c441af5c7dd812bce6a9571e00bbe2bcea
+machine_hash: 58d310ca51819e21446309be79d34b6f8119bdcd01d37fb0ecc9a6ddfa48d19f
 product: chatgpt
 product_name: ChatGPT
 record:
@@ -46,9 +46,9 @@ record:
   title: Increased custom instructions limit
   type: change
 related_changes:
+- '[[Changes/Claude/2026-07-09-a-new-way-to-reflect-with-claude|A new way to reflect
+  with Claude]]'
 - '[[Changes/Claude/2026-07-10-updated-memory-for-claude|Updated memory for Claude]]'
-- '[[Changes/OpenClaw/2026-07-13-136-memory-and-personalization-changes-in-v2026-7-1|136
-  Memory and Personalization changes in v2026.7.1]]'
 - '[[Changes/Claude Code/2026-07-14-memory-writes-that-leave-a-memory-md-index-over-its-read-limit-now-produce-an-ex|Memory
   writes that leave a MEMORY.md index over its read limit now produce…]]'
 source_release: '[[Releases/ChatGPT/chatgpt-2026-07-15-increased-custom-instructions-limit-dcba82c8|chatgpt-2026-07-15-increased-custom-instructions-limit-dcba82c8]]'
@@ -62,6 +62,8 @@ type: change
 # Increased custom instructions limit
 
 **ChatGPT** · 2026-07-15 · [[Themes/memory|Memory and Personalization]] · [Official source](https://help.openai.com/en/articles/6825453-chatgpt-release-notes#increased-custom-instructions-limit) · from [[Releases/ChatGPT/chatgpt-2026-07-15-increased-custom-instructions-limit-dcba82c8|Increased custom instructions limit]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -84,7 +86,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-20 · ChatGPT · [[Changes/ChatGPT/2023-07-20-we-re-starting-to-roll-out-custom-instructions-giving-you-more-control-over-chat-37833c|Custom instructions are rolling out in beta]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-20 · ChatGPT · [[Changes/ChatGPT/2023-07-20-we-re-starting-to-roll-out-custom-instructions-giving-you-more-control-over-chat-37833c|Custom instructions are rolling out in beta]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

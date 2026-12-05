@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: a1a052689dd64021b7fe323e2d223dff2e1d773c59164533bf9328f42c6fb008
+machine_hash: b36d6ca8a20b1f450097ca00b286bc74896c70ba1437db3703c5b8226453f1e2
 product: runway
 product_name: Runway
 record:
@@ -44,10 +44,10 @@ record:
   title: DaVinci Resolve Plugin
   type: change
 related_changes:
+- '[[Changes/Microsoft 365 Copilot/2026-09-23-copilot-chat-pane-available-in-microsoft-forms-web-microsoft-365-copilot-chat|Copilot
+  chat pane available in Microsoft Forms Web (Microsoft 365 Copilot Chat)]]'
 - '[[Changes/Microsoft 365 Copilot/2026-09-23-see-copilot-usage-in-show-changes-pane-windows-mac-web-excel|See
   Copilot usage in show changes pane Windows, Mac, Web (Excel)]]'
-- '[[Changes/Microsoft 365 Copilot/2026-09-23-sort-by-filter-for-outlook-mail-in-copilot-search-windows-web-microsoft-365-copi|"Sort
-  by" filter for Outlook Mail in Copilot search Windows, Web (Microsoft 365 Copilot)]]'
 - '[[Changes/OpenClaw/2026-09-23-15-editor-experience-changes-in-v2026-9-6|15 Editor
   Experience changes in v2026.9.6]]'
 source_release: '[[Releases/Runway/runway-2026-09-23-2026-09-23-davinci-resolve-plugin-16931fca|runway-2026-09-23-2026-09-23-davinci-resolve-plugin-16931fca]]'
@@ -61,6 +61,8 @@ type: change
 # DaVinci Resolve Plugin
 
 **Runway** · 2026-09-23 · [[Themes/editor-experience|Editor Experience]] · Launch · [Official source](https://runway.com/changelog) · from [[Releases/Runway/runway-2026-09-23-2026-09-23-davinci-resolve-plugin-16931fca|DaVinci Resolve Plugin]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -83,7 +85,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

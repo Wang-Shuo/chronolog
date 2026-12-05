@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 5f8050ce0115bbc7539fcbb38114032597d5b259e30e938c52d709570ae4a9b8
+machine_hash: 43c092cb0218690d6c942d6ae2a30b0d4f362cb6de525bdaef0f630ddf027cd6
 product: ollama
 product_name: Ollama
 record:
@@ -44,9 +44,9 @@ record:
   title: 2 Agent Mode changes in v0.32.7
   type: change
 related_changes:
+- '[[Changes/HeyGen/2026-08-07-hyperframes-in-video-agent|Hyperframes in Video Agent]]'
 - '[[Changes/OpenHands/2026-08-07-feat-add-a-typed-agent-action-for-launching-local-or-cloud-child-conversations-b|feat:
   add a typed agent action for launching local or Cloud child conversations]]'
-- '[[Changes/Replit/2026-08-07-agent|Agent]]'
 - '[[Changes/Ollama/2026-08-10-muse-glimmer-is-now-available-on-all-platforms-muse-glimmer-can-power-coding-age|Muse
   Glimmer is now available on all platforms]]'
 source_release: '[[Releases/Ollama/ollama-2026-08-10-v0-32-7-github-367834672-50368457|ollama-2026-08-10-v0-32-7-github-367834672-50368457]]'
@@ -60,6 +60,8 @@ type: change
 # 2 Agent Mode changes in v0.32.7
 
 **Ollama** · 2026-08-10 · [[Themes/agent-mode|Agent Mode]] · Digest · [Official source](https://github.com/ollama/ollama/releases/tag/v0.32.7) · from [[Releases/Ollama/ollama-2026-08-10-v0-32-7-github-367834672-50368457|v0.32.7]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -89,7 +91,7 @@ Source: https://github.com/ollama/ollama/releases/tag/v0.32.7
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

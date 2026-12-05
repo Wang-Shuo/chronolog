@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: pricing
-machine_hash: bc4e318d74fc6912ec14e77539cfdf17bbaed0ee2b7b19a75f8cb36c2d4b7af4
+machine_hash: d9ce15d9869a2d2a2d6c3ee8c9ace519b08064278c2d27e438e7f013b5f04a73
 product: lovable
 product_name: Lovable
 record:
@@ -65,6 +65,8 @@ type: change
 # Low credit alert**
 
 **Lovable** · 2025-11-26 · [[Themes/pricing-model|Pricing Model]] · Pricing · [Official source](https://docs.lovable.dev/changelog) · from [[Releases/Lovable/lovable-2025-11-26-2025-11-26-b469983e|Lovable updates — 2025-11-26]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -79,7 +81,6 @@ type: change
 - [[Changes/Lovable/2025-11-26-shopify-integration-improvements|Shopify integration improvements]] · Apps and Integrations
 - [[Changes/Lovable/2025-11-26-design-view|Design view]] · Image Generation
 - [[Changes/Lovable/2025-11-26-ai-powered-image-generation-in-visual-edits|AI-powered image generation in Visual edits]] · Image Generation
-- [[Changes/Lovable/2025-11-26-temporary-education-logins|Temporary education logins]] · Account and Access
 - [[Changes/Lovable/2025-11-26-chat-suggestions|Chat suggestions]] · Context Window
 - [[Changes/Lovable/2025-11-26-better-reverts-and-ability-to-edit-and-revert-your-messages|Better reverts and ability to edit and revert your messages]] · Interface Experience
 - [[Changes/Lovable/2025-11-26-improved-share-invite-experience|Improved share & invite experience]] · Safety and Privacy
@@ -90,6 +91,7 @@ type: change
 - [[Changes/Lovable/2025-11-26-all-new-visual-edits|All new Visual edits]] · Image Generation
 - [[Changes/Lovable/2025-11-26-mcp-servers|MCP servers]] · Apps and Integrations
 - [[Changes/Lovable/2025-11-26-integrations-hub|Integrations hub]] · Apps and Integrations
+- [[Changes/Lovable/2025-11-26-temporary-education-logins|Temporary education logins]] · Other changes
 - [[Changes/Lovable/2025-11-26-figma-import-has-been-removed-due-to-quality-issues-we-re-working-on-something-n|Figma Import has been removed due to quality issues]] · Other changes
 <!-- chronolog:end -->
 
@@ -103,7 +105,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

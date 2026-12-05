@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 6ed3d83f05a321aeae1056c1c8693f05710c5e242bbb3fc344825e164feedf7e
+machine_hash: 75cd65658465109457ffdf1bdb71911769c2bfbec5735f60c51ac81d0c5cb221
 product: google-antigravity
 product_name: Google Antigravity
 record:
@@ -45,11 +45,11 @@ record:
   title: 2 Editor Experience changes in HUB v2.6.0 — Faster long conversations…
   type: change
 related_changes:
+- '[[Changes/Claude Code/2026-08-04-changed-emoji-autocomplete-to-accept-common-alternate-shortcodes-like-thumbsup-t|Changed
+  emoji autocomplete to accept common alternate shortcodes like :thumbsup:…]]'
 - '[[Changes/Ollama/2026-08-04-tui-fixes-pipe-delimited-prose-no-longer-renders-as-a-table-enter-accepts-the-hi|TUI
   fixes: pipe-delimited prose no longer renders as a table, Enter accepts…]]'
 - '[[Changes/Descript/2026-08-05-editor|Editor]]'
-- '[[Changes/OpenHands/2026-08-05-chore-deps-bump-monaco-editor-from-0-55-1-to-0-56-0-in-the-monaco-group-across-1|chore(deps):
-  bump monaco-editor from 0.55.1 to 0.56.0 in the monaco group across 1…]]'
 source_release: '[[Releases/Google Antigravity/google-antigravity-2026-08-07-rel-hub-2-6-0-1cc55d28|google-antigravity-2026-08-07-rel-hub-2-6-0-1cc55d28]]'
 source_type: antigravity_changelog
 theme: editor-experience
@@ -61,6 +61,8 @@ type: change
 # 2 Editor Experience changes in HUB v2.6.0 — Faster long conversations…
 
 **Google Antigravity** · 2026-08-07 · [[Themes/editor-experience|Editor Experience]] · Digest · [Official source](https://antigravity.google/releases?tab=hub&version=2.6.0) · from [[Releases/Google Antigravity/google-antigravity-2026-08-07-rel-hub-2-6-0-1cc55d28|HUB v2.6.0 — Faster long conversations, more reliable hooks and subagents]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -80,24 +82,24 @@ Source: https://antigravity.google/releases?tab=hub&version=2.6.0
 - [[Changes/Google Antigravity/2026-08-07-2-reliability-and-performance-changes-in-hub-v2-6-0-faster-long-conversations|2 Reliability and Performance changes in HUB v2.6.0 — Faster long conversations…]] · Reliability and Performance
 - [[Changes/Google Antigravity/2026-08-07-2-apps-and-integrations-changes-in-hub-v2-6-0-faster-long-conversations|2 Apps and Integrations changes in HUB v2.6.0 — Faster long conversations…]] · Apps and Integrations
 - [[Changes/Google Antigravity/2026-08-07-conversations-started-by-background-automations-no-longer-disappear-from-the-sid|Conversations started by background automations no longer disappear from the sidebar list]] · Automation and Scheduling
-- [[Changes/Google Antigravity/2026-08-07-faster-long-conversations-more-reliable-hooks-and-subagents|Faster long conversations, more reliable hooks and subagents]] · Apps and Integrations
 - [[Changes/Google Antigravity/2026-08-07-2-interface-experience-changes-in-hub-v2-6-0-faster-long-conversations|2 Interface Experience changes in HUB v2.6.0 — Faster long conversations…]] · Interface Experience
 - [[Changes/Google Antigravity/2026-08-07-2-agent-mode-changes-in-hub-v2-6-0-faster-long-conversations|2 Agent Mode changes in HUB v2.6.0 — Faster long conversations…]] · Agent Mode
 - [[Changes/Google Antigravity/2026-08-07-steps-waiting-on-your-input-now-show-the-icon-for-the-tool-involved-including-in|Steps waiting on your input now show the icon for the tool involved, including…]] · Safety and Privacy
+- [[Changes/Google Antigravity/2026-08-07-faster-long-conversations-more-reliable-hooks-and-subagents|Faster long conversations, more reliable hooks and subagents]] · Other changes
 - [[Changes/Google Antigravity/2026-08-07-6-other-changes-in-hub-v2-6-0-faster-long-conversations|6 other changes in HUB v2.6.0 — Faster long conversations…]] · Other changes
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Editor Experience
 
-- Earlier: 2026-08-05 · OpenHands · [[Changes/OpenHands/2026-08-05-chore-deps-bump-monaco-editor-from-0-55-1-to-0-56-0-in-the-monaco-group-across-1|chore(deps): bump monaco-editor from 0.55.1 to 0.56.0 in the monaco group across 1…]]
+- Earlier: 2026-08-05 · Descript · [[Changes/Descript/2026-08-05-editor|Editor]]
 - Later: 2026-08-07 · HeyGen · [[Changes/HeyGen/2026-08-07-proofread-version-clarity|Proofread version clarity]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

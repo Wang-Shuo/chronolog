@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 4603fa157f6b5b7a9b03d9dd9ff40ba11c888e896bd27e4751205fc00f4169c3
+machine_hash: 1e75d6b3793a9bb662a87876a9a50fdfd33da3be16f2de484726219ab825ab85
 product: midjourney
 product_name: Midjourney
 record:
@@ -62,6 +62,8 @@ type: change
 # today we’re testing our new external image editor , image retexturing , and next-gen…
 
 **Midjourney** · 2024-10-23 · [[Themes/editor-experience|Editor Experience]] · [Official source](https://updates.midjourney.com/external-image-editor/) · from [[Releases/Midjourney/midjourney-2024-10-23-https-updates-midjourney-com-external-image-editor-08e65064|External Image Editor]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,7 +88,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

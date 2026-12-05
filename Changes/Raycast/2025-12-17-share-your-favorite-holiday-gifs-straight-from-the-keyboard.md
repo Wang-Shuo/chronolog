@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: d03b18404c327bce2044cd4b3ea8c98bd70f87bc5549bee58d22db41c254c38c
+machine_hash: ab95f17c070e3b1edcecde1213fd6a97956c9a0187d97840f7e25dd6be05c376
 product: raycast
 product_name: Raycast
 record:
@@ -60,6 +60,8 @@ type: change
 # Share your favorite holiday GIFs straight from the keyboard!
 
 **Raycast** · 2025-12-17 · [[Themes/collaboration|Collaboration]] · [Official source](https://www.raycast.com/changelog/ios/1-2-2) · from [[Releases/Raycast/raycast-2025-12-17-ios-1-2-2-95d1ae71|Raycast ios 1.2.2]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -85,7 +87,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
+- Earliest classified record in the tracked set (unreviewed): 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

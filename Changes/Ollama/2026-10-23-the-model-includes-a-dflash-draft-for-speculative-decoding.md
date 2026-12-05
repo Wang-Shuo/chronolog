@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 1c5dd6c8c9a25a2dc9e8f3868949e73735fd1062c536eba9e1c44bdc00e806d4
+machine_hash: 495aa70a20eecf8301ca2f219e28d8b6c957f7eebe9e8ab4296ea93dc8dca101
 product: ollama
 product_name: Ollama
 record:
@@ -40,6 +40,12 @@ record:
   source_release: ollama-2026-10-23-v0-40-10-github-421968618-3a4b8b84
   source_type: github_releases
   theme: model-support
+  theme_review:
+    rationale: Speculative decoding is a model execution capability.
+    reviewed_on: '2026-11-10'
+    reviewer: Codex · archived-evidence semantic review
+    source_sha256: 722520ae52927695b6d738a769ad59cfb92facbfa60517c6af15409df842d053
+    theme: model-support
   title: The model includes a DFlash draft for speculative decoding
   type: change
 related_changes:
@@ -60,6 +66,8 @@ type: change
 # The model includes a DFlash draft for speculative decoding
 
 **Ollama** · 2026-10-23 · [[Themes/model-support|Model Support]] · [Official source](https://github.com/ollama/ollama/releases/tag/v0.40.10) · from [[Releases/Ollama/ollama-2026-10-23-v0-40-10-github-421968618-3a4b8b84|v0.40.10]]
+
+Theme classification reviewed: 2026-11-10 · Codex · archived-evidence semantic review. This is not a capability launch-date review.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -85,7 +93,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

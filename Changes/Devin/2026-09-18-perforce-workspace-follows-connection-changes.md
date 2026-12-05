@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 77cb1e64f4f943db4e6092555a8cc93c9b723580adef127922d49a1c31ca3374
+machine_hash: 09907253f65887e1fb02682d028eecee6739fac2eb8744c7bda03517004a21de
 product: devin
 product_name: Devin
 record:
@@ -48,10 +48,10 @@ record:
   title: 'Perforce: Workspace Follows Connection Changes'
   type: change
 related_changes:
-- '[[Changes/GitHub Copilot CLI/2026-09-17-the-status-row-now-says-it-is-waiting-for-background-shells-instead-of-working-w|The
-  status row now says it is waiting for background shells, instead…]]'
 - '[[Changes/Kimi Code/2026-09-17-render-mermaid-code-blocks-as-diagrams-in-the-terminal-turn-it-off-under-setting|Render
   mermaid code blocks as diagrams in the terminal]]'
+- '[[Changes/Claude Code/2026-09-18-changed-ultrareview-in-non-interactive-sessions-to-refuse-when-the-repository-ha|Changed
+  /ultrareview in non-interactive sessions to refuse when the repository has…]]'
 - '[[Changes/Claude Code/2026-09-18-improved-ultrareview-when-there-s-nothing-to-review-messages-say-which-case-you|Improved
   /ultrareview when there''s nothing to review]]'
 source_release: '[[Releases/Devin/devin-2026-09-18-2026-09-18-bb95ac6d|devin-2026-09-18-2026-09-18-bb95ac6d]]'
@@ -65,6 +65,8 @@ type: change
 # Perforce: Workspace Follows Connection Changes
 
 **Devin** · 2026-09-18 · [[Themes/developer-workflow|Developer Workflow]] · Launch · [Official source](https://docs.devin.ai/release-notes/2026) · from [[Releases/Devin/devin-2026-09-18-2026-09-18-bb95ac6d|Devin updates — 2026-09-18]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,7 +88,7 @@ type: change
 - [[Changes/Devin/2026-09-18-enterprise-api-audit-logs-pagination|Enterprise API: Audit-Logs Pagination]] · Enterprise and Administration
 - [[Changes/Devin/2026-09-18-knowledge-is-moving-to-skills|Knowledge Is Moving to Skills]] · Apps and Integrations
 - [[Changes/Devin/2026-09-18-command-palette-open-devin-review-from-a-pr-link|Command Palette: Open Devin Review from a PR Link]] · Editor Experience
-- [[Changes/Devin/2026-09-18-connect-enterprise-mcps-with-your-own-account|Connect Enterprise MCPs with Your Own Account]] · Enterprise and Administration
+- [[Changes/Devin/2026-09-18-connect-enterprise-mcps-with-your-own-account|Connect Enterprise MCPs with Your Own Account]] · Account and Access
 - [[Changes/Devin/2026-09-18-filter-sessions-by-origin|Filter Sessions by Origin]] · Interface Experience
 <!-- chronolog:end -->
 
@@ -100,7 +102,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
+- Earliest classified record in the tracked set (unreviewed): 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

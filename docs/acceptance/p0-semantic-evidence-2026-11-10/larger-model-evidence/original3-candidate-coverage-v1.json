@@ -1,0 +1,18 @@
+{
+  "purpose": "Existing grouped-development candidate coverage; an upper bound, not reranking accuracy",
+  "sample_size": 133,
+  "coverage": {
+    "1": 92,
+    "3": 113,
+    "5": 121,
+    "8": 124,
+    "10": 126
+  },
+  "original_labels_changed": false,
+  "new_samples_selected": false,
+  "artifacts_sha256": {
+    "_pipeline/semantic-lab/validation-v31-layerwise.manifest.json": "b7dce485fd581ac459e742a6ce0db067703c25739eb38ff5116db286518f4a09",
+    "_pipeline/semantic-lab/validation-v31-layerwise.jsonl": "85688d3cf2cafdaed1b7d7f400ef9713b169086602043e10c465ffbd0ee9af3e",
+    "_pipeline/semantic-lab/expanded-training-v1/manifest.json": "00ae167d5a850efa479f9e0473870a16b71dc23309915bf4412e2de36e142884"
+  }
+}

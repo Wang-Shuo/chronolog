@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: af179c6567ed04c147ec4a42012e3c3fd30bd09b8cdf03d08f2d071e98be7759
+machine_hash: 5e85f69c1130f1368c44ccf41b53b52418fb5e393c7f91b94485714cddd2fade
 product: raycast
 product_name: Raycast
 record:
@@ -45,10 +45,9 @@ record:
   title: 'Root Search: Configure any command or app by pressing ⌘ ⇧ ,'
   type: change
 related_changes:
-- '[[Changes/Raycast/2021-04-28-file-search-added-y-as-a-secondary-keyboard-shortcut-to-toggle-quick-look|File
-  Search : Added ⌘ Y as a secondary keyboard shortcut to toggle Quick Look]]'
 - '[[Changes/Raycast/2021-05-12-hotkey-recorder-it-s-now-possible-to-use-hotkeys-previously-reported-as-used-by|Hotkey
   Recorder : It''s now possible to use hotkeys previously reported as used…]]'
+- '[[Changes/Raycast/2021-05-12-quicklinks|Quicklinks]]'
 - '[[Changes/Notion/2021-05-13-you-can-now-set-the-language-of-a-code-block-without-leaving-your-keyboard-by-us|You
   can now set the language of a code block without leaving your keyboard, by using…]]'
 source_release: '[[Releases/Raycast/raycast-2021-05-26-macos-v1-1-16-0-a1ad7d69|raycast-2021-05-26-macos-v1-1-16-0-a1ad7d69]]'
@@ -62,6 +61,8 @@ type: change
 # Root Search: Configure any command or app by pressing ⌘ ⇧ ,
 
 **Raycast** · 2021-05-26 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://www.raycast.com/changelog/macos-v1/1-16-0) · from [[Releases/Raycast/raycast-2021-05-26-macos-v1-1-16-0-a1ad7d69|Raycast macos-v1 1.16.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -88,7 +89,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

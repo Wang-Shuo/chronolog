@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 5d9f43c062c8685091308849da4256be4af61c801e5c22b0c35d00a3412a8647
+machine_hash: 898a21f55b170a51349ade3ddeba740542fc60c8b75bef58c6ed603efa9db480
 product: elevenlabs
 product_name: ElevenLabs
 record:
@@ -70,6 +70,8 @@ type: change
 # Workspaces
 
 **ElevenLabs** · 2025-10-27 · [[Themes/voice|Voice and Audio]] · Launch · [Official source](https://elevenlabs.io/docs/changelog/2025/10/27) · from [[Releases/ElevenLabs/elevenlabs-2025-10-27-2025-10-27-a0636583|ElevenLabs updates — 2025-10-27]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -82,7 +84,6 @@ type: change
 ## Also in this release
 
 - [[Changes/ElevenLabs/2025-10-27-mcp-servers|MCP Servers]] · Apps and Integrations
-- [[Changes/ElevenLabs/2025-10-27-sdk-releases|SDK Releases]] · Apps and Integrations
 - [[Changes/ElevenLabs/2025-10-27-supported-llm-models|Supported LLM Models]] · Model Support
 - [[Changes/ElevenLabs/2025-10-27-python-sdk|Python SDK]] · Apps and Integrations
 - [[Changes/ElevenLabs/2025-10-27-agents-platform|Agents Platform]] · Agent Mode
@@ -101,7 +102,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

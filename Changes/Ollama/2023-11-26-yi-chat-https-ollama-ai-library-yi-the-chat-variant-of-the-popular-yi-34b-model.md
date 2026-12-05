@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 0f3f3b80933d16e2ab2c5c44b3c194c0619106641450682745d1a80092d80048
+machine_hash: c7e3762977e0d12e0a3891450143c73a91baff1d7336182632c92df9dfe4bfd1
 product: ollama
 product_name: Ollama
 record:
@@ -62,6 +62,8 @@ type: change
 # [Yi Chat](https://ollama.ai/library/yi): the chat variant of the popular Yi 34b…
 
 **Ollama** · 2023-11-26 · [[Themes/model-support|Model Support]] · Launch · [Official source](https://github.com/ollama/ollama/releases/tag/v0.1.12) · from [[Releases/Ollama/ollama-2023-11-26-v0-1-12-github-131294257-bdc7e8b7|v0.1.12]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,7 +88,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

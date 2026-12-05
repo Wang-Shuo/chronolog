@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 805a5c127003afaa1f785a33e2471858ab200f54f9e39f6de4a5ee99d655d12f
+machine_hash: 5a5b3f47d745c97ee829dc1f6876a1e47878ccf0f4900156ff471a2eee4802f0
 product: kimi-code
 product_name: Kimi Code
 record:
@@ -70,6 +70,8 @@ type: change
 # 4 Agent Mode changes in Kimi Code 0.39.0
 
 **Kimi Code** · 2026-08-27 · [[Themes/agent-mode|Agent Mode]] · Digest · [Official source](https://github.com/MoonshotAI/kimi-code/blob/main/docs/en/release-notes/changelog.md) · from [[Releases/Kimi Code/kimi-code-2026-08-27-0-39-0-fcb1a786|Kimi Code 0.39.0 (2026-08-27)]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -91,7 +93,7 @@ Source: https://github.com/MoonshotAI/kimi-code/blob/main/docs/en/release-notes/
 
 - [[Changes/Kimi Code/2026-08-27-web-add-a-flat-by-workspace-tab-to-the-mobile-session-list|web: Add a flat/by-workspace tab to the mobile session list]] · Editor Experience
 - [[Changes/Kimi Code/2026-08-27-web-revamp-the-right-sidebar-as-a-multi-tab-panel|web: Revamp the right sidebar as a multi-tab panel]] · Interface Experience
-- [[Changes/Kimi Code/2026-08-27-web-improve-mobile-ui-styling|web: Improve mobile UI styling]] · Mobile and Desktop
+- [[Changes/Kimi Code/2026-08-27-web-improve-mobile-ui-styling|web: Improve mobile UI styling]] · Interface Experience
 - [[Changes/Kimi Code/2026-08-27-web-improve-composer-interaction-including-the-presentation-of-file-folder-and-m|web: Improve composer interaction, including the presentation of file, folder…]] · Presentation Creation
 - [[Changes/Kimi Code/2026-08-27-2-apps-and-integrations-changes-in-kimi-code-0-39-0|2 Apps and Integrations changes in Kimi Code 0.39.0]] · Apps and Integrations
 <!-- chronolog:end -->
@@ -106,7 +108,7 @@ Source: https://github.com/MoonshotAI/kimi-code/blob/main/docs/en/release-notes/
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

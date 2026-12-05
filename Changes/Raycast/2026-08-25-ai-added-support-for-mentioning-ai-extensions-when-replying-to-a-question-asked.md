@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 8e62db912ef63a9f0195a6352af58b716fd5cdd573004bf8ec03c9adc2b3b5dc
+machine_hash: aef77d3a266a80a73722398dcf3dae51683939e698ae730802908deb018da4e7
 product: raycast
 product_name: Raycast
 record:
@@ -48,10 +48,10 @@ record:
     asked…'
   type: change
 related_changes:
-- '[[Changes/Dify/2026-08-25-28-apps-and-integrations-changes-in-1-17-0|28 Apps and
-  Integrations changes in 1.17.0]]'
 - '[[Changes/Gemini CLI/2026-08-25-ssr-agent-issue-fix-21919-fix-typescript-strict-null-errors-in-integration-tests|SSR
   Agent Issue Fix (21919): Fix TypeScript strict-null errors in integration tests]]'
+- '[[Changes/Microsoft 365 Copilot/2026-08-25-open-outlook-emails-within-copilot-chat-windows-mac-web-microsoft-365-copilot|Open
+  Outlook emails within Copilot Chat Windows, Mac, Web (Microsoft 365 Copilot)]]'
 - '[[Changes/Open WebUI/2026-08-25-4-apps-and-integrations-changes-in-v0-11-1|4 Apps
   and Integrations changes in v0.11.1]]'
 source_release: '[[Releases/Raycast/raycast-2026-08-25-macos-2-0-84b90475|raycast-2026-08-25-macos-2-0-84b90475]]'
@@ -66,6 +66,8 @@ type: change
 # AI : Added support for mentioning AI extensions when replying to a question asked…
 
 **Raycast** · 2026-08-25 · [[Themes/apps-integrations|Apps and Integrations]] · [Official source](https://www.raycast.com/changelog/macos/2-0) · from [[Releases/Raycast/raycast-2026-08-25-macos-2-0-84b90475|Raycast macos 2.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -82,7 +84,7 @@ type: change
 - [[Changes/Raycast/2026-08-25-2-agent-mode-changes-in-raycast-macos-2-0|2 Agent Mode changes in Raycast macos 2.0]] · Agent Mode
 - [[Changes/Raycast/2026-08-25-dictation-added-a-word-count-to-the-details-of-each-entry-in-dictation-history|Dictation : Added a word count to the details of each entry in dictation history]] · Voice and Audio
 - [[Changes/Raycast/2026-08-25-2-model-support-changes-in-raycast-macos-2-0|2 Model Support changes in Raycast macos 2.0]] · Model Support
-- [[Changes/Raycast/2026-08-25-raycast-2-0-is-out-of-beta-9d780d|Raycast 2.0 is out of Beta!]] · Voice and Audio
+- [[Changes/Raycast/2026-08-25-raycast-2-0-is-out-of-beta-9d780d|Raycast 2.0 is out of Beta!]] · Pricing Model
 - [[Changes/Raycast/2026-08-25-2-reliability-and-performance-changes-in-raycast-macos-2-0|2 Reliability and Performance changes in Raycast macos 2.0]] · Reliability and Performance
 - [[Changes/Raycast/2026-08-25-ai-improved-ocr-for-pdfs-when-retrieving-relevant-context-for-ai-conversations-c727b1|AI : Improved OCR for PDFs when retrieving relevant context for AI conversations]] · Context Window
 - [[Changes/Raycast/2026-08-25-mcp-added-loopback-oauth-redirects-so-mcp-providers-that-reject-custom-url-schem-c73eec|MCP : Added loopback OAuth redirects so MCP providers that reject custom URL…]] · Account and Access
@@ -99,7 +101,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

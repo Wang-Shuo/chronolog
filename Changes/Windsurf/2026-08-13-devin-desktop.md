@@ -1,24 +1,24 @@
 ---
 card_id: windsurf-2026-08-13-2968e5
 date: '2026-08-13'
-description: 'Windsurf · 2026-08-13 · Mobile and Desktop: Faster sidebar for users
-  with thousands of cached sessions: filtering, space grouping, and sorting now only
-  process…'
+description: 'Windsurf · 2026-08-13 · Automation and Scheduling: Faster sidebar for
+  users with thousands of cached sessions: filtering, space grouping, and sorting
+  now only…'
 diffusion:
-  first_in_tracked: '[[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command
-    + R to insert a speaker label (ctrl + R on Windows)]]'
+  first_in_tracked: '[[Changes/Descript/2019-09-18-change-gain-with-volume-automation|Change
+    gain, with volume automation]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 2832
+  lag_days: 2521
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
-  theme: mobile-desktop
+  theme: automation-scheduling
   tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: ddb5e5a3e1cc33395694c611d4a3e342a1e5c58a44240dd9957a99c2b55da567
+machine_hash: 780b912d0d4a38324708f2a0cb641db05256893104ef9208449dd3aedb19c550
 product: windsurf
 product_name: Windsurf
 record:
@@ -52,19 +52,20 @@ record:
   slug: devin-desktop
   source_release: windsurf-2026-08-13-v3-7-25-ed4fb4e7
   source_type: windsurf_changelog
-  theme: mobile-desktop
+  theme: automation-scheduling
+  theme_resolution: semantic-boundary-review-v1
   title: Devin Desktop
   type: change
 related_changes:
-- '[[Changes/Claude Code/2026-08-12-changed-self-hosted-runner-windows-startup-to-require-an-explicit-base-dir-there|Changed
-  self-hosted runner Windows startup to require an explicit --base-dir]]'
-- '[[Changes/OpenCode/2026-08-12-desktop-updated-chinese-developer-terminology-to-use-more-widely-recognized-tran|Desktop
-  Updated Chinese developer terminology to use more widely recognized translations]]'
-- '[[Changes/Claude Code/2026-08-13-gateway-the-desktop-overlay-now-accepts-every-released-desktop-setting-was-11-ha|Gateway:
-  the desktop: overlay now accepts every released Desktop setting…]]'
+- '[[Changes/Claude Code/2026-08-13-pasted-and-clipboard-images-are-read-without-blocking-the-event-loop|Pasted
+  and clipboard images are read without blocking the event loop]]'
+- '[[Changes/OpenHands/2026-08-13-chore-bump-sdk-deps-software-agent-sdk-1-42-1-automation-1-7-1-typescript-client|chore:
+  bump SDK deps…]]'
+- '[[Changes/Suno/2026-08-13-automation-change-your-effect-parameters-over-time-to-breathe-life-into-your-fin|Automation:
+  Change your effect parameters over time to breathe life into your final mix]]'
 source_release: '[[Releases/Windsurf/windsurf-2026-08-13-v3-7-25-ed4fb4e7|windsurf-2026-08-13-v3-7-25-ed4fb4e7]]'
 source_type: windsurf_changelog
-theme: mobile-desktop
+theme: automation-scheduling
 title: Devin Desktop
 type: change
 ---
@@ -72,7 +73,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # Devin Desktop
 
-**Windsurf** · 2026-08-13 · [[Themes/mobile-desktop|Mobile and Desktop]] · Launch · [Official source](https://docs.devin.ai/desktop/changelog#v3-7-25) · from [[Releases/Windsurf/windsurf-2026-08-13-v3-7-25-ed4fb4e7|v3.7.25]]
+**Windsurf** · 2026-08-13 · [[Themes/automation-scheduling|Automation and Scheduling]] · Launch · [Official source](https://docs.devin.ai/desktop/changelog#v3-7-25) · from [[Releases/Windsurf/windsurf-2026-08-13-v3-7-25-ed4fb4e7|v3.7.25]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -92,16 +95,16 @@ type: change
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Mobile and Desktop
+## Nearby in Automation and Scheduling
 
-- Earlier: 2026-08-13 · Claude Code · [[Changes/Claude Code/2026-08-13-gateway-the-desktop-overlay-now-accepts-every-released-desktop-setting-was-11-ha|Gateway: the desktop: overlay now accepts every released Desktop setting…]]
-- Later: 2026-08-14 · ChatGPT · [[Changes/ChatGPT/2026-08-14-work-in-the-built-in-browser-or-chrome-browser-actions-are-available-in-the-linu|Work in the built-in browser or Chrome]]
+- Earlier: 2026-08-13 · Suno · [[Changes/Suno/2026-08-13-automation-change-your-effect-parameters-over-time-to-breathe-life-into-your-fin|Automation: Change your effect parameters over time to breathe life into your final mix]]
+- Later: 2026-08-14 · Cline · [[Changes/Cline/2026-08-14-stop-two-cline-installations-on-different-builds-from-shutting-each-other-s-hub|Stop two Cline installations on different builds from shutting each other's Hub…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-change-gain-with-volume-automation|Change gain, with volume automation]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 2bee4c2b49edb68823174c2a3ea842af3c3e34daabc5cb3f7c4e2de965ecbc1c
+machine_hash: 5307914522290d70cc1db812c73536a47c3cd931ec82d470fe98c12049f06570
 product: aider
 product_name: Aider
 record:
@@ -60,6 +60,8 @@ type: change
 # Improved error messages on attempt to add not-git subdir to chat
 
 **Aider** · 2024-08-27 · [[Themes/developer-workflow|Developer Workflow]] · [Official source](https://github.com/Aider-AI/aider/releases/tag/v0.53.0) · from [[Releases/Aider/aider-2024-08-27-v0-53-0-github-172157209-6d1857f0|Aider v0.53.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -88,7 +90,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
+- Earliest classified record in the tracked set (unreviewed): 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

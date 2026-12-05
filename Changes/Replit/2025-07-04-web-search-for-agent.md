@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: launch
-machine_hash: e0fc4d9dc5f45d1903d0ad20fd4d32c2915d1d7c8e5bf9e05b5c9c797ad9777d
+machine_hash: 4d7f3a0fa7a5dff6a0bf218a9d5b53d63b48190bc1444e92aef3b498d87fe796
 product: replit
 product_name: Replit
 record:
@@ -76,6 +76,8 @@ type: change
 # Web Search for Agent
 
 **Replit** · 2025-07-04 · [[Themes/search-browsing|Search and Browsing]] · Launch · [Official source](https://docs.replit.com/updates/2025/07/04/changelog) · from [[Releases/Replit/replit-2025-07-04-2025-07-04-cb49ecc5|Replit updates — 2025-07-04]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -105,7 +107,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-05-28 · Descript · [[Changes/Descript/2020-05-28-added-ability-to-batch-delete-ignore-search-results|Added ability to batch delete/ignore search results]]
+- Earliest classified record in the tracked set (unreviewed): 2020-05-28 · Descript · [[Changes/Descript/2020-05-28-added-ability-to-batch-delete-ignore-search-results|Added ability to batch delete/ignore search results]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

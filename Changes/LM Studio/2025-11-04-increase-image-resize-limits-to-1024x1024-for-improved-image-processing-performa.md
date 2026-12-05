@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: e361df3557f69e09a2f56dbc965e6dcdcb474a390651b898dc2723c3af7eda07
+machine_hash: 5e57482ecfd5077533bf676f627ea997a825f3f0736d7f4cbfc0bde48f2a0a32
 product: lm-studio
 product_name: LM Studio
 record:
@@ -60,6 +60,8 @@ type: change
 # Increase image resize limits to 1024x1024 for improved image processing performance…
 
 **LM Studio** · 2025-11-04 · [[Themes/reliability-performance|Reliability and Performance]] · [Official source](https://lmstudio.ai/changelog/lmstudio/lmstudio-v0.3.31) · from [[Releases/LM Studio/lm-studio-2025-11-04-0-3-31-e276ddb1|LM Studio 0.3.31]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -89,7 +91,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

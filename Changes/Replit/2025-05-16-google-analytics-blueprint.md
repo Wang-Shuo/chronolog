@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: c2ffa5b3aa000f4f4fe8eb89357760db8cbbbbd32a5429ea5617651d72d26722
+machine_hash: d93889bfbaddae1e49dab111a37f99bcb285ee7b93673e6567dfd7d3ce8f15dc
 product: replit
 product_name: Replit
 record:
@@ -64,6 +64,8 @@ type: change
 # Google Analytics blueprint
 
 **Replit** · 2025-05-16 · [[Themes/reliability-performance|Reliability and Performance]] · Launch · [Official source](https://docs.replit.com/updates/2025/05/16/changelog) · from [[Releases/Replit/replit-2025-05-16-2025-05-16-6ddbb27c|Replit updates — 2025-05-16]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -85,7 +87,7 @@ type: change
 - [[Changes/Replit/2025-05-16-teams-and-enterprise|Teams and Enterprise]] · Enterprise and Administration
 - [[Changes/Replit/2025-05-16-replit-time-travel|Replit time travel]] · Context Window
 - [[Changes/Replit/2025-05-16-ask-agent-to-add-a-database|Ask Agent to add a database]] · Agent Mode
-- [[Changes/Replit/2025-05-16-scim-for-enterprise-customers|SCIM for Enterprise customers]] · Enterprise and Administration
+- [[Changes/Replit/2025-05-16-scim-for-enterprise-customers|SCIM for Enterprise customers]] · Apps and Integrations
 - [[Changes/Replit/2025-05-16-full-screen-email-verification|Full-screen email verification]] · Interface Experience
 - [[Changes/Replit/2025-05-16-this-week-s-release-is-all-about-safety-and-security-replit-has-added-a-new-secu|This week's release is all about safety and security]] · Safety and Privacy
 <!-- chronolog:end -->
@@ -100,7 +102,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

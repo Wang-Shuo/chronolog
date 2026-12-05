@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 804b3d70b091b963736c82858429e5adec58d224799333822054070ed086d6ee
+machine_hash: d635cd3f90660c79334e350938cab27f31bc5b36212a4461dd204740564da275
 product: aider
 product_name: Aider
 record:
@@ -42,7 +42,8 @@ record:
   title: 2 Voice and Audio changes in v0.71.0
   type: change
 related_changes:
-- '[[Changes/Replit/2024-12-27-build-notifications|Build notifications]]'
+- "[[Changes/Open WebUI/2024-12-27-text-to-speech-error-fixed-the-missing-argument-in-eleven-labs-get-available-voi|\U0001F399️
+  Text-to-Speech Error]]"
 - "[[Changes/Open WebUI/2025-01-05-audio-input-echo-cancellation-audio-input-now-features-echo-cancellation-enabled|\U0001F3A4
   Audio Input Echo Cancellation]]"
 - '[[Changes/Devin/2025-01-08-talk-to-devin-in-slack-devin-can-now-respond-to-audio-messages|Talk
@@ -58,6 +59,8 @@ type: change
 # 2 Voice and Audio changes in v0.71.0
 
 **Aider** · 2025-01-10 · [[Themes/voice|Voice and Audio]] · Digest · [Official source](https://github.com/Aider-AI/aider/releases/tag/v0.71.0) · from [[Releases/Aider/aider-2025-01-10-v0-71-0-github-194204140-359c53f2|Aider v0.71.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -91,7 +94,7 @@ Source: https://github.com/Aider-AI/aider/releases/tag/v0.71.0
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

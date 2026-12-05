@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: ae32ccc6bbb2dd416f47f6149f27acf162fd908ec83fc194b46d067fafa28238
+machine_hash: 288662f49921cdeda5cfc1a7f9c8286913a2012b3ba9b399c822adb860130c15
 product: open-webui
 product_name: Open WebUI
 record:
@@ -75,6 +75,8 @@ type: change
 # 📁 **Instant Folder-Based Chat Creation**
 
 **Open WebUI** · 2025-07-14 · [[Themes/projects-workspaces|Projects and Workspaces]] · [Official source](https://github.com/open-webui/open-webui/releases/tag/v0.6.16) · from [[Releases/Open WebUI/open-webui-2025-07-14-v0-6-16-github-232298341-b0885edf|v0.6.16]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -113,7 +115,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2022-12-15 · ChatGPT · [[Changes/ChatGPT/2022-12-15-conversation-history-you-ll-soon-be-able-to-view-past-conversations-with-chatgpt|Conversation history: You’ll soon be able to view past conversations with ChatGPT…]]
+- Earliest classified record in the tracked set (unreviewed): 2022-12-15 · ChatGPT · [[Changes/ChatGPT/2022-12-15-conversation-history-you-ll-soon-be-able-to-view-past-conversations-with-chatgpt|Conversation history: You’ll soon be able to view past conversations with ChatGPT…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

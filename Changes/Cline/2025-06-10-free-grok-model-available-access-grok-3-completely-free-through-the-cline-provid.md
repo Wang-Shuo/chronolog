@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 90b5a1670880067db652b1857d9c774ef5bcaed0f95e6fd33e4ce96a076884a2
+machine_hash: d65489dc6006861d0c8d8d6347716c38c979a5e884d6be213694daf57a13ce15
 product: cline
 product_name: Cline
 record:
@@ -63,6 +63,8 @@ type: change
 # **Free Grok Model Available!** Access Grok 3 completely free through the Cline provider
 
 **Cline** · 2025-06-10 · [[Themes/model-support|Model Support]] · [Official source](https://github.com/cline/cline/releases/tag/v3.17.12) · from [[Releases/Cline/cline-2025-06-10-v3-17-12-github-224397391-8b81633a|v3.17.12]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -88,7 +90,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

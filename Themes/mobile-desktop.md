@@ -3,7 +3,7 @@ created: '2018-11-11'
 date: '2026-11-06'
 description: Cross-product timeline of Mobile and Desktop changes in Aider, AnythingLLM,
   ChatGPT, Claude, Claude Code, Cline, Codex CLI, Cursor, Descript, Devin, Dify…
-machine_hash: 5215d21089601eb7a0eddfe9f7f473e1b7c8556f7065a2e045c72b20e5d2b36d
+machine_hash: d1ac16b1641d881bd78671455d9a29c008d21284f908d0ca423a12cafa925e6f
 modified: '2026-11-06'
 products_involved:
 - Aider
@@ -58,7 +58,9 @@ title: Mobile and Desktop
 <!-- chronolog:begin region="header" -->
 # Mobile and Desktop
 
-931 tracked changes across Aider, AnythingLLM, ChatGPT, Claude, Claude Code, Cline, Codex CLI, Cursor, Descript, Devin, Dify, ElevenLabs, Gamma, Gemini, Gemini CLI, GitHub Copilot CLI, Google Antigravity, Granola, HeyGen, Kimi Code, LM Studio, Lovable, Manus, Microsoft 365 Copilot, Midjourney, Notion, Ollama, Open WebUI, OpenClaw, OpenCode, OpenHands, Qoder, Raycast, Replit, Runway, Suno, Superwhisper, Windsurf, Wispr Flow and v0 · 2018-11-11 → 2026-11-06 · OpenClaw averages 18.4 cards per release, Microsoft 365 Copilot 11.2, ElevenLabs 8.1, Codex CLI 8.0, Open WebUI 7.6, Gemini CLI 7.5, Devin 7.5, AnythingLLM 7.3, Dify 7.2, Claude Code 7.0, GitHub Copilot CLI 6.3, OpenCode 6.0, HeyGen 5.3, Raycast 5.2, Google Antigravity 5.0, Replit 4.9, Kimi Code 4.5, Qoder 4.2, Cursor 4.0, Lovable 3.9, OpenHands 3.8, Wispr Flow 3.8, Aider 3.7, Notion 3.6, LM Studio 3.3, Cline 3.0, Ollama 3.0, Descript 2.9, v0 2.9, Midjourney 2.7, Windsurf 2.6, Suno 2.1, Superwhisper 2.1, Gamma 1.8, ChatGPT 1.7, Gemini 1.5, Claude 1.3, Manus 1.2, Granola 1.0, Runway 1.0
+827 tracked changes across Aider, AnythingLLM, ChatGPT, Claude, Claude Code, Cline, Codex CLI, Cursor, Descript, Devin, Dify, ElevenLabs, Gamma, Gemini, Gemini CLI, GitHub Copilot CLI, Google Antigravity, Granola, HeyGen, Kimi Code, LM Studio, Lovable, Manus, Microsoft 365 Copilot, Midjourney, Notion, Ollama, Open WebUI, OpenClaw, OpenCode, OpenHands, Qoder, Raycast, Replit, Runway, Suno, Superwhisper, Windsurf, Wispr Flow and v0 · 2018-11-11 → 2026-11-06 · OpenClaw averages 18.4 cards per release, Microsoft 365 Copilot 11.2, Codex CLI 8.0, Open WebUI 7.6, Gemini CLI 7.5, ElevenLabs 7.5, Devin 7.5, AnythingLLM 7.2, Dify 7.1, Claude Code 7.0, GitHub Copilot CLI 6.3, OpenCode 6.0, Raycast 5.2, HeyGen 5.2, Google Antigravity 5.0, Replit 4.7, Kimi Code 4.5, Qoder 4.1, Cursor 4.0, Lovable 3.9, OpenHands 3.8, Wispr Flow 3.8, Aider 3.7, Notion 3.6, LM Studio 3.3, Cline 3.0, Descript 2.9, Ollama 2.9, v0 2.9, Midjourney 2.7, Windsurf 2.6, Suno 2.1, Superwhisper 2.1, Gamma 1.7, ChatGPT 1.7, Gemini 1.5, Claude 1.3, Manus 1.2, Granola 1.0, Runway 1.0
+
+Theme classification: **4 reviewed** · **823 unreviewed candidates**. Classification review does not establish first availability or equivalent capabilities.
 <!-- chronolog:end -->
 
 ## Research summary
@@ -68,20 +70,55 @@ Explore the dated evidence below.
 
 ## Key moments
 <!-- chronolog:begin region="moments" -->
-Selected automatically from launches and standalone announcements.
+No capability evidence has been verified for this theme. Use the timeline to inspect unreviewed archive records.
 
-| Quarter | Aider | AnythingLLM | ChatGPT | Claude | Claude Code | Cline | Codex CLI | Cursor | Descript | Devin | Dify | ElevenLabs | Gamma | Gemini | Gemini CLI | GitHub Copilot CLI | Google Antigravity | Granola | HeyGen | Kimi Code | LM Studio | Lovable | Manus | Microsoft 365 Copilot | Midjourney | Notion | Ollama | Open WebUI | OpenClaw | OpenCode | OpenHands | Qoder | Raycast | Replit | Runway | Suno | Superwhisper | Windsurf | Wispr Flow | v0 |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| **First in archive** | <time datetime="2023-07-06">2023-07-06</time> [[Changes/Aider/2023-07-06-2-mobile-and-desktop-changes-in-v0-8-0\|2 Mobile and Desktop changes in v0.8.0]] | <time datetime="2024-07-26">2024-07-26</time> [[Changes/AnythingLLM/2024-07-26-4-mobile-and-desktop-changes-in-v1-0-0\|4 Mobile and Desktop changes in v1.0.0]] | <time datetime="2023-05-24">2023-05-24</time> [[Changes/ChatGPT/2023-05-24-good-news-we-re-expanding-availability-of-the-chatgpt-app-for-ios-to-more-countr-1a3e7f\|ChatGPT app for iOS in more countries]] | <time datetime="2025-09-03">2025-09-03</time> [[Changes/Claude/2025-09-03-location-maps-and-calendar-access-on-claude-for-ios-and-android\|Location, maps, and calendar access on Claude for iOS and Android]] | <time datetime="2026-01-09">2026-01-09</time> [[Changes/Claude Code/2026-01-09-added-support-for-windows-package-manager-winget-installations-with-automatic-de\|Added support for Windows Package Manager (winget) installations with automatic…]] | <time datetime="2025-09-11">2025-09-11</time> [[Changes/Cline/2025-09-11-deep-planning-improvements-optimized-prompts-for-windows-powershell-environments\|Deep Planning Improvements]] | <time datetime="2025-07-10">2025-07-10</time> [[Changes/Codex CLI/2025-07-10-thanks-to-pchuri-so-that-when-running-codex-installed-via-npm-process-platform-a\|Thanks to @pchuri so that when running Codex installed via npm…]] | <time datetime="2023-03-14">2023-03-14</time> [[Changes/Cursor/2023-03-14-windows-and-linux-support\|Windows and Linux support 🥳]] | <time datetime="2018-11-11">2018-11-11</time> [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows\|command + R to insert a speaker label (ctrl + R on Windows)]] | <time datetime="2024-07-15">2024-07-15</time> [[Changes/Devin/2024-07-15-general-ui-improvements\|General UI Improvements]] | <time datetime="2023-12-08">2023-12-08</time> [[Changes/Dify/2023-12-08-feat-fe-mobile-responsive-next-by-yuhao1118-in-https-github-com-langgenius-dify\|feat: fe mobile responsive next]] | <time datetime="2025-03-24">2025-03-24</time> [[Changes/ElevenLabs/2025-03-24-core-app-signup-added-signup-endpoints-for-the-new-core-mobile-app\|Core app signup: Added signup endpoints for the new Core mobile app]] | <time datetime="2026-08-28">2026-08-28</time> [[Changes/Gamma/2026-08-28-gamma-is-now-on-ios-and-android\|Gamma is now on iOS and Android]] | <time datetime="2024-04-30">2024-04-30</time> [[Changes/Gemini/2024-04-30-the-gemini-mobile-app-is-available-in-more-languages\|The Gemini mobile app is available in more languages]] | <time datetime="2025-07-11">2025-07-11</time> [[Changes/Gemini CLI/2025-07-11-don-t-enforce-leading-slash-since-that-s-not-true-on-windows-by-scidomino-in-htt\|Don't enforce leading slash since that's not true on Windows]] | <time datetime="2025-10-07">2025-10-07</time> [[Changes/GitHub Copilot CLI/2025-10-07-improved-file-write-performances-especially-on-windows-by-not-relying-on-the-she\|Improved file write performances (especially on Windows) by not relying on the shell…]] | <time datetime="2026-07-31">2026-07-31</time> [[Changes/Google Antigravity/2026-07-31-improved-mobile-ui-with-native-pickers-and-no-keyboard-popup-on-load\|Improved mobile UI with native pickers and no keyboard popup on load]] | <time datetime="2026-07-01">2026-07-01</time> [[Changes/Granola/2026-07-01-now-android-users-can-take-notes-anywhere-leave-the-laptop-behind-and-take-notes\|Granola for Android is here!]] | <time datetime="2025-11-30">2025-11-30</time> [[Changes/HeyGen/2025-11-30-for-course-creators-coaches-and-anyone-who-needs-to-move-fast-the-android-app-pu\|For course creators, coaches, and anyone who needs to move fast, the Android app…]] | <time datetime="2026-06-04">2026-06-04</time> [[Changes/Kimi Code/2026-06-04-2-mobile-and-desktop-changes-in-kimi-code-0-10-0\|2 Mobile and Desktop changes in Kimi Code 0.10.0]] | <time datetime="2025-01-06">2025-01-06</time> [[Changes/LM Studio/2025-01-06-new-and-improved-installer\|New and improved installer]] | <time datetime="2025-06-26">2025-06-26</time> [[Changes/Lovable/2025-06-26-improvements\|Improvements]] | <time datetime="2026-03-16">2026-03-16</time> [[Changes/Manus/2026-03-16-download-manus-desktop-to-unlock-my-computer-giving-manus-direct-access-to-your\|Bring Manus to Your Desktop]] | <time datetime="2026-01-13">2026-01-13</time> [[Changes/Microsoft 365 Copilot/2026-01-13-access-all-your-copilot-generated-content-in-one-library-android-windows-ios-mac\|Access all your Copilot-generated content in one library Android, Windows, iOS…]] | <time datetime="2024-03-21">2024-03-21</time> [[Changes/Midjourney/2024-03-21-ranking-goes-fastest-if-you-use-the-1-2-hotkeys-on-pc-or-use-it-on-mobile\|Ranking goes fastest if you use the 1/2 hotkeys on PC or use it on mobile]] | <time datetime="2020-02-19">2020-02-19</time> [[Changes/Notion/2020-02-19-new-bottom-bar-on-android-ios-our-mobile-apps-are-now-easier-to-navigate-and-opt\|New bottom bar on Android & iOS 🔔 Our mobile apps are now easier to navigate…]] | <time datetime="2023-09-06">2023-09-06</time> [[Changes/Ollama/2023-09-06-note-cmake-is-required-to-build-dependencies-on-macos-it-can-be-installed-with-b\|Note: cmake is required to build dependencies]] | <time datetime="2024-04-28">2024-04-28</time> [[Changes/Open WebUI/2024-04-28-prompt-input-behavior-on-mobile-enter-key-prompt-submission-disabled-on-mobile-d\|⌨️ Prompt Input Behavior on Mobile]] | <time datetime="2026-06-30">2026-06-30</time> [[Changes/OpenClaw/2026-06-30-15-mobile-and-desktop-changes-in-v2026-6-11\|15 Mobile and Desktop changes in v2026.6.11]] | <time datetime="2025-12-19">2025-12-19</time> [[Changes/OpenCode/2025-12-19-4-mobile-and-desktop-changes-in-v1-0-170\|4 Mobile and Desktop changes in v1.0.170]] | <time datetime="2024-06-29">2024-06-29</time> [[Changes/OpenHands/2024-06-29-2-mobile-and-desktop-changes-in-0-7-0\|2 Mobile and Desktop changes in 0.7.0]] | <time datetime="2026-08-27">2026-08-27</time> [[Changes/Qoder/2026-08-27-works-in-real-environments-with-browser-use-and-computer-use-qoder-can-operate-w\|Works in real environments]] | <time datetime="2020-08-03">2020-08-03</time> [[Changes/Raycast/2020-08-03-system-commands\|System Commands]] | <time datetime="2025-01-10">2025-01-10</time> [[Changes/Replit/2025-01-10-teams-mobile-search\|Teams mobile search]] | <time datetime="2024-11-25">2024-11-25</time> [[Changes/Runway/2024-11-25-use-act-one-in-the-runway-ios-mobile-app-to-generate-expressive-character-perfor\|Act-One in iOS]] | <time datetime="2024-07-01">2024-07-01</time> [[Changes/Suno/2024-07-01-we-re-excited-to-present-suno-on-ios\|We’re excited to present Suno on iOS]] | <time datetime="2023-12-10">2023-12-10</time> [[Changes/Superwhisper/2023-12-10-app-icon-has-been-matched-to-macos-standards\|App icon has been matched to macOS standards]] | <time datetime="2025-04-29">2025-04-29</time> [[Changes/Windsurf/2025-04-29-reduced-errors-for-edit-tool-calls-for-windows\|Reduced errors for edit tool calls for Windows]] | <time datetime="2026-03-31">2026-03-31</time> [[Changes/Wispr Flow/2026-03-31-shortcuts-controls-desktop\|Shortcuts & Controls (Desktop)]] | <time datetime="2025-10-23">2025-10-23</time> [[Changes/v0/2025-10-23-the-v0-ios-app-is-now-live-on-the-app-store-build-apps-on-the-go-with-the-full-p\|v0 iOS App]] |
-| 2026 Q4 | · | · | · | · | · | · | · | <time datetime="2026-10-06">2026-10-06</time> [[Changes/Cursor/2026-10-06-to-stop-your-computer-from-sleeping-while-you-re-away-turn-on-keep-this-computer\|Keep your computer awake]] | · | · | · | <time datetime="2026-11-02">2026-11-02</time> [[Changes/ElevenLabs/2026-11-02-android-sdk\|Android SDK]]<br><time datetime="2026-10-26">2026-10-26</time> [[Changes/ElevenLabs/2026-10-26-android-sdk\|Android SDK]] | · | <time datetime="2026-10-13">2026-10-13</time> [[Changes/Gemini/2026-10-13-code-prototype-and-build-with-google-antigravity-in-the-gemini-macos-app\|Code, prototype, and build with Google Antigravity in the Gemini macOS app]] | · | · | <time datetime="2026-10-27">2026-10-27</time> [[Changes/Google Antigravity/2026-10-27-you-can-now-reopen-side-panel-tabs-you-closed-at-their-previous-position-and-scr\|Reopen side panel tabs you closed, at their previous position and scroll point…]] | · | · | · | · | <time datetime="2026-10-17">2026-10-17</time> [[Changes/Lovable/2026-10-17-jump-to-your-last-chat-in-the-desktop-app\|Jump to your last chat in the desktop app]]<br><time datetime="2026-10-16">2026-10-16</time> [[Changes/Lovable/2026-10-16-removed-tabs-in-the-desktop-app\|Removed: tabs in the desktop app]] | · | <time datetime="2026-10-27">2026-10-27</time> [[Changes/Microsoft 365 Copilot/2026-10-27-new-copilot-notebooks-design-in-the-microsoft-copilot-app-ios-ios-microsoft-365\|New Copilot Notebooks design in the Microsoft Copilot App (iOS)…]] | · | · | · | · | · | <time datetime="2026-11-06">2026-11-06</time> [[Changes/OpenCode/2026-11-06-mobile-composer-dock\|Mobile Composer Dock]]<br><time datetime="2026-10-30">2026-10-30</time> [[Changes/OpenCode/2026-10-30-persistent-desktop-terminals\|Persistent Desktop Terminals]] | · | · | · | <time datetime="2026-10-09">2026-10-09</time> [[Changes/Replit/2026-10-09-replit-desktop-windows-preview-with-microsoft-and-nvidia\|Replit Desktop Windows preview with Microsoft and NVIDIA]] | · | · | · | <time datetime="2026-10-12">2026-10-12</time> [[Changes/Windsurf/2026-10-12-devin-desktop\|Devin Desktop]] | <time datetime="2026-10-19">2026-10-19</time> [[Changes/Wispr Flow/2026-10-19-dark-mode-for-desktop-is-here-desktop\|Dark Mode for Desktop Is Here (Desktop)]] | · |
-| 2026 Q3 | · | · | <time datetime="2026-09-21">2026-09-21</time> [[Changes/ChatGPT/2026-09-21-you-can-now-track-your-credit-score-in-chatgpt-securely-connect-your-experian-cr\|Credit scores in Finances]] | <time datetime="2026-07-07">2026-07-07</time> [[Changes/Claude/2026-07-07-claude-cowork-on-web-and-mobile\|Claude Cowork on web and mobile]] | <time datetime="2026-08-21">2026-08-21</time> [[Changes/Claude Code/2026-08-21-windows-cross-session-messaging-is-now-available-so-claude-code-sessions-across\|Windows: cross-session messaging is now available, so Claude Code sessions across…]] | · | · | · | <time datetime="2026-09-17">2026-09-17</time> [[Changes/Descript/2026-09-17-import-from-google-drive-on-web\|Import from Google Drive on web]] | <time datetime="2026-09-09">2026-09-09</time> [[Changes/Devin/2026-09-09-git-bash-on-windows\|Git Bash on Windows]] | · | · | <time datetime="2026-08-28">2026-08-28</time> [[Changes/Gamma/2026-08-28-gamma-is-now-on-ios-and-android\|Gamma is now on iOS and Android]] | · | · | · | · | <time datetime="2026-07-28">2026-07-28</time> [[Changes/Granola/2026-07-28-today-we-re-launching-a-new-version-of-granola-built-from-the-ground-up-for-appl\|Granola for Apple Watch]] | · | · | · | · | · | · | · | · | · | · | <time datetime="2026-09-11">2026-09-11</time> [[Changes/OpenClaw/2026-09-11-you-can-now-reach-the-official-app-store-listing-straight-from-the-iphone-setup\|Reach the official App Store listing straight from the iPhone setup guide]] | · | · | <time datetime="2026-09-08">2026-09-08</time> [[Changes/Qoder/2026-09-08-mobile-remote-control-is-supported\|Mobile remote control is supported]] | · | · | · | · | <time datetime="2026-09-09">2026-09-09</time> [[Changes/Superwhisper/2026-09-09-superwhisper-is-now-available-on-android-tap-the-floating-bubble-to-dictate-into\|Superwhisper is now available on Android]] | · | · | · |
-| 2026 Q2 | · | <time datetime="2026-06-16">2026-06-16</time> [[Changes/AnythingLLM/2026-06-16-x-desktop-assistant-setting-hd-screenshots-now-available-for-screenshot-capture\|x Desktop Assistant Setting - HD screenshots now available for screenshot capture area]] | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | archive begins <time datetime="2026-05-26">2026-05-26</time> | <time datetime="2026-06-08">2026-06-08</time> [[Changes/LM Studio/2026-06-08-introducing-locally-lm-studio-s-mobile-app-available-on-iphone-and-ipad\|Introducing Locally, LM Studio's mobile app]] | · | · | · | · | · | <time datetime="2026-06-07">2026-06-07</time> [[Changes/Ollama/2026-06-07-hermes-desktop-is-now-available-via-ollama-launch-hermes-desktop-with-native-win\|Hermes Desktop is now available via ollama launch hermes-desktop with native…]] | · | archive begins <time datetime="2026-06-30">2026-06-30</time> | · | · | <span class="not-archived">not archived</span> | <time datetime="2026-04-03">2026-04-03</time> [[Changes/Raycast/2026-04-03-introducing-virtual-desktop-commands-a-full-suite-of-commands-that-turns-your-de\|Introducing Virtual Desktop commands a full suite of commands that turns…]] | · | · | · | · | · | · | · |
-| 2026 Q1 | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | <span class="not-archived">not archived</span> | · | · | · | archive begins <time datetime="2026-01-13">2026-01-13</time> | · | <time datetime="2026-01-20">2026-01-20</time> [[Changes/Notion/2026-01-20-ai-notes-on-mobile\|AI Notes on mobile]] | · | · | <span class="not-archived">not archived</span> | · | · | <span class="not-archived">not archived</span> | · | · | · | · | · | · | archive begins <time datetime="2026-03-31">2026-03-31</time> | · |
-| 2025 Q2 → 2025 Q4 | · | · | · | archive begins <time datetime="2025-08-01">2025-08-01</time> | archive begins <time datetime="2025-12-19">2025-12-19</time> | · | archive begins <time datetime="2025-06-30">2025-06-30</time> | · | · | · | · | · | · | · | archive begins <time datetime="2025-06-28">2025-06-28</time> | archive begins <time datetime="2025-09-26">2025-09-26</time> | archive begins <time datetime="2025-11-18">2025-11-18</time> | · | archive begins <time datetime="2025-11-29">2025-11-29</time> | <span class="not-archived">not archived</span> | · | · | archive begins <time datetime="2025-05-11">2025-05-11</time> | <span class="not-archived">not archived</span> | · | · | · | · | <span class="not-archived">not archived</span> | archive begins <time datetime="2025-12-19">2025-12-19</time> | · | <span class="not-archived">not archived</span> | · | · | · | · | · | archive begins <time datetime="2025-04-02">2025-04-02</time> | <span class="not-archived">not archived</span> | archive begins <time datetime="2025-10-01">2025-10-01</time> |
-| 2025 Q1 | · | · | · | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | · | <span class="not-archived">not archived</span> | · | · | · | · | · | · | · | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | · | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | · | · | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <time datetime="2025-01-25">2025-01-25</time> [[Changes/Midjourney/2025-01-25-you-can-now-describe-images-on-the-web\|"describe" images on the web]] | · | · | · | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | · | <span class="not-archived">not archived</span> | · | · | · | · | · | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> |
-| 2024 Q4 | · | · | · | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | · | <span class="not-archived">not archived</span> | · | · | · | · | archive begins <time datetime="2024-10-13">2024-10-13</time> | · | · | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | · | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | archive begins <time datetime="2024-10-22">2024-10-22</time> | archive begins <time datetime="2024-12-03">2024-12-03</time> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | · | · | · | · | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | · | <span class="not-archived">not archived</span> | · | archive begins <time datetime="2024-12-13">2024-12-13</time> | · | <time datetime="2024-12-06">2024-12-06</time> [[Changes/Suno/2024-12-06-exciting-news-try-v4-for-free-when-you-download-the-mobile-app-now-available-on\|Exciting news!]] | · | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> |
+<details class="disclosure">
+<summary>Earliest classified records (unreviewed archive index)</summary>
 
-First in archive: each product's earliest tracked change in this theme. "·" marks a quarter without a key moment, and "not archived" a quarter before the product's archive begins. Archives begin: Aider 2023-06-07 · AnythingLLM 2024-07-26 · ChatGPT 2022-12-15 · Claude 2025-08-01 · Claude Code 2025-12-19 · Cline 2024-07-28 · Codex CLI 2025-06-30 · Cursor 2023-03-14 · Descript 2018-07-07 · Devin 2024-05-13 · Dify 2023-05-15 · ElevenLabs 2024-10-13 · Gamma 2024-02-14 · Gemini 2023-04-10 · Gemini CLI 2025-06-28 · GitHub Copilot CLI 2025-09-26 · Google Antigravity 2025-11-18 · Granola 2024-05-22 · HeyGen 2025-11-29 · Kimi Code 2026-05-26 · LM Studio 2024-10-22 · Lovable 2024-12-03 · Manus 2025-05-11 · Microsoft 365 Copilot 2026-01-13 · Midjourney 2024-03-07 · Notion 2020-01-09 · Ollama 2023-07-08 · Open WebUI 2024-02-23 · OpenClaw 2026-06-30 · OpenCode 2025-12-19 · OpenHands 2024-06-04 · Qoder 2026-08-27 · Raycast 2020-08-03 · Replit 2024-12-13 · Runway 2024-01-08 · Suno 2023-12-23 · Superwhisper 2023-08-03 · Windsurf 2025-04-02 · Wispr Flow 2026-03-31 · v0 2025-10-01.
+These are the earliest records assigned to this theme, including fixes and digests. Classification alone does not verify a capability or its first availability.
+
+- Aider: 2023-07-06 · [[Changes/Aider/2023-07-06-2-mobile-and-desktop-changes-in-v0-8-0|2 Mobile and Desktop changes in v0.8.0]]
+- AnythingLLM: 2024-07-26 · [[Changes/AnythingLLM/2024-07-26-4-mobile-and-desktop-changes-in-v1-0-0|4 Mobile and Desktop changes in v1.0.0]]
+- ChatGPT: 2023-05-24 · [[Changes/ChatGPT/2023-05-24-good-news-we-re-expanding-availability-of-the-chatgpt-app-for-ios-to-more-countr-1a3e7f|ChatGPT app for iOS in more countries]]
+- Claude: 2025-09-03 · [[Changes/Claude/2025-09-03-location-maps-and-calendar-access-on-claude-for-ios-and-android|Location, maps, and calendar access on Claude for iOS and Android]]
+- Claude Code: 2026-01-09 · [[Changes/Claude Code/2026-01-09-added-support-for-windows-package-manager-winget-installations-with-automatic-de|Added support for Windows Package Manager (winget) installations with automatic…]]
+- Cline: 2025-09-11 · [[Changes/Cline/2025-09-11-deep-planning-improvements-optimized-prompts-for-windows-powershell-environments|Deep Planning Improvements]]
+- Codex CLI: 2025-07-10 · [[Changes/Codex CLI/2025-07-10-thanks-to-pchuri-so-that-when-running-codex-installed-via-npm-process-platform-a|Thanks to @pchuri so that when running Codex installed via npm…]]
+- Cursor: 2023-03-14 · [[Changes/Cursor/2023-03-14-windows-and-linux-support|Windows and Linux support 🥳]]
+- Descript: 2018-11-11 · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Devin: 2024-07-15 · [[Changes/Devin/2024-07-15-general-ui-improvements|General UI Improvements]]
+- Dify: 2023-12-08 · [[Changes/Dify/2023-12-08-feat-fe-mobile-responsive-next-by-yuhao1118-in-https-github-com-langgenius-dify|feat: fe mobile responsive next]]
+- ElevenLabs: 2025-03-24 · [[Changes/ElevenLabs/2025-03-24-core-app-signup-added-signup-endpoints-for-the-new-core-mobile-app|Core app signup: Added signup endpoints for the new Core mobile app]]
+- Gamma: 2026-08-28 · [[Changes/Gamma/2026-08-28-gamma-is-now-on-ios-and-android|Gamma is now on iOS and Android]]
+- Gemini: 2024-04-30 · [[Changes/Gemini/2024-04-30-the-gemini-mobile-app-is-available-in-more-languages|The Gemini mobile app is available in more languages]]
+- Gemini CLI: 2025-07-11 · [[Changes/Gemini CLI/2025-07-11-don-t-enforce-leading-slash-since-that-s-not-true-on-windows-by-scidomino-in-htt|Don't enforce leading slash since that's not true on Windows]]
+- GitHub Copilot CLI: 2025-10-07 · [[Changes/GitHub Copilot CLI/2025-10-07-improved-file-write-performances-especially-on-windows-by-not-relying-on-the-she|Improved file write performances (especially on Windows) by not relying on the shell…]]
+- Google Antigravity: 2026-07-31 · [[Changes/Google Antigravity/2026-07-31-improved-mobile-ui-with-native-pickers-and-no-keyboard-popup-on-load|Improved mobile UI with native pickers and no keyboard popup on load]]
+- Granola: 2026-07-01 · [[Changes/Granola/2026-07-01-now-android-users-can-take-notes-anywhere-leave-the-laptop-behind-and-take-notes|Granola for Android is here!]]
+- HeyGen: 2025-11-30 · [[Changes/HeyGen/2025-11-30-for-course-creators-coaches-and-anyone-who-needs-to-move-fast-the-android-app-pu|For course creators, coaches, and anyone who needs to move fast, the Android app…]]
+- Kimi Code: 2026-06-04 · [[Changes/Kimi Code/2026-06-04-2-mobile-and-desktop-changes-in-kimi-code-0-10-0|2 Mobile and Desktop changes in Kimi Code 0.10.0]]
+- LM Studio: 2025-01-06 · [[Changes/LM Studio/2025-01-06-new-and-improved-installer|New and improved installer]]
+- Lovable: 2025-06-26 · [[Changes/Lovable/2025-06-26-improvements|Improvements]]
+- Manus: 2026-03-16 · [[Changes/Manus/2026-03-16-download-manus-desktop-to-unlock-my-computer-giving-manus-direct-access-to-your|Bring Manus to Your Desktop]]
+- Microsoft 365 Copilot: 2026-03-24 · [[Changes/Microsoft 365 Copilot/2026-03-24-scatter-image-effect-android-windows-ios-mac-web-microsoft-365-copilot-app|Scatter image effect Android, Windows, iOS, Mac, Web (Microsoft 365 Copilot app)]]
+- Midjourney: 2024-03-21 · [[Changes/Midjourney/2024-03-21-ranking-goes-fastest-if-you-use-the-1-2-hotkeys-on-pc-or-use-it-on-mobile|Ranking goes fastest if you use the 1/2 hotkeys on PC or use it on mobile]]
+- Notion: 2020-02-19 · [[Changes/Notion/2020-02-19-new-bottom-bar-on-android-ios-our-mobile-apps-are-now-easier-to-navigate-and-opt|New bottom bar on Android & iOS 🔔 Our mobile apps are now easier to navigate…]]
+- Ollama: 2023-09-06 · [[Changes/Ollama/2023-09-06-note-cmake-is-required-to-build-dependencies-on-macos-it-can-be-installed-with-b|Note: cmake is required to build dependencies]]
+- Open WebUI: 2024-04-28 · [[Changes/Open WebUI/2024-04-28-prompt-input-behavior-on-mobile-enter-key-prompt-submission-disabled-on-mobile-d|⌨️ Prompt Input Behavior on Mobile]]
+- OpenClaw: 2026-06-30 · [[Changes/OpenClaw/2026-06-30-15-mobile-and-desktop-changes-in-v2026-6-11|15 Mobile and Desktop changes in v2026.6.11]]
+- OpenCode: 2025-12-19 · [[Changes/OpenCode/2025-12-19-4-mobile-and-desktop-changes-in-v1-0-170|4 Mobile and Desktop changes in v1.0.170]]
+- OpenHands: 2024-06-29 · [[Changes/OpenHands/2024-06-29-2-mobile-and-desktop-changes-in-0-7-0|2 Mobile and Desktop changes in 0.7.0]]
+- Qoder: 2026-08-31 · [[Changes/Qoder/2026-08-31-improved-the-reliability-of-installation-and-updates-on-windows|Improved the reliability of installation and updates on Windows]]
+- Raycast: 2020-08-03 · [[Changes/Raycast/2020-08-03-system-commands|System Commands]]
+- Replit: 2024-12-27 · [[Changes/Replit/2024-12-27-replit-teams-updates|Replit Teams updates]]
+- Runway: 2024-11-25 · [[Changes/Runway/2024-11-25-use-act-one-in-the-runway-ios-mobile-app-to-generate-expressive-character-perfor|Act-One in iOS]]
+- Suno: 2024-07-01 · [[Changes/Suno/2024-07-01-we-re-excited-to-present-suno-on-ios|We’re excited to present Suno on iOS]]
+- Superwhisper: 2023-12-10 · [[Changes/Superwhisper/2023-12-10-app-icon-has-been-matched-to-macos-standards|App icon has been matched to macOS standards]]
+- Windsurf: 2025-04-29 · [[Changes/Windsurf/2025-04-29-reduced-errors-for-edit-tool-calls-for-windows|Reduced errors for edit tool calls for Windows]]
+- Wispr Flow: 2026-03-31 · [[Changes/Wispr Flow/2026-03-31-smarter-notifications-desktop|Smarter Notifications (Desktop)]]
+- v0: 2025-10-23 · [[Changes/v0/2025-10-23-the-v0-ios-app-is-now-live-on-the-app-store-build-apps-on-the-go-with-the-full-p|v0 iOS App]]
+
+</details>
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="scope" -->
@@ -95,10 +132,6 @@ Scope: tracked-products-only. Entries show same-theme chronology; they do not es
 
 ## Timeline
 <!-- chronolog:begin region="timeline" -->
-<div class="timeline">
-
-Launches, expansions, pricing and policy changes and standalone announcements come first in each year; fixes, digests and other changes are folded beneath them.
-
 <fieldset class="timeline-filter">
 <legend>Show</legend>
 <label><input type="radio" name="timeline-product" id="tl-only-all" checked> All</label>
@@ -144,31 +177,77 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 <label><input type="radio" name="timeline-product" id="tl-only-40"> v0</label>
 </fieldset>
 
+### Reviewed classifications
+
+<div class="timeline">
+
+Launches, expansions, pricing and policy changes and standalone announcements come first in each year; fixes, digests and other changes are folded beneath them.
+
+<details class="disclosure" open>
+<summary>2026 · 1 entry (Granola 1)</summary>
+
+**2026-07**
+
+- 2026-07-01 · <span class="tl-product tl-p18">**Granola**</span> · [[Changes/Granola/2026-07-01-now-android-users-can-take-notes-anywhere-leave-the-laptop-behind-and-take-notes|Granola for Android is here!]] · Change
+
+</details>
+
+<details class="disclosure" open>
+<summary>2025 · 2 entries (HeyGen 1 · Ollama 1)</summary>
+
+**2025-06**
+
+- 2025-06-27 · <span class="tl-product tl-p27">**Ollama**</span> · [[Changes/Ollama/2025-06-27-a-new-version-of-ollama-s-macos-and-windows-applications-are-now-available-new-i|A new version of Ollama's macOS and Windows applications are now available]] · Launch
+
 <details class="disclosure">
-<summary>2026 · 636 entries (AnythingLLM 10 · ChatGPT 30 · Claude 6 · Claude Code 40 · Cline 3 · Codex CLI 55 · Cursor 8 · Descript 4 · Devin 6 · Dify 2 · ElevenLabs 15 · Gamma 1 · Gemini 5 · Gemini CLI 7 · GitHub Copilot CLI 33 · Google Antigravity 9 · Granola 2 · Kimi Code 10 · LM Studio 3 · Lovable 14 · Manus 1 · Microsoft 365 Copilot 21 · Midjourney 1 · Notion 2 · Ollama 17 · Open WebUI 11 · OpenClaw 24 · OpenCode 158 · OpenHands 11 · Qoder 9 · Raycast 21 · Replit 6 · Suno 7 · Superwhisper 8 · Windsurf 23 · Wispr Flow 49 · v0 4)</summary>
+<summary>Fixes, digests and other changes · 1 (HeyGen 1)</summary>
+
+**2025-11**
+
+- 2025-11-30 · <span class="tl-product tl-p19">**HeyGen**</span> · [[Changes/HeyGen/2025-11-30-for-course-creators-coaches-and-anyone-who-needs-to-move-fast-the-android-app-pu|For course creators, coaches, and anyone who needs to move fast, the Android app…]] · Change
+
+</details>
+
+</details>
+
+<details class="disclosure" open>
+<summary>2024 · 1 entry (Aider 1)</summary>
+
+**2024-12**
+
+- 2024-12-26 · <span class="tl-product tl-p1">**Aider**</span> · [[Changes/Aider/2024-12-26-improved-environment-variable-setup-messages-on-windows|Improved environment variable setup messages on Windows]] · Change
+
+</details>
+
+</div>
+
+<details class="disclosure">
+
+<summary>Unreviewed archive candidates · 823</summary>
+
+These automatic theme suggestions may be incorrect. Use their official excerpts to assess relevance; they are excluded from the reviewed timeline and capability comparison.
+
+<div class="timeline">
+
+Launches, expansions, pricing and policy changes and standalone announcements come first in each year; fixes, digests and other changes are folded beneath them.
+
+<details class="disclosure">
+<summary>2026 · 557 entries (AnythingLLM 9 · ChatGPT 30 · Claude 3 · Claude Code 40 · Cline 3 · Codex CLI 55 · Cursor 7 · Descript 4 · Devin 6 · Dify 2 · ElevenLabs 5 · Gamma 1 · Gemini 5 · Gemini CLI 6 · GitHub Copilot CLI 33 · Google Antigravity 9 · Granola 1 · Kimi Code 9 · LM Studio 3 · Lovable 6 · Manus 1 · Microsoft 365 Copilot 15 · Midjourney 1 · Notion 2 · Ollama 17 · Open WebUI 11 · OpenClaw 24 · OpenCode 157 · OpenHands 11 · Qoder 8 · Raycast 21 · Replit 1 · Suno 7 · Superwhisper 8 · Windsurf 12 · Wispr Flow 20 · v0 4)</summary>
 
 **2026-11**
 
 - 2026-11-06 · <span class="tl-product tl-p30">**OpenCode**</span> · [[Changes/OpenCode/2026-11-06-mobile-composer-dock|Mobile Composer Dock]] · Launch
-- 2026-11-02 · <span class="tl-product tl-p12">**ElevenLabs**</span> · [[Changes/ElevenLabs/2026-11-02-android-sdk|Android SDK]] · Launch
 
 **2026-10**
 
 - 2026-10-30 · <span class="tl-product tl-p30">**OpenCode**</span> · [[Changes/OpenCode/2026-10-30-persistent-desktop-terminals|Persistent Desktop Terminals]] · Launch
-- 2026-10-29 · <span class="tl-product tl-p30">**OpenCode**</span> · [[Changes/OpenCode/2026-10-29-keep-working-toward-a-goal|Keep Working Toward a Goal]] · Launch
 - 2026-10-29 · <span class="tl-product tl-p30">**OpenCode**</span> · [[Changes/OpenCode/2026-10-29-opencode-ai-provider-removals-and-renames|opencode/ai provider removals and renames]] · Launch
 - 2026-10-27 · <span class="tl-product tl-p17">**Google Antigravity**</span> · [[Changes/Google Antigravity/2026-10-27-you-can-now-reopen-side-panel-tabs-you-closed-at-their-previous-position-and-scr|Reopen side panel tabs you closed, at their previous position and scroll point…]] · Change
-- 2026-10-27 · <span class="tl-product tl-p24">**Microsoft 365 Copilot**</span> · [[Changes/Microsoft 365 Copilot/2026-10-27-new-copilot-notebooks-design-in-the-microsoft-copilot-app-ios-ios-microsoft-365|New Copilot Notebooks design in the Microsoft Copilot App (iOS)…]] · Launch
 - 2026-10-27 · <span class="tl-product tl-p24">**Microsoft 365 Copilot**</span> · [[Changes/Microsoft 365 Copilot/2026-10-27-copilot-settings-in-classic-outlook-for-windows-windows-outlook|Copilot Settings in classic Outlook for Windows Windows (Outlook)]] · Launch
 - 2026-10-27 · <span class="tl-product tl-p30">**OpenCode**</span> · [[Changes/OpenCode/2026-10-27-restored-the-todo-tool-in-desktop-via-opt-in|Restored the Todo tool in desktop via opt-in]] · Launch
 - 2026-10-27 · <span class="tl-product tl-p30">**OpenCode**</span> · [[Changes/OpenCode/2026-10-27-refreshed-the-desktop-app-experience|Refreshed the desktop app experience]] · Launch
-- 2026-10-26 · <span class="tl-product tl-p12">**ElevenLabs**</span> · [[Changes/ElevenLabs/2026-10-26-android-sdk|Android SDK]] · Launch
 - 2026-10-19 · <span class="tl-product tl-p39">**Wispr Flow**</span> · [[Changes/Wispr Flow/2026-10-19-dark-mode-for-desktop-is-here-desktop|Dark Mode for Desktop Is Here (Desktop)]] · Launch
-- 2026-10-17 · <span class="tl-product tl-p22">**Lovable**</span> · [[Changes/Lovable/2026-10-17-jump-to-your-last-chat-in-the-desktop-app|Jump to your last chat in the desktop app]] · Launch
-- 2026-10-16 · <span class="tl-product tl-p22">**Lovable**</span> · [[Changes/Lovable/2026-10-16-removed-tabs-in-the-desktop-app|Removed: tabs in the desktop app]] · Launch
 - 2026-10-13 · <span class="tl-product tl-p14">**Gemini**</span> · [[Changes/Gemini/2026-10-13-code-prototype-and-build-with-google-antigravity-in-the-gemini-macos-app|Code, prototype, and build with Google Antigravity in the Gemini macOS app]] · Launch
-- 2026-10-12 · <span class="tl-product tl-p38">**Windsurf**</span> · [[Changes/Windsurf/2026-10-12-devin-desktop|Devin Desktop]] · Launch
-- 2026-10-09 · <span class="tl-product tl-p34">**Replit**</span> · [[Changes/Replit/2026-10-09-replit-desktop-windows-preview-with-microsoft-and-nvidia|Replit Desktop Windows preview with Microsoft and NVIDIA]] · Launch
 - 2026-10-09 · <span class="tl-product tl-p39">**Wispr Flow**</span> · [[Changes/Wispr Flow/2026-10-09-stuck-meeting-uploads-now-finish-on-their-own-notetaker|Stuck meeting uploads now finish on their own (Notetaker)]] · Launch
 - 2026-10-09 · <span class="tl-product tl-p39">**Wispr Flow**</span> · [[Changes/Wispr Flow/2026-10-09-flow-warns-you-when-your-mic-picks-up-no-sound-desktop|Flow warns you when your mic picks up no sound (Desktop)]] · Launch
 - 2026-10-09 · <span class="tl-product tl-p39">**Wispr Flow**</span> · [[Changes/Wispr Flow/2026-10-09-the-main-flow-window-reopens-after-you-update-desktop|The main Flow window reopens after you update (Desktop)]] · Launch
@@ -177,12 +256,7 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 
 **2026-09**
 
-- 2026-09-29 · <span class="tl-product tl-p38">**Windsurf**</span> · [[Changes/Windsurf/2026-09-29-devin-desktop|Devin Desktop]] · Launch
-- 2026-09-28 · <span class="tl-product tl-p39">**Wispr Flow**</span> · [[Changes/Wispr Flow/2026-09-28-a-reminder-to-add-the-languages-you-speak-desktop|A reminder to add the languages you speak (Desktop)]] · Launch
-- 2026-09-24 · <span class="tl-product tl-p38">**Windsurf**</span> · [[Changes/Windsurf/2026-09-24-devin-desktop|Devin Desktop]] · Launch
 - 2026-09-23 · <span class="tl-product tl-p24">**Microsoft 365 Copilot**</span> · [[Changes/Microsoft 365 Copilot/2026-09-23-additional-outlook-triage-actions-in-copilot-android-windows-ios-mac-web-microso|Additional Outlook triage actions in Copilot Android, Windows, iOS, Mac…]] · Launch
-- 2026-09-23 · <span class="tl-product tl-p24">**Microsoft 365 Copilot**</span> · [[Changes/Microsoft 365 Copilot/2026-09-23-find-meetings-based-on-topics-and-keywords-android-windows-ios-mac-microsoft-365|Find meetings based on topics and keywords Android, Windows, iOS…]] · Launch
-- 2026-09-23 · <span class="tl-product tl-p24">**Microsoft 365 Copilot**</span> · [[Changes/Microsoft 365 Copilot/2026-09-23-delegate-complex-work-with-copilot-cowork-android-windows-ios-mac-web-microsoft|Delegate complex work with Copilot Cowork Android, Windows, iOS, Mac…]] · Launch
 - 2026-09-23 · <span class="tl-product tl-p24">**Microsoft 365 Copilot**</span> · [[Changes/Microsoft 365 Copilot/2026-09-23-carplay-support-for-the-microsoft-copilot-app-ios-microsoft-365-copilot-app|CarPlay support for the Microsoft Copilot app iOS (Microsoft 365 Copilot app)]] · Launch
 - 2026-09-21 · <span class="tl-product tl-p3">**ChatGPT**</span> · [[Changes/ChatGPT/2026-09-21-you-can-now-track-your-credit-score-in-chatgpt-securely-connect-your-experian-cr|Credit scores in Finances]] · Change
 - 2026-09-17 · <span class="tl-product tl-p3">**ChatGPT**</span> · [[Changes/ChatGPT/2026-09-17-you-can-now-connect-multiple-accounts-to-plugins-in-chatgpt-expanding-support-be|Connect multiple accounts to plugins in ChatGPT]] · Change
@@ -191,42 +265,27 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 - 2026-09-15 · <span class="tl-product tl-p22">**Lovable**</span> · [[Changes/Lovable/2026-09-15-connect-your-app-to-whatsapp-business|Connect your app to WhatsApp Business]] · Launch
 - 2026-09-15 · <span class="tl-product tl-p38">**Windsurf**</span> · [[Changes/Windsurf/2026-09-15-devin-desktop|Devin Desktop]] · Launch
 - 2026-09-15 · <span class="tl-product tl-p39">**Wispr Flow**</span> · [[Changes/Wispr Flow/2026-09-15-wispr-flow-notetaker-is-now-live-on-windows-notetaker|Wispr Flow Notetaker is now live on Windows (Notetaker)]] · Expansion
-- 2026-09-14 · <span class="tl-product tl-p12">**ElevenLabs**</span> · [[Changes/ElevenLabs/2026-09-14-ios-sdk|iOS SDK]] · Launch
+- 2026-09-11 · <span class="tl-product tl-p10">**Devin**</span> · [[Changes/Devin/2026-09-11-teams-parity-improvements|Teams Parity Improvements]] · Launch
 - 2026-09-11 · <span class="tl-product tl-p29">**OpenClaw**</span> · [[Changes/OpenClaw/2026-09-11-you-can-now-reach-the-official-app-store-listing-straight-from-the-iphone-setup|Reach the official App Store listing straight from the iPhone setup guide]] · Change
 - 2026-09-11 · <span class="tl-product tl-p29">**OpenClaw**</span> · [[Changes/OpenClaw/2026-09-11-you-can-now-enable-desktop-access-for-azure-cloud-workers-whether-openclaw-manag|Enable desktop access for Azure cloud workers , whether OpenClaw manages them…]] · Change
-- 2026-09-10 · <span class="tl-product tl-p38">**Windsurf**</span> · [[Changes/Windsurf/2026-09-10-devin-desktop|Devin Desktop]] · Launch
 - 2026-09-09 · <span class="tl-product tl-p10">**Devin**</span> · [[Changes/Devin/2026-09-09-git-bash-on-windows|Git Bash on Windows]] · Launch
 - 2026-09-09 · <span class="tl-product tl-p37">**Superwhisper**</span> · [[Changes/Superwhisper/2026-09-09-superwhisper-is-now-available-on-android-tap-the-floating-bubble-to-dictate-into|Superwhisper is now available on Android]] · Expansion
 - 2026-09-08 · <span class="tl-product tl-p32">**Qoder**</span> · [[Changes/Qoder/2026-09-08-mobile-remote-control-is-supported|Mobile remote control is supported]] · Launch
-- 2026-09-08 · <span class="tl-product tl-p38">**Windsurf**</span> · [[Changes/Windsurf/2026-09-08-devin-desktop|Devin Desktop]] · Launch
-- 2026-09-04 · <span class="tl-product tl-p39">**Wispr Flow**</span> · [[Changes/Wispr Flow/2026-09-04-import-your-otter-transcripts-to-notetaker-desktop|Import Your Otter Transcripts to Notetaker (Desktop)]] · Launch
 - 2026-09-04 · <span class="tl-product tl-p39">**Wispr Flow**</span> · [[Changes/Wispr Flow/2026-09-04-quality-of-life-improvements-desktop|Quality-of-Life Improvements (Desktop)]] · Launch
 - 2026-09-02 · <span class="tl-product tl-p22">**Lovable**</span> · [[Changes/Lovable/2026-09-02-download-the-mobile-app-from-your-settings|Download the mobile app from your settings]] · Launch
 
 **2026-08**
 
-- 2026-08-31 · <span class="tl-product tl-p12">**ElevenLabs**</span> · [[Changes/ElevenLabs/2026-08-31-android-sdk|Android SDK]] · Launch
 - 2026-08-28 · <span class="tl-product tl-p13">**Gamma**</span> · [[Changes/Gamma/2026-08-28-gamma-is-now-on-ios-and-android|Gamma is now on iOS and Android]] · Launch
 - 2026-08-25 · <span class="tl-product tl-p22">**Lovable**</span> · [[Changes/Lovable/2026-08-25-filter-audit-logs-by-client|Filter audit logs by client]] · Launch
 - 2026-08-25 · <span class="tl-product tl-p24">**Microsoft 365 Copilot**</span> · [[Changes/Microsoft 365 Copilot/2026-08-25-page-steering-and-auto-triggering-of-pages-on-mobile-android-ios-microsoft-365-c|Page steering and auto-triggering of pages on mobile Android…]] · Launch
-- 2026-08-25 · <span class="tl-product tl-p24">**Microsoft 365 Copilot**</span> · [[Changes/Microsoft 365 Copilot/2026-08-25-generate-and-edit-images-in-copilot-cowork-android-windows-ios-mac-web-microsoft|Generate and edit images in Copilot Cowork Android, Windows, iOS, Mac…]] · Launch
 - 2026-08-25 · <span class="tl-product tl-p24">**Microsoft 365 Copilot**</span> · [[Changes/Microsoft 365 Copilot/2026-08-25-teams-meetings-in-copilot-notebooks-android-windows-ios-web-onenote|Teams Meetings in Copilot Notebooks Android, Windows, iOS, Web (OneNote)]] · Launch
 - 2026-08-21 · <span class="tl-product tl-p5">**Claude Code**</span> · [[Changes/Claude Code/2026-08-21-windows-cross-session-messaging-is-now-available-so-claude-code-sessions-across|Windows: cross-session messaging is now available, so Claude Code sessions across…]] · Launch
-- 2026-08-21 · <span class="tl-product tl-p38">**Windsurf**</span> · [[Changes/Windsurf/2026-08-21-devin-desktop|Devin Desktop]] · Launch
-- 2026-08-21 · <span class="tl-product tl-p39">**Wispr Flow**</span> · [[Changes/Wispr Flow/2026-08-21-quality-of-life-improvements-desktop|Quality-of-Life Improvements (Desktop)]] · Launch
-- 2026-08-21 · <span class="tl-product tl-p39">**Wispr Flow**</span> · [[Changes/Wispr Flow/2026-08-21-a-smoother-windows-experience-desktop|A Smoother Windows Experience (Desktop)]] · Launch
-- 2026-08-21 · <span class="tl-product tl-p39">**Wispr Flow**</span> · [[Changes/Wispr Flow/2026-08-21-dictate-through-any-mic-including-virtual-ones-desktop|Dictate Through Any Mic, Including Virtual Ones (Desktop)]] · Launch
-- 2026-08-21 · <span class="tl-product tl-p39">**Wispr Flow**</span> · [[Changes/Wispr Flow/2026-08-21-shortcuts-controls-desktop|Shortcuts & Controls (Desktop)]] · Launch
-- 2026-08-21 · <span class="tl-product tl-p39">**Wispr Flow**</span> · [[Changes/Wispr Flow/2026-08-21-reports-that-never-get-lost-android|Reports That Never Get Lost (Android)]] · Launch
 - 2026-08-19 · <span class="tl-product tl-p14">**Gemini**</span> · [[Changes/Gemini/2026-08-19-a-new-dedicated-student-hub-study-notebooks-on-mobile-one-year-of-google-ai-pro|A new dedicated student hub, study notebooks on mobile, one year of Google AI Pro…]] · Launch
-- 2026-08-17 · <span class="tl-product tl-p22">**Lovable**</span> · [[Changes/Lovable/2026-08-17-copy-a-project-link-in-the-mobile-and-desktop-apps|Copy a project link in the mobile and desktop apps]] · Launch
 - 2026-08-16 · <span class="tl-product tl-p22">**Lovable**</span> · [[Changes/Lovable/2026-08-16-attach-a-figma-file-in-chat|Attach a Figma file in chat]] · Launch
 - 2026-08-14 · <span class="tl-product tl-p3">**ChatGPT**</span> · [[Changes/ChatGPT/2026-08-14-learning-projects-and-personalized-suggestions|Learning, Projects, and personalized suggestions]] · Launch
-- 2026-08-13 · <span class="tl-product tl-p38">**Windsurf**</span> · [[Changes/Windsurf/2026-08-13-devin-desktop|Devin Desktop]] · Launch
 - 2026-08-11 · <span class="tl-product tl-p24">**Microsoft 365 Copilot**</span> · [[Changes/Microsoft 365 Copilot/2026-08-11-outlook-copilot-provides-coaching-feedback-in-chat-as-you-draft-edit-and-format|Outlook: Copilot provides coaching feedback in chat as you draft, edit, and format…]] · Launch
 - 2026-08-11 · <span class="tl-product tl-p24">**Microsoft 365 Copilot**</span> · [[Changes/Microsoft 365 Copilot/2026-08-11-outlook-prepare-for-meetings-with-copilot-in-classic-outlook-for-windows-windows|Outlook: Prepare for meetings with Copilot in classic Outlook for Windows…]] · Launch
-- 2026-08-10 · <span class="tl-product tl-p12">**ElevenLabs**</span> · [[Changes/ElevenLabs/2026-08-10-android-sdk|Android SDK]] · Launch
-- 2026-08-10 · <span class="tl-product tl-p38">**Windsurf**</span> · [[Changes/Windsurf/2026-08-10-devin-desktop|Devin Desktop]] · Launch
 - 2026-08-07 · <span class="tl-product tl-p30">**OpenCode**</span> · [[Changes/OpenCode/2026-08-07-added-much-broader-locale-coverage-across-the-desktop-app|Added much broader locale coverage across the desktop app]] · Launch
 - 2026-08-04 · <span class="tl-product tl-p30">**OpenCode**</span> · [[Changes/OpenCode/2026-08-04-localized-more-desktop-ui-copy|Localized more desktop UI copy]] · Launch
 
@@ -236,41 +295,27 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 - 2026-07-29 · <span class="tl-product tl-p8">**Cursor**</span> · [[Changes/Cursor/2026-07-29-cursor-for-ipad-is-now-available-on-all-paid-plans-ce68be|Cursor for iPad is now available on all paid plans]] · Launch
 - 2026-07-29 · <span class="tl-product tl-p10">**Devin**</span> · [[Changes/Devin/2026-07-29-session-organization-improvements|Session Organization Improvements]] · Launch
 - 2026-07-29 · <span class="tl-product tl-p24">**Microsoft 365 Copilot**</span> · [[Changes/Microsoft 365 Copilot/2026-07-29-list-email-attachments-in-microsoft-365-copilot-android-windows-ios-mac-web-micr|List email attachments in Microsoft 365 Copilot Android, Windows, iOS, Mac…]] · Launch
-- 2026-07-29 · <span class="tl-product tl-p38">**Windsurf**</span> · [[Changes/Windsurf/2026-07-29-devin-desktop|Devin Desktop]] · Launch
-- 2026-07-29 · <span class="tl-product tl-p38">**Windsurf**</span> · [[Changes/Windsurf/2026-07-29-devin-desktop-9e1a9d|Devin Desktop]] · Launch
 - 2026-07-29 · <span class="tl-product tl-p39">**Wispr Flow**</span> · [[Changes/Wispr Flow/2026-07-29-snippets-now-support-rich-text-formatting-desktop|Snippets now support rich text formatting (Desktop)]] · Launch
 - 2026-07-28 · <span class="tl-product tl-p18">**Granola**</span> · [[Changes/Granola/2026-07-28-today-we-re-launching-a-new-version-of-granola-built-from-the-ground-up-for-appl|Granola for Apple Watch]] · Launch
-- 2026-07-24 · <span class="tl-product tl-p22">**Lovable**</span> · [[Changes/Lovable/2026-07-24-open-projects-in-background-tabs-on-desktop|Open projects in background tabs on desktop]] · Launch
 - 2026-07-20 · <span class="tl-product tl-p12">**ElevenLabs**</span> · [[Changes/ElevenLabs/2026-07-20-android-sdk|Android SDK]] · Launch
 - 2026-07-17 · <span class="tl-product tl-p38">**Windsurf**</span> · [[Changes/Windsurf/2026-07-17-devin-desktop|Devin Desktop]] · Launch
 - 2026-07-14 · <span class="tl-product tl-p30">**OpenCode**</span> · [[Changes/OpenCode/2026-07-14-completed-the-desktop-v2-migration|Completed the Desktop v2 migration]] · Launch
 - 2026-07-13 · <span class="tl-product tl-p29">**OpenClaw**</span> · [[Changes/OpenClaw/2026-07-13-whatsapp-and-telegram-default-account-routing-warnings-are-now-available-through|WhatsApp and Telegram default-account routing warnings are now available through…]] · Launch
-- 2026-07-09 · <span class="tl-product tl-p39">**Wispr Flow**</span> · [[Changes/Wispr Flow/2026-07-09-canadian-english-desktop|Canadian English (Desktop)]] · Launch
 - 2026-07-09 · <span class="tl-product tl-p39">**Wispr Flow**</span> · [[Changes/Wispr Flow/2026-07-09-put-the-flow-bar-wherever-works-best-for-you-desktop|Put the Flow Bar wherever works best for you (Desktop)]] · Launch
-- 2026-07-07 · <span class="tl-product tl-p4">**Claude**</span> · [[Changes/Claude/2026-07-07-claude-cowork-on-web-and-mobile|Claude Cowork on web and mobile]] · Expansion
 - 2026-07-07 · <span class="tl-product tl-p22">**Lovable**</span> · [[Changes/Lovable/2026-07-07-find-in-page-clipboard-and-location-in-the-desktop-app|Find in page, clipboard, and location in the desktop app]] · Launch
-- 2026-07-06 · <span class="tl-product tl-p22">**Lovable**</span> · [[Changes/Lovable/2026-07-06-lovable-desktop-app-is-now-on-windows|Lovable Desktop app is now on Windows]] · Expansion
-- 2026-07-04 · <span class="tl-product tl-p38">**Windsurf**</span> · [[Changes/Windsurf/2026-07-04-devin-desktop|Devin Desktop]] · Launch
-- 2026-07-03 · <span class="tl-product tl-p34">**Replit**</span> · [[Changes/Replit/2026-07-03-the-redesigned-replit-desktop-app|The redesigned Replit Desktop App]] · Launch
-- 2026-07-02 · <span class="tl-product tl-p39">**Wispr Flow**</span> · [[Changes/Wispr Flow/2026-07-02-flow-now-switches-back-automatically-for-more-apps-ios|Flow now switches back automatically for more apps (iOS)]] · Launch
 - 2026-07-01 · <span class="tl-product tl-p10">**Devin**</span> · [[Changes/Devin/2026-07-01-cross-platform-repository-cloning|Cross-Platform Repository Cloning]] · Launch
 - 2026-07-01 · <span class="tl-product tl-p24">**Microsoft 365 Copilot**</span> · [[Changes/Microsoft 365 Copilot/2026-07-01-quickly-launch-the-microsoft-365-copilot-app-on-your-ios-device-ios-microsoft-36|Quickly launch the Microsoft 365 Copilot app on your iOS device…]] · Launch
 - 2026-07-01 · <span class="tl-product tl-p24">**Microsoft 365 Copilot**</span> · [[Changes/Microsoft 365 Copilot/2026-07-01-enable-watermarks-for-ai-generated-content-for-microsoft-365-copilot-android-win|Enable watermarks for AI-generated content for Microsoft 365 Copilot Android…]] · Launch
 - 2026-07-01 · <span class="tl-product tl-p24">**Microsoft 365 Copilot**</span> · [[Changes/Microsoft 365 Copilot/2026-07-01-copilot-notebook-in-onenote-for-iphone-and-ipad-ios-onenote|Copilot Notebook in OneNote for iPhone and iPad iOS (OneNote)]] · Launch
-- 2026-07-01 · <span class="tl-product tl-p24">**Microsoft 365 Copilot**</span> · [[Changes/Microsoft 365 Copilot/2026-07-01-copilot-chat-in-outlook-expands-to-reason-over-inbox-calendar-and-enterprise-dat|Copilot Chat in Outlook expands to reason over inbox, calendar, and enterprise data…]] · Launch
 - 2026-07-01 · <span class="tl-product tl-p24">**Microsoft 365 Copilot**</span> · [[Changes/Microsoft 365 Copilot/2026-07-01-generated-files-inherit-sensitivity-labels-android-windows-ios-mac-web-microsoft|Generated files inherit sensitivity labels Android, Windows, iOS, Mac…]] · Launch
 
 **2026-06**
 
 - 2026-06-30 · <span class="tl-product tl-p14">**Gemini**</span> · [[Changes/Gemini/2026-06-30-hand-off-the-heavy-lifting-to-gemini-spark-now-available-in-the-macos-app|Hand off the heavy lifting to Gemini Spark, now available in the macOS app]] · Expansion
 - 2026-06-29 · <span class="tl-product tl-p12">**ElevenLabs**</span> · [[Changes/ElevenLabs/2026-06-29-ios-sdk|iOS SDK]] · Launch
-- 2026-06-29 · <span class="tl-product tl-p12">**ElevenLabs**</span> · [[Changes/ElevenLabs/2026-06-29-android-sdk|Android SDK]] · Launch
-- 2026-06-29 · <span class="tl-product tl-p22">**Lovable**</span> · [[Changes/Lovable/2026-06-29-fewer-taps-to-attach-images-on-mobile|Fewer taps to attach images on mobile]] · Launch
 - 2026-06-24 · <span class="tl-product tl-p39">**Wispr Flow**</span> · [[Changes/Wispr Flow/2026-06-24-keep-dictating-when-you-dock-your-laptop-clamshell-mode-desktop|Keep dictating when you dock your laptop (clamshell mode) (Desktop)]] · Launch
-- 2026-06-24 · <span class="tl-product tl-p39">**Wispr Flow**</span> · [[Changes/Wispr Flow/2026-06-24-let-flow-pick-the-right-microphone-automatically-desktop|Let Flow pick the right microphone automatically (Desktop)]] · Launch
 - 2026-06-23 · <span class="tl-product tl-p38">**Windsurf**</span> · [[Changes/Windsurf/2026-06-23-devin-desktop|Devin Desktop]] · Launch
 - 2026-06-18 · <span class="tl-product tl-p33">**Raycast**</span> · [[Changes/Raycast/2026-06-18-ai-chat-is-now-available-on-windows|AI Chat is now available on Windows]] · Expansion
-- 2026-06-17 · <span class="tl-product tl-p39">**Wispr Flow**</span> · [[Changes/Wispr Flow/2026-06-17-a-more-reliable-wispr-flow-desktop|A more reliable Wispr Flow (Desktop)]] · Launch
 - 2026-06-17 · <span class="tl-product tl-p39">**Wispr Flow**</span> · [[Changes/Wispr Flow/2026-06-17-one-tap-retry-for-failed-transcripts-ios|One-Tap Retry for Failed Transcripts (iOS)]] · Launch
 - 2026-06-16 · <span class="tl-product tl-p2">**AnythingLLM**</span> · [[Changes/AnythingLLM/2026-06-16-x-desktop-assistant-setting-hd-screenshots-now-available-for-screenshot-capture|x Desktop Assistant Setting - HD screenshots now available for screenshot capture area]] · Change
 - 2026-06-16 · <span class="tl-product tl-p24">**Microsoft 365 Copilot**</span> · [[Changes/Microsoft 365 Copilot/2026-06-16-anthropic-s-claude-now-available-in-microsoft-365-copilot-android-windows-ios-ma|Anthropic's Claude now available in Microsoft 365 Copilot Android, Windows, iOS…]] · Expansion
@@ -278,39 +323,24 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 - 2026-06-10 · <span class="tl-product tl-p39">**Wispr Flow**</span> · [[Changes/Wispr Flow/2026-06-10-see-the-flow-hub-in-four-new-languages-desktop|See the Flow Hub in four new languages (Desktop)]] · Launch
 - 2026-06-10 · <span class="tl-product tl-p39">**Wispr Flow**</span> · [[Changes/Wispr Flow/2026-06-10-what-we-re-doing-about-it-desktop|What we're doing about it (Desktop)]] · Launch
 - 2026-06-10 · <span class="tl-product tl-p39">**Wispr Flow**</span> · [[Changes/Wispr Flow/2026-06-10-stay-updated-desktop|Stay updated (Desktop)]] · Launch
-- 2026-06-10 · <span class="tl-product tl-p39">**Wispr Flow**</span> · [[Changes/Wispr Flow/2026-06-10-what-went-wrong-desktop|What went wrong (Desktop)]] · Launch
 - 2026-06-10 · <span class="tl-product tl-p39">**Wispr Flow**</span> · [[Changes/Wispr Flow/2026-06-10-reliability-where-things-stand-desktop|Reliability: where things stand (Desktop)]] · Launch
 - 2026-06-08 · <span class="tl-product tl-p21">**LM Studio**</span> · [[Changes/LM Studio/2026-06-08-introducing-locally-lm-studio-s-mobile-app-available-on-iphone-and-ipad|Introducing Locally, LM Studio's mobile app]] · Launch
 - 2026-06-07 · <span class="tl-product tl-p27">**Ollama**</span> · [[Changes/Ollama/2026-06-07-hermes-desktop-is-now-available-via-ollama-launch-hermes-desktop-with-native-win|Hermes Desktop is now available via ollama launch hermes-desktop with native…]] · Launch
-- 2026-06-04 · <span class="tl-product tl-p39">**Wispr Flow**</span> · [[Changes/Wispr Flow/2026-06-04-an-update-on-wispr-flow-reliability-desktop|An Update on Wispr Flow Reliability (Desktop)]] · Launch
 
 **2026-05**
 
 - 2026-05-19 · <span class="tl-product tl-p14">**Gemini**</span> · [[Changes/Gemini/2026-05-19-the-next-chapter-of-gemini-live|The next chapter of Gemini Live]] · Launch
-- 2026-05-18 · <span class="tl-product tl-p12">**ElevenLabs**</span> · [[Changes/ElevenLabs/2026-05-18-ios-sdk|iOS SDK]] · Launch
-- 2026-05-18 · <span class="tl-product tl-p22">**Lovable**</span> · [[Changes/Lovable/2026-05-18-lovable-mobile-app|Lovable mobile app]] · Expansion
 - 2026-05-15 · <span class="tl-product tl-p5">**Claude Code**</span> · [[Changes/Claude Code/2026-05-15-the-powershell-tool-is-now-enabled-by-default-on-windows-for-bedrock-vertex-and|The PowerShell tool is now enabled by default on Windows for Bedrock, Vertex…]] · Change
 - 2026-05-13 · <span class="tl-product tl-p10">**Devin**</span> · [[Changes/Devin/2026-05-13-devin-review-mobile-improvements|Devin Review Mobile Improvements]] · Launch
-- 2026-05-13 · <span class="tl-product tl-p10">**Devin**</span> · [[Changes/Devin/2026-05-13-share-session-on-mobile|Share Session on Mobile]] · Launch
 - 2026-05-13 · <span class="tl-product tl-p36">**Suno**</span> · [[Changes/Suno/2026-05-13-suno-is-now-available-on-apple-carplay-and-android-auto|Suno is now available on Apple CarPlay and Android Auto]] · Expansion
 - 2026-05-06 · <span class="tl-product tl-p38">**Windsurf**</span> · [[Changes/Windsurf/2026-05-06-windows-updates|Windows updates]] · Launch
-- 2026-05-04 · <span class="tl-product tl-p12">**ElevenLabs**</span> · [[Changes/ElevenLabs/2026-05-04-android-sdk|Android SDK]] · Launch
-- 2026-05-01 · <span class="tl-product tl-p39">**Wispr Flow**</span> · [[Changes/Wispr Flow/2026-05-01-scratchpad-a-notepad-that-lives-on-top-of-everything-beta-desktop|Scratchpad: A notepad that lives on top of everything (Beta) (Desktop)]] · Launch
-- 2026-05-01 · <span class="tl-product tl-p39">**Wispr Flow**</span> · [[Changes/Wispr Flow/2026-05-01-transforms-rewrite-any-text-with-ai-beta-desktop|Transforms: Rewrite any text with AI (Beta) (Desktop)]] · Launch
 
 **2026-04**
 
-- 2026-04-24 · <span class="tl-product tl-p22">**Lovable**</span> · [[Changes/Lovable/2026-04-24-lovable-desktop-app|Lovable desktop app]] · Expansion
-- 2026-04-24 · <span class="tl-product tl-p34">**Replit**</span> · [[Changes/Replit/2026-04-24-add-a-mobile-app-to-older-projects|Add a mobile app to older projects]] · Launch
-- 2026-04-24 · <span class="tl-product tl-p34">**Replit**</span> · [[Changes/Replit/2026-04-24-preview-on-an-ios-simulator-or-android-emulator|Preview on an iOS Simulator or Android Emulator]] · Launch
 - 2026-04-24 · <span class="tl-product tl-p39">**Wispr Flow**</span> · [[Changes/Wispr Flow/2026-04-24-less-bubble-more-screen-android|Less bubble, more screen (Android)]] · Launch
 - 2026-04-24 · <span class="tl-product tl-p39">**Wispr Flow**</span> · [[Changes/Wispr Flow/2026-04-24-reliability-improvements-android|Reliability improvements (Android)]] · Launch
-- 2026-04-24 · <span class="tl-product tl-p39">**Wispr Flow**</span> · [[Changes/Wispr Flow/2026-04-24-reliability-improvements-desktop|Reliability improvements (Desktop)]] · Launch
-- 2026-04-24 · <span class="tl-product tl-p39">**Wispr Flow**</span> · [[Changes/Wispr Flow/2026-04-24-control-how-your-transcripts-are-stored-desktop|Control how your transcripts are stored (Desktop)]] · Launch
 - 2026-04-24 · <span class="tl-product tl-p39">**Wispr Flow**</span> · [[Changes/Wispr Flow/2026-04-24-cleaner-notification-tray-android|Cleaner notification tray (Android)]] · Launch
 - 2026-04-24 · <span class="tl-product tl-p39">**Wispr Flow**</span> · [[Changes/Wispr Flow/2026-04-24-adjustable-bubble-opacity-android|Adjustable bubble opacity (Android)]] · Launch
-- 2026-04-24 · <span class="tl-product tl-p39">**Wispr Flow**</span> · [[Changes/Wispr Flow/2026-04-24-insights-see-how-you-use-flow-desktop|Insights: see how you use Flow (Desktop)]] · Launch
-- 2026-04-24 · <span class="tl-product tl-p39">**Wispr Flow**</span> · [[Changes/Wispr Flow/2026-04-24-auto-cleanup-choose-how-much-flow-edits-for-you-desktop|Auto Cleanup: choose how much Flow edits for you (Desktop)]] · Launch
 - 2026-04-15 · <span class="tl-product tl-p14">**Gemini**</span> · [[Changes/Gemini/2026-04-15-meet-your-new-desktop-assistant-gemini-for-mac|Meet your new desktop assistant: Gemini for Mac]] · Launch
 - 2026-04-15 · <span class="tl-product tl-p33">**Raycast**</span> · [[Changes/Raycast/2026-04-15-hyperkey-hyperkey-support-is-now-available-on-windows|Hyperkey : Hyperkey support is now available on Windows]] · Expansion
 - 2026-04-09 · <span class="tl-product tl-p4">**Claude**</span> · [[Changes/Claude/2026-04-09-claude-cowork-generally-available|Claude Cowork generally available]] · Launch
@@ -318,23 +348,11 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 
 **2026-03**
 
-- 2026-03-31 · <span class="tl-product tl-p39">**Wispr Flow**</span> · [[Changes/Wispr Flow/2026-03-31-shortcuts-controls-desktop|Shortcuts & Controls (Desktop)]] · Launch
-- 2026-03-31 · <span class="tl-product tl-p39">**Wispr Flow**</span> · [[Changes/Wispr Flow/2026-03-31-quality-of-life-improvements-android|Quality-of-Life Improvements (Android)]] · Launch
-- 2026-03-31 · <span class="tl-product tl-p39">**Wispr Flow**</span> · [[Changes/Wispr Flow/2026-03-31-secure-sign-out-android|Secure Sign-Out (Android)]] · Launch
-- 2026-03-31 · <span class="tl-product tl-p39">**Wispr Flow**</span> · [[Changes/Wispr Flow/2026-03-31-20-minute-dictations-desktop|20-Minute Dictations (Desktop)]] · Launch
-- 2026-03-31 · <span class="tl-product tl-p39">**Wispr Flow**</span> · [[Changes/Wispr Flow/2026-03-31-custom-dictionary-android|Custom Dictionary (Android)]] · Launch
-- 2026-03-31 · <span class="tl-product tl-p39">**Wispr Flow**</span> · [[Changes/Wispr Flow/2026-03-31-adapting-to-ios-26-4-ios|Adapting to iOS 26.4 (iOS)]] · Launch
-- 2026-03-31 · <span class="tl-product tl-p39">**Wispr Flow**</span> · [[Changes/Wispr Flow/2026-03-31-mouse-flow-dictate-with-your-mouse-desktop|Mouse Flow: Dictate With Your Mouse (Desktop)]] · Launch
-- 2026-03-31 · <span class="tl-product tl-p39">**Wispr Flow**</span> · [[Changes/Wispr Flow/2026-03-31-dictionary-upgrades-desktop|Dictionary Upgrades (Desktop)]] · Launch
-- 2026-03-31 · <span class="tl-product tl-p39">**Wispr Flow**</span> · [[Changes/Wispr Flow/2026-03-31-more-desktop-updates-desktop|More Desktop Updates (Desktop)]] · Launch
 - 2026-03-31 · <span class="tl-product tl-p39">**Wispr Flow**</span> · [[Changes/Wispr Flow/2026-03-31-smarter-notifications-desktop|Smarter Notifications (Desktop)]] · Launch
 - 2026-03-30 · <span class="tl-product tl-p30">**OpenCode**</span> · [[Changes/OpenCode/2026-03-30-added-first-class-powershell-support-on-windows|Added first-class PowerShell support on Windows]] · Launch
-- 2026-03-25 · <span class="tl-product tl-p4">**Claude**</span> · [[Changes/Claude/2026-03-25-interactive-apps-in-claude-for-ios-and-android|Interactive apps in Claude for iOS and Android]] · Launch
 - 2026-03-24 · <span class="tl-product tl-p24">**Microsoft 365 Copilot**</span> · [[Changes/Microsoft 365 Copilot/2026-03-24-scatter-image-effect-android-windows-ios-mac-web-microsoft-365-copilot-app|Scatter image effect Android, Windows, iOS, Mac, Web (Microsoft 365 Copilot app)]] · Launch
 - 2026-03-24 · <span class="tl-product tl-p24">**Microsoft 365 Copilot**</span> · [[Changes/Microsoft 365 Copilot/2026-03-24-delegate-calendar-search-in-microsoft-365-copilot-android-windows-ios-mac-web-mi|Delegate calendar search in Microsoft 365 Copilot Android, Windows, iOS, Mac…]] · Launch
-- 2026-03-23 · <span class="tl-product tl-p12">**ElevenLabs**</span> · [[Changes/ElevenLabs/2026-03-23-ios-sdk|iOS SDK]] · Launch
 - 2026-03-20 · <span class="tl-product tl-p34">**Replit**</span> · [[Changes/Replit/2026-03-20-replit-pwa-on-microsoft-app-store|Replit PWA on Microsoft App Store]] · Expansion
-- 2026-03-16 · <span class="tl-product tl-p12">**ElevenLabs**</span> · [[Changes/ElevenLabs/2026-03-16-ios-sdk|iOS SDK]] · Launch
 
 **2026-02**
 
@@ -347,14 +365,11 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 - 2026-01-27 · <span class="tl-product tl-p33">**Raycast**</span> · [[Changes/Raycast/2026-01-27-we-re-thrilled-to-bring-our-typing-practice-extension-to-raycast-for-windows-sta|Raycast brings our Typing Practice extension to Raycast for Windows!]] · Launch
 - 2026-01-20 · <span class="tl-product tl-p26">**Notion**</span> · [[Changes/Notion/2026-01-20-ai-notes-on-mobile|AI Notes on mobile]] · Launch
 - 2026-01-16 · <span class="tl-product tl-p4">**Claude**</span> · [[Changes/Claude/2026-01-16-cowork-research-preview-expanded-to-pro-plans|Cowork research preview expanded to Pro plans]] · Expansion
-- 2026-01-16 · <span class="tl-product tl-p34">**Replit**</span> · [[Changes/Replit/2026-01-16-mobile-apps-on-replit|Mobile Apps on Replit]] · Launch
-- 2026-01-13 · <span class="tl-product tl-p24">**Microsoft 365 Copilot**</span> · [[Changes/Microsoft 365 Copilot/2026-01-13-access-all-your-copilot-generated-content-in-one-library-android-windows-ios-mac|Access all your Copilot-generated content in one library Android, Windows, iOS…]] · Launch
 - 2026-01-12 · <span class="tl-product tl-p4">**Claude**</span> · [[Changes/Claude/2026-01-12-health-and-fitness-data-on-claude-mobile|Health and fitness data on Claude Mobile]] · Launch
-- 2026-01-12 · <span class="tl-product tl-p4">**Claude**</span> · [[Changes/Claude/2026-01-12-cowork-research-preview-on-claude-desktop-macos-only-for-max-plans|Cowork research preview on Claude Desktop (macOS only) for Max plans]] · Launch
 - 2026-01-01 · <span class="tl-product tl-p30">**OpenCode**</span> · [[Changes/OpenCode/2026-01-01-add-windows-support-for-pty-and-cross-platform-build-scripts-in-desktop-applicat|Add Windows support for PTY and cross-platform build scripts in desktop application]] · Launch
 
 <details class="disclosure">
-<summary>Fixes, digests and other changes · 463 (AnythingLLM 9 · ChatGPT 27 · Claude Code 38 · Cline 3 · Codex CLI 55 · Cursor 5 · Descript 2 · Dify 2 · ElevenLabs 1 · Gemini CLI 7 · GitHub Copilot CLI 33 · Google Antigravity 8 · Granola 1 · Kimi Code 10 · LM Studio 2 · Lovable 1 · Manus 1 · Midjourney 1 · Notion 1 · Ollama 16 · Open WebUI 11 · OpenClaw 21 · OpenCode 147 · OpenHands 11 · Qoder 8 · Raycast 17 · Suno 6 · Superwhisper 7 · Windsurf 7 · Wispr Flow 1 · v0 4)</summary>
+<summary>Fixes, digests and other changes · 456 (AnythingLLM 8 · ChatGPT 27 · Claude Code 38 · Cline 3 · Codex CLI 55 · Cursor 4 · Descript 2 · Dify 2 · ElevenLabs 1 · Gemini CLI 6 · GitHub Copilot CLI 33 · Google Antigravity 8 · Kimi Code 9 · LM Studio 2 · Lovable 1 · Manus 1 · Midjourney 1 · Notion 1 · Ollama 16 · Open WebUI 11 · OpenClaw 21 · OpenCode 147 · OpenHands 11 · Qoder 7 · Raycast 17 · Suno 6 · Superwhisper 7 · Windsurf 7 · v0 4)</summary>
 
 **2026-11**
 
@@ -501,9 +516,7 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 - 2026-08-28 · <span class="tl-product tl-p40">**v0**</span> · [[Changes/v0/2026-08-28-the-native-mobile-app-gained-message-queuing-tappable-links-shared-chat-author-a|The native mobile app gained message queuing, tappable links, shared-chat author…]] · Change
 - 2026-08-27 · <span class="tl-product tl-p2">**AnythingLLM**</span> · [[Changes/AnythingLLM/2026-08-27-3-mobile-and-desktop-changes-in-v1-16-1|3 Mobile and Desktop changes in v1.16.1]] · Digest
 - 2026-08-27 · <span class="tl-product tl-p16">**GitHub Copilot CLI**</span> · [[Changes/GitHub Copilot CLI/2026-08-27-sandboxed-builds-on-windows-create-their-scratch-caches-on-first-run-so-cargo-go|Sandboxed builds on Windows create their scratch caches on first run, so cargo, go…]] · Change
-- 2026-08-27 · <span class="tl-product tl-p20">**Kimi Code**</span> · [[Changes/Kimi Code/2026-08-27-web-improve-mobile-ui-styling|web: Improve mobile UI styling]] · Change
 - 2026-08-27 · <span class="tl-product tl-p31">**OpenHands**</span> · [[Changes/OpenHands/2026-08-27-feat-add-linux-desktop-installer-build-ci-deb-maintainer-fix-by-georgeglarson-in|feat: add linux desktop installer build (CI + deb maintainer fix)]] · Change
-- 2026-08-27 · <span class="tl-product tl-p32">**Qoder**</span> · [[Changes/Qoder/2026-08-27-works-in-real-environments-with-browser-use-and-computer-use-qoder-can-operate-w|Works in real environments]] · Change
 - 2026-08-26 · <span class="tl-product tl-p7">**Codex CLI**</span> · [[Changes/Codex CLI/2026-08-26-39811-restrict-macos-preference-reads-to-full-disk-policies-copyberry|♯39811 Restrict macOS preference reads to full-disk policies @copyberry]] · Change
 - 2026-08-25 · <span class="tl-product tl-p5">**Claude Code**</span> · [[Changes/Claude Code/2026-08-25-windows-macos-fixed-headless-sessions-not-cleaning-up-stale-entries-in-claude-se|Windows/macOS: Fixed headless sessions not cleaning up stale entries…]] · Change
 - 2026-08-25 · <span class="tl-product tl-p28">**Open WebUI**</span> · [[Changes/Open WebUI/2026-08-25-starting-up-on-windows-the-windows-start-script-now-creates-the-secret-key-it-ne|🪟 Starting up on Windows. The Windows start script now creates the secret key…]] · Change
@@ -580,7 +593,6 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 - 2026-07-06 · <span class="tl-product tl-p30">**OpenCode**</span> · [[Changes/OpenCode/2026-07-06-14-mobile-and-desktop-changes-in-v1-17-14|14 Mobile and Desktop changes in v1.17.14]] · Digest
 - 2026-07-06 · <span class="tl-product tl-p37">**Superwhisper**</span> · [[Changes/Superwhisper/2026-07-06-now-requires-macos-14-or-later|Now requires macOS 14 or later]] · Change
 - 2026-07-03 · <span class="tl-product tl-p20">**Kimi Code**</span> · [[Changes/Kimi Code/2026-07-03-keep-automatic-background-updates-from-flashing-a-console-window-on-windows|Keep automatic background updates from flashing a console window on Windows]] · Change
-- 2026-07-01 · <span class="tl-product tl-p18">**Granola**</span> · [[Changes/Granola/2026-07-01-now-android-users-can-take-notes-anywhere-leave-the-laptop-behind-and-take-notes|Granola for Android is here!]] · Change
 - 2026-07-01 · <span class="tl-product tl-p30">**OpenCode**</span> · [[Changes/OpenCode/2026-07-01-5-mobile-and-desktop-changes-in-v1-17-13|5 Mobile and Desktop changes in v1.17.13]] · Digest
 
 **2026-06**
@@ -604,7 +616,6 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 - 2026-06-18 · <span class="tl-product tl-p3">**ChatGPT**</span> · [[Changes/ChatGPT/2026-06-18-chatgpt-now-has-more-ways-to-help-with-common-questions-from-pronunciation-guida|ChatGPT now has more ways to help with common questions, from pronunciation guidance…]] · Change
 - 2026-06-17 · <span class="tl-product tl-p5">**Claude Code**</span> · [[Changes/Claude Code/2026-06-17-2-mobile-and-desktop-changes-in-v2-1-181|2 Mobile and Desktop changes in v2.1.181]] · Digest
 - 2026-06-17 · <span class="tl-product tl-p30">**OpenCode**</span> · [[Changes/OpenCode/2026-06-17-desktop-the-new-desktop-file-and-folder-picker-is-faster-and-easier-to-navigate|Desktop The new desktop file and folder picker is faster and easier to navigate…]] · Change
-- 2026-06-17 · <span class="tl-product tl-p39">**Wispr Flow**</span> · [[Changes/Wispr Flow/2026-06-17-updated-data-controls-desktop|Updated data controls (Desktop)]] · Change
 - 2026-06-16 · <span class="tl-product tl-p2">**AnythingLLM**</span> · [[Changes/AnythingLLM/2026-06-16-3-mobile-and-desktop-changes-in-v1-14-1|3 Mobile and Desktop changes in v1.14.1]] · Digest
 - 2026-06-16 · <span class="tl-product tl-p38">**Windsurf**</span> · [[Changes/Windsurf/2026-06-16-the-3-2-series-brings-devin-local-enhancements-and-continued-devin-desktop-polis|The 3.2 series brings Devin Local enhancements and continued Devin Desktop polish]] · Change
 - 2026-06-15 · <span class="tl-product tl-p7">**Codex CLI**</span> · [[Changes/Codex CLI/2026-06-15-clarified-contributor-guidance-around-keeping-crate-apis-narrow-and-supporting-l|Clarified contributor guidance around keeping crate APIs narrow and supporting…]] · Change
@@ -682,7 +693,6 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 - 2026-04-29 · <span class="tl-product tl-p8">**Cursor**</span> · [[Changes/Cursor/2026-04-29-the-agents-that-run-in-the-cursor-desktop-app-cli-and-web-app-are-now-accessible|The agents that run in the Cursor desktop app, CLI, and web app are now accessible…]] · Change
 - 2026-04-28 · <span class="tl-product tl-p30">**OpenCode**</span> · [[Changes/OpenCode/2026-04-28-desktop-per-workspace-icon-overrides-now-stay-applied-for-subdirectories-in-the|Desktop Per-workspace icon overrides now stay applied for subdirectories in the same repo]] · Change
 - 2026-04-24 · <span class="tl-product tl-p7">**Codex CLI**</span> · [[Changes/Codex CLI/2026-04-24-19167-ci-add-macos-keychain-entitlements-euroelessar|♯19167 ci: add macOS keychain entitlements @euroelessar]] · Change
-- 2026-04-23 · <span class="tl-product tl-p15">**Gemini CLI**</span> · [[Changes/Gemini CLI/2026-04-23-use-macos-latest-large-runner-where-applicable-by-scidomino-in-https-github-com|use macos-latest-large runner where applicable]] · Change
 - 2026-04-23 · <span class="tl-product tl-p16">**GitHub Copilot CLI**</span> · [[Changes/GitHub Copilot CLI/2026-04-23-tool-availability-detection-works-correctly-on-windows|Tool availability detection works correctly on Windows]] · Change
 - 2026-04-23 · <span class="tl-product tl-p30">**OpenCode**</span> · [[Changes/OpenCode/2026-04-23-3-mobile-and-desktop-changes-in-v1-14-22-1|3 Mobile and Desktop changes in v1.14.22 + 1]] · Digest
 - 2026-04-22 · <span class="tl-product tl-p2">**AnythingLLM**</span> · [[Changes/AnythingLLM/2026-04-22-remove-illegal-chars-for-windows-on-files-by-timothycarambat-in-https-github-com|Remove illegal chars for Windows on files]] · Change
@@ -768,7 +778,6 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 - 2026-02-19 · <span class="tl-product tl-p30">**OpenCode**</span> · [[Changes/OpenCode/2026-02-19-46-mobile-and-desktop-changes-in-v1-2-7|46 Mobile and Desktop changes in v1.2.7]] · Digest
 - 2026-02-19 · <span class="tl-product tl-p30">**OpenCode**</span> · [[Changes/OpenCode/2026-02-19-2-mobile-and-desktop-changes-in-v1-2-8|2 Mobile and Desktop changes in v1.2.8]] · Digest
 - 2026-02-19 · <span class="tl-product tl-p33">**Raycast**</span> · [[Changes/Raycast/2026-02-19-import-settings-and-data-importing-from-macos-raycast-now-includes-hotkeys-alias|Import Settings and Data]] · Change
-- 2026-02-18 · <span class="tl-product tl-p2">**AnythingLLM**</span> · [[Changes/AnythingLLM/2026-02-18-this-is-a-free-desktop-specific-feature| this is a free & desktop specific feature!]] · Change
 - 2026-02-18 · <span class="tl-product tl-p8">**Cursor**</span> · [[Changes/Cursor/2026-02-18-2-mobile-and-desktop-changes-in-cli-improvements-and-mermaid-ascii|2 Mobile and Desktop changes in CLI Improvements and Mermaid ASCII…]] · Digest
 - 2026-02-18 · <span class="tl-product tl-p15">**Gemini CLI**</span> · [[Changes/Gemini CLI/2026-02-18-feat-expand-verify-release-to-macos-and-windows-by-yunaseoul-in-https-github-com|feat: expand verify-release to macOS and Windows]] · Change
 - 2026-02-17 · <span class="tl-product tl-p7">**Codex CLI**</span> · [[Changes/Codex CLI/2026-02-17-2-mobile-and-desktop-changes-in-rust-v0-102-0|2 Mobile and Desktop changes in rust-v0.102.0]] · Digest
@@ -815,7 +824,6 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 - 2026-01-25 · <span class="tl-product tl-p30">**OpenCode**</span> · [[Changes/OpenCode/2026-01-25-66-mobile-and-desktop-changes-in-v1-1-35|66 Mobile and Desktop changes in v1.1.35]] · Digest
 - 2026-01-23 · <span class="tl-product tl-p30">**OpenCode**</span> · [[Changes/OpenCode/2026-01-23-9-mobile-and-desktop-changes-in-v1-1-34-1|9 Mobile and Desktop changes in v1.1.34 + 1]] · Digest
 - 2026-01-22 · <span class="tl-product tl-p2">**AnythingLLM**</span> · [[Changes/AnythingLLM/2026-01-22-3-mobile-and-desktop-changes-in-v1-10-0|3 Mobile and Desktop changes in v1.10.0]] · Digest
-- 2026-01-22 · <span class="tl-product tl-p8">**Cursor**</span> · [[Changes/Cursor/2026-01-22-windows-notifications-now-have-accept-reject-buttons-like-macos|Windows notifications now have accept/reject buttons like MacOS]] · Change
 - 2026-01-22 · <span class="tl-product tl-p16">**GitHub Copilot CLI**</span> · [[Changes/GitHub Copilot CLI/2026-01-22-add-msi-installer-for-windows|Add MSI installer for Windows]] · Change
 - 2026-01-22 · <span class="tl-product tl-p30">**OpenCode**</span> · [[Changes/OpenCode/2026-01-22-30-mobile-and-desktop-changes-in-v1-1-32|30 Mobile and Desktop changes in v1.1.32]] · Digest
 - 2026-01-22 · <span class="tl-product tl-p30">**OpenCode**</span> · [[Changes/OpenCode/2026-01-22-3-mobile-and-desktop-changes-in-v1-1-31|3 Mobile and Desktop changes in v1.1.31]] · Digest
@@ -857,14 +865,12 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 </details>
 
 <details class="disclosure">
-<summary>2025 · 155 entries (Aider 1 · AnythingLLM 5 · ChatGPT 11 · Claude 2 · Cline 3 · Codex CLI 18 · Descript 7 · Devin 1 · Dify 3 · ElevenLabs 9 · Gemini 3 · Gemini CLI 9 · GitHub Copilot CLI 4 · HeyGen 1 · LM Studio 4 · Lovable 3 · Midjourney 2 · Notion 5 · Ollama 14 · Open WebUI 8 · OpenCode 8 · OpenHands 2 · Raycast 13 · Replit 13 · Suno 2 · Superwhisper 2 · Windsurf 1 · v0 1)</summary>
+<summary>2025 · 141 entries (Aider 1 · AnythingLLM 5 · ChatGPT 11 · Claude 1 · Cline 3 · Codex CLI 18 · Descript 6 · Devin 1 · Dify 3 · ElevenLabs 4 · Gemini 3 · Gemini CLI 9 · GitHub Copilot CLI 4 · LM Studio 4 · Lovable 3 · Midjourney 2 · Notion 5 · Ollama 13 · Open WebUI 8 · OpenCode 8 · OpenHands 2 · Raycast 11 · Replit 11 · Suno 2 · Superwhisper 1 · Windsurf 1 · v0 1)</summary>
 
 **2025-12**
 
-- 2025-12-15 · <span class="tl-product tl-p12">**ElevenLabs**</span> · [[Changes/ElevenLabs/2025-12-15-android-sdk|Android SDK]] · Launch
 - 2025-12-10 · <span class="tl-product tl-p22">**Lovable**</span> · [[Changes/Lovable/2025-12-10-chat-suggestions-on-mobile|Chat suggestions on mobile]] · Launch
 - 2025-12-08 · <span class="tl-product tl-p12">**ElevenLabs**</span> · [[Changes/ElevenLabs/2025-12-08-android-sdk|Android SDK]] · Launch
-- 2025-12-08 · <span class="tl-product tl-p12">**ElevenLabs**</span> · [[Changes/ElevenLabs/2025-12-08-ios-sdk|iOS SDK]] · Launch
 
 **2025-11**
 
@@ -872,9 +878,6 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 - 2025-11-27 · <span class="tl-product tl-p12">**ElevenLabs**</span> · [[Changes/ElevenLabs/2025-11-27-react|React]] · Launch
 - 2025-11-21 · <span class="tl-product tl-p10">**Devin**</span> · [[Changes/Devin/2025-11-21-mobile-wiki-improvements|Mobile Wiki Improvements]] · Launch
 - 2025-11-20 · <span class="tl-product tl-p14">**Gemini**</span> · [[Changes/Gemini/2025-11-20-drive-with-gemini-in-android-auto|Drive with Gemini in Android Auto]] · Launch
-- 2025-11-12 · <span class="tl-product tl-p12">**ElevenLabs**</span> · [[Changes/ElevenLabs/2025-11-12-android-sdk|Android SDK]] · Launch
-- 2025-11-05 · <span class="tl-product tl-p12">**ElevenLabs**</span> · [[Changes/ElevenLabs/2025-11-05-android-sdk|Android SDK]] · Launch
-- 2025-11-05 · <span class="tl-product tl-p12">**ElevenLabs**</span> · [[Changes/ElevenLabs/2025-11-05-ios-sdk|iOS SDK]] · Launch
 - 2025-11-05 · <span class="tl-product tl-p22">**Lovable**</span> · [[Changes/Lovable/2025-11-05-desktop-notifications|Desktop notifications]] · Launch
 
 **2025-10**
@@ -884,9 +887,6 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 
 **2025-09**
 
-- 2025-09-29 · <span class="tl-product tl-p4">**Claude**</span> · [[Changes/Claude/2025-09-29-creating-and-editing-files-with-claude-for-pro-plans-and-mobile|Creating and editing files with Claude for Pro plans and mobile]] · Launch
-- 2025-09-23 · <span class="tl-product tl-p37">**Superwhisper**</span> · [[Changes/Superwhisper/2025-09-23-macos-26-design-ultra-translation-updates|macOS 26 Design & Ultra Translation Updates]] · Launch
-- 2025-09-15 · <span class="tl-product tl-p33">**Raycast**</span> · [[Changes/Raycast/2025-09-15-macos-tahoe-ready|macOS Tahoe Ready]] · Launch
 - 2025-09-15 · <span class="tl-product tl-p37">**Superwhisper**</span> · [[Changes/Superwhisper/2025-09-15-tahoe-icon-claude-improvements|Tahoe Icon & Claude Improvements]] · Launch
 - 2025-09-12 · <span class="tl-product tl-p33">**Raycast**</span> · [[Changes/Raycast/2025-09-12-you-can-now-use-raycast-with-new-liquid-glass-design-on-ios-26|Use Raycast with new Liquid Glass design on iOS 26]] · Change
 - 2025-09-03 · <span class="tl-product tl-p4">**Claude**</span> · [[Changes/Claude/2025-09-03-location-maps-and-calendar-access-on-claude-for-ios-and-android|Location, maps, and calendar access on Claude for iOS and Android]] · Launch
@@ -904,13 +904,11 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 - 2025-07-31 · <span class="tl-product tl-p9">**Descript**</span> · [[Changes/Descript/2025-07-31-screen-recorder-desktop-shortcut|Screen Recorder desktop shortcut]] · Launch
 - 2025-07-18 · <span class="tl-product tl-p34">**Replit**</span> · [[Changes/Replit/2025-07-18-mobile-push-notifications-for-usage-alerts|Mobile push notifications for usage alerts]] · Launch
 - 2025-07-16 · <span class="tl-product tl-p3">**ChatGPT**</span> · [[Changes/ChatGPT/2025-07-16-record-mode-is-now-available-to-chatgpt-plus-users-globally-in-the-macos-desktop|Record mode is now available to ChatGPT Plus users globally in the macOS desktop app]] · Expansion
-- 2025-07-15 · <span class="tl-product tl-p9">**Descript**</span> · [[Changes/Descript/2025-07-15-new-in-labs-upload-from-mobile|New in Labs—Upload from Mobile]] · Launch
 - 2025-07-10 · <span class="tl-product tl-p26">**Notion**</span> · [[Changes/Notion/2025-07-10-lots-of-improvements|Lots of improvements!]] · Launch
 - 2025-07-02 · <span class="tl-product tl-p27">**Ollama**</span> · [[Changes/Ollama/2025-07-02-a-new-version-of-ollama-s-macos-and-windows-applications-are-now-available-new-i|A new version of Ollama's macOS and Windows applications are now available]] · Launch
 
 **2025-06**
 
-- 2025-06-27 · <span class="tl-product tl-p27">**Ollama**</span> · [[Changes/Ollama/2025-06-27-a-new-version-of-ollama-s-macos-and-windows-applications-are-now-available-new-i|A new version of Ollama's macOS and Windows applications are now available]] · Launch
 - 2025-06-27 · <span class="tl-product tl-p34">**Replit**</span> · [[Changes/Replit/2025-06-27-new-app-store-screenshots|New App Store screenshots]] · Launch
 - 2025-06-25 · <span class="tl-product tl-p9">**Descript**</span> · [[Changes/Descript/2025-06-25-screen-recorder-on-windows|Screen recorder on Windows]] · Launch
 - 2025-06-17 · <span class="tl-product tl-p33">**Raycast**</span> · [[Changes/Raycast/2025-06-17-misc-content-is-now-available-in-spotlight-search-you-can-now-search-for-your-fr|Misc : Content is now available in Spotlight search]] · Launch
@@ -922,10 +920,6 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 - 2025-05-30 · <span class="tl-product tl-p34">**Replit**</span> · [[Changes/Replit/2025-05-30-ios-app-payment-support|iOS app payment support]] · Launch
 - 2025-05-06 · <span class="tl-product tl-p9">**Descript**</span> · [[Changes/Descript/2025-05-06-screen-recorder-updates|Screen recorder updates]] · Launch
 
-**2025-04**
-
-- 2025-04-30 · <span class="tl-product tl-p33">**Raycast**</span> · [[Changes/Raycast/2025-04-30-raycast-for-ios-is-here|Raycast for iOS is here]] · Launch
-
 **2025-03**
 
 - 2025-03-07 · <span class="tl-product tl-p34">**Replit**</span> · [[Changes/Replit/2025-03-07-mobile-app-webview-improvements|Mobile App Webview improvements]] · Launch
@@ -935,8 +929,6 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 **2025-02**
 
 - 2025-02-21 · <span class="tl-product tl-p34">**Replit**</span> · [[Changes/Replit/2025-02-21-replit-expo|Replit 🤝 Expo]] · Launch
-- 2025-02-14 · <span class="tl-product tl-p34">**Replit**</span> · [[Changes/Replit/2025-02-14-mobile-development|Mobile development]] · Launch
-- 2025-02-07 · <span class="tl-product tl-p34">**Replit**</span> · [[Changes/Replit/2025-02-07-replit-mobile|Replit Mobile]] · Launch
 
 **2025-01**
 
@@ -946,7 +938,7 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 - 2025-01-06 · <span class="tl-product tl-p21">**LM Studio**</span> · [[Changes/LM Studio/2025-01-06-new-and-improved-installer|New and improved installer]] · Launch
 
 <details class="disclosure">
-<summary>Fixes, digests and other changes · 105 (Aider 1 · AnythingLLM 5 · ChatGPT 10 · Cline 3 · Codex CLI 18 · Descript 2 · Dify 3 · ElevenLabs 1 · Gemini CLI 9 · GitHub Copilot CLI 4 · HeyGen 1 · LM Studio 3 · Lovable 1 · Midjourney 1 · Notion 2 · Ollama 10 · Open WebUI 8 · OpenCode 8 · OpenHands 2 · Raycast 9 · Suno 2 · Windsurf 1 · v0 1)</summary>
+<summary>Fixes, digests and other changes · 104 (Aider 1 · AnythingLLM 5 · ChatGPT 10 · Cline 3 · Codex CLI 18 · Descript 2 · Dify 3 · ElevenLabs 1 · Gemini CLI 9 · GitHub Copilot CLI 4 · LM Studio 3 · Lovable 1 · Midjourney 1 · Notion 2 · Ollama 10 · Open WebUI 8 · OpenCode 8 · OpenHands 2 · Raycast 9 · Suno 2 · Windsurf 1 · v0 1)</summary>
 
 **2025-12**
 
@@ -967,7 +959,6 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 
 **2025-11**
 
-- 2025-11-30 · <span class="tl-product tl-p19">**HeyGen**</span> · [[Changes/HeyGen/2025-11-30-for-course-creators-coaches-and-anyone-who-needs-to-move-fast-the-android-app-pu|For course creators, coaches, and anyone who needs to move fast, the Android app…]] · Change
 - 2025-11-27 · <span class="tl-product tl-p33">**Raycast**</span> · [[Changes/Raycast/2025-11-27-import-settings-data-you-can-now-import-your-settings-and-data-from-macos-in-win|Import Settings & Data : You can now import your settings and data from macOS in Windows]] · Change
 - 2025-11-27 · <span class="tl-product tl-p33">**Raycast**</span> · [[Changes/Raycast/2025-11-27-we-re-live-today-we-re-making-raycast-for-windows-available-for-everyone-while-w|We’re live! Today, we’re making Raycast for Windows available for everyone]] · Change
 - 2025-11-26 · <span class="tl-product tl-p15">**Gemini CLI**</span> · [[Changes/Gemini CLI/2025-11-26-improve-pty-resize-error-handling-for-windows-by-galz10-in-https-github-com-goog|Improve pty resize error handling for Windows]] · Change
@@ -1094,11 +1085,11 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 </details>
 
 <details class="disclosure">
-<summary>2024 · 66 entries (Aider 5 · AnythingLLM 2 · ChatGPT 2 · Descript 8 · Devin 3 · Dify 4 · Gemini 5 · Midjourney 1 · Notion 5 · Ollama 8 · Open WebUI 8 · OpenHands 2 · Raycast 6 · Runway 1 · Suno 5 · Superwhisper 1)</summary>
+<summary>2024 · 62 entries (Aider 4 · AnythingLLM 2 · ChatGPT 1 · Descript 5 · Devin 3 · Dify 4 · Gemini 5 · Midjourney 1 · Notion 5 · Ollama 8 · Open WebUI 8 · OpenHands 2 · Raycast 6 · Replit 1 · Runway 1 · Suno 5 · Superwhisper 1)</summary>
 
 **2024-12**
 
-- 2024-12-10 · <span class="tl-product tl-p9">**Descript**</span> · [[Changes/Descript/2024-12-10-new-desktop-experience|New Desktop experience]] · Launch
+- 2024-12-27 · <span class="tl-product tl-p34">**Replit**</span> · [[Changes/Replit/2024-12-27-replit-teams-updates|Replit Teams updates]] · Launch
 - 2024-12-06 · <span class="tl-product tl-p36">**Suno**</span> · [[Changes/Suno/2024-12-06-exciting-news-try-v4-for-free-when-you-download-the-mobile-app-now-available-on|Exciting news!]] · Change
 - 2024-12-05 · <span class="tl-product tl-p26">**Notion**</span> · [[Changes/Notion/2024-12-05-capture-notes-with-new-ios-shortcuts|Capture notes with new iOS shortcuts]] · Launch
 
@@ -1113,7 +1104,6 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 **2024-08**
 
 - 2024-08-26 · <span class="tl-product tl-p14">**Gemini**</span> · [[Changes/Gemini/2024-08-26-contextual-and-convenient-help-from-gemini|Contextual and convenient help from Gemini]] · Launch
-- 2024-08-14 · <span class="tl-product tl-p9">**Descript**</span> · [[Changes/Descript/2024-08-14-flatten-tracks-on-web-and-desktop-preview|Flatten Tracks on Web and Desktop preview]] · Launch
 
 **2024-07**
 
@@ -1149,21 +1139,18 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 - 2024-02-26 · <span class="tl-product tl-p26">**Notion**</span> · [[Changes/Notion/2024-02-26-take-actions-from-mobile-notifications|Take actions from mobile notifications]] · Launch
 - 2024-02-20 · <span class="tl-product tl-p9">**Descript**</span> · [[Changes/Descript/2024-02-20-quick-recorder-issues-when-using-screen-time-on-macos|Quick Recorder issues when using Screen Time on MacOS]] · Launch
 - 2024-02-14 · <span class="tl-product tl-p27">**Ollama**</span> · [[Changes/Ollama/2024-02-14-ollama-on-windows-is-now-available-in-preview|Ollama on Windows is now available in preview]] · Launch
-- 2024-02-05 · <span class="tl-product tl-p9">**Descript**</span> · [[Changes/Descript/2024-02-05-quick-recorder-gets-a-major-upgrade-on-macos|Quick Recorder gets a major upgrade on MacOS]] · Launch
 
 <details class="disclosure">
-<summary>Fixes, digests and other changes · 41 (Aider 5 · AnythingLLM 2 · ChatGPT 2 · Dify 4 · Midjourney 1 · Ollama 7 · Open WebUI 8 · OpenHands 2 · Raycast 4 · Runway 1 · Suno 4 · Superwhisper 1)</summary>
+<summary>Fixes, digests and other changes · 39 (Aider 4 · AnythingLLM 2 · ChatGPT 1 · Dify 4 · Midjourney 1 · Ollama 7 · Open WebUI 8 · OpenHands 2 · Raycast 4 · Runway 1 · Suno 4 · Superwhisper 1)</summary>
 
 **2024-12**
 
-- 2024-12-26 · <span class="tl-product tl-p1">**Aider**</span> · [[Changes/Aider/2024-12-26-improved-environment-variable-setup-messages-on-windows|Improved environment variable setup messages on Windows]] · Change
 - 2024-12-12 · <span class="tl-product tl-p31">**OpenHands**</span> · [[Changes/OpenHands/2024-12-12-make-layout-responsive-for-mobile-devices-by-tofarr-in-https-github-com-all-hand|Make layout responsive for mobile devices]] · Change
 - 2024-12-06 · <span class="tl-product tl-p36">**Suno**</span> · [[Changes/Suno/2024-12-06-this-is-the-first-version-of-suno-for-android-we-wanted-to-get-it-into-your-hand|This is the first version of Suno for Android]] · Change
 
 **2024-11**
 
 - 2024-11-25 · <span class="tl-product tl-p35">**Runway**</span> · [[Changes/Runway/2024-11-25-use-act-one-in-the-runway-ios-mobile-app-to-generate-expressive-character-perfor|Act-One in iOS]] · Change
-- 2024-11-22 · <span class="tl-product tl-p3">**ChatGPT**</span> · [[Changes/ChatGPT/2024-11-22-improved-mobile-web-experience|Improved Mobile Web Experience]] · Change
 - 2024-11-19 · <span class="tl-product tl-p3">**ChatGPT**</span> · [[Changes/ChatGPT/2024-11-19-starting-today-we-re-beginning-to-roll-out-advanced-voice-mode-on-web-already-av-3d4db6|Advanced Voice for ChatGPT Web]] · Change
 - 2024-11-07 · <span class="tl-product tl-p36">**Suno**</span> · [[Changes/Suno/2024-11-07-the-wait-is-almost-over-we-re-thrilled-to-announce-that-suno-is-coming-to-androi|Suno on Android is finally open to pre-registration!]] · Change
 - 2024-11-06 · <span class="tl-product tl-p33">**Raycast**</span> · [[Changes/Raycast/2024-11-06-misc-addressed-the-issue-with-macos-sequoia-15-0-beta-1-to-4-and-15-1-beta-1-whe|Misc: Addressed the issue with macOS Sequoia 15.0 Beta 1 to 4 and 15.1 Beta 1, where…]] · Change
@@ -1236,15 +1223,11 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 </details>
 
 <details class="disclosure">
-<summary>2023 · 19 entries (Aider 4 · ChatGPT 4 · Cursor 1 · Descript 2 · Dify 1 · Notion 2 · Ollama 2 · Raycast 1 · Superwhisper 2)</summary>
+<summary>2023 · 17 entries (Aider 4 · ChatGPT 3 · Cursor 1 · Descript 1 · Dify 1 · Notion 2 · Ollama 2 · Raycast 1 · Superwhisper 2)</summary>
 
 **2023-10**
 
 - 2023-10-16 · <span class="tl-product tl-p9">**Descript**</span> · [[Changes/Descript/2023-10-16-simplified-script-tools|Simplified Script tools]] · Launch
-
-**2023-09**
-
-- 2023-09-18 · <span class="tl-product tl-p9">**Descript**</span> · [[Changes/Descript/2023-09-18-new-add-layer-panel|New add layer panel]] · Launch
 
 **2023-07**
 
@@ -1253,7 +1236,6 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 **2023-05**
 
 - 2023-05-24 · <span class="tl-product tl-p3">**ChatGPT**</span> · [[Changes/ChatGPT/2023-05-24-good-news-we-re-expanding-availability-of-the-chatgpt-app-for-ios-to-more-countr-1a3e7f|ChatGPT app for iOS in more countries]] · Launch
-- 2023-05-24 · <span class="tl-product tl-p3">**ChatGPT**</span> · [[Changes/ChatGPT/2023-05-24-you-can-now-disable-your-chat-history-on-ios-conversations-started-on-your-devic|Disable chat history on iOS]] · Launch
 
 **2023-03**
 
@@ -1304,16 +1286,10 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 </details>
 
 <details class="disclosure">
-<summary>2022 · 10 entries (Descript 1 · Notion 5 · Raycast 4)</summary>
-
-**2022-12**
-
-- 2022-12-15 · <span class="tl-product tl-p26">**Notion**</span> · [[Changes/Notion/2022-12-15-tabs-in-your-desktop-app|Tabs in your desktop app]] · Launch
-- 2022-12-15 · <span class="tl-product tl-p26">**Notion**</span> · [[Changes/Notion/2022-12-15-always-open-links-in-your-desktop-app|Always open links in your desktop app]] · Launch
+<summary>2022 · 7 entries (Descript 1 · Notion 3 · Raycast 3)</summary>
 
 **2022-11**
 
-- 2022-11-23 · <span class="tl-product tl-p33">**Raycast**</span> · [[Changes/Raycast/2022-11-23-macos-shortcuts-improvements|macOS Shortcuts Improvements]] · Launch
 - 2022-11-17 · <span class="tl-product tl-p26">**Notion**</span> · [[Changes/Notion/2022-11-17-jump-to-your-recently-viewed-pages-on-mobile|Jump to your recently viewed pages on mobile]] · Launch
 
 **2022-10**
@@ -1348,7 +1324,7 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 </details>
 
 <details class="disclosure">
-<summary>2021 · 23 entries (Descript 5 · Notion 14 · Raycast 4)</summary>
+<summary>2021 · 18 entries (Descript 4 · Notion 11 · Raycast 3)</summary>
 
 **2021-12**
 
@@ -1356,24 +1332,14 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 - 2021-12-21 · <span class="tl-product tl-p9">**Descript**</span> · [[Changes/Descript/2021-12-21-webcam-recording-now-supported-on-windows-early-access-feature|Webcam recording now supported on Windows (early access feature)]] · Launch
 - 2021-12-21 · <span class="tl-product tl-p9">**Descript**</span> · [[Changes/Descript/2021-12-21-video-recordings-now-upload-while-recording-on-macos|Video recordings now upload while recording on macOS]] · Launch
 
-**2021-11**
-
-- 2021-11-16 · <span class="tl-product tl-p9">**Descript**</span> · [[Changes/Descript/2021-11-16-pause-screen-recordings-on-macos|Pause screen recordings on macOS]] · Launch
-
 **2021-10**
 
 - 2021-10-12 · <span class="tl-product tl-p26">**Notion**</span> · [[Changes/Notion/2021-10-12-notion-is-now-available-in-japanese|Notion is now available in Japanese]] · Launch
 
 **2021-09**
 
-- 2021-09-23 · <span class="tl-product tl-p33">**Raycast**</span> · [[Changes/Raycast/2021-09-23-macos-shortcuts|macOS Shortcuts]] · Launch
 - 2021-09-21 · <span class="tl-product tl-p26">**Notion**</span> · [[Changes/Notion/2021-09-21-create-siri-shortcuts-to-your-notion-pages|Create Siri Shortcuts to your Notion pages]] · Launch
-- 2021-09-21 · <span class="tl-product tl-p26">**Notion**</span> · [[Changes/Notion/2021-09-21-find-your-notion-pages-in-search-on-iphone-ipad|Find your Notion pages in Search on iPhone & iPad]] · Launch
 - 2021-09-08 · <span class="tl-product tl-p9">**Descript**</span> · [[Changes/Descript/2021-09-08-paste-attributes|Paste Attributes]] · Launch
-
-**2021-07**
-
-- 2021-07-14 · <span class="tl-product tl-p26">**Notion**</span> · [[Changes/Notion/2021-07-14-brand-new-formatting-toolbar-on-ios-android|Brand new formatting toolbar on iOS & Android]] · Launch
 
 **2021-03**
 
@@ -1381,7 +1347,7 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 - 2021-03-23 · <span class="tl-product tl-p26">**Notion**</span> · [[Changes/Notion/2021-03-23-widgets-shortcuts-for-android|Widgets & shortcuts for Android 🤖]] · Launch
 
 <details class="disclosure">
-<summary>Fixes, digests and other changes · 11 (Descript 1 · Notion 7 · Raycast 3)</summary>
+<summary>Fixes, digests and other changes · 10 (Descript 1 · Notion 6 · Raycast 3)</summary>
 
 **2021-12**
 
@@ -1395,10 +1361,6 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 
 - 2021-10-19 · <span class="tl-product tl-p26">**Notion**</span> · [[Changes/Notion/2021-10-19-better-comments-on-mobile|Better comments on mobile]] · Change
 - 2021-10-12 · <span class="tl-product tl-p26">**Notion**</span> · [[Changes/Notion/2021-10-12-the-ios-android-apps-now-include-pinch-to-zoom-support-for-images|The iOS & Android apps now include pinch-to-zoom support for images]] · Change
-
-**2021-09**
-
-- 2021-09-08 · <span class="tl-product tl-p26">**Notion**</span> · [[Changes/Notion/2021-09-08-on-ios-you-can-now-close-your-mobile-keyboard-by-swiping-it-down|On iOS, you can now close your mobile keyboard by swiping it down]] · Change
 
 **2021-07**
 
@@ -1426,15 +1388,11 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 </details>
 
 <details class="disclosure">
-<summary>2020 · 20 entries (Descript 3 · Notion 11 · Raycast 6)</summary>
+<summary>2020 · 19 entries (Descript 3 · Notion 10 · Raycast 6)</summary>
 
 **2020-12**
 
 - 2020-12-02 · <span class="tl-product tl-p26">**Notion**</span> · [[Changes/Notion/2020-12-02-mac-app-for-apple-silicon|Mac App for Apple Silicon 💻]] · Launch
-
-**2020-11**
-
-- 2020-11-24 · <span class="tl-product tl-p26">**Notion**</span> · [[Changes/Notion/2020-11-24-new-widgets-for-ios-14|New widgets for iOS 14 📌]] · Launch
 
 **2020-10**
 
@@ -1502,4 +1460,6 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 </details>
 
 </div>
+
+</details>
 <!-- chronolog:end -->

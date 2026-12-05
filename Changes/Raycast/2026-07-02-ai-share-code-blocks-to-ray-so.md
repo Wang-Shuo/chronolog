@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 0106abf49700e07a07c265599da99d0116c5016152136074e50609cdccd7f5f6
+machine_hash: 3539bf8ef868bcb869ff9ced8d76b272b01f84a52ae4e530c7640ad631c7ce68
 product: raycast
 product_name: Raycast
 record:
@@ -57,6 +57,8 @@ type: change
 # AI : Share code blocks to ray.so
 
 **Raycast** · 2026-07-02 · [[Themes/collaboration|Collaboration]] · [Official source](https://www.raycast.com/changelog/ios/1-3-1) · from [[Releases/Raycast/raycast-2026-07-02-ios-1-3-1-1fd5db44|Raycast ios 1.3.1]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -84,7 +86,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
+- Earliest classified record in the tracked set (unreviewed): 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

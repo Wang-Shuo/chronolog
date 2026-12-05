@@ -1,30 +1,20 @@
 ---
 card_id: gemini-cli-2025-08-14-6d23eb
 date: '2025-08-14'
-description: 'Gemini CLI · 2025-08-14 · Context Window: 6 changes in Release v0.1.21
+description: 'Gemini CLI · 2025-08-14 · Other changes: 6 changes in Release v0.1.21
   — bug(ux): update context percentage when /clear command is run by @nsalerni in…'
-diffusion:
-  first_in_tracked: '[[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click
-    to select a range]]'
-  inference: No adoption, equivalence, or causation claim.
-  lag_days: 2157
-  relation: same-theme-chronology
-  role: later-observed
-  scope: tracked-products-only
-  theme: context-window
-  tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: de25afbd772649ca8a5d6594e9d4829f2713af64f8b9e5bc62bc1c59c56211bd
+machine_hash: 8f63a0581d7b7b9a3161f9eb4f259352dcc740ca12fa8b88586219b2db2aeea0
 product: gemini-cli
 product_name: Gemini CLI
 record:
   card_id: gemini-cli-2025-08-14-6d23eb
   comparison: ''
   date: '2025-08-14'
-  description: 'Gemini CLI — Release v0.1.21: 6 Context Window changes'
+  description: 'Gemini CLI — Release v0.1.21: 6 other changes'
   evidence:
   - quote: 'bug(ux): update context percentage when /clear command is run by @nsalerni
       in https://github.com/google-gemini/gemini-cli/pull/4162'
@@ -51,27 +41,22 @@ record:
   slug: 6-context-window-changes-in-v0-1-21
   source_release: gemini-cli-2025-08-14-v0-1-21-github-239867721-f576cbaa
   source_type: github_releases
-  theme: context-window
-  title: 6 Context Window changes in v0.1.21
+  theme: uncategorized
+  theme_resolution: semantic-boundary-review-v1
+  theme_review_reason: semantic boundary requires source-context review
+  title: 6 other changes in v0.1.21
   type: change
-related_changes:
-- '[[Changes/Gemini CLI/2025-08-12-3-context-window-changes-in-v0-1-19|3 Context Window
-  changes in v0.1.19]]'
-- '[[Changes/Cline/2025-08-13-5-context-window-changes-in-v3-24-0|5 Context Window
-  changes in v3.24.0]]'
-- '[[Changes/OpenHands/2025-08-13-2-context-window-changes-in-0-52-0|2 Context Window
-  changes in 0.52.0]]'
 source_release: '[[Releases/Gemini CLI/gemini-cli-2025-08-14-v0-1-21-github-239867721-f576cbaa|gemini-cli-2025-08-14-v0-1-21-github-239867721-f576cbaa]]'
 source_type: github_releases
-theme: context-window
-title: 6 Context Window changes in v0.1.21
+theme: uncategorized
+title: 6 other changes in v0.1.21
 type: change
 ---
 
 <!-- chronolog:begin region="header" -->
-# 6 Context Window changes in v0.1.21
+# 6 other changes in v0.1.21
 
-**Gemini CLI** · 2025-08-14 · [[Themes/context-window|Context Window]] · Digest · [Official source](https://github.com/google-gemini/gemini-cli/releases/tag/v0.1.21) · from [[Releases/Gemini CLI/gemini-cli-2025-08-14-v0-1-21-github-239867721-f576cbaa|Release v0.1.21]]
+**Gemini CLI** · 2025-08-14 · Other changes · Digest · [Official source](https://github.com/google-gemini/gemini-cli/releases/tag/v0.1.21) · from [[Releases/Gemini CLI/gemini-cli-2025-08-14-v0-1-21-github-239867721-f576cbaa|Release v0.1.21]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -108,21 +93,16 @@ Source: https://github.com/google-gemini/gemini-cli/releases/tag/v0.1.21
 - [[Changes/Gemini CLI/2025-08-14-7-account-and-access-changes-in-v0-1-21|7 Account and Access changes in v0.1.21]] · Account and Access
 - [[Changes/Gemini CLI/2025-08-14-7-safety-and-privacy-changes-in-v0-1-21|7 Safety and Privacy changes in v0.1.21]] · Safety and Privacy
 - [[Changes/Gemini CLI/2025-08-14-35-editor-experience-changes-in-v0-1-21|35 Editor Experience changes in v0.1.21]] · Editor Experience
-- [[Changes/Gemini CLI/2025-08-14-28-model-support-changes-in-v0-1-21|28 Model Support changes in v0.1.21]] · Model Support
 - [[Changes/Gemini CLI/2025-08-14-181-other-changes-in-v0-1-21|181 other changes in v0.1.21]] · Other changes
+- [[Changes/Gemini CLI/2025-08-14-28-model-support-changes-in-v0-1-21|28 other changes in v0.1.21]] · Other changes
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Context Window
 
-- Earlier: 2025-08-13 · OpenHands · [[Changes/OpenHands/2025-08-13-2-context-window-changes-in-0-52-0|2 Context Window changes in 0.52.0]]
-- Later: 2025-08-15 · AnythingLLM · [[Changes/AnythingLLM/2025-08-15-3-context-window-changes-in-v1-8-5|3 Context Window changes in v1.8.5]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
-## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

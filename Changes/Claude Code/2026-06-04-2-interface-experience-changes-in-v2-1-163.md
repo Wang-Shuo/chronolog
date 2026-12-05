@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 87d928a2b06c8177b4e5bb8556c29091bdad5600ebe618e9a8267ff4a69273bd
+machine_hash: a186d538eb92324c5181e35723bb8f29edd4bba16d1115057fbd9c568ff40145
 product: claude-code
 product_name: Claude Code
 record:
@@ -44,8 +44,8 @@ record:
   title: 2 Interface Experience changes in v2.1.163
   type: change
 related_changes:
-- '[[Changes/Krea/2026-06-03-ideogram-v4-0-is-now-available-in-krea|Ideogram v4.0
-  is now available in Krea]]'
+- '[[Changes/Raycast/2026-06-03-file-search-added-open-in-finder-command-when-entering-a-file-path-in-the-root-s|File
+  Search : Added “Open In Finder” command when entering a file path in the root search]]'
 - '[[Changes/Raycast/2026-06-03-emoji-picker-search-screenshots-add-zoom-support-to-customize-grid-size|Emoji
   Picker & Search Screenshots: Add zoom support to customize grid size]]'
 - '[[Changes/Raycast/2026-06-03-2-interface-experience-changes-in-raycast-windows-0-62|2
@@ -61,6 +61,8 @@ type: change
 # 2 Interface Experience changes in v2.1.163
 
 **Claude Code** · 2026-06-04 · [[Themes/interface-experience|Interface Experience]] · Digest · [Official source](https://github.com/anthropics/claude-code/releases/tag/v2.1.163) · from [[Releases/Claude Code/claude-code-2026-06-04-v2-1-163-github-334509318-c6b9f988|v2.1.163]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -95,7 +97,7 @@ Source: https://github.com/anthropics/claude-code/releases/tag/v2.1.163
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

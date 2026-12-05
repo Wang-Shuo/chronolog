@@ -1,23 +1,23 @@
 ---
 card_id: opencode-2026-02-20-f3c228
 date: '2026-02-20'
-description: 'OpenCode · 2026-02-20 · Agent Mode: Core Remove User-Agent header assertion
-  from LLM test to fix failing test'
+description: 'OpenCode · 2026-02-20 · Reliability and Performance: Core Remove User-Agent
+  header assertion from LLM test to fix failing test'
 diffusion:
-  first_in_tracked: '[[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents,
-    new docs]]'
+  first_in_tracked: '[[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening
+    Projects is now much faster]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 960
+  lag_days: 2650
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
-  theme: agent-mode
+  theme: reliability-performance
   tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: change
-machine_hash: 266a1ea1850dad0a3a98a5756b6dbe07db2155d249aef7f440eaf298cb4aeb8f
+machine_hash: f54352f2415bd98fc36e5284b28a63443714a93b41fe071b33f0f7e913353dc8
 product: opencode
 product_name: OpenCode
 record:
@@ -39,29 +39,20 @@ record:
   slug: core-remove-user-agent-header-assertion-from-llm-test-to-fix-failing-test
   source_release: opencode-2026-02-20-v1-2-10-a71ccd57
   source_type: opencode_changelog
-  theme: agent-mode
-  theme_matches:
-  - matched_terms:
-    - agent
-    score: 50
-    theme: agent-mode
-  - matched_terms:
-    - llm
-    score: 50
-    theme: model-support
-  theme_resolution: manual-semantic-rule-v1
+  theme: reliability-performance
+  theme_resolution: semantic-boundary-review-v1
   title: Core Remove User-Agent header assertion from LLM test to fix failing test
   type: change
 related_changes:
-- '[[Changes/GitHub Copilot CLI/2026-02-19-3-agent-mode-changes-in-v0-0-412|3 Agent
-  Mode changes in v0.0.412]]'
-- '[[Changes/OpenCode/2026-02-19-core-migrate-agent-ts-from-bun-file-to-filesystem-module|Core
-  Migrate agent.ts from Bun.file() to Filesystem module]]'
-- '[[Changes/Claude Code/2026-02-20-2-agent-mode-changes-in-v2-1-50|2 Agent Mode changes
-  in v2.1.50]]'
+- '[[Changes/Claude Code/2026-02-20-3-reliability-and-performance-changes-in-v2-1-50|3
+  Reliability and Performance changes in v2.1.50]]'
+- '[[Changes/Devin/2026-02-20-various-bug-fixes-and-performance-improvements-across-the-platform|Various
+  bug fixes and performance improvements across the platform]]'
+- '[[Changes/GitHub Copilot CLI/2026-02-20-improve-code-search-speed-in-large-repos|Improve
+  code search speed in large repos]]'
 source_release: '[[Releases/OpenCode/opencode-2026-02-20-v1-2-10-a71ccd57|opencode-2026-02-20-v1-2-10-a71ccd57]]'
 source_type: opencode_changelog
-theme: agent-mode
+theme: reliability-performance
 title: Core Remove User-Agent header assertion from LLM test to fix failing test
 type: change
 ---
@@ -69,7 +60,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # Core Remove User-Agent header assertion from LLM test to fix failing test
 
-**OpenCode** · 2026-02-20 · [[Themes/agent-mode|Agent Mode]] · [Official source](https://opencode.ai/changelog/v1.2.10) · from [[Releases/OpenCode/opencode-2026-02-20-v1-2-10-a71ccd57|v1.2.10 + 1]]
+**OpenCode** · 2026-02-20 · [[Themes/reliability-performance|Reliability and Performance]] · [Official source](https://opencode.ai/changelog/v1.2.10) · from [[Releases/OpenCode/opencode-2026-02-20-v1-2-10-a71ccd57|v1.2.10 + 1]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -89,16 +82,16 @@ type: change
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Agent Mode
+## Nearby in Reliability and Performance
 
-- Earlier: 2026-02-20 · Claude Code · [[Changes/Claude Code/2026-02-20-2-agent-mode-changes-in-v2-1-50|2 Agent Mode changes in v2.1.50]]
-- Later: 2026-02-20 · Replit · [[Changes/Replit/2026-02-20-production-deployment-logs-access|Production deployment logs access]]
+- Earlier: 2026-02-20 · GitHub Copilot CLI · [[Changes/GitHub Copilot CLI/2026-02-20-improve-code-search-speed-in-large-repos|Improve code search speed in large repos]]
+- Later: 2026-02-21 · Ollama · [[Changes/Ollama/2026-02-21-improved-tokenizer-performance|Improved tokenizer performance]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

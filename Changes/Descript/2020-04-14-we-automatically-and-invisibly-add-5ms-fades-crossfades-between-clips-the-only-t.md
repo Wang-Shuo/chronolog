@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: a83929fa3ee41243a2df15375d8891e19b0fabe4bd80ea7e30ce3ec75cea2db4
+machine_hash: 9d68814e6aec8759a624d512b3a3ce6ac7f2e91f6fc2b0ab5a79869ad6fe7ba7
 product: descript
 product_name: Descript
 record:
@@ -44,10 +44,10 @@ record:
   title: We automatically (and invisibly) add 5ms fades/crossfades between clips
   type: change
 related_changes:
-- '[[Changes/Descript/2019-10-14-to-edit-the-speaker-label-on-a-single-paragraph-hold-shift-and-press-enter-or-sh|Hold
-  Shift to add Speaker Label to just one paragraph]]'
 - '[[Changes/Descript/2019-11-10-now-you-ll-have-all-the-convenience-of-the-wordbar-when-working-in-sequences-mak|Words
   now appear in transcribed Clips inside the Sequencer]]'
+- '[[Changes/Descript/2019-12-18-makes-it-easier-to-work-with-music-at-the-top-of-a-composition|Drag
+  pinned tracks into negative time -]]'
 - '[[Changes/Notion/2020-04-07-2-editor-experience-changes-in-better-ipad-app|2 Editor
   Experience changes in Better iPad app]]'
 source_release: '[[Releases/Descript/descript-2020-04-14-5e954efe547d220f5c850bff-152e903e|descript-2020-04-14-5e954efe547d220f5c850bff-152e903e]]'
@@ -61,6 +61,8 @@ type: change
 # We automatically (and invisibly) add 5ms fades/crossfades between clips
 
 **Descript** · 2020-04-14 · [[Themes/editor-experience|Editor Experience]] · [Official source](https://feedback.descript.com/changelog/other-features-in-34) · from [[Releases/Descript/descript-2020-04-14-5e954efe547d220f5c850bff-152e903e|Other features in 3.4]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,7 +89,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

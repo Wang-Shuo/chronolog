@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 55645cb414f2cf38ff58a59db4b5e9b9dded95d6f484dc8d3385fba72cf3fba3
+machine_hash: 5638fd57c048474145351ed39b9854d5ca7b6bb0f33cdd7aa640262350466bc7
 product: cline
 product_name: Cline
 record:
@@ -43,12 +43,12 @@ record:
   title: Respect user-configured context window in LiteLLM getModel()
   type: change
 related_changes:
+- '[[Changes/Ollama/2026-03-14-ollama-will-now-ensure-context-compaction-occurs-at-the-correct-context-length-f|Ollama
+  will now ensure context compaction occurs at the correct context length…]]'
 - '[[Changes/Codex CLI/2026-03-16-2-context-window-changes-in-rust-v0-115-0|2 Context
   Window changes in rust-v0.115.0]]'
 - '[[Changes/Dify/2026-03-17-9-context-window-changes-in-1-13-1|9 Context Window changes
   in 1.13.1]]'
-- '[[Changes/GitHub Copilot CLI/2026-03-17-add-subagentstart-hook-that-fires-when-a-subagent-is-spawned-with-support-for-in|Add
-  subagentStart hook that fires when a subagent is spawned, with support…]]'
 source_release: '[[Releases/Cline/cline-2026-03-19-v3-74-0-github-298757168-70068641|cline-2026-03-19-v3-74-0-github-298757168-70068641]]'
 source_type: github_releases
 theme: context-window
@@ -60,6 +60,8 @@ type: change
 # Respect user-configured context window in LiteLLM getModel()
 
 **Cline** · 2026-03-19 · [[Themes/context-window|Context Window]] · [Official source](https://github.com/cline/cline/releases/tag/v3.74.0) · from [[Releases/Cline/cline-2026-03-19-v3-74-0-github-298757168-70068641|v3.74.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -80,14 +82,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Context Window
 
-- Earlier: 2026-03-17 · GitHub Copilot CLI · [[Changes/GitHub Copilot CLI/2026-03-17-add-subagentstart-hook-that-fires-when-a-subagent-is-spawned-with-support-for-in|Add subagentStart hook that fires when a subagent is spawned, with support…]]
+- Earlier: 2026-03-17 · Dify · [[Changes/Dify/2026-03-17-9-context-window-changes-in-1-13-1|9 Context Window changes in 1.13.1]]
 - Later: 2026-03-19 · Codex CLI · [[Changes/Codex CLI/2026-03-19-14829-stack-3-4-add-current-thread-context-to-realtime-startup-aibrahim-oai|♯14829 stack 3/4 Add current thread context to realtime startup @aibrahim-oai]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 73a4ba68e2fd9b7139bd8a1314e22e12f64e5fad1466bcc0e840fa07d7c4f873
+machine_hash: a4968250559bc9965c9aec3ffffcc5df8e748e84a4ba109fdf0703b175a8feeb
 product: cline
 product_name: Cline
 record:
@@ -66,6 +66,8 @@ type: change
 # Roll the stable VS Code extension back to the pre-SDK-migration codebase to resolve…
 
 **Cline** · 2026-06-28 · [[Themes/apps-integrations|Apps and Integrations]] · [Official source](https://github.com/cline/cline/releases/tag/v4.0.1) · from [[Releases/Cline/cline-2026-06-28-v4-0-1-github-345826106-b1e0b289|v4.0.1]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -88,7 +90,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 6c01819b87d90b2fb18af4579b0d122ad6e355e7fa3b71558aa2743f8c61a01a
+machine_hash: f50378e26066597d700e490602545c8e0fa889f0060adbd5d0f52adc8cb2ec8b
 product: lovable
 product_name: Lovable
 record:
@@ -58,6 +58,8 @@ type: change
 # Chat mode is faster than ever, fixing the bug where it sometimes just stopped
 
 **Lovable** · 2025-03-21 · [[Themes/reliability-performance|Reliability and Performance]] · [Official source](https://docs.lovable.dev/changelog) · from [[Releases/Lovable/lovable-2025-03-21-2025-03-21-245c8626|Lovable updates — 2025-03-21]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -85,7 +87,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

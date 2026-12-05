@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 8e248aa1656603096adaf3b906fc544f6355952e2fcb7722124d595e51771653
+machine_hash: 68aaf8a71557cbfc2fd58174ff0e0adefd5f3c049a6775d56659b71e515ec8ff
 product: gemini-cli
 product_name: Gemini CLI
 record:
@@ -115,6 +115,8 @@ type: change
 # 26 Apps and Integrations changes in v0.1.18
 
 **Gemini CLI** · 2025-08-06 · [[Themes/apps-integrations|Apps and Integrations]] · Digest · [Official source](https://github.com/google-gemini/gemini-cli/releases/tag/v0.1.18) · from [[Releases/Gemini CLI/gemini-cli-2025-08-06-v0-1-18-github-237823435-7c1f8990|Release v0.1.18]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -183,15 +185,15 @@ Source: https://github.com/google-gemini/gemini-cli/releases/tag/v0.1.18
 - [[Changes/Gemini CLI/2025-08-06-4-reliability-and-performance-changes-in-v0-1-18|4 Reliability and Performance changes in v0.1.18]] · Reliability and Performance
 - [[Changes/Gemini CLI/2025-08-06-6-automation-and-scheduling-changes-in-v0-1-18|6 Automation and Scheduling changes in v0.1.18]] · Automation and Scheduling
 - [[Changes/Gemini CLI/2025-08-06-2-mobile-and-desktop-changes-in-v0-1-18|2 Mobile and Desktop changes in v0.1.18]] · Mobile and Desktop
-- [[Changes/Gemini CLI/2025-08-06-3-context-window-changes-in-v0-1-18|3 Context Window changes in v0.1.18]] · Context Window
-- [[Changes/Gemini CLI/2025-08-06-20-model-support-changes-in-v0-1-18|20 Model Support changes in v0.1.18]] · Model Support
 - [[Changes/Gemini CLI/2025-08-06-6-agent-mode-changes-in-v0-1-18|6 Agent Mode changes in v0.1.18]] · Agent Mode
 - [[Changes/Gemini CLI/2025-08-06-6-account-and-access-changes-in-v0-1-18|6 Account and Access changes in v0.1.18]] · Account and Access
 - [[Changes/Gemini CLI/2025-08-06-2-memory-and-personalization-changes-in-v0-1-18|2 Memory and Personalization changes in v0.1.18]] · Memory and Personalization
 - [[Changes/Gemini CLI/2025-08-06-31-developer-workflow-changes-in-v0-1-18|31 Developer Workflow changes in v0.1.18]] · Developer Workflow
 - [[Changes/Gemini CLI/2025-08-06-27-editor-experience-changes-in-v0-1-18|27 Editor Experience changes in v0.1.18]] · Editor Experience
 - [[Changes/Gemini CLI/2025-08-06-2-interface-experience-changes-in-v0-1-18|2 Interface Experience changes in v0.1.18]] · Interface Experience
+- [[Changes/Gemini CLI/2025-08-06-3-context-window-changes-in-v0-1-18|3 other changes in v0.1.18]] · Other changes
 - [[Changes/Gemini CLI/2025-08-06-114-other-changes-in-v0-1-18|114 other changes in v0.1.18]] · Other changes
+- [[Changes/Gemini CLI/2025-08-06-20-model-support-changes-in-v0-1-18|20 other changes in v0.1.18]] · Other changes
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
@@ -204,7 +206,7 @@ Source: https://github.com/google-gemini/gemini-cli/releases/tag/v0.1.18
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

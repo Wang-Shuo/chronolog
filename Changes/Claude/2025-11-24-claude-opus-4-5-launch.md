@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: e037057dd71c76ebf51ea7f64a284ab2d8a2f33f1a0f2c099c9c9838f5a02d0a
+machine_hash: a882a7263f278db955cb95c0de6c1b5758945c44b4150560fd9b929106c96282
 product: claude
 product_name: Claude
 record:
@@ -63,6 +63,8 @@ type: change
 # Claude Opus 4.5 launch
 
 **Claude** · 2025-11-24 · [[Themes/model-support|Model Support]] · Launch · [Official source](https://support.claude.com/en/articles/12138966-release-notes#h_39421a1c59) · from [[Releases/Claude/claude-2025-11-24-2025-11-24-cdb8bf98|Claude updates — 2025-11-24]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -88,7 +90,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

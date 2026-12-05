@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: b668b6804e404f64bbc852a6f91bfb3431573733a1918e16a59f08be12178852
+machine_hash: d432bee84af417cc49f3f71f43d0c027ad03e38c9d0c21ab40737e421415c4fd
 product: lm-studio
 product_name: LM Studio
 record:
@@ -56,6 +56,8 @@ type: change
 # Enable MCP by default
 
 **LM Studio** · 2025-06-25 · [[Themes/apps-integrations|Apps and Integrations]] · [Official source](https://lmstudio.ai/changelog/lmstudio/lmstudio-v0.3.17) · from [[Releases/LM Studio/lm-studio-2025-06-25-0-3-17-d6975d83|LM Studio 0.3.17]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,7 +88,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

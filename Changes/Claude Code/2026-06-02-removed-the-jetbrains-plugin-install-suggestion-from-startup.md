@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: f34d3a4141abd2104b9e1c97b196e3eb49d4ab2422eb618980d1066c1f0b7368
+machine_hash: b560dc944dc3b24345866671e4e655aa357cf1ca2fd67a5a21b8aba77e3a0dfd
 product: claude-code
 product_name: Claude Code
 record:
@@ -57,6 +57,8 @@ type: change
 # Removed the JetBrains plugin install suggestion from startup
 
 **Claude Code** · 2026-06-02 · [[Themes/apps-integrations|Apps and Integrations]] · [Official source](https://github.com/anthropics/claude-code/releases/tag/v2.1.160) · from [[Releases/Claude Code/claude-code-2026-06-02-v2-1-160-github-332740156-03dd8b5a|v2.1.160]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,7 +89,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

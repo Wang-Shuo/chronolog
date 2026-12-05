@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 204ac725ea436d2b4681640df78f07e7e7c6e35c2f66a759196dabb9609a525c
+machine_hash: 2f292c5a847ab9a8eabab4f3acbfe54737e4faddeb3f8ad02387310f6aff6fec
 product: ollama
 product_name: Ollama
 record:
@@ -70,6 +70,8 @@ type: change
 # OpenClaw integration now bundles Ollama's web search plugin in OpenClaw
 
 **Ollama** · 2026-04-23 · [[Themes/apps-integrations|Apps and Integrations]] · [Official source](https://github.com/ollama/ollama/releases/tag/v0.21.2) · from [[Releases/Ollama/ollama-2026-04-23-v0-21-2-github-312498850-5f25f839|v0.21.2]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -82,7 +84,7 @@ type: change
 ## Also in this release
 
 - [[Changes/Ollama/2026-04-23-recommended-models-in-ollama-launch-now-appear-in-a-fixed-canonical-order|Recommended models in ollama launch now appear in a fixed, canonical order]] · Model Support
-- [[Changes/Ollama/2026-04-23-improved-reliability-of-the-openclaw-onboarding-flow-in-ollama-launch|Improved reliability of the OpenClaw onboarding flow in ollama launch]] · Interface Experience
+- [[Changes/Ollama/2026-04-23-improved-reliability-of-the-openclaw-onboarding-flow-in-ollama-launch|Improved reliability of the OpenClaw onboarding flow in ollama launch]] · Reliability and Performance
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
@@ -95,7 +97,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

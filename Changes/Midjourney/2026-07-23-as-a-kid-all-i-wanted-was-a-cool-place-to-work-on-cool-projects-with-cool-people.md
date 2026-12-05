@@ -1,24 +1,14 @@
 ---
 card_id: midjourney-2026-07-23-1c6725
 date: '2026-07-23'
-description: 'Midjourney · 2026-07-23 · Collaboration: As a kid, all I wanted was
+description: 'Midjourney · 2026-07-23 · Other changes: As a kid, all I wanted was
   a cool-place to work on cool-projects with cool-people. Projects to help people
   and push…'
-diffusion:
-  first_in_tracked: '[[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create
-    a team here: (source link)]]'
-  inference: No adoption, equivalence, or causation claim.
-  lag_days: 2750
-  relation: same-theme-chronology
-  role: later-observed
-  scope: tracked-products-only
-  theme: collaboration
-  tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: d3c215b8d4623d1c06470d8082d39339671200944306789051307e30cc7b9cfc
+machine_hash: 0bf8c276bbb3b1ec91e570cb5c62f62525cfcf383c849b7c8186196bbeb04f66
 product: midjourney
 product_name: Midjourney
 record:
@@ -72,19 +62,20 @@ record:
   slug: as-a-kid-all-i-wanted-was-a-cool-place-to-work-on-cool-projects-with-cool-people
   source_release: midjourney-2026-07-23-https-updates-midjourney-com-midjourneys-first-acquisition-2556e665
   source_type: midjourney_changelog
-  theme: collaboration
+  theme: uncategorized
+  theme_resolution: evidence-bound-semantic-review-v1
+  theme_review:
+    rationale: The acquisition narrative does not establish a collaboration product
+      feature.
+    reviewed_on: '2026-11-10'
+    reviewer: Codex · archived-evidence semantic review
+    source_sha256: 72ad25a8f107bc9080ae047408b8fd4157db802b3e6a99a4c39d8291139bb8e4
+    theme: uncategorized
   title: Midjourney’s First Acquisition
   type: change
-related_changes:
-- '[[Changes/Codex CLI/2026-07-21-4-collaboration-changes-in-rust-v0-145-0|4 Collaboration
-  changes in rust-v0.145.0]]'
-- '[[Changes/v0/2026-07-21-4-collaboration-changes-in-slash-commands-the-shopify|4
-  Collaboration changes in Slash commands, the Shopify…]]'
-- '[[Changes/Cursor/2026-07-22-admin-controls-per-team-and-per-group-enablement-mode-restrictions-default-mode|Admin
-  controls: per-team and per-group enablement, mode restrictions, default mode…]]'
 source_release: '[[Releases/Midjourney/midjourney-2026-07-23-https-updates-midjourney-com-midjourneys-first-acquisition-2556e665|midjourney-2026-07-23-https-updates-midjourney-com-midjourneys-first-acquisition-2556e665]]'
 source_type: midjourney_changelog
-theme: collaboration
+theme: uncategorized
 title: Midjourney’s First Acquisition
 type: change
 ---
@@ -92,7 +83,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # Midjourney’s First Acquisition
 
-**Midjourney** · 2026-07-23 · [[Themes/collaboration|Collaboration]] · [Official source](https://updates.midjourney.com/midjourneys-first-acquisition/) · from [[Releases/Midjourney/midjourney-2026-07-23-https-updates-midjourney-com-midjourneys-first-acquisition-2556e665|Midjourney’s First Acquisition]]
+**Midjourney** · 2026-07-23 · Other changes · [Official source](https://updates.midjourney.com/midjourneys-first-acquisition/) · from [[Releases/Midjourney/midjourney-2026-07-23-https-updates-midjourney-com-midjourneys-first-acquisition-2556e665|Midjourney’s First Acquisition]]
+
+Theme classification reviewed: 2026-11-10 · Codex · archived-evidence semantic review. This is not a capability launch-date review.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -124,16 +117,11 @@ type: change
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Collaboration
 
-- Earlier: 2026-07-22 · Cursor · [[Changes/Cursor/2026-07-22-admin-controls-per-team-and-per-group-enablement-mode-restrictions-default-mode|Admin controls: per-team and per-group enablement, mode restrictions, default mode…]]
-- Later: 2026-07-23 · Raycast · [[Changes/Raycast/2026-07-23-2-collaboration-changes-in-raycast-macos-0-70|2 Collaboration changes in Raycast macos 0.70]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
-## Related
 
-- Earliest same-theme entry in the tracked set: 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

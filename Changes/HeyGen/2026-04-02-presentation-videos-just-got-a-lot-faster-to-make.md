@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 348553c3d2927f1960884d6426b6e1968a69a2e6641707101286d5fb8f565022
+machine_hash: 567fec0673772729f44d5d0a2b6bf973f2b606a67ce009e4314da65ff946983e
 product: heygen
 product_name: HeyGen
 record:
@@ -85,6 +85,8 @@ type: change
 # Presentation videos just got a lot faster to make
 
 **HeyGen** · 2026-04-02 · [[Themes/reliability-performance|Reliability and Performance]] · [Official source](https://heygen.noticeable.news/publications/new-heygen-x-gamma-integration) · from [[Releases/HeyGen/heygen-2026-04-02-https-heygen-noticeable-news-publications-new-heygen-x-gamma-int-28b99281|New HeyGen x Gamma integration]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -126,7 +128,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

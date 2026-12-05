@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 3c6ba08cd00fc38490b64a7dbf7dafdd92b97061cd8ecb1f1a5d2a249813476b
+machine_hash: 81f2a2fbb53ba3ee76f17fd75bab502e00d150ecc00e34faae1ff371fc4a9949
 product: notion
 product_name: Notion
 record:
@@ -70,6 +70,8 @@ type: change
 # Add additional properties to Synced Databases
 
 **Notion** · 2022-11-17 · [[Themes/context-window|Context Window]] · Launch · [Official source](https://www.notion.com/releases/2022-11-17) · from [[Releases/Notion/notion-2022-11-17-https-www-notion-com-releases-2022-11-17-23edb7c3|Notion AI + templates to build out your workspace]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -98,7 +100,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

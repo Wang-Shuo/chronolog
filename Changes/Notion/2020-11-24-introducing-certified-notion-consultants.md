@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: a1f0fca37cc76e4e64d5bed61cfd6af89ba764b40449c5b4b5749bfd8ab9c97b
+machine_hash: d86641cc4755a992566a7650637b5c94040ab0cd49b4f9009dad7468a6f9e239
 product: notion
 product_name: Notion
 record:
@@ -65,6 +65,8 @@ type: change
 # Introducing: Certified Notion Consultants ✔️
 
 **Notion** · 2020-11-24 · [[Themes/collaboration|Collaboration]] · Launch · [Official source](https://www.notion.com/releases/2020-11-24) · from [[Releases/Notion/notion-2020-11-24-https-www-notion-com-releases-2020-11-24-a3bd5b3b|iPhone widget 📱]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -78,7 +80,7 @@ type: change
 <!-- chronolog:begin region="context" -->
 ## Also in this release
 
-- [[Changes/Notion/2020-11-24-new-widgets-for-ios-14|New widgets for iOS 14 📌]] · Mobile and Desktop
+- [[Changes/Notion/2020-11-24-new-widgets-for-ios-14|New widgets for iOS 14 📌]] · Interface Experience
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
@@ -91,7 +93,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
+- Earliest classified record in the tracked set (unreviewed): 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

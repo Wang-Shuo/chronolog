@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: d8f985bc8d32e44f33f530a734e8d1057f1bc53e09d2d5598bdf8550792255fc
+machine_hash: 57fcea7d3513891c6a9f468feee469f0526bda071a0b006c9e55c85d99ddc9a6
 product: raycast
 product_name: Raycast
 record:
@@ -50,12 +50,11 @@ record:
   title: Search Screenshots
   type: change
 related_changes:
-- '[[Changes/Raycast/2021-04-13-root-search-apps-that-do-not-have-a-bundle-identifier-are-now-listed-in-search-r|Root
-  Search : Apps that do not have a "bundle identifier" are now listed in search results]]'
-- '[[Changes/Raycast/2021-06-16-file-search-results-are-more-accurate-and-relevant-we-also-suppress-results-from|File
-  search: Results are more accurate and relevant]]'
 - '[[Changes/Raycast/2021-07-29-2-search-and-browsing-changes-in-raycast-macos-v1-1-21-0|2
   Search and Browsing changes in Raycast macos-v1 1.21.0]]'
+- '[[Changes/Notion/2021-09-21-find-your-notion-pages-in-search-on-iphone-ipad|Find
+  your Notion pages in Search on iPhone & iPad]]'
+- '[[Changes/Raycast/2021-09-23-macos-shortcuts|macOS Shortcuts]]'
 source_release: '[[Releases/Raycast/raycast-2022-04-20-macos-v1-1-33-0-d7eba1a5|raycast-2022-04-20-macos-v1-1-33-0-d7eba1a5]]'
 source_type: raycast_changelog
 theme: search-browsing
@@ -67,6 +66,8 @@ type: change
 # Search Screenshots
 
 **Raycast** · 2022-04-20 · [[Themes/search-browsing|Search and Browsing]] · Launch · [Official source](https://www.raycast.com/changelog/macos-v1/1-33-0) · from [[Releases/Raycast/raycast-2022-04-20-macos-v1-1-33-0-d7eba1a5|Raycast macos-v1 1.33.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -84,14 +85,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Search and Browsing
 
-- Earlier: 2021-07-29 · Raycast · [[Changes/Raycast/2021-07-29-2-search-and-browsing-changes-in-raycast-macos-v1-1-21-0|2 Search and Browsing changes in Raycast macos-v1 1.21.0]]
+- Earlier: 2021-09-23 · Raycast · [[Changes/Raycast/2021-09-23-macos-shortcuts|macOS Shortcuts]]
 - Later: 2022-05-10 · Notion · [[Changes/Notion/2022-05-10-integrate-your-workspace-with-census-rootly-bardeen-ai|Integrate your workspace with Census, Rootly & Bardeen.ai]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-05-28 · Descript · [[Changes/Descript/2020-05-28-added-ability-to-batch-delete-ignore-search-results|Added ability to batch delete/ignore search results]]
+- Earliest classified record in the tracked set (unreviewed): 2020-05-28 · Descript · [[Changes/Descript/2020-05-28-added-ability-to-batch-delete-ignore-search-results|Added ability to batch delete/ignore search results]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

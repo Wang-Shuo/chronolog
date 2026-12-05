@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: change
-machine_hash: 97acd26ab83b81e4c839cdb8fe2a5efcc820ae3213f6558d4ff52fb9cda8339f
+machine_hash: f501dbd22534922d36a7d5fb5af0a2a0c88bca96c1701f4fab77402f5fbefcbd
 product: heygen
 product_name: HeyGen
 record:
@@ -66,6 +66,8 @@ type: change
 # Describe the video you want in natural language
 
 **HeyGen** · 2026-02-13 · [[Themes/agent-mode|Agent Mode]] · [Official source](https://heygen.noticeable.news/publications/heygen-is-now-a-native-app-in-chatgpt) · from [[Releases/HeyGen/heygen-2026-02-13-https-heygen-noticeable-news-publications-heygen-is-now-a-native-500b7759|HeyGen is now a native app in ChatGPT]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -93,7 +95,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

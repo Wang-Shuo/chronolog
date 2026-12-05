@@ -1,0 +1,98 @@
+[
+  {
+    "index": 236,
+    "proposed_theme": "video-generation",
+    "status": "clear",
+    "reason": "Videos gain embedded calls to action and branching scenarios as part of the produced video experience."
+  },
+  {
+    "index": 237,
+    "proposed_theme": "editor-experience",
+    "status": "needs-independent-adjudication",
+    "reason": "The new editor unifies existing generative-image operations; the boundary between editing workflow and image-transformation capability is not decisive."
+  },
+  {
+    "index": 238,
+    "proposed_theme": "skip",
+    "status": "clear",
+    "reason": "The change documents an API opt-in rather than changing the API."
+  },
+  {
+    "index": 239,
+    "proposed_theme": "apps-integrations",
+    "status": "needs-independent-adjudication",
+    "reason": "Coexistence with named audio utilities changes compatibility, but explicit integration versus audio-routing behavior is not described."
+  },
+  {
+    "index": 240,
+    "proposed_theme": "safety-privacy",
+    "status": "clear",
+    "reason": "Shell-command path extraction changes permission enforcement; the core security behavior is stated despite the trailing truncation."
+  },
+  {
+    "index": 241,
+    "proposed_theme": "agent-mode",
+    "status": "clear",
+    "reason": "A task-performing assistant combines research, source incorporation and design edits across tools in response to requests."
+  },
+  {
+    "index": 242,
+    "proposed_theme": "reliability-performance",
+    "status": "clear",
+    "reason": "The history window loads faster; no history-retention or organization behavior changes."
+  },
+  {
+    "index": 243,
+    "proposed_theme": "apps-integrations",
+    "status": "clear",
+    "reason": "Default HTTP headers restore access to the external ComfyUI service; User-Agent does not describe an autonomous agent."
+  },
+  {
+    "index": 244,
+    "proposed_theme": "reliability-performance",
+    "status": "clear",
+    "reason": "Message sending becomes more responsive and hangs less often."
+  },
+  {
+    "index": 245,
+    "proposed_theme": "pricing-model",
+    "status": "clear",
+    "reason": "The paid subscription expands its country availability."
+  },
+  {
+    "index": 246,
+    "proposed_theme": "memory",
+    "status": "clear",
+    "reason": "The product automatically records and recalls explicit memories."
+  },
+  {
+    "index": 247,
+    "proposed_theme": "reliability-performance",
+    "status": "clear",
+    "reason": "Large session timelines render faster without a new session capability."
+  },
+  {
+    "index": 248,
+    "proposed_theme": "interface-experience",
+    "status": "clear",
+    "reason": "Admins can reach an existing integration-enable action directly from Connect; no new permission or integration support is stated."
+  },
+  {
+    "index": 249,
+    "proposed_theme": "collaboration",
+    "status": "clear",
+    "reason": "Saved styles can be shared with team members and collaborators."
+  },
+  {
+    "index": 250,
+    "proposed_theme": "apps-integrations",
+    "status": "clear",
+    "reason": "A developer platform hosts data synchronization and custom tools and connects external agents."
+  },
+  {
+    "index": 251,
+    "proposed_theme": "context-window",
+    "status": "clear",
+    "reason": "Chat history is summarized to remain within the model context budget."
+  }
+]

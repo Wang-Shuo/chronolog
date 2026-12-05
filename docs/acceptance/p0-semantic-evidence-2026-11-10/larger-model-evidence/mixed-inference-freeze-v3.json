@@ -1,0 +1,6 @@
+{
+  "runner_sha256": "77885a0ce301b51b69d1cbdd1a0ce4e1d843b61bf286a9125a9db0bff1d6ee06",
+  "protocol_sha256": "6ff39372a5d8d3c84680364ea14a8b9e950314bc151b0137975b93544088210a",
+  "new_holdout_selected": false,
+  "change": "Convert BF16 model parameters to FP16 in memory, retaining integer quantized matrices and FP32 parameters. Use 256-token prefill chunks and 256MiB allocator cache without clearing it after every chunk. Weight artifacts, complete input, policy and all time/memory/quality gates unchanged. Numeric outputs may differ; classification requires full validation."
+}

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 2f56e141af65800fbca4153fe740acdfd5563603ac2b7373b5dd42c3feb8c281
+machine_hash: defe21cacd99314a4992bdf2543e94799491d4f4383cd68d43a25498a24dbfbb
 product: midjourney
 product_name: Midjourney
 record:
@@ -78,6 +78,8 @@ type: change
 # Midjourney adds a new folder and organization system to the website
 
 **Midjourney** · 2025-02-20 · [[Themes/multimodal|Multimodal Input]] · [Official source](https://updates.midjourney.com/new-tools-for-organization/) · from [[Releases/Midjourney/midjourney-2025-02-20-https-updates-midjourney-com-new-tools-for-organization-e18c4a31|New Tools for Organization]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -114,7 +116,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 56503e2c261f8ca3b2a07a958e424cb1dbfc08a5d68454bfcb6f16a2b0ef0d40
+machine_hash: 29acb33c80fa74a1353a2ee866f2afb4261752fa7ad8a26c8d6dc4dd7de97971
 product: microsoft-365-copilot
 product_name: Microsoft 365 Copilot
 record:
@@ -67,6 +67,8 @@ type: change
 # Account Selector in Outlook Copilot Side Pane [Web] (Outlook)
 
 **Microsoft 365 Copilot** · 2026-11-04 · [[Themes/context-window|Context Window]] · Launch · [Official source](https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes#november-4-2026) · from [[Releases/Microsoft 365 Copilot/microsoft-365-copilot-2026-11-04-2026-11-04-22f6b059|Microsoft 365 Copilot updates — 2026-11-04]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -80,10 +82,10 @@ type: change
 
 - [[Changes/Microsoft 365 Copilot/2026-11-04-user-can-use-hubspot-connector-in-researcher-web-microsoft-365-copilot-extensibi|User can use HubSpot Connector in Researcher Web (Microsoft 365 Copilot extensibility)]] · Apps and Integrations
 - [[Changes/Microsoft 365 Copilot/2026-11-04-reference-an-attached-powerpoint-deck-s-style-when-creating-a-new-presentation-i|Reference an attached PowerPoint deck’s style when creating a new presentation…]] · Presentation Creation
-- [[Changes/Microsoft 365 Copilot/2026-11-04-authoritative-content-management-for-microsoft-365-copilot-search-web-microsoft|Authoritative content management for Microsoft 365 Copilot Search…]] · Editor Experience
+- [[Changes/Microsoft 365 Copilot/2026-11-04-authoritative-content-management-for-microsoft-365-copilot-search-web-microsoft|Authoritative content management for Microsoft 365 Copilot Search…]] · Search and Browsing
 - [[Changes/Microsoft 365 Copilot/2026-11-04-copilot-cowork-supports-local-microsoft-edge-browser-use-web-microsoft-365-copil|Copilot Cowork supports local Microsoft Edge browser use Web (Microsoft 365 Copilot)]] · Editor Experience
 - [[Changes/Microsoft 365 Copilot/2026-11-04-copilot-new-tab-page-in-microsoft-edge-web-microsoft-365-copilot|Copilot New Tab Page in Microsoft Edge Web (Microsoft 365 Copilot)]] · Editor Experience
-- [[Changes/Microsoft 365 Copilot/2026-11-04-ai-workflows-in-workflows-app-windows-mac-teams|AI Workflows in Workflows app Windows, Mac (Teams)]] · Collaboration
+- [[Changes/Microsoft 365 Copilot/2026-11-04-ai-workflows-in-workflows-app-windows-mac-teams|AI Workflows in Workflows app Windows, Mac (Teams)]] · Automation and Scheduling
 - [[Changes/Microsoft 365 Copilot/2026-11-04-sharepoint-list-agent-web-microsoft-365-copilot|SharePoint list agent Web (Microsoft 365 Copilot)]] · Agent Mode
 - [[Changes/Microsoft 365 Copilot/2026-11-04-agents-usage-report-web-microsoft-365-admin-center|Agents usage report Web (Microsoft 365 admin center)]] · Agent Mode
 - [[Changes/Microsoft 365 Copilot/2026-11-04-navigate-to-your-workbook-changes-directly-from-the-copilot-chat-pane-response-w|Navigate to your workbook changes directly from the Copilot chat pane response…]] · Editor Experience
@@ -99,7 +101,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

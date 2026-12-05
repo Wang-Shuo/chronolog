@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 46ad07ae2ddd069af9e9825dd023e36a9f87a854c32955819dd4acd2a2559fdc
+machine_hash: 2612d6f884e07d21eec5599dc3a98351bc2b69cc12b47e18106684609890a572
 product: cline
 product_name: Cline
 record:
@@ -58,6 +58,8 @@ type: change
 # Added details to auto approve menu and more sensible default controls
 
 **Cline** · 2025-05-12 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://github.com/cline/cline/releases/tag/v3.15.2) · from [[Releases/Cline/cline-2025-05-12-v3-15-2-github-218118569-e8f21de0|v3.15.2]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -83,7 +85,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: db320d35aee7def4c80abb63709124156886140c7cafb46195b52492bcf5cf5b
+machine_hash: 931a8d1874910c6f1b577e2d649330939e4d450ecf89267edc62cbd606715e81
 product: superwhisper
 product_name: Superwhisper
 record:
@@ -55,6 +55,8 @@ type: change
 # Improved empty transcription handling
 
 **Superwhisper** · 2026-01-05 · [[Themes/voice|Voice and Audio]] · [Official source](https://superwhisper.com/changelog?platform=windows) · from [[Releases/Superwhisper/superwhisper-2026-01-05-windows-1-0-8-3b72a539|Superwhisper Windows 1.0.8]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -79,7 +81,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

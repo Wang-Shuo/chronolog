@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 5bc56527f1b66907fffa2a402040505c61cc69ed13d332e7def3c2900dff666a
+machine_hash: be65f6bcd0450496ab3942da1c0919f97831f4faa508450c55bd237cc8b51931
 product: suno
 product_name: Suno
 record:
@@ -59,6 +59,8 @@ type: change
 # 2 - Navigate to Replace Section: Go to Edit > Replace Section
 
 **Suno** · 2024-10-10 · [[Themes/editor-experience|Editor Experience]] · [Official source](https://suno.com/release-notes/replace-section) · from [[Releases/Suno/suno-2024-10-10-e-replace-section-9e9811a6|Replace Section]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -90,7 +92,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

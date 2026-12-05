@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 1b1d21966c5777ae383f05519f4f3e191ac1fd484d28bb0f78f04baca4c3eb67
+machine_hash: 83529bb58518a0a2f18145adf0ebb4085ac81ea189c97f0e04114236ef03ff0e
 product: raycast
 product_name: Raycast
 record:
@@ -71,6 +71,8 @@ type: change
 # Chat Branching (Experimental)
 
 **Raycast** · 2025-07-16 · [[Themes/interface-experience|Interface Experience]] · Launch · [Official source](https://www.raycast.com/changelog/macos-v1/1-101-0) · from [[Releases/Raycast/raycast-2025-07-16-macos-v1-1-101-0-5b3f00f8|Raycast macos-v1 1.101.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -101,7 +103,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

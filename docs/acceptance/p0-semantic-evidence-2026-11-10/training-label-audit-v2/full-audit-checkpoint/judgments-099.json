@@ -1,0 +1,68 @@
+[
+  {
+    "index": 99,
+    "proposed_theme": "interface-experience",
+    "status": "clear",
+    "reason": "Only the wording/presentation of setup messages changes; Windows and environment variables identify the context."
+  },
+  {
+    "index": 100,
+    "proposed_theme": "file-data",
+    "status": "clear",
+    "reason": "Saved snippets and quicklinks synchronize between clients; team ownership does not itself change sharing permissions."
+  },
+  {
+    "index": 101,
+    "proposed_theme": "developer-workflow",
+    "status": "needs-independent-adjudication",
+    "reason": "The internal task and elapsed-time wording could refer to instrumentation placement or a displayed timer; the actual changed behavior is too terse to resolve."
+  },
+  {
+    "index": 102,
+    "proposed_theme": "developer-workflow",
+    "status": "clear",
+    "reason": "The command-running environment streams shell stdout/stderr before process completion, improving terminal execution feedback."
+  },
+  {
+    "index": 103,
+    "proposed_theme": "pricing-model",
+    "status": "clear",
+    "reason": "A new subscription plan and monthly price are announced."
+  },
+  {
+    "index": 104,
+    "proposed_theme": "reliability-performance",
+    "status": "clear",
+    "reason": "The change manages a shared browser resource limit by evicting less-recent pages before active session tabs; it does not add search or page-understanding capability."
+  },
+  {
+    "index": 105,
+    "proposed_theme": "model-support",
+    "status": "clear",
+    "reason": "A named image model becomes available; mobile access and reference-image capacity describe its availability and benefits."
+  },
+  {
+    "index": 106,
+    "proposed_theme": "model-support",
+    "status": "clear",
+    "reason": "The release explicitly adds support for the named Qwen model."
+  },
+  {
+    "index": 107,
+    "proposed_theme": "apps-integrations",
+    "status": "clear",
+    "reason": "Existing code execution gains the external Jupyter backend alongside Pyodide, changing runtime interoperability."
+  },
+  {
+    "index": 108,
+    "proposed_theme": "interface-experience",
+    "status": "clear",
+    "reason": "Existing model/provider selection moves into the current page; no new model or provider support is stated."
+  },
+  {
+    "index": 109,
+    "proposed_theme": "interface-experience",
+    "status": "clear",
+    "reason": "The record explicitly describes interface styling polish."
+  }
+]

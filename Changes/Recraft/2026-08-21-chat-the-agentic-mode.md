@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: d6bdf5ea1d64e6ae8a62b2b53f0a577719c3d1f6995e9001cb33fb62786db337
+machine_hash: 388bf89446cd368a381f49408627d465c8eea8821202c7dab0acbfc33cc750eb
 product: recraft
 product_name: Recraft
 record:
@@ -56,6 +56,8 @@ type: change
 # **Chat**, the agentic mode
 
 **Recraft** · 2026-08-21 · [[Themes/agent-mode|Agent Mode]] · [Official source](https://feedback.recraft.ai/changelog/recraft-studios-new-interface) · from [[Releases/Recraft/recraft-2026-08-21-6a88bc59720085f4d45c3f79-ffaaf7fc|Recraft Studio's new interface]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -74,13 +76,13 @@ type: change
 ## Nearby in Agent Mode
 
 - Earlier: 2026-08-21 · OpenHands · [[Changes/OpenHands/2026-08-21-feat-add-llm-provider-connections-ui-local-agent-server-by-juanmichelini-in-http|feat: add LLM provider-connections UI (local agent-server)]]
-- Later: 2026-08-21 · Replit · [[Changes/Replit/2026-08-21-agent|Agent]]
+- Later: 2026-08-21 · Replit · [[Changes/Replit/2026-08-21-steer-agent-while-working|Steer Agent while working]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

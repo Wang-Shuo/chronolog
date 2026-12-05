@@ -4,10 +4,10 @@ date: '2024-03-05'
 description: 'Suno · 2024-03-05 · Music Generation: Use playlists to organize your
   library, create listening experiences, and save songs that you discover on Suno.'
 diffusion:
-  first_in_tracked: '[[Changes/Descript/2019-12-18-makes-it-easier-to-work-with-music-at-the-top-of-a-composition|Drag
-    pinned tracks into negative time -]]'
+  first_in_tracked: '[[Changes/Descript/2022-06-02-replace-script-track|Replace script
+    track]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 1539
+  lag_days: 642
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 4c14d785f50f2be7bc9703b924360502c5d65e744bc76bc81d6e8cc77bf7ef3f
+machine_hash: c4ade14c0322095de67778568ae7e06e32644c0e7a2ef484b24f002845c26bc6
 product: suno
 product_name: Suno
 record:
@@ -45,11 +45,11 @@ record:
     save songs…
   type: change
 related_changes:
+- '[[Changes/Suno/2023-12-23-make-a-holiday-song-a-limited-time-mode-for-the-holidays-meant-to-be-fun-and-whi|Make
+  a Holiday Song   - A limited-time mode for the holidays…]]'
 - '[[Changes/Suno/2024-01-27-hope-everyone-is-having-a-great-weekend-we-released-some-quality-of-life-improve|Hope
   everyone is having a great weekend!]]'
 - "[[Changes/Suno/2024-02-22-faster-song-generation|\U0001F680 Faster song generation]]"
-- '[[Changes/Suno/2024-03-05-multi-select-actions-you-can-select-multiple-songs-and-add-them-to-a-playlist-or|Multi-select
-  actions - You can select multiple songs and add them to a playlist…]]'
 source_release: '[[Releases/Suno/suno-2024-03-05-e-playlists-59145766|suno-2024-03-05-e-playlists-59145766]]'
 source_type: suno_changelog
 theme: music-generation
@@ -62,6 +62,8 @@ type: change
 # Use playlists to organize your library, create listening experiences, and save songs…
 
 **Suno** · 2024-03-05 · [[Themes/music-generation|Music Generation]] · [Official source](https://suno.com/release-notes/playlists) · from [[Releases/Suno/suno-2024-03-05-e-playlists-59145766|Playlists]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -73,7 +75,7 @@ type: change
 <!-- chronolog:begin region="context" -->
 ## Also in this release
 
-- [[Changes/Suno/2024-03-05-multi-select-actions-you-can-select-multiple-songs-and-add-them-to-a-playlist-or|Multi-select actions - You can select multiple songs and add them to a playlist…]] · Music Generation
+- [[Changes/Suno/2024-03-05-multi-select-actions-you-can-select-multiple-songs-and-add-them-to-a-playlist-or|Multi-select actions - You can select multiple songs and add them to a playlist…]] · Interface Experience
 - [[Changes/Suno/2024-03-05-you-can-share-playlists-using-their-link-only-people-with-access-to-the-link-can|You can share playlists using their link]] · Collaboration
 - [[Changes/Suno/2024-03-05-miscellaneous-accessibility-fixes|Miscellaneous accessibility fixes]] · Accessibility and Localization
 <!-- chronolog:end -->
@@ -88,7 +90,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-12-18 · Descript · [[Changes/Descript/2019-12-18-makes-it-easier-to-work-with-music-at-the-top-of-a-composition|Drag pinned tracks into negative time -]]
+- Earliest classified record in the tracked set (unreviewed): 2022-06-02 · Descript · [[Changes/Descript/2022-06-02-replace-script-track|Replace script track]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

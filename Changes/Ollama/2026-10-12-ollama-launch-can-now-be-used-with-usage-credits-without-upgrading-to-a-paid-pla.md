@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: pricing
-machine_hash: 322c58bba45ac3c5cf450b9603b95cce1a3f774b10f4feabe02ed61f72a40063
+machine_hash: c48efc88a65ea5c2aa8ea6d46c3a4e05f6c72bcc4c4c952e3da814595a31a87f
 product: ollama
 product_name: Ollama
 record:
@@ -63,6 +63,8 @@ type: change
 # `ollama launch` can now be used with usage credits without upgrading to a paid plan
 
 **Ollama** · 2026-10-12 · [[Themes/pricing-model|Pricing Model]] · Pricing · [Official source](https://github.com/ollama/ollama/releases/tag/v0.40.4) · from [[Releases/Ollama/ollama-2026-10-12-v0-40-4-github-410905890-5db61c07|v0.40.4]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -92,7 +94,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

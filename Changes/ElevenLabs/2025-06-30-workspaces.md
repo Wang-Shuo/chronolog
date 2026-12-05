@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: c5febd62608f80f6665229a044b474fdf28d572330d0aebbef89f28c69b9590c
+machine_hash: 65466bbf2a74b39e0ce76efba2f2687c05dd0d85ab74b336ad501112ccf8b8e2
 product: elevenlabs
 product_name: ElevenLabs
 record:
@@ -64,6 +64,8 @@ type: change
 # Workspaces
 
 **ElevenLabs** · 2025-06-30 · [[Themes/safety-privacy|Safety and Privacy]] · Launch · [Official source](https://elevenlabs.io/docs/changelog/2025/6/30) · from [[Releases/ElevenLabs/elevenlabs-2025-06-30-2025-06-30-46fa8d5a|ElevenLabs updates — 2025-06-30]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -96,7 +98,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

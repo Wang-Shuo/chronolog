@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 870c3d79ac06eeb4eefa6e283556570f680afc11a6554f47123d5b6f532186f5
+machine_hash: 3244db0f006a8e2740aa08d546f4e51ed2378fa893d2ce2bd74ec439d1d489ef
 product: open-webui
 product_name: Open WebUI
 record:
@@ -53,10 +53,9 @@ record:
   title: '> **Looking for an [Enterprise Plan](https://docs.openwebui.com/enterprise)?**'
   type: change
 related_changes:
+- '[[Changes/Replit/2025-06-27-teams-and-enterprise|Teams and Enterprise]]'
 - '[[Changes/Replit/2025-07-04-teams-and-enterprise|Teams and Enterprise]]'
 - '[[Changes/Notion/2025-07-10-and-search-across-linear|and search across Linear]]'
-- '[[Changes/Notion/2025-07-10-search-gmail-with-enterprise-search|Search Gmail with
-  Enterprise Search]]'
 source_release: '[[Releases/Open WebUI/open-webui-2025-07-14-v0-6-16-github-232298341-b0885edf|open-webui-2025-07-14-v0-6-16-github-232298341-b0885edf]]'
 source_type: github_releases
 theme: enterprise-admin
@@ -68,6 +67,8 @@ type: change
 # > **Looking for an [Enterprise Plan](https://docs.openwebui.com/enterprise)?**
 
 **Open WebUI** · 2025-07-14 · [[Themes/enterprise-admin|Enterprise and Administration]] · [Official source](https://github.com/open-webui/open-webui/releases/tag/v0.6.16) · from [[Releases/Open WebUI/open-webui-2025-07-14-v0-6-16-github-232298341-b0885edf|v0.6.16]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -99,14 +100,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Enterprise and Administration
 
-- Earlier: 2025-07-10 · Notion · [[Changes/Notion/2025-07-10-search-gmail-with-enterprise-search|Search Gmail with Enterprise Search]]
+- Earlier: 2025-07-10 · Notion · [[Changes/Notion/2025-07-10-and-search-across-linear|and search across Linear]]
 - Later: 2025-07-16 · Midjourney · [[Changes/Midjourney/2025-07-16-we-re-starting-to-investigate-opening-up-an-enterprise-api-for-people-to-start-i|Enterprise API Survey]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
+- Earliest classified record in the tracked set (unreviewed): 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

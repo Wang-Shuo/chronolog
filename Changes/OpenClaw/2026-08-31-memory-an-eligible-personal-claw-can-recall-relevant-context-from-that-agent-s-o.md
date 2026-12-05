@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: change
-machine_hash: 7bfe658bcd1341f30c4503516d8ec580468b7a578c83af635cd51f761f1a9cfe
+machine_hash: 1de0b29f508604ad989258955d0c4d93a553bcf4b166f7fcd7c0de20dfcd33a6
 product: openclaw
 product_name: OpenClaw
 record:
@@ -77,6 +77,8 @@ type: change
 # Memory - An eligible personal Claw can recall relevant context from that agent's…
 
 **OpenClaw** · 2026-08-31 · [[Themes/memory|Memory and Personalization]] · [Official source](https://docs.openclaw.ai/releases/2026.8.1) · from [[Releases/OpenClaw/openclaw-2026-08-31-v2026-8-1-8b97785d|v2026.8.1]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -103,13 +105,13 @@ type: change
 ## Nearby in Memory and Personalization
 
 - Earlier: 2026-08-27 · Midjourney · [[Changes/Midjourney/2026-08-27-using-personalization-moodboards-and-srefs-moodboards-srefs-may-work-best-with-s|Using personalization, moodboards and srefs…]]
-- Later: 2026-09-01 · OpenClaw · [[Changes/OpenClaw/2026-09-01-4-memory-and-personalization-changes-in-v2026-8-2|4 Memory and Personalization changes in v2026.8.2]]
+- Later: 2026-09-04 · GitHub Copilot CLI · [[Changes/GitHub Copilot CLI/2026-09-04-long-running-sessions-on-linux-return-freed-memory-to-the-system-instead-of-hold|Long-running sessions on Linux return freed memory to the system instead of holding…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-20 · ChatGPT · [[Changes/ChatGPT/2023-07-20-we-re-starting-to-roll-out-custom-instructions-giving-you-more-control-over-chat-37833c|Custom instructions are rolling out in beta]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-20 · ChatGPT · [[Changes/ChatGPT/2023-07-20-we-re-starting-to-roll-out-custom-instructions-giving-you-more-control-over-chat-37833c|Custom instructions are rolling out in beta]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

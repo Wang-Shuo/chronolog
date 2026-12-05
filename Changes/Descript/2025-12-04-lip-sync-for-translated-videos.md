@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 7eec3b282bd59be55ded6bfb4bd91d60e6841cdb2b09c6dcd8b985c3bf307cb8
+machine_hash: c5adb5a34de62d90a8d200128498640234acd48b811029a00171f323576b226c
 product: descript
 product_name: Descript
 record:
@@ -69,6 +69,8 @@ type: change
 # Lip sync for translated videos
 
 **Descript** · 2025-12-04 · [[Themes/voice|Voice and Audio]] · Launch · [Official source](https://feedback.descript.com/changelog/release-roundupdecember-4th-2025) · from [[Releases/Descript/descript-2025-12-04-6930e3d143084a3405d0352d-695ede77|Release roundup—December 4th, 2025]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -88,7 +90,7 @@ type: change
 
 - [[Changes/Descript/2025-12-04-new-generative-video-and-image-models|New generative video and image models]] · Model Support
 - [[Changes/Descript/2025-12-04-advanced-video-generation-from-learn-descript|Advanced video generation from Learn Descript]] · Video Generation
-- [[Changes/Descript/2025-12-04-get-a-creative-plan-before-underlord-starts-editing|Get a creative plan before Underlord starts editing]] · Reliability and Performance
+- [[Changes/Descript/2025-12-04-get-a-creative-plan-before-underlord-starts-editing|Get a creative plan before Underlord starts editing]] · Pricing Model
 - [[Changes/Descript/2025-12-04-editor|Editor]] · Editor Experience
 - [[Changes/Descript/2025-12-04-kling-01-for-video-generation|Kling 01 for video generation]] · Video Generation
 - [[Changes/Descript/2025-12-04-editor-desktop|Editor - Desktop]] · Editor Experience
@@ -105,7 +107,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

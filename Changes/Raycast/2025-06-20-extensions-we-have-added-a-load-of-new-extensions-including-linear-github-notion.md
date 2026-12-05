@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: bd1401913fa6d55dd5cfc3188916997ab5e1204bfdaf6b6aba9bc1af2e018f97
+machine_hash: eff551644fd4be1229c7a1752ba0846029beadc4bae71f69a0740601e8e8f4be
 product: raycast
 product_name: Raycast
 record:
@@ -66,6 +66,8 @@ type: change
 # Extensions: We have added a load of new extensions, including Linear, Github…
 
 **Raycast** · 2025-06-20 · [[Themes/apps-integrations|Apps and Integrations]] · [Official source](https://www.raycast.com/changelog/windows/0-24) · from [[Releases/Raycast/raycast-2025-06-20-windows-0-24-6d59c2c7|Raycast windows 0.24]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -88,13 +90,13 @@ type: change
 ## Nearby in Apps and Integrations
 
 - Earlier: 2025-06-20 · OpenHands · [[Changes/OpenHands/2025-06-20-2-apps-and-integrations-changes-in-0-45-0|2 Apps and Integrations changes in 0.45.0]]
-- Later: 2025-06-24 · ChatGPT · [[Changes/ChatGPT/2025-06-24-pro-users-are-now-able-to-use-chat-search-connectors-in-addition-to-deep-researc-9d5a85|Chat search connectors (Pro)]]
+- Later: 2025-06-23 · ElevenLabs · [[Changes/ElevenLabs/2025-06-23-tools-migration|Tools migration]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

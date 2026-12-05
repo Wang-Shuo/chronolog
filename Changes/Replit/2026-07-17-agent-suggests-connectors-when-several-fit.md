@@ -19,7 +19,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: launch
-machine_hash: b201449c36f1ae16cd288992732d356fd2d469961faed254afdd6584dcaa3e72
+machine_hash: 2f84d92425f4cd983041c9c904b1f28db954f531f08de82c3a95f03cebf620fa
 product: replit
 product_name: Replit
 record:
@@ -81,6 +81,8 @@ type: change
 # Agent suggests connectors when several fit
 
 **Replit** · 2026-07-17 · [[Themes/account-access|Account and Access]] · Launch · [Official source](https://docs.replit.com/updates/2026/07/17/changelog) · from [[Releases/Replit/replit-2026-07-17-2026-07-17-97de1494|Replit updates — 2026-07-17]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -106,7 +108,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

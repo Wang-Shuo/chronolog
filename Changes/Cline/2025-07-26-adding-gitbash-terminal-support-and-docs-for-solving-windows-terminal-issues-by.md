@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: a7bd84f2e75754c957fed5562a1b364dcb81090f11767c9f4b428f474ef39125
+machine_hash: bc883d3f30215644b7555bee79cf024293f8a983bde7473620d206e1c7ae68cb
 product: cline
 product_name: Cline
 record:
@@ -61,6 +61,8 @@ type: change
 # Adding gitbash terminal support and docs for solving windows terminal issues
 
 **Cline** · 2025-07-26 · [[Themes/developer-workflow|Developer Workflow]] · [Official source](https://github.com/cline/cline/releases/tag/v3.20.2) · from [[Releases/Cline/cline-2025-07-26-v3-20-2-github-235353730-e73811c6|v3.20.2]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,7 +89,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
+- Earliest classified record in the tracked set (unreviewed): 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

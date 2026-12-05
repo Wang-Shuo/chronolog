@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: d4e0e0251e3db2c80cf22d956de318f9f6b2ff0308355d7e168838eb7d9e2c17
+machine_hash: 9c6164ed6642af6cb730e8ca0357f258a3bf5c51589ba9e1871bd8b8afb84306
 product: synthesia
 product_name: Synthesia
 record:
@@ -44,10 +44,10 @@ record:
   title: Undo/Redo
   type: change
 related_changes:
-- '[[Changes/Descript/2020-10-21-descript-now-supports-additional-video-editing-features-to-help-you-create-profe|Descript
-  now supports additional video editing features to help you create…]]'
 - '[[Changes/Synthesia/2020-12-15-video-generation-just-got-50-faster-also-we-ve-added-some-new-voices-and-improve|Video
   generation just got 50% faster!]]'
+- '[[Changes/Synthesia/2021-02-26-we-ve-released-text-overlays-shape-overlays-voice-only-clips-and-support-for-up|Add
+  Text/Shape Overlays and Voice-only Clips!]]'
 - '[[Changes/Descript/2021-04-08-descript-now-preserves-original-timecode-values-when-importing-video-media-as-we|Original
   Timecode in Video]]'
 source_release: '[[Releases/Synthesia/synthesia-2021-08-03-https-www-synthesia-io-updates-undo-redo-885bcdcf|synthesia-2021-08-03-https-www-synthesia-io-updates-undo-redo-885bcdcf]]'
@@ -61,6 +61,8 @@ type: change
 # Undo/Redo
 
 **Synthesia** · 2021-08-03 · [[Themes/video-generation|Video Generation]] · [Official source](https://www.synthesia.io/updates/undo-redo) · from [[Releases/Synthesia/synthesia-2021-08-03-https-www-synthesia-io-updates-undo-redo-885bcdcf|Undo/Redo]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -83,7 +85,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-10-21 · Descript · [[Changes/Descript/2020-10-21-descript-now-supports-additional-video-editing-features-to-help-you-create-profe|Descript now supports additional video editing features to help you create…]]
+- Earliest classified record in the tracked set (unreviewed): 2020-10-21 · Descript · [[Changes/Descript/2020-10-21-descript-now-supports-additional-video-editing-features-to-help-you-create-profe|Descript now supports additional video editing features to help you create…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

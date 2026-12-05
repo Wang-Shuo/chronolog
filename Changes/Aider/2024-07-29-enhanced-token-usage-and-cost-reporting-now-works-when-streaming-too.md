@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: pricing
-machine_hash: cb69ccbf140d02ceb57389968e3004ac8b0c4be79eaf02392e13677cee6c00bd
+machine_hash: 3653c866f30c2aa799fef3619e146ef358ff210946462d89813347c4636aad1c
 product: aider
 product_name: Aider
 record:
@@ -59,6 +59,8 @@ type: change
 # Enhanced token usage and cost reporting
 
 **Aider** · 2024-07-29 · [[Themes/pricing-model|Pricing Model]] · Pricing · [Official source](https://github.com/Aider-AI/aider/releases/tag/v0.46.0) · from [[Releases/Aider/aider-2024-07-29-v0-46-0-github-167657280-41bdfe9c|Aider v0.46.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,7 +88,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

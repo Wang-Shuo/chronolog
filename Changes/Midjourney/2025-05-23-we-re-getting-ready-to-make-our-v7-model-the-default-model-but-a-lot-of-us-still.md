@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 52c043d2b500ecbfc365a0303fb5a2475bb5b9f2f99ee5d5ea85018f8f413dca
+machine_hash: d000fa7ffa9f3be306aa2976e8b1df90588c04839b122d56187d3fd1c717ba97
 product: midjourney
 product_name: Midjourney
 record:
@@ -67,6 +67,8 @@ type: change
 # We're getting ready to make our V7 model the 'default' model but a lot of us still…
 
 **Midjourney** · 2025-05-23 · [[Themes/model-support|Model Support]] · [Official source](https://updates.midjourney.com/rank-images-from-all-time/) · from [[Releases/Midjourney/midjourney-2025-05-23-https-updates-midjourney-com-rank-images-from-all-time-f1db8df9|Rank images from all time!]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -89,7 +91,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

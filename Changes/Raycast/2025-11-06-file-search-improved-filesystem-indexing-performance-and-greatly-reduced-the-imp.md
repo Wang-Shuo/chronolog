@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 69651a5c6090af0cf9a69f907a6b5f2b4ad22dc38448d599772f27ba5358e930
+machine_hash: cd7c7e74e2ef5e9f3a19010e4c403d28c6c2ede4b3eb6de2608ad4381baf24d8
 product: raycast
 product_name: Raycast
 record:
@@ -59,6 +59,8 @@ type: change
 # File Search : Improved filesystem indexing performance and greatly reduced…
 
 **Raycast** · 2025-11-06 · [[Themes/reliability-performance|Reliability and Performance]] · [Official source](https://www.raycast.com/changelog/windows/0-35) · from [[Releases/Raycast/raycast-2025-11-06-windows-0-35-f7079e0b|Raycast windows 0.35]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -85,7 +87,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

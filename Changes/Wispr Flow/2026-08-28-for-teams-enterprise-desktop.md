@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: f1d1899082313edf73a278d5ad24fb6cde0daf222f1cef0c5bfe0f19c67cb8ce
+machine_hash: cd124eacc26359d2d30c222b15fa9c00d6a67d34c201e0435e1578fb9fe7b426
 product: wispr-flow
 product_name: Wispr Flow
 record:
@@ -52,11 +52,11 @@ record:
   title: 'For Teams & Enterprise: (Desktop)'
   type: change
 related_changes:
-- '[[Changes/Lovable/2026-08-26-workspace-build-secrets-appear-in-your-project-s-secrets-list|Workspace
-  build secrets appear in your project''s secrets list]]'
 - '[[Changes/GitHub Copilot CLI/2026-08-27-2-enterprise-and-administration-changes-in-v1-0-81|2
   Enterprise and Administration changes in v1.0.81]]'
 - '[[Changes/Krea/2026-08-27-workspace-usage-api|Workspace usage API]]'
+- '[[Changes/Devin/2026-08-28-new-org-permission-manage-personal-automations|New Org
+  Permission: Manage Personal Automations]]'
 source_release: '[[Releases/Wispr Flow/wispr-flow-2026-08-28-2026-08-28-1fac4f32|wispr-flow-2026-08-28-2026-08-28-1fac4f32]]'
 source_type: wispr_flow_changelog
 theme: enterprise-admin
@@ -68,6 +68,8 @@ type: change
 # For Teams & Enterprise: (Desktop)
 
 **Wispr Flow** · 2026-08-28 · [[Themes/enterprise-admin|Enterprise and Administration]] · Launch · [Official source](https://wisprflow.ai/whats-new#august-28-2026-admin-controls) · from [[Releases/Wispr Flow/wispr-flow-2026-08-28-2026-08-28-1fac4f32|Wispr Flow updates — 2026-08-28]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -85,14 +87,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Enterprise and Administration
 
-- Earlier: 2026-08-27 · Krea · [[Changes/Krea/2026-08-27-workspace-usage-api|Workspace usage API]]
+- Earlier: 2026-08-28 · Devin · [[Changes/Devin/2026-08-28-new-org-permission-manage-personal-automations|New Org Permission: Manage Personal Automations]]
 - Later: 2026-09-01 · Lovable · [[Changes/Lovable/2026-09-01-find-buy-and-connect-a-domain-from-chat|Find, buy, and connect a domain from chat]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
+- Earliest classified record in the tracked set (unreviewed): 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

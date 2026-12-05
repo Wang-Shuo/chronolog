@@ -1,0 +1,29 @@
+{
+  "purpose": "Associational retrieval diagnosis on known133 records; not classifier quality, causality or independent acceptance",
+  "queries": 133,
+  "retrieved_pairs": 399,
+  "groups": {
+    "same_product": {
+      "pairs": 328,
+      "same_theme_pairs": 90,
+      "mean_similarity": 0.761078470454584,
+      "top1_pairs": 112,
+      "top1_same_theme_pairs": 40
+    },
+    "different_product": {
+      "pairs": 71,
+      "same_theme_pairs": 20,
+      "mean_similarity": 0.7132850712454207,
+      "top1_pairs": 21,
+      "top1_same_theme_pairs": 5
+    }
+  },
+  "all_three_neighbors_same_product_queries": 89,
+  "queries_with_no_same_theme_neighbor": 58,
+  "method_or_k_changed": false,
+  "query_input_or_labels_changed": false,
+  "artifacts_sha256": {
+    "_pipeline/semantic-lab/dense-retrieval-v2/retrieved-examples.json": "ae0e3fc539970fe756865ad58c3a141a20fe5ea197778272bf73af7a813611fd",
+    "_pipeline/semantic-lab/expanded-training-v1/manifest.json": "00ae167d5a850efa479f9e0473870a16b71dc23309915bf4412e2de36e142884"
+  }
+}

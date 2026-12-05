@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 6c9b59817522e486bd694ca5da44bbfb083196a362eccf25dca258a7618a8f04
+machine_hash: 43c7ddf100ca13c8d529f0c135c6a04b2eb30542ab29cbaece5bd50f4b2ab9d8
 product: superwhisper
 product_name: Superwhisper
 record:
@@ -76,6 +76,8 @@ type: change
 # Full-screen Support & Stability Improvements
 
 **Superwhisper** · 2025-04-04 · [[Themes/interface-experience|Interface Experience]] · Launch · [Official source](https://superwhisper.com/changelog?platform=macos) · from [[Releases/Superwhisper/superwhisper-2025-04-04-macos-1-45-5-1e5f8279|Superwhisper macOS 1.45.5]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -104,7 +106,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

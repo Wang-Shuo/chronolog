@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: dd0f85e159ed29c245cf475aad6cec44edaed80f956c165e5121922e57e6f261
+machine_hash: 39b88deb720e3670ba5d5afd2656cf4bc1b626f137679999f39470ffada801e3
 product: midjourney
 product_name: Midjourney
 record:
@@ -43,8 +43,8 @@ record:
   title: Niji V7 is now live!
   type: change
 related_changes:
-- '[[Changes/Claude Code/2026-01-09-merged-slash-commands-and-skills-simplifying-the-mental-model-with-no-change-in|Merged
-  slash commands and skills, simplifying the mental model with no change in behavior]]'
+- '[[Changes/OpenCode/2026-01-08-2-model-support-changes-in-v1-1-7|2 Model Support
+  changes in v1.1.7]]'
 - '[[Changes/Cline/2026-01-09-2-model-support-changes-in-v3-48-0|2 Model Support changes
   in v3.48.0]]'
 - '[[Changes/Codex CLI/2026-01-09-4-model-support-changes-in-rust-v0-80-0|4 Model
@@ -60,6 +60,8 @@ type: change
 # Niji V7 is now live!
 
 **Midjourney** · 2026-01-09 · [[Themes/model-support|Model Support]] · [Official source](https://updates.midjourney.com/niji-v7/) · from [[Releases/Midjourney/midjourney-2026-01-09-https-updates-midjourney-com-niji-v7-59c57267|Niji V7!]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -84,7 +86,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -1,24 +1,24 @@
 ---
 card_id: raycast-2023-08-09-fec127
 date: '2023-08-09'
-description: 'Raycast · 2023-08-09 · Apps and Integrations: Root Search : Improved
+description: 'Raycast · 2023-08-09 · Interface Experience: Root Search : Improved
   app running indicator to properly differentiate between apps that have the same
   bundleID…'
 diffusion:
-  first_in_tracked: '[[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If
-    you have a recording with each speaker with a different microphone, or saved…]]'
+  first_in_tracked: '[[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed
+    Sidebar]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 1699
+  lag_days: 1578
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
-  theme: apps-integrations
+  theme: interface-experience
   tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 9978f9287ff6ba320a7e80bda8fae2e952a7b729db806f06ca5a2eb54c16d4c2
+machine_hash: c152d539a149f03b870f76a7fe21733762716b949be67c64c37fc17b65ad6a5d
 product: raycast
 product_name: Raycast
 record:
@@ -40,20 +40,20 @@ record:
   slug: root-search-improved-app-running-indicator-to-properly-differentiate-between-app
   source_release: raycast-2023-08-09-macos-v1-1-57-0-596da490
   source_type: raycast_changelog
-  theme: apps-integrations
+  theme: interface-experience
+  theme_resolution: semantic-boundary-review-v1
   title: 'Root Search : Improved app running indicator to properly differentiate between
     apps…'
   type: change
 related_changes:
-- '[[Changes/Dify/2023-07-18-feat-add-ruby-sdk-by-crazywoola-in-https-github-com-langgenius-dify-pull-583|Feat/add
-  ruby sdk]]'
-- '[[Changes/Cursor/2023-07-28-more-robust-extension-handling-you-can-now-use-pre-release-extensions-again|More
-  robust extension handling]]'
-- '[[Changes/Notion/2023-08-08-new-integrations-and-integration-gallery|New integrations
-  and integration gallery]]'
+- '[[Changes/Cursor/2023-07-27-c-and-f-now-properly-render-in-the-chat|C♯ and F♯ now
+  properly render in the chat]]'
+- '[[Changes/Ollama/2023-08-02-more-seamless-updates-ollama-will-now-show-a-subtle-hint-that-an-update-is-ready|More
+  seamless updates]]'
+- '[[Changes/Notion/2023-08-08-little-fixes-big-improvements|Little fixes = big improvements]]'
 source_release: '[[Releases/Raycast/raycast-2023-08-09-macos-v1-1-57-0-596da490|raycast-2023-08-09-macos-v1-1-57-0-596da490]]'
 source_type: raycast_changelog
-theme: apps-integrations
+theme: interface-experience
 title: 'Root Search : Improved app running indicator to properly differentiate between
   apps…'
 type: change
@@ -62,7 +62,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # Root Search : Improved app running indicator to properly differentiate between apps…
 
-**Raycast** · 2023-08-09 · [[Themes/apps-integrations|Apps and Integrations]] · [Official source](https://www.raycast.com/changelog/macos-v1/1-57-0) · from [[Releases/Raycast/raycast-2023-08-09-macos-v1-1-57-0-596da490|Raycast macos-v1 1.57.0]]
+**Raycast** · 2023-08-09 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://www.raycast.com/changelog/macos-v1/1-57-0) · from [[Releases/Raycast/raycast-2023-08-09-macos-v1-1-57-0-596da490|Raycast macos-v1 1.57.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -80,16 +82,16 @@ type: change
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Apps and Integrations
+## Nearby in Interface Experience
 
-- Earlier: 2023-08-08 · Notion · [[Changes/Notion/2023-08-08-new-integrations-and-integration-gallery|New integrations and integration gallery]]
-- Later: 2023-08-10 · Ollama · [[Changes/Ollama/2023-08-10-ollama-langchain-integration-https-python-langchain-com-docs-integrations-llms-o|Ollama 🦜️🔗 LangChain…]]
+- Earlier: 2023-08-08 · Notion · [[Changes/Notion/2023-08-08-little-fixes-big-improvements|Little fixes = big improvements]]
+- Later: 2023-08-10 · Descript · [[Changes/Descript/2023-08-10-app-header-improvements|App header improvements]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

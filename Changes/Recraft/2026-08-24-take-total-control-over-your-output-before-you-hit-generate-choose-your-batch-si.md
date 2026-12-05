@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: ad7c16470ba730839b8975123f0fa8a8b16d0f04a73d425d93cdb6a2baed8d6e
+machine_hash: 110e49615d441f072abdb01e13fc089dccc82967889c1b9ba495bfba625c1280
 product: recraft
 product_name: Recraft
 record:
@@ -44,6 +44,12 @@ record:
   source_release: recraft-2026-08-24-6a9adba6ccc15856db33883a-5a34def9
   source_type: canny_changelog
   theme: model-support
+  theme_review:
+    rationale: The archived excerpt supports this product/theme scope.
+    reviewed_on: '2026-11-10'
+    reviewer: Codex · archived-evidence semantic review
+    source_sha256: fc534e77ffa02896920fd9f90d2146ed31fecea586234cd104ae9455503ac5c3
+    theme: model-support
   title: Multi-Generation & Model Comparison
   type: change
 related_changes:
@@ -64,6 +70,8 @@ type: change
 # Multi-Generation & Model Comparison
 
 **Recraft** · 2026-08-24 · [[Themes/model-support|Model Support]] · [Official source](https://feedback.recraft.ai/changelog/multi-generation-model-comparison) · from [[Releases/Recraft/recraft-2026-08-24-6a9adba6ccc15856db33883a-5a34def9|Multi-Generation & Model Comparison]]
+
+Theme classification reviewed: 2026-11-10 · Codex · archived-evidence semantic review. This is not a capability launch-date review.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -82,13 +90,13 @@ type: change
 ## Nearby in Model Support
 
 - Earlier: 2026-08-24 · Lovable · [[Changes/Lovable/2026-08-24-chat-latest-for-your-app-s-ai-features|Chat Latest for your app's AI features]]
-- Later: 2026-08-25 · Dify · [[Changes/Dify/2026-08-25-93-model-support-changes-in-1-17-0|93 Model Support changes in 1.17.0]]
+- Later: 2026-08-25 · Microsoft 365 Copilot · [[Changes/Microsoft 365 Copilot/2026-08-25-select-models-when-using-researcher-in-copilot-chat-windows-web-microsoft-365-co|Select models when using Researcher in Copilot Chat Windows…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

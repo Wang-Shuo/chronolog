@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: change
-machine_hash: d60e4d31fb33051d5ae4046b4dac23b64367878352ab61a74a7c78e51eebf3de
+machine_hash: 89925f4798c674bb2d36b5b6744f075cc30aa63cb8bebe8d51e04b7b93fbe56b
 product: notion
 product_name: Notion
 record:
@@ -68,6 +68,8 @@ type: change
 # Agent now reads CSVs
 
 **Notion** · 2025-11-10 · [[Themes/agent-mode|Agent Mode]] · [Official source](https://www.notion.com/releases/2025-11-10) · from [[Releases/Notion/notion-2025-11-10-https-www-notion-com-releases-2025-11-10-401a6dec|Agent now reads CSVs]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -92,7 +94,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

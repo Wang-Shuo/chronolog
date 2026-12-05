@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: f2083c0502652ef89e82fbfc4b314b7135e5954568c3aeff9338b0178a291f9d
+machine_hash: dc72f2f5d7d5c4c2bd39f762bb1110e075f32970875e25825bb9fe6f2573cab6
 product: google-antigravity
 product_name: Google Antigravity
 record:
@@ -68,6 +68,8 @@ type: change
 # Notifications settings, docked question prompts, and conversation palette filters
 
 **Google Antigravity** · 2026-10-22 · [[Themes/safety-privacy|Safety and Privacy]] · Launch · [Official source](https://antigravity.google/releases?tab=hub&version=2.26.0) · from [[Releases/Google Antigravity/google-antigravity-2026-10-22-rel-hub-2-26-0-335d6d26|HUB v2.26.0 — Notifications settings, docked question prompts, and conversation palette filters]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -97,7 +99,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

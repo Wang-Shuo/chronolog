@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 59652e44cada01e3f403c5c01ebec7c1fe8ead9802ba1811cefd8fe589ebf64f
+machine_hash: 666882994c0dd21689f055bdac4e0666cbb425944bc09d10493ada0dc622a716
 product: notion
 product_name: Notion
 record:
@@ -58,6 +58,8 @@ type: change
 # The mobile apps now start 2x faster!
 
 **Notion** · 2020-05-19 · [[Themes/reliability-performance|Reliability and Performance]] · [Official source](https://www.notion.com/releases/2020-05-19) · from [[Releases/Notion/notion-2020-05-19-https-www-notion-com-releases-2020-05-19-52004e7d|Notion 2.8, now free for personal use 🤘]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,7 +88,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

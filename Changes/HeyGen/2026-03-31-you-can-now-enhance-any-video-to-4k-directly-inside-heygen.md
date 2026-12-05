@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: d39cf592217afbdd0742e48193981330eb05ea91a89656bd026228a5eefc9919
+machine_hash: d118b428a3ab6375f8c8661711b1b5afd5a5d9b7bb4e966001e4cc608751f4ad
 product: heygen
 product_name: HeyGen
 record:
@@ -59,6 +59,8 @@ type: change
 # Enhance any video to 4K directly inside HeyGen
 
 **HeyGen** · 2026-03-31 · [[Themes/multimodal|Multimodal Input]] · [Official source](https://heygen.noticeable.news/publications/enhance-any-video-to-4k-quality) · from [[Releases/HeyGen/heygen-2026-03-31-https-heygen-noticeable-news-publications-enhance-any-video-to-4-4a4556c2|Enhance any video to 4K quality]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -88,7 +90,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

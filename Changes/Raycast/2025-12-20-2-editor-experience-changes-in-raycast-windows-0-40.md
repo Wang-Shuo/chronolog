@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: bfe819643449b847ce5f1a5df1e46e2ab4b1a4947da54dac7f31f00f8e76ec1e
+machine_hash: 04d7680d2017bf9d617c85003f7aaa8437297d92b6c9df45cd3f55bc33216984
 product: raycast
 product_name: Raycast
 record:
@@ -59,6 +59,8 @@ type: change
 # 2 Editor Experience changes in Raycast windows 0.40
 
 **Raycast** · 2025-12-20 · [[Themes/editor-experience|Editor Experience]] · Digest · [Official source](https://www.raycast.com/changelog/windows/0-40) · from [[Releases/Raycast/raycast-2025-12-20-windows-0-40-c3b56258|Raycast windows 0.40]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -89,7 +91,7 @@ Source: https://www.raycast.com/changelog/windows/0-40
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

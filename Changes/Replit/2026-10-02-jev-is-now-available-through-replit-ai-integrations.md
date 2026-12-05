@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 7a7cd9e8e64f1267e5cca264dbf5473896b08694a17ece2cb6f043eb11b8160e
+machine_hash: 72c7ad67fcfd5ae53eb9a5c09948f276a20ba5eefe4d44abe744d37d3b8285bd
 product: replit
 product_name: Replit
 record:
@@ -60,6 +60,8 @@ type: change
 # Jev is now available through Replit AI Integrations
 
 **Replit** · 2026-10-02 · [[Themes/apps-integrations|Apps and Integrations]] · Launch · [Official source](https://docs.replit.com/updates/2026/10/02/changelog) · from [[Releases/Replit/replit-2026-10-02-2026-10-02-3eeb4015|Replit updates — 2026-10-02]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,7 +88,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

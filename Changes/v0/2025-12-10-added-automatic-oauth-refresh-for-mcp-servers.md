@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: d6055207cdbb03f4202e75993ada251fee3d798405544810a5f2df790e45d085
+machine_hash: 73e5a76eb587b6067e97ac250ff121929d7d437a5e557a822bd60c4a65599b65
 product: v0
 product_name: v0
 record:
@@ -68,6 +68,8 @@ type: change
 # Added automatic oauth refresh for MCP servers
 
 **v0** · 2025-12-10 · [[Themes/account-access|Account and Access]] · [Official source](https://v0.app/changelog#2025-12-10-bug-fixex) · from [[Releases/v0/v0-2025-12-10-2025-12-10-bug-fixex-be513801|Bug fixes and improvements for Dec 10th]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -93,7 +95,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

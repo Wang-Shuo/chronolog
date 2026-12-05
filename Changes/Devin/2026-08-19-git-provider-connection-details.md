@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 3a871a6e602300094887e6e677784f4e4176391fc421da6d61c1b7519cb6c021
+machine_hash: b7fdb8308f00c929584048ed021f57b5ffa353124c3f1026904d6e1d8d199a3d
 product: devin
 product_name: Devin
 record:
@@ -47,10 +47,10 @@ record:
   title: Git Provider Connection Details
   type: change
 related_changes:
+- '[[Changes/Claude Code/2026-08-17-remote-control-effort-picks-made-on-a-phone-or-on-claude-ai-code-now-apply-to-te|Remote
+  Control: effort picks made on a phone or on claude.ai/code now apply…]]'
 - '[[Changes/Codex CLI/2026-08-18-5-developer-workflow-changes-in-rust-v0-148-0|5
   Developer Workflow changes in rust-v0.148.0]]'
-- '[[Changes/Z.ai API/2026-08-18-stronger-coding-capabilities-glm-5-3-delivers-a-significant-improvement-in-codin|Stronger
-  Coding Capabilities]]'
 - '[[Changes/Claude Code/2026-08-19-2-developer-workflow-changes-in-v2-1-236|2 Developer
   Workflow changes in v2.1.236]]'
 source_release: '[[Releases/Devin/devin-2026-08-19-2026-08-19-776e1b54|devin-2026-08-19-2026-08-19-776e1b54]]'
@@ -64,6 +64,8 @@ type: change
 # Git Provider Connection Details
 
 **Devin** · 2026-08-19 · [[Themes/developer-workflow|Developer Workflow]] · Launch · [Official source](https://docs.devin.ai/release-notes/2026) · from [[Releases/Devin/devin-2026-08-19-2026-08-19-776e1b54|Devin updates — 2026-08-19]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -94,7 +96,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
+- Earliest classified record in the tracked set (unreviewed): 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

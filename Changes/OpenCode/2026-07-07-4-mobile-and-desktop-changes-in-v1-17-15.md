@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 9ac1c181db59cd318f64462b7ba2d757971d41602bdcfac6a6be0070bb89ca6a
+machine_hash: 0a3cb46895943b89d704cd43d69532fa2dcf20e49ee970d6935e0c9c44a7fd10
 product: opencode
 product_name: OpenCode
 record:
@@ -49,8 +49,8 @@ record:
   title: 4 Mobile and Desktop changes in v1.17.15
   type: change
 related_changes:
-- '[[Changes/Claude/2026-07-07-claude-cowork-on-web-and-mobile|Claude Cowork on web
-  and mobile]]'
+- '[[Changes/Superwhisper/2026-07-06-now-requires-macos-14-or-later|Now requires macOS
+  14 or later]]'
 - '[[Changes/GitHub Copilot CLI/2026-07-07-3-mobile-and-desktop-changes-in-v1-0-69|3
   Mobile and Desktop changes in v1.0.69]]'
 - '[[Changes/Lovable/2026-07-07-find-in-page-clipboard-and-location-in-the-desktop-app|Find
@@ -66,6 +66,8 @@ type: change
 # 4 Mobile and Desktop changes in v1.17.15
 
 **OpenCode** · 2026-07-07 · [[Themes/mobile-desktop|Mobile and Desktop]] · Digest · [Official source](https://opencode.ai/changelog/v1.17.15) · from [[Releases/OpenCode/opencode-2026-07-07-v1-17-15-4997fcb6|v1.17.15]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -102,7 +104,7 @@ Source: https://opencode.ai/changelog/v1.17.15
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

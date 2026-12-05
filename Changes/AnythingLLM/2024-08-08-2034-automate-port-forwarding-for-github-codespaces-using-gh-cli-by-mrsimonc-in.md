@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: d76bc3caf8f2394823897be373ff240344a56dced42bb01269d8c3056fe152d6
+machine_hash: 0046ac0d269bad016fefaafdef1bc2060c4ad41f5e8e2f0e4de7b34aa5fde16a
 product: anythingllm
 product_name: AnythingLLM
 record:
@@ -59,6 +59,8 @@ type: change
 # 2034 automate port forwarding for GitHub codespaces using gh cli
 
 **AnythingLLM** · 2024-08-08 · [[Themes/automation-scheduling|Automation and Scheduling]] · [Official source](https://github.com/Mintplex-Labs/anything-llm/releases/tag/v1.2.0) · from [[Releases/AnythingLLM/anythingllm-2024-08-08-v1-2-0-github-169221082-6f224418|AnythingLLM v1.2.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -85,7 +87,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-change-gain-with-volume-automation|Change gain, with volume automation]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-change-gain-with-volume-automation|Change gain, with volume automation]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

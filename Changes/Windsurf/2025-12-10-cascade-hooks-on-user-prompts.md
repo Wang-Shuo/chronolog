@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 3f3a6b0b97a8923f0674dae276b546332e34884a250e1e983c4e9101e5d5f525
+machine_hash: 0d4378e95dfb82cdefbd1b278eeabe8df9699d44949d4d1981efd289001174a9
 product: windsurf
 product_name: Windsurf
 record:
@@ -60,6 +60,8 @@ type: change
 # Cascade Hooks on User Prompts
 
 **Windsurf** · 2025-12-10 · [[Themes/apps-integrations|Apps and Integrations]] · Launch · [Official source](https://docs.devin.ai/desktop/changelog#v1-12-41) · from [[Releases/Windsurf/windsurf-2025-12-10-v1-12-41-fc64d619|v1.12.41]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,7 +89,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -8,7 +8,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: b5fcd10ed3baac541a6e280dea3c49d9979f666cbabeed28e05b2812d77af58c
+machine_hash: 6df1df9276a46ffc9369ceaa1091ddc947aa07901699e98ca3dd153283108250
 product: descript
 product_name: Descript
 record:
@@ -62,7 +62,7 @@ type: change
 - [[Changes/Descript/2023-12-05-we-ve-fixed-several-bugs-related-to-the-new-wordless-media-in-the-script-that-sh|Descript fixes several bugs related to the new wordless media in the script…]] · Reliability and Performance
 - [[Changes/Descript/2023-12-05-ai-speaker-authorization-has-been-simplified-so-you-can-upload-a-consent-stateme|AI Speaker authorization has been simplified, so you can Upload a consent statement…]] · Safety and Privacy
 - [[Changes/Descript/2023-12-05-command-e-https-help-descript-com-hc-en-us-articles-10255582172173-keyboard-shor|Command…]] · Memory and Personalization
-- [[Changes/Descript/2023-12-05-general-updates|General Updates]] · Reliability and Performance
+- [[Changes/Descript/2023-12-05-general-updates|General Updates]] · Editor Experience
 - [[Changes/Descript/2023-12-05-ai-action-groups|AI Action groups]] · Interface Experience
 - [[Changes/Descript/2023-12-05-the-escape-key-no-longer-resets-your-tool-selection-in-previous-versions-pressin|The escape key no longer resets your Tool selection]] · Interface Experience
 <!-- chronolog:end -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: ba999ccdfa3251b6aa3323cf5650f0f99b238ff2e79343c352c1cc23d75eab97
+machine_hash: e5711e41de3e83bcde603f7e5e9059ee5adcac67ad16514d42545fab22f6dcc3
 product: open-webui
 product_name: Open WebUI
 record:
@@ -59,6 +59,8 @@ type: change
 # 2 Collaboration changes in v0.2.0
 
 **Open WebUI** · 2024-06-02 · [[Themes/collaboration|Collaboration]] · Digest · [Official source](https://github.com/open-webui/open-webui/releases/tag/v0.2.0) · from [[Releases/Open WebUI/open-webui-2024-06-02-v0-2-0-github-158484646-8756ba44|v0.2.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -93,7 +95,7 @@ Source: https://github.com/open-webui/open-webui/releases/tag/v0.2.0
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
+- Earliest classified record in the tracked set (unreviewed): 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

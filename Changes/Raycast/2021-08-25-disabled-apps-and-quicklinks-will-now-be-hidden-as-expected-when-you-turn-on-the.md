@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 9999fe63fa7e2c0eefc3fff91596c8f83e41056207f79fe54daece34d249c6d0
+machine_hash: 1744aee7a801b7d55d83d64ad0bae90c0c0eb37c145015debb7b10ce19ba3e94
 product: raycast
 product_name: Raycast
 record:
@@ -43,10 +43,10 @@ record:
   title: Disabled apps and quicklinks will now be hidden as expected when you turn…
   type: change
 related_changes:
+- '[[Changes/Notion/2021-07-27-better-access-management-for-your-api-integrations|Better
+  access management for your API integrations]]'
 - '[[Changes/Notion/2021-07-27-new-api-integrations-with-neeva-n8n|New API integrations
   with Neeva & n8n]]'
-- '[[Changes/Raycast/2021-07-29-root-search-add-support-for-detecting-apps-or-preferences-via-symlinked-folders|Root
-  Search : Add support for detecting apps or preferences via symlinked folders]]'
 - '[[Changes/Notion/2021-08-24-new-api-integration-with-tactiq|New API integration
   with Tactiq]]'
 source_release: '[[Releases/Raycast/raycast-2021-08-25-macos-v1-1-22-0-74bc9705|raycast-2021-08-25-macos-v1-1-22-0-74bc9705]]'
@@ -60,6 +60,8 @@ type: change
 # Disabled apps and quicklinks will now be hidden as expected when you turn…
 
 **Raycast** · 2021-08-25 · [[Themes/apps-integrations|Apps and Integrations]] · [Official source](https://www.raycast.com/changelog/macos-v1/1-22-0) · from [[Releases/Raycast/raycast-2021-08-25-macos-v1-1-22-0-74bc9705|Raycast macos-v1 1.22.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -73,7 +75,7 @@ type: change
 
 - [[Changes/Raycast/2021-08-25-3-developer-workflow-changes-in-raycast-macos-v1-1-22-0|3 Developer Workflow changes in Raycast macos-v1 1.22.0]] · Developer Workflow
 - [[Changes/Raycast/2021-08-25-3-interface-experience-changes-in-raycast-macos-v1-1-22-0|3 Interface Experience changes in Raycast macos-v1 1.22.0]] · Interface Experience
-- [[Changes/Raycast/2021-08-25-the-configure-command-action-panel-item-on-the-root-search-will-now-always-take|The Configure Command action panel item ( ⌘ ⇧ , ) on the root search will now always…]] · Editor Experience
+- [[Changes/Raycast/2021-08-25-the-configure-command-action-panel-item-on-the-root-search-will-now-always-take|The Configure Command action panel item ( ⌘ ⇧ , ) on the root search will now always…]] · Interface Experience
 - [[Changes/Raycast/2021-08-25-contacts-added-name-to-the-action-panel-for-more-context|Contacts: Added name to the Action Panel for more context]] · Context Window
 - [[Changes/Raycast/2021-08-25-improve-on-login-start-performance|Improve on-login start performance]] · Account and Access
 - [[Changes/Raycast/2021-08-25-file-search-now-prompts-for-removable-volume-access-permission-if-required-this|File search: Now prompts for "Removable Volume" access permission if required]] · Safety and Privacy
@@ -90,7 +92,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

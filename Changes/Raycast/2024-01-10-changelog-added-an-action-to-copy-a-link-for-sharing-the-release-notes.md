@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: d775204b19ce5f8fa41f674037a542dd855ecbac16cedd929a3037e1462bc083
+machine_hash: eb660214049e5a668d6771d272f1b34689689ac70ebf410dc46f9116a03d0825
 product: raycast
 product_name: Raycast
 record:
@@ -41,10 +41,10 @@ record:
   title: 'Changelog: Added an action to copy a link for sharing the release notes'
   type: change
 related_changes:
+- '[[Changes/Gemini/2023-10-23-your-shared-conversations-now-support-uploaded-images|Your
+  shared conversations now support uploaded images]]'
 - '[[Changes/Raycast/2023-11-15-referral-program|Referral Program]]'
 - "[[Changes/Dify/2024-01-02-the-dify-team|The Dify Team \U0001F6E0️]]"
-- '[[Changes/ChatGPT/2024-01-10-we-re-launching-a-new-chatgpt-plan-for-teams-of-all-sizes-which-provides-a-secur-c68432|Use
-  ChatGPT alongside your team]]'
 source_release: '[[Releases/Raycast/raycast-2024-01-10-macos-v1-1-65-0-fe558ca0|raycast-2024-01-10-macos-v1-1-65-0-fe558ca0]]'
 source_type: raycast_changelog
 theme: collaboration
@@ -56,6 +56,8 @@ type: change
 # Changelog: Added an action to copy a link for sharing the release notes
 
 **Raycast** · 2024-01-10 · [[Themes/collaboration|Collaboration]] · [Official source](https://www.raycast.com/changelog/macos-v1/1-65-0) · from [[Releases/Raycast/raycast-2024-01-10-macos-v1-1-65-0-fe558ca0|Raycast macos-v1 1.65.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -79,14 +81,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Collaboration
 
-- Earlier: 2024-01-10 · ChatGPT · [[Changes/ChatGPT/2024-01-10-we-re-launching-a-new-chatgpt-plan-for-teams-of-all-sizes-which-provides-a-secur-c68432|Use ChatGPT alongside your team]]
+- Earlier: 2024-01-02 · Dify · [[Changes/Dify/2024-01-02-the-dify-team|The Dify Team 🛠️]]
 - Later: 2024-01-17 · Notion · [[Changes/Notion/2024-01-17-a-b-uilt-in-scheduling-tool|A b uilt-in scheduling tool]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
+- Earliest classified record in the tracked set (unreviewed): 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

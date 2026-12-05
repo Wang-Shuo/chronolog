@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 04946a90ab865a66a6a885101eca4ab9b84b1ae93ddf9ed267ae3a12839edc1c
+machine_hash: 23d797d9e7339a38d40c79521d761c19e92173335e62663dc7dbf9f2084bb0a1
 product: notion
 product_name: Notion
 record:
@@ -66,6 +66,8 @@ type: change
 # New page icons
 
 **Notion** · 2023-03-23 · [[Themes/collaboration|Collaboration]] · Launch · [Official source](https://www.notion.com/releases/2023-03-23) · from [[Releases/Notion/notion-2023-03-23-https-www-notion-com-releases-2023-03-23-2385aca7|Notion 2.22: Buttons to automate manual tasks]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -93,7 +95,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
+- Earliest classified record in the tracked set (unreviewed): 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

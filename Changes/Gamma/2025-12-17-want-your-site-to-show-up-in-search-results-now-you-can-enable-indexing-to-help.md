@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 10c33eaa34d7041b0c50f89b664f32d0e2d09afe931ea9adbddc80b0f2734e0e
+machine_hash: 64190880fb6858ab13fe9add2d832c6967f0268e70bccb6e4b5fa527543b52c2
 product: gamma
 product_name: Gamma
 record:
@@ -64,6 +64,8 @@ type: change
 # Want your site to show up in search results?
 
 **Gamma** · 2025-12-17 · [[Themes/search-browsing|Search and Browsing]] · [Official source](https://ideas.gamma.app/changelog/make-your-gamma-site-discoverable-on-google) · from [[Releases/Gamma/gamma-2025-12-17-694320f324488379ae62f7aa-7c5b2aeb|Make your Gamma site discoverable on Google]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -91,7 +93,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-05-28 · Descript · [[Changes/Descript/2020-05-28-added-ability-to-batch-delete-ignore-search-results|Added ability to batch delete/ignore search results]]
+- Earliest classified record in the tracked set (unreviewed): 2020-05-28 · Descript · [[Changes/Descript/2020-05-28-added-ability-to-batch-delete-ignore-search-results|Added ability to batch delete/ignore search results]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

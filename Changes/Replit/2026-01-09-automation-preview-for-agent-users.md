@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: launch
-machine_hash: e67c48342fb992d64868e4ddc9323c6468a1fd6634d1a3d8dd84252c8baacccb
+machine_hash: 5923faa3518ab3eb0eaf91bd2bbad005adcea15b766ca87011a084f6a44fcd8b
 product: replit
 product_name: Replit
 record:
@@ -74,6 +74,8 @@ type: change
 # Automation preview for Agent users
 
 **Replit** · 2026-01-09 · [[Themes/automation-scheduling|Automation and Scheduling]] · Launch · [Official source](https://docs.replit.com/updates/2026/01/09/changelog) · from [[Releases/Replit/replit-2026-01-09-2026-01-09-e20af2fb|Replit updates — 2026-01-09]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -100,7 +102,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-change-gain-with-volume-automation|Change gain, with volume automation]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-change-gain-with-volume-automation|Change gain, with volume automation]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

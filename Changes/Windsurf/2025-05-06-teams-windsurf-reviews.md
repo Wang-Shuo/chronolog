@@ -1,23 +1,23 @@
 ---
 card_id: windsurf-2025-05-06-7aa231
 date: '2025-05-06'
-description: 'Windsurf · 2025-05-06 · Collaboration: Team admins can install a Github
-  app for code review and PR title/description edits'
+description: 'Windsurf · 2025-05-06 · Apps and Integrations: Team admins can install
+  a Github app for code review and PR title/description edits'
 diffusion:
-  first_in_tracked: '[[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create
-    a team here: (source link)]]'
+  first_in_tracked: '[[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If
+    you have a recording with each speaker with a different microphone, or saved…]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 2307
+  lag_days: 2335
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
-  theme: collaboration
+  theme: apps-integrations
   tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 7d493bf2d100f4760f85afcd29d22db7d9f083f0d84859d63fd8dc48320f9c92
+machine_hash: 7164f50bb10812f3f2545bc0cf6bbc7630f1f824b12bb89251b6361883b30f27
 product: windsurf
 product_name: Windsurf
 record:
@@ -38,16 +38,20 @@ record:
   slug: teams-windsurf-reviews
   source_release: windsurf-2025-05-06-v1-8-0-8970184c
   source_type: windsurf_changelog
-  theme: collaboration
+  theme: apps-integrations
+  theme_resolution: semantic-boundary-review-v1
   title: 'Teams: Windsurf Reviews'
   type: change
 related_changes:
-- '[[Changes/Windsurf/2025-05-06-teams-knowledge|Teams: Knowledge]]'
-- '[[Changes/Windsurf/2025-05-06-teams-deploys|Teams Deploys]]'
-- '[[Changes/Windsurf/2025-05-06-teams-analytics|Teams Analytics]]'
+- '[[Changes/Cline/2025-05-03-refactor-message-handling-to-not-show-the-mcp-view-of-the-server-modal|Refactor
+  message handling to not show the MCP View of the server modal]]'
+- '[[Changes/Open WebUI/2025-05-05-2-apps-and-integrations-changes-in-v0-6-6|2 Apps
+  and Integrations changes in v0.6.6]]'
+- '[[Changes/AnythingLLM/2025-05-06-4-apps-and-integrations-changes-in-v1-8-1|4 Apps
+  and Integrations changes in v1.8.1]]'
 source_release: '[[Releases/Windsurf/windsurf-2025-05-06-v1-8-0-8970184c|windsurf-2025-05-06-v1-8-0-8970184c]]'
 source_type: windsurf_changelog
-theme: collaboration
+theme: apps-integrations
 title: 'Teams: Windsurf Reviews'
 type: change
 ---
@@ -55,7 +59,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # Teams: Windsurf Reviews
 
-**Windsurf** · 2025-05-06 · [[Themes/collaboration|Collaboration]] · Launch · [Official source](https://docs.devin.ai/desktop/changelog#v1-8-0) · from [[Releases/Windsurf/windsurf-2025-05-06-v1-8-0-8970184c|v1.8.0]]
+**Windsurf** · 2025-05-06 · [[Themes/apps-integrations|Apps and Integrations]] · Launch · [Official source](https://docs.devin.ai/desktop/changelog#v1-8-0) · from [[Releases/Windsurf/windsurf-2025-05-06-v1-8-0-8970184c|v1.8.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -67,24 +73,24 @@ type: change
 <!-- chronolog:begin region="context" -->
 ## Also in this release
 
-- [[Changes/Windsurf/2025-05-06-teams-knowledge|Teams: Knowledge]] · Collaboration
-- [[Changes/Windsurf/2025-05-06-teams-deploys|Teams Deploys]] · Collaboration
-- [[Changes/Windsurf/2025-05-06-teams-analytics|Teams Analytics]] · Collaboration
+- [[Changes/Windsurf/2025-05-06-teams-knowledge|Teams: Knowledge]] · Enterprise and Administration
+- [[Changes/Windsurf/2025-05-06-teams-deploys|Teams Deploys]] · Enterprise and Administration
+- [[Changes/Windsurf/2025-05-06-teams-analytics|Teams Analytics]] · Model Support
 - [[Changes/Windsurf/2025-05-06-teams-features|Teams Features]] · Collaboration
 - [[Changes/Windsurf/2025-05-06-teams-conversation-sharing|Teams: Conversation Sharing]] · Collaboration
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Collaboration
+## Nearby in Apps and Integrations
 
-- Earlier: 2025-05-06 · Recraft · [[Changes/Recraft/2025-05-06-step-3-reuse-and-share-styles|Step 3: Reuse and share styles]]
-- Later: 2025-05-07 · Midjourney · [[Changes/Midjourney/2025-05-07-we-re-preparing-to-do-a-new-community-idea-ranking-activity-later-this-week-befo|Share your ideas!]]
+- Earlier: 2025-05-06 · AnythingLLM · [[Changes/AnythingLLM/2025-05-06-4-apps-and-integrations-changes-in-v1-8-1|4 Apps and Integrations changes in v1.8.1]]
+- Later: 2025-05-07 · Windsurf · [[Changes/Windsurf/2025-05-07-cascade-plugins|Cascade Plugins]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

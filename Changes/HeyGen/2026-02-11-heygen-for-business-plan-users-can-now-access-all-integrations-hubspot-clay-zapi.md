@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: pricing
-machine_hash: f140f589ed39cf31a26ab40d647ba699d0697246c505c317e028176c89cd394c
+machine_hash: d31ec77d485fd8bdd8599f604f99cb500277992117d32fc465484741f9154a0c
 product: heygen
 product_name: HeyGen
 record:
@@ -74,6 +74,8 @@ type: change
 # Integrations no longer require a separate API plan
 
 **HeyGen** · 2026-02-11 · [[Themes/pricing-model|Pricing Model]] · Pricing · [Official source](https://heygen.noticeable.news/publications/heygen-for-business-integrations) · from [[Releases/HeyGen/heygen-2026-02-11-https-heygen-noticeable-news-publications-heygen-for-business-in-4f3a6b18|Integrations no longer require a separate API plan]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -98,7 +100,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

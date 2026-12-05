@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: change
-machine_hash: a54fcaa05758dca17707d74fc62695bf67da816950b8514afdb29233c4c0f07c
+machine_hash: 7f43da1141dc7f29f8ec7952029653ac7dbdbf26455c3a2cd40d43893e2a7b09
 product: v0
 product_name: v0
 record:
@@ -96,6 +96,8 @@ type: change
 # More model choices, with Enterprise owner controls
 
 **v0** · 2026-09-22 · [[Themes/model-support|Model Support]] · [Official source](https://v0.app/changelog#2026-09-22-model-picker) · from [[Releases/v0/v0-2026-09-22-2026-09-22-model-picker-d8bf5ce7|More model choices, with Enterprise owner controls]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -124,7 +126,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

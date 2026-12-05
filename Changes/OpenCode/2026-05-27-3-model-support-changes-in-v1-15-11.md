@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: f30f551f9d9acc6598f99683427d655cc29683bfdd40299de1c71315e6b6dbb5
+machine_hash: 0d8750c1d6a50651bf6394d3872b30fe3d8430f329a227ca1b6cedefc50b9a9f
 product: opencode
 product_name: OpenCode
 record:
@@ -44,8 +44,8 @@ record:
   title: 3 Model Support changes in v1.15.11
   type: change
 related_changes:
-- '[[Changes/Gemini CLI/2026-05-27-refactor-decouple-auto-model-description-and-configuration-from-releasechannel-b|refactor:
-  decouple auto model description and configuration from releaseChannel]]'
+- '[[Changes/Claude Code/2026-05-27-2-model-support-changes-in-v2-1-152|2 Model Support
+  changes in v2.1.152]]'
 - '[[Changes/Kimi Code/2026-05-27-use-one-retry-classification-for-transient-llm-failures-across-regular-turns-and|Use
   one retry classification for transient LLM failures across regular turns…]]'
 - '[[Changes/Lovable/2026-05-27-new-openai-image-models-for-ai-features-in-your-app|New
@@ -61,6 +61,8 @@ type: change
 # 3 Model Support changes in v1.15.11
 
 **OpenCode** · 2026-05-27 · [[Themes/model-support|Model Support]] · Digest · [Official source](https://opencode.ai/changelog/v1.15.11) · from [[Releases/OpenCode/opencode-2026-05-27-v1-15-11-11e93b8c|v1.15.11]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -96,7 +98,7 @@ Source: https://opencode.ai/changelog/v1.15.11
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

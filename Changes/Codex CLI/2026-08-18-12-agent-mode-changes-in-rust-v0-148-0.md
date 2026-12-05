@@ -1,30 +1,20 @@
 ---
 card_id: codex-cli-2026-08-18-cc1513
 date: '2026-08-18'
-description: 'Codex CLI · 2026-08-18 · Agent Mode: 12 changes in 0.148.0 — #37252
+description: 'Codex CLI · 2026-08-18 · Other changes: 12 changes in 0.148.0 — #37252
   Allow agent roles on full-history forks @copyberry'
-diffusion:
-  first_in_tracked: '[[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents,
-    new docs]]'
-  inference: No adoption, equivalence, or causation claim.
-  lag_days: 1139
-  relation: same-theme-chronology
-  role: later-observed
-  scope: tracked-products-only
-  theme: agent-mode
-  tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 839c88e208f01f0233a14ae22e82de748066c3b4e5606e16cfbd88f21957c209
+machine_hash: 0a8ad6e1d0d6c57b031542c3b9685494b9015f1f1a83b09bc6a5af94cfeb8e1c
 product: codex-cli
 product_name: Codex CLI
 record:
   card_id: codex-cli-2026-08-18-cc1513
   comparison: ''
   date: '2026-08-18'
-  description: 'Codex CLI — 0.148.0: 12 Agent Mode changes'
+  description: 'Codex CLI — 0.148.0: 12 other changes'
   evidence:
   - quote: '#37252 Allow agent roles on full-history forks @copyberry'
     source_release: https://github.com/openai/codex/releases/tag/rust-v0.148.0
@@ -58,25 +48,22 @@ record:
   slug: 12-agent-mode-changes-in-rust-v0-148-0
   source_release: codex-cli-2026-08-18-rust-v0-148-0-github-372686337-4265c0ae
   source_type: github_releases
-  theme: agent-mode
-  title: 12 Agent Mode changes in rust-v0.148.0
+  theme: uncategorized
+  theme_resolution: semantic-boundary-review-v1
+  theme_review_reason: semantic boundary requires source-context review
+  title: 12 other changes in rust-v0.148.0
   type: change
-related_changes:
-- '[[Changes/ElevenLabs/2026-08-17-elevenagents|ElevenAgents]]'
-- '[[Changes/ElevenLabs/2026-08-17-elevenagents-fdc84e|ElevenAgents]]'
-- '[[Changes/OpenHands/2026-08-17-docs-agents-add-a-repository-map-clarifying-what-belongs-where-by-smolpaws-in-ht|docs(agents):
-  add a repository map clarifying what belongs where]]'
 source_release: '[[Releases/Codex CLI/codex-cli-2026-08-18-rust-v0-148-0-github-372686337-4265c0ae|codex-cli-2026-08-18-rust-v0-148-0-github-372686337-4265c0ae]]'
 source_type: github_releases
-theme: agent-mode
-title: 12 Agent Mode changes in rust-v0.148.0
+theme: uncategorized
+title: 12 other changes in rust-v0.148.0
 type: change
 ---
 
 <!-- chronolog:begin region="header" -->
-# 12 Agent Mode changes in rust-v0.148.0
+# 12 other changes in rust-v0.148.0
 
-**Codex CLI** · 2026-08-18 · [[Themes/agent-mode|Agent Mode]] · Digest · [Official source](https://github.com/openai/codex/releases/tag/rust-v0.148.0) · from [[Releases/Codex CLI/codex-cli-2026-08-18-rust-v0-148-0-github-372686337-4265c0ae|0.148.0]]
+**Codex CLI** · 2026-08-18 · Other changes · Digest · [Official source](https://github.com/openai/codex/releases/tag/rust-v0.148.0) · from [[Releases/Codex CLI/codex-cli-2026-08-18-rust-v0-148-0-github-372686337-4265c0ae|0.148.0]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -128,16 +115,11 @@ Source: https://github.com/openai/codex/releases/tag/rust-v0.148.0
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Agent Mode
 
-- Earlier: 2026-08-17 · OpenHands · [[Changes/OpenHands/2026-08-17-docs-agents-add-a-repository-map-clarifying-what-belongs-where-by-smolpaws-in-ht|docs(agents): add a repository map clarifying what belongs where]]
-- Later: 2026-08-18 · Kimi Code · [[Changes/Kimi Code/2026-08-18-2-agent-mode-changes-in-kimi-code-0-37-0|2 Agent Mode changes in Kimi Code 0.37.0]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
-## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

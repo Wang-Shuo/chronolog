@@ -1,23 +1,13 @@
 ---
 card_id: dify-2025-12-11-b63d7b
 date: '2025-12-11'
-description: 'Dify · 2025-12-11 · Model Support: 9 changes in v1.11.0 - Your knowledge
+description: 'Dify · 2025-12-11 · Other changes: 9 changes in v1.11.0 - Your knowledge
   base just went from mono to full HD — Sticking with a regular text‑only model? Cool…'
-diffusion:
-  first_in_tracked: '[[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We
-    made more improvements to the ChatGPT model!]]'
-  inference: No adoption, equivalence, or causation claim.
-  lag_days: 1067
-  relation: same-theme-chronology
-  role: later-observed
-  scope: tracked-products-only
-  theme: model-support
-  tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: cd3660b5bb6bbfd10d0870d86984c7eb8314822ab4c4116eef8fc77808021d7a
+machine_hash: c77f686f83269a6fcab4c440d92a9af390259b8aff961141dc98ac92cd50f044
 product: dify
 product_name: Dify
 record:
@@ -25,7 +15,7 @@ record:
   comparison: ''
   date: '2025-12-11'
   description: 'Dify — v1.11.0 - Your knowledge base just went from mono to full HD:
-    9 Model Support changes'
+    9 other changes'
   evidence:
   - quote: Sticking with a regular text‑only model? Cool — the images still go along
       for the ride and will appear in prompts when you use a Vision‑enabled LLM.
@@ -57,27 +47,22 @@ record:
   slug: 9-model-support-changes-in-1-11-0
   source_release: dify-2025-12-11-1-11-0-github-269442254-945416fa
   source_type: github_releases
-  theme: model-support
-  title: 9 Model Support changes in 1.11.0
+  theme: uncategorized
+  theme_resolution: semantic-boundary-review-v1
+  theme_review_reason: semantic boundary requires source-context review
+  title: 9 other changes in 1.11.0
   type: change
-related_changes:
-- '[[Changes/ChatGPT/2025-12-11-today-we-re-releasing-gpt-5-2-the-next-upgrade-to-the-gpt-5-series-gpt-5-2-is-sm|Today,
-  we’re releasing GPT-5.2, the next upgrade to the GPT-5 series]]'
-- '[[Changes/Cline/2025-12-11-11-model-support-changes-in-v3-41-0|11 Model Support
-  changes in v3.41.0]]'
-- '[[Changes/Codex CLI/2025-12-11-introducing-gpt-5-2-our-latest-frontier-model-with-improvements-across-knowledge|Introducing
-  gpt-5.2 our latest frontier model with improvements across knowledge…]]'
 source_release: '[[Releases/Dify/dify-2025-12-11-1-11-0-github-269442254-945416fa|dify-2025-12-11-1-11-0-github-269442254-945416fa]]'
 source_type: github_releases
-theme: model-support
-title: 9 Model Support changes in 1.11.0
+theme: uncategorized
+title: 9 other changes in 1.11.0
 type: change
 ---
 
 <!-- chronolog:begin region="header" -->
-# 9 Model Support changes in 1.11.0
+# 9 other changes in 1.11.0
 
-**Dify** · 2025-12-11 · [[Themes/model-support|Model Support]] · Digest · [Official source](https://github.com/langgenius/dify/releases/tag/1.11.0) · from [[Releases/Dify/dify-2025-12-11-1-11-0-github-269442254-945416fa|v1.11.0 - Your knowledge base just went from mono to full HD]]
+**Dify** · 2025-12-11 · Other changes · Digest · [Official source](https://github.com/langgenius/dify/releases/tag/1.11.0) · from [[Releases/Dify/dify-2025-12-11-1-11-0-github-269442254-945416fa|v1.11.0 - Your knowledge base just went from mono to full HD]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -124,16 +109,11 @@ Source: https://github.com/langgenius/dify/releases/tag/1.11.0
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Model Support
 
-- Earlier: 2025-12-11 · Codex CLI · [[Changes/Codex CLI/2025-12-11-introducing-gpt-5-2-our-latest-frontier-model-with-improvements-across-knowledge|Introducing gpt-5.2 our latest frontier model with improvements across knowledge…]]
-- Later: 2025-12-11 · GitHub Copilot CLI · [[Changes/GitHub Copilot CLI/2025-12-11-add-support-for-gpt-5-2|Add support for GPT-5.2]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
-## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

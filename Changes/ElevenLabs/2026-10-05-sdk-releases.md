@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 9ba2d8cc979f56897de43498273ecb1dd4b1e8df55e035c6bf5f9838ea603ef5
+machine_hash: 818e1e682eb2b684f4665892ea37dc7923fbbca3fbea6619e55e70e6b1f07d55
 product: elevenlabs
 product_name: ElevenLabs
 record:
@@ -47,6 +47,7 @@ related_changes:
 - '[[Changes/ElevenLabs/2026-10-05-swift-sdk|Swift SDK]]'
 source_release: '[[Releases/ElevenLabs/elevenlabs-2026-10-05-2026-10-05-4039c076|elevenlabs-2026-10-05-2026-10-05-4039c076]]'
 source_type: elevenlabs_changelog
+superseded: true
 theme: apps-integrations
 title: SDK releases
 type: change

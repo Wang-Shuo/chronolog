@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: launch
-machine_hash: 3c96cb469ce9406f84f78b1f47a8c3f4dfac2d9a1959ca03a5cb73db1c798547
+machine_hash: 8f616060db6e9edd29ba52bbc8f871f1bc64f11c92d0f1829af9371fc2cb8902
 product: runway
 product_name: Runway
 record:
@@ -66,6 +66,8 @@ type: change
 # Introducing Team Plan
 
 **Runway** · 2026-09-04 · [[Themes/agent-mode|Agent Mode]] · Launch · [Official source](https://runway.com/changelog) · from [[Releases/Runway/runway-2026-09-04-2026-09-04-introducing-team-plan-c8d46c03|Introducing Team Plan]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -88,7 +90,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

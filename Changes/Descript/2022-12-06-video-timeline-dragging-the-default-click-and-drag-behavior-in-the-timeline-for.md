@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: a2c1d35758420f51c02edde8dbba10de7a872ec5994b431a17b67dfc8b037337
+machine_hash: 67c8edb2565d6dbf8df8d0d01ed83bbcd609e40b45fb7f6173300e96afeb399a
 product: descript
 product_name: Descript
 record:
@@ -64,6 +64,8 @@ type: change
 # **Video timeline dragging**
 
 **Descript** · 2022-12-06 · [[Themes/multimodal|Multimodal Input]] · [Official source](https://feedback.descript.com/changelog/version-53-release) · from [[Releases/Descript/descript-2022-12-06-6390ca284a4a0d64fa565273-4848d9c2|Version 53 Release]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -89,7 +91,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

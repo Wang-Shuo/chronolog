@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 04f0c028046e69b2cfa35b7e7bb98ac168299929829f690596dbe214b14f428b
+machine_hash: cc60838f4d7ddac7f75b563bfc0160cf23a84c895869d2e3a854bad980d03acb
 product: open-webui
 product_name: Open WebUI
 record:
@@ -45,8 +45,10 @@ record:
     without admin…"
   type: change
 related_changes:
-- '[[Changes/ElevenLabs/2025-11-05-android-sdk|Android SDK]]'
-- '[[Changes/ElevenLabs/2025-11-05-ios-sdk|iOS SDK]]'
+- '[[Changes/LM Studio/2025-11-04-update-dependencies-to-support-macos-26|Update dependencies
+  to support macOS 26]]'
+- '[[Changes/LM Studio/2025-11-04-improved-macos-26-compatibility-and-support|Improved
+  macOS 26 compatibility and support]]'
 - '[[Changes/Lovable/2025-11-05-desktop-notifications|Desktop notifications]]'
 source_release: '[[Releases/Open WebUI/open-webui-2025-11-06-v0-6-35-github-260376122-7fa65234|open-webui-2025-11-06-v0-6-35-github-260376122-7fa65234]]'
 source_type: github_releases
@@ -60,6 +62,8 @@ type: change
 # 📱 Chat controls button is now properly hidden on mobile for users without admin…
 
 **Open WebUI** · 2025-11-06 · [[Themes/mobile-desktop|Mobile and Desktop]] · [Official source](https://github.com/open-webui/open-webui/releases/tag/v0.6.35) · from [[Releases/Open WebUI/open-webui-2025-11-06-v0-6-35-github-260376122-7fa65234|v0.6.35]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -95,13 +99,13 @@ type: change
 ## Nearby in Mobile and Desktop
 
 - Earlier: 2025-11-05 · Lovable · [[Changes/Lovable/2025-11-05-desktop-notifications|Desktop notifications]]
-- Later: 2025-11-12 · ElevenLabs · [[Changes/ElevenLabs/2025-11-12-android-sdk|Android SDK]]
+- Later: 2025-11-12 · GitHub Copilot CLI · [[Changes/GitHub Copilot CLI/2025-11-12-ensure-commands-on-windows-use-powershell-when-available-fixes-https-github-com|Ensure ! commands on Windows use PowerShell when available…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

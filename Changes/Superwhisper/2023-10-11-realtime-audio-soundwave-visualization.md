@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: aaea41f75e79c84b084bcb80646dd56c5a9b7918e24262b6115a78c60fc67958
+machine_hash: fc2124a4430bf55156361cfedb0e0a756c0deac5aeeee19ccf202fa90e4a9792
 product: superwhisper
 product_name: Superwhisper
 record:
@@ -58,6 +58,8 @@ type: change
 # Realtime audio soundwave visualization
 
 **Superwhisper** · 2023-10-11 · [[Themes/voice|Voice and Audio]] · [Official source](https://superwhisper.com/changelog?platform=macos) · from [[Releases/Superwhisper/superwhisper-2023-10-11-macos-1-15-0-13a512fb|Superwhisper macOS 1.15.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -74,13 +76,13 @@ type: change
 ## Nearby in Voice and Audio
 
 - Earlier: 2023-09-28 · Descript · [[Changes/Descript/2023-09-28-repair-audio-drift-added-a-new-file-repair-tool-https-help-descript-com-hc-en-us| Repair audio drift: Added a new file repair…]]
-- Later: 2023-10-17 · Descript · [[Changes/Descript/2023-10-17-instant-speaker-creation|Instant speaker creation]]
+- Later: 2023-10-17 · Descript · [[Changes/Descript/2023-10-17-a-major-advancement-in-speed-quality-of-ai-speech|A major advancement in speed & quality of AI speech]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

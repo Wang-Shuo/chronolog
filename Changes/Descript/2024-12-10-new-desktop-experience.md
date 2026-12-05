@@ -1,22 +1,22 @@
 ---
 card_id: descript-2024-12-10-7be55e
 date: '2024-12-10'
-description: 'Descript · 2024-12-10 · Mobile and Desktop: Descript’s [new…'
+description: 'Descript · 2024-12-10 · Reliability and Performance: Descript’s [new…'
 diffusion:
-  first_in_tracked: '[[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command
-    + R to insert a speaker label (ctrl + R on Windows)]]'
+  first_in_tracked: '[[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening
+    Projects is now much faster]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 2221
+  lag_days: 2213
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
-  theme: mobile-desktop
+  theme: reliability-performance
   tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 9324151baaea05fde0f7dce620dde15031d7a67bc210684bd6bfb457016aac4a
+machine_hash: fc26449e423b5c5c7cd19b4d3c0ddca2e57d05a6b8d0e356a1401f6f910bf3e5
 product: descript
 product_name: Descript
 record:
@@ -45,19 +45,20 @@ record:
   slug: new-desktop-experience
   source_release: descript-2024-12-10-67587babd7b29e4528d4ed4a-3e643447
   source_type: canny_changelog
-  theme: mobile-desktop
+  theme: reliability-performance
+  theme_resolution: semantic-boundary-review-v1
   title: New Desktop experience
   type: change
 related_changes:
-- '[[Changes/Notion/2024-12-05-capture-notes-with-new-ios-shortcuts|Capture notes
-  with new iOS shortcuts]]'
-- '[[Changes/Suno/2024-12-06-exciting-news-try-v4-for-free-when-you-download-the-mobile-app-now-available-on|Exciting
-  news!]]'
-- '[[Changes/Suno/2024-12-06-this-is-the-first-version-of-suno-for-android-we-wanted-to-get-it-into-your-hand|This
-  is the first version of Suno for Android]]'
+- "[[Changes/Open WebUI/2024-12-07-rich-text-reliability-improved-the-reliability-and-stability-of-rich-text-input|\U0001F4CB
+  Rich Text Reliability]]"
+- '[[Changes/Runway/2024-12-07-control-handheld-shake-and-speed-in-your-generations-using-the-edit-video-featur|Handheld
+  camera shake in Gen-3 Alpha and Gen-3 Alpha Turbo]]'
+- '[[Changes/Dify/2024-12-09-improved-overall-code-quality-and-performance-by-removing-redundant-styles-in-co|Improved
+  overall code quality and performance by removing redundant styles…]]'
 source_release: '[[Releases/Descript/descript-2024-12-10-67587babd7b29e4528d4ed4a-3e643447|descript-2024-12-10-67587babd7b29e4528d4ed4a-3e643447]]'
 source_type: canny_changelog
-theme: mobile-desktop
+theme: reliability-performance
 title: New Desktop experience
 type: change
 ---
@@ -65,7 +66,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # New Desktop experience
 
-**Descript** · 2024-12-10 · [[Themes/mobile-desktop|Mobile and Desktop]] · Launch · [Official source](https://feedback.descript.com/changelog/release-version-104) · from [[Releases/Descript/descript-2024-12-10-67587babd7b29e4528d4ed4a-3e643447|Release Version 104]]
+**Descript** · 2024-12-10 · [[Themes/reliability-performance|Reliability and Performance]] · Launch · [Official source](https://feedback.descript.com/changelog/release-version-104) · from [[Releases/Descript/descript-2024-12-10-67587babd7b29e4528d4ed4a-3e643447|Release Version 104]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -83,16 +86,16 @@ type: change
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Mobile and Desktop
+## Nearby in Reliability and Performance
 
-- Earlier: 2024-12-06 · Suno · [[Changes/Suno/2024-12-06-this-is-the-first-version-of-suno-for-android-we-wanted-to-get-it-into-your-hand|This is the first version of Suno for Android]]
-- Later: 2024-12-12 · OpenHands · [[Changes/OpenHands/2024-12-12-make-layout-responsive-for-mobile-devices-by-tofarr-in-https-github-com-all-hand|Make layout responsive for mobile devices]]
+- Earlier: 2024-12-09 · Dify · [[Changes/Dify/2024-12-09-improved-overall-code-quality-and-performance-by-removing-redundant-styles-in-co|Improved overall code quality and performance by removing redundant styles…]]
+- Later: 2024-12-11 · Ollama · [[Changes/Ollama/2024-12-11-improved-memory-estimation-when-scheduling-models|Improved memory estimation when scheduling models]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

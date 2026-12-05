@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: b91d7d87315263e14ff6521eed2e3fe796c353f42bf1b5fd3b68e1b6b7f50fb8
+machine_hash: cd46a2a610df2b3280fd103ddb21694889e304e74ace78eca58635f65bccd7f8
 product: open-webui
 product_name: Open WebUI
 record:
@@ -62,6 +62,8 @@ type: change
 # 🌐 **Custom Azure TTS API URL Support Added**
 
 **Open WebUI** · 2025-05-06 · [[Themes/enterprise-admin|Enterprise and Administration]] · [Official source](https://github.com/open-webui/open-webui/releases/tag/v0.6.7) · from [[Releases/Open WebUI/open-webui-2025-05-06-v0-6-7-github-216889065-023e7527|v0.6.7]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -88,13 +90,13 @@ type: change
 ## Nearby in Enterprise and Administration
 
 - Earlier: 2025-05-05 · Open WebUI · [[Changes/Open WebUI/2025-05-05-looking-for-an-enterprise-plan-https-docs-openwebui-com-enterprise-speak-with-ou| Looking for an Enterprise Plan((source link)]]
-- Later: 2025-05-09 · Replit · [[Changes/Replit/2025-05-09-teams-and-enterprise|Teams and Enterprise]]
+- Later: 2025-05-06 · Windsurf · [[Changes/Windsurf/2025-05-06-teams-knowledge|Teams: Knowledge]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
+- Earliest classified record in the tracked set (unreviewed): 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

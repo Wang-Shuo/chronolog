@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: pricing
-machine_hash: a2fd7435f09b3d8911aed49b0654812e4c9ff8681b1aa14af3b0925e9982dfaa
+machine_hash: ee10236d69c8e376cda845c46e2c4ce2e1154a0a6cda86174a1cd19a38940092
 product: gemini-cli
 product_name: Gemini CLI
 record:
@@ -57,6 +57,8 @@ type: change
 # feat(billing): implement G1 AI credits overage flow with billing telemetry
 
 **Gemini CLI** · 2026-03-03 · [[Themes/pricing-model|Pricing Model]] · Pricing · [Official source](https://github.com/google-gemini/gemini-cli/releases/tag/v0.32.0) · from [[Releases/Gemini CLI/gemini-cli-2026-03-03-v0-32-0-github-292766674-53a1a89a|Release v0.32.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,7 +88,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: c7f18780b55e398a50e291225d69e9f04443fa64bac627d3f38689e0dea5ee4e
+machine_hash: 2c6316f125f6094827420c6e1a762380664ec8582e18ac03b274d6666a9ba24b
 product: synthesia
 product_name: Synthesia
 record:
@@ -60,6 +60,8 @@ type: change
 # Snap to Grid
 
 **Synthesia** · 2021-04-09 · [[Themes/multimodal|Multimodal Input]] · [Official source](https://www.synthesia.io/updates/snap-to-grid) · from [[Releases/Synthesia/synthesia-2021-04-09-https-www-synthesia-io-updates-snap-to-grid-68cb0d19|Snap to Grid]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -82,7 +84,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

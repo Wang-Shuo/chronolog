@@ -1,0 +1,14 @@
+{
+  "purpose": "Known development retrieval coverage, not classifier accuracy or a quality gate",
+  "sample_size": 133,
+  "top_k_theme_coverage": {
+    "1": 45,
+    "2": 62,
+    "3": 75
+  },
+  "retrieval_fixed_before_reading_query_labels": true,
+  "ranking_or_k_changed_after_diagnostics": false,
+  "old_labels_changed": false,
+  "new_independent_samples_selected": false,
+  "protocol_sha256": "46ac5ac215279cf2e1d4362afc17e42f84a889a4fbe69dc91603b798ac3e40c1"
+}

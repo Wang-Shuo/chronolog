@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 3a33e3b030d0df9daa7b5377c7fb25ab84e48fbeed26300027f463d9cbd0fb7c
+machine_hash: 5914bcb683d4c1ce44d5e590099122e01266ddcf8baf24f0fc9b620d03b37ca0
 product: descript
 product_name: Descript
 record:
@@ -50,8 +50,8 @@ record:
   title: 'Early access: Automatically assign multicam'
   type: change
 related_changes:
-- '[[Changes/Synthesia/2021-11-26-you-can-now-embed-synthesia-videos-directly-on-your-website-edits-in-studio-upda|Video
-  embeds]]'
+- '[[Changes/Descript/2021-11-16-pause-screen-recordings-on-macos|Pause screen recordings
+  on macOS]]'
 - '[[Changes/Descript/2021-12-07-users-experiencing-unexpected-performance-issues-high-cpu-usage-or-spinning-fans|Users
   experiencing unexpected performance issues, high CPU usage, or spinning fans…]]'
 - '[[Changes/Descript/2021-12-21-automatically-assign-multicam-early-access-feature|Automatically
@@ -67,6 +67,8 @@ type: change
 # Early access: Automatically assign multicam
 
 **Descript** · 2022-01-11 · [[Themes/multimodal|Multimodal Input]] · Launch · [Official source](https://feedback.descript.com/changelog/version-30-release) · from [[Releases/Descript/descript-2022-01-11-6390c9df4a4a0d64fa56496c-c85ba67c|Version 30 Release]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -92,7 +94,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 12aeb483810914110d45418db2d3815edf00e6b23cb239846c0fcabcec036a72
+machine_hash: f9ffc2cd210cb4d348405c540b09833ce5111b717fc210340809adad53001b86
 product: codex-cli
 product_name: Codex CLI
 record:
@@ -42,7 +42,7 @@ record:
   title: '[#3071] Use experimental reasoning summary'
   type: change
 related_changes:
-- '[[Changes/Descript/2025-08-29-new-in-ai-speakers-eleven-labs-v3|New in AI Speakers—Eleven
+- '[[Changes/Descript/2025-08-29-how-to-access-eleven-labs-v3|How to access Eleven
   Labs V3]]'
 - '[[Changes/Codex CLI/2025-09-02-2-model-support-changes-in-rust-v0-28-0|2 Model
   Support changes in rust-v0.28.0]]'
@@ -59,6 +59,8 @@ type: change
 # [#3071] Use experimental reasoning summary
 
 **Codex CLI** · 2025-09-03 · [[Themes/model-support|Model Support]] · [Official source](https://github.com/openai/codex/releases/tag/rust-v0.29.0) · from [[Releases/Codex CLI/codex-cli-2025-09-03-rust-v0-29-0-github-244361437-fe9adbc1|0.29.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -70,9 +72,9 @@ type: change
 <!-- chronolog:begin region="context" -->
 ## Also in this release
 
-- [[Changes/Codex CLI/2025-09-03-3089-docs-update-link-to-https-agents-md|♯3089 Docs: update link to (source link)]] · Agent Mode
 - [[Changes/Codex CLI/2025-09-03-3061-show-loading-state-when-search-results-are-pending|♯3061 Show loading state when @ search results are pending]] · Search and Browsing
 - [[Changes/Codex CLI/2025-09-03-2-mobile-and-desktop-changes-in-rust-v0-29-0|2 Mobile and Desktop changes in rust-v0.29.0]] · Mobile and Desktop
+- [[Changes/Codex CLI/2025-09-03-3089-docs-update-link-to-https-agents-md|♯3089 Docs: update link to (source link)]] · Other changes
 - [[Changes/Codex CLI/2025-09-03-19-other-changes-in-rust-v0-29-0|19 other changes in rust-v0.29.0]] · Other changes
 <!-- chronolog:end -->
 
@@ -86,7 +88,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

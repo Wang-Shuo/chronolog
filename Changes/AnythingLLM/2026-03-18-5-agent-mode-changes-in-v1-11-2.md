@@ -1,30 +1,20 @@
 ---
 card_id: anythingllm-2026-03-18-8cb35b
 date: '2026-03-18'
-description: 'AnythingLLM · 2026-03-18 · Agent Mode: 5 changes in AnythingLLM v1.11.2
+description: 'AnythingLLM · 2026-03-18 · Other changes: 5 changes in AnythingLLM v1.11.2
   — [x] Metrics for Agent calls'
-diffusion:
-  first_in_tracked: '[[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents,
-    new docs]]'
-  inference: No adoption, equivalence, or causation claim.
-  lag_days: 986
-  relation: same-theme-chronology
-  role: later-observed
-  scope: tracked-products-only
-  theme: agent-mode
-  tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 7befbc2b10615195d319f453aa227b66b3c63c857db8f24e0c15bf11999f7bd0
+machine_hash: 26316f3182b9c04129e46d4405990fee204ad9e45cf4d58f4c2a5f165ccfa304
 product: anythingllm
 product_name: AnythingLLM
 record:
   card_id: anythingllm-2026-03-18-8cb35b
   comparison: ''
   date: '2026-03-18'
-  description: 'AnythingLLM — AnythingLLM v1.11.2: 5 Agent Mode changes'
+  description: 'AnythingLLM — AnythingLLM v1.11.2: 5 other changes'
   evidence:
   - quote: '[x] Metrics for Agent calls'
     source_release: https://github.com/Mintplex-Labs/anything-llm/releases/tag/v1.11.2
@@ -45,27 +35,22 @@ record:
   slug: 5-agent-mode-changes-in-v1-11-2
   source_release: anythingllm-2026-03-18-v1-11-2-github-298198229-73b3335a
   source_type: github_releases
-  theme: agent-mode
-  title: 5 Agent Mode changes in v1.11.2
+  theme: uncategorized
+  theme_resolution: semantic-boundary-review-v1
+  theme_review_reason: semantic boundary requires source-context review
+  title: 5 other changes in v1.11.2
   type: change
-related_changes:
-- '[[Changes/Dify/2026-03-17-5-agent-mode-changes-in-1-13-1|5 Agent Mode changes in
-  1.13.1]]'
-- '[[Changes/Gemini CLI/2026-03-17-7-agent-mode-changes-in-v0-34-0|7 Agent Mode changes
-  in v0.34.0]]'
-- '[[Changes/Ollama/2026-03-17-you-can-ask-your-openclaw-to-run-tasks-using-claude-with-subagents|You
-  can ask your OpenClaw to run tasks using claude with subagents]]'
 source_release: '[[Releases/AnythingLLM/anythingllm-2026-03-18-v1-11-2-github-298198229-73b3335a|anythingllm-2026-03-18-v1-11-2-github-298198229-73b3335a]]'
 source_type: github_releases
-theme: agent-mode
-title: 5 Agent Mode changes in v1.11.2
+theme: uncategorized
+title: 5 other changes in v1.11.2
 type: change
 ---
 
 <!-- chronolog:begin region="header" -->
-# 5 Agent Mode changes in v1.11.2
+# 5 other changes in v1.11.2
 
-**AnythingLLM** · 2026-03-18 · [[Themes/agent-mode|Agent Mode]] · Digest · [Official source](https://github.com/Mintplex-Labs/anything-llm/releases/tag/v1.11.2) · from [[Releases/AnythingLLM/anythingllm-2026-03-18-v1-11-2-github-298198229-73b3335a|AnythingLLM v1.11.2]]
+**AnythingLLM** · 2026-03-18 · Other changes · Digest · [Official source](https://github.com/Mintplex-Labs/anything-llm/releases/tag/v1.11.2) · from [[Releases/AnythingLLM/anythingllm-2026-03-18-v1-11-2-github-298198229-73b3335a|AnythingLLM v1.11.2]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -95,16 +80,11 @@ Source: https://github.com/Mintplex-Labs/anything-llm/releases/tag/v1.11.2
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Agent Mode
 
-- Earlier: 2026-03-17 · Ollama · [[Changes/Ollama/2026-03-17-you-can-ask-your-openclaw-to-run-tasks-using-claude-with-subagents|You can ask your OpenClaw to run tasks using claude with subagents]]
-- Later: 2026-03-18 · GitHub Copilot CLI · [[Changes/GitHub Copilot CLI/2026-03-18-2-agent-mode-changes-in-v1-0-8|2 Agent Mode changes in v1.0.8]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
-## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

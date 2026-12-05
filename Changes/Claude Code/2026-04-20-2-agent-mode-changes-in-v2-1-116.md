@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 83181f9580bb308afc132131bb53cd9349d64f47c44f1812c96e09c495ae6ad7
+machine_hash: 2ddc1592903ef582700a2db6956d0e3f6c91585d6f9f9523933ef5b4da35f502
 product: claude-code
 product_name: Claude Code
 record:
@@ -45,7 +45,8 @@ record:
   title: 2 Agent Mode changes in v2.1.116
   type: change
 related_changes:
-- '[[Changes/Replit/2026-04-17-agent|Agent]]'
+- '[[Changes/Replit/2026-04-17-agent-suggests-follow-up-tasks|Agent suggests follow-up
+  tasks]]'
 - '[[Changes/Replit/2026-04-17-new-agent-modes-dropdown|New Agent modes dropdown]]'
 - '[[Changes/Replit/2026-04-17-replit-agent-on-google-cloud-marketplace|Replit Agent
   on Google Cloud Marketplace]]'
@@ -60,6 +61,8 @@ type: change
 # 2 Agent Mode changes in v2.1.116
 
 **Claude Code** · 2026-04-20 · [[Themes/agent-mode|Agent Mode]] · Digest · [Official source](https://github.com/anthropics/claude-code/releases/tag/v2.1.116) · from [[Releases/Claude Code/claude-code-2026-04-20-v2-1-116-github-311446114-3b24dc7e|v2.1.116]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -93,7 +96,7 @@ Source: https://github.com/anthropics/claude-code/releases/tag/v2.1.116
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

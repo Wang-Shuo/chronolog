@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 76eb298567eb698c9904a1dc4a11ecf4408ff99823ef25e13b58bd5b54f6a64e
+machine_hash: a73a86954c649b0c439740f1cb9dedb7b884541a68fc7580c01fab2d132a2ef8
 product: raycast
 product_name: Raycast
 record:
@@ -60,6 +60,8 @@ type: change
 # My Schedule: Icon is now dynamically showing the current date
 
 **Raycast** · 2023-09-21 · [[Themes/automation-scheduling|Automation and Scheduling]] · [Official source](https://www.raycast.com/changelog/macos-v1/1-59-0) · from [[Releases/Raycast/raycast-2023-09-21-macos-v1-1-59-0-9c8e24fb|Raycast macos-v1 1.59.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -73,7 +75,7 @@ type: change
 
 - [[Changes/Raycast/2023-09-21-sonoma-ready|Sonoma ready]] · Interface Experience
 - [[Changes/Raycast/2023-09-21-dynamic-placeholders-automatically-set-the-selection-in-the-right-place-when-ins|Dynamic Placeholders : Automatically set the selection in the right place…]] · Interface Experience
-- [[Changes/Raycast/2023-09-21-root-search-support-searching-apps-by-english-names-when-using-a-non-english-lan|Root Search: Support searching apps by English names when using a non-English language]] · Apps and Integrations
+- [[Changes/Raycast/2023-09-21-root-search-support-searching-apps-by-english-names-when-using-a-non-english-lan|Root Search: Support searching apps by English names when using a non-English language]] · Interface Experience
 - [[Changes/Raycast/2023-09-21-scheduled-exports-pro|Scheduled Exports (Pro)]] · Automation and Scheduling
 - [[Changes/Raycast/2023-09-21-3-other-changes-in-raycast-macos-v1-1-59-0|3 other changes in Raycast macos-v1 1.59.0]] · Other changes
 <!-- chronolog:end -->
@@ -88,7 +90,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-change-gain-with-volume-automation|Change gain, with volume automation]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-change-gain-with-volume-automation|Change gain, with volume automation]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

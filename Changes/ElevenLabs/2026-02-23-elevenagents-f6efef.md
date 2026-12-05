@@ -1,24 +1,23 @@
 ---
 card_id: elevenlabs-2026-02-23-f6efef
 date: '2026-02-23'
-description: 'ElevenLabs · 2026-02-23 · Account and Access: **OAuth and advanced authentication
-  for MCP servers**: MCP servers now support workspace auth connections…'
+description: 'ElevenLabs · 2026-02-23 · Model Support: **OAuth and advanced authentication
+  for MCP servers**: MCP servers now support workspace auth connections, enabling…'
 diffusion:
-  first_in_tracked: "[[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign
-    into Notion with your Apple ID \U0001F5DD️ The perfect combination of speedy and
-    secure]]"
+  first_in_tracked: '[[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We
+    made more improvements to the ChatGPT model!]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 2036
+  lag_days: 1141
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
-  theme: account-access
+  theme: model-support
   tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 8643c2bef2822a2f06587d9478e9aaeb26bf41d27ca75a482339b6d235c44690
+machine_hash: a842d59a365a2ace0f9c63e912a4748f4adf92940e5c900d3a17e4605ceab53f
 product: elevenlabs
 product_name: ElevenLabs
 record:
@@ -92,33 +91,19 @@ record:
   slug: elevenagents
   source_release: elevenlabs-2026-02-23-2026-02-23-19067983
   source_type: elevenlabs_changelog
-  theme: account-access
-  theme_matches:
-  - matched_terms:
-    - authentication
-    - oauth
-    score: 100
-    theme: account-access
-  - matched_terms:
-    - agents
-    score: 50
-    theme: agent-mode
-  - matched_terms:
-    - mcp
-    score: 50
-    theme: apps-integrations
+  theme: model-support
+  theme_resolution: semantic-boundary-review-v1
   title: ElevenAgents
   type: change
 related_changes:
-- '[[Changes/AnythingLLM/2026-02-18-new-login-page-ui-by-shatfield4-in-https-github-com-mintplex-labs-anything-llm-p|New
-  login page UI]]'
-- '[[Changes/Claude Code/2026-02-19-improved-performance-by-caching-authentication-failures-for-http-and-sse-mcp-ser|Improved
-  performance by caching authentication failures for HTTP and SSE MCP…]]'
-- '[[Changes/OpenCode/2026-02-19-3-account-and-access-changes-in-v1-2-7|3 Account
-  and Access changes in v1.2.7]]'
+- '[[Changes/Midjourney/2026-02-20-please-note|Please Note]]'
+- '[[Changes/OpenCode/2026-02-20-core-remove-unnecessary-deep-clones-from-session-loop-and-llm-stream|Core
+  Remove unnecessary deep clones from session loop and LLM stream]]'
+- '[[Changes/Ollama/2026-02-21-2-model-support-changes-in-v0-17-0|2 Model Support
+  changes in v0.17.0]]'
 source_release: '[[Releases/ElevenLabs/elevenlabs-2026-02-23-2026-02-23-19067983|elevenlabs-2026-02-23-2026-02-23-19067983]]'
 source_type: elevenlabs_changelog
-theme: account-access
+theme: model-support
 title: ElevenAgents
 type: change
 ---
@@ -126,7 +111,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # ElevenAgents
 
-**ElevenLabs** · 2026-02-23 · [[Themes/account-access|Account and Access]] · Launch · [Official source](https://elevenlabs.io/docs/changelog/2026/2/23) · from [[Releases/ElevenLabs/elevenlabs-2026-02-23-2026-02-23-19067983|ElevenLabs updates — 2026-02-23]]
+**ElevenLabs** · 2026-02-23 · [[Themes/model-support|Model Support]] · Launch · [Official source](https://elevenlabs.io/docs/changelog/2026/2/23) · from [[Releases/ElevenLabs/elevenlabs-2026-02-23-2026-02-23-19067983|ElevenLabs updates — 2026-02-23]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -166,7 +153,6 @@ type: change
 
 - [[Changes/ElevenLabs/2026-02-23-javascript-sdk|JavaScript SDK]] · Voice and Audio
 - [[Changes/ElevenLabs/2026-02-23-text-to-voice|Text to Voice]] · Voice and Audio
-- [[Changes/ElevenLabs/2026-02-23-sdk-releases|SDK Releases]] · Apps and Integrations
 - [[Changes/ElevenLabs/2026-02-23-workspaces|Workspaces]] · Safety and Privacy
 - [[Changes/ElevenLabs/2026-02-23-python-sdk|Python SDK]] · Apps and Integrations
 - [[Changes/ElevenLabs/2026-02-23-elevenagents|ElevenAgents]] · Agent Mode
@@ -176,16 +162,16 @@ type: change
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Account and Access
+## Nearby in Model Support
 
-- Earlier: 2026-02-19 · OpenCode · [[Changes/OpenCode/2026-02-19-3-account-and-access-changes-in-v1-2-7|3 Account and Access changes in v1.2.7]]
-- Later: 2026-02-23 · Open WebUI · [[Changes/Open WebUI/2026-02-23-3-account-and-access-changes-in-v0-8-4|3 Account and Access changes in v0.8.4]]
+- Earlier: 2026-02-21 · Ollama · [[Changes/Ollama/2026-02-21-2-model-support-changes-in-v0-17-0|2 Model Support changes in v0.17.0]]
+- Later: 2026-02-23 · GitHub Copilot CLI · [[Changes/GitHub Copilot CLI/2026-02-23-plan-approval-menu-shows-model-curated-actions-with-a-recommended-option-highlig|Plan approval menu shows model-curated actions with a recommended option highlighted…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

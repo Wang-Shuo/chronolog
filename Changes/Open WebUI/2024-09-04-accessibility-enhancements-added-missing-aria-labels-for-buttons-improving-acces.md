@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: d530c4fd57085155ecb7b30a6387f70dab635af44b6a6acc54d3ae27a4243914
+machine_hash: 117e41829f29a057a7268cef8b6ff6cf0eb6b5048841d7de9b5a6f7812ef58d3
 product: open-webui
 product_name: Open WebUI
 record:
@@ -61,6 +61,8 @@ type: change
 # **🎭 Accessibility Enhancements**
 
 **Open WebUI** · 2024-09-04 · [[Themes/accessibility-localization|Accessibility and Localization]] · [Official source](https://github.com/open-webui/open-webui/releases/tag/v0.3.17) · from [[Releases/Open WebUI/open-webui-2024-09-04-v0-3-17-github-173470375-c2cf3822|v0.3.17]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -74,7 +76,7 @@ type: change
 
 - [[Changes/Open WebUI/2024-09-04-websocket-connection-prioritization-modified-socket-io-configuration-to-prefer-w|🔗 Websocket Connection Prioritization]] · Reliability and Performance
 - [[Changes/Open WebUI/2024-09-04-dependency-updates-updated-several-backend-dependencies-like-aiohttp-authlib-duc|🚧 Dependency Updates]] · Safety and Privacy
-- [[Changes/Open WebUI/2024-09-04-user-agent-in-comfyui-added-default-headers-in-comfyui-to-fix-access-issues-impr|🛠️ User Agent in ComfyUI]] · Agent Mode
+- [[Changes/Open WebUI/2024-09-04-user-agent-in-comfyui-added-default-headers-in-comfyui-to-fix-access-issues-impr|🛠️ User Agent in ComfyUI]] · Reliability and Performance
 - [[Changes/Open WebUI/2024-09-04-missing-chat-completion-response-headers-ensured-proper-return-of-proxied-respon|🔄 Missing Chat Completion Response Headers]] · Editor Experience
 - [[Changes/Open WebUI/2024-09-04-2-search-and-browsing-changes-in-v0-3-17|2 Search and Browsing changes in v0.3.17]] · Search and Browsing
 - [[Changes/Open WebUI/2024-09-04-11-other-changes-in-v0-3-17|11 other changes in v0.3.17]] · Other changes
@@ -90,7 +92,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-11-19 · Raycast · [[Changes/Raycast/2020-11-19-improved-searching-for-localized-application-and-preference-names|Improved searching for localized application and preference names]]
+- Earliest classified record in the tracked set (unreviewed): 2020-11-19 · Raycast · [[Changes/Raycast/2020-11-19-improved-searching-for-localized-application-and-preference-names|Improved searching for localized application and preference names]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

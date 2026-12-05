@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 218ad307b4e04af7c6d22ef735db4db665185623273a3096598208dbb774c48b
+machine_hash: 4ac22fd0f4d6820ab9d40755d6ba75017445f7a1800cdeeb5656254883de0bb2
 product: google-antigravity
 product_name: Google Antigravity
 record:
@@ -60,6 +60,8 @@ type: change
 # Pressing Cmd+A or Ctrl+A now selects only the content pane or terminal you…
 
 **Google Antigravity** · 2026-09-30 · [[Themes/developer-workflow|Developer Workflow]] · [Official source](https://antigravity.google/releases?tab=hub&version=2.19.1) · from [[Releases/Google Antigravity/google-antigravity-2026-09-30-rel-hub-2-19-1-1ff0e7ad|HUB v2.19.1 — Message subagents directly, export Markdown as PDF, and conversation-only undo]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -88,7 +90,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
+- Earliest classified record in the tracked set (unreviewed): 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

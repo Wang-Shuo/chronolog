@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: dbb0533df6ab1a6f6b64fb46ab5726a2896c1eada189838707abd0c5c74ed22d
+machine_hash: 8f557c7f4cbd8db1bc02df746697ae0c465bc351f66dbe91e83aa40d4c91c917
 product: devin
 product_name: Devin
 record:
@@ -62,6 +62,8 @@ type: change
 # File Path Visible During Streaming Edits
 
 **Devin** · 2026-06-19 · [[Themes/editor-experience|Editor Experience]] · Launch · [Official source](https://docs.devin.ai/release-notes/2026) · from [[Releases/Devin/devin-2026-06-19-2026-06-19-ff036602|Devin updates — 2026-06-19]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -96,7 +98,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

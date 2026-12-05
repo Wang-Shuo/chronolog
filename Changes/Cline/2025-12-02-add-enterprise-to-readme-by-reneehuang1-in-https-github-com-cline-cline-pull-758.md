@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 82c5c281c11525c73fb19cc6f444caa0dc51cffeac82c89b7d398f21bbcb2595
+machine_hash: 088a1c51c7bde91aaf18cc23b7769118e18d95f0d0a9b48f66abf85163cbfda8
 product: cline
 product_name: Cline
 record:
@@ -40,12 +40,10 @@ record:
   title: add enterprise to readme
   type: change
 related_changes:
+- '[[Changes/Devin/2025-11-21-prefix-based-git-permissions|Prefix-based Git Permissions]]'
+- '[[Changes/Replit/2025-11-21-teams-and-enterprise|Teams and Enterprise]]'
 - '[[Changes/Open WebUI/2025-11-24-looking-for-an-enterprise-plan-https-docs-openwebui-com-enterprise-speak-with-ou|
   Looking for an Enterprise Plan((source link)]]'
-- '[[Changes/Cline/2025-11-27-creates-and-refactor-enterprise-docs-by-juanpflores-in-https-github-com-cline-cl|Creates
-  and Refactor Enterprise Docs]]'
-- '[[Changes/Devin/2025-11-27-enterprise-api-v3-git-permissions-bulk-create-improvements|Enterprise
-  API v3 Git Permissions Bulk Create Improvements]]'
 source_release: '[[Releases/Cline/cline-2025-12-02-v3-39-0-github-266733488-92b66311|cline-2025-12-02-v3-39-0-github-266733488-92b66311]]'
 source_type: github_releases
 theme: enterprise-admin
@@ -57,6 +55,8 @@ type: change
 # add enterprise to readme
 
 **Cline** · 2025-12-02 · [[Themes/enterprise-admin|Enterprise and Administration]] · [Official source](https://github.com/cline/cline/releases/tag/v3.39.0) · from [[Releases/Cline/cline-2025-12-02-v3-39-0-github-266733488-92b66311|v3.39.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -79,14 +79,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Enterprise and Administration
 
-- Earlier: 2025-11-27 · Devin · [[Changes/Devin/2025-11-27-enterprise-api-v3-git-permissions-bulk-create-improvements|Enterprise API v3 Git Permissions Bulk Create Improvements]]
+- Earlier: 2025-11-24 · Open WebUI · [[Changes/Open WebUI/2025-11-24-looking-for-an-enterprise-plan-https-docs-openwebui-com-enterprise-speak-with-ou| Looking for an Enterprise Plan((source link)]]
 - Later: 2025-12-02 · Open WebUI · [[Changes/Open WebUI/2025-12-02-2-enterprise-and-administration-changes-in-v0-6-41|2 Enterprise and Administration changes in v0.6.41]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
+- Earliest classified record in the tracked set (unreviewed): 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

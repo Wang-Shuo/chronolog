@@ -5,10 +5,10 @@ description: 'Suno · 2024-06-21 · Music Generation: Stay up-to-date with the l
   songs from artists you follow. Visit your feed by going to https://suno.com/feed
   or…'
 diffusion:
-  first_in_tracked: '[[Changes/Descript/2019-12-18-makes-it-easier-to-work-with-music-at-the-top-of-a-composition|Drag
-    pinned tracks into negative time -]]'
+  first_in_tracked: '[[Changes/Descript/2022-06-02-replace-script-track|Replace script
+    track]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 1647
+  lag_days: 750
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: e4f8094da53d0c2ced6f5210a737cce8391ba3591a2adc720c21050e16dbd8a0
+machine_hash: 61680860b13108355cd727b279ff23a93ee9247f0b6704faa85f94326ec7f759
 product: suno
 product_name: Suno
 record:
@@ -67,6 +67,8 @@ type: change
 # Following Feed
 
 **Suno** · 2024-06-21 · [[Themes/music-generation|Music Generation]] · [Official source](https://suno.com/release-notes/following-feed) · from [[Releases/Suno/suno-2024-06-21-e-following-feed-2a0dc8d2|Following Feed]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -91,7 +93,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-12-18 · Descript · [[Changes/Descript/2019-12-18-makes-it-easier-to-work-with-music-at-the-top-of-a-composition|Drag pinned tracks into negative time -]]
+- Earliest classified record in the tracked set (unreviewed): 2022-06-02 · Descript · [[Changes/Descript/2022-06-02-replace-script-track|Replace script track]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: badd9bcd0caff8cc2f63b7e580476fbe9d8696d6dafda5cccca81b66b275189b
+machine_hash: cfcb1071d527afee2e53abfaf4bc565aa2d56d4c8be2243abf8c0cdbf5d14a11
 product: notion
 product_name: Notion
 record:
@@ -60,6 +60,8 @@ type: change
 # Finished rolling out Sign in with Apple to 100% of devices across iOS, Android, web…
 
 **Notion** · 2020-08-10 · [[Themes/account-access|Account and Access]] · [Official source](https://www.notion.com/releases/2020-08-10) · from [[Releases/Notion/notion-2020-08-10-https-www-notion-com-releases-2020-08-10-d5a25a92|Notion in Korean 🇰🇷 🎊]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -85,7 +87,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

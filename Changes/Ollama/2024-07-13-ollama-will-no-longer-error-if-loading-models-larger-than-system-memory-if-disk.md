@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: c5449836c68332236db33d34ac1dbea9492b000479b2ded08cdba4d76b4b24a1
+machine_hash: 5a8a04a2cd4e795aa7f7c25080372f0350da5a7f734fadd1b5d38610d9ba24a4
 product: ollama
 product_name: Ollama
 record:
@@ -71,6 +71,8 @@ type: change
 # Ollama will no longer error if loading models larger than system memory if disk…
 
 **Ollama** · 2024-07-13 · [[Themes/reliability-performance|Reliability and Performance]] · [Official source](https://github.com/ollama/ollama/releases/tag/v0.2.4) · from [[Releases/Ollama/ollama-2024-07-13-v0-2-4-github-165308417-dbac2a6a|v0.2.4]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -93,7 +95,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

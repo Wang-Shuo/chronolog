@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: c865f768c4c386eb7e42141fc4314a2a714ed489d108ef58b662f8ce051e4795
+machine_hash: e0e1df80ba1b58abeef72a5a82d1c57b02af76cf588215dddeae0514aa8b00f1
 product: cursor
 product_name: Cursor
 record:
@@ -59,6 +59,8 @@ type: change
 # @ previews: We made it easier to see what codeblock you're @'ing
 
 **Cursor** · 2023-12-16 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://cursor.com/changelog/0-20-0) · from [[Releases/Cursor/cursor-2023-12-16-0-20-0-https-cursor-com-changelog-0-20-0-fecb080e|Copilot++, @ previews, AI Review]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -85,7 +87,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

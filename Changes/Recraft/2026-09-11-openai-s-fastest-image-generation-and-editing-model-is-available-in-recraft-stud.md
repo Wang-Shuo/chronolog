@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 2b8394729c830dc0331dc750f04ecb68e81f7ea26a8f025b21f45ebcdb62aec1
+machine_hash: e677564a0d2ed0382664c596dec69435686c004e9ac31572cdf531ed2d8bb734
 product: recraft
 product_name: Recraft
 record:
@@ -78,6 +78,8 @@ type: change
 # New Model: ChatGPT Images 2.5
 
 **Recraft** · 2026-09-11 · [[Themes/image-generation|Image Generation]] · [Official source](https://feedback.recraft.ai/changelog/new-model-chatgpt-images-25) · from [[Releases/Recraft/recraft-2026-09-11-6aa4252c983710100e09faab-fd2b5ecb|New Model: ChatGPT Images 2.5]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -104,7 +106,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-06-26 · Descript · [[Changes/Descript/2023-06-26-text-to-image-generation|Text-to-image generation]]
+- Earliest classified record in the tracked set (unreviewed): 2023-06-26 · Descript · [[Changes/Descript/2023-06-26-text-to-image-generation|Text-to-image generation]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

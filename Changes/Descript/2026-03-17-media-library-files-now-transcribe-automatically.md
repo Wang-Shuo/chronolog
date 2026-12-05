@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: e046d941d1085630e96366b0161d840c6ec8de663c02f28c02517c579be1f902
+machine_hash: 09a08e12787992181e861e92a795891c5f103b68cb385dc5130fe0c105e43e04
 product: descript
 product_name: Descript
 record:
@@ -49,9 +49,8 @@ record:
   title: Media Library files now transcribe automatically
   type: change
 related_changes:
-- '[[Changes/Codex CLI/2026-03-16-4-voice-and-audio-changes-in-rust-v0-115-0|4 Voice
-  and Audio changes in rust-v0.115.0]]'
 - '[[Changes/ElevenLabs/2026-03-16-packages|Packages]]'
+- '[[Changes/ElevenLabs/2026-03-16-ios-sdk|iOS SDK]]'
 - '[[Changes/Raycast/2026-03-16-translator-added-voice-pack-installation-prompt-when-needed-download-may-take-a|Translator
   : Added voice pack installation prompt when needed…]]'
 source_release: '[[Releases/Descript/descript-2026-03-17-69b3257b60b225e10f6a3a28-246aeffc|descript-2026-03-17-69b3257b60b225e10f6a3a28-246aeffc]]'
@@ -65,6 +64,8 @@ type: change
 # Media Library files now transcribe automatically
 
 **Descript** · 2026-03-17 · [[Themes/voice|Voice and Audio]] · Launch · [Official source](https://feedback.descript.com/changelog/release-roundupmarch-17th-2026) · from [[Releases/Descript/descript-2026-03-17-69b3257b60b225e10f6a3a28-246aeffc|Release roundup—March 17th, 2026]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,7 +87,6 @@ type: change
 - [[Changes/Descript/2026-03-17-generated-avatar-images-are-now-saved-in-your-project-files|Generated avatar images are now saved in your project files]] · Image Generation
 - [[Changes/Descript/2026-03-17-editor|Editor]] · Editor Experience
 - [[Changes/Descript/2026-03-17-translation-and-regenerate|Translation and regenerate]] · Interface Experience
-- [[Changes/Descript/2026-03-17-improved-contrast-in-dark-mode|Improved contrast in Dark mode]] · Editor Experience
 - [[Changes/Descript/2026-03-17-underlord-links-now-take-you-to-the-right-spot-in-your-project|Underlord links now take you to the right spot in your project]] · Editor Experience
 - [[Changes/Descript/2026-03-17-improved-regenerate-model|Improved Regenerate model]] · Model Support
 - [[Changes/Descript/2026-03-17-export-scenes|Export Scenes]] · Multimodal Input
@@ -98,6 +98,7 @@ type: change
 - [[Changes/Descript/2026-03-17-pacing-and-intonation-are-better-preserved-so-regenerated-audio-blends-more-smoo|Pacing and intonation are better preserved, so regenerated audio blends more…]] · Voice and Audio
 - [[Changes/Descript/2026-03-17-media-generation-a-single-place-to-generate-images-and-video|Media generation: a single place to generate images and video]] · Video Generation
 - [[Changes/Descript/2026-03-17-5-other-changes-in-release-roundup-march-17th-2026|5 other changes in Release roundup—March 17th, 2026]] · Other changes
+- [[Changes/Descript/2026-03-17-improved-contrast-in-dark-mode|Improved contrast in Dark mode]] · Other changes
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
@@ -110,7 +111,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

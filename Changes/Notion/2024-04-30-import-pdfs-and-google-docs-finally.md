@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: ca4d42a99650167caacce7942380d91cf3b19154a1f54bdff54ef4e1f8f38778
+machine_hash: f50ad60a61094b52f62ed8d77ed3c9ce97970c0a05148ec3ff3c911288827c67
 product: notion
 product_name: Notion
 record:
@@ -70,6 +70,8 @@ type: change
 # Import PDFs and Google Docs (finally)
 
 **Notion** · 2024-04-30 · [[Themes/file-data|Files and Data]] · Launch · [Official source](https://www.notion.com/releases/2024-04-30) · from [[Releases/Notion/notion-2024-04-30-https-www-notion-com-releases-2024-04-30-c8e0299e|Notion 2.39: Improving the basics]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -99,7 +101,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-in-document-export-there-s-a-field-where-the-user-can-add-the-number-of-seconds|Timecode offset]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-in-document-export-there-s-a-field-where-the-user-can-add-the-number-of-seconds|Timecode offset]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

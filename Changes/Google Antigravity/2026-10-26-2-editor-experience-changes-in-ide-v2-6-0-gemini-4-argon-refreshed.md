@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 54250c225d5a1a4bb0b266c3551ad32397b2ee35e08967f99497ddef51618e06
+machine_hash: 29ef562911f5c44ab35564f2fb8c082fdd4174adce2c0c3e713a4e707510e748
 product: google-antigravity
 product_name: Google Antigravity
 record:
@@ -62,6 +62,8 @@ type: change
 # 2 Editor Experience changes in IDE v2.6.0 — Gemini 4 Argon, Refreshed…
 
 **Google Antigravity** · 2026-10-26 · [[Themes/editor-experience|Editor Experience]] · Digest · [Official source](https://antigravity.google/releases?tab=ide&version=2.6.0) · from [[Releases/Google Antigravity/google-antigravity-2026-10-26-rel-ide-2-6-0-18b8017a|IDE v2.6.0 — Gemini 4 Argon, Refreshed Agent Interface, and Inline Diff Shortcuts]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -94,7 +96,7 @@ Source: https://antigravity.google/releases?tab=ide&version=2.6.0
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: launch
-machine_hash: fb61f8826cc187fb0c413efeb65da9e98799873282d4882ff171434ff66200a0
+machine_hash: 1c9b0174fb13acc957c5a27396563ce64e6c9d669715874be35f3e35dfe2d59e
 product: replit
 product_name: Replit
 record:
@@ -63,6 +63,12 @@ record:
     score: 50
     theme: agent-mode
   theme_resolution: manual-semantic-rule-v1
+  theme_review:
+    rationale: Organization admins control model availability across workspaces.
+    reviewed_on: '2026-11-10'
+    reviewer: Codex · archived-evidence semantic review
+    source_sha256: d28c7c84ff11322fdfe6c4b8f8ba93ca3673535eba367b2b32356f53109d6158
+    theme: enterprise-admin
   title: Control Agent models across Workspaces
   type: change
 related_changes:
@@ -82,6 +88,8 @@ type: change
 # Control Agent models across Workspaces
 
 **Replit** · 2026-08-21 · [[Themes/enterprise-admin|Enterprise and Administration]] · Launch · [Official source](https://docs.replit.com/updates/2026/08/21/changelog) · from [[Releases/Replit/replit-2026-08-21-2026-08-21-07917b7e|Replit updates — 2026-08-21]]
+
+Theme classification reviewed: 2026-11-10 · Codex · archived-evidence semantic review. This is not a capability launch-date review.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -95,7 +103,6 @@ type: change
 <!-- chronolog:begin region="context" -->
 ## Also in this release
 
-- [[Changes/Replit/2026-08-21-agent|Agent]] · Agent Mode
 - [[Changes/Replit/2026-08-21-run-black-box-pen-tests|Run black-box pen tests]] · Safety and Privacy
 - [[Changes/Replit/2026-08-21-automate-recurring-work-with-routines|Automate recurring work with Routines]] · Automation and Scheduling
 - [[Changes/Replit/2026-08-21-teams-and-enterprise|Teams and Enterprise]] · Enterprise and Administration
@@ -108,13 +115,13 @@ type: change
 ## Nearby in Enterprise and Administration
 
 - Earlier: 2026-08-21 · Devin · [[Changes/Devin/2026-08-21-replace-secret-values-in-place|Replace Secret Values in Place]]
-- Later: 2026-08-21 · Wispr Flow · [[Changes/Wispr Flow/2026-08-21-for-teams-enterprise-desktop|For Teams & Enterprise (Desktop)]]
+- Later: 2026-08-21 · Windsurf · [[Changes/Windsurf/2026-08-21-devin-desktop|Devin Desktop]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
+- Earliest classified record in the tracked set (unreviewed): 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

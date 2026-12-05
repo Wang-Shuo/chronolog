@@ -1,23 +1,22 @@
 ---
 card_id: lovable-2026-07-24-3a328f
 date: '2026-07-24'
-description: 'Lovable · 2026-07-24 · Mobile and Desktop: In [Lovable Desktop](https://docs.lovable.dev/integrations/desktop-app.md),
+description: 'Lovable · 2026-07-24 · Editor Experience: In [Lovable Desktop](https://docs.lovable.dev/integrations/desktop-app.md),
   you can now Cmd or Ctrl+click (or…'
 diffusion:
-  first_in_tracked: '[[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command
-    + R to insert a speaker label (ctrl + R on Windows)]]'
+  first_in_tracked: '[[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]'
   inference: No adoption, equivalence, or causation claim.
   lag_days: 2812
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
-  theme: mobile-desktop
+  theme: editor-experience
   tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: cf5badaeda611141ca3853a89fe766c86cc024edaeea5e2b5f281692e8655178
+machine_hash: 3079ba8b0db6436271f89370872afb554b537cdc0645810bc9ea06d82c795f85
 product: lovable
 product_name: Lovable
 record:
@@ -46,18 +45,20 @@ record:
   slug: open-projects-in-background-tabs-on-desktop
   source_release: lovable-2026-07-24-2026-07-24-b0f18b89
   source_type: lovable_changelog
-  theme: mobile-desktop
+  theme: editor-experience
+  theme_resolution: semantic-boundary-review-v1
   title: Open projects in background tabs on desktop
   type: change
 related_changes:
-- '[[Changes/ElevenLabs/2026-07-20-android-sdk|Android SDK]]'
-- '[[Changes/OpenCode/2026-07-20-7-mobile-and-desktop-changes-in-v1-18-4|7 Mobile
-  and Desktop changes in v1.18.4]]'
-- '[[Changes/Codex CLI/2026-07-21-3-mobile-and-desktop-changes-in-rust-v0-145-0|3
-  Mobile and Desktop changes in rust-v0.145.0]]'
+- '[[Changes/GitHub Copilot CLI/2026-07-23-show-tab-in-settings-footer-to-switch-scope-tabs|Show
+  Tab in /settings footer to switch scope tabs]]'
+- '[[Changes/Recraft/2026-07-23-you-can-now-edit-vectors-directly-in-recraft-studio-without-exporting-them-to-an|Edit
+  vectors directly in Recraft Studio, without exporting them to another tool]]'
+- '[[Changes/Devin/2026-07-24-this-release-also-includes-many-smaller-fixes-and-improvements-including-faster|This
+  release also includes many smaller fixes and improvements, including faster…]]'
 source_release: '[[Releases/Lovable/lovable-2026-07-24-2026-07-24-b0f18b89|lovable-2026-07-24-2026-07-24-b0f18b89]]'
 source_type: lovable_changelog
-theme: mobile-desktop
+theme: editor-experience
 title: Open projects in background tabs on desktop
 type: change
 ---
@@ -65,7 +66,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # Open projects in background tabs on desktop
 
-**Lovable** · 2026-07-24 · [[Themes/mobile-desktop|Mobile and Desktop]] · Launch · [Official source](https://docs.lovable.dev/changelog) · from [[Releases/Lovable/lovable-2026-07-24-2026-07-24-b0f18b89|Lovable updates — 2026-07-24]]
+**Lovable** · 2026-07-24 · [[Themes/editor-experience|Editor Experience]] · Launch · [Official source](https://docs.lovable.dev/changelog) · from [[Releases/Lovable/lovable-2026-07-24-2026-07-24-b0f18b89|Lovable updates — 2026-07-24]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -82,16 +85,16 @@ type: change
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Mobile and Desktop
+## Nearby in Editor Experience
 
-- Earlier: 2026-07-21 · Codex CLI · [[Changes/Codex CLI/2026-07-21-3-mobile-and-desktop-changes-in-rust-v0-145-0|3 Mobile and Desktop changes in rust-v0.145.0]]
-- Later: 2026-07-24 · OpenCode · [[Changes/OpenCode/2026-07-24-15-mobile-and-desktop-changes-in-v1-18-5|15 Mobile and Desktop changes in v1.18.5]]
+- Earlier: 2026-07-24 · Devin · [[Changes/Devin/2026-07-24-this-release-also-includes-many-smaller-fixes-and-improvements-including-faster|This release also includes many smaller fixes and improvements, including faster…]]
+- Later: 2026-07-27 · Open WebUI · [[Changes/Open WebUI/2026-07-27-7-editor-experience-changes-in-v0-11-0|7 Editor Experience changes in v0.11.0]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

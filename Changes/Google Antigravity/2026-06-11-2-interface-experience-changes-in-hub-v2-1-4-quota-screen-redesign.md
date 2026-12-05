@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: fae74d72030330ac6cab7294303f3331838053db595fa7b6789e7393d57703e0
+machine_hash: b374edd9875bb153891b00bf015ec6ea2aa3ef2feedb425ff74a43741c4d2557
 product: google-antigravity
 product_name: Google Antigravity
 record:
@@ -60,6 +60,8 @@ type: change
 # 2 Interface Experience changes in HUB v2.1.4 — Quota Screen Redesign…
 
 **Google Antigravity** · 2026-06-11 · [[Themes/interface-experience|Interface Experience]] · Digest · [Official source](https://antigravity.google/releases?tab=hub&version=2.1.4) · from [[Releases/Google Antigravity/google-antigravity-2026-06-11-rel-hub-2-1-4-62efd910|HUB v2.1.4 — Quota Screen Redesign and PDF Support]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -94,7 +96,7 @@ Source: https://antigravity.google/releases?tab=hub&version=2.1.4
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -1,0 +1,24 @@
+{
+  "purpose": "Gated old90 development check; not independent quality acceptance",
+  "base_protocol_sha256": "be371ea22521af4605e48a6ac5323735eb07ca06b1ebc61e15260d6e7da91390",
+  "method_changed": false,
+  "inference": "Import the exact extract_worker/classify_worker functions from frozen fact_observation_v3.py; only input set and orchestration change.",
+  "quality_gate": "Original133 complete, verified, and strictly more than94 exact agreements before this extension can be prepared.",
+  "inputs": "_pipeline/semantic-lab/fact-observation-v3/development-inputs.json",
+  "runtime": "Same stage resources as validation; same total deadline, EOS requirements, models, policies and class tokens.",
+  "expected_count": 90,
+  "old_labels_changed": false,
+  "new_independent_samples_selected": false,
+  "candidate_installed": false,
+  "artifacts_sha256": {
+    "_pipeline/semantic-lab/development_fact_observation_v3.py": "c284ac653365abedf5802704f9bbdcc1f629d6b676a2dcc4dfb4036bfd6a0544",
+    "_pipeline/semantic-lab/development-v31-layerwise.manifest.json": "e0d66f9f5a0afad429ad8c1df1833b1231fed7ee5594d7b73352858307f355f5",
+    "_pipeline/semantic-lab/fact-observation-v3/development-inputs.json": "8925a8e1f900672c2a616a4102b55de6ed8d3868a2a5148289d63d17e94d3f1a",
+    "_pipeline/semantic-lab/fact-observation-v3/protocol.json": "be371ea22521af4605e48a6ac5323735eb07ca06b1ebc61e15260d6e7da91390",
+    "_pipeline/semantic-lab/fact_observation_v3.py": "2e0cb119fb71d339823d7068392126ed28365d26c986ce0fb042f2b850571cd8",
+    "_pipeline/semantic-lab/fact-observation-v3/validation-result.json": "ede638fe65526369163cfae0db46bcff6eea93cd0e051b83466338981717754b",
+    "_pipeline/semantic-lab/fact-observation-v3/validation-verification.json": "9e5e7b88ceab5a3c5dc20b69ccd239c8dc7707074ff26617334ed456bfbca5bd",
+    "_pipeline/semantic-lab/fact-observation-v3/validation-observations.manifest.json": "b51d97546f9ab984c39dd286d9bec4ece3ace528bcc9ac1e457497ce4cb7cac4",
+    "_pipeline/semantic-lab/fact-observation-v3/validation-predictions.manifest.json": "a517b72a10c09192b6c3959f694527b76d397c40469f70de04340378415b2461"
+  }
+}

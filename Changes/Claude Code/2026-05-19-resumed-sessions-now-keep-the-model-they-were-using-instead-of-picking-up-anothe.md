@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 6f6db489110a58f64606113e9abcd3cb2e0f1def51d86091c533c9bf333757ef
+machine_hash: 75d2ee5bc023e56c7013faf515e37136793a014947489949b6f4b6772cdcc3b0
 product: claude-code
 product_name: Claude Code
 record:
@@ -45,12 +45,12 @@ record:
     another…
   type: change
 related_changes:
-- '[[Changes/Cursor/2026-05-18-composer-2-5-includes-double-usage-for-the-first-week-see-our-model-docs-for-ful|Composer
-  2.5 includes double usage for the first week]]'
 - '[[Changes/Cursor/2026-05-18-it-s-a-substantial-improvement-in-intelligence-and-behavior-over-composer-2-it-i|It''s
   a substantial improvement in intelligence and behavior over Composer 2]]'
 - '[[Changes/Lovable/2026-05-18-lovable-ai-models-for-app-features|Lovable AI models
   for app features]]'
+- '[[Changes/Lovable/2026-05-18-tanstack-start-is-now-the-default-for-new-apps|TanStack
+  Start is now the default for new apps]]'
 source_release: '[[Releases/Claude Code/claude-code-2026-05-19-v2-1-144-github-324524751-1469637a|claude-code-2026-05-19-v2-1-144-github-324524751-1469637a]]'
 source_type: github_releases
 theme: model-support
@@ -62,6 +62,8 @@ type: change
 # Resumed sessions now keep the model they were using instead of picking up another…
 
 **Claude Code** · 2026-05-19 · [[Themes/model-support|Model Support]] · [Official source](https://github.com/anthropics/claude-code/releases/tag/v2.1.144) · from [[Releases/Claude Code/claude-code-2026-05-19-v2-1-144-github-324524751-1469637a|v2.1.144]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -89,14 +91,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Model Support
 
-- Earlier: 2026-05-18 · Lovable · [[Changes/Lovable/2026-05-18-lovable-ai-models-for-app-features|Lovable AI models for app features]]
+- Earlier: 2026-05-18 · Lovable · [[Changes/Lovable/2026-05-18-tanstack-start-is-now-the-default-for-new-apps|TanStack Start is now the default for new apps]]
 - Later: 2026-05-19 · Cline · [[Changes/Cline/2026-05-19-add-sap-ai-core-support-for-additional-hosted-models|Add SAP AI Core support for additional hosted models]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

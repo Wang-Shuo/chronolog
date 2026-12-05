@@ -4,10 +4,10 @@ date: '2024-04-12'
 description: 'Suno · 2024-04-12 · Music Generation: We added dynamic categories of
   music to the new homepage so you can more easily explore the best songs from the…'
 diffusion:
-  first_in_tracked: '[[Changes/Descript/2019-12-18-makes-it-easier-to-work-with-music-at-the-top-of-a-composition|Drag
-    pinned tracks into negative time -]]'
+  first_in_tracked: '[[Changes/Descript/2022-06-02-replace-script-track|Replace script
+    track]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 1577
+  lag_days: 680
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: d560524db62ad85672824aa4be5bc2655ee8cedb331d1462310b23e31ec6b9a8
+machine_hash: bb325281e4dd4a32761acf401762c5538ae1ae98333090e02a3e11e39878105a
 product: suno
 product_name: Suno
 record:
@@ -72,6 +72,8 @@ type: change
 # Home Page
 
 **Suno** · 2024-04-12 · [[Themes/music-generation|Music Generation]] · [Official source](https://suno.com/release-notes/home-page) · from [[Releases/Suno/suno-2024-04-12-e-home-page-c7e85c8e|Home Page]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -96,7 +98,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-12-18 · Descript · [[Changes/Descript/2019-12-18-makes-it-easier-to-work-with-music-at-the-top-of-a-composition|Drag pinned tracks into negative time -]]
+- Earliest classified record in the tracked set (unreviewed): 2022-06-02 · Descript · [[Changes/Descript/2022-06-02-replace-script-track|Replace script track]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

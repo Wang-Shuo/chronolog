@@ -1,23 +1,23 @@
 ---
 card_id: descript-2025-12-04-56be74
 date: '2025-12-04'
-description: 'Descript · 2025-12-04 · Reliability and Performance: When you start
-  a new video with Underlord, you can now a multi-step, multi-question [Project…'
+description: 'Descript · 2025-12-04 · Pricing Model: When you start a new video with
+  Underlord, you can now a multi-step, multi-question [Project…'
 diffusion:
-  first_in_tracked: '[[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening
-    Projects is now much faster]]'
+  first_in_tracked: '[[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer
+    Invoices]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 2572
+  lag_days: 2703
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
-  theme: reliability-performance
+  theme: pricing-model
   tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: ba5f13223b746937fadc08940bb7bd62d5be07bdf61711e8c442f10c9a6a6150
+machine_hash: e43a7addb8137c8826c9b90e7f9def8080b0ea6c1408199009a1fb0400961f58
 product: descript
 product_name: Descript
 record:
@@ -49,19 +49,18 @@ record:
   slug: get-a-creative-plan-before-underlord-starts-editing
   source_release: descript-2025-12-04-6930e3d143084a3405d0352d-695ede77
   source_type: canny_changelog
-  theme: reliability-performance
+  theme: pricing-model
+  theme_resolution: semantic-boundary-review-v1
   title: Get a creative plan before Underlord starts editing**
   type: change
 related_changes:
-- '[[Changes/HeyGen/2025-12-01-a-faster-cleaner-editing-experience|A faster, cleaner
-  editing experience]]'
-- '[[Changes/Open WebUI/2025-12-02-4-reliability-and-performance-changes-in-v0-6-41|4
-  Reliability and Performance changes in v0.6.41]]'
-- '[[Changes/Codex CLI/2025-12-04-2-reliability-and-performance-changes-in-rust-v0-65-0|2
-  Reliability and Performance changes in rust-v0.65.0]]'
+- '[[Changes/ElevenLabs/2025-11-27-workspaces|Workspaces]]'
+- '[[Changes/Recraft/2025-11-28-cost-per-generation|Cost per generation]]'
+- '[[Changes/Codex CLI/2025-12-04-persisting-credits-if-new-snapshot-does-not-contain-credit-info-7490-zhao-oai|persisting
+  credits if new snapshot does not contain credit info ♯7490 @zhao-oai]]'
 source_release: '[[Releases/Descript/descript-2025-12-04-6930e3d143084a3405d0352d-695ede77|descript-2025-12-04-6930e3d143084a3405d0352d-695ede77]]'
 source_type: canny_changelog
-theme: reliability-performance
+theme: pricing-model
 title: Get a creative plan before Underlord starts editing
 type: change
 ---
@@ -69,7 +68,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # Get a creative plan before Underlord starts editing**
 
-**Descript** · 2025-12-04 · [[Themes/reliability-performance|Reliability and Performance]] · Launch · [Official source](https://feedback.descript.com/changelog/release-roundupdecember-4th-2025) · from [[Releases/Descript/descript-2025-12-04-6930e3d143084a3405d0352d-695ede77|Release roundup—December 4th, 2025]]
+**Descript** · 2025-12-04 · [[Themes/pricing-model|Pricing Model]] · Launch · [Official source](https://feedback.descript.com/changelog/release-roundupdecember-4th-2025) · from [[Releases/Descript/descript-2025-12-04-6930e3d143084a3405d0352d-695ede77|Release roundup—December 4th, 2025]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -91,16 +92,16 @@ type: change
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Reliability and Performance
+## Nearby in Pricing Model
 
-- Earlier: 2025-12-04 · Codex CLI · [[Changes/Codex CLI/2025-12-04-2-reliability-and-performance-changes-in-rust-v0-65-0|2 Reliability and Performance changes in rust-v0.65.0]]
-- Later: 2025-12-04 · Ollama · [[Changes/Ollama/2025-12-04-qwen3-next-https-ollama-com-library-qwen3-next-the-first-installment-in-the-qwen|Qwen3-Next((source link) The first installment…]]
+- Earlier: 2025-12-04 · Codex CLI · [[Changes/Codex CLI/2025-12-04-persisting-credits-if-new-snapshot-does-not-contain-credit-info-7490-zhao-oai|persisting credits if new snapshot does not contain credit info ♯7490 @zhao-oai]]
+- Later: 2025-12-08 · ElevenLabs · [[Changes/ElevenLabs/2025-12-08-billing|Billing]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

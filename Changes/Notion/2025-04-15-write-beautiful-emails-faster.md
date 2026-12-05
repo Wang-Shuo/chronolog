@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 17030deb711dfc4004e50624edbf20f86c3e90b2104437e6ab28f923598031c8
+machine_hash: c36cd6dd8373a968116d6c1003ec5356b5e88b1071ba786de74b0944b6d53510
 product: notion
 product_name: Notion
 record:
@@ -63,6 +63,8 @@ type: change
 # Write beautiful emails, faster
 
 **Notion** · 2025-04-15 · [[Themes/reliability-performance|Reliability and Performance]] · Launch · [Official source](https://www.notion.com/releases/2025-04-15) · from [[Releases/Notion/notion-2025-04-15-https-www-notion-com-releases-2025-04-15-23cb59c9|Notion 2.50: Meet Notion Mail]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,7 +89,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

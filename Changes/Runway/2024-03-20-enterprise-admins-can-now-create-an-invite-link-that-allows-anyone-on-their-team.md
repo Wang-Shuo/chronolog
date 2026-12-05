@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 96481316e7452d80f1ccf705e08bc59d8feb6a47eae995b577603bbca34b668c
+machine_hash: df55cb9bf99754cb3376b1a037dd87b7ada258715898571776f207ec2aa022c9
 product: runway
 product_name: Runway
 record:
@@ -58,6 +58,8 @@ type: change
 # Invite via link
 
 **Runway** · 2024-03-20 · [[Themes/enterprise-admin|Enterprise and Administration]] · [Official source](https://runway.com/changelog) · from [[Releases/Runway/runway-2024-03-20-2024-03-20-invite-via-link-f1f056a5|Invite via link]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -80,7 +82,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
+- Earliest classified record in the tracked set (unreviewed): 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

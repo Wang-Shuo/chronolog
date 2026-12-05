@@ -1,22 +1,23 @@
 ---
 card_id: descript-2024-09-25-3c885d
 date: '2024-09-25'
-description: 'Descript · 2024-09-25 · Editor Experience: A new [edit in timeline](https://help.descript.com/hc/en-us/articles/20952542722957-Edit-boundaries)
+description: 'Descript · 2024-09-25 · Files and Data: A new [edit in timeline](https://help.descript.com/hc/en-us/articles/20952542722957-Edit-boundaries)
   has been button…'
 diffusion:
-  first_in_tracked: '[[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]'
+  first_in_tracked: '[[Changes/Descript/2019-09-18-in-document-export-there-s-a-field-where-the-user-can-add-the-number-of-seconds|Timecode
+    offset]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 2145
+  lag_days: 1834
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
-  theme: editor-experience
+  theme: file-data
   tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 7538430c2c5ed1d7817c63f04a2f3c1d1d4be891b657bcce54fc3a980cd72a7a
+machine_hash: 5299539f16b6a72fd296503463afd29d07d468997cc9c7fef1dc924d3613c15e
 product: descript
 product_name: Descript
 record:
@@ -61,19 +62,20 @@ record:
   slug: additional-editor-updates
   source_release: descript-2024-09-25-66f1ed3467f5b0cbdcc0d155-14be1212
   source_type: canny_changelog
-  theme: editor-experience
+  theme: file-data
+  theme_resolution: semantic-boundary-review-v1
   title: Additional editor updates
   type: change
 related_changes:
-- '[[Changes/Cursor/2024-09-17-update-0-41-1-0-41-3-improves-onboarding-ux-fixes-a-bug-with-composer-cancellati|UPDATE
-  (0.41.1–0.41.3): Improves onboarding UX, fixes a bug with composer…]]'
-- '[[Changes/Gamma/2024-09-17-we-ve-introduced-a-powerful-new-ai-feature-for-pro-subscribers-that-lets-you-edi|We''ve
-  introduced a powerful new AI feature for Pro subscribers that lets you edit…]]'
-- "[[Changes/Open WebUI/2024-09-19-enhanced-error-messaging-system-now-displays-helpful-error-messages-directly-to|\U0001F9E0
-  Enhanced Error Messaging]]"
+- '[[Changes/Dify/2024-09-10-feat-return-page-number-of-pdf-documents-upon-retrieval-by-jasonkang14-in-https|feat:
+  return page number of pdf documents upon retrieval]]'
+- '[[Changes/AnythingLLM/2024-09-11-feature-use-escape-key-to-close-documents-modal-by-timothycarambat-in-https-gith|Feature/use
+  escape key to close documents modal]]'
+- "[[Changes/Open WebUI/2024-09-24-enhanced-pdf-citations-pdf-citations-now-open-at-the-associated-page-streamlinin|\U0001F4C4
+  Enhanced PDF Citations]]"
 source_release: '[[Releases/Descript/descript-2024-09-25-66f1ed3467f5b0cbdcc0d155-14be1212|descript-2024-09-25-66f1ed3467f5b0cbdcc0d155-14be1212]]'
 source_type: canny_changelog
-theme: editor-experience
+theme: file-data
 title: Additional editor updates
 type: change
 ---
@@ -81,7 +83,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # Additional editor updates
 
-**Descript** · 2024-09-25 · [[Themes/editor-experience|Editor Experience]] · Launch · [Official source](https://feedback.descript.com/changelog/release-version-99) · from [[Releases/Descript/descript-2024-09-25-66f1ed3467f5b0cbdcc0d155-14be1212|Release Version 99]]
+**Descript** · 2024-09-25 · [[Themes/file-data|Files and Data]] · Launch · [Official source](https://feedback.descript.com/changelog/release-version-99) · from [[Releases/Descript/descript-2024-09-25-66f1ed3467f5b0cbdcc0d155-14be1212|Release Version 99]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -107,16 +111,16 @@ type: change
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Editor Experience
+## Nearby in Files and Data
 
-- Earlier: 2024-09-19 · Open WebUI · [[Changes/Open WebUI/2024-09-19-enhanced-error-messaging-system-now-displays-helpful-error-messages-directly-to|🧠 Enhanced Error Messaging]]
-- Later: 2024-09-25 · Notion · [[Changes/Notion/2024-09-25-generate-edit-docs-in-your-own-style|Generate & edit docs in your own style]]
+- Earlier: 2024-09-24 · Open WebUI · [[Changes/Open WebUI/2024-09-24-enhanced-pdf-citations-pdf-citations-now-open-at-the-associated-page-streamlinin|📄 Enhanced PDF Citations]]
+- Later: 2024-09-25 · Notion · [[Changes/Notion/2024-09-25-analyze-pdfs-images|Analyze PDFs & images]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-in-document-export-there-s-a-field-where-the-user-can-add-the-number-of-seconds|Timecode offset]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

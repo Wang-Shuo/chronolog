@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 085eb9956f86ab6974b9140a160d836241ea022c955f5447f4ab5d7485c11504
+machine_hash: 9132c2e0665a4b89ab9966f055e8ad3d1d703abd7e74bb80c06c838d099b2491
 product: open-webui
 product_name: Open WebUI
 record:
@@ -44,9 +44,8 @@ record:
   title: "**\U0001F511 Connection Settings Stability**"
   type: change
 related_changes:
-- '[[Changes/Lovable/2025-02-07-from-python-to-go-https-lovable-dev-blog-from-python-to-go-for-stability-respons|From
-  Python to Go((source link) for stability…]]'
 - '[[Changes/Replit/2025-02-07-improved-database-viewer|Improved database viewer]]'
+- '[[Changes/Replit/2025-02-07-replit-mobile|Replit Mobile]]'
 - '[[Changes/Gamma/2025-02-11-finding-the-perfect-layout-just-got-easier-you-can-now-search-within-the-insert|Search
   in the Insert Menu!]]'
 source_release: '[[Releases/Open WebUI/open-webui-2025-02-13-v0-5-11-github-200072492-646a9b00|open-webui-2025-02-13-v0-5-11-github-200072492-646a9b00]]'
@@ -60,6 +59,8 @@ type: change
 # **🔑 Connection Settings Stability**
 
 **Open WebUI** · 2025-02-13 · [[Themes/reliability-performance|Reliability and Performance]] · [Official source](https://github.com/open-webui/open-webui/releases/tag/v0.5.11) · from [[Releases/Open WebUI/open-webui-2025-02-13-v0-5-11-github-200072492-646a9b00|v0.5.11]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -90,7 +91,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

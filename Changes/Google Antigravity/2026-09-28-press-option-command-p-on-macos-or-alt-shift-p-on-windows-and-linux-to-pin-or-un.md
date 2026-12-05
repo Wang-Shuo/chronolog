@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 21d9ca428557760ab4ad9f71fccf7763be304d66b1561dc5b6a63e01b31883a3
+machine_hash: 5c3d568adc88fed88dc86ce7e10d5f89ae6e044b4caf75958bf0e4f44735aad0
 product: google-antigravity
 product_name: Google Antigravity
 record:
@@ -44,9 +44,10 @@ record:
     or unpin…
   type: change
 related_changes:
+- '[[Changes/OpenHands/2026-09-23-feat-desktop-universal-macos-dmg-with-per-arch-bundled-runtimes-by-harsh-batheja|feat(desktop):
+  universal macOS DMG with per-arch bundled runtimes]]'
 - '[[Changes/Claude Code/2026-09-24-improved-the-error-shown-on-windows-when-a-session-can-t-be-resumed-because-its|Improved
   the error shown on Windows when a session can''t be resumed because…]]'
-- '[[Changes/Windsurf/2026-09-24-devin-desktop|Devin Desktop]]'
 - '[[Changes/Codex CLI/2026-09-28-3-mobile-and-desktop-changes-in-rust-v0-158-0|3
   Mobile and Desktop changes in rust-v0.158.0]]'
 source_release: '[[Releases/Google Antigravity/google-antigravity-2026-09-28-rel-hub-2-18-1-a2b7b3a3|google-antigravity-2026-09-28-rel-hub-2-18-1-a2b7b3a3]]'
@@ -61,6 +62,8 @@ type: change
 # Press Option+Command+P on macOS or Alt+Shift+P on Windows and Linux to pin or unpin…
 
 **Google Antigravity** · 2026-09-28 · [[Themes/mobile-desktop|Mobile and Desktop]] · [Official source](https://antigravity.google/releases?tab=hub&version=2.18.1) · from [[Releases/Google Antigravity/google-antigravity-2026-09-28-rel-hub-2-18-1-a2b7b3a3|HUB v2.18.1 — Manage & Install plugins in AGY]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -88,13 +91,13 @@ type: change
 ## Nearby in Mobile and Desktop
 
 - Earlier: 2026-09-28 · Codex CLI · [[Changes/Codex CLI/2026-09-28-3-mobile-and-desktop-changes-in-rust-v0-158-0|3 Mobile and Desktop changes in rust-v0.158.0]]
-- Later: 2026-09-28 · Wispr Flow · [[Changes/Wispr Flow/2026-09-28-a-reminder-to-add-the-languages-you-speak-desktop|A reminder to add the languages you speak (Desktop)]]
+- Later: 2026-09-29 · ChatGPT · [[Changes/ChatGPT/2026-09-29-site-owners-and-editors-on-plus-and-pro-can-select-edit-site-from-a-published-si|Site owners and editors on Plus and Pro can select Edit site from a published Site…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

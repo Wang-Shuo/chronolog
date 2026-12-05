@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: policy
-machine_hash: efea0d0278d4dbed139ac1135df1c24ca18dcf827378bf18f78371af1cd1efdc
+machine_hash: 92fb66bdeba01d1b72a1ecf1e22741f4ff7ebafffece5e4aa042c24cb92b007c
 product: chatgpt
 product_name: ChatGPT
 record:
@@ -85,6 +85,8 @@ type: change
 # Rolling out age prediction
 
 **ChatGPT** · 2026-01-20 · [[Themes/model-support|Model Support]] · Policy · [Official source](https://help.openai.com/en/articles/6825453-chatgpt-release-notes#rolling-out-age-prediction) · from [[Releases/ChatGPT/chatgpt-2026-01-20-rolling-out-age-prediction-2382655a|Rolling out age prediction]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -107,7 +109,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

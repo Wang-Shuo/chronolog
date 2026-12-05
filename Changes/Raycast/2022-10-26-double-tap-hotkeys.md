@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: da1694f66b2d670145e51af701a6d410a12f932b4ad4930d9eb0f98bbb0ea757
+machine_hash: c8945bf8ef309d92c13a0ad073c584c33d90e0b9d3aa9b1ece0c6e566a8afaa1
 product: raycast
 product_name: Raycast
 record:
@@ -47,12 +47,12 @@ record:
   title: Double-Tap Hotkeys
   type: change
 related_changes:
+- '[[Changes/Notion/2022-08-25-improvements-to-synced-databases-with-jira-and-github|Improvements
+  to Synced Databases with Jira and GitHub]]'
 - '[[Changes/Raycast/2022-09-28-2-apps-and-integrations-changes-in-raycast-macos-v1-1-40-0|2
   Apps and Integrations changes in Raycast macos-v1 1.40.0]]'
 - '[[Changes/Raycast/2022-10-12-search-finder-aliases-are-now-followed-when-indexing-apps|Search
   : Finder aliases are now followed when indexing apps]]'
-- '[[Changes/Raycast/2022-10-26-root-search-newly-installed-apps-and-extensions-are-up-ranked-and-get-suggested|Root
-  Search: Newly installed apps and extensions are up-ranked and get suggested]]'
 source_release: '[[Releases/Raycast/raycast-2022-10-26-macos-v1-1-42-0-ef85727b|raycast-2022-10-26-macos-v1-1-42-0-ef85727b]]'
 source_type: raycast_changelog
 theme: apps-integrations
@@ -64,6 +64,8 @@ type: change
 # Double-Tap Hotkeys
 
 **Raycast** · 2022-10-26 · [[Themes/apps-integrations|Apps and Integrations]] · Launch · [Official source](https://www.raycast.com/changelog/macos-v1/1-42-0) · from [[Releases/Raycast/raycast-2022-10-26-macos-v1-1-42-0-ef85727b|Raycast macos-v1 1.42.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -75,7 +77,7 @@ type: change
 <!-- chronolog:begin region="context" -->
 ## Also in this release
 
-- [[Changes/Raycast/2022-10-26-root-search-newly-installed-apps-and-extensions-are-up-ranked-and-get-suggested|Root Search: Newly installed apps and extensions are up-ranked and get suggested]] · Apps and Integrations
+- [[Changes/Raycast/2022-10-26-root-search-newly-installed-apps-and-extensions-are-up-ranked-and-get-suggested|Root Search: Newly installed apps and extensions are up-ranked and get suggested]] · Interface Experience
 - [[Changes/Raycast/2022-10-26-ventura-settings-improved-compatibility-with-settings-in-ventura-including-suppo|Ventura Settings: Improved compatibility with settings in Ventura, including support…]] · Accessibility and Localization
 - [[Changes/Raycast/2022-10-26-3-other-changes-in-raycast-macos-v1-1-42-0|3 other changes in Raycast macos-v1 1.42.0]] · Other changes
 <!-- chronolog:end -->
@@ -90,7 +92,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

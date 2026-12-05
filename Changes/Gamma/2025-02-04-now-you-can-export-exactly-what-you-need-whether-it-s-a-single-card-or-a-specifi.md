@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: fb00840788bd8a0ca9fffd1f54d05a6a107a52974a8537410912b3ca9823fb71
+machine_hash: b3e8cc0dfc9e7dfe90f034c0d050fc8f8f6e7d9772c4048181c7cc2e972a7e56
 product: gamma
 product_name: Gamma
 record:
@@ -61,6 +61,8 @@ type: change
 # Export Single Cards to PDF, PPT, and PNG
 
 **Gamma** · 2025-02-04 · [[Themes/presentation-creation|Presentation Creation]] · [Official source](https://ideas.gamma.app/changelog/export-single-cards-to-pdf-ppt-and-png) · from [[Releases/Gamma/gamma-2025-02-04-67a28aa213b89e52fefbf13e-ad4adb65|Export Single Cards to PDF, PPT, and PNG ]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -83,7 +85,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2021-07-09 · Synthesia · [[Changes/Synthesia/2021-07-09-you-can-now-import-powerpoint-presentations-and-turn-them-into-engaging-videos|Import PowerPoint presentations]]
+- Earliest classified record in the tracked set (unreviewed): 2021-07-09 · Synthesia · [[Changes/Synthesia/2021-07-09-you-can-now-import-powerpoint-presentations-and-turn-them-into-engaging-videos|Import PowerPoint presentations]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

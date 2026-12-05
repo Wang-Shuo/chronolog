@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: fc4e93acfae41f1e25cd8a2c0e7c33fffa3b57e0c1fa480abb65a32b5fa6f35e
+machine_hash: 2e559d091ffccf54ca08dd265b5a48fa4ac062b5baceec34fb3bf76e0afa7cde
 product: google-antigravity
 product_name: Google Antigravity
 record:
@@ -46,10 +46,10 @@ record:
   title: PDF files now open in a built-in PDF viewer, both in the file viewer and…
   type: change
 related_changes:
-- '[[Changes/Claude Code/2026-10-26-improved-the-artifact-tool-s-choice-between-a-page-and-a-document-explainers-and|Improved
-  the Artifact tool''s choice between a page and a document]]'
 - '[[Changes/Gamma/2026-10-26-previews-that-match-your-format|Previews that match
   your format]]'
+- '[[Changes/Gamma/2026-10-26-exports-that-stay-closer-to-your-design|Exports that
+  stay closer to your design]]'
 - '[[Changes/Google Antigravity/2026-10-27-built-in-browser-and-attachments-of-any-file-type|Built-in
   browser and attachments of any file type]]'
 source_release: '[[Releases/Google Antigravity/google-antigravity-2026-10-27-rel-hub-2-28-0-7ce90829|google-antigravity-2026-10-27-rel-hub-2-28-0-7ce90829]]'
@@ -63,6 +63,8 @@ type: change
 # PDF files now open in a built-in PDF viewer, both in the file viewer and…
 
 **Google Antigravity** · 2026-10-27 · [[Themes/file-data|Files and Data]] · [Official source](https://antigravity.google/releases?tab=hub&version=2.28.0) · from [[Releases/Google Antigravity/google-antigravity-2026-10-27-rel-hub-2-28-0-7ce90829|HUB v2.28.0 — Built-in browser and attachments of any file type]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -89,14 +91,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Files and Data
 
-- Earlier: 2026-10-26 · Gamma · [[Changes/Gamma/2026-10-26-previews-that-match-your-format|Previews that match your format]]
+- Earlier: 2026-10-26 · Gamma · [[Changes/Gamma/2026-10-26-exports-that-stay-closer-to-your-design|Exports that stay closer to your design]]
 - Later: 2026-10-27 · OpenHands · [[Changes/OpenHands/2026-10-27-feat-canvas-per-conversation-docker-runtime-and-settings-runtime-page-by-vascosc|feat(canvas): per-conversation Docker runtime and Settings → Runtime page]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-in-document-export-there-s-a-field-where-the-user-can-add-the-number-of-seconds|Timecode offset]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-in-document-export-there-s-a-field-where-the-user-can-add-the-number-of-seconds|Timecode offset]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 8930826af39c072ce3454e33d3042baab3700dd692d7b85019eae46491559383
+machine_hash: e5daee82421dea50d5b75dd3e532c73ce6f4d0bdbcf635a4b11ce8b019dc8a9a
 product: raycast
 product_name: Raycast
 record:
@@ -59,6 +59,8 @@ type: change
 # AI Chat : Reorder and edit queued messages before they're sent
 
 **Raycast** · 2026-07-09 · [[Themes/editor-experience|Editor Experience]] · [Official source](https://www.raycast.com/changelog/macos/0-68) · from [[Releases/Raycast/raycast-2026-07-09-macos-0-68-0a05e36b|Raycast macos 0.68]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -71,7 +73,7 @@ type: change
 ## Also in this release
 
 - [[Changes/Raycast/2026-07-09-you-can-now-edit-any-message-you-ve-sent-in-ai-chat-just-hit-the-edit-button-use|Edit any message you've sent in AI Chat]] · Interface Experience
-- [[Changes/Raycast/2026-07-09-root-search-removed-tab-to-browse-on-file-search-items-to-improve-consistency-ar|Root Search : Removed Tab to browse on file search items to improve consistency…]] · Search and Browsing
+- [[Changes/Raycast/2026-07-09-root-search-removed-tab-to-browse-on-file-search-items-to-improve-consistency-ar|Root Search : Removed Tab to browse on file search items to improve consistency…]] · Interface Experience
 - [[Changes/Raycast/2026-07-09-2-interface-experience-changes-in-raycast-macos-0-68|2 Interface Experience changes in Raycast macos 0.68]] · Interface Experience
 - [[Changes/Raycast/2026-07-09-5-other-changes-in-raycast-macos-0-68|5 other changes in Raycast macos 0.68]] · Other changes
 <!-- chronolog:end -->
@@ -86,7 +88,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

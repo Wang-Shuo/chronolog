@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 06e520e187e0f2b53964943872003c3be144df289ab51cc2cce49553da6a4632
+machine_hash: 4aeda76ef2619fe452e75c3783ec220e12e100b7667f59e68821d2ee854239c6
 product: windsurf
 product_name: Windsurf
 record:
@@ -58,6 +58,8 @@ type: change
 # MCP Servers
 
 **Windsurf** · 2025-11-21 · [[Themes/apps-integrations|Apps and Integrations]] · Launch · [Official source](https://docs.devin.ai/desktop/changelog#v1-12-35) · from [[Releases/Windsurf/windsurf-2025-11-21-v1-12-35-8e2bec15|v1.12.35]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -88,7 +90,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

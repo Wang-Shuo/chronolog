@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: fd5ebea4d7630a7537b8bf80be0ad1561e07f193efbb7852f45f2f5cf56a5923
+machine_hash: 604e185d3f923754a9497c97cb945f14a73de990e2b04bd8013bcda99886036b
 product: ollama
 product_name: Ollama
 record:
@@ -57,6 +57,8 @@ type: change
 # Minor performance improvements on Intel Macs
 
 **Ollama** · 2023-11-20 · [[Themes/reliability-performance|Reliability and Performance]] · [Official source](https://github.com/ollama/ollama/releases/tag/v0.1.11) · from [[Releases/Ollama/ollama-2023-11-20-v0-1-11-github-130205995-7381d27b|v0.1.11]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -82,7 +84,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

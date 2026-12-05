@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: change
-machine_hash: 5a5164a9c87982e4d09eb0aa8e42a4c6c3772232b33b661e60a047d03e6b0cde
+machine_hash: 6e43d2b1888b7da01eda191064500cbd8e4d5d068b28a217f3bb67c529555459
 product: dify
 product_name: Dify
 record:
@@ -55,10 +55,10 @@ record:
     runner…'
   type: change
 related_changes:
+- '[[Changes/Aider/2024-08-27-improved-shell-command-prompting|Improved shell command
+  prompting]]'
 - '[[Changes/OpenHands/2024-08-29-specialize-codeact-into-micro-agents-by-xingyaoww-in-https-github-com-all-hands|Specialize
   CodeAct into micro agents]]'
-- "[[Changes/Open WebUI/2024-09-04-user-agent-in-comfyui-added-default-headers-in-comfyui-to-fix-access-issues-impr|\U0001F6E0️
-  User Agent in ComfyUI]]"
 - '[[Changes/OpenHands/2024-09-04-files-display-updated-content-after-agent-edit-by-amanape-in-https-github-com-al|Files
   display updated content after agent edit]]'
 source_release: '[[Releases/Dify/dify-2024-09-10-0-8-0-github-174308904-2a45a31c|dify-2024-09-10-0-8-0-github-174308904-2a45a31c]]'
@@ -72,6 +72,8 @@ type: change
 # refactor(api/core): Improve type hints and apply ruff formatter in agent runner…
 
 **Dify** · 2024-09-10 · [[Themes/agent-mode|Agent Mode]] · [Official source](https://github.com/langgenius/dify/releases/tag/0.8.0) · from [[Releases/Dify/dify-2024-09-10-0-8-0-github-174308904-2a45a31c|v0.8.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -103,7 +105,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

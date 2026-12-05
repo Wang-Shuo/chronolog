@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 2ceb2996a24e687c0aa46e1b5356d40f42ea988397d16c9a4f8c8919a0982b23
+machine_hash: e105e1031ba4703f26dd5bd8423bcd79efb4e45326ed718adb90de02c564c680
 product: dify
 product_name: Dify
 record:
@@ -42,12 +42,12 @@ record:
   title: add document limit check
   type: change
 related_changes:
-- '[[Changes/Descript/2023-06-13-change-layer-order-from-timeline-to-change-the-visual-layer-order-from-the-timel|Change
-  layer order from timeline]]'
 - '[[Changes/Descript/2023-06-13-flip-you-can-now-flip-videos-and-images-vertically-or-horizontally-https-help-de|Flip:
   You can now flip videos and images vertically…]]'
 - '[[Changes/ChatGPT/2023-07-06-we-re-rolling-out-code-interpreter-to-all-chatgpt-plus-users-over-the-next-week-66255e|Code
   interpreter is now rolling out in beta on web]]'
+- '[[Changes/Cursor/2023-07-07-improved-the-add-new-doc-experience|Improved the "@Add
+  new doc" experience]]'
 source_release: '[[Releases/Dify/dify-2023-07-17-0-3-9-github-112429864-45e02f0c|dify-2023-07-17-0-3-9-github-112429864-45e02f0c]]'
 source_type: github_releases
 theme: file-data
@@ -59,6 +59,8 @@ type: change
 # add document limit check
 
 **Dify** · 2023-07-17 · [[Themes/file-data|Files and Data]] · [Official source](https://github.com/langgenius/dify/releases/tag/0.3.9) · from [[Releases/Dify/dify-2023-07-17-0-3-9-github-112429864-45e02f0c|Version 0.3.9]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -77,14 +79,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Files and Data
 
-- Earlier: 2023-07-06 · ChatGPT · [[Changes/ChatGPT/2023-07-06-we-re-rolling-out-code-interpreter-to-all-chatgpt-plus-users-over-the-next-week-66255e|Code interpreter is now rolling out in beta on web]]
+- Earlier: 2023-07-07 · Cursor · [[Changes/Cursor/2023-07-07-improved-the-add-new-doc-experience|Improved the "@Add new doc" experience]]
 - Later: 2023-07-24 · Descript · [[Changes/Descript/2023-07-24-canvas-layer-order-hiding-layers|Canvas layer order & hiding layers]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-in-document-export-there-s-a-field-where-the-user-can-add-the-number-of-seconds|Timecode offset]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-in-document-export-there-s-a-field-where-the-user-can-add-the-number-of-seconds|Timecode offset]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

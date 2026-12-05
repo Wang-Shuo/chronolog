@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: f1ac3924dc3a957bd84656b3c899c36dce44882fa3148e05878eff34a8b1646b
+machine_hash: 004433827d8ee44ef79510fa16f2052becdfcbb29f3ca725925f8de44c319109
 product: descript
 product_name: Descript
 record:
@@ -70,6 +70,8 @@ type: change
 # New and improved Overdub
 
 **Descript** · 2021-10-07 · [[Themes/voice|Voice and Audio]] · Launch · [Official source](https://feedback.descript.com/changelog/version-24-release) · from [[Releases/Descript/descript-2021-10-07-6390c9cd4a4a0d64fa56472c-f35f9385|Version 24 Release]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -102,7 +104,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

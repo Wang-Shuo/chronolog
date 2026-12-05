@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: ed533f2c83d324d720f98514123506e169cef84b7d87fc2b5f23655f5e9aa357
+machine_hash: 32ca48785c76ccfed35da63e285df945ef5656a19da7c20b440a678b5f7fd454
 product: lovable
 product_name: Lovable
 record:
@@ -70,6 +70,8 @@ type: change
 # Project files no longer copy automatically during a remix
 
 **Lovable** · 2026-09-08 · [[Themes/editor-experience|Editor Experience]] · Launch · [Official source](https://docs.lovable.dev/changelog) · from [[Releases/Lovable/lovable-2026-09-08-2026-09-08-ea9aff6b|Lovable updates — 2026-09-08]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -95,7 +97,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

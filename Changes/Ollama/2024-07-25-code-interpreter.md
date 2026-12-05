@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 97bbd39a7e9a0f86031dea5fc21547993660844a441210d07cc15ba1c8df1637
+machine_hash: bada25e86db99521c520dff47b1b1f67960bec9823293529574416a6d2a7f122
 product: ollama
 product_name: Ollama
 record:
@@ -58,6 +58,8 @@ type: change
 # Code interpreter
 
 **Ollama** · 2024-07-25 · [[Themes/file-data|Files and Data]] · [Official source](https://github.com/ollama/ollama/releases/tag/v0.3.0) · from [[Releases/Ollama/ollama-2024-07-25-v0-3-0-github-167034492-97511760|v0.3.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -85,7 +87,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-in-document-export-there-s-a-field-where-the-user-can-add-the-number-of-seconds|Timecode offset]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-in-document-export-there-s-a-field-where-the-user-can-add-the-number-of-seconds|Timecode offset]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

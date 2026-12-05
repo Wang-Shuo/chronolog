@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 98d2ec66c421bb57f4250aa385eb6806fc58a925aad5a6db5540946a3ebfc933
+machine_hash: c7a91a197649e0976d3d2db8a6303e2e2a5b192c6622430c14fac90ac8ec7680
 product: notion
 product_name: Notion
 record:
@@ -63,6 +63,8 @@ type: change
 # You can no longer leave a shared workspace if you are the only remaining admin
 
 **Notion** · 2020-09-02 · [[Themes/collaboration|Collaboration]] · [Official source](https://www.notion.com/releases/2020-09-02) · from [[Releases/Notion/notion-2020-09-02-https-www-notion-com-releases-2020-09-02-e355590b|Bug bash 🐞]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -91,7 +93,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
+- Earliest classified record in the tracked set (unreviewed): 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

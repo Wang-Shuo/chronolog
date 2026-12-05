@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: f379432ade08f4c77f495302d9c1a5de777fbe5a9e3dac9c6a8c1095f18b87a6
+machine_hash: 01754bb397bda0767e421ca92c61c2f9fec1a655bca5d199391f3964501fdbee
 product: elevenlabs
 product_name: ElevenLabs
 record:
@@ -79,6 +79,8 @@ type: change
 # New Schemas
 
 **ElevenLabs** · 2026-03-23 · [[Themes/model-support|Model Support]] · Launch · [Official source](https://elevenlabs.io/docs/changelog/2026/3/23) · from [[Releases/ElevenLabs/elevenlabs-2026-03-23-2026-03-23-c7dac693|ElevenLabs updates — 2026-03-23]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -102,11 +104,10 @@ type: change
 
 - [[Changes/ElevenLabs/2026-03-23-speech-to-text|Speech to Text]] · Voice and Audio
 - [[Changes/ElevenLabs/2026-03-23-packages|Packages]] · Multimodal Input
-- [[Changes/ElevenLabs/2026-03-23-ios-sdk|iOS SDK]] · Mobile and Desktop
+- [[Changes/ElevenLabs/2026-03-23-ios-sdk|iOS SDK]] · Agent Mode
 - [[Changes/ElevenLabs/2026-03-23-workspaces|Workspaces]] · Apps and Integrations
 - [[Changes/ElevenLabs/2026-03-23-packages-v1-0-0-release-candidate|Packages v1.0.0 Release Candidate]] · Reliability and Performance
 - [[Changes/ElevenLabs/2026-03-23-elevenagents|ElevenAgents]] · Agent Mode
-- [[Changes/ElevenLabs/2026-03-23-sdk-releases|SDK Releases]] · Apps and Integrations
 - [[Changes/ElevenLabs/2026-03-23-javascript-sdk|JavaScript SDK]] · Multimodal Input
 - [[Changes/ElevenLabs/2026-03-23-python-sdk|Python SDK]] · Agent Mode
 <!-- chronolog:end -->
@@ -121,7 +122,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

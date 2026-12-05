@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: policy
-machine_hash: e1729f0b8bd336b3ee7c3fcde49176d3bc71088a59c4948a1164f9f7135063ba
+machine_hash: 594cf1c0414d26b67c7e335c4ac9640055a0a1124f90086df614917e1da675d6
 product: cline
 product_name: Cline
 record:
@@ -59,6 +59,8 @@ type: change
 # Retire firebase authentication
 
 **Cline** · 2025-11-18 · [[Themes/account-access|Account and Access]] · Policy · [Official source](https://github.com/cline/cline/releases/tag/v3.38.0) · from [[Releases/Cline/cline-2025-11-18-v3-38-0-github-263429874-ca504559|v3.38.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,7 +88,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

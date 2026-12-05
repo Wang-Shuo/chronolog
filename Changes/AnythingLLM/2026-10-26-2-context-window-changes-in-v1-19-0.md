@@ -1,30 +1,20 @@
 ---
 card_id: anythingllm-2026-10-26-0b6314
 date: '2026-10-26'
-description: 'AnythingLLM · 2026-10-26 · Context Window: 2 changes in AnythingLLM
-  v1.19.0 — feat: show notice when response hits max output token limit (#6703) by…'
-diffusion:
-  first_in_tracked: '[[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click
-    to select a range]]'
-  inference: No adoption, equivalence, or causation claim.
-  lag_days: 2595
-  relation: same-theme-chronology
-  role: later-observed
-  scope: tracked-products-only
-  theme: context-window
-  tracked_products_count: 45
+description: 'AnythingLLM · 2026-10-26 · Other changes: 2 changes in AnythingLLM v1.19.0
+  — feat: show notice when response hits max output token limit (#6703) by…'
 evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: d92400ef846ca2c59e7b1166c2dd8feaa1415c7c777eff38a3e81d8562912cb2
+machine_hash: 7e8ef5d2cf84b609c601fc36f6ecc3b5834057571bd1b2b16f9c9f4513dcbc89
 product: anythingllm
 product_name: AnythingLLM
 record:
   card_id: anythingllm-2026-10-26-0b6314
   comparison: ''
   date: '2026-10-26'
-  description: 'AnythingLLM — AnythingLLM v1.19.0: 2 Context Window changes'
+  description: 'AnythingLLM — AnythingLLM v1.19.0: 2 other changes'
   evidence:
   - quote: 'feat: show notice when response hits max output token limit (#6703) by
       @ManojDevarajulu in https://github.com/Mintplex-Labs/anything-llm/pull/6726'
@@ -40,27 +30,22 @@ record:
   slug: 2-context-window-changes-in-v1-19-0
   source_release: anythingllm-2026-10-26-v1-19-0-github-422387962-7ad9a2a3
   source_type: github_releases
-  theme: context-window
-  title: 2 Context Window changes in v1.19.0
+  theme: uncategorized
+  theme_resolution: semantic-boundary-review-v1
+  theme_review_reason: semantic boundary requires source-context review
+  title: 2 other changes in v1.19.0
   type: change
-related_changes:
-- '[[Changes/Ollama/2026-10-23-nemotron-3-5-bolt-e4b-https-ollama-com-library-nemotron-3-5-bolt-is-nvidia-s-sma|Nemotron
-  3.5 Bolt E4B((source link) is NVIDIA’s…]]'
-- '[[Changes/OpenClaw/2026-10-24-4-context-window-changes-in-v2026-10-7|4 Context
-  Window changes in v2026.10.7]]'
-- '[[Changes/Open WebUI/2026-10-25-4-context-window-changes-in-v0-12-4|4 Context Window
-  changes in v0.12.4]]'
 source_release: '[[Releases/AnythingLLM/anythingllm-2026-10-26-v1-19-0-github-422387962-7ad9a2a3|anythingllm-2026-10-26-v1-19-0-github-422387962-7ad9a2a3]]'
 source_type: github_releases
-theme: context-window
-title: 2 Context Window changes in v1.19.0
+theme: uncategorized
+title: 2 other changes in v1.19.0
 type: change
 ---
 
 <!-- chronolog:begin region="header" -->
-# 2 Context Window changes in v1.19.0
+# 2 other changes in v1.19.0
 
-**AnythingLLM** · 2026-10-26 · [[Themes/context-window|Context Window]] · Digest · [Official source](https://github.com/Mintplex-Labs/anything-llm/releases/tag/v1.19.0) · from [[Releases/AnythingLLM/anythingllm-2026-10-26-v1-19-0-github-422387962-7ad9a2a3|AnythingLLM v1.19.0]]
+**AnythingLLM** · 2026-10-26 · Other changes · Digest · [Official source](https://github.com/Mintplex-Labs/anything-llm/releases/tag/v1.19.0) · from [[Releases/AnythingLLM/anythingllm-2026-10-26-v1-19-0-github-422387962-7ad9a2a3|AnythingLLM v1.19.0]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -85,16 +70,11 @@ Source: https://github.com/Mintplex-Labs/anything-llm/releases/tag/v1.19.0
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Context Window
 
-- Earlier: 2026-10-25 · Open WebUI · [[Changes/Open WebUI/2026-10-25-4-context-window-changes-in-v0-12-4|4 Context Window changes in v0.12.4]]
-- Later: 2026-10-26 · Claude Code · [[Changes/Claude Code/2026-10-26-2-context-window-changes-in-v2-1-311|2 Context Window changes in v2.1.311]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
-## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

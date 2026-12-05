@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: launch
-machine_hash: 439367dfe4f6b42bf1612ddc5fd9a3b0821856a1467822623326f51d68bf650b
+machine_hash: 09b3bfabcff10a4fc162a929228459e6a96da2651f58775d73a9ee840791526a
 product: elevenlabs
 product_name: ElevenLabs
 record:
@@ -67,6 +67,8 @@ type: change
 # Agents Platform
 
 **ElevenLabs** · 2025-12-08 · [[Themes/agent-mode|Agent Mode]] · Launch · [Official source](https://elevenlabs.io/docs/changelog/2025/12/8) · from [[Releases/ElevenLabs/elevenlabs-2025-12-08-2025-12-08-7be8ac95|ElevenLabs updates — 2025-12-08]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -95,9 +97,8 @@ type: change
 - [[Changes/ElevenLabs/2025-12-08-webhook-tools|Webhook Tools]] · Account and Access
 - [[Changes/ElevenLabs/2025-12-08-new-endpoints|New Endpoints]] · Agent Mode
 - [[Changes/ElevenLabs/2025-12-08-elevencreative-studio|ElevenCreative Studio]] · Voice and Audio
-- [[Changes/ElevenLabs/2025-12-08-ios-sdk|iOS SDK]] · Mobile and Desktop
+- [[Changes/ElevenLabs/2025-12-08-ios-sdk|iOS SDK]] · Agent Mode
 - [[Changes/ElevenLabs/2025-12-08-agents-platform-d0503f|Agents Platform]] · Agent Mode
-- [[Changes/ElevenLabs/2025-12-08-sdk-releases|SDK Releases]] · Apps and Integrations
 - [[Changes/ElevenLabs/2025-12-08-javascript-sdk|JavaScript SDK]] · Apps and Integrations
 - [[Changes/ElevenLabs/2025-12-08-python-sdk|Python SDK]] · Apps and Integrations
 - [[Changes/ElevenLabs/2025-12-08-lists-and-sorting|Lists and Sorting]] · Agent Mode
@@ -113,7 +114,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

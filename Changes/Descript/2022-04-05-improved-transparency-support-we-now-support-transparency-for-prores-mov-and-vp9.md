@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: b4aa96020a9acdd5662b383eaa7d4532a73c4db83aadd4327a00c974cc2c1c60
+machine_hash: 20d533f8dab25794a587dee09a5aa423d21031a6e37d1c009a2ea5432bb5907a
 product: descript
 product_name: Descript
 record:
@@ -64,6 +64,8 @@ type: change
 # **Improved Transparency Support**
 
 **Descript** · 2022-04-05 · [[Themes/editor-experience|Editor Experience]] · [Official source](https://feedback.descript.com/changelog/version-36-release) · from [[Releases/Descript/descript-2022-04-05-6390c9f64a4a0d64fa564c3d-da49b4d7|Version 36 Release]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,7 +88,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

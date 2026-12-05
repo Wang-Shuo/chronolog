@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: aa13c207814bb588e1c60562b8d955c326283dcd9337d85d8611235c4744bb2a
+machine_hash: 7f3693e29f4c8e6610e51c628ebd78c25927cb20e266d9cacc3d4b28bef320a8
 product: codex-cli
 product_name: Codex CLI
 record:
@@ -53,8 +53,7 @@ record:
   title: '#18858 Stabilize debug clear memories integration test @jif-oai'
   type: change
 related_changes:
-- '[[Changes/Open WebUI/2026-04-21-7-memory-and-personalization-changes-in-v0-9-0|7
-  Memory and Personalization changes in v0.9.0]]'
+- '[[Changes/ElevenLabs/2026-04-20-elevenagents-d2ebb2|ElevenAgents]]'
 - '[[Changes/ChatGPT/2026-04-22-sometimes-you-just-want-the-right-answer-as-quickly-as-possible-we-re-rolling-ou|Fast
   answers in ChatGPT]]'
 - '[[Changes/Codex CLI/2026-04-23-18973-chore-prep-memories-for-ab-jif-oai|♯18973
@@ -70,6 +69,8 @@ type: change
 # #18858 Stabilize debug clear memories integration test @jif-oai
 
 **Codex CLI** · 2026-04-23 · [[Themes/memory|Memory and Personalization]] · [Official source](https://github.com/openai/codex/releases/tag/rust-v0.123.0) · from [[Releases/Codex CLI/codex-cli-2026-04-23-rust-v0-123-0-github-312509536-cebe4f18|0.123.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -105,7 +106,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-20 · ChatGPT · [[Changes/ChatGPT/2023-07-20-we-re-starting-to-roll-out-custom-instructions-giving-you-more-control-over-chat-37833c|Custom instructions are rolling out in beta]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-20 · ChatGPT · [[Changes/ChatGPT/2023-07-20-we-re-starting-to-roll-out-custom-instructions-giving-you-more-control-over-chat-37833c|Custom instructions are rolling out in beta]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

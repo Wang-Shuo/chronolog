@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 0b513ceb69a4a7141432f57460f0294537d17706f7aa61a2752eed72e0b6cf43
+machine_hash: 818177084251d89172cc2e990bc44f98bfac765aee07ac707642fcd297878113
 product: cline
 product_name: Cline
 record:
@@ -45,11 +45,12 @@ record:
   title: Add improved onboarding experience for new users with guided setup
   type: change
 related_changes:
-- '[[Changes/Lovable/2025-05-24-improvements|Improvements]]'
 - '[[Changes/Open WebUI/2025-05-26-2-interface-experience-changes-in-v0-6-11|2 Interface
   Experience changes in v0.6.11]]'
 - '[[Changes/Dify/2025-05-27-feat-workflow-add-variable-node-jump-navigation-and-persist-node-dimensions-posi|feat(workflow):
   Add variable node jump navigation and persist node dimensions/position]]'
+- '[[Changes/Dify/2025-05-27-2-voice-and-audio-changes-in-1-4-1|2 Interface Experience
+  changes in 1.4.1]]'
 source_release: '[[Releases/Cline/cline-2025-05-28-v3-17-6-github-221411446-d46f957a|cline-2025-05-28-v3-17-6-github-221411446-d46f957a]]'
 source_type: github_releases
 theme: interface-experience
@@ -61,6 +62,8 @@ type: change
 # Add improved onboarding experience for new users with guided setup
 
 **Cline** · 2025-05-28 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://github.com/cline/cline/releases/tag/v3.17.6) · from [[Releases/Cline/cline-2025-05-28-v3-17-6-github-221411446-d46f957a|v3.17.6]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -81,14 +84,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Interface Experience
 
-- Earlier: 2025-05-27 · Dify · [[Changes/Dify/2025-05-27-feat-workflow-add-variable-node-jump-navigation-and-persist-node-dimensions-posi|feat(workflow): Add variable node jump navigation and persist node dimensions/position]]
+- Earlier: 2025-05-27 · Dify · [[Changes/Dify/2025-05-27-2-voice-and-audio-changes-in-1-4-1|2 Interface Experience changes in 1.4.1]]
 - Later: 2025-05-29 · Open WebUI · [[Changes/Open WebUI/2025-05-29-localization-upgrades-experience-highly-improved-user-interface-translations-and|🌏 Localization Upgrades]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

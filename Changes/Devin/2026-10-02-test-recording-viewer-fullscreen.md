@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 99d8bddf57bf0f358c067b6c2ee9f29ed1374761b3561c9bf45f2ba5bc141ac1
+machine_hash: fdfce89741da0440344df95ef96c2b9a3156891acd4250443ffa67253ab48c68
 product: devin
 product_name: Devin
 record:
@@ -57,6 +57,8 @@ type: change
 # Test Recording Viewer Fullscreen
 
 **Devin** · 2026-10-02 · [[Themes/interface-experience|Interface Experience]] · Launch · [Official source](https://docs.devin.ai/release-notes/2026) · from [[Releases/Devin/devin-2026-10-02-2026-10-02-3eeb4015|Devin updates — 2026-10-02]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -74,11 +76,11 @@ type: change
 - [[Changes/Devin/2026-10-02-sidebar-search-and-filters|Sidebar Search and Filters]] · Interface Experience
 - [[Changes/Devin/2026-10-02-github-comments-that-start-sessions-get-an-reaction|GitHub Comments That Start Sessions Get an 👀 Reaction]] · Developer Workflow
 - [[Changes/Devin/2026-10-02-mcp-connect-card-in-sessions|MCP Connect Card in Sessions]] · Apps and Integrations
-- [[Changes/Devin/2026-10-02-microsoft-teams-polish|Microsoft Teams Polish]] · Collaboration
+- [[Changes/Devin/2026-10-02-microsoft-teams-polish|Microsoft Teams Polish]] · Apps and Integrations
 - [[Changes/Devin/2026-10-02-select-all-findings-of-a-severity|Select All Findings of a Severity]] · Safety and Privacy
 - [[Changes/Devin/2026-10-02-bitbucket-data-center-oauth-apps|Bitbucket Data Center OAuth Apps]] · Account and Access
 - [[Changes/Devin/2026-10-02-organization-and-enterprise-mcp-authentication-editors|Organization and Enterprise MCP Authentication Editors]] · Account and Access
-- [[Changes/Devin/2026-10-02-microsoft-teams-access-settings-are-enforced|Microsoft Teams Access Settings Are Enforced]] · Collaboration
+- [[Changes/Devin/2026-10-02-microsoft-teams-access-settings-are-enforced|Microsoft Teams Access Settings Are Enforced]] · Search and Browsing
 - [[Changes/Devin/2026-10-02-plugin-previews-before-install|Plugin Previews Before Install]] · Apps and Integrations
 - [[Changes/Devin/2026-10-02-outposts|Outposts]] · Editor Experience
 - [[Changes/Devin/2026-10-02-jira-invalid-webhook-connections-surface-immediately|Jira: Invalid Webhook Connections Surface Immediately]] · Apps and Integrations
@@ -98,7 +100,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

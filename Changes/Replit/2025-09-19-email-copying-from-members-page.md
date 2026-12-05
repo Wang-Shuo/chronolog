@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 3986533d565c817eaeb872070dd1a1632bc47b1cfb0eaa5aec8970ca0d81d929
+machine_hash: dcce0ad62f7c8a85f263de4cc12e2bc722e8bc8ca4dc2c81ba91b7b9366abc2f
 product: replit
 product_name: Replit
 record:
@@ -44,10 +44,10 @@ record:
   title: Email copying from members page
   type: change
 related_changes:
+- '[[Changes/Manus/2025-09-12-collaborate-with-your-team-in-real-time-stay-on-the-latest-version-and-keep-work|Introducing
+  Manus collaboration]]'
 - '[[Changes/Gamma/2025-09-16-gamma-for-teams-effortlessly-on-brand|Gamma for teams:
   Effortlessly on-brand]]'
-- '[[Changes/Granola/2025-09-17-now-there-s-an-easier-way-to-stay-in-the-loop-with-your-team-s-conversations-whe|Shared
-  with me: a new way to keep up-to-date with important conversations]]'
 - "[[Changes/Open WebUI/2025-09-17-channel-message-input-now-supports-direct-paste-functionality-for-images-and-fil|\U0001F4CE
   Channel message input now supports direct paste functionality for images and files…]]"
 source_release: '[[Releases/Replit/replit-2025-09-19-2025-09-19-b0d6c042|replit-2025-09-19-2025-09-19-b0d6c042]]'
@@ -61,6 +61,8 @@ type: change
 # Email copying from members page
 
 **Replit** · 2025-09-19 · [[Themes/collaboration|Collaboration]] · Launch · [Official source](https://docs.replit.com/updates/2025/09/19/changelog) · from [[Releases/Replit/replit-2025-09-19-2025-09-19-b0d6c042|Replit updates — 2025-09-19]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -92,7 +94,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
+- Earliest classified record in the tracked set (unreviewed): 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

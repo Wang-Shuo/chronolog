@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: pricing
-machine_hash: 5cded0bc60c63a4ad757fc9b360b6edc48166ce52821bb2d7bcee4842ea6c978
+machine_hash: 6e85f8bee4a38bf2f4b10ffc559b6a57f2002574a9c5030398f3b78c7ce5cd26
 product: cursor
 product_name: Cursor
 record:
@@ -43,12 +43,12 @@ record:
   title: 'Fast (default): $3.00/M input, $15.00/M output tokens'
   type: change
 related_changes:
-- '[[Changes/Ollama/2026-05-14-for-local-use-without-an-ollama-cloud-subscription|For
-  local use without an Ollama Cloud subscription]]'
 - '[[Changes/Claude Code/2026-05-15-added-projected-context-cost-per-turn-and-per-invocation-token-estimates-to-the|Added
   projected context cost (per-turn and per-invocation token estimates)…]]'
 - '[[Changes/OpenCode/2026-05-15-core-added-the-required-billing-origin-header-for-nvidia-endpoints|Core
   Added the required billing origin header for NVIDIA endpoints]]'
+- '[[Changes/Replit/2026-05-15-buy-enterprise-online-with-automated-sso-setup|Buy
+  Enterprise online with automated SSO setup]]'
 source_release: '[[Releases/Cursor/cursor-2026-05-18-composer-2-5-https-cursor-com-changelog-composer-2-5-1dffe5a1|cursor-2026-05-18-composer-2-5-https-cursor-com-changelog-composer-2-5-1dffe5a1]]'
 source_type: cursor_changelog
 theme: pricing-model
@@ -60,6 +60,8 @@ type: change
 # Fast (default): $3.00/M input, $15.00/M output tokens
 
 **Cursor** · 2026-05-18 · [[Themes/pricing-model|Pricing Model]] · Pricing · [Official source](https://cursor.com/changelog/composer-2-5) · from [[Releases/Cursor/cursor-2026-05-18-composer-2-5-https-cursor-com-changelog-composer-2-5-1dffe5a1|Composer 2.5]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -80,14 +82,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Pricing Model
 
-- Earlier: 2026-05-15 · OpenCode · [[Changes/OpenCode/2026-05-15-core-added-the-required-billing-origin-header-for-nvidia-endpoints|Core Added the required billing origin header for NVIDIA endpoints]]
+- Earlier: 2026-05-15 · Replit · [[Changes/Replit/2026-05-15-buy-enterprise-online-with-automated-sso-setup|Buy Enterprise online with automated SSO setup]]
 - Later: 2026-05-18 · OpenCode · [[Changes/OpenCode/2026-05-18-core-reduce-missed-event-updates-caused-by-a-subscription-race|Core Reduce missed /event updates caused by a subscription race]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

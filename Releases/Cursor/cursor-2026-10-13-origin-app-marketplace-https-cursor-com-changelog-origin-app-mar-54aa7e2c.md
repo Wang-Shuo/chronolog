@@ -2,8 +2,8 @@
 changes_count: 4
 date: '2026-10-13'
 description: 'Cursor release Origin App Marketplace on 2026-10-13: 4 tracked changes
-  across Apps and Integrations, Safety and Privacy, Other changes'
-machine_hash: f6843065aee26c715df9283330fa832350523dc0ea02d4d87a219292c856674d
+  across Safety and Privacy, Apps and Integrations, Other changes'
+machine_hash: c0e3526e67ec53843366610290fa6c981ab5b3ba9995ea7522873b5e5dafd506
 product: cursor
 product_name: Cursor
 record:
@@ -47,6 +47,6 @@ Tracked 4 cards from 17 candidate lines; 5 lines pending review.
 <!-- chronolog:begin region="cards" -->
 - [[Changes/Cursor/2026-10-13-2-apps-and-integrations-changes-in-origin-app-marketplace|2 Apps and Integrations changes in Origin App Marketplace]] · Apps and Integrations · Digest
 - [[Changes/Cursor/2026-10-13-origin-now-integrates-with-over-20-apps-for-deployments-ci-code-review-security-99509e|Origin now integrates with over 20 apps for deployments, CI, code review, security…]] · Safety and Privacy
-- [[Changes/Cursor/2026-10-13-apps-for-your-stack|Apps for your stack]] · Apps and Integrations · Launch
+- [[Changes/Cursor/2026-10-13-apps-for-your-stack|Apps for your stack]] · Safety and Privacy · Launch
 - [[Changes/Cursor/2026-10-13-want-to-build-an-origin-app-start-with-the-publishing-guide-and-the-origin-api-r|Want to build an Origin app?]] · Other changes
 <!-- chronolog:end -->

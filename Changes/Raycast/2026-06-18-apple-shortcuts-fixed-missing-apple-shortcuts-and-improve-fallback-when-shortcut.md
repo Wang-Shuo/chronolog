@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: fix
-machine_hash: 667826f7cf4113a38390964d752a1a1d617d6c0ed542e2e01423e2d953700cea
+machine_hash: 9682df4f990c745f70e0a8139c422da526af300e786e2ee32a222646cd68b208
 product: raycast
 product_name: Raycast
 record:
@@ -45,8 +45,8 @@ record:
     Shortcuts…'
   type: change
 related_changes:
-- '[[Changes/Devin/2026-06-17-devin-review-security-findings|Devin Review: Security
-  Findings]]'
+- '[[Changes/Wispr Flow/2026-06-17-updated-data-controls-desktop|Updated data controls
+  (Desktop)]]'
 - '[[Changes/ChatGPT/2026-06-18-app-permission-controls-you-can-now-choose-when-chatgpt-asks-before-using-connec|App
   permission controls: You can now choose when ChatGPT asks before using connected
   apps]]'
@@ -64,6 +64,8 @@ type: change
 # Apple Shortcuts : Fixed missing Apple Shortcuts and improve fallback when Shortcuts…
 
 **Raycast** · 2026-06-18 · [[Themes/safety-privacy|Safety and Privacy]] · Fix · [Official source](https://www.raycast.com/changelog/macos/0-65) · from [[Releases/Raycast/raycast-2026-06-18-macos-0-65-41c69c73|Raycast macos 0.65]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -78,7 +80,7 @@ type: change
 - [[Changes/Raycast/2026-06-18-2-interface-experience-changes-in-raycast-macos-0-65|2 Interface Experience changes in Raycast macos 0.65]] · Interface Experience
 - [[Changes/Raycast/2026-06-18-2-voice-and-audio-changes-in-raycast-macos-0-65|2 Voice and Audio changes in Raycast macos 0.65]] · Voice and Audio
 - [[Changes/Raycast/2026-06-18-introducing-in-place-behavior-for-custom-commands-in-raycast-choose-whether-to-o|Introducing in-place behavior for custom commands in Raycast]] · Reliability and Performance
-- [[Changes/Raycast/2026-06-18-root-search-improved-search-latency-when-contacts-are-included-in-root-search|Root Search : Improved search latency when Contacts are included in root search]] · Reliability and Performance
+- [[Changes/Raycast/2026-06-18-root-search-improved-search-latency-when-contacts-are-included-in-root-search|Root Search : Improved search latency when Contacts are included in root search]] · Interface Experience
 - [[Changes/Raycast/2026-06-18-ai-browser-extension-improvements-for-fetching-the-currently-active-tab-b8506d|AI : Browser extension improvements for fetching the currently active tab]] · Editor Experience
 - [[Changes/Raycast/2026-06-18-ai-all-ai-modes-now-show-their-details-in-model-switchers-and-models-not-availab|AI : All AI Modes now show their details in model switchers and models not available…]] · Model Support
 - [[Changes/Raycast/2026-06-18-16-other-changes-in-raycast-macos-0-65|16 other changes in Raycast macos 0.65]] · Other changes
@@ -94,7 +96,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -1,0 +1,9 @@
+{
+  "purpose": "Explicit native reasoning-prefix experiment after a fully preserved v2 format failure",
+  "changed": "Output-format instruction, native assistant prefix, and continuation parser",
+  "unchanged": "Native model executor, model weights, source evidence, sampling, per-input seed, resource limits, category definitions and synthetic examples",
+  "old_runner_sha256": "0d2f77fa4521ef34eccf42c8b07224bac1458503edb0e357f2f944355e7b6a7a",
+  "new_runner_sha256": "f9540543a316dffb2248f30a0aafcaa6f299175735436f19d202b7776e9c1bc9",
+  "old_outputs_repaired": false,
+  "independent_samples_selected": false
+}

@@ -14,7 +14,7 @@ coverage:
 created: '2024-01-08'
 date: '2026-10-27'
 description: 'Runway: 161 archived releases and 115 tracked changes.'
-machine_hash: 4b9825546386b4bcac71ab9867f81e2f8dd6e18852cb945de17aa0576b4f45c7
+machine_hash: 0c4db732d3f748af8f6a01c6e4172db463a81f0e6c7632608b5a934c7c73b835
 modified: '2026-10-27'
 product: runway
 product_name: Runway
@@ -27,21 +27,19 @@ top_themes:
 - multimodal
 - model-support
 - voice
-- reliability-performance
 - agent-mode
+- reliability-performance
 - pricing-model
 - enterprise-admin
 - apps-integrations
 - image-generation
 - editor-experience
 - interface-experience
-- collaboration
 - account-access
+- collaboration
 - safety-privacy
 - mobile-desktop
 - file-data
-- music-generation
-- context-window
 verbosity_baseline: 1.0
 ---
 
@@ -82,14 +80,14 @@ No reviewed eras assigned yet. The release archive below is chronological.
 
 ## Themes
 <!-- chronolog:begin region="themes" -->
-- [[Themes/video-generation|Video Generation]] · 24 cards · ████████████
-- [[Themes/multimodal|Multimodal Input]] · 14 cards · ███████
-- [[Themes/model-support|Model Support]] · 12 cards · ██████
+- [[Themes/video-generation|Video Generation]] · 22 cards · ████████████
+- [[Themes/model-support|Model Support]] · 14 cards · ████████
+- [[Themes/multimodal|Multimodal Input]] · 14 cards · ████████
 - [[Themes/voice|Voice and Audio]] · 11 cards · ██████
-- [[Themes/reliability-performance|Reliability and Performance]] · 9 cards · █████
-- [[Themes/agent-mode|Agent Mode]] · 8 cards · ████
+- [[Themes/agent-mode|Agent Mode]] · 9 cards · █████
+- [[Themes/reliability-performance|Reliability and Performance]] · 8 cards · ████
+- [[Themes/apps-integrations|Apps and Integrations]] · 7 cards · ████
 - [[Themes/enterprise-admin|Enterprise and Administration]] · 7 cards · ████
-- [[Themes/pricing-model|Pricing Model]] · 7 cards · ████
 <!-- chronolog:end -->
 
 ## Recent releases
@@ -300,12 +298,12 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2026-09-23 · Apps and Integrations: [[Changes/Runway/2026-09-23-runway-mcp-is-now-available-on-cursor-s-marketplace-making-it-easy-to-bring-runw|Runway MCP on Cursor]]
 - 2026-09-22 · Apps and Integrations: [[Changes/Runway/2026-09-22-agents-in-runway-mcp-can-now-find-your-brand-kits-and-use-those-assets-as-refere|Brand Kits in Runway MCP]]
 - 2026-09-18 · Model Support: [[Changes/Runway/2026-09-18-kling-o3-4k-kling-3-0-standard-kling-o3-standard-and-kling-3-0-motion-control-ar|Kling Models on Runway MCP]]
-- 2026-09-17 · Video Generation: [[Changes/Runway/2026-09-17-runway-is-now-available-as-a-plugin-in-grok-bot-sign-in-with-your-runway-account|Runway MCP for Grok Bot]]
+- 2026-09-17 · Account and Access: [[Changes/Runway/2026-09-17-runway-is-now-available-as-a-plugin-in-grok-bot-sign-in-with-your-runway-account|Runway MCP for Grok Bot]]
 - 2026-09-17 · Multimodal Input: [[Changes/Runway/2026-09-17-convert-any-video-runway-made-or-not-to-25-30-48-60-120-or-59-94-fps-up-to-4k-an|Enhance Frame Rate]]
-- 2026-09-15 · Context Window: [[Changes/Runway/2026-09-15-you-can-now-mention-agent-directly-in-comments-on-any-asset-page-collaborate-and|Agent in Asset Comments]]
+- 2026-09-15 · Agent Mode: [[Changes/Runway/2026-09-15-you-can-now-mention-agent-directly-in-comments-on-any-asset-page-collaborate-and|Agent in Asset Comments]]
 - 2026-09-10 · Agent Mode: [[Changes/Runway/2026-09-10-agent-can-now-create-and-edit-brand-kits-for-you-right-in-the-conversation-group|Agent Brand Kits]]
 - 2026-09-08 · Editor Experience: [[Changes/Runway/2026-09-08-runway-is-now-available-directly-inside-premiere-pro-and-after-effects-bring-the|Runway Adobe Plugins]]
-- 2026-09-08 · Video Generation: [[Changes/Runway/2026-09-08-runway-now-runs-in-a-panel-inside-adobe-premiere-pro-and-after-effects-generate|Introducing Runway Plugins for Adobe]]
+- 2026-09-08 · Apps and Integrations: [[Changes/Runway/2026-09-08-runway-now-runs-in-a-panel-inside-adobe-premiere-pro-and-after-effects-generate|Introducing Runway Plugins for Adobe]]
 - 2026-09-04 · Agent Mode: [[Changes/Runway/2026-09-04-team-is-a-new-self-serve-plan-for-small-teams-that-create-together-in-runway-eve|Introducing Team Plan]]
 - 2026-08-31 · Model Support: [[Changes/Runway/2026-08-31-ruby-is-now-available-as-its-own-model-in-the-tool-mode-model-selector-with-a-de|Runway Ruby in Tool Mode]]
 - 2026-08-28 · Multimodal Input: [[Changes/Runway/2026-08-28-runway-mcp-now-supports-upgrading-your-video-content-to-hdr-wherever-your-agents|HDR Video Conversion on Runway MCP]]
@@ -329,7 +327,7 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2026-07-23 · Agent Mode: [[Changes/Runway/2026-07-23-agent-can-now-build-and-run-entire-workflows-for-you-just-describe-what-you-want|Agent Workflows]]
 - 2026-07-22 · Video Generation: [[Changes/Runway/2026-07-22-runway-mcp-now-supports-seedance-2-0-video-generation-in-4k-resolution-just-expl|Seedance 2.0 4K]]
 - 2026-07-21 · Pricing Model: [[Changes/Runway/2026-07-21-nano-banana-2-lite-is-now-available-through-runway-mcp-it-s-the-fastest-and-most|Nano Banana 2 Lite]]
-- 2026-07-21 · Video Generation: [[Changes/Runway/2026-07-21-two-new-lightweight-seedance-2-0-tiers-are-now-available-through-runway-mcp-seed|Seedance 2.0 Mini and Fast]]
+- 2026-07-21 · Model Support: [[Changes/Runway/2026-07-21-two-new-lightweight-seedance-2-0-tiers-are-now-available-through-runway-mcp-seed|Seedance 2.0 Mini and Fast]]
 - 2026-07-21 · Pricing Model: [[Changes/Runway/2026-07-21-configure-allow-deny-lists-cost-caps-and-optimization-preferences-for-cost-laten|Model Routers]]
 - 2026-07-20 · Pricing Model: [[Changes/Runway/2026-07-20-nano-banana-2-is-now-available-in-runway-mcp-generate-images-at-1k-2k-or-4k-reso|Nano Banana 2]]
 - 2026-07-14 · Multimodal Input: [[Changes/Runway/2026-07-14-aleph-2-0-is-now-available-through-the-runway-mcp-ask-your-agent-to-edit-videos|Aleph 2.0 in MCP]]
@@ -340,7 +338,7 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2026-07-02 · Agent Mode: [[Changes/Runway/2026-07-02-introducing-agent-skills-build-an-ad-campaign-create-a-commercial-localize-your|Runway Agent Skills]]
 - 2026-07-01 · Reliability and Performance: [[Changes/Runway/2026-07-01-nano-banana-2-lite-is-now-available-in-runway-create-images-at-warp-speed-withou|Nano Banana 2 Lite]]
 - 2026-06-30 · Video Generation: [[Changes/Runway/2026-06-30-generate-and-edit-video-with-gemini-omni-flash-now-in-runway-start-with-a-prompt|Gemini Omni Flash]]
-- 2026-06-29 · Music Generation: [[Changes/Runway/2026-06-29-generate-up-to-120-seconds-of-dynamic-speech-sound-design-and-music-with-simple|Seed Audio 1.0]]
+- 2026-06-29 · Model Support: [[Changes/Runway/2026-06-29-generate-up-to-120-seconds-of-dynamic-speech-sound-design-and-music-with-simple|Seed Audio 1.0]]
 - 2026-06-25 · Agent Mode: [[Changes/Runway/2026-06-25-make-marketing-that-drives-revenue-runway-agent-creates-entire-campaigns-analyze|Agent 2.0]]
 - 2026-06-18 · Multimodal Input: [[Changes/Runway/2026-06-18-trim-stitch-reorder-and-export-a-final-video-all-in-one-place|Studio]]
 - 2026-05-21 · Multimodal Input: [[Changes/Runway/2026-05-21-get-the-video-you-need-from-the-video-you-already-have-edit-a-frame-the-way-you|Aleph 2.0 & Edit Studio]]
@@ -378,7 +376,7 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2024-11-09 · Video Generation: [[Changes/Runway/2024-11-09-generate-vertical-videos-using-act-one-with-gen-3-alpha|Vertical videos in Act-One]]
 - 2024-10-25 · Multimodal Input: [[Changes/Runway/2024-10-25-introducing-act-one-a-new-way-to-generate-expressive-character-performances-insi|Act-One in Gen-3 Alpha]]
 - 2024-10-24 · Video Generation: [[Changes/Runway/2024-10-24-export-your-video-generations-as-gifs-from-the-gen-2-gen-3-alpha-and-gen-3-alpha|Generative Video GIF exports]]
-- 2024-09-27 · Reliability and Performance: [[Changes/Runway/2024-09-27-edit-generations-by-trimming-reversing-and-adjusting-video-speed|Generative Video time editing]]
+- 2024-09-27 · Video Generation: [[Changes/Runway/2024-09-27-edit-generations-by-trimming-reversing-and-adjusting-video-speed|Generative Video time editing]]
 - 2024-09-26 · Multimodal Input: [[Changes/Runway/2024-09-26-iterate-faster-than-ever-before-with-video-to-video-in-gen-3-alpha-turbo|Video to Video in Gen-3 Alpha Turbo]]
 - 2024-09-20 · Pricing Model: [[Changes/Runway/2024-09-20-workspace-analytics-now-contains-graphs-that-provide-an-overview-of-credit-usage|Credit Analytics]]
 - 2024-09-20 · Video Generation: [[Changes/Runway/2024-09-20-vertical-video-generations-are-now-available-to-all-users-with-gen-3-alpha-turbo|Vertical videos in Gen-3 Alpha Turbo]]

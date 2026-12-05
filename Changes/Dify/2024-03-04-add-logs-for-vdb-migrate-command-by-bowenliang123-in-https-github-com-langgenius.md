@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 04b3ce21bf057b936d4a7688afb851cf0e269082b02d2339698d056b70778ae4
+machine_hash: bcff1ba97dd232cc0270b69f7edde11471cbc59ef2a056f01a439b0b865d8193
 product: dify
 product_name: Dify
 record:
@@ -60,6 +60,8 @@ type: change
 # add logs for vdb-migrate command
 
 **Dify** · 2024-03-04 · [[Themes/developer-workflow|Developer Workflow]] · [Official source](https://github.com/langgenius/dify/releases/tag/0.5.8) · from [[Releases/Dify/dify-2024-03-04-0-5-8-github-144692977-2035da78|v0.5.8]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,7 +89,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
+- Earliest classified record in the tracked set (unreviewed): 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: e27cd1c0269e8f78c50d30ceb8a59652da85e0537309d36bfbf4ae6ae0968075
+machine_hash: 453bf4d34cc44912d5d0d52da7932f90561984ddf4bdddc3af7c3743804dbc79
 product: synthesia
 product_name: Synthesia
 record:
@@ -64,6 +64,8 @@ type: change
 # Stay compliant with Content Credentials and AI labels
 
 **Synthesia** · 2026-08-10 · [[Themes/multimodal|Multimodal Input]] · Launch · [Official source](https://www.synthesia.io/updates/stay-compliant-with-content-credentials-and-ai-labels) · from [[Releases/Synthesia/synthesia-2026-08-10-https-www-synthesia-io-updates-stay-compliant-with-content-crede-53263177|Stay compliant with Content Credentials and AI labels]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,7 +88,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

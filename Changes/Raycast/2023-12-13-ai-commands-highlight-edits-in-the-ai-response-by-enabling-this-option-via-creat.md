@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 78e91c1dfa3fd141aa8da6a49ec45b178bd8f31f192228ce8d281aee4ade905e
+machine_hash: eb9f1e5cc2b54c7d75f79ffe6948bc444c488a1447995f6c517c1320625cd592
 product: raycast
 product_name: Raycast
 record:
@@ -45,8 +45,7 @@ record:
   title: 'AI Commands: Highlight edits in the AI response by enabling this option…'
   type: change
 related_changes:
-- '[[Changes/Cursor/2023-12-02-running-cmd-enter-on-followups-should-result-in-much-better-codebase-results|Smarter
-  Followups]]'
+- '[[Changes/Descript/2023-12-05-general-updates|General Updates]]'
 - '[[Changes/Descript/2023-12-06-sometimes-you-need-a-few-sometimes-you-need-a-few-tries-before-sometimes-you-nee|New
   AI Action: Remove Retakes]]'
 - '[[Changes/Dify/2023-12-08-chore-deps-bump-word-wrap-from-1-2-3-to-1-2-5-in-web-by-dependabot-in-https-gith|chore(deps):
@@ -62,6 +61,8 @@ type: change
 # AI Commands: Highlight edits in the AI response by enabling this option…
 
 **Raycast** · 2023-12-13 · [[Themes/editor-experience|Editor Experience]] · [Official source](https://www.raycast.com/changelog/macos-v1/1-64-0) · from [[Releases/Raycast/raycast-2023-12-13-macos-v1-1-64-0-019f4fb9|Raycast macos-v1 1.64.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -90,7 +91,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

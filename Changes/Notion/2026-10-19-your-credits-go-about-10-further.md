@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: pricing
-machine_hash: 2932cf4bd2093ec6786a6be057f4de75874675e393ae76d615a9b186db858120
+machine_hash: c528093f6f5d245710766dd9898cb646754ef10a6f06f347157420922d1dd303
 product: notion
 product_name: Notion
 record:
@@ -59,6 +59,8 @@ type: change
 # Your credits go about 10× further
 
 **Notion** · 2026-10-19 · [[Themes/pricing-model|Pricing Model]] · Pricing · [Official source](https://www.notion.com/releases/2026-10-19) · from [[Releases/Notion/notion-2026-10-19-https-www-notion-com-releases-2026-10-19-b6a62bdc|Agents, rebuilt to do more for less]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -73,7 +75,7 @@ type: change
 - [[Changes/Notion/2026-10-19-meet-auto-our-upgraded-model-router|Meet Auto, our upgraded model router 🔀]] · Model Support
 - [[Changes/Notion/2026-10-19-they-can-work-on-tasks-for-up-to-24-hours-and-chats-load-up-to-50-faster-on-mobi|They can work on tasks for up to 24 hours]] · Reliability and Performance
 - [[Changes/Notion/2026-10-19-we-rebuilt-our-agent-harness-again|We rebuilt our agent harness]] · Agent Mode
-- [[Changes/Notion/2026-10-19-connect-your-chatgpt-plus-pro-or-go-plan-to-your-personal-notion-agent|Connect your ChatGPT Plus, Pro, or Go plan to your personal Notion Agent]] · Agent Mode
+- [[Changes/Notion/2026-10-19-connect-your-chatgpt-plus-pro-or-go-plan-to-your-personal-notion-agent|Connect your ChatGPT Plus, Pro, or Go plan to your personal Notion Agent]] · Pricing Model
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
@@ -86,7 +88,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

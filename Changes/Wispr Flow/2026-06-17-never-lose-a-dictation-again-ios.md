@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 226ba88fe367eb4f7a924050ababed8af5089d85e50e508f9e9a86fb8ac9842e
+machine_hash: b97efaeea0386d5376edcb778096cbe5a192ecb193a5aeff982d0f00c96790f3
 product: wispr-flow
 product_name: Wispr Flow
 record:
@@ -70,8 +70,8 @@ related_changes:
 - '[[Changes/ElevenLabs/2026-06-15-elevencreative-studio-f3d23d|ElevenCreative Studio]]'
 - '[[Changes/AnythingLLM/2026-06-16-3-voice-and-audio-changes-in-v1-14-1|3 Voice and
   Audio changes in v1.14.1]]'
-- '[[Changes/Wispr Flow/2026-06-17-always-on-live-dictation-timer-ios|Always-On Live
-  Dictation Timer (iOS)]]'
+- '[[Changes/Wispr Flow/2026-06-17-a-more-reliable-wispr-flow-desktop|A more reliable
+  Wispr Flow (Desktop)]]'
 source_release: '[[Releases/Wispr Flow/wispr-flow-2026-06-17-2026-06-17-95ed7bc8|wispr-flow-2026-06-17-2026-06-17-95ed7bc8]]'
 source_type: wispr_flow_changelog
 theme: voice
@@ -83,6 +83,8 @@ type: change
 # Never Lose a Dictation Again (iOS)
 
 **Wispr Flow** · 2026-06-17 · [[Themes/voice|Voice and Audio]] · Launch · [Official source](https://wisprflow.ai/whats-new#june-17-2026) · from [[Releases/Wispr Flow/wispr-flow-2026-06-17-2026-06-17-95ed7bc8|Wispr Flow updates — 2026-06-17]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -100,11 +102,11 @@ type: change
 <!-- chronolog:begin region="context" -->
 ## Also in this release
 
-- [[Changes/Wispr Flow/2026-06-17-updated-data-controls-desktop|Updated data controls (Desktop)]] · Mobile and Desktop
-- [[Changes/Wispr Flow/2026-06-17-a-more-reliable-wispr-flow-desktop|A more reliable Wispr Flow (Desktop)]] · Mobile and Desktop
+- [[Changes/Wispr Flow/2026-06-17-updated-data-controls-desktop|Updated data controls (Desktop)]] · Safety and Privacy
+- [[Changes/Wispr Flow/2026-06-17-a-more-reliable-wispr-flow-desktop|A more reliable Wispr Flow (Desktop)]] · Voice and Audio
 - [[Changes/Wispr Flow/2026-06-17-smarter-faster-backspace-ios|Smarter, Faster Backspace (iOS)]] · Reliability and Performance
 - [[Changes/Wispr Flow/2026-06-17-one-tap-retry-for-failed-transcripts-ios|One-Tap Retry for Failed Transcripts (iOS)]] · Mobile and Desktop
-- [[Changes/Wispr Flow/2026-06-17-always-on-live-dictation-timer-ios|Always-On Live Dictation Timer (iOS)]] · Voice and Audio
+- [[Changes/Wispr Flow/2026-06-17-always-on-live-dictation-timer-ios|Always-On Live Dictation Timer (iOS)]] · Interface Experience
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
@@ -117,7 +119,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 4360de0572642daa9402eef6814a05d71026d56ff3ff9de4821e81c42ad05dd5
+machine_hash: 15a3cb555663e5c4e98c727db095fd6b39b7233fb85ea333699223b55abb125b
 product: descript
 product_name: Descript
 record:
@@ -59,6 +59,8 @@ type: change
 # Reverts changes to the selection toolbar
 
 **Descript** · 2024-02-23 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://feedback.descript.com/changelog/patch-release-8313) · from [[Releases/Descript/descript-2024-02-23-65d7954513157e1475dd4653-e437619d|Patch Release 83.1.3]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -81,7 +83,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: b98dac09ad7523c1f9c3ea92f0dc4508710d5b06e67671b04370d4fb70491d42
+machine_hash: c10303f6959cada712fd63f136fa28c3eced6004f83f1e030e16159fb776fecd
 product: gamma
 product_name: Gamma
 record:
@@ -65,6 +65,8 @@ type: change
 # More icons, more fun!
 
 **Gamma** · 2025-03-05 · [[Themes/presentation-creation|Presentation Creation]] · [Official source](https://ideas.gamma.app/changelog/more-icons-more-fun) · from [[Releases/Gamma/gamma-2025-03-05-67c8e23051466f0e5431fe61-f9e563ef|More icons, more fun! 🎨✨]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -91,7 +93,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2021-07-09 · Synthesia · [[Changes/Synthesia/2021-07-09-you-can-now-import-powerpoint-presentations-and-turn-them-into-engaging-videos|Import PowerPoint presentations]]
+- Earliest classified record in the tracked set (unreviewed): 2021-07-09 · Synthesia · [[Changes/Synthesia/2021-07-09-you-can-now-import-powerpoint-presentations-and-turn-them-into-engaging-videos|Import PowerPoint presentations]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -7,7 +7,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: efbeec3d2c1803798a13af5920e8134152f563750a78ee4eeb607441e83835a5
+machine_hash: 6c48367a3f9b03da16eca89acef7d8fd78039785e97fe6f5828cf57396a2b1e7
 product: raycast
 product_name: Raycast
 record:
@@ -72,7 +72,7 @@ Source: https://www.raycast.com/changelog/macos/0-68
 ## Also in this release
 
 - [[Changes/Raycast/2026-07-09-you-can-now-edit-any-message-you-ve-sent-in-ai-chat-just-hit-the-edit-button-use|Edit any message you've sent in AI Chat]] · Interface Experience
-- [[Changes/Raycast/2026-07-09-root-search-removed-tab-to-browse-on-file-search-items-to-improve-consistency-ar|Root Search : Removed Tab to browse on file search items to improve consistency…]] · Search and Browsing
+- [[Changes/Raycast/2026-07-09-root-search-removed-tab-to-browse-on-file-search-items-to-improve-consistency-ar|Root Search : Removed Tab to browse on file search items to improve consistency…]] · Interface Experience
 - [[Changes/Raycast/2026-07-09-2-interface-experience-changes-in-raycast-macos-0-68|2 Interface Experience changes in Raycast macos 0.68]] · Interface Experience
 - [[Changes/Raycast/2026-07-09-ai-chat-reorder-and-edit-queued-messages-before-they-re-sent|AI Chat : Reorder and edit queued messages before they're sent]] · Editor Experience
 <!-- chronolog:end -->

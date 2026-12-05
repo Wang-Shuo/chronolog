@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 85110a3367c546f221967297d17f6867558a9ae73381ba4adae0ae4fcd321823
+machine_hash: bc957ce78933472696da27568db5c0dd62aa4b6ab6a813a5e6ea950c768ce431
 product: notion
 product_name: Notion
 record:
@@ -64,6 +64,8 @@ type: change
 # Customize your AI Meeting Notes summary
 
 **Notion** · 2026-04-14 · [[Themes/meeting-notes|Meeting Notes]] · Launch · [Official source](https://www.notion.com/releases/2026-04-14) · from [[Releases/Notion/notion-2026-04-14-https-www-notion-com-releases-2026-04-14-ea5c0ba5|Notion 3.4, part 2]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -96,7 +98,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2021-06-29 · Notion · [[Changes/Notion/2021-06-29-embed-sketch-designs-excalidraw-drawings-framer-prototypes|Embed Sketch designs, Excalidraw drawings & Framer prototypes]]
+- Earliest classified record in the tracked set (unreviewed): 2021-06-29 · Notion · [[Changes/Notion/2021-06-29-embed-sketch-designs-excalidraw-drawings-framer-prototypes|Embed Sketch designs, Excalidraw drawings & Framer prototypes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

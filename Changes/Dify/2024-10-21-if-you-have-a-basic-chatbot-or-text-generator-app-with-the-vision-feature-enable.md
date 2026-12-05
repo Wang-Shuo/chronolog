@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 09f465ffbff08e22460373f844f12f071d4ea80789eda70775be9dab75531975
+machine_hash: a9f5d6167da7c9846297ee200dcd4ba337f17ed5dfb4821b2e095d2ddb8c76a5
 product: dify
 product_name: Dify
 record:
@@ -61,6 +61,8 @@ type: change
 # > If you have a Basic Chatbot or Text Generator App with the ‘Vision’ feature…
 
 **Dify** · 2024-10-21 · [[Themes/multimodal|Multimodal Input]] · [Official source](https://github.com/langgenius/dify/releases/tag/0.10.0) · from [[Releases/Dify/dify-2024-10-21-0-10-0-github-180976661-70c09171|v0.10.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -91,7 +93,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

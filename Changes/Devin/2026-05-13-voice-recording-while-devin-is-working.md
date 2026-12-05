@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 47c9530f3ea3ce504d2125f6c3f5d393cf9c53fd06f27b83b356732003b44cdd
+machine_hash: d450ef6e2d23a11220fa67c9933606eb6051e8b57974b347e73f17f2e08ba548
 product: devin
 product_name: Devin
 record:
@@ -62,6 +62,8 @@ type: change
 # Voice Recording While Devin Is Working
 
 **Devin** · 2026-05-13 · [[Themes/voice|Voice and Audio]] · Launch · [Official source](https://docs.devin.ai/release-notes/2026) · from [[Releases/Devin/devin-2026-05-13-2026-05-13-1809b47f|Devin updates — 2026-05-13]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -80,7 +82,7 @@ type: change
 - [[Changes/Devin/2026-05-13-devin-review-mobile-improvements|Devin Review Mobile Improvements]] · Mobile and Desktop
 - [[Changes/Devin/2026-05-13-mcp-multiline-environment-variables|MCP Multiline Environment Variables]] · Apps and Integrations
 - [[Changes/Devin/2026-05-13-sub-devin-sidebar-improvements|Sub-Devin Sidebar Improvements]] · Interface Experience
-- [[Changes/Devin/2026-05-13-share-session-on-mobile|Share Session on Mobile]] · Mobile and Desktop
+- [[Changes/Devin/2026-05-13-share-session-on-mobile|Share Session on Mobile]] · Interface Experience
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
@@ -93,7 +95,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

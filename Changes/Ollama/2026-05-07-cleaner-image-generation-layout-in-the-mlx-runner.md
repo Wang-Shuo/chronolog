@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 8ef549c42e6a95fb34cf06b0f7ac1f85a34fb4251ee80a476e3aa1561b61a005
+machine_hash: 2f89669c0ac0f69c10a7f64f5c114b9b2ba561c5c1561031a786e8fb362cb3b1
 product: ollama
 product_name: Ollama
 record:
@@ -56,6 +56,8 @@ type: change
 # Cleaner image generation layout in the MLX runner
 
 **Ollama** · 2026-05-07 · [[Themes/image-generation|Image Generation]] · [Official source](https://github.com/ollama/ollama/releases/tag/v0.23.2) · from [[Releases/Ollama/ollama-2026-05-07-v0-23-2-github-319160539-b5438b6d|v0.23.2]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -82,7 +84,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-06-26 · Descript · [[Changes/Descript/2023-06-26-text-to-image-generation|Text-to-image generation]]
+- Earliest classified record in the tracked set (unreviewed): 2023-06-26 · Descript · [[Changes/Descript/2023-06-26-text-to-image-generation|Text-to-image generation]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

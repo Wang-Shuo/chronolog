@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 590257c614385cfea819f1a0aac0a4a5d26485ec971e1bc52d5944114b389f35
+machine_hash: 7083b763be718845825653fe2242f39c78be5c03aeda2283383a09ee8485d720
 product: raycast
 product_name: Raycast
 record:
@@ -45,12 +45,12 @@ record:
   title: 3 Interface Experience changes in Raycast windows 2.8
   type: change
 related_changes:
-- '[[Changes/Devin/2026-10-16-explain-and-search-missing-repositories-on-github|Explain
-  and Search Missing Repositories on GitHub]]'
-- '[[Changes/Devin/2026-10-16-multiple-side-chats-from-one-message|Multiple Side Chats
-  from One Message]]'
+- '[[Changes/Lovable/2026-10-16-removed-tabs-in-the-desktop-app|Removed: tabs in the
+  desktop app]]'
 - '[[Changes/Open WebUI/2026-10-16-4-interface-experience-changes-in-v0-12-3|4 Interface
   Experience changes in v0.12.3]]'
+- '[[Changes/OpenClaw/2026-10-16-chat-refresh-after-updates-chats-stuck-on-server-updated-can-refresh-back-to-the|Chat
+  refresh after updates]]'
 source_release: '[[Releases/Raycast/raycast-2026-10-16-windows-2-8-bbe2969f|raycast-2026-10-16-windows-2-8-bbe2969f]]'
 source_type: raycast_changelog
 theme: interface-experience
@@ -62,6 +62,8 @@ type: change
 # 3 Interface Experience changes in Raycast windows 2.8
 
 **Raycast** · 2026-10-16 · [[Themes/interface-experience|Interface Experience]] · Digest · [Official source](https://www.raycast.com/changelog/windows/2-8) · from [[Releases/Raycast/raycast-2026-10-16-windows-2-8-bbe2969f|Raycast windows 2.8]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -81,12 +83,12 @@ Source: https://www.raycast.com/changelog/windows/2-8
 
 - [[Changes/Raycast/2026-10-16-ai-chat-show-a-subscription-prompt-when-sending-a-message-while-signed-out-inste|AI Chat : Show a subscription prompt when sending a message while signed out…]] · Pricing Model
 - [[Changes/Raycast/2026-10-16-custom-providers-numeric-provider-api-keys-are-now-kept-exactly-as-written-and-a|Custom Providers : Numeric provider API keys are now kept exactly as written…]] · Account and Access
-- [[Changes/Raycast/2026-10-16-this-update-is-about-speed-file-search-returns-results-up-to-6-faster-and-handle|This update is about speed]] · Memory and Personalization
+- [[Changes/Raycast/2026-10-16-this-update-is-about-speed-file-search-returns-results-up-to-6-faster-and-handle|This update is about speed]] · Interface Experience
 - [[Changes/Raycast/2026-10-16-ai-skills-browse-installed-extension-skills-in-ai-settings-8d0d0e|AI Skills : Browse installed extension skills in AI settings]] · Search and Browsing
 - [[Changes/Raycast/2026-10-16-ai-chat-made-mention-labels-clearer-by-distinguishing-skills-and-mcp-tools-a49be1|AI Chat : Made mention labels clearer by distinguishing skills and MCP tools]] · Apps and Integrations
 - [[Changes/Raycast/2026-10-16-4-reliability-and-performance-changes-in-raycast-windows-2-8|4 Reliability and Performance changes in Raycast windows 2.8]] · Reliability and Performance
 - [[Changes/Raycast/2026-10-16-ai-chat-agents-you-turn-off-in-settings-no-longer-appear-in-the-composer|AI Chat : Agents you turn off in Settings no longer appear in the composer]] · Agent Mode
-- [[Changes/Raycast/2026-10-16-lighter-at-startup-raycast-uses-about-20-less-memory-at-launch-and-starts-faster-bbc58a|Lighter at startup : Raycast uses about 20% less memory at launch and starts faster]] · Memory and Personalization
+- [[Changes/Raycast/2026-10-16-lighter-at-startup-raycast-uses-about-20-less-memory-at-launch-and-starts-faster-bbc58a|Lighter at startup : Raycast uses about 20% less memory at launch and starts faster]] · Reliability and Performance
 - [[Changes/Raycast/2026-10-16-dictation-settings-are-now-organised-better-making-it-easier-to-find-exactly-wha|Dictation: Settings are now organised better, making it easier to find exactly what…]] · Voice and Audio
 - [[Changes/Raycast/2026-10-16-ai-chat-images-you-attach-when-using-local-models-now-stay-on-your-device-when-c|AI Chat : Images you attach when using local models now stay on your device…]] · Model Support
 - [[Changes/Raycast/2026-10-16-11-other-changes-in-raycast-windows-2-8|11 other changes in Raycast windows 2.8]] · Other changes
@@ -95,14 +97,14 @@ Source: https://www.raycast.com/changelog/windows/2-8
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Interface Experience
 
-- Earlier: 2026-10-16 · Open WebUI · [[Changes/Open WebUI/2026-10-16-4-interface-experience-changes-in-v0-12-3|4 Interface Experience changes in v0.12.3]]
-- Later: 2026-10-16 · Raycast · [[Changes/Raycast/2026-10-16-3-interface-experience-changes-in-raycast-macos-2-8|3 Interface Experience changes in Raycast macos 2.8]]
+- Earlier: 2026-10-16 · OpenClaw · [[Changes/OpenClaw/2026-10-16-chat-refresh-after-updates-chats-stuck-on-server-updated-can-refresh-back-to-the|Chat refresh after updates]]
+- Later: 2026-10-16 · Raycast · [[Changes/Raycast/2026-10-16-this-update-is-about-speed-file-search-returns-results-up-to-6-faster-and-handle-838564|This update is about speed]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

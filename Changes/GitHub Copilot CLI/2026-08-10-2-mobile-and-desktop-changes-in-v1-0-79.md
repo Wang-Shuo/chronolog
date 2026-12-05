@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: cd1116619855ac59e19ea69db60a525c1ace4a285ea55ea511388f856d6c5704
+machine_hash: c5d40753c4e5343d48a928ad24f3b04a3c73bceb0ca3749ac3987e4a21a0e269
 product: github-copilot-cli
 product_name: GitHub Copilot CLI
 record:
@@ -47,11 +47,12 @@ record:
   title: 2 Mobile and Desktop changes in v1.0.79
   type: change
 related_changes:
+- '[[Changes/Suno/2026-08-07-update-your-mobile-app-for-the-latest-updates|Update
+  your mobile app for the latest updates]]'
 - '[[Changes/Cline/2026-08-09-fall-back-to-the-session-cwd-or-desktop-for-mention-file-search-in-empty-windows|Fall
   back to the session cwd or Desktop for @-mention file search in empty windows]]'
 - '[[Changes/ChatGPT/2026-08-10-chatgpt-can-now-help-you-find-available-restaurant-reservations-with-opentable-r|Restaurant
   reservations in ChatGPT]]'
-- '[[Changes/ElevenLabs/2026-08-10-android-sdk|Android SDK]]'
 source_release: '[[Releases/GitHub Copilot CLI/github-copilot-cli-2026-08-10-v1-0-79-github-368051224-d4fdfd9a|github-copilot-cli-2026-08-10-v1-0-79-github-368051224-d4fdfd9a]]'
 source_type: github_releases
 theme: mobile-desktop
@@ -63,6 +64,8 @@ type: change
 # 2 Mobile and Desktop changes in v1.0.79
 
 **GitHub Copilot CLI** · 2026-08-10 · [[Themes/mobile-desktop|Mobile and Desktop]] · Digest · [Official source](https://github.com/github/copilot-cli/releases/tag/v1.0.79) · from [[Releases/GitHub Copilot CLI/github-copilot-cli-2026-08-10-v1-0-79-github-368051224-d4fdfd9a|1.0.79]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -95,14 +98,14 @@ Source: https://github.com/github/copilot-cli/releases/tag/v1.0.79
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Mobile and Desktop
 
-- Earlier: 2026-08-10 · ElevenLabs · [[Changes/ElevenLabs/2026-08-10-android-sdk|Android SDK]]
+- Earlier: 2026-08-10 · ChatGPT · [[Changes/ChatGPT/2026-08-10-chatgpt-can-now-help-you-find-available-restaurant-reservations-with-opentable-r|Restaurant reservations in ChatGPT]]
 - Later: 2026-08-10 · OpenCode · [[Changes/OpenCode/2026-08-10-2-mobile-and-desktop-changes-in-v1-18-16|2 Mobile and Desktop changes in v1.18.16]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

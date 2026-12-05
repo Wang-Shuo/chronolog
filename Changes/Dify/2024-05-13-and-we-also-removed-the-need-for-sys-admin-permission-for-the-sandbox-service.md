@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: c9141e345e1de70fa0485741e6a1a3bf25e58ff99c7e899408271f32cebb5500
+machine_hash: 803b906517c87cb6715f089c477f34f8e832e2a57b81ec9e64cb76b8276893ad
 product: dify
 product_name: Dify
 record:
@@ -60,6 +60,8 @@ type: change
 # And we also removed the need for SYS_ADMIN permission for the sandbox service
 
 **Dify** · 2024-05-13 · [[Themes/safety-privacy|Safety and Privacy]] · [Official source](https://github.com/langgenius/dify/releases/tag/0.6.8) · from [[Releases/Dify/dify-2024-05-13-0-6-8-github-155567404-54e0e464|v0.6.8 GPT-4o is available now in Dify]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,7 +89,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

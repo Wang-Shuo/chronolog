@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: change
-machine_hash: e429a517c666476cdf5ba4f943cfed8172c8e3103a79de4658fdb85c3bbdedd0
+machine_hash: d3f03e6f0b7a530426cd43e91cee58b673c2a49e6b98832e9984d9a887f6855b
 product: windsurf
 product_name: Windsurf
 record:
@@ -72,6 +72,8 @@ type: change
 # Added a new "Promo" label to LLM models that are newly available or have special…
 
 **Windsurf** · 2025-12-16 · [[Themes/model-support|Model Support]] · [Official source](https://docs.devin.ai/desktop/changelog#v1-12-47) · from [[Releases/Windsurf/windsurf-2025-12-16-v1-12-47-ba92e48b|v1.12.47]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -98,7 +100,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

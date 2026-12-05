@@ -1,0 +1,30 @@
+{
+  "verified": true,
+  "verifier_sha256": "4a737b751542626e3fdf27d22912534b0d4487f5fbc4eb451e30a20aed67e44c",
+  "training_source_inputs_checked": 561,
+  "diagnostic_labels": 88,
+  "clear_diagnostic_disagreements": 12,
+  "ambiguous_diagnostic_judgments": 9,
+  "full_audit_checkpoint_reviewed": 220,
+  "full_audit_total": 561,
+  "full_audit_remaining": 341,
+  "full_audit_complete": false,
+  "full_audit_ambiguous_so_far": 29,
+  "full_audit_remaining_old_labels_not_compared": true,
+  "corrected_product_reviews": 10,
+  "other_review_values_unchanged": true,
+  "full_tests_passed": 786,
+  "formal_archive_source_verification_passed": true,
+  "r13_refresh_no_change": true,
+  "build_and_rendered_corrections_verified": true,
+  "changed_production_code_or_config_since_previous_tested_snapshot": [
+    "_scripts/semantic_reviews.yaml"
+  ],
+  "vault_snapshot_sha256": "19148afda9e3a86c746871248061e813478cf9fdc9d82e66e9e44b7590327eb4",
+  "vault_file_count": 32737,
+  "original_training_and_validation_labels_unchanged": true,
+  "new_inference": false,
+  "new_independent_holdout_selected": false,
+  "candidate_installed": false,
+  "scope": "Source-bound editorial corrections and development label-audit checkpoint; no new accuracy result, independent human signoff or P0 completion."
+}

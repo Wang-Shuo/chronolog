@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 42944e883c8d2beb05ddb6f57f411c512ecc7e3abdfaf077876bc2f5f2d0068c
+machine_hash: e41d133b148927bf179d7c40e9b34da9ac30394aa47c041fffd202005df9aed2
 product: anythingllm
 product_name: AnythingLLM
 record:
@@ -62,6 +62,8 @@ type: change
 # 3 Interface Experience changes in v1.11.2
 
 **AnythingLLM** · 2026-03-18 · [[Themes/interface-experience|Interface Experience]] · Digest · [Official source](https://github.com/Mintplex-Labs/anything-llm/releases/tag/v1.11.2) · from [[Releases/AnythingLLM/anythingllm-2026-03-18-v1-11-2-github-298198229-73b3335a|AnythingLLM v1.11.2]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -80,9 +82,9 @@ Source: https://github.com/Mintplex-Labs/anything-llm/releases/tag/v1.11.2
 ## Also in this release
 
 - [[Changes/AnythingLLM/2026-03-18-3-search-and-browsing-changes-in-v1-11-2|3 Search and Browsing changes in v1.11.2]] · Search and Browsing
-- [[Changes/AnythingLLM/2026-03-18-5-agent-mode-changes-in-v1-11-2|5 Agent Mode changes in v1.11.2]] · Agent Mode
 - [[Changes/AnythingLLM/2026-03-18-x-ability-to-select-the-provider-and-model-for-the-workspace-without-leaving-the|x Ability to select the provider and model for the workspace without leaving the page]] · Model Support
 - [[Changes/AnythingLLM/2026-03-18-feat-add-document-count-indicators-to-workspace-document-management-modal-by-ang|feat: Add document count indicators to workspace document management modal]] · Files and Data
+- [[Changes/AnythingLLM/2026-03-18-5-agent-mode-changes-in-v1-11-2|5 other changes in v1.11.2]] · Other changes
 - [[Changes/AnythingLLM/2026-03-18-16-other-changes-in-v1-11-2|16 other changes in v1.11.2]] · Other changes
 <!-- chronolog:end -->
 
@@ -96,7 +98,7 @@ Source: https://github.com/Mintplex-Labs/anything-llm/releases/tag/v1.11.2
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

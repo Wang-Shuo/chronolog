@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: launch
-machine_hash: 0e8fac516ebdee921de5349ba13623445265cc59d0b2b74f97dea629503a04b8
+machine_hash: 8289e81345dae9c27eeb20b4a248c1fbc78f089040d1e992b36f510466a344e8
 product: elevenlabs
 product_name: ElevenLabs
 record:
@@ -93,6 +93,8 @@ type: change
 # New Endpoints
 
 **ElevenLabs** · 2026-01-26 · [[Themes/agent-mode|Agent Mode]] · Launch · [Official source](https://elevenlabs.io/docs/changelog/2026/1/26) · from [[Releases/ElevenLabs/elevenlabs-2026-01-26-2026-01-26-f7dcd336|ElevenLabs updates — 2026-01-26]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -133,20 +135,19 @@ type: change
 - [[Changes/ElevenLabs/2026-01-26-music|Music]] · Voice and Audio
 - [[Changes/ElevenLabs/2026-01-26-elevencreative-studio|ElevenCreative Studio]] · Model Support
 - [[Changes/ElevenLabs/2026-01-26-new-schemas|New Schemas]] · Agent Mode
-- [[Changes/ElevenLabs/2026-01-26-sdk-releases|SDK Releases]] · Apps and Integrations
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Agent Mode
 
-- Earlier: 2026-01-25 · OpenCode · [[Changes/OpenCode/2026-01-25-2-agent-mode-changes-in-v1-1-35|2 Agent Mode changes in v1.1.35]]
+- Earlier: 2026-01-25 · Codex CLI · [[Changes/Codex CLI/2026-01-25-2-agent-mode-changes-in-rust-v0-90-0|2 Agent Mode changes in rust-v0.90.0]]
 - Later: 2026-01-26 · GitHub Copilot CLI · [[Changes/GitHub Copilot CLI/2026-01-26-load-local-shell-configuration-in-agent-sessions|Load local shell configuration in agent sessions]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

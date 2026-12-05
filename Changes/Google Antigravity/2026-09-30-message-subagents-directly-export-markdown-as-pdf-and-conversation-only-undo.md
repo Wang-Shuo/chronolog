@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: fa62eba412ea06dda4e467023d9c654a875c38fdc44df3bfa43478af39ed3e4a
+machine_hash: 1a7b598a596c9f34a91593b315ddc365ce04806848b9a8eaa170b7ba2850a258
 product: google-antigravity
 product_name: Google Antigravity
 record:
@@ -66,6 +66,8 @@ type: change
 # Message subagents directly, export Markdown as PDF, and conversation-only undo
 
 **Google Antigravity** · 2026-09-30 · [[Themes/agent-mode|Agent Mode]] · Launch · [Official source](https://antigravity.google/releases?tab=hub&version=2.19.1) · from [[Releases/Google Antigravity/google-antigravity-2026-09-30-rel-hub-2-19-1-1ff0e7ad|HUB v2.19.1 — Message subagents directly, export Markdown as PDF, and conversation-only undo]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -94,7 +96,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: dbd5e2e8529951c49631ecd2f05dabcfc24d9cfda91ea7c31af76f53eec7c031
+machine_hash: d92852a01ea8d4e58829c771d5afdfd04acacb75df510a36ccdf42705ba2d4d6
 product: raycast
 product_name: Raycast
 record:
@@ -42,7 +42,8 @@ record:
   title: 2 Apps and Integrations changes in Raycast macos-v1 1.102.0
   type: change
 related_changes:
-- '[[Changes/ElevenLabs/2025-07-28-sdks|SDKs]]'
+- '[[Changes/Granola/2025-07-28-granola-is-now-connected-with-zapier-so-you-can-connect-your-notes-to-over-8-000|Your
+  meeting notes, now connected with 8,000+ apps]]'
 - '[[Changes/Cursor/2025-07-29-extension-marketplace-supports-custom-urls|Extension
   marketplace supports custom URLs]]'
 - '[[Changes/Gemini CLI/2025-07-30-19-apps-and-integrations-changes-in-v0-1-15|19
@@ -58,6 +59,8 @@ type: change
 # 2 Apps and Integrations changes in Raycast macos-v1 1.102.0
 
 **Raycast** · 2025-07-30 · [[Themes/apps-integrations|Apps and Integrations]] · Digest · [Official source](https://www.raycast.com/changelog/macos-v1/1-102-0) · from [[Releases/Raycast/raycast-2025-07-30-macos-v1-1-102-0-626a6b70|Raycast macos-v1 1.102.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -90,7 +93,7 @@ Source: https://www.raycast.com/changelog/macos-v1/1-102-0
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

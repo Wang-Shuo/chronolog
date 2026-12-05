@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 661de10088d03066a0563fbc3d26c98dfbdb42fb1e5d0b09af106ee57bb9cae3
+machine_hash: 24a997487762c00e9a8c8d8ec4880611ba90581578b655ec2195e53c841261b7
 product: devin
 product_name: Devin
 record:
@@ -61,6 +61,8 @@ type: change
 # Granola MCP Server
 
 **Devin** · 2026-04-15 · [[Themes/apps-integrations|Apps and Integrations]] · Launch · [Official source](https://docs.devin.ai/release-notes/2026) · from [[Releases/Devin/devin-2026-04-15-2026-04-15-d55fb74d|Devin updates — 2026-04-15]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -74,7 +76,7 @@ type: change
 
 - [[Changes/Devin/2026-04-15-inline-session-rename|Inline Session Rename]] · Interface Experience
 - [[Changes/Devin/2026-04-15-pagination-and-search-for-review-settings|Pagination and Search for Review Settings]] · Enterprise and Administration
-- [[Changes/Devin/2026-04-15-acp-summarizer|ACP Summarizer]] · Agent Mode
+- [[Changes/Devin/2026-04-15-acp-summarizer|ACP Summarizer]] · Apps and Integrations
 - [[Changes/Devin/2026-04-15-faster-sidebar-session-loading|Faster Sidebar Session Loading]] · Reliability and Performance
 - [[Changes/Devin/2026-04-15-close-pr-or-convert-to-draft-in-review-ui|Close PR or Convert to Draft in Review UI]] · Developer Workflow
 - [[Changes/Devin/2026-04-15-this-release-also-includes-a-range-of-smaller-fixes-and-polish-including-a-prope|This release also includes a range of smaller fixes and polish, including a proper…]] · Reliability and Performance
@@ -91,7 +93,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

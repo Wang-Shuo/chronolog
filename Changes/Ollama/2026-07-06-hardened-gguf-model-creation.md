@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 1275e83bd85a67da253a4598679a2a440c6023cfa023723aa672783ed4ce1cf2
+machine_hash: 2c98cf3b2f3bb7c49cf47467ba908de3bb763e5c5bb600ef2dc2256829d0d1d5
 product: ollama
 product_name: Ollama
 record:
@@ -56,6 +56,8 @@ type: change
 # Hardened GGUF model creation
 
 **Ollama** · 2026-07-06 · [[Themes/model-support|Model Support]] · [Official source](https://github.com/ollama/ollama/releases/tag/v0.31.2) · from [[Releases/Ollama/ollama-2026-07-06-v0-31-2-github-349919612-5857a6ed|v0.31.2]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -81,7 +83,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

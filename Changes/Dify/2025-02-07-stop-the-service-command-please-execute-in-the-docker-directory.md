@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 97cc5e8753edbb5e54b93834c796b32cbe56eca1cc66541592d3776ec7fc1437
+machine_hash: 089262ff6d04a2d6478d80041719b15867528f8c7e9dc4a9617b570cda8927d9
 product: dify
 product_name: Dify
 record:
@@ -43,8 +43,8 @@ record:
   title: Stop the service，Command, please execute in the docker directory
   type: change
 related_changes:
-- '[[Changes/Cursor/2025-01-23-update-0-45-12-13-update-infrastructure-improvements-the-f1-check-for-updates-co|UPDATE
-  (0.45.12-13): Update infrastructure improvements]]'
+- '[[Changes/AnythingLLM/2025-01-29-breakout-latex-plugin-for-delims-by-timothycarambat-in-https-github-com-mintplex|breakout
+  latex plugin for delims]]'
 - '[[Changes/Devin/2025-01-30-this-information-helps-you-debug-why-devin-is-stuck-or-taking-a-long-time-use-it|This
   information helps you debug why Devin is stuck or taking a long time]]'
 - '[[Changes/LM Studio/2025-01-30-for-command-line-use-lms-load-ttl|For command line
@@ -60,6 +60,8 @@ type: change
 # Stop the service，Command, please execute in the docker directory
 
 **Dify** · 2025-02-07 · [[Themes/developer-workflow|Developer Workflow]] · [Official source](https://github.com/langgenius/dify/releases/tag/0.15.3) · from [[Releases/Dify/dify-2025-02-07-0-15-3-github-198990350-49c4f467|v0.15.3]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -90,7 +92,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
+- Earliest classified record in the tracked set (unreviewed): 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

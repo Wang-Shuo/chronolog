@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: f34ad8aed3b603241d0df5b8aff385c6499373e42cfa8a1a5468efc168849dec
+machine_hash: f8437c6ab13e992acf0b9e6f9e3a2b0ff0fbe46987d129b3c086cb330847ca0d
 product: windsurf
 product_name: Windsurf
 record:
@@ -69,6 +69,8 @@ type: change
 # BYOK (Anthropic Key)
 
 **Windsurf** · 2025-05-22 · [[Themes/model-support|Model Support]] · Launch · [Official source](https://docs.devin.ai/desktop/changelog#v1-9-2) · from [[Releases/Windsurf/windsurf-2025-05-22-v1-9-2-ce28fa78|v1.9.2]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -95,7 +97,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

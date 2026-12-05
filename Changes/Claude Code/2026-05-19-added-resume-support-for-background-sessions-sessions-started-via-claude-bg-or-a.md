@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: change
-machine_hash: 9c7d8777edca2e0ac960bc509aeb6bdf494789f97d6c4d00811078972dbb8f53
+machine_hash: ddc8f505c0dbbd213352b55ae792df2fb51308c14fc7637a47d04902ea3f2edb
 product: claude-code
 product_name: Claude Code
 record:
@@ -48,7 +48,7 @@ record:
 related_changes:
 - '[[Changes/ElevenLabs/2026-05-18-elevenagents|ElevenAgents]]'
 - '[[Changes/ElevenLabs/2026-05-18-elevenagents-ddcb34|ElevenAgents]]'
-- '[[Changes/Lovable/2026-05-18-build-and-plan-mode-switch|Build and Plan mode switch]]'
+- '[[Changes/Lovable/2026-05-18-lovable-mobile-app|Lovable mobile app]]'
 source_release: '[[Releases/Claude Code/claude-code-2026-05-19-v2-1-144-github-324524751-1469637a|claude-code-2026-05-19-v2-1-144-github-324524751-1469637a]]'
 source_type: github_releases
 theme: agent-mode
@@ -60,6 +60,8 @@ type: change
 # Added `/resume` support for background sessions
 
 **Claude Code** · 2026-05-19 · [[Themes/agent-mode|Agent Mode]] · [Official source](https://github.com/anthropics/claude-code/releases/tag/v2.1.144) · from [[Releases/Claude Code/claude-code-2026-05-19-v2-1-144-github-324524751-1469637a|v2.1.144]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,14 +89,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Agent Mode
 
-- Earlier: 2026-05-18 · Lovable · [[Changes/Lovable/2026-05-18-build-and-plan-mode-switch|Build and Plan mode switch]]
+- Earlier: 2026-05-18 · Lovable · [[Changes/Lovable/2026-05-18-lovable-mobile-app|Lovable mobile app]]
 - Later: 2026-05-19 · Claude Code · [[Changes/Claude Code/2026-05-19-3-agent-mode-changes-in-v2-1-145|3 Agent Mode changes in v2.1.145]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -1,23 +1,23 @@
 ---
 card_id: descript-2025-05-06-458d22
 date: '2025-05-06'
-description: 'Descript · 2025-05-06 · Multimodal Input: We’ve re-built and relabeled
+description: 'Descript · 2025-05-06 · Files and Data: We’ve re-built and relabeled
   our [AI video…'
 diffusion:
-  first_in_tracked: '[[Changes/Descript/2018-11-16-descript-now-supports-video|Video
-    Playback]]'
+  first_in_tracked: '[[Changes/Descript/2019-09-18-in-document-export-there-s-a-field-where-the-user-can-add-the-number-of-seconds|Timecode
+    offset]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 2363
+  lag_days: 2057
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
-  theme: multimodal
+  theme: file-data
   tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: ee6424e1b6bc0efe3711a8ee841b6aedfa71dc60bb3efb7dca9d253ee35ac09d
+machine_hash: 93c96a8fcea07084bb86785d3131e553c1cc4d5d366984a8204fd4eb1d22ab75
 product: descript
 product_name: Descript
 record:
@@ -63,20 +63,20 @@ record:
   slug: new-in-home-ai-video-maker
   source_release: descript-2025-05-06-68156e35817977d45976ec98-d702eeed
   source_type: canny_changelog
-  theme: multimodal
-  theme_matches: []
-  theme_resolution: manual-semantic-rule-v1
+  theme: file-data
+  theme_resolution: semantic-boundary-review-v1
   title: New in Home—AI video maker
   type: change
 related_changes:
-- '[[Changes/Descript/2025-04-22-import-from-youtube-is-back|Import from YouTube is
-  back]]'
-- '[[Changes/Descript/2025-04-22-avatars|Avatars]]'
-- '[[Changes/Ollama/2025-04-26-add-support-for-meta-s-llama-4-https-ollama-com-library-llama4-multimodal-models|Add
-  support for Meta''s Llama 4((source link) multimodal models]]'
+- '[[Changes/Dify/2025-04-28-3-files-and-data-changes-in-1-3-1|3 Files and Data changes
+  in 1.3.1]]'
+- '[[Changes/Open WebUI/2025-05-05-2-files-and-data-changes-in-v0-6-6|2 Files and
+  Data changes in v0.6.6]]'
+- '[[Changes/AnythingLLM/2025-05-06-add-support-for-v1-document-upload-endpoints-to-support-auto-add-to-workspace-by|Add
+  support for /v1/document/upload endpoints to support auto-add to workspace]]'
 source_release: '[[Releases/Descript/descript-2025-05-06-68156e35817977d45976ec98-d702eeed|descript-2025-05-06-68156e35817977d45976ec98-d702eeed]]'
 source_type: canny_changelog
-theme: multimodal
+theme: file-data
 title: New in Home—AI video maker
 type: change
 ---
@@ -84,7 +84,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # New in Home—AI video maker
 
-**Descript** · 2025-05-06 · [[Themes/multimodal|Multimodal Input]] · Launch · [Official source](https://feedback.descript.com/changelog/release-version-114) · from [[Releases/Descript/descript-2025-05-06-68156e35817977d45976ec98-d702eeed|Release Version 114]]
+**Descript** · 2025-05-06 · [[Themes/file-data|Files and Data]] · Launch · [Official source](https://feedback.descript.com/changelog/release-version-114) · from [[Releases/Descript/descript-2025-05-06-68156e35817977d45976ec98-d702eeed|Release Version 114]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -115,16 +117,16 @@ type: change
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Multimodal Input
+## Nearby in Files and Data
 
-- Earlier: 2025-04-26 · Ollama · [[Changes/Ollama/2025-04-26-add-support-for-meta-s-llama-4-https-ollama-com-library-llama4-multimodal-models|Add support for Meta's Llama 4((source link) multimodal models]]
-- Later: 2025-05-08 · Descript · [[Changes/Descript/2025-05-08-in-order-to-resolve-an-issue-related-to-content-protection-the-screen-recorder-o|In order to resolve an issue related to content protection, the Screen recorder…]]
+- Earlier: 2025-05-06 · AnythingLLM · [[Changes/AnythingLLM/2025-05-06-add-support-for-v1-document-upload-endpoints-to-support-auto-add-to-workspace-by|Add support for /v1/document/upload endpoints to support auto-add to workspace]]
+- Later: 2025-05-06 · Open WebUI · [[Changes/Open WebUI/2025-05-06-tika-loader-image-extraction-problem-resolved-ensured-tikaloader-now-processes-e|🖼️ Tika Loader Image Extraction Problem Resolved]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-in-document-export-there-s-a-field-where-the-user-can-add-the-number-of-seconds|Timecode offset]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

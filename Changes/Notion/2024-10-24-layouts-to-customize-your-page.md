@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: ef5e9745a0ddc76e544defb410f708eb1d9b51b2137e9d22a157c480f88fed2d
+machine_hash: d9d30db3026c711a258da229999b0316bee475c7e37445d7d20f324b9e22f603
 product: notion
 product_name: Notion
 record:
@@ -50,8 +50,7 @@ record:
   title: Layouts to customize your page
   type: change
 related_changes:
-- '[[Changes/Open WebUI/2024-10-07-2-files-and-data-changes-in-v0-3-31|2 Files and
-  Data changes in v0.3.31]]'
+- '[[Changes/Descript/2024-10-08-editor-updates|Editor Updates]]'
 - '[[Changes/Dify/2024-10-21-2-files-and-data-changes-in-0-10-0|2 Files and Data changes
   in 0.10.0]]'
 - '[[Changes/Dify/2024-10-23-file-upload-corrections-resolved-multiple-issues-affecting-file-uploads-for-smoo|File
@@ -67,6 +66,8 @@ type: change
 # Layouts to customize your page
 
 **Notion** · 2024-10-24 · [[Themes/file-data|Files and Data]] · Launch · [Official source](https://www.notion.com/releases/2024-10-24) · from [[Releases/Notion/notion-2024-10-24-https-www-notion-com-releases-2024-10-24-3455a764|Notion 2.46: Forms, Mail, layouts, new automations, and more!]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -95,7 +96,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-in-document-export-there-s-a-field-where-the-user-can-add-the-number-of-seconds|Timecode offset]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-in-document-export-there-s-a-field-where-the-user-can-add-the-number-of-seconds|Timecode offset]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

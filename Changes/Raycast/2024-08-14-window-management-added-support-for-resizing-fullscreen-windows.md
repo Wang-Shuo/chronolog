@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 3e02201bdee7d9bf2bfebcae22ff96a2ce9652ebb1ec930e90173287637fffb6
+machine_hash: 6a0e7b3403a676bf7dc90396843ca0b9e9bdd006ad4f225d8ec10b9913a36d3c
 product: raycast
 product_name: Raycast
 record:
@@ -43,8 +43,8 @@ record:
   title: 'Window Management: Added support for resizing fullscreen windows'
   type: change
 related_changes:
-- '[[Changes/Descript/2024-08-14-the-title-field-has-been-added-back-to-compositions-so-you-can-update-the-title|The
-  Title field has been added back to Compositions so you can update the title…]]'
+- '[[Changes/Descript/2024-08-14-ai-usage-monitoring-in-settings|AI Usage monitoring
+  in Settings]]'
 - '[[Changes/Dify/2024-08-14-2-interface-experience-changes-in-0-7-0|2 Interface Experience
   changes in 0.7.0]]'
 - "[[Changes/Open WebUI/2024-08-14-enhanced-markdown-rendering-significant-improvements-in-rendering-markdown-ensur|\U0001F3A8
@@ -60,6 +60,8 @@ type: change
 # Window Management: Added support for resizing fullscreen windows
 
 **Raycast** · 2024-08-14 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://www.raycast.com/changelog/macos-v1/1-81-0) · from [[Releases/Raycast/raycast-2024-08-14-macos-v1-1-81-0-cef71fe4|Raycast macos-v1 1.81.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -88,7 +90,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

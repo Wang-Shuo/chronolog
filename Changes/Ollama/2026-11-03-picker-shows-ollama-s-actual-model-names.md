@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 793f3c8fbc4c03f7eb0500a2aa6d8bac8a1f9362502830bc14bde7c9df6505ec
+machine_hash: 7b37768ea222d38acd8f6ee81982b3ad18e4f9f472116055a63d69bb7052adff
 product: ollama
 product_name: Ollama
 record:
@@ -69,6 +69,8 @@ type: change
 # picker shows Ollama's actual model names
 
 **Ollama** · 2026-11-03 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://github.com/ollama/ollama/releases/tag/v0.40.15) · from [[Releases/Ollama/ollama-2026-11-03-v0-40-15-github-433274277-e84f26a0|v0.40.15]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -96,7 +98,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

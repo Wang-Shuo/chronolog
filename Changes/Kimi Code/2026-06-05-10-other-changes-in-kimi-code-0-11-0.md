@@ -7,7 +7,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: d32116bfb7bfb3537880929d689e9dedbbd1df3fd6ce21fd49f62e4c3b19f005
+machine_hash: 96085fd88ad4aea2fa902b9380789316c80557f86da67e09c9eb6ffe7abf092f
 product: kimi-code
 product_name: Kimi Code
 record:
@@ -99,7 +99,7 @@ Source: https://github.com/MoonshotAI/kimi-code/blob/main/docs/en/release-notes/
 
 - [[Changes/Kimi Code/2026-06-05-use-a-fixed-30-minute-timeout-for-subagents-and-show-concise-resume-instructions|Use a fixed 30-minute timeout for subagents and show concise resume instructions…]] · Agent Mode
 - [[Changes/Kimi Code/2026-06-05-4-model-support-changes-in-kimi-code-0-11-0|4 Model Support changes in Kimi Code 0.11.0]] · Model Support
-- [[Changes/Kimi Code/2026-06-05-support-multiline-edits-when-managing-upcoming-goals|Support multiline edits when managing upcoming goals]] · Editor Experience
+- [[Changes/Kimi Code/2026-06-05-support-multiline-edits-when-managing-upcoming-goals|Support multiline edits when managing upcoming goals]] · Interface Experience
 - [[Changes/Kimi Code/2026-06-05-show-unknown-command-instead-of-too-many-arguments-when-an-invalid-subcommand-is|Show "unknown command" instead of "too many arguments" when an invalid subcommand…]] · Developer Workflow
 <!-- chronolog:end -->
 

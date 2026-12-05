@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: launch
-machine_hash: 87ae2b61bbbf937f358c918b24aa8a9bcaf9d1facd5416033064d97b2f458415
+machine_hash: 1e324204ccdfcb683d7d0681d87e59506aba6d4bccb725abc2d944ba44675864
 product: cursor
 product_name: Cursor
 record:
@@ -79,6 +79,8 @@ type: change
 # Subscriptions
 
 **Cursor** · 2026-08-19 · [[Themes/agent-mode|Agent Mode]] · Launch · [Official source](https://cursor.com/changelog/08-19-26) · from [[Releases/Cursor/cursor-2026-08-19-cloud-agents-and-cursor-harness-improvements-https-cursor-com-ch-a4daf0c1|Cloud Agents and Cursor Harness Improvements]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -109,7 +111,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

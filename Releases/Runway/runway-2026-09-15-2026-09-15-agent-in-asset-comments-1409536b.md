@@ -2,8 +2,8 @@
 changes_count: 1
 date: '2026-09-15'
 description: 'Runway release Agent in Asset Comments on 2026-09-15: 1 tracked change
-  across Context Window'
-machine_hash: 939785fba28344e1e6c7c3edf52c2fd8150a7917f5e1dafcc9cb0532abf5567f
+  across Agent Mode'
+machine_hash: dfad2fa4e0af2942dde817535d558a18cda1d7d286748e72a14ebb8fa57d9d1f
 product: runway
 product_name: Runway
 record:
@@ -45,5 +45,5 @@ Tracked 1 card from 1 candidate line.
 
 ## Change Cards
 <!-- chronolog:begin region="cards" -->
-- [[Changes/Runway/2026-09-15-you-can-now-mention-agent-directly-in-comments-on-any-asset-page-collaborate-and|Agent in Asset Comments]] · Context Window
+- [[Changes/Runway/2026-09-15-you-can-now-mention-agent-directly-in-comments-on-any-asset-page-collaborate-and|Agent in Asset Comments]] · Agent Mode
 <!-- chronolog:end -->

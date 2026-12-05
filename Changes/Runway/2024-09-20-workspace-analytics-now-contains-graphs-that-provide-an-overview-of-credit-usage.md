@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: pricing
-machine_hash: 407094060d4a81c45fa44ef90b5b8f03d2a04e33004041e870147a5bcb85d152
+machine_hash: 859605a06db100945cb066ed440de0333b60dd7e30315e64e18b371ed33af7ad
 product: runway
 product_name: Runway
 record:
@@ -61,6 +61,8 @@ type: change
 # Credit Analytics
 
 **Runway** · 2024-09-20 · [[Themes/pricing-model|Pricing Model]] · Pricing · [Official source](https://runway.com/changelog) · from [[Releases/Runway/runway-2024-09-20-2024-09-20-credit-analytics-3d7a6bd6|Credit Analytics]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -77,13 +79,13 @@ type: change
 ## Nearby in Pricing Model
 
 - Earlier: 2024-09-12 · Cline · [[Changes/Cline/2024-09-12-openrouter-now-supports-prompt-caching-they-re-still-working-on-reporting-cache|OpenRouter now supports prompt caching!]]
-- Later: 2024-10-08 · Descript · [[Changes/Descript/2024-10-08-subscription-management-and-checkout-improvements|Subscription management and checkout improvements]]
+- Later: 2024-09-26 · Devin · [[Changes/Devin/2024-09-26-introducing-devin-for-teams|Introducing Devin for Teams]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

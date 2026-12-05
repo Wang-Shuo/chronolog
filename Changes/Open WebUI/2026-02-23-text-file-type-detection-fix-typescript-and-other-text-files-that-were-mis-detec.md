@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 951c48c6c904250d6b81f21ec34fd170de1c2a4a44e80781bd3b4738c227cd55
+machine_hash: 02df6535f2cc24c506131f3d13787823fefcb0208fff424a95bf2730134f4f5d
 product: open-webui
 product_name: Open WebUI
 record:
@@ -68,6 +68,8 @@ type: change
 # 📄 **Text file type detection fix.** TypeScript and other text files…
 
 **Open WebUI** · 2026-02-23 · [[Themes/multimodal|Multimodal Input]] · [Official source](https://github.com/open-webui/open-webui/releases/tag/v0.8.4) · from [[Releases/Open WebUI/open-webui-2026-02-23-v0-8-4-github-289302856-177fc54c|v0.8.4]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -99,13 +101,13 @@ type: change
 ## Nearby in Multimodal Input
 
 - Earlier: 2026-02-20 · HeyGen · [[Changes/HeyGen/2026-02-20-heygen-s-homepage-has-been-redesigned-to-help-you-start-the-right-video-workflow|Introducing the redesigned homepage]]
-- Later: 2026-02-27 · Ollama · [[Changes/Ollama/2026-02-27-qwen-3-5-https-ollama-com-library-qwen3-5-a-family-of-open-source-multimodal-mod|Qwen 3.5((source link) a family of open-source multimodal…]]
+- Later: 2026-03-02 · Codex CLI · [[Changes/Codex CLI/2026-03-02-2-multimodal-input-changes-in-rust-v0-107-0|2 Multimodal Input changes in rust-v0.107.0]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

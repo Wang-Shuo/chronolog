@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 9c1d60143162d83ff3a7df477c6f52901439dea5b71583b9e35780fe33609f3d
+machine_hash: a896e0d2ed199122b480e574a853c98002b680b07b4ff06869ff529f749c68b2
 product: devin
 product_name: Devin
 record:
@@ -46,10 +46,10 @@ record:
   title: Enterprise Wide Snapshot Build Schedule
   type: change
 related_changes:
-- '[[Changes/Lovable/2026-06-22-tanstack-start-is-now-the-default-for-enterprise-apps|TanStack
-  Start is now the default for Enterprise apps]]'
 - '[[Changes/Lovable/2026-06-23-workspace-insights-for-enterprise-governance|Workspace
   insights for Enterprise governance]]'
+- '[[Changes/Lovable/2026-06-23-set-up-okta-sso-and-scim-from-the-okta-app-catalog|Set
+  up Okta SSO and SCIM from the Okta app catalog]]'
 - '[[Changes/Devin/2026-06-24-add-enterprise-members-when-sso-is-required|Add Enterprise
   Members When SSO Is Required]]'
 source_release: '[[Releases/Devin/devin-2026-06-24-2026-06-24-3a83c77f|devin-2026-06-24-2026-06-24-3a83c77f]]'
@@ -63,6 +63,8 @@ type: change
 # Enterprise Wide Snapshot Build Schedule
 
 **Devin** · 2026-06-24 · [[Themes/enterprise-admin|Enterprise and Administration]] · Launch · [Official source](https://docs.devin.ai/release-notes/2026) · from [[Releases/Devin/devin-2026-06-24-2026-06-24-3a83c77f|Devin updates — 2026-06-24]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -84,14 +86,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Enterprise and Administration
 
-- Earlier: 2026-06-23 · Lovable · [[Changes/Lovable/2026-06-23-workspace-insights-for-enterprise-governance|Workspace insights for Enterprise governance]]
+- Earlier: 2026-06-23 · Lovable · [[Changes/Lovable/2026-06-23-set-up-okta-sso-and-scim-from-the-okta-app-catalog|Set up Okta SSO and SCIM from the Okta app catalog]]
 - Later: 2026-06-25 · Claude · [[Changes/Claude/2026-06-25-enable-trusted-devices-for-remote-control|Enable Trusted Devices for Remote Control]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
+- Earliest classified record in the tracked set (unreviewed): 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

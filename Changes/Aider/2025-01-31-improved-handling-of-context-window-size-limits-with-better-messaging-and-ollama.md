@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 6e4808514d96e84715572ff68e4baec142fbad74ad4e418c911b1fe68d989e79
+machine_hash: d41d97b03a1be68f102b5e1b5f2e941c2dc3d2360712f52148d4c4c5e0abbf19
 product: aider
 product_name: Aider
 record:
@@ -61,6 +61,8 @@ type: change
 # Improved handling of context window size limits, with better messaging…
 
 **Aider** · 2025-01-31 · [[Themes/context-window|Context Window]] · [Official source](https://github.com/Aider-AI/aider/releases/tag/v0.73.0) · from [[Releases/Aider/aider-2025-01-31-v0-73-0-github-197873362-8d9f245d|Aider v0.73.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,7 +89,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

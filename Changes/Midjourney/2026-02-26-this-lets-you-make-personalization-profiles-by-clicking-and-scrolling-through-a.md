@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: cbcc0d5144fcb8bc097113fd164a5c71242648d7372ff6f25db43a0c8399a06f
+machine_hash: b4e1f2e8006c36d34825ad48f87b3effded31b4cb377873eed39f86195f6b284
 product: midjourney
 product_name: Midjourney
 record:
@@ -61,6 +61,8 @@ type: change
 # This lets you make personalization profiles by clicking and scrolling through a list…
 
 **Midjourney** · 2026-02-26 · [[Themes/memory|Memory and Personalization]] · [Official source](https://updates.midjourney.com/personalization-and-web-updates/) · from [[Releases/Midjourney/midjourney-2026-02-26-https-updates-midjourney-com-personalization-and-web-updates-4b8b3430|Personalization and Web Updates]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -88,7 +90,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-20 · ChatGPT · [[Changes/ChatGPT/2023-07-20-we-re-starting-to-roll-out-custom-instructions-giving-you-more-control-over-chat-37833c|Custom instructions are rolling out in beta]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-20 · ChatGPT · [[Changes/ChatGPT/2023-07-20-we-re-starting-to-roll-out-custom-instructions-giving-you-more-control-over-chat-37833c|Custom instructions are rolling out in beta]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 0e9a45bda152f9395d3f82ee4fb39f7343558e6f49ad76e3c0852213d9a947e8
+machine_hash: 11b12f449f928fc0ba4099dedbcffc7ff53766a59cb3f6fde47e1a0d5b6de8fa
 product: heygen
 product_name: HeyGen
 record:
@@ -60,6 +60,8 @@ type: change
 # More natural delivery
 
 **HeyGen** · 2026-10-05 · [[Themes/voice|Voice and Audio]] · [Official source](https://heygen.noticeable.news/publications/heygen-voices-now-supports-elevenlabs-v4) · from [[Releases/HeyGen/heygen-2026-10-05-https-heygen-noticeable-news-publications-heygen-voices-now-supp-71bff816|HeyGen Voices now supports ElevenLabs v4]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -85,7 +87,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

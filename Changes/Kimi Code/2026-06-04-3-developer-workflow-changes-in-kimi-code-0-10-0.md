@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: f760c32e2372918bfb2bcaf388a17cb41eb18505a6cf1afb1423d08d6fe5e931
+machine_hash: 4623781b8f49d94f5cafca44506c0469efbae4425a41c3325796a9e6fc6699de
 product: kimi-code
 product_name: Kimi Code
 record:
@@ -45,8 +45,8 @@ record:
   title: 3 Developer Workflow changes in Kimi Code 0.10.0
   type: change
 related_changes:
-- '[[Changes/Raycast/2026-06-03-file-search-added-open-in-finder-command-when-entering-a-file-path-in-the-root-s|File
-  Search : Added “Open In Finder” command when entering a file path in the root search]]'
+- '[[Changes/Claude Code/2026-06-03-tools-explicitly-listing-grep-glob-now-provides-the-dedicated-search-tools-on-na|--tools:
+  explicitly listing Grep/Glob now provides the dedicated search tools…]]'
 - '[[Changes/Claude Code/2026-06-04-skills-added-escape-syntax-to-include-a-literal-before-a-digit-in-command-bodies|Skills:
   added \$ escape syntax to include a literal $ before a digit in command bodies]]'
 - '[[Changes/Codex CLI/2026-06-04-6-developer-workflow-changes-in-rust-v0-137-0|6
@@ -62,6 +62,8 @@ type: change
 # 3 Developer Workflow changes in Kimi Code 0.10.0
 
 **Kimi Code** · 2026-06-04 · [[Themes/developer-workflow|Developer Workflow]] · Digest · [Official source](https://github.com/MoonshotAI/kimi-code/blob/main/docs/en/release-notes/changelog.md) · from [[Releases/Kimi Code/kimi-code-2026-06-04-0-10-0-ed33f15c|Kimi Code 0.10.0 (2026-06-04)]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -96,7 +98,7 @@ Source: https://github.com/MoonshotAI/kimi-code/blob/main/docs/en/release-notes/
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
+- Earliest classified record in the tracked set (unreviewed): 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

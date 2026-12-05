@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 67cc35807918180a1dfeb808f84f8da7f2a66dd25111577710bad546e760f76f
+machine_hash: 796e8079db156803b06a76f6e454e35ae79ec04949cdfd65aea3eb7f72a4fb95
 product: notion
 product_name: Notion
 record:
@@ -82,6 +82,8 @@ type: change
 # The API is out of beta
 
 **Notion** · 2022-03-03 · [[Themes/automation-scheduling|Automation and Scheduling]] · Launch · [Official source](https://www.notion.com/releases/2022-03-03) · from [[Releases/Notion/notion-2022-03-03-https-www-notion-com-releases-2022-03-03-d0d45a81|Connect your tools with the API 🧰]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -115,7 +117,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-change-gain-with-volume-automation|Change gain, with volume automation]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-change-gain-with-volume-automation|Change gain, with volume automation]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

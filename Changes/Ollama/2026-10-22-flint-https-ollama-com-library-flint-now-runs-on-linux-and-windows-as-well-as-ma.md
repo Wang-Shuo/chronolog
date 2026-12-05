@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: e5a76f767ee31ad365a273f769dfdb692e823608dff87c38b7fd031a730ac810
+machine_hash: 5fa199d8e5eb7b0e33c08e4caff66a5ed5c99914b7fce31e1832a22ae032b56f
 product: ollama
 product_name: Ollama
 record:
@@ -60,6 +60,8 @@ type: change
 # [Flint](https://ollama.com/library/flint) now runs on Linux and Windows as well as macOS
 
 **Ollama** · 2026-10-22 · [[Themes/mobile-desktop|Mobile and Desktop]] · [Official source](https://github.com/ollama/ollama/releases/tag/v0.40.9) · from [[Releases/Ollama/ollama-2026-10-22-v0-40-9-github-420047436-29cb7fef|v0.40.9]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,7 +88,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

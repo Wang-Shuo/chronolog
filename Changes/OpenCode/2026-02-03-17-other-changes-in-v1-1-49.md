@@ -7,7 +7,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: b53cf0d7c76eaacef83d3c9f6b1ef3b1c3c9db65b783a20236f247ca6dabcef0
+machine_hash: f415f94a5742141338114bfa616899c163dcb12e90e2ffa708f9d140312cc961
 product: opencode
 product_name: OpenCode
 record:
@@ -121,7 +121,6 @@ Source: https://opencode.ai/changelog/v1.1.49
 ## Also in this release
 
 - [[Changes/OpenCode/2026-02-03-revert-pull-request-that-was-mistakenly-merged|Revert pull request that was mistakenly merged]] · Developer Workflow
-- [[Changes/OpenCode/2026-02-03-4-agent-mode-changes-in-v1-1-49|4 Agent Mode changes in v1.1.49]] · Agent Mode
 - [[Changes/OpenCode/2026-02-03-5-model-support-changes-in-v1-1-49|5 Model Support changes in v1.1.49]] · Model Support
 - [[Changes/OpenCode/2026-02-03-desktop-add-project-context-menu-on-right-click|Desktop Add project context menu on right-click]] · Projects and Workspaces
 - [[Changes/OpenCode/2026-02-03-2-apps-and-integrations-changes-in-v1-1-49|2 Apps and Integrations changes in v1.1.49]] · Apps and Integrations
@@ -130,6 +129,7 @@ Source: https://opencode.ai/changelog/v1.1.49
 - [[Changes/OpenCode/2026-02-03-desktop-use-static-language-names-in-thai-localization|Desktop Use static language names in Thai localization]] · Accessibility and Localization
 - [[Changes/OpenCode/2026-02-03-2-editor-experience-changes-in-v1-1-49|2 Editor Experience changes in v1.1.49]] · Editor Experience
 - [[Changes/OpenCode/2026-02-03-18-mobile-and-desktop-changes-in-v1-1-49|18 Mobile and Desktop changes in v1.1.49]] · Mobile and Desktop
+- [[Changes/OpenCode/2026-02-03-4-agent-mode-changes-in-v1-1-49|4 other changes in v1.1.49]] · Other changes
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->

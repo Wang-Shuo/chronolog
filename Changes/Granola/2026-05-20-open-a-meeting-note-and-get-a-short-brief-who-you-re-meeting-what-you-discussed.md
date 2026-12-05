@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 6dfbed716da3778fe2d340041cc6ffa5e55be0cc24c28bcb40f36d13ae4b25e1
+machine_hash: 4c8d4115757f5da4423eec61bbda9f575603ad3f19ed423f468e64c609bc9600
 product: granola
 product_name: Granola
 record:
@@ -60,6 +60,8 @@ type: change
 # New: Briefs prepare you for your next meeting as you join
 
 **Granola** · 2026-05-20 · [[Themes/meeting-notes|Meeting Notes]] · [Official source](https://www.granola.ai/blog/briefs-prepare-you-for-your-next-meeting-as-you-join) · from [[Releases/Granola/granola-2026-05-20-https-www-granola-ai-blog-briefs-prepare-you-for-your-next-meeti-d5ebef5c|New: Briefs prepare you for your next meeting as you join]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -82,7 +84,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2021-06-29 · Notion · [[Changes/Notion/2021-06-29-embed-sketch-designs-excalidraw-drawings-framer-prototypes|Embed Sketch designs, Excalidraw drawings & Framer prototypes]]
+- Earliest classified record in the tracked set (unreviewed): 2021-06-29 · Notion · [[Changes/Notion/2021-06-29-embed-sketch-designs-excalidraw-drawings-framer-prototypes|Embed Sketch designs, Excalidraw drawings & Framer prototypes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

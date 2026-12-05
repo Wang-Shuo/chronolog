@@ -8,7 +8,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: f1b1d37d11d02466badfdc5d19938930c3a16bef56e5ebfa09069a63ffbbbf9f
+machine_hash: 038c8c8aa0a197fb85b2a09b0bc3e7d751aefb6e4757bd2b86cd963d6a4f2a14
 product: open-webui
 product_name: Open WebUI
 record:
@@ -114,7 +114,7 @@ Source: https://github.com/open-webui/open-webui/releases/tag/v0.5.0
 - [[Changes/Open WebUI/2024-12-25-notification-webhook-integration-get-alerts-via-webhooks-even-when-your-tab-is-c|🌐 Notification Webhook Integration]] · Apps and Integrations
 - [[Changes/Open WebUI/2024-12-25-true-asynchronous-chat-support-create-chats-navigate-away-and-return-anytime-wit|💬 True Asynchronous Chat Support]] · Agent Mode
 - [[Changes/Open WebUI/2024-12-25-2-reliability-and-performance-changes-in-v0-5-0|2 Reliability and Performance changes in v0.5.0]] · Reliability and Performance
-- [[Changes/Open WebUI/2024-12-25-quick-screen-capture-button-effortlessly-capture-your-screen-with-a-single-click|📸 Quick Screen Capture Button]] · Interface Experience
+- [[Changes/Open WebUI/2024-12-25-quick-screen-capture-button-effortlessly-capture-your-screen-with-a-single-click|📸 Quick Screen Capture Button]] · Multimodal Input
 - [[Changes/Open WebUI/2024-12-25-oauth-management-for-user-groups-enable-group-level-management-via-oauth-integra|🛠️ OAuth Management for User Groups]] · Account and Access
 <!-- chronolog:end -->
 

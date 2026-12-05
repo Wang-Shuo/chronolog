@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: c915d7f41a4e7dae99409a4b3818e1814c93c1032813090e0612f446365e0bff
+machine_hash: fec656b4b8b3eddea8b7445f94f34c36a597afd357d65dcfd193f209124e271c
 product: cline
 product_name: Cline
 record:
@@ -47,12 +47,11 @@ record:
   title: 3 Model Support changes in v3.88.0
   type: change
 related_changes:
-- '[[Changes/Ollama/2026-06-03-2-model-support-changes-in-v0-30-2|2 Model Support
-  changes in v0.30.2]]'
 - '[[Changes/Raycast/2026-06-03-ai-settings-added-ability-to-globally-disable-ai-models-to-settings-ai-models|AI
   Settings : Added ability to globally disable AI models to Settings  AI  Models]]'
 - '[[Changes/Codex CLI/2026-06-04-3-model-support-changes-in-rust-v0-137-0|3 Model
   Support changes in rust-v0.137.0]]'
+- '[[Changes/Krea/2026-06-04-introducing-krea-2-turbo|Introducing Krea 2 Turbo]]'
 source_release: '[[Releases/Cline/cline-2026-06-05-v3-88-0-github-335060275-f80c9e21|cline-2026-06-05-v3-88-0-github-335060275-f80c9e21]]'
 source_type: github_releases
 theme: model-support
@@ -64,6 +63,8 @@ type: change
 # 3 Model Support changes in v3.88.0
 
 **Cline** · 2026-06-05 · [[Themes/model-support|Model Support]] · Digest · [Official source](https://github.com/cline/cline/releases/tag/v3.88.0) · from [[Releases/Cline/cline-2026-06-05-v3-88-0-github-335060275-f80c9e21|v3.88.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -85,14 +86,14 @@ Source: https://github.com/cline/cline/releases/tag/v3.88.0
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Model Support
 
-- Earlier: 2026-06-04 · Codex CLI · [[Changes/Codex CLI/2026-06-04-3-model-support-changes-in-rust-v0-137-0|3 Model Support changes in rust-v0.137.0]]
+- Earlier: 2026-06-04 · Krea · [[Changes/Krea/2026-06-04-introducing-krea-2-turbo|Introducing Krea 2 Turbo]]
 - Later: 2026-06-05 · GitHub Copilot CLI · [[Changes/GitHub Copilot CLI/2026-06-05-2-model-support-changes-in-v1-0-60|2 Model Support changes in v1.0.60]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

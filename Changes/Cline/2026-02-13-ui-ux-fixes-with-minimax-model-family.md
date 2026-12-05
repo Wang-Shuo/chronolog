@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 554cf541cb63e6d8c186de5c98b66b15bac80060be0da6b899ee5675d0cc47c7
+machine_hash: ef42b5a9213762213e422058c65a86463eafaf8b438793cab84f92c1df80d7cc
 product: cline
 product_name: Cline
 record:
@@ -41,10 +41,10 @@ record:
   title: UI/UX fixes with minimax model family
   type: change
 related_changes:
-- '[[Changes/OpenCode/2026-02-12-allow-model-configurations-without-npm-api-provider-details|Allow
-  model configurations without npm/api provider details]]'
 - '[[Changes/Z.ai API/2026-02-12-it-directly-benchmarks-against-claude-opus-4-5-in-code-logic-density-and-systems|It
   directly benchmarks against Claude Opus 4.5 in code-logic density…]]'
+- '[[Changes/Z.ai API/2026-02-12-designed-for-complex-system-engineering-and-long-range-agent-tasks-glm-5-shifts|Designed
+  for complex system engineering and long-range Agent tasks, GLM-5 shifts…]]'
 - '[[Changes/ChatGPT/2026-02-13-as-previously-announced-we-have-retired-gpt-4o-gpt-4-1-gpt-4-1-mini-and-openai-o|Retiring
   GPT-4o and other legacy models]]'
 source_release: '[[Releases/Cline/cline-2026-02-13-v3-61-0-github-286203694-385f06f9|cline-2026-02-13-v3-61-0-github-286203694-385f06f9]]'
@@ -58,6 +58,8 @@ type: change
 # UI/UX fixes with minimax model family
 
 **Cline** · 2026-02-13 · [[Themes/model-support|Model Support]] · [Official source](https://github.com/cline/cline/releases/tag/v3.61.0) · from [[Releases/Cline/cline-2026-02-13-v3-61-0-github-286203694-385f06f9|v3.61.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -80,7 +82,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

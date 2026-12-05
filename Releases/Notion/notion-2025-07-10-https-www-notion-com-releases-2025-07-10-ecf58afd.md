@@ -2,8 +2,8 @@
 changes_count: 5
 date: '2025-07-10'
 description: 'Notion release Notion 2.52: Everything is database on 2025-07-10: 5
-  tracked changes across Enterprise and Administration, Apps and Integrations, Interface…'
-machine_hash: a71b3a065c44f78c483c00b66926b129b20b044337c2ab5af32e344ea1f94d02
+  tracked changes across Apps and Integrations, Enterprise and Administration, Interface…'
+machine_hash: 85b1e341e7413b97b7c9fefebd4a75798a064799c3b2ddbf2ce9487c1dcc8550
 product: notion
 product_name: Notion
 record:
@@ -49,6 +49,6 @@ Tracked 5 cards from 15 candidate lines; 5 lines pending review.
 - [[Changes/Notion/2025-07-10-databases-got-a-makeover|Databases got a makeover]] · Interface Experience · Launch
 - [[Changes/Notion/2025-07-10-and-search-across-linear|and search across Linear]] · Enterprise and Administration · Launch
 - [[Changes/Notion/2025-07-10-lots-of-improvements|Lots of improvements!]] · Mobile and Desktop · Launch
-- [[Changes/Notion/2025-07-10-search-gmail-with-enterprise-search|Search Gmail with Enterprise Search]] · Enterprise and Administration · Launch
+- [[Changes/Notion/2025-07-10-search-gmail-with-enterprise-search|Search Gmail with Enterprise Search]] · Safety and Privacy · Launch
 - [[Changes/Notion/2025-07-10-build-with-replit-manage-with-notion|Build with Replit, manage with Notion]] · Apps and Integrations · Launch
 <!-- chronolog:end -->

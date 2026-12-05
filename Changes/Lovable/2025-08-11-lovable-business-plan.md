@@ -1,23 +1,23 @@
 ---
 card_id: lovable-2025-08-11-0534f7
 date: '2025-08-11'
-description: 'Lovable · 2025-08-11 · Enterprise and Administration: Introducing the
-  Lovable Business Plan, built for teams that need more control, privacy, and flexibility…'
+description: 'Lovable · 2025-08-11 · Safety and Privacy: Introducing the Lovable Business
+  Plan, built for teams that need more control, privacy, and flexibility. It includes…'
 diffusion:
-  first_in_tracked: '[[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export
-    members as CSV (for Enterprise Plans) Quickly download a list of the people…]]'
+  first_in_tracked: '[[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke
+    Application Access]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 2036
+  lag_days: 1840
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
-  theme: enterprise-admin
+  theme: safety-privacy
   tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 9d8f6bbc7a9f1888965a0865ae4ade97d29b16bf53dab9130028106fcecda96d
+machine_hash: 579ce386dc31da4b5b7cdf63184dec9732d6b0fabbade413fd722a7418194c74
 product: lovable
 product_name: Lovable
 record:
@@ -51,18 +51,20 @@ record:
   slug: lovable-business-plan
   source_release: lovable-2025-08-11-2025-08-11-96795da2
   source_type: lovable_changelog
-  theme: enterprise-admin
+  theme: safety-privacy
+  theme_resolution: semantic-boundary-review-v1
   title: Lovable Business plan**
   type: change
 related_changes:
-- '[[Changes/Replit/2025-08-08-enterprise|Enterprise]]'
-- '[[Changes/Synthesia/2025-08-08-turn-a-simple-text-prompt-into-an-8-second-1080p-video-clip-then-reuse-it-anywhe|Create
-  video assets with Veo 3]]'
-- '[[Changes/Open WebUI/2025-08-09-3-enterprise-and-administration-changes-in-v0-6-19|3
-  Enterprise and Administration changes in v0.6.19]]'
+- '[[Changes/Open WebUI/2025-08-09-10-safety-and-privacy-changes-in-v0-6-19|10 Safety
+  and Privacy changes in v0.6.19]]'
+- "[[Changes/Open WebUI/2025-08-10-opentelemetry-configuration-consistency-fixed-an-issue-where-opentelemetry-metri|\U0001F6E0️
+  OpenTelemetry Configuration Consistency]]"
+- '[[Changes/Dify/2025-08-11-3-safety-and-privacy-changes-in-1-7-2|3 Safety and Privacy
+  changes in 1.7.2]]'
 source_release: '[[Releases/Lovable/lovable-2025-08-11-2025-08-11-96795da2|lovable-2025-08-11-2025-08-11-96795da2]]'
 source_type: lovable_changelog
-theme: enterprise-admin
+theme: safety-privacy
 title: Lovable Business plan
 type: change
 ---
@@ -70,7 +72,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # Lovable Business plan**
 
-**Lovable** · 2025-08-11 · [[Themes/enterprise-admin|Enterprise and Administration]] · Launch · [Official source](https://docs.lovable.dev/changelog) · from [[Releases/Lovable/lovable-2025-08-11-2025-08-11-96795da2|Lovable updates — 2025-08-11]]
+**Lovable** · 2025-08-11 · [[Themes/safety-privacy|Safety and Privacy]] · Launch · [Official source](https://docs.lovable.dev/changelog) · from [[Releases/Lovable/lovable-2025-08-11-2025-08-11-96795da2|Lovable updates — 2025-08-11]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -106,16 +110,16 @@ type: change
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Enterprise and Administration
+## Nearby in Safety and Privacy
 
-- Earlier: 2025-08-09 · Open WebUI · [[Changes/Open WebUI/2025-08-09-3-enterprise-and-administration-changes-in-v0-6-19|3 Enterprise and Administration changes in v0.6.19]]
-- Later: 2025-08-12 · Devin · [[Changes/Devin/2025-08-12-enhanced-enterprise-consumption-dashboard|Enhanced Enterprise Consumption Dashboard]]
+- Earlier: 2025-08-11 · Dify · [[Changes/Dify/2025-08-11-3-safety-and-privacy-changes-in-1-7-2|3 Safety and Privacy changes in 1.7.2]]
+- Later: 2025-08-12 · Devin · [[Changes/Devin/2025-08-12-vpc-repo-indexing|VPC Repo Indexing]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

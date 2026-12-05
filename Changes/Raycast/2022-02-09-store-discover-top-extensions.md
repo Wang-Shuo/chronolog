@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: dfb27e471c78e40b2c00bf6da5f52d5f0bd46abeb9b930e58c192775071d8d8b
+machine_hash: 021a5760d9943160f80912f995edb9d7b4592e67a0664506804654d9ec13d3d0
 product: raycast
 product_name: Raycast
 record:
@@ -62,6 +62,8 @@ type: change
 # Store: Discover top extensions
 
 **Raycast** · 2022-02-09 · [[Themes/collaboration|Collaboration]] · Launch · [Official source](https://www.raycast.com/changelog/macos-v1/1-28-0) · from [[Releases/Raycast/raycast-2022-02-09-macos-v1-1-28-0-f2fe8162|Raycast macos-v1 1.28.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -89,7 +91,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
+- Earliest classified record in the tracked set (unreviewed): 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

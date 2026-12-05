@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: e1363ab990a5dfbad38bf9063d7944a1de2c744370cd7e1b84f13ab311c92850
+machine_hash: 909ab5f04c689d59507b02b466329e90b4eee78d8afe91acce1ea3062aef713e
 product: notion
 product_name: Notion
 record:
@@ -64,6 +64,8 @@ type: change
 # Generate images with Notion AI
 
 **Notion** · 2026-03-09 · [[Themes/editor-experience|Editor Experience]] · [Official source](https://www.notion.com/releases/2026-03-09) · from [[Releases/Notion/notion-2026-03-09-https-www-notion-com-releases-2026-03-09-b6f2ba28|Generate images with Notion AI]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,7 +88,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -14,13 +14,16 @@ from _scripts.analyze_a import analyze_products
 from _scripts.analyze_b import analyze_themes
 from _scripts.collect import collect_fixture, collect_live, load_sources
 from _scripts.common import PipelinePaths, read_json, utc_timestamp, write_json
-from _scripts.extract import extract_run
+from _scripts.extract import extract_run, load_theme_vocabulary
+from _scripts.semantic_repair import repair_semantics
+from _scripts.semantic_review import load_semantic_reviews, attach_theme_reviews
+from _scripts.semantic_candidates import load_candidate_bundle, apply_candidates
 from _scripts.editorial import (attach_editorial, key_moments, load_editorial, source_coverage,
                                 theme_narratives)
 from _scripts.history import merge_history, read_history, write_pending
 from _scripts.silence_monitor import cadence_anchor, cadence_summary, detect_silence
 from _scripts.transaction import copy_pages, files, publish, recover, snapshot, vault_lock
-from _scripts.validate import validate_cards_file, validate_vault_links
+from _scripts.validate import validate_card, validate_cards_file, validate_vault_links
 from _scripts.writer import content_machine_hash, write_run
 
 
@@ -88,6 +91,8 @@ def run_pipeline(
     today: str | None = None, timezone: str = "Asia/Shanghai", reconcile: bool = False,
     collection: dict[str, Any] | None = None,
     allow_partial: bool = False,
+    refresh: bool = False,
+    semantic_candidates: Path | None = None,
     after_write: Callable[[int, str], None] | None = None,
 ) -> dict[str, Any]:
     root = root.resolve()
@@ -97,6 +102,8 @@ def run_pipeline(
     ZoneInfo(timezone)
     if limit is not None and limit <= 0:
         raise ValueError("limit must be positive")
+    if refresh and (fixture or backfill or limit or snapshot_paths or collection is not None or reconcile):
+        raise ValueError('archive refresh cannot be combined with collection or reconciliation')
     with vault_lock(root):
         recovered = recover(root)
         if paths.run_dir.exists():
@@ -112,6 +119,16 @@ def run_pipeline(
         stage = paths.run_dir / "stage"
         try:
             sources = load_sources(root / "_scripts/sources.yaml")
+            if refresh:
+                # A local re-render is not an observation of the upstream source.
+                present = [source for source in sources
+                           if (root / 'Products' / f"{source['display_name']}.md").exists()]
+                collection = {'source': 'archive-refresh', 'mode': 'incremental',
+                              'releases': [], 'errors': [], 'sources': [
+                    {'product': source['name'], 'status': 'success', 'count': 0,
+                     'complete': False, 'coverage': 'no-change', 'observed': False,
+                     'collected_at': utc_timestamp()} for source in present]}
+                manifest['input_kind'] = 'archive-refresh'
             saved_snapshots = {}
             for product, path in (snapshot_paths or {}).items():
                 if product not in {s["name"] for s in sources if s["feed_type"] == "chatgpt_changelog"}:
@@ -170,6 +187,27 @@ def run_pipeline(
                 history, collection["releases"], batch["change_cards"],
                 batch.get("pending_theme_review", []), reconcile_products,
             )
+            vocabulary = load_theme_vocabulary(root / '_scripts/themes.yaml')
+            semantic_reviews = load_semantic_reviews(root, vocabulary)
+            candidate_bundle = load_candidate_bundle(root, vocabulary, semantic_candidates)
+            if candidate_bundle is None:
+                cards, semantic_changes = repair_semantics(cards, vocabulary, semantic_reviews)
+            else:
+                cards, semantic_changes, candidate_report = apply_candidates(
+                    cards, releases, vocabulary, semantic_reviews, candidate_bundle)
+                candidate_report['bundle_sha256'] = candidate_bundle['_bundle_sha256']
+                manifest['semantic_candidates'] = candidate_report
+            cards = attach_theme_reviews(cards, semantic_reviews)
+            manifest['reviewed_theme_cards'] = sum('theme_review' in card for card in cards)
+            retired_card_ids = {item['card_id'] for item in semantic_changes if item['to'] == 'retired'}
+            manifest['semantic_changes'] = semantic_changes
+            changed_ids = {item['card_id'] for item in semantic_changes} - retired_card_ids
+            semantic_errors = [{'card_id': card['card_id'], 'errors': errors} for card in cards
+                               if card['card_id'] in changed_ids
+                               and (errors := validate_card(card, set(vocabulary)))]
+            if semantic_errors:
+                write_json(paths.run_dir / '04-validated/semantic-errors.json', semantic_errors)
+                raise ValueError('semantic repairs failed card validation; vault was not changed')
             manifest.update(requested_products=sorted(requested),
                             retained_products=sorted(failed_products),
                             collection_health='degraded' if failed_products else 'healthy',
@@ -190,7 +228,7 @@ def run_pipeline(
             # Narratives citing a release missing from the run, and curated key moments
             # that are not active cards of their theme, are dropped and listed here.
             analysis_b['editorial'], narrative_warnings = theme_narratives(editorial, releases)
-            analysis_b['key_moments'], moment_warnings = key_moments(editorial, cards)
+            analysis_b['key_moments'], moment_warnings = key_moments(editorial, cards, releases)
             manifest['editorial_warnings'] = narrative_warnings + moment_warnings
             source_states = {s['product']: s for s in collection['sources']}
             for product, info in analysis_a['products'].items():
@@ -198,7 +236,8 @@ def run_pipeline(
                 previous = frontmatter.load(page).get('coverage', {}) if page.exists() else {}
                 info['coverage'] = source_coverage(source_states.get(product),
                     [r for r in releases if r['product'] == product], previous)
-            silence = detect_silence(releases, [s for s in sources if s["name"] in requested], effective_today)
+            silence = detect_silence(releases, [] if refresh else
+                                     [s for s in sources if s["name"] in requested], effective_today)
             silence['pending'].extend({'product': p, 'silence_tracking': 'collection-error',
                                        'reason': 'collection delayed; historical content retained'}
                                       for p in sorted(failed_products))
@@ -215,7 +254,8 @@ def run_pipeline(
                                 (paths.analyze_b, analysis_b), (paths.silence, silence)):
                 write_json(dest, value)
             conflicts = write_run(run_id, root=stage, reconcile=reconcile,
-                                  reconcile_products=reconcile_products, config_root=root)
+                                  reconcile_products=reconcile_products, config_root=root,
+                                  retired_card_ids=retired_card_ids)
             # Non-blocking list of pages kept on a legacy skeleton because of human text.
             migration_pending = staged.run_dir / "writer-migration-pending.json"
             manifest["writer_migration_pending"] = (

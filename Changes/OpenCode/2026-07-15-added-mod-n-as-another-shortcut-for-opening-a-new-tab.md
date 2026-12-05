@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 9e17e7e554234210488e8c50b9cacdf70d56c13681b130e780ebf7668ac8bc06
+machine_hash: 1176febfa66dc6089449ef0c326cc05e72d6d5044319ae579276f51bdf0f21d1
 product: opencode
 product_name: OpenCode
 record:
@@ -59,6 +59,8 @@ type: change
 # Added Mod+N as another shortcut for opening a new tab
 
 **OpenCode** · 2026-07-15 · [[Themes/editor-experience|Editor Experience]] · Launch · [Official source](https://opencode.ai/changelog/v1.18.2) · from [[Releases/OpenCode/opencode-2026-07-15-v1-18-2-1cf399ef|v1.18.2]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -85,7 +87,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

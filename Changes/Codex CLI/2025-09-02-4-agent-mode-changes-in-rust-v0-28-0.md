@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 0261b0f2db523ff9fa4fc0dff1622115c9140e29dd16682f451ceca0303399a9
+machine_hash: 7bc16717f6c57f97e670d7a06526c15f0b67256303b0a2f2a878f80ea2fd53e2
 product: codex-cli
 product_name: Codex CLI
 record:
@@ -48,10 +48,9 @@ record:
   title: 4 Agent Mode changes in rust-v0.28.0
   type: change
 related_changes:
-- '[[Changes/Replit/2025-08-29-agent-infrastructure-upgrades|Agent infrastructure
-  upgrades]]'
 - '[[Changes/ElevenLabs/2025-09-01-agents-platform|Agents Platform]]'
 - '[[Changes/ElevenLabs/2025-09-01-agents-platform-e79cb5|Agents Platform]]'
+- '[[Changes/Lovable/2025-09-01-smarter-seo-for-new-apps|Smarter SEO for new apps]]'
 source_release: '[[Releases/Codex CLI/codex-cli-2025-09-02-rust-v0-28-0-github-244268255-15ebe412|codex-cli-2025-09-02-rust-v0-28-0-github-244268255-15ebe412]]'
 source_type: github_releases
 theme: agent-mode
@@ -63,6 +62,8 @@ type: change
 # 4 Agent Mode changes in rust-v0.28.0
 
 **Codex CLI** · 2025-09-02 · [[Themes/agent-mode|Agent Mode]] · Digest · [Official source](https://github.com/openai/codex/releases/tag/rust-v0.28.0) · from [[Releases/Codex CLI/codex-cli-2025-09-02-rust-v0-28-0-github-244268255-15ebe412|0.28.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -92,14 +93,14 @@ Source: https://github.com/openai/codex/releases/tag/rust-v0.28.0
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Agent Mode
 
-- Earlier: 2025-09-01 · ElevenLabs · [[Changes/ElevenLabs/2025-09-01-agents-platform-e79cb5|Agents Platform]]
-- Later: 2025-09-03 · Codex CLI · [[Changes/Codex CLI/2025-09-03-3089-docs-update-link-to-https-agents-md|♯3089 Docs: update link to (source link)]]
+- Earlier: 2025-09-01 · Lovable · [[Changes/Lovable/2025-09-01-smarter-seo-for-new-apps|Smarter SEO for new apps]]
+- Later: 2025-09-04 · Gemini CLI · [[Changes/Gemini CLI/2025-09-04-feat-subagent-enable-incremental-output-streaming-by-allenhutchison-in-https-git|feat(subagent): Enable incremental output streaming]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

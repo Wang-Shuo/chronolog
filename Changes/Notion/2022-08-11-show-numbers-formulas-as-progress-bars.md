@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 44a216bc07af8c3782fe5484304c892e0a803ee1fb10bb6a3ce2c3075e90128a
+machine_hash: dc81ea6df10ff2893318e6d1a326c730715ac1135ebafc51f2ac4000fbd1dc4a
 product: notion
 product_name: Notion
 record:
@@ -74,6 +74,8 @@ type: change
 # Show numbers & formulas as progress bars
 
 **Notion** · 2022-08-11 · [[Themes/editor-experience|Editor Experience]] · Launch · [Official source](https://www.notion.com/releases/2022-08-11) · from [[Releases/Notion/notion-2022-08-11-https-www-notion-com-releases-2022-08-11-ccc8ec72|Comment reactions, progress bars & more]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -92,7 +94,7 @@ type: change
 ## Also in this release
 
 - [[Changes/Notion/2022-08-11-1-page-limit-for-database-relations|1-page limit for database relations]] · Collaboration
-- [[Changes/Notion/2022-08-11-improved-reliability-of-sign-in-with-apple-on-ios|Improved reliability of Sign in with Apple on iOS]] · Account and Access
+- [[Changes/Notion/2022-08-11-improved-reliability-of-sign-in-with-apple-on-ios|Improved reliability of Sign in with Apple on iOS]] · Reliability and Performance
 - [[Changes/Notion/2022-08-11-align-images-and-other-embedded-content|Align images and other embedded content]] · Interface Experience
 - [[Changes/Notion/2022-08-11-new-icon-set-for-pages-callouts|New icon set for pages & callouts]] · Editor Experience
 - [[Changes/Notion/2022-08-11-lots-of-performance-reliability-improvements-across-the-ios-android-apps|Lots of performance & reliability improvements across the iOS & Android apps]] · Reliability and Performance
@@ -111,7 +113,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

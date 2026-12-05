@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: a4dd66bc848c446dec5ebefb545afd7d1a8f9f9ca4e88fa78c14ca9e422c8fa8
+machine_hash: 18f1d1201ee8b42f47a3a90a5c11dc47c5a734b1c150d9b17a6af3da65dd0543
 product: descript
 product_name: Descript
 record:
@@ -60,6 +60,8 @@ type: change
 # 2 Voice and Audio changes in Version 26 Release
 
 **Descript** · 2021-11-02 · [[Themes/voice|Voice and Audio]] · Digest · [Official source](https://feedback.descript.com/changelog/version-26-release) · from [[Releases/Descript/descript-2021-11-02-6390c9d44a4a0d64fa56481c-40bbc5a1|Version 26 Release]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -83,13 +85,13 @@ Source: https://feedback.descript.com/changelog/version-26-release
 ## Nearby in Voice and Audio
 
 - Earlier: 2021-10-07 · Descript · [[Changes/Descript/2021-10-07-full-suite-of-audio-effects|Full suite of audio effects]]
-- Later: 2021-12-07 · Descript · [[Changes/Descript/2021-12-07-create-your-own-santa-audiogram-with-his-voice|Create your own Santa Audiogram with his voice]]
+- Later: 2022-02-07 · Synthesia · [[Changes/Synthesia/2022-02-07-you-can-now-replace-a-selected-voice-and-accent-on-all-slides|Replace voice]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

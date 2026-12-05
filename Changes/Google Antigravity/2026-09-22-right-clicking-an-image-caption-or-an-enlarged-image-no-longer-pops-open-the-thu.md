@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 441486ad134fb80057cbc2e3a94f3e50a5a94def707c822bce8540aabffbf2a7
+machine_hash: 9b48089a71097a5c8f55dbb820510c3121e3387b38473b233d08724ae8136d39
 product: google-antigravity
 product_name: Google Antigravity
 record:
@@ -72,6 +72,8 @@ type: change
 # Right-clicking an image caption or an enlarged image no longer pops open…
 
 **Google Antigravity** · 2026-09-22 · [[Themes/voice|Voice and Audio]] · [Official source](https://antigravity.google/releases?tab=hub&version=2.17.0) · from [[Releases/Google Antigravity/google-antigravity-2026-09-22-rel-hub-2-17-0-0461611e|HUB v2.17.0 — Plan before you build]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -101,7 +103,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

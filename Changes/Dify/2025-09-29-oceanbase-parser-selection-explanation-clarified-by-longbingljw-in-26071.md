@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 4eefe1e7b2bc2b0edf060625cf605dfa9d7e773ce4a6030bbcf01fc1a5fc1463
+machine_hash: c6d7dd375836e8d7048a60e9539c6014b67bb15ed9d935720389f345f2fd1bc8
 product: dify
 product_name: Dify
 record:
@@ -59,6 +59,8 @@ type: change
 # OceanBase parser selection explanation clarified by @longbingljw in #26071
 
 **Dify** · 2025-09-29 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://github.com/langgenius/dify/releases/tag/1.9.1) · from [[Releases/Dify/dify-2025-09-29-1-9-1-github-250763685-c4c319df|v1.9.1 – 1,000 Contributors, Infinite Gratitude]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -90,7 +92,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

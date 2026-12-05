@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 895462063001428f7a2b80c9ae4ea4f351ea18484f50af57f6ce5440274a05d6
+machine_hash: 15c062cef543b94c425d72a3d54cf3799b0f006959abcbd31eb69cd06ca2167f
 product: codex-cli
 product_name: Codex CLI
 record:
@@ -70,7 +70,7 @@ record:
   title: 15 Apps and Integrations changes in rust-v0.102.0
   type: change
 related_changes:
-- '[[Changes/ElevenLabs/2026-02-16-sdk-releases|SDK Releases]]'
+- '[[Changes/ElevenLabs/2026-02-16-python-sdk|Python SDK]]'
 - '[[Changes/OpenCode/2026-02-16-core-bump-gitlab-provider-and-auth-plugin-for-mid-session-token-refresh|Core
   Bump GitLab provider and auth plugin for mid-session token refresh]]'
 - '[[Changes/Claude Code/2026-02-17-2-apps-and-integrations-changes-in-v2-1-45|2 Apps
@@ -86,6 +86,8 @@ type: change
 # 15 Apps and Integrations changes in rust-v0.102.0
 
 **Codex CLI** · 2026-02-17 · [[Themes/apps-integrations|Apps and Integrations]] · Digest · [Official source](https://github.com/openai/codex/releases/tag/rust-v0.102.0) · from [[Releases/Codex CLI/codex-cli-2026-02-17-rust-v0-102-0-github-287401154-1bf3dbd0|0.102.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -150,7 +152,7 @@ Source: https://github.com/openai/codex/releases/tag/rust-v0.102.0
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

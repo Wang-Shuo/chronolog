@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: efd44afdc6156ec610e4cbff09893d63b6365c5f5ca661ead06abc2ef5182233
+machine_hash: 934372b4dfe3e02fe419e99359dac895b4179cbd289c99679ed6ecc11ed53595
 product: lovable
 product_name: Lovable
 record:
@@ -51,12 +51,12 @@ record:
   title: 'Dreaming: Lovable keeps its memory up to date'
   type: change
 related_changes:
-- '[[Changes/ChatGPT/2026-10-30-account-switching-is-rolling-out-to-the-chatgpt-ios-and-android-apps-you-can-sta|Account
-  switching on iOS and Android]]'
+- '[[Changes/Kimi Code/2026-10-28-web-sessions-now-unload-from-memory-after-30-minutes-idle-and-resume-transparent|Web
+  sessions now unload from memory after 30 minutes idle and resume transparently…]]'
+- '[[Changes/Codex CLI/2026-10-29-2-memory-and-personalization-changes-in-rust-v0-166-0|2
+  Memory and Personalization changes in rust-v0.166.0]]'
 - '[[Changes/Lovable/2026-10-30-lovable-remembers-what-you-tell-it|Lovable remembers
   what you tell it]]'
-- '[[Changes/OpenClaw/2026-11-03-15-memory-and-personalization-changes-in-v2026-10-10|15
-  Memory and Personalization changes in v2026.10.10]]'
 source_release: '[[Releases/Lovable/lovable-2026-11-04-2026-11-04-22f6b059|lovable-2026-11-04-2026-11-04-22f6b059]]'
 source_type: lovable_changelog
 theme: memory
@@ -68,6 +68,8 @@ type: change
 # Dreaming: Lovable keeps its memory up to date
 
 **Lovable** · 2026-11-04 · [[Themes/memory|Memory and Personalization]] · Launch · [Official source](https://docs.lovable.dev/changelog) · from [[Releases/Lovable/lovable-2026-11-04-2026-11-04-22f6b059|Lovable updates — 2026-11-04]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -85,14 +87,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Memory and Personalization
 
-- Earlier: 2026-11-03 · OpenClaw · [[Changes/OpenClaw/2026-11-03-15-memory-and-personalization-changes-in-v2026-10-10|15 Memory and Personalization changes in v2026.10.10]]
+- Earlier: 2026-10-30 · Lovable · [[Changes/Lovable/2026-10-30-lovable-remembers-what-you-tell-it|Lovable remembers what you tell it]]
 - Later: 2026-11-05 · OpenClaw · [[Changes/OpenClaw/2026-11-05-5-memory-and-personalization-changes-in-v2026-11-1|5 Memory and Personalization changes in v2026.11.1]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-20 · ChatGPT · [[Changes/ChatGPT/2023-07-20-we-re-starting-to-roll-out-custom-instructions-giving-you-more-control-over-chat-37833c|Custom instructions are rolling out in beta]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-20 · ChatGPT · [[Changes/ChatGPT/2023-07-20-we-re-starting-to-roll-out-custom-instructions-giving-you-more-control-over-chat-37833c|Custom instructions are rolling out in beta]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

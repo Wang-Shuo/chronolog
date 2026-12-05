@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: c8418df8b2802b40ff193fbeb93ca8674a1da7e97a70f01e687042dc19eba039
+machine_hash: 27b583ea06c21cc2f4fa446493304825f828ab94e08b9a9802b3af9ad4df1d66
 product: raycast
 product_name: Raycast
 record:
@@ -63,6 +63,8 @@ type: change
 # 3 Voice and Audio changes in Raycast windows 0.70
 
 **Raycast** · 2026-07-23 · [[Themes/voice|Voice and Audio]] · Digest · [Official source](https://www.raycast.com/changelog/windows/0-70) · from [[Releases/Raycast/raycast-2026-07-23-windows-0-70-a1c03cc9|Raycast windows 0.70]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -97,7 +99,7 @@ Source: https://www.raycast.com/changelog/windows/0-70
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

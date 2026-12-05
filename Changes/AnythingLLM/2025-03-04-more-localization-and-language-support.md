@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: c26365d3467fa44d523be9b724fd1aa2fc00f58ce6e0aa219c407dcee73179c5
+machine_hash: 0f4c3c3119a573f1ba385ed4a7e35868beba1ea726f09ad3c61f1dc7a5c014c9
 product: anythingllm
 product_name: AnythingLLM
 record:
@@ -59,6 +59,8 @@ type: change
 # More localization and language support
 
 **AnythingLLM** · 2025-03-04 · [[Themes/accessibility-localization|Accessibility and Localization]] · [Official source](https://github.com/Mintplex-Labs/anything-llm/releases/tag/v1.7.5) · from [[Releases/AnythingLLM/anythingllm-2025-03-04-v1-7-5-github-203716721-eb07c9b9|AnythingLLM v1.7.5]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -71,7 +73,7 @@ type: change
 ## Also in this release
 
 - [[Changes/AnythingLLM/2025-03-04-4-model-support-changes-in-v1-7-5|4 Model Support changes in v1.7.5]] · Model Support
-- [[Changes/AnythingLLM/2025-03-04-new-thinking-agent-animation-ui-by-shatfield4-in-https-github-com-mintplex-labs|New thinking/agent animation + UI]] · Agent Mode
+- [[Changes/AnythingLLM/2025-03-04-new-thinking-agent-animation-ui-by-shatfield4-in-https-github-com-mintplex-labs|New thinking/agent animation + UI]] · Interface Experience
 - [[Changes/AnythingLLM/2025-03-04-speech-to-text-typo-correction-by-yashschandra-in-https-github-com-mintplex-labs|speech to text typo correction]] · Voice and Audio
 - [[Changes/AnythingLLM/2025-03-04-2-files-and-data-changes-in-v1-7-5|2 Files and Data changes in v1.7.5]] · Files and Data
 - [[Changes/AnythingLLM/2025-03-04-14-other-changes-in-v1-7-5|14 other changes in v1.7.5]] · Other changes
@@ -87,7 +89,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-11-19 · Raycast · [[Changes/Raycast/2020-11-19-improved-searching-for-localized-application-and-preference-names|Improved searching for localized application and preference names]]
+- Earliest classified record in the tracked set (unreviewed): 2020-11-19 · Raycast · [[Changes/Raycast/2020-11-19-improved-searching-for-localized-application-and-preference-names|Improved searching for localized application and preference names]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

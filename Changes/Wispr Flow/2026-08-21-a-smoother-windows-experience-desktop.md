@@ -1,24 +1,25 @@
 ---
 card_id: wispr-flow-2026-08-21-7b8fa8
 date: '2026-08-21'
-description: 'Wispr Flow · 2026-08-21 · Mobile and Desktop: A quieter startup: Flow
+description: 'Wispr Flow · 2026-08-21 · Account and Access: A quieter startup: Flow
   now starts quietly in the background when it launches at login, instead of popping
   the…'
 diffusion:
-  first_in_tracked: '[[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command
-    + R to insert a speaker label (ctrl + R on Windows)]]'
+  first_in_tracked: "[[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign
+    into Notion with your Apple ID \U0001F5DD️ The perfect combination of speedy and
+    secure]]"
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 2840
+  lag_days: 2215
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
-  theme: mobile-desktop
+  theme: account-access
   tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: e4c75d4325018f67ee032be6275f229024bbd8028d5ab5227d1f2182589a86cd
+machine_hash: eb4111531d2a24bf97bac10e35cf7aae0fb16982bcd09d6ca39ecaeb6ce277b8
 product: wispr-flow
 product_name: Wispr Flow
 record:
@@ -43,18 +44,20 @@ record:
   slug: a-smoother-windows-experience-desktop
   source_release: wispr-flow-2026-08-21-2026-08-21-07917b7e
   source_type: wispr_flow_changelog
-  theme: mobile-desktop
+  theme: account-access
+  theme_resolution: semantic-boundary-review-v1
   title: A Smoother Windows Experience (Desktop)
   type: change
 related_changes:
-- '[[Changes/OpenCode/2026-08-21-desktop-register-the-archive-session-command-in-both-desktop-layouts|Desktop
-  Register the archive session command in both desktop layouts]]'
-- '[[Changes/Windsurf/2026-08-21-devin-desktop|Devin Desktop]]'
+- '[[Changes/Codex CLI/2026-08-20-8-account-and-access-changes-in-rust-v0-149-0|8
+  Account and Access changes in rust-v0.149.0]]'
+- '[[Changes/Kimi Code/2026-08-20-support-two-oauth-login-methods-kimi-ai-and-kimi-com|Support
+  two OAuth login methods — kimi.ai and kimi.com]]'
 - '[[Changes/Wispr Flow/2026-08-21-quality-of-life-improvements-desktop|Quality-of-Life
   Improvements (Desktop)]]'
 source_release: '[[Releases/Wispr Flow/wispr-flow-2026-08-21-2026-08-21-07917b7e|wispr-flow-2026-08-21-2026-08-21-07917b7e]]'
 source_type: wispr_flow_changelog
-theme: mobile-desktop
+theme: account-access
 title: A Smoother Windows Experience (Desktop)
 type: change
 ---
@@ -62,7 +65,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # A Smoother Windows Experience (Desktop)
 
-**Wispr Flow** · 2026-08-21 · [[Themes/mobile-desktop|Mobile and Desktop]] · Launch · [Official source](https://wisprflow.ai/whats-new#august-21-2026) · from [[Releases/Wispr Flow/wispr-flow-2026-08-21-2026-08-21-07917b7e|Wispr Flow updates — 2026-08-21]]
+**Wispr Flow** · 2026-08-21 · [[Themes/account-access|Account and Access]] · Launch · [Official source](https://wisprflow.ai/whats-new#august-21-2026) · from [[Releases/Wispr Flow/wispr-flow-2026-08-21-2026-08-21-07917b7e|Wispr Flow updates — 2026-08-21]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -74,25 +79,25 @@ type: change
 <!-- chronolog:begin region="context" -->
 ## Also in this release
 
-- [[Changes/Wispr Flow/2026-08-21-quality-of-life-improvements-desktop|Quality-of-Life Improvements (Desktop)]] · Mobile and Desktop
+- [[Changes/Wispr Flow/2026-08-21-quality-of-life-improvements-desktop|Quality-of-Life Improvements (Desktop)]] · Account and Access
 - [[Changes/Wispr Flow/2026-08-21-for-teams-enterprise-desktop|For Teams & Enterprise (Desktop)]] · Enterprise and Administration
-- [[Changes/Wispr Flow/2026-08-21-dictate-through-any-mic-including-virtual-ones-desktop|Dictate Through Any Mic, Including Virtual Ones (Desktop)]] · Mobile and Desktop
+- [[Changes/Wispr Flow/2026-08-21-dictate-through-any-mic-including-virtual-ones-desktop|Dictate Through Any Mic, Including Virtual Ones (Desktop)]] · Voice and Audio
 - [[Changes/Wispr Flow/2026-08-21-a-sign-in-flow-that-actually-works-android|A Sign-In Flow That Actually Works (Android)]] · Account and Access
-- [[Changes/Wispr Flow/2026-08-21-shortcuts-controls-desktop|Shortcuts & Controls (Desktop)]] · Mobile and Desktop
-- [[Changes/Wispr Flow/2026-08-21-reports-that-never-get-lost-android|Reports That Never Get Lost (Android)]] · Mobile and Desktop
+- [[Changes/Wispr Flow/2026-08-21-shortcuts-controls-desktop|Shortcuts & Controls (Desktop)]] · Interface Experience
+- [[Changes/Wispr Flow/2026-08-21-reports-that-never-get-lost-android|Reports That Never Get Lost (Android)]] · Voice and Audio
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Mobile and Desktop
+## Nearby in Account and Access
 
-- Earlier: 2026-08-21 · Windsurf · [[Changes/Windsurf/2026-08-21-devin-desktop|Devin Desktop]]
-- Later: 2026-08-24 · OpenCode · [[Changes/OpenCode/2026-08-24-desktop-keep-model-provider-headers-visible-while-scrolling-the-model-picker|Desktop Keep model provider headers visible while scrolling the model picker]]
+- Earlier: 2026-08-20 · Kimi Code · [[Changes/Kimi Code/2026-08-20-support-two-oauth-login-methods-kimi-ai-and-kimi-com|Support two OAuth login methods — kimi.ai and kimi.com]]
+- Later: 2026-08-24 · OpenCode · [[Changes/OpenCode/2026-08-24-core-fixed-opencode-device-login-links-when-servers-return-relative-verification|Core Fixed OpenCode device login links when servers return relative verification…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

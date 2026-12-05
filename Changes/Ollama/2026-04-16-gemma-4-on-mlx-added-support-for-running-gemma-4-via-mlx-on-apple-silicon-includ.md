@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: afc6e93323bc4ab92016d927e92393eeee1552d705ca1be70aeb8730e284ae11
+machine_hash: 8f2c918daa9954059d599d7a0f829a98cd8e91e9b59a7ef06021d1573f2d3061
 product: ollama
 product_name: Ollama
 record:
@@ -50,8 +50,7 @@ record:
   title: '**Gemma 4 on MLX.** Added support for running Gemma 4 via MLX on Apple Silicon…'
   type: change
 related_changes:
-- '[[Changes/Cline/2026-04-16-add-claude-opus-4-7-model-support|Add Claude Opus 4.7
-  model support]]'
+- '[[Changes/Descript/2026-04-16-underlord-https-help-descript-com-hc-en-us-articles-36803785502221-underlord-bet|Underlord…]]'
 - '[[Changes/GitHub Copilot CLI/2026-04-16-add-support-for-claude-opus-4-7|Add support
   for Claude Opus 4.7]]'
 - '[[Changes/Notion/2026-04-16-claude-opus-4-7-anthropic-s-latest-model-is-now-in-notion-it-uses-fewer-tokens-m|Opus
@@ -67,6 +66,8 @@ type: change
 # **Gemma 4 on MLX.** Added support for running Gemma 4 via MLX on Apple Silicon…
 
 **Ollama** · 2026-04-16 · [[Themes/model-support|Model Support]] · [Official source](https://github.com/ollama/ollama/releases/tag/v0.21.0) · from [[Releases/Ollama/ollama-2026-04-16-v0-21-0-github-310055812-cddcf12c|v0.21.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -94,7 +95,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

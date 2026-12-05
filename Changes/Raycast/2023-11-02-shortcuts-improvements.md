@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 953a75404d757dd59dd1786295c3fcd6a55696b6cc7daf656b07623775ad9793
+machine_hash: 7f95d81bbe4cfb6c430f692c1914cdb4615118353a21773f52e14a35e7381582
 product: raycast
 product_name: Raycast
 record:
@@ -50,10 +50,10 @@ record:
   title: Shortcuts Improvements
   type: change
 related_changes:
-- '[[Changes/Gemini/2023-09-19-bard-can-now-access-helpful-information-from-google-apps-and-services|Bard
-  can now access helpful information from Google apps and services]]'
-- '[[Changes/Raycast/2023-09-21-root-search-support-searching-apps-by-english-names-when-using-a-non-english-lan|Root
-  Search: Support searching apps by English names when using a non-English language]]'
+- '[[Changes/Cursor/2023-09-11-we-serve-extensions-now-using-cursor-s-extension-marketplace|Cursor
+  Marketplace]]'
+- '[[Changes/Cursor/2023-09-17-we-point-to-a-different-marketplace-for-downloading-extensions-and-use-a-fork-of|Cursor
+  Python and Cursor Marketplace]]'
 - '[[Changes/Cursor/2023-10-20-cursor-is-now-based-on-vs-code-1-83-1-this-ensures-that-the-newest-versions-of-a|Cursor
   is now based on VS Code 1.83.1]]'
 source_release: '[[Releases/Raycast/raycast-2023-11-02-macos-v1-1-61-0-a7c7de6f|raycast-2023-11-02-macos-v1-1-61-0-a7c7de6f]]'
@@ -67,6 +67,8 @@ type: change
 # Shortcuts Improvements
 
 **Raycast** · 2023-11-02 · [[Themes/apps-integrations|Apps and Integrations]] · Launch · [Official source](https://www.raycast.com/changelog/macos-v1/1-61-0) · from [[Releases/Raycast/raycast-2023-11-02-macos-v1-1-61-0-a7c7de6f|Raycast macos-v1 1.61.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -79,7 +81,7 @@ type: change
 ## Also in this release
 
 - [[Changes/Raycast/2023-11-02-clipboard-improved-performance-on-clipboard-entries-filtering|Clipboard: Improved performance on clipboard entries filtering]] · Reliability and Performance
-- [[Changes/Raycast/2023-11-02-smarter-quick-ai|Smarter Quick AI]] · Editor Experience
+- [[Changes/Raycast/2023-11-02-smarter-quick-ai|Smarter Quick AI]] · Interface Experience
 - [[Changes/Raycast/2023-11-02-4-other-changes-in-raycast-macos-v1-1-61-0|4 other changes in Raycast macos-v1 1.61.0]] · Other changes
 <!-- chronolog:end -->
 
@@ -93,7 +95,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

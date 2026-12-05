@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: pricing
-machine_hash: e7762932b8d3ac4a4ad88998693a74eed7d67679649d8a54c446e07b0e850a1e
+machine_hash: bad08e0e73e17f2f9021a45eece9ada28ba5534fea1bdc270ce9b885e3a3ceb2
 product: replit
 product_name: Replit
 record:
@@ -76,6 +76,8 @@ type: change
 # Stripe Integrated Payments for Core Users
 
 **Replit** · 2025-11-26 · [[Themes/pricing-model|Pricing Model]] · Pricing · [Official source](https://docs.replit.com/updates/2025/11/26/changelog) · from [[Releases/Replit/replit-2025-11-26-2025-11-26-b469983e|Replit updates — 2025-11-26]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -102,7 +104,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

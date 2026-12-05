@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: launch
-machine_hash: 9ae2ed03b0936516894e3e370241955ba8385447a563816a55e098a1bca75375
+machine_hash: d7f0f49afecad0accf3adb210e5a42d6287a4394aec00200cbcf635d2ada8ea3
 product: elevenlabs
 product_name: ElevenLabs
 record:
@@ -79,6 +79,8 @@ type: change
 # JavaScript SDK
 
 **ElevenLabs** · 2026-09-14 · [[Themes/model-support|Model Support]] · Launch · [Official source](https://elevenlabs.io/docs/changelog/2026/9/14) · from [[Releases/ElevenLabs/elevenlabs-2026-09-14-2026-09-14-583c2a71|ElevenLabs updates — 2026-09-14]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -90,10 +92,9 @@ type: change
 <!-- chronolog:begin region="context" -->
 ## Also in this release
 
-- [[Changes/ElevenLabs/2026-09-14-sdk-releases|SDK releases]] · Apps and Integrations
 - [[Changes/ElevenLabs/2026-09-14-packages|Packages]] · Voice and Audio
 - [[Changes/ElevenLabs/2026-09-14-elevenagents|ElevenAgents]] · Agent Mode
-- [[Changes/ElevenLabs/2026-09-14-ios-sdk|iOS SDK]] · Mobile and Desktop
+- [[Changes/ElevenLabs/2026-09-14-ios-sdk|iOS SDK]] · Agent Mode
 - [[Changes/ElevenLabs/2026-09-14-python-sdk|Python SDK]] · Model Support
 - [[Changes/ElevenLabs/2026-09-14-elevenagents-bdb11f|ElevenAgents]] · Voice and Audio
 - [[Changes/ElevenLabs/2026-09-14-music|Music]] · Multimodal Input
@@ -111,7 +112,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: bc55401d7c8c8fde97e9be45f39a2267d15056286ebf3fa68e7e1ae67586405d
+machine_hash: 51447287b466edfef351504922e08311d0bbf0c9a9d31a910d7e36fa6010a19d
 product: anythingllm
 product_name: AnythingLLM
 record:
@@ -59,6 +59,8 @@ type: change
 # Enable the ability to disable the chat history UI
 
 **AnythingLLM** · 2024-10-25 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://github.com/Mintplex-Labs/anything-llm/releases/tag/v1.2.4) · from [[Releases/AnythingLLM/anythingllm-2024-10-25-v1-2-4-github-181834184-b555cfa2|AnythingLLM Docker v1.2.4]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,7 +89,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

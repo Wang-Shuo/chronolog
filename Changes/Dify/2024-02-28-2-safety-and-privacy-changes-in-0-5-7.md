@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 3fdfc8d415c3230894cd98b8821519393170994687aaa945900cdf3e0cccb4e5
+machine_hash: 02cd9d14e95cdf09aaa5053d13a4520a28a71dbeaddd630173234aa310c1b69f
 product: dify
 product_name: Dify
 record:
@@ -45,12 +45,12 @@ record:
   title: 2 Safety and Privacy changes in 0.5.7
   type: change
 related_changes:
-- '[[Changes/Descript/2023-12-05-ai-speaker-authorization-has-been-simplified-so-you-can-upload-a-consent-stateme|AI
-  Speaker authorization has been simplified, so you can Upload a consent statement…]]'
-- '[[Changes/Gemini/2023-12-18-expanding-bard-extensions-to-new-languages|Expanding
-  Bard Extensions to new languages]]'
+- '[[Changes/ChatGPT/2024-01-10-we-re-launching-a-new-chatgpt-plan-for-teams-of-all-sizes-which-provides-a-secur-c68432|Use
+  ChatGPT alongside your team]]'
 - '[[Changes/Raycast/2024-01-10-grabbing-your-text-selection-is-now-faster-when-accessibility-permission-is-enab|Grabbing
   your text selection is now faster when accessibility permission is enabled]]'
+- '[[Changes/Descript/2024-02-05-quick-recorder-gets-a-major-upgrade-on-macos|Quick
+  Recorder gets a major upgrade on MacOS]]'
 source_release: '[[Releases/Dify/dify-2024-02-28-0-5-7-github-143968174-dc5f7626|dify-2024-02-28-0-5-7-github-143968174-dc5f7626]]'
 source_type: github_releases
 theme: safety-privacy
@@ -62,6 +62,8 @@ type: change
 # 2 Safety and Privacy changes in 0.5.7
 
 **Dify** · 2024-02-28 · [[Themes/safety-privacy|Safety and Privacy]] · Digest · [Official source](https://github.com/langgenius/dify/releases/tag/0.5.7) · from [[Releases/Dify/dify-2024-02-28-0-5-7-github-143968174-dc5f7626|v0.5.7]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,14 +89,14 @@ Source: https://github.com/langgenius/dify/releases/tag/0.5.7
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Safety and Privacy
 
-- Earlier: 2024-01-10 · Raycast · [[Changes/Raycast/2024-01-10-grabbing-your-text-selection-is-now-faster-when-accessibility-permission-is-enab|Grabbing your text selection is now faster when accessibility permission is enabled]]
+- Earlier: 2024-02-05 · Descript · [[Changes/Descript/2024-02-05-quick-recorder-gets-a-major-upgrade-on-macos|Quick Recorder gets a major upgrade on MacOS]]
 - Later: 2024-03-13 · Superwhisper · [[Changes/Superwhisper/2024-03-13-if-user-has-completed-onboarding-do-not-continue-prompting-for-accessiblity-perm|If user has completed onboarding, do not continue prompting for accessiblity permission]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

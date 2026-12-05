@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: de087979d89b0a453982a82d118bdc67e9a99b367aa8767c8793657d967d380a
+machine_hash: 04c1ac81c5545dcc9de4e4d9aeb1104cbefd896b6dd6ab20cdd8fc521d733d48
 product: suno
 product_name: Suno
 record:
@@ -54,12 +54,12 @@ record:
   title: Real writing environment
   type: change
 related_changes:
-- '[[Changes/Raycast/2026-07-09-2-interface-experience-changes-in-raycast-macos-0-68|2
-  Interface Experience changes in Raycast macos 0.68]]'
 - '[[Changes/Raycast/2026-07-09-you-can-now-edit-any-message-you-ve-sent-in-ai-chat-just-hit-the-edit-button-use-a64a2e|Edit
   any message you''ve sent in AI Chat]]'
 - '[[Changes/Raycast/2026-07-09-ai-chat-edit-previously-sent-messages-via-the-edit-button-hotkey-or-by-pressing|AI
   Chat : Edit previously sent messages via the edit button, hotkey, or by pressing…]]'
+- '[[Changes/Raycast/2026-07-09-root-search-removed-tab-to-browse-on-file-search-items-to-improve-consistency-ar-fe8486|Root
+  Search : Removed Tab to browse on file search items to improve consistency…]]'
 source_release: '[[Releases/Suno/suno-2026-07-09-e-lyrics-improvements-on-web-46f49770|suno-2026-07-09-e-lyrics-improvements-on-web-46f49770]]'
 source_type: suno_changelog
 theme: interface-experience
@@ -71,6 +71,8 @@ type: change
 # Real writing environment
 
 **Suno** · 2026-07-09 · [[Themes/interface-experience|Interface Experience]] · Launch · [Official source](https://suno.com/release-notes/lyrics-improvements-on-web) · from [[Releases/Suno/suno-2026-07-09-e-lyrics-improvements-on-web-46f49770|Lyrics improvements on Web]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -84,7 +86,7 @@ type: change
 <!-- chronolog:begin region="context" -->
 ## Also in this release
 
-- [[Changes/Suno/2026-07-09-nothing-gets-lost|Nothing gets lost]] · Music Generation
+- [[Changes/Suno/2026-07-09-nothing-gets-lost|Nothing gets lost]] · Editor Experience
 - [[Changes/Suno/2026-07-09-more-creative-control|More creative control]] · Music Generation
 - [[Changes/Suno/2026-07-09-we-ve-redesigned-lyrics-so-that-it-s-even-easier-to-draft-and-iterate|We've redesigned lyrics so that it's even easier to draft and iterate]] · Music Generation
 <!-- chronolog:end -->
@@ -92,14 +94,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Interface Experience
 
-- Earlier: 2026-07-09 · Raycast · [[Changes/Raycast/2026-07-09-ai-chat-edit-previously-sent-messages-via-the-edit-button-hotkey-or-by-pressing|AI Chat : Edit previously sent messages via the edit button, hotkey, or by pressing…]]
+- Earlier: 2026-07-09 · Raycast · [[Changes/Raycast/2026-07-09-root-search-removed-tab-to-browse-on-file-search-items-to-improve-consistency-ar-fe8486|Root Search : Removed Tab to browse on file search items to improve consistency…]]
 - Later: 2026-07-10 · Cursor · [[Changes/Cursor/2026-07-10-conversation-search-454cae|Conversation search]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

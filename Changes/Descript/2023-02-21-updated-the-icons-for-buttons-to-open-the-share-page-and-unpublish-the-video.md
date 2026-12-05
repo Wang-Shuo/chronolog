@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 4bbce8e56e7c8b3f87caf77837d799e2ae27cb69af128bbbd6af23c89f33bcba
+machine_hash: bd8832c8d11b9a811aed9c369caeda0e423f9e37127357d014d4ce411b7ce5d8
 product: descript
 product_name: Descript
 record:
@@ -60,6 +60,8 @@ type: change
 # Updated the icons for buttons to open the share page and unpublish the video
 
 **Descript** · 2023-02-21 · [[Themes/multimodal|Multimodal Input]] · [Official source](https://feedback.descript.com/changelog/version-58-release) · from [[Releases/Descript/descript-2023-02-21-63f548b5edfa71375d3f58e1-41e64e91|Version 58 Release]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -91,7 +93,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -1,23 +1,23 @@
 ---
 card_id: descript-2023-01-23-6e8d43
 date: '2023-01-23'
-description: 'Descript · 2023-01-23 · Voice and Audio: Moved how you enable audio-only
+description: 'Descript · 2023-01-23 · Interface Experience: Moved how you enable audio-only
   multitrack recording. The Recorder previously had a `+` button to add and assign…'
 diffusion:
-  first_in_tracked: '[[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support
-    for Inline Notes]]'
+  first_in_tracked: '[[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed
+    Sidebar]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 1659
+  lag_days: 1380
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
-  theme: voice
+  theme: interface-experience
   tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: fe349d7952a373cc18843288952b3831351fe732de3d8ec046e1829553191d1b
+machine_hash: b242ab1fdb9494a98cae9ee740a994bdd1706cfb360cd446c80dc831c712ec20
 product: descript
 product_name: Descript
 record:
@@ -46,19 +46,27 @@ record:
   slug: moved-how-you-enable-audio-only-multitrack-recording-the-recorder-previously-had
   source_release: descript-2023-01-23-63cef435b90bf20af9838137-7aa64b2a
   source_type: canny_changelog
-  theme: voice
+  theme: interface-experience
+  theme_resolution: evidence-bound-semantic-review-v1
+  theme_review:
+    rationale: Recording controls move to Settings; this changes how an existing recording
+      option is accessed.
+    reviewed_on: '2026-11-10'
+    reviewer: Codex · archived-evidence semantic review
+    source_sha256: 3551c81b619385023f15bb1e8290a66c2ffb0602bfa5fece6ebe1b61ad1b3b54
+    theme: interface-experience
   title: Moved how you enable audio-only multitrack recording
   type: change
 related_changes:
-- '[[Changes/Descript/2022-03-21-today-s-release-make-big-improvements-to-some-of-the-foundational-aspects-of-des|Today''s
-  release make big improvements to some of the foundational aspects…]]'
-- '[[Changes/Synthesia/2022-04-21-the-screen-recorder-just-got-better-the-script-will-automatically-begin-playing|Screen
-  Recorder update]]'
-- '[[Changes/Descript/2022-12-19-audio-only-share-page-now-centers-the-transcripts-and-focuses-audio-playback-con|Audio-only
-  Share page: Now centers the transcripts and focuses audio playback…]]'
+- '[[Changes/ChatGPT/2023-01-09-stop-generating-based-on-your-feedback-we-ve-added-the-ability-to-stop-generatin|Stop
+  generating: Based on your feedback, we''ve added the ability to stop generating…]]'
+- '[[Changes/Raycast/2023-01-18-bottom-left-menu-you-can-now-click-on-the-name-of-any-command-in-the-bottom-left|Bottom-left
+  menu : You can now click on the name of any command in the bottom-left…]]'
+- '[[Changes/Descript/2023-01-23-made-it-easier-to-apply-changes-from-one-scene-to-all-scenes-that-a-layer-spans|Made
+  it easier to apply changes from one scene to all scenes that a layer spans]]'
 source_release: '[[Releases/Descript/descript-2023-01-23-63cef435b90bf20af9838137-7aa64b2a|descript-2023-01-23-63cef435b90bf20af9838137-7aa64b2a]]'
 source_type: canny_changelog
-theme: voice
+theme: interface-experience
 title: Moved how you enable audio-only multitrack recording
 type: change
 ---
@@ -66,7 +74,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # Moved how you enable audio-only multitrack recording
 
-**Descript** · 2023-01-23 · [[Themes/voice|Voice and Audio]] · [Official source](https://feedback.descript.com/changelog/version-56-release) · from [[Releases/Descript/descript-2023-01-23-63cef435b90bf20af9838137-7aa64b2a|Version 56 Release]]
+**Descript** · 2023-01-23 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://feedback.descript.com/changelog/version-56-release) · from [[Releases/Descript/descript-2023-01-23-63cef435b90bf20af9838137-7aa64b2a|Version 56 Release]]
+
+Theme classification reviewed: 2026-11-10 · Codex · archived-evidence semantic review. This is not a capability launch-date review.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -85,16 +95,16 @@ type: change
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Voice and Audio
+## Nearby in Interface Experience
 
-- Earlier: 2022-12-19 · Descript · [[Changes/Descript/2022-12-19-audio-only-share-page-now-centers-the-transcripts-and-focuses-audio-playback-con|Audio-only Share page: Now centers the transcripts and focuses audio playback…]]
-- Later: 2023-02-06 · Descript · [[Changes/Descript/2023-02-06-moved-the-button-for-switching-between-audio-only-and-video-compositions-https-h|Moved the button for switching between audio-only and video…]]
+- Earlier: 2023-01-18 · Raycast · [[Changes/Raycast/2023-01-18-bottom-left-menu-you-can-now-click-on-the-name-of-any-command-in-the-bottom-left|Bottom-left menu : You can now click on the name of any command in the bottom-left…]]
+- Later: 2023-02-06 · Descript · [[Changes/Descript/2023-02-06-the-jump-to-markers-menu-is-now-on-the-top-right-of-the-script-when-you-add-mark|The "Jump to markers" menu is now on the top right of the Script when you add…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

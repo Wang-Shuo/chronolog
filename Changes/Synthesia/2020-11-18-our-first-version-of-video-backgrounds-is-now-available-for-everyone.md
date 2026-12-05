@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 5254b32dc9d6ecdb914ffb6cf1f0e965f111c15a948963847c10fc2b5ff29d04
+machine_hash: fc9865d76a22d244c79c319c9a1c3787cada67aca2e1dd18254731c717ff15da
 product: synthesia
 product_name: Synthesia
 record:
@@ -59,6 +59,8 @@ type: change
 # Try video backgrounds!
 
 **Synthesia** · 2020-11-18 · [[Themes/multimodal|Multimodal Input]] · Launch · [Official source](https://www.synthesia.io/updates/try-video-backgrounds) · from [[Releases/Synthesia/synthesia-2020-11-18-https-www-synthesia-io-updates-try-video-backgrounds-3a6cdb11|Try video backgrounds!]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -81,7 +83,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

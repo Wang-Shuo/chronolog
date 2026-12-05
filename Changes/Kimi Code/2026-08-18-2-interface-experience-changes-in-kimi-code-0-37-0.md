@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 1b6a383842dad23b195abaae2d25ad9a0d3d2eb1ef11531cd8dd47478993b06f
+machine_hash: c0516064a531e91035a542975b6b1e78e7d0c2bc02ce616e9353f70d9bcc8fa4
 product: kimi-code
 product_name: Kimi Code
 record:
@@ -46,10 +46,10 @@ record:
   title: 2 Interface Experience changes in Kimi Code 0.37.0
   type: change
 related_changes:
-- '[[Changes/v0/2026-08-14-4-interface-experience-changes-in-a-redesigned-sidebar-a-richer|4
-  Interface Experience changes in A redesigned sidebar, a richer…]]'
 - '[[Changes/Claude Code/2026-08-17-3-interface-experience-changes-in-v2-1-234|3 Interface
   Experience changes in v2.1.234]]'
+- '[[Changes/Lovable/2026-08-17-copy-a-project-link-in-the-mobile-and-desktop-apps|Copy
+  a project link in the mobile and desktop apps]]'
 - '[[Changes/Codex CLI/2026-08-18-13-interface-experience-changes-in-rust-v0-148-0|13
   Interface Experience changes in rust-v0.148.0]]'
 source_release: '[[Releases/Kimi Code/kimi-code-2026-08-18-0-37-0-94e3b7dd|kimi-code-2026-08-18-0-37-0-94e3b7dd]]'
@@ -63,6 +63,8 @@ type: change
 # 2 Interface Experience changes in Kimi Code 0.37.0
 
 **Kimi Code** · 2026-08-18 · [[Themes/interface-experience|Interface Experience]] · Digest · [Official source](https://github.com/MoonshotAI/kimi-code/blob/main/docs/en/release-notes/changelog.md) · from [[Releases/Kimi Code/kimi-code-2026-08-18-0-37-0-94e3b7dd|Kimi Code 0.37.0 (2026-08-18)]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -93,7 +95,7 @@ Source: https://github.com/MoonshotAI/kimi-code/blob/main/docs/en/release-notes/
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

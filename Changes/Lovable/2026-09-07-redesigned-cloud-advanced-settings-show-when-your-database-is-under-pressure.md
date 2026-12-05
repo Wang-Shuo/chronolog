@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: b4d022c57605be3f1313e3460a6b112b059fd972e265e3ab1ebc5a2fb879d3bf
+machine_hash: 9cacf5f46dc505bc7ce49ce848bbcaf771a13cdb9f1fac649de7ef2c3a8f1b70
 product: lovable
 product_name: Lovable
 record:
@@ -79,6 +79,8 @@ type: change
 # Redesigned Cloud Advanced settings show when your database is under pressure
 
 **Lovable** · 2026-09-07 · [[Themes/reliability-performance|Reliability and Performance]] · Launch · [Official source](https://docs.lovable.dev/changelog) · from [[Releases/Lovable/lovable-2026-09-07-2026-09-07-cf030a1d|Lovable updates — 2026-09-07]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -107,7 +109,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

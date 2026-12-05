@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: c48b3488f118f06399481cad146f4246a2cce38f2575237a64c74faaa6e79701
+machine_hash: b17fddf4d1e0b25fefc1626edb24eb599aa25bc0e71c3bbcb5d394201833fdad
 product: replit
 product_name: Replit
 record:
@@ -61,6 +61,8 @@ type: change
 # Connect more MCP servers
 
 **Replit** · 2026-07-31 · [[Themes/apps-integrations|Apps and Integrations]] · Launch · [Official source](https://docs.replit.com/updates/2026/07/31/changelog) · from [[Releases/Replit/replit-2026-07-31-2026-07-31-9665255c|Replit updates — 2026-07-31]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -74,7 +76,6 @@ type: change
 
 - [[Changes/Replit/2026-07-31-teams-and-enterprise|Teams and Enterprise]] · Enterprise and Administration
 - [[Changes/Replit/2026-07-31-billing|Billing]] · Pricing Model
-- [[Changes/Replit/2026-07-31-agent|Agent]] · Agent Mode
 - [[Changes/Replit/2026-07-31-stay-signed-in-longer|Stay signed in longer]] · Enterprise and Administration
 - [[Changes/Replit/2026-07-31-a-rebuilt-usage-page|A rebuilt usage page]] · Projects and Workspaces
 - [[Changes/Replit/2026-07-31-choose-agent-s-primary-model|Choose Agent's primary model]] · Model Support
@@ -90,7 +91,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

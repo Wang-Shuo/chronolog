@@ -19,7 +19,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 9e046d19dd83fe1c35f34b0db4cea17c3327fb841f744531439b23211fd7eab0
+machine_hash: dbcce279d1bc69792ccc5d581a9e8ba1d57206c82c3e72eb90b89445a6306913
 product: v0
 product_name: v0
 record:
@@ -62,6 +62,8 @@ type: change
 # Open in v0 and Git deployment lookups prompt for SAML re-authentication instead…
 
 **v0** · 2026-07-31 · [[Themes/account-access|Account and Access]] · [Official source](https://v0.app/changelog#2026-07-31) · from [[Releases/v0/v0-2026-07-31-2026-07-31-9665255c|Claude Opus 5, direct Figma inspection, and composer prompt history]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -90,7 +92,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

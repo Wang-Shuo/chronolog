@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 6c92a999db0d9526dbc12c3ee3655b5d279175c8e8c843a782e0b4e930365811
+machine_hash: 38f09e6be6ad984dfc520bcf3b721fec1808eb76d70a9b714ccf5b041b6056a4
 product: lovable
 product_name: Lovable
 record:
@@ -58,6 +58,8 @@ type: change
 # Reconnecting orgs with invalid tokens is now seamless
 
 **Lovable** · 2025-08-11 · [[Themes/context-window|Context Window]] · [Official source](https://docs.lovable.dev/changelog) · from [[Releases/Lovable/lovable-2025-08-11-2025-08-11-96795da2|Lovable updates — 2025-08-11]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -69,7 +71,7 @@ type: change
 <!-- chronolog:begin region="context" -->
 ## Also in this release
 
-- [[Changes/Lovable/2025-08-11-lovable-business-plan|Lovable Business plan]] · Enterprise and Administration
+- [[Changes/Lovable/2025-08-11-lovable-business-plan|Lovable Business plan]] · Safety and Privacy
 - [[Changes/Lovable/2025-08-11-project-invites-workflow|Project invites workflow]] · Collaboration
 - [[Changes/Lovable/2025-08-11-real-time-analytics-on-your-lovable-apps|Real-time analytics on your Lovable apps]] · Apps and Integrations
 - [[Changes/Lovable/2025-08-11-visual-edits-v2|Visual edits v2]] · Reliability and Performance
@@ -92,7 +94,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

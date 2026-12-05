@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 5dd11e912bd2befe4363644992ed1f7c85f6b53ee96d49a5b95ea0789fcd463f
+machine_hash: 8a4f02a48facebfbd9f95135060e2e3c9be2601b449c482c650cd1408bd00a56
 product: raycast
 product_name: Raycast
 record:
@@ -56,8 +56,7 @@ record:
     music…'
   type: change
 related_changes:
-- '[[Changes/Superwhisper/2024-06-06-new-super-mode-experimental-still-see-launch-video|New
-  Super mode (experimental still - see launch video)]]'
+- '[[Changes/Descript/2024-06-04-media|Media]]'
 - '[[Changes/Raycast/2024-06-19-calendar-you-can-now-join-facetime-and-chorus-ai-video-meetings-right-from-rayca|Calendar:
   You can now join FaceTime and chorus.ai video meetings right from Raycast]]'
 - '[[Changes/Runway/2024-07-01-gen-3-alpha-is-the-first-of-an-upcoming-series-of-models-trained-by-runway-on-a|Gen-3
@@ -74,6 +73,8 @@ type: change
 # Auto Quit: Apps will not be automatically terminated while actively playing music…
 
 **Raycast** · 2024-07-31 · [[Themes/multimodal|Multimodal Input]] · [Official source](https://www.raycast.com/changelog/macos-v1/1-80-0) · from [[Releases/Raycast/raycast-2024-07-31-macos-v1-1-80-0-388d8b70|Raycast macos-v1 1.80.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -101,7 +102,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

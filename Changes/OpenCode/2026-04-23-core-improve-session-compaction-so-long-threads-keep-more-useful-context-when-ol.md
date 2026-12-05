@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 2b8ade4f7cdabf7782d3c21c58ee3c0591615f51136166d8d57aa1e19d49742b
+machine_hash: 6bb1ec5308d224d7bc90396b91efa0003afc395574eaf0d51c66173758dd76d7
 product: opencode
 product_name: OpenCode
 record:
@@ -61,6 +61,8 @@ type: change
 # Core Improve session compaction so long threads keep more useful context when older…
 
 **OpenCode** · 2026-04-23 · [[Themes/context-window|Context Window]] · [Official source](https://opencode.ai/changelog/v1.14.22) · from [[Releases/OpenCode/opencode-2026-04-23-v1-14-22-f8578b78|v1.14.22 + 1]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -90,7 +92,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

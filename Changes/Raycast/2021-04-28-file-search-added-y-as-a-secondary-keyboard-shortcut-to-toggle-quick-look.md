@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: eea87c5a4ba3899d952f5452ffccf5f9bca76e7ad61a3bf14026cefab8494fca
+machine_hash: 69c56ce3adf917091a0fa0f7e47c033191256eb106c39d6d00241bcb571fe157
 product: raycast
 product_name: Raycast
 record:
@@ -43,11 +43,12 @@ record:
     Look'
   type: change
 related_changes:
-- '[[Changes/Raycast/2021-04-06-quick-selection|Quick selection]]'
-- '[[Changes/Raycast/2021-04-06-script-commands-enable-selection-of-hidden-directories|Script
-  Commands: Enable selection of hidden directories]]'
-- '[[Changes/Raycast/2021-04-13-3-interface-experience-changes-in-raycast-macos-v1-1-12-0|3
-  Interface Experience changes in Raycast macos-v1 1.12.0]]'
+- '[[Changes/Raycast/2021-04-13-root-search-apps-that-do-not-have-a-bundle-identifier-are-now-listed-in-search-r|Root
+  Search : Apps that do not have a "bundle identifier" are now listed in search results]]'
+- '[[Changes/Raycast/2021-04-28-root-search-when-you-have-multiple-apps-with-the-same-name-in-different-paths-we|Root
+  Search : When you have multiple apps with the same name in different paths, we…]]'
+- '[[Changes/Raycast/2021-04-28-root-search-added-ability-to-hide-individual-applications-in-preferences-extensi|Root
+  Search : Added ability to hide individual applications in Preferences…]]'
 source_release: '[[Releases/Raycast/raycast-2021-04-28-macos-v1-1-13-0-2d9603b7|raycast-2021-04-28-macos-v1-1-13-0-2d9603b7]]'
 source_type: raycast_changelog
 theme: interface-experience
@@ -59,6 +60,8 @@ type: change
 # File Search : Added ⌘ Y as a secondary keyboard shortcut to toggle Quick Look
 
 **Raycast** · 2021-04-28 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://www.raycast.com/changelog/macos-v1/1-13-0) · from [[Releases/Raycast/raycast-2021-04-28-macos-v1-1-13-0-2d9603b7|Raycast macos-v1 1.13.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -70,22 +73,22 @@ type: change
 <!-- chronolog:begin region="context" -->
 ## Also in this release
 
-- [[Changes/Raycast/2021-04-28-root-search-when-you-have-multiple-apps-with-the-same-name-in-different-paths-we|Root Search : When you have multiple apps with the same name in different paths, we…]] · Context Window
-- [[Changes/Raycast/2021-04-28-root-search-added-ability-to-hide-individual-applications-in-preferences-extensi|Root Search : Added ability to hide individual applications in Preferences…]] · Apps and Integrations
+- [[Changes/Raycast/2021-04-28-root-search-when-you-have-multiple-apps-with-the-same-name-in-different-paths-we|Root Search : When you have multiple apps with the same name in different paths, we…]] · Interface Experience
+- [[Changes/Raycast/2021-04-28-root-search-added-ability-to-hide-individual-applications-in-preferences-extensi|Root Search : Added ability to hide individual applications in Preferences…]] · Interface Experience
 - [[Changes/Raycast/2021-04-28-7-other-changes-in-raycast-macos-v1-1-13-0|7 other changes in Raycast macos-v1 1.13.0]] · Other changes
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Interface Experience
 
-- Earlier: 2021-04-13 · Raycast · [[Changes/Raycast/2021-04-13-3-interface-experience-changes-in-raycast-macos-v1-1-12-0|3 Interface Experience changes in Raycast macos-v1 1.12.0]]
+- Earlier: 2021-04-13 · Raycast · [[Changes/Raycast/2021-04-13-root-search-apps-that-do-not-have-a-bundle-identifier-are-now-listed-in-search-r|Root Search : Apps that do not have a "bundle identifier" are now listed in search results]]
 - Later: 2021-05-12 · Raycast · [[Changes/Raycast/2021-05-12-hotkey-recorder-it-s-now-possible-to-use-hotkeys-previously-reported-as-used-by|Hotkey Recorder : It's now possible to use hotkeys previously reported as used…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

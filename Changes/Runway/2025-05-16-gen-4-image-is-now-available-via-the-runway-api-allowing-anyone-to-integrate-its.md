@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: e77467bc17b7d09c1d2877ef7c2d12226a254470ed7d55f893c413736ce324db
+machine_hash: 03fdbaf818d16ac9a7ce3acdc040aa70d91fc1f2dc9a442ca14424aa61be5cd2
 product: runway
 product_name: Runway
 record:
@@ -61,6 +61,8 @@ type: change
 # Gen-4 Image in Runway API
 
 **Runway** · 2025-05-16 · [[Themes/multimodal|Multimodal Input]] · Launch · [Official source](https://runway.com/changelog) · from [[Releases/Runway/runway-2025-05-16-2025-05-16-gen-4-image-in-runway-api-eb54955c|Gen-4 Image in Runway API]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -83,7 +85,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

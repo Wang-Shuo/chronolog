@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 564aeda3b653c3d0504444bf570baf2160582675d512784b2da1b55990023399
+machine_hash: 8d8008cd346a2d071f6c3e8ee07313f783e0d8cb641bab7bf3a0ffacca4af64b
 product: chatgpt
 product_name: ChatGPT
 record:
@@ -45,10 +45,9 @@ record:
     losing…'
   type: change
 related_changes:
-- '[[Changes/Cursor/2025-09-12-1-6-27-native-menu-notification-badge|1.6.27: Native
-  menu notification badge]]'
 - '[[Changes/Codex CLI/2025-09-15-5-interface-experience-changes-in-rust-v0-36-0|5
   Interface Experience changes in rust-v0.36.0]]'
+- '[[Changes/Raycast/2025-09-15-macos-tahoe-ready|macOS Tahoe Ready]]'
 - '[[Changes/Raycast/2025-09-15-ai-chat-window-can-now-be-made-full-screen-again|AI
   Chat: Window can now be made full-screen again]]'
 source_release: '[[Releases/ChatGPT/chatgpt-2025-09-16-improvements-to-search-in-chatgpt-2ec68690|chatgpt-2025-09-16-improvements-to-search-in-chatgpt-2ec68690]]'
@@ -62,6 +61,8 @@ type: change
 # Formatting: Answers are better formatted for quick understanding without losing…
 
 **ChatGPT** · 2025-09-16 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://help.openai.com/en/articles/6825453-chatgpt-release-notes#improvements-to-search-in-chatgpt) · from [[Releases/ChatGPT/chatgpt-2025-09-16-improvements-to-search-in-chatgpt-2ec68690|Improvements to search in ChatGPT]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -88,7 +89,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

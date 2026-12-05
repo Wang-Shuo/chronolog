@@ -1,23 +1,24 @@
 ---
 card_id: deepseek-api-2026-09-10-efa903
 date: '2026-09-10'
-description: 'DeepSeek API · 2026-09-10 · Multimodal Input: Today, we officially release
-  the DeepSeek-V4.1-Flash model. It is the smallest model in our new architecture…'
+description: 'DeepSeek API · 2026-09-10 · Model Support: Today, we officially release
+  the DeepSeek-V4.1-Flash model. It is the smallest model in our new architecture
+  family…'
 diffusion:
-  first_in_tracked: '[[Changes/Descript/2018-11-16-descript-now-supports-video|Video
-    Playback]]'
+  first_in_tracked: '[[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We
+    made more improvements to the ChatGPT model!]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 2855
+  lag_days: 1340
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
-  theme: multimodal
+  theme: model-support
   tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: b4407acd7747ecc7d7bb9e54a00726827048b36e0f8c0655ceffd26fe6b85c0b
+machine_hash: 1f5eaec455af7f3003ba2dd454148e1aebb111814a2a651024ac8877ab76ddb6
 product: deepseek-api
 product_name: DeepSeek API
 record:
@@ -101,32 +102,27 @@ record:
   slug: deepseek-v4-1-flash-release
   source_release: deepseek-api-2026-09-10-2026-09-10-3c3f563a
   source_type: deepseek_changelog
-  theme: multimodal
-  theme_matches:
-  - matched_terms:
-    - multimodal
-    score: 110
-    theme: multimodal
-  - matched_terms:
-    - model
-    - models
-    score: 100
+  theme: model-support
+  theme_resolution: evidence-bound-semantic-review-v1
+  theme_review:
+    rationale: A named model version is released; modalities and benchmarks describe
+      its capabilities.
+    reviewed_on: '2026-11-10'
+    reviewer: Codex · archived-evidence semantic review
+    source_sha256: 4aa228605ebed1d0d83f4bda6acd73a38930ff773ec73808db1e60bf0a69b717
     theme: model-support
-  - matched_terms:
-    - faster
-    score: 50
-    theme: reliability-performance
-  theme_resolution: manual-semantic-rule-v1
   title: DeepSeek-V4.1-Flash Release
   type: change
 related_changes:
-- '[[Changes/HeyGen/2026-09-04-in-ai-studio|In AI Studio]]'
-- '[[Changes/Krea/2026-09-07-realtime-director|Realtime Director]]'
-- '[[Changes/OpenClaw/2026-09-08-provider-adapters-preserve-initial-anthropic-text-and-thinking-keep-images-with|Provider
-  adapters preserve initial Anthropic text and thinking, keep images…]]'
+- '[[Changes/Suno/2026-09-09-the-v6-family-of-models-enables-new-possibilities|The
+  v6 family of models enables new possibilities]]'
+- '[[Changes/Suno/2026-09-09-introducing-the-v6-family-of-music-models|Introducing
+  the v6 family of music models]]'
+- '[[Changes/Claude Code/2026-09-10-2-model-support-changes-in-v2-1-268|2 Model Support
+  changes in v2.1.268]]'
 source_release: '[[Releases/DeepSeek API/deepseek-api-2026-09-10-2026-09-10-3c3f563a|deepseek-api-2026-09-10-2026-09-10-3c3f563a]]'
 source_type: deepseek_changelog
-theme: multimodal
+theme: model-support
 title: DeepSeek-V4.1-Flash Release
 type: change
 ---
@@ -134,7 +130,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # DeepSeek-V4.1-Flash Release
 
-**DeepSeek API** · 2026-09-10 · [[Themes/multimodal|Multimodal Input]] · Launch · [Official source](https://api-docs.deepseek.com/updates/#date-2026-09-10) · from [[Releases/DeepSeek API/deepseek-api-2026-09-10-2026-09-10-3c3f563a|DeepSeek API updates — 2026-09-10]]
+**DeepSeek API** · 2026-09-10 · [[Themes/model-support|Model Support]] · Launch · [Official source](https://api-docs.deepseek.com/updates/#date-2026-09-10) · from [[Releases/DeepSeek API/deepseek-api-2026-09-10-2026-09-10-3c3f563a|DeepSeek API updates — 2026-09-10]]
+
+Theme classification reviewed: 2026-11-10 · Codex · archived-evidence semantic review. This is not a capability launch-date review.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -196,16 +194,16 @@ type: change
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Multimodal Input
+## Nearby in Model Support
 
-- Earlier: 2026-09-08 · OpenClaw · [[Changes/OpenClaw/2026-09-08-provider-adapters-preserve-initial-anthropic-text-and-thinking-keep-images-with|Provider adapters preserve initial Anthropic text and thinking, keep images…]]
-- Later: 2026-09-10 · Dify · [[Changes/Dify/2026-09-10-3-multimodal-input-changes-in-1-17-1|3 Multimodal Input changes in 1.17.1]]
+- Earlier: 2026-09-10 · Claude Code · [[Changes/Claude Code/2026-09-10-2-model-support-changes-in-v2-1-268|2 Model Support changes in v2.1.268]]
+- Later: 2026-09-10 · Raycast · [[Changes/Raycast/2026-09-10-ai-models-are-now-grouped-more-consistently-by-provider-including-models-from-ve|AI: Models are now grouped more consistently by provider, including models…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

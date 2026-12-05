@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 4031001ea33cb98d5796f246a4ef2020112c430420ed94f38e51343a6adaa5aa
+machine_hash: 9f190ea57b8eb048e09b16bb51313fd91a6bb02fe9c11aaba25afe30203d3e95
 product: ollama
 product_name: Ollama
 record:
@@ -56,6 +56,8 @@ type: change
 # Ollama will now prefer dedicated GPUs over iGPUs when scheduling models
 
 **Ollama** · 2025-11-12 · [[Themes/model-support|Model Support]] · [Official source](https://github.com/ollama/ollama/releases/tag/v0.12.11) · from [[Releases/Ollama/ollama-2025-11-12-v0-12-11-github-261869775-b0fab570|v0.12.11]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -84,7 +86,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

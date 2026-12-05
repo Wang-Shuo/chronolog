@@ -7,7 +7,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 3ff15b86801f411d1d0ba63b14c4b1387fe9b5ced40ce5c455f26acd6a8a0c7b
+machine_hash: 10c42e74da2a97dfcbe56c9ee5ff3215ce5f622618a1376ef0af76e0cd30407b
 product: notion
 product_name: Notion
 record:
@@ -68,7 +68,7 @@ Source: https://www.notion.com/releases/2021-09-21
 - [[Changes/Notion/2021-09-21-pages-with-large-images-now-load-faster-on-mobile|Pages with large images now load faster on mobile]] · Reliability and Performance
 - [[Changes/Notion/2021-09-21-create-siri-shortcuts-to-your-notion-pages|Create Siri Shortcuts to your Notion pages]] · Mobile and Desktop
 - [[Changes/Notion/2021-09-21-better-comments|Better comments]] · Collaboration
-- [[Changes/Notion/2021-09-21-find-your-notion-pages-in-search-on-iphone-ipad|Find your Notion pages in Search on iPhone & iPad]] · Mobile and Desktop
+- [[Changes/Notion/2021-09-21-find-your-notion-pages-in-search-on-iphone-ipad|Find your Notion pages in Search on iPhone & iPad]] · Search and Browsing
 - [[Changes/Notion/2021-09-21-you-can-now-include-the-dynamic-mention-me-within-database-templates|Include the dynamic mention @me within database templates]] · Other changes
 <!-- chronolog:end -->
 

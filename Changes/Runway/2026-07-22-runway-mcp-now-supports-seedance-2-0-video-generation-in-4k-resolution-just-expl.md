@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: fb422d03fa2682526df6e1bcf6e3ef9713fcb806c6ba9bddb3dd710915a6c647
+machine_hash: 120174e4bbd2b3a6f97920027199e383773ad1ddb273fd7b0a0b1af72b8bcb90
 product: runway
 product_name: Runway
 record:
@@ -54,12 +54,12 @@ record:
   title: Seedance 2.0 4K
   type: change
 related_changes:
+- '[[Changes/Recraft/2026-07-01-we-ve-added-gemini-omni-flash-for-video-generation-in-recraft-studio-available-t|Recraft
+  adds Gemini Omni Flash for video generation in Recraft Studio]]'
 - '[[Changes/Runway/2026-07-09-studio-s-timeline-editor-now-lives-inside-agent-so-you-can-generate-assemble-ref|Timeline
   in Agent]]'
 - '[[Changes/OpenClaw/2026-07-13-after-one-generated-video-clip-is-ready-a-different-next-clip-can-start-immediat|After
   one generated video clip is ready, a different next clip can start immediately…]]'
-- '[[Changes/Runway/2026-07-21-two-new-lightweight-seedance-2-0-tiers-are-now-available-through-runway-mcp-seed|Seedance
-  2.0 Mini and Fast]]'
 source_release: '[[Releases/Runway/runway-2026-07-22-2026-07-22-seedance-2-0-4k-a80ed8dc|runway-2026-07-22-2026-07-22-seedance-2-0-4k-a80ed8dc]]'
 source_type: runway_changelog
 theme: video-generation
@@ -71,6 +71,8 @@ type: change
 # Seedance 2.0 4K
 
 **Runway** · 2026-07-22 · [[Themes/video-generation|Video Generation]] · [Official source](https://runway.com/changelog) · from [[Releases/Runway/runway-2026-07-22-2026-07-22-seedance-2-0-4k-a80ed8dc|Seedance 2.0 4K]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,14 +88,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Video Generation
 
-- Earlier: 2026-07-21 · Runway · [[Changes/Runway/2026-07-21-two-new-lightweight-seedance-2-0-tiers-are-now-available-through-runway-mcp-seed|Seedance 2.0 Mini and Fast]]
+- Earlier: 2026-07-13 · OpenClaw · [[Changes/OpenClaw/2026-07-13-after-one-generated-video-clip-is-ready-a-different-next-clip-can-start-immediat|After one generated video clip is ready, a different next clip can start immediately…]]
 - Later: 2026-07-23 · HeyGen · [[Changes/HeyGen/2026-07-23-the-agent-can-source-web-images-and-stock-or-generate-its-own-video-and-photos-a|The agent can source web images and stock, or generate its own video and photos…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-10-21 · Descript · [[Changes/Descript/2020-10-21-descript-now-supports-additional-video-editing-features-to-help-you-create-profe|Descript now supports additional video editing features to help you create…]]
+- Earliest classified record in the tracked set (unreviewed): 2020-10-21 · Descript · [[Changes/Descript/2020-10-21-descript-now-supports-additional-video-editing-features-to-help-you-create-profe|Descript now supports additional video editing features to help you create…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

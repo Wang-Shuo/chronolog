@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 634f4c5015210cf1844181fa223e860578e419ae99b99d0991a2d1a5bdccab0a
+machine_hash: 1f4fe4a5f9a77954373d1ae0c6e404ba86aa9a813fc91140e5e876d435218f17
 product: recraft
 product_name: Recraft
 record:
@@ -61,6 +61,8 @@ type: change
 # Generate raster images and vectors right in Figma, then refine them with Recraft…
 
 **Recraft** · 2026-04-17 · [[Themes/file-data|Files and Data]] · [Official source](https://feedback.recraft.ai/changelog/recraft-plugins) · from [[Releases/Recraft/recraft-2026-04-17-69ee8513e5a8c990192a4d03-4335e6de|Recraft Plugins ]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,7 +89,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-in-document-export-there-s-a-field-where-the-user-can-add-the-number-of-seconds|Timecode offset]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-in-document-export-there-s-a-field-where-the-user-can-add-the-number-of-seconds|Timecode offset]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

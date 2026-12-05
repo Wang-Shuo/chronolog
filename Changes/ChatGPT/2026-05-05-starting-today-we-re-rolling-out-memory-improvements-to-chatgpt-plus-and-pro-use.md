@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 23c9e42a555a220c89c5457740823405c991562c97e0ab07ac5bfe83384f64c6
+machine_hash: 8b2d02049e188bba8a2dc90095c0d5ca0300d0789f1605c2a091f7478fc712c1
 product: chatgpt
 product_name: ChatGPT
 record:
@@ -119,6 +119,8 @@ type: change
 # Memory sources and more personalized responses in ChatGPT
 
 **ChatGPT** · 2026-05-05 · [[Themes/memory|Memory and Personalization]] · [Official source](https://help.openai.com/en/articles/6825453-chatgpt-release-notes#memory-sources-and-more-personalized-responses-in-chatgpt) · from [[Releases/ChatGPT/chatgpt-2026-05-05-memory-sources-and-more-personalized-responses-in-chatgpt-67d43ddb|Memory sources and more personalized responses in ChatGPT]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -141,7 +143,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-20 · ChatGPT · [[Changes/ChatGPT/2023-07-20-we-re-starting-to-roll-out-custom-instructions-giving-you-more-control-over-chat-37833c|Custom instructions are rolling out in beta]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-20 · ChatGPT · [[Changes/ChatGPT/2023-07-20-we-re-starting-to-roll-out-custom-instructions-giving-you-more-control-over-chat-37833c|Custom instructions are rolling out in beta]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

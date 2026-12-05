@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 0887618a63faae14d15273e3c9f9dbdbd9554187ee7cf8dea8a2ad8ff14f21fc
+machine_hash: b83567e18d90e938818c6c96647f0ef08ab3c430df94f1114fbb657fde1bae65
 product: cline
 product_name: Cline
 record:
@@ -43,8 +43,7 @@ record:
   title: Skip reasoning_details on microwave model
   type: change
 related_changes:
-- '[[Changes/Recraft/2025-11-28-we-ve-added-a-new-external-model-flux-2-available-to-paid-subscribers-only|Recraft
-  adds a new external model — Flux 2]]'
+- '[[Changes/DeepSeek API/2025-12-01-deepseek-v3-2-speciale|DeepSeek-V3.2-Speciale]]'
 - '[[Changes/Superwhisper/2025-12-01-enterprise-organization-models-and-feature-gating|Enterprise
   organization models and feature gating]]'
 - '[[Changes/Cline/2025-12-02-4-model-support-changes-in-v3-39-0|4 Model Support changes
@@ -60,6 +59,8 @@ type: change
 # Skip reasoning_details on microwave model
 
 **Cline** · 2025-12-02 · [[Themes/model-support|Model Support]] · [Official source](https://github.com/cline/cline/releases/tag/v3.39.2) · from [[Releases/Cline/cline-2025-12-02-v3-39-2-github-266849692-f9610102|v3.39.2]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -85,7 +86,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

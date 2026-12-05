@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: b77889a5f271f5bc01ea82678c6aacb9fd3d9311abf8ad3cf32cf4bac816127c
+machine_hash: 422142fe52d3698b69b2ff36dc42dd2245e583a1d92be629367f5046adf8aecb
 product: aider
 product_name: Aider
 record:
@@ -59,6 +59,8 @@ type: change
 # Improvements to prompt cache chunking strategy
 
 **Aider** · 2024-09-21 · [[Themes/context-window|Context Window]] · [Official source](https://github.com/Aider-AI/aider/releases/tag/v0.57.0) · from [[Releases/Aider/aider-2024-09-21-v0-57-0-github-176248363-c44e2603|Aider v0.57.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,7 +88,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

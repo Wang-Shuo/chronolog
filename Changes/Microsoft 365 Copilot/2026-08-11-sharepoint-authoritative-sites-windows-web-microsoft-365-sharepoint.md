@@ -1,23 +1,23 @@
 ---
 card_id: microsoft-365-copilot-2026-08-11-b87a75
 date: '2026-08-11'
-description: 'Microsoft 365 Copilot · 2026-08-11 · Editor Experience: Authoritative
-  Sites feature empowers administrators to designate specific SharePoint sites as
-  official…'
+description: 'Microsoft 365 Copilot · 2026-08-11 · Search and Browsing: Authoritative
+  Sites feature empowers administrators to designate specific SharePoint sites as…'
 diffusion:
-  first_in_tracked: '[[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]'
+  first_in_tracked: '[[Changes/Descript/2020-05-28-added-ability-to-batch-delete-ignore-search-results|Added
+    ability to batch delete/ignore search results]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 2830
+  lag_days: 2266
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
-  theme: editor-experience
+  theme: search-browsing
   tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 112ce3888507876229f489b49d6a766c5bbbfb66e9c086025123785684515b5d
+machine_hash: 744726149b7f4b549b6a8df6d70b8615b8f73df3bf0c9640317f9dfad643d476
 product: microsoft-365-copilot
 product_name: Microsoft 365 Copilot
 record:
@@ -43,21 +43,20 @@ record:
   slug: sharepoint-authoritative-sites-windows-web-microsoft-365-sharepoint
   source_release: microsoft-365-copilot-2026-08-11-2026-08-11-f4ffa740
   source_type: m365_copilot_changelog
-  theme: editor-experience
-  theme_matches: []
-  theme_resolution: manual-semantic-rule-v1
+  theme: search-browsing
+  theme_resolution: semantic-boundary-review-v1
   title: 'SharePoint: Authoritative Sites [Windows, Web] (Microsoft 365 SharePoint)'
   type: change
 related_changes:
-- '[[Changes/GitHub Copilot CLI/2026-08-10-2-editor-experience-changes-in-v1-0-79|2
-  Editor Experience changes in v1.0.79]]'
-- '[[Changes/Cline/2026-08-11-remove-the-stale-double-check-completion-feature-tip|Remove
-  the stale "Double-Check Completion" feature tip]]'
-- '[[Changes/Microsoft 365 Copilot/2026-08-11-parallel-content-and-identity-crawl-improves-content-freshness-web-microsoft-365|Parallel
-  content and identity crawl improves content freshness…]]'
+- '[[Changes/Codex CLI/2026-07-29-2-search-and-browsing-changes-in-rust-v0-146-0|2
+  Search and Browsing changes in rust-v0.146.0]]'
+- '[[Changes/Codex CLI/2026-08-07-3-search-and-browsing-changes-in-rust-v0-147-0|3
+  Search and Browsing changes in rust-v0.147.0]]'
+- '[[Changes/GitHub Copilot CLI/2026-08-10-improve-teleported-subagent-tasks-navigation-with-nested-tree-browsing-current-a|Improve
+  teleported subagent /tasks navigation with nested tree browsing, current/all…]]'
 source_release: '[[Releases/Microsoft 365 Copilot/microsoft-365-copilot-2026-08-11-2026-08-11-f4ffa740|microsoft-365-copilot-2026-08-11-2026-08-11-f4ffa740]]'
 source_type: m365_copilot_changelog
-theme: editor-experience
+theme: search-browsing
 title: 'SharePoint: Authoritative Sites Windows, Web (Microsoft 365 SharePoint)'
 type: change
 ---
@@ -65,7 +64,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # SharePoint: Authoritative Sites [Windows, Web] (Microsoft 365 SharePoint)
 
-**Microsoft 365 Copilot** · 2026-08-11 · [[Themes/editor-experience|Editor Experience]] · Launch · [Official source](https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes#august-11-2026) · from [[Releases/Microsoft 365 Copilot/microsoft-365-copilot-2026-08-11-2026-08-11-f4ffa740|Microsoft 365 Copilot updates — 2026-08-11]]
+**Microsoft 365 Copilot** · 2026-08-11 · [[Themes/search-browsing|Search and Browsing]] · Launch · [Official source](https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes#august-11-2026) · from [[Releases/Microsoft 365 Copilot/microsoft-365-copilot-2026-08-11-2026-08-11-f4ffa740|Microsoft 365 Copilot updates — 2026-08-11]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -91,16 +92,16 @@ type: change
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Editor Experience
+## Nearby in Search and Browsing
 
-- Earlier: 2026-08-11 · Cline · [[Changes/Cline/2026-08-11-remove-the-stale-double-check-completion-feature-tip|Remove the stale "Double-Check Completion" feature tip]]
-- Later: 2026-08-13 · AnythingLLM · [[Changes/AnythingLLM/2026-08-13-this-flow-also-allows-image-attachments-for-edits-followups-or-combination-promp|This flow also allows image attachments for edits, followups, or combination prompts…]]
+- Earlier: 2026-08-10 · GitHub Copilot CLI · [[Changes/GitHub Copilot CLI/2026-08-10-improve-teleported-subagent-tasks-navigation-with-nested-tree-browsing-current-a|Improve teleported subagent /tasks navigation with nested tree browsing, current/all…]]
+- Later: 2026-08-13 · AnythingLLM · [[Changes/AnythingLLM/2026-08-13-feat-agents-add-you-com-as-web-search-provider-by-souravrajvi0-in-https-github-c|feat(agents): add You.com as web search provider]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2020-05-28 · Descript · [[Changes/Descript/2020-05-28-added-ability-to-batch-delete-ignore-search-results|Added ability to batch delete/ignore search results]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

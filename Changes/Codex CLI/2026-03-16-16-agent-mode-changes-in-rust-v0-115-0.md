@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: b6eba55ec8086b6bed1267c658c5862894683f639ec59f4ff5957e3746e2ac91
+machine_hash: 8dacbaf3b43b73725fb60e1f891fcc44ba3e9ed40e6b66b8bdae27ca54fb8993
 product: codex-cli
 product_name: Codex CLI
 record:
@@ -74,7 +74,8 @@ record:
   title: 16 Agent Mode changes in rust-v0.115.0
   type: change
 related_changes:
-- '[[Changes/Replit/2026-03-13-agent|Agent]]'
+- '[[Changes/HeyGen/2026-03-13-you-can-now-select-a-style-before-generating-a-video-in-video-agent-giving-you-c|Select
+  a Style before generating a video in Video Agent, giving you control over…]]'
 - '[[Changes/Replit/2026-03-13-introducing-replit-agent-4|Introducing Replit Agent
   4]]'
 - '[[Changes/Claude Code/2026-03-14-improved-background-agent-behavior-killing-a-background-agent-now-preserves-its|Improved
@@ -90,6 +91,8 @@ type: change
 # 16 Agent Mode changes in rust-v0.115.0
 
 **Codex CLI** · 2026-03-16 · [[Themes/agent-mode|Agent Mode]] · Digest · [Official source](https://github.com/openai/codex/releases/tag/rust-v0.115.0) · from [[Releases/Codex CLI/codex-cli-2026-03-16-rust-v0-115-0-github-297641413-c704d9db|0.115.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -156,7 +159,7 @@ Source: https://github.com/openai/codex/releases/tag/rust-v0.115.0
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 258a67e0430a1cfa1dd322428b4ae90e6ddc1c64ad80dba41883acbb6f95ef6e
+machine_hash: a8ffabbac97a49ce2fcb39fd96c6627d033544fb2d36bcc9cf4e3e20c00801d2
 product: aider
 product_name: Aider
 record:
@@ -63,6 +63,8 @@ type: change
 # Added explicit model settings for `openrouter/anthropic/claude-3-opus`, `gpt-3.5-turbo`
 
 **Aider** · 2024-05-10 · [[Themes/model-support|Model Support]] · [Official source](https://github.com/Aider-AI/aider/releases/tag/v0.34.0) · from [[Releases/Aider/aider-2024-05-10-v0-34-0-github-155287564-5b4274fa|v0.34.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -89,7 +91,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

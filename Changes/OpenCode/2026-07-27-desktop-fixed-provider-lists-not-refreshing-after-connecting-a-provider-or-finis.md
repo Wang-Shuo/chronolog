@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: bef120764bbd333e96ab3ac37f5aa74ab8cf72a0a2e14bdddba9d398f4502f16
+machine_hash: 9ca77da29944e5c3410dc360a39ec88793b98e289f4c3310ef86e48a03a2818e
 product: opencode
 product_name: OpenCode
 record:
@@ -44,10 +44,10 @@ record:
     finishing…
   type: change
 related_changes:
-- '[[Changes/Kimi Code/2026-07-24-add-environment-variables-to-configure-the-web-search-and-web-fetch-services-wit|Add
-  environment variables to configure the web search and web fetch services without…]]'
 - '[[Changes/Lovable/2026-07-24-report-abuse-and-submit-appeals-with-guided-forms|Report
   abuse and submit appeals with guided forms]]'
+- '[[Changes/Lovable/2026-07-27-pick-your-shopify-store-from-a-list|Pick your Shopify
+  store from a list]]'
 - '[[Changes/Open WebUI/2026-07-27-15-account-and-access-changes-in-v0-11-0|15 Account
   and Access changes in v0.11.0]]'
 source_release: '[[Releases/OpenCode/opencode-2026-07-27-v1-18-7-dcadc029|opencode-2026-07-27-v1-18-7-dcadc029]]'
@@ -62,6 +62,8 @@ type: change
 # Desktop Fixed provider lists not refreshing after connecting a provider or finishing…
 
 **OpenCode** · 2026-07-27 · [[Themes/account-access|Account and Access]] · [Official source](https://opencode.ai/changelog/v1.18.7) · from [[Releases/OpenCode/opencode-2026-07-27-v1-18-7-dcadc029|v1.18.7 + 1]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -89,7 +91,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

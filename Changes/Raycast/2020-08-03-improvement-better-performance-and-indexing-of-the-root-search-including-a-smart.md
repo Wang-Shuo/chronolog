@@ -1,23 +1,23 @@
 ---
 card_id: raycast-2020-08-03-528959
 date: '2020-08-03'
-description: 'Raycast · 2020-08-03 · Reliability and Performance: Improvement: Better
-  performance and indexing of the root search, including a smarter ranking of your…'
+description: 'Raycast · 2020-08-03 · Interface Experience: Improvement: Better performance
+  and indexing of the root search, including a smarter ranking of your frequently…'
 diffusion:
-  first_in_tracked: '[[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening
-    Projects is now much faster]]'
+  first_in_tracked: '[[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed
+    Sidebar]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 623
+  lag_days: 477
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
-  theme: reliability-performance
+  theme: interface-experience
   tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 249fba61d73ff357712eb4c39a8be951ebc7458170ce10fbe92c70548a141964
+machine_hash: aa1bc9a84d7a775452cf41359313b0676a85dcd6d74fe1a799161adbd6b8c52d
 product: raycast
 product_name: Raycast
 record:
@@ -41,19 +41,20 @@ record:
   slug: improvement-better-performance-and-indexing-of-the-root-search-including-a-smart
   source_release: raycast-2020-08-03-macos-v1-0-22-6-8a8fc10c
   source_type: raycast_changelog
-  theme: reliability-performance
+  theme: interface-experience
+  theme_resolution: semantic-boundary-review-v1
   title: 'Improvement: Better performance and indexing of the root search, including
     a smarter…'
   type: change
 related_changes:
-- '[[Changes/Notion/2020-06-23-navigating-databases-is-much-faster-thanks-to-improved-caching|Navigating
-  databases is much faster, thanks to improved caching]]'
-- '[[Changes/Notion/2020-07-28-reduced-animation-speed-for-hover-states-in-the-web-and-desktop-apps-to-make-the|Reduced
-  animation speed for hover states in the web and desktop apps to make the app…]]'
-- '[[Changes/Raycast/2020-08-03-jira-extension|Jira Extension]]'
+- '[[Changes/Notion/2020-07-28-streamlined-onboarding-for-users-joining-a-workspace-via-invite-link|Streamlined
+  onboarding for users joining a workspace via invite link]]'
+- '[[Changes/Raycast/2020-08-03-preferences|Preferences]]'
+- '[[Changes/Raycast/2020-08-03-new-the-update-flow-got-nicely-integrated-in-raycast-new-updates-show-up-on-the|New:
+  The update flow got nicely integrated in Raycast]]'
 source_release: '[[Releases/Raycast/raycast-2020-08-03-macos-v1-0-22-6-8a8fc10c|raycast-2020-08-03-macos-v1-0-22-6-8a8fc10c]]'
 source_type: raycast_changelog
-theme: reliability-performance
+theme: interface-experience
 title: 'Improvement: Better performance and indexing of the root search, including
   a smarter…'
 type: change
@@ -62,7 +63,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # Improvement: Better performance and indexing of the root search, including a smarter…
 
-**Raycast** · 2020-08-03 · [[Themes/reliability-performance|Reliability and Performance]] · [Official source](https://www.raycast.com/changelog/macos-v1/0-22-6) · from [[Releases/Raycast/raycast-2020-08-03-macos-v1-0-22-6-8a8fc10c|Raycast macos-v1 0.22.6]]
+**Raycast** · 2020-08-03 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://www.raycast.com/changelog/macos-v1/0-22-6) · from [[Releases/Raycast/raycast-2020-08-03-macos-v1-0-22-6-8a8fc10c|Raycast macos-v1 0.22.6]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -79,7 +82,7 @@ type: change
 - [[Changes/Raycast/2020-08-03-preferences|Preferences]] · Interface Experience
 - [[Changes/Raycast/2020-08-03-new-store-your-email-address-in-the-send-feedback-command-less-typing-for-you-mo|New: Store your email address in the Send Feedback command]] · Developer Workflow
 - [[Changes/Raycast/2020-08-03-clipboard-history|Clipboard History]] · Developer Workflow
-- [[Changes/Raycast/2020-08-03-new-the-update-flow-got-nicely-integrated-in-raycast-new-updates-show-up-on-the|New: The update flow got nicely integrated in Raycast]] · Developer Workflow
+- [[Changes/Raycast/2020-08-03-new-the-update-flow-got-nicely-integrated-in-raycast-new-updates-show-up-on-the|New: The update flow got nicely integrated in Raycast]] · Interface Experience
 - [[Changes/Raycast/2020-08-03-it-s-about-time-for-a-new-version-of-raycast-we-ve-rebuilt-the-app-to-make-it-fa|It’s about time for a new version of Raycast]] · Reliability and Performance
 - [[Changes/Raycast/2020-08-03-file-search|File Search]] · Reliability and Performance
 - [[Changes/Raycast/2020-08-03-powerful-calculator|Powerful Calculator]] · Pricing Model
@@ -88,16 +91,16 @@ type: change
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Reliability and Performance
+## Nearby in Interface Experience
 
-- Earlier: 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-reduced-animation-speed-for-hover-states-in-the-web-and-desktop-apps-to-make-the|Reduced animation speed for hover states in the web and desktop apps to make the app…]]
-- Later: 2020-08-17 · Raycast · [[Changes/Raycast/2020-08-17-quick-actions-got-more-responsive-in-jira-lists-to-allow-faster-transitioning-of|Quick actions got more responsive in Jira lists to allow faster transitioning…]]
+- Earlier: 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-streamlined-onboarding-for-users-joining-a-workspace-via-invite-link|Streamlined onboarding for users joining a workspace via invite link]]
+- Later: 2020-08-17 · Raycast · [[Changes/Raycast/2020-08-17-improved-tooltip-with-shortcuts-each-key-is-now-separated-to-make-it-easy-to-lea|Improved tooltip with shortcuts]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

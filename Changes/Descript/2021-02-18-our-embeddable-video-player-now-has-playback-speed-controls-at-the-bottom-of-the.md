@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: eb502a67b5cd28965eefa0f01f49b448aca9d6d8933bc81762e333838c6bdd2d
+machine_hash: 8eed1d4a53e708d89446cb8060e63062e5470e6bbe7362ea4b6386c25288642b
 product: descript
 product_name: Descript
 record:
@@ -61,6 +61,8 @@ type: change
 # Playback Speed controls on embedded videos
 
 **Descript** · 2021-02-18 · [[Themes/reliability-performance|Reliability and Performance]] · [Official source](https://feedback.descript.com/changelog/playback-speed-controls-on-embedded-videos) · from [[Releases/Descript/descript-2021-02-18-602be6210e8cb4392dc33aac-b13a864a|Playback Speed controls on embedded videos]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -83,7 +85,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

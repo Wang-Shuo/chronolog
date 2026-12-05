@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: b8dc9eaa2631510b380e51305dacc584c883842fc4c046a7692083b3e5720feb
+machine_hash: 78f53432fdac42759e98d2b07a01cfa3eea67d6d5932473c6c4c639a64291840
 product: raycast
 product_name: Raycast
 record:
@@ -60,6 +60,8 @@ type: change
 # AI Chat: Automatic Web Search preference is remembered across new chats
 
 **Raycast** · 2024-03-07 · [[Themes/search-browsing|Search and Browsing]] · [Official source](https://www.raycast.com/changelog/macos-v1/1-69-0) · from [[Releases/Raycast/raycast-2024-03-07-macos-v1-1-69-0-1d13a5dc|Raycast macos-v1 1.69.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -88,7 +90,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-05-28 · Descript · [[Changes/Descript/2020-05-28-added-ability-to-batch-delete-ignore-search-results|Added ability to batch delete/ignore search results]]
+- Earliest classified record in the tracked set (unreviewed): 2020-05-28 · Descript · [[Changes/Descript/2020-05-28-added-ability-to-batch-delete-ignore-search-results|Added ability to batch delete/ignore search results]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

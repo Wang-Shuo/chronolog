@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: c84cccaa05f6ae2b519f44b28065f3c41eca4f33a34abc1f98cc55d94993c5d8
+machine_hash: a6102c972cd1c9771d283e3506c26f54029ac93da7badb3a1d293dc700c31b8a
 product: aider
 product_name: Aider
 record:
@@ -59,6 +59,8 @@ type: change
 # Graceful handling of context window exhaustion, including helpful tips
 
 **Aider** · 2023-06-26 · [[Themes/context-window|Context Window]] · [Official source](https://github.com/Aider-AI/aider/releases/tag/v0.7.1) · from [[Releases/Aider/aider-2023-06-26-v0-7-1-github-109837718-1268ec80|v0.7.1]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -85,7 +87,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

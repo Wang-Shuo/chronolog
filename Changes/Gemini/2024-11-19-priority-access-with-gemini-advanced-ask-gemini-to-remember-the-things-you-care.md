@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 9d984dcba0b634c042602c0950a94ca18c07cefcdabcabb352d871ac9d5ddd89
+machine_hash: 0af1ee3a8b9f1a52df7775ff900a82a28ea933253c8b7775007c5a520899bc2c
 product: gemini
 product_name: Gemini
 record:
@@ -86,6 +86,8 @@ type: change
 # Priority access with Gemini Advanced
 
 **Gemini** · 2024-11-19 · [[Themes/editor-experience|Editor Experience]] · Launch · [Official source](https://gemini.google/us/release-notes/?hl=en) · from [[Releases/Gemini/gemini-2024-11-19-2024-11-19-4886b34b|Gemini updates — 2024-11-19]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -110,7 +112,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

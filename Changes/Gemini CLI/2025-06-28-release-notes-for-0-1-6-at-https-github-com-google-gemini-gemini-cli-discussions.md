@@ -1,23 +1,13 @@
 ---
 card_id: gemini-cli-2025-06-28-a3df4f
 date: '2025-06-28'
-description: 'Gemini CLI · 2025-06-28 · Model Support: Release Notes for 0.1.6 at
+description: 'Gemini CLI · 2025-06-28 · Other changes: Release Notes for 0.1.6 at
   https://github.com/google-gemini/gemini-cli/discussions/2301'
-diffusion:
-  first_in_tracked: '[[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We
-    made more improvements to the ChatGPT model!]]'
-  inference: No adoption, equivalence, or causation claim.
-  lag_days: 901
-  relation: same-theme-chronology
-  role: later-observed
-  scope: tracked-products-only
-  theme: model-support
-  tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 9d513bedebc1c431df0a266da207b7d321ae5a6503e2b87f139e03146be2b4f2
+machine_hash: 22fd9815fae33b81f3ffb69eafdb480130f7cadfd687359f1bf1d094d4ea7880
 product: gemini-cli
 product_name: Gemini CLI
 record:
@@ -36,21 +26,14 @@ record:
   slug: release-notes-for-0-1-6-at-https-github-com-google-gemini-gemini-cli-discussions
   source_release: gemini-cli-2025-06-28-v0-1-7-github-228497873-22c77233
   source_type: github_releases
-  theme: model-support
-  theme_matches: []
-  theme_resolution: manual-semantic-rule-v2
+  theme: uncategorized
+  theme_resolution: semantic-boundary-review-v1
+  theme_review_reason: semantic boundary requires source-context review
   title: Release Notes for 0.1.6 at https://github.com/google-gemini/gemini-cli/discussions/2301
   type: change
-related_changes:
-- '[[Changes/Aider/2025-06-27-5-model-support-changes-in-v0-85-0|5 Model Support changes
-  in v0.85.0]]'
-- '[[Changes/Ollama/2025-06-27-the-directory-in-which-models-are-stored-can-now-be-modified-this-allows-models|The
-  directory in which models are stored can now be modified!]]'
-- '[[Changes/Gemini CLI/2025-06-28-release-notes-at-https-github-com-google-gemini-gemini-cli-discussions-2301|Release
-  notes at: (source link)]]'
 source_release: '[[Releases/Gemini CLI/gemini-cli-2025-06-28-v0-1-7-github-228497873-22c77233|gemini-cli-2025-06-28-v0-1-7-github-228497873-22c77233]]'
 source_type: github_releases
-theme: model-support
+theme: uncategorized
 title: Release Notes for 0.1.6 at (source link)
 type: change
 ---
@@ -58,7 +41,7 @@ type: change
 <!-- chronolog:begin region="header" -->
 # Release Notes for 0.1.6 at https://github.com/google-gemini/gemini-cli/discussions/2301
 
-**Gemini CLI** · 2025-06-28 · [[Themes/model-support|Model Support]] · [Official source](https://github.com/google-gemini/gemini-cli/releases/tag/v0.1.7) · from [[Releases/Gemini CLI/gemini-cli-2025-06-28-v0-1-7-github-228497873-22c77233|v0.1.7]]
+**Gemini CLI** · 2025-06-28 · Other changes · [Official source](https://github.com/google-gemini/gemini-cli/releases/tag/v0.1.7) · from [[Releases/Gemini CLI/gemini-cli-2025-06-28-v0-1-7-github-228497873-22c77233|v0.1.7]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -72,16 +55,11 @@ type: change
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Model Support
 
-- Earlier: 2025-06-28 · Gemini CLI · [[Changes/Gemini CLI/2025-06-28-release-notes-at-https-github-com-google-gemini-gemini-cli-discussions-2301|Release notes at: (source link)]]
-- Later: 2025-06-29 · Cline · [[Changes/Cline/2025-06-29-2-model-support-changes-in-v3-18-1|2 Model Support changes in v3.18.1]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
-## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

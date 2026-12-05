@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: c3e99d0decee772a138ee9e7af27725e16c99d8499f4e6414f8f56922233db97
+machine_hash: b644a2d7a531bbd8532140054715722957e331f1ae58176401c1629a4d964bee
 product: github-copilot-cli
 product_name: GitHub Copilot CLI
 record:
@@ -46,9 +46,10 @@ record:
     locks…
   type: change
 related_changes:
+- '[[Changes/Codex CLI/2026-04-30-3-mobile-and-desktop-changes-in-rust-v0-128-0|3
+  Mobile and Desktop changes in rust-v0.128.0]]'
 - '[[Changes/Ollama/2026-05-03-3-mobile-and-desktop-changes-in-v0-23-0|3 Mobile and
   Desktop changes in v0.23.0]]'
-- '[[Changes/ElevenLabs/2026-05-04-android-sdk|Android SDK]]'
 - '[[Changes/OpenCode/2026-05-04-2-mobile-and-desktop-changes-in-v1-14-34|2 Mobile
   and Desktop changes in v1.14.34]]'
 source_release: '[[Releases/GitHub Copilot CLI/github-copilot-cli-2026-05-05-v1-0-41-github-318057614-7319e863|github-copilot-cli-2026-05-05-v1-0-41-github-318057614-7319e863]]'
@@ -63,6 +64,8 @@ type: change
 # Package extraction no longer crashes on Windows when antivirus or filesystem locks…
 
 **GitHub Copilot CLI** · 2026-05-05 · [[Themes/mobile-desktop|Mobile and Desktop]] · [Official source](https://github.com/github/copilot-cli/releases/tag/v1.0.41) · from [[Releases/GitHub Copilot CLI/github-copilot-cli-2026-05-05-v1-0-41-github-318057614-7319e863|1.0.41]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -95,7 +98,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

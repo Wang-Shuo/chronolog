@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: a8ce791a6596b8192de8597ff5441dee1b12bf7c111bd80ca23c2db4b245910c
+machine_hash: 002e4b7b2fc7ecf03521477f45c6e92b930abcb88b2564dc7f888e298b78f374
 product: raycast
 product_name: Raycast
 record:
@@ -60,6 +60,8 @@ type: change
 # File Search: Paths ending with a slash in Browsing mode no longer display the folder…
 
 **Raycast** · 2026-06-12 · [[Themes/search-browsing|Search and Browsing]] · [Official source](https://www.raycast.com/changelog/windows/0-64) · from [[Releases/Raycast/raycast-2026-06-12-windows-0-64-b12c3d44|Raycast windows 0.64]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -92,7 +94,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-05-28 · Descript · [[Changes/Descript/2020-05-28-added-ability-to-batch-delete-ignore-search-results|Added ability to batch delete/ignore search results]]
+- Earliest classified record in the tracked set (unreviewed): 2020-05-28 · Descript · [[Changes/Descript/2020-05-28-added-ability-to-batch-delete-ignore-search-results|Added ability to batch delete/ignore search results]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

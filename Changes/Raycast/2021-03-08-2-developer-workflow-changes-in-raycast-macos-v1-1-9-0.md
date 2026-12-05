@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: be85db6d4e4abef7b1cf8e2ac3faca640d0a23dc146ea1087744e6fc9d9ce20e
+machine_hash: bb4ac29a16176fb18f6a062730cf40414898a2878c5695c5f312cdf0b427cb76
 product: raycast
 product_name: Raycast
 record:
@@ -60,6 +60,8 @@ type: change
 # 2 Developer Workflow changes in Raycast macos-v1 1.9.0
 
 **Raycast** · 2021-03-08 · [[Themes/developer-workflow|Developer Workflow]] · Digest · [Official source](https://www.raycast.com/changelog/macos-v1/1-9-0) · from [[Releases/Raycast/raycast-2021-03-08-macos-v1-1-9-0-d997557b|Raycast macos-v1 1.9.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -79,7 +81,7 @@ Source: https://www.raycast.com/changelog/macos-v1/1-9-0
 - [[Changes/Raycast/2021-03-08-calculator|Calculator]] · Context Window
 - [[Changes/Raycast/2021-03-08-added-an-action-to-duplicate-a-script-command-and-open-it-in-the-default-editor|Added an action to duplicate a script command and open it in the default editor]] · Editor Experience
 - [[Changes/Raycast/2021-03-08-new-extensions-preferences|New Extensions Preferences]] · Editor Experience
-- [[Changes/Raycast/2021-03-08-added-an-action-to-show-info-in-finder-for-apps-in-the-root-search|Added an action to show info in Finder for apps in the root search]] · Apps and Integrations
+- [[Changes/Raycast/2021-03-08-added-an-action-to-show-info-in-finder-for-apps-in-the-root-search|Added an action to show info in Finder for apps in the root search]] · Interface Experience
 - [[Changes/Raycast/2021-03-08-2-other-changes-in-raycast-macos-v1-1-9-0|2 other changes in Raycast macos-v1 1.9.0]] · Other changes
 <!-- chronolog:end -->
 
@@ -93,7 +95,7 @@ Source: https://www.raycast.com/changelog/macos-v1/1-9-0
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
+- Earliest classified record in the tracked set (unreviewed): 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

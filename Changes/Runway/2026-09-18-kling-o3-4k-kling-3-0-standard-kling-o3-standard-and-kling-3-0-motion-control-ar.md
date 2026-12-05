@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 4b68d7cf558729616bcf550244da0579f46ce9821f3ce1ade99be1b66ef3fd4a
+machine_hash: 49abd8e927b75f458fc3ba1ff49b4d851c5377c93e669fe3f883ab303318c29f
 product: runway
 product_name: Runway
 record:
@@ -61,6 +61,8 @@ type: change
 # Kling Models on Runway MCP
 
 **Runway** · 2026-09-18 · [[Themes/model-support|Model Support]] · Launch · [Official source](https://runway.com/changelog) · from [[Releases/Runway/runway-2026-09-18-2026-09-18-kling-models-on-runway-mcp-1bc28d4a|Kling Models on Runway MCP]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -83,7 +85,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

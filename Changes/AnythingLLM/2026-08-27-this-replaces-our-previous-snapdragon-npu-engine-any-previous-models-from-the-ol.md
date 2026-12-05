@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 206bf9e37bc574c5ffad066999df1a60bcd152791ff290fab9f45bcd4a46513d
+machine_hash: 61cdd5781fb3322aabf94cf7f07af549a3831371c305928ef6432d0aef127a8d
 product: anythingllm
 product_name: AnythingLLM
 record:
@@ -74,6 +74,8 @@ type: change
 # > This replaces our previous Snapdragon NPU engine
 
 **AnythingLLM** · 2026-08-27 · [[Themes/reliability-performance|Reliability and Performance]] · [Official source](https://github.com/Mintplex-Labs/anything-llm/releases/tag/v1.16.1) · from [[Releases/AnythingLLM/anythingllm-2026-08-27-v1-16-1-github-377971782-c1011544|AnythingLLM v1.16.1]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -107,7 +109,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

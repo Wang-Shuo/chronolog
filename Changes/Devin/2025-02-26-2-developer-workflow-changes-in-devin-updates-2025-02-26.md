@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: f4e65c15e7802c190cd043db384540405e8f3c68edc87eb1dd10c58ff4cac86f
+machine_hash: 4ca42f34b02438be33ddcfc18765f90806282ca5327fd17824fcf414e8cebca0
 product: devin
 product_name: Devin
 record:
@@ -46,10 +46,9 @@ record:
   title: 2 Developer Workflow changes in Devin updates — 2025-02-26
   type: change
 related_changes:
-- '[[Changes/Dify/2025-02-07-stop-the-service-command-please-execute-in-the-docker-directory|Stop
-  the service，Command, please execute in the docker directory]]'
 - '[[Changes/OpenHands/2025-02-13-limit-resource-usage-of-command-to-avoid-oom-runtime-kill-by-xingyaoww-in-https|Limit
   resource usage of command to avoid OOM Runtime Kill]]'
+- '[[Changes/Replit/2025-02-14-mobile-development|Mobile development]]'
 - '[[Changes/Cline/2025-02-19-new-git-to-reference-the-current-working-changes-or-specific-commits-thanks-mrub|New
   @git to reference the current working changes or specific commits…]]'
 source_release: '[[Releases/Devin/devin-2025-02-26-2025-02-26-8a0b1d67|devin-2025-02-26-2025-02-26-8a0b1d67]]'
@@ -63,6 +62,8 @@ type: change
 # 2 Developer Workflow changes in Devin updates — 2025-02-26
 
 **Devin** · 2025-02-26 · [[Themes/developer-workflow|Developer Workflow]] · Digest · [Official source](https://docs.devin.ai/release-notes/2025) · from [[Releases/Devin/devin-2025-02-26-2025-02-26-8a0b1d67|Devin updates — 2025-02-26]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -95,7 +96,7 @@ Source: https://docs.devin.ai/release-notes/2025
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
+- Earliest classified record in the tracked set (unreviewed): 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

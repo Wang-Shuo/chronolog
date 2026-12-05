@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: faeb915daa36095c10e179e4035bd6b7cab874479c7b15458f54616f2763cf38
+machine_hash: c869a85a65430d73acceb3699b76399939d58943668ff200fbc3e3150504d46e
 product: google-antigravity
 product_name: Google Antigravity
 record:
@@ -47,10 +47,10 @@ record:
   title: Windows Subsystem for Linux, Office attachments, and live subagent cards
   type: change
 related_changes:
+- '[[Changes/Claude Code/2026-09-22-2-agent-mode-changes-in-v2-1-280|2 Agent Mode
+  changes in v2.1.280]]'
 - '[[Changes/Cline/2026-09-22-2-agent-mode-changes-in-v4-1-20|2 Agent Mode changes
   in v4.1.20]]'
-- '[[Changes/Codex CLI/2026-09-22-34-agent-mode-changes-in-rust-v0-156-0|34 Agent
-  Mode changes in rust-v0.156.0]]'
 - '[[Changes/GitHub Copilot CLI/2026-09-22-2-agent-mode-changes-in-v1-0-88|2 Agent
   Mode changes in v1.0.88]]'
 source_release: '[[Releases/Google Antigravity/google-antigravity-2026-09-22-rel-hub-2-16-0-5fa56be3|google-antigravity-2026-09-22-rel-hub-2-16-0-5fa56be3]]'
@@ -64,6 +64,8 @@ type: change
 # Windows Subsystem for Linux, Office attachments, and live subagent cards
 
 **Google Antigravity** · 2026-09-22 · [[Themes/agent-mode|Agent Mode]] · Launch · [Official source](https://antigravity.google/releases?tab=hub&version=2.16.0) · from [[Releases/Google Antigravity/google-antigravity-2026-09-22-rel-hub-2-16-0-5fa56be3|HUB v2.16.0 — Windows Subsystem for Linux, Office attachments, and live subagent cards]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -94,7 +96,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

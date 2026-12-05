@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 5158464c9933c8d36a0212388252003eed61b51f1d2465254bc6a0a92f016497
+machine_hash: 65a31bb7a6cb613eee1c3a0def2fc1d147bc0bd999cfa9aea2d2553103665f2b
 product: opencode
 product_name: OpenCode
 record:
@@ -98,10 +98,10 @@ record:
   title: 30 Mobile and Desktop changes in v1.1.32
   type: change
 related_changes:
+- '[[Changes/OpenCode/2026-01-21-24-mobile-and-desktop-changes-in-v1-1-29|24 Mobile
+  and Desktop changes in v1.1.29]]'
 - '[[Changes/AnythingLLM/2026-01-22-3-mobile-and-desktop-changes-in-v1-10-0|3 Mobile
   and Desktop changes in v1.10.0]]'
-- '[[Changes/Cursor/2026-01-22-windows-notifications-now-have-accept-reject-buttons-like-macos|Windows
-  notifications now have accept/reject buttons like MacOS]]'
 - '[[Changes/GitHub Copilot CLI/2026-01-22-add-msi-installer-for-windows|Add MSI installer
   for Windows]]'
 source_release: '[[Releases/OpenCode/opencode-2026-01-22-v1-1-32-ecba0b0f|opencode-2026-01-22-v1-1-32-ecba0b0f]]'
@@ -115,6 +115,8 @@ type: change
 # 30 Mobile and Desktop changes in v1.1.32
 
 **OpenCode** · 2026-01-22 · [[Themes/mobile-desktop|Mobile and Desktop]] · Digest · [Official source](https://opencode.ai/changelog/v1.1.32) · from [[Releases/OpenCode/opencode-2026-01-22-v1-1-32-ecba0b0f|v1.1.32]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -206,7 +208,7 @@ Source: https://opencode.ai/changelog/v1.1.32
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

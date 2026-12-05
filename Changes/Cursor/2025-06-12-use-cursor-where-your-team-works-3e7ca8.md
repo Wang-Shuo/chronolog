@@ -1,23 +1,23 @@
 ---
 card_id: cursor-2025-06-12-3e7ca8
 date: '2025-06-12'
-description: 'Cursor · 2025-06-12 · Collaboration: Mention @Cursor in any thread with
+description: 'Cursor · 2025-06-12 · Agent Mode: Mention @Cursor in any thread with
   a prompt like:'
 diffusion:
-  first_in_tracked: '[[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create
-    a team here: (source link)]]'
+  first_in_tracked: '[[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents,
+    new docs]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 2344
+  lag_days: 707
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
-  theme: collaboration
+  theme: agent-mode
   tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 34f378e2e53522c67e290b6d2cb77c015af717a1d625f283c495ff44ff21a5ff
+machine_hash: 72fb706697436d1ed6b24806f93898d5ab8b37d0a590b881dfe5d60f5b59aa3a
 product: cursor
 product_name: Cursor
 record:
@@ -40,18 +40,20 @@ record:
   slug: use-cursor-where-your-team-works
   source_release: cursor-2025-06-12-1-1-https-cursor-com-changelog-1-1-0f0190fc
   source_type: cursor_changelog
-  theme: collaboration
+  theme: agent-mode
+  theme_resolution: semantic-boundary-review-v1
   title: Use Cursor where your team works
   type: change
 related_changes:
-- "[[Changes/Open WebUI/2025-06-10-dedicated-user-role-edit-modal-updating-user-roles-now-reliably-opens-a-dedicate|\U0001F4DD
-  Dedicated User Role Edit Modal]]"
-- '[[Changes/ChatGPT/2025-06-12-sharing-chats-from-projects|Sharing chats from projects]]'
-- '[[Changes/ChatGPT/2025-06-12-starting-today-we-re-adding-several-updates-to-projects-in-chatgpt-to-help-you-d|Starting
-  today, we’re adding several updates to projects in ChatGPT to help you do…]]'
+- '[[Changes/Dify/2025-06-11-4-agent-mode-changes-in-1-4-2|4 Agent Mode changes in
+  1.4.2]]'
+- '[[Changes/Manus/2025-06-11-start-free-by-asking-any-question-and-get-instant-answers-need-more-power-one-cl|Introducing
+  Manus FREE Chat Mode!]]'
+- '[[Changes/Cursor/2025-06-12-you-can-now-launch-background-agents-directly-from-slack-by-mentioning-cursor-ag|Launch
+  Background Agents directly from Slack by mentioning @Cursor]]'
 source_release: '[[Releases/Cursor/cursor-2025-06-12-1-1-https-cursor-com-changelog-1-1-0f0190fc|cursor-2025-06-12-1-1-https-cursor-com-changelog-1-1-0f0190fc]]'
 source_type: cursor_changelog
-theme: collaboration
+theme: agent-mode
 title: Use Cursor where your team works
 type: change
 ---
@@ -59,7 +61,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # Use Cursor where your team works
 
-**Cursor** · 2025-06-12 · [[Themes/collaboration|Collaboration]] · Launch · [Official source](https://cursor.com/changelog/1-1) · from [[Releases/Cursor/cursor-2025-06-12-1-1-https-cursor-com-changelog-1-1-0f0190fc|Background Agents in Slack]]
+**Cursor** · 2025-06-12 · [[Themes/agent-mode|Agent Mode]] · Launch · [Official source](https://cursor.com/changelog/1-1) · from [[Releases/Cursor/cursor-2025-06-12-1-1-https-cursor-com-changelog-1-1-0f0190fc|Background Agents in Slack]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -82,16 +86,16 @@ type: change
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Collaboration
+## Nearby in Agent Mode
 
-- Earlier: 2025-06-12 · ChatGPT · [[Changes/ChatGPT/2025-06-12-starting-today-we-re-adding-several-updates-to-projects-in-chatgpt-to-help-you-d|Starting today, we’re adding several updates to projects in ChatGPT to help you do…]]
-- Later: 2025-06-13 · Replit · [[Changes/Replit/2025-06-13-teams-members-page-improvements|Teams members page improvements]]
+- Earlier: 2025-06-11 · Manus · [[Changes/Manus/2025-06-11-start-free-by-asking-any-question-and-get-instant-answers-need-more-power-one-cl|Introducing Manus FREE Chat Mode!]]
+- Later: 2025-06-17 · ElevenLabs · [[Changes/ElevenLabs/2025-06-17-agents-platform|Agents Platform]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

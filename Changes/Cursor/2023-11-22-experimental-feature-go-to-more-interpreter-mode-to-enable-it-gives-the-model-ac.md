@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 8fdd0826e231cf8c6ad66ca62f6540db004e4cfec41c6b4398b12a1358b11e5e
+machine_hash: e62af3f24a9f78224338d9920b60191773e5d819c85c2cee977b4b64d7db4574
 product: cursor
 product_name: Cursor
 record:
@@ -72,6 +72,8 @@ type: change
 # Experimental feature: go to "More" > "Interpreter Mode" to enable it
 
 **Cursor** · 2023-11-22 · [[Themes/editor-experience|Editor Experience]] · [Official source](https://cursor.com/changelog/0-16-3-nightly) · from [[Releases/Cursor/cursor-2023-11-22-0-16-3-nightly-https-cursor-com-changelog-0-16-3-nightly-03172b46|Interpreter Mode Beta]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -94,7 +96,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

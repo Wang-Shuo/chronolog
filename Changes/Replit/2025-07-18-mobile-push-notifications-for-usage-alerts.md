@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: ab6ce2a9bac7ad6838f27efe4ea5dd8198738ba15b42930509389f7e09dbb126
+machine_hash: 6b3015e75ee9cef681f736aed8d7d291a4f716f007885a50fb2fb4fc52370429
 product: replit
 product_name: Replit
 record:
@@ -44,8 +44,8 @@ record:
   title: Mobile push notifications for usage alerts
   type: change
 related_changes:
-- '[[Changes/Descript/2025-07-15-new-in-labs-upload-from-mobile|New in Labs—Upload
-  from Mobile]]'
+- "[[Changes/Open WebUI/2025-07-14-seamless-iphone-image-uploads-effortlessly-upload-photos-from-iphones-and-other|\U0001F4F7
+  Seamless iPhone Image Uploads]]"
 - '[[Changes/ChatGPT/2025-07-16-record-mode-is-now-available-to-chatgpt-plus-users-globally-in-the-macos-desktop|Record
   mode is now available to ChatGPT Plus users globally in the macOS desktop app]]'
 - '[[Changes/Ollama/2025-07-18-ollama-s-new-app-is-available-for-macos-and-windows-download-ollama-https-ollama|Ollama''s
@@ -61,6 +61,8 @@ type: change
 # Mobile push notifications for usage alerts
 
 **Replit** · 2025-07-18 · [[Themes/mobile-desktop|Mobile and Desktop]] · Launch · [Official source](https://docs.replit.com/updates/2025/07/18/changelog) · from [[Releases/Replit/replit-2025-07-18-2025-07-18-829a891d|Replit updates — 2025-07-18]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -85,7 +87,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

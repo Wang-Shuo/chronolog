@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 9471c2550d732a0497ecc02f0cbe7bcec654815c440a6ddd0ead4c5557f13b80
+machine_hash: eb14e2b8a52fd0481b1e95befd34021379e4c0cfafa9a1628ba60f7ce84417b3
 product: v0
 product_name: v0
 record:
@@ -64,6 +64,8 @@ type: change
 # Connect your Slack workspace to v0 to bring team conversations into your work
 
 **v0** · 2026-10-19 · [[Themes/apps-integrations|Apps and Integrations]] · [Official source](https://v0.app/changelog#2026-10-19-slack-mcp) · from [[Releases/v0/v0-2026-10-19-2026-10-19-slack-mcp-d88c5c2f|Connect Slack to v0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -88,7 +90,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

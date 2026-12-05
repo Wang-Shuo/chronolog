@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: fcee0794eabdbd6a252341495e8a4adc5fa39262668bb6455995118f424990a9
+machine_hash: bf1c285d1dba0e4f9cbddf58991e9bbc14c704a29d9911681af4ddce396fabcd
 product: notion
 product_name: Notion
 record:
@@ -58,15 +58,21 @@ record:
   source_release: notion-2021-03-10-https-www-notion-com-releases-2021-03-10-8743b25a
   source_type: notion_changelog
   theme: interface-experience
+  theme_review:
+    rationale: The archived excerpt supports this product/theme scope.
+    reviewed_on: '2026-11-10'
+    reviewer: Codex · archived-evidence semantic review
+    source_sha256: bef04c2f0939c69fc28c73d5fadd9f710624e99c1ce1f965124add1ee9d5e687
+    theme: interface-experience
   title: "Organize your shred pages \U0001F9F9"
   type: change
 related_changes:
-- '[[Changes/Descript/2021-02-18-now-when-performing-rendering-operations-such-as-export-publishing-or-flatten-fi|Use
-  original media when rendering files (by default)]]'
 - '[[Changes/Raycast/2021-02-18-2-interface-experience-changes-in-raycast-macos-v1-1-8-0|2
   Interface Experience changes in Raycast macos-v1 1.8.0]]'
 - '[[Changes/Raycast/2021-03-08-navigation-pressing-the-delete-backspace-key-to-go-back-now-also-work-on-screens|Navigation:
   Pressing the delete (backspace) key to go back now also work on screens…]]'
+- '[[Changes/Raycast/2021-03-08-added-an-action-to-show-info-in-finder-for-apps-in-the-root-search|Added
+  an action to show info in Finder for apps in the root search]]'
 source_release: '[[Releases/Notion/notion-2021-03-10-https-www-notion-com-releases-2021-03-10-8743b25a|notion-2021-03-10-https-www-notion-com-releases-2021-03-10-8743b25a]]'
 source_type: notion_changelog
 theme: interface-experience
@@ -78,6 +84,8 @@ type: change
 # Organize your shred pages 🧹
 
 **Notion** · 2021-03-10 · [[Themes/interface-experience|Interface Experience]] · Launch · [Official source](https://www.notion.com/releases/2021-03-10) · from [[Releases/Notion/notion-2021-03-10-https-www-notion-com-releases-2021-03-10-8743b25a|Organize your shared pages 🧹]]
+
+Theme classification reviewed: 2026-11-10 · Codex · archived-evidence semantic review. This is not a capability launch-date review.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -108,14 +116,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Interface Experience
 
-- Earlier: 2021-03-08 · Raycast · [[Changes/Raycast/2021-03-08-navigation-pressing-the-delete-backspace-key-to-go-back-now-also-work-on-screens|Navigation: Pressing the delete (backspace) key to go back now also work on screens…]]
+- Earlier: 2021-03-08 · Raycast · [[Changes/Raycast/2021-03-08-added-an-action-to-show-info-in-finder-for-apps-in-the-root-search|Added an action to show info in Finder for apps in the root search]]
 - Later: 2021-03-23 · Notion · [[Changes/Notion/2021-03-23-clicking-on-commented-text-within-a-block-will-now-open-the-comment-menu-and-kee|Clicking on commented text within a block will now open the comment menu and keep…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

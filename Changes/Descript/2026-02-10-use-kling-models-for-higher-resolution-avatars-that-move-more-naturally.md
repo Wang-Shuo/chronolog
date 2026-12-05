@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: c404ef1f1a9484541212e0fae07186dd2aae2e92bd96f460764b84d143d8ebaf
+machine_hash: 3b02551f488d077ef216442007f6a776a898fc9f554b8ff3e100feec9618db2d
 product: descript
 product_name: Descript
 record:
@@ -70,6 +70,8 @@ type: change
 # Use Kling models for higher resolution avatars that move more naturally**
 
 **Descript** · 2026-02-10 · [[Themes/model-support|Model Support]] · Launch · [Official source](https://feedback.descript.com/changelog/release-roundupfebruary-10th-2026) · from [[Releases/Descript/descript-2026-02-10-698b53cfff8de99c84c132f7-0801d6da|Release roundup—February 10th, 2026]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -116,7 +118,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

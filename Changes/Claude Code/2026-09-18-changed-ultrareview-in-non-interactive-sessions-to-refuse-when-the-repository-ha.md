@@ -1,24 +1,24 @@
 ---
 card_id: claude-code-2026-09-18-46460f
 date: '2026-09-18'
-description: 'Claude Code · 2026-09-18 · Collaboration: Changed `/ultrareview` in
-  non-interactive sessions to refuse when the repository has no base branch or shared
-  history'
+description: 'Claude Code · 2026-09-18 · Developer Workflow: Changed `/ultrareview`
+  in non-interactive sessions to refuse when the repository has no base branch or
+  shared…'
 diffusion:
-  first_in_tracked: '[[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create
-    a team here: (source link)]]'
+  first_in_tracked: '[[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter
+    Colors]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 2807
+  lag_days: 2929
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
-  theme: collaboration
+  theme: developer-workflow
   tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 489c48e1609a0ed20331d341b79f4148fe626c0400d00839fb9e14573811580d
+machine_hash: d054651771a1e1aea885ebf72b93b4209c455c70b09d1bfb3e53fc03d341fcd9
 product: claude-code
 product_name: Claude Code
 record:
@@ -39,21 +39,28 @@ record:
   slug: changed-ultrareview-in-non-interactive-sessions-to-refuse-when-the-repository-ha
   source_release: claude-code-2026-09-18-v2-1-277-github-391616593-06a20f36
   source_type: github_releases
-  theme: collaboration
-  theme_matches: []
-  theme_resolution: manual-semantic-rule-v1
+  theme: developer-workflow
+  theme_resolution: semantic-boundary-review-v1
+  theme_review:
+    rationale: Repository base-branch/shared-history requirements belong to code review,
+      not collaboration.
+    reviewed_on: '2026-11-10'
+    reviewer: Codex · archived-evidence semantic review
+    source_sha256: a4e0502cc4e95b704463508cfe8b37cfb7ee01884c46c9975c5f82c37371d049
+    theme: developer-workflow
   title: Changed `/ultrareview` in non-interactive sessions to refuse when the repository
     has…
   type: change
 related_changes:
-- '[[Changes/GitHub Copilot CLI/2026-09-16-share-notes-md-now-writes-the-exported-session-to-your-home-directory-instead-of|--share=~/notes.md
-  now writes the exported session to your home directory instead…]]'
-- '[[Changes/Codex CLI/2026-09-17-44354-extract-shared-footer-hint-wrapping-in-the-tui-copyberry|♯44354
-  Extract shared footer hint wrapping in the TUI @copyberry]]'
-- '[[Changes/Descript/2026-09-17-captions-redesigned|Captions, redesigned]]'
+- '[[Changes/Codex CLI/2026-09-17-15-developer-workflow-changes-in-rust-v0-155-0|15
+  Developer Workflow changes in rust-v0.155.0]]'
+- '[[Changes/GitHub Copilot CLI/2026-09-17-the-status-row-now-says-it-is-waiting-for-background-shells-instead-of-working-w|The
+  status row now says it is waiting for background shells, instead…]]'
+- '[[Changes/Kimi Code/2026-09-17-render-mermaid-code-blocks-as-diagrams-in-the-terminal-turn-it-off-under-setting|Render
+  mermaid code blocks as diagrams in the terminal]]'
 source_release: '[[Releases/Claude Code/claude-code-2026-09-18-v2-1-277-github-391616593-06a20f36|claude-code-2026-09-18-v2-1-277-github-391616593-06a20f36]]'
 source_type: github_releases
-theme: collaboration
+theme: developer-workflow
 title: Changed /ultrareview in non-interactive sessions to refuse when the repository
   has…
 type: change
@@ -62,7 +69,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # Changed `/ultrareview` in non-interactive sessions to refuse when the repository has…
 
-**Claude Code** · 2026-09-18 · [[Themes/collaboration|Collaboration]] · [Official source](https://github.com/anthropics/claude-code/releases/tag/v2.1.277) · from [[Releases/Claude Code/claude-code-2026-09-18-v2-1-277-github-391616593-06a20f36|v2.1.277]]
+**Claude Code** · 2026-09-18 · [[Themes/developer-workflow|Developer Workflow]] · [Official source](https://github.com/anthropics/claude-code/releases/tag/v2.1.277) · from [[Releases/Claude Code/claude-code-2026-09-18-v2-1-277-github-391616593-06a20f36|v2.1.277]]
+
+Theme classification reviewed: 2026-11-10 · Codex · archived-evidence semantic review. This is not a capability launch-date review.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -88,16 +97,16 @@ type: change
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Collaboration
+## Nearby in Developer Workflow
 
-- Earlier: 2026-09-17 · Descript · [[Changes/Descript/2026-09-17-captions-redesigned|Captions, redesigned]]
-- Later: 2026-09-18 · Devin · [[Changes/Devin/2026-09-18-mentions-and-session-links-in-microsoft-teams|Mentions and Session Links in Microsoft Teams]]
+- Earlier: 2026-09-17 · Kimi Code · [[Changes/Kimi Code/2026-09-17-render-mermaid-code-blocks-as-diagrams-in-the-terminal-turn-it-off-under-setting|Render mermaid code blocks as diagrams in the terminal]]
+- Later: 2026-09-18 · Devin · [[Changes/Devin/2026-09-18-perforce-workspace-follows-connection-changes|Perforce: Workspace Follows Connection Changes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

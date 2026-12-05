@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 3798d7affc64a31a49153cdc28c5be26ca6a7b82d79a2b388109584afe52e68a
+machine_hash: 792fc9af40b55592fd89e2d556a995e5294d098d22e9f4b57e5864311f681fad
 product: lovable
 product_name: Lovable
 record:
@@ -76,6 +76,8 @@ type: change
 # Select and sort files faster in the Files tab
 
 **Lovable** · 2026-10-15 · [[Themes/file-data|Files and Data]] · Launch · [Official source](https://docs.lovable.dev/changelog) · from [[Releases/Lovable/lovable-2026-10-15-2026-10-15-46556c18|Lovable updates — 2026-10-15]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -104,7 +106,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-in-document-export-there-s-a-field-where-the-user-can-add-the-number-of-seconds|Timecode offset]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-in-document-export-there-s-a-field-where-the-user-can-add-the-number-of-seconds|Timecode offset]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

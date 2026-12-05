@@ -1,23 +1,24 @@
 ---
 card_id: lovable-2026-09-10-6ca579
 date: '2026-09-10'
-description: 'Lovable · 2026-09-10 · Apps and Integrations: The [Lovable MCP server](https://docs.lovable.dev/integrations/lovable-mcp-server.md)
+description: 'Lovable · 2026-09-10 · Account and Access: The [Lovable MCP server](https://docs.lovable.dev/integrations/lovable-mcp-server.md)
   now works with Grok. Add…'
 diffusion:
-  first_in_tracked: '[[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If
-    you have a recording with each speaker with a different microphone, or saved…]]'
+  first_in_tracked: "[[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign
+    into Notion with your Apple ID \U0001F5DD️ The perfect combination of speedy and
+    secure]]"
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 2827
+  lag_days: 2235
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
-  theme: apps-integrations
+  theme: account-access
   tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: e92fceefa727ad4dade52b41b2036f1d22af4cf557262524bf178ecec1b3b889
+machine_hash: a5ee78223c752e716d7a2fcdb0a2f2e3f5a5a7793c4045d0376b251b6b8c83fb
 product: lovable
 product_name: Lovable
 record:
@@ -42,19 +43,19 @@ record:
   slug: lovable-mcp-now-works-with-grok
   source_release: lovable-2026-09-10-2026-09-10-3c3f563a
   source_type: lovable_changelog
-  theme: apps-integrations
+  theme: account-access
+  theme_resolution: semantic-boundary-review-v1
   title: Lovable MCP now works with Grok
   type: change
 related_changes:
-- '[[Changes/Claude Code/2026-09-10-7-apps-and-integrations-changes-in-v2-1-268|7
-  Apps and Integrations changes in v2.1.268]]'
-- '[[Changes/Dify/2026-09-10-12-apps-and-integrations-changes-in-1-17-1|12 Apps and
-  Integrations changes in 1.17.1]]'
-- '[[Changes/Lovable/2026-09-10-chat-connectors-canva-and-wispr-flow|Chat connectors:
-  Canva and Wispr Flow]]'
+- '[[Changes/LM Studio/2026-09-09-improved-sign-in-reliability|Improved sign-in reliability]]'
+- '[[Changes/Claude Code/2026-09-10-2-account-and-access-changes-in-v2-1-268|2 Account
+  and Access changes in v2.1.268]]'
+- '[[Changes/Dify/2026-09-10-6-account-and-access-changes-in-1-17-1|6 Account and
+  Access changes in 1.17.1]]'
 source_release: '[[Releases/Lovable/lovable-2026-09-10-2026-09-10-3c3f563a|lovable-2026-09-10-2026-09-10-3c3f563a]]'
 source_type: lovable_changelog
-theme: apps-integrations
+theme: account-access
 title: Lovable MCP now works with Grok
 type: change
 ---
@@ -62,7 +63,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # Lovable MCP now works with Grok
 
-**Lovable** · 2026-09-10 · [[Themes/apps-integrations|Apps and Integrations]] · Launch · [Official source](https://docs.lovable.dev/changelog) · from [[Releases/Lovable/lovable-2026-09-10-2026-09-10-3c3f563a|Lovable updates — 2026-09-10]]
+**Lovable** · 2026-09-10 · [[Themes/account-access|Account and Access]] · Launch · [Official source](https://docs.lovable.dev/changelog) · from [[Releases/Lovable/lovable-2026-09-10-2026-09-10-3c3f563a|Lovable updates — 2026-09-10]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -75,23 +78,23 @@ type: change
 ## Also in this release
 
 - [[Changes/Lovable/2026-09-10-chat-connectors-canva-and-wispr-flow|Chat connectors: Canva and Wispr Flow]] · Apps and Integrations
-- [[Changes/Lovable/2026-09-10-see-what-is-inside-a-zip-before-lovable-uses-it|See what is inside a ZIP before Lovable uses it]] · Context Window
 - [[Changes/Lovable/2026-09-10-share-your-lovable-invite-link-from-your-phone|Share your Lovable invite link from your phone]] · Pricing Model
 - [[Changes/Lovable/2026-09-10-sync-your-project-with-bitbucket-cloud|Sync your project with Bitbucket Cloud]] · Editor Experience
 - [[Changes/Lovable/2026-09-10-connect-your-app-to-cloudflare-api|Connect your app to Cloudflare API]] · Apps and Integrations
+- [[Changes/Lovable/2026-09-10-see-what-is-inside-a-zip-before-lovable-uses-it|See what is inside a ZIP before Lovable uses it]] · Other changes
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Apps and Integrations
+## Nearby in Account and Access
 
-- Earlier: 2026-09-10 · Dify · [[Changes/Dify/2026-09-10-12-apps-and-integrations-changes-in-1-17-1|12 Apps and Integrations changes in 1.17.1]]
-- Later: 2026-09-11 · ChatGPT · [[Changes/ChatGPT/2026-09-11-we-re-planning-to-retire-custom-gpts-across-chatgpt-plans-and-provide-a-migratio|Planned custom GPT retirement and migration to plugins]]
+- Earlier: 2026-09-10 · Dify · [[Changes/Dify/2026-09-10-6-account-and-access-changes-in-1-17-1|6 Account and Access changes in 1.17.1]]
+- Later: 2026-09-11 · Lovable · [[Changes/Lovable/2026-09-11-require-two-factor-authentication-for-your-workspace|Require two-factor authentication for your workspace]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

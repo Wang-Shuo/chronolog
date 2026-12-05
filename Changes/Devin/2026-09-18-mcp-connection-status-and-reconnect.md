@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 73e538db393736802185c9aab72b73baf6b74e14a112459105a16037627214f4
+machine_hash: 8ab1d830acda58059916f8cccf0fcc462a122ee1110a9a15b75001e88610b05c
 product: devin
 product_name: Devin
 record:
@@ -66,6 +66,8 @@ type: change
 # MCP Connection Status and Reconnect
 
 **Devin** · 2026-09-18 · [[Themes/apps-integrations|Apps and Integrations]] · Launch · [Official source](https://docs.devin.ai/release-notes/2026) · from [[Releases/Devin/devin-2026-09-18-2026-09-18-bb95ac6d|Devin updates — 2026-09-18]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,7 +89,7 @@ type: change
 - [[Changes/Devin/2026-09-18-enterprise-api-audit-logs-pagination|Enterprise API: Audit-Logs Pagination]] · Enterprise and Administration
 - [[Changes/Devin/2026-09-18-knowledge-is-moving-to-skills|Knowledge Is Moving to Skills]] · Apps and Integrations
 - [[Changes/Devin/2026-09-18-command-palette-open-devin-review-from-a-pr-link|Command Palette: Open Devin Review from a PR Link]] · Editor Experience
-- [[Changes/Devin/2026-09-18-connect-enterprise-mcps-with-your-own-account|Connect Enterprise MCPs with Your Own Account]] · Enterprise and Administration
+- [[Changes/Devin/2026-09-18-connect-enterprise-mcps-with-your-own-account|Connect Enterprise MCPs with Your Own Account]] · Account and Access
 - [[Changes/Devin/2026-09-18-filter-sessions-by-origin|Filter Sessions by Origin]] · Interface Experience
 <!-- chronolog:end -->
 
@@ -101,7 +103,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -1,22 +1,23 @@
 ---
 card_id: descript-2024-10-08-1d509a
 date: '2024-10-08'
-description: 'Descript · 2024-10-08 · Editor Experience: [Automatic multicam](https://help.descript.com/hc/en-us/articles/28736507904525-Automatic-multicam)
-  has received…'
+description: 'Descript · 2024-10-08 · Files and Data: [Automatic multicam](https://help.descript.com/hc/en-us/articles/28736507904525-Automatic-multicam)
+  has received major…'
 diffusion:
-  first_in_tracked: '[[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]'
+  first_in_tracked: '[[Changes/Descript/2019-09-18-in-document-export-there-s-a-field-where-the-user-can-add-the-number-of-seconds|Timecode
+    offset]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 2158
+  lag_days: 1847
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
-  theme: editor-experience
+  theme: file-data
   tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: launch
-machine_hash: 939ee985d8d1ff8f1be667113e259aef0bd597c681819db6dfbeaeac5babd05c
+machine_hash: 117106a22c211951a7871eb4a918adcc695b6db90411391f0c2000febf839f82
 product: descript
 product_name: Descript
 record:
@@ -51,19 +52,20 @@ record:
   slug: editor-updates
   source_release: descript-2024-10-08-670564dc958faa93e6166a33-dd601db4
   source_type: canny_changelog
-  theme: editor-experience
+  theme: file-data
+  theme_resolution: semantic-boundary-review-v1
   title: Editor Updates**
   type: change
 related_changes:
-- "[[Changes/Open WebUI/2024-09-26-chat-rename-tab-update-fixed-the-functionality-to-change-the-web-browser-s-tab-t|\U0001F3F7️
-  Chat Rename Tab Update]]"
-- '[[Changes/Aider/2024-09-29-3-editor-experience-changes-in-v0-58-0|3 Editor Experience
-  changes in v0.58.0]]'
-- '[[Changes/AnythingLLM/2024-10-03-1417-completion-timeout-by-timothycarambat-in-https-github-com-mintplex-labs-any|1417
-  completion timeout]]'
+- '[[Changes/Dify/2024-09-30-corrected-a-linking-error-in-help-documents-hjlarry-in-8508|Corrected
+  a linking error in help documents (@hjlarry in ♯8508)]]'
+- '[[Changes/AnythingLLM/2024-10-03-improve-remove-document-ux-by-shatfield4-in-https-github-com-mintplex-labs-anyth|Improve
+  remove document UX]]'
+- '[[Changes/Open WebUI/2024-10-07-2-files-and-data-changes-in-v0-3-31|2 Files and
+  Data changes in v0.3.31]]'
 source_release: '[[Releases/Descript/descript-2024-10-08-670564dc958faa93e6166a33-dd601db4|descript-2024-10-08-670564dc958faa93e6166a33-dd601db4]]'
 source_type: canny_changelog
-theme: editor-experience
+theme: file-data
 title: Editor Updates
 type: change
 ---
@@ -71,7 +73,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # Editor Updates**
 
-**Descript** · 2024-10-08 · [[Themes/editor-experience|Editor Experience]] · Launch · [Official source](https://feedback.descript.com/changelog/release-version-100) · from [[Releases/Descript/descript-2024-10-08-670564dc958faa93e6166a33-dd601db4|Release Version 100]]
+**Descript** · 2024-10-08 · [[Themes/file-data|Files and Data]] · Launch · [Official source](https://feedback.descript.com/changelog/release-version-100) · from [[Releases/Descript/descript-2024-10-08-670564dc958faa93e6166a33-dd601db4|Release Version 100]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -96,16 +100,16 @@ type: change
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Editor Experience
+## Nearby in Files and Data
 
-- Earlier: 2024-10-03 · AnythingLLM · [[Changes/AnythingLLM/2024-10-03-1417-completion-timeout-by-timothycarambat-in-https-github-com-mintplex-labs-any|1417 completion timeout]]
-- Later: 2024-10-09 · Cline · [[Changes/Cline/2024-10-09-no-more-staring-at-loading-spinners-responses-are-now-streamed-into-the-editor-a|No more staring at loading spinners: Responses are now streamed into the editor…]]
+- Earlier: 2024-10-07 · Open WebUI · [[Changes/Open WebUI/2024-10-07-2-files-and-data-changes-in-v0-3-31|2 Files and Data changes in v0.3.31]]
+- Later: 2024-10-21 · Dify · [[Changes/Dify/2024-10-21-2-files-and-data-changes-in-0-10-0|2 Files and Data changes in 0.10.0]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-in-document-export-there-s-a-field-where-the-user-can-add-the-number-of-seconds|Timecode offset]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -1,23 +1,24 @@
 ---
 card_id: raycast-2022-03-24-ffbf21
 date: '2022-03-24'
-description: 'Raycast · 2022-03-24 · Apps and Integrations: Root Search: Running app
-  activity indicator now respects Dock’s “Show indicator for running apps” preference…'
+description: 'Raycast · 2022-03-24 · Interface Experience: Root Search: Running app
+  activity indicator now respects Dock’s “Show indicator for running apps” preference.
+  When…'
 diffusion:
-  first_in_tracked: '[[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If
-    you have a recording with each speaker with a different microphone, or saved…]]'
+  first_in_tracked: '[[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed
+    Sidebar]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 1196
+  lag_days: 1075
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
-  theme: apps-integrations
+  theme: interface-experience
   tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 921e548f6b8419845414f1dc8004010d8c38617d4af1b2372216e97af2bd88e7
+machine_hash: 2943fd856d51b075e573ef1c6898c7b277f004ea22cf57a87ee049b12b25e291
 product: raycast
 product_name: Raycast
 record:
@@ -40,18 +41,19 @@ record:
   slug: root-search-running-app-activity-indicator-now-respects-dock-s-show-indicator-fo
   source_release: raycast-2022-03-24-macos-v1-1-31-0-de2d41b4
   source_type: raycast_changelog
-  theme: apps-integrations
+  theme: interface-experience
+  theme_resolution: semantic-boundary-review-v1
   title: 'Root Search: Running app activity indicator now respects Dock’s…'
   type: change
 related_changes:
-- '[[Changes/Raycast/2022-02-09-2-apps-and-integrations-changes-in-raycast-macos-v1-1-28-0|2
-  Apps and Integrations changes in Raycast macos-v1 1.28.0]]'
-- '[[Changes/Raycast/2022-02-23-2-apps-and-integrations-changes-in-raycast-macos-v1-1-29-0|2
-  Apps and Integrations changes in Raycast macos-v1 1.29.0]]'
-- '[[Changes/Raycast/2022-03-24-rich-extension-metadata|Rich Extension Metadata]]'
+- "[[Changes/Raycast/2022-02-23-emoji-picker|Emoji Picker \U0001F389 \U0001F973]]"
+- '[[Changes/Notion/2022-03-03-better-databases-with-quick-filters-the-redesigned-teams-sidebar-and-synced-data|Better
+  Databases with quick filters, the redesigned Teams sidebar, and Synced…]]'
+- '[[Changes/Raycast/2022-03-24-2-interface-experience-changes-in-raycast-macos-v1-1-31-0|2
+  Interface Experience changes in Raycast macos-v1 1.31.0]]'
 source_release: '[[Releases/Raycast/raycast-2022-03-24-macos-v1-1-31-0-de2d41b4|raycast-2022-03-24-macos-v1-1-31-0-de2d41b4]]'
 source_type: raycast_changelog
-theme: apps-integrations
+theme: interface-experience
 title: 'Root Search: Running app activity indicator now respects Dock’s…'
 type: change
 ---
@@ -59,7 +61,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # Root Search: Running app activity indicator now respects Dock’s…
 
-**Raycast** · 2022-03-24 · [[Themes/apps-integrations|Apps and Integrations]] · [Official source](https://www.raycast.com/changelog/macos-v1/1-31-0) · from [[Releases/Raycast/raycast-2022-03-24-macos-v1-1-31-0-de2d41b4|Raycast macos-v1 1.31.0]]
+**Raycast** · 2022-03-24 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://www.raycast.com/changelog/macos-v1/1-31-0) · from [[Releases/Raycast/raycast-2022-03-24-macos-v1-1-31-0-de2d41b4|Raycast macos-v1 1.31.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -79,16 +83,16 @@ type: change
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Apps and Integrations
+## Nearby in Interface Experience
 
-- Earlier: 2022-02-23 · Raycast · [[Changes/Raycast/2022-02-23-2-apps-and-integrations-changes-in-raycast-macos-v1-1-29-0|2 Apps and Integrations changes in Raycast macos-v1 1.29.0]]
-- Later: 2022-07-20 · Notion · [[Changes/Notion/2022-07-20-better-inline-link-previews|Better inline link previews]]
+- Earlier: 2022-03-03 · Notion · [[Changes/Notion/2022-03-03-better-databases-with-quick-filters-the-redesigned-teams-sidebar-and-synced-data|Better Databases with quick filters, the redesigned Teams sidebar, and Synced…]]
+- Later: 2022-04-06 · Raycast · [[Changes/Raycast/2022-04-06-root-search-improved-the-performance-of-indexing-apps-and-preferences|Root Search : Improved the performance of indexing apps and preferences]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

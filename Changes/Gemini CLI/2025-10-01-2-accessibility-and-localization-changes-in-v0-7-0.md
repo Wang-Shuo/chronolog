@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 47bd768c60f4721da75dfef9dc1a5760d68f3e74fdc836920e481e8fbe9ca1c2
+machine_hash: 81f4cf7f7bd248b1204a66326babab5220a295ac6bc84380ee8895e493a45a54
 product: gemini-cli
 product_name: Gemini CLI
 record:
@@ -62,6 +62,8 @@ type: change
 # 2 Accessibility and Localization changes in v0.7.0
 
 **Gemini CLI** · 2025-10-01 · [[Themes/accessibility-localization|Accessibility and Localization]] · Digest · [Official source](https://github.com/google-gemini/gemini-cli/releases/tag/v0.7.0) · from [[Releases/Gemini CLI/gemini-cli-2025-10-01-v0-7-0-github-251548156-78585420|Release v0.7.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -97,7 +99,7 @@ Source: https://github.com/google-gemini/gemini-cli/releases/tag/v0.7.0
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-11-19 · Raycast · [[Changes/Raycast/2020-11-19-improved-searching-for-localized-application-and-preference-names|Improved searching for localized application and preference names]]
+- Earliest classified record in the tracked set (unreviewed): 2020-11-19 · Raycast · [[Changes/Raycast/2020-11-19-improved-searching-for-localized-application-and-preference-names|Improved searching for localized application and preference names]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

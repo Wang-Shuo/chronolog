@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: aeb1275e6d2423f1aa5ec9b76f4b990be77cbac84a3ede12eb20cfb2dd2798b8
+machine_hash: f37aadae4c6ab2dc248cc2a5542fea0e84850113ae038df3694d382efd2a7e0b
 product: cline
 product_name: Cline
 record:
@@ -44,8 +44,8 @@ record:
   title: 3 Apps and Integrations changes in v3.69.0
   type: change
 related_changes:
+- '[[Changes/ElevenLabs/2026-03-02-javascript-sdk|JavaScript SDK]]'
 - '[[Changes/ElevenLabs/2026-03-02-python-sdk|Python SDK]]'
-- '[[Changes/ElevenLabs/2026-03-02-sdk-releases|SDK Releases]]'
 - '[[Changes/v0/2026-03-02-2-apps-and-integrations-changes-in-bug-fixes-and-improvements-for-mar-2nd|2
   Apps and Integrations changes in Bug fixes and improvements for Mar 2nd]]'
 source_release: '[[Releases/Cline/cline-2026-03-03-v3-69-0-github-292321177-f95c432e|cline-2026-03-03-v3-69-0-github-292321177-f95c432e]]'
@@ -59,6 +59,8 @@ type: change
 # 3 Apps and Integrations changes in v3.69.0
 
 **Cline** · 2026-03-03 · [[Themes/apps-integrations|Apps and Integrations]] · Digest · [Official source](https://github.com/cline/cline/releases/tag/v3.69.0) · from [[Releases/Cline/cline-2026-03-03-v3-69-0-github-292321177-f95c432e|v3.69.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -78,7 +80,7 @@ Source: https://github.com/cline/cline/releases/tag/v3.69.0
 
 - [[Changes/Cline/2026-03-03-restore-gpt-oss-native-file-editing-on-openai-compatible-models|Restore GPT-OSS native file editing on OpenAI-compatible models]] · Model Support
 - [[Changes/Cline/2026-03-03-trigger-auto-compaction-on-openrouter-context-overflow-errors|Trigger auto-compaction on OpenRouter context overflow errors]] · Context Window
-- [[Changes/Cline/2026-03-03-add-user-agent-header-to-requests-sent-to-the-cline-backend|Add User-Agent header to requests sent to the Cline backend]] · Agent Mode
+- [[Changes/Cline/2026-03-03-add-user-agent-header-to-requests-sent-to-the-cline-backend|Add User-Agent header to requests sent to the Cline backend]] · Reliability and Performance
 - [[Changes/Cline/2026-03-03-prevent-chinese-filename-escaping-in-diff-view|Prevent Chinese filename escaping in diff view]] · Editor Experience
 - [[Changes/Cline/2026-03-03-retry-nested-git-restore-and-prevent-silent-git-disabled-leftovers-in-checkpoint|Retry nested git restore and prevent silent .git_disabled leftovers in checkpoints]] · Developer Workflow
 - [[Changes/Cline/2026-03-03-add-default-auto-tag-workflow-for-publish-release-flow|Add default auto-tag workflow for publish release flow]] · Other changes
@@ -94,7 +96,7 @@ Source: https://github.com/cline/cline/releases/tag/v3.69.0
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

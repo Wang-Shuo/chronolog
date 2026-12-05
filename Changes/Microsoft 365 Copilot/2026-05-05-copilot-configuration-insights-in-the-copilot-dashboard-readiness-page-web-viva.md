@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: a5cc6b577447a476c621f4f8943003aef9baeef15bf615b8bbc264b8d7113896
+machine_hash: 2423ec1db4ac74d5ae17da26293dbc247d6623952a379a6b1737f25e36fb6e53
 product: microsoft-365-copilot
 product_name: Microsoft 365 Copilot
 record:
@@ -63,6 +63,8 @@ type: change
 # Copilot configuration insights in the Copilot Dashboard Readiness page…
 
 **Microsoft 365 Copilot** · 2026-05-05 · [[Themes/editor-experience|Editor Experience]] · Launch · [Official source](https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes#may-5-2026) · from [[Releases/Microsoft 365 Copilot/microsoft-365-copilot-2026-05-05-2026-05-05-1546c5f0|Microsoft 365 Copilot updates — 2026-05-05]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -89,7 +91,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

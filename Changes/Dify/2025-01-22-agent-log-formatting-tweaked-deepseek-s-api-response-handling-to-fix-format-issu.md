@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: change
-machine_hash: 1cae2617ec3b2a6b11d4bfd47575ccb21b365b07359c00a91721dc0774def05e
+machine_hash: 39b3e060ee9d8913ae8f55864a801bd7b3c30a782270bb4351b299d8070ebc68
 product: dify
 product_name: Dify
 record:
@@ -60,6 +60,8 @@ type: change
 # **Agent Log Formatting**
 
 **Dify** · 2025-01-22 · [[Themes/agent-mode|Agent Mode]] · [Official source](https://github.com/langgenius/dify/releases/tag/0.15.2) · from [[Releases/Dify/dify-2025-01-22-0-15-2-github-196033249-96b23bc1|v0.15.2]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,7 +89,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

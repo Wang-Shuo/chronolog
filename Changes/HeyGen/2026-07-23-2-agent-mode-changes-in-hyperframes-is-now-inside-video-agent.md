@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: ea9a0b61d4e11a0a0e718658bc54d7a36574e1ceb54a5943454ca2d2a8e11c13
+machine_hash: 71db0140758d902ff91cc185c6857e1b82076ee972c781df3a25866e754dc90a
 product: heygen
 product_name: HeyGen
 record:
@@ -62,6 +62,8 @@ type: change
 # 2 Agent Mode changes in HyperFrames is now inside Video Agent
 
 **HeyGen** · 2026-07-23 · [[Themes/agent-mode|Agent Mode]] · Digest · [Official source](https://heygen.noticeable.news/publications/hyperframes-is-now-inside-video-agent) · from [[Releases/HeyGen/heygen-2026-07-23-https-heygen-noticeable-news-publications-hyperframes-is-now-ins-73546d6b|HyperFrames is now inside Video Agent]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -80,7 +82,7 @@ Source: https://heygen.noticeable.news/publications/hyperframes-is-now-inside-vi
 - [[Changes/HeyGen/2026-07-23-the-video-agent-builds-a-complete-video-from-a-single-prompt-script-voiceover-av|The Video Agent builds a complete video from a single prompt]] · Multimodal Input
 - [[Changes/HeyGen/2026-07-23-the-agent-can-source-web-images-and-stock-or-generate-its-own-video-and-photos-a|The agent can source web images and stock, or generate its own video and photos…]] · Video Generation
 - [[Changes/HeyGen/2026-07-23-your-avatar-still-delivers-the-script-in-your-face-and-voice-no-camera-required|Your avatar still delivers the script in your face and voice, no camera required]] · Voice and Audio
-- [[Changes/HeyGen/2026-07-23-result-one-prompt-produces-a-complete-video-presenter-b-roll-captions-music-and|Result: One prompt produces a complete video: presenter, B-roll, captions, music…]] · Music Generation
+- [[Changes/HeyGen/2026-07-23-result-one-prompt-produces-a-complete-video-presenter-b-roll-captions-music-and|Result: One prompt produces a complete video: presenter, B-roll, captions, music…]] · Video Generation
 - [[Changes/HeyGen/2026-07-23-graphics-are-built-in-html-not-selected-from-preset-templates-which-makes-them-f|Graphics are built in HTML, not selected from preset templates, which makes them…]] · Other changes
 <!-- chronolog:end -->
 
@@ -94,7 +96,7 @@ Source: https://heygen.noticeable.news/publications/hyperframes-is-now-inside-vi
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

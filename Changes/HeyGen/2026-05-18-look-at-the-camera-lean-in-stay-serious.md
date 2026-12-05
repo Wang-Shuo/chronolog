@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: fa3f57c8a95628a29df2e386ea4e98462b67f107fd378b82ba97db237393c823
+machine_hash: befaeb3b8bf50f12610e8814d030424fb367475bbb649b8bdf0267830233a9c5
 product: heygen
 product_name: HeyGen
 record:
@@ -57,6 +57,8 @@ type: change
 # "Look at the camera, lean in, stay serious."
 
 **HeyGen** · 2026-05-18 · [[Themes/multimodal|Multimodal Input]] · [Official source](https://heygen.noticeable.news/publications/introducing-custom-motion-for-avatar-v) · from [[Releases/HeyGen/heygen-2026-05-18-https-heygen-noticeable-news-publications-introducing-custom-mot-2f2333e6|Introducing Custom Motion for Avatar V]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -82,7 +84,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

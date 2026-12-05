@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 8cfa96756f632f8a67a151c95021a48670db8a1c9614d730acc9c019afc4b5b9
+machine_hash: 8ba950349a6dc36125622a0cd4e15236efac79fe92495fdc32e0995fa81992bc
 product: devin
 product_name: Devin
 record:
@@ -55,6 +55,12 @@ record:
     score: 50
     theme: automation-scheduling
   theme_resolution: manual-semantic-rule-v1
+  theme_review:
+    rationale: Incident events trigger scheduled/automated responder workflows.
+    reviewed_on: '2026-11-10'
+    reviewer: Codex · archived-evidence semantic review
+    source_sha256: 06b4d94866cfed9aa87573fb5de5131fcc49e2b740b724da3962c864a39594df
+    theme: automation-scheduling
   title: PagerDuty Integration for Oncall and Automations
   type: change
 related_changes:
@@ -75,6 +81,8 @@ type: change
 # PagerDuty Integration for Oncall and Automations
 
 **Devin** · 2026-09-11 · [[Themes/automation-scheduling|Automation and Scheduling]] · Launch · [Official source](https://docs.devin.ai/release-notes/2026) · from [[Releases/Devin/devin-2026-09-11-2026-09-11-fe1ab3d8|Devin updates — 2026-09-11]]
+
+Theme classification reviewed: 2026-11-10 · Codex · archived-evidence semantic review. This is not a capability launch-date review.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,7 +94,7 @@ type: change
 <!-- chronolog:begin region="context" -->
 ## Also in this release
 
-- [[Changes/Devin/2026-09-11-teams-parity-improvements|Teams Parity Improvements]] · Collaboration
+- [[Changes/Devin/2026-09-11-teams-parity-improvements|Teams Parity Improvements]] · Mobile and Desktop
 - [[Changes/Devin/2026-09-11-azure-devops-citations|Azure DevOps Citations]] · Developer Workflow
 - [[Changes/Devin/2026-09-11-clearer-machine-startup-in-the-computer-tab|Clearer Machine Startup in the Computer Tab]] · Editor Experience
 - [[Changes/Devin/2026-09-11-customize-editor-improvements|Customize Editor Improvements]] · Editor Experience
@@ -111,7 +119,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-change-gain-with-volume-automation|Change gain, with volume automation]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-change-gain-with-volume-automation|Change gain, with volume automation]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

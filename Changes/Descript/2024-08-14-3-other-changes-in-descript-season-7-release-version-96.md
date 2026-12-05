@@ -8,7 +8,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 8cfe99052f3f52c72f4d45ad3466dbf64dc050b8c0ebf2cebee842552a7cdf8f
+machine_hash: a976c50c4d3b7df440702e51ba1d6439e5b0777df3ec22b5342348bfa542bb1c
 product: descript
 product_name: Descript
 record:
@@ -70,8 +70,8 @@ Source: https://feedback.descript.com/changelog/descript-season-7-release-versio
 - [[Changes/Descript/2024-08-14-the-title-field-has-been-added-back-to-compositions-so-you-can-update-the-title|The Title field has been added back to Compositions so you can update the title…]] · Interface Experience
 - [[Changes/Descript/2024-08-14-regenerate-with-sequences|Regenerate with Sequences]] · Multimodal Input
 - [[Changes/Descript/2024-08-14-import-from-zoom|Import from Zoom]] · Editor Experience
-- [[Changes/Descript/2024-08-14-ai-usage-monitoring-in-settings|AI Usage monitoring in Settings]] · Pricing Model
-- [[Changes/Descript/2024-08-14-flatten-tracks-on-web-and-desktop-preview|Flatten Tracks on Web and Desktop preview]] · Mobile and Desktop
+- [[Changes/Descript/2024-08-14-ai-usage-monitoring-in-settings|AI Usage monitoring in Settings]] · Interface Experience
+- [[Changes/Descript/2024-08-14-flatten-tracks-on-web-and-desktop-preview|Flatten Tracks on Web and Desktop preview]] · Reliability and Performance
 - [[Changes/Descript/2024-08-14-we-ve-added-vp9-to-the-list-of-unsupported-https-help-descript-com-hc-en-us-arti|Descript adds VP9 to the list…]] · Multimodal Input
 <!-- chronolog:end -->
 

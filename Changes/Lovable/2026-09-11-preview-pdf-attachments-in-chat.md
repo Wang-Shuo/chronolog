@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: bf5bcf8eac7516d21ef0cd5cd801517a574bfeec29bc5ed59102391ff5a63736
+machine_hash: b5c6fa766e3d6b284e68d64d6111003b2089d577cdf7e0112293ce1523c13af0
 product: lovable
 product_name: Lovable
 record:
@@ -45,12 +45,12 @@ record:
   title: Preview PDF attachments in chat
   type: change
 related_changes:
+- '[[Changes/Cursor/2026-09-10-you-shouldn-t-have-to-onboard-an-agent-every-time-you-start-a-task-each-project|Shared
+  context]]'
 - '[[Changes/Cursor/2026-09-10-today-we-re-launching-projects-in-cursor-projects-lets-you-take-on-larger-bodies-51d06c|Cursor
   launches Projects]]'
 - '[[Changes/Dify/2026-09-10-6-context-window-changes-in-1-17-1|6 Context Window changes
   in 1.17.1]]'
-- '[[Changes/Lovable/2026-09-10-see-what-is-inside-a-zip-before-lovable-uses-it|See
-  what is inside a ZIP before Lovable uses it]]'
 source_release: '[[Releases/Lovable/lovable-2026-09-11-2026-09-11-fe1ab3d8|lovable-2026-09-11-2026-09-11-fe1ab3d8]]'
 source_type: lovable_changelog
 theme: context-window
@@ -62,6 +62,8 @@ type: change
 # Preview PDF attachments in chat
 
 **Lovable** · 2026-09-11 · [[Themes/context-window|Context Window]] · Launch · [Official source](https://docs.lovable.dev/changelog) · from [[Releases/Lovable/lovable-2026-09-11-2026-09-11-fe1ab3d8|Lovable updates — 2026-09-11]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -78,21 +80,21 @@ type: change
 - [[Changes/Lovable/2026-09-11-require-two-factor-authentication-for-your-workspace|Require two-factor authentication for your workspace]] · Account and Access
 - [[Changes/Lovable/2026-09-11-lock-workspace-membership-to-your-identity-provider|Lock workspace membership to your identity provider]] · Enterprise and Administration
 - [[Changes/Lovable/2026-09-11-edit-an-sso-provider-s-connection-settings|Edit an SSO provider's connection settings]] · Enterprise and Administration
-- [[Changes/Lovable/2026-09-11-connect-other-mcp-clients-to-the-lovable-mcp-server|Connect other MCP clients to the Lovable MCP server]] · Apps and Integrations
+- [[Changes/Lovable/2026-09-11-connect-other-mcp-clients-to-the-lovable-mcp-server|Connect other MCP clients to the Lovable MCP server]] · Account and Access
 - [[Changes/Lovable/2026-09-11-clearer-sharing-settings-for-connections|Clearer sharing settings for connections]] · Collaboration
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Context Window
 
-- Earlier: 2026-09-10 · Lovable · [[Changes/Lovable/2026-09-10-see-what-is-inside-a-zip-before-lovable-uses-it|See what is inside a ZIP before Lovable uses it]]
+- Earlier: 2026-09-10 · Dify · [[Changes/Dify/2026-09-10-6-context-window-changes-in-1-17-1|6 Context Window changes in 1.17.1]]
 - Later: 2026-09-11 · OpenClaw · [[Changes/OpenClaw/2026-09-11-2-context-window-changes-in-v2026-9-4|2 Context Window changes in v2026.9.4]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

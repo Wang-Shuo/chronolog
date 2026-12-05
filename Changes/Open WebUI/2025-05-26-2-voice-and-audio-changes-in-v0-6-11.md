@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 91cef57f90c5cbaa88a592082907a098496aaac17aec9f70a53649c3852ee4f1
+machine_hash: 7199c1429abea8d244f49c7cd9ae9767ef966bbfca3e845514811b703c28c87a
 product: open-webui
 product_name: Open WebUI
 record:
@@ -63,6 +63,8 @@ type: change
 # 2 Voice and Audio changes in v0.6.11
 
 **Open WebUI** · 2025-05-26 · [[Themes/voice|Voice and Audio]] · Digest · [Official source](https://github.com/open-webui/open-webui/releases/tag/v0.6.11) · from [[Releases/Open WebUI/open-webui-2025-05-26-v0-6-11-github-221095369-94c4d4cc|v0.6.11]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -98,13 +100,13 @@ Source: https://github.com/open-webui/open-webui/releases/tag/v0.6.11
 ## Nearby in Voice and Audio
 
 - Earlier: 2025-05-26 · ElevenLabs · [[Changes/ElevenLabs/2025-05-26-text-to-speech|Text to Speech]]
-- Later: 2025-05-27 · Dify · [[Changes/Dify/2025-05-27-2-voice-and-audio-changes-in-1-4-1|2 Voice and Audio changes in 1.4.1]]
+- Later: 2025-05-28 · Open WebUI · [[Changes/Open WebUI/2025-05-28-reliable-read-aloud-text-to-speech-read-aloud-now-works-seamlessly-across-messag|🔊 Reliable Read Aloud (Text-to-Speech)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

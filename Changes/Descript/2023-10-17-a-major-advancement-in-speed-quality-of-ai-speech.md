@@ -1,23 +1,23 @@
 ---
 card_id: descript-2023-10-17-11835a
 date: '2023-10-17'
-description: 'Descript · 2023-10-17 · Reliability and Performance: With our new Al
-  voice model, training [**AI…'
+description: 'Descript · 2023-10-17 · Voice and Audio: With our new Al voice model,
+  training [**AI speakers**](https://help.descript.com/hc/en-us/articles/20303394137869)…'
 diffusion:
-  first_in_tracked: '[[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening
-    Projects is now much faster]]'
+  first_in_tracked: '[[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support
+    for Inline Notes]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 1793
+  lag_days: 1926
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
-  theme: reliability-performance
+  theme: voice
   tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: launch
-machine_hash: 9b50f775d38253922443263c9762496a6a7a51234c9b8aae5b37147b0a943cf2
+machine_hash: 452219ceb9d12084b4bfb2b7b9ebd8dbb07e58bc99a489975ba2430c7f621ff3
 product: descript
 product_name: Descript
 record:
@@ -55,19 +55,26 @@ record:
   slug: a-major-advancement-in-speed-quality-of-ai-speech
   source_release: descript-2023-10-17-6529b7089d86ac6046817e11-eb5c0e53
   source_type: canny_changelog
-  theme: reliability-performance
+  theme: voice
+  theme_resolution: semantic-boundary-review-v1
+  theme_review:
+    rationale: Voice-model training and natural speech are the actual capabilities.
+    reviewed_on: '2026-11-10'
+    reviewer: Codex · archived-evidence semantic review
+    source_sha256: db39d88910a3f5d4f4fe5b9f61616134a70795b9fad7a271565934579f5f1049
+    theme: voice
   title: A major advancement in speed & quality of AI speech
   type: change
 related_changes:
-- '[[Changes/Cursor/2023-10-01-indexing-should-now-be-faster-more-stable-and-use-less-of-your-system-resources-c870a3|Indexing
-  should now be faster, more stable, and use less of your system resources]]'
-- '[[Changes/Ollama/2023-10-12-2-reliability-and-performance-changes-in-v0-1-2|2 Reliability
-  and Performance changes in v0.1.2]]'
-- '[[Changes/Ollama/2023-10-13-improved-gpu-allocation-for-older-gpus-to-fix-out-of-memory-errors|Improved
-  GPU allocation for older GPUs to fix "out of memory" errors]]'
+- '[[Changes/Descript/2023-09-28-this-tool-can-be-used-to-address-problems-with-audio-drift-in-an-audio-or-video|This
+  tool can be used to address problems with audio drift in an audio or video file…]]'
+- '[[Changes/Descript/2023-09-28-repair-audio-drift-added-a-new-file-repair-tool-https-help-descript-com-hc-en-us|
+  Repair audio drift: Added a new file repair…]]'
+- '[[Changes/Superwhisper/2023-10-11-realtime-audio-soundwave-visualization|Realtime
+  audio soundwave visualization]]'
 source_release: '[[Releases/Descript/descript-2023-10-17-6529b7089d86ac6046817e11-eb5c0e53|descript-2023-10-17-6529b7089d86ac6046817e11-eb5c0e53]]'
 source_type: canny_changelog
-theme: reliability-performance
+theme: voice
 title: A major advancement in speed & quality of AI speech
 type: change
 ---
@@ -75,7 +82,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # A major advancement in speed & quality of AI speech
 
-**Descript** · 2023-10-17 · [[Themes/reliability-performance|Reliability and Performance]] · Launch · [Official source](https://feedback.descript.com/changelog/introducing-ai-speakers) · from [[Releases/Descript/descript-2023-10-17-6529b7089d86ac6046817e11-eb5c0e53|Introducing AI Speakers]]
+**Descript** · 2023-10-17 · [[Themes/voice|Voice and Audio]] · Launch · [Official source](https://feedback.descript.com/changelog/introducing-ai-speakers) · from [[Releases/Descript/descript-2023-10-17-6529b7089d86ac6046817e11-eb5c0e53|Introducing AI Speakers]]
+
+Theme classification reviewed: 2026-11-10 · Codex · archived-evidence semantic review. This is not a capability launch-date review.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -99,16 +108,16 @@ type: change
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Reliability and Performance
+## Nearby in Voice and Audio
 
-- Earlier: 2023-10-13 · Ollama · [[Changes/Ollama/2023-10-13-improved-gpu-allocation-for-older-gpus-to-fix-out-of-memory-errors|Improved GPU allocation for older GPUs to fix "out of memory" errors]]
-- Later: 2023-10-20 · Ollama · [[Changes/Ollama/2023-10-20-ollama-run-will-now-show-more-descriptive-errors-when-encountering-runtime-issue|ollama run will now show more descriptive errors when encountering runtime issues…]]
+- Earlier: 2023-10-11 · Superwhisper · [[Changes/Superwhisper/2023-10-11-realtime-audio-soundwave-visualization|Realtime audio soundwave visualization]]
+- Later: 2023-10-25 · Superwhisper · [[Changes/Superwhisper/2023-10-25-make-size-of-audio-wave-larger|Make size of audio wave larger]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

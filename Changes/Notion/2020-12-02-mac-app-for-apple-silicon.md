@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 74ae9c2734fd1e27c0505d04010e5a7cdb14e0f3dc4fbd7f8733870acf1e3756
+machine_hash: 9fca06aa594f19b4b25af838ccd3ce789ac72029ea212d842f351de27f5e0208
 product: notion
 product_name: Notion
 record:
@@ -47,11 +47,12 @@ record:
   title: "Mac App for Apple Silicon \U0001F4BB"
   type: change
 related_changes:
+- '[[Changes/Descript/2020-10-21-with-descript-s-new-screen-recording-utility-you-can-now-take-screen-recordings|Screen
+  Recorder]]'
 - '[[Changes/Raycast/2020-10-21-file-search-added-more-actions-to-copy-files-and-file-names-show-info-in-the-fin|File
   Search: Added more actions to copy files and file names, show info…]]'
 - '[[Changes/Raycast/2020-11-19-we-now-prevent-the-app-from-silently-being-terminated-by-macos-under-certain-con|We
   now prevent the app from silently being terminated by macOS under certain conditions]]'
-- "[[Changes/Notion/2020-11-24-new-widgets-for-ios-14|New widgets for iOS 14 \U0001F4CC]]"
 source_release: '[[Releases/Notion/notion-2020-12-02-https-www-notion-com-releases-2020-12-02-55a10472|notion-2020-12-02-https-www-notion-com-releases-2020-12-02-55a10472]]'
 source_type: notion_changelog
 theme: mobile-desktop
@@ -63,6 +64,8 @@ type: change
 # Mac App for Apple Silicon 💻
 
 **Notion** · 2020-12-02 · [[Themes/mobile-desktop|Mobile and Desktop]] · Launch · [Official source](https://www.notion.com/releases/2020-12-02) · from [[Releases/Notion/notion-2020-12-02-https-www-notion-com-releases-2020-12-02-55a10472|Switch from Confluence 📘]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -81,14 +84,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Mobile and Desktop
 
-- Earlier: 2020-11-24 · Notion · [[Changes/Notion/2020-11-24-new-widgets-for-ios-14|New widgets for iOS 14 📌]]
+- Earlier: 2020-11-19 · Raycast · [[Changes/Raycast/2020-11-19-we-now-prevent-the-app-from-silently-being-terminated-by-macos-under-certain-con|We now prevent the app from silently being terminated by macOS under certain conditions]]
 - Later: 2020-12-17 · Descript · [[Changes/Descript/2020-12-17-descript-now-has-support-for-macos-big-sur-this-comes-by-way-of-a-brand-new-vide|Big Sur Support and Performance Improvements]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

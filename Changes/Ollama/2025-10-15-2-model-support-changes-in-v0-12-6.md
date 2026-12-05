@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 7535095f24d2ed7314b7a19cc8a5da7a0055c87b8f4c2f87e752c9b4c7e5c5ee
+machine_hash: 3e4043d22d419eeba3526fd98ce2269fd2454bdf5511b2d1b9a7950afec66a2a
 product: ollama
 product_name: Ollama
 record:
@@ -44,9 +44,8 @@ record:
   title: 2 Model Support changes in v0.12.6
   type: change
 related_changes:
+- '[[Changes/Claude/2025-10-15-claude-in-chrome-updates|Claude in Chrome updates]]'
 - '[[Changes/Claude/2025-10-15-claude-haiku-4-5-launch|Claude Haiku 4.5 launch]]'
-- '[[Changes/Gemini CLI/2025-10-15-3-model-support-changes-in-v0-9-0|3 Model Support
-  changes in v0.9.0]]'
 - '[[Changes/GitHub Copilot CLI/2025-10-15-added-each-model-s-premium-request-multiplier-to-the-model-list-currently-all-ou|Added
   each model''s premium request multiplier to the /model list…]]'
 source_release: '[[Releases/Ollama/ollama-2025-10-15-v0-12-6-github-254837655-c69558b6|ollama-2025-10-15-v0-12-6-github-254837655-c69558b6]]'
@@ -60,6 +59,8 @@ type: change
 # 2 Model Support changes in v0.12.6
 
 **Ollama** · 2025-10-15 · [[Themes/model-support|Model Support]] · Digest · [Official source](https://github.com/ollama/ollama/releases/tag/v0.12.6) · from [[Releases/Ollama/ollama-2025-10-15-v0-12-6-github-254837655-c69558b6|v0.12.6]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -89,7 +90,7 @@ Source: https://github.com/ollama/ollama/releases/tag/v0.12.6
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

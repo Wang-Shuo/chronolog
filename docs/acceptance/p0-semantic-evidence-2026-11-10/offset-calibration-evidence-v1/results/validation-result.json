@@ -1,0 +1,8 @@
+{
+  "count": 133,
+  "correct": 79,
+  "baseline_correct": 79,
+  "corrected": 1,
+  "regressed": 1,
+  "gate_passed": false
+}

@@ -1,0 +1,14 @@
+{"stage": "extractor-loaded", "active_gpu_gib": 4.692041881382465}
+{"stage": "extractor-prefix-ready", "tokens": 298}
+{"stage": "observation-complete", "completed": 1, "total": 6, "valid": true, "stop": null, "elapsed_s": 1.627}
+{"stage": "observation-complete", "completed": 2, "total": 6, "valid": true, "stop": null, "elapsed_s": 1.379}
+{"stage": "generating-observation", "record": 3, "tokens": 32}
+{"stage": "observation-complete", "completed": 3, "total": 6, "valid": true, "stop": null, "elapsed_s": 1.606}
+{"stage": "generating-observation", "record": 4, "tokens": 32}
+{"stage": "observation-complete", "completed": 4, "total": 6, "valid": true, "stop": null, "elapsed_s": 3.529}
+{"stage": "generating-observation", "record": 5, "tokens": 32}
+{"stage": "observation-complete", "completed": 5, "total": 6, "valid": true, "stop": null, "elapsed_s": 2.837}
+{"stage": "generating-observation", "record": 6, "tokens": 32}
+{"stage": "observation-complete", "completed": 6, "total": 6, "valid": true, "stop": null, "elapsed_s": 2.785}
+{"version": 1, "complete": true, "requested": 6, "valid_observations": 6, "stop": null, "manifest_sha256": "87a6514216f4ab81213ce9bfff89052e33bd06184b4e79c4a3b110167f52103c", "observations_sha256": "80f82a09e8e2adc54b6e353dd6eec3d70fdf1863758e218da7374f8e85fba5c0", "peak_gpu_gib": 5.065718913450837}
+{"complete": true, "exit_code": 0, "watchdog_stop": null, "elapsed_s": 24.854}

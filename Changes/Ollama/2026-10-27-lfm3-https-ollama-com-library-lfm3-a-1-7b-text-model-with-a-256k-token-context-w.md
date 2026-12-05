@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 4d9ab17cff6e54803f7fbfcc6d2ecbc3ec4368c739543c9222835af352040ea5
+machine_hash: 1d54b7f0faf4f7ea23c4edc4b9f9b3e37914b715efa8ab51a56f76e46ff8d480
 product: ollama
 product_name: Ollama
 record:
@@ -56,11 +56,11 @@ record:
     context…'
   type: change
 related_changes:
-- '[[Changes/Codex CLI/2026-10-27-2-context-window-changes-in-rust-v0-165-0|2 Context
-  Window changes in rust-v0.165.0]]'
 - '[[Changes/Krea/2026-10-27-api-usage-page|API Usage page]]'
 - '[[Changes/Krea/2026-10-27-personal-and-service-api-tokens|Personal and service
   API tokens]]'
+- '[[Changes/Microsoft 365 Copilot/2026-10-27-new-copilot-notebooks-design-in-the-microsoft-copilot-app-ios-ios-microsoft-365|New
+  Copilot Notebooks design in the Microsoft Copilot App (iOS)…]]'
 source_release: '[[Releases/Ollama/ollama-2026-10-27-v0-40-12-github-424898500-14e64d40|ollama-2026-10-27-v0-40-12-github-424898500-14e64d40]]'
 source_type: github_releases
 theme: context-window
@@ -72,6 +72,8 @@ type: change
 # [lfm3](https://ollama.com/library/lfm3): a 1.7B text model with a 256K-token context…
 
 **Ollama** · 2026-10-27 · [[Themes/context-window|Context Window]] · [Official source](https://github.com/ollama/ollama/releases/tag/v0.40.12) · from [[Releases/Ollama/ollama-2026-10-27-v0-40-12-github-424898500-14e64d40|v0.40.12]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -92,14 +94,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Context Window
 
-- Earlier: 2026-10-27 · Krea · [[Changes/Krea/2026-10-27-personal-and-service-api-tokens|Personal and service API tokens]]
+- Earlier: 2026-10-27 · Microsoft 365 Copilot · [[Changes/Microsoft 365 Copilot/2026-10-27-new-copilot-notebooks-design-in-the-microsoft-copilot-app-ios-ios-microsoft-365|New Copilot Notebooks design in the Microsoft Copilot App (iOS)…]]
 - Later: 2026-10-27 · OpenCode · [[Changes/OpenCode/2026-10-27-3-context-window-changes-in-v2-2-0|3 Context Window changes in v2.2.0]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

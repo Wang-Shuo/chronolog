@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 81a84be83c124c20c636bb47786353cdfbbcc59c22094e6a2a2614fd4b471183
+machine_hash: b418a86dda325c71db213408e4ab24c0432a40d1b7370204a6af9ccb92ab69c6
 product: dify
 product_name: Dify
 record:
@@ -57,6 +57,8 @@ type: change
 # **Admin API Keys skip CSRF** — automation now flows smoother than espresso
 
 **Dify** · 2025-12-11 · [[Themes/automation-scheduling|Automation and Scheduling]] · [Official source](https://github.com/langgenius/dify/releases/tag/1.11.0) · from [[Releases/Dify/dify-2025-12-11-1-11-0-github-269442254-945416fa|v1.11.0 - Your knowledge base just went from mono to full HD]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -76,12 +78,12 @@ type: change
 - [[Changes/Dify/2025-12-11-2-developer-workflow-changes-in-1-11-0|2 Developer Workflow changes in 1.11.0]] · Developer Workflow
 - [[Changes/Dify/2025-12-11-3-reliability-and-performance-changes-in-1-11-0|3 Reliability and Performance changes in 1.11.0]] · Reliability and Performance
 - [[Changes/Dify/2025-12-11-3-interface-experience-changes-in-1-11-0|3 Interface Experience changes in 1.11.0]] · Interface Experience
-- [[Changes/Dify/2025-12-11-9-model-support-changes-in-1-11-0|9 Model Support changes in 1.11.0]] · Model Support
 - [[Changes/Dify/2025-12-11-2-safety-and-privacy-changes-in-1-11-0|2 Safety and Privacy changes in 1.11.0]] · Safety and Privacy
 - [[Changes/Dify/2025-12-11-11-multimodal-input-changes-in-1-11-0|11 Multimodal Input changes in 1.11.0]] · Multimodal Input
 - [[Changes/Dify/2025-12-11-2-context-window-changes-in-1-11-0|2 Context Window changes in 1.11.0]] · Context Window
 - [[Changes/Dify/2025-12-11-2-agent-mode-changes-in-1-11-0|2 Agent Mode changes in 1.11.0]] · Agent Mode
 - [[Changes/Dify/2025-12-11-186-other-changes-in-1-11-0|186 other changes in 1.11.0]] · Other changes
+- [[Changes/Dify/2025-12-11-9-model-support-changes-in-1-11-0|9 other changes in 1.11.0]] · Other changes
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
@@ -94,7 +96,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-change-gain-with-volume-automation|Change gain, with volume automation]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-change-gain-with-volume-automation|Change gain, with volume automation]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

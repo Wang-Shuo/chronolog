@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 3822964632a3aacc8f5180a442452eeb9b13dfa76878c431506ad4192bba6c52
+machine_hash: 6a1b9e1a0cdd52dcb553e63d4f91b1aa38b09966cc7eb83e21b4ac0a1a403d7b
 product: raycast
 product_name: Raycast
 record:
@@ -62,6 +62,8 @@ type: change
 # Add a new icon for the dynamic Open in Browser command
 
 **Raycast** · 2021-07-29 · [[Themes/developer-workflow|Developer Workflow]] · [Official source](https://www.raycast.com/changelog/macos-v1/1-21-0) · from [[Releases/Raycast/raycast-2021-07-29-macos-v1-1-21-0-244b3d16|Raycast macos-v1 1.21.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -75,7 +77,7 @@ type: change
 
 - [[Changes/Raycast/2021-07-29-2-interface-experience-changes-in-raycast-macos-v1-1-21-0|2 Interface Experience changes in Raycast macos-v1 1.21.0]] · Interface Experience
 - [[Changes/Raycast/2021-07-29-2-search-and-browsing-changes-in-raycast-macos-v1-1-21-0|2 Search and Browsing changes in Raycast macos-v1 1.21.0]] · Search and Browsing
-- [[Changes/Raycast/2021-07-29-root-search-add-support-for-detecting-apps-or-preferences-via-symlinked-folders|Root Search : Add support for detecting apps or preferences via symlinked folders]] · Apps and Integrations
+- [[Changes/Raycast/2021-07-29-root-search-add-support-for-detecting-apps-or-preferences-via-symlinked-folders|Root Search : Add support for detecting apps or preferences via symlinked folders]] · Interface Experience
 - [[Changes/Raycast/2021-07-29-improve-cold-start-performance-enhance-in-app-updates|Improve cold start performance, enhance in-app updates]] · Reliability and Performance
 - [[Changes/Raycast/2021-07-29-4-other-changes-in-raycast-macos-v1-1-21-0|4 other changes in Raycast macos-v1 1.21.0]] · Other changes
 <!-- chronolog:end -->
@@ -90,7 +92,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
+- Earliest classified record in the tracked set (unreviewed): 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

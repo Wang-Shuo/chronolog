@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 1399f9277fef0813d0b1a8985b5cf79eb3083a2c8a842055c0e77daaf3df295e
+machine_hash: 8f4a53cd2179b0497fe4b8d03834ee05f58b5eb99cf1e3085f9966efdc6af60e
 product: open-webui
 product_name: Open WebUI
 record:
@@ -41,6 +41,12 @@ record:
   source_release: open-webui-2024-04-16-v0-1-119-github-151455027-5e225ace
   source_type: github_releases
   theme: reliability-performance
+  theme_review:
+    rationale: The archived excerpt supports this product/theme scope.
+    reviewed_on: '2026-11-10'
+    reviewer: Codex · archived-evidence semantic review
+    source_sha256: d560f7aec0d0493feb14d2b8aa20d50811150db5a3192a6b487b50d9234961a9
+    theme: reliability-performance
   title: "**\U0001F433 Docker Optimization**"
   type: change
 related_changes:
@@ -61,6 +67,8 @@ type: change
 # **🐳 Docker Optimization**
 
 **Open WebUI** · 2024-04-16 · [[Themes/reliability-performance|Reliability and Performance]] · [Official source](https://github.com/open-webui/open-webui/releases/tag/v0.1.119) · from [[Releases/Open WebUI/open-webui-2024-04-16-v0-1-119-github-151455027-5e225ace|v0.1.119]]
+
+Theme classification reviewed: 2026-11-10 · Codex · archived-evidence semantic review. This is not a capability launch-date review.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -88,7 +96,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

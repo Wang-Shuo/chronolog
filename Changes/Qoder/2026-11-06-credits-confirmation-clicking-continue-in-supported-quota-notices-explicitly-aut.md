@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: policy
-machine_hash: 425be54c0d429b8392c31ea63726a38a7695d5dcd04e6bc4919ecdd5e3592bf6
+machine_hash: 7867295df57362d20da538deb1f1b5011612ff207a30d0b6e1f5443afa4ad088
 product: qoder
 product_name: Qoder
 record:
@@ -45,6 +45,12 @@ record:
   theme: pricing-model
   theme_matches: []
   theme_resolution: manual-semantic-rule-v2
+  theme_review:
+    rationale: The continuation dialog explicitly authorizes billed credit usage.
+    reviewed_on: '2026-11-10'
+    reviewer: Codex · archived-evidence semantic review
+    source_sha256: c08d4287607c53b41164ae1687c22fad5f41234d6a212a28d65473298ead230f
+    theme: pricing-model
   title: '**Credits confirmation**: Clicking “Continue” in supported quota notices
     explicitly…'
   type: change
@@ -66,6 +72,8 @@ type: change
 # **Credits confirmation**: Clicking “Continue” in supported quota notices explicitly…
 
 **Qoder** · 2026-11-06 · [[Themes/pricing-model|Pricing Model]] · Policy · [Official source](https://changelog.qoder.com/app#0.5.6) · from [[Releases/Qoder/qoder-2026-11-06-0-5-6-380e4610|Qoder 0.5.6]]
+
+Theme classification reviewed: 2026-11-10 · Codex · archived-evidence semantic review. This is not a capability launch-date review.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -91,7 +99,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

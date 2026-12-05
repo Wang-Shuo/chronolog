@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 32f20bddffa65a4a03af8baf085ce0b5b5de38590ae70683e612117ab0e44ff3
+machine_hash: a467293c3a4ec7ad55bd940e16f8786b730e615089b8d97c96bc086d6772cda5
 product: krea
 product_name: Krea
 record:
@@ -67,6 +67,8 @@ type: change
 # Workspace and model updates
 
 **Krea** · 2026-10-26 · [[Themes/model-support|Model Support]] · Launch · [Official source](https://www.krea.ai/docs/changelog) · from [[Releases/Krea/krea-2026-10-26-2026-10-26-kling-4-0-for-video-krea-for-touchdesigner-more-agent-17704a61|Kling 4.0 for video, Krea for TouchDesigner, more Agent plugins, open tools for signed-out visitors, 9 free Krea 3 images, signed webhooks, and fixes]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -104,7 +106,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

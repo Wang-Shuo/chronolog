@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 00b5d71142914bf09135132eb81679b68889f965ffb540cde2a8b117587618fc
+machine_hash: ee1fcaedca6a96e118358430c8296c5c8fd8bb5ba176c03d413170caba620754
 product: dify
 product_name: Dify
 record:
@@ -67,6 +67,8 @@ type: change
 # 5 Apps and Integrations changes in 1.4.1
 
 **Dify** · 2025-05-27 · [[Themes/apps-integrations|Apps and Integrations]] · Digest · [Official source](https://github.com/langgenius/dify/releases/tag/1.4.1) · from [[Releases/Dify/dify-2025-05-27-1-4-1-github-221175130-8bd5e73e|v1.4.1]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -89,13 +91,13 @@ Source: https://github.com/langgenius/dify/releases/tag/1.4.1
 ## Also in this release
 
 - [[Changes/Dify/2025-05-27-3-safety-and-privacy-changes-in-1-4-1|3 Safety and Privacy changes in 1.4.1]] · Safety and Privacy
-- [[Changes/Dify/2025-05-27-3-model-support-changes-in-1-4-1|3 Model Support changes in 1.4.1]] · Model Support
 - [[Changes/Dify/2025-05-27-performance-optimizations-improved-several-workflows-including-the-validation-lo|Performance Optimizations: Improved several workflows, including the validation…]] · Reliability and Performance
 - [[Changes/Dify/2025-05-27-2-developer-workflow-changes-in-1-4-1|2 Developer Workflow changes in 1.4.1]] · Developer Workflow
 - [[Changes/Dify/2025-05-27-feat-workflow-add-variable-node-jump-navigation-and-persist-node-dimensions-posi|feat(workflow): Add variable node jump navigation and persist node dimensions/position]] · Interface Experience
-- [[Changes/Dify/2025-05-27-2-voice-and-audio-changes-in-1-4-1|2 Voice and Audio changes in 1.4.1]] · Voice and Audio
+- [[Changes/Dify/2025-05-27-2-voice-and-audio-changes-in-1-4-1|2 Interface Experience changes in 1.4.1]] · Interface Experience
 - [[Changes/Dify/2025-05-27-refactor-consolidate-flask-login-authentication-logic-by-laipz8200-in-https-gith|refactor: Consolidate Flask-Login Authentication Logic]] · Account and Access
 - [[Changes/Dify/2025-05-27-3-files-and-data-changes-in-1-4-1|3 Files and Data changes in 1.4.1]] · Files and Data
+- [[Changes/Dify/2025-05-27-3-model-support-changes-in-1-4-1|3 other changes in 1.4.1]] · Other changes
 - [[Changes/Dify/2025-05-27-47-other-changes-in-1-4-1|47 other changes in 1.4.1]] · Other changes
 <!-- chronolog:end -->
 
@@ -109,7 +111,7 @@ Source: https://github.com/langgenius/dify/releases/tag/1.4.1
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

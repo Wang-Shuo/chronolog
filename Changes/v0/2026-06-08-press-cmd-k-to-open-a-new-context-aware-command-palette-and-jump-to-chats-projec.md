@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: b7a60aa7ca31d5b1fb09496087b9821f2a65c6dbacc83719cce3d762dfc30cd6
+machine_hash: a467b6630a783f40feedbaca265d2b30b172cdea00d5b89b939ff62e8f37ad8c
 product: v0
 product_name: v0
 record:
@@ -73,6 +73,8 @@ type: change
 # Press Cmd+K to open a new context-aware command palette and jump to chats, projects…
 
 **v0** · 2026-06-08 · [[Themes/context-window|Context Window]] · [Official source](https://v0.app/changelog#2026-06-08) · from [[Releases/v0/v0-2026-06-08-2026-06-08-4f50e6b2|Changelog update]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -105,7 +107,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

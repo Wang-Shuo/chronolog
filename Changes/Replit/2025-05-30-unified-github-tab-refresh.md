@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: f635e88997eb615032912454e548373a7228d3028daa43d9694da8dc9bf49f25
+machine_hash: f0944261a8604b8fcaf54dc78b51798c353a749cdab8c0e9a566e46772d082d0
 product: replit
 product_name: Replit
 record:
@@ -65,6 +65,8 @@ type: change
 # Unified GitHub tab refresh
 
 **Replit** · 2025-05-30 · [[Themes/editor-experience|Editor Experience]] · Launch · [Official source](https://docs.replit.com/updates/2025/05/30/changelog) · from [[Releases/Replit/replit-2025-05-30-2025-05-30-a19846cf|Replit updates — 2025-05-30]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -96,7 +98,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

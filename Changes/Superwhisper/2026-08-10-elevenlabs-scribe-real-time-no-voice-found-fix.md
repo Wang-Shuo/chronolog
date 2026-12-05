@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 389b015dbfa278213a16b481c8527a377e7772c8a3792c29c70e1cd921271373
+machine_hash: 66fb5fe5e26affc20427497fa2467c70fd38023ba5bc521ac086fde296504988
 product: superwhisper
 product_name: Superwhisper
 record:
@@ -41,7 +41,7 @@ record:
   title: Elevenlabs Scribe real-time "no voice found" fix
   type: change
 related_changes:
-- '[[Changes/ElevenLabs/2026-08-10-javascript-sdk|JavaScript SDK]]'
+- '[[Changes/ElevenLabs/2026-08-10-android-sdk|Android SDK]]'
 - '[[Changes/ElevenLabs/2026-08-10-voices|Voices]]'
 - '[[Changes/Runway/2026-08-10-tool-mode-and-edit-studio-now-let-you-export-gen-4-5-and-aleph-2-generations-as|ProRes
   / PNG Sequence Export]]'
@@ -56,6 +56,8 @@ type: change
 # Elevenlabs Scribe real-time "no voice found" fix
 
 **Superwhisper** · 2026-08-10 · [[Themes/voice|Voice and Audio]] · [Official source](https://superwhisper.com/changelog?platform=windows) · from [[Releases/Superwhisper/superwhisper-2026-08-10-windows-1-5-10-1203bea6|Superwhisper Windows 1.5.10]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -83,7 +85,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

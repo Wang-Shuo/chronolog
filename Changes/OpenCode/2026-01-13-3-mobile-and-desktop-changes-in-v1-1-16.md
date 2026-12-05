@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 6351dd471530115601ae0a21b295a9a5c3dd5c17b3a8df60771fc864a25800ac
+machine_hash: 49acc31ad55452fbfeed5e3b8832f74ef00220fdb86f81df740b79e04051d082
 product: opencode
 product_name: OpenCode
 record:
@@ -44,10 +44,10 @@ record:
   title: 3 Mobile and Desktop changes in v1.1.16
   type: change
 related_changes:
+- '[[Changes/OpenCode/2026-01-12-3-mobile-and-desktop-changes-in-v1-1-15|3 Mobile
+  and Desktop changes in v1.1.15]]'
 - '[[Changes/OpenCode/2026-01-12-desktop-add-image-preview-support-for-image-attachments-in-desktop|Desktop
   Add image preview support for image attachments in desktop]]'
-- '[[Changes/Microsoft 365 Copilot/2026-01-13-access-all-your-copilot-generated-content-in-one-library-android-windows-ios-mac|Access
-  all your Copilot-generated content in one library Android, Windows, iOS…]]'
 - '[[Changes/OpenCode/2026-01-13-3-mobile-and-desktop-changes-in-v1-1-17|3 Mobile
   and Desktop changes in v1.1.17]]'
 source_release: '[[Releases/OpenCode/opencode-2026-01-13-v1-1-16-6a736e6f|opencode-2026-01-13-v1-1-16-6a736e6f]]'
@@ -61,6 +61,8 @@ type: change
 # 3 Mobile and Desktop changes in v1.1.16
 
 **OpenCode** · 2026-01-13 · [[Themes/mobile-desktop|Mobile and Desktop]] · Digest · [Official source](https://opencode.ai/changelog/v1.1.16) · from [[Releases/OpenCode/opencode-2026-01-13-v1-1-16-6a736e6f|v1.1.16]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -97,7 +99,7 @@ Source: https://opencode.ai/changelog/v1.1.16
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -1,23 +1,23 @@
 ---
 card_id: devin-2026-04-17-cfd06c
 date: '2026-04-17'
-description: 'Devin · 2026-04-17 · Context Window: This release also includes a range
-  of smaller fixes and polish: sessions now indicate which are in an "Action Required"…'
+description: 'Devin · 2026-04-17 · Interface Experience: This release also includes
+  a range of smaller fixes and polish: sessions now indicate which are in an "Action…'
 diffusion:
-  first_in_tracked: '[[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click
-    to select a range]]'
+  first_in_tracked: '[[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed
+    Sidebar]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 2403
+  lag_days: 2560
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
-  theme: context-window
+  theme: interface-experience
   tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 1ee54267d5a54dcc0745dcddec99c9d810696a07cc99cad400c3d3b10f8d638f
+machine_hash: c67820741acc5f29afdebfcf7b445977ed8fcc1b32f5a109a9a49b85b983735d
 product: devin
 product_name: Devin
 record:
@@ -52,33 +52,25 @@ record:
   slug: this-release-also-includes-a-range-of-smaller-fixes-and-polish-sessions-now-indi
   source_release: devin-2026-04-17-2026-04-17-97599a7a
   source_type: devin_changelog
-  theme: context-window
-  theme_matches:
-  - matched_terms:
-    - context
-    score: 50
-    theme: context-window
-  - matched_terms:
-    - sidebar
-    score: 50
+  theme: interface-experience
+  theme_resolution: evidence-bound-semantic-review-v1
+  theme_review:
+    rationale: The bundled fixes all concern visible state, controls, layout and copy.
+    reviewed_on: '2026-11-10'
+    reviewer: Codex · archived-evidence semantic review
+    source_sha256: bee9175e9c80a754988243d8fdb89ccfd9c155fe02b14eed66bd15abe7fd2466
     theme: interface-experience
-  - matched_terms:
-    - speed
-    score: 50
-    theme: reliability-performance
-  theme_resolution: manual-semantic-rule-v1
   title: This release also includes a range of smaller fixes and polish
   type: change
 related_changes:
-- '[[Changes/OpenCode/2026-04-15-kept-github-copilot-compaction-requests-valid|Kept
-  GitHub Copilot compaction requests valid]]'
-- '[[Changes/Descript/2026-04-16-click-here-https-web-descript-com-view-settings-account-active-api-to-get-your-a|Click
-  here((source link) to get…]]'
-- '[[Changes/GitHub Copilot CLI/2026-04-16-add-statusline-command-with-footer-alias-to-customize-which-items-appear-in-the|Add
-  /statusline command (with /footer alias) to customize which items appear…]]'
+- '[[Changes/Descript/2026-04-16-also-new-in-rooms|Also new in Rooms]]'
+- '[[Changes/GitHub Copilot CLI/2026-04-16-2-interface-experience-changes-in-v1-0-28|2
+  Interface Experience changes in v1.0.28]]'
+- '[[Changes/Claude Code/2026-04-17-3-interface-experience-changes-in-v2-1-113|3 Interface
+  Experience changes in v2.1.113]]'
 source_release: '[[Releases/Devin/devin-2026-04-17-2026-04-17-97599a7a|devin-2026-04-17-2026-04-17-97599a7a]]'
 source_type: devin_changelog
-theme: context-window
+theme: interface-experience
 title: This release also includes a range of smaller fixes and polish
 type: change
 ---
@@ -86,7 +78,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # This release also includes a range of smaller fixes and polish
 
-**Devin** · 2026-04-17 · [[Themes/context-window|Context Window]] · [Official source](https://docs.devin.ai/release-notes/2026) · from [[Releases/Devin/devin-2026-04-17-2026-04-17-97599a7a|Devin updates — 2026-04-17]]
+**Devin** · 2026-04-17 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://docs.devin.ai/release-notes/2026) · from [[Releases/Devin/devin-2026-04-17-2026-04-17-97599a7a|Devin updates — 2026-04-17]]
+
+Theme classification reviewed: 2026-11-10 · Codex · archived-evidence semantic review. This is not a capability launch-date review.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -107,16 +101,16 @@ type: change
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Context Window
+## Nearby in Interface Experience
 
-- Earlier: 2026-04-16 · GitHub Copilot CLI · [[Changes/GitHub Copilot CLI/2026-04-16-add-statusline-command-with-footer-alias-to-customize-which-items-appear-in-the|Add /statusline command (with /footer alias) to customize which items appear…]]
-- Later: 2026-04-17 · GitHub Copilot CLI · [[Changes/GitHub Copilot CLI/2026-04-17-3-context-window-changes-in-v1-0-32|3 Context Window changes in v1.0.32]]
+- Earlier: 2026-04-17 · Claude Code · [[Changes/Claude Code/2026-04-17-3-interface-experience-changes-in-v2-1-113|3 Interface Experience changes in v2.1.113]]
+- Later: 2026-04-17 · GitHub Copilot CLI · [[Changes/GitHub Copilot CLI/2026-04-17-2-interface-experience-changes-in-v1-0-32|2 Interface Experience changes in v1.0.32]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

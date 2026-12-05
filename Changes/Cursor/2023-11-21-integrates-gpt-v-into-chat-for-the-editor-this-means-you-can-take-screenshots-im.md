@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: f913fa18b40838a7489126dc3ff0814a9be9c723b3f71c18b760f44ed442ec69
+machine_hash: 174e419a84d30eeca90babe5fc397bb45826b6e4e5674f531f7e73288365e270
 product: cursor
 product_name: Cursor
 record:
@@ -71,6 +71,8 @@ type: change
 # GPT-V Support
 
 **Cursor** · 2023-11-21 · [[Themes/context-window|Context Window]] · [Official source](https://cursor.com/changelog/0-16-2-nightly) · from [[Releases/Cursor/cursor-2023-11-21-0-16-2-nightly-https-cursor-com-changelog-0-16-2-nightly-872eb87e|GPT-V Support]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -93,7 +95,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

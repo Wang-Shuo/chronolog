@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: bb638955614c24f151be9c6e4fded0a94e29f70203b10888e6c471057c24a6d9
+machine_hash: 16fda4da830a24c22e475ecad6042ca240c178b77fea33177ceaa1577cafe81b
 product: ollama
 product_name: Ollama
 record:
@@ -40,12 +40,12 @@ record:
   title: Improved tokenizer performance
   type: change
 related_changes:
-- '[[Changes/Claude Code/2026-02-20-3-reliability-and-performance-changes-in-v2-1-50|3
-  Reliability and Performance changes in v2.1.50]]'
 - '[[Changes/Devin/2026-02-20-various-bug-fixes-and-performance-improvements-across-the-platform|Various
   bug fixes and performance improvements across the platform]]'
 - '[[Changes/GitHub Copilot CLI/2026-02-20-improve-code-search-speed-in-large-repos|Improve
   code search speed in large repos]]'
+- '[[Changes/OpenCode/2026-02-20-core-remove-user-agent-header-assertion-from-llm-test-to-fix-failing-test|Core
+  Remove User-Agent header assertion from LLM test to fix failing test]]'
 source_release: '[[Releases/Ollama/ollama-2026-02-21-v0-17-0-github-288945124-1246b4e7|ollama-2026-02-21-v0-17-0-github-288945124-1246b4e7]]'
 source_type: github_releases
 theme: reliability-performance
@@ -57,6 +57,8 @@ type: change
 # Improved tokenizer performance
 
 **Ollama** · 2026-02-21 · [[Themes/reliability-performance|Reliability and Performance]] · [Official source](https://github.com/ollama/ollama/releases/tag/v0.17.0) · from [[Releases/Ollama/ollama-2026-02-21-v0-17-0-github-288945124-1246b4e7|v0.17.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -76,14 +78,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Reliability and Performance
 
-- Earlier: 2026-02-20 · GitHub Copilot CLI · [[Changes/GitHub Copilot CLI/2026-02-20-improve-code-search-speed-in-large-repos|Improve code search speed in large repos]]
+- Earlier: 2026-02-20 · OpenCode · [[Changes/OpenCode/2026-02-20-core-remove-user-agent-header-assertion-from-llm-test-to-fix-failing-test|Core Remove User-Agent header assertion from LLM test to fix failing test]]
 - Later: 2026-02-23 · Lovable · [[Changes/Lovable/2026-02-23-project-search-has-been-improved-with-faster-full-text-search-better-substring-m|Project search has been improved with faster full-text search, better substring…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

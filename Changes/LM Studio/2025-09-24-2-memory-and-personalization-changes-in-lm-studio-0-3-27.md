@@ -1,31 +1,31 @@
 ---
 card_id: lm-studio-2025-09-24-0249b9
 date: '2025-09-24'
-description: 'LM Studio · 2025-09-24 · Memory and Personalization: 2 changes in LM
+description: 'LM Studio · 2025-09-24 · Reliability and Performance: 2 changes in LM
   Studio 0.3.27 — Added model resources estimation to the CLI. You can now run `lms
   load…'
 diffusion:
-  first_in_tracked: '[[Changes/ChatGPT/2023-07-20-we-re-starting-to-roll-out-custom-instructions-giving-you-more-control-over-chat-37833c|Custom
-    instructions are rolling out in beta]]'
+  first_in_tracked: '[[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening
+    Projects is now much faster]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 797
+  lag_days: 2501
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
-  theme: memory
+  theme: reliability-performance
   tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 0d093127f8bb8015d222086401c83d59e92ed35333e3fe9e28176acae7c5dd9c
+machine_hash: 17242c238878b171009152ebd39a736c2df17157ec9c48310c66dfb54d938b33
 product: lm-studio
 product_name: LM Studio
 record:
   card_id: lm-studio-2025-09-24-0249b9
   comparison: ''
   date: '2025-09-24'
-  description: 'LM Studio — LM Studio 0.3.27: 2 Memory and Personalization changes'
+  description: 'LM Studio — LM Studio 0.3.27: 2 Reliability and Performance changes'
   evidence:
   - quote: Added model resources estimation to the CLI. You can now run `lms load
       --estimate-only ` to preview a model's estimated memory requirements before
@@ -41,27 +41,30 @@ record:
   slug: 2-memory-and-personalization-changes-in-lm-studio-0-3-27
   source_release: lm-studio-2025-09-24-0-3-27-3f204dc9
   source_type: lmstudio_changelog
-  theme: memory
-  title: 2 Memory and Personalization changes in LM Studio 0.3.27
+  theme: reliability-performance
+  theme_resolution: semantic-boundary-review-v1
+  title: 2 Reliability and Performance changes in LM Studio 0.3.27
   type: change
 related_changes:
-- '[[Changes/Notion/2025-09-18-personalize-your-agent-s-instructions-and-memory|Personalize
-  your Agent’s instructions and memory]]'
-- '[[Changes/ChatGPT/2025-09-22-longer-memory-for-more-personalized-responses|Longer
-  memory for more personalized responses]]'
-- '[[Changes/Codex CLI/2025-09-23-new-review-commands-review-specific-commit-against-a-base-branch-or-custom-instr|New
-  /review commands…]]'
+- '[[Changes/Replit/2025-09-19-faster-user-deletion-in-clui|Faster user deletion in
+  CLUI]]'
+- '[[Changes/Dify/2025-09-22-5-reliability-and-performance-changes-in-1-9-0|5 Reliability
+  and Performance changes in 1.9.0]]'
+- '[[Changes/Gemini CLI/2025-09-24-feat-add-cached-string-width-function-for-performance-optimization-by-jacob314-i|feat:
+  add cached string width function for performance optimization]]'
 source_release: '[[Releases/LM Studio/lm-studio-2025-09-24-0-3-27-3f204dc9|lm-studio-2025-09-24-0-3-27-3f204dc9]]'
 source_type: lmstudio_changelog
-theme: memory
-title: 2 Memory and Personalization changes in LM Studio 0.3.27
+theme: reliability-performance
+title: 2 Reliability and Performance changes in LM Studio 0.3.27
 type: change
 ---
 
 <!-- chronolog:begin region="header" -->
-# 2 Memory and Personalization changes in LM Studio 0.3.27
+# 2 Reliability and Performance changes in LM Studio 0.3.27
 
-**LM Studio** · 2025-09-24 · [[Themes/memory|Memory and Personalization]] · Digest · [Official source](https://lmstudio.ai/changelog/lmstudio/lmstudio-v0.3.27) · from [[Releases/LM Studio/lm-studio-2025-09-24-0-3-27-3f204dc9|LM Studio 0.3.27]]
+**LM Studio** · 2025-09-24 · [[Themes/reliability-performance|Reliability and Performance]] · Digest · [Official source](https://lmstudio.ai/changelog/lmstudio/lmstudio-v0.3.27) · from [[Releases/LM Studio/lm-studio-2025-09-24-0-3-27-3f204dc9|LM Studio 0.3.27]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -85,16 +88,16 @@ Source: https://lmstudio.ai/changelog/lmstudio/lmstudio-v0.3.27
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Memory and Personalization
+## Nearby in Reliability and Performance
 
-- Earlier: 2025-09-23 · Codex CLI · [[Changes/Codex CLI/2025-09-23-new-review-commands-review-specific-commit-against-a-base-branch-or-custom-instr|New /review commands…]]
-- Later: 2025-09-25 · ChatGPT · [[Changes/ChatGPT/2025-09-25-we-re-launching-an-early-preview-of-chatgpt-pulse-for-pro-users-on-ios-and-andro-cf8064|Introducing ChatGPT Pulse for Pro users]]
+- Earlier: 2025-09-24 · Gemini CLI · [[Changes/Gemini CLI/2025-09-24-feat-add-cached-string-width-function-for-performance-optimization-by-jacob314-i|feat: add cached string width function for performance optimization]]
+- Later: 2025-09-25 · Open WebUI · [[Changes/Open WebUI/2025-09-25-5-reliability-and-performance-changes-in-v0-6-31|5 Reliability and Performance changes in v0.6.31]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-20 · ChatGPT · [[Changes/ChatGPT/2023-07-20-we-re-starting-to-roll-out-custom-instructions-giving-you-more-control-over-chat-37833c|Custom instructions are rolling out in beta]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

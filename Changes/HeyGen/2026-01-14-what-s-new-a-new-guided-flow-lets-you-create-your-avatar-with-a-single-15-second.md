@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 574b607ffaf9260dd78b12bb5296249a8417c4030a7a707a752627013d308725
+machine_hash: da2822f4358d44069ce2d0b5864ff6b2a2e90970691132d3eef836afe4db602a
 product: heygen
 product_name: HeyGen
 record:
@@ -68,6 +68,8 @@ type: change
 # What's new: A new guided flow lets you create your avatar with a single 15-second…
 
 **HeyGen** · 2026-01-14 · [[Themes/safety-privacy|Safety and Privacy]] · [Official source](https://heygen.noticeable.news/publications/create-your-avatar-in-15-seconds) · from [[Releases/HeyGen/heygen-2026-01-14-https-heygen-noticeable-news-publications-create-your-avatar-in-145d667d|Create your Avatar in 15 seconds]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -92,7 +94,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

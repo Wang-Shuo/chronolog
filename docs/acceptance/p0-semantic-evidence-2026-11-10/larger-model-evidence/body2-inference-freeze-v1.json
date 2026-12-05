@@ -1,0 +1,6 @@
+{
+  "runner_sha256": "f0c37a1eba4144dc58b27ed1e7535987aeaa304a91e01454c8ba1498bcfb6c16",
+  "protocol_sha256": "cebd808b34c7b5cd00a149b68cd6400edc1b7d244f43e8864b43f449e40557c3",
+  "new_holdout_selected": false,
+  "declaration": "Frozen before any body2 model inference; same 3 existing runtime IDs and unchanged original validation labels. No quality-based stopping."
+}

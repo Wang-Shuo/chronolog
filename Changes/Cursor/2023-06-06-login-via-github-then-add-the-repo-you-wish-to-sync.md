@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: eefacdabc4879e1909cd5166086729ec666730bf05bcd593bca519a310f9f11d
+machine_hash: f7cd43e897bf20fc334a96a3b0d19cd37a02a29e5477c427f9192acc8117f2d1
 product: cursor
 product_name: Cursor
 record:
@@ -42,10 +42,10 @@ record:
   title: Login via github, then add the repo you wish to sync!
   type: change
 related_changes:
+- '[[Changes/Raycast/2021-08-25-improve-on-login-start-performance|Improve on-login
+  start performance]]'
 - '[[Changes/Notion/2022-06-29-synced-databases-now-in-open-beta|Synced Databases,
   now in open beta]]'
-- '[[Changes/Notion/2022-08-11-improved-reliability-of-sign-in-with-apple-on-ios|Improved
-  reliability of Sign in with Apple on iOS]]'
 - '[[Changes/Cursor/2023-03-30-ai-now-requires-login|AI now requires login]]'
 source_release: '[[Releases/Cursor/cursor-2023-06-06-0-2-27-https-cursor-com-changelog-0-2-27-f949eba0|cursor-2023-06-06-0-2-27-https-cursor-com-changelog-0-2-27-f949eba0]]'
 source_type: cursor_changelog
@@ -58,6 +58,8 @@ type: change
 # Login via github, then add the repo you wish to sync!
 
 **Cursor** · 2023-06-06 · [[Themes/account-access|Account and Access]] · [Official source](https://cursor.com/changelog/0-2-27) · from [[Releases/Cursor/cursor-2023-06-06-0-2-27-https-cursor-com-changelog-0-2-27-f949eba0|Codebase Context v2]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -84,7 +86,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

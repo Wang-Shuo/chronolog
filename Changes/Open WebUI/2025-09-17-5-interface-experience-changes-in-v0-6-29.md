@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 9cf0048de37aafc86c803bd4f238866d36d71439cfa60be289a588786c5597c1
+machine_hash: 33e92de9adb2748a9ad02720888e68a478b188b23dbbc083db985ad20e1c8d5e
 product: open-webui
 product_name: Open WebUI
 record:
@@ -64,12 +64,12 @@ record:
   title: 5 Interface Experience changes in v0.6.29
   type: change
 related_changes:
-- '[[Changes/Raycast/2025-09-15-ai-chat-window-can-now-be-made-full-screen-again|AI
-  Chat: Window can now be made full-screen again]]'
 - '[[Changes/ChatGPT/2025-09-16-formatting-answers-are-better-formatted-for-quick-understanding-without-losing-d|Formatting:
   Answers are better formatted for quick understanding without losing…]]'
 - '[[Changes/Windsurf/2025-09-16-made-improvements-to-the-sign-up-onboarding-flow|Made
   improvements to the sign up onboarding flow]]'
+- '[[Changes/Granola/2025-09-17-now-there-s-an-easier-way-to-stay-in-the-loop-with-your-team-s-conversations-whe|Shared
+  with me: a new way to keep up-to-date with important conversations]]'
 source_release: '[[Releases/Open WebUI/open-webui-2025-09-17-v0-6-29-github-248041750-6e2b0cd0|open-webui-2025-09-17-v0-6-29-github-248041750-6e2b0cd0]]'
 source_type: github_releases
 theme: interface-experience
@@ -81,6 +81,8 @@ type: change
 # 5 Interface Experience changes in v0.6.29
 
 **Open WebUI** · 2025-09-17 · [[Themes/interface-experience|Interface Experience]] · Digest · [Official source](https://github.com/open-webui/open-webui/releases/tag/v0.6.29) · from [[Releases/Open WebUI/open-webui-2025-09-17-v0-6-29-github-248041750-6e2b0cd0|v0.6.29]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -121,14 +123,14 @@ Source: https://github.com/open-webui/open-webui/releases/tag/v0.6.29
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Interface Experience
 
-- Earlier: 2025-09-16 · Windsurf · [[Changes/Windsurf/2025-09-16-made-improvements-to-the-sign-up-onboarding-flow|Made improvements to the sign up onboarding flow]]
+- Earlier: 2025-09-17 · Granola · [[Changes/Granola/2025-09-17-now-there-s-an-easier-way-to-stay-in-the-loop-with-your-team-s-conversations-whe|Shared with me: a new way to keep up-to-date with important conversations]]
 - Later: 2025-09-22 · Dify · [[Changes/Dify/2025-09-22-feat-add-circular-scrolling-to-gotoanything-command-menu-by-lyzno1-in-https-gith|feat: add circular scrolling to GotoAnything command menu]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: b704524d6c9c8016abef73ddc72e5bf30d8bbe02fe3141fae5ed828c58be3901
+machine_hash: 5819683a93afc621256b70699a6bb164148cd07da79084e1e91927d365bfc2c0
 product: cursor
 product_name: Cursor
 record:
@@ -62,6 +62,8 @@ type: change
 # 2 Account and Access changes in 2.3
 
 **Cursor** · 2025-12-22 · [[Themes/account-access|Account and Access]] · Digest · [Official source](https://cursor.com/changelog/2-3) · from [[Releases/Cursor/cursor-2025-12-22-2-3-https-cursor-com-changelog-2-3-fe418465|Layout Customization and Stability Improvements]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -97,7 +99,7 @@ Source: https://cursor.com/changelog/2-3
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

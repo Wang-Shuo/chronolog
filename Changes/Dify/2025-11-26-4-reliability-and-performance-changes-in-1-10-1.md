@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 0f5f60fb4ef0baf8aa1ded76ba20ebca18c232c817763c0615ad6624c4477576
+machine_hash: 02a11b240b17924dc8b71fbb23f94d6e38814adbe1cbd5c1af0615c400df8c88
 product: dify
 product_name: Dify
 record:
@@ -70,6 +70,8 @@ type: change
 # 4 Reliability and Performance changes in 1.10.1
 
 **Dify** · 2025-11-26 · [[Themes/reliability-performance|Reliability and Performance]] · Digest · [Official source](https://github.com/langgenius/dify/releases/tag/1.10.1) · from [[Releases/Dify/dify-2025-11-26-1-10-1-github-265397441-2aafa784|v1.10.1 – Multi-Database Era Begins: MySQL Joins the Family]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -112,7 +114,7 @@ Source: https://github.com/langgenius/dify/releases/tag/1.10.1
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

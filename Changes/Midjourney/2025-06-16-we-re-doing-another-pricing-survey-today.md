@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: pricing
-machine_hash: a1008ad1481b5f636cd5867f5355c53f89af7de0f4162be51ee0503bd6e037be
+machine_hash: b5d32c04cbcef1e41654748db473c8ebd58fdf4bf31379cdfeda51cd08bb9472
 product: midjourney
 product_name: Midjourney
 record:
@@ -59,6 +59,8 @@ type: change
 # We're doing another pricing survey today.
 
 **Midjourney** · 2025-06-16 · [[Themes/pricing-model|Pricing Model]] · Pricing · [Official source](https://updates.midjourney.com/video-pricing-survey/) · from [[Releases/Midjourney/midjourney-2025-06-16-https-updates-midjourney-com-video-pricing-survey-45bcdd8d|Video pricing survey]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -83,7 +85,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

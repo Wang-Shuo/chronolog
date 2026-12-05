@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: change
-machine_hash: 7da59cb32b3ef44fff6f701f631f8ba0fcc47aed9e9a786ae46ee68f1d38c1d4
+machine_hash: d738615a19d86a6187215cc60079559fc5d1199abec19c1737d8d5b2668a4683
 product: kimi-code
 product_name: Kimi Code
 record:
@@ -56,6 +56,12 @@ record:
     score: 50
     theme: automation-scheduling
   theme_resolution: manual-semantic-rule-v1
+  theme_review:
+    rationale: The archived excerpt supports this product/theme scope.
+    reviewed_on: '2026-11-10'
+    reviewer: Codex · archived-evidence semantic review
+    source_sha256: f5e0f1f027ea01aab9627cda81639ea246a45af8f02ff93b67ff8179e8400edb
+    theme: automation-scheduling
   title: Ask the agent to remind you at a specific time, run a task on a recurring
     cron…
   type: change
@@ -77,6 +83,8 @@ type: change
 # Ask the agent to remind you at a specific time, run a task on a recurring cron…
 
 **Kimi Code** · 2026-05-28 · [[Themes/automation-scheduling|Automation and Scheduling]] · [Official source](https://github.com/MoonshotAI/kimi-code/blob/main/docs/en/release-notes/changelog.md) · from [[Releases/Kimi Code/kimi-code-2026-05-28-0-5-0-ecce1ca9|Kimi Code 0.5.0 (2026-05-28)]]
+
+Theme classification reviewed: 2026-11-10 · Codex · archived-evidence semantic review. This is not a capability launch-date review.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -108,7 +116,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-change-gain-with-volume-automation|Change gain, with volume automation]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-change-gain-with-volume-automation|Change gain, with volume automation]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: e9a9db22b60570784c0f2c310a242f716060bb19b3ab9fc51595938d60c212e1
+machine_hash: 57694db4417ba0b43740e76d65277a055ba83c0ffb060f7a08e764fc5a824fb2
 product: raycast
 product_name: Raycast
 record:
@@ -41,10 +41,10 @@ record:
   title: 'Window Management: Added a command to toggle fullscreen'
   type: change
 related_changes:
-- '[[Changes/Notion/2020-11-19-added-a-duplicate-button-to-the-menu-for-pages-within-databases-it-s-now-possibl|Added
-  a Duplicate button to the ••• menu for pages within databases]]'
 - '[[Changes/Raycast/2020-12-02-navigation-typing-alias-space-expands-associated-command-now-e-g-if-you-assign-f|Navigation:
   Typing alias + space expands associated command now]]'
+- '[[Changes/Raycast/2020-12-10-root-search-results-with-aliases-set-are-downranked-when-the-alias-is-not-matche|Root
+  Search : Results with aliases set are downranked when the alias is not matched]]'
 - '[[Changes/Raycast/2020-12-22-preferences-added-keyboard-navigation-for-the-extension-list|Preferences
   : Added keyboard navigation ( ⌥ + ↑ / ↓ ) for the extension list]]'
 source_release: '[[Releases/Raycast/raycast-2021-01-20-macos-v1-1-6-0-ed4d6996|raycast-2021-01-20-macos-v1-1-6-0-ed4d6996]]'
@@ -58,6 +58,8 @@ type: change
 # Window Management: Added a command to toggle fullscreen
 
 **Raycast** · 2021-01-20 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://www.raycast.com/changelog/macos-v1/1-6-0) · from [[Releases/Raycast/raycast-2021-01-20-macos-v1-1-6-0-ed4d6996|Raycast macos-v1 1.6.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -85,7 +87,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

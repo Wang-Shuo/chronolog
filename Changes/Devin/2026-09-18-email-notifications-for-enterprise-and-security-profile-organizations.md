@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 2dcba6dafa0e1764d572bc52bb9aa5957d232c8dc4431e8c9109f3399bf2cd7b
+machine_hash: b5ed13472f33eca00bc8b52b2f3f12fe255585d90c27418c3d2ab2c2febebe1c
 product: devin
 product_name: Devin
 record:
@@ -60,6 +60,8 @@ type: change
 # Email Notifications for Enterprise and Security-Profile Organizations
 
 **Devin** · 2026-09-18 · [[Themes/safety-privacy|Safety and Privacy]] · Launch · [Official source](https://docs.devin.ai/release-notes/2026) · from [[Releases/Devin/devin-2026-09-18-2026-09-18-bb95ac6d|Devin updates — 2026-09-18]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -81,7 +83,7 @@ type: change
 - [[Changes/Devin/2026-09-18-enterprise-api-audit-logs-pagination|Enterprise API: Audit-Logs Pagination]] · Enterprise and Administration
 - [[Changes/Devin/2026-09-18-knowledge-is-moving-to-skills|Knowledge Is Moving to Skills]] · Apps and Integrations
 - [[Changes/Devin/2026-09-18-command-palette-open-devin-review-from-a-pr-link|Command Palette: Open Devin Review from a PR Link]] · Editor Experience
-- [[Changes/Devin/2026-09-18-connect-enterprise-mcps-with-your-own-account|Connect Enterprise MCPs with Your Own Account]] · Enterprise and Administration
+- [[Changes/Devin/2026-09-18-connect-enterprise-mcps-with-your-own-account|Connect Enterprise MCPs with Your Own Account]] · Account and Access
 - [[Changes/Devin/2026-09-18-filter-sessions-by-origin|Filter Sessions by Origin]] · Interface Experience
 <!-- chronolog:end -->
 
@@ -95,7 +97,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

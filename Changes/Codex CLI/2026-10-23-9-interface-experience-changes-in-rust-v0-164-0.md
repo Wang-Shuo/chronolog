@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: ee33ae4cecbc528ade17bea450d5b0f6c9e06ca6e2665fbe804e0f3749a66a06
+machine_hash: 448fedb1b44fa4e701777e8f338df4452ec4e5e4b85310c7a06a4ca9cd9ca52c
 product: codex-cli
 product_name: Codex CLI
 record:
@@ -60,10 +60,10 @@ record:
   title: 9 Interface Experience changes in rust-v0.164.0
   type: change
 related_changes:
-- '[[Changes/Raycast/2026-10-22-2-interface-experience-changes-in-raycast-windows-2-9|2
-  Interface Experience changes in Raycast windows 2.9]]'
-- '[[Changes/Raycast/2026-10-22-2-interface-experience-changes-in-raycast-macos-2-9|2
-  Interface Experience changes in Raycast macos 2.9]]'
+- '[[Changes/Raycast/2026-10-22-this-update-brings-new-commands-useful-improvements-and-plenty-of-fixes-across-r|This
+  update brings new commands, useful improvements, and plenty of fixes across Raycast]]'
+- '[[Changes/Raycast/2026-10-22-this-update-brings-new-commands-useful-improvements-and-plenty-of-fixes-across-r-e70c05|This
+  update brings new commands, useful improvements, and plenty of fixes across Raycast]]'
 - '[[Changes/Claude Code/2026-10-23-improved-a-mod-s-image-to-draw-inside-tmux-with-allow-passthrough-and-focus-even|Improved
   a mod''s Image to draw inside tmux with allow-passthrough…]]'
 source_release: '[[Releases/Codex CLI/codex-cli-2026-10-23-rust-v0-164-0-github-421457270-d867151d|codex-cli-2026-10-23-rust-v0-164-0-github-421457270-d867151d]]'
@@ -77,6 +77,8 @@ type: change
 # 9 Interface Experience changes in rust-v0.164.0
 
 **Codex CLI** · 2026-10-23 · [[Themes/interface-experience|Interface Experience]] · Digest · [Official source](https://github.com/openai/codex/releases/tag/rust-v0.164.0) · from [[Releases/Codex CLI/codex-cli-2026-10-23-rust-v0-164-0-github-421457270-d867151d|0.164.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -133,7 +135,7 @@ Source: https://github.com/openai/codex/releases/tag/rust-v0.164.0
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

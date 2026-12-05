@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: change
-machine_hash: 7e856d52d260492ed54350e0061ea38a7050de342be989cddf014307365e5a7d
+machine_hash: 2182f04fcf304926dc8788e3558473f12bc80ee5a12b5f1442c5b287dee5954f
 product: opencode
 product_name: OpenCode
 record:
@@ -70,6 +70,8 @@ type: change
 # Terminal Keep the spinner color aligned with the active agent
 
 **OpenCode** · 2026-05-22 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://opencode.ai/changelog/v1.15.9) · from [[Releases/OpenCode/opencode-2026-05-22-v1-15-9-488e3668|v1.15.9]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -102,7 +104,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

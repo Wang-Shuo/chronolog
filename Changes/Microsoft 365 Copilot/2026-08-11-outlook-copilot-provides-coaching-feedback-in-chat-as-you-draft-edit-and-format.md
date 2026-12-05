@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 210a1214ebe1e03916c13c1183cf9a608d815835db23bf3aa1bf111f5ab55008
+machine_hash: 90f480cf71848417af198d8df46afeee7717deabbdb8523a50aa5f91eaa32332
 product: microsoft-365-copilot
 product_name: Microsoft 365 Copilot
 record:
@@ -47,11 +47,12 @@ record:
     and format…'
   type: change
 related_changes:
+- '[[Changes/ChatGPT/2026-08-10-chatgpt-can-now-help-you-find-available-restaurant-reservations-with-opentable-r|Restaurant
+  reservations in ChatGPT]]'
 - '[[Changes/GitHub Copilot CLI/2026-08-10-2-mobile-and-desktop-changes-in-v1-0-79|2
   Mobile and Desktop changes in v1.0.79]]'
 - '[[Changes/OpenCode/2026-08-10-2-mobile-and-desktop-changes-in-v1-18-16|2 Mobile
   and Desktop changes in v1.18.16]]'
-- '[[Changes/Windsurf/2026-08-10-devin-desktop|Devin Desktop]]'
 source_release: '[[Releases/Microsoft 365 Copilot/microsoft-365-copilot-2026-08-11-2026-08-11-f4ffa740|microsoft-365-copilot-2026-08-11-2026-08-11-f4ffa740]]'
 source_type: m365_copilot_changelog
 theme: mobile-desktop
@@ -64,6 +65,8 @@ type: change
 # Outlook: Copilot provides coaching feedback in chat as you draft, edit, and format…
 
 **Microsoft 365 Copilot** · 2026-08-11 · [[Themes/mobile-desktop|Mobile and Desktop]] · Launch · [Official source](https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes#august-11-2026) · from [[Releases/Microsoft 365 Copilot/microsoft-365-copilot-2026-08-11-2026-08-11-f4ffa740|Microsoft 365 Copilot updates — 2026-08-11]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -82,7 +85,7 @@ type: change
 - [[Changes/Microsoft 365 Copilot/2026-08-11-planner-agent-in-group-based-basic-plans-windows-mac-web-microsoft-365-copilot|Planner Agent in group-based basic plans Windows, Mac, Web (Microsoft 365 Copilot)]] · Agent Mode
 - [[Changes/Microsoft 365 Copilot/2026-08-11-servicenow-connectors-support-role-based-permissions-web-microsoft-365-copilot-e|ServiceNow connectors support role-based permissions…]] · Apps and Integrations
 - [[Changes/Microsoft 365 Copilot/2026-08-11-copilot-uses-enterprise-assets-hosted-on-adobe-experience-manager-when-creating-b17716|Copilot uses enterprise assets hosted on Adobe Experience Manager when creating…]] · Presentation Creation
-- [[Changes/Microsoft 365 Copilot/2026-08-11-sharepoint-authoritative-sites-windows-web-microsoft-365-sharepoint|SharePoint: Authoritative Sites Windows, Web (Microsoft 365 SharePoint)]] · Editor Experience
+- [[Changes/Microsoft 365 Copilot/2026-08-11-sharepoint-authoritative-sites-windows-web-microsoft-365-sharepoint|SharePoint: Authoritative Sites Windows, Web (Microsoft 365 SharePoint)]] · Search and Browsing
 - [[Changes/Microsoft 365 Copilot/2026-08-11-reference-web-sources-when-creating-a-presentation-with-copilot-in-powerpoint-we|Reference web sources when creating a presentation with Copilot in PowerPoint Web…]] · Presentation Creation
 - [[Changes/Microsoft 365 Copilot/2026-08-11-create-a-presentation-with-copilot-in-powerpoint-directly-from-the-powerpoint-we|Create a presentation with Copilot in PowerPoint directly from the PowerPoint Web…]] · Presentation Creation
 - [[Changes/Microsoft 365 Copilot/2026-08-11-choose-anthropic-models-when-editing-with-copilot-in-word-web-word|Choose Anthropic models when editing with Copilot in Word Web (Word)]] · Model Support
@@ -91,14 +94,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Mobile and Desktop
 
-- Earlier: 2026-08-10 · Windsurf · [[Changes/Windsurf/2026-08-10-devin-desktop|Devin Desktop]]
+- Earlier: 2026-08-10 · OpenCode · [[Changes/OpenCode/2026-08-10-2-mobile-and-desktop-changes-in-v1-18-16|2 Mobile and Desktop changes in v1.18.16]]
 - Later: 2026-08-12 · Claude Code · [[Changes/Claude Code/2026-08-12-changed-self-hosted-runner-windows-startup-to-require-an-explicit-base-dir-there|Changed self-hosted runner Windows startup to require an explicit --base-dir]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

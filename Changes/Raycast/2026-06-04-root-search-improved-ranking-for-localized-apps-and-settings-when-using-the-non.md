@@ -1,24 +1,24 @@
 ---
 card_id: raycast-2026-06-04-bdc296
 date: '2026-06-04'
-description: 'Raycast · 2026-06-04 · Apps and Integrations: Root Search: Improved
-  ranking for localized apps and settings when using the non-localized name as the
-  search…'
+description: 'Raycast · 2026-06-04 · Interface Experience: Root Search: Improved ranking
+  for localized apps and settings when using the non-localized name as the search
+  term…'
 diffusion:
-  first_in_tracked: '[[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If
-    you have a recording with each speaker with a different microphone, or saved…]]'
+  first_in_tracked: '[[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed
+    Sidebar]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 2729
+  lag_days: 2608
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
-  theme: apps-integrations
+  theme: interface-experience
   tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 57d8990fd0079180136263f1a519d97dc725e7b2969fbd701568195f30aabb6b
+machine_hash: f7215ab2158dc2a834f5e3f64fa75b50628a7bd077fe2b84283f976c67387ec6
 product: raycast
 product_name: Raycast
 record:
@@ -40,19 +40,20 @@ record:
   slug: root-search-improved-ranking-for-localized-apps-and-settings-when-using-the-non
   source_release: raycast-2026-06-04-macos-0-63-4cf00a40
   source_type: raycast_changelog
-  theme: apps-integrations
+  theme: interface-experience
+  theme_resolution: semantic-boundary-review-v1
   title: 'Root Search: Improved ranking for localized apps and settings when using…'
   type: change
 related_changes:
-- '[[Changes/Cursor/2026-06-04-we-ve-shipped-a-batch-of-new-functionality-across-the-typescript-and-python-sdks|We''ve
-  shipped a batch of new functionality across the TypeScript and Python SDKs]]'
-- '[[Changes/Cursor/2026-06-04-2-apps-and-integrations-changes-in-custom-stores-custom-tools|2
-  Apps and Integrations changes in Custom stores, custom tools…]]'
-- '[[Changes/Ollama/2026-06-04-added-cline-cli-integration-docs|Added Cline CLI integration
-  docs]]'
+- '[[Changes/Cursor/2026-06-04-shared-canvases-can-now-be-opened-full-screen-in-the-browser-making-them-easier|Shared
+  canvases can now be opened full-screen in the browser, making them easier…]]'
+- '[[Changes/Lovable/2026-06-04-transfer-a-domain-out-to-another-registrar|Transfer
+  a domain out to another registrar]]'
+- '[[Changes/Raycast/2026-06-04-2-interface-experience-changes-in-raycast-macos-0-63|2
+  Interface Experience changes in Raycast macos 0.63]]'
 source_release: '[[Releases/Raycast/raycast-2026-06-04-macos-0-63-4cf00a40|raycast-2026-06-04-macos-0-63-4cf00a40]]'
 source_type: raycast_changelog
-theme: apps-integrations
+theme: interface-experience
 title: 'Root Search: Improved ranking for localized apps and settings when using…'
 type: change
 ---
@@ -60,7 +61,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # Root Search: Improved ranking for localized apps and settings when using…
 
-**Raycast** · 2026-06-04 · [[Themes/apps-integrations|Apps and Integrations]] · [Official source](https://www.raycast.com/changelog/macos/0-63) · from [[Releases/Raycast/raycast-2026-06-04-macos-0-63-4cf00a40|Raycast macos 0.63]]
+**Raycast** · 2026-06-04 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://www.raycast.com/changelog/macos/0-63) · from [[Releases/Raycast/raycast-2026-06-04-macos-0-63-4cf00a40|Raycast macos 0.63]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -82,16 +85,16 @@ type: change
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Apps and Integrations
+## Nearby in Interface Experience
 
-- Earlier: 2026-06-04 · Ollama · [[Changes/Ollama/2026-06-04-added-cline-cli-integration-docs|Added Cline CLI integration docs]]
-- Later: 2026-06-05 · Devin · [[Changes/Devin/2026-06-05-improved-slack-message-formatting|Improved Slack Message Formatting]]
+- Earlier: 2026-06-04 · Lovable · [[Changes/Lovable/2026-06-04-transfer-a-domain-out-to-another-registrar|Transfer a domain out to another registrar]]
+- Later: 2026-06-05 · Devin · [[Changes/Devin/2026-06-05-session-counts-on-collapsed-sidebar|Session Counts on Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

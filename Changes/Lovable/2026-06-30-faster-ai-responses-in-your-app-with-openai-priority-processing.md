@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: d2371d3116879391409f63e1164c5b8e4f36bcc5b4edc2c4e24f6239ac3abc9c
+machine_hash: 3c5aa5c1ffdaca5f801a181d0c14365873214ed2d7af94b89f9f9b036b78efab
 product: lovable
 product_name: Lovable
 record:
@@ -49,8 +49,8 @@ record:
   title: Faster AI responses in your app with OpenAI priority processing
   type: change
 related_changes:
-- '[[Changes/Kimi Code/2026-06-29-upgrade-web-markdown-renderer-dependencies-katex-markstream-vue-shiki-for-bug-fi|Upgrade
-  web markdown renderer dependencies (katex, markstream-vue, shiki) for bug…]]'
+- "[[Changes/Open WebUI/2026-06-29-client-user-agent-forwarded-to-model-backends-the-browser-s-user-agent-is-now-pa|\U0001FAAA
+  Client User-Agent forwarded to model backends. The browser's User-Agent is now…]]"
 - '[[Changes/Open WebUI/2026-06-29-6-reliability-and-performance-changes-in-v0-10-0|6
   Reliability and Performance changes in v0.10.0]]'
 - '[[Changes/GitHub Copilot CLI/2026-06-30-perform-tokenizer-warmup-in-parallel-on-a-background-thread-for-better-startup-p|Perform
@@ -66,6 +66,8 @@ type: change
 # Faster AI responses in your app with OpenAI priority processing
 
 **Lovable** · 2026-06-30 · [[Themes/reliability-performance|Reliability and Performance]] · [Official source](https://docs.lovable.dev/changelog) · from [[Releases/Lovable/lovable-2026-06-30-2026-06-30-11e709aa|Lovable updates — 2026-06-30]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -90,7 +92,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

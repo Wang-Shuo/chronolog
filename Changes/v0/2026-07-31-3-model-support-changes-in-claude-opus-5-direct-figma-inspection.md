@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 5a7ca16386bedb1d4f59f4a8a6f1e60ebc687626bbe14afd6dbdb2394a108f0c
+machine_hash: eb0d8c044b760b124acc59c68cba1a7b3d7b1a5444051283619bf8946bcb9e99
 product: v0
 product_name: v0
 record:
@@ -63,6 +63,8 @@ type: change
 # 3 Model Support changes in Claude Opus 5, direct Figma inspection…
 
 **v0** · 2026-07-31 · [[Themes/model-support|Model Support]] · Digest · [Official source](https://v0.app/changelog#2026-07-31) · from [[Releases/v0/v0-2026-07-31-2026-07-31-9665255c|Claude Opus 5, direct Figma inspection, and composer prompt history]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -97,7 +99,7 @@ Source: https://v0.app/changelog#2026-07-31
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

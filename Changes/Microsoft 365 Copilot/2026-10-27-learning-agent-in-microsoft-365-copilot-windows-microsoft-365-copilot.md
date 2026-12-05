@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: launch
-machine_hash: 445c70388557a69330a45435ea17f112dc5d330bb0dd0cd6f5dcf09521e9aac9
+machine_hash: ce47c2584f663ec522fe1e3363ddb40320f931ed97d0b61e6d0019eb1fb947b9
 product: microsoft-365-copilot
 product_name: Microsoft 365 Copilot
 record:
@@ -61,6 +61,8 @@ type: change
 # Learning Agent in Microsoft 365 Copilot [Windows] (Microsoft 365 Copilot)
 
 **Microsoft 365 Copilot** · 2026-10-27 · [[Themes/agent-mode|Agent Mode]] · Launch · [Official source](https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes#october-27-2026) · from [[Releases/Microsoft 365 Copilot/microsoft-365-copilot-2026-10-27-2026-10-27-6c2f097b|Microsoft 365 Copilot updates — 2026-10-27]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -76,8 +78,8 @@ type: change
 - [[Changes/Microsoft 365 Copilot/2026-10-27-attach-and-reference-an-image-when-creating-a-presentation-with-copilot-in-power|Attach and reference an image when creating a presentation with Copilot…]] · Presentation Creation
 - [[Changes/Microsoft 365 Copilot/2026-10-27-reference-an-attached-powerpoint-deck-s-style-when-creating-a-new-presentation-i|Reference an attached PowerPoint deck’s style when creating a new presentation…]] · Presentation Creation
 - [[Changes/Microsoft 365 Copilot/2026-10-27-work-iq-apis-usage-based-billing-windows-linux-mac-web-microsoft-365-copilot-ext|Work IQ APIs: Usage-based billing Windows, Linux, Mac…]] · Pricing Model
-- [[Changes/Microsoft 365 Copilot/2026-10-27-new-copilot-notebooks-design-in-the-microsoft-copilot-app-ios-ios-microsoft-365|New Copilot Notebooks design in the Microsoft Copilot App (iOS)…]] · Mobile and Desktop
-- [[Changes/Microsoft 365 Copilot/2026-10-27-use-copilot-chat-after-a-call-in-queues-app-windows-mac-teams|Use Copilot Chat after a call in Queues app Windows, Mac (Teams)]] · Collaboration
+- [[Changes/Microsoft 365 Copilot/2026-10-27-new-copilot-notebooks-design-in-the-microsoft-copilot-app-ios-ios-microsoft-365|New Copilot Notebooks design in the Microsoft Copilot App (iOS)…]] · Context Window
+- [[Changes/Microsoft 365 Copilot/2026-10-27-use-copilot-chat-after-a-call-in-queues-app-windows-mac-teams|Use Copilot Chat after a call in Queues app Windows, Mac (Teams)]] · Editor Experience
 - [[Changes/Microsoft 365 Copilot/2026-10-27-work-iq-apis-endpoints-declarative-agent-access-web-microsoft-365-copilot-extens|Work IQ APIs - Endpoints]] · Agent Mode
 - [[Changes/Microsoft 365 Copilot/2026-10-27-admins-can-create-and-deploy-custom-model-context-protocol-mcp-connectors-across|Admins can create and deploy custom Model Context Protocol (MCP) connectors across…]] · Apps and Integrations
 - [[Changes/Microsoft 365 Copilot/2026-10-27-multimodal-capture-in-copilot-notebooks-android-onenote|Multimodal capture in Copilot Notebooks Android (OneNote)]] · Multimodal Input
@@ -97,7 +99,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

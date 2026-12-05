@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 2678382a1cacbda8310d97ad48e389656233c7d38e02dca8fe4d894f079f12d0
+machine_hash: c055556d5266c61daefef205883a93f3dc62b215eb301a004764658a2572efd0
 product: descript
 product_name: Descript
 record:
@@ -53,8 +53,8 @@ record:
   title: Moved the button for [switching between audio-only and video…
   type: change
 related_changes:
-- '[[Changes/Descript/2023-01-23-moved-how-you-enable-audio-only-multitrack-recording-the-recorder-previously-had|Moved
-  how you enable audio-only multitrack recording]]'
+- '[[Changes/Descript/2022-12-19-audio-only-share-page-now-centers-the-transcripts-and-focuses-audio-playback-con|Audio-only
+  Share page: Now centers the transcripts and focuses audio playback…]]'
 - '[[Changes/Descript/2023-01-23-improved-the-audio-recorder-stability-in-descript|Improved
   the audio recorder stability in Descript]]'
 - '[[Changes/Descript/2023-01-23-added-the-ability-to-record-computer-audio-on-windows|Added
@@ -70,6 +70,8 @@ type: change
 # Moved the button for [switching between audio-only and video…
 
 **Descript** · 2023-02-06 · [[Themes/voice|Voice and Audio]] · [Official source](https://feedback.descript.com/changelog/version-57-release) · from [[Releases/Descript/descript-2023-02-06-63e191b91594c8609e9d9b1c-28d5324a|Version 57 Release]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -98,7 +100,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

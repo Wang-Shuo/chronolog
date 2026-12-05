@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: ad37648fd0422a7fa339f72f6d10fbfb9c09c1b1dcabb7dcb2b8615bd0002c53
+machine_hash: 33c1788cadbbf3048d4ed10ff4ed305584cb9899fc636ca62500a2f8b7a88a65
 product: anythingllm
 product_name: AnythingLLM
 record:
@@ -62,6 +62,8 @@ type: change
 # 2 Account and Access changes in v1.3.0
 
 **AnythingLLM** · 2024-11-26 · [[Themes/account-access|Account and Access]] · Digest · [Official source](https://github.com/Mintplex-Labs/anything-llm/releases/tag/v1.3.0) · from [[Releases/AnythingLLM/anythingllm-2024-11-26-v1-3-0-github-187632039-78d2a6b9|AnythingLLM v1.3.0  /  UI overhaul + Community Hub is live]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -97,7 +99,7 @@ Source: https://github.com/Mintplex-Labs/anything-llm/releases/tag/v1.3.0
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

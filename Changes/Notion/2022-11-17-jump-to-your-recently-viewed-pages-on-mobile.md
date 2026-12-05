@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 291d32faa6e2c31fa04c1899f288b1c14be64b1b01a0f350eab24d92c28c58fc
+machine_hash: 3c6f960b3b0698ebd3374b11afae8ed3b77a66d3222c499a6390b41c0ccdfd9f
 product: notion
 product_name: Notion
 record:
@@ -64,6 +64,8 @@ type: change
 # Jump to your recently viewed pages on mobile
 
 **Notion** · 2022-11-17 · [[Themes/mobile-desktop|Mobile and Desktop]] · Launch · [Official source](https://www.notion.com/releases/2022-11-17) · from [[Releases/Notion/notion-2022-11-17-https-www-notion-com-releases-2022-11-17-23edb7c3|Notion AI + templates to build out your workspace]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,13 +88,13 @@ type: change
 ## Nearby in Mobile and Desktop
 
 - Earlier: 2022-10-12 · Notion · [[Changes/Notion/2022-10-12-interact-with-text-in-images-on-ios|Interact with text in images on iOS]]
-- Later: 2022-11-23 · Raycast · [[Changes/Raycast/2022-11-23-macos-shortcuts-improvements|macOS Shortcuts Improvements]]
+- Later: 2023-02-09 · Notion · [[Changes/Notion/2023-02-09-take-quick-notes-on-android|Take quick notes on Android]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

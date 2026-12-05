@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 0160ae980fd166f53b8ae240540cb7a83909ea118aed9779a79f5cf200922e42
+machine_hash: ee43e85ad513cdf36eda929f142b83d6da1158862e2f35cedf452a0968e928ba
 product: cline
 product_name: Cline
 record:
@@ -63,6 +63,8 @@ type: change
 # Introducing **MCP Marketplace**!
 
 **Cline** · 2025-02-19 · [[Themes/apps-integrations|Apps and Integrations]] · Launch · [Official source](https://github.com/cline/cline/releases/tag/v3.4.0) · from [[Releases/Cline/cline-2025-02-19-v3-4-0-github-201249725-2b8f1358|v3.4.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -89,7 +91,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

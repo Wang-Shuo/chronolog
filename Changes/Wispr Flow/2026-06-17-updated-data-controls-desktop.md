@@ -1,24 +1,24 @@
 ---
 card_id: wispr-flow-2026-06-17-2c8d3a
 date: '2026-06-17'
-description: 'Wispr Flow · 2026-06-17 · Mobile and Desktop: We''re introducing Cloud
+description: 'Wispr Flow · 2026-06-17 · Safety and Privacy: We''re introducing Cloud
   Sync , a new setting alongside Privacy Mode that gives you more granular control
   over how…'
 diffusion:
-  first_in_tracked: '[[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command
-    + R to insert a speaker label (ctrl + R on Windows)]]'
+  first_in_tracked: '[[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke
+    Application Access]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 2775
+  lag_days: 2150
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
-  theme: mobile-desktop
+  theme: safety-privacy
   tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: dc5506147da189b14d818ff711594688c33ba9813acf306ed65e79e49d3591cf
+machine_hash: 5a5367515be0c24039b7a7fd27b35bd1811cf1968bea324bc6a34367dc5a4a41
 product: wispr-flow
 product_name: Wispr Flow
 record:
@@ -77,19 +77,20 @@ record:
   slug: updated-data-controls-desktop
   source_release: wispr-flow-2026-06-17-2026-06-17-95ed7bc8
   source_type: wispr_flow_changelog
-  theme: mobile-desktop
+  theme: safety-privacy
+  theme_resolution: semantic-boundary-review-v1
   title: Updated data controls (Desktop)
   type: change
 related_changes:
-- '[[Changes/Windsurf/2026-06-16-the-3-2-series-brings-devin-local-enhancements-and-continued-devin-desktop-polis|The
-  3.2 series brings Devin Local enhancements and continued Devin Desktop polish]]'
-- '[[Changes/Claude Code/2026-06-17-2-mobile-and-desktop-changes-in-v2-1-181|2 Mobile
-  and Desktop changes in v2.1.181]]'
-- '[[Changes/OpenCode/2026-06-17-desktop-the-new-desktop-file-and-folder-picker-is-faster-and-easier-to-navigate|Desktop
-  The new desktop file and folder picker is faster and easier to navigate…]]'
+- '[[Changes/Codex CLI/2026-06-15-27490-remove-tui-legacy-windows-sandbox-dependency-etraut-openai|♯27490
+  Remove TUI legacy Windows sandbox dependency @etraut-openai]]'
+- '[[Changes/Claude Code/2026-06-17-added-sandbox-allowappleevents-opt-in-setting-that-lets-sandboxed-commands-send|Added
+  sandbox.allowAppleEvents opt-in setting that lets sandboxed commands send…]]'
+- '[[Changes/Devin/2026-06-17-devin-review-security-findings|Devin Review: Security
+  Findings]]'
 source_release: '[[Releases/Wispr Flow/wispr-flow-2026-06-17-2026-06-17-95ed7bc8|wispr-flow-2026-06-17-2026-06-17-95ed7bc8]]'
 source_type: wispr_flow_changelog
-theme: mobile-desktop
+theme: safety-privacy
 title: Updated data controls (Desktop)
 type: change
 ---
@@ -97,7 +98,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # Updated data controls (Desktop)
 
-**Wispr Flow** · 2026-06-17 · [[Themes/mobile-desktop|Mobile and Desktop]] · [Official source](https://wisprflow.ai/whats-new#june-17-2026) · from [[Releases/Wispr Flow/wispr-flow-2026-06-17-2026-06-17-95ed7bc8|Wispr Flow updates — 2026-06-17]]
+**Wispr Flow** · 2026-06-17 · [[Themes/safety-privacy|Safety and Privacy]] · [Official source](https://wisprflow.ai/whats-new#june-17-2026) · from [[Releases/Wispr Flow/wispr-flow-2026-06-17-2026-06-17-95ed7bc8|Wispr Flow updates — 2026-06-17]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -129,24 +132,24 @@ type: change
 <!-- chronolog:begin region="context" -->
 ## Also in this release
 
-- [[Changes/Wispr Flow/2026-06-17-a-more-reliable-wispr-flow-desktop|A more reliable Wispr Flow (Desktop)]] · Mobile and Desktop
+- [[Changes/Wispr Flow/2026-06-17-a-more-reliable-wispr-flow-desktop|A more reliable Wispr Flow (Desktop)]] · Voice and Audio
 - [[Changes/Wispr Flow/2026-06-17-smarter-faster-backspace-ios|Smarter, Faster Backspace (iOS)]] · Reliability and Performance
 - [[Changes/Wispr Flow/2026-06-17-one-tap-retry-for-failed-transcripts-ios|One-Tap Retry for Failed Transcripts (iOS)]] · Mobile and Desktop
-- [[Changes/Wispr Flow/2026-06-17-always-on-live-dictation-timer-ios|Always-On Live Dictation Timer (iOS)]] · Voice and Audio
+- [[Changes/Wispr Flow/2026-06-17-always-on-live-dictation-timer-ios|Always-On Live Dictation Timer (iOS)]] · Interface Experience
 - [[Changes/Wispr Flow/2026-06-17-never-lose-a-dictation-again-ios|Never Lose a Dictation Again (iOS)]] · Voice and Audio
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Mobile and Desktop
+## Nearby in Safety and Privacy
 
-- Earlier: 2026-06-17 · OpenCode · [[Changes/OpenCode/2026-06-17-desktop-the-new-desktop-file-and-folder-picker-is-faster-and-easier-to-navigate|Desktop The new desktop file and folder picker is faster and easier to navigate…]]
-- Later: 2026-06-18 · ChatGPT · [[Changes/ChatGPT/2026-06-18-updated-composer-and-tools-menu-the-composer-in-android-now-has-inline-mentions|Updated composer and tools menu]]
+- Earlier: 2026-06-17 · Devin · [[Changes/Devin/2026-06-17-devin-review-security-findings|Devin Review: Security Findings]]
+- Later: 2026-06-18 · ChatGPT · [[Changes/ChatGPT/2026-06-18-app-permission-controls-you-can-now-choose-when-chatgpt-asks-before-using-connec|App permission controls: You can now choose when ChatGPT asks before using connected apps]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

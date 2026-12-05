@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: b989c365314f90dddd310707af01ebfa16dc07db2c652951cd312b1cd6c6ddbd
+machine_hash: 9eb2479adfc2b9a52065ca09e5e63f5b05d41f5f7ae8d3bc845e2aea47d5da49
 product: replit
 product_name: Replit
 record:
@@ -74,6 +74,8 @@ type: change
 # SCIM provisioning streamlined
 
 **Replit** · 2025-05-30 · [[Themes/enterprise-admin|Enterprise and Administration]] · Launch · [Official source](https://docs.replit.com/updates/2025/05/30/changelog) · from [[Releases/Replit/replit-2025-05-30-2025-05-30-a19846cf|Replit updates — 2025-05-30]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -103,7 +105,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
+- Earliest classified record in the tracked set (unreviewed): 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

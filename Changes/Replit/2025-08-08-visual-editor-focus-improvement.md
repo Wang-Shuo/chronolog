@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 8171f9d09a7dad48313c2832dad5560fc9590629b6fb78492c9b5f9e07a0916b
+machine_hash: 1b2c965f479c3beb96109739338e167bcab0d7d17699c053bee11e62f61f3a62
 product: replit
 product_name: Replit
 record:
@@ -61,6 +61,8 @@ type: change
 # Visual Editor focus improvement
 
 **Replit** · 2025-08-08 · [[Themes/editor-experience|Editor Experience]] · Launch · [Official source](https://docs.replit.com/updates/2025/08/08/changelog) · from [[Releases/Replit/replit-2025-08-08-2025-08-08-cb053c3d|Replit updates — 2025-08-08]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -75,7 +77,7 @@ type: change
 - [[Changes/Replit/2025-08-08-object-storage-agent-integration|Object Storage Agent integration]] · Account and Access
 - [[Changes/Replit/2025-08-08-improved-filesystem-search|Improved filesystem search]] · Context Window
 - [[Changes/Replit/2025-08-08-image-generation-full-rollout|Image generation full rollout]] · Image Generation
-- [[Changes/Replit/2025-08-08-streamline-your-team-management-with-enhanced-scim-https-docs-replit-com-teams-i|Streamline your team management with enhanced…]] · Collaboration
+- [[Changes/Replit/2025-08-08-streamline-your-team-management-with-enhanced-scim-https-docs-replit-com-teams-i|Streamline your team management with enhanced…]] · Enterprise and Administration
 - [[Changes/Replit/2025-08-08-enterprise|Enterprise]] · Enterprise and Administration
 - [[Changes/Replit/2025-08-08-replit-app-to-organization-transfer|Replit App to Organization transfer]] · Collaboration
 - [[Changes/Replit/2025-08-08-live-activities-on-ios|Live activities on iOS]] · Mobile and Desktop
@@ -92,7 +94,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -7,7 +7,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: e6f4ab9de61f09ddcb815b0fccc6859f8c76420fc24930f969592e28a5d92bd0
+machine_hash: 8907a75574ce9dd5b60034af60c0054f950eb3abe554c58895556cbea071d145
 product: notion
 product_name: Notion
 record:
@@ -58,7 +58,7 @@ type: change
 
 - [[Changes/Notion/2025-11-17-finally-pages-are-loading-15-faster-it-s-a-strong-start-to-3-0|Finally, pages are loading 15% faster]] · Reliability and Performance
 - [[Changes/Notion/2025-11-17-meeting-notes-also-got-its-biggest-upgrade-including-a-new-home-in-your-sidebar|Meeting notes also got its biggest upgrade, including a new home in your sidebar]] · Meeting Notes
-- [[Changes/Notion/2025-11-17-create-a-two-way-sync-with-notion-calendar-and-your-databases-now-you-can-edit-t|Create a two-way sync with Notion Calendar and your databases!]] · Editor Experience
+- [[Changes/Notion/2025-11-17-create-a-two-way-sync-with-notion-calendar-and-your-databases-now-you-can-edit-t|Create a two-way sync with Notion Calendar and your databases!]] · Apps and Integrations
 - [[Changes/Notion/2025-11-17-your-calendar-is-now-searchable|Your calendar is now searchable]] · Agent Mode
 - [[Changes/Notion/2025-11-17-stay-on-the-lookout-for-seasonal-agent-accessories-like-these-for-halloween|Stay on the lookout for seasonal Agent accessories— like these for Halloween!]] · Agent Mode
 - [[Changes/Notion/2025-11-17-get-the-full-context-from-meeting-summaries|Get the full context from meeting summaries]] · Meeting Notes

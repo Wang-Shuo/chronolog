@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 33e8f957d8470dc656a73f7c0d75ae255fd1c5101b14bc626298fa657245cb2b
+machine_hash: 01e70d5368208d8f678b00f5080c813442888c87f0f9e924ad79bbde7c94ada5
 product: superwhisper
 product_name: Superwhisper
 record:
@@ -70,6 +70,8 @@ type: change
 # Models Library view for browsing, downloading and creating your own custom models
 
 **Superwhisper** · 2026-05-25 · [[Themes/search-browsing|Search and Browsing]] · [Official source](https://superwhisper.com/changelog?platform=windows) · from [[Releases/Superwhisper/superwhisper-2026-05-25-windows-1-4-0-53852e28|Superwhisper Windows 1.4.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -94,7 +96,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-05-28 · Descript · [[Changes/Descript/2020-05-28-added-ability-to-batch-delete-ignore-search-results|Added ability to batch delete/ignore search results]]
+- Earliest classified record in the tracked set (unreviewed): 2020-05-28 · Descript · [[Changes/Descript/2020-05-28-added-ability-to-batch-delete-ignore-search-results|Added ability to batch delete/ignore search results]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

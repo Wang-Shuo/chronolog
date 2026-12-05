@@ -1,30 +1,20 @@
 ---
 card_id: codex-cli-2026-09-22-87ba16
 date: '2026-09-22'
-description: 'Codex CLI · 2026-09-22 · Agent Mode: 34 changes in 0.156.0 — #44631
+description: 'Codex CLI · 2026-09-22 · Other changes: 34 changes in 0.156.0 — #44631
   Focus the task list when reopening the agent command center @etraut-openai'
-diffusion:
-  first_in_tracked: '[[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents,
-    new docs]]'
-  inference: No adoption, equivalence, or causation claim.
-  lag_days: 1174
-  relation: same-theme-chronology
-  role: later-observed
-  scope: tracked-products-only
-  theme: agent-mode
-  tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: af9a84b1ce4a08c68d1cc1cfedce2f4165db19f8ff8237feeb6f3bedce5eb316
+machine_hash: 3c3053ca39dda651647ac559dadc8fbc9d072adcaf1fa4704a5aab94856a6a9a
 product: codex-cli
 product_name: Codex CLI
 record:
   card_id: codex-cli-2026-09-22-87ba16
   comparison: ''
   date: '2026-09-22'
-  description: 'Codex CLI — 0.156.0: 34 Agent Mode changes'
+  description: 'Codex CLI — 0.156.0: 34 other changes'
   evidence:
   - quote: '#44631 Focus the task list when reopening the agent command center @etraut-openai'
     source_release: https://github.com/openai/codex/releases/tag/rust-v0.156.0
@@ -108,27 +98,22 @@ record:
   slug: 34-agent-mode-changes-in-rust-v0-156-0
   source_release: codex-cli-2026-09-22-rust-v0-156-0-github-394061815-b23dd5f4
   source_type: github_releases
-  theme: agent-mode
-  title: 34 Agent Mode changes in rust-v0.156.0
+  theme: uncategorized
+  theme_resolution: semantic-boundary-review-v1
+  theme_review_reason: semantic boundary requires source-context review
+  title: 34 other changes in rust-v0.156.0
   type: change
-related_changes:
-- '[[Changes/AnythingLLM/2026-09-22-5-agent-mode-changes-in-v1-16-2|5 Agent Mode changes
-  in v1.16.2]]'
-- '[[Changes/Claude Code/2026-09-22-2-agent-mode-changes-in-v2-1-280|2 Agent Mode
-  changes in v2.1.280]]'
-- '[[Changes/Cline/2026-09-22-2-agent-mode-changes-in-v4-1-20|2 Agent Mode changes
-  in v4.1.20]]'
 source_release: '[[Releases/Codex CLI/codex-cli-2026-09-22-rust-v0-156-0-github-394061815-b23dd5f4|codex-cli-2026-09-22-rust-v0-156-0-github-394061815-b23dd5f4]]'
 source_type: github_releases
-theme: agent-mode
-title: 34 Agent Mode changes in rust-v0.156.0
+theme: uncategorized
+title: 34 other changes in rust-v0.156.0
 type: change
 ---
 
 <!-- chronolog:begin region="header" -->
-# 34 Agent Mode changes in rust-v0.156.0
+# 34 other changes in rust-v0.156.0
 
-**Codex CLI** · 2026-09-22 · [[Themes/agent-mode|Agent Mode]] · Digest · [Official source](https://github.com/openai/codex/releases/tag/rust-v0.156.0) · from [[Releases/Codex CLI/codex-cli-2026-09-22-rust-v0-156-0-github-394061815-b23dd5f4|0.156.0]]
+**Codex CLI** · 2026-09-22 · Other changes · Digest · [Official source](https://github.com/openai/codex/releases/tag/rust-v0.156.0) · from [[Releases/Codex CLI/codex-cli-2026-09-22-rust-v0-156-0-github-394061815-b23dd5f4|0.156.0]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -214,7 +199,6 @@ Source: https://github.com/openai/codex/releases/tag/rust-v0.156.0
 - [[Changes/Codex CLI/2026-09-22-46027-document-and-test-wildcards-in-network-proxy-domain-patterns-viyatb-oai|♯46027 Document and test ? wildcards in network proxy domain patterns @viyatb-oai]] · Files and Data
 - [[Changes/Codex CLI/2026-09-22-42-apps-and-integrations-changes-in-rust-v0-156-0|42 Apps and Integrations changes in rust-v0.156.0]] · Apps and Integrations
 - [[Changes/Codex CLI/2026-09-22-45544-discourage-logging-full-image-generation-results-gan-tu|♯45544 Discourage logging full image generation results @Gan-Tu]] · Image Generation
-- [[Changes/Codex CLI/2026-09-22-17-context-window-changes-in-rust-v0-156-0|17 Context Window changes in rust-v0.156.0]] · Context Window
 - [[Changes/Codex CLI/2026-09-22-45849-preserve-the-app-server-shutdown-signal-future-across-loop-iterations-jger|♯45849 Preserve the app-server shutdown signal future across loop iterations @jgershen-oai]] · Automation and Scheduling
 - [[Changes/Codex CLI/2026-09-22-11-mobile-and-desktop-changes-in-rust-v0-156-0|11 Mobile and Desktop changes in rust-v0.156.0]] · Mobile and Desktop
 - [[Changes/Codex CLI/2026-09-22-46040-default-tui-animations-off-when-a-screen-reader-is-detected-etraut-openai|♯46040 Default TUI animations off when a screen reader is detected @etraut-openai]] · Accessibility and Localization
@@ -227,19 +211,15 @@ Source: https://github.com/openai/codex/releases/tag/rust-v0.156.0
 - [[Changes/Codex CLI/2026-09-22-45960-tag-memory-usage-telemetry-with-the-memory-version-jif-oai|♯45960 Tag memory usage telemetry with the memory version @jif-oai]] · Reliability and Performance
 - [[Changes/Codex CLI/2026-09-22-22-developer-workflow-changes-in-rust-v0-156-0|22 Developer Workflow changes in rust-v0.156.0]] · Developer Workflow
 - [[Changes/Codex CLI/2026-09-22-248-other-changes-in-rust-v0-156-0|248 other changes in rust-v0.156.0]] · Other changes
+- [[Changes/Codex CLI/2026-09-22-17-context-window-changes-in-rust-v0-156-0|17 other changes in rust-v0.156.0]] · Other changes
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Agent Mode
 
-- Earlier: 2026-09-22 · Cline · [[Changes/Cline/2026-09-22-2-agent-mode-changes-in-v4-1-20|2 Agent Mode changes in v4.1.20]]
-- Later: 2026-09-22 · GitHub Copilot CLI · [[Changes/GitHub Copilot CLI/2026-09-22-2-agent-mode-changes-in-v1-0-88|2 Agent Mode changes in v1.0.88]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
-## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 34babc38808e8df9f14223431d5a36a62ffce625ce86deaf7cf3901c9ee2a899
+machine_hash: a85461b2bc5e503988b2751a688f5b66308eb009ddee090ae9bff4d3b2a6f304
 product: heygen
 product_name: HeyGen
 record:
@@ -62,6 +62,8 @@ type: change
 # Turn any local market knowledge into a professional, on-brand video in minutes, no…
 
 **HeyGen** · 2026-08-11 · [[Themes/multimodal|Multimodal Input]] · [Official source](https://heygen.noticeable.news/publications/introducing-heygen-for-real-estate) · from [[Releases/HeyGen/heygen-2026-08-11-https-heygen-noticeable-news-publications-introducing-heygen-for-becf48a9|Introducing HeyGen for Real Estate]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -88,7 +90,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

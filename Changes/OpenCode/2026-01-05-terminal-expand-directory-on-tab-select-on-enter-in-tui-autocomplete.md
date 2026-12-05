@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: ab03b291cd51b1a636f945ff225b2935ca622e0978550e102e141a2a54617f22
+machine_hash: 74a8ee55b7b593c456f390318871dbeccd5a6fc9f84111b6149e600bc39f6d5b
 product: opencode
 product_name: OpenCode
 record:
@@ -67,6 +67,8 @@ type: change
 # Terminal Expand directory on Tab, select on Enter in TUI autocomplete
 
 **OpenCode** · 2026-01-05 · [[Themes/editor-experience|Editor Experience]] · [Official source](https://opencode.ai/changelog/v1.1.3) · from [[Releases/OpenCode/opencode-2026-01-05-v1-1-3-53212bb5|v1.1.3]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -100,7 +102,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

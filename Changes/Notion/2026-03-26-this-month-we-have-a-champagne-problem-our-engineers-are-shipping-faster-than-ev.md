@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 921a34c08cbd5a564f77b77a7aa1b460006aad7e527b5be871423429c59bbb2d
+machine_hash: 786fa49038819ee70daf7b55a9b03f87feb4140f44fdf12dbae3e396f6f0b420
 product: notion
 product_name: Notion
 record:
@@ -44,10 +44,10 @@ record:
   title: This month, we have a champagne problem
   type: change
 related_changes:
-- '[[Changes/Claude Code/2026-03-26-2-reliability-and-performance-changes-in-v2-1-84|2
-  Reliability and Performance changes in v2.1.84]]'
 - '[[Changes/Claude Code/2026-03-26-improved-scroll-performance-with-large-transcripts-by-replacing-wasm-yoga-layout|Improved
   scroll performance with large transcripts by replacing WASM yoga-layout…]]'
+- '[[Changes/Claude Code/2026-03-26-reduced-ui-stutter-when-compaction-triggers-on-large-sessions|Reduced
+  UI stutter when compaction triggers on large sessions]]'
 - '[[Changes/GitHub Copilot CLI/2026-03-26-cli-no-longer-crashes-with-out-of-memory-errors-when-running-shell-commands-that|CLI
   no longer crashes with out-of-memory errors when running shell commands…]]'
 source_release: '[[Releases/Notion/notion-2026-03-26-https-www-notion-com-releases-2026-03-26-2057dcb3|notion-2026-03-26-https-www-notion-com-releases-2026-03-26-2057dcb3]]'
@@ -61,6 +61,8 @@ type: change
 # This month, we have a champagne problem
 
 **Notion** · 2026-03-26 · [[Themes/reliability-performance|Reliability and Performance]] · [Official source](https://www.notion.com/releases/2026-03-26) · from [[Releases/Notion/notion-2026-03-26-https-www-notion-com-releases-2026-03-26-2057dcb3|Notion 3.4, part 1]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -89,7 +91,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: b16d79d689561759825aab3fa175ec390afaa5c19fd22cc160153637fbc80e9a
+machine_hash: 82b85949130eb12b3a0fe8465f424c89d63a7ba06f1a1cd7db166f0568b163e0
 product: codex-cli
 product_name: Codex CLI
 record:
@@ -127,6 +127,8 @@ type: change
 # 35 Apps and Integrations changes in rust-v0.140.0
 
 **Codex CLI** · 2026-06-15 · [[Themes/apps-integrations|Apps and Integrations]] · Digest · [Official source](https://github.com/openai/codex/releases/tag/rust-v0.140.0) · from [[Releases/Codex CLI/codex-cli-2026-06-15-rust-v0-140-0-github-339797498-eb64f8cb|0.140.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -232,13 +234,13 @@ Source: https://github.com/openai/codex/releases/tag/rust-v0.140.0
 ## Nearby in Apps and Integrations
 
 - Earlier: 2026-06-15 · Claude Code · [[Changes/Claude Code/2026-06-15-2-apps-and-integrations-changes-in-v2-1-178|2 Apps and Integrations changes in v2.1.178]]
-- Later: 2026-06-15 · ElevenLabs · [[Changes/ElevenLabs/2026-06-15-sdk-releases|SDK Releases]]
+- Later: 2026-06-15 · ElevenLabs · [[Changes/ElevenLabs/2026-06-15-packages|Packages]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

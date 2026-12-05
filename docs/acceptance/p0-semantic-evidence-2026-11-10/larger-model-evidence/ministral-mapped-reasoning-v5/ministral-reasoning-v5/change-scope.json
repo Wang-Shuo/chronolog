@@ -1,0 +1,11 @@
+{
+  "purpose": "Reduce anonymous weight residency while preserving original model values and execution",
+  "changed": "818 native weight tensors directly reference read-only-file private mappings; only109 unaligned uint32 tensors are explicitly copied. Use uncached file hashing and byte/pointer verification before and after inference.",
+  "unchanged": "Every complete prompt token, all927 tensor bytes, native strict architecture and forward, prefix chunk boundaries, per-input seed, sampler, generation loop, parser, record/token/time limits, GPU limit, disk reserve and development gates.",
+  "source_runner_sha256": "581bb6598f1722c037ac1302b3685f6bfdf13b24cce54466b4fa8002c108e87f",
+  "new_runner_sha256": "626ad965689fda0078cbfb1d50c15aae2c858095892b73f2ad06358e706190b6",
+  "preflight_script_sha256": "ef6d0c904752b5e268041c193c7672a62291746c30828def4330e73091407aef",
+  "mapped_loader_receipt_sha256": "ea31ced2d070d3a8cf7b934765c790d672a3fb7e41415d3b4f8d382a4625b65f",
+  "prior_full_probe_valid": false,
+  "no_quality_score_claim": true
+}

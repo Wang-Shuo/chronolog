@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: launch
-machine_hash: 9aec938b4e067d8c7b7970696973eb48077b2b0ba1208d3f6473467c8df99c21
+machine_hash: 67f848a133255626ecd9a0e489c9a4717bd04fd116ad1bb1c5e72e489f9981c8
 product: elevenlabs
 product_name: ElevenLabs
 record:
@@ -78,6 +78,8 @@ type: change
 # Agents Platform
 
 **ElevenLabs** · 2026-02-09 · [[Themes/agent-mode|Agent Mode]] · Launch · [Official source](https://elevenlabs.io/docs/changelog/2026/2/9) · from [[Releases/ElevenLabs/elevenlabs-2026-02-09-2026-02-09-4b81b7a2|ElevenLabs updates — 2026-02-09]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -104,7 +106,6 @@ type: change
 ## Also in this release
 
 - [[Changes/ElevenLabs/2026-02-09-user-interface|User Interface]] · Interface Experience
-- [[Changes/ElevenLabs/2026-02-09-sdk-releases|SDK Releases]] · Apps and Integrations
 - [[Changes/ElevenLabs/2026-02-09-new-endpoints|New Endpoints]] · Mobile and Desktop
 - [[Changes/ElevenLabs/2026-02-09-agents-platform-7f0c0d|Agents Platform]] · Agent Mode
 - [[Changes/ElevenLabs/2026-02-09-javascript-sdk|JavaScript SDK]] · Model Support
@@ -122,7 +123,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

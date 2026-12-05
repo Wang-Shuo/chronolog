@@ -1,23 +1,23 @@
 ---
 card_id: raycast-2026-05-12-9029ff
 date: '2026-05-12'
-description: 'Raycast · 2026-05-12 · Search and Browsing: Root Search : Simplified
+description: 'Raycast · 2026-05-12 · Interface Experience: Root Search : Simplified
   file browsing UX by automatically moving into File Search'
 diffusion:
-  first_in_tracked: '[[Changes/Descript/2020-05-28-added-ability-to-batch-delete-ignore-search-results|Added
-    ability to batch delete/ignore search results]]'
+  first_in_tracked: '[[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed
+    Sidebar]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 2175
+  lag_days: 2585
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
-  theme: search-browsing
+  theme: interface-experience
   tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: f189816a34d693b17c0939f405ca85378c8d604e26934847458d7bf0731a48f3
+machine_hash: 9914ce971f3ecdce95a5fc744da9899e78fe672e5fa7837b92535a83402ed0e4
 product: raycast
 product_name: Raycast
 record:
@@ -38,20 +38,21 @@ record:
   slug: root-search-simplified-file-browsing-ux-by-automatically-moving-into-file-search
   source_release: raycast-2026-05-12-macos-0-58-4818a535
   source_type: raycast_changelog
-  theme: search-browsing
+  theme: interface-experience
+  theme_resolution: semantic-boundary-review-v1
   title: 'Root Search : Simplified file browsing UX by automatically moving into File
     Search'
   type: change
 related_changes:
-- '[[Changes/Open WebUI/2026-05-09-5-search-and-browsing-changes-in-v0-9-3|5 Search
-  and Browsing changes in v0.9.3]]'
-- '[[Changes/OpenCode/2026-05-09-core-limited-openai-deep-research-models-to-the-reasoning-level-they-actually-su|Core
-  Limited OpenAI deep research models to the reasoning level they actually support]]'
-- '[[Changes/Raycast/2026-05-12-2-search-and-browsing-changes-in-raycast-windows-0-58|2
-  Search and Browsing changes in Raycast windows 0.58]]'
+- '[[Changes/Dify/2026-05-12-8-interface-experience-changes-in-1-14-1|8 Interface
+  Experience changes in 1.14.1]]'
+- '[[Changes/Gemini CLI/2026-05-12-test-evals-add-behavioral-eval-for-file-creation-and-write-file-tool-selection-b|test(evals):
+  add behavioral eval for file creation and write_file tool selection]]'
+- '[[Changes/Raycast/2026-05-12-extensions-improved-affordance-of-tag-picker-component|Extensions
+  : Improved affordance of tag picker component]]'
 source_release: '[[Releases/Raycast/raycast-2026-05-12-macos-0-58-4818a535|raycast-2026-05-12-macos-0-58-4818a535]]'
 source_type: raycast_changelog
-theme: search-browsing
+theme: interface-experience
 title: 'Root Search : Simplified file browsing UX by automatically moving into File
   Search'
 type: change
@@ -60,7 +61,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # Root Search : Simplified file browsing UX by automatically moving into File Search
 
-**Raycast** · 2026-05-12 · [[Themes/search-browsing|Search and Browsing]] · [Official source](https://www.raycast.com/changelog/macos/0-58) · from [[Releases/Raycast/raycast-2026-05-12-macos-0-58-4818a535|Raycast macos 0.58]]
+**Raycast** · 2026-05-12 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://www.raycast.com/changelog/macos/0-58) · from [[Releases/Raycast/raycast-2026-05-12-macos-0-58-4818a535|Raycast macos 0.58]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -79,16 +82,16 @@ type: change
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Search and Browsing
+## Nearby in Interface Experience
 
-- Earlier: 2026-05-12 · Raycast · [[Changes/Raycast/2026-05-12-2-search-and-browsing-changes-in-raycast-windows-0-58|2 Search and Browsing changes in Raycast windows 0.58]]
-- Later: 2026-05-13 · Suno · [[Changes/Suno/2026-05-13-browse-your-library|Browse your library]]
+- Earlier: 2026-05-12 · Raycast · [[Changes/Raycast/2026-05-12-extensions-improved-affordance-of-tag-picker-component|Extensions : Improved affordance of tag picker component]]
+- Later: 2026-05-13 · Claude Code · [[Changes/Claude Code/2026-05-13-2-interface-experience-changes-in-v2-1-141|2 Interface Experience changes in v2.1.141]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-05-28 · Descript · [[Changes/Descript/2020-05-28-added-ability-to-batch-delete-ignore-search-results|Added ability to batch delete/ignore search results]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

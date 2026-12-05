@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 5b839bd7e2ccbc40319a9800e8140ea4819b8e492f3e148c16c79b3d93cd65bb
+machine_hash: 4b0de4855f33530c473619804a15ce1a4d893fd951d102253138a4a6e9339767
 product: elevenlabs
 product_name: ElevenLabs
 record:
@@ -44,10 +44,10 @@ record:
   title: Workspaces
   type: change
 related_changes:
-- '[[Changes/HeyGen/2026-09-04-cartesia-sonic-3-6-voice-model|Cartesia Sonic 3.6 voice
-  model]]'
 - '[[Changes/HeyGen/2026-09-04-avatar-retirement-and-replacement|Avatar retirement
   and replacement]]'
+- '[[Changes/Wispr Flow/2026-09-04-import-your-otter-transcripts-to-notetaker-desktop|Import
+  Your Otter Transcripts to Notetaker (Desktop)]]'
 - '[[Changes/OpenClaw/2026-09-05-17-voice-and-audio-changes-in-v2026-9-2|17 Voice
   and Audio changes in v2026.9.2]]'
 source_release: '[[Releases/ElevenLabs/elevenlabs-2026-09-07-2026-09-07-cf030a1d|elevenlabs-2026-09-07-2026-09-07-cf030a1d]]'
@@ -61,6 +61,8 @@ type: change
 # Workspaces
 
 **ElevenLabs** · 2026-09-07 · [[Themes/voice|Voice and Audio]] · Launch · [Official source](https://elevenlabs.io/docs/changelog/2026/9/7) · from [[Releases/ElevenLabs/elevenlabs-2026-09-07-2026-09-07-cf030a1d|ElevenLabs updates — 2026-09-07]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -72,7 +74,6 @@ type: change
 <!-- chronolog:begin region="context" -->
 ## Also in this release
 
-- [[Changes/ElevenLabs/2026-09-07-sdk-releases|SDK releases]] · Apps and Integrations
 - [[Changes/ElevenLabs/2026-09-07-javascript-sdk|JavaScript SDK]] · Agent Mode
 - [[Changes/ElevenLabs/2026-09-07-elevenagents|ElevenAgents]] · Agent Mode
 - [[Changes/ElevenLabs/2026-09-07-elevenlabs-cli|ElevenLabs CLI]] · Developer Workflow
@@ -89,7 +90,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: af28bb82f680b72600822db125e57218a58c048422d2945194f370be4f9886e0
+machine_hash: 653360f057fceab621768e570b8cb5f1c16f1c5dff1ab12c6f30ba21574e77cb
 product: notion
 product_name: Notion
 record:
@@ -60,6 +60,8 @@ type: change
 # Unlock your company’s memory
 
 **Notion** · 2024-06-18 · [[Themes/memory|Memory and Personalization]] · Launch · [Official source](https://www.notion.com/releases/2024-06-18) · from [[Releases/Notion/notion-2024-06-18-https-www-notion-com-releases-2024-06-18-c96212a2|Notion 2.41: Notion AI now with Slack, GPT-4, and more!]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,7 +88,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-20 · ChatGPT · [[Changes/ChatGPT/2023-07-20-we-re-starting-to-roll-out-custom-instructions-giving-you-more-control-over-chat-37833c|Custom instructions are rolling out in beta]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-20 · ChatGPT · [[Changes/ChatGPT/2023-07-20-we-re-starting-to-roll-out-custom-instructions-giving-you-more-control-over-chat-37833c|Custom instructions are rolling out in beta]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

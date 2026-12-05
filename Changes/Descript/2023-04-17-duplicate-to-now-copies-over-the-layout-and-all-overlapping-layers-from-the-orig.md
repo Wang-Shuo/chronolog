@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: e4199ac7557f1a5c7068f0b6948dbab84972a7c7b76fe93c5eaadc8c5c4684ea
+machine_hash: c06f6a0874fe1bef7f0cd3a842db93bc0ff35335b41ef44d21ea334145e7ba32
 product: descript
 product_name: Descript
 record:
@@ -63,6 +63,8 @@ type: change
 # **Duplicate to…**: Now copies over the layout and all overlapping layers…
 
 **Descript** · 2023-04-17 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://feedback.descript.com/changelog/version-62-release) · from [[Releases/Descript/descript-2023-04-17-643dae58600c4309156766d8-73e550bd|Version 62 Release]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -75,9 +77,9 @@ type: change
 ## Also in this release
 
 - [[Changes/Descript/2023-04-17-edit-in-descript-projects-created-via-edit-in-descript-integrations-https-help-d|Edit in Descript]] · Apps and Integrations
-- [[Changes/Descript/2023-04-17-drawer-resizing-the-media-library-and-composition-drawers-are-now-freely-resizab|Drawer resizing: The Media Library and Composition Drawers are now freely…]] · Editor Experience
 - [[Changes/Descript/2023-04-17-working-with-ranges-clips-you-can-now-adjust-duration-and-audio-for-any-range-or|Working with ranges & clips]] · Voice and Audio
 - [[Changes/Descript/2023-04-17-adding-video-to-audio-only-compositions-when-adding-video-files-to-an-audio-only|Adding video to audio-only compositions]] · Voice and Audio
+- [[Changes/Descript/2023-04-17-drawer-resizing-the-media-library-and-composition-drawers-are-now-freely-resizab|Drawer resizing: The Media Library and Composition Drawers are now freely…]] · Other changes
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
@@ -90,7 +92,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

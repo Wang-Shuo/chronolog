@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: a0406064de7edb62dceae0e6b4b7b0eb27b1772eff4fa87323f48ed46e89f750
+machine_hash: b059b3e5d040da59a9d020a07e77369347907642a842c713ebb6d87446fac9a7
 product: cline
 product_name: Cline
 record:
@@ -70,6 +70,8 @@ type: change
 # Use your local Chrome browser for session-based browsing, enabling debugging…
 
 **Cline** · 2025-04-08 · [[Themes/search-browsing|Search and Browsing]] · [Official source](https://github.com/cline/cline/releases/tag/v3.10.0) · from [[Releases/Cline/cline-2025-04-08-v3-10-0-github-211156875-766b3847|v3.10.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -96,7 +98,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-05-28 · Descript · [[Changes/Descript/2020-05-28-added-ability-to-batch-delete-ignore-search-results|Added ability to batch delete/ignore search results]]
+- Earliest classified record in the tracked set (unreviewed): 2020-05-28 · Descript · [[Changes/Descript/2020-05-28-added-ability-to-batch-delete-ignore-search-results|Added ability to batch delete/ignore search results]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

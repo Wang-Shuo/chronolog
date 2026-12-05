@@ -7,7 +7,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 8e86521adcb9734646aece53b58ee3c5bca9a390b8cec624c749a7505625e08c
+machine_hash: b786c2f84f59ca2601b98b19b27d0415115efccd3803459ce6c7c47d2a4d2686
 product: ollama
 product_name: Ollama
 record:
@@ -59,7 +59,7 @@ Source: https://github.com/ollama/ollama/releases/tag/v0.17.4
 <!-- chronolog:begin region="context" -->
 ## Also in this release
 
-- [[Changes/Ollama/2026-02-27-qwen-3-5-https-ollama-com-library-qwen3-5-a-family-of-open-source-multimodal-mod|Qwen 3.5((source link) a family of open-source multimodal…]] · Multimodal Input
+- [[Changes/Ollama/2026-02-27-qwen-3-5-https-ollama-com-library-qwen3-5-a-family-of-open-source-multimodal-mod|Qwen 3.5((source link) a family of open-source multimodal…]] · Model Support
 - [[Changes/Ollama/2026-02-27-lfm-2-https-ollama-com-library-lfm2-lfm2-is-a-family-of-hybrid-models-designed-f|LFM 2((source link) LFM2 is a family of hybrid models designed…]] · Model Support
 <!-- chronolog:end -->
 

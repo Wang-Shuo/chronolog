@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: launch
-machine_hash: 27b56fc728501210c153fc5a2f868b7ad8267f0231342c6012338f3a57199df7
+machine_hash: 33256dcc9fbf91c3accdd092691e47ec443f41c1b65e3b767fcf1837eadd80bf
 product: replit
 product_name: Replit
 record:
@@ -80,6 +80,8 @@ type: change
 # Speaker notes and Presenter view in Slide Decks
 
 **Replit** · 2026-05-08 · [[Themes/apps-integrations|Apps and Integrations]] · Launch · [Official source](https://docs.replit.com/updates/2026/05/08/changelog) · from [[Releases/Replit/replit-2026-05-08-2026-05-08-5ea341bc|Replit updates — 2026-05-08]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -94,7 +96,6 @@ type: change
 - [[Changes/Replit/2026-05-08-private-publishing-for-everyone|Private publishing for everyone]] · Account and Access
 - [[Changes/Replit/2026-05-08-new-animated-icons-for-agent-modes|New animated icons for Agent modes]] · Agent Mode
 - [[Changes/Replit/2026-05-08-external-access-tokens-for-private-deployments|External access tokens for Private Deployments]] · Context Window
-- [[Changes/Replit/2026-05-08-agent|Agent]] · Agent Mode
 - [[Changes/Replit/2026-05-08-agent-accepts-svg-uploads|Agent accepts SVG uploads]] · Agent Mode
 - [[Changes/Replit/2026-05-08-workspace-security-center-2-0|Workspace Security Center 2.0]] · Safety and Privacy
 <!-- chronolog:end -->
@@ -109,7 +110,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

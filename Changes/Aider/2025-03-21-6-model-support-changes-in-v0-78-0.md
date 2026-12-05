@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: bc0aa240e30a08a82f2d5b562050a09d0167ca112bb412ae9ded425845f95975
+machine_hash: 5165a6ca79fa6ea2f16050f231d93458f1c2e9da0a67bdd55c76d612f92da559
 product: aider
 product_name: Aider
 record:
@@ -70,6 +70,8 @@ type: change
 # 6 Model Support changes in v0.78.0
 
 **Aider** · 2025-03-21 · [[Themes/model-support|Model Support]] · Digest · [Official source](https://github.com/Aider-AI/aider/releases/tag/v0.78.0) · from [[Releases/Aider/aider-2025-03-21-v0-78-0-github-207521806-fc6d03b9|Aider v0.78.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -94,7 +96,7 @@ Source: https://github.com/Aider-AI/aider/releases/tag/v0.78.0
 ## Also in this release
 
 - [[Changes/Aider/2025-03-21-added-git-commit-verify-flag-default-false-to-control-whether-git-commit-hooks-a|Added --git-commit-verify flag (default]] · Apps and Integrations
-- [[Changes/Aider/2025-03-21-added-commands-to-switch-between-model-types-editor-model-for-editor-model-and-w|Added commands to switch between model types]] · Editor Experience
+- [[Changes/Aider/2025-03-21-added-commands-to-switch-between-model-types-editor-model-for-editor-model-and-w|Added commands to switch between model types]] · Model Support
 - [[Changes/Aider/2025-03-21-3-interface-experience-changes-in-v0-78-0|3 Interface Experience changes in v0.78.0]] · Interface Experience
 - [[Changes/Aider/2025-03-21-6-other-changes-in-v0-78-0|6 other changes in v0.78.0]] · Other changes
 <!-- chronolog:end -->
@@ -109,7 +111,7 @@ Source: https://github.com/Aider-AI/aider/releases/tag/v0.78.0
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

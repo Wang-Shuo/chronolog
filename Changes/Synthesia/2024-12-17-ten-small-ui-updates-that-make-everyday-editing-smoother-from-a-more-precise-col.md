@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 57740362a64d67e7ca724431bf618eb3ce3552590ce44e91fa14a57bd28ab1b0
+machine_hash: 193e3ce9466d29358ad8192e70ce886df375f2c89e00d7a60585328957c76c74
 product: synthesia
 product_name: Synthesia
 record:
@@ -75,6 +75,8 @@ type: change
 # 10 improvements and fixes based on your feedback
 
 **Synthesia** · 2024-12-17 · [[Themes/voice|Voice and Audio]] · [Official source](https://www.synthesia.io/updates/10-improvements-and-fixes-based-on-your-feedback-rdq6z) · from [[Releases/Synthesia/synthesia-2024-12-17-https-www-synthesia-io-updates-10-improvements-and-fixes-based-o-29979d90|10 improvements and fixes based on your feedback]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -97,7 +99,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

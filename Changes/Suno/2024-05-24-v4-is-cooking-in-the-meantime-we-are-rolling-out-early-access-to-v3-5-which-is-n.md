@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 337f25fd0bfdfd5d6ff16583adf60cc523fe650d756f5142640b15278a45e4f7
+machine_hash: 4d87af25ff3eec9f60ee1ad9d3d7329a5f1e88111d0b44b35a01d67d8e325893
 product: suno
 product_name: Suno
 record:
@@ -67,6 +67,8 @@ type: change
 # v4 is cooking
 
 **Suno** · 2024-05-24 · [[Themes/voice|Voice and Audio]] · [Official source](https://suno.com/release-notes/v3-5-early-access-4-minute-songs) · from [[Releases/Suno/suno-2024-05-24-e-v3-5-early-access-4-minute-songs-3ce261ce|v3.5 Early Access (4-minute songs)]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -97,7 +99,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

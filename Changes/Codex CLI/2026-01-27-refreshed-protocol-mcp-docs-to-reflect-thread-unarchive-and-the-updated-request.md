@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: de4d4dd3a12960a0266572522ac482c5f93a3bc1cb8f92256edb843d7add10e0
+machine_hash: a64bc50fc2d47e1ea4d8bc2acdf15a3b087f2314e263d57a28d6c398092f57b1
 product: codex-cli
 product_name: Codex CLI
 record:
@@ -43,7 +43,8 @@ record:
   title: Refreshed protocol/MCP docs to reflect `thread/unarchive` and the updated…
   type: change
 related_changes:
-- '[[Changes/ElevenLabs/2026-01-26-sdk-releases|SDK Releases]]'
+- '[[Changes/OpenCode/2026-01-25-2-apps-and-integrations-changes-in-v1-1-35|2 Apps
+  and Integrations changes in v1.1.35]]'
 - '[[Changes/GitHub Copilot CLI/2026-01-26-3-apps-and-integrations-changes-in-v0-0-395|3
   Apps and Integrations changes in v0.0.395]]'
 - '[[Changes/Claude Code/2026-01-27-changed-the-commit-push-pr-skill-to-automatically-post-pr-urls-to-slack-channels|Changed
@@ -59,6 +60,8 @@ type: change
 # Refreshed protocol/MCP docs to reflect `thread/unarchive` and the updated…
 
 **Codex CLI** · 2026-01-27 · [[Themes/apps-integrations|Apps and Integrations]] · [Official source](https://github.com/openai/codex/releases/tag/rust-v0.92.0) · from [[Releases/Codex CLI/codex-cli-2026-01-27-rust-v0-92-0-github-280265755-5634ff7c|0.92.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -92,7 +95,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

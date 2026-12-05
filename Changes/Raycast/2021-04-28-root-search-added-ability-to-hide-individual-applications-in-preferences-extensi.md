@@ -1,24 +1,24 @@
 ---
 card_id: raycast-2021-04-28-a7bb24
 date: '2021-04-28'
-description: 'Raycast · 2021-04-28 · Apps and Integrations: Root Search : Added ability
+description: 'Raycast · 2021-04-28 · Interface Experience: Root Search : Added ability
   to hide individual applications in Preferences > Extensions > Apps (the checkbox
   was…'
 diffusion:
-  first_in_tracked: '[[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If
-    you have a recording with each speaker with a different microphone, or saved…]]'
+  first_in_tracked: '[[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed
+    Sidebar]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 866
+  lag_days: 745
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
-  theme: apps-integrations
+  theme: interface-experience
   tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 381a2253887d7c79a2110f918a525078ccb0e54026d25a840e62bcae15530710
+machine_hash: 86fa08340da9765ea312bc2d6af0539f7f33d9685d82fc713368b967f13172f3
 product: raycast
 product_name: Raycast
 record:
@@ -40,19 +40,26 @@ record:
   slug: root-search-added-ability-to-hide-individual-applications-in-preferences-extensi
   source_release: raycast-2021-04-28-macos-v1-1-13-0-2d9603b7
   source_type: raycast_changelog
-  theme: apps-integrations
+  theme: interface-experience
+  theme_resolution: semantic-boundary-review-v1
+  theme_review:
+    rationale: Hiding launcher apps changes search preferences.
+    reviewed_on: '2026-11-10'
+    reviewer: Codex · archived-evidence semantic review
+    source_sha256: 0d966ea7b6ab2f45862bb49c0233e91d7e9a490e465787c55762f84125e81027
+    theme: interface-experience
   title: 'Root Search : Added ability to hide individual applications in Preferences…'
   type: change
 related_changes:
-- '[[Changes/Raycast/2021-02-18-jira-added-an-action-to-copy-issue-key-and-title|Jira:
-  Added an action to copy issue key and title]]'
-- '[[Changes/Raycast/2021-03-08-added-an-action-to-show-info-in-finder-for-apps-in-the-root-search|Added
-  an action to show info in Finder for apps in the root search]]'
-- '[[Changes/Raycast/2021-04-13-2-apps-and-integrations-changes-in-raycast-macos-v1-1-12-0|2
-  Apps and Integrations changes in Raycast macos-v1 1.12.0]]'
+- '[[Changes/Raycast/2021-04-13-3-interface-experience-changes-in-raycast-macos-v1-1-12-0|3
+  Interface Experience changes in Raycast macos-v1 1.12.0]]'
+- '[[Changes/Raycast/2021-04-13-root-search-apps-that-do-not-have-a-bundle-identifier-are-now-listed-in-search-r|Root
+  Search : Apps that do not have a "bundle identifier" are now listed in search results]]'
+- '[[Changes/Raycast/2021-04-28-root-search-when-you-have-multiple-apps-with-the-same-name-in-different-paths-we|Root
+  Search : When you have multiple apps with the same name in different paths, we…]]'
 source_release: '[[Releases/Raycast/raycast-2021-04-28-macos-v1-1-13-0-2d9603b7|raycast-2021-04-28-macos-v1-1-13-0-2d9603b7]]'
 source_type: raycast_changelog
-theme: apps-integrations
+theme: interface-experience
 title: 'Root Search : Added ability to hide individual applications in Preferences…'
 type: change
 ---
@@ -60,7 +67,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # Root Search : Added ability to hide individual applications in Preferences…
 
-**Raycast** · 2021-04-28 · [[Themes/apps-integrations|Apps and Integrations]] · [Official source](https://www.raycast.com/changelog/macos-v1/1-13-0) · from [[Releases/Raycast/raycast-2021-04-28-macos-v1-1-13-0-2d9603b7|Raycast macos-v1 1.13.0]]
+**Raycast** · 2021-04-28 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://www.raycast.com/changelog/macos-v1/1-13-0) · from [[Releases/Raycast/raycast-2021-04-28-macos-v1-1-13-0-2d9603b7|Raycast macos-v1 1.13.0]]
+
+Theme classification reviewed: 2026-11-10 · Codex · archived-evidence semantic review. This is not a capability launch-date review.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -72,22 +81,22 @@ type: change
 <!-- chronolog:begin region="context" -->
 ## Also in this release
 
-- [[Changes/Raycast/2021-04-28-root-search-when-you-have-multiple-apps-with-the-same-name-in-different-paths-we|Root Search : When you have multiple apps with the same name in different paths, we…]] · Context Window
+- [[Changes/Raycast/2021-04-28-root-search-when-you-have-multiple-apps-with-the-same-name-in-different-paths-we|Root Search : When you have multiple apps with the same name in different paths, we…]] · Interface Experience
 - [[Changes/Raycast/2021-04-28-file-search-added-y-as-a-secondary-keyboard-shortcut-to-toggle-quick-look|File Search : Added ⌘ Y as a secondary keyboard shortcut to toggle Quick Look]] · Interface Experience
 - [[Changes/Raycast/2021-04-28-7-other-changes-in-raycast-macos-v1-1-13-0|7 other changes in Raycast macos-v1 1.13.0]] · Other changes
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Apps and Integrations
+## Nearby in Interface Experience
 
-- Earlier: 2021-04-13 · Raycast · [[Changes/Raycast/2021-04-13-2-apps-and-integrations-changes-in-raycast-macos-v1-1-12-0|2 Apps and Integrations changes in Raycast macos-v1 1.12.0]]
-- Later: 2021-05-13 · Notion · [[Changes/Notion/2021-05-13-zapier-integration|Zapier integration]]
+- Earlier: 2021-04-13 · Raycast · [[Changes/Raycast/2021-04-13-root-search-apps-that-do-not-have-a-bundle-identifier-are-now-listed-in-search-r|Root Search : Apps that do not have a "bundle identifier" are now listed in search results]]
+- Later: 2021-05-12 · Raycast · [[Changes/Raycast/2021-05-12-hotkey-recorder-it-s-now-possible-to-use-hotkeys-previously-reported-as-used-by|Hotkey Recorder : It's now possible to use hotkeys previously reported as used…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 7889e3046bced9d291af04e973857c673861629d92be6d8a7e48b58a512add40
+machine_hash: 8f1203f83eb33260b74580dc7ee8b31fdbfeee405fc755bf2a50158a8519a56e
 product: openhands
 product_name: OpenHands
 record:
@@ -58,6 +58,8 @@ type: change
 # chore(lint): remove context color spec bookkeeping
 
 **OpenHands** · 2026-10-19 · [[Themes/context-window|Context Window]] · [Official source](https://github.com/OpenHands/OpenHands/releases/tag/v1.28.0) · from [[Releases/OpenHands/openhands-2026-10-19-v1-28-0-github-417391290-d3015a14|v1.28.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -88,7 +90,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

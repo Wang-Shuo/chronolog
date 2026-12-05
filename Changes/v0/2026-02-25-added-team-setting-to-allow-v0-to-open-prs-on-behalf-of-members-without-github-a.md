@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: f309b3f7de37ac0424cfd3a5505a698c5e6bd7e23b8924b9dedb65a11d7d63a8
+machine_hash: 742cee1d918400163383853ddcf32290c6cd4ffbf4c265d80f4349639f7c6cdb
 product: v0
 product_name: v0
 record:
@@ -61,6 +61,8 @@ type: change
 # Added team setting to allow v0 to open PRs on behalf of members without GitHub accounts
 
 **v0** · 2026-02-25 · [[Themes/collaboration|Collaboration]] · [Official source](https://v0.app/changelog#2026-02-25) · from [[Releases/v0/v0-2026-02-25-2026-02-25-02405fc8|Bug fixes and improvements for Feb 25th]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -85,7 +87,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
+- Earliest classified record in the tracked set (unreviewed): 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: pricing
-machine_hash: 51f4566c6827c9b1eb05cf8408e125dbc12df51fab0260226c9c94360ca00f33
+machine_hash: 7204b9e0cc626ce4f5728663029c19fdffb6075ce9acebf0d1eab5b1755cfb0b
 product: midjourney
 product_name: Midjourney
 record:
@@ -84,6 +84,8 @@ type: change
 # POLISH & BUGS
 
 **Midjourney** · 2026-09-24 · [[Themes/pricing-model|Pricing Model]] · Pricing · [Official source](https://updates.midjourney.com/alpha-changelog-9-23-26/) · from [[Releases/Midjourney/midjourney-2026-09-24-https-updates-midjourney-com-alpha-changelog-9-23-26-13be90be|Alpha Changelog - 9/23/26]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -114,7 +116,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

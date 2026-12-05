@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: a403d42615d5034fc352f71e0612df26f715101201e62017f1d74435fb79104b
+machine_hash: 6766338d967648768f053b199849eb8c3f9f99aae89fa09e1a2d2e608489170c
 product: descript
 product_name: Descript
 record:
@@ -67,6 +67,8 @@ type: change
 # Schedule a Room
 
 **Descript** · 2026-08-05 · [[Themes/automation-scheduling|Automation and Scheduling]] · Launch · [Official source](https://feedback.descript.com/changelog/release-round-upaugust-5th-2026) · from [[Releases/Descript/descript-2026-08-05-6a7371c25495b04db5be4841-92dbe6b5|Release round-up—August 5th, 2026]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -102,7 +104,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-change-gain-with-volume-automation|Change gain, with volume automation]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-change-gain-with-volume-automation|Change gain, with volume automation]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

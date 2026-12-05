@@ -1,0 +1,36 @@
+{
+  "verified": true,
+  "legacy_scorer_output_unchanged": true,
+  "known_development_correct": 74,
+  "known_development_total": 90,
+  "replays": [
+    {
+      "split": "validation",
+      "selected_inputs": 133,
+      "exact_output_replay": true,
+      "retired": 4
+    },
+    {
+      "split": "development",
+      "selected_inputs": 90,
+      "exact_output_replay": true,
+      "retired": 7
+    }
+  ],
+  "new_inference": false,
+  "new_independent_holdout_selected": false,
+  "scope": "Compatibility and application fidelity only; no new semantic accuracy claim or candidate installation.",
+  "artifacts_sha256": {
+    "docs/acceptance/p0-semantic-evidence-2026-11-10/completion-scoring-v1/score_semantic_classification.py": "1510e48fceab40a86081af184294d1c5f083f305cc549a562a66250d7d32f56f",
+    "_scripts/score_semantic_classification.py": "f0f52bcb4309e64c5f600419a1d6eabcd4ec74879d510f953dcc9ee2f885884d",
+    "_scripts/semantic_evaluation.py": "f1c9e594d25703b23854c5d437eb8743140c11fdb7182c3644e7797973c4175b",
+    "docs/acceptance/p0-semantic-evidence-2026-11-10/confirmatory-sample.json": "6a702e1787e1b72fea42d199a56c8e9cd7f877c603a66e9ad3b89e4befbe47f5",
+    "docs/acceptance/p0-semantic-evidence-2026-11-10/confirmatory-labels.json": "79aa0ea3b8518f71103f587bb0ea73cda006733820ac11358a7bb9e85ab0956b",
+    "_pipeline/semantic-lab/observation-ensemble-v1/development.jsonl": "800bd1b821bdcd346b1ccd6ce0637ef8cc17fea8a2c0aa8b6388ecc5a1180045",
+    "_pipeline/semantic-lab/observation-ensemble-v1/development.manifest.json": "537be6c1389367a79f0972d9ba714c5aa6a02b005d5c5c7b1ad1e4402209546a",
+    "_pipeline/semantic-lab/observation-ensemble-v1/development.completion.json": "7fcdf4878bb915b2a4d13764e5374d9ccd1ff9e0bbe9726c3c406066629a87ec",
+    "_pipeline/semantic-lab/observation-ensemble-v1/validation.jsonl": "b86019a28ad6dbbc6c35dc0ec9a11c23e1f8769367bd828b612a5f07553bc027",
+    "_pipeline/semantic-lab/observation-ensemble-v1/validation.manifest.json": "d14418b6e114bf4f9d1257a81687fd33a52fa8857b4c78fd5603316f7393e755",
+    "_pipeline/semantic-lab/observation-ensemble-v1/validation.completion.json": "30a944e3409b5c2265f7d07e6bb40f1b0e874f9da80b626844261dad3da4380e"
+  }
+}

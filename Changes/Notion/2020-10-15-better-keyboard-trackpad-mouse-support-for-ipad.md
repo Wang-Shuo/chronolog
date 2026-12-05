@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: f88c4aafdbbd80cab39633d592ad6230bdcfc872728fab3bd303ab3e0342886b
+machine_hash: 7d94c5913c8205f286d7947656229e9bfba6ecebb76afd47fb42d5f35f976efa
 product: notion
 product_name: Notion
 record:
@@ -70,6 +70,8 @@ type: change
 # Better keyboard, trackpad & mouse support for iPad 🐭
 
 **Notion** · 2020-10-15 · [[Themes/mobile-desktop|Mobile and Desktop]] · [Official source](https://www.notion.com/releases/2020-10-15) · from [[Releases/Notion/notion-2020-10-15-https-www-notion-com-releases-2020-10-15-65e9eb9c|October 15, 2020]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -98,7 +100,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

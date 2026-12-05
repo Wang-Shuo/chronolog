@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: ff823df4962aaab42fe09b795665a9217aba8e237eb448eacbc1984352dac368
+machine_hash: 6d8eadd27e3504d9147365ba73670013120c9f2be9b6d81020f72ff8b1ef9434
 product: devin
 product_name: Devin
 record:
@@ -42,8 +42,8 @@ record:
   title: Marketplace Updates
   type: change
 related_changes:
-- '[[Changes/Raycast/2026-09-08-window-management-apps-launched-by-a-custom-layout-can-now-be-given-command-line-f3e19b|Window
-  Management : Apps launched by a custom layout can now be given command-line…]]'
+- '[[Changes/Runway/2026-09-08-runway-now-runs-in-a-panel-inside-adobe-premiere-pro-and-after-effects-generate|Introducing
+  Runway Plugins for Adobe]]'
 - '[[Changes/Claude Code/2026-09-09-claude-tag-added-a-use-a-custom-connector-link-to-the-preset-connection-forms-in|Claude
   Tag Added a "Use a custom connector" link to the preset connection forms…]]'
 - '[[Changes/Codex CLI/2026-09-09-19-apps-and-integrations-changes-in-rust-v0-154-0|19
@@ -59,6 +59,8 @@ type: change
 # Marketplace Updates
 
 **Devin** · 2026-09-09 · [[Themes/apps-integrations|Apps and Integrations]] · Launch · [Official source](https://docs.devin.ai/release-notes/2026) · from [[Releases/Devin/devin-2026-09-09-2026-09-09-1af9b744|Devin updates — 2026-09-09]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -73,7 +75,7 @@ type: change
 - [[Changes/Devin/2026-09-09-environment-build-attention|Environment Build Attention]] · Enterprise and Administration
 - [[Changes/Devin/2026-09-09-open-changes-and-pr-files-as-diffs|Open Changes and PR Files as Diffs]] · Editor Experience
 - [[Changes/Devin/2026-09-09-slack-controls-in-the-sidebar|Slack Controls in the Sidebar]] · Interface Experience
-- [[Changes/Devin/2026-09-09-sync-to-teams-from-the-webapp|Sync to Teams from the Webapp]] · Collaboration
+- [[Changes/Devin/2026-09-09-sync-to-teams-from-the-webapp|Sync to Teams from the Webapp]] · Interface Experience
 - [[Changes/Devin/2026-09-09-faster-tab-switching|Faster Tab Switching]] · Editor Experience
 - [[Changes/Devin/2026-09-09-desktop-tab-on-touch-devices|Desktop Tab on Touch Devices]] · Editor Experience
 - [[Changes/Devin/2026-09-09-grayed-out-templates|Grayed-Out Templates]] · Apps and Integrations
@@ -102,7 +104,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

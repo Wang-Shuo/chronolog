@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 2183d379bbb5c07fee22fa7de47582f47aa5c03c878df8b239be2369561a4071
+machine_hash: ac3816bf9cfc5da499ed8d23acaaf0f35dceb8efc8d214276a22aee1521617b8
 product: superwhisper
 product_name: Superwhisper
 record:
@@ -66,6 +66,8 @@ type: change
 # Onboarding Rebuild & Super Mode Release
 
 **Superwhisper** · 2025-01-13 · [[Themes/interface-experience|Interface Experience]] · Launch · [Official source](https://superwhisper.com/changelog?platform=macos) · from [[Releases/Superwhisper/superwhisper-2025-01-13-macos-1-44-0-1917806d|Superwhisper macOS 1.44.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -96,7 +98,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

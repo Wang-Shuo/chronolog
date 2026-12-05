@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 8e434439920a4aa0c5d4e80274b64fe6c573f90fd6c7bef4b81f5e3cc3041aa2
+machine_hash: f159da96493aec1019cfaa969a2347bc6643ca35c380d62c48a0a5256c0b69c0
 product: replit
 product_name: Replit
 record:
@@ -47,9 +47,9 @@ record:
   title: ClickUp integration
   type: change
 related_changes:
-- '[[Changes/Synthesia/2025-10-16-we-re-adding-more-and-more-tools-to-synthesia-to-help-you-create-the-best-conten|Sora
-  2 and Veo 3.1 in Synthesia: Prompt anything]]'
 - '[[Changes/Devin/2025-10-17-gitlab-ci-cd-integration|GitLab CI/CD Integration]]'
+- '[[Changes/Devin/2025-10-17-slack-enterprise-grid-support|Slack Enterprise Grid
+  Support]]'
 - '[[Changes/Replit/2025-10-17-build-mode-redesign-for-react-apps|Build mode redesign
   for React apps]]'
 source_release: '[[Releases/Replit/replit-2025-10-17-2025-10-17-32d063da|replit-2025-10-17-2025-10-17-32d063da]]'
@@ -63,6 +63,8 @@ type: change
 # ClickUp integration
 
 **Replit** · 2025-10-17 · [[Themes/apps-integrations|Apps and Integrations]] · Launch · [Official source](https://docs.replit.com/updates/2025/10/17/changelog) · from [[Releases/Replit/replit-2025-10-17-2025-10-17-32d063da|Replit updates — 2025-10-17]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -81,14 +83,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Apps and Integrations
 
-- Earlier: 2025-10-17 · Devin · [[Changes/Devin/2025-10-17-gitlab-ci-cd-integration|GitLab CI/CD Integration]]
+- Earlier: 2025-10-17 · Devin · [[Changes/Devin/2025-10-17-slack-enterprise-grid-support|Slack Enterprise Grid Support]]
 - Later: 2025-10-17 · Windsurf · [[Changes/Windsurf/2025-10-17-improved-diagnostics-for-third-party-extensions|Improved diagnostics for third party extensions]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

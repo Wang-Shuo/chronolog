@@ -1,23 +1,23 @@
 ---
 card_id: raycast-2023-03-29-402636
 date: '2023-03-29'
-description: 'Raycast · 2023-03-29 · Apps and Integrations: Root Search: Parallels
+description: 'Raycast · 2023-03-29 · Interface Experience: Root Search: Parallels
   apps are now automatically discovered and can be opened in the respective VM.'
 diffusion:
-  first_in_tracked: '[[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If
-    you have a recording with each speaker with a different microphone, or saved…]]'
+  first_in_tracked: '[[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed
+    Sidebar]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 1566
+  lag_days: 1445
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
-  theme: apps-integrations
+  theme: interface-experience
   tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: d1ee753935d38aa60f37984cad7a4a25c22b5f3eec5f2a2b271533a94dfe74a2
+machine_hash: f40b9d863273b8cb0855fa142ce5793eac102c8915cc4ea48b52f840d43b0cd9
 product: raycast
 product_name: Raycast
 record:
@@ -38,19 +38,20 @@ record:
   slug: root-search-parallels-apps-are-now-automatically-discovered-and-can-be-opened-in
   source_release: raycast-2023-03-29-macos-v1-1-49-0-6ff154d8
   source_type: raycast_changelog
-  theme: apps-integrations
+  theme: interface-experience
+  theme_resolution: semantic-boundary-review-v1
   title: 'Root Search: Parallels apps are now automatically discovered and can be
     opened…'
   type: change
 related_changes:
-- '[[Changes/ChatGPT/2023-03-23-we-are-announcing-experimental-support-for-ai-plugins-in-chatgpt-tools-designed-6b2581|We
-  are announcing experimental support for AI plugins in ChatGPT]]'
-- '[[Changes/Notion/2023-03-23-embed-content-from-2-000-apps-like-mixpanel-and-twitch|Embed
-  content from 2,000 apps like Mixpanel and Twitch]]'
-- '[[Changes/Raycast/2023-03-29-separate-window|Separate Window]]'
+- '[[Changes/Cursor/2023-03-23-3-interface-experience-changes-in-0-1-5|3 Interface
+  Experience changes in 0.1.5]]'
+- '[[Changes/Cursor/2023-03-27-changes-autoupdate-to-notify-you-when-there-s-a-new-version|Changes
+  autoupdate to notify you when there''s a new version]]'
+- '[[Changes/Raycast/2023-03-29-quick-paste-insert|Quick Paste/Insert]]'
 source_release: '[[Releases/Raycast/raycast-2023-03-29-macos-v1-1-49-0-6ff154d8|raycast-2023-03-29-macos-v1-1-49-0-6ff154d8]]'
 source_type: raycast_changelog
-theme: apps-integrations
+theme: interface-experience
 title: 'Root Search: Parallels apps are now automatically discovered and can be opened…'
 type: change
 ---
@@ -58,7 +59,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # Root Search: Parallels apps are now automatically discovered and can be opened…
 
-**Raycast** · 2023-03-29 · [[Themes/apps-integrations|Apps and Integrations]] · [Official source](https://www.raycast.com/changelog/macos-v1/1-49-0) · from [[Releases/Raycast/raycast-2023-03-29-macos-v1-1-49-0-6ff154d8|Raycast macos-v1 1.49.0]]
+**Raycast** · 2023-03-29 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://www.raycast.com/changelog/macos-v1/1-49-0) · from [[Releases/Raycast/raycast-2023-03-29-macos-v1-1-49-0-6ff154d8|Raycast macos-v1 1.49.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -78,16 +81,16 @@ type: change
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Apps and Integrations
+## Nearby in Interface Experience
 
-- Earlier: 2023-03-23 · Notion · [[Changes/Notion/2023-03-23-embed-content-from-2-000-apps-like-mixpanel-and-twitch|Embed content from 2,000 apps like Mixpanel and Twitch]]
-- Later: 2023-04-17 · Descript · [[Changes/Descript/2023-04-17-edit-in-descript-projects-created-via-edit-in-descript-integrations-https-help-d|Edit in Descript]]
+- Earlier: 2023-03-27 · Cursor · [[Changes/Cursor/2023-03-27-changes-autoupdate-to-notify-you-when-there-s-a-new-version|Changes autoupdate to notify you when there's a new version]]
+- Later: 2023-03-30 · Cursor · [[Changes/Cursor/2023-03-30-cleaned-up-chat-styling|Cleaned up chat styling]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: launch
-machine_hash: c39ec906935717396da01a56a0f6ecb3fac37ef27ae00f508fb22359e6aa00f1
+machine_hash: 2998cdbd4ae14b61d7bd66af578342e6ced90d8a789c93e5af1743e7799cd3fa
 product: replit
 product_name: Replit
 record:
@@ -55,8 +55,8 @@ record:
   title: Agent 3 Launch
   type: change
 related_changes:
-- '[[Changes/Codex CLI/2025-09-10-3436-make-user-agent-optional-3436|♯3436 Make user_agent
-  optional (♯3436)]]'
+- '[[Changes/OpenHands/2025-09-09-2-agent-mode-changes-in-0-56-0|2 Agent Mode changes
+  in 0.56.0]]'
 - '[[Changes/Cursor/2025-09-12-3-agent-mode-changes-in-1-6|3 Agent Mode changes in
   1.6]]'
 - '[[Changes/Replit/2025-09-12-agents-automations-beta|Agents & Automations (beta)]]'
@@ -71,6 +71,8 @@ type: change
 # Agent 3 Launch
 
 **Replit** · 2025-09-12 · [[Themes/agent-mode|Agent Mode]] · Launch · [Official source](https://docs.replit.com/updates/2025/09/12/changelog) · from [[Releases/Replit/replit-2025-09-12-2025-09-12-019d2e90|Replit updates — 2025-09-12]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -106,7 +108,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

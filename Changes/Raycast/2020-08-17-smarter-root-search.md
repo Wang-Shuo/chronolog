@@ -1,23 +1,23 @@
 ---
 card_id: raycast-2020-08-17-a30ce7
 date: '2020-08-17'
-description: 'Raycast · 2020-08-17 · Apps and Integrations: We''ve added a Suggestions
+description: 'Raycast · 2020-08-17 · Interface Experience: We''ve added a Suggestions
   section to the top of our root search so that you can access your frequently and…'
 diffusion:
-  first_in_tracked: '[[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If
-    you have a recording with each speaker with a different microphone, or saved…]]'
+  first_in_tracked: '[[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed
+    Sidebar]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 612
+  lag_days: 491
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
-  theme: apps-integrations
+  theme: interface-experience
   tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 1afed63dfde2671571d9f96ca96047389fb3e8b54e46e3dd610799edce712b24
+machine_hash: 0b6219dc1ed3fc130c797665d172b1990a3ed50c80ac396f45a855cb144eac9d
 product: raycast
 product_name: Raycast
 record:
@@ -44,19 +44,27 @@ record:
   slug: smarter-root-search
   source_release: raycast-2020-08-17-macos-v1-0-23-0-33dd6f01
   source_type: raycast_changelog
-  theme: apps-integrations
+  theme: interface-experience
+  theme_resolution: semantic-boundary-review-v1
+  theme_review:
+    rationale: Command suggestions and fuzzy matching change launcher navigation;
+      no integration is added.
+    reviewed_on: '2026-11-10'
+    reviewer: Codex · archived-evidence semantic review
+    source_sha256: b67b02cd2078c1e16e09337fd841c468802dea2c5b14d655d92e9537a6c1b38f
+    theme: interface-experience
   title: Smarter Root Search
   type: change
 related_changes:
-- '[[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If
-  you have a recording with each speaker with a different microphone, or saved…]]'
-- '[[Changes/Descript/2020-05-28-publishing-integrations-enjoy-quicker-exports-with-one-click-integrations-to-thi|Publishing
-  Integrations: Enjoy quicker exports with one-click integrations…]]'
-- '[[Changes/Raycast/2020-08-03-improvement-all-forms-like-the-jira-create-issue-command-follow-the-same-structu|Improvement:
-  All forms, like the Jira Create Issue command, follow the same…]]'
+- '[[Changes/Raycast/2020-08-03-new-the-update-flow-got-nicely-integrated-in-raycast-new-updates-show-up-on-the|New:
+  The update flow got nicely integrated in Raycast]]'
+- '[[Changes/Raycast/2020-08-03-improvement-better-performance-and-indexing-of-the-root-search-including-a-smart|Improvement:
+  Better performance and indexing of the root search, including a smarter…]]'
+- '[[Changes/Raycast/2020-08-17-improved-tooltip-with-shortcuts-each-key-is-now-separated-to-make-it-easy-to-lea|Improved
+  tooltip with shortcuts]]'
 source_release: '[[Releases/Raycast/raycast-2020-08-17-macos-v1-0-23-0-33dd6f01|raycast-2020-08-17-macos-v1-0-23-0-33dd6f01]]'
 source_type: raycast_changelog
-theme: apps-integrations
+theme: interface-experience
 title: Smarter Root Search
 type: change
 ---
@@ -64,7 +72,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # Smarter Root Search
 
-**Raycast** · 2020-08-17 · [[Themes/apps-integrations|Apps and Integrations]] · Launch · [Official source](https://www.raycast.com/changelog/macos-v1/0-23-0) · from [[Releases/Raycast/raycast-2020-08-17-macos-v1-0-23-0-33dd6f01|Raycast macos-v1 0.23.0]]
+**Raycast** · 2020-08-17 · [[Themes/interface-experience|Interface Experience]] · Launch · [Official source](https://www.raycast.com/changelog/macos-v1/0-23-0) · from [[Releases/Raycast/raycast-2020-08-17-macos-v1-0-23-0-33dd6f01|Raycast macos-v1 0.23.0]]
+
+Theme classification reviewed: 2026-11-10 · Codex · archived-evidence semantic review. This is not a capability launch-date review.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -84,16 +94,16 @@ type: change
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Apps and Integrations
+## Nearby in Interface Experience
 
-- Earlier: 2020-08-03 · Raycast · [[Changes/Raycast/2020-08-03-improvement-all-forms-like-the-jira-create-issue-command-follow-the-same-structu|Improvement: All forms, like the Jira Create Issue command, follow the same…]]
-- Later: 2020-08-25 · Raycast · [[Changes/Raycast/2020-08-25-3-apps-and-integrations-changes-in-raycast-macos-v1-0-24-3|3 Apps and Integrations changes in Raycast macos-v1 0.24.3]]
+- Earlier: 2020-08-03 · Raycast · [[Changes/Raycast/2020-08-03-improvement-better-performance-and-indexing-of-the-root-search-including-a-smart|Improvement: Better performance and indexing of the root search, including a smarter…]]
+- Later: 2020-08-18 · Notion · [[Changes/Notion/2020-08-18-switch-between-your-work-account-personal-account-use-notion-with-multiple-email|Switch between your work account & personal account 🔄 Use Notion with multiple emails?]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 6fb27566042d8082bba624f8c4990f3a943ab321a441c55c0d5cd227b0a2d64f
+machine_hash: 00e0a5068f2a37489e21cd4d8a250f04c44611ea879faffdd517494a8f92a1f1
 product: kimi-code
 product_name: Kimi Code
 record:
@@ -44,10 +44,10 @@ record:
   title: Support two OAuth login methods — kimi.ai and kimi.com
   type: change
 related_changes:
-- '[[Changes/Claude Code/2026-08-17-2-account-and-access-changes-in-v2-1-234|2 Account
-  and Access changes in v2.1.234]]'
 - '[[Changes/Codex CLI/2026-08-18-16-account-and-access-changes-in-rust-v0-148-0|16
   Account and Access changes in rust-v0.148.0]]'
+- '[[Changes/Lovable/2026-08-19-per-user-access-for-amazon-redshift|Per-user access
+  for Amazon Redshift]]'
 - '[[Changes/Codex CLI/2026-08-20-8-account-and-access-changes-in-rust-v0-149-0|8
   Account and Access changes in rust-v0.149.0]]'
 source_release: '[[Releases/Kimi Code/kimi-code-2026-08-20-0-38-0-d318521b|kimi-code-2026-08-20-0-38-0-d318521b]]'
@@ -61,6 +61,8 @@ type: change
 # Support two OAuth login methods — kimi.ai and kimi.com
 
 **Kimi Code** · 2026-08-20 · [[Themes/account-access|Account and Access]] · [Official source](https://github.com/MoonshotAI/kimi-code/blob/main/docs/en/release-notes/changelog.md) · from [[Releases/Kimi Code/kimi-code-2026-08-20-0-38-0-d318521b|Kimi Code 0.38.0 (2026-08-20)]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -82,13 +84,13 @@ type: change
 ## Nearby in Account and Access
 
 - Earlier: 2026-08-20 · Codex CLI · [[Changes/Codex CLI/2026-08-20-8-account-and-access-changes-in-rust-v0-149-0|8 Account and Access changes in rust-v0.149.0]]
-- Later: 2026-08-21 · Wispr Flow · [[Changes/Wispr Flow/2026-08-21-a-sign-in-flow-that-actually-works-android|A Sign-In Flow That Actually Works (Android)]]
+- Later: 2026-08-21 · Wispr Flow · [[Changes/Wispr Flow/2026-08-21-quality-of-life-improvements-desktop|Quality-of-Life Improvements (Desktop)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

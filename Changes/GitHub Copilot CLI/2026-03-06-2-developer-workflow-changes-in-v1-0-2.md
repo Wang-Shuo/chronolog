@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: daa6be7f7adf6a9b4b64293c19b2a6b96ca3031eeb1972bd275cb7163f90b30a
+machine_hash: cdd262d34ff13978a0c1394aa5446256433a0de6386323c534591039dd4707cd
 product: github-copilot-cli
 product_name: GitHub Copilot CLI
 record:
@@ -43,8 +43,8 @@ record:
   title: 2 Developer Workflow changes in v1.0.2
   type: change
 related_changes:
-- '[[Changes/Codex CLI/2026-03-05-13504-preserve-persisted-thread-git-info-in-resume-joeytrasatti-openai|♯13504
-  Preserve persisted thread git info in resume @joeytrasatti-openai]]'
+- '[[Changes/GitHub Copilot CLI/2026-03-05-session-usage-metrics-requests-tokens-code-changes-are-now-persisted-to-events-j|Session
+  usage metrics (requests, tokens, code changes) are now persisted…]]'
 - '[[Changes/GitHub Copilot CLI/2026-03-05-3-developer-workflow-changes-in-v0-0-422|3
   Developer Workflow changes in v0.0.422]]'
 - '[[Changes/OpenCode/2026-03-05-3-developer-workflow-changes-in-v1-2-18|3 Developer
@@ -60,6 +60,8 @@ type: change
 # 2 Developer Workflow changes in v1.0.2
 
 **GitHub Copilot CLI** · 2026-03-06 · [[Themes/developer-workflow|Developer Workflow]] · Digest · [Official source](https://github.com/github/copilot-cli/releases/tag/v1.0.2) · from [[Releases/GitHub Copilot CLI/github-copilot-cli-2026-03-06-v1-0-2-github-294107102-f1013c82|1.0.2]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -89,7 +91,7 @@ Source: https://github.com/github/copilot-cli/releases/tag/v1.0.2
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
+- Earliest classified record in the tracked set (unreviewed): 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

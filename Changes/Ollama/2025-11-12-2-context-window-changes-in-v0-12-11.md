@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 1f3e196b937ab0a4dfc7230b582261fdce4c41ad0691d1c39b17b3f86ae89295
+machine_hash: 6ab957eec569d724e05f2fc5f4cf8e7489d109d5a83bb2acfb1ad49d56174811
 product: ollama
 product_name: Ollama
 record:
@@ -63,6 +63,8 @@ type: change
 # 2 Context Window changes in v0.12.11
 
 **Ollama** · 2025-11-12 · [[Themes/context-window|Context Window]] · Digest · [Official source](https://github.com/ollama/ollama/releases/tag/v0.12.11) · from [[Releases/Ollama/ollama-2025-11-12-v0-12-11-github-261869775-b0fab570|v0.12.11]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -95,7 +97,7 @@ Source: https://github.com/ollama/ollama/releases/tag/v0.12.11
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

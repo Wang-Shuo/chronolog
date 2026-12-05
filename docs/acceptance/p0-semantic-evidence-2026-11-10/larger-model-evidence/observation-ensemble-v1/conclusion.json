@@ -1,0 +1,35 @@
+{
+  "experiment_finished": true,
+  "original_frozen_result_unchanged": {
+    "correct": 28,
+    "total": 90
+  },
+  "old_labels_changed": false,
+  "new_independent_samples_selected": false,
+  "candidate_installed": false,
+  "all_final_completion_receipts_valid": true,
+  "all_production_application_replays_passed": true,
+  "editorial_reviews_supplied": 0,
+  "all_complete_sources_preserved": true,
+  "limitation": "Previously known development records and agent-assisted labels; no independent quality acceptance. Global mixture weights were selected only using original133, but constituent old90 scores were already known.",
+  "method": "Fixed global probability mixture: original3 classifier 37.5%, original4 classifier 37.5%, fact-observation-v3 classifier 25%.",
+  "validation": {
+    "sample_size": 133,
+    "correct": 96,
+    "agreement": 0.7218045112781954,
+    "expansion_minimum_exclusive": 95,
+    "gate_passed": true
+  },
+  "old_development": {
+    "sample_size": 90,
+    "correct": 74,
+    "agreement": 0.8222222222222222,
+    "previous_best_correct": 73,
+    "improved": true,
+    "target": 0.9,
+    "target_met": false
+  },
+  "decision": "Preserve as the new best development result; do not install or select new independent samples because the target is still unmet.",
+  "protocol_sha256": "a0d8e48727c44d63bb718203abacafacd160070387182385250d424db966160c",
+  "recorded_at": "2026-11-11T00:52:16.181412+00:00"
+}

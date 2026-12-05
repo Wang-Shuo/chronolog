@@ -1,30 +1,21 @@
 ---
 card_id: openclaw-2026-09-01-b6fd44
 date: '2026-09-01'
-description: 'OpenClaw · 2026-09-01 · Memory and Personalization: 4 changes in v2026.8.2
-  — Busy Gateways now spend less time repeating work while sessions are renamed…'
-diffusion:
-  first_in_tracked: '[[Changes/ChatGPT/2023-07-20-we-re-starting-to-roll-out-custom-instructions-giving-you-more-control-over-chat-37833c|Custom
-    instructions are rolling out in beta]]'
-  inference: No adoption, equivalence, or causation claim.
-  lag_days: 1139
-  relation: same-theme-chronology
-  role: later-observed
-  scope: tracked-products-only
-  theme: memory
-  tracked_products_count: 45
+description: 'OpenClaw · 2026-09-01 · Other changes: 4 changes in v2026.8.2 — Busy
+  Gateways now spend less time repeating work while sessions are renamed, histories
+  are…'
 evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 62e6c9d9766d74530352fb6b8e4a5965c478ccf5e4574d2503f45a9d0369b7de
+machine_hash: 65ce583d91bc405096bfe600a560bca8b4efd37f8403bb8cb57b3d7c6650fccc
 product: openclaw
 product_name: OpenClaw
 record:
   card_id: openclaw-2026-09-01-b6fd44
   comparison: ''
   date: '2026-09-01'
-  description: 'OpenClaw — v2026.8.2: 4 Memory and Personalization changes'
+  description: 'OpenClaw — v2026.8.2: 4 other changes'
   evidence:
   - quote: Busy Gateways now spend less time repeating work while sessions are renamed,
       histories are opened, task pages are listed, scheduled work is checked, or several
@@ -59,27 +50,22 @@ record:
   slug: 4-memory-and-personalization-changes-in-v2026-8-2
   source_release: openclaw-2026-09-01-v2026-8-2-cca64187
   source_type: openclaw_changelog
-  theme: memory
-  title: 4 Memory and Personalization changes in v2026.8.2
+  theme: uncategorized
+  theme_resolution: semantic-boundary-review-v1
+  theme_review_reason: semantic boundary requires source-context review
+  title: 4 other changes in v2026.8.2
   type: change
-related_changes:
-- '[[Changes/GitHub Copilot CLI/2026-08-27-ship-mcp-2026-07-28-support-to-cli-sdk-ide-and-in-memory-clients|Ship
-  MCP 2026-07-28 support to CLI, SDK, IDE, and in-memory clients]]'
-- '[[Changes/Midjourney/2026-08-27-using-personalization-moodboards-and-srefs-moodboards-srefs-may-work-best-with-s|Using
-  personalization, moodboards and srefs…]]'
-- '[[Changes/OpenClaw/2026-08-31-memory-an-eligible-personal-claw-can-recall-relevant-context-from-that-agent-s-o|Memory
-  - An eligible personal Claw can recall relevant context from that agent''s…]]'
 source_release: '[[Releases/OpenClaw/openclaw-2026-09-01-v2026-8-2-cca64187|openclaw-2026-09-01-v2026-8-2-cca64187]]'
 source_type: openclaw_changelog
-theme: memory
-title: 4 Memory and Personalization changes in v2026.8.2
+theme: uncategorized
+title: 4 other changes in v2026.8.2
 type: change
 ---
 
 <!-- chronolog:begin region="header" -->
-# 4 Memory and Personalization changes in v2026.8.2
+# 4 other changes in v2026.8.2
 
-**OpenClaw** · 2026-09-01 · [[Themes/memory|Memory and Personalization]] · Digest · [Official source](https://docs.openclaw.ai/releases/2026.8.2) · from [[Releases/OpenClaw/openclaw-2026-09-01-v2026-8-2-cca64187|v2026.8.2]]
+**OpenClaw** · 2026-09-01 · Other changes · Digest · [Official source](https://docs.openclaw.ai/releases/2026.8.2) · from [[Releases/OpenClaw/openclaw-2026-09-01-v2026-8-2-cca64187|v2026.8.2]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -118,16 +104,11 @@ Source: https://docs.openclaw.ai/releases/2026.8.2
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Memory and Personalization
 
-- Earlier: 2026-08-31 · OpenClaw · [[Changes/OpenClaw/2026-08-31-memory-an-eligible-personal-claw-can-recall-relevant-context-from-that-agent-s-o|Memory - An eligible personal Claw can recall relevant context from that agent's…]]
-- Later: 2026-09-03 · OpenClaw · [[Changes/OpenClaw/2026-09-03-19-memory-and-personalization-changes-in-v2026-9-1|19 Memory and Personalization changes in v2026.9.1]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
-## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-20 · ChatGPT · [[Changes/ChatGPT/2023-07-20-we-re-starting-to-roll-out-custom-instructions-giving-you-more-control-over-chat-37833c|Custom instructions are rolling out in beta]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

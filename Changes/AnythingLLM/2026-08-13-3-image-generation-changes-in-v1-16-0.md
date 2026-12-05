@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 0738d99532daf2e2b8b5f6ecb2b560bdbaff4f0bff459b7da6d8976ff5e2e813
+machine_hash: c27d122b517d675fe523c604e2816c76dc6eab650d1ef317a820f830448254fc
 product: anythingllm
 product_name: AnythingLLM
 record:
@@ -62,6 +62,8 @@ type: change
 # 3 Image Generation changes in v1.16.0
 
 **AnythingLLM** · 2026-08-13 · [[Themes/image-generation|Image Generation]] · Digest · [Official source](https://github.com/Mintplex-Labs/anything-llm/releases/tag/v1.16.0) · from [[Releases/AnythingLLM/anythingllm-2026-08-13-v1-16-0-github-370225907-6c7378c0|AnythingLLM v1.16.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -101,7 +103,7 @@ Source: https://github.com/Mintplex-Labs/anything-llm/releases/tag/v1.16.0
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-06-26 · Descript · [[Changes/Descript/2023-06-26-text-to-image-generation|Text-to-image generation]]
+- Earliest classified record in the tracked set (unreviewed): 2023-06-26 · Descript · [[Changes/Descript/2023-06-26-text-to-image-generation|Text-to-image generation]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

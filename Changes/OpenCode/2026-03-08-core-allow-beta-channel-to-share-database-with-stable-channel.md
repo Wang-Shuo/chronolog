@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 7aef88f358718746de2c096d013fd200d158e5eb9f36480cef7f955cc21f743c
+machine_hash: a2f16348a3bc1cc75e21bfc9948629581a3baa7503483c86db85389ee7a5e99c
 product: opencode
 product_name: OpenCode
 record:
@@ -60,6 +60,8 @@ type: change
 # Core Allow beta channel to share database with stable channel
 
 **OpenCode** · 2026-03-08 · [[Themes/collaboration|Collaboration]] · [Official source](https://opencode.ai/changelog/v1.2.22) · from [[Releases/OpenCode/opencode-2026-03-08-v1-2-22-f19d2ebb|v1.2.22]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -88,7 +90,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
+- Earliest classified record in the tracked set (unreviewed): 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

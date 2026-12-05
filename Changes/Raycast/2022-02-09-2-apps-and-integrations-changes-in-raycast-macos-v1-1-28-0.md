@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: c670d77eb450258767eb86a4b1b50a6193fe0a2a0461620c171eb8d88528aa6e
+machine_hash: 88c132bc6cede428b5201e2421aec9945b4d38ebe1d6fd2292bf2166017a72f7
 product: raycast
 product_name: Raycast
 record:
@@ -45,10 +45,10 @@ record:
   title: 2 Apps and Integrations changes in Raycast macos-v1 1.28.0
   type: change
 related_changes:
-- '[[Changes/Notion/2021-10-19-any-workspace-member-can-add-integrations|Any workspace
-  member can add integrations]]'
 - '[[Changes/Notion/2021-11-02-create-dynamic-previews-of-github-prs-slack-messages-jira-issues-more|Create
   dynamic previews of GitHub PRs, Slack messages, Jira issues & more]]'
+- '[[Changes/Synthesia/2021-11-26-you-can-now-embed-synthesia-videos-directly-on-your-website-edits-in-studio-upda|Video
+  embeds]]'
 - '[[Changes/Raycast/2021-11-30-extension-store-api|Extension Store & API]]'
 source_release: '[[Releases/Raycast/raycast-2022-02-09-macos-v1-1-28-0-f2fe8162|raycast-2022-02-09-macos-v1-1-28-0-f2fe8162]]'
 source_type: raycast_changelog
@@ -61,6 +61,8 @@ type: change
 # 2 Apps and Integrations changes in Raycast macos-v1 1.28.0
 
 **Raycast** · 2022-02-09 · [[Themes/apps-integrations|Apps and Integrations]] · Digest · [Official source](https://www.raycast.com/changelog/macos-v1/1-28-0) · from [[Releases/Raycast/raycast-2022-02-09-macos-v1-1-28-0-f2fe8162|Raycast macos-v1 1.28.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -92,7 +94,7 @@ Source: https://www.raycast.com/changelog/macos-v1/1-28-0
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 04a330e460654694cc86dc1cea18e0aa82729070149f3ed5eaa4605612a56281
+machine_hash: c154018cc7916f0847b4417a7e938e62cfefea5930bc5c9e6d3f682591fa0239
 product: raycast
 product_name: Raycast
 record:
@@ -67,6 +67,8 @@ type: change
 # Emoji Search
 
 **Raycast** · 2022-05-04 · [[Themes/file-data|Files and Data]] · Launch · [Official source](https://www.raycast.com/changelog/macos-v1/1-34-0) · from [[Releases/Raycast/raycast-2022-05-04-macos-v1-1-34-0-5f6dae84|Raycast macos-v1 1.34.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -82,7 +84,7 @@ type: change
 
 - [[Changes/Raycast/2022-05-04-2-interface-experience-changes-in-raycast-macos-v1-1-34-0|2 Interface Experience changes in Raycast macos-v1 1.34.0]] · Interface Experience
 - [[Changes/Raycast/2022-05-04-added-a-new-action-to-annotate-images-with-cleanshot-x-in-the-search-screenshots|Added a new action to annotate images with CleanShot X in the Search Screenshots…]] · Developer Workflow
-- [[Changes/Raycast/2022-05-04-raycast-for-teams-beta|Raycast for Teams (Beta)]] · Collaboration
+- [[Changes/Raycast/2022-05-04-raycast-for-teams-beta|Raycast for Teams (Beta)]] · Reliability and Performance
 - [[Changes/Raycast/2022-05-04-3-other-changes-in-raycast-macos-v1-1-34-0|3 other changes in Raycast macos-v1 1.34.0]] · Other changes
 <!-- chronolog:end -->
 
@@ -90,13 +92,13 @@ type: change
 ## Nearby in Files and Data
 
 - Earlier: 2021-12-23 · Notion · [[Changes/Notion/2021-12-23-4-files-and-data-changes-in-hack-week|4 Files and Data changes in Hack week 👩🏼💻👨🏿💻🧑🏽💻]]
-- Later: 2022-12-06 · Descript · [[Changes/Descript/2022-12-06-quality-of-life-improvements-with-storyboard-having-just-launched-to-everyone-we|Quality of life improvements]]
+- Later: 2022-11-15 · Descript · [[Changes/Descript/2022-11-15-premium-stock-media-https-help-descript-com-hc-en-us-articles-10165831753997-sto|Premium stock…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-in-document-export-there-s-a-field-where-the-user-can-add-the-number-of-seconds|Timecode offset]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-in-document-export-there-s-a-field-where-the-user-can-add-the-number-of-seconds|Timecode offset]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

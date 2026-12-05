@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 3fd4f336714d9dbc4aad91f95988223db1694e2f193f4a379d16c0c6b7db5913
+machine_hash: 14b4db1e341634bb86485105fa39d9a2baf4d69749465b17f420aadc46e27409
 product: elevenlabs
 product_name: ElevenLabs
 record:
@@ -48,6 +48,7 @@ related_changes:
 - '[[Changes/Devin/2025-12-05-data-analyst-devin-dana|Data Analyst Devin (Dana)]]'
 source_release: '[[Releases/ElevenLabs/elevenlabs-2025-12-08-2025-12-08-7be8ac95|elevenlabs-2025-12-08-2025-12-08-7be8ac95]]'
 source_type: elevenlabs_changelog
+superseded: true
 theme: apps-integrations
 title: SDK Releases
 type: change

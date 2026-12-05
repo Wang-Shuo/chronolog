@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: e19e213396f6dd21f442d35785950b7b31ad58ff62f1898e361e649bfe90b3c7
+machine_hash: 57bf2ca3a4e3f254ea7b9cd884a1accdb2a67828ec92536acb0143883eaf43a9
 product: raycast
 product_name: Raycast
 record:
@@ -78,6 +78,8 @@ type: change
 # AI Emoji Suggestions
 
 **Raycast** · 2024-01-10 · [[Themes/interface-experience|Interface Experience]] · Launch · [Official source](https://www.raycast.com/changelog/macos-v1/1-65-0) · from [[Releases/Raycast/raycast-2024-01-10-macos-v1-1-65-0-fe558ca0|Raycast macos-v1 1.65.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -114,7 +116,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

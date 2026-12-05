@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 72916fd506ac1e55b74841791cb782948e8ac15afaee4d24721281b75e9309dd
+machine_hash: cea5c2947f9e7ef760992c4d66341016740a40731d528a083f8ce071c35110a7
 product: claude
 product_name: Claude
 record:
@@ -49,10 +49,10 @@ record:
   title: Self-serve Enterprise plans
   type: change
 related_changes:
+- '[[Changes/Dify/2026-02-03-2-enterprise-and-administration-changes-in-1-12-0|2 Enterprise
+  and Administration changes in 1.12.0]]'
 - '[[Changes/Lovable/2026-02-05-default-design-templates-business-and-enterprise|Default
   design templates (Business and Enterprise)]]'
-- '[[Changes/Devin/2026-02-06-enterprise-organization-selection|Enterprise Organization
-  Selection]]'
 - '[[Changes/Codex CLI/2026-02-11-enterprise-admin-requirements-can-now-restrict-web-search-modes-and-define-netwo|Enterprise/admin
   requirements can now restrict web search modes and define network…]]'
 source_release: '[[Releases/Claude/claude-2026-02-12-2026-02-12-8e8c9b39|claude-2026-02-12-2026-02-12-8e8c9b39]]'
@@ -66,6 +66,8 @@ type: change
 # Self-serve Enterprise plans
 
 **Claude** · 2026-02-12 · [[Themes/enterprise-admin|Enterprise and Administration]] · Launch · [Official source](https://support.claude.com/en/articles/12138966-release-notes#h_53b5a11518) · from [[Releases/Claude/claude-2026-02-12-2026-02-12-8e8c9b39|Claude updates — 2026-02-12]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -88,7 +90,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
+- Earliest classified record in the tracked set (unreviewed): 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

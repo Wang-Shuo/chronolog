@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: e27c3be051bf6b316943bc337c8e7444d5af180f01d6be01b223936fd493f775
+machine_hash: b683190a5d297ad649ec40ccb29ff524a79334467119eff1e52a409092741e28
 product: descript
 product_name: Descript
 record:
@@ -61,6 +61,8 @@ type: change
 # Live Collaboration
 
 **Descript** · 2019-09-18 · [[Themes/editor-experience|Editor Experience]] · [Official source](https://feedback.descript.com/changelog/live-collaboration) · from [[Releases/Descript/descript-2019-09-18-5d81d3094e4e43299ad6748f-5f4e981c|Live Collaboration]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -83,7 +85,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

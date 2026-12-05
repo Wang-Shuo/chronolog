@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: ccd24f8bd197b2f07b62cfb63a7c80592464fb818509049f7847d8e81a7d7edf
+machine_hash: f29632f28a17b1bec30f81fdf9d829727c6a7d55d81357013e2fed9d7f265df2
 product: opencode
 product_name: OpenCode
 record:
@@ -61,6 +61,8 @@ type: change
 # Core Repeated compaction now keeps earlier tool-call history in summaries instead…
 
 **OpenCode** · 2026-08-07 · [[Themes/context-window|Context Window]] · [Official source](https://opencode.ai/changelog/v1.18.15) · from [[Releases/OpenCode/opencode-2026-08-07-v1-18-15-fe89d58a|v1.18.15]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -88,7 +90,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

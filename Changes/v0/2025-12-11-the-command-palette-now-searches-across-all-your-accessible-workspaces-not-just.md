@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 2a0fa2c3f4c6d09e2f5f3d3fe90e2c62c0a1693c08da270a4616f20e9380bae3
+machine_hash: 7d6ee613e09bf40df1586aae1fdb97511d445eac779f8750f5cbd67f74218a8b
 product: v0
 product_name: v0
 record:
@@ -66,6 +66,8 @@ type: change
 # Search across all your scopes
 
 **v0** · 2025-12-11 · [[Themes/developer-workflow|Developer Workflow]] · [Official source](https://v0.app/changelog#2025-12-11-cross-scope-search) · from [[Releases/v0/v0-2025-12-11-2025-12-11-cross-scope-search-e9125deb|Search across all your scopes]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -88,7 +90,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
+- Earliest classified record in the tracked set (unreviewed): 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -14,8 +14,8 @@ coverage:
   url: https://updates.midjourney.com/
 created: '2024-03-07'
 date: '2026-10-08'
-description: 'Midjourney: 96 archived releases and 212 tracked changes.'
-machine_hash: a2d6847690ebcd1b7b799cd8c28a18b1e20314e58fd2d3103287616412ec5913
+description: 'Midjourney: 96 archived releases and 209 tracked changes.'
+machine_hash: 105fb95ade9eba430c9dcbe62ecafae68b052eef3b02b771379f44db84882bda
 modified: '2026-10-08'
 product: midjourney
 product_name: Midjourney
@@ -87,11 +87,11 @@ No reviewed eras assigned yet. The release archive below is chronological.
 - [[Themes/interface-experience|Interface Experience]] · 30 cards · ████████
 - [[Themes/memory|Memory and Personalization]] · 29 cards · ███████
 - [[Themes/editor-experience|Editor Experience]] · 21 cards · █████
-- [[Themes/multimodal|Multimodal Input]] · 17 cards · ████
+- [[Themes/multimodal|Multimodal Input]] · 16 cards · ████
 - [[Themes/reliability-performance|Reliability and Performance]] · 14 cards · ████
-- [[Themes/collaboration|Collaboration]] · 13 cards · ███
-- [[Themes/pricing-model|Pricing Model]] · 12 cards · ███
-- Other changes · 1 card
+- [[Themes/collaboration|Collaboration]] · 12 cards · ███
+- [[Themes/pricing-model|Pricing Model]] · 11 cards · ███
+- Other changes · 2 cards
 <!-- chronolog:end -->
 
 ## Recent releases
@@ -221,7 +221,7 @@ Acquisition details, how cards are made and known gaps: [[About]].
 
 <!-- chronolog:begin region="changes" -->
 <details class="disclosure">
-<summary>All tracked changes (212 cards)</summary>
+<summary>All tracked changes (209 cards)</summary>
 
 **2026** · 89 cards
 
@@ -230,7 +230,7 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2026-10-08 · Image Generation: [[Changes/Midjourney/2026-10-08-we-re-testing-a-new-thinking-mode-for-image-generation-on-our-alpha-website-alph|We're testing a new "Thinking Mode" for image generation on our Alpha website…]]
 - 2026-10-08 · Model Support: [[Changes/Midjourney/2026-10-08-we-re-finding-in-tests-that-this-helps-make-the-model-better-at-prompt-accuracy|We're finding in tests that this helps make the model better at prompt accuracy…]]
 - 2026-10-08 · Collaboration: [[Changes/Midjourney/2026-10-08-here-s-this-week-s-round-of-changes-on-alpha-midjourney-com-the-highlight-this-w|here's this week's round of changes on alpha.midjourney.com]]
-- 2026-10-08 · Pricing Model: [[Changes/Midjourney/2026-10-08-polish-bugs|POLISH & BUGS]]
+- 2026-10-08 · Interface Experience: [[Changes/Midjourney/2026-10-08-polish-bugs|POLISH & BUGS]]
 - 2026-10-08 · Video Generation: [[Changes/Midjourney/2026-10-08-prompt-bar-video|PROMPT BAR & VIDEO]]
 - 2026-10-08 · Editor Experience: [[Changes/Midjourney/2026-10-08-thinking-mode|THINKING MODE]]
 - 2026-10-08 · Collaboration: [[Changes/Midjourney/2026-10-08-shared-folders|SHARED FOLDERS]]
@@ -274,7 +274,7 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2026-07-24 · Memory and Personalization: [[Changes/Midjourney/2026-07-24-we-are-launching-our-v8-2-image-model-today-this-update-focuses-on-aesthetics-an|Midjourney launches our V8.2 image model today]]
 - 2026-07-24 · Memory and Personalization: [[Changes/Midjourney/2026-07-24-creating-personalization-profiles-for-v8-2-now-has-a-much-larger-and-improved-po|Creating personalization profiles for V8.2 now has a much larger and improved pool…]]
 - 2026-07-24 · Memory and Personalization: [[Changes/Midjourney/2026-07-24-personalization-will-understand-your-personal-taste-much-better-especially-if-yo|Personalization will "understand" your personal taste much better]]
-- 2026-07-23 · Collaboration: [[Changes/Midjourney/2026-07-23-as-a-kid-all-i-wanted-was-a-cool-place-to-work-on-cool-projects-with-cool-people|Midjourney’s First Acquisition]]
+- 2026-07-23 · Other changes: [[Changes/Midjourney/2026-07-23-as-a-kid-all-i-wanted-was-a-cool-place-to-work-on-cool-projects-with-cool-people|Midjourney’s First Acquisition]]
 - 2026-06-25 · Interface Experience: [[Changes/Midjourney/2026-06-25-heya-everyone|Random styles in draft mode]]
 - 2026-06-16 · Model Support: [[Changes/Midjourney/2026-06-16-use-preview-to-test-new-features|Use --preview to test new features]]
 - 2026-06-11 · Model Support: [[Changes/Midjourney/2026-06-11-a-reminder-of-what-s-new-in-v8-1|A reminder of what's new in V8.1]]
@@ -315,7 +315,7 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2026-01-09 · Model Support: [[Changes/Midjourney/2026-01-09-niji-v7-is-now-live-for-those-who-don-t-know-this-is-our-version-of-our-image-mo|Niji V7 is now live!]]
 - 2026-01-09 · Reliability and Performance: [[Changes/Midjourney/2026-01-09-niji-v7-features-improved-anime-coherence-prompt-understanding-text-rendering-an|Niji V7 features improved anime coherence, prompt understanding, text rendering…]]
 
-**2025** · 84 cards
+**2025** · 81 cards
 
 - 2025-11-20 · Editor Experience: [[Changes/Midjourney/2025-11-20-the-mobile-editor-doesn-t-glitch|The mobile editor doesn’t glitch]]
 - 2025-11-20 · Editor Experience: [[Changes/Midjourney/2025-11-20-the-hide-filter-has-changed-to-trash-now-when-you-trash-a-creation-it-won-t-be-v|The “Hide” filter has changed to “Trash”]]
@@ -355,7 +355,6 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2025-06-18 · Video Generation: [[Changes/Midjourney/2025-06-18-today-s-video-workflow-will-be-called-image-to-video|Today’s Video workflow will be called “Image-to-Video”]]
 - 2025-06-18 · Model Support: [[Changes/Midjourney/2025-06-18-in-order-to-do-this-we-need-building-blocks-we-need-visuals-our-first-image-mode|In order to do this, we need building blocks]]
 - 2025-06-18 · Multimodal Input: [[Changes/Midjourney/2025-06-18-low-motion|Low motion]]
-- 2025-06-17 · Interface Experience: [[Changes/Midjourney/2025-06-17-if-you-wanna-switch-back-to-v6-1-go-under-the-web-settings-on-your-prompt-bar-or|If you wanna switch back to V6.1 go under the web settings on your prompt bar…]]
 - 2025-06-17 · Model Support: [[Changes/Midjourney/2025-06-17-what-s-new-in-v7-vs-v6-1|What's new in V7 vs V6.1?]]
 - 2025-06-17 · Model Support: [[Changes/Midjourney/2025-06-17-after-months-of-testing-v7-and-the-release-of-omni-reference-and-the-recent-upda|After months of testing V7 and the release of Omni-reference and the recent update…]]
 - 2025-06-16 · Model Support: [[Changes/Midjourney/2025-06-16-we-did-surveys-before-releasing-our-first-image-model-and-we-still-lost-money-ou|We did surveys before releasing our first image model and we still lost money our…]]
@@ -366,7 +365,6 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2025-06-16 · Pricing Model: [[Changes/Midjourney/2025-06-16-this-first-survey-is-also-a-little-weird-but-it-s-focused-on-helping-us-figure-o|This first survey is also a little weird but it's focused on helping us figure out…]]
 - 2025-06-16 · Pricing Model: [[Changes/Midjourney/2025-06-16-we-also-need-your-help-figuring-out-how-to-price-this-release-we-are-extremely-c|We also need your help figuring out how to price this release!]]
 - 2025-06-16 · Model Support: [[Changes/Midjourney/2025-06-16-hi-everybody-we-re-getting-closer-to-a-video-model-release-but-we-still-need-you|Hi everybody]]
-- 2025-06-16 · Multimodal Input: [[Changes/Midjourney/2025-06-16-please-go-there-and-pick-which-video-you-like-better-midjourney-com-rank-real|Please go there and pick which video you like better: midjourney.com/rank-real]]
 - 2025-06-13 · Model Support: [[Changes/Midjourney/2025-06-13-these-videos-are-even-more-wonky-and-messed-up-than-the-last-bunch-it-turns-out|These videos are even more wonky and messed up than the last bunch]]
 - 2025-06-13 · Multimodal Input: [[Changes/Midjourney/2025-06-13-please-visit-midjourney-com-rank-video-and-help-us-rate-videos|Please visit midjourney.com/rank-video and help us rate videos]]
 - 2025-06-13 · Multimodal Input: [[Changes/Midjourney/2025-06-13-we-ve-really-appreciated-your-video-ratings-the-last-two-days-now-we-ve-made-a-s|We've really appreciated your video ratings the last two days]]
@@ -378,7 +376,6 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2025-05-29 · Editor Experience: [[Changes/Midjourney/2025-05-29-we-ve-upgraded-the-ai-moderation-in-the-editor|We’ve upgraded the AI moderation in the editor]]
 - 2025-05-29 · Image Generation: [[Changes/Midjourney/2025-05-29-midjourney-v7-image-generation-is-now-40-faster|Midjourney V7 image generation is now ~40% faster!]]
 - 2025-05-23 · Model Support: [[Changes/Midjourney/2025-05-23-we-re-getting-ready-to-make-our-v7-model-the-default-model-but-a-lot-of-us-still|We're getting ready to make our V7 model the 'default' model but a lot of us still…]]
-- 2025-05-07 · Collaboration: [[Changes/Midjourney/2025-05-07-we-re-preparing-to-do-a-new-community-idea-ranking-activity-later-this-week-befo|Share your ideas!]]
 - 2025-05-02 · Pricing Model: [[Changes/Midjourney/2025-05-02-please-note-oref-jobs-are-still-2x-the-cost-of-a-normal-fast-mode-job-and-draft|Please Note: --oref jobs are still 2x the cost of a normal --fast mode job and draft…]]
 - 2025-05-02 · Model Support: [[Changes/Midjourney/2025-05-02-we-re-launching-v7-model-speedups-today-this-includes-the-release-of-the-default|Midjourney launches V7 model speedups today]]
 - 2025-05-01 · Interface Experience: [[Changes/Midjourney/2025-05-01-how-to-use-omni-reference|How to Use Omni-Reference]]
@@ -433,7 +430,7 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2024-05-24 · Editor Experience: [[Changes/Midjourney/2024-05-24-how-does-it-work|How does it work?]]
 - 2024-04-27 · Context Window: [[Changes/Midjourney/2024-04-27-some-high-level-plans-right-now-around-rooms-as-context|Some high level plans right now around rooms as context]]
 - 2024-04-27 · Voice and Audio: [[Changes/Midjourney/2024-04-27-room-plans-hopefully-next-week|Room plans (hopefully next week)]]
-- 2024-04-27 · Voice and Audio: [[Changes/Midjourney/2024-04-27-a-few-cool-features-in-rooms|A few cool features in rooms]]
+- 2024-04-27 · Collaboration: [[Changes/Midjourney/2024-04-27-a-few-cool-features-in-rooms|A few cool features in rooms]]
 - 2024-03-21 · Reliability and Performance: [[Changes/Midjourney/2024-03-21-sv-4-a-new-version-of-sv2-that-with-improved-performance-this-is-default|--sv 4 A new version of sv2 that with improved performance (this is default)]]
 - 2024-03-21 · Reliability and Performance: [[Changes/Midjourney/2024-03-21-sv-3-a-new-version-of-sv1-with-better-performance-and-more-vibey-than-sv2|--sv 3 A new version of sv1 with better performance and more 'vibey' than sv2]]
 - 2024-03-21 · Mobile and Desktop: [[Changes/Midjourney/2024-03-21-ranking-goes-fastest-if-you-use-the-1-2-hotkeys-on-pc-or-use-it-on-mobile|Ranking goes fastest if you use the 1/2 hotkeys on PC or use it on mobile]]

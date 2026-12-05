@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: bb0e001057618da00af51386a0ac1c78b35bed7b0ef46e07c4a11cd4f14627e8
+machine_hash: 6805cae91e8e40d7663f202dcaaea7a4aad4ae4a9ffc7ccf3c7e8f5e2f56cb12
 product: dify
 product_name: Dify
 record:
@@ -44,6 +44,12 @@ record:
   source_release: dify-2024-12-03-0-13-0-github-188658250-1aa233f6
   source_type: github_releases
   theme: apps-integrations
+  theme_review:
+    rationale: GitHub URLs become directly usable as integration inputs.
+    reviewed_on: '2026-11-10'
+    reviewer: Codex · archived-evidence semantic review
+    source_sha256: d652ad458af1a77223a36b1fc4a6e2fb4778791f6d78982e4d4fb4d82c042089
+    theme: apps-integrations
   title: Use `github.com` links directly for DSLs instead of relying on `raw.githubusercontent.com`
   type: change
 related_changes:
@@ -64,6 +70,8 @@ type: change
 # Use `github.com` links directly for DSLs instead of relying on `raw.githubusercontent.com`
 
 **Dify** · 2024-12-03 · [[Themes/apps-integrations|Apps and Integrations]] · [Official source](https://github.com/langgenius/dify/releases/tag/0.13.0) · from [[Releases/Dify/dify-2024-12-03-0-13-0-github-188658250-1aa233f6|v0.13.0]]
+
+Theme classification reviewed: 2026-11-10 · Codex · archived-evidence semantic review. This is not a capability launch-date review.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -94,7 +102,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

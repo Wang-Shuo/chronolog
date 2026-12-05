@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 7f76cf2cb35c91dfabcb90c4731c67e2061576f441dc8406e6afb839e6b0eb6f
+machine_hash: 9ced96368c3f70a2349fe46ed1ffaa8f1bf5c8a56b387055fe74737c4d1ee7fe
 product: cursor
 product_name: Cursor
 record:
@@ -57,6 +57,8 @@ type: change
 # Jupyter CMD-k Context Building
 
 **Cursor** · 2023-07-22 · [[Themes/editor-experience|Editor Experience]] · [Official source](https://cursor.com/changelog/0-3-1) · from [[Releases/Cursor/cursor-2023-07-22-0-3-1-https-cursor-com-changelog-0-3-1-9afe11b9|Jupyter CMD-k Context Building]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -79,7 +81,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

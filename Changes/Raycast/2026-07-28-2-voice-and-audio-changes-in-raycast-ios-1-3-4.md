@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: b8c13a23815cd69f13a83dc4a82504f28028eaa94dbac349412c7b02464b6f9f
+machine_hash: 27da7a3a1f32691642f60c8f3f92f74eba94fad6687a53d041c8e5231a0154d7
 product: raycast
 product_name: Raycast
 record:
@@ -44,10 +44,9 @@ record:
   title: 2 Voice and Audio changes in Raycast ios 1.3.4
   type: change
 related_changes:
+- '[[Changes/ElevenLabs/2026-07-27-voices|Voices]]'
 - '[[Changes/Open WebUI/2026-07-27-4-voice-and-audio-changes-in-v0-11-0|4 Voice and
   Audio changes in v0.11.0]]'
-- '[[Changes/Superwhisper/2026-07-27-new-cohere-transcribe-voice-model-on-device|New
-  Cohere Transcribe voice model (on-device)]]'
 - '[[Changes/Dify/2026-07-28-returned-400-instead-of-500-when-file-field-is-missing-from-audio-to-text-endpoi|Returned
   400 instead of 500 when file field is missing from audio-to-text…]]'
 source_release: '[[Releases/Raycast/raycast-2026-07-28-ios-1-3-4-8619f8b1|raycast-2026-07-28-ios-1-3-4-8619f8b1]]'
@@ -61,6 +60,8 @@ type: change
 # 2 Voice and Audio changes in Raycast ios 1.3.4
 
 **Raycast** · 2026-07-28 · [[Themes/voice|Voice and Audio]] · Digest · [Official source](https://www.raycast.com/changelog/ios/1-3-4) · from [[Releases/Raycast/raycast-2026-07-28-ios-1-3-4-8619f8b1|Raycast ios 1.3.4]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -90,7 +91,7 @@ Source: https://www.raycast.com/changelog/ios/1-3-4
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

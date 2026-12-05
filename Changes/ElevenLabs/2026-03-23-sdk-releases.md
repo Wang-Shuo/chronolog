@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 14c00d0fa492b89c4ea71b2d9ff9859c8e6740d920b7a28cdecd4dc282c01788
+machine_hash: 74ae2a1df89870e4dde3c9db8994460b7aa78bf7caab8eec8b6e5793c39d5f8c
 product: elevenlabs
 product_name: ElevenLabs
 record:
@@ -48,6 +48,7 @@ related_changes:
 - '[[Changes/ElevenLabs/2026-03-23-workspaces|Workspaces]]'
 source_release: '[[Releases/ElevenLabs/elevenlabs-2026-03-23-2026-03-23-c7dac693|elevenlabs-2026-03-23-2026-03-23-c7dac693]]'
 source_type: elevenlabs_changelog
+superseded: true
 theme: apps-integrations
 title: SDK Releases
 type: change

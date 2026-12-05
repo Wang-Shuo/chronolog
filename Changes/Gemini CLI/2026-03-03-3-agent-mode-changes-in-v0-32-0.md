@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: f67ebdfe46a7f97a63d8b20328a95dced5e47045008805618850306d66eed0fa
+machine_hash: 113bae81737d64e74b395c84ee8ff7f0405473f805ecaf44e1d6af3e2929354d
 product: gemini-cli
 product_name: Gemini CLI
 record:
@@ -46,9 +46,8 @@ record:
   title: 3 Agent Mode changes in v0.32.0
   type: change
 related_changes:
+- '[[Changes/ElevenLabs/2026-03-02-new-schemas|New Schemas]]'
 - '[[Changes/ElevenLabs/2026-03-02-elevenagents-bb56b9|ElevenAgents]]'
-- '[[Changes/Cline/2026-03-03-add-user-agent-header-to-requests-sent-to-the-cline-backend|Add
-  User-Agent header to requests sent to the Cline backend]]'
 - '[[Changes/Cursor/2026-03-03-improved-reliability-for-longer-running-agent-sessions|Improved
   reliability for longer-running agent sessions]]'
 source_release: '[[Releases/Gemini CLI/gemini-cli-2026-03-03-v0-32-0-github-292766674-53a1a89a|gemini-cli-2026-03-03-v0-32-0-github-292766674-53a1a89a]]'
@@ -62,6 +61,8 @@ type: change
 # 3 Agent Mode changes in v0.32.0
 
 **Gemini CLI** · 2026-03-03 · [[Themes/agent-mode|Agent Mode]] · Digest · [Official source](https://github.com/google-gemini/gemini-cli/releases/tag/v0.32.0) · from [[Releases/Gemini CLI/gemini-cli-2026-03-03-v0-32-0-github-292766674-53a1a89a|Release v0.32.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -97,7 +98,7 @@ Source: https://github.com/google-gemini/gemini-cli/releases/tag/v0.32.0
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

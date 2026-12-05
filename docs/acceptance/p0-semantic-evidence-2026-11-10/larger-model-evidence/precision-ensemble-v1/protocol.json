@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "frozen_at": "2026-11-10T23:18:28.470487+00:00",
+  "purpose": "Check complementary errors using only existing valid full133 predictions",
+  "original4_weights": [
+    0,
+    0.25,
+    0.5,
+    0.75,
+    1
+  ],
+  "selection_rule": "Maximize exact full133 agreement, with smaller original4 weight preferred on ties.",
+  "expansion_rule": "Only a distinct combined candidate strictly above92 may be considered for old90. No additional inference is authorized by merely preparing this comparison; original4 standalone failure and its non-expansion remain preserved.",
+  "old_labels_changed": false,
+  "new_independent_samples_selected": false,
+  "candidate_installed": false,
+  "artifacts_sha256": {
+    "_pipeline/semantic-lab/precision_ensemble_v1.py": "b10dfd82513e5e1845c531403e9d6b3c795cb00612ae37801f9feb4a8e4f6558",
+    "_pipeline/semantic-lab/validation-v31-layerwise.manifest.json": "b7dce485fd581ac459e742a6ce0db067703c25739eb38ff5116db286518f4a09",
+    "_pipeline/semantic-lab/validation-v31-layerwise.jsonl": "85688d3cf2cafdaed1b7d7f400ef9713b169086602043e10c465ffbd0ee9af3e",
+    "_pipeline/semantic-lab/validation-v31-layerwise.completion.json": "3b5d54deb564520fa9a0faf010535aa402566f0d7815c6870533475ada0913cb",
+    "_pipeline/semantic-lab/validation-v31-layerwise.supervisor.json": "37e83dd8c182261f01421b5fa357259d565d45523aa31d6bb57f11de3a8663ee",
+    "_pipeline/semantic-lab/validation-v32-original4-layerwise.manifest.json": "39553b16f8cf22ad4aabb0e2a1d31981a7823cd400cd33289ac07fa42d0d89eb",
+    "_pipeline/semantic-lab/validation-v32-original4-layerwise.jsonl": "1cea7e555e829f79dcc90f9dca0ae93e3043eeaac9994d6e1c61d7c02bf4f2b1",
+    "_pipeline/semantic-lab/validation-v32-original4-layerwise.completion.json": "f81af03771be437150b34b9157144e2004dc9852ee1a8394a4cadf3507f3fa13",
+    "_pipeline/semantic-lab/expanded-training-v1/manifest.json": "00ae167d5a850efa479f9e0473870a16b71dc23309915bf4412e2de36e142884"
+  }
+}

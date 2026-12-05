@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 12b2377f9c5aebbb6cc5be463529847fa26dbf106949cfa7b7f7c3a07253fdbc
+machine_hash: 5358fb5973427b62ca943be193a1fcfaaed8785060bc6abac0a1143b94e1f0d2
 product: dify
 product_name: Dify
 record:
@@ -59,6 +59,8 @@ type: change
 # improvement: introduce Super-Linter actions to check style for shell script…
 
 **Dify** · 2024-01-11 · [[Themes/developer-workflow|Developer Workflow]] · [Official source](https://github.com/langgenius/dify/releases/tag/0.4.5) · from [[Releases/Dify/dify-2024-01-11-0-4-5-github-136588752-b09fda66|v0.4.5]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -85,7 +87,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
+- Earliest classified record in the tracked set (unreviewed): 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

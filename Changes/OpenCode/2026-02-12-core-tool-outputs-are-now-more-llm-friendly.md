@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: eb673b3a5082732887d2d9f6b8a78b0dbf3c4be3abb246e487906da2d9afc319
+machine_hash: 6541eca271eea7d960ab3eba1ec2f98ece2c112191075934cc06bbbc43da4307
 product: opencode
 product_name: OpenCode
 record:
@@ -37,6 +37,12 @@ record:
   source_release: opencode-2026-02-12-v1-1-61-79168571
   source_type: opencode_changelog
   theme: model-support
+  theme_review:
+    rationale: The archived excerpt supports this product/theme scope.
+    reviewed_on: '2026-11-10'
+    reviewer: Codex · archived-evidence semantic review
+    source_sha256: a5fc7132d14d5b154938689a269e56b413b1b8ab58ba0a1a79b233c3a0fc3fcf
+    theme: model-support
   title: Core Tool outputs are now more LLM-friendly
   type: change
 related_changes:
@@ -57,6 +63,8 @@ type: change
 # Core Tool outputs are now more LLM-friendly
 
 **OpenCode** · 2026-02-12 · [[Themes/model-support|Model Support]] · [Official source](https://opencode.ai/changelog/v1.1.61) · from [[Releases/OpenCode/opencode-2026-02-12-v1-1-61-79168571|v1.1.61]]
+
+Theme classification reviewed: 2026-11-10 · Codex · archived-evidence semantic review. This is not a capability launch-date review.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -83,7 +91,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

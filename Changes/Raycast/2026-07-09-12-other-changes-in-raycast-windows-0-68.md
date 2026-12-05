@@ -8,7 +8,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: e2460a562ab9c592e42c3f9707fbc6baf74477d2c659b6cb0c56136734e4636d
+machine_hash: 97ef16ad8c384ead167d1123dd1504b17ff0df59f71550e9d4a46141a523f291
 product: raycast
 product_name: Raycast
 record:
@@ -106,10 +106,10 @@ Source: https://www.raycast.com/changelog/windows/0-68
 
 - [[Changes/Raycast/2026-07-09-ai-chat-reorder-and-edit-queued-messages-before-they-re-sent-675bba|AI Chat : Reorder and edit queued messages before they're sent]] · Editor Experience
 - [[Changes/Raycast/2026-07-09-2-reliability-and-performance-changes-in-raycast-windows-0-68|2 Reliability and Performance changes in Raycast windows 0.68]] · Reliability and Performance
-- [[Changes/Raycast/2026-07-09-applications-app-search-scopes-now-discover-shortcut-files-lnk-so-apps-reference|Applications : App search scopes now discover shortcut files (.lnk), so apps…]] · Apps and Integrations
+- [[Changes/Raycast/2026-07-09-applications-app-search-scopes-now-discover-shortcut-files-lnk-so-apps-reference|Applications : App search scopes now discover shortcut files (.lnk), so apps…]] · Interface Experience
 - [[Changes/Raycast/2026-07-09-you-can-now-edit-any-message-you-ve-sent-in-ai-chat-just-hit-the-edit-button-use-a64a2e|Edit any message you've sent in AI Chat]] · Interface Experience
 - [[Changes/Raycast/2026-07-09-ai-chat-edit-previously-sent-messages-via-the-edit-button-hotkey-or-by-pressing|AI Chat : Edit previously sent messages via the edit button, hotkey, or by pressing…]] · Interface Experience
-- [[Changes/Raycast/2026-07-09-root-search-removed-tab-to-browse-on-file-search-items-to-improve-consistency-ar-fe8486|Root Search : Removed Tab to browse on file search items to improve consistency…]] · Search and Browsing
+- [[Changes/Raycast/2026-07-09-root-search-removed-tab-to-browse-on-file-search-items-to-improve-consistency-ar-fe8486|Root Search : Removed Tab to browse on file search items to improve consistency…]] · Interface Experience
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->

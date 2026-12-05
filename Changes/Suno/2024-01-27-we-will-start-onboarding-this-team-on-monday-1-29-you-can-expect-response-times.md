@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 57999029e15219967b497bb22f954887fcb612ed2b00a62b37541813373e1840
+machine_hash: 754cd1ab1312886424a019b975a193b333ba7bf9ad948a172d78bbf22ee1f4e0
 product: suno
 product_name: Suno
 record:
@@ -65,6 +65,8 @@ type: change
 # We will start onboarding this team on Monday (1/29)
 
 **Suno** · 2024-01-27 · [[Themes/collaboration|Collaboration]] · [Official source](https://suno.com/release-notes/quality-of-life-improvements) · from [[Releases/Suno/suno-2024-01-27-e-quality-of-life-improvements-1bc6fb75|Quality-of-Life Improvements]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -89,7 +91,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
+- Earliest classified record in the tracked set (unreviewed): 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 33e8f05fa70e703f6e82fc5b3b9418f8e86ce97211813b63d0205db803472f12
+machine_hash: 1e172300c0bec7f55f8d57947a48fb2b35d413682db634b64d7f490e0a1a952e
 product: notion
 product_name: Notion
 record:
@@ -43,12 +43,12 @@ record:
   title: 2 Editor Experience changes in Better iPad app
   type: change
 related_changes:
-- '[[Changes/Descript/2019-09-18-add-a-collaborator-and-work-together-in-real-time-make-edits-see-and-hear-the-ot|Live
-  Collaboration]]'
 - '[[Changes/Descript/2019-10-14-to-edit-the-speaker-label-on-a-single-paragraph-hold-shift-and-press-enter-or-sh|Hold
   Shift to add Speaker Label to just one paragraph]]'
 - '[[Changes/Descript/2019-11-10-now-you-ll-have-all-the-convenience-of-the-wordbar-when-working-in-sequences-mak|Words
   now appear in transcribed Clips inside the Sequencer]]'
+- '[[Changes/Descript/2019-12-18-makes-it-easier-to-work-with-music-at-the-top-of-a-composition|Drag
+  pinned tracks into negative time -]]'
 source_release: '[[Releases/Notion/notion-2020-04-07-https-www-notion-com-releases-2020-04-07-0bb317c7|notion-2020-04-07-https-www-notion-com-releases-2020-04-07-0bb317c7]]'
 source_type: notion_changelog
 theme: editor-experience
@@ -60,6 +60,8 @@ type: change
 # 2 Editor Experience changes in Better iPad app
 
 **Notion** · 2020-04-07 · [[Themes/editor-experience|Editor Experience]] · Digest · [Official source](https://www.notion.com/releases/2020-04-07) · from [[Releases/Notion/notion-2020-04-07-https-www-notion-com-releases-2020-04-07-0bb317c7|Better iPad app]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -84,14 +86,14 @@ Source: https://www.notion.com/releases/2020-04-07
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Editor Experience
 
-- Earlier: 2019-11-10 · Descript · [[Changes/Descript/2019-11-10-now-you-ll-have-all-the-convenience-of-the-wordbar-when-working-in-sequences-mak|Words now appear in transcribed Clips inside the Sequencer]]
+- Earlier: 2019-12-18 · Descript · [[Changes/Descript/2019-12-18-makes-it-easier-to-work-with-music-at-the-top-of-a-composition|Drag pinned tracks into negative time -]]
 - Later: 2020-04-14 · Descript · [[Changes/Descript/2020-04-14-we-automatically-and-invisibly-add-5ms-fades-crossfades-between-clips-the-only-t|We automatically (and invisibly) add 5ms fades/crossfades between clips]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

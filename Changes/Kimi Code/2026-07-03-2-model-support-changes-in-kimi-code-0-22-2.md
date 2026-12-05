@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 5dbaccef824d29b04fcc9ed4749e65b46b448785989b959c7d405557071b7833
+machine_hash: 01261221c9dc036ddfe9287db3a46668dc25e096837eeffd2dc870ca6cf2b0f4
 product: kimi-code
 product_name: Kimi Code
 record:
@@ -46,10 +46,10 @@ record:
   title: 2 Model Support changes in Kimi Code 0.22.2
   type: change
 related_changes:
-- '[[Changes/Kimi Code/2026-07-02-when-large-images-are-compressed-tell-the-model-the-original-and-delivered-image|When
-  large images are compressed, tell the model the original and delivered image details]]'
 - '[[Changes/Kimi Code/2026-07-02-2-model-support-changes-in-kimi-code-0-22-0|2 Model
   Support changes in Kimi Code 0.22.0]]'
+- '[[Changes/Wispr Flow/2026-07-02-flow-now-switches-back-automatically-for-more-apps-ios|Flow
+  now switches back automatically for more apps (iOS)]]'
 - '[[Changes/Claude Code/2026-07-03-claude-sonnet-5-sessions-no-longer-use-the-mid-conversation-system-role-for-harn|Claude
   Sonnet 5 sessions no longer use the mid-conversation system role for harness…]]'
 source_release: '[[Releases/Kimi Code/kimi-code-2026-07-03-0-22-2-40f69b2e|kimi-code-2026-07-03-0-22-2-40f69b2e]]'
@@ -63,6 +63,8 @@ type: change
 # 2 Model Support changes in Kimi Code 0.22.2
 
 **Kimi Code** · 2026-07-03 · [[Themes/model-support|Model Support]] · Digest · [Official source](https://github.com/MoonshotAI/kimi-code/blob/main/docs/en/release-notes/changelog.md) · from [[Releases/Kimi Code/kimi-code-2026-07-03-0-22-2-40f69b2e|Kimi Code 0.22.2 (2026-07-03)]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -95,7 +97,7 @@ Source: https://github.com/MoonshotAI/kimi-code/blob/main/docs/en/release-notes/
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

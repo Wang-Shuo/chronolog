@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 7898c18bc54aa7183df1aae8d4975330890ad85b848991dc50068cddf9298356
+machine_hash: bfb9b4b3310d95cfd389d26b85d339ba20eb6a252b6af250d885e7275e828688
 product: midjourney
 product_name: Midjourney
 record:
@@ -55,8 +55,8 @@ record:
   title: Other features
   type: change
 related_changes:
-- '[[Changes/Descript/2025-03-25-smart-transitions-and-wordless-media|Smart transitions,
-  and Wordless media]]'
+- '[[Changes/LM Studio/2025-03-27-2-memory-and-personalization-changes-in-lm-studio-0-3-14|2
+  Reliability and Performance changes in LM Studio 0.3.14]]'
 - '[[Changes/Open WebUI/2025-04-01-3-reliability-and-performance-changes-in-v0-6-0|3
   Reliability and Performance changes in v0.6.0]]'
 - '[[Changes/Midjourney/2025-04-04-v7-launches-in-two-modes|V7 launches in two modes]]'
@@ -71,6 +71,8 @@ type: change
 # Other features
 
 **Midjourney** · 2025-04-04 · [[Themes/reliability-performance|Reliability and Performance]] · Launch · [Official source](https://updates.midjourney.com/v7-alpha/) · from [[Releases/Midjourney/midjourney-2025-04-04-https-updates-midjourney-com-v7-alpha-46eca73c|V7 Alpha]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -98,7 +100,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

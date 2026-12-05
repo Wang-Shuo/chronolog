@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 54804ae372bfb9e0c6e7247589e449c877cdb830c493d1872ae48cbb01c7b1de
+machine_hash: fcf54736659a1130d067bef7d398ace448cda2b6d600e9e7a61226cfa46f2383
 product: descript
 product_name: Descript
 record:
@@ -52,11 +52,11 @@ record:
   title: '**Quality of life improvements**'
   type: change
 related_changes:
-- '[[Changes/Synthesia/2021-04-20-a-few-small-but-mighty-features-to-help-you-be-even-more-efficient-while-using-o|Rounded
-  corners & line/character spacing]]'
 - "[[Changes/Notion/2021-12-23-4-files-and-data-changes-in-hack-week|4 Files and Data
   changes in Hack week \U0001F469\U0001F3FC\U0001F4BB\U0001F468\U0001F3FF\U0001F4BB\U0001F9D1\U0001F3FD\U0001F4BB]]"
 - '[[Changes/Raycast/2022-05-04-emoji-search|Emoji Search]]'
+- '[[Changes/Descript/2022-11-15-premium-stock-media-https-help-descript-com-hc-en-us-articles-10165831753997-sto|Premium
+  stock…]]'
 source_release: '[[Releases/Descript/descript-2022-12-06-6390ca284a4a0d64fa565273-4848d9c2|descript-2022-12-06-6390ca284a4a0d64fa565273-4848d9c2]]'
 source_type: canny_changelog
 theme: file-data
@@ -68,6 +68,8 @@ type: change
 # **Quality of life improvements**
 
 **Descript** · 2022-12-06 · [[Themes/file-data|Files and Data]] · [Official source](https://feedback.descript.com/changelog/version-53-release) · from [[Releases/Descript/descript-2022-12-06-6390ca284a4a0d64fa565273-4848d9c2|Version 53 Release]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,14 +88,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Files and Data
 
-- Earlier: 2022-05-04 · Raycast · [[Changes/Raycast/2022-05-04-emoji-search|Emoji Search]]
+- Earlier: 2022-11-15 · Descript · [[Changes/Descript/2022-11-15-premium-stock-media-https-help-descript-com-hc-en-us-articles-10165831753997-sto|Premium stock…]]
 - Later: 2023-02-06 · Descript · [[Changes/Descript/2023-02-06-2-files-and-data-changes-in-version-57-release|2 Files and Data changes in Version 57 Release]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-in-document-export-there-s-a-field-where-the-user-can-add-the-number-of-seconds|Timecode offset]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-in-document-export-there-s-a-field-where-the-user-can-add-the-number-of-seconds|Timecode offset]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

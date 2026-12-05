@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 3bcd51506c2362be5fd1557d7f5fb5d938eeb3cf49d34b7ed2c51b864d5d5899
+machine_hash: 58bfe17a8bf07d2502fa217ce329b8e5ea39243c8f13ca465ea62ce25ddbc431
 product: gamma
 product_name: Gamma
 record:
@@ -61,6 +61,8 @@ type: change
 # Gamma makes a couple changes to present mode that make spotlight easier to use…
 
 **Gamma** · 2024-07-16 · [[Themes/editor-experience|Editor Experience]] · [Official source](https://ideas.gamma.app/changelog/spotlight-and-edit-in-present-mode) · from [[Releases/Gamma/gamma-2024-07-16-6695b52506341d26ee59eab7-321dfb31|Spotlight and edit in present mode]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -85,7 +87,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

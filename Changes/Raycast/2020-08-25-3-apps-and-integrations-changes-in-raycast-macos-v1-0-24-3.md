@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: b8d2b7afb2d293d0bc36eaa5e4802574a1764205cdc25c1b8688ff2d8032fe8c
+machine_hash: c18d86c242842aacf7c01341265e6cdc5604fd4f22c53aaec732a3a930ee6ed8
 product: raycast
 product_name: Raycast
 record:
@@ -45,9 +45,10 @@ record:
   title: 3 Apps and Integrations changes in Raycast macos-v1 0.24.3
   type: change
 related_changes:
+- '[[Changes/Descript/2020-05-28-publishing-integrations-enjoy-quicker-exports-with-one-click-integrations-to-thi|Publishing
+  Integrations: Enjoy quicker exports with one-click integrations…]]'
 - '[[Changes/Raycast/2020-08-03-improvement-all-forms-like-the-jira-create-issue-command-follow-the-same-structu|Improvement:
   All forms, like the Jira Create Issue command, follow the same…]]'
-- '[[Changes/Raycast/2020-08-17-smarter-root-search|Smarter Root Search]]'
 - '[[Changes/Raycast/2020-08-17-jira-epics-sub-tasks-and-custom-fields|Jira: Epics,
   sub-tasks and custom fields]]'
 source_release: '[[Releases/Raycast/raycast-2020-08-25-macos-v1-0-24-3-a3f89acc|raycast-2020-08-25-macos-v1-0-24-3-a3f89acc]]'
@@ -61,6 +62,8 @@ type: change
 # 3 Apps and Integrations changes in Raycast macos-v1 0.24.3
 
 **Raycast** · 2020-08-25 · [[Themes/apps-integrations|Apps and Integrations]] · Digest · [Official source](https://www.raycast.com/changelog/macos-v1/0-24-3) · from [[Releases/Raycast/raycast-2020-08-25-macos-v1-0-24-3-a3f89acc|Raycast macos-v1 0.24.3]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -79,7 +82,7 @@ Source: https://www.raycast.com/changelog/macos-v1/0-24-3
 ## Also in this release
 
 - [[Changes/Raycast/2020-08-25-slack-community|Slack community]] · Interface Experience
-- [[Changes/Raycast/2020-08-25-fallback-search-suggestions|Fallback search suggestions]] · Developer Workflow
+- [[Changes/Raycast/2020-08-25-fallback-search-suggestions|Fallback search suggestions]] · Interface Experience
 - [[Changes/Raycast/2020-08-25-improved-visual-feedback-for-copy-actions-now-you-see-what-you-copied|Improved visual feedback for copy actions; now you see what you copied]] · Other changes
 <!-- chronolog:end -->
 
@@ -93,7 +96,7 @@ Source: https://www.raycast.com/changelog/macos-v1/0-24-3
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

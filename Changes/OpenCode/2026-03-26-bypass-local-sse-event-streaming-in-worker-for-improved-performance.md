@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 6b8a462cf70ead64dc74b346cc4a221d7f083548f9fb54b9fa52bd6c4afec14b
+machine_hash: 5b6a880de1807907b8b100fc8c30d45b01928bd1b2f118b8336459ad50b8ed1e
 product: opencode
 product_name: OpenCode
 record:
@@ -58,6 +58,8 @@ type: change
 # Bypass local SSE event streaming in worker for improved performance
 
 **OpenCode** · 2026-03-26 · [[Themes/reliability-performance|Reliability and Performance]] · Launch · [Official source](https://opencode.ai/changelog/v1.3.3) · from [[Releases/OpenCode/opencode-2026-03-26-v1-3-3-b585fa38|v1.3.3]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -89,7 +91,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

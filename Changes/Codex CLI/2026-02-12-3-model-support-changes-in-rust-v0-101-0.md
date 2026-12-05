@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 568627ac1386fe76ed3940f931e5ca9c4891f0bdfa0e1d33aa6f77904d5106de
+machine_hash: 8e6d16acfa14bd261bd8fb09381e3baeaff12623bec54ae8a80ab837b7d72936
 product: codex-cli
 product_name: Codex CLI
 record:
@@ -46,8 +46,8 @@ record:
   title: 3 Model Support changes in rust-v0.101.0
   type: change
 related_changes:
-- '[[Changes/Dify/2026-02-11-2-model-support-changes-in-1-13-0|2 Model Support changes
-  in 1.13.0]]'
+- '[[Changes/Codex CLI/2026-02-11-15-model-support-changes-in-rust-v0-99-0|15 Model
+  Support changes in rust-v0.99.0]]'
 - '[[Changes/GitHub Copilot CLI/2026-02-11-2-model-support-changes-in-v0-0-407|2 Model
   Support changes in v0.0.407]]'
 - '[[Changes/Cline/2026-02-12-2-model-support-changes-in-v3-58-0|2 Model Support changes
@@ -63,6 +63,8 @@ type: change
 # 3 Model Support changes in rust-v0.101.0
 
 **Codex CLI** · 2026-02-12 · [[Themes/model-support|Model Support]] · Digest · [Official source](https://github.com/openai/codex/releases/tag/rust-v0.101.0) · from [[Releases/Codex CLI/codex-cli-2026-02-12-rust-v0-101-0-github-285845002-bcd2b414|0.101.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -94,7 +96,7 @@ Source: https://github.com/openai/codex/releases/tag/rust-v0.101.0
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

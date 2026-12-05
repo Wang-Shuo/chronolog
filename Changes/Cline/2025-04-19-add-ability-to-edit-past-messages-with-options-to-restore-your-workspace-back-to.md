@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: e3597b8a37ced3a887b4bec6e06364d62a2eb18a6322c4e699be22119b16398c
+machine_hash: 48be3019d8d645273dc4e7458d1b4ba7b5f46200896e364b493d089ed7d3fc8a
 product: cline
 product_name: Cline
 record:
@@ -60,6 +60,8 @@ type: change
 # Add ability to edit past messages, with options to restore your workspace back…
 
 **Cline** · 2025-04-19 · [[Themes/editor-experience|Editor Experience]] · [Official source](https://github.com/cline/cline/releases/tag/v3.13.0) · from [[Releases/Cline/cline-2025-04-19-v3-13-0-github-213455478-f5b1cb21|v3.13.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -82,13 +84,13 @@ type: change
 ## Nearby in Editor Experience
 
 - Earlier: 2025-04-18 · Replit · [[Changes/Replit/2025-04-18-dev-preview-url-education|Dev preview URL education]]
-- Later: 2025-04-23 · Dify · [[Changes/Dify/2025-04-23-2-editor-experience-changes-in-1-3-0|2 Editor Experience changes in 1.3.0]]
+- Later: 2025-04-22 · Descript · [[Changes/Descript/2025-04-22-agent-underlord|Agent Underlord]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

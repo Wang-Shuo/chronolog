@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 1581b9ed17cc938f27de54e03d110572c1af2ceb0011b443fe78c8146f3965ed
+machine_hash: e5ca0c9bb56174ea3fe575e694eefee7ad5109caa195a521710d3db6c16dea21
 product: devin
 product_name: Devin
 record:
@@ -60,6 +60,8 @@ type: change
 # Amplitude MCP Server
 
 **Devin** · 2026-04-10 · [[Themes/apps-integrations|Apps and Integrations]] · Launch · [Official source](https://docs.devin.ai/release-notes/2026) · from [[Releases/Devin/devin-2026-04-10-2026-04-10-5fcce17c|Devin updates — 2026-04-10]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -83,7 +85,7 @@ type: change
 - [[Changes/Devin/2026-04-10-profile-integrations-filter|Profile Integrations Filter]] · Apps and Integrations
 - [[Changes/Devin/2026-04-10-one-click-mcp-oauth-install|One-Click MCP OAuth Install]] · Account and Access
 - [[Changes/Devin/2026-04-10-this-release-also-includes-a-range-of-smaller-fixes-and-polish-across-the-webapp|This release also includes a range of smaller fixes and polish across the webapp…]] · Account and Access
-- [[Changes/Devin/2026-04-10-knowledge-search-auto-expand|Knowledge Search Auto-Expand]] · Context Window
+- [[Changes/Devin/2026-04-10-knowledge-search-auto-expand|Knowledge Search Auto-Expand]] · Other changes
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
@@ -96,7 +98,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

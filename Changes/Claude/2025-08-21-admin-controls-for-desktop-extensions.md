@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 31fb83c9dc4f3fcdce6c3aafc95322cc7483ef574e37fc048ff9286f78cfebf9
+machine_hash: 9635e5cd6facae08c32e22e5999a922581f303346810deb326b764cc9cef7444
 product: claude
 product_name: Claude
 record:
@@ -60,6 +60,8 @@ type: change
 # Admin controls for desktop extensions
 
 **Claude** · 2025-08-21 · [[Themes/enterprise-admin|Enterprise and Administration]] · Launch · [Official source](https://support.claude.com/en/articles/12138966-release-notes#h_264622cca3) · from [[Releases/Claude/claude-2025-08-21-2025-08-21-30436cd0|Claude updates — 2025-08-21]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -84,7 +86,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
+- Earliest classified record in the tracked set (unreviewed): 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

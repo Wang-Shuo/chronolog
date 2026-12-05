@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: cf61d45c4f6c2f7c986084c895d48614ae76cc9bc9b26a35e03ce2c0d1dce869
+machine_hash: 23bc144c753307deae92c30dbb3772a9204f199c49cc687d0958812504811437
 product: qoder
 product_name: Qoder
 record:
@@ -45,10 +45,10 @@ record:
     the wait…'
   type: change
 related_changes:
-- '[[Changes/Microsoft 365 Copilot/2026-09-23-federated-copilot-connectors-web-microsoft-365-copilot-extensibility|Federated
-  Copilot Connectors Web (Microsoft 365 Copilot extensibility)]]'
 - '[[Changes/Microsoft 365 Copilot/2026-09-23-pre-setup-guides-editability-actionable-errors-alerting-support-available-for-co|Pre-setup
   guides, editability, actionable errors & alerting support available…]]'
+- '[[Changes/OpenClaw/2026-09-23-plugin-requested-answer-revisions-wait-for-session-history-to-become-available-a|Plugin-requested
+  answer revisions wait for session history to become available…]]'
 - '[[Changes/OpenClaw/2026-09-23-58-apps-and-integrations-changes-in-v2026-9-6|58
   Apps and Integrations changes in v2026.9.6]]'
 source_release: '[[Releases/Qoder/qoder-2026-09-23-0-4-1-cd1ea33d|qoder-2026-09-23-0-4-1-cd1ea33d]]'
@@ -62,6 +62,8 @@ type: change
 # **MCP configuration**: Added a custom timeout setting so you can adjust the wait…
 
 **Qoder** · 2026-09-23 · [[Themes/apps-integrations|Apps and Integrations]] · [Official source](https://changelog.qoder.com/app#0.4.1) · from [[Releases/Qoder/qoder-2026-09-23-0-4-1-cd1ea33d|Qoder 0.4.1]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -90,7 +92,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

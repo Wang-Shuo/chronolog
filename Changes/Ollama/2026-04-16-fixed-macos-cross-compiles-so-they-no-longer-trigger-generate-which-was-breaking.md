@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 46c853fb6c647d9808c026fb20a9c7d5fe3ab171378ca5073db98c4bfc4d78bf
+machine_hash: be9b7e5788e9a5715946f4e3f730d17676efcaa98dba57515dd4edc129649161
 product: ollama
 product_name: Ollama
 record:
@@ -59,6 +59,8 @@ type: change
 # **Fixed macOS cross-compiles** so they no longer trigger `generate`…
 
 **Ollama** · 2026-04-16 · [[Themes/mobile-desktop|Mobile and Desktop]] · [Official source](https://github.com/ollama/ollama/releases/tag/v0.21.0) · from [[Releases/Ollama/ollama-2026-04-16-v0-21-0-github-310055812-cddcf12c|v0.21.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,7 +88,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

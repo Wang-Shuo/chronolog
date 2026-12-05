@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: d5395a91d60d514f0bb01915dd2db8bf6d33e586a49650c9acf1b2c69edff55c
+machine_hash: af208f6f8e1c5a9844da822f045a1a40d8c8f22889f890389a8489ceb197a5bf
 product: synthesia
 product_name: Synthesia
 record:
@@ -61,6 +61,8 @@ type: change
 # Add Dynamic Captions to your videos
 
 **Synthesia** · 2025-03-03 · [[Themes/voice|Voice and Audio]] · Launch · [Official source](https://www.synthesia.io/updates/add-dynamic-captions-to-your-videos) · from [[Releases/Synthesia/synthesia-2025-03-03-https-www-synthesia-io-updates-add-dynamic-captions-to-your-vide-ebc44625|Add Dynamic Captions to your videos]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -83,7 +85,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

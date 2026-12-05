@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 1140264ec9c1de784b86b09fde7d2141ba5e4f696b7694f4c94f838144b7e88d
+machine_hash: a166b36251083126dda281d57a9bedfb0f2a72d3cf0d8620dfc213d64f08c868
 product: cursor
 product_name: Cursor
 record:
@@ -62,6 +62,8 @@ type: change
 # 2 Automation and Scheduling changes in 06.18.26
 
 **Cursor** · 2026-06-18 · [[Themes/automation-scheduling|Automation and Scheduling]] · Digest · [Official source](https://cursor.com/changelog/06-18-26) · from [[Releases/Cursor/cursor-2026-06-18-3-8-https-cursor-com-changelog-06-18-26-0b493e15|Improvements to Cursor Automations]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -95,7 +97,7 @@ Source: https://cursor.com/changelog/06-18-26
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-change-gain-with-volume-automation|Change gain, with volume automation]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-change-gain-with-volume-automation|Change gain, with volume automation]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: c7f63afcccb1025deb659600f2c2c99e6ea1ddb1bf5e274a3aa6ceed213d27c3
+machine_hash: 79a03fff6a3455219c4182accb28bb7e58de03030bd42a8cd5cdd94c7b1c1c47
 product: anythingllm
 product_name: AnythingLLM
 record:
@@ -60,6 +60,8 @@ type: change
 # Add OpenRouter service tier selection
 
 **AnythingLLM** · 2026-09-22 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://github.com/Mintplex-Labs/anything-llm/releases/tag/v1.16.2) · from [[Releases/AnythingLLM/anythingllm-2026-09-22-v1-16-2-github-394031720-1ad70e48|AnythingLLM v1.16.2]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -92,7 +94,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

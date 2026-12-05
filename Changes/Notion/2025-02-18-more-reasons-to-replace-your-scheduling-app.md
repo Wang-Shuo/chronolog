@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: c576f5a9ca503b69da469a92e156cbf80a58e05d534336664e8630c1f73778f2
+machine_hash: 9d266b1940e4d13b14dea42ea520c8699e3900047da00428d537534481557c8c
 product: notion
 product_name: Notion
 record:
@@ -65,6 +65,8 @@ type: change
 # More reasons to replace your scheduling app
 
 **Notion** · 2025-02-18 · [[Themes/automation-scheduling|Automation and Scheduling]] · Launch · [Official source](https://www.notion.com/releases/2025-02-18) · from [[Releases/Notion/notion-2025-02-18-https-www-notion-com-releases-2025-02-18-f4276bfc|Notion 2.48: Set up Notion in one click, Calendar updates, and more]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -92,7 +94,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-change-gain-with-volume-automation|Change gain, with volume automation]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-change-gain-with-volume-automation|Change gain, with volume automation]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

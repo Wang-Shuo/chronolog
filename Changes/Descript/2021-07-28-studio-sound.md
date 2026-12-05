@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: c2eca74a5b2ef3692d2d62bc6ee4a6e3fb635b9255a219fc3109617a78079c68
+machine_hash: cdcdc7fb051dd76613f932f1d8fbd61c5f2d153780c45a4ba73db69d6155322d
 product: descript
 product_name: Descript
 record:
@@ -71,6 +71,8 @@ type: change
 # Studio Sound
 
 **Descript** · 2021-07-28 · [[Themes/voice|Voice and Audio]] · Launch · [Official source](https://feedback.descript.com/changelog/version-19-release) · from [[Releases/Descript/descript-2021-07-28-6390c9b84a4a0d64fa56448c-60ef569e|Version 19 Release]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -97,7 +99,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

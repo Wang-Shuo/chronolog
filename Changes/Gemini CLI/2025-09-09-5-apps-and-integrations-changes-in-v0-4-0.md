@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 936977278fd04e3722325b72b1f6a719b14fd3870785a236279c1baf630690ad
+machine_hash: 596b0f44da1abf0f1a40ad9d845c54883fcd890b6e36f79a6e85c7997db91559
 product: gemini-cli
 product_name: Gemini CLI
 record:
@@ -48,8 +48,9 @@ record:
   title: 5 Apps and Integrations changes in v0.4.0
   type: change
 related_changes:
+- '[[Changes/Codex CLI/2025-09-08-4-apps-and-integrations-changes-in-rust-v0-31-0|4
+  Apps and Integrations changes in rust-v0.31.0]]'
 - '[[Changes/ElevenLabs/2025-09-08-mcp-server|MCP Server]]'
-- '[[Changes/ElevenLabs/2025-09-08-sdk-releases|SDK Releases]]'
 - '[[Changes/Granola/2025-09-08-with-new-people-and-companies-views-plus-attio-and-zapier-integrations|Three
   new features to help you build better customer relationships]]'
 source_release: '[[Releases/Gemini CLI/gemini-cli-2025-09-09-v0-4-0-github-245990585-546fee8b|gemini-cli-2025-09-09-v0-4-0-github-245990585-546fee8b]]'
@@ -63,6 +64,8 @@ type: change
 # 5 Apps and Integrations changes in v0.4.0
 
 **Gemini CLI** · 2025-09-09 · [[Themes/apps-integrations|Apps and Integrations]] · Digest · [Official source](https://github.com/google-gemini/gemini-cli/releases/tag/v0.4.0) · from [[Releases/Gemini CLI/gemini-cli-2025-09-09-v0-4-0-github-245990585-546fee8b|Release v0.4.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -105,7 +108,7 @@ Source: https://github.com/google-gemini/gemini-cli/releases/tag/v0.4.0
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 4f060e48c085b7dacf048363a291b42f2a02a22c74a6acedfc6676fa829ffb55
+machine_hash: c803ca56c2e26a4eec9a00657b867220b42cb3637b738f4daad72afc87fc8e53
 product: descript
 product_name: Descript
 record:
@@ -39,12 +39,12 @@ record:
   title: Convert Overdub to normal audio
   type: change
 related_changes:
+- '[[Changes/Descript/2019-10-08-we-now-support-flac-files-or-free-lossless-audio-codec-file-which-is-an-open-sou|Added
+  support for FLAC files]]'
 - '[[Changes/Descript/2019-11-10-we-overhauled-our-audio-playback-engine-you-ll-notice-that-playback-is-much-snap|Performance
   improvements on complex audio Projects]]'
 - '[[Changes/Descript/2019-12-18-now-you-can-add-add-track-level-effects-in-descript-use-our-compressor-to-smooth|Now
   you can add add track-level effects in Descript]]'
-- '[[Changes/Descript/2020-04-14-more-info-http-help-descript-com-en-articles-3337734-recording-audio-with-descri|More
-  info: (source link)]]'
 source_release: '[[Releases/Descript/descript-2020-04-14-5e954efe547d220f5c850bff-152e903e|descript-2020-04-14-5e954efe547d220f5c850bff-152e903e]]'
 source_type: canny_changelog
 theme: voice
@@ -56,6 +56,8 @@ type: change
 # Convert Overdub to normal audio
 
 **Descript** · 2020-04-14 · [[Themes/voice|Voice and Audio]] · [Official source](https://feedback.descript.com/changelog/other-features-in-34) · from [[Releases/Descript/descript-2020-04-14-5e954efe547d220f5c850bff-152e903e|Other features in 3.4]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -75,14 +77,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Voice and Audio
 
-- Earlier: 2020-04-14 · Descript · [[Changes/Descript/2020-04-14-more-info-http-help-descript-com-en-articles-3337734-recording-audio-with-descri|More info: (source link)]]
+- Earlier: 2019-12-18 · Descript · [[Changes/Descript/2019-12-18-now-you-can-add-add-track-level-effects-in-descript-use-our-compressor-to-smooth|Now you can add add track-level effects in Descript]]
 - Later: 2020-04-14 · Descript · [[Changes/Descript/2020-04-14-descript-now-automatically-transcribes-in-realtime-as-you-record-your-audio|Descript now automatically transcribes in realtime as you record your audio]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: a5b739b7a732f20d38b168008f46bd115e633c3afe30ab662ae6fb5ee53d1915
+machine_hash: ea68c7d7402b88a51b1329763fe17c471a95f38102ee187871dad1aeccd2a066
 product: raycast
 product_name: Raycast
 record:
@@ -68,6 +68,8 @@ type: change
 # Raycast AI Beta - Magic at Your Fingertips
 
 **Raycast** · 2023-02-22 · [[Themes/reliability-performance|Reliability and Performance]] · Launch · [Official source](https://www.raycast.com/changelog/macos-v1/1-48-0) · from [[Releases/Raycast/raycast-2023-02-22-macos-v1-1-48-0-64319174|Raycast macos-v1 1.48.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -96,7 +98,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

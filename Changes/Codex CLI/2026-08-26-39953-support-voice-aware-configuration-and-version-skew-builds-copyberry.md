@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: deca52a98dc817abc231b2e850e9392a1e8cca49b6e5e10a44ce1db6deed6a7c
+machine_hash: 0fbd8fad38a174754e1a3d253f569778d0a4622dc0de4ca11407b4d57566bd26
 product: codex-cli
 product_name: Codex CLI
 record:
@@ -43,8 +43,8 @@ record:
   title: '#39953 Support voice-aware configuration and version-skew builds @copyberry'
   type: change
 related_changes:
-- '[[Changes/Raycast/2026-08-25-during-the-beta-all-of-our-pro-features-were-available-for-free-while-we-tested|During
-  the beta, all of our Pro features were available for free while we tested…]]'
+- '[[Changes/Raycast/2026-08-25-dictation-added-a-word-count-to-the-details-of-each-entry-in-dictation-history|Dictation
+  : Added a word count to the details of each entry in dictation history]]'
 - '[[Changes/Raycast/2026-08-25-5-voice-and-audio-changes-in-raycast-windows-2-0|5
   Voice and Audio changes in Raycast windows 2.0]]'
 - '[[Changes/Recraft/2026-08-25-whether-you-re-refining-a-concept-at-your-desk-or-capturing-inspiration-on-the-g|Whether
@@ -60,6 +60,8 @@ type: change
 # #39953 Support voice-aware configuration and version-skew builds @copyberry
 
 **Codex CLI** · 2026-08-26 · [[Themes/voice|Voice and Audio]] · [Official source](https://github.com/openai/codex/releases/tag/rust-v0.150.0) · from [[Releases/Codex CLI/codex-cli-2026-08-26-rust-v0-150-0-github-377374683-d950f84c|0.150.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -97,7 +99,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

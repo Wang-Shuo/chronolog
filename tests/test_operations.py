@@ -29,6 +29,7 @@ def vault(tmp_path):
     spec = yaml.safe_load(editorial.read_text())
     spec.pop('key_moments', None)
     spec.pop('themes', None)
+    (root / '_scripts/capability_reviews.yaml').unlink()
     editorial.write_text(yaml.safe_dump(spec, sort_keys=False, allow_unicode=True))
     return root
 

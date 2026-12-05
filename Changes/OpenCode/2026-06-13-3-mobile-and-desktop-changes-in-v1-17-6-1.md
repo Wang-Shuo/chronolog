@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 23d89b1be1d2f7759fe7c4bc2011321920eb831d0a4290360010b3ad06fc686d
+machine_hash: 59fe14d930f523b83c306dd3428dfc8b691ee651ff0ad8e7409a26c85b442bca
 product: opencode
 product_name: OpenCode
 record:
@@ -44,7 +44,7 @@ record:
   title: 3 Mobile and Desktop changes in v1.17.6 + 1
   type: change
 related_changes:
-- '[[Changes/Wispr Flow/2026-06-10-what-went-wrong-desktop|What went wrong (Desktop)]]'
+- '[[Changes/Wispr Flow/2026-06-10-stay-updated-desktop|Stay updated (Desktop)]]'
 - '[[Changes/Wispr Flow/2026-06-10-reliability-where-things-stand-desktop|Reliability:
   where things stand (Desktop)]]'
 - '[[Changes/GitHub Copilot CLI/2026-06-13-git-commands-no-longer-flash-a-console-window-on-windows|Git
@@ -60,6 +60,8 @@ type: change
 # 3 Mobile and Desktop changes in v1.17.6 + 1
 
 **OpenCode** · 2026-06-13 · [[Themes/mobile-desktop|Mobile and Desktop]] · Digest · [Official source](https://opencode.ai/changelog/v1.17.6) · from [[Releases/OpenCode/opencode-2026-06-13-v1-17-6-50d6a123|v1.17.6 + 1]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -94,7 +96,7 @@ Source: https://opencode.ai/changelog/v1.17.6
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

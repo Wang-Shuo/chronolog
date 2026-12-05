@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 453a4715ca88297f090527388bd0394949708217a6c974cb2aec8b3d10eca87c
+machine_hash: fc726134bd379a6c075e44b06cea05a602c880f885d29dd963d9b3d8c07dec5b
 product: gemini-cli
 product_name: Gemini CLI
 record:
@@ -61,6 +61,8 @@ type: change
 # feat(memory): make directory search limit on memory discovery configurable…
 
 **Gemini CLI** · 2025-07-30 · [[Themes/memory|Memory and Personalization]] · [Official source](https://github.com/google-gemini/gemini-cli/releases/tag/v0.1.15) · from [[Releases/Gemini CLI/gemini-cli-2025-07-30-v0-1-15-github-236146632-10a2efdb|Release v0.1.15]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -77,7 +79,6 @@ type: change
 - [[Changes/Gemini CLI/2025-07-30-run-model-availability-check-in-the-background-to-speed-up-startup-by-sandytao52|Run model availability check in the background to speed up startup]] · Reliability and Performance
 - [[Changes/Gemini CLI/2025-07-30-5-account-and-access-changes-in-v0-1-15|5 Account and Access changes in v0.1.15]] · Account and Access
 - [[Changes/Gemini CLI/2025-07-30-19-editor-experience-changes-in-v0-1-15|19 Editor Experience changes in v0.1.15]] · Editor Experience
-- [[Changes/Gemini CLI/2025-07-30-2-context-window-changes-in-v0-1-15|2 Context Window changes in v0.1.15]] · Context Window
 - [[Changes/Gemini CLI/2025-07-30-19-apps-and-integrations-changes-in-v0-1-15|19 Apps and Integrations changes in v0.1.15]] · Apps and Integrations
 - [[Changes/Gemini CLI/2025-07-30-2-interface-experience-changes-in-v0-1-15|2 Interface Experience changes in v0.1.15]] · Interface Experience
 - [[Changes/Gemini CLI/2025-07-30-6-agent-mode-changes-in-v0-1-15|6 Agent Mode changes in v0.1.15]] · Agent Mode
@@ -85,6 +86,7 @@ type: change
 - [[Changes/Gemini CLI/2025-07-30-18-developer-workflow-changes-in-v0-1-15|18 Developer Workflow changes in v0.1.15]] · Developer Workflow
 - [[Changes/Gemini CLI/2025-07-30-2-mobile-and-desktop-changes-in-v0-1-15|2 Mobile and Desktop changes in v0.1.15]] · Mobile and Desktop
 - [[Changes/Gemini CLI/2025-07-30-66-other-changes-in-v0-1-15|66 other changes in v0.1.15]] · Other changes
+- [[Changes/Gemini CLI/2025-07-30-2-context-window-changes-in-v0-1-15|2 other changes in v0.1.15]] · Other changes
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
@@ -97,7 +99,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-20 · ChatGPT · [[Changes/ChatGPT/2023-07-20-we-re-starting-to-roll-out-custom-instructions-giving-you-more-control-over-chat-37833c|Custom instructions are rolling out in beta]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-20 · ChatGPT · [[Changes/ChatGPT/2023-07-20-we-re-starting-to-roll-out-custom-instructions-giving-you-more-control-over-chat-37833c|Custom instructions are rolling out in beta]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

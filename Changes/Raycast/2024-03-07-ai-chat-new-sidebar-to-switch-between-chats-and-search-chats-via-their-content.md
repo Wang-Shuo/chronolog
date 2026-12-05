@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 3c53e31f57fc26bedcc411deed60efe61d625f5a4eb504c899e7a0d4d071b5e3
+machine_hash: 21308cec46106be0031428e9ef0e30391f78c207e9456787d974725c51ff411a
 product: raycast
 product_name: Raycast
 record:
@@ -45,11 +45,11 @@ record:
     content'
   type: change
 related_changes:
-- '[[Changes/Raycast/2024-02-21-search-menu-items-you-can-now-pin-menu-items|Search
-  Menu Items: You can now pin menu items]]'
 - '[[Changes/Descript/2024-02-23-reverts-changes-to-the-selection-toolbar|Reverts
   changes to the selection toolbar]]'
 - '[[Changes/Cursor/2024-03-01-ai-notes-enabled-by-default-hold-shift-on-any-symbol-better-in-editor-chat-auto|Polish]]'
+- '[[Changes/Suno/2024-03-05-multi-select-actions-you-can-select-multiple-songs-and-add-them-to-a-playlist-or|Multi-select
+  actions - You can select multiple songs and add them to a playlist…]]'
 source_release: '[[Releases/Raycast/raycast-2024-03-07-macos-v1-1-69-0-1d13a5dc|raycast-2024-03-07-macos-v1-1-69-0-1d13a5dc]]'
 source_type: raycast_changelog
 theme: interface-experience
@@ -61,6 +61,8 @@ type: change
 # AI Chat: New sidebar to switch between chats, and search chats via their content
 
 **Raycast** · 2024-03-07 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://www.raycast.com/changelog/macos-v1/1-69-0) · from [[Releases/Raycast/raycast-2024-03-07-macos-v1-1-69-0-1d13a5dc|Raycast macos-v1 1.69.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -82,14 +84,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Interface Experience
 
-- Earlier: 2024-03-01 · Cursor · [[Changes/Cursor/2024-03-01-ai-notes-enabled-by-default-hold-shift-on-any-symbol-better-in-editor-chat-auto|Polish]]
+- Earlier: 2024-03-05 · Suno · [[Changes/Suno/2024-03-05-multi-select-actions-you-can-select-multiple-songs-and-add-them-to-a-playlist-or|Multi-select actions - You can select multiple songs and add them to a playlist…]]
 - Later: 2024-03-12 · Descript · [[Changes/Descript/2024-03-12-we-ve-made-backend-changes-to-how-exports-and-publishes-are-processed-these-chan|Descript makes backend changes to how Exports and Publishes are processed]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: launch
-machine_hash: 3148cb9781d7d633605854b58e4f1fb0568d12759adb2f389ec6740b2dfed638
+machine_hash: e61708ad7e0deec7de8d067df405238182889818cf32389dab57ad9e9605de75
 product: replit
 product_name: Replit
 record:
@@ -59,6 +59,8 @@ type: change
 # 3D model generation milestone
 
 **Replit** · 2025-04-04 · [[Themes/model-support|Model Support]] · Launch · [Official source](https://docs.replit.com/updates/2025/04/04/changelog) · from [[Releases/Replit/replit-2025-04-04-2025-04-04-fa12a476|Replit updates — 2025-04-04]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -85,7 +87,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

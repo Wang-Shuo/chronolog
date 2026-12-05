@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: c74f6887e882ef0e69dc19c79f80dd14e52efb98fce48cac233ccdd53f1ac716
+machine_hash: dd8a2f90c5ae5a901b7d9bf2c2a93b106ede23ab0d6232707c49e5edfcd04a89
 product: claude-code
 product_name: Claude Code
 record:
@@ -47,8 +47,8 @@ record:
   title: Improved the spinner status during long thinking
   type: change
 related_changes:
-- '[[Changes/Lovable/2026-09-10-see-what-is-inside-a-zip-before-lovable-uses-it|See
-  what is inside a ZIP before Lovable uses it]]'
+- '[[Changes/Dify/2026-09-10-6-context-window-changes-in-1-17-1|6 Context Window changes
+  in 1.17.1]]'
 - '[[Changes/Lovable/2026-09-11-preview-pdf-attachments-in-chat|Preview PDF attachments
   in chat]]'
 - '[[Changes/OpenClaw/2026-09-11-2-context-window-changes-in-v2026-9-4|2 Context Window
@@ -64,6 +64,8 @@ type: change
 # Improved the spinner status during long thinking
 
 **Claude Code** · 2026-09-14 · [[Themes/context-window|Context Window]] · [Official source](https://github.com/anthropics/claude-code/releases/tag/v2.1.271) · from [[Releases/Claude Code/claude-code-2026-09-14-v2-1-271-github-388664071-570fd44f|v2.1.271]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -99,7 +101,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

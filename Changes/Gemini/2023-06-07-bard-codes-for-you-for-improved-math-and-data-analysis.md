@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 36c712134171c74d3bef24038f8238595acc5dad6baa5ae19e3458e9ca6d59c6
+machine_hash: 826a370dfa4ec797ebbf464e50678301046afdef0836dfaddacd5b5d571cc0c9
 product: gemini
 product_name: Gemini
 record:
@@ -45,6 +45,12 @@ record:
   source_release: gemini-2023-06-07-2023-06-07-1d644377
   source_type: gemini_changelog
   theme: file-data
+  theme_review:
+    rationale: The archived excerpt supports this product/theme scope.
+    reviewed_on: '2026-11-10'
+    reviewer: Codex · archived-evidence semantic review
+    source_sha256: 1c16d228a3f89499ab54cc054f39e9b0fb2ba8083bd33c5306ecbdde0e1fb38d
+    theme: file-data
   title: Bard codes for you for improved math and data analysis
   type: change
 related_changes:
@@ -65,6 +71,8 @@ type: change
 # Bard codes for you for improved math and data analysis
 
 **Gemini** · 2023-06-07 · [[Themes/file-data|Files and Data]] · Launch · [Official source](https://gemini.google/us/release-notes/?hl=en) · from [[Releases/Gemini/gemini-2023-06-07-2023-06-07-1d644377|Gemini updates — 2023-06-07]]
+
+Theme classification reviewed: 2026-11-10 · Codex · archived-evidence semantic review. This is not a capability launch-date review.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -89,7 +97,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-in-document-export-there-s-a-field-where-the-user-can-add-the-number-of-seconds|Timecode offset]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-in-document-export-there-s-a-field-where-the-user-can-add-the-number-of-seconds|Timecode offset]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

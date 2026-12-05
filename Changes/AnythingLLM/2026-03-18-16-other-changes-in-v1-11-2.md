@@ -7,7 +7,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: e6e1873afe3846dbcd79a50a163e1e88eced26ccee5e2d029e29de597d09c541
+machine_hash: c50e7ea202b6e89f3d00e2d5a340fb38c75436a4de9bbe55bc76c2e679b64c2e
 product: anythingllm
 product_name: AnythingLLM
 record:
@@ -118,10 +118,10 @@ Source: https://github.com/Mintplex-Labs/anything-llm/releases/tag/v1.11.2
 ## Also in this release
 
 - [[Changes/AnythingLLM/2026-03-18-3-search-and-browsing-changes-in-v1-11-2|3 Search and Browsing changes in v1.11.2]] · Search and Browsing
-- [[Changes/AnythingLLM/2026-03-18-5-agent-mode-changes-in-v1-11-2|5 Agent Mode changes in v1.11.2]] · Agent Mode
 - [[Changes/AnythingLLM/2026-03-18-x-ability-to-select-the-provider-and-model-for-the-workspace-without-leaving-the|x Ability to select the provider and model for the workspace without leaving the page]] · Model Support
 - [[Changes/AnythingLLM/2026-03-18-feat-add-document-count-indicators-to-workspace-document-management-modal-by-ang|feat: Add document count indicators to workspace document management modal]] · Files and Data
 - [[Changes/AnythingLLM/2026-03-18-3-interface-experience-changes-in-v1-11-2|3 Interface Experience changes in v1.11.2]] · Interface Experience
+- [[Changes/AnythingLLM/2026-03-18-5-agent-mode-changes-in-v1-11-2|5 other changes in v1.11.2]] · Other changes
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->

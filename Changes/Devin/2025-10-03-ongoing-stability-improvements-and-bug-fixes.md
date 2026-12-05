@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 746c878110643faada82c6ecd2ac4b551bd82f9b584427b3664123fa6d3c4d78
+machine_hash: 4c528b65b3d0dcb5f452313b93f4d801bbf1eaa2b83350c4225b91e6e823040d
 product: devin
 product_name: Devin
 record:
@@ -41,10 +41,10 @@ record:
   title: Ongoing stability improvements and bug fixes
   type: change
 related_changes:
+- '[[Changes/Dify/2025-09-29-3-reliability-and-performance-changes-in-1-9-1|3 Reliability
+  and Performance changes in 1.9.1]]'
 - '[[Changes/Windsurf/2025-09-29-devin-features-in-windsurf-stability-improvements-and-a-brand-new-ui|Devin
   features in Windsurf, stability improvements, and a brand new UI]]'
-- '[[Changes/Z.ai API/2025-09-30-we-ve-launched-glm-4-6-the-flagship-coding-model-showcasing-enhanced-performance|We’ve
-  launched GLM-4.6, the flagship coding model, showcasing enhanced performance…]]'
 - '[[Changes/Gemini CLI/2025-10-01-2-reliability-and-performance-changes-in-v0-7-0|2
   Reliability and Performance changes in v0.7.0]]'
 source_release: '[[Releases/Devin/devin-2025-10-03-2025-10-03-65f6bedb|devin-2025-10-03-2025-10-03-65f6bedb]]'
@@ -58,6 +58,8 @@ type: change
 # Ongoing stability improvements and bug fixes
 
 **Devin** · 2025-10-03 · [[Themes/reliability-performance|Reliability and Performance]] · [Official source](https://docs.devin.ai/release-notes/2025) · from [[Releases/Devin/devin-2025-10-03-2025-10-03-65f6bedb|Devin updates — 2025-10-03]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -88,7 +90,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

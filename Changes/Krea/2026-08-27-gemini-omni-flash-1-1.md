@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: f05735e6bed840704e613b15924d291fae44062a34dab7a6c85580988dceff96
+machine_hash: e8b139ea10116bb37fbeb742b3252aecbb82022e3c1f6e4e99a3c73a50710927
 product: krea
 product_name: Krea
 record:
@@ -70,6 +70,8 @@ type: change
 # Gemini Omni Flash 1.1
 
 **Krea** · 2026-08-27 · [[Themes/model-support|Model Support]] · Launch · [Official source](https://www.krea.ai/docs/changelog) · from [[Releases/Krea/krea-2026-08-27-2026-08-27-minimax-h3-and-h3-max-gemini-omni-flash-1-1-and-a-wor-7350de0b|MiniMax H3 and H3 Max, Gemini Omni Flash 1.1, and a workspace usage API]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -99,7 +101,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 93167cbcfda1582c19308b00326a51a8bdc7076a466d9423c06fe41e3dfa7396
+machine_hash: 697a494c2312f173b52fe853937c71d28360d0229730a887fbd29a96f4a95c88
 product: google-antigravity
 product_name: Google Antigravity
 record:
@@ -75,6 +75,8 @@ type: change
 # 6 Interface Experience changes in HUB v2.7.1 — Reliability, Performance…
 
 **Google Antigravity** · 2026-08-11 · [[Themes/interface-experience|Interface Experience]] · Digest · [Official source](https://antigravity.google/releases?tab=hub&version=2.7.1) · from [[Releases/Google Antigravity/google-antigravity-2026-08-11-rel-hub-2-7-1-5a73fafb|HUB v2.7.1 — Reliability, Performance Gains, and User Experience Polish]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -114,7 +116,7 @@ Source: https://antigravity.google/releases?tab=hub&version=2.7.1
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 5b99191f84b6c2e4d3df7d35dc483435f20bd3b39a3230d9ee32e4c39718c557
+machine_hash: b4ed454418ea4c097f472b90686907775f071fb306edd83dff88c3846ce4e95c
 product: openhands
 product_name: OpenHands
 record:
@@ -48,9 +48,10 @@ record:
   title: 3 Enterprise and Administration changes in 1.9.0
   type: change
 related_changes:
-- '[[Changes/Devin/2026-07-01-acu-limit-audit-trail|ACU Limit Audit Trail]]'
 - '[[Changes/Lovable/2026-07-01-restrict-who-can-download-project-code|Restrict who
   can download project code]]'
+- '[[Changes/Microsoft 365 Copilot/2026-07-01-copilot-chat-in-outlook-expands-to-reason-over-inbox-calendar-and-enterprise-dat|Copilot
+  Chat in Outlook expands to reason over inbox, calendar, and enterprise data…]]'
 - '[[Changes/Lovable/2026-07-03-workspace-admins-and-owners-can-transfer-projects-again|Workspace
   admins and owners can transfer projects again]]'
 source_release: '[[Releases/OpenHands/openhands-2026-07-06-1-9-0-github-349633843-8010776a|openhands-2026-07-06-1-9-0-github-349633843-8010776a]]'
@@ -64,6 +65,8 @@ type: change
 # 3 Enterprise and Administration changes in 1.9.0
 
 **OpenHands** · 2026-07-06 · [[Themes/enterprise-admin|Enterprise and Administration]] · Digest · [Official source](https://github.com/OpenHands/OpenHands/releases/tag/1.9.0) · from [[Releases/OpenHands/openhands-2026-07-06-1-9-0-github-349633843-8010776a|1.9.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -105,7 +108,7 @@ Source: https://github.com/OpenHands/OpenHands/releases/tag/1.9.0
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
+- Earliest classified record in the tracked set (unreviewed): 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

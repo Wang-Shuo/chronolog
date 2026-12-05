@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: pricing
-machine_hash: 05e3d3cb62a4f43594c29893106f742cc470b7e808f9549c9fb4bd05ebfdf069
+machine_hash: a3514098d9568e6b3cc2f6009c5935217c72092091ae804a27f02fa7a955d3a3
 product: descript
 product_name: Descript
 record:
@@ -75,6 +75,8 @@ type: change
 # Sales Tax on Subscription and Transcription fees
 
 **Descript** · 2024-04-09 · [[Themes/pricing-model|Pricing Model]] · Pricing · [Official source](https://feedback.descript.com/changelog/release-version-87) · from [[Releases/Descript/descript-2024-04-09-6615bbdea13ff40ab331cf22-52433784|Release Version 87]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -99,7 +101,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

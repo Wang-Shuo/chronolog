@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: d90ba5407bd39d11002bb19f2ceae437a35b36835a3f59898f7ae4337cc865b4
+machine_hash: 81ece2a811a19d684bcd568e8d80a2326638f188a9bcbfa1525d2162f269617d
 product: ollama
 product_name: Ollama
 record:
@@ -62,6 +62,8 @@ type: change
 # New `ollama launch` command for Claude Code, Codex, OpenCode, and Droid
 
 **Ollama** · 2026-01-21 · [[Themes/developer-workflow|Developer Workflow]] · [Official source](https://github.com/ollama/ollama/releases/tag/v0.15.0) · from [[Releases/Ollama/ollama-2026-01-21-v0-15-0-github-278806936-5a0f1601|v0.15.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -88,7 +90,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
+- Earliest classified record in the tracked set (unreviewed): 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

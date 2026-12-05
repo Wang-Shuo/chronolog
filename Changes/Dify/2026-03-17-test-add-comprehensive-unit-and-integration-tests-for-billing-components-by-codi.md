@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: pricing
-machine_hash: 1a06d7ddf4b88ddef82e71116ff85337b23846ba5881f54a3a2fdca517ac23f4
+machine_hash: bd606ce6419b14d4c7e7bd5565269481eb065cc32ca8f7bf76d6fc7b431bd4cd
 product: dify
 product_name: Dify
 record:
@@ -71,6 +71,8 @@ type: change
 # test: add comprehensive unit and integration tests for billing components
 
 **Dify** · 2026-03-17 · [[Themes/pricing-model|Pricing Model]] · Pricing · [Official source](https://github.com/langgenius/dify/releases/tag/1.13.1) · from [[Releases/Dify/dify-2026-03-17-1-13-1-github-297876307-84187197|v1.13.1]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -110,7 +112,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: bfb7a7795144e9dc95b0ef21eeb3b45d3b267ca54019a1e5496989aae4e61337
+machine_hash: 248011c357d67ae1dd6e522d4027b13ab5c9f942b0ca69606c2e8c007f674732
 product: gamma
 product_name: Gamma
 record:
@@ -58,6 +58,8 @@ type: change
 # Browse your entire workspace’s images while editing any gamma
 
 **Gamma** · 2024-10-23 · [[Themes/search-browsing|Search and Browsing]] · [Official source](https://ideas.gamma.app/changelog/ai-images-dashboard) · from [[Releases/Gamma/gamma-2024-10-23-67193a9920732f7ead00385b-f74bea0c|AI images dashboard]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -84,7 +86,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-05-28 · Descript · [[Changes/Descript/2020-05-28-added-ability-to-batch-delete-ignore-search-results|Added ability to batch delete/ignore search results]]
+- Earliest classified record in the tracked set (unreviewed): 2020-05-28 · Descript · [[Changes/Descript/2020-05-28-added-ability-to-batch-delete-ignore-search-results|Added ability to batch delete/ignore search results]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

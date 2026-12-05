@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: a90ff4cb1e1962789c2b95155dc16cd152fe972d11ef4da61c101874e30355e9
+machine_hash: 38a2fa86513d405ef8666fe3fc001109fbd4d0fe1d9ff227c26986c7b1f60ba5
 product: synthesia
 product_name: Synthesia
 record:
@@ -58,6 +58,8 @@ type: change
 # Design any scene with Layouts
 
 **Synthesia** · 2026-09-02 · [[Themes/editor-experience|Editor Experience]] · [Official source](https://www.synthesia.io/updates/build-better-videos-with-layouts) · from [[Releases/Synthesia/synthesia-2026-09-02-https-www-synthesia-io-updates-build-better-videos-with-layouts-31f77a90|Build better videos with Layouts]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -80,7 +82,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

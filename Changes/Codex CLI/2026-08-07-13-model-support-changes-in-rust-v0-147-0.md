@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 85ef8ec80c595e30af4bd3e5da2e8deef22dae82530d80203f09e67e27aa9530
+machine_hash: 5926e98ac00e36a62977109417904f06bda0cd2de263e826e5e77f2bb6e025f8
 product: codex-cli
 product_name: Codex CLI
 record:
@@ -66,12 +66,12 @@ record:
   title: 13 Model Support changes in rust-v0.147.0
   type: change
 related_changes:
-- '[[Changes/Lovable/2026-08-06-show-the-ai-s-thinking-in-your-app|Show the AI''s
-  thinking in your app]]'
+- '[[Changes/Cline/2026-08-06-2-model-support-changes-in-v4-1-6|2 Model Support changes
+  in v4.1.6]]'
+- '[[Changes/Kimi Code/2026-08-06-2-model-support-changes-in-kimi-code-0-34-0|2 Model
+  Support changes in Kimi Code 0.34.0]]'
 - '[[Changes/Superwhisper/2026-08-06-introducing-the-s1-family-of-models|Introducing
   the S1 family of models]]'
-- '[[Changes/Claude Code/2026-08-07-changed-the-bash-tool-description-to-always-note-that-command-output-is-displaye|Changed
-  the Bash tool description to always note that command output is displayed…]]'
 source_release: '[[Releases/Codex CLI/codex-cli-2026-08-07-rust-v0-147-0-github-366471016-f6cfdee2|codex-cli-2026-08-07-rust-v0-147-0-github-366471016-f6cfdee2]]'
 source_type: github_releases
 theme: model-support
@@ -83,6 +83,8 @@ type: change
 # 13 Model Support changes in rust-v0.147.0
 
 **Codex CLI** · 2026-08-07 · [[Themes/model-support|Model Support]] · Digest · [Official source](https://github.com/openai/codex/releases/tag/rust-v0.147.0) · from [[Releases/Codex CLI/codex-cli-2026-08-07-rust-v0-147-0-github-366471016-f6cfdee2|0.147.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -140,14 +142,14 @@ Source: https://github.com/openai/codex/releases/tag/rust-v0.147.0
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Model Support
 
-- Earlier: 2026-08-07 · Claude Code · [[Changes/Claude Code/2026-08-07-changed-the-bash-tool-description-to-always-note-that-command-output-is-displaye|Changed the Bash tool description to always note that command output is displayed…]]
+- Earlier: 2026-08-06 · Superwhisper · [[Changes/Superwhisper/2026-08-06-introducing-the-s1-family-of-models|Introducing the S1 family of models]]
 - Later: 2026-08-07 · Lovable · [[Changes/Lovable/2026-08-07-reworked-ai-model-training-settings|Reworked AI model training settings]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: policy
-machine_hash: d0e99ae4c225e743100299e508d24425e3d22ffa909a649733d1970905d45c86
+machine_hash: e87f463342176ccb8b2dbac33f46be7802c8349b982b2561b19255b8918abd2d
 product: gemini
 product_name: Gemini
 record:
@@ -80,6 +80,8 @@ type: change
 # Get more from the Gemini app with the Google AI Pro subscription
 
 **Gemini** · 2025-05-20 · [[Themes/pricing-model|Pricing Model]] · Policy · [Official source](https://gemini.google/us/release-notes/?hl=en) · from [[Releases/Gemini/gemini-2025-05-20-2025-05-20-3970ada9|Gemini updates — 2025-05-20]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -113,7 +115,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

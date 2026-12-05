@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: bb9162ec0c3cd743dd54371dd01811d5835a84946f35e69de776049b25bb37ac
+machine_hash: 5d81dbbac6a86827473d96ee4cee2368ffe58fb099b3255c05b6ae93c61d4a87
 product: gamma
 product_name: Gamma
 record:
@@ -55,6 +55,7 @@ related_changes:
   new slash command menu letting you type…]]'
 source_release: '[[Releases/Gamma/gamma-2025-04-22-68081f3cfdfa187527f6fc64-1273b537|gamma-2025-04-22-68081f3cfdfa187527f6fc64-1273b537]]'
 source_type: gamma_changelog
+superseded: true
 theme: interface-experience
 title: Just right-click from the filmstrip or tap the ... menu on a card and choose…
 type: change

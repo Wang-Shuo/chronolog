@@ -1,0 +1,68 @@
+[
+  {
+    "index": 209,
+    "proposed_theme": "apps-integrations",
+    "status": "clear",
+    "reason": "The MCP implementation adds protocol-extension compatibility for CIMD."
+  },
+  {
+    "index": 210,
+    "proposed_theme": "editor-experience",
+    "status": "needs-independent-adjudication",
+    "reason": "Tab may name Windsurfs completion feature or interface tabs; the terse fixes heading does not identify the changed behavior."
+  },
+  {
+    "index": 211,
+    "proposed_theme": "artifact-creation",
+    "status": "clear",
+    "reason": "The builder can implement model-thinking summaries inside the generated apps AI features; this is a generated-app capability, not the builders own interface."
+  },
+  {
+    "index": 212,
+    "proposed_theme": "model-support",
+    "status": "clear",
+    "reason": "The named Krea 3 model is selectable in the ChatGPT integration; the integration is the delivery context."
+  },
+  {
+    "index": 213,
+    "proposed_theme": "interface-experience",
+    "status": "clear",
+    "reason": "A new avatar-menu control changes light/dark interface themes."
+  },
+  {
+    "index": 214,
+    "proposed_theme": "interface-experience",
+    "status": "clear",
+    "reason": "A model-switch info card displays descriptive information without changing model availability."
+  },
+  {
+    "index": 215,
+    "proposed_theme": "apps-integrations",
+    "status": "clear",
+    "reason": "The Jupyter plugin changes its default enabled state in the CLI runtime."
+  },
+  {
+    "index": 216,
+    "proposed_theme": "file-data",
+    "status": "clear",
+    "reason": "Unused stored files can be cleaned up to reclaim space; administrators are the users of the storage feature."
+  },
+  {
+    "index": 217,
+    "proposed_theme": "agent-mode",
+    "status": "clear",
+    "reason": "The new application provides a proactive agent experience; paid plans are access context."
+  },
+  {
+    "index": 218,
+    "proposed_theme": "pricing-model",
+    "status": "clear",
+    "reason": "Purchasing the paid subscription becomes available internationally."
+  },
+  {
+    "index": 219,
+    "proposed_theme": "safety-privacy",
+    "status": "clear",
+    "reason": "Strict mode expands the paths requiring explicit consent before agent access."
+  }
+]

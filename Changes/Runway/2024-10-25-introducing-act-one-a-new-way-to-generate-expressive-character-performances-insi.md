@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 0cce40ac244aea032f7132d066b556636bf5b3db0d3ebe802744c3d857f7688b
+machine_hash: 1965348214e5fd7ca230b4eedd8ad763ccc906fb92390ef6f7ce12d6ee8f0060
 product: runway
 product_name: Runway
 record:
@@ -68,6 +68,8 @@ type: change
 # Act-One in Gen-3 Alpha
 
 **Runway** · 2024-10-25 · [[Themes/multimodal|Multimodal Input]] · Launch · [Official source](https://runway.com/changelog) · from [[Releases/Runway/runway-2024-10-25-2024-10-25-act-one-in-gen-3-alpha-c5f9d741|Act-One in Gen-3 Alpha]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -90,7 +92,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

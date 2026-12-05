@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 4d30add19378e92918d7fc1ca1231f1bc977b72742956772ef9555289f610da5
+machine_hash: 6f1a0d96b472ee59c3b37ad2109982dd725ed102f3ef71b9ddba0a60b20d9268
 product: v0
 product_name: v0
 record:
@@ -61,6 +61,8 @@ type: change
 # Added docs for the project sandbox , terminal commands , and permission modes
 
 **v0** · 2026-05-15 · [[Themes/safety-privacy|Safety and Privacy]] · [Official source](https://v0.app/changelog#2026-05-15) · from [[Releases/v0/v0-2026-05-15-2026-05-15-d142aa2e|Claude Opus 4.7 Fast, agent browser screenshots, and more]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -93,7 +95,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

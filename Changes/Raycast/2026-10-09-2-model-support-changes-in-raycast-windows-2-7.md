@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 32ee65730ae958ad9837a3ee3edc65d6083a0ae9bbffa2ddd455527d5c479d97
+machine_hash: a0c3fefa1549a1313867022329e6c791abc8c1195ff3b6c364d6341143409f5b
 product: raycast
 product_name: Raycast
 record:
@@ -62,6 +62,8 @@ type: change
 # 2 Model Support changes in Raycast windows 2.7
 
 **Raycast** · 2026-10-09 · [[Themes/model-support|Model Support]] · Digest · [Official source](https://www.raycast.com/changelog/windows/2-7) · from [[Releases/Raycast/raycast-2026-10-09-windows-2-7-96930609|Raycast windows 2.7]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -78,7 +80,7 @@ Source: https://www.raycast.com/changelog/windows/2-7
 ## Also in this release
 
 - [[Changes/Raycast/2026-10-09-4-developer-workflow-changes-in-raycast-windows-2-7|4 Developer Workflow changes in Raycast windows 2.7]] · Developer Workflow
-- [[Changes/Raycast/2026-10-09-file-search-improved-cpu-and-memory-utilization-file-search-should-now-use-rough|File Search : Improved CPU and memory utilization]] · Memory and Personalization
+- [[Changes/Raycast/2026-10-09-file-search-improved-cpu-and-memory-utilization-file-search-should-now-use-rough|File Search : Improved CPU and memory utilization]] · Reliability and Performance
 - [[Changes/Raycast/2026-10-09-2-automation-and-scheduling-changes-in-raycast-windows-2-7|2 Automation and Scheduling changes in Raycast windows 2.7]] · Automation and Scheduling
 - [[Changes/Raycast/2026-10-09-custom-ai-providers-you-can-now-give-custom-provider-models-raycast-s-web-search|Custom AI Providers]] · Search and Browsing
 - [[Changes/Raycast/2026-10-09-2-apps-and-integrations-changes-in-raycast-windows-2-7|2 Apps and Integrations changes in Raycast windows 2.7]] · Apps and Integrations
@@ -100,7 +102,7 @@ Source: https://www.raycast.com/changelog/windows/2-7
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

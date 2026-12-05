@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 82beff2a0010c0d5f465a5c6c9b8a32bcc6abe787c21d99eba66495f8e1f6785
+machine_hash: aa1600ce587823416e031244f0299e25eeb152718cf00e08cd060cfaf0ace018
 product: google-antigravity
 product_name: Google Antigravity
 record:
@@ -46,7 +46,7 @@ record:
     time…
   type: change
 related_changes:
-- '[[Changes/Devin/2026-10-07-command-palette-refinements|Command Palette Refinements]]'
+- '[[Changes/Devin/2026-10-07-microsoft-teams|Microsoft Teams]]'
 - '[[Changes/Devin/2026-10-07-notification-inbox|Notification Inbox]]'
 - '[[Changes/Devin/2026-10-07-sidebar-polish|Sidebar Polish]]'
 source_release: '[[Releases/Google Antigravity/google-antigravity-2026-10-07-rel-hub-2-21-1-b2504405|google-antigravity-2026-10-07-rel-hub-2-21-1-b2504405]]'
@@ -61,6 +61,8 @@ type: change
 # Archived conversations in the sidebar now keep their status and last-updated time…
 
 **Google Antigravity** · 2026-10-07 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://antigravity.google/releases?tab=hub&version=2.21.1) · from [[Releases/Google Antigravity/google-antigravity-2026-10-07-rel-hub-2-21-1-b2504405|HUB v2.21.1 — Advanced Search, Automations, and grouped agent actions]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -91,7 +93,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

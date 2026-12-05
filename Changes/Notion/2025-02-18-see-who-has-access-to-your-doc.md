@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: beaf3b253fd44c8c197f7bf97e55a1352c02df11470feea6a3ce4a0aca692d51
+machine_hash: 2a1256468fec41fc63565888c3372952a77684640013f13f0854ac9ceb39d2e3
 product: notion
 product_name: Notion
 record:
@@ -44,9 +44,10 @@ record:
   title: "See who has access to your doc \U0001F440"
   type: change
 related_changes:
-- '[[Changes/Descript/2025-02-11-smart-transitions|Smart Transitions]]'
 - '[[Changes/AnythingLLM/2025-02-18-chore-onboarding-language-translations-by-timothycarambat-in-https-github-com-mi|CHORE
   Onboarding language translations]]'
+- '[[Changes/LM Studio/2025-02-18-new-runtime-cmd-ctrl-shift-r-page-ui|New: Runtime
+  (cmd/ctrl + shift + R) page UI]]'
 - '[[Changes/LM Studio/2025-02-18-turn-on-in-chat-sidebar|Turn on in chat sidebar]]'
 source_release: '[[Releases/Notion/notion-2025-02-18-https-www-notion-com-releases-2025-02-18-f4276bfc|notion-2025-02-18-https-www-notion-com-releases-2025-02-18-f4276bfc]]'
 source_type: notion_changelog
@@ -59,6 +60,8 @@ type: change
 # See who has access to your doc 👀
 
 **Notion** · 2025-02-18 · [[Themes/interface-experience|Interface Experience]] · Launch · [Official source](https://www.notion.com/releases/2025-02-18) · from [[Releases/Notion/notion-2025-02-18-https-www-notion-com-releases-2025-02-18-f4276bfc|Notion 2.48: Set up Notion in one click, Calendar updates, and more]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,7 +89,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

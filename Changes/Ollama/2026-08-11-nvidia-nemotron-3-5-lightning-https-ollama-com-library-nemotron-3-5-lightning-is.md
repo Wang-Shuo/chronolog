@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: change
-machine_hash: f3f037775a5314657377b002322e09de2e691849cb6c071fe01a171a1a624455
+machine_hash: f99f809a0af0bfd18d3e5007393a8dd13af977760f87726f94c091e06a7811dc
 product: ollama
 product_name: Ollama
 record:
@@ -80,6 +80,8 @@ type: change
 # [NVIDIA Nemotron 3.5 Lightning](https://ollama.com/library/nemotron-3.5-lightning)…
 
 **Ollama** · 2026-08-11 · [[Themes/agent-mode|Agent Mode]] · [Official source](https://github.com/ollama/ollama/releases/tag/v0.32.9) · from [[Releases/Ollama/ollama-2026-08-11-v0-32-9-github-368563479-b7bcf66d|v0.32.9]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -104,7 +106,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

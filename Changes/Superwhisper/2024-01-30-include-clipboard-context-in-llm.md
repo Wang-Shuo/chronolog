@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 4b7147b8bf10a3bd395d073b05b757d5176dd5140c23944111181953e50e0ffb
+machine_hash: d50dc27b2006a3f605e2267f7278af87acf9c55ad1e6c78bae287f83db316b0e
 product: superwhisper
 product_name: Superwhisper
 record:
@@ -68,6 +68,8 @@ type: change
 # Include clipboard context in LLM
 
 **Superwhisper** · 2024-01-30 · [[Themes/context-window|Context Window]] · [Official source](https://superwhisper.com/changelog?platform=macos) · from [[Releases/Superwhisper/superwhisper-2024-01-30-macos-1-25-0-419795f0|Superwhisper macOS 1.25.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -92,7 +94,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

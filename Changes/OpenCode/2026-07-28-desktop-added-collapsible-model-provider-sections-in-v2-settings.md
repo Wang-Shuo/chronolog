@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 1b56b00ee4102cb0451cec3a3299bc72d6212e7c61c1002ac2d244e5d063e8d6
+machine_hash: b9a9fd19deca831cf9bd6da593f8bee36aced131c00d6ac8ca4061f3e78d43a0
 product: opencode
 product_name: OpenCode
 record:
@@ -60,6 +60,8 @@ type: change
 # Desktop Added collapsible model provider sections in V2 settings
 
 **OpenCode** · 2026-07-28 · [[Themes/model-support|Model Support]] · [Official source](https://opencode.ai/changelog/v1.18.9) · from [[Releases/OpenCode/opencode-2026-07-28-v1-18-9-f4bf375e|v1.18.9]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,7 +88,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -1,0 +1,5 @@
+{
+  "exit_code": -15,
+  "watchdog_stop": "no progress heartbeat within fixed timeout",
+  "elapsed_s": 123.876
+}

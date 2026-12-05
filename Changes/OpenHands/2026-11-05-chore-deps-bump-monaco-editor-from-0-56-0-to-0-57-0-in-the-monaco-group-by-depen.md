@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 176501e9f1c105bdac80986f3ab0cc6ed82361b06fa568b236fbf8c06ddf1112
+machine_hash: 32a27c0f9db1adc90e626bfedadbea3e179c3d450a3a6758dde1be6fb4c74c99
 product: openhands
 product_name: OpenHands
 record:
@@ -58,6 +58,8 @@ type: change
 # chore(deps): bump monaco-editor from 0.56.0 to 0.57.0 in the monaco group…
 
 **OpenHands** · 2026-11-05 · [[Themes/editor-experience|Editor Experience]] · [Official source](https://github.com/OpenHands/OpenHands/releases/tag/v1.36.0) · from [[Releases/OpenHands/openhands-2026-11-05-v1-36-0-github-435773936-3d3cf53c|v1.36.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,7 +88,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

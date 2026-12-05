@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 5e14ce530c3189a5954ee3cb8e0feac5484063670225312ae269aee9eced98d9
+machine_hash: a92f5284e7c2395e3e0e3cecf927ee63e4942cea8d2508395074a8d43c77fe6d
 product: v0
 product_name: v0
 record:
@@ -74,6 +74,8 @@ type: change
 # What counts towards ChatGPT usage?
 
 **v0** · 2026-09-29 · [[Themes/model-support|Model Support]] · Launch · [Official source](https://v0.app/changelog#2026-09-29-chatgpt-subscription) · from [[Releases/v0/v0-2026-09-29-2026-09-29-chatgpt-subscription-674fbcd7|Use your ChatGPT subscription in v0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -113,7 +115,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

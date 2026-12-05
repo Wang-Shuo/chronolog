@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: d4397bc5d6b30cfa5536434532d799ee4a726ebadaed8b5032ca29a6fefa415c
+machine_hash: ca7bb918a915c3b21c6d9e4debd24f24b6fd0ce6eb32e559cdb24d4c77cfa7d9
 product: claude
 product_name: Claude
 record:
@@ -65,6 +65,8 @@ type: change
 # Location, maps, and calendar access on Claude for iOS and Android
 
 **Claude** · 2025-09-03 · [[Themes/mobile-desktop|Mobile and Desktop]] · Launch · [Official source](https://support.claude.com/en/articles/12138966-release-notes#h_08862df576) · from [[Releases/Claude/claude-2025-09-03-2025-09-03-7630fd88|Claude updates — 2025-09-03]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -91,7 +93,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

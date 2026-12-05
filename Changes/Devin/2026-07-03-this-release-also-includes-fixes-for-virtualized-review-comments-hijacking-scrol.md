@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: caf043f9237e4221a7f25ed54b85b7beb68c2b0e251a7c6cc566231d8916610f
+machine_hash: 6a1792bdaf148c3be81a0284dee3650dfb6da29bb7720651ff297ac78a672823
 product: devin
 product_name: Devin
 record:
@@ -68,6 +68,8 @@ type: change
 # This release also includes fixes for virtualized Review comments hijacking scroll…
 
 **Devin** · 2026-07-03 · [[Themes/developer-workflow|Developer Workflow]] · [Official source](https://docs.devin.ai/release-notes/2026) · from [[Releases/Devin/devin-2026-07-03-2026-07-03-1318c060|Devin updates — 2026-07-03]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -101,7 +103,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
+- Earliest classified record in the tracked set (unreviewed): 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

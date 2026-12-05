@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 515eace7be5c98c9f2a5f94aebe3e71354167ffe7148628a8301b4d1a055d6f6
+machine_hash: 18108f7754dd6ea0eb31a267a002ee123262ced81a1983bd4ce7edd9aba3339b
 product: gamma
 product_name: Gamma
 record:
@@ -61,6 +61,8 @@ type: change
 # Export fixes across the board
 
 **Gamma** · 2026-05-29 · [[Themes/presentation-creation|Presentation Creation]] · Launch · [Official source](https://ideas.gamma.app/changelog/whats-new-in-gamma-may-29) · from [[Releases/Gamma/gamma-2026-05-29-6a0c9b3c7fd2e7ae2339a213-8ddc732b|What's New in Gamma  /  May 29]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,7 +88,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2021-07-09 · Synthesia · [[Changes/Synthesia/2021-07-09-you-can-now-import-powerpoint-presentations-and-turn-them-into-engaging-videos|Import PowerPoint presentations]]
+- Earliest classified record in the tracked set (unreviewed): 2021-07-09 · Synthesia · [[Changes/Synthesia/2021-07-09-you-can-now-import-powerpoint-presentations-and-turn-them-into-engaging-videos|Import PowerPoint presentations]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

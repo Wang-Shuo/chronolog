@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: f1fed393639230c3074b279b45f9ddee2c5a7606e77b5a30d749c5182ef3d781
+machine_hash: 7c15ffd686ab149f2908095bfabbb7bd7a76b03f24b4f7115baee4454fb62397
 product: heygen
 product_name: HeyGen
 record:
@@ -61,6 +61,8 @@ type: change
 # Weekly Avatar drops
 
 **HeyGen** · 2025-12-01 · [[Themes/editor-experience|Editor Experience]] · [Official source](https://heygen.noticeable.news/publications/weekly-avatar-drops) · from [[Releases/HeyGen/heygen-2025-12-01-https-heygen-noticeable-news-publications-weekly-avatar-drops-0d1f1e79|Weekly Avatar drops]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -85,7 +87,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -1,30 +1,20 @@
 ---
 card_id: gemini-cli-2025-07-19-b4f430
 date: '2025-07-19'
-description: 'Gemini CLI · 2025-07-19 · Context Window: 2 changes in Release v0.1.13
+description: 'Gemini CLI · 2025-07-19 · Other changes: 2 changes in Release v0.1.13
   — bug(ux): update context percentage when /clear command is run by @nsalerni in…'
-diffusion:
-  first_in_tracked: '[[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click
-    to select a range]]'
-  inference: No adoption, equivalence, or causation claim.
-  lag_days: 2131
-  relation: same-theme-chronology
-  role: later-observed
-  scope: tracked-products-only
-  theme: context-window
-  tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 7a25b63a6aafa4a60fbfff6b6a87a26c10874681e57b08db589701932b465a08
+machine_hash: fefb0a21ffbfe8d0a3a6283846a65b4b9d0e00a1a316271194527f62d830dc94
 product: gemini-cli
 product_name: Gemini CLI
 record:
   card_id: gemini-cli-2025-07-19-b4f430
   comparison: ''
   date: '2025-07-19'
-  description: 'Gemini CLI — Release v0.1.13: 2 Context Window changes'
+  description: 'Gemini CLI — Release v0.1.13: 2 other changes'
   evidence:
   - quote: 'bug(ux): update context percentage when /clear command is run by @nsalerni
       in https://github.com/google-gemini/gemini-cli/pull/4162'
@@ -40,26 +30,22 @@ record:
   slug: 2-context-window-changes-in-v0-1-13
   source_release: gemini-cli-2025-07-19-v0-1-13-github-233708271-319aa8dd
   source_type: github_releases
-  theme: context-window
-  title: 2 Context Window changes in v0.1.13
+  theme: uncategorized
+  theme_resolution: semantic-boundary-review-v1
+  theme_review_reason: semantic boundary requires source-context review
+  title: 2 other changes in v0.1.13
   type: change
-related_changes:
-- '[[Changes/Gemini/2025-07-15-stay-on-top-of-your-work-with-productivity-planner-gem|Stay
-  on Top of Your Work with Productivity Planner Gem]]'
-- '[[Changes/Windsurf/2025-07-17-mentioning-conversations|mentioning conversations]]'
-- '[[Changes/Ollama/2025-07-18-ollama-ps-will-now-show-the-context-length-of-loaded-models|ollama
-  ps will now show the context length of loaded models]]'
 source_release: '[[Releases/Gemini CLI/gemini-cli-2025-07-19-v0-1-13-github-233708271-319aa8dd|gemini-cli-2025-07-19-v0-1-13-github-233708271-319aa8dd]]'
 source_type: github_releases
-theme: context-window
-title: 2 Context Window changes in v0.1.13
+theme: uncategorized
+title: 2 other changes in v0.1.13
 type: change
 ---
 
 <!-- chronolog:begin region="header" -->
-# 2 Context Window changes in v0.1.13
+# 2 other changes in v0.1.13
 
-**Gemini CLI** · 2025-07-19 · [[Themes/context-window|Context Window]] · Digest · [Official source](https://github.com/google-gemini/gemini-cli/releases/tag/v0.1.13) · from [[Releases/Gemini CLI/gemini-cli-2025-07-19-v0-1-13-github-233708271-319aa8dd|Release v0.1.13]]
+**Gemini CLI** · 2025-07-19 · Other changes · Digest · [Official source](https://github.com/google-gemini/gemini-cli/releases/tag/v0.1.13) · from [[Releases/Gemini CLI/gemini-cli-2025-07-19-v0-1-13-github-233708271-319aa8dd|Release v0.1.13]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -89,16 +75,11 @@ Source: https://github.com/google-gemini/gemini-cli/releases/tag/v0.1.13
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Context Window
 
-- Earlier: 2025-07-18 · Ollama · [[Changes/Ollama/2025-07-18-ollama-ps-will-now-show-the-context-length-of-loaded-models|ollama ps will now show the context length of loaded models]]
-- Later: 2025-07-19 · Open WebUI · [[Changes/Open WebUI/2025-07-19-chat-preview-in-search-when-searching-chats-instantly-preview-results-in-context|🔎 Chat Preview in Search]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
-## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

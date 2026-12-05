@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: policy
-machine_hash: 7fd3d96744375706a99b4990c22f3e31d381359c5e30505cdef8d26eaea3c8d5
+machine_hash: e9fa44a986d1d3a648ae653bc15e9acc06db27a1dfa54b56f63fddb485d80021
 product: descript
 product_name: Descript
 record:
@@ -54,8 +54,8 @@ record:
     Microsoft…'
   type: change
 related_changes:
-- '[[Changes/Raycast/2022-06-29-you-can-now-opt-in-to-create-a-quicklink-even-faster-as-we-automatically-fill-th|Opt-in
-  to create a Quicklink even faster as we automatically fill the form based…]]'
+- '[[Changes/Notion/2022-08-11-improved-reliability-of-sign-in-with-apple-on-ios|Improved
+  reliability of Sign in with Apple on iOS]]'
 - '[[Changes/Notion/2022-08-11-lots-of-performance-reliability-improvements-across-the-ios-android-apps|Lots
   of performance & reliability improvements across the iOS & Android apps]]'
 - '[[Changes/Raycast/2022-09-28-improved-calculator|Improved Calculator]]'
@@ -70,6 +70,8 @@ type: change
 # **Note:** Windows 7 reached "end of life" status (EOL / unsupported) by Microsoft…
 
 **Descript** · 2022-11-12 · [[Themes/reliability-performance|Reliability and Performance]] · Policy · [Official source](https://feedback.descript.com/changelog/patch-release-5114-windows-only) · from [[Releases/Descript/descript-2022-11-12-6390ca224a4a0d64fa5651b3-44453883|Patch release 51.1.4 (Windows only)]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -94,7 +96,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

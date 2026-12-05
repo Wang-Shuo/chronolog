@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: policy
-machine_hash: af56f6958bd8698e510d5aaa66e0ef2999af392015de2b42c37eaea156f7a98b
+machine_hash: 38feb7ce94d5afc51df26a575b380b2d043356bca45726333f57ee0df112e50c
 product: devin
 product_name: Devin
 record:
@@ -79,6 +79,8 @@ type: change
 # Numerous smaller fixes and polish, including sidebar collapse state persistence…
 
 **Devin** · 2026-04-08 · [[Themes/pricing-model|Pricing Model]] · Policy · [Official source](https://docs.devin.ai/release-notes/2026) · from [[Releases/Devin/devin-2026-04-08-2026-04-08-3dc09012|Devin updates — 2026-04-08]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -115,7 +117,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: pricing
-machine_hash: c76171d2c77cc0ad04d8b3e452746092c59e225a50c2ef351854dce00909f5e4
+machine_hash: e694a4d0bdb7b3d9386e8c74c1056101725da964beab637dc1fde4cb0c09326b
 product: v0
 product_name: v0
 record:
@@ -62,6 +62,8 @@ type: change
 # Added low-credits warning and auto-recharge opt-in to improve out-of-credits flow
 
 **v0** · 2026-03-04 · [[Themes/pricing-model|Pricing Model]] · Pricing · [Official source](https://v0.app/changelog#2026-03-04) · from [[Releases/v0/v0-2026-03-04-2026-03-04-a91c7249|Bug fixes and improvements for Mar 4th]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -89,7 +91,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

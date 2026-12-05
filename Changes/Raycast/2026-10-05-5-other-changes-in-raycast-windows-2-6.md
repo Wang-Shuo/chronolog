@@ -7,7 +7,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 77a0d09ddb61785311e62cefbf7918a2f3c618797d56c5b1fa56dc2f59b0111b
+machine_hash: b8209d24539dc5c51941f41dd308c5fd032f3f36920dab694af4b9bdcd6e129f
 product: raycast
 product_name: Raycast
 record:
@@ -78,7 +78,7 @@ Source: https://www.raycast.com/changelog/windows/2-6
 - [[Changes/Raycast/2026-10-05-2-voice-and-audio-changes-in-raycast-windows-2-6|2 Voice and Audio changes in Raycast windows 2.6]] · Voice and Audio
 - [[Changes/Raycast/2026-10-05-we-made-several-memory-and-performance-improvements-raycast-s-host-process-now-u|We made several memory and performance improvements]] · Reliability and Performance
 - [[Changes/Raycast/2026-10-05-ai-permissions-reduced-approval-interruptions-for-routine-git-and-github-workflo|AI Permissions : Reduced approval interruptions for routine Git and GitHub…]] · Developer Workflow
-- [[Changes/Raycast/2026-10-05-file-search-the-file-indexer-uses-about-60-less-memory-when-it-updates-its-index-ee1d12|File Search : The file indexer uses about 60% less memory when it updates its index]] · Memory and Personalization
+- [[Changes/Raycast/2026-10-05-file-search-the-file-indexer-uses-about-60-less-memory-when-it-updates-its-index-ee1d12|File Search : The file indexer uses about 60% less memory when it updates its index]] · Reliability and Performance
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->

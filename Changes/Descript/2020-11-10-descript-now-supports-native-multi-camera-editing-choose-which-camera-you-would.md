@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: c306037bf42ce63db4493716f20e507eaa3e1329a2efa241ec2e651623d5c6f6
+machine_hash: bac08466e0301fc489f757bf60050f271657256f96d56958f02de75f1630e710
 product: descript
 product_name: Descript
 record:
@@ -58,6 +58,8 @@ type: change
 # Multicam Editing
 
 **Descript** · 2020-11-10 · [[Themes/multimodal|Multimodal Input]] · [Official source](https://feedback.descript.com/changelog/multicam-editing) · from [[Releases/Descript/descript-2020-11-10-5faaca49f13a23377e8c2621-b3024e29|Multicam Editing]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -80,7 +82,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

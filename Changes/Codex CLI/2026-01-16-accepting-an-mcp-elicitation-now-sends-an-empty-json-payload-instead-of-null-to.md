@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 4cbcb413cb6c54e01f9b48c6c9d57b9e205c9391f5ab9e4e0af640cf7582bf68
+machine_hash: 71dc3e302f2c06eba366cf82d848acb04e7a945584fdbef34836221611c04018
 product: codex-cli
 product_name: Codex CLI
 record:
@@ -39,6 +39,12 @@ record:
   source_release: codex-cli-2026-01-16-rust-v0-86-0-github-277242575-5861dc84
   source_type: github_releases
   theme: apps-integrations
+  theme_review:
+    rationale: An MCP protocol response payload is an integration compatibility change.
+    reviewed_on: '2026-11-10'
+    reviewer: Codex · archived-evidence semantic review
+    source_sha256: 4bda0b6980c0108780a7584b37478e155b5674e0f2fa45d20588d1b197c8ac47
+    theme: apps-integrations
   title: Accepting an MCP elicitation now sends an empty JSON payload instead of null…
   type: change
 related_changes:
@@ -59,6 +65,8 @@ type: change
 # Accepting an MCP elicitation now sends an empty JSON payload instead of null…
 
 **Codex CLI** · 2026-01-16 · [[Themes/apps-integrations|Apps and Integrations]] · [Official source](https://github.com/openai/codex/releases/tag/rust-v0.86.0) · from [[Releases/Codex CLI/codex-cli-2026-01-16-rust-v0-86-0-github-277242575-5861dc84|0.86.0]]
+
+Theme classification reviewed: 2026-11-10 · Codex · archived-evidence semantic review. This is not a capability launch-date review.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -85,7 +93,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

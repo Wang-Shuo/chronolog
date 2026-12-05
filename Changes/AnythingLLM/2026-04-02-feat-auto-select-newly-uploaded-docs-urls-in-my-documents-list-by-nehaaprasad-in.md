@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: cbe3e865fe387d51ebba545625df4ea0bbfa54b04ac2c043767ce3bd35886436
+machine_hash: 218df3fb2148d17dcdd1c20d26f3d2ce356c10102f15e0c33ed7ad2deba24cd1
 product: anythingllm
 product_name: AnythingLLM
 record:
@@ -42,12 +42,12 @@ record:
   title: 'feat : auto-select newly uploaded docs/URLs in my documents list'
   type: change
 related_changes:
-- '[[Changes/Gemini CLI/2026-03-24-docs-document-npm-deprecation-warnings-as-safe-to-ignore-by-h30s-in-https-github|docs:
-  document npm deprecation warnings as safe to ignore]]'
 - '[[Changes/Open WebUI/2026-03-25-2-files-and-data-changes-in-v0-8-11|2 Files and
   Data changes in v0.8.11]]'
 - '[[Changes/Dify/2026-03-27-4-files-and-data-changes-in-1-13-3|4 Files and Data changes
   in 1.13.3]]'
+- '[[Changes/AnythingLLM/2026-04-02-we-have-added-a-new-built-in-agent-for-document-generation-https-docs-anythingll|AnythingLLM
+  adds a new built-in agent for Document…]]'
 source_release: '[[Releases/AnythingLLM/anythingllm-2026-04-02-v1-12-0-github-304840982-8a90a2f2|anythingllm-2026-04-02-v1-12-0-github-304840982-8a90a2f2]]'
 source_type: github_releases
 theme: file-data
@@ -59,6 +59,8 @@ type: change
 # feat : auto-select newly uploaded docs/URLs in my documents list
 
 **AnythingLLM** · 2026-04-02 · [[Themes/file-data|Files and Data]] · [Official source](https://github.com/Mintplex-Labs/anything-llm/releases/tag/v1.12.0) · from [[Releases/AnythingLLM/anythingllm-2026-04-02-v1-12-0-github-304840982-8a90a2f2|AnythingLLM v1.12.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -71,14 +73,14 @@ type: change
 ## Also in this release
 
 - [[Changes/AnythingLLM/2026-04-02-2-model-support-changes-in-v1-12-0|2 Model Support changes in v1.12.0]] · Model Support
-- [[Changes/AnythingLLM/2026-04-02-we-have-added-a-new-built-in-agent-for-document-generation-https-docs-anythingll|AnythingLLM adds a new built-in agent for Document…]] · Presentation Creation
-- [[Changes/AnythingLLM/2026-04-02-8-agent-mode-changes-in-v1-12-0|8 Agent Mode changes in v1.12.0]] · Agent Mode
+- [[Changes/AnythingLLM/2026-04-02-we-have-added-a-new-built-in-agent-for-document-generation-https-docs-anythingll|AnythingLLM adds a new built-in agent for Document…]] · Files and Data
 - [[Changes/AnythingLLM/2026-04-02-anythingllm-docker-and-desktop-now-support-a-telegram-bot-https-docs-anythingllm|AnythingLLM Docker and Desktop now support a Telegram…]] · Mobile and Desktop
 - [[Changes/AnythingLLM/2026-04-02-2-apps-and-integrations-changes-in-v1-12-0|2 Apps and Integrations changes in v1.12.0]] · Apps and Integrations
 - [[Changes/AnythingLLM/2026-04-02-we-have-added-a-new-feature-called-intelligent-tool-selection-https-docs-anythin|AnythingLLM adds a new feature called Intelligent Tool…]] · Context Window
 - [[Changes/AnythingLLM/2026-04-02-voice-messages-attachments|Voice messages & Attachments]] · Voice and Audio
 - [[Changes/AnythingLLM/2026-04-02-4-interface-experience-changes-in-v1-12-0|4 Interface Experience changes in v1.12.0]] · Interface Experience
 - [[Changes/AnythingLLM/2026-04-02-15-other-changes-in-v1-12-0|15 other changes in v1.12.0]] · Other changes
+- [[Changes/AnythingLLM/2026-04-02-8-agent-mode-changes-in-v1-12-0|8 other changes in v1.12.0]] · Other changes
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
@@ -91,7 +93,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-in-document-export-there-s-a-field-where-the-user-can-add-the-number-of-seconds|Timecode offset]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-in-document-export-there-s-a-field-where-the-user-can-add-the-number-of-seconds|Timecode offset]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

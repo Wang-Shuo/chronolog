@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: d42025a7a893366fd7aabe5ecdc90c76322b4bed7cdeffca21e661d29b2adcdc
+machine_hash: dfb6ad5f737ef943c9e8ec66fbc8693c5a10d5bf350ddb84adbeea4467fef64c
 product: replit
 product_name: Replit
 record:
@@ -55,6 +55,8 @@ type: change
 # Integrations
 
 **Replit** · 2026-08-28 · [[Themes/apps-integrations|Apps and Integrations]] · Launch · [Official source](https://docs.replit.com/updates/2026/08/28/changelog) · from [[Releases/Replit/replit-2026-08-28-2026-08-28-1fac4f32|Replit updates — 2026-08-28]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -70,7 +72,6 @@ type: change
 - [[Changes/Replit/2026-08-28-customize-connectors|Customize connectors]] · Apps and Integrations
 - [[Changes/Replit/2026-08-28-intelligent-model-routing-for-enterprise|Intelligent model routing for Enterprise]] · Model Support
 - [[Changes/Replit/2026-08-28-find-your-first-customers-with-growth-skills|Find your first customers with Growth Skills]] · Agent Mode
-- [[Changes/Replit/2026-08-28-agent|Agent]] · Agent Mode
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
@@ -83,7 +84,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 5c69a4681a953190530282a349ad87f3944baf4ad8d28c1fda578f8e1a58fb67
+machine_hash: 714a8fd0cdc156f79ac9fda095026551fa76f686ddebbee61b3079fb9093a280
 product: notion
 product_name: Notion
 record:
@@ -46,12 +46,12 @@ record:
   title: Improved Calendar view on iPad & Android tablets
   type: change
 related_changes:
+- '[[Changes/Descript/2021-05-11-descript-now-supports-live-transcription-https-help-descript-com-hc-en-us-articl|Live
+  Transcription in Windows App]]'
 - "[[Changes/Notion/2021-05-13-2-mobile-and-desktop-changes-in-start-building-with-the-api|2
   Mobile and Desktop changes in Start building with the API \U0001F477\U0001F3FB♀️\U0001F477\U0001F3FE♂️]]"
 - '[[Changes/Raycast/2021-06-16-contacts-added-action-to-call-phone-number-with-iphone|Contacts:
   Added action to call phone number with iPhone]]'
-- '[[Changes/Notion/2021-07-14-brand-new-formatting-toolbar-on-ios-android|Brand new
-  formatting toolbar on iOS & Android]]'
 source_release: '[[Releases/Notion/notion-2021-07-27-https-www-notion-com-releases-2021-07-27-7f038e82|notion-2021-07-27-https-www-notion-com-releases-2021-07-27-7f038e82]]'
 source_type: notion_changelog
 theme: mobile-desktop
@@ -63,6 +63,8 @@ type: change
 # Improved Calendar view on iPad & Android tablets
 
 **Notion** · 2021-07-27 · [[Themes/mobile-desktop|Mobile and Desktop]] · [Official source](https://www.notion.com/releases/2021-07-27) · from [[Releases/Notion/notion-2021-07-27-https-www-notion-com-releases-2021-07-27-7f038e82|Notion for non-profits ❤️]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -84,14 +86,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Mobile and Desktop
 
-- Earlier: 2021-07-14 · Notion · [[Changes/Notion/2021-07-14-brand-new-formatting-toolbar-on-ios-android|Brand new formatting toolbar on iOS & Android]]
+- Earlier: 2021-06-16 · Raycast · [[Changes/Raycast/2021-06-16-contacts-added-action-to-call-phone-number-with-iphone|Contacts: Added action to call phone number with iPhone]]
 - Later: 2021-09-08 · Descript · [[Changes/Descript/2021-09-08-paste-attributes|Paste Attributes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

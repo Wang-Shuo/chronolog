@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 8150cd33ecf39b99ea5ff15d70cba62499e2d008fd10c44589502a155501a950
+machine_hash: 6255a694d9fb6fefd978e263dc144a7965f73b27712dd1c7598f6a24b81491c6
 product: v0
 product_name: v0
 record:
@@ -63,6 +63,8 @@ type: change
 # 2 Editor Experience changes in A redesigned sidebar, a richer…
 
 **v0** · 2026-08-14 · [[Themes/editor-experience|Editor Experience]] · Digest · [Official source](https://v0.app/changelog#2026-08-14) · from [[Releases/v0/v0-2026-08-14-2026-08-14-e5550355|A redesigned sidebar, a richer deployment popover, and broader Usage and Activity access]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -101,7 +103,7 @@ Source: https://v0.app/changelog#2026-08-14
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

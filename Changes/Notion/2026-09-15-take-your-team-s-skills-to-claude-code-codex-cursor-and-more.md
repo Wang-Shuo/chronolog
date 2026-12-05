@@ -1,23 +1,23 @@
 ---
 card_id: notion-2026-09-15-68e941
 date: '2026-09-15'
-description: 'Notion · 2026-09-15 · Collaboration: Take your skills with you, no matter
+description: 'Notion · 2026-09-15 · Model Support: Take your skills with you, no matter
   what agent you use. Create and update the skill in Notion, then download it to Claude…'
 diffusion:
-  first_in_tracked: '[[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create
-    a team here: (source link)]]'
+  first_in_tracked: '[[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We
+    made more improvements to the ChatGPT model!]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 2804
+  lag_days: 1345
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
-  theme: collaboration
+  theme: model-support
   tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: launch
-machine_hash: 0a5f6642cc4c2f2b69770576ac6278d67fd0bfd0262120a8cf78b321aca02265
+machine_hash: ed8e99737d8aebe53a06a04529f5ebe23f8ed3c7294784fcacb242d75a979aa3
 product: notion
 product_name: Notion
 record:
@@ -47,19 +47,20 @@ record:
   slug: take-your-team-s-skills-to-claude-code-codex-cursor-and-more
   source_release: notion-2026-09-15-https-www-notion-com-releases-2026-09-15-bb814e7c
   source_type: notion_changelog
-  theme: collaboration
+  theme: model-support
+  theme_resolution: semantic-boundary-review-v1
   title: Take your team’s skills to Claude Code, Codex, Cursor, and more
   type: change
 related_changes:
-- '[[Changes/OpenClaw/2026-09-11-3-collaboration-changes-in-v2026-9-4|3 Collaboration
-  changes in v2026.9.4]]'
-- '[[Changes/Raycast/2026-09-11-2-collaboration-changes-in-raycast-macos-2-3|2 Collaboration
-  changes in Raycast macos 2.3]]'
-- '[[Changes/Notion/2026-09-15-every-ai-skill-your-team-needs-in-one-library|Every
-  AI skill your team needs, in one library]]'
+- '[[Changes/Claude Code/2026-09-15-changed-bug-and-feedback-reports-to-include-only-model-behavior-params-model-sys|Changed
+  /bug and /feedback reports to include only model-behavior params…]]'
+- '[[Changes/Lovable/2026-09-15-removed-workspace-level-ai-model-training-setting|Removed:
+  workspace-level AI model training setting]]'
+- '[[Changes/Notion/2026-09-15-browse-every-model-and-see-which-is-best-for-the-job|Browse
+  every model, and see which is best for the job]]'
 source_release: '[[Releases/Notion/notion-2026-09-15-https-www-notion-com-releases-2026-09-15-bb814e7c|notion-2026-09-15-https-www-notion-com-releases-2026-09-15-bb814e7c]]'
 source_type: notion_changelog
-theme: collaboration
+theme: model-support
 title: Take your team’s skills to Claude Code, Codex, Cursor, and more
 type: change
 ---
@@ -67,7 +68,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # Take your team’s skills to Claude Code, Codex, Cursor, and more
 
-**Notion** · 2026-09-15 · [[Themes/collaboration|Collaboration]] · Launch · [Official source](https://www.notion.com/releases/2026-09-15) · from [[Releases/Notion/notion-2026-09-15-https-www-notion-com-releases-2026-09-15-bb814e7c|Notion 3.7: Agent skills for your whole team]]
+**Notion** · 2026-09-15 · [[Themes/model-support|Model Support]] · Launch · [Official source](https://www.notion.com/releases/2026-09-15) · from [[Releases/Notion/notion-2026-09-15-https-www-notion-com-releases-2026-09-15-bb814e7c|Notion 3.7: Agent skills for your whole team]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -82,7 +85,7 @@ type: change
 ## Also in this release
 
 - [[Changes/Notion/2026-09-15-browse-every-model-and-see-which-is-best-for-the-job|Browse every model, and see which is best for the job]] · Model Support
-- [[Changes/Notion/2026-09-15-every-ai-skill-your-team-needs-in-one-library|Every AI skill your team needs, in one library]] · Collaboration
+- [[Changes/Notion/2026-09-15-every-ai-skill-your-team-needs-in-one-library|Every AI skill your team needs, in one library]] · Search and Browsing
 - [[Changes/Notion/2026-09-15-ask-your-agent-to-connect-github-amplitude-and-more|Ask your agent to connect GitHub, Amplitude, and more]] · Agent Mode
 - [[Changes/Notion/2026-09-15-have-your-custom-agent-call-sub-agents|Have your Custom Agent call sub-agents]] · Agent Mode
 - [[Changes/Notion/2026-09-15-write-it-once-and-ai-runs-it-your-way|Write it once, and AI runs it your way]] · Agent Mode
@@ -94,16 +97,16 @@ type: change
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Collaboration
+## Nearby in Model Support
 
-- Earlier: 2026-09-11 · Raycast · [[Changes/Raycast/2026-09-11-2-collaboration-changes-in-raycast-macos-2-3|2 Collaboration changes in Raycast macos 2.3]]
-- Later: 2026-09-16 · Devin · [[Changes/Devin/2026-09-16-teams-improvements|Teams Improvements]]
+- Earlier: 2026-09-15 · Lovable · [[Changes/Lovable/2026-09-15-removed-workspace-level-ai-model-training-setting|Removed: workspace-level AI model training setting]]
+- Later: 2026-09-16 · GitHub Copilot CLI · [[Changes/GitHub Copilot CLI/2026-09-16-13-model-support-changes-in-v1-0-85|13 Model Support changes in v1.0.85]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

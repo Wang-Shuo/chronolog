@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 04a8220c7e1e5d72ad72e0430f7843ea343c7cb276aa1432d116bfce7802c4de
+machine_hash: 5e2c861d74a7e3c282423145f53db20724b366b69302fd6cc488bc963a06a3ad
 product: gemini
 product_name: Gemini
 record:
@@ -66,6 +66,8 @@ type: change
 # Build off of conversations shared with you
 
 **Gemini** · 2023-09-19 · [[Themes/collaboration|Collaboration]] · Launch · [Official source](https://gemini.google/us/release-notes/?hl=en) · from [[Releases/Gemini/gemini-2023-09-19-2023-09-19-09db1083|Gemini updates — 2023-09-19]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -79,7 +81,7 @@ type: change
 <!-- chronolog:begin region="context" -->
 ## Also in this release
 
-- [[Changes/Gemini/2023-09-19-bard-can-now-access-helpful-information-from-google-apps-and-services|Bard can now access helpful information from Google apps and services]] · Apps and Integrations
+- [[Changes/Gemini/2023-09-19-bard-can-now-access-helpful-information-from-google-apps-and-services|Bard can now access helpful information from Google apps and services]] · Reliability and Performance
 - [[Changes/Gemini/2023-09-19-introducing-bard-s-most-capable-model-yet|Introducing Bard’s most capable model yet]] · Model Support
 - [[Changes/Gemini/2023-09-19-collaborate-with-bard-on-your-content-in-gmail-docs-drive|Collaborate with Bard on your content in Gmail, Docs & Drive]] · Model Support
 <!-- chronolog:end -->
@@ -94,7 +96,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
+- Earliest classified record in the tracked set (unreviewed): 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

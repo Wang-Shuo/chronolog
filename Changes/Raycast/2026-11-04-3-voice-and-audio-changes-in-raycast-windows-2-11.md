@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 2d228f018a85e37b22d22f7cebc4a5ad6307c70b94804d7126e08093235ee2ff
+machine_hash: dc7d52918ac3a6e926cc330aef03877cfdb5d646f39699c3ad3f8c383f3c95b8
 product: raycast
 product_name: Raycast
 record:
@@ -64,6 +64,8 @@ type: change
 # 3 Voice and Audio changes in Raycast windows 2.11
 
 **Raycast** · 2026-11-04 · [[Themes/voice|Voice and Audio]] · Digest · [Official source](https://www.raycast.com/changelog/windows/2-11) · from [[Releases/Raycast/raycast-2026-11-04-windows-2-11-94c55091|Raycast windows 2.11]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -100,7 +102,7 @@ Source: https://www.raycast.com/changelog/windows/2-11
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

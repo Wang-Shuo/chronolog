@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: ae745d12ada34344f351f50954fb5e9939690b9342b3735a6b48a0a4bd61b166
+machine_hash: 9bc31f287336271d02d0a62b3b1563337ebe865e96e5cdea81c7378414fffb16
 product: raycast
 product_name: Raycast
 record:
@@ -47,10 +47,10 @@ record:
   title: Introducing the Quick Fix command
   type: change
 related_changes:
-- '[[Changes/Codex CLI/2026-05-20-3-interface-experience-changes-in-rust-v0-132-0|3
-  Interface Experience changes in rust-v0.132.0]]'
 - '[[Changes/OpenCode/2026-05-20-2-interface-experience-changes-in-v1-15-6|2 Interface
   Experience changes in v1.15.6]]'
+- '[[Changes/Raycast/2026-05-20-permissions-fixed-an-issue-where-raycast-would-not-open-system-settings-when-req|Permissions:
+  Fixed an issue where Raycast would not open System Settings…]]'
 - '[[Changes/Raycast/2026-05-20-2-interface-experience-changes-in-raycast-windows-0-61|2
   Interface Experience changes in Raycast windows 0.61]]'
 source_release: '[[Releases/Raycast/raycast-2026-05-20-windows-0-61-b67613d7|raycast-2026-05-20-windows-0-61-b67613d7]]'
@@ -64,6 +64,8 @@ type: change
 # Introducing the Quick Fix command
 
 **Raycast** · 2026-05-20 · [[Themes/interface-experience|Interface Experience]] · Launch · [Official source](https://www.raycast.com/changelog/windows/0-61) · from [[Releases/Raycast/raycast-2026-05-20-windows-0-61-b67613d7|Raycast windows 0.61]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -84,14 +86,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Interface Experience
 
-- Earlier: 2026-05-20 · OpenCode · [[Changes/OpenCode/2026-05-20-2-interface-experience-changes-in-v1-15-6|2 Interface Experience changes in v1.15.6]]
+- Earlier: 2026-05-20 · Raycast · [[Changes/Raycast/2026-05-20-permissions-fixed-an-issue-where-raycast-would-not-open-system-settings-when-req|Permissions: Fixed an issue where Raycast would not open System Settings…]]
 - Later: 2026-05-20 · Raycast · [[Changes/Raycast/2026-05-20-6-interface-experience-changes-in-raycast-macos-0-61|6 Interface Experience changes in Raycast macos 0.61]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

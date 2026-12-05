@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 973e90b8a303d43c983461145f174e1f243fbc4480010cc49112075d8d5e966a
+machine_hash: 8715672a206ea7fe0fb5b1f2e5d101ccf6c0fe695a648ede750702ac3c28263b
 product: notion
 product_name: Notion
 record:
@@ -46,8 +46,8 @@ record:
   title: One property (default)
   type: change
 related_changes:
-- '[[Changes/Raycast/2022-03-24-2-interface-experience-changes-in-raycast-macos-v1-1-31-0|2
-  Interface Experience changes in Raycast macos-v1 1.31.0]]'
+- '[[Changes/Raycast/2022-04-06-root-search-improved-the-performance-of-indexing-apps-and-preferences|Root
+  Search : Improved the performance of indexing apps and preferences]]'
 - '[[Changes/Raycast/2022-04-06-upcoming-calendar-events-in-the-menu-bar|Upcoming
   calendar events in the menu bar]]'
 - '[[Changes/Notion/2022-04-14-2-interface-experience-changes-in-notion-2-16-now-with-faster-databases|2
@@ -63,6 +63,8 @@ type: change
 # One property (default)
 
 **Notion** · 2022-05-03 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://www.notion.com/releases/2022-05-03) · from [[Releases/Notion/notion-2022-05-03-https-www-notion-com-releases-2022-05-03-985e1b9a|Easier relation property setup]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,7 +89,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: d55df4ecd5e17224ebdd5dd4da8eba6f1a6f6133eeeaa3c61dad0da0aed174b9
+machine_hash: 0001f562534000adcba981f10fc3112bbf5a11fbd6c893a1e4a17d8396cc690f
 product: chatgpt
 product_name: ChatGPT
 record:
@@ -79,6 +79,8 @@ type: change
 # Texting your dot
 
 **ChatGPT** · 2026-10-28 · [[Themes/safety-privacy|Safety and Privacy]] · [Official source](https://help.openai.com/en/articles/6825453-chatgpt-release-notes#texting-your-dot) · from [[Releases/ChatGPT/chatgpt-2026-10-28-texting-your-dot-7b46a795|Texting your dot]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -107,7 +109,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

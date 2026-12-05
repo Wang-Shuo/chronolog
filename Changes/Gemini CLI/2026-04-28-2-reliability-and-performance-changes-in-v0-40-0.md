@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: ec51ad2258cf0d8cfb3314539508b86ec22c78ba167ac5c219d26472158deb9e
+machine_hash: fc2e8ce0dbb638ed649c7fa2a7ca42b2f42dfe8907d595b1634eca2fefa71cc0
 product: gemini-cli
 product_name: Gemini CLI
 record:
@@ -45,8 +45,8 @@ record:
   title: 2 Reliability and Performance changes in v0.40.0
   type: change
 related_changes:
-- '[[Changes/Open WebUI/2026-04-24-3-reliability-and-performance-changes-in-v0-9-2|3
-  Reliability and Performance changes in v0.9.2]]'
+- '[[Changes/OpenCode/2026-04-26-core-sent-an-opencode-version-user-agent-header-with-http-requests|Core
+  Sent an opencode/version User-Agent header with HTTP requests]]'
 - '[[Changes/Raycast/2026-04-27-search-menu-bar-items-added-fuzzy-search-to-find-menu-items-faster|Search
   Menu Bar Items : Added fuzzy search to find menu items faster]]'
 - '[[Changes/Claude Code/2026-04-28-faster-startup-after-upgrading-removed-the-recent-activity-panel-from-the-releas|Faster
@@ -62,6 +62,8 @@ type: change
 # 2 Reliability and Performance changes in v0.40.0
 
 **Gemini CLI** · 2026-04-28 · [[Themes/reliability-performance|Reliability and Performance]] · Digest · [Official source](https://github.com/google-gemini/gemini-cli/releases/tag/v0.40.0) · from [[Releases/Gemini CLI/gemini-cli-2026-04-28-v0-40-0-github-314816403-89c506a5|Release v0.40.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -97,7 +99,7 @@ Source: https://github.com/google-gemini/gemini-cli/releases/tag/v0.40.0
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

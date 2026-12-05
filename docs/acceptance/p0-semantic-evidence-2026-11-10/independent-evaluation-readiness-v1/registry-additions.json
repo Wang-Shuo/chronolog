@@ -1,0 +1,3063 @@
+{
+  "records": [
+    {
+      "card_id": "aider-2023-06-26-5f5b32",
+      "exposure_sources": [
+        "docs/review-2026-11-10/duplicate-candidates.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "aider-2023-06-26-8acf13",
+      "exposure_sources": [
+        "docs/review-2026-11-10/duplicate-candidates.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "aider-2023-06-26-c948c0",
+      "exposure_sources": [
+        "docs/review-2026-11-10/duplicate-candidates.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "aider-2023-06-26-d31722",
+      "exposure_sources": [
+        "docs/review-2026-11-10/duplicate-candidates.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "aider-2023-06-26-fb4a0e",
+      "exposure_sources": [
+        "docs/review-2026-11-10/duplicate-candidates.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "aider-2023-07-08-27da01",
+      "exposure_sources": [
+        "docs/review-2026-11-10/duplicate-candidates.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "aider-2023-07-08-42a415",
+      "exposure_sources": [
+        "docs/review-2026-11-10/duplicate-candidates.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "aider-2023-07-08-4fcd59",
+      "exposure_sources": [
+        "docs/review-2026-11-10/duplicate-candidates.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "aider-2023-07-08-83cf27",
+      "exposure_sources": [
+        "docs/review-2026-11-10/duplicate-candidates.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "aider-2023-07-08-8e8b32",
+      "exposure_sources": [
+        "docs/review-2026-11-10/duplicate-candidates.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "aider-2023-07-08-a1cf72",
+      "exposure_sources": [
+        "docs/review-2026-11-10/duplicate-candidates.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "aider-2023-07-08-db5eb1",
+      "exposure_sources": [
+        "docs/review-2026-11-10/duplicate-candidates.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "aider-2023-07-08-e7e81b",
+      "exposure_sources": [
+        "docs/review-2026-11-10/duplicate-candidates.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "aider-2025-08-09-0db0f1",
+      "exposure_sources": [
+        "docs/review-2026-11-10/latest-samples.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "aider-2025-08-09-db3415",
+      "exposure_sources": [
+        "docs/review-2026-11-10/latest-samples.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "anythingllm-2026-10-26-358171",
+      "exposure_sources": [
+        "docs/review-2026-11-10/latest-samples.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "anythingllm-2026-10-26-63b4dd",
+      "exposure_sources": [
+        "docs/review-2026-11-10/latest-samples.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "chatgpt-2022-12-15-23a232",
+      "exposure_sources": [
+        "tests/golden/m2/cards.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "chatgpt-2023-01-09-254e7f",
+      "exposure_sources": [
+        "tests/golden/m2/relations.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "chatgpt-2023-01-09-5af3d4",
+      "exposure_sources": [
+        "tests/golden/m2/relations.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "chatgpt-2023-01-30-2d26b7",
+      "exposure_sources": [
+        "tests/golden/m2/relations.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "chatgpt-2023-03-14-7153e9",
+      "exposure_sources": [
+        "tests/test_extract.py"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "chatgpt-2023-05-24-1a3e7f",
+      "exposure_sources": [
+        "tests/golden/m2/cards.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "chatgpt-2024-12-12-5a71ee",
+      "exposure_sources": [
+        "tests/golden/m2/relations.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "chatgpt-2024-12-12-8ade79",
+      "exposure_sources": [
+        "tests/test_extract.py"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "chatgpt-2025-04-29-097503",
+      "exposure_sources": [
+        "tests/golden/m2/cards.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "chatgpt-2025-06-10-32668a",
+      "exposure_sources": [
+        "tests/golden/m2/cards.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "chatgpt-2025-07-29-4b5d0a",
+      "exposure_sources": [
+        "tests/golden/m2/cards.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "chatgpt-2025-09-17-3f6f1f",
+      "exposure_sources": [
+        "tests/golden/m2/cards.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "chatgpt-2025-10-14-d58cbb",
+      "exposure_sources": [
+        "tests/golden/m2/cards.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "chatgpt-2025-12-11-ac9a55",
+      "exposure_sources": [
+        "tests/golden/m2/cards.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "chatgpt-2026-02-13-2d54f6",
+      "exposure_sources": [
+        "tests/golden/m2/cards.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "chatgpt-2026-02-27-4554e1",
+      "exposure_sources": [
+        "tests/test_extract.py"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "chatgpt-2026-03-16-e8105e",
+      "exposure_sources": [
+        "tests/golden/m2/relations.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "chatgpt-2026-03-17-670e29",
+      "exposure_sources": [
+        "tests/golden/m2/cards.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "chatgpt-2026-05-05-224f9a",
+      "exposure_sources": [
+        "tests/golden/m2/cards.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "chatgpt-2026-06-10-b05795",
+      "exposure_sources": [
+        "tests/golden/m2/cards.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "chatgpt-2026-07-09-81aed6",
+      "exposure_sources": [
+        "tests/golden/m2/cards.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "chatgpt-2026-08-04-e7aee9",
+      "exposure_sources": [
+        "tests/golden/m2/cards.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "chatgpt-2026-08-21-9fd387",
+      "exposure_sources": [
+        "tests/golden/m2/cards.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "chatgpt-2026-09-08-1e7f3d",
+      "exposure_sources": [
+        "tests/golden/m2/cards.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "chatgpt-2026-09-29-5ed430",
+      "exposure_sources": [
+        "tests/golden/m2/cards.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "chatgpt-2026-10-07-a7a761",
+      "exposure_sources": [
+        "tests/golden/m2/cards.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "chatgpt-2026-10-28-fa2bc3",
+      "exposure_sources": [
+        "docs/review-2026-11-10/latest-samples.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "claude-2026-11-05-3396f1",
+      "exposure_sources": [
+        "docs/review-2026-11-10/latest-samples.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "claude-code-2025-12-19-4f76b7",
+      "exposure_sources": [
+        "tests/golden/m2/relations.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "claude-code-2025-12-19-688085",
+      "exposure_sources": [
+        "tests/golden/m2/cards.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "claude-code-2026-01-09-39b799",
+      "exposure_sources": [
+        "tests/golden/m2/relations.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "claude-code-2026-01-13-17979f",
+      "exposure_sources": [
+        "tests/golden/m2/relations.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "claude-code-2026-01-20-f21dc2",
+      "exposure_sources": [
+        "tests/golden/m2/cards.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "claude-code-2026-02-05-103668",
+      "exposure_sources": [
+        "tests/golden/m2/cards.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "claude-code-2026-02-06-a4375b",
+      "exposure_sources": [
+        "tests/golden/m2/relations.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "claude-code-2026-02-24-30f423",
+      "exposure_sources": [
+        "tests/golden/m2/cards.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "claude-code-2026-02-28-ba5861",
+      "exposure_sources": [
+        "tests/golden/m2/relations.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "claude-code-2026-03-04-e71268",
+      "exposure_sources": [
+        "tests/golden/m2/relations.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "claude-code-2026-03-05-31ac4a",
+      "exposure_sources": [
+        "tests/test_extract.py"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "claude-code-2026-03-05-9054a2",
+      "exposure_sources": [
+        "tests/golden/m2/relations.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "claude-code-2026-03-10-f1f60f",
+      "exposure_sources": [
+        "tests/golden/m2/cards.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "claude-code-2026-03-25-aff743",
+      "exposure_sources": [
+        "tests/golden/m2/cards.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "claude-code-2026-04-07-c7ea28",
+      "exposure_sources": [
+        "tests/golden/m2/cards.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "claude-code-2026-04-14-b0ba97",
+      "exposure_sources": [
+        "tests/golden/m2/relations.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "claude-code-2026-04-15-6ce72d",
+      "exposure_sources": [
+        "tests/golden/m2/relations.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "claude-code-2026-04-15-980a64",
+      "exposure_sources": [
+        "tests/golden/m2/relations.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "claude-code-2026-04-17-6212ed",
+      "exposure_sources": [
+        "tests/golden/m2/cards.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "claude-code-2026-05-04-b3ecd9",
+      "exposure_sources": [
+        "tests/golden/m2/cards.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "claude-code-2026-05-13-df56c4",
+      "exposure_sources": [
+        "tests/golden/m2/relations.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "claude-code-2026-05-14-7ac95d",
+      "exposure_sources": [
+        "tests/golden/m2/cards.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "claude-code-2026-05-19-3cdb1c",
+      "exposure_sources": [
+        "_scripts/capability_reviews.yaml",
+        "tests/test_editorial.py"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "claude-code-2026-05-28-554e32",
+      "exposure_sources": [
+        "tests/golden/m2/cards.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "claude-code-2026-06-08-c60825",
+      "exposure_sources": [
+        "tests/golden/m2/cards.json",
+        "tests/golden/m2/relations.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "claude-code-2026-06-23-0ed6b6",
+      "exposure_sources": [
+        "tests/golden/m2/cards.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "claude-code-2026-06-26-3f8647",
+      "exposure_sources": [
+        "tests/golden/m2/relations.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "claude-code-2026-07-07-fa94de",
+      "exposure_sources": [
+        "tests/golden/m2/cards.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "claude-code-2026-07-18-832703",
+      "exposure_sources": [
+        "tests/golden/m2/cards.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "claude-code-2026-07-21-25f32d",
+      "exposure_sources": [
+        "tests/golden/m2/relations.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "claude-code-2026-08-08-b44230",
+      "exposure_sources": [
+        "tests/golden/m2/cards.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "claude-code-2026-08-25-7640e7",
+      "exposure_sources": [
+        "tests/golden/m2/cards.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "claude-code-2026-08-25-9ba9ee",
+      "exposure_sources": [
+        "tests/test_extract.py"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "claude-code-2026-09-11-4d50a7",
+      "exposure_sources": [
+        "tests/golden/m2/cards.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "claude-code-2026-09-28-1db355",
+      "exposure_sources": [
+        "tests/golden/m2/cards.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "claude-code-2026-10-09-6b9e9b",
+      "exposure_sources": [
+        "tests/golden/m2/cards.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "claude-code-2026-10-14-172539",
+      "exposure_sources": [
+        "tests/test_extract.py"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "claude-code-2026-10-14-a6e2a0",
+      "exposure_sources": [
+        "tests/test_extract.py"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "claude-code-2026-10-31-58cb78",
+      "exposure_sources": [
+        "docs/review-2026-11-10/latest-samples.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "claude-code-2026-10-31-643a5b",
+      "exposure_sources": [
+        "docs/review-2026-11-10/latest-samples.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "cline-2025-05-21-072eaf",
+      "exposure_sources": [
+        "docs/review-2026-11-10/duplicate-candidates.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "cline-2025-05-21-11b661",
+      "exposure_sources": [
+        "docs/review-2026-11-10/duplicate-candidates.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "cline-2025-05-21-1338f5",
+      "exposure_sources": [
+        "docs/review-2026-11-10/duplicate-candidates.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "cline-2025-05-21-a3c3b1",
+      "exposure_sources": [
+        "docs/review-2026-11-10/duplicate-candidates.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "cline-2025-05-21-d2d830",
+      "exposure_sources": [
+        "docs/review-2026-11-10/duplicate-candidates.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "cline-2025-05-21-d699eb",
+      "exposure_sources": [
+        "docs/review-2026-11-10/duplicate-candidates.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "cline-2026-01-30-27f2d4",
+      "exposure_sources": [
+        "docs/review-2026-11-10/duplicate-candidates.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "cline-2026-01-30-481de3",
+      "exposure_sources": [
+        "docs/review-2026-11-10/duplicate-candidates.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "cline-2026-01-30-4bce9f",
+      "exposure_sources": [
+        "docs/review-2026-11-10/duplicate-candidates.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "cline-2026-01-30-53f1f0",
+      "exposure_sources": [
+        "docs/review-2026-11-10/duplicate-candidates.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "cline-2026-01-30-5f798a",
+      "exposure_sources": [
+        "docs/review-2026-11-10/duplicate-candidates.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "cline-2026-01-30-7ba915",
+      "exposure_sources": [
+        "docs/review-2026-11-10/duplicate-candidates.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "cline-2026-01-30-88bb65",
+      "exposure_sources": [
+        "docs/review-2026-11-10/duplicate-candidates.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "cline-2026-01-30-9b8adb",
+      "exposure_sources": [
+        "docs/review-2026-11-10/duplicate-candidates.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "cline-2026-01-30-9eb2c6",
+      "exposure_sources": [
+        "docs/review-2026-11-10/duplicate-candidates.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "cline-2026-01-30-b00048",
+      "exposure_sources": [
+        "docs/review-2026-11-10/duplicate-candidates.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "cline-2026-01-30-c5da6b",
+      "exposure_sources": [
+        "docs/review-2026-11-10/duplicate-candidates.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "cline-2026-01-30-c6cd73",
+      "exposure_sources": [
+        "docs/review-2026-11-10/duplicate-candidates.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "cline-2026-01-30-cb84ce",
+      "exposure_sources": [
+        "docs/review-2026-11-10/duplicate-candidates.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "cline-2026-01-30-f43db5",
+      "exposure_sources": [
+        "docs/review-2026-11-10/duplicate-candidates.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "cline-2026-10-26-4fbd82",
+      "exposure_sources": [
+        "docs/review-2026-11-10/latest-samples.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "codex-cli-2026-09-03-764f3c",
+      "exposure_sources": [
+        "docs/review-2026-11-10/content-flags.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "codex-cli-2026-09-03-b19c71",
+      "exposure_sources": [
+        "docs/review-2026-11-10/content-flags.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "codex-cli-2026-10-29-9f0c99",
+      "exposure_sources": [
+        "docs/review-2026-11-10/latest-samples.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "codex-cli-2026-11-06-1dc313",
+      "exposure_sources": [
+        "docs/review-2026-11-10/content-flags.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "codex-cli-2026-11-06-691731",
+      "exposure_sources": [
+        "docs/review-2026-11-10/content-flags.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "codex-cli-2026-11-06-6e044d",
+      "exposure_sources": [
+        "docs/review-2026-11-10/content-flags.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "codex-cli-2026-11-06-713e85",
+      "exposure_sources": [
+        "docs/review-2026-11-10/content-flags.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "codex-cli-2026-11-06-80f1f1",
+      "exposure_sources": [
+        "docs/review-2026-11-10/content-flags.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "codex-cli-2026-11-06-91c2e0",
+      "exposure_sources": [
+        "docs/review-2026-11-10/content-flags.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "codex-cli-2026-11-06-a04f79",
+      "exposure_sources": [
+        "docs/review-2026-11-10/content-flags.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "codex-cli-2026-11-06-a17d73",
+      "exposure_sources": [
+        "docs/review-2026-11-10/content-flags.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "codex-cli-2026-11-06-aeb138",
+      "exposure_sources": [
+        "docs/review-2026-11-10/content-flags.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "codex-cli-2026-11-06-cab421",
+      "exposure_sources": [
+        "docs/review-2026-11-10/content-flags.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "codex-cli-2026-11-06-e6db8c",
+      "exposure_sources": [
+        "docs/review-2026-11-10/latest-samples.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "codex-cli-2026-11-06-ede021",
+      "exposure_sources": [
+        "docs/review-2026-11-10/content-flags.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "cursor-2023-03-14-0021fe",
+      "exposure_sources": [
+        "tests/golden/m2/cards.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "cursor-2023-03-18-934274",
+      "exposure_sources": [
+        "tests/golden/m2/relations.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "cursor-2023-04-19-66f3f5",
+      "exposure_sources": [
+        "tests/golden/m2/cards.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "cursor-2023-05-20-ba1f43",
+      "exposure_sources": [
+        "tests/test_extract.py"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "cursor-2023-06-06-811de1",
+      "exposure_sources": [
+        "tests/test_extract.py"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "cursor-2023-06-24-a50962",
+      "exposure_sources": [
+        "tests/golden/m2/cards.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "cursor-2023-07-06-d7057e",
+      "exposure_sources": [
+        "_scripts/capability_reviews.yaml",
+        "tests/test_editorial.py"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "cursor-2023-09-05-183916",
+      "exposure_sources": [
+        "tests/golden/m2/cards.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "cursor-2023-09-23-9b8c15",
+      "exposure_sources": [
+        "tests/golden/m2/relations.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "cursor-2023-10-01-3b67a3",
+      "exposure_sources": [
+        "tests/golden/m2/relations.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "cursor-2023-11-03-7ca432",
+      "exposure_sources": [
+        "tests/golden/m2/cards.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "cursor-2023-11-27-1702a4",
+      "exposure_sources": [
+        "tests/golden/m2/relations.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "cursor-2024-01-03-7e1934",
+      "exposure_sources": [
+        "tests/golden/m2/cards.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "cursor-2024-03-20-8c6212",
+      "exposure_sources": [
+        "tests/golden/m2/cards.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "cursor-2024-08-22-65c952",
+      "exposure_sources": [
+        "tests/golden/m2/cards.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "cursor-2025-01-23-36d94e",
+      "exposure_sources": [
+        "tests/golden/m2/relations.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "cursor-2025-01-23-b4d95f",
+      "exposure_sources": [
+        "tests/golden/m2/relations.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "cursor-2025-03-11-478e32",
+      "exposure_sources": [
+        "tests/golden/m2/cards.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "cursor-2025-07-03-3ffa24",
+      "exposure_sources": [
+        "tests/golden/m2/cards.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "cursor-2025-09-29-af9877",
+      "exposure_sources": [
+        "tests/test_extract.py"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "cursor-2025-10-29-682fc5",
+      "exposure_sources": [
+        "tests/test_extract.py"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "cursor-2025-12-10-c9ae9c",
+      "exposure_sources": [
+        "tests/golden/m2/cards.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "cursor-2026-02-17-0cef65",
+      "exposure_sources": [
+        "tests/golden/m2/relations.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "cursor-2026-02-17-cb83e0",
+      "exposure_sources": [
+        "tests/golden/m2/cards.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "cursor-2026-03-19-2ef7b6",
+      "exposure_sources": [
+        "tests/test_extract.py"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "cursor-2026-04-30-619c31",
+      "exposure_sources": [
+        "tests/golden/m2/cards.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "cursor-2026-05-06-e005b2",
+      "exposure_sources": [
+        "tests/test_extract.py"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "cursor-2026-05-11-df0e2b",
+      "exposure_sources": [
+        "tests/golden/m2/relations.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "cursor-2026-05-13-faa5d2",
+      "exposure_sources": [
+        "tests/golden/m2/cards.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "cursor-2026-05-18-1726b2",
+      "exposure_sources": [
+        "tests/test_extract.py"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "cursor-2026-05-18-5a9507",
+      "exposure_sources": [
+        "tests/test_extract.py"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "cursor-2026-05-19-1c05f0",
+      "exposure_sources": [
+        "tests/golden/m2/relations.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "cursor-2026-05-19-3df236",
+      "exposure_sources": [
+        "tests/golden/m2/relations.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "cursor-2026-06-03-de1cf5",
+      "exposure_sources": [
+        "tests/golden/m2/cards.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "cursor-2026-06-04-58d458",
+      "exposure_sources": [
+        "tests/test_extract.py"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "cursor-2026-06-22-241c4b",
+      "exposure_sources": [
+        "tests/golden/m2/cards.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "cursor-2026-06-22-654084",
+      "exposure_sources": [
+        "tests/golden/m2/relations.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "cursor-2026-06-29-1bc371",
+      "exposure_sources": [
+        "tests/golden/m2/relations.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "cursor-2026-07-28-aeb811",
+      "exposure_sources": [
+        "tests/test_extract.py"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "cursor-2026-07-29-ce68be",
+      "exposure_sources": [
+        "tests/golden/m2/relations.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "cursor-2026-08-03-1d15ec",
+      "exposure_sources": [
+        "tests/golden/m2/cards.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "cursor-2026-10-20-59b953",
+      "exposure_sources": [
+        "docs/review-2026-11-10/latest-samples.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "cursor-2026-10-20-eaffd3",
+      "exposure_sources": [
+        "docs/review-2026-11-10/latest-samples.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "deepseek-api-2026-10-17-82b9ae",
+      "exposure_sources": [
+        "docs/review-2026-11-10/latest-samples.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "descript-2026-11-06-3d15d5",
+      "exposure_sources": [
+        "docs/review-2026-11-10/content-flags.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "descript-2026-11-06-c2a2ce",
+      "exposure_sources": [
+        "docs/review-2026-11-10/latest-samples.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "descript-2026-11-06-f404d0",
+      "exposure_sources": [
+        "docs/review-2026-11-10/latest-samples.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "devin-2026-11-02-523c8d",
+      "exposure_sources": [
+        "docs/review-2026-11-10/latest-samples.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "devin-2026-11-02-af9319",
+      "exposure_sources": [
+        "docs/review-2026-11-10/latest-samples.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "dify-2025-03-21-7ac874",
+      "exposure_sources": [
+        "docs/review-2026-11-10/duplicate-candidates.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "dify-2025-03-21-c3ad8b",
+      "exposure_sources": [
+        "docs/review-2026-11-10/duplicate-candidates.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "dify-2026-11-04-d11b4c",
+      "exposure_sources": [
+        "docs/review-2026-11-10/latest-samples.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "elevenlabs-2026-11-02-7ee160",
+      "exposure_sources": [
+        "docs/review-2026-11-10/latest-samples.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "elevenlabs-2026-11-02-ab68c6",
+      "exposure_sources": [
+        "docs/review-2026-11-10/latest-samples.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "gamma-2026-10-26-0327db",
+      "exposure_sources": [
+        "docs/review-2026-11-10/latest-samples.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "gamma-2026-10-26-472d48",
+      "exposure_sources": [
+        "docs/review-2026-11-10/latest-samples.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "gemini-2026-10-13-254d47",
+      "exposure_sources": [
+        "docs/review-2026-11-10/latest-samples.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "gemini-cli-2026-11-04-1f793e",
+      "exposure_sources": [
+        "docs/review-2026-11-10/latest-samples.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "gemini-cli-2026-11-04-996a61",
+      "exposure_sources": [
+        "docs/review-2026-11-10/latest-samples.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "github-copilot-cli-2026-10-27-921dba",
+      "exposure_sources": [
+        "docs/review-2026-11-10/latest-samples.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "github-copilot-cli-2026-11-06-d0d791",
+      "exposure_sources": [
+        "docs/review-2026-11-10/content-flags.json",
+        "docs/review-2026-11-10/latest-samples.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "google-antigravity-2026-03-09-0240cd",
+      "exposure_sources": [
+        "tests/test_semantic_safety.py"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "google-antigravity-2026-08-13-ee025c",
+      "exposure_sources": [
+        "docs/review-2026-11-10/duplicate-candidates.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "google-antigravity-2026-11-03-d6c6f2",
+      "exposure_sources": [
+        "docs/review-2026-11-10/latest-samples.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "google-antigravity-2026-11-03-daa352",
+      "exposure_sources": [
+        "docs/review-2026-11-10/latest-samples.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "granola-2026-09-02-070d51",
+      "exposure_sources": [
+        "docs/review-2026-11-10/latest-samples.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "heygen-2026-10-28-b6e809",
+      "exposure_sources": [
+        "docs/review-2026-11-10/latest-samples.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "heygen-2026-10-28-cc6b39",
+      "exposure_sources": [
+        "docs/review-2026-11-10/latest-samples.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "kimi-code-2026-10-30-327ac9",
+      "exposure_sources": [
+        "docs/review-2026-11-10/latest-samples.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "kimi-code-2026-11-04-7be0a2",
+      "exposure_sources": [
+        "docs/review-2026-11-10/latest-samples.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "krea-2026-11-04-11b5cd",
+      "exposure_sources": [
+        "docs/review-2026-11-10/latest-samples.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "krea-2026-11-04-62b627",
+      "exposure_sources": [
+        "docs/review-2026-11-10/latest-samples.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "lm-studio-2026-10-13-fbc621",
+      "exposure_sources": [
+        "docs/review-2026-11-10/latest-samples.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "lovable-2026-11-03-01fbeb",
+      "exposure_sources": [
+        "docs/review-2026-11-10/latest-samples.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "manus-2026-03-16-83a1df",
+      "exposure_sources": [
+        "docs/review-2026-11-10/latest-samples.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "microsoft-365-copilot-2026-11-04-36ba06",
+      "exposure_sources": [
+        "docs/review-2026-11-10/latest-samples.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "microsoft-365-copilot-2026-11-04-eac79c",
+      "exposure_sources": [
+        "docs/review-2026-11-10/latest-samples.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "midjourney-2026-10-08-b9fb37",
+      "exposure_sources": [
+        "docs/review-2026-11-10/latest-samples.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "notion-2026-10-19-d0da59",
+      "exposure_sources": [
+        "docs/review-2026-11-10/latest-samples.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "notion-2026-10-19-ee13be",
+      "exposure_sources": [
+        "docs/review-2026-11-10/latest-samples.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "ollama-2026-10-14-2d472d",
+      "exposure_sources": [
+        "docs/review-2026-11-10/content-flags.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "ollama-2026-10-21-c523f5",
+      "exposure_sources": [
+        "docs/review-2026-11-10/content-flags.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "ollama-2026-10-22-691eb9",
+      "exposure_sources": [
+        "docs/review-2026-11-10/content-flags.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "ollama-2026-10-23-9aa26b",
+      "exposure_sources": [
+        "docs/review-2026-11-10/content-flags.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "ollama-2026-10-24-215334",
+      "exposure_sources": [
+        "docs/review-2026-11-10/content-flags.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "ollama-2026-10-24-63306d",
+      "exposure_sources": [
+        "docs/review-2026-11-10/content-flags.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "ollama-2026-10-27-16f919",
+      "exposure_sources": [
+        "docs/review-2026-11-10/content-flags.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "ollama-2026-10-28-5e19f7",
+      "exposure_sources": [
+        "docs/review-2026-11-10/content-flags.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "ollama-2026-11-03-6bc0f3",
+      "exposure_sources": [
+        "docs/review-2026-11-10/latest-samples.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "ollama-2026-11-03-cb906d",
+      "exposure_sources": [
+        "docs/review-2026-11-10/content-flags.json",
+        "docs/review-2026-11-10/latest-samples.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "open-webui-2026-11-03-252ebd",
+      "exposure_sources": [
+        "docs/review-2026-11-10/latest-samples.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "open-webui-2026-11-03-760500",
+      "exposure_sources": [
+        "docs/review-2026-11-10/latest-samples.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "openclaw-2026-11-05-03de9d",
+      "exposure_sources": [
+        "docs/review-2026-11-10/latest-samples.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "openclaw-2026-11-05-0a1fe5",
+      "exposure_sources": [
+        "docs/review-2026-11-10/content-flags.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "openclaw-2026-11-05-477dc3",
+      "exposure_sources": [
+        "docs/review-2026-11-10/latest-samples.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "openclaw-2026-11-05-c3334c",
+      "exposure_sources": [
+        "docs/review-2026-11-10/content-flags.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "openclaw-2026-11-05-f9ffa5",
+      "exposure_sources": [
+        "docs/review-2026-11-10/content-flags.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "opencode-2026-11-06-02efa4",
+      "exposure_sources": [
+        "docs/review-2026-11-10/latest-samples.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "opencode-2026-11-06-082da2",
+      "exposure_sources": [
+        "docs/review-2026-11-10/latest-samples.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "opencode-2026-11-06-4b3fe4",
+      "exposure_sources": [
+        "docs/review-2026-11-10/content-flags.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "opencode-2026-11-06-ea94d0",
+      "exposure_sources": [
+        "docs/review-2026-11-10/content-flags.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "openhands-2026-10-22-182cec",
+      "exposure_sources": [
+        "docs/review-2026-11-10/duplicate-candidates.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "openhands-2026-10-22-431833",
+      "exposure_sources": [
+        "docs/review-2026-11-10/duplicate-candidates.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "openhands-2026-10-22-75a2b3",
+      "exposure_sources": [
+        "docs/review-2026-11-10/duplicate-candidates.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "openhands-2026-10-23-4e2ba9",
+      "exposure_sources": [
+        "docs/review-2026-11-10/duplicate-candidates.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "openhands-2026-10-23-6f8043",
+      "exposure_sources": [
+        "docs/review-2026-11-10/duplicate-candidates.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "openhands-2026-11-03-8a2b77",
+      "exposure_sources": [
+        "docs/review-2026-11-10/latest-samples.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "openhands-2026-11-05-2fa0ac",
+      "exposure_sources": [
+        "docs/review-2026-11-10/latest-samples.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "qoder-2026-11-06-8837c5",
+      "exposure_sources": [
+        "docs/review-2026-11-10/content-flags.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "qoder-2026-11-06-c86ed1",
+      "exposure_sources": [
+        "docs/review-2026-11-10/content-flags.json",
+        "docs/review-2026-11-10/latest-samples.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "qoder-2026-11-06-e5833c",
+      "exposure_sources": [
+        "docs/review-2026-11-10/latest-samples.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "raycast-2026-04-27-044f60",
+      "exposure_sources": [
+        "docs/review-2026-11-10/duplicate-candidates.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "raycast-2026-04-27-0796cc",
+      "exposure_sources": [
+        "docs/review-2026-11-10/duplicate-candidates.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "raycast-2026-04-27-4ad8a8",
+      "exposure_sources": [
+        "docs/review-2026-11-10/duplicate-candidates.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "raycast-2026-04-27-c840fc",
+      "exposure_sources": [
+        "docs/review-2026-11-10/duplicate-candidates.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "raycast-2026-04-27-c9985d",
+      "exposure_sources": [
+        "docs/review-2026-11-10/duplicate-candidates.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "raycast-2026-04-27-d2e616",
+      "exposure_sources": [
+        "docs/review-2026-11-10/duplicate-candidates.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "raycast-2026-05-13-8c89ef",
+      "exposure_sources": [
+        "docs/review-2026-11-10/duplicate-candidates.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "raycast-2026-05-13-fb8760",
+      "exposure_sources": [
+        "docs/review-2026-11-10/duplicate-candidates.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "raycast-2026-05-20-9fbb88",
+      "exposure_sources": [
+        "docs/review-2026-11-10/duplicate-candidates.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "raycast-2026-05-20-dfb3be",
+      "exposure_sources": [
+        "docs/review-2026-11-10/duplicate-candidates.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "raycast-2026-06-03-00ea60",
+      "exposure_sources": [
+        "docs/review-2026-11-10/duplicate-candidates.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "raycast-2026-06-03-5de3b0",
+      "exposure_sources": [
+        "docs/review-2026-11-10/duplicate-candidates.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "raycast-2026-06-04-539e68",
+      "exposure_sources": [
+        "docs/review-2026-11-10/duplicate-candidates.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "raycast-2026-06-04-cb10ee",
+      "exposure_sources": [
+        "docs/review-2026-11-10/duplicate-candidates.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "raycast-2026-06-12-619484",
+      "exposure_sources": [
+        "docs/review-2026-11-10/duplicate-candidates.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "raycast-2026-06-12-627891",
+      "exposure_sources": [
+        "docs/review-2026-11-10/duplicate-candidates.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "raycast-2026-06-12-6a2b7c",
+      "exposure_sources": [
+        "docs/review-2026-11-10/duplicate-candidates.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "raycast-2026-06-12-824e4c",
+      "exposure_sources": [
+        "docs/review-2026-11-10/duplicate-candidates.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "raycast-2026-06-12-84df3c",
+      "exposure_sources": [
+        "docs/review-2026-11-10/duplicate-candidates.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "raycast-2026-06-12-8a29a1",
+      "exposure_sources": [
+        "docs/review-2026-11-10/duplicate-candidates.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "raycast-2026-06-12-c7e920",
+      "exposure_sources": [
+        "docs/review-2026-11-10/duplicate-candidates.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "raycast-2026-06-12-eb1600",
+      "exposure_sources": [
+        "docs/review-2026-11-10/duplicate-candidates.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "raycast-2026-06-18-481ee4",
+      "exposure_sources": [
+        "docs/review-2026-11-10/duplicate-candidates.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "raycast-2026-06-18-b8506d",
+      "exposure_sources": [
+        "docs/review-2026-11-10/duplicate-candidates.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "raycast-2026-06-18-ddcdbd",
+      "exposure_sources": [
+        "docs/review-2026-11-10/duplicate-candidates.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "raycast-2026-06-18-ee4a0b",
+      "exposure_sources": [
+        "docs/review-2026-11-10/duplicate-candidates.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "raycast-2026-06-24-0fae3d",
+      "exposure_sources": [
+        "docs/review-2026-11-10/duplicate-candidates.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "raycast-2026-06-24-42bb61",
+      "exposure_sources": [
+        "docs/review-2026-11-10/duplicate-candidates.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "raycast-2026-06-24-6619bf",
+      "exposure_sources": [
+        "docs/review-2026-11-10/duplicate-candidates.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "raycast-2026-06-24-71eff1",
+      "exposure_sources": [
+        "docs/review-2026-11-10/duplicate-candidates.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "raycast-2026-06-24-895f6d",
+      "exposure_sources": [
+        "docs/review-2026-11-10/duplicate-candidates.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "raycast-2026-06-24-90c5cc",
+      "exposure_sources": [
+        "docs/review-2026-11-10/duplicate-candidates.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "raycast-2026-06-24-c36bfc",
+      "exposure_sources": [
+        "docs/review-2026-11-10/duplicate-candidates.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "raycast-2026-07-03-273ff6",
+      "exposure_sources": [
+        "docs/review-2026-11-10/duplicate-candidates.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "raycast-2026-07-03-4d8924",
+      "exposure_sources": [
+        "docs/review-2026-11-10/duplicate-candidates.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "raycast-2026-07-03-551547",
+      "exposure_sources": [
+        "docs/review-2026-11-10/duplicate-candidates.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "raycast-2026-07-03-662015",
+      "exposure_sources": [
+        "docs/review-2026-11-10/duplicate-candidates.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "raycast-2026-07-03-8dbcea",
+      "exposure_sources": [
+        "docs/review-2026-11-10/duplicate-candidates.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "raycast-2026-07-03-cf97f3",
+      "exposure_sources": [
+        "docs/review-2026-11-10/duplicate-candidates.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "raycast-2026-07-09-06d804",
+      "exposure_sources": [
+        "docs/review-2026-11-10/duplicate-candidates.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "raycast-2026-07-09-1a8f73",
+      "exposure_sources": [
+        "docs/review-2026-11-10/duplicate-candidates.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "raycast-2026-07-09-64ade3",
+      "exposure_sources": [
+        "docs/review-2026-11-10/duplicate-candidates.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "raycast-2026-07-09-675bba",
+      "exposure_sources": [
+        "docs/review-2026-11-10/duplicate-candidates.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "raycast-2026-07-09-a64a2e",
+      "exposure_sources": [
+        "docs/review-2026-11-10/duplicate-candidates.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "raycast-2026-07-09-fe8486",
+      "exposure_sources": [
+        "docs/review-2026-11-10/duplicate-candidates.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "raycast-2026-07-16-52d164",
+      "exposure_sources": [
+        "docs/review-2026-11-10/duplicate-candidates.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "raycast-2026-07-16-576d5c",
+      "exposure_sources": [
+        "docs/review-2026-11-10/duplicate-candidates.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "raycast-2026-07-16-9d6f1f",
+      "exposure_sources": [
+        "docs/review-2026-11-10/duplicate-candidates.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "raycast-2026-07-16-a8b1e4",
+      "exposure_sources": [
+        "docs/review-2026-11-10/duplicate-candidates.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "raycast-2026-07-23-29c0bd",
+      "exposure_sources": [
+        "docs/review-2026-11-10/duplicate-candidates.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "raycast-2026-07-23-3f50b8",
+      "exposure_sources": [
+        "docs/review-2026-11-10/duplicate-candidates.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "raycast-2026-07-23-40f641",
+      "exposure_sources": [
+        "docs/review-2026-11-10/duplicate-candidates.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "raycast-2026-07-23-44979f",
+      "exposure_sources": [
+        "docs/review-2026-11-10/duplicate-candidates.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "raycast-2026-07-23-6f5d3e",
+      "exposure_sources": [
+        "docs/review-2026-11-10/duplicate-candidates.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "raycast-2026-07-23-79a590",
+      "exposure_sources": [
+        "docs/review-2026-11-10/duplicate-candidates.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "raycast-2026-08-19-20762c",
+      "exposure_sources": [
+        "docs/review-2026-11-10/duplicate-candidates.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "raycast-2026-08-19-5c5ea8",
+      "exposure_sources": [
+        "docs/review-2026-11-10/duplicate-candidates.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "raycast-2026-08-19-b6bf27",
+      "exposure_sources": [
+        "docs/review-2026-11-10/duplicate-candidates.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "raycast-2026-08-19-e9a115",
+      "exposure_sources": [
+        "docs/review-2026-11-10/duplicate-candidates.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "raycast-2026-08-19-fdcf2e",
+      "exposure_sources": [
+        "docs/review-2026-11-10/duplicate-candidates.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "raycast-2026-08-19-fe67b5",
+      "exposure_sources": [
+        "docs/review-2026-11-10/duplicate-candidates.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "raycast-2026-08-25-228a84",
+      "exposure_sources": [
+        "docs/review-2026-11-10/duplicate-candidates.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "raycast-2026-08-25-3a1acb",
+      "exposure_sources": [
+        "docs/review-2026-11-10/duplicate-candidates.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "raycast-2026-08-25-72fc8d",
+      "exposure_sources": [
+        "docs/review-2026-11-10/duplicate-candidates.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "raycast-2026-08-25-8aaca0",
+      "exposure_sources": [
+        "docs/review-2026-11-10/duplicate-candidates.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "raycast-2026-08-25-9884e5",
+      "exposure_sources": [
+        "docs/review-2026-11-10/duplicate-candidates.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "raycast-2026-08-25-c727b1",
+      "exposure_sources": [
+        "docs/review-2026-11-10/duplicate-candidates.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "raycast-2026-08-25-c73eec",
+      "exposure_sources": [
+        "docs/review-2026-11-10/duplicate-candidates.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "raycast-2026-08-25-c81977",
+      "exposure_sources": [
+        "docs/review-2026-11-10/duplicate-candidates.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "raycast-2026-09-01-1f799a",
+      "exposure_sources": [
+        "docs/review-2026-11-10/duplicate-candidates.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "raycast-2026-09-01-2c4967",
+      "exposure_sources": [
+        "docs/review-2026-11-10/duplicate-candidates.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "raycast-2026-09-01-7b18ba",
+      "exposure_sources": [
+        "docs/review-2026-11-10/duplicate-candidates.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "raycast-2026-09-01-ef74c6",
+      "exposure_sources": [
+        "docs/review-2026-11-10/duplicate-candidates.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "raycast-2026-09-08-098c20",
+      "exposure_sources": [
+        "docs/review-2026-11-10/duplicate-candidates.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "raycast-2026-09-08-0ec609",
+      "exposure_sources": [
+        "docs/review-2026-11-10/duplicate-candidates.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "raycast-2026-09-08-84aaca",
+      "exposure_sources": [
+        "docs/review-2026-11-10/duplicate-candidates.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "raycast-2026-09-08-872926",
+      "exposure_sources": [
+        "docs/review-2026-11-10/duplicate-candidates.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "raycast-2026-09-08-8ad948",
+      "exposure_sources": [
+        "docs/review-2026-11-10/duplicate-candidates.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "raycast-2026-09-08-ad9a1b",
+      "exposure_sources": [
+        "docs/review-2026-11-10/duplicate-candidates.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "raycast-2026-09-08-e8862a",
+      "exposure_sources": [
+        "docs/review-2026-11-10/duplicate-candidates.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "raycast-2026-09-08-f3e19b",
+      "exposure_sources": [
+        "docs/review-2026-11-10/duplicate-candidates.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "raycast-2026-09-11-0915d7",
+      "exposure_sources": [
+        "docs/review-2026-11-10/duplicate-candidates.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "raycast-2026-09-11-0b92f5",
+      "exposure_sources": [
+        "docs/review-2026-11-10/duplicate-candidates.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "raycast-2026-09-11-1768ee",
+      "exposure_sources": [
+        "docs/review-2026-11-10/duplicate-candidates.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "raycast-2026-09-11-219df5",
+      "exposure_sources": [
+        "docs/review-2026-11-10/duplicate-candidates.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "raycast-2026-09-11-34bda7",
+      "exposure_sources": [
+        "docs/review-2026-11-10/duplicate-candidates.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "raycast-2026-09-11-42fa8a",
+      "exposure_sources": [
+        "docs/review-2026-11-10/duplicate-candidates.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "raycast-2026-09-11-58f43c",
+      "exposure_sources": [
+        "docs/review-2026-11-10/duplicate-candidates.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "raycast-2026-09-11-664b28",
+      "exposure_sources": [
+        "docs/review-2026-11-10/duplicate-candidates.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "raycast-2026-09-11-7b924f",
+      "exposure_sources": [
+        "docs/review-2026-11-10/duplicate-candidates.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "raycast-2026-09-11-9e970d",
+      "exposure_sources": [
+        "docs/review-2026-11-10/duplicate-candidates.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "raycast-2026-09-11-c8b722",
+      "exposure_sources": [
+        "docs/review-2026-11-10/duplicate-candidates.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "raycast-2026-09-11-ee32d8",
+      "exposure_sources": [
+        "docs/review-2026-11-10/duplicate-candidates.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "raycast-2026-09-11-ff7d26",
+      "exposure_sources": [
+        "docs/review-2026-11-10/duplicate-candidates.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "raycast-2026-09-28-3cf7bd",
+      "exposure_sources": [
+        "docs/review-2026-11-10/duplicate-candidates.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "raycast-2026-09-28-41fe25",
+      "exposure_sources": [
+        "docs/review-2026-11-10/duplicate-candidates.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "raycast-2026-09-28-76c5c4",
+      "exposure_sources": [
+        "docs/review-2026-11-10/duplicate-candidates.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "raycast-2026-09-28-866394",
+      "exposure_sources": [
+        "docs/review-2026-11-10/duplicate-candidates.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "raycast-2026-09-28-8e9a5a",
+      "exposure_sources": [
+        "docs/review-2026-11-10/duplicate-candidates.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "raycast-2026-09-28-d03715",
+      "exposure_sources": [
+        "docs/review-2026-11-10/duplicate-candidates.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "raycast-2026-09-28-e7ef59",
+      "exposure_sources": [
+        "docs/review-2026-11-10/duplicate-candidates.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "raycast-2026-10-05-3c90fc",
+      "exposure_sources": [
+        "docs/review-2026-11-10/duplicate-candidates.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "raycast-2026-10-05-7d0a79",
+      "exposure_sources": [
+        "docs/review-2026-11-10/duplicate-candidates.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "raycast-2026-10-05-7d9429",
+      "exposure_sources": [
+        "docs/review-2026-11-10/duplicate-candidates.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "raycast-2026-10-05-ad2155",
+      "exposure_sources": [
+        "docs/review-2026-11-10/duplicate-candidates.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "raycast-2026-10-05-af387a",
+      "exposure_sources": [
+        "docs/review-2026-11-10/duplicate-candidates.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "raycast-2026-10-05-cffe4c",
+      "exposure_sources": [
+        "docs/review-2026-11-10/duplicate-candidates.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "raycast-2026-10-05-d6328e",
+      "exposure_sources": [
+        "docs/review-2026-11-10/duplicate-candidates.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "raycast-2026-10-05-ee1d12",
+      "exposure_sources": [
+        "docs/review-2026-11-10/duplicate-candidates.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "raycast-2026-10-09-0ef879",
+      "exposure_sources": [
+        "docs/review-2026-11-10/duplicate-candidates.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "raycast-2026-10-09-1a848d",
+      "exposure_sources": [
+        "docs/review-2026-11-10/duplicate-candidates.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "raycast-2026-10-09-2cc949",
+      "exposure_sources": [
+        "docs/review-2026-11-10/duplicate-candidates.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "raycast-2026-10-09-38e2e2",
+      "exposure_sources": [
+        "docs/review-2026-11-10/duplicate-candidates.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "raycast-2026-10-09-5389ba",
+      "exposure_sources": [
+        "docs/review-2026-11-10/duplicate-candidates.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "raycast-2026-10-09-5a7c61",
+      "exposure_sources": [
+        "docs/review-2026-11-10/duplicate-candidates.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "raycast-2026-10-09-5f9800",
+      "exposure_sources": [
+        "docs/review-2026-11-10/duplicate-candidates.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "raycast-2026-10-09-868467",
+      "exposure_sources": [
+        "docs/review-2026-11-10/duplicate-candidates.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "raycast-2026-10-09-a80f41",
+      "exposure_sources": [
+        "docs/review-2026-11-10/duplicate-candidates.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "raycast-2026-10-09-aebf65",
+      "exposure_sources": [
+        "docs/review-2026-11-10/duplicate-candidates.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "raycast-2026-10-16-038e14",
+      "exposure_sources": [
+        "docs/review-2026-11-10/duplicate-candidates.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "raycast-2026-10-16-109564",
+      "exposure_sources": [
+        "docs/review-2026-11-10/duplicate-candidates.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "raycast-2026-10-16-343ff8",
+      "exposure_sources": [
+        "docs/review-2026-11-10/duplicate-candidates.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "raycast-2026-10-16-3ec7be",
+      "exposure_sources": [
+        "docs/review-2026-11-10/duplicate-candidates.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "raycast-2026-10-16-52d8af",
+      "exposure_sources": [
+        "docs/review-2026-11-10/duplicate-candidates.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "raycast-2026-10-16-54d6d8",
+      "exposure_sources": [
+        "docs/review-2026-11-10/duplicate-candidates.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "raycast-2026-10-16-5895a4",
+      "exposure_sources": [
+        "docs/review-2026-11-10/duplicate-candidates.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "raycast-2026-10-16-7f481e",
+      "exposure_sources": [
+        "docs/review-2026-11-10/duplicate-candidates.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "raycast-2026-10-16-838564",
+      "exposure_sources": [
+        "docs/review-2026-11-10/duplicate-candidates.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "raycast-2026-10-16-8a886e",
+      "exposure_sources": [
+        "docs/review-2026-11-10/duplicate-candidates.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "raycast-2026-10-16-8d0d0e",
+      "exposure_sources": [
+        "docs/review-2026-11-10/duplicate-candidates.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "raycast-2026-10-16-a49be1",
+      "exposure_sources": [
+        "docs/review-2026-11-10/duplicate-candidates.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "raycast-2026-10-16-b7f700",
+      "exposure_sources": [
+        "docs/review-2026-11-10/duplicate-candidates.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "raycast-2026-10-16-bbc58a",
+      "exposure_sources": [
+        "docs/review-2026-11-10/duplicate-candidates.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "raycast-2026-10-16-bebff4",
+      "exposure_sources": [
+        "docs/review-2026-11-10/duplicate-candidates.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "raycast-2026-10-16-ce5458",
+      "exposure_sources": [
+        "docs/review-2026-11-10/duplicate-candidates.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "raycast-2026-10-16-f2436c",
+      "exposure_sources": [
+        "docs/review-2026-11-10/duplicate-candidates.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "raycast-2026-10-16-f34b5c",
+      "exposure_sources": [
+        "docs/review-2026-11-10/duplicate-candidates.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "raycast-2026-10-22-055b91",
+      "exposure_sources": [
+        "docs/review-2026-11-10/duplicate-candidates.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "raycast-2026-10-22-175dd4",
+      "exposure_sources": [
+        "docs/review-2026-11-10/duplicate-candidates.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "raycast-2026-10-22-2222eb",
+      "exposure_sources": [
+        "docs/review-2026-11-10/duplicate-candidates.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "raycast-2026-10-22-674fa4",
+      "exposure_sources": [
+        "docs/review-2026-11-10/duplicate-candidates.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "raycast-2026-10-22-6d0235",
+      "exposure_sources": [
+        "docs/review-2026-11-10/duplicate-candidates.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "raycast-2026-10-22-86f1e4",
+      "exposure_sources": [
+        "docs/review-2026-11-10/duplicate-candidates.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "raycast-2026-10-22-892e16",
+      "exposure_sources": [
+        "docs/review-2026-11-10/duplicate-candidates.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "raycast-2026-10-22-a5ceb9",
+      "exposure_sources": [
+        "docs/review-2026-11-10/duplicate-candidates.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "raycast-2026-10-22-cd1b9e",
+      "exposure_sources": [
+        "docs/review-2026-11-10/duplicate-candidates.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "raycast-2026-10-22-d0fe95",
+      "exposure_sources": [
+        "docs/review-2026-11-10/duplicate-candidates.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "raycast-2026-10-22-d736bb",
+      "exposure_sources": [
+        "docs/review-2026-11-10/duplicate-candidates.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "raycast-2026-10-22-dc9438",
+      "exposure_sources": [
+        "docs/review-2026-11-10/duplicate-candidates.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "raycast-2026-10-22-de4944",
+      "exposure_sources": [
+        "docs/review-2026-11-10/duplicate-candidates.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "raycast-2026-10-22-e70c05",
+      "exposure_sources": [
+        "docs/review-2026-11-10/duplicate-candidates.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "raycast-2026-10-28-0e7964",
+      "exposure_sources": [
+        "docs/review-2026-11-10/duplicate-candidates.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "raycast-2026-10-28-200ff6",
+      "exposure_sources": [
+        "docs/review-2026-11-10/duplicate-candidates.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "raycast-2026-10-28-7ba33d",
+      "exposure_sources": [
+        "docs/review-2026-11-10/duplicate-candidates.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "raycast-2026-10-28-838a1e",
+      "exposure_sources": [
+        "docs/review-2026-11-10/duplicate-candidates.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "raycast-2026-10-28-94d8c1",
+      "exposure_sources": [
+        "docs/review-2026-11-10/duplicate-candidates.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "raycast-2026-10-28-d73de9",
+      "exposure_sources": [
+        "docs/review-2026-11-10/duplicate-candidates.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "raycast-2026-10-28-e1c669",
+      "exposure_sources": [
+        "docs/review-2026-11-10/duplicate-candidates.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "raycast-2026-10-28-fd8d05",
+      "exposure_sources": [
+        "docs/review-2026-11-10/duplicate-candidates.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "raycast-2026-11-04-02617a",
+      "exposure_sources": [
+        "docs/review-2026-11-10/duplicate-candidates.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "raycast-2026-11-04-109ec7",
+      "exposure_sources": [
+        "docs/review-2026-11-10/duplicate-candidates.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "raycast-2026-11-04-172cfa",
+      "exposure_sources": [
+        "docs/review-2026-11-10/duplicate-candidates.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "raycast-2026-11-04-31ab52",
+      "exposure_sources": [
+        "docs/review-2026-11-10/duplicate-candidates.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "raycast-2026-11-04-40b7c3",
+      "exposure_sources": [
+        "docs/review-2026-11-10/duplicate-candidates.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "raycast-2026-11-04-456807",
+      "exposure_sources": [
+        "docs/review-2026-11-10/duplicate-candidates.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "raycast-2026-11-04-539b72",
+      "exposure_sources": [
+        "docs/review-2026-11-10/latest-samples.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "raycast-2026-11-04-5658ce",
+      "exposure_sources": [
+        "docs/review-2026-11-10/duplicate-candidates.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "raycast-2026-11-04-9ef173",
+      "exposure_sources": [
+        "docs/review-2026-11-10/duplicate-candidates.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "raycast-2026-11-04-bfd5fc",
+      "exposure_sources": [
+        "docs/review-2026-11-10/latest-samples.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "raycast-2026-11-04-c7188c",
+      "exposure_sources": [
+        "docs/review-2026-11-10/duplicate-candidates.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "raycast-2026-11-04-fd1d45",
+      "exposure_sources": [
+        "docs/review-2026-11-10/duplicate-candidates.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "recraft-2026-11-05-6fa2a1",
+      "exposure_sources": [
+        "docs/review-2026-11-10/latest-samples.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "replit-2026-10-30-ac9822",
+      "exposure_sources": [
+        "docs/review-2026-11-10/latest-samples.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "replit-2026-10-30-f1941f",
+      "exposure_sources": [
+        "docs/review-2026-11-10/latest-samples.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "runway-2026-10-15-d00432",
+      "exposure_sources": [
+        "docs/review-2026-11-10/latest-samples.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "runway-2026-10-26-fa9e78",
+      "exposure_sources": [
+        "docs/review-2026-11-10/latest-samples.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "suno-2026-10-29-6c2a34",
+      "exposure_sources": [
+        "docs/review-2026-11-10/latest-samples.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "suno-2026-11-06-cd682d",
+      "exposure_sources": [
+        "docs/review-2026-11-10/latest-samples.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "superwhisper-2023-11-11-69b1c7",
+      "exposure_sources": [
+        "docs/review-2026-11-10/duplicate-candidates.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "superwhisper-2023-11-11-9726c7",
+      "exposure_sources": [
+        "docs/review-2026-11-10/duplicate-candidates.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "superwhisper-2023-11-11-c59966",
+      "exposure_sources": [
+        "docs/review-2026-11-10/duplicate-candidates.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "superwhisper-2023-11-11-d68347",
+      "exposure_sources": [
+        "docs/review-2026-11-10/duplicate-candidates.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "superwhisper-2024-01-12-041eb6",
+      "exposure_sources": [
+        "docs/review-2026-11-10/duplicate-candidates.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "superwhisper-2024-01-12-d4cadb",
+      "exposure_sources": [
+        "docs/review-2026-11-10/duplicate-candidates.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "superwhisper-2024-03-25-752db4",
+      "exposure_sources": [
+        "docs/review-2026-11-10/duplicate-candidates.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "superwhisper-2024-03-25-f0b981",
+      "exposure_sources": [
+        "docs/review-2026-11-10/duplicate-candidates.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "superwhisper-2024-09-03-fb03e3",
+      "exposure_sources": [
+        "docs/review-2026-11-10/duplicate-candidates.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "superwhisper-2024-09-03-fc09fa",
+      "exposure_sources": [
+        "docs/review-2026-11-10/duplicate-candidates.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "superwhisper-2024-09-03-fc3fd6",
+      "exposure_sources": [
+        "docs/review-2026-11-10/duplicate-candidates.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "superwhisper-2026-03-11-2a5652",
+      "exposure_sources": [
+        "docs/review-2026-11-10/duplicate-candidates.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "superwhisper-2026-03-11-b35b04",
+      "exposure_sources": [
+        "docs/review-2026-11-10/duplicate-candidates.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "superwhisper-2026-03-11-c137a6",
+      "exposure_sources": [
+        "docs/review-2026-11-10/duplicate-candidates.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "superwhisper-2026-03-11-f75b60",
+      "exposure_sources": [
+        "docs/review-2026-11-10/duplicate-candidates.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "superwhisper-2026-11-06-9daa09",
+      "exposure_sources": [
+        "docs/review-2026-11-10/content-flags.json",
+        "docs/review-2026-11-10/latest-samples.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "superwhisper-2026-11-06-b3cc27",
+      "exposure_sources": [
+        "docs/review-2026-11-10/latest-samples.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "synthesia-2026-10-23-833fff",
+      "exposure_sources": [
+        "docs/review-2026-11-10/latest-samples.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "synthesia-2026-10-27-1e394e",
+      "exposure_sources": [
+        "docs/review-2026-11-10/latest-samples.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "v0-2026-10-19-65b2ba",
+      "exposure_sources": [
+        "docs/review-2026-11-10/latest-samples.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "v0-2026-10-19-aa0d90",
+      "exposure_sources": [
+        "docs/review-2026-11-10/latest-samples.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "windsurf-2026-10-30-98adbd",
+      "exposure_sources": [
+        "docs/review-2026-11-10/latest-samples.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "windsurf-2026-10-30-eae1be",
+      "exposure_sources": [
+        "docs/review-2026-11-10/latest-samples.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "wispr-flow-2026-10-19-7fd033",
+      "exposure_sources": [
+        "docs/review-2026-11-10/latest-samples.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "wispr-flow-2026-10-30-39f96f",
+      "exposure_sources": [
+        "docs/review-2026-11-10/latest-samples.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    },
+    {
+      "card_id": "zai-api-2026-08-26-988cf8",
+      "exposure_sources": [
+        "docs/review-2026-11-10/latest-samples.json"
+      ],
+      "reason": "Known evidence accounted for by independent-evaluation readiness audit v1; never an unseen v2 case."
+    }
+  ]
+}

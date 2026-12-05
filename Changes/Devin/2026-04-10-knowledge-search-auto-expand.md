@@ -1,24 +1,13 @@
 ---
 card_id: devin-2026-04-10-fdf6ca
 date: '2026-04-10'
-description: 'Devin · 2026-04-10 · Context Window: When you search your knowledge
-  base, any folder containing a matching note now automatically expands so you can
-  see the…'
-diffusion:
-  first_in_tracked: '[[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click
-    to select a range]]'
-  inference: No adoption, equivalence, or causation claim.
-  lag_days: 2396
-  relation: same-theme-chronology
-  role: later-observed
-  scope: tracked-products-only
-  theme: context-window
-  tracked_products_count: 45
+description: 'Devin · 2026-04-10 · Other changes: When you search your knowledge base,
+  any folder containing a matching note now automatically expands so you can see the…'
 evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 9e4d855c3973aac956f3346310684711eb92e4d1ffd4aa96968e02fac62a0b08
+machine_hash: cacd96551fdc70db47d2cb799bb1ea7866a5f8216e09b502fdd6f671c9e4d1c9
 product: devin
 product_name: Devin
 record:
@@ -41,19 +30,14 @@ record:
   slug: knowledge-search-auto-expand
   source_release: devin-2026-04-10-2026-04-10-5fcce17c
   source_type: devin_changelog
-  theme: context-window
+  theme: uncategorized
+  theme_resolution: semantic-boundary-review-v1
+  theme_review_reason: semantic boundary requires source-context review
   title: Knowledge Search Auto-Expand
   type: change
-related_changes:
-- '[[Changes/Claude Code/2026-04-09-added-exclude-dynamic-system-prompt-sections-flag-to-print-mode-for-improved-cro|Added
-  --exclude-dynamic-system-prompt-sections flag to print mode for improved…]]'
-- '[[Changes/Claude Code/2026-04-10-improved-tool-not-available-errors-to-explain-why-and-how-to-proceed-when-the-mo|Improved
-  tool-not-available errors to explain why and how to proceed when the model…]]'
-- '[[Changes/Codex CLI/2026-04-10-4-context-window-changes-in-rust-v0-119-0|4 Context
-  Window changes in rust-v0.119.0]]'
 source_release: '[[Releases/Devin/devin-2026-04-10-2026-04-10-5fcce17c|devin-2026-04-10-2026-04-10-5fcce17c]]'
 source_type: devin_changelog
-theme: context-window
+theme: uncategorized
 title: Knowledge Search Auto-Expand
 type: change
 ---
@@ -61,7 +45,7 @@ type: change
 <!-- chronolog:begin region="header" -->
 # Knowledge Search Auto-Expand
 
-**Devin** · 2026-04-10 · [[Themes/context-window|Context Window]] · Launch · [Official source](https://docs.devin.ai/release-notes/2026) · from [[Releases/Devin/devin-2026-04-10-2026-04-10-5fcce17c|Devin updates — 2026-04-10]]
+**Devin** · 2026-04-10 · Other changes · Launch · [Official source](https://docs.devin.ai/release-notes/2026) · from [[Releases/Devin/devin-2026-04-10-2026-04-10-5fcce17c|Devin updates — 2026-04-10]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -89,16 +73,11 @@ type: change
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Context Window
 
-- Earlier: 2026-04-10 · Codex CLI · [[Changes/Codex CLI/2026-04-10-4-context-window-changes-in-rust-v0-119-0|4 Context Window changes in rust-v0.119.0]]
-- Later: 2026-04-11 · Codex CLI · [[Changes/Codex CLI/2026-04-11-3-context-window-changes-in-rust-v0-120-0|3 Context Window changes in rust-v0.120.0]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
-## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

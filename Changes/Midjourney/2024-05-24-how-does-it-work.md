@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: b9388d53a337686fe80a6fe9ef795d9c437ebe023549ab49c7cf1257d5d87d97
+machine_hash: e9e1cdfc0f453bc03d4b24900408191a00ae8cb65e58af2bd2c64ae99429a9df
 product: midjourney
 product_name: Midjourney
 record:
@@ -60,6 +60,8 @@ type: change
 # How does it work?
 
 **Midjourney** · 2024-05-24 · [[Themes/editor-experience|Editor Experience]] · Launch · [Official source](https://updates.midjourney.com/create-with-friends-in-private-rooms/) · from [[Releases/Midjourney/midjourney-2024-05-24-https-updates-midjourney-com-create-with-friends-in-private-room-70831dda|Create Rooms to Use Midjourney with Friends]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -84,7 +86,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

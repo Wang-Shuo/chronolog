@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 11b97a6fc55fd08de8d217594ed010404823dcd11020d12297f607b4b409e19f
+machine_hash: f055efdda6e033f25fd4f3c23e3abc0c06a52ec9e1eeab4a660c7adef84f1884
 product: synthesia
 product_name: Synthesia
 record:
@@ -70,6 +70,8 @@ type: change
 # Experiment with media creation in AI Playground
 
 **Synthesia** · 2025-12-09 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://www.synthesia.io/updates/experiment-with-media-creation-in-ai-playground) · from [[Releases/Synthesia/synthesia-2025-12-09-https-www-synthesia-io-updates-experiment-with-media-creation-in-992b8e21|Experiment with media creation in AI Playground]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -92,7 +94,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

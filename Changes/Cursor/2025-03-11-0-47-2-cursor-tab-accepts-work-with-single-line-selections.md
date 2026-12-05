@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: b72d7cb61bba8792adf98408b1961156bbcda2463966f776b7d9e392c32694fd
+machine_hash: a1a8498e4a14f51276d58cb2aee19b32a3e4575c52d7b813d2d9eb9ed258a807
 product: cursor
 product_name: Cursor
 record:
@@ -57,6 +57,8 @@ type: change
 # 0.47.2: Cursor Tab accepts work with single-line selections
 
 **Cursor** · 2025-03-11 · [[Themes/editor-experience|Editor Experience]] · [Official source](https://cursor.com/changelog/0-47-x) · from [[Releases/Cursor/cursor-2025-03-11-0-47-x-https-cursor-com-changelog-0-47-x-eebf8f2e|Reliability, Keyboard Shortcuts & Early access opt-in]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -88,7 +90,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

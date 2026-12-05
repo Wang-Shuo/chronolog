@@ -1,23 +1,23 @@
 ---
 card_id: raycast-2026-07-03-273ff6
 date: '2026-07-03'
-description: 'Raycast · 2026-07-03 · Files and Data: File Search : You can now search
-  contents of text documents from within File Search and Root Search'
+description: 'Raycast · 2026-07-03 · Interface Experience: File Search : You can now
+  search contents of text documents from within File Search and Root Search'
 diffusion:
-  first_in_tracked: '[[Changes/Descript/2019-09-18-in-document-export-there-s-a-field-where-the-user-can-add-the-number-of-seconds|Timecode
-    offset]]'
+  first_in_tracked: '[[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed
+    Sidebar]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 2480
+  lag_days: 2637
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
-  theme: file-data
+  theme: interface-experience
   tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 346582fd508a5bc4cdb2562d3c01272d70aa8cd654aead70288ac9b7bc025439
+machine_hash: 054c3f43208a07159d005afd9166c8ac80549cee6299446f4860920a0c4bfcfc
 product: raycast
 product_name: Raycast
 record:
@@ -38,20 +38,21 @@ record:
   slug: file-search-you-can-now-search-contents-of-text-documents-from-within-file-searc
   source_release: raycast-2026-07-03-macos-0-67-dd0a157a
   source_type: raycast_changelog
-  theme: file-data
+  theme: interface-experience
+  theme_resolution: semantic-boundary-review-v1
   title: 'File Search : You can now search contents of text documents from within
     File Search…'
   type: change
 related_changes:
-- '[[Changes/Microsoft 365 Copilot/2026-07-01-metadata-understanding-support-for-queries-scoped-to-sharepoint-document-librari|Metadata
-  understanding support for queries scoped to SharePoint document libraries…]]'
-- '[[Changes/Microsoft 365 Copilot/2026-07-01-create-word-documents-from-copilot-notebooks-windows-web-microsoft-365-copilot-a|Create
-  Word documents from Copilot Notebooks Windows, Web (Microsoft 365 Copilot app)]]'
-- '[[Changes/Microsoft 365 Copilot/2026-07-01-create-excel-spreadsheets-from-copilot-notebooks-windows-web-microsoft-365-copil|Create
-  Excel spreadsheets from Copilot Notebooks Windows…]]'
+- '[[Changes/Kimi Code/2026-07-02-let-the-web-sidebar-collapse-an-expanded-workspace-session-list-back-to-its-firs|Let
+  the web sidebar collapse an expanded workspace session list back to its first page]]'
+- '[[Changes/Raycast/2026-07-02-ai-added-support-to-search-for-providers-in-model-picker|AI:
+  Added support to search for providers in model picker]]'
+- '[[Changes/Claude Code/2026-07-03-changed-askuserquestion-dialogs-to-no-longer-auto-continue-by-default-opt-into-a|Changed
+  AskUserQuestion dialogs to no longer auto-continue by default]]'
 source_release: '[[Releases/Raycast/raycast-2026-07-03-macos-0-67-dd0a157a|raycast-2026-07-03-macos-0-67-dd0a157a]]'
 source_type: raycast_changelog
-theme: file-data
+theme: interface-experience
 title: 'File Search : You can now search contents of text documents from within File
   Search…'
 type: change
@@ -60,7 +61,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # File Search : You can now search contents of text documents from within File Search…
 
-**Raycast** · 2026-07-03 · [[Themes/file-data|Files and Data]] · [Official source](https://www.raycast.com/changelog/macos/0-67) · from [[Releases/Raycast/raycast-2026-07-03-macos-0-67-dd0a157a|Raycast macos 0.67]]
+**Raycast** · 2026-07-03 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://www.raycast.com/changelog/macos/0-67) · from [[Releases/Raycast/raycast-2026-07-03-macos-0-67-dd0a157a|Raycast macos 0.67]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -72,7 +75,7 @@ type: change
 <!-- chronolog:begin region="context" -->
 ## Also in this release
 
-- [[Changes/Raycast/2026-07-03-file-search-can-now-help-you-find-files-by-their-text-contents|File Search can now help you find files by their text contents]] · Files and Data
+- [[Changes/Raycast/2026-07-03-file-search-can-now-help-you-find-files-by-their-text-contents|File Search can now help you find files by their text contents]] · Interface Experience
 - [[Changes/Raycast/2026-07-03-ui-aligned-date-picker-icon-indicator-treatment-with-other-selects-cf97f3|UI : Aligned date picker icon/indicator treatment with other selects]] · Interface Experience
 - [[Changes/Raycast/2026-07-03-file-search-new-file-search-index-backend-which-should-improve-indexing-and-sear|File Search : New File Search index backend which should improve indexing and search…]] · Reliability and Performance
 - [[Changes/Raycast/2026-07-03-hyper-key-added-secure-input-compatibility-mode-when-enabled-you-can-use-hyper-k|Hyper Key : Added Secure Input Compatibility mode]] · Context Window
@@ -80,16 +83,16 @@ type: change
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Files and Data
+## Nearby in Interface Experience
 
-- Earlier: 2026-07-01 · Microsoft 365 Copilot · [[Changes/Microsoft 365 Copilot/2026-07-01-create-excel-spreadsheets-from-copilot-notebooks-windows-web-microsoft-365-copil|Create Excel spreadsheets from Copilot Notebooks Windows…]]
-- Later: 2026-07-03 · Raycast · [[Changes/Raycast/2026-07-03-file-search-can-now-help-you-find-files-by-their-text-contents-662015|File Search can now help you find files by their text contents]]
+- Earlier: 2026-07-03 · Claude Code · [[Changes/Claude Code/2026-07-03-changed-askuserquestion-dialogs-to-no-longer-auto-continue-by-default-opt-into-a|Changed AskUserQuestion dialogs to no longer auto-continue by default]]
+- Later: 2026-07-03 · Raycast · [[Changes/Raycast/2026-07-03-ui-aligned-date-picker-icon-indicator-treatment-with-other-selects|UI : Aligned date picker icon/indicator treatment with other selects]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-in-document-export-there-s-a-field-where-the-user-can-add-the-number-of-seconds|Timecode offset]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 80dd991b3b5f1901ba7dd7321921645285b5c811484feffcdfb3638aa9194657
+machine_hash: cc8cfe57782eb7beb0c97702166a1075021a54ab4534bdcbf0f0acd27211b513
 product: raycast
 product_name: Raycast
 record:
@@ -43,10 +43,10 @@ record:
     load in macOS 14'
   type: change
 related_changes:
+- '[[Changes/Ollama/2024-07-30-ollama-on-windows-will-now-show-better-error-messages-if-required-files-are-miss|Ollama
+  on Windows will now show better error messages if required files are missing]]'
 - '[[Changes/Descript/2024-07-31-file-upload-speed-boost-on-web|File upload speed
   boost on Web]]'
-- '[[Changes/Descript/2024-08-14-flatten-tracks-on-web-and-desktop-preview|Flatten
-  Tracks on Web and Desktop preview]]'
 - "[[Changes/Open WebUI/2024-08-14-haptic-feedback-on-support-devices-android-devices-now-support-haptic-feedback-f|\U0001F933
   Haptic Feedback on Support Devices]]"
 source_release: '[[Releases/Raycast/raycast-2024-08-14-macos-v1-1-81-0-cef71fe4|raycast-2024-08-14-macos-v1-1-81-0-cef71fe4]]'
@@ -61,6 +61,8 @@ type: change
 # Send Screen to AI Chat : Addressed issue where the attachment would not load in macOS 14
 
 **Raycast** · 2024-08-14 · [[Themes/mobile-desktop|Mobile and Desktop]] · [Official source](https://www.raycast.com/changelog/macos-v1/1-81-0) · from [[Releases/Raycast/raycast-2024-08-14-macos-v1-1-81-0-cef71fe4|Raycast macos-v1 1.81.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -89,7 +91,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

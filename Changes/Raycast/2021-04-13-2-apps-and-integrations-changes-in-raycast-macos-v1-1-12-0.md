@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 14b6ba50d91d5c9833313e792249d490e110dc08db190f0647b43ac5345579c6
+machine_hash: fe8c908bea01f897791575ce565a8710f44dd0abb32e6e5be91addaf7fe79193
 product: raycast
 product_name: Raycast
 record:
@@ -43,12 +43,11 @@ record:
   title: 2 Apps and Integrations changes in Raycast macos-v1 1.12.0
   type: change
 related_changes:
+- '[[Changes/Raycast/2020-12-22-floating-notes|Floating Notes]]'
 - '[[Changes/Raycast/2021-01-20-2-apps-and-integrations-changes-in-raycast-macos-v1-1-6-0|2
   Apps and Integrations changes in Raycast macos-v1 1.6.0]]'
 - '[[Changes/Raycast/2021-02-18-jira-added-an-action-to-copy-issue-key-and-title|Jira:
   Added an action to copy issue key and title]]'
-- '[[Changes/Raycast/2021-03-08-added-an-action-to-show-info-in-finder-for-apps-in-the-root-search|Added
-  an action to show info in Finder for apps in the root search]]'
 source_release: '[[Releases/Raycast/raycast-2021-04-13-macos-v1-1-12-0-6107a81a|raycast-2021-04-13-macos-v1-1-12-0-6107a81a]]'
 source_type: raycast_changelog
 theme: apps-integrations
@@ -60,6 +59,8 @@ type: change
 # 2 Apps and Integrations changes in Raycast macos-v1 1.12.0
 
 **Raycast** · 2021-04-13 · [[Themes/apps-integrations|Apps and Integrations]] · Digest · [Official source](https://www.raycast.com/changelog/macos-v1/1-12-0) · from [[Releases/Raycast/raycast-2021-04-13-macos-v1-1-12-0-6107a81a|Raycast macos-v1 1.12.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -76,7 +77,7 @@ Source: https://www.raycast.com/changelog/macos-v1/1-12-0
 ## Also in this release
 
 - [[Changes/Raycast/2021-04-13-3-interface-experience-changes-in-raycast-macos-v1-1-12-0|3 Interface Experience changes in Raycast macos-v1 1.12.0]] · Interface Experience
-- [[Changes/Raycast/2021-04-13-root-search-apps-that-do-not-have-a-bundle-identifier-are-now-listed-in-search-r|Root Search : Apps that do not have a "bundle identifier" are now listed in search results]] · Search and Browsing
+- [[Changes/Raycast/2021-04-13-root-search-apps-that-do-not-have-a-bundle-identifier-are-now-listed-in-search-r|Root Search : Apps that do not have a "bundle identifier" are now listed in search results]] · Interface Experience
 - [[Changes/Raycast/2021-04-13-preferences-preview-preferences-tab-was-renamed-to-advanced|Preferences: "Preview" preferences tab was renamed to "Advanced"]] · Editor Experience
 - [[Changes/Raycast/2021-04-13-script-commands-add-refreshtime-parameter-for-inline-scripts-to-the-create-scrip|Script Commands: Add refreshTime parameter for inline scripts…]] · Developer Workflow
 - [[Changes/Raycast/2021-04-13-12-other-changes-in-raycast-macos-v1-1-12-0|12 other changes in Raycast macos-v1 1.12.0]] · Other changes
@@ -85,14 +86,14 @@ Source: https://www.raycast.com/changelog/macos-v1/1-12-0
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Apps and Integrations
 
-- Earlier: 2021-03-08 · Raycast · [[Changes/Raycast/2021-03-08-added-an-action-to-show-info-in-finder-for-apps-in-the-root-search|Added an action to show info in Finder for apps in the root search]]
-- Later: 2021-04-28 · Raycast · [[Changes/Raycast/2021-04-28-root-search-added-ability-to-hide-individual-applications-in-preferences-extensi|Root Search : Added ability to hide individual applications in Preferences…]]
+- Earlier: 2021-02-18 · Raycast · [[Changes/Raycast/2021-02-18-jira-added-an-action-to-copy-issue-key-and-title|Jira: Added an action to copy issue key and title]]
+- Later: 2021-05-13 · Notion · [[Changes/Notion/2021-05-13-zapier-integration|Zapier integration]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

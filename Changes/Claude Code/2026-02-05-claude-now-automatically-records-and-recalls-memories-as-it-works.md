@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: b48229e499538bfb3b4abf414be0d721a957e6e352017901a8b8968fbd0a4143
+machine_hash: 700443f4b1831398e136c8d2cfcf60187f6655610345b7df0cc6ef9b15b4bb7d
 product: claude-code
 product_name: Claude Code
 record:
@@ -38,11 +38,16 @@ record:
   source_release: claude-code-2026-02-05-v2-1-32-github-283457817-0910feb0
   source_type: github_releases
   theme: memory
+  theme_review:
+    rationale: The product explicitly records and recalls memories.
+    reviewed_on: '2026-11-10'
+    reviewer: Codex · archived-evidence semantic review
+    source_sha256: d7bc168253d5d22bf9f812608a24ebdb44224ad692c3dc07172b442c2506a7c7
+    theme: memory
   title: Claude now automatically records and recalls memories as it works
   type: change
 related_changes:
-- '[[Changes/GitHub Copilot CLI/2026-01-30-better-handle-large-results-from-grep-and-glob-tools-to-avoid-memory-issues|Better
-  handle large results from grep and glob tools to avoid memory issues]]'
+- '[[Changes/Windsurf/2026-01-30-arena-mode|Arena Mode]]'
 - '[[Changes/Codex CLI/2026-01-31-6-memory-and-personalization-changes-in-rust-v0-93-0|6
   Memory and Personalization changes in rust-v0.93.0]]'
 - '[[Changes/Codex CLI/2026-02-02-7-memory-and-personalization-changes-in-rust-v0-94-0|7
@@ -58,6 +63,8 @@ type: change
 # Claude now automatically records and recalls memories as it works
 
 **Claude Code** · 2026-02-05 · [[Themes/memory|Memory and Personalization]] · [Official source](https://github.com/anthropics/claude-code/releases/tag/v2.1.32) · from [[Releases/Claude Code/claude-code-2026-02-05-v2-1-32-github-283457817-0910feb0|v2.1.32]]
+
+Theme classification reviewed: 2026-11-10 · Codex · archived-evidence semantic review. This is not a capability launch-date review.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,7 +94,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-20 · ChatGPT · [[Changes/ChatGPT/2023-07-20-we-re-starting-to-roll-out-custom-instructions-giving-you-more-control-over-chat-37833c|Custom instructions are rolling out in beta]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-20 · ChatGPT · [[Changes/ChatGPT/2023-07-20-we-re-starting-to-roll-out-custom-instructions-giving-you-more-control-over-chat-37833c|Custom instructions are rolling out in beta]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

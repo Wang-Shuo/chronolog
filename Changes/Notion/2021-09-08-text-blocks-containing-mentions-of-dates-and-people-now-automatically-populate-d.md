@@ -8,7 +8,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 4d93660f8d5f9d5700a316e454c04bfc402e468241ae3ebe83c50629dfd0751b
+machine_hash: f74792eb0d5ceb8951373044bc51e0954ab5ec6a33f2233518d47aa071ae9dbf
 product: notion
 product_name: Notion
 record:
@@ -60,7 +60,7 @@ type: change
 <!-- chronolog:begin region="context" -->
 ## Also in this release
 
-- [[Changes/Notion/2021-09-08-on-ios-you-can-now-close-your-mobile-keyboard-by-swiping-it-down|On iOS, you can now close your mobile keyboard by swiping it down]] · Mobile and Desktop
+- [[Changes/Notion/2021-09-08-on-ios-you-can-now-close-your-mobile-keyboard-by-swiping-it-down|On iOS, you can now close your mobile keyboard by swiping it down]] · Interface Experience
 - [[Changes/Notion/2021-09-08-now-it-s-much-easier-to-download-copy-share-images-from-ios-while-you-re-on-the|Now it's much easier to download, copy & share images from iOS while you're on the go]] · Interface Experience
 - [[Changes/Notion/2021-09-08-pages-load-faster-on-android|Pages load faster on Android 📈]] · Reliability and Performance
 - [[Changes/Notion/2021-09-08-better-url-properties-in-databases|Better URL properties in databases]] · Editor Experience

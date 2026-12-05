@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: a81b33b2a3f40dd637ea62b4ef61ce028b0e63327538a1250c296c38f6a6791a
+machine_hash: f19e5b378453293b543a4e8a67ff3085e268f9537ded453cc757dd21301dbdc7
 product: gemini
 product_name: Gemini
 record:
@@ -78,6 +78,8 @@ type: change
 # Go Beyond the Answer with Step-by-Step Guided Learning
 
 **Gemini** · 2025-08-06 · [[Themes/mobile-desktop|Mobile and Desktop]] · Launch · [Official source](https://gemini.google/us/release-notes/?hl=en) · from [[Releases/Gemini/gemini-2025-08-06-2025-08-06-0a3b54f6|Gemini updates — 2025-08-06]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -92,7 +94,7 @@ type: change
 ## Also in this release
 
 - [[Changes/Gemini/2025-08-06-students-get-one-free-year-of-google-ai-pro-in-the-us-japan-indonesia-korea-and|Students get one free year of Google AI Pro in the US, Japan, Indonesia, Korea, and Brazil]] · Model Support
-- [[Changes/Gemini/2025-08-06-understand-complex-topics-faster-with-integrated-visuals-and-youtube-videos|Understand Complex Topics Faster with Integrated Visuals and YouTube videos]] · Reliability and Performance
+- [[Changes/Gemini/2025-08-06-understand-complex-topics-faster-with-integrated-visuals-and-youtube-videos|Understand Complex Topics Faster with Integrated Visuals and YouTube videos]] · Learning Tools
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
@@ -105,7 +107,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 119ba837cb8243a05d395df8a35e0ddb50b4549141147e95c719a078409cd663
+machine_hash: d730eb9c2c401a39793d1b18a8b6cc1bde4b4f1344c4525026cc95ef9f4cd617
 product: github-copilot-cli
 product_name: GitHub Copilot CLI
 record:
@@ -46,7 +46,8 @@ record:
   title: 4 Apps and Integrations changes in v1.0.3
   type: change
 related_changes:
-- '[[Changes/ElevenLabs/2026-03-09-sdk-releases|SDK Releases]]'
+- '[[Changes/OpenCode/2026-03-08-core-fix-broken-mcp-toggling-in-tui|Core Fix broken
+  MCP toggling in TUI]]'
 - '[[Changes/ElevenLabs/2026-03-09-music|Music]]'
 - '[[Changes/GitHub Copilot CLI/2026-03-09-extensions-are-now-available-as-an-experimental-feature-ask-copilot-to-write-cus|Extensions
   are now available as an experimental feature]]'
@@ -61,6 +62,8 @@ type: change
 # 4 Apps and Integrations changes in v1.0.3
 
 **GitHub Copilot CLI** · 2026-03-09 · [[Themes/apps-integrations|Apps and Integrations]] · Digest · [Official source](https://github.com/github/copilot-cli/releases/tag/v1.0.3) · from [[Releases/GitHub Copilot CLI/github-copilot-cli-2026-03-09-v1-0-3-github-294937927-8c143137|1.0.3]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -100,7 +103,7 @@ Source: https://github.com/github/copilot-cli/releases/tag/v1.0.3
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

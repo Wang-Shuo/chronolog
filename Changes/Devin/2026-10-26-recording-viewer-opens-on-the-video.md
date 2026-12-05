@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: f854e6f5169b6159f054d36dc0eebbae3f34f62a90e25a64c519e00b9534cb0f
+machine_hash: 1fd4bf6dffed7e9294c4cd5750bc1fc45865cc8318ee8a1c2cce68be23291bc8
 product: devin
 product_name: Devin
 record:
@@ -43,10 +43,10 @@ record:
   title: Recording Viewer Opens on the Video
   type: change
 related_changes:
+- '[[Changes/Synthesia/2026-10-21-feature-synthesia-avatars-in-your-syren-videos-and-pick-preview-or-describe-your|Choose
+  Synthesia Avatars for your Syren videos]]'
 - '[[Changes/OpenClaw/2026-10-22-linux-camera-discovery-now-reports-an-unreadable-device-folder-as-an-error-inste|Linux
   camera discovery now reports an unreadable device folder as an error instead…]]'
-- '[[Changes/Krea/2026-10-24-video-upscale-picks-up-where-you-left-off|Video upscale
-  picks up where you left off]]'
 - '[[Changes/Krea/2026-10-24-reuse-parameters-on-the-video-tool-no-longer-crashes|Reuse
   parameters on the Video tool no longer crashes]]'
 source_release: '[[Releases/Devin/devin-2026-10-26-2026-10-26-ca7c552d|devin-2026-10-26-2026-10-26-ca7c552d]]'
@@ -60,6 +60,8 @@ type: change
 # Recording Viewer Opens on the Video
 
 **Devin** · 2026-10-26 · [[Themes/multimodal|Multimodal Input]] · Launch · [Official source](https://docs.devin.ai/release-notes/2026) · from [[Releases/Devin/devin-2026-10-26-2026-10-26-ca7c552d|Devin updates — 2026-10-26]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,7 +88,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

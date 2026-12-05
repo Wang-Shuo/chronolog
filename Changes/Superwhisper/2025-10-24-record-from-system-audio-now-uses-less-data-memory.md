@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 4a891121cbb54da55aaf6182f531aa5b953376006a239730571dc1694739d3dd
+machine_hash: b38dc2fa5d920f5ca5bd7a69ded677df209081cbd6947baa85a665ef3303a7de
 product: superwhisper
 product_name: Superwhisper
 record:
@@ -50,10 +50,10 @@ record:
   title: Record from system audio now uses less data & memory
   type: change
 related_changes:
+- '[[Changes/ChatGPT/2025-10-14-longer-memory-for-more-personalized-responses-775c35|Longer
+  memory for more personalized responses]]'
 - '[[Changes/ChatGPT/2025-10-15-chatgpt-now-manages-saved-memories-automatically-by-keeping-the-most-relevant-de-997f64|ChatGPT
   can now automatically manage saved memories so it’s even better…]]'
-- '[[Changes/Gemini CLI/2025-10-22-part-4-6-feat-telemetry-add-memory-monitor-with-activity-aware-recording-and-tes|Part
-  4/6 feat(telemetry): add memory monitor with activity-aware recording and tests]]'
 - '[[Changes/Claude/2025-10-23-claude-s-memory-on-max-and-pro-plans|Claude’s memory
   on Max and Pro plans]]'
 source_release: '[[Releases/Superwhisper/superwhisper-2025-10-24-macos-2-6-3-244be193|superwhisper-2025-10-24-macos-2-6-3-244be193]]'
@@ -67,6 +67,8 @@ type: change
 # Record from system audio now uses less data & memory
 
 **Superwhisper** · 2025-10-24 · [[Themes/memory|Memory and Personalization]] · [Official source](https://superwhisper.com/changelog?platform=macos) · from [[Releases/Superwhisper/superwhisper-2025-10-24-macos-2-6-3-244be193|Superwhisper macOS 2.6.3]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -93,7 +95,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-20 · ChatGPT · [[Changes/ChatGPT/2023-07-20-we-re-starting-to-roll-out-custom-instructions-giving-you-more-control-over-chat-37833c|Custom instructions are rolling out in beta]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-20 · ChatGPT · [[Changes/ChatGPT/2023-07-20-we-re-starting-to-roll-out-custom-instructions-giving-you-more-control-over-chat-37833c|Custom instructions are rolling out in beta]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

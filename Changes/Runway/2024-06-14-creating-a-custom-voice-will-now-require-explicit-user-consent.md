@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 81c31d24529a7fcd8abf82e3125a3de8ee9cfdb58c2047f081ff562e6decb516
+machine_hash: 160a2230f9b59df0d91c378ee3a6e8b37aa5f82e2ef0ed5bdbcb323692ab5e74
 product: runway
 product_name: Runway
 record:
@@ -60,6 +60,8 @@ type: change
 # Voice Verification
 
 **Runway** · 2024-06-14 · [[Themes/safety-privacy|Safety and Privacy]] · [Official source](https://runway.com/changelog) · from [[Releases/Runway/runway-2024-06-14-2024-06-14-voice-verification-958f4ed4|Voice Verification]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -82,7 +84,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

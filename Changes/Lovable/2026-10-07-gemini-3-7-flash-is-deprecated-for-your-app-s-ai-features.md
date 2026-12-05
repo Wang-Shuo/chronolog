@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: policy
-machine_hash: cac3431b01ecd8876823076a3d45ad4c73390fc46bb8c0f431d981ad369e70f7
+machine_hash: 076ee112b2fb10329c3a112d0e7e28954e9f302a447c4dbf3b447b72be2dc171
 product: lovable
 product_name: Lovable
 record:
@@ -72,6 +72,8 @@ type: change
 # Gemini 3.7 Flash is deprecated for your app's AI features
 
 **Lovable** · 2026-10-07 · [[Themes/model-support|Model Support]] · Policy · [Official source](https://docs.lovable.dev/changelog) · from [[Releases/Lovable/lovable-2026-10-07-2026-10-07-b6b5dd50|Lovable updates — 2026-10-07]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -97,7 +99,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

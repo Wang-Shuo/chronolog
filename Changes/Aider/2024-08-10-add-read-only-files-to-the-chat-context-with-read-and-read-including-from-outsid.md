@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: d2ef3c4e463b57af26e065ff3c38c038016c180a95278297f24f6662423bc071
+machine_hash: fb672c4df6078c063c49b40a8bd0cfb7cda3cc2d4f27aa04c620ab8f691c5c84
 product: aider
 product_name: Aider
 record:
@@ -59,6 +59,8 @@ type: change
 # Add read-only files to the chat context with `/read` and `--read`, including…
 
 **Aider** · 2024-08-10 · [[Themes/context-window|Context Window]] · [Official source](https://github.com/Aider-AI/aider/releases/tag/v0.49.0) · from [[Releases/Aider/aider-2024-08-10-v0-49-0-github-169642017-dab576d9|Aider v0.49.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,7 +89,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

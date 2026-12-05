@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 08987c15a70157c16bab4ed058255f2500b99811f5aa13cc77396bc563fcfc1f
+machine_hash: a1e54c15737896f350077559c22e046f4142ade2ddbb9bbd0120897de0fdacca
 product: ollama
 product_name: Ollama
 record:
@@ -59,6 +59,8 @@ type: change
 # MLX engine now has improved memory usage
 
 **Ollama** · 2026-02-24 · [[Themes/reliability-performance|Reliability and Performance]] · [Official source](https://github.com/ollama/ollama/releases/tag/v0.17.1) · from [[Releases/Ollama/ollama-2026-02-24-v0-17-1-github-289729999-4cd9fc05|v0.17.1]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -85,7 +87,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

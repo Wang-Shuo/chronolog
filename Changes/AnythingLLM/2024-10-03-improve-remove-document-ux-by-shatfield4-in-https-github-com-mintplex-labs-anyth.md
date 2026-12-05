@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: d3fa5c2c87405a1421dd2d0ddde8bb64036fbb7219250f5878af10c68b02f4b6
+machine_hash: 85ba11d1cd1565cca4870d8c3c24fbc2d5b56eabb61cd35e27fb0f242b4b210c
 product: anythingllm
 product_name: AnythingLLM
 record:
@@ -40,6 +40,12 @@ record:
   theme: file-data
   theme_matches: []
   theme_resolution: manual-semantic-rule-v1
+  theme_review:
+    rationale: The archived excerpt supports this product/theme scope.
+    reviewed_on: '2026-11-10'
+    reviewer: Codex · archived-evidence semantic review
+    source_sha256: 9f30c04c2ebbdeec3f362d82650897c55747e82806fe9f6e5e5ed33bfe4d23de
+    theme: file-data
   title: Improve remove document UX
   type: change
 related_changes:
@@ -59,6 +65,8 @@ type: change
 # Improve remove document UX
 
 **AnythingLLM** · 2024-10-03 · [[Themes/file-data|Files and Data]] · [Official source](https://github.com/Mintplex-Labs/anything-llm/releases/tag/v1.2.3) · from [[Releases/AnythingLLM/anythingllm-2024-10-03-v1-2-3-github-178300480-ed674445|AnythingLLM v1.2.3]]
+
+Theme classification reviewed: 2026-11-10 · Codex · archived-evidence semantic review. This is not a capability launch-date review.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -91,7 +99,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-in-document-export-there-s-a-field-where-the-user-can-add-the-number-of-seconds|Timecode offset]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-in-document-export-there-s-a-field-where-the-user-can-add-the-number-of-seconds|Timecode offset]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: d50c6078fb34bda23ce06242cc000d8c1057b360ccc7dc8b0034f03bd0e96470
+machine_hash: 02eaf941569a45713a7332e17b71cded1fd4b6aef3a0318b78e16df7376a79b2
 product: recraft
 product_name: Recraft
 record:
@@ -60,6 +60,8 @@ type: change
 # Step 3: Reuse and share styles
 
 **Recraft** · 2025-05-06 · [[Themes/collaboration|Collaboration]] · Launch · [Official source](https://feedback.recraft.ai/changelog/advanced-tools-for-brand-style-consistency) · from [[Releases/Recraft/recraft-2025-05-06-68af3864822d531e8dfad6e5-86a38eb3|Advanced tools for brand style consistency]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -76,13 +78,13 @@ type: change
 ## Nearby in Collaboration
 
 - Earlier: 2025-05-06 · Open WebUI · [[Changes/Open WebUI/2025-05-06-notes-feature-access-fixed-for-non-admins-fixed-an-issue-preventing-non-admin-us|📝 Notes Feature Access Fixed for Non-Admins]]
-- Later: 2025-05-06 · Windsurf · [[Changes/Windsurf/2025-05-06-teams-knowledge|Teams: Knowledge]]
+- Later: 2025-05-06 · Windsurf · [[Changes/Windsurf/2025-05-06-teams-features|Teams Features]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
+- Earliest classified record in the tracked set (unreviewed): 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

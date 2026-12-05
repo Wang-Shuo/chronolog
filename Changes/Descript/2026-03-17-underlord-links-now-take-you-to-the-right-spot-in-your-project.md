@@ -15,7 +15,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 3b300f6e35527abe9cccd393ec5fd2c3aa4752a88cf4d3fe704e35937352e665
+machine_hash: e0d8ee4fda12f8d0e68fa2815838dae116f0d0125f93e841ba50b57088ae41e3
 product: descript
 product_name: Descript
 record:
@@ -52,11 +52,11 @@ record:
   title: Underlord links now take you to the right spot in your project
   type: change
 related_changes:
+- '[[Changes/v0/2026-03-16-improved-diff-statistics-formatting-with-locale-specific-number-separators|Improved
+  diff statistics formatting with locale-specific number separators]]'
 - '[[Changes/Claude Code/2026-03-17-vscode-improved-plan-preview-tab-titles-to-use-the-plan-s-heading-instead-of-cla|VSCode
   Improved plan preview tab titles to use the plan''s heading instead…]]'
 - '[[Changes/Descript/2026-03-17-editor|Editor]]'
-- '[[Changes/Descript/2026-03-17-improved-contrast-in-dark-mode|Improved contrast
-  in Dark mode]]'
 source_release: '[[Releases/Descript/descript-2026-03-17-69b3257b60b225e10f6a3a28-246aeffc|descript-2026-03-17-69b3257b60b225e10f6a3a28-246aeffc]]'
 source_type: canny_changelog
 theme: editor-experience
@@ -68,6 +68,8 @@ type: change
 # Underlord links now take you to the right spot in your project
 
 **Descript** · 2026-03-17 · [[Themes/editor-experience|Editor Experience]] · Launch · [Official source](https://feedback.descript.com/changelog/release-roundupmarch-17th-2026) · from [[Releases/Descript/descript-2026-03-17-69b3257b60b225e10f6a3a28-246aeffc|Release roundup—March 17th, 2026]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -93,7 +95,6 @@ type: change
 - [[Changes/Descript/2026-03-17-generated-avatar-images-are-now-saved-in-your-project-files|Generated avatar images are now saved in your project files]] · Image Generation
 - [[Changes/Descript/2026-03-17-editor|Editor]] · Editor Experience
 - [[Changes/Descript/2026-03-17-translation-and-regenerate|Translation and regenerate]] · Interface Experience
-- [[Changes/Descript/2026-03-17-improved-contrast-in-dark-mode|Improved contrast in Dark mode]] · Editor Experience
 - [[Changes/Descript/2026-03-17-improved-regenerate-model|Improved Regenerate model]] · Model Support
 - [[Changes/Descript/2026-03-17-media-library-files-now-transcribe-automatically|Media Library files now transcribe automatically]] · Voice and Audio
 - [[Changes/Descript/2026-03-17-export-scenes|Export Scenes]] · Multimodal Input
@@ -105,6 +106,7 @@ type: change
 - [[Changes/Descript/2026-03-17-pacing-and-intonation-are-better-preserved-so-regenerated-audio-blends-more-smoo|Pacing and intonation are better preserved, so regenerated audio blends more…]] · Voice and Audio
 - [[Changes/Descript/2026-03-17-media-generation-a-single-place-to-generate-images-and-video|Media generation: a single place to generate images and video]] · Video Generation
 - [[Changes/Descript/2026-03-17-5-other-changes-in-release-roundup-march-17th-2026|5 other changes in Release roundup—March 17th, 2026]] · Other changes
+- [[Changes/Descript/2026-03-17-improved-contrast-in-dark-mode|Improved contrast in Dark mode]] · Other changes
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
@@ -117,7 +119,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

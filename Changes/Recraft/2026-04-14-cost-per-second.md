@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: pricing
-machine_hash: 36f8ccfaba566db481b746262f39e48939600c544273c9296aa60972097fab3d
+machine_hash: a8a7851672938145dc541d1f81617151fac21aed30222c669419ca5de38f156e
 product: recraft
 product_name: Recraft
 record:
@@ -62,6 +62,8 @@ type: change
 # Cost per second
 
 **Recraft** · 2026-04-14 · [[Themes/pricing-model|Pricing Model]] · Pricing · [Official source](https://feedback.recraft.ai/changelog/new-video-models-seedance-20-pixverse-and-wan) · from [[Releases/Recraft/recraft-2026-04-14-69ee83a3fe8b4b7e36da10e6-46f2a885|New video models: Seedance 2.0, PixVerse, and Wan]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -90,7 +92,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

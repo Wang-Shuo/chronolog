@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 2a93cdd57a9d2734e8a862c59c05ab190df0a0b4c26b77401879a5ed74e555a5
+machine_hash: a9eff75f68b829740a946ed6829ab0b4a5fbf8d9e26ec8d583802e4f4352df4d
 product: open-webui
 product_name: Open WebUI
 record:
@@ -66,10 +66,10 @@ record:
   title: 6 Memory and Personalization changes in v0.11.4
   type: change
 related_changes:
+- '[[Changes/Claude Code/2026-09-17-vscode-added-memory-and-instructions-entries-to-the-customize-menu-memory-shows|VSCode
+  Added Memory and Instructions entries to the Customize menu]]'
 - '[[Changes/Codex CLI/2026-09-17-7-memory-and-personalization-changes-in-rust-v0-155-0|7
   Memory and Personalization changes in rust-v0.155.0]]'
-- '[[Changes/OpenClaw/2026-09-19-31-memory-and-personalization-changes-in-v2026-9-5|31
-  Memory and Personalization changes in v2026.9.5]]'
 - '[[Changes/GitHub Copilot CLI/2026-09-21-tear-down-the-processes-an-internal-git-command-started-when-it-times-out-so-a-s|Tear
   down the processes an internal git command started when it times out, so a slow…]]'
 source_release: '[[Releases/Open WebUI/open-webui-2026-09-21-v0-11-4-github-393232555-90de9130|open-webui-2026-09-21-v0-11-4-github-393232555-90de9130]]'
@@ -83,6 +83,8 @@ type: change
 # 6 Memory and Personalization changes in v0.11.4
 
 **Open WebUI** · 2026-09-21 · [[Themes/memory|Memory and Personalization]] · Digest · [Official source](https://github.com/open-webui/open-webui/releases/tag/v0.11.4) · from [[Releases/Open WebUI/open-webui-2026-09-21-v0-11-4-github-393232555-90de9130|v0.11.4]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -136,7 +138,7 @@ Source: https://github.com/open-webui/open-webui/releases/tag/v0.11.4
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-20 · ChatGPT · [[Changes/ChatGPT/2023-07-20-we-re-starting-to-roll-out-custom-instructions-giving-you-more-control-over-chat-37833c|Custom instructions are rolling out in beta]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-20 · ChatGPT · [[Changes/ChatGPT/2023-07-20-we-re-starting-to-roll-out-custom-instructions-giving-you-more-control-over-chat-37833c|Custom instructions are rolling out in beta]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

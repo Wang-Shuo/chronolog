@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "complete": true,
+  "requested": 90,
+  "valid_predictions": 90,
+  "stop": null,
+  "run_manifest_sha256": "be02d2a4f4b60fa905ed13da293a5d6f8ee254f29fca2132649332af68bc2cd8",
+  "run_predictions_sha256": "65f6f8c25b2a855e0cfd92b96dcd2495f84204d4fe1ffaee0fe987f19a9d3b38"
+}

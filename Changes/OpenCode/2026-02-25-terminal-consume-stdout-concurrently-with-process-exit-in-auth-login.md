@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 6cc8d7540b47f067c08e1a0bd9cac40ae55fdde8d718e278664dce005a421233
+machine_hash: f23666be7b2237d0a68a03d738f436ddadaf8af8623bbe7191299b40aebcebd3
 product: opencode
 product_name: OpenCode
 record:
@@ -52,7 +52,8 @@ record:
   title: Terminal Consume stdout concurrently with process exit in auth login
   type: change
 related_changes:
-- '[[Changes/ElevenLabs/2026-02-23-elevenagents-f6efef|ElevenAgents]]'
+- '[[Changes/OpenCode/2026-02-19-3-account-and-access-changes-in-v1-2-7|3 Account
+  and Access changes in v1.2.7]]'
 - '[[Changes/Open WebUI/2026-02-23-3-account-and-access-changes-in-v0-8-4|3 Account
   and Access changes in v0.8.4]]'
 - '[[Changes/Codex CLI/2026-02-25-3-account-and-access-changes-in-rust-v0-105-0|3
@@ -68,6 +69,8 @@ type: change
 # Terminal Consume stdout concurrently with process exit in auth login
 
 **OpenCode** · 2026-02-25 · [[Themes/account-access|Account and Access]] · [Official source](https://opencode.ai/changelog/v1.2.14) · from [[Releases/OpenCode/opencode-2026-02-25-v1-2-14-5cf9c8b2|v1.2.14 + 1]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -94,7 +97,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

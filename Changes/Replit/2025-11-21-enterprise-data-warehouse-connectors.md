@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: expansion
-machine_hash: 0abd76f6836c1670680af7710bbab9679814ce60d61f79fee8dfa60743167d31
+machine_hash: 3e7c8410152ed14c96750a466ea6d2279356d869b503dc097231897f35002cf6
 product: replit
 product_name: Replit
 record:
@@ -47,10 +47,11 @@ record:
   title: Enterprise data warehouse connectors
   type: change
 related_changes:
+- '[[Changes/Cursor/2025-11-21-project-level-hooks-are-now-supported|Project level
+  hooks are now supported]]'
 - '[[Changes/Devin/2025-11-21-mcp-usage-tracking-for-enterprises|MCP Usage Tracking
   for Enterprises]]'
 - '[[Changes/ElevenLabs/2025-11-21-packages|Packages]]'
-- '[[Changes/ElevenLabs/2025-11-21-sdk-releases|SDK Releases]]'
 source_release: '[[Releases/Replit/replit-2025-11-21-2025-11-21-d3d6b6ca|replit-2025-11-21-2025-11-21-d3d6b6ca]]'
 source_type: replit_changelog
 theme: apps-integrations
@@ -62,6 +63,8 @@ type: change
 # Enterprise data warehouse connectors
 
 **Replit** · 2025-11-21 · [[Themes/apps-integrations|Apps and Integrations]] · Expansion · [Official source](https://docs.replit.com/updates/2025/11/21/changelog) · from [[Releases/Replit/replit-2025-11-21-2025-11-21-d3d6b6ca|Replit updates — 2025-11-21]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,14 +90,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Apps and Integrations
 
-- Earlier: 2025-11-21 · ElevenLabs · [[Changes/ElevenLabs/2025-11-21-sdk-releases|SDK Releases]]
+- Earlier: 2025-11-21 · ElevenLabs · [[Changes/ElevenLabs/2025-11-21-packages|Packages]]
 - Later: 2025-11-21 · Windsurf · [[Changes/Windsurf/2025-11-21-mcp-servers|MCP Servers]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

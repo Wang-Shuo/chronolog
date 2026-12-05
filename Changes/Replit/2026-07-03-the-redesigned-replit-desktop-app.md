@@ -1,23 +1,24 @@
 ---
 card_id: replit-2026-07-03-1e055a
 date: '2026-07-03'
-description: 'Replit · 2026-07-03 · Mobile and Desktop: The redesigned Replit Desktop
-  App brings the full Replit experience to your computer. You get the same building…'
+description: 'Replit · 2026-07-03 · Agent Mode: The redesigned Replit Desktop App
+  brings the full Replit experience to your computer. You get the same building experience
+  as…'
 diffusion:
-  first_in_tracked: '[[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command
-    + R to insert a speaker label (ctrl + R on Windows)]]'
+  first_in_tracked: '[[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents,
+    new docs]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 2791
+  lag_days: 1093
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
-  theme: mobile-desktop
+  theme: agent-mode
   tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: launch
-machine_hash: a8aa3152b950fb0a2a6e8c8f78037fa3a6ea854e16b9fb66f2ef4a9d9d0cb479
+machine_hash: ff027d78e434c930f8867390e15170a71261ae9cc4d147ba05fd49f7de5fdd40
 product: replit
 product_name: Replit
 record:
@@ -45,19 +46,20 @@ record:
   slug: the-redesigned-replit-desktop-app
   source_release: replit-2026-07-03-2026-07-03-1318c060
   source_type: replit_changelog
-  theme: mobile-desktop
+  theme: agent-mode
+  theme_resolution: semantic-boundary-review-v1
   title: The redesigned Replit Desktop App
   type: change
 related_changes:
-- '[[Changes/OpenCode/2026-07-01-5-mobile-and-desktop-changes-in-v1-17-13|5 Mobile
-  and Desktop changes in v1.17.13]]'
-- '[[Changes/Wispr Flow/2026-07-02-flow-now-switches-back-automatically-for-more-apps-ios|Flow
-  now switches back automatically for more apps (iOS)]]'
-- '[[Changes/Kimi Code/2026-07-03-keep-automatic-background-updates-from-flashing-a-console-window-on-windows|Keep
-  automatic background updates from flashing a console window on Windows]]'
+- '[[Changes/Runway/2026-07-02-introducing-agent-skills-build-an-ad-campaign-create-a-commercial-localize-your|Runway
+  Agent Skills]]'
+- '[[Changes/Devin/2026-07-03-slack-agent-renamed-to-normal|Slack !agent Renamed to
+  !normal]]'
+- '[[Changes/Kimi Code/2026-07-03-2-agent-mode-changes-in-kimi-code-0-22-2|2 Agent
+  Mode changes in Kimi Code 0.22.2]]'
 source_release: '[[Releases/Replit/replit-2026-07-03-2026-07-03-1318c060|replit-2026-07-03-2026-07-03-1318c060]]'
 source_type: replit_changelog
-theme: mobile-desktop
+theme: agent-mode
 title: The redesigned Replit Desktop App
 type: change
 ---
@@ -65,7 +67,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # The redesigned Replit Desktop App
 
-**Replit** · 2026-07-03 · [[Themes/mobile-desktop|Mobile and Desktop]] · Launch · [Official source](https://docs.replit.com/updates/2026/07/03/changelog) · from [[Releases/Replit/replit-2026-07-03-2026-07-03-1318c060|Replit updates — 2026-07-03]]
+**Replit** · 2026-07-03 · [[Themes/agent-mode|Agent Mode]] · Launch · [Official source](https://docs.replit.com/updates/2026/07/03/changelog) · from [[Releases/Replit/replit-2026-07-03-2026-07-03-1318c060|Replit updates — 2026-07-03]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -84,16 +88,16 @@ type: change
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Mobile and Desktop
+## Nearby in Agent Mode
 
-- Earlier: 2026-07-03 · Kimi Code · [[Changes/Kimi Code/2026-07-03-keep-automatic-background-updates-from-flashing-a-console-window-on-windows|Keep automatic background updates from flashing a console window on Windows]]
-- Later: 2026-07-04 · Windsurf · [[Changes/Windsurf/2026-07-04-devin-desktop|Devin Desktop]]
+- Earlier: 2026-07-03 · Kimi Code · [[Changes/Kimi Code/2026-07-03-2-agent-mode-changes-in-kimi-code-0-22-2|2 Agent Mode changes in Kimi Code 0.22.2]]
+- Later: 2026-07-04 · Kimi Code · [[Changes/Kimi Code/2026-07-04-wait-for-background-subagents-to-finish-and-respond-to-their-results-before-exit|Wait for background subagents to finish and respond to their results before exiting…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

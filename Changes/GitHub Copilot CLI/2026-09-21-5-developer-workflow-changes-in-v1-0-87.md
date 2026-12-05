@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 5d3ae00b4c9c0a3431eaf33ecaddf4f1c3e4ab86b6ef55ef1fb5633517570e76
+machine_hash: a03c8eaf70cc9328741147c6dc5be671fb1ce9fc0ba835aa6352b4cdb0fdfb96
 product: github-copilot-cli
 product_name: GitHub Copilot CLI
 record:
@@ -56,10 +56,10 @@ record:
   title: 5 Developer Workflow changes in v1.0.87
   type: change
 related_changes:
-- '[[Changes/OpenClaw/2026-09-19-29-developer-workflow-changes-in-v2026-9-5|29 Developer
-  Workflow changes in v2026.9.5]]'
 - '[[Changes/Devin/2026-09-21-devin-review-for-bitbucket-data-center|Devin Review
   for Bitbucket Data Center]]'
+- '[[Changes/Devin/2026-09-21-shell-command-durations-in-the-worklog|Shell Command
+  Durations in the Worklog]]'
 - '[[Changes/Devin/2026-09-21-azure-devops-improvements|Azure DevOps Improvements]]'
 source_release: '[[Releases/GitHub Copilot CLI/github-copilot-cli-2026-09-21-v1-0-87-github-393077593-9fe949ec|github-copilot-cli-2026-09-21-v1-0-87-github-393077593-9fe949ec]]'
 source_type: github_releases
@@ -72,6 +72,8 @@ type: change
 # 5 Developer Workflow changes in v1.0.87
 
 **GitHub Copilot CLI** · 2026-09-21 · [[Themes/developer-workflow|Developer Workflow]] · Digest · [Official source](https://github.com/github/copilot-cli/releases/tag/v1.0.87) · from [[Releases/GitHub Copilot CLI/github-copilot-cli-2026-09-21-v1-0-87-github-393077593-9fe949ec|1.0.87]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -114,7 +116,7 @@ Source: https://github.com/github/copilot-cli/releases/tag/v1.0.87
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
+- Earliest classified record in the tracked set (unreviewed): 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

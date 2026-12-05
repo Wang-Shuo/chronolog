@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 3424a3c1a19cd09ca01c353e6889cdf9c21f15f0579c83a0b2b0c8aba8f646d5
+machine_hash: 3c95ea644b88bbabef2281d4f27cfc7eb384a405f1ee96a72f49690c08993869
 product: notion
 product_name: Notion
 record:
@@ -45,10 +45,11 @@ record:
   title: The Figma × Notion MCP integration is live!
   type: change
 related_changes:
-- '[[Changes/Windsurf/2025-11-13-mcp-improvements|MCP Improvements]]'
 - '[[Changes/Gemini CLI/2025-11-14-3-apps-and-integrations-changes-in-v0-15-0|3 Apps
   and Integrations changes in v0.15.0]]'
 - '[[Changes/Replit/2025-11-16-azure-marketplace-integration|Azure Marketplace integration]]'
+- '[[Changes/Notion/2025-11-17-create-a-two-way-sync-with-notion-calendar-and-your-databases-now-you-can-edit-t|Create
+  a two-way sync with Notion Calendar and your databases!]]'
 source_release: '[[Releases/Notion/notion-2025-11-17-https-www-notion-com-releases-2025-11-17-54454143|notion-2025-11-17-https-www-notion-com-releases-2025-11-17-54454143]]'
 source_type: notion_changelog
 theme: apps-integrations
@@ -60,6 +61,8 @@ type: change
 # The Figma × Notion MCP integration is live!
 
 **Notion** · 2025-11-17 · [[Themes/apps-integrations|Apps and Integrations]] · [Official source](https://www.notion.com/releases/2025-11-17) · from [[Releases/Notion/notion-2025-11-17-https-www-notion-com-releases-2025-11-17-54454143|Notion 3.1]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -73,7 +76,7 @@ type: change
 
 - [[Changes/Notion/2025-11-17-finally-pages-are-loading-15-faster-it-s-a-strong-start-to-3-0|Finally, pages are loading 15% faster]] · Reliability and Performance
 - [[Changes/Notion/2025-11-17-meeting-notes-also-got-its-biggest-upgrade-including-a-new-home-in-your-sidebar|Meeting notes also got its biggest upgrade, including a new home in your sidebar]] · Meeting Notes
-- [[Changes/Notion/2025-11-17-create-a-two-way-sync-with-notion-calendar-and-your-databases-now-you-can-edit-t|Create a two-way sync with Notion Calendar and your databases!]] · Editor Experience
+- [[Changes/Notion/2025-11-17-create-a-two-way-sync-with-notion-calendar-and-your-databases-now-you-can-edit-t|Create a two-way sync with Notion Calendar and your databases!]] · Apps and Integrations
 - [[Changes/Notion/2025-11-17-your-calendar-is-now-searchable|Your calendar is now searchable]] · Agent Mode
 - [[Changes/Notion/2025-11-17-stay-on-the-lookout-for-seasonal-agent-accessories-like-these-for-halloween|Stay on the lookout for seasonal Agent accessories— like these for Halloween!]] · Agent Mode
 - [[Changes/Notion/2025-11-17-get-the-full-context-from-meeting-summaries|Get the full context from meeting summaries]] · Meeting Notes
@@ -97,7 +100,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

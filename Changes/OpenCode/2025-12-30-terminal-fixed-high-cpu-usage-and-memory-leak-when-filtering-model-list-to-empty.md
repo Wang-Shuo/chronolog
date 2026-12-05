@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 5b72a6389b0c8759abae5d248895c86139f366fdf6186c9c4405ca014783ae44
+machine_hash: de79be06b6cdf2daed375958595188cd25885ec6d342ddd33d705b2e1d1fae1a
 product: opencode
 product_name: OpenCode
 record:
@@ -76,6 +76,8 @@ type: change
 # Terminal Fixed high CPU usage and memory leak when filtering model list to empty results
 
 **OpenCode** · 2025-12-30 · [[Themes/reliability-performance|Reliability and Performance]] · [Official source](https://opencode.ai/changelog/v1.0.218) · from [[Releases/OpenCode/opencode-2025-12-30-v1-0-218-500d63f4|v1.0.218 + 7]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -105,7 +107,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 7b0377d1cdee973ece3ee47096ca6e4027fba227a4e1b7c99a8646ec79fb3672
+machine_hash: 00c00ccea1a7c9183740461514eb7245f5b33e838b262b362e6f4ae040d1b275
 product: ollama
 product_name: Ollama
 record:
@@ -61,6 +61,8 @@ type: change
 # 2 Agent Mode changes in v0.32.11
 
 **Ollama** · 2026-08-14 · [[Themes/agent-mode|Agent Mode]] · Digest · [Official source](https://github.com/ollama/ollama/releases/tag/v0.32.11) · from [[Releases/Ollama/ollama-2026-08-14-v0-32-11-github-370267645-42ac6b6c|v0.32.11]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -84,13 +86,13 @@ Source: https://github.com/ollama/ollama/releases/tag/v0.32.11
 ## Nearby in Agent Mode
 
 - Earlier: 2026-08-14 · Claude Code · [[Changes/Claude Code/2026-08-14-improved-claude-self-hosted-runner-session-start-time-the-session-branch-is-now|Improved claude self-hosted-runner session start time]]
-- Later: 2026-08-14 · Ollama · [[Changes/Ollama/2026-08-14-this-release-adds-the-support-of-qwen-3-8-27b-https-ollama-com-library-qwen3-8-q|Ollama adds the support of Qwen 3.8 27B((source link)]]
+- Later: 2026-08-14 · Replit · [[Changes/Replit/2026-08-14-ask-for-inline-charts|Ask for inline charts]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 78210cfa7596b7c879f95345f013b2ede38938f2bc08881a6e43b9ff9d7567c8
+machine_hash: e62fcff857dc0ff05e5f051bb512d526e66298d4e16c568e018fffbdb6125d4e
 product: heygen
 product_name: HeyGen
 record:
@@ -62,6 +62,8 @@ type: change
 # Who it's for: Marketing, sales, CS, and ops teams that live in Slack and want…
 
 **HeyGen** · 2026-02-17 · [[Themes/editor-experience|Editor Experience]] · [Official source](https://heygen.noticeable.news/publications/heygen-is-now-in-slack) · from [[Releases/HeyGen/heygen-2026-02-17-https-heygen-noticeable-news-publications-heygen-is-now-in-slack-a984cef2|🔌 HeyGen is now in Slack]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -89,7 +91,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

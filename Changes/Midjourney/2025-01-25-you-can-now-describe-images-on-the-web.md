@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 8fbd5ceb7c75ab62a81d5854f3dcce17de1410272a2249d74e4783df91df1195
+machine_hash: b0bf8c89a35a3df48f035050f8e7a2d76e700d23b2b900f140cf880837e7819e
 product: midjourney
 product_name: Midjourney
 record:
@@ -67,6 +67,8 @@ type: change
 # "describe" images on the web
 
 **Midjourney** · 2025-01-25 · [[Themes/mobile-desktop|Mobile and Desktop]] · Launch · [Official source](https://updates.midjourney.com/describe-on-web-moodboard-blending/) · from [[Releases/Midjourney/midjourney-2025-01-25-https-updates-midjourney-com-describe-on-web-moodboard-blending-5cf298a4|Describe on Web + Moodboard Blending]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -89,7 +91,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

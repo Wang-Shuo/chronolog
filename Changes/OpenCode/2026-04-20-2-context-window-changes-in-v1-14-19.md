@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: cb6d356fdb5fdee86767a7e97b1b1323cb24327f4ef475b92bf5243fe7202fce
+machine_hash: 9d22e7fb8f9ec38ec528abde2c53718d8e902ac9f47c331d9af3a1ce7ea6fb99
 product: opencode
 product_name: OpenCode
 record:
@@ -45,8 +45,8 @@ record:
   title: 2 Context Window changes in v1.14.19
   type: change
 related_changes:
-- '[[Changes/Devin/2026-04-17-this-release-also-includes-a-range-of-smaller-fixes-and-polish-sessions-now-indi|This
-  release also includes a range of smaller fixes and polish]]'
+- '[[Changes/GitHub Copilot CLI/2026-04-16-add-statusline-command-with-footer-alias-to-customize-which-items-appear-in-the|Add
+  /statusline command (with /footer alias) to customize which items appear…]]'
 - '[[Changes/GitHub Copilot CLI/2026-04-17-3-context-window-changes-in-v1-0-32|3 Context
   Window changes in v1.0.32]]'
 - '[[Changes/Codex CLI/2026-04-20-10-context-window-changes-in-rust-v0-122-0|10 Context
@@ -62,6 +62,8 @@ type: change
 # 2 Context Window changes in v1.14.19
 
 **OpenCode** · 2026-04-20 · [[Themes/context-window|Context Window]] · Digest · [Official source](https://opencode.ai/changelog/v1.14.19) · from [[Releases/OpenCode/opencode-2026-04-20-v1-14-19-231df87d|v1.14.19]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -93,7 +95,7 @@ Source: https://opencode.ai/changelog/v1.14.19
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

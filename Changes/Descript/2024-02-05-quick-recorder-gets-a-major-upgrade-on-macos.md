@@ -1,23 +1,23 @@
 ---
 card_id: descript-2024-02-05-dd7a69
 date: '2024-02-05'
-description: 'Descript · 2024-02-05 · Mobile and Desktop: The [Quick Recorder](https://help.descript.com/hc/en-us/articles/10256470224525-Quick-Recorder-overview)
+description: 'Descript · 2024-02-05 · Safety and Privacy: The [Quick Recorder](https://help.descript.com/hc/en-us/articles/10256470224525-Quick-Recorder-overview)
   is an…'
 diffusion:
-  first_in_tracked: '[[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command
-    + R to insert a speaker label (ctrl + R on Windows)]]'
+  first_in_tracked: '[[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke
+    Application Access]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 1912
+  lag_days: 1287
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
-  theme: mobile-desktop
+  theme: safety-privacy
   tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: launch
-machine_hash: 10e7b726dedc7f358540df0c8a9eb9dab43bb976770754a2d1cf6de009fc4e55
+machine_hash: d602fe226b3ae3fa602c3932a8bcbceea1780b66b91c6786b906ed62330de487
 product: descript
 product_name: Descript
 record:
@@ -75,19 +75,20 @@ record:
   slug: quick-recorder-gets-a-major-upgrade-on-macos
   source_release: descript-2024-02-05-65c137d6d6ef358051aaaf61-fc6df9e1
   source_type: canny_changelog
-  theme: mobile-desktop
+  theme: safety-privacy
+  theme_resolution: semantic-boundary-review-v1
   title: Quick Recorder gets a major upgrade on MacOS
   type: change
 related_changes:
-- '[[Changes/Superwhisper/2023-12-10-app-icon-has-been-matched-to-macos-standards|App
-  icon has been matched to macOS standards]]'
-- '[[Changes/Superwhisper/2023-12-14-minimum-system-version-is-now-macos-13|Minimum
-  system version is now macOS 13]]'
-- '[[Changes/Aider/2024-01-04-prevent-false-auto-commits-on-windows-by-ctoth|Prevent
-  false auto-commits on Windows, by @ctoth]]'
+- '[[Changes/Gemini/2023-12-18-expanding-bard-extensions-to-new-languages|Expanding
+  Bard Extensions to new languages]]'
+- '[[Changes/ChatGPT/2024-01-10-we-re-launching-a-new-chatgpt-plan-for-teams-of-all-sizes-which-provides-a-secur-c68432|Use
+  ChatGPT alongside your team]]'
+- '[[Changes/Raycast/2024-01-10-grabbing-your-text-selection-is-now-faster-when-accessibility-permission-is-enab|Grabbing
+  your text selection is now faster when accessibility permission is enabled]]'
 source_release: '[[Releases/Descript/descript-2024-02-05-65c137d6d6ef358051aaaf61-fc6df9e1|descript-2024-02-05-65c137d6d6ef358051aaaf61-fc6df9e1]]'
 source_type: canny_changelog
-theme: mobile-desktop
+theme: safety-privacy
 title: Quick Recorder gets a major upgrade on MacOS
 type: change
 ---
@@ -95,7 +96,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # Quick Recorder gets a major upgrade on MacOS
 
-**Descript** · 2024-02-05 · [[Themes/mobile-desktop|Mobile and Desktop]] · Launch · [Official source](https://feedback.descript.com/changelog/release-version-82) · from [[Releases/Descript/descript-2024-02-05-65c137d6d6ef358051aaaf61-fc6df9e1|Release Version 82]]
+**Descript** · 2024-02-05 · [[Themes/safety-privacy|Safety and Privacy]] · Launch · [Official source](https://feedback.descript.com/changelog/release-version-82) · from [[Releases/Descript/descript-2024-02-05-65c137d6d6ef358051aaaf61-fc6df9e1|Release Version 82]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -133,16 +136,16 @@ type: change
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Mobile and Desktop
+## Nearby in Safety and Privacy
 
-- Earlier: 2024-01-04 · Aider · [[Changes/Aider/2024-01-04-prevent-false-auto-commits-on-windows-by-ctoth|Prevent false auto-commits on Windows, by @ctoth]]
-- Later: 2024-02-14 · Ollama · [[Changes/Ollama/2024-02-14-ollama-on-windows-is-now-available-in-preview|Ollama on Windows is now available in preview]]
+- Earlier: 2024-01-10 · Raycast · [[Changes/Raycast/2024-01-10-grabbing-your-text-selection-is-now-faster-when-accessibility-permission-is-enab|Grabbing your text selection is now faster when accessibility permission is enabled]]
+- Later: 2024-02-28 · Dify · [[Changes/Dify/2024-02-28-2-safety-and-privacy-changes-in-0-5-7|2 Safety and Privacy changes in 0.5.7]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

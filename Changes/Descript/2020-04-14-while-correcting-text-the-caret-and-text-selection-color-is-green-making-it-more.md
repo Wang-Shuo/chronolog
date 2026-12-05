@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: fd0ee0cd88f19370f4f3ce4c9703d2e4813dda6b9c5fc7cdae41a45dd9cb9fee
+machine_hash: a36c8dece10c7578ea85a73bf0457a5436c0e5c5f44bfe88018dbf7f94d8a68d
 product: descript
 product_name: Descript
 record:
@@ -64,6 +64,8 @@ type: change
 # While Correcting Text, the caret and text selection color is green, making it more…
 
 **Descript** · 2020-04-14 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://feedback.descript.com/changelog/bug-fixes-in-34) · from [[Releases/Descript/descript-2020-04-14-5e95470e9124e106b0d0ab9b-cf337e09|Bug fixes in 3.4]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -89,7 +91,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

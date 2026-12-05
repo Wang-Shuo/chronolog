@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 839010b435a2cb7ecb287d2dd1b9f40cd03efae59dea571b94703e50b63c022a
+machine_hash: f3bf9023f1046714719a91a683d995c7696271642a1464e62c495927cac82688
 product: google-antigravity
 product_name: Google Antigravity
 record:
@@ -63,6 +63,8 @@ type: change
 # 2 Agent Mode changes in HUB v2.4.3 — Preview tabs, MCP…
 
 **Google Antigravity** · 2026-07-28 · [[Themes/agent-mode|Agent Mode]] · Digest · [Official source](https://antigravity.google/releases?tab=hub&version=2.4.3) · from [[Releases/Google Antigravity/google-antigravity-2026-07-28-rel-hub-2-4-3-0a1c9e19|HUB v2.4.3 — Preview tabs, MCP timeouts, file attachments, and performance fixes]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -99,7 +101,7 @@ Source: https://antigravity.google/releases?tab=hub&version=2.4.3
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

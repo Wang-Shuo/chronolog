@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: pricing
-machine_hash: eae39d23b0f21aee44ccb75cdd0b2fe484fb8e8c77463eb6a17fe732538962d0
+machine_hash: af6630f051efe9524459b0e2557c6d5cb8c19c3b0ad34d08b13e5d3112121ac1
 product: windsurf
 product_name: Windsurf
 record:
@@ -70,6 +70,8 @@ type: change
 # Existing Plans
 
 **Windsurf** · 2025-04-20 · [[Themes/pricing-model|Pricing Model]] · Pricing · [Official source](https://docs.devin.ai/desktop/changelog#v1-7-0) · from [[Releases/Windsurf/windsurf-2025-04-20-v1-7-0-55878bca|v1.7.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -98,7 +100,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

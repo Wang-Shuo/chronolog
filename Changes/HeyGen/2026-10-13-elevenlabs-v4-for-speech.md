@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 97f0f111aeedee7785f20f6002ff68d904cd311e6d7c4c9161cfd478c94614ba
+machine_hash: 5732f7199e8e295e079e12a55842fa45706acfeceecbd0278c54d68c7df57c04
 product: heygen
 product_name: HeyGen
 record:
@@ -60,6 +60,8 @@ type: change
 # ElevenLabs v4 for speech
 
 **HeyGen** · 2026-10-13 · [[Themes/model-support|Model Support]] · Launch · [Official source](https://heygen.noticeable.news/publications/october-2026-enterprise-api-releases) · from [[Releases/HeyGen/heygen-2026-10-13-https-heygen-noticeable-news-publications-october-2026-enterpris-cc77e6d1|October 2026 Enterprise API Releases]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -73,12 +75,12 @@ type: change
 
 - [[Changes/HeyGen/2026-10-13-edit-specific-scenes-in-video-agent|Edit specific scenes in Video Agent]] · Agent Mode
 - [[Changes/HeyGen/2026-10-13-heygen-voice-professional-voice-clone|HeyGen Voice: Professional Voice Clone]] · Voice and Audio
-- [[Changes/HeyGen/2026-10-13-here-s-what-s-new-in-the-heygen-api-this-month-the-heygen-video-api-is-live-you|Here's what's new in the HeyGen API this month]] · Voice and Audio
 - [[Changes/HeyGen/2026-10-13-folders|Folders]] · Video Generation
 - [[Changes/HeyGen/2026-10-13-look-packs-over-the-api|Look Packs over the API]] · Enterprise and Administration
 - [[Changes/HeyGen/2026-10-13-create-templates-through-the-api|Create templates through the API]] · Multimodal Input
 - [[Changes/HeyGen/2026-10-13-good-to-know|Good to know]] · Voice and Audio
 - [[Changes/HeyGen/2026-10-13-heygen-video-1-0-api|HeyGen Video 1.0 API]] · Video Generation
+- [[Changes/HeyGen/2026-10-13-here-s-what-s-new-in-the-heygen-api-this-month-the-heygen-video-api-is-live-you|Here's what's new in the HeyGen API this month]] · Other changes
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
@@ -91,7 +93,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

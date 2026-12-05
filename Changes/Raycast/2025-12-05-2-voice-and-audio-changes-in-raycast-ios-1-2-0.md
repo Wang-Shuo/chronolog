@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: abac0092cbaa0d3839cfeebc0f6d3ef0a0f3910940beda54740b6af40a1610a6
+machine_hash: 69f29eebdfd44e1caaf89945b4fcc75ce6a0bc5351ed123eb9e1475ceb753858
 product: raycast
 product_name: Raycast
 record:
@@ -60,6 +60,8 @@ type: change
 # 2 Voice and Audio changes in Raycast ios 1.2.0
 
 **Raycast** · 2025-12-05 · [[Themes/voice|Voice and Audio]] · Digest · [Official source](https://www.raycast.com/changelog/ios/1-2-0) · from [[Releases/Raycast/raycast-2025-12-05-ios-1-2-0-e4453aa3|Raycast ios 1.2.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -93,7 +95,7 @@ Source: https://www.raycast.com/changelog/ios/1-2-0
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

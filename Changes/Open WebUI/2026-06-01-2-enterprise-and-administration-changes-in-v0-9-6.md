@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 237e1fe42db1b83abb1c7044332e37da5ff4d10c31464162e85c22e06695c3f8
+machine_hash: cdc83a5923aa7601b6b7e1f9bdd1ab56398b3eaae090ec0219010caf09e10b58
 product: open-webui
 product_name: Open WebUI
 record:
@@ -50,8 +50,9 @@ record:
   title: 2 Enterprise and Administration changes in v0.9.6
   type: change
 related_changes:
+- '[[Changes/Codex CLI/2026-05-26-23736-add-new-enterprise-requirement-gate-adams-oai|♯23736
+  Add new enterprise requirement gate @adams-oai]]'
 - '[[Changes/Gamma/2026-05-29-api-delete-is-here|API delete is here]]'
-- '[[Changes/Replit/2026-05-29-teams-and-enterprise|Teams and Enterprise]]'
 - '[[Changes/Replit/2026-05-29-upgrade-to-enterprise-without-leaving-replit|Upgrade
   to Enterprise without leaving Replit]]'
 source_release: '[[Releases/Open WebUI/open-webui-2026-06-01-v0-9-6-github-332798378-d8dc258e|open-webui-2026-06-01-v0-9-6-github-332798378-d8dc258e]]'
@@ -65,6 +66,8 @@ type: change
 # 2 Enterprise and Administration changes in v0.9.6
 
 **Open WebUI** · 2026-06-01 · [[Themes/enterprise-admin|Enterprise and Administration]] · Digest · [Official source](https://github.com/open-webui/open-webui/releases/tag/v0.9.6) · from [[Releases/Open WebUI/open-webui-2026-06-01-v0-9-6-github-332798378-d8dc258e|v0.9.6]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -106,13 +109,13 @@ Source: https://github.com/open-webui/open-webui/releases/tag/v0.9.6
 ## Nearby in Enterprise and Administration
 
 - Earlier: 2026-05-29 · Replit · [[Changes/Replit/2026-05-29-upgrade-to-enterprise-without-leaving-replit|Upgrade to Enterprise without leaving Replit]]
-- Later: 2026-06-02 · Claude · [[Changes/Claude/2026-06-02-enterprise-plans-can-manage-admin-permissions-with-custom-roles|Enterprise plans can manage admin permissions with custom roles]]
+- Later: 2026-06-02 · HeyGen · [[Changes/HeyGen/2026-06-02-heygen-has-moved-to-a-monthly-release-cadence-for-enterprise-explore-key-upcomin|HeyGen has moved to a monthly release cadence for enterprise]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
+- Earliest classified record in the tracked set (unreviewed): 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

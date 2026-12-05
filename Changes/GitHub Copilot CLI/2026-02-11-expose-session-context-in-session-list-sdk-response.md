@@ -1,23 +1,23 @@
 ---
 card_id: github-copilot-cli-2026-02-11-06152f
 date: '2026-02-11'
-description: 'GitHub Copilot CLI · 2026-02-11 · Context Window: Expose session context
-  in session.list SDK response'
+description: 'GitHub Copilot CLI · 2026-02-11 · Developer Workflow: Expose session
+  context in session.list SDK response'
 diffusion:
-  first_in_tracked: '[[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click
-    to select a range]]'
+  first_in_tracked: '[[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter
+    Colors]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 2338
+  lag_days: 2710
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
-  theme: context-window
+  theme: developer-workflow
   tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: d3fb6c4b4e478cd9dd1a2227389522cb1d1814f1090673c902be8930a9f28ef6
+machine_hash: 2d8d5f59f8fdaedfc4ad43eb3636db8edb0e105e2e44321dcd9e61927d91823f
 product: github-copilot-cli
 product_name: GitHub Copilot CLI
 record:
@@ -37,19 +37,27 @@ record:
   slug: expose-session-context-in-session-list-sdk-response
   source_release: github-copilot-cli-2026-02-11-v0-0-407-github-285416009-ed3cb109
   source_type: github_releases
-  theme: context-window
+  theme: developer-workflow
+  theme_resolution: semantic-boundary-review-v1
+  theme_review:
+    rationale: An SDK response field exposes session metadata; it does not change
+      the context window.
+    reviewed_on: '2026-11-10'
+    reviewer: Codex · archived-evidence semantic review
+    source_sha256: b67f131e674f0d825e0bfc157ef450b22ecbdb9a59f0dc86481d782e2187c0a5
+    theme: developer-workflow
   title: Expose session context in session.list SDK response
   type: change
 related_changes:
-- '[[Changes/Codex CLI/2026-02-05-10692-fix-remote-compaction-estimator-payload-instruction-small-mismatch-charley|♯10692
-  Fix remote compaction estimator/payload instruction small mismatch @charley-oai]]'
-- '[[Changes/OpenCode/2026-02-10-desktop-fix-stale-context-in-prompt-input|Desktop
-  Fix stale context in prompt input]]'
-- '[[Changes/Codex CLI/2026-02-11-6-context-window-changes-in-rust-v0-99-0|6 Context
-  Window changes in rust-v0.99.0]]'
+- '[[Changes/v0/2026-02-10-added-support-for-nuxt-and-additional-frameworks-in-git-imports|Added
+  support for Nuxt and additional frameworks in Git imports]]'
+- '[[Changes/Codex CLI/2026-02-11-9-developer-workflow-changes-in-rust-v0-99-0|9 Developer
+  Workflow changes in rust-v0.99.0]]'
+- '[[Changes/Dify/2026-02-11-please-use-the-following-command-instead-for-details-please-read-this-https-gith|
+  Please use the following command instead]]'
 source_release: '[[Releases/GitHub Copilot CLI/github-copilot-cli-2026-02-11-v0-0-407-github-285416009-ed3cb109|github-copilot-cli-2026-02-11-v0-0-407-github-285416009-ed3cb109]]'
 source_type: github_releases
-theme: context-window
+theme: developer-workflow
 title: Expose session context in session.list SDK response
 type: change
 ---
@@ -57,7 +65,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # Expose session context in session.list SDK response
 
-**GitHub Copilot CLI** · 2026-02-11 · [[Themes/context-window|Context Window]] · [Official source](https://github.com/github/copilot-cli/releases/tag/v0.0.407) · from [[Releases/GitHub Copilot CLI/github-copilot-cli-2026-02-11-v0-0-407-github-285416009-ed3cb109|0.0.407]]
+**GitHub Copilot CLI** · 2026-02-11 · [[Themes/developer-workflow|Developer Workflow]] · [Official source](https://github.com/github/copilot-cli/releases/tag/v0.0.407) · from [[Releases/GitHub Copilot CLI/github-copilot-cli-2026-02-11-v0-0-407-github-285416009-ed3cb109|0.0.407]]
+
+Theme classification reviewed: 2026-11-10 · Codex · archived-evidence semantic review. This is not a capability launch-date review.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -82,16 +92,16 @@ type: change
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Context Window
+## Nearby in Developer Workflow
 
-- Earlier: 2026-02-11 · Codex CLI · [[Changes/Codex CLI/2026-02-11-6-context-window-changes-in-rust-v0-99-0|6 Context Window changes in rust-v0.99.0]]
-- Later: 2026-02-11 · OpenCode · [[Changes/OpenCode/2026-02-11-core-ensure-compaction-is-more-reliable-by-adding-reserve-token-buffer-to-provid|Core Ensure compaction is more reliable by adding reserve token buffer to provide…]]
+- Earlier: 2026-02-11 · Dify · [[Changes/Dify/2026-02-11-please-use-the-following-command-instead-for-details-please-read-this-https-gith| Please use the following command instead]]
+- Later: 2026-02-11 · OpenCode · [[Changes/OpenCode/2026-02-11-5-developer-workflow-changes-in-v1-1-58|5 Developer Workflow changes in v1.1.58]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
+- Earliest classified record in the tracked set (unreviewed): 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

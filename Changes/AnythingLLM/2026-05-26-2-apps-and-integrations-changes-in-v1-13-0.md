@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 60d352d957c2bf58f1ab5cc9b7f99cd1bf33bea4cd96b7dd7dcc0de33e2b98b4
+machine_hash: a80816fe92a5f2a83b6b3b36c7383ccac8f8e464414d446365194ad1ee62f321
 product: anythingllm
 product_name: AnythingLLM
 record:
@@ -47,8 +47,8 @@ record:
   title: 2 Apps and Integrations changes in v1.13.0
   type: change
 related_changes:
+- '[[Changes/ElevenLabs/2026-05-25-python-sdk|Python SDK]]'
 - '[[Changes/ElevenLabs/2026-05-25-javascript-sdk|JavaScript SDK]]'
-- '[[Changes/ElevenLabs/2026-05-25-sdk-releases|SDK Releases]]'
 - '[[Changes/Lovable/2026-05-25-custom-mcp-servers-available-on-all-plans|Custom MCP
   servers available on all plans]]'
 source_release: '[[Releases/AnythingLLM/anythingllm-2026-05-26-v1-13-0-github-328428142-e51170a3|anythingllm-2026-05-26-v1-13-0-github-328428142-e51170a3]]'
@@ -62,6 +62,8 @@ type: change
 # 2 Apps and Integrations changes in v1.13.0
 
 **AnythingLLM** · 2026-05-26 · [[Themes/apps-integrations|Apps and Integrations]] · Digest · [Official source](https://github.com/Mintplex-Labs/anything-llm/releases/tag/v1.13.0) · from [[Releases/AnythingLLM/anythingllm-2026-05-26-v1-13-0-github-328428142-e51170a3|AnythingLLM v1.13.0 - A Hybrid AI Experience]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -97,7 +99,7 @@ Source: https://github.com/Mintplex-Labs/anything-llm/releases/tag/v1.13.0
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

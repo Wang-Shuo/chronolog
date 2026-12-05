@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 697565c68c3631974e2b8ae8ac26c338df55ff34bbba02a388b4115e5d118e29
+machine_hash: c9bbbcbfa84119856d22041b16af3251260105c48da26f70280a5d50eadf63da
 product: cline
 product_name: Cline
 record:
@@ -57,6 +57,8 @@ type: change
 # Add MiniMax M3 model support
 
 **Cline** · 2026-06-03 · [[Themes/model-support|Model Support]] · [Official source](https://github.com/cline/cline/releases/tag/v3.87.0) · from [[Releases/Cline/cline-2026-06-03-v3-87-0-github-333988697-daa42aa3|v3.87.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -75,13 +77,13 @@ type: change
 ## Nearby in Model Support
 
 - Earlier: 2026-06-03 · Claude Code · [[Changes/Claude Code/2026-06-03-2-model-support-changes-in-v2-1-162|2 Model Support changes in v2.1.162]]
-- Later: 2026-06-03 · Ollama · [[Changes/Ollama/2026-06-03-ollama-create-experimental-now-respects-requires-in-modelfiles-for-mlx-based-mod|ollama create --experimental now respects REQUIRES in Modelfiles for MLX-based models]]
+- Later: 2026-06-03 · Krea · [[Changes/Krea/2026-06-03-ideogram-v4-0-is-now-available-in-krea|Ideogram v4.0 is now available in Krea]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -1,23 +1,23 @@
 ---
 card_id: claude-code-2026-03-27-dcb91e
 date: '2026-03-27'
-description: 'Claude Code · 2026-03-27 · Apps and Integrations: Reduced startup event-loop
-  stalls when many claude.ai MCP connectors are configured (macOS keychain cache…'
+description: 'Claude Code · 2026-03-27 · Reliability and Performance: Reduced startup
+  event-loop stalls when many claude.ai MCP connectors are configured (macOS keychain…'
 diffusion:
-  first_in_tracked: '[[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If
-    you have a recording with each speaker with a different microphone, or saved…]]'
+  first_in_tracked: '[[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening
+    Projects is now much faster]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 2660
+  lag_days: 2685
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
-  theme: apps-integrations
+  theme: reliability-performance
   tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 12cbf451f695a9a4a7ec078946829ccaf48e644dfd588b875486c544971e5724
+machine_hash: 655ac8d0df83b357bfaa86580ce0b1cef4f3976434d827c77391341f94555023
 product: claude-code
 product_name: Claude Code
 record:
@@ -39,20 +39,27 @@ record:
   slug: reduced-startup-event-loop-stalls-when-many-claude-ai-mcp-connectors-are-configu
   source_release: claude-code-2026-03-27-v2-1-86-github-302569462-d6b30859
   source_type: github_releases
-  theme: apps-integrations
+  theme: reliability-performance
+  theme_resolution: semantic-boundary-review-v1
+  theme_review:
+    rationale: Startup event-loop stalls are the behavior being improved.
+    reviewed_on: '2026-11-10'
+    reviewer: Codex · archived-evidence semantic review
+    source_sha256: 86e9ffb875204eb56d18d22e4dd6ab8b18ca0ac710464da5cf6e1dd54bbc9aa5
+    theme: reliability-performance
   title: Reduced startup event-loop stalls when many claude.ai MCP connectors are
     configured…
   type: change
 related_changes:
-- '[[Changes/Codex CLI/2026-03-26-57-apps-and-integrations-changes-in-rust-v0-117-0|57
-  Apps and Integrations changes in rust-v0.117.0]]'
-- '[[Changes/GitHub Copilot CLI/2026-03-26-4-apps-and-integrations-changes-in-v1-0-12|4
-  Apps and Integrations changes in v1.0.12]]'
-- '[[Changes/ChatGPT/2026-03-27-we-re-rolling-out-updated-box-notion-linear-and-dropbox-apps-in-chatgpt-these-up-9f6ee9|Updated
-  Box, Notion, Linear, and Dropbox apps]]'
+- '[[Changes/OpenCode/2026-03-26-core-skip-snapshotting-files-larger-than-2mb-to-improve-performance|Core
+  Skip snapshotting files larger than 2MB to improve performance]]'
+- '[[Changes/OpenCode/2026-03-26-bypass-local-sse-event-streaming-in-worker-for-improved-performance|Bypass
+  local SSE event streaming in worker for improved performance]]'
+- '[[Changes/Superwhisper/2026-03-26-4-reliability-and-performance-changes-in-superwhisper-windows-1-3-4|4
+  Reliability and Performance changes in Superwhisper Windows 1.3.4]]'
 source_release: '[[Releases/Claude Code/claude-code-2026-03-27-v2-1-86-github-302569462-d6b30859|claude-code-2026-03-27-v2-1-86-github-302569462-d6b30859]]'
 source_type: github_releases
-theme: apps-integrations
+theme: reliability-performance
 title: Reduced startup event-loop stalls when many claude.ai MCP connectors are configured…
 type: change
 ---
@@ -60,7 +67,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # Reduced startup event-loop stalls when many claude.ai MCP connectors are configured…
 
-**Claude Code** · 2026-03-27 · [[Themes/apps-integrations|Apps and Integrations]] · [Official source](https://github.com/anthropics/claude-code/releases/tag/v2.1.86) · from [[Releases/Claude Code/claude-code-2026-03-27-v2-1-86-github-302569462-d6b30859|v2.1.86]]
+**Claude Code** · 2026-03-27 · [[Themes/reliability-performance|Reliability and Performance]] · [Official source](https://github.com/anthropics/claude-code/releases/tag/v2.1.86) · from [[Releases/Claude Code/claude-code-2026-03-27-v2-1-86-github-302569462-d6b30859|v2.1.86]]
+
+Theme classification reviewed: 2026-11-10 · Codex · archived-evidence semantic review. This is not a capability launch-date review.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -83,16 +92,16 @@ type: change
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Apps and Integrations
+## Nearby in Reliability and Performance
 
-- Earlier: 2026-03-27 · ChatGPT · [[Changes/ChatGPT/2026-03-27-we-re-rolling-out-updated-box-notion-linear-and-dropbox-apps-in-chatgpt-these-up-9f6ee9|Updated Box, Notion, Linear, and Dropbox apps]]
-- Later: 2026-03-27 · Devin · [[Changes/Devin/2026-03-27-jira-integration-enhancements|Jira Integration Enhancements]]
+- Earlier: 2026-03-26 · Superwhisper · [[Changes/Superwhisper/2026-03-26-4-reliability-and-performance-changes-in-superwhisper-windows-1-3-4|4 Reliability and Performance changes in Superwhisper Windows 1.3.4]]
+- Later: 2026-03-27 · Devin · [[Changes/Devin/2026-03-27-various-bug-fixes-and-performance-improvements-across-the-platform|Various bug fixes and performance improvements across the platform]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 4dbb75cb9b64969d9e043c25845f1275b14a695685b09a14493ea50bb5399e3f
+machine_hash: 49dd3e17d45cde4fd1e9d2e4d2e4c3035a124ddf500eb66d8f80cf9ecbc71dea
 product: synthesia
 product_name: Synthesia
 record:
@@ -43,8 +43,8 @@ record:
   title: Improved resolution options for generated B-roll
   type: change
 related_changes:
-- '[[Changes/OpenClaw/2026-09-23-5-reliability-and-performance-changes-in-v2026-9-6|5
-  Reliability and Performance changes in v2026.9.6]]'
+- '[[Changes/OpenClaw/2026-09-23-background-image-video-and-music-generation-can-complete-independently-of-the-re|Background
+  image, video, and music generation can complete independently…]]'
 - '[[Changes/Claude Code/2026-09-25-2-reliability-and-performance-changes-in-v2-1-283|2
   Reliability and Performance changes in v2.1.283]]'
 - '[[Changes/Devin/2026-09-25-performance-improvements|Performance Improvements]]'
@@ -59,6 +59,8 @@ type: change
 # Improved resolution options for generated B-roll
 
 **Synthesia** · 2026-09-25 · [[Themes/reliability-performance|Reliability and Performance]] · [Official source](https://www.synthesia.io/updates/improved-resolution-options-for-generated-b-roll) · from [[Releases/Synthesia/synthesia-2026-09-25-https-www-synthesia-io-updates-improved-resolution-options-for-g-4c400467|Improved resolution options for generated B-roll]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -81,7 +83,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

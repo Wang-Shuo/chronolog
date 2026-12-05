@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: cf6fd483292ac0d84dfe318bc759ab9a3a618847148b554b70832ac925190dcc
+machine_hash: 1e9d3d665c24431206bb580dcc5263b4263c2a3ed1d9a5b6e14c7eedb51ded01
 product: dify
 product_name: Dify
 record:
@@ -60,6 +60,8 @@ type: change
 # validate user permission before enter app detail page
 
 **Dify** · 2024-09-20 · [[Themes/safety-privacy|Safety and Privacy]] · [Official source](https://github.com/langgenius/dify/releases/tag/0.8.3) · from [[Releases/Dify/dify-2024-09-20-0-8-3-github-176083684-f9381a70|v0.8.3]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -91,7 +93,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

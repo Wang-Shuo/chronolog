@@ -7,7 +7,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 368ce8362cd88af2c4103cc3f7f9e247ea0fd7a5d390fb71c9ee78d247e1f16b
+machine_hash: 18841e54f069df31ce2683e467481d279fa7c5463e5c85283a0b90dae1bcfe2e
 product: raycast
 product_name: Raycast
 record:
@@ -60,7 +60,7 @@ Source: https://www.raycast.com/changelog/macos-v1/1-2-0
 
 - [[Changes/Raycast/2020-11-19-improved-searching-for-localized-application-and-preference-names|Improved searching for localized application and preference names]] · Accessibility and Localization
 - [[Changes/Raycast/2020-11-19-we-now-prevent-the-app-from-silently-being-terminated-by-macos-under-certain-con|We now prevent the app from silently being terminated by macOS under certain conditions]] · Mobile and Desktop
-- [[Changes/Raycast/2020-11-19-feature-previews|Feature Previews]] · Editor Experience
+- [[Changes/Raycast/2020-11-19-feature-previews|Feature Previews]] · Interface Experience
 - [[Changes/Raycast/2020-11-19-github-repository-search|GitHub Repository Search]] · Developer Workflow
 <!-- chronolog:end -->
 

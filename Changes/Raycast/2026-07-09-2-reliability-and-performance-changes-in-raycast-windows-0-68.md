@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: df89998fcab67c7a79546e78d829204ff313640a03b6e72a8d4086ea819a16cb
+machine_hash: fe88aa628e73f450cc5a67c95ab406be14590fb72dc2935f3785d1007baf86f2
 product: raycast
 product_name: Raycast
 record:
@@ -62,6 +62,8 @@ type: change
 # 2 Reliability and Performance changes in Raycast windows 0.68
 
 **Raycast** · 2026-07-09 · [[Themes/reliability-performance|Reliability and Performance]] · Digest · [Official source](https://www.raycast.com/changelog/windows/0-68) · from [[Releases/Raycast/raycast-2026-07-09-windows-0-68-0faac2dd|Raycast windows 0.68]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -78,10 +80,10 @@ Source: https://www.raycast.com/changelog/windows/0-68
 ## Also in this release
 
 - [[Changes/Raycast/2026-07-09-ai-chat-reorder-and-edit-queued-messages-before-they-re-sent-675bba|AI Chat : Reorder and edit queued messages before they're sent]] · Editor Experience
-- [[Changes/Raycast/2026-07-09-applications-app-search-scopes-now-discover-shortcut-files-lnk-so-apps-reference|Applications : App search scopes now discover shortcut files (.lnk), so apps…]] · Apps and Integrations
+- [[Changes/Raycast/2026-07-09-applications-app-search-scopes-now-discover-shortcut-files-lnk-so-apps-reference|Applications : App search scopes now discover shortcut files (.lnk), so apps…]] · Interface Experience
 - [[Changes/Raycast/2026-07-09-you-can-now-edit-any-message-you-ve-sent-in-ai-chat-just-hit-the-edit-button-use-a64a2e|Edit any message you've sent in AI Chat]] · Interface Experience
 - [[Changes/Raycast/2026-07-09-ai-chat-edit-previously-sent-messages-via-the-edit-button-hotkey-or-by-pressing|AI Chat : Edit previously sent messages via the edit button, hotkey, or by pressing…]] · Interface Experience
-- [[Changes/Raycast/2026-07-09-root-search-removed-tab-to-browse-on-file-search-items-to-improve-consistency-ar-fe8486|Root Search : Removed Tab to browse on file search items to improve consistency…]] · Search and Browsing
+- [[Changes/Raycast/2026-07-09-root-search-removed-tab-to-browse-on-file-search-items-to-improve-consistency-ar-fe8486|Root Search : Removed Tab to browse on file search items to improve consistency…]] · Interface Experience
 - [[Changes/Raycast/2026-07-09-12-other-changes-in-raycast-windows-0-68|12 other changes in Raycast windows 0.68]] · Other changes
 <!-- chronolog:end -->
 
@@ -95,7 +97,7 @@ Source: https://www.raycast.com/changelog/windows/0-68
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

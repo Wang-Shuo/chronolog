@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: a15f563fbfec7b3c831849df840c1fafae1d40fccb6d74d815a2664db2f891fa
+machine_hash: 4411e1ada41c166a0d4f226714300086b2f689383e723366d5857eb02695e470
 product: elevenlabs
 product_name: ElevenLabs
 record:
@@ -63,6 +63,8 @@ type: change
 # Webhook Tools
 
 **ElevenLabs** · 2025-12-08 · [[Themes/account-access|Account and Access]] · Launch · [Official source](https://elevenlabs.io/docs/changelog/2025/12/8) · from [[Releases/ElevenLabs/elevenlabs-2025-12-08-2025-12-08-7be8ac95|ElevenLabs updates — 2025-12-08]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -83,9 +85,8 @@ type: change
 - [[Changes/ElevenLabs/2025-12-08-billing-9b631f|Billing]] · Pricing Model
 - [[Changes/ElevenLabs/2025-12-08-new-endpoints|New Endpoints]] · Agent Mode
 - [[Changes/ElevenLabs/2025-12-08-elevencreative-studio|ElevenCreative Studio]] · Voice and Audio
-- [[Changes/ElevenLabs/2025-12-08-ios-sdk|iOS SDK]] · Mobile and Desktop
+- [[Changes/ElevenLabs/2025-12-08-ios-sdk|iOS SDK]] · Agent Mode
 - [[Changes/ElevenLabs/2025-12-08-agents-platform-d0503f|Agents Platform]] · Agent Mode
-- [[Changes/ElevenLabs/2025-12-08-sdk-releases|SDK Releases]] · Apps and Integrations
 - [[Changes/ElevenLabs/2025-12-08-javascript-sdk|JavaScript SDK]] · Apps and Integrations
 - [[Changes/ElevenLabs/2025-12-08-python-sdk|Python SDK]] · Apps and Integrations
 - [[Changes/ElevenLabs/2025-12-08-lists-and-sorting|Lists and Sorting]] · Agent Mode
@@ -101,7 +102,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

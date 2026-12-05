@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 8ea6fab82d1a4982b9874591246de18a66de9d8b925eb92a0e07ec5ff340c233
+machine_hash: 5f518f704df95959db257fb8bfb0d83ad81f465dc375dc0a2c563c928ea1dd4e
 product: open-webui
 product_name: Open WebUI
 record:
@@ -68,12 +68,12 @@ record:
   title: 4 Interface Experience changes in v0.12.3
   type: change
 related_changes:
-- '[[Changes/Google Antigravity/2026-10-15-in-the-full-screen-viewer-the-comma-and-period-keys-now-step-a-video-back-or-for|In
-  the full-screen viewer, the comma and period keys now step a video back…]]'
 - '[[Changes/Devin/2026-10-16-explain-and-search-missing-repositories-on-github|Explain
   and Search Missing Repositories on GitHub]]'
 - '[[Changes/Devin/2026-10-16-multiple-side-chats-from-one-message|Multiple Side Chats
   from One Message]]'
+- '[[Changes/Lovable/2026-10-16-removed-tabs-in-the-desktop-app|Removed: tabs in the
+  desktop app]]'
 source_release: '[[Releases/Open WebUI/open-webui-2026-10-16-v0-12-3-github-414903453-58a8a82d|open-webui-2026-10-16-v0-12-3-github-414903453-58a8a82d]]'
 source_type: github_releases
 theme: interface-experience
@@ -85,6 +85,8 @@ type: change
 # 4 Interface Experience changes in v0.12.3
 
 **Open WebUI** · 2026-10-16 · [[Themes/interface-experience|Interface Experience]] · Digest · [Official source](https://github.com/open-webui/open-webui/releases/tag/v0.12.3) · from [[Releases/Open WebUI/open-webui-2026-10-16-v0-12-3-github-414903453-58a8a82d|v0.12.3]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -123,14 +125,14 @@ Source: https://github.com/open-webui/open-webui/releases/tag/v0.12.3
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Interface Experience
 
-- Earlier: 2026-10-16 · Devin · [[Changes/Devin/2026-10-16-multiple-side-chats-from-one-message|Multiple Side Chats from One Message]]
-- Later: 2026-10-16 · Raycast · [[Changes/Raycast/2026-10-16-3-interface-experience-changes-in-raycast-windows-2-8|3 Interface Experience changes in Raycast windows 2.8]]
+- Earlier: 2026-10-16 · Lovable · [[Changes/Lovable/2026-10-16-removed-tabs-in-the-desktop-app|Removed: tabs in the desktop app]]
+- Later: 2026-10-16 · OpenClaw · [[Changes/OpenClaw/2026-10-16-chat-refresh-after-updates-chats-stuck-on-server-updated-can-refresh-back-to-the|Chat refresh after updates]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

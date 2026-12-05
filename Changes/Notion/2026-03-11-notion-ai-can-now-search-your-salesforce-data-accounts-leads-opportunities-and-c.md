@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: eba7de9e60460d7c816aae1c8ea03335ec3bdead3cb417bec0d8b4d98ad811f1
+machine_hash: d4191b180382b8a521113aef1bc4f2e1e3cc2fe2faa6135c5769847f32c80a99
 product: notion
 product_name: Notion
 record:
@@ -63,6 +63,8 @@ type: change
 # Search Salesforce accounts, leads, opportunities, and contacts in Notion
 
 **Notion** · 2026-03-11 · [[Themes/apps-integrations|Apps and Integrations]] · [Official source](https://www.notion.com/releases/2026-03-11) · from [[Releases/Notion/notion-2026-03-11-https-www-notion-com-releases-2026-03-11-e2b67fcd|Search Salesforce accounts, leads, opportunities, and contacts in Notion]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -85,7 +87,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

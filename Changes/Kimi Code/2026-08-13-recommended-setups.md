@@ -6,7 +6,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: b8af7e1b8989b63c6fb475263d4c316a99f37815dd63b95e7232a71253199540
+machine_hash: 39c3fc2973863ea413db07ca8581ccf1350b02fefebb67b6f2c56999a6e722b1
 product: kimi-code
 product_name: Kimi Code
 record:
@@ -54,7 +54,6 @@ type: change
 ## Also in this release
 
 - [[Changes/Kimi Code/2026-08-13-2-interface-experience-changes-in-kimi-code-0-36-0|2 Interface Experience changes in Kimi Code 0.36.0]] · Interface Experience
-- [[Changes/Kimi Code/2026-08-13-set-kimi-code-experimental-secondary-model-1-or-the-master-flag-kimi-code-experi|Set KIMI_CODE_EXPERIMENTAL_SECONDARY_MODEL=1…]] · Model Support
 - [[Changes/Kimi Code/2026-08-13-show-project-mcp-launch-targets-in-the-workspace-trust-prompt-default-to-declini|Show project MCP launch targets in the workspace trust prompt, default to declining…]] · Safety and Privacy
 - [[Changes/Kimi Code/2026-08-13-3-agent-mode-changes-in-kimi-code-0-36-0|3 Agent Mode changes in Kimi Code 0.36.0]] · Agent Mode
 <!-- chronolog:end -->

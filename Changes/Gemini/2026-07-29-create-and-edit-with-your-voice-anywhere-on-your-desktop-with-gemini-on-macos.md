@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 68bbd6c68f5e8f4d7baa34b926f98ef4da7cd097f6998c37248308d2d5f5095f
+machine_hash: 9b9a21f93a03f414e37ed0cdc40048ce5ab649f24f496c19f4d0aa5d683cd7c4
 product: gemini
 product_name: Gemini
 record:
@@ -65,8 +65,8 @@ record:
     macOS
   type: change
 related_changes:
-- '[[Changes/Superwhisper/2026-07-27-new-cohere-transcribe-voice-model-on-device|New
-  Cohere Transcribe voice model (on-device)]]'
+- '[[Changes/Open WebUI/2026-07-27-4-voice-and-audio-changes-in-v0-11-0|4 Voice and
+  Audio changes in v0.11.0]]'
 - '[[Changes/Dify/2026-07-28-returned-400-instead-of-500-when-file-field-is-missing-from-audio-to-text-endpoi|Returned
   400 instead of 500 when file field is missing from audio-to-text…]]'
 - '[[Changes/Raycast/2026-07-28-2-voice-and-audio-changes-in-raycast-ios-1-3-4|2 Voice
@@ -82,6 +82,8 @@ type: change
 # Create and edit with your voice, anywhere on your desktop with Gemini on macOS
 
 **Gemini** · 2026-07-29 · [[Themes/voice|Voice and Audio]] · Launch · [Official source](https://gemini.google/us/release-notes/?hl=en) · from [[Releases/Gemini/gemini-2026-07-29-2026-07-29-599fab6b|Gemini updates — 2026-07-29]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -106,7 +108,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

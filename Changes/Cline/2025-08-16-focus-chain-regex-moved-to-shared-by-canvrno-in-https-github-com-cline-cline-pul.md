@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 0e5bad35becd885cf581257e685275e3fb531f945c69524807378920440398ce
+machine_hash: ab43a04757951e5a99dde49bd44bd8f7c9fbb4d9b93e4a8c59f49f97b1f036d1
 product: cline
 product_name: Cline
 record:
@@ -59,6 +59,8 @@ type: change
 # Focus Chain regex moved to /shared
 
 **Cline** · 2025-08-16 · [[Themes/collaboration|Collaboration]] · [Official source](https://github.com/cline/cline/releases/tag/v3.25.3) · from [[Releases/Cline/cline-2025-08-16-v3-25-3-github-240406878-320ae97e|v3.25.3]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,7 +88,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
+- Earliest classified record in the tracked set (unreviewed): 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

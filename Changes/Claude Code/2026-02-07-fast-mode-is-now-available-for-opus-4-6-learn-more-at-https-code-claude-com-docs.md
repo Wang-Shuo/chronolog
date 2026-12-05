@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 45b57604f38d0fd2e651cdd3900952362e33bd0b30fb3b9735b03f4af8cf9cf5
+machine_hash: ec8c9507fcbd352da2e66317bf0953b5e1d51deaa9412b72cb56fbe38b42496e
 product: claude-code
 product_name: Claude Code
 record:
@@ -57,6 +57,8 @@ type: change
 # Fast mode is now available for Opus 4.6
 
 **Claude Code** · 2026-02-07 · [[Themes/model-support|Model Support]] · Launch · [Official source](https://github.com/anthropics/claude-code/releases/tag/v2.1.36) · from [[Releases/Claude Code/claude-code-2026-02-07-v2-1-36-github-284054567-b9b1e9a4|v2.1.36]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -79,7 +81,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

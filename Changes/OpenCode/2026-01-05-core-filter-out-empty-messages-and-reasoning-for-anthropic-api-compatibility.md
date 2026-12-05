@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 0a7c09f4407f0e379610c2bdad6c678f785062d81923d191a850d895a678f1ba
+machine_hash: 669976a2fd2b14b602937a7dbe2db8100d05803b1e921c4f0375bf10425c0cbb
 product: opencode
 product_name: OpenCode
 record:
@@ -59,6 +59,8 @@ type: change
 # Core Filter out empty messages and reasoning for Anthropic API compatibility
 
 **OpenCode** · 2026-01-05 · [[Themes/model-support|Model Support]] · [Official source](https://opencode.ai/changelog/v1.1.3) · from [[Releases/OpenCode/opencode-2026-01-05-v1-1-3-53212bb5|v1.1.3]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -92,7 +94,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 62d1fe22d8dab6ede3e00086b13cb3206d6ee1a436d742f4619a2507bdde0889
+machine_hash: fc4cec4d10dfa267c180b9fcddf179f5bf5d9446e547a83b7e21155cc8d87d7c
 product: descript
 product_name: Descript
 record:
@@ -50,10 +50,10 @@ record:
   title: Paste Attributes
   type: change
 related_changes:
+- "[[Changes/Notion/2021-05-13-2-mobile-and-desktop-changes-in-start-building-with-the-api|2
+  Mobile and Desktop changes in Start building with the API \U0001F477\U0001F3FB♀️\U0001F477\U0001F3FE♂️]]"
 - '[[Changes/Raycast/2021-06-16-contacts-added-action-to-call-phone-number-with-iphone|Contacts:
   Added action to call phone number with iPhone]]'
-- '[[Changes/Notion/2021-07-14-brand-new-formatting-toolbar-on-ios-android|Brand new
-  formatting toolbar on iOS & Android]]'
 - '[[Changes/Notion/2021-07-27-improved-calendar-view-on-ipad-android-tablets|Improved
   Calendar view on iPad & Android tablets]]'
 source_release: '[[Releases/Descript/descript-2021-09-08-6390c9c64a4a0d64fa56466c-ad41d82d|descript-2021-09-08-6390c9c64a4a0d64fa56466c-ad41d82d]]'
@@ -67,6 +67,8 @@ type: change
 # Paste Attributes
 
 **Descript** · 2021-09-08 · [[Themes/mobile-desktop|Mobile and Desktop]] · Launch · [Official source](https://feedback.descript.com/changelog/version-22-release) · from [[Releases/Descript/descript-2021-09-08-6390c9c64a4a0d64fa56466c-ad41d82d|Version 22 Release]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -88,13 +90,13 @@ type: change
 ## Nearby in Mobile and Desktop
 
 - Earlier: 2021-07-27 · Notion · [[Changes/Notion/2021-07-27-improved-calendar-view-on-ipad-android-tablets|Improved Calendar view on iPad & Android tablets]]
-- Later: 2021-09-08 · Notion · [[Changes/Notion/2021-09-08-on-ios-you-can-now-close-your-mobile-keyboard-by-swiping-it-down|On iOS, you can now close your mobile keyboard by swiping it down]]
+- Later: 2021-09-21 · Notion · [[Changes/Notion/2021-09-21-create-siri-shortcuts-to-your-notion-pages|Create Siri Shortcuts to your Notion pages]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

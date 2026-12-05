@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: adb7382ffc702b87297497015018ea1a55dc45c1bd73a8894f5f369d3fff4f69
+machine_hash: 8b558b9801da843368b6a9d3a7f7dcc207ab071982a19adcdb41b5b80dd1fbc9
 product: synthesia
 product_name: Synthesia
 record:
@@ -59,6 +59,8 @@ type: change
 # Turn External Screen Recordings into editable Synthesia videos
 
 **Synthesia** · 2026-03-17 · [[Themes/multimodal|Multimodal Input]] · [Official source](https://www.synthesia.io/updates/turn-external-screen-recordings-into-editable-synthesia-videos) · from [[Releases/Synthesia/synthesia-2026-03-17-https-www-synthesia-io-updates-turn-external-screen-recordings-i-8866f23c|Turn External Screen Recordings into editable Synthesia videos]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -81,7 +83,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: c99b4ec7aab8bb6e99ce3dd954b94a8502995fa351e81209ae005a1b4c8acb2b
+machine_hash: db33dd5906e302dc12aa1cacbf68a9e5c2ef0eb1973461ff1f904c2d283745dd
 product: lm-studio
 product_name: LM Studio
 record:
@@ -56,10 +56,10 @@ record:
   title: 'Chat sidebar segments: Context and Model'
   type: change
 related_changes:
+- '[[Changes/Cline/2025-04-14-2-context-window-changes-in-v3-12-2|2 Context Window
+  changes in v3.12.2]]'
 - '[[Changes/Cursor/2025-04-15-automated-and-improved-rules-15afc6|Automated and improved
   rules]]'
-- '[[Changes/Cursor/2025-04-15-project-structure-in-context-beta|Project structure
-  in context (Beta)]]'
 - '[[Changes/Ollama/2025-04-17-ibm-granite-3-3-https-ollama-com-library-granite3-3-2b-and-8b-models-with-128k-c|IBM
   Granite 3.3((source link)]]'
 source_release: '[[Releases/LM Studio/lm-studio-2025-04-24-0-3-15-dfc2f692|lm-studio-2025-04-24-0-3-15-dfc2f692]]'
@@ -73,6 +73,8 @@ type: change
 # Chat sidebar segments: Context and Model
 
 **LM Studio** · 2025-04-24 · [[Themes/context-window|Context Window]] · [Official source](https://lmstudio.ai/changelog/lmstudio/lmstudio-v0.3.15) · from [[Releases/LM Studio/lm-studio-2025-04-24-0-3-15-dfc2f692|LM Studio 0.3.15]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -104,7 +106,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

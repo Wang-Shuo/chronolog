@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: f8362e4ac6ff1d0eb34aefe201bc4f5b05e9cfae0cd8c60587d248e3e67ef2b6
+machine_hash: 7ade1ae90141d37aca1b05b81a32b9aed91aa2b018680731a29e8d5cbc83c87d
 product: superwhisper
 product_name: Superwhisper
 record:
@@ -70,6 +70,8 @@ type: change
 # 5x faster model download speeds globally
 
 **Superwhisper** · 2024-01-12 · [[Themes/reliability-performance|Reliability and Performance]] · [Official source](https://superwhisper.com/changelog?platform=macos) · from [[Releases/Superwhisper/superwhisper-2024-01-12-macos-1-22-0-9fc0a7e4|Superwhisper macOS 1.22.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -95,7 +97,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

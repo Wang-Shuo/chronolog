@@ -2,8 +2,8 @@
 changes_count: 5
 date: '2026-04-10'
 description: 'Raycast release Raycast macos 0.53 on 2026-04-10: 5 tracked changes
-  across Collaboration, Developer Workflow, Interface Experience, Reliability and…'
-machine_hash: 0eff46d4d79e73c9f344bd3ed5c784a1a33b226b1a29c61366449ed12c7f5019
+  across Interface Experience, Collaboration, Reliability and Performance, Other changes'
+machine_hash: 14112f86a99f97ddb3066b047ac1c4332c24c0371f60c3b63f6b5b8d0876178a
 product: raycast
 product_name: Raycast
 record:
@@ -45,7 +45,7 @@ Tracked 5 cards from 17 candidate lines.
 ## Change Cards
 <!-- chronolog:begin region="cards" -->
 - [[Changes/Raycast/2026-04-10-raycast-notes-added-show-notes-toggle-in-menu-bar-and-escape-key-loses-focus-set|Raycast Notes: Added “Show Notes Toggle in Menu Bar” and “Escape Key Loses Focus” settings]] · Interface Experience
-- [[Changes/Raycast/2026-04-10-what-s-new-added-a-setting-to-the-changelog-command-to-disable-what-s-new-items|What’s New : Added a setting to the Changelog command to disable “What’s new?” items…]] · Developer Workflow
+- [[Changes/Raycast/2026-04-10-what-s-new-added-a-setting-to-the-changelog-command-to-disable-what-s-new-items|What’s New : Added a setting to the Changelog command to disable “What’s new?” items…]] · Interface Experience
 - [[Changes/Raycast/2026-04-10-2-reliability-and-performance-changes-in-raycast-macos-0-53|2 Reliability and Performance changes in Raycast macos 0.53]] · Reliability and Performance · Digest
 - [[Changes/Raycast/2026-04-10-my-schedule-meetings-should-now-be-opened-in-the-native-application-if-available|My Schedule: Meetings should now be opened in the native application if available…]] · Collaboration
 - [[Changes/Raycast/2026-04-10-7-other-changes-in-raycast-macos-0-53|7 other changes in Raycast macos 0.53]] · Other changes · Digest

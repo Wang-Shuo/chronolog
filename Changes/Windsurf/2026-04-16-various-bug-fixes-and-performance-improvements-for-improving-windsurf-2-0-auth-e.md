@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 5949278a65c79bde61d5d8a58754429e70c7ca1c10a4e3b6cdbee8d66428edfa
+machine_hash: cfa020e760a28f2b4e29c5714cc8dff7c2341c0eb7edab8c6bc036fa9e54de02
 product: windsurf
 product_name: Windsurf
 record:
@@ -43,11 +43,11 @@ record:
     auth experience
   type: change
 related_changes:
-- '[[Changes/Devin/2026-04-15-this-release-also-includes-a-range-of-smaller-fixes-and-polish-including-a-prope|This
-  release also includes a range of smaller fixes and polish, including a proper…]]'
 - '[[Changes/Descript/2026-04-16-new-transitions|New Transitions]]'
 - '[[Changes/Descript/2026-04-16-we-ve-made-some-backend-improvements-that-should-result-in-better-performance-fo|We’ve
   made some backend improvements that should result in better performance…]]'
+- '[[Changes/OpenCode/2026-04-16-core-the-bash-tool-uses-less-memory-on-large-command-output|Core
+  The bash tool uses less memory on large command output]]'
 source_release: '[[Releases/Windsurf/windsurf-2026-04-16-v2-0-50-d2878ad2|windsurf-2026-04-16-v2-0-50-d2878ad2]]'
 source_type: windsurf_changelog
 theme: reliability-performance
@@ -60,6 +60,8 @@ type: change
 # Various bug fixes and performance improvements for improving Windsurf 2.0 auth experience
 
 **Windsurf** · 2026-04-16 · [[Themes/reliability-performance|Reliability and Performance]] · [Official source](https://docs.devin.ai/desktop/changelog#v2-0-50) · from [[Releases/Windsurf/windsurf-2026-04-16-v2-0-50-d2878ad2|v2.0.50]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -75,14 +77,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Reliability and Performance
 
-- Earlier: 2026-04-16 · Descript · [[Changes/Descript/2026-04-16-we-ve-made-some-backend-improvements-that-should-result-in-better-performance-fo|We’ve made some backend improvements that should result in better performance…]]
+- Earlier: 2026-04-16 · OpenCode · [[Changes/OpenCode/2026-04-16-core-the-bash-tool-uses-less-memory-on-large-command-output|Core The bash tool uses less memory on large command output]]
 - Later: 2026-04-17 · Claude Code · [[Changes/Claude Code/2026-04-17-improved-ultrareview-faster-launch-with-parallelized-checks-diffstat-in-the-laun|Improved /ultrareview: faster launch with parallelized checks, diffstat…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

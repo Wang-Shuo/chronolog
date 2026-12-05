@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 889c1164485070e54609caff39ee3ecfcf3696c4a78d11c1aeaf29363e5f5408
+machine_hash: af0b5e218360f6e2627e5df6e638f6126b867a0955486c322145100b5c7ddd58
 product: opencode
 product_name: OpenCode
 record:
@@ -43,9 +43,9 @@ record:
   title: Disable fallback to free nano for small model requests
   type: change
 related_changes:
+- '[[Changes/Open WebUI/2026-03-08-9-model-support-changes-in-v0-8-9|9 Model Support
+  changes in v0.8.9]]'
 - '[[Changes/ElevenLabs/2026-03-09-elevenagents|ElevenAgents]]'
-- '[[Changes/Google Antigravity/2026-03-09-added-support-for-reading-rules-from-agents-md-in-addition-to-gemini-md|Added
-  support for reading rules from AGENTS.md in addition to GEMINI.md]]'
 - '[[Changes/Open WebUI/2026-03-09-3-model-support-changes-in-v0-8-10|3 Model Support
   changes in v0.8.10]]'
 source_release: '[[Releases/OpenCode/opencode-2026-03-09-v1-2-23-bf4288d6|opencode-2026-03-09-v1-2-23-bf4288d6]]'
@@ -59,6 +59,8 @@ type: change
 # Disable fallback to free nano for small model requests
 
 **OpenCode** · 2026-03-09 · [[Themes/model-support|Model Support]] · Launch · [Official source](https://opencode.ai/changelog/v1.2.23) · from [[Releases/OpenCode/opencode-2026-03-09-v1-2-23-bf4288d6|v1.2.23]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -85,7 +87,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

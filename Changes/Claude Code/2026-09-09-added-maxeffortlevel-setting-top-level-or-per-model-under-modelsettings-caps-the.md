@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: cad532d43ef5c220e2be0554a3069a20b911366098027e5b86f7337953809a13
+machine_hash: baab51aabd70054a183155e4804361f8106ce8b2c2a61455fcd55e0b59a2c286
 product: claude-code
 product_name: Claude Code
 record:
@@ -43,6 +43,12 @@ record:
   source_release: claude-code-2026-09-09-v2-1-267-github-385748811-6409148e
   source_type: github_releases
   theme: model-support
+  theme_review:
+    rationale: A setting caps model inference effort across providers.
+    reviewed_on: '2026-11-10'
+    reviewer: Codex · archived-evidence semantic review
+    source_sha256: ecec48e2c1c7dd0b5d51325ab257db9b8c2fa8d41e5777c3e1df555261d7d407
+    theme: model-support
   title: Added `maxEffortLevel` setting (top-level or per model under `modelSettings`)
   type: change
 related_changes:
@@ -63,6 +69,8 @@ type: change
 # Added `maxEffortLevel` setting (top-level or per model under `modelSettings`)
 
 **Claude Code** · 2026-09-09 · [[Themes/model-support|Model Support]] · [Official source](https://github.com/anthropics/claude-code/releases/tag/v2.1.267) · from [[Releases/Claude Code/claude-code-2026-09-09-v2-1-267-github-385748811-6409148e|v2.1.267]]
+
+Theme classification reviewed: 2026-11-10 · Codex · archived-evidence semantic review. This is not a capability launch-date review.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -93,7 +101,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: c7a150d3bc848576506c6a29b466f640c6c4a5b9b7db836cf0bf2ab401ab7f99
+machine_hash: 031231e441fe0912c1193f45ddc2a41c6be253466362ee8181ab6d116c08c125
 product: aider
 product_name: Aider
 record:
@@ -60,6 +60,8 @@ type: change
 # Improved unicode encoding for `/run` command output, by @ctoth
 
 **Aider** · 2024-01-04 · [[Themes/developer-workflow|Developer Workflow]] · [Official source](https://github.com/Aider-AI/aider/releases/tag/v0.20.0) · from [[Releases/Aider/aider-2024-01-04-v0-20-0-github-135845423-1a95dda2|v0.20.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -85,7 +87,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
+- Earliest classified record in the tracked set (unreviewed): 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

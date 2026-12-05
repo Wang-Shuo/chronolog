@@ -1,23 +1,23 @@
 ---
 card_id: openclaw-2026-11-05-d8b733
 date: '2026-11-05'
-description: 'OpenClaw · 2026-11-05 · Collaboration: Allows authorized native commands
-  to restore archived source sessions, and reports session sharing discovery failures.'
+description: 'OpenClaw · 2026-11-05 · Projects and Workspaces: Allows authorized native
+  commands to restore archived source sessions, and reports session sharing discovery…'
 diffusion:
-  first_in_tracked: '[[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create
-    a team here: (source link)]]'
+  first_in_tracked: '[[Changes/ChatGPT/2022-12-15-conversation-history-you-ll-soon-be-able-to-view-past-conversations-with-chatgpt|Conversation
+    history: You’ll soon be able to view past conversations with ChatGPT…]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 2855
+  lag_days: 1421
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
-  theme: collaboration
+  theme: projects-workspaces
   tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 55aa48f85bd954f90048d642909a6a66e0f9833c424e0b346c62c69887db3445
+machine_hash: 7ecd57d12cd8d119ef805f03324d768a3ac704e0ccefc7cb266c8e8ba9dec456
 product: openclaw
 product_name: OpenClaw
 record:
@@ -38,20 +38,28 @@ record:
   slug: allows-authorized-native-commands-to-restore-archived-source-sessions-and-report
   source_release: openclaw-2026-11-05-v2026-11-1-7d3de823
   source_type: openclaw_changelog
-  theme: collaboration
+  theme: projects-workspaces
+  theme_resolution: evidence-bound-semantic-review-v1
+  theme_review:
+    rationale: Commands restore archived sessions; sharing failure reporting is related
+      session behavior.
+    reviewed_on: '2026-11-10'
+    reviewer: Codex · archived-evidence semantic review
+    source_sha256: 69ec417e0fde84e26d635b0ebd31d1eb16e388c13e501fdf933599f8b3365bab
+    theme: projects-workspaces
   title: Allows authorized native commands to restore archived source sessions, and
     reports…
   type: change
 related_changes:
-- '[[Changes/OpenHands/2026-11-03-2-collaboration-changes-in-v1-35-0|2 Collaboration
-  changes in v1.35.0]]'
-- '[[Changes/Dify/2026-11-04-4-collaboration-changes-in-1-19-0|4 Collaboration changes
-  in 1.19.0]]'
-- '[[Changes/Microsoft 365 Copilot/2026-11-04-ai-workflows-in-workflows-app-windows-mac-teams|AI
-  Workflows in Workflows app Windows, Mac (Teams)]]'
+- '[[Changes/Krea/2026-10-26-krea-3-edit-keeps-your-session-history|Krea 3 Edit keeps
+  your session history]]'
+- '[[Changes/OpenCode/2026-10-27-3-projects-and-workspaces-changes-in-v2-2-0|3 Projects
+  and Workspaces changes in v2.2.0]]'
+- '[[Changes/Codex CLI/2026-10-29-57342-separate-tui-session-resume-preparation-from-activation-bc-openai|♯57342
+  Separate TUI session resume preparation from activation @bc-openai]]'
 source_release: '[[Releases/OpenClaw/openclaw-2026-11-05-v2026-11-1-7d3de823|openclaw-2026-11-05-v2026-11-1-7d3de823]]'
 source_type: openclaw_changelog
-theme: collaboration
+theme: projects-workspaces
 title: Allows authorized native commands to restore archived source sessions, and
   reports…
 type: change
@@ -60,7 +68,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # Allows authorized native commands to restore archived source sessions, and reports…
 
-**OpenClaw** · 2026-11-05 · [[Themes/collaboration|Collaboration]] · [Official source](https://docs.openclaw.ai/releases/2026.11.1) · from [[Releases/OpenClaw/openclaw-2026-11-05-v2026-11-1-7d3de823|v2026.11.1]]
+**OpenClaw** · 2026-11-05 · [[Themes/projects-workspaces|Projects and Workspaces]] · [Official source](https://docs.openclaw.ai/releases/2026.11.1) · from [[Releases/OpenClaw/openclaw-2026-11-05-v2026-11-1-7d3de823|v2026.11.1]]
+
+Theme classification reviewed: 2026-11-10 · Codex · archived-evidence semantic review. This is not a capability launch-date review.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -90,16 +100,16 @@ type: change
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Collaboration
+## Nearby in Projects and Workspaces
 
-- Earlier: 2026-11-04 · Microsoft 365 Copilot · [[Changes/Microsoft 365 Copilot/2026-11-04-ai-workflows-in-workflows-app-windows-mac-teams|AI Workflows in Workflows app Windows, Mac (Teams)]]
-- Later: 2026-11-05 · Qoder · [[Changes/Qoder/2026-11-05-2-collaboration-changes-in-qoder-0-5-5|2 Collaboration changes in Qoder 0.5.5]]
+- Earlier: 2026-10-29 · Codex CLI · [[Changes/Codex CLI/2026-10-29-57342-separate-tui-session-resume-preparation-from-activation-bc-openai|♯57342 Separate TUI session resume preparation from activation @bc-openai]]
+- Later: 2026-11-06 · GitHub Copilot CLI · [[Changes/GitHub Copilot CLI/2026-11-06-4-projects-and-workspaces-changes-in-v1-0-106|4 Projects and Workspaces changes in v1.0.106]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
+- Earliest classified record in the tracked set (unreviewed): 2022-12-15 · ChatGPT · [[Changes/ChatGPT/2022-12-15-conversation-history-you-ll-soon-be-able-to-view-past-conversations-with-chatgpt|Conversation history: You’ll soon be able to view past conversations with ChatGPT…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

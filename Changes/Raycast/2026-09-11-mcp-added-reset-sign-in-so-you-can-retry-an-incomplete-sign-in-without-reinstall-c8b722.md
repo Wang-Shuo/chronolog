@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: ed5d398fd57610d54308df549268097304b4aa3f7f73e6430ca201a2dafa4678
+machine_hash: b1fd0502e7e73a330aeb09c1f4e4067fc5793f0f80785d7d5bf2784d7c339268
 product: raycast
 product_name: Raycast
 record:
@@ -53,8 +53,8 @@ record:
   title: 'MCP : Added Reset Sign In so you can retry an incomplete sign-in without…'
   type: change
 related_changes:
-- '[[Changes/Lovable/2026-09-11-require-two-factor-authentication-for-your-workspace|Require
-  two-factor authentication for your workspace]]'
+- '[[Changes/Lovable/2026-09-11-connect-other-mcp-clients-to-the-lovable-mcp-server|Connect
+  other MCP clients to the Lovable MCP server]]'
 - '[[Changes/OpenClaw/2026-09-11-14-account-and-access-changes-in-v2026-9-4|14 Account
   and Access changes in v2026.9.4]]'
 - '[[Changes/Raycast/2026-09-11-mcp-added-reset-sign-in-so-you-can-retry-an-incomplete-sign-in-without-reinstall|MCP
@@ -70,6 +70,8 @@ type: change
 # MCP : Added Reset Sign In so you can retry an incomplete sign-in without…
 
 **Raycast** · 2026-09-11 · [[Themes/account-access|Account and Access]] · [Official source](https://www.raycast.com/changelog/windows/2-3) · from [[Releases/Raycast/raycast-2026-09-11-windows-2-3-dbd3d8f1|Raycast windows 2.3]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -106,7 +108,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

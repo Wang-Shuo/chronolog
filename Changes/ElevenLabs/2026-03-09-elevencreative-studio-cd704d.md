@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 5978ce2c17ec4ffccaad8938f86ffc97b460846670b8977a022eba073e4600cc
+machine_hash: 2ff4b83aea53d6b9951cc8e4c50e7df622390e58f7f6bfbd6640ff1189fbaa68
 product: elevenlabs
 product_name: ElevenLabs
 record:
@@ -66,6 +66,8 @@ type: change
 # ElevenCreative Studio
 
 **ElevenLabs** · 2026-03-09 · [[Themes/editor-experience|Editor Experience]] · Launch · [Official source](https://elevenlabs.io/docs/changelog/2026/3/9) · from [[Releases/ElevenLabs/elevenlabs-2026-03-09-2026-03-09-ae721d55|ElevenLabs updates — 2026-03-09]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,7 +88,6 @@ type: change
 - [[Changes/ElevenLabs/2026-03-09-voices|Voices]] · Voice and Audio
 - [[Changes/ElevenLabs/2026-03-09-speech-to-text|Speech to Text]] · Voice and Audio
 - [[Changes/ElevenLabs/2026-03-09-elevenagents-63860d|ElevenAgents]] · Agent Mode
-- [[Changes/ElevenLabs/2026-03-09-sdk-releases|SDK Releases]] · Apps and Integrations
 - [[Changes/ElevenLabs/2026-03-09-saml-sso-for-ios-and-android-enterprise-customers-using-saml-based-identity-prov|SAML SSO for iOS and Android]] · Account and Access
 - [[Changes/ElevenLabs/2026-03-09-elevencreative-studio|ElevenCreative Studio]] · Agent Mode
 - [[Changes/ElevenLabs/2026-03-09-packages|Packages]] · Safety and Privacy
@@ -106,7 +107,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 7b31439235d414f17290c1594431d0357c48682d6c0812075e0e62eb8f8b9c0a
+machine_hash: 38c09abf1ee686b3e5d6edd78e1a5947055fa50a7f35a977f969f3e23df21d61
 product: synthesia
 product_name: Synthesia
 record:
@@ -45,10 +45,10 @@ record:
   title: Create videos from ChatGPT and Claude with Synthesia MCP
   type: change
 related_changes:
-- '[[Changes/Runway/2026-09-08-runway-now-runs-in-a-panel-inside-adobe-premiere-pro-and-after-effects-generate|Introducing
-  Runway Plugins for Adobe]]'
-- '[[Changes/Runway/2026-09-17-runway-is-now-available-as-a-plugin-in-grok-bot-sign-in-with-your-runway-account|Runway
-  MCP for Grok Bot]]'
+- '[[Changes/Synthesia/2026-09-03-reassign-create-and-rename-speakers-in-a-dubbed-video-with-one-click-available-o|Adjust
+  speaker attribution for dubbed videos]]'
+- '[[Changes/Krea/2026-09-07-compute-estimates-before-you-generate|Compute estimates
+  before you generate]]'
 - '[[Changes/OpenClaw/2026-09-19-shared-helpers-consolidate-repeated-implementation-including-preparation-and-res|Shared
   helpers consolidate repeated implementation, including preparation…]]'
 source_release: '[[Releases/Synthesia/synthesia-2026-09-23-https-www-synthesia-io-updates-create-videos-from-chatgpt-and-cl-5f790c9c|synthesia-2026-09-23-https-www-synthesia-io-updates-create-videos-from-chatgpt-and-cl-5f790c9c]]'
@@ -62,6 +62,8 @@ type: change
 # Create videos from ChatGPT and Claude with Synthesia MCP
 
 **Synthesia** · 2026-09-23 · [[Themes/video-generation|Video Generation]] · [Official source](https://www.synthesia.io/updates/create-videos-from-chatgpt-and-claude-with-synthesia-mcp) · from [[Releases/Synthesia/synthesia-2026-09-23-https-www-synthesia-io-updates-create-videos-from-chatgpt-and-cl-5f790c9c|Create videos from ChatGPT and Claude with Synthesia MCP]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -84,7 +86,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-10-21 · Descript · [[Changes/Descript/2020-10-21-descript-now-supports-additional-video-editing-features-to-help-you-create-profe|Descript now supports additional video editing features to help you create…]]
+- Earliest classified record in the tracked set (unreviewed): 2020-10-21 · Descript · [[Changes/Descript/2020-10-21-descript-now-supports-additional-video-editing-features-to-help-you-create-profe|Descript now supports additional video editing features to help you create…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

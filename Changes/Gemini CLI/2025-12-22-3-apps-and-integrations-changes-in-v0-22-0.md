@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 550481a942b7c5b54341da4669f2f396b2db7b1fc080eeeb6efad1f2d307df65
+machine_hash: 86e8f3c8682e6aaa829c18e3c6fe08c1c8b0a0f566580553c78c5b06eeb5d744
 product: gemini-cli
 product_name: Gemini CLI
 record:
@@ -63,6 +63,8 @@ type: change
 # 3 Apps and Integrations changes in v0.22.0
 
 **Gemini CLI** · 2025-12-22 · [[Themes/apps-integrations|Apps and Integrations]] · Digest · [Official source](https://github.com/google-gemini/gemini-cli/releases/tag/v0.22.0) · from [[Releases/Gemini CLI/gemini-cli-2025-12-22-v0-22-0-github-272264073-a982fd82|Release v0.22.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -80,7 +82,7 @@ Source: https://github.com/google-gemini/gemini-cli/releases/tag/v0.22.0
 <!-- chronolog:begin region="context" -->
 ## Also in this release
 
-- [[Changes/Gemini CLI/2025-12-22-send-the-model-and-cli-version-with-the-user-agent-by-gundermanc-in-https-github|Send the model and CLI version with the user agent]] · Agent Mode
+- [[Changes/Gemini CLI/2025-12-22-send-the-model-and-cli-version-with-the-user-agent-by-gundermanc-in-https-github|Send the model and CLI version with the user agent]] · Reliability and Performance
 - [[Changes/Gemini CLI/2025-12-22-4-editor-experience-changes-in-v0-22-0|4 Editor Experience changes in v0.22.0]] · Editor Experience
 - [[Changes/Gemini CLI/2025-12-22-5-model-support-changes-in-v0-22-0|5 Model Support changes in v0.22.0]] · Model Support
 - [[Changes/Gemini CLI/2025-12-22-feat-a2a-introduce-init-command-for-a2a-server-by-cocosheng-g-in-https-github-co|feat(a2a): Introduce /init command for a2a server]] · Developer Workflow
@@ -97,7 +99,7 @@ Source: https://github.com/google-gemini/gemini-cli/releases/tag/v0.22.0
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

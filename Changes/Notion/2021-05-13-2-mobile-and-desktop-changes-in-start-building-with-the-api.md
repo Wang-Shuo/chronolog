@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 20a578ac695432993f73fb5f063196c56031c9c20ddbe62fb9bbf66c8237ab0d
+machine_hash: f2d5d6257842ad6602e68380643bc57de3d6b3338101930062d65dc0db9be169
 product: notion
 product_name: Notion
 record:
@@ -64,6 +64,8 @@ type: change
 # 2 Mobile and Desktop changes in Start building with the API 👷🏻♀️👷🏾♂️
 
 **Notion** · 2021-05-13 · [[Themes/mobile-desktop|Mobile and Desktop]] · Digest · [Official source](https://www.notion.com/releases/2021-05-13) · from [[Releases/Notion/notion-2021-05-13-https-www-notion-com-releases-2021-05-13-33c4406d|Start building with the API 👷🏻♀️👷🏾♂️]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -98,7 +100,7 @@ Source: https://www.notion.com/releases/2021-05-13
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

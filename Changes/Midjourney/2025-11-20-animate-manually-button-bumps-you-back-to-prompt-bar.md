@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 2111afc2114ef8cf0744f80b1fcf668e5ea608620981ae5c8ecb9d67b04f6803
+machine_hash: f0e9c17e283a25c0579f53ee7143d29e0605250555fcbc58679af01e6d6a5ca9
 product: midjourney
 product_name: Midjourney
 record:
@@ -60,6 +60,8 @@ type: change
 # Animate manually button bumps you back to prompt bar
 
 **Midjourney** · 2025-11-20 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://updates.midjourney.com/web-updates-3/) · from [[Releases/Midjourney/midjourney-2025-11-20-https-updates-midjourney-com-web-updates-3-d5daff6c|Web Updates]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,7 +88,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

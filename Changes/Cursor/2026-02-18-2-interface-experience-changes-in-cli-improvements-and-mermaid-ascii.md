@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: d4e63ee491497a86db3c88fb2ee1afbd388fdfe8868d0ac2c6129b14d243ae87
+machine_hash: f0b91463a71a5399e379b8030c7d525d6cb3546adebd9bf4486b32dab0783a0c
 product: cursor
 product_name: Cursor
 record:
@@ -62,6 +62,8 @@ type: change
 # 2 Interface Experience changes in CLI Improvements and Mermaid ASCII…
 
 **Cursor** · 2026-02-18 · [[Themes/interface-experience|Interface Experience]] · Digest · [Official source](https://cursor.com/changelog/cli-feb-18-2026) · from [[Releases/Cursor/cursor-2026-02-18-cli-improvements-and-mermaid-ascii-diagrams-https-cursor-com-cha-a75d36c7|CLI Improvements and Mermaid ASCII Diagrams]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -101,7 +103,7 @@ Source: https://cursor.com/changelog/cli-feb-18-2026
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

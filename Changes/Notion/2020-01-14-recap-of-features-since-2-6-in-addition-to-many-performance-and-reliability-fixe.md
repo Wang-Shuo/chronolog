@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 736c2349026c4a71656cd6f5a2c3cba3ffff67f8921eb5e67c41491f84e42d61
+machine_hash: a6dfec99dafb698c24c55745b54f090c2fb43536a9e24bbc21db45511ce674e0
 product: notion
 product_name: Notion
 record:
@@ -85,6 +85,8 @@ type: change
 # Recap of features since 2.6 In addition to many performance and reliability fixes…
 
 **Notion** · 2020-01-14 · [[Themes/reliability-performance|Reliability and Performance]] · [Official source](https://www.notion.com/releases/2020-01-14) · from [[Releases/Notion/notion-2020-01-14-https-www-notion-com-releases-2020-01-14-e42cbd41|Notion 2.7 🎊]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -114,7 +116,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -1,23 +1,23 @@
 ---
 card_id: notion-2026-10-19-f379ab
 date: '2026-10-19'
-description: 'Notion · 2026-10-19 · Agent Mode: Connect your ChatGPT Plus, Pro, or
-  Go plan to your personal Notion Agent.'
+description: 'Notion · 2026-10-19 · Pricing Model: Connect your ChatGPT Plus, Pro,
+  or Go plan to your personal Notion Agent.'
 diffusion:
-  first_in_tracked: '[[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents,
-    new docs]]'
+  first_in_tracked: '[[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer
+    Invoices]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 1201
+  lag_days: 3022
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
-  theme: agent-mode
+  theme: pricing-model
   tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: change
-machine_hash: e4c5d40590646f0cab731b1275be6c934586e465bf139eea7f8b41710824ef6d
+machine_hash: fcd9732a16b06bc518196e96e5ede503dd11499aa6fbefe84a00a806952a300f
 product: notion
 product_name: Notion
 record:
@@ -50,18 +50,27 @@ record:
   slug: connect-your-chatgpt-plus-pro-or-go-plan-to-your-personal-notion-agent
   source_release: notion-2026-10-19-https-www-notion-com-releases-2026-10-19-b6a62bdc
   source_type: notion_changelog
-  theme: agent-mode
+  theme: pricing-model
+  theme_resolution: evidence-bound-semantic-review-v1
+  theme_review:
+    rationale: The excerpt introduces a unified AI credit system alongside plan/key
+      connection options.
+    reviewed_on: '2026-11-10'
+    reviewer: Codex · archived-evidence semantic review
+    source_sha256: f718decb3745ce674a613ab2014ab0d9f64d10f059404e96c7bf87fbc41aec5c
+    theme: pricing-model
   title: Connect your ChatGPT Plus, Pro, or Go plan to your personal Notion Agent
   type: change
 related_changes:
-- '[[Changes/ElevenLabs/2026-10-19-elevenagents-ee74ab|ElevenAgents]]'
-- '[[Changes/GitHub Copilot CLI/2026-10-19-2-agent-mode-changes-in-v1-0-100|2 Agent
-  Mode changes in v1.0.100]]'
-- '[[Changes/Notion/2026-10-19-we-rebuilt-our-agent-harness-again|We rebuilt our agent
-  harness]]'
+- '[[Changes/Krea/2026-10-17-corrected-api-pricing-details-see-api-keys-and-billing-https-www-krea-ai-docs-de|Corrected
+  API pricing details]]'
+- '[[Changes/GitHub Copilot CLI/2026-10-19-complete-usage-reporting-no-longer-shows-partial-status-or-phantom-unattributed|Complete
+  usage reporting no longer shows partial status or phantom unattributed…]]'
+- '[[Changes/Notion/2026-10-19-your-credits-go-about-10-further|Your credits go about
+  10× further]]'
 source_release: '[[Releases/Notion/notion-2026-10-19-https-www-notion-com-releases-2026-10-19-b6a62bdc|notion-2026-10-19-https-www-notion-com-releases-2026-10-19-b6a62bdc]]'
 source_type: notion_changelog
-theme: agent-mode
+theme: pricing-model
 title: Connect your ChatGPT Plus, Pro, or Go plan to your personal Notion Agent
 type: change
 ---
@@ -69,7 +78,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # Connect your ChatGPT Plus, Pro, or Go plan to your personal Notion Agent
 
-**Notion** · 2026-10-19 · [[Themes/agent-mode|Agent Mode]] · [Official source](https://www.notion.com/releases/2026-10-19) · from [[Releases/Notion/notion-2026-10-19-https-www-notion-com-releases-2026-10-19-b6a62bdc|Agents, rebuilt to do more for less]]
+**Notion** · 2026-10-19 · [[Themes/pricing-model|Pricing Model]] · [Official source](https://www.notion.com/releases/2026-10-19) · from [[Releases/Notion/notion-2026-10-19-https-www-notion-com-releases-2026-10-19-b6a62bdc|Agents, rebuilt to do more for less]]
+
+Theme classification reviewed: 2026-11-10 · Codex · archived-evidence semantic review. This is not a capability launch-date review.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -98,16 +109,16 @@ type: change
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Agent Mode
+## Nearby in Pricing Model
 
-- Earlier: 2026-10-19 · GitHub Copilot CLI · [[Changes/GitHub Copilot CLI/2026-10-19-2-agent-mode-changes-in-v1-0-100|2 Agent Mode changes in v1.0.100]]
-- Later: 2026-10-19 · OpenHands · [[Changes/OpenHands/2026-10-19-3-agent-mode-changes-in-v1-28-0|3 Agent Mode changes in v1.28.0]]
+- Earlier: 2026-10-19 · GitHub Copilot CLI · [[Changes/GitHub Copilot CLI/2026-10-19-complete-usage-reporting-no-longer-shows-partial-status-or-phantom-unattributed|Complete usage reporting no longer shows partial status or phantom unattributed…]]
+- Later: 2026-10-20 · Krea · [[Changes/Krea/2026-10-20-2-pricing-model-changes-in-flux-3-max-video-agent-api-agent|2 Pricing Model changes in FLUX 3 Max video, Agent API, Agent…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

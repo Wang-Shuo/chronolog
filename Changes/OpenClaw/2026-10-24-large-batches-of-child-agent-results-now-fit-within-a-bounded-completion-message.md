@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: change
-machine_hash: d985fd2b2b6ef4b3f37643c4b9b778efec10af3e0007f12f65018aba206329fb
+machine_hash: 49374c0d1fcba3cef6044bdd655aea554a6499e7c110ab3b1f96bb8e5da5b7ed
 product: openclaw
 product_name: OpenClaw
 record:
@@ -74,6 +74,8 @@ type: change
 # Large batches of child-agent results now fit within a bounded completion message…
 
 **OpenClaw** · 2026-10-24 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://docs.openclaw.ai/releases/2026.10.7) · from [[Releases/OpenClaw/openclaw-2026-10-24-v2026-10-7-78f358d7|v2026.10.7]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -106,7 +108,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

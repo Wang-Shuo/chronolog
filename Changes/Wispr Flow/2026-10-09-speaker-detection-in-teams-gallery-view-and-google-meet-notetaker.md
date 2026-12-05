@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 5b8e198cea6e803eaf583eb70c75c7cdfc4edf2f1ee80f9f0ca7d2da158e88a0
+machine_hash: ab390ca88dd9a57ed331e16ce4c7076de37a7a0f0d6442cbe02bac458bbdcf76
 product: wispr-flow
 product_name: Wispr Flow
 record:
@@ -44,10 +44,11 @@ record:
   title: Speaker detection in Teams gallery view and Google Meet (Notetaker)
   type: change
 related_changes:
+- '[[Changes/OpenClaw/2026-10-08-september-database-compatibility-upgrading-from-september-stable-keeps-shared-da|September
+  database compatibility]]'
 - '[[Changes/Devin/2026-10-09-hide-microsoft-teams-sessions-from-your-team|Hide Microsoft
   Teams sessions from your team]]'
 - '[[Changes/Devin/2026-10-09-team-sync|Team sync]]'
-- '[[Changes/Devin/2026-10-09-microsoft-teams|Microsoft Teams]]'
 source_release: '[[Releases/Wispr Flow/wispr-flow-2026-10-09-2026-10-09-58884c93|wispr-flow-2026-10-09-2026-10-09-58884c93]]'
 source_type: wispr_flow_changelog
 theme: collaboration
@@ -59,6 +60,8 @@ type: change
 # Speaker detection in Teams gallery view and Google Meet (Notetaker)
 
 **Wispr Flow** · 2026-10-09 · [[Themes/collaboration|Collaboration]] · Launch · [Official source](https://wisprflow.ai/whats-new#wispr-changelog-2026-10-05) · from [[Releases/Wispr Flow/wispr-flow-2026-10-09-2026-10-09-58884c93|Wispr Flow updates — 2026-10-09]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -82,14 +85,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Collaboration
 
-- Earlier: 2026-10-09 · Devin · [[Changes/Devin/2026-10-09-microsoft-teams|Microsoft Teams]]
+- Earlier: 2026-10-09 · Devin · [[Changes/Devin/2026-10-09-team-sync|Team sync]]
 - Later: 2026-10-10 · Open WebUI · [[Changes/Open WebUI/2026-10-10-13-collaboration-changes-in-v0-12-0|13 Collaboration changes in v0.12.0]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
+- Earliest classified record in the tracked set (unreviewed): 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: fe202724f46e5b9e9021f9f7bcbe1e0d87c9d339d85a0156114f6f84c4705f7d
+machine_hash: 7ea8cc62570e1fcf5097cf70e7d9b0cb44bab86289a7ef924d67fe5769214059
 product: dify
 product_name: Dify
 record:
@@ -58,6 +58,8 @@ type: change
 # chore: make prompt generator max tokens configurable
 
 **Dify** · 2024-08-06 · [[Themes/context-window|Context Window]] · [Official source](https://github.com/langgenius/dify/releases/tag/0.6.16) · from [[Releases/Dify/dify-2024-08-06-0-6-16-github-168814269-805e7fcb|v0.6.16]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,7 +88,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

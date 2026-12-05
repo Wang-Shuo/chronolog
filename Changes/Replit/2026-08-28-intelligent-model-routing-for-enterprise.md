@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: launch
-machine_hash: 7ee3d9a0101cb0d4bca5990f7f8aa7ee49f2ac816d3849d159c2158a791633c2
+machine_hash: 139e144a0ff9761ca8f67f9866e06cb4568df3e3d6e4ada8e525b9a4d4ca4971
 product: replit
 product_name: Replit
 record:
@@ -70,6 +70,8 @@ type: change
 # Intelligent model routing for Enterprise
 
 **Replit** · 2026-08-28 · [[Themes/model-support|Model Support]] · Launch · [Official source](https://docs.replit.com/updates/2026/08/28/changelog) · from [[Releases/Replit/replit-2026-08-28-2026-08-28-1fac4f32|Replit updates — 2026-08-28]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,7 +89,6 @@ type: change
 - [[Changes/Replit/2026-08-28-customize-connectors|Customize connectors]] · Apps and Integrations
 - [[Changes/Replit/2026-08-28-find-your-first-customers-with-growth-skills|Find your first customers with Growth Skills]] · Agent Mode
 - [[Changes/Replit/2026-08-28-integrations|Integrations]] · Apps and Integrations
-- [[Changes/Replit/2026-08-28-agent|Agent]] · Agent Mode
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
@@ -100,7 +101,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

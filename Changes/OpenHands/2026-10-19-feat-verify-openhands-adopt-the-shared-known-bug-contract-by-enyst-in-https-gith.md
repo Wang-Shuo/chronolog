@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 391fd29309bd0b3168d16e58448002b0e6225e363eed1ea36441220f0c04b07c
+machine_hash: cac3fc265e3f73c6808a8855037ecb9215cf9d282ce5f152d83b8a4d51026c2c
 product: openhands
 product_name: OpenHands
 record:
@@ -44,7 +44,7 @@ record:
   title: 'feat(verify-openhands): adopt the shared known-bug contract'
   type: change
 related_changes:
-- '[[Changes/Devin/2026-10-19-teams-tag-mentions|Teams Tag Mentions]]'
+- '[[Changes/Devin/2026-10-19-teams-admin-alerts|Teams Admin Alerts]]'
 - '[[Changes/Devin/2026-10-19-recover-a-crashed-session-from-teams|Recover a Crashed
   Session from Teams]]'
 - '[[Changes/Devin/2026-10-19-clearer-group-chat-permissions|Clearer Group-chat Permissions]]'
@@ -59,6 +59,8 @@ type: change
 # feat(verify-openhands): adopt the shared known-bug contract
 
 **OpenHands** · 2026-10-19 · [[Themes/collaboration|Collaboration]] · [Official source](https://github.com/OpenHands/OpenHands/releases/tag/v1.28.0) · from [[Releases/OpenHands/openhands-2026-10-19-v1-28-0-github-417391290-d3015a14|v1.28.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -89,7 +91,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
+- Earliest classified record in the tracked set (unreviewed): 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

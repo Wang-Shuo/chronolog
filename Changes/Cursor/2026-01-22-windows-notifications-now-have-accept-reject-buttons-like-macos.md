@@ -1,23 +1,23 @@
 ---
 card_id: cursor-2026-01-22-4b8c32
 date: '2026-01-22'
-description: 'Cursor · 2026-01-22 · Mobile and Desktop: Windows notifications now
+description: 'Cursor · 2026-01-22 · Interface Experience: Windows notifications now
   have accept/reject buttons like MacOS.'
 diffusion:
-  first_in_tracked: '[[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command
-    + R to insert a speaker label (ctrl + R on Windows)]]'
+  first_in_tracked: '[[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed
+    Sidebar]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 2629
+  lag_days: 2475
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
-  theme: mobile-desktop
+  theme: interface-experience
   tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 4e38c1a11d891ef43b9db71f18fd9201c2359e04ecb16201b6b7231b47c80fa8
+machine_hash: 3dadb210e3e4406783c6d58b141ce926d20df40efa5ac70e9099e0ea36354a46
 product: cursor
 product_name: Cursor
 record:
@@ -37,19 +37,27 @@ record:
   slug: windows-notifications-now-have-accept-reject-buttons-like-macos
   source_release: cursor-2026-01-22-2-4-https-cursor-com-changelog-2-4-a10c8f03
   source_type: cursor_changelog
-  theme: mobile-desktop
+  theme: interface-experience
+  theme_resolution: evidence-bound-semantic-review-v1
+  theme_review:
+    rationale: Accept/reject notification buttons change interaction, not supported
+      operating systems.
+    reviewed_on: '2026-11-10'
+    reviewer: Codex · archived-evidence semantic review
+    source_sha256: 3bd1733aabe4293d156c22374af1a10e36e0c0c38681c1afce98c8da08e01b86
+    theme: interface-experience
   title: Windows notifications now have accept/reject buttons like MacOS
   type: change
 related_changes:
-- '[[Changes/OpenCode/2026-01-21-3-mobile-and-desktop-changes-in-v1-1-30|3 Mobile
-  and Desktop changes in v1.1.30]]'
-- '[[Changes/OpenCode/2026-01-21-24-mobile-and-desktop-changes-in-v1-1-29|24 Mobile
-  and Desktop changes in v1.1.29]]'
-- '[[Changes/AnythingLLM/2026-01-22-3-mobile-and-desktop-changes-in-v1-10-0|3 Mobile
-  and Desktop changes in v1.10.0]]'
+- '[[Changes/OpenCode/2026-01-21-desktop-fixed-navigation-issues-when-working-with-large-sessions-in-desktop-app|Desktop
+  Fixed navigation issues when working with large sessions in desktop app]]'
+- '[[Changes/AnythingLLM/2026-01-22-3-interface-experience-changes-in-v1-10-0|3 Interface
+  Experience changes in v1.10.0]]'
+- '[[Changes/Codex CLI/2026-01-22-improved-slash-command-selection-by-prioritizing-exact-and-prefix-matches-over-f|Improved
+  slash-command selection by prioritizing exact and prefix matches over fuzzy…]]'
 source_release: '[[Releases/Cursor/cursor-2026-01-22-2-4-https-cursor-com-changelog-2-4-a10c8f03|cursor-2026-01-22-2-4-https-cursor-com-changelog-2-4-a10c8f03]]'
 source_type: cursor_changelog
-theme: mobile-desktop
+theme: interface-experience
 title: Windows notifications now have accept/reject buttons like MacOS
 type: change
 ---
@@ -57,7 +65,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # Windows notifications now have accept/reject buttons like MacOS
 
-**Cursor** · 2026-01-22 · [[Themes/mobile-desktop|Mobile and Desktop]] · [Official source](https://cursor.com/changelog/2-4) · from [[Releases/Cursor/cursor-2026-01-22-2-4-https-cursor-com-changelog-2-4-a10c8f03|Subagents, Skills, and Image Generation]]
+**Cursor** · 2026-01-22 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://cursor.com/changelog/2-4) · from [[Releases/Cursor/cursor-2026-01-22-2-4-https-cursor-com-changelog-2-4-a10c8f03|Subagents, Skills, and Image Generation]]
+
+Theme classification reviewed: 2026-11-10 · Codex · archived-evidence semantic review. This is not a capability launch-date review.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -90,16 +100,16 @@ type: change
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Mobile and Desktop
+## Nearby in Interface Experience
 
-- Earlier: 2026-01-22 · AnythingLLM · [[Changes/AnythingLLM/2026-01-22-3-mobile-and-desktop-changes-in-v1-10-0|3 Mobile and Desktop changes in v1.10.0]]
-- Later: 2026-01-22 · GitHub Copilot CLI · [[Changes/GitHub Copilot CLI/2026-01-22-add-msi-installer-for-windows|Add MSI installer for Windows]]
+- Earlier: 2026-01-22 · Codex CLI · [[Changes/Codex CLI/2026-01-22-improved-slash-command-selection-by-prioritizing-exact-and-prefix-matches-over-f|Improved slash-command selection by prioritizing exact and prefix matches over fuzzy…]]
+- Later: 2026-01-22 · OpenCode · [[Changes/OpenCode/2026-01-22-2-interface-experience-changes-in-v1-1-32|2 Interface Experience changes in v1.1.32]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

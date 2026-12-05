@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 7528acb2707870ca4619ad6bcaccde02271885a7012a94be210aa59cf5d4d399
+machine_hash: 36fd32620680016efa52907fc75979ca5cb872cb0dec1847a5fa9a72a7b7d593
 product: elevenlabs
 product_name: ElevenLabs
 record:
@@ -58,12 +58,11 @@ record:
   title: Video to Music
   type: change
 related_changes:
+- '[[Changes/HeyGen/2026-10-13-smaller-improvements|Smaller improvements]]'
 - '[[Changes/HeyGen/2026-10-13-create-templates-through-the-api|Create templates through
   the API]]'
 - '[[Changes/HeyGen/2026-10-13-here-s-what-s-new-in-heygen-this-month-admins-can-now-set-usage-limits-for-each|Here''s
   what''s new in HeyGen this month]]'
-- '[[Changes/OpenClaw/2026-10-13-muse-wonder-meta-users-can-select-muse-wonder-with-text-and-image-input-and-max|Muse
-  Wonder. Meta users can select Muse Wonder with text and image input and max thinking]]'
 source_release: '[[Releases/ElevenLabs/elevenlabs-2026-10-19-2026-10-19-dd219c14|elevenlabs-2026-10-19-2026-10-19-dd219c14]]'
 source_type: elevenlabs_changelog
 theme: multimodal
@@ -75,6 +74,8 @@ type: change
 # Video to Music
 
 **ElevenLabs** · 2026-10-19 · [[Themes/multimodal|Multimodal Input]] · Launch · [Official source](https://elevenlabs.io/docs/changelog/2026/10/19) · from [[Releases/ElevenLabs/elevenlabs-2026-10-19-2026-10-19-dd219c14|ElevenLabs updates — 2026-10-19]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -90,8 +91,6 @@ type: change
 <!-- chronolog:begin region="context" -->
 ## Also in this release
 
-- [[Changes/ElevenLabs/2026-10-19-speech-to-text|Speech to Text]] · Voice and Audio
-- [[Changes/ElevenLabs/2026-10-19-sdk-releases|SDK releases]] · Apps and Integrations
 - [[Changes/ElevenLabs/2026-10-19-music-and-sound-effects|Music and Sound Effects]] · Enterprise and Administration
 - [[Changes/ElevenLabs/2026-10-19-eleven-realtime|Eleven Realtime]] · Voice and Audio
 - [[Changes/ElevenLabs/2026-10-19-elevenagents|ElevenAgents]] · Voice and Audio
@@ -103,19 +102,20 @@ type: change
 - [[Changes/ElevenLabs/2026-10-19-python-sdk|Python SDK]] · Apps and Integrations
 - [[Changes/ElevenLabs/2026-10-19-elevenagents-ee74ab|ElevenAgents]] · Agent Mode
 - [[Changes/ElevenLabs/2026-10-19-voices-f9aa8c|Voices]] · Voice and Audio
+- [[Changes/ElevenLabs/2026-10-19-speech-to-text|Speech to Text]] · Other changes
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Multimodal Input
 
-- Earlier: 2026-10-13 · OpenClaw · [[Changes/OpenClaw/2026-10-13-muse-wonder-meta-users-can-select-muse-wonder-with-text-and-image-input-and-max|Muse Wonder. Meta users can select Muse Wonder with text and image input and max thinking]]
+- Earlier: 2026-10-13 · HeyGen · [[Changes/HeyGen/2026-10-13-here-s-what-s-new-in-heygen-this-month-admins-can-now-set-usage-limits-for-each|Here's what's new in HeyGen this month]]
 - Later: 2026-10-21 · Synthesia · [[Changes/Synthesia/2026-10-21-feature-synthesia-avatars-in-your-syren-videos-and-pick-preview-or-describe-your|Choose Synthesia Avatars for your Syren videos]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

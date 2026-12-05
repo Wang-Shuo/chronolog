@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: c7dc3653189cf335e6ef9cf4ce20e7f0e335b2c180b808d9605159529be5841b
+machine_hash: 6731a9dc9af9f26ae2a03ab1a875d0df3069279984262db873a0e4b6eb9f03dc
 product: raycast
 product_name: Raycast
 record:
@@ -69,6 +69,8 @@ type: change
 # You've probably seen these in Raycast, when your search term doesn't have any…
 
 **Raycast** · 2025-12-20 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://www.raycast.com/changelog/windows/0-40) · from [[Releases/Raycast/raycast-2025-12-20-windows-0-40-c3b56258|Raycast windows 0.40]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -95,7 +97,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

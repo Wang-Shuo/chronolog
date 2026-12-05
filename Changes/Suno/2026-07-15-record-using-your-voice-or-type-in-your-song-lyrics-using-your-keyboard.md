@@ -4,10 +4,10 @@ date: '2026-07-15'
 description: 'Suno · 2026-07-15 · Music Generation: Record using your voice or type
   in your song lyrics using your keyboard'
 diffusion:
-  first_in_tracked: '[[Changes/Descript/2019-12-18-makes-it-easier-to-work-with-music-at-the-top-of-a-composition|Drag
-    pinned tracks into negative time -]]'
+  first_in_tracked: '[[Changes/Descript/2022-06-02-replace-script-track|Replace script
+    track]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 2401
+  lag_days: 1504
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: ccdb4da665283eab95fd13ffa71e0c3778de28a6279e5a0d935571f069d8c402
+machine_hash: bdd547aed6de7b016dcb0f8ffde7b5be50b2bbb060fc652a1905e2e617d8d7e6
 product: suno
 product_name: Suno
 record:
@@ -52,7 +52,8 @@ record:
   title: Record using your voice or type in your song lyrics using your keyboard
   type: change
 related_changes:
-- '[[Changes/Suno/2026-07-09-nothing-gets-lost|Nothing gets lost]]'
+- '[[Changes/Suno/2026-07-07-answer-4-questions-about-your-team-and-suno-creates-a-song-made-just-for-them|Answer
+  4 questions about your team and Suno creates a song made just for them]]'
 - '[[Changes/Suno/2026-07-09-more-creative-control|More creative control]]'
 - '[[Changes/Suno/2026-07-09-we-ve-redesigned-lyrics-so-that-it-s-even-easier-to-draft-and-iterate|We''ve
   redesigned lyrics so that it''s even easier to draft and iterate]]'
@@ -67,6 +68,8 @@ type: change
 # Record using your voice or type in your song lyrics using your keyboard
 
 **Suno** · 2026-07-15 · [[Themes/music-generation|Music Generation]] · [Official source](https://suno.com/release-notes/imessage-keyboard-integration) · from [[Releases/Suno/suno-2026-07-15-e-imessage-keyboard-integration-41329e1a|iMessage Keyboard Integration]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -92,7 +95,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-12-18 · Descript · [[Changes/Descript/2019-12-18-makes-it-easier-to-work-with-music-at-the-top-of-a-composition|Drag pinned tracks into negative time -]]
+- Earliest classified record in the tracked set (unreviewed): 2022-06-02 · Descript · [[Changes/Descript/2022-06-02-replace-script-track|Replace script track]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

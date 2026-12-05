@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 7af8ede52919448f52a490cf5aaac0b9108a68ddbcb95c40b9db9e3a6c2a50ae
+machine_hash: 41afb7d63b97a4b289f37cbdfb32a5dfc7c741407cc377cf6a3b7bf27e2bf6e7
 product: superwhisper
 product_name: Superwhisper
 record:
@@ -63,6 +63,8 @@ type: change
 # Add keyboard shortcut support for IntlYen, IntlRo, Convert + Fix KeyF binding conflict
 
 **Superwhisper** · 2026-02-24 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://superwhisper.com/changelog?platform=windows) · from [[Releases/Superwhisper/superwhisper-2026-02-24-windows-1-2-6-f397951a|Superwhisper Windows 1.2.6]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,7 +89,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

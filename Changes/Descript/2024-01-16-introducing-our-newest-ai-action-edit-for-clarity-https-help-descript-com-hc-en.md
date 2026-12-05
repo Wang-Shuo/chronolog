@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 7d54296318c6418805ef7ddbd20cb46f95e92d5eb8a2dcc3becf61f88d18f255
+machine_hash: e36edd3a02099ec0225811320bb6596bfab77c8323b0f9c8127076be771a92b1
 product: descript
 product_name: Descript
 record:
@@ -59,6 +59,8 @@ type: change
 # Introducing our newest AI Action, [Edit…
 
 **Descript** · 2024-01-16 · [[Themes/editor-experience|Editor Experience]] · Launch · [Official source](https://feedback.descript.com/changelog/new-ai-action-edit-for-clarity) · from [[Releases/Descript/descript-2024-01-16-65a6d658491f6c29a0aecc79-738324e3|New AI Action: Edit For Clarity]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -84,7 +86,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 73d158c749a4f8ef65201b6f15357546fd95fc834c44a7969e1b0146293b683c
+machine_hash: 5e6a1bf6dc2136a19b3574b03cb6e2438b50a746a3b3ac1d10795233d4562a51
 product: notion
 product_name: Notion
 record:
@@ -81,6 +81,8 @@ type: change
 # Your agents and teams run on context
 
 **Notion** · 2026-10-13 · [[Themes/context-window|Context Window]] · [Official source](https://www.notion.com/releases/2026-10-13) · from [[Releases/Notion/notion-2026-10-13-https-www-notion-com-releases-2026-10-13-a75e0ec7|Notion 3.8: Context for your agents]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -119,7 +121,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

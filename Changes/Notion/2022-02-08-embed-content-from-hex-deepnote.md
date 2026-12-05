@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: a05546e928233858b670e565029289e0ca083f5b11c9a89d752682b634101615
+machine_hash: be07645258f0b064ba54e3dc70471e7e7c8a552869e45b158fb34c49ce6b32c0
 product: notion
 product_name: Notion
 record:
@@ -60,6 +60,8 @@ type: change
 # Embed content from Hex & Deepnote
 
 **Notion** · 2022-02-08 · [[Themes/collaboration|Collaboration]] · Launch · [Official source](https://www.notion.com/releases/2022-02-08) · from [[Releases/Notion/notion-2022-02-08-https-www-notion-com-releases-2022-02-08-786c2af6|New database permissions 🔒]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,7 +89,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
+- Earliest classified record in the tracked set (unreviewed): 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

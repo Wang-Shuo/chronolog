@@ -1,23 +1,23 @@
 ---
 card_id: v0-2026-10-16-5676a9
 date: '2026-10-16'
-description: 'v0 · 2026-10-16 · Collaboration: Team avatar changes show immediately
+description: 'v0 · 2026-10-16 · Interface Experience: Team avatar changes show immediately
   in the scope switcher instead of a cached image.'
 diffusion:
-  first_in_tracked: '[[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create
-    a team here: (source link)]]'
+  first_in_tracked: '[[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed
+    Sidebar]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 2835
+  lag_days: 2742
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
-  theme: collaboration
+  theme: interface-experience
   tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 146c45de2df2b5b9f5b627b1e1c5daf935646d7c1ef8d06fba19424e621cf8c4
+machine_hash: 3fdec04c4be4d8c3e89343ba79415a050347a092c5579b3c2ada2c1bfc85d1b8
 product: v0
 product_name: v0
 record:
@@ -39,20 +39,27 @@ record:
   slug: team-avatar-changes-show-immediately-in-the-scope-switcher-instead-of-a-cached-i
   source_release: v0-2026-10-16-2026-10-16-3443a38d
   source_type: v0_changelog
-  theme: collaboration
+  theme: interface-experience
+  theme_resolution: semantic-boundary-review-v1
+  theme_review:
+    rationale: Avatar cache refresh in a switcher is UI behavior, not shared work.
+    reviewed_on: '2026-11-10'
+    reviewer: Codex · archived-evidence semantic review
+    source_sha256: e8540e60749c963da3a5a480386b21a8bd1eae345275a82a3c3ee3d5893f1d36
+    theme: interface-experience
   title: Team avatar changes show immediately in the scope switcher instead of a cached
     image
   type: change
 related_changes:
-- '[[Changes/ChatGPT/2026-10-16-chatgpt-slides-lets-you-create-presentations-and-keep-working-on-them-with-your|ChatGPT
-  Slides lets you create presentations and keep working on them with your team…]]'
-- '[[Changes/Devin/2026-10-16-microsoft-teams-separate-direct-messages-and-group-chats-access-settings|Microsoft
-  Teams: Separate Direct Messages and Group Chats Access Settings]]'
-- '[[Changes/Open WebUI/2026-10-16-2-collaboration-changes-in-v0-12-3|2 Collaboration
-  changes in v0.12.3]]'
+- '[[Changes/Raycast/2026-10-16-this-update-is-about-speed-file-search-returns-results-up-to-6-faster-and-handle-838564|This
+  update is about speed]]'
+- '[[Changes/Raycast/2026-10-16-3-interface-experience-changes-in-raycast-macos-2-8|3
+  Interface Experience changes in Raycast macos 2.8]]'
+- '[[Changes/v0/2026-10-16-2-interface-experience-changes-in-downloads-in-the-code-tab-new-ios|2
+  Interface Experience changes in Downloads in the Code tab, new iOS…]]'
 source_release: '[[Releases/v0/v0-2026-10-16-2026-10-16-3443a38d|v0-2026-10-16-2026-10-16-3443a38d]]'
 source_type: v0_changelog
-theme: collaboration
+theme: interface-experience
 title: Team avatar changes show immediately in the scope switcher instead of a cached
   image
 type: change
@@ -61,7 +68,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # Team avatar changes show immediately in the scope switcher instead of a cached image
 
-**v0** · 2026-10-16 · [[Themes/collaboration|Collaboration]] · [Official source](https://v0.app/changelog#2026-10-16) · from [[Releases/v0/v0-2026-10-16-2026-10-16-3443a38d|Downloads in the Code tab, new iOS pickers, and preview fixes]]
+**v0** · 2026-10-16 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://v0.app/changelog#2026-10-16) · from [[Releases/v0/v0-2026-10-16-2026-10-16-3443a38d|Downloads in the Code tab, new iOS pickers, and preview fixes]]
+
+Theme classification reviewed: 2026-11-10 · Codex · archived-evidence semantic review. This is not a capability launch-date review.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -83,16 +92,16 @@ type: change
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Collaboration
+## Nearby in Interface Experience
 
-- Earlier: 2026-10-16 · Open WebUI · [[Changes/Open WebUI/2026-10-16-2-collaboration-changes-in-v0-12-3|2 Collaboration changes in v0.12.3]]
-- Later: 2026-10-18 · OpenClaw · [[Changes/OpenClaw/2026-10-18-review-the-conversation-before-publishing-the-link-exposes-existing-and-future-u|Review the conversation before publishing]]
+- Earlier: 2026-10-16 · Raycast · [[Changes/Raycast/2026-10-16-3-interface-experience-changes-in-raycast-macos-2-8|3 Interface Experience changes in Raycast macos 2.8]]
+- Later: 2026-10-17 · Lovable · [[Changes/Lovable/2026-10-17-jump-to-your-last-chat-in-the-desktop-app|Jump to your last chat in the desktop app]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

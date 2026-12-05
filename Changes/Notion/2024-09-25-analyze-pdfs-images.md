@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 358c69700316e675b3feecc6f73862e2e0d85888f5313e604336b5775964ccca
+machine_hash: 4036434658cd63c76d1c0da318514367941bc4e51238222d6163c6a42e2693bb
 product: notion
 product_name: Notion
 record:
@@ -46,10 +46,9 @@ record:
   title: Analyze PDFs & images
   type: change
 related_changes:
-- '[[Changes/AnythingLLM/2024-09-11-feature-use-escape-key-to-close-documents-modal-by-timothycarambat-in-https-gith|Feature/use
-  escape key to close documents modal]]'
 - "[[Changes/Open WebUI/2024-09-24-enhanced-pdf-citations-pdf-citations-now-open-at-the-associated-page-streamlinin|\U0001F4C4
   Enhanced PDF Citations]]"
+- '[[Changes/Descript/2024-09-25-additional-editor-updates|Additional editor updates]]'
 - '[[Changes/Descript/2024-09-25-new-scene-toolbar-under-the-canvas|New scene toolbar
   under the Canvas]]'
 source_release: '[[Releases/Notion/notion-2024-09-25-https-www-notion-com-releases-2024-09-25-0d476962|notion-2024-09-25-https-www-notion-com-releases-2024-09-25-0d476962]]'
@@ -63,6 +62,8 @@ type: change
 # Analyze PDFs & images
 
 **Notion** · 2024-09-25 · [[Themes/file-data|Files and Data]] · Launch · [Official source](https://www.notion.com/releases/2024-09-25) · from [[Releases/Notion/notion-2024-09-25-https-www-notion-com-releases-2024-09-25-0d476962|Notion 2.45: Meet the new Notion AI]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -91,7 +92,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-in-document-export-there-s-a-field-where-the-user-can-add-the-number-of-seconds|Timecode offset]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-in-document-export-there-s-a-field-where-the-user-can-add-the-number-of-seconds|Timecode offset]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 14403b7820bdfee6e7ff9eb748f6815dbf0df53eb9cc4457a1e4feb8bb432e4a
+machine_hash: bf4c1336b8517c27f8f10203cb7e29c58dccc26da6830d6da509ac38aee716b5
 product: cline
 product_name: Cline
 record:
@@ -57,6 +57,8 @@ type: change
 # Hooks: Added a `Notification` hook for attention and completion boundaries
 
 **Cline** · 2026-03-06 · [[Themes/editor-experience|Editor Experience]] · [Official source](https://github.com/cline/cline/releases/tag/v3.71.0) · from [[Releases/Cline/cline-2026-03-06-v3-71-0-github-294051339-3a3148c3|v3.71.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -82,7 +84,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

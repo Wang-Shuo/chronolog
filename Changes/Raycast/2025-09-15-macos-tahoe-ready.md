@@ -1,24 +1,24 @@
 ---
 card_id: raycast-2025-09-15-64200c
 date: '2025-09-15'
-description: 'Raycast · 2025-09-15 · Mobile and Desktop: macOS Tahoe is out, bringing
+description: 'Raycast · 2025-09-15 · Interface Experience: macOS Tahoe is out, bringing
   many user interface changes. While there are no major new features, we''ve focused
   on…'
 diffusion:
-  first_in_tracked: '[[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command
-    + R to insert a speaker label (ctrl + R on Windows)]]'
+  first_in_tracked: '[[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed
+    Sidebar]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 2500
+  lag_days: 2346
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
-  theme: mobile-desktop
+  theme: interface-experience
   tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: launch
-machine_hash: 680721ea2be29f276b566e578bf66005f392a64e1ea82fc583b4f58ec077048a
+machine_hash: 41588f97ab188a59ca0d3c8c7a3db3bd12ca09ec73c318ac1b2badd3ec335672
 product: raycast
 product_name: Raycast
 record:
@@ -44,19 +44,20 @@ record:
   slug: macos-tahoe-ready
   source_release: raycast-2025-09-15-macos-v1-1-103-0-d8099efd
   source_type: raycast_changelog
-  theme: mobile-desktop
+  theme: interface-experience
+  theme_resolution: semantic-boundary-review-v1
   title: macOS Tahoe Ready
   type: change
 related_changes:
-- '[[Changes/Cline/2025-09-11-deep-planning-improvements-optimized-prompts-for-windows-powershell-environments|Deep
-  Planning Improvements]]'
-- '[[Changes/Raycast/2025-09-12-you-can-now-use-raycast-with-new-liquid-glass-design-on-ios-26|Use
-  Raycast with new Liquid Glass design on iOS 26]]'
-- '[[Changes/Raycast/2025-09-12-misc-updated-design-and-support-for-ios-26|Misc: Updated
-  design and support for iOS 26]]'
+- '[[Changes/Cursor/2025-09-12-1-6-27-native-menu-notification-badge|1.6.27: Native
+  menu notification badge]]'
+- '[[Changes/Devin/2025-09-12-enterprise-settings-reorganization|Enterprise Settings
+  reorganization]]'
+- '[[Changes/Codex CLI/2025-09-15-5-interface-experience-changes-in-rust-v0-36-0|5
+  Interface Experience changes in rust-v0.36.0]]'
 source_release: '[[Releases/Raycast/raycast-2025-09-15-macos-v1-1-103-0-d8099efd|raycast-2025-09-15-macos-v1-1-103-0-d8099efd]]'
 source_type: raycast_changelog
-theme: mobile-desktop
+theme: interface-experience
 title: macOS Tahoe Ready
 type: change
 ---
@@ -64,7 +65,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # macOS Tahoe Ready
 
-**Raycast** · 2025-09-15 · [[Themes/mobile-desktop|Mobile and Desktop]] · Launch · [Official source](https://www.raycast.com/changelog/macos-v1/1-103-0) · from [[Releases/Raycast/raycast-2025-09-15-macos-v1-1-103-0-d8099efd|Raycast macos-v1 1.103.0]]
+**Raycast** · 2025-09-15 · [[Themes/interface-experience|Interface Experience]] · Launch · [Official source](https://www.raycast.com/changelog/macos-v1/1-103-0) · from [[Releases/Raycast/raycast-2025-09-15-macos-v1-1-103-0-d8099efd|Raycast macos-v1 1.103.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -81,16 +84,16 @@ type: change
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Mobile and Desktop
+## Nearby in Interface Experience
 
-- Earlier: 2025-09-12 · Raycast · [[Changes/Raycast/2025-09-12-misc-updated-design-and-support-for-ios-26|Misc: Updated design and support for iOS 26]]
-- Later: 2025-09-15 · Superwhisper · [[Changes/Superwhisper/2025-09-15-tahoe-icon-claude-improvements|Tahoe Icon & Claude Improvements]]
+- Earlier: 2025-09-15 · Codex CLI · [[Changes/Codex CLI/2025-09-15-5-interface-experience-changes-in-rust-v0-36-0|5 Interface Experience changes in rust-v0.36.0]]
+- Later: 2025-09-16 · ChatGPT · [[Changes/ChatGPT/2025-09-16-formatting-answers-are-better-formatted-for-quick-understanding-without-losing-d|Formatting: Answers are better formatted for quick understanding without losing…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

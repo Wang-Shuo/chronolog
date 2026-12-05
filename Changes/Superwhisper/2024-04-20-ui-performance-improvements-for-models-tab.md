@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 797411b726169b98424fb35d056ba1a7306a699c9ed9e79483fc16b81e78bdc3
+machine_hash: 6538255a945e66db62a4a1b86bec42a5bff2d94fd76fda95bf059bc72a6acbe0
 product: superwhisper
 product_name: Superwhisper
 record:
@@ -72,6 +72,8 @@ type: change
 # UI performance improvements for models tab
 
 **Superwhisper** · 2024-04-20 · [[Themes/reliability-performance|Reliability and Performance]] · [Official source](https://superwhisper.com/changelog?platform=macos) · from [[Releases/Superwhisper/superwhisper-2024-04-20-macos-1-33-4-b4113329|Superwhisper macOS 1.33.4]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -96,7 +98,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

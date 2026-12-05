@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: ca90875f881b37b8f60d14fbe24b3b3955e9e1b6054b350b0dbd069ad2e896e8
+machine_hash: d27d75d58b64dd8b2c0b35e5c39017a14f59a4cf77a233a6d55d1005bd5dc0f6
 product: ollama
 product_name: Ollama
 record:
@@ -63,6 +63,8 @@ type: change
 # 3 Model Support changes in v0.30.11
 
 **Ollama** · 2026-06-25 · [[Themes/model-support|Model Support]] · Digest · [Official source](https://github.com/ollama/ollama/releases/tag/v0.30.11) · from [[Releases/Ollama/ollama-2026-06-25-v0-30-11-github-344434965-aea66c2d|v0.30.11]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -80,7 +82,6 @@ Source: https://github.com/ollama/ollama/releases/tag/v0.30.11
 <!-- chronolog:begin region="context" -->
 ## Also in this release
 
-- [[Changes/Ollama/2026-06-25-docs-document-max-think-level-by-parthsareen-in-https-github-com-ollama-ollama-p|docs: document max think level]] · Files and Data
 - [[Changes/Ollama/2026-06-25-docs-redesign-docs-landing-and-integrations-overview-by-hoyyeva-in-https-github|docs: redesign docs landing and integrations overview]] · Apps and Integrations
 - [[Changes/Ollama/2026-06-25-llm-size-mmproj-offload-by-projector-memory-by-dhiltgen-in-https-github-com-olla|llm: size mmproj offload by projector memory]] · Reliability and Performance
 - [[Changes/Ollama/2026-06-25-10-other-changes-in-v0-30-11|10 other changes in v0.30.11]] · Other changes
@@ -96,7 +97,7 @@ Source: https://github.com/ollama/ollama/releases/tag/v0.30.11
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "complete": false,
+  "requested": 6,
+  "valid_predictions": 4,
+  "stop": "invalid or missing predictions",
+  "run_manifest_sha256": "71f084e4399bb2e0c233503a36f01a66d3f0a7dc511402e6e92738634b0f0251",
+  "run_predictions_sha256": "b767290d633820450896d87706160335635729cf1580fa6017b98e54747d4b40",
+  "modeled_eos_completions": 6,
+  "deterministic_non_events": 0,
+  "native_thinking_completions": 0,
+  "peak_gpu_gib": 8.374714113771915,
+  "native_layer_count": 40,
+  "prefix_cache_unchanged": true,
+  "sampled_token_stream_sha256": "e58cacb2df07c04d79c53adb0e5f3ee4077b71c4712160070c3f2a7ed5b263d1",
+  "supervisor": {
+    "exit_code": 2,
+    "watchdog_stop": null,
+    "elapsed_s": 83.904,
+    "free_disk_bytes": 5747433472
+  }
+}

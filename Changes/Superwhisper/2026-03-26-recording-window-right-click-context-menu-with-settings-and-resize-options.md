@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 154f046c2a26971a19140d63e67120df385a20ba0b55583db083a77f3fb30ab5
+machine_hash: e26228998e977cfa58590845053c65f86a7c54be6e5c5722640c9eb8b72cbbb3
 product: superwhisper
 product_name: Superwhisper
 record:
@@ -68,6 +68,8 @@ type: change
 # Recording window right-click context menu with Settings and Resize options
 
 **Superwhisper** · 2026-03-26 · [[Themes/context-window|Context Window]] · [Official source](https://superwhisper.com/changelog?platform=windows) · from [[Releases/Superwhisper/superwhisper-2026-03-26-windows-1-3-4-b89e54b6|Superwhisper Windows 1.3.4]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -96,7 +98,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

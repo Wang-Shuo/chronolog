@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 5c42f6dce4681686d79d9bd0e31c19bd9ee82d01bcae0f2ace6390a926a05d59
+machine_hash: 0d965ac5f7a1e54d53496ed7f4cb02ec96e5a9b550c1c85e884b547daf6298c8
 product: heygen
 product_name: HeyGen
 record:
@@ -64,6 +64,8 @@ type: change
 # More natural movements
 
 **HeyGen** · 2025-11-30 · [[Themes/automation-scheduling|Automation and Scheduling]] · Launch · [Official source](https://heygen.noticeable.news/publications/avatar-iv-upgrades) · from [[Releases/HeyGen/heygen-2025-11-30-https-heygen-noticeable-news-publications-avatar-iv-upgrades-d86dcea0|Avatar IV Upgrades]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -89,7 +91,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-change-gain-with-volume-automation|Change gain, with volume automation]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-change-gain-with-volume-automation|Change gain, with volume automation]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

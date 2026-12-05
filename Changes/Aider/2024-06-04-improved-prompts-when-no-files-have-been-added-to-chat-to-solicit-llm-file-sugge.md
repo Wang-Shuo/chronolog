@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: a2cb3ffcf2fe9e4bcfc25dea49d3e34a313b693b610a6e79592d4ad379f83c11
+machine_hash: 529a46c5c6d3ea3d1ed4c6d56e389168a75c995008b7937828d77540b2e3c4bb
 product: aider
 product_name: Aider
 record:
@@ -61,6 +61,8 @@ type: change
 # Improved prompts when no files have been added to chat to solicit LLM file suggestions
 
 **Aider** · 2024-06-04 · [[Themes/model-support|Model Support]] · [Official source](https://github.com/Aider-AI/aider/releases/tag/v0.37.0) · from [[Releases/Aider/aider-2024-06-04-v0-37-0-github-158850149-b4830675|v0.37.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -89,7 +91,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 6e0f7f12c5a20efffd0b4c4c6708c403c0ed558288ccd8c87c4f047b2b477293
+machine_hash: c246b93755c757bd35a87b9cd3123072c7982568ed724a3b88805bbbceead719
 product: gemini-cli
 product_name: Gemini CLI
 record:
@@ -43,12 +43,11 @@ record:
     command'
   type: change
 related_changes:
-- '[[Changes/Open WebUI/2025-08-09-13-interface-experience-changes-in-v0-6-19|13 Interface
-  Experience changes in v0.6.19]]'
 - '[[Changes/Dify/2025-08-11-4-interface-experience-changes-in-1-7-2|4 Interface Experience
   changes in 1.7.2]]'
 - '[[Changes/Open WebUI/2025-08-11-general-ui-ux-enhancements-implemented-various-user-interface-and-experience-imp|✨
   General UI/UX Enhancements]]'
+- '[[Changes/Devin/2025-08-12-enterprise-logout-access|Enterprise Logout Access]]'
 source_release: '[[Releases/Gemini CLI/gemini-cli-2025-08-12-v0-1-19-github-239452049-c4d9f679|gemini-cli-2025-08-12-v0-1-19-github-239452049-c4d9f679]]'
 source_type: github_releases
 theme: interface-experience
@@ -60,6 +59,8 @@ type: change
 # [#5356] Minor fix: Remove duplicate binding and add complete navigation command
 
 **Gemini CLI** · 2025-08-12 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://github.com/google-gemini/gemini-cli/releases/tag/v0.1.19) · from [[Releases/Gemini CLI/gemini-cli-2025-08-12-v0-1-19-github-239452049-c4d9f679|Release v0.1.19]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -88,14 +89,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Interface Experience
 
-- Earlier: 2025-08-11 · Open WebUI · [[Changes/Open WebUI/2025-08-11-general-ui-ux-enhancements-implemented-various-user-interface-and-experience-imp|✨ General UI/UX Enhancements]]
+- Earlier: 2025-08-12 · Devin · [[Changes/Devin/2025-08-12-enterprise-logout-access|Enterprise Logout Access]]
 - Later: 2025-08-13 · Cline · [[Changes/Cline/2025-08-13-move-browser-settings-menu-to-tailwind-by-celestial-vault-in-https-github-com-cl|move browser settings menu to tailwind]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

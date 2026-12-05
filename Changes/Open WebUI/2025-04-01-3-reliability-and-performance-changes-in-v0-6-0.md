@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 3c9bdc5d002759a41efe7f5a646b546f0a7e7bed7bdbbad801adba329d98992d
+machine_hash: 8014b4183afa9dfd811eac686268b35065ba27615b802cf915024d9510102c99
 product: open-webui
 product_name: Open WebUI
 record:
@@ -51,11 +51,12 @@ record:
   title: 3 Reliability and Performance changes in v0.6.0
   type: change
 related_changes:
-- '[[Changes/Cursor/2025-03-23-faster-indexing|Faster indexing]]'
 - '[[Changes/Dify/2025-03-24-2-reliability-and-performance-changes-in-1-1-3|2 Reliability
   and Performance changes in 1.1.3]]'
 - '[[Changes/Descript/2025-03-25-smart-transitions-and-wordless-media|Smart transitions,
   and Wordless media]]'
+- '[[Changes/LM Studio/2025-03-27-2-memory-and-personalization-changes-in-lm-studio-0-3-14|2
+  Reliability and Performance changes in LM Studio 0.3.14]]'
 source_release: '[[Releases/Open WebUI/open-webui-2025-04-01-v0-6-0-github-209478336-af8a2de0|open-webui-2025-04-01-v0-6-0-github-209478336-af8a2de0]]'
 source_type: github_releases
 theme: reliability-performance
@@ -67,6 +68,8 @@ type: change
 # 3 Reliability and Performance changes in v0.6.0
 
 **Open WebUI** · 2025-04-01 · [[Themes/reliability-performance|Reliability and Performance]] · Digest · [Official source](https://github.com/open-webui/open-webui/releases/tag/v0.6.0) · from [[Releases/Open WebUI/open-webui-2025-04-01-v0-6-0-github-209478336-af8a2de0|v0.6.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -100,14 +103,14 @@ Source: https://github.com/open-webui/open-webui/releases/tag/v0.6.0
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Reliability and Performance
 
-- Earlier: 2025-03-25 · Descript · [[Changes/Descript/2025-03-25-smart-transitions-and-wordless-media|Smart transitions, and Wordless media]]
+- Earlier: 2025-03-27 · LM Studio · [[Changes/LM Studio/2025-03-27-2-memory-and-personalization-changes-in-lm-studio-0-3-14|2 Reliability and Performance changes in LM Studio 0.3.14]]
 - Later: 2025-04-04 · Midjourney · [[Changes/Midjourney/2025-04-04-v7-launches-in-two-modes|V7 launches in two modes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

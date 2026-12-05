@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 3a57caebad175240e6ac538ea7c4d275008724c771c64be0a68d615c9f208bad
+machine_hash: adc2719bb02f642e012788c96460b29239ec673accfab4ad780703c04e045c1e
 product: descript
 product_name: Descript
 record:
@@ -63,6 +63,8 @@ type: change
 # [Command…
 
 **Descript** · 2023-12-05 · [[Themes/memory|Memory and Personalization]] · [Official source](https://feedback.descript.com/changelog/release-version-7821) · from [[Releases/Descript/descript-2023-12-05-656e26a9b35bd6ff6af3afdf-ae239196|Release Version 78.2.1]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -76,7 +78,7 @@ type: change
 
 - [[Changes/Descript/2023-12-05-we-ve-fixed-several-bugs-related-to-the-new-wordless-media-in-the-script-that-sh|Descript fixes several bugs related to the new wordless media in the script…]] · Reliability and Performance
 - [[Changes/Descript/2023-12-05-ai-speaker-authorization-has-been-simplified-so-you-can-upload-a-consent-stateme|AI Speaker authorization has been simplified, so you can Upload a consent statement…]] · Safety and Privacy
-- [[Changes/Descript/2023-12-05-general-updates|General Updates]] · Reliability and Performance
+- [[Changes/Descript/2023-12-05-general-updates|General Updates]] · Editor Experience
 - [[Changes/Descript/2023-12-05-ai-action-groups|AI Action groups]] · Interface Experience
 - [[Changes/Descript/2023-12-05-the-escape-key-no-longer-resets-your-tool-selection-in-previous-versions-pressin|The escape key no longer resets your Tool selection]] · Interface Experience
 - [[Changes/Descript/2023-12-05-stock-ai-speakers-can-no-longer-be-used-to-replace-overdub-pre-recorded-material|Stock AI Speakers can no longer be used to Replace → Overdub pre-recorded material]] · Other changes
@@ -92,7 +94,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-20 · ChatGPT · [[Changes/ChatGPT/2023-07-20-we-re-starting-to-roll-out-custom-instructions-giving-you-more-control-over-chat-37833c|Custom instructions are rolling out in beta]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-20 · ChatGPT · [[Changes/ChatGPT/2023-07-20-we-re-starting-to-roll-out-custom-instructions-giving-you-more-control-over-chat-37833c|Custom instructions are rolling out in beta]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

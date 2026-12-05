@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: a99d941e8cea5f0c277e6ae95d2cd81186158b6a54e9d4ffcc4f01670138501d
+machine_hash: c2329657a8c066e95cb3e800dfd8e73b4b5152946265369497904b64dd6164cc
 product: notion
 product_name: Notion
 record:
@@ -49,8 +49,7 @@ record:
   title: Browse through a page’s images from one place
   type: change
 related_changes:
-- '[[Changes/Raycast/2021-07-29-2-search-and-browsing-changes-in-raycast-macos-v1-1-21-0|2
-  Search and Browsing changes in Raycast macos-v1 1.21.0]]'
+- '[[Changes/Raycast/2021-09-23-macos-shortcuts|macOS Shortcuts]]'
 - '[[Changes/Raycast/2022-04-20-search-screenshots|Search Screenshots]]'
 - '[[Changes/Notion/2022-05-10-integrate-your-workspace-with-census-rootly-bardeen-ai|Integrate
   your workspace with Census, Rootly & Bardeen.ai]]'
@@ -65,6 +64,8 @@ type: change
 # Browse through a page’s images from one place
 
 **Notion** · 2022-09-13 · [[Themes/search-browsing|Search and Browsing]] · Launch · [Official source](https://www.notion.com/releases/2022-09-13) · from [[Releases/Notion/notion-2022-09-13-https-www-notion-com-releases-2022-09-13-a4d08f0e|More improvements to editing]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,13 +87,13 @@ type: change
 ## Nearby in Search and Browsing
 
 - Earlier: 2022-05-10 · Notion · [[Changes/Notion/2022-05-10-integrate-your-workspace-with-census-rootly-bardeen-ai|Integrate your workspace with Census, Rootly & Bardeen.ai]]
-- Later: 2022-09-28 · Raycast · [[Changes/Raycast/2022-09-28-root-search-search-index-is-partially-rebuilt-after-each-triggered-search-result|Root Search : Search index is partially rebuilt after each triggered search result]]
+- Later: 2023-02-01 · Raycast · [[Changes/Raycast/2023-02-01-flight-tracker-don-t-show-it-when-the-flight-number-matches-aliases-quicklinks-n|Flight Tracker: Don’t show it when the flight number matches aliases, Quicklinks…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-05-28 · Descript · [[Changes/Descript/2020-05-28-added-ability-to-batch-delete-ignore-search-results|Added ability to batch delete/ignore search results]]
+- Earliest classified record in the tracked set (unreviewed): 2020-05-28 · Descript · [[Changes/Descript/2020-05-28-added-ability-to-batch-delete-ignore-search-results|Added ability to batch delete/ignore search results]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

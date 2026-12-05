@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 7f6150b68c36a194a08de8f033230d5f5660a60127e1fca1436c63ed16ab324e
+machine_hash: d3b1d5f25f98ad30287c2866ba49b1bf6f6e58f4f8afe34d7cc9488239314492
 product: runway
 product_name: Runway
 record:
@@ -46,10 +46,9 @@ record:
 related_changes:
 - '[[Changes/Replit/2026-08-21-control-agent-models-across-workspaces|Control Agent
   models across Workspaces]]'
+- '[[Changes/Windsurf/2026-08-21-devin-desktop|Devin Desktop]]'
 - '[[Changes/Wispr Flow/2026-08-21-for-teams-enterprise-desktop|For Teams & Enterprise
   (Desktop)]]'
-- '[[Changes/Lovable/2026-08-24-contact-enterprise-support-from-your-project|Contact
-  Enterprise support from your project]]'
 source_release: '[[Releases/Runway/runway-2026-08-24-2026-08-24-org-config-alerts-43deb7ee|runway-2026-08-24-2026-08-24-org-config-alerts-43deb7ee]]'
 source_type: runway_changelog
 theme: enterprise-admin
@@ -61,6 +60,8 @@ type: change
 # Org Config Alerts
 
 **Runway** · 2026-08-24 · [[Themes/enterprise-admin|Enterprise and Administration]] · [Official source](https://runway.com/changelog) · from [[Releases/Runway/runway-2026-08-24-2026-08-24-org-config-alerts-43deb7ee|Org Config Alerts]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -76,14 +77,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Enterprise and Administration
 
-- Earlier: 2026-08-24 · Lovable · [[Changes/Lovable/2026-08-24-contact-enterprise-support-from-your-project|Contact Enterprise support from your project]]
+- Earlier: 2026-08-21 · Wispr Flow · [[Changes/Wispr Flow/2026-08-21-for-teams-enterprise-desktop|For Teams & Enterprise (Desktop)]]
 - Later: 2026-08-24 · Runway · [[Changes/Runway/2026-08-24-org-admins-can-now-set-a-default-sso-configuration-that-automatically-applies-to|Default SSO for New Workspaces]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
+- Earliest classified record in the tracked set (unreviewed): 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

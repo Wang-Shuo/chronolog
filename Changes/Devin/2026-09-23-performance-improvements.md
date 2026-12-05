@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 3d61f9900f4573672470e3cbdefef1ead4d7d729f55fba33e976e91ed6fcb702
+machine_hash: bb03ae180575c11dd8a8819a49a2130623275ad67ecd9045ce4de26424dbefcb
 product: devin
 product_name: Devin
 record:
@@ -45,10 +45,10 @@ record:
   title: Performance Improvements
   type: change
 related_changes:
-- '[[Changes/Codex CLI/2026-09-22-45960-tag-memory-usage-telemetry-with-the-memory-version-jif-oai|♯45960
-  Tag memory usage telemetry with the memory version @jif-oai]]'
 - '[[Changes/Google Antigravity/2026-09-22-discovering-skills-and-other-customizations-is-now-dramatically-faster-on-large|Discovering
   skills and other customizations is now dramatically faster on large…]]'
+- '[[Changes/Claude Code/2026-09-23-improved-deep-research-reliability-on-long-research-briefs-by-removing-unused-re|Improved
+  /deep-research reliability on long research briefs by removing unused…]]'
 - '[[Changes/Cursor/2026-09-23-deploy-tracking|Deploy tracking]]'
 source_release: '[[Releases/Devin/devin-2026-09-23-2026-09-23-6719e501|devin-2026-09-23-2026-09-23-6719e501]]'
 source_type: devin_changelog
@@ -61,6 +61,8 @@ type: change
 # Performance Improvements
 
 **Devin** · 2026-09-23 · [[Themes/reliability-performance|Reliability and Performance]] · Launch · [Official source](https://docs.devin.ai/release-notes/2026) · from [[Releases/Devin/devin-2026-09-23-2026-09-23-6719e501|Devin updates — 2026-09-23]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -104,7 +106,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

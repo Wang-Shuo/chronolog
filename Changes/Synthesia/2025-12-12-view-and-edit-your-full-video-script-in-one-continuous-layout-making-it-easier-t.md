@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: f6536ce261a4a4efd8ddd94ce4753f094961204a9ab049e517042bdc7a60efe9
+machine_hash: 6fc601cabb340a1e811fecdff0ff67c34c065520e83a4444bb8e65b495c9bf20
 product: synthesia
 product_name: Synthesia
 record:
@@ -61,6 +61,8 @@ type: change
 # Review your whole script in Storyboard
 
 **Synthesia** · 2025-12-12 · [[Themes/multimodal|Multimodal Input]] · [Official source](https://www.synthesia.io/updates/review-your-whole-script-in-storyboard) · from [[Releases/Synthesia/synthesia-2025-12-12-https-www-synthesia-io-updates-review-your-whole-script-in-story-e40e60a0|Review your whole script in Storyboard]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -83,7 +85,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

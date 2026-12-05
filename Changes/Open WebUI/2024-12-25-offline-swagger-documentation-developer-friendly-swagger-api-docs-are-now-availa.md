@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 2027f7e84d284d7411b8b77eb8546c5f848b20404f7014d5e5b99c26d9f722db
+machine_hash: 218a16d5e50decb5300a5f0759723145a7aeb158f2a76f9ceacfe7db195163ce
 product: open-webui
 product_name: Open WebUI
 record:
@@ -62,6 +62,8 @@ type: change
 # **📜 Offline Swagger Documentation**
 
 **Open WebUI** · 2024-12-25 · [[Themes/accessibility-localization|Accessibility and Localization]] · Launch · [Official source](https://github.com/open-webui/open-webui/releases/tag/v0.5.0) · from [[Releases/Open WebUI/open-webui-2024-12-25-v0-5-0-github-192314599-7712f16c|v0.5.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -81,7 +83,7 @@ type: change
 - [[Changes/Open WebUI/2024-12-25-notification-webhook-integration-get-alerts-via-webhooks-even-when-your-tab-is-c|🌐 Notification Webhook Integration]] · Apps and Integrations
 - [[Changes/Open WebUI/2024-12-25-true-asynchronous-chat-support-create-chats-navigate-away-and-return-anytime-wit|💬 True Asynchronous Chat Support]] · Agent Mode
 - [[Changes/Open WebUI/2024-12-25-2-reliability-and-performance-changes-in-v0-5-0|2 Reliability and Performance changes in v0.5.0]] · Reliability and Performance
-- [[Changes/Open WebUI/2024-12-25-quick-screen-capture-button-effortlessly-capture-your-screen-with-a-single-click|📸 Quick Screen Capture Button]] · Interface Experience
+- [[Changes/Open WebUI/2024-12-25-quick-screen-capture-button-effortlessly-capture-your-screen-with-a-single-click|📸 Quick Screen Capture Button]] · Multimodal Input
 - [[Changes/Open WebUI/2024-12-25-oauth-management-for-user-groups-enable-group-level-management-via-oauth-integra|🛠️ OAuth Management for User Groups]] · Account and Access
 - [[Changes/Open WebUI/2024-12-25-9-other-changes-in-v0-5-0|9 other changes in v0.5.0]] · Other changes
 <!-- chronolog:end -->
@@ -96,7 +98,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-11-19 · Raycast · [[Changes/Raycast/2020-11-19-improved-searching-for-localized-application-and-preference-names|Improved searching for localized application and preference names]]
+- Earliest classified record in the tracked set (unreviewed): 2020-11-19 · Raycast · [[Changes/Raycast/2020-11-19-improved-searching-for-localized-application-and-preference-names|Improved searching for localized application and preference names]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

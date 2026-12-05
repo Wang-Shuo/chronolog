@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: a05afadcea88ac0e28867a0a8620316e6247a373408c85b8af1fd1604dd04637
+machine_hash: aef644cd74300eb1728fab4f71816ad869451d687b50852bf51fe917c6316cea
 product: opencode
 product_name: OpenCode
 record:
@@ -45,12 +45,12 @@ record:
   title: 3 Mobile and Desktop changes in v1.1.15
   type: change
 related_changes:
+- '[[Changes/OpenCode/2026-01-09-4-mobile-and-desktop-changes-in-v1-1-8|4 Mobile and
+  Desktop changes in v1.1.8]]'
 - '[[Changes/OpenCode/2026-01-11-5-mobile-and-desktop-changes-in-v1-1-13|5 Mobile
   and Desktop changes in v1.1.13]]'
 - '[[Changes/Claude/2026-01-12-health-and-fitness-data-on-claude-mobile|Health and
   fitness data on Claude Mobile]]'
-- '[[Changes/Claude/2026-01-12-cowork-research-preview-on-claude-desktop-macos-only-for-max-plans|Cowork
-  research preview on Claude Desktop (macOS only) for Max plans]]'
 source_release: '[[Releases/OpenCode/opencode-2026-01-12-v1-1-15-8b4beb72|opencode-2026-01-12-v1-1-15-8b4beb72]]'
 source_type: opencode_changelog
 theme: mobile-desktop
@@ -62,6 +62,8 @@ type: change
 # 3 Mobile and Desktop changes in v1.1.15
 
 **OpenCode** · 2026-01-12 · [[Themes/mobile-desktop|Mobile and Desktop]] · Digest · [Official source](https://opencode.ai/changelog/v1.1.15) · from [[Releases/OpenCode/opencode-2026-01-12-v1-1-15-8b4beb72|v1.1.15]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -91,14 +93,14 @@ Source: https://opencode.ai/changelog/v1.1.15
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Mobile and Desktop
 
-- Earlier: 2026-01-12 · Claude · [[Changes/Claude/2026-01-12-cowork-research-preview-on-claude-desktop-macos-only-for-max-plans|Cowork research preview on Claude Desktop (macOS only) for Max plans]]
+- Earlier: 2026-01-12 · Claude · [[Changes/Claude/2026-01-12-health-and-fitness-data-on-claude-mobile|Health and fitness data on Claude Mobile]]
 - Later: 2026-01-12 · OpenCode · [[Changes/OpenCode/2026-01-12-desktop-add-image-preview-support-for-image-attachments-in-desktop|Desktop Add image preview support for image attachments in desktop]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

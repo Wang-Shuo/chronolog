@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 15e00852325eff9c2b49e606406e134d90af73f2b81f8bc654d98e4a950c6f5d
+machine_hash: 0c94b27b8b5398a0c7bcb8b9f5ad741d6aa99bf869be14cc53301aac75638261
 product: openclaw
 product_name: OpenClaw
 record:
@@ -63,6 +63,8 @@ type: change
 # Each area below has its own page, keeping the user-facing description…
 
 **OpenClaw** · 2026-08-31 · [[Themes/developer-workflow|Developer Workflow]] · [Official source](https://docs.openclaw.ai/releases/2026.8.1) · from [[Releases/OpenClaw/openclaw-2026-08-31-v2026-8-1-8b97785d|v2026.8.1]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -95,7 +97,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
+- Earliest classified record in the tracked set (unreviewed): 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

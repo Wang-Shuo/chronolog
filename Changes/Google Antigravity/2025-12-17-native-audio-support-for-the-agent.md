@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: change
-machine_hash: 99b8fe8023b0daacb080486a4ba01b5e01fb83caf9408a02b62771a4f6415210
+machine_hash: 1a128fe30d796ec5c1721722db7c766a5e4e99f41860d3e0b7d711b2c5b24698
 product: google-antigravity
 product_name: Google Antigravity
 record:
@@ -67,6 +67,8 @@ type: change
 # Native audio support for the agent
 
 **Google Antigravity** · 2025-12-17 · [[Themes/voice|Voice and Audio]] · [Official source](https://antigravity.google/releases?tab=ide&version=1.12.4) · from [[Releases/Google Antigravity/google-antigravity-2025-12-17-rel-ide-1-12-4-cf0ff614|IDE v1.12.4 — Gemini 3 Flash]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -93,7 +95,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

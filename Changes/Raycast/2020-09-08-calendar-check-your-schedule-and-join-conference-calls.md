@@ -1,24 +1,24 @@
 ---
 card_id: raycast-2020-09-08-33d33b
 date: '2020-09-08'
-description: 'Raycast · 2020-09-08 · Automation and Scheduling: Raycast now integrates
+description: 'Raycast · 2020-09-08 · Interface Experience: Raycast now integrates
   with your Calendar. Use the My Schedule command to check your upcoming events. On
-  the…'
+  the top…'
 diffusion:
-  first_in_tracked: '[[Changes/Descript/2019-09-18-change-gain-with-volume-automation|Change
-    gain, with volume automation]]'
+  first_in_tracked: '[[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed
+    Sidebar]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 356
+  lag_days: 513
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
-  theme: automation-scheduling
+  theme: interface-experience
   tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: e71c770dc13a70924b0b63299fe83d3e016b501e783da13fbde98a3bb8e65c4e
+machine_hash: 0e4ab769677962494a732735e76b6e6b23d2ae937cf77baeae5d24882dd5adac
 product: raycast
 product_name: Raycast
 record:
@@ -52,19 +52,20 @@ record:
   slug: calendar-check-your-schedule-and-join-conference-calls
   source_release: raycast-2020-09-08-macos-v1-0-26-3-fc47ec06
   source_type: raycast_changelog
-  theme: automation-scheduling
-  theme_matches: []
-  theme_resolution: manual-semantic-rule-v1
+  theme: interface-experience
+  theme_resolution: semantic-boundary-review-v1
   title: 'Calendar: Check your schedule and join conference calls'
   type: change
 related_changes:
-- '[[Changes/Descript/2019-09-18-change-gain-with-volume-automation|Change gain, with
-  volume automation]]'
-- '[[Changes/Descript/2019-10-14-video-and-volume-automation-ui-improvements-and-bug-fixes|Video
-  and volume automation UI improvements and bug fixes]]'
+- '[[Changes/Raycast/2020-09-02-jira-global-search-for-issues|Jira: Global search
+  for issues]]'
+- '[[Changes/Descript/2020-09-08-now-you-can-name-or-rename-published-pages-directly-in-the-published-pages-menu|Rename
+  Published Pages]]'
+- '[[Changes/Descript/2020-09-08-we-ve-recently-updated-our-drive-switching-view-in-the-left-hand-sidebar-of-the|Re-designed
+  Drive Switcher View]]'
 source_release: '[[Releases/Raycast/raycast-2020-09-08-macos-v1-0-26-3-fc47ec06|raycast-2020-09-08-macos-v1-0-26-3-fc47ec06]]'
 source_type: raycast_changelog
-theme: automation-scheduling
+theme: interface-experience
 title: 'Calendar: Check your schedule and join conference calls'
 type: change
 ---
@@ -72,7 +73,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # Calendar: Check your schedule and join conference calls
 
-**Raycast** · 2020-09-08 · [[Themes/automation-scheduling|Automation and Scheduling]] · Launch · [Official source](https://www.raycast.com/changelog/macos-v1/0-26-3) · from [[Releases/Raycast/raycast-2020-09-08-macos-v1-0-26-3-fc47ec06|Raycast macos-v1 0.26.3]]
+**Raycast** · 2020-09-08 · [[Themes/interface-experience|Interface Experience]] · Launch · [Official source](https://www.raycast.com/changelog/macos-v1/0-26-3) · from [[Releases/Raycast/raycast-2020-09-08-macos-v1-0-26-3-fc47ec06|Raycast macos-v1 0.26.3]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -92,22 +95,22 @@ type: change
 
 - [[Changes/Raycast/2020-09-08-added-the-lock-screen-command-to-the-raycast-system-extension-simply-execute-the|Added the Lock Screen command to the Raycast System extension]] · Developer Workflow
 - [[Changes/Raycast/2020-09-08-3-apps-and-integrations-changes-in-raycast-macos-v1-0-26-3|3 Apps and Integrations changes in Raycast macos-v1 0.26.3]] · Apps and Integrations
-- [[Changes/Raycast/2020-09-08-drafts|Drafts]] · Developer Workflow
+- [[Changes/Raycast/2020-09-08-drafts|Drafts]] · Interface Experience
 - [[Changes/Raycast/2020-09-08-2-interface-experience-changes-in-raycast-macos-v1-0-26-3|2 Interface Experience changes in Raycast macos-v1 0.26.3]] · Interface Experience
 - [[Changes/Raycast/2020-09-08-2-other-changes-in-raycast-macos-v1-0-26-3|2 other changes in Raycast macos-v1 0.26.3]] · Other changes
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Automation and Scheduling
+## Nearby in Interface Experience
 
-- Earlier: 2019-10-14 · Descript · [[Changes/Descript/2019-10-14-video-and-volume-automation-ui-improvements-and-bug-fixes|Video and volume automation UI improvements and bug fixes]]
-- Later: 2020-09-16 · Raycast · [[Changes/Raycast/2020-09-16-added-an-action-to-delete-events-and-event-series-in-the-my-schedule-command|Added an action to delete events and event series in the My Schedule command]]
+- Earlier: 2020-09-08 · Descript · [[Changes/Descript/2020-09-08-we-ve-recently-updated-our-drive-switching-view-in-the-left-hand-sidebar-of-the|Re-designed Drive Switcher View]]
+- Later: 2020-09-16 · Raycast · [[Changes/Raycast/2020-09-16-added-escape-as-a-quick-way-to-get-to-the-root-search-from-everywhere|Added ⌘ Escape as a quick way to get to the root search from everywhere]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-change-gain-with-volume-automation|Change gain, with volume automation]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: d7fa5e9244461d071a84c6b7da86ba2702ea93cfb4292c706ad2489d7462589d
+machine_hash: 3bc014fd70a81d7a25d0bffb87c4b1e8703583b33770461bf06396c9bf62a992
 product: notion
 product_name: Notion
 record:
@@ -66,6 +66,8 @@ type: change
 # Pages load 50% faster 🥕
 
 **Notion** · 2021-04-21 · [[Themes/reliability-performance|Reliability and Performance]] · Launch · [Official source](https://www.notion.com/releases/2021-04-21) · from [[Releases/Notion/notion-2021-04-21-https-www-notion-com-releases-2021-04-21-ceb95a15|Notion is faster and more reliable 🐇]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -96,7 +98,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

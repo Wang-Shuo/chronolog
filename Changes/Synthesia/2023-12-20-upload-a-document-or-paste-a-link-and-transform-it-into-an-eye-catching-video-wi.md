@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 3cc62f77a5e1e5a23b62cf6bd06c78b1b7bd51ee5e83a413404f646684440e69
+machine_hash: cbd46e35ab14a1e0dffaf6244898e226d5640cc983e7190a1566dfd4ce65e7c3
 product: synthesia
 product_name: Synthesia
 record:
@@ -64,6 +64,8 @@ type: change
 # Introducing: AI Video Assistant
 
 **Synthesia** · 2023-12-20 · [[Themes/multimodal|Multimodal Input]] · Launch · [Official source](https://www.synthesia.io/updates/introducing-ai-video-assistant) · from [[Releases/Synthesia/synthesia-2023-12-20-https-www-synthesia-io-updates-introducing-ai-video-assistant-c81d5933|Introducing: AI Video Assistant]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,7 +88,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

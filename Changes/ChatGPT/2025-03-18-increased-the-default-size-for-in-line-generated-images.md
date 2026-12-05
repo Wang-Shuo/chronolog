@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 3023afbdd246c051d43ab64b0f907bb58a458a107189e09e12d4fb5810610894
+machine_hash: 25532e7673d9c8da79c50545510e8c89f39372f66622f18bb491970cfab18978
 product: chatgpt
 product_name: ChatGPT
 record:
@@ -57,6 +57,8 @@ type: change
 # Increased the default size for in‐line generated images
 
 **ChatGPT** · 2025-03-18 · [[Themes/image-generation|Image Generation]] · [Official source](https://help.openai.com/en/articles/6825453-chatgpt-release-notes#android-app) · from [[Releases/ChatGPT/chatgpt-2025-03-18-android-app-c47c961b|Android App]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -81,7 +83,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-06-26 · Descript · [[Changes/Descript/2023-06-26-text-to-image-generation|Text-to-image generation]]
+- Earliest classified record in the tracked set (unreviewed): 2023-06-26 · Descript · [[Changes/Descript/2023-06-26-text-to-image-generation|Text-to-image generation]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

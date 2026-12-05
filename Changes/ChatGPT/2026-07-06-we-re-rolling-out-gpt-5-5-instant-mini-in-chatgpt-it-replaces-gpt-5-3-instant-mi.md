@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 31e2f91aa62769c3324280b5f3d39fe2f6b47d0b4eb61da22c62d57811199735
+machine_hash: 0030ff4c6a36dbc9140cd0239eeaa850e04c4f6c5559cf8d541445aab1ee10d2
 product: chatgpt
 product_name: ChatGPT
 record:
@@ -70,8 +70,8 @@ record:
   title: GPT-5.5 Instant Mini in ChatGPT
   type: change
 related_changes:
-- '[[Changes/Kimi Code/2026-07-02-2-model-support-changes-in-kimi-code-0-22-0|2 Model
-  Support changes in Kimi Code 0.22.0]]'
+- '[[Changes/Wispr Flow/2026-07-02-flow-now-switches-back-automatically-for-more-apps-ios|Flow
+  now switches back automatically for more apps (iOS)]]'
 - '[[Changes/Claude Code/2026-07-03-claude-sonnet-5-sessions-no-longer-use-the-mid-conversation-system-role-for-harn|Claude
   Sonnet 5 sessions no longer use the mid-conversation system role for harness…]]'
 - '[[Changes/Kimi Code/2026-07-03-2-model-support-changes-in-kimi-code-0-22-2|2 Model
@@ -87,6 +87,8 @@ type: change
 # GPT-5.5 Instant Mini in ChatGPT
 
 **ChatGPT** · 2026-07-06 · [[Themes/model-support|Model Support]] · [Official source](https://help.openai.com/en/articles/6825453-chatgpt-release-notes#gpt-55-instant-mini-in-chatgpt) · from [[Releases/ChatGPT/chatgpt-2026-07-06-gpt-5-5-instant-mini-in-chatgpt-1ce53754|GPT-5.5 Instant Mini in ChatGPT]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -109,7 +111,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 5d7b878061383170bd523031ec5ffe652025e7aec6f437d8cd8e35ae7cbeffb5
+machine_hash: 27478198c987c27a36752e3fee623fe8d535619d7402cd2047181ba7d0d40ccf
 product: windsurf
 product_name: Windsurf
 record:
@@ -58,12 +58,19 @@ record:
     score: 50
     theme: reliability-performance
   theme_resolution: manual-semantic-rule-v1
+  theme_review:
+    rationale: The subagent retrieves code context; throughput is an implementation
+      performance claim.
+    reviewed_on: '2026-11-10'
+    reviewer: Codex · archived-evidence semantic review
+    source_sha256: 2bdc4a6f7f07ad37f8eb866048771765b668de48afe5dc632c658500f7506c16
+    theme: context-window
   title: '**Fast Context**: Introduced Fast Context subagent powered by SWE-grep,
     enabling…'
   type: change
 related_changes:
-- '[[Changes/Codex CLI/2025-10-09-make-context-line-permanent-by-dedrisian-oai-in-https-github-com-openai-codex-pu|Make
-  context line permanent]]'
+- '[[Changes/Devin/2025-10-10-enterprise-knowledge-management|Enterprise Knowledge
+  Management]]'
 - '[[Changes/Cline/2025-10-16-fixing-issue-where-checkpoint-restore-doesn-t-work-with-auto-compact-by-0xtoshii|fixing
   issue where checkpoint restore doesn''t work with auto-compact]]'
 - "[[Changes/Open WebUI/2025-10-16-focused-retrieval-mode-now-works-correctly-preventing-the-system-from-forcing-fu|\U0001F4DA
@@ -79,6 +86,8 @@ type: change
 # **Fast Context**: Introduced Fast Context subagent powered by SWE-grep, enabling…
 
 **Windsurf** · 2025-10-16 · [[Themes/context-window|Context Window]] · [Official source](https://docs.devin.ai/desktop/changelog#v1-12-20) · from [[Releases/Windsurf/windsurf-2025-10-16-v1-12-20-13ea1abb|v1.12.20]]
+
+Theme classification reviewed: 2026-11-10 · Codex · archived-evidence semantic review. This is not a capability launch-date review.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -103,7 +112,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -14,7 +14,7 @@ coverage:
 created: '2024-05-22'
 date: '2026-09-02'
 description: 'Granola: 25 archived releases and 18 tracked changes.'
-machine_hash: b5800b33d8eca421cfbda53d4d090b94a2d5a85560ef1435bf0a8f0a3f65edf2
+machine_hash: 59baa4c109409bf024b3020593016d7e3372d73bc8f09712c794ed808cda5603
 modified: '2026-09-02'
 product: granola
 product_name: Granola
@@ -24,13 +24,13 @@ tags:
 title: Granola
 top_themes:
 - meeting-notes
-- collaboration
-- mobile-desktop
-- safety-privacy
-- automation-scheduling
 - apps-integrations
 - account-access
-- reliability-performance
+- mobile-desktop
+- collaboration
+- safety-privacy
+- interface-experience
+- agent-mode
 - accessibility-localization
 verbosity_baseline: 1.0
 ---
@@ -73,13 +73,13 @@ No reviewed eras assigned yet. The release archive below is chronological.
 ## Themes
 <!-- chronolog:begin region="themes" -->
 - [[Themes/meeting-notes|Meeting Notes]] · 7 cards · ████████████
-- [[Themes/collaboration|Collaboration]] · 3 cards · █████
+- [[Themes/account-access|Account and Access]] · 2 cards · ███
+- [[Themes/apps-integrations|Apps and Integrations]] · 2 cards · ███
 - [[Themes/mobile-desktop|Mobile and Desktop]] · 2 cards · ███
 - [[Themes/accessibility-localization|Accessibility and Localization]] · 1 card · ██
-- [[Themes/account-access|Account and Access]] · 1 card · ██
-- [[Themes/apps-integrations|Apps and Integrations]] · 1 card · ██
-- [[Themes/automation-scheduling|Automation and Scheduling]] · 1 card · ██
-- [[Themes/reliability-performance|Reliability and Performance]] · 1 card · ██
+- [[Themes/agent-mode|Agent Mode]] · 1 card · ██
+- [[Themes/collaboration|Collaboration]] · 1 card · ██
+- [[Themes/interface-experience|Interface Experience]] · 1 card · ██
 <!-- chronolog:end -->
 
 ## Recent releases
@@ -146,18 +146,18 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2026-07-28 · Mobile and Desktop: [[Changes/Granola/2026-07-28-today-we-re-launching-a-new-version-of-granola-built-from-the-ground-up-for-appl|Granola for Apple Watch]]
 - 2026-07-01 · Mobile and Desktop: [[Changes/Granola/2026-07-01-now-android-users-can-take-notes-anywhere-leave-the-laptop-behind-and-take-notes|Granola for Android is here!]]
 - 2026-05-20 · Meeting Notes: [[Changes/Granola/2026-05-20-open-a-meeting-note-and-get-a-short-brief-who-you-re-meeting-what-you-discussed|New: Briefs prepare you for your next meeting as you join]]
-- 2026-04-21 · Reliability and Performance: [[Changes/Granola/2026-04-21-granola-chat-is-rebuilt-to-be-agentic-faster-across-your-notes-team-space-and-wh|Granola Chat just got smarter]]
+- 2026-04-21 · Agent Mode: [[Changes/Granola/2026-04-21-granola-chat-is-rebuilt-to-be-agentic-faster-across-your-notes-team-space-and-wh|Granola Chat just got smarter]]
 - 2026-02-04 · Meeting Notes: [[Changes/Granola/2026-02-04-granola-mcp-connects-your-meeting-notes-to-claude-chatgpt-cursor-and-other-ai-to|Introducing Granola MCP]]
 - 2026-01-16 · Account and Access: [[Changes/Granola/2026-01-16-better-copy-paste-to-slack-friendlier-sign-in-errors-and-a-refreshed-calendar-pe|What's New: January 16, 2026]]
-- 2026-01-15 · Collaboration: [[Changes/Granola/2026-01-15-granola-now-works-seamlessly-for-the-tens-of-millions-of-people-who-work-on-team|Sign in with Microsoft is here]]
+- 2026-01-15 · Account and Access: [[Changes/Granola/2026-01-15-granola-now-works-seamlessly-for-the-tens-of-millions-of-people-who-work-on-team|Sign in with Microsoft is here]]
 
 **2025** · 9 cards
 
 - 2025-12-04 · Meeting Notes: [[Changes/Granola/2025-12-04-a-celebration-of-your-year-as-told-by-your-meeting-notes|Granola Crunched]]
 - 2025-09-30 · Meeting Notes: [[Changes/Granola/2025-09-30-recipes-are-saved-prompts-written-by-experts-that-work-with-your-meeting-notes-c|Introducing Recipes, in the all-new Granola Chat]]
-- 2025-09-17 · Collaboration: [[Changes/Granola/2025-09-17-now-there-s-an-easier-way-to-stay-in-the-loop-with-your-team-s-conversations-whe|Shared with me: a new way to keep up-to-date with important conversations]]
+- 2025-09-17 · Interface Experience: [[Changes/Granola/2025-09-17-now-there-s-an-easier-way-to-stay-in-the-loop-with-your-team-s-conversations-whe|Shared with me: a new way to keep up-to-date with important conversations]]
 - 2025-09-08 · Apps and Integrations: [[Changes/Granola/2025-09-08-with-new-people-and-companies-views-plus-attio-and-zapier-integrations|Three new features to help you build better customer relationships]]
-- 2025-07-28 · Automation and Scheduling: [[Changes/Granola/2025-07-28-granola-is-now-connected-with-zapier-so-you-can-connect-your-notes-to-over-8-000|Your meeting notes, now connected with 8,000+ apps]]
+- 2025-07-28 · Apps and Integrations: [[Changes/Granola/2025-07-28-granola-is-now-connected-with-zapier-so-you-can-connect-your-notes-to-over-8-000|Your meeting notes, now connected with 8,000+ apps]]
 - 2025-07-24 · Meeting Notes: [[Changes/Granola/2025-07-24-new-for-meeting-notes-now-you-can-tweak-tone-change-length-or-make-precise-edits|New for meeting notes]]
 - 2025-07-14 · Meeting Notes: [[Changes/Granola/2025-07-14-team-folders-a-new-way-to-share-context-quickly-with-your-team-and-ask-questions|Team Folders: a new way to share context quickly with your team and ask questions…]]
 - 2025-07-07 · Safety and Privacy: [[Changes/Granola/2025-07-07-we-ve-shown-independent-auditors-that-our-security-practices-meet-soc2-type-2-st|Granola is SOC2 compliant]]

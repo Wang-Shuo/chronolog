@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 0c74ed0481ceed1967b3545038fff593413a8f12df2ec9124819d11105951c2c
+machine_hash: f1f660523c3dd86f8b5683a23f28541f06e2ad7efae579199acc9a8cc53c8c9e
 product: notion
 product_name: Notion
 record:
@@ -62,6 +62,8 @@ type: change
 # A new home on mobile
 
 **Notion** · 2026-05-04 · [[Themes/editor-experience|Editor Experience]] · [Official source](https://www.notion.com/releases/2026-05-04) · from [[Releases/Notion/notion-2026-05-04-https-www-notion-com-releases-2026-05-04-db5f5c29|A new home on mobile]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -84,7 +86,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

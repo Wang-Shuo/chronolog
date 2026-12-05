@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: a85b8cb713a4b812cfd8463e027c559fd39c321409d4aadb0932c8277cfe44c7
+machine_hash: 39ba6c40e81985a7d64e343de7069ed835d1d4114ead36d9638857317bdd8d63
 product: synthesia
 product_name: Synthesia
 record:
@@ -42,10 +42,10 @@ record:
   title: Our Zapier integration is ready!
   type: change
 related_changes:
+- '[[Changes/Raycast/2020-10-07-jira-show-avatar-as-icon-for-the-assign-to-me-un-assign-from-me-action|Jira:
+  Show avatar as icon for the assign to me / un-assign from me action]]'
 - '[[Changes/Raycast/2020-10-16-jira-projects-and-filters-are-now-searchable-and-not-limited-to-a-fixed-number-o|Jira
   : Projects and filters are now searchable and not limited to a fixed number…]]'
-- '[[Changes/Raycast/2020-10-21-root-search-installed-chrome-apps-can-now-also-be-found-and-launched-via-root-se|Root
-  Search : Installed Chrome apps can now also be found and launched via root search]]'
 - '[[Changes/Raycast/2020-10-27-2-apps-and-integrations-changes-in-raycast-macos-v1-0-33-3|2
   Apps and Integrations changes in Raycast macos-v1 0.33.3]]'
 source_release: '[[Releases/Synthesia/synthesia-2020-11-02-https-www-synthesia-io-updates-our-zapier-integration-is-ready-f7f30eb6|synthesia-2020-11-02-https-www-synthesia-io-updates-our-zapier-integration-is-ready-f7f30eb6]]'
@@ -59,6 +59,8 @@ type: change
 # Our Zapier integration is ready!
 
 **Synthesia** · 2020-11-02 · [[Themes/apps-integrations|Apps and Integrations]] · [Official source](https://www.synthesia.io/updates/our-zapier-integration-is-ready) · from [[Releases/Synthesia/synthesia-2020-11-02-https-www-synthesia-io-updates-our-zapier-integration-is-ready-f7f30eb6|Our Zapier integration is ready!]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -81,7 +83,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

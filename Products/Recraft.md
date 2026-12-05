@@ -14,7 +14,7 @@ coverage:
 created: '2025-01-10'
 date: '2026-11-05'
 description: 'Recraft: 77 archived releases and 108 tracked changes.'
-machine_hash: fd8a44868ca31e08b798e19ecf073ced57a310e9f74c53c6f9fa83cff45e1b24
+machine_hash: ea507b4f04b4ddb1711683b970db8afe1e77c4d328cc3c35165d84f71993c490
 modified: '2026-11-05'
 product: recraft
 product_name: Recraft
@@ -27,9 +27,9 @@ top_themes:
 - model-support
 - image-generation
 - file-data
-- collaboration
 - editor-experience
 - video-generation
+- collaboration
 - interface-experience
 - apps-integrations
 - agent-mode
@@ -77,13 +77,13 @@ No reviewed eras assigned yet. The release archive below is chronological.
 
 ## Themes
 <!-- chronolog:begin region="themes" -->
-- [[Themes/pricing-model|Pricing Model]] · 39 cards · ████████████
+- [[Themes/pricing-model|Pricing Model]] · 40 cards · ████████████
 - [[Themes/model-support|Model Support]] · 19 cards · ██████
-- [[Themes/image-generation|Image Generation]] · 13 cards · ████
-- [[Themes/file-data|Files and Data]] · 9 cards · ███
-- [[Themes/collaboration|Collaboration]] · 5 cards · ██
+- [[Themes/image-generation|Image Generation]] · 14 cards · ████
+- [[Themes/file-data|Files and Data]] · 8 cards · ██
 - [[Themes/editor-experience|Editor Experience]] · 5 cards · ██
 - [[Themes/video-generation|Video Generation]] · 5 cards · ██
+- [[Themes/collaboration|Collaboration]] · 4 cards · █
 - [[Themes/apps-integrations|Apps and Integrations]] · 3 cards · █
 - Other changes · 1 card
 <!-- chronolog:end -->
@@ -204,7 +204,7 @@ Seamless patterns]]
 
 **2026** · 57 cards
 
-- 2026-11-05 · Files and Data: [[Changes/Recraft/2026-11-05-generate-at-1k-or-2k-then-edit-upscale-or-vectorize-right-on-your-project-canvas|Generate at 1K or 2K, then edit, upscale, or vectorize right on your project canvas]]
+- 2026-11-05 · Image Generation: [[Changes/Recraft/2026-11-05-generate-at-1k-or-2k-then-edit-upscale-or-vectorize-right-on-your-project-canvas|Generate at 1K or 2K, then edit, upscale, or vectorize right on your project canvas]]
 - 2026-11-05 · Editor Experience: [[Changes/Recraft/2026-11-05-sunburst-keeps-edits-consistent-so-the-details-you-didn-t-ask-to-change-stay-unt|Sunburst keeps edits consistent, so the details you didn't ask to change stay…]]
 - 2026-11-05 · Model Support: [[Changes/Recraft/2026-11-05-gpt-image-2-6-openai-s-newest-image-model-is-now-in-recraft-studio-in-two-versio|GPT Image 2.6, OpenAI's newest image model, is now in Recraft Studio in two versions]]
 - 2026-11-02 · Model Support: [[Changes/Recraft/2026-11-02-review-four-different-directions-each-generated-with-the-model-best-suited-to-it|Review four different directions, each generated with the model best suited to it]]
@@ -276,7 +276,7 @@ Seamless patterns]]
 - 2025-11-11 · Other changes: [[Changes/Recraft/2025-11-11-4-other-changes-in-improved-mockups-controls|4 other changes in Improved mockups controls]]
 - 2025-09-23 · Files and Data: [[Changes/Recraft/2025-09-23-we-ve-opened-a-waitlist-for-chat-mode-https-www-recraft-ai-chat-beta-utm-source|Get early access to Chat mode]]
 - 2025-09-22 · Collaboration: [[Changes/Recraft/2025-09-22-we-ve-launched-a-substack-to-share-practical-ai-tutorials-design-best-practices|Recraft is now on Substack: Follow for creative tips and inspiration]]
-- 2025-09-12 · Collaboration: [[Changes/Recraft/2025-09-12-we-ve-added-the-ability-to-seamlessly-switch-between-a-personal-account-and-a-te|Personal & Team Workspace switcher]]
+- 2025-09-12 · Pricing Model: [[Changes/Recraft/2025-09-12-we-ve-added-the-ability-to-seamlessly-switch-between-a-personal-account-and-a-te|Personal & Team Workspace switcher]]
 - 2025-08-28 · Model Support: [[Changes/Recraft/2025-08-28-how-to-edit-with-nano-banana|How to edit with Nano Banana]]
 - 2025-08-28 · Model Support: [[Changes/Recraft/2025-08-28-we-ve-added-a-new-external-model-nano-banana-available-to-paid-subscribers-only|Recraft adds a new external model — Nano Banana]]
 - 2025-08-20 · Image Generation: [[Changes/Recraft/2025-08-20-ever-wanted-to-just-describe-what-you-want-instead-of-scrolling-through-a-list-o|Ever wanted to just describe what you want instead of scrolling through a list…]]

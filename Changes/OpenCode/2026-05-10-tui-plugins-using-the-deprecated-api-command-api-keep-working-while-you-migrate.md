@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: policy
-machine_hash: 77cb285cb2b880cf3866b6dc4f7f8ddfcab30e1d421046219e8c8a09f0138cdd
+machine_hash: 0395bfb676a50ea08857de567786dbbfbf3087037335916e15eac7939e3acd6e
 product: opencode
 product_name: OpenCode
 record:
@@ -59,6 +59,8 @@ type: change
 # TUI plugins using the deprecated api.command API keep working while you migrate…
 
 **OpenCode** · 2026-05-10 · [[Themes/apps-integrations|Apps and Integrations]] · Policy · [Official source](https://opencode.ai/changelog/v1.14.45) · from [[Releases/OpenCode/opencode-2026-05-10-v1-14-45-9f426cd9|v1.14.45]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -88,7 +90,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

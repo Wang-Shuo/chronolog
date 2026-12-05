@@ -1,23 +1,22 @@
 ---
 card_id: lovable-2026-07-22-523491
 date: '2026-07-22'
-description: 'Lovable · 2026-07-22 · Apps and Integrations: When you ask Lovable to
-  create, update, or delete many…'
+description: 'Lovable · 2026-07-22 · Editor Experience: When you ask Lovable to create,
+  update, or delete many [Shopify](https://docs.lovable.dev/integrations/shopify.md)…'
 diffusion:
-  first_in_tracked: '[[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If
-    you have a recording with each speaker with a different microphone, or saved…]]'
+  first_in_tracked: '[[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 2777
+  lag_days: 2810
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
-  theme: apps-integrations
+  theme: editor-experience
   tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: dd4fbdf78547dbe8cee96eba66f9c023aa248cf5487d54b5d40bf027439c6dae
+machine_hash: c5728569aca420c1789019701a50ea5a313ee24fe6141d040660ac957fa4a5ee
 product: lovable
 product_name: Lovable
 record:
@@ -47,18 +46,19 @@ record:
   slug: bulk-edit-your-shopify-catalog-in-one-approval
   source_release: lovable-2026-07-22-2026-07-22-3071ca78
   source_type: lovable_changelog
-  theme: apps-integrations
+  theme: editor-experience
+  theme_resolution: semantic-boundary-review-v1
   title: Bulk-edit your Shopify catalog in one approval
   type: change
 related_changes:
-- '[[Changes/Claude Code/2026-07-22-3-apps-and-integrations-changes-in-v2-1-218|3
-  Apps and Integrations changes in v2.1.218]]'
-- '[[Changes/Devin/2026-07-22-safer-mcp-access-changes|Safer MCP Access Changes]]'
-- '[[Changes/Kimi Code/2026-07-22-reconnect-a-dropped-mcp-server-connection-automatically-when-one-of-its-tools-is|Reconnect
-  a dropped MCP server connection automatically when one of its tools…]]'
+- '[[Changes/Claude Code/2026-07-21-added-emoji-shortcode-autocomplete-in-the-prompt-input-type-heart-to-insert-or-h|Added
+  emoji shortcode autocomplete in the prompt input]]'
+- '[[Changes/Codex CLI/2026-07-21-4-editor-experience-changes-in-rust-v0-145-0|4 Editor
+  Experience changes in rust-v0.145.0]]'
+- '[[Changes/Devin/2026-07-22-code-scan-profile-filters|Code Scan Profile Filters]]'
 source_release: '[[Releases/Lovable/lovable-2026-07-22-2026-07-22-3071ca78|lovable-2026-07-22-2026-07-22-3071ca78]]'
 source_type: lovable_changelog
-theme: apps-integrations
+theme: editor-experience
 title: Bulk-edit your Shopify catalog in one approval
 type: change
 ---
@@ -66,7 +66,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # Bulk-edit your Shopify catalog in one approval
 
-**Lovable** · 2026-07-22 · [[Themes/apps-integrations|Apps and Integrations]] · Launch · [Official source](https://docs.lovable.dev/changelog) · from [[Releases/Lovable/lovable-2026-07-22-2026-07-22-3071ca78|Lovable updates — 2026-07-22]]
+**Lovable** · 2026-07-22 · [[Themes/editor-experience|Editor Experience]] · Launch · [Official source](https://docs.lovable.dev/changelog) · from [[Releases/Lovable/lovable-2026-07-22-2026-07-22-3071ca78|Lovable updates — 2026-07-22]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -83,16 +85,16 @@ type: change
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Apps and Integrations
+## Nearby in Editor Experience
 
-- Earlier: 2026-07-22 · Kimi Code · [[Changes/Kimi Code/2026-07-22-reconnect-a-dropped-mcp-server-connection-automatically-when-one-of-its-tools-is|Reconnect a dropped MCP server connection automatically when one of its tools…]]
-- Later: 2026-07-23 · GitHub Copilot CLI · [[Changes/GitHub Copilot CLI/2026-07-23-3-apps-and-integrations-changes-in-v1-0-74|3 Apps and Integrations changes in v1.0.74]]
+- Earlier: 2026-07-22 · Devin · [[Changes/Devin/2026-07-22-code-scan-profile-filters|Code Scan Profile Filters]]
+- Later: 2026-07-23 · GitHub Copilot CLI · [[Changes/GitHub Copilot CLI/2026-07-23-show-tab-in-settings-footer-to-switch-scope-tabs|Show Tab in /settings footer to switch scope tabs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

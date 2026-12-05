@@ -19,7 +19,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 97cb128e05aeccfab780d2a1384872690d30f5a7a7423f3c8677d12d59d5e553
+machine_hash: 35267d6be91e62dd17322937bfa8d2f828a0b346613485387119e9178247990b
 product: replit
 product_name: Replit
 record:
@@ -67,6 +67,8 @@ type: change
 # SSO support for Replit Auth in Enterprise apps
 
 **Replit** · 2025-10-24 · [[Themes/account-access|Account and Access]] · Launch · [Official source](https://docs.replit.com/updates/2025/10/24/changelog) · from [[Releases/Replit/replit-2025-10-24-2025-10-24-e335466b|Replit updates — 2025-10-24]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -93,7 +95,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: fd0652ef777f67c3ca1a7b1f42ca099187a19c91018895e55a5d6b2f40bf3488
+machine_hash: b6adcd8d94e05a756ce04ba28f6008dc428e2136c50e4216be30ad5f2ccaa068
 product: codex-cli
 product_name: Codex CLI
 record:
@@ -42,11 +42,12 @@ record:
   title: 2 Agent Mode changes in rust-v0.151.0
   type: change
 related_changes:
+- '[[Changes/Claude Code/2026-08-28-4-agent-mode-changes-in-v2-1-251|4 Agent Mode
+  changes in v2.1.251]]'
 - '[[Changes/Notion/2026-08-28-your-agents-can-now-propose-changes-instead-of-making-them-directly-ask-your-age|Ask
   your agent to suggest edits]]'
 - '[[Changes/Replit/2026-08-28-find-your-first-customers-with-growth-skills|Find your
   first customers with Growth Skills]]'
-- '[[Changes/Replit/2026-08-28-agent|Agent]]'
 source_release: '[[Releases/Codex CLI/codex-cli-2026-08-29-rust-v0-151-0-github-378941035-5571827d|codex-cli-2026-08-29-rust-v0-151-0-github-378941035-5571827d]]'
 source_type: github_releases
 theme: agent-mode
@@ -58,6 +59,8 @@ type: change
 # 2 Agent Mode changes in rust-v0.151.0
 
 **Codex CLI** · 2026-08-29 · [[Themes/agent-mode|Agent Mode]] · Digest · [Official source](https://github.com/openai/codex/releases/tag/rust-v0.151.0) · from [[Releases/Codex CLI/codex-cli-2026-08-29-rust-v0-151-0-github-378941035-5571827d|0.151.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -82,14 +85,14 @@ Source: https://github.com/openai/codex/releases/tag/rust-v0.151.0
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Agent Mode
 
-- Earlier: 2026-08-28 · Replit · [[Changes/Replit/2026-08-28-agent|Agent]]
+- Earlier: 2026-08-28 · Replit · [[Changes/Replit/2026-08-28-find-your-first-customers-with-growth-skills|Find your first customers with Growth Skills]]
 - Later: 2026-08-31 · ElevenLabs · [[Changes/ElevenLabs/2026-08-31-elevenlabs-cli|ElevenLabs CLI]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

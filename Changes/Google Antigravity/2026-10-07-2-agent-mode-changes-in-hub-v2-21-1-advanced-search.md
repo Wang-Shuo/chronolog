@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 8807bb556483405dd590cda09ce680c6cfaae5935f0792fc1447f8b754834ef6
+machine_hash: 081f5cb42b3801c0e2bb184d8261340e11b6a390777691e022424947f8d78372
 product: google-antigravity
 product_name: Google Antigravity
 record:
@@ -63,6 +63,8 @@ type: change
 # 2 Agent Mode changes in HUB v2.21.1 — Advanced Search…
 
 **Google Antigravity** · 2026-10-07 · [[Themes/agent-mode|Agent Mode]] · Digest · [Official source](https://antigravity.google/releases?tab=hub&version=2.21.1) · from [[Releases/Google Antigravity/google-antigravity-2026-10-07-rel-hub-2-21-1-b2504405|HUB v2.21.1 — Advanced Search, Automations, and grouped agent actions]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -97,7 +99,7 @@ Source: https://antigravity.google/releases?tab=hub&version=2.21.1
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

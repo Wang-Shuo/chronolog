@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: a61cf39e22ae5879099fce9aeb55de5502b776da0bd8d548521a5f5949cde293
+machine_hash: 9dd66092eb73813eec5d85391b47a05e12b691cc39add5d8a96fdad849c653a4
 product: cline
 product_name: Cline
 record:
@@ -38,6 +38,12 @@ record:
   source_release: cline-2024-08-11-v1-1-1-github-169687977-cae7895b
   source_type: github_releases
   theme: memory
+  theme_review:
+    rationale: Saved system-prompt custom instructions personalize the assistant.
+    reviewed_on: '2026-11-10'
+    reviewer: Codex · archived-evidence semantic review
+    source_sha256: 8b650e1a1d7c3617ae4648f245ba60c5b6f9a06c574cbf1b89c1f097e1335106
+    theme: memory
   title: Adds option to add custom instructions to the end of the system prompt
   type: change
 related_changes:
@@ -58,6 +64,8 @@ type: change
 # Adds option to add custom instructions to the end of the system prompt
 
 **Cline** · 2024-08-11 · [[Themes/memory|Memory and Personalization]] · [Official source](https://github.com/cline/cline/releases/tag/v1.1.1) · from [[Releases/Cline/cline-2024-08-11-v1-1-1-github-169687977-cae7895b|v1.1.1]]
+
+Theme classification reviewed: 2026-11-10 · Codex · archived-evidence semantic review. This is not a capability launch-date review.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -82,7 +90,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-20 · ChatGPT · [[Changes/ChatGPT/2023-07-20-we-re-starting-to-roll-out-custom-instructions-giving-you-more-control-over-chat-37833c|Custom instructions are rolling out in beta]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-20 · ChatGPT · [[Changes/ChatGPT/2023-07-20-we-re-starting-to-roll-out-custom-instructions-giving-you-more-control-over-chat-37833c|Custom instructions are rolling out in beta]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: cc755a3be2690fff9eb7e0d909daacd3210c8f14e8f8821d44580bacc9e183a0
+machine_hash: 60e3eecfef43a3be3003245fca20da2ae9ed5bd869edcf06447472bf344223fb
 product: descript
 product_name: Descript
 record:
@@ -57,10 +57,10 @@ record:
   title: Canvas layer order & hiding layers
   type: change
 related_changes:
-- '[[Changes/Descript/2023-06-13-flip-you-can-now-flip-videos-and-images-vertically-or-horizontally-https-help-de|Flip:
-  You can now flip videos and images vertically…]]'
 - '[[Changes/ChatGPT/2023-07-06-we-re-rolling-out-code-interpreter-to-all-chatgpt-plus-users-over-the-next-week-66255e|Code
   interpreter is now rolling out in beta on web]]'
+- '[[Changes/Cursor/2023-07-07-improved-the-add-new-doc-experience|Improved the "@Add
+  new doc" experience]]'
 - '[[Changes/Dify/2023-07-17-add-document-limit-check-by-johnjyong-in-https-github-com-langgenius-dify-pull-5|add
   document limit check]]'
 source_release: '[[Releases/Descript/descript-2023-07-24-64beb9832d8629095cea0062-3cd6b9ab|descript-2023-07-24-64beb9832d8629095cea0062-3cd6b9ab]]'
@@ -74,6 +74,8 @@ type: change
 # Canvas layer order & hiding layers
 
 **Descript** · 2023-07-24 · [[Themes/file-data|Files and Data]] · Launch · [Official source](https://feedback.descript.com/changelog/version-69-release) · from [[Releases/Descript/descript-2023-07-24-64beb9832d8629095cea0062-3cd6b9ab|Version 69 Release]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -109,7 +111,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-in-document-export-there-s-a-field-where-the-user-can-add-the-number-of-seconds|Timecode offset]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-in-document-export-there-s-a-field-where-the-user-can-add-the-number-of-seconds|Timecode offset]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: ca2e5af73364166f2223dd936ac7e81e92822e0bef70c7bf5677d8bb44ef2f1c
+machine_hash: ba59b41538b2d232290b55b36e8038e4815206cf13b39b5d10f4a0dc7ca2fcde
 product: descript
 product_name: Descript
 record:
@@ -75,6 +75,8 @@ type: change
 # New in Brand Studio—permissions**
 
 **Descript** · 2025-10-28 · [[Themes/enterprise-admin|Enterprise and Administration]] · Launch · [Official source](https://feedback.descript.com/changelog/newbrand-studio-updates-and-sora-2) · from [[Releases/Descript/descript-2025-10-28-69011cafb870a7b6c53a3ff5-5b47667d|New—Brand studio updates and Sora 2]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -109,7 +111,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
+- Earliest classified record in the tracked set (unreviewed): 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

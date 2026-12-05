@@ -5,10 +5,10 @@ description: 'Suno · 2026-08-13 · Music Generation: Wavetable synth: Powerful 
   versatile synth for adding basses, leads, pads, chords and other synth sounds to
   your…'
 diffusion:
-  first_in_tracked: '[[Changes/Descript/2019-12-18-makes-it-easier-to-work-with-music-at-the-top-of-a-composition|Drag
-    pinned tracks into negative time -]]'
+  first_in_tracked: '[[Changes/Descript/2022-06-02-replace-script-track|Replace script
+    track]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 2430
+  lag_days: 1533
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 027dc3733e7046b9f34e3cb241ea2deb12d6fbc3c5a344c53e6102bf5b54cab3
+machine_hash: 16d36654aa7ee521b56f14b215b1f708e4a55d9f11680a94394c997444628a4a
 product: suno
 product_name: Suno
 record:
@@ -48,8 +48,8 @@ record:
     pads, chords…'
   type: change
 related_changes:
-- '[[Changes/HeyGen/2026-07-23-result-one-prompt-produces-a-complete-video-presenter-b-roll-captions-music-and|Result:
-  One prompt produces a complete video: presenter, B-roll, captions, music…]]'
+- '[[Changes/Suno/2026-07-20-drag-the-new-duration-slider-in-the-create-form-to-pick-your-song-length|Duration
+  Slider on Web]]'
 - '[[Changes/Suno/2026-07-31-songs-that-look-as-good-as-they-sound|Songs that look
   as good as they sound]]'
 - '[[Changes/Suno/2026-08-07-we-brought-voices-to-both-ios-and-android-record-your-voice-once-and-use-it-on-a|We
@@ -66,6 +66,8 @@ type: change
 # Wavetable synth: Powerful and versatile synth for adding basses, leads, pads, chords…
 
 **Suno** · 2026-08-13 · [[Themes/music-generation|Music Generation]] · [Official source](https://suno.com/release-notes/studio-2) · from [[Releases/Suno/suno-2026-08-13-e-studio-2-36efe33d|Studio 2.0 is here]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -94,7 +96,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-12-18 · Descript · [[Changes/Descript/2019-12-18-makes-it-easier-to-work-with-music-at-the-top-of-a-composition|Drag pinned tracks into negative time -]]
+- Earliest classified record in the tracked set (unreviewed): 2022-06-02 · Descript · [[Changes/Descript/2022-06-02-replace-script-track|Replace script track]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

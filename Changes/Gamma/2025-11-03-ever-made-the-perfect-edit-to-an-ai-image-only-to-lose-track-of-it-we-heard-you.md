@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 69351994b7da80692a1f6c928fd1ee21f37b96dd20ea42374600c2c4a14fa96c
+machine_hash: a5106073aa07a61cc802a67dbb7b1ae4d8949a4598b0aa564441ea99be177908
 product: gamma
 product_name: Gamma
 record:
@@ -60,6 +60,8 @@ type: change
 # Ever made the perfect edit to an AI image, only to lose track of it?
 
 **Gamma** · 2025-11-03 · [[Themes/editor-experience|Editor Experience]] · [Official source](https://ideas.gamma.app/changelog/agent-edited-images-now-saved-in-your-media-library) · from [[Releases/Gamma/gamma-2025-11-03-690557f8b2c5060248680b81-02210261|✨ Agent-edited images now saved in your media library]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -71,7 +73,7 @@ type: change
 <!-- chronolog:begin region="context" -->
 ## Also in this release
 
-- [[Changes/Gamma/2025-11-03-now-when-you-edit-an-ai-generated-image-with-agent-those-changes-are-automatical|Now when you edit an AI-generated image with Agent, those changes are automatically…]] · Agent Mode
+- [[Changes/Gamma/2025-11-03-now-when-you-edit-an-ai-generated-image-with-agent-those-changes-are-automatical|Now when you edit an AI-generated image with Agent, those changes are automatically…]] · Files and Data
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
@@ -84,7 +86,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

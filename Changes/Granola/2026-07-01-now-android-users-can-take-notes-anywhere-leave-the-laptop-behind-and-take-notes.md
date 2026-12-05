@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 16ce54e27c5b12b9cc162746d95bd7891f0e23148ff15c117a7b662922a0011e
+machine_hash: b14b7ee6f0cc0b0c13b5f931f7e0bd4c20116e61850b00f53f85302d89d059ae
 product: granola
 product_name: Granola
 record:
@@ -39,6 +39,12 @@ record:
   source_release: granola-2026-07-01-https-www-granola-ai-blog-introducing-granola-for-android-373a6bd3
   source_type: granola_changelog
   theme: mobile-desktop
+  theme_review:
+    rationale: The archived excerpt supports this product/theme scope.
+    reviewed_on: '2026-11-10'
+    reviewer: Codex · archived-evidence semantic review
+    source_sha256: 0d4b521187530e2b3a3cc744e14fbec8f8169f5f96a38d99c80832e5a66d6f12
+    theme: mobile-desktop
   title: Granola for Android is here!
   type: change
 related_changes:
@@ -59,6 +65,8 @@ type: change
 # Granola for Android is here!
 
 **Granola** · 2026-07-01 · [[Themes/mobile-desktop|Mobile and Desktop]] · [Official source](https://www.granola.ai/blog/introducing-granola-for-android) · from [[Releases/Granola/granola-2026-07-01-https-www-granola-ai-blog-introducing-granola-for-android-373a6bd3|Granola for Android is here!]]
+
+Theme classification reviewed: 2026-11-10 · Codex · archived-evidence semantic review. This is not a capability launch-date review.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -81,7 +89,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

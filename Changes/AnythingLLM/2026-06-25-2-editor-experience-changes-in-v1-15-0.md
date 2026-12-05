@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 59a693aaffae365fbb9a306df0980f3b7f54ade834b017a6d0d98b11b2ef3f01
+machine_hash: d343678bd82e43bad04ac8aff5fb9c7772faf3722981ca6852f34ecbe713e57c
 product: anythingllm
 product_name: AnythingLLM
 record:
@@ -62,6 +62,8 @@ type: change
 # 2 Editor Experience changes in v1.15.0
 
 **AnythingLLM** · 2026-06-25 · [[Themes/editor-experience|Editor Experience]] · Digest · [Official source](https://github.com/Mintplex-Labs/anything-llm/releases/tag/v1.15.0) · from [[Releases/AnythingLLM/anythingllm-2026-06-25-v1-15-0-github-345036070-b23b8c38|AnythingLLM v1.15.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -77,7 +79,6 @@ Source: https://github.com/Mintplex-Labs/anything-llm/releases/tag/v1.15.0
 <!-- chronolog:begin region="context" -->
 ## Also in this release
 
-- [[Changes/AnythingLLM/2026-06-25-3-multimodal-input-changes-in-v1-15-0|3 Multimodal Input changes in v1.15.0]] · Multimodal Input
 - [[Changes/AnythingLLM/2026-06-25-2-interface-experience-changes-in-v1-15-0|2 Interface Experience changes in v1.15.0]] · Interface Experience
 - [[Changes/AnythingLLM/2026-06-25-2-agent-mode-changes-in-v1-15-0|2 Agent Mode changes in v1.15.0]] · Agent Mode
 - [[Changes/AnythingLLM/2026-06-25-3-voice-and-audio-changes-in-v1-15-0|3 Voice and Audio changes in v1.15.0]] · Voice and Audio
@@ -94,7 +95,7 @@ Source: https://github.com/Mintplex-Labs/anything-llm/releases/tag/v1.15.0
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

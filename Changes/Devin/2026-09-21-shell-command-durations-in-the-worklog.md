@@ -1,23 +1,23 @@
 ---
 card_id: devin-2026-09-21-4798bb
 date: '2026-09-21'
-description: 'Devin · 2026-09-21 · Agent Mode: Finished shell commands in the session
-  worklog now show how long they took, so slow commands are easy to spot.'
+description: 'Devin · 2026-09-21 · Developer Workflow: Finished shell commands in
+  the session worklog now show how long they took, so slow commands are easy to spot.'
 diffusion:
-  first_in_tracked: '[[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents,
-    new docs]]'
+  first_in_tracked: '[[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter
+    Colors]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 1173
+  lag_days: 2932
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
-  theme: agent-mode
+  theme: developer-workflow
   tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: aa180e824af46efca91791e010d9db940c05d88ca1bac93e2cd04ce352ddf24d
+machine_hash: 9adb28dd4f4bd95397ac9c693e1ca42ead79165817376957a6281b5881edab0d
 product: devin
 product_name: Devin
 record:
@@ -38,19 +38,26 @@ record:
   slug: shell-command-durations-in-the-worklog
   source_release: devin-2026-09-21-2026-09-21-6d2d4d80
   source_type: devin_changelog
-  theme: agent-mode
+  theme: developer-workflow
+  theme_resolution: evidence-bound-semantic-review-v1
+  theme_review:
+    rationale: The worklog reports shell-command duration.
+    reviewed_on: '2026-11-10'
+    reviewer: Codex · archived-evidence semantic review
+    source_sha256: f325a6ca0e1e75e0fd2648d0782ae23d39dc34166c0dcf40484081fbd1c1f6cc
+    theme: developer-workflow
   title: Shell Command Durations in the Worklog
   type: change
 related_changes:
-- '[[Changes/OpenClaw/2026-09-19-72-agent-mode-changes-in-v2026-9-5|72 Agent Mode
-  changes in v2026.9.5]]'
-- '[[Changes/OpenClaw/2026-09-19-you-can-now-set-the-approval-reviewer-s-reasoning-and-optional-fast-mode-indepen|Set
-  the approval reviewer''s reasoning and optional Fast mode independently…]]'
-- '[[Changes/Devin/2026-09-21-swe-2-research-preview-in-the-agent-selector|SWE-2 Research
-  Preview in the Agent Selector]]'
+- '[[Changes/Qoder/2026-09-18-worktree-improved-starting-point-list-loading-and-creation-preparation-for-large|Worktree:
+  Improved starting-point list loading and creation preparation…]]'
+- '[[Changes/OpenClaw/2026-09-19-29-developer-workflow-changes-in-v2026-9-5|29 Developer
+  Workflow changes in v2026.9.5]]'
+- '[[Changes/Devin/2026-09-21-devin-review-for-bitbucket-data-center|Devin Review
+  for Bitbucket Data Center]]'
 source_release: '[[Releases/Devin/devin-2026-09-21-2026-09-21-6d2d4d80|devin-2026-09-21-2026-09-21-6d2d4d80]]'
 source_type: devin_changelog
-theme: agent-mode
+theme: developer-workflow
 title: Shell Command Durations in the Worklog
 type: change
 ---
@@ -58,7 +65,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # Shell Command Durations in the Worklog
 
-**Devin** · 2026-09-21 · [[Themes/agent-mode|Agent Mode]] · Launch · [Official source](https://docs.devin.ai/release-notes/2026) · from [[Releases/Devin/devin-2026-09-21-2026-09-21-6d2d4d80|Devin updates — 2026-09-21]]
+**Devin** · 2026-09-21 · [[Themes/developer-workflow|Developer Workflow]] · Launch · [Official source](https://docs.devin.ai/release-notes/2026) · from [[Releases/Devin/devin-2026-09-21-2026-09-21-6d2d4d80|Devin updates — 2026-09-21]]
+
+Theme classification reviewed: 2026-11-10 · Codex · archived-evidence semantic review. This is not a capability launch-date review.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,16 +96,16 @@ type: change
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Agent Mode
+## Nearby in Developer Workflow
 
-- Earlier: 2026-09-19 · OpenClaw · [[Changes/OpenClaw/2026-09-19-you-can-now-set-the-approval-reviewer-s-reasoning-and-optional-fast-mode-indepen|Set the approval reviewer's reasoning and optional Fast mode independently…]]
-- Later: 2026-09-21 · ElevenLabs · [[Changes/ElevenLabs/2026-09-21-elevenagents|ElevenAgents]]
+- Earlier: 2026-09-19 · OpenClaw · [[Changes/OpenClaw/2026-09-19-29-developer-workflow-changes-in-v2026-9-5|29 Developer Workflow changes in v2026.9.5]]
+- Later: 2026-09-21 · GitHub Copilot CLI · [[Changes/GitHub Copilot CLI/2026-09-21-5-developer-workflow-changes-in-v1-0-87|5 Developer Workflow changes in v1.0.87]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

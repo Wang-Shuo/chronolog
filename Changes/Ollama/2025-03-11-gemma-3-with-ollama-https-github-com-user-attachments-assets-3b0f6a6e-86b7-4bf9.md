@@ -6,7 +6,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 5b2e8e95f4c40000bb2f5960dbabfdd25277b3673f66a6fd49bd22ab31c32c99
+machine_hash: e45f8fbf9a82a487cb41a892b9d56e1d813818fff0acd64edf3845998b07fb3f
 product: ollama
 product_name: Ollama
 record:
@@ -33,6 +33,7 @@ record:
   type: change
 source_release: '[[Releases/Ollama/ollama-2025-03-11-v0-6-0-github-205159307-f5d4ad01|ollama-2025-03-11-v0-6-0-github-205159307-f5d4ad01]]'
 source_type: github_releases
+superseded: true
 theme: uncategorized
 title: '!Gemma 3…'
 type: change

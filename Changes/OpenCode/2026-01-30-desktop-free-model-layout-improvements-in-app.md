@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 251b7a727422b509b5196e1dd3796bab486df201e77ba88d90d5f16263d9dbf9
+machine_hash: c99e958ecc9caec5b2762bfa28df22c6480888343f34daad3ef70fd7597eb39a
 product: opencode
 product_name: OpenCode
 record:
@@ -60,6 +60,8 @@ type: change
 # Desktop Free model layout improvements in app
 
 **OpenCode** · 2026-01-30 · [[Themes/model-support|Model Support]] · [Official source](https://opencode.ai/changelog/v1.1.47) · from [[Releases/OpenCode/opencode-2026-01-30-v1-1-47-7739446b|v1.1.47 + 2]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -80,13 +82,13 @@ type: change
 ## Nearby in Model Support
 
 - Earlier: 2026-01-30 · LM Studio · [[Changes/LM Studio/2026-01-30-added-parallel-flag-to-lms-load-command-to-allow-loading-a-model-with-specified|Added --parallel  flag to lms load command to allow loading a model…]]
-- Later: 2026-01-30 · Windsurf · [[Changes/Windsurf/2026-01-30-arena-mode|Arena Mode]]
+- Later: 2026-01-30 · Windsurf · [[Changes/Windsurf/2026-01-30-wave-14-arena-mode|Wave 14: Arena Mode]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

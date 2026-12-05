@@ -1,23 +1,23 @@
 ---
 card_id: raycast-2026-10-05-3c90fc
 date: '2026-10-05'
-description: 'Raycast · 2026-10-05 · Memory and Personalization: File Search : The
+description: 'Raycast · 2026-10-05 · Reliability and Performance: File Search : The
   file indexer uses about 60% less memory when it updates its index'
 diffusion:
-  first_in_tracked: '[[Changes/ChatGPT/2023-07-20-we-re-starting-to-roll-out-custom-instructions-giving-you-more-control-over-chat-37833c|Custom
-    instructions are rolling out in beta]]'
+  first_in_tracked: '[[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening
+    Projects is now much faster]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 1173
+  lag_days: 2877
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
-  theme: memory
+  theme: reliability-performance
   tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 3b27c8213b50705d4f8e8e9c570fd377092472f8eca512b232423e9e4adbecad
+machine_hash: 0f1cce87700acb31a134d2c43f90c068641df94c580fc1babb34642a317e51fc
 product: raycast
 product_name: Raycast
 record:
@@ -38,20 +38,21 @@ record:
   slug: file-search-the-file-indexer-uses-about-60-less-memory-when-it-updates-its-index
   source_release: raycast-2026-10-05-macos-2-6-9acb3bc3
   source_type: raycast_changelog
-  theme: memory
+  theme: reliability-performance
+  theme_resolution: semantic-boundary-review-v1
   title: 'File Search : The file indexer uses about 60% less memory when it updates
     its index'
   type: change
 related_changes:
-- '[[Changes/Claude Code/2026-10-01-improved-memory-the-left-and-right-arrow-keys-now-flip-its-on-off-settings-such|Improved
-  /memory: the left and right arrow keys now flip its on/off settings, such…]]'
-- '[[Changes/Codex CLI/2026-10-01-49000-isolate-the-memory-startup-metadata-test-from-git-enrichment-jif-oai|♯49000
-  Isolate the memory startup metadata test from Git enrichment @jif-oai]]'
-- '[[Changes/OpenClaw/2026-10-03-2-memory-and-personalization-changes-in-v2026-9-8|2
-  Memory and Personalization changes in v2026.9.8]]'
+- '[[Changes/Superwhisper/2026-10-02-faster-microphone-start-when-beginning-recording-across-all-input-devices|Faster
+  microphone start when beginning recording across all input devices]]'
+- '[[Changes/Claude Code/2026-10-05-2-reliability-and-performance-changes-in-v2-1-290|2
+  Reliability and Performance changes in v2.1.290]]'
+- '[[Changes/Raycast/2026-10-05-7-reliability-and-performance-changes-in-raycast-windows-2-6|7
+  Reliability and Performance changes in Raycast windows 2.6]]'
 source_release: '[[Releases/Raycast/raycast-2026-10-05-macos-2-6-9acb3bc3|raycast-2026-10-05-macos-2-6-9acb3bc3]]'
 source_type: raycast_changelog
-theme: memory
+theme: reliability-performance
 title: 'File Search : The file indexer uses about 60% less memory when it updates
   its index'
 type: change
@@ -60,7 +61,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # File Search : The file indexer uses about 60% less memory when it updates its index
 
-**Raycast** · 2026-10-05 · [[Themes/memory|Memory and Personalization]] · [Official source](https://www.raycast.com/changelog/macos/2-6) · from [[Releases/Raycast/raycast-2026-10-05-macos-2-6-9acb3bc3|Raycast macos 2.6]]
+**Raycast** · 2026-10-05 · [[Themes/reliability-performance|Reliability and Performance]] · [Official source](https://www.raycast.com/changelog/macos/2-6) · from [[Releases/Raycast/raycast-2026-10-05-macos-2-6-9acb3bc3|Raycast macos 2.6]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -73,7 +76,7 @@ type: change
 ## Also in this release
 
 - [[Changes/Raycast/2026-10-05-2-pricing-model-changes-in-raycast-macos-2-6|2 Pricing Model changes in Raycast macos 2.6]] · Pricing Model
-- [[Changes/Raycast/2026-10-05-root-search-added-direct-search-results-for-more-settings-including-accessibilit|Root Search : Added direct search results for more settings, including Accessibility…]] · Accessibility and Localization
+- [[Changes/Raycast/2026-10-05-root-search-added-direct-search-results-for-more-settings-including-accessibilit|Root Search : Added direct search results for more settings, including Accessibility…]] · Interface Experience
 - [[Changes/Raycast/2026-10-05-auto-model|Auto Model]] · Model Support
 - [[Changes/Raycast/2026-10-05-2-developer-workflow-changes-in-raycast-macos-2-6|2 Developer Workflow changes in Raycast macos 2.6]] · Developer Workflow
 - [[Changes/Raycast/2026-10-05-extensions-clarified-how-uninstalling-an-extension-affects-its-settings-and-data-af387a|Extensions : Clarified how uninstalling an extension affects its settings and data…]] · Apps and Integrations
@@ -84,16 +87,16 @@ type: change
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Memory and Personalization
+## Nearby in Reliability and Performance
 
-- Earlier: 2026-10-03 · OpenClaw · [[Changes/OpenClaw/2026-10-03-2-memory-and-personalization-changes-in-v2026-9-8|2 Memory and Personalization changes in v2026.9.8]]
-- Later: 2026-10-05 · Raycast · [[Changes/Raycast/2026-10-05-file-search-the-file-indexer-uses-about-60-less-memory-when-it-updates-its-index-ee1d12|File Search : The file indexer uses about 60% less memory when it updates its index]]
+- Earlier: 2026-10-05 · Raycast · [[Changes/Raycast/2026-10-05-7-reliability-and-performance-changes-in-raycast-windows-2-6|7 Reliability and Performance changes in Raycast windows 2.6]]
+- Later: 2026-10-05 · Raycast · [[Changes/Raycast/2026-10-05-we-made-several-memory-and-performance-improvements-raycast-s-host-process-now-u|We made several memory and performance improvements]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-20 · ChatGPT · [[Changes/ChatGPT/2023-07-20-we-re-starting-to-roll-out-custom-instructions-giving-you-more-control-over-chat-37833c|Custom instructions are rolling out in beta]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

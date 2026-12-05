@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 7a4fb4674f472b1b934ab4b436d47cd52e48ca443adf965c6c6f0c3c5d662d5e
+machine_hash: ae212719ce500400bb999448fd297a70e7e00597c7c489bab12f6f570cc20acc
 product: kimi-code
 product_name: Kimi Code
 record:
@@ -65,6 +65,8 @@ type: change
 # web: Add session export: run `/export` or pick Export session from a session's more…
 
 **Kimi Code** · 2026-07-14 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://github.com/MoonshotAI/kimi-code/blob/main/docs/en/release-notes/changelog.md) · from [[Releases/Kimi Code/kimi-code-2026-07-14-0-24-0-eaa79501|Kimi Code 0.24.0 (2026-07-14)]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -76,10 +78,10 @@ type: change
 <!-- chronolog:begin region="context" -->
 ## Also in this release
 
-- [[Changes/Kimi Code/2026-07-14-4-agent-mode-changes-in-kimi-code-0-24-0|4 Agent Mode changes in Kimi Code 0.24.0]] · Agent Mode
 - [[Changes/Kimi Code/2026-07-14-in-auto-permission-mode-plan-exits-are-now-marked-as-auto-approved-instead-of-us|In auto permission mode, plan exits are now marked as auto-approved instead…]] · Safety and Privacy
 - [[Changes/Kimi Code/2026-07-14-show-the-provider-s-actual-rejection-message-instead-of-a-misleading-re-login-pr|Show the provider's actual rejection message instead of a misleading re-login prompt…]] · Account and Access
 - [[Changes/Kimi Code/2026-07-14-move-foreground-bash-commands-that-hit-their-timeout-to-the-background-instead-o|Move foreground Bash commands that hit their timeout to the background instead…]] · Editor Experience
+- [[Changes/Kimi Code/2026-07-14-4-agent-mode-changes-in-kimi-code-0-24-0|4 other changes in Kimi Code 0.24.0]] · Other changes
 - [[Changes/Kimi Code/2026-07-14-6-other-changes-in-kimi-code-0-24-0|6 other changes in Kimi Code 0.24.0]] · Other changes
 <!-- chronolog:end -->
 
@@ -93,7 +95,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

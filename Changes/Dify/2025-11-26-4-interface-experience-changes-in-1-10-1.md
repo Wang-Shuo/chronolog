@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: acc34aefd726cf4b69ee1b0ff57633bfe7349a822a2f838d73da499108b8b6cb
+machine_hash: 756805f93b9cae1bfa8efb9ad81482b655509994d28354de1509560b73c0a1d3
 product: dify
 product_name: Dify
 record:
@@ -67,6 +67,8 @@ type: change
 # 4 Interface Experience changes in 1.10.1
 
 **Dify** · 2025-11-26 · [[Themes/interface-experience|Interface Experience]] · Digest · [Official source](https://github.com/langgenius/dify/releases/tag/1.10.1) · from [[Releases/Dify/dify-2025-11-26-1-10-1-github-265397441-2aafa784|v1.10.1 – Multi-Database Era Begins: MySQL Joins the Family]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -109,7 +111,7 @@ Source: https://github.com/langgenius/dify/releases/tag/1.10.1
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

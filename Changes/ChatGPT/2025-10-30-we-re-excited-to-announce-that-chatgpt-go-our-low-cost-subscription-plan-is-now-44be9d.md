@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: expansion
-machine_hash: 9046b840885a06aaf86d7cbeb2a72cd0fd79c329b0c6748f06ea8a9ee9869b18
+machine_hash: d666065038bd88711139708c1f02d1b396c2832e71c2185fb0645231f2ce11f8
 product: chatgpt
 product_name: ChatGPT
 record:
@@ -49,6 +49,12 @@ record:
   source_release: chatgpt-2025-10-30-chatgpt-go-expansion-37d00d9f
   source_type: chatgpt_changelog
   theme: pricing-model
+  theme_review:
+    rationale: The archived excerpt supports this product/theme scope.
+    reviewed_on: '2026-11-10'
+    reviewer: Codex · archived-evidence semantic review
+    source_sha256: b234266937425f9e71c2de8172a8d88955606a20a9a6050a3ad822aa1459d4f3
+    theme: pricing-model
   title: ChatGPT Go, our low cost subscription plan, is now available in 8 additional…
   type: change
 related_changes:
@@ -69,6 +75,8 @@ type: change
 # ChatGPT Go, our low cost subscription plan, is now available in 8 additional…
 
 **ChatGPT** · 2025-10-30 · [[Themes/pricing-model|Pricing Model]] · Expansion · [Official source](https://help.openai.com/en/articles/6825453-chatgpt-release-notes#chatgpt-go-expansion) · from [[Releases/ChatGPT/chatgpt-2025-10-30-chatgpt-go-expansion-37d00d9f|ChatGPT Go expansion]]
+
+Theme classification reviewed: 2026-11-10 · Codex · archived-evidence semantic review. This is not a capability launch-date review.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -94,7 +102,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

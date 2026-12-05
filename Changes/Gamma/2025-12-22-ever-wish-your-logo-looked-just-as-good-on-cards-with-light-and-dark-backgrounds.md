@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 6e4ac1294b902724d6e9cad368607bb7d8fd5714f1579ce8ef18d05eab4059d5
+machine_hash: 1dd0833bd6e36152b17caa6e5cdcd8b77224571740827b1142c36da99d63df7a
 product: gamma
 product_name: Gamma
 record:
@@ -67,6 +67,8 @@ type: change
 # Adaptive theme logos
 
 **Gamma** · 2025-12-22 · [[Themes/editor-experience|Editor Experience]] · [Official source](https://ideas.gamma.app/changelog/adaptive-theme-logos) · from [[Releases/Gamma/gamma-2025-12-22-6949bdb7c0de79b688515015-e516d2c6|Adaptive theme logos]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -97,7 +99,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

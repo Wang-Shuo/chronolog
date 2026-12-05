@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 0d3d77c160e5a4e6c955133245c077665965dd49c408bdb39ff11498c52dfcb7
+machine_hash: f8e968cb815c90a6413ecfb3ee54d3e3b45d5af139f91ff1d5647bce03b24241
 product: kimi-code
 product_name: Kimi Code
 record:
@@ -64,6 +64,8 @@ type: change
 # web: Align the markdown diff code block with the design system: code text keeps…
 
 **Kimi Code** · 2026-07-06 · [[Themes/editor-experience|Editor Experience]] · [Official source](https://github.com/MoonshotAI/kimi-code/blob/main/docs/en/release-notes/changelog.md) · from [[Releases/Kimi Code/kimi-code-2026-07-06-0-23-0-6c09d1f0|Kimi Code 0.23.0 (2026-07-06)]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -79,7 +81,7 @@ type: change
 - [[Changes/Kimi Code/2026-07-06-web-replace-the-swarm-footer-with-a-single-inline-tool-card-that-shows-live-suba|web: Replace the swarm footer with a single inline tool card that shows live…]] · Agent Mode
 - [[Changes/Kimi Code/2026-07-06-2-context-window-changes-in-kimi-code-0-23-0|2 Context Window changes in Kimi Code 0.23.0]] · Context Window
 - [[Changes/Kimi Code/2026-07-06-3-model-support-changes-in-kimi-code-0-23-0|3 Model Support changes in Kimi Code 0.23.0]] · Model Support
-- [[Changes/Kimi Code/2026-07-06-web-add-an-archived-sessions-page-in-settings-to-browse-and-restore-archived-ses|web: Add an Archived sessions page in Settings to browse and restore archived sessions]] · Search and Browsing
+- [[Changes/Kimi Code/2026-07-06-web-add-an-archived-sessions-page-in-settings-to-browse-and-restore-archived-ses|web: Add an Archived sessions page in Settings to browse and restore archived sessions]] · Projects and Workspaces
 - [[Changes/Kimi Code/2026-07-06-4-other-changes-in-kimi-code-0-23-0|4 other changes in Kimi Code 0.23.0]] · Other changes
 <!-- chronolog:end -->
 
@@ -93,7 +95,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

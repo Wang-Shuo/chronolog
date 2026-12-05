@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: e4829e3f941c02eb742cfaf469a0b0d66d45decfada93c3dad0e65152504b41a
+machine_hash: aac9fed1e470a866b55a0884cd73ceff2516b922420f0646cdf6c2c8ca2b627d
 product: descript
 product_name: Descript
 record:
@@ -66,6 +66,8 @@ type: change
 # **Flip**: You can now [flip videos and images vertically…
 
 **Descript** · 2023-06-13 · [[Themes/file-data|Files and Data]] · [Official source](https://feedback.descript.com/changelog/version-66-release) · from [[Releases/Descript/descript-2023-06-13-6487c2cf2398630910585901-ad99a9ee|Version 66 Release]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -92,7 +94,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-in-document-export-there-s-a-field-where-the-user-can-add-the-number-of-seconds|Timecode offset]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-in-document-export-there-s-a-field-where-the-user-can-add-the-number-of-seconds|Timecode offset]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 2807cc89cebe2203e221b8fd5308ccf27512037cd39b712c248ee719d0a48605
+machine_hash: b13606f5e37cf167aab12390e7c23ec341536152109988d8da9fc4eb3d9838d3
 product: devin
 product_name: Devin
 record:
@@ -70,6 +70,8 @@ type: change
 # Simpler Create Automation Menu
 
 **Devin** · 2026-09-21 · [[Themes/automation-scheduling|Automation and Scheduling]] · Launch · [Official source](https://docs.devin.ai/release-notes/2026) · from [[Releases/Devin/devin-2026-09-21-2026-09-21-6d2d4d80|Devin updates — 2026-09-21]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,7 +89,7 @@ type: change
 - [[Changes/Devin/2026-09-21-devin-review-for-bitbucket-data-center|Devin Review for Bitbucket Data Center]] · Developer Workflow
 - [[Changes/Devin/2026-09-21-google-workspace-mcps-through-plugins|Google Workspace MCPs Through Plugins]] · Apps and Integrations
 - [[Changes/Devin/2026-09-21-npx-devin-review-cli-retired|npx devin-review CLI Retired]] · Editor Experience
-- [[Changes/Devin/2026-09-21-shell-command-durations-in-the-worklog|Shell Command Durations in the Worklog]] · Agent Mode
+- [[Changes/Devin/2026-09-21-shell-command-durations-in-the-worklog|Shell Command Durations in the Worklog]] · Developer Workflow
 - [[Changes/Devin/2026-09-21-personal-mcp-servers-are-private|Personal MCP Servers Are Private]] · Apps and Integrations
 - [[Changes/Devin/2026-09-21-file-tree-smart-diffs-and-open-in-editor-in-the-pr-tab|File Tree, Smart Diffs, and Open in Editor in the PR Tab]] · Editor Experience
 - [[Changes/Devin/2026-09-21-azure-devops-improvements|Azure DevOps Improvements]] · Developer Workflow
@@ -107,7 +109,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-change-gain-with-volume-automation|Change gain, with volume automation]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-change-gain-with-volume-automation|Change gain, with volume automation]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

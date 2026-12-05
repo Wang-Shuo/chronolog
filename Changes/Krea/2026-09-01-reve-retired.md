@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: policy
-machine_hash: 71329aea3b4a3818d26cacbcf49bdec5f6d03c32259803fe35f460b2f02b081e
+machine_hash: 0e988670d3953fc00dea12a928cbfa2b2711f69c07767c4b0962f19f795432fa
 product: krea
 product_name: Krea
 record:
@@ -64,6 +64,8 @@ type: change
 # Reve retired
 
 **Krea** · 2026-09-01 · [[Themes/model-support|Model Support]] · Policy · [Official source](https://www.krea.ai/docs/changelog) · from [[Releases/Krea/krea-2026-09-01-2026-09-01-krea-in-chatgpt-reference-to-video-for-minimax-h3-max-453759ff|Krea in ChatGPT, reference-to-video for MiniMax H3 Max, and the Reve retirement]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -75,7 +77,7 @@ type: change
 <!-- chronolog:begin region="context" -->
 ## Also in this release
 
-- [[Changes/Krea/2026-09-01-krea-plugin-for-chatgpt|Krea plugin for ChatGPT]] · Apps and Integrations
+- [[Changes/Krea/2026-09-01-krea-plugin-for-chatgpt|Krea plugin for ChatGPT]] · Account and Access
 - [[Changes/Krea/2026-09-01-reference-to-video-for-minimax-h3-max|Reference-to-video for MiniMax H3 Max]] · Voice and Audio
 - [[Changes/Krea/2026-09-01-minimax-h3-max-launch-pricing-ended|MiniMax H3 Max launch pricing ended]] · Pricing Model
 <!-- chronolog:end -->
@@ -90,7 +92,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

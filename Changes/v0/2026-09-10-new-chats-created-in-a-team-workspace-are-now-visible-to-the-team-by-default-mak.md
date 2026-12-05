@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 12fe49351ba71e9d3afb70844cdbbc139990722fe01b1778b77fc6046f9aff27
+machine_hash: fcc08a7e75f0efc73dfe76e4c844648817751d959d1ef861660de0f32f9c2e13
 product: v0
 product_name: v0
 record:
@@ -66,8 +66,8 @@ record:
   title: Team chats are easier to discover and collaborate on
   type: change
 related_changes:
-- '[[Changes/Devin/2026-09-09-sync-to-teams-from-the-webapp|Sync to Teams from the
-  Webapp]]'
+- '[[Changes/Codex CLI/2026-09-09-6-collaboration-changes-in-rust-v0-154-0|6 Collaboration
+  changes in rust-v0.154.0]]'
 - '[[Changes/Devin/2026-09-09-teams-improvements|Teams Improvements]]'
 - '[[Changes/Dify/2026-09-10-3-collaboration-changes-in-1-17-1|3 Collaboration changes
   in 1.17.1]]'
@@ -82,6 +82,8 @@ type: change
 # Team chats are easier to discover and collaborate on
 
 **v0** · 2026-09-10 · [[Themes/collaboration|Collaboration]] · [Official source](https://v0.app/changelog#2026-09-10) · from [[Releases/v0/v0-2026-09-10-2026-09-10-3c3f563a|Team chats are easier to discover and collaborate on]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -110,13 +112,13 @@ type: change
 ## Nearby in Collaboration
 
 - Earlier: 2026-09-10 · Dify · [[Changes/Dify/2026-09-10-3-collaboration-changes-in-1-17-1|3 Collaboration changes in 1.17.1]]
-- Later: 2026-09-11 · Devin · [[Changes/Devin/2026-09-11-teams-parity-improvements|Teams Parity Improvements]]
+- Later: 2026-09-11 · Lovable · [[Changes/Lovable/2026-09-11-clearer-sharing-settings-for-connections|Clearer sharing settings for connections]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
+- Earliest classified record in the tracked set (unreviewed): 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

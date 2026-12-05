@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 9b1ce86c029914c11af98283ebcc9327b6d2bae3544ff6b1fbe0a11b447c0d79
+machine_hash: e127af0adcc4f321efa9d9afa610923bebdcb7aa86fd1486a1bc2d725844f4a4
 product: codex-cli
 product_name: Codex CLI
 record:
@@ -44,8 +44,7 @@ record:
   title: 2 Context Window changes in rust-v0.52.0
   type: change
 related_changes:
-- '[[Changes/GitHub Copilot CLI/2025-10-24-to-conserve-context-window-space-we-ve-limited-the-list-of-tools-available-to-th|To
-  conserve context window space, we''ve limited the list of tools available…]]'
+- '[[Changes/Cursor/2025-10-29-team-commands|Team Commands]]'
 - '[[Changes/Cursor/2025-10-29-improved-prompt-ui|Improved Prompt UI]]'
 - '[[Changes/Gemini CLI/2025-10-29-pass-whole-extensions-rather-than-just-context-files-by-zbirkenbuel-in-https-git|Pass
   whole extensions rather than just context files]]'
@@ -60,6 +59,8 @@ type: change
 # 2 Context Window changes in rust-v0.52.0
 
 **Codex CLI** · 2025-10-30 · [[Themes/context-window|Context Window]] · Digest · [Official source](https://github.com/openai/codex/releases/tag/rust-v0.52.0) · from [[Releases/Codex CLI/codex-cli-2025-10-30-rust-v0-52-0-github-258584762-83f2b559|0.52.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -98,7 +99,7 @@ Source: https://github.com/openai/codex/releases/tag/rust-v0.52.0
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

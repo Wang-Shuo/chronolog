@@ -8,7 +8,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 6701dfc0bf84bf4159f8af6a330c6467dd00047696980e9dfc1df7dd17c1732e
+machine_hash: ae597eddcbdb11ab2d3b1561868db8dd1dba6823758e1235940149bfc0cc59af
 product: raycast
 product_name: Raycast
 record:
@@ -101,8 +101,8 @@ Source: https://www.raycast.com/changelog/macos/0-67
 <!-- chronolog:begin region="context" -->
 ## Also in this release
 
-- [[Changes/Raycast/2026-07-03-file-search-you-can-now-search-contents-of-text-documents-from-within-file-searc|File Search : You can now search contents of text documents from within File Search…]] · Files and Data
-- [[Changes/Raycast/2026-07-03-file-search-can-now-help-you-find-files-by-their-text-contents|File Search can now help you find files by their text contents]] · Files and Data
+- [[Changes/Raycast/2026-07-03-file-search-you-can-now-search-contents-of-text-documents-from-within-file-searc|File Search : You can now search contents of text documents from within File Search…]] · Interface Experience
+- [[Changes/Raycast/2026-07-03-file-search-can-now-help-you-find-files-by-their-text-contents|File Search can now help you find files by their text contents]] · Interface Experience
 - [[Changes/Raycast/2026-07-03-ui-aligned-date-picker-icon-indicator-treatment-with-other-selects-cf97f3|UI : Aligned date picker icon/indicator treatment with other selects]] · Interface Experience
 - [[Changes/Raycast/2026-07-03-file-search-new-file-search-index-backend-which-should-improve-indexing-and-sear|File Search : New File Search index backend which should improve indexing and search…]] · Reliability and Performance
 - [[Changes/Raycast/2026-07-03-hyper-key-added-secure-input-compatibility-mode-when-enabled-you-can-use-hyper-k|Hyper Key : Added Secure Input Compatibility mode]] · Context Window

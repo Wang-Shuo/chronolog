@@ -1,24 +1,14 @@
 ---
 card_id: devin-2026-10-30-8ad675
 date: '2026-10-30'
-description: 'Devin · 2026-10-30 · Model Support: Threat-model profiles can define
+description: 'Devin · 2026-10-30 · Other changes: Threat-model profiles can define
   tag kinds (for example CVE); scans and connection imports report each finding with
   a value…'
-diffusion:
-  first_in_tracked: '[[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We
-    made more improvements to the ChatGPT model!]]'
-  inference: No adoption, equivalence, or causation claim.
-  lag_days: 1390
-  relation: same-theme-chronology
-  role: later-observed
-  scope: tracked-products-only
-  theme: model-support
-  tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 808c2bb7581e1f33aa013459778e05eb294c26d11e98302bc571897cc1f9d584
+machine_hash: 743a2c22d3580b4ff56cb3ab5b5c3d4171b3970a9357df5b58687f4aff9a26e5
 product: devin
 product_name: Devin
 record:
@@ -44,19 +34,14 @@ record:
   slug: typed-finding-tags
   source_release: devin-2026-10-30-2026-10-30-8c94fa6c
   source_type: devin_changelog
-  theme: model-support
+  theme: uncategorized
+  theme_resolution: semantic-boundary-review-v1
+  theme_review_reason: semantic boundary requires source-context review
   title: Typed Finding Tags
   type: change
-related_changes:
-- '[[Changes/OpenCode/2026-10-29-desktop-preserved-pending-model-labels-only-when-a-queued-prompt-actually-change|Desktop
-  Preserved pending model labels only when a queued prompt actually changes models]]'
-- '[[Changes/Superwhisper/2026-10-29-3-model-support-changes-in-superwhisper-windows-1-6-11|3
-  Model Support changes in Superwhisper Windows 1.6.11]]'
-- '[[Changes/Claude Code/2026-10-30-2-model-support-changes-in-v2-1-314|2 Model Support
-  changes in v2.1.314]]'
 source_release: '[[Releases/Devin/devin-2026-10-30-2026-10-30-8c94fa6c|devin-2026-10-30-2026-10-30-8c94fa6c]]'
 source_type: devin_changelog
-theme: model-support
+theme: uncategorized
 title: Typed Finding Tags
 type: change
 ---
@@ -64,7 +49,7 @@ type: change
 <!-- chronolog:begin region="header" -->
 # Typed Finding Tags
 
-**Devin** · 2026-10-30 · [[Themes/model-support|Model Support]] · Launch · [Official source](https://docs.devin.ai/release-notes/2026) · from [[Releases/Devin/devin-2026-10-30-2026-10-30-8c94fa6c|Devin updates — 2026-10-30]]
+**Devin** · 2026-10-30 · Other changes · Launch · [Official source](https://docs.devin.ai/release-notes/2026) · from [[Releases/Devin/devin-2026-10-30-2026-10-30-8c94fa6c|Devin updates — 2026-10-30]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -95,16 +80,11 @@ type: change
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Model Support
 
-- Earlier: 2026-10-30 · Claude Code · [[Changes/Claude Code/2026-10-30-2-model-support-changes-in-v2-1-314|2 Model Support changes in v2.1.314]]
-- Later: 2026-10-30 · OpenCode · [[Changes/OpenCode/2026-10-30-2-model-support-changes-in-v2-2-3|2 Model Support changes in v2.2.3]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
-## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

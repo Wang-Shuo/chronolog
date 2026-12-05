@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 01316c41f81d4d1f9f701d7bec7c6fa751c2e83f1d1d12b167a3aec27282e26d
+machine_hash: 6d51eccdd4865afcd1e719fd1e262d6e8e71a2b02627df88812c1883cec50ceb
 product: cline
 product_name: Cline
 record:
@@ -57,6 +57,8 @@ type: change
 # Show notification instead of opening sidebar on update
 
 **Cline** · 2026-01-06 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://github.com/cline/cline/releases/tag/v3.47.0) · from [[Releases/Cline/cline-2026-01-06-v3-47-0-github-274645512-af25fb1a|v3.47.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -85,7 +87,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

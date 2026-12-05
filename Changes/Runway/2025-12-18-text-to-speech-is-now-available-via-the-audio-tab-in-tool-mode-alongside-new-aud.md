@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 47bd1397e7b39c9db0faa89332463039713ecce8380c5653188fb252fd91027e
+machine_hash: f2ac86a969d84aeca0e0350efcb8ce96460e5f7faa4a2c18f624d85c2284fcbb
 product: runway
 product_name: Runway
 record:
@@ -70,6 +70,8 @@ type: change
 # New Audio Features
 
 **Runway** · 2025-12-18 · [[Themes/voice|Voice and Audio]] · Launch · [Official source](https://runway.com/changelog) · from [[Releases/Runway/runway-2025-12-18-2025-12-18-new-audio-features-ce913898|New Audio Features]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -92,7 +94,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

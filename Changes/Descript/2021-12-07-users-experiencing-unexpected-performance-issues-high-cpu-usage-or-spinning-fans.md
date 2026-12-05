@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: b55089c109412feb76fb6bfe5b01290b9aed9c714f307fc8a305967b782775cd
+machine_hash: d95b42795f159c6513e5e306c6e7bc72b77aabbdd08b433004d734f3d22623e7
 product: descript
 product_name: Descript
 record:
@@ -64,8 +64,8 @@ related_changes:
 - '[[Changes/Descript/2021-09-21-custom-video-thumbnails|Custom video thumbnails]]'
 - '[[Changes/Synthesia/2021-09-23-you-can-now-preview-the-video-before-clicking-generate|Video
   previews]]'
-- '[[Changes/Synthesia/2021-11-26-you-can-now-embed-synthesia-videos-directly-on-your-website-edits-in-studio-upda|Video
-  embeds]]'
+- '[[Changes/Descript/2021-11-16-pause-screen-recordings-on-macos|Pause screen recordings
+  on macOS]]'
 source_release: '[[Releases/Descript/descript-2021-12-07-6390c9da4a4a0d64fa5648dc-11494d94|descript-2021-12-07-6390c9da4a4a0d64fa5648dc-11494d94]]'
 source_type: canny_changelog
 theme: multimodal
@@ -78,6 +78,8 @@ type: change
 # Users experiencing unexpected performance issues, high CPU usage, or spinning fans…
 
 **Descript** · 2021-12-07 · [[Themes/multimodal|Multimodal Input]] · [Official source](https://feedback.descript.com/changelog/version-28-release) · from [[Releases/Descript/descript-2021-12-07-6390c9da4a4a0d64fa5648dc-11494d94|Version 28 Release]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -89,21 +91,21 @@ type: change
 <!-- chronolog:begin region="context" -->
 ## Also in this release
 
-- [[Changes/Descript/2021-12-07-create-your-own-santa-audiogram-with-his-voice|Create your own Santa Audiogram with his voice]] · Voice and Audio
+- [[Changes/Descript/2021-12-07-create-your-own-santa-audiogram-with-his-voice|Create your own Santa Audiogram with his voice]] · Other changes
 - [[Changes/Descript/2021-12-07-2-other-changes-in-version-28-release|2 other changes in Version 28 Release]] · Other changes
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Multimodal Input
 
-- Earlier: 2021-11-26 · Synthesia · [[Changes/Synthesia/2021-11-26-you-can-now-embed-synthesia-videos-directly-on-your-website-edits-in-studio-upda|Video embeds]]
+- Earlier: 2021-11-16 · Descript · [[Changes/Descript/2021-11-16-pause-screen-recordings-on-macos|Pause screen recordings on macOS]]
 - Later: 2021-12-21 · Descript · [[Changes/Descript/2021-12-21-automatically-assign-multicam-early-access-feature|Automatically assign multicam (early access feature)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

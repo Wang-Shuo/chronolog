@@ -1,24 +1,23 @@
 ---
 card_id: heygen-2026-10-14-1d7a65
 date: '2026-10-14'
-description: 'HeyGen · 2026-10-14 · Voice and Audio: HeyGen Voice is our new voice
-  model, and the first built to adapt to video. It ranks first on Artificial Analysis’
-  voice…'
+description: 'HeyGen · 2026-10-14 · Model Support: HeyGen Voice is our new voice model,
+  and the first built to adapt to video. It ranks first on Artificial Analysis’ voice…'
 diffusion:
-  first_in_tracked: '[[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support
-    for Inline Notes]]'
+  first_in_tracked: '[[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We
+    made more improvements to the ChatGPT model!]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 3019
+  lag_days: 1374
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
-  theme: voice
+  theme: model-support
   tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: affdbd520656a5e634464d349b8412334b43300741d2e9972face6b544a383da
+machine_hash: c167082b12df3de4dcc65d89120cc53933fb20880551ea5f7462f7ecab720785
 product: heygen
 product_name: HeyGen
 record:
@@ -46,28 +45,20 @@ record:
   slug: heygen-voice-is-our-new-voice-model-and-the-first-built-to-adapt-to-video-it-ran
   source_release: heygen-2026-10-14-https-heygen-noticeable-news-publications-introducing-heygen-voi-45e0f458
   source_type: heygen_changelog
-  theme: voice
-  theme_matches:
-  - matched_terms:
-    - voice
-    score: 110
-    theme: voice
-  - matched_terms:
-    - model
-    score: 50
-    theme: model-support
+  theme: model-support
+  theme_resolution: semantic-boundary-review-v1
   title: HeyGen Voice is our new voice model, and the first built to adapt to video
   type: change
 related_changes:
-- '[[Changes/HeyGen/2026-10-13-improve-voice-language-and-accent|Improve Voice: Language
-  and accent]]'
-- '[[Changes/Claude Code/2026-10-14-claude-tag-added-support-for-slack-voice-clips-in-claude-in-slack-claude-reads-s|Claude
-  Tag Added support for Slack voice clips in Claude in Slack]]'
-- '[[Changes/HeyGen/2026-10-14-create-your-voice-from-a-short-recording|Create your
-  voice from a short recording]]'
+- '[[Changes/Claude Code/2026-10-14-2-model-support-changes-in-v2-1-299|2 Model Support
+  changes in v2.1.299]]'
+- '[[Changes/Claude Code/2026-10-14-improved-the-note-claude-3-models-get-about-an-mentioned-pdf-so-they-less-often|Improved
+  the note Claude 3 models get about an @-mentioned PDF, so they less often…]]'
+- '[[Changes/GitHub Copilot CLI/2026-10-14-add-support-for-gemini-4-argon|Add support
+  for Gemini 4 Argon]]'
 source_release: '[[Releases/HeyGen/heygen-2026-10-14-https-heygen-noticeable-news-publications-introducing-heygen-voi-45e0f458|heygen-2026-10-14-https-heygen-noticeable-news-publications-introducing-heygen-voi-45e0f458]]'
 source_type: heygen_changelog
-theme: voice
+theme: model-support
 title: HeyGen Voice is our new voice model, and the first built to adapt to video
 type: change
 ---
@@ -75,7 +66,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # HeyGen Voice is our new voice model, and the first built to adapt to video
 
-**HeyGen** · 2026-10-14 · [[Themes/voice|Voice and Audio]] · [Official source](https://heygen.noticeable.news/publications/introducing-heygen-voice) · from [[Releases/HeyGen/heygen-2026-10-14-https-heygen-noticeable-news-publications-introducing-heygen-voi-45e0f458|Introducing HeyGen Voice]]
+**HeyGen** · 2026-10-14 · [[Themes/model-support|Model Support]] · [Official source](https://heygen.noticeable.news/publications/introducing-heygen-voice) · from [[Releases/HeyGen/heygen-2026-10-14-https-heygen-noticeable-news-publications-introducing-heygen-voi-45e0f458|Introducing HeyGen Voice]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -97,16 +90,16 @@ type: change
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Voice and Audio
+## Nearby in Model Support
 
-- Earlier: 2026-10-14 · Claude Code · [[Changes/Claude Code/2026-10-14-claude-tag-added-support-for-slack-voice-clips-in-claude-in-slack-claude-reads-s|Claude Tag Added support for Slack voice clips in Claude in Slack]]
-- Later: 2026-10-14 · Open WebUI · [[Changes/Open WebUI/2026-10-14-voice-on-android-chrome-voice-calls-and-dictation-on-android-chrome-no-longer-go|📱 Voice on Android Chrome. Voice calls and dictation on Android Chrome no longer…]]
+- Earlier: 2026-10-14 · GitHub Copilot CLI · [[Changes/GitHub Copilot CLI/2026-10-14-add-support-for-gemini-4-argon|Add support for Gemini 4 Argon]]
+- Later: 2026-10-14 · Ollama · [[Changes/Ollama/2026-10-14-decision-models-are-now-available-on-cloud-use-clef-cloud-and-clef-flash-cloud-t|Decision models are now available on cloud]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

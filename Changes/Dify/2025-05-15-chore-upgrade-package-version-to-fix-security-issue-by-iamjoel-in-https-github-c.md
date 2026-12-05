@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: c36fa5cd6fe4b56c54424fc7b7b910e69c1dba0f0aa23fcee9a9721bc76b8179
+machine_hash: 393ed29a36661bf8dbab5f62ca2d60b98336d3f4063d27a6586260c51d76b88b
 product: dify
 product_name: Dify
 record:
@@ -60,6 +60,8 @@ type: change
 # chore: upgrade package version to fix security issue
 
 **Dify** · 2025-05-15 · [[Themes/safety-privacy|Safety and Privacy]] · [Official source](https://github.com/langgenius/dify/releases/tag/1.4.0) · from [[Releases/Dify/dify-2025-05-15-1-4-0-github-218877198-a895b1ee|v1.4.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -94,7 +96,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: expansion
-machine_hash: 3ae4ebd1498981ee6696c1e1b05991fc75358ea7dbdb3aa719c97da3c3527622
+machine_hash: 617412e58e94b78f0df5029323841544d86f94d1f094a29b5b22bc046db18204
 product: chatgpt
 product_name: ChatGPT
 record:
@@ -60,6 +60,8 @@ type: change
 # GitHub connector for deep research
 
 **ChatGPT** · 2025-05-15 · [[Themes/apps-integrations|Apps and Integrations]] · Expansion · [Official source](https://help.openai.com/en/articles/6825453-chatgpt-release-notes#github-connector-for-deep-research) · from [[Releases/ChatGPT/chatgpt-2025-05-15-github-connector-for-deep-research-0808a124|GitHub connector for deep research]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -82,7 +84,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

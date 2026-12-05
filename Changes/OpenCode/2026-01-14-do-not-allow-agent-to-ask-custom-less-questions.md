@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: launch
-machine_hash: 9233e36d3be45a4e24e8b720705c0f6fae27f4faf27d1be0d143e28d1d09d5aa
+machine_hash: 09f5793d655e6d2a4ca6cafd1ae29d61db663e26a073d326af36a2314e7ebfc9
 product: opencode
 product_name: OpenCode
 record:
@@ -39,6 +39,12 @@ record:
   source_release: opencode-2026-01-14-v1-1-19-fb9c869d
   source_type: opencode_changelog
   theme: agent-mode
+  theme_review:
+    rationale: The restriction changes what questions an agent may ask during execution.
+    reviewed_on: '2026-11-10'
+    reviewer: Codex · archived-evidence semantic review
+    source_sha256: a99eab5ab87058f753641412cf5ef7788a808ce215b9aeb4101bcd9f617772ef
+    theme: agent-mode
   title: Do not allow agent to ask custom-less questions
   type: change
 related_changes:
@@ -59,6 +65,8 @@ type: change
 # Do not allow agent to ask custom-less questions
 
 **OpenCode** · 2026-01-14 · [[Themes/agent-mode|Agent Mode]] · Launch · [Official source](https://opencode.ai/changelog/v1.1.19) · from [[Releases/OpenCode/opencode-2026-01-14-v1-1-19-fb9c869d|v1.1.19]]
+
+Theme classification reviewed: 2026-11-10 · Codex · archived-evidence semantic review. This is not a capability launch-date review.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -74,9 +82,9 @@ type: change
 - [[Changes/OpenCode/2026-01-14-3-apps-and-integrations-changes-in-v1-1-19|3 Apps and Integrations changes in v1.1.19]] · Apps and Integrations
 - [[Changes/OpenCode/2026-01-14-2-mobile-and-desktop-changes-in-v1-1-19|2 Mobile and Desktop changes in v1.1.19]] · Mobile and Desktop
 - [[Changes/OpenCode/2026-01-14-terminal-tweak-external-directory-permission-rendering-in-tui|Terminal Tweak external directory permission rendering in TUI]] · Safety and Privacy
-- [[Changes/OpenCode/2026-01-14-3-agent-mode-changes-in-v1-1-19|3 Agent Mode changes in v1.1.19]] · Agent Mode
 - [[Changes/OpenCode/2026-01-14-2-model-support-changes-in-v1-1-19|2 Model Support changes in v1.1.19]] · Model Support
 - [[Changes/OpenCode/2026-01-14-2-other-changes-in-v1-1-19|2 other changes in v1.1.19]] · Other changes
+- [[Changes/OpenCode/2026-01-14-3-agent-mode-changes-in-v1-1-19|3 other changes in v1.1.19]] · Other changes
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
@@ -89,7 +97,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

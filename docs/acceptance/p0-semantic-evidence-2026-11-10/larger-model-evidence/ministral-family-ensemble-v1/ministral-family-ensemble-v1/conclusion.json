@@ -1,0 +1,40 @@
+{
+  "experiment_finished": true,
+  "all_source_bound_components_complete": true,
+  "weight_grid_frozen_before_new_model_quality_result": true,
+  "ministral_weights": [
+    0,
+    0.25,
+    0.5,
+    0.75,
+    1
+  ],
+  "validation_correct": [
+    96,
+    91,
+    90,
+    78,
+    68
+  ],
+  "selected_ministral_weight": 0,
+  "best_equals_unchanged_baseline": true,
+  "strict_expansion_gate_passed": false,
+  "new_candidate_materialized": false,
+  "old90_run_or_new_component_computed": false,
+  "candidate_installed": false,
+  "new_independent_samples_selected": false,
+  "old_labels_changed": false,
+  "best_old_development_unchanged": {
+    "correct": 74,
+    "total": 90
+  },
+  "best_grouped_development_unchanged": {
+    "correct": 96,
+    "total": 133
+  },
+  "original_frozen_result_unchanged": {
+    "correct": 28,
+    "total": 90
+  },
+  "decision": "No new mixture improves grouped development. Retain the existing baseline and all failed or lower-quality experiments; do not expand or install."
+}

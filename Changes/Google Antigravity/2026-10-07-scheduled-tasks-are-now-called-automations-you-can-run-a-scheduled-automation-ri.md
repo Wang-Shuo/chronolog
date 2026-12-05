@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: change
-machine_hash: d5341a14f3797ab24c4e129ee29a3bab0c9381f301f3b09f40de493da710d7f6
+machine_hash: 1514a3fe77f40f24113f34e742b7129f1f81e0f77f92c6842588efa43df32c24
 product: google-antigravity
 product_name: Google Antigravity
 record:
@@ -76,6 +76,8 @@ type: change
 # Scheduled Tasks are now called Automations
 
 **Google Antigravity** · 2026-10-07 · [[Themes/automation-scheduling|Automation and Scheduling]] · [Official source](https://antigravity.google/releases?tab=hub&version=2.21.1) · from [[Releases/Google Antigravity/google-antigravity-2026-10-07-rel-hub-2-21-1-b2504405|HUB v2.21.1 — Advanced Search, Automations, and grouped agent actions]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -106,7 +108,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-change-gain-with-volume-automation|Change gain, with volume automation]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-change-gain-with-volume-automation|Change gain, with volume automation]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

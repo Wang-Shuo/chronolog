@@ -1,0 +1,68 @@
+[
+  {
+    "index": 165,
+    "proposed_theme": "agent-mode",
+    "status": "clear",
+    "reason": "Agent becomes the default working mode, changing how the product performs tasks; the unified interface supports that mode change."
+  },
+  {
+    "index": 166,
+    "proposed_theme": "model-support",
+    "status": "clear",
+    "reason": "The named GLM model release is described through its cybersecurity benchmark capability, not a new product security boundary."
+  },
+  {
+    "index": 167,
+    "proposed_theme": "developer-workflow",
+    "status": "needs-independent-adjudication",
+    "reason": "The changed text is a runtime tool description rather than clearly external documentation, so a prompt/tooling change versus a non-event documentation clarification needs adjudication."
+  },
+  {
+    "index": 168,
+    "proposed_theme": "enterprise-admin",
+    "status": "clear",
+    "reason": "Administrators can centrally set the initial model default for organization members."
+  },
+  {
+    "index": 169,
+    "proposed_theme": "skip",
+    "status": "clear",
+    "reason": "The excerpt describes the organization of release-note pages and PR/commit records, not product behavior."
+  },
+  {
+    "index": 170,
+    "proposed_theme": "interface-experience",
+    "status": "clear",
+    "reason": "Wrapped terminal links remain clickable; authentication is the link destination, not the changed mechanism."
+  },
+  {
+    "index": 171,
+    "proposed_theme": "pricing-model",
+    "status": "clear",
+    "reason": "Client-side cost estimation for cached usage changes; this does not assert a change to billed prices."
+  },
+  {
+    "index": 172,
+    "proposed_theme": "voice",
+    "status": "clear",
+    "reason": "The recording workflow supports microphone driver selection; Windows specifies where the audio behavior is available."
+  },
+  {
+    "index": 173,
+    "proposed_theme": "video-generation",
+    "status": "clear",
+    "reason": "Video-to-video generation gains a reference-image restyling capability with already-available models."
+  },
+  {
+    "index": 174,
+    "proposed_theme": "enterprise-admin",
+    "status": "clear",
+    "reason": "Administrators gain a separate role permission for consumption visibility without billing-write authority."
+  },
+  {
+    "index": 175,
+    "proposed_theme": "apps-integrations",
+    "status": "clear",
+    "reason": "MCP tool-response interoperability expands to embedded resource content."
+  }
+]

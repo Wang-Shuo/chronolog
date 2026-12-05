@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 7fa69dcdb4ffdeaeb6c87f0cfb63969e38086905570fc80485ebbba5ab391ec4
+machine_hash: 6b3823c7e6296d3003f2df4b0c04c1144a6654b1b6764e93dd0187859c37f007
 product: suno
 product_name: Suno
 record:
@@ -67,6 +67,8 @@ type: change
 # Introducing Speech (beta)
 
 **Suno** · 2026-10-01 · [[Themes/model-support|Model Support]] · Launch · [Official source](https://suno.com/release-notes/introducing-speech-beta) · from [[Releases/Suno/suno-2026-10-01-e-introducing-speech-beta-478b87ad|Introducing Speech (beta)]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -91,7 +93,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

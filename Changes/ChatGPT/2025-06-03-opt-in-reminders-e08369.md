@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: a0579f4d09e2696e0764ac99586e8ba33fb8be853d973a7a23234d5ac8074975
+machine_hash: 8438752e1e747a27c167bb676f092ff7fb1f64db1e4df396a3486353a935eacd
 product: chatgpt
 product_name: ChatGPT
 record:
@@ -51,8 +51,8 @@ record:
   title: Opt‑in reminders
   type: change
 related_changes:
-- '[[Changes/LM Studio/2025-05-23-add-offload-kv-cache-to-gpu-memory-option-to-model-load-options-and-gpu-settings|Add
-  "Offload KV Cache to GPU Memory" option to model load options and GPU settings]]'
+- '[[Changes/ChatGPT/2025-05-08-enhanced-memory-rolling-out-to-all-plus-and-pro-users-including-the-eu-the-new-m|Enhanced
+  memory rolling out to all Plus and Pro users (including the EU)]]'
 - '[[Changes/Open WebUI/2025-05-26-2-memory-and-personalization-changes-in-v0-6-11|2
   Memory and Personalization changes in v0.6.11]]'
 - "[[Changes/Open WebUI/2025-05-29-refined-memory-error-handling-enhanced-stability-during-memory-related-operation|\U0001F9E0
@@ -68,6 +68,8 @@ type: change
 # Opt‑in reminders
 
 **ChatGPT** · 2025-06-03 · [[Themes/memory|Memory and Personalization]] · Launch · [Official source](https://help.openai.com/en/articles/6825453-chatgpt-release-notes#memory-is-now-more-comprehensive-for-free-users) · from [[Releases/ChatGPT/chatgpt-2025-06-03-memory-is-now-more-comprehensive-for-free-users-32de8dd3|Memory is now more comprehensive for Free users]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -96,7 +98,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-20 · ChatGPT · [[Changes/ChatGPT/2023-07-20-we-re-starting-to-roll-out-custom-instructions-giving-you-more-control-over-chat-37833c|Custom instructions are rolling out in beta]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-20 · ChatGPT · [[Changes/ChatGPT/2023-07-20-we-re-starting-to-roll-out-custom-instructions-giving-you-more-control-over-chat-37833c|Custom instructions are rolling out in beta]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

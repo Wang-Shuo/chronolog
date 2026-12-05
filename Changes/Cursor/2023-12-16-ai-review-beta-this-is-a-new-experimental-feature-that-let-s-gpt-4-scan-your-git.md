@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: d6f2e0cd10873ec6fbd69d1956ccdd10535ee327c6feeeb62717c91c854fb50e
+machine_hash: 9783bfd063dd3ffe8d35345144de09cf1b5b19884257a8b925b498b8c9a54c11
 product: cursor
 product_name: Cursor
 record:
@@ -74,6 +74,8 @@ type: change
 # AI Review (beta)
 
 **Cursor** · 2023-12-16 · [[Themes/model-support|Model Support]] · [Official source](https://cursor.com/changelog/0-20-0) · from [[Releases/Cursor/cursor-2023-12-16-0-20-0-https-cursor-com-changelog-0-20-0-fecb080e|Copilot++, @ previews, AI Review]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -100,7 +102,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

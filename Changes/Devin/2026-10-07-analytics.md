@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 31fecf983cc40f66bbbe94ddb45fd1aa995b3d01ae0ce1885f3e163c9ecde2ec
+machine_hash: 49eed63c5bf67d00fb4774021d946258fae8596da9fa4fae7c764963391a6951
 product: devin
 product_name: Devin
 record:
@@ -74,6 +74,8 @@ type: change
 # Analytics
 
 **Devin** · 2026-10-07 · [[Themes/editor-experience|Editor Experience]] · Launch · [Official source](https://docs.devin.ai/release-notes/2026) · from [[Releases/Devin/devin-2026-10-07-2026-10-07-b6b5dd50|Devin updates — 2026-10-07]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -92,7 +94,7 @@ type: change
 - [[Changes/Devin/2026-10-07-settings-dialogs-use-the-updated-form-styling|Settings Dialogs Use the Updated Form Styling]] · Automation and Scheduling
 - [[Changes/Devin/2026-10-07-private-key-strings-are-redacted-more-aggressively|Private Key Strings Are Redacted More Aggressively]] · Developer Workflow
 - [[Changes/Devin/2026-10-07-devin-review-permissions|Devin Review Permissions]] · Safety and Privacy
-- [[Changes/Devin/2026-10-07-microsoft-teams|Microsoft Teams]] · Collaboration
+- [[Changes/Devin/2026-10-07-microsoft-teams|Microsoft Teams]] · Interface Experience
 - [[Changes/Devin/2026-10-07-notification-inbox|Notification Inbox]] · Interface Experience
 - [[Changes/Devin/2026-10-07-preview-chips-are-links|Preview Chips Are Links]] · Editor Experience
 - [[Changes/Devin/2026-10-07-slack|Slack]] · Files and Data
@@ -110,7 +112,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

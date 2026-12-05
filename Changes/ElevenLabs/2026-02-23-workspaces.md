@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: acb819a707b3c1fc18d1fd72cc0519b19230f4e1a5277bc2c7fc7f42a2abb7d7
+machine_hash: 2aefb0c9a521a11f86a1bf92a8b34fc23fcde82de43e34d85c99b8b0269f8f04
 product: elevenlabs
 product_name: ElevenLabs
 record:
@@ -68,6 +68,8 @@ type: change
 # Workspaces
 
 **ElevenLabs** · 2026-02-23 · [[Themes/safety-privacy|Safety and Privacy]] · Launch · [Official source](https://elevenlabs.io/docs/changelog/2026/2/23) · from [[Releases/ElevenLabs/elevenlabs-2026-02-23-2026-02-23-19067983|ElevenLabs updates — 2026-02-23]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -81,13 +83,12 @@ type: change
 
 - [[Changes/ElevenLabs/2026-02-23-javascript-sdk|JavaScript SDK]] · Voice and Audio
 - [[Changes/ElevenLabs/2026-02-23-text-to-voice|Text to Voice]] · Voice and Audio
-- [[Changes/ElevenLabs/2026-02-23-sdk-releases|SDK Releases]] · Apps and Integrations
 - [[Changes/ElevenLabs/2026-02-23-python-sdk|Python SDK]] · Apps and Integrations
 - [[Changes/ElevenLabs/2026-02-23-elevenagents|ElevenAgents]] · Agent Mode
 - [[Changes/ElevenLabs/2026-02-23-music|Music]] · Collaboration
 - [[Changes/ElevenLabs/2026-02-23-removed-endpoints|Removed Endpoints]] · Voice and Audio
 - [[Changes/ElevenLabs/2026-02-23-voices|Voices]] · Voice and Audio
-- [[Changes/ElevenLabs/2026-02-23-elevenagents-f6efef|ElevenAgents]] · Account and Access
+- [[Changes/ElevenLabs/2026-02-23-elevenagents-f6efef|ElevenAgents]] · Model Support
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
@@ -100,7 +101,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

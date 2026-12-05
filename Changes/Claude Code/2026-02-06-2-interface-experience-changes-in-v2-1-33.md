@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 5e19249d7017e0707d4245f9a7f89a1e3e69a56f747ca0219607bdd53d2e0e6b
+machine_hash: 566d50bf589102a00e72ad4b0e4e15c752f45f0359b2049bf0980c5e69c5f50c
 product: claude-code
 product_name: Claude Code
 record:
@@ -62,6 +62,8 @@ type: change
 # 2 Interface Experience changes in v2.1.33
 
 **Claude Code** · 2026-02-06 · [[Themes/interface-experience|Interface Experience]] · Digest · [Official source](https://github.com/anthropics/claude-code/releases/tag/v2.1.33) · from [[Releases/Claude Code/claude-code-2026-02-06-v2-1-33-github-283581096-0f5b01a0|v2.1.33]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -88,13 +90,13 @@ Source: https://github.com/anthropics/claude-code/releases/tag/v2.1.33
 ## Nearby in Interface Experience
 
 - Earlier: 2026-02-05 · OpenCode · [[Changes/OpenCode/2026-02-05-desktop-safety-triangle-for-sidebar-hover-to-prevent-menu-from-closing|Desktop Safety triangle for sidebar hover to prevent menu from closing]]
-- Later: 2026-02-06 · Raycast · [[Changes/Raycast/2026-02-06-run-added-shell-selection-cmd-powershell-etc-when-creating-or-editing-custom-run|Run : Added shell selection (CMD, PowerShell, etc.) when creating or editing custom…]]
+- Later: 2026-02-06 · Devin · [[Changes/Devin/2026-02-06-enterprise-organization-selection|Enterprise Organization Selection]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

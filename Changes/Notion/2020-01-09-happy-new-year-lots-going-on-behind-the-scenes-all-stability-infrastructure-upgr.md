@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 5b4e89727e003f2b96d54535ae72a5af5de5b902d281357a91c9dd43ba0e198f
+machine_hash: 80390ea2595e67d2709b229f8bdc8659f0c5ac70d77138a6c861cf25c1606874
 product: notion
 product_name: Notion
 record:
@@ -62,6 +62,8 @@ type: change
 # January 9, 2020
 
 **Notion** · 2020-01-09 · [[Themes/reliability-performance|Reliability and Performance]] · [Official source](https://www.notion.com/releases/2020-01-09) · from [[Releases/Notion/notion-2020-01-09-https-www-notion-com-releases-2020-01-09-60685057|January 9, 2020]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,7 +88,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

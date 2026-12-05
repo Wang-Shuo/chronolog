@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 4e6e0ebffa0a8638a6e5488c0b1ed60d7045ce33826d3afec5a9fa84e4b37544
+machine_hash: 0556dc687a576ed08296e1d84e2b969c3629ef4a115f0d52071143433bf28b85
 product: opencode
 product_name: OpenCode
 record:
@@ -57,6 +57,8 @@ type: change
 # Desktop Remove the extra titlebar inset in fullscreen on macOS
 
 **OpenCode** · 2026-07-27 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://opencode.ai/changelog/v1.18.7) · from [[Releases/OpenCode/opencode-2026-07-27-v1-18-7-dcadc029|v1.18.7 + 1]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -84,7 +86,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -2,8 +2,8 @@
 changes_count: 1
 date: '2026-10-30'
 description: 'ChatGPT release Account switching on iOS and Android on 2026-10-30:
-  1 tracked change across Memory and Personalization'
-machine_hash: 10d01c3af035a646e3e28e3778930f8f1faf476215760c88848948c4a6550fd7
+  1 tracked change across Account and Access'
+machine_hash: c4b68ad3f648c77fc7a12a6f532d2391fd46b51d8bb21364d88a9926b2a30b6d
 product: chatgpt
 product_name: ChatGPT
 record:
@@ -47,5 +47,5 @@ Tracked 1 card from 1 candidate line.
 
 ## Change Cards
 <!-- chronolog:begin region="cards" -->
-- [[Changes/ChatGPT/2026-10-30-account-switching-is-rolling-out-to-the-chatgpt-ios-and-android-apps-you-can-sta|Account switching on iOS and Android]] · Memory and Personalization
+- [[Changes/ChatGPT/2026-10-30-account-switching-is-rolling-out-to-the-chatgpt-ios-and-android-apps-you-can-sta|Account switching on iOS and Android]] · Account and Access
 <!-- chronolog:end -->

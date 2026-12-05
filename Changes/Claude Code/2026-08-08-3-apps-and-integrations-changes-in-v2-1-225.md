@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 3e31b7d8c14dd1409860338c1896410dd2f15081cf5ae2e97b96f2d29bbc225f
+machine_hash: 978afd0c06d02a858a04b0e522b77f36782dd68d1031afdb712efa66a9e21d4e
 product: claude-code
 product_name: Claude Code
 record:
@@ -50,11 +50,11 @@ record:
   title: 3 Apps and Integrations changes in v2.1.225
   type: change
 related_changes:
+- '[[Changes/Devin/2026-08-07-request-channel-access-from-slack|Request Channel Access
+  from Slack]]'
 - '[[Changes/Devin/2026-08-07-mcp-connection-improvements|MCP Connection Improvements]]'
 - '[[Changes/Google Antigravity/2026-08-07-2-apps-and-integrations-changes-in-hub-v2-6-0-faster-long-conversations|2
   Apps and Integrations changes in HUB v2.6.0 — Faster long conversations…]]'
-- '[[Changes/Google Antigravity/2026-08-07-faster-long-conversations-more-reliable-hooks-and-subagents|Faster
-  long conversations, more reliable hooks and subagents]]'
 source_release: '[[Releases/Claude Code/claude-code-2026-08-08-v2-1-225-github-367046190-ccb40049|claude-code-2026-08-08-v2-1-225-github-367046190-ccb40049]]'
 source_type: github_releases
 theme: apps-integrations
@@ -66,6 +66,8 @@ type: change
 # 3 Apps and Integrations changes in v2.1.225
 
 **Claude Code** · 2026-08-08 · [[Themes/apps-integrations|Apps and Integrations]] · Digest · [Official source](https://github.com/anthropics/claude-code/releases/tag/v2.1.225) · from [[Releases/Claude Code/claude-code-2026-08-08-v2-1-225-github-367046190-ccb40049|v2.1.225]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -91,14 +93,14 @@ Source: https://github.com/anthropics/claude-code/releases/tag/v2.1.225
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Apps and Integrations
 
-- Earlier: 2026-08-07 · Google Antigravity · [[Changes/Google Antigravity/2026-08-07-faster-long-conversations-more-reliable-hooks-and-subagents|Faster long conversations, more reliable hooks and subagents]]
+- Earlier: 2026-08-07 · Google Antigravity · [[Changes/Google Antigravity/2026-08-07-2-apps-and-integrations-changes-in-hub-v2-6-0-faster-long-conversations|2 Apps and Integrations changes in HUB v2.6.0 — Faster long conversations…]]
 - Later: 2026-08-09 · Cline · [[Changes/Cline/2026-08-09-2-apps-and-integrations-changes-in-v4-1-7|2 Apps and Integrations changes in v4.1.7]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

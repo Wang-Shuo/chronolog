@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: a131b5175dcd29b58ccd0eaac52fe0d48bf4227fac506d378813ed436f5c7c90
+machine_hash: d0f7a58040d36d819b4ea584e773082bd598169840332a4e6627fae30ee1a80b
 product: descript
 product_name: Descript
 record:
@@ -65,6 +65,8 @@ type: change
 # Hold Shift to add Speaker Label to just one paragraph
 
 **Descript** · 2019-10-14 · [[Themes/editor-experience|Editor Experience]] · [Official source](https://feedback.descript.com/changelog/hold-shift-to-add-speaker-label-to-just-one-paragraph) · from [[Releases/Descript/descript-2019-10-14-5da4d8438c836d0d2ef86609-cbd6c35f|Hold Shift to add Speaker Label to just one paragraph]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -89,7 +91,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

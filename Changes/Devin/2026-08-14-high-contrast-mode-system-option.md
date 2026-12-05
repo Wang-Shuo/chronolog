@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 219579e7430e2af18a1f68f73d2216d2e50cd29fa2e5343cf194fe651f42712f
+machine_hash: 86984fe4c6c49851dda1c9a7a85a4d3838a3dcf8f1b189202f621e8890f52f7d
 product: devin
 product_name: Devin
 record:
@@ -62,6 +62,8 @@ type: change
 # High Contrast Mode: System Option
 
 **Devin** · 2026-08-14 · [[Themes/accessibility-localization|Accessibility and Localization]] · Launch · [Official source](https://docs.devin.ai/release-notes/2026) · from [[Releases/Devin/devin-2026-08-14-2026-08-14-e5550355|Devin updates — 2026-08-14]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -95,7 +97,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-11-19 · Raycast · [[Changes/Raycast/2020-11-19-improved-searching-for-localized-application-and-preference-names|Improved searching for localized application and preference names]]
+- Earliest classified record in the tracked set (unreviewed): 2020-11-19 · Raycast · [[Changes/Raycast/2020-11-19-improved-searching-for-localized-application-and-preference-names|Improved searching for localized application and preference names]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

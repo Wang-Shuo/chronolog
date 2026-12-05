@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 35f790f185c935be70680a58a5ed9671e18287ea89a8cfa78acbbb7f30fb037e
+machine_hash: bb88b28f07a9272651ae83f4c5cc74374637668888ee38118831c079e77dfdbf
 product: synthesia
 product_name: Synthesia
 record:
@@ -74,6 +74,8 @@ type: change
 # Early access: Gemini Omni Flash live in Synthesia
 
 **Synthesia** · 2026-06-30 · [[Themes/video-generation|Video Generation]] · [Official source](https://www.synthesia.io/updates/gemini-omni-in-public-preview) · from [[Releases/Synthesia/synthesia-2026-06-30-https-www-synthesia-io-updates-gemini-omni-in-public-preview-a0f6eee9|Early access: Gemini Omni Flash live in Synthesia]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -96,7 +98,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-10-21 · Descript · [[Changes/Descript/2020-10-21-descript-now-supports-additional-video-editing-features-to-help-you-create-profe|Descript now supports additional video editing features to help you create…]]
+- Earliest classified record in the tracked set (unreviewed): 2020-10-21 · Descript · [[Changes/Descript/2020-10-21-descript-now-supports-additional-video-editing-features-to-help-you-create-profe|Descript now supports additional video editing features to help you create…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

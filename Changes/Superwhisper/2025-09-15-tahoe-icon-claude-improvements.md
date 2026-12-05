@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 32f94fc08018d97fa3b4a43a47f6fdef0e4df76c95eb31e69f3828c47771bfcf
+machine_hash: f0de043d3056c26faa2fff854587f9871a8d81e4f505c1338c084ae2af63ca3a
 product: superwhisper
 product_name: Superwhisper
 record:
@@ -43,11 +43,12 @@ record:
   title: Tahoe Icon & Claude Improvements
   type: change
 related_changes:
+- '[[Changes/Cline/2025-09-11-deep-planning-improvements-optimized-prompts-for-windows-powershell-environments|Deep
+  Planning Improvements]]'
 - '[[Changes/Raycast/2025-09-12-you-can-now-use-raycast-with-new-liquid-glass-design-on-ios-26|Use
   Raycast with new Liquid Glass design on iOS 26]]'
 - '[[Changes/Raycast/2025-09-12-misc-updated-design-and-support-for-ios-26|Misc: Updated
   design and support for iOS 26]]'
-- '[[Changes/Raycast/2025-09-15-macos-tahoe-ready|macOS Tahoe Ready]]'
 source_release: '[[Releases/Superwhisper/superwhisper-2025-09-15-macos-2-4-1-1f20e7cd|superwhisper-2025-09-15-macos-2-4-1-1f20e7cd]]'
 source_type: superwhisper_changelog
 theme: mobile-desktop
@@ -59,6 +60,8 @@ type: change
 # Tahoe Icon & Claude Improvements
 
 **Superwhisper** · 2025-09-15 · [[Themes/mobile-desktop|Mobile and Desktop]] · Launch · [Official source](https://superwhisper.com/changelog?platform=macos) · from [[Releases/Superwhisper/superwhisper-2025-09-15-macos-2-4-1-1f20e7cd|Superwhisper macOS 2.4.1]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -78,14 +81,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Mobile and Desktop
 
-- Earlier: 2025-09-15 · Raycast · [[Changes/Raycast/2025-09-15-macos-tahoe-ready|macOS Tahoe Ready]]
+- Earlier: 2025-09-12 · Raycast · [[Changes/Raycast/2025-09-12-misc-updated-design-and-support-for-ios-26|Misc: Updated design and support for iOS 26]]
 - Later: 2025-09-17 · ChatGPT · [[Changes/ChatGPT/2025-09-17-the-thinking-time-toggle-is-live-today-on-chatgpt-com-settings-you-choose-on-the|The thinking-time toggle is live today on chatgpt.com]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

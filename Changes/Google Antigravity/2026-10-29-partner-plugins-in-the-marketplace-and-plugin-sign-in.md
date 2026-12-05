@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 9ab7fd8bfa2cdea2df6a03376f6dc0ca22c06d11fe6227246e881a3f81d1a97c
+machine_hash: f3053f3c4df9581e47303b5a9e2558e3d27e5f0b31b3710f8befe133543175bd
 product: google-antigravity
 product_name: Google Antigravity
 record:
@@ -57,8 +57,8 @@ record:
   title: Partner plugins in the Marketplace and plugin sign-in
   type: change
 related_changes:
-- '[[Changes/Suno/2026-10-28-connect-suno-to-claude-chatgpt-claude-code-and-other-mcp-clients-then-create-mus|Connect
-  Suno to Claude, ChatGPT, Claude Code and other MCP clients, then create…]]'
+- '[[Changes/Superwhisper/2026-10-28-muffle-now-works-alongside-finetune-and-soundsource-and-steps-aside-for-backgrou|Muffle
+  now works alongside FineTune and SoundSource, and steps aside for Background Music]]'
 - '[[Changes/Codex CLI/2026-10-29-22-apps-and-integrations-changes-in-rust-v0-166-0|22
   Apps and Integrations changes in rust-v0.166.0]]'
 - '[[Changes/Google Antigravity/2026-10-29-2-apps-and-integrations-changes-in-hub-v2-28-2-partner-plugins|2
@@ -74,6 +74,8 @@ type: change
 # Partner plugins in the Marketplace and plugin sign-in
 
 **Google Antigravity** · 2026-10-29 · [[Themes/apps-integrations|Apps and Integrations]] · Launch · [Official source](https://antigravity.google/releases?tab=hub&version=2.28.2) · from [[Releases/Google Antigravity/google-antigravity-2026-10-29-rel-hub-2-28-2-cea25f26|HUB v2.28.2 — Partner plugins in the Marketplace and plugin sign-in]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -101,7 +103,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

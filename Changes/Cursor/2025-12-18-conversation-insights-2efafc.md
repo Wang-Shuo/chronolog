@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: launch
-machine_hash: c5aa24c7025e206b0aef51f08e9c55560f5df591fd9bb9c7dde3aca80b532581
+machine_hash: 4cb511e7256bfd3452414881087e3f3a95a7ccbc9cac5d93c6d0e45f1427c980
 product: cursor
 product_name: Cursor
 record:
@@ -76,6 +76,8 @@ type: change
 # Conversation insights
 
 **Cursor** · 2025-12-18 · [[Themes/context-window|Context Window]] · Launch · [Official source](https://cursor.com/changelog/enterprise-dec-2025) · from [[Releases/Cursor/cursor-2025-12-18-enterprise-insights-billing-groups-service-accounts-and-improved-23eccccb|Enterprise Insights, Billing Groups, Service Accounts, and Improved Security Controls]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -106,7 +108,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

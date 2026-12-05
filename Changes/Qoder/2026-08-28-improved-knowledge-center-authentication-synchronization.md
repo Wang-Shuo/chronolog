@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 3e59de81828816d9a0e7f91104095ff8305585fcba23e2369e13f8e9684876e6
+machine_hash: 650a24423c285e32919fd1ae25ac1f3160f22d613de99bb3d75a6428c0c56f65
 product: qoder
 product_name: Qoder
 record:
@@ -57,6 +57,8 @@ type: change
 # Improved Knowledge Center authentication synchronization
 
 **Qoder** · 2026-08-28 · [[Themes/account-access|Account and Access]] · [Official source](https://changelog.qoder.com/app#0.1.2) · from [[Releases/Qoder/qoder-2026-08-28-0-1-2-b31087bb|Qoder 0.1.2]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -83,7 +85,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

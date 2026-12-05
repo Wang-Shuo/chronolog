@@ -1,0 +1,15 @@
+{
+  "all_complete_unicode_source_strings_preserved": true,
+  "valid_source_observation_accepted": true,
+  "invalid_cases_rejected": {
+    "source_binding": true,
+    "input_binding": true,
+    "length_termination": true,
+    "empty_object": true,
+    "long_action": true,
+    "invalid_event": true,
+    "extra_field": true,
+    "missing_json": true
+  },
+  "protocol_sha256": "be371ea22521af4605e48a6ac5323735eb07ca06b1ebc61e15260d6e7da91390"
+}

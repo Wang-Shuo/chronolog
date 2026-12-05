@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 4565507b32e5dbbeaf325ae0ff8ce225c76a8faf0f22d4a9e99f7e30c585d0a8
+machine_hash: 8bc7daf991d471eaa7e774420e26c123f6cc3d10c32b44459d61ba86e5d0d0f7
 product: gemini-cli
 product_name: Gemini CLI
 record:
@@ -85,6 +85,8 @@ type: change
 # 12 Editor Experience changes in v0.1.13
 
 **Gemini CLI** · 2025-07-19 · [[Themes/editor-experience|Editor Experience]] · Digest · [Official source](https://github.com/google-gemini/gemini-cli/releases/tag/v0.1.13) · from [[Releases/Gemini CLI/gemini-cli-2025-07-19-v0-1-13-github-233708271-319aa8dd|Release v0.1.13]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -126,11 +128,11 @@ Source: https://github.com/google-gemini/gemini-cli/releases/tag/v0.1.13
 - [[Changes/Gemini CLI/2025-07-19-12-apps-and-integrations-changes-in-v0-1-13|12 Apps and Integrations changes in v0.1.13]] · Apps and Integrations
 - [[Changes/Gemini CLI/2025-07-19-4-model-support-changes-in-v0-1-13|4 Model Support changes in v0.1.13]] · Model Support
 - [[Changes/Gemini CLI/2025-07-19-migrate-privacy-to-new-architecture-by-abhipatel12-in-https-github-com-google-ge|Migrate /privacy to new architecture]] · Safety and Privacy
-- [[Changes/Gemini CLI/2025-07-19-2-context-window-changes-in-v0-1-13|2 Context Window changes in v0.1.13]] · Context Window
 - [[Changes/Gemini CLI/2025-07-19-3-agent-mode-changes-in-v0-1-13|3 Agent Mode changes in v0.1.13]] · Agent Mode
 - [[Changes/Gemini CLI/2025-07-19-add-numbers-to-selection-list-by-miguelsolorio-in-https-github-com-google-gemini|Add numbers to selection list]] · Interface Experience
 - [[Changes/Gemini CLI/2025-07-19-3-account-and-access-changes-in-v0-1-13|3 Account and Access changes in v0.1.13]] · Account and Access
 - [[Changes/Gemini CLI/2025-07-19-27-other-changes-in-v0-1-13|27 other changes in v0.1.13]] · Other changes
+- [[Changes/Gemini CLI/2025-07-19-2-context-window-changes-in-v0-1-13|2 other changes in v0.1.13]] · Other changes
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
@@ -143,7 +145,7 @@ Source: https://github.com/google-gemini/gemini-cli/releases/tag/v0.1.13
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

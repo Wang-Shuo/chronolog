@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: e3a965b196e4057758b138b9a269e0fbcb84e0c3e8754fabe5bda61e5577d9aa
+machine_hash: d66ed43e2b41bc6d80da7ae1a0c8fef18e0169cc159e3db7d251c6f03804a5bb
 product: cline
 product_name: Cline
 record:
@@ -61,6 +61,8 @@ type: change
 # Deep Planning Improvements
 
 **Cline** · 2025-09-11 · [[Themes/mobile-desktop|Mobile and Desktop]] · [Official source](https://github.com/cline/cline/releases/tag/v3.28.0) · from [[Releases/Cline/cline-2025-09-11-v3-28-0-github-246638695-88c662f3|v3.28.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -89,7 +91,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

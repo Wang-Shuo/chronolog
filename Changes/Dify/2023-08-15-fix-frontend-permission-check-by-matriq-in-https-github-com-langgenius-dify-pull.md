@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: fix
-machine_hash: 90990b7b56af57e643ef143cb3a84331838bc63d18105100aa76f569bfa87b00
+machine_hash: 247096a367b7a458684fab9f95c47d57cdcb7370bcc40fae5a30a7bfa900d6fe
 product: dify
 product_name: Dify
 record:
@@ -59,6 +59,8 @@ type: change
 # fix: frontend permission check
 
 **Dify** · 2023-08-15 · [[Themes/safety-privacy|Safety and Privacy]] · Fix · [Official source](https://github.com/langgenius/dify/releases/tag/0.3.14) · from [[Releases/Dify/dify-2023-08-15-0-3-14-github-117321221-20f107cc|Version 0.3.14]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -83,7 +85,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

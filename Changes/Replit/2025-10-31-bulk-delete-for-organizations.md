@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 3baca24da0fdc26b2609584dafd5b65f3db8bf4d37f9d9786f16f69189fb1560
+machine_hash: fbecc34ff8ff6457ac504c54d28c824eae09f3d6424c70c272bf0b39f6f94aa2
 product: replit
 product_name: Replit
 record:
@@ -62,6 +62,8 @@ type: change
 # Bulk delete for organizations
 
 **Replit** · 2025-10-31 · [[Themes/enterprise-admin|Enterprise and Administration]] · Launch · [Official source](https://docs.replit.com/updates/2025/10/31/changelog) · from [[Releases/Replit/replit-2025-10-31-2025-10-31-6a35f9ae|Replit updates — 2025-10-31]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -85,13 +87,13 @@ type: change
 ## Nearby in Enterprise and Administration
 
 - Earlier: 2025-10-31 · Devin · [[Changes/Devin/2025-10-31-clone-repository-via-api|Clone Repository via API]]
-- Later: 2025-11-05 · Lovable · [[Changes/Lovable/2025-11-05-workspace-only-publishing-business-enterprise-plans|Workspace-only publishing (Business & Enterprise plans)]]
+- Later: 2025-11-06 · Open WebUI · [[Changes/Open WebUI/2025-11-06-looking-for-an-enterprise-plan-https-docs-openwebui-com-enterprise-speak-with-ou| Looking for an Enterprise Plan((source link)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
+- Earliest classified record in the tracked set (unreviewed): 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

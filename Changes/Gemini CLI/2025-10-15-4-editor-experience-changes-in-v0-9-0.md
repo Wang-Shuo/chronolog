@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 7bc497845d5c5f3b7eab489f44405993996625d5eb571d9dfd1c0354d57f30d8
+machine_hash: 4f9f65e9e75b0d7a529818ff246d40630730d2a5c83086e8f87e1fe532fdf3c6
 product: gemini-cli
 product_name: Gemini CLI
 record:
@@ -64,6 +64,8 @@ type: change
 # 4 Editor Experience changes in v0.9.0
 
 **Gemini CLI** · 2025-10-15 · [[Themes/editor-experience|Editor Experience]] · Digest · [Official source](https://github.com/google-gemini/gemini-cli/releases/tag/v0.9.0) · from [[Releases/Gemini CLI/gemini-cli-2025-10-15-v0-9-0-github-254729703-41b9b488|Release v0.9.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -83,11 +85,11 @@ Source: https://github.com/google-gemini/gemini-cli/releases/tag/v0.9.0
 <!-- chronolog:begin region="context" -->
 ## Also in this release
 
-- [[Changes/Gemini CLI/2025-10-15-3-model-support-changes-in-v0-9-0|3 Model Support changes in v0.9.0]] · Model Support
 - [[Changes/Gemini CLI/2025-10-15-3-developer-workflow-changes-in-v0-9-0|3 Developer Workflow changes in v0.9.0]] · Developer Workflow
 - [[Changes/Gemini CLI/2025-10-15-3-agent-mode-changes-in-v0-9-0|3 Agent Mode changes in v0.9.0]] · Agent Mode
 - [[Changes/Gemini CLI/2025-10-15-cleanup-useselectionlist-and-fix-infinite-loop-in-debug-mode-issues-by-jacob314|Cleanup useSelectionList and fix infinite loop in debug mode issues]] · Automation and Scheduling
 - [[Changes/Gemini CLI/2025-10-15-3-apps-and-integrations-changes-in-v0-9-0|3 Apps and Integrations changes in v0.9.0]] · Apps and Integrations
+- [[Changes/Gemini CLI/2025-10-15-3-model-support-changes-in-v0-9-0|3 other changes in v0.9.0]] · Other changes
 - [[Changes/Gemini CLI/2025-10-15-26-other-changes-in-v0-9-0|26 other changes in v0.9.0]] · Other changes
 <!-- chronolog:end -->
 
@@ -101,7 +103,7 @@ Source: https://github.com/google-gemini/gemini-cli/releases/tag/v0.9.0
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

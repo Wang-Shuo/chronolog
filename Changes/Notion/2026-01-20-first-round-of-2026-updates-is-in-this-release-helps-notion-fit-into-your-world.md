@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 431e15db60218d3e20d2b363b164ee2ac6b7300272f04a52f10a9c772914f1a4
+machine_hash: 85583a461d8dd0be307c178e2863031bb586c6fb665b259348fcf5707a063580
 product: notion
 product_name: Notion
 record:
@@ -62,6 +62,8 @@ type: change
 # First round of 2026 updates is in!
 
 **Notion** · 2026-01-20 · [[Themes/model-support|Model Support]] · [Official source](https://www.notion.com/releases/2026-01-20) · from [[Releases/Notion/notion-2026-01-20-https-www-notion-com-releases-2026-01-20-e5d5e3a0|Notion 3.2: Mobile AI, new models, people directory]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -91,7 +93,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

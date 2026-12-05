@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: f8296fbae8ee0ef71cd0a00987dc340196ee031b5c5fd260c6f0c8f41799e908
+machine_hash: 9f0a2163af3e604a37114991bf4a8f2ed9a1993ab2dd23a222e1030085667347
 product: raycast
 product_name: Raycast
 record:
@@ -61,6 +61,8 @@ type: change
 # AI: Improved context handling for tools and large chats, which should solve a few…
 
 **Raycast** · 2026-07-28 · [[Themes/context-window|Context Window]] · [Official source](https://www.raycast.com/changelog/ios/1-3-4) · from [[Releases/Raycast/raycast-2026-07-28-ios-1-3-4-8619f8b1|Raycast ios 1.3.4]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,7 +88,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 0de5f50125e62553c8700d8b3622c56b1e0e7ff62f30eb02a962b48d6f693813
+machine_hash: 000debd8c3bee7af915911f468777252026432cda4fefe2a07481939657cf402
 product: raycast
 product_name: Raycast
 record:
@@ -44,11 +44,12 @@ record:
   title: 2 Reliability and Performance changes in Raycast macos 0.63
   type: change
 related_changes:
+- '[[Changes/Raycast/2026-06-03-contacts-improve-performance-when-loading-large-numbers-of-contacts|Contacts:
+  Improve performance when loading large numbers of contacts]]'
 - '[[Changes/Cursor/2026-06-04-reliability-performance-and-platform-improvements|Reliability,
   performance, and platform improvements]]'
 - '[[Changes/Cursor/2026-06-04-run-correlation-every-send-now-carries-a-platform-generated-requestid-exposed-on|Run
   correlation: Every send() now carries a platform-generated requestId, exposed…]]'
-- '[[Changes/Krea/2026-06-04-introducing-krea-2-turbo|Introducing Krea 2 Turbo]]'
 source_release: '[[Releases/Raycast/raycast-2026-06-04-macos-0-63-4cf00a40|raycast-2026-06-04-macos-0-63-4cf00a40]]'
 source_type: raycast_changelog
 theme: reliability-performance
@@ -60,6 +61,8 @@ type: change
 # 2 Reliability and Performance changes in Raycast macos 0.63
 
 **Raycast** · 2026-06-04 · [[Themes/reliability-performance|Reliability and Performance]] · Digest · [Official source](https://www.raycast.com/changelog/macos/0-63) · from [[Releases/Raycast/raycast-2026-06-04-macos-0-63-4cf00a40|Raycast macos 0.63]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -78,7 +81,7 @@ Source: https://www.raycast.com/changelog/macos/0-63
 - [[Changes/Raycast/2026-06-04-2-interface-experience-changes-in-raycast-macos-0-63|2 Interface Experience changes in Raycast macos 0.63]] · Interface Experience
 - [[Changes/Raycast/2026-06-04-teams-share-ai-commands-with-your-whole-team|Teams: Share AI Commands with your whole team]] · Collaboration
 - [[Changes/Raycast/2026-06-04-teams-share-dictation-styles-with-everyone-in-your-organization|Teams: Share Dictation Styles with everyone in your organization]] · Voice and Audio
-- [[Changes/Raycast/2026-06-04-root-search-improved-ranking-for-localized-apps-and-settings-when-using-the-non|Root Search: Improved ranking for localized apps and settings when using…]] · Apps and Integrations
+- [[Changes/Raycast/2026-06-04-root-search-improved-ranking-for-localized-apps-and-settings-when-using-the-non|Root Search: Improved ranking for localized apps and settings when using…]] · Interface Experience
 - [[Changes/Raycast/2026-06-04-teams-can-now-share-ai-agents-ai-commands-and-dictation-styles-across-the-organi|Teams can now share AI Agents, AI Commands, and Dictation Styles across…]] · Voice and Audio
 - [[Changes/Raycast/2026-06-04-teams-share-ai-agents-across-your-organization|Teams: Share AI Agents across your organization]] · Agent Mode
 - [[Changes/Raycast/2026-06-04-9-other-changes-in-raycast-macos-0-63|9 other changes in Raycast macos 0.63]] · Other changes
@@ -87,14 +90,14 @@ Source: https://www.raycast.com/changelog/macos/0-63
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Reliability and Performance
 
-- Earlier: 2026-06-04 · Krea · [[Changes/Krea/2026-06-04-introducing-krea-2-turbo|Introducing Krea 2 Turbo]]
-- Later: 2026-06-05 · Ollama · [[Changes/Ollama/2026-06-05-gemma-4-qat-weights-https-ollama-com-library-gemma4-the-gemma-4-family-is-now-op|Gemma 4 QAT weights((source link)]]
+- Earlier: 2026-06-04 · Cursor · [[Changes/Cursor/2026-06-04-run-correlation-every-send-now-carries-a-platform-generated-requestid-exposed-on|Run correlation: Every send() now carries a platform-generated requestId, exposed…]]
+- Later: 2026-06-04 · Wispr Flow · [[Changes/Wispr Flow/2026-06-04-an-update-on-wispr-flow-reliability-desktop|An Update on Wispr Flow Reliability (Desktop)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 922043bdf7d744f8d6618ce340bae85bf46d1c45652ef93414d947e83bec77ea
+machine_hash: 3ddc4ae8149e7c6ecb7a2cba1585742b526e055e7618f842dd4053c436e2f7c5
 product: raycast
 product_name: Raycast
 record:
@@ -47,8 +47,7 @@ record:
   title: 3 Apps and Integrations changes in Raycast macos-v1 0.26.3
   type: change
 related_changes:
-- '[[Changes/Raycast/2020-09-02-jira-global-search-for-issues|Jira: Global search
-  for issues]]'
+- '[[Changes/Raycast/2020-09-02-github-create-pull-requests|GitHub: Create pull requests]]'
 - '[[Changes/Raycast/2020-09-02-jira-my-filters|Jira: My filters]]'
 - '[[Changes/Raycast/2020-09-02-2-apps-and-integrations-changes-in-raycast-macos-v1-0-25-1|2
   Apps and Integrations changes in Raycast macos-v1 0.25.1]]'
@@ -63,6 +62,8 @@ type: change
 # 3 Apps and Integrations changes in Raycast macos-v1 0.26.3
 
 **Raycast** · 2020-09-08 · [[Themes/apps-integrations|Apps and Integrations]] · Digest · [Official source](https://www.raycast.com/changelog/macos-v1/0-26-3) · from [[Releases/Raycast/raycast-2020-09-08-macos-v1-0-26-3-fc47ec06|Raycast macos-v1 0.26.3]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -81,8 +82,8 @@ Source: https://www.raycast.com/changelog/macos-v1/0-26-3
 ## Also in this release
 
 - [[Changes/Raycast/2020-09-08-added-the-lock-screen-command-to-the-raycast-system-extension-simply-execute-the|Added the Lock Screen command to the Raycast System extension]] · Developer Workflow
-- [[Changes/Raycast/2020-09-08-calendar-check-your-schedule-and-join-conference-calls|Calendar: Check your schedule and join conference calls]] · Automation and Scheduling
-- [[Changes/Raycast/2020-09-08-drafts|Drafts]] · Developer Workflow
+- [[Changes/Raycast/2020-09-08-calendar-check-your-schedule-and-join-conference-calls|Calendar: Check your schedule and join conference calls]] · Interface Experience
+- [[Changes/Raycast/2020-09-08-drafts|Drafts]] · Interface Experience
 - [[Changes/Raycast/2020-09-08-2-interface-experience-changes-in-raycast-macos-v1-0-26-3|2 Interface Experience changes in Raycast macos-v1 0.26.3]] · Interface Experience
 - [[Changes/Raycast/2020-09-08-2-other-changes-in-raycast-macos-v1-0-26-3|2 other changes in Raycast macos-v1 0.26.3]] · Other changes
 <!-- chronolog:end -->
@@ -97,7 +98,7 @@ Source: https://www.raycast.com/changelog/macos-v1/0-26-3
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

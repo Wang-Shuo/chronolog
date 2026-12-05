@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 5731f0261567f17765c3f57734b89259d3839488f0177dc361b07a58fb2e0316
+machine_hash: ac855211934fd4a706b6ce3336fb4fa99cf1847f5a078446dcf3cee65d6a6627
 product: anythingllm
 product_name: AnythingLLM
 record:
@@ -64,6 +64,8 @@ type: change
 # 3 Mobile and Desktop changes in v1.10.0
 
 **AnythingLLM** · 2026-01-22 · [[Themes/mobile-desktop|Mobile and Desktop]] · Digest · [Official source](https://github.com/Mintplex-Labs/anything-llm/releases/tag/v1.10.0) · from [[Releases/AnythingLLM/anythingllm-2026-01-22-v1-10-0-github-278828738-4cce5b78|AnythingLLM v1.10.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -94,13 +96,13 @@ Source: https://github.com/Mintplex-Labs/anything-llm/releases/tag/v1.10.0
 ## Nearby in Mobile and Desktop
 
 - Earlier: 2026-01-21 · OpenCode · [[Changes/OpenCode/2026-01-21-24-mobile-and-desktop-changes-in-v1-1-29|24 Mobile and Desktop changes in v1.1.29]]
-- Later: 2026-01-22 · Cursor · [[Changes/Cursor/2026-01-22-windows-notifications-now-have-accept-reject-buttons-like-macos|Windows notifications now have accept/reject buttons like MacOS]]
+- Later: 2026-01-22 · GitHub Copilot CLI · [[Changes/GitHub Copilot CLI/2026-01-22-add-msi-installer-for-windows|Add MSI installer for Windows]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

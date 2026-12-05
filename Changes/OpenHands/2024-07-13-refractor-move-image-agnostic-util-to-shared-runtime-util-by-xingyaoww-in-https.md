@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 44e5f5355b09d9d629e0f4fdc3ebf01be8b085f9fa9da0d14d6c1d304607dd7e
+machine_hash: 5420147a9a4b79728411221b931161557e79a98442f06ea3829a8156407c21de
 product: openhands
 product_name: OpenHands
 record:
@@ -61,6 +61,8 @@ type: change
 # Refractor: move image agnostic util to shared runtime util
 
 **OpenHands** · 2024-07-13 · [[Themes/collaboration|Collaboration]] · [Official source](https://github.com/OpenHands/OpenHands/releases/tag/0.8.0) · from [[Releases/OpenHands/openhands-2024-07-13-0-8-0-github-165308599-8532f458|0.8.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -90,7 +92,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
+- Earliest classified record in the tracked set (unreviewed): 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

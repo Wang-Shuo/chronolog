@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "frozen_at": "2026-11-10T21:07:44.235138+00:00",
+  "purpose": "resource-bounded development of original3 model; no independent sample chosen",
+  "method": "Load one decoder layer at a time, reuse only common system-prefix activations, clone each layer prefix cache independently for each complete input. Use original stored tensors, native BF16 and standard cache with FP32 recurrent states. Select only original embedding and output rows; no additional weight or cache quantization. Preserve all source checkpoints.",
+  "training_manifest_sha256": "00ae167d5a850efa479f9e0473870a16b71dc23309915bf4412e2de36e142884",
+  "derivation_sha256": "f72cfe8d476b8c9f118c259a278331abb599c106155b39e242354e96a280b416",
+  "runtime": {
+    "chunk_tokens": 32,
+    "max_chunk_seconds": 45,
+    "max_layer_seconds": 60,
+    "max_gpu_peak_bytes": 3221225472,
+    "heartbeat_seconds": 90,
+    "probe_total_seconds": 660,
+    "full_total_seconds": 3600
+  },
+  "probe": "Identical six old validation inputs from v30; no expected labels used for resource admission. Require native9B versus layerwise equality of all 31 label logits before any original27B inference.",
+  "expansion": "Only complete six-input resource pass permits full133. Only all133 valid with >87 exact unchanged-label matches permits old90. New180 remains unselected.",
+  "output_timing": "All layer activations complete before final predictions are written. Report total and per-layer execution time; do not mislabel amortized batch time as single-record latency.",
+  "original_labels_changed": false,
+  "new_holdout_selected": false
+}

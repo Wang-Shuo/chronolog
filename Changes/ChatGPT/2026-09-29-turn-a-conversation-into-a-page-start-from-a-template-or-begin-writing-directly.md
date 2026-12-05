@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 4d86a2c6f13fb7db06f9005b43f3d875676813cfd0f6a770aa76206717c526f2
+machine_hash: b7f8affcc93a7972fbbc870a57b7b4d7424c1a78fcbfc31f35623e55b4917f22
 product: chatgpt
 product_name: ChatGPT
 record:
@@ -68,6 +68,8 @@ type: change
 # Turn a conversation into a Page, start from a template, or begin writing directly in Space
 
 **ChatGPT** · 2026-09-29 · [[Themes/editor-experience|Editor Experience]] · [Official source](https://help.openai.com/en/articles/6825453-chatgpt-release-notes#create-and-collaborate-on-pages) · from [[Releases/ChatGPT/chatgpt-2026-09-29-create-and-collaborate-on-pages-aae35683|Create and collaborate on Pages]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -92,7 +94,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

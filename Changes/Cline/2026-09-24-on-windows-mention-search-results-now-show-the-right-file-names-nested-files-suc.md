@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 40790594f17522897d9cb5537ce4b8981028a21802216882b08a1761f33730e5
+machine_hash: e3a76912bdd3d2ba654784fba5ef505d171968883e65102612712616c18f6805
 product: cline
 product_name: Cline
 record:
@@ -44,10 +44,10 @@ record:
   title: On Windows, @-mention search results now show the right file names
   type: change
 related_changes:
-- '[[Changes/Claude Code/2026-09-23-improved-deep-research-reliability-on-long-research-briefs-by-removing-unused-re|Improved
-  /deep-research reliability on long research briefs by removing unused…]]'
 - '[[Changes/Microsoft 365 Copilot/2026-09-23-see-email-attachments-as-pills-in-copilot-search-results-windows-web-microsoft-3|See
   email attachments as pills in Copilot search results Windows…]]'
+- '[[Changes/Microsoft 365 Copilot/2026-09-23-sort-by-filter-for-outlook-mail-in-copilot-search-windows-web-microsoft-365-copi|"Sort
+  by" filter for Outlook Mail in Copilot search Windows, Web (Microsoft 365 Copilot)]]'
 - '[[Changes/OpenClaw/2026-09-23-3-search-and-browsing-changes-in-v2026-9-6|3 Search
   and Browsing changes in v2026.9.6]]'
 source_release: '[[Releases/Cline/cline-2026-09-24-v4-1-21-github-395862160-2e42664e|cline-2026-09-24-v4-1-21-github-395862160-2e42664e]]'
@@ -61,6 +61,8 @@ type: change
 # On Windows, @-mention search results now show the right file names
 
 **Cline** · 2026-09-24 · [[Themes/search-browsing|Search and Browsing]] · [Official source](https://github.com/cline/cline/releases/tag/v4.1.21) · from [[Releases/Cline/cline-2026-09-24-v4-1-21-github-395862160-2e42664e|v4.1.21]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -89,7 +91,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-05-28 · Descript · [[Changes/Descript/2020-05-28-added-ability-to-batch-delete-ignore-search-results|Added ability to batch delete/ignore search results]]
+- Earliest classified record in the tracked set (unreviewed): 2020-05-28 · Descript · [[Changes/Descript/2020-05-28-added-ability-to-batch-delete-ignore-search-results|Added ability to batch delete/ignore search results]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

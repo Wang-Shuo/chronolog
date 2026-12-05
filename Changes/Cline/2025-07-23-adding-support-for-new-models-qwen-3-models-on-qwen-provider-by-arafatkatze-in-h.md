@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 7a931fb8c34cb6514773974ca23167e4c98e46d03bc63cefa67114718905ea83
+machine_hash: e712b95f5b442a127bc548b799a40f6ce8e795ab70373119bb4ccb9d60ca0464
 product: cline
 product_name: Cline
 record:
@@ -61,6 +61,8 @@ type: change
 # Adding support for new models Qwen 3 models on Qwen provider
 
 **Cline** · 2025-07-23 · [[Themes/model-support|Model Support]] · [Official source](https://github.com/cline/cline/releases/tag/v3.20.0) · from [[Releases/Cline/cline-2025-07-23-v3-20-0-github-234416918-c781a873|v3.20.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -79,13 +81,13 @@ type: change
 ## Nearby in Model Support
 
 - Earlier: 2025-07-22 · LM Studio · [[Changes/LM Studio/2025-07-22-added-think-toggle-button-into-chat-input-for-models-that-support-turning-thinki|Added "Think" toggle button into chat input for models that support turning thinking…]]
-- Later: 2025-07-23 · Dify · [[Changes/Dify/2025-07-23-2-model-support-changes-in-1-7-0|2 Model Support changes in 1.7.0]]
+- Later: 2025-07-24 · OpenHands · [[Changes/OpenHands/2025-07-24-2-model-support-changes-in-0-50-0|2 Model Support changes in 0.50.0]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: d234a9061e652071cbd0c4a6c3cdddf9121987934a0b74b814e905f599c1923f
+machine_hash: a260d2458a33a9227b0de16a89cb15fcda56fd06879ea6766e71589a9b848462
 product: aider
 product_name: Aider
 record:
@@ -61,6 +61,8 @@ type: change
 # `/save <fname>` command will make a file of `/add` and `/read-only` commands…
 
 **Aider** · 2024-11-01 · [[Themes/context-window|Context Window]] · [Official source](https://github.com/Aider-AI/aider/releases/tag/v0.61.0) · from [[Releases/Aider/aider-2024-11-01-v0-61-0-github-183132939-fbce404d|Aider v0.61.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,7 +89,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

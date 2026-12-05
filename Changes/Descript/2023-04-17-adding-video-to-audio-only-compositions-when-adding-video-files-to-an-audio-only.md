@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: e725622d09a4768a2de4d1852326f069da7a5a2e0234e866658deb025f262279
+machine_hash: 4f9dc55107a86ed1c819de4f9f703db8197b09ea164ea4be640f82bfbc54782b
 product: descript
 product_name: Descript
 record:
@@ -63,6 +63,8 @@ type: change
 # **Adding video to audio-only compositions**
 
 **Descript** · 2023-04-17 · [[Themes/voice|Voice and Audio]] · [Official source](https://feedback.descript.com/changelog/version-62-release) · from [[Releases/Descript/descript-2023-04-17-643dae58600c4309156766d8-73e550bd|Version 62 Release]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -75,9 +77,9 @@ type: change
 ## Also in this release
 
 - [[Changes/Descript/2023-04-17-edit-in-descript-projects-created-via-edit-in-descript-integrations-https-help-d|Edit in Descript]] · Apps and Integrations
-- [[Changes/Descript/2023-04-17-drawer-resizing-the-media-library-and-composition-drawers-are-now-freely-resizab|Drawer resizing: The Media Library and Composition Drawers are now freely…]] · Editor Experience
 - [[Changes/Descript/2023-04-17-duplicate-to-now-copies-over-the-layout-and-all-overlapping-layers-from-the-orig|Duplicate to…: Now copies over the layout and all overlapping layers…]] · Interface Experience
 - [[Changes/Descript/2023-04-17-working-with-ranges-clips-you-can-now-adjust-duration-and-audio-for-any-range-or|Working with ranges & clips]] · Voice and Audio
+- [[Changes/Descript/2023-04-17-drawer-resizing-the-media-library-and-composition-drawers-are-now-freely-resizab|Drawer resizing: The Media Library and Composition Drawers are now freely…]] · Other changes
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
@@ -90,7 +92,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

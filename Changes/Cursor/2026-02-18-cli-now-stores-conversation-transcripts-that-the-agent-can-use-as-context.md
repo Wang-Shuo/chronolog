@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: change
-machine_hash: 2790981e8c4f19d9d67afa901e0249ac4f3e77d591971feb6d89b16fead189ca
+machine_hash: ce0dccd7fc0abb66acd3d2957d5712a9a60d68b140990fde80a2d4626f2ce174
 product: cursor
 product_name: Cursor
 record:
@@ -70,6 +70,8 @@ type: change
 # CLI now stores conversation transcripts that the agent can use as context
 
 **Cursor** · 2026-02-18 · [[Themes/context-window|Context Window]] · [Official source](https://cursor.com/changelog/cli-feb-18-2026) · from [[Releases/Cursor/cursor-2026-02-18-cli-improvements-and-mermaid-ascii-diagrams-https-cursor-com-cha-a75d36c7|CLI Improvements and Mermaid ASCII Diagrams]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -99,13 +101,13 @@ type: change
 ## Nearby in Context Window
 
 - Earlier: 2026-02-18 · Codex CLI · [[Changes/Codex CLI/2026-02-18-2-context-window-changes-in-rust-v0-104-0|2 Context Window changes in rust-v0.104.0]]
-- Later: 2026-02-18 · Gemini CLI · [[Changes/Gemini CLI/2026-02-18-3-context-window-changes-in-v0-29-0|3 Context Window changes in v0.29.0]]
+- Later: 2026-02-19 · OpenCode · [[Changes/OpenCode/2026-02-19-core-emit-prompt-too-large-error-when-github-context-overflows|Core Emit PROMPT_TOO_LARGE error when GitHub context overflows]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

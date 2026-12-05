@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: change
-machine_hash: 6a44acad986f191372f57286e4911fe1c652fccdb19f84dc3da0951afac1fc38
+machine_hash: 8a14776d0baedf6ea9afe83092b9d79b21e0189f74938d4afa5a88d70b1efc02
 product: openhands
 product_name: OpenHands
 record:
@@ -71,6 +71,8 @@ type: change
 # ci: bump agent-canvas chart image tag on release
 
 **OpenHands** · 2026-08-21 · [[Themes/file-data|Files and Data]] · [Official source](https://github.com/OpenHands/OpenHands/releases/tag/v1.15.0) · from [[Releases/OpenHands/openhands-2026-08-21-v1-15-0-github-374444037-909e5dfc|v1.15.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -100,7 +102,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-in-document-export-there-s-a-field-where-the-user-can-add-the-number-of-seconds|Timecode offset]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-in-document-export-there-s-a-field-where-the-user-can-add-the-number-of-seconds|Timecode offset]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 31ef77ddca8699a3f18bcf907c9638734ff11316ca49113d063154a43efbcd4c
+machine_hash: 5293ac6c7d2b1d41c8c60c4ff7dc96cbc7fb74bb673eed26102532af8ebf215f
 product: notion
 product_name: Notion
 record:
@@ -63,6 +63,8 @@ type: change
 # Write & run code in Notion with the Replit embed
 
 **Notion** · 2021-07-27 · [[Themes/editor-experience|Editor Experience]] · Launch · [Official source](https://www.notion.com/releases/2021-07-27) · from [[Releases/Notion/notion-2021-07-27-https-www-notion-com-releases-2021-07-27-7f038e82|Notion for non-profits ❤️]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -93,7 +95,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

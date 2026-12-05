@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: ca8878088dee0eb7ad63662419b4a8e75892708e801b8deb58b5d0a57e3ebd83
+machine_hash: ec61f93ce22ee91391577159c5922e2eb2bff6834defc37985c11c47e2a06a45
 product: synthesia
 product_name: Synthesia
 record:
@@ -45,10 +45,10 @@ record:
   title: Adjust speaker attribution for dubbed videos
   type: change
 related_changes:
-- '[[Changes/Recraft/2026-08-13-we-ve-added-seedance-2-5-for-video-generation-in-recraft-studio-generate-clips-u|Recraft
-  adds Seedance 2.5 for video generation in Recraft Studio]]'
 - '[[Changes/Runway/2026-08-13-xai-s-grok-imagine-1-5-is-now-available-in-runway-mcp-as-grok-imagine-1-5-suppor|Grok
   Imagine 1.5 Video]]'
+- '[[Changes/HeyGen/2026-08-20-your-avatar-doesn-t-have-to-be-stuck-with-the-day-you-recorded-it-edit-look-lets|Your
+  avatar doesn''t have to be stuck with the day you recorded it]]'
 - '[[Changes/Runway/2026-08-24-wan-3-0-is-now-available-in-runway-in-tool-mode-and-workflows-generate-near-stat|Wan
   3.0]]'
 source_release: '[[Releases/Synthesia/synthesia-2026-09-03-https-www-synthesia-io-updates-adjust-speaker-attribution-for-du-f03c563e|synthesia-2026-09-03-https-www-synthesia-io-updates-adjust-speaker-attribution-for-du-f03c563e]]'
@@ -62,6 +62,8 @@ type: change
 # Adjust speaker attribution for dubbed videos
 
 **Synthesia** · 2026-09-03 · [[Themes/video-generation|Video Generation]] · [Official source](https://www.synthesia.io/updates/adjust-speaker-attribution-for-dubbed-videos) · from [[Releases/Synthesia/synthesia-2026-09-03-https-www-synthesia-io-updates-adjust-speaker-attribution-for-du-f03c563e|Adjust speaker attribution for dubbed videos]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -84,7 +86,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-10-21 · Descript · [[Changes/Descript/2020-10-21-descript-now-supports-additional-video-editing-features-to-help-you-create-profe|Descript now supports additional video editing features to help you create…]]
+- Earliest classified record in the tracked set (unreviewed): 2020-10-21 · Descript · [[Changes/Descript/2020-10-21-descript-now-supports-additional-video-editing-features-to-help-you-create-profe|Descript now supports additional video editing features to help you create…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

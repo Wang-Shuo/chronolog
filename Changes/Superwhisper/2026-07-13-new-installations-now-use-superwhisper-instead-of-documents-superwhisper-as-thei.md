@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: cc89bcf22b9dd9b1e3f204e270f51725c68445a0be8ba0c0707f43245bf3adf7
+machine_hash: 09d701c85c7d23e9bee4b345cbb97a338c28c9d26182d566322a0956bc8c2407
 product: superwhisper
 product_name: Superwhisper
 record:
@@ -63,6 +63,8 @@ type: change
 # New installations now use ~/superwhisper instead of ~/Documents/superwhisper…
 
 **Superwhisper** · 2026-07-13 · [[Themes/file-data|Files and Data]] · [Official source](https://superwhisper.com/changelog?platform=macos) · from [[Releases/Superwhisper/superwhisper-2026-07-13-macos-2-16-4-6d4662d3|Superwhisper macOS 2.16.4]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -88,7 +90,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-in-document-export-there-s-a-field-where-the-user-can-add-the-number-of-seconds|Timecode offset]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-in-document-export-there-s-a-field-where-the-user-can-add-the-number-of-seconds|Timecode offset]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: bce6684edfa0619169aff079717878b8061a7c6c3aac130a6eeaa9875dde4eec
+machine_hash: e850eb79750403fde17c7fe29a45d885a82c6f85636bd816fc2994379fe0c5e6
 product: ollama
 product_name: Ollama
 record:
@@ -63,6 +63,8 @@ type: change
 # If you have feedback, please create an issue on GitHub with the `app` label
 
 **Ollama** · 2025-06-09 · [[Themes/apps-integrations|Apps and Integrations]] · [Official source](https://github.com/ollama/ollama/releases/tag/v0.9.1) · from [[Releases/Ollama/ollama-2025-06-09-v0-9-1-github-224087817-76ffb3c8|v0.9.1]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -90,7 +92,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

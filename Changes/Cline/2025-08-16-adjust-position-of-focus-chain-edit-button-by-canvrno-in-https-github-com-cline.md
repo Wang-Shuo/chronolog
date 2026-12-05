@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 8e4b28a059a4942cba123985291c3eafc81ad4c42c247b750ef47418488df2e9
+machine_hash: a08b5e5d6d5b55dd608ae794ef1ac909688da4483c06548a0bd9075dac0761f0
 product: cline
 product_name: Cline
 record:
@@ -59,6 +59,8 @@ type: change
 # Adjust position of focus chain edit button
 
 **Cline** · 2025-08-16 · [[Themes/editor-experience|Editor Experience]] · [Official source](https://github.com/cline/cline/releases/tag/v3.25.3) · from [[Releases/Cline/cline-2025-08-16-v3-25-3-github-240406878-320ae97e|v3.25.3]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,7 +88,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

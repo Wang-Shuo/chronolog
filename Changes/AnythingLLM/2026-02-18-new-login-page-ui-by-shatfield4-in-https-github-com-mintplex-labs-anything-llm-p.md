@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 0699584ac66a8e4e269e7cb4e95320340f566e5b45b0c98e18622cc268d82e2d
+machine_hash: c37c676308d3991f2e602547e9093c67b052db4ee59ff7dadf54bf58a0c600a0
 product: anythingllm
 product_name: AnythingLLM
 record:
@@ -44,8 +44,7 @@ record:
   title: New login page UI
   type: change
 related_changes:
-- '[[Changes/OpenCode/2026-02-12-desktop-normalize-oauth-error-messages|Desktop Normalize
-  OAuth error messages]]'
+- '[[Changes/Windsurf/2026-02-12-enterprise-team-improvements|Enterprise & Team Improvements]]'
 - '[[Changes/Claude Code/2026-02-13-added-claude-auth-login-claude-auth-status-and-claude-auth-logout-cli-subcommand|Added
   claude auth login, claude auth status, and claude auth logout CLI subcommands]]'
 - "[[Changes/Open WebUI/2026-02-16-oauth-session-error-handling-corrupted-oauth-sessions-are-now-gracefully-handled|\U0001F510
@@ -61,6 +60,8 @@ type: change
 # New login page UI
 
 **AnythingLLM** · 2026-02-18 · [[Themes/account-access|Account and Access]] · [Official source](https://github.com/Mintplex-Labs/anything-llm/releases/tag/v1.11.0) · from [[Releases/AnythingLLM/anythingllm-2026-02-18-v1-11-0-github-287769284-f143c253|AnythingLLM v1.11.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -76,7 +77,6 @@ type: change
 - [[Changes/AnythingLLM/2026-02-18-2-agent-mode-changes-in-v1-11-0|2 Agent Mode changes in v1.11.0]] · Agent Mode
 - [[Changes/AnythingLLM/2026-02-18-2-interface-experience-changes-in-v1-11-0|2 Interface Experience changes in v1.11.0]] · Interface Experience
 - [[Changes/AnythingLLM/2026-02-18-2-context-window-changes-in-v1-11-0|2 Context Window changes in v1.11.0]] · Context Window
-- [[Changes/AnythingLLM/2026-02-18-this-is-a-free-desktop-specific-feature| this is a free & desktop specific feature!]] · Mobile and Desktop
 - [[Changes/AnythingLLM/2026-02-18-4-model-support-changes-in-v1-11-0|4 Model Support changes in v1.11.0]] · Model Support
 - [[Changes/AnythingLLM/2026-02-18-12-other-changes-in-v1-11-0|12 other changes in v1.11.0]] · Other changes
 <!-- chronolog:end -->
@@ -91,7 +91,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

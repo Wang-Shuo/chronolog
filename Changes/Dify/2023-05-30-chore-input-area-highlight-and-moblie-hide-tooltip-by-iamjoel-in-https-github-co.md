@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 44745b226dced7bcb300d4ad9963f78e76e855c2ec79d619cef3c99120f92f3c
+machine_hash: aeae65eb0859df169edb4900c39f9292b60b4f0522954cd35e6c3aacda510429
 product: dify
 product_name: Dify
 record:
@@ -59,6 +59,8 @@ type: change
 # chore: input area highlight and moblie hide tooltip
 
 **Dify** · 2023-05-30 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://github.com/langgenius/dify/releases/tag/0.3.1) · from [[Releases/Dify/dify-2023-05-30-0-3-1-github-105299301-5a08cbf8|Version 0.3.1]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -83,7 +85,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

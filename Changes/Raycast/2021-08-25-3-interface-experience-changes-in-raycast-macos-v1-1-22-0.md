@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 95c00536ae813f32a9dafdb333fa718fe5df8efadda28fb0be2773bc756b3e55
+machine_hash: 3e7e4bf839ee5c87f3ef1ab8913b4c94a15d415a55749a0b9920788375b6232c
 product: raycast
 product_name: Raycast
 record:
@@ -52,11 +52,12 @@ record:
   title: 3 Interface Experience changes in Raycast macos-v1 1.22.0
   type: change
 related_changes:
-- '[[Changes/Notion/2021-07-14-better-quote-blocks|Better quote blocks]]'
 - '[[Changes/Notion/2021-07-14-we-now-have-hand-picked-sans-and-serif-typefaces-for-chinese-simplified-traditio|We
   now have hand-picked sans and serif typefaces for Chinese…]]'
 - '[[Changes/Raycast/2021-07-29-2-interface-experience-changes-in-raycast-macos-v1-1-21-0|2
   Interface Experience changes in Raycast macos-v1 1.21.0]]'
+- '[[Changes/Raycast/2021-07-29-root-search-add-support-for-detecting-apps-or-preferences-via-symlinked-folders|Root
+  Search : Add support for detecting apps or preferences via symlinked folders]]'
 source_release: '[[Releases/Raycast/raycast-2021-08-25-macos-v1-1-22-0-74bc9705|raycast-2021-08-25-macos-v1-1-22-0-74bc9705]]'
 source_type: raycast_changelog
 theme: interface-experience
@@ -68,6 +69,8 @@ type: change
 # 3 Interface Experience changes in Raycast macos-v1 1.22.0
 
 **Raycast** · 2021-08-25 · [[Themes/interface-experience|Interface Experience]] · Digest · [Official source](https://www.raycast.com/changelog/macos-v1/1-22-0) · from [[Releases/Raycast/raycast-2021-08-25-macos-v1-1-22-0-74bc9705|Raycast macos-v1 1.22.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,7 +89,7 @@ Source: https://www.raycast.com/changelog/macos-v1/1-22-0
 ## Also in this release
 
 - [[Changes/Raycast/2021-08-25-3-developer-workflow-changes-in-raycast-macos-v1-1-22-0|3 Developer Workflow changes in Raycast macos-v1 1.22.0]] · Developer Workflow
-- [[Changes/Raycast/2021-08-25-the-configure-command-action-panel-item-on-the-root-search-will-now-always-take|The Configure Command action panel item ( ⌘ ⇧ , ) on the root search will now always…]] · Editor Experience
+- [[Changes/Raycast/2021-08-25-the-configure-command-action-panel-item-on-the-root-search-will-now-always-take|The Configure Command action panel item ( ⌘ ⇧ , ) on the root search will now always…]] · Interface Experience
 - [[Changes/Raycast/2021-08-25-contacts-added-name-to-the-action-panel-for-more-context|Contacts: Added name to the Action Panel for more context]] · Context Window
 - [[Changes/Raycast/2021-08-25-improve-on-login-start-performance|Improve on-login start performance]] · Account and Access
 - [[Changes/Raycast/2021-08-25-file-search-now-prompts-for-removable-volume-access-permission-if-required-this|File search: Now prompts for "Removable Volume" access permission if required]] · Safety and Privacy
@@ -97,14 +100,14 @@ Source: https://www.raycast.com/changelog/macos-v1/1-22-0
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Interface Experience
 
-- Earlier: 2021-07-29 · Raycast · [[Changes/Raycast/2021-07-29-2-interface-experience-changes-in-raycast-macos-v1-1-21-0|2 Interface Experience changes in Raycast macos-v1 1.21.0]]
+- Earlier: 2021-07-29 · Raycast · [[Changes/Raycast/2021-07-29-root-search-add-support-for-detecting-apps-or-preferences-via-symlinked-folders|Root Search : Add support for detecting apps or preferences via symlinked folders]]
 - Later: 2021-09-08 · Descript · [[Changes/Descript/2021-09-08-studio-sound-improvements|Studio Sound improvements]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

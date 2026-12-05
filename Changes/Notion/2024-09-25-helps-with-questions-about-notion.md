@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 2915eb5a4695c335071f839f2980e179296c71a76ee8e9d101f11fae58ec1c43
+machine_hash: f0fa0fdb7045178eef4128c2232146a2962ba0781172bc1d3be0f5df33adffb7
 product: notion
 product_name: Notion
 record:
@@ -63,6 +63,8 @@ type: change
 # Helps with questions about Notion
 
 **Notion** · 2024-09-25 · [[Themes/interface-experience|Interface Experience]] · Launch · [Official source](https://www.notion.com/releases/2024-09-25) · from [[Releases/Notion/notion-2024-09-25-https-www-notion-com-releases-2024-09-25-0d476962|Notion 2.45: Meet the new Notion AI]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -91,7 +93,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

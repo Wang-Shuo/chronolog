@@ -1,23 +1,23 @@
 ---
 card_id: opencode-2026-04-26-0c2efb
 date: '2026-04-26'
-description: 'OpenCode · 2026-04-26 · Agent Mode: Core Sent an opencode/<version>
+description: 'OpenCode · 2026-04-26 · Reliability and Performance: Core Sent an opencode/<version>
   User-Agent header with HTTP requests.'
 diffusion:
-  first_in_tracked: '[[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents,
-    new docs]]'
+  first_in_tracked: '[[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening
+    Projects is now much faster]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 1025
+  lag_days: 2715
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
-  theme: agent-mode
+  theme: reliability-performance
   tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: change
-machine_hash: 80820f5d69f2205c4044dd922503dc776a8100100248d277f69f308f02252e71
+machine_hash: 8595c12b0306d9d2b9669a6eceef6af462cd4109cce41145dd31013f47bbc1c3
 product: opencode
 product_name: OpenCode
 record:
@@ -39,18 +39,20 @@ record:
   slug: core-sent-an-opencode-version-user-agent-header-with-http-requests
   source_release: opencode-2026-04-26-v1-14-26-aeb5dc13
   source_type: opencode_changelog
-  theme: agent-mode
+  theme: reliability-performance
+  theme_resolution: semantic-boundary-review-v1
   title: Core Sent an opencode/<version> User-Agent header with HTTP requests
   type: change
 related_changes:
-- '[[Changes/Replit/2026-04-24-agent|Agent]]'
-- '[[Changes/Replit/2026-04-24-cve-auto-protect-patches-critical-vulnerabilities-automatically|CVE
-  Auto-Protect patches critical vulnerabilities automatically]]'
-- '[[Changes/Superwhisper/2026-04-24-integrated-claude-code-and-open-code-agents-for-enhanced-ai-assistance|Integrated
-  Claude Code and Open Code agents for enhanced AI assistance]]'
+- '[[Changes/Ollama/2026-04-23-improved-reliability-of-the-openclaw-onboarding-flow-in-ollama-launch|Improved
+  reliability of the OpenClaw onboarding flow in ollama launch]]'
+- '[[Changes/Cline/2026-04-24-add-periodic-memory-usage-logging|add periodic memory
+  usage logging]]'
+- '[[Changes/Open WebUI/2026-04-24-3-reliability-and-performance-changes-in-v0-9-2|3
+  Reliability and Performance changes in v0.9.2]]'
 source_release: '[[Releases/OpenCode/opencode-2026-04-26-v1-14-26-aeb5dc13|opencode-2026-04-26-v1-14-26-aeb5dc13]]'
 source_type: opencode_changelog
-theme: agent-mode
+theme: reliability-performance
 title: Core Sent an opencode/version User-Agent header with HTTP requests
 type: change
 ---
@@ -58,7 +60,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # Core Sent an opencode/<version> User-Agent header with HTTP requests
 
-**OpenCode** · 2026-04-26 · [[Themes/agent-mode|Agent Mode]] · [Official source](https://opencode.ai/changelog/v1.14.26) · from [[Releases/OpenCode/opencode-2026-04-26-v1-14-26-aeb5dc13|v1.14.26]]
+**OpenCode** · 2026-04-26 · [[Themes/reliability-performance|Reliability and Performance]] · [Official source](https://opencode.ai/changelog/v1.14.26) · from [[Releases/OpenCode/opencode-2026-04-26-v1-14-26-aeb5dc13|v1.14.26]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -77,16 +81,16 @@ type: change
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Agent Mode
+## Nearby in Reliability and Performance
 
-- Earlier: 2026-04-24 · Superwhisper · [[Changes/Superwhisper/2026-04-24-integrated-claude-code-and-open-code-agents-for-enhanced-ai-assistance|Integrated Claude Code and Open Code agents for enhanced AI assistance]]
-- Later: 2026-04-27 · ElevenLabs · [[Changes/ElevenLabs/2026-04-27-swift-sdk|Swift SDK]]
+- Earlier: 2026-04-24 · Open WebUI · [[Changes/Open WebUI/2026-04-24-3-reliability-and-performance-changes-in-v0-9-2|3 Reliability and Performance changes in v0.9.2]]
+- Later: 2026-04-27 · Raycast · [[Changes/Raycast/2026-04-27-search-menu-bar-items-added-fuzzy-search-to-find-menu-items-faster|Search Menu Bar Items : Added fuzzy search to find menu items faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

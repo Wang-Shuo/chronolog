@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: bae14fa7bdeb9001fe24f4d60c6b3b6610f23516e6c4c71ec3ce85743badcc91
+machine_hash: 464cb629813043c652c5457c48464b0295ea091924b8ea4323f0d41b213f218e
 product: kimi-code
 product_name: Kimi Code
 record:
@@ -44,12 +44,12 @@ record:
     and API endpoints
   type: change
 related_changes:
-- '[[Changes/Claude Code/2026-06-02-added-a-prompt-before-writing-to-shell-startup-files-zshenv-zlogin-bash-login-an|Added
-  a prompt before writing to shell startup files…]]'
 - '[[Changes/Google Antigravity/2026-06-02-enterprise-authentication-fix|Enterprise
   Authentication Fix]]'
 - '[[Changes/Kimi Code/2026-06-02-clarify-kimi-platform-api-key-login-labels-and-prompt-details|Clarify
   Kimi Platform API key login labels and prompt details]]'
+- '[[Changes/Devin/2026-06-03-sso-scim-jit-provisioning-and-enterprise-redirect|SSO/SCIM:
+  JIT Provisioning and Enterprise Redirect]]'
 source_release: '[[Releases/Kimi Code/kimi-code-2026-06-04-0-10-0-ed33f15c|kimi-code-2026-06-04-0-10-0-ed33f15c]]'
 source_type: kimi_code_changelog
 theme: account-access
@@ -62,6 +62,8 @@ type: change
 # Keep managed OAuth credentials scoped to their configured authentication and API endpoints
 
 **Kimi Code** · 2026-06-04 · [[Themes/account-access|Account and Access]] · [Official source](https://github.com/MoonshotAI/kimi-code/blob/main/docs/en/release-notes/changelog.md) · from [[Releases/Kimi Code/kimi-code-2026-06-04-0-10-0-ed33f15c|Kimi Code 0.10.0 (2026-06-04)]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -83,14 +85,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Account and Access
 
-- Earlier: 2026-06-02 · Kimi Code · [[Changes/Kimi Code/2026-06-02-clarify-kimi-platform-api-key-login-labels-and-prompt-details|Clarify Kimi Platform API key login labels and prompt details]]
+- Earlier: 2026-06-03 · Devin · [[Changes/Devin/2026-06-03-sso-scim-jit-provisioning-and-enterprise-redirect|SSO/SCIM: JIT Provisioning and Enterprise Redirect]]
 - Later: 2026-06-05 · GitHub Copilot CLI · [[Changes/GitHub Copilot CLI/2026-06-05-mcp-oauth-re-authentication-no-longer-fails-with-an-address-in-use-error-when-a|MCP OAuth re-authentication no longer fails with an address-in-use error…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: d0dca8c4ab5aa3a71ed8782db8eda9e9453307fc2139c382190f1219066d017e
+machine_hash: 659faebdbc9aebb29da0a83f6c7755de1153c4779b13b41ee2fad15c97843537
 product: kimi-code
 product_name: Kimi Code
 record:
@@ -45,11 +45,12 @@ record:
   title: 3 Mobile and Desktop changes in Kimi Code 0.23.0
   type: change
 related_changes:
+- '[[Changes/Microsoft 365 Copilot/2026-07-01-generated-files-inherit-sensitivity-labels-android-windows-ios-mac-web-microsoft|Generated
+  files inherit sensitivity labels Android, Windows, iOS, Mac…]]'
+- '[[Changes/OpenCode/2026-07-01-5-mobile-and-desktop-changes-in-v1-17-13|5 Mobile
+  and Desktop changes in v1.17.13]]'
 - '[[Changes/Kimi Code/2026-07-03-keep-automatic-background-updates-from-flashing-a-console-window-on-windows|Keep
   automatic background updates from flashing a console window on Windows]]'
-- '[[Changes/Replit/2026-07-03-the-redesigned-replit-desktop-app|The redesigned Replit
-  Desktop App]]'
-- '[[Changes/Windsurf/2026-07-04-devin-desktop|Devin Desktop]]'
 source_release: '[[Releases/Kimi Code/kimi-code-2026-07-06-0-23-0-6c09d1f0|kimi-code-2026-07-06-0-23-0-6c09d1f0]]'
 source_type: kimi_code_changelog
 theme: mobile-desktop
@@ -61,6 +62,8 @@ type: change
 # 3 Mobile and Desktop changes in Kimi Code 0.23.0
 
 **Kimi Code** · 2026-07-06 · [[Themes/mobile-desktop|Mobile and Desktop]] · Digest · [Official source](https://github.com/MoonshotAI/kimi-code/blob/main/docs/en/release-notes/changelog.md) · from [[Releases/Kimi Code/kimi-code-2026-07-06-0-23-0-6c09d1f0|Kimi Code 0.23.0 (2026-07-06)]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -81,7 +84,7 @@ Source: https://github.com/MoonshotAI/kimi-code/blob/main/docs/en/release-notes/
 - [[Changes/Kimi Code/2026-07-06-web-replace-the-swarm-footer-with-a-single-inline-tool-card-that-shows-live-suba|web: Replace the swarm footer with a single inline tool card that shows live…]] · Agent Mode
 - [[Changes/Kimi Code/2026-07-06-2-context-window-changes-in-kimi-code-0-23-0|2 Context Window changes in Kimi Code 0.23.0]] · Context Window
 - [[Changes/Kimi Code/2026-07-06-3-model-support-changes-in-kimi-code-0-23-0|3 Model Support changes in Kimi Code 0.23.0]] · Model Support
-- [[Changes/Kimi Code/2026-07-06-web-add-an-archived-sessions-page-in-settings-to-browse-and-restore-archived-ses|web: Add an Archived sessions page in Settings to browse and restore archived sessions]] · Search and Browsing
+- [[Changes/Kimi Code/2026-07-06-web-add-an-archived-sessions-page-in-settings-to-browse-and-restore-archived-ses|web: Add an Archived sessions page in Settings to browse and restore archived sessions]] · Projects and Workspaces
 - [[Changes/Kimi Code/2026-07-06-web-align-the-markdown-diff-code-block-with-the-design-system-code-text-keeps-th|web: Align the markdown diff code block with the design system: code text keeps…]] · Editor Experience
 - [[Changes/Kimi Code/2026-07-06-4-other-changes-in-kimi-code-0-23-0|4 other changes in Kimi Code 0.23.0]] · Other changes
 <!-- chronolog:end -->
@@ -89,14 +92,14 @@ Source: https://github.com/MoonshotAI/kimi-code/blob/main/docs/en/release-notes/
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Mobile and Desktop
 
-- Earlier: 2026-07-04 · Windsurf · [[Changes/Windsurf/2026-07-04-devin-desktop|Devin Desktop]]
-- Later: 2026-07-06 · Lovable · [[Changes/Lovable/2026-07-06-lovable-desktop-app-is-now-on-windows|Lovable Desktop app is now on Windows]]
+- Earlier: 2026-07-03 · Kimi Code · [[Changes/Kimi Code/2026-07-03-keep-automatic-background-updates-from-flashing-a-console-window-on-windows|Keep automatic background updates from flashing a console window on Windows]]
+- Later: 2026-07-06 · OpenCode · [[Changes/OpenCode/2026-07-06-14-mobile-and-desktop-changes-in-v1-17-14|14 Mobile and Desktop changes in v1.17.14]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

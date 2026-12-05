@@ -1,23 +1,24 @@
 ---
 card_id: kimi-code-2026-07-06-d0f54b
 date: '2026-07-06'
-description: 'Kimi Code · 2026-07-06 · Search and Browsing: web: Add an Archived sessions
-  page in Settings to browse and restore archived sessions. Open Settings → Archived…'
+description: 'Kimi Code · 2026-07-06 · Projects and Workspaces: web: Add an Archived
+  sessions page in Settings to browse and restore archived sessions. Open Settings
+  →…'
 diffusion:
-  first_in_tracked: '[[Changes/Descript/2020-05-28-added-ability-to-batch-delete-ignore-search-results|Added
-    ability to batch delete/ignore search results]]'
+  first_in_tracked: '[[Changes/ChatGPT/2022-12-15-conversation-history-you-ll-soon-be-able-to-view-past-conversations-with-chatgpt|Conversation
+    history: You’ll soon be able to view past conversations with ChatGPT…]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 2230
+  lag_days: 1299
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
-  theme: search-browsing
+  theme: projects-workspaces
   tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: a89c0bb1e55daba29e4021254c9daa5079ce4be2d18fdf5637b2d3faf013a437
+machine_hash: de338d2f68582b52657c168427c4d2d428a3d2aafc8ed40124084e0896709db0
 product: kimi-code
 product_name: Kimi Code
 record:
@@ -39,20 +40,21 @@ record:
   slug: web-add-an-archived-sessions-page-in-settings-to-browse-and-restore-archived-ses
   source_release: kimi-code-2026-07-06-0-23-0-6c09d1f0
   source_type: kimi_code_changelog
-  theme: search-browsing
+  theme: projects-workspaces
+  theme_resolution: semantic-boundary-review-v1
   title: 'web: Add an Archived sessions page in Settings to browse and restore archived
     sessions'
   type: change
 related_changes:
-- '[[Changes/GitHub Copilot CLI/2026-07-01-browse-resume-and-switch-between-sessions-from-the-agents-screen|Browse,
-  resume, and switch between sessions from the agents screen]]'
-- "[[Changes/Open WebUI/2026-07-01-web-search-domain-filtering-domain-allow-and-block-rules-for-web-search-results|\U0001F512
-  Web search domain filtering. Domain allow and block rules for web search…]]"
-- '[[Changes/Kimi Code/2026-07-02-save-shell-commands-to-input-history-and-recall-them-in-bash-mode-press-up-on-an|Save
-  shell commands to input history and recall them in bash mode]]'
+- '[[Changes/Claude Code/2026-06-29-added-readable-default-names-for-sessions-at-start-making-them-easier-to-identif|Added
+  readable default names for sessions at start, making them easier to identify…]]'
+- '[[Changes/GitHub Copilot CLI/2026-06-30-recover-corrupted-session-history-on-load|Recover
+  corrupted session history on load]]'
+- '[[Changes/OpenCode/2026-06-30-sdk-add-paged-durable-session-history|SDK Add paged
+  durable session history]]'
 source_release: '[[Releases/Kimi Code/kimi-code-2026-07-06-0-23-0-6c09d1f0|kimi-code-2026-07-06-0-23-0-6c09d1f0]]'
 source_type: kimi_code_changelog
-theme: search-browsing
+theme: projects-workspaces
 title: 'web: Add an Archived sessions page in Settings to browse and restore archived
   sessions'
 type: change
@@ -61,7 +63,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # web: Add an Archived sessions page in Settings to browse and restore archived sessions
 
-**Kimi Code** · 2026-07-06 · [[Themes/search-browsing|Search and Browsing]] · [Official source](https://github.com/MoonshotAI/kimi-code/blob/main/docs/en/release-notes/changelog.md) · from [[Releases/Kimi Code/kimi-code-2026-07-06-0-23-0-6c09d1f0|Kimi Code 0.23.0 (2026-07-06)]]
+**Kimi Code** · 2026-07-06 · [[Themes/projects-workspaces|Projects and Workspaces]] · [Official source](https://github.com/MoonshotAI/kimi-code/blob/main/docs/en/release-notes/changelog.md) · from [[Releases/Kimi Code/kimi-code-2026-07-06-0-23-0-6c09d1f0|Kimi Code 0.23.0 (2026-07-06)]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -82,16 +86,16 @@ type: change
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Search and Browsing
+## Nearby in Projects and Workspaces
 
-- Earlier: 2026-07-02 · Kimi Code · [[Changes/Kimi Code/2026-07-02-save-shell-commands-to-input-history-and-recall-them-in-bash-mode-press-up-on-an|Save shell commands to input history and recall them in bash mode]]
-- Later: 2026-07-08 · Devin · [[Changes/Devin/2026-07-08-redesigned-review-comment-composer|Redesigned Review Comment Composer]]
+- Earlier: 2026-06-30 · OpenCode · [[Changes/OpenCode/2026-06-30-sdk-add-paged-durable-session-history|SDK Add paged durable session history]]
+- Later: 2026-07-07 · GitHub Copilot CLI · [[Changes/GitHub Copilot CLI/2026-07-07-keep-session-resume-working-when-token-timing-includes-fractional-milliseconds|Keep session resume working when token timing includes fractional milliseconds]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-05-28 · Descript · [[Changes/Descript/2020-05-28-added-ability-to-batch-delete-ignore-search-results|Added ability to batch delete/ignore search results]]
+- Earliest classified record in the tracked set (unreviewed): 2022-12-15 · ChatGPT · [[Changes/ChatGPT/2022-12-15-conversation-history-you-ll-soon-be-able-to-view-past-conversations-with-chatgpt|Conversation history: You’ll soon be able to view past conversations with ChatGPT…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

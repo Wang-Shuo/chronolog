@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 2aa86eb328ad5a65f8b608dcc435c4a032d4417e4a4cab00ad0fb3e87aa6d00b
+machine_hash: c450f61c1ea87f5915a659d2da875b85d18a068741c8141acab4434e623ea600
 product: windsurf
 product_name: Windsurf
 record:
@@ -72,6 +72,8 @@ type: change
 # A saved sign-in keeps working after updating on machines where the editor's own…
 
 **Windsurf** · 2026-10-24 · [[Themes/account-access|Account and Access]] · [Official source](https://docs.devin.ai/desktop/changelog#v3-11-216) · from [[Releases/Windsurf/windsurf-2026-10-24-v3-11-216-5e8fa8fb|v3.11.216]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -97,7 +99,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

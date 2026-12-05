@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 91f29b5f0ec60be51d30c9e9739cc23558d2a4385d44c664eb8849c85b9dc55d
+machine_hash: dbef456cf9f7b97f6e17c6cd0936d20035498915a5685890d28ff3fd8ab2aeda
 product: cursor
 product_name: Cursor
 record:
@@ -60,6 +60,8 @@ type: change
 # Multiple Command-K, Copilot++ UI
 
 **Cursor** · 2023-12-29 · [[Themes/editor-experience|Editor Experience]] · [Official source](https://cursor.com/changelog/0-21-0) · from [[Releases/Cursor/cursor-2023-12-29-0-21-0-https-cursor-com-changelog-0-21-0-9a36334f|Multiple Command-K, Copilot++ UI]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -82,7 +84,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: change
-machine_hash: d8b1e4a52d4b791f31b53429d37fdd0e69246c61bed6b0e89cdd0a24fe5914e9
+machine_hash: 911f3e473a9a927349c85a531ebcd4e35d56fce71c65a51bca579e769ae75a74
 product: windsurf
 product_name: Windsurf
 record:
@@ -71,6 +71,8 @@ type: change
 # The status bar no longer disappears after you switch from Agent mode to IDE mode
 
 **Windsurf** · 2026-10-26 · [[Themes/agent-mode|Agent Mode]] · [Official source](https://docs.devin.ai/desktop/changelog#v3-11-228) · from [[Releases/Windsurf/windsurf-2026-10-26-v3-11-228-40b60cc1|v3.11.228]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -99,7 +101,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: pricing
-machine_hash: fc5c01ce96d529eae791821e51bbe3eba6e90f581bcee0325e511ed721ea1018
+machine_hash: 5c8fc290891691c670f8cd9cc175a46bd5b0faea5512599a92022aed7e5fe732
 product: raycast
 product_name: Raycast
 record:
@@ -63,12 +63,12 @@ record:
     much faster…'
   type: change
 related_changes:
-- '[[Changes/OpenClaw/2026-10-08-claude-haiku-5-5-you-can-select-haiku-5-5-through-the-anthropic-api-and-claude-c|Claude
-  Haiku 5.5. You can select Haiku 5.5 through the Anthropic API and Claude CLI]]'
 - '[[Changes/Claude Code/2026-10-09-updated-cost-the-status-line-max-budget-usd-and-the-sdk-s-cost-figures-to-price|Updated
   /cost, the status line, --max-budget-usd and the SDK''s cost figures…]]'
 - '[[Changes/Lovable/2026-10-09-get-a-warning-before-your-credits-run-out|Get a warning
   before your credits run out]]'
+- '[[Changes/Lovable/2026-10-09-enterprise-credit-balances-now-appear-as-numbers|Enterprise
+  credit balances now appear as numbers]]'
 source_release: '[[Releases/Raycast/raycast-2026-10-09-windows-2-7-96930609|raycast-2026-10-09-windows-2-7-96930609]]'
 source_type: raycast_changelog
 theme: pricing-model
@@ -81,6 +81,8 @@ type: change
 # AI : Made AI requests smaller, so local models reply to a simple message much faster…
 
 **Raycast** · 2026-10-09 · [[Themes/pricing-model|Pricing Model]] · Pricing · [Official source](https://www.raycast.com/changelog/windows/2-7) · from [[Releases/Raycast/raycast-2026-10-09-windows-2-7-96930609|Raycast windows 2.7]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -93,7 +95,7 @@ type: change
 ## Also in this release
 
 - [[Changes/Raycast/2026-10-09-4-developer-workflow-changes-in-raycast-windows-2-7|4 Developer Workflow changes in Raycast windows 2.7]] · Developer Workflow
-- [[Changes/Raycast/2026-10-09-file-search-improved-cpu-and-memory-utilization-file-search-should-now-use-rough|File Search : Improved CPU and memory utilization]] · Memory and Personalization
+- [[Changes/Raycast/2026-10-09-file-search-improved-cpu-and-memory-utilization-file-search-should-now-use-rough|File Search : Improved CPU and memory utilization]] · Reliability and Performance
 - [[Changes/Raycast/2026-10-09-2-model-support-changes-in-raycast-windows-2-7|2 Model Support changes in Raycast windows 2.7]] · Model Support
 - [[Changes/Raycast/2026-10-09-2-automation-and-scheduling-changes-in-raycast-windows-2-7|2 Automation and Scheduling changes in Raycast windows 2.7]] · Automation and Scheduling
 - [[Changes/Raycast/2026-10-09-custom-ai-providers-you-can-now-give-custom-provider-models-raycast-s-web-search|Custom AI Providers]] · Search and Browsing
@@ -108,14 +110,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Pricing Model
 
-- Earlier: 2026-10-09 · Lovable · [[Changes/Lovable/2026-10-09-get-a-warning-before-your-credits-run-out|Get a warning before your credits run out]]
+- Earlier: 2026-10-09 · Lovable · [[Changes/Lovable/2026-10-09-enterprise-credit-balances-now-appear-as-numbers|Enterprise credit balances now appear as numbers]]
 - Later: 2026-10-09 · Raycast · [[Changes/Raycast/2026-10-09-ai-made-ai-requests-smaller-so-local-models-reply-to-a-simple-message-much-faste-aebf65|AI : Made AI requests smaller, so local models reply to a simple message much faster…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

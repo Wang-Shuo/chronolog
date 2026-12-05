@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 8157ba800a79cb6f759262fdd768c87ed9e85d1978dc70f48716ceb9775fbf72
+machine_hash: 5a7f1c4bda80e5f2f52a39fe3afa31bb96039c0c90cb0296fb42b52d973cb805
 product: lm-studio
 product_name: LM Studio
 record:
@@ -41,12 +41,11 @@ record:
   title: By default, filter Staff Picks to models that can fit on your device
   type: change
 related_changes:
+- '[[Changes/Claude/2025-08-05-claude-opus-4-1|Claude Opus 4.1]]'
 - '[[Changes/Cline/2025-08-05-adding-anthropic-opus-4-1-by-arafatkatze-in-https-github-com-cline-cline-pull-53|Adding
   Anthropic opus 4.1]]'
 - '[[Changes/Codex CLI/2025-08-05-introduces-the-oss-flag-so-codex-cli-can-be-used-with-the-new-open-weight-models|Introduces
   the --oss flag so Codex CLI can be used with the new open-weight models…]]'
-- '[[Changes/Gemini CLI/2025-08-05-20-model-support-changes-in-v0-1-17|20 Model Support
-  changes in v0.1.17]]'
 source_release: '[[Releases/LM Studio/lm-studio-2025-08-05-0-3-21-7daff271|lm-studio-2025-08-05-0-3-21-7daff271]]'
 source_type: lmstudio_changelog
 theme: model-support
@@ -58,6 +57,8 @@ type: change
 # By default, filter Staff Picks to models that can fit on your device
 
 **LM Studio** · 2025-08-05 · [[Themes/model-support|Model Support]] · [Official source](https://lmstudio.ai/changelog/lmstudio/lmstudio-v0.3.21) · from [[Releases/LM Studio/lm-studio-2025-08-05-0-3-21-7daff271|LM Studio 0.3.21]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -77,14 +78,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Model Support
 
-- Earlier: 2025-08-05 · Gemini CLI · [[Changes/Gemini CLI/2025-08-05-20-model-support-changes-in-v0-1-17|20 Model Support changes in v0.1.17]]
+- Earlier: 2025-08-05 · Codex CLI · [[Changes/Codex CLI/2025-08-05-introduces-the-oss-flag-so-codex-cli-can-be-used-with-the-new-open-weight-models|Introduces the --oss flag so Codex CLI can be used with the new open-weight models…]]
 - Later: 2025-08-05 · Ollama · [[Changes/Ollama/2025-08-05-3-model-support-changes-in-v0-11-0|3 Model Support changes in v0.11.0]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 816eda44c01592857d1a2de84b16163f6f58671b8926d2586fe0dddb1fa2cbc2
+machine_hash: ac345337a0edecda48c627e97300010a6162925d6b287e75eab88549ba274cfe
 product: descript
 product_name: Descript
 record:
@@ -68,6 +68,8 @@ type: change
 # Scene toolbar
 
 **Descript** · 2025-02-11 · [[Themes/file-data|Files and Data]] · Launch · [Official source](https://feedback.descript.com/changelog/release-version-108) · from [[Releases/Descript/descript-2025-02-11-67ab977b354800cdb65c181c-b474aa11|Release Version 108]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -84,7 +86,7 @@ type: change
 - [[Changes/Descript/2025-02-11-add-scene-in-script-toolbar|Add scene in Script toolbar]] · Interface Experience
 - [[Changes/Descript/2025-02-11-smart-transitions|Smart Transitions]] · Interface Experience
 - [[Changes/Descript/2025-02-11-eye-contact|Eye contact]] · Multimodal Input
-- [[Changes/Descript/2025-02-11-exclusive-to-business-and-enterprise-users-improved-custom-ai-speakers|Exclusive to Business and Enterprise users — improved custom AI speakers]] · Enterprise and Administration
+- [[Changes/Descript/2025-02-11-exclusive-to-business-and-enterprise-users-improved-custom-ai-speakers|Exclusive to Business and Enterprise users — improved custom AI speakers]] · Voice and Audio
 - [[Changes/Descript/2025-02-11-editor-updates|Editor updates]] · Editor Experience
 - [[Changes/Descript/2025-02-11-translated-dubbing-and-captions-support-for-chinese-japanese-and-korean|Translated dubbing and captions support for Chinese, Japanese and Korean]] · Enterprise and Administration
 - [[Changes/Descript/2025-02-11-improvements-to-working-with-scenes-and-layouts|Improvements to working with Scenes and Layouts]] · Multimodal Input
@@ -100,7 +102,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-in-document-export-there-s-a-field-where-the-user-can-add-the-number-of-seconds|Timecode offset]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-in-document-export-there-s-a-field-where-the-user-can-add-the-number-of-seconds|Timecode offset]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

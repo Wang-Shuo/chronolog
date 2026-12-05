@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: launch
-machine_hash: 63bc2a5eb531dde645830705b876ec5a44c64d6fd6192108f22f62ed90f32304
+machine_hash: 883f1c726cc554f4453f4705b5ed6ea3e431b2b1101847c98811e6281788b66e
 product: replit
 product_name: Replit
 record:
@@ -65,6 +65,8 @@ type: change
 # Build with new OpenAI and Anthropic models
 
 **Replit** · 2026-09-25 · [[Themes/model-support|Model Support]] · Launch · [Official source](https://docs.replit.com/updates/2026/09/25/changelog) · from [[Releases/Replit/replit-2026-09-25-2026-09-25-5a45f4f9|Replit updates — 2026-09-25]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -81,7 +83,7 @@ type: change
 - [[Changes/Replit/2026-09-25-build-and-test-airwallex-integrations|Build and test Airwallex integrations]] · Apps and Integrations
 - [[Changes/Replit/2026-09-25-create-replit-apps-through-muse|Create Replit apps through Muse]] · Apps and Integrations
 - [[Changes/Replit/2026-09-25-control-access-to-design-systems-and-slide-templates|Control access to design systems and slide templates]] · Safety and Privacy
-- [[Changes/Replit/2026-09-25-build-apps-for-meta-devices|Build apps for Meta devices]] · Apps and Integrations
+- [[Changes/Replit/2026-09-25-build-apps-for-meta-devices|Build apps for Meta devices]] · Agent Mode
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
@@ -94,7 +96,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

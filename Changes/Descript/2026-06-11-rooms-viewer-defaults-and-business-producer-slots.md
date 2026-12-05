@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 4ed1fbfcaae73f92f319130661a5b588a526554d0f7a1872a12c927fe6fb5106
+machine_hash: 8d8c8bd5e4a0d52f8e74bc0704b959e4617fc0348a002a2b53ac42c5b11d1a55
 product: descript
 product_name: Descript
 record:
@@ -68,6 +68,8 @@ type: change
 # Rooms: viewer defaults and Business producer slots
 
 **Descript** · 2026-06-11 · [[Themes/multimodal|Multimodal Input]] · Launch · [Official source](https://feedback.descript.com/changelog/release-round-upjune-11th-2026) · from [[Releases/Descript/descript-2026-06-11-6a2b3bab1b3cd1eee09fe520-f254003b|Release round-up—June 11th, 2026]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -111,7 +113,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

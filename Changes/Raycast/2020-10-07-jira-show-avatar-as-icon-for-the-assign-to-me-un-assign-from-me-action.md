@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 813f5afc5ca7890a7d996736e39f79ec61b7c3c42cae66ddbeff0fab45471ce2
+machine_hash: 4509392839d3c645a786a2debc231cad25af4440331cde0643639438313030ed
 product: raycast
 product_name: Raycast
 record:
@@ -43,12 +43,12 @@ record:
   title: 'Jira: Show avatar as icon for the assign to me / un-assign from me action'
   type: change
 related_changes:
+- '[[Changes/Raycast/2020-09-02-2-apps-and-integrations-changes-in-raycast-macos-v1-0-25-1|2
+  Apps and Integrations changes in Raycast macos-v1 0.25.1]]'
 - '[[Changes/Raycast/2020-09-08-3-apps-and-integrations-changes-in-raycast-macos-v1-0-26-3|3
   Apps and Integrations changes in Raycast macos-v1 0.26.3]]'
 - '[[Changes/Raycast/2020-09-16-4-apps-and-integrations-changes-in-raycast-macos-v1-0-27-1|4
   Apps and Integrations changes in Raycast macos-v1 0.27.1]]'
-- '[[Changes/Raycast/2020-09-22-root-search-added-support-for-more-partial-search-terms-including-the-package-na|Root
-  Search: Added support for more partial search terms including the package name…]]'
 source_release: '[[Releases/Raycast/raycast-2020-10-07-macos-v1-0-30-0-8fd0b0d1|raycast-2020-10-07-macos-v1-0-30-0-8fd0b0d1]]'
 source_type: raycast_changelog
 theme: apps-integrations
@@ -60,6 +60,8 @@ type: change
 # Jira: Show avatar as icon for the assign to me / un-assign from me action
 
 **Raycast** · 2020-10-07 · [[Themes/apps-integrations|Apps and Integrations]] · [Official source](https://www.raycast.com/changelog/macos-v1/0-30-0) · from [[Releases/Raycast/raycast-2020-10-07-macos-v1-0-30-0-8fd0b0d1|Raycast macos-v1 0.30.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -81,14 +83,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Apps and Integrations
 
-- Earlier: 2020-09-22 · Raycast · [[Changes/Raycast/2020-09-22-root-search-added-support-for-more-partial-search-terms-including-the-package-na|Root Search: Added support for more partial search terms including the package name…]]
-- Later: 2020-10-16 · Raycast · [[Changes/Raycast/2020-10-16-favorites|Favorites]]
+- Earlier: 2020-09-16 · Raycast · [[Changes/Raycast/2020-09-16-4-apps-and-integrations-changes-in-raycast-macos-v1-0-27-1|4 Apps and Integrations changes in Raycast macos-v1 0.27.1]]
+- Later: 2020-10-16 · Raycast · [[Changes/Raycast/2020-10-16-jira-projects-and-filters-are-now-searchable-and-not-limited-to-a-fixed-number-o|Jira : Projects and filters are now searchable and not limited to a fixed number…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

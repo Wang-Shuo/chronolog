@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 59e6b5868d65cfc879e75e6d1e53616152f037cf846526097a3a6b50a8811c49
+machine_hash: 826cdf939aa27f49073ef433e73f5752aa72bd2a42a24b8ca1cba1f413cac02a
 product: recraft
 product_name: Recraft
 record:
@@ -42,9 +42,9 @@ record:
   title: Rename custom styles
   type: change
 related_changes:
+- '[[Changes/Dify/2025-06-16-conversation-panel-optimization-we-ve-fine-tuned-the-width-adjustment-logic-for|Conversation
+  Panel Optimization]]'
 - '[[Changes/Midjourney/2025-06-16-basic-instructions|Basic Instructions]]'
-- '[[Changes/Midjourney/2025-06-17-if-you-wanna-switch-back-to-v6-1-go-under-the-web-settings-on-your-prompt-bar-or|If
-  you wanna switch back to V6.1 go under the web settings on your prompt bar…]]'
 - '[[Changes/Raycast/2025-06-17-notes-added-keyboard-shortcut-for-creating-a-link-l|Notes:
   Added keyboard shortcut for creating a link ⌘L]]'
 source_release: '[[Releases/Recraft/recraft-2025-06-17-68af3ccdb6773435553dd079-844e5c5e|recraft-2025-06-17-68af3ccdb6773435553dd079-844e5c5e]]'
@@ -58,6 +58,8 @@ type: change
 # Rename custom styles
 
 **Recraft** · 2025-06-17 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://feedback.recraft.ai/changelog/you-can-now-rename-custom-styles) · from [[Releases/Recraft/recraft-2025-06-17-68af3ccdb6773435553dd079-844e5c5e|You can now rename custom styles]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -80,7 +82,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

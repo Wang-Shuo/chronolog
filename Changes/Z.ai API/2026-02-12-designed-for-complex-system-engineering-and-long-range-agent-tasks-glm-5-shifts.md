@@ -1,23 +1,23 @@
 ---
 card_id: zai-api-2026-02-12-9ed0d7
 date: '2026-02-12'
-description: 'Z.ai API · 2026-02-12 · Reliability and Performance: Designed for complex
-  system engineering and long-range Agent tasks, GLM-5 shifts the paradigm from coding…'
+description: 'Z.ai API · 2026-02-12 · Model Support: Designed for complex system engineering
+  and long-range Agent tasks, GLM-5 shifts the paradigm from coding to…'
 diffusion:
-  first_in_tracked: '[[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening
-    Projects is now much faster]]'
+  first_in_tracked: '[[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We
+    made more improvements to the ChatGPT model!]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 2642
+  lag_days: 1130
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
-  theme: reliability-performance
+  theme: model-support
   tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: change
-machine_hash: 91c3a4f7324c48cac0a3f89de23245972ece82909c8aa4da72e1332843f0f0c1
+machine_hash: 6d4ece16f3b9bb7e23c563f4d82c3e7b2bc72673121aedaa2a11bef2017e9d9f
 product: zai-api
 product_name: Z.ai API
 record:
@@ -43,30 +43,27 @@ record:
   slug: designed-for-complex-system-engineering-and-long-range-agent-tasks-glm-5-shifts
   source_release: zai-api-2026-02-12-2026-02-12-glm-5-6afae301
   source_type: zai_changelog
-  theme: reliability-performance
-  theme_matches:
-  - matched_terms:
-    - agent
-    score: 50
-    theme: agent-mode
-  - matched_terms:
-    - performance
-    score: 50
-    theme: reliability-performance
-  theme_resolution: manual-semantic-rule-v1
+  theme: model-support
+  theme_resolution: evidence-bound-semantic-review-v1
+  theme_review:
+    rationale: The excerpt describes the capabilities of a named model version.
+    reviewed_on: '2026-11-10'
+    reviewer: Codex · archived-evidence semantic review
+    source_sha256: 9d476ee57ff1c4bf30a68c4d812f3a298feb5f583387db4300a4a947315102d7
+    theme: model-support
   title: Designed for complex system engineering and long-range Agent tasks, GLM-5
     shifts…
   type: change
 related_changes:
-- '[[Changes/Open WebUI/2026-02-12-16-reliability-and-performance-changes-in-v0-8-0|16
-  Reliability and Performance changes in v0.8.0]]'
-- '[[Changes/OpenCode/2026-02-12-desktop-add-diff-virtualization-to-improve-performance-for-large-diffs|Desktop
-  Add diff virtualization to improve performance for large diffs]]'
-- '[[Changes/Windsurf/2026-02-12-addressed-multiple-memory-leaks|Addressed multiple
-  memory leaks]]'
+- '[[Changes/OpenCode/2026-02-12-core-tool-outputs-are-now-more-llm-friendly|Core
+  Tool outputs are now more LLM-friendly]]'
+- '[[Changes/OpenCode/2026-02-12-allow-model-configurations-without-npm-api-provider-details|Allow
+  model configurations without npm/api provider details]]'
+- '[[Changes/Z.ai API/2026-02-12-it-directly-benchmarks-against-claude-opus-4-5-in-code-logic-density-and-systems|It
+  directly benchmarks against Claude Opus 4.5 in code-logic density…]]'
 source_release: '[[Releases/Z.ai API/zai-api-2026-02-12-2026-02-12-glm-5-6afae301|zai-api-2026-02-12-2026-02-12-glm-5-6afae301]]'
 source_type: zai_changelog
-theme: reliability-performance
+theme: model-support
 title: Designed for complex system engineering and long-range Agent tasks, GLM-5 shifts…
 type: change
 ---
@@ -74,7 +71,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # Designed for complex system engineering and long-range Agent tasks, GLM-5 shifts…
 
-**Z.ai API** · 2026-02-12 · [[Themes/reliability-performance|Reliability and Performance]] · [Official source](https://docs.z.ai/release-notes/new-released) · from [[Releases/Z.ai API/zai-api-2026-02-12-2026-02-12-glm-5-6afae301|GLM-5]]
+**Z.ai API** · 2026-02-12 · [[Themes/model-support|Model Support]] · [Official source](https://docs.z.ai/release-notes/new-released) · from [[Releases/Z.ai API/zai-api-2026-02-12-2026-02-12-glm-5-6afae301|GLM-5]]
+
+Theme classification reviewed: 2026-11-10 · Codex · archived-evidence semantic review. This is not a capability launch-date review.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -90,16 +89,16 @@ type: change
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Reliability and Performance
+## Nearby in Model Support
 
-- Earlier: 2026-02-12 · Windsurf · [[Changes/Windsurf/2026-02-12-addressed-multiple-memory-leaks|Addressed multiple memory leaks]]
-- Later: 2026-02-13 · ChatGPT · [[Changes/ChatGPT/2026-02-13-performance-improvements-we-ve-made-multiple-performance-enhancements-to-improve|Performance improvements]]
+- Earlier: 2026-02-12 · OpenCode · [[Changes/OpenCode/2026-02-12-allow-model-configurations-without-npm-api-provider-details|Allow model configurations without npm/api provider details]]
+- Later: 2026-02-13 · ChatGPT · [[Changes/ChatGPT/2026-02-13-as-previously-announced-we-have-retired-gpt-4o-gpt-4-1-gpt-4-1-mini-and-openai-o|Retiring GPT-4o and other legacy models]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

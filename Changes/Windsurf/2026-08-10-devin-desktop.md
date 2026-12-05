@@ -1,24 +1,24 @@
 ---
 card_id: windsurf-2026-08-10-bbeb21
 date: '2026-08-10'
-description: 'Windsurf · 2026-08-10 · Mobile and Desktop: "Restart to Update" now
+description: 'Windsurf · 2026-08-10 · Developer Workflow: "Restart to Update" now
   asks for confirmation when local agents are still working and says how many will
   be…'
 diffusion:
-  first_in_tracked: '[[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command
-    + R to insert a speaker label (ctrl + R on Windows)]]'
+  first_in_tracked: '[[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter
+    Colors]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 2829
+  lag_days: 2890
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
-  theme: mobile-desktop
+  theme: developer-workflow
   tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 932ab40321039322637fa6da7dd388b6684c72475af0b3f56a4296ad7b3bc465
+machine_hash: 9d5d94751e4848076f46d8f3331f7d6071e59168ae3ca76528ae8a624b601f84
 product: windsurf
 product_name: Windsurf
 record:
@@ -62,18 +62,20 @@ record:
   slug: devin-desktop
   source_release: windsurf-2026-08-10-v3-7-16-bb404410
   source_type: windsurf_changelog
-  theme: mobile-desktop
+  theme: developer-workflow
+  theme_resolution: semantic-boundary-review-v1
   title: Devin Desktop
   type: change
 related_changes:
-- '[[Changes/ElevenLabs/2026-08-10-android-sdk|Android SDK]]'
-- '[[Changes/GitHub Copilot CLI/2026-08-10-2-mobile-and-desktop-changes-in-v1-0-79|2
-  Mobile and Desktop changes in v1.0.79]]'
-- '[[Changes/OpenCode/2026-08-10-2-mobile-and-desktop-changes-in-v1-18-16|2 Mobile
-  and Desktop changes in v1.18.16]]'
+- '[[Changes/Codex CLI/2026-08-07-15-developer-workflow-changes-in-rust-v0-147-0|15
+  Developer Workflow changes in rust-v0.147.0]]'
+- '[[Changes/Cline/2026-08-09-include-files-that-were-untracked-when-a-snapshot-was-taken-in-checkpoint-diffs|Include
+  files that were untracked when a snapshot was taken in checkpoint diffs…]]'
+- '[[Changes/GitHub Copilot CLI/2026-08-10-4-developer-workflow-changes-in-v1-0-79|4
+  Developer Workflow changes in v1.0.79]]'
 source_release: '[[Releases/Windsurf/windsurf-2026-08-10-v3-7-16-bb404410|windsurf-2026-08-10-v3-7-16-bb404410]]'
 source_type: windsurf_changelog
-theme: mobile-desktop
+theme: developer-workflow
 title: Devin Desktop
 type: change
 ---
@@ -81,7 +83,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # Devin Desktop
 
-**Windsurf** · 2026-08-10 · [[Themes/mobile-desktop|Mobile and Desktop]] · Launch · [Official source](https://docs.devin.ai/desktop/changelog#v3-7-16) · from [[Releases/Windsurf/windsurf-2026-08-10-v3-7-16-bb404410|v3.7.16]]
+**Windsurf** · 2026-08-10 · [[Themes/developer-workflow|Developer Workflow]] · Launch · [Official source](https://docs.devin.ai/desktop/changelog#v3-7-16) · from [[Releases/Windsurf/windsurf-2026-08-10-v3-7-16-bb404410|v3.7.16]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -112,16 +116,16 @@ type: change
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Mobile and Desktop
+## Nearby in Developer Workflow
 
-- Earlier: 2026-08-10 · OpenCode · [[Changes/OpenCode/2026-08-10-2-mobile-and-desktop-changes-in-v1-18-16|2 Mobile and Desktop changes in v1.18.16]]
-- Later: 2026-08-11 · Microsoft 365 Copilot · [[Changes/Microsoft 365 Copilot/2026-08-11-outlook-copilot-provides-coaching-feedback-in-chat-as-you-draft-edit-and-format|Outlook: Copilot provides coaching feedback in chat as you draft, edit, and format…]]
+- Earlier: 2026-08-10 · GitHub Copilot CLI · [[Changes/GitHub Copilot CLI/2026-08-10-4-developer-workflow-changes-in-v1-0-79|4 Developer Workflow changes in v1.0.79]]
+- Later: 2026-08-11 · Gemini CLI · [[Changes/Gemini CLI/2026-08-11-4-developer-workflow-changes-in-v0-55-1|4 Developer Workflow changes in v0.55.1]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

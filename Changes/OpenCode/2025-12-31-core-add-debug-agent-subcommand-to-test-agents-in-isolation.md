@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: change
-machine_hash: 88ac494147140c947a0e3623bf2997ac1cfca57d3eb63f57114c47eb56dac366
+machine_hash: a29842b8bcda97c6c61a1a62774b8e263533a48769a3a4211b5ff4952fbc7382
 product: opencode
 product_name: OpenCode
 record:
@@ -43,10 +43,9 @@ record:
   title: Core Add debug agent subcommand to test agents in isolation
   type: change
 related_changes:
+- '[[Changes/Lovable/2025-12-23-tasks|Tasks]]'
 - '[[Changes/Dify/2025-12-25-2-agent-mode-changes-in-1-11-2|2 Agent Mode changes in
   1.11.2]]'
-- '[[Changes/Manus/2025-12-29-manus-is-joining-meta-nothing-changes-for-you-same-team-same-product-same-commit|Manus''s
-  next step]]'
 - '[[Changes/OpenCode/2025-12-30-desktop-more-defensive-agent-access-in-desktop-application|Desktop
   More defensive agent access in desktop application]]'
 source_release: '[[Releases/OpenCode/opencode-2025-12-31-v1-0-220-7bc2d0ad|opencode-2025-12-31-v1-0-220-7bc2d0ad]]'
@@ -60,6 +59,8 @@ type: change
 # Core Add debug agent subcommand to test agents in isolation
 
 **OpenCode** · 2025-12-31 · [[Themes/agent-mode|Agent Mode]] · [Official source](https://opencode.ai/changelog/v1.0.220) · from [[Releases/OpenCode/opencode-2025-12-31-v1-0-220-7bc2d0ad|v1.0.220]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,7 +87,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

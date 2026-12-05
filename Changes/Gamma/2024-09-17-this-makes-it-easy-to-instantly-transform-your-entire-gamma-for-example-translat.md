@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: e26cf17877ad8eb0c6fae23a94123b9920000078bd7e863450c7e0ab27e16311
+machine_hash: 4f64417cefc3a67a0c71d552a61f8501964d2723d7895e5bbaa2fbe99dea84b5
 product: gamma
 product_name: Gamma
 record:
@@ -62,6 +62,8 @@ type: change
 # This makes it easy to instantly transform your entire gamma - for example, translate…
 
 **Gamma** · 2024-09-17 · [[Themes/presentation-creation|Presentation Creation]] · [Official source](https://ideas.gamma.app/changelog/edit-all-cards-with-ai) · from [[Releases/Gamma/gamma-2024-09-17-66e8c2879671b770e4bd40aa-353b449d|Edit all cards with AI]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,7 +88,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2021-07-09 · Synthesia · [[Changes/Synthesia/2021-07-09-you-can-now-import-powerpoint-presentations-and-turn-them-into-engaging-videos|Import PowerPoint presentations]]
+- Earliest classified record in the tracked set (unreviewed): 2021-07-09 · Synthesia · [[Changes/Synthesia/2021-07-09-you-can-now-import-powerpoint-presentations-and-turn-them-into-engaging-videos|Import PowerPoint presentations]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

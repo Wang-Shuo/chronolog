@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 1b562a5f3747cd399f741137972cda59072253cff36768c0072863ed5fea752c
+machine_hash: bb9a32d39d6898a678e030a22a8ae35f6c0406ea64a025e01c5fff92693da9f2
 product: raycast
 product_name: Raycast
 record:
@@ -43,7 +43,8 @@ record:
   title: New command to toggle Bluetooth
   type: change
 related_changes:
-- '[[Changes/Raycast/2021-05-12-quicklinks|Quicklinks]]'
+- '[[Changes/Raycast/2021-04-13-script-commands-add-refreshtime-parameter-for-inline-scripts-to-the-create-scrip|Script
+  Commands: Add refreshTime parameter for inline scripts…]]'
 - '[[Changes/Raycast/2021-05-12-linear-added-a-preference-for-remembering-the-last-selected-project-in-create-is|Linear
   : Added a preference for remembering the last selected project in Create…]]'
 - '[[Changes/Raycast/2021-05-19-you-can-now-paste-any-link-into-the-raycast-search-bar-and-one-of-the-results-wi|Paste
@@ -59,6 +60,8 @@ type: change
 # New command to toggle Bluetooth
 
 **Raycast** · 2021-05-26 · [[Themes/developer-workflow|Developer Workflow]] · [Official source](https://www.raycast.com/changelog/macos-v1/1-16-0) · from [[Releases/Raycast/raycast-2021-05-26-macos-v1-1-16-0-a1ad7d69|Raycast macos-v1 1.16.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -85,7 +88,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
+- Earliest classified record in the tracked set (unreviewed): 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

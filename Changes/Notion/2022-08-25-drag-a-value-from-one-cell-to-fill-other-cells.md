@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: caf9eee0181726721c368b5cf60faecde7791239d5fb10997e8db3cecae82909
+machine_hash: 17ae68e852adb2fd13b478f76214766feb7f09d599a387c637093fca8e5ee4f9
 product: notion
 product_name: Notion
 record:
@@ -71,6 +71,8 @@ type: change
 # Drag a value from one cell to fill other cells
 
 **Notion** · 2022-08-25 · [[Themes/developer-workflow|Developer Workflow]] · Launch · [Official source](https://www.notion.com/releases/2022-08-25) · from [[Releases/Notion/notion-2022-08-25-https-www-notion-com-releases-2022-08-25-3c4bbec4|Easier database editing & more]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -102,7 +104,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
+- Earliest classified record in the tracked set (unreviewed): 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

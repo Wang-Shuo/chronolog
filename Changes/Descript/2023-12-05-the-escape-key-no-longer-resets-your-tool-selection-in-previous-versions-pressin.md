@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 1b83993296cb00908ebeae6b81fed51de595d4f1b129773429060dfe4c1af3d5
+machine_hash: 5a13e2a4014ea789238094a2c415d1b851bf91915f37d2433dbcd43c95767467
 product: descript
 product_name: Descript
 record:
@@ -61,6 +61,8 @@ type: change
 # The escape key no longer resets your Tool selection
 
 **Descript** · 2023-12-05 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://feedback.descript.com/changelog/release-version-7821) · from [[Releases/Descript/descript-2023-12-05-656e26a9b35bd6ff6af3afdf-ae239196|Release Version 78.2.1]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -75,7 +77,7 @@ type: change
 - [[Changes/Descript/2023-12-05-we-ve-fixed-several-bugs-related-to-the-new-wordless-media-in-the-script-that-sh|Descript fixes several bugs related to the new wordless media in the script…]] · Reliability and Performance
 - [[Changes/Descript/2023-12-05-ai-speaker-authorization-has-been-simplified-so-you-can-upload-a-consent-stateme|AI Speaker authorization has been simplified, so you can Upload a consent statement…]] · Safety and Privacy
 - [[Changes/Descript/2023-12-05-command-e-https-help-descript-com-hc-en-us-articles-10255582172173-keyboard-shor|Command…]] · Memory and Personalization
-- [[Changes/Descript/2023-12-05-general-updates|General Updates]] · Reliability and Performance
+- [[Changes/Descript/2023-12-05-general-updates|General Updates]] · Editor Experience
 - [[Changes/Descript/2023-12-05-ai-action-groups|AI Action groups]] · Interface Experience
 - [[Changes/Descript/2023-12-05-stock-ai-speakers-can-no-longer-be-used-to-replace-overdub-pre-recorded-material|Stock AI Speakers can no longer be used to Replace → Overdub pre-recorded material]] · Other changes
 <!-- chronolog:end -->
@@ -90,7 +92,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

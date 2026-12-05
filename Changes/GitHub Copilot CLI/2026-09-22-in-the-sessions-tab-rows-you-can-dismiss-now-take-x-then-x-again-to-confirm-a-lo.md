@@ -1,22 +1,23 @@
 ---
 card_id: github-copilot-cli-2026-09-22-39fcd9
 date: '2026-09-22'
-description: 'GitHub Copilot CLI · 2026-09-22 · Editor Experience: In the Sessions
+description: 'GitHub Copilot CLI · 2026-09-22 · Interface Experience: In the Sessions
   tab, rows you can dismiss now take x then x again to confirm: a local session is…'
 diffusion:
-  first_in_tracked: '[[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]'
+  first_in_tracked: '[[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed
+    Sidebar]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 2872
+  lag_days: 2718
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
-  theme: editor-experience
+  theme: interface-experience
   tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: a08c20a449cdb104ba8b926575f48f5beb27ddb1913c8c8e9868d9f08cca20b8
+machine_hash: 18661821ebf0cd344065d61e70ba9a1ae9df0c5f61ff1d615ac095f93d6285ee
 product: github-copilot-cli
 product_name: GitHub Copilot CLI
 record:
@@ -43,19 +44,27 @@ record:
   slug: in-the-sessions-tab-rows-you-can-dismiss-now-take-x-then-x-again-to-confirm-a-lo
   source_release: github-copilot-cli-2026-09-22-v1-0-88-github-394076851-2894d283
   source_type: github_releases
-  theme: editor-experience
+  theme: interface-experience
+  theme_resolution: evidence-bound-semantic-review-v1
+  theme_review:
+    rationale: Dismiss keys, confirmation and footer descriptions change the session
+      UI.
+    reviewed_on: '2026-11-10'
+    reviewer: Codex · archived-evidence semantic review
+    source_sha256: 171c3f12640355817465978ab47e457520f66c2f10962e0abdf514a128adc1e7
+    theme: interface-experience
   title: In the Sessions tab, rows you can dismiss now take x then x again to confirm
   type: change
 related_changes:
-- '[[Changes/Open WebUI/2026-09-21-21-editor-experience-changes-in-v0-11-4|21 Editor
-  Experience changes in v0.11.4]]'
-- '[[Changes/Claude Code/2026-09-22-vscode-changed-open-in-new-tab-to-open-claude-beside-the-editor-group-you-are-wo|VSCode
-  Changed "Open in New Tab" to open Claude beside the editor group you…]]'
-- '[[Changes/Codex CLI/2026-09-22-6-editor-experience-changes-in-rust-v0-156-0|6 Editor
-  Experience changes in rust-v0.156.0]]'
+- '[[Changes/AnythingLLM/2026-09-22-add-openrouter-service-tier-selection-by-shatfield4-in-https-github-com-mintplex|Add
+  OpenRouter service tier selection]]'
+- '[[Changes/Claude Code/2026-09-22-5-interface-experience-changes-in-v2-1-280|5 Interface
+  Experience changes in v2.1.280]]'
+- '[[Changes/Codex CLI/2026-09-22-32-interface-experience-changes-in-rust-v0-156-0|32
+  Interface Experience changes in rust-v0.156.0]]'
 source_release: '[[Releases/GitHub Copilot CLI/github-copilot-cli-2026-09-22-v1-0-88-github-394076851-2894d283|github-copilot-cli-2026-09-22-v1-0-88-github-394076851-2894d283]]'
 source_type: github_releases
-theme: editor-experience
+theme: interface-experience
 title: In the Sessions tab, rows you can dismiss now take x then x again to confirm
 type: change
 ---
@@ -63,7 +72,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # In the Sessions tab, rows you can dismiss now take x then x again to confirm
 
-**GitHub Copilot CLI** · 2026-09-22 · [[Themes/editor-experience|Editor Experience]] · [Official source](https://github.com/github/copilot-cli/releases/tag/v1.0.88) · from [[Releases/GitHub Copilot CLI/github-copilot-cli-2026-09-22-v1-0-88-github-394076851-2894d283|1.0.88]]
+**GitHub Copilot CLI** · 2026-09-22 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://github.com/github/copilot-cli/releases/tag/v1.0.88) · from [[Releases/GitHub Copilot CLI/github-copilot-cli-2026-09-22-v1-0-88-github-394076851-2894d283|1.0.88]]
+
+Theme classification reviewed: 2026-11-10 · Codex · archived-evidence semantic review. This is not a capability launch-date review.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,16 +97,16 @@ type: change
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Editor Experience
+## Nearby in Interface Experience
 
-- Earlier: 2026-09-22 · Codex CLI · [[Changes/Codex CLI/2026-09-22-6-editor-experience-changes-in-rust-v0-156-0|6 Editor Experience changes in rust-v0.156.0]]
-- Later: 2026-09-22 · Google Antigravity · [[Changes/Google Antigravity/2026-09-22-prompt-actions-in-interactive-widgets-and-html-artifacts-now-fill-in-and-focus-t|Prompt actions in interactive widgets and HTML artifacts now fill in and focus…]]
+- Earlier: 2026-09-22 · Codex CLI · [[Changes/Codex CLI/2026-09-22-32-interface-experience-changes-in-rust-v0-156-0|32 Interface Experience changes in rust-v0.156.0]]
+- Later: 2026-09-22 · Google Antigravity · [[Changes/Google Antigravity/2026-09-22-2-interface-experience-changes-in-hub-v2-16-0-windows-subsystem|2 Interface Experience changes in HUB v2.16.0 — Windows Subsystem…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 0e1fb77f93a562d115274a6ccbd48623adf03381cff2b03c786e60c488ce4d66
+machine_hash: 70ffcd9b9a3578aa8d588ee335a16d2036bb4ff819a851aa3bbd616de6f6e524
 product: cursor
 product_name: Cursor
 record:
@@ -61,6 +61,8 @@ type: change
 # 2 Interface Experience changes in CLI Agent Modes and Cloud Handoff
 
 **Cursor** · 2026-01-16 · [[Themes/interface-experience|Interface Experience]] · Digest · [Official source](https://cursor.com/changelog/cli-jan-16-2026) · from [[Releases/Cursor/cursor-2026-01-16-cli-agent-modes-and-cloud-handoff-https-cursor-com-changelog-cli-becd78b5|CLI Agent Modes and Cloud Handoff]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -100,7 +102,7 @@ Source: https://cursor.com/changelog/cli-jan-16-2026
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

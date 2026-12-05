@@ -5,10 +5,10 @@ description: 'Suno · 2024-05-22 · Music Generation: We’ve simplified the cre
   and navigation experience on mobile to make it easier to create from any page, have
   more…'
 diffusion:
-  first_in_tracked: '[[Changes/Descript/2019-12-18-makes-it-easier-to-work-with-music-at-the-top-of-a-composition|Drag
-    pinned tracks into negative time -]]'
+  first_in_tracked: '[[Changes/Descript/2022-06-02-replace-script-track|Replace script
+    track]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 1617
+  lag_days: 720
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 35dfc48427d6a5ce43d98093c1ea4026b980c3cbae125823ef368aea90093076
+machine_hash: ef01ae1726b50c63f8885c88407a380c495136570ac323259b427765baaad195
 product: suno
 product_name: Suno
 record:
@@ -74,6 +74,8 @@ type: change
 # Better Mobile Creation and Navigation
 
 **Suno** · 2024-05-22 · [[Themes/music-generation|Music Generation]] · [Official source](https://suno.com/release-notes/better-mobile-creation-and-navigation) · from [[Releases/Suno/suno-2024-05-22-e-better-mobile-creation-and-navigation-bf5c00c9|Better Mobile Creation and Navigation]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -96,7 +98,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-12-18 · Descript · [[Changes/Descript/2019-12-18-makes-it-easier-to-work-with-music-at-the-top-of-a-composition|Drag pinned tracks into negative time -]]
+- Earliest classified record in the tracked set (unreviewed): 2022-06-02 · Descript · [[Changes/Descript/2022-06-02-replace-script-track|Replace script track]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

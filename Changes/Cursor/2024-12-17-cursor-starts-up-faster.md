@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 6b54b3a96e13849915c5798d7005b2d237f2bd5a4e5058edb62ad3468ab2d96d
+machine_hash: f27e7263785614bf0c36f114765051a0d679895f5b51c9606a3dc3658869a564
 product: cursor
 product_name: Cursor
 record:
@@ -41,8 +41,7 @@ record:
   title: Cursor starts up faster
   type: change
 related_changes:
-- '[[Changes/Dify/2024-12-09-improved-overall-code-quality-and-performance-by-removing-redundant-styles-in-co|Improved
-  overall code quality and performance by removing redundant styles…]]'
+- '[[Changes/Descript/2024-12-10-new-desktop-experience|New Desktop experience]]'
 - '[[Changes/Ollama/2024-12-11-improved-memory-estimation-when-scheduling-models|Improved
   memory estimation when scheduling models]]'
 - '[[Changes/Dify/2024-12-16-this-enhancement-by-hjlarry-and-wangiii-found-in-11570-https-github-com-langgeni|This
@@ -58,6 +57,8 @@ type: change
 # Cursor starts up faster
 
 **Cursor** · 2024-12-17 · [[Themes/reliability-performance|Reliability and Performance]] · [Official source](https://cursor.com/changelog/0-44-x) · from [[Releases/Cursor/cursor-2024-12-17-0-44-x-https-cursor-com-changelog-0-44-x-b137ff8e|Agent Improvements, Yolo Mode, Cursor Tab Update]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -85,7 +86,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

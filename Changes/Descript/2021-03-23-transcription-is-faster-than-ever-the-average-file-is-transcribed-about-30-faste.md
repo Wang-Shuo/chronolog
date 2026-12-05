@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: a9ecb3ffce3a00e833fc7a0508d9c50b6a54f40244304609d8ac88413c4cab3b
+machine_hash: 74a90098699a5ef988200acec22d70d9b567270e19d86e2908ce1f26d33794c8
 product: descript
 product_name: Descript
 record:
@@ -54,10 +54,10 @@ record:
   title: Faster Transcription Pipeline
   type: change
 related_changes:
+- '[[Changes/Descript/2020-12-17-descript-now-allows-you-to-add-uncommon-technical-or-commonly-misspelled-words-t|Transcription
+  Glossary]]'
 - '[[Changes/Descript/2021-01-28-descript-now-officially-supports-the-transcription-glossary-when-submitting-live|Transcription
   Glossary Support for Live Transcription]]'
-- '[[Changes/Synthesia/2021-02-26-we-ve-released-text-overlays-shape-overlays-voice-only-clips-and-support-for-up|Add
-  Text/Shape Overlays and Voice-only Clips!]]'
 - '[[Changes/Descript/2021-03-08-descript-now-allows-you-to-replace-filler-words-in-your-audio-and-video-with-a-g|Replace
   Filler Word with Gap Clip]]'
 source_release: '[[Releases/Descript/descript-2021-03-23-6390c98e4a4a0d64fa563f7c-1c5f5a1b|descript-2021-03-23-6390c98e4a4a0d64fa563f7c-1c5f5a1b]]'
@@ -71,6 +71,8 @@ type: change
 # Faster Transcription Pipeline
 
 **Descript** · 2021-03-23 · [[Themes/voice|Voice and Audio]] · [Official source](https://feedback.descript.com/changelog/faster-transcription-pipeline) · from [[Releases/Descript/descript-2021-03-23-6390c98e4a4a0d64fa563f7c-1c5f5a1b|Faster Transcription Pipeline]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -93,7 +95,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

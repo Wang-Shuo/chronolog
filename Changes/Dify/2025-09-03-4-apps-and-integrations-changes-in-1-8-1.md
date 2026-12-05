@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 0a9c80859029b464cb83c6e9433a3d95c88acd37bb7d4595ccecbf5d89687697
+machine_hash: a44b460e34b9447a797bd64456235bacdf95fd65a9a75fa5ac65ec86e318182c
 product: dify
 product_name: Dify
 record:
@@ -49,9 +49,11 @@ record:
   title: 4 Apps and Integrations changes in 1.8.1
   type: change
 related_changes:
-- '[[Changes/ElevenLabs/2025-09-01-sdk-releases|SDK Releases]]'
+- '[[Changes/Gamma/2025-08-29-now-you-can-connect-gamma-to-8-000-apps-with-our-new-zapier-integration|Now
+  you can connect Gamma to 8,000+ apps with our new Zapier integration]]'
+- '[[Changes/Replit/2025-08-29-shareable-app-creation-links|Shareable app creation
+  links]]'
 - '[[Changes/ElevenLabs/2025-09-01-mcp-server|MCP Server]]'
-- '[[Changes/Lovable/2025-09-01-smarter-seo-for-new-apps|Smarter SEO for new apps]]'
 source_release: '[[Releases/Dify/dify-2025-09-03-1-8-1-github-244405512-cfe0d587|dify-2025-09-03-1-8-1-github-244405512-cfe0d587]]'
 source_type: github_releases
 theme: apps-integrations
@@ -63,6 +65,8 @@ type: change
 # 4 Apps and Integrations changes in 1.8.1
 
 **Dify** · 2025-09-03 · [[Themes/apps-integrations|Apps and Integrations]] · Digest · [Official source](https://github.com/langgenius/dify/releases/tag/1.8.1) · from [[Releases/Dify/dify-2025-09-03-1-8-1-github-244405512-cfe0d587|v1.8.1]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -93,14 +97,14 @@ Source: https://github.com/langgenius/dify/releases/tag/1.8.1
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Apps and Integrations
 
-- Earlier: 2025-09-01 · Lovable · [[Changes/Lovable/2025-09-01-smarter-seo-for-new-apps|Smarter SEO for new apps]]
+- Earlier: 2025-09-01 · ElevenLabs · [[Changes/ElevenLabs/2025-09-01-mcp-server|MCP Server]]
 - Later: 2025-09-03 · Raycast · [[Changes/Raycast/2025-09-03-2-apps-and-integrations-changes-in-raycast-windows-0-30|2 Apps and Integrations changes in Raycast windows 0.30]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

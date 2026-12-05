@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 3ad7e0cd3d2f596f4369149101c1b298c32d39ad17e564f31b44966ed201d0b1
+machine_hash: f068ea6fe51746e8407bbb6d9482b6aea4123cd66d2d33169b8f2750e2f2fe67
 product: microsoft-365-copilot
 product_name: Microsoft 365 Copilot
 record:
@@ -51,12 +51,12 @@ record:
   title: Insights - New Copilot Metrics Available [Web] (Microsoft 365 Copilot)
   type: change
 related_changes:
+- '[[Changes/Microsoft 365 Copilot/2026-10-06-reference-files-saved-in-sharepoint-libraries-and-onedrive-folders-when-creating|Reference
+  files saved in SharePoint libraries and OneDrive folders when creating…]]'
 - '[[Changes/Microsoft 365 Copilot/2026-10-06-create-custom-skills-in-copilot-in-powerpoint-windows-powerpoint|Create
   custom skills in Copilot in PowerPoint Windows (PowerPoint)]]'
 - '[[Changes/Synthesia/2026-10-23-bring-a-powerpoint-deck-into-synthesia-and-choose-redesign-it-as-a-dynamic-syren|Turn
   PowerPoint decks into Syren videos]]'
-- '[[Changes/Gamma/2026-10-26-exports-that-stay-closer-to-your-design|Exports that
-  stay closer to your design]]'
 source_release: '[[Releases/Microsoft 365 Copilot/microsoft-365-copilot-2026-10-27-2026-10-27-6c2f097b|microsoft-365-copilot-2026-10-27-2026-10-27-6c2f097b]]'
 source_type: m365_copilot_changelog
 theme: presentation-creation
@@ -68,6 +68,8 @@ type: change
 # Insights - New Copilot Metrics Available [Web] (Microsoft 365 Copilot)
 
 **Microsoft 365 Copilot** · 2026-10-27 · [[Themes/presentation-creation|Presentation Creation]] · Launch · [Official source](https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes#october-27-2026) · from [[Releases/Microsoft 365 Copilot/microsoft-365-copilot-2026-10-27-2026-10-27-6c2f097b|Microsoft 365 Copilot updates — 2026-10-27]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -83,8 +85,8 @@ type: change
 - [[Changes/Microsoft 365 Copilot/2026-10-27-attach-and-reference-an-image-when-creating-a-presentation-with-copilot-in-power|Attach and reference an image when creating a presentation with Copilot…]] · Presentation Creation
 - [[Changes/Microsoft 365 Copilot/2026-10-27-reference-an-attached-powerpoint-deck-s-style-when-creating-a-new-presentation-i|Reference an attached PowerPoint deck’s style when creating a new presentation…]] · Presentation Creation
 - [[Changes/Microsoft 365 Copilot/2026-10-27-work-iq-apis-usage-based-billing-windows-linux-mac-web-microsoft-365-copilot-ext|Work IQ APIs: Usage-based billing Windows, Linux, Mac…]] · Pricing Model
-- [[Changes/Microsoft 365 Copilot/2026-10-27-new-copilot-notebooks-design-in-the-microsoft-copilot-app-ios-ios-microsoft-365|New Copilot Notebooks design in the Microsoft Copilot App (iOS)…]] · Mobile and Desktop
-- [[Changes/Microsoft 365 Copilot/2026-10-27-use-copilot-chat-after-a-call-in-queues-app-windows-mac-teams|Use Copilot Chat after a call in Queues app Windows, Mac (Teams)]] · Collaboration
+- [[Changes/Microsoft 365 Copilot/2026-10-27-new-copilot-notebooks-design-in-the-microsoft-copilot-app-ios-ios-microsoft-365|New Copilot Notebooks design in the Microsoft Copilot App (iOS)…]] · Context Window
+- [[Changes/Microsoft 365 Copilot/2026-10-27-use-copilot-chat-after-a-call-in-queues-app-windows-mac-teams|Use Copilot Chat after a call in Queues app Windows, Mac (Teams)]] · Editor Experience
 - [[Changes/Microsoft 365 Copilot/2026-10-27-work-iq-apis-endpoints-declarative-agent-access-web-microsoft-365-copilot-extens|Work IQ APIs - Endpoints]] · Agent Mode
 - [[Changes/Microsoft 365 Copilot/2026-10-27-admins-can-create-and-deploy-custom-model-context-protocol-mcp-connectors-across|Admins can create and deploy custom Model Context Protocol (MCP) connectors across…]] · Apps and Integrations
 - [[Changes/Microsoft 365 Copilot/2026-10-27-multimodal-capture-in-copilot-notebooks-android-onenote|Multimodal capture in Copilot Notebooks Android (OneNote)]] · Multimodal Input
@@ -97,14 +99,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Presentation Creation
 
-- Earlier: 2026-10-26 · Gamma · [[Changes/Gamma/2026-10-26-exports-that-stay-closer-to-your-design|Exports that stay closer to your design]]
+- Earlier: 2026-10-23 · Synthesia · [[Changes/Synthesia/2026-10-23-bring-a-powerpoint-deck-into-synthesia-and-choose-redesign-it-as-a-dynamic-syren|Turn PowerPoint decks into Syren videos]]
 - Later: 2026-11-04 · Microsoft 365 Copilot · [[Changes/Microsoft 365 Copilot/2026-11-04-reference-an-attached-powerpoint-deck-s-style-when-creating-a-new-presentation-i|Reference an attached PowerPoint deck’s style when creating a new presentation…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2021-07-09 · Synthesia · [[Changes/Synthesia/2021-07-09-you-can-now-import-powerpoint-presentations-and-turn-them-into-engaging-videos|Import PowerPoint presentations]]
+- Earliest classified record in the tracked set (unreviewed): 2021-07-09 · Synthesia · [[Changes/Synthesia/2021-07-09-you-can-now-import-powerpoint-presentations-and-turn-them-into-engaging-videos|Import PowerPoint presentations]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

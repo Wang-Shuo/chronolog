@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: a6dd6b9679e0a843e647328fdd81665be83f09fbd59650fff50904753b1f8ffc
+machine_hash: 0d1d4c6ab3dd0eb00d14d4c3dd4ffd6dddec169c49031a64595d3f7771c627fb
 product: google-antigravity
 product_name: Google Antigravity
 record:
@@ -59,6 +59,8 @@ type: change
 # Added better error states for onboarding users during authentication flow
 
 **Google Antigravity** · 2025-11-26 · [[Themes/account-access|Account and Access]] · [Official source](https://antigravity.google/releases?tab=ide&version=1.11.9) · from [[Releases/Google Antigravity/google-antigravity-2025-11-26-rel-ide-1-11-9-4e25b4e2|IDE v1.11.9 — Stability and Bug Fixes]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -77,13 +79,13 @@ type: change
 ## Nearby in Account and Access
 
 - Earlier: 2025-11-26 · Dify · [[Changes/Dify/2025-11-26-feat-implement-rfc-compliant-oauth-discovery-with-dynamic-scope-selection-for-mc|feat: implement RFC-compliant OAuth discovery with dynamic scope selection for MCP…]]
-- Later: 2025-11-26 · Lovable · [[Changes/Lovable/2025-11-26-temporary-education-logins|Temporary education logins]]
+- Later: 2025-11-27 · Raycast · [[Changes/Raycast/2025-11-27-authentication-removed-the-required-login-step-before-getting-started|Authentication : Removed the required login step before getting started]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

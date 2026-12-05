@@ -1,0 +1,54 @@
+{
+  "passed": true,
+  "purpose": "Execution, source binding, and application fidelity; no semantic accuracy claim",
+  "inputs": 133,
+  "original_input_contract_unchanged": true,
+  "all_original_evidence_preserved": true,
+  "all_observations_eos_valid": true,
+  "all_bound_source_evidence_exact": true,
+  "auxiliary_model_and_policy_bound": true,
+  "two_successful_supervised_stages": true,
+  "production_application_replay_passed": true,
+  "editorial_reviews_supplied": 0,
+  "invalid_final_results_rejected": {
+    "missing_receipt": true,
+    "worker_failure": true,
+    "modified_prediction": true,
+    "modified_manifest": true
+  },
+  "protocol_sha256": "be371ea22521af4605e48a6ac5323735eb07ca06b1ebc61e15260d6e7da91390",
+  "extraction": {
+    "version": 1,
+    "complete": true,
+    "requested": 133,
+    "valid_observations": 133,
+    "stop": null,
+    "manifest_sha256": "aaccdd8abd610ec90eafa4280e72747a098a69ad277ed15333db0a1cf6f0ac2f",
+    "observations_sha256": "2cabb5c58b796939128e4eb403cb6d3b746071258ede4dee491b704ca109cfd8",
+    "peak_gpu_gib": 5.06579520739615,
+    "supervisor": {
+      "exit_code": 0,
+      "watchdog_stop": null,
+      "elapsed_s": 231.488
+    }
+  },
+  "classification": {
+    "supervisor": {
+      "exit_code": 0,
+      "watchdog_stop": null,
+      "elapsed_s": 839.317
+    },
+    "peak_gpu_gib": 0.4970104228705168
+  },
+  "new_independent_samples_selected": false,
+  "candidate_installed": false,
+  "artifacts_sha256": {
+    "_pipeline/semantic-lab/verify_fact_observation_v3.py": "1526b9730a7277843d65510ddc5c676152d46638a73504f38723516c4818c52a",
+    "_pipeline/semantic-lab/fact-observation-v3/protocol.json": "be371ea22521af4605e48a6ac5323735eb07ca06b1ebc61e15260d6e7da91390",
+    "_pipeline/semantic-lab/fact-observation-v3/validation-predictions.jsonl": "6429a6873596df464f24601e844a717e2a392e1bb5525b1d48267df4df1677c7",
+    "_pipeline/semantic-lab/fact-observation-v3/validation-predictions.manifest.json": "a517b72a10c09192b6c3959f694527b76d397c40469f70de04340378415b2461",
+    "_pipeline/semantic-lab/fact-observation-v3/validation-predictions.completion.json": "e82a34fddf6daf7c0275bafe3a073e55eba0cb93e2ffa67129f9ec97acb35b88",
+    "_pipeline/semantic-lab/fact-observation-v3/validation-application.json": "dc0d7b9480c7d44c701cebf81edd13785bcac0eb592d593a999d5cf5fa29e99c",
+    "_pipeline/semantic-lab/fact-observation-v3/validation-application.bundle.json": "b04d1db4977396f3247a281521d2878f22335daac997e380f5c70f81801b05f1"
+  }
+}

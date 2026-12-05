@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 8829ec45f1abc3b334e6e341e7bed9cb34892061ef5b168d39d309a5733765bd
+machine_hash: 42193eb94877428b2893ced097b075b428dbc6dae7ee85065507c033ed3bf6e5
 product: github-copilot-cli
 product_name: GitHub Copilot CLI
 record:
@@ -47,7 +47,7 @@ record:
   title: 4 Apps and Integrations changes in v0.0.402
   type: change
 related_changes:
-- '[[Changes/ElevenLabs/2026-02-02-sdk-releases|SDK Releases]]'
+- '[[Changes/OpenCode/2026-01-31-core-bump-ai-sdk-packages|Core Bump AI SDK packages]]'
 - '[[Changes/Dify/2026-02-03-14-apps-and-integrations-changes-in-1-12-0|14 Apps and
   Integrations changes in 1.12.0]]'
 - '[[Changes/GitHub Copilot CLI/2026-02-03-3-apps-and-integrations-changes-in-v0-0-401|3
@@ -63,6 +63,8 @@ type: change
 # 4 Apps and Integrations changes in v0.0.402
 
 **GitHub Copilot CLI** · 2026-02-03 · [[Themes/apps-integrations|Apps and Integrations]] · Digest · [Official source](https://github.com/github/copilot-cli/releases/tag/v0.0.402) · from [[Releases/GitHub Copilot CLI/github-copilot-cli-2026-02-03-v0-0-402-github-282736139-30a68bc2|0.0.402]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -95,7 +97,7 @@ Source: https://github.com/github/copilot-cli/releases/tag/v0.0.402
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

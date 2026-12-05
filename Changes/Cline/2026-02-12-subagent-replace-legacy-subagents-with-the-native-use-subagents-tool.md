@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 0329a61518a514977578f3a0b8b6d7796f047465bf9cc60733f92de48424750f
+machine_hash: d5d1955ca763fd05eabc21abc911ff36540faa88c09f04a4d805488a48757cd4
 product: cline
 product_name: Cline
 record:
@@ -58,6 +58,8 @@ type: change
 # Subagent: replace legacy subagents with the native `use_subagents` tool
 
 **Cline** · 2026-02-12 · [[Themes/agent-mode|Agent Mode]] · [Official source](https://github.com/cline/cline/releases/tag/v3.58.0) · from [[Releases/Cline/cline-2026-02-12-v3-58-0-github-285499006-63eb7b5c|v3.58.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -89,7 +91,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

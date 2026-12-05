@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: pricing
-machine_hash: a8c1810b5e4928025c0959350ea7d514a5a663ac5c82466f4c660320e403b95e
+machine_hash: a30be95d9262a6b0de603178be8d30924fccf08ab5aa416a4efe2a9a11e6bfa0
 product: v0
 product_name: v0
 record:
@@ -57,6 +57,8 @@ type: change
 # v0 Mini : Fastest and most cost-efficient
 
 **v0** · 2025-12-12 · [[Themes/pricing-model|Pricing Model]] · Pricing · [Official source](https://v0.app/changelog#2025-12-12-model-selection) · from [[Releases/v0/v0-2025-12-12-2025-12-12-model-selection-efc511d2|Three new models to choose from]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -82,7 +84,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

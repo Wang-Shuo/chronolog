@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 11c7c44b7d6eef2bc2fb01967983eff69a3d2778b9c7b5e80803db3db7222cfc
+machine_hash: 546d2d3f68c3e5690fdb8776814cd87f587b59d43b68c56c9ab864693c6a46ad
 product: cursor
 product_name: Cursor
 record:
@@ -63,6 +63,8 @@ type: change
 # 2 Agent Mode changes in 08.13.26
 
 **Cursor** · 2026-08-13 · [[Themes/agent-mode|Agent Mode]] · Digest · [Official source](https://cursor.com/changelog/08-13-26) · from [[Releases/Cursor/cursor-2026-08-13-cloud-agents-start-3x-faster-with-builds-https-cursor-com-change-f8f503a3|Cloud Agents Start 3x Faster with Builds]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -94,7 +96,7 @@ Source: https://cursor.com/changelog/08-13-26
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

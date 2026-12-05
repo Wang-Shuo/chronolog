@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: pricing
-machine_hash: ae57f7e5b426757c08ba9db19ae1f9464edb1237f454ae18d1a03c27f7f39559
+machine_hash: 4a25348345a81f4b2a6dfd5fe9e92c49ac8efd937567311169ec5ac8c47d5f7e
 product: v0
 product_name: v0
 record:
@@ -59,6 +59,8 @@ type: change
 # It no longer costs credits to use "Fix with v0" when v0 makes an error
 
 **v0** · 2025-10-01 · [[Themes/pricing-model|Pricing Model]] · Pricing · [Official source](https://v0.app/changelog#2025-10-01-fix-with-v0-free) · from [[Releases/v0/v0-2025-10-01-2025-10-01-fix-with-v0-free-cf8b1c54|Fix with v0 is Now Free]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -81,7 +83,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

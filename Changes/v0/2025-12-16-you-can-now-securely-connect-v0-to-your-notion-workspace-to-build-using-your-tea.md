@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 66c5a9858070014cfa4b65a33889ce4da3d6cb4c4f0924d8fcc5e3f59fc5dc1a
+machine_hash: e94da8ef2d7ba53be5808667b670d23d633a54d1e93d6e204b1cfd1c5cd4d109
 product: v0
 product_name: v0
 record:
@@ -70,6 +70,8 @@ type: change
 # Build with Notion via MCP
 
 **v0** · 2025-12-16 · [[Themes/context-window|Context Window]] · [Official source](https://v0.app/changelog#2025-12-16-notion-mcp) · from [[Releases/v0/v0-2025-12-16-2025-12-16-notion-mcp-3a4ef5db|Build with Notion via MCP]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -102,7 +104,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

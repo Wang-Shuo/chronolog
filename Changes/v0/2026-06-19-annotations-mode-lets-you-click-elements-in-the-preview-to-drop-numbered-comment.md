@@ -1,24 +1,24 @@
 ---
 card_id: v0-2026-06-19-0ef27f
 date: '2026-06-19'
-description: 'v0 · 2026-06-19 · Agent Mode: Annotations mode lets you click elements
-  in the preview to drop numbered comments and send them to the agent as one batch
-  of…'
+description: 'v0 · 2026-06-19 · Interface Experience: Annotations mode lets you click
+  elements in the preview to drop numbered comments and send them to the agent as
+  one…'
 diffusion:
-  first_in_tracked: '[[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents,
-    new docs]]'
+  first_in_tracked: '[[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed
+    Sidebar]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 1079
+  lag_days: 2623
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
-  theme: agent-mode
+  theme: interface-experience
   tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: change
-machine_hash: 08194fc1a66616d1cfb6dda69d37135d889aab2cc297bcab357fb0e2cce0eddf
+machine_hash: e5d76f524ec95e79913545670d4317291bb0cbb90a10a95c37ef6a1c8cb3dd9f
 product: v0
 product_name: v0
 record:
@@ -42,19 +42,26 @@ record:
   slug: annotations-mode-lets-you-click-elements-in-the-preview-to-drop-numbered-comment
   source_release: v0-2026-06-19-2026-06-19-ff036602
   source_type: v0_changelog
-  theme: agent-mode
+  theme: interface-experience
+  theme_resolution: evidence-bound-semantic-review-v1
+  theme_review:
+    rationale: Preview annotations collect numbered comments for agent feedback.
+    reviewed_on: '2026-11-10'
+    reviewer: Codex · archived-evidence semantic review
+    source_sha256: 4117ff5ede60ad67020c99ce823e3013d0f51b3b3df59f02eea5568e27c1a30a
+    theme: interface-experience
   title: Annotations mode lets you click elements in the preview to drop numbered
     comments…
   type: change
 related_changes:
-- '[[Changes/Gemini CLI/2026-06-18-2-agent-mode-changes-in-v0-47-0|2 Agent Mode changes
-  in v0.47.0]]'
-- '[[Changes/Claude Code/2026-06-19-improved-auto-mode-safety-destructive-git-commands-git-reset-hard-git-checkout-g|Improved
-  auto mode safety]]'
-- '[[Changes/Replit/2026-06-19-agent|Agent]]'
+- '[[Changes/Claude Code/2026-06-19-changed-config-toggle-behavior-enter-and-space-both-change-the-selected-setting|Changed
+  /config toggle behavior]]'
+- '[[Changes/Devin/2026-06-19-public-repos-shown-as-disabled-in-repo-picker|Public
+  Repos Shown as Disabled in Repo Picker]]'
+- '[[Changes/Devin/2026-06-19-devin-review-for-gitlab|Devin Review for GitLab]]'
 source_release: '[[Releases/v0/v0-2026-06-19-2026-06-19-ff036602|v0-2026-06-19-2026-06-19-ff036602]]'
 source_type: v0_changelog
-theme: agent-mode
+theme: interface-experience
 title: Annotations mode lets you click elements in the preview to drop numbered comments…
 type: change
 ---
@@ -62,7 +69,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # Annotations mode lets you click elements in the preview to drop numbered comments…
 
-**v0** · 2026-06-19 · [[Themes/agent-mode|Agent Mode]] · [Official source](https://v0.app/changelog#2026-06-19) · from [[Releases/v0/v0-2026-06-19-2026-06-19-ff036602|Annotations mode, in-form questions, and wallet checkout]]
+**v0** · 2026-06-19 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://v0.app/changelog#2026-06-19) · from [[Releases/v0/v0-2026-06-19-2026-06-19-ff036602|Annotations mode, in-form questions, and wallet checkout]]
+
+Theme classification reviewed: 2026-11-10 · Codex · archived-evidence semantic review. This is not a capability launch-date review.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -85,16 +94,16 @@ type: change
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Agent Mode
+## Nearby in Interface Experience
 
-- Earlier: 2026-06-19 · Replit · [[Changes/Replit/2026-06-19-agent|Agent]]
-- Later: 2026-06-21 · OpenCode · [[Changes/OpenCode/2026-06-21-core-honor-configured-agent-step-limits-by-forcing-a-final-text-response-instead|Core Honor configured agent step limits by forcing a final text response instead…]]
+- Earlier: 2026-06-19 · Devin · [[Changes/Devin/2026-06-19-devin-review-for-gitlab|Devin Review for GitLab]]
+- Later: 2026-06-22 · Codex CLI · [[Changes/Codex CLI/2026-06-22-4-interface-experience-changes-in-rust-v0-142-0|4 Interface Experience changes in rust-v0.142.0]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

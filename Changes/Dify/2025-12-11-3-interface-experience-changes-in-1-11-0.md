@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 009ffb63f68c6c314b8ad3d64930c24d1efe975db8f0ff3992731f197a4da3a1
+machine_hash: 4b5f9a953e75550bb766ca4f743219e012f9aa91058565d39917fcce51bf570e
 product: dify
 product_name: Dify
 record:
@@ -62,6 +62,8 @@ type: change
 # 3 Interface Experience changes in 1.11.0
 
 **Dify** · 2025-12-11 · [[Themes/interface-experience|Interface Experience]] · Digest · [Official source](https://github.com/langgenius/dify/releases/tag/1.11.0) · from [[Releases/Dify/dify-2025-12-11-1-11-0-github-269442254-945416fa|v1.11.0 - Your knowledge base just went from mono to full HD]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,12 +89,12 @@ Source: https://github.com/langgenius/dify/releases/tag/1.11.0
 - [[Changes/Dify/2025-12-11-2-developer-workflow-changes-in-1-11-0|2 Developer Workflow changes in 1.11.0]] · Developer Workflow
 - [[Changes/Dify/2025-12-11-admin-api-keys-skip-csrf-automation-now-flows-smoother-than-espresso|Admin API Keys skip CSRF — automation now flows smoother than espresso]] · Automation and Scheduling
 - [[Changes/Dify/2025-12-11-3-reliability-and-performance-changes-in-1-11-0|3 Reliability and Performance changes in 1.11.0]] · Reliability and Performance
-- [[Changes/Dify/2025-12-11-9-model-support-changes-in-1-11-0|9 Model Support changes in 1.11.0]] · Model Support
 - [[Changes/Dify/2025-12-11-2-safety-and-privacy-changes-in-1-11-0|2 Safety and Privacy changes in 1.11.0]] · Safety and Privacy
 - [[Changes/Dify/2025-12-11-11-multimodal-input-changes-in-1-11-0|11 Multimodal Input changes in 1.11.0]] · Multimodal Input
 - [[Changes/Dify/2025-12-11-2-context-window-changes-in-1-11-0|2 Context Window changes in 1.11.0]] · Context Window
 - [[Changes/Dify/2025-12-11-2-agent-mode-changes-in-1-11-0|2 Agent Mode changes in 1.11.0]] · Agent Mode
 - [[Changes/Dify/2025-12-11-186-other-changes-in-1-11-0|186 other changes in 1.11.0]] · Other changes
+- [[Changes/Dify/2025-12-11-9-model-support-changes-in-1-11-0|9 other changes in 1.11.0]] · Other changes
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
@@ -105,7 +107,7 @@ Source: https://github.com/langgenius/dify/releases/tag/1.11.0
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

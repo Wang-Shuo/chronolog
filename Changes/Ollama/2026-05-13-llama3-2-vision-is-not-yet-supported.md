@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 1953d3c77caf5aa9cb43d9d64e2887621cd238a2cb56889616c9a1ed7bd41981
+machine_hash: 28b8f5779a278fa6f5c66a4f0f453e0db155d4827920a46657925016e0bb8ca7
 product: ollama
 product_name: Ollama
 record:
@@ -57,6 +57,8 @@ type: change
 # `llama3.2-vision` is not yet supported
 
 **Ollama** · 2026-05-13 · [[Themes/multimodal|Multimodal Input]] · [Official source](https://github.com/ollama/ollama/releases/tag/v0.30.0) · from [[Releases/Ollama/ollama-2026-05-13-v0-30-0-github-318756375-d8b4dd12|v0.30.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -83,7 +85,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

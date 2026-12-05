@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 43d2e741093b5c91926d167015e5a39e88dc01142984f180a8e82c9e41d3f426
+machine_hash: 9209ffc280b45bcec1a473237e7e4e2e427b18de98567e7c653e4d5bc431a689
 product: anythingllm
 product_name: AnythingLLM
 record:
@@ -63,6 +63,8 @@ type: change
 # [x] New Customization > Chat setting for `Unload model when closed` to unload…
 
 **AnythingLLM** · 2026-04-22 · [[Themes/model-support|Model Support]] · [Official source](https://github.com/Mintplex-Labs/anything-llm/releases/tag/v1.12.1) · from [[Releases/AnythingLLM/anythingllm-2026-04-22-v1-12-1-github-312470230-b458415c|AnythingLLM v1.12.1]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -92,7 +94,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: d3c89d65ef71036053817023c89e10bee90dc41e494cc3c853df6dad1d589978
+machine_hash: bf1369230394e5c89694cbb937107249ec4c35151682d6e6b19f3c015a124e46
 product: dify
 product_name: Dify
 record:
@@ -59,6 +59,8 @@ type: change
 # For ease of use, "Tools" has been relocated to the main product menu, centralizing…
 
 **Dify** · 2024-01-24 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://github.com/langgenius/dify/releases/tag/0.5.0) · from [[Releases/Dify/dify-2024-01-24-0-5-0-github-138266522-f37b973b|v0.5.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -82,13 +84,13 @@ type: change
 ## Nearby in Interface Experience
 
 - Earlier: 2024-01-22 · Descript · [[Changes/Descript/2024-01-22-animation-curve-presets|Animation Curve Presets]]
-- Later: 2024-02-02 · Cursor · [[Changes/Cursor/2024-02-02-you-can-now-drag-images-into-the-command-k-prompt-bar|Drag images into the Command-K prompt bar!]]
+- Later: 2024-01-24 · Raycast · [[Changes/Raycast/2024-01-24-another-new-action-this-time-to-disable-commands-from-the-root-search-search-for|Another new action, this time to disable commands from the root search]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

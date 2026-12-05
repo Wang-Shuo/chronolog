@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: bc652ef6fa693893e5fc1f237534997a4e04ef26ff1a508239d43ac94e6dc6c9
+machine_hash: 693d16a03a85fc752b25fc005435db25ff00789ab72e8c0a08bc91d7225d9d34
 product: suno
 product_name: Suno
 record:
@@ -60,6 +60,8 @@ type: change
 # On our mobile app, there's a new way to create a soccer anthem
 
 **Suno** · 2026-07-07 · [[Themes/mobile-desktop|Mobile and Desktop]] · [Official source](https://suno.com/release-notes/make-a-custom-soccer-anthem) · from [[Releases/Suno/suno-2026-07-07-e-make-a-custom-soccer-anthem-0dceb80c|Make a custom soccer anthem]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -85,7 +87,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

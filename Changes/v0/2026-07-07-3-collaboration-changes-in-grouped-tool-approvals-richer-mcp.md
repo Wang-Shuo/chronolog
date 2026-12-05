@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 0ce3fc0bd059e2c6ee64e81ea0c03a2bb43c6cc1542d5391fc59c85e087f034d
+machine_hash: 91b9a0c7f787eed47f2db025cfb035efb42dbba0973dd35f4b08b634495082b0
 product: v0
 product_name: v0
 record:
@@ -67,6 +67,8 @@ type: change
 # 3 Collaboration changes in Grouped tool approvals, richer MCP…
 
 **v0** · 2026-07-07 · [[Themes/collaboration|Collaboration]] · Digest · [Official source](https://v0.app/changelog#2026-07-07) · from [[Releases/v0/v0-2026-07-07-2026-07-07-3495f67b|Grouped tool approvals, richer MCP tools, and team deployment policies]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -103,7 +105,7 @@ Source: https://v0.app/changelog#2026-07-07
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
+- Earliest classified record in the tracked set (unreviewed): 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

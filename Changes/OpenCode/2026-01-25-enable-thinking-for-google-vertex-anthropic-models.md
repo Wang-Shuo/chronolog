@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 3298b56acdb7295ff7792aa2f03d14d9b83fa82f8fe3d6853d720ed9d630464d
+machine_hash: e8b10f95f92104faf1874a89d0325ab122023fa8de4f0bab6ed525cf07edaa2c
 product: opencode
 product_name: OpenCode
 record:
@@ -57,6 +57,8 @@ type: change
 # Enable thinking for Google Vertex Anthropic models
 
 **OpenCode** · 2026-01-25 · [[Themes/model-support|Model Support]] · Launch · [Official source](https://opencode.ai/changelog/v1.1.36) · from [[Releases/OpenCode/opencode-2026-01-25-v1-1-36-0e01a3f1|v1.1.36]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -85,7 +87,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

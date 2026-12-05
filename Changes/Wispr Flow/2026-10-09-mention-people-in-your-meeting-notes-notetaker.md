@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 9f552fa3385c70bee44753fa794301fd35eb83e9b6829fe8d29c903e1bdfdf03
+machine_hash: 3a7f6cb2e7378b9a3cb99649ea77185977008199ded242110b23c6136e60f8f7
 product: wispr-flow
 product_name: Wispr Flow
 record:
@@ -50,6 +50,12 @@ record:
   source_release: wispr-flow-2026-10-09-2026-10-09-58884c93
   source_type: wispr_flow_changelog
   theme: meeting-notes
+  theme_review:
+    rationale: The archived excerpt supports this product/theme scope.
+    reviewed_on: '2026-11-10'
+    reviewer: Codex · archived-evidence semantic review
+    source_sha256: c3eeebf8a4ee00da573a75d52bea223ae1b87ab52ffbe4948907beec66bac785
+    theme: meeting-notes
   title: Mention people in your meeting notes (Notetaker)
   type: change
 related_changes:
@@ -70,6 +76,8 @@ type: change
 # Mention people in your meeting notes (Notetaker)
 
 **Wispr Flow** · 2026-10-09 · [[Themes/meeting-notes|Meeting Notes]] · Launch · [Official source](https://wisprflow.ai/whats-new#wispr-changelog-2026-10-05) · from [[Releases/Wispr Flow/wispr-flow-2026-10-09-2026-10-09-58884c93|Wispr Flow updates — 2026-10-09]]
+
+Theme classification reviewed: 2026-11-10 · Codex · archived-evidence semantic review. This is not a capability launch-date review.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -100,7 +108,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2021-06-29 · Notion · [[Changes/Notion/2021-06-29-embed-sketch-designs-excalidraw-drawings-framer-prototypes|Embed Sketch designs, Excalidraw drawings & Framer prototypes]]
+- Earliest classified record in the tracked set (unreviewed): 2021-06-29 · Notion · [[Changes/Notion/2021-06-29-embed-sketch-designs-excalidraw-drawings-framer-prototypes|Embed Sketch designs, Excalidraw drawings & Framer prototypes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

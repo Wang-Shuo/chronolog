@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: f98b130a13d83ed0103baebd154c299ec2da46ab9788d84df112f3173caea666
+machine_hash: 6d65dbffe7d4d48fc543c471d7d78085ec3e322a5ccf34e0a50f55e60b5aa968
 product: runway
 product_name: Runway
 record:
@@ -57,6 +57,8 @@ type: change
 # Assets page is ~1.5x faster
 
 **Runway** · 2024-02-09 · [[Themes/reliability-performance|Reliability and Performance]] · [Official source](https://runway.com/changelog) · from [[Releases/Runway/runway-2024-02-09-2024-02-09-assets-page-is-1-5x-faster-dc9e2539|Assets page is ~1.5x faster]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -79,7 +81,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

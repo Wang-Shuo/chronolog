@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: pricing
-machine_hash: 580e38fb90859f4a2738b9fcb82fcd35f9f30ee4cc3e26967d4504e87339dbf7
+machine_hash: cc5c6517d76f385852b14453507c34c78cf65619b1f3875a07acbdf7dde1b6f3
 product: recraft
 product_name: Recraft
 record:
@@ -39,6 +39,12 @@ record:
   theme: pricing-model
   theme_matches: []
   theme_resolution: manual-semantic-rule-v1
+  theme_review:
+    rationale: The archived excerpt supports this product/theme scope.
+    reviewed_on: '2026-11-10'
+    reviewer: Codex · archived-evidence semantic review
+    source_sha256: 6b06942ce54bbec5089e2cff33cef66f8ade2ae369ea5c9d494d2eb11eb959d5
+    theme: pricing-model
   title: '**Cost per generation**: 2 credits'
   type: change
 related_changes:
@@ -59,6 +65,8 @@ type: change
 # **Cost per generation**: 2 credits
 
 **Recraft** · 2025-08-04 · [[Themes/pricing-model|Pricing Model]] · Pricing · [Official source](https://feedback.recraft.ai/changelog/new-external-model-qwen-image) · from [[Releases/Recraft/recraft-2025-08-04-68b01e4da6627c888b3c2732-6d771b51|New external model: Qwen Image]]
+
+Theme classification reviewed: 2026-11-10 · Codex · archived-evidence semantic review. This is not a capability launch-date review.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -83,7 +91,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

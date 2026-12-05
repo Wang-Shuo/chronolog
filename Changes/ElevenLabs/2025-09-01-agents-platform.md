@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 04fab48012c41b1029338e66ceed6cd8ade467b735c1ee322b4b893fe7cec2a7
+machine_hash: 616102cc5b4427c0f9c5b0e07701131e4562dffe8b3a7bd556444fadab120722
 product: elevenlabs
 product_name: ElevenLabs
 record:
@@ -61,6 +61,8 @@ type: change
 # Agents Platform
 
 **ElevenLabs** · 2025-09-01 · [[Themes/agent-mode|Agent Mode]] · Launch · [Official source](https://elevenlabs.io/docs/changelog/2025/9/1) · from [[Releases/ElevenLabs/elevenlabs-2025-09-01-2025-09-01-b1665f28|ElevenLabs updates — 2025-09-01]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -75,7 +77,6 @@ type: change
 - [[Changes/ElevenLabs/2025-09-01-python-sdk|Python SDK]] · Automation and Scheduling
 - [[Changes/ElevenLabs/2025-09-01-javascript-sdk|JavaScript SDK]] · Automation and Scheduling
 - [[Changes/ElevenLabs/2025-09-01-convai-packages|ConvAI packages]] · Voice and Audio
-- [[Changes/ElevenLabs/2025-09-01-sdk-releases|SDK Releases]] · Apps and Integrations
 - [[Changes/ElevenLabs/2025-09-01-mcp-server|MCP Server]] · Apps and Integrations
 - [[Changes/ElevenLabs/2025-09-01-sound-effects|Sound Effects]] · Automation and Scheduling
 - [[Changes/ElevenLabs/2025-09-01-dubbing|Dubbing]] · Voice and Audio
@@ -86,13 +87,13 @@ type: change
 ## Nearby in Agent Mode
 
 - Earlier: 2025-08-29 · Replit · [[Changes/Replit/2025-08-29-agent-infrastructure-upgrades|Agent infrastructure upgrades]]
-- Later: 2025-09-02 · Codex CLI · [[Changes/Codex CLI/2025-09-02-4-agent-mode-changes-in-rust-v0-28-0|4 Agent Mode changes in rust-v0.28.0]]
+- Later: 2025-09-01 · Lovable · [[Changes/Lovable/2025-09-01-smarter-seo-for-new-apps|Smarter SEO for new apps]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

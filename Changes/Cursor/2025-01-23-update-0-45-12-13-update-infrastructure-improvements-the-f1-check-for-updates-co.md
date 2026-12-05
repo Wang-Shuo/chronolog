@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: d9b9672ac75d935af3faa58d338bac692ceb8d245239fa23c5f45755896cab8e
+machine_hash: 3467c0d1af8a28ed15cabb4ec0d051466763af6085599485468036075dbe1114
 product: cursor
 product_name: Cursor
 record:
@@ -62,6 +62,8 @@ type: change
 # UPDATE (0.45.12-13): Update infrastructure improvements
 
 **Cursor** · 2025-01-23 · [[Themes/developer-workflow|Developer Workflow]] · [Official source](https://cursor.com/changelog/0-45-x) · from [[Releases/Cursor/cursor-2025-01-23-0-45-x-https-cursor-com-changelog-0-45-x-c162d228|.cursor/rules, Better Codebase Understanding, New Tab Model]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,13 +89,13 @@ type: change
 ## Nearby in Developer Workflow
 
 - Earlier: 2025-01-22 · Dify · [[Changes/Dify/2025-01-22-stop-the-service-command-please-execute-in-the-docker-directory|Stop the service，Command, please execute in the docker directory]]
-- Later: 2025-01-30 · Devin · [[Changes/Devin/2025-01-30-this-information-helps-you-debug-why-devin-is-stuck-or-taking-a-long-time-use-it|This information helps you debug why Devin is stuck or taking a long time]]
+- Later: 2025-01-29 · AnythingLLM · [[Changes/AnythingLLM/2025-01-29-breakout-latex-plugin-for-delims-by-timothycarambat-in-https-github-com-mintplex|breakout latex plugin for delims]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
+- Earliest classified record in the tracked set (unreviewed): 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: e7d9b4dc62d6e9336c8643b3820cab7abe5be3b2952c460f1affe77e178e63fa
+machine_hash: 8b9e1f3babdba945e265078390f24a74179eea72cc92d26a25840b4aa50b05cc
 product: lm-studio
 product_name: LM Studio
 record:
@@ -70,6 +70,8 @@ type: change
 # Add OAuth support for MCP servers
 
 **LM Studio** · 2026-04-09 · [[Themes/account-access|Account and Access]] · [Official source](https://lmstudio.ai/changelog/lmstudio/lmstudio-v0.4.10) · from [[Releases/LM Studio/lm-studio-2026-04-09-0-4-10-3d71a090|LM Studio 0.4.10]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -94,7 +96,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

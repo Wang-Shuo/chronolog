@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 99fa2945b9d3437e998a4b27e106de5c01e2064e6493c172d318a6beffafc96e
+machine_hash: 58c7c82d04d650dcb44ba0bf6a3c0153a1fd2844ae0fdc3a99758cb330848c13
 product: dify
 product_name: Dify
 record:
@@ -57,6 +57,8 @@ type: change
 # feat: prompt IDE support change height
 
 **Dify** · 2024-02-01 · [[Themes/editor-experience|Editor Experience]] · [Official source](https://github.com/langgenius/dify/releases/tag/0.5.3) · from [[Releases/Dify/dify-2024-02-01-0-5-3-github-139471716-c501b05b|v0.5.3]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,7 +88,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

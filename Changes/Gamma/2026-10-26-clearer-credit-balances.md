@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: pricing
-machine_hash: de560c0b622ba44f36999da32211617c93ce9caec23942d52566390e7a6450d8
+machine_hash: 39a8e21d4422ce1398e4f5cc05f6266c6e468fe4c932979d131e331c9dd08ee3
 product: gamma
 product_name: Gamma
 record:
@@ -41,11 +41,18 @@ record:
   source_release: gamma-2026-10-26-6adfa60dfb9f73d63d1f52fd-593d6949
   source_type: gamma_changelog
   theme: pricing-model
+  theme_review:
+    rationale: The change clarifies credit balances and exhaustion state, not a price
+      change.
+    reviewed_on: '2026-11-10'
+    reviewer: Codex · archived-evidence semantic review
+    source_sha256: e0dc067826eef40c8c6e46569950a30bdcbc5e4d59909fe9889e08b6fcf65367
+    theme: pricing-model
   title: Clearer credit balances
   type: change
 related_changes:
-- '[[Changes/Synthesia/2026-10-21-set-a-monthly-credit-limit-for-every-user-on-your-enterprise-plan-so-spend-stays|Set
-  per-user limits with Credit controls]]'
+- '[[Changes/Replit/2026-10-23-keep-your-apps-running-when-credits-run-out|Keep your
+  apps running when credits run out]]'
 - '[[Changes/Krea/2026-10-24-workspace-usage-by-member|Workspace usage by member]]'
 - '[[Changes/ElevenLabs/2026-10-26-2-pricing-model-changes-in-elevenlabs-updates-2026-10-26|2
   Pricing Model changes in ElevenLabs updates — 2026-10-26]]'
@@ -60,6 +67,8 @@ type: change
 # Clearer credit balances
 
 **Gamma** · 2026-10-26 · [[Themes/pricing-model|Pricing Model]] · Pricing · [Official source](https://ideas.gamma.app/changelog/whats-new-in-gamma-septemberoctober-2026) · from [[Releases/Gamma/gamma-2026-10-26-6adfa60dfb9f73d63d1f52fd-593d6949|What’s new in Gamma  /  September–October 2026]]
+
+Theme classification reviewed: 2026-11-10 · Codex · archived-evidence semantic review. This is not a capability launch-date review.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -73,7 +82,7 @@ type: change
 
 - [[Changes/Gamma/2026-10-26-previews-that-match-your-format|Previews that match your format]] · Files and Data
 - [[Changes/Gamma/2026-10-26-introducing-gamma-5|Introducing Gamma 5]] · Apps and Integrations
-- [[Changes/Gamma/2026-10-26-exports-that-stay-closer-to-your-design|Exports that stay closer to your design]] · Presentation Creation
+- [[Changes/Gamma/2026-10-26-exports-that-stay-closer-to-your-design|Exports that stay closer to your design]] · Files and Data
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
@@ -86,7 +95,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

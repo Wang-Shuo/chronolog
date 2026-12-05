@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: ff2a35542211e7a15a5993fca38335d5ff6cd6cb0473771a3d3697d129ef7b54
+machine_hash: 8ed4ee82420b7113413b315ab332cdcce0e6e0706ba83e10e54254630b804aa4
 product: open-webui
 product_name: Open WebUI
 record:
@@ -49,9 +49,8 @@ record:
 related_changes:
 - '[[Changes/Devin/2024-12-24-more-options-to-customize-devin|More options to customize
   Devin]]'
-- "[[Changes/Open WebUI/2024-12-25-quick-screen-capture-button-effortlessly-capture-your-screen-with-a-single-click|\U0001F4F8
-  Quick Screen Capture Button]]"
 - '[[Changes/Aider/2024-12-26-https-aider-chat-history-html|(source link)]]'
+- '[[Changes/Replit/2024-12-27-build-notifications|Build notifications]]'
 source_release: '[[Releases/Open WebUI/open-webui-2024-12-31-v0-5-3-github-192816215-b98e97f2|open-webui-2024-12-31-v0-5-3-github-192816215-b98e97f2]]'
 source_type: github_releases
 theme: interface-experience
@@ -63,6 +62,8 @@ type: change
 # 2 Interface Experience changes in v0.5.3
 
 **Open WebUI** · 2024-12-31 · [[Themes/interface-experience|Interface Experience]] · Digest · [Official source](https://github.com/open-webui/open-webui/releases/tag/v0.5.3) · from [[Releases/Open WebUI/open-webui-2024-12-31-v0-5-3-github-192816215-b98e97f2|v0.5.3]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,14 +88,14 @@ Source: https://github.com/open-webui/open-webui/releases/tag/v0.5.3
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Interface Experience
 
-- Earlier: 2024-12-26 · Aider · [[Changes/Aider/2024-12-26-https-aider-chat-history-html|(source link)]]
+- Earlier: 2024-12-27 · Replit · [[Changes/Replit/2024-12-27-build-notifications|Build notifications]]
 - Later: 2025-01-02 · OpenHands · [[Changes/OpenHands/2025-01-02-add-loading-spinner-to-task-form-during-conversation-creation-by-rbren-in-https|Add loading spinner to task form during conversation creation]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

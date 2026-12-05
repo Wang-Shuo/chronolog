@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 5e153c87a3fbfee36e9855e403e2b70d06d778fd0c27302cdf94aece6aafe91b
+machine_hash: 74f7359876e3c689364f8d0b54057d2189e4683b34e8e2dc211c8e1e661b5262
 product: devin
 product_name: Devin
 record:
@@ -59,6 +59,8 @@ type: change
 # Sticky Sidebar Headers
 
 **Devin** · 2026-04-01 · [[Themes/interface-experience|Interface Experience]] · Launch · [Official source](https://docs.devin.ai/release-notes/2026) · from [[Releases/Devin/devin-2026-04-01-2026-04-01-d4336c3f|Devin updates — 2026-04-01]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -70,7 +72,7 @@ type: change
 <!-- chronolog:begin region="context" -->
 ## Also in this release
 
-- [[Changes/Devin/2026-04-01-add-or-create-team|Add or Create Team]] · Collaboration
+- [[Changes/Devin/2026-04-01-add-or-create-team|Add or Create Team]] · Apps and Integrations
 - [[Changes/Devin/2026-04-01-devin-review-improvements|Devin Review Improvements]] · Reliability and Performance
 - [[Changes/Devin/2026-04-01-slack-thread-permissions|Slack Thread Permissions]] · Apps and Integrations
 - [[Changes/Devin/2026-04-01-pr-resuming|PR Resuming]] · Developer Workflow
@@ -92,7 +94,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

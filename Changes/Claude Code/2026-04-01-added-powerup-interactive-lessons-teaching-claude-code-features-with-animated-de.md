@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: a3fb648c72338aa98d75ee90c7a94ae9b41797ff6601fc276a822c8e4d8b4f17
+machine_hash: a5de38e9c50a96c28ba5bf27236c316541154c36e57e28a9ac7b582adb2b76e5
 product: claude-code
 product_name: Claude Code
 record:
@@ -47,6 +47,8 @@ record:
 related_changes:
 - '[[Changes/ChatGPT/2025-07-29-study-mode-is-currently-available-to-users-in-free-plus-pro-and-teams-plans-glob-4b5d0a|Study
   mode is currently available to users in Free, Plus, Pro, and Teams plans…]]'
+- '[[Changes/Gemini/2025-08-06-understand-complex-topics-faster-with-integrated-visuals-and-youtube-videos|Understand
+  Complex Topics Faster with Integrated Visuals and YouTube videos]]'
 - '[[Changes/ChatGPT/2026-03-10-when-you-ask-chatgpt-about-certain-topics-it-can-now-present-an-interactive-visu|Interactive
   learning for math and science]]'
 source_release: '[[Releases/Claude Code/claude-code-2026-04-01-v2-1-90-github-304453197-996aad1b|claude-code-2026-04-01-v2-1-90-github-304453197-996aad1b]]'
@@ -61,6 +63,8 @@ type: change
 # Added `/powerup` — interactive lessons teaching Claude Code features with animated demos
 
 **Claude Code** · 2026-04-01 · [[Themes/learning-tools|Learning Tools]] · [Official source](https://github.com/anthropics/claude-code/releases/tag/v2.1.90) · from [[Releases/Claude Code/claude-code-2026-04-01-v2-1-90-github-304453197-996aad1b|v2.1.90]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -88,7 +92,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2025-07-29 · ChatGPT · [[Changes/ChatGPT/2025-07-29-study-mode-is-currently-available-to-users-in-free-plus-pro-and-teams-plans-glob-4b5d0a|Study mode is currently available to users in Free, Plus, Pro, and Teams plans…]]
+- Earliest classified record in the tracked set (unreviewed): 2025-07-29 · ChatGPT · [[Changes/ChatGPT/2025-07-29-study-mode-is-currently-available-to-users-in-free-plus-pro-and-teams-plans-glob-4b5d0a|Study mode is currently available to users in Free, Plus, Pro, and Teams plans…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

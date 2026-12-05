@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 9cbf17fce78a0620b5bcc58d9d750f1ce1a77375db925fd6562ed3b39a483471
+machine_hash: 16d6f1289a238edb16a3baa519554c21b37a90684338ea21d340d9113901fde9
 product: chatgpt
 product_name: ChatGPT
 record:
@@ -75,6 +75,8 @@ type: change
 # 3 Memory and Personalization changes in More controls in temporary chat
 
 **ChatGPT** · 2026-08-27 · [[Themes/memory|Memory and Personalization]] · Digest · [Official source](https://help.openai.com/en/articles/6825453-chatgpt-release-notes#more-controls-in-temporary-chat) · from [[Releases/ChatGPT/chatgpt-2026-08-27-more-controls-in-temporary-chat-5ca95d13|More controls in temporary chat]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -105,7 +107,7 @@ Source: https://help.openai.com/en/articles/6825453-chatgpt-release-notes#more-c
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-20 · ChatGPT · [[Changes/ChatGPT/2023-07-20-we-re-starting-to-roll-out-custom-instructions-giving-you-more-control-over-chat-37833c|Custom instructions are rolling out in beta]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-20 · ChatGPT · [[Changes/ChatGPT/2023-07-20-we-re-starting-to-roll-out-custom-instructions-giving-you-more-control-over-chat-37833c|Custom instructions are rolling out in beta]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

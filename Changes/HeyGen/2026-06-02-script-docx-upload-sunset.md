@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: policy
-machine_hash: 7de6a3f9dea9f5f2c142a192dd3f0a45ab21c8fcafa34587e327a49d9f6be1bd
+machine_hash: 73310d82bce8e3f5c74bc5986cbb8e26b1f591b44739443ebc5c7f254090ac6e
 product: heygen
 product_name: HeyGen
 record:
@@ -50,7 +50,8 @@ record:
   title: Script .docx upload SUNSET
   type: change
 related_changes:
-- '[[Changes/HeyGen/2026-06-02-workspace-controls|Workspace controls]]'
+- '[[Changes/HeyGen/2026-06-02-7-enterprise-and-administration-changes-in-june-2026-enterprise-releases|7
+  Enterprise and Administration changes in June 2026 Enterprise Releases]]'
 - '[[Changes/HeyGen/2026-06-02-why-it-matters|Why it matters]]'
 - '[[Changes/HeyGen/2026-06-02-a-enterprise-plan-features|A) Enterprise plan features]]'
 source_release: '[[Releases/HeyGen/heygen-2026-06-02-https-heygen-noticeable-news-publications-june-2026-enterprise-r-c322a0ce|heygen-2026-06-02-https-heygen-noticeable-news-publications-june-2026-enterprise-r-c322a0ce]]'
@@ -64,6 +65,8 @@ type: change
 # Script .docx upload SUNSET
 
 **HeyGen** · 2026-06-02 · [[Themes/enterprise-admin|Enterprise and Administration]] · Policy · [Official source](https://heygen.noticeable.news/publications/june-2026-enterprise-releases) · from [[Releases/HeyGen/heygen-2026-06-02-https-heygen-noticeable-news-publications-june-2026-enterprise-r-c322a0ce|June 2026 Enterprise Releases]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -79,7 +82,6 @@ type: change
 - [[Changes/HeyGen/2026-06-02-new-brand-section|New Brand section]] · Enterprise and Administration
 - [[Changes/HeyGen/2026-06-02-7-enterprise-and-administration-changes-in-june-2026-enterprise-releases|7 Enterprise and Administration changes in June 2026 Enterprise Releases]] · Enterprise and Administration
 - [[Changes/HeyGen/2026-06-02-voices-tab-refresh|Voices tab refresh]] · Editor Experience
-- [[Changes/HeyGen/2026-06-02-workspace-controls|Workspace controls]] · Enterprise and Administration
 - [[Changes/HeyGen/2026-06-02-we-ve-redesigned-the-organization-experience-by-consolidating-the-previous-membe|We've redesigned the Organization experience by consolidating the previous Members…]] · Editor Experience
 - [[Changes/HeyGen/2026-06-02-ai-governance-provides-a-centralized-place-for-admins-to-manage-how-ai-powered-f|AI Governance – Provides a centralized place for admins to manage how AI-powered…]] · Model Support
 - [[Changes/HeyGen/2026-06-02-the-organization-tab-now-begins-with-a-team-overview-section-where-admins-can-vi|The Organization tab now begins with a Team Overview section, where admins can view…]] · Collaboration
@@ -96,14 +98,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Enterprise and Administration
 
-- Earlier: 2026-06-02 · Claude · [[Changes/Claude/2026-06-02-enterprise-plans-can-manage-admin-permissions-with-custom-roles|Enterprise plans can manage admin permissions with custom roles]]
+- Earlier: 2026-06-01 · Open WebUI · [[Changes/Open WebUI/2026-06-01-2-enterprise-and-administration-changes-in-v0-9-6|2 Enterprise and Administration changes in v0.9.6]]
 - Later: 2026-06-02 · Microsoft 365 Copilot · [[Changes/Microsoft 365 Copilot/2026-06-02-automate-agent-lifecycle-management-with-policy-based-rules-windows-web-microsof|Automate agent lifecycle management with policy-based rules Windows…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
+- Earliest classified record in the tracked set (unreviewed): 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

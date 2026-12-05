@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: d7b806f4691473b3557d19f18ecdbd88f91afdc49dedbe02d54a54a44ff5164c
+machine_hash: 7a4a5b53207f10d4557dbd5c3dfc5b19d42f47883c80662f41e28772bd21a1f9
 product: krea
 product_name: Krea
 record:
@@ -61,6 +61,8 @@ type: change
 # A Link sharing toggle lets you enable/disable access at any time (shows the date shared)
 
 **Krea** · 2026-05-13 · [[Themes/collaboration|Collaboration]] · [Official source](https://www.krea.ai/docs/changelog) · from [[Releases/Krea/krea-2026-05-13-2026-05-13-moodboard-sharing-fb9711b5|Moodboard Sharing]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -73,7 +75,7 @@ type: change
 ## Also in this release
 
 - [[Changes/Krea/2026-05-13-moodboard-sharing|Moodboard Sharing]] · Collaboration
-- [[Changes/Krea/2026-05-13-recipients-can-generate-using-your-moodboard-but-not-edit-it|Recipients can generate using your moodboard, but not edit it]] · Editor Experience
+- [[Changes/Krea/2026-05-13-recipients-can-generate-using-your-moodboard-but-not-edit-it|Recipients can generate using your moodboard, but not edit it]] · Collaboration
 - [[Changes/Krea/2026-05-13-2-other-changes-in-moodboard-sharing|2 other changes in Moodboard Sharing]] · Other changes
 <!-- chronolog:end -->
 
@@ -87,7 +89,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
+- Earliest classified record in the tracked set (unreviewed): 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

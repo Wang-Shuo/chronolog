@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 39e843a5738b64623274764d12fbd4261a17a1a4ca9f375ac50f5655aacacd4e
+machine_hash: 1f47a1feb8e140b29a45db755bd4162aa746d772bc9290f07891f825d4fdde88
 product: cursor
 product_name: Cursor
 record:
@@ -73,6 +73,8 @@ type: change
 # Delete memory files in the UI, or prompt your automation to delete outdated memories…
 
 **Cursor** · 2026-06-18 · [[Themes/memory|Memory and Personalization]] · [Official source](https://cursor.com/changelog/06-18-26) · from [[Releases/Cursor/cursor-2026-06-18-3-8-https-cursor-com-changelog-06-18-26-0b493e15|Improvements to Cursor Automations]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -102,7 +104,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-20 · ChatGPT · [[Changes/ChatGPT/2023-07-20-we-re-starting-to-roll-out-custom-instructions-giving-you-more-control-over-chat-37833c|Custom instructions are rolling out in beta]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-20 · ChatGPT · [[Changes/ChatGPT/2023-07-20-we-re-starting-to-roll-out-custom-instructions-giving-you-more-control-over-chat-37833c|Custom instructions are rolling out in beta]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

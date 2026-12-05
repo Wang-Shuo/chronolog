@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: f451dca8e0d836fdd06f4ed01b21ca566f1ae7bc1210ec5f817deae01b96f822
+machine_hash: 0458a83888a3d003ce220987b67ead7eac4a14ffa8f93370b3d5262ebde13dd9
 product: open-webui
 product_name: Open WebUI
 record:
@@ -52,10 +52,9 @@ record:
     the secret key…"
   type: change
 related_changes:
+- '[[Changes/Lovable/2026-08-25-filter-audit-logs-by-client|Filter audit logs by client]]'
 - '[[Changes/Microsoft 365 Copilot/2026-08-25-page-steering-and-auto-triggering-of-pages-on-mobile-android-ios-microsoft-365-c|Page
   steering and auto-triggering of pages on mobile Android…]]'
-- '[[Changes/Microsoft 365 Copilot/2026-08-25-generate-and-edit-images-in-copilot-cowork-android-windows-ios-mac-web-microsoft|Generate
-  and edit images in Copilot Cowork Android, Windows, iOS, Mac…]]'
 - '[[Changes/Microsoft 365 Copilot/2026-08-25-teams-meetings-in-copilot-notebooks-android-windows-ios-web-onenote|Teams
   Meetings in Copilot Notebooks Android, Windows, iOS, Web (OneNote)]]'
 source_release: '[[Releases/Open WebUI/open-webui-2026-08-25-v0-11-1-github-376725636-ce7e3a4c|open-webui-2026-08-25-v0-11-1-github-376725636-ce7e3a4c]]'
@@ -70,6 +69,8 @@ type: change
 # 🪟 **Starting up on Windows.** The Windows start script now creates the secret key…
 
 **Open WebUI** · 2026-08-25 · [[Themes/mobile-desktop|Mobile and Desktop]] · [Official source](https://github.com/open-webui/open-webui/releases/tag/v0.11.1) · from [[Releases/Open WebUI/open-webui-2026-08-25-v0-11-1-github-376725636-ce7e3a4c|v0.11.1]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -115,7 +116,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

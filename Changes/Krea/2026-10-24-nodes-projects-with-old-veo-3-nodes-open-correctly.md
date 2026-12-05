@@ -7,7 +7,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 0681e6bfe722b586e292b3b3ecf2d590116f5fe5b90ac6b700808740e1718ee1
+machine_hash: ff2380f0933e4f8ef2046fe8b8919d13d096a9018b442d453906757e6477c125
 product: krea
 product_name: Krea
 record:
@@ -58,7 +58,7 @@ type: change
 ## Also in this release
 
 - [[Changes/Krea/2026-10-24-workspace-usage-by-member|Workspace usage by member]] · Pricing Model
-- [[Changes/Krea/2026-10-24-video-upscale-picks-up-where-you-left-off|Video upscale picks up where you left off]] · Multimodal Input
+- [[Changes/Krea/2026-10-24-video-upscale-picks-up-where-you-left-off|Video upscale picks up where you left off]] · Reliability and Performance
 - [[Changes/Krea/2026-10-24-chatgpt-image-retired|ChatGPT Image retired]] · Image Generation
 - [[Changes/Krea/2026-10-24-reuse-parameters-on-the-video-tool-no-longer-crashes|Reuse parameters on the Video tool no longer crashes]] · Multimodal Input
 - [[Changes/Krea/2026-10-24-audio-tool-and-voice-cloning-for-everyone|Audio tool and voice cloning for everyone]] · Voice and Audio

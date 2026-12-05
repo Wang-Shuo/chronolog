@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: a8011a05ed6d01282ed1800b03c39cc3ce34504b16bb70cf3c63345fce1c9583
+machine_hash: 055b4f8a17204a3ef0aa37ff25cad282b19e604117458e15316cd9f624e05aa4
 product: ollama
 product_name: Ollama
 record:
@@ -59,6 +59,8 @@ type: change
 # `ollama launch claude` no longer shows a warning about Claude connectors
 
 **Ollama** · 2026-10-11 · [[Themes/apps-integrations|Apps and Integrations]] · [Official source](https://github.com/ollama/ollama/releases/tag/v0.40.3) · from [[Releases/Ollama/ollama-2026-10-11-v0-40-3-github-409273105-d625cd19|v0.40.3]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -78,13 +80,13 @@ type: change
 ## Nearby in Apps and Integrations
 
 - Earlier: 2026-10-10 · OpenClaw · [[Changes/OpenClaw/2026-10-10-96-apps-and-integrations-changes-in-v2026-10-1|96 Apps and Integrations changes in v2026.10.1]]
-- Later: 2026-10-12 · ElevenLabs · [[Changes/ElevenLabs/2026-10-12-sdk-releases|SDK releases]]
+- Later: 2026-10-12 · Google Antigravity · [[Changes/Google Antigravity/2026-10-12-3-apps-and-integrations-changes-in-hub-v2-23-0-permissions-picker|3 Apps and Integrations changes in HUB v2.23.0 — Permissions picker…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

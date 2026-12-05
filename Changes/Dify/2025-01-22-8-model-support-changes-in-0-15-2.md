@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: b0fb841c5804eb0c68aefe07f5cacf22caf33521551a7e8db8f16545b4dcb5bf
+machine_hash: 0b818b31ddc38602362afa890daaa2c3350a00f7e92f183e8b6407caeb2fe1ee
 product: dify
 product_name: Dify
 record:
@@ -75,6 +75,8 @@ type: change
 # 8 Model Support changes in 0.15.2
 
 **Dify** · 2025-01-22 · [[Themes/model-support|Model Support]] · Digest · [Official source](https://github.com/langgenius/dify/releases/tag/0.15.2) · from [[Releases/Dify/dify-2025-01-22-0-15-2-github-196033249-96b23bc1|v0.15.2]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -118,7 +120,7 @@ Source: https://github.com/langgenius/dify/releases/tag/0.15.2
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

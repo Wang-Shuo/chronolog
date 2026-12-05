@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: b8f9362da4a90d9d60000a341de96a40ccd1b0fa43042c22adeae858cf7b558a
+machine_hash: 8fe283fc2fc16f57dd560f5957fe4996930c29ddf83913d7fa5cc9b1844b1226
 product: aider
 product_name: Aider
 record:
@@ -41,6 +41,12 @@ record:
   theme: model-support
   theme_matches: []
   theme_resolution: manual-semantic-rule-v2
+  theme_review:
+    rationale: Named AI models become supported.
+    reviewed_on: '2026-11-10'
+    reviewer: Codex · archived-evidence semantic review
+    source_sha256: 4ffe480bd5425b702929e526c08a88438cd4544bd874837eb6cf7e5ec7d350e3
+    theme: model-support
   title: Added support for `gpt-3.5-turbo` and `gpt-4-32k`
   type: change
 related_changes:
@@ -61,6 +67,8 @@ type: change
 # Added support for `gpt-3.5-turbo` and `gpt-4-32k`
 
 **Aider** · 2023-06-07 · [[Themes/model-support|Model Support]] · [Official source](https://github.com/Aider-AI/aider/releases/tag/v0.5.0) · from [[Releases/Aider/aider-2023-06-07-v0-5-0-github-107758471-29563196|v0.5.0]]
+
+Theme classification reviewed: 2026-11-10 · Codex · archived-evidence semantic review. This is not a capability launch-date review.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,7 +94,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

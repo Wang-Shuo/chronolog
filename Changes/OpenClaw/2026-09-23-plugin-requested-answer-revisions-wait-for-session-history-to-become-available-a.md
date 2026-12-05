@@ -1,23 +1,23 @@
 ---
 card_id: openclaw-2026-09-23-8afa54
 date: '2026-09-23'
-description: 'OpenClaw · 2026-09-23 · Projects and Workspaces: Plugin-requested answer
+description: 'OpenClaw · 2026-09-23 · Apps and Integrations: Plugin-requested answer
   revisions wait for session history to become available, and required execution-start…'
 diffusion:
-  first_in_tracked: '[[Changes/ChatGPT/2022-12-15-conversation-history-you-ll-soon-be-able-to-view-past-conversations-with-chatgpt|Conversation
-    history: You’ll soon be able to view past conversations with ChatGPT…]]'
+  first_in_tracked: '[[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If
+    you have a recording with each speaker with a different microphone, or saved…]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 1378
+  lag_days: 2840
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
-  theme: projects-workspaces
+  theme: apps-integrations
   tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 313419333d02747e95a2cd81e445d97fb9c36e657ec9894fc61f9b628ca0b4a0
+machine_hash: ca6baf2b1ad33978a1eb76777a7ef28b7569f8e5b33bb72235c3d1a4d86076c6
 product: openclaw
 product_name: OpenClaw
 record:
@@ -48,29 +48,26 @@ record:
   slug: plugin-requested-answer-revisions-wait-for-session-history-to-become-available-a
   source_release: openclaw-2026-09-23-v2026-9-6-3f12c824
   source_type: openclaw_changelog
-  theme: projects-workspaces
-  theme_matches:
-  - matched_terms:
-    - session history
-    score: 60
-    theme: projects-workspaces
-  - matched_terms:
-    - plugin
-    score: 50
+  theme: apps-integrations
+  theme_resolution: semantic-boundary-review-v1
+  theme_review:
+    rationale: Plugin startup callbacks and promise behavior are the change.
+    reviewed_on: '2026-11-10'
+    reviewer: Codex · archived-evidence semantic review
+    source_sha256: 67865ed09ba8328c60f2895fab8dca6480059a8cae15e75d18a1b5c3a0791fe9
     theme: apps-integrations
-  theme_resolution: manual-semantic-rule-v1
   title: Plugin-requested answer revisions wait for session history to become available…
   type: change
 related_changes:
-- '[[Changes/GitHub Copilot CLI/2026-09-17-resume-sessions-even-when-transcript-files-contain-recoverable-corruption|Resume
-  sessions even when transcript files contain recoverable corruption]]'
-- '[[Changes/OpenClaw/2026-09-19-retained-conversation-history-continues-to-follow-current-sharing-permissions-af|Retained
-  conversation history continues to follow current sharing permissions after…]]'
-- '[[Changes/GitHub Copilot CLI/2026-09-22-session-resume-preserves-pending-conversation-events-when-saving-fails-and-expla|Session
-  resume preserves pending conversation events when saving fails and explains…]]'
+- '[[Changes/Lovable/2026-09-23-typo-tolerant-connector-search|Typo-tolerant connector
+  search]]'
+- '[[Changes/Microsoft 365 Copilot/2026-09-23-federated-copilot-connectors-web-microsoft-365-copilot-extensibility|Federated
+  Copilot Connectors Web (Microsoft 365 Copilot extensibility)]]'
+- '[[Changes/Microsoft 365 Copilot/2026-09-23-pre-setup-guides-editability-actionable-errors-alerting-support-available-for-co|Pre-setup
+  guides, editability, actionable errors & alerting support available…]]'
 source_release: '[[Releases/OpenClaw/openclaw-2026-09-23-v2026-9-6-3f12c824|openclaw-2026-09-23-v2026-9-6-3f12c824]]'
 source_type: openclaw_changelog
-theme: projects-workspaces
+theme: apps-integrations
 title: Plugin-requested answer revisions wait for session history to become available…
 type: change
 ---
@@ -78,7 +75,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # Plugin-requested answer revisions wait for session history to become available…
 
-**OpenClaw** · 2026-09-23 · [[Themes/projects-workspaces|Projects and Workspaces]] · [Official source](https://docs.openclaw.ai/releases/2026.9.6) · from [[Releases/OpenClaw/openclaw-2026-09-23-v2026-9-6-3f12c824|v2026.9.6]]
+**OpenClaw** · 2026-09-23 · [[Themes/apps-integrations|Apps and Integrations]] · [Official source](https://docs.openclaw.ai/releases/2026.9.6) · from [[Releases/OpenClaw/openclaw-2026-09-23-v2026-9-6-3f12c824|v2026.9.6]]
+
+Theme classification reviewed: 2026-11-10 · Codex · archived-evidence semantic review. This is not a capability launch-date review.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -106,26 +105,26 @@ type: change
 - [[Changes/OpenClaw/2026-09-23-6-files-and-data-changes-in-v2026-9-6|6 Files and Data changes in v2026.9.6]] · Files and Data
 - [[Changes/OpenClaw/2026-09-23-58-apps-and-integrations-changes-in-v2026-9-6|58 Apps and Integrations changes in v2026.9.6]] · Apps and Integrations
 - [[Changes/OpenClaw/2026-09-23-17-account-and-access-changes-in-v2026-9-6|17 Account and Access changes in v2026.9.6]] · Account and Access
-- [[Changes/OpenClaw/2026-09-23-background-image-video-and-music-generation-can-complete-independently-of-the-re|Background image, video, and music generation can complete independently…]] · Music Generation
-- [[Changes/OpenClaw/2026-09-23-23-memory-and-personalization-changes-in-v2026-9-6|23 Memory and Personalization changes in v2026.9.6]] · Memory and Personalization
+- [[Changes/OpenClaw/2026-09-23-background-image-video-and-music-generation-can-complete-independently-of-the-re|Background image, video, and music generation can complete independently…]] · Reliability and Performance
 - [[Changes/OpenClaw/2026-09-23-3-search-and-browsing-changes-in-v2026-9-6|3 Search and Browsing changes in v2026.9.6]] · Search and Browsing
 - [[Changes/OpenClaw/2026-09-23-19-interface-experience-changes-in-v2026-9-6|19 Interface Experience changes in v2026.9.6]] · Interface Experience
 - [[Changes/OpenClaw/2026-09-23-9-automation-and-scheduling-changes-in-v2026-9-6|9 Automation and Scheduling changes in v2026.9.6]] · Automation and Scheduling
 - [[Changes/OpenClaw/2026-09-23-22-model-support-changes-in-v2026-9-6|22 Model Support changes in v2026.9.6]] · Model Support
 - [[Changes/OpenClaw/2026-09-23-119-other-changes-in-v2026-9-6|119 other changes in v2026.9.6]] · Other changes
+- [[Changes/OpenClaw/2026-09-23-23-memory-and-personalization-changes-in-v2026-9-6|23 other changes in v2026.9.6]] · Other changes
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Projects and Workspaces
+## Nearby in Apps and Integrations
 
-- Earlier: 2026-09-22 · GitHub Copilot CLI · [[Changes/GitHub Copilot CLI/2026-09-22-session-resume-preserves-pending-conversation-events-when-saving-fails-and-expla|Session resume preserves pending conversation events when saving fails and explains…]]
-- Later: 2026-09-30 · GitHub Copilot CLI · [[Changes/GitHub Copilot CLI/2026-09-30-withdrawn-running-prompts-stay-removed-after-session-resume|Withdrawn running prompts stay removed after session resume]]
+- Earlier: 2026-09-23 · Microsoft 365 Copilot · [[Changes/Microsoft 365 Copilot/2026-09-23-pre-setup-guides-editability-actionable-errors-alerting-support-available-for-co|Pre-setup guides, editability, actionable errors & alerting support available…]]
+- Later: 2026-09-23 · Qoder · [[Changes/Qoder/2026-09-23-mcp-configuration-added-a-custom-timeout-setting-so-you-can-adjust-the-wait-time|MCP configuration: Added a custom timeout setting so you can adjust the wait…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2022-12-15 · ChatGPT · [[Changes/ChatGPT/2022-12-15-conversation-history-you-ll-soon-be-able-to-view-past-conversations-with-chatgpt|Conversation history: You’ll soon be able to view past conversations with ChatGPT…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

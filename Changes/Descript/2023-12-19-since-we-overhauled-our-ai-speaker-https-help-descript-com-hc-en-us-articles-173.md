@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: b76e759c76214d6062ccdde86e07233ebdd5d28008061d134a7bf3525729f21d
+machine_hash: d67ffd10a7cf0ed2ad620f701dc982bb3280d2ec2b8e2b514bb11294ef4f2552
 product: descript
 product_name: Descript
 record:
@@ -92,6 +92,8 @@ type: change
 # New AI Stock Speakers
 
 **Descript** · 2023-12-19 · [[Themes/search-browsing|Search and Browsing]] · [Official source](https://feedback.descript.com/changelog/new-ai-stock-speakers) · from [[Releases/Descript/descript-2023-12-19-6581e51aa8c4db9cd52a3dae-6cd0b0c1|New AI Stock Speakers]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -122,7 +124,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-05-28 · Descript · [[Changes/Descript/2020-05-28-added-ability-to-batch-delete-ignore-search-results|Added ability to batch delete/ignore search results]]
+- Earliest classified record in the tracked set (unreviewed): 2020-05-28 · Descript · [[Changes/Descript/2020-05-28-added-ability-to-batch-delete-ignore-search-results|Added ability to batch delete/ignore search results]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

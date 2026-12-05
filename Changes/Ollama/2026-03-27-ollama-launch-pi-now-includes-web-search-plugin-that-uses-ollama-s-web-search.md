@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: b91d481c648e81638fb4c4870607aa1a8c12dfd71c0befc73748a882ed322309
+machine_hash: 6aae82f807e8c6489fea558b5a4e615c79ff841a496a5953143e96c3a8b315de
 product: ollama
 product_name: Ollama
 record:
@@ -70,6 +70,8 @@ type: change
 # `ollama launch pi` now includes web search plugin that uses Ollama's web search
 
 **Ollama** · 2026-03-27 · [[Themes/search-browsing|Search and Browsing]] · [Official source](https://github.com/ollama/ollama/releases/tag/v0.19.0) · from [[Releases/Ollama/ollama-2026-03-27-v0-19-0-github-302442479-29abac08|v0.19.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -96,7 +98,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-05-28 · Descript · [[Changes/Descript/2020-05-28-added-ability-to-batch-delete-ignore-search-results|Added ability to batch delete/ignore search results]]
+- Earliest classified record in the tracked set (unreviewed): 2020-05-28 · Descript · [[Changes/Descript/2020-05-28-added-ability-to-batch-delete-ignore-search-results|Added ability to batch delete/ignore search results]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 2a421f6c897c898d6f1407bbfde746f4654accd5317ffe333211584038aa0c12
+machine_hash: 90a53afb41ad19c65f58613e00a549e7e36025b37a37b66b445e023712e825e3
 product: heygen
 product_name: HeyGen
 record:
@@ -79,6 +79,8 @@ type: change
 # We're Starting a Changelog 📣
 
 **HeyGen** · 2025-12-19 · [[Themes/search-browsing|Search and Browsing]] · [Official source](https://heygen.noticeable.news/publications/introducing-product-updates) · from [[Releases/HeyGen/heygen-2025-12-19-https-heygen-noticeable-news-publications-introducing-product-up-0a974e7d|We're Starting a Changelog 📣]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -115,7 +117,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-05-28 · Descript · [[Changes/Descript/2020-05-28-added-ability-to-batch-delete-ignore-search-results|Added ability to batch delete/ignore search results]]
+- Earliest classified record in the tracked set (unreviewed): 2020-05-28 · Descript · [[Changes/Descript/2020-05-28-added-ability-to-batch-delete-ignore-search-results|Added ability to batch delete/ignore search results]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

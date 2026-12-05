@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 56a5787887447b7e5726d670165a44d421dec2c0aaeb2a36e8e4816fa869e385
+machine_hash: 92f77e4fac6f3190841c21803675a1b5af36454c05365f869a582ae4c5e86333
 product: open-webui
 product_name: Open WebUI
 record:
@@ -47,8 +47,7 @@ record:
   title: "\U0001F4DD **Edit Attached Images/Files in Messages**"
   type: change
 related_changes:
-- '[[Changes/AnythingLLM/2025-05-06-add-support-for-v1-document-upload-endpoints-to-support-auto-add-to-workspace-by|Add
-  support for /v1/document/upload endpoints to support auto-add to workspace]]'
+- '[[Changes/Descript/2025-05-06-new-in-home-ai-video-maker|New in Home—AI video maker]]'
 - "[[Changes/Open WebUI/2025-05-06-tika-loader-image-extraction-problem-resolved-ensured-tikaloader-now-processes-e|\U0001F5BC️
   Tika Loader Image Extraction Problem Resolved]]"
 - '[[Changes/Open WebUI/2025-05-10-4-files-and-data-changes-in-v0-6-8|4 Files and
@@ -64,6 +63,8 @@ type: change
 # 📝 **Edit Attached Images/Files in Messages**
 
 **Open WebUI** · 2025-05-10 · [[Themes/file-data|Files and Data]] · [Official source](https://github.com/open-webui/open-webui/releases/tag/v0.6.9) · from [[Releases/Open WebUI/open-webui-2025-05-10-v0-6-9-github-217796273-0ef5ec63|v0.6.9]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -91,7 +92,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-in-document-export-there-s-a-field-where-the-user-can-add-the-number-of-seconds|Timecode offset]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-in-document-export-there-s-a-field-where-the-user-can-add-the-number-of-seconds|Timecode offset]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

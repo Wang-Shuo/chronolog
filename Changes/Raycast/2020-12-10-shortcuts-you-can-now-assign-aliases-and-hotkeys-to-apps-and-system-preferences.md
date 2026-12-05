@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 73a38e41a1fbf9c0b0c4fe6f96c08c51e851b177b0133df427fb2a5aebe015a6
+machine_hash: cabbfab9de6d6588068fe3c8c398f1aa4ace2806673d28c9fd48480f5ea29b1c
 product: raycast
 product_name: Raycast
 record:
@@ -58,6 +58,8 @@ type: change
 # Shortcuts: You can now assign aliases and hotkeys to apps and system preferences
 
 **Raycast** · 2020-12-10 · [[Themes/apps-integrations|Apps and Integrations]] · [Official source](https://www.raycast.com/changelog/macos-v1/1-4-0) · from [[Releases/Raycast/raycast-2020-12-10-macos-v1-1-4-0-fd682369|Raycast macos-v1 1.4.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -71,7 +73,7 @@ type: change
 
 - [[Changes/Raycast/2020-12-10-calendar-select-first-upcoming-meeting-in-my-schedule-command|Calendar: Select first upcoming meeting in My Schedule command]] · Automation and Scheduling
 - [[Changes/Raycast/2020-12-10-performance-general-improvements-to-make-the-app-snappier|Performance : General improvements to make the app snappier]] · Reliability and Performance
-- [[Changes/Raycast/2020-12-10-root-search-results-with-aliases-set-are-downranked-when-the-alias-is-not-matche|Root Search : Results with aliases set are downranked when the alias is not matched]] · Search and Browsing
+- [[Changes/Raycast/2020-12-10-root-search-results-with-aliases-set-are-downranked-when-the-alias-is-not-matche|Root Search : Results with aliases set are downranked when the alias is not matched]] · Interface Experience
 - [[Changes/Raycast/2020-12-10-3-other-changes-in-raycast-macos-v1-1-4-0|3 other changes in Raycast macos-v1 1.4.0]] · Other changes
 <!-- chronolog:end -->
 
@@ -85,7 +87,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

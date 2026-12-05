@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: c60c5c78b9e1472553faf0501a0e080f416f82b69e57b0b9f7b14cf17b0f116a
+machine_hash: 07bebc0912e78fde720af7a3c2ce55b1e83e51176f2c5df4ebc5a859ff24abe4
 product: anythingllm
 product_name: AnythingLLM
 record:
@@ -68,6 +68,8 @@ type: change
 # 6 Developer Workflow changes in v1.0.0
 
 **AnythingLLM** · 2024-07-26 · [[Themes/developer-workflow|Developer Workflow]] · Digest · [Official source](https://github.com/Mintplex-Labs/anything-llm/releases/tag/v1.0.0) · from [[Releases/AnythingLLM/anythingllm-2024-07-26-v1-0-0-github-167428396-523db21a|AnythingLLM v1.0.0 🎉]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -118,7 +120,7 @@ Source: https://github.com/Mintplex-Labs/anything-llm/releases/tag/v1.0.0
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
+- Earliest classified record in the tracked set (unreviewed): 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -1,30 +1,20 @@
 ---
 card_id: gemini-cli-2026-02-25-17c466
 date: '2026-02-25'
-description: 'Gemini CLI · 2026-02-25 · Model Support: 8 changes in Release v0.30.0
+description: 'Gemini CLI · 2026-02-25 · Other changes: 8 changes in Release v0.30.0
   — feat(core): update internal utility models to Gemini 3 by @SandyTao520 in…'
-diffusion:
-  first_in_tracked: '[[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We
-    made more improvements to the ChatGPT model!]]'
-  inference: No adoption, equivalence, or causation claim.
-  lag_days: 1143
-  relation: same-theme-chronology
-  role: later-observed
-  scope: tracked-products-only
-  theme: model-support
-  tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: fd09af2213104557778d691bb73a97fc451316b50b40c0095ffb026188f5d07a
+machine_hash: b6de5e3528b94407542d04288f02b04bf78432838df75a30efd8f6bf75ce1917
 product: gemini-cli
 product_name: Gemini CLI
 record:
   card_id: gemini-cli-2026-02-25-17c466
   comparison: ''
   date: '2026-02-25'
-  description: 'Gemini CLI — Release v0.30.0: 8 Model Support changes'
+  description: 'Gemini CLI — Release v0.30.0: 8 other changes'
   evidence:
   - quote: 'feat(core): update internal utility models to Gemini 3 by @SandyTao520
       in https://github.com/google-gemini/gemini-cli/pull/18773'
@@ -57,27 +47,22 @@ record:
   slug: 8-model-support-changes-in-v0-30-0
   source_release: gemini-cli-2026-02-25-v0-30-0-github-290144121-620926b3
   source_type: github_releases
-  theme: model-support
-  title: 8 Model Support changes in v0.30.0
+  theme: uncategorized
+  theme_resolution: semantic-boundary-review-v1
+  theme_review_reason: semantic boundary requires source-context review
+  title: 8 other changes in v0.30.0
   type: change
-related_changes:
-- '[[Changes/Microsoft 365 Copilot/2026-02-24-declarative-agents-upgraded-to-gpt-5-1-microsoft-365-copilot-extensibility|Declarative
-  agents upgraded to GPT-5.1 (Microsoft 365 Copilot extensibility)]]'
-- '[[Changes/Ollama/2026-02-24-2-model-support-changes-in-v0-17-1|2 Model Support
-  changes in v0.17.1]]'
-- '[[Changes/Codex CLI/2026-02-25-6-model-support-changes-in-rust-v0-105-0|6 Model
-  Support changes in rust-v0.105.0]]'
 source_release: '[[Releases/Gemini CLI/gemini-cli-2026-02-25-v0-30-0-github-290144121-620926b3|gemini-cli-2026-02-25-v0-30-0-github-290144121-620926b3]]'
 source_type: github_releases
-theme: model-support
-title: 8 Model Support changes in v0.30.0
+theme: uncategorized
+title: 8 other changes in v0.30.0
 type: change
 ---
 
 <!-- chronolog:begin region="header" -->
-# 8 Model Support changes in v0.30.0
+# 8 other changes in v0.30.0
 
-**Gemini CLI** · 2026-02-25 · [[Themes/model-support|Model Support]] · Digest · [Official source](https://github.com/google-gemini/gemini-cli/releases/tag/v0.30.0) · from [[Releases/Gemini CLI/gemini-cli-2026-02-25-v0-30-0-github-290144121-620926b3|Release v0.30.0]]
+**Gemini CLI** · 2026-02-25 · Other changes · Digest · [Official source](https://github.com/google-gemini/gemini-cli/releases/tag/v0.30.0) · from [[Releases/Gemini CLI/gemini-cli-2026-02-25-v0-30-0-github-290144121-620926b3|Release v0.30.0]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -122,16 +107,11 @@ Source: https://github.com/google-gemini/gemini-cli/releases/tag/v0.30.0
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Model Support
 
-- Earlier: 2026-02-25 · Codex CLI · [[Changes/Codex CLI/2026-02-25-6-model-support-changes-in-rust-v0-105-0|6 Model Support changes in rust-v0.105.0]]
-- Later: 2026-02-25 · LM Studio · [[Changes/LM Studio/2026-02-25-2-model-support-changes-in-lm-studio-0-4-5|2 Model Support changes in LM Studio 0.4.5]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
-## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

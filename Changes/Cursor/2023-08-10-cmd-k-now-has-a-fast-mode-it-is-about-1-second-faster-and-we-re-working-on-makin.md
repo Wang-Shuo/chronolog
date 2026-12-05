@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: e7112156000e3f5f840b51abd8db0c48125f3c5eadee4181d80f75a3cb8524be
+machine_hash: 22b077ad7cc02bff95a2c3d92c93e4a8e1427b19f75035c350b14b2d819665d1
 product: cursor
 product_name: Cursor
 record:
@@ -70,6 +70,8 @@ type: change
 # Cmd-K fast mode
 
 **Cursor** · 2023-08-10 · [[Themes/editor-experience|Editor Experience]] · [Official source](https://cursor.com/changelog/0-7-1-nightly) · from [[Releases/Cursor/cursor-2023-08-10-0-7-1-nightly-https-cursor-com-changelog-0-7-1-nightly-cdbf86e6|Cmd-K fast mode]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -92,7 +94,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

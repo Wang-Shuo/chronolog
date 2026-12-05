@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 71368a92877f8e59d42c1c318442b2c2251621b4d87da6073a930feeffbd32b1
+machine_hash: 9ae6f602e39a74e935c33b3363c23c3752bd43577511b2b85b3005472d615c19
 product: notion
 product_name: Notion
 record:
@@ -70,6 +70,8 @@ type: change
 # Any workspace member can add integrations
 
 **Notion** · 2021-10-19 · [[Themes/apps-integrations|Apps and Integrations]] · Launch · [Official source](https://www.notion.com/releases/2021-10-19) · from [[Releases/Notion/notion-2021-10-19-https-www-notion-com-releases-2021-10-19-549a403a|Notion 2.13, now with database groups & sub-groups 🍱]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -99,7 +101,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

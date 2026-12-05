@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: d0427a6909a4e958a4acc351419617d785974a727c0ff17a676b0f026f1c7ec3
+machine_hash: ba85b40eb565a1be3ca790f6aa7f502ffd3453eb5bd07f904a62fbce56e42e30
 product: dify
 product_name: Dify
 record:
@@ -66,6 +66,8 @@ type: change
 # **Knowledge-base stability** — fixed knowledge hit-testing rendering, empty…
 
 **Dify** · 2026-05-19 · [[Themes/reliability-performance|Reliability and Performance]] · [Official source](https://github.com/langgenius/dify/releases/tag/1.14.2) · from [[Releases/Dify/dify-2026-05-19-1-14-2-github-324730496-11d48ace|v1.14.2 - Security fixes, agent groundwork, workflow reliability, and deployment updates]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -98,7 +100,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

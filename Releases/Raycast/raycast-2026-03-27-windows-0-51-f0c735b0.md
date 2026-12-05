@@ -2,8 +2,8 @@
 changes_count: 4
 date: '2026-03-27'
 description: 'Raycast release Raycast windows 0.51 on 2026-03-27: 4 tracked changes
-  across Apps and Integrations, Developer Workflow, Interface Experience, Other changes'
-machine_hash: eb4b656eabe736355144a2954bd926c36e93bbcaeecd896184b21c6ae5c6ab4c
+  across Interface Experience, Apps and Integrations, Other changes'
+machine_hash: 70b71a55dc838b74c995e698872a00d2903b0aec6d7aefbb35d525721f17f05d
 product: raycast
 product_name: Raycast
 record:
@@ -46,6 +46,6 @@ Tracked 4 cards from 6 candidate lines.
 <!-- chronolog:begin region="cards" -->
 - [[Changes/Raycast/2026-03-27-clipboard-history-you-can-now-drag-and-drop-items-files-images-text-from-clipboa|Clipboard History: You can now drag and drop items (files, images, text)…]] · Apps and Integrations
 - [[Changes/Raycast/2026-03-27-translator-use-selected-text-as-source-setting-when-enabled-triggering-the-trans|Translator: "Use Selected Text as Source" setting]] · Interface Experience
-- [[Changes/Raycast/2026-03-27-keep-your-workspace-tidy-with-custom-window-management-commands-to-resize-and-po|Keep your workspace tidy with custom window management commands to resize…]] · Developer Workflow
+- [[Changes/Raycast/2026-03-27-keep-your-workspace-tidy-with-custom-window-management-commands-to-resize-and-po|Keep your workspace tidy with custom window management commands to resize…]] · Interface Experience
 - [[Changes/Raycast/2026-03-27-translator-create-custom-commands-with-predefined-language-pairs-so-you-can-quic|Translator: Create custom commands with predefined language pairs, so you can…]] · Other changes
 <!-- chronolog:end -->

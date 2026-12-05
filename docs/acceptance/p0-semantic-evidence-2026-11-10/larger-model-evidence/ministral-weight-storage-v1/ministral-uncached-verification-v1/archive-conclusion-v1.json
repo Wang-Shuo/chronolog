@@ -1,0 +1,11 @@
+{
+  "attempt_finished": true,
+  "verification_complete": false,
+  "finding": "Sandbox had no Metal access; stopped before any checkpoint read. Original failure preserved.",
+  "classification_inference_performed": false,
+  "quality_score_not_computed": true,
+  "candidate_installed": false,
+  "new_independent_samples_selected": false,
+  "original_checkpoint_and_failures_preserved": true,
+  "completion_sha256": "7b51c872b0a12ace1163a1752d0d344f7859280b190f436e051aaae3f1d050a1"
+}

@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: aee6dfee9b22baa04d9119aec0c3554f5e75dcc816e61b7bc3181ec6c9ec03aa
+machine_hash: 8595f8d85bdc9e44542dc65a3aaf6621a43da1eef03a5dc3747a863e05e70383
 product: notion
 product_name: Notion
 record:
@@ -70,6 +70,8 @@ type: change
 # New database permission: “Can create pages”
 
 **Notion** · 2026-04-14 · [[Themes/safety-privacy|Safety and Privacy]] · Launch · [Official source](https://www.notion.com/releases/2026-04-14) · from [[Releases/Notion/notion-2026-04-14-https-www-notion-com-releases-2026-04-14-ea5c0ba5|Notion 3.4, part 2]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -104,7 +106,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

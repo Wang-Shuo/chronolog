@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 3d3942ee3782a25a3c0d5f9cc79d5e714dbfbea39942b4f26a93add28f2ea5e9
+machine_hash: b4661def63eb208f7d70685d386f34dc4e4b6f6477520ca4d1b2c71a32d3c99b
 product: synthesia
 product_name: Synthesia
 record:
@@ -59,6 +59,8 @@ type: change
 # Synthesia STUDIO got a fresh new look!
 
 **Synthesia** · 2023-01-24 · [[Themes/editor-experience|Editor Experience]] · [Official source](https://www.synthesia.io/updates/synthesia-studio-got-a-fresh-new-look) · from [[Releases/Synthesia/synthesia-2023-01-24-https-www-synthesia-io-updates-synthesia-studio-got-a-fresh-new-ddb0521c|Synthesia STUDIO got a fresh new look!]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -81,7 +83,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

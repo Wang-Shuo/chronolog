@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: d9c8a5712341a40d897099263c114598b387ea1527364fc490a503aa6e17d774
+machine_hash: 59c41e9192f1a697e7021411029aea85c9a23343b393a80f712b7074fee7eddf
 product: synthesia
 product_name: Synthesia
 record:
@@ -60,6 +60,8 @@ type: change
 # Rounded corners & line/character spacing
 
 **Synthesia** · 2021-04-20 · [[Themes/file-data|Files and Data]] · [Official source](https://www.synthesia.io/updates/rounded-corners-and-line-character-spacing) · from [[Releases/Synthesia/synthesia-2021-04-20-https-www-synthesia-io-updates-rounded-corners-and-line-characte-47acbf8b|Rounded corners & line/character spacing]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -82,7 +84,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-in-document-export-there-s-a-field-where-the-user-can-add-the-number-of-seconds|Timecode offset]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-in-document-export-there-s-a-field-where-the-user-can-add-the-number-of-seconds|Timecode offset]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

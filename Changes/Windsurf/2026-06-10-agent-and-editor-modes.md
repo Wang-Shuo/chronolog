@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: launch
-machine_hash: 49efdceb6b1ec65353ec4973550556244a1e71fb91ab4716db2ed003b18bd36a
+machine_hash: c01250415cba9c0925effc64c2fdf17cc7b163773de43df4ed0df6e78a7f6d0e
 product: windsurf
 product_name: Windsurf
 record:
@@ -81,6 +81,8 @@ type: change
 # Agent and Editor modes
 
 **Windsurf** · 2026-06-10 · [[Themes/interface-experience|Interface Experience]] · Launch · [Official source](https://docs.devin.ai/desktop/changelog#v3-1-7) · from [[Releases/Windsurf/windsurf-2026-06-10-v3-1-7-782b7243|v3.1.7]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -110,7 +112,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

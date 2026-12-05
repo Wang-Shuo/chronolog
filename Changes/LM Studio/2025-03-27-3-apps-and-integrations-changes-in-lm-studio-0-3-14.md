@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: f82a7df099fee77fa157d3ce6987ab67358ef2da2c6c8f5b804798e62fe04851
+machine_hash: a6500be6792d746689f9843e1733315d32965db0c6b48512981903f85b9535af
 product: lm-studio
 product_name: LM Studio
 record:
@@ -60,6 +60,8 @@ type: change
 # 3 Apps and Integrations changes in LM Studio 0.3.14
 
 **LM Studio** · 2025-03-27 · [[Themes/apps-integrations|Apps and Integrations]] · Digest · [Official source](https://lmstudio.ai/changelog/lmstudio/lmstudio-v0.3.14) · from [[Releases/LM Studio/lm-studio-2025-03-27-0-3-14-0a111a2d|LM Studio 0.3.14]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -78,7 +80,7 @@ Source: https://lmstudio.ai/changelog/lmstudio/lmstudio-v0.3.14
 ## Also in this release
 
 - [[Changes/LM Studio/2025-03-27-2-context-window-changes-in-lm-studio-0-3-14|2 Context Window changes in LM Studio 0.3.14]] · Context Window
-- [[Changes/LM Studio/2025-03-27-2-memory-and-personalization-changes-in-lm-studio-0-3-14|2 Memory and Personalization changes in LM Studio 0.3.14]] · Memory and Personalization
+- [[Changes/LM Studio/2025-03-27-2-memory-and-personalization-changes-in-lm-studio-0-3-14|2 Reliability and Performance changes in LM Studio 0.3.14]] · Reliability and Performance
 - [[Changes/LM Studio/2025-03-27-7-model-support-changes-in-lm-studio-0-3-14|7 Model Support changes in LM Studio 0.3.14]] · Model Support
 - [[Changes/LM Studio/2025-03-27-new-gpu-controls|New: GPU Controls 🎛️]] · Other changes
 - [[Changes/LM Studio/2025-03-27-new-advanced-gpu-controls|New: Advanced GPU Controls 🎛️]] · Other changes
@@ -95,7 +97,7 @@ Source: https://lmstudio.ai/changelog/lmstudio/lmstudio-v0.3.14
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

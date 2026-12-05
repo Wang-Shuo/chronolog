@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: f66b034a8d2ffa171d34e3fa0d3eecb4d867aae3a063384ab0c1a1fda453dc71
+machine_hash: 3d046a839bb98cfce19fa1eaf0c6ce90bea42b5d97c1f72fb94b4d4854100b81
 product: elevenlabs
 product_name: ElevenLabs
 record:
@@ -45,11 +45,12 @@ record:
   title: MCP Server
   type: change
 related_changes:
+- '[[Changes/Codex CLI/2025-08-29-mcp-stability-drop-mutexes-earlier-and-avoid-lock-ordering-pitfalls|MCP
+  stability: drop mutexes earlier and avoid lock ordering pitfalls]]'
 - '[[Changes/Gamma/2025-08-29-now-you-can-connect-gamma-to-8-000-apps-with-our-new-zapier-integration|Now
   you can connect Gamma to 8,000+ apps with our new Zapier integration]]'
 - '[[Changes/Replit/2025-08-29-shareable-app-creation-links|Shareable app creation
   links]]'
-- '[[Changes/ElevenLabs/2025-09-01-sdk-releases|SDK Releases]]'
 source_release: '[[Releases/ElevenLabs/elevenlabs-2025-09-01-2025-09-01-b1665f28|elevenlabs-2025-09-01-2025-09-01-b1665f28]]'
 source_type: elevenlabs_changelog
 theme: apps-integrations
@@ -61,6 +62,8 @@ type: change
 # MCP Server
 
 **ElevenLabs** · 2025-09-01 · [[Themes/apps-integrations|Apps and Integrations]] · Launch · [Official source](https://elevenlabs.io/docs/changelog/2025/9/1) · from [[Releases/ElevenLabs/elevenlabs-2025-09-01-2025-09-01-b1665f28|ElevenLabs updates — 2025-09-01]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -75,7 +78,6 @@ type: change
 - [[Changes/ElevenLabs/2025-09-01-python-sdk|Python SDK]] · Automation and Scheduling
 - [[Changes/ElevenLabs/2025-09-01-javascript-sdk|JavaScript SDK]] · Automation and Scheduling
 - [[Changes/ElevenLabs/2025-09-01-convai-packages|ConvAI packages]] · Voice and Audio
-- [[Changes/ElevenLabs/2025-09-01-sdk-releases|SDK Releases]] · Apps and Integrations
 - [[Changes/ElevenLabs/2025-09-01-sound-effects|Sound Effects]] · Automation and Scheduling
 - [[Changes/ElevenLabs/2025-09-01-agents-platform|Agents Platform]] · Agent Mode
 - [[Changes/ElevenLabs/2025-09-01-dubbing|Dubbing]] · Voice and Audio
@@ -86,13 +88,13 @@ type: change
 ## Nearby in Apps and Integrations
 
 - Earlier: 2025-08-29 · Replit · [[Changes/Replit/2025-08-29-shareable-app-creation-links|Shareable app creation links]]
-- Later: 2025-09-01 · Lovable · [[Changes/Lovable/2025-09-01-smarter-seo-for-new-apps|Smarter SEO for new apps]]
+- Later: 2025-09-03 · Dify · [[Changes/Dify/2025-09-03-4-apps-and-integrations-changes-in-1-8-1|4 Apps and Integrations changes in 1.8.1]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

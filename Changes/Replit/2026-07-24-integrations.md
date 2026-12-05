@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 0920ff24297ba38e79870e7d07c21e2b75f1edcf4577e790b168c8b76774444d
+machine_hash: e87cb97bd37afa6db32d6b342c085adf0caa26d50eda66917d5808e82c79c79c
 product: replit
 product_name: Replit
 record:
@@ -56,6 +56,8 @@ type: change
 # Integrations
 
 **Replit** · 2026-07-24 · [[Themes/apps-integrations|Apps and Integrations]] · Launch · [Official source](https://docs.replit.com/updates/2026/07/24/changelog) · from [[Releases/Replit/replit-2026-07-24-2026-07-24-b0f18b89|Replit updates — 2026-07-24]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -78,13 +80,13 @@ type: change
 ## Nearby in Apps and Integrations
 
 - Earlier: 2026-07-24 · OpenCode · [[Changes/OpenCode/2026-07-24-core-use-the-correct-prompt-cache-keys-for-each-sdk|Core Use the correct prompt cache keys for each SDK]]
-- Later: 2026-07-27 · ElevenLabs · [[Changes/ElevenLabs/2026-07-27-sdk-releases|SDK Releases]]
+- Later: 2026-07-27 · Lovable · [[Changes/Lovable/2026-07-27-connect-your-app-to-posthog|Connect your app to PostHog]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

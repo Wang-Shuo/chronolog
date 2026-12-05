@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 75a85d42f70e6ef55816fd8c64d8cb9b0a4e50a94332a2d4049b19b5418ae119
+machine_hash: d512e5bb70b4ed090e38aef1bf02fac15a687fa80063cf101e3d402b6cfa4b17
 product: aider
 product_name: Aider
 record:
@@ -59,6 +59,8 @@ type: change
 # `/copy-context <instructions>` now takes optional "instructions" when [copying code…
 
 **Aider** · 2024-12-13 · [[Themes/context-window|Context Window]] · [Official source](https://github.com/Aider-AI/aider/releases/tag/v0.69.0) · from [[Releases/Aider/aider-2024-12-13-v0-69-0-github-190706820-c74597ab|Aider v0.69.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,7 +88,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

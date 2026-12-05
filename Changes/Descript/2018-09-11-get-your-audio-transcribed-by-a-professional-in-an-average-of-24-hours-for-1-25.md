@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: pricing
-machine_hash: 9cce5f2220a59dc13e21f539a0de4c006f8f8fc094324fae7550e97e112c225f
+machine_hash: 8cbd2f9dabf15fca56fb7f6aa06c1a2e5053ae41ed66dc588394851a3db1be82
 product: descript
 product_name: Descript
 record:
@@ -57,6 +57,8 @@ type: change
 # White Glove (human-powered) transcription
 
 **Descript** · 2018-09-11 · [[Themes/pricing-model|Pricing Model]] · Pricing · [Official source](https://feedback.descript.com/changelog/white-glove-human-powered-transcription) · from [[Releases/Descript/descript-2018-09-11-5d28048e4a60f650a6153e53-b7a632b1|White Glove (human-powered) transcription]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -79,7 +81,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

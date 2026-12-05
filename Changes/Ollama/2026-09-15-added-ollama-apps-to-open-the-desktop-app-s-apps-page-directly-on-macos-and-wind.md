@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: f1dca26a8cdd59057c382a2a3dcdc58425a35a317b32ac093720d69e1b446ee5
+machine_hash: acda4678996bffff3f2b036c113efa314462686e0ee536552e497942902662c7
 product: ollama
 product_name: Ollama
 record:
@@ -71,6 +71,8 @@ type: change
 # Added `ollama://apps` to open the desktop app’s Apps page directly on macOS and Windows
 
 **Ollama** · 2026-09-15 · [[Themes/mobile-desktop|Mobile and Desktop]] · [Official source](https://github.com/ollama/ollama/releases/tag/v0.34.2) · from [[Releases/Ollama/ollama-2026-09-15-v0-34-2-github-389486962-b5ccbcf4|v0.34.2]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -96,7 +98,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: change
-machine_hash: 5f704acfb5d871b3ce193c1df07c62dc6008fbb832f982de7703a81f65344364
+machine_hash: 3b84938d9ed5184b29365e1ed0719c6a345e36717fd0b9b045d0b724fac22383
 product: openhands
 product_name: OpenHands
 record:
@@ -70,6 +70,8 @@ type: change
 # Added Alignment checker for browsing agent
 
 **OpenHands** · 2024-12-04 · [[Themes/search-browsing|Search and Browsing]] · [Official source](https://github.com/OpenHands/OpenHands/releases/tag/0.15.0) · from [[Releases/OpenHands/openhands-2024-12-04-0-15-0-github-188969871-7d218625|0.15.0 - 2025-12-04]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -95,7 +97,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-05-28 · Descript · [[Changes/Descript/2020-05-28-added-ability-to-batch-delete-ignore-search-results|Added ability to batch delete/ignore search results]]
+- Earliest classified record in the tracked set (unreviewed): 2020-05-28 · Descript · [[Changes/Descript/2020-05-28-added-ability-to-batch-delete-ignore-search-results|Added ability to batch delete/ignore search results]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

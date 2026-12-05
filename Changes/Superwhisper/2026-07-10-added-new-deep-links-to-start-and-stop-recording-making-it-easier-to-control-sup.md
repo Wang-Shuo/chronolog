@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: a8e24c0af607bf2db33ba950af68bcc878cd2f88ede30239e4ceeef091d15db6
+machine_hash: 4661d3ad6dc661bb4d1f955e1038b41d9b2c94d5a24bb2beed499e53206985a8
 product: superwhisper
 product_name: Superwhisper
 record:
@@ -63,6 +63,8 @@ type: change
 # Added new deep links to start and stop recording, making it easier to control…
 
 **Superwhisper** · 2026-07-10 · [[Themes/automation-scheduling|Automation and Scheduling]] · [Official source](https://superwhisper.com/changelog?platform=macos) · from [[Releases/Superwhisper/superwhisper-2026-07-10-macos-2-16-3-1708a7a8|Superwhisper macOS 2.16.3]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -88,7 +90,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-change-gain-with-volume-automation|Change gain, with volume automation]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-change-gain-with-volume-automation|Change gain, with volume automation]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

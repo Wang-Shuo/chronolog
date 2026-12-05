@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 9bb140524fc75c43aee4b7ed5b6f66019e52a86af04b3fbbe80038270b416d0a
+machine_hash: 18750c72a2ca1a2959319b911eb8f21bd46fc4edbeccb1afcb89b25e956d15a7
 product: openhands
 product_name: OpenHands
 record:
@@ -41,11 +41,12 @@ record:
   title: Made small tweaks for mobile styles
   type: change
 related_changes:
+- '[[Changes/Descript/2025-04-10-updates-desktop-app-to-support-configuration-change|Updates
+  desktop app to support configuration change]]'
 - '[[Changes/OpenHands/2025-04-23-addressed-failure-of-docker-containers-to-start-on-windows-by-happyherp-in-https|Addressed
   failure of Docker containers to start on Windows]]'
 - '[[Changes/Windsurf/2025-04-29-reduced-errors-for-edit-tool-calls-for-windows|Reduced
   errors for edit tool calls for Windows]]'
-- '[[Changes/Raycast/2025-04-30-raycast-for-ios-is-here|Raycast for iOS is here]]'
 source_release: '[[Releases/OpenHands/openhands-2025-05-05-0-36-1-github-216594786-15b747e6|openhands-2025-05-05-0-36-1-github-216594786-15b747e6]]'
 source_type: github_releases
 theme: mobile-desktop
@@ -57,6 +58,8 @@ type: change
 # Made small tweaks for mobile styles
 
 **OpenHands** · 2025-05-05 · [[Themes/mobile-desktop|Mobile and Desktop]] · [Official source](https://github.com/OpenHands/OpenHands/releases/tag/0.36.1) · from [[Releases/OpenHands/openhands-2025-05-05-0-36-1-github-216594786-15b747e6|0.36.1 - 2025-05-05]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -75,14 +78,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Mobile and Desktop
 
-- Earlier: 2025-04-30 · Raycast · [[Changes/Raycast/2025-04-30-raycast-for-ios-is-here|Raycast for iOS is here]]
+- Earlier: 2025-04-29 · Windsurf · [[Changes/Windsurf/2025-04-29-reduced-errors-for-edit-tool-calls-for-windows|Reduced errors for edit tool calls for Windows]]
 - Later: 2025-05-06 · Descript · [[Changes/Descript/2025-05-06-screen-recorder-updates|Screen recorder updates]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

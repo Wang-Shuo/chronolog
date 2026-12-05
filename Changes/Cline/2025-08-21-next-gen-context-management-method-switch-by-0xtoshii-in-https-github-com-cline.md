@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: dc548acc673b9d72ec07f256a0c045987ea6bd7afb3743adef4070604e9f3e72
+machine_hash: a68e05add826056b62328d330ae340fb3d71454ccb1d31891faa42b07254c5c6
 product: cline
 product_name: Cline
 record:
@@ -58,6 +58,8 @@ type: change
 # next gen context management method switch
 
 **Cline** · 2025-08-21 · [[Themes/context-window|Context Window]] · [Official source](https://github.com/cline/cline/releases/tag/v3.26.1) · from [[Releases/Cline/cline-2025-08-21-v3-26-1-github-241364387-1ab48885|v3.26.1]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,7 +89,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

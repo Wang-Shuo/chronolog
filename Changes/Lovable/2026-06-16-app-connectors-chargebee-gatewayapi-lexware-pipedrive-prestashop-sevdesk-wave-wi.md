@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: d81150ed64b99fcc5632293661eb7d3e10008740e222ea94ca5bacb7cc0be887
+machine_hash: 8f8def65e670c8a29625b100d8cd6d3fa9829b994321f46ed4a2297904c73c47
 product: lovable
 product_name: Lovable
 record:
@@ -97,6 +97,8 @@ type: change
 # App connectors: Chargebee, GatewayAPI, Lexware, Pipedrive, PrestaShop, Sevdesk…
 
 **Lovable** · 2026-06-16 · [[Themes/apps-integrations|Apps and Integrations]] · Launch · [Official source](https://docs.lovable.dev/changelog) · from [[Releases/Lovable/lovable-2026-06-16-2026-06-16-4dd14eb5|Lovable updates — 2026-06-16]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -145,7 +147,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 40baa930a33ff2988dc90e782e7f7d653e585fedfc7a8e500e7e71ebe4fc53ea
+machine_hash: 12424c765251783962b3c4882054f9b9d2e9aef5e903e58e9fd8801ebcd4bf2b
 product: raycast
 product_name: Raycast
 record:
@@ -60,6 +60,8 @@ type: change
 # Import : Add support for importing AI extension custom instructions
 
 **Raycast** · 2026-05-08 · [[Themes/memory|Memory and Personalization]] · [Official source](https://www.raycast.com/changelog/macos/0-57) · from [[Releases/Raycast/raycast-2026-05-08-macos-0-57-0bde5a1b|Raycast macos 0.57]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -92,7 +94,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-20 · ChatGPT · [[Changes/ChatGPT/2023-07-20-we-re-starting-to-roll-out-custom-instructions-giving-you-more-control-over-chat-37833c|Custom instructions are rolling out in beta]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-20 · ChatGPT · [[Changes/ChatGPT/2023-07-20-we-re-starting-to-roll-out-custom-instructions-giving-you-more-control-over-chat-37833c|Custom instructions are rolling out in beta]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 8b536541f43fc8ae2f6d3cf08db3635b65a745f11d6d5a0228eca5f208c7880e
+machine_hash: a198c3f66dd67879cf9ae99c0ea24916d0c44016413230725543f4765a23816e
 product: claude-code
 product_name: Claude Code
 record:
@@ -70,6 +70,8 @@ type: change
 # Updated terminal title busy-spinner glyphs to reduce tab-bar jitter on some terminals
 
 **Claude Code** · 2026-08-11 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://github.com/anthropics/claude-code/releases/tag/v2.1.228) · from [[Releases/Claude Code/claude-code-2026-08-11-v2-1-228-github-368745796-47d0c6b9|v2.1.228]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -98,7 +100,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

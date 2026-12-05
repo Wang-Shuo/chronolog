@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 0efdff651adcaf7741a94c8796dd592ca478e9530cecc36b28b81933e12faf20
+machine_hash: 26a8d1a633bd88e23671dc6c462e5b8ecebf5099b8c44ab813dc20f506cc72f7
 product: cursor
 product_name: Cursor
 record:
@@ -64,6 +64,8 @@ type: change
 # New GPT-4 model: As of a couple of days ago, you can try out gpt-4-turbo-2024-04-09…
 
 **Cursor** · 2024-04-12 · [[Themes/model-support|Model Support]] · [Official source](https://cursor.com/changelog/0-32-x) · from [[Releases/Cursor/cursor-2024-04-12-0-32-x-https-cursor-com-changelog-0-32-x-ce3690fc|Improved Copilot++ UX, New GPT-4 Model]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -90,7 +92,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

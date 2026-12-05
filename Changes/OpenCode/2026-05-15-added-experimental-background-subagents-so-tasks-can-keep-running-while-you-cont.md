@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: a8a4bdeb53936677e2e2d1c525419e197983935287907b2d13798e35568f6ce9
+machine_hash: 5cd497f6876352cdb07d3e63d1772fb39a514a6f30fd06d59b8035f2499ac3ce
 product: opencode
 product_name: OpenCode
 record:
@@ -61,6 +61,8 @@ type: change
 # Added experimental background subagents so tasks can keep running while you continue…
 
 **OpenCode** · 2026-05-15 · [[Themes/agent-mode|Agent Mode]] · Launch · [Official source](https://opencode.ai/changelog/v1.14.51) · from [[Releases/OpenCode/opencode-2026-05-15-v1-14-51-75ffb50d|v1.14.51]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -85,13 +87,13 @@ type: change
 ## Nearby in Agent Mode
 
 - Earlier: 2026-05-15 · Claude Code · [[Changes/Claude Code/2026-05-15-2-agent-mode-changes-in-v2-1-143|2 Agent Mode changes in v2.1.143]]
-- Later: 2026-05-15 · Replit · [[Changes/Replit/2026-05-15-agent|Agent]]
+- Later: 2026-05-15 · Superwhisper · [[Changes/Superwhisper/2026-05-15-restored-missing-questions-functionality-in-claude-agent|Restored missing questions functionality in Claude agent]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

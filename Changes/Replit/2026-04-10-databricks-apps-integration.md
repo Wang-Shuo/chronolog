@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: launch
-machine_hash: 58643d819cfde2e121e466678f31b16b6cef037bc6f9c2d637f27f01ba27eb46
+machine_hash: b6da99f3ab9a26460854eb4f005f67cf44a9f068924be342c75807ec7dba3ac7
 product: replit
 product_name: Replit
 record:
@@ -73,6 +73,8 @@ type: change
 # Databricks Apps integration
 
 **Replit** · 2026-04-10 · [[Themes/apps-integrations|Apps and Integrations]] · Launch · [Official source](https://docs.replit.com/updates/2026/04/10/changelog) · from [[Releases/Replit/replit-2026-04-10-2026-04-10-5fcce17c|Replit updates — 2026-04-10]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -89,7 +91,6 @@ type: change
 - [[Changes/Replit/2026-04-10-past-invoices-in-usage-page|Past invoices in usage page]] · Pricing Model
 - [[Changes/Replit/2026-04-10-revenuecat-app-store-connect-sync|RevenueCat App Store Connect sync]] · Apps and Integrations
 - [[Changes/Replit/2026-04-10-choose-where-your-app-runs-with-publishing-geography|Choose where your app runs with publishing geography]] · Reliability and Performance
-- [[Changes/Replit/2026-04-10-agent|Agent]] · Agent Mode
 - [[Changes/Replit/2026-04-10-connectors-available-on-all-paid-plans|Connectors available on all paid plans]] · Apps and Integrations
 - [[Changes/Replit/2026-04-10-razorpay-payments-for-india|Razorpay payments for India]] · Pricing Model
 - [[Changes/Replit/2026-04-10-recreate-any-ui-from-a-screenshot|Recreate any UI from a screenshot]] · Agent Mode
@@ -106,7 +107,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

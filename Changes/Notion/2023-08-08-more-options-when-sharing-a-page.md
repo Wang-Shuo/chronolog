@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: e0ad2faa1a0ca2ca5b527a735ea8b1324a398f9c2e5e019df3477a10c56e9b7c
+machine_hash: 6499af760e8f2232115d504eb499358adeca557190b1259e5743ce42436de82a
 product: notion
 product_name: Notion
 record:
@@ -56,6 +56,8 @@ type: change
 # More options when sharing a page
 
 **Notion** · 2023-08-08 · [[Themes/collaboration|Collaboration]] · Launch · [Official source](https://www.notion.com/releases/2023-08-08) · from [[Releases/Notion/notion-2023-08-08-https-www-notion-com-releases-2023-08-08-9256faff|Notion 2.32: new features for project management, AI, and more]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -82,7 +84,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
+- Earliest classified record in the tracked set (unreviewed): 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

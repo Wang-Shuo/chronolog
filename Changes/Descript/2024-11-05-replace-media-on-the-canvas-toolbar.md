@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: a1140066d7ca96a634ef40b4c356e48425875d8fd5bbcc06e983eec1179dc39d
+machine_hash: 64c7f271dff81659dd56a6fd77f2a0972140677603ce59fb9961920d366eead6
 product: descript
 product_name: Descript
 record:
@@ -66,6 +66,8 @@ type: change
 # Replace media on the Canvas toolbar
 
 **Descript** · 2024-11-05 · [[Themes/file-data|Files and Data]] · Launch · [Official source](https://feedback.descript.com/changelog/release-version-102) · from [[Releases/Descript/descript-2024-11-05-672a4fac68acbe93f698bb4b-eff3b53e|Release Version 102]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -93,7 +95,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-in-document-export-there-s-a-field-where-the-user-can-add-the-number-of-seconds|Timecode offset]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-in-document-export-there-s-a-field-where-the-user-can-add-the-number-of-seconds|Timecode offset]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

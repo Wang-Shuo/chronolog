@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 63fb6bf617693813fac74b523de207f5d9fc528af5be106127a3678ea19801a0
+machine_hash: a8ed98cf29b213629eaf732250acd835d1d7ba84ab7733553731945d4b007243
 product: gemini
 product_name: Gemini
 record:
@@ -63,11 +63,12 @@ record:
   title: An easier way to customize how Gemini works for you and more connected apps
   type: change
 related_changes:
+- '[[Changes/OpenHands/2026-10-12-3-apps-and-integrations-changes-in-v1-27-0|3 Apps
+  and Integrations changes in v1.27.0]]'
 - '[[Changes/Cline/2026-10-13-an-mcp-server-or-hook-that-exits-before-reading-all-of-its-input-no-longer-crash|An
   MCP server or hook that exits before reading all of its input no longer crashes…]]'
 - '[[Changes/Cursor/2026-10-13-2-apps-and-integrations-changes-in-origin-app-marketplace|2
   Apps and Integrations changes in Origin App Marketplace]]'
-- '[[Changes/Cursor/2026-10-13-apps-for-your-stack|Apps for your stack]]'
 source_release: '[[Releases/Gemini/gemini-2026-10-13-2026-10-13-315d8911|gemini-2026-10-13-2026-10-13-315d8911]]'
 source_type: gemini_changelog
 theme: apps-integrations
@@ -79,6 +80,8 @@ type: change
 # An easier way to customize how Gemini works for you and more connected apps
 
 **Gemini** · 2026-10-13 · [[Themes/apps-integrations|Apps and Integrations]] · Launch · [Official source](https://gemini.google/us/release-notes/?hl=en) · from [[Releases/Gemini/gemini-2026-10-13-2026-10-13-315d8911|Gemini updates — 2026-10-13]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -99,14 +102,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Apps and Integrations
 
-- Earlier: 2026-10-13 · Cursor · [[Changes/Cursor/2026-10-13-apps-for-your-stack|Apps for your stack]]
+- Earlier: 2026-10-13 · Cursor · [[Changes/Cursor/2026-10-13-2-apps-and-integrations-changes-in-origin-app-marketplace|2 Apps and Integrations changes in Origin App Marketplace]]
 - Later: 2026-10-13 · GitHub Copilot CLI · [[Changes/GitHub Copilot CLI/2026-10-13-4-apps-and-integrations-changes-in-v1-0-97|4 Apps and Integrations changes in v1.0.97]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

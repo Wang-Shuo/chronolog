@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 8b70b5f892f593b6b5ed6aaa67d58604a52972d6e01e80e3a78b8412cd9cda4b
+machine_hash: 4b7b7ff016fc6524cb058f014ed4add5943aed30c7f0af4ac6a39f44dea26333
 product: dify
 product_name: Dify
 record:
@@ -60,6 +60,8 @@ type: change
 # chore: add type-check to pre-commit
 
 **Dify** · 2025-11-13 · [[Themes/developer-workflow|Developer Workflow]] · [Official source](https://github.com/langgenius/dify/releases/tag/1.10.0) · from [[Releases/Dify/dify-2025-11-13-1-10-0-github-262130588-ef271481|v1.10.0 - Event-Driven Workflows]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -72,7 +74,6 @@ type: change
 ## Also in this release
 
 - [[Changes/Dify/2025-11-13-chore-improve-the-user-experience-of-not-login-into-apps-by-iamjoel-in-https-git|chore: improve the user experience of not login into apps]] · Account and Access
-- [[Changes/Dify/2025-11-13-5-model-support-changes-in-1-10-0|5 Model Support changes in 1.10.0]] · Model Support
 - [[Changes/Dify/2025-11-13-7-apps-and-integrations-changes-in-1-10-0|7 Apps and Integrations changes in 1.10.0]] · Apps and Integrations
 - [[Changes/Dify/2025-11-13-feat-add-audio-content-support-for-mcp-tools-by-ithacadream-in-https-github-com|feat: Add Audio Content Support for MCP Tools]] · Voice and Audio
 - [[Changes/Dify/2025-11-13-refactor-web-reuse-the-same-edit-custom-collection-modal-component-and-fix-the-p|refactor(web): reuse the same edit-custom-collection-modal component, and fix…]] · Editor Experience
@@ -81,6 +82,7 @@ type: change
 - [[Changes/Dify/2025-11-13-these-trigger-features-are-only-available-for-workflows-chatflow-agent-and-basic|These trigger features are only available for Workflows]] · Agent Mode
 - [[Changes/Dify/2025-11-13-chore-remove-unused-enterprise-bot-from-the-readme-by-crazywoola-in-https-github|chore: remove unused enterprise bot from the readme]] · Enterprise and Administration
 - [[Changes/Dify/2025-11-13-2-automation-and-scheduling-changes-in-1-10-0|2 Automation and Scheduling changes in 1.10.0]] · Automation and Scheduling
+- [[Changes/Dify/2025-11-13-5-model-support-changes-in-1-10-0|5 other changes in 1.10.0]] · Other changes
 - [[Changes/Dify/2025-11-13-46-other-changes-in-1-10-0|46 other changes in 1.10.0]] · Other changes
 <!-- chronolog:end -->
 
@@ -94,7 +96,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
+- Earliest classified record in the tracked set (unreviewed): 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

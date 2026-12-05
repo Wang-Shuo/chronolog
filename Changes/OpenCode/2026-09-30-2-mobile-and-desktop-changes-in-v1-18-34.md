@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 5b07ea191967eba0983f74b3e9df4bb808496cf0aeca17607a304e7d434942b3
+machine_hash: ed2fb746a2fac3459c63b3696118d18d04d3e691841d9a47f072114595a45466
 product: opencode
 product_name: OpenCode
 record:
@@ -43,7 +43,8 @@ record:
   title: 2 Mobile and Desktop changes in v1.18.34
   type: change
 related_changes:
-- '[[Changes/Windsurf/2026-09-29-devin-desktop|Devin Desktop]]'
+- '[[Changes/Codex CLI/2026-09-29-suppressed-console-windows-flashing-on-windows-when-codex-launches-background-pr|Suppressed
+  console windows flashing on Windows when Codex launches background…]]'
 - '[[Changes/Google Antigravity/2026-09-30-on-windows-and-linux-a-left-click-on-the-tray-icon-now-reopens-or-focuses-the-an|On
   Windows and Linux, a left-click on the tray icon now reopens or focuses…]]'
 - '[[Changes/OpenClaw/2026-09-30-14-mobile-and-desktop-changes-in-v2026-9-7|14 Mobile
@@ -59,6 +60,8 @@ type: change
 # 2 Mobile and Desktop changes in v1.18.34
 
 **OpenCode** · 2026-09-30 · [[Themes/mobile-desktop|Mobile and Desktop]] · Digest · [Official source](https://opencode.ai/changelog/v1.18.34) · from [[Releases/OpenCode/opencode-2026-09-30-v1-18-34-f27bfb2e|v1.18.34]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,7 +90,7 @@ Source: https://opencode.ai/changelog/v1.18.34
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

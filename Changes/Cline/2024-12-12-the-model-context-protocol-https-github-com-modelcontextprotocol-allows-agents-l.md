@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: c2a61d25960d04da14388f3b40b26aed97a406b1c7c96bc05e0c90603dbdd122
+machine_hash: 334bff9eba13821d6d013183962241154072722b0966ef58a10834ab40d85621
 product: cline
 product_name: Cline
 record:
@@ -92,6 +92,8 @@ type: change
 # The [Model Context Protocol](https://github.com/modelcontextprotocol) allows agents…
 
 **Cline** · 2024-12-12 · [[Themes/search-browsing|Search and Browsing]] · [Official source](https://github.com/cline/cline/releases/tag/v2.2.0) · from [[Releases/Cline/cline-2024-12-12-v2-2-0-github-190497394-033cbd45|v2.2.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -117,7 +119,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-05-28 · Descript · [[Changes/Descript/2020-05-28-added-ability-to-batch-delete-ignore-search-results|Added ability to batch delete/ignore search results]]
+- Earliest classified record in the tracked set (unreviewed): 2020-05-28 · Descript · [[Changes/Descript/2020-05-28-added-ability-to-batch-delete-ignore-search-results|Added ability to batch delete/ignore search results]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

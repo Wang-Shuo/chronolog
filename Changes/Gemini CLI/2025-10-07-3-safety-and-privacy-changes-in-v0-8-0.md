@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 76aeaed2f896fc837506b617747c3d2bb8974b509dbd7f5f3391022ab787562f
+machine_hash: 0502f9218cacb57f9e92a3bcabe6151e6a9c78c46aec0cf84d6f55241fc9f789
 product: gemini-cli
 product_name: Gemini CLI
 record:
@@ -63,6 +63,8 @@ type: change
 # 3 Safety and Privacy changes in v0.8.0
 
 **Gemini CLI** · 2025-10-07 · [[Themes/safety-privacy|Safety and Privacy]] · Digest · [Official source](https://github.com/google-gemini/gemini-cli/releases/tag/v0.8.0) · from [[Releases/Gemini CLI/gemini-cli-2025-10-07-v0-8-0-github-252858757-2ecdc728|Release v0.8.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -97,13 +99,13 @@ Source: https://github.com/google-gemini/gemini-cli/releases/tag/v0.8.0
 ## Nearby in Safety and Privacy
 
 - Earlier: 2025-10-06 · Lovable · [[Changes/Lovable/2025-10-06-better-workspace-management|Better workspace management]]
-- Later: 2025-10-10 · Replit · [[Changes/Replit/2025-10-10-dependency-vulnerability-scanning|Dependency vulnerability scanning]]
+- Later: 2025-10-10 · Replit · [[Changes/Replit/2025-10-10-support-seat-access-for-teams|Support seat access for teams]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

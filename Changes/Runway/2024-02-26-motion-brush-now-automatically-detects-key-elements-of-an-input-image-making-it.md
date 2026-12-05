@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: ba57213f30c38b827b28dca55f5018af38b670921b8fbabff47d1882b58c2438
+machine_hash: 97d236915d9c13b7ef1222c9630ef4ee0a3e65935505122d808704a03fef8b01
 product: runway
 product_name: Runway
 record:
@@ -71,6 +71,8 @@ type: change
 # Auto-detect Motion Brush Areas
 
 **Runway** · 2024-02-26 · [[Themes/reliability-performance|Reliability and Performance]] · [Official source](https://runway.com/changelog) · from [[Releases/Runway/runway-2024-02-26-2024-02-26-auto-detect-motion-brush-areas-bf7d7e76|Auto-detect Motion Brush Areas]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -93,7 +95,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

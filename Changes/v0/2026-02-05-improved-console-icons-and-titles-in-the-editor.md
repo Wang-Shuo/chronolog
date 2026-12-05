@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: c5598fa5c53cede9bce8fac9c3a41f78a934e11e5f7ef7743f3bd833c0b2e2f2
+machine_hash: e4b7b90ad8d6f9bc4437e7448bca00dcf185da281bdc87c09ac4f6b8c1074815
 product: v0
 product_name: v0
 record:
@@ -57,6 +57,8 @@ type: change
 # Improved console icons and titles in the editor
 
 **v0** · 2026-02-05 · [[Themes/editor-experience|Editor Experience]] · [Official source](https://v0.app/changelog#2026-02-05) · from [[Releases/v0/v0-2026-02-05-2026-02-05-46bfa67d|Bug fixes and improvements for Feb 5th]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -79,7 +81,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

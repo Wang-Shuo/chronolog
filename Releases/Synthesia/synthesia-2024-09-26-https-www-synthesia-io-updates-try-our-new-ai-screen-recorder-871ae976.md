@@ -2,8 +2,8 @@
 changes_count: 1
 date: '2024-09-26'
 description: 'Synthesia release Try our new AI Screen Recorder on 2024-09-26: 1 tracked
-  change across Voice and Audio'
-machine_hash: 3f1219693029583479ad9a5a53771afc5f2918811ad426876b1bc65b96eeb1d5
+  change across Video Generation'
+machine_hash: 28ef42896197cd81ee981d4c33821666f574171714ffb7567c4299593d96b0ed
 product: synthesia
 product_name: Synthesia
 record:
@@ -44,5 +44,5 @@ Tracked 1 card from 1 candidate line.
 
 ## Change Cards
 <!-- chronolog:begin region="cards" -->
-- [[Changes/Synthesia/2024-09-26-record-your-screen-in-one-take-then-turn-it-into-a-polished-synthesia-video-with|Try our new AI Screen Recorder]] · Voice and Audio
+- [[Changes/Synthesia/2024-09-26-record-your-screen-in-one-take-then-turn-it-into-a-polished-synthesia-video-with|Try our new AI Screen Recorder]] · Video Generation
 <!-- chronolog:end -->

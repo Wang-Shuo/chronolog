@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 298fa8be71d22655f098947ffad2870aa915a2918acb8551a64e23c12f79de3e
+machine_hash: 72d538bd078830cec2f711adf2bb15858acf0a9ab5d6d618c624c75c0123b5eb
 product: devin
 product_name: Devin
 record:
@@ -60,6 +60,8 @@ type: change
 # Sidebar Keyboard Navigation
 
 **Devin** · 2026-09-11 · [[Themes/interface-experience|Interface Experience]] · Launch · [Official source](https://docs.devin.ai/release-notes/2026) · from [[Releases/Devin/devin-2026-09-11-2026-09-11-fe1ab3d8|Devin updates — 2026-09-11]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -72,7 +74,7 @@ type: change
 ## Also in this release
 
 - [[Changes/Devin/2026-09-11-pagerduty-integration-for-oncall-and-automations|PagerDuty Integration for Oncall and Automations]] · Automation and Scheduling
-- [[Changes/Devin/2026-09-11-teams-parity-improvements|Teams Parity Improvements]] · Collaboration
+- [[Changes/Devin/2026-09-11-teams-parity-improvements|Teams Parity Improvements]] · Mobile and Desktop
 - [[Changes/Devin/2026-09-11-azure-devops-citations|Azure DevOps Citations]] · Developer Workflow
 - [[Changes/Devin/2026-09-11-clearer-machine-startup-in-the-computer-tab|Clearer Machine Startup in the Computer Tab]] · Editor Experience
 - [[Changes/Devin/2026-09-11-customize-editor-improvements|Customize Editor Improvements]] · Editor Experience
@@ -96,7 +98,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

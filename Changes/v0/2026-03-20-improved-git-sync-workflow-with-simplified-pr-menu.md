@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 1185b6f3ad209f259c243c1dfcb9b928567a2094e54705ee3a24bc2645971c3e
+machine_hash: ef3ce6f9688b6cd5e740bb25df88b24e71e29bcc1f2a3ae7b9c6d3aa0a2ca1a9
 product: v0
 product_name: v0
 record:
@@ -57,6 +57,8 @@ type: change
 # Improved git sync workflow with simplified PR menu
 
 **v0** · 2026-03-20 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://v0.app/changelog#2026-03-20) · from [[Releases/v0/v0-2026-03-20-2026-03-20-d0928006|Bug fixes and improvements for Mar 20th]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -81,7 +83,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

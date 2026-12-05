@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 37117e337b9bcbee0945c218e423cc2158837825024758fe28db18945786e501
+machine_hash: da8af9797e6a2df76fa290d6f38bf5e67619e2e5ed659d59d75aa3f8e011e346
 product: elevenlabs
 product_name: ElevenLabs
 record:
@@ -53,8 +53,8 @@ record:
   title: New Endpoints
   type: change
 related_changes:
-- '[[Changes/Wispr Flow/2026-04-24-copy-button-after-dictation-android|Copy button
-  after dictation (Android)]]'
+- '[[Changes/Wispr Flow/2026-04-24-auto-cleanup-choose-how-much-flow-edits-for-you-desktop|Auto
+  Cleanup: choose how much Flow edits for you (Desktop)]]'
 - '[[Changes/ElevenLabs/2026-04-27-python-sdk|Python SDK]]'
 - '[[Changes/ElevenLabs/2026-04-27-audio-isolation|Audio Isolation]]'
 source_release: '[[Releases/ElevenLabs/elevenlabs-2026-04-27-2026-04-27-7b6333fc|elevenlabs-2026-04-27-2026-04-27-7b6333fc]]'
@@ -68,6 +68,8 @@ type: change
 # New Endpoints
 
 **ElevenLabs** · 2026-04-27 · [[Themes/voice|Voice and Audio]] · Launch · [Official source](https://elevenlabs.io/docs/changelog/2026/4/27) · from [[Releases/ElevenLabs/elevenlabs-2026-04-27-2026-04-27-7b6333fc|ElevenLabs updates — 2026-04-27]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -84,13 +86,12 @@ type: change
 ## Also in this release
 
 - [[Changes/ElevenLabs/2026-04-27-python-sdk|Python SDK]] · Voice and Audio
-- [[Changes/ElevenLabs/2026-04-27-sdk-releases|SDK Releases]] · Apps and Integrations
 - [[Changes/ElevenLabs/2026-04-27-audio-isolation|Audio Isolation]] · Voice and Audio
 - [[Changes/ElevenLabs/2026-04-27-other|Other]] · Collaboration
 - [[Changes/ElevenLabs/2026-04-27-swift-sdk|Swift SDK]] · Agent Mode
 - [[Changes/ElevenLabs/2026-04-27-packages|Packages]] · Agent Mode
 - [[Changes/ElevenLabs/2026-04-27-elevenagents|ElevenAgents]] · Voice and Audio
-- [[Changes/ElevenLabs/2026-04-27-speech-to-text|Speech to Text]] · Voice and Audio
+- [[Changes/ElevenLabs/2026-04-27-speech-to-text|Speech to Text]] · Model Support
 - [[Changes/ElevenLabs/2026-04-27-elevenagents-e7cc6e|ElevenAgents]] · Agent Mode
 - [[Changes/ElevenLabs/2026-04-27-javascript-sdk|JavaScript SDK]] · Voice and Audio
 <!-- chronolog:end -->
@@ -98,14 +99,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Voice and Audio
 
-- Earlier: 2026-04-24 · Wispr Flow · [[Changes/Wispr Flow/2026-04-24-copy-button-after-dictation-android|Copy button after dictation (Android)]]
+- Earlier: 2026-04-24 · Wispr Flow · [[Changes/Wispr Flow/2026-04-24-auto-cleanup-choose-how-much-flow-edits-for-you-desktop|Auto Cleanup: choose how much Flow edits for you (Desktop)]]
 - Later: 2026-04-28 · Claude Code · [[Changes/Claude Code/2026-04-28-vscode-voice-dictation-now-respects-the-accessibility-voice-speechlanguage-setti|VSCode Voice dictation now respects the accessibility.voice.speechLanguage…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

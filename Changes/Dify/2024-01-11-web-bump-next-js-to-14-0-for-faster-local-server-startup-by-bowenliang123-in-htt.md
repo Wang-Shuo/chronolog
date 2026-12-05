@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: c131a43f15c0b0a2709bcf6bd701e560269a557c23e18f17af75a5e5afc817f4
+machine_hash: 2e539f1f576ec8da68f35dae29fa217222cced24e402da118836c6bcded37512
 product: dify
 product_name: Dify
 record:
@@ -59,6 +59,8 @@ type: change
 # web: bump Next.js to 14.0 for faster local server startup
 
 **Dify** · 2024-01-11 · [[Themes/reliability-performance|Reliability and Performance]] · [Official source](https://github.com/langgenius/dify/releases/tag/0.4.5) · from [[Releases/Dify/dify-2024-01-11-0-4-5-github-136588752-b09fda66|v0.4.5]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -85,7 +87,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 7e980138ac4ab08605304c8a0ba8e78eff875c7b6229caf9cf5d24039ec24895
+machine_hash: 9a675fcd529e74a97b647cba2d63bf45f5d827a45282734b6e76e12012b60287
 product: dify
 product_name: Dify
 record:
@@ -59,6 +59,8 @@ type: change
 # Stop the service，Command, please execute in the docker directory
 
 **Dify** · 2024-12-23 · [[Themes/developer-workflow|Developer Workflow]] · [Official source](https://github.com/langgenius/dify/releases/tag/0.14.2) · from [[Releases/Dify/dify-2024-12-23-0-14-2-github-192090325-3f4a7c5b|v0.14.2]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -85,7 +87,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
+- Earliest classified record in the tracked set (unreviewed): 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

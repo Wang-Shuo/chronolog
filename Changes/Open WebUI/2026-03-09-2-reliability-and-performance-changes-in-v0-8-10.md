@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 5a06202b17cc9ac0ff2b589e58d8a601a44c04eddc6c2b79472960e24b53db8b
+machine_hash: 03c7c7d889304823174bd047e14d51dbe97a49c2eaba5a2328aff2769bdfdd87
 product: open-webui
 product_name: Open WebUI
 record:
@@ -46,7 +46,8 @@ record:
   title: 2 Reliability and Performance changes in v0.8.10
   type: change
 related_changes:
-- '[[Changes/OpenCode/2026-03-07-core-speed-up-share-loads|Core Speed up share loads]]'
+- "[[Changes/Open WebUI/2026-03-08-system-metrics-via-opentelemetry-administrators-can-now-monitor-python-runtime-a|\U0001F4E1
+  System metrics via OpenTelemetry. Administrators can now monitor Python…]]"
 - '[[Changes/Open WebUI/2026-03-08-13-reliability-and-performance-changes-in-v0-8-9|13
   Reliability and Performance changes in v0.8.9]]'
 - '[[Changes/Google Antigravity/2026-03-09-stability-and-ui-improvements|Stability
@@ -62,6 +63,8 @@ type: change
 # 2 Reliability and Performance changes in v0.8.10
 
 **Open WebUI** · 2026-03-09 · [[Themes/reliability-performance|Reliability and Performance]] · Digest · [Official source](https://github.com/open-webui/open-webui/releases/tag/v0.8.10) · from [[Releases/Open WebUI/open-webui-2026-03-09-v0-8-10-github-294485945-5852a771|v0.8.10]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -96,7 +99,7 @@ Source: https://github.com/open-webui/open-webui/releases/tag/v0.8.10
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

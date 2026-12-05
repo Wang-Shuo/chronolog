@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: pricing
-machine_hash: 5b1fd86e8ead4d47af7f275f814fa18f89e9eae454c4795dbf28725bcdde20c9
+machine_hash: 883f8430775e61607c02824ea5a0e87965d70715f2cd87a02c8a8f1f7af9e42c
 product: krea
 product_name: Krea
 record:
@@ -73,6 +73,8 @@ type: change
 # See the cost before you generate in Agent and MCP
 
 **Krea** · 2026-10-17 · [[Themes/pricing-model|Pricing Model]] · Pricing · [Official source](https://www.krea.ai/docs/changelog) · from [[Releases/Krea/krea-2026-10-17-2026-10-17-wan-3-0-prime-for-video-cost-quotes-in-agent-and-mcp-5e288ebe|Wan 3.0 Prime for video, cost quotes in Agent and MCP, and Krea 3 fixes]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -101,7 +103,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

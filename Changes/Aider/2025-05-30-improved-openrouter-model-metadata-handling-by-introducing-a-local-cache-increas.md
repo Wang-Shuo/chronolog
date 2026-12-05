@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 977b3e6cd796a678c3c2b63a17b92366daaf46b46bd741544e048cf5ef2702ef
+machine_hash: af5b1e5d5b9f533d4571252e5dd5c95fbbf892a96a9a5d7ac33c5c4ec6dd5759
 product: aider
 product_name: Aider
 record:
@@ -72,6 +72,8 @@ type: change
 # Improved OpenRouter model metadata handling by introducing a local cache, increasing…
 
 **Aider** · 2025-05-30 · [[Themes/reliability-performance|Reliability and Performance]] · [Official source](https://github.com/Aider-AI/aider/releases/tag/v0.84.0) · from [[Releases/Aider/aider-2025-05-30-v0-84-0-github-222180237-d0574ad6|Aider v0.84.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -99,7 +101,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

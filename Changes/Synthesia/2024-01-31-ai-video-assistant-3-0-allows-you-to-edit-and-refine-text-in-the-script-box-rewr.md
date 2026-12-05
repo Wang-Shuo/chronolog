@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: b94d8ef303166fc1b332c4ba59c1559437422b863c9c86e99b7b15d2c1842bcb
+machine_hash: 50ac46793f3295a24b41bb282e68714ccd71bf5264dbe1e4152f8cb476aa9905
 product: synthesia
 product_name: Synthesia
 record:
@@ -62,6 +62,8 @@ type: change
 # Editing in the script box: AI video assistant 3.0
 
 **Synthesia** · 2024-01-31 · [[Themes/multimodal|Multimodal Input]] · [Official source](https://www.synthesia.io/updates/editing-in-the-script-box-ai-video-assistant-3-0) · from [[Releases/Synthesia/synthesia-2024-01-31-https-www-synthesia-io-updates-editing-in-the-script-box-ai-vide-fb53da2d|Editing in the script box: AI video assistant 3.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -84,7 +86,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

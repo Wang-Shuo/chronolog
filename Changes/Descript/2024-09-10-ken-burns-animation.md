@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 2c52ab6a0c76c4bf673489ff1bc7cd6666bac95139eedc580e17d2f5106d8e42
+machine_hash: c00a791b78d42e34ba4cafe9e97a12f69cb30e2ed48d90a026131868ab99dcf8
 product: descript
 product_name: Descript
 record:
@@ -81,6 +81,8 @@ type: change
 # Ken Burns animation
 
 **Descript** · 2024-09-10 · [[Themes/presentation-creation|Presentation Creation]] · Launch · [Official source](https://feedback.descript.com/changelog/release-version-98) · from [[Releases/Descript/descript-2024-09-10-66e06c5b4399807e3d863d3a-f63d1366|Release Version 98 ]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -122,7 +124,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2021-07-09 · Synthesia · [[Changes/Synthesia/2021-07-09-you-can-now-import-powerpoint-presentations-and-turn-them-into-engaging-videos|Import PowerPoint presentations]]
+- Earliest classified record in the tracked set (unreviewed): 2021-07-09 · Synthesia · [[Changes/Synthesia/2021-07-09-you-can-now-import-powerpoint-presentations-and-turn-them-into-engaging-videos|Import PowerPoint presentations]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

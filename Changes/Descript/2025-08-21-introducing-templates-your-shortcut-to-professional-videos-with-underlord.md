@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 5c227db62253adb5d87c10bd26418f6e430f68ab28513b0933102e72031e1c4e
+machine_hash: aad8b758c6e18e539b312f42e876a77b343bdfe90379c0eb927cf8986bdf29e2
 product: descript
 product_name: Descript
 record:
@@ -73,6 +73,8 @@ type: change
 # Introducing Templates—Your shortcut to professional videos with Underlord
 
 **Descript** · 2025-08-21 · [[Themes/reliability-performance|Reliability and Performance]] · Launch · [Official source](https://feedback.descript.com/changelog/release-roundupaugust-21st-2025) · from [[Releases/Descript/descript-2025-08-21-68a75596224eda4d1a13e97b-40f44a23|Release roundup—August 21st, 2025 ]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -104,7 +106,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

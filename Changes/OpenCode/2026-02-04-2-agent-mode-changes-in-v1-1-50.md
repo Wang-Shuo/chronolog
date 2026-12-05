@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 5663476be1ec59868f66c6f07e52b70aa63aadeaba67744dc80375b80ee0d3cc
+machine_hash: 2347f79908bcb723b0c2791e0b467a89a706079cbfa2e254cf2da030a23b2cfa
 product: opencode
 product_name: OpenCode
 record:
@@ -42,12 +42,12 @@ record:
   title: 2 Agent Mode changes in v1.1.50
   type: change
 related_changes:
+- '[[Changes/Gemini CLI/2026-02-04-15-agent-mode-changes-in-v0-27-0|15 Agent Mode
+  changes in v0.27.0]]'
 - '[[Changes/Notion/2026-02-04-your-notion-agent-can-now-find-asana-projects-and-tasks-in-seconds-ask-things-li|Search
   your Asana tasks and projects from Notion]]'
 - '[[Changes/OpenCode/2026-02-04-core-prioritize-opencode-config-dir-for-agents-md|Core
   Prioritize OPENCODE_CONFIG_DIR for AGENTS.md]]'
-- '[[Changes/OpenCode/2026-02-04-document-the-built-in-agents|Document the built-in
-  agents]]'
 source_release: '[[Releases/OpenCode/opencode-2026-02-04-v1-1-50-653314f0|opencode-2026-02-04-v1-1-50-653314f0]]'
 source_type: opencode_changelog
 theme: agent-mode
@@ -59,6 +59,8 @@ type: change
 # 2 Agent Mode changes in v1.1.50
 
 **OpenCode** · 2026-02-04 · [[Themes/agent-mode|Agent Mode]] · Digest · [Official source](https://opencode.ai/changelog/v1.1.50) · from [[Releases/OpenCode/opencode-2026-02-04-v1-1-50-653314f0|v1.1.50]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,14 +89,14 @@ Source: https://opencode.ai/changelog/v1.1.50
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Agent Mode
 
-- Earlier: 2026-02-04 · OpenCode · [[Changes/OpenCode/2026-02-04-document-the-built-in-agents|Document the built-in agents]]
+- Earlier: 2026-02-04 · OpenCode · [[Changes/OpenCode/2026-02-04-core-prioritize-opencode-config-dir-for-agents-md|Core Prioritize OPENCODE_CONFIG_DIR for AGENTS.md]]
 - Later: 2026-02-05 · Claude Code · [[Changes/Claude Code/2026-02-05-updated-resume-to-re-use-agent-value-specified-in-previous-conversation-by-defau|Updated --resume to re-use --agent value specified in previous conversation by default]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

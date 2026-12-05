@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: pricing
-machine_hash: e00eb34f25adb1fc6deca3d05c15bb7d3f5594ba6e65d159c94ec925a6bc8c22
+machine_hash: f55d2ad15771e8dada3e75009326bb67cee6bac2808744ec05dc3eb13701ccb7
 product: notion
 product_name: Notion
 record:
@@ -65,6 +65,8 @@ type: change
 # New plans with all-in-one AI pricing
 
 **Notion** · 2025-05-13 · [[Themes/pricing-model|Pricing Model]] · Pricing · [Official source](https://www.notion.com/releases/2025-05-13) · from [[Releases/Notion/notion-2025-05-13-https-www-notion-com-releases-2025-05-13-2fb69023|Notion 2.51: AI Meeting Notes, Enterprise Search & more]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -78,7 +80,7 @@ type: change
 
 - [[Changes/Notion/2025-05-13-leave-the-note-taking-to-us-with-ai-meeting-notes|Leave the note-taking to us, with AI meeting notes]] · Meeting Notes
 - [[Changes/Notion/2025-05-13-chat-directly-with-the-latest-ai-models|Chat directly with the latest AI models]] · Model Support
-- [[Changes/Notion/2025-05-13-top-teams-love-notion-ai|Top teams love Notion AI]] · Collaboration
+- [[Changes/Notion/2025-05-13-top-teams-love-notion-ai|Top teams love Notion AI]] · Developer Workflow
 - [[Changes/Notion/2025-05-13-research-mode-drafts-detailed-docs-in-minutes|Research mode drafts detailed docs in minutes]] · Collaboration
 - [[Changes/Notion/2025-05-13-search-across-even-more-tools|Search across even more tools …]] · Apps and Integrations
 - [[Changes/Notion/2025-05-13-find-anything-with-enterprise-search|Find anything with enterprise search]] · Enterprise and Administration
@@ -95,7 +97,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

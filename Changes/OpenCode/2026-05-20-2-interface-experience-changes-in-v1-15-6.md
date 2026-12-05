@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: d33edddf31934f7e3a6e4f6ce23974b4a0dbb5e3fc60d33723a429770e46cb34
+machine_hash: 09fd0e48a371e084eb6296de560840bf4388ceffdc24c4dbdd79e89230618ef4
 product: opencode
 product_name: OpenCode
 record:
@@ -60,6 +60,8 @@ type: change
 # 2 Interface Experience changes in v1.15.6
 
 **OpenCode** · 2026-05-20 · [[Themes/interface-experience|Interface Experience]] · Digest · [Official source](https://opencode.ai/changelog/v1.15.6) · from [[Releases/OpenCode/opencode-2026-05-20-v1-15-6-eb9820d5|v1.15.6]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -92,13 +94,13 @@ Source: https://opencode.ai/changelog/v1.15.6
 ## Nearby in Interface Experience
 
 - Earlier: 2026-05-20 · Codex CLI · [[Changes/Codex CLI/2026-05-20-3-interface-experience-changes-in-rust-v0-132-0|3 Interface Experience changes in rust-v0.132.0]]
-- Later: 2026-05-20 · Raycast · [[Changes/Raycast/2026-05-20-2-interface-experience-changes-in-raycast-windows-0-61|2 Interface Experience changes in Raycast windows 0.61]]
+- Later: 2026-05-20 · Raycast · [[Changes/Raycast/2026-05-20-permissions-fixed-an-issue-where-raycast-would-not-open-system-settings-when-req|Permissions: Fixed an issue where Raycast would not open System Settings…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

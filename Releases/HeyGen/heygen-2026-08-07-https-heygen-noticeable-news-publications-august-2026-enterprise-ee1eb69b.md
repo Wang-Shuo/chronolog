@@ -3,8 +3,8 @@ changes_count: 22
 date: '2026-08-07'
 description: 'HeyGen release August 2026 Enterprise Releases on 2026-08-07: 22 tracked
   changes across Voice and Audio, Enterprise and Administration, Multimodal Input,
-  Agent…'
-machine_hash: 6c31f133412008ae5f7b3c383c3422eae52b844212b8f3f770633f98e22f3668
+  Video…'
+machine_hash: daddbf908c01defa2dd1fe110a34ac43c3c154eec12f1528449e4aafbeca7236
 product: heygen
 product_name: HeyGen
 record:
@@ -58,7 +58,7 @@ Tracked 22 cards from 31 candidate lines; 7 lines pending review.
 - [[Changes/HeyGen/2026-08-07-a-enterprise-plan-features|A) Enterprise plan features]] · Enterprise and Administration · Launch
 - [[Changes/HeyGen/2026-08-07-why-it-matters|Why it matters]] · Enterprise and Administration · Launch
 - [[Changes/HeyGen/2026-08-07-advanced-settings-redesign|Advanced settings redesign]] · Voice and Audio · Launch
-- [[Changes/HeyGen/2026-08-07-when-users-enable-generate-script-with-ai-they-can-now-specify-the-script-s-goal|When users enable Generate Script with AI , they can now specify the script’s goal…]] · Memory and Personalization
+- [[Changes/HeyGen/2026-08-07-when-users-enable-generate-script-with-ai-they-can-now-specify-the-script-s-goal|When users enable Generate Script with AI , they can now specify the script’s goal…]] · Video Generation
 - [[Changes/HeyGen/2026-08-07-why-it-matters-991e65|Why it matters]] · Enterprise and Administration · Launch
 - [[Changes/HeyGen/2026-08-07-video-podcast|Video podcast]] · Voice and Audio · Launch
 - [[Changes/HeyGen/2026-08-07-caption-clarity-in-download-modal|Caption clarity in download modal]] · Multimodal Input · Launch

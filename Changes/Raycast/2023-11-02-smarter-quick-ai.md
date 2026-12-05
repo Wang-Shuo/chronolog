@@ -1,22 +1,23 @@
 ---
 card_id: raycast-2023-11-02-f33f95
 date: '2023-11-02'
-description: 'Raycast · 2023-11-02 · Editor Experience: Raycast Quick AI now has access
-  to real-time web results, providing you with answers that are more up-to-date…'
+description: 'Raycast · 2023-11-02 · Interface Experience: Raycast Quick AI now has
+  access to real-time web results, providing you with answers that are more up-to-date…'
 diffusion:
-  first_in_tracked: '[[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]'
+  first_in_tracked: '[[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed
+    Sidebar]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 1817
+  lag_days: 1663
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
-  theme: editor-experience
+  theme: interface-experience
   tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 11b2916d6fba514d2153dc8a5d55ecc2a5283d94817576432e354864bffe9294
+machine_hash: f14d5a509b5b2823c61d708d22d4abd1cfc3ac31e562dd652f4232845ce5dfa7
 product: raycast
 product_name: Raycast
 record:
@@ -45,19 +46,20 @@ record:
   slug: smarter-quick-ai
   source_release: raycast-2023-11-02-macos-v1-1-61-0-a7c7de6f
   source_type: raycast_changelog
-  theme: editor-experience
+  theme: interface-experience
+  theme_resolution: semantic-boundary-review-v1
   title: Smarter Quick AI
   type: change
 related_changes:
-- '[[Changes/Raycast/2023-10-18-misc-you-can-now-customize-the-path-environment-variable-passed-when-launching-a|Misc
-  : You can now customize the PATH environment variable passed when launching…]]'
-- '[[Changes/Aider/2023-10-29-2-editor-experience-changes-in-v0-16-0|2 Editor Experience
-  changes in v0.16.0]]'
-- '[[Changes/Aider/2023-10-31-2-editor-experience-changes-in-v0-16-1|2 Editor Experience
-  changes in v0.16.1]]'
+- '[[Changes/Descript/2023-10-02-new-view-options-in-drive-view|New View Options in
+  Drive View]]'
+- '[[Changes/Descript/2023-10-16-docked-panels-are-now-remembered|Docked panels are
+  now remembered]]'
+- '[[Changes/Descript/2023-10-16-new-keyboard-shortcut-forward-back-keyboard-shortcuts-for-navigating-between-com|New
+  Keyboard Shortcut]]'
 source_release: '[[Releases/Raycast/raycast-2023-11-02-macos-v1-1-61-0-a7c7de6f|raycast-2023-11-02-macos-v1-1-61-0-a7c7de6f]]'
 source_type: raycast_changelog
-theme: editor-experience
+theme: interface-experience
 title: Smarter Quick AI
 type: change
 ---
@@ -65,7 +67,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # Smarter Quick AI
 
-**Raycast** · 2023-11-02 · [[Themes/editor-experience|Editor Experience]] · Launch · [Official source](https://www.raycast.com/changelog/macos-v1/1-61-0) · from [[Releases/Raycast/raycast-2023-11-02-macos-v1-1-61-0-a7c7de6f|Raycast macos-v1 1.61.0]]
+**Raycast** · 2023-11-02 · [[Themes/interface-experience|Interface Experience]] · Launch · [Official source](https://www.raycast.com/changelog/macos-v1/1-61-0) · from [[Releases/Raycast/raycast-2023-11-02-macos-v1-1-61-0-a7c7de6f|Raycast macos-v1 1.61.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -85,16 +89,16 @@ type: change
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Editor Experience
+## Nearby in Interface Experience
 
-- Earlier: 2023-10-31 · Aider · [[Changes/Aider/2023-10-31-2-editor-experience-changes-in-v0-16-1|2 Editor Experience changes in v0.16.1]]
-- Later: 2023-11-03 · Cursor · [[Changes/Cursor/2023-11-03-cmd-k-diffs-these-now-obey-word-wrap-you-can-also-copy-from-the-red-text|Cmd-K diffs: these now obey word-wrap!]]
+- Earlier: 2023-10-16 · Descript · [[Changes/Descript/2023-10-16-new-keyboard-shortcut-forward-back-keyboard-shortcuts-for-navigating-between-com|New Keyboard Shortcut]]
+- Later: 2023-11-03 · Cursor · [[Changes/Cursor/2023-11-03-chat-scroll-we-got-rid-of-sticky-scroll-to-make-the-chat-easier-to-read|Chat scroll: we got rid of sticky scroll to make the chat easier to read]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

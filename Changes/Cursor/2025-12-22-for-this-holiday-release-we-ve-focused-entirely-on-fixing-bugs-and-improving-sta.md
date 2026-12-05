@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: cbd52b2fc594bd7d342957547cd0170eadd61dfdca0227bbe03b9d730d7a3ccd
+machine_hash: 848e7f740647d15702e22817bb89b110d7b1f8d20c3707e706a57f58bfc8b8e2
 product: cursor
 product_name: Cursor
 record:
@@ -61,6 +61,8 @@ type: change
 # For this holiday release, we've focused entirely on fixing bugs and improving stability
 
 **Cursor** · 2025-12-22 · [[Themes/reliability-performance|Reliability and Performance]] · [Official source](https://cursor.com/changelog/2-3) · from [[Releases/Cursor/cursor-2025-12-22-2-3-https-cursor-com-changelog-2-3-fe418465|Layout Customization and Stability Improvements]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,13 +88,13 @@ type: change
 ## Nearby in Reliability and Performance
 
 - Earlier: 2025-12-21 · Open WebUI · [[Changes/Open WebUI/2025-12-21-7-reliability-and-performance-changes-in-v0-6-42|7 Reliability and Performance changes in v0.6.42]]
-- Later: 2025-12-24 · Windsurf · [[Changes/Windsurf/2025-12-24-swe-1-5-free|SWE-1.5 Free]]
+- Later: 2025-12-22 · Gemini CLI · [[Changes/Gemini CLI/2025-12-22-send-the-model-and-cli-version-with-the-user-agent-by-gundermanc-in-https-github|Send the model and CLI version with the user agent]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

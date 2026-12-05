@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: c651a025ec93386407ee093678634af46b6202c614d33919585511a0192c6511
+machine_hash: 52771a6223672d6d543c162ba51c31259f981ef8967a332b67e79ddcc1dd223e
 product: kimi-code
 product_name: Kimi Code
 record:
@@ -46,12 +46,12 @@ record:
   title: 2 Interface Experience changes in Kimi Code 0.18.0
   type: change
 related_changes:
-- '[[Changes/Devin/2026-06-17-sidebar-unpin-remove-from-folder-quick-actions|Sidebar:
-  Unpin & Remove-from-Folder Quick Actions]]'
-- '[[Changes/Devin/2026-06-17-ask-devin-repos-picker-scoped-to-search-repos|Ask Devin:
-  @repos Picker Scoped to Search Repos]]'
+- '[[Changes/Wispr Flow/2026-06-17-always-on-live-dictation-timer-ios|Always-On Live
+  Dictation Timer (iOS)]]'
 - '[[Changes/ChatGPT/2026-06-18-easier-pinning-and-sidebar-organization-it-s-now-easier-to-keep-important-work-c|Easier
   pinning and sidebar organization]]'
+- '[[Changes/Kimi Code/2026-06-18-redesign-the-web-oauth-login-dialog-so-the-order-of-steps-is-unambiguous|Redesign
+  the web OAuth login dialog so the order of steps is unambiguous]]'
 source_release: '[[Releases/Kimi Code/kimi-code-2026-06-18-0-18-0-63c4290a|kimi-code-2026-06-18-0-18-0-63c4290a]]'
 source_type: kimi_code_changelog
 theme: interface-experience
@@ -63,6 +63,8 @@ type: change
 # 2 Interface Experience changes in Kimi Code 0.18.0
 
 **Kimi Code** · 2026-06-18 · [[Themes/interface-experience|Interface Experience]] · Digest · [Official source](https://github.com/MoonshotAI/kimi-code/blob/main/docs/en/release-notes/changelog.md) · from [[Releases/Kimi Code/kimi-code-2026-06-18-0-18-0-63c4290a|Kimi Code 0.18.0 (2026-06-18)]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -78,7 +80,7 @@ Source: https://github.com/MoonshotAI/kimi-code/blob/main/docs/en/release-notes/
 <!-- chronolog:begin region="context" -->
 ## Also in this release
 
-- [[Changes/Kimi Code/2026-06-18-redesign-the-web-oauth-login-dialog-so-the-order-of-steps-is-unambiguous|Redesign the web OAuth login dialog so the order of steps is unambiguous]] · Account and Access
+- [[Changes/Kimi Code/2026-06-18-redesign-the-web-oauth-login-dialog-so-the-order-of-steps-is-unambiguous|Redesign the web OAuth login dialog so the order of steps is unambiguous]] · Interface Experience
 - [[Changes/Kimi Code/2026-06-18-add-reload-suggestion-in-plugin-change-hints|Add /reload suggestion in plugin-change hints]] · Apps and Integrations
 - [[Changes/Kimi Code/2026-06-18-3-other-changes-in-kimi-code-0-18-0|3 other changes in Kimi Code 0.18.0]] · Other changes
 <!-- chronolog:end -->
@@ -93,7 +95,7 @@ Source: https://github.com/MoonshotAI/kimi-code/blob/main/docs/en/release-notes/
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

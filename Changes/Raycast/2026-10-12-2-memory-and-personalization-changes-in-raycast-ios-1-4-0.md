@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 9ed94c7a5d71f26e4a7d822dfb76d191d1f8170736bc1354f4ce0c7719dd6419
+machine_hash: fbf6f415395a552782397f25ee79b38a908c54941276e64b055265c587f2ef2b
 product: raycast
 product_name: Raycast
 record:
@@ -60,6 +60,8 @@ type: change
 # 2 Memory and Personalization changes in Raycast ios 1.4.0
 
 **Raycast** · 2026-10-12 · [[Themes/memory|Memory and Personalization]] · Digest · [Official source](https://www.raycast.com/changelog/ios/1-4-0) · from [[Releases/Raycast/raycast-2026-10-12-ios-1-4-0-2ba4df16|Raycast ios 1.4.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -90,7 +92,7 @@ Source: https://www.raycast.com/changelog/ios/1-4-0
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-20 · ChatGPT · [[Changes/ChatGPT/2023-07-20-we-re-starting-to-roll-out-custom-instructions-giving-you-more-control-over-chat-37833c|Custom instructions are rolling out in beta]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-20 · ChatGPT · [[Changes/ChatGPT/2023-07-20-we-re-starting-to-roll-out-custom-instructions-giving-you-more-control-over-chat-37833c|Custom instructions are rolling out in beta]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

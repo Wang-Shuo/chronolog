@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: c05f02c360886306fff7d1687e13dff3eefbf999c6369616c4cfe0a63624864b
+machine_hash: 0044c0e64d72441a9cdd88f82c0b90be4fd7d5cb232af4647ea8915502f04f57
 product: devin
 product_name: Devin
 record:
@@ -43,10 +43,11 @@ record:
   title: Recover a Crashed Session from Teams
   type: change
 related_changes:
+- '[[Changes/OpenClaw/2026-10-18-review-the-conversation-before-publishing-the-link-exposes-existing-and-future-u|Review
+  the conversation before publishing]]'
 - '[[Changes/Claude Code/2026-10-19-added-a-warning-on-pro-and-max-plans-when-resuming-an-inactive-conversation-woul|Added
   a warning on Pro and Max plans when resuming an inactive conversation would…]]'
 - '[[Changes/Devin/2026-10-19-teams-admin-alerts|Teams Admin Alerts]]'
-- '[[Changes/Devin/2026-10-19-teams-tag-mentions|Teams Tag Mentions]]'
 source_release: '[[Releases/Devin/devin-2026-10-19-2026-10-19-dd219c14|devin-2026-10-19-2026-10-19-dd219c14]]'
 source_type: devin_changelog
 theme: collaboration
@@ -58,6 +59,8 @@ type: change
 # Recover a Crashed Session from Teams
 
 **Devin** · 2026-10-19 · [[Themes/collaboration|Collaboration]] · Launch · [Official source](https://docs.devin.ai/release-notes/2026) · from [[Releases/Devin/devin-2026-10-19-2026-10-19-dd219c14|Devin updates — 2026-10-19]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -77,7 +80,7 @@ type: change
 - [[Changes/Devin/2026-10-19-teams-admin-alerts|Teams Admin Alerts]] · Collaboration
 - [[Changes/Devin/2026-10-19-devin-oncall-is-now-generally-available|Devin Oncall Is Now Generally Available]] · Apps and Integrations
 - [[Changes/Devin/2026-10-19-clearer-notice-for-unreviewed-changes|Clearer Notice for Unreviewed Changes]] · Developer Workflow
-- [[Changes/Devin/2026-10-19-teams-tag-mentions|Teams Tag Mentions]] · Collaboration
+- [[Changes/Devin/2026-10-19-teams-tag-mentions|Teams Tag Mentions]] · Apps and Integrations
 - [[Changes/Devin/2026-10-19-clearer-group-chat-permissions|Clearer Group-chat Permissions]] · Collaboration
 <!-- chronolog:end -->
 
@@ -91,7 +94,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
+- Earliest classified record in the tracked set (unreviewed): 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -15,7 +15,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 554846999fac4318275c3a8e22e48d3724652f47350c04353ffa910094e3fa76
+machine_hash: ac7821532f3b069c93706ee99406cf61325f92efd790c300a63986b259399e73
 product: cursor
 product_name: Cursor
 record:
@@ -57,6 +57,8 @@ type: change
 # Fuzzy search for file names
 
 **Cursor** · 2023-03-25 · [[Themes/editor-experience|Editor Experience]] · [Official source](https://cursor.com/changelog/0-1-7) · from [[Releases/Cursor/cursor-2023-03-25-0-1-7-https-cursor-com-changelog-0-1-7-5f5b6e9b|v0.1.7 (2023-03-25)]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -79,7 +81,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

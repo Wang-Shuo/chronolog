@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 06cdeb7b2f25fff85658c396507052caf0b5818f33d8b3aa785980e171063b0e
+machine_hash: a6b87763390a9118134c24167b9ab6dd81aa232ecd3fccb3303ef2a0bfa6746e
 product: open-webui
 product_name: Open WebUI
 record:
@@ -48,8 +48,7 @@ record:
   title: "\U0001F4C1 **Folder System Prompt Variables Restored**"
   type: change
 related_changes:
-- '[[Changes/Gemini CLI/2025-08-06-3-context-window-changes-in-v0-1-18|3 Context Window
-  changes in v0.1.18]]'
+- '[[Changes/Devin/2025-08-06-idp-groups-settings-page|IdP Groups Settings Page]]'
 - '[[Changes/LM Studio/2025-08-06-gpt-oss-openai-compat-api-remove-structural-tokens-etc-from-v1-chat-completions|gpt-oss
   OpenAI-compat API Remove structural tokens (, , etc...)…]]'
 - '[[Changes/Replit/2025-08-08-improved-filesystem-search|Improved filesystem search]]'
@@ -64,6 +63,8 @@ type: change
 # 📁 **Folder System Prompt Variables Restored**
 
 **Open WebUI** · 2025-08-09 · [[Themes/context-window|Context Window]] · [Official source](https://github.com/open-webui/open-webui/releases/tag/v0.6.19) · from [[Releases/Open WebUI/open-webui-2025-08-09-v0-6-19-github-238805134-e05b9243|v0.6.19]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -105,7 +106,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -7,7 +7,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 037d71199411a8e9c6db8b26538fb3e7dbc9c690e05a031417e8518716b0fef8
+machine_hash: 5dc54e0dc3c89d7364439394774f50f9dc4781407837699e67f7cb1de59171b9
 product: kimi-code
 product_name: Kimi Code
 record:
@@ -57,7 +57,7 @@ Source: https://github.com/MoonshotAI/kimi-code/blob/main/docs/en/release-notes/
 <!-- chronolog:begin region="context" -->
 ## Also in this release
 
-- [[Changes/Kimi Code/2026-10-26-merge-the-two-repeated-permission-mode-notice-lines-in-the-swarm-and-goal-start|Merge the two repeated permission-mode notice lines in the swarm and goal start…]] · Safety and Privacy
+- [[Changes/Kimi Code/2026-10-26-merge-the-two-repeated-permission-mode-notice-lines-in-the-swarm-and-goal-start|Merge the two repeated permission-mode notice lines in the swarm and goal start…]] · Interface Experience
 - [[Changes/Kimi Code/2026-10-26-stop-showing-a-failed-swarm-for-agentswarm-calls-rejected-before-any-subagent-st|Stop showing a failed swarm for AgentSwarm calls rejected before any subagent…]] · Agent Mode
 - [[Changes/Kimi Code/2026-10-26-update-model-switch-confirmation-prompts|Update model switch confirmation prompts]] · Model Support
 <!-- chronolog:end -->

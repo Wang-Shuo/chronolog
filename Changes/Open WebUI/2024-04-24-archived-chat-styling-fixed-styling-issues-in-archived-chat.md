@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: e818f81849b7ca58ff9875410d1bb86f569a76f9fef6a506243bcc69f5a94485
+machine_hash: ec52acc619fc354a5823d59121f00cb6082339c76f38ccfcc0e2b521cdff7f02
 product: open-webui
 product_name: Open WebUI
 record:
@@ -44,8 +44,8 @@ record:
   title: "**\U0001F4E6 Archived Chat Styling**: Fixed styling issues in archived chat"
   type: change
 related_changes:
-- '[[Changes/Open WebUI/2024-04-16-2-interface-experience-changes-in-v0-1-119|2 Interface
-  Experience changes in v0.1.119]]'
+- '[[Changes/Superwhisper/2024-04-19-rename-speakers-tab-to-segments|Rename speakers
+  tab to Segments]]'
 - "[[Changes/Open WebUI/2024-04-21-archive-chat-feature-easily-archive-chats-with-a-new-sidebar-button-and-access-a|\U0001F4E6
   Archive Chat Feature]]"
 - '[[Changes/Descript/2024-04-23-range-selection-behavior|Range selection behavior]]'
@@ -60,6 +60,8 @@ type: change
 # **📦 Archived Chat Styling**: Fixed styling issues in archived chat
 
 **Open WebUI** · 2024-04-24 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://github.com/open-webui/open-webui/releases/tag/v0.1.121) · from [[Releases/Open WebUI/open-webui-2024-04-24-v0-1-121-github-152683529-10530e03|v0.1.121]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,7 +88,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

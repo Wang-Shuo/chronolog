@@ -1,23 +1,13 @@
 ---
 card_id: descript-2025-05-20-5955b5
 date: '2025-05-20'
-description: 'Descript · 2025-05-20 · Collaboration: We no longer support invite links
+description: 'Descript · 2025-05-20 · Other changes: We no longer support invite links
   to Drive, instead we’ve improved the experience for [email…'
-diffusion:
-  first_in_tracked: '[[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create
-    a team here: (source link)]]'
-  inference: No adoption, equivalence, or causation claim.
-  lag_days: 2321
-  relation: same-theme-chronology
-  role: later-observed
-  scope: tracked-products-only
-  theme: collaboration
-  tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: fde2a4f08b4b09668313e0145acdc94455963cfc4aff6596047482a86ab134fc
+machine_hash: d332d0063aa6df8fafb529644d7f0c1dce71b7fe262424881533cf7275434db8
 product: descript
 product_name: Descript
 record:
@@ -44,18 +34,14 @@ record:
   slug: drive-invite-links
   source_release: descript-2025-05-20-682cac4b8d31e9e45a3c1a02-872bcfa7
   source_type: canny_changelog
-  theme: collaboration
+  theme: uncategorized
+  theme_resolution: semantic-boundary-review-v1
+  theme_review_reason: semantic boundary requires source-context review
   title: Drive invite links
   type: change
-related_changes:
-- '[[Changes/Cline/2025-05-16-add-collapsible-recent-task-list-allowing-users-to-hide-their-task-history-when|Add
-  collapsible recent task list, allowing users to hide their task history…]]'
-- '[[Changes/Replit/2025-05-16-viewer-seats-for-replit-teams|Viewer seats for Replit
-  Teams]]'
-- '[[Changes/ElevenLabs/2025-05-19-voices|Voices]]'
 source_release: '[[Releases/Descript/descript-2025-05-20-682cac4b8d31e9e45a3c1a02-872bcfa7|descript-2025-05-20-682cac4b8d31e9e45a3c1a02-872bcfa7]]'
 source_type: canny_changelog
-theme: collaboration
+theme: uncategorized
 title: Drive invite links
 type: change
 ---
@@ -63,7 +49,7 @@ type: change
 <!-- chronolog:begin region="header" -->
 # Drive invite links
 
-**Descript** · 2025-05-20 · [[Themes/collaboration|Collaboration]] · Launch · [Official source](https://feedback.descript.com/changelog/release-version-115) · from [[Releases/Descript/descript-2025-05-20-682cac4b8d31e9e45a3c1a02-872bcfa7|Release Version 115]]
+**Descript** · 2025-05-20 · Other changes · Launch · [Official source](https://feedback.descript.com/changelog/release-version-115) · from [[Releases/Descript/descript-2025-05-20-682cac4b8d31e9e45a3c1a02-872bcfa7|Release Version 115]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -82,16 +68,11 @@ type: change
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Collaboration
 
-- Earlier: 2025-05-19 · ElevenLabs · [[Changes/ElevenLabs/2025-05-19-voices|Voices]]
-- Later: 2025-05-22 · Cline · [[Changes/Cline/2025-05-22-add-support-for-global-workflows-allowing-workflows-to-be-shared-across-workspac|Add support for global workflows, allowing workflows to be shared across workspaces…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
-## Related
 
-- Earliest same-theme entry in the tracked set: 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

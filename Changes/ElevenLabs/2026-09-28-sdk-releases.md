@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 6df557e5f4e155e859134621c58806c82e73618eab236f53be27b1167e285b14
+machine_hash: 52044006b1cb3ada3b4aa097aadf0d77d7cbd4fa993c2894e6e8e6b4ce106b5a
 product: elevenlabs
 product_name: ElevenLabs
 record:
@@ -48,6 +48,7 @@ related_changes:
   Apps and Integrations changes in rust-v0.158.0]]'
 source_release: '[[Releases/ElevenLabs/elevenlabs-2026-09-28-2026-09-28-7fc35a6b|elevenlabs-2026-09-28-2026-09-28-7fc35a6b]]'
 source_type: elevenlabs_changelog
+superseded: true
 theme: apps-integrations
 title: SDK releases
 type: change

@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: ba53831d4ef44b255272fd6a59642a86a46d65c50c29cbaaa91f827fbe50c994
+machine_hash: 84ed4459160ae332461cb0a2452d94104ada13ee11f5bc15ea4b4b8c65cd5bfb
 product: gemini
 product_name: Gemini
 record:
@@ -70,6 +70,8 @@ type: change
 # Revisit your conversations: You can now search your Gemini chat history
 
 **Gemini** · 2025-08-21 · [[Themes/interface-experience|Interface Experience]] · Launch · [Official source](https://gemini.google/us/release-notes/?hl=en) · from [[Releases/Gemini/gemini-2025-08-21-2025-08-21-30436cd0|Gemini updates — 2025-08-21]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -94,7 +96,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

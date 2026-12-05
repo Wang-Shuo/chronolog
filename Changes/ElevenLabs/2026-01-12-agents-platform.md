@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 5d63fa9dc56d47414f144cac1655702ab2b8df29b0c230a0b8cf83382a53002b
+machine_hash: c50d98b2314c407ce3a34f86c64a27404cc865778a37be87875bc00814fdaa64
 product: elevenlabs
 product_name: ElevenLabs
 record:
@@ -88,6 +88,8 @@ type: change
 # Agents Platform
 
 **ElevenLabs** · 2026-01-12 · [[Themes/agent-mode|Agent Mode]] · Launch · [Official source](https://elevenlabs.io/docs/changelog/2026/1/12) · from [[Releases/ElevenLabs/elevenlabs-2026-01-12-2026-01-12-102f5bca|ElevenLabs updates — 2026-01-12]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -125,8 +127,7 @@ type: change
 - [[Changes/ElevenLabs/2026-01-12-knowledge-base|Knowledge Base]] · Files and Data
 - [[Changes/ElevenLabs/2026-01-12-speech-to-text|Speech to Text]] · Voice and Audio
 - [[Changes/ElevenLabs/2026-01-12-speech-to-text-995b34|Speech to Text]] · Voice and Audio
-- [[Changes/ElevenLabs/2026-01-12-mcp-server|MCP Server]] · Apps and Integrations
-- [[Changes/ElevenLabs/2026-01-12-sdk-releases|SDK Releases]] · Apps and Integrations
+- [[Changes/ElevenLabs/2026-01-12-mcp-server|MCP Server]] · Model Support
 - [[Changes/ElevenLabs/2026-01-12-python-sdk|Python SDK]] · Voice and Audio
 - [[Changes/ElevenLabs/2026-01-12-javascript-sdk|JavaScript SDK]] · Voice and Audio
 - [[Changes/ElevenLabs/2026-01-12-agents-platform-dbe011|Agents Platform]] · Agent Mode
@@ -142,7 +143,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

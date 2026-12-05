@@ -1,0 +1,6 @@
+{
+  "status": "inspection assertion failed",
+  "incorrect_assumption": "successful mutating refresh uses status success",
+  "observed_status": "published",
+  "impact": "Refresh itself completed normally; the failed read-only assertion occurred before archiving its manifest. No pipeline output changed."
+}

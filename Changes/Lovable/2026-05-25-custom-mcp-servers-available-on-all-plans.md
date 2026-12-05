@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 3a401e06fc486882334b8d05a636ddf420c80c57822ba9023b4a860b1d645135
+machine_hash: 50d2edaf30f1a9ec556ad59e0b0a201290ed6463abbf050610a18faf19949b36
 product: lovable
 product_name: Lovable
 record:
@@ -44,9 +44,10 @@ record:
   title: Custom MCP servers available on all plans
   type: change
 related_changes:
+- '[[Changes/Cline/2026-05-25-add-lg-task-uri-webhook-integration-for-lg-dashboard-flows|Add
+  /lg-task URI webhook integration for LG dashboard flows]]'
 - '[[Changes/ElevenLabs/2026-05-25-python-sdk|Python SDK]]'
 - '[[Changes/ElevenLabs/2026-05-25-javascript-sdk|JavaScript SDK]]'
-- '[[Changes/ElevenLabs/2026-05-25-sdk-releases|SDK Releases]]'
 source_release: '[[Releases/Lovable/lovable-2026-05-25-2026-05-25-1b6f860f|lovable-2026-05-25-2026-05-25-1b6f860f]]'
 source_type: lovable_changelog
 theme: apps-integrations
@@ -58,6 +59,8 @@ type: change
 # Custom MCP servers available on all plans
 
 **Lovable** · 2026-05-25 · [[Themes/apps-integrations|Apps and Integrations]] · Launch · [Official source](https://docs.lovable.dev/changelog) · from [[Releases/Lovable/lovable-2026-05-25-2026-05-25-1b6f860f|Lovable updates — 2026-05-25]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -75,14 +78,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Apps and Integrations
 
-- Earlier: 2026-05-25 · ElevenLabs · [[Changes/ElevenLabs/2026-05-25-sdk-releases|SDK Releases]]
+- Earlier: 2026-05-25 · ElevenLabs · [[Changes/ElevenLabs/2026-05-25-javascript-sdk|JavaScript SDK]]
 - Later: 2026-05-26 · AnythingLLM · [[Changes/AnythingLLM/2026-05-26-2-apps-and-integrations-changes-in-v1-13-0|2 Apps and Integrations changes in v1.13.0]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: change
-machine_hash: 1d4e47e0e3848bee15394978c04558739605df14699d34a22ee2139c2b6c1b5a
+machine_hash: 0524e9c9f46039d2a09dcb8946d43e3ed7142f05b90fca8dbebab418ec1fdcb5
 product: runway
 product_name: Runway
 record:
@@ -75,6 +75,8 @@ type: change
 # Seedance 2.5 Draft Mode in Agent
 
 **Runway** · 2026-10-02 · [[Themes/reliability-performance|Reliability and Performance]] · [Official source](https://runway.com/changelog) · from [[Releases/Runway/runway-2026-10-02-2026-10-02-seedance-2-5-draft-mode-in-agent-2362bef0|Seedance 2.5 Draft Mode in Agent]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -97,7 +99,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

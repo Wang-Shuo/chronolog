@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 996e69e776d2e2b80eebc0a05a5b96536c0e3fd12785287771c9a512532ee98c
+machine_hash: bae77bce76fb618e6af52024e2046421dc62a26739ecfdf15156ebcd0864cdc6
 product: google-antigravity
 product_name: Google Antigravity
 record:
@@ -48,8 +48,8 @@ record:
   title: 2 Agent Mode changes in HUB v2.16.0 — Windows Subsystem…
   type: change
 related_changes:
-- '[[Changes/Codex CLI/2026-09-22-34-agent-mode-changes-in-rust-v0-156-0|34 Agent
-  Mode changes in rust-v0.156.0]]'
+- '[[Changes/Cline/2026-09-22-2-agent-mode-changes-in-v4-1-20|2 Agent Mode changes
+  in v4.1.20]]'
 - '[[Changes/GitHub Copilot CLI/2026-09-22-2-agent-mode-changes-in-v1-0-88|2 Agent
   Mode changes in v1.0.88]]'
 - '[[Changes/Google Antigravity/2026-09-22-windows-subsystem-for-linux-office-attachments-and-live-subagent-cards|Windows
@@ -65,6 +65,8 @@ type: change
 # 2 Agent Mode changes in HUB v2.16.0 — Windows Subsystem…
 
 **Google Antigravity** · 2026-09-22 · [[Themes/agent-mode|Agent Mode]] · Digest · [Official source](https://antigravity.google/releases?tab=hub&version=2.16.0) · from [[Releases/Google Antigravity/google-antigravity-2026-09-22-rel-hub-2-16-0-5fa56be3|HUB v2.16.0 — Windows Subsystem for Linux, Office attachments, and live subagent cards]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -99,7 +101,7 @@ Source: https://antigravity.google/releases?tab=hub&version=2.16.0
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

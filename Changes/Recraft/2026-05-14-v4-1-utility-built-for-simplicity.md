@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 8f718ccde7c05f01b0c65e5fdb735e4820fdce7da213490367cbfc8b8f613dd9
+machine_hash: 4ff50d90f746e6a929a2f2db4a76f48801e5483be67966bcf5e203b2060950a2
 product: recraft
 product_name: Recraft
 record:
@@ -66,6 +66,8 @@ type: change
 # V4.1 Utility: Built for Simplicity
 
 **Recraft** · 2026-05-14 · [[Themes/model-support|Model Support]] · Launch · [Official source](https://feedback.recraft.ai/changelog/meet-recraft-v41-beautiful-by-nature) · from [[Releases/Recraft/recraft-2026-05-14-6a063affde76c597fd4ded58-1fdc64f1|Meet Recraft V4.1: Beautiful by nature]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -93,7 +95,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: cd0c0275491bff4ae0f2d1d19e149f65417aa521f930c15f3f9c5b5cf8d9e173
+machine_hash: 6bd2a48935438da78a48ef0d44091872b358ebf374797f2a30f0b9dd1e04de83
 product: dify
 product_name: Dify
 record:
@@ -43,8 +43,8 @@ record:
   title: 2 Model Support changes in 1.7.1
   type: change
 related_changes:
-- '[[Changes/Dify/2025-07-23-2-model-support-changes-in-1-7-0|2 Model Support changes
-  in 1.7.0]]'
+- '[[Changes/Cline/2025-07-23-adding-support-for-new-models-qwen-3-models-on-qwen-provider-by-arafatkatze-in-h|Adding
+  support for new models Qwen 3 models on Qwen provider]]'
 - '[[Changes/OpenHands/2025-07-24-2-model-support-changes-in-0-50-0|2 Model Support
   changes in 0.50.0]]'
 - '[[Changes/Gemini CLI/2025-07-25-11-model-support-changes-in-v0-1-14|11 Model Support
@@ -60,6 +60,8 @@ type: change
 # 2 Model Support changes in 1.7.1
 
 **Dify** · 2025-07-28 · [[Themes/model-support|Model Support]] · Digest · [Official source](https://github.com/langgenius/dify/releases/tag/1.7.1) · from [[Releases/Dify/dify-2025-07-28-1-7-1-github-235626993-47ad2206|v1.7.1]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -95,7 +97,7 @@ Source: https://github.com/langgenius/dify/releases/tag/1.7.1
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 8b3a3bb44558d0bc58b681e45ee27ac220412ea2dac9cddc40bdaac5d8ee2c79
+machine_hash: e94ab9c2b0889a0bd17439efda74232a274774c4af3effbbcb950a3c52a49654
 product: raycast
 product_name: Raycast
 record:
@@ -65,6 +65,8 @@ type: change
 # 4 Developer Workflow changes in Raycast windows 2.7
 
 **Raycast** · 2026-10-09 · [[Themes/developer-workflow|Developer Workflow]] · Digest · [Official source](https://www.raycast.com/changelog/windows/2-7) · from [[Releases/Raycast/raycast-2026-10-09-windows-2-7-96930609|Raycast windows 2.7]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -84,7 +86,7 @@ Source: https://www.raycast.com/changelog/windows/2-7
 <!-- chronolog:begin region="context" -->
 ## Also in this release
 
-- [[Changes/Raycast/2026-10-09-file-search-improved-cpu-and-memory-utilization-file-search-should-now-use-rough|File Search : Improved CPU and memory utilization]] · Memory and Personalization
+- [[Changes/Raycast/2026-10-09-file-search-improved-cpu-and-memory-utilization-file-search-should-now-use-rough|File Search : Improved CPU and memory utilization]] · Reliability and Performance
 - [[Changes/Raycast/2026-10-09-2-model-support-changes-in-raycast-windows-2-7|2 Model Support changes in Raycast windows 2.7]] · Model Support
 - [[Changes/Raycast/2026-10-09-2-automation-and-scheduling-changes-in-raycast-windows-2-7|2 Automation and Scheduling changes in Raycast windows 2.7]] · Automation and Scheduling
 - [[Changes/Raycast/2026-10-09-custom-ai-providers-you-can-now-give-custom-provider-models-raycast-s-web-search|Custom AI Providers]] · Search and Browsing
@@ -107,7 +109,7 @@ Source: https://www.raycast.com/changelog/windows/2-7
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
+- Earliest classified record in the tracked set (unreviewed): 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

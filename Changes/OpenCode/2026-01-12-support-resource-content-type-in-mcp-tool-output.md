@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 689cf534ac73618788304e7fdca0a9c31a79c388690c52acffd2e4948e07fca0
+machine_hash: 67d3984b15e4f1ccd0e6f1180614eea3da49af97c9752e34377fb059d879d2e1
 product: opencode
 product_name: OpenCode
 record:
@@ -42,7 +42,8 @@ record:
   title: Support resource content type in MCP tool output
   type: change
 related_changes:
-- '[[Changes/ElevenLabs/2026-01-12-sdk-releases|SDK Releases]]'
+- '[[Changes/Claude/2026-01-12-cowork-research-preview-on-claude-desktop-macos-only-for-max-plans|Cowork
+  research preview on Claude Desktop (macOS only) for Max plans]]'
 - '[[Changes/OpenCode/2026-01-12-core-bump-copilot-plugin-version|Core Bump Copilot
   plugin version]]'
 - '[[Changes/OpenCode/2026-01-12-core-improve-error-handling-for-built-in-plugin-installation-failures|Core
@@ -58,6 +59,8 @@ type: change
 # Support resource content type in MCP tool output
 
 **OpenCode** · 2026-01-12 · [[Themes/apps-integrations|Apps and Integrations]] · Launch · [Official source](https://opencode.ai/changelog/v1.1.14) · from [[Releases/OpenCode/opencode-2026-01-12-v1-1-14-f21e2f20|v1.1.14]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -88,7 +91,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: pricing
-machine_hash: af40378c1cf1c8e958c50ffe7b0e71f645dfed78018396d856857e63049a6dc0
+machine_hash: 0cd54adcc537865d07cb9439cfd88c69dcc54a727af4cd5d3dcfc438e579b9fd
 product: descript
 product_name: Descript
 record:
@@ -59,6 +59,8 @@ type: change
 # Subscription Modal
 
 **Descript** · 2020-06-16 · [[Themes/pricing-model|Pricing Model]] · Pricing · [Official source](https://feedback.descript.com/changelog/subscription-modal) · from [[Releases/Descript/descript-2020-06-16-5ee94412b61a0867029c0117-e5b4fc05|Subscription Modal]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -81,7 +83,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

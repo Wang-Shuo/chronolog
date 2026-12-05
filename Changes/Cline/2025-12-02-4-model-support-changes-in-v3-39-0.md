@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 46719431d10e7c912bf3e05ba64ef25a0a962cf2011a62084be69c278ffb89cc
+machine_hash: 8a6438c3d4007137388cb38f6f3cedcff453a128dca4588f5520833d9e27318f
 product: cline
 product_name: Cline
 record:
@@ -47,10 +47,9 @@ record:
   title: 4 Model Support changes in v3.39.0
   type: change
 related_changes:
-- '[[Changes/ElevenLabs/2025-11-27-4-model-support-changes-in-elevenlabs-updates-2025-11-27|4
-  Model Support changes in ElevenLabs updates — 2025-11-27]]'
 - '[[Changes/Recraft/2025-11-28-we-ve-added-a-new-external-model-flux-2-available-to-paid-subscribers-only|Recraft
   adds a new external model — Flux 2]]'
+- '[[Changes/DeepSeek API/2025-12-01-deepseek-v3-2-speciale|DeepSeek-V3.2-Speciale]]'
 - '[[Changes/Superwhisper/2025-12-01-enterprise-organization-models-and-feature-gating|Enterprise
   organization models and feature gating]]'
 source_release: '[[Releases/Cline/cline-2025-12-02-v3-39-0-github-266733488-92b66311|cline-2025-12-02-v3-39-0-github-266733488-92b66311]]'
@@ -64,6 +63,8 @@ type: change
 # 4 Model Support changes in v3.39.0
 
 **Cline** · 2025-12-02 · [[Themes/model-support|Model Support]] · Digest · [Official source](https://github.com/cline/cline/releases/tag/v3.39.0) · from [[Releases/Cline/cline-2025-12-02-v3-39-0-github-266733488-92b66311|v3.39.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -101,7 +102,7 @@ Source: https://github.com/cline/cline/releases/tag/v3.39.0
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

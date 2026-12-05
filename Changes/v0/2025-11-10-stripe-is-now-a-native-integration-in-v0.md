@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: e1232a8b7ab5503d30ab36c0eba77262896b125f59d4b18f6a14da2a8722ea84
+machine_hash: 5501c25cf6d6dec18ac7e4745ad95cb4d31a5d3192c6b0bf7668ae890d2b7b0c
 product: v0
 product_name: v0
 record:
@@ -59,6 +59,8 @@ type: change
 # Stripe Integration
 
 **v0** · 2025-11-10 · [[Themes/apps-integrations|Apps and Integrations]] · [Official source](https://v0.app/changelog#2025-11-10-stripe-integration) · from [[Releases/v0/v0-2025-11-10-2025-11-10-stripe-integration-2b9d6e9d|Stripe Integration]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -81,7 +83,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

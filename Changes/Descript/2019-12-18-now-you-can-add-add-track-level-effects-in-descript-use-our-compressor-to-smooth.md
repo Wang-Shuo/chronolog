@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 034254119cea43421b36abe528a795c7b141ab8c4551807cd563f5c9a430454c
+machine_hash: 82255e563cf0e0d55d9832fc24117747ca3a51c0a883c9ed18d0606be6a19802
 product: descript
 product_name: Descript
 record:
@@ -64,6 +64,8 @@ type: change
 # Now you can add add track-level effects in Descript
 
 **Descript** · 2019-12-18 · [[Themes/voice|Voice and Audio]] · [Official source](https://feedback.descript.com/changelog/compressor-and-eq-effects) · from [[Releases/Descript/descript-2019-12-18-5dfa8389c6c3555dc03bef8a-449d3aea|Compressor and EQ effects]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -80,13 +82,13 @@ type: change
 ## Nearby in Voice and Audio
 
 - Earlier: 2019-11-10 · Descript · [[Changes/Descript/2019-11-10-we-overhauled-our-audio-playback-engine-you-ll-notice-that-playback-is-much-snap|Performance improvements on complex audio Projects]]
-- Later: 2020-04-14 · Descript · [[Changes/Descript/2020-04-14-more-info-http-help-descript-com-en-articles-3337734-recording-audio-with-descri|More info: (source link)]]
+- Later: 2020-04-14 · Descript · [[Changes/Descript/2020-04-14-convert-overdub-to-normal-audio|Convert Overdub to normal audio]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: launch
-machine_hash: c94dd82fbff3eeeecea635ba1139f661e33f11b1c6b4fc7084a9bcb3876c2f92
+machine_hash: 3c84d5db7cd9e83ed58296717bafc6fc70406c62ff47566eb2ae1bcf6b307cf7
 product: lovable
 product_name: Lovable
 record:
@@ -51,9 +51,9 @@ record:
   title: 'Chat connectors: HeyGen'
   type: change
 related_changes:
+- '[[Changes/Devin/2026-05-17-tavily-mcp-in-marketplace|Tavily MCP in Marketplace]]'
 - '[[Changes/Codex CLI/2026-05-18-56-apps-and-integrations-changes-in-rust-v0-131-0|56
   Apps and Integrations changes in rust-v0.131.0]]'
-- '[[Changes/ElevenLabs/2026-05-18-sdk-releases|SDK Releases]]'
 - '[[Changes/Lovable/2026-05-18-lovable-mcp-server-research-preview|Lovable MCP server
   (research preview)]]'
 source_release: '[[Releases/Lovable/lovable-2026-05-18-2026-05-18-640aaf83|lovable-2026-05-18-2026-05-18-640aaf83]]'
@@ -67,6 +67,8 @@ type: change
 # Chat connectors: HeyGen
 
 **Lovable** · 2026-05-18 · [[Themes/apps-integrations|Apps and Integrations]] · Launch · [Official source](https://docs.lovable.dev/changelog) · from [[Releases/Lovable/lovable-2026-05-18-2026-05-18-640aaf83|Lovable updates — 2026-05-18]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -85,31 +87,31 @@ type: change
 - [[Changes/Lovable/2026-05-18-security-memory|Security memory]] · Memory and Personalization
 - [[Changes/Lovable/2026-05-18-wiz-security-scanning|Wiz security scanning]] · Safety and Privacy
 - [[Changes/Lovable/2026-05-18-lovable-ai-models-for-app-features|Lovable AI models for app features]] · Model Support
-- [[Changes/Lovable/2026-05-18-build-and-plan-mode-switch|Build and Plan mode switch]] · Agent Mode
 - [[Changes/Lovable/2026-05-18-draw-on-images|Draw on images]] · Context Window
 - [[Changes/Lovable/2026-05-18-workspace-skills|Workspace skills]] · Accessibility and Localization
 - [[Changes/Lovable/2026-05-18-seo-and-ai-search|SEO and AI search]] · Editor Experience
-- [[Changes/Lovable/2026-05-18-lovable-mobile-app|Lovable mobile app]] · Mobile and Desktop
+- [[Changes/Lovable/2026-05-18-lovable-mobile-app|Lovable mobile app]] · Agent Mode
 - [[Changes/Lovable/2026-05-18-app-connectors-airtable-attention-brevo-google-search-console-granola-mailgun-no|App connectors: Airtable, Attention, Brevo, Google Search Console, Granola, Mailgun…]] · Apps and Integrations
 - [[Changes/Lovable/2026-05-18-admin-and-security-updates|Admin and security updates]] · Safety and Privacy
 - [[Changes/Lovable/2026-05-18-github-button-in-editor-top-navigation-the-github-https-docs-lovable-dev-integra|GitHub button in editor top…]] · Interface Experience
 - [[Changes/Lovable/2026-05-18-improvements-and-bug-fixes|Improvements and bug fixes]] · Image Generation
-- [[Changes/Lovable/2026-05-18-tanstack-start-is-now-the-default-for-new-apps|TanStack Start is now the default for new apps]] · Apps and Integrations
+- [[Changes/Lovable/2026-05-18-tanstack-start-is-now-the-default-for-new-apps|TanStack Start is now the default for new apps]] · Model Support
 - [[Changes/Lovable/2026-05-18-improved-github-integration|Improved GitHub integration]] · Apps and Integrations
 - [[Changes/Lovable/2026-05-18-chat-with-lovable-in-telegram|Chat with Lovable in Telegram]] · Apps and Integrations
+- [[Changes/Lovable/2026-05-18-build-and-plan-mode-switch|Build and Plan mode switch]] · Other changes
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Apps and Integrations
 
-- Earlier: 2026-05-18 · ElevenLabs · [[Changes/ElevenLabs/2026-05-18-sdk-releases|SDK Releases]]
+- Earlier: 2026-05-18 · Codex CLI · [[Changes/Codex CLI/2026-05-18-56-apps-and-integrations-changes-in-rust-v0-131-0|56 Apps and Integrations changes in rust-v0.131.0]]
 - Later: 2026-05-18 · OpenCode · [[Changes/OpenCode/2026-05-18-core-fix-plugin-tools-using-ask-so-tool-calls-complete-correctly|Core Fix plugin tools using ask so tool calls complete correctly]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

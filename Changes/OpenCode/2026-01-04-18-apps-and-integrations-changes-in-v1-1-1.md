@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: a4bfd27054ddc2bc059b9d7c456a8f91ab29722b52d0237aac165ba2aa813751
+machine_hash: 93fe3449e008a752dd49953be3d575eeea43bad35bd111f0d6b284ee29240a48
 product: opencode
 product_name: OpenCode
 record:
@@ -96,6 +96,8 @@ type: change
 # 18 Apps and Integrations changes in v1.1.1
 
 **OpenCode** · 2026-01-04 · [[Themes/apps-integrations|Apps and Integrations]] · Digest · [Official source](https://opencode.ai/changelog/v1.1.1) · from [[Releases/OpenCode/opencode-2026-01-04-v1-1-1-588acaae|v1.1.1]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -160,13 +162,13 @@ Source: https://opencode.ai/changelog/v1.1.1
 ## Nearby in Apps and Integrations
 
 - Earlier: 2026-01-02 · GitHub Copilot CLI · [[Changes/GitHub Copilot CLI/2026-01-02-mcp-server-type-help-text-displays-correct-options|MCP server type help text displays correct options]]
-- Later: 2026-01-05 · ElevenLabs · [[Changes/ElevenLabs/2026-01-05-sdk-releases|SDK Releases]]
+- Later: 2026-01-05 · OpenCode · [[Changes/OpenCode/2026-01-05-terminal-add-description-for-mcp-command-in-documentation|Terminal Add description for MCP command in documentation]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

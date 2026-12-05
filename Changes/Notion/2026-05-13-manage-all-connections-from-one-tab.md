@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 39218f58851e326bf9f24a8e01f34a2ac5cdf61655fbd3f2948d83be4a4c67ef
+machine_hash: 9d9475ecacff6892425725aecca929143d94e3a4151a0b512051df6df34ee27a
 product: notion
 product_name: Notion
 record:
@@ -50,11 +50,11 @@ record:
   title: Manage all connections from one tab
   type: change
 related_changes:
+- '[[Changes/v0/2026-05-12-the-vs-code-editor-in-your-chats-autosaves-by-default-with-a-new-vercel-light-th|The
+  VS Code editor in your chats autosaves by default, with a new Vercel Light theme…]]'
 - '[[Changes/Cursor/2026-05-13-improved-pr-tabs-by-adding-clearer-review-states-better-reviewer-thread-visibili|Improved
   PR tabs by adding clearer review states, better reviewer/thread visibility…]]'
 - '[[Changes/ElevenLabs/2026-05-13-workspaces|Workspaces]]'
-- '[[Changes/Krea/2026-05-13-recipients-can-generate-using-your-moodboard-but-not-edit-it|Recipients
-  can generate using your moodboard, but not edit it]]'
 source_release: '[[Releases/Notion/notion-2026-05-13-https-www-notion-com-releases-2026-05-13-4c4a40f5|notion-2026-05-13-https-www-notion-com-releases-2026-05-13-4c4a40f5]]'
 source_type: notion_changelog
 theme: editor-experience
@@ -66,6 +66,8 @@ type: change
 # Manage all connections from one tab
 
 **Notion** · 2026-05-13 · [[Themes/editor-experience|Editor Experience]] · Launch · [Official source](https://www.notion.com/releases/2026-05-13) · from [[Releases/Notion/notion-2026-05-13-https-www-notion-com-releases-2026-05-13-4c4a40f5|3.5: Notion Developer Platform]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -92,14 +94,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Editor Experience
 
-- Earlier: 2026-05-13 · Krea · [[Changes/Krea/2026-05-13-recipients-can-generate-using-your-moodboard-but-not-edit-it|Recipients can generate using your moodboard, but not edit it]]
+- Earlier: 2026-05-13 · ElevenLabs · [[Changes/ElevenLabs/2026-05-13-workspaces|Workspaces]]
 - Later: 2026-05-13 · OpenCode · [[Changes/OpenCode/2026-05-13-core-autocomplete-configured-mentions-in-prompts|Core Autocomplete configured @mentions in prompts]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

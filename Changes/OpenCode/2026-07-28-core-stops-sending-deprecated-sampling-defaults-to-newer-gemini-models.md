@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: policy
-machine_hash: a782ebd015f6695978bb40d4447d0228a42dc353cd97b9b9754b913ec443b126
+machine_hash: 41bc1dc2b90508996654951f9d2b6782df544cc5c0127eb5a6103c7debf53a4f
 product: opencode
 product_name: OpenCode
 record:
@@ -60,6 +60,8 @@ type: change
 # Core Stops sending deprecated sampling defaults to newer Gemini models
 
 **OpenCode** · 2026-07-28 · [[Themes/model-support|Model Support]] · Policy · [Official source](https://opencode.ai/changelog/v1.18.8) · from [[Releases/OpenCode/opencode-2026-07-28-v1-18-8-df744f48|v1.18.8]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,7 +89,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

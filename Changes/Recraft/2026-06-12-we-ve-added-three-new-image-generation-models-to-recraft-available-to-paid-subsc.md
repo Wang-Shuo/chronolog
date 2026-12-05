@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: a915ce1bb29c07d431cb3b53f60d67ec39090d9be99b2754467770310579768d
+machine_hash: fcecf1fb84cf7c65b24277fb7a16a3c6d7614fdf9e1c8a84034f7352fa44a847
 product: recraft
 product_name: Recraft
 record:
@@ -72,6 +72,8 @@ type: change
 # Recraft adds three new image generation models to Recraft
 
 **Recraft** · 2026-06-12 · [[Themes/image-generation|Image Generation]] · [Official source](https://feedback.recraft.ai/changelog/new-image-generation-models-krea-2-ideogram-v4-and-cosmos-3) · from [[Releases/Recraft/recraft-2026-06-12-6a303908e57a150d2c19ade7-47825bd0|New image generation models: Krea 2, Ideogram V4, and Cosmos 3]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -102,7 +104,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-06-26 · Descript · [[Changes/Descript/2023-06-26-text-to-image-generation|Text-to-image generation]]
+- Earliest classified record in the tracked set (unreviewed): 2023-06-26 · Descript · [[Changes/Descript/2023-06-26-text-to-image-generation|Text-to-image generation]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

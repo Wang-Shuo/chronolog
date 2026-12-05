@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: e3e225e9fbe5d69bdbe666f7055dc3f52c14ee6c7af082f574401462d8318f54
+machine_hash: 3e27c492d703f922ff0c55c9db1b7e12820d0ac1fbc0b3cf5827a6ae6e3d06ae
 product: windsurf
 product_name: Windsurf
 record:
@@ -64,6 +64,8 @@ type: change
 # Planning Mode
 
 **Windsurf** · 2025-06-10 · [[Themes/editor-experience|Editor Experience]] · Launch · [Official source](https://docs.devin.ai/desktop/changelog#v1-10-1) · from [[Releases/Windsurf/windsurf-2025-06-10-v1-10-1-98f62653|v1.10.1]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -95,7 +97,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: b75f05c920a7e16247bab58824e0c8377eb8bebd8c376a934342f8850eaec703
+machine_hash: 3d322094f349206a147b03694e19dcdd51bd59748fbf956a5fc67036fc865c1a
 product: claude-code
 product_name: Claude Code
 record:
@@ -46,10 +46,10 @@ record:
   title: PowerShell tool on Windows
   type: change
 related_changes:
-- '[[Changes/Wispr Flow/2026-03-31-dictionary-upgrades-desktop|Dictionary Upgrades
-  (Desktop)]]'
-- '[[Changes/Wispr Flow/2026-03-31-more-desktop-updates-desktop|More Desktop Updates
-  (Desktop)]]'
+- '[[Changes/OpenCode/2026-03-30-added-first-class-powershell-support-on-windows|Added
+  first-class PowerShell support on Windows]]'
+- '[[Changes/Codex CLI/2026-03-31-7-mobile-and-desktop-changes-in-rust-v0-118-0|7
+  Mobile and Desktop changes in rust-v0.118.0]]'
 - '[[Changes/Wispr Flow/2026-03-31-smarter-notifications-desktop|Smarter Notifications
   (Desktop)]]'
 source_release: '[[Releases/Claude Code/claude-code-2026-04-01-v2-1-89-github-303967782-358023f0|claude-code-2026-04-01-v2-1-89-github-303967782-358023f0]]'
@@ -63,6 +63,8 @@ type: change
 # PowerShell tool on Windows
 
 **Claude Code** · 2026-04-01 · [[Themes/mobile-desktop|Mobile and Desktop]] · [Official source](https://github.com/anthropics/claude-code/releases/tag/v2.1.89) · from [[Releases/Claude Code/claude-code-2026-04-01-v2-1-89-github-303967782-358023f0|v2.1.89]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -95,7 +97,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

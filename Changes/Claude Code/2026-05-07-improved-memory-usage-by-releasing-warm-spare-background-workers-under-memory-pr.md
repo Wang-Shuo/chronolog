@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 40ff5ca202285bfb1b1daf54d745894559ef33dfdba6282c0916461260b606f2
+machine_hash: 153c0cacd67ad82bcce87107e6568b0c6662d462d870adbc8bd3999af0da965b
 product: claude-code
 product_name: Claude Code
 record:
@@ -45,12 +45,12 @@ record:
     pressure
   type: change
 related_changes:
-- '[[Changes/Microsoft 365 Copilot/2026-05-05-ai-generated-survey-insights-with-copilot-highlights-web-viva-glint|AI-generated
-  survey insights with Copilot Highlights Web (Viva Glint)]]'
 - '[[Changes/Ollama/2026-05-05-gemma-4-mtp-speculative-decoding-is-now-supported-on-macs-this-can-give-over-a-2|Gemma
   4 MTP speculative decoding is now supported on Macs]]'
 - '[[Changes/Claude Code/2026-05-06-updated-the-tui-fullscreen-startup-banner-to-describe-additional-renderer-benefi|Updated
   the /tui fullscreen startup banner to describe additional renderer…]]'
+- '[[Changes/Windsurf/2026-05-06-improved-reliability-of-devin-local-agent|Improved
+  reliability of Devin Local agent]]'
 source_release: '[[Releases/Claude Code/claude-code-2026-05-07-v2-1-133-github-319164825-08653677|claude-code-2026-05-07-v2-1-133-github-319164825-08653677]]'
 source_type: github_releases
 theme: reliability-performance
@@ -63,6 +63,8 @@ type: change
 # Improved memory usage by releasing warm-spare background workers under memory pressure
 
 **Claude Code** · 2026-05-07 · [[Themes/reliability-performance|Reliability and Performance]] · [Official source](https://github.com/anthropics/claude-code/releases/tag/v2.1.133) · from [[Releases/Claude Code/claude-code-2026-05-07-v2-1-133-github-319164825-08653677|v2.1.133]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -84,14 +86,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Reliability and Performance
 
-- Earlier: 2026-05-06 · Claude Code · [[Changes/Claude Code/2026-05-06-updated-the-tui-fullscreen-startup-banner-to-describe-additional-renderer-benefi|Updated the /tui fullscreen startup banner to describe additional renderer…]]
+- Earlier: 2026-05-06 · Windsurf · [[Changes/Windsurf/2026-05-06-improved-reliability-of-devin-local-agent|Improved reliability of Devin Local agent]]
 - Later: 2026-05-07 · Codex CLI · [[Changes/Codex CLI/2026-05-07-2-reliability-and-performance-changes-in-rust-v0-129-0|2 Reliability and Performance changes in rust-v0.129.0]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

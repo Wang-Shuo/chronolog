@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 3bc4597174f4dbfda8bfbe7d12afd71d16771527dfac3af2d23807a2a00202a2
+machine_hash: e57011d5d9efe2dd533caabfe50a254eb9c4d9915adbd49f2ae5fdb0fecfc592
 product: opencode
 product_name: OpenCode
 record:
@@ -70,12 +70,11 @@ record:
   title: 15 Mobile and Desktop changes in v1.18.5
   type: change
 related_changes:
+- '[[Changes/ElevenLabs/2026-07-20-android-sdk|Android SDK]]'
 - '[[Changes/OpenCode/2026-07-20-7-mobile-and-desktop-changes-in-v1-18-4|7 Mobile
   and Desktop changes in v1.18.4]]'
 - '[[Changes/Codex CLI/2026-07-21-3-mobile-and-desktop-changes-in-rust-v0-145-0|3
   Mobile and Desktop changes in rust-v0.145.0]]'
-- '[[Changes/Lovable/2026-07-24-open-projects-in-background-tabs-on-desktop|Open projects
-  in background tabs on desktop]]'
 source_release: '[[Releases/OpenCode/opencode-2026-07-24-v1-18-5-afa44289|opencode-2026-07-24-v1-18-5-afa44289]]'
 source_type: opencode_changelog
 theme: mobile-desktop
@@ -87,6 +86,8 @@ type: change
 # 15 Mobile and Desktop changes in v1.18.5
 
 **OpenCode** · 2026-07-24 · [[Themes/mobile-desktop|Mobile and Desktop]] · Digest · [Official source](https://opencode.ai/changelog/v1.18.5) · from [[Releases/OpenCode/opencode-2026-07-24-v1-18-5-afa44289|v1.18.5]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -140,14 +141,14 @@ Source: https://opencode.ai/changelog/v1.18.5
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Mobile and Desktop
 
-- Earlier: 2026-07-24 · Lovable · [[Changes/Lovable/2026-07-24-open-projects-in-background-tabs-on-desktop|Open projects in background tabs on desktop]]
+- Earlier: 2026-07-21 · Codex CLI · [[Changes/Codex CLI/2026-07-21-3-mobile-and-desktop-changes-in-rust-v0-145-0|3 Mobile and Desktop changes in rust-v0.145.0]]
 - Later: 2026-07-27 · Open WebUI · [[Changes/Open WebUI/2026-07-27-2-mobile-and-desktop-changes-in-v0-11-0|2 Mobile and Desktop changes in v0.11.0]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -4,10 +4,10 @@ date: '2024-09-24'
 description: 'Suno · 2024-09-24 · Music Generation: Pro and Premier users can now
   Crop Songs on Suno. Cropping allows you to keep a portion of your song and remove…'
 diffusion:
-  first_in_tracked: '[[Changes/Descript/2019-12-18-makes-it-easier-to-work-with-music-at-the-top-of-a-composition|Drag
-    pinned tracks into negative time -]]'
+  first_in_tracked: '[[Changes/Descript/2022-06-02-replace-script-track|Replace script
+    track]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 1742
+  lag_days: 845
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 16ee31b6cd5f43e00664020456b53f7fd15e98b006291ace16706183af4b2940
+machine_hash: ae861fc772a215467cbffc535e84e6564580cff34fbb395029990aaaa2ee7dc5
 product: suno
 product_name: Suno
 record:
@@ -63,6 +63,8 @@ type: change
 # Pro and Premier users can now Crop Songs on Suno
 
 **Suno** · 2024-09-24 · [[Themes/music-generation|Music Generation]] · [Official source](https://suno.com/release-notes/crop-songs) · from [[Releases/Suno/suno-2024-09-24-e-crop-songs-d542bf47|Crop Songs]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -90,7 +92,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-12-18 · Descript · [[Changes/Descript/2019-12-18-makes-it-easier-to-work-with-music-at-the-top-of-a-composition|Drag pinned tracks into negative time -]]
+- Earliest classified record in the tracked set (unreviewed): 2022-06-02 · Descript · [[Changes/Descript/2022-06-02-replace-script-track|Replace script track]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

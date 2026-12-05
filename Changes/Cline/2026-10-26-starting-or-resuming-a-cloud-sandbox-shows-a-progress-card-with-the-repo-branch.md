@@ -1,23 +1,23 @@
 ---
 card_id: cline-2026-10-26-3b664d
 date: '2026-10-26'
-description: 'Cline · 2026-10-26 · Safety and Privacy: Starting or resuming a cloud
+description: 'Cline · 2026-10-26 · Interface Experience: Starting or resuming a cloud
   sandbox shows a progress card with the repo, branch and steps (start sandbox, clone…'
 diffusion:
-  first_in_tracked: '[[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke
-    Application Access]]'
+  first_in_tracked: '[[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed
+    Sidebar]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 2281
+  lag_days: 2752
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
-  theme: safety-privacy
+  theme: interface-experience
   tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: change
-machine_hash: 17740d21f6551fd1d0afc247a9cb83ff42c7ff97740f51575a702fe3fe4184e9
+machine_hash: dd5f61769a144175b45cc9994668afcf0cb386dc28030d9e68f2e908244920b7
 product: cline
 product_name: Cline
 record:
@@ -42,22 +42,27 @@ record:
   slug: starting-or-resuming-a-cloud-sandbox-shows-a-progress-card-with-the-repo-branch
   source_release: cline-2026-10-26-v4-1-26-github-424033561-1dc8e551
   source_type: github_releases
-  theme: safety-privacy
-  theme_matches: []
-  theme_resolution: manual-semantic-rule-v2
+  theme: interface-experience
+  theme_resolution: evidence-bound-semantic-review-v1
+  theme_review:
+    rationale: A progress card changes feedback UI; sandbox is the environment.
+    reviewed_on: '2026-11-10'
+    reviewer: Codex · archived-evidence semantic review
+    source_sha256: 4ebc2600dcf1468c9c68452987f9d5d195485ee6d645c6a8ca3b6d8a891e69bb
+    theme: interface-experience
   title: Starting or resuming a cloud sandbox shows a progress card with the repo,
     branch…
   type: change
 related_changes:
-- '[[Changes/Windsurf/2026-10-23-electron-42-11-16-and-node-js-24-22-1-for-the-remote-server-with-the-october-202|Electron
-  42.11.16 and Node.js 24.22.1 for the remote server, with the October 2026…]]'
-- '[[Changes/Open WebUI/2026-10-25-10-safety-and-privacy-changes-in-v0-12-4|10 Safety
-  and Privacy changes in v0.12.4]]'
-- '[[Changes/Claude Code/2026-10-26-changed-startup-warnings-about-permission-rules-in-settings-files-to-show-once-p|Changed
-  startup warnings about permission rules in settings files to show once per…]]'
+- '[[Changes/OpenClaw/2026-10-24-large-batches-of-child-agent-results-now-fit-within-a-bounded-completion-message|Large
+  batches of child-agent results now fit within a bounded completion message…]]'
+- '[[Changes/Open WebUI/2026-10-25-13-interface-experience-changes-in-v0-12-4|13 Interface
+  Experience changes in v0.12.4]]'
+- '[[Changes/Claude Code/2026-10-26-changed-clicks-on-scrollbar-arrows-and-bars-in-fullscreen-lists-to-act-when-the|Changed
+  clicks on scrollbar arrows and bars in fullscreen lists to act…]]'
 source_release: '[[Releases/Cline/cline-2026-10-26-v4-1-26-github-424033561-1dc8e551|cline-2026-10-26-v4-1-26-github-424033561-1dc8e551]]'
 source_type: github_releases
-theme: safety-privacy
+theme: interface-experience
 title: Starting or resuming a cloud sandbox shows a progress card with the repo, branch…
 type: change
 ---
@@ -65,7 +70,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # Starting or resuming a cloud sandbox shows a progress card with the repo, branch…
 
-**Cline** · 2026-10-26 · [[Themes/safety-privacy|Safety and Privacy]] · [Official source](https://github.com/cline/cline/releases/tag/v4.1.26) · from [[Releases/Cline/cline-2026-10-26-v4-1-26-github-424033561-1dc8e551|v4.1.26]]
+**Cline** · 2026-10-26 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://github.com/cline/cline/releases/tag/v4.1.26) · from [[Releases/Cline/cline-2026-10-26-v4-1-26-github-424033561-1dc8e551|v4.1.26]]
+
+Theme classification reviewed: 2026-11-10 · Codex · archived-evidence semantic review. This is not a capability launch-date review.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -84,16 +91,16 @@ type: change
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Safety and Privacy
+## Nearby in Interface Experience
 
-- Earlier: 2026-10-26 · Claude Code · [[Changes/Claude Code/2026-10-26-changed-startup-warnings-about-permission-rules-in-settings-files-to-show-once-p|Changed startup warnings about permission rules in settings files to show once per…]]
-- Later: 2026-10-26 · ElevenLabs · [[Changes/ElevenLabs/2026-10-26-voice-cloning-permissions-members-without-the-create-instant-voice-clone-or-crea|Voice cloning permissions]]
+- Earlier: 2026-10-26 · Claude Code · [[Changes/Claude Code/2026-10-26-changed-clicks-on-scrollbar-arrows-and-bars-in-fullscreen-lists-to-act-when-the|Changed clicks on scrollbar arrows and bars in fullscreen lists to act…]]
+- Later: 2026-10-26 · Devin · [[Changes/Devin/2026-10-26-transcript-and-composer-refinements|Transcript and Composer Refinements]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

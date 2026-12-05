@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: f369b9312dbb3450f53b341dad4198f65645fa58abc21395d53738fbccc0890b
+machine_hash: 19b9b1a293bbb106e468e365cee033747a42dfd78f28b5ef9e043cd9090ad62f
 product: chatgpt
 product_name: ChatGPT
 record:
@@ -63,6 +63,8 @@ type: change
 # DALL·E 3 for ChatGPT Free users
 
 **ChatGPT** · 2024-08-08 · [[Themes/image-generation|Image Generation]] · [Official source](https://help.openai.com/en/articles/6825453-chatgpt-release-notes#dalle-3-for-chatgpt-free-users) · from [[Releases/ChatGPT/chatgpt-2024-08-08-dall-e-3-for-chatgpt-free-users-379feaa2|DALL·E 3 for ChatGPT Free users]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -85,7 +87,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-06-26 · Descript · [[Changes/Descript/2023-06-26-text-to-image-generation|Text-to-image generation]]
+- Earliest classified record in the tracked set (unreviewed): 2023-06-26 · Descript · [[Changes/Descript/2023-06-26-text-to-image-generation|Text-to-image generation]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

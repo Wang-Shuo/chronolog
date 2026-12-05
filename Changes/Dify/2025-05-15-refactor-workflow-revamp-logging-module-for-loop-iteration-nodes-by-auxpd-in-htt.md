@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 7e57ea8bb39c5a83ed9237480355a3cf8f38961acbe15b0fc13cebdbf77d1543
+machine_hash: 78d6774fe15df02f1d68b5349e79cab97d711e41df2f7a02ecb65133ed5b9040
 product: dify
 product_name: Dify
 record:
@@ -60,6 +60,8 @@ type: change
 # refactor(workflow): revamp logging module for loop & iteration nodes
 
 **Dify** · 2025-05-15 · [[Themes/automation-scheduling|Automation and Scheduling]] · [Official source](https://github.com/langgenius/dify/releases/tag/1.4.0) · from [[Releases/Dify/dify-2025-05-15-1-4-0-github-218877198-a895b1ee|v1.4.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -94,7 +96,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-change-gain-with-volume-automation|Change gain, with volume automation]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-change-gain-with-volume-automation|Change gain, with volume automation]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

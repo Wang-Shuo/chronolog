@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 61da6f02e99156ea9479fdf88dfdd063c778db3337cc4efeba4f4097518a7f04
+machine_hash: 6181c6e7c0dde5e2b4961f1cbb97d1dbce6c38d78e407be6c4359538d908aa8c
 product: cline
 product_name: Cline
 record:
@@ -44,12 +44,12 @@ record:
   title: fixing issue where checkpoint restore doesn't work with auto-compact
   type: change
 related_changes:
-- '[[Changes/GitHub Copilot CLI/2025-10-06-updated-the-context-truncation-message-s-color-from-an-error-color-to-a-warning|Updated
-  the context truncation message''s color from an error color to a warning color]]'
 - '[[Changes/AnythingLLM/2025-10-09-agent-system-prompt-passthrough-user-context-awareness|Agent
   system prompt passthrough + user context awareness]]'
 - '[[Changes/Codex CLI/2025-10-09-make-context-line-permanent-by-dedrisian-oai-in-https-github-com-openai-codex-pu|Make
   context line permanent]]'
+- '[[Changes/Devin/2025-10-10-enterprise-knowledge-management|Enterprise Knowledge
+  Management]]'
 source_release: '[[Releases/Cline/cline-2025-10-16-v3-33-0-github-255077310-b9a1872c|cline-2025-10-16-v3-33-0-github-255077310-b9a1872c]]'
 source_type: github_releases
 theme: context-window
@@ -61,6 +61,8 @@ type: change
 # fixing issue where checkpoint restore doesn't work with auto-compact
 
 **Cline** · 2025-10-16 · [[Themes/context-window|Context Window]] · [Official source](https://github.com/cline/cline/releases/tag/v3.33.0) · from [[Releases/Cline/cline-2025-10-16-v3-33-0-github-255077310-b9a1872c|v3.33.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -84,14 +86,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Context Window
 
-- Earlier: 2025-10-09 · Codex CLI · [[Changes/Codex CLI/2025-10-09-make-context-line-permanent-by-dedrisian-oai-in-https-github-com-openai-codex-pu|Make context line permanent]]
+- Earlier: 2025-10-10 · Devin · [[Changes/Devin/2025-10-10-enterprise-knowledge-management|Enterprise Knowledge Management]]
 - Later: 2025-10-16 · Open WebUI · [[Changes/Open WebUI/2025-10-16-focused-retrieval-mode-now-works-correctly-preventing-the-system-from-forcing-fu|📚 Focused retrieval mode now works correctly, preventing the system from forcing…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

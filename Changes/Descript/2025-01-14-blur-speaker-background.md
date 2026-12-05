@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: d964ca50a34a75a7451cdc22d13897f4d33113f25fc195d156fbe278c1058043
+machine_hash: c7c50d18d02d320b58a7a1764e4e10eae0c3dc7f5bad82becf2c52db97578854
 product: descript
 product_name: Descript
 record:
@@ -67,6 +67,8 @@ type: change
 # Blur speaker background
 
 **Descript** · 2025-01-14 · [[Themes/interface-experience|Interface Experience]] · Launch · [Official source](https://feedback.descript.com/changelog/release-version-106) · from [[Releases/Descript/descript-2025-01-14-6786a95d3b552b17d8b08c8a-b51af829|Release Version 106]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -91,7 +93,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 8ae65b54fded69399e04d98408a327fb2c2392df701f56c7dbbb14f037ddf7c4
+machine_hash: 628b3ee64cf5275410a43664ed749f547d709442db27c6d1463c821d3a920cb0
 product: raycast
 product_name: Raycast
 record:
@@ -57,6 +57,8 @@ type: change
 # AI: Sorted out large inset when searching in AI tab
 
 **Raycast** · 2026-05-29 · [[Themes/editor-experience|Editor Experience]] · [Official source](https://www.raycast.com/changelog/ios/1-2-13) · from [[Releases/Raycast/raycast-2026-05-29-ios-1-2-13-9579e0b5|Raycast ios 1.2.13]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -85,7 +87,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 8f0b671611923002704548b8a357c2f7776915a43997daaa73f0c969e25168e6
+machine_hash: 21471225174a996afc3d51ef2b8725f5300b08fe4f902426a05d8c47d13468bf
 product: midjourney
 product_name: Midjourney
 record:
@@ -74,6 +74,8 @@ type: change
 # In order to do this, we need building blocks
 
 **Midjourney** · 2025-06-18 · [[Themes/model-support|Model Support]] · [Official source](https://updates.midjourney.com/introducing-our-v1-video-model/) · from [[Releases/Midjourney/midjourney-2025-06-18-https-updates-midjourney-com-introducing-our-v1-video-model-3b25dd23|Introducing Our V1 Video Model]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -109,7 +111,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

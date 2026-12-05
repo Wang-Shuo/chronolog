@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 2c46536091170c065fa0afaec47067d438b8fb17084e69807fb44eb73fda5e46
+machine_hash: 85eee7ed5b3b49c1bc3f2baa8bdddcc3179be390b5a8cfca93d4d82bb758a7b2
 product: cline
 product_name: Cline
 record:
@@ -60,6 +60,8 @@ type: change
 # Add prompt caching for Opus 4.1
 
 **Cline** · 2025-08-06 · [[Themes/model-support|Model Support]] · [Official source](https://github.com/cline/cline/releases/tag/v3.20.13) · from [[Releases/Cline/cline-2025-08-06-v3-20-13-github-237870976-880626fb|v3.20.13]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -84,7 +86,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -14,8 +14,8 @@ coverage:
   url: https://github.com/MoonshotAI/kimi-code/blob/main/docs/en/release-notes/changelog.md
 created: '2026-05-26'
 date: '2026-11-06'
-description: 'Kimi Code: 91 archived releases and 379 tracked changes.'
-machine_hash: dd2cd18a049b9e24be39f1043309371f34ae50ca9ee8d3b6385f6e79ec53e785
+description: 'Kimi Code: 91 archived releases and 378 tracked changes.'
+machine_hash: b1992bb84eb730c9cc20408acc6cc42733249d73df2f2b7f6cc86863ddda6cd5
 modified: '2026-11-06'
 product: kimi-code
 product_name: Kimi Code
@@ -25,8 +25,8 @@ tags:
 title: Kimi Code
 top_themes:
 - agent-mode
-- model-support
 - interface-experience
+- model-support
 - developer-workflow
 - apps-integrations
 - editor-experience
@@ -36,16 +36,16 @@ top_themes:
 - automation-scheduling
 - mobile-desktop
 - reliability-performance
-- search-browsing
-- memory
 - projects-workspaces
+- memory
 - collaboration
+- search-browsing
 - voice
 - pricing-model
 - multimodal
 - file-data
 - presentation-creation
-verbosity_baseline: 4.46
+verbosity_baseline: 4.45
 ---
 
 <!-- chronolog:begin region="header" -->
@@ -85,15 +85,15 @@ No reviewed eras assigned yet. The release archive below is chronological.
 
 ## Themes
 <!-- chronolog:begin region="themes" -->
-- [[Themes/agent-mode|Agent Mode]] · 47 cards · ████████████
-- [[Themes/interface-experience|Interface Experience]] · 38 cards · ██████████
-- [[Themes/model-support|Model Support]] · 38 cards · ██████████
-- [[Themes/developer-workflow|Developer Workflow]] · 33 cards · ████████
-- [[Themes/apps-integrations|Apps and Integrations]] · 32 cards · ████████
-- [[Themes/editor-experience|Editor Experience]] · 24 cards · ██████
-- [[Themes/context-window|Context Window]] · 21 cards · █████
-- [[Themes/safety-privacy|Safety and Privacy]] · 18 cards · █████
-- Other changes · 69 cards
+- [[Themes/agent-mode|Agent Mode]] · 45 cards · ████████████
+- [[Themes/interface-experience|Interface Experience]] · 42 cards · ███████████
+- [[Themes/model-support|Model Support]] · 37 cards · ██████████
+- [[Themes/developer-workflow|Developer Workflow]] · 33 cards · █████████
+- [[Themes/apps-integrations|Apps and Integrations]] · 31 cards · ████████
+- [[Themes/editor-experience|Editor Experience]] · 23 cards · ██████
+- [[Themes/context-window|Context Window]] · 21 cards · ██████
+- [[Themes/safety-privacy|Safety and Privacy]] · 17 cards · █████
+- Other changes · 71 cards
 <!-- chronolog:end -->
 
 ## Recent releases
@@ -218,9 +218,9 @@ Acquisition details, how cards are made and known gaps: [[About]].
 
 <!-- chronolog:begin region="changes" -->
 <details class="disclosure">
-<summary>All tracked changes (379 cards)</summary>
+<summary>All tracked changes (378 cards)</summary>
 
-**2026** · 379 cards
+**2026** · 378 cards
 
 - 2026-11-05 · Other changes: [[Changes/Kimi Code/2026-11-05-2-other-changes-in-kimi-code-2-5-1|2 other changes in Kimi Code 2.5.1]]
 - 2026-11-04 · Agent Mode: [[Changes/Kimi Code/2026-11-04-3-agent-mode-changes-in-kimi-code-2-5-0|3 Agent Mode changes in Kimi Code 2.5.0]]
@@ -236,7 +236,7 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2026-10-28 · Other changes: [[Changes/Kimi Code/2026-10-28-4-other-changes-in-kimi-code-2-4-0|4 other changes in Kimi Code 2.4.0]]
 - 2026-10-26 · Model Support: [[Changes/Kimi Code/2026-10-26-update-model-switch-confirmation-prompts|Update model switch confirmation prompts]]
 - 2026-10-26 · Agent Mode: [[Changes/Kimi Code/2026-10-26-stop-showing-a-failed-swarm-for-agentswarm-calls-rejected-before-any-subagent-st|Stop showing a failed swarm for AgentSwarm calls rejected before any subagent…]]
-- 2026-10-26 · Safety and Privacy: [[Changes/Kimi Code/2026-10-26-merge-the-two-repeated-permission-mode-notice-lines-in-the-swarm-and-goal-start|Merge the two repeated permission-mode notice lines in the swarm and goal start…]]
+- 2026-10-26 · Interface Experience: [[Changes/Kimi Code/2026-10-26-merge-the-two-repeated-permission-mode-notice-lines-in-the-swarm-and-goal-start|Merge the two repeated permission-mode notice lines in the swarm and goal start…]]
 - 2026-10-26 · Other changes: [[Changes/Kimi Code/2026-10-26-2-other-changes-in-kimi-code-2-3-3|2 other changes in Kimi Code 2.3.3]]
 - 2026-10-25 · Agent Mode: [[Changes/Kimi Code/2026-10-25-2-agent-mode-changes-in-kimi-code-2-3-2|2 Agent Mode changes in Kimi Code 2.3.2]]
 - 2026-10-23 · Other changes: [[Changes/Kimi Code/2026-10-23-3-other-changes-in-kimi-code-2-3-1|3 other changes in Kimi Code 2.3.1]]
@@ -292,7 +292,7 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2026-08-28 · Safety and Privacy: [[Changes/Kimi Code/2026-08-28-web-fix-switching-the-permission-mode-in-one-session-changing-it-for-every-sessi|web: Fix switching the permission mode in one session changing it for every session]]
 - 2026-08-27 · Apps and Integrations: [[Changes/Kimi Code/2026-08-27-2-apps-and-integrations-changes-in-kimi-code-0-39-0|2 Apps and Integrations changes in Kimi Code 0.39.0]]
 - 2026-08-27 · Presentation Creation: [[Changes/Kimi Code/2026-08-27-web-improve-composer-interaction-including-the-presentation-of-file-folder-and-m|web: Improve composer interaction, including the presentation of file, folder…]]
-- 2026-08-27 · Mobile and Desktop: [[Changes/Kimi Code/2026-08-27-web-improve-mobile-ui-styling|web: Improve mobile UI styling]]
+- 2026-08-27 · Interface Experience: [[Changes/Kimi Code/2026-08-27-web-improve-mobile-ui-styling|web: Improve mobile UI styling]]
 - 2026-08-27 · Interface Experience: [[Changes/Kimi Code/2026-08-27-web-revamp-the-right-sidebar-as-a-multi-tab-panel|web: Revamp the right sidebar as a multi-tab panel]]
 - 2026-08-27 · Agent Mode: [[Changes/Kimi Code/2026-08-27-4-agent-mode-changes-in-kimi-code-0-39-0|4 Agent Mode changes in Kimi Code 0.39.0]]
 - 2026-08-27 · Editor Experience: [[Changes/Kimi Code/2026-08-27-web-add-a-flat-by-workspace-tab-to-the-mobile-session-list|web: Add a flat/by-workspace tab to the mobile session list]]
@@ -301,7 +301,7 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2026-08-20 · Agent Mode: [[Changes/Kimi Code/2026-08-20-2-agent-mode-changes-in-kimi-code-0-38-0|2 Agent Mode changes in Kimi Code 0.38.0]]
 - 2026-08-20 · Apps and Integrations: [[Changes/Kimi Code/2026-08-20-add-13-data-sources-to-the-official-kimi-datasource-plugin-chinese-government-da|Add 13 data sources to the official Kimi Datasource plugin]]
 - 2026-08-20 · Interface Experience: [[Changes/Kimi Code/2026-08-20-web-add-a-pin-action-to-the-chat-header-more-menu|web: Add a Pin action to the chat header more-menu]]
-- 2026-08-19 · Apps and Integrations: [[Changes/Kimi Code/2026-08-19-make-several-refinements-and-internal-improvements-see-the-changelog-on-github-h|Make several refinements and internal improvements]]
+- 2026-08-19 · Other changes: [[Changes/Kimi Code/2026-08-19-make-several-refinements-and-internal-improvements-see-the-changelog-on-github-h|Make several refinements and internal improvements]]
 - 2026-08-19 · Interface Experience: [[Changes/Kimi Code/2026-08-19-web-settings-gains-a-lab-tab-with-a-new-multi-tab-sidebar-toggle-when-enabled-th|web: Settings gains a Lab tab with a new multi-tab sidebar toggle]]
 - 2026-08-18 · Editor Experience: [[Changes/Kimi Code/2026-08-18-web-the-browser-tab-title-now-shows-the-current-workspace-directory-name|web: The browser tab title now shows the current workspace directory name]]
 - 2026-08-18 · Interface Experience: [[Changes/Kimi Code/2026-08-18-2-interface-experience-changes-in-kimi-code-0-37-0|2 Interface Experience changes in Kimi Code 0.37.0]]
@@ -312,7 +312,6 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2026-08-13 · Other changes: [[Changes/Kimi Code/2026-08-13-recommended-setups|Recommended setups]]
 - 2026-08-13 · Agent Mode: [[Changes/Kimi Code/2026-08-13-3-agent-mode-changes-in-kimi-code-0-36-0|3 Agent Mode changes in Kimi Code 0.36.0]]
 - 2026-08-13 · Safety and Privacy: [[Changes/Kimi Code/2026-08-13-show-project-mcp-launch-targets-in-the-workspace-trust-prompt-default-to-declini|Show project MCP launch targets in the workspace trust prompt, default to declining…]]
-- 2026-08-13 · Model Support: [[Changes/Kimi Code/2026-08-13-set-kimi-code-experimental-secondary-model-1-or-the-master-flag-kimi-code-experi|Set KIMI_CODE_EXPERIMENTAL_SECONDARY_MODEL=1…]]
 - 2026-08-13 · Interface Experience: [[Changes/Kimi Code/2026-08-13-2-interface-experience-changes-in-kimi-code-0-36-0|2 Interface Experience changes in Kimi Code 0.36.0]]
 - 2026-08-12 · Agent Mode: [[Changes/Kimi Code/2026-08-12-show-the-live-work-progress-of-background-subagents-in-the-tasks-panel|Show the live work progress of background subagents in the /tasks panel]]
 - 2026-08-12 · Apps and Integrations: [[Changes/Kimi Code/2026-08-12-add-the-modern-web-guidance-plugin-to-the-bundled-plugin-marketplace-run-plugins|Add the Modern Web Guidance plugin to the bundled plugin marketplace]]
@@ -381,7 +380,7 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2026-07-14 · Safety and Privacy: [[Changes/Kimi Code/2026-07-14-in-auto-permission-mode-plan-exits-are-now-marked-as-auto-approved-instead-of-us|In auto permission mode, plan exits are now marked as auto-approved instead…]]
 - 2026-07-14 · Interface Experience: [[Changes/Kimi Code/2026-07-14-web-add-session-export-run-export-or-pick-export-session-from-a-session-s-more-m|web: Add session export: run /export or pick Export session from a session's more…]]
 - 2026-07-14 · Model Support: [[Changes/Kimi Code/2026-07-14-2-model-support-changes-in-kimi-code-0-24-1|2 Model Support changes in Kimi Code 0.24.1]]
-- 2026-07-14 · Agent Mode: [[Changes/Kimi Code/2026-07-14-4-agent-mode-changes-in-kimi-code-0-24-0|4 Agent Mode changes in Kimi Code 0.24.0]]
+- 2026-07-14 · Other changes: [[Changes/Kimi Code/2026-07-14-4-agent-mode-changes-in-kimi-code-0-24-0|4 other changes in Kimi Code 0.24.0]]
 - 2026-07-12 · Other changes: [[Changes/Kimi Code/2026-07-12-2-other-changes-in-kimi-code-0-23-6|2 other changes in Kimi Code 0.23.6]]
 - 2026-07-12 · Model Support: [[Changes/Kimi Code/2026-07-12-3-model-support-changes-in-kimi-code-0-23-6|3 Model Support changes in Kimi Code 0.23.6]]
 - 2026-07-12 · Editor Experience: [[Changes/Kimi Code/2026-07-12-web-keep-the-server-access-token-for-up-to-7-days-across-tab-close-and-browser-r|web: Keep the server access token for up to 7 days across tab close and browser…]]
@@ -405,7 +404,7 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2026-07-07 · Safety and Privacy: [[Changes/Kimi Code/2026-07-07-2-safety-and-privacy-changes-in-kimi-code-0-23-1|2 Safety and Privacy changes in Kimi Code 0.23.1]]
 - 2026-07-07 · Other changes: [[Changes/Kimi Code/2026-07-07-4-other-changes-in-kimi-code-0-23-1|4 other changes in Kimi Code 0.23.1]]
 - 2026-07-06 · Editor Experience: [[Changes/Kimi Code/2026-07-06-web-align-the-markdown-diff-code-block-with-the-design-system-code-text-keeps-th|web: Align the markdown diff code block with the design system: code text keeps…]]
-- 2026-07-06 · Search and Browsing: [[Changes/Kimi Code/2026-07-06-web-add-an-archived-sessions-page-in-settings-to-browse-and-restore-archived-ses|web: Add an Archived sessions page in Settings to browse and restore archived sessions]]
+- 2026-07-06 · Projects and Workspaces: [[Changes/Kimi Code/2026-07-06-web-add-an-archived-sessions-page-in-settings-to-browse-and-restore-archived-ses|web: Add an Archived sessions page in Settings to browse and restore archived sessions]]
 - 2026-07-06 · Model Support: [[Changes/Kimi Code/2026-07-06-3-model-support-changes-in-kimi-code-0-23-0|3 Model Support changes in Kimi Code 0.23.0]]
 - 2026-07-06 · Other changes: [[Changes/Kimi Code/2026-07-06-4-other-changes-in-kimi-code-0-23-0|4 other changes in Kimi Code 0.23.0]]
 - 2026-07-06 · Context Window: [[Changes/Kimi Code/2026-07-06-2-context-window-changes-in-kimi-code-0-23-0|2 Context Window changes in Kimi Code 0.23.0]]
@@ -445,7 +444,7 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2026-06-30 · Other changes: [[Changes/Kimi Code/2026-06-30-2-other-changes-in-kimi-code-0-20-3|2 other changes in Kimi Code 0.20.3]]
 - 2026-06-29 · Multimodal Input: [[Changes/Kimi Code/2026-06-29-support-the-anthropic-compatible-protocol-for-kimi-code-including-video-input|Support the Anthropic-compatible protocol for Kimi Code, including video input]]
 - 2026-06-29 · Collaboration: [[Changes/Kimi Code/2026-06-29-scope-the-web-composer-s-up-down-input-history-to-the-current-session-instead-of|Scope the web composer's up/down input history to the current session instead…]]
-- 2026-06-29 · Agent Mode: [[Changes/Kimi Code/2026-06-29-add-kimi-code-custom-headers-for-custom-outbound-llm-request-headers-and-send-th|Add KIMI_CODE_CUSTOM_HEADERS for custom outbound LLM request headers, and send…]]
+- 2026-06-29 · Reliability and Performance: [[Changes/Kimi Code/2026-06-29-add-kimi-code-custom-headers-for-custom-outbound-llm-request-headers-and-send-th|Add KIMI_CODE_CUSTOM_HEADERS for custom outbound LLM request headers, and send…]]
 - 2026-06-29 · Interface Experience: [[Changes/Kimi Code/2026-06-29-2-interface-experience-changes-in-kimi-code-0-20-2|2 Interface Experience changes in Kimi Code 0.20.2]]
 - 2026-06-29 · Context Window: [[Changes/Kimi Code/2026-06-29-2-context-window-changes-in-kimi-code-0-20-2|2 Context Window changes in Kimi Code 0.20.2]]
 - 2026-06-29 · Mobile and Desktop: [[Changes/Kimi Code/2026-06-29-in-the-bundled-web-ui-new-and-clear-are-now-aliases-that-open-the-session-onboar|In the bundled web UI, /new and /clear are now aliases that open the session…]]
@@ -487,7 +486,7 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2026-06-18 · Apps and Integrations: [[Changes/Kimi Code/2026-06-18-add-reload-suggestion-in-plugin-change-hints|Add /reload suggestion in plugin-change hints]]
 - 2026-06-18 · Interface Experience: [[Changes/Kimi Code/2026-06-18-2-interface-experience-changes-in-kimi-code-0-18-0|2 Interface Experience changes in Kimi Code 0.18.0]]
 - 2026-06-18 · Other changes: [[Changes/Kimi Code/2026-06-18-3-other-changes-in-kimi-code-0-18-0|3 other changes in Kimi Code 0.18.0]]
-- 2026-06-18 · Account and Access: [[Changes/Kimi Code/2026-06-18-redesign-the-web-oauth-login-dialog-so-the-order-of-steps-is-unambiguous|Redesign the web OAuth login dialog so the order of steps is unambiguous]]
+- 2026-06-18 · Interface Experience: [[Changes/Kimi Code/2026-06-18-redesign-the-web-oauth-login-dialog-so-the-order-of-steps-is-unambiguous|Redesign the web OAuth login dialog so the order of steps is unambiguous]]
 - 2026-06-17 · Account and Access: [[Changes/Kimi Code/2026-06-17-show-the-underlying-connection-error-when-oauth-token-refresh-fails-after-intern|Show the underlying connection error when OAuth token refresh fails after internal…]]
 - 2026-06-17 · Automation and Scheduling: [[Changes/Kimi Code/2026-06-17-restore-the-turn-counter-from-persisted-loop-events-on-resume-so-post-resume-tur|Restore the turn counter from persisted loop events on resume so post-resume turns…]]
 - 2026-06-17 · Other changes: [[Changes/Kimi Code/2026-06-17-add-kimi-code-web-mode-which-you-can-start-with-kimi-web-or-web-in-the-cli-and-c|Add Kimi Code Web mode, which you can start with kimi web or /web in the CLI…]]
@@ -539,7 +538,7 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2026-06-09 · Editor Experience: [[Changes/Kimi Code/2026-06-09-rework-file-reference-completion-in-the-tui|Rework file reference completion in the TUI]]
 - 2026-06-09 · Mobile and Desktop: [[Changes/Kimi Code/2026-06-09-detect-git-bash-installed-through-scoop-and-other-git-shims-on-windows|Detect Git Bash installed through Scoop and other Git shims on Windows]]
 - 2026-06-05 · Developer Workflow: [[Changes/Kimi Code/2026-06-05-show-unknown-command-instead-of-too-many-arguments-when-an-invalid-subcommand-is|Show "unknown command" instead of "too many arguments" when an invalid subcommand…]]
-- 2026-06-05 · Editor Experience: [[Changes/Kimi Code/2026-06-05-support-multiline-edits-when-managing-upcoming-goals|Support multiline edits when managing upcoming goals]]
+- 2026-06-05 · Interface Experience: [[Changes/Kimi Code/2026-06-05-support-multiline-edits-when-managing-upcoming-goals|Support multiline edits when managing upcoming goals]]
 - 2026-06-05 · Model Support: [[Changes/Kimi Code/2026-06-05-4-model-support-changes-in-kimi-code-0-11-0|4 Model Support changes in Kimi Code 0.11.0]]
 - 2026-06-05 · Agent Mode: [[Changes/Kimi Code/2026-06-05-use-a-fixed-30-minute-timeout-for-subagents-and-show-concise-resume-instructions|Use a fixed 30-minute timeout for subagents and show concise resume instructions…]]
 - 2026-06-05 · Other changes: [[Changes/Kimi Code/2026-06-05-10-other-changes-in-kimi-code-0-11-0|10 other changes in Kimi Code 0.11.0]]

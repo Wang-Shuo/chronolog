@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 4c0e1eadd364a4c8c67da58688ee5c71c4e71332f8dcc1027b7bd7b0af1c35fd
+machine_hash: 3e300cf90614b4eec89ae0b58619bd06bceb2586bb7a0cb313333ced17a8a1df
 product: google-antigravity
 product_name: Google Antigravity
 record:
@@ -64,6 +64,8 @@ type: change
 # Refined command permission prompting with strict literal matching, relaxed…
 
 **Google Antigravity** · 2026-07-13 · [[Themes/safety-privacy|Safety and Privacy]] · [Official source](https://antigravity.google/releases?tab=hub&version=2.3.0) · from [[Releases/Google Antigravity/google-antigravity-2026-07-13-rel-hub-2-3-0-3267f493|HUB v2.3.0 — Queued messages, plain text files support, and stability improvements]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -77,7 +79,7 @@ type: change
 
 - [[Changes/Google Antigravity/2026-07-13-2-agent-mode-changes-in-hub-v2-3-0-queued-messages-plain|2 Agent Mode changes in HUB v2.3.0 — Queued messages, plain…]] · Agent Mode
 - [[Changes/Google Antigravity/2026-07-13-streamlined-startup-performance-by-optimizing-file-watching-and-the-application|Streamlined startup performance by optimizing file watching and the application…]] · Reliability and Performance
-- [[Changes/Google Antigravity/2026-07-13-queued-messages-plain-text-files-support-and-stability-improvements|Queued messages, plain text files support, and stability improvements]] · Reliability and Performance
+- [[Changes/Google Antigravity/2026-07-13-queued-messages-plain-text-files-support-and-stability-improvements|Queued messages, plain text files support, and stability improvements]] · Interface Experience
 - [[Changes/Google Antigravity/2026-07-13-added-support-for-attaching-and-rendering-plain-text-txt-files-in-conversations|Added support for attaching and rendering plain text (.txt) files in conversations…]] · Interface Experience
 - [[Changes/Google Antigravity/2026-07-13-3-other-changes-in-hub-v2-3-0-queued-messages-plain|3 other changes in HUB v2.3.0 — Queued messages, plain…]] · Other changes
 <!-- chronolog:end -->
@@ -92,7 +94,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

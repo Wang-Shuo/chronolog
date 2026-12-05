@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 9a6a08b8f5c66c0df8e3a2f1410475b5ce78c80b278c2eda322581d4e201eb97
+machine_hash: b0937cae975accd8a84890e9500628428b80124661935fe16bced51c998bbaa3
 product: descript
 product_name: Descript
 record:
@@ -66,7 +66,7 @@ record:
   title: Chat history
   type: change
 related_changes:
-- '[[Changes/Devin/2026-05-13-sub-devin-sidebar-improvements|Sub-Devin Sidebar Improvements]]'
+- '[[Changes/Devin/2026-05-13-share-session-on-mobile|Share Session on Mobile]]'
 - '[[Changes/GitHub Copilot CLI/2026-05-13-support-j-k-keys-for-up-down-navigation-in-the-diff-view|Support
   j/k keys for up/down navigation in the /diff view]]'
 - '[[Changes/Raycast/2026-05-13-2-interface-experience-changes-in-raycast-macos-0-59|2
@@ -82,6 +82,8 @@ type: change
 # Chat history
 
 **Descript** · 2026-05-14 · [[Themes/interface-experience|Interface Experience]] · Launch · [Official source](https://feedback.descript.com/changelog/the-descript-telethon-begins-but-first-releases) · from [[Releases/Descript/descript-2026-05-14-6a05e75cbbef22ce4b0633c9-b87fafc2|The Descript Telethon begins, but first... releases]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -128,7 +130,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

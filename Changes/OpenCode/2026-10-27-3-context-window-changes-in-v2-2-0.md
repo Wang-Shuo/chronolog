@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 173bff165fd57718734c6a40dc757b0e09c974236e849f82d76bf0cd51a5037e
+machine_hash: 1329e997153fcf556a32af01c015edb6294d824e84759c9b8b34007aa9b6a1b1
 product: opencode
 product_name: OpenCode
 record:
@@ -47,9 +47,10 @@ record:
   title: 3 Context Window changes in v2.2.0
   type: change
 related_changes:
-- '[[Changes/Krea/2026-10-27-api-usage-page|API Usage page]]'
 - '[[Changes/Krea/2026-10-27-personal-and-service-api-tokens|Personal and service
   API tokens]]'
+- '[[Changes/Microsoft 365 Copilot/2026-10-27-new-copilot-notebooks-design-in-the-microsoft-copilot-app-ios-ios-microsoft-365|New
+  Copilot Notebooks design in the Microsoft Copilot App (iOS)…]]'
 - '[[Changes/Ollama/2026-10-27-lfm3-https-ollama-com-library-lfm3-a-1-7b-text-model-with-a-256k-token-context-w|lfm3((source
   link) a 1.7B text model with a 256K-token context…]]'
 source_release: '[[Releases/OpenCode/opencode-2026-10-27-v2-2-0-f60b51f1|opencode-2026-10-27-v2-2-0-f60b51f1]]'
@@ -63,6 +64,8 @@ type: change
 # 3 Context Window changes in v2.2.0
 
 **OpenCode** · 2026-10-27 · [[Themes/context-window|Context Window]] · Digest · [Official source](https://opencode.ai/changelog/v2.2.0) · from [[Releases/OpenCode/opencode-2026-10-27-v2-2-0-f60b51f1|v2.2.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -117,7 +120,7 @@ Source: https://opencode.ai/changelog/v2.2.0
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

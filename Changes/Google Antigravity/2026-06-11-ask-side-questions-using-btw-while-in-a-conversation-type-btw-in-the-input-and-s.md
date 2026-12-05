@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: change
-machine_hash: 6099f236493ea10fe210da00f60e29b0f204179b0669dd905744fa09f2e6f413
+machine_hash: 749d429c8b770e81f55b789efe9ec974d0cc6ef69678d5e7e57fc8846391776d
 product: google-antigravity
 product_name: Google Antigravity
 record:
@@ -79,6 +79,8 @@ type: change
 # Ask side questions using /btw
 
 **Google Antigravity** · 2026-06-11 · [[Themes/context-window|Context Window]] · [Official source](https://antigravity.google/releases?tab=hub&version=2.1.4) · from [[Releases/Google Antigravity/google-antigravity-2026-06-11-rel-hub-2-1-4-62efd910|HUB v2.1.4 — Quota Screen Redesign and PDF Support]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -109,7 +111,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

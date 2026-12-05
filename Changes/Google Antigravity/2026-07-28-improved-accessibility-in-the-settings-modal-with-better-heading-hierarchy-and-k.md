@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: d1fa5ed30c2a1f2db35c02c79cef0527587c221627f971c716906e184e04d7ee
+machine_hash: 07f8b0872762280bc22dc480fc947fe21b2cc3e3c4abd28624947aa864fb5675
 product: google-antigravity
 product_name: Google Antigravity
 record:
@@ -60,6 +60,8 @@ type: change
 # Improved accessibility in the Settings modal with better heading hierarchy…
 
 **Google Antigravity** · 2026-07-28 · [[Themes/accessibility-localization|Accessibility and Localization]] · [Official source](https://antigravity.google/releases?tab=hub&version=2.4.3) · from [[Releases/Google Antigravity/google-antigravity-2026-07-28-rel-hub-2-4-3-0a1c9e19|HUB v2.4.3 — Preview tabs, MCP timeouts, file attachments, and performance fixes]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -92,7 +94,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-11-19 · Raycast · [[Changes/Raycast/2020-11-19-improved-searching-for-localized-application-and-preference-names|Improved searching for localized application and preference names]]
+- Earliest classified record in the tracked set (unreviewed): 2020-11-19 · Raycast · [[Changes/Raycast/2020-11-19-improved-searching-for-localized-application-and-preference-names|Improved searching for localized application and preference names]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

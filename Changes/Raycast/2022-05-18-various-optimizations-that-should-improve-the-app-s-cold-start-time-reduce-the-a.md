@@ -1,23 +1,24 @@
 ---
 card_id: raycast-2022-05-18-3144cd
 date: '2022-05-18'
-description: 'Raycast · 2022-05-18 · Reliability and Performance: Various optimizations
-  that should improve the app’s cold start time, reduce the amount of unnecessary…'
+description: 'Raycast · 2022-05-18 · Interface Experience: Various optimizations that
+  should improve the app’s cold start time, reduce the amount of unnecessary reloads
+  in…'
 diffusion:
-  first_in_tracked: '[[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening
-    Projects is now much faster]]'
+  first_in_tracked: '[[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed
+    Sidebar]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 1276
+  lag_days: 1130
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
-  theme: reliability-performance
+  theme: interface-experience
   tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: fcc4c05d44664aa8bbab2dd63ba0beffce8c256af38616ad59441c1f1a2cecfe
+machine_hash: ebadede1affdf75a056aafea487567004fee12240d1427a23b7591a6f6b121dc
 product: raycast
 product_name: Raycast
 record:
@@ -40,19 +41,20 @@ record:
   slug: various-optimizations-that-should-improve-the-app-s-cold-start-time-reduce-the-a
   source_release: raycast-2022-05-18-macos-v1-1-35-0-621f171b
   source_type: raycast_changelog
-  theme: reliability-performance
+  theme: interface-experience
+  theme_resolution: semantic-boundary-review-v1
   title: Various optimizations that should improve the app’s cold start time, reduce…
   type: change
 related_changes:
-- '[[Changes/Raycast/2022-04-06-root-search-improved-the-performance-of-indexing-apps-and-preferences|Root
-  Search : Improved the performance of indexing apps and preferences]]'
-- '[[Changes/Notion/2022-04-14-if-you-think-of-notion-like-a-kitchen-our-engineers-are-constantly-cooking-up-ne|If
-  you think of Notion like a kitchen, our engineers are constantly cooking up new…]]'
-- '[[Changes/Notion/2022-04-14-large-databases-load-2-5-faster|Large databases load
-  2.5× faster]]'
+- '[[Changes/Notion/2022-04-14-2-interface-experience-changes-in-notion-2-16-now-with-faster-databases|2
+  Interface Experience changes in Notion 2.16, now with faster databases]]'
+- '[[Changes/Notion/2022-05-03-one-property-default-add-items-from-database-b-to-database-a-without-creating-an|One
+  property (default)]]'
+- '[[Changes/Raycast/2022-05-04-2-interface-experience-changes-in-raycast-macos-v1-1-34-0|2
+  Interface Experience changes in Raycast macos-v1 1.34.0]]'
 source_release: '[[Releases/Raycast/raycast-2022-05-18-macos-v1-1-35-0-621f171b|raycast-2022-05-18-macos-v1-1-35-0-621f171b]]'
 source_type: raycast_changelog
-theme: reliability-performance
+theme: interface-experience
 title: Various optimizations that should improve the app’s cold start time, reduce…
 type: change
 ---
@@ -60,7 +62,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # Various optimizations that should improve the app’s cold start time, reduce…
 
-**Raycast** · 2022-05-18 · [[Themes/reliability-performance|Reliability and Performance]] · [Official source](https://www.raycast.com/changelog/macos-v1/1-35-0) · from [[Releases/Raycast/raycast-2022-05-18-macos-v1-1-35-0-621f171b|Raycast macos-v1 1.35.0]]
+**Raycast** · 2022-05-18 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://www.raycast.com/changelog/macos-v1/1-35-0) · from [[Releases/Raycast/raycast-2022-05-18-macos-v1-1-35-0-621f171b|Raycast macos-v1 1.35.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -79,16 +83,16 @@ type: change
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Reliability and Performance
+## Nearby in Interface Experience
 
-- Earlier: 2022-04-14 · Notion · [[Changes/Notion/2022-04-14-large-databases-load-2-5-faster|Large databases load 2.5× faster]]
-- Later: 2022-06-29 · Raycast · [[Changes/Raycast/2022-06-29-you-can-now-opt-in-to-create-a-quicklink-even-faster-as-we-automatically-fill-th|Opt-in to create a Quicklink even faster as we automatically fill the form based…]]
+- Earlier: 2022-05-04 · Raycast · [[Changes/Raycast/2022-05-04-2-interface-experience-changes-in-raycast-macos-v1-1-34-0|2 Interface Experience changes in Raycast macos-v1 1.34.0]]
+- Later: 2022-06-07 · Raycast · [[Changes/Raycast/2022-06-07-calendar-events-longer-than-24h-should-not-be-displayed-in-the-menu-bar-anymore|Calendar : Events longer than 24h should not be displayed in the menu bar anymore]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

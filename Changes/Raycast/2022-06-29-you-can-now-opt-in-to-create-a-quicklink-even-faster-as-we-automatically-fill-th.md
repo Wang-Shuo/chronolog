@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: de85a7edd724d49c665aeac1810e052f290d13faa5fc0182c0a6e8377d5e3d66
+machine_hash: c8dae6349841ca37c7db08ae1ce6aeb877b48455a507048512771836aa183e92
 product: raycast
 product_name: Raycast
 record:
@@ -59,8 +59,7 @@ related_changes:
   you think of Notion like a kitchen, our engineers are constantly cooking up new…]]'
 - '[[Changes/Notion/2022-04-14-large-databases-load-2-5-faster|Large databases load
   2.5× faster]]'
-- '[[Changes/Raycast/2022-05-18-various-optimizations-that-should-improve-the-app-s-cold-start-time-reduce-the-a|Various
-  optimizations that should improve the app’s cold start time, reduce…]]'
+- '[[Changes/Raycast/2022-05-04-raycast-for-teams-beta|Raycast for Teams (Beta)]]'
 source_release: '[[Releases/Raycast/raycast-2022-06-29-macos-v1-1-37-0-169a40e5|raycast-2022-06-29-macos-v1-1-37-0-169a40e5]]'
 source_type: raycast_changelog
 theme: reliability-performance
@@ -73,6 +72,8 @@ type: change
 # Opt-in to create a Quicklink even faster as we automatically fill the form based…
 
 **Raycast** · 2022-06-29 · [[Themes/reliability-performance|Reliability and Performance]] · [Official source](https://www.raycast.com/changelog/macos-v1/1-37-0) · from [[Releases/Raycast/raycast-2022-06-29-macos-v1-1-37-0-169a40e5|Raycast macos-v1 1.37.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -96,14 +97,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Reliability and Performance
 
-- Earlier: 2022-05-18 · Raycast · [[Changes/Raycast/2022-05-18-various-optimizations-that-should-improve-the-app-s-cold-start-time-reduce-the-a|Various optimizations that should improve the app’s cold start time, reduce…]]
-- Later: 2022-08-11 · Notion · [[Changes/Notion/2022-08-11-lots-of-performance-reliability-improvements-across-the-ios-android-apps|Lots of performance & reliability improvements across the iOS & Android apps]]
+- Earlier: 2022-05-04 · Raycast · [[Changes/Raycast/2022-05-04-raycast-for-teams-beta|Raycast for Teams (Beta)]]
+- Later: 2022-08-11 · Notion · [[Changes/Notion/2022-08-11-improved-reliability-of-sign-in-with-apple-on-ios|Improved reliability of Sign in with Apple on iOS]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

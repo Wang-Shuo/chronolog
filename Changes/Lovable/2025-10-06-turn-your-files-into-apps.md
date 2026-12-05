@@ -1,23 +1,23 @@
 ---
 card_id: lovable-2025-10-06-38963b
 date: '2025-10-06'
-description: 'Lovable · 2025-10-06 · Apps and Integrations: Drop any file type into
+description: 'Lovable · 2025-10-06 · Presentation Creation: Drop any file type into
   Lovable to turn it into an app.'
 diffusion:
-  first_in_tracked: '[[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If
-    you have a recording with each speaker with a different microphone, or saved…]]'
+  first_in_tracked: '[[Changes/Synthesia/2021-07-09-you-can-now-import-powerpoint-presentations-and-turn-them-into-engaging-videos|Import
+    PowerPoint presentations]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 2488
+  lag_days: 1550
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
-  theme: apps-integrations
+  theme: presentation-creation
   tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 972fc296526721d38e42f168ffd212fb23d7e8a221e122625ded59e1388b67c8
+machine_hash: d02c7a62f4560e5a4bc4651abe8916ab8eef296a00f2dbfb01a2e1a8cb86883a
 product: lovable
 product_name: Lovable
 record:
@@ -45,17 +45,20 @@ record:
   slug: turn-your-files-into-apps
   source_release: lovable-2025-10-06-2025-10-06-d7db7508
   source_type: lovable_changelog
-  theme: apps-integrations
+  theme: presentation-creation
+  theme_resolution: semantic-boundary-review-v1
   title: Turn your files into apps**
   type: change
 related_changes:
-- '[[Changes/Replit/2025-10-03-git-source-control-enhancements|Git source control
-  enhancements]]'
-- '[[Changes/Replit/2025-10-03-connectors-admin-management|Connectors admin management]]'
-- '[[Changes/Replit/2025-10-03-vercel-import-integration|Vercel import integration]]'
+- '[[Changes/Gamma/2025-08-08-creating-presentations-manually-for-every-project-or-client-can-be-time-consumin|Creating
+  presentations manually for every project or client can be time-consuming…]]'
+- "[[Changes/Gamma/2025-08-29-automatically-send-your-gamma-to-google-drive-trigger-notifications-in-slack-whe|\U0001F680
+  Automatically send your Gamma to Google Drive, trigger notifications in Slack…]]"
+- '[[Changes/Gamma/2025-09-16-creating-presentations-used-to-mean-staring-at-blank-pages-fighting-with-layouts|Creating
+  presentations used to mean staring at blank pages, fighting with layouts…]]'
 source_release: '[[Releases/Lovable/lovable-2025-10-06-2025-10-06-d7db7508|lovable-2025-10-06-2025-10-06-d7db7508]]'
 source_type: lovable_changelog
-theme: apps-integrations
+theme: presentation-creation
 title: Turn your files into apps
 type: change
 ---
@@ -63,7 +66,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # Turn your files into apps**
 
-**Lovable** · 2025-10-06 · [[Themes/apps-integrations|Apps and Integrations]] · Launch · [Official source](https://docs.lovable.dev/changelog) · from [[Releases/Lovable/lovable-2025-10-06-2025-10-06-d7db7508|Lovable updates — 2025-10-06]]
+**Lovable** · 2025-10-06 · [[Themes/presentation-creation|Presentation Creation]] · Launch · [Official source](https://docs.lovable.dev/changelog) · from [[Releases/Lovable/lovable-2025-10-06-2025-10-06-d7db7508|Lovable updates — 2025-10-06]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -95,16 +100,16 @@ type: change
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Apps and Integrations
+## Nearby in Presentation Creation
 
-- Earlier: 2025-10-03 · Replit · [[Changes/Replit/2025-10-03-vercel-import-integration|Vercel import integration]]
-- Later: 2025-10-07 · ElevenLabs · [[Changes/ElevenLabs/2025-10-07-javascript-sdk|JavaScript SDK]]
+- Earlier: 2025-09-16 · Gamma · [[Changes/Gamma/2025-09-16-creating-presentations-used-to-mean-staring-at-blank-pages-fighting-with-layouts|Creating presentations used to mean staring at blank pages, fighting with layouts…]]
+- Later: 2025-12-04 · Manus · [[Changes/Manus/2025-12-04-google-s-nano-banana-pro-is-now-integrated-into-manus-slides-look-for-the-icon-t|Nano Banana Pro Now in Slides]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2021-07-09 · Synthesia · [[Changes/Synthesia/2021-07-09-you-can-now-import-powerpoint-presentations-and-turn-them-into-engaging-videos|Import PowerPoint presentations]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

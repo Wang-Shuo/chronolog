@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: bc0149fd876931d1883c06459631bef18703d36633ae04502cdde3720ccd4f88
+machine_hash: 37550d2289ebf3f6423099ce2a904372c2d4ee9723ab1f45e616af594adf4933
 product: gemini-cli
 product_name: Gemini CLI
 record:
@@ -57,6 +57,8 @@ type: change
 # [ide-mode] Update installation logic and nudge
 
 **Gemini CLI** · 2025-08-13 · [[Themes/editor-experience|Editor Experience]] · [Official source](https://github.com/google-gemini/gemini-cli/releases/tag/v0.1.20) · from [[Releases/Gemini CLI/gemini-cli-2025-08-13-v0-1-20-github-239538637-d79a0898|Release v0.1.20]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -84,7 +86,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

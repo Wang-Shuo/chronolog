@@ -3,7 +3,7 @@ changes_count: 11
 date: '2026-09-23'
 description: 'Cursor release Rollouts and Security Review on 2026-09-23: 11 tracked
   changes across Safety and Privacy, Developer Workflow, Agent Mode, Apps and Integrations…'
-machine_hash: f6bab3a163240a12b4060497765ee9cf92fa8909e4af64f640c421a652011778
+machine_hash: 87812a65796a050ba526540295f2f4a2b32593bb47148be79e43a5cda4842d6d
 product: cursor
 product_name: Cursor
 record:
@@ -49,7 +49,7 @@ Tracked 11 cards from 15 candidate lines.
 - [[Changes/Cursor/2026-09-23-2-safety-and-privacy-changes-in-rollouts-and-security-review|2 Safety and Privacy changes in Rollouts and Security Review]] · Safety and Privacy · Digest
 - [[Changes/Cursor/2026-09-23-rollouts|Rollouts]] · Developer Workflow · Launch
 - [[Changes/Cursor/2026-09-23-today-we-re-launching-two-cursor-bots-for-the-last-mile-of-shipping-code-rollout-af394f|Cursor launches two Cursor bots for the last mile of shipping code]] · Safety and Privacy · Launch
-- [[Changes/Cursor/2026-09-23-team-rules|Team rules]] · Collaboration · Launch
+- [[Changes/Cursor/2026-09-23-team-rules|Team rules]] · Safety and Privacy · Launch
 - [[Changes/Cursor/2026-09-23-security-review|Security Review]] · Safety and Privacy · Launch
 - [[Changes/Cursor/2026-09-23-findings|Findings]] · Safety and Privacy · Launch
 - [[Changes/Cursor/2026-09-23-when-rollouts-detects-a-regression-it-names-the-change-it-suspects-and-notifies|When Rollouts detects a regression, it names the change it suspects and notifies…]] · Agent Mode

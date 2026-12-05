@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 309d6020ea4c395aa49a5ac4043bfdc2f07b3910e6a1e908c90bc49d96889af3
+machine_hash: 4c8a9f26f113fa8fc3201dd4eaa8a0acc7a95da30902aedfda2dcc131940a7e0
 product: google-antigravity
 product_name: Google Antigravity
 record:
@@ -74,6 +74,8 @@ type: change
 # 4 Agent Mode changes in HUB v2.17.0 — Plan before you build
 
 **Google Antigravity** · 2026-09-22 · [[Themes/agent-mode|Agent Mode]] · Digest · [Official source](https://antigravity.google/releases?tab=hub&version=2.17.0) · from [[Releases/Google Antigravity/google-antigravity-2026-09-22-rel-hub-2-17-0-0461611e|HUB v2.17.0 — Plan before you build]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -111,7 +113,7 @@ Source: https://antigravity.google/releases?tab=hub&version=2.17.0
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

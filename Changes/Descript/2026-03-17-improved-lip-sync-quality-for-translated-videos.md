@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 17d3f18f8f88c3a39804dd3f9ecd3be59b082d9f99ed9cb5ffa88dd11c1e6ecc
+machine_hash: c6e1ded1c136dce7e5b9749c5de7df62939a020530f297a24c26e7bb63563fd0
 product: descript
 product_name: Descript
 record:
@@ -45,7 +45,7 @@ record:
   title: Improved lip sync quality for translated videos
   type: change
 related_changes:
-- '[[Changes/ElevenLabs/2026-03-16-packages|Packages]]'
+- '[[Changes/ElevenLabs/2026-03-16-ios-sdk|iOS SDK]]'
 - '[[Changes/Raycast/2026-03-16-translator-added-voice-pack-installation-prompt-when-needed-download-may-take-a|Translator
   : Added voice pack installation prompt when needed…]]'
 - '[[Changes/Descript/2026-03-17-media-library-files-now-transcribe-automatically|Media
@@ -61,6 +61,8 @@ type: change
 # Improved lip sync quality for translated videos
 
 **Descript** · 2026-03-17 · [[Themes/voice|Voice and Audio]] · [Official source](https://feedback.descript.com/changelog/release-roundupmarch-17th-2026) · from [[Releases/Descript/descript-2026-03-17-69b3257b60b225e10f6a3a28-246aeffc|Release roundup—March 17th, 2026]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -78,7 +80,6 @@ type: change
 - [[Changes/Descript/2026-03-17-generated-avatar-images-are-now-saved-in-your-project-files|Generated avatar images are now saved in your project files]] · Image Generation
 - [[Changes/Descript/2026-03-17-editor|Editor]] · Editor Experience
 - [[Changes/Descript/2026-03-17-translation-and-regenerate|Translation and regenerate]] · Interface Experience
-- [[Changes/Descript/2026-03-17-improved-contrast-in-dark-mode|Improved contrast in Dark mode]] · Editor Experience
 - [[Changes/Descript/2026-03-17-underlord-links-now-take-you-to-the-right-spot-in-your-project|Underlord links now take you to the right spot in your project]] · Editor Experience
 - [[Changes/Descript/2026-03-17-improved-regenerate-model|Improved Regenerate model]] · Model Support
 - [[Changes/Descript/2026-03-17-media-library-files-now-transcribe-automatically|Media Library files now transcribe automatically]] · Voice and Audio
@@ -90,6 +91,7 @@ type: change
 - [[Changes/Descript/2026-03-17-pacing-and-intonation-are-better-preserved-so-regenerated-audio-blends-more-smoo|Pacing and intonation are better preserved, so regenerated audio blends more…]] · Voice and Audio
 - [[Changes/Descript/2026-03-17-media-generation-a-single-place-to-generate-images-and-video|Media generation: a single place to generate images and video]] · Video Generation
 - [[Changes/Descript/2026-03-17-5-other-changes-in-release-roundup-march-17th-2026|5 other changes in Release roundup—March 17th, 2026]] · Other changes
+- [[Changes/Descript/2026-03-17-improved-contrast-in-dark-mode|Improved contrast in Dark mode]] · Other changes
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
@@ -102,7 +104,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

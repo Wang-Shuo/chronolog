@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 3b92942590743d9f2272dc2f8a98d983fc116f5f01e74e844623ee2e65d94f16
+machine_hash: 64505f755bcbf669a2d6da17f39199fe74450f652448810a8115cc67a338eb72
 product: elevenlabs
 product_name: ElevenLabs
 record:
@@ -61,6 +61,8 @@ type: change
 # JavaScript SDK
 
 **ElevenLabs** · 2025-09-29 · [[Themes/apps-integrations|Apps and Integrations]] · Launch · [Official source](https://elevenlabs.io/docs/changelog/2025/9/29) · from [[Releases/ElevenLabs/elevenlabs-2025-09-29-2025-09-29-3f5c7c91|ElevenLabs updates — 2025-09-29]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -80,7 +82,6 @@ type: change
 - [[Changes/ElevenLabs/2025-09-29-voice-management|Voice Management]] · Voice and Audio
 - [[Changes/ElevenLabs/2025-09-29-text-to-speech|Text to Speech]] · Voice and Audio
 - [[Changes/ElevenLabs/2025-09-29-speech-to-text-ac08d0|Speech to Text]] · Voice and Audio
-- [[Changes/ElevenLabs/2025-09-29-sdk-releases|SDK Releases]] · Apps and Integrations
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
@@ -93,7 +94,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

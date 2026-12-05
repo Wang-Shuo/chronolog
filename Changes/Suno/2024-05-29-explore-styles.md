@@ -3,10 +3,10 @@ card_id: suno-2024-05-29-1d26ca
 date: '2024-05-29'
 description: 'Suno · 2024-05-29 · Music Generation: Explore Styles'
 diffusion:
-  first_in_tracked: '[[Changes/Descript/2019-12-18-makes-it-easier-to-work-with-music-at-the-top-of-a-composition|Drag
-    pinned tracks into negative time -]]'
+  first_in_tracked: '[[Changes/Descript/2022-06-02-replace-script-track|Replace script
+    track]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 1624
+  lag_days: 727
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 0f42182235572555f424dc9adf9efd874a590d06793685954d9eb3b32fd3026d
+machine_hash: 6252f91b9026b73096d0dbd9f3cb076a37da7da448067c57758cdaccc5f290c0
 product: suno
 product_name: Suno
 record:
@@ -78,6 +78,8 @@ type: change
 # 🔎 Explore Styles and Search Through your Library
 
 **Suno** · 2024-05-29 · [[Themes/music-generation|Music Generation]] · [Official source](https://suno.com/release-notes/explore-styles-and-search-through-your-library) · from [[Releases/Suno/suno-2024-05-29-e-explore-styles-and-search-through-your-library-155c96fd|🔎 Explore Styles and Search Through your Library]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -112,7 +114,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-12-18 · Descript · [[Changes/Descript/2019-12-18-makes-it-easier-to-work-with-music-at-the-top-of-a-composition|Drag pinned tracks into negative time -]]
+- Earliest classified record in the tracked set (unreviewed): 2022-06-02 · Descript · [[Changes/Descript/2022-06-02-replace-script-track|Replace script track]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

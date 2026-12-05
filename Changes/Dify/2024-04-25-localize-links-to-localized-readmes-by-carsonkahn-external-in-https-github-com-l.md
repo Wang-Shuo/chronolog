@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 90238d2eb498f39c85458b039112a64b32c9acca795b3802a75495d49ad1c183
+machine_hash: 01ac793e2985cbec6ce41fbbde8339b324b08bae1dc4675866051af7bf501d1c
 product: dify
 product_name: Dify
 record:
@@ -60,6 +60,8 @@ type: change
 # Localize links to localized READMEs
 
 **Dify** · 2024-04-25 · [[Themes/accessibility-localization|Accessibility and Localization]] · [Official source](https://github.com/langgenius/dify/releases/tag/0.6.5) · from [[Releases/Dify/dify-2024-04-25-0-6-5-github-152778461-0e2655b1|v0.6.5]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -90,7 +92,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-11-19 · Raycast · [[Changes/Raycast/2020-11-19-improved-searching-for-localized-application-and-preference-names|Improved searching for localized application and preference names]]
+- Earliest classified record in the tracked set (unreviewed): 2020-11-19 · Raycast · [[Changes/Raycast/2020-11-19-improved-searching-for-localized-application-and-preference-names|Improved searching for localized application and preference names]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

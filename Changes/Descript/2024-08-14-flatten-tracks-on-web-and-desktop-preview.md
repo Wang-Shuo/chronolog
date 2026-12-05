@@ -1,23 +1,23 @@
 ---
 card_id: descript-2024-08-14-c5bce0
 date: '2024-08-14'
-description: 'Descript · 2024-08-14 · Mobile and Desktop: You can now use the [flatten
-  tracks](https://help.descript.com/hc/en-us/articles/10503079305869-Flatten-tracks)…'
+description: 'Descript · 2024-08-14 · Reliability and Performance: You can now use
+  the [flatten…'
 diffusion:
-  first_in_tracked: '[[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command
-    + R to insert a speaker label (ctrl + R on Windows)]]'
+  first_in_tracked: '[[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening
+    Projects is now much faster]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 2103
+  lag_days: 2095
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
-  theme: mobile-desktop
+  theme: reliability-performance
   tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 6e61093706b1b1e24ccf9c11143dd0e7a24bc2aa2af2207a96e879572f3cfebd
+machine_hash: b5e1dfbb9744611a58021a7a24e26fc25e5b3bf1849ef1bbf6e6ac196d3095d8
 product: descript
 product_name: Descript
 record:
@@ -45,18 +45,20 @@ record:
   slug: flatten-tracks-on-web-and-desktop-preview
   source_release: descript-2024-08-14-66bbbc3d5113288e1d0cca63-f6dbdde9
   source_type: canny_changelog
-  theme: mobile-desktop
+  theme: reliability-performance
+  theme_resolution: semantic-boundary-review-v1
   title: Flatten Tracks on Web and Desktop preview
   type: change
 related_changes:
-- '[[Changes/Notion/2024-07-29-notion-ai-global-shortcut|Notion AI global shortcut]]'
-- '[[Changes/Ollama/2024-07-30-ollama-on-windows-will-now-show-better-error-messages-if-required-files-are-miss|Ollama
-  on Windows will now show better error messages if required files are missing]]'
-- '[[Changes/Descript/2024-07-31-file-upload-speed-boost-on-web|File upload speed
-  boost on Web]]'
+- '[[Changes/Superwhisper/2024-08-12-faster-history-window-load-time|Faster history
+  window load time]]'
+- '[[Changes/Aider/2024-08-13-web-scraper-is-more-robust-if-page-never-idles|Web scraper
+  is more robust if page never idles]]'
+- '[[Changes/Ollama/2024-08-13-ollama-will-now-import-gguf-files-faster-by-minimizing-file-copies|Ollama
+  will now import GGUF files faster by minimizing file copies]]'
 source_release: '[[Releases/Descript/descript-2024-08-14-66bbbc3d5113288e1d0cca63-f6dbdde9|descript-2024-08-14-66bbbc3d5113288e1d0cca63-f6dbdde9]]'
 source_type: canny_changelog
-theme: mobile-desktop
+theme: reliability-performance
 title: Flatten Tracks on Web and Desktop preview
 type: change
 ---
@@ -64,7 +66,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # Flatten Tracks on Web and Desktop preview
 
-**Descript** · 2024-08-14 · [[Themes/mobile-desktop|Mobile and Desktop]] · Launch · [Official source](https://feedback.descript.com/changelog/descript-season-7-release-version-96) · from [[Releases/Descript/descript-2024-08-14-66bbbc3d5113288e1d0cca63-f6dbdde9|Descript Season 7 - Release Version 96]]
+**Descript** · 2024-08-14 · [[Themes/reliability-performance|Reliability and Performance]] · Launch · [Official source](https://feedback.descript.com/changelog/descript-season-7-release-version-96) · from [[Releases/Descript/descript-2024-08-14-66bbbc3d5113288e1d0cca63-f6dbdde9|Descript Season 7 - Release Version 96]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -83,22 +87,22 @@ type: change
 - [[Changes/Descript/2024-08-14-the-title-field-has-been-added-back-to-compositions-so-you-can-update-the-title|The Title field has been added back to Compositions so you can update the title…]] · Interface Experience
 - [[Changes/Descript/2024-08-14-regenerate-with-sequences|Regenerate with Sequences]] · Multimodal Input
 - [[Changes/Descript/2024-08-14-import-from-zoom|Import from Zoom]] · Editor Experience
-- [[Changes/Descript/2024-08-14-ai-usage-monitoring-in-settings|AI Usage monitoring in Settings]] · Pricing Model
+- [[Changes/Descript/2024-08-14-ai-usage-monitoring-in-settings|AI Usage monitoring in Settings]] · Interface Experience
 - [[Changes/Descript/2024-08-14-we-ve-added-vp9-to-the-list-of-unsupported-https-help-descript-com-hc-en-us-arti|Descript adds VP9 to the list…]] · Multimodal Input
 - [[Changes/Descript/2024-08-14-3-other-changes-in-descript-season-7-release-version-96|3 other changes in Descript Season 7 - Release Version 96]] · Other changes
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Mobile and Desktop
+## Nearby in Reliability and Performance
 
-- Earlier: 2024-07-31 · Descript · [[Changes/Descript/2024-07-31-file-upload-speed-boost-on-web|File upload speed boost on Web]]
-- Later: 2024-08-14 · Open WebUI · [[Changes/Open WebUI/2024-08-14-haptic-feedback-on-support-devices-android-devices-now-support-haptic-feedback-f|🤳 Haptic Feedback on Support Devices]]
+- Earlier: 2024-08-13 · Ollama · [[Changes/Ollama/2024-08-13-ollama-will-now-import-gguf-files-faster-by-minimizing-file-copies|Ollama will now import GGUF files faster by minimizing file copies]]
+- Later: 2024-08-14 · Open WebUI · [[Changes/Open WebUI/2024-08-14-2-reliability-and-performance-changes-in-v0-3-13|2 Reliability and Performance changes in v0.3.13]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

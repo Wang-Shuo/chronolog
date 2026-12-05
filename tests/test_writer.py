@@ -461,7 +461,7 @@ def test_change_card_template_renders_every_section():
     assert list(extract_machine_regions(post.content)) == [
         "header", "evidence", "context", "nearby", "relations", "footer"]
     regions = extract_machine_regions(post.content)
-    assert regions["header"] == (
+    assert regions["header"].split("\n\nSuggested theme", 1)[0] == (
         "# Agent shell\n\n**Cursor** · 2025-02-01 · [[Themes/agent-mode|Agent Mode]] · "
         "[Official source](https://example.com) · "
         "from [[Releases/Cursor/cursor-2025-02-01-v1|Cursor 0.45]]")
@@ -477,7 +477,7 @@ def test_change_card_template_renders_every_section():
     assert regions["relations"] == (
         "## Related\n\n"
         "- Builds on: [[Changes/Cursor/2024-12-01-agent-preview|Agent preview]]\n"
-        "- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · "
+        "- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · "
         "[[Changes/Cursor/2023-07-06-agents-arrive|Agents arrive]]")
     assert regions["footer"].startswith(f"[Report an issue with this card]({REPOSITORY}/issues/new?")
     for removed in ("Editor Notes", "Lag Days", "Tracked Products Count", "Inference",
@@ -497,7 +497,7 @@ def test_change_card_template_omits_empty_sections():
     assert {name: regions[name] for name in ("context", "nearby", "relations", "footer")} == {
         "context": "", "nearby": "", "relations": "", "footer": ""}
     # Without a known release target the "from" part is omitted.
-    assert regions["header"] == (
+    assert regions["header"].split("\n\nSuggested theme", 1)[0] == (
         "# Agent shell\n\n**Cursor** · 2025-02-01 · [[Themes/agent-mode|Agent Mode]] · "
         "[Official source](https://example.com)")
     assert "## " not in post.content
@@ -511,7 +511,7 @@ def test_first_observed_card_states_its_tracked_scope():
         render_change_markdown(change_card(), {}, patch_b)).content)
 
     assert regions["relations"] == (
-        "## Related\n\n- Earliest same-theme entry among the 3 tracked products.")
+        "## Related\n\n- Earliest classified record among the 3 tracked products (unreviewed; not a capability launch date).")
 
 
 def test_later_observed_card_without_known_first_entry_has_no_relations_section():
@@ -766,7 +766,7 @@ def test_theme_display_names_label_theme_index_and_product_pages():
     theme = frontmatter.loads(render_theme_markdown("mobile-desktop", [card], editorial=editorial,
                                                     theme_labels=labels))
     assert theme["title"] == "Mobile and Desktop"
-    assert extract_machine_regions(theme.content)["header"] == (
+    assert extract_machine_regions(theme.content)["header"].split("\n\nTheme classification:", 1)[0] == (
         "# Mobile and Desktop\n\n1 tracked change in Cursor · 2025-02-01 → 2025-02-01")
     assert theme["description"] == "Research question: what changed on desktop?"
     plain = frontmatter.loads(render_theme_markdown("mobile-desktop", [card], theme_labels=labels))
@@ -817,7 +817,7 @@ def test_write_run_links_card_context_with_vocabulary_and_repository(tmp_path: P
 
     card = frontmatter.load(vault / "Changes/Cursor/2025-02-01-agent-shell.md")
     regions = extract_machine_regions(card.content)
-    assert regions["header"].endswith(
+    assert regions["header"].split("\n\nSuggested theme", 1)[0].endswith(
         "from [[Releases/Cursor/cursor-2025-02-01-v1|Cursor Projects]]")
     assert regions["context"] == (
         "## Also in this release\n\n"
@@ -1584,7 +1584,6 @@ def test_merge_history_retires_pending_lines_published_as_other_changes():
 # --- W2 PR 3: theme pages, monthly archive, cadence panel --------------------------------
 
 from _scripts.writer import (  # noqa: E402
-    AUTO_MOMENTS_CAPTION,
     KEY_MOMENTS_PER_PRODUCT,
     KEY_MOMENTS_TOTAL,
     auto_key_moments,
@@ -1605,9 +1604,7 @@ def t(day):
     return f'<time datetime="{day}">{day}</time>'
 
 
-LEGEND = ("First in archive: each product's earliest tracked change in this theme. "
-          '"·" marks a quarter without a key moment, and "not archived" a quarter before '
-          "the product's archive begins.")
+
 
 
 def moment(product_name, date, suffix, kind="change", impact="incremental", title=None,
@@ -1619,6 +1616,15 @@ def moment(product_name, date, suffix, kind="change", impact="incremental", titl
             "impact": impact, "title": title, "slug": f"{product}-{suffix}",
             "source_release": release or f"{product}-{date}-r",
             "evidence": [{"source_release": "https://example.com", "quote": quote or title}]}
+
+
+def reviewed_moment(card):
+    from _scripts.editorial import evidence_fingerprint
+    return {"card_id": card["card_id"], "status": "reviewed", "capability": "Delegate task execution.",
+            "scope": "Archived announcement only; not universal availability.",
+            "reviewer": "Test reviewer", "reviewed_on": "2026-11-10", "announcement_date": card["date"],
+            "source_url": card["evidence"][0]["source_release"], "quote": card["evidence"][0]["quote"],
+            "evidence_sha256": evidence_fingerprint(card)}
 
 
 def theme_regions(cards, **kwargs):
@@ -1637,7 +1643,7 @@ def test_theme_page_header_sections_and_scope_callout():
     assert [line for line in post.content.splitlines() if line.startswith("## ")] == [
         "## Research summary", "## Key moments", "## Timeline"]
     # Granularity: most granular product first; Aider has no card in the theme.
-    assert regions["header"] == (
+    assert regions["header"].split("\n\nTheme classification:", 1)[0] == (
         "# Agent Mode\n\n3 tracked changes across ChatGPT, Claude Code and Cursor · "
         "2025-03-01 → 2026-10-14 · Claude Code averages 6.9 cards per release, Cursor 4.0, "
         "ChatGPT 1.7")
@@ -1665,7 +1671,11 @@ def test_theme_timeline_lists_signal_first_and_folds_the_rest_in_each_year():
     def tag(index, name):
         return f'<span class="tl-product tl-p{index}">**{name}**</span>'
 
-    assert regions["timeline"] == "\n".join([
+    from _scripts.writer import theme_timeline
+    assert regions["timeline"].count('id="tl-only-all"') == 1
+    assert "Unreviewed archive candidates" in regions["timeline"]
+    timeline = theme_timeline(cards, {card["card_id"]: f"Changes/x/{card['card_id']}" for card in cards})
+    assert timeline == "\n".join([
         '<div class="timeline">',
         "",
         "Launches, expansions, pricing and policy changes and standalone announcements come first "
@@ -1729,7 +1739,7 @@ def test_theme_timeline_folds_long_years_and_keeps_small_years_open():
     assert f'<details class="disclosure" open>\n<summary>2025 · {TIMELINE_YEAR_OPEN_MAX} entries' in timeline
     assert "Fixes, digests and other changes" not in timeline
     assert "- 2026-10-01 · **Cursor** · " in timeline and timeline.count(" · Change\n") == len(cards)
-    assert "### " not in timeline and "#### " not in timeline
+    assert "### Reviewed classifications" in timeline and "#### " not in timeline
 
 
 def test_key_moments_are_launches_and_announcements_one_per_release():
@@ -1756,23 +1766,9 @@ def test_key_moments_are_launches_and_announcements_one_per_release():
     assert moment_tier(moment("Cursor", "2026-01-01", "c00001", kind="launch", theme="uncategorized")) is None
     assert [card["card_id"][-6:] for card in auto_key_moments(cards)] == [
         "b00001", "b00003", "b00004", "a00001"]
-    assert regions["moments"] == "\n".join([
-        AUTO_MOMENTS_CAPTION,
-        "",
-        "| Quarter | ChatGPT | Claude Code |",
-        "| --- | --- | --- |",
-        f"| **First in archive** | {t('2026-07-09')} [[Changes/x/chatgpt-2026-07-09-a00001\\|ChatGPT a00001]] | "
-        f"{t('2026-04-01')} [[Changes/x/claude-code-2026-04-01-b00008\\|Claude Code b00008]] |",
-        f"| 2026 Q4 | · | {t('2026-10-14')} [[Changes/x/claude-code-2026-10-14-b00001\\|Claude Code b00001]] |",
-        f"| 2026 Q3 | {t('2026-07-09')} [[Changes/x/chatgpt-2026-07-09-a00001\\|ChatGPT a00001]] | "
-        f"{t('2026-09-01')} [[Changes/x/claude-code-2026-09-01-b00003\\|Agent hooks]]<br>"
-        f"{t('2026-08-01')} [[Changes/x/claude-code-2026-08-01-b00004\\|Background agents are now on by default]] |",
-        "",
-        LEGEND,
-    ])
-    only_digests = [moment("Cursor", "2026-01-01", "c00001", kind="digest"),
-                    moment("Cursor", "2026-02-01", "c00002", impact="significant")]
-    assert theme_regions(only_digests)[1]["moments"] == f"No key moments selected yet. {AUTO_MOMENTS_CAPTION}"
+    assert "No capability evidence has been verified" in regions["moments"]
+    assert "| Quarter |" not in regions["moments"]
+    assert "Earliest classified records (unreviewed archive index)" in regions["moments"]
 
 
 def test_key_moments_take_one_per_quarter_first_then_fill_newest_best():
@@ -1820,79 +1816,52 @@ def test_key_moments_trim_to_30_from_the_product_with_the_most_moments():
     assert dropped == {"2023-01-01", "2023-04-02"}
 
 
-def test_editorial_key_moments_take_precedence_and_unknown_ids_fall_back():
-    cards = [moment("Cursor", "2025-05-15", "c00001"), moment("Cursor", "2026-10-06", "c00002", kind="launch"),
-             moment("ChatGPT", "2026-07-09", "a00001")]
-    targets = {card["card_id"]: f"Changes/x/{card['card_id']}" for card in cards}
-
-    _, curated = theme_regions(cards, card_targets=targets,
-                               key_moments=["cursor-2025-05-15-c00001", "chatgpt-2026-07-09-a00001"])
-    assert curated["moments"] == "\n".join([
-        "| Quarter | ChatGPT | Cursor |",
-        "| --- | --- | --- |",
-        f"| **First in archive** | {t('2026-07-09')} [[Changes/x/chatgpt-2026-07-09-a00001\\|ChatGPT a00001]] | "
-        f"{t('2025-05-15')} [[Changes/x/cursor-2025-05-15-c00001\\|Cursor c00001]] |",
-        f"| 2026 Q3 | {t('2026-07-09')} [[Changes/x/chatgpt-2026-07-09-a00001\\|ChatGPT a00001]] | · |",
-        "| 2025 Q3 → 2026 Q2 | · | · |",
-        f"| 2025 Q2 | · | {t('2025-05-15')} [[Changes/x/cursor-2025-05-15-c00001\\|Cursor c00001]] |",
-        "",
-        LEGEND,
-    ])
-    _, fallback = theme_regions(cards, card_targets=targets, key_moments=["cursor-2020-01-01-ffffff"])
-    assert fallback["moments"].startswith(AUTO_MOMENTS_CAPTION)
-    assert "cursor-2026-10-06-c00002" in fallback["moments"]
+def test_editorial_key_moments_require_reviews_and_do_not_fall_back():
+    cards = [moment("Cursor", "2025-05-15", "c00001", quote="Agents can run tasks in background environments."),
+             moment("Cursor", "2026-10-06", "c00002", kind="launch")]
+    review = reviewed_moment(cards[0])
+    _, curated = theme_regions(cards, key_moments=[review])
+    comparison = curated["moments"].split('<summary>Earliest classified records', 1)[0]
+    assert "Earliest reviewed evidence" in comparison
+    assert "Cursor c00001" in comparison and "Cursor c00002" not in comparison
+    _, fallback = theme_regions(cards, key_moments=[{**review, "card_id": "missing"}])
+    assert "No capability evidence has been verified" in fallback["moments"]
+    assert "| Quarter |" not in fallback["moments"]
 
 
 def test_key_moments_state_coverage_so_an_empty_cell_never_reads_as_later():
-    cards = [moment("Cursor", "2023-07-06", "c00001", kind="launch"),
-             moment("Cursor", "2025-05-15", "c00002", kind="launch"),
+    cards = [moment("Cursor", "2023-07-06", "c00001", kind="launch", quote="Agents can execute tasks on behalf of the user."),
+             moment("Cursor", "2025-05-15", "c00002", kind="launch", quote="Background agents can run on remote machines."),
              moment("Claude Code", "2026-01-10", "b00001", kind="fix"),
-             moment("Claude Code", "2026-04-16", "b00002", kind="launch")]
-    targets = {card["card_id"]: f"Changes/x/{card['card_id']}" for card in cards}
+             moment("Claude Code", "2026-04-16", "b00002", kind="launch", quote="Auto mode removes the opt-in flag requirement.")]
     starts = {"Claude Code": "2025-12-19", "Cursor": "2023-03-14"}
-    rows = theme_regions(cards, card_targets=targets, archive_start=starts)[1]["moments"].split("\n")
-
-    begins = f"archive begins {t('2025-12-19')}"
-    not_archived = '<span class="not-archived">not archived</span>'
-    assert rows[2:4] == ["| Quarter | Claude Code | Cursor |", "| --- | --- | --- |"]
-    # The first row is each product's earliest card in the theme, a fix included.
-    assert rows[4].startswith(f"| **First in archive** | {t('2026-01-10')} [[Changes/x/claude-code-2026-01-10-b00001")
-    assert rows[5].startswith(f"| 2026 Q2 | {t('2026-04-16')} ") and rows[5].endswith(" | · |")
-    # Skipped quarters are one range row; Claude Code's archive begins inside it.
-    assert rows[6] == f"| 2025 Q3 → 2026 Q1 | {begins} | · |"
-    assert rows[7].startswith(f"| 2025 Q2 | {not_archived} | {t('2025-05-15')} ")
-    assert rows[8] == f"| 2023 Q4 → 2025 Q1 | {not_archived} | · |"
-    assert rows[9].startswith(f"| 2023 Q3 | {not_archived} | {t('2023-07-06')} ")
-    assert rows[-1].endswith("Archives begin: Claude Code 2025-12-19 · Cursor 2023-03-14.")
-    # A one-quarter gap is named alone; a moment in the starting quarter needs no marker.
+    reviews = [reviewed_moment(card) for card in cards if card["kind"] != "fix"]
+    text = theme_regions(cards, archive_start=starts, key_moments=reviews)[1]["moments"]
+    comparison = text.split('<summary>Earliest classified records', 1)[0]
+    first = next(line for line in comparison.splitlines() if "**Earliest reviewed evidence**" in line)
+    assert "2026-04-16" in first and "2026-01-10" not in first
+    assert "not archived" in comparison and "archive begins" in comparison
+    assert "Claude Code 2025-12-19" in comparison
     from _scripts.writer import coverage_cell, quarter_number
     q = quarter_number
-    assert coverage_cell(q("2025 Q4"), q("2025 Q4"), "2025-12-19") == begins
+    assert coverage_cell(q("2025 Q4"), q("2025 Q4"), "2025-12-19") == f"archive begins {t('2025-12-19')}"
     assert coverage_cell(q("2026 Q1"), q("2026 Q1"), "2025-12-19") == "·"
     assert coverage_cell(q("2025 Q1"), q("2025 Q1"), None) == "·"
 
 
 def test_editorial_key_moments_validation_reports_unknown_and_repeated_ids():
     from _scripts.editorial import KEY_MOMENT_DUPLICATE, KEY_MOMENT_UNKNOWN, key_moments
-    cards = [moment("Cursor", "2025-05-15", "c00001"), moment("Cursor", "2025-06-04", "c00002"),
+    cards = [moment("Cursor", "2025-05-15", "c00001", quote="Agents can now execute tasks in the background."),
              moment("ChatGPT", "2026-01-01", "a00001", theme="memory")]
-    editorial = {"key_moments": {
-        "agent-mode": ["cursor-2025-06-04-c00002", "chatgpt-2026-01-01-a00001", "missing",
-                       "cursor-2025-06-04-c00002"],
-        "memory": ["cursor-2025-05-15-c00001"],
-    }}
-
-    curated, warnings = key_moments(editorial, cards)
-
-    assert curated == {"agent-mode": ["cursor-2025-06-04-c00002"]}
-    assert warnings == [
-        {"theme": "agent-mode", "card_id": "chatgpt-2026-01-01-a00001", "reason": KEY_MOMENT_UNKNOWN},
-        {"theme": "agent-mode", "card_id": "missing", "reason": KEY_MOMENT_UNKNOWN},
-        {"theme": "agent-mode", "card_id": "cursor-2025-06-04-c00002", "reason": KEY_MOMENT_DUPLICATE},
-        {"theme": "memory", "card_id": "cursor-2025-05-15-c00001", "reason": KEY_MOMENT_UNKNOWN},
-    ]
+    review = reviewed_moment(cards[0])
+    editorial = {"key_moments": {"agent-mode": [review, cards[1]["card_id"], "missing", review]}}
+    releases = [{"release_id": cards[0]["source_release"], "product": "cursor", "date": cards[0]["date"],
+                 "source_url": cards[0]["evidence"][0]["source_release"]}]
+    curated, warnings = key_moments(editorial, cards, releases)
+    assert curated == {"agent-mode": [review]}
+    assert [item["reason"] for item in warnings] == [KEY_MOMENT_UNKNOWN, KEY_MOMENT_UNKNOWN, KEY_MOMENT_DUPLICATE]
     assert key_moments({}, cards) == ({}, [])
-    assert key_moments({"key_moments": {"agent-mode": "cursor-2025-05-15-c00001"}}, cards)[0] == {}
+    assert key_moments({"key_moments": {"agent-mode": cards[0]["card_id"]}}, cards)[0] == {}
 
 
 def w1_theme_markdown(theme: str, card, notes: str = "") -> str:

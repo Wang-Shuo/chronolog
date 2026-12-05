@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 9a1f17f24a235b33332fd9d2a7839e3a66788ca7984bf0ff4737f77bf371976a
+machine_hash: 928f01d6566f42f37c29b371a97ab5a072f5af72701344ca68e849915b8515ca
 product: openclaw
 product_name: OpenClaw
 record:
@@ -48,8 +48,8 @@ record:
   title: 2 Video Generation changes in v2026.9.7
   type: change
 related_changes:
-- '[[Changes/Runway/2026-09-17-runway-is-now-available-as-a-plugin-in-grok-bot-sign-in-with-your-runway-account|Runway
-  MCP for Grok Bot]]'
+- '[[Changes/Krea/2026-09-07-compute-estimates-before-you-generate|Compute estimates
+  before you generate]]'
 - '[[Changes/OpenClaw/2026-09-19-shared-helpers-consolidate-repeated-implementation-including-preparation-and-res|Shared
   helpers consolidate repeated implementation, including preparation…]]'
 - '[[Changes/Synthesia/2026-09-23-create-an-on-brand-synthesia-video-without-leaving-chatgpt-or-claude-describe-wh|Create
@@ -65,6 +65,8 @@ type: change
 # 2 Video Generation changes in v2026.9.7
 
 **OpenClaw** · 2026-09-30 · [[Themes/video-generation|Video Generation]] · Digest · [Official source](https://docs.openclaw.ai/releases/2026.9.7) · from [[Releases/OpenClaw/openclaw-2026-09-30-v2026-9-7-3d25d2bd|v2026.9.7]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -113,7 +115,7 @@ Source: https://docs.openclaw.ai/releases/2026.9.7
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-10-21 · Descript · [[Changes/Descript/2020-10-21-descript-now-supports-additional-video-editing-features-to-help-you-create-profe|Descript now supports additional video editing features to help you create…]]
+- Earliest classified record in the tracked set (unreviewed): 2020-10-21 · Descript · [[Changes/Descript/2020-10-21-descript-now-supports-additional-video-editing-features-to-help-you-create-profe|Descript now supports additional video editing features to help you create…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

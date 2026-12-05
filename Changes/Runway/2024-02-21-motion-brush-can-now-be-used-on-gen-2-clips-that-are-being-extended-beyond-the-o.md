@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: ce6c2d149831dd1096caaa14e6831f0498565a705fcb88892a7ee7ba62508fcb
+machine_hash: 0d0f69d3a84c6c60495e4aade5a498b5198f23c7ad57dc0d6ebd2cbaa1cd872f
 product: runway
 product_name: Runway
 record:
@@ -59,6 +59,8 @@ type: change
 # Use Motion Brush on extended clips in Gen-2
 
 **Runway** · 2024-02-21 · [[Themes/video-generation|Video Generation]] · [Official source](https://runway.com/changelog) · from [[Releases/Runway/runway-2024-02-21-2024-02-21-use-motion-brush-on-extended-clips-in-gen-2-ecdb5d78|Use Motion Brush on extended clips in Gen-2]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -81,7 +83,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-10-21 · Descript · [[Changes/Descript/2020-10-21-descript-now-supports-additional-video-editing-features-to-help-you-create-profe|Descript now supports additional video editing features to help you create…]]
+- Earliest classified record in the tracked set (unreviewed): 2020-10-21 · Descript · [[Changes/Descript/2020-10-21-descript-now-supports-additional-video-editing-features-to-help-you-create-profe|Descript now supports additional video editing features to help you create…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

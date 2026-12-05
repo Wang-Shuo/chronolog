@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 8b18bf4ea3ed3018c1f5e6a276392ccc7466e894c82cbaacd50746e550e92f9b
+machine_hash: 5404ccfa3297f6206ddd7249a5efdf0a412593369959d25212411ca5db1a6250
 product: github-copilot-cli
 product_name: GitHub Copilot CLI
 record:
@@ -61,6 +61,8 @@ type: change
 # Improve rendering performance when displaying large amounts of text in the timeline
 
 **GitHub Copilot CLI** · 2026-04-23 · [[Themes/reliability-performance|Reliability and Performance]] · [Official source](https://github.com/github/copilot-cli/releases/tag/v1.0.35) · from [[Releases/GitHub Copilot CLI/github-copilot-cli-2026-04-23-v1-0-35-github-312982689-0111445c|1.0.35]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -89,13 +91,13 @@ type: change
 ## Nearby in Reliability and Performance
 
 - Earlier: 2026-04-23 · Gemini CLI · [[Changes/Gemini CLI/2026-04-23-2-reliability-and-performance-changes-in-v0-39-0|2 Reliability and Performance changes in v0.39.0]]
-- Later: 2026-04-24 · Cline · [[Changes/Cline/2026-04-24-add-periodic-memory-usage-logging|add periodic memory usage logging]]
+- Later: 2026-04-23 · Ollama · [[Changes/Ollama/2026-04-23-improved-reliability-of-the-openclaw-onboarding-flow-in-ollama-launch|Improved reliability of the OpenClaw onboarding flow in ollama launch]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

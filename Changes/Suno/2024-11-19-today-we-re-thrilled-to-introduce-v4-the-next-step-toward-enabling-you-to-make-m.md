@@ -4,10 +4,10 @@ date: '2024-11-19'
 description: 'Suno · 2024-11-19 · Music Generation: Today, we’re thrilled to introduce
   v4—the next step toward enabling you to make music at the speed of your ideas. v3…'
 diffusion:
-  first_in_tracked: '[[Changes/Descript/2019-12-18-makes-it-easier-to-work-with-music-at-the-top-of-a-composition|Drag
-    pinned tracks into negative time -]]'
+  first_in_tracked: '[[Changes/Descript/2022-06-02-replace-script-track|Replace script
+    track]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 1798
+  lag_days: 901
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 3119e95dd500c47e61ef70a9e2410f6bc1b46bc57725bb96358a3dc6ac7577c7
+machine_hash: 9046cf1f77a042d7a61b2a3b39e99ea37ebc634006e2245310c6b178cd33ca21
 product: suno
 product_name: Suno
 record:
@@ -99,6 +99,8 @@ type: change
 # 🚨 v4 is here!
 
 **Suno** · 2024-11-19 · [[Themes/music-generation|Music Generation]] · Launch · [Official source](https://suno.com/release-notes/v4-is-here) · from [[Releases/Suno/suno-2024-11-19-e-v4-is-here-ae78e3d9|🚨 v4 is here! 🚨]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -137,7 +139,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-12-18 · Descript · [[Changes/Descript/2019-12-18-makes-it-easier-to-work-with-music-at-the-top-of-a-composition|Drag pinned tracks into negative time -]]
+- Earliest classified record in the tracked set (unreviewed): 2022-06-02 · Descript · [[Changes/Descript/2022-06-02-replace-script-track|Replace script track]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

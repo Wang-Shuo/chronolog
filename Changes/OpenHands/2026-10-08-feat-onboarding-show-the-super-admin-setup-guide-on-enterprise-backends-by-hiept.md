@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 4ccf30607c6961ba0969477b693da460e20746b775d19c76c97f44b02d2a9976
+machine_hash: 981b65253d01ae1380318c37dec579999c1fe600c7f4c333ad3a5f2a56277580
 product: openhands
 product_name: OpenHands
 record:
@@ -59,6 +59,8 @@ type: change
 # feat(onboarding): show the Super Admin setup guide on enterprise backends
 
 **OpenHands** · 2026-10-08 · [[Themes/enterprise-admin|Enterprise and Administration]] · [Official source](https://github.com/OpenHands/OpenHands/releases/tag/v1.26.0) · from [[Releases/OpenHands/openhands-2026-10-08-v1-26-0-github-407241649-7e646875|v1.26.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -88,7 +90,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
+- Earliest classified record in the tracked set (unreviewed): 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

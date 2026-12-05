@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 3056e4f44cc5e0a41938c4c3300bc253fb0659ce3aba1f2fd7a3473d91eb2c21
+machine_hash: 4de90fbc4afea94db04e44d6be5c61ff1205553aa56978c1db26db753db5d84a
 product: cursor
 product_name: Cursor
 record:
@@ -41,9 +41,9 @@ record:
   title: Plugins, MCP servers, hooks, and skills to extend Cursor across your workflows
   type: change
 related_changes:
+- '[[Changes/Replit/2026-07-24-bring-more-slack-context-to-agent|Bring more Slack
+  context to Agent]]'
 - '[[Changes/Lovable/2026-07-27-connect-your-app-to-posthog|Connect your app to PostHog]]'
-- '[[Changes/Lovable/2026-07-27-pick-your-shopify-store-from-a-list|Pick your Shopify
-  store from a list]]'
 - '[[Changes/Open WebUI/2026-07-27-6-apps-and-integrations-changes-in-v0-11-0|6 Apps
   and Integrations changes in v0.11.0]]'
 source_release: '[[Releases/Cursor/cursor-2026-07-28-cursor-start-https-cursor-com-changelog-cursor-start-386914df|cursor-2026-07-28-cursor-start-https-cursor-com-changelog-cursor-start-386914df]]'
@@ -57,6 +57,8 @@ type: change
 # Plugins, MCP servers, hooks, and skills to extend Cursor across your workflows
 
 **Cursor** · 2026-07-28 · [[Themes/apps-integrations|Apps and Integrations]] · [Official source](https://cursor.com/changelog/cursor-start) · from [[Releases/Cursor/cursor-2026-07-28-cursor-start-https-cursor-com-changelog-cursor-start-386914df|Cursor Start]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -84,7 +86,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

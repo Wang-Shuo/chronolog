@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: c236d2cc80c6e0a9ae1e1c0d5672251409c674479a260f8a1aa04b2041003915
+machine_hash: ccd5e7c1060f862421fd4e1943d058bb80bd6bf27037beb6991a8eed343ea3fa
 product: cursor
 product_name: Cursor
 record:
@@ -46,8 +46,8 @@ record:
   title: Diff to file navigation
   type: change
 related_changes:
-- '[[Changes/Raycast/2026-04-10-raycast-notes-added-show-notes-toggle-in-menu-bar-and-escape-key-loses-focus-set|Raycast
-  Notes: Added “Show Notes Toggle in Menu Bar” and “Escape Key Loses Focus” settings]]'
+- '[[Changes/Raycast/2026-04-10-what-s-new-added-a-setting-to-the-changelog-command-to-disable-what-s-new-items|What’s
+  New : Added a setting to the Changelog command to disable “What’s new?” items…]]'
 - '[[Changes/Codex CLI/2026-04-11-2-interface-experience-changes-in-rust-v0-120-0|2
   Interface Experience changes in rust-v0.120.0]]'
 - '[[Changes/Claude Code/2026-04-13-improved-network-error-messages-connection-errors-now-show-a-retry-message-immed|Improved
@@ -63,6 +63,8 @@ type: change
 # Diff to file navigation
 
 **Cursor** · 2026-04-13 · [[Themes/interface-experience|Interface Experience]] · Launch · [Official source](https://cursor.com/changelog/3-1) · from [[Releases/Cursor/cursor-2026-04-13-3-1-https-cursor-com-changelog-3-1-27a51313|Tiled Layout and Upgraded Voice Input in the Agents Window]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -97,7 +99,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 54ff83dd248e1aff63730e9b843bd8e74a2ab7aeae20061e64524cc027b49db3
+machine_hash: 559ee6513ee917caff7d9ca00cc1a8f3c172e11376e61282f5199006f3b213e0
 product: notion
 product_name: Notion
 record:
@@ -63,6 +63,8 @@ type: change
 # Find anything with enterprise search
 
 **Notion** · 2025-05-13 · [[Themes/enterprise-admin|Enterprise and Administration]] · Launch · [Official source](https://www.notion.com/releases/2025-05-13) · from [[Releases/Notion/notion-2025-05-13-https-www-notion-com-releases-2025-05-13-2fb69023|Notion 2.51: AI Meeting Notes, Enterprise Search & more]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -76,7 +78,7 @@ type: change
 
 - [[Changes/Notion/2025-05-13-leave-the-note-taking-to-us-with-ai-meeting-notes|Leave the note-taking to us, with AI meeting notes]] · Meeting Notes
 - [[Changes/Notion/2025-05-13-chat-directly-with-the-latest-ai-models|Chat directly with the latest AI models]] · Model Support
-- [[Changes/Notion/2025-05-13-top-teams-love-notion-ai|Top teams love Notion AI]] · Collaboration
+- [[Changes/Notion/2025-05-13-top-teams-love-notion-ai|Top teams love Notion AI]] · Developer Workflow
 - [[Changes/Notion/2025-05-13-research-mode-drafts-detailed-docs-in-minutes|Research mode drafts detailed docs in minutes]] · Collaboration
 - [[Changes/Notion/2025-05-13-search-across-even-more-tools|Search across even more tools …]] · Apps and Integrations
 - [[Changes/Notion/2025-05-13-new-plans-with-all-in-one-ai-pricing|New plans with all-in-one AI pricing]] · Pricing Model
@@ -93,7 +95,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
+- Earliest classified record in the tracked set (unreviewed): 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

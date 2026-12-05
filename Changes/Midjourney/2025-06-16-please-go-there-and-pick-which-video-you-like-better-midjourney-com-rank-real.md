@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 6acae399e2c9ab29628d962ecb0d6fc93271f20198d341e5e8b619ae1c500047
+machine_hash: 85d7e0a164797a735692f757601463aa83e86548655ec02b11c309eeb2c45bc1
 product: midjourney
 product_name: Midjourney
 record:
@@ -51,6 +51,7 @@ related_changes:
   visit midjourney.com/rank-video and help us rate videos]]'
 source_release: '[[Releases/Midjourney/midjourney-2025-06-16-https-updates-midjourney-com-real-video-ranking-17b59fd1|midjourney-2025-06-16-https-updates-midjourney-com-real-video-ranking-17b59fd1]]'
 source_type: midjourney_changelog
+superseded: true
 theme: multimodal
 title: 'Please go there and pick which video you like better: midjourney.com/rank-real'
 type: change

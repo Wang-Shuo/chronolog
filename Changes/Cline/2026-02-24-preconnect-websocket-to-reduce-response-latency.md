@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 4b3d90919c90bf8e05c29285a57b089a521ee6342ec6885e16e497b115d22630
+machine_hash: e991c3882290371c5043aea288c77491f46aa4b51884838049515a7e66a4cbce
 product: cline
 product_name: Cline
 record:
@@ -56,6 +56,8 @@ type: change
 # Preconnect websocket to reduce response latency
 
 **Cline** · 2026-02-24 · [[Themes/reliability-performance|Reliability and Performance]] · [Official source](https://github.com/cline/cline/releases/tag/v3.67.0) · from [[Releases/Cline/cline-2026-02-24-v3-67-0-github-289672223-0705057f|v3.67.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -84,7 +86,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

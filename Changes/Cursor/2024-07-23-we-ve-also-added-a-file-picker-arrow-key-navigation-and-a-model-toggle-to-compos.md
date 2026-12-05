@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 12e6d847bdb1065da4520961683c6ee8cbaa675c2b8bc2b12e13498244f7d27c
+machine_hash: 8e8f0e98df5d2a1908cd92c340f84e5169fb56040ab820d76e67c5f07ed95502
 product: cursor
 product_name: Cursor
 record:
@@ -73,6 +73,8 @@ type: change
 # Cursor adds a file picker, arrow key navigation, and a model toggle to Composer
 
 **Cursor** · 2024-07-23 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://cursor.com/changelog/0-38-x) · from [[Releases/Cursor/cursor-2024-07-23-0-38-x-https-cursor-com-changelog-0-38-x-e6d087df|Copilot++ Chunked Streaming (beta), Composer improvements]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -99,7 +101,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

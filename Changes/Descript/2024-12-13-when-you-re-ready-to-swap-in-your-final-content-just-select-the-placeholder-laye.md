@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 441cecfde5cf7c801f08f325b3c406e4a19e5ad74bb6b30877126b40d18b8cb2
+machine_hash: c6a3b16542a9e08f00d45cb8bf1ee86f13681fa1f7a4e1345b1eb21fb62164a9
 product: descript
 product_name: Descript
 record:
@@ -62,6 +62,8 @@ type: change
 # When you’re ready to swap in your final content, just select the Placeholder layer…
 
 **Descript** · 2024-12-13 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://feedback.descript.com/changelog/placeholder-layers-now-in-the-elements-panel) · from [[Releases/Descript/descript-2024-12-13-675c8a4951f7332560d208f4-f792ee86|Placeholder layers now in the Elements panel]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,7 +88,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

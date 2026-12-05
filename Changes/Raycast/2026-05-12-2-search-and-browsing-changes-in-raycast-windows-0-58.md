@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 55ef1ebd9e54354d54486fabd11dbae87c442e41b0d426308ee7e7eaeec9a287
+machine_hash: c2f56100dfe4339a5fffa1a50a5674b06c12c82f48a5d755c2bfde8505535dd7
 product: raycast
 product_name: Raycast
 record:
@@ -60,6 +60,8 @@ type: change
 # 2 Search and Browsing changes in Raycast windows 0.58
 
 **Raycast** · 2026-05-12 · [[Themes/search-browsing|Search and Browsing]] · Digest · [Official source](https://www.raycast.com/changelog/windows/0-58) · from [[Releases/Raycast/raycast-2026-05-12-windows-0-58-d60d477b|Raycast windows 0.58]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -85,13 +87,13 @@ Source: https://www.raycast.com/changelog/windows/0-58
 ## Nearby in Search and Browsing
 
 - Earlier: 2026-05-09 · OpenCode · [[Changes/OpenCode/2026-05-09-core-limited-openai-deep-research-models-to-the-reasoning-level-they-actually-su|Core Limited OpenAI deep research models to the reasoning level they actually support]]
-- Later: 2026-05-12 · Raycast · [[Changes/Raycast/2026-05-12-root-search-simplified-file-browsing-ux-by-automatically-moving-into-file-search|Root Search : Simplified file browsing UX by automatically moving into File Search]]
+- Later: 2026-05-13 · Suno · [[Changes/Suno/2026-05-13-browse-your-library|Browse your library]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-05-28 · Descript · [[Changes/Descript/2020-05-28-added-ability-to-batch-delete-ignore-search-results|Added ability to batch delete/ignore search results]]
+- Earliest classified record in the tracked set (unreviewed): 2020-05-28 · Descript · [[Changes/Descript/2020-05-28-added-ability-to-batch-delete-ignore-search-results|Added ability to batch delete/ignore search results]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

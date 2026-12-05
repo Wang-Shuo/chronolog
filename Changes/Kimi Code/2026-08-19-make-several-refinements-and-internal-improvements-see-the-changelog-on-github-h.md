@@ -1,23 +1,13 @@
 ---
 card_id: kimi-code-2026-08-19-bfedee
 date: '2026-08-19'
-description: 'Kimi Code · 2026-08-19 · Apps and Integrations: Make several refinements
-  and internal improvements. See the [changelog on…'
-diffusion:
-  first_in_tracked: '[[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If
-    you have a recording with each speaker with a different microphone, or saved…]]'
-  inference: No adoption, equivalence, or causation claim.
-  lag_days: 2805
-  relation: same-theme-chronology
-  role: later-observed
-  scope: tracked-products-only
-  theme: apps-integrations
-  tracked_products_count: 45
+description: 'Kimi Code · 2026-08-19 · Other changes: Make several refinements and
+  internal improvements. See the [changelog on…'
 evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: f7643ca04c690ab325c8ddad5db183a935950ed35b7381b6e5c9f96b3b52f212
+machine_hash: 16b8154982d008bb463b1ebf868333bdf5fe57a3e5cce67bb88b22eaa14c5dd0
 product: kimi-code
 product_name: Kimi Code
 record:
@@ -40,18 +30,14 @@ record:
   slug: make-several-refinements-and-internal-improvements-see-the-changelog-on-github-h
   source_release: kimi-code-2026-08-19-0-37-2-ec97b33f
   source_type: kimi_code_changelog
-  theme: apps-integrations
+  theme: uncategorized
+  theme_resolution: semantic-boundary-review-v1
+  theme_review_reason: semantic boundary requires source-context review
   title: Make several refinements and internal improvements
   type: change
-related_changes:
-- '[[Changes/Claude Code/2026-08-19-sigterm-in-print-sdk-mode-no-longer-records-an-interrupted-turn-or-synthetic-too|SIGTERM
-  in print/SDK mode no longer records an interrupted turn or synthetic tool…]]'
-- '[[Changes/Devin/2026-08-19-new-mcp-marketplace-entry|New MCP Marketplace Entry]]'
-- '[[Changes/Devin/2026-08-19-slack-mute-moves-the-session-to-the-webapp|Slack Mute
-  Moves the Session to the Webapp]]'
 source_release: '[[Releases/Kimi Code/kimi-code-2026-08-19-0-37-2-ec97b33f|kimi-code-2026-08-19-0-37-2-ec97b33f]]'
 source_type: kimi_code_changelog
-theme: apps-integrations
+theme: uncategorized
 title: Make several refinements and internal improvements
 type: change
 ---
@@ -59,7 +45,7 @@ type: change
 <!-- chronolog:begin region="header" -->
 # Make several refinements and internal improvements
 
-**Kimi Code** · 2026-08-19 · [[Themes/apps-integrations|Apps and Integrations]] · [Official source](https://github.com/MoonshotAI/kimi-code/blob/main/docs/en/release-notes/changelog.md) · from [[Releases/Kimi Code/kimi-code-2026-08-19-0-37-2-ec97b33f|Kimi Code 0.37.2 (2026-08-19)]]
+**Kimi Code** · 2026-08-19 · Other changes · [Official source](https://github.com/MoonshotAI/kimi-code/blob/main/docs/en/release-notes/changelog.md) · from [[Releases/Kimi Code/kimi-code-2026-08-19-0-37-2-ec97b33f|Kimi Code 0.37.2 (2026-08-19)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -75,16 +61,11 @@ type: change
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Apps and Integrations
 
-- Earlier: 2026-08-19 · Devin · [[Changes/Devin/2026-08-19-slack-mute-moves-the-session-to-the-webapp|Slack Mute Moves the Session to the Webapp]]
-- Later: 2026-08-19 · Lovable · [[Changes/Lovable/2026-08-19-per-user-access-for-amazon-redshift|Per-user access for Amazon Redshift]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
-## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

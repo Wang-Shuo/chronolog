@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 3bedb37ffc98c31283d3e01447e2686f544251131990b4f40c9c8f02fca017a3
+machine_hash: 722e14830786efd26e5247625599e3492445e6ba021b2ddf597ed2d79c277c20
 product: qoder
 product_name: Qoder
 record:
@@ -56,6 +56,8 @@ type: change
 # Improved first-message and app startup performance
 
 **Qoder** · 2026-08-28 · [[Themes/reliability-performance|Reliability and Performance]] · [Official source](https://changelog.qoder.com/app#0.1.2) · from [[Releases/Qoder/qoder-2026-08-28-0-1-2-b31087bb|Qoder 0.1.2]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -82,7 +84,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: ad01fbed31084ed9999d7079a57d2fe43c67baa52b8e15917a2cdac990507635
+machine_hash: cd953e81e7b52bae30a9bbcb6fbf877c425398bbe78f550f5bc1b447315e673b
 product: ollama
 product_name: Ollama
 record:
@@ -51,6 +51,7 @@ related_changes:
   in 1.15.0]]'
 source_release: '[[Releases/Ollama/ollama-2026-06-25-v0-30-11-github-344434965-aea66c2d|ollama-2026-06-25-v0-30-11-github-344434965-aea66c2d]]'
 source_type: github_releases
+superseded: true
 theme: file-data
 title: 'docs: document max think level'
 type: change

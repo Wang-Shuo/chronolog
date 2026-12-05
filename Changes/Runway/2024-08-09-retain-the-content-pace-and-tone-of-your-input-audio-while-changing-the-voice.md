@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 5e062a940bff08413233727eb202ee6e79fc71e63e0733f71f53da852d56d481
+machine_hash: b64dea5953114912d03cc8f9b87a0e3d2893c04b70e1fac0d986731a6106c0fd
 product: runway
 product_name: Runway
 record:
@@ -59,6 +59,8 @@ type: change
 # Speech to Speech
 
 **Runway** · 2024-08-09 · [[Themes/voice|Voice and Audio]] · [Official source](https://runway.com/changelog) · from [[Releases/Runway/runway-2024-08-09-2024-08-09-speech-to-speech-54519b7e|Speech to Speech]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -81,7 +83,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

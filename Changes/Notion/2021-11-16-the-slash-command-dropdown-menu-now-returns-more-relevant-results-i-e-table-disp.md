@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: b31a45e301f268631fb938400912f3a156df9bf6c596a8e4dbbfec7660b480ad
+machine_hash: a451e7da64876478b3625856ff4c584503c677918ab0b4eda5990244af5e3542
 product: notion
 product_name: Notion
 record:
@@ -44,13 +44,12 @@ record:
   title: The slash command dropdown menu now returns more relevant results…
   type: change
 related_changes:
-- '[[Changes/Notion/2021-09-08-now-it-s-much-easier-to-download-copy-share-images-from-ios-while-you-re-on-the|Now
-  it''s much easier to download, copy & share images from iOS while you''re on the
-  go]]'
-- '[[Changes/Descript/2021-09-21-preview-our-new-clip-inspector|Preview our new clip
-  inspector]]'
+- '[[Changes/Raycast/2021-09-23-new-applications-now-appear-faster-in-the-root-search|New
+  applications now appear faster in the root search]]'
 - '[[Changes/Raycast/2021-10-13-command-1-9-shortcuts-now-work-as-expected-in-the-search-menu-items-command|Command
   + 1...9 shortcuts now work as expected in the Search Menu Items command]]'
+- '[[Changes/Raycast/2021-10-13-you-can-now-navigate-to-any-extension-in-preferences-directly-from-the-root-sear|Navigate
+  to any extension in Preferences directly from the root search using the new…]]'
 source_release: '[[Releases/Notion/notion-2021-11-16-https-www-notion-com-releases-2021-11-16-ca90b446|notion-2021-11-16-https-www-notion-com-releases-2021-11-16-ca90b446]]'
 source_type: notion_changelog
 theme: interface-experience
@@ -62,6 +61,8 @@ type: change
 # The slash command dropdown menu now returns more relevant results…
 
 **Notion** · 2021-11-16 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://www.notion.com/releases/2021-11-16) · from [[Releases/Notion/notion-2021-11-16-https-www-notion-com-releases-2021-11-16-ca90b446|Notion 2.14, now with simple tables 🏓]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -79,14 +80,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Interface Experience
 
-- Earlier: 2021-10-13 · Raycast · [[Changes/Raycast/2021-10-13-command-1-9-shortcuts-now-work-as-expected-in-the-search-menu-items-command|Command + 1...9 shortcuts now work as expected in the Search Menu Items command]]
+- Earlier: 2021-10-13 · Raycast · [[Changes/Raycast/2021-10-13-you-can-now-navigate-to-any-extension-in-preferences-directly-from-the-root-sear|Navigate to any extension in Preferences directly from the root search using the new…]]
 - Later: 2021-11-30 · Raycast · [[Changes/Raycast/2021-11-30-new-onboarding-experience|New Onboarding Experience]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

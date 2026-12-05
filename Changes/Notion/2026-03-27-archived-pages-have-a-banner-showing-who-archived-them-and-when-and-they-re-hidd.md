@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 5dcb5faefc2b24e96e7f02afd08ff5d9accdcd4576f9f00ca6816a76aa048e7f
+machine_hash: 2c2ef2fa63729c2c15eebc829aa2ec47d04c639be50eea402491942b2fbfeb45
 product: notion
 product_name: Notion
 record:
@@ -65,6 +65,8 @@ type: change
 # Archived pages have a banner showing who archived them and when, and they’re hidden…
 
 **Notion** · 2026-03-27 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://www.notion.com/releases/2026-03-27) · from [[Releases/Notion/notion-2026-03-27-https-www-notion-com-releases-2026-03-27-f7973af9|Archive outdated pages to keep your workspace fresh]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -91,7 +93,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

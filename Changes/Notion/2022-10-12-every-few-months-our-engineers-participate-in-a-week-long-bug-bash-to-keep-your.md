@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 52f330cb4c7e917002f0fc3ab5f6a13c9892f994d6781cb7b45fb7658a4c9e4e
+machine_hash: 6b75eb73fddae3885835f358193cea625323cb5b4ae64b3266a38300ebfa250c
 product: notion
 product_name: Notion
 record:
@@ -65,6 +65,8 @@ type: change
 # Every few months, our engineers participate in a week-long “bug bash” to keep…
 
 **Notion** · 2022-10-12 · [[Themes/developer-workflow|Developer Workflow]] · [Official source](https://www.notion.com/releases/2022-10-12) · from [[Releases/Notion/notion-2022-10-12-https-www-notion-com-releases-2022-10-12-e6fa59c9|Public pages that automatically expire and more]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -94,7 +96,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
+- Earliest classified record in the tracked set (unreviewed): 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

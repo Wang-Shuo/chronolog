@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 16b5990d6e3293e52d2f6ed12c979ddd14cdeac44437c1ea6fe02a753d878e01
+machine_hash: a8495d6dd7c62dc70d5bb4890cea166152b3381cc2b4d4c787a7dcbaaf9f7e57
 product: gemini
 product_name: Gemini
 record:
@@ -70,6 +70,8 @@ type: change
 # Collaborate with Bard on your content in Gmail, Docs & Drive
 
 **Gemini** · 2023-09-19 · [[Themes/model-support|Model Support]] · Launch · [Official source](https://gemini.google/us/release-notes/?hl=en) · from [[Releases/Gemini/gemini-2023-09-19-2023-09-19-09db1083|Gemini updates — 2023-09-19]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -83,7 +85,7 @@ type: change
 <!-- chronolog:begin region="context" -->
 ## Also in this release
 
-- [[Changes/Gemini/2023-09-19-bard-can-now-access-helpful-information-from-google-apps-and-services|Bard can now access helpful information from Google apps and services]] · Apps and Integrations
+- [[Changes/Gemini/2023-09-19-bard-can-now-access-helpful-information-from-google-apps-and-services|Bard can now access helpful information from Google apps and services]] · Reliability and Performance
 - [[Changes/Gemini/2023-09-19-introducing-bard-s-most-capable-model-yet|Introducing Bard’s most capable model yet]] · Model Support
 - [[Changes/Gemini/2023-09-19-build-off-of-conversations-shared-with-you|Build off of conversations shared with you]] · Collaboration
 <!-- chronolog:end -->
@@ -98,7 +100,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

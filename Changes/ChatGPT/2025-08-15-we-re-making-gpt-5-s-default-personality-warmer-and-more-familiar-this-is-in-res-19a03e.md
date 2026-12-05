@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 0c8e8533a8873e33445de707fb4080fb01a7cc50b5649d8f03267a42b8003635
+machine_hash: d909cd9be9c65de6d96080e30a4aa578c8056a78e3d375de18b56fc5f45e0a81
 product: chatgpt
 product_name: ChatGPT
 record:
@@ -75,8 +75,8 @@ record:
   title: GPT-5 Updates
   type: change
 related_changes:
-- '[[Changes/Gemini CLI/2025-08-14-28-model-support-changes-in-v0-1-21|28 Model Support
-  changes in v0.1.21]]'
+- '[[Changes/OpenHands/2025-08-13-3-model-support-changes-in-0-52-0|3 Model Support
+  changes in 0.52.0]]'
 - '[[Changes/Raycast/2025-08-14-ai-access-qwen-models-with-the-added-preset|AI : Access
   Qwen models with the added preset]]'
 - '[[Changes/AnythingLLM/2025-08-15-2-model-support-changes-in-v1-8-5|2 Model Support
@@ -92,6 +92,8 @@ type: change
 # GPT-5 Updates
 
 **ChatGPT** · 2025-08-15 · [[Themes/model-support|Model Support]] · [Official source](https://help.openai.com/en/articles/6825453-chatgpt-release-notes#gpt-5-updates) · from [[Releases/ChatGPT/chatgpt-2025-08-15-gpt-5-updates-9aaeee46|GPT-5 Updates]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -114,7 +116,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

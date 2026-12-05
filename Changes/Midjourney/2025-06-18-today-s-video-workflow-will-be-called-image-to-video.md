@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 5b4577adda866e133e892755a04421a80ff73d8786dbed606ced842e3cc1f3d8
+machine_hash: e3bfa05449f14a645205c73e4afe271e2c043b2b23c7a28438396ecc02413393
 product: midjourney
 product_name: Midjourney
 record:
@@ -46,11 +46,11 @@ record:
   title: Today’s Video workflow will be called “Image-to-Video”
   type: change
 related_changes:
-- '[[Changes/Descript/2025-04-29-announcing-descript-season-9-which-is-all-about-avatars-https-www-descript-com-a|Announcing
-  Descript Season 9, which is all about…]]'
 - '[[Changes/Descript/2025-04-29-the-process-is-simple-write-your-script-select-an-avatar-from-our-gallery-or-cre|The
   process is simple]]'
 - '[[Changes/Descript/2025-05-20-avatar-update|Avatar update]]'
+- '[[Changes/Manus/2025-06-09-manus-isn-t-just-where-you-generate-videos-it-s-where-you-craft-cinematic-experi|Manus
+  isn''t just where you generate videos — it''s where you craft cinematic experiences]]'
 source_release: '[[Releases/Midjourney/midjourney-2025-06-18-https-updates-midjourney-com-introducing-our-v1-video-model-3b25dd23|midjourney-2025-06-18-https-updates-midjourney-com-introducing-our-v1-video-model-3b25dd23]]'
 source_type: midjourney_changelog
 theme: video-generation
@@ -62,6 +62,8 @@ type: change
 # Today’s Video workflow will be called “Image-to-Video”
 
 **Midjourney** · 2025-06-18 · [[Themes/video-generation|Video Generation]] · Launch · [Official source](https://updates.midjourney.com/introducing-our-v1-video-model/) · from [[Releases/Midjourney/midjourney-2025-06-18-https-updates-midjourney-com-introducing-our-v1-video-model-3b25dd23|Introducing Our V1 Video Model]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -84,14 +86,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Video Generation
 
-- Earlier: 2025-05-20 · Descript · [[Changes/Descript/2025-05-20-avatar-update|Avatar update]]
+- Earlier: 2025-06-09 · Manus · [[Changes/Manus/2025-06-09-manus-isn-t-just-where-you-generate-videos-it-s-where-you-craft-cinematic-experi|Manus isn't just where you generate videos — it's where you craft cinematic experiences]]
 - Later: 2025-07-25 · Midjourney · [[Changes/Midjourney/2025-07-25-you-can-now-create-looping-videos-2-you-can-now-make-videos-with-a-specific-star|Create looping videos 2) You can now make videos with a specific start and end…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-10-21 · Descript · [[Changes/Descript/2020-10-21-descript-now-supports-additional-video-editing-features-to-help-you-create-profe|Descript now supports additional video editing features to help you create…]]
+- Earliest classified record in the tracked set (unreviewed): 2020-10-21 · Descript · [[Changes/Descript/2020-10-21-descript-now-supports-additional-video-editing-features-to-help-you-create-profe|Descript now supports additional video editing features to help you create…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

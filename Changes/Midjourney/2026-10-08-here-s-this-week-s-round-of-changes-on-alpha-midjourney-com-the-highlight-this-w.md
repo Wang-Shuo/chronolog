@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 253adf5d668617d4fc066914680a6d76d93a899849e8ec6ebd1c7a5bc059e850
+machine_hash: 95795f7b17648cc545270c939593bb188e579d586ca84e2728dc828478d55c4b
 product: midjourney
 product_name: Midjourney
 record:
@@ -49,7 +49,8 @@ record:
   title: here's this week's round of changes on alpha.midjourney.com
   type: change
 related_changes:
-- '[[Changes/Devin/2026-10-07-microsoft-teams|Microsoft Teams]]'
+- '[[Changes/Codex CLI/2026-10-07-2-collaboration-changes-in-rust-v0-161-0|2 Collaboration
+  changes in rust-v0.161.0]]'
 - '[[Changes/Codex CLI/2026-10-08-2-collaboration-changes-in-rust-v0-162-0|2 Collaboration
   changes in rust-v0.162.0]]'
 - '[[Changes/Midjourney/2026-10-08-shared-folders|SHARED FOLDERS]]'
@@ -64,6 +65,8 @@ type: change
 # here's this week's round of changes on alpha.midjourney.com
 
 **Midjourney** · 2026-10-08 · [[Themes/collaboration|Collaboration]] · [Official source](https://updates.midjourney.com/alpha-changelog-10-7-26/) · from [[Releases/Midjourney/midjourney-2026-10-08-https-updates-midjourney-com-alpha-changelog-10-7-26-cf436888|Alpha Changelog - 10/7/26]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -78,7 +81,7 @@ type: change
 - [[Changes/Midjourney/2026-10-08-shared-folders|SHARED FOLDERS]] · Collaboration
 - [[Changes/Midjourney/2026-10-08-thinking-mode|THINKING MODE]] · Editor Experience
 - [[Changes/Midjourney/2026-10-08-prompt-bar-video|PROMPT BAR & VIDEO]] · Video Generation
-- [[Changes/Midjourney/2026-10-08-polish-bugs|POLISH & BUGS]] · Pricing Model
+- [[Changes/Midjourney/2026-10-08-polish-bugs|POLISH & BUGS]] · Interface Experience
 - [[Changes/Midjourney/2026-10-08-organization-improvements|ORGANIZATION IMPROVEMENTS]] · Memory and Personalization
 <!-- chronolog:end -->
 
@@ -92,7 +95,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
+- Earliest classified record in the tracked set (unreviewed): 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

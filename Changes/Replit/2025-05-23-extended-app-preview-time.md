@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 3b398a0515de9f0baacefba9bf3f16f0ec02f537dff6896becc4b707fad6cac5
+machine_hash: 1b28dc855bd4008ea2c0000d78cef3e6d45312b0e50ddc569b647024f437cf62
 product: replit
 product_name: Replit
 record:
@@ -47,7 +47,7 @@ record:
   title: Extended app preview time
   type: change
 related_changes:
-- '[[Changes/Descript/2025-05-20-drive-invite-links|Drive invite links]]'
+- '[[Changes/ElevenLabs/2025-05-19-voices|Voices]]'
 - '[[Changes/Cline/2025-05-22-add-support-for-global-workflows-allowing-workflows-to-be-shared-across-workspac|Add
   support for global workflows, allowing workflows to be shared across workspaces…]]'
 - '[[Changes/Replit/2025-05-23-team-member-app-transfers|Team member app transfers]]'
@@ -62,6 +62,8 @@ type: change
 # Extended app preview time
 
 **Replit** · 2025-05-23 · [[Themes/collaboration|Collaboration]] · Launch · [Official source](https://docs.replit.com/updates/2025/05/23/changelog) · from [[Releases/Replit/replit-2025-05-23-2025-05-23-071101e9|Replit updates — 2025-05-23]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -91,7 +93,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
+- Earliest classified record in the tracked set (unreviewed): 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

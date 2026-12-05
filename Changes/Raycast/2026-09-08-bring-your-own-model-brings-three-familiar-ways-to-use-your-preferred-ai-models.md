@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: b203a67e0479f42b03621d5f56be940a7929f757b19cb9ea3ab61e5edc645ac5
+machine_hash: 0a07d582c34b8d91e8b8bf90c48bdb3939cb3e69f28798dbb5eec31b8456f947
 product: raycast
 product_name: Raycast
 record:
@@ -74,6 +74,8 @@ type: change
 # Bring Your Own Model brings three familiar ways to use your preferred AI models back…
 
 **Raycast** · 2026-09-08 · [[Themes/model-support|Model Support]] · [Official source](https://www.raycast.com/changelog/macos/2-2) · from [[Releases/Raycast/raycast-2026-09-08-macos-2-2-d2755462|Raycast macos 2.2]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -90,7 +92,7 @@ type: change
 - [[Changes/Raycast/2026-09-08-ai-added-support-openai-compatible-custom-providers-local-models-via-ollama-and-872926|AI : Added support OpenAI-compatible custom providers, local models via Ollama…]] · Model Support
 - [[Changes/Raycast/2026-09-08-window-management-added-create-layout-from-current-windows-command-allowing-for|Window Management : Added Create Layout From Current Windows command allowing…]] · Editor Experience
 - [[Changes/Raycast/2026-09-08-window-management-apps-launched-by-a-custom-layout-can-now-be-given-command-line-f3e19b|Window Management : Apps launched by a custom layout can now be given command-line…]] · Apps and Integrations
-- [[Changes/Raycast/2026-09-08-root-search-apps-sharing-a-name-are-now-disambiguated-in-search-and-app-pickers|Root Search : Apps sharing a name are now disambiguated in search and app pickers]] · Collaboration
+- [[Changes/Raycast/2026-09-08-root-search-apps-sharing-a-name-are-now-disambiguated-in-search-and-app-pickers|Root Search : Apps sharing a name are now disambiguated in search and app pickers]] · Interface Experience
 - [[Changes/Raycast/2026-09-08-7-other-changes-in-raycast-macos-2-2|7 other changes in Raycast macos 2.2]] · Other changes
 <!-- chronolog:end -->
 
@@ -104,7 +106,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

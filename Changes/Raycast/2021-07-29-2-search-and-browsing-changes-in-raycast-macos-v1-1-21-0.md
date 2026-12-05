@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: a0341fb54c1f6e68dcaa8cffc3d68dac7123384fcf3f50dc3e006c18bb5ea3d7
+machine_hash: 280b6e13015efa4b160eeb2f0b2c37c316e205881b21f0b61200457f3059ab6d
 product: raycast
 product_name: Raycast
 record:
@@ -45,10 +45,10 @@ record:
   title: 2 Search and Browsing changes in Raycast macos-v1 1.21.0
   type: change
 related_changes:
+- '[[Changes/Raycast/2020-12-22-file-search-calendar-events-contacts-card-data-and-contact-groups-are-not-displa|File
+  Search : Calendar events, contacts card data and contact groups are not…]]'
 - '[[Changes/Descript/2021-01-27-we-ve-updated-public-project-links-to-not-be-indexed-by-search-engines-anymore-t|Public
   projects are no longer indexable by search engines]]'
-- '[[Changes/Raycast/2021-04-13-root-search-apps-that-do-not-have-a-bundle-identifier-are-now-listed-in-search-r|Root
-  Search : Apps that do not have a "bundle identifier" are now listed in search results]]'
 - '[[Changes/Raycast/2021-06-16-file-search-results-are-more-accurate-and-relevant-we-also-suppress-results-from|File
   search: Results are more accurate and relevant]]'
 source_release: '[[Releases/Raycast/raycast-2021-07-29-macos-v1-1-21-0-244b3d16|raycast-2021-07-29-macos-v1-1-21-0-244b3d16]]'
@@ -62,6 +62,8 @@ type: change
 # 2 Search and Browsing changes in Raycast macos-v1 1.21.0
 
 **Raycast** · 2021-07-29 · [[Themes/search-browsing|Search and Browsing]] · Digest · [Official source](https://www.raycast.com/changelog/macos-v1/1-21-0) · from [[Releases/Raycast/raycast-2021-07-29-macos-v1-1-21-0-244b3d16|Raycast macos-v1 1.21.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -79,7 +81,7 @@ Source: https://www.raycast.com/changelog/macos-v1/1-21-0
 
 - [[Changes/Raycast/2021-07-29-add-a-new-icon-for-the-dynamic-open-in-browser-command|Add a new icon for the dynamic Open in Browser command]] · Developer Workflow
 - [[Changes/Raycast/2021-07-29-2-interface-experience-changes-in-raycast-macos-v1-1-21-0|2 Interface Experience changes in Raycast macos-v1 1.21.0]] · Interface Experience
-- [[Changes/Raycast/2021-07-29-root-search-add-support-for-detecting-apps-or-preferences-via-symlinked-folders|Root Search : Add support for detecting apps or preferences via symlinked folders]] · Apps and Integrations
+- [[Changes/Raycast/2021-07-29-root-search-add-support-for-detecting-apps-or-preferences-via-symlinked-folders|Root Search : Add support for detecting apps or preferences via symlinked folders]] · Interface Experience
 - [[Changes/Raycast/2021-07-29-improve-cold-start-performance-enhance-in-app-updates|Improve cold start performance, enhance in-app updates]] · Reliability and Performance
 - [[Changes/Raycast/2021-07-29-4-other-changes-in-raycast-macos-v1-1-21-0|4 other changes in Raycast macos-v1 1.21.0]] · Other changes
 <!-- chronolog:end -->
@@ -88,13 +90,13 @@ Source: https://www.raycast.com/changelog/macos-v1/1-21-0
 ## Nearby in Search and Browsing
 
 - Earlier: 2021-06-16 · Raycast · [[Changes/Raycast/2021-06-16-file-search-results-are-more-accurate-and-relevant-we-also-suppress-results-from|File search: Results are more accurate and relevant]]
-- Later: 2022-04-20 · Raycast · [[Changes/Raycast/2022-04-20-search-screenshots|Search Screenshots]]
+- Later: 2021-09-21 · Notion · [[Changes/Notion/2021-09-21-find-your-notion-pages-in-search-on-iphone-ipad|Find your Notion pages in Search on iPhone & iPad]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-05-28 · Descript · [[Changes/Descript/2020-05-28-added-ability-to-batch-delete-ignore-search-results|Added ability to batch delete/ignore search results]]
+- Earliest classified record in the tracked set (unreviewed): 2020-05-28 · Descript · [[Changes/Descript/2020-05-28-added-ability-to-batch-delete-ignore-search-results|Added ability to batch delete/ignore search results]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

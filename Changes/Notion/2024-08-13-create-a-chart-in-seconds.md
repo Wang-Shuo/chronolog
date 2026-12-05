@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 87729e70509969b7dd0f9c6c8bb0e75953daab29d9d60d450a822b73ca75bb74
+machine_hash: 1239aeb851577d9b97c6a994ea48fc43153d34b3291ee6f836a198a564f2f110
 product: notion
 product_name: Notion
 record:
@@ -62,6 +62,8 @@ type: change
 # Create a chart in seconds
 
 **Notion** · 2024-08-13 · [[Themes/collaboration|Collaboration]] · Launch · [Official source](https://www.notion.com/releases/2024-08-13) · from [[Releases/Notion/notion-2024-08-13-https-www-notion-com-releases-2024-08-13-e8eedd4f|Notion 2.44: Introducing charts + a sneak peek at forms]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,7 +89,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
+- Earliest classified record in the tracked set (unreviewed): 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

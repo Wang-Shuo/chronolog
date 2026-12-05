@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 9121657d84bbd5dcd44340bee7357d162b3fee7edda8bde53409228d3d304f7a
+machine_hash: d0a852a8cfbd8ef6f4080b022de931dcb38e327d1de70203c1057f914fafce2a
 product: ollama
 product_name: Ollama
 record:
@@ -61,6 +61,8 @@ type: change
 # [MegaDolphin](https://ollama.ai/library/megadolphin): A new 120B version…
 
 **Ollama** · 2024-01-11 · [[Themes/model-support|Model Support]] · [Official source](https://github.com/ollama/ollama/releases/tag/v0.1.20) · from [[Releases/Ollama/ollama-2024-01-11-v0-1-20-github-136605841-de355eec|v0.1.20]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,7 +88,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

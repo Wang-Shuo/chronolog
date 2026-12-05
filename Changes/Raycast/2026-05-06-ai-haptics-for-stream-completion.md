@@ -15,7 +15,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 6827b0dd9cc568236c67e78097f2b1313373a9e672c1d0759e77fa03751be30e
+machine_hash: 0886b06d566c17ac05b4393d2a156d46769df2b305ac43fd9ad8cf5b7b6cf035
 product: raycast
 product_name: Raycast
 record:
@@ -55,6 +55,8 @@ type: change
 # AI: Haptics for stream completion
 
 **Raycast** · 2026-05-06 · [[Themes/editor-experience|Editor Experience]] · [Official source](https://www.raycast.com/changelog/ios/1-2-12) · from [[Releases/Raycast/raycast-2026-05-06-ios-1-2-12-141d71fd|Raycast ios 1.2.12]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -79,7 +81,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

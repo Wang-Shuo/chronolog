@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 70d19819e100bbbec130fb9046231ca9da9314da1d12a427159aa36d8678209a
+machine_hash: 4a4eba12ebdf5e61d9294ce1e8b60ae1c84c7b41250cb33faf38a7137a1a0b5f
 product: elevenlabs
 product_name: ElevenLabs
 record:
@@ -67,6 +67,8 @@ type: change
 # Knowledge Base
 
 **ElevenLabs** · 2026-01-26 · [[Themes/file-data|Files and Data]] · Launch · [Official source](https://elevenlabs.io/docs/changelog/2026/1/26) · from [[Releases/ElevenLabs/elevenlabs-2026-01-26-2026-01-26-f7dcd336|ElevenLabs updates — 2026-01-26]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,7 +89,6 @@ type: change
 - [[Changes/ElevenLabs/2026-01-26-music|Music]] · Voice and Audio
 - [[Changes/ElevenLabs/2026-01-26-elevencreative-studio|ElevenCreative Studio]] · Model Support
 - [[Changes/ElevenLabs/2026-01-26-new-schemas|New Schemas]] · Agent Mode
-- [[Changes/ElevenLabs/2026-01-26-sdk-releases|SDK Releases]] · Apps and Integrations
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
@@ -100,7 +101,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-in-document-export-there-s-a-field-where-the-user-can-add-the-number-of-seconds|Timecode offset]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-in-document-export-there-s-a-field-where-the-user-can-add-the-number-of-seconds|Timecode offset]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

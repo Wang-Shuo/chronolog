@@ -1,23 +1,22 @@
 ---
 card_id: suno-2026-07-09-683358
 date: '2026-07-09'
-description: 'Suno · 2026-07-09 · Music Generation: Autosave : Your lyrics save automatically
+description: 'Suno · 2026-07-09 · Editor Experience: Autosave : Your lyrics save automatically
   as you write'
 diffusion:
-  first_in_tracked: '[[Changes/Descript/2019-12-18-makes-it-easier-to-work-with-music-at-the-top-of-a-composition|Drag
-    pinned tracks into negative time -]]'
+  first_in_tracked: '[[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 2395
+  lag_days: 2797
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
-  theme: music-generation
+  theme: editor-experience
   tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 1b1dd50f0373d397d15c8d3dc9879c28821477e498806cddc2854461ecabbaea
+machine_hash: 993acd1cb70f00aa5e8d5781491cf4c18e2ed8e36c33c0445e0c395ea2810e33
 product: suno
 product_name: Suno
 record:
@@ -37,21 +36,26 @@ record:
   slug: nothing-gets-lost
   source_release: suno-2026-07-09-e-lyrics-improvements-on-web-46f49770
   source_type: suno_changelog
-  theme: music-generation
-  theme_matches: []
-  theme_resolution: manual-semantic-rule-v2
+  theme: editor-experience
+  theme_resolution: evidence-bound-semantic-review-v1
+  theme_review:
+    rationale: Autosave preserves authored lyrics; it does not generate music.
+    reviewed_on: '2026-11-10'
+    reviewer: Codex · archived-evidence semantic review
+    source_sha256: a88ba6ff7fbc9869e67ee40d10475f02d983185bc0b39fcae8aeb8559f60663a
+    theme: editor-experience
   title: Nothing gets lost
   type: change
 related_changes:
-- '[[Changes/Runway/2026-06-29-generate-up-to-120-seconds-of-dynamic-speech-sound-design-and-music-with-simple|Seed
-  Audio 1.0]]'
-- '[[Changes/OpenClaw/2026-06-30-background-image-video-and-music-results-now-return-to-the-chat-that-requested-t|Background
-  image, video, and music results now return to the chat that requested…]]'
-- '[[Changes/Suno/2026-07-07-answer-4-questions-about-your-team-and-suno-creates-a-song-made-just-for-them|Answer
-  4 questions about your team and Suno creates a song made just for them]]'
+- '[[Changes/Lovable/2026-07-09-improved-image-gallery-in-the-files-tab|Improved image
+  gallery in the Files tab]]'
+- '[[Changes/Raycast/2026-07-09-ai-chat-reorder-and-edit-queued-messages-before-they-re-sent|AI
+  Chat : Reorder and edit queued messages before they''re sent]]'
+- '[[Changes/Raycast/2026-07-09-ai-chat-reorder-and-edit-queued-messages-before-they-re-sent-675bba|AI
+  Chat : Reorder and edit queued messages before they''re sent]]'
 source_release: '[[Releases/Suno/suno-2026-07-09-e-lyrics-improvements-on-web-46f49770|suno-2026-07-09-e-lyrics-improvements-on-web-46f49770]]'
 source_type: suno_changelog
-theme: music-generation
+theme: editor-experience
 title: Nothing gets lost
 type: change
 ---
@@ -59,7 +63,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # Nothing gets lost
 
-**Suno** · 2026-07-09 · [[Themes/music-generation|Music Generation]] · Launch · [Official source](https://suno.com/release-notes/lyrics-improvements-on-web) · from [[Releases/Suno/suno-2026-07-09-e-lyrics-improvements-on-web-46f49770|Lyrics improvements on Web]]
+**Suno** · 2026-07-09 · [[Themes/editor-experience|Editor Experience]] · Launch · [Official source](https://suno.com/release-notes/lyrics-improvements-on-web) · from [[Releases/Suno/suno-2026-07-09-e-lyrics-improvements-on-web-46f49770|Lyrics improvements on Web]]
+
+Theme classification reviewed: 2026-11-10 · Codex · archived-evidence semantic review. This is not a capability launch-date review.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -77,16 +83,16 @@ type: change
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Music Generation
+## Nearby in Editor Experience
 
-- Earlier: 2026-07-07 · Suno · [[Changes/Suno/2026-07-07-answer-4-questions-about-your-team-and-suno-creates-a-song-made-just-for-them|Answer 4 questions about your team and Suno creates a song made just for them]]
-- Later: 2026-07-15 · Suno · [[Changes/Suno/2026-07-15-record-using-your-voice-or-type-in-your-song-lyrics-using-your-keyboard|Record using your voice or type in your song lyrics using your keyboard]]
+- Earlier: 2026-07-09 · Raycast · [[Changes/Raycast/2026-07-09-ai-chat-reorder-and-edit-queued-messages-before-they-re-sent-675bba|AI Chat : Reorder and edit queued messages before they're sent]]
+- Later: 2026-07-10 · Claude Code · [[Changes/Claude Code/2026-07-10-added-a-doctor-check-that-proposes-trimming-checked-in-claude-md-files-by-cuttin|Added a /doctor check that proposes trimming checked-in CLAUDE.md files…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-12-18 · Descript · [[Changes/Descript/2019-12-18-makes-it-easier-to-work-with-music-at-the-top-of-a-composition|Drag pinned tracks into negative time -]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

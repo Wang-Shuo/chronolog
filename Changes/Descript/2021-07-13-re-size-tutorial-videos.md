@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: b0b04699be9f2e38fd678f2b63387ea93b4a04d5919e025020d5d28f416beac7
+machine_hash: e4810ed08a0d8be4344187402f7b6840f42b909d22a01b774198e6ba0fcb9cb9
 product: descript
 product_name: Descript
 record:
@@ -61,6 +61,8 @@ type: change
 # Re-size Tutorial Videos
 
 **Descript** · 2021-07-13 · [[Themes/interface-experience|Interface Experience]] · Launch · [Official source](https://feedback.descript.com/changelog/version-18-release) · from [[Releases/Descript/descript-2021-07-13-6390c9b44a4a0d64fa56442c-f4a52cf2|Version 18 Release]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -85,7 +87,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

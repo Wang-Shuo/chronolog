@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: c55116686cdeabbe5ad7da6c08a12cc9fd58dc7f1c924d5cc38e290146afe905
+machine_hash: aa9c88bce8af52d51387708c483d5c48ca526d135ca726ed6da6de162eccd8d2
 product: claude
 product_name: Claude
 record:
@@ -48,12 +48,12 @@ record:
   title: Claude now works with more security and compliance tools
   type: change
 related_changes:
+- '[[Changes/Codex CLI/2026-05-20-5-safety-and-privacy-changes-in-rust-v0-132-0|5
+  Safety and Privacy changes in rust-v0.132.0]]'
 - '[[Changes/GitHub Copilot CLI/2026-05-20-add-security-review-slash-command-to-review-code-changes-for-security-vulnerabil|Add
   /security-review slash command to review code changes for security…]]'
 - '[[Changes/OpenCode/2026-05-20-core-invalid-opencode-permission-json-no-longer-crashes-startup|Core
   Invalid OPENCODE_PERMISSION JSON no longer crashes startup]]'
-- '[[Changes/Raycast/2026-05-20-permissions-fixed-an-issue-where-raycast-would-not-open-system-settings-when-req|Permissions:
-  Fixed an issue where Raycast would not open System Settings…]]'
 source_release: '[[Releases/Claude/claude-2026-05-21-2026-05-21-42edfd96|claude-2026-05-21-2026-05-21-42edfd96]]'
 source_type: claude_changelog
 theme: safety-privacy
@@ -65,6 +65,8 @@ type: change
 # Claude now works with more security and compliance tools
 
 **Claude** · 2026-05-21 · [[Themes/safety-privacy|Safety and Privacy]] · Launch · [Official source](https://support.claude.com/en/articles/12138966-release-notes#h_1dae2a0c65) · from [[Releases/Claude/claude-2026-05-21-2026-05-21-42edfd96|Claude updates — 2026-05-21]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -80,14 +82,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Safety and Privacy
 
-- Earlier: 2026-05-20 · Raycast · [[Changes/Raycast/2026-05-20-permissions-fixed-an-issue-where-raycast-would-not-open-system-settings-when-req|Permissions: Fixed an issue where Raycast would not open System Settings…]]
+- Earlier: 2026-05-20 · OpenCode · [[Changes/OpenCode/2026-05-20-core-invalid-opencode-permission-json-no-longer-crashes-startup|Core Invalid OPENCODE_PERMISSION JSON no longer crashes startup]]
 - Later: 2026-05-21 · Codex CLI · [[Changes/Codex CLI/2026-05-21-17-safety-and-privacy-changes-in-rust-v0-133-0|17 Safety and Privacy changes in rust-v0.133.0]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

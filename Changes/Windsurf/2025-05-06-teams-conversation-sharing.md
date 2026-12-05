@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: ef20286cf52df42d4edeaefd2083ed368890070739b2de04fcedac4cf7c1c826
+machine_hash: 5abda391cea8cdb19c3a958a09f7ffb4d0e64d506bd911e7dcf5a52daa71a778
 product: windsurf
 product_name: Windsurf
 record:
@@ -43,8 +43,10 @@ record:
   title: 'Teams: Conversation Sharing'
   type: change
 related_changes:
-- '[[Changes/Windsurf/2025-05-06-teams-analytics|Teams Analytics]]'
-- '[[Changes/Windsurf/2025-05-06-teams-windsurf-reviews|Teams: Windsurf Reviews]]'
+- "[[Changes/Open WebUI/2025-05-06-notes-feature-access-fixed-for-non-admins-fixed-an-issue-preventing-non-admin-us|\U0001F4DD
+  Notes Feature Access Fixed for Non-Admins]]"
+- '[[Changes/Recraft/2025-05-06-step-3-reuse-and-share-styles|Step 3: Reuse and share
+  styles]]'
 - '[[Changes/Windsurf/2025-05-06-teams-features|Teams Features]]'
 source_release: '[[Releases/Windsurf/windsurf-2025-05-06-v1-8-0-8970184c|windsurf-2025-05-06-v1-8-0-8970184c]]'
 source_type: windsurf_changelog
@@ -57,6 +59,8 @@ type: change
 # Teams: Conversation Sharing
 
 **Windsurf** · 2025-05-06 · [[Themes/collaboration|Collaboration]] · Launch · [Official source](https://docs.devin.ai/desktop/changelog#v1-8-0) · from [[Releases/Windsurf/windsurf-2025-05-06-v1-8-0-8970184c|v1.8.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -70,10 +74,10 @@ type: change
 <!-- chronolog:begin region="context" -->
 ## Also in this release
 
-- [[Changes/Windsurf/2025-05-06-teams-knowledge|Teams: Knowledge]] · Collaboration
-- [[Changes/Windsurf/2025-05-06-teams-deploys|Teams Deploys]] · Collaboration
-- [[Changes/Windsurf/2025-05-06-teams-analytics|Teams Analytics]] · Collaboration
-- [[Changes/Windsurf/2025-05-06-teams-windsurf-reviews|Teams: Windsurf Reviews]] · Collaboration
+- [[Changes/Windsurf/2025-05-06-teams-knowledge|Teams: Knowledge]] · Enterprise and Administration
+- [[Changes/Windsurf/2025-05-06-teams-deploys|Teams Deploys]] · Enterprise and Administration
+- [[Changes/Windsurf/2025-05-06-teams-analytics|Teams Analytics]] · Model Support
+- [[Changes/Windsurf/2025-05-06-teams-windsurf-reviews|Teams: Windsurf Reviews]] · Apps and Integrations
 - [[Changes/Windsurf/2025-05-06-teams-features|Teams Features]] · Collaboration
 <!-- chronolog:end -->
 
@@ -81,13 +85,13 @@ type: change
 ## Nearby in Collaboration
 
 - Earlier: 2025-05-06 · Recraft · [[Changes/Recraft/2025-05-06-step-3-reuse-and-share-styles|Step 3: Reuse and share styles]]
-- Later: 2025-05-07 · Midjourney · [[Changes/Midjourney/2025-05-07-we-re-preparing-to-do-a-new-community-idea-ranking-activity-later-this-week-befo|Share your ideas!]]
+- Later: 2025-05-09 · Descript · [[Changes/Descript/2025-05-09-this-patch-addresses-more-issues-related-to-project-collaboration-and-viewing-pr|This patch addresses more issues related to project collaboration and viewing projects]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
+- Earliest classified record in the tracked set (unreviewed): 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

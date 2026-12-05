@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 31a48bc0d5e6136a025e2ba2a36c4a3049ad0d5d18ebe50fa197d8d0659c8f1d
+machine_hash: 35a39f0139d5156bf194af47e8926ececed062c03709e2f17fbad7da3d537178
 product: notion
 product_name: Notion
 record:
@@ -83,6 +83,8 @@ type: change
 # But wait, there’s more
 
 **Notion** · 2026-04-14 · [[Themes/meeting-notes|Meeting Notes]] · Launch · [Official source](https://www.notion.com/releases/2026-04-14) · from [[Releases/Notion/notion-2026-04-14-https-www-notion-com-releases-2026-04-14-ea5c0ba5|Notion 3.4, part 2]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -123,7 +125,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2021-06-29 · Notion · [[Changes/Notion/2021-06-29-embed-sketch-designs-excalidraw-drawings-framer-prototypes|Embed Sketch designs, Excalidraw drawings & Framer prototypes]]
+- Earliest classified record in the tracked set (unreviewed): 2021-06-29 · Notion · [[Changes/Notion/2021-06-29-embed-sketch-designs-excalidraw-drawings-framer-prototypes|Embed Sketch designs, Excalidraw drawings & Framer prototypes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

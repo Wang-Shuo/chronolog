@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: a7b14fa449d4793d72800a3759a810bb4eef9bf423b2b8fd10b5e31008521414
+machine_hash: 7043094dca1018271b9ef13809ba9de93fbac2f36ef49089cbd306cd93dc2b66
 product: notion
 product_name: Notion
 record:
@@ -79,6 +79,8 @@ type: change
 # GPT-5.4 is now in Notion
 
 **Notion** · 2026-03-06 · [[Themes/model-support|Model Support]] · Launch · [Official source](https://www.notion.com/releases/2026-03-06) · from [[Releases/Notion/notion-2026-03-06-https-www-notion-com-releases-2026-03-06-2f3e7465|GPT-5.4 is now in Notion]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -101,7 +103,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

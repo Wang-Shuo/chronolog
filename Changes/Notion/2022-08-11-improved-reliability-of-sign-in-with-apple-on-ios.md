@@ -1,24 +1,23 @@
 ---
 card_id: notion-2022-08-11-2042b1
 date: '2022-08-11'
-description: 'Notion · 2022-08-11 · Account and Access: Improved reliability of Sign
-  in with Apple on iOS'
+description: 'Notion · 2022-08-11 · Reliability and Performance: Improved reliability
+  of Sign in with Apple on iOS'
 diffusion:
-  first_in_tracked: "[[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign
-    into Notion with your Apple ID \U0001F5DD️ The perfect combination of speedy and
-    secure]]"
+  first_in_tracked: '[[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening
+    Projects is now much faster]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 744
+  lag_days: 1361
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
-  theme: account-access
+  theme: reliability-performance
   tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 00870aaa42910c3cd38fe5dd0301a9c52df124e6a7eb99b509fac4bcbbab19b1
+machine_hash: 6d857f9712cc0290ea72612b153faa9a486a23481d5f82ee94f8975478d1b6fc
 product: notion
 product_name: Notion
 record:
@@ -38,18 +37,19 @@ record:
   slug: improved-reliability-of-sign-in-with-apple-on-ios
   source_release: notion-2022-08-11-https-www-notion-com-releases-2022-08-11-ccc8ec72
   source_type: notion_changelog
-  theme: account-access
+  theme: reliability-performance
+  theme_resolution: semantic-boundary-review-v1
   title: Improved reliability of Sign in with Apple on iOS
   type: change
 related_changes:
-- '[[Changes/Descript/2021-03-08-descript-now-supports-google-sign-in|Google Auth]]'
-- '[[Changes/Raycast/2021-08-25-improve-on-login-start-performance|Improve on-login
-  start performance]]'
-- '[[Changes/Notion/2022-06-29-synced-databases-now-in-open-beta|Synced Databases,
-  now in open beta]]'
+- '[[Changes/Notion/2022-04-14-large-databases-load-2-5-faster|Large databases load
+  2.5× faster]]'
+- '[[Changes/Raycast/2022-05-04-raycast-for-teams-beta|Raycast for Teams (Beta)]]'
+- '[[Changes/Raycast/2022-06-29-you-can-now-opt-in-to-create-a-quicklink-even-faster-as-we-automatically-fill-th|Opt-in
+  to create a Quicklink even faster as we automatically fill the form based…]]'
 source_release: '[[Releases/Notion/notion-2022-08-11-https-www-notion-com-releases-2022-08-11-ccc8ec72|notion-2022-08-11-https-www-notion-com-releases-2022-08-11-ccc8ec72]]'
 source_type: notion_changelog
-theme: account-access
+theme: reliability-performance
 title: Improved reliability of Sign in with Apple on iOS
 type: change
 ---
@@ -57,7 +57,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # Improved reliability of Sign in with Apple on iOS
 
-**Notion** · 2022-08-11 · [[Themes/account-access|Account and Access]] · [Official source](https://www.notion.com/releases/2022-08-11) · from [[Releases/Notion/notion-2022-08-11-https-www-notion-com-releases-2022-08-11-ccc8ec72|Comment reactions, progress bars & more]]
+**Notion** · 2022-08-11 · [[Themes/reliability-performance|Reliability and Performance]] · [Official source](https://www.notion.com/releases/2022-08-11) · from [[Releases/Notion/notion-2022-08-11-https-www-notion-com-releases-2022-08-11-ccc8ec72|Comment reactions, progress bars & more]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -80,16 +82,16 @@ type: change
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Account and Access
+## Nearby in Reliability and Performance
 
-- Earlier: 2022-06-29 · Notion · [[Changes/Notion/2022-06-29-synced-databases-now-in-open-beta|Synced Databases, now in open beta]]
-- Later: 2023-03-30 · Cursor · [[Changes/Cursor/2023-03-30-ai-now-requires-login|AI now requires login]]
+- Earlier: 2022-06-29 · Raycast · [[Changes/Raycast/2022-06-29-you-can-now-opt-in-to-create-a-quicklink-even-faster-as-we-automatically-fill-th|Opt-in to create a Quicklink even faster as we automatically fill the form based…]]
+- Later: 2022-09-28 · Raycast · [[Changes/Raycast/2022-09-28-improved-calculator|Improved Calculator]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

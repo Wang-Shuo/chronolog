@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: policy
-machine_hash: f34f329cd93636047d22f63957428c52aeb7f60fcdca8816ae1695fc63d92592
+machine_hash: d2e25f41d39536981146126cd31ebc71701dd45c11a01f3ff0a0e0b7ac3d98ef
 product: windsurf
 product_name: Windsurf
 record:
@@ -61,6 +61,8 @@ type: change
 # Quota Billing
 
 **Windsurf** · 2026-03-19 · [[Themes/pricing-model|Pricing Model]] · Policy · [Official source](https://docs.devin.ai/desktop/changelog#v1-9577-43) · from [[Releases/Windsurf/windsurf-2026-03-19-v1-9577-43-04459119|v1.9577.43]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -85,7 +87,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

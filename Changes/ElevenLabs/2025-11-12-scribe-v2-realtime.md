@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 62c74738934e4c4430be938529ed9d9615c92793d1aee71b1128eab7011a3e08
+machine_hash: d9b392e206eed556aadff80d60e50efedb61a760d6b82bf18a410a0bff5d270d
 product: elevenlabs
 product_name: ElevenLabs
 record:
@@ -74,6 +74,8 @@ type: change
 # Scribe v2 Realtime
 
 **ElevenLabs** · 2025-11-12 · [[Themes/model-support|Model Support]] · Launch · [Official source](https://elevenlabs.io/docs/changelog/2025/11/12) · from [[Releases/ElevenLabs/elevenlabs-2025-11-12-2025-11-12-b02f262e|ElevenLabs updates — 2025-11-12]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -90,11 +92,10 @@ type: change
 - [[Changes/ElevenLabs/2025-11-12-speech-to-text|Speech to Text]] · Voice and Audio
 - [[Changes/ElevenLabs/2025-11-12-billing|Billing]] · Pricing Model
 - [[Changes/ElevenLabs/2025-11-12-api-integration-triggers|API Integration Triggers]] · Apps and Integrations
-- [[Changes/ElevenLabs/2025-11-12-android-sdk|Android SDK]] · Mobile and Desktop
+- [[Changes/ElevenLabs/2025-11-12-android-sdk|Android SDK]] · Voice and Audio
 - [[Changes/ElevenLabs/2025-11-12-billing-47b5b4|Billing]] · Pricing Model
 - [[Changes/ElevenLabs/2025-11-12-turn-and-conversation-configuration|Turn and Conversation Configuration]] · Agent Mode
 - [[Changes/ElevenLabs/2025-11-12-professional-voice-cloning-pvc|Professional Voice Cloning (PVC)]] · Voice and Audio
-- [[Changes/ElevenLabs/2025-11-12-sdk-releases|SDK Releases]] · Apps and Integrations
 - [[Changes/ElevenLabs/2025-11-12-music-api|Music API]] · Voice and Audio
 - [[Changes/ElevenLabs/2025-11-12-agent-configuration|Agent Configuration]] · Agent Mode
 - [[Changes/ElevenLabs/2025-11-12-elevencreative-studio|ElevenCreative Studio]] · Voice and Audio
@@ -116,7 +117,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

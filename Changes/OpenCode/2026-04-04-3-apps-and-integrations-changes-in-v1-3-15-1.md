@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 2b6712bdf79603f753c0f573df2cfe3639d45ded41c3019ef428de504b6bba96
+machine_hash: c77c961a18baccaa14909fa92df2bf16129340332617b5bc38e79b75385e0d97
 product: opencode
 product_name: OpenCode
 record:
@@ -45,12 +45,12 @@ record:
   title: 3 Apps and Integrations changes in v1.3.15 + 1
   type: change
 related_changes:
-- '[[Changes/Lovable/2026-04-02-chat-connectors-hex-confidence-and-posthog|Chat connectors:
-  Hex, Confidence, and PostHog]]'
 - '[[Changes/Devin/2026-04-03-enterprise-mcp-registry-enforcement|Enterprise MCP Registry
   Enforcement]]'
 - '[[Changes/Claude Code/2026-04-04-remote-control-session-names-now-use-your-hostname-as-the-default-prefix-e-g-myh|Remote
   Control session names now use your hostname as the default prefix…]]'
+- '[[Changes/GitHub Copilot CLI/2026-04-04-add-notification-hook-event-that-fires-asynchronously-on-shell-completion-permis|Add
+  notification hook event that fires asynchronously on shell completion…]]'
 source_release: '[[Releases/OpenCode/opencode-2026-04-04-v1-3-15-6f7be106|opencode-2026-04-04-v1-3-15-6f7be106]]'
 source_type: opencode_changelog
 theme: apps-integrations
@@ -62,6 +62,8 @@ type: change
 # 3 Apps and Integrations changes in v1.3.15 + 1
 
 **OpenCode** · 2026-04-04 · [[Themes/apps-integrations|Apps and Integrations]] · Digest · [Official source](https://opencode.ai/changelog/v1.3.15) · from [[Releases/OpenCode/opencode-2026-04-04-v1-3-15-6f7be106|v1.3.15 + 1]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -91,14 +93,14 @@ Source: https://opencode.ai/changelog/v1.3.15
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Apps and Integrations
 
-- Earlier: 2026-04-04 · Claude Code · [[Changes/Claude Code/2026-04-04-remote-control-session-names-now-use-your-hostname-as-the-default-prefix-e-g-myh|Remote Control session names now use your hostname as the default prefix…]]
+- Earlier: 2026-04-04 · GitHub Copilot CLI · [[Changes/GitHub Copilot CLI/2026-04-04-add-notification-hook-event-that-fires-asynchronously-on-shell-completion-permis|Add notification hook event that fires asynchronously on shell completion…]]
 - Later: 2026-04-06 · GitHub Copilot CLI · [[Changes/GitHub Copilot CLI/2026-04-06-2-apps-and-integrations-changes-in-v1-0-19|2 Apps and Integrations changes in v1.0.19]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

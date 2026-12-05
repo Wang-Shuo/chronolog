@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: pricing
-machine_hash: a4ab8f08d302472da0f021193238a8602294c3f38857d24832c26c4f8dac2c59
+machine_hash: f13058c851d6a951c52d788480812014b9e80fc5902e5dba3aea8079d11747fc
 product: recraft
 product_name: Recraft
 record:
@@ -58,6 +58,8 @@ type: change
 # Cost: 13–21 credits per second
 
 **Recraft** · 2026-04-03 · [[Themes/pricing-model|Pricing Model]] · Pricing · [Official source](https://feedback.recraft.ai/changelog/new-video-model-veo-31-lite) · from [[Releases/Recraft/recraft-2026-04-03-69d9315bb14376d314b86f6e-80ca0948|New video model: Veo 3.1 Lite]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -82,7 +84,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 6c7d33dcedbe0c71b5924a8d950552045ffed6252e37e92e01f197d332882946
+machine_hash: 8e3044dd93362287c063dd79715462f95a9a2ca29e871acd930bd40535490ac2
 product: google-antigravity
 product_name: Google Antigravity
 record:
@@ -59,10 +59,10 @@ record:
   title: 4 Interface Experience changes in HUB v2.17.0 — Plan before you build
   type: change
 related_changes:
-- '[[Changes/Claude Code/2026-09-22-5-interface-experience-changes-in-v2-1-280|5 Interface
-  Experience changes in v2.1.280]]'
 - '[[Changes/Codex CLI/2026-09-22-32-interface-experience-changes-in-rust-v0-156-0|32
   Interface Experience changes in rust-v0.156.0]]'
+- '[[Changes/GitHub Copilot CLI/2026-09-22-in-the-sessions-tab-rows-you-can-dismiss-now-take-x-then-x-again-to-confirm-a-lo|In
+  the Sessions tab, rows you can dismiss now take x then x again to confirm]]'
 - '[[Changes/Google Antigravity/2026-09-22-2-interface-experience-changes-in-hub-v2-16-0-windows-subsystem|2
   Interface Experience changes in HUB v2.16.0 — Windows Subsystem…]]'
 source_release: '[[Releases/Google Antigravity/google-antigravity-2026-09-22-rel-hub-2-17-0-0461611e|google-antigravity-2026-09-22-rel-hub-2-17-0-0461611e]]'
@@ -76,6 +76,8 @@ type: change
 # 4 Interface Experience changes in HUB v2.17.0 — Plan before you build
 
 **Google Antigravity** · 2026-09-22 · [[Themes/interface-experience|Interface Experience]] · Digest · [Official source](https://antigravity.google/releases?tab=hub&version=2.17.0) · from [[Releases/Google Antigravity/google-antigravity-2026-09-22-rel-hub-2-17-0-0461611e|HUB v2.17.0 — Plan before you build]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -113,7 +115,7 @@ Source: https://antigravity.google/releases?tab=hub&version=2.17.0
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

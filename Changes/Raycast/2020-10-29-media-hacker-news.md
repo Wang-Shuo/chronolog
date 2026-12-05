@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 242782115f360b406af5823a6dd653c37dcb661262ed25e6cbc50500e94c1ee1
+machine_hash: 316cbb5800b68e870ae4965f1baa0769069f3cc3bc98cf2050aeef2ae1fe6abd
 product: raycast
 product_name: Raycast
 record:
@@ -56,8 +56,8 @@ record:
   title: 'Media: Hacker News'
   type: change
 related_changes:
-- '[[Changes/Raycast/2020-10-16-command-w-now-also-pops-to-the-root-search-in-addition-to-closing-the-raycast-wi|Command
-  W now also pops to the root search in addition to closing the Raycast window]]'
+- '[[Changes/Raycast/2020-10-07-3-developer-workflow-changes-in-raycast-macos-v1-0-30-0|3
+  Developer Workflow changes in Raycast macos-v1 0.30.0]]'
 - '[[Changes/Raycast/2020-10-21-2-developer-workflow-changes-in-raycast-macos-v1-0-32-2|2
   Developer Workflow changes in Raycast macos-v1 0.32.2]]'
 - '[[Changes/Raycast/2020-10-27-3-developer-workflow-changes-in-raycast-macos-v1-0-33-3|3
@@ -73,6 +73,8 @@ type: change
 # Media: Hacker News
 
 **Raycast** · 2020-10-29 · [[Themes/developer-workflow|Developer Workflow]] · Launch · [Official source](https://www.raycast.com/changelog/macos-v1/1-0-0) · from [[Releases/Raycast/raycast-2020-10-29-macos-v1-1-0-0-430b3485|Raycast macos-v1 1.0.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -97,7 +99,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
+- Earliest classified record in the tracked set (unreviewed): 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

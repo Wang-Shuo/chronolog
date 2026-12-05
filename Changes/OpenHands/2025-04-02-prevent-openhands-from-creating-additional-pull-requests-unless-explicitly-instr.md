@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 97a1b062e9689b4cb61163960790d247993467d9c62d0f525aa8242e9017d7f2
+machine_hash: c46e14ea6817bb4d9ea3e68bdb8bdcc03daceed3dbedb694d29b43ce401f38d9
 product: openhands
 product_name: OpenHands
 record:
@@ -45,8 +45,8 @@ record:
     instructed
   type: change
 related_changes:
-- '[[Changes/Raycast/2025-03-27-there-is-now-a-new-quick-open-command-that-opens-any-url-passed-to-root-search|There
-  is now a new Quick Open command that opens any URL passed to root search]]'
+- '[[Changes/AnythingLLM/2025-03-27-protected-slash-command-check-by-shatfield4-in-https-github-com-mintplex-labs-an|Protected
+  slash command check]]'
 - '[[Changes/Aider/2025-03-31-2-developer-workflow-changes-in-v0-80-0|2 Developer
   Workflow changes in v0.80.0]]'
 - "[[Changes/Open WebUI/2025-04-01-improved-error-handling-from-pipelines-pipelines-now-show-the-actual-returned-er|\U0001F4DA
@@ -63,6 +63,8 @@ type: change
 # Prevent OpenHands from creating additional pull requests unless explicitly instructed
 
 **OpenHands** · 2025-04-02 · [[Themes/developer-workflow|Developer Workflow]] · [Official source](https://github.com/OpenHands/OpenHands/releases/tag/0.31.0) · from [[Releases/OpenHands/openhands-2025-04-02-0-31-0-github-209939505-1b9e3a2d|0.31.0 - 2025-04-02]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -89,7 +91,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
+- Earliest classified record in the tracked set (unreviewed): 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

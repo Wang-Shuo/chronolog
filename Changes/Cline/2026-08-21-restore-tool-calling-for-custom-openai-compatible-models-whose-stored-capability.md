@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 7df2b83f99c1980f6a9873acfc53c0750fa72823b0bada248e94688b2f72d066
+machine_hash: 21836fd172c4068792ad07b17ed93ace20f54ec7bd4c6df78ae66d60cb0bfa52
 product: cline
 product_name: Cline
 record:
@@ -58,6 +58,8 @@ type: change
 # Restore tool calling for custom OpenAI-Compatible models whose stored capability…
 
 **Cline** · 2026-08-21 · [[Themes/model-support|Model Support]] · [Official source](https://github.com/cline/cline/releases/tag/v4.1.12) · from [[Releases/Cline/cline-2026-08-21-v4-1-12-github-374708481-1b15d60b|v4.1.12]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -82,7 +84,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

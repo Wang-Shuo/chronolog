@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 2ccebc09e871db4e38c25d69fb97b1464a4853416a54641656e1296342f032ef
+machine_hash: b10e10cd453fcd87cce8ba3d9ce0aeaa50e526d701ad1d530630895280d71f83
 product: dify
 product_name: Dify
 record:
@@ -70,6 +70,8 @@ type: change
 # Enable memory in the LLM node within your chatflow, and customize the query prompt…
 
 **Dify** · 2024-04-25 · [[Themes/memory|Memory and Personalization]] · [Official source](https://github.com/langgenius/dify/releases/tag/0.6.5) · from [[Releases/Dify/dify-2024-04-25-0-6-5-github-152778461-0e2655b1|v0.6.5]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -100,7 +102,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-20 · ChatGPT · [[Changes/ChatGPT/2023-07-20-we-re-starting-to-roll-out-custom-instructions-giving-you-more-control-over-chat-37833c|Custom instructions are rolling out in beta]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-20 · ChatGPT · [[Changes/ChatGPT/2023-07-20-we-re-starting-to-roll-out-custom-instructions-giving-you-more-control-over-chat-37833c|Custom instructions are rolling out in beta]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

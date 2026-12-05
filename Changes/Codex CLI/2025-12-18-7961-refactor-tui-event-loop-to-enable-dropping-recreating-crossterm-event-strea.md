@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: f613f4a78f35a4e3dc13149488ced0a29c08985d4b05ef181361e6f55cdb83f4
+machine_hash: 803927edacb7cfa9ac8393b3271024d8b44aebd9a42e71df3cdeb8afb429797a
 product: codex-cli
 product_name: Codex CLI
 record:
@@ -62,6 +62,8 @@ type: change
 # #7961 refactor TUI event loop to enable dropping + recreating crossterm event stream
 
 **Codex CLI** · 2025-12-18 · [[Themes/automation-scheduling|Automation and Scheduling]] · [Official source](https://github.com/openai/codex/releases/tag/rust-v0.74.0) · from [[Releases/Codex CLI/codex-cli-2025-12-18-rust-v0-74-0-github-271533952-972d825a|0.74.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -76,7 +78,6 @@ type: change
 - [[Changes/Codex CLI/2025-12-18-8084-chore-ci-drop-homebrew-origin-main-workaround-for-macos-runners|♯8084 chore(ci): drop Homebrew origin/main workaround for macOS runners]] · Mobile and Desktop
 - [[Changes/Codex CLI/2025-12-18-2-apps-and-integrations-changes-in-rust-v0-74-0|2 Apps and Integrations changes in rust-v0.74.0]] · Apps and Integrations
 - [[Changes/Codex CLI/2025-12-18-6-model-support-changes-in-rust-v0-74-0|6 Model Support changes in rust-v0.74.0]] · Model Support
-- [[Changes/Codex CLI/2025-12-18-3-agent-mode-changes-in-rust-v0-74-0|3 Agent Mode changes in rust-v0.74.0]] · Agent Mode
 - [[Changes/Codex CLI/2025-12-18-6-interface-experience-changes-in-rust-v0-74-0|6 Interface Experience changes in rust-v0.74.0]] · Interface Experience
 - [[Changes/Codex CLI/2025-12-18-7931-chore-persist-comments-in-edit|♯7931 chore: persist comments in edit]] · Editor Experience
 - [[Changes/Codex CLI/2025-12-18-8216-speed-and-reliability-improvements-for-setting-reads-acls|♯8216 speed and reliability improvements for setting reads ACLs]] · Reliability and Performance
@@ -85,6 +86,7 @@ type: change
 - [[Changes/Codex CLI/2025-12-18-2-developer-workflow-changes-in-rust-v0-74-0|2 Developer Workflow changes in rust-v0.74.0]] · Developer Workflow
 - [[Changes/Codex CLI/2025-12-18-introducing-gpt-5-2-codex-our-latest-frontier-model-with-improvements-across-kno|Introducing gpt-5.2-codex our latest frontier model with improvements across…]] · Model Support
 - [[Changes/Codex CLI/2025-12-18-3-safety-and-privacy-changes-in-rust-v0-74-0|3 Safety and Privacy changes in rust-v0.74.0]] · Safety and Privacy
+- [[Changes/Codex CLI/2025-12-18-3-agent-mode-changes-in-rust-v0-74-0|3 other changes in rust-v0.74.0]] · Other changes
 - [[Changes/Codex CLI/2025-12-18-48-other-changes-in-rust-v0-74-0|48 other changes in rust-v0.74.0]] · Other changes
 <!-- chronolog:end -->
 
@@ -98,7 +100,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-change-gain-with-volume-automation|Change gain, with volume automation]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-change-gain-with-volume-automation|Change gain, with volume automation]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

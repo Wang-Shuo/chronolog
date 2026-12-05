@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 87e5f16ea949e4b97f7c0a3dea0deba0c32fd42eb0ed14ac70a1a9d5b6cacde9
+machine_hash: 3a6de0610b9613a11f9e4d5d5e1278854e2fd337ad6addb23c9a756281b6bc13
 product: opencode
 product_name: OpenCode
 record:
@@ -58,6 +58,8 @@ type: change
 # Core Subagent tool calls stay clickable while they are pending
 
 **OpenCode** · 2026-03-31 · [[Themes/agent-mode|Agent Mode]] · [Official source](https://opencode.ai/changelog/v1.3.12) · from [[Releases/OpenCode/opencode-2026-03-31-v1-3-12-78f2220b|v1.3.12 + 2]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -85,7 +87,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

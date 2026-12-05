@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 4ad7aeb3a16af18615d5f2976817ed365114112ba82343706e2ea2e025d2c1a2
+machine_hash: 2d37caaec7ac063b8e391be43ebf6f18c4988d79d9022f33841257ff07f3da04
 product: opencode
 product_name: OpenCode
 record:
@@ -56,6 +56,8 @@ type: change
 # Desktop Restore the device attachment picker
 
 **OpenCode** · 2026-06-10 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://opencode.ai/changelog/v1.17.2) · from [[Releases/OpenCode/opencode-2026-06-10-v1-17-2-6fc29d82|v1.17.2]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -82,7 +84,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

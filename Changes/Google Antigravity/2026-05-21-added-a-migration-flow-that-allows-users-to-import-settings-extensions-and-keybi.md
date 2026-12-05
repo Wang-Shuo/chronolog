@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 9896bea8031f858dc90fe3c0a28eb8bc23d09d5710a8aed5de08189bd65bdc78
+machine_hash: 6e8d5d063ef31b59bc2c512bf9f75eed4e32d3cf619a9d96cb45382f6fe8242b
 product: google-antigravity
 product_name: Google Antigravity
 record:
@@ -62,6 +62,8 @@ type: change
 # Added a migration flow that allows users to import settings, extensions…
 
 **Google Antigravity** · 2026-05-21 · [[Themes/apps-integrations|Apps and Integrations]] · [Official source](https://antigravity.google/releases?tab=ide&version=2.0.3) · from [[Releases/Google Antigravity/google-antigravity-2026-05-21-rel-ide-2-0-3-ed3bf55b|IDE v2.0.3 — Migration flow from Antigravity 1.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -84,7 +86,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

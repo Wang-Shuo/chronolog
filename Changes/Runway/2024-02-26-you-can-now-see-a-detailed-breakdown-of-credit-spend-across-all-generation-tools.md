@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: pricing
-machine_hash: 41d01d87a52f1eef4c9713d5e1250ba8fa9850c6a922f63adea0e324786ad162
+machine_hash: 94da04d1a15aab5f11a88bb4963d16d016a1524ce45c53351e13f08ad0aeebd8
 product: runway
 product_name: Runway
 record:
@@ -60,6 +60,8 @@ type: change
 # Credit spend history table in user settings
 
 **Runway** · 2024-02-26 · [[Themes/pricing-model|Pricing Model]] · Pricing · [Official source](https://runway.com/changelog) · from [[Releases/Runway/runway-2024-02-26-2024-02-26-credit-spend-history-table-in-user-settings-e1acb1e0|Credit spend history table in user settings]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -82,7 +84,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -7,7 +7,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 1bf4bdf919def4c1d1805d9fa99ca4520d5643dc1a968f8f6e8f4b2b965be545
+machine_hash: 126d41607f1192d6245bf6a7da88d231bbe2e745f6135babb4630a9060c58343
 product: gemini-cli
 product_name: Gemini CLI
 record:
@@ -167,7 +167,7 @@ Source: https://github.com/google-gemini/gemini-cli/releases/tag/v0.22.0
 <!-- chronolog:begin region="context" -->
 ## Also in this release
 
-- [[Changes/Gemini CLI/2025-12-22-send-the-model-and-cli-version-with-the-user-agent-by-gundermanc-in-https-github|Send the model and CLI version with the user agent]] · Agent Mode
+- [[Changes/Gemini CLI/2025-12-22-send-the-model-and-cli-version-with-the-user-agent-by-gundermanc-in-https-github|Send the model and CLI version with the user agent]] · Reliability and Performance
 - [[Changes/Gemini CLI/2025-12-22-4-editor-experience-changes-in-v0-22-0|4 Editor Experience changes in v0.22.0]] · Editor Experience
 - [[Changes/Gemini CLI/2025-12-22-5-model-support-changes-in-v0-22-0|5 Model Support changes in v0.22.0]] · Model Support
 - [[Changes/Gemini CLI/2025-12-22-feat-a2a-introduce-init-command-for-a2a-server-by-cocosheng-g-in-https-github-co|feat(a2a): Introduce /init command for a2a server]] · Developer Workflow

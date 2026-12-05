@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: d44ec4038d280c0e5a8e21e411c3b7836507bcfa15bd77fa21bff8849246f5e5
+machine_hash: 5bcace6d6ca5571b95c70fda28574f8d2afb60dd8810d92e2ff1bf4b1e2b1559
 product: superwhisper
 product_name: Superwhisper
 record:
@@ -42,12 +42,11 @@ record:
   title: Improved sound effects with cleaner audio, now sounds good even at high volume…
   type: change
 related_changes:
-- '[[Changes/Superwhisper/2026-07-06-improved-transcription-accuracy-with-enhanced-vocabulary-support-and-forced-alig|Improved
-  transcription accuracy with enhanced vocabulary support and forced…]]'
 - '[[Changes/ChatGPT/2026-07-08-we-re-rolling-out-a-new-chatgpt-voice-experience-chatgpt-voice-is-now-powered-by|Introducing
   GPT-Live-1 in ChatGPT Voice]]'
 - '[[Changes/Synthesia/2026-07-09-explore-stock-voices-by-language-preview-with-your-own-script-and-download-audio|Explore
   the new Voices page]]'
+- '[[Changes/Wispr Flow/2026-07-09-canadian-english-desktop|Canadian English (Desktop)]]'
 source_release: '[[Releases/Superwhisper/superwhisper-2026-07-10-macos-2-16-3-1708a7a8|superwhisper-2026-07-10-macos-2-16-3-1708a7a8]]'
 source_type: superwhisper_changelog
 theme: voice
@@ -59,6 +58,8 @@ type: change
 # Improved sound effects with cleaner audio, now sounds good even at high volume…
 
 **Superwhisper** · 2026-07-10 · [[Themes/voice|Voice and Audio]] · [Official source](https://superwhisper.com/changelog?platform=macos) · from [[Releases/Superwhisper/superwhisper-2026-07-10-macos-2-16-3-1708a7a8|Superwhisper macOS 2.16.3]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -77,14 +78,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Voice and Audio
 
-- Earlier: 2026-07-09 · Synthesia · [[Changes/Synthesia/2026-07-09-explore-stock-voices-by-language-preview-with-your-own-script-and-download-audio|Explore the new Voices page]]
+- Earlier: 2026-07-09 · Wispr Flow · [[Changes/Wispr Flow/2026-07-09-canadian-english-desktop|Canadian English (Desktop)]]
 - Later: 2026-07-13 · ChatGPT · [[Changes/ChatGPT/2026-07-13-chatgpt-is-available-again-on-whatsapp-in-the-european-economic-area-eea-you-can-f60c71|ChatGPT returns to WhatsApp in the EEA]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

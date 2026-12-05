@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: launch
-machine_hash: 538bc5c58601f130cf574c407499a69e431e852d46bd6d88ea27313fd54675f4
+machine_hash: b9a4a070ea800725c06d370115883ac57219994cd0c466b8592d1a927a27d757
 product: manus
 product_name: Manus
 record:
@@ -77,6 +77,8 @@ type: change
 # Introducing Manus 2.0
 
 **Manus** · 2026-09-28 · [[Themes/automation-scheduling|Automation and Scheduling]] · Launch · [Official source](https://manus.im/blog/introducing-manus-2-0) · from [[Releases/Manus/manus-2026-09-28-g8j8nphvwgqyv5g4jyap9l-6132644e|Introducing Manus 2.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -99,7 +101,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-change-gain-with-volume-automation|Change gain, with volume automation]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-change-gain-with-volume-automation|Change gain, with volume automation]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -4,10 +4,10 @@ date: '2024-10-10'
 description: 'Suno · 2024-10-10 · Music Generation: Pro and Premier users can now
   Replace Sections of songs.'
 diffusion:
-  first_in_tracked: '[[Changes/Descript/2019-12-18-makes-it-easier-to-work-with-music-at-the-top-of-a-composition|Drag
-    pinned tracks into negative time -]]'
+  first_in_tracked: '[[Changes/Descript/2022-06-02-replace-script-track|Replace script
+    track]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 1758
+  lag_days: 861
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 003f7c1a3ab92e0774b6e4107a7d0f185b269b5157e14347def8669efc747abd
+machine_hash: acbb094947945022eed1d7c14d5440a032981de92ce689e41f01664d4ad6fa1c
 product: suno
 product_name: Suno
 record:
@@ -62,6 +62,8 @@ type: change
 # Pro and Premier users can now Replace Sections of songs
 
 **Suno** · 2024-10-10 · [[Themes/music-generation|Music Generation]] · [Official source](https://suno.com/release-notes/replace-section) · from [[Releases/Suno/suno-2024-10-10-e-replace-section-9e9811a6|Replace Section]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -95,7 +97,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-12-18 · Descript · [[Changes/Descript/2019-12-18-makes-it-easier-to-work-with-music-at-the-top-of-a-composition|Drag pinned tracks into negative time -]]
+- Earliest classified record in the tracked set (unreviewed): 2022-06-02 · Descript · [[Changes/Descript/2022-06-02-replace-script-track|Replace script track]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

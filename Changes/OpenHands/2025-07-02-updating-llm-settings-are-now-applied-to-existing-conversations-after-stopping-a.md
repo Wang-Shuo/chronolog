@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: c098dc7393a4873b1c100c04596860a68dea4bcb235ff3b5e02cf1d631adcc99
+machine_hash: 479020ab2d6ff8e866cfa9823e6beaf5ceae84c4b7029592bdc6c72c0f75722a
 product: openhands
 product_name: OpenHands
 record:
@@ -43,10 +43,10 @@ record:
   title: Updating LLM settings are now applied to existing conversations after stopping…
   type: change
 related_changes:
+- '[[Changes/Cline/2025-06-29-2-model-support-changes-in-v3-18-1|2 Model Support changes
+  in v3.18.1]]'
 - '[[Changes/Dify/2025-07-02-4-model-support-changes-in-1-5-1|4 Model Support changes
   in 1.5.1]]'
-- '[[Changes/Gemini CLI/2025-07-02-2-model-support-changes-in-v0-1-9|2 Model Support
-  changes in v0.1.9]]'
 - '[[Changes/Ollama/2025-07-02-the-directory-in-which-models-are-stored-can-now-be-modified-this-allows-models|The
   directory in which models are stored can now be modified!]]'
 source_release: '[[Releases/OpenHands/openhands-2025-07-02-0-48-0-github-229531654-8c83a404|openhands-2025-07-02-0-48-0-github-229531654-8c83a404]]'
@@ -60,6 +60,8 @@ type: change
 # Updating LLM settings are now applied to existing conversations after stopping…
 
 **OpenHands** · 2025-07-02 · [[Themes/model-support|Model Support]] · [Official source](https://github.com/OpenHands/OpenHands/releases/tag/0.48.0) · from [[Releases/OpenHands/openhands-2025-07-02-0-48-0-github-229531654-8c83a404|0.48.0 - 2025-07-02]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,7 +88,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

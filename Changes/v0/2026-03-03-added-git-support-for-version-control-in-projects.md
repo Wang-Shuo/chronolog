@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 6ebe052951bf2e3deb26c873cda46908f7fe111b8c21202390262a5df7f9e18e
+machine_hash: fc071b98be61b72826eba77c95a18873d84d10841223c8fc2c13262891ca3039
 product: v0
 product_name: v0
 record:
@@ -62,6 +62,8 @@ type: change
 # Added Git support for version control in projects
 
 **v0** · 2026-03-03 · [[Themes/developer-workflow|Developer Workflow]] · [Official source](https://v0.app/changelog#2026-03-03) · from [[Releases/v0/v0-2026-03-03-2026-03-03-489f9d67|Bug fixes and improvements for Mar 3rd]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -89,7 +91,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
+- Earliest classified record in the tracked set (unreviewed): 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

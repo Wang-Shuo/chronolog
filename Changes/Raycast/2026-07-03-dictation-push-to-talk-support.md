@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 107a70db6a7220730dbd2ca49315d1340692fa9fb955dee05228c7c4bf1aca3f
+machine_hash: 0ca1017965a2450a540c33ee1ef35b6df880c043d4379380e601f31e51dcd4e8
 product: raycast
 product_name: Raycast
 record:
@@ -58,6 +58,8 @@ type: change
 # Dictation : Push-to-talk support
 
 **Raycast** · 2026-07-03 · [[Themes/voice|Voice and Audio]] · [Official source](https://www.raycast.com/changelog/windows/0-67) · from [[Releases/Raycast/raycast-2026-07-03-windows-0-67-6799247d|Raycast windows 0.67]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -72,9 +74,9 @@ type: change
 - [[Changes/Raycast/2026-07-03-store-added-ability-to-filter-by-extensions-which-have-ai-extensions|Store : Added ability to filter by extensions which have AI extensions]] · Apps and Integrations
 - [[Changes/Raycast/2026-07-03-windows-management-you-can-now-minimize-current-window-with-the-minimize-command|Windows Management : You can now minimize current window with the Minimize command]] · Developer Workflow
 - [[Changes/Raycast/2026-07-03-ui-aligned-date-picker-icon-indicator-treatment-with-other-selects|UI : Aligned date picker icon/indicator treatment with other selects]] · Interface Experience
-- [[Changes/Raycast/2026-07-03-file-search-can-now-help-you-find-files-by-their-text-contents-662015|File Search can now help you find files by their text contents]] · Files and Data
+- [[Changes/Raycast/2026-07-03-file-search-can-now-help-you-find-files-by-their-text-contents-662015|File Search can now help you find files by their text contents]] · Interface Experience
 - [[Changes/Raycast/2026-07-03-hotkeys-you-can-now-assign-copilot-key-as-hyper-key|Hotkeys : You can now assign Copilot key as Hyper key]] · Editor Experience
-- [[Changes/Raycast/2026-07-03-file-search-you-can-now-search-contents-of-text-documents-from-within-file-searc-8dbcea|File Search : You can now search contents of text documents from within File Search…]] · Files and Data
+- [[Changes/Raycast/2026-07-03-file-search-you-can-now-search-contents-of-text-documents-from-within-file-searc-8dbcea|File Search : You can now search contents of text documents from within File Search…]] · Interface Experience
 - [[Changes/Raycast/2026-07-03-file-search-new-file-search-index-backend-which-should-improve-indexing-and-sear-f1c1fb|File Search : New File Search index backend, which should improve indexing…]] · Reliability and Performance
 - [[Changes/Raycast/2026-07-03-13-other-changes-in-raycast-windows-0-67|13 other changes in Raycast windows 0.67]] · Other changes
 <!-- chronolog:end -->
@@ -89,7 +91,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

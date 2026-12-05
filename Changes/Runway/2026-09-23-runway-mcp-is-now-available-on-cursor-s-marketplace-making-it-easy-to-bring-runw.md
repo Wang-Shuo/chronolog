@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 3f17d795e212ab4fea84dc1907d7cf43dbd376fc35aaa75ae6d8f66f6b05dd67
+machine_hash: 042d9a26b372fd542b29b6d4ad75f51439fa1af450bff6271d276432cb11b203
 product: runway
 product_name: Runway
 record:
@@ -43,8 +43,8 @@ record:
   title: Runway MCP on Cursor
   type: change
 related_changes:
-- '[[Changes/Microsoft 365 Copilot/2026-09-23-pre-setup-guides-editability-actionable-errors-alerting-support-available-for-co|Pre-setup
-  guides, editability, actionable errors & alerting support available…]]'
+- '[[Changes/OpenClaw/2026-09-23-plugin-requested-answer-revisions-wait-for-session-history-to-become-available-a|Plugin-requested
+  answer revisions wait for session history to become available…]]'
 - '[[Changes/OpenClaw/2026-09-23-58-apps-and-integrations-changes-in-v2026-9-6|58
   Apps and Integrations changes in v2026.9.6]]'
 - '[[Changes/Qoder/2026-09-23-mcp-configuration-added-a-custom-timeout-setting-so-you-can-adjust-the-wait-time|MCP
@@ -60,6 +60,8 @@ type: change
 # Runway MCP on Cursor
 
 **Runway** · 2026-09-23 · [[Themes/apps-integrations|Apps and Integrations]] · Launch · [Official source](https://runway.com/changelog) · from [[Releases/Runway/runway-2026-09-23-2026-09-23-runway-mcp-on-cursor-3f3e509b|Runway MCP on Cursor]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -82,7 +84,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

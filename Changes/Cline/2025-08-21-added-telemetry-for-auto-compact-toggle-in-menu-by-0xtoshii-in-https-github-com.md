@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 26deda315c9228dee9b7a86bf795f4beea40dd791d0327ccf14a70aca6a7db5e
+machine_hash: c0d91d43c06763cc17a94d9c92e3f71b14746db79b35086d89f7ad9c13e43fd9
 product: cline
 product_name: Cline
 record:
@@ -59,6 +59,8 @@ type: change
 # added telemetry for auto compact toggle in menu
 
 **Cline** · 2025-08-21 · [[Themes/context-window|Context Window]] · [Official source](https://github.com/cline/cline/releases/tag/v3.26.2) · from [[Releases/Cline/cline-2025-08-21-v3-26-2-github-241673211-c9f624f8|v3.26.2]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -84,7 +86,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

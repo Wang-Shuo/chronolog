@@ -7,7 +7,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 010480992b3f9357bda7e25f5b1cb81cc4951568885329a004bb0cd91d793c06
+machine_hash: 80f7da6999d984d23e5deb4b1b4ca234c653b0ca6c7a23c2881c0342a90f037c
 product: raycast
 product_name: Raycast
 record:
@@ -80,7 +80,7 @@ Source: https://www.raycast.com/changelog/macos/0-53
 ## Also in this release
 
 - [[Changes/Raycast/2026-04-10-raycast-notes-added-show-notes-toggle-in-menu-bar-and-escape-key-loses-focus-set|Raycast Notes: Added “Show Notes Toggle in Menu Bar” and “Escape Key Loses Focus” settings]] · Interface Experience
-- [[Changes/Raycast/2026-04-10-what-s-new-added-a-setting-to-the-changelog-command-to-disable-what-s-new-items|What’s New : Added a setting to the Changelog command to disable “What’s new?” items…]] · Developer Workflow
+- [[Changes/Raycast/2026-04-10-what-s-new-added-a-setting-to-the-changelog-command-to-disable-what-s-new-items|What’s New : Added a setting to the Changelog command to disable “What’s new?” items…]] · Interface Experience
 - [[Changes/Raycast/2026-04-10-2-reliability-and-performance-changes-in-raycast-macos-0-53|2 Reliability and Performance changes in Raycast macos 0.53]] · Reliability and Performance
 - [[Changes/Raycast/2026-04-10-my-schedule-meetings-should-now-be-opened-in-the-native-application-if-available|My Schedule: Meetings should now be opened in the native application if available…]] · Collaboration
 <!-- chronolog:end -->

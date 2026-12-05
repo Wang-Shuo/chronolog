@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 762fc4911d15230d92fcf9a87b18e485d90c7765276089cc3af0dc967c13e25e
+machine_hash: 3e48749af384a71d6dce8416c8abd028a35d7917a55d2e20bb21ef0f548ded6d
 product: v0
 product_name: v0
 record:
@@ -62,6 +62,8 @@ type: change
 # Keyboard shortcuts in Design Mode
 
 **v0** · 2025-12-18 · [[Themes/editor-experience|Editor Experience]] · [Official source](https://v0.app/changelog#2025-12-18-design-mode-keyboard-shortcuts) · from [[Releases/v0/v0-2025-12-18-2025-12-18-design-mode-keyboard-shortcuts-730c3294|Keyboard shortcuts in Design Mode]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,7 +88,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: e03b0c275a21eb9a05b5b9b0ab5e6d396bceb5bb9b8151653a0d519e59a1f473
+machine_hash: dc2f7c23b51f7b9bc3dc04559b01283ed88c67ab24741123e7d17b61e256a19d
 product: windsurf
 product_name: Windsurf
 record:
@@ -57,6 +57,8 @@ type: change
 # Various bug fixes and performance improvements
 
 **Windsurf** · 2026-01-30 · [[Themes/reliability-performance|Reliability and Performance]] · [Official source](https://docs.devin.ai/desktop/changelog#v1-9544-24) · from [[Releases/Windsurf/windsurf-2026-01-30-v1-9544-24-02c78afb|v1.9544.24]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -68,9 +70,9 @@ type: change
 <!-- chronolog:begin region="context" -->
 ## Also in this release
 
-- [[Changes/Windsurf/2026-01-30-arena-mode|Arena Mode]] · Model Support
+- [[Changes/Windsurf/2026-01-30-arena-mode|Arena Mode]] · Memory and Personalization
 - [[Changes/Windsurf/2026-01-30-wave-14-arena-mode|Wave 14: Arena Mode]] · Model Support
-- [[Changes/Windsurf/2026-01-30-admins-can-now-set-a-default-model-that-applies-to-all-team-members-when-they-fi|Admins can now set a default model that applies to all team members when they first…]] · Collaboration
+- [[Changes/Windsurf/2026-01-30-admins-can-now-set-a-default-model-that-applies-to-all-team-members-when-they-fi|Admins can now set a default model that applies to all team members when they first…]] · Enterprise and Administration
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
@@ -83,7 +85,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

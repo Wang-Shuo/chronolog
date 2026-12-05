@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: launch
-machine_hash: f36326ed3be238259830f7e5b04dae704b92466c57de1f23a16cc24d78a23cef
+machine_hash: d21ce433d073023f7182b069f143b7a1c95e89a401ce5bb1b055b8fe83e1ebb1
 product: claude-code
 product_name: Claude Code
 record:
@@ -63,11 +63,10 @@ record:
   title: Introducing Claude Sonnet 5
   type: change
 related_changes:
-- '[[Changes/Kimi Code/2026-06-29-route-kimi-code-models-on-the-anthropic-compatible-protocol-through-the-beta-mes|Route
-  Kimi Code models on the Anthropic-compatible protocol through the beta Messages
-  API]]'
 - '[[Changes/Open WebUI/2026-06-29-25-model-support-changes-in-v0-10-0|25 Model Support
   changes in v0.10.0]]'
+- '[[Changes/Runway/2026-06-29-generate-up-to-120-seconds-of-dynamic-speech-sound-design-and-music-with-simple|Seed
+  Audio 1.0]]'
 - '[[Changes/Claude/2026-06-30-claude-sonnet-5-launch|Claude Sonnet 5 launch]]'
 source_release: '[[Releases/Claude Code/claude-code-2026-06-30-v2-1-197-github-346856026-11e4aa1f|claude-code-2026-06-30-v2-1-197-github-346856026-11e4aa1f]]'
 source_type: github_releases
@@ -80,6 +79,8 @@ type: change
 # Introducing Claude Sonnet 5
 
 **Claude Code** · 2026-06-30 · [[Themes/model-support|Model Support]] · Launch · [Official source](https://github.com/anthropics/claude-code/releases/tag/v2.1.197) · from [[Releases/Claude Code/claude-code-2026-06-30-v2-1-197-github-346856026-11e4aa1f|v2.1.197]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -102,7 +103,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

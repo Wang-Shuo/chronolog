@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: e196f8ae6d024e381adc59d4bc3731fbec049a46419882319f3170461b307196
+machine_hash: 9018c7ebaa5bf8da8c09218857fa8359fb400f939044c78f952e71c7919732a6
 product: dify
 product_name: Dify
 record:
@@ -43,12 +43,11 @@ record:
   title: document segmentApi Add get&update&delete operate
   type: change
 related_changes:
-- '[[Changes/Dify/2023-08-23-4-files-and-data-changes-in-0-3-15|4 Files and Data changes
-  in 0.3.15]]'
 - '[[Changes/Dify/2023-08-31-document-limit-by-johnjyong-in-https-github-com-langgenius-dify-pull-999|document
   limit]]'
 - '[[Changes/Dify/2023-09-09-feat-optimize-high-load-sql-query-of-document-segment-by-takatost-in-https-githu|feat:
   optimize high load sql query of document segment]]'
+- '[[Changes/Descript/2023-09-18-new-add-layer-panel|New add layer panel]]'
 source_release: '[[Releases/Dify/dify-2023-10-11-0-3-26-github-124558824-9ee2adde|dify-2023-10-11-0-3-26-github-124558824-9ee2adde]]'
 source_type: github_releases
 theme: file-data
@@ -60,6 +59,8 @@ type: change
 # document segmentApi Add get&update&delete operate
 
 **Dify** · 2023-10-11 · [[Themes/file-data|Files and Data]] · [Official source](https://github.com/langgenius/dify/releases/tag/0.3.26) · from [[Releases/Dify/dify-2023-10-11-0-3-26-github-124558824-9ee2adde|v0.3.26]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -77,14 +78,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Files and Data
 
-- Earlier: 2023-09-09 · Dify · [[Changes/Dify/2023-09-09-feat-optimize-high-load-sql-query-of-document-segment-by-takatost-in-https-githu|feat: optimize high load sql query of document segment]]
+- Earlier: 2023-09-18 · Descript · [[Changes/Descript/2023-09-18-new-add-layer-panel|New add layer panel]]
 - Later: 2023-10-12 · Dify · [[Changes/Dify/2023-10-12-2-files-and-data-changes-in-0-3-27|2 Files and Data changes in 0.3.27]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-in-document-export-there-s-a-field-where-the-user-can-add-the-number-of-seconds|Timecode offset]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-in-document-export-there-s-a-field-where-the-user-can-add-the-number-of-seconds|Timecode offset]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

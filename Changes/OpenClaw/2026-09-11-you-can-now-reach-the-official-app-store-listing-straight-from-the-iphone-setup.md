@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 017e836b56da10c3ea60a78792569c27a19c7634664873e55a602cfa804dd96d
+machine_hash: 2fc22778f0e29d17ad3e18581b2cd22413c98266702e6c6b551742be242fcf68
 product: openclaw
 product_name: OpenClaw
 record:
@@ -47,9 +47,9 @@ record:
   title: Reach the official App Store listing straight from the iPhone setup guide
   type: change
 related_changes:
-- '[[Changes/Windsurf/2026-09-10-devin-desktop|Devin Desktop]]'
 - '[[Changes/Claude Code/2026-09-11-changed-skills-synced-from-claude-ai-in-cloud-sessions-to-be-named-anthropic-ski|Changed
   skills synced from claude.ai in cloud sessions to be named…]]'
+- '[[Changes/Devin/2026-09-11-teams-parity-improvements|Teams Parity Improvements]]'
 - '[[Changes/OpenClaw/2026-09-11-16-mobile-and-desktop-changes-in-v2026-9-4|16 Mobile
   and Desktop changes in v2026.9.4]]'
 source_release: '[[Releases/OpenClaw/openclaw-2026-09-11-v2026-9-4-6cdeafb2|openclaw-2026-09-11-v2026-9-4-6cdeafb2]]'
@@ -63,6 +63,8 @@ type: change
 # Reach the official App Store listing straight from the iPhone setup guide
 
 **OpenClaw** · 2026-09-11 · [[Themes/mobile-desktop|Mobile and Desktop]] · [Official source](https://docs.openclaw.ai/releases/2026.9.4) · from [[Releases/OpenClaw/openclaw-2026-09-11-v2026-9-4-6cdeafb2|v2026.9.4]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -106,14 +108,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Mobile and Desktop
 
-- Earlier: 2026-09-11 · Claude Code · [[Changes/Claude Code/2026-09-11-changed-skills-synced-from-claude-ai-in-cloud-sessions-to-be-named-anthropic-ski|Changed skills synced from claude.ai in cloud sessions to be named…]]
+- Earlier: 2026-09-11 · Devin · [[Changes/Devin/2026-09-11-teams-parity-improvements|Teams Parity Improvements]]
 - Later: 2026-09-11 · Raycast · [[Changes/Raycast/2026-09-11-window-management-added-minimize-on-this-display-a-per-monitor-show-desktop-that|Window Management : Added Minimize on This Display , a per-monitor Show Desktop…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

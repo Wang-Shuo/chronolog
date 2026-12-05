@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 0bee968d578033ff18826fbb5af3e629b327b8cc1e1123634895a8e5a73c1d3f
+machine_hash: 4c5ebeb4a283657b4153d912e99b6d388a3b4892923dff92a93b1b044b52bd34
 product: raycast
 product_name: Raycast
 record:
@@ -57,6 +57,8 @@ type: change
 # Home: Tap the selected tab again to quickly scroll back to the top
 
 **Raycast** · 2026-09-10 · [[Themes/editor-experience|Editor Experience]] · [Official source](https://www.raycast.com/changelog/ios/1-3-7) · from [[Releases/Raycast/raycast-2026-09-10-ios-1-3-7-b3823ae4|Raycast ios 1.3.7]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -85,7 +87,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 418c2081651cccb2dc89c81d848c788edd24290477f1e34648338daede08cd81
+machine_hash: 4951a1355df63d5a638aec28b149fe1ff71908c1b492e04321cd5e899e130f0e
 product: krea
 product_name: Krea
 record:
@@ -60,6 +60,8 @@ type: change
 # Style refs in the gallery + arrow navigation
 
 **Krea** · 2026-05-15 · [[Themes/interface-experience|Interface Experience]] · Launch · [Official source](https://www.krea.ai/docs/changelog) · from [[Releases/Krea/krea-2026-05-15-2026-05-15-style-refs-in-the-gallery-arrow-navigation-60432a24|Style refs in the gallery + arrow navigation]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -82,7 +84,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

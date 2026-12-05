@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: eea43ffa0f68dfe28d2b58f505f3cb5be951330d12309ceae465b5508d3b244e
+machine_hash: f7144513601db66e40369eb5071956eac278cbc15c90d063e10d0b10680831ff
 product: codex-cli
 product_name: Codex CLI
 record:
@@ -42,8 +42,8 @@ record:
   title: '#18868 Add MITM hook config model @evawong-oai'
   type: change
 related_changes:
-- '[[Changes/Codex CLI/2026-05-20-23069-multiagent-trim-model-visible-description-cap-to-5-models-sayan-oai|♯23069
-  multiagent: trim model-visible description, cap to 5 models @sayan-oai]]'
+- '[[Changes/Microsoft 365 Copilot/2026-05-19-openai-s-gpt-5-5-instant-available-in-copilot-chat-android-windows-ios-mac-web-m|OpenAI''s
+  GPT‑5.5 Instant available in Copilot Chat Android, Windows, iOS, Mac…]]'
 - '[[Changes/GitHub Copilot CLI/2026-05-20-shell-tool-calls-succeed-even-when-the-model-omits-the-description-parameter|Shell
   tool calls succeed even when the model omits the description parameter]]'
 - '[[Changes/OpenCode/2026-05-20-2-model-support-changes-in-v1-15-6|2 Model Support
@@ -59,6 +59,8 @@ type: change
 # #18868 Add MITM hook config model @evawong-oai
 
 **Codex CLI** · 2026-05-21 · [[Themes/model-support|Model Support]] · [Official source](https://github.com/openai/codex/releases/tag/rust-v0.133.0) · from [[Releases/Codex CLI/codex-cli-2026-05-21-rust-v0-133-0-github-327109656-130a26bc|0.133.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -90,7 +92,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

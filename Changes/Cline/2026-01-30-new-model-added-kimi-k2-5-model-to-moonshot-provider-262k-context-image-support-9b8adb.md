@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 61c309b435ab72ec1d143806f2a0a3fdaa896e248ba45a5b7583269f20858962
+machine_hash: 35de99e5d5a26ddae1035d54e3201c22a4cbd0b8ddf4b3f6dda028dd58faf113
 product: cline
 product_name: Cline
 record:
@@ -71,6 +71,8 @@ type: change
 # __New model:__ Added Kimi-K2.5 model to Moonshot provider…
 
 **Cline** · 2026-01-30 · [[Themes/context-window|Context Window]] · [Official source](https://github.com/cline/cline/releases/tag/v3.56.2) · from [[Releases/Cline/cline-2026-01-30-v3-56-2-github-281701833-bf79a861|v3.56.2]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -98,7 +100,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: def731bed8f166d218b3b69b330832fb412d49039eb2534cffa6385bc666825e
+machine_hash: 2add4a1e7fc3bcac34bd69ba7385cf0fee3d48cc0cc65998428acbabe9baab08
 product: raycast
 product_name: Raycast
 record:
@@ -45,9 +45,10 @@ record:
   title: Paste any link into the Raycast search bar and one of the results will…
   type: change
 related_changes:
+- '[[Changes/Raycast/2021-04-06-2-developer-workflow-changes-in-raycast-macos-v1-1-11-0|2
+  Developer Workflow changes in Raycast macos-v1 1.11.0]]'
 - '[[Changes/Raycast/2021-04-13-script-commands-add-refreshtime-parameter-for-inline-scripts-to-the-create-scrip|Script
   Commands: Add refreshTime parameter for inline scripts…]]'
-- '[[Changes/Raycast/2021-05-12-quicklinks|Quicklinks]]'
 - '[[Changes/Raycast/2021-05-12-linear-added-a-preference-for-remembering-the-last-selected-project-in-create-is|Linear
   : Added a preference for remembering the last selected project in Create…]]'
 source_release: '[[Releases/Raycast/raycast-2021-05-19-macos-v1-1-15-1-8087310e|raycast-2021-05-19-macos-v1-1-15-1-8087310e]]'
@@ -61,6 +62,8 @@ type: change
 # Paste any link into the Raycast search bar and one of the results will…
 
 **Raycast** · 2021-05-19 · [[Themes/developer-workflow|Developer Workflow]] · [Official source](https://www.raycast.com/changelog/macos-v1/1-15-1) · from [[Releases/Raycast/raycast-2021-05-19-macos-v1-1-15-1-8087310e|Raycast macos-v1 1.15.1]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -85,7 +88,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
+- Earliest classified record in the tracked set (unreviewed): 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

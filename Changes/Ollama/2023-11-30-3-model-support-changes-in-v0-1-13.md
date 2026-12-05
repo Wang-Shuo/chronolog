@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 9cfaad976a8e552d0eeef530d3c1e6104a37949c34daadc3197d521a88ae11bd
+machine_hash: 2c1f5614e57498e866ea0079ecaf2bdc8b845f895a639fcf70dcf4220949f787
 product: ollama
 product_name: Ollama
 record:
@@ -65,6 +65,8 @@ type: change
 # 3 Model Support changes in v0.1.13
 
 **Ollama** · 2023-11-30 · [[Themes/model-support|Model Support]] · Digest · [Official source](https://github.com/ollama/ollama/releases/tag/v0.1.13) · from [[Releases/Ollama/ollama-2023-11-30-v0-1-13-github-132016464-45c6b30c|v0.1.13]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -82,7 +84,6 @@ Source: https://github.com/ollama/ollama/releases/tag/v0.1.13
 <!-- chronolog:begin region="context" -->
 ## Also in this release
 
-- [[Changes/Ollama/2023-11-30-set-the-context-size-to-16k-set-parameter-num-ctx-16384|Set the context size to 16K: /set parameter num_ctx 16384]] · Context Window
 - [[Changes/Ollama/2023-11-30-improved-progress-bar-when-running-ollama-pull-with-a-simpler-design-that-displa|Improved progress bar when running ollama pull with a simpler design that displays…]] · Reliability and Performance
 - [[Changes/Ollama/2023-11-30-4-other-changes-in-v0-1-13|4 other changes in v0.1.13]] · Other changes
 <!-- chronolog:end -->
@@ -97,7 +98,7 @@ Source: https://github.com/ollama/ollama/releases/tag/v0.1.13
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

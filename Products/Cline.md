@@ -14,7 +14,7 @@ created: '2024-07-28'
 date: '2026-10-26'
 description: Coding agent for the editor, tracked through stable Cline application
   releases in the official cline/cline repository.
-machine_hash: 0a8bd230d72ee3c51e613340262542cb3900f376c88f597f8c0530be69800bc8
+machine_hash: db6e3e21e55e01cd949e8abe2de3935950038467a7802161cceda2c8ad934163
 modified: '2026-10-26'
 product: cline
 product_name: Cline
@@ -37,15 +37,15 @@ top_themes:
 - safety-privacy
 - mobile-desktop
 - memory
-- enterprise-admin
 - search-browsing
 - file-data
+- enterprise-admin
 - automation-scheduling
 - accessibility-localization
 - voice
 - multimodal
 - image-generation
-verbosity_baseline: 3.05
+verbosity_baseline: 3.04
 ---
 
 <!-- chronolog:begin region="header" -->
@@ -90,10 +90,10 @@ No reviewed eras assigned yet. The release archive below is chronological.
 - [[Themes/context-window|Context Window]] · 61 cards · █████
 - [[Themes/developer-workflow|Developer Workflow]] · 59 cards · █████
 - [[Themes/editor-experience|Editor Experience]] · 47 cards · ████
-- [[Themes/interface-experience|Interface Experience]] · 34 cards · ███
-- [[Themes/reliability-performance|Reliability and Performance]] · 21 cards · ██
+- [[Themes/interface-experience|Interface Experience]] · 35 cards · ███
+- [[Themes/reliability-performance|Reliability and Performance]] · 22 cards · ██
 - [[Themes/pricing-model|Pricing Model]] · 19 cards · █
-- Other changes · 204 cards
+- Other changes · 203 cards
 <!-- chronolog:end -->
 
 ## Recent releases
@@ -424,7 +424,7 @@ Acquisition details, how cards are made and known gaps: [[About]].
 
 <!-- chronolog:begin region="changes" -->
 <details class="disclosure">
-<summary>All tracked changes (771 cards)</summary>
+<summary>All tracked changes (768 cards)</summary>
 
 **2026** · 295 cards
 
@@ -432,7 +432,7 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2026-10-26 · Context Window: [[Changes/Cline/2026-10-26-auto-compaction-no-longer-runs-for-models-with-an-unknown-context-limit-and-it-n|Auto-compaction no longer runs for models with an unknown context limit, and it no…]]
 - 2026-10-26 · Other changes: [[Changes/Cline/2026-10-26-5-other-changes-in-v4-1-26|5 other changes in v4.1.26]]
 - 2026-10-26 · Developer Workflow: [[Changes/Cline/2026-10-26-starting-a-command-no-longer-moves-keyboard-focus-into-the-terminal-so-text-you|Starting a command no longer moves keyboard focus into the terminal, so text you're…]]
-- 2026-10-26 · Safety and Privacy: [[Changes/Cline/2026-10-26-starting-or-resuming-a-cloud-sandbox-shows-a-progress-card-with-the-repo-branch|Starting or resuming a cloud sandbox shows a progress card with the repo, branch…]]
+- 2026-10-26 · Interface Experience: [[Changes/Cline/2026-10-26-starting-or-resuming-a-cloud-sandbox-shows-a-progress-card-with-the-repo-branch|Starting or resuming a cloud sandbox shows a progress card with the repo, branch…]]
 - 2026-10-16 · Context Window: [[Changes/Cline/2026-10-16-auto-compact-and-its-strategy-setting-sit-together-again-in-feature-settings|Auto Compact and its strategy setting sit together again in Feature settings]]
 - 2026-10-16 · Other changes: [[Changes/Cline/2026-10-16-3-other-changes-in-v4-1-25|3 other changes in v4.1.25]]
 - 2026-10-16 · Safety and Privacy: [[Changes/Cline/2026-10-16-cline-cloud-sessions-rolling-out-gradually-run-a-task-in-a-hosted-sandbox-on-a-g|Cline Cloud sessions, rolling out gradually]]
@@ -643,7 +643,7 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2026-03-03 · Developer Workflow: [[Changes/Cline/2026-03-03-retry-nested-git-restore-and-prevent-silent-git-disabled-leftovers-in-checkpoint|Retry nested git restore and prevent silent .git_disabled leftovers in checkpoints]]
 - 2026-03-03 · Editor Experience: [[Changes/Cline/2026-03-03-prevent-chinese-filename-escaping-in-diff-view|Prevent Chinese filename escaping in diff view]]
 - 2026-03-03 · Apps and Integrations: [[Changes/Cline/2026-03-03-3-apps-and-integrations-changes-in-v3-69-0|3 Apps and Integrations changes in v3.69.0]]
-- 2026-03-03 · Agent Mode: [[Changes/Cline/2026-03-03-add-user-agent-header-to-requests-sent-to-the-cline-backend|Add User-Agent header to requests sent to the Cline backend]]
+- 2026-03-03 · Reliability and Performance: [[Changes/Cline/2026-03-03-add-user-agent-header-to-requests-sent-to-the-cline-backend|Add User-Agent header to requests sent to the Cline backend]]
 - 2026-03-03 · Context Window: [[Changes/Cline/2026-03-03-trigger-auto-compaction-on-openrouter-context-overflow-errors|Trigger auto-compaction on OpenRouter context overflow errors]]
 - 2026-03-03 · Other changes: [[Changes/Cline/2026-03-03-add-default-auto-tag-workflow-for-publish-release-flow|Add default auto-tag workflow for publish release flow]]
 - 2026-03-03 · Model Support: [[Changes/Cline/2026-03-03-restore-gpt-oss-native-file-editing-on-openai-compatible-models|Restore GPT-OSS native file editing on OpenAI-compatible models]]
@@ -724,7 +724,7 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2026-01-06 · Account and Access: [[Changes/Cline/2026-01-06-added-support-for-azure-based-identity-authentication-in-openai-compatible-provi|Added support for Azure based identity authentication in OpenAI Compatible provider…]]
 - 2026-01-06 · Editor Experience: [[Changes/Cline/2026-01-06-added-experimental-support-for-background-edits-allows-editing-files-in-backgrou|Added experimental support for Background Edits…]]
 
-**2025** · 417 cards
+**2025** · 416 cards
 
 - 2025-12-22 · Other changes: [[Changes/Cline/2025-12-22-2-other-changes-in-v3-46-0|2 other changes in v3.46.0]]
 - 2025-12-22 · Model Support: [[Changes/Cline/2025-12-22-5-model-support-changes-in-v3-46-0|5 Model Support changes in v3.46.0]]
@@ -775,7 +775,6 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2025-11-27 · Editor Experience: [[Changes/Cline/2025-11-27-2-editor-experience-changes-in-v3-38-3|2 Editor Experience changes in v3.38.3]]
 - 2025-11-27 · Files and Data: [[Changes/Cline/2025-11-27-docs-document-proxy-settings-by-dominiccooney-in-https-github-com-cline-cline-pu|docs: Document proxy settings]]
 - 2025-11-27 · Reliability and Performance: [[Changes/Cline/2025-11-27-feat-update-cerebras-models-and-speed-by-sebastiand-cerebras-in-https-github-com|feat: update Cerebras models and speed]]
-- 2025-11-27 · Enterprise and Administration: [[Changes/Cline/2025-11-27-creates-and-refactor-enterprise-docs-by-juanpflores-in-https-github-com-cline-cl|Creates and Refactor Enterprise Docs]]
 - 2025-11-27 · Model Support: [[Changes/Cline/2025-11-27-12-model-support-changes-in-v3-38-3|12 Model Support changes in v3.38.3]]
 - 2025-11-27 · Apps and Integrations: [[Changes/Cline/2025-11-27-feat-hooks-implement-taskcomplete-hook-by-candieduniverse-in-https-github-com-cl|feat(hooks): Implement TaskComplete hook]]
 - 2025-11-27 · Other changes: [[Changes/Cline/2025-11-27-18-other-changes-in-v3-38-3|18 other changes in v3.38.3]]
@@ -798,7 +797,7 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2025-11-13 · Voice and Audio: [[Changes/Cline/2025-11-13-2-voice-and-audio-changes-in-v3-37-0|2 Voice and Audio changes in v3.37.0]]
 - 2025-11-07 · Other changes: [[Changes/Cline/2025-11-07-changeset-version-bump-by-github-actions-bot-in-https-github-com-cline-cline-pul|Changeset version bump by @github-actionsbot in (source link)]]
 - 2025-11-07 · Apps and Integrations: [[Changes/Cline/2025-11-07-add-mcp-tool-usage-to-glm-prompt-by-canvrno-in-https-github-com-cline-cline-pull|Add MCP tool usage to GLM prompt]]
-- 2025-11-07 · Collaboration: [[Changes/Cline/2025-11-07-share-provider-information-by-barreirot-in-https-github-com-cline-cline-pull-733|Share provider information]]
+- 2025-11-07 · Other changes: [[Changes/Cline/2025-11-07-share-provider-information-by-barreirot-in-https-github-com-cline-cline-pull-733|Share provider information]]
 - 2025-11-06 · Model Support: [[Changes/Cline/2025-11-06-complete-telemetry-attribution-for-model-provider-tracking-by-nickbaumann98-in-h|Complete telemetry attribution for model/provider tracking]]
 - 2025-11-06 · Context Window: [[Changes/Cline/2025-11-06-use-context-aware-task-manager-for-quick-auth-by-canvrno-in-https-github-com-cli|Use context-aware task manager for quick auth]]
 - 2025-11-06 · Apps and Integrations: [[Changes/Cline/2025-11-06-8-apps-and-integrations-changes-in-v3-36-0|8 Apps and Integrations changes in v3.36.0]]
@@ -1144,7 +1143,7 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2025-01-06 · Automation and Scheduling: [[Changes/Cline/2025-01-06-there-is-now-a-see-new-changes-button-when-cline-completes-a-task-giving-you-an|There is now a ‘See new changes’ button when Cline completes a task, giving you…]]
 - 2025-01-06 · Editor Experience: [[Changes/Cline/2025-01-06-compare-lets-you-see-a-diff-overview-between-the-snapshot-and-the-current-state|Compare lets you see a diff overview between the snapshot and the current state…]]
 
-**2024** · 59 cards
+**2024** · 57 cards
 
 - 2024-12-18 · Safety and Privacy: [[Changes/Cline/2024-12-18-cline-s-most-requested-feature-is-here-you-can-now-let-cline-work-more-autonomou|Cline's most requested feature is here 🎉 You can now let Cline work more…]]
 - 2024-12-18 · Other changes: [[Changes/Cline/2024-12-18-4-other-changes-in-v3-0-0|4 other changes in v3.0.0]]
@@ -1154,7 +1153,6 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2024-12-12 · Other changes: [[Changes/Cline/2024-12-12-4-other-changes-in-v2-2-0|4 other changes in v2.2.0]]
 - 2024-12-12 · Apps and Integrations: [[Changes/Cline/2024-12-12-3-apps-and-integrations-changes-in-v2-2-0|3 Apps and Integrations changes in v2.2.0]]
 - 2024-12-12 · Search and Browsing: [[Changes/Cline/2024-12-12-the-model-context-protocol-https-github-com-modelcontextprotocol-allows-agents-l|The Model Context Protocol((source link) allows agents…]]
-- 2024-10-28 · Other changes: [[Changes/Cline/2024-10-28-cursor-2024-10-28-08-47-46-https-github-com-user-attachments-assets-12a469b5-ab3|!Cursor 2024-10-28 08 47…]]
 - 2024-10-28 · Model Support: [[Changes/Cline/2024-10-28-cline-now-uses-anthropic-s-new-computer-use-https-www-anthropic-com-news-3-5-mod|Cline now uses Anthropic's new…]]
 - 2024-10-09 · Editor Experience: [[Changes/Cline/2024-10-09-no-more-staring-at-loading-spinners-responses-are-now-streamed-into-the-editor-a|No more staring at loading spinners: Responses are now streamed into the editor…]]
 - 2024-10-09 · Reliability and Performance: [[Changes/Cline/2024-10-09-2-reliability-and-performance-changes-in-v2-0-0|2 Reliability and Performance changes in v2.0.0]]
@@ -1173,7 +1171,6 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2024-09-12 · Other changes: [[Changes/Cline/2024-09-12-4-other-changes-in-v1-6-5|4 other changes in v1.6.5]]
 - 2024-09-12 · Model Support: [[Changes/Cline/2024-09-12-adds-support-for-azure-openai-and-google-gemini-free-for-up-to-15-requests-per-m|Adds support for Azure OpenAI and Google Gemini (free for up to 15 requests per minute!)]]
 - 2024-09-12 · Pricing Model: [[Changes/Cline/2024-09-12-openrouter-now-supports-prompt-caching-they-re-still-working-on-reporting-cache|OpenRouter now supports prompt caching!]]
-- 2024-09-09 · Other changes: [[Changes/Cline/2024-09-09-preview-2024-09-09-16-45-11-https-github-com-user-attachments-assets-9e77780e-a1|!Preview 2024-09-09 16 45…]]
 - 2024-09-09 · Apps and Integrations: [[Changes/Cline/2024-09-09-commands-now-run-directly-in-your-terminal-thanks-to-vscode-1-93-s-new-shell-int|Commands now run directly in your terminal thanks to VSCode 1.93's new shell…]]
 - 2024-09-05 · Editor Experience: [[Changes/Cline/2024-09-05-claude-s-changes-now-appear-in-your-file-s-timeline-allowing-you-to-easily-view|Claude's changes now appear in your file's Timeline, allowing you to easily view…]]
 - 2024-09-05 · Other changes: [[Changes/Cline/2024-09-05-2-other-changes-in-v1-5-27|2 other changes in v1.5.27]]

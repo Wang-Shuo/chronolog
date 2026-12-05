@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 1308ec7b009a394f0210b9b8d9d7a25231ce1e3e72ef3d3cbafcbb8f3e90e117
+machine_hash: d430b52591e2093d4b71ba1296e7ba4dabaf03b7e1888baef2da5db6771e92fb
 product: open-webui
 product_name: Open WebUI
 record:
@@ -63,6 +63,8 @@ type: change
 # **🪲 Debug Logs**: Fixed an issue where debug logs were not being logged properly
 
 **Open WebUI** · 2024-07-17 · [[Themes/developer-workflow|Developer Workflow]] · [Official source](https://github.com/open-webui/open-webui/releases/tag/v0.3.9) · from [[Releases/Open WebUI/open-webui-2024-07-17-v0-3-9-github-165813123-64bcd37a|v0.3.9]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -90,7 +92,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
+- Earliest classified record in the tracked set (unreviewed): 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

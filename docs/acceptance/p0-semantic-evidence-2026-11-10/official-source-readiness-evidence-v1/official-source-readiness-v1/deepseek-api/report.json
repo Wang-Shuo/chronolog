@@ -1,0 +1,12 @@
+{
+  "product": "deepseek-api",
+  "url": "https://api-docs.deepseek.com/updates/",
+  "retrieval_complete": false,
+  "parsing_complete": false,
+  "production_updated": false,
+  "sample_selected": false,
+  "error_type": "ConnectError",
+  "error": "[Errno 8] nodename nor servname provided, or not known",
+  "elapsed_seconds": 0.07648104200779926,
+  "checked_at": "2026-11-11T05:07:23.235352+00:00"
+}

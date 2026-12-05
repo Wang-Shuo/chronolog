@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 23c5c7da916196923f41809158b61d77e6c15dd8495ef58083e3b231c1bf1b4a
+machine_hash: 9e4b155b4fbe219830b90fba7a8ececae90a5abf92a36dd7868d7b2e84c375cf
 product: synthesia
 product_name: Synthesia
 record:
@@ -64,6 +64,8 @@ type: change
 # Synthesia 3.0: you're invited
 
 **Synthesia** · 2025-09-26 · [[Themes/multimodal|Multimodal Input]] · [Official source](https://www.synthesia.io/updates/synthesia-3-0-youre-invited) · from [[Releases/Synthesia/synthesia-2025-09-26-https-www-synthesia-io-updates-synthesia-3-0-youre-invited-d4cbfb6b|Synthesia 3.0: you're invited]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,7 +88,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

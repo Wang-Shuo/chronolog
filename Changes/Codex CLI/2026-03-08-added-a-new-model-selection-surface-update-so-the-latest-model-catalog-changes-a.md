@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 4656dcaed1d6793e4acbe6ebb65f8dd5a0124b092c89d6e9c8cae360c6d7d9e0
+machine_hash: 56e4d7147065717a5610d4b4811b13c98a348be8db0674a199ec1e4ca9f8c7f3
 product: codex-cli
 product_name: Codex CLI
 record:
@@ -54,7 +54,8 @@ record:
   title: Added a new model-selection surface update so the latest model catalog changes…
   type: change
 related_changes:
-- '[[Changes/Replit/2026-03-06-ai-chat-message-truncation|AI Chat message truncation]]'
+- '[[Changes/Devin/2026-03-07-session-status-in-browser-tab|Session Status in Browser
+  Tab]]'
 - '[[Changes/Devin/2026-03-07-install-devin-as-an-app|Install Devin as an App]]'
 - '[[Changes/OpenCode/2026-03-07-2-interface-experience-changes-in-v1-2-21|2 Interface
   Experience changes in v1.2.21]]'
@@ -69,6 +70,8 @@ type: change
 # Added a new model-selection surface update so the latest model catalog changes…
 
 **Codex CLI** · 2026-03-08 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://github.com/openai/codex/releases/tag/rust-v0.112.0) · from [[Releases/Codex CLI/codex-cli-2026-03-08-rust-v0-112-0-github-294459110-d90013b5|0.112.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -97,7 +100,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

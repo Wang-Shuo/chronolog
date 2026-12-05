@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: dc5b599a6dd0566b207ec8898947dfd3e3f676e1f13e5785ea0c934cecc2a6fe
+machine_hash: 16d224fc1f2e9c17e98269fa3293e2b4db3e95081a8438d3b7a416642424d42a
 product: ollama
 product_name: Ollama
 record:
@@ -64,6 +64,8 @@ type: change
 # Ollama 0.24 includes support for the Codex App, OpenAI's desktop experience…
 
 **Ollama** · 2026-05-14 · [[Themes/developer-workflow|Developer Workflow]] · [Official source](https://github.com/ollama/ollama/releases/tag/v0.24.0) · from [[Releases/Ollama/ollama-2026-05-14-v0-24-0-github-322272827-9537ae42|v0.24.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -91,7 +93,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
+- Earliest classified record in the tracked set (unreviewed): 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

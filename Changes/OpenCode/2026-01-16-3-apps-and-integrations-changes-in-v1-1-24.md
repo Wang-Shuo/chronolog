@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: ea245264b6e6d56d0418639f987be9dccd927fb1613087c57278d741ec90a2b1
+machine_hash: 94868b50c15d4effc342786f92588910c436904cde12aacd5ff58e47599bb20d
 product: opencode
 product_name: OpenCode
 record:
@@ -61,6 +61,8 @@ type: change
 # 3 Apps and Integrations changes in v1.1.24
 
 **OpenCode** · 2026-01-16 · [[Themes/apps-integrations|Apps and Integrations]] · Digest · [Official source](https://opencode.ai/changelog/v1.1.24) · from [[Releases/OpenCode/opencode-2026-01-16-v1-1-24-47fd5949|v1.1.24]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -78,13 +80,13 @@ Source: https://opencode.ai/changelog/v1.1.24
 <!-- chronolog:begin region="context" -->
 ## Also in this release
 
-- [[Changes/OpenCode/2026-01-16-3-agent-mode-changes-in-v1-1-24|3 Agent Mode changes in v1.1.24]] · Agent Mode
 - [[Changes/OpenCode/2026-01-16-17-mobile-and-desktop-changes-in-v1-1-24|17 Mobile and Desktop changes in v1.1.24]] · Mobile and Desktop
 - [[Changes/OpenCode/2026-01-16-6-interface-experience-changes-in-v1-1-24|6 Interface Experience changes in v1.1.24]] · Interface Experience
 - [[Changes/OpenCode/2026-01-16-4-developer-workflow-changes-in-v1-1-24|4 Developer Workflow changes in v1.1.24]] · Developer Workflow
 - [[Changes/OpenCode/2026-01-16-2-model-support-changes-in-v1-1-24|2 Model Support changes in v1.1.24]] · Model Support
 - [[Changes/OpenCode/2026-01-16-core-add-oauth-redirect-uri-configuration-for-mcp-servers|Core Add OAuth redirect URI configuration for MCP servers]] · Account and Access
 - [[Changes/OpenCode/2026-01-16-9-other-changes-in-v1-1-24|9 other changes in v1.1.24]] · Other changes
+- [[Changes/OpenCode/2026-01-16-3-agent-mode-changes-in-v1-1-24|3 other changes in v1.1.24]] · Other changes
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
@@ -97,7 +99,7 @@ Source: https://opencode.ai/changelog/v1.1.24
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

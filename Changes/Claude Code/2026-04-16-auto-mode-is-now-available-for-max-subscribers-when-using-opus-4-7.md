@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: expansion
-machine_hash: 6342fab7a82bb92a07bc28a642c6e81ea27a35710e80be4970fae7ea530ef28d
+machine_hash: acf5f19506d77bab65c599960e04f1cc357710ea55198335cb8372450a48da24
 product: claude-code
 product_name: Claude Code
 record:
@@ -51,8 +51,8 @@ record:
   title: Auto mode is now available for Max subscribers when using Opus 4.7
   type: change
 related_changes:
-- '[[Changes/Superwhisper/2026-04-15-tweaks-to-model-library-filtering-interface|Tweaks
-  to model library filtering interface]]'
+- '[[Changes/Raycast/2026-04-15-ai-we-switched-to-gpt-5-4-mini-as-the-free-model-during-the-raycast-beta|AI
+  : We switched to GPT-5.4 Mini as the free model during the Raycast Beta]]'
 - '[[Changes/Claude/2026-04-16-claude-opus-4-7-launch|Claude Opus 4.7 launch]]'
 - '[[Changes/Claude Code/2026-04-16-3-model-support-changes-in-v2-1-111|3 Model Support
   changes in v2.1.111]]'
@@ -67,6 +67,8 @@ type: change
 # Auto mode is now available for Max subscribers when using Opus 4.7
 
 **Claude Code** · 2026-04-16 · [[Themes/model-support|Model Support]] · Expansion · [Official source](https://github.com/anthropics/claude-code/releases/tag/v2.1.111) · from [[Releases/Claude Code/claude-code-2026-04-16-v2-1-111-github-309911692-a3025e78|v2.1.111]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -101,7 +103,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

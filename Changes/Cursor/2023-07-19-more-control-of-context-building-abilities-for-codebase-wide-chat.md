@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: b10c3fe03c0e4ebf6e7479ed0d1958452ac6e41b3f106a8cf015e1a100a64a89
+machine_hash: d56dcc9a566a36ee88248e6ddc11e54f12aa94949fd7b9422df2b7d3ffab1216
 product: cursor
 product_name: Cursor
 record:
@@ -58,6 +58,8 @@ type: change
 # More control of context building abilities for codebase-wide chat
 
 **Cursor** · 2023-07-19 · [[Themes/context-window|Context Window]] · [Official source](https://cursor.com/changelog/0-2-49) · from [[Releases/Cursor/cursor-2023-07-19-0-2-49-https-cursor-com-changelog-0-2-49-69872598|Advanced context for codebase-wide chat]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -82,7 +84,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

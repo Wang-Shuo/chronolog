@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 09aec4a72dbe60e45645d80a1ff582b2af9ec34a64ad16604b2669256bcecd31
+machine_hash: f18988c172264373074214bff5f4385f2f6ecae56fa2811fa22873602f1fcd53
 product: descript
 product_name: Descript
 record:
@@ -73,6 +73,8 @@ type: change
 # Improved filler word removal—Avoid harsh cuts
 
 **Descript** · 2025-06-05 · [[Themes/editor-experience|Editor Experience]] · [Official source](https://feedback.descript.com/changelog/release-roundupjune-5th-2025) · from [[Releases/Descript/descript-2025-06-05-6841ee1b9657d2b26e00c125-386b248a|Release roundup—June 5th, 2025]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -102,7 +104,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

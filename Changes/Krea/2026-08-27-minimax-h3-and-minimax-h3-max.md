@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 496946e881822afc77a38371c64713506b77cd15e872230127f3668e6bcf8ab0
+machine_hash: f02a8d8dcdcf410829c6c94d15cb904d05037d3c29f9d653ab692740ee120cd1
 product: krea
 product_name: Krea
 record:
@@ -61,6 +61,12 @@ record:
   source_release: krea-2026-08-27-2026-08-27-minimax-h3-and-h3-max-gemini-omni-flash-1-1-and-a-wor-7350de0b
   source_type: krea_changelog
   theme: model-support
+  theme_review:
+    rationale: The archived excerpt supports this product/theme scope.
+    reviewed_on: '2026-11-10'
+    reviewer: Codex · archived-evidence semantic review
+    source_sha256: b91a3db2537ef01eb84f6c3763a288213d2acbddba9c6cf1216287bd56814081
+    theme: model-support
   title: MiniMax H3 and MiniMax H3 Max
   type: change
 related_changes:
@@ -80,6 +86,8 @@ type: change
 # MiniMax H3 and MiniMax H3 Max
 
 **Krea** · 2026-08-27 · [[Themes/model-support|Model Support]] · Launch · [Official source](https://www.krea.ai/docs/changelog) · from [[Releases/Krea/krea-2026-08-27-2026-08-27-minimax-h3-and-h3-max-gemini-omni-flash-1-1-and-a-wor-7350de0b|MiniMax H3 and H3 Max, Gemini Omni Flash 1.1, and a workspace usage API]]
+
+Theme classification reviewed: 2026-11-10 · Codex · archived-evidence semantic review. This is not a capability launch-date review.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -113,7 +121,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

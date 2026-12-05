@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 655a46b211b30cee938fe58072b06cb073ac4b1206d26efac3f5886cc98944cc
+machine_hash: c6e259856e64fea57615fca85f49b35ead38defc9a9b4ea101dc406bed90d490
 product: chatgpt
 product_name: ChatGPT
 record:
@@ -43,8 +43,8 @@ record:
   title: ChatGPT now supports a limited selection of languages in the interface
   type: change
 related_changes:
-- '[[Changes/Raycast/2022-11-09-root-search-application-names-should-be-correctly-localized-even-if-spotlight-in|Root
-  Search: Application names should be correctly localized even if Spotlight…]]'
+- '[[Changes/Raycast/2022-10-26-ventura-settings-improved-compatibility-with-settings-in-ventura-including-suppo|Ventura
+  Settings: Improved compatibility with settings in Ventura, including support…]]'
 - '[[Changes/Raycast/2023-05-24-theme-studio-the-color-indicators-in-the-inspector-now-have-borders-to-improve-a|Theme
   Studio: The color indicators in the inspector now have borders to improve…]]'
 - '[[Changes/Superwhisper/2023-08-17-new-accessibility-installation-dialog-and-confirmation-flow|New
@@ -60,6 +60,8 @@ type: change
 # ChatGPT now supports a limited selection of languages in the interface
 
 **ChatGPT** · 2023-09-11 · [[Themes/accessibility-localization|Accessibility and Localization]] · [Official source](https://help.openai.com/en/articles/6825453-chatgpt-release-notes#chatgpt-language-support-alpha-on-web) · from [[Releases/ChatGPT/chatgpt-2023-09-11-chatgpt-language-support-alpha-on-web-2a9614e3|ChatGPT language support - Alpha on web]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -84,7 +86,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-11-19 · Raycast · [[Changes/Raycast/2020-11-19-improved-searching-for-localized-application-and-preference-names|Improved searching for localized application and preference names]]
+- Earliest classified record in the tracked set (unreviewed): 2020-11-19 · Raycast · [[Changes/Raycast/2020-11-19-improved-searching-for-localized-application-and-preference-names|Improved searching for localized application and preference names]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

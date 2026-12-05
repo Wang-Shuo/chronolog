@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: a263bf633ae6c6cad668a557ebc665570a19ef43f2168eb6077dda2247b93140
+machine_hash: f039905209925f2343f13c483b2eef35b4470c94a3d3119f530397e1b99d9826
 product: ollama
 product_name: Ollama
 record:
@@ -58,6 +58,8 @@ type: change
 # `ollama create` can now import Phi-3 models from Safetensors
 
 **Ollama** · 2024-08-13 · [[Themes/model-support|Model Support]] · [Official source](https://github.com/ollama/ollama/releases/tag/v0.3.6) · from [[Releases/Ollama/ollama-2024-08-13-v0-3-6-github-170052645-0cbb2851|v0.3.6]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -83,7 +85,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

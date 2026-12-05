@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 35e38385167416e2aa6e020139e79af87dacee97c7db911ec3553efdc57f2e69
+machine_hash: 5e1d216450e2cd9ead5cb646d0fd42608e67e8d482b0e8737cd7adcef2741370
 product: cline
 product_name: Cline
 record:
@@ -58,6 +58,8 @@ type: change
 # Reasoning tokens are no longer counted twice in token usage
 
 **Cline** · 2026-09-30 · [[Themes/context-window|Context Window]] · [Official source](https://github.com/cline/cline/releases/tag/v4.1.22) · from [[Releases/Cline/cline-2026-09-30-v4-1-22-github-399711754-cf15d339|v4.1.22]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -84,7 +86,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

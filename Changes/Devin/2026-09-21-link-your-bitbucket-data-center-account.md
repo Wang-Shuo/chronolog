@@ -19,7 +19,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 9ddeea6b5523daf2c9f94966c93e37ed2d3bc161ac8ba27ba3604d9c1b4a012d
+machine_hash: 05b004d91cc6ee4f3d4096a86de59433328b40fea874473ea243884fdb589aca
 product: devin
 product_name: Devin
 record:
@@ -48,10 +48,10 @@ record:
   title: Link Your Bitbucket Data Center Account
   type: change
 related_changes:
-- '[[Changes/Claude Code/2026-09-17-added-the-signed-in-account-to-claude-apps-gateway-sign-in-when-the-gateway-name|Added
-  the signed-in account to Claude apps gateway sign-in]]'
-- '[[Changes/Codex CLI/2026-09-17-6-account-and-access-changes-in-rust-v0-155-0|6
-  Account and Access changes in rust-v0.155.0]]'
+- '[[Changes/Runway/2026-09-17-runway-is-now-available-as-a-plugin-in-grok-bot-sign-in-with-your-runway-account|Runway
+  MCP for Grok Bot]]'
+- '[[Changes/Devin/2026-09-18-connect-enterprise-mcps-with-your-own-account|Connect
+  Enterprise MCPs with Your Own Account]]'
 - '[[Changes/OpenClaw/2026-09-19-28-account-and-access-changes-in-v2026-9-5|28 Account
   and Access changes in v2026.9.5]]'
 source_release: '[[Releases/Devin/devin-2026-09-21-2026-09-21-6d2d4d80|devin-2026-09-21-2026-09-21-6d2d4d80]]'
@@ -65,6 +65,8 @@ type: change
 # Link Your Bitbucket Data Center Account
 
 **Devin** · 2026-09-21 · [[Themes/account-access|Account and Access]] · Launch · [Official source](https://docs.devin.ai/release-notes/2026) · from [[Releases/Devin/devin-2026-09-21-2026-09-21-6d2d4d80|Devin updates — 2026-09-21]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -82,7 +84,7 @@ type: change
 - [[Changes/Devin/2026-09-21-devin-review-for-bitbucket-data-center|Devin Review for Bitbucket Data Center]] · Developer Workflow
 - [[Changes/Devin/2026-09-21-google-workspace-mcps-through-plugins|Google Workspace MCPs Through Plugins]] · Apps and Integrations
 - [[Changes/Devin/2026-09-21-npx-devin-review-cli-retired|npx devin-review CLI Retired]] · Editor Experience
-- [[Changes/Devin/2026-09-21-shell-command-durations-in-the-worklog|Shell Command Durations in the Worklog]] · Agent Mode
+- [[Changes/Devin/2026-09-21-shell-command-durations-in-the-worklog|Shell Command Durations in the Worklog]] · Developer Workflow
 - [[Changes/Devin/2026-09-21-personal-mcp-servers-are-private|Personal MCP Servers Are Private]] · Apps and Integrations
 - [[Changes/Devin/2026-09-21-file-tree-smart-diffs-and-open-in-editor-in-the-pr-tab|File Tree, Smart Diffs, and Open in Editor in the PR Tab]] · Editor Experience
 - [[Changes/Devin/2026-09-21-azure-devops-improvements|Azure DevOps Improvements]] · Developer Workflow
@@ -102,7 +104,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

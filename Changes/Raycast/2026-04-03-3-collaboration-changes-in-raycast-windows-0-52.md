@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 5e1c424386051bacb1d0c04550aeb7e55cd5dfe7387ebdde1a0c1b8cdd6f5e25
+machine_hash: 58b57f0e1997c79fe421d2048194d9c3d9343d71b77b72a6cbd09e463af43b06
 product: raycast
 product_name: Raycast
 record:
@@ -47,7 +47,7 @@ record:
   title: 3 Collaboration changes in Raycast windows 0.52
   type: change
 related_changes:
-- '[[Changes/Devin/2026-04-01-add-or-create-team|Add or Create Team]]'
+- '[[Changes/ElevenLabs/2026-04-01-voices|Voices]]'
 - '[[Changes/Cursor/2026-04-02-2-collaboration-changes-in-3-0|2 Collaboration changes
   in 3.0]]'
 - '[[Changes/Devin/2026-04-03-organization-terminology|Organization Terminology]]'
@@ -62,6 +62,8 @@ type: change
 # 3 Collaboration changes in Raycast windows 0.52
 
 **Raycast** · 2026-04-03 · [[Themes/collaboration|Collaboration]] · Digest · [Official source](https://www.raycast.com/changelog/windows/0-52) · from [[Releases/Raycast/raycast-2026-04-03-windows-0-52-8ff3f756|Raycast windows 0.52]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -96,7 +98,7 @@ Source: https://www.raycast.com/changelog/windows/0-52
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
+- Earliest classified record in the tracked set (unreviewed): 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

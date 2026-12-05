@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: e1dc2d24c4b908bae7fddf22f815390d740d0274c7c774678bcdb4ff63c36465
+machine_hash: 5ae37641f4d382eeb9d3e32027016b451e824f2ee6e45be8f82e8f44d68851ae
 product: replit
 product_name: Replit
 record:
@@ -55,6 +55,8 @@ type: change
 # Integrations
 
 **Replit** · 2026-04-10 · [[Themes/apps-integrations|Apps and Integrations]] · Launch · [Official source](https://docs.replit.com/updates/2026/04/10/changelog) · from [[Releases/Replit/replit-2026-04-10-2026-04-10-5fcce17c|Replit updates — 2026-04-10]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -69,7 +71,6 @@ type: change
 - [[Changes/Replit/2026-04-10-past-invoices-in-usage-page|Past invoices in usage page]] · Pricing Model
 - [[Changes/Replit/2026-04-10-revenuecat-app-store-connect-sync|RevenueCat App Store Connect sync]] · Apps and Integrations
 - [[Changes/Replit/2026-04-10-choose-where-your-app-runs-with-publishing-geography|Choose where your app runs with publishing geography]] · Reliability and Performance
-- [[Changes/Replit/2026-04-10-agent|Agent]] · Agent Mode
 - [[Changes/Replit/2026-04-10-connectors-available-on-all-paid-plans|Connectors available on all paid plans]] · Apps and Integrations
 - [[Changes/Replit/2026-04-10-databricks-apps-integration|Databricks Apps integration]] · Apps and Integrations
 - [[Changes/Replit/2026-04-10-razorpay-payments-for-india|Razorpay payments for India]] · Pricing Model
@@ -86,7 +87,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

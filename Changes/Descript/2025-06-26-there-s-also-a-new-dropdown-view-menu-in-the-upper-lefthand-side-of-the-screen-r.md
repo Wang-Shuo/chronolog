@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 35718bcfaa7465d49d3c301be0ebb57f85912044b51828077c2123948207e8d0
+machine_hash: ae6658b370910ae8bc19fefc81348401d21454cb30fb4db3c5ad7d4216c6fc00
 product: descript
 product_name: Descript
 record:
@@ -81,6 +81,8 @@ type: change
 # There’s also a new dropdown *View* menu in the upper lefthand side of the screen…
 
 **Descript** · 2025-06-26 · [[Themes/editor-experience|Editor Experience]] · [Official source](https://feedback.descript.com/changelog/the-new-timeline-is-on) · from [[Releases/Descript/descript-2025-06-26-685dcfebdae93acd4370d711-3b49d7b8|The new timeline is ON]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -119,7 +121,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

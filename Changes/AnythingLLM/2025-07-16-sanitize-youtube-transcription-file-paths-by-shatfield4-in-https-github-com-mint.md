@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 78ee315c33b1cb13a4315653305a07c9ba169ce587df676c085bfbff28afb43f
+machine_hash: 133ccb2889c20916e6bcb050d014784367e8a09fbff0f2a3782a2e0145a1ced8
 product: anythingllm
 product_name: AnythingLLM
 record:
@@ -57,6 +57,8 @@ type: change
 # Sanitize youtube transcription file paths
 
 **AnythingLLM** · 2025-07-16 · [[Themes/voice|Voice and Audio]] · [Official source](https://github.com/Mintplex-Labs/anything-llm/releases/tag/v1.8.4) · from [[Releases/AnythingLLM/anythingllm-2025-07-16-v1-8-4-github-232934165-ae93a018|AnythingLLM 1.8.4]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -83,7 +85,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

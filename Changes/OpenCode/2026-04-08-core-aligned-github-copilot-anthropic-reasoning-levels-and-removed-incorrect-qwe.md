@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 18adeae7987e9d87d367f814cc16347a4fe7886ee89ac8881568a86414ccdeac
+machine_hash: ccb75466bc10d22111ee9c13585f06848e73260761324e115fa6e9c6388e0d63
 product: opencode
 product_name: OpenCode
 record:
@@ -62,6 +62,8 @@ type: change
 # Core Aligned GitHub Copilot Anthropic reasoning levels and removed incorrect Qwen variants
 
 **OpenCode** · 2026-04-08 · [[Themes/editor-experience|Editor Experience]] · [Official source](https://opencode.ai/changelog/v1.4.0) · from [[Releases/OpenCode/opencode-2026-04-08-v1-4-0-d8caa806|v1.4.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -93,7 +95,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

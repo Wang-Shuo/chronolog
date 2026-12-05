@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 9d6a4a9f2dcb67f13cb3675d8d3c9fc8743e4cf9a8c51043dd1e0a6310d7e1d6
+machine_hash: a417caa1e8f12e6700f3a10799741c1473041a63c763b12e75efdcf65a265821
 product: opencode
 product_name: OpenCode
 record:
@@ -60,6 +60,8 @@ type: change
 # Core Restored ACP session model, effort, mode, and reasoning chunk boundaries…
 
 **OpenCode** · 2026-09-14 · [[Themes/model-support|Model Support]] · [Official source](https://opencode.ai/changelog/v1.18.31) · from [[Releases/OpenCode/opencode-2026-09-14-v1-18-31-8ff51f8b|v1.18.31]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -85,7 +87,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

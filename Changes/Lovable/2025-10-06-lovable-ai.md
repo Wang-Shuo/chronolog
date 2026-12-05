@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 62029a54fee850e6c53f9b7aaf25c3f4cef8f9cc4f3262ef2eccc87f18f5ab7a
+machine_hash: 46b6332aadf218d0b79d461f3cdf026c61fe1e237ca76848f642a1ea393e0831
 product: lovable
 product_name: Lovable
 record:
@@ -78,6 +78,8 @@ type: change
 # Lovable AI**
 
 **Lovable** · 2025-10-06 · [[Themes/model-support|Model Support]] · Launch · [Official source](https://docs.lovable.dev/changelog) · from [[Releases/Lovable/lovable-2025-10-06-2025-10-06-d7db7508|Lovable updates — 2025-10-06]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -100,7 +102,7 @@ type: change
 ## Also in this release
 
 - [[Changes/Lovable/2025-10-06-lovable-cloud|Lovable Cloud]] · Account and Access
-- [[Changes/Lovable/2025-10-06-turn-your-files-into-apps|Turn your files into apps]] · Apps and Integrations
+- [[Changes/Lovable/2025-10-06-turn-your-files-into-apps|Turn your files into apps]] · Presentation Creation
 - [[Changes/Lovable/2025-10-06-voice-mode|Voice mode]] · Voice and Audio
 - [[Changes/Lovable/2025-10-06-stripe-integration|Stripe integration]] · Apps and Integrations
 - [[Changes/Lovable/2025-10-06-better-workspace-management|Better workspace management]] · Safety and Privacy
@@ -120,7 +122,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

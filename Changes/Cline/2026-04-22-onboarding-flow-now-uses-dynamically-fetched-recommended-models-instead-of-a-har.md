@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: ab0f1f1f09b2916d9b1803bc1fcd66144b8d3297ae646517bf3101c099a8d643
+machine_hash: f08e6263398489778571800619ab1187ff80f858cffe80d5e77bc2769b0b2de0
 product: cline
 product_name: Cline
 record:
@@ -59,6 +59,8 @@ type: change
 # Onboarding flow now uses dynamically fetched recommended models instead…
 
 **Cline** · 2026-04-22 · [[Themes/model-support|Model Support]] · [Official source](https://github.com/cline/cline/releases/tag/v3.80.0) · from [[Releases/Cline/cline-2026-04-22-v3-80-0-github-312385304-eee3574e|v3.80.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -85,7 +87,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

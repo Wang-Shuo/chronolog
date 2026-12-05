@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 6536f53875bd01f6e40a62fe3539b97fd147a0253c48c14d2094c36cf0c24464
+machine_hash: 229592fef50596f40b03d34fd2ce1b7d67298dd80081721fd55e0e53b9a95d4e
 product: descript
 product_name: Descript
 record:
@@ -64,6 +64,8 @@ type: change
 # Prefer the old way?
 
 **Descript** · 2025-07-23 · [[Themes/editor-experience|Editor Experience]] · Launch · [Official source](https://feedback.descript.com/changelog/the-new-underlord-now-on-for-everyone-beta) · from [[Releases/Descript/descript-2025-07-23-68800d1d96f9ab50855f2e36-280ea402|The New Underlord: Now on for everyone (beta)]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -89,7 +91,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

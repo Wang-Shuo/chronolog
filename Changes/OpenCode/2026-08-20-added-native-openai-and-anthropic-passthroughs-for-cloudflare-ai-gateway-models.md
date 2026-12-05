@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 089e5f98be7ac97b65d33861f248708f8ff89d2b208b409a4044facd45fccf28
+machine_hash: 60c5dd7e22b8e63476f1285771bc2a551b876e0f68295a448cceed88161e801f
 product: opencode
 product_name: OpenCode
 record:
@@ -60,6 +60,8 @@ type: change
 # Added native OpenAI and Anthropic passthroughs for Cloudflare AI Gateway models
 
 **OpenCode** · 2026-08-20 · [[Themes/model-support|Model Support]] · Launch · [Official source](https://opencode.ai/changelog/v1.18.19) · from [[Releases/OpenCode/opencode-2026-08-20-v1-18-19-508fcbd5|v1.18.19]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,7 +89,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

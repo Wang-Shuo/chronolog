@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: f844fc3f9d158a0f912c14e89dc71f490edc1d1fd39a966c06a308d39c20def0
+machine_hash: e292eaed2b99d8d8c195e479119228bcc29f2d91e471e7978f105b35470ee55a
 product: heygen
 product_name: HeyGen
 record:
@@ -75,6 +75,8 @@ type: change
 # The thing that makes a video feel real isn't just the camera or the lighting
 
 **HeyGen** · 2026-05-18 · [[Themes/multimodal|Multimodal Input]] · [Official source](https://heygen.noticeable.news/publications/introducing-custom-motion-for-avatar-v) · from [[Releases/HeyGen/heygen-2026-05-18-https-heygen-noticeable-news-publications-introducing-custom-mot-2f2333e6|Introducing Custom Motion for Avatar V]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -106,7 +108,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

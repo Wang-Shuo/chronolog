@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: pricing
-machine_hash: 3b8778f50f13d6c3f71353b4f4a96ecf60735bc639facaae68a999d161bd5254
+machine_hash: 6a8b6ee0a9fcbdf3b5c8173ac48d6c206978e6fefd2c95a09a0636596c67d3da
 product: claude-code
 product_name: Claude Code
 record:
@@ -47,12 +47,12 @@ record:
     managed…
   type: change
 related_changes:
+- '[[Changes/OpenClaw/2026-09-11-3-pricing-model-changes-in-v2026-9-4|3 Pricing Model
+  changes in v2026.9.4]]'
 - '[[Changes/Raycast/2026-09-11-tasks-like-these-cost-more-to-run-than-a-single-question-which-is-why-this-relea|Tasks
   like these cost more to run than a single question, which is why this release…]]'
 - '[[Changes/Raycast/2026-09-11-tasks-like-these-cost-more-to-run-than-a-single-question-which-is-why-this-relea-58f43c|Tasks
   like these cost more to run than a single question, which is why this release…]]'
-- '[[Changes/Qoder/2026-09-12-creative-achievements-your-profile-now-includes-credits-and-activity-stats-along|Creative
-  achievements: Your profile now includes Credits and activity stats, along…]]'
 source_release: '[[Releases/Claude Code/claude-code-2026-09-14-v2-1-271-github-388664071-570fd44f|claude-code-2026-09-14-v2-1-271-github-388664071-570fd44f]]'
 source_type: github_releases
 theme: pricing-model
@@ -64,6 +64,8 @@ type: change
 # Added support for a `multiplier` above 1, up to 10, in the `modelPricing` managed…
 
 **Claude Code** · 2026-09-14 · [[Themes/pricing-model|Pricing Model]] · Pricing · [Official source](https://github.com/anthropics/claude-code/releases/tag/v2.1.271) · from [[Releases/Claude Code/claude-code-2026-09-14-v2-1-271-github-388664071-570fd44f|v2.1.271]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -92,14 +94,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Pricing Model
 
-- Earlier: 2026-09-12 · Qoder · [[Changes/Qoder/2026-09-12-creative-achievements-your-profile-now-includes-credits-and-activity-stats-along|Creative achievements: Your profile now includes Credits and activity stats, along…]]
+- Earlier: 2026-09-11 · Raycast · [[Changes/Raycast/2026-09-11-tasks-like-these-cost-more-to-run-than-a-single-question-which-is-why-this-relea-58f43c|Tasks like these cost more to run than a single question, which is why this release…]]
 - Later: 2026-09-16 · GitHub Copilot CLI · [[Changes/GitHub Copilot CLI/2026-09-16-usage-shows-per-model-ai-credit-consumption-in-usage-breakdowns|/usage shows per-model AI Credit consumption in usage breakdowns]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

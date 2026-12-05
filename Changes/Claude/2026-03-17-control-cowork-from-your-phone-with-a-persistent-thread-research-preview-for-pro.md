@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: launch
-machine_hash: 25ae63ea874638baa35b0f5780efc7cbb99291f8d0dd78ab3790be9ea119218d
+machine_hash: d475ba1e0aa74e07a82cd78a6bc2392225d1700c2cd51562e0255c867643c3b0
 product: claude
 product_name: Claude
 record:
@@ -47,6 +47,12 @@ record:
   source_release: claude-2026-03-17-2026-03-17-1e9b9cb5
   source_type: claude_changelog
   theme: agent-mode
+  theme_review:
+    rationale: The archived excerpt supports this product/theme scope.
+    reviewed_on: '2026-11-10'
+    reviewer: Codex · archived-evidence semantic review
+    source_sha256: ad88a10ab799d25e9123496ed0c7f3a2af264209e7aef13b9a1d43594519b1f3
+    theme: agent-mode
   title: Control Cowork from your phone with a persistent thread (research preview
     for Pro/Max)
   type: change
@@ -68,6 +74,8 @@ type: change
 # Control Cowork from your phone with a persistent thread (research preview for Pro/Max)
 
 **Claude** · 2026-03-17 · [[Themes/agent-mode|Agent Mode]] · Launch · [Official source](https://support.claude.com/en/articles/12138966-release-notes#h_6dc0f7cd1b) · from [[Releases/Claude/claude-2026-03-17-2026-03-17-1e9b9cb5|Claude updates — 2026-03-17]]
+
+Theme classification reviewed: 2026-11-10 · Codex · archived-evidence semantic review. This is not a capability launch-date review.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -90,7 +98,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

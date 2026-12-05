@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: c663849642d3f0f822a54b2bf1e121ce1646e34917105a730645c7fb43b25164
+machine_hash: c59d508d630cbaed283ec2e78805c26e1cf653264908f7a83e95ed0858c99bc6
 product: descript
 product_name: Descript
 record:
@@ -77,6 +77,8 @@ type: change
 # A new look for Scenes—Stable frame
 
 **Descript** · 2025-04-08 · [[Themes/file-data|Files and Data]] · Launch · [Official source](https://feedback.descript.com/changelog/release-version-112) · from [[Releases/Descript/descript-2025-04-08-67f566b464be60e217c949ee-140ce254|Release Version 112]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -110,7 +112,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-in-document-export-there-s-a-field-where-the-user-can-add-the-number-of-seconds|Timecode offset]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-in-document-export-there-s-a-field-where-the-user-can-add-the-number-of-seconds|Timecode offset]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

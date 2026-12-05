@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: ebfeca58bbb5eee58f3795e570848c2787bab0aac5f6af91a616277a05791fd7
+machine_hash: 696e83f39da7399c915beac2d34a3d2e4153a6204e83b05b93841777d679ea95
 product: openclaw
 product_name: OpenClaw
 record:
@@ -106,12 +106,11 @@ record:
   title: 14 Memory and Personalization changes in v2026.9.4
   type: change
 related_changes:
-- '[[Changes/Codex CLI/2026-09-09-2-memory-and-personalization-changes-in-rust-v0-154-0|2
-  Memory and Personalization changes in rust-v0.154.0]]'
 - '[[Changes/Claude Code/2026-09-10-2-memory-and-personalization-changes-in-v2-1-268|2
   Memory and Personalization changes in v2.1.268]]'
 - '[[Changes/Dify/2026-09-10-2-memory-and-personalization-changes-in-1-17-1|2 Memory
   and Personalization changes in 1.17.1]]'
+- '[[Changes/Windsurf/2026-09-10-devin-desktop|Devin Desktop]]'
 source_release: '[[Releases/OpenClaw/openclaw-2026-09-11-v2026-9-4-6cdeafb2|openclaw-2026-09-11-v2026-9-4-6cdeafb2]]'
 source_type: openclaw_changelog
 theme: memory
@@ -123,6 +122,8 @@ type: change
 # 14 Memory and Personalization changes in v2026.9.4
 
 **OpenClaw** · 2026-09-11 · [[Themes/memory|Memory and Personalization]] · Digest · [Official source](https://docs.openclaw.ai/releases/2026.9.4) · from [[Releases/OpenClaw/openclaw-2026-09-11-v2026-9-4-6cdeafb2|v2026.9.4]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -194,14 +195,14 @@ Source: https://docs.openclaw.ai/releases/2026.9.4
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Memory and Personalization
 
-- Earlier: 2026-09-10 · Dify · [[Changes/Dify/2026-09-10-2-memory-and-personalization-changes-in-1-17-1|2 Memory and Personalization changes in 1.17.1]]
+- Earlier: 2026-09-10 · Windsurf · [[Changes/Windsurf/2026-09-10-devin-desktop|Devin Desktop]]
 - Later: 2026-09-11 · Raycast · [[Changes/Raycast/2026-09-11-projects|Projects]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-20 · ChatGPT · [[Changes/ChatGPT/2023-07-20-we-re-starting-to-roll-out-custom-instructions-giving-you-more-control-over-chat-37833c|Custom instructions are rolling out in beta]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-20 · ChatGPT · [[Changes/ChatGPT/2023-07-20-we-re-starting-to-roll-out-custom-instructions-giving-you-more-control-over-chat-37833c|Custom instructions are rolling out in beta]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 9f2340305f3fe35cb5c2b065e0a36be32efff3a6bfc2d97d5497f399c5dc877a
+machine_hash: 57cba88bea7f29b653b0c67fc1ae1dba724c7fb9255363a188e4b5b0850adc06
 product: cline
 product_name: Cline
 record:
@@ -60,6 +60,8 @@ type: change
 # Separate plan act model settings
 
 **Cline** · 2025-07-22 · [[Themes/model-support|Model Support]] · [Official source](https://github.com/cline/cline/releases/tag/v3.19.8) · from [[Releases/Cline/cline-2025-07-22-v3-19-8-github-234341731-78a40b25|v3.19.8]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -90,7 +92,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

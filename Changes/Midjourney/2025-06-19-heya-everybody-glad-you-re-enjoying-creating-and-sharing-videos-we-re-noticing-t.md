@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 9819b5177d560054fa7afd3755de6d2032a3feecb94f2518050a1f4867604b07
+machine_hash: 69db8de7749667c76c8504e2dd34da7240cac4b317b5647c117706f431f1af81
 product: midjourney
 product_name: Midjourney
 record:
@@ -64,6 +64,8 @@ type: change
 # Heya everybody! Glad you're enjoying creating and sharing videos
 
 **Midjourney** · 2025-06-19 · [[Themes/collaboration|Collaboration]] · [Official source](https://updates.midjourney.com/save-for-social-media/) · from [[Releases/Midjourney/midjourney-2025-06-19-https-updates-midjourney-com-save-for-social-media-6b0131f6|Save for Social Media]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -90,7 +92,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
+- Earliest classified record in the tracked set (unreviewed): 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

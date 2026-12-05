@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: edb419d11b7d33c6ac374643a279fc7ab375a0e89f22dcbb08dfc68f7c3c994b
+machine_hash: f567fe4234d6a58b3d1f66388efe7da1c4ce7a469600d80f5dacc8f04ae38ee8
 product: raycast
 product_name: Raycast
 record:
@@ -63,6 +63,8 @@ type: change
 # General : All menu components (action panel, navigation filter, select, etc) now…
 
 **Raycast** · 2025-10-29 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://www.raycast.com/changelog/windows/0-34) · from [[Releases/Raycast/raycast-2025-10-29-windows-0-34-1b9f7b28|Raycast windows 0.34]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -90,7 +92,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

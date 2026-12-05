@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: ed42650010099445f71bf50b414b5a39fe6161eaa00d71f59b5627bad7be0028
+machine_hash: 6035d24dcafa6f207659a4859afa6ada18bcbd3bb8ce5d24c3a13a36ba7f35c2
 product: midjourney
 product_name: Midjourney
 record:
@@ -56,6 +56,8 @@ type: change
 # Performance
 
 **Midjourney** · 2026-08-21 · [[Themes/reliability-performance|Reliability and Performance]] · Launch · [Official source](https://updates.midjourney.com/changelog-8-20-26/) · from [[Releases/Midjourney/midjourney-2026-08-21-https-updates-midjourney-com-changelog-8-20-26-14cf073b|Changelog - 8/20/26]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -83,7 +85,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

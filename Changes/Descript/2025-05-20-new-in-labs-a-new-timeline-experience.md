@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 55c35c8a83bc56826d35157815bfbf3c49a42352d22d884abaf797bac5864a4b
+machine_hash: 64292964ae97bad01def24682a078dfa958008a0faac294ce099496426af94b7
 product: descript
 product_name: Descript
 record:
@@ -87,6 +87,8 @@ type: change
 # New in Labs—a new Timeline experience
 
 **Descript** · 2025-05-20 · [[Themes/interface-experience|Interface Experience]] · Launch · [Official source](https://feedback.descript.com/changelog/release-version-115) · from [[Releases/Descript/descript-2025-05-20-682cac4b8d31e9e45a3c1a02-872bcfa7|Release Version 115]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -113,9 +115,9 @@ type: change
 ## Also in this release
 
 - [[Changes/Descript/2025-05-20-ai-video-maker-updates|AI video maker updates]] · Multimodal Input
-- [[Changes/Descript/2025-05-20-drive-invite-links|Drive invite links]] · Collaboration
 - [[Changes/Descript/2025-05-20-avatar-update|Avatar update]] · Video Generation
 - [[Changes/Descript/2025-05-20-improved-image-generation|Improved image generation]] · Image Generation
+- [[Changes/Descript/2025-05-20-drive-invite-links|Drive invite links]] · Other changes
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
@@ -128,7 +130,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

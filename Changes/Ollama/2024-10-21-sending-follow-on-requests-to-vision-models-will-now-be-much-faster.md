@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: a1fb4773ecfa92690d994c00c918707e14df5319450e6f9b5d7c0008f93b558c
+machine_hash: c801a26141e7c20632bf989a6dcc57348001d17dd14b87766ae1287d4a976366
 product: ollama
 product_name: Ollama
 record:
@@ -72,6 +72,8 @@ type: change
 # Sending follow on requests to vision models will now be much faster
 
 **Ollama** · 2024-10-21 · [[Themes/reliability-performance|Reliability and Performance]] · [Official source](https://github.com/ollama/ollama/releases/tag/v0.4.0) · from [[Releases/Ollama/ollama-2024-10-21-v0-4-0-github-180776078-441b6d9b|v0.4.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -97,7 +99,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

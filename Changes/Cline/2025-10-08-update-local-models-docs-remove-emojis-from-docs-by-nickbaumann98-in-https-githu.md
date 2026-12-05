@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 9c3eee7428daaec597af2bb1b88375ac867641d8d0834ffb6a7a0d4f4433247a
+machine_hash: c8b44a0b0b0e2ce5038237543d1bac53ead8e617e5dff59456655370ba4f623e
 product: cline
 product_name: Cline
 record:
@@ -58,6 +58,8 @@ type: change
 # Update local models docs & remove emojis from Docs
 
 **Cline** · 2025-10-08 · [[Themes/model-support|Model Support]] · [Official source](https://github.com/cline/cline/releases/tag/v3.32.7) · from [[Releases/Cline/cline-2025-10-08-v3-32-7-github-253184994-00247f69|v3.32.7]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -84,7 +86,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

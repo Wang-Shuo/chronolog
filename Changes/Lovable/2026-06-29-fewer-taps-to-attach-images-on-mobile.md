@@ -1,23 +1,24 @@
 ---
 card_id: lovable-2026-06-29-1de812
 date: '2026-06-29'
-description: 'Lovable · 2026-06-29 · Mobile and Desktop: On the [Lovable mobile app](https://docs.lovable.dev/integrations/lovable-mobile-app.md),
-  attaching an image to a…'
+description: 'Lovable · 2026-06-29 · Interface Experience: On the [Lovable mobile
+  app](https://docs.lovable.dev/integrations/lovable-mobile-app.md), attaching an
+  image to a…'
 diffusion:
-  first_in_tracked: '[[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command
-    + R to insert a speaker label (ctrl + R on Windows)]]'
+  first_in_tracked: '[[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed
+    Sidebar]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 2787
+  lag_days: 2633
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
-  theme: mobile-desktop
+  theme: interface-experience
   tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 94d14dc23a443608513baf1e2169c9e2f320806c147c5259731ff272e615997e
+machine_hash: 30edce39fae93fddb31d5217f9e05c1551d38c2cfe5c7af5e42f4c8fb5fc109b
 product: lovable
 product_name: Lovable
 record:
@@ -42,17 +43,20 @@ record:
   slug: fewer-taps-to-attach-images-on-mobile
   source_release: lovable-2026-06-29-2026-06-29-7be10e9c
   source_type: lovable_changelog
-  theme: mobile-desktop
+  theme: interface-experience
+  theme_resolution: semantic-boundary-review-v1
   title: Fewer taps to attach images on mobile
   type: change
 related_changes:
-- '[[Changes/ElevenLabs/2026-06-29-ios-sdk|iOS SDK]]'
-- '[[Changes/ElevenLabs/2026-06-29-android-sdk|Android SDK]]'
-- '[[Changes/Kimi Code/2026-06-29-in-the-bundled-web-ui-new-and-clear-are-now-aliases-that-open-the-session-onboar|In
-  the bundled web UI, /new and /clear are now aliases that open the session…]]'
+- '[[Changes/v0/2026-06-26-2-interface-experience-changes-in-platform-api-v2-mcp-chat-tools|2
+  Interface Experience changes in Platform API v2, MCP chat tools…]]'
+- '[[Changes/Cline/2026-06-29-fully-remove-the-clinepass-feature-flag-so-clinepass-is-available-everywhere-in|Fully
+  remove the ClinePass feature flag so ClinePass is available everywhere in the UI]]'
+- '[[Changes/Kimi Code/2026-06-29-2-interface-experience-changes-in-kimi-code-0-20-2|2
+  Interface Experience changes in Kimi Code 0.20.2]]'
 source_release: '[[Releases/Lovable/lovable-2026-06-29-2026-06-29-7be10e9c|lovable-2026-06-29-2026-06-29-7be10e9c]]'
 source_type: lovable_changelog
-theme: mobile-desktop
+theme: interface-experience
 title: Fewer taps to attach images on mobile
 type: change
 ---
@@ -60,7 +64,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # Fewer taps to attach images on mobile
 
-**Lovable** · 2026-06-29 · [[Themes/mobile-desktop|Mobile and Desktop]] · Launch · [Official source](https://docs.lovable.dev/changelog) · from [[Releases/Lovable/lovable-2026-06-29-2026-06-29-7be10e9c|Lovable updates — 2026-06-29]]
+**Lovable** · 2026-06-29 · [[Themes/interface-experience|Interface Experience]] · Launch · [Official source](https://docs.lovable.dev/changelog) · from [[Releases/Lovable/lovable-2026-06-29-2026-06-29-7be10e9c|Lovable updates — 2026-06-29]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -77,16 +83,16 @@ type: change
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Mobile and Desktop
+## Nearby in Interface Experience
 
-- Earlier: 2026-06-29 · Kimi Code · [[Changes/Kimi Code/2026-06-29-in-the-bundled-web-ui-new-and-clear-are-now-aliases-that-open-the-session-onboar|In the bundled web UI, /new and /clear are now aliases that open the session…]]
-- Later: 2026-06-29 · Open WebUI · [[Changes/Open WebUI/2026-06-29-4-mobile-and-desktop-changes-in-v0-10-0|4 Mobile and Desktop changes in v0.10.0]]
+- Earlier: 2026-06-29 · Kimi Code · [[Changes/Kimi Code/2026-06-29-2-interface-experience-changes-in-kimi-code-0-20-2|2 Interface Experience changes in Kimi Code 0.20.2]]
+- Later: 2026-06-29 · Open WebUI · [[Changes/Open WebUI/2026-06-29-14-interface-experience-changes-in-v0-10-0|14 Interface Experience changes in v0.10.0]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

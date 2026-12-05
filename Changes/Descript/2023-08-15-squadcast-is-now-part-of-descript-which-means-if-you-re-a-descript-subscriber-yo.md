@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: pricing
-machine_hash: e3a5fb64a20235762b83d2ca350e6ea7892cb498f1a51e13e2ef0bf950f2b1d7
+machine_hash: 96268b079253c05210ddfbca9ed4883ec2ed3bf4f03e82e3a6b7ac9af1e6db80
 product: descript
 product_name: Descript
 record:
@@ -70,6 +70,8 @@ type: change
 # Remote Recording now in Descript
 
 **Descript** · 2023-08-15 · [[Themes/pricing-model|Pricing Model]] · Pricing · [Official source](https://feedback.descript.com/changelog/remote-recording-now-in-descript) · from [[Releases/Descript/descript-2023-08-15-64dbd72f245b0315f2403ccf-638fe739|Remote Recording now in Descript]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -98,7 +100,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

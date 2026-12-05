@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: launch
-machine_hash: 0a0747748a527b67f396d9ca904da1e1eaff4cd56bd331eb5be10a106cb3b42e
+machine_hash: 2fc58666ebb45ad8f70a97c732141cafd9965aba846f6c884417991c4392ce98
 product: krea
 product_name: Krea
 record:
@@ -58,6 +58,8 @@ type: change
 # Agent transcripts show each command
 
 **Krea** · 2026-10-16 · [[Themes/agent-mode|Agent Mode]] · Launch · [Official source](https://www.krea.ai/docs/changelog) · from [[Releases/Krea/krea-2026-10-16-2026-10-16-krea-3-becomes-the-default-image-model-an-mcp-balance-e1c97e46|Krea 3 becomes the default image model, an MCP balance check, Topaz Starlight Fast 3, FLUX 3 Video in 2K and 4K, a faster Agent, and Krea 3 API resolution, priority, and an SDK example]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -89,7 +91,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

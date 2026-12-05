@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 3f87cd87b78983645e0495c968dc25a3ddae1faa0856e86ebd2a65cf29962c5b
+machine_hash: 4a843918a567e99900ea820fe0de5780ed70242b1364ecea76cfed537523c540
 product: ollama
 product_name: Ollama
 record:
@@ -63,6 +63,8 @@ type: change
 # [Gemma](https://ollama.com/library/gemma) is a new, top-performing family…
 
 **Ollama** · 2024-02-22 · [[Themes/model-support|Model Support]] · [Official source](https://github.com/ollama/ollama/releases/tag/v0.1.27) · from [[Releases/Ollama/ollama-2024-02-22-v0-1-27-github-143272149-4d2bee97|v0.1.27]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -89,7 +91,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

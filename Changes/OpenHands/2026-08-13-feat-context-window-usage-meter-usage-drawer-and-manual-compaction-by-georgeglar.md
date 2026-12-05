@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 9cee6f210399651fe35de68c97775437bc52ebc5c67f81f34eede82f0abf95d2
+machine_hash: a80a0e4c1712a6e3d8e7a07769c98fc93b3ae9a762f15a53ab134f7b2b470605
 product: openhands
 product_name: OpenHands
 record:
@@ -61,6 +61,8 @@ type: change
 # feat: context window usage meter, usage drawer, and manual compaction
 
 **OpenHands** · 2026-08-13 · [[Themes/context-window|Context Window]] · [Official source](https://github.com/OpenHands/OpenHands/releases/tag/v1.13.0) · from [[Releases/OpenHands/openhands-2026-08-13-v1-13-0-github-369624211-7e45f0bf|v1.13.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -88,7 +90,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

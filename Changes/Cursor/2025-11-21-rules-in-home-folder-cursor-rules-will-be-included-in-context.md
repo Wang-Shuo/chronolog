@@ -1,23 +1,13 @@
 ---
 card_id: cursor-2025-11-21-e75476
 date: '2025-11-21'
-description: 'Cursor · 2025-11-21 · Context Window: Rules in home folder (~/.cursor/rules)
+description: 'Cursor · 2025-11-21 · Other changes: Rules in home folder (~/.cursor/rules)
   will be included in context'
-diffusion:
-  first_in_tracked: '[[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click
-    to select a range]]'
-  inference: No adoption, equivalence, or causation claim.
-  lag_days: 2256
-  relation: same-theme-chronology
-  role: later-observed
-  scope: tracked-products-only
-  theme: context-window
-  tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: f51c9914f9b64cbea8a731338cd54a82bae1e92327722b2696b73e903bf320c0
+machine_hash: 4386705b9dc03dfc725417d80df6a8dc81cc89d7d717b7c94fc8397e13be8e90
 product: cursor
 product_name: Cursor
 record:
@@ -37,19 +27,14 @@ record:
   slug: rules-in-home-folder-cursor-rules-will-be-included-in-context
   source_release: cursor-2025-11-21-2-1-https-cursor-com-changelog-2-1-730bb490
   source_type: cursor_changelog
-  theme: context-window
+  theme: uncategorized
+  theme_resolution: semantic-boundary-review-v1
+  theme_review_reason: semantic boundary requires source-context review
   title: Rules in home folder (~/.cursor/rules) will be included in context
   type: change
-related_changes:
-- '[[Changes/Cline/2025-11-18-feat-bedrock-add-context-window-error-detection-and-retry-handling-by-arafatkatz|feat(bedrock):
-  add context window error detection and retry handling]]'
-- '[[Changes/Codex CLI/2025-11-19-6-context-window-changes-in-rust-v0-59-0|6 Context
-  Window changes in rust-v0.59.0]]'
-- '[[Changes/Codex CLI/2025-11-20-ux-fixes-corrected-reasoning-display-preserved-review-footer-context-after-revie|UX
-  fixes: corrected reasoning display, preserved review footer context after…]]'
 source_release: '[[Releases/Cursor/cursor-2025-11-21-2-1-https-cursor-com-changelog-2-1-730bb490|cursor-2025-11-21-2-1-https-cursor-com-changelog-2-1-730bb490]]'
 source_type: cursor_changelog
-theme: context-window
+theme: uncategorized
 title: Rules in home folder (~/.cursor/rules) will be included in context
 type: change
 ---
@@ -57,7 +42,7 @@ type: change
 <!-- chronolog:begin region="header" -->
 # Rules in home folder (~/.cursor/rules) will be included in context
 
-**Cursor** · 2025-11-21 · [[Themes/context-window|Context Window]] · [Official source](https://cursor.com/changelog/2-1) · from [[Releases/Cursor/cursor-2025-11-21-2-1-https-cursor-com-changelog-2-1-730bb490|Improved Plan Mode, AI Code Review in Editor, and Instant Grep]]
+**Cursor** · 2025-11-21 · Other changes · [Official source](https://cursor.com/changelog/2-1) · from [[Releases/Cursor/cursor-2025-11-21-2-1-https-cursor-com-changelog-2-1-730bb490|Improved Plan Mode, AI Code Review in Editor, and Instant Grep]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -79,16 +64,11 @@ type: change
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Context Window
 
-- Earlier: 2025-11-20 · Codex CLI · [[Changes/Codex CLI/2025-11-20-ux-fixes-corrected-reasoning-display-preserved-review-footer-context-after-revie|UX fixes: corrected reasoning display, preserved review footer context after…]]
-- Later: 2025-11-21 · ElevenLabs · [[Changes/ElevenLabs/2025-11-21-generate-single-use-token-https-elevenlabs-io-docs-api-reference-tokens-create|Generate single-use token((source link)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
-## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

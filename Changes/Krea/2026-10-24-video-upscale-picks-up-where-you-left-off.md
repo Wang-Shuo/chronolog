@@ -1,23 +1,23 @@
 ---
 card_id: krea-2026-10-24-58a559
 date: '2026-10-24'
-description: 'Krea · 2026-10-24 · Multimodal Input: A running video upscale resumes
-  after you reload the page.'
+description: 'Krea · 2026-10-24 · Reliability and Performance: A running video upscale
+  resumes after you reload the page.'
 diffusion:
-  first_in_tracked: '[[Changes/Descript/2018-11-16-descript-now-supports-video|Video
-    Playback]]'
+  first_in_tracked: '[[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening
+    Projects is now much faster]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 2899
+  lag_days: 2896
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
-  theme: multimodal
+  theme: reliability-performance
   tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: e824249bb0fe2a238cf1d4c875336aada369df3d1dae4bddcf7bdebc516f61b4
+machine_hash: 7ac4a9c41c32fd6bffdf6fe66049be480e663c38dcd44474da9d05d62af47084
 product: krea
 product_name: Krea
 record:
@@ -43,20 +43,27 @@ record:
   slug: video-upscale-picks-up-where-you-left-off
   source_release: krea-2026-10-24-2026-10-24-audio-tool-and-voice-cloning-for-everyone-nodes-apps-ec55257e
   source_type: krea_changelog
-  theme: multimodal
-  theme_matches: []
-  theme_resolution: manual-semantic-rule-v1
+  theme: reliability-performance
+  theme_resolution: evidence-bound-semantic-review-v1
+  theme_review:
+    rationale: Video jobs resume after reload and selection survives sign-in; these
+      are reliability improvements.
+    reviewed_on: '2026-11-10'
+    reviewer: Codex · archived-evidence semantic review
+    source_sha256: 46bf3efdc5d0071013a6902356e0ec17095386460a2a7ad40ed95d16a997ad15
+    theme: reliability-performance
   title: Video upscale picks up where you left off
   type: change
 related_changes:
-- '[[Changes/ElevenLabs/2026-10-19-music|Music]]'
-- '[[Changes/Synthesia/2026-10-21-feature-synthesia-avatars-in-your-syren-videos-and-pick-preview-or-describe-your|Choose
-  Synthesia Avatars for your Syren videos]]'
-- '[[Changes/OpenClaw/2026-10-22-linux-camera-discovery-now-reports-an-unreadable-device-folder-as-an-error-inste|Linux
-  camera discovery now reports an unreadable device folder as an error instead…]]'
+- '[[Changes/Claude Code/2026-10-23-improved-memory-use-of-non-interactive-sessions-p-agent-sdk-during-compaction-wh|Improved
+  memory use of non-interactive sessions (-p, Agent SDK) during compaction…]]'
+- '[[Changes/Codex CLI/2026-10-23-2-reliability-and-performance-changes-in-rust-v0-164-0|2
+  Reliability and Performance changes in rust-v0.164.0]]'
+- '[[Changes/Dify/2026-10-23-2-reliability-and-performance-changes-in-1-18-0|2 Reliability
+  and Performance changes in 1.18.0]]'
 source_release: '[[Releases/Krea/krea-2026-10-24-2026-10-24-audio-tool-and-voice-cloning-for-everyone-nodes-apps-ec55257e|krea-2026-10-24-2026-10-24-audio-tool-and-voice-cloning-for-everyone-nodes-apps-ec55257e]]'
 source_type: krea_changelog
-theme: multimodal
+theme: reliability-performance
 title: Video upscale picks up where you left off
 type: change
 ---
@@ -64,7 +71,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # Video upscale picks up where you left off
 
-**Krea** · 2026-10-24 · [[Themes/multimodal|Multimodal Input]] · Launch · [Official source](https://www.krea.ai/docs/changelog) · from [[Releases/Krea/krea-2026-10-24-2026-10-24-audio-tool-and-voice-cloning-for-everyone-nodes-apps-ec55257e|Audio tool and voice cloning for everyone, Nodes Apps management, workspace usage by member, model retirements including ChatGPT Image, bounding boxes and regional edits with Krea 3 Ultra and Zero Data Retention, and video fixes]]
+**Krea** · 2026-10-24 · [[Themes/reliability-performance|Reliability and Performance]] · Launch · [Official source](https://www.krea.ai/docs/changelog) · from [[Releases/Krea/krea-2026-10-24-2026-10-24-audio-tool-and-voice-cloning-for-everyone-nodes-apps-ec55257e|Audio tool and voice cloning for everyone, Nodes Apps management, workspace usage by member, model retirements including ChatGPT Image, bounding boxes and regional edits with Krea 3 Ultra and Zero Data Retention, and video fixes]]
+
+Theme classification reviewed: 2026-11-10 · Codex · archived-evidence semantic review. This is not a capability launch-date review.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -91,16 +100,16 @@ type: change
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Multimodal Input
+## Nearby in Reliability and Performance
 
-- Earlier: 2026-10-22 · OpenClaw · [[Changes/OpenClaw/2026-10-22-linux-camera-discovery-now-reports-an-unreadable-device-folder-as-an-error-inste|Linux camera discovery now reports an unreadable device folder as an error instead…]]
-- Later: 2026-10-26 · Devin · [[Changes/Devin/2026-10-26-recording-viewer-opens-on-the-video|Recording Viewer Opens on the Video]]
+- Earlier: 2026-10-23 · Dify · [[Changes/Dify/2026-10-23-2-reliability-and-performance-changes-in-1-18-0|2 Reliability and Performance changes in 1.18.0]]
+- Later: 2026-10-25 · Open WebUI · [[Changes/Open WebUI/2026-10-25-3-reliability-and-performance-changes-in-v0-12-4|3 Reliability and Performance changes in v0.12.4]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

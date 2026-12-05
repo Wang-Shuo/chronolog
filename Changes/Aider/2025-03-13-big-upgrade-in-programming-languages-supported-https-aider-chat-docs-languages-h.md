@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 868a298274336e00f1c762831d913a0259c376d286f185553f9f69a61b74a017
+machine_hash: 7b181386582f02255c195fa6d46f0bca50370fd158320906469ee03f344aba9a
 product: aider
 product_name: Aider
 record:
@@ -59,6 +59,8 @@ type: change
 # Big upgrade in [programming languages…
 
 **Aider** · 2025-03-13 · [[Themes/accessibility-localization|Accessibility and Localization]] · [Official source](https://github.com/Aider-AI/aider/releases/tag/v0.77.0) · from [[Releases/Aider/aider-2025-03-13-v0-77-0-github-205707771-facc801d|Aider v0.77.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -89,7 +91,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-11-19 · Raycast · [[Changes/Raycast/2020-11-19-improved-searching-for-localized-application-and-preference-names|Improved searching for localized application and preference names]]
+- Earliest classified record in the tracked set (unreviewed): 2020-11-19 · Raycast · [[Changes/Raycast/2020-11-19-improved-searching-for-localized-application-and-preference-names|Improved searching for localized application and preference names]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

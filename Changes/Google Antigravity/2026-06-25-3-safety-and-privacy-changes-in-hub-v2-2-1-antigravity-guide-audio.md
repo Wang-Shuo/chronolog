@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 409a3110b018c2f470b2b60ba36b0cb6480b70624aa77b69f1b4e51c864ef332
+machine_hash: 5ce8fd437d02d072e2ae3821c5f92b3438dc9a8a18a0716cb8cb978d1540f859
 product: google-antigravity
 product_name: Google Antigravity
 record:
@@ -66,6 +66,8 @@ type: change
 # 3 Safety and Privacy changes in HUB v2.2.1 — Antigravity Guide, audio…
 
 **Google Antigravity** · 2026-06-25 · [[Themes/safety-privacy|Safety and Privacy]] · Digest · [Official source](https://antigravity.google/releases?tab=hub&version=2.2.1) · from [[Releases/Google Antigravity/google-antigravity-2026-06-25-rel-hub-2-2-1-521749ad|HUB v2.2.1 — Antigravity Guide, audio support, search improvements, and performance fixes]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -106,7 +108,7 @@ Source: https://antigravity.google/releases?tab=hub&version=2.2.1
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

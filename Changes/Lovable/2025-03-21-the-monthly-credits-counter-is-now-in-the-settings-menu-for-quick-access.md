@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: c87e8dcfc0caea14d5e0a9d47c8c06ef7262d6d8a14b95154381ad7d79fc3978
+machine_hash: ddcd64888b38ac158c9952837daa1b1215fef2c6243c32950d2d9513190b49b2
 product: lovable
 product_name: Lovable
 record:
@@ -58,6 +58,8 @@ type: change
 # The monthly credits counter is now in the settings menu for quick access
 
 **Lovable** · 2025-03-21 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://docs.lovable.dev/changelog) · from [[Releases/Lovable/lovable-2025-03-21-2025-03-21-245c8626|Lovable updates — 2025-03-21]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -85,7 +87,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

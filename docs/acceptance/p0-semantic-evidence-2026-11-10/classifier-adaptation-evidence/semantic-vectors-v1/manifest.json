@@ -1,0 +1,1934 @@
+{
+  "purpose": "development only",
+  "model": {
+    "name": "BAAI/bge-base-en-v1.5",
+    "revision": "a5beb1e3e68b9ab74eb54cfd186867f64f240e1a",
+    "runtime": "torch 2.15.0; transformers 5.22.2",
+    "model_files_sha256": {
+      "model.safetensors": "c7c1988aae201f80cf91a5dbbd5866409503b89dcaba877ca6dba7dd0a5167d7",
+      "tokenizer_config.json": "9261e7d79b44c8195c1cada2b453e55b00aeb81e907a6664974b4d7776172ab3",
+      "special_tokens_map.json": "b6d346be366a7d1d48332dbc9fdf3bf8960b5d879522b7799ddba59e76237ee3",
+      "config.json": "bc00af31a4a31b74040d73370aa83b62da34c90b75eb77bfa7db039d90abd591",
+      "config_sentence_transformers.json": "940d5f50db195fa6e5e6a4f122c095f77880de259d74b14a65779ed48bdd7c56",
+      "tokenizer.json": "d241a60d5e8f04cc1b2b3e9ef7a4921b27bf526d9f6050ab90f9267a1f9e5c66",
+      "sentence_bert_config.json": "84e39fda68ccbff05bfa723ae9c0e70e23e2ec373b76e0f8c6e71af72a693cbf",
+      "vocab.txt": "07eced375cec144d27c900241f3e339478dec958f92fddbc551f295c992038a3",
+      "modules.json": "84e40c8e006c9b1d6c122e02cba9b02458120b5fb0c87b746c41e0207cf642cf"
+    }
+  },
+  "input_manifest_sha256": "d851f847721a0501a224d2298c3c706916b5dc7df77cf83cf03ce952ebb522da",
+  "inputs": [
+    {
+      "card_id": "aider-2023-06-25-5b5365",
+      "text_sha256": "57bfc9b852286e572e62d1453dcad5be0ab0d24c69ce8ed2d6259eb249a46f8c"
+    },
+    {
+      "card_id": "aider-2023-07-24-7dc825",
+      "text_sha256": "bdf3f153739ec5e4b8c4792ccaff1286af01ba3de441f2b7745ecee7b3e76b89"
+    },
+    {
+      "card_id": "aider-2023-08-02-0cc9fc",
+      "text_sha256": "abef9723c2c0e22beee58e56f5b5983a882af336cf205fe8cfba63e9702e0336"
+    },
+    {
+      "card_id": "aider-2024-02-10-7b8f04",
+      "text_sha256": "98386870b7e437d92784a160d21490859571942d7b10d2aef9d7475f15b6fac0"
+    },
+    {
+      "card_id": "aider-2024-08-20-39887c",
+      "text_sha256": "5a0785ed7d4d3298a2dbfb11e1641aadac678c39fd0d74c7b7ae6ac4019bdb8a"
+    },
+    {
+      "card_id": "aider-2024-12-26-f7be5b",
+      "text_sha256": "6346e8cf0d5162b97470a0b6071940361ab5e6c5a6497c6e9fc5a3bd001a28e1"
+    },
+    {
+      "card_id": "aider-2025-03-21-bc6ff7",
+      "text_sha256": "358c0019d75a7a4e5cd1a1e7f34f98abb9725ad504250b4807e67b2b7ff0a0de"
+    },
+    {
+      "card_id": "aider-2025-06-27-1947c6",
+      "text_sha256": "97b12e6d9cc677d11763eb03a5cd05e43e687f1eab80099d01c24faef9a61064"
+    },
+    {
+      "card_id": "anythingllm-2024-10-03-81e95b",
+      "text_sha256": "2405103536a17bd048ea9dfdfa7dbc65647d67bfa003210344788304e2920baf"
+    },
+    {
+      "card_id": "anythingllm-2025-03-04-22ef24",
+      "text_sha256": "686f1acd01f39fa3fe64c634d4ed8b488179f0900b86b2cce1b17e93f137fbf2"
+    },
+    {
+      "card_id": "anythingllm-2025-06-10-1b7322",
+      "text_sha256": "dbe1f19782f7b83a8c351354a61ae34f5394ea528dcdd4fde257343bc4033e0c"
+    },
+    {
+      "card_id": "anythingllm-2025-12-09-01727c",
+      "text_sha256": "4c00904c36b38195e63a911e641bd9283cd4c03c806ab78233be71ee2c152415"
+    },
+    {
+      "card_id": "anythingllm-2025-12-09-9b1c42",
+      "text_sha256": "6dde760febdf3ae353da2483cf5a2a59d85620073657276872d86576dfc2dfdb"
+    },
+    {
+      "card_id": "anythingllm-2026-02-18-db5fe4",
+      "text_sha256": "a5d2672d3a795f3931f9873b4ecd77294c86296146c8670b368c9f173fd4d7b6"
+    },
+    {
+      "card_id": "anythingllm-2026-04-02-0993a8",
+      "text_sha256": "bb6ab569ca1b3d6d24d1c13f83232403b99c6f565ee275c841b94c0319058c77"
+    },
+    {
+      "card_id": "chatgpt-2022-12-15-6d306d",
+      "text_sha256": "e67b9e7abbbdf64214464b233b61776ea03c4d9d4595729825c4648e8e63201a"
+    },
+    {
+      "card_id": "chatgpt-2023-02-13-d327ff",
+      "text_sha256": "8b038aa59c0387616baeb335286100a328499f1ca0e9f5937960e3d07c747533"
+    },
+    {
+      "card_id": "chatgpt-2023-05-12-2955f7",
+      "text_sha256": "e2665c69434ffa1583c607f925d7123498ae18650a05c71315231271708420cb"
+    },
+    {
+      "card_id": "chatgpt-2024-04-01-9d75a2",
+      "text_sha256": "c339f5258509897ae7a0bd2b9886641e96f345d927d5e6da530216064a9d79a6"
+    },
+    {
+      "card_id": "chatgpt-2025-08-18-e5f740",
+      "text_sha256": "a1b61f021f39a08fec35e61de6a2d4e31a11a45b9a1255f9242a82b59aa1669b"
+    },
+    {
+      "card_id": "chatgpt-2025-09-29-8cbf19",
+      "text_sha256": "e869c9d2f08f320b0461f23f2858ea104a8b5c73b92a1c189df97e1250590baf"
+    },
+    {
+      "card_id": "chatgpt-2025-10-28-0fda81",
+      "text_sha256": "dc9dcdabe74e38b4c494125cf673288c8ab5b61354fbf27c8eb58dbecc85ed5a"
+    },
+    {
+      "card_id": "chatgpt-2025-10-30-44be9d",
+      "text_sha256": "f4eb4e6b83a60769564a617129c484ce9fbd360567ca0265a7d12dc0b5cc2e39"
+    },
+    {
+      "card_id": "chatgpt-2026-04-09-441673",
+      "text_sha256": "b7812d694861f471cb9c3aca7ba320b0d595c0c8a82f6b90e058081adc24c69d"
+    },
+    {
+      "card_id": "chatgpt-2026-06-18-55d7b8",
+      "text_sha256": "73039569e973e4e0a4c43b25abd8b20cfdad3fbda545e5fca42473a0570e809e"
+    },
+    {
+      "card_id": "chatgpt-2026-07-09-ad1325",
+      "text_sha256": "40c78e50ff63dc5404882541ac20ef57c7d66f564636e1f6350da7ba9a3a5a6d"
+    },
+    {
+      "card_id": "chatgpt-2026-07-23-b62f3b",
+      "text_sha256": "68e61d1bf183db7e1e40a3d25068d6c3e998f2a9af30a68bc01686c114f0afee"
+    },
+    {
+      "card_id": "chatgpt-2026-08-28-b4c5da",
+      "text_sha256": "7865923d5fc26189e71d91a6a782a5b5f9a2218ede4a38f4f6285dd19fd6d909"
+    },
+    {
+      "card_id": "chatgpt-2026-09-29-24bef5",
+      "text_sha256": "3d19f6d8b5fa83e468b5929d67765e248001079f893f61c3f1b51ee2c09e665d"
+    },
+    {
+      "card_id": "chatgpt-2026-09-29-e04989",
+      "text_sha256": "508b3c66777c723b5c53f471bea3aef48e257d0b8e9f29c07fea16ac19e67788"
+    },
+    {
+      "card_id": "chatgpt-2026-10-30-496520",
+      "text_sha256": "28388427cec08eed9853fd719550ddb052aac8acc00ef09ec5ba971dbe2882d9"
+    },
+    {
+      "card_id": "claude-2025-08-01-df6c9a",
+      "text_sha256": "22d13f72f1f4a5d9c0eb135e6ae1b1ac4698f4059d95e5811474b59c860a4d62"
+    },
+    {
+      "card_id": "claude-2025-09-29-f3f888",
+      "text_sha256": "fe227c4280c2854b11b4601c5c9651353f1bcaa01410bcedd0b066ca776febb4"
+    },
+    {
+      "card_id": "claude-2025-12-18-67c40a",
+      "text_sha256": "599f747a40d2716bbb5a390efc7b4ca2155dcc177d7d8d4b5f6b6baf6be36e5d"
+    },
+    {
+      "card_id": "claude-2026-03-17-904c20",
+      "text_sha256": "a43092c88a686d670c6db3763de67a31f2922460f9ec03c02ab307494ed8d6e4"
+    },
+    {
+      "card_id": "claude-2026-04-16-d5838a",
+      "text_sha256": "d759793204d10d0e83d452ebfa1c0f82efd76112b3493d97a74b2dbaa29488ad"
+    },
+    {
+      "card_id": "claude-2026-06-09-9675b6",
+      "text_sha256": "6cb88d21180489230963d654f4daf67438fbfcfb1c1039da21c5afd8416a2d38"
+    },
+    {
+      "card_id": "claude-code-2026-02-05-b2014f",
+      "text_sha256": "36dd013f72596bee4f8ddae782894991d90fb77065cece5bce8da9c6f155ea25"
+    },
+    {
+      "card_id": "claude-code-2026-03-26-a40ae1",
+      "text_sha256": "f94bb56f26809f54f4c2d9fbff9cc2943045ee24ef74cf15204b3dc37b3f4c70"
+    },
+    {
+      "card_id": "claude-code-2026-03-27-dcb91e",
+      "text_sha256": "f6b52ed4e9f5fb44d1fd1ad835e9782dfecdc154d3a36c51dd39d471c10de91e"
+    },
+    {
+      "card_id": "claude-code-2026-04-16-fccb21",
+      "text_sha256": "3e73050349ac85f6597d3c22ea3ba0cb77266024eb28e0ab44587cb5f952f879"
+    },
+    {
+      "card_id": "claude-code-2026-05-28-dfaf75",
+      "text_sha256": "a49aee183198e28770227406a0e137629f6ff8474a7cf9f3f605915014f6cf07"
+    },
+    {
+      "card_id": "claude-code-2026-05-28-fe5ca3",
+      "text_sha256": "8c7645d206d9a591446edadda4957d3cd089c5e8826cbc1a7d89bc38adb07ee7"
+    },
+    {
+      "card_id": "claude-code-2026-06-10-78521c",
+      "text_sha256": "fb8efbbe45cef0b08fa82c27a96e40d34b1551358789b7047959588e14b51df2"
+    },
+    {
+      "card_id": "claude-code-2026-07-11-7ba039",
+      "text_sha256": "208274f9a745bcafbdced20348c8c0bdbdb80c996f44e4298ff52472900b684f"
+    },
+    {
+      "card_id": "claude-code-2026-08-04-c4013a",
+      "text_sha256": "608b24fddb5ad5a49a2bc944d20d799b9ddf29e8f480a3837beaf7ba28049645"
+    },
+    {
+      "card_id": "claude-code-2026-08-07-ee8e08",
+      "text_sha256": "91c83bc95e8e97ec2bc8bee2c918a30a4d3eca2d9438e314bb27b94bd74081a7"
+    },
+    {
+      "card_id": "claude-code-2026-08-27-1c826e",
+      "text_sha256": "26e5b61e468697e180ede4454432b590856f6cff18d972cc57a53195eaaa6295"
+    },
+    {
+      "card_id": "claude-code-2026-09-09-dfdb1b",
+      "text_sha256": "112246a81f6392a2d5d046364f0b7d4c9fe14c7cabaa18d43636da4b91cb9fb4"
+    },
+    {
+      "card_id": "claude-code-2026-09-17-a922c8",
+      "text_sha256": "3b0a61003a033c53e746180b8f4ad2af301eb54216cc170ee9f2a6381f32013f"
+    },
+    {
+      "card_id": "claude-code-2026-09-18-46460f",
+      "text_sha256": "2c314ce10f9a5d906677c2805252aad662056239009868eeae4652d99e3eecbf"
+    },
+    {
+      "card_id": "claude-code-2026-10-09-9252d3",
+      "text_sha256": "ec5111e00b46f3b489c333ccc83e8fadae6125505eb409c79164fa400bed65f3"
+    },
+    {
+      "card_id": "cline-2025-01-30-64f4ee",
+      "text_sha256": "afdb2b7a09c7d2b1ff1b6b102f5ec5b9d502941edbd40961620b52f69c52672e"
+    },
+    {
+      "card_id": "cline-2025-07-15-efa6a4",
+      "text_sha256": "84eb91a90c2a0622c64d1af8e1279d0bc4bd08a9a2ebbe3a754d5784e48191f4"
+    },
+    {
+      "card_id": "cline-2025-08-20-3ab5b9",
+      "text_sha256": "f794c9ba508e6a073e853444e8df65de708813d7c3824360c0a001f092eb20dd"
+    },
+    {
+      "card_id": "cline-2025-10-08-283efa",
+      "text_sha256": "fbfb6cf8c77cfcd2ddedea5dba1aea824c1a9992665203632e835c3a84a6c0a7"
+    },
+    {
+      "card_id": "cline-2025-11-27-7510a4",
+      "text_sha256": "0fe85b2744aeaffc1772d82e321c675752bd14cac7386531046f73589e1a9b7c"
+    },
+    {
+      "card_id": "cline-2026-02-24-1852b9",
+      "text_sha256": "fc59c10585771b1037fcde6093c7c405aee2a5a81ee69de568b281bcdf8480fb"
+    },
+    {
+      "card_id": "cline-2026-10-26-3b664d",
+      "text_sha256": "5cb8dcea07311a7ef55d84d3400efe0691936675a7060369af72ebb95e829896"
+    },
+    {
+      "card_id": "codex-cli-2025-11-04-f61178",
+      "text_sha256": "ec5678ba46764540c232960d9fda475efab849dbc2faf14538e9322545ecfb42"
+    },
+    {
+      "card_id": "codex-cli-2025-11-09-01dec3",
+      "text_sha256": "919a34471551ce1948507a1681bdfd93dbc712f66aed113dd5d48fc980c1707c"
+    },
+    {
+      "card_id": "codex-cli-2026-02-11-2d97cc",
+      "text_sha256": "7e9c6efcbe78f8b15e89ca0d52979c600281bf48524a8b53258964bdabdc13af"
+    },
+    {
+      "card_id": "codex-cli-2026-04-24-8d2e66",
+      "text_sha256": "fcab8f1989c7c3a4d4161791d382a7086d5b8084f118402f4fe7fabc8edd0532"
+    },
+    {
+      "card_id": "codex-cli-2026-06-09-c9ba58",
+      "text_sha256": "d971fc30738d35e1c17cea63ba986d0a4ad3abc7efc563230f79162aa66adb68"
+    },
+    {
+      "card_id": "codex-cli-2026-09-04-adc698",
+      "text_sha256": "af818f9bfa68b8e0fd374fb5a3b65ff4dbac4580b0dd7656a704fb3184d12a1d"
+    },
+    {
+      "card_id": "codex-cli-2026-10-27-4a08f0",
+      "text_sha256": "f93f6d49082181f4b2e5f8fd3e08caca220141128263e702ae5062470f34d998"
+    },
+    {
+      "card_id": "codex-cli-2026-10-29-ee4345",
+      "text_sha256": "18894c5493ae0bad80675d0be28e1e118bd0aed388c3cdc9078423ccb2aff62d"
+    },
+    {
+      "card_id": "cursor-2023-03-27-65c59e",
+      "text_sha256": "dc761d24538c831659400cf41a35d4ba5889c7b5c45fbf0fe267eae8d4728a8c"
+    },
+    {
+      "card_id": "cursor-2023-07-07-bf8ca4",
+      "text_sha256": "c6bdeb8f050a77bb0b6bc33cd16a627e931fd675688cc8b67bf17e14abb31212"
+    },
+    {
+      "card_id": "cursor-2023-11-03-268faa",
+      "text_sha256": "adb7536a3a5cac8396fc73bb2d54e0056ec071991189944f92912f9e402d726a"
+    },
+    {
+      "card_id": "cursor-2024-02-09-342460",
+      "text_sha256": "9a4f423b464ccd32b6e70b9cb132c8ccbcad861eda6e9cca39eaec5165269fb5"
+    },
+    {
+      "card_id": "cursor-2024-11-24-02fed3",
+      "text_sha256": "110887762cfd2f746964ee01218f3c1b710cc29f79b7dc187a34f80d0c87f72d"
+    },
+    {
+      "card_id": "cursor-2025-02-19-a82ae4",
+      "text_sha256": "478273dad39a546dc3fe889910c00d9b27560d21a4e5eaff506bdc43745b8d43"
+    },
+    {
+      "card_id": "cursor-2025-04-15-493a9c",
+      "text_sha256": "b47320f18360be516bb369d27561061cf45402d4c9ede169af642dfecb344d59"
+    },
+    {
+      "card_id": "cursor-2025-05-15-6a915c",
+      "text_sha256": "4d3e490f0c4eee99e0d99f6810e0c69af55d34f6720232e130e4e96311dbdbf5"
+    },
+    {
+      "card_id": "cursor-2025-05-15-b63aab",
+      "text_sha256": "58d49531489d052fc7202993af7218db1d5fad968afcb459b9f6b86ca736241c"
+    },
+    {
+      "card_id": "cursor-2025-06-04-8b35dc",
+      "text_sha256": "87cb756471908c0812737a51ac0c56bab5db440fedca6587490b51a6512c2324"
+    },
+    {
+      "card_id": "cursor-2025-10-29-bb4f56",
+      "text_sha256": "e94b8a0edf206347ebc69422126acdabe05e47a063a4e225b989a53c58a404da"
+    },
+    {
+      "card_id": "cursor-2025-12-10-f9f3e9",
+      "text_sha256": "3dd6cb7f45a00548f57a75e8dc137df3ee6ae8be153f8c1efb2761c71fb4d5fc"
+    },
+    {
+      "card_id": "cursor-2026-01-22-66b299",
+      "text_sha256": "a87304d4ff3126fb83f6375de0d3baba116f231a2a8c84109c9598e9d98d2dee"
+    },
+    {
+      "card_id": "cursor-2026-03-19-425e73",
+      "text_sha256": "085f71ac485d9666bd9f825a88f861988ace47c33d9bf5e631a710a141ee7fc3"
+    },
+    {
+      "card_id": "cursor-2026-05-20-cd58e1",
+      "text_sha256": "a1efb5b6a7c408f5e0219b99e96c188a6c705dede98f35bab101ba3a5ca6f606"
+    },
+    {
+      "card_id": "cursor-2026-07-28-50e16f",
+      "text_sha256": "27fa95fab4ca6d6f5807764b74bd2fc6a3c23fd51e8778d469c289d9e5473fcf"
+    },
+    {
+      "card_id": "cursor-2026-09-10-2aba56",
+      "text_sha256": "502c95188fb0a9993ecd48e9eea4af8d9f84ae533e119daa8792841b91bed580"
+    },
+    {
+      "card_id": "deepseek-api-2024-06-14-4b6551",
+      "text_sha256": "cf4600a8201ee2c94421e863e0a4548d6b66c051fd62ab2dda0d7e81c4451bd3"
+    },
+    {
+      "card_id": "deepseek-api-2024-06-28-14717d",
+      "text_sha256": "d0bd2e5c9f65eb68bca294198bfb5f0db0f64d6b19c4375ab928a17ea55b0376"
+    },
+    {
+      "card_id": "deepseek-api-2024-07-24-eb6924",
+      "text_sha256": "4973d2e60cdb586c605cce8a4f9e6d8308cd8b5d25c318818e0b7f95616fb1fb"
+    },
+    {
+      "card_id": "deepseek-api-2025-12-01-b16593",
+      "text_sha256": "357b791e20b1c33ff7a13925d848ec091af25ef922c4f76b698a876a43ffd533"
+    },
+    {
+      "card_id": "deepseek-api-2026-07-31-e75da7",
+      "text_sha256": "4b14db7a9f19e7dd4b13eab7bdf03b0323274056443400c3c255d516b4ba609c"
+    },
+    {
+      "card_id": "deepseek-api-2026-10-17-d1f36a",
+      "text_sha256": "c22acb22da58495b6d520e46840c1307e435a68b252065de223509029cc9cbee"
+    },
+    {
+      "card_id": "descript-2019-12-18-b18dbc",
+      "text_sha256": "e745c0203d8cd79dd88732fae7e75d76da1087bde6fa629f4e1250bdf6f3d9a5"
+    },
+    {
+      "card_id": "descript-2022-11-15-53239e",
+      "text_sha256": "7282e1200214099282670e88638b97521b63ef610c78cb8f04c5d620bc0f0046"
+    },
+    {
+      "card_id": "descript-2023-10-17-11835a",
+      "text_sha256": "8b3eb0ff7d8e783f0e4e0e5bc7737a05ac43e57c967cf305abbed18fa508c428"
+    },
+    {
+      "card_id": "descript-2023-12-05-8215dd",
+      "text_sha256": "f78df83bceeb9e692ee68d666ca3f7841d3b23a40976d3cc955b4903ebc07607"
+    },
+    {
+      "card_id": "descript-2024-06-04-47c66f",
+      "text_sha256": "631f793bf6b35ee8aba054b6b3b10c74e88b085d185e570282eab6f24dc2a81f"
+    },
+    {
+      "card_id": "descript-2025-01-07-2c99ee",
+      "text_sha256": "cf934ab6168411e0ffb09a30682d0f2f2d5318fc7be9bc54da6fdad45b8b2901"
+    },
+    {
+      "card_id": "descript-2025-10-14-a48255",
+      "text_sha256": "831f6f21e5f02bb873f1637edd1c438a58b24d6a5dbdd89ca03c572c5f86c053"
+    },
+    {
+      "card_id": "descript-2025-10-23-aca2c8",
+      "text_sha256": "e0fa787340a106816d2f6eec74f492243358cfc213c9fbcc3ce7c8484a7e6874"
+    },
+    {
+      "card_id": "devin-2025-10-17-3bef9e",
+      "text_sha256": "ed9745579e5bd26948b098467cdf5729f02b4dfa91e7424e7a681dcf7890c359"
+    },
+    {
+      "card_id": "devin-2026-04-15-7fd3f7",
+      "text_sha256": "abc665cd51eaa40bd2f1c990a5f1d0a4b1f5d5a08a95e30045f01c9794160340"
+    },
+    {
+      "card_id": "devin-2026-04-22-cf227f",
+      "text_sha256": "8daa2cabd229806a2373491cbaddf948e72db8756e6f24d0a0444a4600bc7a94"
+    },
+    {
+      "card_id": "devin-2026-09-11-220737",
+      "text_sha256": "c6e7c348be7f3642d30e29a46db2d055c316e843bbd374d8912bc1b72dda0819"
+    },
+    {
+      "card_id": "devin-2026-09-16-bc59b8",
+      "text_sha256": "a117715c222d9dc2f99efafadcdc10c3ec22578e36b208c4127daf85191688af"
+    },
+    {
+      "card_id": "devin-2026-09-21-4798bb",
+      "text_sha256": "f4752d77ec8b2a60bb649b47acd1e84e6edd46bc877b8c8a739a3b6f6b62672d"
+    },
+    {
+      "card_id": "devin-2026-10-09-2ad641",
+      "text_sha256": "24a5af98850a029b57d70c01905d69657ed93fe8940c8de048b6eade0aed84cc"
+    },
+    {
+      "card_id": "devin-2026-10-09-f0c527",
+      "text_sha256": "a5ce6a162c05f1660049eb614d0eb3b759f2877d12354acd6765239d9116914c"
+    },
+    {
+      "card_id": "devin-2026-10-19-310bf2",
+      "text_sha256": "cade43c54a5be5ed9fc9589e37037d46d1e1fc624aa352b9681460e5e4db9538"
+    },
+    {
+      "card_id": "dify-2023-08-23-7e26e9",
+      "text_sha256": "7e88653fdfc00f96dc72f322b09b74e7b25609590c32771e116251efe74bbdb1"
+    },
+    {
+      "card_id": "dify-2024-01-02-0e68e6",
+      "text_sha256": "4cd1ebc508810a49c8ee7203a5781c3a480d5fbe918c04daea8f83ba03d000f7"
+    },
+    {
+      "card_id": "dify-2024-05-27-4a0082",
+      "text_sha256": "215d1823f9033fbd58ac724f0f94966a1864e684cd6b6f1a8066b8e5c6d1a03c"
+    },
+    {
+      "card_id": "dify-2024-07-23-96dd87",
+      "text_sha256": "bd90b92b9dff6b7083d919c1392d5703a9050592994662887da405838e0827f2"
+    },
+    {
+      "card_id": "dify-2024-09-30-1730be",
+      "text_sha256": "bb5c616e923255e2af3009943c8fa6ec78e2ee28ba1196227df46560dbe696f9"
+    },
+    {
+      "card_id": "dify-2025-12-25-d16af4",
+      "text_sha256": "2d45c488e646dd420b269ffbb88ea3b2a91e8d44010ac1fc43bbb341a74c7556"
+    },
+    {
+      "card_id": "dify-2026-11-04-dcc9ec",
+      "text_sha256": "3b1593b73d70e8cd72f2002eaf5425d08bc4f8e18be9098db483059e1bd705df"
+    },
+    {
+      "card_id": "elevenlabs-2024-10-20-301530",
+      "text_sha256": "7005f9658cbcfa5c4cee95e14a5238994cbbea32070bd6dd90139e4f297725da"
+    },
+    {
+      "card_id": "elevenlabs-2025-03-31-290a1f",
+      "text_sha256": "bdd9b9f64a409620891675a3b91890344795499fef38f921cb683289a24c72ce"
+    },
+    {
+      "card_id": "elevenlabs-2025-03-31-2e7945",
+      "text_sha256": "19c477ade86a7a510d0fa70a6d610e9ecdfade8c49ff34f971e698d5c2847d37"
+    },
+    {
+      "card_id": "elevenlabs-2025-06-08-5c0653",
+      "text_sha256": "1778ab602ca3e05f0dab79615a3c00a53bbce926bb86e0b3198d7da5222aae2f"
+    },
+    {
+      "card_id": "elevenlabs-2025-06-23-5686e6",
+      "text_sha256": "b4b45d27511e7367b25fbfdecd61a0dc87c0f50e4b5f275e0a70be4e927a8b4e"
+    },
+    {
+      "card_id": "elevenlabs-2026-08-03-bafb0f",
+      "text_sha256": "fc44bdd6bc748eb8b3a45f0352a53330a221f4e9073a55885a4fea6fd72f21ff"
+    },
+    {
+      "card_id": "elevenlabs-2026-08-24-3d1765",
+      "text_sha256": "622e3ea84d8760c2edc530a9796755d1abbbd370de592db67fab03124f40c36d"
+    },
+    {
+      "card_id": "gamma-2024-02-14-ab2c13",
+      "text_sha256": "4922ac6044ee9c8300c5b520d64257da5f6e32e9f83aed8d5a04a8a6e73dd648"
+    },
+    {
+      "card_id": "gamma-2024-04-26-48281c",
+      "text_sha256": "2989356ca1e4374075d0c304c45f6e509e44555da90524c582b2b486cd19d4f9"
+    },
+    {
+      "card_id": "gamma-2025-11-03-7b92f1",
+      "text_sha256": "21235ebc033be01dfc4534083b06cfc3a80112054768b77bdbdc61dcf0139b44"
+    },
+    {
+      "card_id": "gamma-2026-05-15-78de63",
+      "text_sha256": "9461947d476bdd08e936b1763c20d26890ff558739c4a7bf50879a7981ecc6d0"
+    },
+    {
+      "card_id": "gamma-2026-10-26-bd95c9",
+      "text_sha256": "c12a012c5793a0f87bc51b0a7bc6f13733485592b5c5d27045a4cd2188f363d3"
+    },
+    {
+      "card_id": "gamma-2026-10-26-ee0e9b",
+      "text_sha256": "565302ee12df5a24cff6ff11def0e5b9269fd9fa6709fbc172d836c5d107a195"
+    },
+    {
+      "card_id": "gemini-2023-06-07-88ade5",
+      "text_sha256": "0b79aef103dae9e9d5b929a88e564b5af5c4ec67381da9999eb42f009d08f1ae"
+    },
+    {
+      "card_id": "gemini-2024-06-18-2579df",
+      "text_sha256": "abab3e228408df4225174da8e0094d695875242b2a1c68bd7f345c47c778e8a3"
+    },
+    {
+      "card_id": "gemini-2024-10-06-f4e1c5",
+      "text_sha256": "5088fcef16d25460f3299e3d60a7d542354acb4f82999255fae9e20cfef4e492"
+    },
+    {
+      "card_id": "gemini-2025-03-18-cd4c15",
+      "text_sha256": "5fdfed0173d6d058c846ebbd60b49b6a75d692a444a2cb19bb06cf47ea1bfc0e"
+    },
+    {
+      "card_id": "gemini-2026-05-19-76ec50",
+      "text_sha256": "cefc91f7464195256b131e6b5115257fbbb68803b89ef68844d6d80a1f570c65"
+    },
+    {
+      "card_id": "gemini-2026-05-19-8210be",
+      "text_sha256": "313b8c078b7fbb94aba6c841ce410e483119c9ea8b2b7cc68a56fa1e96ddd9a0"
+    },
+    {
+      "card_id": "gemini-cli-2025-09-04-eaa511",
+      "text_sha256": "ac8754926e3dc0f802454f634b3b134e2cf1ca5d97d9b77b5e90adab3c8d86f9"
+    },
+    {
+      "card_id": "gemini-cli-2025-10-22-a38ffd",
+      "text_sha256": "dfe56f2a93b6cb907142b6f2d560f9c0296c8ff409ff209a23201c9bdd8ad501"
+    },
+    {
+      "card_id": "gemini-cli-2025-11-26-651086",
+      "text_sha256": "60ca3501861e1ddd00a1ca490cdd6529184d27161925f157ab796e4a43156877"
+    },
+    {
+      "card_id": "gemini-cli-2025-12-02-47487a",
+      "text_sha256": "9baa8646be23b4c1be1f185d95f74fa72f264cddd7dee14a3d2f74f316debcc2"
+    },
+    {
+      "card_id": "gemini-cli-2025-12-09-5d2dcc",
+      "text_sha256": "0eb5a8b397b9f202649082f1f1dba5dac0c517a9d70a4d09f6184753ceeced3f"
+    },
+    {
+      "card_id": "gemini-cli-2026-01-21-0d7d88",
+      "text_sha256": "d7cf62f839acd7c0e3d4b651c1834ac8c5f04da2b4702e2ff10eb9ed2199caf8"
+    },
+    {
+      "card_id": "gemini-cli-2026-04-23-9cfb80",
+      "text_sha256": "b306001517d5492a488ee51ffc2cdeecb724ec6835fe8985c0467c10ffbf5b16"
+    },
+    {
+      "card_id": "gemini-cli-2026-06-03-75931d",
+      "text_sha256": "bcdaf26481fab41a6aa508c6f2ac25dcd87a95e2f050e582a7e3a3c463c3fe12"
+    },
+    {
+      "card_id": "gemini-cli-2026-11-04-c759df",
+      "text_sha256": "4a49da21279ddc40ab813a7ddf36d4da23089b2a8c0e7794696e2cf138256108"
+    },
+    {
+      "card_id": "github-copilot-cli-2025-10-01-b49906",
+      "text_sha256": "92bb3b8d2d60dbd2e404d161f01adc05ab26e574ae3e089457b8d6c866a4dc1e"
+    },
+    {
+      "card_id": "github-copilot-cli-2025-10-24-6c9ede",
+      "text_sha256": "901a8e3878c1a801ad665e96315d695be11f9831ecfd46035d187a4c72c2232b"
+    },
+    {
+      "card_id": "github-copilot-cli-2026-02-11-06152f",
+      "text_sha256": "e06f34a48cf8a6dce0d3375b138c251546a71b67f8be4efeee6356dcadce4434"
+    },
+    {
+      "card_id": "github-copilot-cli-2026-02-21-fec56e",
+      "text_sha256": "845c28a2fac8c239271a1812d8fd3b0b1f8b26f86b98b620a642544cc13e10ae"
+    },
+    {
+      "card_id": "github-copilot-cli-2026-03-26-56f458",
+      "text_sha256": "b3df531e39022083601c68e171c6581a261173970f2623ecce74d40b4e4b1b1b"
+    },
+    {
+      "card_id": "github-copilot-cli-2026-04-14-a61533",
+      "text_sha256": "4b8aeaf9e34faf3c732acb77f8aa852aa3ebfadba00298239805d0ed802eafd5"
+    },
+    {
+      "card_id": "github-copilot-cli-2026-05-11-4e1102",
+      "text_sha256": "afd0ecd719094e6649f75fde71f1c9a8822202ea6315ad0a43791033f641fc38"
+    },
+    {
+      "card_id": "github-copilot-cli-2026-06-05-24292f",
+      "text_sha256": "ad5a94b1ef69e972e64cb028db7c755907ea85a64155def8b367b2a160213448"
+    },
+    {
+      "card_id": "github-copilot-cli-2026-09-04-ac022d",
+      "text_sha256": "6ffce3e3deedaf88c5db9e754e1f1ccd994d406d440f58d4e4fea6b2ad722aa5"
+    },
+    {
+      "card_id": "google-antigravity-2026-03-25-6ab61a",
+      "text_sha256": "69aa3d647a829329b97e4c4897bfc09ebdb932586789c9f340a7651bb151e0a4"
+    },
+    {
+      "card_id": "google-antigravity-2026-04-07-c57070",
+      "text_sha256": "22ff5abb21fc276a780d61d2efdf8a61abe472d90960693c735dadea5f025932"
+    },
+    {
+      "card_id": "google-antigravity-2026-06-22-acc846",
+      "text_sha256": "b4656a84aa79c9d70749751087bfe1a7470fae6fc59bc5a2be265e344912bc63"
+    },
+    {
+      "card_id": "google-antigravity-2026-08-07-a5c81a",
+      "text_sha256": "c0ef3bfea53d17d57c6725d8c57cdfa8e9ac2da16a3d851ba2e8daa88fea8c2f"
+    },
+    {
+      "card_id": "google-antigravity-2026-09-03-2ef9eb",
+      "text_sha256": "ff1133601be22855678e0a917b7d1b450977f902608b5dac48a10b530bfb0be8"
+    },
+    {
+      "card_id": "google-antigravity-2026-10-08-f57310",
+      "text_sha256": "7097b22de82efa55bebd4a5bae91e9d944a450824ff78f4049eeb9fe78393dbb"
+    },
+    {
+      "card_id": "google-antigravity-2026-10-28-135db7",
+      "text_sha256": "30e3d5b5f6ae66171d6b51a5329b39e25922bc51b603e51822d8841111ebd18c"
+    },
+    {
+      "card_id": "google-antigravity-2026-10-29-bceb8e",
+      "text_sha256": "2d0e40c4886a5b7f1adf87b8b57aa5f7e44cbcbe3e52498cf34ef5990463698c"
+    },
+    {
+      "card_id": "granola-2025-05-14-993bda",
+      "text_sha256": "011ff7f617e7257d37d2a0747d8c11b3ff83a956c0a5cfd16d286c99797c49a3"
+    },
+    {
+      "card_id": "granola-2025-07-07-cc6eb5",
+      "text_sha256": "96b8259b23b4372cfd6b5820be56ec6e5342c43f6f33c7bd66108a5dd54019ba"
+    },
+    {
+      "card_id": "granola-2025-09-17-b15762",
+      "text_sha256": "000ba9c5c616fcf6382aa5fdf4d9732ffc3ea9f771f9bc89b511aff4d0a1c169"
+    },
+    {
+      "card_id": "granola-2025-12-04-10b7df",
+      "text_sha256": "fb4e2378f62e0aacd0640d62789a8aaaa4e745a5fc11be64945d8a4dd97ffcca"
+    },
+    {
+      "card_id": "granola-2026-01-15-04b5db",
+      "text_sha256": "e0ffc74fef92679918062b9633e3413390142eeda8c6c4a452ab834f6b34b039"
+    },
+    {
+      "card_id": "granola-2026-07-01-c97dd6",
+      "text_sha256": "eeddc51edb0b01ac8134425e567158b78705b2fa2ec687f1997ee1e2ef4b5c40"
+    },
+    {
+      "card_id": "heygen-2025-11-30-27ad37",
+      "text_sha256": "a480c54ce52307011c5fed5d2d7d31f468898d881f6e4a07bf6ad0ce6659b443"
+    },
+    {
+      "card_id": "heygen-2025-11-30-d050d4",
+      "text_sha256": "7006217882280c6cea73554d1b8b3c4fc0baf1dcfad3296cf6b5b1c88cd9aba0"
+    },
+    {
+      "card_id": "heygen-2026-02-11-98d6de",
+      "text_sha256": "f65ed9d8cd45bf52669b87c8a89092323694970166cf5b5ee8ae9d79a791b671"
+    },
+    {
+      "card_id": "heygen-2026-07-23-bae252",
+      "text_sha256": "983d31d6da24e3851f66a8e7bffa5840befcaf72b0446aaa365d71c338fe88e0"
+    },
+    {
+      "card_id": "heygen-2026-08-07-8c3018",
+      "text_sha256": "2aee3ce2d812d741b82613677df50a03743ce9234fe8b30b9f3e7ed169674d45"
+    },
+    {
+      "card_id": "heygen-2026-09-04-2315c5",
+      "text_sha256": "6d641f5092c9a7a8c9cc898e2e1d000ec665a056d3c5b49cfceee2f692c92bc0"
+    },
+    {
+      "card_id": "heygen-2026-10-13-21fe91",
+      "text_sha256": "3a97e3dbb4fc60e7518b14774c752b68ca80539b608eb8bf5bff39ef6f3db04a"
+    },
+    {
+      "card_id": "heygen-2026-10-13-4e36a8",
+      "text_sha256": "b711f0c91bcbae73a621b8696cc151138116d144cb2a72561ea5f6751bd0542d"
+    },
+    {
+      "card_id": "kimi-code-2026-05-26-efcfae",
+      "text_sha256": "a59699188a0e1bbd16941ca8eeb97f6c7be6f604b34e1a42fb8b8a8ebc094e2c"
+    },
+    {
+      "card_id": "kimi-code-2026-05-28-80607f",
+      "text_sha256": "b27e0cbe80ba368fa0246abb47fafe635645cd39bb4c18aa4ff7176d7d76931e"
+    },
+    {
+      "card_id": "kimi-code-2026-06-05-c14d26",
+      "text_sha256": "920b6d0fb3dc64052e51319c6bffb80f11dc72ab9db1eeed15e594b91f8f3d30"
+    },
+    {
+      "card_id": "kimi-code-2026-08-13-b4ed33",
+      "text_sha256": "6e1853e2727ef15b3a9417f03f732e741513536ee014ab9f83510a212f0137ab"
+    },
+    {
+      "card_id": "kimi-code-2026-10-26-7c5a6e",
+      "text_sha256": "72d09e6f494989d89cfee9a2fd916de820d3b3bd229715af88293d2526d6af41"
+    },
+    {
+      "card_id": "kimi-code-2026-10-26-cfa6dc",
+      "text_sha256": "88d22d57973be1c2e80294d09f3d64127488304d56fe061f2ee6253716e5fe3f"
+    },
+    {
+      "card_id": "krea-2026-05-13-a90991",
+      "text_sha256": "162d94048f6e16400e5126690471ee757a58b304f2a45c57cd8fa0c29048ac46"
+    },
+    {
+      "card_id": "krea-2026-06-03-ab7a97",
+      "text_sha256": "82e80afae9a43bd177745c0d0ab5b62c9c27aee82f271f2bbb1b0cfe3a9fc34f"
+    },
+    {
+      "card_id": "krea-2026-08-27-7a079d",
+      "text_sha256": "bfaf47b0fe1133a1457b4f088eb564b9265eb12896af0b8b3291e7fc519287ab"
+    },
+    {
+      "card_id": "krea-2026-08-28-664157",
+      "text_sha256": "ba61e66a9e28de69e1abc8316ef206036f80756661d2df40d1e4ed91ed7b8ceb"
+    },
+    {
+      "card_id": "krea-2026-10-16-d30d7d",
+      "text_sha256": "c28fbbd19987f35d1ad630729d2bcf91857a1c0ccb584988920fa76d84601bbd"
+    },
+    {
+      "card_id": "krea-2026-10-17-306f57",
+      "text_sha256": "42f58b9a7e7a28b6518d239dac3e382e347dc18b6a685ef856c2db62fa51aef5"
+    },
+    {
+      "card_id": "krea-2026-10-20-6bfd09",
+      "text_sha256": "c9976bbda292b6c566a1212dda0eda65b9465626e648e07d54edbdcb13926014"
+    },
+    {
+      "card_id": "krea-2026-10-20-c70b51",
+      "text_sha256": "455dfbf6b26afcaa7553d6d6e3e47d716136252426137dd162d77dd0ed7d3d85"
+    },
+    {
+      "card_id": "lm-studio-2025-02-18-0beb95",
+      "text_sha256": "2fcf4f6fbd16cd0b40fe5de9aebf5f329b3d392f1911043821df35a32c9d41dd"
+    },
+    {
+      "card_id": "lm-studio-2025-02-18-d46549",
+      "text_sha256": "b2e3e9288f94cf76f1f5396fa51ca2913ca714e105f7ac9544d976e7fdc1415d"
+    },
+    {
+      "card_id": "lm-studio-2026-01-13-9f17ef",
+      "text_sha256": "6445a1bacd3236242fc0afa6d75a6ba90463ddd02958a38ad06b8fa945266ce2"
+    },
+    {
+      "card_id": "lm-studio-2026-01-28-2f13c9",
+      "text_sha256": "173bfb3a9a85833d3038261744e1793354903854599a104cc112802965ba6290"
+    },
+    {
+      "card_id": "lm-studio-2026-03-18-cfcffe",
+      "text_sha256": "23eeda78aa02eef7633a80b5774abeeacfddd704575bc7b8b0942a2e924a961a"
+    },
+    {
+      "card_id": "lm-studio-2026-05-29-2a4b43",
+      "text_sha256": "54b6bae9a146d746d1322bf06b718b878d3a0f1758334a9529ecfe40d19f15ea"
+    },
+    {
+      "card_id": "lm-studio-2026-08-12-3c14a3",
+      "text_sha256": "724dd1d18069c91b4fe45c86cb16ba75ba6c12e1081ffb42de7413f39aa49673"
+    },
+    {
+      "card_id": "lm-studio-2026-10-29-afa47d",
+      "text_sha256": "a7e4c1eab6d45fbdec89aa1abe2fc1ad404d7437c00128c69550f6c7fce61644"
+    },
+    {
+      "card_id": "lovable-2025-01-28-4233ca",
+      "text_sha256": "f67ba91a80023699c00188fb59fc591d53ab8918f6bb04eb99c89a02d5470ddd"
+    },
+    {
+      "card_id": "lovable-2026-01-16-03af7d",
+      "text_sha256": "0784dcc0f83e3a42d6cc78d9dd166a51bb8733c1c13b3219d09a31a8f31828e1"
+    },
+    {
+      "card_id": "lovable-2026-04-24-e304ae",
+      "text_sha256": "de334392916ede57b06531727eec406e35fde099818d2e39887d71c7a9eec5f0"
+    },
+    {
+      "card_id": "lovable-2026-07-09-8c39f2",
+      "text_sha256": "263e80e03eddd670b3d01a460942430fd7c3b2727bffedbf8b2965ff3b4440e0"
+    },
+    {
+      "card_id": "lovable-2026-07-10-8e7f2a",
+      "text_sha256": "67705dcf8b282a341a96c40e8c10bd38b1aacee49be30ba46de40488c0276964"
+    },
+    {
+      "card_id": "lovable-2026-08-06-ef21b8",
+      "text_sha256": "15479436a274b162aa9d9c7b431f6f78441aa687600ce1c7be08836cc90fd3f2"
+    },
+    {
+      "card_id": "lovable-2026-09-22-e83757",
+      "text_sha256": "cc52b7e6abbc229aa2dac30e273d241fe66adc8b16e39b2506a455f95a497ed4"
+    },
+    {
+      "card_id": "manus-2025-05-11-91b8e3",
+      "text_sha256": "a837e0aa74b7103f515c0c9bee474cf54088b728e1017eb660ec9ac610a640c5"
+    },
+    {
+      "card_id": "manus-2025-05-29-419010",
+      "text_sha256": "147a733fa096ee9486ad23996a1e66cfa0db744ac9ec1ac3407b5a28f808c402"
+    },
+    {
+      "card_id": "manus-2025-06-09-fccd0f",
+      "text_sha256": "4cfccb74b1e25a6a5d684d352d714baff94511c5791b447d7f75780938e2aba4"
+    },
+    {
+      "card_id": "manus-2025-06-26-01d330",
+      "text_sha256": "bd47657f9a96d39ef5f35c9187088d32daa386c31d71fd4d3ef66c323d4a5c9b"
+    },
+    {
+      "card_id": "manus-2025-09-12-1b58e0",
+      "text_sha256": "f33770f4ca4bf965cc11f09559c6dfa4e273b3716e30c42a3630b03445b19130"
+    },
+    {
+      "card_id": "manus-2025-12-15-534895",
+      "text_sha256": "7282c2621bdedb85c133dc30405d30bbd8f1ede2d520bc2d85e6e475509705b9"
+    },
+    {
+      "card_id": "microsoft-365-copilot-2026-01-13-96909b",
+      "text_sha256": "920d5ae9f11c7d3e50f560a08ec1eb7cd5b95d4e6579828b9ac8c7968c5dd036"
+    },
+    {
+      "card_id": "microsoft-365-copilot-2026-02-10-d98c35",
+      "text_sha256": "c28eb1eacd8abb3553874b02fae2211918fa58746ae46d8fb920e9186e8ee241"
+    },
+    {
+      "card_id": "microsoft-365-copilot-2026-03-10-720406",
+      "text_sha256": "079dad54fc06e927f889d83da74d9b1c0078ee747cdcc6d92d8e0c568edf7f60"
+    },
+    {
+      "card_id": "microsoft-365-copilot-2026-04-07-27fb22",
+      "text_sha256": "a0a2c0f5e000b98ea9d21f2129cca250b01592e51ea395b086f81fc0db1508a9"
+    },
+    {
+      "card_id": "microsoft-365-copilot-2026-08-25-503291",
+      "text_sha256": "29a912d1f88946e0982e4f238836f8235b31939a4be77827f878825a76732532"
+    },
+    {
+      "card_id": "microsoft-365-copilot-2026-11-04-59ae91",
+      "text_sha256": "12e501601455b8628ffca4165eef6ba245c1d0436a5e0afadc6710e01fbdfa16"
+    },
+    {
+      "card_id": "midjourney-2024-04-27-86010d",
+      "text_sha256": "577845eeac8d5a6b2d1e51d2d9c9526b7647f4446b9fc08cb46bf6413f3a9251"
+    },
+    {
+      "card_id": "midjourney-2024-12-16-127117",
+      "text_sha256": "ac12b93f68cf2b751ffad8f0e8e9f54c364da3b101a22d1fe1e9c9f681c625c2"
+    },
+    {
+      "card_id": "midjourney-2025-05-07-9dbf73",
+      "text_sha256": "c3bf70307b0a219ed89475bcb6776819c2cdc722d11ae1f2d119c50549214542"
+    },
+    {
+      "card_id": "midjourney-2025-06-16-0b8a87",
+      "text_sha256": "2f64be44333332a4f44bcee29b63cd68c7d40f4dad788adc68d631ace9651f14"
+    },
+    {
+      "card_id": "midjourney-2025-11-20-f6bf85",
+      "text_sha256": "da13f7c81e6fcb8ec94cdcded1b79e6b0aa37dfba3008e06a46245ac83041daf"
+    },
+    {
+      "card_id": "midjourney-2026-08-27-4a280e",
+      "text_sha256": "61f6b50dd0ed6b0f2c11086bf0e170771e7045799ecc2e4ff3a89e14989f770b"
+    },
+    {
+      "card_id": "midjourney-2026-10-02-d08ea4",
+      "text_sha256": "fbe9818c2605acae6535e3ee8854cfe86b85433e2b7d3e8d74be3ebb2c38f5c7"
+    },
+    {
+      "card_id": "midjourney-2026-10-08-b6641d",
+      "text_sha256": "f7acf5f690b1422d25ca29c58d2a5e24826cffdb6fa96799d51bbd62110e0c37"
+    },
+    {
+      "card_id": "notion-2020-01-14-3b31c0",
+      "text_sha256": "62579d87cf5ae502750d554d71967e2a2131aba6d20d97183a8b6876222d42af"
+    },
+    {
+      "card_id": "notion-2021-03-10-55a5e6",
+      "text_sha256": "ee4223d88972832964b0ae7ff001e24fd1256c3674c606b5978b80e6b180e7b7"
+    },
+    {
+      "card_id": "notion-2021-04-21-d0ae9e",
+      "text_sha256": "6fe90f9700cf9aae3e031c9538a67186d055f4671f09de119d7b4132e3afab5a"
+    },
+    {
+      "card_id": "notion-2021-05-13-dff8db",
+      "text_sha256": "602562a5e7315c8501568bfc720043eaa3265add3220c7116607e821992deff6"
+    },
+    {
+      "card_id": "notion-2021-09-08-228e3b",
+      "text_sha256": "c738aba48ec11bee70e48604bac65d777df2e07f06db720ab029e20671a77e60"
+    },
+    {
+      "card_id": "notion-2025-11-17-59f4ba",
+      "text_sha256": "3bc99f981118a236293adc9e108381e1e3215cb9d6fb07584fa1b57518095c33"
+    },
+    {
+      "card_id": "notion-2026-05-13-48ee35",
+      "text_sha256": "25892b8fb261fc09ec13bfb8015b953347767954bfbb1317021d8d7c92c964e8"
+    },
+    {
+      "card_id": "notion-2026-10-19-f379ab",
+      "text_sha256": "2578438d35f9f9c779ca30a14e6266fdeff8e5eafe7c529c7ecfcd062f82fa9a"
+    },
+    {
+      "card_id": "ollama-2024-03-10-0ca61c",
+      "text_sha256": "28831b2ea942fd24f07929bdb2a3421c22e3f85d43d949e1a03801f54d9c422d"
+    },
+    {
+      "card_id": "ollama-2025-06-27-f8b8cd",
+      "text_sha256": "6a8e0ec6ae27c8ff5136981a3b1918cc517afb5b44a5afef53ca1943f4d0a5d5"
+    },
+    {
+      "card_id": "ollama-2025-07-02-1783f9",
+      "text_sha256": "dfe1a548b046c56c506b9de0cb77ac11dd682c21e399f7693bcf4e184b479358"
+    },
+    {
+      "card_id": "ollama-2026-03-14-b97073",
+      "text_sha256": "2e36832da2b3cfe99e8e707685389c3ce41a98642096ded183d9e463bcb72f34"
+    },
+    {
+      "card_id": "ollama-2026-08-14-64947b",
+      "text_sha256": "af5f81a275d9ed941011937758580a0923bf4a8d5c4fe9f2a6f95955a5b59c54"
+    },
+    {
+      "card_id": "ollama-2026-09-05-7e7f5e",
+      "text_sha256": "c2978d1613f779ef60c2d5e0b28ffaa02558235f2ffaa412eaea17f17372cbc8"
+    },
+    {
+      "card_id": "ollama-2026-10-23-3c9354",
+      "text_sha256": "46c84a90aea4782ed2d4dbeb84ae704b146d8beeac4dfe301919fc660fc2d225"
+    },
+    {
+      "card_id": "ollama-2026-11-03-03398c",
+      "text_sha256": "3f7049dec2b56987d6855e96b936fc1a5b2b4fc6a3deaaf4f42c1e6dedbb0dfa"
+    },
+    {
+      "card_id": "open-webui-2024-04-16-6bd123",
+      "text_sha256": "6429d793f3cbf5c9bdc393bd19a0a660fdb5b5476ea40c5e1f59dfb1aef01f76"
+    },
+    {
+      "card_id": "open-webui-2024-09-04-99748d",
+      "text_sha256": "47f3eb4ce43a73538ee7daf6f87daf122b204cf8b20980f752b31f7467a67fdc"
+    },
+    {
+      "card_id": "open-webui-2025-02-13-dbb420",
+      "text_sha256": "73bbc25dc17985d7e4fd43f3af6d963a554858b6d32c569626e49b50531b02b7"
+    },
+    {
+      "card_id": "open-webui-2025-02-27-56ae0f",
+      "text_sha256": "bc884813c6ecd8aa4dad94b2d7ee1b1e2db2f7af6b40cae2e4e3e37ddf089ca8"
+    },
+    {
+      "card_id": "open-webui-2025-05-19-0b7bed",
+      "text_sha256": "4be3a9ee3c04dc25cdec3121e6f8fe31abbbb0f78b9661dc43481871a1116858"
+    },
+    {
+      "card_id": "open-webui-2025-09-09-3849b9",
+      "text_sha256": "6c650d5b6c09b8f0afcf3307913fb1a8a13d3a5277fe8cb40499669a9b890556"
+    },
+    {
+      "card_id": "open-webui-2026-03-08-ba0d6d",
+      "text_sha256": "6a6bbfabb546195acf019cc3905723708da30707142f9f726651529e6bd06d70"
+    },
+    {
+      "card_id": "open-webui-2026-10-14-eda298",
+      "text_sha256": "7816b398180724ac20ef44234a68bb1091942b1604ff4adec5e2c9b1a89712b4"
+    },
+    {
+      "card_id": "open-webui-2026-10-29-169cd7",
+      "text_sha256": "b411e944b2df0fe7167677e71a9506dd6633404076f259ffcb9b4e030490928f"
+    },
+    {
+      "card_id": "openclaw-2026-06-30-f0a06f",
+      "text_sha256": "1ec2b026bd32b9fdd2906a419bb6c901f180711183159ca4b8e3abc05cd89056"
+    },
+    {
+      "card_id": "openclaw-2026-09-11-33d323",
+      "text_sha256": "71caf8b4aef5a5716609f8f275ed41aee5fcafcefe8425e6b668b2591ef45374"
+    },
+    {
+      "card_id": "openclaw-2026-09-23-8afa54",
+      "text_sha256": "d68436c210374112bfc47ef88292c026eeb9a578d0abc8d4cf0fc181b767f02b"
+    },
+    {
+      "card_id": "openclaw-2026-09-23-ae886a",
+      "text_sha256": "85356bdb7a2dd852508c751924521f72389f6e56ee159d36bf64ab3980ba547c"
+    },
+    {
+      "card_id": "openclaw-2026-10-13-75bafa",
+      "text_sha256": "03bf4586dca729c8731d6737e6bd07df0158d8f4594d0d9f526bb21a6764e118"
+    },
+    {
+      "card_id": "openclaw-2026-10-16-441521",
+      "text_sha256": "045c09bfccf591d97c66469cf550fe2a0b94985888b7fffe6c636694cd602440"
+    },
+    {
+      "card_id": "openclaw-2026-10-16-f05e5f",
+      "text_sha256": "64141bacd084cda0da1d4a15483353ec004bc70b62dee252a1d7ea669bfd529e"
+    },
+    {
+      "card_id": "openclaw-2026-11-05-d8b733",
+      "text_sha256": "02a5bfaf7672226d6a7cfafce6ce3f1aacda70d26cf0743b1abeab819a33a14c"
+    },
+    {
+      "card_id": "opencode-2025-12-29-9fb7e7",
+      "text_sha256": "3847352ae603cf625960a864c1aa63bd4969d1029fbd26904f7b5a8ee5362cfe"
+    },
+    {
+      "card_id": "opencode-2026-01-14-a55487",
+      "text_sha256": "da3980ac54079838df7744abaa8f4dfa5c9ed0ccee52dc9ac32f726c36bb544f"
+    },
+    {
+      "card_id": "opencode-2026-02-04-5eb485",
+      "text_sha256": "051880f0e53749e50a723e688dfcfbaf221c73bd884bba5f4c872250497ab1c4"
+    },
+    {
+      "card_id": "opencode-2026-02-12-867fbf",
+      "text_sha256": "9f0ac55b6e878b79f449353f7b4b35cefda13cab5a00a8f7adf738a62c3c9eb5"
+    },
+    {
+      "card_id": "opencode-2026-05-18-ef8b13",
+      "text_sha256": "9696045c1761c16258b9fa8940f4a520f494cf78e6c0bd303f85bcbf0be39253"
+    },
+    {
+      "card_id": "opencode-2026-05-30-f72621",
+      "text_sha256": "91047e8f05c1a5e52650dc84557ce337529a367c73e22281239f14479a676937"
+    },
+    {
+      "card_id": "opencode-2026-10-29-da528c",
+      "text_sha256": "ebe530111a84a16b3bb04f48425de45f415918f88d3d2d245e939c4aa867a3e9"
+    },
+    {
+      "card_id": "openhands-2024-10-31-868284",
+      "text_sha256": "91f5f385cb27f2e7a49eaed7e7614321638e1e2c9a616041145e004b655e54b0"
+    },
+    {
+      "card_id": "openhands-2025-04-16-86e165",
+      "text_sha256": "1f5196e305ad6589edc6839c634240bd7d8967e71090d82432fc92be18197b49"
+    },
+    {
+      "card_id": "openhands-2025-05-12-054f17",
+      "text_sha256": "4b45d41137bf163ca787714573af875d8b231ca861a8fea8bf4fc0fe6cbc1979"
+    },
+    {
+      "card_id": "openhands-2025-07-02-b3395b",
+      "text_sha256": "07cb64e91f38d9ae7ba07dc2c7ef359654975be04b34ffb9d65b0978473f2cee"
+    },
+    {
+      "card_id": "openhands-2026-09-25-5c50ca",
+      "text_sha256": "51778bbfb9efde5b5a30085d4f4c16ad6f532c3f777758717e6f878e8ed7d150"
+    },
+    {
+      "card_id": "openhands-2026-10-27-8e1484",
+      "text_sha256": "9fdfe3442582f69cd262ced94143e966c7a991c8f940f93249666cf5008717e4"
+    },
+    {
+      "card_id": "qoder-2026-08-27-3419e7",
+      "text_sha256": "8ad8a3a04e0405ca4d5f28565b3e8feb1a5a3fdd124d48260b7683eeb7217b66"
+    },
+    {
+      "card_id": "qoder-2026-08-27-42cc70",
+      "text_sha256": "06b55466de7fb24fdb33d04ed3515616dfa15477e52d8d225901f383134aeb7a"
+    },
+    {
+      "card_id": "qoder-2026-09-03-f88ada",
+      "text_sha256": "70410c78375eaf0cfade478ff84b2b3d67f1d998375e75e44f967d076aa7621c"
+    },
+    {
+      "card_id": "qoder-2026-09-12-e1794a",
+      "text_sha256": "cd9497cae9441d0f8a7a7852f2de25acbf29acd005bba3e5c6beaf21f8407a5a"
+    },
+    {
+      "card_id": "qoder-2026-10-14-7ebb56",
+      "text_sha256": "72faf3a3e7b6803dd6356eca88a484b6fdf277128b8da5f119ebed4e81b38c44"
+    },
+    {
+      "card_id": "qoder-2026-10-14-829ee0",
+      "text_sha256": "24bccb0d3c486af3879d396a76de69a3c585696c7bf7b036fe8d520c014176eb"
+    },
+    {
+      "card_id": "qoder-2026-11-05-2c9cc7",
+      "text_sha256": "c21f333ad0efe636c764807da0a8549e77e6cd33046f3a0109c9d5c33a07547b"
+    },
+    {
+      "card_id": "raycast-2020-08-17-a30ce7",
+      "text_sha256": "bfb6842da1997f919c51f45e71859354599cf708ea18cb751f75ffe6c4964761"
+    },
+    {
+      "card_id": "raycast-2021-04-28-a7bb24",
+      "text_sha256": "d30ce14b23f48f665726cad0858c96b612a8ea7b4d9aaa3c177e826a7591bda7"
+    },
+    {
+      "card_id": "raycast-2026-04-07-cd8052",
+      "text_sha256": "b67141534af2f6cb82481c897658666af47b6a3b96afaac997ede8b2dc3843a0"
+    },
+    {
+      "card_id": "raycast-2026-05-20-031f4b",
+      "text_sha256": "d8af719e99887eec3159cb73e9332a7ad70170eedefedf5ec05805cd5fc039a3"
+    },
+    {
+      "card_id": "raycast-2026-06-24-c811ee",
+      "text_sha256": "ad44089756deed513030cd6c34bda9d82e3aee671c669deb35f83f6221b4063b"
+    },
+    {
+      "card_id": "raycast-2026-08-25-9d780d",
+      "text_sha256": "f822900f7bb28cff70c4c1a9a58f4693c962ed8401b132082743afde416654c6"
+    },
+    {
+      "card_id": "raycast-2026-09-11-4c6d50",
+      "text_sha256": "22b1b43b809bf7a9ee0ac6ffae3b342642cf76692d6604da01c28798b8113fda"
+    },
+    {
+      "card_id": "recraft-2025-08-04-39d9f2",
+      "text_sha256": "0ac35b5b6026a41cfa0ca7600f80506acbed71537cee869400f3c115d6d41232"
+    },
+    {
+      "card_id": "recraft-2026-02-27-601c53",
+      "text_sha256": "55df7368f686e3c14538171c294707f08d66ff99ec1179233e78f2eaa0008bc2"
+    },
+    {
+      "card_id": "recraft-2026-02-28-a74bc3",
+      "text_sha256": "6008d6a3bccea61aba15360b5a4a778d4f576b34f924868e7cb61e35e6177d5c"
+    },
+    {
+      "card_id": "recraft-2026-06-12-071644",
+      "text_sha256": "45ad2c7b13ab654b223cd6d473c1a107339099513c17755ec96a6c04b1316e7c"
+    },
+    {
+      "card_id": "recraft-2026-06-12-168c2c",
+      "text_sha256": "6ef747123840276562914188e658b335fb822cdb263febc5db2951db070b88e5"
+    },
+    {
+      "card_id": "recraft-2026-07-01-959501",
+      "text_sha256": "90c9e4c8af9ca7bce4f9634b7440e5ef99a67257f45f1b4684e36b78a9db8f21"
+    },
+    {
+      "card_id": "recraft-2026-08-24-bcb5bd",
+      "text_sha256": "0de63074c7a2480fbb038852435e05bfbea417eaf65537647d37c4d1c7502cbd"
+    },
+    {
+      "card_id": "replit-2025-03-28-14659c",
+      "text_sha256": "7efae6771803df13aee56642d17bcf0cd5f64930ca1354f9073820055e308f3e"
+    },
+    {
+      "card_id": "replit-2026-04-10-6b4c8f",
+      "text_sha256": "c032a554c744af0361a317e5011297a7acf377e329229bb790262ac4b5df976c"
+    },
+    {
+      "card_id": "replit-2026-04-10-d03213",
+      "text_sha256": "17f338fa11a627616d1b3160c69e758353dd270f2a4b389f2e4774b34ba8249c"
+    },
+    {
+      "card_id": "replit-2026-04-10-d03e91",
+      "text_sha256": "a96f899758726eeb4eb6aea51fa69838c9a00f0a55df4e167863ab38b91e9e2e"
+    },
+    {
+      "card_id": "replit-2026-05-15-ec2ed0",
+      "text_sha256": "c1f8a6d8cbb0d813c7b591ab5f215383a8d4c71b4e4d9357b35050c270801891"
+    },
+    {
+      "card_id": "replit-2026-08-21-c863f5",
+      "text_sha256": "68019ab3252bafff023f05f57f793d47fb3aef0b15a1dcdfbce5c59e8fea24e5"
+    },
+    {
+      "card_id": "replit-2026-08-28-e0835e",
+      "text_sha256": "932b32709394130e4f72a48ba1b22f7b595674da02c42eb7826c263a7a3218c4"
+    },
+    {
+      "card_id": "runway-2024-12-19-07e8bd",
+      "text_sha256": "166324af98fcf6ecc2bbd896881a0b20ff1be2ce9b741704a6b9c5d05d957406"
+    },
+    {
+      "card_id": "runway-2025-03-06-a2cf3d",
+      "text_sha256": "9f6a4cc8d452bde5519bf3419a801bc796b557e5e44968e49979262b3a8290ea"
+    },
+    {
+      "card_id": "runway-2026-06-29-cb03db",
+      "text_sha256": "9b0d45ba3f159f9fef45cbbbc4e78fe10ba5410fabc08fe80793dc308100e993"
+    },
+    {
+      "card_id": "runway-2026-07-21-b49513",
+      "text_sha256": "4a1cd964038c1986fe51e8ef0d5a3fa62e51f8e1e6209e8af7cbf49aff774e6d"
+    },
+    {
+      "card_id": "runway-2026-08-24-98a8f6",
+      "text_sha256": "fb1c855e259496b655a46ad340b6490cdcb4b6995c18b569eabdc15481bf673e"
+    },
+    {
+      "card_id": "runway-2026-09-08-37986b",
+      "text_sha256": "eeed490a12d6aa062549ee129aea1e6e5165730ee87bd1597541dc2165d3a372"
+    },
+    {
+      "card_id": "runway-2026-09-15-ced538",
+      "text_sha256": "e5b5ee5132eede3f78332ae05c11d6534e88e384befb6c3220c2e3aa570045a0"
+    },
+    {
+      "card_id": "suno-2023-12-23-5ea88e",
+      "text_sha256": "414cded7ec6228dcd883607678547076fec5e48e21b3bc4e65c2a3543e725d9f"
+    },
+    {
+      "card_id": "suno-2024-03-05-0aa532",
+      "text_sha256": "85c14bd2147c8a56177472c430cc88551bf60b22fac769df649b056815fcaf3b"
+    },
+    {
+      "card_id": "suno-2024-05-30-3ec955",
+      "text_sha256": "21e32b5ebcc19c97b34cbe3c66867a08f380c4275ddddbf988ef30b590092b8f"
+    },
+    {
+      "card_id": "suno-2024-08-12-797d45",
+      "text_sha256": "1ec8bc40faf59c101f7800af93166bf47d75f98633e0a6eac1ec8602f987174c"
+    },
+    {
+      "card_id": "suno-2026-01-20-5067b7",
+      "text_sha256": "6698b8446e4fead33c8215de902ea5fb357511414716725462a8ed9dbeb8dc87"
+    },
+    {
+      "card_id": "suno-2026-03-26-460f18",
+      "text_sha256": "e99448bf28d49bc2d10befad65b1719383b5122e93882d8d2434783ffff4b1ef"
+    },
+    {
+      "card_id": "suno-2026-07-09-683358",
+      "text_sha256": "056d957eb2a6631d98915f0182382356f20b9a2dfff6f4515dee10b32b461943"
+    },
+    {
+      "card_id": "suno-2026-10-29-870a1c",
+      "text_sha256": "3f4e6d946c4dc9d493d9c634604b97729942b6cbe8d214c01e8ef4880171889b"
+    },
+    {
+      "card_id": "superwhisper-2024-04-19-df74ae",
+      "text_sha256": "5cea79620be1d13feff0d8620c83053e5d1d202f63d1ea701e152f19830297fc"
+    },
+    {
+      "card_id": "superwhisper-2024-12-12-1d18fe",
+      "text_sha256": "b90cb2d1850fcd97b51048c9697c02c92a9bedb8675156cf7be364d2245e7728"
+    },
+    {
+      "card_id": "superwhisper-2025-04-29-09c495",
+      "text_sha256": "6ed0b8f5b1475f1736fd798bd774beeb9c5f2992d1f36c266a9d03a24d94b79f"
+    },
+    {
+      "card_id": "superwhisper-2025-08-20-4330c9",
+      "text_sha256": "dfba1f85b9e5cf2ae41ac3c8aa986cdf65f6ff0c357cb3786b881fe5bb946e25"
+    },
+    {
+      "card_id": "superwhisper-2026-04-15-443a28",
+      "text_sha256": "fd982a22a6359a5d0bf3c03ae0964cea23198201b999361376f2881db458ef8c"
+    },
+    {
+      "card_id": "superwhisper-2026-07-27-ee79f0",
+      "text_sha256": "b03a1aa526185209dfaa3793ccc7758eea0eb9528bd0afa5dc7edd83e95a0f5c"
+    },
+    {
+      "card_id": "superwhisper-2026-10-28-6ae7f4",
+      "text_sha256": "dbba59109c07fb95f7508f83357936e87325f96740418fc3ba49721eeafb8219"
+    },
+    {
+      "card_id": "superwhisper-2026-11-06-40894c",
+      "text_sha256": "5ebe7dec8e1db3c8f28d31882bf306d7118b86bbad9456478533ab41afe5fa8f"
+    },
+    {
+      "card_id": "synthesia-2021-11-26-496b18",
+      "text_sha256": "e066504867515b52af528fe0b4bb8e7731eeb0e6c62bf5d6724e2a525c61969b"
+    },
+    {
+      "card_id": "synthesia-2023-04-19-5cb493",
+      "text_sha256": "269eb6d61f6e7fecf389068faeb377f45eee75185bb03e62dc30be51cc9a2032"
+    },
+    {
+      "card_id": "synthesia-2024-06-14-ea5e89",
+      "text_sha256": "0647a494f4cc50c3834daf87c99c8dad510feadfeeffa154be5fb59b97f128d3"
+    },
+    {
+      "card_id": "synthesia-2024-09-26-51a6bc",
+      "text_sha256": "252d4e0cb11b2d964391fbdcd284c97a20274f609f04933897b77f879db2a16d"
+    },
+    {
+      "card_id": "synthesia-2025-06-04-de079b",
+      "text_sha256": "679683639f588da6740af6d66776e2fe92b880773d3ed6a704f7eed221bef862"
+    },
+    {
+      "card_id": "synthesia-2026-05-05-5e6d41",
+      "text_sha256": "fb703beee680a378eafff7033642827d2ecf1f08d7337cf655f634e7ba292089"
+    },
+    {
+      "card_id": "synthesia-2026-10-21-e3b3b6",
+      "text_sha256": "0d8fc093df957535fa464242201d7876638bf882be4ade3d2aaa20684caee48c"
+    },
+    {
+      "card_id": "v0-2025-10-31-1b2226",
+      "text_sha256": "8b6b87b65ef4a4a22083ff9b0c374633cb9179e5a63b03a9f506e61b9808a6dc"
+    },
+    {
+      "card_id": "v0-2025-11-18-1e7a55",
+      "text_sha256": "3cd495a00f30e4e382b49e9fdb9dd20746d5d0fc27a6caa5704886ea6df64260"
+    },
+    {
+      "card_id": "v0-2026-02-10-af093e",
+      "text_sha256": "d213798ca6df076d3e31d34d15e0d081b4a3d632e66c7a5f869e15c8f35b4085"
+    },
+    {
+      "card_id": "v0-2026-06-19-0ef27f",
+      "text_sha256": "e872fed669c3fbf7519574fb8f4969c415affeeaad11b900b9f087a666607857"
+    },
+    {
+      "card_id": "v0-2026-07-21-750fe5",
+      "text_sha256": "8e5d340c9ffc745d4618b46ff5e93f242851e33b06a6f4ce2dd936f7af54a9b4"
+    },
+    {
+      "card_id": "v0-2026-10-16-5676a9",
+      "text_sha256": "af3bd0bf20b1137cd9abcb4e1b620ee6d0f5c37ecfd4cbaad3e782e9ecec80e5"
+    },
+    {
+      "card_id": "v0-2026-10-16-655a98",
+      "text_sha256": "156275bae8170503094c76f59fb37166e70340802c4d59cff39d5f7c1f78cab6"
+    },
+    {
+      "card_id": "windsurf-2025-04-02-2e0d61",
+      "text_sha256": "6b7d78e82d68f5a45f90f25a95ee8a68241a766a036ac811d947eaa822d43b7c"
+    },
+    {
+      "card_id": "windsurf-2025-04-02-d47ae3",
+      "text_sha256": "3bd1cfc703587089105e01ab27df350ccf5c4f8829e01ee3dc955b7816fc56ac"
+    },
+    {
+      "card_id": "windsurf-2025-11-13-6e79d7",
+      "text_sha256": "6bd5f713272321fdf1e823f6d19338c128b2a20117ac77bb3089e68b5bf1d69d"
+    },
+    {
+      "card_id": "windsurf-2026-01-30-751515",
+      "text_sha256": "c0c91b3b91fdfa6e16c8d1b19c603255948bf3a04ddd36c7e53da2f83602040f"
+    },
+    {
+      "card_id": "windsurf-2026-05-06-2d8d58",
+      "text_sha256": "f1f29fac506343328e5f0a7e774569261ff52089f72db32cf2f3fafa906cc70f"
+    },
+    {
+      "card_id": "windsurf-2026-06-10-1e0d1a",
+      "text_sha256": "95c764c433ddfa4e802ac3e19c9ac8e1b07ae8d322a290cb6f7a1f6eed57117c"
+    },
+    {
+      "card_id": "wispr-flow-2026-03-31-3ae46d",
+      "text_sha256": "de80dd47181304b704d028ea03fc54441f681b5e0f476f1b82e69cb83d15f568"
+    },
+    {
+      "card_id": "wispr-flow-2026-03-31-8364f7",
+      "text_sha256": "965d5883d409405f8cb4b7d3c78d003d500b1a5275541ff937b217db2e9e4640"
+    },
+    {
+      "card_id": "wispr-flow-2026-03-31-9c7697",
+      "text_sha256": "84fdf63350959099a4125954b1f43d3241176120da776f4bf1f233ade649e576"
+    },
+    {
+      "card_id": "wispr-flow-2026-06-24-b18eb7",
+      "text_sha256": "e85641f96e24f224e5e3ef41ea72fc755ecf5bc6abdc774e8eb310c1a94d0f12"
+    },
+    {
+      "card_id": "wispr-flow-2026-08-21-d2595c",
+      "text_sha256": "fe09229e5e3e61c2523713c4eb448d02197bf9c1febcc4fcf64787c633697e2e"
+    },
+    {
+      "card_id": "wispr-flow-2026-10-09-0c8938",
+      "text_sha256": "e5239687cb6548e303ecf29a02dea822b4a3bcbac1f7dbe752266ddfc2ff421c"
+    },
+    {
+      "card_id": "zai-api-2025-09-30-07fc6a",
+      "text_sha256": "595b79e309b42cca5458c4727dd0226dc2bfd2ef18acc8c2849efe6b0ff517ed"
+    },
+    {
+      "card_id": "zai-api-2025-09-30-e9293e",
+      "text_sha256": "ea294c56c8652d216a76dd9866b0cc3a15bc6ace7e517b77d8151ba73c8120f9"
+    },
+    {
+      "card_id": "zai-api-2025-12-22-d06c76",
+      "text_sha256": "21835b9bd7f80b6dedda836e0ec03ae9dffcddf942c4e2ad625b4163a1d0f3aa"
+    },
+    {
+      "card_id": "zai-api-2026-01-14-cef537",
+      "text_sha256": "58ae53b61dd9b4f1ec148867c6f62aeff0bf735d40c23ff5276bccdd3f484cb0"
+    },
+    {
+      "card_id": "zai-api-2026-04-07-de3f85",
+      "text_sha256": "5aaffe36b2613e22c8bcb5f58d0e1b9810e0569ecdd7ea3d5c0e3ff7cb19b7a4"
+    },
+    {
+      "card_id": "zai-api-2026-08-18-ec41dc",
+      "text_sha256": "3fed0d58887b750085248149221403ca67b20dda63e5bce11bee3545507444cf"
+    },
+    {
+      "card_id": "synthetic-0",
+      "text_sha256": "6f077db6351c690e88d938cc4b1b721df7b4150793f87c4e9253237acd8b4cef"
+    },
+    {
+      "card_id": "synthetic-1",
+      "text_sha256": "c011d8fb1034d4fe5394bc5392f9f40cd668e8a35a19b36b412d7c2c99610235"
+    },
+    {
+      "card_id": "synthetic-2",
+      "text_sha256": "9857cee223c432b810c8990932da6a19c479f83a46c780f3e5140a64cf653809"
+    },
+    {
+      "card_id": "synthetic-3",
+      "text_sha256": "bee78cb29b84b8c60e9b5f7d666471c96613cd26cb1e08c18f39da0ac7c30ae9"
+    },
+    {
+      "card_id": "synthetic-4",
+      "text_sha256": "1f1df58607b2abffcae2690ea5807225b4c7cbafe067560aaf588c9785b70d6a"
+    },
+    {
+      "card_id": "synthetic-5",
+      "text_sha256": "b0ab291bdee955c42f9754ac99a4e649d95d518c843e59d4236de0609f352c4c"
+    },
+    {
+      "card_id": "synthetic-6",
+      "text_sha256": "a3549a184a2d84526d34ca680e2cc143ad002a91b8a8c3d55bb5b9a152721b8c"
+    },
+    {
+      "card_id": "synthetic-7",
+      "text_sha256": "094f1ccee9b163406fbf92ca0c230d35c422df3644d4407c07685072bfb0bf1b"
+    },
+    {
+      "card_id": "synthetic-8",
+      "text_sha256": "036ad794235b1a725902ee17c62cabbd24093a9f3b0734c768956cae97818f27"
+    },
+    {
+      "card_id": "synthetic-9",
+      "text_sha256": "3114fecc76b5980aff420be808b8095b61ad9fe098889491e868feb8752d2a82"
+    },
+    {
+      "card_id": "synthetic-10",
+      "text_sha256": "bbbb596e23edf4239994f22ddec863b2a396d5308414a4423e798daa40919c6c"
+    },
+    {
+      "card_id": "synthetic-11",
+      "text_sha256": "64508a2e35d5ad7c89089bd61e8e39de4e0b6ebff475a599adbe793e1fe6f5be"
+    },
+    {
+      "card_id": "synthetic-12",
+      "text_sha256": "380fb7845013c9db69aa26b4912dc3bd0e7aae4c7438c686284a8ba46f65a65d"
+    },
+    {
+      "card_id": "synthetic-13",
+      "text_sha256": "935126f35d8020a2917f3967a4a8374df944d97f0d434aff4094ef348cb58939"
+    },
+    {
+      "card_id": "synthetic-14",
+      "text_sha256": "1db2108a30d305970a00e9cd9309f92943d3f74e1987941c2330521ca5b01627"
+    },
+    {
+      "card_id": "synthetic-15",
+      "text_sha256": "ab01881d7afbbc1bd171658e5ab51afbb07fe7644c795900c33fb2e3467b92e0"
+    },
+    {
+      "card_id": "synthetic-16",
+      "text_sha256": "8bdf164a47188844905c17e9a1302a228af1ce9135051b69fc2d2116d8454262"
+    },
+    {
+      "card_id": "synthetic-17",
+      "text_sha256": "d1cd81977fc70f90c9b311cb5397e94c4ad9cfcf52ec0ba28f914030a495ab4b"
+    },
+    {
+      "card_id": "synthetic-18",
+      "text_sha256": "b1afe05585e322b387968a039cc0766e15f5d3e963172762583a17287fe0a2fb"
+    },
+    {
+      "card_id": "synthetic-19",
+      "text_sha256": "55d33a01258da3fc0dcf4aeb4013e99e3b03536f96672f824d2ef5bc5ae1024a"
+    },
+    {
+      "card_id": "synthetic-20",
+      "text_sha256": "6d4c207517b1e4fe75b30ec83a7e5b0f49c530120936a3e4908496c2112a753d"
+    },
+    {
+      "card_id": "synthetic-21",
+      "text_sha256": "d144bf186db4f750d7ea9f2cf5bfc48ab3db1ad96b5935b62948a4445ed94d97"
+    },
+    {
+      "card_id": "synthetic-22",
+      "text_sha256": "4a8545ae33b709ae25d9eeb6cda4349241d41914cad259807167a57be5cd0426"
+    },
+    {
+      "card_id": "synthetic-23",
+      "text_sha256": "0ed13d6e31f32aa9c6dff7e646f33627ea08abf572f911843254fed9183c1ead"
+    },
+    {
+      "card_id": "synthetic-24",
+      "text_sha256": "5a3e74ae31f97e562411cea3b8c4eaa436498725c7cf30517cf3de2aba0e9fc4"
+    },
+    {
+      "card_id": "synthetic-25",
+      "text_sha256": "56fbae9c1e558db18e68324144f94a9f19b1955687412374eee4958438dd71aa"
+    },
+    {
+      "card_id": "synthetic-26",
+      "text_sha256": "8222594f43de4337f6d001c2e0d57bd62fc79968a9dcbb0bff03fd7967d159f2"
+    },
+    {
+      "card_id": "synthetic-27",
+      "text_sha256": "9278410f3e1c43aca8c802f64902c1f20302ae3af2b3115584d0842f599841a1"
+    },
+    {
+      "card_id": "synthetic-28",
+      "text_sha256": "3aca9f214019f3dfb732033a80ab7ecbfca8f6c4a7763fcb06da321b4064f885"
+    },
+    {
+      "card_id": "synthetic-29",
+      "text_sha256": "085e4b921cfcca8c82bcc7c12c54b50625f18e329c77711c3c42852ff2fd655b"
+    },
+    {
+      "card_id": "synthetic-30",
+      "text_sha256": "9867aab217b5d3ad56fa3bd87ebca37bad69b4a43c6cd31ab3d9307f0cfb7161"
+    },
+    {
+      "card_id": "synthetic-31",
+      "text_sha256": "8319c664b044db0ad7dd45d2a49a83f6dc79e3792fba6c82df5bee5eee0d505d"
+    },
+    {
+      "card_id": "synthetic-32",
+      "text_sha256": "54d771ce990719c7aa5aa42c73df013d9af140764e0d93ca57e315825703b6e7"
+    },
+    {
+      "card_id": "synthetic-33",
+      "text_sha256": "276e832390af5cca09f7ba828388eb0f8c6204a4b0e71d5226d05106a6f82db8"
+    },
+    {
+      "card_id": "synthetic-34",
+      "text_sha256": "f79a19ee9ba810cbba4304963f41cfe100412efa686c307bd118b457a2d77347"
+    },
+    {
+      "card_id": "synthetic-35",
+      "text_sha256": "72adf14ed9ed8996f14a36b898a5d3e50cacadbfd24b9c6f08e61bd0b51ced7f"
+    },
+    {
+      "card_id": "aider-2023-06-07-5011c5",
+      "text_sha256": "52858f8e7b8c94eb0f8fa4f72381883ef1c88151b87a7cd436ba63db5b6e650c"
+    },
+    {
+      "card_id": "aider-2024-11-13-2eba8a",
+      "text_sha256": "82176dbbba8f996c280c81ca08b3f9a670353f8f0ce4c58521f93673190b37f2"
+    },
+    {
+      "card_id": "anythingllm-2025-01-29-0cd35d",
+      "text_sha256": "4b8a07ab6a29235201a56d98895db868e16c86cbc7771aef2f32fa6d68e7b0f2"
+    },
+    {
+      "card_id": "anythingllm-2025-10-09-6df6a5",
+      "text_sha256": "9cccbf0d02c36e6748818b020eafe480bf4b51bf0c3f312122c063f78bcc1569"
+    },
+    {
+      "card_id": "chatgpt-2025-03-27-800de1",
+      "text_sha256": "77f119eeaa4178e2cadb598534a29858490463424b177952a5700a99a7024111"
+    },
+    {
+      "card_id": "chatgpt-2026-03-17-acdeda",
+      "text_sha256": "9e3d28427c910f44e6147d42950407f782e3a2e96dc6fff4a9bfd2c94fca9365"
+    },
+    {
+      "card_id": "claude-2025-09-29-0bd39b",
+      "text_sha256": "23004d6b560eab3531d3ba46c5a2ec30a8920f34499714280050a5208d8bd8ec"
+    },
+    {
+      "card_id": "claude-2026-07-07-ef39fb",
+      "text_sha256": "0bdf94290bdd8e67a58406224ece59bc5bc2762714f63468d90ca6e7604f4744"
+    },
+    {
+      "card_id": "claude-code-2026-04-04-a16052",
+      "text_sha256": "eac35d9861a6635333e02be10b26ac8e0667016948aa8792f5a5581ecd33f234"
+    },
+    {
+      "card_id": "claude-code-2026-09-23-b4f28b",
+      "text_sha256": "8986ef29544515ee989108edf5151e5ede29d31f1c4ef89c452e13bd201be3fb"
+    },
+    {
+      "card_id": "cline-2024-08-11-6921d8",
+      "text_sha256": "0285c1c88642b427a7e514b864dba60d42dc69a78ce8156e7e9a6a4613572d51"
+    },
+    {
+      "card_id": "cline-2025-11-07-2f67c4",
+      "text_sha256": "47d5e60d5d295d93d7c77c57be8f555d9c2616a7660e2816a0b4935d3ace8fb3"
+    },
+    {
+      "card_id": "codex-cli-2026-01-16-07217c",
+      "text_sha256": "e2a1d27f49f11e7cf0f6d35118d9f1f54bf9edc09dcfa9ac1c16c05fab1b1e10"
+    },
+    {
+      "card_id": "codex-cli-2026-05-20-78b5f5",
+      "text_sha256": "a46fa420a2292b855fb5ac917074a7624cd67c2d6325739e7fb28e022909f04e"
+    },
+    {
+      "card_id": "cursor-2025-07-03-4a34b1",
+      "text_sha256": "e1e95221ce8fdd2f4073d6c44d1b586631abde0582f561104601cc4b3dc27d2f"
+    },
+    {
+      "card_id": "cursor-2026-01-22-4b8c32",
+      "text_sha256": "c022dc2948fbab440f953d3d7e53c9c0918024a8e0f81aa79e5399fd86b18775"
+    },
+    {
+      "card_id": "deepseek-api-2024-09-05-4a7ffc",
+      "text_sha256": "406c7c65fc79a457e141c447729d961aaae5333bf3256e75d6bdb5174faf48e2"
+    },
+    {
+      "card_id": "deepseek-api-2026-09-10-efa903",
+      "text_sha256": "e3ab855597e243af7dad03e92a77ed2bc45ae47144c2da08312bcd5f380a9f29"
+    },
+    {
+      "card_id": "descript-2023-01-23-6e8d43",
+      "text_sha256": "e3923a65253ae64e1bfc52f2987ffdce79de4519b6b8021dcea1c14759eed225"
+    },
+    {
+      "card_id": "descript-2025-08-14-a54d70",
+      "text_sha256": "34faff99c316dc1c3c4626ee3ad7b7e8b7d07f1e18bb1ee01305e900f7d500dd"
+    },
+    {
+      "card_id": "devin-2026-04-17-cfd06c",
+      "text_sha256": "157d459139c8f40f37b6e80e9f3541f9f0bffe63676818c8a5b58563d4dc01a1"
+    },
+    {
+      "card_id": "devin-2026-08-28-33003c",
+      "text_sha256": "7df59b95fc214b4698ed805386b231ba9f5312910049e72d6a5a870dfa55c640"
+    },
+    {
+      "card_id": "dify-2024-10-23-a9bd9e",
+      "text_sha256": "676502c075b7dc881cb38f84b8898fb04d2e97597c5ddf48cf5b019df70bc999"
+    },
+    {
+      "card_id": "dify-2024-12-03-2b68bd",
+      "text_sha256": "90143044211b0d8515a7e8e7f1e6f3e3065d219ca7705e6d426f0d1250f136eb"
+    },
+    {
+      "card_id": "elevenlabs-2025-12-15-9526fd",
+      "text_sha256": "eb8c4d0ae2e5d420ae4681d3b093fb71b48364cffca05e0694ae9c3a78932663"
+    },
+    {
+      "card_id": "elevenlabs-2026-08-31-bde500",
+      "text_sha256": "2697d9cb5d5ab0bd2883d069b8a25301bc3bdd4c80a87d072ab08fc8cbad04f9"
+    },
+    {
+      "card_id": "gamma-2025-04-22-b3459e",
+      "text_sha256": "8166d0d79cd7ac53050c6185910d92bec843b4678ca2ddbbb6b7198a520738d7"
+    },
+    {
+      "card_id": "gamma-2026-05-29-f53fdf",
+      "text_sha256": "9892fb4f0f0d2c444068efd2ce198abe00b6aa0376ac0321653b643cddc10c6b"
+    },
+    {
+      "card_id": "gemini-2024-08-28-d16cf0",
+      "text_sha256": "255161e3ba4196e59ad396c0dac0c0d11614c40bbed0c0a1fdd08ff8e546092e"
+    },
+    {
+      "card_id": "gemini-2025-08-06-fb7659",
+      "text_sha256": "344cebc51fbefa916568c735d42ccd4080053bb622ae71520a100c3a99a1c498"
+    },
+    {
+      "card_id": "gemini-cli-2025-09-04-93a7c5",
+      "text_sha256": "add09b8beaab9ab7c5bee29c541aefe8bc6f63281ab33d1f53c21fe78dc1835f"
+    },
+    {
+      "card_id": "gemini-cli-2026-05-27-bee581",
+      "text_sha256": "2fb696a7568bbeffda54e04b5e83eb4f3c3bc07d7172d2549de77cc2d7dc9d57"
+    },
+    {
+      "card_id": "github-copilot-cli-2026-03-05-295cec",
+      "text_sha256": "468457e0ec7102048e1491e809c28ff402d089f890b338fd61bcda20409d1912"
+    },
+    {
+      "card_id": "github-copilot-cli-2026-09-22-39fcd9",
+      "text_sha256": "06a8a7d649ea407612046541238fbb19c8e17512249109b49037894607a7df54"
+    },
+    {
+      "card_id": "google-antigravity-2026-07-13-a12e75",
+      "text_sha256": "6955ae653a3749ae8afbd7fd54deba1ce9b4e8a4165b9a71c9a0b23ba6a86e63"
+    },
+    {
+      "card_id": "google-antigravity-2026-10-22-0422e9",
+      "text_sha256": "b45cc76f99bcf485e9836f4670516c0890c0725594aa0fe9033eb6a2b04671cb"
+    },
+    {
+      "card_id": "granola-2025-07-28-6e39cd",
+      "text_sha256": "05c90cbd18c2fea6492af13f245fe0c8b4e3d6bf6a17e0ea97808aeabacd53e2"
+    },
+    {
+      "card_id": "granola-2026-04-21-85a040",
+      "text_sha256": "f065275594bd5fdc6c21173a6460d8d7a0b6df8451e14b1b2c462ee756858d32"
+    },
+    {
+      "card_id": "heygen-2026-06-02-54f0b3",
+      "text_sha256": "e800e7977f3953afbb0940cc51e3e29e0c2900723b851cc877da0e53edc263df"
+    },
+    {
+      "card_id": "heygen-2026-08-20-0f97ef",
+      "text_sha256": "55df6f18816d6912d95ae7991aec7fabff12586373437f00366c1b272d08e324"
+    },
+    {
+      "card_id": "kimi-code-2026-06-18-023248",
+      "text_sha256": "d12c3124f77a97e04d263fa51393d6282471fc0d74e8907c8897d2a3f6821913"
+    },
+    {
+      "card_id": "kimi-code-2026-08-27-79c7d9",
+      "text_sha256": "be9443b8b60cf77c70f9971ad093a9579849b0222cf53e73a7af194e5caa826f"
+    },
+    {
+      "card_id": "krea-2026-06-04-531b29",
+      "text_sha256": "ae6c82d063d87a5c28786c07583b6687cdcda8d452047229164f48c00a24a964"
+    },
+    {
+      "card_id": "krea-2026-10-24-58a559",
+      "text_sha256": "937cca53d03f7f58539dcd5ee09a0b2e666aa05bff35d6059d353a097e725d3a"
+    },
+    {
+      "card_id": "lm-studio-2025-04-24-135323",
+      "text_sha256": "0ddb7943a5bc3dcc23a0330f1c61a84227e0f5767abd762eae75edd9053f026f"
+    },
+    {
+      "card_id": "lm-studio-2026-01-28-b2cdc8",
+      "text_sha256": "550ce1ef0f04c42bcad29a29354eecf586438073f795545f521eeea5b6dd4c85"
+    },
+    {
+      "card_id": "lovable-2026-06-23-5dbfeb",
+      "text_sha256": "fb790d775f543a5f339717c26195ec36f16104b7e2a1ff6a0ab3d4fb9e24eabd"
+    },
+    {
+      "card_id": "lovable-2026-08-17-af59fe",
+      "text_sha256": "66260d4a56eab035c50fe3ff65a280f64aa2c25d59545b7846b7c416522c1498"
+    },
+    {
+      "card_id": "manus-2025-06-09-b56c6e",
+      "text_sha256": "46ed7f77e2aab1e2409564c15c5c6eace972f3b3216f29304e4a427d795720fe"
+    },
+    {
+      "card_id": "manus-2025-12-29-dfc79e",
+      "text_sha256": "4bafaf4050f71a7a8110d72d09dde2b086843de69579c8f1885705f74c3a7db7"
+    },
+    {
+      "card_id": "microsoft-365-copilot-2026-02-24-c0a794",
+      "text_sha256": "5ef943634e29c98bcc1b547e1a6c5f6960c2f7426b788fbe5f62e42a7c6d2157"
+    },
+    {
+      "card_id": "microsoft-365-copilot-2026-08-25-c8833b",
+      "text_sha256": "1f23ae41f930f2694f529cb7622a6017583c5e446784193ffe7bd8b454244033"
+    },
+    {
+      "card_id": "midjourney-2025-06-17-b054ba",
+      "text_sha256": "689e02158263f34b1ba8521cec4912707b65c3f01e0c425f234ca68f999a0fef"
+    },
+    {
+      "card_id": "midjourney-2026-07-23-1c6725",
+      "text_sha256": "859272a98a6e88057662e3775854ecfef75bc5260a7a8760e3eb5c6ed687b48b"
+    },
+    {
+      "card_id": "notion-2022-02-15-67da30",
+      "text_sha256": "e83bb3095681865c9bbaba14e308357c16a262814095b56015ecc9fde39dcb87"
+    },
+    {
+      "card_id": "notion-2026-07-01-3fdd2f",
+      "text_sha256": "1d65b4ba4dabac031ae6752eac4b3362c901830f6b3fad7919b5311db87f7cba"
+    },
+    {
+      "card_id": "ollama-2023-11-30-6911ab",
+      "text_sha256": "6c679828cfc738dad7f1f28971bf917c6e45d0e9cb40463a305004af4da18671"
+    },
+    {
+      "card_id": "ollama-2026-06-25-21c644",
+      "text_sha256": "cdafd442f03ddac576be88e7b8ba50606589c79443b88239a7c46ec8283a4f2d"
+    },
+    {
+      "card_id": "open-webui-2024-12-25-da625a",
+      "text_sha256": "bc367bd7a6ef6200f0f0c0e2f617cb35076cf5efbb4c48eed4d38a781b70bd45"
+    },
+    {
+      "card_id": "open-webui-2025-05-10-cc8db0",
+      "text_sha256": "198b5a0965e361ce9a5c87e23b183c1dc156e0650a7441efd30cdea1749990a6"
+    },
+    {
+      "card_id": "openclaw-2026-09-19-89025e",
+      "text_sha256": "24c5f5978f2513e3599a0330c26ce8fc26976beea1364b10386653d624f18b4e"
+    },
+    {
+      "card_id": "openclaw-2026-10-16-c08e5c",
+      "text_sha256": "b62f70fb7d981f36e0364d5dc2604bfa9678749d190a9043d051461191171ad7"
+    },
+    {
+      "card_id": "opencode-2026-04-15-ddca31",
+      "text_sha256": "852c8ec42ee2503ca47a96a1aff05dac3c514f72490181cadd3670b8e2ec907d"
+    },
+    {
+      "card_id": "opencode-2026-10-15-958448",
+      "text_sha256": "f40a3ffab9c52c2337840d426b84cca888332fe13d8577be81e67797c7d5024a"
+    },
+    {
+      "card_id": "openhands-2025-09-09-0ece91",
+      "text_sha256": "5814365d8a8e4dde9dba49685ecf073af7e30458f5198f57846f77e9af05416a"
+    },
+    {
+      "card_id": "openhands-2026-08-05-c0fa43",
+      "text_sha256": "41db4a8275a752a5d89a664db2ab2fbfbf6c9d4632499a8bb29270231d6688ed"
+    },
+    {
+      "card_id": "qoder-2026-08-27-088d53",
+      "text_sha256": "6ba3551a11ec746421628d3fe8a36eba67a9cca5d4acad9c552ebb84c8dc0656"
+    },
+    {
+      "card_id": "qoder-2026-11-06-06d0fc",
+      "text_sha256": "363500985a7fdc3a71fef352979dc04338a86753ed3dc190d4eec3c81d451136"
+    },
+    {
+      "card_id": "raycast-2022-11-23-a2524d",
+      "text_sha256": "211a51e297b59f6431fbe78ffdb4f5f8dad49c35c0b3165eb40acbcc67c84d37"
+    },
+    {
+      "card_id": "raycast-2026-08-25-ea772d",
+      "text_sha256": "e17753e70930eff12c70735b6c8a058cde412203329c51053e0eb719fb266f92"
+    },
+    {
+      "card_id": "recraft-2025-04-15-caf42f",
+      "text_sha256": "b34246d1d38dab12545a9a07d6a309394c05183eab8666652cad9945d5cf0548"
+    },
+    {
+      "card_id": "recraft-2026-11-05-88c261",
+      "text_sha256": "3be412e371f325f733dc9bfc39f6e1a8b644228e6f73f70afaea80dbb1557e79"
+    },
+    {
+      "card_id": "replit-2025-05-16-1c507c",
+      "text_sha256": "c73b0fb990be35803dbeb687d354a47a01ef20feeca77bb18ea1fb6114f92eaf"
+    },
+    {
+      "card_id": "replit-2026-05-29-2ef8a2",
+      "text_sha256": "7939112070502b93fef0b746592fadd42b12e95dd5943072ebe09e7d4daacaa3"
+    },
+    {
+      "card_id": "runway-2024-09-27-61e158",
+      "text_sha256": "40da9c22e901477ee6ab1ce4caa4e5684f194be2d06eb696c3d55230af2e4fbc"
+    },
+    {
+      "card_id": "runway-2026-08-03-daa095",
+      "text_sha256": "c518ca7808ee286a9efa2e626967fe8dfe0d7d9ecd11921a41cf246d3ed7b4fa"
+    },
+    {
+      "card_id": "suno-2024-04-12-b94ffb",
+      "text_sha256": "df97df89051a49b6855913a35f7a62cc203affe5aa6af542dffbf67036dea75b"
+    },
+    {
+      "card_id": "suno-2025-06-03-ff0fea",
+      "text_sha256": "20d8c41c33566a8cb1cfc96dc03cdc7e02f5a857309d3557d245906c9569b1db"
+    },
+    {
+      "card_id": "superwhisper-2024-06-06-668b81",
+      "text_sha256": "6d6449f1a8b1a08b33c7d8302cb9a897bdbaa2c58a9423e91bba438328e615a4"
+    },
+    {
+      "card_id": "superwhisper-2026-07-06-8224d8",
+      "text_sha256": "da35bed419e18a7fe7e116ef33867e8e1d8ae8d9ae19a9702ec0451da9af823d"
+    },
+    {
+      "card_id": "synthesia-2021-02-26-3d22cd",
+      "text_sha256": "9aaeb6e5cde052986aff84de6a7b3d511d610f6fa3a4800aaca569970903dc3f"
+    },
+    {
+      "card_id": "synthesia-2025-09-15-ee833f",
+      "text_sha256": "027591be2ec591f16ee1b78797626269e0c89880760831930b8eb7ecc12d1cc7"
+    },
+    {
+      "card_id": "v0-2025-12-09-d104f1",
+      "text_sha256": "ad7f67f0c9f311eb10548b4a8b4f0d828dff0e30b13394ebd9697626cf976607"
+    },
+    {
+      "card_id": "v0-2026-03-11-c96efa",
+      "text_sha256": "e56710083ec0e4bfc7ea4dee7d34c5401501e0079f6a2e08ae2e10132d605be8"
+    },
+    {
+      "card_id": "windsurf-2025-10-16-b1e28b",
+      "text_sha256": "deea473d23ff94d758374ae029cfaf149b4a89667881616dda174d77efc14794"
+    },
+    {
+      "card_id": "windsurf-2026-04-06-4d4c74",
+      "text_sha256": "8cd671374b61ef70d41bb7ae32d7341a55b75c2e66f5841b4b7525543dc55651"
+    },
+    {
+      "card_id": "wispr-flow-2026-03-31-c78128",
+      "text_sha256": "e509fa6bec95cfb1558fb087df38710af5b1f258b920a39ae75011f62133a020"
+    },
+    {
+      "card_id": "wispr-flow-2026-06-17-e1d46c",
+      "text_sha256": "868dbb338236411647712657af61b2a3baf071cb4ed35fb9c7fc57fec3df8fda"
+    },
+    {
+      "card_id": "zai-api-2026-02-12-9ed0d7",
+      "text_sha256": "7b0f42e784d21e9cbe576fa1be9b03cbc50cd30121774cb4cf57805abeafe29b"
+    },
+    {
+      "card_id": "zai-api-2026-06-16-e1a347",
+      "text_sha256": "da189eddad88ae49e6576415acc1fb6b7d53c3419a393e5d62fd1eb55e15101a"
+    }
+  ],
+  "pooling": "L2-normalized CLS, token-count-weighted mean over all nonoverlapping 480-token chunks, renormalized",
+  "max_content_tokens_per_chunk": 480,
+  "truncation": false,
+  "runner_sha256": "527b21040df09c8d6198fda8b2f14bb5843dc2f6fd799eae170f7b4ab836a82b"
+}

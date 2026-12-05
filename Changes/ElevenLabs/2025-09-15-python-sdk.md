@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: c4433a91c172e8083fd419d9e986323bf71857e96950a81031f08a0271950b7a
+machine_hash: e95a9bbcd38c72c6d95561cc5c40d11164c6ccd12438e931a6c27056254600cc
 product: elevenlabs
 product_name: ElevenLabs
 record:
@@ -65,6 +65,8 @@ type: change
 # Python SDK
 
 **ElevenLabs** · 2025-09-15 · [[Themes/account-access|Account and Access]] · Launch · [Official source](https://elevenlabs.io/docs/changelog/2025/9/15) · from [[Releases/ElevenLabs/elevenlabs-2025-09-15-2025-09-15-0a9f0a8a|ElevenLabs updates — 2025-09-15]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -84,7 +86,6 @@ type: change
 - [[Changes/ElevenLabs/2025-09-15-new-endpoints|New Endpoints]] · Voice and Audio
 - [[Changes/ElevenLabs/2025-09-15-mcp-server|MCP Server]] · Apps and Integrations
 - [[Changes/ElevenLabs/2025-09-15-text-to-speech|Text to Speech]] · Voice and Audio
-- [[Changes/ElevenLabs/2025-09-15-sdk-releases|SDK Releases]] · Apps and Integrations
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
@@ -97,7 +98,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 8553a3caa4d189e989ece3414e429aaa061321f9a047e74eba9f954835b3bf0d
+machine_hash: bfa58ca09303eb12b4ac4aaff0eae347146e5859d3fa49bd302460be91ee5dc8
 product: claude-code
 product_name: Claude Code
 record:
@@ -42,12 +42,11 @@ record:
   title: '`/proactive` is now an alias for `/loop`'
   type: change
 related_changes:
+- '[[Changes/Devin/2026-04-03-linear-assignee-filter|Linear Assignee Filter]]'
 - '[[Changes/Raycast/2026-04-03-calendar-improve-auto-join-scheduler-reliability-during-sleep-wake-cycles|Calendar:
   Improve auto-join scheduler reliability during sleep/wake cycles]]'
 - '[[Changes/Microsoft 365 Copilot/2026-04-07-edit-scheduled-prompts-for-copilot-windows-mac-web-microsoft-365-copilot-chat|Edit
   scheduled prompts for Copilot Windows, Mac, Web (Microsoft 365 Copilot chat)]]'
-- '[[Changes/Z.ai API/2026-04-07-designed-for-long-horizon-tasks-glm-5-1-can-work-independently-for-up-to-8-hours|Designed
-  for long-horizon tasks, GLM-5.1 can work independently for up to 8 hours…]]'
 source_release: '[[Releases/Claude Code/claude-code-2026-04-13-v2-1-105-github-308569432-65a12cd3|claude-code-2026-04-13-v2-1-105-github-308569432-65a12cd3]]'
 source_type: github_releases
 theme: automation-scheduling
@@ -59,6 +58,8 @@ type: change
 # `/proactive` is now an alias for `/loop`
 
 **Claude Code** · 2026-04-13 · [[Themes/automation-scheduling|Automation and Scheduling]] · [Official source](https://github.com/anthropics/claude-code/releases/tag/v2.1.105) · from [[Releases/Claude Code/claude-code-2026-04-13-v2-1-105-github-308569432-65a12cd3|v2.1.105]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -81,14 +82,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Automation and Scheduling
 
-- Earlier: 2026-04-07 · Z.ai API · [[Changes/Z.ai API/2026-04-07-designed-for-long-horizon-tasks-glm-5-1-can-work-independently-for-up-to-8-hours|Designed for long-horizon tasks, GLM-5.1 can work independently for up to 8 hours…]]
+- Earlier: 2026-04-07 · Microsoft 365 Copilot · [[Changes/Microsoft 365 Copilot/2026-04-07-edit-scheduled-prompts-for-copilot-windows-mac-web-microsoft-365-copilot-chat|Edit scheduled prompts for Copilot Windows, Mac, Web (Microsoft 365 Copilot chat)]]
 - Later: 2026-04-15 · Claude Code · [[Changes/Claude Code/2026-04-15-resume-continue-now-resurrects-unexpired-scheduled-tasks|--resume/--continue now resurrects unexpired scheduled tasks]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-change-gain-with-volume-automation|Change gain, with volume automation]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-change-gain-with-volume-automation|Change gain, with volume automation]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

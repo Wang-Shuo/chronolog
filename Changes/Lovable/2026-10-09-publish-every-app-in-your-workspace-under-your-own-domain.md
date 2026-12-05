@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 0dfb93245979ac41fa0a95c8574f55c97b4a4c3327611378d69b274198b72426
+machine_hash: ca9c49916a30307df025321aded564e3f9c3a12d4f2f262ef13caea4fabe63d7
 product: lovable
 product_name: Lovable
 record:
@@ -58,8 +58,7 @@ record:
 related_changes:
 - '[[Changes/Devin/2026-10-09-attachment-links-in-prs|Attachment links in PRs]]'
 - '[[Changes/Devin/2026-10-09-devin-wiki-in-thai|Devin Wiki in Thai]]'
-- '[[Changes/Lovable/2026-10-09-enterprise-credit-balances-now-appear-as-numbers|Enterprise
-  credit balances now appear as numbers]]'
+- '[[Changes/Devin/2026-10-09-microsoft-teams|Microsoft Teams]]'
 source_release: '[[Releases/Lovable/lovable-2026-10-09-2026-10-09-58884c93|lovable-2026-10-09-2026-10-09-58884c93]]'
 source_type: lovable_changelog
 theme: enterprise-admin
@@ -71,6 +70,8 @@ type: change
 # Publish every app in your workspace under your own domain
 
 **Lovable** · 2026-10-09 · [[Themes/enterprise-admin|Enterprise and Administration]] · Launch · [Official source](https://docs.lovable.dev/changelog) · from [[Releases/Lovable/lovable-2026-10-09-2026-10-09-58884c93|Lovable updates — 2026-10-09]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -83,21 +84,21 @@ type: change
 ## Also in this release
 
 - [[Changes/Lovable/2026-10-09-get-a-warning-before-your-credits-run-out|Get a warning before your credits run out]] · Pricing Model
-- [[Changes/Lovable/2026-10-09-enterprise-credit-balances-now-appear-as-numbers|Enterprise credit balances now appear as numbers]] · Enterprise and Administration
+- [[Changes/Lovable/2026-10-09-enterprise-credit-balances-now-appear-as-numbers|Enterprise credit balances now appear as numbers]] · Pricing Model
 - [[Changes/Lovable/2026-10-09-generate-a-secret-that-another-app-also-needs|Generate a secret that another app also needs]] · Apps and Integrations
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Enterprise and Administration
 
-- Earlier: 2026-10-09 · Devin · [[Changes/Devin/2026-10-09-devin-wiki-in-thai|Devin Wiki in Thai]]
+- Earlier: 2026-10-09 · Devin · [[Changes/Devin/2026-10-09-microsoft-teams|Microsoft Teams]]
 - Later: 2026-10-09 · Runway · [[Changes/Runway/2026-10-09-workspace-admins-can-now-set-a-credit-cap-on-any-project-giving-each-team-or-cli|Project Credit Caps]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
+- Earliest classified record in the tracked set (unreviewed): 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 3e79937265bd2c08a5a572a8e65ab2c85ac54368d7a23dd7cf185ff07a9e7ef7
+machine_hash: b02bad852119f628368dafb98a9837327c3bf7cddeb74014b652fee8ec3667c0
 product: gemini-cli
 product_name: Gemini CLI
 record:
@@ -41,10 +41,10 @@ record:
   title: Add regression tests for shell command parsing
   type: change
 related_changes:
+- '[[Changes/Codex CLI/2025-10-30-3-agent-mode-changes-in-rust-v0-52-0|3 Agent Mode
+  changes in rust-v0.52.0]]'
 - '[[Changes/Devin/2025-10-31-unified-agent-selection-experience|Unified Agent Selection
   Experience]]'
-- '[[Changes/Gamma/2025-11-03-now-when-you-edit-an-ai-generated-image-with-agent-those-changes-are-automatical|Now
-  when you edit an AI-generated image with Agent, those changes are automatically…]]'
 - '[[Changes/GitHub Copilot CLI/2025-11-03-custom-agents-with-special-characters-in-filenames-no-longer-fail|Custom
   agents with special characters in filenames no longer fail]]'
 source_release: '[[Releases/Gemini CLI/gemini-cli-2025-11-04-v0-12-0-github-259722512-acf05c2e|gemini-cli-2025-11-04-v0-12-0-github-259722512-acf05c2e]]'
@@ -58,6 +58,8 @@ type: change
 # Add regression tests for shell command parsing
 
 **Gemini CLI** · 2025-11-04 · [[Themes/agent-mode|Agent Mode]] · [Official source](https://github.com/google-gemini/gemini-cli/releases/tag/v0.12.0) · from [[Releases/Gemini CLI/gemini-cli-2025-11-04-v0-12-0-github-259722512-acf05c2e|Release v0.12.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -92,7 +94,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

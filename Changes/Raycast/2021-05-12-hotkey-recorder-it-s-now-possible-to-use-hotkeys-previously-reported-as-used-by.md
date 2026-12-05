@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: f4c873761bb769faf7439bed21cf9d44ceb8bf461fb963cb5f8158e03ff422c3
+machine_hash: 3e64c7584cac4f4fa12861e57454f46cb5371d212d2ce051dc70d1b31e085b4e
 product: raycast
 product_name: Raycast
 record:
@@ -44,10 +44,10 @@ record:
     as used…'
   type: change
 related_changes:
-- '[[Changes/Raycast/2021-04-06-script-commands-enable-selection-of-hidden-directories|Script
-  Commands: Enable selection of hidden directories]]'
-- '[[Changes/Raycast/2021-04-13-3-interface-experience-changes-in-raycast-macos-v1-1-12-0|3
-  Interface Experience changes in Raycast macos-v1 1.12.0]]'
+- '[[Changes/Raycast/2021-04-28-root-search-when-you-have-multiple-apps-with-the-same-name-in-different-paths-we|Root
+  Search : When you have multiple apps with the same name in different paths, we…]]'
+- '[[Changes/Raycast/2021-04-28-root-search-added-ability-to-hide-individual-applications-in-preferences-extensi|Root
+  Search : Added ability to hide individual applications in Preferences…]]'
 - '[[Changes/Raycast/2021-04-28-file-search-added-y-as-a-secondary-keyboard-shortcut-to-toggle-quick-look|File
   Search : Added ⌘ Y as a secondary keyboard shortcut to toggle Quick Look]]'
 source_release: '[[Releases/Raycast/raycast-2021-05-12-macos-v1-1-14-0-14b953e6|raycast-2021-05-12-macos-v1-1-14-0-14b953e6]]'
@@ -62,6 +62,8 @@ type: change
 # Hotkey Recorder : It's now possible to use hotkeys previously reported as used…
 
 **Raycast** · 2021-05-12 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://www.raycast.com/changelog/macos-v1/1-14-0) · from [[Releases/Raycast/raycast-2021-05-12-macos-v1-1-14-0-14b953e6|Raycast macos-v1 1.14.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -74,7 +76,7 @@ type: change
 ## Also in this release
 
 - [[Changes/Raycast/2021-05-12-2-automation-and-scheduling-changes-in-raycast-macos-v1-1-14-0|2 Automation and Scheduling changes in Raycast macos-v1 1.14.0]] · Automation and Scheduling
-- [[Changes/Raycast/2021-05-12-quicklinks|Quicklinks]] · Developer Workflow
+- [[Changes/Raycast/2021-05-12-quicklinks|Quicklinks]] · Interface Experience
 - [[Changes/Raycast/2021-05-12-linear-added-a-preference-for-remembering-the-last-selected-project-in-create-is|Linear : Added a preference for remembering the last selected project in Create…]] · Developer Workflow
 <!-- chronolog:end -->
 
@@ -88,7 +90,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

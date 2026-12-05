@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 52a33ced3cc3cd0fa5560a1c6f131f0ce42e1733aa25c45d829e7f8f9477a2da
+machine_hash: b34c9c4127338a26cb2f4128f6810fed58e3669c13342755d8091220a1588fa6
 product: gamma
 product_name: Gamma
 record:
@@ -61,6 +61,8 @@ type: change
 # PDF Compression
 
 **Gamma** · 2024-02-14 · [[Themes/file-data|Files and Data]] · [Official source](https://ideas.gamma.app/changelog/small-enhancements) · from [[Releases/Gamma/gamma-2024-02-14-662b065a9b9bde1ebac303fc-ce90e090|Small Enhancements]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,7 +89,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-in-document-export-there-s-a-field-where-the-user-can-add-the-number-of-seconds|Timecode offset]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-in-document-export-there-s-a-field-where-the-user-can-add-the-number-of-seconds|Timecode offset]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

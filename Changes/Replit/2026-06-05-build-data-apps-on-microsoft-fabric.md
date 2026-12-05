@@ -1,24 +1,25 @@
 ---
 card_id: replit-2026-06-05-02f83a
 date: '2026-06-05'
-description: 'Replit · 2026-06-05 · Apps and Integrations: You can now build AI-powered
+description: 'Replit · 2026-06-05 · Account and Access: You can now build AI-powered
   data apps in Replit and publish them straight into Microsoft Fabric. Start from
   the…'
 diffusion:
-  first_in_tracked: '[[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If
-    you have a recording with each speaker with a different microphone, or saved…]]'
+  first_in_tracked: "[[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign
+    into Notion with your Apple ID \U0001F5DD️ The perfect combination of speedy and
+    secure]]"
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 2730
+  lag_days: 2138
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
-  theme: apps-integrations
+  theme: account-access
   tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: launch
-machine_hash: 60c2564433e3316f3c4f06c7c23bddcd8de98cc6c298285af6ca34fc1c5fac59
+machine_hash: e6ccc310506eb48692ea6b1c271a2604ddeac454c576bc504de47e85b078bdda
 product: replit
 product_name: Replit
 record:
@@ -47,19 +48,20 @@ record:
   slug: build-data-apps-on-microsoft-fabric
   source_release: replit-2026-06-05-2026-06-05-95c49499
   source_type: replit_changelog
-  theme: apps-integrations
+  theme: account-access
+  theme_resolution: semantic-boundary-review-v1
   title: Build data apps on Microsoft Fabric
   type: change
 related_changes:
-- '[[Changes/GitHub Copilot CLI/2026-06-05-10-apps-and-integrations-changes-in-v1-0-60|10
-  Apps and Integrations changes in v1.0.60]]'
-- '[[Changes/Ollama/2026-06-05-ollama-launch-omp-now-integrates-with-oh-my-pi-https-omp-sh-an-ai-coding-agent-w|ollama
-  launch omp now integrates with Oh My Pi((source link) an AI coding…]]'
-- '[[Changes/OpenCode/2026-06-05-2-apps-and-integrations-changes-in-v1-16-0|2 Apps
-  and Integrations changes in v1.16.0]]'
+- '[[Changes/Devin/2026-06-03-sso-scim-jit-provisioning-and-enterprise-redirect|SSO/SCIM:
+  JIT Provisioning and Enterprise Redirect]]'
+- '[[Changes/Kimi Code/2026-06-04-keep-managed-oauth-credentials-scoped-to-their-configured-authentication-and-api|Keep
+  managed OAuth credentials scoped to their configured authentication and API endpoints]]'
+- '[[Changes/GitHub Copilot CLI/2026-06-05-mcp-oauth-re-authentication-no-longer-fails-with-an-address-in-use-error-when-a|MCP
+  OAuth re-authentication no longer fails with an address-in-use error…]]'
 source_release: '[[Releases/Replit/replit-2026-06-05-2026-06-05-95c49499|replit-2026-06-05-2026-06-05-95c49499]]'
 source_type: replit_changelog
-theme: apps-integrations
+theme: account-access
 title: Build data apps on Microsoft Fabric
 type: change
 ---
@@ -67,7 +69,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # Build data apps on Microsoft Fabric
 
-**Replit** · 2026-06-05 · [[Themes/apps-integrations|Apps and Integrations]] · Launch · [Official source](https://docs.replit.com/updates/2026/06/05/changelog) · from [[Releases/Replit/replit-2026-06-05-2026-06-05-95c49499|Replit updates — 2026-06-05]]
+**Replit** · 2026-06-05 · [[Themes/account-access|Account and Access]] · Launch · [Official source](https://docs.replit.com/updates/2026/06/05/changelog) · from [[Releases/Replit/replit-2026-06-05-2026-06-05-95c49499|Replit updates — 2026-06-05]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -79,7 +83,6 @@ type: change
 <!-- chronolog:begin region="context" -->
 ## Also in this release
 
-- [[Changes/Replit/2026-06-05-agent|Agent]] · Agent Mode
 - [[Changes/Replit/2026-06-05-improve-your-search-ranking-with-seo-agent|Improve your search ranking with SEO Agent]] · Agent Mode
 - [[Changes/Replit/2026-06-05-integrations|Integrations]] · Apps and Integrations
 - [[Changes/Replit/2026-06-05-billing|Billing]] · Pricing Model
@@ -88,16 +91,16 @@ type: change
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Apps and Integrations
+## Nearby in Account and Access
 
-- Earlier: 2026-06-05 · OpenCode · [[Changes/OpenCode/2026-06-05-2-apps-and-integrations-changes-in-v1-16-0|2 Apps and Integrations changes in v1.16.0]]
-- Later: 2026-06-06 · Claude Code · [[Changes/Claude Code/2026-06-06-added-glob-pattern-support-in-deny-rule-tool-name-position-denies-all-tools-allo|Added glob pattern support in deny rule tool-name position ("" denies all tools)]]
+- Earlier: 2026-06-05 · GitHub Copilot CLI · [[Changes/GitHub Copilot CLI/2026-06-05-mcp-oauth-re-authentication-no-longer-fails-with-an-address-in-use-error-when-a|MCP OAuth re-authentication no longer fails with an address-in-use error…]]
+- Later: 2026-06-06 · Windsurf · [[Changes/Windsurf/2026-06-06-increased-proxy-authentication-timeout|Increased proxy authentication timeout]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

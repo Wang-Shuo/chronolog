@@ -1,0 +1,53 @@
+{
+  "recorded_at": "2026-11-11T04:24:28.224082+00:00",
+  "experiment_finished": true,
+  "candidate_installed": false,
+  "new_independent_samples_selected": false,
+  "old_labels_changed": false,
+  "original_frozen_result_unchanged": {
+    "correct": 28,
+    "total": 90
+  },
+  "original_model_and_failed_experiments_preserved": true,
+  "product_integrity_sha256": "6bbe0b6339f584b424d737394d11d3042fe2c953c70f5c1a59ddea0b7904308c",
+  "quality_target": 0.9,
+  "independent_acceptance_passed": false,
+  "execution_complete": true,
+  "resource_probe_passed": true,
+  "runs": {
+    "probe": {
+      "count": 6,
+      "parent_elapsed_s": 179.674,
+      "inference_elapsed_s": 159.57139454201388,
+      "peak_gpu_gib": 0.3158427719026804,
+      "modeled_records": 6,
+      "production_replay_passed": true,
+      "completion_sha256": "2d1720caaa23c0492c46be1bf815be6c9b34ec3a32aa7e174a9df27339db7c01"
+    },
+    "validation": {
+      "count": 133,
+      "parent_elapsed_s": 1442.712,
+      "inference_elapsed_s": 1420.5495345409872,
+      "peak_gpu_gib": 0.6971276123076677,
+      "modeled_records": 132,
+      "production_replay_passed": true,
+      "completion_sha256": "575dd831a4114f7f5c21fc9774e7109ef5cb29d12bcbebaeaec15023914ca2c7"
+    }
+  },
+  "strict_validation_correct": 86,
+  "sample_size": 133,
+  "strict_validation_accuracy": 0.6466165413533834,
+  "prior_grouped_best_correct": 96,
+  "paired_validation_transitions": {
+    "both_correct": 79,
+    "corrected": 7,
+    "regressed": 17,
+    "both_wrong_same_prediction": 25,
+    "both_wrong_different_prediction": 5
+  },
+  "predeclared_expansion_gate_passed": false,
+  "old90_run": false,
+  "old_development": null,
+  "reasoning_generation_or_eos_not_claimed": true,
+  "decision": "Do not expand the standalone method: it did not strictly exceed96/133. Preserve complete output and all replay evidence."
+}

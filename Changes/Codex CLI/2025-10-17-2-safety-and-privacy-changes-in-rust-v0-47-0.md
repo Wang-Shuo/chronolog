@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: dbd61115413774269283542c9b6d783deb33f124d48a450ac61c2eaac8aa268c
+machine_hash: 4af9f6824eef2e43b104f4bac2feb91de5f66dc249a885f1929e1b4860adf54a
 product: codex-cli
 product_name: Codex CLI
 record:
@@ -42,8 +42,8 @@ record:
   title: 2 Safety and Privacy changes in rust-v0.47.0
   type: change
 related_changes:
-- '[[Changes/Gemini CLI/2025-10-07-3-safety-and-privacy-changes-in-v0-8-0|3 Safety
-  and Privacy changes in v0.8.0]]'
+- '[[Changes/Replit/2025-10-10-support-seat-access-for-teams|Support seat access for
+  teams]]'
 - '[[Changes/Replit/2025-10-10-dependency-vulnerability-scanning|Dependency vulnerability
   scanning]]'
 - "[[Changes/Open WebUI/2025-10-16-jwt-token-expiration-default-is-now-set-to-4-weeks-instead-of-never-expiring-wit|\U0001F512
@@ -59,6 +59,8 @@ type: change
 # 2 Safety and Privacy changes in rust-v0.47.0
 
 **Codex CLI** · 2025-10-17 · [[Themes/safety-privacy|Safety and Privacy]] · Digest · [Official source](https://github.com/openai/codex/releases/tag/rust-v0.47.0) · from [[Releases/Codex CLI/codex-cli-2025-10-17-rust-v0-47-0-github-255378266-cdca7c8a|0.47.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -92,7 +94,7 @@ Source: https://github.com/openai/codex/releases/tag/rust-v0.47.0
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

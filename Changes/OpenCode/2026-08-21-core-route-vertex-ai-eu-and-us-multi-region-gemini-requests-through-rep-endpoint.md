@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: adf9dc390b860b2695dff33f978e19a1aa25d33c88aec6bca5adb493c447d55f
+machine_hash: 5dbd869912d5613aac3e4218c045747e97981261a04604c91fc4cd1ed57285c4
 product: opencode
 product_name: OpenCode
 record:
@@ -60,6 +60,8 @@ type: change
 # Core Route Vertex AI eu and us multi-region Gemini requests through REP endpoints
 
 **OpenCode** · 2026-08-21 · [[Themes/model-support|Model Support]] · [Official source](https://opencode.ai/changelog/v1.18.21) · from [[Releases/OpenCode/opencode-2026-08-21-v1-18-21-8d952695|v1.18.21]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,7 +88,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

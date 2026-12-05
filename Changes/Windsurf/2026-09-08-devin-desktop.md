@@ -1,23 +1,24 @@
 ---
 card_id: windsurf-2026-09-08-62dd33
 date: '2026-09-08'
-description: 'Windsurf · 2026-09-08 · Mobile and Desktop: > **Cascade** has been removed.
-  [Devin Local](https://docs.devin.ai/desktop/devin-local.md) is now the only agent…'
+description: 'Windsurf · 2026-09-08 · Interface Experience: > **Cascade** has been
+  removed. [Devin Local](https://docs.devin.ai/desktop/devin-local.md) is now the
+  only agent…'
 diffusion:
-  first_in_tracked: '[[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command
-    + R to insert a speaker label (ctrl + R on Windows)]]'
+  first_in_tracked: '[[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed
+    Sidebar]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 2858
+  lag_days: 2704
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
-  theme: mobile-desktop
+  theme: interface-experience
   tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: launch
-machine_hash: a09329ac8ed53cf502ad93945631c445fa8a7701e0dd21f8c8cfaf14822f0c0b
+machine_hash: a6cf3965c48845184d9849a7ba62aafe8ae0b30a976d83c602c8e0b8fde3b443
 product: windsurf
 product_name: Windsurf
 record:
@@ -71,19 +72,20 @@ record:
   slug: devin-desktop
   source_release: windsurf-2026-09-08-v3-9-19-976db35b
   source_type: windsurf_changelog
-  theme: mobile-desktop
+  theme: interface-experience
+  theme_resolution: semantic-boundary-review-v1
   title: Devin Desktop
   type: change
 related_changes:
-- '[[Changes/OpenClaw/2026-09-08-10-mobile-and-desktop-changes-in-v2026-9-3|10 Mobile
-  and Desktop changes in v2026.9.3]]'
-- '[[Changes/Qoder/2026-09-08-mobile-remote-control-once-enabled-you-can-use-your-phone-to-create-and-run-task|Mobile
-  Remote Control]]'
-- '[[Changes/Qoder/2026-09-08-mobile-remote-control-is-supported|Mobile remote control
-  is supported]]'
+- '[[Changes/OpenClaw/2026-09-08-11-interface-experience-changes-in-v2026-9-3|11 Interface
+  Experience changes in v2026.9.3]]'
+- '[[Changes/Raycast/2026-09-08-root-search-apps-can-now-be-found-by-their-executable-name-or-execution-alias-e|Root
+  Search : Apps can now be found by their executable name or execution alias…]]'
+- '[[Changes/Raycast/2026-09-08-root-search-apps-sharing-a-name-are-now-disambiguated-in-search-and-app-pickers|Root
+  Search : Apps sharing a name are now disambiguated in search and app pickers]]'
 source_release: '[[Releases/Windsurf/windsurf-2026-09-08-v3-9-19-976db35b|windsurf-2026-09-08-v3-9-19-976db35b]]'
 source_type: windsurf_changelog
-theme: mobile-desktop
+theme: interface-experience
 title: Devin Desktop
 type: change
 ---
@@ -91,7 +93,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # Devin Desktop
 
-**Windsurf** · 2026-09-08 · [[Themes/mobile-desktop|Mobile and Desktop]] · Launch · [Official source](https://docs.devin.ai/desktop/changelog#v3-9-19) · from [[Releases/Windsurf/windsurf-2026-09-08-v3-9-19-976db35b|v3.9.19]]
+**Windsurf** · 2026-09-08 · [[Themes/interface-experience|Interface Experience]] · Launch · [Official source](https://docs.devin.ai/desktop/changelog#v3-9-19) · from [[Releases/Windsurf/windsurf-2026-09-08-v3-9-19-976db35b|v3.9.19]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -123,16 +127,16 @@ type: change
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Mobile and Desktop
+## Nearby in Interface Experience
 
-- Earlier: 2026-09-08 · Qoder · [[Changes/Qoder/2026-09-08-mobile-remote-control-is-supported|Mobile remote control is supported]]
-- Later: 2026-09-09 · Codex CLI · [[Changes/Codex CLI/2026-09-09-6-mobile-and-desktop-changes-in-rust-v0-154-0|6 Mobile and Desktop changes in rust-v0.154.0]]
+- Earlier: 2026-09-08 · Raycast · [[Changes/Raycast/2026-09-08-root-search-apps-sharing-a-name-are-now-disambiguated-in-search-and-app-pickers|Root Search : Apps sharing a name are now disambiguated in search and app pickers]]
+- Later: 2026-09-09 · Claude Code · [[Changes/Claude Code/2026-09-09-improved-the-diff-panel-it-no-longer-flashes-0-files-changed-and-a-spinner-befor|Improved the /diff panel]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

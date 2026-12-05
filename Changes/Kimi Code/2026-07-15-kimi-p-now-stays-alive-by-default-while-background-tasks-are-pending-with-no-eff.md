@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: change
-machine_hash: 9ef191fb177f5010cbd917e75870b0a9eae9e006887112a2e9f2b13fb17ac52b
+machine_hash: 1702258b2ae1c3496fc41d7210ca20b4d28130d32449c50fe5cc2d569498c8b6
 product: kimi-code
 product_name: Kimi Code
 record:
@@ -77,6 +77,8 @@ type: change
 # `kimi -p` now stays alive by default while background tasks are pending, with no…
 
 **Kimi Code** · 2026-07-15 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://github.com/MoonshotAI/kimi-code/blob/main/docs/en/release-notes/changelog.md) · from [[Releases/Kimi Code/kimi-code-2026-07-15-0-24-2-2faa0103|Kimi Code 0.24.2 (2026-07-15)]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -103,7 +105,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

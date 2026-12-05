@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: pricing
-machine_hash: 5de32bdf8c325f453c939230f576922d4133729010bf3c7c6f00d8c8e0b67c8c
+machine_hash: 9b841b54397aecf73e8cf43d6febc13aca6ff55a01945ee235ee8a893828da0e
 product: runway
 product_name: Runway
 record:
@@ -70,6 +70,8 @@ type: change
 # Runway API updates
 
 **Runway** · 2024-11-14 · [[Themes/pricing-model|Pricing Model]] · Pricing · [Official source](https://runway.com/changelog) · from [[Releases/Runway/runway-2024-11-14-2024-11-14-runway-api-updates-76969c7d|Runway API updates]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -92,7 +94,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

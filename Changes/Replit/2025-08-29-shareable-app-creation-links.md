@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 325b963e7d151d3d22b96dcc5ab27dbf3334fbe090583d7337480f4f494a4b62
+machine_hash: 91db5668d5b9e64a9a9c2a351b5a570227dc9934006dcfb75e1097d71e5d17ab
 product: replit
 product_name: Replit
 record:
@@ -61,6 +61,8 @@ type: change
 # Shareable app creation links
 
 **Replit** · 2025-08-29 · [[Themes/apps-integrations|Apps and Integrations]] · Launch · [Official source](https://docs.replit.com/updates/2025/08/29/changelog) · from [[Releases/Replit/replit-2025-08-29-2025-08-29-e2004036|Replit updates — 2025-08-29]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -82,13 +84,13 @@ type: change
 ## Nearby in Apps and Integrations
 
 - Earlier: 2025-08-29 · Gamma · [[Changes/Gamma/2025-08-29-now-you-can-connect-gamma-to-8-000-apps-with-our-new-zapier-integration|Now you can connect Gamma to 8,000+ apps with our new Zapier integration]]
-- Later: 2025-09-01 · ElevenLabs · [[Changes/ElevenLabs/2025-09-01-sdk-releases|SDK Releases]]
+- Later: 2025-09-01 · ElevenLabs · [[Changes/ElevenLabs/2025-09-01-mcp-server|MCP Server]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: e22e58bc31958de33ffcf6f2961728c1020edad4fc56746e741d3913e2ee003d
+machine_hash: 8510a9e8b2c9d73b0c7bcd216ef5944155760c80d96fa4a07e322f1c7c86ce15
 product: opencode
 product_name: OpenCode
 record:
@@ -43,10 +43,10 @@ record:
   title: Desktop Add image preview support for image attachments in desktop
   type: change
 related_changes:
+- '[[Changes/OpenCode/2026-01-11-5-mobile-and-desktop-changes-in-v1-1-13|5 Mobile
+  and Desktop changes in v1.1.13]]'
 - '[[Changes/Claude/2026-01-12-health-and-fitness-data-on-claude-mobile|Health and
   fitness data on Claude Mobile]]'
-- '[[Changes/Claude/2026-01-12-cowork-research-preview-on-claude-desktop-macos-only-for-max-plans|Cowork
-  research preview on Claude Desktop (macOS only) for Max plans]]'
 - '[[Changes/OpenCode/2026-01-12-3-mobile-and-desktop-changes-in-v1-1-15|3 Mobile
   and Desktop changes in v1.1.15]]'
 source_release: '[[Releases/OpenCode/opencode-2026-01-12-v1-1-14-f21e2f20|opencode-2026-01-12-v1-1-14-f21e2f20]]'
@@ -60,6 +60,8 @@ type: change
 # Desktop Add image preview support for image attachments in desktop
 
 **OpenCode** · 2026-01-12 · [[Themes/mobile-desktop|Mobile and Desktop]] · [Official source](https://opencode.ai/changelog/v1.1.14) · from [[Releases/OpenCode/opencode-2026-01-12-v1-1-14-f21e2f20|v1.1.14]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -84,13 +86,13 @@ type: change
 ## Nearby in Mobile and Desktop
 
 - Earlier: 2026-01-12 · OpenCode · [[Changes/OpenCode/2026-01-12-3-mobile-and-desktop-changes-in-v1-1-15|3 Mobile and Desktop changes in v1.1.15]]
-- Later: 2026-01-13 · Microsoft 365 Copilot · [[Changes/Microsoft 365 Copilot/2026-01-13-access-all-your-copilot-generated-content-in-one-library-android-windows-ios-mac|Access all your Copilot-generated content in one library Android, Windows, iOS…]]
+- Later: 2026-01-13 · OpenCode · [[Changes/OpenCode/2026-01-13-3-mobile-and-desktop-changes-in-v1-1-17|3 Mobile and Desktop changes in v1.1.17]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 784e0c8961e05fef058f3ba0d5f92b7a3f344c52cad402690da49fe2d91a0e11
+machine_hash: c763de0ed65800485382b35ade90297ba6f71e97dc555d4f8a9b8aba1144d0f8
 product: opencode
 product_name: OpenCode
 record:
@@ -60,6 +60,8 @@ type: change
 # Core Running subagents can now be sent to the background so you can keep working
 
 **OpenCode** · 2026-06-05 · [[Themes/agent-mode|Agent Mode]] · [Official source](https://opencode.ai/changelog/v1.16.2) · from [[Releases/OpenCode/opencode-2026-06-05-v1-16-2-1b5b7f0d|v1.16.2]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,13 +88,13 @@ type: change
 ## Nearby in Agent Mode
 
 - Earlier: 2026-06-05 · OpenCode · [[Changes/OpenCode/2026-06-05-core-added-skill-discovery-and-file-based-agent-loading|Core Added skill discovery and file-based agent loading]]
-- Later: 2026-06-05 · Replit · [[Changes/Replit/2026-06-05-agent|Agent]]
+- Later: 2026-06-05 · Replit · [[Changes/Replit/2026-06-05-improve-your-search-ranking-with-seo-agent|Improve your search ranking with SEO Agent]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

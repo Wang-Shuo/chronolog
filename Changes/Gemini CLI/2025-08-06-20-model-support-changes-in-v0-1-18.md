@@ -1,30 +1,20 @@
 ---
 card_id: gemini-cli-2025-08-06-8def0e
 date: '2025-08-06'
-description: 'Gemini CLI · 2025-08-06 · Model Support: 20 changes in Release v0.1.18
+description: 'Gemini CLI · 2025-08-06 · Other changes: 20 changes in Release v0.1.18
   — Set port dynamically in VSCode extension and read from it in gemini-cli and send…'
-diffusion:
-  first_in_tracked: '[[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We
-    made more improvements to the ChatGPT model!]]'
-  inference: No adoption, equivalence, or causation claim.
-  lag_days: 940
-  relation: same-theme-chronology
-  role: later-observed
-  scope: tracked-products-only
-  theme: model-support
-  tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: ba3c36397feff84a4f4f1150c3faf2c844dd5a89c2ae86fde6dac94c6867db4a
+machine_hash: b94542cab4894f4d5d6077fd6599594e5ecb38ffd88cc3d3e17913ec23ddd9ed
 product: gemini-cli
 product_name: Gemini CLI
 record:
   card_id: gemini-cli-2025-08-06-8def0e
   comparison: ''
   date: '2025-08-06'
-  description: 'Gemini CLI — Release v0.1.18: 20 Model Support changes'
+  description: 'Gemini CLI — Release v0.1.18: 20 other changes'
   evidence:
   - quote: Set port dynamically in VSCode extension and read from it in gemini-cli
       and send initial notification by @chrstnb in https://github.com/google-gemini/gemini-cli/pull/4255
@@ -86,26 +76,22 @@ record:
   slug: 20-model-support-changes-in-v0-1-18
   source_release: gemini-cli-2025-08-06-v0-1-18-github-237823435-7c1f8990
   source_type: github_releases
-  theme: model-support
-  title: 20 Model Support changes in v0.1.18
+  theme: uncategorized
+  theme_resolution: semantic-boundary-review-v1
+  theme_review_reason: semantic boundary requires source-context review
+  title: 20 other changes in v0.1.18
   type: change
-related_changes:
-- '[[Changes/Cline/2025-08-06-add-prompt-caching-for-opus-4-1-by-saoudrizwan-in-https-github-com-cline-cline-p|Add
-  prompt caching for Opus 4.1]]'
-- '[[Changes/Cursor/2025-08-06-separate-models-per-agent|Separate models per Agent]]'
-- '[[Changes/Gemini/2025-08-06-students-get-one-free-year-of-google-ai-pro-in-the-us-japan-indonesia-korea-and|Students
-  get one free year of Google AI Pro in the US, Japan, Indonesia, Korea, and Brazil]]'
 source_release: '[[Releases/Gemini CLI/gemini-cli-2025-08-06-v0-1-18-github-237823435-7c1f8990|gemini-cli-2025-08-06-v0-1-18-github-237823435-7c1f8990]]'
 source_type: github_releases
-theme: model-support
-title: 20 Model Support changes in v0.1.18
+theme: uncategorized
+title: 20 other changes in v0.1.18
 type: change
 ---
 
 <!-- chronolog:begin region="header" -->
-# 20 Model Support changes in v0.1.18
+# 20 other changes in v0.1.18
 
-**Gemini CLI** · 2025-08-06 · [[Themes/model-support|Model Support]] · Digest · [Official source](https://github.com/google-gemini/gemini-cli/releases/tag/v0.1.18) · from [[Releases/Gemini CLI/gemini-cli-2025-08-06-v0-1-18-github-237823435-7c1f8990|Release v0.1.18]]
+**Gemini CLI** · 2025-08-06 · Other changes · Digest · [Official source](https://github.com/google-gemini/gemini-cli/releases/tag/v0.1.18) · from [[Releases/Gemini CLI/gemini-cli-2025-08-06-v0-1-18-github-237823435-7c1f8990|Release v0.1.18]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -163,27 +149,22 @@ Source: https://github.com/google-gemini/gemini-cli/releases/tag/v0.1.18
 - [[Changes/Gemini CLI/2025-08-06-6-automation-and-scheduling-changes-in-v0-1-18|6 Automation and Scheduling changes in v0.1.18]] · Automation and Scheduling
 - [[Changes/Gemini CLI/2025-08-06-26-apps-and-integrations-changes-in-v0-1-18|26 Apps and Integrations changes in v0.1.18]] · Apps and Integrations
 - [[Changes/Gemini CLI/2025-08-06-2-mobile-and-desktop-changes-in-v0-1-18|2 Mobile and Desktop changes in v0.1.18]] · Mobile and Desktop
-- [[Changes/Gemini CLI/2025-08-06-3-context-window-changes-in-v0-1-18|3 Context Window changes in v0.1.18]] · Context Window
 - [[Changes/Gemini CLI/2025-08-06-6-agent-mode-changes-in-v0-1-18|6 Agent Mode changes in v0.1.18]] · Agent Mode
 - [[Changes/Gemini CLI/2025-08-06-6-account-and-access-changes-in-v0-1-18|6 Account and Access changes in v0.1.18]] · Account and Access
 - [[Changes/Gemini CLI/2025-08-06-2-memory-and-personalization-changes-in-v0-1-18|2 Memory and Personalization changes in v0.1.18]] · Memory and Personalization
 - [[Changes/Gemini CLI/2025-08-06-31-developer-workflow-changes-in-v0-1-18|31 Developer Workflow changes in v0.1.18]] · Developer Workflow
 - [[Changes/Gemini CLI/2025-08-06-27-editor-experience-changes-in-v0-1-18|27 Editor Experience changes in v0.1.18]] · Editor Experience
 - [[Changes/Gemini CLI/2025-08-06-2-interface-experience-changes-in-v0-1-18|2 Interface Experience changes in v0.1.18]] · Interface Experience
+- [[Changes/Gemini CLI/2025-08-06-3-context-window-changes-in-v0-1-18|3 other changes in v0.1.18]] · Other changes
 - [[Changes/Gemini CLI/2025-08-06-114-other-changes-in-v0-1-18|114 other changes in v0.1.18]] · Other changes
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Model Support
 
-- Earlier: 2025-08-06 · Gemini · [[Changes/Gemini/2025-08-06-students-get-one-free-year-of-google-ai-pro-in-the-us-japan-indonesia-korea-and|Students get one free year of Google AI Pro in the US, Japan, Indonesia, Korea, and Brazil]]
-- Later: 2025-08-06 · LM Studio · [[Changes/LM Studio/2025-08-06-there-are-2-models-gpt-oss-20b-and-gpt-oss-120b|There are 2 models: gpt-oss-20b and gpt-oss-120b]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
-## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

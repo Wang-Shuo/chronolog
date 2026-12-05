@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 22c35b7ed31c0f702de72b3bf9632421c2c68d8cc34eae7883d45f3b1cff37ba
+machine_hash: 1e9d7acd569f0d9e36850d885bcfa6c206fcb89cef070ccb9c46f2c524afcb73
 product: aider
 product_name: Aider
 record:
@@ -60,6 +60,8 @@ type: change
 # Dynamically changes the Ollama context window to hold the current chat
 
 **Aider** · 2025-02-06 · [[Themes/context-window|Context Window]] · [Official source](https://github.com/Aider-AI/aider/releases/tag/v0.74.0) · from [[Releases/Aider/aider-2025-02-06-v0-74-0-github-198937852-317852a7|Aider v0.74.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,7 +88,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

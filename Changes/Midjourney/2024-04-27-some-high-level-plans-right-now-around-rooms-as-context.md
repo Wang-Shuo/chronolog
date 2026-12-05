@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 9b8b7e6f29bb202433b2b33dce26ca171a01a02a26da8d0216ae0734054d82ed
+machine_hash: 32e50d29c3bce504e7d0b0b94246dcf17edede5cdd1a8efbbb8f1c8b4755afdc
 product: midjourney
 product_name: Midjourney
 record:
@@ -67,6 +67,8 @@ type: change
 # Some high level plans right now around rooms as context
 
 **Midjourney** · 2024-04-27 · [[Themes/context-window|Context Window]] · Launch · [Official source](https://updates.midjourney.com/rooms-are-open-to-the-1k-club/) · from [[Releases/Midjourney/midjourney-2024-04-27-https-updates-midjourney-com-rooms-are-open-to-the-1k-club-708025df|Rooms Are Open to the 1K Club]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -84,7 +86,7 @@ type: change
 <!-- chronolog:begin region="context" -->
 ## Also in this release
 
-- [[Changes/Midjourney/2024-04-27-a-few-cool-features-in-rooms|A few cool features in rooms]] · Voice and Audio
+- [[Changes/Midjourney/2024-04-27-a-few-cool-features-in-rooms|A few cool features in rooms]] · Collaboration
 - [[Changes/Midjourney/2024-04-27-room-plans-hopefully-next-week|Room plans (hopefully next week)]] · Voice and Audio
 <!-- chronolog:end -->
 
@@ -98,7 +100,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

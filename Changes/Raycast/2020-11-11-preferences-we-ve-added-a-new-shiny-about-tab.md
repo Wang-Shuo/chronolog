@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 2ee6ca1957aad5dde4e1f1919aee9ec0828dd6edf6b5b00e3978a5ef618dac03
+machine_hash: 624a1cf2bc9fe4f4a5852acddc78cacdb74bb282726a65b33a7870f326511d97
 product: raycast
 product_name: Raycast
 record:
@@ -59,6 +59,8 @@ type: change
 # Preferences: We’ve added a new shiny About tab
 
 **Raycast** · 2020-11-11 · [[Themes/editor-experience|Editor Experience]] · [Official source](https://www.raycast.com/changelog/macos-v1/1-1-0) · from [[Releases/Raycast/raycast-2020-11-11-macos-v1-1-1-0-b27a7e39|Raycast macos-v1 1.1.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -80,13 +82,13 @@ type: change
 ## Nearby in Editor Experience
 
 - Earlier: 2020-11-10 · Descript · [[Changes/Descript/2020-11-10-we-ve-made-it-so-that-you-can-now-single-click-to-edit-a-file-name-in-the-media|Single-click to edit filenames]]
-- Later: 2020-11-19 · Raycast · [[Changes/Raycast/2020-11-19-feature-previews|Feature Previews]]
+- Later: 2020-12-17 · Descript · [[Changes/Descript/2020-12-17-previously-descript-only-corrected-capitalization-and-punctuation-while-making-e|Auto-correct capitalization and punctuation while editing]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

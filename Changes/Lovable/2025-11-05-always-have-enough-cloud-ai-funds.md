@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: policy
-machine_hash: bfb0c4d04f90e6d937d3a3cb53f3390ad75a11dfd2cdb6dbc618fcf0c87d543e
+machine_hash: 0ca8d5d684477ca0a8655d52d74cfd899633854dc3e98e07ee45b6bd0664cfca
 product: lovable
 product_name: Lovable
 record:
@@ -63,6 +63,8 @@ type: change
 # Always have enough Cloud & AI funds**
 
 **Lovable** · 2025-11-05 · [[Themes/pricing-model|Pricing Model]] · Policy · [Official source](https://docs.lovable.dev/changelog) · from [[Releases/Lovable/lovable-2025-11-05-2025-11-05-d6fd95df|Lovable updates — 2025-11-05]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -76,7 +78,7 @@ type: change
 
 - [[Changes/Lovable/2025-11-05-show-the-agent-what-you-mean|Show the agent what you mean]] · Agent Mode
 - [[Changes/Lovable/2025-11-05-request-access-to-private-projects|Request access to private projects]] · Collaboration
-- [[Changes/Lovable/2025-11-05-workspace-only-publishing-business-enterprise-plans|Workspace-only publishing (Business & Enterprise plans)]] · Enterprise and Administration
+- [[Changes/Lovable/2025-11-05-workspace-only-publishing-business-enterprise-plans|Workspace-only publishing (Business & Enterprise plans)]] · Account and Access
 - [[Changes/Lovable/2025-11-05-desktop-notifications|Desktop notifications]] · Mobile and Desktop
 - [[Changes/Lovable/2025-11-05-lovable-shopify-integration|Lovable × Shopify Integration]] · Apps and Integrations
 - [[Changes/Lovable/2025-11-05-3-other-changes-in-lovable-updates-2025-11-05|3 other changes in Lovable updates — 2025-11-05]] · Other changes
@@ -92,7 +94,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

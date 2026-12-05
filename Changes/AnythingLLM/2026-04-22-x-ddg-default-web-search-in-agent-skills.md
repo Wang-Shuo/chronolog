@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: change
-machine_hash: 25b0ec9c85f5e5140574e30a1b54b1dfc04b3090a3f19b26ffbc509105cc745f
+machine_hash: 1b3ddf93cf7734af899682ccf829b6661b460426294b411597e2e54c4a172b10
 product: anythingllm
 product_name: AnythingLLM
 record:
@@ -69,6 +69,8 @@ type: change
 # [x] DDG default web-search in agent skills
 
 **AnythingLLM** · 2026-04-22 · [[Themes/search-browsing|Search and Browsing]] · [Official source](https://github.com/Mintplex-Labs/anything-llm/releases/tag/v1.12.1) · from [[Releases/AnythingLLM/anythingllm-2026-04-22-v1-12-1-github-312470230-b458415c|AnythingLLM v1.12.1]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -98,7 +100,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-05-28 · Descript · [[Changes/Descript/2020-05-28-added-ability-to-batch-delete-ignore-search-results|Added ability to batch delete/ignore search results]]
+- Earliest classified record in the tracked set (unreviewed): 2020-05-28 · Descript · [[Changes/Descript/2020-05-28-added-ability-to-batch-delete-ignore-search-results|Added ability to batch delete/ignore search results]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 6af60766d1af2644a7dd7fa8fff2fa5013c6e90e294c4d80b38cbcae7c37d54a
+machine_hash: b044880aa45c13d854936ba5adfaea95462ebb19472359ebcd32ec14a7409977
 product: open-webui
 product_name: Open WebUI
 record:
@@ -52,8 +52,8 @@ record:
   title: 3 Enterprise and Administration changes in v0.6.19
   type: change
 related_changes:
-- '[[Changes/Devin/2025-08-08-enhanced-enterprise-members-management|Enhanced Enterprise
-  Members Management]]'
+- '[[Changes/Replit/2025-08-08-streamline-your-team-management-with-enhanced-scim-https-docs-replit-com-teams-i|Streamline
+  your team management with enhanced…]]'
 - '[[Changes/Replit/2025-08-08-enterprise|Enterprise]]'
 - '[[Changes/Synthesia/2025-08-08-turn-a-simple-text-prompt-into-an-8-second-1080p-video-clip-then-reuse-it-anywhe|Create
   video assets with Veo 3]]'
@@ -68,6 +68,8 @@ type: change
 # 3 Enterprise and Administration changes in v0.6.19
 
 **Open WebUI** · 2025-08-09 · [[Themes/enterprise-admin|Enterprise and Administration]] · Digest · [Official source](https://github.com/open-webui/open-webui/releases/tag/v0.6.19) · from [[Releases/Open WebUI/open-webui-2025-08-09-v0-6-19-github-238805134-e05b9243|v0.6.19]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -109,13 +111,13 @@ Source: https://github.com/open-webui/open-webui/releases/tag/v0.6.19
 ## Nearby in Enterprise and Administration
 
 - Earlier: 2025-08-08 · Synthesia · [[Changes/Synthesia/2025-08-08-turn-a-simple-text-prompt-into-an-8-second-1080p-video-clip-then-reuse-it-anywhe|Create video assets with Veo 3]]
-- Later: 2025-08-11 · Lovable · [[Changes/Lovable/2025-08-11-lovable-business-plan|Lovable Business plan]]
+- Later: 2025-08-12 · Devin · [[Changes/Devin/2025-08-12-enhanced-enterprise-consumption-dashboard|Enhanced Enterprise Consumption Dashboard]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
+- Earliest classified record in the tracked set (unreviewed): 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

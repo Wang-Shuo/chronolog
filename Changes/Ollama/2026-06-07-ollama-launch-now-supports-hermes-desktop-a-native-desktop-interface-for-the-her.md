@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: change
-machine_hash: 2c5c05db82b92aa0439db54d3871247be7a6361767a94a6d6169ac501145ac93
+machine_hash: 6589a8b88b478b241d64af30efb78740c10ef9b0d7ab651251760476debc30a8
 product: ollama
 product_name: Ollama
 record:
@@ -59,8 +59,8 @@ record:
     the Hermes agent
   type: change
 related_changes:
-- '[[Changes/Replit/2026-06-05-build-data-apps-on-microsoft-fabric|Build data apps
-  on Microsoft Fabric]]'
+- '[[Changes/OpenCode/2026-06-05-2-apps-and-integrations-changes-in-v1-16-0|2 Apps
+  and Integrations changes in v1.16.0]]'
 - '[[Changes/Replit/2026-06-05-integrations|Integrations]]'
 - '[[Changes/Claude Code/2026-06-06-added-glob-pattern-support-in-deny-rule-tool-name-position-denies-all-tools-allo|Added
   glob pattern support in deny rule tool-name position ("" denies all tools)]]'
@@ -76,6 +76,8 @@ type: change
 # Ollama Launch now supports Hermes Desktop, a native desktop interface for the Hermes agent
 
 **Ollama** · 2026-06-07 · [[Themes/apps-integrations|Apps and Integrations]] · [Official source](https://github.com/ollama/ollama/releases/tag/v0.30.7) · from [[Releases/Ollama/ollama-2026-06-07-v0-30-7-github-335267984-96c79b41|v0.30.7]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -102,7 +104,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 3516146b19d081df3d775bc2539e06606281f9193d7f9cfba4bb743ec2b5081d
+machine_hash: ec66779a6da55b6e7b8bd2cc3165d72a453e4738d779b662606d0bf0996ce1f4
 product: claude
 product_name: Claude
 record:
@@ -71,6 +71,8 @@ type: change
 # Claude Cowork generally available
 
 **Claude** · 2026-04-09 · [[Themes/mobile-desktop|Mobile and Desktop]] · Launch · [Official source](https://support.claude.com/en/articles/12138966-release-notes#h_088bbb47b1) · from [[Releases/Claude/claude-2026-04-09-2026-04-09-bfee8a23|Claude updates — 2026-04-09]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -101,7 +103,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

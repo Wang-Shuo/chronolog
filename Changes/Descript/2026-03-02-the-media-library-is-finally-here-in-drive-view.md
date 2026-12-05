@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 7de85cc266dd6a4a1920e38a3a22b439361da5f3f9beb7bb8e58e5a85cddb326
+machine_hash: 5333003653bc7579b26ef87dbc1062282225fd7745ceec8b2fb4e3e8189e2159
 product: descript
 product_name: Descript
 record:
@@ -63,6 +63,8 @@ type: change
 # The Media Library is finally here in Drive view**
 
 **Descript** · 2026-03-02 · [[Themes/voice|Voice and Audio]] · Launch · [Official source](https://feedback.descript.com/changelog/release-roundupmarch-2nd-2026) · from [[Releases/Descript/descript-2026-03-02-69a5fea964720fb1ccd2c350-123a08f0|Release roundup—March 2nd, 2026]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -99,7 +101,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

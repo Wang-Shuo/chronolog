@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: policy
-machine_hash: 2c811680f79d33426a6e978873ecb03dd10d4f531ee0aa1609a4ed9ded1eaefd
+machine_hash: 91349817d34e3bc951cce14dd221c4885ee71c000b6aee4c83dc1c63376e8410
 product: descript
 product_name: Descript
 record:
@@ -72,6 +72,8 @@ type: change
 # Jibber Jabber is no more
 
 **Descript** · 2025-01-07 · [[Themes/interface-experience|Interface Experience]] · Policy · [Official source](https://feedback.descript.com/changelog/release-version-105) · from [[Releases/Descript/descript-2025-01-07-677d554eb70df614fe452c9a-10738fe7|Release Version 105]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -100,7 +102,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

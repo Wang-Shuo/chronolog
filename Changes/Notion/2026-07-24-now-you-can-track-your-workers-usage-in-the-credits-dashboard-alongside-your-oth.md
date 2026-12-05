@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: pricing
-machine_hash: 04a6d27630acc162fe84c4712556291babf8b97e6ed85170e71dc62e3119668d
+machine_hash: a16d5f76313b667c859823c65bb6e8754d677c5229a764428512b0088d7d7c29
 product: notion
 product_name: Notion
 record:
@@ -65,6 +65,8 @@ type: change
 # Now you can track your Workers’ usage in the credits dashboard , alongside…
 
 **Notion** · 2026-07-24 · [[Themes/pricing-model|Pricing Model]] · Pricing · [Official source](https://www.notion.com/releases/2026-07-24) · from [[Releases/Notion/notion-2026-07-24-https-www-notion-com-releases-2026-07-24-054326b6|Workers, now in your Notion credits dashboard]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -91,7 +93,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

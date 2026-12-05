@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 7b6eef136609de84a1f8b167e27a163aa7fa0de8720a39f291d5a9a09e6feb08
+machine_hash: dc3f5033559660529df755984907cfa97b08e5d458654b1e968823286c5d3646
 product: opencode
 product_name: OpenCode
 record:
@@ -62,6 +62,8 @@ type: change
 # Upgraded the bundled Bun runtime to 1.4.4
 
 **OpenCode** · 2026-10-22 · [[Themes/safety-privacy|Safety and Privacy]] · Launch · [Official source](https://opencode.ai/changelog/v1.19.4) · from [[Releases/OpenCode/opencode-2026-10-22-v1-19-4-a82a465d|v1.19.4]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -84,7 +86,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

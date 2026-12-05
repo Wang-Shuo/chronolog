@@ -15,7 +15,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 91a576afc970a2d9120556bf6e607655cb04c3aaf4eafcf243aa20ade782be28
+machine_hash: b905e40c0a8d242806ae71527c05ce65941a2f64c59b20d7773faae8c61644e6
 product: suno
 product_name: Suno
 record:
@@ -64,6 +64,8 @@ type: change
 # 2️⃣ Click Edit Profile
 
 **Suno** · 2024-04-12 · [[Themes/editor-experience|Editor Experience]] · [Official source](https://suno.com/release-notes/profiles) · from [[Releases/Suno/suno-2024-04-12-e-profiles-1e03c03f|Profiles]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -81,7 +83,6 @@ type: change
 
 - [[Changes/Suno/2024-04-12-we-re-also-excited-to-introduce-profiles-the-new-home-for-you-and-all-of-the-son|We’re also excited to introduce Profiles, the new home for you and all of the songs…]] · Music Generation
 - [[Changes/Suno/2024-04-12-1-sign-in-and-click-your-avatar-in-the-bottom-left-on-desktop-or-the-menu-icon-i|1️⃣ Sign in, and click your avatar in the bottom left on desktop or the menu icon…]] · Account and Access
-- [[Changes/Suno/2024-04-12-5-click-save-you-can-now-share-your-suno-creations-with-the-world-more-easily|5️⃣ Click Save]] · Collaboration
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
@@ -94,7 +95,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: e5de674abc0892f3ecd81c08ad7f697a849e74b0ba6875c4db034cba7b334e6e
+machine_hash: fc0d7380ed9f745db6f445a012fde876751e2579589a8fb8c8dd6931ae182f18
 product: krea
 product_name: Krea
 record:
@@ -53,7 +53,8 @@ record:
   title: Seedance in the Krea API
   type: change
 related_changes:
-- '[[Changes/Krea/2026-10-17-wan-3-0-prime-for-video|Wan 3.0 Prime for video]]'
+- '[[Changes/Synthesia/2026-10-21-preview-three-creative-directions-in-syren-before-generating-a-video-so-you-can|Choose
+  a creative direction with Moodboards]]'
 - '[[Changes/Qoder/2026-10-22-video-generation-and-preview-generate-videos-through-conversation-check-their-st|Video
   generation and preview]]'
 - '[[Changes/Krea/2026-10-26-kling-4-0-for-video|Kling 4.0 for video]]'
@@ -68,6 +69,8 @@ type: change
 # Seedance in the Krea API
 
 **Krea** · 2026-10-28 · [[Themes/video-generation|Video Generation]] · Launch · [Official source](https://www.krea.ai/docs/changelog) · from [[Releases/Krea/krea-2026-10-28-2026-10-28-seedance-video-generation-guide-for-the-krea-api-4a8b0f92|Seedance video generation guide for the Krea API]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -96,7 +99,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-10-21 · Descript · [[Changes/Descript/2020-10-21-descript-now-supports-additional-video-editing-features-to-help-you-create-profe|Descript now supports additional video editing features to help you create…]]
+- Earliest classified record in the tracked set (unreviewed): 2020-10-21 · Descript · [[Changes/Descript/2020-10-21-descript-now-supports-additional-video-editing-features-to-help-you-create-profe|Descript now supports additional video editing features to help you create…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

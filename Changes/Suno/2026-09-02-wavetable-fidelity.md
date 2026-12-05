@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 93de6fb944bd3d3f84c0a9dfbc218af07f2cfbf9ffc7104e8b01a1b985864beb
+machine_hash: 131bbba5d4216793cb0e1791351f8a68060541969e80f3d422155cdf949493c4
 product: suno
 product_name: Suno
 record:
@@ -60,6 +60,8 @@ type: change
 # Wavetable fidelity
 
 **Suno** · 2026-09-02 · [[Themes/reliability-performance|Reliability and Performance]] · Launch · [Official source](https://suno.com/release-notes/studio-updates-sept26) · from [[Releases/Suno/suno-2026-09-02-e-studio-updates-sept26-eab89043|Updates to Suno Studio]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,7 +89,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

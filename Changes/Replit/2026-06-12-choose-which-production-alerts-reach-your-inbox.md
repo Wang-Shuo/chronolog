@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 390dafa48310fc861d04e1ddfcbce955f48f528107172b3e558ff4a1988697c0
+machine_hash: 688fe955f40206c59cfd2db08778c82fe8386a340532592e9854f9c5c1199815
 product: replit
 product_name: Replit
 record:
@@ -80,6 +80,8 @@ type: change
 # Choose which production alerts reach your inbox
 
 **Replit** · 2026-06-12 · [[Themes/safety-privacy|Safety and Privacy]] · Launch · [Official source](https://docs.replit.com/updates/2026/06/12/changelog) · from [[Releases/Replit/replit-2026-06-12-2026-06-12-d92f034f|Replit updates — 2026-06-12]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -96,7 +98,6 @@ type: change
 - [[Changes/Replit/2026-06-12-faster-slide-import-and-export|Faster slide import and export]] · Reliability and Performance
 - [[Changes/Replit/2026-06-12-block-malicious-packages-with-package-firewall|Block malicious packages with Package Firewall]] · Agent Mode
 - [[Changes/Replit/2026-06-12-customize-agent-with-workspace-instructions-and-skills|Customize Agent with workspace instructions and skills]] · Agent Mode
-- [[Changes/Replit/2026-06-12-agent|Agent]] · Agent Mode
 - [[Changes/Replit/2026-06-12-add-visual-references-when-you-generate-media-on-canvas|Add visual references when you generate media on Canvas]] · Files and Data
 - [[Changes/Replit/2026-06-12-security|Security]] · Safety and Privacy
 <!-- chronolog:end -->
@@ -111,7 +112,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

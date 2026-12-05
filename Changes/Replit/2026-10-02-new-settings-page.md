@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 03ddaa7548d8ed3ff08316507f1276cd2b925c46f2f823279d78507a9f0941d5
+machine_hash: 20d4fd8ba745491f104cec6752f2b185484551086eb8d4f6caab460f2ee41531
 product: replit
 product_name: Replit
 record:
@@ -61,6 +61,8 @@ type: change
 # New Settings page
 
 **Replit** · 2026-10-02 · [[Themes/interface-experience|Interface Experience]] · Launch · [Official source](https://docs.replit.com/updates/2026/10/02/changelog) · from [[Releases/Replit/replit-2026-10-02-2026-10-02-3eeb4015|Replit updates — 2026-10-02]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,7 +89,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

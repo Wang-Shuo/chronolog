@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 031099b00a4919ffac1d0fe4d97add461548795de22742322c262f0e9c1e4db6
+machine_hash: 88255c1c2af72e98ae369ded007f880464096d72cb571a7afb4f3923dde5f3f6
 product: gemini-cli
 product_name: Gemini CLI
 record:
@@ -43,10 +43,10 @@ record:
   title: 'feat: Implement slash command handling in ACP for `/memory`,`/init`,`/extensions`…'
   type: change
 related_changes:
+- '[[Changes/Codex CLI/2026-03-02-6-memory-and-personalization-changes-in-rust-v0-107-0|6
+  Memory and Personalization changes in rust-v0.107.0]]'
 - '[[Changes/Codex CLI/2026-03-05-5-memory-and-personalization-changes-in-rust-v0-110-0|5
   Memory and Personalization changes in rust-v0.110.0]]'
-- "[[Changes/Open WebUI/2026-03-08-system-metrics-via-opentelemetry-administrators-can-now-monitor-python-runtime-a|\U0001F4E1
-  System metrics via OpenTelemetry. Administrators can now monitor Python…]]"
 - '[[Changes/Codex CLI/2026-03-10-13734-feat-prune-old-memories-in-db-jif-oai|♯13734
   feat: prune old memories in DB @jif-oai]]'
 source_release: '[[Releases/Gemini CLI/gemini-cli-2026-03-11-v0-33-0-github-295447024-03392937|gemini-cli-2026-03-11-v0-33-0-github-295447024-03392937]]'
@@ -60,6 +60,8 @@ type: change
 # feat: Implement slash command handling in ACP for `/memory`,`/init`,`/extensions`…
 
 **Gemini CLI** · 2026-03-11 · [[Themes/memory|Memory and Personalization]] · [Official source](https://github.com/google-gemini/gemini-cli/releases/tag/v0.33.0) · from [[Releases/Gemini CLI/gemini-cli-2026-03-11-v0-33-0-github-295447024-03392937|Release v0.33.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -93,7 +95,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-20 · ChatGPT · [[Changes/ChatGPT/2023-07-20-we-re-starting-to-roll-out-custom-instructions-giving-you-more-control-over-chat-37833c|Custom instructions are rolling out in beta]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-20 · ChatGPT · [[Changes/ChatGPT/2023-07-20-we-re-starting-to-roll-out-custom-instructions-giving-you-more-control-over-chat-37833c|Custom instructions are rolling out in beta]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

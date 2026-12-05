@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 3890f756515dcb4f4368599f391a8a61049a593b23368555976f13fc8cf81387
+machine_hash: 6b1c794d8e669bb6b0e059d1f867a364e86ab3709e482f293e44c9bda21171d6
 product: notion
 product_name: Notion
 record:
@@ -77,6 +77,8 @@ type: change
 # New consent controls for AI Meeting Notes
 
 **Notion** · 2026-03-12 · [[Themes/safety-privacy|Safety and Privacy]] · [Official source](https://www.notion.com/releases/2026-03-12) · from [[Releases/Notion/notion-2026-03-12-https-www-notion-com-releases-2026-03-12-45434f4f|New consent controls for AI Meeting Notes]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -101,7 +103,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

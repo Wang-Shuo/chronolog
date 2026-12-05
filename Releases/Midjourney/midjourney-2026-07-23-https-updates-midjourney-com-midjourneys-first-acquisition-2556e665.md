@@ -2,8 +2,8 @@
 changes_count: 1
 date: '2026-07-23'
 description: 'Midjourney release Midjourney’s First Acquisition on 2026-07-23: 1 tracked
-  change across Collaboration'
-machine_hash: 3529719dcd644dbd0ae8dac6c6725560c9cb57d44964441a781c7997fae61e97
+  change across Other changes'
+machine_hash: 1670ca92b24da89c4ea00860b5adcdb3e479af56ccdc9b731eba56bdc10d2bb5
 product: midjourney
 product_name: Midjourney
 record:
@@ -45,5 +45,5 @@ Tracked 1 card from 10 candidate lines.
 
 ## Change Cards
 <!-- chronolog:begin region="cards" -->
-- [[Changes/Midjourney/2026-07-23-as-a-kid-all-i-wanted-was-a-cool-place-to-work-on-cool-projects-with-cool-people|Midjourney’s First Acquisition]] · Collaboration
+- [[Changes/Midjourney/2026-07-23-as-a-kid-all-i-wanted-was-a-cool-place-to-work-on-cool-projects-with-cool-people|Midjourney’s First Acquisition]] · Other changes
 <!-- chronolog:end -->

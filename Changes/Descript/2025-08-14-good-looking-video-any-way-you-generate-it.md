@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 11c6a366111041fb405ac55a875f65e95080b2f0277c0c1f6b86b1499303d534
+machine_hash: bd448745a01d253a4513e83138ea6ccf91d578bba5e1695b7adfd145710e6723
 product: descript
 product_name: Descript
 record:
@@ -84,6 +84,8 @@ type: change
 # Good-looking video, any way you generate it
 
 **Descript** · 2025-08-14 · [[Themes/video-generation|Video Generation]] · Launch · [Official source](https://feedback.descript.com/changelog/release-roundupaugust-14th-2025) · from [[Releases/Descript/descript-2025-08-14-689cc1a7b085b5834e3bf896-ac84359e|Release roundup—August 14th, 2025]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -121,7 +123,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-10-21 · Descript · [[Changes/Descript/2020-10-21-descript-now-supports-additional-video-editing-features-to-help-you-create-profe|Descript now supports additional video editing features to help you create…]]
+- Earliest classified record in the tracked set (unreviewed): 2020-10-21 · Descript · [[Changes/Descript/2020-10-21-descript-now-supports-additional-video-editing-features-to-help-you-create-profe|Descript now supports additional video editing features to help you create…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: pricing
-machine_hash: d26da0226b802220057f87206a74734ec0b962c15167bbe6d08f64e0e460f032
+machine_hash: 2314ece50a4e7cc2722b3ef797d2a5ca0d79c9b8fae03b70aeb1c072233d1332
 product: aider
 product_name: Aider
 record:
@@ -59,6 +59,8 @@ type: change
 # Prevent retrying API calls when the provider reports insufficient credits
 
 **Aider** · 2025-04-04 · [[Themes/pricing-model|Pricing Model]] · Pricing · [Official source](https://github.com/Aider-AI/aider/releases/tag/v0.81.0) · from [[Releases/Aider/aider-2025-04-04-v0-81-0-github-210314163-f0912302|Aider v0.81.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,7 +88,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

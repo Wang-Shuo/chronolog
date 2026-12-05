@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: d258b4df0ea69462fa25b49789356a1a7862e99b394288091a42c9672f1ffa88
+machine_hash: 6b955f260e0e22b8de4fe7daace7b6f9758b9ae73fedbb395c22de8f0fb19f95
 product: dify
 product_name: Dify
 record:
@@ -58,6 +58,8 @@ type: change
 # We supported the latest `Anthropic Claude-2` LLM!
 
 **Dify** · 2023-07-17 · [[Themes/model-support|Model Support]] · [Official source](https://github.com/langgenius/dify/releases/tag/0.3.9) · from [[Releases/Dify/dify-2023-07-17-0-3-9-github-112429864-45e02f0c|Version 0.3.9]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -83,7 +85,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

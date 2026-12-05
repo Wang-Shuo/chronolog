@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 1a952285efce78da60afe40eec8e114ad3d5f0a6b962452224ffd408f5b972cc
+machine_hash: 159690704aa31d31cbaa5908bf40ad3df398c1599b8bc310f0a114c269c5a2a1
 product: notion
 product_name: Notion
 record:
@@ -65,6 +65,8 @@ type: change
 # Use Notion Calendar on Android
 
 **Notion** · 2024-07-17 · [[Themes/mobile-desktop|Mobile and Desktop]] · Launch · [Official source](https://www.notion.com/releases/2024-07-17) · from [[Releases/Notion/notion-2024-07-17-https-www-notion-com-releases-2024-07-17-90ec16ee|Notion Calendar is now on Android]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -89,7 +91,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

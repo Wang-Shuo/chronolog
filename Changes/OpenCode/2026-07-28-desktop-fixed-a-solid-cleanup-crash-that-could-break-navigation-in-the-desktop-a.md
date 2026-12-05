@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: eea7e6c8fd2028cda70cd1887d4cca7054b08ffaad55a488a6ae2ec3ecbc6e9f
+machine_hash: ec2cec870523b16108cbbb8eb53d9835ec53a22492cc338ce987a91fcc68e49c
 product: opencode
 product_name: OpenCode
 record:
@@ -61,6 +61,8 @@ type: change
 # Desktop Fixed a Solid cleanup crash that could break navigation in the desktop app
 
 **OpenCode** · 2026-07-28 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://opencode.ai/changelog/v1.18.9) · from [[Releases/OpenCode/opencode-2026-07-28-v1-18-9-f4bf375e|v1.18.9]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,7 +89,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

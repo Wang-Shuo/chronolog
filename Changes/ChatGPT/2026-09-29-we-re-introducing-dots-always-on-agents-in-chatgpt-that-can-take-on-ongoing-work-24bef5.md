@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: ec0ab98c9b5addaeef2ab39683aa21cdeb7e729b0c92a0ee1e4cdcbf24825eca
+machine_hash: 9851a292cd94d20b02657d6f8dbdba3cacc1a8e221a92fc79502de45158f95de
 product: chatgpt
 product_name: ChatGPT
 record:
@@ -51,6 +51,13 @@ record:
   theme: agent-mode
   theme_matches: []
   theme_resolution: manual-semantic-rule-v2
+  theme_review:
+    rationale: 'Capability evidence also supports this primary theme: Give an always-on
+      dot ongoing goals on its own cloud computer between conversations.'
+    reviewed_on: '2026-11-10'
+    reviewer: Codex · archived-evidence semantic review
+    source_sha256: ff17dbd60297b71f90fe93d61e44ad3a69d3e4422852389cda11674fe893b022
+    theme: agent-mode
   title: ChatGPT introduces dots
   type: change
 related_changes:
@@ -70,6 +77,8 @@ type: change
 # ChatGPT introduces dots
 
 **ChatGPT** · 2026-09-29 · [[Themes/agent-mode|Agent Mode]] · Launch · [Official source](https://help.openai.com/en/articles/6825453-chatgpt-release-notes#meet-your-dot) · from [[Releases/ChatGPT/chatgpt-2026-09-29-meet-your-dot-8b9f914b|Meet your dot]]
+
+Theme classification reviewed: 2026-11-10 · Codex · archived-evidence semantic review. This is not a capability launch-date review.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -90,13 +99,13 @@ type: change
 ## Nearby in Agent Mode
 
 - Earlier: 2026-09-28 · Google Antigravity · [[Changes/Google Antigravity/2026-09-28-2-agent-mode-changes-in-hub-v2-18-1-manage-install-plugins|2 Agent Mode changes in HUB v2.18.1 — Manage & Install plugins…]]
-- Later: 2026-09-29 · Claude Code · [[Changes/Claude Code/2026-09-29-2-agent-mode-changes-in-v2-1-285|2 Agent Mode changes in v2.1.285]]
+- Later: 2026-09-29 · Codex CLI · [[Changes/Codex CLI/2026-09-29-48190-bound-agent-message-board-sse-frames-before-parsing-jif-oai|♯48190 Bound agent message board SSE frames before parsing @jif-oai]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

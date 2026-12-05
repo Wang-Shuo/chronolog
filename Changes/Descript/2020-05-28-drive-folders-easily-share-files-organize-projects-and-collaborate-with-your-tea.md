@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 365daa0543fe7eb863399f863960e77408d429c6733d2aadf83ef3b1a604088a
+machine_hash: 05288e33302d232ab4eac51a859d41bc92700480385a046da12e3bfe89798b6b
 product: descript
 product_name: Descript
 record:
@@ -62,6 +62,8 @@ type: change
 # **Drive Folders**: Easily share files, organize projects, and collaborate with your team
 
 **Descript** · 2020-05-28 · [[Themes/collaboration|Collaboration]] · [Official source](https://feedback.descript.com/changelog/now-available-in-descript-36) · from [[Releases/Descript/descript-2020-05-28-5ecffcd1bd4f8405636f7546-4dec550e|Now available in Descript 3.6]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -88,7 +90,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
+- Earliest classified record in the tracked set (unreviewed): 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

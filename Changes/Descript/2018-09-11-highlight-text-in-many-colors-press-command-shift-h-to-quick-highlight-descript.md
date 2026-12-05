@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 6fecb7871064ef6433085434c9c3673fb233fbd28f7e7d6a2e1bd6486842ba3e
+machine_hash: 76503e2c15dd1e7946346efa8cc6c5c8f22752890176961893c4d4110c666b6b
 product: descript
 product_name: Descript
 record:
@@ -55,6 +55,8 @@ type: change
 # Highlighter Colors
 
 **Descript** · 2018-09-11 · [[Themes/developer-workflow|Developer Workflow]] · [Official source](https://feedback.descript.com/changelog/highlighter-colors) · from [[Releases/Descript/descript-2018-09-11-5d2804779c6f1f72eadc9782-097704f1|Highlighter Colors]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -76,7 +78,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry among the 45 tracked products.
+- Earliest classified record among the 45 tracked products (unreviewed; not a capability launch date).
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

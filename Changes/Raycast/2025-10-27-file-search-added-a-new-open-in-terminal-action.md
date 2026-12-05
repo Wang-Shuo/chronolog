@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 7189aa553f1247392d26d58730d3e1ba8c45be97907dc3862f85a84aebad7c15
+machine_hash: 65d0c44649dea62324c15b43a1dc876210024259854ce591cb2242fcccbb3983
 product: raycast
 product_name: Raycast
 record:
@@ -60,6 +60,8 @@ type: change
 # File Search : Added a new Open in Terminal action
 
 **Raycast** · 2025-10-27 · [[Themes/developer-workflow|Developer Workflow]] · [Official source](https://www.raycast.com/changelog/windows/0-33) · from [[Releases/Raycast/raycast-2025-10-27-windows-0-33-0db75f68|Raycast windows 0.33]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,7 +89,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
+- Earliest classified record in the tracked set (unreviewed): 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

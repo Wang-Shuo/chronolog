@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 934ce89c246da9d97c82e3af219b0ad5f412112a7a9dcc5a5c791b1a79498ff7
+machine_hash: 418c2b05215e95fb41c79bf09aa647427e222b6300b8ae8d26fb50adc6240f7c
 product: cursor
 product_name: Cursor
 record:
@@ -73,6 +73,8 @@ type: change
 # Admin controls: per-team and per-group enablement, mode restrictions, default mode…
 
 **Cursor** · 2026-07-22 · [[Themes/collaboration|Collaboration]] · [Official source](https://cursor.com/changelog/router) · from [[Releases/Cursor/cursor-2026-07-22-cursor-router-https-cursor-com-changelog-router-af8c2ac4|Cursor Router]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -97,13 +99,13 @@ type: change
 ## Nearby in Collaboration
 
 - Earlier: 2026-07-21 · v0 · [[Changes/v0/2026-07-21-4-collaboration-changes-in-slash-commands-the-shopify|4 Collaboration changes in Slash commands, the Shopify…]]
-- Later: 2026-07-23 · Midjourney · [[Changes/Midjourney/2026-07-23-as-a-kid-all-i-wanted-was-a-cool-place-to-work-on-cool-projects-with-cool-people|Midjourney’s First Acquisition]]
+- Later: 2026-07-23 · Raycast · [[Changes/Raycast/2026-07-23-2-collaboration-changes-in-raycast-macos-0-70|2 Collaboration changes in Raycast macos 0.70]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
+- Earliest classified record in the tracked set (unreviewed): 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

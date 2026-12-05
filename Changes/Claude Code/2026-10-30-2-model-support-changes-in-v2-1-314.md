@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 9616fea9868d0d59da8b97238b920f4f33bcbf75a63cf5565aee35c620b57834
+machine_hash: eb0f27f15a316e8cc4aba62f3d5d22471f4c6a45616f9c75083df9877cf5ab56
 product: claude-code
 product_name: Claude Code
 record:
@@ -63,6 +63,8 @@ type: change
 # 2 Model Support changes in v2.1.314
 
 **Claude Code** · 2026-10-30 · [[Themes/model-support|Model Support]] · Digest · [Official source](https://github.com/anthropics/claude-code/releases/tag/v2.1.314) · from [[Releases/Claude Code/claude-code-2026-10-30-v2-1-314-github-428518421-b7ac83d7|v2.1.314]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -94,13 +96,13 @@ Source: https://github.com/anthropics/claude-code/releases/tag/v2.1.314
 ## Nearby in Model Support
 
 - Earlier: 2026-10-29 · Superwhisper · [[Changes/Superwhisper/2026-10-29-3-model-support-changes-in-superwhisper-windows-1-6-11|3 Model Support changes in Superwhisper Windows 1.6.11]]
-- Later: 2026-10-30 · Devin · [[Changes/Devin/2026-10-30-typed-finding-tags|Typed Finding Tags]]
+- Later: 2026-10-30 · OpenCode · [[Changes/OpenCode/2026-10-30-2-model-support-changes-in-v2-2-3|2 Model Support changes in v2.2.3]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

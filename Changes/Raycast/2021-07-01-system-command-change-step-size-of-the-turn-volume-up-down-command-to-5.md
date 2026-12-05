@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 0f43a454042fe51c5fab62e39ead3a8296ca7ff49ddf8f892e76031d5bf2bd8b
+machine_hash: 82574ad09f6b5876c35281d58774134eb10166b08a99f5bf19df04d553009c0d
 product: raycast
 product_name: Raycast
 record:
@@ -61,6 +61,8 @@ type: change
 # System command: Change step size of the Turn Volume Up/Down command to 5%
 
 **Raycast** · 2021-07-01 · [[Themes/developer-workflow|Developer Workflow]] · [Official source](https://www.raycast.com/changelog/macos-v1/1-19-0) · from [[Releases/Raycast/raycast-2021-07-01-macos-v1-1-19-0-a7c1b579|Raycast macos-v1 1.19.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,7 +88,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
+- Earliest classified record in the tracked set (unreviewed): 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

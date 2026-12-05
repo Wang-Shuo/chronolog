@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 288a20d04a0d4deb3d9356942ee921ff88fb81b8943ddd764f66ff74101c617d
+machine_hash: e664f10bdaa6b270995f0298f77cef5576db4b196addbce46f3203c151137064
 product: cline
 product_name: Cline
 record:
@@ -59,6 +59,8 @@ type: change
 # refactor: append stealth models on readOpenRouterModels & refreshOpenRouterModels
 
 **Cline** · 2025-09-25 · [[Themes/model-support|Model Support]] · [Official source](https://github.com/cline/cline/releases/tag/v3.31.0) · from [[Releases/Cline/cline-2025-09-25-v3-31-0-github-249851716-699f2598|v3.31.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,7 +88,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

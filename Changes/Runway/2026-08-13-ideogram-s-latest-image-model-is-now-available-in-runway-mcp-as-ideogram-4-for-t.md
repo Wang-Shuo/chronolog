@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: ab63cb42b99d57b7e2994dedb4614c431cd781b1adf45ebadfd906863eac229c
+machine_hash: 4648bfbfb8b2d4a9895ebb5353ccc1c0ff8e9b5aba4236204d58ca4ff581492f
 product: runway
 product_name: Runway
 record:
@@ -59,12 +59,12 @@ record:
   title: Ideogram 4.0
   type: change
 related_changes:
+- '[[Changes/AnythingLLM/2026-08-13-4-apps-and-integrations-changes-in-v1-16-0|4 Apps
+  and Integrations changes in v1.16.0]]'
 - '[[Changes/Claude Code/2026-08-13-4-apps-and-integrations-changes-in-v2-1-232|4
   Apps and Integrations changes in v2.1.232]]'
 - '[[Changes/Cline/2026-08-13-these-land-through-sdk-v0-0-74-and-therefore-apply-to-windows-running-the-sdk-bu|These
   land through SDK v0.0.74 and therefore apply to windows running the SDK…]]'
-- '[[Changes/Lovable/2026-08-13-build-dashboards-from-your-snowflake-semantic-views|Build
-  dashboards from your Snowflake semantic views]]'
 source_release: '[[Releases/Runway/runway-2026-08-13-2026-08-13-ideogram-4-0-dcfd3f36|runway-2026-08-13-2026-08-13-ideogram-4-0-dcfd3f36]]'
 source_type: runway_changelog
 theme: apps-integrations
@@ -76,6 +76,8 @@ type: change
 # Ideogram 4.0
 
 **Runway** · 2026-08-13 · [[Themes/apps-integrations|Apps and Integrations]] · Launch · [Official source](https://runway.com/changelog) · from [[Releases/Runway/runway-2026-08-13-2026-08-13-ideogram-4-0-dcfd3f36|Ideogram 4.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -91,14 +93,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Apps and Integrations
 
-- Earlier: 2026-08-13 · Lovable · [[Changes/Lovable/2026-08-13-build-dashboards-from-your-snowflake-semantic-views|Build dashboards from your Snowflake semantic views]]
+- Earlier: 2026-08-13 · Cline · [[Changes/Cline/2026-08-13-these-land-through-sdk-v0-0-74-and-therefore-apply-to-windows-running-the-sdk-bu|These land through SDK v0.0.74 and therefore apply to windows running the SDK…]]
 - Later: 2026-08-13 · Suno · [[Changes/Suno/2026-08-13-chat-bar-generate-instruments-and-vocals-create-new-and-totally-unique-plugins-a|Chat bar: Generate instruments and vocals, create new and totally unique plugins…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

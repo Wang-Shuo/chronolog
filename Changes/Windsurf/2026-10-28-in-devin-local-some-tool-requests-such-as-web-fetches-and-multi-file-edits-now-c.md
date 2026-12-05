@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 75e70d56f4e94f5ac95e9ae57b8c99fc0dab3054f318ddda9b6a4e220204202d
+machine_hash: 71d5d53712f71e52ce13146c8c4a0cf0c9e6e3fabd6fba2d36b037d3cbc56428
 product: windsurf
 product_name: Windsurf
 record:
@@ -63,6 +63,8 @@ type: change
 # In Devin Local, some tool requests, such as web fetches and multi-file edits, now…
 
 **Windsurf** · 2026-10-28 · [[Themes/editor-experience|Editor Experience]] · [Official source](https://docs.devin.ai/desktop/changelog#v3-11-231) · from [[Releases/Windsurf/windsurf-2026-10-28-v3-11-231-6962ae84|v3.11.231]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -85,7 +87,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

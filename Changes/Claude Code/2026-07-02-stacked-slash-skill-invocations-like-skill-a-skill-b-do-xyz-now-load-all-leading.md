@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: c38b11c0c509c57f3172400b198048bfca33151fd18f14239cb30b45cb75d32c
+machine_hash: 6ac3be8d86a7c7cee42cf2c6ca484bb99b338c8a6eaae78249e20867ab9a2bf1
 product: claude-code
 product_name: Claude Code
 record:
@@ -46,12 +46,11 @@ record:
     all leading…
   type: change
 related_changes:
-- '[[Changes/Krea/2026-07-01-media-url-inputs-are-consistent-across-the-api|Media
-  URL inputs are consistent across the API]]'
 - '[[Changes/Krea/2026-07-01-choose-a-workspace-when-connecting-to-mcp|Choose a workspace
   when connecting to MCP]]'
 - '[[Changes/Notion/2026-07-01-five-new-mcp-connections-for-custom-agents|Five new
   MCP connections for Custom Agents]]'
+- '[[Changes/Notion/2026-07-01-and-a-few-more|And a few more …]]'
 source_release: '[[Releases/Claude Code/claude-code-2026-07-02-v2-1-199-github-348195313-a8a76d9f|claude-code-2026-07-02-v2-1-199-github-348195313-a8a76d9f]]'
 source_type: github_releases
 theme: apps-integrations
@@ -64,6 +63,8 @@ type: change
 # Stacked slash-skill invocations like `/skill-a /skill-b do XYZ` now load all leading…
 
 **Claude Code** · 2026-07-02 · [[Themes/apps-integrations|Apps and Integrations]] · [Official source](https://github.com/anthropics/claude-code/releases/tag/v2.1.199) · from [[Releases/Claude Code/claude-code-2026-07-02-v2-1-199-github-348195313-a8a76d9f|v2.1.199]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -82,14 +83,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Apps and Integrations
 
-- Earlier: 2026-07-01 · Notion · [[Changes/Notion/2026-07-01-five-new-mcp-connections-for-custom-agents|Five new MCP connections for Custom Agents]]
+- Earlier: 2026-07-01 · Notion · [[Changes/Notion/2026-07-01-and-a-few-more|And a few more …]]
 - Later: 2026-07-02 · Lovable · [[Changes/Lovable/2026-07-02-connectors-page-in-projects|Connectors page in projects]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

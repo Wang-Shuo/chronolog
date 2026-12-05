@@ -1,22 +1,23 @@
 ---
 card_id: microsoft-365-copilot-2026-08-25-503291
 date: '2026-08-25'
-description: 'Microsoft 365 Copilot · 2026-08-25 · Editor Experience: Users will find
-  an updated, streamlined UX flow within Copilot Notebooks.'
+description: 'Microsoft 365 Copilot · 2026-08-25 · Interface Experience: Users will
+  find an updated, streamlined UX flow within Copilot Notebooks.'
 diffusion:
-  first_in_tracked: '[[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]'
+  first_in_tracked: '[[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed
+    Sidebar]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 2844
+  lag_days: 2690
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
-  theme: editor-experience
+  theme: interface-experience
   tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 9a5ced6aa9e79b5b84deb5dc70424591f55de59d9933dedf8a62813a6c3d92e2
+machine_hash: 6d85c5ba2090a24f9bfe391f7aaec4d588205d9d10ab8ebd5841e95942e05676
 product: microsoft-365-copilot
 product_name: Microsoft 365 Copilot
 record:
@@ -36,21 +37,26 @@ record:
   slug: updated-copilot-notebooks-ux-web-microsoft-365-copilot
   source_release: microsoft-365-copilot-2026-08-25-2026-08-25-2f630735
   source_type: m365_copilot_changelog
-  theme: editor-experience
-  theme_matches: []
-  theme_resolution: manual-semantic-rule-v1
+  theme: interface-experience
+  theme_resolution: semantic-boundary-review-v1
+  theme_review:
+    rationale: Streamlined notebook UX is an interface change.
+    reviewed_on: '2026-11-10'
+    reviewer: Codex · archived-evidence semantic review
+    source_sha256: 30a92288fadb4400647978dee382b7e457b4da0d287d02fbeac1d36425766a07
+    theme: interface-experience
   title: Updated Copilot Notebooks UX [Web] (Microsoft 365 Copilot)
   type: change
 related_changes:
-- '[[Changes/Claude Code/2026-08-25-added-the-turn-s-completion-time-to-the-end-of-turn-duration-line-e-g-saut-ed-fo|Added
-  the turn''s completion time to the end-of-turn duration line…]]'
-- '[[Changes/Dify/2026-08-25-4-editor-experience-changes-in-1-17-0|4 Editor Experience
-  changes in 1.17.0]]'
-- '[[Changes/Microsoft 365 Copilot/2026-08-25-viva-engage-private-content-in-microsoft-365-copilot-web-microsoft-365-copilot|Viva
-  Engage private content in Microsoft 365 Copilot Web (Microsoft 365 Copilot)]]'
+- '[[Changes/Dify/2026-08-25-9-interface-experience-changes-in-1-17-0|9 Interface
+  Experience changes in 1.17.0]]'
+- '[[Changes/Gemini CLI/2026-08-25-ssr-agent-issue-fix-23954-add-trailing-space-to-autocomplete-suggestions-by-jone|SSR
+  Agent Issue Fix (23954): Add trailing space to autocomplete suggestions]]'
+- '[[Changes/Lovable/2026-08-25-see-time-and-cost-while-lovable-works|See time and
+  cost while Lovable works]]'
 source_release: '[[Releases/Microsoft 365 Copilot/microsoft-365-copilot-2026-08-25-2026-08-25-2f630735|microsoft-365-copilot-2026-08-25-2026-08-25-2f630735]]'
 source_type: m365_copilot_changelog
-theme: editor-experience
+theme: interface-experience
 title: Updated Copilot Notebooks UX Web (Microsoft 365 Copilot)
 type: change
 ---
@@ -58,7 +64,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # Updated Copilot Notebooks UX [Web] (Microsoft 365 Copilot)
 
-**Microsoft 365 Copilot** · 2026-08-25 · [[Themes/editor-experience|Editor Experience]] · [Official source](https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes#august-25-2026) · from [[Releases/Microsoft 365 Copilot/microsoft-365-copilot-2026-08-25-2026-08-25-2f630735|Microsoft 365 Copilot updates — 2026-08-25]]
+**Microsoft 365 Copilot** · 2026-08-25 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes#august-25-2026) · from [[Releases/Microsoft 365 Copilot/microsoft-365-copilot-2026-08-25-2026-08-25-2f630735|Microsoft 365 Copilot updates — 2026-08-25]]
+
+Theme classification reviewed: 2026-11-10 · Codex · archived-evidence semantic review. This is not a capability launch-date review.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -81,8 +89,8 @@ type: change
 - [[Changes/Microsoft 365 Copilot/2026-08-25-explain-slide-selection-during-powerpoint-live-with-microsoft-365-copilot-window|Explain slide selection during PowerPoint Live with Microsoft 365 Copilot…]] · Presentation Creation
 - [[Changes/Microsoft 365 Copilot/2026-08-25-use-voice-for-q-a-during-read-aloud-in-word-windows-word|Use voice for Q&A during Read Aloud in Word Windows (Word)]] · Voice and Audio
 - [[Changes/Microsoft 365 Copilot/2026-08-25-copilot-chat-available-when-using-copilot-search-windows-web-microsoft-365-copil|Copilot Chat available when using Copilot Search Windows, Web (Microsoft 365 Copilot)]] · Search and Browsing
-- [[Changes/Microsoft 365 Copilot/2026-08-25-generate-and-edit-images-in-copilot-cowork-android-windows-ios-mac-web-microsoft|Generate and edit images in Copilot Cowork Android, Windows, iOS, Mac…]] · Mobile and Desktop
-- [[Changes/Microsoft 365 Copilot/2026-08-25-open-outlook-emails-within-copilot-chat-windows-mac-web-microsoft-365-copilot|Open Outlook emails within Copilot Chat Windows, Mac, Web (Microsoft 365 Copilot)]] · Search and Browsing
+- [[Changes/Microsoft 365 Copilot/2026-08-25-generate-and-edit-images-in-copilot-cowork-android-windows-ios-mac-web-microsoft|Generate and edit images in Copilot Cowork Android, Windows, iOS, Mac…]] · Model Support
+- [[Changes/Microsoft 365 Copilot/2026-08-25-open-outlook-emails-within-copilot-chat-windows-mac-web-microsoft-365-copilot|Open Outlook emails within Copilot Chat Windows, Mac, Web (Microsoft 365 Copilot)]] · Apps and Integrations
 - [[Changes/Microsoft 365 Copilot/2026-08-25-enable-sonnet-5-in-models-menu-web-word|Enable Sonnet 5 in models menu Web (Word)]] · Model Support
 - [[Changes/Microsoft 365 Copilot/2026-08-25-teams-meetings-in-copilot-notebooks-android-windows-ios-web-onenote|Teams Meetings in Copilot Notebooks Android, Windows, iOS, Web (OneNote)]] · Mobile and Desktop
 - [[Changes/Microsoft 365 Copilot/2026-08-25-unified-web-and-work-chat-experience-with-dedicated-work-iq-button-windows-web-m|Unified web and work chat experience with dedicated Work IQ button Windows…]] · Editor Experience
@@ -90,16 +98,16 @@ type: change
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Editor Experience
+## Nearby in Interface Experience
 
-- Earlier: 2026-08-25 · Dify · [[Changes/Dify/2026-08-25-4-editor-experience-changes-in-1-17-0|4 Editor Experience changes in 1.17.0]]
-- Later: 2026-08-25 · Open WebUI · [[Changes/Open WebUI/2026-08-25-12-editor-experience-changes-in-v0-11-1|12 Editor Experience changes in v0.11.1]]
+- Earlier: 2026-08-25 · Lovable · [[Changes/Lovable/2026-08-25-see-time-and-cost-while-lovable-works|See time and cost while Lovable works]]
+- Later: 2026-08-25 · Open WebUI · [[Changes/Open WebUI/2026-08-25-24-interface-experience-changes-in-v0-11-1|24 Interface Experience changes in v0.11.1]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

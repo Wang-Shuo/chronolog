@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 075a1b44c4eed27ce3c07d69d5046d343df291c6a6aaa492a78f4434175b6bd1
+machine_hash: eab334e3515fa49c8b12e2d105cedec1329d878fc7f9872b676e436df029a274
 product: chatgpt
 product_name: ChatGPT
 record:
@@ -84,6 +84,8 @@ type: change
 # An improvement to projects is now available
 
 **ChatGPT** · 2025-08-22 · [[Themes/memory|Memory and Personalization]] · Launch · [Official source](https://help.openai.com/en/articles/6825453-chatgpt-release-notes#project-only-memory) · from [[Releases/ChatGPT/chatgpt-2025-08-22-project-only-memory-3424a221|Project-only memory]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -110,7 +112,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-20 · ChatGPT · [[Changes/ChatGPT/2023-07-20-we-re-starting-to-roll-out-custom-instructions-giving-you-more-control-over-chat-37833c|Custom instructions are rolling out in beta]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-20 · ChatGPT · [[Changes/ChatGPT/2023-07-20-we-re-starting-to-roll-out-custom-instructions-giving-you-more-control-over-chat-37833c|Custom instructions are rolling out in beta]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

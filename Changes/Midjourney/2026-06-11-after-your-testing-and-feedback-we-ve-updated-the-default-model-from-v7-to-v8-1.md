@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 322780aa4991b62d6e7e5da147d682812accd6deec7e5237eacd421ed915a7c6
+machine_hash: c1459054249e07fe823c967025045c929f86f95dbe2b8e0e2d2736ffe093879f
 product: midjourney
 product_name: Midjourney
 record:
@@ -63,6 +63,8 @@ type: change
 # After your testing and feedback, we've updated the default model from V7 to V8.1!
 
 **Midjourney** · 2026-06-11 · [[Themes/model-support|Model Support]] · [Official source](https://updates.midjourney.com/v8-1-is-now-the-default-model/) · from [[Releases/Midjourney/midjourney-2026-06-11-https-updates-midjourney-com-v8-1-is-now-the-default-model-c7c15790|V8.1 is now the default model on Midjourney!]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,7 +89,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

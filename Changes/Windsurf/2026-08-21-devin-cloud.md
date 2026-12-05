@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 5dacccb9b4e1b895c8ec47824300205c47bbe11117c6d393fcf839b66b726e2b
+machine_hash: 70240dc597309b8b3e423abd5c8f01ff458fde3c52f1c7e0140e0f4d62537054
 product: windsurf
 product_name: Windsurf
 record:
@@ -70,6 +70,8 @@ type: change
 # Devin Cloud
 
 **Windsurf** · 2026-08-21 · [[Themes/interface-experience|Interface Experience]] · Launch · [Official source](https://docs.devin.ai/desktop/changelog#v3-8-20) · from [[Releases/Windsurf/windsurf-2026-08-21-v3-8-20-0d306190|v3.8.20]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -89,20 +91,20 @@ type: change
 <!-- chronolog:begin region="context" -->
 ## Also in this release
 
-- [[Changes/Windsurf/2026-08-21-devin-desktop|Devin Desktop]] · Mobile and Desktop
+- [[Changes/Windsurf/2026-08-21-devin-desktop|Devin Desktop]] · Enterprise and Administration
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Interface Experience
 
 - Earlier: 2026-08-21 · OpenHands · [[Changes/OpenHands/2026-08-21-2-interface-experience-changes-in-v1-15-0|2 Interface Experience changes in v1.15.0]]
-- Later: 2026-08-24 · Google Antigravity · [[Changes/Google Antigravity/2026-08-24-4-interface-experience-changes-in-hub-v2-10-0-embedded-terminals-git|4 Interface Experience changes in HUB v2.10.0 — Embedded Terminals, Git…]]
+- Later: 2026-08-21 · Wispr Flow · [[Changes/Wispr Flow/2026-08-21-shortcuts-controls-desktop|Shortcuts & Controls (Desktop)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

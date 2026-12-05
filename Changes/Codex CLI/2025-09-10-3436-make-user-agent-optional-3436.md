@@ -1,23 +1,13 @@
 ---
 card_id: codex-cli-2025-09-10-8a714a
 date: '2025-09-10'
-description: 'Codex CLI · 2025-09-10 · Agent Mode: [#3436] Make user_agent optional
+description: 'Codex CLI · 2025-09-10 · Other changes: [#3436] Make user_agent optional
   (#3436)'
-diffusion:
-  first_in_tracked: '[[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents,
-    new docs]]'
-  inference: No adoption, equivalence, or causation claim.
-  lag_days: 797
-  relation: same-theme-chronology
-  role: later-observed
-  scope: tracked-products-only
-  theme: agent-mode
-  tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: change
-machine_hash: 3ab7032c3f7e7d536517dc20e8ea16dba00e07fee9158fc954e497dd0dd8d55a
+machine_hash: 10f13a99e953b97d9758620b5ff349123ff0e35bccd635aaf5eeb0c622edd500
 product: codex-cli
 product_name: Codex CLI
 record:
@@ -38,17 +28,14 @@ record:
   slug: 3436-make-user-agent-optional-3436
   source_release: codex-cli-2025-09-10-rust-v0-34-0-github-246311336-c35641ed
   source_type: github_releases
-  theme: agent-mode
+  theme: uncategorized
+  theme_resolution: semantic-boundary-review-v1
+  theme_review_reason: semantic boundary requires source-context review
   title: '[#3436] Make user_agent optional (#3436)'
   type: change
-related_changes:
-- '[[Changes/Replit/2025-09-05-plan-mode|Plan mode]]'
-- '[[Changes/ElevenLabs/2025-09-08-agents-platform|Agents Platform]]'
-- '[[Changes/OpenHands/2025-09-09-2-agent-mode-changes-in-0-56-0|2 Agent Mode changes
-  in 0.56.0]]'
 source_release: '[[Releases/Codex CLI/codex-cli-2025-09-10-rust-v0-34-0-github-246311336-c35641ed|codex-cli-2025-09-10-rust-v0-34-0-github-246311336-c35641ed]]'
 source_type: github_releases
-theme: agent-mode
+theme: uncategorized
 title: ♯3436 Make user_agent optional (♯3436)
 type: change
 ---
@@ -56,7 +43,7 @@ type: change
 <!-- chronolog:begin region="header" -->
 # [#3436] Make user_agent optional (#3436)
 
-**Codex CLI** · 2025-09-10 · [[Themes/agent-mode|Agent Mode]] · [Official source](https://github.com/openai/codex/releases/tag/rust-v0.34.0) · from [[Releases/Codex CLI/codex-cli-2025-09-10-rust-v0-34-0-github-246311336-c35641ed|0.34.0]]
+**Codex CLI** · 2025-09-10 · Other changes · [Official source](https://github.com/openai/codex/releases/tag/rust-v0.34.0) · from [[Releases/Codex CLI/codex-cli-2025-09-10-rust-v0-34-0-github-246311336-c35641ed|0.34.0]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -72,16 +59,11 @@ type: change
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Agent Mode
 
-- Earlier: 2025-09-09 · OpenHands · [[Changes/OpenHands/2025-09-09-2-agent-mode-changes-in-0-56-0|2 Agent Mode changes in 0.56.0]]
-- Later: 2025-09-12 · Cursor · [[Changes/Cursor/2025-09-12-3-agent-mode-changes-in-1-6|3 Agent Mode changes in 1.6]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
-## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

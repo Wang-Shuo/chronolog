@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 0f2c5bff9ee64d371b09f629f66917528a2b661f4936d53d63bc3161cd5772ec
+machine_hash: 4549ac584df42638a4a00a863b65b776ad397aed8c1e693d9714d9654452a9b7
 product: v0
 product_name: v0
 record:
@@ -60,6 +60,8 @@ type: change
 # Added "v0" label to pull requests created by v0
 
 **v0** · 2026-03-16 · [[Themes/developer-workflow|Developer Workflow]] · [Official source](https://v0.app/changelog#2026-03-16) · from [[Releases/v0/v0-2026-03-16-2026-03-16-c52d3abb|Bug fixes and improvements for Mar 16th]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -88,7 +90,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
+- Earliest classified record in the tracked set (unreviewed): 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 39eeba95d0eb4b2541c6a31d669b137726d37a5c07096c9b6978e575dee303cd
+machine_hash: 267f7bd6ccb57ef7cc591be065cdd70c5c75c76869e3a51a49aad6720acd85d1
 product: descript
 product_name: Descript
 record:
@@ -83,6 +83,8 @@ type: change
 # Canvas becomes Scene Editor
 
 **Descript** · 2025-02-25 · [[Themes/file-data|Files and Data]] · Launch · [Official source](https://feedback.descript.com/changelog/release-version-109) · from [[Releases/Descript/descript-2025-02-25-67bde093ca243fdab541e3f6-d25f4f75|Release Version 109]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -117,7 +119,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-in-document-export-there-s-a-field-where-the-user-can-add-the-number-of-seconds|Timecode offset]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-in-document-export-there-s-a-field-where-the-user-can-add-the-number-of-seconds|Timecode offset]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

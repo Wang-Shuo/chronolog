@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 6100c61349dc72d23e30af2961bc8acb1b57f7b56e1c58056e168b05c8c35284
+machine_hash: f1b69395264c5f92d04cb8b90ab3232aaaedb6504f2652cbb7531a3cb1f752c3
 product: v0
 product_name: v0
 record:
@@ -43,9 +43,9 @@ record:
   title: Snowflake teams with multiple accounts can pick which account a chat connects…
   type: change
 related_changes:
-- '[[Changes/Krea/2026-05-13-a-link-sharing-toggle-lets-you-enable-disable-access-at-any-time-shows-the-date|A
-  Link sharing toggle lets you enable/disable access at any time (shows the date shared)]]'
 - '[[Changes/Krea/2026-05-13-moodboard-sharing|Moodboard Sharing]]'
+- '[[Changes/Krea/2026-05-13-recipients-can-generate-using-your-moodboard-but-not-edit-it|Recipients
+  can generate using your moodboard, but not edit it]]'
 - '[[Changes/Descript/2026-05-14-the-descript-telethon-kicks-off-today-may-14-at-10-00-am-pt-https-www-youtube-co|The
   Descript Telethon kicks off today, May 14 at 10:00 AM…]]'
 source_release: '[[Releases/v0/v0-2026-05-15-2026-05-15-d142aa2e|v0-2026-05-15-2026-05-15-d142aa2e]]'
@@ -59,6 +59,8 @@ type: change
 # Snowflake teams with multiple accounts can pick which account a chat connects…
 
 **v0** · 2026-05-15 · [[Themes/collaboration|Collaboration]] · [Official source](https://v0.app/changelog#2026-05-15) · from [[Releases/v0/v0-2026-05-15-2026-05-15-d142aa2e|Claude Opus 4.7 Fast, agent browser screenshots, and more]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -91,7 +93,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
+- Earliest classified record in the tracked set (unreviewed): 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 0555a2325372a821820ad967091b0b9f0be6ff4ad95624e640d9c744659f10a5
+machine_hash: 91342fb9bd97e36df12636c580d2c3ed3d89d6e0bf9586b06e0586187a0658de
 product: descript
 product_name: Descript
 record:
@@ -69,6 +69,8 @@ type: change
 # Introducing Workspaces
 
 **Descript** · 2021-03-23 · [[Themes/collaboration|Collaboration]] · Launch · [Official source](https://feedback.descript.com/changelog/introducing-workspaces) · from [[Releases/Descript/descript-2021-03-23-6390c9904a4a0d64fa563fac-3f0b664d|Introducing Workspaces]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -95,7 +97,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
+- Earliest classified record in the tracked set (unreviewed): 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

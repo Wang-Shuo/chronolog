@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 0b5390ee635681f99ff999a35c3530756cf346c940261a3c3c445550a46ef10a
+machine_hash: c1a827c9c76ef0ade0c431a2e750efdfa31ea499984cb58bbaadd4dd68671c0d
 product: dify
 product_name: Dify
 record:
@@ -62,6 +62,8 @@ type: change
 # Support Video Proxy and TED Embedding
 
 **Dify** · 2024-11-25 · [[Themes/multimodal|Multimodal Input]] · [Official source](https://github.com/langgenius/dify/releases/tag/0.12.0) · from [[Releases/Dify/dify-2024-11-25-0-12-0-github-187239779-b9caba2f|v0.12.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -96,7 +98,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

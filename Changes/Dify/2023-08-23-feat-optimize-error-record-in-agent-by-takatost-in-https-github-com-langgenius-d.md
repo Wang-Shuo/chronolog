@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: change
-machine_hash: 2cf5719f97f81c15fe456586d742f7e93b04bef054c2611442adca93efdb527d
+machine_hash: 9cf09b71e461d94ade7bc19dc487a4b22f3c6c6e0f554eec5bbd9225110e8d66
 product: dify
 product_name: Dify
 record:
@@ -40,15 +40,21 @@ record:
   source_release: dify-2023-08-23-0-3-15-github-118361476-4ef25097
   source_type: github_releases
   theme: agent-mode
+  theme_review:
+    rationale: The archived excerpt supports this product/theme scope.
+    reviewed_on: '2026-11-10'
+    reviewer: Codex · archived-evidence semantic review
+    source_sha256: 4fecc104ce1e4db879fc7556a34c37f29f92182e47b60da9065ea596e4736c23
+    theme: agent-mode
   title: 'feat: optimize error record in agent'
   type: change
 related_changes:
+- '[[Changes/Cursor/2023-07-10-this-nightly-build-comes-with-experimental-interface-agent-support|This
+  nightly build comes with experimental interface agent support!]]'
 - '[[Changes/Cursor/2023-07-10-the-goal-you-write-an-interface-specification-and-an-agent-writes-both-the-tests|The
   goal: you write an interface specification, and an agent writes both the tests…]]'
 - '[[Changes/Dify/2023-07-18-feat-hide-password-setting-and-invitation-link-in-cloud-version-by-jzongkvo-in-h|Feat:
   hide password setting and invitation link in cloud version]]'
-- '[[Changes/Dify/2023-07-27-3-agent-mode-changes-in-0-3-11|3 Agent Mode changes in
-  0.3.11]]'
 source_release: '[[Releases/Dify/dify-2023-08-23-0-3-15-github-118361476-4ef25097|dify-2023-08-23-0-3-15-github-118361476-4ef25097]]'
 source_type: github_releases
 theme: agent-mode
@@ -60,6 +66,8 @@ type: change
 # feat: optimize error record in agent
 
 **Dify** · 2023-08-23 · [[Themes/agent-mode|Agent Mode]] · [Official source](https://github.com/langgenius/dify/releases/tag/0.3.15) · from [[Releases/Dify/dify-2023-08-23-0-3-15-github-118361476-4ef25097|Version 0.3.15]]
+
+Theme classification reviewed: 2026-11-10 · Codex · archived-evidence semantic review. This is not a capability launch-date review.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -80,14 +88,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Agent Mode
 
-- Earlier: 2023-07-27 · Dify · [[Changes/Dify/2023-07-27-3-agent-mode-changes-in-0-3-11|3 Agent Mode changes in 0.3.11]]
+- Earlier: 2023-07-18 · Dify · [[Changes/Dify/2023-07-18-feat-hide-password-setting-and-invitation-link-in-cloud-version-by-jzongkvo-in-h|Feat: hide password setting and invitation link in cloud version]]
 - Later: 2024-01-02 · Dify · [[Changes/Dify/2024-01-02-expanded-inference-support-xorbit-inference-now-includes-chat-mode-models-and-th|Expanded Inference Support: Xorbit Inference now includes chat mode models…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

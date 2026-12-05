@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 15d809f449b6a3081442af08b32d970d4362aae4cdc15011a3c9ed086d8b98a6
+machine_hash: 1f3c96f118e7ef70d4c56f5cd5afbd7398d38a6761f957a4dc221d280d00a5c9
 product: krea
 product_name: Krea
 record:
@@ -67,6 +67,8 @@ type: change
 # Open docs pages in ChatGPT, Claude, or Perplexity
 
 **Krea** · 2026-09-01 · [[Themes/interface-experience|Interface Experience]] · Launch · [Official source](https://www.krea.ai/docs/changelog) · from [[Releases/Krea/krea-2026-09-01-2026-09-01-open-docs-pages-in-chatgpt-claude-or-perplexity-plus-23a838ea|Open docs pages in ChatGPT, Claude, or Perplexity, plus a docs link fix]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -93,7 +95,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

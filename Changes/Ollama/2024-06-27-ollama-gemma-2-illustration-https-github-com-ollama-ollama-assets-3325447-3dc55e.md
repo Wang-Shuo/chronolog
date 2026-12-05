@@ -6,7 +6,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: cf417d5908562e311861a695b0fec17161b3e6d08ba9df0edbe4e7b0efd34c60
+machine_hash: 957a44890f22e862018568e0cb9ecee35b294e19ffafee87d29de518180712aa
 product: ollama
 product_name: Ollama
 record:
@@ -33,6 +33,7 @@ record:
   type: change
 source_release: '[[Releases/Ollama/ollama-2024-06-27-v0-1-47-github-162695424-8a7142b7|ollama-2024-06-27-v0-1-47-github-162695424-8a7142b7]]'
 source_type: github_releases
+superseded: true
 theme: uncategorized
 title: '!Ollama Gemma 2…'
 type: change

@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 188cacf59f41858cec1f5494cc1ff22dcd09316155a85f0bbcc494437141b085
+machine_hash: 7a7cdcaee59f925a5ff3ade5033e0fca16a74dc345d1eec155f4abb9b3ac4a31
 product: raycast
 product_name: Raycast
 record:
@@ -65,6 +65,8 @@ type: change
 # File Search: Now compatible with the latest OneDrive client and with any other cloud…
 
 **Raycast** · 2022-02-23 · [[Themes/mobile-desktop|Mobile and Desktop]] · [Official source](https://www.raycast.com/changelog/macos-v1/1-29-0) · from [[Releases/Raycast/raycast-2022-02-23-macos-v1-1-29-0-ed296475|Raycast macos-v1 1.29.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -94,7 +96,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

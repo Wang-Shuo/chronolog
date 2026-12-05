@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: f45be0c83fce5c8f4247a5f5b459112429b8d1446a58f2f6757bffe3e315c738
+machine_hash: c507f1bacf1cfdddc0eddd0162f76e0dee8c4f5f3581bd4766a1aad80d472045
 product: lovable
 product_name: Lovable
 record:
@@ -63,6 +63,8 @@ type: change
 # Improved share & invite experience**
 
 **Lovable** · 2025-11-26 · [[Themes/safety-privacy|Safety and Privacy]] · [Official source](https://docs.lovable.dev/changelog) · from [[Releases/Lovable/lovable-2025-11-26-2025-11-26-b469983e|Lovable updates — 2025-11-26]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -78,7 +80,6 @@ type: change
 - [[Changes/Lovable/2025-11-26-design-view|Design view]] · Image Generation
 - [[Changes/Lovable/2025-11-26-low-credit-alert|Low credit alert]] · Pricing Model
 - [[Changes/Lovable/2025-11-26-ai-powered-image-generation-in-visual-edits|AI-powered image generation in Visual edits]] · Image Generation
-- [[Changes/Lovable/2025-11-26-temporary-education-logins|Temporary education logins]] · Account and Access
 - [[Changes/Lovable/2025-11-26-chat-suggestions|Chat suggestions]] · Context Window
 - [[Changes/Lovable/2025-11-26-better-reverts-and-ability-to-edit-and-revert-your-messages|Better reverts and ability to edit and revert your messages]] · Interface Experience
 - [[Changes/Lovable/2025-11-26-private-projects-for-everyone|Private projects for everyone]] · Safety and Privacy
@@ -88,6 +89,7 @@ type: change
 - [[Changes/Lovable/2025-11-26-all-new-visual-edits|All new Visual edits]] · Image Generation
 - [[Changes/Lovable/2025-11-26-mcp-servers|MCP servers]] · Apps and Integrations
 - [[Changes/Lovable/2025-11-26-integrations-hub|Integrations hub]] · Apps and Integrations
+- [[Changes/Lovable/2025-11-26-temporary-education-logins|Temporary education logins]] · Other changes
 - [[Changes/Lovable/2025-11-26-figma-import-has-been-removed-due-to-quality-issues-we-re-working-on-something-n|Figma Import has been removed due to quality issues]] · Other changes
 <!-- chronolog:end -->
 
@@ -101,7 +103,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

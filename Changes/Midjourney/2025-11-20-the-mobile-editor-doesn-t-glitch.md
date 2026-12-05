@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 3e564e432d6f63ff75722456f44d3b6f412ead3b5872f737db7d15a616043bf9
+machine_hash: d09800a61cd1cea9965aaef9a1cf8f579d5c7b94b20c6974b02f65ff2b7e7a0f
 product: midjourney
 product_name: Midjourney
 record:
@@ -36,11 +36,17 @@ record:
   source_release: midjourney-2025-11-20-https-updates-midjourney-com-web-updates-3-d5daff6c
   source_type: midjourney_changelog
   theme: editor-experience
+  theme_review:
+    rationale: The archived excerpt supports this product/theme scope.
+    reviewed_on: '2026-11-10'
+    reviewer: Codex · archived-evidence semantic review
+    source_sha256: 964380316a992d39114d2f34a65605f900483e300627caf9b73f5b4176c83ee5
+    theme: editor-experience
   title: The mobile editor doesn’t glitch
   type: change
 related_changes:
-- '[[Changes/Notion/2025-11-17-create-a-two-way-sync-with-notion-calendar-and-your-databases-now-you-can-edit-t|Create
-  a two-way sync with Notion Calendar and your databases!]]'
+- '[[Changes/Gemini CLI/2025-11-14-add-expected-replacements-to-smart-edit-tool-by-scidomino-in-https-github-com-go|Add
+  expected_replacements to smart-edit tool]]'
 - '[[Changes/Codex CLI/2025-11-19-use-shared-network-gating-helper-in-chat-completion-tests-6461-aibrahim|Use
   shared network gating helper in chat completion tests (♯6461) — @aibrahim]]'
 - '[[Changes/Midjourney/2025-11-20-the-hide-filter-has-changed-to-trash-now-when-you-trash-a-creation-it-won-t-be-v|The
@@ -56,6 +62,8 @@ type: change
 # The mobile editor doesn’t glitch
 
 **Midjourney** · 2025-11-20 · [[Themes/editor-experience|Editor Experience]] · [Official source](https://updates.midjourney.com/web-updates-3/) · from [[Releases/Midjourney/midjourney-2025-11-20-https-updates-midjourney-com-web-updates-3-d5daff6c|Web Updates]]
+
+Theme classification reviewed: 2026-11-10 · Codex · archived-evidence semantic review. This is not a capability launch-date review.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -82,7 +90,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 06d1ad521d5484e62009d96cfb60bc16b3756a71573c9cb01b11092ed2a7f3b1
+machine_hash: d495497bb8138a0109d1f15786c0ecb80b9fbeb4ac4d6a519b08f3e8acda8d29
 product: replit
 product_name: Replit
 record:
@@ -64,6 +64,8 @@ type: change
 # Replit 🤝 Expo
 
 **Replit** · 2025-02-21 · [[Themes/mobile-desktop|Mobile and Desktop]] · Launch · [Official source](https://docs.replit.com/updates/2025/02/21/changelog) · from [[Releases/Replit/replit-2025-02-21-2025-02-21-052e1226|Replit updates — 2025-02-21]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -94,7 +96,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

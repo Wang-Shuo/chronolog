@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: d3c1824e87aa41cca226b44b9212616b08e790abe62f75ac39aa382ae2966bfb
+machine_hash: 7f32567ccffa03e5c2f9e1f7a4cf9a16d3d181401f1ea0f210a57c7820fc8093
 product: descript
 product_name: Descript
 record:
@@ -61,6 +61,8 @@ type: change
 # 2 Video Generation changes in Release roundup—August 14th, 2025
 
 **Descript** · 2025-08-14 · [[Themes/video-generation|Video Generation]] · Digest · [Official source](https://feedback.descript.com/changelog/release-roundupaugust-14th-2025) · from [[Releases/Descript/descript-2025-08-14-689cc1a7b085b5834e3bf896-ac84359e|Release roundup—August 14th, 2025]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -94,7 +96,7 @@ Source: https://feedback.descript.com/changelog/release-roundupaugust-14th-2025
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-10-21 · Descript · [[Changes/Descript/2020-10-21-descript-now-supports-additional-video-editing-features-to-help-you-create-profe|Descript now supports additional video editing features to help you create…]]
+- Earliest classified record in the tracked set (unreviewed): 2020-10-21 · Descript · [[Changes/Descript/2020-10-21-descript-now-supports-additional-video-editing-features-to-help-you-create-profe|Descript now supports additional video editing features to help you create…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

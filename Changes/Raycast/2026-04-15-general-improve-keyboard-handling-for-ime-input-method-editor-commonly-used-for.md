@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 33049ad79fca7ad4e0a571720a08eb39db134e07de179f2572de2efd382e90ce
+machine_hash: 555057228e6e0dcf17e05c0a7e1bdefef789b927dbfaf5da356043a1fa215821
 product: raycast
 product_name: Raycast
 record:
@@ -61,6 +61,8 @@ type: change
 # General : Improve keyboard handling for IME (Input Method Editor) commonly used…
 
 **Raycast** · 2026-04-15 · [[Themes/editor-experience|Editor Experience]] · [Official source](https://www.raycast.com/changelog/macos/0-54) · from [[Releases/Raycast/raycast-2026-04-15-macos-0-54-68b8d5f4|Raycast macos 0.54]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,7 +89,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: bd67114e48ab2e12d76d430d8f04717d8be7e4628d2a5fd0054df9e00343b790
+machine_hash: 18e35c24931df18563dedc369ea9b6fb59a0e62839cb7e81b4b6a0efb78c061d
 product: descript
 product_name: Descript
 record:
@@ -66,6 +66,8 @@ type: change
 # Avatar update
 
 **Descript** · 2025-05-20 · [[Themes/video-generation|Video Generation]] · Launch · [Official source](https://feedback.descript.com/changelog/release-version-115) · from [[Releases/Descript/descript-2025-05-20-682cac4b8d31e9e45a3c1a02-872bcfa7|Release Version 115]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -80,22 +82,22 @@ type: change
 ## Also in this release
 
 - [[Changes/Descript/2025-05-20-ai-video-maker-updates|AI video maker updates]] · Multimodal Input
-- [[Changes/Descript/2025-05-20-drive-invite-links|Drive invite links]] · Collaboration
 - [[Changes/Descript/2025-05-20-new-in-labs-a-new-timeline-experience|New in Labs—a new Timeline experience]] · Interface Experience
 - [[Changes/Descript/2025-05-20-improved-image-generation|Improved image generation]] · Image Generation
+- [[Changes/Descript/2025-05-20-drive-invite-links|Drive invite links]] · Other changes
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Video Generation
 
 - Earlier: 2025-04-29 · Descript · [[Changes/Descript/2025-04-29-the-process-is-simple-write-your-script-select-an-avatar-from-our-gallery-or-cre|The process is simple]]
-- Later: 2025-06-18 · Midjourney · [[Changes/Midjourney/2025-06-18-today-s-video-workflow-will-be-called-image-to-video|Today’s Video workflow will be called “Image-to-Video”]]
+- Later: 2025-06-09 · Manus · [[Changes/Manus/2025-06-09-manus-isn-t-just-where-you-generate-videos-it-s-where-you-craft-cinematic-experi|Manus isn't just where you generate videos — it's where you craft cinematic experiences]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-10-21 · Descript · [[Changes/Descript/2020-10-21-descript-now-supports-additional-video-editing-features-to-help-you-create-profe|Descript now supports additional video editing features to help you create…]]
+- Earliest classified record in the tracked set (unreviewed): 2020-10-21 · Descript · [[Changes/Descript/2020-10-21-descript-now-supports-additional-video-editing-features-to-help-you-create-profe|Descript now supports additional video editing features to help you create…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

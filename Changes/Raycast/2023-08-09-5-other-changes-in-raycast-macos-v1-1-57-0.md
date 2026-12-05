@@ -7,7 +7,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 0257fdd70a0534156ffed8423dd7478053e55e1f1c28ee8a9c6f39a8e2a77303
+machine_hash: 3593173f7e7a7d3ac2939126066985c268f10684d7c6f3cecb0971b8b9e811c8
 product: raycast
 product_name: Raycast
 record:
@@ -73,7 +73,7 @@ Source: https://www.raycast.com/changelog/macos-v1/1-57-0
 
 - [[Changes/Raycast/2023-08-09-ai-continue-your-translate-command-translations-in-the-ai-chat-to-add-more-conte|AI : Continue your “Translate” command translations in the AI Chat to add more context]] · Context Window
 - [[Changes/Raycast/2023-08-09-gpt-4-subscription-added-an-option-to-cancel-a-subscription-on-the-account-setti|GPT-4 subscription : added an option to cancel a subscription on the account settings page]] · Model Support
-- [[Changes/Raycast/2023-08-09-root-search-improved-app-running-indicator-to-properly-differentiate-between-app|Root Search : Improved app running indicator to properly differentiate between apps…]] · Apps and Integrations
+- [[Changes/Raycast/2023-08-09-root-search-improved-app-running-indicator-to-properly-differentiate-between-app|Root Search : Improved app running indicator to properly differentiate between apps…]] · Interface Experience
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->

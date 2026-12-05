@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: ddcca74f253674707d7024d57e8b7b81adab4bb57294cefeb00c54551e2cd4b5
+machine_hash: b8bd487e5a1631ce0b70451db20f4430ac4d10a53bb8bdb081ca32b050f0bd50
 product: gamma
 product_name: Gamma
 record:
@@ -70,6 +70,8 @@ type: change
 # Syntax highlighting for code blocks
 
 **Gamma** · 2026-03-25 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://ideas.gamma.app/changelog/syntax-highlighting-for-code-blocks) · from [[Releases/Gamma/gamma-2026-03-25-69c42a865e4272684e82c6bc-e262197f|Syntax highlighting for code blocks]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -96,7 +98,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

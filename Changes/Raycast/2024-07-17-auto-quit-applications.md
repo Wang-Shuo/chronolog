@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 4501f3b66325c76d56d14a302cc021e3791bc3ea150db37883308351091b578e
+machine_hash: 47a3d1fd5e4e56812e0d4d53e23d875d28cf1c9bd16b01ab6bf7faf2499255e5
 product: raycast
 product_name: Raycast
 record:
@@ -72,6 +72,8 @@ type: change
 # Auto Quit Applications
 
 **Raycast** · 2024-07-17 · [[Themes/apps-integrations|Apps and Integrations]] · Launch · [Official source](https://www.raycast.com/changelog/macos-v1/1-79-0) · from [[Releases/Raycast/raycast-2024-07-17-macos-v1-1-79-0-84546c50|Raycast macos-v1 1.79.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -100,7 +102,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

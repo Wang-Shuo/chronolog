@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 4ba3520f0fa84eb8a9ca3121fcccc85ff6710bb146bc012105e0db0c0e4fb2df
+machine_hash: c416de7c85b9bf53410a651d4b9a64b0fff716839ea591c9369c750362dd850b
 product: openclaw
 product_name: OpenClaw
 record:
@@ -42,12 +42,12 @@ record:
   title: Malformed Microsoft Teams message HTML no longer causes the parsing stalls…
   type: change
 related_changes:
+- '[[Changes/Superwhisper/2026-10-26-switch-a-recording-between-the-original-and-ai-text-and-share-either-one|Switch
+  a recording between the original and AI text, and share either one]]'
 - '[[Changes/Windsurf/2026-10-26-ide-mode-now-offers-devin-cloud-whenever-your-account-has-cloud-access-the-same|IDE
   mode now offers Devin Cloud whenever your account has Cloud access, the same…]]'
 - '[[Changes/Krea/2026-10-27-share-nodes-projects-with-your-organization|Share Nodes
   projects with your organization]]'
-- '[[Changes/Microsoft 365 Copilot/2026-10-27-use-copilot-chat-after-a-call-in-queues-app-windows-mac-teams|Use
-  Copilot Chat after a call in Queues app Windows, Mac (Teams)]]'
 source_release: '[[Releases/OpenClaw/openclaw-2026-10-27-v2026-10-8-9d674f40|openclaw-2026-10-27-v2026-10-8-9d674f40]]'
 source_type: openclaw_changelog
 theme: collaboration
@@ -59,6 +59,8 @@ type: change
 # Malformed Microsoft Teams message HTML no longer causes the parsing stalls…
 
 **OpenClaw** · 2026-10-27 · [[Themes/collaboration|Collaboration]] · [Official source](https://docs.openclaw.ai/releases/2026.10.8) · from [[Releases/OpenClaw/openclaw-2026-10-27-v2026-10-8-9d674f40|v2026.10.8]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -89,14 +91,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Collaboration
 
-- Earlier: 2026-10-27 · Microsoft 365 Copilot · [[Changes/Microsoft 365 Copilot/2026-10-27-use-copilot-chat-after-a-call-in-queues-app-windows-mac-teams|Use Copilot Chat after a call in Queues app Windows, Mac (Teams)]]
+- Earlier: 2026-10-27 · Krea · [[Changes/Krea/2026-10-27-share-nodes-projects-with-your-organization|Share Nodes projects with your organization]]
 - Later: 2026-10-27 · OpenCode · [[Changes/OpenCode/2026-10-27-core-honor-shared-parallel-tool-call-and-service-tier-settings-for-groq|Core Honor shared parallel tool-call and service-tier settings for Groq]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
+- Earliest classified record in the tracked set (unreviewed): 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

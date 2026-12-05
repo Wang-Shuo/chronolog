@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 2811dfe6a096585a74664a6db494457fa1f93516a308adfd4975ec2c926f7cc1
+machine_hash: a8d543ae099bfa8141c42df6e0d158f8641576a74af1ae03a360f4e9e4fa7563
 product: elevenlabs
 product_name: ElevenLabs
 record:
@@ -60,6 +60,8 @@ type: change
 # 4 Voice and Audio changes in ElevenLabs updates — 2025-11-21
 
 **ElevenLabs** · 2025-11-21 · [[Themes/voice|Voice and Audio]] · Digest · [Official source](https://elevenlabs.io/docs/changelog/2025/11/21) · from [[Releases/ElevenLabs/elevenlabs-2025-11-21-2025-11-21-d3d6b6ca|ElevenLabs updates — 2025-11-21]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -79,7 +81,6 @@ Source: https://elevenlabs.io/docs/changelog/2025/11/21
 <!-- chronolog:begin region="context" -->
 ## Also in this release
 
-- [[Changes/ElevenLabs/2025-11-21-generate-single-use-token-https-elevenlabs-io-docs-api-reference-tokens-create|Generate single-use token((source link)]] · Context Window
 - [[Changes/ElevenLabs/2025-11-21-python-sdk|Python SDK]] · Model Support
 - [[Changes/ElevenLabs/2025-11-21-text-to-speech|Text to Speech]] · Voice and Audio
 - [[Changes/ElevenLabs/2025-11-21-voice-management|Voice Management]] · Voice and Audio
@@ -87,10 +88,10 @@ Source: https://elevenlabs.io/docs/changelog/2025/11/21
 - [[Changes/ElevenLabs/2025-11-21-elevencreative-studio|ElevenCreative Studio]] · Voice and Audio
 - [[Changes/ElevenLabs/2025-11-21-javascript-sdk|JavaScript SDK]] · Model Support
 - [[Changes/ElevenLabs/2025-11-21-packages|Packages]] · Apps and Integrations
-- [[Changes/ElevenLabs/2025-11-21-sdk-releases|SDK Releases]] · Apps and Integrations
 - [[Changes/ElevenLabs/2025-11-21-agents-platform-bffd62|Agents Platform]] · Agent Mode
 - [[Changes/ElevenLabs/2025-11-21-get-user-subscription-https-elevenlabs-io-docs-api-reference-user-subscription-g|Get user subscription((source link)]] · Pricing Model
 - [[Changes/ElevenLabs/2025-11-21-speech-to-text|Speech to Text]] · Voice and Audio
+- [[Changes/ElevenLabs/2025-11-21-generate-single-use-token-https-elevenlabs-io-docs-api-reference-tokens-create|Generate single-use token((source link)]] · Other changes
 - [[Changes/ElevenLabs/2025-11-21-5-other-changes-in-elevenlabs-updates-2025-11-21|5 other changes in ElevenLabs updates — 2025-11-21]] · Other changes
 <!-- chronolog:end -->
 
@@ -104,7 +105,7 @@ Source: https://elevenlabs.io/docs/changelog/2025/11/21
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: e38f7548cb0f78909171c275b21efdbcf330daa1372da2352432baac25e2be44
+machine_hash: 53f6eb092a29e43dd0bc9a1be918dcf231ff89f1799ae2a46f80013c5d86b0d7
 product: notion
 product_name: Notion
 record:
@@ -83,6 +83,8 @@ type: change
 # Streamlined new design
 
 **Notion** · 2022-03-15 · [[Themes/collaboration|Collaboration]] · Launch · [Official source](https://www.notion.com/releases/2022-03-15) · from [[Releases/Notion/notion-2022-03-15-https-www-notion-com-releases-2022-03-15-19f1dccb|Notion 2.15, now with better databases]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -113,13 +115,13 @@ type: change
 ## Nearby in Collaboration
 
 - Earlier: 2022-02-23 · Descript · [[Changes/Descript/2022-02-23-improvements-bug-fixes|Improvements & bug fixes]]
-- Later: 2022-05-04 · Raycast · [[Changes/Raycast/2022-05-04-raycast-for-teams-beta|Raycast for Teams (Beta)]]
+- Later: 2022-05-18 · Raycast · [[Changes/Raycast/2022-05-18-team-store-added-remove-from-store-action-for-deleting-published-extensions-from|Team Store: Added “Remove from Store” action for deleting published extensions…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
+- Earliest classified record in the tracked set (unreviewed): 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

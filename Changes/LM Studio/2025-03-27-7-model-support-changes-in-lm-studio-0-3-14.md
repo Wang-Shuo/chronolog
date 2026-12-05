@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 05fe1629e44b4f7fa129ef7210bd83b5ad410ae8466d169a62c6628612a64331
+machine_hash: d878bedd3df00416e5f6b9abb125b0b78f337ff704bb2898c34e778680ea6c66
 product: lm-studio
 product_name: LM Studio
 record:
@@ -70,6 +70,8 @@ type: change
 # 7 Model Support changes in LM Studio 0.3.14
 
 **LM Studio** · 2025-03-27 · [[Themes/model-support|Model Support]] · Digest · [Official source](https://lmstudio.ai/changelog/lmstudio/lmstudio-v0.3.14) · from [[Releases/LM Studio/lm-studio-2025-03-27-0-3-14-0a111a2d|LM Studio 0.3.14]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -97,7 +99,7 @@ Source: https://lmstudio.ai/changelog/lmstudio/lmstudio-v0.3.14
 
 - [[Changes/LM Studio/2025-03-27-3-apps-and-integrations-changes-in-lm-studio-0-3-14|3 Apps and Integrations changes in LM Studio 0.3.14]] · Apps and Integrations
 - [[Changes/LM Studio/2025-03-27-2-context-window-changes-in-lm-studio-0-3-14|2 Context Window changes in LM Studio 0.3.14]] · Context Window
-- [[Changes/LM Studio/2025-03-27-2-memory-and-personalization-changes-in-lm-studio-0-3-14|2 Memory and Personalization changes in LM Studio 0.3.14]] · Memory and Personalization
+- [[Changes/LM Studio/2025-03-27-2-memory-and-personalization-changes-in-lm-studio-0-3-14|2 Reliability and Performance changes in LM Studio 0.3.14]] · Reliability and Performance
 - [[Changes/LM Studio/2025-03-27-new-gpu-controls|New: GPU Controls 🎛️]] · Other changes
 - [[Changes/LM Studio/2025-03-27-new-advanced-gpu-controls|New: Advanced GPU Controls 🎛️]] · Other changes
 - [[Changes/LM Studio/2025-03-27-12-other-changes-in-lm-studio-0-3-14|12 other changes in LM Studio 0.3.14]] · Other changes
@@ -113,7 +115,7 @@ Source: https://lmstudio.ai/changelog/lmstudio/lmstudio-v0.3.14
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

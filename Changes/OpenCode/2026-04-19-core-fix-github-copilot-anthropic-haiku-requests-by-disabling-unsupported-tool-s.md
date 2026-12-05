@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: c408426499f23faaa11d12e258621dc34d21d5a765c7b0a902c84c7c9d199e9c
+machine_hash: 69e57272b6ef805711c94ae95f866a36cfa22df6f5648b17ae5f528317d448ae
 product: opencode
 product_name: OpenCode
 record:
@@ -62,6 +62,8 @@ type: change
 # Core Fix GitHub Copilot Anthropic Haiku requests by disabling unsupported tool streaming
 
 **OpenCode** · 2026-04-19 · [[Themes/editor-experience|Editor Experience]] · [Official source](https://opencode.ai/changelog/v1.14.18) · from [[Releases/OpenCode/opencode-2026-04-19-v1-14-18-ba7bad5b|v1.14.18 + 1]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -90,7 +92,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

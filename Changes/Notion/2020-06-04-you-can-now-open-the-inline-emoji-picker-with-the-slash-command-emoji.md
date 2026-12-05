@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: c4739b3ec5f2358add8fdbde449c65e3f94fd9f944c29e30812ef734e908ed3b
+machine_hash: 1726ec138de58aa870409820b26c224779e803a5e48772baf0d3c5610db1b8ad
 product: notion
 product_name: Notion
 record:
@@ -58,6 +58,8 @@ type: change
 # Open the inline emoji picker with the slash command /emoji
 
 **Notion** · 2020-06-04 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://www.notion.com/releases/2020-06-04) · from [[Releases/Notion/notion-2020-06-04-https-www-notion-com-releases-2020-06-04-25932080|June 4, 2020]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -82,7 +84,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

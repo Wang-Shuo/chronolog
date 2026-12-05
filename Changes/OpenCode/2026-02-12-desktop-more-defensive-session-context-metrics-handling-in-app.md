@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 8b3e8a97fdc9a27f8b9509ba23f0af76e098fc63eb490cc2ec212016db60c153
+machine_hash: 99af9f38a5b574bdbd890601c229be3b7e8ee58ec88531a0f34dbdd2536f0e77
 product: opencode
 product_name: OpenCode
 record:
@@ -58,6 +58,8 @@ type: change
 # Desktop More defensive session context metrics handling in app
 
 **OpenCode** · 2026-02-12 · [[Themes/context-window|Context Window]] · [Official source](https://opencode.ai/changelog/v1.1.62) · from [[Releases/OpenCode/opencode-2026-02-12-v1-1-62-15f1d95c|v1.1.62]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -83,7 +85,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

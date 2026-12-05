@@ -3,7 +3,7 @@ changes_count: 6
 date: '2026-03-25'
 description: 'Google Antigravity release IDE v1.21.6 — Linux Sandboxing and MCP Improvements
   on 2026-03-25: 6 tracked changes across Account and Access, Agent Mode, Apps and…'
-machine_hash: 947e8f9fd02cd569f35ab6feb571e64b55071233f9eb6bc3f1f2706c6b67c73e
+machine_hash: ff7d8b0f57406ac6865dbd1a17c5867040281bb692d570e4fae0235d8d87f859
 product: google-antigravity
 product_name: Google Antigravity
 record:
@@ -44,7 +44,7 @@ Tracked 6 cards from 10 candidate lines.
 
 ## Change Cards
 <!-- chronolog:begin region="cards" -->
-- [[Changes/Google Antigravity/2026-03-25-added-support-for-reading-rules-from-agents-md-in-addition-to-gemini-md|Added support for reading rules from AGENTS.md in addition to GEMINI.md]] · Model Support
+- [[Changes/Google Antigravity/2026-03-25-added-support-for-reading-rules-from-agents-md-in-addition-to-gemini-md|Added support for reading rules from AGENTS.md in addition to GEMINI.md]] · Projects and Workspaces
 - [[Changes/Google Antigravity/2026-03-25-various-layout-and-ux-improvements-in-the-agent-manager|Various layout and UX improvements in the agent manager]] · Agent Mode
 - [[Changes/Google Antigravity/2026-03-25-improved-mcp-authentication|Improved MCP authentication]] · Account and Access
 - [[Changes/Google Antigravity/2026-03-25-improved-sidebar-design|Improved sidebar design]] · Interface Experience

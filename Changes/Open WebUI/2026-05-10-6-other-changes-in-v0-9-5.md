@@ -8,7 +8,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 22e2e4d868063b849e24812e9755890e2e344ad0838d5357a1e06379c9e4360b
+machine_hash: 2a810c0e2d214402d6f7373a285171b7ba5e17e67f921693ef4233eb5472f9e8
 product: open-webui
 product_name: Open WebUI
 record:
@@ -98,8 +98,8 @@ Source: https://github.com/open-webui/open-webui/releases/tag/v0.9.5
 - [[Changes/Open WebUI/2026-05-10-6-safety-and-privacy-changes-in-v0-9-5|6 Safety and Privacy changes in v0.9.5]] · Safety and Privacy
 - [[Changes/Open WebUI/2026-05-10-2-interface-experience-changes-in-v0-9-5|2 Interface Experience changes in v0.9.5]] · Interface Experience
 - [[Changes/Open WebUI/2026-05-10-file-ownership-in-folder-and-knowledge-attachments-attaching-files-to-folders-or|🔐 File ownership in folder and knowledge attachments. Attaching files to folders…]] · Context Window
-- [[Changes/Open WebUI/2026-05-10-3-model-support-changes-in-v0-9-5|3 Model Support changes in v0.9.5]] · Model Support
 - [[Changes/Open WebUI/2026-05-10-redirect-based-ssrf-protection-all-outbound-http-requests-now-block-3xx-redirect|🛡️ Redirect-based SSRF protection. All outbound HTTP requests now block 3xx…]] · Account and Access
+- [[Changes/Open WebUI/2026-05-10-3-model-support-changes-in-v0-9-5|3 other changes in v0.9.5]] · Other changes
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->

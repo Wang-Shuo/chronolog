@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 82d2374eab730007838d1557f5763b244488d8600514d5d1af2af219f6332090
+machine_hash: ec286dee2428d58ac13b77c6411bce1b0e6427a11863e82493df7594f1a4eab9
 product: openclaw
 product_name: OpenClaw
 record:
@@ -145,7 +145,8 @@ record:
   title: 20 Interface Experience changes in v2026.10.1
   type: change
 related_changes:
-- '[[Changes/Devin/2026-10-09-secrets-sheets|Secrets sheets]]'
+- '[[Changes/Raycast/2026-10-09-root-search-localized-application-names-should-now-correctly-be-searchable|Root
+  Search : Localized application names should now correctly be searchable]]'
 - '[[Changes/Raycast/2026-10-09-4-interface-experience-changes-in-raycast-macos-2-7|4
   Interface Experience changes in Raycast macos 2.7]]'
 - '[[Changes/Open WebUI/2026-10-10-18-interface-experience-changes-in-v0-12-0|18 Interface
@@ -161,6 +162,8 @@ type: change
 # 20 Interface Experience changes in v2026.10.1
 
 **OpenClaw** · 2026-10-10 · [[Themes/interface-experience|Interface Experience]] · Digest · [Official source](https://docs.openclaw.ai/releases/2026.10.1) · from [[Releases/OpenClaw/openclaw-2026-10-10-v2026-10-1-d64e4e93|v2026.10.1]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -247,7 +250,7 @@ Source: https://docs.openclaw.ai/releases/2026.10.1
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 1194e6996f10ebb61b6e0da60e93d33470e1a8ad29a408a7a16d2498b23ce933
+machine_hash: 1e015b9720adf6972aace145e70c07eb00049d5fb69c51df76a9113b054e2619
 product: cline
 product_name: Cline
 record:
@@ -60,6 +60,8 @@ type: change
 # Feat: Improved git branch analysis workflow
 
 **Cline** · 2025-08-16 · [[Themes/developer-workflow|Developer Workflow]] · [Official source](https://github.com/cline/cline/releases/tag/v3.25.3) · from [[Releases/Cline/cline-2025-08-16-v3-25-3-github-240406878-320ae97e|v3.25.3]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,7 +89,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
+- Earliest classified record in the tracked set (unreviewed): 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

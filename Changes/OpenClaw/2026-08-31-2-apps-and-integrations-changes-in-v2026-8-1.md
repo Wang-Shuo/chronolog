@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 5db923c30be9004b6be69dc266be46d9a8070a42ea547023b30f366dc53e3ebb
+machine_hash: f2d41e820d1776b40aeba3c0ab92235b3408e187d297cf15bd4c8d8145007174
 product: openclaw
 product_name: OpenClaw
 record:
@@ -45,8 +45,8 @@ record:
   title: 2 Apps and Integrations changes in v2026.8.1
   type: change
 related_changes:
-- '[[Changes/ElevenLabs/2026-08-31-sdk-releases|SDK releases]]'
 - '[[Changes/ElevenLabs/2026-08-31-javascript-sdk|JavaScript SDK]]'
+- '[[Changes/ElevenLabs/2026-08-31-android-sdk|Android SDK]]'
 - '[[Changes/Lovable/2026-08-31-create-a-connector-for-any-api|Create a connector
   for any API]]'
 source_release: '[[Releases/OpenClaw/openclaw-2026-08-31-v2026-8-1-8b97785d|openclaw-2026-08-31-v2026-8-1-8b97785d]]'
@@ -60,6 +60,8 @@ type: change
 # 2 Apps and Integrations changes in v2026.8.1
 
 **OpenClaw** · 2026-08-31 · [[Themes/apps-integrations|Apps and Integrations]] · Digest · [Official source](https://docs.openclaw.ai/releases/2026.8.1) · from [[Releases/OpenClaw/openclaw-2026-08-31-v2026-8-1-8b97785d|v2026.8.1]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -96,7 +98,7 @@ Source: https://docs.openclaw.ai/releases/2026.8.1
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

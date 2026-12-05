@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 3cd458f924d17a2cbf7e974e9320260a81d83c329e259d1c1574170c69cf19cc
+machine_hash: 6bd5af055d20a14ef7c5fa5a695ed4699d0f3e736b90fdf8d9f1a5eb81d631a4
 product: cursor
 product_name: Cursor
 record:
@@ -63,6 +63,8 @@ type: change
 # Copilot++ UX: Suggestion previews now have syntax highlighting, which we find makes…
 
 **Cursor** · 2024-04-12 · [[Themes/editor-experience|Editor Experience]] · [Official source](https://cursor.com/changelog/0-32-x) · from [[Releases/Cursor/cursor-2024-04-12-0-32-x-https-cursor-com-changelog-0-32-x-ce3690fc|Improved Copilot++ UX, New GPT-4 Model]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -89,7 +91,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 48a17aa2c483453cc1e0b524294e856652b1bebc32ac0e61b4d799d3198f4775
+machine_hash: 9c520f86109a016baa0836b932335473cfb24e27875581f323339916f5fba212
 product: raycast
 product_name: Raycast
 record:
@@ -61,6 +61,8 @@ type: change
 # AI Chat : Edit and resend earlier messages, or delete a message and the conversation…
 
 **Raycast** · 2026-10-29 · [[Themes/editor-experience|Editor Experience]] · [Official source](https://www.raycast.com/changelog/ios/1-5-0) · from [[Releases/Raycast/raycast-2026-10-29-ios-1-5-0-079ff10a|Raycast ios 1.5.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -88,7 +90,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

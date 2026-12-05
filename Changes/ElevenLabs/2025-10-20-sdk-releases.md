@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 9f6751a4437a9a7b39a29b864a841d2fdb0cb5b70d814f5b3bd65add839433db
+machine_hash: b626d93e79782ebe5b5b659b3e0c5745a315ef832b1e813b0a0b7f2694e56109
 product: elevenlabs
 product_name: ElevenLabs
 record:
@@ -48,6 +48,7 @@ related_changes:
   GitHub MCP server in prompt mode]]'
 source_release: '[[Releases/ElevenLabs/elevenlabs-2025-10-20-2025-10-20-1507f269|elevenlabs-2025-10-20-2025-10-20-1507f269]]'
 source_type: elevenlabs_changelog
+superseded: true
 theme: apps-integrations
 title: SDK Releases
 type: change

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 108754b85145341fd49ec210bd2c189ad03c287b52af6bedf05cc008b9a25fbd
+machine_hash: 0c8ca04dc77dfa49c9ec32925f0b1c11e9feb43ec6129ac5b92a4f575ab844c5
 product: cursor
 product_name: Cursor
 record:
@@ -63,6 +63,8 @@ type: change
 # More robust SSH support
 
 **Cursor** · 2023-08-20 · [[Themes/reliability-performance|Reliability and Performance]] · [Official source](https://cursor.com/changelog/0-7-16-nightly) · from [[Releases/Cursor/cursor-2023-08-20-0-7-16-nightly-https-cursor-com-changelog-0-7-16-nightly-44582b7b|More robust SSH support]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -85,7 +87,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

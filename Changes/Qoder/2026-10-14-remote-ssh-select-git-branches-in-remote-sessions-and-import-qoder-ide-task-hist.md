@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: dface4657f667c89ae2ca2aec429eb48c8b08e4fb5bbe76a152bc7e88c937ba9
+machine_hash: 6cd9c0bfd1db09e36c9dcfc653629ee104d50e7eed862656f9949c2b791418a6
 product: qoder
 product_name: Qoder
 record:
@@ -81,6 +81,8 @@ type: change
 # **Remote SSH**: Select Git branches in remote sessions and import Qoder IDE task…
 
 **Qoder** · 2026-10-14 · [[Themes/memory|Memory and Personalization]] · [Official source](https://changelog.qoder.com/app#0.4.7) · from [[Releases/Qoder/qoder-2026-10-14-0-4-7-c98dae8c|Qoder 0.4.7]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -93,8 +95,8 @@ type: change
 ## Also in this release
 
 - [[Changes/Qoder/2026-10-14-3-apps-and-integrations-changes-in-qoder-0-4-7|3 Apps and Integrations changes in Qoder 0.4.7]] · Apps and Integrations
-- [[Changes/Qoder/2026-10-14-interactive-visualizations-agent-responses-in-local-tasks-can-now-display-intera|Interactive visualizations: Agent responses in local tasks can now display…]] · Agent Mode
-- [[Changes/Qoder/2026-10-14-locked-use-beta-on-macos-14-4-or-later-enable-locked-use-in-settings-computer-us|Locked use (Beta)]] · Enterprise and Administration
+- [[Changes/Qoder/2026-10-14-interactive-visualizations-agent-responses-in-local-tasks-can-now-display-intera|Interactive visualizations: Agent responses in local tasks can now display…]] · Artifact Creation
+- [[Changes/Qoder/2026-10-14-locked-use-beta-on-macos-14-4-or-later-enable-locked-use-in-settings-computer-us|Locked use (Beta)]] · Agent Mode
 - [[Changes/Qoder/2026-10-14-collaboration-through-conversation-accounts-with-collaboration-access-can-query|Collaboration through conversation]] · Collaboration
 - [[Changes/Qoder/2026-10-14-agent-teams-now-available-in-the-personal-edition-create-your-own-agent-team-wit|Agent Teams: Now available in the personal edition]] · Agent Mode
 - [[Changes/Qoder/2026-10-14-skill-evolution-suggestions-improved-readability-in-the-suggestions-popover-with|Skill evolution suggestions]] · Other changes
@@ -110,7 +112,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-20 · ChatGPT · [[Changes/ChatGPT/2023-07-20-we-re-starting-to-roll-out-custom-instructions-giving-you-more-control-over-chat-37833c|Custom instructions are rolling out in beta]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-20 · ChatGPT · [[Changes/ChatGPT/2023-07-20-we-re-starting-to-roll-out-custom-instructions-giving-you-more-control-over-chat-37833c|Custom instructions are rolling out in beta]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 044cbfcb4a8830a38781c8a2656f26e80f41afa4eaa2c71df26cace919e3340c
+machine_hash: 855aa5a416d30b6023032ec145b69b050361c42c2856efc8dab2c2ecca246465
 product: runway
 product_name: Runway
 record:
@@ -75,6 +75,8 @@ type: change
 # Capacity Fallbacks in Model Router
 
 **Runway** · 2026-07-30 · [[Themes/reliability-performance|Reliability and Performance]] · [Official source](https://runway.com/changelog) · from [[Releases/Runway/runway-2026-07-30-2026-07-30-capacity-fallbacks-in-model-router-e9953425|Capacity Fallbacks in Model Router]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -97,7 +99,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

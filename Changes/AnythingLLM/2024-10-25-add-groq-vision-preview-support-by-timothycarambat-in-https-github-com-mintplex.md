@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: da40f0d68fd2e7f844bbff456e277f28767b85471c486910a54d7ef792267bc7
+machine_hash: f951209eb60aabae20e8ad8fc012d7401dd738132180acf3dfacccd527a350bf
 product: anythingllm
 product_name: AnythingLLM
 record:
@@ -60,6 +60,8 @@ type: change
 # Add Groq vision preview support
 
 **AnythingLLM** · 2024-10-25 · [[Themes/multimodal|Multimodal Input]] · [Official source](https://github.com/Mintplex-Labs/anything-llm/releases/tag/v1.2.4) · from [[Releases/AnythingLLM/anythingllm-2024-10-25-v1-2-4-github-181834184-b555cfa2|AnythingLLM Docker v1.2.4]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -88,7 +90,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -1,0 +1,11 @@
+{
+  "frozen_at": "2026-11-10T21:06:06.457167+00:00",
+  "purpose": "exact implementation comparison; no label quality scoring",
+  "runner_sha256": "3ce9de9f9b5b026ce5f77abb8e4e866fb652ee51dc061ac61fd5b656f9e5bb9a",
+  "engine_sha256": "1e885675ce827e04d97408ab5e3e366733c74e395351a5edec56690405050ff7",
+  "input_manifest_sha256": "5ddd019bf1f2cce088a6dc63edd44c664bafd5865865475c4b9596edf7947f6b",
+  "comparison": "six identical old runtime-probe inputs; unchanged 9B 4bit model; native BF16, 32-token chunks, exact 31 class logits required; full-model caches versus independently cloned per-layer prefix cache",
+  "peak_layerwise_gpu_gib": 3,
+  "expansion": "Only all six exact logits and labels permit an original27B resource probe. No new independent cases.",
+  "implementation_correction": "Newly constructed decoder layers must call eval(), matching mlx-lm load_model. Previous default training mode selected the non-inference gated-delta implementation. Six labels were equal but scores differed up to 0.375, so v1 exact check failed; no quality labels were read."
+}

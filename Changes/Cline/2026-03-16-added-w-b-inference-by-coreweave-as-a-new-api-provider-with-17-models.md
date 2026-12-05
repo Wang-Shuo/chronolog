@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: e6389c408a3a153c4bfb3bcde516180f0e7e4d1d7fd641a479b2b2c838ab3729
+machine_hash: 931e7e6ac7b2217b503f676165e9a07f22d6d32bc16287be9a844180be77f298
 product: cline
 product_name: Cline
 record:
@@ -60,6 +60,8 @@ type: change
 # Added W&B Inference by CoreWeave as a new API provider with 17 models
 
 **Cline** · 2026-03-16 · [[Themes/model-support|Model Support]] · [Official source](https://github.com/cline/cline/releases/tag/v3.73.0) · from [[Releases/Cline/cline-2026-03-16-v3-73-0-github-297671814-8825c55f|v3.73.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -84,7 +86,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

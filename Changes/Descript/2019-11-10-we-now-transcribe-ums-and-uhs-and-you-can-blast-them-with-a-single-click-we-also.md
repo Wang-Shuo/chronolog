@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: c70c1ee349f95dff6e38a7f7dad07c6ad21f1e8e26ec648908c75faeeaa3c6d8
+machine_hash: 503bb872da8c5a52ae27c84658756f5525082954374cbda47a4b18f5028e65b4
 product: descript
 product_name: Descript
 record:
@@ -62,6 +62,8 @@ type: change
 # Filler word detection and removal
 
 **Descript** · 2019-11-10 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://feedback.descript.com/changelog/filler-word-detection-and-removal) · from [[Releases/Descript/descript-2019-11-10-5dc1cf46f0bcbb641fa96a97-1c6a9576|Filler word detection and removal ]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -84,7 +86,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

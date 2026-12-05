@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 6872f2f27d66e2df4d37d49ea564d0abd4ae0b188bf945e5d6a1852822b5dbfa
+machine_hash: df578008f45a1ca739c83c1dea037aad2e9d0b671b65e88a616fe43541267a59
 product: openhands
 product_name: OpenHands
 record:
@@ -59,6 +59,8 @@ type: change
 # Introduced new Memory UI feature
 
 **OpenHands** · 2025-07-16 · [[Themes/memory|Memory and Personalization]] · [Official source](https://github.com/OpenHands/OpenHands/releases/tag/0.49.0) · from [[Releases/OpenHands/openhands-2025-07-16-0-49-0-github-232847111-e4746322|0.49.0 - 2025-07-16]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,7 +89,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-20 · ChatGPT · [[Changes/ChatGPT/2023-07-20-we-re-starting-to-roll-out-custom-instructions-giving-you-more-control-over-chat-37833c|Custom instructions are rolling out in beta]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-20 · ChatGPT · [[Changes/ChatGPT/2023-07-20-we-re-starting-to-roll-out-custom-instructions-giving-you-more-control-over-chat-37833c|Custom instructions are rolling out in beta]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

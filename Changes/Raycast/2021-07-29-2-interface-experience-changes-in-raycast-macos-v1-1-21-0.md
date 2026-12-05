@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 493d0f7be9b7c2c50fff16e4692a32ad9a0e78b458998f8d8c0152fe26accaa9
+machine_hash: 305e367f0edfacbe0304b7d88f1a2e3cba3b5731931382dea4e9eff10077acfa
 product: raycast
 product_name: Raycast
 record:
@@ -59,6 +59,8 @@ type: change
 # 2 Interface Experience changes in Raycast macos-v1 1.21.0
 
 **Raycast** · 2021-07-29 · [[Themes/interface-experience|Interface Experience]] · Digest · [Official source](https://www.raycast.com/changelog/macos-v1/1-21-0) · from [[Releases/Raycast/raycast-2021-07-29-macos-v1-1-21-0-244b3d16|Raycast macos-v1 1.21.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -76,7 +78,7 @@ Source: https://www.raycast.com/changelog/macos-v1/1-21-0
 
 - [[Changes/Raycast/2021-07-29-add-a-new-icon-for-the-dynamic-open-in-browser-command|Add a new icon for the dynamic Open in Browser command]] · Developer Workflow
 - [[Changes/Raycast/2021-07-29-2-search-and-browsing-changes-in-raycast-macos-v1-1-21-0|2 Search and Browsing changes in Raycast macos-v1 1.21.0]] · Search and Browsing
-- [[Changes/Raycast/2021-07-29-root-search-add-support-for-detecting-apps-or-preferences-via-symlinked-folders|Root Search : Add support for detecting apps or preferences via symlinked folders]] · Apps and Integrations
+- [[Changes/Raycast/2021-07-29-root-search-add-support-for-detecting-apps-or-preferences-via-symlinked-folders|Root Search : Add support for detecting apps or preferences via symlinked folders]] · Interface Experience
 - [[Changes/Raycast/2021-07-29-improve-cold-start-performance-enhance-in-app-updates|Improve cold start performance, enhance in-app updates]] · Reliability and Performance
 - [[Changes/Raycast/2021-07-29-4-other-changes-in-raycast-macos-v1-1-21-0|4 other changes in Raycast macos-v1 1.21.0]] · Other changes
 <!-- chronolog:end -->
@@ -91,7 +93,7 @@ Source: https://www.raycast.com/changelog/macos-v1/1-21-0
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

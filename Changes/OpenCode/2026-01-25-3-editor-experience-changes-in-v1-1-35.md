@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: fd0512a3f67802e5b95231b0e3dc8809e9b278e6c6f7164166752cb615ca4a0b
+machine_hash: 3d29ea091f05254baeb5d0aa6144df6c8632791b8c5b98142a2e065813d2c2a4
 product: opencode
 product_name: OpenCode
 record:
@@ -63,6 +63,8 @@ type: change
 # 3 Editor Experience changes in v1.1.35
 
 **OpenCode** · 2026-01-25 · [[Themes/editor-experience|Editor Experience]] · Digest · [Official source](https://opencode.ai/changelog/v1.1.35) · from [[Releases/OpenCode/opencode-2026-01-25-v1-1-35-267f5a19|v1.1.35]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -84,13 +86,13 @@ Source: https://opencode.ai/changelog/v1.1.35
 - [[Changes/OpenCode/2026-01-25-9-model-support-changes-in-v1-1-35|9 Model Support changes in v1.1.35]] · Model Support
 - [[Changes/OpenCode/2026-01-25-desktop-add-state-to-pause-existing-audio-for-demo-menus-and-add-support-for-aud|Desktop Add state to pause existing audio for demo menus and add support for audio…]] · Voice and Audio
 - [[Changes/OpenCode/2026-01-25-2-apps-and-integrations-changes-in-v1-1-35|2 Apps and Integrations changes in v1.1.35]] · Apps and Integrations
-- [[Changes/OpenCode/2026-01-25-3-context-window-changes-in-v1-1-35|3 Context Window changes in v1.1.35]] · Context Window
 - [[Changes/OpenCode/2026-01-25-2-safety-and-privacy-changes-in-v1-1-35|2 Safety and Privacy changes in v1.1.35]] · Safety and Privacy
-- [[Changes/OpenCode/2026-01-25-2-agent-mode-changes-in-v1-1-35|2 Agent Mode changes in v1.1.35]] · Agent Mode
 - [[Changes/OpenCode/2026-01-25-desktop-auto-open-oauth-links-for-codex-and-copilot|Desktop Auto-open OAuth links for Codex and Copilot]] · Account and Access
 - [[Changes/OpenCode/2026-01-25-66-mobile-and-desktop-changes-in-v1-1-35|66 Mobile and Desktop changes in v1.1.35]] · Mobile and Desktop
 - [[Changes/OpenCode/2026-01-25-3-reliability-and-performance-changes-in-v1-1-35|3 Reliability and Performance changes in v1.1.35]] · Reliability and Performance
+- [[Changes/OpenCode/2026-01-25-3-context-window-changes-in-v1-1-35|3 other changes in v1.1.35]] · Other changes
 - [[Changes/OpenCode/2026-01-25-4-other-changes-in-v1-1-35|4 other changes in v1.1.35]] · Other changes
+- [[Changes/OpenCode/2026-01-25-2-agent-mode-changes-in-v1-1-35|2 other changes in v1.1.35]] · Other changes
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
@@ -103,7 +105,7 @@ Source: https://opencode.ai/changelog/v1.1.35
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

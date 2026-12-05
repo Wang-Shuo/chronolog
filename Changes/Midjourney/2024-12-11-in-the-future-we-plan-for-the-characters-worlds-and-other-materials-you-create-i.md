@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 68455d535c25cad68aabb58c058a46cad86cf841492de0bf82839178c22010e5
+machine_hash: 1e9c1ca042a4c9c2bab50188fd147870e6ace0f266adbeefe6e51a238dd50700
 product: midjourney
 product_name: Midjourney
 record:
@@ -79,6 +79,8 @@ type: change
 # In the future, we plan for the characters, worlds, and other materials you create…
 
 **Midjourney** · 2024-12-11 · [[Themes/model-support|Model Support]] · [Official source](https://updates.midjourney.com/patchwork-research-preview/) · from [[Releases/Midjourney/midjourney-2024-12-11-https-updates-midjourney-com-patchwork-research-preview-f3078222|Patchwork Research Preview]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -108,7 +110,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

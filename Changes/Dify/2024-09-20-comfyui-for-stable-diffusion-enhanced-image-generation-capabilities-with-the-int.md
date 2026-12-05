@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: be596e9e7ba9e39b80c8a45891ca0b6b034d00663f35b206666a38da54fc68b9
+machine_hash: 71edbc9a44c1b7c89e1acf7c25c87d971e0f3f5c8ebbb0e120e74d466a6f7094
 product: dify
 product_name: Dify
 record:
@@ -71,6 +71,8 @@ type: change
 # **ComfyUI for Stable Diffusion**
 
 **Dify** · 2024-09-20 · [[Themes/image-generation|Image Generation]] · [Official source](https://github.com/langgenius/dify/releases/tag/0.8.3) · from [[Releases/Dify/dify-2024-09-20-0-8-3-github-176083684-f9381a70|v0.8.3]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -102,7 +104,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-06-26 · Descript · [[Changes/Descript/2023-06-26-text-to-image-generation|Text-to-image generation]]
+- Earliest classified record in the tracked set (unreviewed): 2023-06-26 · Descript · [[Changes/Descript/2023-06-26-text-to-image-generation|Text-to-image generation]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

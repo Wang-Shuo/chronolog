@@ -15,7 +15,7 @@ coverage:
 created: '2026-04-14'
 date: '2026-11-04'
 description: 'Krea: 47 archived releases and 116 tracked changes.'
-machine_hash: cd8a9086261f7f293bc6f2063a5d9a57c2f55fcfe2e11e71d4a5c6898e9e393e
+machine_hash: 0db0b07eb01e28fdb48ee184b2484f0b6dbcaecedcf535ccb469f7d814d2201f
 modified: '2026-11-04'
 product: krea
 product_name: Krea
@@ -25,18 +25,18 @@ tags:
 title: Krea
 top_themes:
 - model-support
-- apps-integrations
 - pricing-model
+- apps-integrations
 - agent-mode
 - video-generation
-- editor-experience
-- multimodal
-- interface-experience
-- reliability-performance
 - account-access
-- enterprise-admin
-- voice
 - collaboration
+- multimodal
+- voice
+- reliability-performance
+- editor-experience
+- interface-experience
+- enterprise-admin
 - image-generation
 - context-window
 - search-browsing
@@ -83,14 +83,14 @@ No reviewed eras assigned yet. The release archive below is chronological.
 
 ## Themes
 <!-- chronolog:begin region="themes" -->
-- [[Themes/model-support|Model Support]] · 20 cards · ████████████
-- [[Themes/apps-integrations|Apps and Integrations]] · 14 cards · ████████
-- [[Themes/agent-mode|Agent Mode]] · 13 cards · ████████
-- [[Themes/pricing-model|Pricing Model]] · 13 cards · ████████
-- [[Themes/video-generation|Video Generation]] · 6 cards · ████
-- [[Themes/editor-experience|Editor Experience]] · 5 cards · ███
-- [[Themes/multimodal|Multimodal Input]] · 5 cards · ███
-- [[Themes/account-access|Account and Access]] · 4 cards · ██
+- [[Themes/model-support|Model Support]] · 22 cards · ████████████
+- [[Themes/pricing-model|Pricing Model]] · 14 cards · ████████
+- [[Themes/agent-mode|Agent Mode]] · 13 cards · ███████
+- [[Themes/apps-integrations|Apps and Integrations]] · 13 cards · ███████
+- [[Themes/video-generation|Video Generation]] · 6 cards · ███
+- [[Themes/account-access|Account and Access]] · 5 cards · ███
+- [[Themes/collaboration|Collaboration]] · 4 cards · ██
+- [[Themes/editor-experience|Editor Experience]] · 4 cards · ██
 - Other changes · 6 cards
 <!-- chronolog:end -->
 
@@ -206,7 +206,7 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2026-10-24 · Voice and Audio: [[Changes/Krea/2026-10-24-audio-tool-and-voice-cloning-for-everyone|Audio tool and voice cloning for everyone]]
 - 2026-10-24 · Multimodal Input: [[Changes/Krea/2026-10-24-reuse-parameters-on-the-video-tool-no-longer-crashes|Reuse parameters on the Video tool no longer crashes]]
 - 2026-10-24 · Image Generation: [[Changes/Krea/2026-10-24-chatgpt-image-retired|ChatGPT Image retired]]
-- 2026-10-24 · Multimodal Input: [[Changes/Krea/2026-10-24-video-upscale-picks-up-where-you-left-off|Video upscale picks up where you left off]]
+- 2026-10-24 · Reliability and Performance: [[Changes/Krea/2026-10-24-video-upscale-picks-up-where-you-left-off|Video upscale picks up where you left off]]
 - 2026-10-24 · Pricing Model: [[Changes/Krea/2026-10-24-workspace-usage-by-member|Workspace usage by member]]
 - 2026-10-24 · Other changes: [[Changes/Krea/2026-10-24-nodes-projects-with-old-veo-3-nodes-open-correctly|Nodes projects with old Veo 3 nodes open correctly]]
 - 2026-10-23 · Editor Experience: [[Changes/Krea/2026-10-23-bounding-boxes-for-krea-3-edits-in-the-api|Bounding boxes for Krea 3 edits in the API]]
@@ -260,7 +260,7 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2026-09-07 · Multimodal Input: [[Changes/Krea/2026-09-07-realtime-director|Realtime Director]]
 - 2026-09-01 · Pricing Model: [[Changes/Krea/2026-09-01-minimax-h3-max-launch-pricing-ended|MiniMax H3 Max launch pricing ended]]
 - 2026-09-01 · Voice and Audio: [[Changes/Krea/2026-09-01-reference-to-video-for-minimax-h3-max|Reference-to-video for MiniMax H3 Max]]
-- 2026-09-01 · Apps and Integrations: [[Changes/Krea/2026-09-01-krea-plugin-for-chatgpt|Krea plugin for ChatGPT]]
+- 2026-09-01 · Account and Access: [[Changes/Krea/2026-09-01-krea-plugin-for-chatgpt|Krea plugin for ChatGPT]]
 - 2026-09-01 · Other changes: [[Changes/Krea/2026-09-01-the-hero-links-on-the-docs-home-page-and-the-api-introduction-https-www-krea-ai|The hero links on the docs home page and the API…]]
 - 2026-09-01 · Interface Experience: [[Changes/Krea/2026-09-01-open-docs-pages-in-chatgpt-claude-or-perplexity|Open docs pages in ChatGPT, Claude, or Perplexity]]
 - 2026-09-01 · Model Support: [[Changes/Krea/2026-09-01-reve-retired|Reve retired]]
@@ -275,17 +275,17 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2026-07-01 · Apps and Integrations: [[Changes/Krea/2026-07-01-media-url-inputs-are-consistent-across-the-api|Media URL inputs are consistent across the API]]
 - 2026-07-01 · Apps and Integrations: [[Changes/Krea/2026-07-01-upload-local-files-through-mcp-with-get-upload-url|Upload local files through MCP with get_upload_url]]
 - 2026-06-19 · Video Generation: [[Changes/Krea/2026-06-19-pass-reference-images-by-url-or-data-uri|Pass reference images by URL or data URI]]
-- 2026-06-19 · Enterprise and Administration: [[Changes/Krea/2026-06-19-organizations-in-private-beta-for-enterprise|Organizations in private beta for enterprise]]
+- 2026-06-19 · Pricing Model: [[Changes/Krea/2026-06-19-organizations-in-private-beta-for-enterprise|Organizations in private beta for enterprise]]
 - 2026-06-16 · Enterprise and Administration: [[Changes/Krea/2026-06-16-zero-data-retention-available-for-krea-enterprise-api|Zero Data Retention available for Krea enterprise API]]
 - 2026-06-13 · Account and Access: [[Changes/Krea/2026-06-13-oauth-sign-in-for-the-krea-mcp-server|OAuth sign-in for the Krea MCP server]]
 - 2026-06-13 · Pricing Model: [[Changes/Krea/2026-06-13-mcp-billing-now-follows-your-auth-method|MCP billing now follows your auth method]]
-- 2026-06-04 · Reliability and Performance: [[Changes/Krea/2026-06-04-introducing-krea-2-turbo|Introducing Krea 2 Turbo]]
-- 2026-06-03 · Interface Experience: [[Changes/Krea/2026-06-03-ideogram-v4-0-is-now-available-in-krea|Ideogram v4.0 is now available in Krea]]
+- 2026-06-04 · Model Support: [[Changes/Krea/2026-06-04-introducing-krea-2-turbo|Introducing Krea 2 Turbo]]
+- 2026-06-03 · Model Support: [[Changes/Krea/2026-06-03-ideogram-v4-0-is-now-available-in-krea|Ideogram v4.0 is now available in Krea]]
 - 2026-06-02 · Model Support: [[Changes/Krea/2026-06-02-krea-2-on-artificial-analysis|Krea 2 on Artificial Analysis]]
 - 2026-05-15 · Model Support: [[Changes/Krea/2026-05-15-k2-is-now-available-for-pro|K2 is now available for Pro]]
 - 2026-05-15 · Interface Experience: [[Changes/Krea/2026-05-15-style-refs-in-the-gallery-arrow-navigation|Style refs in the gallery + arrow navigation]]
 - 2026-05-14 · Search and Browsing: [[Changes/Krea/2026-05-14-a-new-gallery-feed|A new gallery feed]]
-- 2026-05-13 · Editor Experience: [[Changes/Krea/2026-05-13-recipients-can-generate-using-your-moodboard-but-not-edit-it|Recipients can generate using your moodboard, but not edit it]]
+- 2026-05-13 · Collaboration: [[Changes/Krea/2026-05-13-recipients-can-generate-using-your-moodboard-but-not-edit-it|Recipients can generate using your moodboard, but not edit it]]
 - 2026-05-13 · Collaboration: [[Changes/Krea/2026-05-13-moodboard-sharing|Moodboard Sharing]]
 - 2026-05-13 · Collaboration: [[Changes/Krea/2026-05-13-a-link-sharing-toggle-lets-you-enable-disable-access-at-any-time-shows-the-date|A Link sharing toggle lets you enable/disable access at any time (shows the date shared)]]
 - 2026-05-13 · Other changes: [[Changes/Krea/2026-05-13-2-other-changes-in-moodboard-sharing|2 other changes in Moodboard Sharing]]

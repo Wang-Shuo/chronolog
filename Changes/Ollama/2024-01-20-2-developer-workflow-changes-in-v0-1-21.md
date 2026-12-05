@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 579523dde6e04b7c182dc756228a8d70944b2fa090a262560d62671f04aecfd3
+machine_hash: ee5cc8f2893ee6bc96582a29b53f72269faf1f4cce984a988197314e9da34c69
 product: ollama
 product_name: Ollama
 record:
@@ -59,6 +59,8 @@ type: change
 # 2 Developer Workflow changes in v0.1.21
 
 **Ollama** · 2024-01-20 · [[Themes/developer-workflow|Developer Workflow]] · Digest · [Official source](https://github.com/ollama/ollama/releases/tag/v0.1.21) · from [[Releases/Ollama/ollama-2024-01-20-v0-1-21-github-137801319-d665d0af|v0.1.21]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -83,13 +85,13 @@ Source: https://github.com/ollama/ollama/releases/tag/v0.1.21
 ## Nearby in Developer Workflow
 
 - Earlier: 2024-01-15 · Cursor · [[Changes/Cursor/2024-01-15-working-wsl-codebase-search|Working WSL codebase search]]
-- Later: 2024-01-24 · Raycast · [[Changes/Raycast/2024-01-24-another-new-action-this-time-to-disable-commands-from-the-root-search-search-for|Another new action, this time to disable commands from the root search]]
+- Later: 2024-02-01 · Dify · [[Changes/Dify/2024-02-01-2-developer-workflow-changes-in-0-5-3|2 Developer Workflow changes in 0.5.3]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
+- Earliest classified record in the tracked set (unreviewed): 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

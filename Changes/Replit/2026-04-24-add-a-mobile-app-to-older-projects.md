@@ -1,24 +1,23 @@
 ---
 card_id: replit-2026-04-24-a4c06a
 date: '2026-04-24'
-description: 'Replit · 2026-04-24 · Mobile and Desktop: Projects created before Agent
-  4 launched can now be updated to support multiple artifacts — which means you can
-  add a…'
+description: 'Replit · 2026-04-24 · Agent Mode: Projects created before Agent 4 launched
+  can now be updated to support multiple artifacts — which means you can add a mobile…'
 diffusion:
-  first_in_tracked: '[[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command
-    + R to insert a speaker label (ctrl + R on Windows)]]'
+  first_in_tracked: '[[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents,
+    new docs]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 2721
+  lag_days: 1023
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
-  theme: mobile-desktop
+  theme: agent-mode
   tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: launch
-machine_hash: 72aa0f1eb7b4a9a65854c9808c2ddeafbad2646051b595c06ac821dcc8b13962
+machine_hash: c8ee01ee4eef613a34d7f70a37b81207734c6373c5b675dda7de2ae9e55ca823
 product: replit
 product_name: Replit
 record:
@@ -48,18 +47,20 @@ record:
   slug: add-a-mobile-app-to-older-projects
   source_release: replit-2026-04-24-2026-04-24-4062672c
   source_type: replit_changelog
-  theme: mobile-desktop
+  theme: agent-mode
+  theme_resolution: semantic-boundary-review-v1
   title: Add a mobile app to older projects
   type: change
 related_changes:
-- '[[Changes/OpenCode/2026-04-23-3-mobile-and-desktop-changes-in-v1-14-22-1|3 Mobile
-  and Desktop changes in v1.14.22 + 1]]'
-- '[[Changes/Codex CLI/2026-04-24-19167-ci-add-macos-keychain-entitlements-euroelessar|♯19167
-  ci: add macOS keychain entitlements @euroelessar]]'
-- '[[Changes/Lovable/2026-04-24-lovable-desktop-app|Lovable desktop app]]'
+- '[[Changes/Cursor/2026-04-24-multitask-in-agents-window-9bc7ed|Multitask in Agents
+  Window]]'
+- '[[Changes/GitHub Copilot CLI/2026-04-24-custom-agents-skills-and-commands-from-claude-are-no-longer-loaded-by-the-copilo|Custom
+  agents, skills, and commands from ~/.claude/ are no longer loaded…]]'
+- '[[Changes/Replit/2026-04-24-cve-auto-protect-patches-critical-vulnerabilities-automatically|CVE
+  Auto-Protect patches critical vulnerabilities automatically]]'
 source_release: '[[Releases/Replit/replit-2026-04-24-2026-04-24-4062672c|replit-2026-04-24-2026-04-24-4062672c]]'
 source_type: replit_changelog
-theme: mobile-desktop
+theme: agent-mode
 title: Add a mobile app to older projects
 type: change
 ---
@@ -67,7 +68,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # Add a mobile app to older projects
 
-**Replit** · 2026-04-24 · [[Themes/mobile-desktop|Mobile and Desktop]] · Launch · [Official source](https://docs.replit.com/updates/2026/04/24/changelog) · from [[Releases/Replit/replit-2026-04-24-2026-04-24-4062672c|Replit updates — 2026-04-24]]
+**Replit** · 2026-04-24 · [[Themes/agent-mode|Agent Mode]] · Launch · [Official source](https://docs.replit.com/updates/2026/04/24/changelog) · from [[Releases/Replit/replit-2026-04-24-2026-04-24-4062672c|Replit updates — 2026-04-24]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -80,24 +83,23 @@ type: change
 ## Also in this release
 
 - [[Changes/Replit/2026-04-24-integrations|Integrations]] · Apps and Integrations
-- [[Changes/Replit/2026-04-24-agent|Agent]] · Agent Mode
 - [[Changes/Replit/2026-04-24-cve-auto-protect-patches-critical-vulnerabilities-automatically|CVE Auto-Protect patches critical vulnerabilities automatically]] · Agent Mode
 - [[Changes/Replit/2026-04-24-plaid-connector-is-live|Plaid connector is live]] · Apps and Integrations
 - [[Changes/Replit/2026-04-24-security-agent-reviews-your-whole-codebase|Security Agent reviews your whole codebase]] · Model Support
-- [[Changes/Replit/2026-04-24-preview-on-an-ios-simulator-or-android-emulator|Preview on an iOS Simulator or Android Emulator]] · Mobile and Desktop
+- [[Changes/Replit/2026-04-24-preview-on-an-ios-simulator-or-android-emulator|Preview on an iOS Simulator or Android Emulator]] · Agent Mode
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Mobile and Desktop
+## Nearby in Agent Mode
 
-- Earlier: 2026-04-24 · Lovable · [[Changes/Lovable/2026-04-24-lovable-desktop-app|Lovable desktop app]]
-- Later: 2026-04-24 · Wispr Flow · [[Changes/Wispr Flow/2026-04-24-less-bubble-more-screen-android|Less bubble, more screen (Android)]]
+- Earlier: 2026-04-24 · GitHub Copilot CLI · [[Changes/GitHub Copilot CLI/2026-04-24-custom-agents-skills-and-commands-from-claude-are-no-longer-loaded-by-the-copilo|Custom agents, skills, and commands from ~/.claude/ are no longer loaded…]]
+- Later: 2026-04-24 · Superwhisper · [[Changes/Superwhisper/2026-04-24-integrated-claude-code-and-open-code-agents-for-enhanced-ai-assistance|Integrated Claude Code and Open Code agents for enhanced AI assistance]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

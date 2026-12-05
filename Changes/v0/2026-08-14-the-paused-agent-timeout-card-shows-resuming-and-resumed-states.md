@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: change
-machine_hash: 69cb83c4c56567ecca9a0875b6a5398960b4fc62c1ce5da480048c9349e5fcc2
+machine_hash: df17f3b3fb8a43c15877d397ce121cbd7ef273ca97b280c8d40c0c4d82935134
 product: v0
 product_name: v0
 record:
@@ -44,10 +44,10 @@ record:
   title: The paused-agent timeout card shows Resuming and Resumed states
   type: change
 related_changes:
+- '[[Changes/Claude Code/2026-08-14-improved-claude-self-hosted-runner-session-start-time-the-session-branch-is-now|Improved
+  claude self-hosted-runner session start time]]'
 - '[[Changes/Ollama/2026-08-14-2-agent-mode-changes-in-v0-32-11|2 Agent Mode changes
   in v0.32.11]]'
-- '[[Changes/Ollama/2026-08-14-this-release-adds-the-support-of-qwen-3-8-27b-https-ollama-com-library-qwen3-8-q|Ollama
-  adds the support of Qwen 3.8 27B((source link)]]'
 - '[[Changes/Replit/2026-08-14-ask-for-inline-charts|Ask for inline charts]]'
 source_release: '[[Releases/v0/v0-2026-08-14-2026-08-14-e5550355|v0-2026-08-14-2026-08-14-e5550355]]'
 source_type: v0_changelog
@@ -60,6 +60,8 @@ type: change
 # The paused-agent timeout card shows Resuming and Resumed states
 
 **v0** · 2026-08-14 · [[Themes/agent-mode|Agent Mode]] · [Official source](https://v0.app/changelog#2026-08-14) · from [[Releases/v0/v0-2026-08-14-2026-08-14-e5550355|A redesigned sidebar, a richer deployment popover, and broader Usage and Activity access]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -94,7 +96,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

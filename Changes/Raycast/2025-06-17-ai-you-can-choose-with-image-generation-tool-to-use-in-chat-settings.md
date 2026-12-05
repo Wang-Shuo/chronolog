@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 0bf2ea2fec9623195650b4540135532bd66673883d083c8e92620b36d9d22350
+machine_hash: 139da79d215b9533348886ec775f3fe8a35cf676731871282dba135e0d47c426
 product: raycast
 product_name: Raycast
 record:
@@ -58,6 +58,8 @@ type: change
 # AI: You can choose with image generation tool to use in chat settings
 
 **Raycast** · 2025-06-17 · [[Themes/image-generation|Image Generation]] · [Official source](https://www.raycast.com/changelog/ios/1-0-5) · from [[Releases/Raycast/raycast-2025-06-17-ios-1-0-5-1e976569|Raycast ios 1.0.5]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -88,7 +90,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-06-26 · Descript · [[Changes/Descript/2023-06-26-text-to-image-generation|Text-to-image generation]]
+- Earliest classified record in the tracked set (unreviewed): 2023-06-26 · Descript · [[Changes/Descript/2023-06-26-text-to-image-generation|Text-to-image generation]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: change
-machine_hash: 41537740c552b483aec6b47ba571a89452380438b0239966b7bccfddcdc2fa8e
+machine_hash: 2121c3013db32618af67effcbfa2731b9ea3e7f31da21e81b995607be454b1f4
 product: codex-cli
 product_name: Codex CLI
 record:
@@ -54,14 +54,20 @@ record:
     score: 50
     theme: interface-experience
   theme_resolution: manual-semantic-rule-v1
+  theme_review:
+    rationale: Repository filters and directory groups change the session picker.
+    reviewed_on: '2026-11-10'
+    reviewer: Codex · archived-evidence semantic review
+    source_sha256: 1c86ea9b98ab3e75e589c6dffea8ad0f9ee65ad08953c34c1fec02511237a1e4
+    theme: interface-experience
   title: Added a repository filter to the session picker and directory grouping to
     the agent…
   type: change
 related_changes:
-- '[[Changes/Devin/2026-10-26-transcript-and-composer-refinements|Transcript and Composer
-  Refinements]]'
 - '[[Changes/ElevenLabs/2026-10-26-transcript-downloads-the-dubbing-project-menu-can-download-target-language-trans|Transcript
   downloads: The dubbing project menu can download target language…]]'
+- '[[Changes/Kimi Code/2026-10-26-merge-the-two-repeated-permission-mode-notice-lines-in-the-swarm-and-goal-start|Merge
+  the two repeated permission-mode notice lines in the swarm and goal start…]]'
 - '[[Changes/Claude Code/2026-10-27-2-interface-experience-changes-in-v2-1-312|2 Interface
   Experience changes in v2.1.312]]'
 source_release: '[[Releases/Codex CLI/codex-cli-2026-10-27-rust-v0-165-0-github-425927431-1fa685eb|codex-cli-2026-10-27-rust-v0-165-0-github-425927431-1fa685eb]]'
@@ -76,6 +82,8 @@ type: change
 # Added a repository filter to the session picker and directory grouping to the agent…
 
 **Codex CLI** · 2026-10-27 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://github.com/openai/codex/releases/tag/rust-v0.165.0) · from [[Releases/Codex CLI/codex-cli-2026-10-27-rust-v0-165-0-github-425927431-1fa685eb|0.165.0]]
+
+Theme classification reviewed: 2026-11-10 · Codex · archived-evidence semantic review. This is not a capability launch-date review.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -108,7 +116,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

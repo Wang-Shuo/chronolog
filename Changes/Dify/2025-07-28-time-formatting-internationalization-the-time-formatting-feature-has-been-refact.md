@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: badbba33f92aefb700a752abd0ba5b53cd7225673b5ad6ff6326f2b90ea3680a
+machine_hash: 6439f4f13704e21247727a6adede4f62180bdd4df5258eaebca110e6b85c4e5d
 product: dify
 product_name: Dify
 record:
@@ -62,6 +62,8 @@ type: change
 # **Time Formatting Internationalization**
 
 **Dify** · 2025-07-28 · [[Themes/accessibility-localization|Accessibility and Localization]] · [Official source](https://github.com/langgenius/dify/releases/tag/1.7.1) · from [[Releases/Dify/dify-2025-07-28-1-7-1-github-235626993-47ad2206|v1.7.1]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -93,7 +95,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-11-19 · Raycast · [[Changes/Raycast/2020-11-19-improved-searching-for-localized-application-and-preference-names|Improved searching for localized application and preference names]]
+- Earliest classified record in the tracked set (unreviewed): 2020-11-19 · Raycast · [[Changes/Raycast/2020-11-19-improved-searching-for-localized-application-and-preference-names|Improved searching for localized application and preference names]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

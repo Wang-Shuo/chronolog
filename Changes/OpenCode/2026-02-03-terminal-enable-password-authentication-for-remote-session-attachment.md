@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: a6d576dc7db4ed4cb2c6956aad2c854142fbe15122cdae962180fc2b714278dc
+machine_hash: aaf024ce6a2d44a968b37998dab7e377392ef6ee468fd7b7f4e3682de7a4c574
 product: opencode
 product_name: OpenCode
 record:
@@ -69,6 +69,8 @@ type: change
 # Terminal Enable password authentication for remote session attachment
 
 **OpenCode** · 2026-02-03 · [[Themes/account-access|Account and Access]] · [Official source](https://opencode.ai/changelog/v1.1.49) · from [[Releases/OpenCode/opencode-2026-02-03-v1-1-49-276829b4|v1.1.49]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -81,7 +83,6 @@ type: change
 ## Also in this release
 
 - [[Changes/OpenCode/2026-02-03-revert-pull-request-that-was-mistakenly-merged|Revert pull request that was mistakenly merged]] · Developer Workflow
-- [[Changes/OpenCode/2026-02-03-4-agent-mode-changes-in-v1-1-49|4 Agent Mode changes in v1.1.49]] · Agent Mode
 - [[Changes/OpenCode/2026-02-03-5-model-support-changes-in-v1-1-49|5 Model Support changes in v1.1.49]] · Model Support
 - [[Changes/OpenCode/2026-02-03-desktop-add-project-context-menu-on-right-click|Desktop Add project context menu on right-click]] · Projects and Workspaces
 - [[Changes/OpenCode/2026-02-03-2-apps-and-integrations-changes-in-v1-1-49|2 Apps and Integrations changes in v1.1.49]] · Apps and Integrations
@@ -89,6 +90,7 @@ type: change
 - [[Changes/OpenCode/2026-02-03-desktop-use-static-language-names-in-thai-localization|Desktop Use static language names in Thai localization]] · Accessibility and Localization
 - [[Changes/OpenCode/2026-02-03-2-editor-experience-changes-in-v1-1-49|2 Editor Experience changes in v1.1.49]] · Editor Experience
 - [[Changes/OpenCode/2026-02-03-18-mobile-and-desktop-changes-in-v1-1-49|18 Mobile and Desktop changes in v1.1.49]] · Mobile and Desktop
+- [[Changes/OpenCode/2026-02-03-4-agent-mode-changes-in-v1-1-49|4 other changes in v1.1.49]] · Other changes
 - [[Changes/OpenCode/2026-02-03-17-other-changes-in-v1-1-49|17 other changes in v1.1.49]] · Other changes
 <!-- chronolog:end -->
 
@@ -102,7 +104,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

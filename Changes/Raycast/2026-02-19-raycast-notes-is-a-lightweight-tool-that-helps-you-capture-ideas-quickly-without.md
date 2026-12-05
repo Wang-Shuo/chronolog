@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 27d1cc54e98f6e0c3ba47252cf2e638ca59e09d821de9333d9f4f5e101b4acde
+machine_hash: b3bbd2c2bddc9bb367726b9bec4aa2eb407d84ff22b7faa0dec34c8714c80d47
 product: raycast
 product_name: Raycast
 record:
@@ -77,6 +77,8 @@ type: change
 # Raycast Notes is a lightweight tool that helps you capture ideas quickly without…
 
 **Raycast** · 2026-02-19 · [[Themes/meeting-notes|Meeting Notes]] · [Official source](https://www.raycast.com/changelog/windows/0-46) · from [[Releases/Raycast/raycast-2026-02-19-windows-0-46-a923165c|Raycast windows 0.46]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -106,7 +108,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2021-06-29 · Notion · [[Changes/Notion/2021-06-29-embed-sketch-designs-excalidraw-drawings-framer-prototypes|Embed Sketch designs, Excalidraw drawings & Framer prototypes]]
+- Earliest classified record in the tracked set (unreviewed): 2021-06-29 · Notion · [[Changes/Notion/2021-06-29-embed-sketch-designs-excalidraw-drawings-framer-prototypes|Embed Sketch designs, Excalidraw drawings & Framer prototypes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

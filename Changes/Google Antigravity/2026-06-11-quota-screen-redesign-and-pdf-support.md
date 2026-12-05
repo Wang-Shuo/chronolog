@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: policy
-machine_hash: 2f523dd7a542b30763207c9eeef0c234d4ad76a76db5feb5731a3e2ee1444e5a
+machine_hash: 36e8fd6da223bf9e7940da00d854544fad1cb235faf5c90aac8c05af4c063653
 product: google-antigravity
 product_name: Google Antigravity
 record:
@@ -47,8 +47,8 @@ record:
   title: Quota Screen Redesign and PDF Support
   type: change
 related_changes:
-- '[[Changes/ChatGPT/2026-06-08-interactive-charts-in-answers-chatgpt-can-now-turn-some-answers-into-rich-and-in|Interactive
-  charts in answers]]'
+- '[[Changes/Cursor/2026-06-04-0-1-6-release-and-analytics-cursor-sdk-0-1-6-documents-the-buildkite-release-pat|0.1.6
+  release and analytics]]'
 - '[[Changes/ChatGPT/2026-06-08-full-screen-writing-blocks-for-longer-form-work-writing-blocks-now-cover-long-fo|Full-screen
   writing blocks for longer-form work]]'
 - '[[Changes/AnythingLLM/2026-06-09-feat-make-document-sync-stale-after-interval-configurable-by-sanidhyasin-in-http|feat:
@@ -64,6 +64,8 @@ type: change
 # Quota Screen Redesign and PDF Support
 
 **Google Antigravity** · 2026-06-11 · [[Themes/file-data|Files and Data]] · Policy · [Official source](https://antigravity.google/releases?tab=hub&version=2.1.4) · from [[Releases/Google Antigravity/google-antigravity-2026-06-11-rel-hub-2-1-4-62efd910|HUB v2.1.4 — Quota Screen Redesign and PDF Support]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -94,7 +96,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-in-document-export-there-s-a-field-where-the-user-can-add-the-number-of-seconds|Timecode offset]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-in-document-export-there-s-a-field-where-the-user-can-add-the-number-of-seconds|Timecode offset]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

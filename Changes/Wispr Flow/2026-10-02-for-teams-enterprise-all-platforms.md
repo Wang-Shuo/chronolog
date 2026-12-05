@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 5849c0bf0b31152dadd6b9f2cb67782c5f87a355279d2ecf62a3bad69fa5df28
+machine_hash: 1f9d178c55548d4cda23401a6c66f7e4842b756185cd10dd4ac9b3d5ddd8ff48
 product: wispr-flow
 product_name: Wispr Flow
 record:
@@ -87,6 +87,8 @@ type: change
 # For Teams & Enterprise: (All platforms)
 
 **Wispr Flow** · 2026-10-02 · [[Themes/safety-privacy|Safety and Privacy]] · Launch · [Official source](https://wisprflow.ai/whats-new#oct-2-teams-and-ent-changes) · from [[Releases/Wispr Flow/wispr-flow-2026-10-02-2026-10-02-3eeb4015|Wispr Flow updates — 2026-10-02]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -111,7 +113,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

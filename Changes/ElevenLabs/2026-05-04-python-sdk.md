@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: launch
-machine_hash: dad1a22f6e01f5a55e3975a7c25bcb9a88176e3f0f519a9750d49dcd3178594b
+machine_hash: 95bf51654e9ad97bbfa1c14088e12eeee0ea3c7dc580e4e35b6ad90498400b90
 product: elevenlabs
 product_name: ElevenLabs
 record:
@@ -62,11 +62,12 @@ record:
   title: Python SDK
   type: change
 related_changes:
-- '[[Changes/Replit/2026-05-01-replit-app-monitoring-keeps-an-eye-on-your-published-apps|Replit
-  App Monitoring keeps an eye on your published apps]]'
+- '[[Changes/OpenCode/2026-05-01-core-invalid-remote-mcp-urls-now-fail-with-a-clear-error-instead-of-breaking-set|Core
+  Invalid remote MCP URLs now fail with a clear error instead of breaking setup]]'
+- '[[Changes/OpenHands/2026-05-01-2-apps-and-integrations-changes-in-1-7-0|2 Apps
+  and Integrations changes in 1.7.0]]'
 - '[[Changes/Claude Code/2026-05-04-6-apps-and-integrations-changes-in-v2-1-128|6
   Apps and Integrations changes in v2.1.128]]'
-- '[[Changes/ElevenLabs/2026-05-04-sdk-releases|SDK Releases]]'
 source_release: '[[Releases/ElevenLabs/elevenlabs-2026-05-04-2026-05-04-9c04c503|elevenlabs-2026-05-04-2026-05-04-9c04c503]]'
 source_type: elevenlabs_changelog
 theme: apps-integrations
@@ -78,6 +79,8 @@ type: change
 # Python SDK
 
 **ElevenLabs** · 2026-05-04 · [[Themes/apps-integrations|Apps and Integrations]] · Launch · [Official source](https://elevenlabs.io/docs/changelog/2026/5/4) · from [[Releases/ElevenLabs/elevenlabs-2026-05-04-2026-05-04-9c04c503|ElevenLabs updates — 2026-05-04]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -90,8 +93,7 @@ type: change
 ## Also in this release
 
 - [[Changes/ElevenLabs/2026-05-04-packages|Packages]] · Voice and Audio
-- [[Changes/ElevenLabs/2026-05-04-android-sdk|Android SDK]] · Mobile and Desktop
-- [[Changes/ElevenLabs/2026-05-04-sdk-releases|SDK Releases]] · Apps and Integrations
+- [[Changes/ElevenLabs/2026-05-04-android-sdk|Android SDK]] · Voice and Audio
 - [[Changes/ElevenLabs/2026-05-04-javascript-sdk|JavaScript SDK]] · Apps and Integrations
 - [[Changes/ElevenLabs/2026-05-04-workspaces|Workspaces]] · Pricing Model
 <!-- chronolog:end -->
@@ -106,7 +108,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

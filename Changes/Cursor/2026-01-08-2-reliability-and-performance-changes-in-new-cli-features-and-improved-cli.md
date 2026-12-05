@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: b6226f126e8bb20f95d01a415546761a1facc2eafb55d148f1f058245c69961b
+machine_hash: 7b61da2053ff4ad44584149784609bc810e28541046336b70de8e9ed65ff9baf
 product: cursor
 product_name: Cursor
 record:
@@ -61,6 +61,8 @@ type: change
 # 2 Reliability and Performance changes in New CLI Features and Improved CLI…
 
 **Cursor** · 2026-01-08 · [[Themes/reliability-performance|Reliability and Performance]] · Digest · [Official source](https://cursor.com/changelog/cli-jan-08-2026) · from [[Releases/Cursor/cursor-2026-01-08-new-cli-features-and-improved-cli-performance-https-cursor-com-c-8afb8542|New CLI Features and Improved CLI Performance]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -100,7 +102,7 @@ Source: https://cursor.com/changelog/cli-jan-08-2026
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

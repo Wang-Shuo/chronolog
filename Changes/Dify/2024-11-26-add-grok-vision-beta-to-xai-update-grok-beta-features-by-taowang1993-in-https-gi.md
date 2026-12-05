@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: b25ac24aad1a8b5affc31e19efa1fefeddf6b8249d9eb0249616e92fafd5965c
+machine_hash: aa6722071af86577d21f55ae6f6d2e4f7c021b5ad18ad8a5bb8960d1eb27ec7a
 product: dify
 product_name: Dify
 record:
@@ -59,6 +59,8 @@ type: change
 # Add grok-vision-beta to xAI + Update grok-beta Features
 
 **Dify** · 2024-11-26 · [[Themes/multimodal|Multimodal Input]] · [Official source](https://github.com/langgenius/dify/releases/tag/0.12.1) · from [[Releases/Dify/dify-2024-11-26-0-12-1-github-187471517-1dd55641|v0.12.1]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,7 +88,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

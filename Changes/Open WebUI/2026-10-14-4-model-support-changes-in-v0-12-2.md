@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: efd7f33ae461d32613bd236c8b786a87f08c5e796cac0955c076190692177c73
+machine_hash: f417a7ddd652fd7d7541b2a63cb30b94f281b389561b404db09add54eb9f8760
 product: open-webui
 product_name: Open WebUI
 record:
@@ -68,8 +68,8 @@ record:
   title: 4 Model Support changes in v0.12.2
   type: change
 related_changes:
-- '[[Changes/GitHub Copilot CLI/2026-10-14-add-support-for-gemini-4-argon|Add support
-  for Gemini 4 Argon]]'
+- '[[Changes/HeyGen/2026-10-14-heygen-voice-is-our-new-voice-model-and-the-first-built-to-adapt-to-video-it-ran|HeyGen
+  Voice is our new voice model, and the first built to adapt to video]]'
 - '[[Changes/Ollama/2026-10-14-decision-models-are-now-available-on-cloud-use-clef-cloud-and-clef-flash-cloud-t|Decision
   models are now available on cloud]]'
 - '[[Changes/Open WebUI/2026-10-14-9-model-support-changes-in-v0-12-1|9 Model Support
@@ -85,6 +85,8 @@ type: change
 # 4 Model Support changes in v0.12.2
 
 **Open WebUI** · 2026-10-14 · [[Themes/model-support|Model Support]] · Digest · [Official source](https://github.com/open-webui/open-webui/releases/tag/v0.12.2) · from [[Releases/Open WebUI/open-webui-2026-10-14-v0-12-2-github-413184477-0a3afe9d|v0.12.2]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -125,7 +127,7 @@ Source: https://github.com/open-webui/open-webui/releases/tag/v0.12.2
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

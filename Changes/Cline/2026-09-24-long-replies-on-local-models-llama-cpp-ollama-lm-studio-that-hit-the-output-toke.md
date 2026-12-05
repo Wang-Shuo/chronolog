@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 6b09086c5acc3ffcf8c45a5b9a7cb1c1c4db3bba08de2b75126e41c929bfd0c2
+machine_hash: 9e8c2857efdeff2980ae063112ea63147dfe9a55525a5997bb3068a3240b7e70
 product: cline
 product_name: Cline
 record:
@@ -58,10 +58,10 @@ record:
   title: Long replies on local models (llama.cpp, Ollama, LM Studio) that hit…
   type: change
 related_changes:
-- '[[Changes/Devin/2026-09-23-microsoft-teams-commands-context-and-dm-cards|Microsoft
-  Teams: Commands, Context and DM Cards]]'
 - '[[Changes/Microsoft 365 Copilot/2026-09-23-new-copilot-notebooks-design-in-the-microsoft-365-copilot-app-web-microsoft-365|New
   Copilot Notebooks design in the Microsoft 365 Copilot App…]]'
+- '[[Changes/Microsoft 365 Copilot/2026-09-23-delegate-complex-work-with-copilot-cowork-android-windows-ios-mac-web-microsoft|Delegate
+  complex work with Copilot Cowork Android, Windows, iOS, Mac…]]'
 - '[[Changes/OpenClaw/2026-09-23-25-context-window-changes-in-v2026-9-6|25 Context
   Window changes in v2026.9.6]]'
 source_release: '[[Releases/Cline/cline-2026-09-24-v4-1-21-github-395862160-2e42664e|cline-2026-09-24-v4-1-21-github-395862160-2e42664e]]'
@@ -75,6 +75,8 @@ type: change
 # Long replies on local models (llama.cpp, Ollama, LM Studio) that hit…
 
 **Cline** · 2026-09-24 · [[Themes/context-window|Context Window]] · [Official source](https://github.com/cline/cline/releases/tag/v4.1.21) · from [[Releases/Cline/cline-2026-09-24-v4-1-21-github-395862160-2e42664e|v4.1.21]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -103,7 +105,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

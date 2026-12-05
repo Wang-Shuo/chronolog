@@ -8,7 +8,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: ac4c39385a2df86e4d13d77c3741c968eee7f4f575f8a2280a164ce43661ddc2
+machine_hash: 8b357ed5ca3daa7d63470ac0cd113c615c090b1259a8029cb92283f8752b59ac
 product: raycast
 product_name: Raycast
 record:
@@ -59,12 +59,12 @@ Source: https://www.raycast.com/changelog/macos-v1/0-31-0
 <!-- chronolog:begin region="context" -->
 ## Also in this release
 
-- [[Changes/Raycast/2020-10-16-command-w-now-also-pops-to-the-root-search-in-addition-to-closing-the-raycast-wi|Command W now also pops to the root search in addition to closing the Raycast window]] · Developer Workflow
-- [[Changes/Raycast/2020-10-16-favorites|Favorites]] · Apps and Integrations
+- [[Changes/Raycast/2020-10-16-command-w-now-also-pops-to-the-root-search-in-addition-to-closing-the-raycast-wi|Command W now also pops to the root search in addition to closing the Raycast window]] · Interface Experience
+- [[Changes/Raycast/2020-10-16-favorites|Favorites]] · Interface Experience
 - [[Changes/Raycast/2020-10-16-jira-projects-and-filters-are-now-searchable-and-not-limited-to-a-fixed-number-o|Jira : Projects and filters are now searchable and not limited to a fixed number…]] · Apps and Integrations
-- [[Changes/Raycast/2020-10-16-improved-performance-of-the-root-search|Improved performance of the root search]] · Reliability and Performance
+- [[Changes/Raycast/2020-10-16-improved-performance-of-the-root-search|Improved performance of the root search]] · Interface Experience
 - [[Changes/Raycast/2020-10-16-important-we-changed-permission-scopes-required-to-use-github-so-you-will-be-ask|⚠️ Important: We changed permission scopes required to use GitHub so you will…]] · Safety and Privacy
-- [[Changes/Raycast/2020-10-16-dashboards|Dashboards]] · Automation and Scheduling
+- [[Changes/Raycast/2020-10-16-dashboards|Dashboards]] · Interface Experience
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->

@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: c64198a2a805f094a91430beedf2ed8e87575ec6701f4e107b1f2eab620b2da9
+machine_hash: f1a5b64d060765200a41727c2ee2fb0999b9e58ee4d631380b0758b1b15aeaef
 product: raycast
 product_name: Raycast
 record:
@@ -76,6 +76,8 @@ type: change
 # AI Chat: Added new Send Active Window to AI Chat , Send Selected Area to AI Chat…
 
 **Raycast** · 2025-06-11 · [[Themes/context-window|Context Window]] · [Official source](https://www.raycast.com/changelog/macos-v1/1-100-0) · from [[Releases/Raycast/raycast-2025-06-11-macos-v1-1-100-0-a347a209|Raycast macos-v1 1.100.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -103,7 +105,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

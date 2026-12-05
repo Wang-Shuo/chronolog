@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: bee687ebb2b66c7ffaa780551a63a7581efd00d120ca3eac35e02310f1bf955a
+machine_hash: 2b5a73d8bbdc1830e2030f1936c90bfb81cbb2fd7d7285fdea4c0c095d37de0b
 product: raycast
 product_name: Raycast
 record:
@@ -63,6 +63,8 @@ type: change
 # Window Management : Added Create Layout From Current Windows command allowing…
 
 **Raycast** · 2026-09-08 · [[Themes/editor-experience|Editor Experience]] · [Official source](https://www.raycast.com/changelog/windows/2-2) · from [[Releases/Raycast/raycast-2026-09-08-windows-2-2-d49d222b|Raycast windows 2.2]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -79,7 +81,7 @@ type: change
 - [[Changes/Raycast/2026-09-08-window-management-apps-launched-by-a-custom-layout-can-now-be-given-command-line|Window Management : Apps launched by a custom layout can now be given command-line…]] · Apps and Integrations
 - [[Changes/Raycast/2026-09-08-run-added-run-in-shell-and-run-in-shell-as-administrator-actions-plus-a-shell-pr|Run : Added Run in Shell and Run in Shell as Administrator actions, plus a Shell…]] · Enterprise and Administration
 - [[Changes/Raycast/2026-09-08-bring-your-own-model-brings-three-familiar-ways-to-use-your-preferred-ai-models-ad9a1b|Bring Your Own Model brings three familiar ways to use your preferred AI models back…]] · Model Support
-- [[Changes/Raycast/2026-09-08-root-search-apps-can-now-be-found-by-their-executable-name-or-execution-alias-e|Root Search : Apps can now be found by their executable name or execution alias…]] · Collaboration
+- [[Changes/Raycast/2026-09-08-root-search-apps-can-now-be-found-by-their-executable-name-or-execution-alias-e|Root Search : Apps can now be found by their executable name or execution alias…]] · Interface Experience
 - [[Changes/Raycast/2026-09-08-9-other-changes-in-raycast-windows-2-2|9 other changes in Raycast windows 2.2]] · Other changes
 <!-- chronolog:end -->
 
@@ -93,7 +95,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

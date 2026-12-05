@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 1fdd3acc2687eeb0a0b479d1bb20f161e567b7003c42d25706f10d97749c1dd2
+machine_hash: 4eced3ae929476bf66efd09f482e8909a075573902e24f5ef99b80bbdc1c7d17
 product: cline
 product_name: Cline
 record:
@@ -58,6 +58,8 @@ type: change
 # Restore VS Code foreground terminal support and settings
 
 **Cline** · 2026-05-01 · [[Themes/developer-workflow|Developer Workflow]] · [Official source](https://github.com/cline/cline/releases/tag/v3.82.0) · from [[Releases/Cline/cline-2026-05-01-v3-82-0-github-316454894-185028d6|v3.82.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -83,7 +85,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
+- Earliest classified record in the tracked set (unreviewed): 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

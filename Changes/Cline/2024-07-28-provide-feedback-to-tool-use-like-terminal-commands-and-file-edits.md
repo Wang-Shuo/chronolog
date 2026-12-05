@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 46eed45f3fe0703b140f251e1fb6810ce1ba7b30e73237589b8a7bdec39fa290
+machine_hash: bb0ace224e698f6cafbf04e3873c2284fc8a0eea336693b91d1bf9c45bfef26b
 product: cline
 product_name: Cline
 record:
@@ -58,6 +58,8 @@ type: change
 # Provide feedback to tool use like terminal commands and file edits
 
 **Cline** · 2024-07-28 · [[Themes/developer-workflow|Developer Workflow]] · [Official source](https://github.com/cline/cline/releases/tag/v1.0.4) · from [[Releases/Cline/cline-2024-07-28-v1-0-4-github-167496281-a4c8079a|v1.0.4]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -85,7 +87,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
+- Earliest classified record in the tracked set (unreviewed): 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

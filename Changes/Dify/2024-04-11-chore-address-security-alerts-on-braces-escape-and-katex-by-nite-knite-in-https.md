@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 915d9dd931fd9e4be5d8e7a0eec83bc0360b2b291fa2c9eb4533830bff2fd842
+machine_hash: 835dccc83bc8918baa8c2edd2d3c051882664ee4a5494eb03c4590d7b1b962a2
 product: dify
 product_name: Dify
 record:
@@ -59,6 +59,8 @@ type: change
 # chore: address security alerts on braces escape and KaTeX
 
 **Dify** · 2024-04-11 · [[Themes/safety-privacy|Safety and Privacy]] · [Official source](https://github.com/langgenius/dify/releases/tag/0.6.2) · from [[Releases/Dify/dify-2024-04-11-0-6-2-github-150787794-6e4c067b|v0.6.2 EMERGENCY FIX]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,7 +89,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

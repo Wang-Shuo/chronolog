@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 8cc5dd4a93c8083e3219f8ae809bbe8afa562d3b63a3fb3da8c1b5a4d62d22dc
+machine_hash: 835867395a67f36fd42145b89a96e95c0f9e6f4f62871ca18bc0e7fefcfaadb3
 product: openclaw
 product_name: OpenClaw
 record:
@@ -84,6 +84,8 @@ type: change
 # Image generation with OAuth can retry using a supported OpenAI chat model…
 
 **OpenClaw** · 2026-10-10 · [[Themes/image-generation|Image Generation]] · [Official source](https://docs.openclaw.ai/releases/2026.10.1) · from [[Releases/OpenClaw/openclaw-2026-10-10-v2026-10-1-d64e4e93|v2026.10.1]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -130,7 +132,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-06-26 · Descript · [[Changes/Descript/2023-06-26-text-to-image-generation|Text-to-image generation]]
+- Earliest classified record in the tracked set (unreviewed): 2023-06-26 · Descript · [[Changes/Descript/2023-06-26-text-to-image-generation|Text-to-image generation]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

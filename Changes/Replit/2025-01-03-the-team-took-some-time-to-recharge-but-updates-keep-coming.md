@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: bd98435dc20e19357432d1b986da7eb5f08e74cc531f6b8986006cf1d505deb5
+machine_hash: 602f1131cf3712d5d3fe2458f59a80aa207e0ed3172899f124f68b61714f3efc
 product: replit
 product_name: Replit
 record:
@@ -41,11 +41,12 @@ record:
   title: The team took some time to recharge, but updates keep coming
   type: change
 related_changes:
+- '[[Changes/Synthesia/2024-12-17-you-share-your-feedback-and-we-work-on-turning-it-into-helpful-ui-updates-today|10
+  improvements and fixes based on your feedback]]'
 - '[[Changes/Open WebUI/2024-12-25-2-collaboration-changes-in-v0-5-0|2 Collaboration
   changes in v0.5.0]]'
 - "[[Changes/Open WebUI/2024-12-27-typing-indicators-in-channels-know-exactly-who-s-typing-in-real-time-within-your|\U0001F58A️
   Typing Indicators in Channels]]"
-- '[[Changes/Replit/2024-12-27-replit-teams-updates|Replit Teams updates]]'
 source_release: '[[Releases/Replit/replit-2025-01-03-2025-01-03-8a1ad12e|replit-2025-01-03-2025-01-03-8a1ad12e]]'
 source_type: replit_changelog
 theme: collaboration
@@ -57,6 +58,8 @@ type: change
 # The team took some time to recharge, but updates keep coming
 
 **Replit** · 2025-01-03 · [[Themes/collaboration|Collaboration]] · [Official source](https://docs.replit.com/updates/2025/01/03/changelog) · from [[Releases/Replit/replit-2025-01-03-2025-01-03-8a1ad12e|Replit updates — 2025-01-03]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -81,14 +84,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Collaboration
 
-- Earlier: 2024-12-27 · Replit · [[Changes/Replit/2024-12-27-replit-teams-updates|Replit Teams updates]]
+- Earlier: 2024-12-27 · Open WebUI · [[Changes/Open WebUI/2024-12-27-typing-indicators-in-channels-know-exactly-who-s-typing-in-real-time-within-your|🖊️ Typing Indicators in Channels]]
 - Later: 2025-01-05 · Open WebUI · [[Changes/Open WebUI/2025-01-05-clone-shared-chats-effortlessly-clone-shared-chats-to-save-time-and-streamline-c|🔄 Clone Shared Chats]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
+- Earliest classified record in the tracked set (unreviewed): 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

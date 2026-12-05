@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 306c553758caf7872275cd74b3266e8896f73889fbb5bc75d19e05bea450a64e
+machine_hash: e086e7ee38f9c134decb475f13447751229dda5e48a4d6448fb26b5d4d2372fb
 product: descript
 product_name: Descript
 record:
@@ -66,6 +66,8 @@ type: change
 # **Computer Audio Recording**
 
 **Descript** · 2020-05-28 · [[Themes/voice|Voice and Audio]] · [Official source](https://feedback.descript.com/changelog/now-available-in-descript-36) · from [[Releases/Descript/descript-2020-05-28-5ecffcd1bd4f8405636f7546-4dec550e|Now available in Descript 3.6]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -94,7 +96,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

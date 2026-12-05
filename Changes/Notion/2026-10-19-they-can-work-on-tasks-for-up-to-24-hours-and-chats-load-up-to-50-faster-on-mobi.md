@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: aa9cbf9f09138a5d2d2c3342b88138502eca1f9d83bd98dad9e4d9724a251fa7
+machine_hash: 2370bd61f0a3050dfeb9f11f28f1002881c129219936827c819275661190eda8
 product: notion
 product_name: Notion
 record:
@@ -42,10 +42,10 @@ record:
   title: They can work on tasks for up to 24 hours
   type: change
 related_changes:
-- '[[Changes/Raycast/2026-10-16-3-reliability-and-performance-changes-in-raycast-macos-2-8|3
-  Reliability and Performance changes in Raycast macos 2.8]]'
 - '[[Changes/Raycast/2026-10-16-4-reliability-and-performance-changes-in-raycast-windows-2-8|4
   Reliability and Performance changes in Raycast windows 2.8]]'
+- '[[Changes/Raycast/2026-10-16-lighter-at-startup-raycast-uses-about-20-less-memory-at-launch-and-starts-faster-bbc58a|Lighter
+  at startup : Raycast uses about 20% less memory at launch and starts faster]]'
 - '[[Changes/Claude Code/2026-10-19-2-reliability-and-performance-changes-in-v2-1-304|2
   Reliability and Performance changes in v2.1.304]]'
 source_release: '[[Releases/Notion/notion-2026-10-19-https-www-notion-com-releases-2026-10-19-b6a62bdc|notion-2026-10-19-https-www-notion-com-releases-2026-10-19-b6a62bdc]]'
@@ -59,6 +59,8 @@ type: change
 # They can work on tasks for up to 24 hours
 
 **Notion** · 2026-10-19 · [[Themes/reliability-performance|Reliability and Performance]] · [Official source](https://www.notion.com/releases/2026-10-19) · from [[Releases/Notion/notion-2026-10-19-https-www-notion-com-releases-2026-10-19-b6a62bdc|Agents, rebuilt to do more for less]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -73,7 +75,7 @@ type: change
 - [[Changes/Notion/2026-10-19-meet-auto-our-upgraded-model-router|Meet Auto, our upgraded model router 🔀]] · Model Support
 - [[Changes/Notion/2026-10-19-your-credits-go-about-10-further|Your credits go about 10× further]] · Pricing Model
 - [[Changes/Notion/2026-10-19-we-rebuilt-our-agent-harness-again|We rebuilt our agent harness]] · Agent Mode
-- [[Changes/Notion/2026-10-19-connect-your-chatgpt-plus-pro-or-go-plan-to-your-personal-notion-agent|Connect your ChatGPT Plus, Pro, or Go plan to your personal Notion Agent]] · Agent Mode
+- [[Changes/Notion/2026-10-19-connect-your-chatgpt-plus-pro-or-go-plan-to-your-personal-notion-agent|Connect your ChatGPT Plus, Pro, or Go plan to your personal Notion Agent]] · Pricing Model
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
@@ -86,7 +88,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

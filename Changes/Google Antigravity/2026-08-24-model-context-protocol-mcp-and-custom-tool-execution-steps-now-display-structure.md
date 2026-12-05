@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: f1605277e5c9e20e223c87ff4e42dea8c17781bb2a295ee1a9d51f212901aac6
+machine_hash: baa67200da71cb112be73db373e866f54bc818676a621d387c6e7005da1c113b
 product: google-antigravity
 product_name: Google Antigravity
 record:
@@ -61,9 +61,10 @@ record:
     structured…
   type: change
 related_changes:
+- '[[Changes/Cline/2026-08-23-everything-here-lands-through-the-sdk-bundle-so-it-applies-to-windows-running-th|Everything
+  here lands through the SDK bundle, so it applies to windows running that bundle]]'
 - '[[Changes/Cline/2026-08-23-2-apps-and-integrations-changes-in-v4-1-15|2 Apps and
   Integrations changes in v4.1.15]]'
-- '[[Changes/ElevenLabs/2026-08-24-sdk-releases|SDK Releases]]'
 - '[[Changes/ElevenLabs/2026-08-24-javascript-sdk|JavaScript SDK]]'
 source_release: '[[Releases/Google Antigravity/google-antigravity-2026-08-24-rel-hub-2-10-0-bac68ed9|google-antigravity-2026-08-24-rel-hub-2-10-0-bac68ed9]]'
 source_type: antigravity_changelog
@@ -76,6 +77,8 @@ type: change
 # Model Context Protocol (MCP) and custom tool execution steps now display structured…
 
 **Google Antigravity** · 2026-08-24 · [[Themes/apps-integrations|Apps and Integrations]] · [Official source](https://antigravity.google/releases?tab=hub&version=2.10.0) · from [[Releases/Google Antigravity/google-antigravity-2026-08-24-rel-hub-2-10-0-bac68ed9|HUB v2.10.0 — Embedded Terminals, Git Version Control, and Audio Attachments]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -106,7 +109,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

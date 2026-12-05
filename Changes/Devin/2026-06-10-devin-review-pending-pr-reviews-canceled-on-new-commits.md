@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 3fadac8c597b21b67e79d80e9eae467e8d920f4edf800cfffeb0b8e46cf8ad07
+machine_hash: 1e44bd4f76f784b73213ddb71df61c36492d65faf91ba7dca947ab02e954b126
 product: devin
 product_name: Devin
 record:
@@ -66,6 +66,8 @@ type: change
 # Devin Review: Pending PR Reviews Canceled on New Commits
 
 **Devin** · 2026-06-10 · [[Themes/developer-workflow|Developer Workflow]] · Launch · [Official source](https://docs.devin.ai/release-notes/2026) · from [[Releases/Devin/devin-2026-06-10-2026-06-10-11cd5a10|Devin updates — 2026-06-10]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -78,7 +80,7 @@ type: change
 ## Also in this release
 
 - [[Changes/Devin/2026-06-10-improved-slack-message-rendering|Improved Slack Message Rendering]] · Apps and Integrations
-- [[Changes/Devin/2026-06-10-sent-from-slack-teams-linear-indicator|"Sent from Slack/Teams/Linear" Indicator]] · Collaboration
+- [[Changes/Devin/2026-06-10-sent-from-slack-teams-linear-indicator|"Sent from Slack/Teams/Linear" Indicator]] · Apps and Integrations
 - [[Changes/Devin/2026-06-10-success-confirmation-after-org-creation|Success Confirmation After Org Creation]] · Enterprise and Administration
 - [[Changes/Devin/2026-06-10-echo-message-to-slack-toggle|Echo Message to Slack Toggle]] · Apps and Integrations
 - [[Changes/Devin/2026-06-10-official-figma-mcp-integration|Official Figma MCP Integration]] · Apps and Integrations
@@ -94,7 +96,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
+- Earliest classified record in the tracked set (unreviewed): 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

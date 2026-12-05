@@ -1,23 +1,13 @@
 ---
 card_id: dify-2026-02-11-c3c359
 date: '2026-02-11'
-description: 'Dify · 2026-02-11 · Model Support: 2 changes in 1.13.0 - Human-in-the-Loop
+description: 'Dify · 2026-02-11 · Other changes: 2 changes in 1.13.0 - Human-in-the-Loop
   and Workflow Execution Upgrades — Added migration-time deduplication and a unique…'
-diffusion:
-  first_in_tracked: '[[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We
-    made more improvements to the ChatGPT model!]]'
-  inference: No adoption, equivalence, or causation claim.
-  lag_days: 1129
-  relation: same-theme-chronology
-  role: later-observed
-  scope: tracked-products-only
-  theme: model-support
-  tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: d8bf9e706d7ccea5744bab84b88ff6cf2a99fb8f898172e206396f708cc05230
+machine_hash: 39aac17696f00b318628a6035a98483a90f41cd77ee1fef1350923e0101b3401
 product: dify
 product_name: Dify
 record:
@@ -25,7 +15,7 @@ record:
   comparison: ''
   date: '2026-02-11'
   description: 'Dify — 1.13.0 - Human-in-the-Loop and Workflow Execution Upgrades:
-    2 Model Support changes'
+    2 other changes'
   evidence:
   - quote: Added migration-time deduplication and a unique constraint for tenant default
       models to prevent duplicate default model records.
@@ -41,27 +31,22 @@ record:
   slug: 2-model-support-changes-in-1-13-0
   source_release: dify-2026-02-11-1-13-0-github-285073967-47691626
   source_type: github_releases
-  theme: model-support
-  title: 2 Model Support changes in 1.13.0
+  theme: uncategorized
+  theme_resolution: semantic-boundary-review-v1
+  theme_review_reason: semantic boundary requires source-context review
+  title: 2 other changes in 1.13.0
   type: change
-related_changes:
-- '[[Changes/Gemini CLI/2026-02-10-docs-document-gemini-cli-home-environment-variable-by-adamfweidman-in-https-gith|docs:
-  document GEMINI_CLI_HOME environment variable]]'
-- '[[Changes/OpenCode/2026-02-10-6-model-support-changes-in-v1-1-54|6 Model Support
-  changes in v1.1.54]]'
-- '[[Changes/Codex CLI/2026-02-11-15-model-support-changes-in-rust-v0-99-0|15 Model
-  Support changes in rust-v0.99.0]]'
 source_release: '[[Releases/Dify/dify-2026-02-11-1-13-0-github-285073967-47691626|dify-2026-02-11-1-13-0-github-285073967-47691626]]'
 source_type: github_releases
-theme: model-support
-title: 2 Model Support changes in 1.13.0
+theme: uncategorized
+title: 2 other changes in 1.13.0
 type: change
 ---
 
 <!-- chronolog:begin region="header" -->
-# 2 Model Support changes in 1.13.0
+# 2 other changes in 1.13.0
 
-**Dify** · 2026-02-11 · [[Themes/model-support|Model Support]] · Digest · [Official source](https://github.com/langgenius/dify/releases/tag/1.13.0) · from [[Releases/Dify/dify-2026-02-11-1-13-0-github-285073967-47691626|1.13.0 - Human-in-the-Loop and Workflow Execution Upgrades]]
+**Dify** · 2026-02-11 · Other changes · Digest · [Official source](https://github.com/langgenius/dify/releases/tag/1.13.0) · from [[Releases/Dify/dify-2026-02-11-1-13-0-github-285073967-47691626|1.13.0 - Human-in-the-Loop and Workflow Execution Upgrades]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -90,16 +75,11 @@ Source: https://github.com/langgenius/dify/releases/tag/1.13.0
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Model Support
 
-- Earlier: 2026-02-11 · Codex CLI · [[Changes/Codex CLI/2026-02-11-15-model-support-changes-in-rust-v0-99-0|15 Model Support changes in rust-v0.99.0]]
-- Later: 2026-02-11 · GitHub Copilot CLI · [[Changes/GitHub Copilot CLI/2026-02-11-2-model-support-changes-in-v0-0-407|2 Model Support changes in v0.0.407]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
-## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

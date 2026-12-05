@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 24336b3cfea88f00a17b9ee8c160c76b2a38fbc393b849a77ab194f78c566849
+machine_hash: 853e92256a79343a1b72d8a00e32cf89917c5b7223096cb978e41e001bc864a3
 product: raycast
 product_name: Raycast
 record:
@@ -48,8 +48,8 @@ record:
   title: Quick selection
   type: change
 related_changes:
-- '[[Changes/Raycast/2021-03-08-navigation-pressing-the-delete-backspace-key-to-go-back-now-also-work-on-screens|Navigation:
-  Pressing the delete (backspace) key to go back now also work on screens…]]'
+- '[[Changes/Raycast/2021-03-08-added-an-action-to-show-info-in-finder-for-apps-in-the-root-search|Added
+  an action to show info in Finder for apps in the root search]]'
 - "[[Changes/Notion/2021-03-10-organize-your-shred-pages|Organize your shred pages
   \U0001F9F9]]"
 - '[[Changes/Notion/2021-03-23-clicking-on-commented-text-within-a-block-will-now-open-the-comment-menu-and-kee|Clicking
@@ -65,6 +65,8 @@ type: change
 # Quick selection
 
 **Raycast** · 2021-04-06 · [[Themes/interface-experience|Interface Experience]] · Launch · [Official source](https://www.raycast.com/changelog/macos-v1/1-11-0) · from [[Releases/Raycast/raycast-2021-04-06-macos-v1-1-11-0-91f09a61|Raycast macos-v1 1.11.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -94,7 +96,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

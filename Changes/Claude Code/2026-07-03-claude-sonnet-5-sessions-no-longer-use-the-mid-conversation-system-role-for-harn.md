@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 778a1ad2fc88d615985a5f169edb25d3d2d012363bd2ee384cd7647bea810b1a
+machine_hash: cd6f2de61039b8cfe97fb4ebc336ecbe42715266edcb105ee7a33afe3397c80e
 product: claude-code
 product_name: Claude Code
 record:
@@ -45,12 +45,12 @@ record:
     harness…
   type: change
 related_changes:
-- '[[Changes/Cline/2026-07-02-generalize-the-model-capability-warning-so-it-applies-more-broadly|Generalize
-  the model capability warning so it applies more broadly]]'
 - '[[Changes/Kimi Code/2026-07-02-when-large-images-are-compressed-tell-the-model-the-original-and-delivered-image|When
   large images are compressed, tell the model the original and delivered image details]]'
 - '[[Changes/Kimi Code/2026-07-02-2-model-support-changes-in-kimi-code-0-22-0|2 Model
   Support changes in Kimi Code 0.22.0]]'
+- '[[Changes/Wispr Flow/2026-07-02-flow-now-switches-back-automatically-for-more-apps-ios|Flow
+  now switches back automatically for more apps (iOS)]]'
 source_release: '[[Releases/Claude Code/claude-code-2026-07-03-v2-1-201-github-348791299-ee865ada|claude-code-2026-07-03-v2-1-201-github-348791299-ee865ada]]'
 source_type: github_releases
 theme: model-support
@@ -63,6 +63,8 @@ type: change
 # Claude Sonnet 5 sessions no longer use the mid-conversation system role for harness…
 
 **Claude Code** · 2026-07-03 · [[Themes/model-support|Model Support]] · [Official source](https://github.com/anthropics/claude-code/releases/tag/v2.1.201) · from [[Releases/Claude Code/claude-code-2026-07-03-v2-1-201-github-348791299-ee865ada|v2.1.201]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -78,14 +80,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Model Support
 
-- Earlier: 2026-07-02 · Kimi Code · [[Changes/Kimi Code/2026-07-02-2-model-support-changes-in-kimi-code-0-22-0|2 Model Support changes in Kimi Code 0.22.0]]
+- Earlier: 2026-07-02 · Wispr Flow · [[Changes/Wispr Flow/2026-07-02-flow-now-switches-back-automatically-for-more-apps-ios|Flow now switches back automatically for more apps (iOS)]]
 - Later: 2026-07-03 · Kimi Code · [[Changes/Kimi Code/2026-07-03-2-model-support-changes-in-kimi-code-0-22-2|2 Model Support changes in Kimi Code 0.22.2]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

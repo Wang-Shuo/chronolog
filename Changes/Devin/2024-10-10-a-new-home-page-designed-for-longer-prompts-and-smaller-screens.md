@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 8f1d855999a99112cc1c2ff900501ea4a7bdb5ee6d22a693f2b92485a60b5d10
+machine_hash: 0eeee377f2844cf7ed604c7283f884b1e1607ef1f53dee8b8d9b46cf2cf663db
 product: devin
 product_name: Devin
 record:
@@ -64,12 +64,12 @@ record:
   title: A new home page, designed for longer prompts and smaller screens
   type: change
 related_changes:
+- '[[Changes/Aider/2024-09-21-improvements-to-prompt-cache-chunking-strategy|Improvements
+  to prompt cache chunking strategy]]'
 - '[[Changes/Gemini/2024-09-30-priority-access-with-gemini-advanced-upload-your-code-files|Priority
   access with Gemini Advanced: Upload your code files]]'
 - '[[Changes/AnythingLLM/2024-10-03-add-select-unselect-all-context-menu-to-directory-component-by-shatfield4-in-htt|Add
   select/unselect all context menu to directory component]]'
-- '[[Changes/Cursor/2024-10-09-composer-now-only-applies-files-that-are-in-context-to-prevent-hallucinations|Composer
-  now only applies files that are in context to prevent hallucinations]]'
 source_release: '[[Releases/Devin/devin-2024-10-10-2024-10-10-6384ccbd|devin-2024-10-10-2024-10-10-6384ccbd]]'
 source_type: devin_changelog
 theme: context-window
@@ -81,6 +81,8 @@ type: change
 # A new home page, designed for longer prompts and smaller screens
 
 **Devin** · 2024-10-10 · [[Themes/context-window|Context Window]] · Launch · [Official source](https://docs.devin.ai/release-notes/2024) · from [[Releases/Devin/devin-2024-10-10-2024-10-10-6384ccbd|Devin updates — 2024-10-10]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -106,14 +108,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Context Window
 
-- Earlier: 2024-10-09 · Cursor · [[Changes/Cursor/2024-10-09-composer-now-only-applies-files-that-are-in-context-to-prevent-hallucinations|Composer now only applies files that are in context to prevent hallucinations]]
+- Earlier: 2024-10-03 · AnythingLLM · [[Changes/AnythingLLM/2024-10-03-add-select-unselect-all-context-menu-to-directory-component-by-shatfield4-in-htt|Add select/unselect all context menu to directory component]]
 - Later: 2024-10-14 · Dify · [[Changes/Dify/2024-10-14-feat-implement-refresh-tokens-by-laipz8200-in-https-github-com-langgenius-dify-p|Feat/implement-refresh-tokens]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: pricing
-machine_hash: f91cf4a85dd3d0a94c2665f6bc5a77e743f2f1de34620c04a0c17b919944d3c2
+machine_hash: a0ec67097cc26bf3dbb876c6e2c0ae311e8e9e5abea69a60ed1c3e99a3818098
 product: heygen
 product_name: HeyGen
 record:
@@ -64,6 +64,8 @@ type: change
 # Build with the API
 
 **HeyGen** · 2026-10-14 · [[Themes/pricing-model|Pricing Model]] · Pricing · [Official source](https://heygen.noticeable.news/publications/introducing-heygen-voice) · from [[Releases/HeyGen/heygen-2026-10-14-https-heygen-noticeable-news-publications-introducing-heygen-voi-45e0f458|Introducing HeyGen Voice]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -76,7 +78,7 @@ type: change
 ## Also in this release
 
 - [[Changes/HeyGen/2026-10-14-create-your-voice-from-a-short-recording|Create your voice from a short recording]] · Voice and Audio
-- [[Changes/HeyGen/2026-10-14-heygen-voice-is-our-new-voice-model-and-the-first-built-to-adapt-to-video-it-ran|HeyGen Voice is our new voice model, and the first built to adapt to video]] · Voice and Audio
+- [[Changes/HeyGen/2026-10-14-heygen-voice-is-our-new-voice-model-and-the-first-built-to-adapt-to-video-it-ran|HeyGen Voice is our new voice model, and the first built to adapt to video]] · Model Support
 - [[Changes/HeyGen/2026-10-14-match-your-voice-to-the-scene-with-adaptive-mode|Match your voice to the scene with Adaptive Mode]] · Voice and Audio
 - [[Changes/HeyGen/2026-10-14-go-further-with-professional-voice-clone|Go further with Professional Voice Clone]] · Voice and Audio
 - [[Changes/HeyGen/2026-10-14-use-your-voice-in-other-languages|Use your voice in other languages]] · Voice and Audio
@@ -94,7 +96,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

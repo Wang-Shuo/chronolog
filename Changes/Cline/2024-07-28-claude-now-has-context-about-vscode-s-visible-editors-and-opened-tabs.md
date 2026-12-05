@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: a21e3ee6c6a3b631f58a493f2001de172c4c27b495ec9f3abb7007b4e6adc98d
+machine_hash: 5b6be5719fb00b8f36cc87598ba6dd8d4c3830477f22beaee5bf487e023525dd
 product: cline
 product_name: Cline
 record:
@@ -58,6 +58,8 @@ type: change
 # Claude now has context about vscode's visible editors and opened tabs
 
 **Cline** · 2024-07-28 · [[Themes/context-window|Context Window]] · [Official source](https://github.com/cline/cline/releases/tag/v1.0.51) · from [[Releases/Cline/cline-2024-07-28-v1-0-51-github-167526011-7c0dc736|v1.0.51]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -83,7 +85,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

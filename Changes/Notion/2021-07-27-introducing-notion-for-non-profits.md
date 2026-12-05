@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: d13be771d61f4b731e87bffd6660b1d0fa6817605a727c3c65e53b0f1990b141
+machine_hash: 31ae0c795f5d96f80b14fd2734d70b75eee1241bb37d21a4905cd815cd649b79
 product: notion
 product_name: Notion
 record:
@@ -65,6 +65,8 @@ type: change
 # Introducing: Notion for non-profits
 
 **Notion** · 2021-07-27 · [[Themes/collaboration|Collaboration]] · Launch · [Official source](https://www.notion.com/releases/2021-07-27) · from [[Releases/Notion/notion-2021-07-27-https-www-notion-com-releases-2021-07-27-7f038e82|Notion for non-profits ❤️]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -95,7 +97,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
+- Earliest classified record in the tracked set (unreviewed): 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

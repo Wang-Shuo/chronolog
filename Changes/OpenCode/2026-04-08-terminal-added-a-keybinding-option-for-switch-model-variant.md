@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 8bd17f237066df5b69e2224bec985e993b868a56e725bd2e15c8315b6e2ace67
+machine_hash: 69d599dd98bab5450f6da23fa764a62c40074cbe6e228afe09457b011a27e043
 product: opencode
 product_name: OpenCode
 record:
@@ -73,6 +73,8 @@ type: change
 # Terminal Added a keybinding option for "Switch model variant"
 
 **OpenCode** · 2026-04-08 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://opencode.ai/changelog/v1.4.0) · from [[Releases/OpenCode/opencode-2026-04-08-v1-4-0-d8caa806|v1.4.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -104,7 +106,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

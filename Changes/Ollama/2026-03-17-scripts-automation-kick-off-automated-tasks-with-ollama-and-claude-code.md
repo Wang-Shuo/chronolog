@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 9d1dbd7b6842b9dd9fcc179011fe34bf2bd76f09ae01d3ec4a89342ace2b7f71
+machine_hash: 974fcbcc237cb0fb01f3156b14731f5d654328e7003a60de64b7217a45e3f376
 product: ollama
 product_name: Ollama
 record:
@@ -58,6 +58,8 @@ type: change
 # Scripts/automation: Kick off automated tasks with Ollama and claude code
 
 **Ollama** · 2026-03-17 · [[Themes/automation-scheduling|Automation and Scheduling]] · [Official source](https://github.com/ollama/ollama/releases/tag/v0.18.1) · from [[Releases/Ollama/ollama-2026-03-17-v0-18-1-github-297703079-c31fed11|v0.18.1]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,7 +89,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-change-gain-with-volume-automation|Change gain, with volume automation]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-change-gain-with-volume-automation|Change gain, with volume automation]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

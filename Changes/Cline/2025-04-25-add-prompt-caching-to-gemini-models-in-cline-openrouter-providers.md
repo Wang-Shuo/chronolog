@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 36e6e74c5b0c4d49a794d29d4dffbf77e1ddfdf18950c93369ed9453b61e5011
+machine_hash: 13a1920e808338f95363908336e27032faebaec674c43a0e61a86ae5dc92c465
 product: cline
 product_name: Cline
 record:
@@ -59,6 +59,8 @@ type: change
 # Add prompt caching to gemini models in cline / openrouter providers
 
 **Cline** · 2025-04-25 · [[Themes/model-support|Model Support]] · [Official source](https://github.com/cline/cline/releases/tag/v3.13.3) · from [[Releases/Cline/cline-2025-04-25-v3-13-3-github-214884660-e3a92d9b|v3.13.3]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -85,7 +87,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

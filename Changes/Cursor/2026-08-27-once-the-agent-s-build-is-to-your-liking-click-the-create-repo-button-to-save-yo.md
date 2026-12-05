@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: launch
-machine_hash: b05dd63e439a2c3eee07902cbad2ff50082804fce59e6c4b99f92aa62912866c
+machine_hash: af9081957eca951bad69519e527601b204fe6b6e03d6d7efd81ee56f514f68de
 product: cursor
 product_name: Cursor
 record:
@@ -78,6 +78,8 @@ type: change
 # Turn it into a real repo, whenever you want
 
 **Cursor** · 2026-08-27 · [[Themes/editor-experience|Editor Experience]] · Launch · [Official source](https://cursor.com/changelog/start-from-scratch) · from [[Releases/Cursor/cursor-2026-08-27-start-from-scratch-without-a-repo-https-cursor-com-changelog-sta-d75d62ae|Start from scratch, without a repo]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -103,7 +105,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

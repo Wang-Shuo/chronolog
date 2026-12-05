@@ -19,7 +19,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: f092381eda670af21a41bc44aafc3cfa494973cd35f5f9b8a59e847fa741cd5c
+machine_hash: d0b812e3f8fd7e6b97478fc39863d97f8dae5aca06576d23446f01fbe879856b
 product: open-webui
 product_name: Open WebUI
 record:
@@ -46,8 +46,8 @@ record:
   title: "**\U0001F527 OAuth Debug Logs & Username Claim Fixes**"
   type: change
 related_changes:
-- '[[Changes/Lovable/2025-01-28-when-creating-signup-and-login-flows-lovable-builds-custom-authentication-uis-ta|When
-  creating signup and login flows, Lovable builds custom authentication UIs…]]'
+- '[[Changes/Devin/2025-01-08-use-devin-s-browser-when-setting-up-devin-s-workspace-i-e-machine-snapshot|Use
+  Devin''s Browser when setting up Devin''s workspace (i.e. machine snapshot)]]'
 - '[[Changes/Replit/2025-01-31-x-login|X login]]'
 - "[[Changes/Open WebUI/2025-02-05-oauth-name-field-fallback-resolves-oauth-login-failures-by-using-the-email-field|\U0001F504
   OAuth Name Field Fallback]]"
@@ -62,6 +62,8 @@ type: change
 # **🔧 OAuth Debug Logs & Username Claim Fixes**
 
 **Open WebUI** · 2025-02-13 · [[Themes/account-access|Account and Access]] · [Official source](https://github.com/open-webui/open-webui/releases/tag/v0.5.11) · from [[Releases/Open WebUI/open-webui-2025-02-13-v0-5-11-github-200072492-646a9b00|v0.5.11]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -92,7 +94,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

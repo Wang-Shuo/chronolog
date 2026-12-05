@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: ac4be1c8223da8bc7d8b68230278fb21e9be2c3fbe6d1049ecb25cb62362ba93
+machine_hash: 5d4bcdde032659b7bc7958e0a83df0f1c8c2c2a1dedf808ed2c3b6aba268edd9
 product: lm-studio
 product_name: LM Studio
 record:
@@ -60,6 +60,8 @@ type: change
 # Output `cached_tokens` statistics in OpenAI-compatible /v1/responses REST endpoint
 
 **LM Studio** · 2026-01-16 · [[Themes/context-window|Context Window]] · [Official source](https://lmstudio.ai/changelog/lmstudio/lmstudio-v0.3.39) · from [[Releases/LM Studio/lm-studio-2026-01-16-0-3-39-da9bfe0f|LM Studio 0.3.39]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -84,7 +86,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

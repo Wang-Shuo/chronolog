@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: b1ee05a6c099cb44a1cd047488825ed869d40038c09f98ce775972a2ca5dc33b
+machine_hash: e75f5cda9e8ebcbd65b5576d0498e408afc0ca8e33eb178d2b5536cb8613ba31
 product: cline
 product_name: Cline
 record:
@@ -57,6 +57,8 @@ type: change
 # Add improvements to file mention searching for faster searching
 
 **Cline** · 2025-04-06 · [[Themes/reliability-performance|Reliability and Performance]] · [Official source](https://github.com/cline/cline/releases/tag/v3.9.2) · from [[Releases/Cline/cline-2025-04-06-v3-9-2-github-210579054-7c606c67|v3.9.2]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -83,7 +85,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

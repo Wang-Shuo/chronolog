@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: launch
-machine_hash: 9c1a7df56c64fcf7e4049f89ad09811f2f22d62a7969b45f406a0311803609ef
+machine_hash: 3fc6d70940f8d0f7975ca405fabe92d83b27c73800756ff8cbc1f16ce2a78b6c
 product: notion
 product_name: Notion
 record:
@@ -67,6 +67,8 @@ type: change
 # On the go?
 
 **Notion** · 2026-09-15 · [[Themes/agent-mode|Agent Mode]] · Launch · [Official source](https://www.notion.com/releases/2026-09-15) · from [[Releases/Notion/notion-2026-09-15-https-www-notion-com-releases-2026-09-15-bb814e7c|Notion 3.7: Agent skills for your whole team]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -81,12 +83,12 @@ type: change
 ## Also in this release
 
 - [[Changes/Notion/2026-09-15-browse-every-model-and-see-which-is-best-for-the-job|Browse every model, and see which is best for the job]] · Model Support
-- [[Changes/Notion/2026-09-15-every-ai-skill-your-team-needs-in-one-library|Every AI skill your team needs, in one library]] · Collaboration
+- [[Changes/Notion/2026-09-15-every-ai-skill-your-team-needs-in-one-library|Every AI skill your team needs, in one library]] · Search and Browsing
 - [[Changes/Notion/2026-09-15-ask-your-agent-to-connect-github-amplitude-and-more|Ask your agent to connect GitHub, Amplitude, and more]] · Agent Mode
 - [[Changes/Notion/2026-09-15-have-your-custom-agent-call-sub-agents|Have your Custom Agent call sub-agents]] · Agent Mode
 - [[Changes/Notion/2026-09-15-write-it-once-and-ai-runs-it-your-way|Write it once, and AI runs it your way]] · Agent Mode
 - [[Changes/Notion/2026-09-15-run-a-skill-the-moment-you-need-it|Run a skill the moment you need it]] · Context Window
-- [[Changes/Notion/2026-09-15-take-your-team-s-skills-to-claude-code-codex-cursor-and-more|Take your team’s skills to Claude Code, Codex, Cursor, and more]] · Collaboration
+- [[Changes/Notion/2026-09-15-take-your-team-s-skills-to-claude-code-codex-cursor-and-more|Take your team’s skills to Claude Code, Codex, Cursor, and more]] · Model Support
 - [[Changes/Notion/2026-09-15-and-a-few-more|And a few more…]] · Agent Mode
 - [[Changes/Notion/2026-09-15-custom-agents-can-do-the-post-meeting-work-for-you|Custom Agents can do the post-meeting work for you]] · Agent Mode
 - [[Changes/Notion/2026-09-15-you-know-how-some-people-are-really-good-at-prompting-ai-or-they-ve-figured-out|You know how some people are really good at prompting AI?]] · Collaboration
@@ -96,13 +98,13 @@ type: change
 ## Nearby in Agent Mode
 
 - Earlier: 2026-09-15 · Kimi Code · [[Changes/Kimi Code/2026-09-15-reduce-event-loop-stalls-and-gc-churn-in-sessions-with-many-concurrent-subagents|Reduce event-loop stalls and GC churn in sessions with many concurrent subagents]]
-- Later: 2026-09-16 · Devin · [[Changes/Devin/2026-09-16-agent-mode-icons-in-the-sidebar|Agent Mode Icons in the Sidebar]]
+- Later: 2026-09-15 · Runway · [[Changes/Runway/2026-09-15-you-can-now-mention-agent-directly-in-comments-on-any-asset-page-collaborate-and|Agent in Asset Comments]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -1,23 +1,24 @@
 ---
 card_id: notion-2025-07-10-b5f3b9
 date: '2025-07-10'
-description: 'Notion · 2025-07-10 · Enterprise and Administration: Have 17,362 messages
-  in your Gmail inbox? Notion AI can help. Search through older archives and new emails…'
+description: 'Notion · 2025-07-10 · Safety and Privacy: Have 17,362 messages in your
+  Gmail inbox? Notion AI can help. Search through older archives and new emails to
+  get the…'
 diffusion:
-  first_in_tracked: '[[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export
-    members as CSV (for Enterprise Plans) Quickly download a list of the people…]]'
+  first_in_tracked: '[[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke
+    Application Access]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 2004
+  lag_days: 1808
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
-  theme: enterprise-admin
+  theme: safety-privacy
   tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: c8fabe6a38fc60d2f313c7a8919e2257d3330c88df0f83c4291ff11c176b8e91
+machine_hash: 9824fde99ce90adb79e958cda8f1d828a4c71d16b5725f44856521b227bd8c33
 product: notion
 product_name: Notion
 record:
@@ -45,16 +46,20 @@ record:
   slug: search-gmail-with-enterprise-search
   source_release: notion-2025-07-10-https-www-notion-com-releases-2025-07-10-ecf58afd
   source_type: notion_changelog
-  theme: enterprise-admin
+  theme: safety-privacy
+  theme_resolution: semantic-boundary-review-v1
   title: Search Gmail with Enterprise Search
   type: change
 related_changes:
-- '[[Changes/Replit/2025-06-27-teams-and-enterprise|Teams and Enterprise]]'
-- '[[Changes/Replit/2025-07-04-teams-and-enterprise|Teams and Enterprise]]'
-- '[[Changes/Notion/2025-07-10-and-search-across-linear|and search across Linear]]'
+- '[[Changes/Dify/2025-07-02-chore-upgrade-package-versions-for-security-reason-by-iamjoel-in-https-github-co|chore:
+  upgrade package versions for security reason]]'
+- '[[Changes/Granola/2025-07-07-we-ve-shown-independent-auditors-that-our-security-practices-meet-soc2-type-2-st|Granola
+  is SOC2 compliant]]'
+- '[[Changes/Codex CLI/2025-07-08-adds-support-for-a-sandbox-flag-and-makes-some-breaking-changes-to-config-toml-a|Adds
+  support for a --sandbox flag and makes some breaking changes to config.toml…]]'
 source_release: '[[Releases/Notion/notion-2025-07-10-https-www-notion-com-releases-2025-07-10-ecf58afd|notion-2025-07-10-https-www-notion-com-releases-2025-07-10-ecf58afd]]'
 source_type: notion_changelog
-theme: enterprise-admin
+theme: safety-privacy
 title: Search Gmail with Enterprise Search
 type: change
 ---
@@ -62,7 +67,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # Search Gmail with Enterprise Search
 
-**Notion** · 2025-07-10 · [[Themes/enterprise-admin|Enterprise and Administration]] · Launch · [Official source](https://www.notion.com/releases/2025-07-10) · from [[Releases/Notion/notion-2025-07-10-https-www-notion-com-releases-2025-07-10-ecf58afd|Notion 2.52: Everything is database]]
+**Notion** · 2025-07-10 · [[Themes/safety-privacy|Safety and Privacy]] · Launch · [Official source](https://www.notion.com/releases/2025-07-10) · from [[Releases/Notion/notion-2025-07-10-https-www-notion-com-releases-2025-07-10-ecf58afd|Notion 2.52: Everything is database]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -81,16 +88,16 @@ type: change
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Enterprise and Administration
+## Nearby in Safety and Privacy
 
-- Earlier: 2025-07-04 · Replit · [[Changes/Replit/2025-07-04-teams-and-enterprise|Teams and Enterprise]]
-- Later: 2025-07-14 · Open WebUI · [[Changes/Open WebUI/2025-07-14-looking-for-an-enterprise-plan-https-docs-openwebui-com-enterprise-speak-with-ou| Looking for an Enterprise Plan((source link)]]
+- Earlier: 2025-07-08 · Codex CLI · [[Changes/Codex CLI/2025-07-08-adds-support-for-a-sandbox-flag-and-makes-some-breaking-changes-to-config-toml-a|Adds support for a --sandbox flag and makes some breaking changes to config.toml…]]
+- Later: 2025-07-11 · Gemini CLI · [[Changes/Gemini CLI/2025-07-11-update-terms-of-service-and-privacy-notice-for-clarity-by-jkcinouye-in-https-git|Update Terms of Service and Privacy Notice for clarity]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

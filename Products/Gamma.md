@@ -12,8 +12,8 @@ coverage:
   url: https://ideas.gamma.app/changelog
 created: '2024-02-14'
 date: '2026-10-26'
-description: 'Gamma: 78 archived releases and 93 tracked changes.'
-machine_hash: c795dfae5bc9d8ef804042123453db6ddc9da67934d64a6ad0683ef4c9c2b4db
+description: 'Gamma: 78 archived releases and 92 tracked changes.'
+machine_hash: a107996095ebcafb8b3b6c4221e27c4c281684b5a6eee929dbc537543a14fcec
 modified: '2026-10-26'
 product: gamma
 product_name: Gamma
@@ -25,21 +25,21 @@ top_themes:
 - presentation-creation
 - editor-experience
 - collaboration
-- interface-experience
 - file-data
+- interface-experience
 - reliability-performance
 - apps-integrations
 - image-generation
 - context-window
 - search-browsing
-- agent-mode
 - automation-scheduling
+- agent-mode
 - developer-workflow
 - model-support
 - enterprise-admin
 - mobile-desktop
 - pricing-model
-verbosity_baseline: 1.75
+verbosity_baseline: 1.74
 ---
 
 <!-- chronolog:begin region="header" -->
@@ -79,12 +79,12 @@ No reviewed eras assigned yet. The release archive below is chronological.
 
 ## Themes
 <!-- chronolog:begin region="themes" -->
-- [[Themes/presentation-creation|Presentation Creation]] · 19 cards · ████████████
+- [[Themes/presentation-creation|Presentation Creation]] · 18 cards · ████████████
 - [[Themes/editor-experience|Editor Experience]] · 14 cards · █████████
 - [[Themes/collaboration|Collaboration]] · 9 cards · ██████
-- [[Themes/interface-experience|Interface Experience]] · 9 cards · ██████
+- [[Themes/file-data|Files and Data]] · 8 cards · █████
+- [[Themes/interface-experience|Interface Experience]] · 8 cards · █████
 - [[Themes/apps-integrations|Apps and Integrations]] · 6 cards · ████
-- [[Themes/file-data|Files and Data]] · 6 cards · ████
 - [[Themes/reliability-performance|Reliability and Performance]] · 6 cards · ████
 - [[Themes/image-generation|Image Generation]] · 5 cards · ███
 - Other changes · 2 cards
@@ -199,11 +199,11 @@ Acquisition details, how cards are made and known gaps: [[About]].
 
 <!-- chronolog:begin region="changes" -->
 <details class="disclosure">
-<summary>All tracked changes (93 cards)</summary>
+<summary>All tracked changes (92 cards)</summary>
 
 **2026** · 24 cards
 
-- 2026-10-26 · Presentation Creation: [[Changes/Gamma/2026-10-26-exports-that-stay-closer-to-your-design|Exports that stay closer to your design]]
+- 2026-10-26 · Files and Data: [[Changes/Gamma/2026-10-26-exports-that-stay-closer-to-your-design|Exports that stay closer to your design]]
 - 2026-10-26 · Pricing Model: [[Changes/Gamma/2026-10-26-clearer-credit-balances|Clearer credit balances]]
 - 2026-10-26 · Apps and Integrations: [[Changes/Gamma/2026-10-26-introducing-gamma-5|Introducing Gamma 5]]
 - 2026-10-26 · Files and Data: [[Changes/Gamma/2026-10-26-previews-that-match-your-format|Previews that match your format]]
@@ -228,7 +228,7 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2026-03-25 · Interface Experience: [[Changes/Gamma/2026-03-25-gamma-has-supported-code-blocks-for-a-while-but-the-code-inside-them-was-just-pl|Syntax highlighting for code blocks]]
 - 2026-01-26 · Editor Experience: [[Changes/Gamma/2026-01-26-you-can-now-use-color-gradients-on-card-backgrounds|Gradient card backgrounds]]
 
-**2025** · 40 cards
+**2025** · 39 cards
 
 - 2025-12-22 · Editor Experience: [[Changes/Gamma/2025-12-22-ever-wish-your-logo-looked-just-as-good-on-cards-with-light-and-dark-backgrounds|Adaptive theme logos]]
 - 2025-12-17 · Search and Browsing: [[Changes/Gamma/2025-12-17-want-your-site-to-show-up-in-search-results-now-you-can-enable-indexing-to-help|Want your site to show up in search results?]]
@@ -237,7 +237,7 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2025-11-25 · Interface Experience: [[Changes/Gamma/2025-11-25-here-s-what-s-improved|Here's what's improved]]
 - 2025-11-24 · Model Support: [[Changes/Gamma/2025-11-24-nano-banana-pro-now-available-in-gamma-it-s-the-first-model-that-can-perfectly-h|New image model: Nano Banana Pro]]
 - 2025-11-05 · Apps and Integrations: [[Changes/Gamma/2025-11-05-official-make-com-integration-https-www-make-com-en-integrations-gamma-app-for-n|Official Make. com integration((source link)]]
-- 2025-11-03 · Agent Mode: [[Changes/Gamma/2025-11-03-now-when-you-edit-an-ai-generated-image-with-agent-those-changes-are-automatical|Now when you edit an AI-generated image with Agent, those changes are automatically…]]
+- 2025-11-03 · Files and Data: [[Changes/Gamma/2025-11-03-now-when-you-edit-an-ai-generated-image-with-agent-those-changes-are-automatical|Now when you edit an AI-generated image with Agent, those changes are automatically…]]
 - 2025-11-03 · Editor Experience: [[Changes/Gamma/2025-11-03-ever-made-the-perfect-edit-to-an-ai-image-only-to-lose-track-of-it-we-heard-you|Ever made the perfect edit to an AI image, only to lose track of it?]]
 - 2025-10-21 · Reliability and Performance: [[Changes/Gamma/2025-10-21-need-to-create-similar-content-with-a-consistent-structure-and-formatting|Need to create similar content with a consistent structure and formatting?]]
 - 2025-09-16 · Collaboration: [[Changes/Gamma/2025-09-16-gamma-for-teams-effortlessly-on-brand|Gamma for teams: Effortlessly on-brand]]
@@ -253,7 +253,6 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2025-07-31 · Interface Experience: [[Changes/Gamma/2025-07-31-style-your-visuals|Style Your Visuals 🖌️]]
 - 2025-05-06 · Presentation Creation: [[Changes/Gamma/2025-05-06-we-just-added-17-fresh-themes-to-help-you-style-your-pages-and-presentations-wit|🎨 17 New Themes, Endless Vibes]]
 - 2025-04-22 · Developer Workflow: [[Changes/Gamma/2025-04-22-moving-ideas-around-just-got-way-easier-you-can-now-copy-one-or-many-cards-from|Moving ideas around just got way easier]]
-- 2025-04-22 · Interface Experience: [[Changes/Gamma/2025-04-22-just-right-click-from-the-filmstrip-or-tap-the-menu-on-a-card-and-choose-copy-to|Just right-click from the filmstrip or tap the ... menu on a card and choose…]]
 - 2025-04-16 · Interface Experience: [[Changes/Gamma/2025-04-16-card-numbers-for-easier-navigation-in-pdfs-or-decks|Card numbers for easier navigation in PDFs or decks]]
 - 2025-04-16 · Search and Browsing: [[Changes/Gamma/2025-04-16-layout-suggestions-powered-by-ai|Layout Suggestions (Powered by AI)]]
 - 2025-03-28 · Presentation Creation: [[Changes/Gamma/2025-03-28-you-can-now-hide-cards-in-your-gamma-presentations-and-sites-need-to-tuck-someth|🎩 Now you see it, now you don't – hide cards in Gamma!]]

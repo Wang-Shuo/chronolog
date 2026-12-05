@@ -1,0 +1,13 @@
+{"stage": "verifying_model_files", "split": "runtime-probe", "requested": 3}
+{"stage": "loaded", "elapsed_s": 8.118, "active_gib": 8.971099384129047, "memory_limit_bytes": 10737418240}
+{"stage": "shared-prefix", "tokens_done": 64, "tokens_total": 2889, "chunk_s": 8.421, "stage_s": 8.421, "peak_gib": 9.41359649412334}
+{"stage": "shared-prefix", "tokens_done": 128, "tokens_total": 2889, "chunk_s": 32.749, "stage_s": 41.179, "peak_gib": 9.41359649412334}
+{"stage": "shared-prefix", "tokens_done": 192, "tokens_total": 2889, "chunk_s": 38.079, "stage_s": 79.27, "peak_gib": 9.41359649412334}
+{"stage": "shared-prefix", "tokens_done": 256, "tokens_total": 2889, "chunk_s": 35.319, "stage_s": 114.596, "peak_gib": 9.41388283111155}
+{"stage": "shared-prefix", "tokens_done": 320, "tokens_total": 2889, "chunk_s": 32.18, "stage_s": 146.782, "peak_gib": 9.437183687463403}
+{"stage": "shared-prefix", "tokens_done": 384, "tokens_total": 2889, "chunk_s": 31.817, "stage_s": 178.604, "peak_gib": 9.437183687463403}
+{"stage": "shared-prefix", "tokens_done": 448, "tokens_total": 2889, "chunk_s": 31.566, "stage_s": 210.178, "peak_gib": 9.437183687463403}
+{"stage": "shared-prefix", "tokens_done": 512, "tokens_total": 2889, "chunk_s": 31.754, "stage_s": 241.943, "peak_gib": 9.437183687463403}
+{"stage": "stopped", "reason": "RuntimeError: prefill stage exceeds fixed time limit"}
+{"requested": 3, "valid_predictions": 0, "complete": false, "mean_inference_seconds": 0.0, "shared_prefix_seconds": null, "max_chunk_seconds": 38.07917287499731, "peak_gpu_gib": 9.437183687463403, "stop": "RuntimeError: prefill stage exceeds fixed time limit", "runtime_probe_passed": false}
+{"exit_code": 2, "watchdog_stop": null, "elapsed_s": 260.096}

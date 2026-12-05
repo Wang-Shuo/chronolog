@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 9cf0ff6eb1aba9f5797f8149c73c5d6299a96d2eb2e38ec2d5760bac2eed27f3
+machine_hash: 0eb4f8eaadcf153d1b319366261c3859fa9549228e385dcc574035fd7dc36e41
 product: qoder
 product_name: Qoder
 record:
@@ -61,6 +61,8 @@ type: change
 # **Voice input**: Press and hold the mouse button in the chat input box to dictate
 
 **Qoder** · 2026-09-18 · [[Themes/voice|Voice and Audio]] · [Official source](https://changelog.qoder.com/app#0.3.3) · from [[Releases/Qoder/qoder-2026-09-18-0-3-3-82ff3ac1|Qoder 0.3.3]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -90,7 +92,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 15297118964ef1c633b6ded2b1f7de7662ee6ec0570474a3b4584e6945c1da86
+machine_hash: 9dd9255cd512382aafdb356394161481bf2013db755c8c44003c9243fc3a798d
 product: raycast
 product_name: Raycast
 record:
@@ -75,6 +75,8 @@ type: change
 # GPT-4 for Teams
 
 **Raycast** · 2023-10-18 · [[Themes/model-support|Model Support]] · Launch · [Official source](https://www.raycast.com/changelog/macos-v1/1-60-0) · from [[Releases/Raycast/raycast-2023-10-18-macos-v1-1-60-0-365c2e1f|Raycast macos-v1 1.60.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -103,7 +105,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 97038c923505cb7683650b060337c8fea6f4281e968d2d13b434148db28eb0da
+machine_hash: 0dbe1d5d99abba4d6a8743333cbc3d96c46e0c491f4c7672d65952894326e7ab
 product: opencode
 product_name: OpenCode
 record:
@@ -67,6 +67,8 @@ type: change
 # 6 Interface Experience changes in v1.1.24
 
 **OpenCode** · 2026-01-16 · [[Themes/interface-experience|Interface Experience]] · Digest · [Official source](https://opencode.ai/changelog/v1.1.24) · from [[Releases/OpenCode/opencode-2026-01-16-v1-1-24-47fd5949|v1.1.24]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -90,13 +92,13 @@ Source: https://opencode.ai/changelog/v1.1.24
 <!-- chronolog:begin region="context" -->
 ## Also in this release
 
-- [[Changes/OpenCode/2026-01-16-3-agent-mode-changes-in-v1-1-24|3 Agent Mode changes in v1.1.24]] · Agent Mode
 - [[Changes/OpenCode/2026-01-16-17-mobile-and-desktop-changes-in-v1-1-24|17 Mobile and Desktop changes in v1.1.24]] · Mobile and Desktop
 - [[Changes/OpenCode/2026-01-16-3-apps-and-integrations-changes-in-v1-1-24|3 Apps and Integrations changes in v1.1.24]] · Apps and Integrations
 - [[Changes/OpenCode/2026-01-16-4-developer-workflow-changes-in-v1-1-24|4 Developer Workflow changes in v1.1.24]] · Developer Workflow
 - [[Changes/OpenCode/2026-01-16-2-model-support-changes-in-v1-1-24|2 Model Support changes in v1.1.24]] · Model Support
 - [[Changes/OpenCode/2026-01-16-core-add-oauth-redirect-uri-configuration-for-mcp-servers|Core Add OAuth redirect URI configuration for MCP servers]] · Account and Access
 - [[Changes/OpenCode/2026-01-16-9-other-changes-in-v1-1-24|9 other changes in v1.1.24]] · Other changes
+- [[Changes/OpenCode/2026-01-16-3-agent-mode-changes-in-v1-1-24|3 other changes in v1.1.24]] · Other changes
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
@@ -109,7 +111,7 @@ Source: https://opencode.ai/changelog/v1.1.24
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

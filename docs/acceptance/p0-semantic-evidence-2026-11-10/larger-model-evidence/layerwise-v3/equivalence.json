@@ -1,0 +1,104 @@
+{
+  "complete": true,
+  "quality_evaluated": false,
+  "expected_labels_used": false,
+  "model": "original Qwen3.5-9B 4bit, native BF16",
+  "native_chunk_tokens": 32,
+  "layerwise_chunk_tokens": 32,
+  "all_scores_exact": true,
+  "all_selected_labels_equal": true,
+  "native_seconds": 23.89159458300128,
+  "native_peak_gpu_gib": 5.25093418546021,
+  "layerwise_metrics": {
+    "complete": true,
+    "inputs": 6,
+    "elapsed_s": 35.20126045800134,
+    "max_chunk_seconds": 0.019999417003418785,
+    "peak_gpu_gib": 0.22376745752990246,
+    "layer_seconds": [
+      1.0911791249964153,
+      1.0694369999982882,
+      1.0787164170033066,
+      1.1433990000004997,
+      1.0754044580025948,
+      1.075422082998557,
+      1.0869313750008587,
+      1.1580567910059472,
+      1.0642245420021936,
+      1.0920753749960568,
+      1.0761058749994845,
+      1.1390462080016732,
+      1.092732041994168,
+      1.0858710419997806,
+      1.0989142500038724,
+      1.1468703339996864,
+      1.078452957997797,
+      1.0837074590017437,
+      1.0951460839933134,
+      1.165407624997897,
+      1.0763584579981398,
+      1.069410500000231,
+      1.1037770420007291,
+      1.1329020839984878,
+      1.0680283330002567,
+      1.075427875002788,
+      1.074260207999032,
+      1.1314820409970707,
+      1.0897348749931552,
+      1.0755852500005858,
+      1.0567479580058716,
+      1.0555505829979666
+    ],
+    "shared_cache_integrity_checks": 32,
+    "tensor_bytes_read": 3896854272,
+    "tensor_hashes_checked": 0,
+    "ignored_non_text_tensor_count": 333,
+    "additional_quantization": false
+  },
+  "cases": [
+    {
+      "card_id": "chatgpt-2022-12-15-6d306d",
+      "exact_scores": true,
+      "max_absolute_logit_difference": 0.0,
+      "same_selected_label": true
+    },
+    {
+      "card_id": "deepseek-api-2024-12-26-9c93fb",
+      "exact_scores": true,
+      "max_absolute_logit_difference": 0.0,
+      "same_selected_label": true
+    },
+    {
+      "card_id": "heygen-2026-03-25-3e67c4",
+      "exact_scores": true,
+      "max_absolute_logit_difference": 0.0,
+      "same_selected_label": true
+    },
+    {
+      "card_id": "midjourney-2024-10-23-dd109e",
+      "exact_scores": true,
+      "max_absolute_logit_difference": 0.0,
+      "same_selected_label": true
+    },
+    {
+      "card_id": "chatgpt-2025-08-12-9ea6d6",
+      "exact_scores": true,
+      "max_absolute_logit_difference": 0.0,
+      "same_selected_label": true
+    },
+    {
+      "card_id": "gemini-2024-05-23-6acdd0",
+      "exact_scores": true,
+      "max_absolute_logit_difference": 0.0,
+      "same_selected_label": true
+    }
+  ],
+  "source_artifacts_sha256": {
+    "verify_layerwise_model_v3.py": "60968421f8157f29ffee063c57c78e37c9b8076fe71eca4f1216794dc20c37d1",
+    "layerwise_model_v3.py": "fcc297bee22fb9daa53927b964b90923a90204e6b2803e14cfbd29a2375ee010",
+    "verification-freeze.json": "e0cc08725f700b72405167c7eeb96ccdc152b7668034a517ed7c62b921e3aa47",
+    "validation-v30-mlp2-compact-runtime-probe.manifest.json": "5ddd019bf1f2cce088a6dc63edd44c664bafd5865865475c4b9596edf7947f6b",
+    "manifest.json": "d851f847721a0501a224d2298c3c706916b5dc7df77cf83cf03ce952ebb522da"
+  },
+  "limitation": "Six old development inputs verify implementation equivalence, not classification quality or independent acceptance."
+}

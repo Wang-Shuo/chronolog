@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 6bf48a9541ef2c26743d54c1cde4f182ce8a03d1ac737c73a1d740aa0df0a265
+machine_hash: 7dfb6c98f53f3d6546dc30f519d4bff5464395c7ccf2531782a857ec05f32ed7
 product: notion
 product_name: Notion
 record:
@@ -59,6 +59,8 @@ type: change
 # The Enterprise Plan in Korea is now called 엔터프라이즈 요금제 instead of 기업 요금제
 
 **Notion** · 2022-12-13 · [[Themes/enterprise-admin|Enterprise and Administration]] · [Official source](https://www.notion.com/releases/2022-12-13) · from [[Releases/Notion/notion-2022-12-13-https-www-notion-com-releases-2022-12-13-61adb842|Notion in German]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -83,7 +85,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
+- Earliest classified record in the tracked set (unreviewed): 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

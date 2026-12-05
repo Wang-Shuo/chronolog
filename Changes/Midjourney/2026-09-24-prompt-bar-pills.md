@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 4fdcc8ce271b19ecd8daf8d21e3f07d7a23daf2af04620e26bb3f5f746d50d67
+machine_hash: e5c15a3136ec0f2e9e9823468a0a73148479632ba3f1cd2738433f1a49d1c1cb
 product: midjourney
 product_name: Midjourney
 record:
@@ -65,6 +65,8 @@ type: change
 # PROMPT BAR & PILLS
 
 **Midjourney** · 2026-09-24 · [[Themes/interface-experience|Interface Experience]] · Launch · [Official source](https://updates.midjourney.com/alpha-changelog-9-23-26/) · from [[Releases/Midjourney/midjourney-2026-09-24-https-updates-midjourney-com-alpha-changelog-9-23-26-13be90be|Alpha Changelog - 9/23/26]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -95,7 +97,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: f6cc05214f9365e38d36e42404aa64d95e085e9e2d3056440233b71347629e35
+machine_hash: c8a62e983924dae488183091d52500a2843a15ff5753eb33017ded15776e4a24
 product: kimi-code
 product_name: Kimi Code
 record:
@@ -40,6 +40,12 @@ record:
   source_release: kimi-code-2026-10-26-2-3-3-b18ae519
   source_type: kimi_code_changelog
   theme: model-support
+  theme_review:
+    rationale: The archived excerpt supports this product/theme scope.
+    reviewed_on: '2026-11-10'
+    reviewer: Codex · archived-evidence semantic review
+    source_sha256: 1f75ce6b81aeae29734cedb317775c63e92abaa820596f18b9ba38236f75f2ae
+    theme: model-support
   title: Update model switch confirmation prompts
   type: change
 related_changes:
@@ -60,6 +66,8 @@ type: change
 # Update model switch confirmation prompts
 
 **Kimi Code** · 2026-10-26 · [[Themes/model-support|Model Support]] · [Official source](https://github.com/MoonshotAI/kimi-code/blob/main/docs/en/release-notes/changelog.md) · from [[Releases/Kimi Code/kimi-code-2026-10-26-2-3-3-b18ae519|Kimi Code 2.3.3 (2026-10-26)]]
+
+Theme classification reviewed: 2026-11-10 · Codex · archived-evidence semantic review. This is not a capability launch-date review.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -71,7 +79,7 @@ type: change
 <!-- chronolog:begin region="context" -->
 ## Also in this release
 
-- [[Changes/Kimi Code/2026-10-26-merge-the-two-repeated-permission-mode-notice-lines-in-the-swarm-and-goal-start|Merge the two repeated permission-mode notice lines in the swarm and goal start…]] · Safety and Privacy
+- [[Changes/Kimi Code/2026-10-26-merge-the-two-repeated-permission-mode-notice-lines-in-the-swarm-and-goal-start|Merge the two repeated permission-mode notice lines in the swarm and goal start…]] · Interface Experience
 - [[Changes/Kimi Code/2026-10-26-stop-showing-a-failed-swarm-for-agentswarm-calls-rejected-before-any-subagent-st|Stop showing a failed swarm for AgentSwarm calls rejected before any subagent…]] · Agent Mode
 - [[Changes/Kimi Code/2026-10-26-2-other-changes-in-kimi-code-2-3-3|2 other changes in Kimi Code 2.3.3]] · Other changes
 <!-- chronolog:end -->
@@ -86,7 +94,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

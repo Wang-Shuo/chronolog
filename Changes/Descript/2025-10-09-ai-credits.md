@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: pricing
-machine_hash: c0a282532e4fa0db5bc2dfac1b741fe805b930bbc88cd1cb94db35bad98cb2ad
+machine_hash: 16da2b862c17acf89c09a2c812d0622b5df89932a3b8a8c623f872a5e9a8b828
 product: descript
 product_name: Descript
 record:
@@ -68,6 +68,8 @@ type: change
 # AI Credits
 
 **Descript** · 2025-10-09 · [[Themes/pricing-model|Pricing Model]] · Pricing · [Official source](https://feedback.descript.com/changelog/release-roundupoctober-9th-2025) · from [[Releases/Descript/descript-2025-10-09-68e7d9ed49008132ccb9626b-3840242a|Release roundup—October 9th, 2025]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -103,7 +105,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

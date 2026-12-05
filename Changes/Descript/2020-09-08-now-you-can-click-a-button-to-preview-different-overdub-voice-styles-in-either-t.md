@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 167139d322410c1327312782ba8df1310a6fa92c669e268d2f2565d8fcef701e
+machine_hash: dcbfd97dc939bd55c8bf05f18d6429d1fdc0fe8c4272876282f2fa2edba66c96
 product: descript
 product_name: Descript
 record:
@@ -68,6 +68,8 @@ type: change
 # Overdub Voice Styles Come with Preview Buttons
 
 **Descript** · 2020-09-08 · [[Themes/voice|Voice and Audio]] · [Official source](https://feedback.descript.com/changelog/overdub-voice-styles-come-with-preview-buttons) · from [[Releases/Descript/descript-2020-09-08-5f57abc075dac47103a80356-dd0b93ef|Overdub Voice Styles Come with Preview Buttons]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -90,7 +92,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

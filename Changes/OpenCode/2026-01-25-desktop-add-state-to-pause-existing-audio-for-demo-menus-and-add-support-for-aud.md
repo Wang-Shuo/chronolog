@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 383380fdff19eedcd747613aead9324c7c71fe310c8be29c76e4ea14475c173d
+machine_hash: d6462ea61dc84655d87bf0044acd570d17e98c2653f7871738461ae5f566fa34
 product: opencode
 product_name: OpenCode
 record:
@@ -62,6 +62,8 @@ type: change
 # Desktop Add state to pause existing audio for demo menus and add support for audio…
 
 **OpenCode** · 2026-01-25 · [[Themes/voice|Voice and Audio]] · [Official source](https://opencode.ai/changelog/v1.1.35) · from [[Releases/OpenCode/opencode-2026-01-25-v1-1-35-267f5a19|v1.1.35]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -76,14 +78,14 @@ type: change
 - [[Changes/OpenCode/2026-01-25-6-developer-workflow-changes-in-v1-1-35|6 Developer Workflow changes in v1.1.35]] · Developer Workflow
 - [[Changes/OpenCode/2026-01-25-9-model-support-changes-in-v1-1-35|9 Model Support changes in v1.1.35]] · Model Support
 - [[Changes/OpenCode/2026-01-25-2-apps-and-integrations-changes-in-v1-1-35|2 Apps and Integrations changes in v1.1.35]] · Apps and Integrations
-- [[Changes/OpenCode/2026-01-25-3-context-window-changes-in-v1-1-35|3 Context Window changes in v1.1.35]] · Context Window
 - [[Changes/OpenCode/2026-01-25-3-editor-experience-changes-in-v1-1-35|3 Editor Experience changes in v1.1.35]] · Editor Experience
 - [[Changes/OpenCode/2026-01-25-2-safety-and-privacy-changes-in-v1-1-35|2 Safety and Privacy changes in v1.1.35]] · Safety and Privacy
-- [[Changes/OpenCode/2026-01-25-2-agent-mode-changes-in-v1-1-35|2 Agent Mode changes in v1.1.35]] · Agent Mode
 - [[Changes/OpenCode/2026-01-25-desktop-auto-open-oauth-links-for-codex-and-copilot|Desktop Auto-open OAuth links for Codex and Copilot]] · Account and Access
 - [[Changes/OpenCode/2026-01-25-66-mobile-and-desktop-changes-in-v1-1-35|66 Mobile and Desktop changes in v1.1.35]] · Mobile and Desktop
 - [[Changes/OpenCode/2026-01-25-3-reliability-and-performance-changes-in-v1-1-35|3 Reliability and Performance changes in v1.1.35]] · Reliability and Performance
+- [[Changes/OpenCode/2026-01-25-3-context-window-changes-in-v1-1-35|3 other changes in v1.1.35]] · Other changes
 - [[Changes/OpenCode/2026-01-25-4-other-changes-in-v1-1-35|4 other changes in v1.1.35]] · Other changes
+- [[Changes/OpenCode/2026-01-25-2-agent-mode-changes-in-v1-1-35|2 other changes in v1.1.35]] · Other changes
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
@@ -96,7 +98,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

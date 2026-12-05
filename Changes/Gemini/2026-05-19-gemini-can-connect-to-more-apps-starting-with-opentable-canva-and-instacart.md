@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 4417904453a716e4466828dabc6dec422f63a8c64ed3d576934b849779a0a600
+machine_hash: ad52855c6bb4e755ee3fb7c43bac965771dcb7920adcf78aaf9f1bec07795f6c
 product: gemini
 product_name: Gemini
 record:
@@ -56,6 +56,12 @@ record:
   source_release: gemini-2026-05-19-2026-05-19-16a11edf
   source_type: gemini_changelog
   theme: apps-integrations
+  theme_review:
+    rationale: The archived excerpt supports this product/theme scope.
+    reviewed_on: '2026-11-10'
+    reviewer: Codex · archived-evidence semantic review
+    source_sha256: c078286cfbcab712cf7664dc4720384d1947e6b9571d24b4520f632130bc9822
+    theme: apps-integrations
   title: Gemini can connect to more apps, starting with OpenTable, Canva, and Instacart
   type: change
 related_changes:
@@ -76,6 +82,8 @@ type: change
 # Gemini can connect to more apps, starting with OpenTable, Canva, and Instacart
 
 **Gemini** · 2026-05-19 · [[Themes/apps-integrations|Apps and Integrations]] · Launch · [Official source](https://gemini.google/us/release-notes/?hl=en) · from [[Releases/Gemini/gemini-2026-05-19-2026-05-19-16a11edf|Gemini updates — 2026-05-19]]
+
+Theme classification reviewed: 2026-11-10 · Codex · archived-evidence semantic review. This is not a capability launch-date review.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -108,7 +116,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

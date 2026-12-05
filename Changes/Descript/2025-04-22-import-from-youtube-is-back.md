@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: c1767ae21782fb3f0f853cda0c448a220d5ddf588708879c76d87f28f842516d
+machine_hash: 760959d805da6a36072d8a0227b1dbbf7b5af5a69084b5bb12e85243198c8cc1
 product: descript
 product_name: Descript
 record:
@@ -49,10 +49,10 @@ record:
   title: Import from YouTube is back
   type: change
 related_changes:
+- '[[Changes/Synthesia/2025-03-11-check-updated-video-analytics-quickly-understand-how-your-videos-perform-right-i|New
+  Video Analytics is here]]'
 - '[[Changes/Descript/2025-03-28-check-out-our-video-roundup-https-youtu-be-cdvy7wtzaie-for-march-hosted-by-the-c|Descript''s
   March Roundup]]'
-- '[[Changes/Replit/2025-03-28-deeplearningai-course-launch|DeepLearningAI course
-  launch]]'
 - '[[Changes/Descript/2025-04-08-new-in-elements-placeholder-layers|New in Elements—placeholder
   layers]]'
 source_release: '[[Releases/Descript/descript-2025-04-22-6807d0a423215b94e2da912d-47f78e8b|descript-2025-04-22-6807d0a423215b94e2da912d-47f78e8b]]'
@@ -66,6 +66,8 @@ type: change
 # Import from YouTube is back
 
 **Descript** · 2025-04-22 · [[Themes/multimodal|Multimodal Input]] · Launch · [Official source](https://feedback.descript.com/changelog/release-version-113) · from [[Releases/Descript/descript-2025-04-22-6807d0a423215b94e2da912d-47f78e8b|Release Version 113]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -80,7 +82,7 @@ type: change
 - [[Changes/Descript/2025-04-22-the-new-screen-recorder-in-beta-this-week|The new Screen recorder—in Beta this week]] · Reliability and Performance
 - [[Changes/Descript/2025-04-22-avatars|Avatars]] · Multimodal Input
 - [[Changes/Descript/2025-04-22-13-new-stock-speakers|13 New stock speakers]] · Voice and Audio
-- [[Changes/Descript/2025-04-22-agent-underlord|Agent Underlord]] · Agent Mode
+- [[Changes/Descript/2025-04-22-agent-underlord|Agent Underlord]] · Editor Experience
 - [[Changes/Descript/2025-04-22-transcription-provider-selection|Transcription provider selection]] · Voice and Audio
 <!-- chronolog:end -->
 
@@ -94,7 +96,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

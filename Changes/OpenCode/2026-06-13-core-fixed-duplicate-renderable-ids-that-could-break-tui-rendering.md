@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 5b0a0add30e8f97d833c2437028a6727b04f81a6df85c51ba21f8f890f46232b
+machine_hash: e26ae6aa75e4a406bd13ec83555e33475f385179d588c2c927c5a97bf124bb08
 product: opencode
 product_name: OpenCode
 record:
@@ -60,6 +60,8 @@ type: change
 # Core Fixed duplicate renderable IDs that could break TUI rendering
 
 **OpenCode** · 2026-06-13 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://opencode.ai/changelog/v1.17.6) · from [[Releases/OpenCode/opencode-2026-06-13-v1-17-6-50d6a123|v1.17.6 + 1]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -88,7 +90,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

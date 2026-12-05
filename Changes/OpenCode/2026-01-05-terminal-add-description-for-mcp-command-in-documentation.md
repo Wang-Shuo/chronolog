@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 180278d2143884d86a7394d320a2b27183efcf4a71ad97c4500d4ad33ef85145
+machine_hash: 8973f974dd289ac6f4d8798b1c7546d759a1ad19b9df2d828a25283fc423102a
 product: opencode
 product_name: OpenCode
 record:
@@ -50,11 +50,12 @@ record:
   title: Terminal Add description for MCP command in documentation
   type: change
 related_changes:
+- '[[Changes/OpenCode/2025-12-31-core-display-mcp-tag-for-prompts-in-autocomplete-but-not-in-prompt|Core
+  Display MCP tag for prompts in autocomplete but not in prompt]]'
 - '[[Changes/GitHub Copilot CLI/2026-01-02-mcp-server-type-help-text-displays-correct-options|MCP
   server type help text displays correct options]]'
 - '[[Changes/OpenCode/2026-01-04-18-apps-and-integrations-changes-in-v1-1-1|18 Apps
   and Integrations changes in v1.1.1]]'
-- '[[Changes/ElevenLabs/2026-01-05-sdk-releases|SDK Releases]]'
 source_release: '[[Releases/OpenCode/opencode-2026-01-05-v1-1-3-53212bb5|opencode-2026-01-05-v1-1-3-53212bb5]]'
 source_type: opencode_changelog
 theme: apps-integrations
@@ -66,6 +67,8 @@ type: change
 # Terminal Add description for MCP command in documentation
 
 **OpenCode** · 2026-01-05 · [[Themes/apps-integrations|Apps and Integrations]] · [Official source](https://opencode.ai/changelog/v1.1.3) · from [[Releases/OpenCode/opencode-2026-01-05-v1-1-3-53212bb5|v1.1.3]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -92,14 +95,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Apps and Integrations
 
-- Earlier: 2026-01-05 · ElevenLabs · [[Changes/ElevenLabs/2026-01-05-sdk-releases|SDK Releases]]
+- Earlier: 2026-01-04 · OpenCode · [[Changes/OpenCode/2026-01-04-18-apps-and-integrations-changes-in-v1-1-1|18 Apps and Integrations changes in v1.1.1]]
 - Later: 2026-01-06 · Cline · [[Changes/Cline/2026-01-06-exclude-binary-files-without-extensions-from-diffs|Exclude binary files without extensions from diffs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

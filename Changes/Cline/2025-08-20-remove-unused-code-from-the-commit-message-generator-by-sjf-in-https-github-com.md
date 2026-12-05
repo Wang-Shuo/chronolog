@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: b5d64479556451180b1bfc6db5b8e8444a84ad549f15e02759e6fd2c9ac03b54
+machine_hash: e62a4ae744d632d3b55af5a034cd07dbf1d58a4e75901d11f00d9c843918c828
 product: cline
 product_name: Cline
 record:
@@ -40,6 +40,12 @@ record:
   theme: developer-workflow
   theme_matches: []
   theme_resolution: manual-semantic-rule-v1
+  theme_review:
+    rationale: The archived excerpt supports this product/theme scope.
+    reviewed_on: '2026-11-10'
+    reviewer: Codex · archived-evidence semantic review
+    source_sha256: ca9030035c1c817a7d7c2560dee07d7d869176245ea8c1d7e62bd330a21c19ff
+    theme: developer-workflow
   title: Remove unused code from the commit-message-generator
   type: change
 related_changes:
@@ -60,6 +66,8 @@ type: change
 # Remove unused code from the commit-message-generator
 
 **Cline** · 2025-08-20 · [[Themes/developer-workflow|Developer Workflow]] · [Official source](https://github.com/cline/cline/releases/tag/v3.26.0) · from [[Releases/Cline/cline-2025-08-20-v3-26-0-github-241074389-d79f2faa|v3.26.0]]
+
+Theme classification reviewed: 2026-11-10 · Codex · archived-evidence semantic review. This is not a capability launch-date review.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,7 +95,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
+- Earliest classified record in the tracked set (unreviewed): 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

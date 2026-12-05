@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: pricing
-machine_hash: e0adbe3d851da0cbd46dffdf7bf8b604a12cdd136dec9d0f6fb515b40dfbf8d0
+machine_hash: 9989119ccbad1f72bf8fb0399fa8c0374d86af72affd0b1699cdfae1b19fe80a
 product: descript
 product_name: Descript
 record:
@@ -63,6 +63,8 @@ type: change
 # Drive administrators CANNOT
 
 **Descript** · 2024-01-10 · [[Themes/pricing-model|Pricing Model]] · Pricing · [Official source](https://feedback.descript.com/changelog/release-version-80) · from [[Releases/Descript/descript-2024-01-10-659d7ecd3c8af3aabfb226c7-4effc43f|Release Version 80]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -94,7 +96,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

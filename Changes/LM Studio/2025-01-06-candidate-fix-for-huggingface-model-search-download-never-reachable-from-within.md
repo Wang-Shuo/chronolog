@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 13d4b31cee7b99c99cbc14749da6315aa05d6b821e6b203dc6b83e04b8e5b30d
+machine_hash: ee023d251c8f869c5877d57877ca61844a835068ffea5d03d62e5bf386c9c0ef
 product: lm-studio
 product_name: LM Studio
 record:
@@ -61,6 +61,8 @@ type: change
 # Candidate fix for huggingface model search, download never reachable from within…
 
 **LM Studio** · 2025-01-06 · [[Themes/model-support|Model Support]] · [Official source](https://lmstudio.ai/changelog/lmstudio/lmstudio-v0.3.6) · from [[Releases/LM Studio/lm-studio-2025-01-06-0-3-6-d7e261dd|LM Studio 0.3.6]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,7 +89,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

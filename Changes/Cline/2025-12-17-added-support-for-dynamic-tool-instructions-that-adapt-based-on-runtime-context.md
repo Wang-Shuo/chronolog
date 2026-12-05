@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 2af51bbe5a118274b1efd6c002f80418e0e2db11bffa7c7dd1bbfc598a27a3a7
+machine_hash: 9ef21a7ca7bc8660049d155dc526d335f8ecb2ae28110d52d3528508add7c310
 product: cline
 product_name: Cline
 record:
@@ -61,6 +61,8 @@ type: change
 # Added support for dynamic tool instructions that adapt based on runtime context…
 
 **Cline** · 2025-12-17 · [[Themes/context-window|Context Window]] · [Official source](https://github.com/cline/cline/releases/tag/v3.44.1) · from [[Releases/Cline/cline-2025-12-17-v3-44-1-github-270974831-0dc2be07|v3.44.1]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -83,7 +85,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 7f84b9e606790ec3facd961973d748e1f2cd0ac2318ff4bf1cc86adc033bca36
+machine_hash: d36e444a6fcc68e7a12680bb64a59f2f1525661a1e4f1bceeaf9557e6a522fd6
 product: notion
 product_name: Notion
 record:
@@ -52,8 +52,8 @@ record:
   title: "Show backlinks in a popup, or hide them \U0001F5EF️"
   type: change
 related_changes:
-- '[[Changes/Raycast/2020-10-21-root-search-added-initial-command-suggestions-based-on-the-onboarding-selections|Root
-  Search : Added initial command suggestions based on the onboarding selections]]'
+- '[[Changes/Raycast/2020-10-21-root-search-installed-chrome-apps-can-now-also-be-found-and-launched-via-root-se|Root
+  Search : Installed Chrome apps can now also be found and launched via root search]]'
 - '[[Changes/Descript/2020-11-10-now-you-can-drag-a-file-on-to-a-selection-of-text-to-make-sure-that-the-length-o|Drag
   file onto a selection]]'
 - '[[Changes/Descript/2020-11-10-in-addition-to-full-screen-descript-now-supports-theater-mode-on-your-published|Theater
@@ -69,6 +69,8 @@ type: change
 # Show backlinks in a popup, or hide them 🗯️
 
 **Notion** · 2020-11-11 · [[Themes/interface-experience|Interface Experience]] · Launch · [Official source](https://www.notion.com/releases/2020-11-11) · from [[Releases/Notion/notion-2020-11-11-https-www-notion-com-releases-2020-11-11-02a5341a|Notion 2.10, now with Timeline 🕗]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -96,7 +98,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

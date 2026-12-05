@@ -1,24 +1,24 @@
 ---
 card_id: claude-2026-07-07-ef39fb
 date: '2026-07-07'
-description: 'Claude · 2026-07-07 · Mobile and Desktop: Claude Cowork is now available
-  on web and mobile in addition to desktop. We are rolling this capability out over
-  the…'
+description: 'Claude · 2026-07-07 · Agent Mode: Claude Cowork is now available on
+  web and mobile in addition to desktop. We are rolling this capability out over the
+  next…'
 diffusion:
-  first_in_tracked: '[[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command
-    + R to insert a speaker label (ctrl + R on Windows)]]'
+  first_in_tracked: '[[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents,
+    new docs]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 2795
+  lag_days: 1097
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
-  theme: mobile-desktop
+  theme: agent-mode
   tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: expansion
-machine_hash: e67bc19d4f9682d701f82f617da3a3b04ebf93b5aa7d48e0eaea1a3c14d8c646
+machine_hash: c63da7bf0a549e704f71592fc26a388e7455e7a9202c5c26a7323295a950aa89
 product: claude
 product_name: Claude
 record:
@@ -52,19 +52,27 @@ record:
   slug: claude-cowork-on-web-and-mobile
   source_release: claude-2026-07-07-2026-07-07-3495f67b
   source_type: claude_changelog
-  theme: mobile-desktop
+  theme: agent-mode
+  theme_resolution: evidence-bound-semantic-review-v1
+  theme_review:
+    rationale: Remote Cowork sessions continue independently of the device; scheduling
+      is one part of execution.
+    reviewed_on: '2026-11-10'
+    reviewer: Codex · archived-evidence semantic review
+    source_sha256: d4fae72eb5829c568ec784cac0d03a91dc3fbb04d36b15318629f893fb49423e
+    theme: agent-mode
   title: Claude Cowork on web and mobile
   type: change
 related_changes:
-- '[[Changes/Lovable/2026-07-06-lovable-desktop-app-is-now-on-windows|Lovable Desktop
-  app is now on Windows]]'
-- '[[Changes/OpenCode/2026-07-06-14-mobile-and-desktop-changes-in-v1-17-14|14 Mobile
-  and Desktop changes in v1.17.14]]'
-- '[[Changes/Superwhisper/2026-07-06-now-requires-macos-14-or-later|Now requires macOS
-  14 or later]]'
+- '[[Changes/Kimi Code/2026-07-06-web-replace-the-swarm-footer-with-a-single-inline-tool-card-that-shows-live-suba|web:
+  Replace the swarm footer with a single inline tool card that shows live…]]'
+- '[[Changes/OpenHands/2026-07-06-9-agent-mode-changes-in-1-9-0|9 Agent Mode changes
+  in 1.9.0]]'
+- '[[Changes/Runway/2026-07-06-agent-can-now-read-pdfs-you-upload-pulling-their-content-directly-into-generatio|PDF
+  Input for Agent]]'
 source_release: '[[Releases/Claude/claude-2026-07-07-2026-07-07-3495f67b|claude-2026-07-07-2026-07-07-3495f67b]]'
 source_type: claude_changelog
-theme: mobile-desktop
+theme: agent-mode
 title: Claude Cowork on web and mobile
 type: change
 ---
@@ -72,7 +80,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # Claude Cowork on web and mobile
 
-**Claude** · 2026-07-07 · [[Themes/mobile-desktop|Mobile and Desktop]] · Expansion · [Official source](https://support.claude.com/en/articles/12138966-release-notes#h_06f5924d74) · from [[Releases/Claude/claude-2026-07-07-2026-07-07-3495f67b|Claude updates — 2026-07-07]]
+**Claude** · 2026-07-07 · [[Themes/agent-mode|Agent Mode]] · Expansion · [Official source](https://support.claude.com/en/articles/12138966-release-notes#h_06f5924d74) · from [[Releases/Claude/claude-2026-07-07-2026-07-07-3495f67b|Claude updates — 2026-07-07]]
+
+Theme classification reviewed: 2026-11-10 · Codex · archived-evidence semantic review. This is not a capability launch-date review.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -88,16 +98,16 @@ type: change
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Mobile and Desktop
+## Nearby in Agent Mode
 
-- Earlier: 2026-07-06 · Superwhisper · [[Changes/Superwhisper/2026-07-06-now-requires-macos-14-or-later|Now requires macOS 14 or later]]
-- Later: 2026-07-07 · GitHub Copilot CLI · [[Changes/GitHub Copilot CLI/2026-07-07-3-mobile-and-desktop-changes-in-v1-0-69|3 Mobile and Desktop changes in v1.0.69]]
+- Earlier: 2026-07-06 · Runway · [[Changes/Runway/2026-07-06-agent-can-now-read-pdfs-you-upload-pulling-their-content-directly-into-generatio|PDF Input for Agent]]
+- Later: 2026-07-07 · Claude Code · [[Changes/Claude Code/2026-07-07-2-agent-mode-changes-in-v2-1-203|2 Agent Mode changes in v2.1.203]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: c977ae18213dd2886a19fbbf01670445ef61074d77d8842abe8edafc12f4e779
+machine_hash: 007cdf82c37bcab34dcdf25a1b9c23b4099fdca0d694bb99812bda8d0ea479e1
 product: ollama
 product_name: Ollama
 record:
@@ -72,6 +72,8 @@ type: change
 # iGPU can now offload vision models with padding to fit available memory
 
 **Ollama** · 2026-07-06 · [[Themes/reliability-performance|Reliability and Performance]] · [Official source](https://github.com/ollama/ollama/releases/tag/v0.31.2) · from [[Releases/Ollama/ollama-2026-07-06-v0-31-2-github-349919612-5857a6ed|v0.31.2]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -97,7 +99,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

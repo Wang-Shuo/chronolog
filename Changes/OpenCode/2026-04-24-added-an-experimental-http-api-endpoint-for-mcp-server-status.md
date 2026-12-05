@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: b4de918767ef889411263b062b453fcda2362daf98605de8ca344e0be3d98e4c
+machine_hash: 1eba69e0db47c38088261af1bf4678431314d26b4084326c5540c054c7256741
 product: opencode
 product_name: OpenCode
 record:
@@ -41,10 +41,9 @@ record:
   title: Added an experimental HTTP API endpoint for MCP server status
   type: change
 related_changes:
-- '[[Changes/Lovable/2026-04-24-saml-2-0-single-sign-on-for-your-apps|SAML 2.0 single
-  sign-on for your apps]]'
 - '[[Changes/Lovable/2026-04-24-chat-connectors-sentry-mcp|Chat connectors: Sentry
   MCP]]'
+- '[[Changes/Lovable/2026-04-24-lovable-desktop-app|Lovable desktop app]]'
 - '[[Changes/Open WebUI/2026-04-24-2-apps-and-integrations-changes-in-v0-9-2|2 Apps
   and Integrations changes in v0.9.2]]'
 source_release: '[[Releases/OpenCode/opencode-2026-04-24-v1-14-24-56e05bec|opencode-2026-04-24-v1-14-24-56e05bec]]'
@@ -58,6 +57,8 @@ type: change
 # Added an experimental HTTP API endpoint for MCP server status
 
 **OpenCode** · 2026-04-24 · [[Themes/apps-integrations|Apps and Integrations]] · Launch · [Official source](https://opencode.ai/changelog/v1.14.24) · from [[Releases/OpenCode/opencode-2026-04-24-v1-14-24-56e05bec|v1.14.24 + 1]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -84,7 +85,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

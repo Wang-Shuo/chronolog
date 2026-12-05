@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 96c577c89e69cf61523ee3719bab4d62186bbc23088dd0ccddb366bf6cad6bb6
+machine_hash: c3dd3741f9896b4fe7de9af7bdb81fb6a0a99534c505a6b5f2ab4bcf6c056eb1
 product: qoder
 product_name: Qoder
 record:
@@ -68,6 +68,8 @@ type: change
 # **Harness for complex tasks**
 
 **Qoder** · 2026-08-27 · [[Themes/safety-privacy|Safety and Privacy]] · [Official source](https://changelog.qoder.com/app#0.1.0) · from [[Releases/Qoder/qoder-2026-08-27-0-1-0-908a5947|Qoder 0.1.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -79,8 +81,7 @@ type: change
 <!-- chronolog:begin region="context" -->
 ## Also in this release
 
-- [[Changes/Qoder/2026-08-27-as-coding-becomes-a-universal-capability-a-coding-agent-gives-anyone-the-power-t|As Coding becomes a universal capability, a coding agent gives anyone the power…]] · Agent Mode
-- [[Changes/Qoder/2026-08-27-works-in-real-environments-with-browser-use-and-computer-use-qoder-can-operate-w|Works in real environments]] · Mobile and Desktop
+- [[Changes/Qoder/2026-08-27-works-in-real-environments-with-browser-use-and-computer-use-qoder-can-operate-w|Works in real environments]] · Agent Mode
 - [[Changes/Qoder/2026-08-27-an-ecosystem-that-connects-with-70-plugins-20-000-skills-and-40-connectors-qoder|An ecosystem that connects]] · Collaboration
 - [[Changes/Qoder/2026-08-27-hello-world|Hello, World!]] · Agent Mode
 - [[Changes/Qoder/2026-08-27-act-proactive-qoder-does-more-than-respond-to-instructions-it-proactively-brings|Act Proactive: Qoder does more than respond to instructions]] · Automation and Scheduling
@@ -98,7 +99,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

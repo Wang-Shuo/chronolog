@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: c900cc33c55020543595cfb8661be55b8c028c782b9cd453e2b6fd1e301aee0f
+machine_hash: cdd2545e978b5fd79760cefdbfe864acfd1acb8e266e9238e7cdabb627cb8c97
 product: descript
 product_name: Descript
 record:
@@ -78,6 +78,8 @@ type: change
 # Play your script while recording B-roll
 
 **Descript** · 2025-12-20 · [[Themes/editor-experience|Editor Experience]] · Launch · [Official source](https://feedback.descript.com/changelog/release-roundupdecember-20th-2025) · from [[Releases/Descript/descript-2025-12-20-6945e963a88aa53ad74ae6ad-f9e37c73|Release roundup—December 20th, 2025]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -110,7 +112,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

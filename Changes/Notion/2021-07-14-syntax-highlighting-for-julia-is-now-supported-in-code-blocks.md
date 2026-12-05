@@ -7,7 +7,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 0091f9e80db58b82bc39bc3a58b23a56cc38866c5d554a1cd1a250a2a46a2cf1
+machine_hash: b211b0d863f8710fa29cdb5adfe2b326b665c21426a0d93e027287dceb1b896a
 product: notion
 product_name: Notion
 record:
@@ -56,7 +56,7 @@ type: change
 ## Also in this release
 
 - [[Changes/Notion/2021-07-14-new-api-integration-with-back|New API integration with Back]] · Apps and Integrations
-- [[Changes/Notion/2021-07-14-brand-new-formatting-toolbar-on-ios-android|Brand new formatting toolbar on iOS & Android]] · Mobile and Desktop
+- [[Changes/Notion/2021-07-14-brand-new-formatting-toolbar-on-ios-android|Brand new formatting toolbar on iOS & Android]] · Reliability and Performance
 - [[Changes/Notion/2021-07-14-better-quote-blocks|Better quote blocks]] · Interface Experience
 - [[Changes/Notion/2021-07-14-public-pages-are-now-hosted-at-yourdomain-notion-site|Public pages are now hosted at yourdomain.notion.site]] · Collaboration
 - [[Changes/Notion/2021-07-14-we-now-have-hand-picked-sans-and-serif-typefaces-for-chinese-simplified-traditio|We now have hand-picked sans and serif typefaces for Chinese…]] · Interface Experience

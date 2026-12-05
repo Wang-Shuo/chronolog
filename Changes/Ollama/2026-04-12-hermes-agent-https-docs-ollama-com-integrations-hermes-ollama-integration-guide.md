@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: launch
-machine_hash: d13b666a52eb3d163d02aa7fa7b1683f291d5139cae53f03cca0067c5120f528
+machine_hash: 0d3c9e2f083a4c5996612a2cc8cc7d968f983f0063e5ef3b2f25c66b9f16747c
 product: ollama
 product_name: Ollama
 record:
@@ -70,6 +70,8 @@ type: change
 # [Hermes agent](https://docs.ollama.com/integrations/hermes) Ollama integration guide…
 
 **Ollama** · 2026-04-12 · [[Themes/apps-integrations|Apps and Integrations]] · Launch · [Official source](https://github.com/ollama/ollama/releases/tag/v0.20.6) · from [[Releases/Ollama/ollama-2026-04-12-v0-20-6-github-308091566-8f92268a|v0.20.6]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -94,7 +96,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

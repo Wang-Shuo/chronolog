@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 2aa8e5a5b40f64945df6977fe6df4a90c3824ab594ef4c4f54b15aebbdd7edc9
+machine_hash: cfd018e6a25c720829864eade597d496d334c1ce10704c2602d08327dc4ca46f
 product: dify
 product_name: Dify
 record:
@@ -61,6 +61,8 @@ type: change
 # refactor(api): switch to dify_config with Pydantic in controllers and schedule
 
 **Dify** · 2024-07-15 · [[Themes/automation-scheduling|Automation and Scheduling]] · [Official source](https://github.com/langgenius/dify/releases/tag/0.6.14) · from [[Releases/Dify/dify-2024-07-15-0-6-14-github-165452649-ca4802e7|v0.6.14]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -90,7 +92,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-change-gain-with-volume-automation|Change gain, with volume automation]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-change-gain-with-volume-automation|Change gain, with volume automation]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

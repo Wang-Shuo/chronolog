@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 60a316781599d74a8157d88b5b35913bb181fb40365aa80e4e89b44908135235
+machine_hash: 5b458668b0e490d6b76383929ab634e618daeeee08d626e58caeb71d95cb5574
 product: midjourney
 product_name: Midjourney
 record:
@@ -59,8 +59,8 @@ record:
   title: ORGANIZATION IMPROVEMENTS
   type: change
 related_changes:
-- '[[Changes/Raycast/2026-10-05-file-search-the-file-indexer-uses-about-60-less-memory-when-it-updates-its-index-ee1d12|File
-  Search : The file indexer uses about 60% less memory when it updates its index]]'
+- '[[Changes/OpenClaw/2026-10-03-2-memory-and-personalization-changes-in-v2026-9-8|2
+  Memory and Personalization changes in v2026.9.8]]'
 - '[[Changes/Codex CLI/2026-10-07-49876-remove-personality-plumbing-from-the-tui-etraut-openai|♯49876
   Remove personality plumbing from the TUI @etraut-openai]]'
 - '[[Changes/Codex CLI/2026-10-08-51223-remove-legacy-personality-template-metadata-rhan-oai|♯51223
@@ -76,6 +76,8 @@ type: change
 # ORGANIZATION IMPROVEMENTS
 
 **Midjourney** · 2026-10-08 · [[Themes/memory|Memory and Personalization]] · Launch · [Official source](https://updates.midjourney.com/alpha-changelog-10-7-26/) · from [[Releases/Midjourney/midjourney-2026-10-08-https-updates-midjourney-com-alpha-changelog-10-7-26-cf436888|Alpha Changelog - 10/7/26]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -90,7 +92,7 @@ type: change
 - [[Changes/Midjourney/2026-10-08-shared-folders|SHARED FOLDERS]] · Collaboration
 - [[Changes/Midjourney/2026-10-08-thinking-mode|THINKING MODE]] · Editor Experience
 - [[Changes/Midjourney/2026-10-08-prompt-bar-video|PROMPT BAR & VIDEO]] · Video Generation
-- [[Changes/Midjourney/2026-10-08-polish-bugs|POLISH & BUGS]] · Pricing Model
+- [[Changes/Midjourney/2026-10-08-polish-bugs|POLISH & BUGS]] · Interface Experience
 - [[Changes/Midjourney/2026-10-08-here-s-this-week-s-round-of-changes-on-alpha-midjourney-com-the-highlight-this-w|here's this week's round of changes on alpha.midjourney.com]] · Collaboration
 <!-- chronolog:end -->
 
@@ -104,7 +106,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-20 · ChatGPT · [[Changes/ChatGPT/2023-07-20-we-re-starting-to-roll-out-custom-instructions-giving-you-more-control-over-chat-37833c|Custom instructions are rolling out in beta]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-20 · ChatGPT · [[Changes/ChatGPT/2023-07-20-we-re-starting-to-roll-out-custom-instructions-giving-you-more-control-over-chat-37833c|Custom instructions are rolling out in beta]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

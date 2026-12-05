@@ -4,10 +4,10 @@ date: '2026-06-11'
 description: 'Suno · 2026-06-11 · Music Generation: Our updated Stem Separation tool
   gives you three ways to extract stems from your music.'
 diffusion:
-  first_in_tracked: '[[Changes/Descript/2019-12-18-makes-it-easier-to-work-with-music-at-the-top-of-a-composition|Drag
-    pinned tracks into negative time -]]'
+  first_in_tracked: '[[Changes/Descript/2022-06-02-replace-script-track|Replace script
+    track]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 2367
+  lag_days: 1470
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 1185a03aaebe76ffc112ce1ecab93d35b38ba9ce757bbf043de61b984ab57577
+machine_hash: 560887f3ec59f3b232a6d553f09d5ed3d1a8ad575320b17ba195e78e841daad6
 product: suno
 product_name: Suno
 record:
@@ -74,6 +74,8 @@ type: change
 # Stem Separation improvements
 
 **Suno** · 2026-06-11 · [[Themes/music-generation|Music Generation]] · [Official source](https://suno.com/release-notes/advanced-stems) · from [[Releases/Suno/suno-2026-06-11-e-advanced-stems-c0cbc219|Stem Separation improvements]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -98,13 +100,13 @@ type: change
 ## Nearby in Music Generation
 
 - Earlier: 2026-06-04 · Suno · [[Changes/Suno/2026-06-04-share-lyrics-from-the-ios-notes-app-the-app-will-transcribe-the-note-in-the-lyri|Share lyrics from the iOS Notes app]]
-- Later: 2026-06-29 · Runway · [[Changes/Runway/2026-06-29-generate-up-to-120-seconds-of-dynamic-speech-sound-design-and-music-with-simple|Seed Audio 1.0]]
+- Later: 2026-07-07 · Suno · [[Changes/Suno/2026-07-07-answer-4-questions-about-your-team-and-suno-creates-a-song-made-just-for-them|Answer 4 questions about your team and Suno creates a song made just for them]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-12-18 · Descript · [[Changes/Descript/2019-12-18-makes-it-easier-to-work-with-music-at-the-top-of-a-composition|Drag pinned tracks into negative time -]]
+- Earliest classified record in the tracked set (unreviewed): 2022-06-02 · Descript · [[Changes/Descript/2022-06-02-replace-script-track|Replace script track]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

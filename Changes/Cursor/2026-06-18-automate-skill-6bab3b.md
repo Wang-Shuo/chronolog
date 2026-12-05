@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: launch
-machine_hash: f8b92e941992078df56ebc8c0102dda7af43ecec5475b9e340cd1cc71a7facb9
+machine_hash: cace201a3d58e69775dc29749989dbc3a6b1de96a376188941a1789dcb03ae5e
 product: cursor
 product_name: Cursor
 record:
@@ -62,6 +62,8 @@ type: change
 # /automate skill
 
 **Cursor** · 2026-06-18 · [[Themes/automation-scheduling|Automation and Scheduling]] · Launch · [Official source](https://cursor.com/changelog/06-18-26) · from [[Releases/Cursor/cursor-2026-06-18-3-8-https-cursor-com-changelog-06-18-26-0b493e15|Improvements to Cursor Automations]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -93,7 +95,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-change-gain-with-volume-automation|Change gain, with volume automation]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-change-gain-with-volume-automation|Change gain, with volume automation]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

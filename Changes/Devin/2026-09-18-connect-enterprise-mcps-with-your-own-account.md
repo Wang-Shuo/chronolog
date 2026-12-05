@@ -1,23 +1,25 @@
 ---
 card_id: devin-2026-09-18-fa0ef0
 date: '2026-09-18'
-description: 'Devin · 2026-09-18 · Enterprise and Administration: Developers can authenticate
-  enterprise MCPs that use individual OAuth from All organizations → Customize →…'
+description: 'Devin · 2026-09-18 · Account and Access: Developers can authenticate
+  enterprise MCPs that use individual OAuth from All organizations → Customize → MCPs
+  →…'
 diffusion:
-  first_in_tracked: '[[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export
-    members as CSV (for Enterprise Plans) Quickly download a list of the people…]]'
+  first_in_tracked: "[[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign
+    into Notion with your Apple ID \U0001F5DD️ The perfect combination of speedy and
+    secure]]"
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 2439
+  lag_days: 2243
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
-  theme: enterprise-admin
+  theme: account-access
   tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 1589d36b284d5101fde3582ecf98b243e01942122c96197826e3f11ba8e65314
+machine_hash: b99ca6a74d6de006725dba5120e411beebc1606d77a4a05f75e2229f6290f382
 product: devin
 product_name: Devin
 record:
@@ -40,19 +42,20 @@ record:
   slug: connect-enterprise-mcps-with-your-own-account
   source_release: devin-2026-09-18-2026-09-18-bb95ac6d
   source_type: devin_changelog
-  theme: enterprise-admin
+  theme: account-access
+  theme_resolution: semantic-boundary-review-v1
   title: Connect Enterprise MCPs with Your Own Account
   type: change
 related_changes:
-- '[[Changes/Claude Code/2026-09-18-2-enterprise-and-administration-changes-in-v2-1-277|2
-  Enterprise and Administration changes in v2.1.277]]'
-- '[[Changes/Devin/2026-09-18-require-session-access-for-pr-comments-org-setting|"Require
-  Session Access for PR Comments" Org Setting]]'
-- '[[Changes/Devin/2026-09-18-enterprise-api-audit-logs-pagination|Enterprise API:
-  Audit-Logs Pagination]]'
+- '[[Changes/Claude Code/2026-09-17-added-the-signed-in-account-to-claude-apps-gateway-sign-in-when-the-gateway-name|Added
+  the signed-in account to Claude apps gateway sign-in]]'
+- '[[Changes/Codex CLI/2026-09-17-6-account-and-access-changes-in-rust-v0-155-0|6
+  Account and Access changes in rust-v0.155.0]]'
+- '[[Changes/Runway/2026-09-17-runway-is-now-available-as-a-plugin-in-grok-bot-sign-in-with-your-runway-account|Runway
+  MCP for Grok Bot]]'
 source_release: '[[Releases/Devin/devin-2026-09-18-2026-09-18-bb95ac6d|devin-2026-09-18-2026-09-18-bb95ac6d]]'
 source_type: devin_changelog
-theme: enterprise-admin
+theme: account-access
 title: Connect Enterprise MCPs with Your Own Account
 type: change
 ---
@@ -60,7 +63,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # Connect Enterprise MCPs with Your Own Account
 
-**Devin** · 2026-09-18 · [[Themes/enterprise-admin|Enterprise and Administration]] · Launch · [Official source](https://docs.devin.ai/release-notes/2026) · from [[Releases/Devin/devin-2026-09-18-2026-09-18-bb95ac6d|Devin updates — 2026-09-18]]
+**Devin** · 2026-09-18 · [[Themes/account-access|Account and Access]] · Launch · [Official source](https://docs.devin.ai/release-notes/2026) · from [[Releases/Devin/devin-2026-09-18-2026-09-18-bb95ac6d|Devin updates — 2026-09-18]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,16 +92,16 @@ type: change
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Enterprise and Administration
+## Nearby in Account and Access
 
-- Earlier: 2026-09-18 · Claude Code · [[Changes/Claude Code/2026-09-18-2-enterprise-and-administration-changes-in-v2-1-277|2 Enterprise and Administration changes in v2.1.277]]
-- Later: 2026-09-19 · OpenClaw · [[Changes/OpenClaw/2026-09-19-2-enterprise-and-administration-changes-in-v2026-9-5|2 Enterprise and Administration changes in v2026.9.5]]
+- Earlier: 2026-09-17 · Runway · [[Changes/Runway/2026-09-17-runway-is-now-available-as-a-plugin-in-grok-bot-sign-in-with-your-runway-account|Runway MCP for Grok Bot]]
+- Later: 2026-09-19 · OpenClaw · [[Changes/OpenClaw/2026-09-19-28-account-and-access-changes-in-v2026-9-5|28 Account and Access changes in v2026.9.5]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

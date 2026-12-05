@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 687cd8c6aca6f4f5ca933a7d7ea5282247bc21dc937da4ee102553b431a7f9b1
+machine_hash: da66ac9ceb6a8f5fc4c9982105d4f287b472a3ec610aa018a91f4fa3a6abb83a
 product: v0
 product_name: v0
 record:
@@ -61,6 +61,8 @@ type: change
 # Blocked sending new messages when pending edits exist
 
 **v0** · 2026-01-12 · [[Themes/editor-experience|Editor Experience]] · [Official source](https://v0.app/changelog#2026-01-12) · from [[Releases/v0/v0-2026-01-12-2026-01-12-102f5bca|Bug fixes and improvements for Jan 12th]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -83,7 +85,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

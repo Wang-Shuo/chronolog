@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 82891f95ab7f62c6fddefdf75589d68f8a7b960a95cbf232ce794581d1270049
+machine_hash: 2e2827c34603d5665cf5fdcaed076efe59b23f2d5b3a008f8e72abb2efe17b83
 product: midjourney
 product_name: Midjourney
 record:
@@ -60,6 +60,8 @@ type: change
 # --sv 4 A new version of sv2 that with improved performance (this is default)
 
 **Midjourney** · 2024-03-21 · [[Themes/reliability-performance|Reliability and Performance]] · [Official source](https://updates.midjourney.com/new-style-refs-and/) · from [[Releases/Midjourney/midjourney-2024-03-21-https-updates-midjourney-com-new-style-refs-and-5c98cf33|New Style Refs and the return of free GPU hours]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,7 +88,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

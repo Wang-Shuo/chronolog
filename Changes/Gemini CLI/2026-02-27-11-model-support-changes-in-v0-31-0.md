@@ -1,30 +1,20 @@
 ---
 card_id: gemini-cli-2026-02-27-175cc9
 date: '2026-02-27'
-description: 'Gemini CLI · 2026-02-27 · Model Support: 11 changes in Release v0.31.0
+description: 'Gemini CLI · 2026-02-27 · Other changes: 11 changes in Release v0.31.0
   — docs: clarify preflight instructions in GEMINI.md by @NTaylorMullen in…'
-diffusion:
-  first_in_tracked: '[[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We
-    made more improvements to the ChatGPT model!]]'
-  inference: No adoption, equivalence, or causation claim.
-  lag_days: 1145
-  relation: same-theme-chronology
-  role: later-observed
-  scope: tracked-products-only
-  theme: model-support
-  tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: c202a23831fa78cb08022363c940bc5eaf80f30dc12b17b03d783ef3a1a2baaa
+machine_hash: 5096d014d24d24971f3904c062223a87774c2bbabd6009f87db8e2dc6006e5cc
 product: gemini-cli
 product_name: Gemini CLI
 record:
   card_id: gemini-cli-2026-02-27-175cc9
   comparison: ''
   date: '2026-02-27'
-  description: 'Gemini CLI — Release v0.31.0: 11 Model Support changes'
+  description: 'Gemini CLI — Release v0.31.0: 11 other changes'
   evidence:
   - quote: 'docs: clarify preflight instructions in GEMINI.md by @NTaylorMullen in
       https://github.com/google-gemini/gemini-cli/pull/19377'
@@ -64,26 +54,22 @@ record:
   slug: 11-model-support-changes-in-v0-31-0
   source_release: gemini-cli-2026-02-27-v0-31-0-github-291545882-debd3ec1
   source_type: github_releases
-  theme: model-support
-  title: 11 Model Support changes in v0.31.0
+  theme: uncategorized
+  theme_resolution: semantic-boundary-review-v1
+  theme_review_reason: semantic boundary requires source-context review
+  title: 11 other changes in v0.31.0
   type: change
-related_changes:
-- '[[Changes/Windsurf/2026-02-25-new-model-picker|New Model Picker]]'
-- '[[Changes/Codex CLI/2026-02-26-4-model-support-changes-in-rust-v0-106-0|4 Model
-  Support changes in rust-v0.106.0]]'
-- '[[Changes/Cline/2026-02-27-4-model-support-changes-in-v3-68-0|4 Model Support changes
-  in v3.68.0]]'
 source_release: '[[Releases/Gemini CLI/gemini-cli-2026-02-27-v0-31-0-github-291545882-debd3ec1|gemini-cli-2026-02-27-v0-31-0-github-291545882-debd3ec1]]'
 source_type: github_releases
-theme: model-support
-title: 11 Model Support changes in v0.31.0
+theme: uncategorized
+title: 11 other changes in v0.31.0
 type: change
 ---
 
 <!-- chronolog:begin region="header" -->
-# 11 Model Support changes in v0.31.0
+# 11 other changes in v0.31.0
 
-**Gemini CLI** · 2026-02-27 · [[Themes/model-support|Model Support]] · Digest · [Official source](https://github.com/google-gemini/gemini-cli/releases/tag/v0.31.0) · from [[Releases/Gemini CLI/gemini-cli-2026-02-27-v0-31-0-github-291545882-debd3ec1|Release v0.31.0]]
+**Gemini CLI** · 2026-02-27 · Other changes · Digest · [Official source](https://github.com/google-gemini/gemini-cli/releases/tag/v0.31.0) · from [[Releases/Gemini CLI/gemini-cli-2026-02-27-v0-31-0-github-291545882-debd3ec1|Release v0.31.0]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -131,16 +117,11 @@ Source: https://github.com/google-gemini/gemini-cli/releases/tag/v0.31.0
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Model Support
 
-- Earlier: 2026-02-27 · Cline · [[Changes/Cline/2026-02-27-4-model-support-changes-in-v3-68-0|4 Model Support changes in v3.68.0]]
-- Later: 2026-02-27 · LM Studio · [[Changes/LM Studio/2026-02-27-connect-to-remote-instances-of-lm-studio-load-your-models-and-use-them-as-if-the|Connect to remote instances of LM Studio, load your models, and use them as if they…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
-## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

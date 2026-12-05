@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 94bf9445b7552ad5765b44ccaf32cb5c4a855c6855b5d27a2169939099a03071
+machine_hash: 1710a7144af215090e0458a3964cb2f48286b5b6f2354e2557d4f7a47e063253
 product: kimi-code
 product_name: Kimi Code
 record:
@@ -44,10 +44,9 @@ record:
   title: Allow long-running foreground commands and subagents to be moved into background…
   type: change
 related_changes:
+- '[[Changes/ElevenLabs/2026-06-22-elevenagents|ElevenAgents]]'
 - '[[Changes/ElevenLabs/2026-06-22-elevenagents-c51c4d|ElevenAgents]]'
 - '[[Changes/ElevenLabs/2026-06-22-elevenagents-ee09f3|ElevenAgents]]'
-- '[[Changes/Google Antigravity/2026-06-22-new-entries-in-the-sensitive-paths-list-vscode-and-cache-are-now-recognized-as-s|New
-  entries in the sensitive paths list]]'
 source_release: '[[Releases/Kimi Code/kimi-code-2026-06-22-0-19-0-b83b2066|kimi-code-2026-06-22-0-19-0-b83b2066]]'
 source_type: kimi_code_changelog
 theme: agent-mode
@@ -59,6 +58,8 @@ type: change
 # Allow long-running foreground commands and subagents to be moved into background…
 
 **Kimi Code** · 2026-06-22 · [[Themes/agent-mode|Agent Mode]] · [Official source](https://github.com/MoonshotAI/kimi-code/blob/main/docs/en/release-notes/changelog.md) · from [[Releases/Kimi Code/kimi-code-2026-06-22-0-19-0-b83b2066|Kimi Code 0.19.0 (2026-06-22)]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -81,14 +82,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Agent Mode
 
-- Earlier: 2026-06-22 · Google Antigravity · [[Changes/Google Antigravity/2026-06-22-new-entries-in-the-sensitive-paths-list-vscode-and-cache-are-now-recognized-as-s|New entries in the sensitive paths list]]
+- Earlier: 2026-06-22 · ElevenLabs · [[Changes/ElevenLabs/2026-06-22-elevenagents-ee09f3|ElevenAgents]]
 - Later: 2026-06-23 · GitHub Copilot CLI · [[Changes/GitHub Copilot CLI/2026-06-23-6-agent-mode-changes-in-v1-0-64|6 Agent Mode changes in v1.0.64]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 0b4504d2e8bf4521f458b3c1e197d349734a83607765207132a6e8b81481248b
+machine_hash: 3af66f26aaa64e7316894af44e05abfc140ca1fcf28eca019d9f34b0bcb50699
 product: recraft
 product_name: Recraft
 record:
@@ -60,6 +60,8 @@ type: change
 # Recraft adds Ideogram V3 as a new external model
 
 **Recraft** · 2025-07-10 · [[Themes/model-support|Model Support]] · [Official source](https://feedback.recraft.ai/changelog/new-external-model-ideogram-v3) · from [[Releases/Recraft/recraft-2025-07-10-68b01d7fa6627c888b3b5f31-e0b6e09b|New external model: Ideogram V3]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -84,7 +86,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

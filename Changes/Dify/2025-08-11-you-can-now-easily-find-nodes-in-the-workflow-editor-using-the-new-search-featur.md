@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: b41d6d0012a8e2acdcc74dcded15830e64ac825fcbe2aa04be759d1e4141fb1c
+machine_hash: 3f8e5780cc2189c14d5e86251fcbd97b40217e71720f0077f0e3ccf0c347532b
 product: dify
 product_name: Dify
 record:
@@ -63,6 +63,8 @@ type: change
 # Easily find nodes in the workflow editor using the new search feature by @croatialu…
 
 **Dify** · 2025-08-11 · [[Themes/editor-experience|Editor Experience]] · [Official source](https://github.com/langgenius/dify/releases/tag/1.7.2) · from [[Releases/Dify/dify-2025-08-11-1-7-2-github-238903756-6cc5a2a0|v1.7.2]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -97,7 +99,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

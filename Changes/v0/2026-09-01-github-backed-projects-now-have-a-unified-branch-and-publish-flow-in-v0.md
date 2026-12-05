@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: c4979bcf509eef50a058b0630feeb73f14f576c33310dbe0ebbe06f38c626391
+machine_hash: 53cda29e8a6e206d87e7e9c90b3102963eea3fbdbe6fba0975c4c408095b2642
 product: v0
 product_name: v0
 record:
@@ -66,6 +66,8 @@ type: change
 # GitHub-backed projects now have a unified branch-and-Publish flow in v0
 
 **v0** · 2026-09-01 · [[Themes/developer-workflow|Developer Workflow]] · [Official source](https://v0.app/changelog#2026-09-01) · from [[Releases/v0/v0-2026-09-01-2026-09-01-13cb07e2|Publish GitHub projects in one step]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -97,7 +99,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
+- Earliest classified record in the tracked set (unreviewed): 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

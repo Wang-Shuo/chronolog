@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: ed1d2b61a18bbcd05e9ea228cec12623656a3aa2a2149cc5d333b4778a1ebeb1
+machine_hash: 23a806b65f863bd6fb46e112f483949253577125f0af4615b168da236a499a5b
 product: open-webui
 product_name: Open WebUI
 record:
@@ -60,6 +60,8 @@ type: change
 # **🖊️ Typing Indicators in Channels**
 
 **Open WebUI** · 2024-12-27 · [[Themes/collaboration|Collaboration]] · [Official source](https://github.com/open-webui/open-webui/releases/tag/v0.5.2) · from [[Releases/Open WebUI/open-webui-2024-12-27-v0-5-2-github-192450026-62830850|v0.5.2]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -82,13 +84,13 @@ type: change
 ## Nearby in Collaboration
 
 - Earlier: 2024-12-25 · Open WebUI · [[Changes/Open WebUI/2024-12-25-2-collaboration-changes-in-v0-5-0|2 Collaboration changes in v0.5.0]]
-- Later: 2024-12-27 · Replit · [[Changes/Replit/2024-12-27-replit-teams-updates|Replit Teams updates]]
+- Later: 2025-01-03 · Replit · [[Changes/Replit/2025-01-03-the-team-took-some-time-to-recharge-but-updates-keep-coming|The team took some time to recharge, but updates keep coming]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
+- Earliest classified record in the tracked set (unreviewed): 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

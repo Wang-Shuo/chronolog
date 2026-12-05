@@ -1,24 +1,24 @@
 ---
 card_id: raycast-2025-04-30-8990ef
 date: '2025-04-30'
-description: 'Raycast · 2025-04-30 · Mobile and Desktop: The wait is over! Raycast
-  for iOS is finally here after being one of our most requested features. The app
-  brings the…'
+description: 'Raycast · 2025-04-30 · Model Support: The wait is over! Raycast for
+  iOS is finally here after being one of our most requested features. The app brings
+  the…'
 diffusion:
-  first_in_tracked: '[[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command
-    + R to insert a speaker label (ctrl + R on Windows)]]'
+  first_in_tracked: '[[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We
+    made more improvements to the ChatGPT model!]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 2362
+  lag_days: 842
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
-  theme: mobile-desktop
+  theme: model-support
   tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 09209e8a64093c4d9a72581d586a7d823c9e8666a956624a36770295560f16ce
+machine_hash: 346ef91b190ace8589347a5d27fb2404346f19da1b5d2169361df6f612337aac
 product: raycast
 product_name: Raycast
 record:
@@ -57,19 +57,19 @@ record:
   slug: raycast-for-ios-is-here
   source_release: raycast-2025-04-30-macos-v1-1-97-0-79470484
   source_type: raycast_changelog
-  theme: mobile-desktop
+  theme: model-support
+  theme_resolution: semantic-boundary-review-v1
   title: Raycast for iOS is here
   type: change
 related_changes:
-- '[[Changes/Descript/2025-04-10-updates-desktop-app-to-support-configuration-change|Updates
-  desktop app to support configuration change]]'
-- '[[Changes/OpenHands/2025-04-23-addressed-failure-of-docker-containers-to-start-on-windows-by-happyherp-in-https|Addressed
-  failure of Docker containers to start on Windows]]'
-- '[[Changes/Windsurf/2025-04-29-reduced-errors-for-edit-tool-calls-for-windows|Reduced
-  errors for edit tool calls for Windows]]'
+- '[[Changes/Superwhisper/2025-04-29-background-model-loading-nova-3-fixes|Background
+  Model Loading & Nova 3 Fixes]]'
+- '[[Changes/Midjourney/2025-04-30-new-v7-image-model-update|New V7 image model update]]'
+- '[[Changes/Raycast/2025-04-30-3-model-support-changes-in-raycast-macos-v1-1-97-0|3
+  Model Support changes in Raycast macos-v1 1.97.0]]'
 source_release: '[[Releases/Raycast/raycast-2025-04-30-macos-v1-1-97-0-79470484|raycast-2025-04-30-macos-v1-1-97-0-79470484]]'
 source_type: raycast_changelog
-theme: mobile-desktop
+theme: model-support
 title: Raycast for iOS is here
 type: change
 ---
@@ -77,7 +77,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # Raycast for iOS is here
 
-**Raycast** · 2025-04-30 · [[Themes/mobile-desktop|Mobile and Desktop]] · Launch · [Official source](https://www.raycast.com/changelog/macos-v1/1-97-0) · from [[Releases/Raycast/raycast-2025-04-30-macos-v1-1-97-0-79470484|Raycast macos-v1 1.97.0]]
+**Raycast** · 2025-04-30 · [[Themes/model-support|Model Support]] · Launch · [Official source](https://www.raycast.com/changelog/macos-v1/1-97-0) · from [[Releases/Raycast/raycast-2025-04-30-macos-v1-1-97-0-79470484|Raycast macos-v1 1.97.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -105,16 +107,16 @@ type: change
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Mobile and Desktop
+## Nearby in Model Support
 
-- Earlier: 2025-04-29 · Windsurf · [[Changes/Windsurf/2025-04-29-reduced-errors-for-edit-tool-calls-for-windows|Reduced errors for edit tool calls for Windows]]
-- Later: 2025-05-05 · OpenHands · [[Changes/OpenHands/2025-05-05-made-small-tweaks-for-mobile-styles-by-rbren-in-https-github-com-all-hands-ai-op|Made small tweaks for mobile styles]]
+- Earlier: 2025-04-30 · Midjourney · [[Changes/Midjourney/2025-04-30-new-v7-image-model-update|New V7 image model update]]
+- Later: 2025-04-30 · Recraft · [[Changes/Recraft/2025-04-30-cost-per-generation|Cost per generation]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

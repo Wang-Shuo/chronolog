@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: cd4e542e876c008bdfb662387ff506f55c51090030f6b80e4155060081d814f2
+machine_hash: ca6bcf3ffe047548da0f69ad2daeb7d96d4e7abf571e3ebd8f8c64b954e54cab
 product: v0
 product_name: v0
 record:
@@ -64,6 +64,8 @@ type: change
 # 3 Apps and Integrations changes in Grouped tool approvals, richer MCP…
 
 **v0** · 2026-07-07 · [[Themes/apps-integrations|Apps and Integrations]] · Digest · [Official source](https://v0.app/changelog#2026-07-07) · from [[Releases/v0/v0-2026-07-07-2026-07-07-3495f67b|Grouped tool approvals, richer MCP tools, and team deployment policies]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -100,7 +102,7 @@ Source: https://v0.app/changelog#2026-07-07
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

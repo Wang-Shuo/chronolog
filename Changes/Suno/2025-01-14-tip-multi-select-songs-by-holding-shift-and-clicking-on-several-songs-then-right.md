@@ -4,10 +4,10 @@ date: '2025-01-14'
 description: 'Suno · 2025-01-14 · Music Generation: Tip: Multi-select songs by holding
   shift and clicking on several songs. Then right click to move songs in bulk to a…'
 diffusion:
-  first_in_tracked: '[[Changes/Descript/2019-12-18-makes-it-easier-to-work-with-music-at-the-top-of-a-composition|Drag
-    pinned tracks into negative time -]]'
+  first_in_tracked: '[[Changes/Descript/2022-06-02-replace-script-track|Replace script
+    track]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 1854
+  lag_days: 957
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 1c99cacb7a5b4b9c91e9d50e5ba92da258e26ab824232fc677393ae9fed128eb
+machine_hash: 85af8f0175cd0bbe50c395bfd865c08eb7f3220cfcb53a05c2644e0f32dd20b6
 product: suno
 product_name: Suno
 record:
@@ -62,6 +62,8 @@ type: change
 # Tip: Multi-select songs by holding shift and clicking on several songs
 
 **Suno** · 2025-01-14 · [[Themes/music-generation|Music Generation]] · [Official source](https://suno.com/release-notes/new-feature-just-dropped-workspaces) · from [[Releases/Suno/suno-2025-01-14-e-new-feature-just-dropped-workspaces-ded328fa|🚨 New feature just dropped: Workspaces]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,7 +88,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-12-18 · Descript · [[Changes/Descript/2019-12-18-makes-it-easier-to-work-with-music-at-the-top-of-a-composition|Drag pinned tracks into negative time -]]
+- Earliest classified record in the tracked set (unreviewed): 2022-06-02 · Descript · [[Changes/Descript/2022-06-02-replace-script-track|Replace script track]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

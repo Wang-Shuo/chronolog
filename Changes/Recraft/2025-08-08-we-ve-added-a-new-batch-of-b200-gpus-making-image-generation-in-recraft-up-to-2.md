@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: ecfb7216a1e421fc23e26968ea3f9e2369802193f97537bd78fd1c2b4b65182b
+machine_hash: d001e9ce31a5da8d9bbd2559cd15bf027be3411b931b37251706d4960ebaffdf
 product: recraft
 product_name: Recraft
 record:
@@ -72,6 +72,8 @@ type: change
 # 2× faster image generation, 3× faster upscale
 
 **Recraft** · 2025-08-08 · [[Themes/image-generation|Image Generation]] · [Official source](https://feedback.recraft.ai/changelog/2-faster-image-generation-3-faster-upscale) · from [[Releases/Recraft/recraft-2025-08-08-68af500d7776aa8506ccbab7-9902b2b4|2× faster image generation, 3× faster upscale]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -96,7 +98,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-06-26 · Descript · [[Changes/Descript/2023-06-26-text-to-image-generation|Text-to-image generation]]
+- Earliest classified record in the tracked set (unreviewed): 2023-06-26 · Descript · [[Changes/Descript/2023-06-26-text-to-image-generation|Text-to-image generation]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

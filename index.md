@@ -1,7 +1,7 @@
 ---
 created: '2018-07-09'
 date: '2026-11-06'
-machine_hash: 944aa3306ec73da132c8c5cb1aaa273ae97fdd40a1a6c39e87366468498d0f17
+machine_hash: 1c3f31e0c4fa412c9599fda3168b01a6642ae7be3ec97b4e66f588d3fba0a17c
 modified: '2026-11-06'
 publication: active
 tags:
@@ -12,7 +12,7 @@ title: ChronoLog
 <!-- chronolog:begin region="header" -->
 # ChronoLog
 
-Tracked changes in AI products, from official release notes. 45 products · 21,692 tracked changes · 29 themes · archive to 2026-11-06 · [[About|About the data]]
+Tracked changes in AI products, from official release notes. 45 products · 21,587 tracked changes · 29 themes · archive to 2026-11-06 · [[About|About the data]]
 <!-- chronolog:end -->
 
 ## Latest changes
@@ -21,10 +21,10 @@ Tracked changes in AI products, from official release notes. 45 products · 21,6
 - No changes archived between 2026-10-08 and 2026-11-06.
 
 ### AnythingLLM
-- 2026-10-26 · [[Releases/AnythingLLM/anythingllm-2026-10-26-v1-19-0-github-422387962-7ad9a2a3|AnythingLLM v1.19.0]] · 6 cards: Model Support, Context Window, Files and Data, +3 more
+- 2026-10-26 · [[Releases/AnythingLLM/anythingllm-2026-10-26-v1-19-0-github-422387962-7ad9a2a3|AnythingLLM v1.19.0]] · 5 cards: Model Support, Files and Data, Agent Mode, +2 more
 
 ### ChatGPT
-- 2026-10-30 · Memory and Personalization: [[Changes/ChatGPT/2026-10-30-account-switching-is-rolling-out-to-the-chatgpt-ios-and-android-apps-you-can-sta|Account switching on iOS and Android]]
+- 2026-10-30 · Account and Access: [[Changes/ChatGPT/2026-10-30-account-switching-is-rolling-out-to-the-chatgpt-ios-and-android-apps-you-can-sta|Account switching on iOS and Android]]
 - 2026-10-28 · Safety and Privacy: [[Changes/ChatGPT/2026-10-28-texting-your-dot-is-starting-to-roll-out-in-beta-to-pro-users-in-the-u-s|Texting your dot]]
 - 2026-10-28 · Pricing Model: [[Changes/ChatGPT/2026-10-28-eligible-chatgpt-pro-and-business-subscribers-can-activate-promotional-api-credi|API credits for eligible ChatGPT Pro and Business plans]]
 - 2026-10-27 · [[Releases/ChatGPT/chatgpt-2026-10-27-icloud-mail-and-calendar-plugins-in-chatgpt-216bf9bc|iCloud Mail and Calendar plugins in ChatGPT]] · 2 cards: Automation and Scheduling, Mobile and Desktop
@@ -52,16 +52,16 @@ Tracked changes in AI products, from official release notes. 45 products · 21,6
 
 ### Codex CLI
 - 2026-11-06 · [[Releases/Codex CLI/codex-cli-2026-11-06-rust-v0-167-0-github-435979892-a2e140bc|0.167.0]] · 13 cards: Interface Experience, Apps and Integrations, Context Window, +10 more
-- 2026-10-29 · Pricing Model: [[Changes/Codex CLI/2026-10-29-56495-add-paginated-channel-subscription-queries-to-the-local-message-board-feli|♯56495 Add paginated channel subscription queries to the local message board @felixxia-oai]] · +15 more in [[Releases/Codex CLI/codex-cli-2026-10-29-rust-v0-166-0-github-428320524-44f8c24a|0.166.0]]
+- 2026-10-29 · [[Releases/Codex CLI/codex-cli-2026-10-29-rust-v0-166-0-github-428320524-44f8c24a|0.166.0]] · 15 cards: Apps and Integrations, Context Window, Interface Experience, +12 more
 - 2026-10-27 · [[Releases/Codex CLI/codex-cli-2026-10-27-rust-v0-165-0-github-425927431-1fa685eb|0.165.0]] · 9 cards: Apps and Integrations, Model Support, Memory and Personalization, +6 more
 - 2026-10-23 · Account and Access: [[Changes/Codex CLI/2026-10-23-the-amazon-bedrock-setup-wizard-is-now-enabled-by-default-with-api-key-entry-gro|The Amazon Bedrock setup wizard is now enabled by default, with API key entry…]] · +14 more in [[Releases/Codex CLI/codex-cli-2026-10-23-rust-v0-164-0-github-421457270-d867151d|0.164.0]]
-- 2026-10-15 · [[Releases/Codex CLI/codex-cli-2026-10-15-rust-v0-163-0-github-414286110-97016fe6|0.163.0]] · 13 cards: Safety and Privacy, Context Window, Apps and Integrations, +10 more
+- 2026-10-15 · [[Releases/Codex CLI/codex-cli-2026-10-15-rust-v0-163-0-github-414286110-97016fe6|0.163.0]] · 12 cards: Safety and Privacy, Context Window, Apps and Integrations, +9 more
 - 2026-10-08 · [[Releases/Codex CLI/codex-cli-2026-10-08-rust-v0-162-0-github-407151970-b80d60db|0.162.0]] · 14 cards: Apps and Integrations, Agent Mode, Safety and Privacy, +11 more
 
 ### Cursor
 - 2026-10-20 · [[Releases/Cursor/cursor-2026-10-20-agent-sdk-https-cursor-com-changelog-agent-sdk-00fcb04c|Agent SDK]] · 6 cards: Agent Mode, Automation and Scheduling
 - 2026-10-16 · [[Releases/Cursor/cursor-2026-10-16-cloud-agent-canvases-and-environment-improvements-https-cursor-c-1809cd74|Cloud Agent Canvases and Environment Improvements]] · 3 cards: Agent Mode, Reliability and Performance
-- 2026-10-13 · [[Releases/Cursor/cursor-2026-10-13-origin-app-marketplace-https-cursor-com-changelog-origin-app-mar-54aa7e2c|Origin App Marketplace]] · 3 cards: Apps and Integrations, Safety and Privacy
+- 2026-10-13 · [[Releases/Cursor/cursor-2026-10-13-origin-app-marketplace-https-cursor-com-changelog-origin-app-mar-54aa7e2c|Origin App Marketplace]] · 3 cards: Safety and Privacy, Apps and Integrations
 
 ### DeepSeek API
 - 2026-10-17 · [[Releases/DeepSeek API/deepseek-api-2026-10-17-2026-10-17-2905e67c|DeepSeek API updates — 2026-10-17]] · 2 cards: Model Support, Search and Browsing
@@ -72,7 +72,7 @@ Tracked changes in AI products, from official release notes. 45 products · 21,6
 
 ### Devin
 - 2026-11-02 · [[Releases/Devin/devin-2026-11-02-2026-11-02-7efe9660|Devin updates — 2026-11-02]] · 6 cards: Automation and Scheduling, Account and Access, Apps and Integrations, +1 more
-- 2026-10-30 · [[Releases/Devin/devin-2026-10-30-2026-10-30-8c94fa6c|Devin updates — 2026-10-30]] · 17 cards: Enterprise and Administration, Apps and Integrations, Collaboration, +6 more
+- 2026-10-30 · [[Releases/Devin/devin-2026-10-30-2026-10-30-8c94fa6c|Devin updates — 2026-10-30]] · 16 cards: Enterprise and Administration, Apps and Integrations, Collaboration, +5 more
 - 2026-10-28 · [[Releases/Devin/devin-2026-10-28-2026-10-28-4c2babff|Devin updates — 2026-10-28]] · 7 cards: Automation and Scheduling, Developer Workflow, Accessibility and Localization, +2 more
 - 2026-10-26 · [[Releases/Devin/devin-2026-10-26-2026-10-26-ca7c552d|Devin updates — 2026-10-26]] · 4 cards: Apps and Integrations, Editor Experience, Interface Experience, +1 more
 - 2026-10-23 · [[Releases/Devin/devin-2026-10-23-2026-10-23-22527b8b|Devin updates — 2026-10-23]] · 14 cards: Apps and Integrations, Editor Experience, Automation and Scheduling, +5 more
@@ -80,17 +80,17 @@ Tracked changes in AI products, from official release notes. 45 products · 21,6
 - 4 more releases in this window → [[Products/Devin|Devin]]
 
 ### Dify
-- 2026-11-04 · [[Releases/Dify/dify-2026-11-04-1-19-0-github-433629888-738006ec|v1.19.0 - Trace Your Workflows, Layer by Layer]] · 17 cards: Apps and Integrations, Agent Mode, Context Window, +14 more
-- 2026-10-23 · [[Releases/Dify/dify-2026-10-23-1-18-0-github-421489030-879b0613|v1.18.0 — Smarter Agent Routing, Portable Apps, Deeper Workflow Visibility]] · 15 cards: Agent Mode, Apps and Integrations, Safety and Privacy, +12 more
+- 2026-11-04 · [[Releases/Dify/dify-2026-11-04-1-19-0-github-433629888-738006ec|v1.19.0 - Trace Your Workflows, Layer by Layer]] · 16 cards: Apps and Integrations, Agent Mode, Context Window, +13 more
+- 2026-10-23 · [[Releases/Dify/dify-2026-10-23-1-18-0-github-421489030-879b0613|v1.18.0 — Smarter Agent Routing, Portable Apps, Deeper Workflow Visibility]] · 14 cards: Agent Mode, Apps and Integrations, Safety and Privacy, +11 more
 
 ### ElevenLabs
-- 2026-11-02 · [[Releases/ElevenLabs/elevenlabs-2026-11-02-2026-11-02-7efe9660|ElevenLabs updates — 2026-11-02]] · 27 cards: Voice and Audio, Agent Mode, Model Support, +10 more
-- 2026-10-26 · [[Releases/ElevenLabs/elevenlabs-2026-10-26-2026-10-26-ca7c552d|ElevenLabs updates — 2026-10-26]] · 22 cards: Agent Mode, Voice and Audio, Model Support, +8 more
-- 2026-10-19 · [[Releases/ElevenLabs/elevenlabs-2026-10-19-2026-10-19-dd219c14|ElevenLabs updates — 2026-10-19]] · 14 cards: Agent Mode, Voice and Audio, Multimodal Input, +2 more
-- 2026-10-12 · [[Releases/ElevenLabs/elevenlabs-2026-10-12-2026-10-12-16e5a6a0|ElevenLabs updates — 2026-10-12]] · 15 cards: Agent Mode, Voice and Audio, Apps and Integrations, +1 more
+- 2026-11-02 · [[Releases/ElevenLabs/elevenlabs-2026-11-02-2026-11-02-7efe9660|ElevenLabs updates — 2026-11-02]] · 27 cards: Voice and Audio, Agent Mode, Model Support, +9 more
+- 2026-10-26 · [[Releases/ElevenLabs/elevenlabs-2026-10-26-2026-10-26-ca7c552d|ElevenLabs updates — 2026-10-26]] · 21 cards: Agent Mode, Voice and Audio, Model Support, +8 more
+- 2026-10-19 · [[Releases/ElevenLabs/elevenlabs-2026-10-19-2026-10-19-dd219c14|ElevenLabs updates — 2026-10-19]] · 12 cards: Agent Mode, Voice and Audio, Multimodal Input, +2 more
+- 2026-10-12 · [[Releases/ElevenLabs/elevenlabs-2026-10-12-2026-10-12-16e5a6a0|ElevenLabs updates — 2026-10-12]] · 14 cards: Agent Mode, Voice and Audio, Multimodal Input
 
 ### Gamma
-- 2026-10-26 · [[Releases/Gamma/gamma-2026-10-26-6adfa60dfb9f73d63d1f52fd-593d6949|What’s new in Gamma  /  September–October 2026]] · 4 cards: Apps and Integrations, Files and Data, Presentation Creation, +1 more
+- 2026-10-26 · [[Releases/Gamma/gamma-2026-10-26-6adfa60dfb9f73d63d1f52fd-593d6949|What’s new in Gamma  /  September–October 2026]] · 4 cards: Files and Data, Apps and Integrations, Pricing Model
 
 ### Gemini
 - 2026-10-13 · [[Releases/Gemini/gemini-2026-10-13-2026-10-13-315d8911|Gemini updates — 2026-10-13]] · 3 cards: Apps and Integrations, Mobile and Desktop, Model Support
@@ -122,15 +122,15 @@ Tracked changes in AI products, from official release notes. 45 products · 21,6
 
 ### HeyGen
 - 2026-10-28 · [[Releases/HeyGen/heygen-2026-10-28-https-heygen-noticeable-news-publications-introducing-heygen-voi-26b51f40|Introducing HeyGen Voice Speech-to-Speech]] · 3 cards: Voice and Audio
-- 2026-10-14 · [[Releases/HeyGen/heygen-2026-10-14-https-heygen-noticeable-news-publications-introducing-heygen-voi-45e0f458|Introducing HeyGen Voice]] · 8 cards: Voice and Audio, Pricing Model
-- 2026-10-13 · [[Releases/HeyGen/heygen-2026-10-13-https-heygen-noticeable-news-publications-october-2026-enterpris-cc77e6d1|October 2026 Enterprise API Releases]] · 9 cards: Voice and Audio, Video Generation, Agent Mode, +3 more
+- 2026-10-14 · [[Releases/HeyGen/heygen-2026-10-14-https-heygen-noticeable-news-publications-introducing-heygen-voi-45e0f458|Introducing HeyGen Voice]] · 8 cards: Voice and Audio, Model Support, Pricing Model
+- 2026-10-13 · [[Releases/HeyGen/heygen-2026-10-13-https-heygen-noticeable-news-publications-october-2026-enterpris-cc77e6d1|October 2026 Enterprise API Releases]] · 8 cards: Voice and Audio, Video Generation, Agent Mode, +3 more
 - 2026-10-13 · [[Releases/HeyGen/heygen-2026-10-13-https-heygen-noticeable-news-publications-october-2026-enterpris-4784ae14|October 2026 Enterprise Web Releases]] · 23 cards: Agent Mode, Collaboration, Voice and Audio, +8 more
 
 ### Kimi Code
 - 2026-11-04 · [[Releases/Kimi Code/kimi-code-2026-11-04-2-5-0-47ff4482|Kimi Code 2.5.0 (2026-11-04)]] · 2 cards: Agent Mode, Developer Workflow
 - 2026-10-30 · Agent Mode: [[Changes/Kimi Code/2026-10-30-a-single-file-read-by-the-agent-now-returns-at-most-100-000-characters-or-about|A single file read by the agent now returns at most 100,000 characters or about…]]
 - 2026-10-28 · [[Releases/Kimi Code/kimi-code-2026-10-28-2-4-0-1a3ed5a3|Kimi Code 2.4.0 (2026-10-28)]] · 5 cards: Agent Mode, Interface Experience, Apps and Integrations, +2 more
-- 2026-10-26 · [[Releases/Kimi Code/kimi-code-2026-10-26-2-3-3-b18ae519|Kimi Code 2.3.3 (2026-10-26)]] · 3 cards: Agent Mode, Model Support, Safety and Privacy
+- 2026-10-26 · [[Releases/Kimi Code/kimi-code-2026-10-26-2-3-3-b18ae519|Kimi Code 2.3.3 (2026-10-26)]] · 3 cards: Agent Mode, Interface Experience, Model Support
 - 2026-10-25 · Agent Mode: [[Changes/Kimi Code/2026-10-25-2-agent-mode-changes-in-kimi-code-2-3-2|2 Agent Mode changes in Kimi Code 2.3.2]]
 - 2026-10-23 · Safety and Privacy: [[Changes/Kimi Code/2026-10-23-fix-workspace-trust-failures-when-git-bash-is-unavailable-on-windows|Fix workspace trust failures when Git Bash is unavailable on Windows]]
 - 2 more releases in this window → [[Products/Kimi Code|Kimi Code]]
@@ -140,12 +140,12 @@ Tracked changes in AI products, from official release notes. 45 products · 21,6
 - 2026-10-28 · Video Generation: [[Changes/Krea/2026-10-28-seedance-in-the-krea-api|Seedance in the Krea API]]
 - 2026-10-27 · [[Releases/Krea/krea-2026-10-27-2026-10-27-agent-builds-custom-nodes-gpt-6-1-terra-in-agent-node-195cc82a|Agent builds custom nodes, GPT-6.1 Terra in Agent, Nodes projects shared with your organization, 4K Krea 3 output in the API, personal and service API tokens, API errors reference, searchable Nodes chats, and fixes]] · 10 cards: Context Window, Developer Workflow, Agent Mode, +4 more
 - 2026-10-26 · [[Releases/Krea/krea-2026-10-26-2026-10-26-kling-4-0-for-video-krea-for-touchdesigner-more-agent-17704a61|Kling 4.0 for video, Krea for TouchDesigner, more Agent plugins, open tools for signed-out visitors, 9 free Krea 3 images, signed webhooks, and fixes]] · 10 cards: Agent Mode, Model Support, Apps and Integrations, +5 more
-- 2026-10-24 · [[Releases/Krea/krea-2026-10-24-2026-10-24-audio-tool-and-voice-cloning-for-everyone-nodes-apps-ec55257e|Audio tool and voice cloning for everyone, Nodes Apps management, workspace usage by member, model retirements including ChatGPT Image, bounding boxes and regional edits with Krea 3 Ultra and Zero Data Retention, and video fixes]] · 8 cards: Apps and Integrations, Multimodal Input, Image Generation, +3 more
+- 2026-10-24 · [[Releases/Krea/krea-2026-10-24-2026-10-24-audio-tool-and-voice-cloning-for-everyone-nodes-apps-ec55257e|Audio tool and voice cloning for everyone, Nodes Apps management, workspace usage by member, model retirements including ChatGPT Image, bounding boxes and regional edits with Krea 3 Ultra and Zero Data Retention, and video fixes]] · 8 cards: Apps and Integrations, Image Generation, Reliability and Performance, +4 more
 - 2026-10-23 · Editor Experience: [[Changes/Krea/2026-10-23-bounding-boxes-for-krea-3-edits-in-the-api|Bounding boxes for Krea 3 edits in the API]]
 - 6 more releases in this window → [[Products/Krea|Krea]]
 
 ### LM Studio
-- 2026-10-29 · Memory and Personalization: [[Changes/LM Studio/2026-10-29-mac-added-maximum-memory-and-neural-engine-prefill-controls-for-splash-models|Mac Added maximum-memory and Neural Engine Prefill controls for Splash models]]
+- 2026-10-29 · Reliability and Performance: [[Changes/LM Studio/2026-10-29-mac-added-maximum-memory-and-neural-engine-prefill-controls-for-splash-models|Mac Added maximum-memory and Neural Engine Prefill controls for Splash models]]
 - 2026-10-13 · [[Releases/LM Studio/lm-studio-2026-10-13-0-4-26-aefead53|LM Studio 0.4.26]] · 2 cards: Mobile and Desktop, Model Support
 
 ### Lovable
@@ -161,15 +161,15 @@ Tracked changes in AI products, from official release notes. 45 products · 21,6
 - No changes archived between 2026-10-08 and 2026-11-06.
 
 ### Microsoft 365 Copilot
-- 2026-11-04 · [[Releases/Microsoft 365 Copilot/microsoft-365-copilot-2026-11-04-2026-11-04-22f6b059|Microsoft 365 Copilot updates — 2026-11-04]] · 10 cards: Editor Experience, Agent Mode, Apps and Integrations, +3 more
-- 2026-10-27 · [[Releases/Microsoft 365 Copilot/microsoft-365-copilot-2026-10-27-2026-10-27-6c2f097b|Microsoft 365 Copilot updates — 2026-10-27]] · 14 cards: Presentation Creation, Agent Mode, Apps and Integrations, +5 more
+- 2026-11-04 · [[Releases/Microsoft 365 Copilot/microsoft-365-copilot-2026-11-04-2026-11-04-22f6b059|Microsoft 365 Copilot updates — 2026-11-04]] · 10 cards: Editor Experience, Agent Mode, Apps and Integrations, +4 more
+- 2026-10-27 · [[Releases/Microsoft 365 Copilot/microsoft-365-copilot-2026-10-27-2026-10-27-6c2f097b|Microsoft 365 Copilot updates — 2026-10-27]] · 14 cards: Editor Experience, Presentation Creation, Agent Mode, +5 more
 
 ### Midjourney
 - 2026-10-08 · [[Releases/Midjourney/midjourney-2026-10-08-https-updates-midjourney-com-testing-thinking-mode-b4049203|Testing Thinking Mode]] · 3 cards: Model Support, Reliability and Performance, Image Generation
-- 2026-10-08 · [[Releases/Midjourney/midjourney-2026-10-08-https-updates-midjourney-com-alpha-changelog-10-7-26-cf436888|Alpha Changelog - 10/7/26]] · 6 cards: Collaboration, Editor Experience, Memory and Personalization, +2 more
+- 2026-10-08 · [[Releases/Midjourney/midjourney-2026-10-08-https-updates-midjourney-com-alpha-changelog-10-7-26-cf436888|Alpha Changelog - 10/7/26]] · 6 cards: Collaboration, Editor Experience, Interface Experience, +2 more
 
 ### Notion
-- 2026-10-19 · [[Releases/Notion/notion-2026-10-19-https-www-notion-com-releases-2026-10-19-b6a62bdc|Agents, rebuilt to do more for less]] · 5 cards: Agent Mode, Model Support, Pricing Model, +1 more
+- 2026-10-19 · [[Releases/Notion/notion-2026-10-19-https-www-notion-com-releases-2026-10-19-b6a62bdc|Agents, rebuilt to do more for less]] · 5 cards: Pricing Model, Model Support, Agent Mode, +1 more
 - 2026-10-13 · [[Releases/Notion/notion-2026-10-13-https-www-notion-com-releases-2026-10-13-a75e0ec7|Notion 3.8: Context for your agents]] · 10 cards: Agent Mode, Context Window, Model Support, +2 more
 
 ### Ollama
@@ -183,7 +183,7 @@ Tracked changes in AI products, from official release notes. 45 products · 21,6
 
 ### Open WebUI
 - 2026-11-03 · Pricing Model: [[Changes/Open WebUI/2026-11-03-context-compaction-and-prompt-caching-when-the-same-model-handles-the-conversati|🧠 Context compaction and prompt caching. When the same model handles…]] · +17 more in [[Releases/Open WebUI/open-webui-2026-11-03-v0-13-0-github-432661497-44290c10|v0.13.0]]
-- 2026-10-29 · [[Releases/Open WebUI/open-webui-2026-10-29-v0-12-5-github-427647877-d6957e2e|v0.12.5]] · 17 cards: Developer Workflow, Model Support, Editor Experience, +14 more
+- 2026-10-29 · [[Releases/Open WebUI/open-webui-2026-10-29-v0-12-5-github-427647877-d6957e2e|v0.12.5]] · 16 cards: Developer Workflow, Model Support, Editor Experience, +13 more
 - 2026-10-25 · [[Releases/Open WebUI/open-webui-2026-10-25-v0-12-4-github-423239437-ffa84a79|v0.12.4]] · 14 cards: Developer Workflow, Model Support, Interface Experience, +11 more
 - 2026-10-16 · [[Releases/Open WebUI/open-webui-2026-10-16-v0-12-3-github-414903453-58a8a82d|v0.12.3]] · 14 cards: Developer Workflow, Files and Data, Interface Experience, +11 more
 - 2026-10-14 · Memory and Personalization: [[Changes/Open WebUI/2026-10-14-memory-reindex-rate-limits-reindexing-memories-from-the-admin-reindex-knowledge|🧮 Memory reindex rate limits. Reindexing memories, from the admin Reindex…]] · +9 more in [[Releases/Open WebUI/open-webui-2026-10-14-v0-12-2-github-413184477-0a3afe9d|v0.12.2]]
@@ -192,7 +192,7 @@ Tracked changes in AI products, from official release notes. 45 products · 21,6
 
 ### OpenClaw
 - 2026-11-05 · Pricing Model: [[Changes/OpenClaw/2026-11-05-avoids-restoring-cold-archived-conversations-just-to-refresh-usage-and-cost-repo|Avoids restoring cold archived conversations just to refresh usage and cost reports…]] · +14 more in [[Releases/OpenClaw/openclaw-2026-11-05-v2026-11-1-7d3de823|v2026.11.1]]
-- 2026-11-03 · Enterprise and Administration: [[Changes/OpenClaw/2026-11-03-you-can-now-guide-the-same-running-conversation-from-the-control-ui-or-an-admini|Guide the same running conversation from the Control UI or an administrator-linked…]] · +21 more in [[Releases/OpenClaw/openclaw-2026-11-03-v2026-10-10-c26ff355|v2026.10.10]]
+- 2026-11-03 · Enterprise and Administration: [[Changes/OpenClaw/2026-11-03-you-can-now-guide-the-same-running-conversation-from-the-control-ui-or-an-admini|Guide the same running conversation from the Control UI or an administrator-linked…]] · +20 more in [[Releases/OpenClaw/openclaw-2026-11-03-v2026-10-10-c26ff355|v2026.10.10]]
 - 2026-10-29 · [[Releases/OpenClaw/openclaw-2026-10-29-v2026-10-9-69976f84|v2026.10.9]] · 9 cards: Agent Mode, Apps and Integrations, Collaboration, +6 more
 - 2026-10-27 · [[Releases/OpenClaw/openclaw-2026-10-27-v2026-10-8-9d674f40|v2026.10.8]] · 14 cards: Apps and Integrations, Agent Mode, Model Support, +11 more
 - 2026-10-24 · [[Releases/OpenClaw/openclaw-2026-10-24-v2026-10-7-78f358d7|v2026.10.7]] · 9 cards: Agent Mode, Apps and Integrations, Context Window, +6 more
@@ -211,7 +211,7 @@ Tracked changes in AI products, from official release notes. 45 products · 21,6
 ### OpenHands
 - 2026-11-05 · [[Releases/OpenHands/openhands-2026-11-05-v1-36-0-github-435773936-3d3cf53c|v1.36.0]] · 5 cards: Automation and Scheduling, Apps and Integrations, Agent Mode, +2 more
 - 2026-11-03 · [[Releases/OpenHands/openhands-2026-11-03-v1-35-0-github-433088800-6c59b2b0|v1.35.0]] · 9 cards: Interface Experience, Automation and Scheduling, Agent Mode, +6 more
-- 2026-10-27 · [[Releases/OpenHands/openhands-2026-10-27-v1-34-0-github-425575573-3f638892|v1.34.0]] · 10 cards: Automation and Scheduling, Interface Experience, Agent Mode, +7 more
+- 2026-10-27 · [[Releases/OpenHands/openhands-2026-10-27-v1-34-0-github-425575573-3f638892|v1.34.0]] · 9 cards: Automation and Scheduling, Interface Experience, Agent Mode, +6 more
 - 2026-10-23 · [[Releases/OpenHands/openhands-2026-10-23-v1-33-0-github-421895037-4944fa1e|v1.33.0]] · 4 cards: Automation and Scheduling, Editor Experience, Interface Experience, +1 more
 - 2026-10-23 · [[Releases/OpenHands/openhands-2026-10-23-v1-32-0-github-421408191-d358ba87|v1.32.0]] · 4 cards: Automation and Scheduling, Apps and Integrations, Files and Data, +1 more
 - 2026-10-22 · [[Releases/OpenHands/openhands-2026-10-22-v1-31-0-github-420932125-8ecc1112|v1.31.0]] · 2 cards: Automation and Scheduling, Mobile and Desktop
@@ -223,7 +223,7 @@ Tracked changes in AI products, from official release notes. 45 products · 21,6
 - 2026-10-30 · [[Releases/Qoder/qoder-2026-10-30-0-5-1-5127d714|Qoder 0.5.1]] · 5 cards: Apps and Integrations, Agent Mode, Collaboration, +2 more
 - 2026-10-23 · Model Support: [[Changes/Qoder/2026-10-23-2-model-support-changes-in-qoder-0-4-11|2 Model Support changes in Qoder 0.4.11]]
 - 2026-10-22 · [[Releases/Qoder/qoder-2026-10-22-0-4-9-ce83161d|Qoder 0.4.9]] · 6 cards: Apps and Integrations, Editor Experience, Interface Experience, +3 more
-- 2026-10-14 · [[Releases/Qoder/qoder-2026-10-14-0-4-7-c98dae8c|Qoder 0.4.7]] · 6 cards: Apps and Integrations, Agent Mode, Collaboration, +2 more
+- 2026-10-14 · [[Releases/Qoder/qoder-2026-10-14-0-4-7-c98dae8c|Qoder 0.4.7]] · 6 cards: Apps and Integrations, Agent Mode, Artifact Creation, +2 more
 - 1 more release in this window → [[Products/Qoder|Qoder]]
 
 ### Raycast
@@ -232,18 +232,18 @@ Tracked changes in AI products, from official release notes. 45 products · 21,6
 - 2026-10-31 · Interface Experience: [[Changes/Raycast/2026-10-31-onboarding-added-a-new-onboarding-experience|Onboarding: Added a new onboarding experience]]
 - 2026-10-29 · Voice and Audio: [[Changes/Raycast/2026-10-29-dictation-improved-stability|Dictation: Improved stability]]
 - 2026-10-29 · [[Releases/Raycast/raycast-2026-10-29-ios-1-5-0-079ff10a|Raycast ios 1.5.0]] · 4 cards: Voice and Audio, Account and Access, Editor Experience
-- 2026-10-28 · [[Releases/Raycast/raycast-2026-10-28-windows-2-10-cece0cf8|Raycast windows 2.10]] · 8 cards: Reliability and Performance, Developer Workflow, Editor Experience, +5 more
+- 2026-10-28 · [[Releases/Raycast/raycast-2026-10-28-windows-2-10-cece0cf8|Raycast windows 2.10]] · 8 cards: Reliability and Performance, Developer Workflow, Editor Experience, +4 more
 - 8 more releases in this window → [[Products/Raycast|Raycast]]
 
 ### Recraft
-- 2026-11-05 · [[Releases/Recraft/recraft-2026-11-05-6aec9f24585bd295af54e6f0-4fab8898|New Model: GPT Image 2.6]] · 3 cards: Files and Data, Model Support, Editor Experience
+- 2026-11-05 · [[Releases/Recraft/recraft-2026-11-05-6aec9f24585bd295af54e6f0-4fab8898|New Model: GPT Image 2.6]] · 3 cards: Image Generation, Model Support, Editor Experience
 - 2026-11-02 · [[Releases/Recraft/recraft-2026-11-02-6ab265e129b3f55f3e30824e-2297fe5e|Meet Recraft Logo Maker]] · 3 cards: Editor Experience, Model Support, Pricing Model
 
 ### Replit
 - 2026-10-30 · [[Releases/Replit/replit-2026-10-30-2026-10-30-8c94fa6c|Replit updates — 2026-10-30]] · 3 cards: Agent Mode, Model Support
-- 2026-10-23 · [[Releases/Replit/replit-2026-10-23-2026-10-23-22527b8b|Replit updates — 2026-10-23]] · 5 cards: Agent Mode, Collaboration, Apps and Integrations
+- 2026-10-23 · [[Releases/Replit/replit-2026-10-23-2026-10-23-22527b8b|Replit updates — 2026-10-23]] · 5 cards: Agent Mode, Collaboration, Pricing Model
 - 2026-10-16 · [[Releases/Replit/replit-2026-10-16-2026-10-16-3443a38d|Replit updates — 2026-10-16]] · 3 cards: Enterprise and Administration, Search and Browsing, Model Support
-- 2026-10-09 · [[Releases/Replit/replit-2026-10-09-2026-10-09-58884c93|Replit updates — 2026-10-09]] · 3 cards: Context Window, Automation and Scheduling, Mobile and Desktop
+- 2026-10-09 · [[Releases/Replit/replit-2026-10-09-2026-10-09-58884c93|Replit updates — 2026-10-09]] · 3 cards: Context Window, Automation and Scheduling, Safety and Privacy
 
 ### Runway
 - 2026-10-26 · Model Support: [[Changes/Runway/2026-10-26-describe-the-creative-app-you-need-in-plain-language-and-app-studio-builds-it-wi|App Studio]]
@@ -265,7 +265,7 @@ Tracked changes in AI products, from official release notes. 45 products · 21,6
 - 2026-11-05 · [[Releases/Superwhisper/superwhisper-2026-11-05-macos-3-2-0-1b57380b|Superwhisper macOS 3.2.0]] · 2 cards: Interface Experience, Voice and Audio
 - 2026-10-30 · Mobile and Desktop: [[Changes/Superwhisper/2026-10-30-optimized-for-iphone-duo|Optimized for iPhone Duo!]]
 - 2026-10-29 · [[Releases/Superwhisper/superwhisper-2026-10-29-windows-1-6-11-e14d8258|Superwhisper Windows 1.6.11]] · 4 cards: Model Support, Editor Experience, Interface Experience, +1 more
-- 2026-10-28 · [[Releases/Superwhisper/superwhisper-2026-10-28-macos-3-1-0-4b2a6727|Superwhisper macOS 3.1.0]] · 4 cards: Safety and Privacy, Editor Experience, Mobile and Desktop, +1 more
+- 2026-10-28 · [[Releases/Superwhisper/superwhisper-2026-10-28-macos-3-1-0-4b2a6727|Superwhisper macOS 3.1.0]] · 4 cards: Safety and Privacy, Apps and Integrations, Editor Experience, +1 more
 - 2026-10-26 · [[Releases/Superwhisper/superwhisper-2026-10-26-windows-1-6-9-3da9cbfd|Superwhisper Windows 1.6.9]] · 2 cards: Safety and Privacy, Voice and Audio
 - 6 more releases in this window → [[Products/Superwhisper|Superwhisper]]
 
@@ -274,7 +274,7 @@ Tracked changes in AI products, from official release notes. 45 products · 21,6
 - 2026-10-23 · Presentation Creation: [[Changes/Synthesia/2026-10-23-bring-a-powerpoint-deck-into-synthesia-and-choose-redesign-it-as-a-dynamic-syren|Turn PowerPoint decks into Syren videos]]
 - 2026-10-21 · Pricing Model: [[Changes/Synthesia/2026-10-21-set-a-monthly-credit-limit-for-every-user-on-your-enterprise-plan-so-spend-stays|Set per-user limits with Credit controls]]
 - 2026-10-21 · Multimodal Input: [[Changes/Synthesia/2026-10-21-feature-synthesia-avatars-in-your-syren-videos-and-pick-preview-or-describe-your|Choose Synthesia Avatars for your Syren videos]]
-- 2026-10-21 · Music Generation: [[Changes/Synthesia/2026-10-21-preview-three-creative-directions-in-syren-before-generating-a-video-so-you-can|Choose a creative direction with Moodboards]]
+- 2026-10-21 · Video Generation: [[Changes/Synthesia/2026-10-21-preview-three-creative-directions-in-syren-before-generating-a-video-so-you-can|Choose a creative direction with Moodboards]]
 - 2026-10-13 · Collaboration: [[Changes/Synthesia/2026-10-13-make-refine-and-share-syren-videos-without-leaving-chatgpt-or-claude-using-the-d|Create Syren videos in ChatGPT and Claude]]
 
 ### Windsurf
@@ -296,7 +296,7 @@ Tracked changes in AI products, from official release notes. 45 products · 21,6
 
 ### v0
 - 2026-10-19 · [[Releases/v0/v0-2026-10-19-2026-10-19-slack-mcp-d88c5c2f|Connect Slack to v0]] · 2 cards: Context Window, Apps and Integrations
-- 2026-10-16 · [[Releases/v0/v0-2026-10-16-2026-10-16-3443a38d|Downloads in the Code tab, new iOS pickers, and preview fixes]] · 7 cards: Interface Experience, Apps and Integrations, Collaboration, +4 more
+- 2026-10-16 · [[Releases/v0/v0-2026-10-16-2026-10-16-3443a38d|Downloads in the Code tab, new iOS pickers, and preview fixes]] · 7 cards: Interface Experience, Apps and Integrations, Editor Experience, +3 more
 
 All months: [[Archive/index|Archive]]
 <!-- chronolog:end -->
@@ -363,21 +363,21 @@ All months: [[Archive/index|Archive]]
 
 ## Themes
 <!-- chronolog:begin region="themes" -->
-**Paradigm** · [[Themes/agent-mode|Agent Mode]] (1401)
+**Paradigm** · [[Themes/agent-mode|Agent Mode]] (1353)
 
-**Capability** · [[Themes/model-support|Model Support]] (2142) · [[Themes/voice|Voice and Audio]] (920) · [[Themes/context-window|Context Window]] (805) · [[Themes/file-data|Files and Data]] (404) · [[Themes/memory|Memory and Personalization]] (360) · [[Themes/search-browsing|Search and Browsing]] (307) · [[Themes/multimodal|Multimodal Input]] (304) · [[Themes/image-generation|Image Generation]] (184) · [[Themes/music-generation|Music Generation]] (101) · [[Themes/video-generation|Video Generation]] (101) · [[Themes/presentation-creation|Presentation Creation]] (62) · [[Themes/learning-tools|Learning Tools]] (3) · [[Themes/artifact-creation|Artifact Creation]] (2)
+**Capability** · [[Themes/model-support|Model Support]] (2129) · [[Themes/voice|Voice and Audio]] (931) · [[Themes/context-window|Context Window]] (767) · [[Themes/file-data|Files and Data]] (407) · [[Themes/memory|Memory and Personalization]] (329) · [[Themes/search-browsing|Search and Browsing]] (308) · [[Themes/multimodal|Multimodal Input]] (297) · [[Themes/image-generation|Image Generation]] (186) · [[Themes/video-generation|Video Generation]] (107) · [[Themes/music-generation|Music Generation]] (88) · [[Themes/presentation-creation|Presentation Creation]] (60) · [[Themes/artifact-creation|Artifact Creation]] (6) · [[Themes/learning-tools|Learning Tools]] (4)
 
-**Workflow** · [[Themes/interface-experience|Interface Experience]] (1532) · [[Themes/developer-workflow|Developer Workflow]] (1316) · [[Themes/editor-experience|Editor Experience]] (1276) · [[Themes/collaboration|Collaboration]] (596) · [[Themes/automation-scheduling|Automation and Scheduling]] (407) · [[Themes/projects-workspaces|Projects and Workspaces]] (80) · [[Themes/meeting-notes|Meeting Notes]] (28)
+**Workflow** · [[Themes/interface-experience|Interface Experience]] (1649) · [[Themes/developer-workflow|Developer Workflow]] (1317) · [[Themes/editor-experience|Editor Experience]] (1258) · [[Themes/collaboration|Collaboration]] (547) · [[Themes/automation-scheduling|Automation and Scheduling]] (405) · [[Themes/projects-workspaces|Projects and Workspaces]] (84) · [[Themes/meeting-notes|Meeting Notes]] (28)
 
-**Platform** · [[Themes/mobile-desktop|Mobile and Desktop]] (931) · [[Themes/account-access|Account and Access]] (653)
+**Platform** · [[Themes/mobile-desktop|Mobile and Desktop]] (827) · [[Themes/account-access|Account and Access]] (676)
 
-**Ecosystem** · [[Themes/apps-integrations|Apps and Integrations]] (2006)
+**Ecosystem** · [[Themes/apps-integrations|Apps and Integrations]] (1934)
 
-**Business** · [[Themes/enterprise-admin|Enterprise and Administration]] (530) · [[Themes/pricing-model|Pricing Model]] (516)
+**Business** · [[Themes/pricing-model|Pricing Model]] (520) · [[Themes/enterprise-admin|Enterprise and Administration]] (512)
 
-**Trust** · [[Themes/safety-privacy|Safety and Privacy]] (941)
+**Trust** · [[Themes/safety-privacy|Safety and Privacy]] (955)
 
-**Quality** · [[Themes/reliability-performance|Reliability and Performance]] (1130) · [[Themes/accessibility-localization|Accessibility and Localization]] (171)
+**Quality** · [[Themes/reliability-performance|Reliability and Performance]] (1154) · [[Themes/accessibility-localization|Accessibility and Localization]] (167)
 <!-- chronolog:end -->
 
 ## About the data

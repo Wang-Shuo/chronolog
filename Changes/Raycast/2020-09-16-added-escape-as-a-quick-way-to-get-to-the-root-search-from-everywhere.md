@@ -1,13 +1,23 @@
 ---
 card_id: raycast-2020-09-16-bd5e01
 date: '2020-09-16'
-description: 'Raycast · 2020-09-16 · Other changes: Added ⌘ Escape as a quick way
-  to get to the root search from everywhere'
+description: 'Raycast · 2020-09-16 · Interface Experience: Added ⌘ Escape as a quick
+  way to get to the root search from everywhere'
+diffusion:
+  first_in_tracked: '[[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed
+    Sidebar]]'
+  inference: No adoption, equivalence, or causation claim.
+  lag_days: 521
+  relation: same-theme-chronology
+  role: later-observed
+  scope: tracked-products-only
+  theme: interface-experience
+  tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 70d8d7ccb71d7e2a874b901ae465b1e9f028eed5a1f2ecdfe7394593569569d6
+machine_hash: 437b2fada1328b686fbe6f8aff217a54c419712f4637abfa25462e22c85d1b65
 product: raycast
 product_name: Raycast
 record:
@@ -27,15 +37,19 @@ record:
   slug: added-escape-as-a-quick-way-to-get-to-the-root-search-from-everywhere
   source_release: raycast-2020-09-16-macos-v1-0-27-1-52b2270b
   source_type: raycast_changelog
-  theme: uncategorized
-  theme_matches: []
-  theme_review_reason: no_match
-  theme_suggestion: added-escape-as
+  theme: interface-experience
+  theme_resolution: semantic-boundary-review-v1
   title: Added ⌘ Escape as a quick way to get to the root search from everywhere
   type: change
+related_changes:
+- '[[Changes/Raycast/2020-09-08-calendar-check-your-schedule-and-join-conference-calls|Calendar:
+  Check your schedule and join conference calls]]'
+- '[[Changes/Raycast/2020-09-08-drafts|Drafts]]'
+- '[[Changes/Raycast/2020-09-08-2-interface-experience-changes-in-raycast-macos-v1-0-26-3|2
+  Interface Experience changes in Raycast macos-v1 0.26.3]]'
 source_release: '[[Releases/Raycast/raycast-2020-09-16-macos-v1-0-27-1-52b2270b|raycast-2020-09-16-macos-v1-0-27-1-52b2270b]]'
 source_type: raycast_changelog
-theme: uncategorized
+theme: interface-experience
 title: Added ⌘ Escape as a quick way to get to the root search from everywhere
 type: change
 ---
@@ -43,7 +57,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # Added ⌘ Escape as a quick way to get to the root search from everywhere
 
-**Raycast** · 2020-09-16 · Other changes · [Official source](https://www.raycast.com/changelog/macos-v1/0-27-1) · from [[Releases/Raycast/raycast-2020-09-16-macos-v1-0-27-1-52b2270b|Raycast macos-v1 0.27.1]]
+**Raycast** · 2020-09-16 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://www.raycast.com/changelog/macos-v1/0-27-1) · from [[Releases/Raycast/raycast-2020-09-16-macos-v1-0-27-1-52b2270b|Raycast macos-v1 0.27.1]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -63,11 +79,16 @@ type: change
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
+## Nearby in Interface Experience
 
+- Earlier: 2020-09-08 · Raycast · [[Changes/Raycast/2020-09-08-2-interface-experience-changes-in-raycast-macos-v1-0-26-3|2 Interface Experience changes in Raycast macos-v1 0.26.3]]
+- Later: 2020-09-22 · Raycast · [[Changes/Raycast/2020-09-22-root-search-added-support-for-more-partial-search-terms-including-the-package-na|Root Search: Added support for more partial search terms including the package name…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
+## Related
 
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

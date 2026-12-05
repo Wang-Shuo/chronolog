@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 2e9efbdea5d346aa979de585f1417f1b6ccbba169924ea12669a7b2086ef44b9
+machine_hash: 1e71d1ac61a37b2e8f76b69526adbc9e37200230a167589a08c92603f94aa4fe
 product: lovable
 product_name: Lovable
 record:
@@ -50,9 +50,9 @@ record:
   title: Updated Chat actions menu in projects
   type: change
 related_changes:
-- '[[Changes/Google Antigravity/2026-09-15-reorganized-the-conversation-menu-so-archive-and-delete-sit-together-at-the-bott|Reorganized
-  the conversation menu so Archive and Delete sit together at the bottom…]]'
 - '[[Changes/Devin/2026-09-16-reboot-vm-from-the-sidebar|Reboot VM from the Sidebar]]'
+- '[[Changes/Devin/2026-09-16-copied-messages-keep-their-formatting|Copied Messages
+  Keep Their Formatting]]'
 - '[[Changes/GitHub Copilot CLI/2026-09-16-3-interface-experience-changes-in-v1-0-85|3
   Interface Experience changes in v1.0.85]]'
 source_release: '[[Releases/Lovable/lovable-2026-09-16-2026-09-16-cc8072e1|lovable-2026-09-16-2026-09-16-cc8072e1]]'
@@ -66,6 +66,8 @@ type: change
 # Updated Chat actions menu in projects
 
 **Lovable** · 2026-09-16 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://docs.lovable.dev/changelog) · from [[Releases/Lovable/lovable-2026-09-16-2026-09-16-cc8072e1|Lovable updates — 2026-09-16]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -88,7 +90,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

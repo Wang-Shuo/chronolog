@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 6dad107cd1a5a1c17cf0cf2a669071b76a043b688144de392ea6c6448ae0133f
+machine_hash: 04a86beac4e1fe0efcbfe4a23b86c113f0d57069b52d2c3a0a3b646c1a2f407d
 product: github-copilot-cli
 product_name: GitHub Copilot CLI
 record:
@@ -45,10 +45,10 @@ record:
   title: Added each model's premium request multiplier to the `/model` list…
   type: change
 related_changes:
+- '[[Changes/Ollama/2025-10-10-thinking-models-now-support-structured-outputs-when-using-the-api-chat-api|Thinking
+  models now support structured outputs when using the /api/chat API]]'
 - '[[Changes/Claude/2025-10-15-claude-in-chrome-updates|Claude in Chrome updates]]'
 - '[[Changes/Claude/2025-10-15-claude-haiku-4-5-launch|Claude Haiku 4.5 launch]]'
-- '[[Changes/Gemini CLI/2025-10-15-3-model-support-changes-in-v0-9-0|3 Model Support
-  changes in v0.9.0]]'
 source_release: '[[Releases/GitHub Copilot CLI/github-copilot-cli-2025-10-15-v0-0-341-github-254556067-87cb2ceb|github-copilot-cli-2025-10-15-v0-0-341-github-254556067-87cb2ceb]]'
 source_type: github_releases
 theme: model-support
@@ -60,6 +60,8 @@ type: change
 # Added each model's premium request multiplier to the `/model` list…
 
 **GitHub Copilot CLI** · 2025-10-15 · [[Themes/model-support|Model Support]] · [Official source](https://github.com/github/copilot-cli/releases/tag/v0.0.341) · from [[Releases/GitHub Copilot CLI/github-copilot-cli-2025-10-15-v0-0-341-github-254556067-87cb2ceb|0.0.341]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -78,14 +80,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Model Support
 
-- Earlier: 2025-10-15 · Gemini CLI · [[Changes/Gemini CLI/2025-10-15-3-model-support-changes-in-v0-9-0|3 Model Support changes in v0.9.0]]
+- Earlier: 2025-10-15 · Claude · [[Changes/Claude/2025-10-15-claude-haiku-4-5-launch|Claude Haiku 4.5 launch]]
 - Later: 2025-10-15 · Ollama · [[Changes/Ollama/2025-10-15-2-model-support-changes-in-v0-12-6|2 Model Support changes in v0.12.6]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

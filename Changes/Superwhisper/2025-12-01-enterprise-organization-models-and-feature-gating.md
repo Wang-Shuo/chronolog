@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 4ead1b5f2f60dda30c302689982059bbff442f1b48c1d47c759babc544941722
+machine_hash: 401d7dd05fec7006663ecbb11ccfb76024e1ef2321cdd4a5f177d4bd7b8ffeab
 product: superwhisper
 product_name: Superwhisper
 record:
@@ -41,12 +41,11 @@ record:
   title: Enterprise organization models and feature gating
   type: change
 related_changes:
-- '[[Changes/Cline/2025-11-27-12-model-support-changes-in-v3-38-3|12 Model Support
-  changes in v3.38.3]]'
 - '[[Changes/ElevenLabs/2025-11-27-4-model-support-changes-in-elevenlabs-updates-2025-11-27|4
   Model Support changes in ElevenLabs updates — 2025-11-27]]'
 - '[[Changes/Recraft/2025-11-28-we-ve-added-a-new-external-model-flux-2-available-to-paid-subscribers-only|Recraft
   adds a new external model — Flux 2]]'
+- '[[Changes/DeepSeek API/2025-12-01-deepseek-v3-2-speciale|DeepSeek-V3.2-Speciale]]'
 source_release: '[[Releases/Superwhisper/superwhisper-2025-12-01-windows-1-0-2-9d2a6b32|superwhisper-2025-12-01-windows-1-0-2-9d2a6b32]]'
 source_type: superwhisper_changelog
 theme: model-support
@@ -58,6 +57,8 @@ type: change
 # Enterprise organization models and feature gating
 
 **Superwhisper** · 2025-12-01 · [[Themes/model-support|Model Support]] · [Official source](https://superwhisper.com/changelog?platform=windows) · from [[Releases/Superwhisper/superwhisper-2025-12-01-windows-1-0-2-9d2a6b32|Superwhisper Windows 1.0.2]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -76,14 +77,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Model Support
 
-- Earlier: 2025-11-28 · Recraft · [[Changes/Recraft/2025-11-28-we-ve-added-a-new-external-model-flux-2-available-to-paid-subscribers-only|Recraft adds a new external model — Flux 2]]
+- Earlier: 2025-12-01 · DeepSeek API · [[Changes/DeepSeek API/2025-12-01-deepseek-v3-2-speciale|DeepSeek-V3.2-Speciale]]
 - Later: 2025-12-02 · Cline · [[Changes/Cline/2025-12-02-4-model-support-changes-in-v3-39-0|4 Model Support changes in v3.39.0]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 85932d3208cc4abe198c7c3ddb8c7e7e738b7cea80c7fb17442f5922206b37a2
+machine_hash: 64408e89dd361b2aac367ad2e47c2e66764456ca8ce88532638c9a9fed91ad99
 product: heygen
 product_name: HeyGen
 record:
@@ -60,6 +60,8 @@ type: change
 # If you're scaling content globally, you now have clear options
 
 **HeyGen** · 2025-11-29 · [[Themes/reliability-performance|Reliability and Performance]] · [Official source](https://heygen.noticeable.news/publications/new-translation-engines) · from [[Releases/HeyGen/heygen-2025-11-29-https-heygen-noticeable-news-publications-new-translation-engine-fb8ee5f9|New translation engines]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,7 +88,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: cfcf79b11f6d13b6017b15f35c5bb7755b5cf59e8e6cd36827b959550d55e968
+machine_hash: 20b56c5053ab4b2d3cb51e058487888cc26e6f99cd6968ee696a8dbeaf65cc6c
 product: descript
 product_name: Descript
 record:
@@ -65,6 +65,8 @@ type: change
 # 3 Mobile and Desktop changes in Release roundup—November 6, 2026
 
 **Descript** · 2026-11-06 · [[Themes/mobile-desktop|Mobile and Desktop]] · Digest · [Official source](https://feedback.descript.com/changelog/release-roundupnovember-6-2026) · from [[Releases/Descript/descript-2026-11-06-6aee4d89b5b0a5f95c0b0cc2-f54c26f4|Release roundup—November 6, 2026]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -110,7 +112,7 @@ Source: https://feedback.descript.com/changelog/release-roundupnovember-6-2026
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

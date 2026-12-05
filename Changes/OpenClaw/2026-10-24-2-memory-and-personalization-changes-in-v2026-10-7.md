@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 97c3969757e08aa12204b7063e56956e17caa56f09029bd2bb9eec3009947748
+machine_hash: 97c6bc875c3afe2dd98bfdd72d7a6e1ce544f29449ef7fecc57993a567c0631a
 product: openclaw
 product_name: OpenClaw
 record:
@@ -47,12 +47,12 @@ record:
   title: 2 Memory and Personalization changes in v2026.10.7
   type: change
 related_changes:
-- '[[Changes/Raycast/2026-10-22-this-update-brings-new-commands-useful-improvements-and-plenty-of-fixes-across-r-e70c05|This
-  update brings new commands, useful improvements, and plenty of fixes across Raycast]]'
+- '[[Changes/Krea/2026-10-20-smarter-agent-upgrade-suggestions-and-edit-model-memory|Smarter
+  Agent upgrade suggestions and Edit model memory]]'
+- '[[Changes/OpenClaw/2026-10-22-4-memory-and-personalization-changes-in-v2026-10-6|4
+  Memory and Personalization changes in v2026.10.6]]'
 - '[[Changes/Codex CLI/2026-10-23-4-memory-and-personalization-changes-in-rust-v0-164-0|4
   Memory and Personalization changes in rust-v0.164.0]]'
-- '[[Changes/Dify/2026-10-23-3-memory-and-personalization-changes-in-1-18-0|3 Memory
-  and Personalization changes in 1.18.0]]'
 source_release: '[[Releases/OpenClaw/openclaw-2026-10-24-v2026-10-7-78f358d7|openclaw-2026-10-24-v2026-10-7-78f358d7]]'
 source_type: openclaw_changelog
 theme: memory
@@ -64,6 +64,8 @@ type: change
 # 2 Memory and Personalization changes in v2026.10.7
 
 **OpenClaw** · 2026-10-24 · [[Themes/memory|Memory and Personalization]] · Digest · [Official source](https://docs.openclaw.ai/releases/2026.10.7) · from [[Releases/OpenClaw/openclaw-2026-10-24-v2026-10-7-78f358d7|v2026.10.7]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -93,14 +95,14 @@ Source: https://docs.openclaw.ai/releases/2026.10.7
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Memory and Personalization
 
-- Earlier: 2026-10-23 · Dify · [[Changes/Dify/2026-10-23-3-memory-and-personalization-changes-in-1-18-0|3 Memory and Personalization changes in 1.18.0]]
+- Earlier: 2026-10-23 · Codex CLI · [[Changes/Codex CLI/2026-10-23-4-memory-and-personalization-changes-in-rust-v0-164-0|4 Memory and Personalization changes in rust-v0.164.0]]
 - Later: 2026-10-27 · Codex CLI · [[Changes/Codex CLI/2026-10-27-5-memory-and-personalization-changes-in-rust-v0-165-0|5 Memory and Personalization changes in rust-v0.165.0]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-20 · ChatGPT · [[Changes/ChatGPT/2023-07-20-we-re-starting-to-roll-out-custom-instructions-giving-you-more-control-over-chat-37833c|Custom instructions are rolling out in beta]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-20 · ChatGPT · [[Changes/ChatGPT/2023-07-20-we-re-starting-to-roll-out-custom-instructions-giving-you-more-control-over-chat-37833c|Custom instructions are rolling out in beta]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

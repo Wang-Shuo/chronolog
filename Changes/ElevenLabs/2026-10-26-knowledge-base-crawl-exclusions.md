@@ -1,24 +1,14 @@
 ---
 card_id: elevenlabs-2026-10-26-0ab50b
 date: '2026-10-26'
-description: 'ElevenLabs · 2026-10-26 · Agent Mode: **ElevenAgents** knowledge base
-  website crawls can now skip parts of a site. Pass up to 50 `exclude_patterns` to
-  [Create…'
-diffusion:
-  first_in_tracked: '[[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents,
-    new docs]]'
-  inference: No adoption, equivalence, or causation claim.
-  lag_days: 1208
-  relation: same-theme-chronology
-  role: later-observed
-  scope: tracked-products-only
-  theme: agent-mode
-  tracked_products_count: 45
+description: 'ElevenLabs · 2026-10-26 · Other changes: **ElevenAgents** knowledge
+  base website crawls can now skip parts of a site. Pass up to 50 `exclude_patterns`
+  to…'
 evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 90cfd162e017b8b8f705283f9a5208132b67b93bf83a7c5ef74b3c3e3838cf2b
+machine_hash: d78674cfe74799a946a012224dbf05ef90dc1a99a740edfef9a551a30c5a95c4
 product: elevenlabs
 product_name: ElevenLabs
 record:
@@ -48,19 +38,14 @@ record:
   slug: knowledge-base-crawl-exclusions
   source_release: elevenlabs-2026-10-26-2026-10-26-ca7c552d
   source_type: elevenlabs_changelog
-  theme: agent-mode
+  theme: uncategorized
+  theme_resolution: semantic-boundary-review-v1
+  theme_review_reason: semantic boundary requires source-context review
   title: Knowledge base crawl exclusions
   type: change
-related_changes:
-- '[[Changes/Kimi Code/2026-10-25-2-agent-mode-changes-in-kimi-code-2-3-2|2 Agent
-  Mode changes in Kimi Code 2.3.2]]'
-- '[[Changes/AnythingLLM/2026-10-26-apply-workspace-model-changes-to-agent-sessions-mid-thread-by-shatfield4-in-http|Apply
-  workspace model changes to agent sessions mid-thread]]'
-- '[[Changes/Claude Code/2026-10-26-2-agent-mode-changes-in-v2-1-311|2 Agent Mode
-  changes in v2.1.311]]'
 source_release: '[[Releases/ElevenLabs/elevenlabs-2026-10-26-2026-10-26-ca7c552d|elevenlabs-2026-10-26-2026-10-26-ca7c552d]]'
 source_type: elevenlabs_changelog
-theme: agent-mode
+theme: uncategorized
 title: Knowledge base crawl exclusions
 type: change
 ---
@@ -68,7 +53,7 @@ type: change
 <!-- chronolog:begin region="header" -->
 # Knowledge base crawl exclusions
 
-**ElevenLabs** · 2026-10-26 · [[Themes/agent-mode|Agent Mode]] · Launch · [Official source](https://elevenlabs.io/docs/changelog/2026/10/26) · from [[Releases/ElevenLabs/elevenlabs-2026-10-26-2026-10-26-ca7c552d|ElevenLabs updates — 2026-10-26]]
+**ElevenLabs** · 2026-10-26 · Other changes · Launch · [Official source](https://elevenlabs.io/docs/changelog/2026/10/26) · from [[Releases/ElevenLabs/elevenlabs-2026-10-26-2026-10-26-ca7c552d|ElevenLabs updates — 2026-10-26]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -84,7 +69,7 @@ type: change
 - [[Changes/ElevenLabs/2026-10-26-python-sdk|Python SDK]] · Voice and Audio
 - [[Changes/ElevenLabs/2026-10-26-elevenagents|ElevenAgents]] · Agent Mode
 - [[Changes/ElevenLabs/2026-10-26-clone-strength-for-v4-voices|Clone strength for v4 voices]] · Voice and Audio
-- [[Changes/ElevenLabs/2026-10-26-android-sdk|Android SDK]] · Mobile and Desktop
+- [[Changes/ElevenLabs/2026-10-26-android-sdk|Android SDK]] · Agent Mode
 - [[Changes/ElevenLabs/2026-10-26-2-pricing-model-changes-in-elevenlabs-updates-2026-10-26|2 Pricing Model changes in ElevenLabs updates — 2026-10-26]] · Pricing Model
 - [[Changes/ElevenLabs/2026-10-26-transcript-downloads-the-dubbing-project-menu-can-download-target-language-trans|Transcript downloads: The dubbing project menu can download target language…]] · Interface Experience
 - [[Changes/ElevenLabs/2026-10-26-video-to-music-studio-s-video-to-music-workflow-uses-music-v2-5-by-default|Video to music: Studio's video to music workflow uses Music v2.5 by default]] · Multimodal Input
@@ -105,16 +90,11 @@ type: change
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Agent Mode
 
-- Earlier: 2026-10-26 · Claude Code · [[Changes/Claude Code/2026-10-26-2-agent-mode-changes-in-v2-1-311|2 Agent Mode changes in v2.1.311]]
-- Later: 2026-10-26 · Google Antigravity · [[Changes/Google Antigravity/2026-10-26-added-drag-and-drop-support-for-files-or-screenshots-directly-onto-the-agent-pan|Added drag-and-drop support for files or screenshots directly onto the Agent panel]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
-## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

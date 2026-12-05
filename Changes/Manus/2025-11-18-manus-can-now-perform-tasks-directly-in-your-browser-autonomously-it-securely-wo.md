@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 894d35c27454117b602ef956b688f92c66cb6a6b26e4f5e8df118bb6afb43a0f
+machine_hash: df025084ef0f948fb4f6ee6fa946dae7a9a24bb425785ffe5ede90458cf00b09
 product: manus
 product_name: Manus
 record:
@@ -62,6 +62,8 @@ type: change
 # Introducing Manus Browser Operator
 
 **Manus** · 2025-11-18 · [[Themes/apps-integrations|Apps and Integrations]] · Launch · [Official source](https://www.manus.im/updates) · from [[Releases/Manus/manus-2025-11-18-4wnf3goshawkzvgiwlyess-4e21fea2|Introducing Manus Browser Operator]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -84,7 +86,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

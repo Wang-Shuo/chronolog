@@ -1,23 +1,23 @@
 ---
 card_id: microsoft-365-copilot-2026-09-23-d2c820
 date: '2026-09-23'
-description: 'Microsoft 365 Copilot · 2026-09-23 · Editor Experience: Users can now
-  sort Outlook Mail results by date in ascending or descending order within Copilot
-  Search.'
+description: 'Microsoft 365 Copilot · 2026-09-23 · Search and Browsing: Users can
+  now sort Outlook Mail results by date in ascending or descending order within Copilot…'
 diffusion:
-  first_in_tracked: '[[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]'
+  first_in_tracked: '[[Changes/Descript/2020-05-28-added-ability-to-batch-delete-ignore-search-results|Added
+    ability to batch delete/ignore search results]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 2873
+  lag_days: 2309
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
-  theme: editor-experience
+  theme: search-browsing
   tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 96bb5294b66bcd9b049aadf23ac04707ac36e417f93678233451e0467494ce98
+machine_hash: c0a7a67246ddd1869e664ae7adee89b0e723aa2c9639cfa796dbb475fcc1e217
 product: microsoft-365-copilot
 product_name: Microsoft 365 Copilot
 record:
@@ -39,22 +39,21 @@ record:
   slug: sort-by-filter-for-outlook-mail-in-copilot-search-windows-web-microsoft-365-copi
   source_release: microsoft-365-copilot-2026-09-23-2026-09-23-6719e501
   source_type: m365_copilot_changelog
-  theme: editor-experience
-  theme_matches: []
-  theme_resolution: manual-semantic-rule-v1
+  theme: search-browsing
+  theme_resolution: semantic-boundary-review-v1
   title: '"Sort by" filter for Outlook Mail in Copilot search [Windows, Web] (Microsoft
     365 Copilot)'
   type: change
 related_changes:
-- '[[Changes/Microsoft 365 Copilot/2026-09-23-copilot-usage-snapshot-pbi-at-day-level-with-fresh-data-web-viva-insights|Copilot
-  usage snapshot PBI at day level with fresh data Web (Viva Insights)]]'
-- '[[Changes/Microsoft 365 Copilot/2026-09-23-copilot-chat-pane-available-in-microsoft-forms-web-microsoft-365-copilot-chat|Copilot
-  chat pane available in Microsoft Forms Web (Microsoft 365 Copilot Chat)]]'
-- '[[Changes/Microsoft 365 Copilot/2026-09-23-see-copilot-usage-in-show-changes-pane-windows-mac-web-excel|See
-  Copilot usage in show changes pane Windows, Mac, Web (Excel)]]'
+- '[[Changes/AnythingLLM/2026-09-22-x-web-browsing-is-now-enabled-by-default-for-agents|x
+  Web browsing is now enabled by default for agents]]'
+- '[[Changes/Codex CLI/2026-09-22-2-search-and-browsing-changes-in-rust-v0-156-0|2
+  Search and Browsing changes in rust-v0.156.0]]'
+- '[[Changes/Microsoft 365 Copilot/2026-09-23-see-email-attachments-as-pills-in-copilot-search-results-windows-web-microsoft-3|See
+  email attachments as pills in Copilot search results Windows…]]'
 source_release: '[[Releases/Microsoft 365 Copilot/microsoft-365-copilot-2026-09-23-2026-09-23-6719e501|microsoft-365-copilot-2026-09-23-2026-09-23-6719e501]]'
 source_type: m365_copilot_changelog
-theme: editor-experience
+theme: search-browsing
 title: '"Sort by" filter for Outlook Mail in Copilot search Windows, Web (Microsoft
   365 Copilot)'
 type: change
@@ -63,7 +62,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # "Sort by" filter for Outlook Mail in Copilot search [Windows, Web] (Microsoft 365 Copilot)
 
-**Microsoft 365 Copilot** · 2026-09-23 · [[Themes/editor-experience|Editor Experience]] · Launch · [Official source](https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes#september-23-2026) · from [[Releases/Microsoft 365 Copilot/microsoft-365-copilot-2026-09-23-2026-09-23-6719e501|Microsoft 365 Copilot updates — 2026-09-23]]
+**Microsoft 365 Copilot** · 2026-09-23 · [[Themes/search-browsing|Search and Browsing]] · Launch · [Official source](https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes#september-23-2026) · from [[Releases/Microsoft 365 Copilot/microsoft-365-copilot-2026-09-23-2026-09-23-6719e501|Microsoft 365 Copilot updates — 2026-09-23]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,12 +88,12 @@ type: change
 - [[Changes/Microsoft 365 Copilot/2026-09-23-create-user-defined-custom-skills-in-copilot-in-powerpoint-web-powerpoint|Create user-defined custom skills in Copilot in PowerPoint Web (PowerPoint)]] · Presentation Creation
 - [[Changes/Microsoft 365 Copilot/2026-09-23-additional-outlook-triage-actions-in-copilot-android-windows-ios-mac-web-microso|Additional Outlook triage actions in Copilot Android, Windows, iOS, Mac…]] · Mobile and Desktop
 - [[Changes/Microsoft 365 Copilot/2026-09-23-add-references-to-your-copilot-notebooks-from-the-quick-access-section-in-search|Add references to your Copilot Notebooks from the Quick Access section in Search…]] · Editor Experience
-- [[Changes/Microsoft 365 Copilot/2026-09-23-find-meetings-based-on-topics-and-keywords-android-windows-ios-mac-microsoft-365|Find meetings based on topics and keywords Android, Windows, iOS…]] · Mobile and Desktop
+- [[Changes/Microsoft 365 Copilot/2026-09-23-find-meetings-based-on-topics-and-keywords-android-windows-ios-mac-microsoft-365|Find meetings based on topics and keywords Android, Windows, iOS…]] · Voice and Audio
 - [[Changes/Microsoft 365 Copilot/2026-09-23-see-email-attachments-as-pills-in-copilot-search-results-windows-web-microsoft-3|See email attachments as pills in Copilot search results Windows…]] · Search and Browsing
 - [[Changes/Microsoft 365 Copilot/2026-09-23-navigate-to-your-workbook-changes-directly-from-the-copilot-chat-pane-response-w|Navigate to your workbook changes directly from the Copilot chat pane response…]] · Editor Experience
 - [[Changes/Microsoft 365 Copilot/2026-09-23-planner-agent-chat-windows-web-microsoft-365-copilot|Planner Agent chat Windows, Web (Microsoft 365 Copilot)]] · Agent Mode
 - [[Changes/Microsoft 365 Copilot/2026-09-23-copilot-usage-snapshot-pbi-at-day-level-with-fresh-data-web-viva-insights|Copilot usage snapshot PBI at day level with fresh data Web (Viva Insights)]] · Editor Experience
-- [[Changes/Microsoft 365 Copilot/2026-09-23-delegate-complex-work-with-copilot-cowork-android-windows-ios-mac-web-microsoft|Delegate complex work with Copilot Cowork Android, Windows, iOS, Mac…]] · Mobile and Desktop
+- [[Changes/Microsoft 365 Copilot/2026-09-23-delegate-complex-work-with-copilot-cowork-android-windows-ios-mac-web-microsoft|Delegate complex work with Copilot Cowork Android, Windows, iOS, Mac…]] · Context Window
 - [[Changes/Microsoft 365 Copilot/2026-09-23-copilot-chat-pane-available-in-microsoft-forms-web-microsoft-365-copilot-chat|Copilot chat pane available in Microsoft Forms Web (Microsoft 365 Copilot Chat)]] · Editor Experience
 - [[Changes/Microsoft 365 Copilot/2026-09-23-see-copilot-usage-in-show-changes-pane-windows-mac-web-excel|See Copilot usage in show changes pane Windows, Mac, Web (Excel)]] · Editor Experience
 - [[Changes/Microsoft 365 Copilot/2026-09-23-unlocking-deeper-copilot-insights-with-enhanced-power-bi-filtering-web-microsoft|Unlocking Deeper Copilot Insights with Enhanced Power BI Filtering…]] · Enterprise and Administration
@@ -103,16 +104,16 @@ type: change
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Editor Experience
+## Nearby in Search and Browsing
 
-- Earlier: 2026-09-23 · Devin · [[Changes/Devin/2026-09-23-a-findings-tab-for-every-scan|A Findings Tab for Every Scan]]
-- Later: 2026-09-23 · OpenClaw · [[Changes/OpenClaw/2026-09-23-15-editor-experience-changes-in-v2026-9-6|15 Editor Experience changes in v2026.9.6]]
+- Earlier: 2026-09-22 · Codex CLI · [[Changes/Codex CLI/2026-09-22-2-search-and-browsing-changes-in-rust-v0-156-0|2 Search and Browsing changes in rust-v0.156.0]]
+- Later: 2026-09-23 · OpenClaw · [[Changes/OpenClaw/2026-09-23-3-search-and-browsing-changes-in-v2026-9-6|3 Search and Browsing changes in v2026.9.6]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2020-05-28 · Descript · [[Changes/Descript/2020-05-28-added-ability-to-batch-delete-ignore-search-results|Added ability to batch delete/ignore search results]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

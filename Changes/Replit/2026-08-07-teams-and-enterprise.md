@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: c3ae34794446c29f6cd813b4f5ed4e0bb08f89fc6b0de5293360b6666313fc7c
+machine_hash: 70d19b910fc45ace2efa2c5661028390bbc3b752c74967c4d44b38cfe93e91f8
 product: replit
 product_name: Replit
 record:
@@ -64,6 +64,8 @@ type: change
 # Teams and Enterprise
 
 **Replit** · 2026-08-07 · [[Themes/enterprise-admin|Enterprise and Administration]] · Launch · [Official source](https://docs.replit.com/updates/2026/08/07/changelog) · from [[Releases/Replit/replit-2026-08-07-2026-08-07-d8d80b64|Replit updates — 2026-08-07]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -78,7 +80,6 @@ type: change
 - [[Changes/Replit/2026-08-07-move-projects-between-workspaces|Move projects between workspaces]] · Pricing Model
 - [[Changes/Replit/2026-08-07-build-with-sso|Build with SSO]] · Account and Access
 - [[Changes/Replit/2026-08-07-security-scan-while-you-build|Security scan while you build]] · Safety and Privacy
-- [[Changes/Replit/2026-08-07-agent|Agent]] · Agent Mode
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
@@ -91,7 +92,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
+- Earliest classified record in the tracked set (unreviewed): 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

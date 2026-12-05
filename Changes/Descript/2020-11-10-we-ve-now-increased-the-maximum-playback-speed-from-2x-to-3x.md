@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 29b20e84e17e72cb762c3d4765dc6eb83dee2206115186b7af709ff002c49e8d
+machine_hash: e4c8869ea3a718ba0d303577b3721cffe1aac46d1331f1d42ef0bbd96b1c7c6c
 product: descript
 product_name: Descript
 record:
@@ -41,12 +41,11 @@ record:
   title: Increased playback speed
   type: change
 related_changes:
+- '[[Changes/Raycast/2020-08-03-file-search|File Search]]'
 - '[[Changes/Raycast/2020-08-17-quick-actions-got-more-responsive-in-jira-lists-to-allow-faster-transitioning-of|Quick
   actions got more responsive in Jira lists to allow faster transitioning…]]'
 - '[[Changes/Raycast/2020-09-02-improved-the-scrolling-performance-in-jira-lists|Improved
   the scrolling performance in Jira lists]]'
-- '[[Changes/Raycast/2020-10-16-improved-performance-of-the-root-search|Improved performance
-  of the root search]]'
 source_release: '[[Releases/Descript/descript-2020-11-10-5faad0bdd7b4e802cfde2d12-4b4fff7a|descript-2020-11-10-5faad0bdd7b4e802cfde2d12-4b4fff7a]]'
 source_type: canny_changelog
 theme: reliability-performance
@@ -58,6 +57,8 @@ type: change
 # Increased playback speed
 
 **Descript** · 2020-11-10 · [[Themes/reliability-performance|Reliability and Performance]] · [Official source](https://feedback.descript.com/changelog/increased-playback-speed) · from [[Releases/Descript/descript-2020-11-10-5faad0bdd7b4e802cfde2d12-4b4fff7a|Increased playback speed]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -73,14 +74,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Reliability and Performance
 
-- Earlier: 2020-10-16 · Raycast · [[Changes/Raycast/2020-10-16-improved-performance-of-the-root-search|Improved performance of the root search]]
+- Earlier: 2020-09-02 · Raycast · [[Changes/Raycast/2020-09-02-improved-the-scrolling-performance-in-jira-lists|Improved the scrolling performance in Jira lists]]
 - Later: 2020-12-08 · Notion · [[Changes/Notion/2020-12-08-the-api-is-now-in-private-beta-sign-up-for-access-to-the-public-beta-in-early-20|The API is now in private beta!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

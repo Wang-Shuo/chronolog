@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: launch
-machine_hash: 3dbf6ba471824a5a1c411fe8e1767276d0c0e6ea49c5b0838f9cf0c84493724a
+machine_hash: add24d1f40f47acbe90f911a491086ce740169ea44dd602fbf638cce60652d6e
 product: replit
 product_name: Replit
 record:
@@ -65,6 +65,8 @@ type: change
 # Security scan while you build
 
 **Replit** · 2026-08-07 · [[Themes/safety-privacy|Safety and Privacy]] · Launch · [Official source](https://docs.replit.com/updates/2026/08/07/changelog) · from [[Releases/Replit/replit-2026-08-07-2026-08-07-d8d80b64|Replit updates — 2026-08-07]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -78,7 +80,6 @@ type: change
 
 - [[Changes/Replit/2026-08-07-move-projects-between-workspaces|Move projects between workspaces]] · Pricing Model
 - [[Changes/Replit/2026-08-07-build-with-sso|Build with SSO]] · Account and Access
-- [[Changes/Replit/2026-08-07-agent|Agent]] · Agent Mode
 - [[Changes/Replit/2026-08-07-teams-and-enterprise|Teams and Enterprise]] · Enterprise and Administration
 <!-- chronolog:end -->
 
@@ -92,7 +93,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

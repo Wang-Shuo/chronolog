@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: c38a52512d9be4b78fe7bc99f297803a5621fed481fa84a40c50b32ba7681425
+machine_hash: 23225431a2f7d3137dd1305a8821e0955537aade511ee1260f50cec4400513fa
 product: dify
 product_name: Dify
 record:
@@ -43,8 +43,7 @@ record:
   title: 2 Editor Experience changes in 1.6.0
   type: change
 related_changes:
-- '[[Changes/Aider/2025-06-27-improved-github-copilot-token-handling-with-better-validation-and-error-messages|Improved
-  GitHub Copilot token handling with better validation and error messages…]]'
+- '[[Changes/Devin/2025-06-26-git-permissions-ui|Git Permissions UI]]'
 - '[[Changes/Gemini CLI/2025-07-01-2-editor-experience-changes-in-v0-1-8|2 Editor
   Experience changes in v0.1.8]]'
 - '[[Changes/Codex CLI/2025-07-09-add-a-completion-subcommand-to-the-cli-in-https-github-com-openai-codex-pull-149|Add
@@ -60,6 +59,8 @@ type: change
 # 2 Editor Experience changes in 1.6.0
 
 **Dify** · 2025-07-10 · [[Themes/editor-experience|Editor Experience]] · Digest · [Official source](https://github.com/langgenius/dify/releases/tag/1.6.0) · from [[Releases/Dify/dify-2025-07-10-1-6-0-github-231400193-9181f945|v1.6.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -95,7 +96,7 @@ Source: https://github.com/langgenius/dify/releases/tag/1.6.0
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

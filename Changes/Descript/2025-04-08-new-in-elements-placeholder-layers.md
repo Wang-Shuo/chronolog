@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: a939bbb129ae7fb83f2c6472560180cd58aba4f2cfa08daa072d2e44f80e48da
+machine_hash: ae008c1f44eeab8febdfd3c264c58b8743f67811b73851d74ada191e2ec9135a
 product: descript
 product_name: Descript
 record:
@@ -59,12 +59,12 @@ record:
   title: New in Elements—placeholder layers
   type: change
 related_changes:
+- '[[Changes/Synthesia/2025-03-03-add-word-by-word-captions-that-stay-perfectly-in-sync-with-your-script-so-every|Add
+  Dynamic Captions to your videos]]'
 - '[[Changes/Synthesia/2025-03-11-check-updated-video-analytics-quickly-understand-how-your-videos-perform-right-i|New
   Video Analytics is here]]'
 - '[[Changes/Descript/2025-03-28-check-out-our-video-roundup-https-youtu-be-cdvy7wtzaie-for-march-hosted-by-the-c|Descript''s
   March Roundup]]'
-- '[[Changes/Replit/2025-03-28-deeplearningai-course-launch|DeepLearningAI course
-  launch]]'
 source_release: '[[Releases/Descript/descript-2025-04-08-67f566b464be60e217c949ee-140ce254|descript-2025-04-08-67f566b464be60e217c949ee-140ce254]]'
 source_type: canny_changelog
 theme: multimodal
@@ -76,6 +76,8 @@ type: change
 # New in Elements—placeholder layers
 
 **Descript** · 2025-04-08 · [[Themes/multimodal|Multimodal Input]] · Launch · [Official source](https://feedback.descript.com/changelog/release-version-112) · from [[Releases/Descript/descript-2025-04-08-67f566b464be60e217c949ee-140ce254|Release Version 112]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -108,14 +110,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Multimodal Input
 
-- Earlier: 2025-03-28 · Replit · [[Changes/Replit/2025-03-28-deeplearningai-course-launch|DeepLearningAI course launch]]
+- Earlier: 2025-03-28 · Descript · [[Changes/Descript/2025-03-28-check-out-our-video-roundup-https-youtu-be-cdvy7wtzaie-for-march-hosted-by-the-c|Descript's March Roundup]]
 - Later: 2025-04-22 · Descript · [[Changes/Descript/2025-04-22-import-from-youtube-is-back|Import from YouTube is back]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

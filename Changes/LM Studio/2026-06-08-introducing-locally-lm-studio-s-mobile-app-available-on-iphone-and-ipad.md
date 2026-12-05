@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 82e5f88a85fadddca834b656ee481ab6dd08b40d5c3a057bb1bf441af474ffa0
+machine_hash: 5dfe792201549677f04f912dfe9e1e6dc7013cb3792a7aa37b54eb10ce54df4a
 product: lm-studio
 product_name: LM Studio
 record:
@@ -58,6 +58,8 @@ type: change
 # Introducing Locally, LM Studio's mobile app
 
 **LM Studio** · 2026-06-08 · [[Themes/mobile-desktop|Mobile and Desktop]] · Launch · [Official source](https://lmstudio.ai/changelog/lmstudio/lmstudio-v0.4.16) · from [[Releases/LM Studio/lm-studio-2026-06-08-0-4-16-1cb33f2a|LM Studio 0.4.16]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -85,7 +87,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

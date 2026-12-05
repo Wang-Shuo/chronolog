@@ -2,8 +2,8 @@
 changes_count: 1
 date: '2025-07-28'
 description: 'Granola release Your meeting notes, now connected with 8,000+ apps on
-  2025-07-28: 1 tracked change across Automation and Scheduling'
-machine_hash: 3a0636e21d9f96d5e05f755738b58a86b98c87682dbf0382e1f17bf034929b84
+  2025-07-28: 1 tracked change across Apps and Integrations'
+machine_hash: 271f3b94a1084fddf4723fa95dc598e22ab963ff2423541dcf65d9b6bd5e43d7
 product: granola
 product_name: Granola
 record:
@@ -44,5 +44,5 @@ Tracked 1 card from 1 candidate line.
 
 ## Change Cards
 <!-- chronolog:begin region="cards" -->
-- [[Changes/Granola/2025-07-28-granola-is-now-connected-with-zapier-so-you-can-connect-your-notes-to-over-8-000|Your meeting notes, now connected with 8,000+ apps]] · Automation and Scheduling
+- [[Changes/Granola/2025-07-28-granola-is-now-connected-with-zapier-so-you-can-connect-your-notes-to-over-8-000|Your meeting notes, now connected with 8,000+ apps]] · Apps and Integrations
 <!-- chronolog:end -->

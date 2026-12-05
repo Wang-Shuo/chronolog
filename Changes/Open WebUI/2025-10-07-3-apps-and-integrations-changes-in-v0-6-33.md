@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: f3ebc6209e09e3297e4e79d647993bb66dbaa45e162461166bad8f96f998035d
+machine_hash: 0f39ce6000ad2b1474c11472094c3c8e056b0977ddc064699b16d373fae72c20
 product: open-webui
 product_name: Open WebUI
 record:
@@ -51,7 +51,7 @@ record:
   title: 3 Apps and Integrations changes in v0.6.33
   type: change
 related_changes:
-- '[[Changes/ElevenLabs/2025-10-07-sdk-releases|SDK Releases]]'
+- '[[Changes/ElevenLabs/2025-10-07-python-sdk|Python SDK]]'
 - '[[Changes/ElevenLabs/2025-10-07-mcp-server|MCP Server]]'
 - '[[Changes/Gemini CLI/2025-10-07-14-apps-and-integrations-changes-in-v0-8-0|14 Apps
   and Integrations changes in v0.8.0]]'
@@ -66,6 +66,8 @@ type: change
 # 3 Apps and Integrations changes in v0.6.33
 
 **Open WebUI** · 2025-10-07 · [[Themes/apps-integrations|Apps and Integrations]] · Digest · [Official source](https://github.com/open-webui/open-webui/releases/tag/v0.6.33) · from [[Releases/Open WebUI/open-webui-2025-10-07-v0-6-33-github-252853067-e907999d|v0.6.33]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -106,7 +108,7 @@ Source: https://github.com/open-webui/open-webui/releases/tag/v0.6.33
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

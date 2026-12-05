@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 4e9944354fb49f585023dac610cdcb85280c21c5772b0af3997a670ae095ff2e
+machine_hash: 9592001493961d4b05498ca93157312b2a7f3bc3b5ad62e603c3730ef342c40f
 product: runway
 product_name: Runway
 record:
@@ -44,15 +44,21 @@ record:
   theme: video-generation
   theme_matches: []
   theme_resolution: manual-semantic-rule-v2
+  theme_review:
+    rationale: The archived excerpt supports this product/theme scope.
+    reviewed_on: '2026-11-10'
+    reviewer: Codex · archived-evidence semantic review
+    source_sha256: 6ee0f59feb602f266890e9350789b3bbb81c98b5f95b20d8b2896ff5bcf45b19
+    theme: video-generation
   title: Wan 3.0
   type: change
 related_changes:
-- '[[Changes/HeyGen/2026-08-07-we-ve-added-new-customization-options-to-generate-script-with-ai-in-the-ppt-pdf|HeyGen
-  adds new customization options to Generate Script with AI in the PPT/PDF…]]'
 - '[[Changes/Recraft/2026-08-13-we-ve-added-seedance-2-5-for-video-generation-in-recraft-studio-generate-clips-u|Recraft
   adds Seedance 2.5 for video generation in Recraft Studio]]'
 - '[[Changes/Runway/2026-08-13-xai-s-grok-imagine-1-5-is-now-available-in-runway-mcp-as-grok-imagine-1-5-suppor|Grok
   Imagine 1.5 Video]]'
+- '[[Changes/HeyGen/2026-08-20-your-avatar-doesn-t-have-to-be-stuck-with-the-day-you-recorded-it-edit-look-lets|Your
+  avatar doesn''t have to be stuck with the day you recorded it]]'
 source_release: '[[Releases/Runway/runway-2026-08-24-2026-08-24-wan-3-0-b031e5e3|runway-2026-08-24-2026-08-24-wan-3-0-b031e5e3]]'
 source_type: runway_changelog
 theme: video-generation
@@ -64,6 +70,8 @@ type: change
 # Wan 3.0
 
 **Runway** · 2026-08-24 · [[Themes/video-generation|Video Generation]] · Launch · [Official source](https://runway.com/changelog) · from [[Releases/Runway/runway-2026-08-24-2026-08-24-wan-3-0-b031e5e3|Wan 3.0]]
+
+Theme classification reviewed: 2026-11-10 · Codex · archived-evidence semantic review. This is not a capability launch-date review.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -79,14 +87,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Video Generation
 
-- Earlier: 2026-08-13 · Runway · [[Changes/Runway/2026-08-13-xai-s-grok-imagine-1-5-is-now-available-in-runway-mcp-as-grok-imagine-1-5-suppor|Grok Imagine 1.5 Video]]
+- Earlier: 2026-08-20 · HeyGen · [[Changes/HeyGen/2026-08-20-your-avatar-doesn-t-have-to-be-stuck-with-the-day-you-recorded-it-edit-look-lets|Your avatar doesn't have to be stuck with the day you recorded it]]
 - Later: 2026-09-03 · Synthesia · [[Changes/Synthesia/2026-09-03-reassign-create-and-rename-speakers-in-a-dubbed-video-with-one-click-available-o|Adjust speaker attribution for dubbed videos]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-10-21 · Descript · [[Changes/Descript/2020-10-21-descript-now-supports-additional-video-editing-features-to-help-you-create-profe|Descript now supports additional video editing features to help you create…]]
+- Earliest classified record in the tracked set (unreviewed): 2020-10-21 · Descript · [[Changes/Descript/2020-10-21-descript-now-supports-additional-video-editing-features-to-help-you-create-profe|Descript now supports additional video editing features to help you create…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

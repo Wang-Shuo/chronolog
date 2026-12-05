@@ -7,7 +7,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 2c22b60966bc1a1d622933a008f24272c4a02f30c14bf1a3c81fd03eaf91b76e
+machine_hash: abcaa8fbc87af3a1ae5a9f77ae5229186923a54f23875053410c1179e746c021
 product: raycast
 product_name: Raycast
 record:
@@ -106,7 +106,7 @@ Source: https://www.raycast.com/changelog/macos-v1/1-12-0
 ## Also in this release
 
 - [[Changes/Raycast/2021-04-13-3-interface-experience-changes-in-raycast-macos-v1-1-12-0|3 Interface Experience changes in Raycast macos-v1 1.12.0]] · Interface Experience
-- [[Changes/Raycast/2021-04-13-root-search-apps-that-do-not-have-a-bundle-identifier-are-now-listed-in-search-r|Root Search : Apps that do not have a "bundle identifier" are now listed in search results]] · Search and Browsing
+- [[Changes/Raycast/2021-04-13-root-search-apps-that-do-not-have-a-bundle-identifier-are-now-listed-in-search-r|Root Search : Apps that do not have a "bundle identifier" are now listed in search results]] · Interface Experience
 - [[Changes/Raycast/2021-04-13-preferences-preview-preferences-tab-was-renamed-to-advanced|Preferences: "Preview" preferences tab was renamed to "Advanced"]] · Editor Experience
 - [[Changes/Raycast/2021-04-13-script-commands-add-refreshtime-parameter-for-inline-scripts-to-the-create-scrip|Script Commands: Add refreshTime parameter for inline scripts…]] · Developer Workflow
 - [[Changes/Raycast/2021-04-13-2-apps-and-integrations-changes-in-raycast-macos-v1-1-12-0|2 Apps and Integrations changes in Raycast macos-v1 1.12.0]] · Apps and Integrations

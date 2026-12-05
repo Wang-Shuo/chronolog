@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 993312b0b2662a9045c7f984ed071cd9841ae4d87abb9ebbd47ddd0a018aeff2
+machine_hash: eca127541cd9398d69c9d810fa2d69f0f9f15538dd2d7f8232e28e2d970d70d1
 product: raycast
 product_name: Raycast
 record:
@@ -75,6 +75,8 @@ type: change
 # G Suite: Search, create and open files
 
 **Raycast** · 2020-10-07 · [[Themes/file-data|Files and Data]] · Launch · [Official source](https://www.raycast.com/changelog/macos-v1/0-30-0) · from [[Releases/Raycast/raycast-2020-10-07-macos-v1-0-30-0-8fd0b0d1|Raycast macos-v1 0.30.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -103,7 +105,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-in-document-export-there-s-a-field-where-the-user-can-add-the-number-of-seconds|Timecode offset]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-in-document-export-there-s-a-field-where-the-user-can-add-the-number-of-seconds|Timecode offset]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 44d42358765a71acab325180652e159e99b522706b385a9c01536ffb49aa8c1e
+machine_hash: a909af55edfaf5f67bcf6ebe76851abcd263c5b58b3c50c5625d542c1c504022
 product: manus
 product_name: Manus
 record:
@@ -78,6 +78,8 @@ type: change
 # Introducing Manus 1.5
 
 **Manus** · 2025-10-16 · [[Themes/account-access|Account and Access]] · Launch · [Official source](https://manus.im/blog/manus-1.5-release) · from [[Releases/Manus/manus-2025-10-16-aytj5b9fcyykmylcp45k9t-78cf6c2c|Introducing Manus 1.5]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -100,7 +102,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

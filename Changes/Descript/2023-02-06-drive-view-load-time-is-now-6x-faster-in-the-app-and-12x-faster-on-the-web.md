@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 8ac148f9e5104f0ff336f8a679008960bbe7d294b23b52f7c2d0ba9b404b5506
+machine_hash: f73d59a50aa960d1f7dba6767d36c0a6241ab398000bb39fdf47def200d979e9
 product: descript
 product_name: Descript
 record:
@@ -42,10 +42,10 @@ record:
   title: Drive View load time is now 6x faster in the app and 12x faster on the web
   type: change
 related_changes:
-- '[[Changes/Descript/2022-11-12-note-windows-7-reached-end-of-life-status-eol-unsupported-by-microsoft-on-januar|Note:
-  Windows 7 reached "end of life" status (EOL / unsupported) by Microsoft…]]'
 - '[[Changes/ChatGPT/2022-12-15-general-performance-among-other-improvements-users-will-notice-that-chatgpt-is-n|General
   performance: Among other improvements, users will notice that ChatGPT is now…]]'
+- '[[Changes/Notion/2022-12-15-always-open-links-in-your-desktop-app|Always open links
+  in your desktop app]]'
 - '[[Changes/Descript/2023-01-23-unmodified-quick-recordings-published-to-a-web-link-are-now-processed-and-ready|Unmodified
   quick recordings published to a web link are now processed and ready…]]'
 source_release: '[[Releases/Descript/descript-2023-02-06-63e191b91594c8609e9d9b1c-28d5324a|descript-2023-02-06-63e191b91594c8609e9d9b1c-28d5324a]]'
@@ -59,6 +59,8 @@ type: change
 # Drive View load time is now 6x faster in the app and 12x faster on the web
 
 **Descript** · 2023-02-06 · [[Themes/reliability-performance|Reliability and Performance]] · [Official source](https://feedback.descript.com/changelog/version-57-release) · from [[Releases/Descript/descript-2023-02-06-63e191b91594c8609e9d9b1c-28d5324a|Version 57 Release]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,7 +89,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

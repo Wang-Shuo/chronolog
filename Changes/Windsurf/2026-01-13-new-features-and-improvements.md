@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: launch
-machine_hash: c2ff29c65db93d1082fe243d1b9ccd81553eca1b548fc5632f396cb503604899
+machine_hash: 38f72e7271bf8c92cdbab9a8fbc9a713d3cceba3acfbe88b12e5064cbdd78954
 product: windsurf
 product_name: Windsurf
 record:
@@ -60,6 +60,8 @@ type: change
 # New Features and Improvements
 
 **Windsurf** · 2026-01-13 · [[Themes/agent-mode|Agent Mode]] · Launch · [Official source](https://docs.devin.ai/desktop/changelog#v1-13-6) · from [[Releases/Windsurf/windsurf-2026-01-13-v1-13-6-e1532028|v1.13.6]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -84,7 +86,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

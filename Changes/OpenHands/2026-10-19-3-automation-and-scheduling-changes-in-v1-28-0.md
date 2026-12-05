@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 7997de0b92c41a35c7efe3c93f36fd352e0f8e2fb58e99e72f9f39de2591012d
+machine_hash: 75e559e1d498cabd659f62b60a667adf24504fe5c12befe76dacf49d1d7c1989
 product: openhands
 product_name: OpenHands
 record:
@@ -63,6 +63,8 @@ type: change
 # 3 Automation and Scheduling changes in v1.28.0
 
 **OpenHands** · 2026-10-19 · [[Themes/automation-scheduling|Automation and Scheduling]] · Digest · [Official source](https://github.com/OpenHands/OpenHands/releases/tag/v1.28.0) · from [[Releases/OpenHands/openhands-2026-10-19-v1-28-0-github-417391290-d3015a14|v1.28.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -99,7 +101,7 @@ Source: https://github.com/OpenHands/OpenHands/releases/tag/v1.28.0
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-change-gain-with-volume-automation|Change gain, with volume automation]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-change-gain-with-volume-automation|Change gain, with volume automation]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

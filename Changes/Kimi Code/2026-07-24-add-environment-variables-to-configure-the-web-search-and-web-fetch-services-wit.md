@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 949808adf7cb19c697852b9f99030697974b4abf65d52922a8000005c21cb54b
+machine_hash: fae73f4071e43aad0dd985f9d2f0937cd3c19d8f86fca918defafb12ba913286
 product: kimi-code
 product_name: Kimi Code
 record:
@@ -54,10 +54,10 @@ record:
     without…
   type: change
 related_changes:
-- '[[Changes/Claude Code/2026-07-21-changed-the-login-expiry-warning-to-appear-3-days-before-expiry-instead-of-5|Changed
-  the login-expiry warning to appear 3 days before expiry instead of 5]]'
 - '[[Changes/Codex CLI/2026-07-21-9-account-and-access-changes-in-rust-v0-145-0|9
   Account and Access changes in rust-v0.145.0]]'
+- '[[Changes/Lovable/2026-07-21-invite-people-outside-your-workspace-to-an-internally-published-app|Invite
+  people outside your workspace to an internally published app]]'
 - '[[Changes/v0/2026-07-21-2-account-and-access-changes-in-slash-commands-the-shopify|2
   Account and Access changes in Slash commands, the Shopify…]]'
 source_release: '[[Releases/Kimi Code/kimi-code-2026-07-24-0-29-1-7b789fc2|kimi-code-2026-07-24-0-29-1-7b789fc2]]'
@@ -72,6 +72,8 @@ type: change
 # Add environment variables to configure the web search and web fetch services without…
 
 **Kimi Code** · 2026-07-24 · [[Themes/account-access|Account and Access]] · [Official source](https://github.com/MoonshotAI/kimi-code/blob/main/docs/en/release-notes/changelog.md) · from [[Releases/Kimi Code/kimi-code-2026-07-24-0-29-1-7b789fc2|Kimi Code 0.29.1 (2026-07-24)]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -97,7 +99,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

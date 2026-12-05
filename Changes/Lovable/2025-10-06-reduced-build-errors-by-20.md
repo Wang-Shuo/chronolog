@@ -6,7 +6,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 5fd145b0f48eb211b9c99fd104febb2808f2e15ff267a0bea2e9c656c3f8ad3e
+machine_hash: 76d0fbfe2f9fc5c6c914b74e0cdb872a9055e99cc78b8c62029f3bf4ce178958
 product: lovable
 product_name: Lovable
 record:
@@ -54,7 +54,7 @@ type: change
 ## Also in this release
 
 - [[Changes/Lovable/2025-10-06-lovable-cloud|Lovable Cloud]] · Account and Access
-- [[Changes/Lovable/2025-10-06-turn-your-files-into-apps|Turn your files into apps]] · Apps and Integrations
+- [[Changes/Lovable/2025-10-06-turn-your-files-into-apps|Turn your files into apps]] · Presentation Creation
 - [[Changes/Lovable/2025-10-06-voice-mode|Voice mode]] · Voice and Audio
 - [[Changes/Lovable/2025-10-06-stripe-integration|Stripe integration]] · Apps and Integrations
 - [[Changes/Lovable/2025-10-06-better-workspace-management|Better workspace management]] · Safety and Privacy

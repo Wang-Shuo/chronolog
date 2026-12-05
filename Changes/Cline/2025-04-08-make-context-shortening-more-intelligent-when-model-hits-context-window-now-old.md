@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: e3806da29f7cae271d54e4962cd510750f60839a9f536dec730029bec87316be
+machine_hash: 8eb38b96a90c6fe476b35924b5c60fd72a0e24311fe25f5d414a8b3d9dc7d16a
 product: cline
 product_name: Cline
 record:
@@ -78,6 +78,8 @@ type: change
 # Make context shortening more intelligent when model hits context window–now old file…
 
 **Cline** · 2025-04-08 · [[Themes/context-window|Context Window]] · [Official source](https://github.com/cline/cline/releases/tag/v3.10.0) · from [[Releases/Cline/cline-2025-04-08-v3-10-0-github-211156875-766b3847|v3.10.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -104,7 +106,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

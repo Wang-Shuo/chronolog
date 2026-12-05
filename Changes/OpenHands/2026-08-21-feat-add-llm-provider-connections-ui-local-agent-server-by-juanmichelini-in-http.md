@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: change
-machine_hash: 9b4547f22b88dc5bb782e244275f4b5b8b23bbf5a404ebebfe3c8ee3f960ec43
+machine_hash: bddeacc97d6b383580f32c419a003efd67d69e140146dc62f1ef781431e7ad1c
 product: openhands
 product_name: OpenHands
 record:
@@ -71,6 +71,8 @@ type: change
 # feat: add LLM provider-connections UI (local agent-server)
 
 **OpenHands** · 2026-08-21 · [[Themes/agent-mode|Agent Mode]] · [Official source](https://github.com/OpenHands/OpenHands/releases/tag/v1.15.0) · from [[Releases/OpenHands/openhands-2026-08-21-v1-15-0-github-374444037-909e5dfc|v1.15.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -100,7 +102,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

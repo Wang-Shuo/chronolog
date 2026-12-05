@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 9152ca56ea68b7bb4a4640d49a870bbda60f118487c59f953df7caaafec339c4
+machine_hash: 030196d4f8c6e4e463f7fe6426a0c55e1ecf985a66212cd8a20e2d9d5a3940fa
 product: qoder
 product_name: Qoder
 record:
@@ -64,6 +64,8 @@ type: change
 # **Remote Control**: Automatically sync local conversation history updated within…
 
 **Qoder** · 2026-09-18 · [[Themes/apps-integrations|Apps and Integrations]] · [Official source](https://changelog.qoder.com/app#0.3.3) · from [[Releases/Qoder/qoder-2026-09-18-0-3-3-82ff3ac1|Qoder 0.3.3]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,13 +89,13 @@ type: change
 ## Nearby in Apps and Integrations
 
 - Earlier: 2026-09-18 · Devin · [[Changes/Devin/2026-09-18-knowledge-is-moving-to-skills|Knowledge Is Moving to Skills]]
-- Later: 2026-09-19 · OpenClaw · [[Changes/OpenClaw/2026-09-19-you-can-now-ask-btw-side-questions-about-photos-attached-to-the-current-message|Ask /btw side questions about photos attached to the current message when using…]]
+- Later: 2026-09-19 · OpenClaw · [[Changes/OpenClaw/2026-09-19-52-apps-and-integrations-changes-in-v2026-9-5|52 Apps and Integrations changes in v2026.9.5]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

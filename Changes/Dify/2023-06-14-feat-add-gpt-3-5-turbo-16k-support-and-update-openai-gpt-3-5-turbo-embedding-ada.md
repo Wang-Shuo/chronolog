@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: pricing
-machine_hash: 487d8babd33fb8b2b0a9d76ff05cf371ebc19ae47b8d8458c3f5d9d828dc9505
+machine_hash: 096d378fe21b886b51431968f3d2baf427dca2134c170e6ab3d6b11157e083cb
 product: dify
 product_name: Dify
 record:
@@ -63,6 +63,8 @@ type: change
 # feat: add gpt-3.5-turbo-16k support and update openai gpt-3.5-turbo & Embedding Ada…
 
 **Dify** · 2023-06-14 · [[Themes/pricing-model|Pricing Model]] · Pricing · [Official source](https://github.com/langgenius/dify/releases/tag/0.3.3) · from [[Releases/Dify/dify-2023-06-14-0-3-3-github-108514085-231595fd|Version 0.3.3]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,7 +89,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

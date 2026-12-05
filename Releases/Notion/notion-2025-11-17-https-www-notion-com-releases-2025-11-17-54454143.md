@@ -2,8 +2,8 @@
 changes_count: 15
 date: '2025-11-17'
 description: 'Notion release Notion 3.1 on 2025-11-17: 15 tracked changes across Agent
-  Mode, Meeting Notes, Apps and Integrations, Reliability and Performance, Editor…'
-machine_hash: a1fb566c43fc4b2dcef941b91fe44cddb5164ebf07905d97252b12b99636993d
+  Mode, Apps and Integrations, Meeting Notes, Reliability and Performance, Other changes'
+machine_hash: 5df93d4df0e84b74e5a6a562217717342ec926d3e2e72ad2c7e40806514ea556
 product: notion
 product_name: Notion
 record:
@@ -45,7 +45,7 @@ Tracked 15 cards from 19 candidate lines.
 <!-- chronolog:begin region="cards" -->
 - [[Changes/Notion/2025-11-17-finally-pages-are-loading-15-faster-it-s-a-strong-start-to-3-0|Finally, pages are loading 15% faster]] · Reliability and Performance
 - [[Changes/Notion/2025-11-17-meeting-notes-also-got-its-biggest-upgrade-including-a-new-home-in-your-sidebar|Meeting notes also got its biggest upgrade, including a new home in your sidebar]] · Meeting Notes
-- [[Changes/Notion/2025-11-17-create-a-two-way-sync-with-notion-calendar-and-your-databases-now-you-can-edit-t|Create a two-way sync with Notion Calendar and your databases!]] · Editor Experience
+- [[Changes/Notion/2025-11-17-create-a-two-way-sync-with-notion-calendar-and-your-databases-now-you-can-edit-t|Create a two-way sync with Notion Calendar and your databases!]] · Apps and Integrations
 - [[Changes/Notion/2025-11-17-your-calendar-is-now-searchable|Your calendar is now searchable]] · Agent Mode · Launch
 - [[Changes/Notion/2025-11-17-stay-on-the-lookout-for-seasonal-agent-accessories-like-these-for-halloween|Stay on the lookout for seasonal Agent accessories— like these for Halloween!]] · Agent Mode
 - [[Changes/Notion/2025-11-17-get-the-full-context-from-meeting-summaries|Get the full context from meeting summaries]] · Meeting Notes · Launch

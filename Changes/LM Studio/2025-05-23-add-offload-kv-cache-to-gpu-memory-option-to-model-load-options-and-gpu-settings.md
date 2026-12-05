@@ -1,23 +1,23 @@
 ---
 card_id: lm-studio-2025-05-23-2ab97c
 date: '2025-05-23'
-description: 'LM Studio · 2025-05-23 · Memory and Personalization: Add "Offload KV
+description: 'LM Studio · 2025-05-23 · Reliability and Performance: Add "Offload KV
   Cache to GPU Memory" option to model load options and GPU settings'
 diffusion:
-  first_in_tracked: '[[Changes/ChatGPT/2023-07-20-we-re-starting-to-roll-out-custom-instructions-giving-you-more-control-over-chat-37833c|Custom
-    instructions are rolling out in beta]]'
+  first_in_tracked: '[[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening
+    Projects is now much faster]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 673
+  lag_days: 2377
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
-  theme: memory
+  theme: reliability-performance
   tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 16f2226c489760ed4355f4a405cee503f97f136c4a1195715f5de9fcdf1daed9
+machine_hash: 9644b2bc0608e09e62a99c6e69e06320dafef6b9691ce3cafdb82deed8c7737c
 product: lm-studio
 product_name: LM Studio
 record:
@@ -40,28 +40,20 @@ record:
   slug: add-offload-kv-cache-to-gpu-memory-option-to-model-load-options-and-gpu-settings
   source_release: lm-studio-2025-05-23-0-3-16-b3b21f0f
   source_type: lmstudio_changelog
-  theme: memory
-  theme_matches:
-  - matched_terms:
-    - memory
-    score: 110
-    theme: memory
-  - matched_terms:
-    - model
-    score: 50
-    theme: model-support
+  theme: reliability-performance
+  theme_resolution: semantic-boundary-review-v1
   title: Add "Offload KV Cache to GPU Memory" option to model load options and GPU
     settings
   type: change
 related_changes:
-- '[[Changes/Midjourney/2025-05-01-more-about-omni-reference|More about Omni-Reference]]'
-- '[[Changes/ChatGPT/2025-05-08-saved-memories-and-chat-history-are-offered-only-to-plus-and-pro-accounts-free-t|Saved
-  memories and Chat history are offered only to Plus and Pro…]]'
-- '[[Changes/ChatGPT/2025-05-08-enhanced-memory-rolling-out-to-all-plus-and-pro-users-including-the-eu-the-new-m|Enhanced
-  memory rolling out to all Plus and Pro users (including the EU)]]'
+- '[[Changes/Replit/2025-05-16-google-analytics-blueprint|Google Analytics blueprint]]'
+- '[[Changes/Open WebUI/2025-05-19-admin-signup-logic-admin-self-signup-experience-and-validation-flow-is-smoother|✍️
+  Admin Signup Logic]]'
+- '[[Changes/Ollama/2025-05-21-2-reliability-and-performance-changes-in-v0-7-1|2 Reliability
+  and Performance changes in v0.7.1]]'
 source_release: '[[Releases/LM Studio/lm-studio-2025-05-23-0-3-16-b3b21f0f|lm-studio-2025-05-23-0-3-16-b3b21f0f]]'
 source_type: lmstudio_changelog
-theme: memory
+theme: reliability-performance
 title: Add "Offload KV Cache to GPU Memory" option to model load options and GPU settings
 type: change
 ---
@@ -69,7 +61,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # Add "Offload KV Cache to GPU Memory" option to model load options and GPU settings
 
-**LM Studio** · 2025-05-23 · [[Themes/memory|Memory and Personalization]] · [Official source](https://lmstudio.ai/changelog/lmstudio/lmstudio-v0.3.16) · from [[Releases/LM Studio/lm-studio-2025-05-23-0-3-16-b3b21f0f|LM Studio 0.3.16]]
+**LM Studio** · 2025-05-23 · [[Themes/reliability-performance|Reliability and Performance]] · [Official source](https://lmstudio.ai/changelog/lmstudio/lmstudio-v0.3.16) · from [[Releases/LM Studio/lm-studio-2025-05-23-0-3-16-b3b21f0f|LM Studio 0.3.16]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -94,16 +88,16 @@ type: change
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Memory and Personalization
+## Nearby in Reliability and Performance
 
-- Earlier: 2025-05-08 · ChatGPT · [[Changes/ChatGPT/2025-05-08-enhanced-memory-rolling-out-to-all-plus-and-pro-users-including-the-eu-the-new-m|Enhanced memory rolling out to all Plus and Pro users (including the EU)]]
-- Later: 2025-05-26 · Open WebUI · [[Changes/Open WebUI/2025-05-26-2-memory-and-personalization-changes-in-v0-6-11|2 Memory and Personalization changes in v0.6.11]]
+- Earlier: 2025-05-21 · Ollama · [[Changes/Ollama/2025-05-21-2-reliability-and-performance-changes-in-v0-7-1|2 Reliability and Performance changes in v0.7.1]]
+- Later: 2025-05-23 · Replit · [[Changes/Replit/2025-05-23-faster-agent-responses|Faster Agent responses]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-20 · ChatGPT · [[Changes/ChatGPT/2023-07-20-we-re-starting-to-roll-out-custom-instructions-giving-you-more-control-over-chat-37833c|Custom instructions are rolling out in beta]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

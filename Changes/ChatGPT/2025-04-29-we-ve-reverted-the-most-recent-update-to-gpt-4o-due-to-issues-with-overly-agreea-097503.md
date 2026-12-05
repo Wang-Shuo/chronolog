@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 2ef84297c0869f4ce5e2cdcfdf43ad8586dd0856dfecb7d0f42d3b06a962ba82
+machine_hash: 59b032d0313ead5a07d4384bda008cdc3843cb88cd1b9e857e05ea85989b2ba5
 product: chatgpt
 product_name: ChatGPT
 record:
@@ -67,6 +67,8 @@ type: change
 # Updates to GPT-4o
 
 **ChatGPT** · 2025-04-29 · [[Themes/model-support|Model Support]] · [Official source](https://help.openai.com/en/articles/6825453-chatgpt-release-notes#updates-to-gpt-4o) · from [[Releases/ChatGPT/chatgpt-2025-04-29-updates-to-gpt-4o-3c847c95|Updates to GPT-4o]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -89,7 +91,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

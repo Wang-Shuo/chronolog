@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 357262a42afafc6366e3352ec5b0483ecc5fccb5ca85ed56ef6c730248b9c196
+machine_hash: cc322709381757737be37316a3788045b58a5b40b894540605547e21dee67194
 product: descript
 product_name: Descript
 record:
@@ -59,6 +59,8 @@ type: change
 # Descript now supports additional video editing features to help you create…
 
 **Descript** · 2020-10-21 · [[Themes/video-generation|Video Generation]] · [Official source](https://feedback.descript.com/changelog/improved-video-editing-features) · from [[Releases/Descript/descript-2020-10-21-5f8e86337b0e0b1c5db62d2b-a1d26c28|Improved Video Editing Features]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -84,7 +86,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry among the 45 tracked products.
+- Earliest classified record among the 45 tracked products (unreviewed; not a capability launch date).
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

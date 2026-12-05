@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 1a4d6bf9b594669757ec96dee1e6b28ac0ec733d405d64a108dab05dcbd8a47d
+machine_hash: e124a69748ee7ec70c397925e45f3b51e75062430c818df4f1dc4e51451c3c4d
 product: raycast
 product_name: Raycast
 record:
@@ -68,6 +68,8 @@ type: change
 # We’re live! Today, we’re making Raycast for Windows available for everyone
 
 **Raycast** · 2025-11-27 · [[Themes/mobile-desktop|Mobile and Desktop]] · [Official source](https://www.raycast.com/changelog/windows/0-38) · from [[Releases/Raycast/raycast-2025-11-27-windows-0-38-753ad6ba|Raycast windows 0.38]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -100,7 +102,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: pricing
-machine_hash: e2e6460fe1f0431d9c99e203ff12802eb622fe62267487bb97cafbbbc1ba5ab6
+machine_hash: 2891506a2f9e36a3030fd7a81a7f148616859ac68c6105d588918232efa45c8e
 product: recraft
 product_name: Recraft
 record:
@@ -59,6 +59,8 @@ type: change
 # Creative Upscale (raster) – $0.25 (was $0.80)
 
 **Recraft** · 2025-03-20 · [[Themes/pricing-model|Pricing Model]] · Pricing · [Official source](https://feedback.recraft.ai/changelog/new-api-pricing) · from [[Releases/Recraft/recraft-2025-03-20-68af31ed1c1b60b5f20b5f71-a1ca2ffc|New API pricing]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -89,7 +91,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

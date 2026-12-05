@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: launch
-machine_hash: 7dd0ca58c7dffd4935c47505729c90a6fc2f5aed177b0f93e73ed20d974a202e
+machine_hash: 1358ce1c8b5d878aec93d862f083460d946e25f5f2862850e90801cc1bedd03e
 product: google-antigravity
 product_name: Google Antigravity
 record:
@@ -69,8 +69,7 @@ record:
   title: Advanced Search, Automations, and grouped agent actions
   type: change
 related_changes:
-- '[[Changes/Claude Code/2026-10-05-changed-background-sessions-whose-scheduled-task-is-gone-they-now-move-to-comple|Changed
-  background sessions whose scheduled task is gone]]'
+- '[[Changes/Devin/2026-10-05-microsoft-teams-improvements|Microsoft Teams Improvements]]'
 - '[[Changes/OpenHands/2026-10-06-5-automation-and-scheduling-changes-in-v1-25-0|5
   Automation and Scheduling changes in v1.25.0]]'
 - '[[Changes/Devin/2026-10-07-settings-dialogs-use-the-updated-form-styling|Settings
@@ -86,6 +85,8 @@ type: change
 # Advanced Search, Automations, and grouped agent actions
 
 **Google Antigravity** · 2026-10-07 · [[Themes/automation-scheduling|Automation and Scheduling]] · Launch · [Official source](https://antigravity.google/releases?tab=hub&version=2.21.1) · from [[Releases/Google Antigravity/google-antigravity-2026-10-07-rel-hub-2-21-1-b2504405|HUB v2.21.1 — Advanced Search, Automations, and grouped agent actions]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -116,7 +117,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-change-gain-with-volume-automation|Change gain, with volume automation]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-change-gain-with-volume-automation|Change gain, with volume automation]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: launch
-machine_hash: 5acec9f6e192d54f378a6917c85d0eb5b47bc8dbec8ed646713f37520823f3b3
+machine_hash: c90dc6dacbee4e67e463a008d5e32416fdc5322071ea07347f47e8a626f0a725
 product: lovable
 product_name: Lovable
 record:
@@ -51,7 +51,7 @@ record:
   title: Show the agent what you mean**
   type: change
 related_changes:
-- '[[Changes/ElevenLabs/2025-11-05-agents|Agents]]'
+- '[[Changes/ElevenLabs/2025-11-05-ios-sdk|iOS SDK]]'
 - '[[Changes/ElevenLabs/2025-11-05-agents-platform-acf28a|Agents Platform]]'
 - '[[Changes/ElevenLabs/2025-11-05-agents-packages|Agents Packages]]'
 source_release: '[[Releases/Lovable/lovable-2025-11-05-2025-11-05-d6fd95df|lovable-2025-11-05-2025-11-05-d6fd95df]]'
@@ -65,6 +65,8 @@ type: change
 # Show the agent what you mean**
 
 **Lovable** · 2025-11-05 · [[Themes/agent-mode|Agent Mode]] · Launch · [Official source](https://docs.lovable.dev/changelog) · from [[Releases/Lovable/lovable-2025-11-05-2025-11-05-d6fd95df|Lovable updates — 2025-11-05]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -78,7 +80,7 @@ type: change
 
 - [[Changes/Lovable/2025-11-05-always-have-enough-cloud-ai-funds|Always have enough Cloud & AI funds]] · Pricing Model
 - [[Changes/Lovable/2025-11-05-request-access-to-private-projects|Request access to private projects]] · Collaboration
-- [[Changes/Lovable/2025-11-05-workspace-only-publishing-business-enterprise-plans|Workspace-only publishing (Business & Enterprise plans)]] · Enterprise and Administration
+- [[Changes/Lovable/2025-11-05-workspace-only-publishing-business-enterprise-plans|Workspace-only publishing (Business & Enterprise plans)]] · Account and Access
 - [[Changes/Lovable/2025-11-05-desktop-notifications|Desktop notifications]] · Mobile and Desktop
 - [[Changes/Lovable/2025-11-05-lovable-shopify-integration|Lovable × Shopify Integration]] · Apps and Integrations
 - [[Changes/Lovable/2025-11-05-3-other-changes-in-lovable-updates-2025-11-05|3 other changes in Lovable updates — 2025-11-05]] · Other changes
@@ -94,7 +96,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

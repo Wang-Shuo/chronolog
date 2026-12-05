@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 2099d374bd3dabe90f5aa3ccb9a8abb5f3b5890cea6220668c7706de8371ee01
+machine_hash: dbf45f84d7e0f66a73b27b826371ee346ddac6e5ffd714bb04079dc693945411
 product: raycast
 product_name: Raycast
 record:
@@ -43,10 +43,10 @@ record:
     by pressing…'
   type: change
 related_changes:
-- '[[Changes/Raycast/2026-07-09-you-can-now-edit-any-message-you-ve-sent-in-ai-chat-just-hit-the-edit-button-use|Edit
-  any message you''ve sent in AI Chat]]'
 - '[[Changes/Raycast/2026-07-09-2-interface-experience-changes-in-raycast-macos-0-68|2
   Interface Experience changes in Raycast macos 0.68]]'
+- '[[Changes/Raycast/2026-07-09-applications-app-search-scopes-now-discover-shortcut-files-lnk-so-apps-reference|Applications
+  : App search scopes now discover shortcut files (.lnk), so apps…]]'
 - '[[Changes/Raycast/2026-07-09-you-can-now-edit-any-message-you-ve-sent-in-ai-chat-just-hit-the-edit-button-use-a64a2e|Edit
   any message you''ve sent in AI Chat]]'
 source_release: '[[Releases/Raycast/raycast-2026-07-09-windows-0-68-0faac2dd|raycast-2026-07-09-windows-0-68-0faac2dd]]'
@@ -61,6 +61,8 @@ type: change
 # AI Chat : Edit previously sent messages via the edit button, hotkey, or by pressing…
 
 **Raycast** · 2026-07-09 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://www.raycast.com/changelog/windows/0-68) · from [[Releases/Raycast/raycast-2026-07-09-windows-0-68-0faac2dd|Raycast windows 0.68]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -74,9 +76,9 @@ type: change
 
 - [[Changes/Raycast/2026-07-09-ai-chat-reorder-and-edit-queued-messages-before-they-re-sent-675bba|AI Chat : Reorder and edit queued messages before they're sent]] · Editor Experience
 - [[Changes/Raycast/2026-07-09-2-reliability-and-performance-changes-in-raycast-windows-0-68|2 Reliability and Performance changes in Raycast windows 0.68]] · Reliability and Performance
-- [[Changes/Raycast/2026-07-09-applications-app-search-scopes-now-discover-shortcut-files-lnk-so-apps-reference|Applications : App search scopes now discover shortcut files (.lnk), so apps…]] · Apps and Integrations
+- [[Changes/Raycast/2026-07-09-applications-app-search-scopes-now-discover-shortcut-files-lnk-so-apps-reference|Applications : App search scopes now discover shortcut files (.lnk), so apps…]] · Interface Experience
 - [[Changes/Raycast/2026-07-09-you-can-now-edit-any-message-you-ve-sent-in-ai-chat-just-hit-the-edit-button-use-a64a2e|Edit any message you've sent in AI Chat]] · Interface Experience
-- [[Changes/Raycast/2026-07-09-root-search-removed-tab-to-browse-on-file-search-items-to-improve-consistency-ar-fe8486|Root Search : Removed Tab to browse on file search items to improve consistency…]] · Search and Browsing
+- [[Changes/Raycast/2026-07-09-root-search-removed-tab-to-browse-on-file-search-items-to-improve-consistency-ar-fe8486|Root Search : Removed Tab to browse on file search items to improve consistency…]] · Interface Experience
 - [[Changes/Raycast/2026-07-09-12-other-changes-in-raycast-windows-0-68|12 other changes in Raycast windows 0.68]] · Other changes
 <!-- chronolog:end -->
 
@@ -90,7 +92,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

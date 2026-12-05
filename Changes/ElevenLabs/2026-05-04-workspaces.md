@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: pricing
-machine_hash: f327804d06ebca4092110cd913739834f8c7309ab77229431d440a9699f24ffb
+machine_hash: c6093042e6724628abeaa8c77ff39a3a78fb20c659e2e064a19166639cf54ad3
 product: elevenlabs
 product_name: ElevenLabs
 record:
@@ -45,11 +45,11 @@ record:
   title: Workspaces
   type: change
 related_changes:
-- '[[Changes/Claude Code/2026-04-22-opentelemetry-user-prompt-events-now-include-command-name-and-command-source-for|OpenTelemetry:
-  user_prompt events now include command_name and command_source…]]'
 - '[[Changes/Lovable/2026-04-24-add-payments-to-your-app|Add payments to your app]]'
 - '[[Changes/Dify/2026-04-29-7-pricing-model-changes-in-1-14-0|7 Pricing Model changes
   in 1.14.0]]'
+- '[[Changes/Wispr Flow/2026-05-01-transforms-rewrite-any-text-with-ai-beta-desktop|Transforms:
+  Rewrite any text with AI (Beta) (Desktop)]]'
 source_release: '[[Releases/ElevenLabs/elevenlabs-2026-05-04-2026-05-04-9c04c503|elevenlabs-2026-05-04-2026-05-04-9c04c503]]'
 source_type: elevenlabs_changelog
 theme: pricing-model
@@ -61,6 +61,8 @@ type: change
 # Workspaces
 
 **ElevenLabs** · 2026-05-04 · [[Themes/pricing-model|Pricing Model]] · Pricing · [Official source](https://elevenlabs.io/docs/changelog/2026/5/4) · from [[Releases/ElevenLabs/elevenlabs-2026-05-04-2026-05-04-9c04c503|ElevenLabs updates — 2026-05-04]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -75,8 +77,7 @@ type: change
 ## Also in this release
 
 - [[Changes/ElevenLabs/2026-05-04-packages|Packages]] · Voice and Audio
-- [[Changes/ElevenLabs/2026-05-04-android-sdk|Android SDK]] · Mobile and Desktop
-- [[Changes/ElevenLabs/2026-05-04-sdk-releases|SDK Releases]] · Apps and Integrations
+- [[Changes/ElevenLabs/2026-05-04-android-sdk|Android SDK]] · Voice and Audio
 - [[Changes/ElevenLabs/2026-05-04-python-sdk|Python SDK]] · Apps and Integrations
 - [[Changes/ElevenLabs/2026-05-04-javascript-sdk|JavaScript SDK]] · Apps and Integrations
 <!-- chronolog:end -->
@@ -84,14 +85,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Pricing Model
 
-- Earlier: 2026-04-29 · Dify · [[Changes/Dify/2026-04-29-7-pricing-model-changes-in-1-14-0|7 Pricing Model changes in 1.14.0]]
+- Earlier: 2026-05-01 · Wispr Flow · [[Changes/Wispr Flow/2026-05-01-transforms-rewrite-any-text-with-ai-beta-desktop|Transforms: Rewrite any text with AI (Beta) (Desktop)]]
 - Later: 2026-05-06 · Windsurf · [[Changes/Windsurf/2026-05-06-devin-review-quick-review|Devin Review & Quick Review]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

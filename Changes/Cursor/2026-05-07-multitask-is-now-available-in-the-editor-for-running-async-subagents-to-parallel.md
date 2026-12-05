@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 6957f463b1db6d9f6dbf1e5bfa3e20d0d351cd4e69092460b54667297e817882
+machine_hash: 9e0079bcb13ca04a083ed41bbb8d2a28b94ff9ba3dc54c2aa9c0d0267022b303
 product: cursor
 product_name: Cursor
 record:
@@ -71,6 +71,8 @@ type: change
 # /multitask is now available in the editor for running async subagents to parallelize…
 
 **Cursor** · 2026-05-07 · [[Themes/editor-experience|Editor Experience]] · Launch · [Official source](https://cursor.com/changelog/05-07-26) · from [[Releases/Cursor/cursor-2026-05-07-3-3-https-cursor-com-changelog-05-07-26-9d8a16d3|PR Review, Build Plan in Parallel, and Split PRs]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -103,7 +105,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

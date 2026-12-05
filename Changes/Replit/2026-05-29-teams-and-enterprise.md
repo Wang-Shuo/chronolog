@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 81a9700f9b700de86d2686ca46166d6d308901e27d1033d41dded3ed04ae2ce3
+machine_hash: 168dc730fd04bd3448a8cafa856f9de3b4c43ee796f53d57815865cb801b5a91
 product: replit
 product_name: Replit
 record:
@@ -55,6 +55,7 @@ related_changes:
 - '[[Changes/Gamma/2026-05-29-api-delete-is-here|API delete is here]]'
 source_release: '[[Releases/Replit/replit-2026-05-29-2026-05-29-e3cfe151|replit-2026-05-29-2026-05-29-e3cfe151]]'
 source_type: replit_changelog
+superseded: true
 theme: enterprise-admin
 title: Teams and Enterprise
 type: change
@@ -75,7 +76,6 @@ type: change
 <!-- chronolog:begin region="context" -->
 ## Also in this release
 
-- [[Changes/Replit/2026-05-29-agent|Agent]] · Agent Mode
 - [[Changes/Replit/2026-05-29-agent-can-generate-music-sound-effects-and-speech|Agent can generate music, sound effects, and speech]] · Agent Mode
 - [[Changes/Replit/2026-05-29-upgrade-to-enterprise-without-leaving-replit|Upgrade to Enterprise without leaving Replit]] · Enterprise and Administration
 - [[Changes/Replit/2026-05-29-generate-media-right-on-canvas|Generate media right on Canvas]] · Files and Data

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 03b81d321799d6241ee1ee9736363544f90ad899512887613c0dd3b40c353977
+machine_hash: c3c4e47f0165b8914c1393daf2954d21dd7b14c9c98d5309d843b17b2e280b3a
 product: cline
 product_name: Cline
 record:
@@ -61,6 +61,8 @@ type: change
 # Migrate WhatsNewModal to new shared dialogue component
 
 **Cline** · 2025-12-16 · [[Themes/collaboration|Collaboration]] · [Official source](https://github.com/cline/cline/releases/tag/v3.43.1) · from [[Releases/Cline/cline-2025-12-16-v3-43-1-github-270900389-93b6e94c|v3.43.1]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,7 +88,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
+- Earliest classified record in the tracked set (unreviewed): 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

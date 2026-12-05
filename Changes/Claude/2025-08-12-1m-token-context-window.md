@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: policy
-machine_hash: 89609ba5db9bd259fbb223647b6803dcfd98fcb70fcd07deaf5f6df3bde2017d
+machine_hash: a29edd27e91ffe78a0bc2242083fcc20f4c1ac6a46bcc3736a94e0d29802ac81
 product: claude
 product_name: Claude
 record:
@@ -63,6 +63,8 @@ type: change
 # 1M token context window
 
 **Claude** · 2025-08-12 · [[Themes/context-window|Context Window]] · Policy · [Official source](https://support.claude.com/en/articles/12138966-release-notes#h_004d90b693) · from [[Releases/Claude/claude-2025-08-12-2025-08-12-ee606d1b|Claude updates — 2025-08-12]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -85,7 +87,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

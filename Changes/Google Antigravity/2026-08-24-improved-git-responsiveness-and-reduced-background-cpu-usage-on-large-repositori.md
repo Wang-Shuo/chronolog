@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: d7eb8fcce1cd058f01f84e666ec29b743f18117b126a16bda24e7b80a4ef6533
+machine_hash: 741369af48407fb0af4164c3e2e7d5fc202a42c6890fa7af9d195037dbac5b0f
 product: google-antigravity
 product_name: Google Antigravity
 record:
@@ -58,6 +58,8 @@ type: change
 # Improved Git responsiveness and reduced background CPU usage on large repositories…
 
 **Google Antigravity** · 2026-08-24 · [[Themes/reliability-performance|Reliability and Performance]] · [Official source](https://antigravity.google/releases?tab=hub&version=2.10.0) · from [[Releases/Google Antigravity/google-antigravity-2026-08-24-rel-hub-2-10-0-bac68ed9|HUB v2.10.0 — Embedded Terminals, Git Version Control, and Audio Attachments]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -88,7 +90,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

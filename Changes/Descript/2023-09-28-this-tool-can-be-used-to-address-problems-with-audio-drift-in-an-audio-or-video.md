@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: e8d531beb0b638b2028df3082b133659f99797dda4fa29ffa2b735f0980f2c88
+machine_hash: 431a91defdf96fe936d54cf0f8b40f707ba73b96f1004de2c0308f9cba3aba5d
 product: descript
 product_name: Descript
 record:
@@ -63,6 +63,8 @@ type: change
 # This tool can be used to address problems with audio drift in an audio or video file…
 
 **Descript** · 2023-09-28 · [[Themes/voice|Voice and Audio]] · [Official source](https://feedback.descript.com/changelog/patch-release-7314) · from [[Releases/Descript/descript-2023-09-28-6515c0ba31906009802f3baa-a9c54a57|Patch Release 73.1.4]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,7 +89,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

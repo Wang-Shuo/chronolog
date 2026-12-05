@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: launch
-machine_hash: 6640148f6cb6f074e257be3be8989156519886a77ce51f3994ee33d92ad139fb
+machine_hash: 535310712641683fdbdc2140551255d7ddd016dbe5d6ff456449adb6eca5c337
 product: elevenlabs
 product_name: ElevenLabs
 record:
@@ -94,11 +94,11 @@ record:
   title: ElevenAgents
   type: change
 related_changes:
+- '[[Changes/Replit/2026-05-29-integrations|Integrations]]'
 - '[[Changes/OpenCode/2026-05-30-sessions-can-now-store-custom-metadata-through-the-api-and-sdk|Sessions
   can now store custom metadata through the API and SDK]]'
 - '[[Changes/Codex CLI/2026-06-01-20-apps-and-integrations-changes-in-rust-v0-136-0|20
   Apps and Integrations changes in rust-v0.136.0]]'
-- '[[Changes/ElevenLabs/2026-06-01-sdk-releases|SDK Releases]]'
 source_release: '[[Releases/ElevenLabs/elevenlabs-2026-06-01-2026-06-01-63e7e167|elevenlabs-2026-06-01-2026-06-01-63e7e167]]'
 source_type: elevenlabs_changelog
 theme: apps-integrations
@@ -110,6 +110,8 @@ type: change
 # ElevenAgents
 
 **ElevenLabs** · 2026-06-01 · [[Themes/apps-integrations|Apps and Integrations]] · Launch · [Official source](https://elevenlabs.io/docs/changelog/2026/6/1) · from [[Releases/ElevenLabs/elevenlabs-2026-06-01-2026-06-01-63e7e167|ElevenLabs updates — 2026-06-01]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -133,7 +135,6 @@ type: change
 
 - [[Changes/ElevenLabs/2026-06-01-workspaces|Workspaces]] · Model Support
 - [[Changes/ElevenLabs/2026-06-01-dubbing|Dubbing]] · Voice and Audio
-- [[Changes/ElevenLabs/2026-06-01-sdk-releases|SDK Releases]] · Apps and Integrations
 - [[Changes/ElevenLabs/2026-06-01-speech-to-text|Speech to Text]] · Voice and Audio
 - [[Changes/ElevenLabs/2026-06-01-speech-to-text-9a648b|Speech to Text]] · Voice and Audio
 - [[Changes/ElevenLabs/2026-06-01-dubbing-fad5c5|Dubbing]] · Voice and Audio
@@ -149,7 +150,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

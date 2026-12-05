@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: b353ad75240f244c151881d24fc6ebe66d627b190717b072e71ab8b15f5465b0
+machine_hash: e93ca1b13dd7d5a79b60b48a1ea437b9dee2414f5114ef5d586c738aacd9f0c8
 product: suno
 product_name: Suno
 record:
@@ -84,6 +84,8 @@ type: change
 # The v6 family of models enables new possibilities
 
 **Suno** · 2026-09-09 · [[Themes/model-support|Model Support]] · Launch · [Official source](https://suno.com/release-notes/introducing-v6) · from [[Releases/Suno/suno-2026-09-09-e-introducing-v6-2635dba9|Introducing v6]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -120,7 +122,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

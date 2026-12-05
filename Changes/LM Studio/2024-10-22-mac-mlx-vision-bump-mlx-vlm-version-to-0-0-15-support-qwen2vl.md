@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: ca45b3916f98be7d8300348f53544456493a728a8f5134d1a2e05d628683f81b
+machine_hash: a7d5411e47e33c4d9a2861fcaa5a6e31ccb14cbf2c02be189501d9d29afbf93b
 product: lm-studio
 product_name: LM Studio
 record:
@@ -59,6 +59,8 @@ type: change
 # [Mac][MLX Vision] Bump mlx-vlm version to `0.0.15`, support Qwen2VL
 
 **LM Studio** · 2024-10-22 · [[Themes/multimodal|Multimodal Input]] · [Official source](https://lmstudio.ai/changelog/lmstudio/lmstudio-v0.3.5) · from [[Releases/LM Studio/lm-studio-2024-10-22-0-3-5-cd2c3784|LM Studio 0.3.5]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -89,7 +91,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

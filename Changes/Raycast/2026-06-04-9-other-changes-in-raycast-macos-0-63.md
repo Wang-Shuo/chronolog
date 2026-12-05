@@ -7,7 +7,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 250599aac077e18983571d43b741108584515ff1a2cce73b110d08a9f238f2db
+machine_hash: 71a3e7bf1743a8d53a37d5d78271c65400c85ec79030d5fee82461c524c568f1
 product: raycast
 product_name: Raycast
 record:
@@ -95,7 +95,7 @@ Source: https://www.raycast.com/changelog/macos/0-63
 - [[Changes/Raycast/2026-06-04-teams-share-ai-commands-with-your-whole-team|Teams: Share AI Commands with your whole team]] · Collaboration
 - [[Changes/Raycast/2026-06-04-teams-share-dictation-styles-with-everyone-in-your-organization|Teams: Share Dictation Styles with everyone in your organization]] · Voice and Audio
 - [[Changes/Raycast/2026-06-04-2-reliability-and-performance-changes-in-raycast-macos-0-63|2 Reliability and Performance changes in Raycast macos 0.63]] · Reliability and Performance
-- [[Changes/Raycast/2026-06-04-root-search-improved-ranking-for-localized-apps-and-settings-when-using-the-non|Root Search: Improved ranking for localized apps and settings when using…]] · Apps and Integrations
+- [[Changes/Raycast/2026-06-04-root-search-improved-ranking-for-localized-apps-and-settings-when-using-the-non|Root Search: Improved ranking for localized apps and settings when using…]] · Interface Experience
 - [[Changes/Raycast/2026-06-04-teams-can-now-share-ai-agents-ai-commands-and-dictation-styles-across-the-organi|Teams can now share AI Agents, AI Commands, and Dictation Styles across…]] · Voice and Audio
 - [[Changes/Raycast/2026-06-04-teams-share-ai-agents-across-your-organization|Teams: Share AI Agents across your organization]] · Agent Mode
 <!-- chronolog:end -->

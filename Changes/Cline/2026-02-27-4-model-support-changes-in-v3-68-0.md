@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 009b4e51e2f150d3fa3700fc8455cf5c250a0cc7c465d9256c63a70bf15b6a54
+machine_hash: 94da1fcc301ff0e3beffa47bad04c3a1ad84f3ea6ccb694f7628cb6da1c2496e
 product: cline
 product_name: Cline
 record:
@@ -63,6 +63,8 @@ type: change
 # 4 Model Support changes in v3.68.0
 
 **Cline** · 2026-02-27 · [[Themes/model-support|Model Support]] · Digest · [Official source](https://github.com/cline/cline/releases/tag/v3.68.0) · from [[Releases/Cline/cline-2026-02-27-v3-68-0-github-291160626-3850ed1e|v3.68.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -91,13 +93,13 @@ Source: https://github.com/cline/cline/releases/tag/v3.68.0
 ## Nearby in Model Support
 
 - Earlier: 2026-02-26 · Codex CLI · [[Changes/Codex CLI/2026-02-26-4-model-support-changes-in-rust-v0-106-0|4 Model Support changes in rust-v0.106.0]]
-- Later: 2026-02-27 · Gemini CLI · [[Changes/Gemini CLI/2026-02-27-11-model-support-changes-in-v0-31-0|11 Model Support changes in v0.31.0]]
+- Later: 2026-02-27 · LM Studio · [[Changes/LM Studio/2026-02-27-connect-to-remote-instances-of-lm-studio-load-your-models-and-use-them-as-if-the|Connect to remote instances of LM Studio, load your models, and use them as if they…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

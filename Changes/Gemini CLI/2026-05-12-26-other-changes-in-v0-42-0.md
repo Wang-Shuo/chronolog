@@ -7,7 +7,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 5a62f885f6bfd5ce5d6d3f6635d878be931049c687c49e7d3e4a4162c832032e
+machine_hash: 7f7b20864140c6af8d2d48ed0689f8721db381a61c574d8f3805576dddf84cfa
 product: gemini-cli
 product_name: Gemini CLI
 record:
@@ -172,9 +172,9 @@ Source: https://github.com/google-gemini/gemini-cli/releases/tag/v0.42.0
 - [[Changes/Gemini CLI/2026-05-12-test-evals-add-behavioral-eval-for-file-creation-and-write-file-tool-selection-b|test(evals): add behavioral eval for file creation and write_file tool selection]] · Interface Experience
 - [[Changes/Gemini CLI/2026-05-12-2-developer-workflow-changes-in-v0-42-0|2 Developer Workflow changes in v0.42.0]] · Developer Workflow
 - [[Changes/Gemini CLI/2026-05-12-feat-memory-add-auto-memory-inbox-flow-with-canonical-patch-contract-by-sandytao|feat(memory): add Auto Memory inbox flow with canonical-patch contract]] · Memory and Personalization
-- [[Changes/Gemini CLI/2026-05-12-5-model-support-changes-in-v0-42-0|5 Model Support changes in v0.42.0]] · Model Support
 - [[Changes/Gemini CLI/2026-05-12-2-voice-and-audio-changes-in-v0-42-0|2 Voice and Audio changes in v0.42.0]] · Voice and Audio
 - [[Changes/Gemini CLI/2026-05-12-3-safety-and-privacy-changes-in-v0-42-0|3 Safety and Privacy changes in v0.42.0]] · Safety and Privacy
+- [[Changes/Gemini CLI/2026-05-12-5-model-support-changes-in-v0-42-0|5 other changes in v0.42.0]] · Other changes
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->

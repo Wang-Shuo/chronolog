@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 718ba98f1894c61f177f7cacc93eb72a0967ab1fe4a3a6ec1a9c6beb58226468
+machine_hash: bda05482bd0d9cccbf87cf585c8eb9d41dff1136cb7085cfbe8d4ace62591504
 product: opencode
 product_name: OpenCode
 record:
@@ -61,6 +61,8 @@ type: change
 # Send namespaced session and parent-session identity headers with model requests
 
 **OpenCode** · 2026-09-30 · [[Themes/model-support|Model Support]] · Launch · [Official source](https://opencode.ai/changelog/v1.18.34) · from [[Releases/OpenCode/opencode-2026-09-30-v1-18-34-f27bfb2e|v1.18.34]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -85,7 +87,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

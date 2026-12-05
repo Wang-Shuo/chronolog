@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: e24d8b0b26a4361563dee9fa9ed3dd7bba55d987b844119907bd7d9e3a248859
+machine_hash: ff2144b1dd634a9281aeefade3d41ba02576402fe6769af55a0fc61c2e9788bc
 product: midjourney
 product_name: Midjourney
 record:
@@ -66,6 +66,8 @@ type: change
 # To learn more about how to use Patchwork, read through the user guide and watch…
 
 **Midjourney** · 2024-12-11 · [[Themes/multimodal|Multimodal Input]] · [Official source](https://updates.midjourney.com/patchwork-research-preview/) · from [[Releases/Midjourney/midjourney-2024-12-11-https-updates-midjourney-com-patchwork-research-preview-f3078222|Patchwork Research Preview]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -93,7 +95,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

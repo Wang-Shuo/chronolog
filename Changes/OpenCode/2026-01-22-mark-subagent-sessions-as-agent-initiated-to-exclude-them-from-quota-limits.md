@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: policy
-machine_hash: 464322acdb562b55a70311e623a7cef822e645e2cb2d508cd270b8bb65b41189
+machine_hash: 3da49791be42667bcaa0b19e22cdd03ca7fb7e898b6f223e50c76e02f7b414d4
 product: opencode
 product_name: OpenCode
 record:
@@ -59,6 +59,8 @@ type: change
 # Mark subagent sessions as agent-initiated to exclude them from quota limits
 
 **OpenCode** · 2026-01-22 · [[Themes/agent-mode|Agent Mode]] · Policy · [Official source](https://opencode.ai/changelog/v1.1.31) · from [[Releases/OpenCode/opencode-2026-01-22-v1-1-31-c14141e7|v1.1.31]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -85,7 +87,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

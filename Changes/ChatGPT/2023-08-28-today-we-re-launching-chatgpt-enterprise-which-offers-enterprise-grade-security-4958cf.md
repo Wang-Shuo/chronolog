@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 6168090a3d6ba3db386db3d7ed68ddf1580395bba4d95e8ec2cc78c1a590ef39
+machine_hash: 3f997b21a1d25d90f0fdc97c1bd081db11dd3ab60193662b21cc4ebc4528ddc3
 product: chatgpt
 product_name: ChatGPT
 record:
@@ -91,6 +91,8 @@ type: change
 # Introducing ChatGPT Enterprise
 
 **ChatGPT** · 2023-08-28 · [[Themes/safety-privacy|Safety and Privacy]] · Launch · [Official source](https://help.openai.com/en/articles/6825453-chatgpt-release-notes#introducing-chatgpt-enterprise) · from [[Releases/ChatGPT/chatgpt-2023-08-28-introducing-chatgpt-enterprise-eb7127e6|Introducing ChatGPT Enterprise]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -113,7 +115,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

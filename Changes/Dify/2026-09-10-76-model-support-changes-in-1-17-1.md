@@ -1,30 +1,20 @@
 ---
 card_id: dify-2026-09-10-283af5
 date: '2026-09-10'
-description: 'Dify · 2026-09-10 · Model Support: 76 changes in v1.17.1 - Bug Fixes
+description: 'Dify · 2026-09-10 · Other changes: 76 changes in v1.17.1 - Bug Fixes
   and Improvements — **Model Providers**'
-diffusion:
-  first_in_tracked: '[[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We
-    made more improvements to the ChatGPT model!]]'
-  inference: No adoption, equivalence, or causation claim.
-  lag_days: 1340
-  relation: same-theme-chronology
-  role: later-observed
-  scope: tracked-products-only
-  theme: model-support
-  tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: a0bf5b972a68cfdcd9b4bb7473c695529c6bfdf791800cc62652be73565f8371
+machine_hash: 634c2bc4b883fdf42cac5677f43b379aef4e720e74238d987c8f659d3898ddc3
 product: dify
 product_name: Dify
 record:
   card_id: dify-2026-09-10-283af5
   comparison: ''
   date: '2026-09-10'
-  description: 'Dify — v1.17.1 - Bug Fixes and Improvements: 76 Model Support changes'
+  description: 'Dify — v1.17.1 - Bug Fixes and Improvements: 76 other changes'
   evidence:
   - quote: '**Model Providers**'
     source_release: https://github.com/langgenius/dify/releases/tag/1.17.1
@@ -292,27 +282,22 @@ record:
   slug: 76-model-support-changes-in-1-17-1
   source_release: dify-2026-09-10-1-17-1-github-386157159-e472b6fe
   source_type: github_releases
-  theme: model-support
-  title: 76 Model Support changes in 1.17.1
+  theme: uncategorized
+  theme_resolution: semantic-boundary-review-v1
+  theme_review_reason: semantic boundary requires source-context review
+  title: 76 other changes in 1.17.1
   type: change
-related_changes:
-- '[[Changes/Suno/2026-09-09-the-v6-family-of-models-enables-new-possibilities|The
-  v6 family of models enables new possibilities]]'
-- '[[Changes/Suno/2026-09-09-introducing-the-v6-family-of-music-models|Introducing
-  the v6 family of music models]]'
-- '[[Changes/Claude Code/2026-09-10-2-model-support-changes-in-v2-1-268|2 Model Support
-  changes in v2.1.268]]'
 source_release: '[[Releases/Dify/dify-2026-09-10-1-17-1-github-386157159-e472b6fe|dify-2026-09-10-1-17-1-github-386157159-e472b6fe]]'
 source_type: github_releases
-theme: model-support
-title: 76 Model Support changes in 1.17.1
+theme: uncategorized
+title: 76 other changes in 1.17.1
 type: change
 ---
 
 <!-- chronolog:begin region="header" -->
-# 76 Model Support changes in 1.17.1
+# 76 other changes in 1.17.1
 
-**Dify** · 2026-09-10 · [[Themes/model-support|Model Support]] · Digest · [Official source](https://github.com/langgenius/dify/releases/tag/1.17.1) · from [[Releases/Dify/dify-2026-09-10-1-17-1-github-386157159-e472b6fe|v1.17.1 - Bug Fixes and Improvements]]
+**Dify** · 2026-09-10 · Other changes · Digest · [Official source](https://github.com/langgenius/dify/releases/tag/1.17.1) · from [[Releases/Dify/dify-2026-09-10-1-17-1-github-386157159-e472b6fe|v1.17.1 - Bug Fixes and Improvements]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -497,16 +482,11 @@ Source: https://github.com/langgenius/dify/releases/tag/1.17.1
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Model Support
 
-- Earlier: 2026-09-10 · Claude Code · [[Changes/Claude Code/2026-09-10-2-model-support-changes-in-v2-1-268|2 Model Support changes in v2.1.268]]
-- Later: 2026-09-10 · Raycast · [[Changes/Raycast/2026-09-10-ai-models-are-now-grouped-more-consistently-by-provider-including-models-from-ve|AI: Models are now grouped more consistently by provider, including models…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
-## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

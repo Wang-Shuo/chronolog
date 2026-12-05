@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: eb1526aeaa8e1b9f6f4070063d6deba528e4b8696ede88d24d39d6f2daee413d
+machine_hash: ddd346ac1cecccff93dbc7b93155776cf1aa77980422bbdf9a332769f7474526
 product: chatgpt
 product_name: ChatGPT
 record:
@@ -41,11 +41,12 @@ record:
   title: Confirmation dialog for logging out (iOS, web)
   type: change
 related_changes:
+- '[[Changes/Ollama/2025-02-05-new-ollama-darwin-tgz-package-for-macos-that-replaces-the-previous-ollama-darwin|New
+  ollama-darwin.tgz package for macOS that replaces the previous ollama-darwin…]]'
 - "[[Changes/Suno/2025-02-06-expand-your-favorite-track-moments-and-make-your-sound-hit-even-harder-covers-pe|\U0001F6A8
   Extend is live on iOS!]]"
 - '[[Changes/Suno/2025-02-06-hype-up-your-friends-give-props-where-they-re-due-or-start-a-lyrical-debate-the|Hype
   up your friends, give props where they’re due, or start a lyrical debate—the…]]'
-- '[[Changes/Replit/2025-02-07-replit-mobile|Replit Mobile]]'
 source_release: '[[Releases/ChatGPT/chatgpt-2025-02-14-set-chatgpt-as-default-search-engine-in-safari-11ec014b|chatgpt-2025-02-14-set-chatgpt-as-default-search-engine-in-safari-11ec014b]]'
 source_type: chatgpt_changelog
 theme: mobile-desktop
@@ -57,6 +58,8 @@ type: change
 # Confirmation dialog for logging out (iOS, web)
 
 **ChatGPT** · 2025-02-14 · [[Themes/mobile-desktop|Mobile and Desktop]] · [Official source](https://help.openai.com/en/articles/6825453-chatgpt-release-notes) · from [[Releases/ChatGPT/chatgpt-2025-02-14-set-chatgpt-as-default-search-engine-in-safari-11ec014b|- Set ChatGPT as default search engine in Safari.]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -78,14 +81,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Mobile and Desktop
 
-- Earlier: 2025-02-07 · Replit · [[Changes/Replit/2025-02-07-replit-mobile|Replit Mobile]]
-- Later: 2025-02-14 · Replit · [[Changes/Replit/2025-02-14-mobile-development|Mobile development]]
+- Earlier: 2025-02-06 · Suno · [[Changes/Suno/2025-02-06-hype-up-your-friends-give-props-where-they-re-due-or-start-a-lyrical-debate-the|Hype up your friends, give props where they’re due, or start a lyrical debate—the…]]
+- Later: 2025-02-18 · AnythingLLM · [[Changes/AnythingLLM/2025-02-18-lastly-we-skipped-a-few-docker-versions-to-make-docker-desktop-the-same-release|Lastly, we skipped a few Docker versions to make Docker = Desktop the same release…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

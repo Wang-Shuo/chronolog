@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 99a4c6a1eea075c0a6eb22862faaeac384b9746f001dedf36b99aa863a95f5ca
+machine_hash: ecbdd6d05d7e9f1240148da97ea18fb395cdbc9f529bd7692c110404755d62e3
 product: aider
 product_name: Aider
 record:
@@ -58,6 +58,8 @@ type: change
 # Increased max chat history tokens limit from 4k to 8k
 
 **Aider** · 2025-01-10 · [[Themes/context-window|Context Window]] · [Official source](https://github.com/Aider-AI/aider/releases/tag/v0.71.0) · from [[Releases/Aider/aider-2025-01-10-v0-71-0-github-194204140-359c53f2|Aider v0.71.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,7 +89,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

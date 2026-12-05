@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 92e0dc7029d929761a9a26ee81470301eb79c57cb6a8d1052117b26020c8a521
+machine_hash: 90393ceb5a301ba3e86f17a231134cb408754f48ed1acb1cccb5e019773f221b
 product: synthesia
 product_name: Synthesia
 record:
@@ -59,6 +59,8 @@ type: change
 # 10 improvements and fixes based on your feedback
 
 **Synthesia** · 2024-12-17 · [[Themes/collaboration|Collaboration]] · [Official source](https://www.synthesia.io/updates/10-improvements-and-fixes-based-on-your-feedback) · from [[Releases/Synthesia/synthesia-2024-12-17-https-www-synthesia-io-updates-10-improvements-and-fixes-based-o-8bc0776c|10 improvements and fixes based on your feedback]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -81,7 +83,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
+- Earliest classified record in the tracked set (unreviewed): 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

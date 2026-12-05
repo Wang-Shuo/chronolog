@@ -1,23 +1,24 @@
 ---
 card_id: lovable-2026-09-11-909ebe
 date: '2026-09-11'
-description: 'Lovable · 2026-09-11 · Apps and Integrations: The [Lovable MCP server](https://docs.lovable.dev/integrations/lovable-mcp-server.md)
-  now works with any MCP…'
+description: 'Lovable · 2026-09-11 · Account and Access: The [Lovable MCP server](https://docs.lovable.dev/integrations/lovable-mcp-server.md)
+  now works with any MCP client…'
 diffusion:
-  first_in_tracked: '[[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If
-    you have a recording with each speaker with a different microphone, or saved…]]'
+  first_in_tracked: "[[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign
+    into Notion with your Apple ID \U0001F5DD️ The perfect combination of speedy and
+    secure]]"
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 2828
+  lag_days: 2236
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
-  theme: apps-integrations
+  theme: account-access
   tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 5c1f14a172637dcf8e6be96367c14a9cc78835055ad567d871dfa11e003bc4f6
+machine_hash: 244e9f95e3f6903af95144783164c94c9d81556c438833e99833134a941c1e86
 product: lovable
 product_name: Lovable
 record:
@@ -42,19 +43,20 @@ record:
   slug: connect-other-mcp-clients-to-the-lovable-mcp-server
   source_release: lovable-2026-09-11-2026-09-11-fe1ab3d8
   source_type: lovable_changelog
-  theme: apps-integrations
+  theme: account-access
+  theme_resolution: semantic-boundary-review-v1
   title: Connect other MCP clients to the Lovable MCP server
   type: change
 related_changes:
-- '[[Changes/Devin/2026-09-11-21-new-zero-config-oauth-mcp-servers|21 New Zero-Config
-  OAuth MCP Servers]]'
-- '[[Changes/Devin/2026-09-11-datadog-mcp-on-the-stable-endpoint|Datadog MCP on the
-  Stable Endpoint]]'
-- '[[Changes/Lovable/2026-09-11-get-a-warning-when-another-lovable-project-already-uses-your-supabase-project|Get
-  a warning when another Lovable project already uses your Supabase project]]'
+- '[[Changes/Dify/2026-09-10-6-account-and-access-changes-in-1-17-1|6 Account and
+  Access changes in 1.17.1]]'
+- '[[Changes/Lovable/2026-09-10-lovable-mcp-now-works-with-grok|Lovable MCP now works
+  with Grok]]'
+- '[[Changes/Lovable/2026-09-11-require-two-factor-authentication-for-your-workspace|Require
+  two-factor authentication for your workspace]]'
 source_release: '[[Releases/Lovable/lovable-2026-09-11-2026-09-11-fe1ab3d8|lovable-2026-09-11-2026-09-11-fe1ab3d8]]'
 source_type: lovable_changelog
-theme: apps-integrations
+theme: account-access
 title: Connect other MCP clients to the Lovable MCP server
 type: change
 ---
@@ -62,7 +64,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # Connect other MCP clients to the Lovable MCP server
 
-**Lovable** · 2026-09-11 · [[Themes/apps-integrations|Apps and Integrations]] · Launch · [Official source](https://docs.lovable.dev/changelog) · from [[Releases/Lovable/lovable-2026-09-11-2026-09-11-fe1ab3d8|Lovable updates — 2026-09-11]]
+**Lovable** · 2026-09-11 · [[Themes/account-access|Account and Access]] · Launch · [Official source](https://docs.lovable.dev/changelog) · from [[Releases/Lovable/lovable-2026-09-11-2026-09-11-fe1ab3d8|Lovable updates — 2026-09-11]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -84,16 +88,16 @@ type: change
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Apps and Integrations
+## Nearby in Account and Access
 
-- Earlier: 2026-09-11 · Devin · [[Changes/Devin/2026-09-11-datadog-mcp-on-the-stable-endpoint|Datadog MCP on the Stable Endpoint]]
-- Later: 2026-09-11 · OpenClaw · [[Changes/OpenClaw/2026-09-11-22-apps-and-integrations-changes-in-v2026-9-4|22 Apps and Integrations changes in v2026.9.4]]
+- Earlier: 2026-09-10 · Lovable · [[Changes/Lovable/2026-09-10-lovable-mcp-now-works-with-grok|Lovable MCP now works with Grok]]
+- Later: 2026-09-11 · OpenClaw · [[Changes/OpenClaw/2026-09-11-14-account-and-access-changes-in-v2026-9-4|14 Account and Access changes in v2026.9.4]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

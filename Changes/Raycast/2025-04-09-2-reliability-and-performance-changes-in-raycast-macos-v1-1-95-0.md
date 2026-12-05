@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: ef8052bd642fa38b8eeec2010d8e4d18be7222d753e4bc1ef5eac3f897a036e9
+machine_hash: 9c6a4cc406c1a27a5a9fcbe52e62f9b9587bea833b54820bc4cd9892d1fa38d0
 product: raycast
 product_name: Raycast
 record:
@@ -60,6 +60,8 @@ type: change
 # 2 Reliability and Performance changes in Raycast macos-v1 1.95.0
 
 **Raycast** · 2025-04-09 · [[Themes/reliability-performance|Reliability and Performance]] · Digest · [Official source](https://www.raycast.com/changelog/macos-v1/1-95-0) · from [[Releases/Raycast/raycast-2025-04-09-macos-v1-1-95-0-a1af74df|Raycast macos-v1 1.95.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -94,7 +96,7 @@ Source: https://www.raycast.com/changelog/macos-v1/1-95-0
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

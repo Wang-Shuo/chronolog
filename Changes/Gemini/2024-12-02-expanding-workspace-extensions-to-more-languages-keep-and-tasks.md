@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: expansion
-machine_hash: 6af535867024983e5f1b69fa49b231885aa5759e1007988abedb549ec69ce4ab
+machine_hash: fbae5b150a59ce02c655e40d35278888b680ca784b08abcdcfccee03d3b00676
 product: gemini
 product_name: Gemini
 record:
@@ -73,6 +73,8 @@ type: change
 # Expanding Workspace extensions to more languages: Keep and Tasks
 
 **Gemini** · 2024-12-02 · [[Themes/apps-integrations|Apps and Integrations]] · Expansion · [Official source](https://gemini.google/us/release-notes/?hl=en) · from [[Releases/Gemini/gemini-2024-12-02-2024-12-02-1473255e|Gemini updates — 2024-12-02]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -97,7 +99,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

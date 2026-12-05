@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: pricing
-machine_hash: 8156c54ba24dd222b9eadc1f0234fcb35a77f57bfa6028437de170a252edc73f
+machine_hash: 47b931b2539d4fd7ad57f66930538a3c6b266e357a25c815b58ad737610faf5c
 product: dify
 product_name: Dify
 record:
@@ -37,6 +37,12 @@ record:
   source_release: dify-2024-01-02-0-4-0-github-135559615-949bf14a
   source_type: github_releases
   theme: pricing-model
+  theme_review:
+    rationale: The archived excerpt supports this product/theme scope.
+    reviewed_on: '2026-11-10'
+    reviewer: Codex · archived-evidence semantic review
+    source_sha256: ac2f794408567a79a44bc588fe903ef058373660995cead8f8657bdc7cf33cd7
+    theme: pricing-model
   title: 'feat: add billing switch'
   type: change
 related_changes:
@@ -58,6 +64,8 @@ type: change
 # feat: add billing switch
 
 **Dify** · 2024-01-02 · [[Themes/pricing-model|Pricing Model]] · Pricing · [Official source](https://github.com/langgenius/dify/releases/tag/0.4.0) · from [[Releases/Dify/dify-2024-01-02-0-4-0-github-135559615-949bf14a|v0.4.0]]
+
+Theme classification reviewed: 2026-11-10 · Codex · archived-evidence semantic review. This is not a capability launch-date review.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,7 +95,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

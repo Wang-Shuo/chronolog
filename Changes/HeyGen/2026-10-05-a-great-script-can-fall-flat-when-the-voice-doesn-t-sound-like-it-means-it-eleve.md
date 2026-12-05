@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 404f138244dc2a3d500fd0b69b08ac399a0f0bce2db5f3d48985a61b68bcad26
+machine_hash: 091fa746e2205a71f5f181740856784a33b4ae4172de77321cfbcfd27ddb25a9
 product: heygen
 product_name: HeyGen
 record:
@@ -72,6 +72,8 @@ type: change
 # A great script can fall flat when the voice doesn't sound like it means it
 
 **HeyGen** · 2026-10-05 · [[Themes/voice|Voice and Audio]] · [Official source](https://heygen.noticeable.news/publications/heygen-voices-now-supports-elevenlabs-v4) · from [[Releases/HeyGen/heygen-2026-10-05-https-heygen-noticeable-news-publications-heygen-voices-now-supp-71bff816|HeyGen Voices now supports ElevenLabs v4]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -97,7 +99,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

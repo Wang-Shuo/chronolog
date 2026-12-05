@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 5829b0586eef601ba51861221c1ff9d9efcd7dc97a9cea04d001dc8c81b97cac
+machine_hash: 6aa2236c47105c3f0dff5f87e7cb86e39728ebdd43ebaad3c351e126e99b4d86
 product: claude
 product_name: Claude
 record:
@@ -73,6 +73,8 @@ type: change
 # Delegate work to Claude in Slack with Claude Tag
 
 **Claude** · 2026-06-23 · [[Themes/apps-integrations|Apps and Integrations]] · Launch · [Official source](https://support.claude.com/en/articles/12138966-release-notes#h_f8b9fefd18) · from [[Releases/Claude/claude-2026-06-23-2026-06-23-478b64ef|Claude updates — 2026-06-23]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -95,7 +97,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

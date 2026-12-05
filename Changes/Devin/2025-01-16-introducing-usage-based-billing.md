@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: policy
-machine_hash: ad07e24712b8a788848c05ea5e98d595184008db9972960f6384001048da8392
+machine_hash: f0699c80f39613ca39a6370d1b44578f119afbaa9ffde37fabe553d12d283603
 product: devin
 product_name: Devin
 record:
@@ -67,6 +67,8 @@ type: change
 # Introducing usage based billing
 
 **Devin** · 2025-01-16 · [[Themes/pricing-model|Pricing Model]] · Policy · [Official source](https://docs.devin.ai/release-notes/2025) · from [[Releases/Devin/devin-2025-01-16-2025-01-16-0c36b1df|Devin updates — 2025-01-16]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -98,7 +100,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 56549b13a19249aeba598c5c43c82740e37eb3e4936dca8b4eb2f1725a1d33dc
+machine_hash: 620020cd7253ec1225b6740a000785f2eb53fb7e56f7bfb094fdf0eceda782a6
 product: descript
 product_name: Descript
 record:
@@ -54,6 +54,8 @@ type: change
 # View your full transcription activity: https://web.descript.com/transcription-activity
 
 **Descript** · 2018-07-11 · [[Themes/voice|Voice and Audio]] · [Official source](https://feedback.descript.com/changelog/transcription-activity-report) · from [[Releases/Descript/descript-2018-07-11-5d28050c4a60f650a6153ea9-c6f7a272|Transcription Activity Report]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -76,7 +78,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

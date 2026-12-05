@@ -4,10 +4,10 @@ date: '2026-09-17'
 description: 'Suno · 2026-09-17 · Music Generation: We’ve made improvements to Studio’s
   MIDI performance, and now working with MIDI in Studio is much more accurate and…'
 diffusion:
-  first_in_tracked: '[[Changes/Descript/2019-12-18-makes-it-easier-to-work-with-music-at-the-top-of-a-composition|Drag
-    pinned tracks into negative time -]]'
+  first_in_tracked: '[[Changes/Descript/2022-06-02-replace-script-track|Replace script
+    track]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 2465
+  lag_days: 1568
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 02f7e4d94d1dcc833fcc4b7775d52952dac33d01978664efdad201a31c190438
+machine_hash: 088d051827e5b05696ac59cef68246251de3f99bce89b63551a37cfbe12f86a5
 product: suno
 product_name: Suno
 record:
@@ -106,6 +106,8 @@ type: change
 # Suno Studio: Improved MIDI and more
 
 **Suno** · 2026-09-17 · [[Themes/music-generation|Music Generation]] · [Official source](https://suno.com/release-notes/studio-improved-midi) · from [[Releases/Suno/suno-2026-09-17-e-studio-improved-midi-75c39e36|Suno Studio: Improved MIDI and more]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -134,7 +136,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-12-18 · Descript · [[Changes/Descript/2019-12-18-makes-it-easier-to-work-with-music-at-the-top-of-a-composition|Drag pinned tracks into negative time -]]
+- Earliest classified record in the tracked set (unreviewed): 2022-06-02 · Descript · [[Changes/Descript/2022-06-02-replace-script-track|Replace script track]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

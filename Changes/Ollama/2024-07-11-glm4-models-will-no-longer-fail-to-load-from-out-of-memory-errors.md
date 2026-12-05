@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 92b38bd9b6eed35dca91a5a0cfb8ee474eb28b818aee13500c6fb63603f6393e
+machine_hash: 2ec9565eb7f234f6145126f693c382893cefa850d2694912038cb167c854a3a4
 product: ollama
 product_name: Ollama
 record:
@@ -68,6 +68,8 @@ type: change
 # `glm4` models will no longer fail to load from out of memory errors
 
 **Ollama** · 2024-07-11 · [[Themes/reliability-performance|Reliability and Performance]] · [Official source](https://github.com/ollama/ollama/releases/tag/v0.2.2) · from [[Releases/Ollama/ollama-2024-07-11-v0-2-2-github-164924263-3df4ad06|v0.2.2]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -90,7 +92,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 22eb32c3e4d6d7c1f4a737d9be28358599c26824e39dd75e9ce1aae38cdd1f70
+machine_hash: c60a66015c104e4160f7c14b1f60f3768f1880294cf5f6e3eb4899c968d43894
 product: descript
 product_name: Descript
 record:
@@ -63,6 +63,8 @@ type: change
 # Better lip sync and timing for translations**
 
 **Descript** · 2026-02-10 · [[Themes/voice|Voice and Audio]] · [Official source](https://feedback.descript.com/changelog/release-roundupfebruary-10th-2026) · from [[Releases/Descript/descript-2026-02-10-698b53cfff8de99c84c132f7-0801d6da|Release roundup—February 10th, 2026]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -101,7 +103,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

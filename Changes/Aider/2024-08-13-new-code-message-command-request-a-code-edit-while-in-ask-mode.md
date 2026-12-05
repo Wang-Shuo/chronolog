@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 5b7445963996dc669e1313617a0967582cbe145749b32585642fc8b44f66a3dc
+machine_hash: e61214eb84f0bea5ea098c8cffe445f30531d206e53e55ed474f673ffcc16a66
 product: aider
 product_name: Aider
 record:
@@ -59,6 +59,8 @@ type: change
 # New `/code <message>` command request a code edit while in `ask` mode
 
 **Aider** · 2024-08-13 · [[Themes/editor-experience|Editor Experience]] · [Official source](https://github.com/Aider-AI/aider/releases/tag/v0.50.0) · from [[Releases/Aider/aider-2024-08-13-v0-50-0-github-170044522-4391dc3d|Aider v0.50.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,7 +89,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

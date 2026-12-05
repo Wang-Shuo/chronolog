@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: c45ec6252e41b9a756dfa1cdfaa23c96ae60dd2cadff5cc92a249d52f2ed156f
+machine_hash: d720fb8a9e530a31c66c0d62d9548e2e0ac89f1802e955ee3e67cd1ae36ceea1
 product: cursor
 product_name: Cursor
 record:
@@ -60,6 +60,8 @@ type: change
 # 2 Reliability and Performance changes in 1.3
 
 **Cursor** · 2025-07-29 · [[Themes/reliability-performance|Reliability and Performance]] · Digest · [Official source](https://cursor.com/changelog/1-3) · from [[Releases/Cursor/cursor-2025-07-29-1-3-https-cursor-com-changelog-1-3-d153efc3|Shared terminal with Agent, context usage in chat, and faster edits]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -97,7 +99,7 @@ Source: https://cursor.com/changelog/1-3
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

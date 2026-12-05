@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 419fb4304f8a7da9e34d5bf745142d9f0bb76e9a781aa456697d735c01f3cc58
+machine_hash: 6dfebea44b0b15044dbf582dce0fa0fc1386974b910ad4183b3efec1d650b916
 product: open-webui
 product_name: Open WebUI
 record:
@@ -44,12 +44,12 @@ record:
   title: "**\U0001F517 Share Link Copy Button**"
   type: change
 related_changes:
+- "[[Changes/Open WebUI/2024-03-31-webhook-support-now-compatible-with-google-chat-and-microsoft-teams|\U0001F4AC
+  Webhook Support: Now compatible with Google Chat and Microsoft Teams]]"
 - "[[Changes/Open WebUI/2024-04-04-local-chat-sharing-share-chat-links-seamlessly-between-users|\U0001F5E8️
   Local Chat Sharing: Share chat links seamlessly between users]]"
 - '[[Changes/Gamma/2024-04-11-we-now-support-the-ability-to-set-default-permissions-on-all-gammas-you-create-s|Workspace
   default permissions and default themes]]'
-- '[[Changes/Suno/2024-04-12-5-click-save-you-can-now-share-your-suno-creations-with-the-world-more-easily|5️⃣
-  Click Save]]'
 source_release: '[[Releases/Open WebUI/open-webui-2024-04-21-v0-1-120-github-152066358-632d00b7|open-webui-2024-04-21-v0-1-120-github-152066358-632d00b7]]'
 source_type: github_releases
 theme: collaboration
@@ -61,6 +61,8 @@ type: change
 # **🔗 Share Link Copy Button**
 
 **Open WebUI** · 2024-04-21 · [[Themes/collaboration|Collaboration]] · [Official source](https://github.com/open-webui/open-webui/releases/tag/v0.1.120) · from [[Releases/Open WebUI/open-webui-2024-04-21-v0-1-120-github-152066358-632d00b7|v0.1.120]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -80,14 +82,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Collaboration
 
-- Earlier: 2024-04-12 · Suno · [[Changes/Suno/2024-04-12-5-click-save-you-can-now-share-your-suno-creations-with-the-world-more-easily|5️⃣ Click Save]]
-- Later: 2024-05-19 · Open WebUI · [[Changes/Open WebUI/2024-05-19-shared-chat-update-shared-chat-now-includes-creator-user-information|👤 Shared Chat Update: Shared chat now includes creator user information]]
+- Earlier: 2024-04-11 · Gamma · [[Changes/Gamma/2024-04-11-we-now-support-the-ability-to-set-default-permissions-on-all-gammas-you-create-s|Workspace default permissions and default themes]]
+- Later: 2024-04-27 · Midjourney · [[Changes/Midjourney/2024-04-27-a-few-cool-features-in-rooms|A few cool features in rooms]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
+- Earliest classified record in the tracked set (unreviewed): 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

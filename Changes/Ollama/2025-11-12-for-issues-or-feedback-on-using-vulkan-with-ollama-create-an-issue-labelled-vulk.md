@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: be71c0480cac9a71b9c25bc0a5c51647067a250a998894c4feb7ea4b69a9c663
+machine_hash: 06b41f2160bcd47a77195226a934241da4a904619b5d5d1e42c2196e2418a564
 product: ollama
 product_name: Ollama
 record:
@@ -60,6 +60,8 @@ type: change
 # For issues or feedback on using Vulkan with Ollama, create an issue labelled…
 
 **Ollama** · 2025-11-12 · [[Themes/developer-workflow|Developer Workflow]] · [Official source](https://github.com/ollama/ollama/releases/tag/v0.12.11) · from [[Releases/Ollama/ollama-2025-11-12-v0-12-11-github-261869775-b0fab570|v0.12.11]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -88,7 +90,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
+- Earliest classified record in the tracked set (unreviewed): 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

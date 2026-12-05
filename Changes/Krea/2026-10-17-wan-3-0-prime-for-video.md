@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 80eb0c2f918ae336e4f64151afaf922b513ab20c2110aab8d22ac0cfb2e493b8
+machine_hash: 8a245d1f843ea0fa2167a02ef2479030f38ffd8481dd3b2dfd288ad9c6a09456
 product: krea
 product_name: Krea
 record:
@@ -59,6 +59,8 @@ type: change
 # Wan 3.0 Prime for video
 
 **Krea** · 2026-10-17 · [[Themes/video-generation|Video Generation]] · Launch · [Official source](https://www.krea.ai/docs/changelog) · from [[Releases/Krea/krea-2026-10-17-2026-10-17-wan-3-0-prime-for-video-cost-quotes-in-agent-and-mcp-5e288ebe|Wan 3.0 Prime for video, cost quotes in Agent and MCP, and Krea 3 fixes]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -81,13 +83,13 @@ type: change
 ## Nearby in Video Generation
 
 - Earlier: 2026-10-16 · Krea · [[Changes/Krea/2026-10-16-flux-3-video-in-2k-and-4k|FLUX 3 Video in 2K and 4K]]
-- Later: 2026-10-22 · Qoder · [[Changes/Qoder/2026-10-22-video-generation-and-preview-generate-videos-through-conversation-check-their-st|Video generation and preview]]
+- Later: 2026-10-21 · Synthesia · [[Changes/Synthesia/2026-10-21-preview-three-creative-directions-in-syren-before-generating-a-video-so-you-can|Choose a creative direction with Moodboards]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-10-21 · Descript · [[Changes/Descript/2020-10-21-descript-now-supports-additional-video-editing-features-to-help-you-create-profe|Descript now supports additional video editing features to help you create…]]
+- Earliest classified record in the tracked set (unreviewed): 2020-10-21 · Descript · [[Changes/Descript/2020-10-21-descript-now-supports-additional-video-editing-features-to-help-you-create-profe|Descript now supports additional video editing features to help you create…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

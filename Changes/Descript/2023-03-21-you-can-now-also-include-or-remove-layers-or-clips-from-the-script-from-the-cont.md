@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 6ff542fb3e10b5041588d2503e1de651f541aac546493a2fa68c94180f5336d5
+machine_hash: a922201d7c08b5784855796ec266988db651a2bb22dc57c8ca0a34648f1c4fb3
 product: descript
 product_name: Descript
 record:
@@ -69,6 +69,8 @@ type: change
 # Also include or remove layers or clips from the script from the context menu…
 
 **Descript** · 2023-03-21 · [[Themes/context-window|Context Window]] · [Official source](https://feedback.descript.com/changelog/version-60-release) · from [[Releases/Descript/descript-2023-03-21-641a25539d4fc80c9104c927-e92be208|Version 60 Release]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -95,7 +97,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

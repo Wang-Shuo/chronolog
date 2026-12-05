@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 669e90072c5f4995e447e815805eee66dcb8dd0e2c2f0ef2bcb714d76774a5fa
+machine_hash: 68aa11a2147cc1597d16628259522b92b8e9e05db68c47984a7163ec90a58d76
 product: raycast
 product_name: Raycast
 record:
@@ -62,6 +62,8 @@ type: change
 # The “Send Feedback” command now opens a separate window and accepts file uploads
 
 **Raycast** · 2025-04-16 · [[Themes/developer-workflow|Developer Workflow]] · [Official source](https://www.raycast.com/changelog/macos-v1/1-96-0) · from [[Releases/Raycast/raycast-2025-04-16-macos-v1-1-96-0-f7a4fe1d|Raycast macos-v1 1.96.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -88,7 +90,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
+- Earliest classified record in the tracked set (unreviewed): 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

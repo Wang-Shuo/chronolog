@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 90e95d2e45d0a0acf03452bfc60d2ab81d4a5cf7a216ab889c302b89aae68f6d
+machine_hash: 3d2ff8d3d4a1f7a3f3ae2b4dd7601f96286053ac0393c6386165a42a5a192228
 product: elevenlabs
 product_name: ElevenLabs
 record:
@@ -47,6 +47,7 @@ related_changes:
 - '[[Changes/ElevenLabs/2025-09-29-packages|Packages]]'
 source_release: '[[Releases/ElevenLabs/elevenlabs-2025-09-29-2025-09-29-3f5c7c91|elevenlabs-2025-09-29-2025-09-29-3f5c7c91]]'
 source_type: elevenlabs_changelog
+superseded: true
 theme: apps-integrations
 title: SDK Releases
 type: change

@@ -4,10 +4,10 @@ date: '2025-10-21'
 description: 'Suno · 2025-10-21 · Music Generation: v4.5-all is here because we believe
   that everyone should have access to tools that unlock their musical potential. This…'
 diffusion:
-  first_in_tracked: '[[Changes/Descript/2019-12-18-makes-it-easier-to-work-with-music-at-the-top-of-a-composition|Drag
-    pinned tracks into negative time -]]'
+  first_in_tracked: '[[Changes/Descript/2022-06-02-replace-script-track|Replace script
+    track]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 2134
+  lag_days: 1237
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: c1e22c1f6d33911725e023bd590c9f8dc47add1ab33f56170407322ed7c8be8e
+machine_hash: aa0d848f50cb56f575a5eb643e1bb4f32e109e826f228b088f8c4ea1973dd5d1
 product: suno
 product_name: Suno
 record:
@@ -76,6 +76,8 @@ type: change
 # v4.5-all is here because we believe that everyone should have access to tools…
 
 **Suno** · 2025-10-21 · [[Themes/music-generation|Music Generation]] · [Official source](https://suno.com/release-notes/v4-5-all-a-new-free-model-for-everyone) · from [[Releases/Suno/suno-2025-10-21-e-v4-5-all-a-new-free-model-for-everyone-84c14404|v4.5-all: A new free model for everyone]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -98,7 +100,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-12-18 · Descript · [[Changes/Descript/2019-12-18-makes-it-easier-to-work-with-music-at-the-top-of-a-composition|Drag pinned tracks into negative time -]]
+- Earliest classified record in the tracked set (unreviewed): 2022-06-02 · Descript · [[Changes/Descript/2022-06-02-replace-script-track|Replace script track]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

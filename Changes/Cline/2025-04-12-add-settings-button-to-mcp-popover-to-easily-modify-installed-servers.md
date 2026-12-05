@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 8fe791c346cea612c3e7005675d2c0e42609e5fb0aa35424f72612dac81441af
+machine_hash: b81d10ea037db5403c750eec4fe7c3f77835dd28c1399e269be1abbf9512f9c9
 product: cline
 product_name: Cline
 record:
@@ -41,10 +41,10 @@ record:
   title: Add settings button to MCP popover to easily modify installed servers
   type: change
 related_changes:
+- '[[Changes/Dify/2025-04-09-6-apps-and-integrations-changes-in-1-2-0|6 Apps and Integrations
+  changes in 1.2.0]]'
 - '[[Changes/Raycast/2025-04-09-quit-all-apps-except-frontmost-improved-handling-when-finder-or-raycast-are-fron|Quit
   All Apps Except Frontmost]]'
-- '[[Changes/Raycast/2025-04-10-following-snippets-we-re-now-releasing-the-first-iteration-of-quicklinks-a-power|Following
-  snippets, we’re now releasing the first iteration of Quicklinks]]'
 - '[[Changes/Replit/2025-04-11-app-idea-generator-for-logged-out-visitors|App idea
   generator for logged-out visitors]]'
 source_release: '[[Releases/Cline/cline-2025-04-12-v3-12-0-github-212001434-6cc8f535|cline-2025-04-12-v3-12-0-github-212001434-6cc8f535]]'
@@ -58,6 +58,8 @@ type: change
 # Add settings button to MCP popover to easily modify installed servers
 
 **Cline** · 2025-04-12 · [[Themes/apps-integrations|Apps and Integrations]] · [Official source](https://github.com/cline/cline/releases/tag/v3.12.0) · from [[Releases/Cline/cline-2025-04-12-v3-12-0-github-212001434-6cc8f535|v3.12.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -84,7 +86,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

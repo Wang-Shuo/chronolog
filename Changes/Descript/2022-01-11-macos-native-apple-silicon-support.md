@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: bdbce3f4290efd5e8973d3868cad88d497bee4eb6e6645d68e4b37991d542433
+machine_hash: e0475f3cf32f45d09d4956a1935f70924d4154d696c697353ae490b6115bfd08
 product: descript
 product_name: Descript
 record:
@@ -69,6 +69,8 @@ type: change
 # macOS: Native Apple Silicon Support
 
 **Descript** · 2022-01-11 · [[Themes/mobile-desktop|Mobile and Desktop]] · Launch · [Official source](https://feedback.descript.com/changelog/version-30-release) · from [[Releases/Descript/descript-2022-01-11-6390c9df4a4a0d64fa56496c-c85ba67c|Version 30 Release]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -96,7 +98,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

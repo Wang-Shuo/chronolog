@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 97e22192d5f6edc45c0ec42c48352caeb0040b4d3aaa3896a45f62f2ed2b92a7
+machine_hash: 44fc8a1ea0014b0d102428d2d88535e82587769fa5c806f8943c078d2354f511
 product: superwhisper
 product_name: Superwhisper
 record:
@@ -38,6 +38,12 @@ record:
   source_release: superwhisper-2026-11-06-android-0-6-3-bd807f5f
   source_type: superwhisper_changelog
   theme: voice
+  theme_review:
+    rationale: The archived excerpt supports this product/theme scope.
+    reviewed_on: '2026-11-10'
+    reviewer: Codex · archived-evidence semantic review
+    source_sha256: 4f27b9ab4f24036a8bbee230aac8bc10e5c63b4cc1c92ecaa345cff1affebf23
+    theme: voice
   title: Message mode now writes spoken lists as bulleted or numbered lists
   type: change
 related_changes:
@@ -58,6 +64,8 @@ type: change
 # Message mode now writes spoken lists as bulleted or numbered lists
 
 **Superwhisper** · 2026-11-06 · [[Themes/voice|Voice and Audio]] · [Official source](https://superwhisper.com/changelog?platform=android) · from [[Releases/Superwhisper/superwhisper-2026-11-06-android-0-6-3-bd807f5f|Superwhisper Android 0.6.3]]
+
+Theme classification reviewed: 2026-11-10 · Codex · archived-evidence semantic review. This is not a capability launch-date review.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -81,7 +89,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

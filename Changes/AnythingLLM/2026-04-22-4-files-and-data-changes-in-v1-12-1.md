@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 1051e50cd7702808859d2c80ecdfc6c54ebccc6fe2cccc046952c35d5ba95643
+machine_hash: 0a70e46f0349ebe3699250658337b1eaa413925d4767c395af079497f0bcadaf
 product: anythingllm
 product_name: AnythingLLM
 record:
@@ -70,6 +70,8 @@ type: change
 # 4 Files and Data changes in v1.12.1
 
 **AnythingLLM** · 2026-04-22 · [[Themes/file-data|Files and Data]] · Digest · [Official source](https://github.com/Mintplex-Labs/anything-llm/releases/tag/v1.12.1) · from [[Releases/AnythingLLM/anythingllm-2026-04-22-v1-12-1-github-312470230-b458415c|AnythingLLM v1.12.1]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -107,7 +109,7 @@ Source: https://github.com/Mintplex-Labs/anything-llm/releases/tag/v1.12.1
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-in-document-export-there-s-a-field-where-the-user-can-add-the-number-of-seconds|Timecode offset]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-in-document-export-there-s-a-field-where-the-user-can-add-the-number-of-seconds|Timecode offset]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

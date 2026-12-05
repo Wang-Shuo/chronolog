@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 95b88695a4d0ce1a59e0714fa875321122ae45072d9d31cba6ab9e296afdaab2
+machine_hash: c0447a57958edeb3f817ff7ef3875722cf2e80f2146dedbd3acf025333c0685f
 product: replit
 product_name: Replit
 record:
@@ -65,6 +65,8 @@ type: change
 # Find a Replit Solutions Partner
 
 **Replit** · 2026-10-16 · [[Themes/search-browsing|Search and Browsing]] · Launch · [Official source](https://docs.replit.com/updates/2026/10/16/changelog) · from [[Releases/Replit/replit-2026-10-16-2026-10-16-3443a38d|Replit updates — 2026-10-16]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -92,7 +94,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-05-28 · Descript · [[Changes/Descript/2020-05-28-added-ability-to-batch-delete-ignore-search-results|Added ability to batch delete/ignore search results]]
+- Earliest classified record in the tracked set (unreviewed): 2020-05-28 · Descript · [[Changes/Descript/2020-05-28-added-ability-to-batch-delete-ignore-search-results|Added ability to batch delete/ignore search results]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

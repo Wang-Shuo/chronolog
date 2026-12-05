@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: d25495811db6834a8f11cd1a89f4d22e860a9af831a5b69c601128a7cf7d55f3
+machine_hash: b003a47d25153ef56823d551656d8be035213512e632944e8be91e7ccc824f81
 product: opencode
 product_name: OpenCode
 record:
@@ -59,6 +59,8 @@ type: change
 # 2 Apps and Integrations changes in v1.1.49
 
 **OpenCode** · 2026-02-03 · [[Themes/apps-integrations|Apps and Integrations]] · Digest · [Official source](https://opencode.ai/changelog/v1.1.49) · from [[Releases/OpenCode/opencode-2026-02-03-v1-1-49-276829b4|v1.1.49]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -75,7 +77,6 @@ Source: https://opencode.ai/changelog/v1.1.49
 ## Also in this release
 
 - [[Changes/OpenCode/2026-02-03-revert-pull-request-that-was-mistakenly-merged|Revert pull request that was mistakenly merged]] · Developer Workflow
-- [[Changes/OpenCode/2026-02-03-4-agent-mode-changes-in-v1-1-49|4 Agent Mode changes in v1.1.49]] · Agent Mode
 - [[Changes/OpenCode/2026-02-03-5-model-support-changes-in-v1-1-49|5 Model Support changes in v1.1.49]] · Model Support
 - [[Changes/OpenCode/2026-02-03-desktop-add-project-context-menu-on-right-click|Desktop Add project context menu on right-click]] · Projects and Workspaces
 - [[Changes/OpenCode/2026-02-03-12-developer-workflow-changes-in-v1-1-49|12 Developer Workflow changes in v1.1.49]] · Developer Workflow
@@ -83,6 +84,7 @@ Source: https://opencode.ai/changelog/v1.1.49
 - [[Changes/OpenCode/2026-02-03-desktop-use-static-language-names-in-thai-localization|Desktop Use static language names in Thai localization]] · Accessibility and Localization
 - [[Changes/OpenCode/2026-02-03-2-editor-experience-changes-in-v1-1-49|2 Editor Experience changes in v1.1.49]] · Editor Experience
 - [[Changes/OpenCode/2026-02-03-18-mobile-and-desktop-changes-in-v1-1-49|18 Mobile and Desktop changes in v1.1.49]] · Mobile and Desktop
+- [[Changes/OpenCode/2026-02-03-4-agent-mode-changes-in-v1-1-49|4 other changes in v1.1.49]] · Other changes
 - [[Changes/OpenCode/2026-02-03-17-other-changes-in-v1-1-49|17 other changes in v1.1.49]] · Other changes
 <!-- chronolog:end -->
 
@@ -96,7 +98,7 @@ Source: https://opencode.ai/changelog/v1.1.49
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

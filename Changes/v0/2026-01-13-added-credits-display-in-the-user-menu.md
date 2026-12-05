@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 019281898904402091b963c4ee450978acc68771714a965edac1339ce809585d
+machine_hash: b3be7c15eced12ba54aa41a5f4f6da18e79760e8ef0b23baa35c71bc692e4799
 product: v0
 product_name: v0
 record:
@@ -58,6 +58,8 @@ type: change
 # Added credits display in the user menu
 
 **v0** · 2026-01-13 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://v0.app/changelog#2026-01-13) · from [[Releases/v0/v0-2026-01-13-2026-01-13-8b630154|Bug fixes and improvements for Jan 13th]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -80,7 +82,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

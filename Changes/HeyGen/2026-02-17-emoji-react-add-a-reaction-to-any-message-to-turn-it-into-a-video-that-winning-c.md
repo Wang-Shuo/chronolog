@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 62827dde37ca2e904738046e5aae66ba82d652fcd282b14552fe47fccff555e7
+machine_hash: 3a19052024d84bdaf6aa98b1b329ffd53eadd3e9d57616d51b629aa74026bea4
 product: heygen
 product_name: HeyGen
 record:
@@ -52,10 +52,10 @@ record:
     it into a video"
   type: change
 related_changes:
+- '[[Changes/Codex CLI/2026-02-11-11336-always-expose-view-image-and-return-unsupported-image-input-error-aibrahim|♯11336
+  Always expose view_image and return unsupported image-input error @aibrahim-oai]]'
 - '[[Changes/HeyGen/2026-02-11-pick-from-12-templates-that-automatically-add-visual-hooks-pulled-from-your-scri|Pick
   from 12 templates that automatically add visual hooks pulled from your script…]]'
-- '[[Changes/HeyGen/2026-02-11-how-it-works-open-any-video-tap-edit-styles-pick-a-template-post|How
-  it works: Open any video → tap Edit Styles → pick a template → post]]'
 - '[[Changes/HeyGen/2026-02-13-we-ve-launched-heygen-as-a-native-app-inside-chatgpt-s-new-app-store-powered-by|We''ve
   launched HeyGen as a native app inside ChatGPT''s new App Store]]'
 source_release: '[[Releases/HeyGen/heygen-2026-02-17-https-heygen-noticeable-news-publications-heygen-is-now-in-slack-a984cef2|heygen-2026-02-17-https-heygen-noticeable-news-publications-heygen-is-now-in-slack-a984cef2]]'
@@ -70,6 +70,8 @@ type: change
 # 🎥 Emoji react — Add a 🎥 reaction to any message to turn it into a video
 
 **HeyGen** · 2026-02-17 · [[Themes/multimodal|Multimodal Input]] · [Official source](https://heygen.noticeable.news/publications/heygen-is-now-in-slack) · from [[Releases/HeyGen/heygen-2026-02-17-https-heygen-noticeable-news-publications-heygen-is-now-in-slack-a984cef2|🔌 HeyGen is now in Slack]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -99,7 +101,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

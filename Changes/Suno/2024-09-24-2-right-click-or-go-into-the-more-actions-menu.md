@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: c76172fd6e114675c9c8f8abe1bfd98f91f1ba03808afea2a4b5be3b8efb6081
+machine_hash: e0d6a2d3682391628406b25dc8fadcd535233c1a7fcac281207c77688b81f693
 product: suno
 product_name: Suno
 record:
@@ -57,6 +57,8 @@ type: change
 # 2 - Right click or go into the More Actions menu
 
 **Suno** · 2024-09-24 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://suno.com/release-notes/crop-songs) · from [[Releases/Suno/suno-2024-09-24-e-crop-songs-d542bf47|Crop Songs]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -82,7 +84,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

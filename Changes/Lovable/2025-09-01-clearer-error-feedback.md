@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: acb014a01a785a3eba7cf97eb96bb273a2f278a405b4245dcfbb0514b7709b78
+machine_hash: b690f0c063c90039b433fd697b6621b3de685b350ea1f9364b393094f6f15ad1
 product: lovable
 product_name: Lovable
 record:
@@ -71,6 +71,8 @@ type: change
 # Clearer error feedback**
 
 **Lovable** · 2025-09-01 · [[Themes/reliability-performance|Reliability and Performance]] · Launch · [Official source](https://docs.lovable.dev/changelog) · from [[Releases/Lovable/lovable-2025-09-01-2025-09-01-b1665f28|Lovable updates — 2025-09-01]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -83,7 +85,7 @@ type: change
 ## Also in this release
 
 - [[Changes/Lovable/2025-09-01-track-your-edits-streaks|Track your edits + streaks]] · Editor Experience
-- [[Changes/Lovable/2025-09-01-smarter-seo-for-new-apps|Smarter SEO for new apps]] · Apps and Integrations
+- [[Changes/Lovable/2025-09-01-smarter-seo-for-new-apps|Smarter SEO for new apps]] · Agent Mode
 - [[Changes/Lovable/2025-09-01-security-upgrades|Security upgrades]] · Safety and Privacy
 - [[Changes/Lovable/2025-09-01-your-new-lovable-inbox|Your new Lovable Inbox]] · Reliability and Performance
 - [[Changes/Lovable/2025-09-01-workspace-viewer-role-pro|Workspace viewer role (Pro+)]] · Editor Experience
@@ -100,7 +102,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

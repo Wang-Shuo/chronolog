@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: bb6c28192d3bbca420b8cdcf7c884382fd38697635833db341353abb62f4d814
+machine_hash: 8badd7a15f861a2f059dedf2e3575c7f3248e9ef9f43c3d121a2d00fa5b1b439
 product: suno
 product_name: Suno
 record:
@@ -56,6 +56,8 @@ type: change
 # Download Suno on iOS
 
 **Suno** · 2024-10-16 · [[Themes/mobile-desktop|Mobile and Desktop]] · [Official source](https://suno.com/release-notes/introducing-suno-scenes) · from [[Releases/Suno/suno-2024-10-16-e-introducing-suno-scenes-b3e24cfc|Introducing Suno Scenes! 📸]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -80,7 +82,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

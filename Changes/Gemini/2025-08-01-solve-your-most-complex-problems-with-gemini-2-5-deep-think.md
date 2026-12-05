@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 5c63be0f18b84497d90a24f6fb9aa4fdd3e7830474c8e2aad142c3342c586517
+machine_hash: 5e5d5758bb1096197b9d18ac997e132ab0de307efc7a6c1bdfa4f4e0b3943052
 product: gemini
 product_name: Gemini
 record:
@@ -84,6 +84,8 @@ type: change
 # Solve your most complex problems with Gemini 2.5 Deep Think
 
 **Gemini** · 2025-08-01 · [[Themes/model-support|Model Support]] · Launch · [Official source](https://gemini.google/us/release-notes/?hl=en) · from [[Releases/Gemini/gemini-2025-08-01-2025-08-01-3bbceb1a|Gemini updates — 2025-08-01]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -102,13 +104,13 @@ type: change
 ## Nearby in Model Support
 
 - Earlier: 2025-08-01 · Cline · [[Changes/Cline/2025-08-01-update-cerebras-models-by-arafatkatze-in-https-github-com-cline-cline-pull-5282|Update Cerebras models]]
-- Later: 2025-08-02 · Gemini CLI · [[Changes/Gemini CLI/2025-08-02-20-model-support-changes-in-v0-1-16|20 Model Support changes in v0.1.16]]
+- Later: 2025-08-04 · Recraft · [[Changes/Recraft/2025-08-04-we-ve-added-qwen-image-as-a-new-external-model-in-recraft|Recraft adds Qwen Image as a new external model]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

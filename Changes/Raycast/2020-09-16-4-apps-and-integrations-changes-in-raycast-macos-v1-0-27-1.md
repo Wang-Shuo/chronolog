@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 2f09d9a1d84629664bf06776c97b8f6116e60026d8dfd467c3f86b78fa12991d
+machine_hash: 7603dd0ad57854c89527df21c10851420246c479126df785f8a4f70cca847a56
 product: raycast
 product_name: Raycast
 record:
@@ -64,6 +64,8 @@ type: change
 # 4 Apps and Integrations changes in Raycast macos-v1 0.27.1
 
 **Raycast** · 2020-09-16 · [[Themes/apps-integrations|Apps and Integrations]] · Digest · [Official source](https://www.raycast.com/changelog/macos-v1/0-27-1) · from [[Releases/Raycast/raycast-2020-09-16-macos-v1-0-27-1-52b2270b|Raycast macos-v1 0.27.1]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -83,24 +85,24 @@ Source: https://www.raycast.com/changelog/macos-v1/0-27-1
 <!-- chronolog:begin region="context" -->
 ## Also in this release
 
+- [[Changes/Raycast/2020-09-16-added-escape-as-a-quick-way-to-get-to-the-root-search-from-everywhere|Added ⌘ Escape as a quick way to get to the root search from everywhere]] · Interface Experience
 - [[Changes/Raycast/2020-09-16-added-an-action-to-delete-events-and-event-series-in-the-my-schedule-command|Added an action to delete events and event series in the My Schedule command]] · Automation and Scheduling
 - [[Changes/Raycast/2020-09-16-github-my-pull-requests|GitHub: My Pull Requests]] · Developer Workflow
 - [[Changes/Raycast/2020-09-16-3-developer-workflow-changes-in-raycast-macos-v1-0-27-1|3 Developer Workflow changes in Raycast macos-v1 0.27.1]] · Developer Workflow
 - [[Changes/Raycast/2020-09-16-you-can-now-close-raycast-window-with-a-shortcut-w|Close Raycast window with a shortcut ⌘ W]] · Other changes
-- [[Changes/Raycast/2020-09-16-added-escape-as-a-quick-way-to-get-to-the-root-search-from-everywhere|Added ⌘ Escape as a quick way to get to the root search from everywhere]] · Other changes
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Apps and Integrations
 
 - Earlier: 2020-09-08 · Raycast · [[Changes/Raycast/2020-09-08-3-apps-and-integrations-changes-in-raycast-macos-v1-0-26-3|3 Apps and Integrations changes in Raycast macos-v1 0.26.3]]
-- Later: 2020-09-22 · Raycast · [[Changes/Raycast/2020-09-22-root-search-added-support-for-more-partial-search-terms-including-the-package-na|Root Search: Added support for more partial search terms including the package name…]]
+- Later: 2020-10-07 · Raycast · [[Changes/Raycast/2020-10-07-jira-show-avatar-as-icon-for-the-assign-to-me-un-assign-from-me-action|Jira: Show avatar as icon for the assign to me / un-assign from me action]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: f0dd751eca7372561bd837ec8b65e4912462ba53722c237bb7b991e2eee134b2
+machine_hash: 50d41cc0851691e93403b544a8b519a8620c2cd21e13a5bc15c1da5e95699039
 product: windsurf
 product_name: Windsurf
 record:
@@ -42,8 +42,7 @@ record:
   title: Made improvements to the sign up onboarding flow
   type: change
 related_changes:
-- '[[Changes/Codex CLI/2025-09-15-5-interface-experience-changes-in-rust-v0-36-0|5
-  Interface Experience changes in rust-v0.36.0]]'
+- '[[Changes/Raycast/2025-09-15-macos-tahoe-ready|macOS Tahoe Ready]]'
 - '[[Changes/Raycast/2025-09-15-ai-chat-window-can-now-be-made-full-screen-again|AI
   Chat: Window can now be made full-screen again]]'
 - '[[Changes/ChatGPT/2025-09-16-formatting-answers-are-better-formatted-for-quick-understanding-without-losing-d|Formatting:
@@ -59,6 +58,8 @@ type: change
 # Made improvements to the sign up onboarding flow
 
 **Windsurf** · 2025-09-16 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://docs.devin.ai/desktop/changelog#v1-12-6) · from [[Releases/Windsurf/windsurf-2025-09-16-v1-12-6-bf864e8d|v1.12.6]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -77,13 +78,13 @@ type: change
 ## Nearby in Interface Experience
 
 - Earlier: 2025-09-16 · ChatGPT · [[Changes/ChatGPT/2025-09-16-formatting-answers-are-better-formatted-for-quick-understanding-without-losing-d|Formatting: Answers are better formatted for quick understanding without losing…]]
-- Later: 2025-09-17 · Open WebUI · [[Changes/Open WebUI/2025-09-17-5-interface-experience-changes-in-v0-6-29|5 Interface Experience changes in v0.6.29]]
+- Later: 2025-09-17 · Granola · [[Changes/Granola/2025-09-17-now-there-s-an-easier-way-to-stay-in-the-loop-with-your-team-s-conversations-whe|Shared with me: a new way to keep up-to-date with important conversations]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 9eab95f157d25235f5b714d8fa39f98d2aab063646ec5f3e9593496c9d3f1c27
+machine_hash: 641f893936d31dd647a0b6a59deeda5e089b9ace48405f6a4efa7607b30298e6
 product: heygen
 product_name: HeyGen
 record:
@@ -63,6 +63,8 @@ type: change
 # Record a line on your phone or laptop and get it back in your HeyGen Voice
 
 **HeyGen** · 2026-10-28 · [[Themes/voice|Voice and Audio]] · [Official source](https://heygen.noticeable.news/publications/introducing-heygen-voice-speech-to-speech) · from [[Releases/HeyGen/heygen-2026-10-28-https-heygen-noticeable-news-publications-introducing-heygen-voi-26b51f40|Introducing HeyGen Voice Speech-to-Speech]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -89,7 +91,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

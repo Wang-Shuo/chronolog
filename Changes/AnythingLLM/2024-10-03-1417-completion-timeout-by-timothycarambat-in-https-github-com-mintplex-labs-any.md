@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 9e4502fbeaf616982383f57344acb2c2bb0079c2c4449a52065d4904f00032fc
+machine_hash: bacc8532f327a1e68cf5016ade4390f09f159dab4187566f6ed0a7e2a8557219
 product: anythingllm
 product_name: AnythingLLM
 record:
@@ -57,6 +57,8 @@ type: change
 # 1417 completion timeout
 
 **AnythingLLM** · 2024-10-03 · [[Themes/editor-experience|Editor Experience]] · [Official source](https://github.com/Mintplex-Labs/anything-llm/releases/tag/v1.2.3) · from [[Releases/AnythingLLM/anythingllm-2024-10-03-v1-2-3-github-178300480-ed674445|AnythingLLM v1.2.3]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -83,13 +85,13 @@ type: change
 ## Nearby in Editor Experience
 
 - Earlier: 2024-09-29 · Aider · [[Changes/Aider/2024-09-29-3-editor-experience-changes-in-v0-58-0|3 Editor Experience changes in v0.58.0]]
-- Later: 2024-10-08 · Descript · [[Changes/Descript/2024-10-08-editor-updates|Editor Updates]]
+- Later: 2024-10-09 · Cline · [[Changes/Cline/2024-10-09-no-more-staring-at-loading-spinners-responses-are-now-streamed-into-the-editor-a|No more staring at loading spinners: Responses are now streamed into the editor…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

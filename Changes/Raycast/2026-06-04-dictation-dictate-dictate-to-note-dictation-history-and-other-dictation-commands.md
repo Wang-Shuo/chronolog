@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: expansion
-machine_hash: d4f7aa1bec8fb2c5928e4e722ff0fea516b05a94bdec01ce14fb8568573f4fa3
+machine_hash: 8d2884497a68cab7ca1264427d8484257d91b603386310c4bf8501352cb033c6
 product: raycast
 product_name: Raycast
 record:
@@ -61,6 +61,8 @@ type: change
 # Dictation : Dictate Dictate to Note Dictation History and other dictation commands…
 
 **Raycast** · 2026-06-04 · [[Themes/voice|Voice and Audio]] · Expansion · [Official source](https://www.raycast.com/changelog/windows/0-63) · from [[Releases/Raycast/raycast-2026-06-04-windows-0-63-9d57679b|Raycast windows 0.63]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,7 +89,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

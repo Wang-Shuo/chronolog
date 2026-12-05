@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: d4383cf423842e40ad58fdbe24bf50ecb7562ddff7f33d195aaa2f3e96f66009
+machine_hash: ef8dff7cba9586e9222e34b104491b037033f7c85e5d5b195c604a9268e835af
 product: v0
 product_name: v0
 record:
@@ -58,6 +58,8 @@ type: change
 # v0 can now write SQL for you in DB Studio
 
 **v0** · 2026-06-08 · [[Themes/editor-experience|Editor Experience]] · [Official source](https://v0.app/changelog#2026-06-08) · from [[Releases/v0/v0-2026-06-08-2026-06-08-4f50e6b2|Changelog update]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -90,7 +92,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

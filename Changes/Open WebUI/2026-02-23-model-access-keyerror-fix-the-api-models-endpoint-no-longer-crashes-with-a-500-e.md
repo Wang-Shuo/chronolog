@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: e04daa0cf456e68fd0e14e369cce93c110b9c7afad090e24b886e18def23ab09
+machine_hash: a6124fddd3703b8ea1209d2308eeca60df42989e63b56ed409be999d1926463b
 product: open-webui
 product_name: Open WebUI
 record:
@@ -47,8 +47,7 @@ record:
     crashes…"
   type: change
 related_changes:
-- '[[Changes/Ollama/2026-02-21-2-model-support-changes-in-v0-17-0|2 Model Support
-  changes in v0.17.0]]'
+- '[[Changes/ElevenLabs/2026-02-23-elevenagents-f6efef|ElevenAgents]]'
 - '[[Changes/GitHub Copilot CLI/2026-02-23-plan-approval-menu-shows-model-curated-actions-with-a-recommended-option-highlig|Plan
   approval menu shows model-curated actions with a recommended option highlighted…]]'
 - '[[Changes/Lovable/2026-02-23-opus-4-6|Opus 4.6]]'
@@ -63,6 +62,8 @@ type: change
 # 🚫 **Model access KeyError fix.** The /api/models endpoint no longer crashes…
 
 **Open WebUI** · 2026-02-23 · [[Themes/model-support|Model Support]] · [Official source](https://github.com/open-webui/open-webui/releases/tag/v0.8.5) · from [[Releases/Open WebUI/open-webui-2026-02-23-v0-8-5-github-289330481-21791446|v0.8.5]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -89,7 +90,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

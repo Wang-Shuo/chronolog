@@ -1,23 +1,23 @@
 ---
 card_id: gemini-cli-2025-12-22-327e76
 date: '2025-12-22'
-description: 'Gemini CLI · 2025-12-22 · Agent Mode: Send the model and CLI version
-  with the user agent by @gundermanc in…'
+description: 'Gemini CLI · 2025-12-22 · Reliability and Performance: Send the model
+  and CLI version with the user agent by @gundermanc in…'
 diffusion:
-  first_in_tracked: '[[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents,
-    new docs]]'
+  first_in_tracked: '[[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening
+    Projects is now much faster]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 900
+  lag_days: 2590
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
-  theme: agent-mode
+  theme: reliability-performance
   tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: change
-machine_hash: 4ec80a2ba4852d5de2718ede13c243d3d463e6627cf6ec6e4d6c07d5eecde308
+machine_hash: 15247baffb3a25c253546a3e23c52b02f58ba7a49d6741b128c8a74b6a0c8502
 product: gemini-cli
 product_name: Gemini CLI
 record:
@@ -39,28 +39,20 @@ record:
   slug: send-the-model-and-cli-version-with-the-user-agent-by-gundermanc-in-https-github
   source_release: gemini-cli-2025-12-22-v0-22-0-github-272264073-a982fd82
   source_type: github_releases
-  theme: agent-mode
-  theme_matches:
-  - matched_terms:
-    - agent
-    score: 50
-    theme: agent-mode
-  - matched_terms:
-    - model
-    score: 50
-    theme: model-support
-  theme_resolution: manual-semantic-rule-v1
+  theme: reliability-performance
+  theme_resolution: semantic-boundary-review-v1
   title: Send the model and CLI version with the user agent
   type: change
 related_changes:
-- '[[Changes/Devin/2025-12-19-computer-use-setting-update|Computer Use Setting Update]]'
-- '[[Changes/Cursor/2025-12-22-2-agent-mode-changes-in-2-3|2 Agent Mode changes in
-  2.3]]'
-- '[[Changes/Cursor/2025-12-22-this-includes-the-core-agent-layout-controls-viewing-code-diffs-and-more-we-will|This
-  includes the core agent, layout controls, viewing code diffs, and more]]'
+- '[[Changes/Open WebUI/2025-12-21-7-reliability-and-performance-changes-in-v0-6-42|7
+  Reliability and Performance changes in v0.6.42]]'
+- '[[Changes/Cursor/2025-12-22-for-this-holiday-release-we-ve-focused-entirely-on-fixing-bugs-and-improving-sta|For
+  this holiday release, we''ve focused entirely on fixing bugs and improving stability]]'
+- '[[Changes/Cursor/2025-12-22-2-reliability-and-performance-changes-in-2-3|2 Reliability
+  and Performance changes in 2.3]]'
 source_release: '[[Releases/Gemini CLI/gemini-cli-2025-12-22-v0-22-0-github-272264073-a982fd82|gemini-cli-2025-12-22-v0-22-0-github-272264073-a982fd82]]'
 source_type: github_releases
-theme: agent-mode
+theme: reliability-performance
 title: Send the model and CLI version with the user agent
 type: change
 ---
@@ -68,7 +60,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # Send the model and CLI version with the user agent
 
-**Gemini CLI** · 2025-12-22 · [[Themes/agent-mode|Agent Mode]] · [Official source](https://github.com/google-gemini/gemini-cli/releases/tag/v0.22.0) · from [[Releases/Gemini CLI/gemini-cli-2025-12-22-v0-22-0-github-272264073-a982fd82|Release v0.22.0]]
+**Gemini CLI** · 2025-12-22 · [[Themes/reliability-performance|Reliability and Performance]] · [Official source](https://github.com/google-gemini/gemini-cli/releases/tag/v0.22.0) · from [[Releases/Gemini CLI/gemini-cli-2025-12-22-v0-22-0-github-272264073-a982fd82|Release v0.22.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -88,16 +82,16 @@ type: change
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Agent Mode
+## Nearby in Reliability and Performance
 
-- Earlier: 2025-12-22 · Cursor · [[Changes/Cursor/2025-12-22-this-includes-the-core-agent-layout-controls-viewing-code-diffs-and-more-we-will|This includes the core agent, layout controls, viewing code diffs, and more]]
-- Later: 2025-12-23 · Lovable · [[Changes/Lovable/2025-12-23-tasks|Tasks]]
+- Earlier: 2025-12-22 · Cursor · [[Changes/Cursor/2025-12-22-2-reliability-and-performance-changes-in-2-3|2 Reliability and Performance changes in 2.3]]
+- Later: 2025-12-24 · Windsurf · [[Changes/Windsurf/2025-12-24-swe-1-5-free|SWE-1.5 Free]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

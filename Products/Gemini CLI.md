@@ -14,7 +14,7 @@ created: '2025-06-28'
 date: '2026-11-04'
 description: Google's terminal AI agent, tracked through stable releases in the official
   google-gemini/gemini-cli repository.
-machine_hash: f06c683ac3c1117e0834b6bfc0134e507b68ac641895b01ce61b0cba20b9b43a
+machine_hash: a3d8aae6a26dea29d4605a1c586f679cf397d2e7a2c11b519d0cd449fbf6049b
 modified: '2026-11-04'
 product: gemini-cli
 product_name: Gemini CLI
@@ -23,18 +23,18 @@ tags:
 - product
 title: Gemini CLI
 top_themes:
-- model-support
 - developer-workflow
 - apps-integrations
 - safety-privacy
-- agent-mode
+- model-support
 - editor-experience
+- agent-mode
 - interface-experience
-- context-window
 - automation-scheduling
 - account-access
 - memory
 - reliability-performance
+- context-window
 - mobile-desktop
 - file-data
 - pricing-model
@@ -85,15 +85,15 @@ No reviewed eras assigned yet. The release archive below is chronological.
 
 ## Themes
 <!-- chronolog:begin region="themes" -->
-- [[Themes/model-support|Model Support]] · 63 cards · ████████████
-- [[Themes/developer-workflow|Developer Workflow]] · 58 cards · ███████████
+- [[Themes/developer-workflow|Developer Workflow]] · 61 cards · ████████████
 - [[Themes/apps-integrations|Apps and Integrations]] · 56 cards · ███████████
-- [[Themes/safety-privacy|Safety and Privacy]] · 50 cards · ██████████
-- [[Themes/agent-mode|Agent Mode]] · 45 cards · █████████
+- [[Themes/safety-privacy|Safety and Privacy]] · 49 cards · ██████████
+- [[Themes/model-support|Model Support]] · 44 cards · █████████
+- [[Themes/agent-mode|Agent Mode]] · 42 cards · ████████
 - [[Themes/editor-experience|Editor Experience]] · 42 cards · ████████
 - [[Themes/interface-experience|Interface Experience]] · 35 cards · ███████
-- [[Themes/context-window|Context Window]] · 33 cards · ██████
-- Other changes · 78 cards
+- [[Themes/account-access|Account and Access]] · 29 cards · ██████
+- Other changes · 109 cards
 <!-- chronolog:end -->
 
 ## Recent releases
@@ -346,8 +346,8 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2026-06-10 · Model Support: [[Changes/Gemini CLI/2026-06-10-transition-to-flash-ga-model-when-experiment-flag-is-present-by-davidapierce-in|Transition to flash GA model when experiment flag is present]]
 - 2026-06-10 · Other changes: [[Changes/Gemini CLI/2026-06-10-4-other-changes-in-v0-46-0|4 other changes in v0.46.0]]
 - 2026-06-03 · Other changes: [[Changes/Gemini CLI/2026-06-03-6-other-changes-in-v0-45-0|6 other changes in v0.45.0]]
-- 2026-06-03 · Context Window: [[Changes/Gemini CLI/2026-06-03-feat-context-complete-simplification-work-by-joshualitt-in-https-github-com-goog|feat(context): Complete simplification work]]
-- 2026-05-27 · Model Support: [[Changes/Gemini CLI/2026-05-27-refactor-decouple-auto-model-description-and-configuration-from-releasechannel-b|refactor: decouple auto model description and configuration from releaseChannel]]
+- 2026-06-03 · Other changes: [[Changes/Gemini CLI/2026-06-03-feat-context-complete-simplification-work-by-joshualitt-in-https-github-com-goog|feat(context): Complete simplification work]]
+- 2026-05-27 · Developer Workflow: [[Changes/Gemini CLI/2026-05-27-refactor-decouple-auto-model-description-and-configuration-from-releasechannel-b|refactor: decouple auto model description and configuration from releaseChannel]]
 - 2026-05-27 · Other changes: [[Changes/Gemini CLI/2026-05-27-15-other-changes-in-v0-44-0|15 other changes in v0.44.0]]
 - 2026-05-27 · Agent Mode: [[Changes/Gemini CLI/2026-05-27-4-agent-mode-changes-in-v0-44-0|4 Agent Mode changes in v0.44.0]]
 - 2026-05-27 · Apps and Integrations: [[Changes/Gemini CLI/2026-05-27-docs-extensions-clarify-env-var-sanitization-policy-for-mcp-and-ext-by-galz10-in|docs(extensions): clarify env var sanitization policy for MCP and ext…]]
@@ -358,7 +358,7 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2026-05-22 · Apps and Integrations: [[Changes/Gemini CLI/2026-05-22-docs-extensions-refactor-releasing-guide-and-add-update-mechanisms-by-ruomengz-i|docs(extensions): refactor releasing guide and add update mechanisms]]
 - 2026-05-22 · Agent Mode: [[Changes/Gemini CLI/2026-05-22-2-agent-mode-changes-in-v0-43-0|2 Agent Mode changes in v0.43.0]]
 - 2026-05-22 · Developer Workflow: [[Changes/Gemini CLI/2026-05-22-feat-evals-add-shell-command-safety-evals-by-akh64bit-in-https-github-com-google|feat(evals): add shell command safety evals]]
-- 2026-05-22 · Context Window: [[Changes/Gemini CLI/2026-05-22-3-context-window-changes-in-v0-43-0|3 Context Window changes in v0.43.0]]
+- 2026-05-22 · Other changes: [[Changes/Gemini CLI/2026-05-22-3-context-window-changes-in-v0-43-0|3 other changes in v0.43.0]]
 - 2026-05-22 · Model Support: [[Changes/Gemini CLI/2026-05-22-2-model-support-changes-in-v0-43-0|2 Model Support changes in v0.43.0]]
 - 2026-05-22 · Mobile and Desktop: [[Changes/Gemini CLI/2026-05-22-ci-release-build-and-attach-unsigned-macos-binaries-to-releases-by-ruomengz-in-h|ci(release): build and attach unsigned macOS binaries to releases]]
 - 2026-05-22 · Editor Experience: [[Changes/Gemini CLI/2026-05-22-ci-implement-codebase-aware-effort-level-triage-by-cocosheng-g-in-https-github-c|ci: implement codebase-aware effort level triage]]
@@ -369,7 +369,7 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2026-05-12 · Other changes: [[Changes/Gemini CLI/2026-05-12-26-other-changes-in-v0-42-0|26 other changes in v0.42.0]]
 - 2026-05-12 · Safety and Privacy: [[Changes/Gemini CLI/2026-05-12-3-safety-and-privacy-changes-in-v0-42-0|3 Safety and Privacy changes in v0.42.0]]
 - 2026-05-12 · Voice and Audio: [[Changes/Gemini CLI/2026-05-12-2-voice-and-audio-changes-in-v0-42-0|2 Voice and Audio changes in v0.42.0]]
-- 2026-05-12 · Model Support: [[Changes/Gemini CLI/2026-05-12-5-model-support-changes-in-v0-42-0|5 Model Support changes in v0.42.0]]
+- 2026-05-12 · Other changes: [[Changes/Gemini CLI/2026-05-12-5-model-support-changes-in-v0-42-0|5 other changes in v0.42.0]]
 - 2026-05-12 · Memory and Personalization: [[Changes/Gemini CLI/2026-05-12-feat-memory-add-auto-memory-inbox-flow-with-canonical-patch-contract-by-sandytao|feat(memory): add Auto Memory inbox flow with canonical-patch contract]]
 - 2026-05-12 · Developer Workflow: [[Changes/Gemini CLI/2026-05-12-2-developer-workflow-changes-in-v0-42-0|2 Developer Workflow changes in v0.42.0]]
 - 2026-05-12 · Interface Experience: [[Changes/Gemini CLI/2026-05-12-test-evals-add-behavioral-eval-for-file-creation-and-write-file-tool-selection-b|test(evals): add behavioral eval for file creation and write_file tool selection]]
@@ -396,7 +396,7 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2026-04-23 · Interface Experience: [[Changes/Gemini CLI/2026-04-23-stop-showing-scrollbar-unless-we-are-in-terminalbuffer-mode-by-jacob314-in-https|Stop showing scrollbar unless we are in terminalBuffer mode]]
 - 2026-04-23 · Memory and Personalization: [[Changes/Gemini CLI/2026-04-23-4-memory-and-personalization-changes-in-v0-39-0|4 Memory and Personalization changes in v0.39.0]]
 - 2026-04-23 · Account and Access: [[Changes/Gemini CLI/2026-04-23-docs-correct-documentation-for-enforced-authentication-type-by-cocosheng-g-in-ht|docs: correct documentation for enforced authentication type]]
-- 2026-04-23 · Mobile and Desktop: [[Changes/Gemini CLI/2026-04-23-use-macos-latest-large-runner-where-applicable-by-scidomino-in-https-github-com|use macos-latest-large runner where applicable]]
+- 2026-04-23 · Developer Workflow: [[Changes/Gemini CLI/2026-04-23-use-macos-latest-large-runner-where-applicable-by-scidomino-in-https-github-com|use macos-latest-large runner where applicable]]
 - 2026-04-23 · Apps and Integrations: [[Changes/Gemini CLI/2026-04-23-4-apps-and-integrations-changes-in-v0-39-0|4 Apps and Integrations changes in v0.39.0]]
 - 2026-04-23 · Other changes: [[Changes/Gemini CLI/2026-04-23-30-other-changes-in-v0-39-0|30 other changes in v0.39.0]]
 - 2026-04-23 · Reliability and Performance: [[Changes/Gemini CLI/2026-04-23-2-reliability-and-performance-changes-in-v0-39-0|2 Reliability and Performance changes in v0.39.0]]
@@ -418,7 +418,7 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2026-04-08 · Apps and Integrations: [[Changes/Gemini CLI/2026-04-08-3-apps-and-integrations-changes-in-v0-37-0|3 Apps and Integrations changes in v0.37.0]]
 - 2026-04-08 · Pricing Model: [[Changes/Gemini CLI/2026-04-08-docs-update-quotas-and-pricing-by-jkcinouye-in-https-github-com-google-gemini-ge|Docs: Update quotas and pricing]]
 - 2026-04-08 · Model Support: [[Changes/Gemini CLI/2026-04-08-5-model-support-changes-in-v0-37-0|5 Model Support changes in v0.37.0]]
-- 2026-04-08 · Context Window: [[Changes/Gemini CLI/2026-04-08-5-context-window-changes-in-v0-37-0|5 Context Window changes in v0.37.0]]
+- 2026-04-08 · Other changes: [[Changes/Gemini CLI/2026-04-08-5-context-window-changes-in-v0-37-0|5 other changes in v0.37.0]]
 - 2026-04-08 · Memory and Personalization: [[Changes/Gemini CLI/2026-04-08-2-memory-and-personalization-changes-in-v0-37-0|2 Memory and Personalization changes in v0.37.0]]
 - 2026-04-08 · Agent Mode: [[Changes/Gemini CLI/2026-04-08-11-agent-mode-changes-in-v0-37-0|11 Agent Mode changes in v0.37.0]]
 - 2026-04-08 · Collaboration: [[Changes/Gemini CLI/2026-04-08-default-enable-narration-for-the-team-by-gundermanc-in-https-github-com-google-g|Default enable narration for the team]]
@@ -431,11 +431,11 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2026-04-01 · Account and Access: [[Changes/Gemini CLI/2026-04-01-feat-core-change-user-facing-auth-type-from-oauth2-to-oauth-by-adamfweidman-in-h|feat(core): change user-facing auth type from oauth2 to oauth]]
 - 2026-04-01 · Interface Experience: [[Changes/Gemini CLI/2026-04-01-2-interface-experience-changes-in-v0-36-0|2 Interface Experience changes in v0.36.0]]
 - 2026-04-01 · Editor Experience: [[Changes/Gemini CLI/2026-04-01-refactor-ide-replace-dynamic-undici-import-with-static-fetch-import-by-cocosheng|refactor(ide): replace dynamic undici import with static fetch import]]
-- 2026-04-01 · Agent Mode: [[Changes/Gemini CLI/2026-04-01-10-agent-mode-changes-in-v0-36-0|10 Agent Mode changes in v0.36.0]]
+- 2026-04-01 · Other changes: [[Changes/Gemini CLI/2026-04-01-10-agent-mode-changes-in-v0-36-0|10 other changes in v0.36.0]]
 - 2026-04-01 · Apps and Integrations: [[Changes/Gemini CLI/2026-04-01-5-apps-and-integrations-changes-in-v0-36-0|5 Apps and Integrations changes in v0.36.0]]
 - 2026-04-01 · Context Window: [[Changes/Gemini CLI/2026-04-01-feat-core-cap-jit-context-upward-traversal-at-git-root-by-sandytao520-in-https-g|feat(core): cap JIT context upward traversal at git root]]
 - 2026-04-01 · Automation and Scheduling: [[Changes/Gemini CLI/2026-04-01-test-core-migrate-hook-tests-to-scheduler-by-abhipatel12-in-https-github-com-goo|test(core): migrate hook tests to scheduler]]
-- 2026-04-01 · Model Support: [[Changes/Gemini CLI/2026-04-01-7-model-support-changes-in-v0-36-0|7 Model Support changes in v0.36.0]]
+- 2026-04-01 · Other changes: [[Changes/Gemini CLI/2026-04-01-7-model-support-changes-in-v0-36-0|7 other changes in v0.36.0]]
 - 2026-04-01 · Mobile and Desktop: [[Changes/Gemini CLI/2026-04-01-feat-core-implement-strict-macos-sandboxing-using-seatbelt-allowlist-by-ehedlund|feat(core): implement strict macOS sandboxing using Seatbelt allowlist]]
 - 2026-04-01 · Safety and Privacy: [[Changes/Gemini CLI/2026-04-01-7-safety-and-privacy-changes-in-v0-36-0|7 Safety and Privacy changes in v0.36.0]]
 - 2026-04-01 · Other changes: [[Changes/Gemini CLI/2026-04-01-53-other-changes-in-v0-36-0|53 other changes in v0.36.0]]
@@ -444,11 +444,11 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2026-03-24 · Automation and Scheduling: [[Changes/Gemini CLI/2026-03-24-2-automation-and-scheduling-changes-in-v0-35-0|2 Automation and Scheduling changes in v0.35.0]]
 - 2026-03-24 · Pricing Model: [[Changes/Gemini CLI/2026-03-24-feat-telemetry-add-clearcut-instrumentation-for-ai-credits-billing-events-by-gsq|feat(telemetry): add Clearcut instrumentation for AI credits billing events]]
 - 2026-03-24 · Other changes: [[Changes/Gemini CLI/2026-03-24-58-other-changes-in-v0-35-0|58 other changes in v0.35.0]]
-- 2026-03-24 · Model Support: [[Changes/Gemini CLI/2026-03-24-7-model-support-changes-in-v0-35-0|7 Model Support changes in v0.35.0]]
+- 2026-03-24 · Other changes: [[Changes/Gemini CLI/2026-03-24-7-model-support-changes-in-v0-35-0|7 other changes in v0.35.0]]
 - 2026-03-24 · Account and Access: [[Changes/Gemini CLI/2026-03-24-docs-core-add-authentication-guide-for-remote-subagents-by-adamfweidman-in-https|docs(core): add authentication guide for remote subagents]]
 - 2026-03-24 · Apps and Integrations: [[Changes/Gemini CLI/2026-03-24-5-apps-and-integrations-changes-in-v0-35-0|5 Apps and Integrations changes in v0.35.0]]
 - 2026-03-24 · Developer Workflow: [[Changes/Gemini CLI/2026-03-24-feat-skills-improve-async-pr-review-workflow-and-logging-by-mattkorwel-in-https|feat(skills): improve async-pr-review workflow and logging]]
-- 2026-03-24 · Agent Mode: [[Changes/Gemini CLI/2026-03-24-10-agent-mode-changes-in-v0-35-0|10 Agent Mode changes in v0.35.0]]
+- 2026-03-24 · Other changes: [[Changes/Gemini CLI/2026-03-24-10-agent-mode-changes-in-v0-35-0|10 other changes in v0.35.0]]
 - 2026-03-24 · Context Window: [[Changes/Gemini CLI/2026-03-24-2-context-window-changes-in-v0-35-0|2 Context Window changes in v0.35.0]]
 - 2026-03-24 · Files and Data: [[Changes/Gemini CLI/2026-03-24-docs-document-npm-deprecation-warnings-as-safe-to-ignore-by-h30s-in-https-github|docs: document npm deprecation warnings as safe to ignore]]
 - 2026-03-24 · Interface Experience: [[Changes/Gemini CLI/2026-03-24-docs-cli-add-custom-keybinding-documentation-by-scidomino-in-https-github-com-go|docs(cli): add custom keybinding documentation]]
@@ -497,7 +497,7 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2026-02-27 · Context Window: [[Changes/Gemini CLI/2026-02-27-feat-telemetry-add-context-breakdown-to-api-response-event-by-sandytao520-in-htt|feat(telemetry): Add context breakdown to API response event]]
 - 2026-02-27 · Automation and Scheduling: [[Changes/Gemini CLI/2026-02-27-migrate-core-render-util-to-use-xterm-js-as-part-of-the-rendering-loop-by-jacob3|Migrate core render util to use xterm.js as part of the rendering loop]]
 - 2026-02-27 · Mobile and Desktop: [[Changes/Gemini CLI/2026-02-27-feat-cli-add-macos-run-event-notifications-interactive-only-by-lyalindotcom-in-h|feat(cli): add macOS run-event notifications (interactive only)]]
-- 2026-02-27 · Model Support: [[Changes/Gemini CLI/2026-02-27-11-model-support-changes-in-v0-31-0|11 Model Support changes in v0.31.0]]
+- 2026-02-27 · Other changes: [[Changes/Gemini CLI/2026-02-27-11-model-support-changes-in-v0-31-0|11 other changes in v0.31.0]]
 - 2026-02-25 · Search and Browsing: [[Changes/Gemini CLI/2026-02-25-introduce-limits-for-search-results-by-gundermanc-in-https-github-com-google-gem|Introduce limits for search results]]
 - 2026-02-25 · Reliability and Performance: [[Changes/Gemini CLI/2026-02-25-2-reliability-and-performance-changes-in-v0-30-0|2 Reliability and Performance changes in v0.30.0]]
 - 2026-02-25 · Enterprise and Administration: [[Changes/Gemini CLI/2026-02-25-feat-admin-add-admin-controls-documentation-by-skeshive-in-https-github-com-goog|feat(admin): Add admin controls documentation]]
@@ -511,9 +511,9 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2026-02-25 · Memory and Personalization: [[Changes/Gemini CLI/2026-02-25-test-evals-mark-all-save-memory-evals-as-usually-passes-due-to-unreliability-by|test(evals): mark all save_memory evals as USUALLY_PASSES due to unreliability]]
 - 2026-02-25 · Collaboration: [[Changes/Gemini CLI/2026-02-25-enable-in-cli-extension-management-commands-for-team-by-chrstnb-in-https-github|Enable in-CLI extension management commands for team]]
 - 2026-02-25 · Context Window: [[Changes/Gemini CLI/2026-02-25-2-context-window-changes-in-v0-30-0|2 Context Window changes in v0.30.0]]
-- 2026-02-25 · Model Support: [[Changes/Gemini CLI/2026-02-25-8-model-support-changes-in-v0-30-0|8 Model Support changes in v0.30.0]]
+- 2026-02-25 · Other changes: [[Changes/Gemini CLI/2026-02-25-8-model-support-changes-in-v0-30-0|8 other changes in v0.30.0]]
 - 2026-02-25 · Files and Data: [[Changes/Gemini CLI/2026-02-25-feat-plan-document-and-validate-plan-mode-policy-overrides-by-jerop-in-https-git|feat(plan): document and validate Plan Mode policy overrides]]
-- 2026-02-18 · Model Support: [[Changes/Gemini CLI/2026-02-18-11-model-support-changes-in-v0-29-0|11 Model Support changes in v0.29.0]]
+- 2026-02-18 · Other changes: [[Changes/Gemini CLI/2026-02-18-11-model-support-changes-in-v0-29-0|11 other changes in v0.29.0]]
 - 2026-02-18 · Reliability and Performance: [[Changes/Gemini CLI/2026-02-18-feat-plan-add-positive-test-case-and-update-eval-stability-policy-by-jerop-in-ht|feat(plan): add positive test case and update eval stability policy]]
 - 2026-02-18 · Agent Mode: [[Changes/Gemini CLI/2026-02-18-8-agent-mode-changes-in-v0-29-0|8 Agent Mode changes in v0.29.0]]
 - 2026-02-18 · Memory and Personalization: [[Changes/Gemini CLI/2026-02-18-2-memory-and-personalization-changes-in-v0-29-0|2 Memory and Personalization changes in v0.29.0]]
@@ -524,7 +524,7 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2026-02-18 · Editor Experience: [[Changes/Gemini CLI/2026-02-18-2-editor-experience-changes-in-v0-29-0|2 Editor Experience changes in v0.29.0]]
 - 2026-02-18 · Developer Workflow: [[Changes/Gemini CLI/2026-02-18-7-developer-workflow-changes-in-v0-29-0|7 Developer Workflow changes in v0.29.0]]
 - 2026-02-18 · Mobile and Desktop: [[Changes/Gemini CLI/2026-02-18-feat-expand-verify-release-to-macos-and-windows-by-yunaseoul-in-https-github-com|feat: expand verify-release to macOS and Windows]]
-- 2026-02-18 · Context Window: [[Changes/Gemini CLI/2026-02-18-3-context-window-changes-in-v0-29-0|3 Context Window changes in v0.29.0]]
+- 2026-02-18 · Other changes: [[Changes/Gemini CLI/2026-02-18-3-context-window-changes-in-v0-29-0|3 other changes in v0.29.0]]
 - 2026-02-10 · Automation and Scheduling: [[Changes/Gemini CLI/2026-02-10-feat-core-add-setting-to-disable-loop-detection-by-sandytao520-in-https-github-c|feat(core): add setting to disable loop detection]]
 - 2026-02-10 · Safety and Privacy: [[Changes/Gemini CLI/2026-02-10-3-safety-and-privacy-changes-in-v0-28-0|3 Safety and Privacy changes in v0.28.0]]
 - 2026-02-10 · Other changes: [[Changes/Gemini CLI/2026-02-10-59-other-changes-in-v0-28-0|59 other changes in v0.28.0]]
@@ -538,7 +538,7 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2026-02-10 · Account and Access: [[Changes/Gemini CLI/2026-02-10-test-core-mock-fetch-in-oauth-transport-fallback-tests-by-jw409-in-https-github|test(core): mock fetch in OAuth transport fallback tests]]
 - 2026-02-10 · Agent Mode: [[Changes/Gemini CLI/2026-02-10-4-agent-mode-changes-in-v0-28-0|4 Agent Mode changes in v0.28.0]]
 - 2026-02-04 · Agent Mode: [[Changes/Gemini CLI/2026-02-04-15-agent-mode-changes-in-v0-27-0|15 Agent Mode changes in v0.27.0]]
-- 2026-02-04 · Model Support: [[Changes/Gemini CLI/2026-02-04-6-model-support-changes-in-v0-27-0|6 Model Support changes in v0.27.0]]
+- 2026-02-04 · Other changes: [[Changes/Gemini CLI/2026-02-04-6-model-support-changes-in-v0-27-0|6 other changes in v0.27.0]]
 - 2026-02-04 · Automation and Scheduling: [[Changes/Gemini CLI/2026-02-04-3-automation-and-scheduling-changes-in-v0-27-0|3 Automation and Scheduling changes in v0.27.0]]
 - 2026-02-04 · Editor Experience: [[Changes/Gemini CLI/2026-02-04-4-editor-experience-changes-in-v0-27-0|4 Editor Experience changes in v0.27.0]]
 - 2026-02-04 · Safety and Privacy: [[Changes/Gemini CLI/2026-02-04-security-hooks-wrap-hook-injected-context-in-distinct-xml-tags-by-yunaseoul-in-h|security(hooks): Wrap hook-injected context in distinct XML tags]]
@@ -552,7 +552,7 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2026-01-28 · Context Window: [[Changes/Gemini CLI/2026-01-28-feat-core-enhanced-anchored-iterative-context-compression-with-self-verification|feat(core): enhanced anchored iterative context compression with self-verification]]
 - 2026-01-28 · Apps and Integrations: [[Changes/Gemini CLI/2026-01-28-4-apps-and-integrations-changes-in-v0-26-0|4 Apps and Integrations changes in v0.26.0]]
 - 2026-01-28 · Interface Experience: [[Changes/Gemini CLI/2026-01-28-remove-missing-sidebar-item-by-chrstnb-in-https-github-com-google-gemini-gemini|Remove missing sidebar item]]
-- 2026-01-28 · Model Support: [[Changes/Gemini CLI/2026-01-28-4-model-support-changes-in-v0-26-0|4 Model Support changes in v0.26.0]]
+- 2026-01-28 · Other changes: [[Changes/Gemini CLI/2026-01-28-4-model-support-changes-in-v0-26-0|4 other changes in v0.26.0]]
 - 2026-01-28 · Automation and Scheduling: [[Changes/Gemini CLI/2026-01-28-12-automation-and-scheduling-changes-in-v0-26-0|12 Automation and Scheduling changes in v0.26.0]]
 - 2026-01-28 · Agent Mode: [[Changes/Gemini CLI/2026-01-28-8-agent-mode-changes-in-v0-26-0|8 Agent Mode changes in v0.26.0]]
 - 2026-01-28 · Projects and Workspaces: [[Changes/Gemini CLI/2026-01-28-docs-update-project-context-and-pr-creator-workflow-by-ntaylormullen-in-https-gi|docs: update project context and pr-creator workflow]]
@@ -592,7 +592,7 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2025-12-22 · Developer Workflow: [[Changes/Gemini CLI/2025-12-22-feat-a2a-introduce-init-command-for-a2a-server-by-cocosheng-g-in-https-github-co|feat(a2a): Introduce /init command for a2a server]]
 - 2025-12-22 · Model Support: [[Changes/Gemini CLI/2025-12-22-5-model-support-changes-in-v0-22-0|5 Model Support changes in v0.22.0]]
 - 2025-12-22 · Editor Experience: [[Changes/Gemini CLI/2025-12-22-4-editor-experience-changes-in-v0-22-0|4 Editor Experience changes in v0.22.0]]
-- 2025-12-22 · Agent Mode: [[Changes/Gemini CLI/2025-12-22-send-the-model-and-cli-version-with-the-user-agent-by-gundermanc-in-https-github|Send the model and CLI version with the user agent]]
+- 2025-12-22 · Reliability and Performance: [[Changes/Gemini CLI/2025-12-22-send-the-model-and-cli-version-with-the-user-agent-by-gundermanc-in-https-github|Send the model and CLI version with the user agent]]
 - 2025-12-22 · Other changes: [[Changes/Gemini CLI/2025-12-22-26-other-changes-in-v0-22-0|26 other changes in v0.22.0]]
 - 2025-12-16 · Other changes: [[Changes/Gemini CLI/2025-12-16-39-other-changes-in-v0-21-0|39 other changes in v0.21.0]]
 - 2025-12-16 · Editor Experience: [[Changes/Gemini CLI/2025-12-16-3-editor-experience-changes-in-v0-21-0|3 Editor Experience changes in v0.21.0]]
@@ -605,14 +605,14 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2025-12-16 · Account and Access: [[Changes/Gemini CLI/2025-12-16-allow-telemetry-exporters-to-gcp-to-utilize-user-s-login-credentials-if-requeste|Allow telemetry exporters to GCP to utilize user's login credentials, if requested]]
 - 2025-12-09 · Other changes: [[Changes/Gemini CLI/2025-12-09-23-other-changes-in-v0-20-0|23 other changes in v0.20.0]]
 - 2025-12-09 · Developer Workflow: [[Changes/Gemini CLI/2025-12-09-feat-core-add-configurable-inactivity-timeout-for-shell-commands-by-galz10-in-ht|feat(core): Add configurable inactivity timeout for shell commands]]
-- 2025-12-09 · Model Support: [[Changes/Gemini CLI/2025-12-09-7-model-support-changes-in-v0-20-0|7 Model Support changes in v0.20.0]]
+- 2025-12-09 · Other changes: [[Changes/Gemini CLI/2025-12-09-7-model-support-changes-in-v0-20-0|7 other changes in v0.20.0]]
 - 2025-12-09 · Context Window: [[Changes/Gemini CLI/2025-12-09-feat-core-implement-jit-context-manager-and-setting-by-sandytao520-in-https-gith|feat(core): Implement JIT context manager and setting]]
 - 2025-12-09 · Apps and Integrations: [[Changes/Gemini CLI/2025-12-09-8-apps-and-integrations-changes-in-v0-20-0|8 Apps and Integrations changes in v0.20.0]]
 - 2025-12-09 · Safety and Privacy: [[Changes/Gemini CLI/2025-12-09-add-consent-flag-to-link-command-by-kevinjwang1-in-https-github-com-google-gemin|Add consent flag to Link command]]
 - 2025-12-09 · Agent Mode: [[Changes/Gemini CLI/2025-12-09-feat-a2a-urgent-fix-process-modelinfo-agent-message-by-cocosheng-g-in-https-gith|feat(a2a): Urgent fix - Process modelInfo agent message]]
 - 2025-12-02 · Other changes: [[Changes/Gemini CLI/2025-12-02-26-other-changes-in-v0-19-0|26 other changes in v0.19.0]]
 - 2025-12-02 · Developer Workflow: [[Changes/Gemini CLI/2025-12-02-4-developer-workflow-changes-in-v0-19-0|4 Developer Workflow changes in v0.19.0]]
-- 2025-12-02 · Safety and Privacy: [[Changes/Gemini CLI/2025-12-02-improve-code-coverage-for-cli-src-ui-privacy-package-by-megha1188-in-https-githu|Improve code coverage for cli/src/ui/privacy package]]
+- 2025-12-02 · Developer Workflow: [[Changes/Gemini CLI/2025-12-02-improve-code-coverage-for-cli-src-ui-privacy-package-by-megha1188-in-https-githu|Improve code coverage for cli/src/ui/privacy package]]
 - 2025-12-02 · Model Support: [[Changes/Gemini CLI/2025-12-02-5-model-support-changes-in-v0-19-0|5 Model Support changes in v0.19.0]]
 - 2025-12-02 · Apps and Integrations: [[Changes/Gemini CLI/2025-12-02-9-apps-and-integrations-changes-in-v0-19-0|9 Apps and Integrations changes in v0.19.0]]
 - 2025-12-02 · Editor Experience: [[Changes/Gemini CLI/2025-12-02-restore-bracketed-paste-mode-after-external-editor-exit-by-scidomino-in-https-gi|Restore bracketed paste mode after external editor exit]]
@@ -682,7 +682,7 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2025-10-22 · Editor Experience: [[Changes/Gemini CLI/2025-10-22-4-editor-experience-changes-in-v0-10-0|4 Editor Experience changes in v0.10.0]]
 - 2025-10-22 · Interface Experience: [[Changes/Gemini CLI/2025-10-22-2-interface-experience-changes-in-v0-10-0|2 Interface Experience changes in v0.10.0]]
 - 2025-10-22 · Other changes: [[Changes/Gemini CLI/2025-10-22-51-other-changes-in-v0-10-0|51 other changes in v0.10.0]]
-- 2025-10-22 · Memory and Personalization: [[Changes/Gemini CLI/2025-10-22-part-4-6-feat-telemetry-add-memory-monitor-with-activity-aware-recording-and-tes|Part 4/6 feat(telemetry): add memory monitor with activity-aware recording and tests]]
+- 2025-10-22 · Reliability and Performance: [[Changes/Gemini CLI/2025-10-22-part-4-6-feat-telemetry-add-memory-monitor-with-activity-aware-recording-and-tes|Part 4/6 feat(telemetry): add memory monitor with activity-aware recording and tests]]
 - 2025-10-22 · Context Window: [[Changes/Gemini CLI/2025-10-22-2-context-window-changes-in-v0-10-0|2 Context Window changes in v0.10.0]]
 - 2025-10-22 · Safety and Privacy: [[Changes/Gemini CLI/2025-10-22-2-safety-and-privacy-changes-in-v0-10-0|2 Safety and Privacy changes in v0.10.0]]
 - 2025-10-22 · Apps and Integrations: [[Changes/Gemini CLI/2025-10-22-7-apps-and-integrations-changes-in-v0-10-0|7 Apps and Integrations changes in v0.10.0]]
@@ -697,7 +697,7 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2025-10-15 · Automation and Scheduling: [[Changes/Gemini CLI/2025-10-15-cleanup-useselectionlist-and-fix-infinite-loop-in-debug-mode-issues-by-jacob314|Cleanup useSelectionList and fix infinite loop in debug mode issues]]
 - 2025-10-15 · Agent Mode: [[Changes/Gemini CLI/2025-10-15-3-agent-mode-changes-in-v0-9-0|3 Agent Mode changes in v0.9.0]]
 - 2025-10-15 · Developer Workflow: [[Changes/Gemini CLI/2025-10-15-3-developer-workflow-changes-in-v0-9-0|3 Developer Workflow changes in v0.9.0]]
-- 2025-10-15 · Model Support: [[Changes/Gemini CLI/2025-10-15-3-model-support-changes-in-v0-9-0|3 Model Support changes in v0.9.0]]
+- 2025-10-15 · Other changes: [[Changes/Gemini CLI/2025-10-15-3-model-support-changes-in-v0-9-0|3 other changes in v0.9.0]]
 - 2025-10-08 · Model Support: [[Changes/Gemini CLI/2025-10-08-revert-get-around-the-initial-empty-response-from-gemini-2-5-flash-by-sandytao52|Revert "Get around the initial empty response from gemini-2.5-flash]]
 - 2025-10-07 · Safety and Privacy: [[Changes/Gemini CLI/2025-10-07-3-safety-and-privacy-changes-in-v0-8-0|3 Safety and Privacy changes in v0.8.0]]
 - 2025-10-07 · Reliability and Performance: [[Changes/Gemini CLI/2025-10-07-part-3-6-feat-telemetry-enhance-metrics-with-performance-monitoring-apis-by-elyi|Part 3/6 feat(telemetry): enhance metrics with performance monitoring APIs]]
@@ -776,7 +776,7 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2025-08-18 · Model Support: [[Changes/Gemini CLI/2025-08-18-4-model-support-changes-in-v0-1-22|4 Model Support changes in v0.1.22]]
 - 2025-08-18 · Developer Workflow: [[Changes/Gemini CLI/2025-08-18-4-developer-workflow-changes-in-v0-1-22|4 Developer Workflow changes in v0.1.22]]
 - 2025-08-18 · Other changes: [[Changes/Gemini CLI/2025-08-18-19-other-changes-in-v0-1-22|19 other changes in v0.1.22]]
-- 2025-08-14 · Model Support: [[Changes/Gemini CLI/2025-08-14-28-model-support-changes-in-v0-1-21|28 Model Support changes in v0.1.21]]
+- 2025-08-14 · Other changes: [[Changes/Gemini CLI/2025-08-14-28-model-support-changes-in-v0-1-21|28 other changes in v0.1.21]]
 - 2025-08-14 · Editor Experience: [[Changes/Gemini CLI/2025-08-14-35-editor-experience-changes-in-v0-1-21|35 Editor Experience changes in v0.1.21]]
 - 2025-08-14 · Safety and Privacy: [[Changes/Gemini CLI/2025-08-14-7-safety-and-privacy-changes-in-v0-1-21|7 Safety and Privacy changes in v0.1.21]]
 - 2025-08-14 · Account and Access: [[Changes/Gemini CLI/2025-08-14-7-account-and-access-changes-in-v0-1-21|7 Account and Access changes in v0.1.21]]
@@ -786,7 +786,7 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2025-08-14 · Mobile and Desktop: [[Changes/Gemini CLI/2025-08-14-2-mobile-and-desktop-changes-in-v0-1-21|2 Mobile and Desktop changes in v0.1.21]]
 - 2025-08-14 · Apps and Integrations: [[Changes/Gemini CLI/2025-08-14-41-apps-and-integrations-changes-in-v0-1-21|41 Apps and Integrations changes in v0.1.21]]
 - 2025-08-14 · Other changes: [[Changes/Gemini CLI/2025-08-14-181-other-changes-in-v0-1-21|181 other changes in v0.1.21]]
-- 2025-08-14 · Context Window: [[Changes/Gemini CLI/2025-08-14-6-context-window-changes-in-v0-1-21|6 Context Window changes in v0.1.21]]
+- 2025-08-14 · Other changes: [[Changes/Gemini CLI/2025-08-14-6-context-window-changes-in-v0-1-21|6 other changes in v0.1.21]]
 - 2025-08-14 · Multimodal Input: [[Changes/Gemini CLI/2025-08-14-feat-core-parse-multimodal-mcp-tool-responses-by-luccasparoni-in-https-github-co|feat(core): Parse Multimodal MCP Tool responses]]
 - 2025-08-14 · Reliability and Performance: [[Changes/Gemini CLI/2025-08-14-6-reliability-and-performance-changes-in-v0-1-21|6 Reliability and Performance changes in v0.1.21]]
 - 2025-08-14 · Interface Experience: [[Changes/Gemini CLI/2025-08-14-3-interface-experience-changes-in-v0-1-21|3 Interface Experience changes in v0.1.21]]
@@ -816,9 +816,9 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2025-08-06 · Memory and Personalization: [[Changes/Gemini CLI/2025-08-06-2-memory-and-personalization-changes-in-v0-1-18|2 Memory and Personalization changes in v0.1.18]]
 - 2025-08-06 · Account and Access: [[Changes/Gemini CLI/2025-08-06-6-account-and-access-changes-in-v0-1-18|6 Account and Access changes in v0.1.18]]
 - 2025-08-06 · Agent Mode: [[Changes/Gemini CLI/2025-08-06-6-agent-mode-changes-in-v0-1-18|6 Agent Mode changes in v0.1.18]]
-- 2025-08-06 · Model Support: [[Changes/Gemini CLI/2025-08-06-20-model-support-changes-in-v0-1-18|20 Model Support changes in v0.1.18]]
+- 2025-08-06 · Other changes: [[Changes/Gemini CLI/2025-08-06-20-model-support-changes-in-v0-1-18|20 other changes in v0.1.18]]
 - 2025-08-06 · Other changes: [[Changes/Gemini CLI/2025-08-06-114-other-changes-in-v0-1-18|114 other changes in v0.1.18]]
-- 2025-08-06 · Context Window: [[Changes/Gemini CLI/2025-08-06-3-context-window-changes-in-v0-1-18|3 Context Window changes in v0.1.18]]
+- 2025-08-06 · Other changes: [[Changes/Gemini CLI/2025-08-06-3-context-window-changes-in-v0-1-18|3 other changes in v0.1.18]]
 - 2025-08-06 · Mobile and Desktop: [[Changes/Gemini CLI/2025-08-06-2-mobile-and-desktop-changes-in-v0-1-18|2 Mobile and Desktop changes in v0.1.18]]
 - 2025-08-06 · Apps and Integrations: [[Changes/Gemini CLI/2025-08-06-26-apps-and-integrations-changes-in-v0-1-18|26 Apps and Integrations changes in v0.1.18]]
 - 2025-08-06 · Automation and Scheduling: [[Changes/Gemini CLI/2025-08-06-6-automation-and-scheduling-changes-in-v0-1-18|6 Automation and Scheduling changes in v0.1.18]]
@@ -832,9 +832,9 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2025-08-05 · Automation and Scheduling: [[Changes/Gemini CLI/2025-08-05-6-automation-and-scheduling-changes-in-v0-1-17|6 Automation and Scheduling changes in v0.1.17]]
 - 2025-08-05 · Other changes: [[Changes/Gemini CLI/2025-08-05-102-other-changes-in-v0-1-17|102 other changes in v0.1.17]]
 - 2025-08-05 · Editor Experience: [[Changes/Gemini CLI/2025-08-05-26-editor-experience-changes-in-v0-1-17|26 Editor Experience changes in v0.1.17]]
-- 2025-08-05 · Context Window: [[Changes/Gemini CLI/2025-08-05-3-context-window-changes-in-v0-1-17|3 Context Window changes in v0.1.17]]
+- 2025-08-05 · Other changes: [[Changes/Gemini CLI/2025-08-05-3-context-window-changes-in-v0-1-17|3 other changes in v0.1.17]]
 - 2025-08-05 · Developer Workflow: [[Changes/Gemini CLI/2025-08-05-30-developer-workflow-changes-in-v0-1-17|30 Developer Workflow changes in v0.1.17]]
-- 2025-08-05 · Model Support: [[Changes/Gemini CLI/2025-08-05-20-model-support-changes-in-v0-1-17|20 Model Support changes in v0.1.17]]
+- 2025-08-05 · Other changes: [[Changes/Gemini CLI/2025-08-05-20-model-support-changes-in-v0-1-17|20 other changes in v0.1.17]]
 - 2025-08-05 · Memory and Personalization: [[Changes/Gemini CLI/2025-08-05-2-memory-and-personalization-changes-in-v0-1-17|2 Memory and Personalization changes in v0.1.17]]
 - 2025-08-05 · Agent Mode: [[Changes/Gemini CLI/2025-08-05-6-agent-mode-changes-in-v0-1-17|6 Agent Mode changes in v0.1.17]]
 - 2025-08-05 · Safety and Privacy: [[Changes/Gemini CLI/2025-08-05-4-safety-and-privacy-changes-in-v0-1-17|4 Safety and Privacy changes in v0.1.17]]
@@ -842,11 +842,11 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2025-08-02 · Mobile and Desktop: [[Changes/Gemini CLI/2025-08-02-2-mobile-and-desktop-changes-in-v0-1-16|2 Mobile and Desktop changes in v0.1.16]]
 - 2025-08-02 · Memory and Personalization: [[Changes/Gemini CLI/2025-08-02-2-memory-and-personalization-changes-in-v0-1-16|2 Memory and Personalization changes in v0.1.16]]
 - 2025-08-02 · Reliability and Performance: [[Changes/Gemini CLI/2025-08-02-2-reliability-and-performance-changes-in-v0-1-16|2 Reliability and Performance changes in v0.1.16]]
-- 2025-08-02 · Model Support: [[Changes/Gemini CLI/2025-08-02-20-model-support-changes-in-v0-1-16|20 Model Support changes in v0.1.16]]
+- 2025-08-02 · Other changes: [[Changes/Gemini CLI/2025-08-02-20-model-support-changes-in-v0-1-16|20 other changes in v0.1.16]]
 - 2025-08-02 · Safety and Privacy: [[Changes/Gemini CLI/2025-08-02-4-safety-and-privacy-changes-in-v0-1-16|4 Safety and Privacy changes in v0.1.16]]
 - 2025-08-02 · Interface Experience: [[Changes/Gemini CLI/2025-08-02-2-interface-experience-changes-in-v0-1-16|2 Interface Experience changes in v0.1.16]]
 - 2025-08-02 · Agent Mode: [[Changes/Gemini CLI/2025-08-02-6-agent-mode-changes-in-v0-1-16|6 Agent Mode changes in v0.1.16]]
-- 2025-08-02 · Context Window: [[Changes/Gemini CLI/2025-08-02-3-context-window-changes-in-v0-1-16|3 Context Window changes in v0.1.16]]
+- 2025-08-02 · Other changes: [[Changes/Gemini CLI/2025-08-02-3-context-window-changes-in-v0-1-16|3 other changes in v0.1.16]]
 - 2025-08-02 · Other changes: [[Changes/Gemini CLI/2025-08-02-96-other-changes-in-v0-1-16|96 other changes in v0.1.16]]
 - 2025-08-02 · Editor Experience: [[Changes/Gemini CLI/2025-08-02-23-editor-experience-changes-in-v0-1-16|23 Editor Experience changes in v0.1.16]]
 - 2025-08-02 · Developer Workflow: [[Changes/Gemini CLI/2025-08-02-26-developer-workflow-changes-in-v0-1-16|26 Developer Workflow changes in v0.1.16]]
@@ -860,7 +860,7 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2025-07-30 · Agent Mode: [[Changes/Gemini CLI/2025-07-30-6-agent-mode-changes-in-v0-1-15|6 Agent Mode changes in v0.1.15]]
 - 2025-07-30 · Interface Experience: [[Changes/Gemini CLI/2025-07-30-2-interface-experience-changes-in-v0-1-15|2 Interface Experience changes in v0.1.15]]
 - 2025-07-30 · Apps and Integrations: [[Changes/Gemini CLI/2025-07-30-19-apps-and-integrations-changes-in-v0-1-15|19 Apps and Integrations changes in v0.1.15]]
-- 2025-07-30 · Context Window: [[Changes/Gemini CLI/2025-07-30-2-context-window-changes-in-v0-1-15|2 Context Window changes in v0.1.15]]
+- 2025-07-30 · Other changes: [[Changes/Gemini CLI/2025-07-30-2-context-window-changes-in-v0-1-15|2 other changes in v0.1.15]]
 - 2025-07-30 · Editor Experience: [[Changes/Gemini CLI/2025-07-30-19-editor-experience-changes-in-v0-1-15|19 Editor Experience changes in v0.1.15]]
 - 2025-07-30 · Account and Access: [[Changes/Gemini CLI/2025-07-30-5-account-and-access-changes-in-v0-1-15|5 Account and Access changes in v0.1.15]]
 - 2025-07-30 · Reliability and Performance: [[Changes/Gemini CLI/2025-07-30-run-model-availability-check-in-the-background-to-speed-up-startup-by-sandytao52|Run model availability check in the background to speed up startup]]
@@ -877,14 +877,14 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2025-07-25 · Apps and Integrations: [[Changes/Gemini CLI/2025-07-25-18-apps-and-integrations-changes-in-v0-1-14|18 Apps and Integrations changes in v0.1.14]]
 - 2025-07-25 · Account and Access: [[Changes/Gemini CLI/2025-07-25-4-account-and-access-changes-in-v0-1-14|4 Account and Access changes in v0.1.14]]
 - 2025-07-25 · Safety and Privacy: [[Changes/Gemini CLI/2025-07-25-migrate-privacy-to-new-architecture-by-abhipatel12-in-https-github-com-google-ge|Migrate /privacy to new architecture]]
-- 2025-07-25 · Context Window: [[Changes/Gemini CLI/2025-07-25-2-context-window-changes-in-v0-1-14|2 Context Window changes in v0.1.14]]
+- 2025-07-25 · Other changes: [[Changes/Gemini CLI/2025-07-25-2-context-window-changes-in-v0-1-14|2 other changes in v0.1.14]]
 - 2025-07-25 · Reliability and Performance: [[Changes/Gemini CLI/2025-07-25-run-model-availability-check-in-the-background-to-speed-up-startup-by-sandytao52|Run model availability check in the background to speed up startup]]
 - 2025-07-25 · Agent Mode: [[Changes/Gemini CLI/2025-07-25-5-agent-mode-changes-in-v0-1-14|5 Agent Mode changes in v0.1.14]]
 - 2025-07-25 · Model Support: [[Changes/Gemini CLI/2025-07-25-11-model-support-changes-in-v0-1-14|11 Model Support changes in v0.1.14]]
 - 2025-07-19 · Account and Access: [[Changes/Gemini CLI/2025-07-19-3-account-and-access-changes-in-v0-1-13|3 Account and Access changes in v0.1.13]]
 - 2025-07-19 · Interface Experience: [[Changes/Gemini CLI/2025-07-19-add-numbers-to-selection-list-by-miguelsolorio-in-https-github-com-google-gemini|Add numbers to selection list]]
 - 2025-07-19 · Agent Mode: [[Changes/Gemini CLI/2025-07-19-3-agent-mode-changes-in-v0-1-13|3 Agent Mode changes in v0.1.13]]
-- 2025-07-19 · Context Window: [[Changes/Gemini CLI/2025-07-19-2-context-window-changes-in-v0-1-13|2 Context Window changes in v0.1.13]]
+- 2025-07-19 · Other changes: [[Changes/Gemini CLI/2025-07-19-2-context-window-changes-in-v0-1-13|2 other changes in v0.1.13]]
 - 2025-07-19 · Safety and Privacy: [[Changes/Gemini CLI/2025-07-19-migrate-privacy-to-new-architecture-by-abhipatel12-in-https-github-com-google-ge|Migrate /privacy to new architecture]]
 - 2025-07-19 · Model Support: [[Changes/Gemini CLI/2025-07-19-4-model-support-changes-in-v0-1-13|4 Model Support changes in v0.1.13]]
 - 2025-07-19 · Apps and Integrations: [[Changes/Gemini CLI/2025-07-19-12-apps-and-integrations-changes-in-v0-1-13|12 Apps and Integrations changes in v0.1.13]]
@@ -904,11 +904,11 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2025-07-11 · Automation and Scheduling: [[Changes/Gemini CLI/2025-07-11-feat-handle-inline-content-modification-in-tool-scheduler-by-adamfweidman-in-htt|feat: Handle inline content modification in tool scheduler]]
 - 2025-07-11 · Apps and Integrations: [[Changes/Gemini CLI/2025-07-11-6-apps-and-integrations-changes-in-v0-1-10|6 Apps and Integrations changes in v0.1.10]]
 - 2025-07-11 · Other changes: [[Changes/Gemini CLI/2025-07-11-56-other-changes-in-v0-1-10|56 other changes in v0.1.10]]
-- 2025-07-02 · Model Support: [[Changes/Gemini CLI/2025-07-02-2-model-support-changes-in-v0-1-9|2 Model Support changes in v0.1.9]]
+- 2025-07-02 · Other changes: [[Changes/Gemini CLI/2025-07-02-2-model-support-changes-in-v0-1-9|2 other changes in v0.1.9]]
 - 2025-07-02 · Apps and Integrations: [[Changes/Gemini CLI/2025-07-02-add-excludedtools-to-extensions-by-scidomino-in-https-github-com-google-gemini-g|Add excludedTools to extensions]]
 - 2025-07-02 · Automation and Scheduling: [[Changes/Gemini CLI/2025-07-02-feat-core-add-infinite-loop-protection-to-client-by-allenhutchison-in-https-gith|feat(core): Add infinite loop protection to client]]
 - 2025-07-02 · Other changes: [[Changes/Gemini CLI/2025-07-02-5-other-changes-in-v0-1-9|5 other changes in v0.1.9]]
-- 2025-07-01 · Model Support: [[Changes/Gemini CLI/2025-07-01-5-model-support-changes-in-v0-1-8|5 Model Support changes in v0.1.8]]
+- 2025-07-01 · Other changes: [[Changes/Gemini CLI/2025-07-01-5-model-support-changes-in-v0-1-8|5 other changes in v0.1.8]]
 - 2025-07-01 · Developer Workflow: [[Changes/Gemini CLI/2025-07-01-6-developer-workflow-changes-in-v0-1-8|6 Developer Workflow changes in v0.1.8]]
 - 2025-07-01 · Voice and Audio: [[Changes/Gemini CLI/2025-07-01-feat-add-audio-and-video-support-to-read-file-by-santhoshkumarcodes-in-https-git|feat: add audio and video support to read_file]]
 - 2025-07-01 · Safety and Privacy: [[Changes/Gemini CLI/2025-07-01-esc-to-exit-privacy-screen-in-error-state-by-scidomino-in-https-github-com-googl|Esc to exit privacy screen in error state]]
@@ -919,8 +919,8 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2025-07-01 · Automation and Scheduling: [[Changes/Gemini CLI/2025-07-01-refactor-use-for-of-loop-instead-of-traditional-for-loop-by-noritaka1166-in-http|refactor: use for...of loop instead of traditional for loop]]
 - 2025-07-01 · Other changes: [[Changes/Gemini CLI/2025-07-01-29-other-changes-in-v0-1-8|29 other changes in v0.1.8]]
 - 2025-07-01 · Pricing Model: [[Changes/Gemini CLI/2025-07-01-docs-add-a-page-detailing-quota-and-cost-information-by-ptone-in-https-github-co|Docs: Add a page detailing quota and cost information]]
-- 2025-06-28 · Model Support: [[Changes/Gemini CLI/2025-06-28-release-notes-for-0-1-6-at-https-github-com-google-gemini-gemini-cli-discussions|Release Notes for 0.1.6 at (source link)]]
-- 2025-06-28 · Model Support: [[Changes/Gemini CLI/2025-06-28-release-notes-at-https-github-com-google-gemini-gemini-cli-discussions-2301|Release notes at: (source link)]]
+- 2025-06-28 · Other changes: [[Changes/Gemini CLI/2025-06-28-release-notes-for-0-1-6-at-https-github-com-google-gemini-gemini-cli-discussions|Release Notes for 0.1.6 at (source link)]]
+- 2025-06-28 · Other changes: [[Changes/Gemini CLI/2025-06-28-release-notes-at-https-github-com-google-gemini-gemini-cli-discussions-2301|Release notes at: (source link)]]
 
 </details>
 <!-- chronolog:end -->

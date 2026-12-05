@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: pricing
-machine_hash: 1aa5006eaf42d16061d41e95366306a75d1f4900cba8240f3262b0f79fc621f1
+machine_hash: 9ac3f5537eb96e17f4aef93099e118823a5dee846b494c2b7a40f564717958df
 product: devin
 product_name: Devin
 record:
@@ -60,6 +60,8 @@ type: change
 # ACU Billing Schedule Warning
 
 **Devin** · 2026-06-24 · [[Themes/pricing-model|Pricing Model]] · Pricing · [Official source](https://docs.devin.ai/release-notes/2026) · from [[Releases/Devin/devin-2026-06-24-2026-06-24-3a83c77f|Devin updates — 2026-06-24]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -88,7 +90,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

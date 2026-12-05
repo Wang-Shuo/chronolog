@@ -1,0 +1,17 @@
+{
+  "complete": true,
+  "checked_at": "2026-11-11T03:44:40.474621+00:00",
+  "archive_identical_to_r11_build": true,
+  "vault_snapshot_sha256": "cbfbc1502462a1b340433c276d217a62e498155af1a68da5506c697413e88fd2",
+  "vault_file_count": 32737,
+  "snapshot_serialization": "Same as r11:json.dumps(snapshot,sort_keys=True), default separators",
+  "only_post_r11_code_changes": [
+    "_scripts/score_semantic_classification.py",
+    "_scripts/semantic_candidates.py",
+    "tests/test_semantic_model.py"
+  ],
+  "all_post_r11_changes_match_762_tested_snapshot": true,
+  "new_production_code_changes": false,
+  "candidate_installed": false,
+  "why_tests_and_build_not_repeated": "Only isolated experiments and acceptance evidence changed; archive and tested source remain identical."
+}

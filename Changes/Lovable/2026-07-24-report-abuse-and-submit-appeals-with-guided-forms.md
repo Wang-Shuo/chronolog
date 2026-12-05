@@ -19,7 +19,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 2cee27111c4e0d284df4f827b91124b456db09c2e308dc1306704a8edeb2123d
+machine_hash: 0a0e9d3c0d35e282d29e7adc3c98ec9567a46b58437e9a50870c55a22304d57f
 product: lovable
 product_name: Lovable
 record:
@@ -64,8 +64,8 @@ record:
   title: Report abuse and submit appeals with guided forms
   type: change
 related_changes:
-- '[[Changes/Codex CLI/2026-07-21-9-account-and-access-changes-in-rust-v0-145-0|9
-  Account and Access changes in rust-v0.145.0]]'
+- '[[Changes/Lovable/2026-07-21-invite-people-outside-your-workspace-to-an-internally-published-app|Invite
+  people outside your workspace to an internally published app]]'
 - '[[Changes/v0/2026-07-21-2-account-and-access-changes-in-slash-commands-the-shopify|2
   Account and Access changes in Slash commands, the Shopify…]]'
 - '[[Changes/Kimi Code/2026-07-24-add-environment-variables-to-configure-the-web-search-and-web-fetch-services-wit|Add
@@ -81,6 +81,8 @@ type: change
 # Report abuse and submit appeals with guided forms
 
 **Lovable** · 2026-07-24 · [[Themes/account-access|Account and Access]] · Launch · [Official source](https://docs.lovable.dev/changelog) · from [[Releases/Lovable/lovable-2026-07-24-2026-07-24-b0f18b89|Lovable updates — 2026-07-24]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -92,7 +94,7 @@ type: change
 <!-- chronolog:begin region="context" -->
 ## Also in this release
 
-- [[Changes/Lovable/2026-07-24-open-projects-in-background-tabs-on-desktop|Open projects in background tabs on desktop]] · Mobile and Desktop
+- [[Changes/Lovable/2026-07-24-open-projects-in-background-tabs-on-desktop|Open projects in background tabs on desktop]] · Editor Experience
 - [[Changes/Lovable/2026-07-24-editors-can-see-build-secret-names|Editors can see build secret names]] · Enterprise and Administration
 <!-- chronolog:end -->
 
@@ -100,13 +102,13 @@ type: change
 ## Nearby in Account and Access
 
 - Earlier: 2026-07-24 · Kimi Code · [[Changes/Kimi Code/2026-07-24-add-environment-variables-to-configure-the-web-search-and-web-fetch-services-wit|Add environment variables to configure the web search and web fetch services without…]]
-- Later: 2026-07-27 · Open WebUI · [[Changes/Open WebUI/2026-07-27-15-account-and-access-changes-in-v0-11-0|15 Account and Access changes in v0.11.0]]
+- Later: 2026-07-27 · Lovable · [[Changes/Lovable/2026-07-27-pick-your-shopify-store-from-a-list|Pick your Shopify store from a list]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 65c7ceb1135016261e617389fdef138fc2acd38a1bfc2429a2a2adc1029ff148
+machine_hash: 80158f4195575cd7e727c232ba5936f646297386ff919a4a775b0958e8399fbf
 product: raycast
 product_name: Raycast
 record:
@@ -58,6 +58,8 @@ type: change
 # Dictation : Export recordings from Dictation History
 
 **Raycast** · 2026-10-29 · [[Themes/voice|Voice and Audio]] · [Official source](https://www.raycast.com/changelog/ios/1-5-0) · from [[Releases/Raycast/raycast-2026-10-29-ios-1-5-0-079ff10a|Raycast ios 1.5.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -85,7 +87,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

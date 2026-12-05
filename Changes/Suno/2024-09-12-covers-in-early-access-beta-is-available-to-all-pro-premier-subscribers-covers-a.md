@@ -5,10 +5,10 @@ description: 'Suno · 2024-09-12 · Music Generation: Covers (in early-access be
   is available to all Pro/Premier subscribers. Covers allow you to keep the melody
   of your…'
 diffusion:
-  first_in_tracked: '[[Changes/Descript/2019-12-18-makes-it-easier-to-work-with-music-at-the-top-of-a-composition|Drag
-    pinned tracks into negative time -]]'
+  first_in_tracked: '[[Changes/Descript/2022-06-02-replace-script-track|Replace script
+    track]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 1730
+  lag_days: 833
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: a2c35b742406d4c62c541065b4c95e414770ab74c734b49f959cdba2622be99b
+machine_hash: 13dbd3eb00c98bb5d06bf29e0a1a28607dba3bf9f6d51cd5ef85e466d09ce30a
 product: suno
 product_name: Suno
 record:
@@ -80,6 +80,8 @@ type: change
 # Covers (in early-access beta) is available to all Pro/Premier subscribers
 
 **Suno** · 2024-09-12 · [[Themes/music-generation|Music Generation]] · [Official source](https://suno.com/release-notes/covers-reimagine-the-music-you-love) · from [[Releases/Suno/suno-2024-09-12-e-covers-reimagine-the-music-you-love-374b7b0b|Covers - Reimagine the music you love]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -120,7 +122,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-12-18 · Descript · [[Changes/Descript/2019-12-18-makes-it-easier-to-work-with-music-at-the-top-of-a-composition|Drag pinned tracks into negative time -]]
+- Earliest classified record in the tracked set (unreviewed): 2022-06-02 · Descript · [[Changes/Descript/2022-06-02-replace-script-track|Replace script track]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

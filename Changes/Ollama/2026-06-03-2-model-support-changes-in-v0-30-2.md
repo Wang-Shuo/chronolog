@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 04c5d68094de5d3373d506d99fe619f3f1fb6cc3f33165b2fa0082ba8f3bd6a3
+machine_hash: d5ecaa4374caec241bc2ca05955665edf3578a9a1178327be630e86e9cbb0a92
 product: ollama
 product_name: Ollama
 record:
@@ -45,9 +45,9 @@ record:
   title: 2 Model Support changes in v0.30.2
   type: change
 related_changes:
-- '[[Changes/Claude Code/2026-06-03-2-model-support-changes-in-v2-1-162|2 Model Support
-  changes in v2.1.162]]'
 - '[[Changes/Cline/2026-06-03-add-minimax-m3-model-support|Add MiniMax M3 model support]]'
+- '[[Changes/Krea/2026-06-03-ideogram-v4-0-is-now-available-in-krea|Ideogram v4.0
+  is now available in Krea]]'
 - '[[Changes/Ollama/2026-06-03-ollama-create-experimental-now-respects-requires-in-modelfiles-for-mlx-based-mod|ollama
   create --experimental now respects REQUIRES in Modelfiles for MLX-based models]]'
 source_release: '[[Releases/Ollama/ollama-2026-06-03-v0-30-2-github-333440259-35bd6401|ollama-2026-06-03-v0-30-2-github-333440259-35bd6401]]'
@@ -61,6 +61,8 @@ type: change
 # 2 Model Support changes in v0.30.2
 
 **Ollama** · 2026-06-03 · [[Themes/model-support|Model Support]] · Digest · [Official source](https://github.com/ollama/ollama/releases/tag/v0.30.2) · from [[Releases/Ollama/ollama-2026-06-03-v0-30-2-github-333440259-35bd6401|v0.30.2]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -91,7 +93,7 @@ Source: https://github.com/ollama/ollama/releases/tag/v0.30.2
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

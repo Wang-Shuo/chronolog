@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: expansion
-machine_hash: 820b3017e68cdc8762d50d7ede756312fbdac7dcd49d03d0eb94b973d1df30d3
+machine_hash: 2a8c0d5dedfae7930d10a877b936d8a44551869c8708712581d0d6c403893657
 product: gemini
 product_name: Gemini
 record:
@@ -71,6 +71,8 @@ type: change
 # The Gemini mobile app is available in Europe
 
 **Gemini** · 2024-06-05 · [[Themes/mobile-desktop|Mobile and Desktop]] · Expansion · [Official source](https://gemini.google/us/release-notes/?hl=en) · from [[Releases/Gemini/gemini-2024-06-05-2024-06-05-34d6bc2b|Gemini updates — 2024-06-05]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -95,7 +97,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

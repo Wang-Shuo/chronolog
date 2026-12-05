@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: befe05a6b0460c623311269b62d46924247fa70fb96f5768ccfe4258596ecbf2
+machine_hash: 73601b667e5a6c2671615e18598e6a6068c35eaa4ade2e954c5f73df34f6df85
 product: chatgpt
 product_name: ChatGPT
 record:
@@ -55,8 +55,7 @@ record:
   title: Projects Now Available on ChatGPT Free Tier
   type: change
 related_changes:
-- '[[Changes/Replit/2025-08-22-multiple-sso-providers-for-enterprise|Multiple SSO
-  providers for Enterprise]]'
+- '[[Changes/Devin/2025-08-22-enterprise-api-key-management|Enterprise API Key Management]]'
 - '[[Changes/Replit/2025-08-22-teams-and-enterprise|Teams and Enterprise]]'
 - '[[Changes/Raycast/2025-08-25-please-note-that-enabling-or-disabling-this-feature-requires-administrator-privi|Please
   note that enabling or disabling this feature requires administrator privileges]]'
@@ -71,6 +70,8 @@ type: change
 # Projects Now Available on ChatGPT Free Tier
 
 **ChatGPT** · 2025-09-03 · [[Themes/enterprise-admin|Enterprise and Administration]] · [Official source](https://help.openai.com/en/articles/6825453-chatgpt-release-notes#projects-now-available-on-chatgpt-free-tier) · from [[Releases/ChatGPT/chatgpt-2025-09-03-projects-now-available-on-chatgpt-free-tier-000f73ae|Projects Now Available on ChatGPT Free Tier]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -93,7 +94,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
+- Earliest classified record in the tracked set (unreviewed): 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

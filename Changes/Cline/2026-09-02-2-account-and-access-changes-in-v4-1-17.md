@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: f9036c983a63ed056d5f4932d106a3c4245a60d944875712a456222d65368f25
+machine_hash: 34bec4288f97332a204b77310edf7aad04db44148c59f9fa3ca231d9368f7246
 product: cline
 product_name: Cline
 record:
@@ -49,8 +49,7 @@ record:
   title: 2 Account and Access changes in v4.1.17
   type: change
 related_changes:
-- '[[Changes/Codex CLI/2026-09-01-2-account-and-access-changes-in-rust-v0-152-0|2
-  Account and Access changes in rust-v0.152.0]]'
+- '[[Changes/Krea/2026-09-01-krea-plugin-for-chatgpt|Krea plugin for ChatGPT]]'
 - '[[Changes/OpenClaw/2026-09-01-2-account-and-access-changes-in-v2026-8-2|2 Account
   and Access changes in v2026.8.2]]'
 - '[[Changes/OpenCode/2026-09-01-azure-cli-sign-in-now-asks-for-the-resource-name-directly-instead-of-querying-az|Azure
@@ -66,6 +65,8 @@ type: change
 # 2 Account and Access changes in v4.1.17
 
 **Cline** · 2026-09-02 · [[Themes/account-access|Account and Access]] · Digest · [Official source](https://github.com/cline/cline/releases/tag/v4.1.17) · from [[Releases/Cline/cline-2026-09-02-v4-1-17-github-381000681-694bbda2|v4.1.17]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -99,7 +100,7 @@ Source: https://github.com/cline/cline/releases/tag/v4.1.17
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

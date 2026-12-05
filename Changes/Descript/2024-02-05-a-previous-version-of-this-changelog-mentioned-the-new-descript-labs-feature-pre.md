@@ -7,7 +7,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 9392e8e6ca445e8cee3650d8eac61c03a683e3b01b8cbdc5d7cd45adec1ed3bc
+machine_hash: 14e5383d7821e1b407f5d0d2338f3ca2c47ac3141773f0c24eb6ac3c473003b6
 product: descript
 product_name: Descript
 record:
@@ -63,7 +63,7 @@ type: change
 
 - [[Changes/Descript/2024-02-05-editor-updates|Editor Updates]] · Editor Experience
 - [[Changes/Descript/2024-02-05-ai-action-updates|AI Action Updates]] · Reliability and Performance
-- [[Changes/Descript/2024-02-05-quick-recorder-gets-a-major-upgrade-on-macos|Quick Recorder gets a major upgrade on MacOS]] · Mobile and Desktop
+- [[Changes/Descript/2024-02-05-quick-recorder-gets-a-major-upgrade-on-macos|Quick Recorder gets a major upgrade on MacOS]] · Safety and Privacy
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->

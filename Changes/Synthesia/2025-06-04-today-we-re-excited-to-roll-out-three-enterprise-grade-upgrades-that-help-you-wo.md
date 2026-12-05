@@ -1,23 +1,24 @@
 ---
 card_id: synthesia-2025-06-04-de079b
 date: '2025-06-04'
-description: 'Synthesia · 2025-06-04 · Reliability and Performance: Today we''re excited
-  to roll out three enterprise-grade upgrades that help you work faster, stay secure…'
+description: 'Synthesia · 2025-06-04 · Enterprise and Administration: Today we''re
+  excited to roll out three enterprise-grade upgrades that help you work faster, stay
+  secure…'
 diffusion:
-  first_in_tracked: '[[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening
-    Projects is now much faster]]'
+  first_in_tracked: '[[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export
+    members as CSV (for Enterprise Plans) Quickly download a list of the people…]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 2389
+  lag_days: 1968
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
-  theme: reliability-performance
+  theme: enterprise-admin
   tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: b42caa2989cf4e33b5eb7e12d90be0bf4ea1b68b290f58f2d562edea4a7f681e
+machine_hash: 3539e3f310a71b7c3ca359052a2e5003234202bd59f49e57edcf927f11867fdc
 product: synthesia
 product_name: Synthesia
 record:
@@ -39,18 +40,25 @@ record:
   slug: today-we-re-excited-to-roll-out-three-enterprise-grade-upgrades-that-help-you-wo
   source_release: synthesia-2025-06-04-https-www-synthesia-io-updates-enterprise-update-avatar-sharing-d4af3587
   source_type: synthesia_changelog
-  theme: reliability-performance
+  theme: enterprise-admin
+  theme_resolution: semantic-boundary-review-v1
+  theme_review:
+    rationale: The source title names enterprise sharing, bulk actions and provisioning;
+      faster is generic marketing context.
+    reviewed_on: '2026-11-10'
+    reviewer: Codex · archived-evidence semantic review
+    source_sha256: 7668481d14fb7d36369001c6d5c3ad96da1ad916f3b04881c458fdbecd26bae1
+    theme: enterprise-admin
   title: 'Enterprise Update: Avatar Sharing, Bulk Actions & JIT Provisioning'
   type: change
 related_changes:
-- '[[Changes/Aider/2025-05-30-improved-openrouter-model-metadata-handling-by-introducing-a-local-cache-increas|Improved
-  OpenRouter model metadata handling by introducing a local cache, increasing…]]'
-- '[[Changes/Replit/2025-05-30-ai-latency-improvements|AI latency improvements]]'
-- '[[Changes/Cursor/2025-06-04-faster-responses-with-parallel-tool-calls|Faster responses
-  with parallel tool calls]]'
+- '[[Changes/Replit/2025-05-30-teams-and-enterprise|Teams and Enterprise]]'
+- '[[Changes/Replit/2025-05-30-scim-provisioning-streamlined|SCIM provisioning streamlined]]'
+- '[[Changes/Cursor/2025-06-04-enterprise-users-can-only-access-stable-release-no-pre-release|Enterprise
+  users can only access stable release (no pre-release)]]'
 source_release: '[[Releases/Synthesia/synthesia-2025-06-04-https-www-synthesia-io-updates-enterprise-update-avatar-sharing-d4af3587|synthesia-2025-06-04-https-www-synthesia-io-updates-enterprise-update-avatar-sharing-d4af3587]]'
 source_type: synthesia_changelog
-theme: reliability-performance
+theme: enterprise-admin
 title: 'Enterprise Update: Avatar Sharing, Bulk Actions & JIT Provisioning'
 type: change
 ---
@@ -58,7 +66,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # Enterprise Update: Avatar Sharing, Bulk Actions & JIT Provisioning
 
-**Synthesia** · 2025-06-04 · [[Themes/reliability-performance|Reliability and Performance]] · [Official source](https://www.synthesia.io/updates/enterprise-update-avatar-sharing-bulk-actions-jit-provisioning) · from [[Releases/Synthesia/synthesia-2025-06-04-https-www-synthesia-io-updates-enterprise-update-avatar-sharing-d4af3587|Enterprise Update: Avatar Sharing, Bulk Actions & JIT Provisioning]]
+**Synthesia** · 2025-06-04 · [[Themes/enterprise-admin|Enterprise and Administration]] · [Official source](https://www.synthesia.io/updates/enterprise-update-avatar-sharing-bulk-actions-jit-provisioning) · from [[Releases/Synthesia/synthesia-2025-06-04-https-www-synthesia-io-updates-enterprise-update-avatar-sharing-d4af3587|Enterprise Update: Avatar Sharing, Bulk Actions & JIT Provisioning]]
+
+Theme classification reviewed: 2026-11-10 · Codex · archived-evidence semantic review. This is not a capability launch-date review.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -72,16 +82,16 @@ type: change
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Reliability and Performance
+## Nearby in Enterprise and Administration
 
-- Earlier: 2025-06-04 · Cursor · [[Changes/Cursor/2025-06-04-faster-responses-with-parallel-tool-calls|Faster responses with parallel tool calls]]
-- Later: 2025-06-05 · Descript · [[Changes/Descript/2025-06-05-a-note-on-releases|A note on releases]]
+- Earlier: 2025-06-04 · Cursor · [[Changes/Cursor/2025-06-04-enterprise-users-can-only-access-stable-release-no-pre-release|Enterprise users can only access stable release (no pre-release)]]
+- Later: 2025-06-06 · Replit · [[Changes/Replit/2025-06-06-teams-and-enterprise|Teams and Enterprise]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

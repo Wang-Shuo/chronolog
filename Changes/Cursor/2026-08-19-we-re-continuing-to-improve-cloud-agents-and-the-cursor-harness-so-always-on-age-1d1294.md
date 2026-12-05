@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 525469907cd979707148d39833b4569ae0fbc6ddf46e16733efdda567efa378e
+machine_hash: 7febe9a07ca28972a08eb462dd1272be71cdb430ef5173d31080b29afacc4790
 product: cursor
 product_name: Cursor
 record:
@@ -68,6 +68,8 @@ type: change
 # We're continuing to improve cloud agents and the Cursor harness so always-on agents…
 
 **Cursor** · 2026-08-19 · [[Themes/agent-mode|Agent Mode]] · [Official source](https://cursor.com/changelog/08-19-26) · from [[Releases/Cursor/cursor-2026-08-19-cloud-agents-and-cursor-harness-improvements-https-cursor-com-ch-a4daf0c1|Cloud Agents and Cursor Harness Improvements]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -98,7 +100,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

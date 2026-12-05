@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: e454266126849dc35c8cdcbfb2b30b4d1152c6f0d7d2e945e0258a3586e65350
+machine_hash: 0487791ee6cddcbe78a0f544a14bc8ea6f56f124b6dcaa84eb740c8905106ea7
 product: descript
 product_name: Descript
 record:
@@ -71,6 +71,8 @@ type: change
 # Editor Recorder Smart Settings
 
 **Descript** · 2024-05-22 · [[Themes/editor-experience|Editor Experience]] · Launch · [Official source](https://feedback.descript.com/changelog/release-version-90) · from [[Releases/Descript/descript-2024-05-22-664e1fc1bcb5dd0aa5b5cead-6ab95e46|Release Version 90]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -103,7 +105,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

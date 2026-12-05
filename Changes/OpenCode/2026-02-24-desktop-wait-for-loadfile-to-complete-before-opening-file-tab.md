@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 656693dd753331d3759521625188a0450a863fd46697ed479f13e70cce974810
+machine_hash: 653d60285ea1df846c15e84cfc8fe2064fbc9114c852ca569aa95a117636a132
 product: opencode
 product_name: OpenCode
 record:
@@ -57,6 +57,8 @@ type: change
 # Desktop Wait for loadFile to complete before opening file tab
 
 **OpenCode** · 2026-02-24 · [[Themes/editor-experience|Editor Experience]] · [Official source](https://opencode.ai/changelog/v1.2.11) · from [[Releases/OpenCode/opencode-2026-02-24-v1-2-11-50dfe84c|v1.2.11]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -88,7 +90,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

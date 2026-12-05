@@ -1,0 +1,58 @@
+{
+  "experiment_finished": true,
+  "method": "Native9B event/object/action observation with program-bound complete evidence; original3 27B full-evidence layerwise classification",
+  "validation": {
+    "sample_size": 133,
+    "correct": 95,
+    "agreement": 0.7142857142857143,
+    "expansion_gate_exclusive": 94,
+    "gate_passed": true
+  },
+  "old_development": {
+    "sample_size": 90,
+    "correct": 72,
+    "agreement": 0.8,
+    "previous_best_correct": 73,
+    "improved": false,
+    "target": 0.9,
+    "target_met": false
+  },
+  "decision": "Do not install this candidate or select new independent samples; the grouped development improvement did not transfer to old90.",
+  "best_grouped_development_seen": {
+    "correct": 95,
+    "total": 133
+  },
+  "best_old90_unchanged": {
+    "correct": 73,
+    "total": 90
+  },
+  "original_frozen_result_unchanged": {
+    "correct": 28,
+    "total": 90
+  },
+  "all_six133_and90_observations_completed": true,
+  "all_final_classification_receipts_valid": true,
+  "all_production_application_replays_passed": true,
+  "editorial_reviews_supplied": 0,
+  "all_complete_sources_preserved": true,
+  "old_labels_changed": false,
+  "new_independent_samples_selected": false,
+  "candidate_installed": false,
+  "limitation": "The auxiliary prompt also repeats the unchanged source evidence. Any development difference cannot be attributed to the generated object/action alone. All scores are on previously known development records, not independent quality acceptance.",
+  "product_integrity": {
+    "complete": true,
+    "archive_identical_to_r11_build": true,
+    "vault_snapshot_sha256": "cbfbc1502462a1b340433c276d217a62e498155af1a68da5506c697413e88fd2",
+    "only_post_r11_code_changes": [
+      "_scripts/score_semantic_classification.py",
+      "_scripts/semantic_candidates.py",
+      "tests/test_semantic_model.py"
+    ],
+    "all_post_r11_changes_match_762_tested_snapshot": true,
+    "new_production_code_changes": false,
+    "candidate_installed": false,
+    "why_tests_and_build_not_repeated": "Only development runners/evidence changed; archive, rendering, and previously tested production code are identical."
+  },
+  "base_protocol_sha256": "be371ea22521af4605e48a6ac5323735eb07ca06b1ebc61e15260d6e7da91390",
+  "extension_protocol_sha256": "a02776cf0870f3c4df2f37e09a9670ca638f198f173f616d8dfacb03bac6cee4"
+}

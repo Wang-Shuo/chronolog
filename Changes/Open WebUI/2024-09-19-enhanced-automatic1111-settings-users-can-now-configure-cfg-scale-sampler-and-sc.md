@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: c075444f9da09abc3664c833f98ee3af3e3a7a39957cbc628df9e36bf21e0dcc
+machine_hash: 59d984607c06b18df320bad00691d5e0e54ccb330e2a721b30a599fea82f01e6
 product: open-webui
 product_name: Open WebUI
 record:
@@ -44,10 +44,10 @@ record:
   title: "**\U0001F527 Enhanced AUTOMATIC1111 Settings**"
   type: change
 related_changes:
+- '[[Changes/Dify/2024-08-14-docs-remove-all-meeting-schedule-links-by-guchenhe-in-https-github-com-langgeniu|Docs/remove
+  all meeting schedule links]]'
 - '[[Changes/Raycast/2024-08-14-my-schedule-updated-the-logo-for-webex|My Schedule
   : updated the logo for Webex]]'
-- '[[Changes/Gemini/2024-08-28-gemini-advanced-and-gemini-for-google-workspace-add-on-priority-access-introduci|Gemini
-  Advanced and Gemini for Google Workspace add-on priority access]]'
 - '[[Changes/OpenHands/2024-09-04-better-syntax-error-loop-detection-by-tobitege-in-https-github-com-all-hands-ai|Better
   syntax error loop detection]]'
 source_release: '[[Releases/Open WebUI/open-webui-2024-09-19-v0-3-22-github-175998009-91af8aae|open-webui-2024-09-19-v0-3-22-github-175998009-91af8aae]]'
@@ -61,6 +61,8 @@ type: change
 # **🔧 Enhanced AUTOMATIC1111 Settings**
 
 **Open WebUI** · 2024-09-19 · [[Themes/automation-scheduling|Automation and Scheduling]] · [Official source](https://github.com/open-webui/open-webui/releases/tag/v0.3.22) · from [[Releases/Open WebUI/open-webui-2024-09-19-v0-3-22-github-175998009-91af8aae|v0.3.22]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -94,7 +96,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-change-gain-with-volume-automation|Change gain, with volume automation]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-change-gain-with-volume-automation|Change gain, with volume automation]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

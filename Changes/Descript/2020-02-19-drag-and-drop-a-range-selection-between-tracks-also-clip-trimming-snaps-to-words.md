@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: f1e16860c5241b311d8bf5ddba814bb504565a0880a908b1ec32e08ddd843e5f
+machine_hash: 60dfacf8d6eb8d3db6402ec8889817665ab03792bb2dff84a341c12f2c75daae
 product: descript
 product_name: Descript
 record:
@@ -61,6 +61,8 @@ type: change
 # Timeline editing improvements
 
 **Descript** · 2020-02-19 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://feedback.descript.com/changelog/timeline-editing-improvements) · from [[Releases/Descript/descript-2020-02-19-5e4cac9520f25f7f01915809-78417ad6|Timeline editing improvements]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -83,7 +85,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

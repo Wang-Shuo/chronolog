@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: ab636ab8dd070cba7258013fdd2bd9aceac8c9785d0ff8d7c00f4b9691c3883e
+machine_hash: bec1ddf2d76aca73aef4cf8e8ebf7e23b2fe51248925596cfeff15674f3a1854
 product: cursor
 product_name: Cursor
 record:
@@ -58,6 +58,8 @@ type: change
 # VS Code 1.91.1: Cursor is now based on VS Code 1.91.1
 
 **Cursor** · 2024-07-23 · [[Themes/editor-experience|Editor Experience]] · [Official source](https://cursor.com/changelog/0-38-x) · from [[Releases/Cursor/cursor-2024-07-23-0-38-x-https-cursor-com-changelog-0-38-x-e6d087df|Copilot++ Chunked Streaming (beta), Composer improvements]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -84,7 +86,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

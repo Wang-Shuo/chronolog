@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 52a2467643c9607d19c6e03e50107dc2799936219aa94c4751949e1f68f33bf5
+machine_hash: e6030bc0e64a5dcede73c542dca4f662544d7959896a862289cbae6d029d31cc
 product: raycast
 product_name: Raycast
 record:
@@ -65,6 +65,8 @@ type: change
 # 3 Interface Experience changes in Raycast macos-v1 1.12.0
 
 **Raycast** · 2021-04-13 · [[Themes/interface-experience|Interface Experience]] · Digest · [Official source](https://www.raycast.com/changelog/macos-v1/1-12-0) · from [[Releases/Raycast/raycast-2021-04-13-macos-v1-1-12-0-6107a81a|Raycast macos-v1 1.12.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -82,7 +84,7 @@ Source: https://www.raycast.com/changelog/macos-v1/1-12-0
 <!-- chronolog:begin region="context" -->
 ## Also in this release
 
-- [[Changes/Raycast/2021-04-13-root-search-apps-that-do-not-have-a-bundle-identifier-are-now-listed-in-search-r|Root Search : Apps that do not have a "bundle identifier" are now listed in search results]] · Search and Browsing
+- [[Changes/Raycast/2021-04-13-root-search-apps-that-do-not-have-a-bundle-identifier-are-now-listed-in-search-r|Root Search : Apps that do not have a "bundle identifier" are now listed in search results]] · Interface Experience
 - [[Changes/Raycast/2021-04-13-preferences-preview-preferences-tab-was-renamed-to-advanced|Preferences: "Preview" preferences tab was renamed to "Advanced"]] · Editor Experience
 - [[Changes/Raycast/2021-04-13-script-commands-add-refreshtime-parameter-for-inline-scripts-to-the-create-scrip|Script Commands: Add refreshTime parameter for inline scripts…]] · Developer Workflow
 - [[Changes/Raycast/2021-04-13-2-apps-and-integrations-changes-in-raycast-macos-v1-1-12-0|2 Apps and Integrations changes in Raycast macos-v1 1.12.0]] · Apps and Integrations
@@ -93,13 +95,13 @@ Source: https://www.raycast.com/changelog/macos-v1/1-12-0
 ## Nearby in Interface Experience
 
 - Earlier: 2021-04-06 · Raycast · [[Changes/Raycast/2021-04-06-script-commands-enable-selection-of-hidden-directories|Script Commands: Enable selection of hidden directories]]
-- Later: 2021-04-28 · Raycast · [[Changes/Raycast/2021-04-28-file-search-added-y-as-a-secondary-keyboard-shortcut-to-toggle-quick-look|File Search : Added ⌘ Y as a secondary keyboard shortcut to toggle Quick Look]]
+- Later: 2021-04-28 · Raycast · [[Changes/Raycast/2021-04-28-root-search-when-you-have-multiple-apps-with-the-same-name-in-different-paths-we|Root Search : When you have multiple apps with the same name in different paths, we…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

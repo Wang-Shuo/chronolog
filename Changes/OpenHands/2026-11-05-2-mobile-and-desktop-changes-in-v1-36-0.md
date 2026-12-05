@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 25afdd8eb369fa74241a0b8f6d8642069d21e42cc43058815af390fc0560cefb
+machine_hash: ed932a9f621e72c6491f06478a24fce904b3b1b7a455e85115d00895ac3082c3
 product: openhands
 product_name: OpenHands
 record:
@@ -61,6 +61,8 @@ type: change
 # 2 Mobile and Desktop changes in v1.36.0
 
 **OpenHands** · 2026-11-05 · [[Themes/mobile-desktop|Mobile and Desktop]] · Digest · [Official source](https://github.com/OpenHands/OpenHands/releases/tag/v1.36.0) · from [[Releases/OpenHands/openhands-2026-11-05-v1-36-0-github-435773936-3d3cf53c|v1.36.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -93,7 +95,7 @@ Source: https://github.com/OpenHands/OpenHands/releases/tag/v1.36.0
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

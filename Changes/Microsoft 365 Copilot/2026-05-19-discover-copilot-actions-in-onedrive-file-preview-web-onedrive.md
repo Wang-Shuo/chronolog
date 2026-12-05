@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 05f2185e55a7a970ea2ff7ff3beac16d7f7305a46e672e1c28684a9cb88918e8
+machine_hash: 778be01b8d2ec7a5ad06766b67c18f3b72411a59d22b8614c0d530ddd694b3cd
 product: microsoft-365-copilot
 product_name: Microsoft 365 Copilot
 record:
@@ -60,6 +60,8 @@ type: change
 # Discover Copilot actions in OneDrive file preview [Web] (OneDrive)
 
 **Microsoft 365 Copilot** · 2026-05-19 · [[Themes/editor-experience|Editor Experience]] · Launch · [Official source](https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes#may-19-2026) · from [[Releases/Microsoft 365 Copilot/microsoft-365-copilot-2026-05-19-2026-05-19-16a11edf|Microsoft 365 Copilot updates — 2026-05-19]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -91,7 +93,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

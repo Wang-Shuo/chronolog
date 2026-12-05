@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 9a60f35730f4441348a976d191ed06f4e0410989c42c829d1cb3d6070bf977f4
+machine_hash: 91527fa2d984bda8a96c748b1e0a10efa637783651f9e6a2f65a94263aaa38d8
 product: lovable
 product_name: Lovable
 record:
@@ -52,11 +52,12 @@ record:
   title: 'App connector: X'
   type: change
 related_changes:
+- '[[Changes/v0/2026-06-26-the-v0-mcp-server-adds-tools-to-create-find-and-read-chats-fetch-a-preview-and-s|The
+  v0 MCP server adds tools to create, find, and read chats, fetch a preview…]]'
 - '[[Changes/Cline/2026-06-28-roll-the-stable-vs-code-extension-back-to-the-pre-sdk-migration-codebase-to-reso|Roll
   the stable VS Code extension back to the pre-SDK-migration codebase to resolve…]]'
 - '[[Changes/Claude Code/2026-06-29-remote-control-is-now-disabled-when-anthropic-base-url-points-at-a-non-anthropic|Remote
   Control is now disabled when ANTHROPIC_BASE_URL points at a non-Anthropic…]]'
-- '[[Changes/ElevenLabs/2026-06-29-sdk-releases|SDK Releases]]'
 source_release: '[[Releases/Lovable/lovable-2026-06-29-2026-06-29-7be10e9c|lovable-2026-06-29-2026-06-29-7be10e9c]]'
 source_type: lovable_changelog
 theme: apps-integrations
@@ -68,6 +69,8 @@ type: change
 # App connector: X
 
 **Lovable** · 2026-06-29 · [[Themes/apps-integrations|Apps and Integrations]] · Launch · [Official source](https://docs.lovable.dev/changelog) · from [[Releases/Lovable/lovable-2026-06-29-2026-06-29-7be10e9c|Lovable updates — 2026-06-29]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -81,21 +84,21 @@ type: change
 <!-- chronolog:begin region="context" -->
 ## Also in this release
 
-- [[Changes/Lovable/2026-06-29-fewer-taps-to-attach-images-on-mobile|Fewer taps to attach images on mobile]] · Mobile and Desktop
+- [[Changes/Lovable/2026-06-29-fewer-taps-to-attach-images-on-mobile|Fewer taps to attach images on mobile]] · Interface Experience
 - [[Changes/Lovable/2026-06-29-set-a-default-data-hosting-region-for-new-projects|Set a default data hosting region for new projects]] · Safety and Privacy
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Apps and Integrations
 
-- Earlier: 2026-06-29 · ElevenLabs · [[Changes/ElevenLabs/2026-06-29-sdk-releases|SDK Releases]]
+- Earlier: 2026-06-29 · Claude Code · [[Changes/Claude Code/2026-06-29-remote-control-is-now-disabled-when-anthropic-base-url-points-at-a-non-anthropic|Remote Control is now disabled when ANTHROPIC_BASE_URL points at a non-Anthropic…]]
 - Later: 2026-06-29 · Open WebUI · [[Changes/Open WebUI/2026-06-29-7-apps-and-integrations-changes-in-v0-10-0|7 Apps and Integrations changes in v0.10.0]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

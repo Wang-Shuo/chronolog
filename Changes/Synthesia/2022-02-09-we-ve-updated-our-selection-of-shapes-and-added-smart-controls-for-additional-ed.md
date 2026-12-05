@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: d1e6bae1abd02650ef8dc95724a4bed35caf7d9bb58225ba8f0a685277a6ea24
+machine_hash: 445f7edd451b480893efb39e7f51aa03864e229e4202b96800360da539d0588c
 product: synthesia
 product_name: Synthesia
 record:
@@ -61,6 +61,8 @@ type: change
 # Updated Shapes
 
 **Synthesia** · 2022-02-09 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://www.synthesia.io/updates/updated-shapes) · from [[Releases/Synthesia/synthesia-2022-02-09-https-www-synthesia-io-updates-updated-shapes-24ee04c8|Updated Shapes]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -83,7 +85,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -19,7 +19,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: dee211f149044af918f5b60401e59326f15e22b5c58728910c0a5013da48a947
+machine_hash: ea566d98f9a57ce527940a316422966aa58fb5598d2b3f937de4d2cdf1a052c8
 product: open-webui
 product_name: Open WebUI
 record:
@@ -49,10 +49,10 @@ record:
     or reading…"
   type: change
 related_changes:
-- '[[Changes/OpenCode/2026-06-25-core-always-print-the-mcp-oauth-url-so-manual-sign-in-still-works-when-opening-t|Core
-  Always print the MCP OAuth URL so manual sign-in still works when opening…]]'
 - '[[Changes/Kimi Code/2026-06-26-add-shell-mode-to-the-tui-type-in-the-input-box-to-enable-it-for-long-running-co|Add
   shell mode to the TUI]]'
+- '[[Changes/Lovable/2026-06-26-8-hour-session-option-for-enforced-sso|8-hour session
+  option for enforced SSO]]'
 - '[[Changes/v0/2026-06-26-3-account-and-access-changes-in-platform-api-v2-mcp-chat-tools|3
   Account and Access changes in Platform API v2, MCP chat tools…]]'
 source_release: '[[Releases/Open WebUI/open-webui-2026-06-29-v0-10-1-github-346467913-0bcc38a8|open-webui-2026-06-29-v0-10-1-github-346467913-0bcc38a8]]'
@@ -67,6 +67,8 @@ type: change
 # 🤝 **Shared folder read-only chats no longer sign users out.** Opening or reading…
 
 **Open WebUI** · 2026-06-29 · [[Themes/account-access|Account and Access]] · [Official source](https://github.com/open-webui/open-webui/releases/tag/v0.10.1) · from [[Releases/Open WebUI/open-webui-2026-06-29-v0-10-1-github-346467913-0bcc38a8|v0.10.1]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -89,7 +91,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

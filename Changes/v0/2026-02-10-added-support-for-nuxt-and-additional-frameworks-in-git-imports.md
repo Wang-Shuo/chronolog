@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 8201121638ad25017dc7f8434706f21dd47bd84ee4a5e5710fca416b11b15175
+machine_hash: 47e9a827e50570688c26d04bf9cd47f061c6e839de140b0b16252868f2fa40bd
 product: v0
 product_name: v0
 record:
@@ -62,6 +62,8 @@ type: change
 # Added support for Nuxt and additional frameworks in Git imports
 
 **v0** · 2026-02-10 · [[Themes/developer-workflow|Developer Workflow]] · [Official source](https://v0.app/changelog#2026-02-10) · from [[Releases/v0/v0-2026-02-10-2026-02-10-f68cbb6a|Bug fixes and improvements for Feb 10th]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,7 +89,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
+- Earliest classified record in the tracked set (unreviewed): 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

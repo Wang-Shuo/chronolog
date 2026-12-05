@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 87bae24f943ee928e708dd032687aba3786d22857030655c3917bd5133c955df
+machine_hash: 90361a06f5696a973fcaf8433823cecf846dab12e0efe17bdf656cb1d68e56b3
 product: devin
 product_name: Devin
 record:
@@ -61,6 +61,8 @@ type: change
 # GitHub Enterprise Server App Permissions
 
 **Devin** · 2026-10-14 · [[Themes/enterprise-admin|Enterprise and Administration]] · Launch · [Official source](https://docs.devin.ai/release-notes/2026) · from [[Releases/Devin/devin-2026-10-14-2026-10-14-aff165c6|Devin updates — 2026-10-14]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -72,7 +74,7 @@ type: change
 <!-- chronolog:begin region="context" -->
 ## Also in this release
 
-- [[Changes/Devin/2026-10-14-microsoft-teams|Microsoft Teams]] · Collaboration
+- [[Changes/Devin/2026-10-14-microsoft-teams|Microsoft Teams]] · Account and Access
 - [[Changes/Devin/2026-10-14-browser-previews-shared-to-slack|Browser Previews Shared to Slack]] · Apps and Integrations
 - [[Changes/Devin/2026-10-14-new-observability-plugins|New Observability Plugins]] · Apps and Integrations
 - [[Changes/Devin/2026-10-14-manage-devin-review-permission|Manage Devin Review Permission]] · Safety and Privacy
@@ -95,7 +97,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
+- Earliest classified record in the tracked set (unreviewed): 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

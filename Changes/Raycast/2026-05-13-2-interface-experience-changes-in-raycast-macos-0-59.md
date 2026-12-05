@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 8df86747c6afe9972281be5edb223c8bc6925fb2bfd7b95bc3c2139c5131d65b
+machine_hash: 009cd5a6c0cda645a660f6450318c159ead7a33635b899b903009265b71da370
 product: raycast
 product_name: Raycast
 record:
@@ -46,8 +46,8 @@ record:
   title: 2 Interface Experience changes in Raycast macos 0.59
   type: change
 related_changes:
-- '[[Changes/Devin/2026-05-13-snapshot-build-delete|Snapshot Build Delete]]'
 - '[[Changes/Devin/2026-05-13-sub-devin-sidebar-improvements|Sub-Devin Sidebar Improvements]]'
+- '[[Changes/Devin/2026-05-13-share-session-on-mobile|Share Session on Mobile]]'
 - '[[Changes/GitHub Copilot CLI/2026-05-13-support-j-k-keys-for-up-down-navigation-in-the-diff-view|Support
   j/k keys for up/down navigation in the /diff view]]'
 source_release: '[[Releases/Raycast/raycast-2026-05-13-macos-0-59-22d48e4c|raycast-2026-05-13-macos-0-59-22d48e4c]]'
@@ -61,6 +61,8 @@ type: change
 # 2 Interface Experience changes in Raycast macos 0.59
 
 **Raycast** · 2026-05-13 · [[Themes/interface-experience|Interface Experience]] · Digest · [Official source](https://www.raycast.com/changelog/macos/0-59) · from [[Releases/Raycast/raycast-2026-05-13-macos-0-59-22d48e4c|Raycast macos 0.59]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -96,7 +98,7 @@ Source: https://www.raycast.com/changelog/macos/0-59
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

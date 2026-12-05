@@ -1,23 +1,23 @@
 ---
 card_id: raycast-2026-07-03-662015
 date: '2026-07-03'
-description: 'Raycast · 2026-07-03 · Files and Data: File Search can now help you
-  find files by their text contents.'
+description: 'Raycast · 2026-07-03 · Interface Experience: File Search can now help
+  you find files by their text contents.'
 diffusion:
-  first_in_tracked: '[[Changes/Descript/2019-09-18-in-document-export-there-s-a-field-where-the-user-can-add-the-number-of-seconds|Timecode
-    offset]]'
+  first_in_tracked: '[[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed
+    Sidebar]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 2480
+  lag_days: 2637
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
-  theme: file-data
+  theme: interface-experience
   tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: bb978b41df9d0c68b43945204c4e209341ac3afd969f731e98d3c6ed44225355
+machine_hash: 6196b82b44189bc08a2d8a37290fc1ce1a01a716cfab57fa36e138d23881c6e0
 product: raycast
 product_name: Raycast
 record:
@@ -44,21 +44,20 @@ record:
   slug: file-search-can-now-help-you-find-files-by-their-text-contents
   source_release: raycast-2026-07-03-windows-0-67-6799247d
   source_type: raycast_changelog
-  theme: file-data
-  theme_matches: []
-  theme_resolution: manual-semantic-rule-v1
+  theme: interface-experience
+  theme_resolution: semantic-boundary-review-v1
   title: File Search can now help you find files by their text contents
   type: change
 related_changes:
-- '[[Changes/Microsoft 365 Copilot/2026-07-01-create-excel-spreadsheets-from-copilot-notebooks-windows-web-microsoft-365-copil|Create
-  Excel spreadsheets from Copilot Notebooks Windows…]]'
 - '[[Changes/Raycast/2026-07-03-file-search-you-can-now-search-contents-of-text-documents-from-within-file-searc|File
   Search : You can now search contents of text documents from within File Search…]]'
 - '[[Changes/Raycast/2026-07-03-file-search-can-now-help-you-find-files-by-their-text-contents|File
   Search can now help you find files by their text contents]]'
+- '[[Changes/Raycast/2026-07-03-ui-aligned-date-picker-icon-indicator-treatment-with-other-selects|UI
+  : Aligned date picker icon/indicator treatment with other selects]]'
 source_release: '[[Releases/Raycast/raycast-2026-07-03-windows-0-67-6799247d|raycast-2026-07-03-windows-0-67-6799247d]]'
 source_type: raycast_changelog
-theme: file-data
+theme: interface-experience
 title: File Search can now help you find files by their text contents
 type: change
 ---
@@ -66,7 +65,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # File Search can now help you find files by their text contents
 
-**Raycast** · 2026-07-03 · [[Themes/file-data|Files and Data]] · [Official source](https://www.raycast.com/changelog/windows/0-67) · from [[Releases/Raycast/raycast-2026-07-03-windows-0-67-6799247d|Raycast windows 0.67]]
+**Raycast** · 2026-07-03 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://www.raycast.com/changelog/windows/0-67) · from [[Releases/Raycast/raycast-2026-07-03-windows-0-67-6799247d|Raycast windows 0.67]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,23 +87,23 @@ type: change
 - [[Changes/Raycast/2026-07-03-windows-management-you-can-now-minimize-current-window-with-the-minimize-command|Windows Management : You can now minimize current window with the Minimize command]] · Developer Workflow
 - [[Changes/Raycast/2026-07-03-ui-aligned-date-picker-icon-indicator-treatment-with-other-selects|UI : Aligned date picker icon/indicator treatment with other selects]] · Interface Experience
 - [[Changes/Raycast/2026-07-03-hotkeys-you-can-now-assign-copilot-key-as-hyper-key|Hotkeys : You can now assign Copilot key as Hyper key]] · Editor Experience
-- [[Changes/Raycast/2026-07-03-file-search-you-can-now-search-contents-of-text-documents-from-within-file-searc-8dbcea|File Search : You can now search contents of text documents from within File Search…]] · Files and Data
+- [[Changes/Raycast/2026-07-03-file-search-you-can-now-search-contents-of-text-documents-from-within-file-searc-8dbcea|File Search : You can now search contents of text documents from within File Search…]] · Interface Experience
 - [[Changes/Raycast/2026-07-03-dictation-push-to-talk-support|Dictation : Push-to-talk support]] · Voice and Audio
 - [[Changes/Raycast/2026-07-03-file-search-new-file-search-index-backend-which-should-improve-indexing-and-sear-f1c1fb|File Search : New File Search index backend, which should improve indexing…]] · Reliability and Performance
 - [[Changes/Raycast/2026-07-03-13-other-changes-in-raycast-windows-0-67|13 other changes in Raycast windows 0.67]] · Other changes
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Files and Data
+## Nearby in Interface Experience
 
 - Earlier: 2026-07-03 · Raycast · [[Changes/Raycast/2026-07-03-file-search-can-now-help-you-find-files-by-their-text-contents|File Search can now help you find files by their text contents]]
-- Later: 2026-07-06 · OpenHands · [[Changes/OpenHands/2026-07-06-docs-bring-readme-md-over-from-agent-canvas-by-rbren-in-https-github-com-openhan|docs: Bring README.md over from Agent Canvas]]
+- Later: 2026-07-03 · Raycast · [[Changes/Raycast/2026-07-03-ui-aligned-date-picker-icon-indicator-treatment-with-other-selects-cf97f3|UI : Aligned date picker icon/indicator treatment with other selects]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-in-document-export-there-s-a-field-where-the-user-can-add-the-number-of-seconds|Timecode offset]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

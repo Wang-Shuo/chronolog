@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 068e488635224ea748c138613a3913c6c2bbbe168a9e66f63e103f1533659df0
+machine_hash: f5040eba4fb60535bc00e4df617914fe407c63049ea2c26e78216a4e1363b984
 product: anythingllm
 product_name: AnythingLLM
 record:
@@ -58,6 +58,8 @@ type: change
 # Ollama performance mode option
 
 **AnythingLLM** · 2024-08-02 · [[Themes/reliability-performance|Reliability and Performance]] · [Official source](https://github.com/Mintplex-Labs/anything-llm/releases/tag/v1.1.1) · from [[Releases/AnythingLLM/anythingllm-2024-08-02-v1-1-1-github-168513662-1166f81c|AnythingLLM v1.1.1]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -83,7 +85,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

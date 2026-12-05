@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: b613572be9517dfe8a6d1618416f8dd421c7bcb8721ee522bf90114d25062693
+machine_hash: 7263882e8e8f7da25dae56249ba209ef02d2cb7926d4ecd365ae43b0e386c373
 product: claude-code
 product_name: Claude Code
 record:
@@ -46,12 +46,12 @@ record:
   title: 2 Collaboration changes in v2.1.284
   type: change
 related_changes:
+- '[[Changes/Devin/2026-09-25-microsoft-teams-simpler-channel-routing|Microsoft Teams:
+  Simpler Channel Routing]]'
 - '[[Changes/Devin/2026-09-25-microsoft-teams-attachments-links-and-defaults|Microsoft
   Teams: Attachments, Links and Defaults]]'
 - '[[Changes/Devin/2026-09-25-microsoft-teams-one-tap-answers-and-reactions|Microsoft
   Teams: One-Tap Answers and Reactions]]'
-- '[[Changes/Devin/2026-09-25-microsoft-teams-approve-network-access-from-the-card|Microsoft
-  Teams: Approve Network Access from the Card]]'
 source_release: '[[Releases/Claude Code/claude-code-2026-09-28-v2-1-284-github-398457074-cbb49e49|claude-code-2026-09-28-v2-1-284-github-398457074-cbb49e49]]'
 source_type: github_releases
 theme: collaboration
@@ -63,6 +63,8 @@ type: change
 # 2 Collaboration changes in v2.1.284
 
 **Claude Code** · 2026-09-28 · [[Themes/collaboration|Collaboration]] · Digest · [Official source](https://github.com/anthropics/claude-code/releases/tag/v2.1.284) · from [[Releases/Claude Code/claude-code-2026-09-28-v2-1-284-github-398457074-cbb49e49|v2.1.284]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -98,14 +100,14 @@ Source: https://github.com/anthropics/claude-code/releases/tag/v2.1.284
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Collaboration
 
-- Earlier: 2026-09-25 · Devin · [[Changes/Devin/2026-09-25-microsoft-teams-approve-network-access-from-the-card|Microsoft Teams: Approve Network Access from the Card]]
+- Earlier: 2026-09-25 · Devin · [[Changes/Devin/2026-09-25-microsoft-teams-one-tap-answers-and-reactions|Microsoft Teams: One-Tap Answers and Reactions]]
 - Later: 2026-09-28 · Codex CLI · [[Changes/Codex CLI/2026-09-28-2-collaboration-changes-in-rust-v0-158-0|2 Collaboration changes in rust-v0.158.0]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
+- Earliest classified record in the tracked set (unreviewed): 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

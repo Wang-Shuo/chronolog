@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 593f85cbf6b3fc24b6cd365751cff27759829131c215c8f1f4a325690a1b44cc
+machine_hash: 7adf9ec010c0aff2664812211c413d68a0a7d37caf5c90bc993dab2c091bb48b
 product: opencode
 product_name: OpenCode
 record:
@@ -40,9 +40,9 @@ record:
   title: Core Fix xhigh reasoning effort for xai models
   type: change
 related_changes:
+- '[[Changes/AnythingLLM/2026-08-13-5-model-support-changes-in-v1-16-0|5 Model Support
+  changes in v1.16.0]]'
 - '[[Changes/DeepSeek API/2026-08-13-deepseek-v4-pro-update|DeepSeek-V4-Pro Update]]'
-- '[[Changes/Kimi Code/2026-08-13-set-kimi-code-experimental-secondary-model-1-or-the-master-flag-kimi-code-experi|Set
-  KIMI_CODE_EXPERIMENTAL_SECONDARY_MODEL=1…]]'
 - '[[Changes/Lovable/2026-08-13-image-editing-with-openai-models-for-your-app-s-ai-features|Image
   editing with OpenAI models for your app''s AI features]]'
 source_release: '[[Releases/OpenCode/opencode-2026-08-13-v1-18-18-639628fe|opencode-2026-08-13-v1-18-18-639628fe]]'
@@ -56,6 +56,8 @@ type: change
 # Core Fix xhigh reasoning effort for xai models
 
 **OpenCode** · 2026-08-13 · [[Themes/model-support|Model Support]] · [Official source](https://opencode.ai/changelog/v1.18.18) · from [[Releases/OpenCode/opencode-2026-08-13-v1-18-18-639628fe|v1.18.18]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -78,7 +80,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

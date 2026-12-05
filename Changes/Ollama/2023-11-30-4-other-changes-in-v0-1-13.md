@@ -7,7 +7,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 9e249f8f4c273f9037ca7c81179d52cb292019defaf2bcf0be2868b6a5afaa96
+machine_hash: 929137471d841da573929a1738b88c79973d82299886887c417ceff6e9fc1d1f
 product: ollama
 product_name: Ollama
 record:
@@ -67,7 +67,6 @@ Source: https://github.com/ollama/ollama/releases/tag/v0.1.13
 <!-- chronolog:begin region="context" -->
 ## Also in this release
 
-- [[Changes/Ollama/2023-11-30-set-the-context-size-to-16k-set-parameter-num-ctx-16384|Set the context size to 16K: /set parameter num_ctx 16384]] · Context Window
 - [[Changes/Ollama/2023-11-30-improved-progress-bar-when-running-ollama-pull-with-a-simpler-design-that-displa|Improved progress bar when running ollama pull with a simpler design that displays…]] · Reliability and Performance
 - [[Changes/Ollama/2023-11-30-3-model-support-changes-in-v0-1-13|3 Model Support changes in v0.1.13]] · Model Support
 <!-- chronolog:end -->

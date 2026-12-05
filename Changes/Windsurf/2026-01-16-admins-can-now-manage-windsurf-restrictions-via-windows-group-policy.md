@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 65f925e18192a7594213597788ddae1ac605a5d2dce2346fa3a803f583650787
+machine_hash: 3bad31076cc5efb9512db928a1301bead54ca2517f54c79a6953d2d8f528d292
 product: windsurf
 product_name: Windsurf
 record:
@@ -58,6 +58,8 @@ type: change
 # Admins can now manage Windsurf restrictions via Windows Group Policy
 
 **Windsurf** · 2026-01-16 · [[Themes/enterprise-admin|Enterprise and Administration]] · [Official source](https://docs.devin.ai/desktop/changelog#v1-13-9) · from [[Releases/Windsurf/windsurf-2026-01-16-v1-13-9-c9b9f68d|v1.13.9]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -82,7 +84,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
+- Earliest classified record in the tracked set (unreviewed): 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

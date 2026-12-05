@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: c6aac7e94af0187eea52b5ce6561e833a4055e13b3710c2e591362453a9a0d5f
+machine_hash: eae02f65aed393d8cd7a80b72b89be8db63903dc5fa6042faee50d45f661954f
 product: notion
 product_name: Notion
 record:
@@ -72,6 +72,8 @@ type: change
 # Better dark mode settings 🔦
 
 **Notion** · 2021-01-27 · [[Themes/mobile-desktop|Mobile and Desktop]] · [Official source](https://www.notion.com/releases/2021-01-27) · from [[Releases/Notion/notion-2021-01-27-https-www-notion-com-releases-2021-01-27-a5e61124|Better dark mode settings 🌘]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -106,7 +108,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

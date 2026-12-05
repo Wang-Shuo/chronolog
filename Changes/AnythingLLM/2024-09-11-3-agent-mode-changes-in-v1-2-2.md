@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: ee5d3147543614df9aa754306341f53e53dfe6faf0a3b8abc082e76d7c49389d
+machine_hash: b627812708f5e8c346857e434975ec16195f5a4919cfaba37bc8afc630c03b8a
 product: anythingllm
 product_name: AnythingLLM
 record:
@@ -49,8 +49,8 @@ record:
   title: 3 Agent Mode changes in v1.2.2
   type: change
 related_changes:
-- "[[Changes/Open WebUI/2024-09-04-user-agent-in-comfyui-added-default-headers-in-comfyui-to-fix-access-issues-impr|\U0001F6E0️
-  User Agent in ComfyUI]]"
+- '[[Changes/OpenHands/2024-08-29-specialize-codeact-into-micro-agents-by-xingyaoww-in-https-github-com-all-hands|Specialize
+  CodeAct into micro agents]]'
 - '[[Changes/OpenHands/2024-09-04-files-display-updated-content-after-agent-edit-by-amanape-in-https-github-com-al|Files
   display updated content after agent edit]]'
 - '[[Changes/Dify/2024-09-10-refactor-api-core-improve-type-hints-and-apply-ruff-formatter-in-agent-runner-an|refactor(api/core):
@@ -66,6 +66,8 @@ type: change
 # 3 Agent Mode changes in v1.2.2
 
 **AnythingLLM** · 2024-09-11 · [[Themes/agent-mode|Agent Mode]] · Digest · [Official source](https://github.com/Mintplex-Labs/anything-llm/releases/tag/v1.2.2) · from [[Releases/AnythingLLM/anythingllm-2024-09-11-v1-2-2-github-174655500-05c679a6|AnythingLLM v.1.2.2  /  The custom agent skill release!]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -102,7 +104,7 @@ Source: https://github.com/Mintplex-Labs/anything-llm/releases/tag/v1.2.2
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

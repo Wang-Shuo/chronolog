@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: a5216cf8fc53a62331424748f1bb9a9666840c787064b7f7aa803596f5361d86
+machine_hash: a8d07366988ce4c71164d4bfe8105fcf9f620629e0907b5b594076e2122f5ea6
 product: synthesia
 product_name: Synthesia
 record:
@@ -64,6 +64,8 @@ type: change
 # Create on-brand videos with Brand Kit 2.0
 
 **Synthesia** · 2024-08-29 · [[Themes/multimodal|Multimodal Input]] · [Official source](https://www.synthesia.io/updates/create-on-brand-videos-with-brand-kit-2-0) · from [[Releases/Synthesia/synthesia-2024-08-29-https-www-synthesia-io-updates-create-on-brand-videos-with-brand-1157911f|Create on-brand videos with Brand Kit 2.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,7 +88,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

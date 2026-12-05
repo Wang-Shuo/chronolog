@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: e77a65be074c441a23b654077aedb8be7475b1aaf63e042396dae38f76e5b570
+machine_hash: 8be3ba07cb85e0294f65131b40591e6fbaae6bf4cacc011d75759744a0f18ba0
 product: raycast
 product_name: Raycast
 record:
@@ -61,6 +61,8 @@ type: change
 # Quick AI : Disabled AI model selects when there is only a single model available
 
 **Raycast** · 2026-01-20 · [[Themes/model-support|Model Support]] · [Official source](https://www.raycast.com/changelog/windows/0-41) · from [[Releases/Raycast/raycast-2026-01-20-windows-0-41-fb79680f|Raycast windows 0.41]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,7 +89,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

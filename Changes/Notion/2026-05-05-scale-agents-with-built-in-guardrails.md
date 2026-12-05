@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 1c19e153e7b68541f15e497d4c5535f74fb9c61605793601180fd22489e9255b
+machine_hash: 3a21030e16d051e13d1c8d39f8fbf58fcf88067af856e03ddb6c29b2d49f2ab7
 product: notion
 product_name: Notion
 record:
@@ -71,6 +71,8 @@ type: change
 # Scale agents with built-in guardrails
 
 **Notion** · 2026-05-05 · [[Themes/agent-mode|Agent Mode]] · Launch · [Official source](https://www.notion.com/releases/2026-05-05) · from [[Releases/Notion/notion-2026-05-05-https-www-notion-com-releases-2026-05-05-4db10db4|New Custom Agent controls for admins]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -105,7 +107,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

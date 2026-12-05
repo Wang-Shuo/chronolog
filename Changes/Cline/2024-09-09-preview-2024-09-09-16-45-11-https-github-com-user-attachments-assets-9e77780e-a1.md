@@ -6,7 +6,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: dd5d9ba23fb61f61c36d7f57ec534104b6494139bedd517a37e693fd4f22aa36
+machine_hash: 6b22abe28a3e967120abf51830522f98ba24b455a83a40f4da499449e0734911
 product: cline
 product_name: Cline
 record:
@@ -33,6 +33,7 @@ record:
   type: change
 source_release: '[[Releases/Cline/cline-2024-09-09-v1-6-0-github-174213894-f9d0fda4|cline-2024-09-09-v1-6-0-github-174213894-f9d0fda4]]'
 source_type: github_releases
+superseded: true
 theme: uncategorized
 title: '!Preview 2024-09-09 16 45…'
 type: change

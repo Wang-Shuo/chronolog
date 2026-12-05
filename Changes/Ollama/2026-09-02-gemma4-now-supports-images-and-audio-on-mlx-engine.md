@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 392294ffb41e20a1abf9e4dbe5878a5858ea10e9493ab11dc254cb147304d65f
+machine_hash: 12a42c390a459b6e51ae544f5368e81923c3658c306183083298b5529bb6c3b8
 product: ollama
 product_name: Ollama
 record:
@@ -57,6 +57,8 @@ type: change
 # gemma4 now supports images and audio on MLX engine
 
 **Ollama** · 2026-09-02 · [[Themes/voice|Voice and Audio]] · [Official source](https://github.com/ollama/ollama/releases/tag/v0.33.3) · from [[Releases/Ollama/ollama-2026-09-02-v0-33-3-github-380898665-cefaaea2|v0.33.3]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -83,7 +85,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

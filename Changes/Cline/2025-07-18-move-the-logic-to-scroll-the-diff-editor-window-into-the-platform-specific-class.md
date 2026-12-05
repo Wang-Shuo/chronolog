@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 69d462e28982bf469b6456ed0621ddcb951cc2700c4585adc33e239683d4c4ce
+machine_hash: b52422cf49548566c40e4b895a628bf70f15dd2e81af8e3afc41337862a5d7ad
 product: cline
 product_name: Cline
 record:
@@ -60,6 +60,8 @@ type: change
 # Move the logic to scroll the diff editor window into the platform specific classes
 
 **Cline** · 2025-07-18 · [[Themes/editor-experience|Editor Experience]] · [Official source](https://github.com/cline/cline/releases/tag/v3.19.7) · from [[Releases/Cline/cline-2025-07-18-v3-19-7-github-233359099-b0dd502e|v3.19.7]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -85,7 +87,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

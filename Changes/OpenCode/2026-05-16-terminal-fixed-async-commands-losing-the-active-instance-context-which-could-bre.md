@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: change
-machine_hash: a4ec227b5bb5065407d503c87b5103f589fa7f19ce6e4e3410060a09a359c784
+machine_hash: 2deb9004b19810e6cc851497c0359e46dd80815086ba0213d16296006c76b11b
 product: opencode
 product_name: OpenCode
 record:
@@ -76,6 +76,8 @@ type: change
 # Terminal Fixed async commands losing the active instance context, which could break…
 
 **OpenCode** · 2026-05-16 · [[Themes/context-window|Context Window]] · [Official source](https://opencode.ai/changelog/v1.15.3) · from [[Releases/OpenCode/opencode-2026-05-16-v1-15-3-68b0bf26|v1.15.3 + 1]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -103,7 +105,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

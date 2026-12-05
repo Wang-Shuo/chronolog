@@ -1,0 +1,2662 @@
+{
+  "run_id": "p0-refresh-20261110-r1",
+  "started_at": "2026-11-10T12:38:46Z",
+  "today": "2026-11-10",
+  "timezone": "Asia/Shanghai",
+  "status": "published",
+  "reconcile": false,
+  "recovered_run": null,
+  "sources": [
+    {
+      "product": "suno",
+      "status": "success",
+      "count": 0,
+      "complete": false,
+      "coverage": "no-change",
+      "observed": false,
+      "collected_at": "2026-11-10T12:38:52Z"
+    },
+    {
+      "product": "runway",
+      "status": "success",
+      "count": 0,
+      "complete": false,
+      "coverage": "no-change",
+      "observed": false,
+      "collected_at": "2026-11-10T12:38:52Z"
+    },
+    {
+      "product": "midjourney",
+      "status": "success",
+      "count": 0,
+      "complete": false,
+      "coverage": "no-change",
+      "observed": false,
+      "collected_at": "2026-11-10T12:38:52Z"
+    },
+    {
+      "product": "gamma",
+      "status": "success",
+      "count": 0,
+      "complete": false,
+      "coverage": "no-change",
+      "observed": false,
+      "collected_at": "2026-11-10T12:38:52Z"
+    },
+    {
+      "product": "granola",
+      "status": "success",
+      "count": 0,
+      "complete": false,
+      "coverage": "no-change",
+      "observed": false,
+      "collected_at": "2026-11-10T12:38:52Z"
+    },
+    {
+      "product": "google-antigravity",
+      "status": "success",
+      "count": 0,
+      "complete": false,
+      "coverage": "no-change",
+      "observed": false,
+      "collected_at": "2026-11-10T12:38:52Z"
+    },
+    {
+      "product": "manus",
+      "status": "success",
+      "count": 0,
+      "complete": false,
+      "coverage": "no-change",
+      "observed": false,
+      "collected_at": "2026-11-10T12:38:52Z"
+    },
+    {
+      "product": "openclaw",
+      "status": "success",
+      "count": 0,
+      "complete": false,
+      "coverage": "no-change",
+      "observed": false,
+      "collected_at": "2026-11-10T12:38:52Z"
+    },
+    {
+      "product": "opencode",
+      "status": "success",
+      "count": 0,
+      "complete": false,
+      "coverage": "no-change",
+      "observed": false,
+      "collected_at": "2026-11-10T12:38:52Z"
+    },
+    {
+      "product": "chatgpt",
+      "status": "success",
+      "count": 0,
+      "complete": false,
+      "coverage": "no-change",
+      "observed": false,
+      "collected_at": "2026-11-10T12:38:52Z"
+    },
+    {
+      "product": "claude-code",
+      "status": "success",
+      "count": 0,
+      "complete": false,
+      "coverage": "no-change",
+      "observed": false,
+      "collected_at": "2026-11-10T12:38:52Z"
+    },
+    {
+      "product": "cursor",
+      "status": "success",
+      "count": 0,
+      "complete": false,
+      "coverage": "no-change",
+      "observed": false,
+      "collected_at": "2026-11-10T12:38:52Z"
+    },
+    {
+      "product": "aider",
+      "status": "success",
+      "count": 0,
+      "complete": false,
+      "coverage": "no-change",
+      "observed": false,
+      "collected_at": "2026-11-10T12:38:52Z"
+    },
+    {
+      "product": "openhands",
+      "status": "success",
+      "count": 0,
+      "complete": false,
+      "coverage": "no-change",
+      "observed": false,
+      "collected_at": "2026-11-10T12:38:52Z"
+    },
+    {
+      "product": "codex-cli",
+      "status": "success",
+      "count": 0,
+      "complete": false,
+      "coverage": "no-change",
+      "observed": false,
+      "collected_at": "2026-11-10T12:38:52Z"
+    },
+    {
+      "product": "gemini-cli",
+      "status": "success",
+      "count": 0,
+      "complete": false,
+      "coverage": "no-change",
+      "observed": false,
+      "collected_at": "2026-11-10T12:38:52Z"
+    },
+    {
+      "product": "github-copilot-cli",
+      "status": "success",
+      "count": 0,
+      "complete": false,
+      "coverage": "no-change",
+      "observed": false,
+      "collected_at": "2026-11-10T12:38:52Z"
+    },
+    {
+      "product": "cline",
+      "status": "success",
+      "count": 0,
+      "complete": false,
+      "coverage": "no-change",
+      "observed": false,
+      "collected_at": "2026-11-10T12:38:52Z"
+    },
+    {
+      "product": "windsurf",
+      "status": "success",
+      "count": 0,
+      "complete": false,
+      "coverage": "no-change",
+      "observed": false,
+      "collected_at": "2026-11-10T12:38:52Z"
+    },
+    {
+      "product": "claude",
+      "status": "success",
+      "count": 0,
+      "complete": false,
+      "coverage": "no-change",
+      "observed": false,
+      "collected_at": "2026-11-10T12:38:52Z"
+    },
+    {
+      "product": "gemini",
+      "status": "success",
+      "count": 0,
+      "complete": false,
+      "coverage": "no-change",
+      "observed": false,
+      "collected_at": "2026-11-10T12:38:52Z"
+    },
+    {
+      "product": "deepseek-api",
+      "status": "success",
+      "count": 0,
+      "complete": false,
+      "coverage": "no-change",
+      "observed": false,
+      "collected_at": "2026-11-10T12:38:52Z"
+    },
+    {
+      "product": "elevenlabs",
+      "status": "success",
+      "count": 0,
+      "complete": false,
+      "coverage": "no-change",
+      "observed": false,
+      "collected_at": "2026-11-10T12:38:52Z"
+    },
+    {
+      "product": "lovable",
+      "status": "success",
+      "count": 0,
+      "complete": false,
+      "coverage": "no-change",
+      "observed": false,
+      "collected_at": "2026-11-10T12:38:52Z"
+    },
+    {
+      "product": "v0",
+      "status": "success",
+      "count": 0,
+      "complete": false,
+      "coverage": "no-change",
+      "observed": false,
+      "collected_at": "2026-11-10T12:38:52Z"
+    },
+    {
+      "product": "replit",
+      "status": "success",
+      "count": 0,
+      "complete": false,
+      "coverage": "no-change",
+      "observed": false,
+      "collected_at": "2026-11-10T12:38:52Z"
+    },
+    {
+      "product": "ollama",
+      "status": "success",
+      "count": 0,
+      "complete": false,
+      "coverage": "no-change",
+      "observed": false,
+      "collected_at": "2026-11-10T12:38:52Z"
+    },
+    {
+      "product": "dify",
+      "status": "success",
+      "count": 0,
+      "complete": false,
+      "coverage": "no-change",
+      "observed": false,
+      "collected_at": "2026-11-10T12:38:52Z"
+    },
+    {
+      "product": "open-webui",
+      "status": "success",
+      "count": 0,
+      "complete": false,
+      "coverage": "no-change",
+      "observed": false,
+      "collected_at": "2026-11-10T12:38:52Z"
+    },
+    {
+      "product": "descript",
+      "status": "success",
+      "count": 0,
+      "complete": false,
+      "coverage": "no-change",
+      "observed": false,
+      "collected_at": "2026-11-10T12:38:52Z"
+    },
+    {
+      "product": "heygen",
+      "status": "success",
+      "count": 0,
+      "complete": false,
+      "coverage": "no-change",
+      "observed": false,
+      "collected_at": "2026-11-10T12:38:52Z"
+    },
+    {
+      "product": "synthesia",
+      "status": "success",
+      "count": 0,
+      "complete": false,
+      "coverage": "no-change",
+      "observed": false,
+      "collected_at": "2026-11-10T12:38:52Z"
+    },
+    {
+      "product": "qoder",
+      "status": "success",
+      "count": 0,
+      "complete": false,
+      "coverage": "no-change",
+      "observed": false,
+      "collected_at": "2026-11-10T12:38:52Z"
+    },
+    {
+      "product": "kimi-code",
+      "status": "success",
+      "count": 0,
+      "complete": false,
+      "coverage": "no-change",
+      "observed": false,
+      "collected_at": "2026-11-10T12:38:52Z"
+    },
+    {
+      "product": "microsoft-365-copilot",
+      "status": "success",
+      "count": 0,
+      "complete": false,
+      "coverage": "no-change",
+      "observed": false,
+      "collected_at": "2026-11-10T12:38:52Z"
+    },
+    {
+      "product": "notion",
+      "status": "success",
+      "count": 0,
+      "complete": false,
+      "coverage": "no-change",
+      "observed": false,
+      "collected_at": "2026-11-10T12:38:52Z"
+    },
+    {
+      "product": "zai-api",
+      "status": "success",
+      "count": 0,
+      "complete": false,
+      "coverage": "no-change",
+      "observed": false,
+      "collected_at": "2026-11-10T12:38:52Z"
+    },
+    {
+      "product": "krea",
+      "status": "success",
+      "count": 0,
+      "complete": false,
+      "coverage": "no-change",
+      "observed": false,
+      "collected_at": "2026-11-10T12:38:52Z"
+    },
+    {
+      "product": "recraft",
+      "status": "success",
+      "count": 0,
+      "complete": false,
+      "coverage": "no-change",
+      "observed": false,
+      "collected_at": "2026-11-10T12:38:52Z"
+    },
+    {
+      "product": "raycast",
+      "status": "success",
+      "count": 0,
+      "complete": false,
+      "coverage": "no-change",
+      "observed": false,
+      "collected_at": "2026-11-10T12:38:52Z"
+    },
+    {
+      "product": "devin",
+      "status": "success",
+      "count": 0,
+      "complete": false,
+      "coverage": "no-change",
+      "observed": false,
+      "collected_at": "2026-11-10T12:38:52Z"
+    },
+    {
+      "product": "lm-studio",
+      "status": "success",
+      "count": 0,
+      "complete": false,
+      "coverage": "no-change",
+      "observed": false,
+      "collected_at": "2026-11-10T12:38:52Z"
+    },
+    {
+      "product": "anythingllm",
+      "status": "success",
+      "count": 0,
+      "complete": false,
+      "coverage": "no-change",
+      "observed": false,
+      "collected_at": "2026-11-10T12:38:52Z"
+    },
+    {
+      "product": "superwhisper",
+      "status": "success",
+      "count": 0,
+      "complete": false,
+      "coverage": "no-change",
+      "observed": false,
+      "collected_at": "2026-11-10T12:38:52Z"
+    },
+    {
+      "product": "wispr-flow",
+      "status": "success",
+      "count": 0,
+      "complete": false,
+      "coverage": "no-change",
+      "observed": false,
+      "collected_at": "2026-11-10T12:38:52Z"
+    }
+  ],
+  "input_kind": "archive-refresh",
+  "mode": "incremental",
+  "collection_errors": [],
+  "phase": "complete",
+  "round1": {
+    "passed": 0,
+    "pending_theme_review": 0,
+    "failed": 0
+  },
+  "semantic_changes": [
+    {
+      "card_id": "descript-2019-12-18-b18dbc",
+      "from": "music-generation",
+      "to": "editor-experience",
+      "reason": "non-capability sense or source metadata removed"
+    },
+    {
+      "card_id": "descript-2020-04-14-4a5763",
+      "from": "voice",
+      "to": "uncategorized",
+      "reason": "non-capability sense or source metadata removed"
+    },
+    {
+      "card_id": "raycast-2020-08-03-49be90",
+      "from": "developer-workflow",
+      "to": "interface-experience",
+      "reason": "non-capability sense or source metadata removed"
+    },
+    {
+      "card_id": "raycast-2020-08-03-528959",
+      "from": "reliability-performance",
+      "to": "interface-experience",
+      "reason": "non-capability sense or source metadata removed"
+    },
+    {
+      "card_id": "raycast-2020-08-17-a30ce7",
+      "from": "apps-integrations",
+      "to": "interface-experience",
+      "reason": "non-capability sense or source metadata removed"
+    },
+    {
+      "card_id": "raycast-2020-08-25-1b0c10",
+      "from": "developer-workflow",
+      "to": "interface-experience",
+      "reason": "non-capability sense or source metadata removed"
+    },
+    {
+      "card_id": "raycast-2020-09-02-5d5be3",
+      "from": "apps-integrations",
+      "to": "interface-experience",
+      "reason": "non-capability sense or source metadata removed"
+    },
+    {
+      "card_id": "raycast-2020-09-08-33d33b",
+      "from": "automation-scheduling",
+      "to": "interface-experience",
+      "reason": "non-capability sense or source metadata removed"
+    },
+    {
+      "card_id": "raycast-2020-09-08-c8f5c4",
+      "from": "developer-workflow",
+      "to": "interface-experience",
+      "reason": "non-capability sense or source metadata removed"
+    },
+    {
+      "card_id": "raycast-2020-09-16-bd5e01",
+      "from": "uncategorized",
+      "to": "interface-experience",
+      "reason": "non-capability sense or source metadata removed"
+    },
+    {
+      "card_id": "raycast-2020-09-22-ef3da6",
+      "from": "apps-integrations",
+      "to": "interface-experience",
+      "reason": "non-capability sense or source metadata removed"
+    },
+    {
+      "card_id": "raycast-2020-10-16-089484",
+      "from": "developer-workflow",
+      "to": "interface-experience",
+      "reason": "non-capability sense or source metadata removed"
+    },
+    {
+      "card_id": "raycast-2020-10-16-2b7a71",
+      "from": "apps-integrations",
+      "to": "interface-experience",
+      "reason": "non-capability sense or source metadata removed"
+    },
+    {
+      "card_id": "raycast-2020-10-16-8d9dc2",
+      "from": "reliability-performance",
+      "to": "interface-experience",
+      "reason": "non-capability sense or source metadata removed"
+    },
+    {
+      "card_id": "raycast-2020-10-16-ebe934",
+      "from": "automation-scheduling",
+      "to": "interface-experience",
+      "reason": "non-capability sense or source metadata removed"
+    },
+    {
+      "card_id": "raycast-2020-10-21-d5e104",
+      "from": "apps-integrations",
+      "to": "interface-experience",
+      "reason": "non-capability sense or source metadata removed"
+    },
+    {
+      "card_id": "raycast-2020-11-19-39d162",
+      "from": "editor-experience",
+      "to": "interface-experience",
+      "reason": "non-capability sense or source metadata removed"
+    },
+    {
+      "card_id": "raycast-2020-12-10-c4e650",
+      "from": "search-browsing",
+      "to": "interface-experience",
+      "reason": "non-capability sense or source metadata removed"
+    },
+    {
+      "card_id": "raycast-2021-03-08-e9ea1d",
+      "from": "apps-integrations",
+      "to": "interface-experience",
+      "reason": "non-capability sense or source metadata removed"
+    },
+    {
+      "card_id": "raycast-2021-04-13-33bc11",
+      "from": "search-browsing",
+      "to": "interface-experience",
+      "reason": "non-capability sense or source metadata removed"
+    },
+    {
+      "card_id": "raycast-2021-04-28-616c72",
+      "from": "context-window",
+      "to": "interface-experience",
+      "reason": "non-capability sense or source metadata removed"
+    },
+    {
+      "card_id": "raycast-2021-04-28-a7bb24",
+      "from": "apps-integrations",
+      "to": "interface-experience",
+      "reason": "non-capability sense or source metadata removed"
+    },
+    {
+      "card_id": "raycast-2021-05-12-df656f",
+      "from": "developer-workflow",
+      "to": "interface-experience",
+      "reason": "non-capability sense or source metadata removed"
+    },
+    {
+      "card_id": "raycast-2021-07-29-ad0ec6",
+      "from": "apps-integrations",
+      "to": "interface-experience",
+      "reason": "non-capability sense or source metadata removed"
+    },
+    {
+      "card_id": "raycast-2021-08-25-485125",
+      "from": "editor-experience",
+      "to": "interface-experience",
+      "reason": "non-capability sense or source metadata removed"
+    },
+    {
+      "card_id": "raycast-2021-09-10-72c1f9",
+      "from": "reliability-performance",
+      "to": "interface-experience",
+      "reason": "non-capability sense or source metadata removed"
+    },
+    {
+      "card_id": "raycast-2021-09-23-11f055",
+      "from": "reliability-performance",
+      "to": "interface-experience",
+      "reason": "non-capability sense or source metadata removed"
+    },
+    {
+      "card_id": "raycast-2021-10-13-fb7aa9",
+      "from": "uncategorized",
+      "to": "interface-experience",
+      "reason": "non-capability sense or source metadata removed"
+    },
+    {
+      "card_id": "descript-2021-12-07-698b60",
+      "from": "voice",
+      "to": "uncategorized",
+      "reason": "non-capability sense or source metadata removed"
+    },
+    {
+      "card_id": "raycast-2022-03-24-ffbf21",
+      "from": "apps-integrations",
+      "to": "interface-experience",
+      "reason": "non-capability sense or source metadata removed"
+    },
+    {
+      "card_id": "raycast-2022-04-06-b77551",
+      "from": "reliability-performance",
+      "to": "interface-experience",
+      "reason": "non-capability sense or source metadata removed"
+    },
+    {
+      "card_id": "notion-2022-05-10-95d6eb",
+      "from": "presentation-creation",
+      "to": "artifact-creation",
+      "reason": "non-capability sense or source metadata removed"
+    },
+    {
+      "card_id": "raycast-2022-05-18-3144cd",
+      "from": "reliability-performance",
+      "to": "interface-experience",
+      "reason": "non-capability sense or source metadata removed"
+    },
+    {
+      "card_id": "raycast-2022-09-28-aa032f",
+      "from": "search-browsing",
+      "to": "interface-experience",
+      "reason": "non-capability sense or source metadata removed"
+    },
+    {
+      "card_id": "raycast-2022-10-26-154e27",
+      "from": "apps-integrations",
+      "to": "interface-experience",
+      "reason": "non-capability sense or source metadata removed"
+    },
+    {
+      "card_id": "raycast-2022-11-09-4709fd",
+      "from": "accessibility-localization",
+      "to": "interface-experience",
+      "reason": "non-capability sense or source metadata removed"
+    },
+    {
+      "card_id": "raycast-2022-11-23-ed1c9b",
+      "from": "mobile-desktop",
+      "to": "interface-experience",
+      "reason": "non-capability sense or source metadata removed"
+    },
+    {
+      "card_id": "raycast-2023-03-29-402636",
+      "from": "apps-integrations",
+      "to": "interface-experience",
+      "reason": "non-capability sense or source metadata removed"
+    },
+    {
+      "card_id": "descript-2023-04-17-4fb5dd",
+      "from": "editor-experience",
+      "to": "uncategorized",
+      "reason": "non-capability sense or source metadata removed"
+    },
+    {
+      "card_id": "synthesia-2023-04-19-5cb493",
+      "from": "music-generation",
+      "to": "voice",
+      "reason": "non-capability sense or source metadata removed"
+    },
+    {
+      "card_id": "dify-2023-07-27-33449c",
+      "from": "agent-mode",
+      "to": "uncategorized",
+      "reason": "non-capability sense or source metadata removed"
+    },
+    {
+      "card_id": "raycast-2023-08-09-fec127",
+      "from": "apps-integrations",
+      "to": "interface-experience",
+      "reason": "non-capability sense or source metadata removed"
+    },
+    {
+      "card_id": "cursor-2023-09-10-c91c4b",
+      "from": "context-window",
+      "to": "model-support",
+      "reason": "non-capability sense or source metadata removed"
+    },
+    {
+      "card_id": "raycast-2023-09-21-da8612",
+      "from": "apps-integrations",
+      "to": "interface-experience",
+      "reason": "non-capability sense or source metadata removed"
+    },
+    {
+      "card_id": "descript-2023-10-17-11835a",
+      "from": "reliability-performance",
+      "to": "voice",
+      "reason": "non-capability sense or source metadata removed"
+    },
+    {
+      "card_id": "raycast-2023-11-02-f33f95",
+      "from": "editor-experience",
+      "to": "interface-experience",
+      "reason": "non-capability sense or source metadata removed"
+    },
+    {
+      "card_id": "raycast-2024-01-24-da699d",
+      "from": "developer-workflow",
+      "to": "interface-experience",
+      "reason": "non-capability sense or source metadata removed"
+    },
+    {
+      "card_id": "ollama-2024-04-10-5800c5",
+      "from": "uncategorized",
+      "to": "retired",
+      "reason": "source controls or non-event instructions"
+    },
+    {
+      "card_id": "superwhisper-2024-04-19-df74ae",
+      "from": "editor-experience",
+      "to": "interface-experience",
+      "reason": "non-capability sense or source metadata removed"
+    },
+    {
+      "card_id": "ollama-2024-06-22-d62bfe",
+      "from": "uncategorized",
+      "to": "retired",
+      "reason": "source controls or non-event instructions"
+    },
+    {
+      "card_id": "ollama-2024-06-27-345da2",
+      "from": "uncategorized",
+      "to": "retired",
+      "reason": "source controls or non-event instructions"
+    },
+    {
+      "card_id": "ollama-2024-06-29-5ed4df",
+      "from": "uncategorized",
+      "to": "retired",
+      "reason": "source controls or non-event instructions"
+    },
+    {
+      "card_id": "descript-2024-08-14-90a829",
+      "from": "pricing-model",
+      "to": "interface-experience",
+      "reason": "non-capability sense or source metadata removed"
+    },
+    {
+      "card_id": "open-webui-2024-09-04-99748d",
+      "from": "agent-mode",
+      "to": "reliability-performance",
+      "reason": "non-capability sense or source metadata removed"
+    },
+    {
+      "card_id": "cline-2024-09-09-70d7d4",
+      "from": "uncategorized",
+      "to": "retired",
+      "reason": "source controls or non-event instructions"
+    },
+    {
+      "card_id": "synthesia-2024-09-26-51a6bc",
+      "from": "voice",
+      "to": "video-generation",
+      "reason": "non-capability sense or source metadata removed"
+    },
+    {
+      "card_id": "cursor-2024-10-09-4d0ed2",
+      "from": "context-window",
+      "to": "uncategorized",
+      "reason": "non-capability sense or source metadata removed"
+    },
+    {
+      "card_id": "cline-2024-10-28-f2ad3d",
+      "from": "uncategorized",
+      "to": "retired",
+      "reason": "source controls or non-event instructions"
+    },
+    {
+      "card_id": "replit-2024-12-27-13115d",
+      "from": "voice",
+      "to": "interface-experience",
+      "reason": "non-capability sense or source metadata removed"
+    },
+    {
+      "card_id": "descript-2025-02-04-285dd0",
+      "from": "enterprise-admin",
+      "to": "voice",
+      "reason": "non-capability sense or source metadata removed"
+    },
+    {
+      "card_id": "descript-2025-02-11-53d992",
+      "from": "enterprise-admin",
+      "to": "voice",
+      "reason": "non-capability sense or source metadata removed"
+    },
+    {
+      "card_id": "lm-studio-2025-02-18-0beb95",
+      "from": "uncategorized",
+      "to": "interface-experience",
+      "reason": "non-capability sense or source metadata removed"
+    },
+    {
+      "card_id": "cursor-2025-02-19-6504aa",
+      "from": "context-window",
+      "to": "agent-mode",
+      "reason": "non-capability sense or source metadata removed"
+    },
+    {
+      "card_id": "ollama-2025-03-11-e333dd",
+      "from": "uncategorized",
+      "to": "retired",
+      "reason": "source controls or non-event instructions"
+    },
+    {
+      "card_id": "lm-studio-2025-03-27-89e2af",
+      "from": "memory",
+      "to": "reliability-performance",
+      "reason": "non-capability sense or source metadata removed"
+    },
+    {
+      "card_id": "raycast-2025-03-27-c4f8da",
+      "from": "developer-workflow",
+      "to": "interface-experience",
+      "reason": "non-capability sense or source metadata removed"
+    },
+    {
+      "card_id": "replit-2025-03-28-14659c",
+      "from": "multimodal",
+      "to": "retired",
+      "reason": "source controls or non-event instructions"
+    },
+    {
+      "card_id": "elevenlabs-2025-03-31-dd0d99",
+      "from": "model-support",
+      "to": "voice",
+      "reason": "non-capability sense or source metadata removed"
+    },
+    {
+      "card_id": "raycast-2025-04-10-42277f",
+      "from": "uncategorized",
+      "to": "interface-experience",
+      "reason": "non-capability sense or source metadata removed"
+    },
+    {
+      "card_id": "raycast-2025-04-10-42add5",
+      "from": "apps-integrations",
+      "to": "interface-experience",
+      "reason": "non-capability sense or source metadata removed"
+    },
+    {
+      "card_id": "cursor-2025-04-15-f001dd",
+      "from": "context-window",
+      "to": "interface-experience",
+      "reason": "non-capability sense or source metadata removed"
+    },
+    {
+      "card_id": "elevenlabs-2025-04-21-222db4",
+      "from": "agent-mode",
+      "to": "model-support",
+      "reason": "non-capability sense or source metadata removed"
+    },
+    {
+      "card_id": "descript-2025-04-22-83b82c",
+      "from": "agent-mode",
+      "to": "editor-experience",
+      "reason": "non-capability sense or source metadata removed"
+    },
+    {
+      "card_id": "midjourney-2025-05-07-9dbf73",
+      "from": "collaboration",
+      "to": "retired",
+      "reason": "source controls or non-event instructions"
+    },
+    {
+      "card_id": "descript-2025-05-20-5955b5",
+      "from": "collaboration",
+      "to": "uncategorized",
+      "reason": "non-capability sense or source metadata removed"
+    },
+    {
+      "card_id": "lm-studio-2025-05-23-2ab97c",
+      "from": "memory",
+      "to": "reliability-performance",
+      "reason": "non-capability sense or source metadata removed"
+    },
+    {
+      "card_id": "dify-2025-05-27-1be80f",
+      "from": "model-support",
+      "to": "uncategorized",
+      "reason": "non-capability sense or source metadata removed"
+    },
+    {
+      "card_id": "elevenlabs-2025-06-01-1cebd8",
+      "from": "voice",
+      "to": "uncategorized",
+      "reason": "non-capability sense or source metadata removed"
+    },
+    {
+      "card_id": "synthesia-2025-06-04-de079b",
+      "from": "reliability-performance",
+      "to": "enterprise-admin",
+      "reason": "non-capability sense or source metadata removed"
+    },
+    {
+      "card_id": "manus-2025-06-26-01d330",
+      "from": "reliability-performance",
+      "to": "agent-mode",
+      "reason": "non-capability sense or source metadata removed"
+    },
+    {
+      "card_id": "aider-2025-06-27-1947c6",
+      "from": "editor-experience",
+      "to": "account-access",
+      "reason": "non-capability sense or source metadata removed"
+    },
+    {
+      "card_id": "gemini-cli-2025-06-28-3dc614",
+      "from": "model-support",
+      "to": "uncategorized",
+      "reason": "non-capability sense or source metadata removed"
+    },
+    {
+      "card_id": "gemini-cli-2025-06-28-a3df4f",
+      "from": "model-support",
+      "to": "uncategorized",
+      "reason": "non-capability sense or source metadata removed"
+    },
+    {
+      "card_id": "gemini-cli-2025-07-02-7d0580",
+      "from": "model-support",
+      "to": "uncategorized",
+      "reason": "non-capability sense or source metadata removed"
+    },
+    {
+      "card_id": "elevenlabs-2025-07-07-06e02a",
+      "from": "agent-mode",
+      "to": "uncategorized",
+      "reason": "non-capability sense or source metadata removed"
+    },
+    {
+      "card_id": "gemini-cli-2025-07-19-b4f430",
+      "from": "context-window",
+      "to": "uncategorized",
+      "reason": "non-capability sense or source metadata removed"
+    },
+    {
+      "card_id": "open-webui-2025-07-19-85b6e9",
+      "from": "context-window",
+      "to": "collaboration",
+      "reason": "non-capability sense or source metadata removed"
+    },
+    {
+      "card_id": "gemini-cli-2025-07-25-407ab8",
+      "from": "context-window",
+      "to": "uncategorized",
+      "reason": "non-capability sense or source metadata removed"
+    },
+    {
+      "card_id": "raycast-2025-07-25-620603",
+      "from": "uncategorized",
+      "to": "interface-experience",
+      "reason": "non-capability sense or source metadata removed"
+    },
+    {
+      "card_id": "gemini-cli-2025-07-30-8ad7f6",
+      "from": "context-window",
+      "to": "uncategorized",
+      "reason": "non-capability sense or source metadata removed"
+    },
+    {
+      "card_id": "gemini-cli-2025-08-02-b1bea8",
+      "from": "context-window",
+      "to": "uncategorized",
+      "reason": "non-capability sense or source metadata removed"
+    },
+    {
+      "card_id": "gemini-cli-2025-08-05-8652da",
+      "from": "context-window",
+      "to": "uncategorized",
+      "reason": "non-capability sense or source metadata removed"
+    },
+    {
+      "card_id": "cursor-2025-08-06-e9e64b",
+      "from": "context-window",
+      "to": "uncategorized",
+      "reason": "non-capability sense or source metadata removed"
+    },
+    {
+      "card_id": "gemini-cli-2025-08-06-76018d",
+      "from": "context-window",
+      "to": "uncategorized",
+      "reason": "non-capability sense or source metadata removed"
+    },
+    {
+      "card_id": "gemini-cli-2025-08-14-6d23eb",
+      "from": "context-window",
+      "to": "uncategorized",
+      "reason": "non-capability sense or source metadata removed"
+    },
+    {
+      "card_id": "descript-2025-08-29-f9f9cf",
+      "from": "model-support",
+      "to": "voice",
+      "reason": "non-capability sense or source metadata removed"
+    },
+    {
+      "card_id": "elevenlabs-2025-09-01-73a45c",
+      "from": "apps-integrations",
+      "to": "retired",
+      "reason": "source controls or non-event instructions"
+    },
+    {
+      "card_id": "codex-cli-2025-09-03-45a61b",
+      "from": "agent-mode",
+      "to": "uncategorized",
+      "reason": "non-capability sense or source metadata removed"
+    },
+    {
+      "card_id": "elevenlabs-2025-09-08-f86db9",
+      "from": "apps-integrations",
+      "to": "retired",
+      "reason": "source controls or non-event instructions"
+    },
+    {
+      "card_id": "elevenlabs-2025-09-15-6dea82",
+      "from": "apps-integrations",
+      "to": "retired",
+      "reason": "source controls or non-event instructions"
+    },
+    {
+      "card_id": "elevenlabs-2025-09-22-df9c81",
+      "from": "apps-integrations",
+      "to": "retired",
+      "reason": "source controls or non-event instructions"
+    },
+    {
+      "card_id": "descript-2025-09-24-93179f",
+      "from": "voice",
+      "to": "model-support",
+      "reason": "non-capability sense or source metadata removed"
+    },
+    {
+      "card_id": "lm-studio-2025-09-24-0249b9",
+      "from": "memory",
+      "to": "reliability-performance",
+      "reason": "non-capability sense or source metadata removed"
+    },
+    {
+      "card_id": "elevenlabs-2025-09-29-adfea4",
+      "from": "apps-integrations",
+      "to": "retired",
+      "reason": "source controls or non-event instructions"
+    },
+    {
+      "card_id": "zai-api-2025-09-30-07fc6a",
+      "from": "reliability-performance",
+      "to": "model-support",
+      "reason": "non-capability sense or source metadata removed"
+    },
+    {
+      "card_id": "elevenlabs-2025-10-07-902551",
+      "from": "apps-integrations",
+      "to": "retired",
+      "reason": "source controls or non-event instructions"
+    },
+    {
+      "card_id": "anythingllm-2025-10-09-ad4fc7",
+      "from": "agent-mode",
+      "to": "uncategorized",
+      "reason": "non-capability sense or source metadata removed"
+    },
+    {
+      "card_id": "elevenlabs-2025-10-14-0a0c40",
+      "from": "apps-integrations",
+      "to": "retired",
+      "reason": "source controls or non-event instructions"
+    },
+    {
+      "card_id": "devin-2025-10-17-3bef9e",
+      "from": "enterprise-admin",
+      "to": "apps-integrations",
+      "reason": "non-capability sense or source metadata removed"
+    },
+    {
+      "card_id": "elevenlabs-2025-10-20-06eef4",
+      "from": "apps-integrations",
+      "to": "retired",
+      "reason": "source controls or non-event instructions"
+    },
+    {
+      "card_id": "elevenlabs-2025-10-27-354ea0",
+      "from": "apps-integrations",
+      "to": "retired",
+      "reason": "source controls or non-event instructions"
+    },
+    {
+      "card_id": "elevenlabs-2025-11-05-4a5847",
+      "from": "mobile-desktop",
+      "to": "uncategorized",
+      "reason": "non-capability sense or source metadata removed"
+    },
+    {
+      "card_id": "elevenlabs-2025-11-05-868486",
+      "from": "apps-integrations",
+      "to": "retired",
+      "reason": "source controls or non-event instructions"
+    },
+    {
+      "card_id": "elevenlabs-2025-11-12-21ab4a",
+      "from": "mobile-desktop",
+      "to": "voice",
+      "reason": "non-capability sense or source metadata removed"
+    },
+    {
+      "card_id": "elevenlabs-2025-11-12-a218b5",
+      "from": "apps-integrations",
+      "to": "retired",
+      "reason": "source controls or non-event instructions"
+    },
+    {
+      "card_id": "dify-2025-11-13-0c83ad",
+      "from": "model-support",
+      "to": "uncategorized",
+      "reason": "non-capability sense or source metadata removed"
+    },
+    {
+      "card_id": "notion-2025-11-17-59f4ba",
+      "from": "editor-experience",
+      "to": "apps-integrations",
+      "reason": "non-capability sense or source metadata removed"
+    },
+    {
+      "card_id": "cursor-2025-11-21-e75476",
+      "from": "context-window",
+      "to": "uncategorized",
+      "reason": "non-capability sense or source metadata removed"
+    },
+    {
+      "card_id": "elevenlabs-2025-11-21-066a77",
+      "from": "context-window",
+      "to": "uncategorized",
+      "reason": "non-capability sense or source metadata removed"
+    },
+    {
+      "card_id": "elevenlabs-2025-11-21-b13384",
+      "from": "apps-integrations",
+      "to": "retired",
+      "reason": "source controls or non-event instructions"
+    },
+    {
+      "card_id": "lovable-2025-11-26-2d79ef",
+      "from": "account-access",
+      "to": "uncategorized",
+      "reason": "non-capability sense or source metadata removed"
+    },
+    {
+      "card_id": "cline-2025-11-27-7510a4",
+      "from": "enterprise-admin",
+      "to": "retired",
+      "reason": "source controls or non-event instructions"
+    },
+    {
+      "card_id": "descript-2025-12-04-56be74",
+      "from": "reliability-performance",
+      "to": "pricing-model",
+      "reason": "non-capability sense or source metadata removed"
+    },
+    {
+      "card_id": "elevenlabs-2025-12-08-172338",
+      "from": "mobile-desktop",
+      "to": "uncategorized",
+      "reason": "non-capability sense or source metadata removed"
+    },
+    {
+      "card_id": "elevenlabs-2025-12-08-d6a7f9",
+      "from": "apps-integrations",
+      "to": "retired",
+      "reason": "source controls or non-event instructions"
+    },
+    {
+      "card_id": "dify-2025-12-11-b63d7b",
+      "from": "model-support",
+      "to": "uncategorized",
+      "reason": "non-capability sense or source metadata removed"
+    },
+    {
+      "card_id": "elevenlabs-2025-12-15-1ecb73",
+      "from": "mobile-desktop",
+      "to": "agent-mode",
+      "reason": "non-capability sense or source metadata removed"
+    },
+    {
+      "card_id": "elevenlabs-2025-12-15-e8f46a",
+      "from": "apps-integrations",
+      "to": "retired",
+      "reason": "source controls or non-event instructions"
+    },
+    {
+      "card_id": "gemini-cli-2025-12-22-327e76",
+      "from": "agent-mode",
+      "to": "reliability-performance",
+      "reason": "non-capability sense or source metadata removed"
+    },
+    {
+      "card_id": "elevenlabs-2026-01-05-280028",
+      "from": "apps-integrations",
+      "to": "retired",
+      "reason": "source controls or non-event instructions"
+    },
+    {
+      "card_id": "claude-code-2026-01-09-0a1bac",
+      "from": "model-support",
+      "to": "uncategorized",
+      "reason": "non-capability sense or source metadata removed"
+    },
+    {
+      "card_id": "elevenlabs-2026-01-12-9eb726",
+      "from": "apps-integrations",
+      "to": "model-support",
+      "reason": "non-capability sense or source metadata removed"
+    },
+    {
+      "card_id": "elevenlabs-2026-01-12-b5e2ac",
+      "from": "apps-integrations",
+      "to": "retired",
+      "reason": "source controls or non-event instructions"
+    },
+    {
+      "card_id": "opencode-2026-01-14-c49c6c",
+      "from": "agent-mode",
+      "to": "uncategorized",
+      "reason": "non-capability sense or source metadata removed"
+    },
+    {
+      "card_id": "ollama-2026-01-16-4c0970",
+      "from": "uncategorized",
+      "to": "retired",
+      "reason": "source controls or non-event instructions"
+    },
+    {
+      "card_id": "opencode-2026-01-16-4f8589",
+      "from": "agent-mode",
+      "to": "uncategorized",
+      "reason": "non-capability sense or source metadata removed"
+    },
+    {
+      "card_id": "elevenlabs-2026-01-19-ed89c0",
+      "from": "apps-integrations",
+      "to": "retired",
+      "reason": "source controls or non-event instructions"
+    },
+    {
+      "card_id": "opencode-2026-01-19-3c7220",
+      "from": "pricing-model",
+      "to": "uncategorized",
+      "reason": "non-capability sense or source metadata removed"
+    },
+    {
+      "card_id": "opencode-2026-01-25-579aef",
+      "from": "context-window",
+      "to": "uncategorized",
+      "reason": "non-capability sense or source metadata removed"
+    },
+    {
+      "card_id": "opencode-2026-01-25-b060bb",
+      "from": "agent-mode",
+      "to": "uncategorized",
+      "reason": "non-capability sense or source metadata removed"
+    },
+    {
+      "card_id": "elevenlabs-2026-01-26-f1713b",
+      "from": "apps-integrations",
+      "to": "retired",
+      "reason": "source controls or non-event instructions"
+    },
+    {
+      "card_id": "ollama-2026-01-27-8a9b89",
+      "from": "uncategorized",
+      "to": "retired",
+      "reason": "source controls or non-event instructions"
+    },
+    {
+      "card_id": "windsurf-2026-01-30-161604",
+      "from": "model-support",
+      "to": "memory",
+      "reason": "non-capability sense or source metadata removed"
+    },
+    {
+      "card_id": "windsurf-2026-01-30-751515",
+      "from": "collaboration",
+      "to": "enterprise-admin",
+      "reason": "non-capability sense or source metadata removed"
+    },
+    {
+      "card_id": "elevenlabs-2026-02-02-765e35",
+      "from": "apps-integrations",
+      "to": "retired",
+      "reason": "source controls or non-event instructions"
+    },
+    {
+      "card_id": "dify-2026-02-03-6ae2cf",
+      "from": "model-support",
+      "to": "uncategorized",
+      "reason": "non-capability sense or source metadata removed"
+    },
+    {
+      "card_id": "opencode-2026-02-03-261378",
+      "from": "agent-mode",
+      "to": "uncategorized",
+      "reason": "non-capability sense or source metadata removed"
+    },
+    {
+      "card_id": "elevenlabs-2026-02-09-3bf6f4",
+      "from": "apps-integrations",
+      "to": "retired",
+      "reason": "source controls or non-event instructions"
+    },
+    {
+      "card_id": "dify-2026-02-11-c3c359",
+      "from": "model-support",
+      "to": "uncategorized",
+      "reason": "non-capability sense or source metadata removed"
+    },
+    {
+      "card_id": "github-copilot-cli-2026-02-11-06152f",
+      "from": "context-window",
+      "to": "developer-workflow",
+      "reason": "non-capability sense or source metadata removed"
+    },
+    {
+      "card_id": "github-copilot-cli-2026-02-14-755a25",
+      "from": "memory",
+      "to": "reliability-performance",
+      "reason": "non-capability sense or source metadata removed"
+    },
+    {
+      "card_id": "elevenlabs-2026-02-16-ee1562",
+      "from": "apps-integrations",
+      "to": "retired",
+      "reason": "source controls or non-event instructions"
+    },
+    {
+      "card_id": "anythingllm-2026-02-18-db5fe4",
+      "from": "mobile-desktop",
+      "to": "retired",
+      "reason": "source controls or non-event instructions"
+    },
+    {
+      "card_id": "gemini-cli-2026-02-18-076fc9",
+      "from": "context-window",
+      "to": "uncategorized",
+      "reason": "non-capability sense or source metadata removed"
+    },
+    {
+      "card_id": "opencode-2026-02-20-f3c228",
+      "from": "agent-mode",
+      "to": "reliability-performance",
+      "reason": "non-capability sense or source metadata removed"
+    },
+    {
+      "card_id": "elevenlabs-2026-02-23-4ebf0e",
+      "from": "apps-integrations",
+      "to": "retired",
+      "reason": "source controls or non-event instructions"
+    },
+    {
+      "card_id": "microsoft-365-copilot-2026-02-24-83b985",
+      "from": "enterprise-admin",
+      "to": "search-browsing",
+      "reason": "non-capability sense or source metadata removed"
+    },
+    {
+      "card_id": "gemini-cli-2026-02-25-17c466",
+      "from": "model-support",
+      "to": "uncategorized",
+      "reason": "non-capability sense or source metadata removed"
+    },
+    {
+      "card_id": "elevenlabs-2026-03-02-b48830",
+      "from": "apps-integrations",
+      "to": "retired",
+      "reason": "source controls or non-event instructions"
+    },
+    {
+      "card_id": "cline-2026-03-03-826d70",
+      "from": "agent-mode",
+      "to": "reliability-performance",
+      "reason": "non-capability sense or source metadata removed"
+    },
+    {
+      "card_id": "devin-2026-03-07-37230e",
+      "from": "editor-experience",
+      "to": "interface-experience",
+      "reason": "non-capability sense or source metadata removed"
+    },
+    {
+      "card_id": "elevenlabs-2026-03-09-6c74c6",
+      "from": "apps-integrations",
+      "to": "retired",
+      "reason": "source controls or non-event instructions"
+    },
+    {
+      "card_id": "microsoft-365-copilot-2026-03-10-358d1c",
+      "from": "context-window",
+      "to": "collaboration",
+      "reason": "non-capability sense or source metadata removed"
+    },
+    {
+      "card_id": "replit-2026-03-13-0eb344",
+      "from": "agent-mode",
+      "to": "retired",
+      "reason": "source controls or non-event instructions"
+    },
+    {
+      "card_id": "ollama-2026-03-14-b97073",
+      "from": "interface-experience",
+      "to": "retired",
+      "reason": "source controls or non-event instructions"
+    },
+    {
+      "card_id": "elevenlabs-2026-03-16-376561",
+      "from": "apps-integrations",
+      "to": "retired",
+      "reason": "source controls or non-event instructions"
+    },
+    {
+      "card_id": "descript-2026-03-17-73c08a",
+      "from": "editor-experience",
+      "to": "uncategorized",
+      "reason": "non-capability sense or source metadata removed"
+    },
+    {
+      "card_id": "anythingllm-2026-03-18-8cb35b",
+      "from": "agent-mode",
+      "to": "uncategorized",
+      "reason": "non-capability sense or source metadata removed"
+    },
+    {
+      "card_id": "elevenlabs-2026-03-23-c4af36",
+      "from": "apps-integrations",
+      "to": "retired",
+      "reason": "source controls or non-event instructions"
+    },
+    {
+      "card_id": "gemini-cli-2026-03-24-540251",
+      "from": "agent-mode",
+      "to": "uncategorized",
+      "reason": "non-capability sense or source metadata removed"
+    },
+    {
+      "card_id": "claude-code-2026-03-26-a40ae1",
+      "from": "context-window",
+      "to": "reliability-performance",
+      "reason": "non-capability sense or source metadata removed"
+    },
+    {
+      "card_id": "claude-code-2026-03-27-dcb91e",
+      "from": "apps-integrations",
+      "to": "reliability-performance",
+      "reason": "non-capability sense or source metadata removed"
+    },
+    {
+      "card_id": "raycast-2026-03-27-bdbbd9",
+      "from": "developer-workflow",
+      "to": "interface-experience",
+      "reason": "non-capability sense or source metadata removed"
+    },
+    {
+      "card_id": "wispr-flow-2026-03-31-39cff2",
+      "from": "mobile-desktop",
+      "to": "voice",
+      "reason": "non-capability sense or source metadata removed"
+    },
+    {
+      "card_id": "wispr-flow-2026-03-31-8364f7",
+      "from": "mobile-desktop",
+      "to": "voice",
+      "reason": "non-capability sense or source metadata removed"
+    },
+    {
+      "card_id": "elevenlabs-2026-04-01-6c88fb",
+      "from": "voice",
+      "to": "collaboration",
+      "reason": "non-capability sense or source metadata removed"
+    },
+    {
+      "card_id": "elevenlabs-2026-04-01-fbeeea",
+      "from": "apps-integrations",
+      "to": "retired",
+      "reason": "source controls or non-event instructions"
+    },
+    {
+      "card_id": "gemini-cli-2026-04-01-af43a3",
+      "from": "agent-mode",
+      "to": "uncategorized",
+      "reason": "non-capability sense or source metadata removed"
+    },
+    {
+      "card_id": "anythingllm-2026-04-02-0993a8",
+      "from": "presentation-creation",
+      "to": "file-data",
+      "reason": "non-capability sense or source metadata removed"
+    },
+    {
+      "card_id": "anythingllm-2026-04-02-2c155e",
+      "from": "agent-mode",
+      "to": "uncategorized",
+      "reason": "non-capability sense or source metadata removed"
+    },
+    {
+      "card_id": "replit-2026-04-03-87c7bb",
+      "from": "agent-mode",
+      "to": "retired",
+      "reason": "source controls or non-event instructions"
+    },
+    {
+      "card_id": "elevenlabs-2026-04-07-4488da",
+      "from": "apps-integrations",
+      "to": "retired",
+      "reason": "source controls or non-event instructions"
+    },
+    {
+      "card_id": "microsoft-365-copilot-2026-04-07-27fb22",
+      "from": "file-data",
+      "to": "multimodal",
+      "reason": "non-capability sense or source metadata removed"
+    },
+    {
+      "card_id": "zai-api-2026-04-07-de3f85",
+      "from": "automation-scheduling",
+      "to": "agent-mode",
+      "reason": "non-capability sense or source metadata removed"
+    },
+    {
+      "card_id": "gemini-cli-2026-04-08-cd5af8",
+      "from": "context-window",
+      "to": "uncategorized",
+      "reason": "non-capability sense or source metadata removed"
+    },
+    {
+      "card_id": "devin-2026-04-10-fdf6ca",
+      "from": "context-window",
+      "to": "uncategorized",
+      "reason": "non-capability sense or source metadata removed"
+    },
+    {
+      "card_id": "raycast-2026-04-10-32ee69",
+      "from": "developer-workflow",
+      "to": "interface-experience",
+      "reason": "non-capability sense or source metadata removed"
+    },
+    {
+      "card_id": "replit-2026-04-10-6b4c8f",
+      "from": "agent-mode",
+      "to": "retired",
+      "reason": "source controls or non-event instructions"
+    },
+    {
+      "card_id": "elevenlabs-2026-04-13-cedbee",
+      "from": "apps-integrations",
+      "to": "retired",
+      "reason": "source controls or non-event instructions"
+    },
+    {
+      "card_id": "descript-2026-04-16-06376a",
+      "from": "editor-experience",
+      "to": "model-support",
+      "reason": "non-capability sense or source metadata removed"
+    },
+    {
+      "card_id": "opencode-2026-04-16-a1e20d",
+      "from": "memory",
+      "to": "reliability-performance",
+      "reason": "non-capability sense or source metadata removed"
+    },
+    {
+      "card_id": "replit-2026-04-17-62275b",
+      "from": "agent-mode",
+      "to": "retired",
+      "reason": "source controls or non-event instructions"
+    },
+    {
+      "card_id": "elevenlabs-2026-04-20-458ab4",
+      "from": "apps-integrations",
+      "to": "retired",
+      "reason": "source controls or non-event instructions"
+    },
+    {
+      "card_id": "open-webui-2026-04-21-867197",
+      "from": "memory",
+      "to": "uncategorized",
+      "reason": "non-capability sense or source metadata removed"
+    },
+    {
+      "card_id": "codex-cli-2026-04-24-8d2e66",
+      "from": "collaboration",
+      "to": "developer-workflow",
+      "reason": "non-capability sense or source metadata removed"
+    },
+    {
+      "card_id": "replit-2026-04-24-080f8d",
+      "from": "agent-mode",
+      "to": "retired",
+      "reason": "source controls or non-event instructions"
+    },
+    {
+      "card_id": "opencode-2026-04-26-0c2efb",
+      "from": "agent-mode",
+      "to": "reliability-performance",
+      "reason": "non-capability sense or source metadata removed"
+    },
+    {
+      "card_id": "elevenlabs-2026-04-27-11f387",
+      "from": "apps-integrations",
+      "to": "retired",
+      "reason": "source controls or non-event instructions"
+    },
+    {
+      "card_id": "elevenlabs-2026-04-27-a00b08",
+      "from": "voice",
+      "to": "model-support",
+      "reason": "non-capability sense or source metadata removed"
+    },
+    {
+      "card_id": "dify-2026-04-29-2896e3",
+      "from": "model-support",
+      "to": "uncategorized",
+      "reason": "non-capability sense or source metadata removed"
+    },
+    {
+      "card_id": "codex-cli-2026-04-30-6a19e4",
+      "from": "agent-mode",
+      "to": "uncategorized",
+      "reason": "non-capability sense or source metadata removed"
+    },
+    {
+      "card_id": "replit-2026-05-01-10564f",
+      "from": "agent-mode",
+      "to": "retired",
+      "reason": "source controls or non-event instructions"
+    },
+    {
+      "card_id": "elevenlabs-2026-05-04-4b35ba",
+      "from": "mobile-desktop",
+      "to": "voice",
+      "reason": "non-capability sense or source metadata removed"
+    },
+    {
+      "card_id": "elevenlabs-2026-05-04-5ef8f4",
+      "from": "apps-integrations",
+      "to": "retired",
+      "reason": "source controls or non-event instructions"
+    },
+    {
+      "card_id": "github-copilot-cli-2026-05-06-dad299",
+      "from": "safety-privacy",
+      "to": "uncategorized",
+      "reason": "non-capability sense or source metadata removed"
+    },
+    {
+      "card_id": "replit-2026-05-08-9d7346",
+      "from": "agent-mode",
+      "to": "retired",
+      "reason": "source controls or non-event instructions"
+    },
+    {
+      "card_id": "open-webui-2026-05-10-e56222",
+      "from": "model-support",
+      "to": "uncategorized",
+      "reason": "non-capability sense or source metadata removed"
+    },
+    {
+      "card_id": "raycast-2026-05-12-9029ff",
+      "from": "search-browsing",
+      "to": "interface-experience",
+      "reason": "non-capability sense or source metadata removed"
+    },
+    {
+      "card_id": "elevenlabs-2026-05-13-b79f91",
+      "from": "apps-integrations",
+      "to": "retired",
+      "reason": "source controls or non-event instructions"
+    },
+    {
+      "card_id": "krea-2026-05-13-a90991",
+      "from": "editor-experience",
+      "to": "collaboration",
+      "reason": "non-capability sense or source metadata removed"
+    },
+    {
+      "card_id": "replit-2026-05-15-ec2ed0",
+      "from": "agent-mode",
+      "to": "retired",
+      "reason": "source controls or non-event instructions"
+    },
+    {
+      "card_id": "elevenlabs-2026-05-18-e9b689",
+      "from": "apps-integrations",
+      "to": "retired",
+      "reason": "source controls or non-event instructions"
+    },
+    {
+      "card_id": "lovable-2026-05-18-51e449",
+      "from": "agent-mode",
+      "to": "uncategorized",
+      "reason": "non-capability sense or source metadata removed"
+    },
+    {
+      "card_id": "github-copilot-cli-2026-05-19-ca9fab",
+      "from": "context-window",
+      "to": "agent-mode",
+      "reason": "non-capability sense or source metadata removed"
+    },
+    {
+      "card_id": "gemini-cli-2026-05-22-be3e60",
+      "from": "context-window",
+      "to": "uncategorized",
+      "reason": "non-capability sense or source metadata removed"
+    },
+    {
+      "card_id": "replit-2026-05-22-934352",
+      "from": "agent-mode",
+      "to": "retired",
+      "reason": "source controls or non-event instructions"
+    },
+    {
+      "card_id": "elevenlabs-2026-05-25-8e72f7",
+      "from": "apps-integrations",
+      "to": "retired",
+      "reason": "source controls or non-event instructions"
+    },
+    {
+      "card_id": "replit-2026-05-29-35a816",
+      "from": "agent-mode",
+      "to": "retired",
+      "reason": "source controls or non-event instructions"
+    },
+    {
+      "card_id": "elevenlabs-2026-06-01-8ba236",
+      "from": "apps-integrations",
+      "to": "retired",
+      "reason": "source controls or non-event instructions"
+    },
+    {
+      "card_id": "gemini-cli-2026-06-03-75931d",
+      "from": "context-window",
+      "to": "uncategorized",
+      "reason": "non-capability sense or source metadata removed"
+    },
+    {
+      "card_id": "raycast-2026-06-03-233214",
+      "from": "developer-workflow",
+      "to": "interface-experience",
+      "reason": "non-capability sense or source metadata removed"
+    },
+    {
+      "card_id": "raycast-2026-06-03-9407e8",
+      "from": "developer-workflow",
+      "to": "interface-experience",
+      "reason": "non-capability sense or source metadata removed"
+    },
+    {
+      "card_id": "raycast-2026-06-04-bdc296",
+      "from": "apps-integrations",
+      "to": "interface-experience",
+      "reason": "non-capability sense or source metadata removed"
+    },
+    {
+      "card_id": "kimi-code-2026-06-05-c14d26",
+      "from": "editor-experience",
+      "to": "interface-experience",
+      "reason": "non-capability sense or source metadata removed"
+    },
+    {
+      "card_id": "replit-2026-06-05-1ee13d",
+      "from": "agent-mode",
+      "to": "retired",
+      "reason": "source controls or non-event instructions"
+    },
+    {
+      "card_id": "chatgpt-2026-06-08-6e32ab",
+      "from": "file-data",
+      "to": "artifact-creation",
+      "reason": "non-capability sense or source metadata removed"
+    },
+    {
+      "card_id": "elevenlabs-2026-06-08-731481",
+      "from": "apps-integrations",
+      "to": "retired",
+      "reason": "source controls or non-event instructions"
+    },
+    {
+      "card_id": "replit-2026-06-12-57db65",
+      "from": "agent-mode",
+      "to": "retired",
+      "reason": "source controls or non-event instructions"
+    },
+    {
+      "card_id": "elevenlabs-2026-06-15-0f5184",
+      "from": "apps-integrations",
+      "to": "retired",
+      "reason": "source controls or non-event instructions"
+    },
+    {
+      "card_id": "raycast-2026-06-18-7bd7ea",
+      "from": "developer-workflow",
+      "to": "apps-integrations",
+      "reason": "non-capability sense or source metadata removed"
+    },
+    {
+      "card_id": "raycast-2026-06-18-aaa5ad",
+      "from": "reliability-performance",
+      "to": "interface-experience",
+      "reason": "non-capability sense or source metadata removed"
+    },
+    {
+      "card_id": "replit-2026-06-19-c6ad42",
+      "from": "agent-mode",
+      "to": "retired",
+      "reason": "source controls or non-event instructions"
+    },
+    {
+      "card_id": "elevenlabs-2026-06-22-829ab8",
+      "from": "apps-integrations",
+      "to": "retired",
+      "reason": "source controls or non-event instructions"
+    },
+    {
+      "card_id": "elevenlabs-2026-06-29-6b2812",
+      "from": "apps-integrations",
+      "to": "retired",
+      "reason": "source controls or non-event instructions"
+    },
+    {
+      "card_id": "elevenlabs-2026-06-29-86d412",
+      "from": "mobile-desktop",
+      "to": "voice",
+      "reason": "non-capability sense or source metadata removed"
+    },
+    {
+      "card_id": "kimi-code-2026-06-29-a2d0d6",
+      "from": "agent-mode",
+      "to": "reliability-performance",
+      "reason": "non-capability sense or source metadata removed"
+    },
+    {
+      "card_id": "open-webui-2026-06-29-26101b",
+      "from": "agent-mode",
+      "to": "reliability-performance",
+      "reason": "non-capability sense or source metadata removed"
+    },
+    {
+      "card_id": "opencode-2026-06-30-50994d",
+      "from": "pricing-model",
+      "to": "apps-integrations",
+      "reason": "non-capability sense or source metadata removed"
+    },
+    {
+      "card_id": "microsoft-365-copilot-2026-07-01-4dfa78",
+      "from": "editor-experience",
+      "to": "search-browsing",
+      "reason": "non-capability sense or source metadata removed"
+    },
+    {
+      "card_id": "notion-2026-07-01-99258c",
+      "from": "agent-mode",
+      "to": "apps-integrations",
+      "reason": "non-capability sense or source metadata removed"
+    },
+    {
+      "card_id": "raycast-2026-07-03-273ff6",
+      "from": "file-data",
+      "to": "interface-experience",
+      "reason": "non-capability sense or source metadata removed"
+    },
+    {
+      "card_id": "raycast-2026-07-03-4d8924",
+      "from": "file-data",
+      "to": "interface-experience",
+      "reason": "non-capability sense or source metadata removed"
+    },
+    {
+      "card_id": "raycast-2026-07-03-662015",
+      "from": "file-data",
+      "to": "interface-experience",
+      "reason": "non-capability sense or source metadata removed"
+    },
+    {
+      "card_id": "raycast-2026-07-03-8dbcea",
+      "from": "file-data",
+      "to": "interface-experience",
+      "reason": "non-capability sense or source metadata removed"
+    },
+    {
+      "card_id": "elevenlabs-2026-07-06-8338ac",
+      "from": "apps-integrations",
+      "to": "retired",
+      "reason": "source controls or non-event instructions"
+    },
+    {
+      "card_id": "raycast-2026-07-09-1a8f73",
+      "from": "search-browsing",
+      "to": "interface-experience",
+      "reason": "non-capability sense or source metadata removed"
+    },
+    {
+      "card_id": "raycast-2026-07-09-81ccc8",
+      "from": "apps-integrations",
+      "to": "interface-experience",
+      "reason": "non-capability sense or source metadata removed"
+    },
+    {
+      "card_id": "raycast-2026-07-09-fe8486",
+      "from": "search-browsing",
+      "to": "interface-experience",
+      "reason": "non-capability sense or source metadata removed"
+    },
+    {
+      "card_id": "lovable-2026-07-10-8e7f2a",
+      "from": "editor-experience",
+      "to": "interface-experience",
+      "reason": "non-capability sense or source metadata removed"
+    },
+    {
+      "card_id": "elevenlabs-2026-07-13-e321c3",
+      "from": "apps-integrations",
+      "to": "retired",
+      "reason": "source controls or non-event instructions"
+    },
+    {
+      "card_id": "openclaw-2026-07-13-d7525c",
+      "from": "memory",
+      "to": "uncategorized",
+      "reason": "non-capability sense or source metadata removed"
+    },
+    {
+      "card_id": "kimi-code-2026-07-14-132913",
+      "from": "agent-mode",
+      "to": "uncategorized",
+      "reason": "non-capability sense or source metadata removed"
+    },
+    {
+      "card_id": "elevenlabs-2026-07-20-0ebc37",
+      "from": "mobile-desktop",
+      "to": "uncategorized",
+      "reason": "non-capability sense or source metadata removed"
+    },
+    {
+      "card_id": "elevenlabs-2026-07-20-e38b6b",
+      "from": "apps-integrations",
+      "to": "retired",
+      "reason": "source controls or non-event instructions"
+    },
+    {
+      "card_id": "v0-2026-07-21-750fe5",
+      "from": "safety-privacy",
+      "to": "interface-experience",
+      "reason": "non-capability sense or source metadata removed"
+    },
+    {
+      "card_id": "lovable-2026-07-22-523491",
+      "from": "apps-integrations",
+      "to": "editor-experience",
+      "reason": "non-capability sense or source metadata removed"
+    },
+    {
+      "card_id": "elevenlabs-2026-07-27-a9c8c4",
+      "from": "apps-integrations",
+      "to": "retired",
+      "reason": "source controls or non-event instructions"
+    },
+    {
+      "card_id": "open-webui-2026-07-27-3c3ea6",
+      "from": "memory",
+      "to": "uncategorized",
+      "reason": "non-capability sense or source metadata removed"
+    },
+    {
+      "card_id": "lovable-2026-07-28-a025be",
+      "from": "apps-integrations",
+      "to": "uncategorized",
+      "reason": "non-capability sense or source metadata removed"
+    },
+    {
+      "card_id": "codex-cli-2026-07-29-b81c2d",
+      "from": "agent-mode",
+      "to": "uncategorized",
+      "reason": "non-capability sense or source metadata removed"
+    },
+    {
+      "card_id": "replit-2026-07-31-c34fde",
+      "from": "agent-mode",
+      "to": "retired",
+      "reason": "source controls or non-event instructions"
+    },
+    {
+      "card_id": "elevenlabs-2026-08-03-1802c3",
+      "from": "voice",
+      "to": "uncategorized",
+      "reason": "non-capability sense or source metadata removed"
+    },
+    {
+      "card_id": "elevenlabs-2026-08-03-3ed992",
+      "from": "apps-integrations",
+      "to": "voice",
+      "reason": "non-capability sense or source metadata removed"
+    },
+    {
+      "card_id": "elevenlabs-2026-08-03-bafb0f",
+      "from": "apps-integrations",
+      "to": "retired",
+      "reason": "source controls or non-event instructions"
+    },
+    {
+      "card_id": "google-antigravity-2026-08-07-a5c81a",
+      "from": "apps-integrations",
+      "to": "reliability-performance",
+      "reason": "non-capability sense or source metadata removed"
+    },
+    {
+      "card_id": "replit-2026-08-07-83e531",
+      "from": "agent-mode",
+      "to": "retired",
+      "reason": "source controls or non-event instructions"
+    },
+    {
+      "card_id": "elevenlabs-2026-08-10-87c54a",
+      "from": "apps-integrations",
+      "to": "retired",
+      "reason": "source controls or non-event instructions"
+    },
+    {
+      "card_id": "elevenlabs-2026-08-10-fe22be",
+      "from": "apps-integrations",
+      "to": "uncategorized",
+      "reason": "non-capability sense or source metadata removed"
+    },
+    {
+      "card_id": "microsoft-365-copilot-2026-08-11-b87a75",
+      "from": "editor-experience",
+      "to": "search-browsing",
+      "reason": "non-capability sense or source metadata removed"
+    },
+    {
+      "card_id": "lovable-2026-08-13-4d9071",
+      "from": "apps-integrations",
+      "to": "collaboration",
+      "reason": "non-capability sense or source metadata removed"
+    },
+    {
+      "card_id": "ollama-2026-08-14-24f913",
+      "from": "uncategorized",
+      "to": "retired",
+      "reason": "source controls or non-event instructions"
+    },
+    {
+      "card_id": "elevenlabs-2026-08-17-477e44",
+      "from": "apps-integrations",
+      "to": "retired",
+      "reason": "source controls or non-event instructions"
+    },
+    {
+      "card_id": "lovable-2026-08-17-07ea95",
+      "from": "context-window",
+      "to": "enterprise-admin",
+      "reason": "non-capability sense or source metadata removed"
+    },
+    {
+      "card_id": "lovable-2026-08-17-6c5dcd",
+      "from": "context-window",
+      "to": "uncategorized",
+      "reason": "non-capability sense or source metadata removed"
+    },
+    {
+      "card_id": "codex-cli-2026-08-18-cc1513",
+      "from": "agent-mode",
+      "to": "uncategorized",
+      "reason": "non-capability sense or source metadata removed"
+    },
+    {
+      "card_id": "kimi-code-2026-08-19-bfedee",
+      "from": "apps-integrations",
+      "to": "uncategorized",
+      "reason": "non-capability sense or source metadata removed"
+    },
+    {
+      "card_id": "replit-2026-08-21-110da2",
+      "from": "agent-mode",
+      "to": "retired",
+      "reason": "source controls or non-event instructions"
+    },
+    {
+      "card_id": "elevenlabs-2026-08-24-0958e7",
+      "from": "apps-integrations",
+      "to": "retired",
+      "reason": "source controls or non-event instructions"
+    },
+    {
+      "card_id": "dify-2026-08-25-7de2d4",
+      "from": "agent-mode",
+      "to": "uncategorized",
+      "reason": "non-capability sense or source metadata removed"
+    },
+    {
+      "card_id": "dify-2026-08-25-8a8551",
+      "from": "model-support",
+      "to": "uncategorized",
+      "reason": "non-capability sense or source metadata removed"
+    },
+    {
+      "card_id": "microsoft-365-copilot-2026-08-25-503291",
+      "from": "editor-experience",
+      "to": "interface-experience",
+      "reason": "non-capability sense or source metadata removed"
+    },
+    {
+      "card_id": "raycast-2026-08-25-9d780d",
+      "from": "voice",
+      "to": "pricing-model",
+      "reason": "non-capability sense or source metadata removed"
+    },
+    {
+      "card_id": "lovable-2026-08-26-1f3e4a",
+      "from": "agent-mode",
+      "to": "apps-integrations",
+      "reason": "non-capability sense or source metadata removed"
+    },
+    {
+      "card_id": "qoder-2026-08-27-3419e7",
+      "from": "mobile-desktop",
+      "to": "agent-mode",
+      "reason": "non-capability sense or source metadata removed"
+    },
+    {
+      "card_id": "gamma-2026-08-28-e83b81",
+      "from": "mobile-desktop",
+      "to": "apps-integrations",
+      "reason": "non-capability sense or source metadata removed"
+    },
+    {
+      "card_id": "replit-2026-08-28-e0835e",
+      "from": "agent-mode",
+      "to": "retired",
+      "reason": "source controls or non-event instructions"
+    },
+    {
+      "card_id": "elevenlabs-2026-08-31-3dfe02",
+      "from": "apps-integrations",
+      "to": "retired",
+      "reason": "source controls or non-event instructions"
+    },
+    {
+      "card_id": "elevenlabs-2026-08-31-bde500",
+      "from": "mobile-desktop",
+      "to": "uncategorized",
+      "reason": "non-capability sense or source metadata removed"
+    },
+    {
+      "card_id": "openclaw-2026-09-01-b6fd44",
+      "from": "memory",
+      "to": "uncategorized",
+      "reason": "non-capability sense or source metadata removed"
+    },
+    {
+      "card_id": "raycast-2026-09-01-1f799a",
+      "from": "editor-experience",
+      "to": "interface-experience",
+      "reason": "non-capability sense or source metadata removed"
+    },
+    {
+      "card_id": "raycast-2026-09-01-2c4967",
+      "from": "editor-experience",
+      "to": "interface-experience",
+      "reason": "non-capability sense or source metadata removed"
+    },
+    {
+      "card_id": "openclaw-2026-09-03-3a68a0",
+      "from": "memory",
+      "to": "uncategorized",
+      "reason": "non-capability sense or source metadata removed"
+    },
+    {
+      "card_id": "claude-code-2026-09-04-b7c741",
+      "from": "context-window",
+      "to": "pricing-model",
+      "reason": "non-capability sense or source metadata removed"
+    },
+    {
+      "card_id": "superwhisper-2026-09-04-eca065",
+      "from": "memory",
+      "to": "reliability-performance",
+      "reason": "non-capability sense or source metadata removed"
+    },
+    {
+      "card_id": "ollama-2026-09-05-29bb65",
+      "from": "uncategorized",
+      "to": "retired",
+      "reason": "source controls or non-event instructions"
+    },
+    {
+      "card_id": "openclaw-2026-09-05-6b7c4d",
+      "from": "memory",
+      "to": "uncategorized",
+      "reason": "non-capability sense or source metadata removed"
+    },
+    {
+      "card_id": "elevenlabs-2026-09-07-459a90",
+      "from": "apps-integrations",
+      "to": "retired",
+      "reason": "source controls or non-event instructions"
+    },
+    {
+      "card_id": "raycast-2026-09-08-caebbf",
+      "from": "collaboration",
+      "to": "interface-experience",
+      "reason": "non-capability sense or source metadata removed"
+    },
+    {
+      "card_id": "raycast-2026-09-08-fe217f",
+      "from": "collaboration",
+      "to": "interface-experience",
+      "reason": "non-capability sense or source metadata removed"
+    },
+    {
+      "card_id": "lovable-2026-09-09-067944",
+      "from": "search-browsing",
+      "to": "editor-experience",
+      "reason": "non-capability sense or source metadata removed"
+    },
+    {
+      "card_id": "lovable-2026-09-09-b2a6a9",
+      "from": "context-window",
+      "to": "uncategorized",
+      "reason": "non-capability sense or source metadata removed"
+    },
+    {
+      "card_id": "dify-2026-09-10-283af5",
+      "from": "model-support",
+      "to": "uncategorized",
+      "reason": "non-capability sense or source metadata removed"
+    },
+    {
+      "card_id": "lovable-2026-09-10-827b6a",
+      "from": "context-window",
+      "to": "uncategorized",
+      "reason": "non-capability sense or source metadata removed"
+    },
+    {
+      "card_id": "windsurf-2026-09-10-a1e69c",
+      "from": "mobile-desktop",
+      "to": "uncategorized",
+      "reason": "non-capability sense or source metadata removed"
+    },
+    {
+      "card_id": "elevenlabs-2026-09-14-2020d0",
+      "from": "apps-integrations",
+      "to": "retired",
+      "reason": "source controls or non-event instructions"
+    },
+    {
+      "card_id": "raycast-2026-09-14-4e6fcb",
+      "from": "developer-workflow",
+      "to": "interface-experience",
+      "reason": "non-capability sense or source metadata removed"
+    },
+    {
+      "card_id": "google-antigravity-2026-09-15-9382b0",
+      "from": "memory",
+      "to": "reliability-performance",
+      "reason": "non-capability sense or source metadata removed"
+    },
+    {
+      "card_id": "runway-2026-09-15-ced538",
+      "from": "context-window",
+      "to": "agent-mode",
+      "reason": "non-capability sense or source metadata removed"
+    },
+    {
+      "card_id": "devin-2026-09-16-bc59b8",
+      "from": "file-data",
+      "to": "interface-experience",
+      "reason": "non-capability sense or source metadata removed"
+    },
+    {
+      "card_id": "codex-cli-2026-09-17-d60e56",
+      "from": "context-window",
+      "to": "uncategorized",
+      "reason": "non-capability sense or source metadata removed"
+    },
+    {
+      "card_id": "claude-code-2026-09-18-46460f",
+      "from": "collaboration",
+      "to": "developer-workflow",
+      "reason": "non-capability sense or source metadata removed"
+    },
+    {
+      "card_id": "claude-code-2026-09-19-0ddc26",
+      "from": "pricing-model",
+      "to": "agent-mode",
+      "reason": "non-capability sense or source metadata removed"
+    },
+    {
+      "card_id": "openclaw-2026-09-19-025c61",
+      "from": "context-window",
+      "to": "uncategorized",
+      "reason": "non-capability sense or source metadata removed"
+    },
+    {
+      "card_id": "openclaw-2026-09-19-859365",
+      "from": "memory",
+      "to": "uncategorized",
+      "reason": "non-capability sense or source metadata removed"
+    },
+    {
+      "card_id": "elevenlabs-2026-09-21-551bf1",
+      "from": "apps-integrations",
+      "to": "retired",
+      "reason": "source controls or non-event instructions"
+    },
+    {
+      "card_id": "codex-cli-2026-09-22-542e3b",
+      "from": "context-window",
+      "to": "uncategorized",
+      "reason": "non-capability sense or source metadata removed"
+    },
+    {
+      "card_id": "codex-cli-2026-09-22-87ba16",
+      "from": "agent-mode",
+      "to": "uncategorized",
+      "reason": "non-capability sense or source metadata removed"
+    },
+    {
+      "card_id": "microsoft-365-copilot-2026-09-23-d2c820",
+      "from": "editor-experience",
+      "to": "search-browsing",
+      "reason": "non-capability sense or source metadata removed"
+    },
+    {
+      "card_id": "openclaw-2026-09-23-8afa54",
+      "from": "projects-workspaces",
+      "to": "apps-integrations",
+      "reason": "non-capability sense or source metadata removed"
+    },
+    {
+      "card_id": "openclaw-2026-09-23-b49b94",
+      "from": "memory",
+      "to": "uncategorized",
+      "reason": "non-capability sense or source metadata removed"
+    },
+    {
+      "card_id": "elevenlabs-2026-09-28-41e8ae",
+      "from": "apps-integrations",
+      "to": "retired",
+      "reason": "source controls or non-event instructions"
+    },
+    {
+      "card_id": "claude-code-2026-09-29-d708e7",
+      "from": "agent-mode",
+      "to": "uncategorized",
+      "reason": "non-capability sense or source metadata removed"
+    },
+    {
+      "card_id": "elevenlabs-2026-10-05-c1ca1d",
+      "from": "apps-integrations",
+      "to": "retired",
+      "reason": "source controls or non-event instructions"
+    },
+    {
+      "card_id": "raycast-2026-10-05-3c90fc",
+      "from": "memory",
+      "to": "reliability-performance",
+      "reason": "non-capability sense or source metadata removed"
+    },
+    {
+      "card_id": "raycast-2026-10-05-53c963",
+      "from": "accessibility-localization",
+      "to": "interface-experience",
+      "reason": "non-capability sense or source metadata removed"
+    },
+    {
+      "card_id": "raycast-2026-10-05-ee1d12",
+      "from": "memory",
+      "to": "reliability-performance",
+      "reason": "non-capability sense or source metadata removed"
+    },
+    {
+      "card_id": "microsoft-365-copilot-2026-10-06-16c162",
+      "from": "apps-integrations",
+      "to": "search-browsing",
+      "reason": "non-capability sense or source metadata removed"
+    },
+    {
+      "card_id": "midjourney-2026-10-08-b6641d",
+      "from": "pricing-model",
+      "to": "interface-experience",
+      "reason": "non-capability sense or source metadata removed"
+    },
+    {
+      "card_id": "devin-2026-10-09-f0c527",
+      "from": "apps-integrations",
+      "to": "memory",
+      "reason": "non-capability sense or source metadata removed"
+    },
+    {
+      "card_id": "raycast-2026-10-09-0b6178",
+      "from": "memory",
+      "to": "reliability-performance",
+      "reason": "non-capability sense or source metadata removed"
+    },
+    {
+      "card_id": "raycast-2026-10-09-622974",
+      "from": "memory",
+      "to": "interface-experience",
+      "reason": "non-capability sense or source metadata removed"
+    },
+    {
+      "card_id": "raycast-2026-10-09-69374c",
+      "from": "accessibility-localization",
+      "to": "interface-experience",
+      "reason": "non-capability sense or source metadata removed"
+    },
+    {
+      "card_id": "raycast-2026-10-09-8eee06",
+      "from": "memory",
+      "to": "uncategorized",
+      "reason": "non-capability sense or source metadata removed"
+    },
+    {
+      "card_id": "elevenlabs-2026-10-12-51cc99",
+      "from": "apps-integrations",
+      "to": "retired",
+      "reason": "source controls or non-event instructions"
+    },
+    {
+      "card_id": "qoder-2026-10-14-7ebb56",
+      "from": "agent-mode",
+      "to": "artifact-creation",
+      "reason": "non-capability sense or source metadata removed"
+    },
+    {
+      "card_id": "qoder-2026-10-14-829ee0",
+      "from": "enterprise-admin",
+      "to": "agent-mode",
+      "reason": "non-capability sense or source metadata removed"
+    },
+    {
+      "card_id": "codex-cli-2026-10-15-dcb0b0",
+      "from": "agent-mode",
+      "to": "uncategorized",
+      "reason": "non-capability sense or source metadata removed"
+    },
+    {
+      "card_id": "openclaw-2026-10-16-f05e5f",
+      "from": "editor-experience",
+      "to": "interface-experience",
+      "reason": "non-capability sense or source metadata removed"
+    },
+    {
+      "card_id": "raycast-2026-10-16-7f481e",
+      "from": "memory",
+      "to": "interface-experience",
+      "reason": "non-capability sense or source metadata removed"
+    },
+    {
+      "card_id": "raycast-2026-10-16-838564",
+      "from": "memory",
+      "to": "interface-experience",
+      "reason": "non-capability sense or source metadata removed"
+    },
+    {
+      "card_id": "raycast-2026-10-16-8a886e",
+      "from": "memory",
+      "to": "reliability-performance",
+      "reason": "non-capability sense or source metadata removed"
+    },
+    {
+      "card_id": "raycast-2026-10-16-bbc58a",
+      "from": "memory",
+      "to": "reliability-performance",
+      "reason": "non-capability sense or source metadata removed"
+    },
+    {
+      "card_id": "v0-2026-10-16-5676a9",
+      "from": "collaboration",
+      "to": "interface-experience",
+      "reason": "non-capability sense or source metadata removed"
+    },
+    {
+      "card_id": "elevenlabs-2026-10-19-522f48",
+      "from": "voice",
+      "to": "uncategorized",
+      "reason": "non-capability sense or source metadata removed"
+    },
+    {
+      "card_id": "elevenlabs-2026-10-19-535d2e",
+      "from": "apps-integrations",
+      "to": "retired",
+      "reason": "source controls or non-event instructions"
+    },
+    {
+      "card_id": "lovable-2026-10-20-5647e6",
+      "from": "apps-integrations",
+      "to": "uncategorized",
+      "reason": "non-capability sense or source metadata removed"
+    },
+    {
+      "card_id": "synthesia-2026-10-21-e3b3b6",
+      "from": "music-generation",
+      "to": "video-generation",
+      "reason": "non-capability sense or source metadata removed"
+    },
+    {
+      "card_id": "raycast-2026-10-22-d736bb",
+      "from": "memory",
+      "to": "interface-experience",
+      "reason": "non-capability sense or source metadata removed"
+    },
+    {
+      "card_id": "raycast-2026-10-22-e70c05",
+      "from": "memory",
+      "to": "interface-experience",
+      "reason": "non-capability sense or source metadata removed"
+    },
+    {
+      "card_id": "dify-2026-10-23-290cef",
+      "from": "memory",
+      "to": "uncategorized",
+      "reason": "non-capability sense or source metadata removed"
+    },
+    {
+      "card_id": "anythingllm-2026-10-26-0b6314",
+      "from": "context-window",
+      "to": "uncategorized",
+      "reason": "non-capability sense or source metadata removed"
+    },
+    {
+      "card_id": "elevenlabs-2026-10-26-0ab50b",
+      "from": "agent-mode",
+      "to": "uncategorized",
+      "reason": "non-capability sense or source metadata removed"
+    },
+    {
+      "card_id": "elevenlabs-2026-10-26-33a390",
+      "from": "mobile-desktop",
+      "to": "agent-mode",
+      "reason": "non-capability sense or source metadata removed"
+    },
+    {
+      "card_id": "raycast-2026-10-28-0e7964",
+      "from": "memory",
+      "to": "reliability-performance",
+      "reason": "non-capability sense or source metadata removed"
+    },
+    {
+      "card_id": "raycast-2026-10-28-e1c669",
+      "from": "memory",
+      "to": "reliability-performance",
+      "reason": "non-capability sense or source metadata removed"
+    },
+    {
+      "card_id": "codex-cli-2026-10-29-ee4345",
+      "from": "pricing-model",
+      "to": "uncategorized",
+      "reason": "non-capability sense or source metadata removed"
+    },
+    {
+      "card_id": "lm-studio-2026-10-29-afa47d",
+      "from": "memory",
+      "to": "reliability-performance",
+      "reason": "non-capability sense or source metadata removed"
+    },
+    {
+      "card_id": "open-webui-2026-10-29-0ef02b",
+      "from": "memory",
+      "to": "uncategorized",
+      "reason": "non-capability sense or source metadata removed"
+    },
+    {
+      "card_id": "chatgpt-2026-10-30-496520",
+      "from": "memory",
+      "to": "account-access",
+      "reason": "non-capability sense or source metadata removed"
+    },
+    {
+      "card_id": "elevenlabs-2026-11-02-878255",
+      "from": "mobile-desktop",
+      "to": "voice",
+      "reason": "non-capability sense or source metadata removed"
+    },
+    {
+      "card_id": "openclaw-2026-11-03-814e52",
+      "from": "memory",
+      "to": "uncategorized",
+      "reason": "non-capability sense or source metadata removed"
+    },
+    {
+      "card_id": "dify-2026-11-04-dcc9ec",
+      "from": "accessibility-localization",
+      "to": "retired",
+      "reason": "source controls or non-event instructions"
+    },
+    {
+      "card_id": "microsoft-365-copilot-2026-11-04-59ae91",
+      "from": "editor-experience",
+      "to": "search-browsing",
+      "reason": "non-capability sense or source metadata removed"
+    }
+  ],
+  "requested_products": [
+    "aider",
+    "anythingllm",
+    "chatgpt",
+    "claude",
+    "claude-code",
+    "cline",
+    "codex-cli",
+    "cursor",
+    "deepseek-api",
+    "descript",
+    "devin",
+    "dify",
+    "elevenlabs",
+    "gamma",
+    "gemini",
+    "gemini-cli",
+    "github-copilot-cli",
+    "google-antigravity",
+    "granola",
+    "heygen",
+    "kimi-code",
+    "krea",
+    "lm-studio",
+    "lovable",
+    "manus",
+    "microsoft-365-copilot",
+    "midjourney",
+    "notion",
+    "ollama",
+    "open-webui",
+    "openclaw",
+    "opencode",
+    "openhands",
+    "qoder",
+    "raycast",
+    "recraft",
+    "replit",
+    "runway",
+    "suno",
+    "superwhisper",
+    "synthesia",
+    "v0",
+    "windsurf",
+    "wispr-flow",
+    "zai-api"
+  ],
+  "retained_products": [],
+  "collection_health": "healthy",
+  "reconcile_products": [],
+  "merged_releases": 6008,
+  "merged_cards": 21602,
+  "pending_theme_review": 2834,
+  "editorial_warnings": [],
+  "writer_migration_pending": 0,
+  "changed_files": 4719,
+  "completed_at": "2026-11-10T12:43:14Z"
+}

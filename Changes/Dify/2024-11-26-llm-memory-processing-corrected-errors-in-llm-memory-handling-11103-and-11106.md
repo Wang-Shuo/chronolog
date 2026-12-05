@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 398173f1cec652b663ccf42ad270812f9e2d887ac6d80fb3c10858bb69f13106
+machine_hash: f8656487bc4a6bfbf349be9819a0f8c9bcee52b8f12b868bf5aad6bd458ad027
 product: dify
 product_name: Dify
 record:
@@ -51,8 +51,8 @@ record:
   title: '**LLM Memory Processing**: Corrected errors in LLM memory handling'
   type: change
 related_changes:
-- '[[Changes/Dify/2024-08-14-enhancing-llm-memory-with-conversation-variables-and-variable-assigners-https-di|Enhancing
-  LLM Memory with Conversation Variables and Variable…]]'
+- '[[Changes/Gemini/2024-08-28-gemini-advanced-and-gemini-for-google-workspace-add-on-priority-access-introduci|Gemini
+  Advanced and Gemini for Google Workspace add-on priority access]]'
 - '[[Changes/Midjourney/2024-09-06-personalization-for-the-niji-anime-model-is-available-today|Personalization
   for Niji]]'
 - '[[Changes/Dify/2024-10-23-custom-icon-restoration-we-ve-reintroduced-the-flexibility-and-personalization-o|Custom
@@ -68,6 +68,8 @@ type: change
 # **LLM Memory Processing**: Corrected errors in LLM memory handling
 
 **Dify** · 2024-11-26 · [[Themes/memory|Memory and Personalization]] · [Official source](https://github.com/langgenius/dify/releases/tag/0.12.1) · from [[Releases/Dify/dify-2024-11-26-0-12-1-github-187471517-1dd55641|v0.12.1]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -95,7 +97,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-20 · ChatGPT · [[Changes/ChatGPT/2023-07-20-we-re-starting-to-roll-out-custom-instructions-giving-you-more-control-over-chat-37833c|Custom instructions are rolling out in beta]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-20 · ChatGPT · [[Changes/ChatGPT/2023-07-20-we-re-starting-to-roll-out-custom-instructions-giving-you-more-control-over-chat-37833c|Custom instructions are rolling out in beta]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

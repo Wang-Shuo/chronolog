@@ -5,10 +5,10 @@ description: 'Suno · 2024-07-08 · Music Generation: We’re thrilled to unveil
   look of Suno.com! In the coming weeks, we’re focusing on making it easier for you
   to…'
 diffusion:
-  first_in_tracked: '[[Changes/Descript/2019-12-18-makes-it-easier-to-work-with-music-at-the-top-of-a-composition|Drag
-    pinned tracks into negative time -]]'
+  first_in_tracked: '[[Changes/Descript/2022-06-02-replace-script-track|Replace script
+    track]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 1664
+  lag_days: 767
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: fea4726896d50cfb0c0e7eb634051d7a5e6cf6b8877e08522259f0a216de4094
+machine_hash: 271bf35ccbef5d6dbe41faee800706c1c453a5a1c32c57646164eb5b1a355da0
 product: suno
 product_name: Suno
 record:
@@ -71,6 +71,8 @@ type: change
 # Suno has a new look
 
 **Suno** · 2024-07-08 · [[Themes/music-generation|Music Generation]] · [Official source](https://suno.com/release-notes/suno-has-a-new-look) · from [[Releases/Suno/suno-2024-07-08-e-suno-has-a-new-look-1067029b|Suno has a new look]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -95,7 +97,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-12-18 · Descript · [[Changes/Descript/2019-12-18-makes-it-easier-to-work-with-music-at-the-top-of-a-composition|Drag pinned tracks into negative time -]]
+- Earliest classified record in the tracked set (unreviewed): 2022-06-02 · Descript · [[Changes/Descript/2022-06-02-replace-script-track|Replace script track]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

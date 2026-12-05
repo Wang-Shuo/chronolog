@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 2f8409e2ed9808e00df4528b3e3b10c8de9b6ca6ff8bc5676b83c435b4a34ab7
+machine_hash: 3d4969b2d34fdf28f810f3ab4606b976e6aec74d805b4d7164ced631fa1049fe
 product: raycast
 product_name: Raycast
 record:
@@ -67,6 +67,8 @@ type: change
 # 7 Voice and Audio changes in Raycast macos 0.59
 
 **Raycast** · 2026-05-13 · [[Themes/voice|Voice and Audio]] · Digest · [Official source](https://www.raycast.com/changelog/macos/0-59) · from [[Releases/Raycast/raycast-2026-05-13-macos-0-59-22d48e4c|Raycast macos 0.59]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -112,7 +114,7 @@ Source: https://www.raycast.com/changelog/macos/0-59
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

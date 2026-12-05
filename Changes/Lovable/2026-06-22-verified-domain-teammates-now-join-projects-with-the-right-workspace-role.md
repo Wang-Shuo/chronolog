@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 3f4a9844ba653451eb46f5d6b2616cb79bd308481120e4e522af88e4b7284fe8
+machine_hash: 8bba88bda31de00541430f7fe4b8d59a2fe3f66427ba4b2ec6be97231b831204
 product: lovable
 product_name: Lovable
 record:
@@ -49,8 +49,8 @@ record:
   title: Verified-domain teammates now join projects with the right workspace role
   type: change
 related_changes:
-- '[[Changes/Krea/2026-06-19-organizations-in-private-beta-for-enterprise|Organizations
-  in private beta for enterprise]]'
+- '[[Changes/Devin/2026-06-19-user-only-pr-author-enforcement|"User Only" PR Author
+  Enforcement]]'
 - '[[Changes/Replit/2026-06-19-teams-and-enterprise|Teams and Enterprise]]'
 - '[[Changes/Replit/2026-06-19-invite-external-guests-to-enterprise-workspaces|Invite
   external guests to Enterprise workspaces]]'
@@ -65,6 +65,8 @@ type: change
 # Verified-domain teammates now join projects with the right workspace role
 
 **Lovable** · 2026-06-22 · [[Themes/enterprise-admin|Enterprise and Administration]] · Launch · [Official source](https://docs.lovable.dev/changelog) · from [[Releases/Lovable/lovable-2026-06-22-2026-06-22-645b32b5|Lovable updates — 2026-06-22]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -93,7 +95,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
+- Earliest classified record in the tracked set (unreviewed): 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

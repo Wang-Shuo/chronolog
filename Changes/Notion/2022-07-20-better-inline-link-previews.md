@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 6c9a4e96e6c30e9c153d3512f2f1e46b230f321a15f51d50bde7461e9087882a
+machine_hash: 839f6dfb245859111d8b2fa71ba4dabcb4499dfaab105c1b5a7e65ef722b9914
 product: notion
 product_name: Notion
 record:
@@ -53,11 +53,11 @@ record:
   title: Better inline link previews
   type: change
 related_changes:
+- '[[Changes/Raycast/2022-02-09-2-apps-and-integrations-changes-in-raycast-macos-v1-1-28-0|2
+  Apps and Integrations changes in Raycast macos-v1 1.28.0]]'
 - '[[Changes/Raycast/2022-02-23-2-apps-and-integrations-changes-in-raycast-macos-v1-1-29-0|2
   Apps and Integrations changes in Raycast macos-v1 1.29.0]]'
 - '[[Changes/Raycast/2022-03-24-rich-extension-metadata|Rich Extension Metadata]]'
-- '[[Changes/Raycast/2022-03-24-root-search-running-app-activity-indicator-now-respects-dock-s-show-indicator-fo|Root
-  Search: Running app activity indicator now respects Dock’s…]]'
 source_release: '[[Releases/Notion/notion-2022-07-20-https-www-notion-com-releases-2022-07-20-b7426814|notion-2022-07-20-https-www-notion-com-releases-2022-07-20-b7426814]]'
 source_type: notion_changelog
 theme: apps-integrations
@@ -69,6 +69,8 @@ type: change
 # Better inline link previews
 
 **Notion** · 2022-07-20 · [[Themes/apps-integrations|Apps and Integrations]] · [Official source](https://www.notion.com/releases/2022-07-20) · from [[Releases/Notion/notion-2022-07-20-https-www-notion-com-releases-2022-07-20-b7426814|Faster mobile apps, database side peek & more]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -89,14 +91,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Apps and Integrations
 
-- Earlier: 2022-03-24 · Raycast · [[Changes/Raycast/2022-03-24-root-search-running-app-activity-indicator-now-respects-dock-s-show-indicator-fo|Root Search: Running app activity indicator now respects Dock’s…]]
+- Earlier: 2022-03-24 · Raycast · [[Changes/Raycast/2022-03-24-rich-extension-metadata|Rich Extension Metadata]]
 - Later: 2022-08-18 · Raycast · [[Changes/Raycast/2022-08-18-extensions-updater-parallelize-updates-and-provide-more-information-on-toast-whe|Extensions Updater: Parallelize updates and provide more information on toast…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

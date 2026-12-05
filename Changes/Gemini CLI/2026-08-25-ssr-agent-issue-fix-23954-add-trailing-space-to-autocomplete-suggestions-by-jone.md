@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: change
-machine_hash: 93a7901ec9b7e7c5af200dee4b3d2e6e5ad399c791213891df037b9186bef9e4
+machine_hash: 25678f2b54a0bf50d649038869850cf7dbb1682048ddddec9b8111077f31222b
 product: gemini-cli
 product_name: Gemini CLI
 record:
@@ -54,7 +54,8 @@ record:
   title: '[SSR Agent] Issue Fix (23954): Add trailing space to autocomplete suggestions'
   type: change
 related_changes:
-- '[[Changes/Windsurf/2026-08-21-devin-cloud|Devin Cloud]]'
+- '[[Changes/Wispr Flow/2026-08-21-shortcuts-controls-desktop|Shortcuts & Controls
+  (Desktop)]]'
 - '[[Changes/Google Antigravity/2026-08-24-4-interface-experience-changes-in-hub-v2-10-0-embedded-terminals-git|4
   Interface Experience changes in HUB v2.10.0 — Embedded Terminals, Git…]]'
 - '[[Changes/Dify/2026-08-25-9-interface-experience-changes-in-1-17-0|9 Interface
@@ -70,6 +71,8 @@ type: change
 # [SSR Agent] Issue Fix (23954): Add trailing space to autocomplete suggestions
 
 **Gemini CLI** · 2026-08-25 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://github.com/google-gemini/gemini-cli/releases/tag/v0.57.0) · from [[Releases/Gemini CLI/gemini-cli-2026-08-25-v0-57-0-github-376624905-82c95bfa|Release v0.57.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -99,7 +102,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

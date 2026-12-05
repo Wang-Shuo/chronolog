@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: be489af6a4e16d6bc6fae74d4c203495a56daf2ae6c15b9d96b6ece47e7c7cab
+machine_hash: ae88bc64e86d58e98352171d654a1396902ccfda2425b9935c595bf5ec066931
 product: descript
 product_name: Descript
 record:
@@ -61,6 +61,8 @@ type: change
 # **Drag & drop support** - Simply drag images directly into the avatar creation…
 
 **Descript** · 2025-08-14 · [[Themes/reliability-performance|Reliability and Performance]] · [Official source](https://feedback.descript.com/changelog/release-roundupaugust-14th-2025) · from [[Releases/Descript/descript-2025-08-14-689cc1a7b085b5834e3bf896-ac84359e|Release roundup—August 14th, 2025]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -90,7 +92,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

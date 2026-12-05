@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: c4ffaddb70277a85deb0ed7c1ef30c7a28cf67ba633c5422fd610a8a5f4c8824
+machine_hash: 70e1f582026a5a1551e8d473ba763408a6fe79f14989b0fa22fca70d4c8064a2
 product: lm-studio
 product_name: LM Studio
 record:
@@ -44,12 +44,12 @@ record:
   title: 2 Model Support changes in LM Studio 0.4.5
   type: change
 related_changes:
+- '[[Changes/Microsoft 365 Copilot/2026-02-24-declarative-agents-upgraded-to-gpt-5-1-microsoft-365-copilot-extensibility|Declarative
+  agents upgraded to GPT-5.1 (Microsoft 365 Copilot extensibility)]]'
 - '[[Changes/Ollama/2026-02-24-2-model-support-changes-in-v0-17-1|2 Model Support
   changes in v0.17.1]]'
 - '[[Changes/Codex CLI/2026-02-25-6-model-support-changes-in-rust-v0-105-0|6 Model
   Support changes in rust-v0.105.0]]'
-- '[[Changes/Gemini CLI/2026-02-25-8-model-support-changes-in-v0-30-0|8 Model Support
-  changes in v0.30.0]]'
 source_release: '[[Releases/LM Studio/lm-studio-2026-02-25-0-4-5-2fd9bc23|lm-studio-2026-02-25-0-4-5-2fd9bc23]]'
 source_type: lmstudio_changelog
 theme: model-support
@@ -61,6 +61,8 @@ type: change
 # 2 Model Support changes in LM Studio 0.4.5
 
 **LM Studio** · 2026-02-25 · [[Themes/model-support|Model Support]] · Digest · [Official source](https://lmstudio.ai/changelog/lmstudio/lmstudio-v0.4.5) · from [[Releases/LM Studio/lm-studio-2026-02-25-0-4-5-2fd9bc23|LM Studio 0.4.5]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -82,14 +84,14 @@ Source: https://lmstudio.ai/changelog/lmstudio/lmstudio-v0.4.5
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Model Support
 
-- Earlier: 2026-02-25 · Gemini CLI · [[Changes/Gemini CLI/2026-02-25-8-model-support-changes-in-v0-30-0|8 Model Support changes in v0.30.0]]
+- Earlier: 2026-02-25 · Codex CLI · [[Changes/Codex CLI/2026-02-25-6-model-support-changes-in-rust-v0-105-0|6 Model Support changes in rust-v0.105.0]]
 - Later: 2026-02-25 · Windsurf · [[Changes/Windsurf/2026-02-25-new-model-picker|New Model Picker]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

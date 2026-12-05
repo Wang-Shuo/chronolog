@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 4aeffbc6dcf30f9d7bbef0e3ea835cceca2c8b367d939a56039f858efe945e9c
+machine_hash: fd6817bea4814ee5a29f5b9a73284dadc91d297c3b4a836f21a6751c0bc54f2e
 product: runway
 product_name: Runway
 record:
@@ -60,6 +60,8 @@ type: change
 # Runway Adobe Plugins
 
 **Runway** · 2026-09-08 · [[Themes/editor-experience|Editor Experience]] · Launch · [Official source](https://runway.com/changelog) · from [[Releases/Runway/runway-2026-09-08-2026-09-08-runway-adobe-plugins-89f7e532|Runway Adobe Plugins]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -82,7 +84,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

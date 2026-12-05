@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 73188fd63819b6aea324af264ed429ed4bd7a0e0352e5c859b2e1f24ef8a4675
+machine_hash: d3570437ec0b135d8226e7f296cd9848c38b2eceb3302f5a0d7cd08a36820f8c
 product: windsurf
 product_name: Windsurf
 record:
@@ -100,6 +100,8 @@ type: change
 # Devin Local
 
 **Windsurf** · 2026-07-29 · [[Themes/memory|Memory and Personalization]] · Launch · [Official source](https://docs.devin.ai/desktop/changelog#v3-6-22) · from [[Releases/Windsurf/windsurf-2026-07-29-v3-6-22-af7c57e7|v3.6.22]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -125,7 +127,7 @@ type: change
 <!-- chronolog:begin region="context" -->
 ## Also in this release
 
-- [[Changes/Windsurf/2026-07-29-devin-desktop|Devin Desktop]] · Mobile and Desktop
+- [[Changes/Windsurf/2026-07-29-devin-desktop|Devin Desktop]] · Apps and Integrations
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
@@ -138,7 +140,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-20 · ChatGPT · [[Changes/ChatGPT/2023-07-20-we-re-starting-to-roll-out-custom-instructions-giving-you-more-control-over-chat-37833c|Custom instructions are rolling out in beta]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-20 · ChatGPT · [[Changes/ChatGPT/2023-07-20-we-re-starting-to-roll-out-custom-instructions-giving-you-more-control-over-chat-37833c|Custom instructions are rolling out in beta]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

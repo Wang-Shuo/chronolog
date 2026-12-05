@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 934fabe4113cb1ec0fa2d3c67ea81463704703fdf7e082c38a285e2468fd6c45
+machine_hash: 1af3bb7c1db58a9db1efe38e624ae231fa9c6bd0f22ae1d1aefda76b0015413c
 product: opencode
 product_name: OpenCode
 record:
@@ -58,6 +58,8 @@ type: change
 # Add error message to prompt users to reauthenticate with Copilot
 
 **OpenCode** · 2026-01-15 · [[Themes/editor-experience|Editor Experience]] · Launch · [Official source](https://opencode.ai/changelog/v1.1.21) · from [[Releases/OpenCode/opencode-2026-01-15-v1-1-21-98d35bad|v1.1.21]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -85,7 +87,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

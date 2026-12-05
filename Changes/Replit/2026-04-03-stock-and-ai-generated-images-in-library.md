@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: launch
-machine_hash: 5d6b067390655620344ff445e8fd53782a2feff8cbd4ba2589451b1dd38835fb
+machine_hash: 73190707d1ce589637932cf823d1ec34f1144da272b3a16922ddfc95322b7e97
 product: replit
 product_name: Replit
 record:
@@ -67,6 +67,8 @@ type: change
 # Stock and AI-generated images in Library
 
 **Replit** · 2026-04-03 · [[Themes/image-generation|Image Generation]] · Launch · [Official source](https://docs.replit.com/updates/2026/04/03/changelog) · from [[Releases/Replit/replit-2026-04-03-2026-04-03-7b5eb8b0|Replit updates — 2026-04-03]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -76,9 +78,7 @@ type: change
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="context" -->
-## Also in this release
 
-- [[Changes/Replit/2026-04-03-agent|Agent]] · Agent Mode
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
@@ -91,7 +91,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-06-26 · Descript · [[Changes/Descript/2023-06-26-text-to-image-generation|Text-to-image generation]]
+- Earliest classified record in the tracked set (unreviewed): 2023-06-26 · Descript · [[Changes/Descript/2023-06-26-text-to-image-generation|Text-to-image generation]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

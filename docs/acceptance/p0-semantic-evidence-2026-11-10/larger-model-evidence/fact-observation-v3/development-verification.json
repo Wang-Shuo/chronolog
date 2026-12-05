@@ -1,0 +1,37 @@
+{
+  "passed": true,
+  "inputs": 90,
+  "same_frozen_models_policy_and_method_as_validation": true,
+  "all_source_evidence_exact": true,
+  "valid_final_receipts_for_both_stages": true,
+  "production_packaging_and_replay_passed": true,
+  "editorial_reviews_supplied": 0,
+  "original_labels_unchanged": true,
+  "extraction": {
+    "version": 1,
+    "complete": true,
+    "requested": 90,
+    "valid_observations": 90,
+    "stop": null,
+    "manifest_sha256": "c44fea0bb6b072d5412ac1ce77a1f7e7e4bcc5e53daacda5ac962ae7bda1495e",
+    "observations_sha256": "05471475f963ab9177068be73fd7922644bf48f47aef5b7c1589a99d321196d9",
+    "peak_gpu_gib": 5.078174406662583,
+    "supervisor": {
+      "exit_code": 0,
+      "watchdog_stop": null,
+      "elapsed_s": 169.884
+    }
+  },
+  "classification": {
+    "supervisor": {
+      "exit_code": 0,
+      "watchdog_stop": null,
+      "elapsed_s": 605.846
+    },
+    "peak_gpu_gib": 0.5408636424690485
+  },
+  "protocol_sha256": "be371ea22521af4605e48a6ac5323735eb07ca06b1ebc61e15260d6e7da91390",
+  "extension_protocol_sha256": "a02776cf0870f3c4df2f37e09a9670ca638f198f173f616d8dfacb03bac6cee4",
+  "new_independent_samples_selected": false,
+  "candidate_installed": false
+}

@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: launch
-machine_hash: 06b25216d84d64ea7b783784287493f0ea33f8d1455d3dea9b59cca0b467cc33
+machine_hash: 5a6fbadce71e142ebc079838b0e300fbdae02163b8e445b48b28135077fb18b5
 product: replit
 product_name: Replit
 record:
@@ -65,6 +65,8 @@ type: change
 # New animated icons for Agent modes
 
 **Replit** · 2026-05-08 · [[Themes/agent-mode|Agent Mode]] · Launch · [Official source](https://docs.replit.com/updates/2026/05/08/changelog) · from [[Releases/Replit/replit-2026-05-08-2026-05-08-5ea341bc|Replit updates — 2026-05-08]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -78,7 +80,6 @@ type: change
 
 - [[Changes/Replit/2026-05-08-private-publishing-for-everyone|Private publishing for everyone]] · Account and Access
 - [[Changes/Replit/2026-05-08-external-access-tokens-for-private-deployments|External access tokens for Private Deployments]] · Context Window
-- [[Changes/Replit/2026-05-08-agent|Agent]] · Agent Mode
 - [[Changes/Replit/2026-05-08-agent-accepts-svg-uploads|Agent accepts SVG uploads]] · Agent Mode
 - [[Changes/Replit/2026-05-08-workspace-security-center-2-0|Workspace Security Center 2.0]] · Safety and Privacy
 - [[Changes/Replit/2026-05-08-speaker-notes-and-presenter-view-in-slide-decks|Speaker notes and Presenter view in Slide Decks]] · Apps and Integrations
@@ -94,7 +95,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

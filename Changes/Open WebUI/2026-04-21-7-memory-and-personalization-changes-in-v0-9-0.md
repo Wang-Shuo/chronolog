@@ -1,30 +1,20 @@
 ---
 card_id: open-webui-2026-04-21-867197
 date: '2026-04-21'
-description: 'Open WebUI · 2026-04-21 · Memory and Personalization: 7 changes in v0.9.0
-  — ⚡ **Drawer performance and memory optimization.** Drawer interactions now stay…'
-diffusion:
-  first_in_tracked: '[[Changes/ChatGPT/2023-07-20-we-re-starting-to-roll-out-custom-instructions-giving-you-more-control-over-chat-37833c|Custom
-    instructions are rolling out in beta]]'
-  inference: No adoption, equivalence, or causation claim.
-  lag_days: 1006
-  relation: same-theme-chronology
-  role: later-observed
-  scope: tracked-products-only
-  theme: memory
-  tracked_products_count: 45
+description: 'Open WebUI · 2026-04-21 · Other changes: 7 changes in v0.9.0 — ⚡ **Drawer
+  performance and memory optimization.** Drawer interactions now stay smoother over…'
 evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: dfaf7b01d30f3af24395a73e4d9eadb98f3a1a0d477c6fa6ce693ef5e4c87c3c
+machine_hash: 095077bb430a84a5ca205e17533d1815e5cf91024840eb316058b3ec75404370
 product: open-webui
 product_name: Open WebUI
 record:
   card_id: open-webui-2026-04-21-867197
   comparison: ''
   date: '2026-04-21'
-  description: 'Open WebUI — v0.9.0: 7 Memory and Personalization changes'
+  description: 'Open WebUI — v0.9.0: 7 other changes'
   evidence:
   - quote: ⚡ **Drawer performance and memory optimization.** Drawer interactions now
       stay smoother over long sessions by removing stale keyboard listeners on teardown,
@@ -65,26 +55,22 @@ record:
   slug: 7-memory-and-personalization-changes-in-v0-9-0
   source_release: open-webui-2026-04-21-v0-9-0-github-311589683-2ff57b5a
   source_type: github_releases
-  theme: memory
-  title: 7 Memory and Personalization changes in v0.9.0
+  theme: uncategorized
+  theme_resolution: semantic-boundary-review-v1
+  theme_review_reason: semantic boundary requires source-context review
+  title: 7 other changes in v0.9.0
   type: change
-related_changes:
-- '[[Changes/OpenCode/2026-04-16-core-the-bash-tool-uses-less-memory-on-large-command-output|Core
-  The bash tool uses less memory on large command output]]'
-- '[[Changes/Codex CLI/2026-04-20-4-memory-and-personalization-changes-in-rust-v0-122-0|4
-  Memory and Personalization changes in rust-v0.122.0]]'
-- '[[Changes/ElevenLabs/2026-04-20-elevenagents-d2ebb2|ElevenAgents]]'
 source_release: '[[Releases/Open WebUI/open-webui-2026-04-21-v0-9-0-github-311589683-2ff57b5a|open-webui-2026-04-21-v0-9-0-github-311589683-2ff57b5a]]'
 source_type: github_releases
-theme: memory
-title: 7 Memory and Personalization changes in v0.9.0
+theme: uncategorized
+title: 7 other changes in v0.9.0
 type: change
 ---
 
 <!-- chronolog:begin region="header" -->
-# 7 Memory and Personalization changes in v0.9.0
+# 7 other changes in v0.9.0
 
-**Open WebUI** · 2026-04-21 · [[Themes/memory|Memory and Personalization]] · Digest · [Official source](https://github.com/open-webui/open-webui/releases/tag/v0.9.0) · from [[Releases/Open WebUI/open-webui-2026-04-21-v0-9-0-github-311589683-2ff57b5a|v0.9.0]]
+**Open WebUI** · 2026-04-21 · Other changes · Digest · [Official source](https://github.com/open-webui/open-webui/releases/tag/v0.9.0) · from [[Releases/Open WebUI/open-webui-2026-04-21-v0-9-0-github-311589683-2ff57b5a|v0.9.0]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -131,16 +117,11 @@ Source: https://github.com/open-webui/open-webui/releases/tag/v0.9.0
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Memory and Personalization
 
-- Earlier: 2026-04-20 · ElevenLabs · [[Changes/ElevenLabs/2026-04-20-elevenagents-d2ebb2|ElevenAgents]]
-- Later: 2026-04-22 · ChatGPT · [[Changes/ChatGPT/2026-04-22-sometimes-you-just-want-the-right-answer-as-quickly-as-possible-we-re-rolling-ou|Fast answers in ChatGPT]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
-## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-20 · ChatGPT · [[Changes/ChatGPT/2023-07-20-we-re-starting-to-roll-out-custom-instructions-giving-you-more-control-over-chat-37833c|Custom instructions are rolling out in beta]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

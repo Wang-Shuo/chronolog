@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 22ce542bd82f05ed2e564acf88a6e824cc4f5e1baadd833931f8ab353973ce8b
+machine_hash: 49f52068d64dc9222bb87e28dab0c97ec08fb3e79260055d3a8d949fdc5e3237
 product: open-webui
 product_name: Open WebUI
 record:
@@ -51,11 +51,11 @@ record:
   title: 3 Model Support changes in v0.8.10
   type: change
 related_changes:
+- '[[Changes/Codex CLI/2026-03-08-13617-update-models-json-aibrahim-oai|♯13617 Update
+  models.json @aibrahim-oai]]'
 - '[[Changes/Open WebUI/2026-03-08-9-model-support-changes-in-v0-8-9|9 Model Support
   changes in v0.8.9]]'
 - '[[Changes/ElevenLabs/2026-03-09-elevenagents|ElevenAgents]]'
-- '[[Changes/Google Antigravity/2026-03-09-added-support-for-reading-rules-from-agents-md-in-addition-to-gemini-md|Added
-  support for reading rules from AGENTS.md in addition to GEMINI.md]]'
 source_release: '[[Releases/Open WebUI/open-webui-2026-03-09-v0-8-10-github-294485945-5852a771|open-webui-2026-03-09-v0-8-10-github-294485945-5852a771]]'
 source_type: github_releases
 theme: model-support
@@ -67,6 +67,8 @@ type: change
 # 3 Model Support changes in v0.8.10
 
 **Open WebUI** · 2026-03-09 · [[Themes/model-support|Model Support]] · Digest · [Official source](https://github.com/open-webui/open-webui/releases/tag/v0.8.10) · from [[Releases/Open WebUI/open-webui-2026-03-09-v0-8-10-github-294485945-5852a771|v0.8.10]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -96,14 +98,14 @@ Source: https://github.com/open-webui/open-webui/releases/tag/v0.8.10
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Model Support
 
-- Earlier: 2026-03-09 · Google Antigravity · [[Changes/Google Antigravity/2026-03-09-added-support-for-reading-rules-from-agents-md-in-addition-to-gemini-md|Added support for reading rules from AGENTS.md in addition to GEMINI.md]]
+- Earlier: 2026-03-09 · ElevenLabs · [[Changes/ElevenLabs/2026-03-09-elevenagents|ElevenAgents]]
 - Later: 2026-03-09 · OpenCode · [[Changes/OpenCode/2026-03-09-disable-fallback-to-free-nano-for-small-model-requests|Disable fallback to free nano for small model requests]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

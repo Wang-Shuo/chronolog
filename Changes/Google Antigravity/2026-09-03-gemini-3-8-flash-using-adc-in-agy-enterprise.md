@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: b0bf32ed8ad83c29fd6659a24e5f0dde8270e1691ebbea9159cb8b52e6b16ef0
+machine_hash: ac5a21076d28c35b88eb38f168ef10141bf081c4db5523c3980350d3e6ac5813
 product: google-antigravity
 product_name: Google Antigravity
 record:
@@ -42,6 +42,12 @@ record:
   theme: model-support
   theme_matches: []
   theme_resolution: manual-semantic-rule-v2
+  theme_review:
+    rationale: The archived excerpt supports this product/theme scope.
+    reviewed_on: '2026-11-10'
+    reviewer: Codex · archived-evidence semantic review
+    source_sha256: 2b034efe5fa78e90a61b950d062a175d8fb734b18f448b164000ad4bf80b7697
+    theme: model-support
   title: Gemini 3.8 Flash using ADC in AGY Enterprise
   type: change
 related_changes:
@@ -62,6 +68,8 @@ type: change
 # Gemini 3.8 Flash using ADC in AGY Enterprise
 
 **Google Antigravity** · 2026-09-03 · [[Themes/model-support|Model Support]] · Launch · [Official source](https://antigravity.google/releases?tab=hub&version=2.12.2) · from [[Releases/Google Antigravity/google-antigravity-2026-09-03-rel-hub-2-12-2-0d1f552f|HUB v2.12.2 — Gemini 3.8 Flash using ADC in AGY Enterprise]]
+
+Theme classification reviewed: 2026-11-10 · Codex · archived-evidence semantic review. This is not a capability launch-date review.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,7 +94,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

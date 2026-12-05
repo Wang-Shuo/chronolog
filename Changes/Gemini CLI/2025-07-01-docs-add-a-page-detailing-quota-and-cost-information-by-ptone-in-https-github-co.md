@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: policy
-machine_hash: 12239ccc20fac7b03b2df1ae2767931305fe104588e1c45f209758c32fb06ce6
+machine_hash: 8105e4b98ccfc8447a4d00f26faca36baefe9da13370f4f51a00e3412a8bb084
 product: gemini-cli
 product_name: Gemini CLI
 record:
@@ -59,6 +59,8 @@ type: change
 # Docs: Add a page detailing quota and cost information
 
 **Gemini CLI** · 2025-07-01 · [[Themes/pricing-model|Pricing Model]] · Policy · [Official source](https://github.com/google-gemini/gemini-cli/releases/tag/v0.1.8) · from [[Releases/Gemini CLI/gemini-cli-2025-07-01-v0-1-8-github-229252035-f46324ec|v0.1.8]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -78,8 +80,8 @@ type: change
 - [[Changes/Gemini CLI/2025-07-01-esc-to-exit-privacy-screen-in-error-state-by-scidomino-in-https-github-com-googl|Esc to exit privacy screen in error state]] · Safety and Privacy
 - [[Changes/Gemini CLI/2025-07-01-feat-add-audio-and-video-support-to-read-file-by-santhoshkumarcodes-in-https-git|feat: add audio and video support to read_file]] · Voice and Audio
 - [[Changes/Gemini CLI/2025-07-01-6-developer-workflow-changes-in-v0-1-8|6 Developer Workflow changes in v0.1.8]] · Developer Workflow
-- [[Changes/Gemini CLI/2025-07-01-5-model-support-changes-in-v0-1-8|5 Model Support changes in v0.1.8]] · Model Support
 - [[Changes/Gemini CLI/2025-07-01-29-other-changes-in-v0-1-8|29 other changes in v0.1.8]] · Other changes
+- [[Changes/Gemini CLI/2025-07-01-5-model-support-changes-in-v0-1-8|5 other changes in v0.1.8]] · Other changes
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
@@ -92,7 +94,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

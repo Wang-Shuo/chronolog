@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: eff6c7b63e535d5f74e5a39eeac36a9a940a990f250fe480b1d549ffc2372877
+machine_hash: a38512e52249da2e07327343c31a8fc3b8780f5338c3b367979c626cee288ffa
 product: descript
 product_name: Descript
 record:
@@ -45,9 +45,10 @@ record:
   title: '**Add branding to video pages** - Showcase your logo and Drive name on published…'
   type: change
 related_changes:
-- '[[Changes/ElevenLabs/2025-06-30-elevencreative-studio|ElevenCreative Studio]]'
 - '[[Changes/Gemini CLI/2025-07-11-feature-commands-refactor-slash-command-vision-for-the-future-by-abhipatel12-in|feature(commands)
   - Refactor Slash Command + Vision For the Future]]'
+- '[[Changes/Descript/2025-07-15-new-in-labs-upload-from-mobile|New in Labs—Upload
+  from Mobile]]'
 - '[[Changes/Cline/2025-07-16-add-vision-capability-to-moonshot-v1-by-saoudrizwan-in-https-github-com-cline-cl|Add
   vision capability to moonshot v1]]'
 source_release: '[[Releases/Descript/descript-2025-07-17-68791ed11d4d86d77022ab4c-f89d5f43|descript-2025-07-17-68791ed11d4d86d77022ab4c-f89d5f43]]'
@@ -61,6 +62,8 @@ type: change
 # **Add branding to video pages** - Showcase your logo and Drive name on published…
 
 **Descript** · 2025-07-17 · [[Themes/multimodal|Multimodal Input]] · [Official source](https://feedback.descript.com/changelog/announcingbrand-studio-and-layout-remixing) · from [[Releases/Descript/descript-2025-07-17-68791ed11d4d86d77022ab4c-f89d5f43| Announcing—Brand studio, and layout remixing]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -91,7 +94,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

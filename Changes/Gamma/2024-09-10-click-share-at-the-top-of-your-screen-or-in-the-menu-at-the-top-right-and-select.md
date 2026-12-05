@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 25a3329229adb0e47e88b8563e482724971d81b782a6aefc19ed655f98ace1b5
+machine_hash: 4dd31557c76ad97b4899605fcc0ab84b51d786e3f901820b8a9b0ce4ae5d6a3a
 product: gamma
 product_name: Gamma
 record:
@@ -61,6 +61,8 @@ type: change
 # Click *Share* at the top of your screen or in the *...* menu at the top right…
 
 **Gamma** · 2024-09-10 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://ideas.gamma.app/changelog/export-all-cards-as-pngs) · from [[Releases/Gamma/gamma-2024-09-10-66df49fa1244181269884530-39be8dbb|Export all cards as PNGs]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -85,7 +87,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

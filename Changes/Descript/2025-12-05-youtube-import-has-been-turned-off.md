@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: d5e04371cf32def289d03fad2eb79e00bd2e40cbed289d9790d56b914b5581f7
+machine_hash: 700975d1cf34b0349c3e3c967088ab96a0d5e7de9b9fdfe78941b6776c510bc4
 product: descript
 product_name: Descript
 record:
@@ -60,6 +60,8 @@ type: change
 # YouTube import has been turned off
 
 **Descript** · 2025-12-05 · [[Themes/context-window|Context Window]] · Launch · [Official source](https://feedback.descript.com/changelog/an-update-on-import-from-youtube) · from [[Releases/Descript/descript-2025-12-05-69331aba86f55b6349635440-5ac0356f|An update on import from YouTube]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -82,7 +84,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -1,23 +1,22 @@
 ---
 card_id: lovable-2026-10-09-b193fb
 date: '2026-10-09'
-description: 'Lovable · 2026-10-09 · Enterprise and Administration: On Enterprise
-  plans, the [credit…'
+description: 'Lovable · 2026-10-09 · Pricing Model: On Enterprise plans, the [credit…'
 diffusion:
-  first_in_tracked: '[[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export
-    members as CSV (for Enterprise Plans) Quickly download a list of the people…]]'
+  first_in_tracked: '[[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer
+    Invoices]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 2460
+  lag_days: 3012
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
-  theme: enterprise-admin
+  theme: pricing-model
   tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 704fe75ef1e4592051762c861105c0eaf3470805ce6164fa207cc1f5efba918c
+machine_hash: cb8f38e93f222bc5da1187dcab4bef96c5b3f9ed4a723bb6f9a5e5d15f290f97
 product: lovable
 product_name: Lovable
 record:
@@ -47,17 +46,20 @@ record:
   slug: enterprise-credit-balances-now-appear-as-numbers
   source_release: lovable-2026-10-09-2026-10-09-58884c93
   source_type: lovable_changelog
-  theme: enterprise-admin
+  theme: pricing-model
+  theme_resolution: semantic-boundary-review-v1
   title: Enterprise credit balances now appear as numbers
   type: change
 related_changes:
-- '[[Changes/Devin/2026-10-09-only-allow-connecting-admin-configured-mcps|Only allow
-  connecting admin-configured MCPs]]'
-- '[[Changes/Devin/2026-10-09-attachment-links-in-prs|Attachment links in PRs]]'
-- '[[Changes/Devin/2026-10-09-devin-wiki-in-thai|Devin Wiki in Thai]]'
+- '[[Changes/OpenClaw/2026-10-08-claude-haiku-5-5-you-can-select-haiku-5-5-through-the-anthropic-api-and-claude-c|Claude
+  Haiku 5.5. You can select Haiku 5.5 through the Anthropic API and Claude CLI]]'
+- '[[Changes/Claude Code/2026-10-09-updated-cost-the-status-line-max-budget-usd-and-the-sdk-s-cost-figures-to-price|Updated
+  /cost, the status line, --max-budget-usd and the SDK''s cost figures…]]'
+- '[[Changes/Lovable/2026-10-09-get-a-warning-before-your-credits-run-out|Get a warning
+  before your credits run out]]'
 source_release: '[[Releases/Lovable/lovable-2026-10-09-2026-10-09-58884c93|lovable-2026-10-09-2026-10-09-58884c93]]'
 source_type: lovable_changelog
-theme: enterprise-admin
+theme: pricing-model
 title: Enterprise credit balances now appear as numbers
 type: change
 ---
@@ -65,7 +67,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # Enterprise credit balances now appear as numbers
 
-**Lovable** · 2026-10-09 · [[Themes/enterprise-admin|Enterprise and Administration]] · Launch · [Official source](https://docs.lovable.dev/changelog) · from [[Releases/Lovable/lovable-2026-10-09-2026-10-09-58884c93|Lovable updates — 2026-10-09]]
+**Lovable** · 2026-10-09 · [[Themes/pricing-model|Pricing Model]] · Launch · [Official source](https://docs.lovable.dev/changelog) · from [[Releases/Lovable/lovable-2026-10-09-2026-10-09-58884c93|Lovable updates — 2026-10-09]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -83,16 +87,16 @@ type: change
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Enterprise and Administration
+## Nearby in Pricing Model
 
-- Earlier: 2026-10-09 · Devin · [[Changes/Devin/2026-10-09-devin-wiki-in-thai|Devin Wiki in Thai]]
-- Later: 2026-10-09 · Runway · [[Changes/Runway/2026-10-09-workspace-admins-can-now-set-a-credit-cap-on-any-project-giving-each-team-or-cli|Project Credit Caps]]
+- Earlier: 2026-10-09 · Claude Code · [[Changes/Claude Code/2026-10-09-updated-cost-the-status-line-max-budget-usd-and-the-sdk-s-cost-figures-to-price|Updated /cost, the status line, --max-budget-usd and the SDK's cost figures…]]
+- Later: 2026-10-09 · Raycast · [[Changes/Raycast/2026-10-09-ai-made-ai-requests-smaller-so-local-models-reply-to-a-simple-message-much-faste|AI : Made AI requests smaller, so local models reply to a simple message much faster…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

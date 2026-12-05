@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: fe073b9728eb04a0aacbad561e218aa71bbdf87a1e51099780ede07afac259f5
+machine_hash: 6725a43b04e4cf3b82ce3e8cf6aa9664b4a1df486588465538a8a3d08a3b8d39
 product: heygen
 product_name: HeyGen
 record:
@@ -61,6 +61,8 @@ type: change
 # Have feedback?
 
 **HeyGen** · 2026-02-06 · [[Themes/collaboration|Collaboration]] · Launch · [Official source](https://heygen.noticeable.news/publications/updates-to-premium-features-and-credits) · from [[Releases/HeyGen/heygen-2026-02-06-https-heygen-noticeable-news-publications-updates-to-premium-fea-0e6f4b88|Updates to premium features and credits]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -95,7 +97,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
+- Earliest classified record in the tracked set (unreviewed): 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

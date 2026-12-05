@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: ab3132235cca0f93c3d9038343650c75212b3217c0b16e3d8db683baaca199e7
+machine_hash: 12b56c55e038d4353d43312741e29842849568f6d1e89c35aa2ea194ea535154
 product: cline
 product_name: Cline
 record:
@@ -63,6 +63,8 @@ type: change
 # Simplify provider settings UI by replacing many provider-specific views with shared…
 
 **Cline** · 2026-06-26 · [[Themes/collaboration|Collaboration]] · [Official source](https://github.com/cline/cline/releases/tag/v4.0.0) · from [[Releases/Cline/cline-2026-06-26-v4-0-0-github-345514931-9953949f|v4.0.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -93,7 +95,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
+- Earliest classified record in the tracked set (unreviewed): 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

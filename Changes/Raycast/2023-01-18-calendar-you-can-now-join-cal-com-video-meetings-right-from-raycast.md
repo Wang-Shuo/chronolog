@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 4a9e08ea438aa9a0d7002e6c601ef13d4df62f8c11bf00194ef30829a0553e15
+machine_hash: 552783fb80213bbf54e29e5b64ea297022c7a2638c372c50c044730fc6cdd249
 product: raycast
 product_name: Raycast
 record:
@@ -59,6 +59,8 @@ type: change
 # Calendar: You can now join Cal.com video meetings right from Raycast
 
 **Raycast** · 2023-01-18 · [[Themes/multimodal|Multimodal Input]] · [Official source](https://www.raycast.com/changelog/macos-v1/1-46-0) · from [[Releases/Raycast/raycast-2023-01-18-macos-v1-1-46-0-3c98a35e|Raycast macos-v1 1.46.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -85,7 +87,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

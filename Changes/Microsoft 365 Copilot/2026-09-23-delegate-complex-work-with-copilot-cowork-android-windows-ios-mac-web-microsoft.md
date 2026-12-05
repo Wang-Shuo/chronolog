@@ -1,23 +1,24 @@
 ---
 card_id: microsoft-365-copilot-2026-09-23-be1eb4
 date: '2026-09-23'
-description: 'Microsoft 365 Copilot · 2026-09-23 · Mobile and Desktop: Copilot Cowork
-  helps you delegate complex work by describing the outcome you need. Cowork gathers…'
+description: 'Microsoft 365 Copilot · 2026-09-23 · Context Window: Copilot Cowork
+  helps you delegate complex work by describing the outcome you need. Cowork gathers
+  context…'
 diffusion:
-  first_in_tracked: '[[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command
-    + R to insert a speaker label (ctrl + R on Windows)]]'
+  first_in_tracked: '[[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click
+    to select a range]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 2873
+  lag_days: 2562
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
-  theme: mobile-desktop
+  theme: context-window
   tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: fdd1814c0001456fb999fa72ee222da0370f2392aa9efe5fbc388451594513ae
+machine_hash: 462dd17117f15414d1c5fcaa8df12d61a678ada3ce8651a02b1d4df11fcf767f
 product: microsoft-365-copilot
 product_name: Microsoft 365 Copilot
 record:
@@ -41,19 +42,20 @@ record:
   slug: delegate-complex-work-with-copilot-cowork-android-windows-ios-mac-web-microsoft
   source_release: microsoft-365-copilot-2026-09-23-2026-09-23-6719e501
   source_type: m365_copilot_changelog
-  theme: mobile-desktop
+  theme: context-window
+  theme_resolution: semantic-boundary-review-v1
   title: Delegate complex work with Copilot Cowork [Android, Windows, iOS, Mac…
   type: change
 related_changes:
-- '[[Changes/Claude Code/2026-09-23-2-mobile-and-desktop-changes-in-v2-1-281|2 Mobile
-  and Desktop changes in v2.1.281]]'
-- '[[Changes/Microsoft 365 Copilot/2026-09-23-additional-outlook-triage-actions-in-copilot-android-windows-ios-mac-web-microso|Additional
-  Outlook triage actions in Copilot Android, Windows, iOS, Mac…]]'
-- '[[Changes/Microsoft 365 Copilot/2026-09-23-find-meetings-based-on-topics-and-keywords-android-windows-ios-mac-microsoft-365|Find
-  meetings based on topics and keywords Android, Windows, iOS…]]'
+- '[[Changes/Cline/2026-09-22-2-context-window-changes-in-v4-1-20|2 Context Window
+  changes in v4.1.20]]'
+- '[[Changes/Devin/2026-09-23-microsoft-teams-commands-context-and-dm-cards|Microsoft
+  Teams: Commands, Context and DM Cards]]'
+- '[[Changes/Microsoft 365 Copilot/2026-09-23-new-copilot-notebooks-design-in-the-microsoft-365-copilot-app-web-microsoft-365|New
+  Copilot Notebooks design in the Microsoft 365 Copilot App…]]'
 source_release: '[[Releases/Microsoft 365 Copilot/microsoft-365-copilot-2026-09-23-2026-09-23-6719e501|microsoft-365-copilot-2026-09-23-2026-09-23-6719e501]]'
 source_type: m365_copilot_changelog
-theme: mobile-desktop
+theme: context-window
 title: Delegate complex work with Copilot Cowork Android, Windows, iOS, Mac…
 type: change
 ---
@@ -61,7 +63,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # Delegate complex work with Copilot Cowork [Android, Windows, iOS, Mac…
 
-**Microsoft 365 Copilot** · 2026-09-23 · [[Themes/mobile-desktop|Mobile and Desktop]] · Launch · [Official source](https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes#september-23-2026) · from [[Releases/Microsoft 365 Copilot/microsoft-365-copilot-2026-09-23-2026-09-23-6719e501|Microsoft 365 Copilot updates — 2026-09-23]]
+**Microsoft 365 Copilot** · 2026-09-23 · [[Themes/context-window|Context Window]] · Launch · [Official source](https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes#september-23-2026) · from [[Releases/Microsoft 365 Copilot/microsoft-365-copilot-2026-09-23-2026-09-23-6719e501|Microsoft 365 Copilot updates — 2026-09-23]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -85,7 +89,7 @@ type: change
 - [[Changes/Microsoft 365 Copilot/2026-09-23-create-user-defined-custom-skills-in-copilot-in-powerpoint-web-powerpoint|Create user-defined custom skills in Copilot in PowerPoint Web (PowerPoint)]] · Presentation Creation
 - [[Changes/Microsoft 365 Copilot/2026-09-23-additional-outlook-triage-actions-in-copilot-android-windows-ios-mac-web-microso|Additional Outlook triage actions in Copilot Android, Windows, iOS, Mac…]] · Mobile and Desktop
 - [[Changes/Microsoft 365 Copilot/2026-09-23-add-references-to-your-copilot-notebooks-from-the-quick-access-section-in-search|Add references to your Copilot Notebooks from the Quick Access section in Search…]] · Editor Experience
-- [[Changes/Microsoft 365 Copilot/2026-09-23-find-meetings-based-on-topics-and-keywords-android-windows-ios-mac-microsoft-365|Find meetings based on topics and keywords Android, Windows, iOS…]] · Mobile and Desktop
+- [[Changes/Microsoft 365 Copilot/2026-09-23-find-meetings-based-on-topics-and-keywords-android-windows-ios-mac-microsoft-365|Find meetings based on topics and keywords Android, Windows, iOS…]] · Voice and Audio
 - [[Changes/Microsoft 365 Copilot/2026-09-23-see-email-attachments-as-pills-in-copilot-search-results-windows-web-microsoft-3|See email attachments as pills in Copilot search results Windows…]] · Search and Browsing
 - [[Changes/Microsoft 365 Copilot/2026-09-23-navigate-to-your-workbook-changes-directly-from-the-copilot-chat-pane-response-w|Navigate to your workbook changes directly from the Copilot chat pane response…]] · Editor Experience
 - [[Changes/Microsoft 365 Copilot/2026-09-23-planner-agent-chat-windows-web-microsoft-365-copilot|Planner Agent chat Windows, Web (Microsoft 365 Copilot)]] · Agent Mode
@@ -94,23 +98,23 @@ type: change
 - [[Changes/Microsoft 365 Copilot/2026-09-23-see-copilot-usage-in-show-changes-pane-windows-mac-web-excel|See Copilot usage in show changes pane Windows, Mac, Web (Excel)]] · Editor Experience
 - [[Changes/Microsoft 365 Copilot/2026-09-23-unlocking-deeper-copilot-insights-with-enhanced-power-bi-filtering-web-microsoft|Unlocking Deeper Copilot Insights with Enhanced Power BI Filtering…]] · Enterprise and Administration
 - [[Changes/Microsoft 365 Copilot/2026-09-23-integrated-extensibility-experience-capability-for-declarative-agents-for-micros|Integrated extensibility experience capability for declarative agents for Microsoft…]] · Agent Mode
-- [[Changes/Microsoft 365 Copilot/2026-09-23-sort-by-filter-for-outlook-mail-in-copilot-search-windows-web-microsoft-365-copi|"Sort by" filter for Outlook Mail in Copilot search Windows, Web (Microsoft 365 Copilot)]] · Editor Experience
+- [[Changes/Microsoft 365 Copilot/2026-09-23-sort-by-filter-for-outlook-mail-in-copilot-search-windows-web-microsoft-365-copi|"Sort by" filter for Outlook Mail in Copilot search Windows, Web (Microsoft 365 Copilot)]] · Search and Browsing
 - [[Changes/Microsoft 365 Copilot/2026-09-23-carplay-support-for-the-microsoft-copilot-app-ios-microsoft-365-copilot-app|CarPlay support for the Microsoft Copilot app iOS (Microsoft 365 Copilot app)]] · Mobile and Desktop
 - [[Changes/Microsoft 365 Copilot/2026-09-23-vision-in-microsoft-365-copilot-can-analyze-content-shared-on-desktop-screen-and|Vision in Microsoft 365 Copilot can analyze content shared on desktop screen…]] · Multimodal Input
 - [[Changes/Microsoft 365 Copilot/2026-09-23-pre-setup-guides-editability-actionable-errors-alerting-support-available-for-co|Pre-setup guides, editability, actionable errors & alerting support available…]] · Apps and Integrations
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Mobile and Desktop
+## Nearby in Context Window
 
-- Earlier: 2026-09-23 · Claude Code · [[Changes/Claude Code/2026-09-23-2-mobile-and-desktop-changes-in-v2-1-281|2 Mobile and Desktop changes in v2.1.281]]
-- Later: 2026-09-23 · OpenClaw · [[Changes/OpenClaw/2026-09-23-16-mobile-and-desktop-changes-in-v2026-9-6|16 Mobile and Desktop changes in v2026.9.6]]
+- Earlier: 2026-09-23 · Devin · [[Changes/Devin/2026-09-23-microsoft-teams-commands-context-and-dm-cards|Microsoft Teams: Commands, Context and DM Cards]]
+- Later: 2026-09-23 · OpenClaw · [[Changes/OpenClaw/2026-09-23-25-context-window-changes-in-v2026-9-6|25 Context Window changes in v2026.9.6]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

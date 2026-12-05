@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: b50072826ebc5717387ee5c6b7abcbf984d3d34c0ef2c367781a8f1184a53aaf
+machine_hash: 0551ea8c891e7283e8cf83284c805338f42816436a4fd780c08620f9f151a114
 product: midjourney
 product_name: Midjourney
 record:
@@ -77,6 +77,8 @@ type: change
 # POLISH & BUGS
 
 **Midjourney** · 2026-09-03 · [[Themes/interface-experience|Interface Experience]] · Launch · [Official source](https://updates.midjourney.com/alpha-changelog-9-2-26/) · from [[Releases/Midjourney/midjourney-2026-09-03-https-updates-midjourney-com-alpha-changelog-9-2-26-6e9a883f|Alpha Changelog - 9/2/26]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -103,7 +105,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

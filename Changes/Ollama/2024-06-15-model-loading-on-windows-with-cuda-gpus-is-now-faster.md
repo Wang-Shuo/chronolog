@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 8f4ef6a8656c59c60f7c030fa69a05476897a7983551ce0d758caf8c01fc3b15
+machine_hash: 08cc8900c844ef90687988aac12ce3e951c37dbb5b7a6c13e334392205a0d458
 product: ollama
 product_name: Ollama
 record:
@@ -68,6 +68,8 @@ type: change
 # Model loading on Windows with CUDA GPUs is now faster
 
 **Ollama** · 2024-06-15 · [[Themes/mobile-desktop|Mobile and Desktop]] · [Official source](https://github.com/ollama/ollama/releases/tag/v0.1.45) · from [[Releases/Ollama/ollama-2024-06-15-v0-1-45-github-160632602-2296976d|v0.1.45]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -94,7 +96,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: ac37af078603b2cfd974341e8414a080ee4c3f6bb1d4bec295804b68a721e809
+machine_hash: d895e4ed239748e35775bcae4788473a6f11ab8ed039fd9d549e85d37729aeff
 product: opencode
 product_name: OpenCode
 record:
@@ -46,8 +46,8 @@ record:
   title: 3 Editor Experience changes in v1.17.13
   type: change
 related_changes:
-- '[[Changes/Microsoft 365 Copilot/2026-07-01-copilot-search-matches-on-people-s-department-web-microsoft-365-copilot-app|Copilot
-  Search Matches on People''s Department Web (Microsoft 365 Copilot app)]]'
+- '[[Changes/Microsoft 365 Copilot/2026-07-01-apply-brand-kit-and-style-to-visual-creations-in-copilot-chat-windows-mac-web-mi|Apply
+  brand kit and style to visual creations in Copilot chat Windows, Mac…]]'
 - '[[Changes/Microsoft 365 Copilot/2026-07-01-onenote-copilot-notebooks-available-in-onenote-on-web-web-onenote|OneNote:
   Copilot Notebooks available in OneNote on Web Web (OneNote)]]'
 - '[[Changes/Open WebUI/2026-07-01-2-editor-experience-changes-in-v0-10-2|2 Editor
@@ -63,6 +63,8 @@ type: change
 # 3 Editor Experience changes in v1.17.13
 
 **OpenCode** · 2026-07-01 · [[Themes/editor-experience|Editor Experience]] · Digest · [Official source](https://opencode.ai/changelog/v1.17.13) · from [[Releases/OpenCode/opencode-2026-07-01-v1-17-13-e66684a1|v1.17.13]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -95,7 +97,7 @@ Source: https://opencode.ai/changelog/v1.17.13
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

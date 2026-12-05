@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: pricing
-machine_hash: 1647ee563ce59f431380e2ed4557cd03a463e8569035d1af41791dea5ce3519c
+machine_hash: 7d64eacbf8469eb7ae336b036262081c6bff5c0846b0501ec09a19dfb303cc52
 product: claude
 product_name: Claude
 record:
@@ -58,6 +58,8 @@ type: change
 # Ability to change monthly Team plan billing to annual
 
 **Claude** · 2025-08-15 · [[Themes/pricing-model|Pricing Model]] · Pricing · [Official source](https://support.claude.com/en/articles/12138966-release-notes#h_b4a02f3a2c) · from [[Releases/Claude/claude-2025-08-15-2025-08-15-be9b8837|Claude updates — 2025-08-15]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -80,7 +82,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

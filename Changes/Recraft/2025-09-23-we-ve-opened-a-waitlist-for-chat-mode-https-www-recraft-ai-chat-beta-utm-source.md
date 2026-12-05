@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: ae2255e02dbd8c42187055f5e2ff06c42b7844db4e2bb1fdb8a177a9b91460a8
+machine_hash: cdf4a5502d614073b6fa209fa7aab957678d6753d009e591849de8122a0d3d4b
 product: recraft
 product_name: Recraft
 record:
@@ -69,6 +69,8 @@ type: change
 # Get early access to Chat mode
 
 **Recraft** · 2025-09-23 · [[Themes/file-data|Files and Data]] · [Official source](https://feedback.recraft.ai/changelog/get-early-access-to-chat-mode-1) · from [[Releases/Recraft/recraft-2025-09-23-68d25948f4520018d185e4e2-cb3b851b|Get early access to Chat mode]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -93,7 +95,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-in-document-export-there-s-a-field-where-the-user-can-add-the-number-of-seconds|Timecode offset]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-in-document-export-there-s-a-field-where-the-user-can-add-the-number-of-seconds|Timecode offset]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

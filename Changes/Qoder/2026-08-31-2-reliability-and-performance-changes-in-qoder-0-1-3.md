@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 9d280f5e628ee5580a80c1679fb5893aefd313a5f57ea711ab29de2f9f029d3c
+machine_hash: 2dfcebe47c163ed45b30616f9eef596c656f32afc910e6ff8abddfd5c0fe2ffd
 product: qoder
 product_name: Qoder
 record:
@@ -62,6 +62,8 @@ type: change
 # 2 Reliability and Performance changes in Qoder 0.1.3
 
 **Qoder** · 2026-08-31 · [[Themes/reliability-performance|Reliability and Performance]] · Digest · [Official source](https://changelog.qoder.com/app#0.1.3) · from [[Releases/Qoder/qoder-2026-08-31-0-1-3-71ca5dc2|Qoder 0.1.3]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -91,7 +93,7 @@ Source: https://changelog.qoder.com/app#0.1.3
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

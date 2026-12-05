@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: e1f8c9bd8473c32be808d2d995856905c4cbbc7562883d2fda35631a788f6f97
+machine_hash: 84b5f5930310a628023ed3334fb38a53e6759df9f6a1fcbead1fd9eb3ef9bd92
 product: aider
 product_name: Aider
 record:
@@ -63,6 +63,8 @@ type: change
 # `/clear` now prints “All chat history cleared.” so you know it worked, by Zexin Yuan
 
 **Aider** · 2025-08-09 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://github.com/Aider-AI/aider/releases/tag/v0.86.0) · from [[Releases/Aider/aider-2025-08-09-v0-86-0-github-238790002-787ef322|Aider v0.86.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -89,7 +91,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

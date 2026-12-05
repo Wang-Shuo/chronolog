@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 257efbbc41271f7a475dd1320df4d5fd4b72cb983d617b491164d9f8ef8005d7
+machine_hash: be8f55b66d5d545ac414c838df9a61d669f127c592d2285f94b3f5df45620d68
 product: google-antigravity
 product_name: Google Antigravity
 record:
@@ -62,6 +62,8 @@ type: change
 # New Settings to allow disabling conversation history and knowledge
 
 **Google Antigravity** · 2026-01-13 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://antigravity.google/releases?tab=ide&version=1.14.2) · from [[Releases/Google Antigravity/google-antigravity-2026-01-13-rel-ide-1-14-2-558261ad|IDE v1.14.2 — Agent Skills]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -89,7 +91,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

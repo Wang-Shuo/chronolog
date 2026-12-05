@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: a20cdebb524b00602c7fce2bca276cf37b300bbecca3c24b424fc55ebf809abb
+machine_hash: 634e092cde04dc2131709d615ea3699932234c9c6993041949f9f21886064073
 product: cursor
 product_name: Cursor
 record:
@@ -61,6 +61,8 @@ type: change
 # GPT-4 support now available for project generation
 
 **Cursor** · 2023-05-04 · [[Themes/model-support|Model Support]] · [Official source](https://cursor.com/changelog/0-2-9) · from [[Releases/Cursor/cursor-2023-05-04-0-2-9-https-cursor-com-changelog-0-2-9-fbb1587c|Enhanced Features & Improvements (2023-05-04)]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -88,7 +90,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

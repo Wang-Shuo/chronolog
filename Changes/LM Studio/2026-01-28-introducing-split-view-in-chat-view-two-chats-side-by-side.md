@@ -7,7 +7,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: fede99e72e77a7571dce96625fcb6c7599e8b2a609740d9644f41c900569e557
+machine_hash: b8b0d634415c11d32b83edb04c0e13740de7253718403c52559c7bf71afde87d
 product: lm-studio
 product_name: LM Studio
 record:
@@ -56,17 +56,17 @@ type: change
 ## Also in this release
 
 - [[Changes/LM Studio/2026-01-28-allow-creating-permission-tokens-without-allowed-mcp-permissions|Allow creating permission tokens without allowed MCP permissions]] · Safety and Privacy
-- [[Changes/LM Studio/2026-01-28-bring-back-context-fullness-indicator-and-current-input-token-counter|Bring back context fullness indicator and current input token counter]] · Context Window
+- [[Changes/LM Studio/2026-01-28-bring-back-context-fullness-indicator-and-current-input-token-counter|Bring back context fullness indicator and current input token counter]] · Interface Experience
 - [[Changes/LM Studio/2026-01-28-4-developer-workflow-changes-in-lm-studio-0-4-0|4 Developer Workflow changes in LM Studio 0.4.0]] · Developer Workflow
 - [[Changes/LM Studio/2026-01-28-updated-style-for-integrations-panel-and-select|Updated style for Integrations panel and select]] · Apps and Integrations
 - [[Changes/LM Studio/2026-01-28-show-release-notes-in-a-dedicated-tab-after-app-updates|Show release notes in a dedicated tab after app updates]] · Editor Experience
 - [[Changes/LM Studio/2026-01-28-2-reliability-and-performance-changes-in-lm-studio-0-4-0|2 Reliability and Performance changes in LM Studio 0.4.0]] · Reliability and Performance
 - [[Changes/LM Studio/2026-01-28-adds-download-copy-and-reveal-in-working-directory-buttons-to-generated-images-i|Adds download, copy, and reveal in working directory buttons to generated images in chat]] · Image Generation
 - [[Changes/LM Studio/2026-01-28-7-interface-experience-changes-in-lm-studio-0-4-0|7 Interface Experience changes in LM Studio 0.4.0]] · Interface Experience
+- [[Changes/LM Studio/2026-01-28-introducing-developer-mode-a-simplification-of-the-previous-developer-power-user|Introducing 🔧 Developer Mode]] · Interface Experience
 - [[Changes/LM Studio/2026-01-28-19-model-support-changes-in-lm-studio-0-4-0|19 Model Support changes in LM Studio 0.4.0]] · Model Support
 - [[Changes/LM Studio/2026-01-28-improved-pdf-rendering-quality-for-tool-requests-and-responses|Improved PDF rendering quality for tool requests and responses]] · Files and Data
 - [[Changes/LM Studio/2026-01-28-41-other-changes-in-lm-studio-0-4-0|41 other changes in LM Studio 0.4.0]] · Other changes
-- [[Changes/LM Studio/2026-01-28-introducing-developer-mode-a-simplification-of-the-previous-developer-power-user|Introducing 🔧 Developer Mode]] · Other changes
 - [[Changes/LM Studio/2026-01-28-introducing-llmster-the-lm-studio-daemon|Introducing 'llmster': the LM Studio Daemon!]] · Other changes
 <!-- chronolog:end -->
 

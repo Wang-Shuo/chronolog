@@ -2,8 +2,8 @@
 changes_count: 3
 date: '2026-08-20'
 description: 'HeyGen release Introducing Edit Look on 2026-08-20: 3 tracked changes
-  across Editor Experience, Multimodal Input, Other changes'
-machine_hash: 12af26631d77c8e0ddc4426b70576f7d2b2da7200e3c7bcb0efaecf315a40b97
+  across Multimodal Input, Video Generation, Other changes'
+machine_hash: d8bc820ec8d2e213450c319b3fe253fafe284864da834ac270e3de29a15192da
 product: heygen
 product_name: HeyGen
 record:
@@ -45,7 +45,7 @@ Tracked 3 cards from 7 candidate lines.
 
 ## Change Cards
 <!-- chronolog:begin region="cards" -->
-- [[Changes/HeyGen/2026-08-20-your-avatar-doesn-t-have-to-be-stuck-with-the-day-you-recorded-it-edit-look-lets|Your avatar doesn't have to be stuck with the day you recorded it]] · Editor Experience
+- [[Changes/HeyGen/2026-08-20-your-avatar-doesn-t-have-to-be-stuck-with-the-day-you-recorded-it-edit-look-lets|Your avatar doesn't have to be stuck with the day you recorded it]] · Video Generation
 - [[Changes/HeyGen/2026-08-20-why-it-matters|Why it matters]] · Multimodal Input · Launch
 - [[Changes/HeyGen/2026-08-20-5-other-changes-in-introducing-edit-look|5 other changes in Introducing Edit Look]] · Other changes · Digest
 <!-- chronolog:end -->

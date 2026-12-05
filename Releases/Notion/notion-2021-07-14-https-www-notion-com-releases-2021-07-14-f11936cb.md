@@ -2,9 +2,8 @@
 changes_count: 6
 date: '2021-07-14'
 description: "Notion release Better mobile apps & public pages \U0001F310 on 2021-07-14:
-  6 tracked changes across Interface Experience, Apps and Integrations, Collaboration,
-  Mobile…"
-machine_hash: b4f0128bbe46c7740039b4effecc03d04ee1b839649af7d2d14ea6261e3d8030
+  6 tracked changes across Interface Experience, Apps and Integrations, Collaboration…"
+machine_hash: 7f54999f7e7243c3e2b63373613c79d4ecaeb2f58d603303c652c3ed8bfe71b2
 product: notion
 product_name: Notion
 record:
@@ -46,7 +45,7 @@ Tracked 6 cards from 18 candidate lines; 1 line pending review.
 ## Change Cards
 <!-- chronolog:begin region="cards" -->
 - [[Changes/Notion/2021-07-14-new-api-integration-with-back|New API integration with Back]] · Apps and Integrations · Launch
-- [[Changes/Notion/2021-07-14-brand-new-formatting-toolbar-on-ios-android|Brand new formatting toolbar on iOS & Android]] · Mobile and Desktop · Launch
+- [[Changes/Notion/2021-07-14-brand-new-formatting-toolbar-on-ios-android|Brand new formatting toolbar on iOS & Android]] · Reliability and Performance · Launch
 - [[Changes/Notion/2021-07-14-better-quote-blocks|Better quote blocks]] · Interface Experience
 - [[Changes/Notion/2021-07-14-public-pages-are-now-hosted-at-yourdomain-notion-site|Public pages are now hosted at yourdomain.notion.site]] · Collaboration · Launch
 - [[Changes/Notion/2021-07-14-we-now-have-hand-picked-sans-and-serif-typefaces-for-chinese-simplified-traditio|We now have hand-picked sans and serif typefaces for Chinese…]] · Interface Experience

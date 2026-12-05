@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 8b24948203fd25dc7be56eeec4e61c319de9b7c7416d9f7590eae01c95de64d2
+machine_hash: c63504b56acc1fb6d7ae36dd2a67cd5add9690ca35b5c2454c1748a906d08ced
 product: open-webui
 product_name: Open WebUI
 record:
@@ -46,6 +46,12 @@ record:
   theme: file-data
   theme_matches: []
   theme_resolution: manual-semantic-rule-v1
+  theme_review:
+    rationale: Filename encoding changes external document loading.
+    reviewed_on: '2026-11-10'
+    reviewer: Codex · archived-evidence semantic review
+    source_sha256: 3d535fa26cf0385792913ae3d1d0e87db20ad40767bf0124fd1d4aac8abbf625
+    theme: file-data
   title: "\U0001F4C1 Unicode filename support is improved for external document loaders
     by properly…"
   type: change
@@ -68,6 +74,8 @@ type: change
 # 📁 Unicode filename support is improved for external document loaders by properly…
 
 **Open WebUI** · 2025-09-09 · [[Themes/file-data|Files and Data]] · [Official source](https://github.com/open-webui/open-webui/releases/tag/v0.6.27) · from [[Releases/Open WebUI/open-webui-2025-09-09-v0-6-27-github-245869039-35ab9819|v0.6.27]]
+
+Theme classification reviewed: 2026-11-10 · Codex · archived-evidence semantic review. This is not a capability launch-date review.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -102,7 +110,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-in-document-export-there-s-a-field-where-the-user-can-add-the-number-of-seconds|Timecode offset]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-in-document-export-there-s-a-field-where-the-user-can-add-the-number-of-seconds|Timecode offset]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

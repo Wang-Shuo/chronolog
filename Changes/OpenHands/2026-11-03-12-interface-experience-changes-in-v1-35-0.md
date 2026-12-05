@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 0f12c8cad5c1032741d09273c810778780575c5573c82f35ae89d094601ccd21
+machine_hash: 2f8066ff620d0ea12c0a94dc01d6ae6ef55f3909b2935769c82178a72e5514f7
 product: openhands
 product_name: OpenHands
 record:
@@ -86,6 +86,8 @@ type: change
 # 12 Interface Experience changes in v1.35.0
 
 **OpenHands** · 2026-11-03 · [[Themes/interface-experience|Interface Experience]] · Digest · [Official source](https://github.com/OpenHands/OpenHands/releases/tag/v1.35.0) · from [[Releases/OpenHands/openhands-2026-11-03-v1-35-0-github-433088800-6c59b2b0|v1.35.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -142,7 +144,7 @@ Source: https://github.com/OpenHands/OpenHands/releases/tag/v1.35.0
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 5754bd02d6d472892a66c7fc853ff161757b63b60066f1c391119cb083c83a63
+machine_hash: 1a58e3f530ead536964ad2ec36c630a3db769ec1c4b191300e25eb940d60cf4d
 product: wispr-flow
 product_name: Wispr Flow
 record:
@@ -54,11 +54,12 @@ record:
   title: Put the Flow Bar wherever works best for you (Desktop)
   type: change
 related_changes:
+- '[[Changes/Codex CLI/2026-07-09-ensured-macos-package-installs-expose-the-code-mode-host-alongside-the-codex-exe|Ensured
+  macOS package installs expose the code-mode host alongside the codex executable]]'
 - '[[Changes/OpenCode/2026-07-09-2-mobile-and-desktop-changes-in-v1-17-18-1|2 Mobile
   and Desktop changes in v1.17.18 + 1]]'
 - '[[Changes/OpenCode/2026-07-09-12-mobile-and-desktop-changes-in-v1-17-16|12 Mobile
   and Desktop changes in v1.17.16]]'
-- '[[Changes/Wispr Flow/2026-07-09-canadian-english-desktop|Canadian English (Desktop)]]'
 source_release: '[[Releases/Wispr Flow/wispr-flow-2026-07-09-2026-07-09-a1337b9a|wispr-flow-2026-07-09-2026-07-09-a1337b9a]]'
 source_type: wispr_flow_changelog
 theme: mobile-desktop
@@ -70,6 +71,8 @@ type: change
 # Put the Flow Bar wherever works best for you (Desktop)
 
 **Wispr Flow** · 2026-07-09 · [[Themes/mobile-desktop|Mobile and Desktop]] · Launch · [Official source](https://wisprflow.ai/whats-new#july-9-2026) · from [[Releases/Wispr Flow/wispr-flow-2026-07-09-2026-07-09-a1337b9a|Wispr Flow updates — 2026-07-09]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -85,7 +88,7 @@ type: change
 <!-- chronolog:begin region="context" -->
 ## Also in this release
 
-- [[Changes/Wispr Flow/2026-07-09-canadian-english-desktop|Canadian English (Desktop)]] · Mobile and Desktop
+- [[Changes/Wispr Flow/2026-07-09-canadian-english-desktop|Canadian English (Desktop)]] · Voice and Audio
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
@@ -98,7 +101,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

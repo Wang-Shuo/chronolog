@@ -1,9 +1,9 @@
 ---
-changes_count: 6
+changes_count: 5
 date: '2025-06-16'
-description: 'Midjourney release Real video ranking on 2025-06-16: 6 tracked changes
-  across Model Support, Pricing Model, Multimodal Input'
-machine_hash: 708f1e9956255e4320770893e5c4941136598fa463af84b1c823dd0dbe9f8fc5
+description: 'Midjourney release Real video ranking on 2025-06-16: 5 tracked changes
+  across Model Support, Pricing Model'
+machine_hash: bb9608fcdace7d5a47e44f9b0a0d0bdd8c87795026f43df86a9272a3eb9866d9
 product: midjourney
 product_name: Midjourney
 record:
@@ -39,12 +39,11 @@ version: '2025-06-16'
 <!-- chronolog:begin region="summary" -->
 Hi everybody. We're getting closer to a video model release, but we still need your help in two major ways:
 
-Tracked 6 cards from 10 candidate lines.
+Tracked 5 cards from 10 candidate lines.
 <!-- chronolog:end -->
 
 ## Change Cards
 <!-- chronolog:begin region="cards" -->
-- [[Changes/Midjourney/2025-06-16-please-go-there-and-pick-which-video-you-like-better-midjourney-com-rank-real|Please go there and pick which video you like better: midjourney.com/rank-real]] · Multimodal Input
 - [[Changes/Midjourney/2025-06-16-hi-everybody-we-re-getting-closer-to-a-video-model-release-but-we-still-need-you|Hi everybody]] · Model Support
 - [[Changes/Midjourney/2025-06-16-we-also-need-your-help-figuring-out-how-to-price-this-release-we-are-extremely-c|We also need your help figuring out how to price this release!]] · Pricing Model · Pricing
 - [[Changes/Midjourney/2025-06-16-this-first-survey-is-also-a-little-weird-but-it-s-focused-on-helping-us-figure-o|This first survey is also a little weird but it's focused on helping us figure out…]] · Pricing Model · Pricing

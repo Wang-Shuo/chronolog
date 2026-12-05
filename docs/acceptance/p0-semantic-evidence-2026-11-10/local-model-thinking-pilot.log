@@ -1,0 +1,16 @@
+{"loaded_model": "mlx-community/Qwen3.5-9B-4bit", "shared_policy_tokens": 1911, "batches": 18}
+{"ids": [0, 1, 2, 3, 4], "elapsed_s": 148.91, "generation_tokens": 4800, "generation_tps": 32.77072176071552, "peak_memory": 5.877058178}
+Traceback (most recent call last):
+  File "/Users/wangshuo/SideProjects/chronolog/_scripts/run_semantic_classification.py", line 194, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "/Users/wangshuo/SideProjects/chronolog/_scripts/run_semantic_classification.py", line 163, in main
+    for token in stream_generate(model, tokenizer, prompt[len(prefix):], prompt_cache=copy.deepcopy(prefix_cache),
+  File "/Users/wangshuo/SideProjects/chronolog/_pipeline/semantic-lab/venv/lib/python3.11/site-packages/mlx_lm/generate.py", line 734, in stream_generate
+    for n, (token, logprobs, from_draft) in enumerate(token_generator):
+  File "/Users/wangshuo/SideProjects/chronolog/_pipeline/semantic-lab/venv/lib/python3.11/site-packages/mlx_lm/generate.py", line 721, in <genexpr>
+    token_generator = (
+                      ^
+  File "/Users/wangshuo/SideProjects/chronolog/_pipeline/semantic-lab/venv/lib/python3.11/site-packages/mlx_lm/generate.py", line 472, in generate_step
+    mx.async_eval(next_y, next_logprobs)
+KeyboardInterrupt

@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 21ef387ac51317506b530e7f58d1e5de15950aa9102e3a160dde68bbca01cc89
+machine_hash: 84b6da56796ce91528639f56b46f81d51021e8bc3e8a279dd4a4f1160dd35d85
 product: heygen
 product_name: HeyGen
 record:
@@ -46,7 +46,8 @@ record:
   title: 2 Multimodal Input changes in Introducing Instant Highlights v2
   type: change
 related_changes:
-- '[[Changes/ElevenLabs/2026-04-07-packages|Packages]]'
+- '[[Changes/Microsoft 365 Copilot/2026-04-07-smarter-answers-with-embedded-image-understanding-windows-microsoft-365-copilot|Smarter
+  answers with embedded image understanding…]]'
 - '[[Changes/HeyGen/2026-04-08-avatar-v-is-our-most-advanced-avatar-model-yet-for-the-first-time-you-get-the-fl|Avatar
   V is our most advanced avatar model yet]]'
 - '[[Changes/Descript/2026-04-16-new-in-gen-video-seedance-2-0|New in Gen Video—Seedance
@@ -62,6 +63,8 @@ type: change
 # 2 Multimodal Input changes in Introducing Instant Highlights v2
 
 **HeyGen** · 2026-04-21 · [[Themes/multimodal|Multimodal Input]] · Digest · [Official source](https://heygen.noticeable.news/publications/introducing-instant-highlights-v2) · from [[Releases/HeyGen/heygen-2026-04-21-https-heygen-noticeable-news-publications-introducing-instant-hi-176c98f0|Introducing Instant Highlights v2]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -92,7 +95,7 @@ Source: https://heygen.noticeable.news/publications/introducing-instant-highligh
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

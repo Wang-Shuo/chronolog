@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 9c9a973e31eaa2ec3cdcacbaa11575b3ed7a6a136f7169e4c79e5426894f38e7
+machine_hash: 995d84f25e4a92c61010714b32d659aa407f470d987f43f00a6c38dcaffab5fa
 product: descript
 product_name: Descript
 record:
@@ -63,6 +63,8 @@ type: change
 # Custom branding
 
 **Descript** · 2021-11-16 · [[Themes/enterprise-admin|Enterprise and Administration]] · Launch · [Official source](https://feedback.descript.com/changelog/version-27-release) · from [[Releases/Descript/descript-2021-11-16-6390c9d74a4a0d64fa56487c-1a65b669|Version 27 Release]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -74,7 +76,7 @@ type: change
 <!-- chronolog:begin region="context" -->
 ## Also in this release
 
-- [[Changes/Descript/2021-11-16-pause-screen-recordings-on-macos|Pause screen recordings on macOS]] · Mobile and Desktop
+- [[Changes/Descript/2021-11-16-pause-screen-recordings-on-macos|Pause screen recordings on macOS]] · Multimodal Input
 - [[Changes/Descript/2021-11-16-you-can-now-toggle-whether-your-published-pages-show-the-author-from-the-publish|Toggle whether your published pages show the author from the publish settings on the page]] · Other changes
 - [[Changes/Descript/2021-11-16-we-fixed-some-bugs-around-duplicating-projects-and-any-example-projects-you-grab|We fixed some bugs around duplicating projects, and any example projects you grab…]] · Other changes
 <!-- chronolog:end -->
@@ -89,7 +91,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
+- Earliest classified record in the tracked set (unreviewed): 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

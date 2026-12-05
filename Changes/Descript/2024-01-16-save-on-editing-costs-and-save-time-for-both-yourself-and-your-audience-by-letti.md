@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: f37df9b53e6fb487acbe9423c36748b1b1868752ed73e8e4d7b5974aab7e5a1d
+machine_hash: 3bb04c12e4dcbf12a86dcbe114660551dcc45cf81dba6902465dfa23f85f7960
 product: descript
 product_name: Descript
 record:
@@ -68,6 +68,8 @@ type: change
 # Save on editing costs, and save time for both yourself and your audience by letting…
 
 **Descript** · 2024-01-16 · [[Themes/editor-experience|Editor Experience]] · [Official source](https://feedback.descript.com/changelog/new-ai-action-edit-for-clarity) · from [[Releases/Descript/descript-2024-01-16-65a6d658491f6c29a0aecc79-738324e3|New AI Action: Edit For Clarity]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -95,7 +97,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

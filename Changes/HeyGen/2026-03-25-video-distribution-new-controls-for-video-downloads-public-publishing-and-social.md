@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 5458e0cecc4d935032f33935a0b5527d02f2a93ee29e63c26423c48807d538eb
+machine_hash: 038f2874860c241bbc5c8356dafc48ddaa0ff62ff686cb457e982aa46a20a1f2
 product: heygen
 product_name: HeyGen
 record:
@@ -73,6 +73,8 @@ type: change
 # Video distribution: New controls for video downloads, public publishing, and social…
 
 **HeyGen** · 2026-03-25 · [[Themes/multimodal|Multimodal Input]] · [Official source](https://heygen.noticeable.news/publications/new-admin-controls-for-enterprise) · from [[Releases/HeyGen/heygen-2026-03-25-https-heygen-noticeable-news-publications-new-admin-controls-for-9d316a4b|New admin controls for Enterprise]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -99,7 +101,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

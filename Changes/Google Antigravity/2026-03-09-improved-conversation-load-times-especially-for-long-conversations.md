@@ -7,7 +7,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: ffea24c8ea4d8c0468b5cb8cedc2e6908e9aa5c907f28483d85ce9e2bb2289e1
+machine_hash: dab9ea015b2fbcdcb24cc5ec32f9dd8cc9cc66c52d73b772aad2ab030a608a8e
 product: google-antigravity
 product_name: Google Antigravity
 record:
@@ -55,7 +55,7 @@ type: change
 <!-- chronolog:begin region="context" -->
 ## Also in this release
 
-- [[Changes/Google Antigravity/2026-03-09-added-support-for-reading-rules-from-agents-md-in-addition-to-gemini-md|Added support for reading rules from AGENTS.md in addition to GEMINI.md]] · Model Support
+- [[Changes/Google Antigravity/2026-03-09-added-support-for-reading-rules-from-agents-md-in-addition-to-gemini-md|Added support for reading rules from AGENTS.md in addition to GEMINI.md]] · Projects and Workspaces
 - [[Changes/Google Antigravity/2026-03-09-removed-command-support|Removed Command support]] · Developer Workflow
 - [[Changes/Google Antigravity/2026-03-09-stability-and-ui-improvements|Stability and UI improvements]] · Reliability and Performance
 - [[Changes/Google Antigravity/2026-03-09-deprecated-the-auto-continue-setting-which-is-now-enabled-by-default|Deprecated the Auto-continue setting, which is now enabled by default]] · Other changes

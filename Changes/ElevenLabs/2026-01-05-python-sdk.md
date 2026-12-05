@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: launch
-machine_hash: d9df59b9ef982abee8f119e632978da7533f116e667fa8977f2338b10977b85e
+machine_hash: 76c206316d6e58efe6c3ef048f819acb0dfc17ea134d483200000e760a4db990
 product: elevenlabs
 product_name: ElevenLabs
 record:
@@ -72,6 +72,8 @@ type: change
 # Python SDK
 
 **ElevenLabs** · 2026-01-05 · [[Themes/voice|Voice and Audio]] · Launch · [Official source](https://elevenlabs.io/docs/changelog/2026/1/5) · from [[Releases/ElevenLabs/elevenlabs-2026-01-05-2026-01-05-6c816c7e|ElevenLabs updates — 2026-01-05]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -84,7 +86,6 @@ type: change
 ## Also in this release
 
 - [[Changes/ElevenLabs/2026-01-05-javascript-sdk|JavaScript SDK]] · Voice and Audio
-- [[Changes/ElevenLabs/2026-01-05-sdk-releases|SDK Releases]] · Apps and Integrations
 - [[Changes/ElevenLabs/2026-01-05-agents-platform|Agents Platform]] · Agent Mode
 - [[Changes/ElevenLabs/2026-01-05-agents-platform-bdcd71|Agents Platform]] · Agent Mode
 - [[Changes/ElevenLabs/2026-01-05-voices|Voices]] · Voice and Audio
@@ -100,7 +101,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: ff30d5be621d658fe6018cbf9e4daad542a8d39709c27d2ce72e1c1438391f4a
+machine_hash: 28f9fe42cd836f08dd6a91b02ee1e47148f7f6dbde25b58f74646e198c4fbfe2
 product: gamma
 product_name: Gamma
 record:
@@ -88,6 +88,8 @@ type: change
 # Need to create similar content with a consistent structure and formatting?
 
 **Gamma** · 2025-10-21 · [[Themes/reliability-performance|Reliability and Performance]] · Launch · [Official source](https://ideas.gamma.app/changelog/remix-and-workspace-templates) · from [[Releases/Gamma/gamma-2025-10-21-68f7e7f13743257599cc5416-e745f2cd|Remix and workspace templates]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -132,7 +134,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 4c7cbbba7d281866189f58f6d5d729fc271c5a8932e190256021bfb63e4dedee
+machine_hash: 8998f0baad69469c7155bac064c53ff7698d21f07826980f0a809fd990bd05cb
 product: descript
 product_name: Descript
 record:
@@ -60,6 +60,8 @@ type: change
 # Improved Comments for Drive Members
 
 **Descript** · 2021-06-15 · [[Themes/collaboration|Collaboration]] · [Official source](https://feedback.descript.com/changelog/improved-comments-for-drive-members) · from [[Releases/Descript/descript-2021-06-15-6390c9ae4a4a0d64fa56436c-a76ce498|Improved Comments for Drive Members]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -82,7 +84,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
+- Earliest classified record in the tracked set (unreviewed): 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 09d86914c40f41590c24521f595aaaa3a6dfe872fd34c40829c3e330ad4ea54b
+machine_hash: 923f62a8a6bc1449107f6c04e1acc3aed4d1d1b3928dcf6dbb6cbe9cd150cd31
 product: recraft
 product_name: Recraft
 record:
@@ -64,6 +64,8 @@ type: change
 # V4.1 Flash: The Fastest Model on the Market
 
 **Recraft** · 2026-09-23 · [[Themes/model-support|Model Support]] · [Official source](https://feedback.recraft.ai/changelog/v41-flash-the-fastest-model-on-the-market) · from [[Releases/Recraft/recraft-2026-09-23-6ab2d8a0910a026c3eb7510b-8ad98965|V4.1 Flash: The Fastest Model on the Market]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -88,7 +90,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

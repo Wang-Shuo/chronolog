@@ -1,22 +1,22 @@
 ---
 card_id: replit-2026-01-16-79dae0
 date: '2026-01-16'
-description: 'Replit · 2026-01-16 · Mobile and Desktop: [Mobile Apps on Replit](https://www.youtube.com/embed/YSeDWL4cDLs)'
+description: 'Replit · 2026-01-16 · Pricing Model: [Mobile Apps on Replit](https://www.youtube.com/embed/YSeDWL4cDLs)'
 diffusion:
-  first_in_tracked: '[[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command
-    + R to insert a speaker label (ctrl + R on Windows)]]'
+  first_in_tracked: '[[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer
+    Invoices]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 2623
+  lag_days: 2746
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
-  theme: mobile-desktop
+  theme: pricing-model
   tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 3a635e59ba08c6f690783abbbeab6e6f02794d6c4f1cd84f6c90f919c38fca10
+machine_hash: 29d5c1b32cf334e6982aa181b708f19b0ff3eee9421e40af77677a97ea65a96d
 product: replit
 product_name: Replit
 record:
@@ -48,29 +48,18 @@ record:
   slug: mobile-apps-on-replit
   source_release: replit-2026-01-16-2026-01-16-d287c407
   source_type: replit_changelog
-  theme: mobile-desktop
-  theme_matches:
-  - matched_terms:
-    - apps
-    score: 50
-    theme: apps-integrations
-  - matched_terms:
-    - mobile
-    score: 50
-    theme: mobile-desktop
-  theme_resolution: manual-semantic-rule-v1
+  theme: pricing-model
+  theme_resolution: semantic-boundary-review-v1
   title: Mobile Apps on Replit
   type: change
 related_changes:
-- '[[Changes/Claude/2026-01-16-cowork-research-preview-expanded-to-pro-plans|Cowork
-  research preview expanded to Pro plans]]'
-- '[[Changes/OpenCode/2026-01-16-4-mobile-and-desktop-changes-in-v1-1-25|4 Mobile
-  and Desktop changes in v1.1.25]]'
-- '[[Changes/OpenCode/2026-01-16-17-mobile-and-desktop-changes-in-v1-1-24|17 Mobile
-  and Desktop changes in v1.1.24]]'
+- '[[Changes/Lovable/2026-01-16-you-ll-now-receive-reminders-when-rollover-credits-are-about-to-expire-helping-y|You’ll
+  now receive reminders when rollover credits are about to expire, helping…]]'
+- '[[Changes/Lovable/2026-01-16-build-credit-top-ups|Build credit top-ups]]'
+- '[[Changes/Lovable/2026-01-16-lovable-bonuses|Lovable bonuses]]'
 source_release: '[[Releases/Replit/replit-2026-01-16-2026-01-16-d287c407|replit-2026-01-16-2026-01-16-d287c407]]'
 source_type: replit_changelog
-theme: mobile-desktop
+theme: pricing-model
 title: Mobile Apps on Replit
 type: change
 ---
@@ -78,7 +67,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # Mobile Apps on Replit
 
-**Replit** · 2026-01-16 · [[Themes/mobile-desktop|Mobile and Desktop]] · Launch · [Official source](https://docs.replit.com/updates/2026/01/16/changelog) · from [[Releases/Replit/replit-2026-01-16-2026-01-16-d287c407|Replit updates — 2026-01-16]]
+**Replit** · 2026-01-16 · [[Themes/pricing-model|Pricing Model]] · Launch · [Official source](https://docs.replit.com/updates/2026/01/16/changelog) · from [[Releases/Replit/replit-2026-01-16-2026-01-16-d287c407|Replit updates — 2026-01-16]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -101,16 +92,16 @@ type: change
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Mobile and Desktop
+## Nearby in Pricing Model
 
-- Earlier: 2026-01-16 · OpenCode · [[Changes/OpenCode/2026-01-16-17-mobile-and-desktop-changes-in-v1-1-24|17 Mobile and Desktop changes in v1.1.24]]
-- Later: 2026-01-19 · OpenCode · [[Changes/OpenCode/2026-01-19-50-mobile-and-desktop-changes-in-v1-1-26|50 Mobile and Desktop changes in v1.1.26]]
+- Earlier: 2026-01-16 · Lovable · [[Changes/Lovable/2026-01-16-lovable-bonuses|Lovable bonuses]]
+- Later: 2026-01-19 · v0 · [[Changes/v0/2026-01-19-improved-pricing-structure|Improved pricing structure]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

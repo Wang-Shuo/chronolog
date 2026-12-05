@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 581c10d1397d98802eb77f66a2cbb2753596fe334000810a36f787f01e21bbd7
+machine_hash: 1d941128cc227ed12fb33d016c93b7693eed96555d1210cf3ce8607c5f081f75
 product: aider
 product_name: Aider
 record:
@@ -58,6 +58,8 @@ type: change
 # Easily apply file edits from ChatGPT, Claude or other web apps
 
 **Aider** · 2024-11-04 · [[Themes/apps-integrations|Apps and Integrations]] · [Official source](https://github.com/Aider-AI/aider/releases/tag/v0.62.0) · from [[Releases/Aider/aider-2024-11-04-v0-62-0-github-183484302-e3085241|Aider v0.62.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -84,7 +86,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

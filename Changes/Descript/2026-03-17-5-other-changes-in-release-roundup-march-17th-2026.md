@@ -7,7 +7,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 75f6ba278225c6067ab9cd49f40676c4758aca446d5df64cc717560d3faee6be
+machine_hash: bbda74ec860cbcb1031cd277421de9a6174ba869bb71954c6b10f1508424a3f5
 product: descript
 product_name: Descript
 record:
@@ -77,7 +77,6 @@ Source: https://feedback.descript.com/changelog/release-roundupmarch-17th-2026
 - [[Changes/Descript/2026-03-17-generated-avatar-images-are-now-saved-in-your-project-files|Generated avatar images are now saved in your project files]] · Image Generation
 - [[Changes/Descript/2026-03-17-editor|Editor]] · Editor Experience
 - [[Changes/Descript/2026-03-17-translation-and-regenerate|Translation and regenerate]] · Interface Experience
-- [[Changes/Descript/2026-03-17-improved-contrast-in-dark-mode|Improved contrast in Dark mode]] · Editor Experience
 - [[Changes/Descript/2026-03-17-underlord-links-now-take-you-to-the-right-spot-in-your-project|Underlord links now take you to the right spot in your project]] · Editor Experience
 - [[Changes/Descript/2026-03-17-improved-regenerate-model|Improved Regenerate model]] · Model Support
 - [[Changes/Descript/2026-03-17-media-library-files-now-transcribe-automatically|Media Library files now transcribe automatically]] · Voice and Audio
@@ -89,6 +88,7 @@ Source: https://feedback.descript.com/changelog/release-roundupmarch-17th-2026
 - [[Changes/Descript/2026-03-17-create-a-scene|Create a scene]] · Editor Experience
 - [[Changes/Descript/2026-03-17-pacing-and-intonation-are-better-preserved-so-regenerated-audio-blends-more-smoo|Pacing and intonation are better preserved, so regenerated audio blends more…]] · Voice and Audio
 - [[Changes/Descript/2026-03-17-media-generation-a-single-place-to-generate-images-and-video|Media generation: a single place to generate images and video]] · Video Generation
+- [[Changes/Descript/2026-03-17-improved-contrast-in-dark-mode|Improved contrast in Dark mode]] · Other changes
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->

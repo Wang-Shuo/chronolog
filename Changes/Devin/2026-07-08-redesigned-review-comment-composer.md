@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 3a462988fe6c032742cdfba6a1e4faa8a0b8650661742f0ee13c2f0e1b8ea09b
+machine_hash: 8ea2291cd41112dd7f4ad82c94416393b0ef7391c6eb5d49a7a3dff0932f007c
 product: devin
 product_name: Devin
 record:
@@ -62,12 +62,12 @@ record:
   title: Redesigned Review Comment Composer
   type: change
 related_changes:
+- '[[Changes/Microsoft 365 Copilot/2026-07-01-copilot-search-matches-on-people-s-department-web-microsoft-365-copilot-app|Copilot
+  Search Matches on People''s Department Web (Microsoft 365 Copilot app)]]'
 - "[[Changes/Open WebUI/2026-07-01-web-search-domain-filtering-domain-allow-and-block-rules-for-web-search-results|\U0001F512
   Web search domain filtering. Domain allow and block rules for web search…]]"
 - '[[Changes/Kimi Code/2026-07-02-save-shell-commands-to-input-history-and-recall-them-in-bash-mode-press-up-on-an|Save
   shell commands to input history and recall them in bash mode]]'
-- '[[Changes/Kimi Code/2026-07-06-web-add-an-archived-sessions-page-in-settings-to-browse-and-restore-archived-ses|web:
-  Add an Archived sessions page in Settings to browse and restore archived sessions]]'
 source_release: '[[Releases/Devin/devin-2026-07-08-2026-07-08-6cd655f7|devin-2026-07-08-2026-07-08-6cd655f7]]'
 source_type: devin_changelog
 theme: search-browsing
@@ -79,6 +79,8 @@ type: change
 # Redesigned Review Comment Composer
 
 **Devin** · 2026-07-08 · [[Themes/search-browsing|Search and Browsing]] · Launch · [Official source](https://docs.devin.ai/release-notes/2026) · from [[Releases/Devin/devin-2026-07-08-2026-07-08-6cd655f7|Devin updates — 2026-07-08]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -98,14 +100,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Search and Browsing
 
-- Earlier: 2026-07-06 · Kimi Code · [[Changes/Kimi Code/2026-07-06-web-add-an-archived-sessions-page-in-settings-to-browse-and-restore-archived-ses|web: Add an Archived sessions page in Settings to browse and restore archived sessions]]
+- Earlier: 2026-07-02 · Kimi Code · [[Changes/Kimi Code/2026-07-02-save-shell-commands-to-input-history-and-recall-them-in-bash-mode-press-up-on-an|Save shell commands to input history and recall them in bash mode]]
 - Later: 2026-07-09 · Codex CLI · [[Changes/Codex CLI/2026-07-09-31525-core-migrate-standalone-web-search-to-extension-owned-turn-items-owenlin0|♯31525 core: migrate standalone web search to extension-owned turn items @owenlin0]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-05-28 · Descript · [[Changes/Descript/2020-05-28-added-ability-to-batch-delete-ignore-search-results|Added ability to batch delete/ignore search results]]
+- Earliest classified record in the tracked set (unreviewed): 2020-05-28 · Descript · [[Changes/Descript/2020-05-28-added-ability-to-batch-delete-ignore-search-results|Added ability to batch delete/ignore search results]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

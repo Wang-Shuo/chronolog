@@ -7,7 +7,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: e353fff977fe37a69f0abd433ed6dc16c7b07a1664e134f0899773721e540633
+machine_hash: 8be80a0f09cb4b33de22d30d5a4febdd59c9b6eee9ab339075f2f8b8e73dcd98
 product: krea
 product_name: Krea
 record:
@@ -59,7 +59,7 @@ Source: https://www.krea.ai/docs/changelog
 
 - [[Changes/Krea/2026-05-13-a-link-sharing-toggle-lets-you-enable-disable-access-at-any-time-shows-the-date|A Link sharing toggle lets you enable/disable access at any time (shows the date shared)]] · Collaboration
 - [[Changes/Krea/2026-05-13-moodboard-sharing|Moodboard Sharing]] · Collaboration
-- [[Changes/Krea/2026-05-13-recipients-can-generate-using-your-moodboard-but-not-edit-it|Recipients can generate using your moodboard, but not edit it]] · Editor Experience
+- [[Changes/Krea/2026-05-13-recipients-can-generate-using-your-moodboard-but-not-edit-it|Recipients can generate using your moodboard, but not edit it]] · Collaboration
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->

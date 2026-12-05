@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 44a1733cd2001497aa499e9e8bd476531c5d60eadf5c20e5d892a6101609af54
+machine_hash: 6d06a6771724e8818b86d55fa8cc6a7e8ca59cfdd4e09b6d24e4a75efc0a50d1
 product: descript
 product_name: Descript
 record:
@@ -61,6 +61,8 @@ type: change
 # Show / Hide edit boundaries in the Script
 
 **Descript** · 2019-10-14 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://feedback.descript.com/changelog/show-hide-edit-boundaries-in-the-script) · from [[Releases/Descript/descript-2019-10-14-5da4da4e1115040dca358ecc-3083c186|Show / Hide edit boundaries in the Script]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -83,7 +85,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

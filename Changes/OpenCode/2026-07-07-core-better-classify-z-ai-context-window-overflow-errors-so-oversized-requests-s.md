@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: a4a59ffab76f9cd3ab4eb056450e6106ba452bd268499003998a33ada3d20225
+machine_hash: 0b922ee2f0174314a52ef5320a5c34bac47a771c7b01a3fe0d7cbef548433c7a
 product: opencode
 product_name: OpenCode
 record:
@@ -59,6 +59,8 @@ type: change
 # Core Better classify Z.ai context-window overflow errors so oversized requests…
 
 **OpenCode** · 2026-07-07 · [[Themes/context-window|Context Window]] · [Official source](https://opencode.ai/changelog/v1.17.15) · from [[Releases/OpenCode/opencode-2026-07-07-v1-17-15-4997fcb6|v1.17.15]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,7 +89,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

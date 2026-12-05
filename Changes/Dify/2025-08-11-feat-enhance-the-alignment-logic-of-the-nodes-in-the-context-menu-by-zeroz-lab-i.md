@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 654875b9cf3c0d9ad690f49a1d02a6fc43b38a0f0955b25371bee2cc1bc9f94f
+machine_hash: 6ad8bf53f4aef736d3c6bd5d6f402137df4150a67219cae67e16de8b53416d0d
 product: dify
 product_name: Dify
 record:
@@ -68,6 +68,8 @@ type: change
 # feat: Enhance the alignment logic of the nodes in the context menu
 
 **Dify** · 2025-08-11 · [[Themes/context-window|Context Window]] · [Official source](https://github.com/langgenius/dify/releases/tag/1.7.2) · from [[Releases/Dify/dify-2025-08-11-1-7-2-github-238903756-6cc5a2a0|v1.7.2]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -102,7 +104,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

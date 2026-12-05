@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 8af50e8a3f17d38c6ee48ec56c74a47ffc9edd44c3ffd38e784678c9f3210bac
+machine_hash: 61ec2c192e3a0028a51d714791dcc72d113e2887edfd9364117adbaacd5dc3f7
 product: v0
 product_name: v0
 record:
@@ -65,6 +65,8 @@ type: change
 # 3 Interface Experience changes in Grouped tool approvals, richer MCP…
 
 **v0** · 2026-07-07 · [[Themes/interface-experience|Interface Experience]] · Digest · [Official source](https://v0.app/changelog#2026-07-07) · from [[Releases/v0/v0-2026-07-07-2026-07-07-3495f67b|Grouped tool approvals, richer MCP tools, and team deployment policies]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -101,7 +103,7 @@ Source: https://v0.app/changelog#2026-07-07
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

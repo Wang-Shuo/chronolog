@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: c26a42f6e8636822476bf8cb00a9220c9020905387a0245813da923990cce651
+machine_hash: d5820e533566143928cfb9264c296ef01a5c1f54dc09e16f0746e948494eed4c
 product: notion
 product_name: Notion
 record:
@@ -73,6 +73,8 @@ type: change
 # Present any Notion page
 
 **Notion** · 2026-03-02 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://www.notion.com/releases/2026-03-02) · from [[Releases/Notion/notion-2026-03-02-https-www-notion-com-releases-2026-03-02-891630fc|Present any Notion page]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -95,7 +97,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

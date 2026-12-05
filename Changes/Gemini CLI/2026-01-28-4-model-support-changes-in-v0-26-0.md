@@ -1,30 +1,20 @@
 ---
 card_id: gemini-cli-2026-01-28-6f53da
 date: '2026-01-28'
-description: 'Gemini CLI · 2026-01-28 · Model Support: 4 changes in Release v0.26.0
+description: 'Gemini CLI · 2026-01-28 · Other changes: 4 changes in Release v0.26.0
   — feat(config): add ''auto'' alias for default model selection by @sehoon38 in…'
-diffusion:
-  first_in_tracked: '[[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We
-    made more improvements to the ChatGPT model!]]'
-  inference: No adoption, equivalence, or causation claim.
-  lag_days: 1115
-  relation: same-theme-chronology
-  role: later-observed
-  scope: tracked-products-only
-  theme: model-support
-  tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 08aaaf0cab70b99978667ab3d402ebe3811d9faee046504aef7010529baa25dd
+machine_hash: 8aa9c8417a181c29c1d29a91efc4c9eb265a311decdf550fcb27c088413180e1
 product: gemini-cli
 product_name: Gemini CLI
 record:
   card_id: gemini-cli-2026-01-28-6f53da
   comparison: ''
   date: '2026-01-28'
-  description: 'Gemini CLI — Release v0.26.0: 4 Model Support changes'
+  description: 'Gemini CLI — Release v0.26.0: 4 other changes'
   evidence:
   - quote: 'feat(config): add ''auto'' alias for default model selection by @sehoon38
       in https://github.com/google-gemini/gemini-cli/pull/16661'
@@ -46,27 +36,22 @@ record:
   slug: 4-model-support-changes-in-v0-26-0
   source_release: gemini-cli-2026-01-28-v0-26-0-github-280517876-a39d31c9
   source_type: github_releases
-  theme: model-support
-  title: 4 Model Support changes in v0.26.0
+  theme: uncategorized
+  theme_resolution: semantic-boundary-review-v1
+  theme_review_reason: semantic boundary requires source-context review
+  title: 4 other changes in v0.26.0
   type: change
-related_changes:
-- '[[Changes/Microsoft 365 Copilot/2026-01-27-copilot-chat-model-selector-now-offers-gpt-5-2-android-windows-ios-mac-web-micro|Copilot
-  Chat model selector now offers GPT-5.2 Android, Windows, iOS, Mac…]]'
-- '[[Changes/Ollama/2026-01-27-new-ollama-launch-clawdbot-command-for-launching-clawdbot-using-ollama-models|New
-  ollama launch clawdbot command for launching Clawdbot using Ollama models]]'
-- '[[Changes/Cline/2026-01-28-2-model-support-changes-in-v3-55-0|2 Model Support changes
-  in v3.55.0]]'
 source_release: '[[Releases/Gemini CLI/gemini-cli-2026-01-28-v0-26-0-github-280517876-a39d31c9|gemini-cli-2026-01-28-v0-26-0-github-280517876-a39d31c9]]'
 source_type: github_releases
-theme: model-support
-title: 4 Model Support changes in v0.26.0
+theme: uncategorized
+title: 4 other changes in v0.26.0
 type: change
 ---
 
 <!-- chronolog:begin region="header" -->
-# 4 Model Support changes in v0.26.0
+# 4 other changes in v0.26.0
 
-**Gemini CLI** · 2026-01-28 · [[Themes/model-support|Model Support]] · Digest · [Official source](https://github.com/google-gemini/gemini-cli/releases/tag/v0.26.0) · from [[Releases/Gemini CLI/gemini-cli-2026-01-28-v0-26-0-github-280517876-a39d31c9|Release v0.26.0]]
+**Gemini CLI** · 2026-01-28 · Other changes · Digest · [Official source](https://github.com/google-gemini/gemini-cli/releases/tag/v0.26.0) · from [[Releases/Gemini CLI/gemini-cli-2026-01-28-v0-26-0-github-280517876-a39d31c9|Release v0.26.0]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -99,16 +84,11 @@ Source: https://github.com/google-gemini/gemini-cli/releases/tag/v0.26.0
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Model Support
 
-- Earlier: 2026-01-28 · Cline · [[Changes/Cline/2026-01-28-2-model-support-changes-in-v3-55-0|2 Model Support changes in v3.55.0]]
-- Later: 2026-01-28 · LM Studio · [[Changes/LM Studio/2026-01-28-19-model-support-changes-in-lm-studio-0-4-0|19 Model Support changes in LM Studio 0.4.0]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
-## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

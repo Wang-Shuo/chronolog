@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 7352649e114ad5085d84b958c6cd3cbf2bb241c38354739b29fe6e8ebd617eae
+machine_hash: d45935551bba01a2c2b74e5fd0a45c2b53b026f62f2063434c60d6292a648184
 product: lm-studio
 product_name: LM Studio
 record:
@@ -65,6 +65,8 @@ type: change
 # 5 Apps and Integrations changes in LM Studio 0.3.18
 
 **LM Studio** · 2025-07-19 · [[Themes/apps-integrations|Apps and Integrations]] · Digest · [Official source](https://lmstudio.ai/changelog/lmstudio/lmstudio-v0.3.18) · from [[Releases/LM Studio/lm-studio-2025-07-19-0-3-18-f30565f5|LM Studio 0.3.18]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -100,7 +102,7 @@ Source: https://lmstudio.ai/changelog/lmstudio/lmstudio-v0.3.18
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

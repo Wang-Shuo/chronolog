@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: e1ae36eab299dd932652b6a194e7bb1b1d50f800e1d1f90a131a98a7cc58ab8c
+machine_hash: 9442021fcfc131d7d2e37c493a9bfc7925447a1fe0d3cdf85377148b1350e92a
 product: descript
 product_name: Descript
 record:
@@ -60,6 +60,8 @@ type: change
 # Export videos as animated GIFs
 
 **Descript** · 2021-02-18 · [[Themes/multimodal|Multimodal Input]] · [Official source](https://feedback.descript.com/changelog/export-videos-as-animated-gifs) · from [[Releases/Descript/descript-2021-02-18-602be79cd6e13a3d5b2d45d7-7c2ff378|Export videos as animated GIFs]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -82,7 +84,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

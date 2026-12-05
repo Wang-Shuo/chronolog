@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: launch
-machine_hash: 0e49a39d7b4f6b2f7d66a4d4817d43df4012234bf785c87841b6d12b83955d03
+machine_hash: 3766bca430bab4428c2f89a01b2e82837afda49dfa762f898f604bdb3972bcf5
 product: elevenlabs
 product_name: ElevenLabs
 record:
@@ -56,9 +56,8 @@ record:
   title: Agents Platform
   type: change
 related_changes:
+- '[[Changes/Replit/2025-02-28-agent-v2|Agent v2]]'
 - '[[Changes/ElevenLabs/2025-03-03-agents-platform|Agents Platform]]'
-- '[[Changes/AnythingLLM/2025-03-04-new-thinking-agent-animation-ui-by-shatfield4-in-https-github-com-mintplex-labs|New
-  thinking/agent animation + UI]]'
 - '[[Changes/OpenHands/2025-03-07-3-agent-mode-changes-in-0-28-0|3 Agent Mode changes
   in 0.28.0]]'
 source_release: '[[Releases/ElevenLabs/elevenlabs-2025-03-10-2025-03-10-fbc82651|elevenlabs-2025-03-10-2025-03-10-fbc82651]]'
@@ -72,6 +71,8 @@ type: change
 # Agents Platform
 
 **ElevenLabs** · 2025-03-10 · [[Themes/agent-mode|Agent Mode]] · Launch · [Official source](https://elevenlabs.io/docs/changelog/2025/3/10) · from [[Releases/ElevenLabs/elevenlabs-2025-03-10-2025-03-10-fbc82651|ElevenLabs updates — 2025-03-10]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -109,7 +110,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

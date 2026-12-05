@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 6a79e215f5f77b9ac74fc03ec89bfb144fe415a5880bd8b8b406316a58388b83
+machine_hash: 1a3cef85a6aa120cb3ac26034974ed764cf51d77f04c2287e11b38d57876e640
 product: lovable
 product_name: Lovable
 record:
@@ -46,7 +46,8 @@ record:
   title: Lovable in Slack is now available on Enterprise
   type: change
 related_changes:
-- '[[Changes/Krea/2026-08-27-workspace-usage-api|Workspace usage API]]'
+- '[[Changes/Devin/2026-08-28-new-org-permission-manage-personal-automations|New Org
+  Permission: Manage Personal Automations]]'
 - '[[Changes/Wispr Flow/2026-08-28-for-teams-enterprise-desktop|For Teams & Enterprise:
   (Desktop)]]'
 - '[[Changes/Lovable/2026-09-01-find-buy-and-connect-a-domain-from-chat|Find, buy,
@@ -62,6 +63,8 @@ type: change
 # Lovable in Slack is now available on Enterprise
 
 **Lovable** · 2026-09-01 · [[Themes/enterprise-admin|Enterprise and Administration]] · Launch · [Official source](https://docs.lovable.dev/changelog) · from [[Releases/Lovable/lovable-2026-09-01-2026-09-01-13cb07e2|Lovable updates — 2026-09-01]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -88,7 +91,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
+- Earliest classified record in the tracked set (unreviewed): 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

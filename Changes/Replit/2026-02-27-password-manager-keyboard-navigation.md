@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 8ca369523e438db5674422d637855055a7092087d546163d93bed9a01ff7a6a8
+machine_hash: 4942946b445325bbd51ba1f6411c697765bb4e6c56dc75c556f1392dc76dde8a
 product: replit
 product_name: Replit
 record:
@@ -63,6 +63,8 @@ type: change
 # Password manager keyboard navigation
 
 **Replit** · 2026-02-27 · [[Themes/interface-experience|Interface Experience]] · Launch · [Official source](https://docs.replit.com/updates/2026/02/27/changelog) · from [[Releases/Replit/replit-2026-02-27-2026-02-27-f0dc45d2|Replit updates — 2026-02-27]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -88,7 +90,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: bc1526cec65f986d7bbb0ce93a6f9440e25e96890e79b9f0545b3925e0fd79e8
+machine_hash: 3b7853ac15284d50ffaf6f1fede2d60a2eda27c3b44455dcce44806af9507ca5
 product: claude-code
 product_name: Claude Code
 record:
@@ -46,7 +46,8 @@ record:
   title: 2 Mobile and Desktop changes in v2.1.300
   type: change
 related_changes:
-- '[[Changes/Windsurf/2026-10-12-devin-desktop|Devin Desktop]]'
+- '[[Changes/OpenClaw/2026-10-12-2-mobile-and-desktop-changes-in-v2026-10-2|2 Mobile
+  and Desktop changes in v2026.10.2]]'
 - '[[Changes/Gemini/2026-10-13-code-prototype-and-build-with-google-antigravity-in-the-gemini-macos-app|Code,
   prototype, and build with Google Antigravity in the Gemini macOS app]]'
 - '[[Changes/LM Studio/2026-10-13-added-cuda-13-support-on-windows-arm|Added CUDA
@@ -62,6 +63,8 @@ type: change
 # 2 Mobile and Desktop changes in v2.1.300
 
 **Claude Code** · 2026-10-14 · [[Themes/mobile-desktop|Mobile and Desktop]] · Digest · [Official source](https://github.com/anthropics/claude-code/releases/tag/v2.1.300) · from [[Releases/Claude Code/claude-code-2026-10-14-v2-1-300-github-412815061-c358fcd0|v2.1.300]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -101,7 +104,7 @@ Source: https://github.com/anthropics/claude-code/releases/tag/v2.1.300
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

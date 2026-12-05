@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: change
-machine_hash: d56525046247466299bd65003e127b06aa43dbb7499d5b6b842ce4c134a84d97
+machine_hash: e9d384be1c5d92d428f5f78d59368affbd2abb3a77ed45bb911c10fcc7b0d93a
 product: openhands
 product_name: OpenHands
 record:
@@ -63,6 +63,8 @@ type: change
 # Add color to the line next to `Ran a Command` based on return value
 
 **OpenHands** · 2024-12-17 · [[Themes/developer-workflow|Developer Workflow]] · [Official source](https://github.com/OpenHands/OpenHands/releases/tag/0.15.3) · from [[Releases/OpenHands/openhands-2024-12-17-0-15-3-github-191250077-384de52c|0.15.3 - 2024-12-17]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -88,7 +90,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
+- Earliest classified record in the tracked set (unreviewed): 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

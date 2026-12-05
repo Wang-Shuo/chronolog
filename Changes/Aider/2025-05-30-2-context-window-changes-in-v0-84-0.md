@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 88999116317726bdf4b056149701aeeb9357fb68ee4d4aed23277ca3dbd2ccdb
+machine_hash: 0b6cb7eee3212ab18514ef0c2adc0085419d6a01cba79e472dbdc83ff58f2287
 product: aider
 product_name: Aider
 record:
@@ -61,6 +61,8 @@ type: change
 # 2 Context Window changes in v0.84.0
 
 **Aider** · 2025-05-30 · [[Themes/context-window|Context Window]] · Digest · [Official source](https://github.com/Aider-AI/aider/releases/tag/v0.84.0) · from [[Releases/Aider/aider-2025-05-30-v0-84-0-github-222180237-d0574ad6|Aider v0.84.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -92,7 +94,7 @@ Source: https://github.com/Aider-AI/aider/releases/tag/v0.84.0
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

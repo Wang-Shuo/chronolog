@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 3e75163cb5c52fac5a48677fd7176d0e9c9a2457c46b77ba7aee5dddd20b9be2
+machine_hash: 9bc2e99817435614422d00f7a84d2e85b83460a1d69a8f682bb88ef1a4af2599
 product: notion
 product_name: Notion
 record:
@@ -64,6 +64,8 @@ type: change
 # Schedule meetings instantly
 
 **Notion** · 2025-04-15 · [[Themes/automation-scheduling|Automation and Scheduling]] · Launch · [Official source](https://www.notion.com/releases/2025-04-15) · from [[Releases/Notion/notion-2025-04-15-https-www-notion-com-releases-2025-04-15-23cb59c9|Notion 2.50: Meet Notion Mail]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -88,7 +90,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-change-gain-with-volume-automation|Change gain, with volume automation]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-change-gain-with-volume-automation|Change gain, with volume automation]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: ae3d23c22c24afee7fe226a4eb4a0cc56015cd6c6f3b4039d3316e179496db70
+machine_hash: e31b0559cd2b87c3df0b7cc811b5f417de30c631ace33a014791ab7ed0e529a2
 product: raycast
 product_name: Raycast
 record:
@@ -52,8 +52,8 @@ record:
   title: 6 Interface Experience changes in Raycast macos 0.61
   type: change
 related_changes:
-- '[[Changes/OpenCode/2026-05-20-2-interface-experience-changes-in-v1-15-6|2 Interface
-  Experience changes in v1.15.6]]'
+- '[[Changes/Raycast/2026-05-20-permissions-fixed-an-issue-where-raycast-would-not-open-system-settings-when-req|Permissions:
+  Fixed an issue where Raycast would not open System Settings…]]'
 - '[[Changes/Raycast/2026-05-20-2-interface-experience-changes-in-raycast-windows-0-61|2
   Interface Experience changes in Raycast windows 0.61]]'
 - '[[Changes/Raycast/2026-05-20-introducing-the-quick-fix-command-it-takes-your-selected-text-fixes-spelling-and|Introducing
@@ -69,6 +69,8 @@ type: change
 # 6 Interface Experience changes in Raycast macos 0.61
 
 **Raycast** · 2026-05-20 · [[Themes/interface-experience|Interface Experience]] · Digest · [Official source](https://www.raycast.com/changelog/macos/0-61) · from [[Releases/Raycast/raycast-2026-05-20-macos-0-61-08db3087|Raycast macos 0.61]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -92,7 +94,7 @@ Source: https://www.raycast.com/changelog/macos/0-61
 <!-- chronolog:begin region="context" -->
 ## Also in this release
 
-- [[Changes/Raycast/2026-05-20-permissions-fixed-an-issue-where-raycast-would-not-open-system-settings-when-req|Permissions: Fixed an issue where Raycast would not open System Settings…]] · Safety and Privacy
+- [[Changes/Raycast/2026-05-20-permissions-fixed-an-issue-where-raycast-would-not-open-system-settings-when-req|Permissions: Fixed an issue where Raycast would not open System Settings…]] · Interface Experience
 - [[Changes/Raycast/2026-05-20-applications-use-alternate-name-for-creator-studio-apps|Applications: Use alternate name for Creator Studio apps]] · Apps and Integrations
 - [[Changes/Raycast/2026-05-20-3-voice-and-audio-changes-in-raycast-macos-0-61|3 Voice and Audio changes in Raycast macos 0.61]] · Voice and Audio
 - [[Changes/Raycast/2026-05-20-core-allow-running-several-instances-of-raycast-with-different-users-in-the-cont|Core: Allow running several instances of Raycast with different users in the context…]] · Context Window
@@ -112,7 +114,7 @@ Source: https://www.raycast.com/changelog/macos/0-61
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

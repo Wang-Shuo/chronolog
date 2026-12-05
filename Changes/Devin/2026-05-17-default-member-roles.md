@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: b45f7230e130b7258b68ebf8b303cf7f7f40dda02934a277f326ee029acfa307
+machine_hash: ecf49952ca560ceec044ce48ab6c878a15a69c48ae882cc767d58f62de11a89e
 product: devin
 product_name: Devin
 record:
@@ -47,8 +47,8 @@ record:
   title: Default Member Roles
   type: change
 related_changes:
-- '[[Changes/Replit/2026-05-15-buy-enterprise-online-with-automated-sso-setup|Buy
-  Enterprise online with automated SSO setup]]'
+- '[[Changes/Devin/2026-05-13-enterprise-member-invite-acknowledgement|Enterprise
+  Member Invite Acknowledgement]]'
 - '[[Changes/Replit/2026-05-15-per-user-spend-limits-for-enterprise-workspaces|Per-user
   spend limits for Enterprise workspaces]]'
 - '[[Changes/Replit/2026-05-15-teams-and-enterprise|Teams and Enterprise]]'
@@ -63,6 +63,8 @@ type: change
 # Default Member Roles
 
 **Devin** · 2026-05-17 · [[Themes/enterprise-admin|Enterprise and Administration]] · Launch · [Official source](https://docs.devin.ai/release-notes/2026) · from [[Releases/Devin/devin-2026-05-17-2026-05-17-9d4e4821|Devin updates — 2026-05-17]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -99,7 +101,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
+- Earliest classified record in the tracked set (unreviewed): 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

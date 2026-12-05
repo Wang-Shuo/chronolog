@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 149274f31978c10af40002dc34282b732e0e058e56bceadd97ad8a3c221bc840
+machine_hash: 6eb97685e80e163e676d08a672fb613df5201a935c3b1f88ef10e9b4c0d4b47a
 product: devin
 product_name: Devin
 record:
@@ -45,10 +45,10 @@ record:
   title: Official Figma MCP Integration
   type: change
 related_changes:
-- '[[Changes/Claude Code/2026-06-10-3-apps-and-integrations-changes-in-v2-1-172|3
-  Apps and Integrations changes in v2.1.172]]'
 - '[[Changes/Devin/2026-06-10-improved-slack-message-rendering|Improved Slack Message
   Rendering]]'
+- '[[Changes/Devin/2026-06-10-sent-from-slack-teams-linear-indicator|"Sent from Slack/Teams/Linear"
+  Indicator]]'
 - '[[Changes/Devin/2026-06-10-echo-message-to-slack-toggle|Echo Message to Slack Toggle]]'
 source_release: '[[Releases/Devin/devin-2026-06-10-2026-06-10-11cd5a10|devin-2026-06-10-2026-06-10-11cd5a10]]'
 source_type: devin_changelog
@@ -61,6 +61,8 @@ type: change
 # Official Figma MCP Integration
 
 **Devin** · 2026-06-10 · [[Themes/apps-integrations|Apps and Integrations]] · Launch · [Official source](https://docs.devin.ai/release-notes/2026) · from [[Releases/Devin/devin-2026-06-10-2026-06-10-11cd5a10|Devin updates — 2026-06-10]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -73,7 +75,7 @@ type: change
 ## Also in this release
 
 - [[Changes/Devin/2026-06-10-improved-slack-message-rendering|Improved Slack Message Rendering]] · Apps and Integrations
-- [[Changes/Devin/2026-06-10-sent-from-slack-teams-linear-indicator|"Sent from Slack/Teams/Linear" Indicator]] · Collaboration
+- [[Changes/Devin/2026-06-10-sent-from-slack-teams-linear-indicator|"Sent from Slack/Teams/Linear" Indicator]] · Apps and Integrations
 - [[Changes/Devin/2026-06-10-success-confirmation-after-org-creation|Success Confirmation After Org Creation]] · Enterprise and Administration
 - [[Changes/Devin/2026-06-10-devin-review-pending-pr-reviews-canceled-on-new-commits|Devin Review: Pending PR Reviews Canceled on New Commits]] · Developer Workflow
 - [[Changes/Devin/2026-06-10-echo-message-to-slack-toggle|Echo Message to Slack Toggle]] · Apps and Integrations
@@ -89,7 +91,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

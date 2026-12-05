@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: b1ea61d978a348cb35dca5282864940a5b047183fc78eabdcd1aad670df4e7f4
+machine_hash: 42d0316bb2f34610e6d9ea78c1747292c7925dccfc01483058fd87cf14b79277
 product: devin
 product_name: Devin
 record:
@@ -45,11 +45,10 @@ record:
   title: Datadog Remote MCP Server
   type: change
 related_changes:
-- '[[Changes/Claude Code/2026-04-15-4-apps-and-integrations-changes-in-v2-1-110|4
-  Apps and Integrations changes in v2.1.110]]'
 - '[[Changes/Codex CLI/2026-04-15-9-apps-and-integrations-changes-in-rust-v0-121-0|9
   Apps and Integrations changes in rust-v0.121.0]]'
 - '[[Changes/Devin/2026-04-15-granola-mcp-server|Granola MCP Server]]'
+- '[[Changes/Devin/2026-04-15-acp-summarizer|ACP Summarizer]]'
 source_release: '[[Releases/Devin/devin-2026-04-15-2026-04-15-d55fb74d|devin-2026-04-15-2026-04-15-d55fb74d]]'
 source_type: devin_changelog
 theme: apps-integrations
@@ -61,6 +60,8 @@ type: change
 # Datadog Remote MCP Server
 
 **Devin** · 2026-04-15 · [[Themes/apps-integrations|Apps and Integrations]] · Launch · [Official source](https://docs.devin.ai/release-notes/2026) · from [[Releases/Devin/devin-2026-04-15-2026-04-15-d55fb74d|Devin updates — 2026-04-15]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -75,7 +76,7 @@ type: change
 - [[Changes/Devin/2026-04-15-inline-session-rename|Inline Session Rename]] · Interface Experience
 - [[Changes/Devin/2026-04-15-pagination-and-search-for-review-settings|Pagination and Search for Review Settings]] · Enterprise and Administration
 - [[Changes/Devin/2026-04-15-granola-mcp-server|Granola MCP Server]] · Apps and Integrations
-- [[Changes/Devin/2026-04-15-acp-summarizer|ACP Summarizer]] · Agent Mode
+- [[Changes/Devin/2026-04-15-acp-summarizer|ACP Summarizer]] · Apps and Integrations
 - [[Changes/Devin/2026-04-15-faster-sidebar-session-loading|Faster Sidebar Session Loading]] · Reliability and Performance
 - [[Changes/Devin/2026-04-15-close-pr-or-convert-to-draft-in-review-ui|Close PR or Convert to Draft in Review UI]] · Developer Workflow
 - [[Changes/Devin/2026-04-15-this-release-also-includes-a-range-of-smaller-fixes-and-polish-including-a-prope|This release also includes a range of smaller fixes and polish, including a proper…]] · Reliability and Performance
@@ -91,7 +92,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

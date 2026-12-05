@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 90171256e7d546c8f16dc1398ee4cd12847e4b5f1f1bc7f18d1d749ce11060f8
+machine_hash: 927d5a37b99b17678d23c166d5a2f9653a6312732857c22fb7040b287a25d614
 product: manus
 product_name: Manus
 record:
@@ -65,6 +65,8 @@ type: change
 # Introducing Manus video generation
 
 **Manus** · 2025-06-03 · [[Themes/multimodal|Multimodal Input]] · Launch · [Official source](https://www.manus.im/updates) · from [[Releases/Manus/manus-2025-06-03-4fbcddmmy8fw4r4xhzuznf-8744d935|Introducing Manus video generation.]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -89,7 +91,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

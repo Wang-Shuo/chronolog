@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: c1218926ea28dc459ce9189d7680daf89b3dfb1b2f648c6ae2de6c1f9841d5c8
+machine_hash: 80b92741e954d25563215a46b70844a32534fb35074a868e56cac1def04a7915
 product: kimi-code
 product_name: Kimi Code
 record:
@@ -46,10 +46,10 @@ record:
     behavior…
   type: change
 related_changes:
-- '[[Changes/Claude Code/2026-07-03-changed-askuserquestion-dialogs-to-no-longer-auto-continue-by-default-opt-into-a|Changed
-  AskUserQuestion dialogs to no longer auto-continue by default]]'
-- '[[Changes/Raycast/2026-07-03-ui-aligned-date-picker-icon-indicator-treatment-with-other-selects|UI
-  : Aligned date picker icon/indicator treatment with other selects]]'
+- '[[Changes/Raycast/2026-07-03-file-search-can-now-help-you-find-files-by-their-text-contents-662015|File
+  Search can now help you find files by their text contents]]'
+- '[[Changes/Raycast/2026-07-03-file-search-you-can-now-search-contents-of-text-documents-from-within-file-searc-8dbcea|File
+  Search : You can now search contents of text documents from within File Search…]]'
 - '[[Changes/Raycast/2026-07-03-ui-aligned-date-picker-icon-indicator-treatment-with-other-selects-cf97f3|UI
   : Aligned date picker icon/indicator treatment with other selects]]'
 source_release: '[[Releases/Kimi Code/kimi-code-2026-07-04-0-22-3-3fb42d7b|kimi-code-2026-07-04-0-22-3-3fb42d7b]]'
@@ -64,6 +64,8 @@ type: change
 # Revert the recent TUI transcript rendering changes to the original upstream behavior…
 
 **Kimi Code** · 2026-07-04 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://github.com/MoonshotAI/kimi-code/blob/main/docs/en/release-notes/changelog.md) · from [[Releases/Kimi Code/kimi-code-2026-07-04-0-22-3-3fb42d7b|Kimi Code 0.22.3 (2026-07-04)]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -89,7 +91,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

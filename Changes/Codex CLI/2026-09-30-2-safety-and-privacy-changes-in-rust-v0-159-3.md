@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 78ca5dd7e60ce60b5910df2606db287a35706e691dff710da2f3fa53b1c9ca65
+machine_hash: 6cfb9904104d0f662f1b708094d11ca68807b524642d79e59c4fbc2a55ce377d
 product: codex-cli
 product_name: Codex CLI
 record:
@@ -61,6 +61,8 @@ type: change
 # 2 Safety and Privacy changes in rust-v0.159.3
 
 **Codex CLI** · 2026-09-30 · [[Themes/safety-privacy|Safety and Privacy]] · Digest · [Official source](https://github.com/openai/codex/releases/tag/rust-v0.159.3) · from [[Releases/Codex CLI/codex-cli-2026-09-30-rust-v0-159-3-github-400492869-591040a4|0.159.3]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -81,13 +83,13 @@ Source: https://github.com/openai/codex/releases/tag/rust-v0.159.3
 ## Nearby in Safety and Privacy
 
 - Earlier: 2026-09-30 · Claude Code · [[Changes/Claude Code/2026-09-30-4-safety-and-privacy-changes-in-v2-1-286|4 Safety and Privacy changes in v2.1.286]]
-- Later: 2026-09-30 · Devin · [[Changes/Devin/2026-09-30-hardware-accelerated-emulators-in-sessions|Hardware-Accelerated Emulators in Sessions]]
+- Later: 2026-09-30 · Devin · [[Changes/Devin/2026-09-30-github-team-sync-managed-repository-access|GitHub Team Sync: Managed Repository Access]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

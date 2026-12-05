@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 8e1369d98baf9002ec4b2254c37444d6d4456d6ff41776c9f68536c76ee48297
+machine_hash: 0df98beee7d472efa29c59d38dc5e1736ca2c3270d25cb298c97cdb7244c6945
 product: raycast
 product_name: Raycast
 record:
@@ -73,6 +73,8 @@ type: change
 # The Keyboard Shortcut infrastructure has been revamped to support more shortcut…
 
 **Raycast** · 2025-10-27 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://www.raycast.com/changelog/windows/0-33) · from [[Releases/Raycast/raycast-2025-10-27-windows-0-33-0db75f68|Raycast windows 0.33]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -102,7 +104,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

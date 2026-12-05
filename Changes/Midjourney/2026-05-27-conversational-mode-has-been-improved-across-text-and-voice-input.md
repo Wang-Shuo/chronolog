@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: e750b40f68c461aad428298a8a84bfe32094ffaab882ed1ac9ec538dabbe2d4b
+machine_hash: 4b7743ff68b390564b7b3634dd5b6ad7e80b2191fab2c7ff3b6dbdba17f567a7
 product: midjourney
 product_name: Midjourney
 record:
@@ -62,6 +62,8 @@ type: change
 # Conversational mode has been improved across text and voice input
 
 **Midjourney** · 2026-05-27 · [[Themes/voice|Voice and Audio]] · [Official source](https://updates.midjourney.com/web-updates-5/) · from [[Releases/Midjourney/midjourney-2026-05-27-https-updates-midjourney-com-web-updates-5-254c7143|Web Updates]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -96,7 +98,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

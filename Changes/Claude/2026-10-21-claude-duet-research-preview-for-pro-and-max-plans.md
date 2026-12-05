@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: launch
-machine_hash: 0b91e0a1b85b2a4e2a2df373828168332ea8528e8f72389d79d5a70f682fe86d
+machine_hash: 013296d998f22d3f8f4a7a43e5791763ea529f080dd4539cdb46475864c32723
 product: claude
 product_name: Claude
 record:
@@ -63,6 +63,8 @@ type: change
 # Claude Duet research preview for Pro and Max plans
 
 **Claude** · 2026-10-21 · [[Themes/agent-mode|Agent Mode]] · Launch · [Official source](https://support.claude.com/en/articles/12138966-release-notes#h_fdbb85f303) · from [[Releases/Claude/claude-2026-10-21-2026-10-21-0cb42267|Claude updates — 2026-10-21]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -85,7 +87,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

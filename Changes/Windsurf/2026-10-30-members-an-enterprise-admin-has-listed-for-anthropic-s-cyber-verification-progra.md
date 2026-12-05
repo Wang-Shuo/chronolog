@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 0a0650b5daf975d1411f408d5572360f7815b5dde3135e0699a80a6519937678
+machine_hash: c0d2100e1169a31e31b27847f4a40bbfc09f77204f8485dd4d65991a801e0874
 product: windsurf
 product_name: Windsurf
 record:
@@ -78,6 +78,8 @@ type: change
 # Members an enterprise admin has listed for Anthropic's Cyber Verification Program…
 
 **Windsurf** · 2026-10-30 · [[Themes/enterprise-admin|Enterprise and Administration]] · [Official source](https://docs.devin.ai/desktop/changelog#v3-11-238) · from [[Releases/Windsurf/windsurf-2026-10-30-v3-11-238-024f2435|v3.11.238]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -100,7 +102,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
+- Earliest classified record in the tracked set (unreviewed): 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

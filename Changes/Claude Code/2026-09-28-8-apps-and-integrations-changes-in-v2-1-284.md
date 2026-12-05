@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 1aaa5d6b5464a6aea0798c7fa972238015499319bc0070cd5969de47ef8054e4
+machine_hash: ecfe06c8d79b60b63c017950d4a1772b7ffbb3de2813b253ef3ce3d5dc1b38fb
 product: claude-code
 product_name: Claude Code
 record:
@@ -67,11 +67,12 @@ record:
   title: 8 Apps and Integrations changes in v2.1.284
   type: change
 related_changes:
+- '[[Changes/OpenHands/2026-09-25-chore-deps-bump-openhands-extensions-to-0-24-0-by-devinvinson-in-https-github-co|chore(deps):
+  bump @openhands/extensions to 0.24.0]]'
 - '[[Changes/Replit/2026-09-25-build-and-test-airwallex-integrations|Build and test
   Airwallex integrations]]'
 - '[[Changes/Replit/2026-09-25-create-replit-apps-through-muse|Create Replit apps
   through Muse]]'
-- '[[Changes/Replit/2026-09-25-build-apps-for-meta-devices|Build apps for Meta devices]]'
 source_release: '[[Releases/Claude Code/claude-code-2026-09-28-v2-1-284-github-398457074-cbb49e49|claude-code-2026-09-28-v2-1-284-github-398457074-cbb49e49]]'
 source_type: github_releases
 theme: apps-integrations
@@ -83,6 +84,8 @@ type: change
 # 8 Apps and Integrations changes in v2.1.284
 
 **Claude Code** · 2026-09-28 · [[Themes/apps-integrations|Apps and Integrations]] · Digest · [Official source](https://github.com/anthropics/claude-code/releases/tag/v2.1.284) · from [[Releases/Claude Code/claude-code-2026-09-28-v2-1-284-github-398457074-cbb49e49|v2.1.284]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -130,14 +133,14 @@ Source: https://github.com/anthropics/claude-code/releases/tag/v2.1.284
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Apps and Integrations
 
-- Earlier: 2026-09-25 · Replit · [[Changes/Replit/2026-09-25-build-apps-for-meta-devices|Build apps for Meta devices]]
+- Earlier: 2026-09-25 · Replit · [[Changes/Replit/2026-09-25-create-replit-apps-through-muse|Create Replit apps through Muse]]
 - Later: 2026-09-28 · Codex CLI · [[Changes/Codex CLI/2026-09-28-13-apps-and-integrations-changes-in-rust-v0-158-0|13 Apps and Integrations changes in rust-v0.158.0]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

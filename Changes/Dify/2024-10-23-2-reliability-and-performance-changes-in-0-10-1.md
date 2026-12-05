@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: afc12eb6294b8231d6b05734d602ea6daca5d0b66ddb44dbe6611fd6ca87752e
+machine_hash: 698f5911c3a7abd62191b1e0dbe623265352e4412c3941b512dc711cfd3dc4d2
 product: dify
 product_name: Dify
 record:
@@ -65,6 +65,8 @@ type: change
 # 2 Reliability and Performance changes in 0.10.1
 
 **Dify** · 2024-10-23 · [[Themes/reliability-performance|Reliability and Performance]] · Digest · [Official source](https://github.com/langgenius/dify/releases/tag/0.10.1) · from [[Releases/Dify/dify-2024-10-23-0-10-1-github-181515566-42cf5148|v0.10.1]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -101,7 +103,7 @@ Source: https://github.com/langgenius/dify/releases/tag/0.10.1
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

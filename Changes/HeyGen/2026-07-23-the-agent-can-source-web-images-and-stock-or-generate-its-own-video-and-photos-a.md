@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: change
-machine_hash: 568c606dda47b81625ae9d5d58d78d3b0d4b3fe7c542300ab1c39d67fe51af6c
+machine_hash: dda85da8bc33f8a328855444e13435c658e5e651323a2b40c817c862130472a6
 product: heygen
 product_name: HeyGen
 record:
@@ -49,10 +49,10 @@ record:
     photos…
   type: change
 related_changes:
+- '[[Changes/Runway/2026-07-09-studio-s-timeline-editor-now-lives-inside-agent-so-you-can-generate-assemble-ref|Timeline
+  in Agent]]'
 - '[[Changes/OpenClaw/2026-07-13-after-one-generated-video-clip-is-ready-a-different-next-clip-can-start-immediat|After
   one generated video clip is ready, a different next clip can start immediately…]]'
-- '[[Changes/Runway/2026-07-21-two-new-lightweight-seedance-2-0-tiers-are-now-available-through-runway-mcp-seed|Seedance
-  2.0 Mini and Fast]]'
 - '[[Changes/Runway/2026-07-22-runway-mcp-now-supports-seedance-2-0-video-generation-in-4k-resolution-just-expl|Seedance
   2.0 4K]]'
 source_release: '[[Releases/HeyGen/heygen-2026-07-23-https-heygen-noticeable-news-publications-hyperframes-is-now-ins-73546d6b|heygen-2026-07-23-https-heygen-noticeable-news-publications-hyperframes-is-now-ins-73546d6b]]'
@@ -66,6 +66,8 @@ type: change
 # The agent can source web images and stock, or generate its own video and photos…
 
 **HeyGen** · 2026-07-23 · [[Themes/video-generation|Video Generation]] · [Official source](https://heygen.noticeable.news/publications/hyperframes-is-now-inside-video-agent) · from [[Releases/HeyGen/heygen-2026-07-23-https-heygen-noticeable-news-publications-hyperframes-is-now-ins-73546d6b|HyperFrames is now inside Video Agent]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -80,7 +82,7 @@ type: change
 - [[Changes/HeyGen/2026-07-23-the-video-agent-builds-a-complete-video-from-a-single-prompt-script-voiceover-av|The Video Agent builds a complete video from a single prompt]] · Multimodal Input
 - [[Changes/HeyGen/2026-07-23-2-agent-mode-changes-in-hyperframes-is-now-inside-video-agent|2 Agent Mode changes in HyperFrames is now inside Video Agent]] · Agent Mode
 - [[Changes/HeyGen/2026-07-23-your-avatar-still-delivers-the-script-in-your-face-and-voice-no-camera-required|Your avatar still delivers the script in your face and voice, no camera required]] · Voice and Audio
-- [[Changes/HeyGen/2026-07-23-result-one-prompt-produces-a-complete-video-presenter-b-roll-captions-music-and|Result: One prompt produces a complete video: presenter, B-roll, captions, music…]] · Music Generation
+- [[Changes/HeyGen/2026-07-23-result-one-prompt-produces-a-complete-video-presenter-b-roll-captions-music-and|Result: One prompt produces a complete video: presenter, B-roll, captions, music…]] · Video Generation
 - [[Changes/HeyGen/2026-07-23-graphics-are-built-in-html-not-selected-from-preset-templates-which-makes-them-f|Graphics are built in HTML, not selected from preset templates, which makes them…]] · Other changes
 <!-- chronolog:end -->
 
@@ -94,7 +96,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-10-21 · Descript · [[Changes/Descript/2020-10-21-descript-now-supports-additional-video-editing-features-to-help-you-create-profe|Descript now supports additional video editing features to help you create…]]
+- Earliest classified record in the tracked set (unreviewed): 2020-10-21 · Descript · [[Changes/Descript/2020-10-21-descript-now-supports-additional-video-editing-features-to-help-you-create-profe|Descript now supports additional video editing features to help you create…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

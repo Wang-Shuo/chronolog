@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: c61527e8f11558222205792607c16a27da1039cb0e1b809fd55d7ad4b02cb704
+machine_hash: 3fa18106fb903d4f15e3b745fcf87583f050c6e0be242af57a96e6b534f3ad5e
 product: notion
 product_name: Notion
 record:
@@ -65,6 +65,8 @@ type: change
 # Previews & mentions of Notion comments
 
 **Notion** · 2022-08-11 · [[Themes/context-window|Context Window]] · Launch · [Official source](https://www.notion.com/releases/2022-08-11) · from [[Releases/Notion/notion-2022-08-11-https-www-notion-com-releases-2022-08-11-ccc8ec72|Comment reactions, progress bars & more]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -81,7 +83,7 @@ type: change
 ## Also in this release
 
 - [[Changes/Notion/2022-08-11-1-page-limit-for-database-relations|1-page limit for database relations]] · Collaboration
-- [[Changes/Notion/2022-08-11-improved-reliability-of-sign-in-with-apple-on-ios|Improved reliability of Sign in with Apple on iOS]] · Account and Access
+- [[Changes/Notion/2022-08-11-improved-reliability-of-sign-in-with-apple-on-ios|Improved reliability of Sign in with Apple on iOS]] · Reliability and Performance
 - [[Changes/Notion/2022-08-11-align-images-and-other-embedded-content|Align images and other embedded content]] · Interface Experience
 - [[Changes/Notion/2022-08-11-show-numbers-formulas-as-progress-bars|Show numbers & formulas as progress bars]] · Editor Experience
 - [[Changes/Notion/2022-08-11-new-icon-set-for-pages-callouts|New icon set for pages & callouts]] · Editor Experience
@@ -100,7 +102,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -1,30 +1,20 @@
 ---
 card_id: gemini-cli-2026-02-18-c47491
 date: '2026-02-18'
-description: 'Gemini CLI · 2026-02-18 · Model Support: 11 changes in Release v0.29.0
+description: 'Gemini CLI · 2026-02-18 · Other changes: 11 changes in Release v0.29.0
   — Remove previewFeatures and default to Gemini 3 by @sehoon38 in…'
-diffusion:
-  first_in_tracked: '[[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We
-    made more improvements to the ChatGPT model!]]'
-  inference: No adoption, equivalence, or causation claim.
-  lag_days: 1136
-  relation: same-theme-chronology
-  role: later-observed
-  scope: tracked-products-only
-  theme: model-support
-  tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 5a2d0dcaca5a3bd54ee791be8f837fa9dfdf4bf47e12ca41ce36adc6a0c97bd6
+machine_hash: e03171a0d2bcd691d4850490f223f2d9b1196940be33d6f07c7a3c9408cfd84a
 product: gemini-cli
 product_name: Gemini CLI
 record:
   card_id: gemini-cli-2026-02-18-c47491
   comparison: ''
   date: '2026-02-18'
-  description: 'Gemini CLI — Release v0.29.0: 11 Model Support changes'
+  description: 'Gemini CLI — Release v0.29.0: 11 other changes'
   evidence:
   - quote: Remove previewFeatures and default to Gemini 3 by @sehoon38 in https://github.com/google-gemini/gemini-cli/pull/18414
     source_release: https://github.com/google-gemini/gemini-cli/releases/tag/v0.29.0
@@ -63,27 +53,22 @@ record:
   slug: 11-model-support-changes-in-v0-29-0
   source_release: gemini-cli-2026-02-18-v0-29-0-github-287470100-0bac8990
   source_type: github_releases
-  theme: model-support
-  title: 11 Model Support changes in v0.29.0
+  theme: uncategorized
+  theme_resolution: semantic-boundary-review-v1
+  theme_review_reason: semantic boundary requires source-context review
+  title: 11 other changes in v0.29.0
   type: change
-related_changes:
-- '[[Changes/AnythingLLM/2026-02-18-4-model-support-changes-in-v1-11-0|4 Model Support
-  changes in v1.11.0]]'
-- '[[Changes/Codex CLI/2026-02-18-2-model-support-changes-in-rust-v0-104-0|2 Model
-  Support changes in rust-v0.104.0]]'
-- '[[Changes/Cursor/2026-02-18-2-model-support-changes-in-cli-improvements-and-mermaid-ascii|2
-  Model Support changes in CLI Improvements and Mermaid ASCII…]]'
 source_release: '[[Releases/Gemini CLI/gemini-cli-2026-02-18-v0-29-0-github-287470100-0bac8990|gemini-cli-2026-02-18-v0-29-0-github-287470100-0bac8990]]'
 source_type: github_releases
-theme: model-support
-title: 11 Model Support changes in v0.29.0
+theme: uncategorized
+title: 11 other changes in v0.29.0
 type: change
 ---
 
 <!-- chronolog:begin region="header" -->
-# 11 Model Support changes in v0.29.0
+# 11 other changes in v0.29.0
 
-**Gemini CLI** · 2026-02-18 · [[Themes/model-support|Model Support]] · Digest · [Official source](https://github.com/google-gemini/gemini-cli/releases/tag/v0.29.0) · from [[Releases/Gemini CLI/gemini-cli-2026-02-18-v0-29-0-github-287470100-0bac8990|Release v0.29.0]]
+**Gemini CLI** · 2026-02-18 · Other changes · Digest · [Official source](https://github.com/google-gemini/gemini-cli/releases/tag/v0.29.0) · from [[Releases/Gemini CLI/gemini-cli-2026-02-18-v0-29-0-github-287470100-0bac8990|Release v0.29.0]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -117,7 +102,6 @@ Source: https://github.com/google-gemini/gemini-cli/releases/tag/v0.29.0
 <!-- chronolog:begin region="context" -->
 ## Also in this release
 
-- [[Changes/Gemini CLI/2026-02-18-3-context-window-changes-in-v0-29-0|3 Context Window changes in v0.29.0]] · Context Window
 - [[Changes/Gemini CLI/2026-02-18-feat-expand-verify-release-to-macos-and-windows-by-yunaseoul-in-https-github-com|feat: expand verify-release to macOS and Windows]] · Mobile and Desktop
 - [[Changes/Gemini CLI/2026-02-18-7-developer-workflow-changes-in-v0-29-0|7 Developer Workflow changes in v0.29.0]] · Developer Workflow
 - [[Changes/Gemini CLI/2026-02-18-2-editor-experience-changes-in-v0-29-0|2 Editor Experience changes in v0.29.0]] · Editor Experience
@@ -127,20 +111,16 @@ Source: https://github.com/google-gemini/gemini-cli/releases/tag/v0.29.0
 - [[Changes/Gemini CLI/2026-02-18-2-memory-and-personalization-changes-in-v0-29-0|2 Memory and Personalization changes in v0.29.0]] · Memory and Personalization
 - [[Changes/Gemini CLI/2026-02-18-8-agent-mode-changes-in-v0-29-0|8 Agent Mode changes in v0.29.0]] · Agent Mode
 - [[Changes/Gemini CLI/2026-02-18-feat-plan-add-positive-test-case-and-update-eval-stability-policy-by-jerop-in-ht|feat(plan): add positive test case and update eval stability policy]] · Reliability and Performance
+- [[Changes/Gemini CLI/2026-02-18-3-context-window-changes-in-v0-29-0|3 other changes in v0.29.0]] · Other changes
 - [[Changes/Gemini CLI/2026-02-18-65-other-changes-in-v0-29-0|65 other changes in v0.29.0]] · Other changes
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Model Support
 
-- Earlier: 2026-02-18 · Cursor · [[Changes/Cursor/2026-02-18-2-model-support-changes-in-cli-improvements-and-mermaid-ascii|2 Model Support changes in CLI Improvements and Mermaid ASCII…]]
-- Later: 2026-02-18 · Midjourney · [[Changes/Midjourney/2026-02-18-please-note|Please Note]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
-## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

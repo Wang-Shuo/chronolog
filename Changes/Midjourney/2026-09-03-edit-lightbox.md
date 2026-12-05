@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 87d08a24375cb55912cb06d2d0951258edc340c344c4b80175ce58bd12c0ed14
+machine_hash: f63e51d34bdc41050d1eb3442702377fd3f30a171c913dfc1a4b65d6f6b4df53
 product: midjourney
 product_name: Midjourney
 record:
@@ -77,6 +77,8 @@ type: change
 # EDIT-LIGHTBOX
 
 **Midjourney** · 2026-09-03 · [[Themes/editor-experience|Editor Experience]] · Launch · [Official source](https://updates.midjourney.com/alpha-changelog-9-2-26/) · from [[Releases/Midjourney/midjourney-2026-09-03-https-updates-midjourney-com-alpha-changelog-9-2-26-6e9a883f|Alpha Changelog - 9/2/26]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -103,7 +105,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

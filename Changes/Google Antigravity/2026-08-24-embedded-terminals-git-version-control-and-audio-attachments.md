@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 737403a36074e036ba575e97b2ade5b205bbb3458b513ee290f3a9354e5ac973
+machine_hash: 4ff4b9f6e088a0ad596a44c79a20129894e30d3f6bf223ce3a9659b6da0e1130
 product: google-antigravity
 product_name: Google Antigravity
 record:
@@ -47,10 +47,10 @@ record:
   title: Embedded Terminals, Git Version Control, and Audio Attachments
   type: change
 related_changes:
-- '[[Changes/Claude Code/2026-08-21-alpine-musl-builds-native-image-paste-clipboard-and-audio-capture-add-ons-now-lo|Alpine/musl
-  builds: native image paste, clipboard, and audio-capture add-ons now…]]'
-- '[[Changes/Cline/2026-08-21-stop-offering-image-voice-and-other-non-chat-models-in-chat-model-pickers|Stop
-  offering image, voice, and other non-chat models in chat model pickers]]'
+- '[[Changes/Wispr Flow/2026-08-21-dictate-through-any-mic-including-virtual-ones-desktop|Dictate
+  Through Any Mic, Including Virtual Ones (Desktop)]]'
+- '[[Changes/Wispr Flow/2026-08-21-reports-that-never-get-lost-android|Reports That
+  Never Get Lost (Android)]]'
 - '[[Changes/ElevenLabs/2026-08-24-python-sdk|Python SDK]]'
 source_release: '[[Releases/Google Antigravity/google-antigravity-2026-08-24-rel-hub-2-10-0-bac68ed9|google-antigravity-2026-08-24-rel-hub-2-10-0-bac68ed9]]'
 source_type: antigravity_changelog
@@ -63,6 +63,8 @@ type: change
 # Embedded Terminals, Git Version Control, and Audio Attachments
 
 **Google Antigravity** · 2026-08-24 · [[Themes/voice|Voice and Audio]] · Launch · [Official source](https://antigravity.google/releases?tab=hub&version=2.10.0) · from [[Releases/Google Antigravity/google-antigravity-2026-08-24-rel-hub-2-10-0-bac68ed9|HUB v2.10.0 — Embedded Terminals, Git Version Control, and Audio Attachments]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -93,7 +95,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

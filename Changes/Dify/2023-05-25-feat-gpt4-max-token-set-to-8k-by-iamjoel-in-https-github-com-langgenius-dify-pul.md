@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 78050e56ecb1e656d6d2daea965731ba2339dd82f44f70b73908b94f7681ff1a
+machine_hash: 4b100c7793b0e6c89562c23424828a965196e53e8fae5c8a930ebb1aa4ea1f59
 product: dify
 product_name: Dify
 record:
@@ -43,10 +43,10 @@ record:
   title: 'feat: gpt4 max token set to 8k'
   type: change
 related_changes:
-- '[[Changes/Cursor/2023-05-04-gpt-4-support-now-available-for-project-generation|GPT-4
-  support now available for project generation]]'
 - '[[Changes/Gemini/2023-05-15-more-concise-summaries|More concise summaries]]'
 - '[[Changes/Cursor/2023-05-20-upgrades-to-gpt-4-e59675|Upgrades to GPT-4]]'
+- '[[Changes/ChatGPT/2023-05-24-you-can-now-disable-your-chat-history-on-ios-conversations-started-on-your-devic|Disable
+  chat history on iOS]]'
 source_release: '[[Releases/Dify/dify-2023-05-25-0-2-2-github-104243099-ca2d5724|dify-2023-05-25-0-2-2-github-104243099-ca2d5724]]'
 source_type: github_releases
 theme: model-support
@@ -58,6 +58,8 @@ type: change
 # feat: gpt4 max token set to 8k
 
 **Dify** · 2023-05-25 · [[Themes/model-support|Model Support]] · [Official source](https://github.com/langgenius/dify/releases/tag/0.2.2) · from [[Releases/Dify/dify-2023-05-25-0-2-2-github-104243099-ca2d5724|Version 0.2.2]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -77,14 +79,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Model Support
 
-- Earlier: 2023-05-20 · Cursor · [[Changes/Cursor/2023-05-20-upgrades-to-gpt-4-e59675|Upgrades to GPT-4]]
+- Earlier: 2023-05-24 · ChatGPT · [[Changes/ChatGPT/2023-05-24-you-can-now-disable-your-chat-history-on-ios-conversations-started-on-your-devic|Disable chat history on iOS]]
 - Later: 2023-05-25 · Dify · [[Changes/Dify/2023-05-25-feat-generation-support-gpt4-by-iamjoel-in-https-github-com-langgenius-dify-pull|feat: generation support gpt4]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

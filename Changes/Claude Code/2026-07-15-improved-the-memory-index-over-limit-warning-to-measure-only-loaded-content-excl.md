@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: e61a23d54ddaa6f65e1481e496342e5c26a8eb4c80f8f772ab2528755fdcafc7
+machine_hash: 813fcb1a20045d60a926ba5cb9ae1a0c310813abfdd31a6b02bb27048031bb51
 product: claude-code
 product_name: Claude Code
 record:
@@ -43,8 +43,7 @@ record:
   title: Improved the memory index over-limit warning to measure only loaded content…
   type: change
 related_changes:
-- '[[Changes/OpenClaw/2026-07-13-136-memory-and-personalization-changes-in-v2026-7-1|136
-  Memory and Personalization changes in v2026.7.1]]'
+- '[[Changes/Claude/2026-07-10-updated-memory-for-claude|Updated memory for Claude]]'
 - '[[Changes/Claude Code/2026-07-14-memory-writes-that-leave-a-memory-md-index-over-its-read-limit-now-produce-an-ex|Memory
   writes that leave a MEMORY.md index over its read limit now produce…]]'
 - '[[Changes/ChatGPT/2026-07-15-we-re-increasing-the-character-limit-for-custom-instructions-in-chatgpt-plus-pro|Increased
@@ -60,6 +59,8 @@ type: change
 # Improved the memory index over-limit warning to measure only loaded content…
 
 **Claude Code** · 2026-07-15 · [[Themes/memory|Memory and Personalization]] · [Official source](https://github.com/anthropics/claude-code/releases/tag/v2.1.211) · from [[Releases/Claude Code/claude-code-2026-07-15-v2-1-211-github-354658856-71e66e57|v2.1.211]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -90,7 +91,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-20 · ChatGPT · [[Changes/ChatGPT/2023-07-20-we-re-starting-to-roll-out-custom-instructions-giving-you-more-control-over-chat-37833c|Custom instructions are rolling out in beta]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-20 · ChatGPT · [[Changes/ChatGPT/2023-07-20-we-re-starting-to-roll-out-custom-instructions-giving-you-more-control-over-chat-37833c|Custom instructions are rolling out in beta]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

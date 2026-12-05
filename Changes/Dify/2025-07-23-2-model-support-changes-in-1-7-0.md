@@ -1,31 +1,21 @@
 ---
 card_id: dify-2025-07-23-eebd4f
 date: '2025-07-23'
-description: 'Dify · 2025-07-23 · Model Support: 2 changes in v1.7.0 - Tool OAuth
+description: 'Dify · 2025-07-23 · Other changes: 2 changes in v1.7.0 - Tool OAuth
   & Plugin Auto-Upgrade Enhanced — **Model Selector and App Selector**: Problems with…'
-diffusion:
-  first_in_tracked: '[[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We
-    made more improvements to the ChatGPT model!]]'
-  inference: No adoption, equivalence, or causation claim.
-  lag_days: 926
-  relation: same-theme-chronology
-  role: later-observed
-  scope: tracked-products-only
-  theme: model-support
-  tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 503e374ed5b69ec49cc388f3d6dd0121536f42b5264a7454af5182f987ef475f
+machine_hash: 90f7e73ba7e43ef73e072318ddd4343b76c785cbe84d809546feb6c8dfda1b2f
 product: dify
 product_name: Dify
 record:
   card_id: dify-2025-07-23-eebd4f
   comparison: ''
   date: '2025-07-23'
-  description: 'Dify — v1.7.0 - Tool OAuth & Plugin Auto-Upgrade Enhanced: 2 Model
-    Support changes'
+  description: 'Dify — v1.7.0 - Tool OAuth & Plugin Auto-Upgrade Enhanced: 2 other
+    changes'
   evidence:
   - quote: '**Model Selector and App Selector**: Problems with selectors were eliminated
       by @hjlarry. #22291'
@@ -41,27 +31,22 @@ record:
   slug: 2-model-support-changes-in-1-7-0
   source_release: dify-2025-07-23-1-7-0-github-234517527-27158f09
   source_type: github_releases
-  theme: model-support
-  title: 2 Model Support changes in 1.7.0
+  theme: uncategorized
+  theme_resolution: semantic-boundary-review-v1
+  theme_review_reason: semantic boundary requires source-context review
+  title: 2 other changes in 1.7.0
   type: change
-related_changes:
-- '[[Changes/Cline/2025-07-22-separate-plan-act-model-settings-by-celestial-vault-in-https-github-com-cline-cl|Separate
-  plan act model settings]]'
-- '[[Changes/LM Studio/2025-07-22-added-think-toggle-button-into-chat-input-for-models-that-support-turning-thinki|Added
-  "Think" toggle button into chat input for models that support turning thinking…]]'
-- '[[Changes/Cline/2025-07-23-adding-support-for-new-models-qwen-3-models-on-qwen-provider-by-arafatkatze-in-h|Adding
-  support for new models Qwen 3 models on Qwen provider]]'
 source_release: '[[Releases/Dify/dify-2025-07-23-1-7-0-github-234517527-27158f09|dify-2025-07-23-1-7-0-github-234517527-27158f09]]'
 source_type: github_releases
-theme: model-support
-title: 2 Model Support changes in 1.7.0
+theme: uncategorized
+title: 2 other changes in 1.7.0
 type: change
 ---
 
 <!-- chronolog:begin region="header" -->
-# 2 Model Support changes in 1.7.0
+# 2 other changes in 1.7.0
 
-**Dify** · 2025-07-23 · [[Themes/model-support|Model Support]] · Digest · [Official source](https://github.com/langgenius/dify/releases/tag/1.7.0) · from [[Releases/Dify/dify-2025-07-23-1-7-0-github-234517527-27158f09|v1.7.0 - Tool OAuth & Plugin Auto-Upgrade Enhanced]]
+**Dify** · 2025-07-23 · Other changes · Digest · [Official source](https://github.com/langgenius/dify/releases/tag/1.7.0) · from [[Releases/Dify/dify-2025-07-23-1-7-0-github-234517527-27158f09|v1.7.0 - Tool OAuth & Plugin Auto-Upgrade Enhanced]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -91,16 +76,11 @@ Source: https://github.com/langgenius/dify/releases/tag/1.7.0
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Model Support
 
-- Earlier: 2025-07-23 · Cline · [[Changes/Cline/2025-07-23-adding-support-for-new-models-qwen-3-models-on-qwen-provider-by-arafatkatze-in-h|Adding support for new models Qwen 3 models on Qwen provider]]
-- Later: 2025-07-24 · OpenHands · [[Changes/OpenHands/2025-07-24-2-model-support-changes-in-0-50-0|2 Model Support changes in 0.50.0]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
-## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

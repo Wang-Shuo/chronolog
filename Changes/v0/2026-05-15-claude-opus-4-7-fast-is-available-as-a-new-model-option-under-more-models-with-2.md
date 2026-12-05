@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: aefb5f4abf33d2f513e2527a88d810af9791ecb3ff9b487aedab57454c3267ff
+machine_hash: 7892a1eab4645513b48253bcffcbc90dd60870a7e74e138c13e8583b821fa5ca
 product: v0
 product_name: v0
 record:
@@ -74,6 +74,8 @@ type: change
 # Claude Opus 4.7 Fast is available as a new model option under…
 
 **v0** · 2026-05-15 · [[Themes/model-support|Model Support]] · [Official source](https://v0.app/changelog#2026-05-15) · from [[Releases/v0/v0-2026-05-15-2026-05-15-d142aa2e|Claude Opus 4.7 Fast, agent browser screenshots, and more]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -106,7 +108,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

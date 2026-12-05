@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: fa8314117cf1c0cbad82e37820a474085551889b0d164888a0adfd16fe19fd32
+machine_hash: a7e8fcfda5cf75d89ad70e916b96214c82b78d98a8e82445f7737aab8278458d
 product: deepseek-api
 product_name: DeepSeek API
 record:
@@ -65,6 +65,8 @@ type: change
 # deepseek-reasoner
 
 **DeepSeek API** · 2025-01-20 · [[Themes/model-support|Model Support]] · Launch · [Official source](https://api-docs.deepseek.com/updates/#date-2025-01-20) · from [[Releases/DeepSeek API/deepseek-api-2025-01-20-2025-01-20-be284629|DeepSeek API updates — 2025-01-20]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -89,7 +91,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

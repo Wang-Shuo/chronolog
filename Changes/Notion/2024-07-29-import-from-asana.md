@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 7a89b59cd97f8845b44e137fb0bfdaee36030eede61bd7f380138870453b8cf5
+machine_hash: 48ae19ea910e38409516c14cc2e9fb4da3fa461d09c8d34007b32635eaa6613c
 product: notion
 product_name: Notion
 record:
@@ -67,6 +67,8 @@ type: change
 # Import from Asana
 
 **Notion** · 2024-07-29 · [[Themes/collaboration|Collaboration]] · Launch · [Official source](https://www.notion.com/releases/2024-07-29) · from [[Releases/Notion/notion-2024-07-29-https-www-notion-com-releases-2024-07-29-6cd461d8|Notion 2.43: Suggested edits + new Notion AI features]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -95,7 +97,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
+- Earliest classified record in the tracked set (unreviewed): 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: dfe6823f923329fb59044b08a80409b4c81736cd2144da464958ddc7b58926a3
+machine_hash: f89f187403c21056fd996914a70889e313c9e4f9555dd913e1b28f5c243afdcd
 product: gemini-cli
 product_name: Gemini CLI
 record:
@@ -45,9 +45,10 @@ record:
     1)'
   type: change
 related_changes:
+- '[[Changes/ChatGPT/2025-10-23-content-creation-apply-project-specific-instructions-to-keep-tone-and-style-cons|Content
+  creation: Apply project-specific instructions to keep tone and style…]]'
 - '[[Changes/Cursor/2025-10-29-shareable-team-commands|Shareable Team Commands]]'
 - '[[Changes/Cursor/2025-10-29-audit-log|Audit Log]]'
-- '[[Changes/Cursor/2025-10-29-team-commands|Team Commands]]'
 source_release: '[[Releases/Gemini CLI/gemini-cli-2025-10-29-v0-11-0-github-258016924-cf04d23a|gemini-cli-2025-10-29-v0-11-0-github-258016924-cf04d23a]]'
 source_type: github_releases
 theme: collaboration
@@ -60,6 +61,8 @@ type: change
 # refactor(logging): Centralize all console messaging to a shared logger (part 1)
 
 **Gemini CLI** · 2025-10-29 · [[Themes/collaboration|Collaboration]] · [Official source](https://github.com/google-gemini/gemini-cli/releases/tag/v0.11.0) · from [[Releases/Gemini CLI/gemini-cli-2025-10-29-v0-11-0-github-258016924-cf04d23a|Release v0.11.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,14 +89,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Collaboration
 
-- Earlier: 2025-10-29 · Cursor · [[Changes/Cursor/2025-10-29-team-commands|Team Commands]]
+- Earlier: 2025-10-29 · Cursor · [[Changes/Cursor/2025-10-29-audit-log|Audit Log]]
 - Later: 2025-11-05 · Lovable · [[Changes/Lovable/2025-11-05-request-access-to-private-projects|Request access to private projects]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
+- Earliest classified record in the tracked set (unreviewed): 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

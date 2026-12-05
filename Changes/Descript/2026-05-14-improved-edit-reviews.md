@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 8b486f929e707955f1cf3ea36bbad828da705f23b34e320453b538cb3e2ac5b4
+machine_hash: 3b322196d64bf65c2a4ae112b9233022101c93518fd4e2853049fd6be9a734be
 product: descript
 product_name: Descript
 record:
@@ -56,8 +56,7 @@ record:
   title: Improved edit reviews
   type: change
 related_changes:
-- '[[Changes/Krea/2026-05-13-recipients-can-generate-using-your-moodboard-but-not-edit-it|Recipients
-  can generate using your moodboard, but not edit it]]'
+- '[[Changes/ElevenLabs/2026-05-13-workspaces|Workspaces]]'
 - '[[Changes/Notion/2026-05-13-manage-all-connections-from-one-tab|Manage all connections
   from one tab]]'
 - '[[Changes/OpenCode/2026-05-13-core-autocomplete-configured-mentions-in-prompts|Core
@@ -73,6 +72,8 @@ type: change
 # Improved edit reviews
 
 **Descript** · 2026-05-14 · [[Themes/editor-experience|Editor Experience]] · [Official source](https://feedback.descript.com/changelog/the-descript-telethon-begins-but-first-releases) · from [[Releases/Descript/descript-2026-05-14-6a05e75cbbef22ce4b0633c9-b87fafc2|The Descript Telethon begins, but first... releases]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -109,7 +110,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

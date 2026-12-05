@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: d48953288fb2a1cb5277d91aeed29aefbbf8adfd71d7694575ef944ea5fd9e7b
+machine_hash: 87ca3a4706d796786450a8791b76124710b4f8a5f21f500600b52b474f982cf3
 product: windsurf
 product_name: Windsurf
 record:
@@ -63,6 +63,8 @@ type: change
 # 2 Developer Workflow changes in v3.11.228
 
 **Windsurf** · 2026-10-26 · [[Themes/developer-workflow|Developer Workflow]] · Digest · [Official source](https://docs.devin.ai/desktop/changelog#v3-11-228) · from [[Releases/Windsurf/windsurf-2026-10-26-v3-11-228-40b60cc1|v3.11.228]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -95,7 +97,7 @@ Source: https://docs.devin.ai/desktop/changelog#v3-11-228
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
+- Earliest classified record in the tracked set (unreviewed): 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

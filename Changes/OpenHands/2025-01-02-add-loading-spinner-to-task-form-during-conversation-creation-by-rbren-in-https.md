@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 7020c5a31319538b0498a73e896f7dd44f422d5377cbf11f8c26f81e77a6c1fe
+machine_hash: acdfdaf1bdd0de6c097d782e41fcb76684c63178bde2209826feed4d622f410e
 product: openhands
 product_name: OpenHands
 record:
@@ -44,9 +44,8 @@ record:
   title: Add loading spinner to task form during conversation creation
   type: change
 related_changes:
-- "[[Changes/Open WebUI/2024-12-25-quick-screen-capture-button-effortlessly-capture-your-screen-with-a-single-click|\U0001F4F8
-  Quick Screen Capture Button]]"
 - '[[Changes/Aider/2024-12-26-https-aider-chat-history-html|(source link)]]'
+- '[[Changes/Replit/2024-12-27-build-notifications|Build notifications]]'
 - '[[Changes/Open WebUI/2024-12-31-2-interface-experience-changes-in-v0-5-3|2 Interface
   Experience changes in v0.5.3]]'
 source_release: '[[Releases/OpenHands/openhands-2025-01-02-0-18-0-github-192952809-1aa435e2|openhands-2025-01-02-0-18-0-github-192952809-1aa435e2]]'
@@ -60,6 +59,8 @@ type: change
 # Add loading spinner to task form during conversation creation
 
 **OpenHands** · 2025-01-02 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://github.com/OpenHands/OpenHands/releases/tag/0.18.0) · from [[Releases/OpenHands/openhands-2025-01-02-0-18-0-github-192952809-1aa435e2|0.18.0 - 2025-01-02]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -84,7 +85,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

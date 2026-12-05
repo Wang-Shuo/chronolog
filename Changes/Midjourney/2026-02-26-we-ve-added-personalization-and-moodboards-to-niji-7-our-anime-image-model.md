@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: e53286c1e0ea120635e3717d93aec0169ea1287e78f3d0a79baa660f6d805949
+machine_hash: 4005823ec6ade2883332f4452dc2ecfd2e46bead7f53eaa6a3befc112b1a5b9f
 product: midjourney
 product_name: Midjourney
 record:
@@ -71,6 +71,8 @@ type: change
 # Midjourney adds Personalization and Moodboards to niji 7 (our anime image model)
 
 **Midjourney** · 2026-02-26 · [[Themes/memory|Memory and Personalization]] · [Official source](https://updates.midjourney.com/personalization-and-web-updates/) · from [[Releases/Midjourney/midjourney-2026-02-26-https-updates-midjourney-com-personalization-and-web-updates-4b8b3430|Personalization and Web Updates]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -98,7 +100,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-20 · ChatGPT · [[Changes/ChatGPT/2023-07-20-we-re-starting-to-roll-out-custom-instructions-giving-you-more-control-over-chat-37833c|Custom instructions are rolling out in beta]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-20 · ChatGPT · [[Changes/ChatGPT/2023-07-20-we-re-starting-to-roll-out-custom-instructions-giving-you-more-control-over-chat-37833c|Custom instructions are rolling out in beta]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

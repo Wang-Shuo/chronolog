@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 4a9bdb9c4b0a6b854538f76ccf1565f8e8e6401420e39e5ac1bf9ad53ee1c7ab
+machine_hash: 5ac6c7e3409b5b0d29e756b3634eb0e3621503a5fe3ea8cfbe3d0cb3b25dad14
 product: devin
 product_name: Devin
 record:
@@ -47,9 +47,10 @@ record:
   title: Skills Support
   type: change
 related_changes:
+- '[[Changes/Cline/2026-02-12-telemetry-route-posthog-networking-through-proxy-aware-shared-fetch-and-ensure-t|Telemetry:
+  route PostHog networking through proxy-aware shared fetch and ensure…]]'
 - '[[Changes/Open WebUI/2026-02-12-2-collaboration-changes-in-v0-8-0|2 Collaboration
   changes in v0.8.0]]'
-- '[[Changes/Windsurf/2026-02-12-enterprise-team-improvements|Enterprise & Team Improvements]]'
 - '[[Changes/ChatGPT/2026-02-13-cleaner-select-all-behavior-cmd-a-cmd-a-now-selects-only-the-conversation-conten|Cleaner
   “Select All” behavior (Cmd+A)]]'
 source_release: '[[Releases/Devin/devin-2026-02-13-2026-02-13-6a679506|devin-2026-02-13-2026-02-13-6a679506]]'
@@ -63,6 +64,8 @@ type: change
 # Skills Support
 
 **Devin** · 2026-02-13 · [[Themes/collaboration|Collaboration]] · Launch · [Official source](https://docs.devin.ai/release-notes/2026) · from [[Releases/Devin/devin-2026-02-13-2026-02-13-6a679506|Devin updates — 2026-02-13]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -92,7 +95,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
+- Earliest classified record in the tracked set (unreviewed): 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

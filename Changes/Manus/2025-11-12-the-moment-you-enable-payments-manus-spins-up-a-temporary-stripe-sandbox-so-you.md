@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 60fe7c6f6dd555f40437134cfa123f389a23cadd29b587d73e68eb3c94514b61
+machine_hash: 23dfe2a87c872aadb0bc29293f06fedd589daf19498f8b2ef395e466b5c7cedd
 product: manus
 product_name: Manus
 record:
@@ -61,6 +61,8 @@ type: change
 # Start testing payments instantly with Stripe
 
 **Manus** · 2025-11-12 · [[Themes/safety-privacy|Safety and Privacy]] · [Official source](https://www.manus.im/updates) · from [[Releases/Manus/manus-2025-11-12-l6r3ownve66b5b6zixbdk5-8f3ad543|Start testing payments instantly with Stripe]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -83,7 +85,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

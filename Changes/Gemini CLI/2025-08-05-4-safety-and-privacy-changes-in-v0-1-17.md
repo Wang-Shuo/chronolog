@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: b114a4f517eeb27a4c435957ffddee032aea57c86dc13e2064b1af89188d122a
+machine_hash: 0cbb58d08830ef475fe0a69d189478cb645f1465432edbf95e5772e1775a4a59
 product: gemini-cli
 product_name: Gemini CLI
 record:
@@ -65,6 +65,8 @@ type: change
 # 4 Safety and Privacy changes in v0.1.17
 
 **Gemini CLI** · 2025-08-05 · [[Themes/safety-privacy|Safety and Privacy]] · Digest · [Official source](https://github.com/google-gemini/gemini-cli/releases/tag/v0.1.17) · from [[Releases/Gemini CLI/gemini-cli-2025-08-05-v0-1-17-github-237516230-dacc1754|Release v0.1.17]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,15 +89,15 @@ Source: https://github.com/google-gemini/gemini-cli/releases/tag/v0.1.17
 - [[Changes/Gemini CLI/2025-08-05-2-interface-experience-changes-in-v0-1-17|2 Interface Experience changes in v0.1.17]] · Interface Experience
 - [[Changes/Gemini CLI/2025-08-05-6-agent-mode-changes-in-v0-1-17|6 Agent Mode changes in v0.1.17]] · Agent Mode
 - [[Changes/Gemini CLI/2025-08-05-2-memory-and-personalization-changes-in-v0-1-17|2 Memory and Personalization changes in v0.1.17]] · Memory and Personalization
-- [[Changes/Gemini CLI/2025-08-05-20-model-support-changes-in-v0-1-17|20 Model Support changes in v0.1.17]] · Model Support
 - [[Changes/Gemini CLI/2025-08-05-30-developer-workflow-changes-in-v0-1-17|30 Developer Workflow changes in v0.1.17]] · Developer Workflow
-- [[Changes/Gemini CLI/2025-08-05-3-context-window-changes-in-v0-1-17|3 Context Window changes in v0.1.17]] · Context Window
 - [[Changes/Gemini CLI/2025-08-05-26-editor-experience-changes-in-v0-1-17|26 Editor Experience changes in v0.1.17]] · Editor Experience
 - [[Changes/Gemini CLI/2025-08-05-6-automation-and-scheduling-changes-in-v0-1-17|6 Automation and Scheduling changes in v0.1.17]] · Automation and Scheduling
 - [[Changes/Gemini CLI/2025-08-05-24-apps-and-integrations-changes-in-v0-1-17|24 Apps and Integrations changes in v0.1.17]] · Apps and Integrations
 - [[Changes/Gemini CLI/2025-08-05-6-account-and-access-changes-in-v0-1-17|6 Account and Access changes in v0.1.17]] · Account and Access
 - [[Changes/Gemini CLI/2025-08-05-2-reliability-and-performance-changes-in-v0-1-17|2 Reliability and Performance changes in v0.1.17]] · Reliability and Performance
 - [[Changes/Gemini CLI/2025-08-05-2-mobile-and-desktop-changes-in-v0-1-17|2 Mobile and Desktop changes in v0.1.17]] · Mobile and Desktop
+- [[Changes/Gemini CLI/2025-08-05-20-model-support-changes-in-v0-1-17|20 other changes in v0.1.17]] · Other changes
+- [[Changes/Gemini CLI/2025-08-05-3-context-window-changes-in-v0-1-17|3 other changes in v0.1.17]] · Other changes
 - [[Changes/Gemini CLI/2025-08-05-102-other-changes-in-v0-1-17|102 other changes in v0.1.17]] · Other changes
 <!-- chronolog:end -->
 
@@ -109,7 +111,7 @@ Source: https://github.com/google-gemini/gemini-cli/releases/tag/v0.1.17
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

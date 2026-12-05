@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 0f0e9765c6aa78368ba87b866d0fe7ec3d14ed87f813ecb5290c239a9fa2c783
+machine_hash: abe04aed8c9a3aa22daea74b41875637eab02290e21b627c503f04f163b963ae
 product: opencode
 product_name: OpenCode
 record:
@@ -72,6 +72,8 @@ type: change
 # Core Added connector-based authentication flows and support for stored provider…
 
 **OpenCode** · 2026-06-12 · [[Themes/account-access|Account and Access]] · [Official source](https://opencode.ai/changelog/v1.17.4) · from [[Releases/OpenCode/opencode-2026-06-12-v1-17-4-8588f84b|v1.17.4]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -100,7 +102,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

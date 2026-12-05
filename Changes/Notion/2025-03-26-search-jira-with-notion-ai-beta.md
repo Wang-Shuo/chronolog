@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: a3276f44b9b67e0828ec4bb4fe98f9fb2ef96362488125128b076e905c510d2f
+machine_hash: 22560d1536c645feb723e99b1d641a144699a123dd7b66c116e7fa189452b55f
 product: notion
 product_name: Notion
 record:
@@ -63,6 +63,8 @@ type: change
 # Search Jira with Notion AI beta
 
 **Notion** · 2025-03-26 · [[Themes/collaboration|Collaboration]] · Launch · [Official source](https://www.notion.com/releases/2025-03-26) · from [[Releases/Notion/notion-2025-03-26-https-www-notion-com-releases-2025-03-26-3cd33458|Notion 2.49: Page verification, Notion Forms with conditional logic, and more!]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -92,7 +94,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
+- Earliest classified record in the tracked set (unreviewed): 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

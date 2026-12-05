@@ -15,7 +15,7 @@ coverage:
 created: '2023-08-03'
 date: '2026-11-06'
 description: 'Superwhisper: 292 archived releases and 442 tracked changes.'
-machine_hash: 41353da97eef449f1b1bacb45f0eba3193c4c53e5c3bcb0eb6a8aac85cd611b4
+machine_hash: c10a3f55e6efbd672dfd39e7bcf2d5a426862d2687688c404c702f27e441666b
 modified: '2026-11-06'
 product: superwhisper
 product_name: Superwhisper
@@ -30,18 +30,16 @@ top_themes:
 - reliability-performance
 - mobile-desktop
 - apps-integrations
+- context-window
 - agent-mode
 - editor-experience
-- context-window
 - safety-privacy
 - collaboration
 - file-data
-- music-generation
-- memory
 - automation-scheduling
 - accessibility-localization
-- multimodal
 - pricing-model
+- memory
 - account-access
 - search-browsing
 - enterprise-admin
@@ -86,15 +84,15 @@ No reviewed eras assigned yet. The release archive below is chronological.
 
 ## Themes
 <!-- chronolog:begin region="themes" -->
-- [[Themes/model-support|Model Support]] · 107 cards · ████████████
+- [[Themes/model-support|Model Support]] · 108 cards · ████████████
 - [[Themes/voice|Voice and Audio]] · 72 cards · ████████
-- [[Themes/interface-experience|Interface Experience]] · 47 cards · █████
-- [[Themes/reliability-performance|Reliability and Performance]] · 45 cards · █████
-- [[Themes/mobile-desktop|Mobile and Desktop]] · 13 cards · █
-- [[Themes/apps-integrations|Apps and Integrations]] · 9 cards · █
-- [[Themes/agent-mode|Agent Mode]] · 8 cards · █
+- [[Themes/interface-experience|Interface Experience]] · 50 cards · ██████
+- [[Themes/reliability-performance|Reliability and Performance]] · 46 cards · █████
+- [[Themes/mobile-desktop|Mobile and Desktop]] · 12 cards · █
+- [[Themes/apps-integrations|Apps and Integrations]] · 10 cards · █
+- [[Themes/agent-mode|Agent Mode]] · 7 cards · █
 - [[Themes/context-window|Context Window]] · 7 cards · █
-- Other changes · 106 cards
+- Other changes · 107 cards
 <!-- chronolog:end -->
 
 ## Recent releases
@@ -442,7 +440,7 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2026-10-28 · Other changes: [[Changes/Superwhisper/2026-10-28-4-other-changes-in-superwhisper-macos-3-1-0|4 other changes in Superwhisper macOS 3.1.0]]
 - 2026-10-28 · Mobile and Desktop: [[Changes/Superwhisper/2026-10-28-updated-app-icon-style-to-match-macos-dark-mode|Updated app icon style to match macOS dark mode]]
 - 2026-10-28 · Safety and Privacy: [[Changes/Superwhisper/2026-10-28-2-safety-and-privacy-changes-in-superwhisper-macos-3-1-0|2 Safety and Privacy changes in Superwhisper macOS 3.1.0]]
-- 2026-10-28 · Music Generation: [[Changes/Superwhisper/2026-10-28-muffle-now-works-alongside-finetune-and-soundsource-and-steps-aside-for-backgrou|Muffle now works alongside FineTune and SoundSource, and steps aside for Background Music]]
+- 2026-10-28 · Apps and Integrations: [[Changes/Superwhisper/2026-10-28-muffle-now-works-alongside-finetune-and-soundsource-and-steps-aside-for-backgrou|Muffle now works alongside FineTune and SoundSource, and steps aside for Background Music]]
 - 2026-10-26 · Voice and Audio: [[Changes/Superwhisper/2026-10-26-transcribe-audio-files-shared-from-other-apps|Transcribe audio files shared from other apps]]
 - 2026-10-26 · Other changes: [[Changes/Superwhisper/2026-10-26-the-floating-bubble-now-docks-to-the-edge-of-the-screen-switch-modes-right-from|The floating bubble now docks to the edge of the screen]]
 - 2026-10-26 · Safety and Privacy: [[Changes/Superwhisper/2026-10-26-security-fixes|Security fixes]]
@@ -482,7 +480,7 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2026-09-14 · Reliability and Performance: [[Changes/Superwhisper/2026-09-14-faster-offline-model-startup|Faster offline model startup]]
 - 2026-09-09 · Reliability and Performance: [[Changes/Superwhisper/2026-09-09-keyboard-x-local-model-speed-improvements|Keyboard x Local Model speed improvements]]
 - 2026-09-09 · Mobile and Desktop: [[Changes/Superwhisper/2026-09-09-superwhisper-is-now-available-on-android-tap-the-floating-bubble-to-dictate-into|Superwhisper is now available on Android]]
-- 2026-09-04 · Memory and Personalization: [[Changes/Superwhisper/2026-09-04-lower-memory-use-during-long-recordings|Lower memory use during long recordings]]
+- 2026-09-04 · Reliability and Performance: [[Changes/Superwhisper/2026-09-04-lower-memory-use-during-long-recordings|Lower memory use during long recordings]]
 - 2026-09-04 · Model Support: [[Changes/Superwhisper/2026-09-04-significant-mode-model-switching-improvements|Significant mode/model switching improvements]]
 - 2026-09-03 · Voice and Audio: [[Changes/Superwhisper/2026-09-03-your-clipboard-contents-are-now-preserved-after-dictation-by-default|Your clipboard contents are now preserved after dictation by default]]
 - 2026-09-03 · Other changes: [[Changes/Superwhisper/2026-09-03-silence-removal-is-now-enabled-by-default-for-cleaner-transcriptions-you-can-tur|Silence removal is now enabled by default for cleaner transcriptions]]
@@ -529,7 +527,7 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2026-07-29 · Voice and Audio: [[Changes/Superwhisper/2026-07-29-mlx-voice-models-are-now-hidden-on-intel-macs-where-they-aren-t-supported|MLX voice models are now hidden on Intel Macs, where they aren't supported]]
 - 2026-07-29 · Model Support: [[Changes/Superwhisper/2026-07-29-2-model-support-changes-in-superwhisper-macos-2-17-0|2 Model Support changes in Superwhisper macOS 2.17.0]]
 - 2026-07-29 · Agent Mode: [[Changes/Superwhisper/2026-07-29-grok-build-is-now-supported-as-a-coding-agent-in-the-app|Grok build is now supported as a coding agent in the app]]
-- 2026-07-27 · Voice and Audio: [[Changes/Superwhisper/2026-07-27-new-cohere-transcribe-voice-model-on-device|New Cohere Transcribe voice model (on-device)]]
+- 2026-07-27 · Model Support: [[Changes/Superwhisper/2026-07-27-new-cohere-transcribe-voice-model-on-device|New Cohere Transcribe voice model (on-device)]]
 - 2026-07-22 · Other changes: [[Changes/Superwhisper/2026-07-22-bottom-bar-buttons-are-now-clickable-across-the-full-height-of-the-bar-for-easie|Bottom bar buttons are now clickable across the full height of the bar for easier access]]
 - 2026-07-20 · Model Support: [[Changes/Superwhisper/2026-07-20-experimental-s1-mini-model-and-tone-settings-for-more-control-over-your-transcri|Experimental S1-mini model and Tone settings for more control over your transcriptions]]
 - 2026-07-20 · Reliability and Performance: [[Changes/Superwhisper/2026-07-20-refined-the-typing-speed-test-and-stat-sharing-controls|Refined the typing speed test and stat sharing controls]]
@@ -549,7 +547,7 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2026-07-06 · Reliability and Performance: [[Changes/Superwhisper/2026-07-06-faster-pasting-time-to-paste-latency-reduced-by-300ms|Faster pasting — time to paste latency reduced by 300ms]]
 - 2026-07-06 · Other changes: [[Changes/Superwhisper/2026-07-06-4-other-changes-in-superwhisper-macos-2-16-2|4 other changes in Superwhisper macOS 2.16.2]]
 - 2026-07-06 · Voice and Audio: [[Changes/Superwhisper/2026-07-06-improved-transcription-accuracy-with-enhanced-vocabulary-support-and-forced-alig|Improved transcription accuracy with enhanced vocabulary support and forced…]]
-- 2026-07-06 · Agent Mode: [[Changes/Superwhisper/2026-07-06-agent-escape-enter-shortcuts-now-respond-only-when-the-relevant-window-is-focuse|Agent Escape/Enter shortcuts now respond only when the relevant window is focused]]
+- 2026-07-06 · Interface Experience: [[Changes/Superwhisper/2026-07-06-agent-escape-enter-shortcuts-now-respond-only-when-the-relevant-window-is-focuse|Agent Escape/Enter shortcuts now respond only when the relevant window is focused]]
 - 2026-07-06 · Mobile and Desktop: [[Changes/Superwhisper/2026-07-06-now-requires-macos-14-or-later|Now requires macOS 14 or later]]
 - 2026-06-22 · Voice and Audio: [[Changes/Superwhisper/2026-06-22-2-voice-and-audio-changes-in-superwhisper-windows-1-5-1|2 Voice and Audio changes in Superwhisper Windows 1.5.1]]
 - 2026-06-22 · Model Support: [[Changes/Superwhisper/2026-06-22-3-model-support-changes-in-superwhisper-windows-1-5-1|3 Model Support changes in Superwhisper Windows 1.5.1]]
@@ -596,7 +594,7 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2026-04-22 · Context Window: [[Changes/Superwhisper/2026-04-22-context-menu-on-settings-modes-items-right-click-with-duplicate-delete-and-set-a|Context-menu on Settings - Modes items right-click with duplicate, delete and set active]]
 - 2026-04-22 · Other changes: [[Changes/Superwhisper/2026-04-22-4-other-changes-in-superwhisper-windows-1-3-9|4 other changes in Superwhisper Windows 1.3.9]]
 - 2026-04-15 · Other changes: [[Changes/Superwhisper/2026-04-15-added-organization-level-recording-retention-controls|Added organization-level recording retention controls]]
-- 2026-04-15 · Model Support: [[Changes/Superwhisper/2026-04-15-tweaks-to-model-library-filtering-interface|Tweaks to model library filtering interface]]
+- 2026-04-15 · Interface Experience: [[Changes/Superwhisper/2026-04-15-tweaks-to-model-library-filtering-interface|Tweaks to model library filtering interface]]
 - 2026-04-08 · Account and Access: [[Changes/Superwhisper/2026-04-08-added-enterprise-login-support-for-business-users|Added Enterprise login support for business users]]
 - 2026-04-08 · Interface Experience: [[Changes/Superwhisper/2026-04-08-added-help-menu-with-quick-links-to-documentation-and-support|Added Help menu with quick links to documentation and support]]
 - 2026-04-08 · Other changes: [[Changes/Superwhisper/2026-04-08-5-other-changes-in-superwhisper-macos-2-12-0|5 other changes in Superwhisper macOS 2.12.0]]
@@ -680,10 +678,10 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2025-10-08 · Reliability and Performance: [[Changes/Superwhisper/2025-10-08-more-stability-improvements|More stability improvements]]
 - 2025-10-01 · Editor Experience: [[Changes/Superwhisper/2025-10-01-mode-edit-fix|Mode edit fix]]
 - 2025-09-29 · Model Support: [[Changes/Superwhisper/2025-09-29-claude-sonnet-4-5-ui-stability-improvements|Claude Sonnet 4.5, UI & Stability Improvements]]
-- 2025-09-23 · Mobile and Desktop: [[Changes/Superwhisper/2025-09-23-macos-26-design-ultra-translation-updates|macOS 26 Design & Ultra Translation Updates]]
+- 2025-09-23 · Model Support: [[Changes/Superwhisper/2025-09-23-macos-26-design-ultra-translation-updates|macOS 26 Design & Ultra Translation Updates]]
 - 2025-09-15 · Mobile and Desktop: [[Changes/Superwhisper/2025-09-15-tahoe-icon-claude-improvements|Tahoe Icon & Claude Improvements]]
 - 2025-09-10 · Voice and Audio: [[Changes/Superwhisper/2025-09-10-custom-mode-icons-audio-device-enhancements|Custom Mode Icons & Audio Device Enhancements]]
-- 2025-08-20 · Music Generation: [[Changes/Superwhisper/2025-08-20-media-pause-super-mode-improvements|Media Pause & Super Mode Improvements]]
+- 2025-08-20 · Voice and Audio: [[Changes/Superwhisper/2025-08-20-media-pause-super-mode-improvements|Media Pause & Super Mode Improvements]]
 - 2025-08-12 · Model Support: [[Changes/Superwhisper/2025-08-12-messages-mode-custom-model-fixes|Messages Mode & Custom Model Fixes]]
 - 2025-08-07 · Model Support: [[Changes/Superwhisper/2025-08-07-gpt-5-models-application-support|GPT-5 Models & Application Support]]
 - 2025-07-24 · Reliability and Performance: [[Changes/Superwhisper/2025-07-24-faster-parakeet-long-recording-support|Faster Parakeet & Long Recording Support]]
@@ -743,7 +741,7 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2024-06-24 · Model Support: [[Changes/Superwhisper/2024-06-24-add-anthropic-claude-3-5-sonnet-to-custom-ai-models|Add Anthropic Claude 3.5 Sonnet to Custom AI models]]
 - 2024-06-06 · Interface Experience: [[Changes/Superwhisper/2024-06-06-simplify-onboarding-steps|Simplify onboarding steps]]
 - 2024-06-06 · Interface Experience: [[Changes/Superwhisper/2024-06-06-use-system-preferred-language-in-onboarding|Use system preferred language in onboarding]]
-- 2024-06-06 · Multimodal Input: [[Changes/Superwhisper/2024-06-06-new-super-mode-experimental-still-see-launch-video|New Super mode (experimental still - see launch video)]]
+- 2024-06-06 · Other changes: [[Changes/Superwhisper/2024-06-06-new-super-mode-experimental-still-see-launch-video|New Super mode (experimental still - see launch video)]]
 - 2024-06-06 · Model Support: [[Changes/Superwhisper/2024-06-06-vocabulary-support-for-all-models-whisperkit-deepgram|Vocabulary support for all models (whisperkit/deepgram)]]
 - 2024-05-22 · Model Support: [[Changes/Superwhisper/2024-05-22-pro-tier-includes-gpt-4o-and-claude-sonnet|Pro tier includes GPT-4o and Claude Sonnet]]
 - 2024-05-22 · Reliability and Performance: [[Changes/Superwhisper/2024-05-22-improved-performance-for-response-rendering-in-recording-window|Improved performance for response rendering in recording window]]
@@ -758,7 +756,7 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2024-04-20 · Model Support: [[Changes/Superwhisper/2024-04-20-add-images-for-models|Add images for models]]
 - 2024-04-20 · Reliability and Performance: [[Changes/Superwhisper/2024-04-20-ui-performance-improvements-for-models-tab|UI performance improvements for models tab]]
 - 2024-04-19 · Reliability and Performance: [[Changes/Superwhisper/2024-04-19-performance-improvements-for-history-open|Performance improvements for History open]]
-- 2024-04-19 · Editor Experience: [[Changes/Superwhisper/2024-04-19-rename-speakers-tab-to-segments|Rename speakers tab to Segments]]
+- 2024-04-19 · Interface Experience: [[Changes/Superwhisper/2024-04-19-rename-speakers-tab-to-segments|Rename speakers tab to Segments]]
 - 2024-04-19 · Reliability and Performance: [[Changes/Superwhisper/2024-04-19-progress-bar-speed-adapts-to-estimate-time-more-closely|Progress bar speed adapts to estimate time more closely]]
 - 2024-04-19 · Reliability and Performance: [[Changes/Superwhisper/2024-04-19-performance-improvements-for-switching-between-recordings-in-history|Performance improvements for switching between recordings in History]]
 - 2024-04-02 · Editor Experience: [[Changes/Superwhisper/2024-04-02-move-clipboard-feature-to-prompt-edit-view|Move clipboard feature to prompt edit view]]

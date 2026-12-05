@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: e8dce7ca10c6eaccefb6a79a4addb033c0e33db14a5b16bb7bc5127301241c5a
+machine_hash: e918253b3e080e85643f2e055dd452240ec8470f16fd568aa7f9971650961012
 product: descript
 product_name: Descript
 record:
@@ -59,6 +59,8 @@ type: change
 # **Improved canvas layer selection**
 
 **Descript** · 2023-03-06 · [[Themes/file-data|Files and Data]] · [Official source](https://feedback.descript.com/changelog/version-59-release) · from [[Releases/Descript/descript-2023-03-06-64064357b78c0a451541c0be-6a0feeb9|Version 59 Release]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,7 +88,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-in-document-export-there-s-a-field-where-the-user-can-add-the-number-of-seconds|Timecode offset]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-in-document-export-there-s-a-field-where-the-user-can-add-the-number-of-seconds|Timecode offset]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

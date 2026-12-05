@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 01da0c9f867bdafc92ee196ded582bd64d144781a65b50e334d28d98bb4b2dc6
+machine_hash: b85dc80ac1eb08872b709bde28b6cea54fe129dd5271eb5907d4468e75bc55d4
 product: dify
 product_name: Dify
 record:
@@ -59,6 +59,8 @@ type: change
 # add clean unused dataset command
 
 **Dify** · 2023-07-27 · [[Themes/developer-workflow|Developer Workflow]] · [Official source](https://github.com/langgenius/dify/releases/tag/0.3.11) · from [[Releases/Dify/dify-2023-07-27-0-3-11-github-113840517-6494b531|Version 0.3.11]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -70,8 +72,8 @@ type: change
 <!-- chronolog:begin region="context" -->
 ## Also in this release
 
-- [[Changes/Dify/2023-07-27-3-agent-mode-changes-in-0-3-11|3 Agent Mode changes in 0.3.11]] · Agent Mode
 - [[Changes/Dify/2023-07-27-feat-application-api-add-speech-to-text-by-zxhlyh-in-https-github-com-langgenius|Feat/application api add speech to text]] · Voice and Audio
+- [[Changes/Dify/2023-07-27-3-agent-mode-changes-in-0-3-11|3 other changes in 0.3.11]] · Other changes
 - [[Changes/Dify/2023-07-27-12-other-changes-in-0-3-11|12 other changes in 0.3.11]] · Other changes
 <!-- chronolog:end -->
 
@@ -85,7 +87,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
+- Earliest classified record in the tracked set (unreviewed): 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: bdc729e43e6c1f8adac0ffb7a7848b374028b97761322bdada8331bf4a855c62
+machine_hash: 52129740db4ba2374ae38656b6df39fe0782d3d008d8b721c471bf43c6306caf
 product: raycast
 product_name: Raycast
 record:
@@ -53,10 +53,10 @@ record:
   title: 'MCP : Added Reset Sign In so you can retry an incomplete sign-in without…'
   type: change
 related_changes:
-- '[[Changes/Dify/2026-09-10-6-account-and-access-changes-in-1-17-1|6 Account and
-  Access changes in 1.17.1]]'
 - '[[Changes/Lovable/2026-09-11-require-two-factor-authentication-for-your-workspace|Require
   two-factor authentication for your workspace]]'
+- '[[Changes/Lovable/2026-09-11-connect-other-mcp-clients-to-the-lovable-mcp-server|Connect
+  other MCP clients to the Lovable MCP server]]'
 - '[[Changes/OpenClaw/2026-09-11-14-account-and-access-changes-in-v2026-9-4|14 Account
   and Access changes in v2026.9.4]]'
 source_release: '[[Releases/Raycast/raycast-2026-09-11-macos-2-3-56ab676e|raycast-2026-09-11-macos-2-3-56ab676e]]'
@@ -70,6 +70,8 @@ type: change
 # MCP : Added Reset Sign In so you can retry an incomplete sign-in without…
 
 **Raycast** · 2026-09-11 · [[Themes/account-access|Account and Access]] · [Official source](https://www.raycast.com/changelog/macos/2-3) · from [[Releases/Raycast/raycast-2026-09-11-macos-2-3-56ab676e|Raycast macos 2.3]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -107,7 +109,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -7,7 +7,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 8c141f5427414b31ba135f2dcf9d0ed6bd27b15e2adbb40c5ea44c639001dc3c
+machine_hash: edf25925c6db410ba796a5d6a3bff69c84890e7fee45acd5dddd3e32599bce62
 product: descript
 product_name: Descript
 record:
@@ -91,7 +91,7 @@ Source: https://feedback.descript.com/changelog/version-52-release
 ## Also in this release
 
 - [[Changes/Descript/2022-11-15-new-properties-panel-https-help-descript-com-hc-en-us-articles-10327905838349-pr|New properties…]] · Presentation Creation
-- [[Changes/Descript/2022-11-15-premium-stock-media-https-help-descript-com-hc-en-us-articles-10165831753997-sto|Premium stock…]] · Music Generation
+- [[Changes/Descript/2022-11-15-premium-stock-media-https-help-descript-com-hc-en-us-articles-10165831753997-sto|Premium stock…]] · Files and Data
 - [[Changes/Descript/2022-11-15-the-all-new-version-of-descript|The all-new version of Descript]] · Video Generation
 - [[Changes/Descript/2022-11-15-green-screen-https-help-descript-com-hc-en-us-articles-10327693275405-green-scre|Green…]] · Multimodal Input
 - [[Changes/Descript/2022-11-15-multitrack-screen-recording-https-help-descript-com-hc-en-us-articles-1016588157|Multitrack screen…]] · Editor Experience

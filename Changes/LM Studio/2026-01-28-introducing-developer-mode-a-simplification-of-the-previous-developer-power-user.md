@@ -1,13 +1,24 @@
 ---
 card_id: lm-studio-2026-01-28-b2cdc8
 date: '2026-01-28'
-description: "LM Studio · 2026-01-28 · Other changes: Introducing \U0001F527 Developer
-  Mode: a simplification of the previous Developer/Power User/User 3 mode switch."
+description: "LM Studio · 2026-01-28 · Interface Experience: Introducing \U0001F527
+  Developer Mode: a simplification of the previous Developer/Power User/User 3 mode
+  switch."
+diffusion:
+  first_in_tracked: '[[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed
+    Sidebar]]'
+  inference: No adoption, equivalence, or causation claim.
+  lag_days: 2481
+  relation: same-theme-chronology
+  role: later-observed
+  scope: tracked-products-only
+  theme: interface-experience
+  tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 2d210a9b1e6f7855c3d882be41f616e1048344990f2a2df2924ce03c2c8812f3
+machine_hash: d68cfc84f23242908fb1d9fa890c751c139bf195f0bb23806bce4122840f9a95
 product: lm-studio
 product_name: LM Studio
 record:
@@ -28,15 +39,27 @@ record:
   slug: introducing-developer-mode-a-simplification-of-the-previous-developer-power-user
   source_release: lm-studio-2026-01-28-0-4-0-75d802d3
   source_type: lmstudio_changelog
-  theme: uncategorized
-  theme_matches: []
-  theme_review_reason: no_match
-  theme_suggestion: introducing-developer-mode
+  theme: interface-experience
+  theme_resolution: evidence-bound-semantic-review-v1
+  theme_review:
+    rationale: A three-mode selector is simplified; no developer tool capability is
+      described.
+    reviewed_on: '2026-11-10'
+    reviewer: Codex · archived-evidence semantic review
+    source_sha256: 02825cb8fd41fca91890d56d798bee1107e230a92aab86f1456b082a7eeaef2f
+    theme: interface-experience
   title: "Introducing \U0001F527 Developer Mode"
   type: change
+related_changes:
+- '[[Changes/Gemini CLI/2026-01-28-remove-missing-sidebar-item-by-chrstnb-in-https-github-com-google-gemini-gemini|Remove
+  missing sidebar item]]'
+- '[[Changes/LM Studio/2026-01-28-bring-back-context-fullness-indicator-and-current-input-token-counter|Bring
+  back context fullness indicator and current input token counter]]'
+- '[[Changes/LM Studio/2026-01-28-7-interface-experience-changes-in-lm-studio-0-4-0|7
+  Interface Experience changes in LM Studio 0.4.0]]'
 source_release: '[[Releases/LM Studio/lm-studio-2026-01-28-0-4-0-75d802d3|lm-studio-2026-01-28-0-4-0-75d802d3]]'
 source_type: lmstudio_changelog
-theme: uncategorized
+theme: interface-experience
 title: "Introducing \U0001F527 Developer Mode"
 type: change
 ---
@@ -44,7 +67,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # Introducing 🔧 Developer Mode
 
-**LM Studio** · 2026-01-28 · Other changes · Launch · [Official source](https://lmstudio.ai/changelog/lmstudio/lmstudio-v0.4.0) · from [[Releases/LM Studio/lm-studio-2026-01-28-0-4-0-75d802d3|LM Studio 0.4.0]]
+**LM Studio** · 2026-01-28 · [[Themes/interface-experience|Interface Experience]] · Launch · [Official source](https://lmstudio.ai/changelog/lmstudio/lmstudio-v0.4.0) · from [[Releases/LM Studio/lm-studio-2026-01-28-0-4-0-75d802d3|LM Studio 0.4.0]]
+
+Theme classification reviewed: 2026-11-10 · Codex · archived-evidence semantic review. This is not a capability launch-date review.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -57,7 +82,7 @@ type: change
 ## Also in this release
 
 - [[Changes/LM Studio/2026-01-28-allow-creating-permission-tokens-without-allowed-mcp-permissions|Allow creating permission tokens without allowed MCP permissions]] · Safety and Privacy
-- [[Changes/LM Studio/2026-01-28-bring-back-context-fullness-indicator-and-current-input-token-counter|Bring back context fullness indicator and current input token counter]] · Context Window
+- [[Changes/LM Studio/2026-01-28-bring-back-context-fullness-indicator-and-current-input-token-counter|Bring back context fullness indicator and current input token counter]] · Interface Experience
 - [[Changes/LM Studio/2026-01-28-4-developer-workflow-changes-in-lm-studio-0-4-0|4 Developer Workflow changes in LM Studio 0.4.0]] · Developer Workflow
 - [[Changes/LM Studio/2026-01-28-updated-style-for-integrations-panel-and-select|Updated style for Integrations panel and select]] · Apps and Integrations
 - [[Changes/LM Studio/2026-01-28-show-release-notes-in-a-dedicated-tab-after-app-updates|Show release notes in a dedicated tab after app updates]] · Editor Experience
@@ -72,11 +97,16 @@ type: change
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
+## Nearby in Interface Experience
 
+- Earlier: 2026-01-28 · Gemini CLI · [[Changes/Gemini CLI/2026-01-28-remove-missing-sidebar-item-by-chrstnb-in-https-github-com-google-gemini-gemini|Remove missing sidebar item]]
+- Later: 2026-01-28 · OpenCode · [[Changes/OpenCode/2026-01-28-desktop-enable-ctrl-n-and-ctrl-p-for-popover-navigation-in-desktop-app|Desktop Enable ctrl+n and ctrl+p for popover navigation in desktop app]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
+## Related
 
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

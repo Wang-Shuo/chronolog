@@ -1,23 +1,23 @@
 ---
 card_id: openhands-2026-08-05-c0fa43
 date: '2026-08-05'
-description: 'OpenHands · 2026-08-05 · Editor Experience: chore(deps): bump monaco-editor
-  from 0.55.1 to 0.56.0 in the monaco group across 1 directory by @dependabot[bot]
-  in…'
+description: 'OpenHands · 2026-08-05 · Developer Workflow: chore(deps): bump monaco-editor
+  from 0.55.1 to 0.56.0 in the monaco group across 1 directory by @dependabot[bot]…'
 diffusion:
-  first_in_tracked: '[[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]'
+  first_in_tracked: '[[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter
+    Colors]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 2824
+  lag_days: 2885
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
-  theme: editor-experience
+  theme: developer-workflow
   tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: da5cce52202ad6942aa69af36b40ce229a04ea33305e82567db0b9fb11b0b4e8
+machine_hash: 5eca0581f56f49ce9000d51ec4ddf39ed03b74eb7f4dab3ceff9961c4fc8d990
 product: openhands
 product_name: OpenHands
 record:
@@ -38,19 +38,28 @@ record:
   slug: chore-deps-bump-monaco-editor-from-0-55-1-to-0-56-0-in-the-monaco-group-across-1
   source_release: openhands-2026-08-05-v1-10-0-github-365644892-3a7bd834
   source_type: github_releases
-  theme: editor-experience
+  theme: developer-workflow
+  theme_resolution: evidence-bound-semantic-review-v1
+  theme_review:
+    rationale: An editor dependency version bump does not by itself describe editor
+      functionality.
+    reviewed_on: '2026-11-10'
+    reviewer: Codex · archived-evidence semantic review
+    source_sha256: 1c1f400d9018839d8138bf08b52a343142e315a37f6e8d3f4b646878c38657b6
+    theme: developer-workflow
   title: 'chore(deps): bump monaco-editor from 0.55.1 to 0.56.0 in the monaco group
     across 1…'
   type: change
 related_changes:
-- '[[Changes/Claude Code/2026-08-04-changed-emoji-autocomplete-to-accept-common-alternate-shortcodes-like-thumbsup-t|Changed
-  emoji autocomplete to accept common alternate shortcodes like :thumbsup:…]]'
-- '[[Changes/Ollama/2026-08-04-tui-fixes-pipe-delimited-prose-no-longer-renders-as-a-table-enter-accepts-the-hi|TUI
-  fixes: pipe-delimited prose no longer renders as a table, Enter accepts…]]'
-- '[[Changes/Descript/2026-08-05-editor|Editor]]'
+- '[[Changes/Cline/2026-08-05-2-developer-workflow-changes-in-v4-1-4|2 Developer Workflow
+  changes in v4.1.4]]'
+- '[[Changes/Kimi Code/2026-08-05-add-bug-as-an-alias-for-the-feedback-slash-command-type-bug-to-submit-feedback|Add
+  /bug as an alias for the /feedback slash command]]'
+- '[[Changes/OpenCode/2026-08-05-core-logged-remote-workspace-5xx-response-bodies-in-the-host-logs-to-make-proxy|Core
+  Logged remote workspace 5xx response bodies in the host logs to make proxy…]]'
 source_release: '[[Releases/OpenHands/openhands-2026-08-05-v1-10-0-github-365644892-3a7bd834|openhands-2026-08-05-v1-10-0-github-365644892-3a7bd834]]'
 source_type: github_releases
-theme: editor-experience
+theme: developer-workflow
 title: 'chore(deps): bump monaco-editor from 0.55.1 to 0.56.0 in the monaco group
   across 1…'
 type: change
@@ -59,7 +68,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # chore(deps): bump monaco-editor from 0.55.1 to 0.56.0 in the monaco group across 1…
 
-**OpenHands** · 2026-08-05 · [[Themes/editor-experience|Editor Experience]] · [Official source](https://github.com/OpenHands/OpenHands/releases/tag/v1.10.0) · from [[Releases/OpenHands/openhands-2026-08-05-v1-10-0-github-365644892-3a7bd834|v1.10.0]]
+**OpenHands** · 2026-08-05 · [[Themes/developer-workflow|Developer Workflow]] · [Official source](https://github.com/OpenHands/OpenHands/releases/tag/v1.10.0) · from [[Releases/OpenHands/openhands-2026-08-05-v1-10-0-github-365644892-3a7bd834|v1.10.0]]
+
+Theme classification reviewed: 2026-11-10 · Codex · archived-evidence semantic review. This is not a capability launch-date review.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -79,16 +90,16 @@ type: change
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Editor Experience
+## Nearby in Developer Workflow
 
-- Earlier: 2026-08-05 · Descript · [[Changes/Descript/2026-08-05-editor|Editor]]
-- Later: 2026-08-07 · Google Antigravity · [[Changes/Google Antigravity/2026-08-07-2-editor-experience-changes-in-hub-v2-6-0-faster-long-conversations|2 Editor Experience changes in HUB v2.6.0 — Faster long conversations…]]
+- Earlier: 2026-08-05 · OpenCode · [[Changes/OpenCode/2026-08-05-core-logged-remote-workspace-5xx-response-bodies-in-the-host-logs-to-make-proxy|Core Logged remote workspace 5xx response bodies in the host logs to make proxy…]]
+- Later: 2026-08-06 · Claude Code · [[Changes/Claude Code/2026-08-06-2-developer-workflow-changes-in-v2-1-223|2 Developer Workflow changes in v2.1.223]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

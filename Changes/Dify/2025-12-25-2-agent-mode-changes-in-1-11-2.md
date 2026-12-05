@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 6f365647c4420e56b4ebf3b539232b7063ca52b2ab12f051415b44edc11c1314
+machine_hash: d9fc2bc22568fe9a60280c47ada28b3ca7208658c0f902c36ca7ea95147b8c33
 product: dify
 product_name: Dify
 record:
@@ -42,10 +42,10 @@ record:
   title: 2 Agent Mode changes in 1.11.2
   type: change
 related_changes:
+- '[[Changes/Cursor/2025-12-22-2-agent-mode-changes-in-2-3|2 Agent Mode changes in
+  2.3]]'
 - '[[Changes/Cursor/2025-12-22-this-includes-the-core-agent-layout-controls-viewing-code-diffs-and-more-we-will|This
   includes the core agent, layout controls, viewing code diffs, and more]]'
-- '[[Changes/Gemini CLI/2025-12-22-send-the-model-and-cli-version-with-the-user-agent-by-gundermanc-in-https-github|Send
-  the model and CLI version with the user agent]]'
 - '[[Changes/Lovable/2025-12-23-tasks|Tasks]]'
 source_release: '[[Releases/Dify/dify-2025-12-25-1-11-2-github-272776889-1d40e2fa|dify-2025-12-25-1-11-2-github-272776889-1d40e2fa]]'
 source_type: github_releases
@@ -58,6 +58,8 @@ type: change
 # 2 Agent Mode changes in 1.11.2
 
 **Dify** · 2025-12-25 · [[Themes/agent-mode|Agent Mode]] · Digest · [Official source](https://github.com/langgenius/dify/releases/tag/1.11.2) · from [[Releases/Dify/dify-2025-12-25-1-11-2-github-272776889-1d40e2fa|v1.11.2]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -93,13 +95,13 @@ Source: https://github.com/langgenius/dify/releases/tag/1.11.2
 ## Nearby in Agent Mode
 
 - Earlier: 2025-12-23 · Lovable · [[Changes/Lovable/2025-12-23-tasks|Tasks]]
-- Later: 2025-12-29 · Manus · [[Changes/Manus/2025-12-29-manus-is-joining-meta-nothing-changes-for-you-same-team-same-product-same-commit|Manus's next step]]
+- Later: 2025-12-30 · OpenCode · [[Changes/OpenCode/2025-12-30-desktop-more-defensive-agent-access-in-desktop-application|Desktop More defensive agent access in desktop application]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

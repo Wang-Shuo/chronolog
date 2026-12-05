@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: change
-machine_hash: 6170bdd672da9b009a3578dd0263036bf8aa8551b530f9814a002769e46c6e89
+machine_hash: ffb749f6b78d8a5f83808988e5b3ec2e8c0cea30a6cb7ef307f3b6bf928fdfdb
 product: claude-code
 product_name: Claude Code
 record:
@@ -45,10 +45,10 @@ record:
     by default
   type: change
 related_changes:
+- '[[Changes/Notion/2026-02-04-your-notion-agent-can-now-find-asana-projects-and-tasks-in-seconds-ask-things-li|Search
+  your Asana tasks and projects from Notion]]'
 - '[[Changes/OpenCode/2026-02-04-core-prioritize-opencode-config-dir-for-agents-md|Core
   Prioritize OPENCODE_CONFIG_DIR for AGENTS.md]]'
-- '[[Changes/OpenCode/2026-02-04-document-the-built-in-agents|Document the built-in
-  agents]]'
 - '[[Changes/OpenCode/2026-02-04-2-agent-mode-changes-in-v1-1-50|2 Agent Mode changes
   in v1.1.50]]'
 source_release: '[[Releases/Claude Code/claude-code-2026-02-05-v2-1-32-github-283457817-0910feb0|claude-code-2026-02-05-v2-1-32-github-283457817-0910feb0]]'
@@ -63,6 +63,8 @@ type: change
 # Updated --resume to re-use --agent value specified in previous conversation by default
 
 **Claude Code** · 2026-02-05 · [[Themes/agent-mode|Agent Mode]] · [Official source](https://github.com/anthropics/claude-code/releases/tag/v2.1.32) · from [[Releases/Claude Code/claude-code-2026-02-05-v2-1-32-github-283457817-0910feb0|v2.1.32]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -92,7 +94,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

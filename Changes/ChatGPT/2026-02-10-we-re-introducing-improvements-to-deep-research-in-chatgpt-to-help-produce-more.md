@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: b8e7355c5498e2d75685b5c1e0a9b905fe882b0a3dcfcf841c94f8fae50a2519
+machine_hash: 544b1932c77a44e913a6f9c2e2c4b3d51999627c9c9237b93ce2f3640b680aaa
 product: chatgpt
 product_name: ChatGPT
 record:
@@ -78,6 +78,8 @@ type: change
 # Updates to deep research
 
 **ChatGPT** · 2026-02-10 · [[Themes/interface-experience|Interface Experience]] · Launch · [Official source](https://help.openai.com/en/articles/6825453-chatgpt-release-notes#updates-to-deep-research) · from [[Releases/ChatGPT/chatgpt-2026-02-10-updates-to-deep-research-d407d051|Updates to deep research]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -100,7 +102,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

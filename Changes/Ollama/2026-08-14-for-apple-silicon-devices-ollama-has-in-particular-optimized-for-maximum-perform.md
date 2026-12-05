@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: a334294970f7c5fe0ad736db52ac3e5ea3d6b5538145c3e63f1b30974828ec63
+machine_hash: c07e979c242953a1328c96d58b93e8b591e36e1d7db7d1456c510e36e2dfbf0a
 product: ollama
 product_name: Ollama
 record:
@@ -70,6 +70,8 @@ type: change
 # For Apple Silicon devices, Ollama has in particular optimized for maximum…
 
 **Ollama** · 2026-08-14 · [[Themes/reliability-performance|Reliability and Performance]] · [Official source](https://github.com/ollama/ollama/releases/tag/v0.32.12) · from [[Releases/Ollama/ollama-2026-08-14-v0-32-12-github-370667638-941d53e4|v0.32.12]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -81,8 +83,7 @@ type: change
 <!-- chronolog:begin region="context" -->
 ## Also in this release
 
-- [[Changes/Ollama/2026-08-14-this-release-adds-the-support-of-qwen-3-8-27b-https-ollama-com-library-qwen3-8-q|Ollama adds the support of Qwen 3.8 27B((source link)]] · Agent Mode
-- [[Changes/Ollama/2026-08-14-img-width-600-alt-ollama-and-qwen-capybara-src-https-github-com-user-attachments|img…]] · Other changes
+- [[Changes/Ollama/2026-08-14-this-release-adds-the-support-of-qwen-3-8-27b-https-ollama-com-library-qwen3-8-q|Ollama adds the support of Qwen 3.8 27B((source link)]] · Model Support
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
@@ -95,7 +96,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: launch
-machine_hash: c9290d62406d4fe00189cda71450f830db16aece8360ddb10950a1dfdc766849
+machine_hash: f4eadc7e6da6357822f442434f073ae7388c80f29b67ce7d55c0f5f4a5b866be
 product: google-antigravity
 product_name: Google Antigravity
 record:
@@ -80,6 +80,8 @@ type: change
 # Google Antigravity
 
 **Google Antigravity** · 2025-11-18 · [[Themes/agent-mode|Agent Mode]] · Launch · [Official source](https://antigravity.google/releases?tab=ide&version=1.11.2) · from [[Releases/Google Antigravity/google-antigravity-2025-11-18-rel-ide-1-11-2-3d07cf48|IDE v1.11.2 — Google Antigravity]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -104,7 +106,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

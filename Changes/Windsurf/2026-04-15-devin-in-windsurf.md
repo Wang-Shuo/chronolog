@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: launch
-machine_hash: 9dbc84d2bc1aacaf83082fa3a4ecdf2adf6b12c0dd098223dc85edbbd6ee9a9c
+machine_hash: e2a540f0c4fde7c89f5f1b130e40b4113bf323cab84b7d066c4b2df75448ed76
 product: windsurf
 product_name: Windsurf
 record:
@@ -61,9 +61,10 @@ record:
   title: Devin in Windsurf
   type: change
 related_changes:
+- '[[Changes/Notion/2026-04-14-ai-autofill-in-databases-powered-by-custom-agents|AI
+  Autofill in databases, powered by Custom Agents]]'
 - '[[Changes/Codex CLI/2026-04-15-7-agent-mode-changes-in-rust-v0-121-0|7 Agent Mode
   changes in rust-v0.121.0]]'
-- '[[Changes/Devin/2026-04-15-acp-summarizer|ACP Summarizer]]'
 - '[[Changes/Notion/2026-04-15-notion-agent-now-shows-your-calendar-to-help-you-find-available-time-with-teamma|Schedule
   meetings with Notion Agent]]'
 source_release: '[[Releases/Windsurf/windsurf-2026-04-15-v2-0-44-3f004a0d|windsurf-2026-04-15-v2-0-44-3f004a0d]]'
@@ -77,6 +78,8 @@ type: change
 # Devin in Windsurf
 
 **Windsurf** · 2026-04-15 · [[Themes/agent-mode|Agent Mode]] · Launch · [Official source](https://docs.devin.ai/desktop/changelog#v2-0-44) · from [[Releases/Windsurf/windsurf-2026-04-15-v2-0-44-3f004a0d|v2.0.44]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -114,7 +117,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 583a821e536345da7fffb6f415b7f190a53245e94109a900722a92d3492c766e
+machine_hash: 4d4c256eac5608b910d70d0469b7172a8a6c7d198bde51b28903d90c335c9f54
 product: suno
 product_name: Suno
 record:
@@ -60,6 +60,8 @@ type: change
 # 2 - Transform Audio Uploads
 
 **Suno** · 2024-09-12 · [[Themes/voice|Voice and Audio]] · [Official source](https://suno.com/release-notes/covers-reimagine-the-music-you-love) · from [[Releases/Suno/suno-2024-09-12-e-covers-reimagine-the-music-you-love-374b7b0b|Covers - Reimagine the music you love]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,7 +88,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

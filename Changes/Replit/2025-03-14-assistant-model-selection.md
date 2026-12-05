@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 1519d026e28eee6e15c29d6540dabfba98b65a7984e3a81e4b77f2fd3ea417e2
+machine_hash: 2aac9b85e0d894ce69250492edc41a76620e126b1d3471b25a6787cbedd403c1
 product: replit
 product_name: Replit
 record:
@@ -63,6 +63,8 @@ type: change
 # Assistant model selection
 
 **Replit** · 2025-03-14 · [[Themes/model-support|Model Support]] · Launch · [Official source](https://docs.replit.com/updates/2025/03/14/changelog) · from [[Releases/Replit/replit-2025-03-14-2025-03-14-667c20db|Replit updates — 2025-03-14]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -89,7 +91,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

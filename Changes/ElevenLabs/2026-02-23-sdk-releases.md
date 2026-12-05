@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 146acd0d8f0aaabc54e1348daecdb5ad4a964494785d0d09d25d765bc2483a19
+machine_hash: bdad07cab8f52f664a15f74f8890e45cec52cb71c90c5b78302252a8b794f8be
 product: elevenlabs
 product_name: ElevenLabs
 record:
@@ -47,6 +47,7 @@ related_changes:
   agent can now use GitHub MCP tools when available]]'
 source_release: '[[Releases/ElevenLabs/elevenlabs-2026-02-23-2026-02-23-19067983|elevenlabs-2026-02-23-2026-02-23-19067983]]'
 source_type: elevenlabs_changelog
+superseded: true
 theme: apps-integrations
 title: SDK Releases
 type: change

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: launch
-machine_hash: 63e166185d7c266aaf62a8c573e0e84329de4cedf67e7640f91479d1604615ab
+machine_hash: 1f85ea0b40e92daba310966f6f2ad2a4cc62b4d7fd51eb95be1848686caada68
 product: cursor
 product_name: Cursor
 record:
@@ -53,6 +53,13 @@ record:
     score: 50
     theme: pricing-model
   theme_resolution: manual-semantic-rule-v1
+  theme_review:
+    rationale: 'Capability evidence also supports this primary theme: Introduce Cursor
+      Start at ₹649 monthly with local pricing and UPI.'
+    reviewed_on: '2026-11-10'
+    reviewer: Codex · archived-evidence semantic review
+    source_sha256: 7c03402efaeec0a17a9a1265997d52721692bf68079b00fd97f22aa870c3a65d
+    theme: pricing-model
   title: Cursor introduces Cursor Start, a new ₹649 monthly plan for developers in
     India…
   type: change
@@ -74,6 +81,8 @@ type: change
 # Cursor introduces Cursor Start, a new ₹649 monthly plan for developers in India…
 
 **Cursor** · 2026-07-28 · [[Themes/pricing-model|Pricing Model]] · Launch · [Official source](https://cursor.com/changelog/cursor-start) · from [[Releases/Cursor/cursor-2026-07-28-cursor-start-https-cursor-com-changelog-cursor-start-386914df|Cursor Start]]
+
+Theme classification reviewed: 2026-11-10 · Codex · archived-evidence semantic review. This is not a capability launch-date review.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -101,7 +110,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

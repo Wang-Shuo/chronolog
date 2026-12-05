@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 0b3e257e1bd0a14e75cd33e0a440750617ca28f6c9af8df8a92fe64eac8a3d88
+machine_hash: d9a090f7f80599ac64d9033e732675627f686f92ea898f4870a30e85691705d0
 product: anythingllm
 product_name: AnythingLLM
 record:
@@ -42,12 +42,12 @@ record:
   title: 2 Interface Experience changes in v1.8.3
   type: change
 related_changes:
-- '[[Changes/Dify/2025-07-02-2-interface-experience-changes-in-1-5-1|2 Interface Experience
-  changes in 1.5.1]]'
 - '[[Changes/OpenHands/2025-07-02-added-tooltip-for-suggested-tasks-by-hieptl-in-https-github-com-all-hands-ai-ope|Added
   tooltip for suggested tasks]]'
 - '[[Changes/Cursor/2025-07-03-chat-rendering-bugs-resolved-toolcall-display-overflow-issues|Chat
   rendering bugs resolved (toolcall display, overflow issues)]]'
+- '[[Changes/Cursor/2025-07-03-you-can-now-queue-follow-up-messages-for-agent-once-it-s-done-with-current-task|Queued
+  messages]]'
 source_release: '[[Releases/AnythingLLM/anythingllm-2025-07-09-v1-8-3-github-231253181-6d98acc1|anythingllm-2025-07-09-v1-8-3-github-231253181-6d98acc1]]'
 source_type: github_releases
 theme: interface-experience
@@ -59,6 +59,8 @@ type: change
 # 2 Interface Experience changes in v1.8.3
 
 **AnythingLLM** · 2025-07-09 · [[Themes/interface-experience|Interface Experience]] · Digest · [Official source](https://github.com/Mintplex-Labs/anything-llm/releases/tag/v1.8.3) · from [[Releases/AnythingLLM/anythingllm-2025-07-09-v1-8-3-github-231253181-6d98acc1|AnythingLLM v1.8.3]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -84,14 +86,14 @@ Source: https://github.com/Mintplex-Labs/anything-llm/releases/tag/v1.8.3
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Interface Experience
 
-- Earlier: 2025-07-03 · Cursor · [[Changes/Cursor/2025-07-03-chat-rendering-bugs-resolved-toolcall-display-overflow-issues|Chat rendering bugs resolved (toolcall display, overflow issues)]]
+- Earlier: 2025-07-03 · Cursor · [[Changes/Cursor/2025-07-03-you-can-now-queue-follow-up-messages-for-agent-once-it-s-done-with-current-task|Queued messages]]
 - Later: 2025-07-10 · Dify · [[Changes/Dify/2025-07-10-2-interface-experience-changes-in-1-6-0|2 Interface Experience changes in 1.6.0]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

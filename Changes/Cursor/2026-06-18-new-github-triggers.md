@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 2e8ad893bc52f36d02cecefccdf82d2636f6c7c52d6968bfb40b80ee0ea2c062
+machine_hash: 14b7bd1fcf49bd4a8a5417506f72b9af744ea5fae12dbe71017a2291e49e4228
 product: cursor
 product_name: Cursor
 record:
@@ -74,6 +74,8 @@ type: change
 # New GitHub triggers
 
 **Cursor** · 2026-06-18 · [[Themes/automation-scheduling|Automation and Scheduling]] · Launch · [Official source](https://cursor.com/changelog/06-18-26) · from [[Releases/Cursor/cursor-2026-06-18-3-8-https-cursor-com-changelog-06-18-26-0b493e15|Improvements to Cursor Automations]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -115,7 +117,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-change-gain-with-volume-automation|Change gain, with volume automation]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-change-gain-with-volume-automation|Change gain, with volume automation]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 667288e00054a5ec2a4ab3b993b15bced08a61556b1320acb706a1f2597041f3
+machine_hash: fb47b24866484a1a886961b99021470539f593bf5a89eb44ca9aa370ad6c818c
 product: openhands
 product_name: OpenHands
 record:
@@ -62,6 +62,8 @@ type: change
 # 3 Model Support changes in 0.52.0
 
 **OpenHands** · 2025-08-13 · [[Themes/model-support|Model Support]] · Digest · [Official source](https://github.com/OpenHands/OpenHands/releases/tag/0.52.0) · from [[Releases/OpenHands/openhands-2025-08-13-0-52-0-github-239694560-820ac3ef|0.52.0 - 2025-08-13]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -89,13 +91,13 @@ Source: https://github.com/OpenHands/OpenHands/releases/tag/0.52.0
 ## Nearby in Model Support
 
 - Earlier: 2025-08-13 · Cline · [[Changes/Cline/2025-08-13-4-model-support-changes-in-v3-24-0|4 Model Support changes in v3.24.0]]
-- Later: 2025-08-14 · Gemini CLI · [[Changes/Gemini CLI/2025-08-14-28-model-support-changes-in-v0-1-21|28 Model Support changes in v0.1.21]]
+- Later: 2025-08-14 · Raycast · [[Changes/Raycast/2025-08-14-ai-access-qwen-models-with-the-added-preset|AI : Access Qwen models with the added preset]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

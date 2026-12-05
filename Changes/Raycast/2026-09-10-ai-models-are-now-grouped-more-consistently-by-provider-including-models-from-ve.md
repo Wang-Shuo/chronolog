@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: ff231605bf2e3055689a10dbc3cec8ef4c5f40609a9136313e7a9babed8f0f9e
+machine_hash: 6ef33b76aa59764c1c202e73e42ec46750c2d4a05a3ef584c2f5af45e3e455d1
 product: raycast
 product_name: Raycast
 record:
@@ -46,8 +46,8 @@ related_changes:
   the v6 family of music models]]'
 - '[[Changes/Claude Code/2026-09-10-2-model-support-changes-in-v2-1-268|2 Model Support
   changes in v2.1.268]]'
-- '[[Changes/Dify/2026-09-10-76-model-support-changes-in-1-17-1|76 Model Support changes
-  in 1.17.1]]'
+- '[[Changes/DeepSeek API/2026-09-10-deepseek-v4-1-flash-release|DeepSeek-V4.1-Flash
+  Release]]'
 source_release: '[[Releases/Raycast/raycast-2026-09-10-ios-1-3-7-b3823ae4|raycast-2026-09-10-ios-1-3-7-b3823ae4]]'
 source_type: raycast_changelog
 theme: model-support
@@ -59,6 +59,8 @@ type: change
 # AI: Models are now grouped more consistently by provider, including models…
 
 **Raycast** · 2026-09-10 · [[Themes/model-support|Model Support]] · [Official source](https://www.raycast.com/changelog/ios/1-3-7) · from [[Releases/Raycast/raycast-2026-09-10-ios-1-3-7-b3823ae4|Raycast ios 1.3.7]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -80,14 +82,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Model Support
 
-- Earlier: 2026-09-10 · Dify · [[Changes/Dify/2026-09-10-76-model-support-changes-in-1-17-1|76 Model Support changes in 1.17.1]]
+- Earlier: 2026-09-10 · DeepSeek API · [[Changes/DeepSeek API/2026-09-10-deepseek-v4-1-flash-release|DeepSeek-V4.1-Flash Release]]
 - Later: 2026-09-11 · Claude Code · [[Changes/Claude Code/2026-09-11-added-claude-code-gateway-model-discovery-timeout-ms-to-extend-the-llm-gateway-v|Added CLAUDE_CODE_GATEWAY_MODEL_DISCOVERY_TIMEOUT_MS to extend the LLM gateway…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

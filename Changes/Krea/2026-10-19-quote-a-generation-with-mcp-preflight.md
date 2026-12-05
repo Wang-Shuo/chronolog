@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: b2cade47e564e512ea0013677044099f68233887ad74d9e575a5de22349bfad7
+machine_hash: 5022d558d6ebe120df302438b821523211ee720e4084814fb7f9858dd08eb23a
 product: krea
 product_name: Krea
 record:
@@ -47,7 +47,7 @@ record:
   title: Quote a generation with MCP preflight
   type: change
 related_changes:
-- '[[Changes/ElevenLabs/2026-10-19-sdk-releases|SDK releases]]'
+- '[[Changes/Devin/2026-10-19-teams-tag-mentions|Teams Tag Mentions]]'
 - '[[Changes/ElevenLabs/2026-10-19-python-sdk|Python SDK]]'
 - '[[Changes/GitHub Copilot CLI/2026-10-19-10-apps-and-integrations-changes-in-v1-0-100|10
   Apps and Integrations changes in v1.0.100]]'
@@ -62,6 +62,8 @@ type: change
 # Quote a generation with MCP preflight
 
 **Krea** · 2026-10-19 · [[Themes/apps-integrations|Apps and Integrations]] · Launch · [Official source](https://www.krea.ai/docs/changelog) · from [[Releases/Krea/krea-2026-10-19-2026-10-19-krea-3-api-is-public-and-mcp-generation-tools-can-quo-669e5898|Krea 3 API is public, and MCP generation tools can quote a cost with preflight]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -84,7 +86,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

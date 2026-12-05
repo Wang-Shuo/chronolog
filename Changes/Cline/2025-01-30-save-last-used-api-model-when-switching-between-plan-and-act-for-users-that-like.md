@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 39c3a158383659cbff64877813d5bd75e2f6941c121324ee83c4aec65736b25b
+machine_hash: 51c9ec8d372b963f474403502d670b95bd3e71afc9bebe25895e584f2cf01bda
 product: cline
 product_name: Cline
 record:
@@ -41,6 +41,12 @@ record:
   source_release: cline-2025-01-30-v3-2-6-github-197481129-124c52a1
   source_type: github_releases
   theme: model-support
+  theme_review:
+    rationale: The archived excerpt supports this product/theme scope.
+    reviewed_on: '2026-11-10'
+    reviewer: Codex · archived-evidence semantic review
+    source_sha256: f20433b126d1f8bfc24f1c6b5c19fb44a104342e1864978e2b7e70aaeb12f63f
+    theme: model-support
   title: Save last used API/model when switching between Plan and Act, for users that
     like…
   type: change
@@ -63,6 +69,8 @@ type: change
 # Save last used API/model when switching between Plan and Act, for users that like…
 
 **Cline** · 2025-01-30 · [[Themes/model-support|Model Support]] · [Official source](https://github.com/cline/cline/releases/tag/v3.2.6) · from [[Releases/Cline/cline-2025-01-30-v3-2-6-github-197481129-124c52a1|v3.2.6]]
+
+Theme classification reviewed: 2026-11-10 · Codex · archived-evidence semantic review. This is not a capability launch-date review.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -88,7 +96,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

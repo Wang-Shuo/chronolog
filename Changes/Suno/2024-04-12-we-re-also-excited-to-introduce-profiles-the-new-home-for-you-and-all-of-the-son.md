@@ -5,10 +5,10 @@ description: 'Suno · 2024-04-12 · Music Generation: We’re also excited to in
   Profiles, the new home for you and all of the songs you’ve created with Suno! Click
   the…'
 diffusion:
-  first_in_tracked: '[[Changes/Descript/2019-12-18-makes-it-easier-to-work-with-music-at-the-top-of-a-composition|Drag
-    pinned tracks into negative time -]]'
+  first_in_tracked: '[[Changes/Descript/2022-06-02-replace-script-track|Replace script
+    track]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 1577
+  lag_days: 680
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 4e1b5fbad470bfd6839a9fc89fde5189be6f999828cc18e2ff146ff43cc76e27
+machine_hash: 7ca8c25574c97d9fe52d8c3811e1e60b4a6e0b79bf98301ccef99c7eb4f63102
 product: suno
 product_name: Suno
 record:
@@ -52,9 +52,9 @@ record:
     the songs…
   type: change
 related_changes:
+- '[[Changes/Suno/2024-01-27-hope-everyone-is-having-a-great-weekend-we-released-some-quality-of-life-improve|Hope
+  everyone is having a great weekend!]]'
 - "[[Changes/Suno/2024-02-22-faster-song-generation|\U0001F680 Faster song generation]]"
-- '[[Changes/Suno/2024-03-05-multi-select-actions-you-can-select-multiple-songs-and-add-them-to-a-playlist-or|Multi-select
-  actions - You can select multiple songs and add them to a playlist…]]'
 - '[[Changes/Suno/2024-03-05-use-playlists-to-organize-your-library-create-listening-experiences-and-save-son|Use
   playlists to organize your library, create listening experiences, and save songs…]]'
 source_release: '[[Releases/Suno/suno-2024-04-12-e-profiles-1e03c03f|suno-2024-04-12-e-profiles-1e03c03f]]'
@@ -69,6 +69,8 @@ type: change
 # We’re also excited to introduce Profiles, the new home for you and all of the songs…
 
 **Suno** · 2024-04-12 · [[Themes/music-generation|Music Generation]] · [Official source](https://suno.com/release-notes/profiles) · from [[Releases/Suno/suno-2024-04-12-e-profiles-1e03c03f|Profiles]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -82,7 +84,6 @@ type: change
 
 - [[Changes/Suno/2024-04-12-2-click-edit-profile|2️⃣ Click Edit Profile]] · Editor Experience
 - [[Changes/Suno/2024-04-12-1-sign-in-and-click-your-avatar-in-the-bottom-left-on-desktop-or-the-menu-icon-i|1️⃣ Sign in, and click your avatar in the bottom left on desktop or the menu icon…]] · Account and Access
-- [[Changes/Suno/2024-04-12-5-click-save-you-can-now-share-your-suno-creations-with-the-world-more-easily|5️⃣ Click Save]] · Collaboration
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
@@ -95,7 +96,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-12-18 · Descript · [[Changes/Descript/2019-12-18-makes-it-easier-to-work-with-music-at-the-top-of-a-composition|Drag pinned tracks into negative time -]]
+- Earliest classified record in the tracked set (unreviewed): 2022-06-02 · Descript · [[Changes/Descript/2022-06-02-replace-script-track|Replace script track]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

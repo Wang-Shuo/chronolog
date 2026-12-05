@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 47c842d28bea97b8f3e0eee4a55073b57de01aa300ee6eb26d01b95abb3d7edf
+machine_hash: cf456c45d5a65a34ef0022bf8071c2550f9ace8293e64961408fcf41afb837dd
 product: lovable
 product_name: Lovable
 record:
@@ -67,6 +67,8 @@ type: change
 # Security upgrades**
 
 **Lovable** · 2025-09-01 · [[Themes/safety-privacy|Safety and Privacy]] · Launch · [Official source](https://docs.lovable.dev/changelog) · from [[Releases/Lovable/lovable-2025-09-01-2025-09-01-b1665f28|Lovable updates — 2025-09-01]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -79,7 +81,7 @@ type: change
 ## Also in this release
 
 - [[Changes/Lovable/2025-09-01-track-your-edits-streaks|Track your edits + streaks]] · Editor Experience
-- [[Changes/Lovable/2025-09-01-smarter-seo-for-new-apps|Smarter SEO for new apps]] · Apps and Integrations
+- [[Changes/Lovable/2025-09-01-smarter-seo-for-new-apps|Smarter SEO for new apps]] · Agent Mode
 - [[Changes/Lovable/2025-09-01-clearer-error-feedback|Clearer error feedback]] · Reliability and Performance
 - [[Changes/Lovable/2025-09-01-your-new-lovable-inbox|Your new Lovable Inbox]] · Reliability and Performance
 - [[Changes/Lovable/2025-09-01-workspace-viewer-role-pro|Workspace viewer role (Pro+)]] · Editor Experience
@@ -96,7 +98,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

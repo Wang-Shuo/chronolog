@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 5ae469801fdc5cc726af9fc36f9a924cbdfb006c8ce9a4e860384efe750692f7
+machine_hash: de17a12018f835d0b0669d71f2940a6fd0a2e9ce3ed2ef1ab3eee1f6f9e97fb3
 product: midjourney
 product_name: Midjourney
 record:
@@ -75,6 +75,8 @@ type: change
 # Our team is also working on new special features like model personalization…
 
 **Midjourney** · 2024-03-13 · [[Themes/memory|Memory and Personalization]] · [Official source](https://updates.midjourney.com/halting-free-gpu-rewards/) · from [[Releases/Midjourney/midjourney-2024-03-13-https-updates-midjourney-com-halting-free-gpu-rewards-1ae59e99|Halting free-gpu rewards]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -101,7 +103,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-20 · ChatGPT · [[Changes/ChatGPT/2023-07-20-we-re-starting-to-roll-out-custom-instructions-giving-you-more-control-over-chat-37833c|Custom instructions are rolling out in beta]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-20 · ChatGPT · [[Changes/ChatGPT/2023-07-20-we-re-starting-to-roll-out-custom-instructions-giving-you-more-control-over-chat-37833c|Custom instructions are rolling out in beta]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

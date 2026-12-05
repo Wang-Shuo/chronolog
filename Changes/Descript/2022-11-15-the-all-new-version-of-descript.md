@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: fd76a3957d2c3f34e919cce5f5545c14c1ba6940aae18dafa09f4ca1cff42f2e
+machine_hash: 8f3efd2904548ac4bf49b2f342e004b49b88706774d6170a041706e881a43c79
 product: descript
 product_name: Descript
 record:
@@ -67,6 +67,8 @@ type: change
 # The all-new version of Descript
 
 **Descript** · 2022-11-15 · [[Themes/video-generation|Video Generation]] · Launch · [Official source](https://feedback.descript.com/changelog/version-52-release) · from [[Releases/Descript/descript-2022-11-15-6390ca244a4a0d64fa5651e3-75c38e8c|Version 52 Release]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -79,7 +81,7 @@ type: change
 ## Also in this release
 
 - [[Changes/Descript/2022-11-15-new-properties-panel-https-help-descript-com-hc-en-us-articles-10327905838349-pr|New properties…]] · Presentation Creation
-- [[Changes/Descript/2022-11-15-premium-stock-media-https-help-descript-com-hc-en-us-articles-10165831753997-sto|Premium stock…]] · Music Generation
+- [[Changes/Descript/2022-11-15-premium-stock-media-https-help-descript-com-hc-en-us-articles-10165831753997-sto|Premium stock…]] · Files and Data
 - [[Changes/Descript/2022-11-15-green-screen-https-help-descript-com-hc-en-us-articles-10327693275405-green-scre|Green…]] · Multimodal Input
 - [[Changes/Descript/2022-11-15-multitrack-screen-recording-https-help-descript-com-hc-en-us-articles-1016588157|Multitrack screen…]] · Editor Experience
 - [[Changes/Descript/2022-11-15-7-other-changes-in-version-52-release|7 other changes in Version 52 Release]] · Other changes
@@ -95,7 +97,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-10-21 · Descript · [[Changes/Descript/2020-10-21-descript-now-supports-additional-video-editing-features-to-help-you-create-profe|Descript now supports additional video editing features to help you create…]]
+- Earliest classified record in the tracked set (unreviewed): 2020-10-21 · Descript · [[Changes/Descript/2020-10-21-descript-now-supports-additional-video-editing-features-to-help-you-create-profe|Descript now supports additional video editing features to help you create…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 0f825ea9a32698f6151c4cbf05008a97e4a931dbf70a102302aa1c7937a35e7f
+machine_hash: 18c6acf6918523325ee72d6f95396df043ac9dc8a7ebdb3afbab28530e44c080
 product: open-webui
 product_name: Open WebUI
 record:
@@ -48,10 +48,10 @@ record:
   title: "**\U0001F3A8 Enhanced Markdown Rendering**"
   type: change
 related_changes:
-- '[[Changes/Open WebUI/2024-08-07-3-interface-experience-changes-in-v0-3-12|3 Interface
-  Experience changes in v0.3.12]]'
 - '[[Changes/Descript/2024-08-14-the-title-field-has-been-added-back-to-compositions-so-you-can-update-the-title|The
   Title field has been added back to Compositions so you can update the title…]]'
+- '[[Changes/Descript/2024-08-14-ai-usage-monitoring-in-settings|AI Usage monitoring
+  in Settings]]'
 - '[[Changes/Dify/2024-08-14-2-interface-experience-changes-in-0-7-0|2 Interface Experience
   changes in 0.7.0]]'
 source_release: '[[Releases/Open WebUI/open-webui-2024-08-14-v0-3-13-github-170247356-9f5f681e|open-webui-2024-08-14-v0-3-13-github-170247356-9f5f681e]]'
@@ -65,6 +65,8 @@ type: change
 # **🎨 Enhanced Markdown Rendering**
 
 **Open WebUI** · 2024-08-14 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://github.com/open-webui/open-webui/releases/tag/v0.3.13) · from [[Releases/Open WebUI/open-webui-2024-08-14-v0-3-13-github-170247356-9f5f681e|v0.3.13]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -95,7 +97,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

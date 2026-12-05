@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: ac754d40267413c63a7fba7845b22e4c1f2536abe486c53881fbd4c2fd11323d
+machine_hash: 28d4f450c4109c204d49268785eb9b4257ae80f53b4844edbe9087a0ba23d273
 product: descript
 product_name: Descript
 record:
@@ -84,6 +84,8 @@ type: change
 # And tying all of these changes together, we’ve added a [new Layout…
 
 **Descript** · 2025-02-26 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://feedback.descript.com/changelog/descript-season-8) · from [[Releases/Descript/descript-2025-02-26-67bf40cdb942379190027575-de2ca988|Descript Season 8]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -112,7 +114,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

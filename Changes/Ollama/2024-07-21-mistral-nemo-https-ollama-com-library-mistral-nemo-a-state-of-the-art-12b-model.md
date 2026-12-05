@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: ab873c148212a458b9da713a623ef4616724b2a1ec032818a49fb294e378d9b8
+machine_hash: f847851f181e4b624480eb6bb35de1377126149d94f5c2bcc4d2b5de20817b93
 product: ollama
 product_name: Ollama
 record:
@@ -62,8 +62,8 @@ record:
     12B…'
   type: change
 related_changes:
-- '[[Changes/Gemini/2024-06-18-gemini-advanced-features-available-in-india|Gemini
-  Advanced features available in India]]'
+- '[[Changes/Aider/2024-06-17-2-context-window-changes-in-v0-38-0|2 Context Window
+  changes in v0.38.0]]'
 - '[[Changes/Aider/2024-06-24-improved-error-info-for-token-limit-errors|Improved
   error info for token limit errors]]'
 - '[[Changes/Superwhisper/2024-07-12-show-clipboard-context-update-in-realtime|Show
@@ -79,6 +79,8 @@ type: change
 # [Mistral Nemo](https://ollama.com/library/mistral-nemo): A state-of-the-art 12B…
 
 **Ollama** · 2024-07-21 · [[Themes/context-window|Context Window]] · [Official source](https://github.com/ollama/ollama/releases/tag/v0.2.8) · from [[Releases/Ollama/ollama-2024-07-21-v0-2-8-github-166379938-ae8a63e0|v0.2.8]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -104,7 +106,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

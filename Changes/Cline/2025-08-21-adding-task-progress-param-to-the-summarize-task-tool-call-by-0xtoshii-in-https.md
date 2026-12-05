@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 819970927b028f52c6ff928208c0f46a9a23c8bbcbb0f278596b657a270a1bcb
+machine_hash: fb02f102a11a90fafe50b95129235bb50815dc05cfa415bf413edc07cce3f7dd
 product: cline
 product_name: Cline
 record:
@@ -61,6 +61,8 @@ type: change
 # adding task_progress param to the summarize task tool call
 
 **Cline** · 2025-08-21 · [[Themes/agent-mode|Agent Mode]] · [Official source](https://github.com/cline/cline/releases/tag/v3.26.1) · from [[Releases/Cline/cline-2025-08-21-v3-26-1-github-241364387-1ab48885|v3.26.1]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -90,7 +92,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 1119640df47dcf7343d69a8073d51aa67cda7235bb50a3b997c8a3e94085e24c
+machine_hash: b8864f89ec8bbd5d178c4f2b8ec9c97ce6c0e3780f24ba16dd4ac1fa0e596841
 product: devin
 product_name: Devin
 record:
@@ -50,8 +50,7 @@ record:
   title: Microsoft Teams Without Tenant-Wide Admin Consent
   type: change
 related_changes:
-- '[[Changes/Cursor/2026-09-23-today-we-re-launching-two-cursor-bots-for-the-last-mile-of-shipping-code-rollout-af394f|Cursor
-  launches two Cursor bots for the last mile of shipping code]]'
+- '[[Changes/Cursor/2026-09-23-team-rules|Team rules]]'
 - '[[Changes/Cursor/2026-09-23-security-review|Security Review]]'
 - '[[Changes/Cursor/2026-09-23-findings|Findings]]'
 source_release: '[[Releases/Devin/devin-2026-09-23-2026-09-23-6719e501|devin-2026-09-23-2026-09-23-6719e501]]'
@@ -65,6 +64,8 @@ type: change
 # Microsoft Teams Without Tenant-Wide Admin Consent
 
 **Devin** · 2026-09-23 · [[Themes/safety-privacy|Safety and Privacy]] · Launch · [Official source](https://docs.devin.ai/release-notes/2026) · from [[Releases/Devin/devin-2026-09-23-2026-09-23-6719e501|Devin updates — 2026-09-23]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -108,7 +109,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

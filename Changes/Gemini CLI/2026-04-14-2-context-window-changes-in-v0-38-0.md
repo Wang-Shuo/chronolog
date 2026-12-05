@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 3452ced8fb413bedfa4de41384104362c18ab01b5784bd650299d38d30047a5c
+machine_hash: 03b0897cd438a79843394c62d35b571e902314674f192a40b4bcfa587c579f24
 product: gemini-cli
 product_name: Gemini CLI
 record:
@@ -43,7 +43,8 @@ record:
   title: 2 Context Window changes in v0.38.0
   type: change
 related_changes:
-- '[[Changes/Devin/2026-04-10-knowledge-search-auto-expand|Knowledge Search Auto-Expand]]'
+- '[[Changes/Codex CLI/2026-04-10-4-context-window-changes-in-rust-v0-119-0|4 Context
+  Window changes in rust-v0.119.0]]'
 - '[[Changes/Codex CLI/2026-04-11-3-context-window-changes-in-rust-v0-120-0|3 Context
   Window changes in rust-v0.120.0]]'
 - '[[Changes/Claude Code/2026-04-14-2-context-window-changes-in-v2-1-108|2 Context
@@ -59,6 +60,8 @@ type: change
 # 2 Context Window changes in v0.38.0
 
 **Gemini CLI** · 2026-04-14 · [[Themes/context-window|Context Window]] · Digest · [Official source](https://github.com/google-gemini/gemini-cli/releases/tag/v0.38.0) · from [[Releases/Gemini CLI/gemini-cli-2026-04-14-v0-38-0-github-309093275-47df3672|Release v0.38.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -94,7 +97,7 @@ Source: https://github.com/google-gemini/gemini-cli/releases/tag/v0.38.0
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

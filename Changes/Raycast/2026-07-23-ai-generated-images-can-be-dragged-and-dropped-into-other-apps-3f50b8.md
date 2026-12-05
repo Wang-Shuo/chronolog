@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 40160f8abbd727a09a38e209bcd4a4a0ea00bc8d33b0895caddeb31a8a93928d
+machine_hash: a5f8c14b2feb6ab258fcd28d9475a6a03ef4610254c6732f23e383fe8e5b8aa7
 product: raycast
 product_name: Raycast
 record:
@@ -58,6 +58,8 @@ type: change
 # AI : Generated images can be dragged and dropped into other apps
 
 **Raycast** · 2026-07-23 · [[Themes/image-generation|Image Generation]] · [Official source](https://www.raycast.com/changelog/macos/0-70) · from [[Releases/Raycast/raycast-2026-07-23-macos-0-70-1a30a124|Raycast macos 0.70]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,7 +89,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-06-26 · Descript · [[Changes/Descript/2023-06-26-text-to-image-generation|Text-to-image generation]]
+- Earliest classified record in the tracked set (unreviewed): 2023-06-26 · Descript · [[Changes/Descript/2023-06-26-text-to-image-generation|Text-to-image generation]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

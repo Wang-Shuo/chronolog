@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: f1bc33f700f751c582bfbd76242505fb1615f5ec64c372fb5b6dbe89d3e6bf42
+machine_hash: be677360210e7e70438f6eb3706ad71a665ecfd57541a1dbc83e41ff08ab0ea7
 product: dify
 product_name: Dify
 record:
@@ -48,10 +48,11 @@ record:
   title: With this release, we’re truly showcasing the power of Dify!
   type: change
 related_changes:
+- '[[Changes/Devin/2024-09-03-let-devin-create-devins-with-multidevin|Let Devin create
+  Devins with MultiDevin]]'
 - '[[Changes/Gamma/2024-09-10-we-added-a-new-way-to-share-your-gamma-creations-you-can-now-download-any-of-you|We
   added a new way to share your Gamma creations]]'
 - '[[Changes/Notion/2024-09-25-suggests-how-it-can-help|Suggests how it can help]]'
-- '[[Changes/Devin/2024-09-26-introducing-devin-for-teams|Introducing Devin for Teams]]'
 source_release: '[[Releases/Dify/dify-2024-09-30-0-9-0-github-177564351-208577ea|dify-2024-09-30-0-9-0-github-177564351-208577ea]]'
 source_type: github_releases
 theme: collaboration
@@ -63,6 +64,8 @@ type: change
 # With this release, we’re truly showcasing the power of Dify!
 
 **Dify** · 2024-09-30 · [[Themes/collaboration|Collaboration]] · [Official source](https://github.com/langgenius/dify/releases/tag/0.9.0) · from [[Releases/Dify/dify-2024-09-30-0-9-0-github-177564351-208577ea|v0.9.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -90,14 +93,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Collaboration
 
-- Earlier: 2024-09-26 · Devin · [[Changes/Devin/2024-09-26-introducing-devin-for-teams|Introducing Devin for Teams]]
+- Earlier: 2024-09-25 · Notion · [[Changes/Notion/2024-09-25-suggests-how-it-can-help|Suggests how it can help]]
 - Later: 2024-10-08 · Descript · [[Changes/Descript/2024-10-08-data-sharing-is-disabled-for-enterprise-drives|Data sharing is disabled for Enterprise Drives]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
+- Earliest classified record in the tracked set (unreviewed): 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

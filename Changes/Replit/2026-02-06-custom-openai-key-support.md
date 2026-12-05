@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 2a5296d4a62e6ae9f25e9cad07b33c660ffaaded54f7898858a641f9373cdefa
+machine_hash: bf77b238bedd149f968bf5ab71c4f904ec33e99036d7261a1e7ed5e0797e1fb5
 product: replit
 product_name: Replit
 record:
@@ -71,6 +71,8 @@ type: change
 # Custom OpenAI key support
 
 **Replit** · 2026-02-06 · [[Themes/model-support|Model Support]] · Launch · [Official source](https://docs.replit.com/updates/2026/02/06/changelog) · from [[Releases/Replit/replit-2026-02-06-2026-02-06-b4b1f73a|Replit updates — 2026-02-06]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -97,7 +99,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

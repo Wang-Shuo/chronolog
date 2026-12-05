@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 67d2603ea6ba61daa952d06a93d08dcf460224d3a36f741dada22adaa013cd9a
+machine_hash: a0e1dfa80c829809498a7a3a97987d25b7758c934aef118b94e363c52499f2ee
 product: ollama
 product_name: Ollama
 record:
@@ -56,6 +56,8 @@ type: change
 # Report cached prompt tokens
 
 **Ollama** · 2026-09-02 · [[Themes/context-window|Context Window]] · [Official source](https://github.com/ollama/ollama/releases/tag/v0.33.3) · from [[Releases/Ollama/ollama-2026-09-02-v0-33-3-github-380898665-cefaaea2|v0.33.3]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -82,7 +84,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

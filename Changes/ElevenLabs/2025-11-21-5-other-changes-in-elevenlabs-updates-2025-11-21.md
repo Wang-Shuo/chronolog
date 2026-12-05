@@ -7,7 +7,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: ecc93c63e84a14a64fcd5d516500e2b991fa83a48e159b936c8ecad7c18f4f7e
+machine_hash: d2b504c4824361f7be3c82cc9b68a95f31ff78699e306a6185befbb8d276869d
 product: elevenlabs
 product_name: ElevenLabs
 record:
@@ -69,7 +69,6 @@ Source: https://elevenlabs.io/docs/changelog/2025/11/21
 <!-- chronolog:begin region="context" -->
 ## Also in this release
 
-- [[Changes/ElevenLabs/2025-11-21-generate-single-use-token-https-elevenlabs-io-docs-api-reference-tokens-create|Generate single-use token((source link)]] · Context Window
 - [[Changes/ElevenLabs/2025-11-21-python-sdk|Python SDK]] · Model Support
 - [[Changes/ElevenLabs/2025-11-21-text-to-speech|Text to Speech]] · Voice and Audio
 - [[Changes/ElevenLabs/2025-11-21-voice-management|Voice Management]] · Voice and Audio
@@ -77,11 +76,11 @@ Source: https://elevenlabs.io/docs/changelog/2025/11/21
 - [[Changes/ElevenLabs/2025-11-21-elevencreative-studio|ElevenCreative Studio]] · Voice and Audio
 - [[Changes/ElevenLabs/2025-11-21-javascript-sdk|JavaScript SDK]] · Model Support
 - [[Changes/ElevenLabs/2025-11-21-packages|Packages]] · Apps and Integrations
-- [[Changes/ElevenLabs/2025-11-21-sdk-releases|SDK Releases]] · Apps and Integrations
 - [[Changes/ElevenLabs/2025-11-21-4-voice-and-audio-changes-in-elevenlabs-updates-2025-11-21|4 Voice and Audio changes in ElevenLabs updates — 2025-11-21]] · Voice and Audio
 - [[Changes/ElevenLabs/2025-11-21-agents-platform-bffd62|Agents Platform]] · Agent Mode
 - [[Changes/ElevenLabs/2025-11-21-get-user-subscription-https-elevenlabs-io-docs-api-reference-user-subscription-g|Get user subscription((source link)]] · Pricing Model
 - [[Changes/ElevenLabs/2025-11-21-speech-to-text|Speech to Text]] · Voice and Audio
+- [[Changes/ElevenLabs/2025-11-21-generate-single-use-token-https-elevenlabs-io-docs-api-reference-tokens-create|Generate single-use token((source link)]] · Other changes
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->

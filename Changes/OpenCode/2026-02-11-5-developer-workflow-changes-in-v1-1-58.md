@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: ef75fa924c7444579e74c554b10d35d82d7b9c6b1f384b7ba57f1631dd0e3b19
+machine_hash: b533b8886d9983741c236d6ba678b8073464ba82458c61d0208b381476222e3b
 product: opencode
 product_name: OpenCode
 record:
@@ -48,10 +48,10 @@ record:
   title: 5 Developer Workflow changes in v1.1.58
   type: change
 related_changes:
-- '[[Changes/Codex CLI/2026-02-11-9-developer-workflow-changes-in-rust-v0-99-0|9 Developer
-  Workflow changes in rust-v0.99.0]]'
 - '[[Changes/Dify/2026-02-11-please-use-the-following-command-instead-for-details-please-read-this-https-gith|
   Please use the following command instead]]'
+- '[[Changes/GitHub Copilot CLI/2026-02-11-expose-session-context-in-session-list-sdk-response|Expose
+  session context in session.list SDK response]]'
 - '[[Changes/GitHub Copilot CLI/2026-02-11-3-developer-workflow-changes-in-v0-0-407|3
   Developer Workflow changes in v0.0.407]]'
 source_release: '[[Releases/OpenCode/opencode-2026-02-11-v1-1-58-c70150ec|opencode-2026-02-11-v1-1-58-c70150ec]]'
@@ -65,6 +65,8 @@ type: change
 # 5 Developer Workflow changes in v1.1.58
 
 **OpenCode** · 2026-02-11 · [[Themes/developer-workflow|Developer Workflow]] · Digest · [Official source](https://opencode.ai/changelog/v1.1.58) · from [[Releases/OpenCode/opencode-2026-02-11-v1-1-58-c70150ec|v1.1.58]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -100,7 +102,7 @@ Source: https://opencode.ai/changelog/v1.1.58
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
+- Earliest classified record in the tracked set (unreviewed): 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

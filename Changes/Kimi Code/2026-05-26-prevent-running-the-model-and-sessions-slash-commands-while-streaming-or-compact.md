@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: c0312da36313553db5294977d3b9f84145bd8deaefbaf35c7902e2007b943f64
+machine_hash: 4bec75bc23012ff0bf406286712723478c3bee3128263e97d56b36b35d5dabbf
 product: kimi-code
 product_name: Kimi Code
 record:
@@ -71,6 +71,8 @@ type: change
 # Prevent running the `/model` and `/sessions` slash commands while streaming…
 
 **Kimi Code** · 2026-05-26 · [[Themes/context-window|Context Window]] · [Official source](https://github.com/MoonshotAI/kimi-code/blob/main/docs/en/release-notes/changelog.md) · from [[Releases/Kimi Code/kimi-code-2026-05-26-0-3-0-92e16055|Kimi Code 0.3.0 (2026-05-26)]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -100,7 +102,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

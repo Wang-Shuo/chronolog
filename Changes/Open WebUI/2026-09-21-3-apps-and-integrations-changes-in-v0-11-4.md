@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: b10691463b538d13a5b9e6f04cf11d0833bf415fe7517703d17a43885f4aa4a7
+machine_hash: f65b4e75a5c3b1dcd1a074014f641ccab5fdf5441a8066df82cac8042996ec1d
 product: open-webui
 product_name: Open WebUI
 record:
@@ -56,9 +56,10 @@ record:
   title: 3 Apps and Integrations changes in v0.11.4
   type: change
 related_changes:
+- '[[Changes/Devin/2026-09-21-personal-mcp-servers-are-private|Personal MCP Servers
+  Are Private]]'
 - '[[Changes/Devin/2026-09-21-devin-can-manage-org-and-enterprise-plugins|Devin Can
   Manage Org and Enterprise Plugins]]'
-- '[[Changes/ElevenLabs/2026-09-21-sdk-releases|SDK releases]]'
 - '[[Changes/GitHub Copilot CLI/2026-09-21-8-apps-and-integrations-changes-in-v1-0-87|8
   Apps and Integrations changes in v1.0.87]]'
 source_release: '[[Releases/Open WebUI/open-webui-2026-09-21-v0-11-4-github-393232555-90de9130|open-webui-2026-09-21-v0-11-4-github-393232555-90de9130]]'
@@ -72,6 +73,8 @@ type: change
 # 3 Apps and Integrations changes in v0.11.4
 
 **Open WebUI** · 2026-09-21 · [[Themes/apps-integrations|Apps and Integrations]] · Digest · [Official source](https://github.com/open-webui/open-webui/releases/tag/v0.11.4) · from [[Releases/Open WebUI/open-webui-2026-09-21-v0-11-4-github-393232555-90de9130|v0.11.4]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -119,7 +122,7 @@ Source: https://github.com/open-webui/open-webui/releases/tag/v0.11.4
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

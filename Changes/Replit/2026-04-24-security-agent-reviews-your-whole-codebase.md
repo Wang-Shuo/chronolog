@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: launch
-machine_hash: 1073a30eb242d3bf525da0ce16e29add3a09dd4003e7769f2dd1d92c7390ae33
+machine_hash: 1d0d6636e7035033fad2a95ee8d201c3b1151c4cb7a8de6d0ccdd5646c63f8bf
 product: replit
 product_name: Replit
 record:
@@ -91,6 +91,8 @@ type: change
 # Security Agent reviews your whole codebase
 
 **Replit** · 2026-04-24 · [[Themes/model-support|Model Support]] · Launch · [Official source](https://docs.replit.com/updates/2026/04/24/changelog) · from [[Releases/Replit/replit-2026-04-24-2026-04-24-4062672c|Replit updates — 2026-04-24]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -105,11 +107,10 @@ type: change
 ## Also in this release
 
 - [[Changes/Replit/2026-04-24-integrations|Integrations]] · Apps and Integrations
-- [[Changes/Replit/2026-04-24-agent|Agent]] · Agent Mode
 - [[Changes/Replit/2026-04-24-cve-auto-protect-patches-critical-vulnerabilities-automatically|CVE Auto-Protect patches critical vulnerabilities automatically]] · Agent Mode
 - [[Changes/Replit/2026-04-24-plaid-connector-is-live|Plaid connector is live]] · Apps and Integrations
-- [[Changes/Replit/2026-04-24-add-a-mobile-app-to-older-projects|Add a mobile app to older projects]] · Mobile and Desktop
-- [[Changes/Replit/2026-04-24-preview-on-an-ios-simulator-or-android-emulator|Preview on an iOS Simulator or Android Emulator]] · Mobile and Desktop
+- [[Changes/Replit/2026-04-24-add-a-mobile-app-to-older-projects|Add a mobile app to older projects]] · Agent Mode
+- [[Changes/Replit/2026-04-24-preview-on-an-ios-simulator-or-android-emulator|Preview on an iOS Simulator or Android Emulator]] · Agent Mode
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
@@ -122,7 +123,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

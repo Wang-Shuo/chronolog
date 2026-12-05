@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 6ec7f1271509ac308b7d64fa7f24e313c57109c7455af9980b914a3afd62380f
+machine_hash: 1563b362162d76c29b950bb89f0195f9e4864ec503ba5e6b21ff13559501cc7d
 product: lovable
 product_name: Lovable
 record:
@@ -49,7 +49,8 @@ record:
   title: A more compact Show toolbar button
   type: change
 related_changes:
-- '[[Changes/Cursor/2026-06-22-new-team-marketplaces|New Team Marketplaces]]'
+- '[[Changes/Codex CLI/2026-06-22-26707-pac-2-add-shared-auth-system-proxy-contract-canvrno-oai|♯26707
+  PAC 2 - Add shared auth system proxy contract @canvrno-oai]]'
 - '[[Changes/Raycast/2026-06-22-3-collaboration-changes-in-raycast-ios-1-3-0|3 Collaboration
   changes in Raycast ios 1.3.0]]'
 - '[[Changes/GitHub Copilot CLI/2026-06-23-preserve-markdown-blockquotes-in-share-exports|Preserve
@@ -65,6 +66,8 @@ type: change
 # A more compact Show toolbar button
 
 **Lovable** · 2026-06-23 · [[Themes/collaboration|Collaboration]] · Launch · [Official source](https://docs.lovable.dev/changelog) · from [[Releases/Lovable/lovable-2026-06-23-2026-06-23-478b64ef|Lovable updates — 2026-06-23]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -77,7 +80,7 @@ type: change
 ## Also in this release
 
 - [[Changes/Lovable/2026-06-23-workspace-insights-for-enterprise-governance|Workspace insights for Enterprise governance]] · Enterprise and Administration
-- [[Changes/Lovable/2026-06-23-set-up-okta-sso-and-scim-from-the-okta-app-catalog|Set up Okta SSO and SCIM from the Okta app catalog]] · Apps and Integrations
+- [[Changes/Lovable/2026-06-23-set-up-okta-sso-and-scim-from-the-okta-app-catalog|Set up Okta SSO and SCIM from the Okta app catalog]] · Enterprise and Administration
 - [[Changes/Lovable/2026-06-23-restrict-external-collaborators-without-enforcing-sso|Restrict external collaborators without enforcing SSO]] · Safety and Privacy
 <!-- chronolog:end -->
 
@@ -91,7 +94,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
+- Earliest classified record in the tracked set (unreviewed): 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

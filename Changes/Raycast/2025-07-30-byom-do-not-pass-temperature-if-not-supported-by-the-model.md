@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: beb4acf439e8f4d62e9a074007225394a8af7ca7369edd49aed9e317630cfaeb
+machine_hash: bec947110066593c6645231d0c3cfa0d9868e7f40ed6baefe77c4f151713f8ef
 product: raycast
 product_name: Raycast
 record:
@@ -60,6 +60,8 @@ type: change
 # BYOM: Do not pass temperature if not supported by the model
 
 **Raycast** · 2025-07-30 · [[Themes/model-support|Model Support]] · [Official source](https://www.raycast.com/changelog/macos-v1/1-102-0) · from [[Releases/Raycast/raycast-2025-07-30-macos-v1-1-102-0-626a6b70|Raycast macos-v1 1.102.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -88,7 +90,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

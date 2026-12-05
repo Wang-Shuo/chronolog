@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 29eebab6985043fe6cdc01d093ffef5ddb2c13c3de94a326e4c21c0e2433e6cc
+machine_hash: 9288fa05313fe901c658afe1d8b08dca1ecabeecbe45c41f540483badf1ad653
 product: v0
 product_name: v0
 record:
@@ -50,11 +50,12 @@ record:
   title: 4 Apps and Integrations changes in Changelog update
   type: change
 related_changes:
+- '[[Changes/Claude Code/2026-06-06-added-glob-pattern-support-in-deny-rule-tool-name-position-denies-all-tools-allo|Added
+  glob pattern support in deny rule tool-name position ("" denies all tools)]]'
 - '[[Changes/Ollama/2026-06-07-ollama-launch-now-supports-hermes-desktop-a-native-desktop-interface-for-the-her|Ollama
   Launch now supports Hermes Desktop, a native desktop interface for the Hermes agent]]'
 - '[[Changes/Codex CLI/2026-06-08-19-apps-and-integrations-changes-in-rust-v0-138-0|19
   Apps and Integrations changes in rust-v0.138.0]]'
-- '[[Changes/ElevenLabs/2026-06-08-sdk-releases|SDK Releases]]'
 source_release: '[[Releases/v0/v0-2026-06-08-2026-06-08-4f50e6b2|v0-2026-06-08-2026-06-08-4f50e6b2]]'
 source_type: v0_changelog
 theme: apps-integrations
@@ -66,6 +67,8 @@ type: change
 # 4 Apps and Integrations changes in Changelog update
 
 **v0** · 2026-06-08 · [[Themes/apps-integrations|Apps and Integrations]] · Digest · [Official source](https://v0.app/changelog#2026-06-08) · from [[Releases/v0/v0-2026-06-08-2026-06-08-4f50e6b2|Changelog update]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -99,14 +102,14 @@ Source: https://v0.app/changelog#2026-06-08
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Apps and Integrations
 
-- Earlier: 2026-06-08 · ElevenLabs · [[Changes/ElevenLabs/2026-06-08-sdk-releases|SDK Releases]]
+- Earlier: 2026-06-08 · Codex CLI · [[Changes/Codex CLI/2026-06-08-19-apps-and-integrations-changes-in-rust-v0-138-0|19 Apps and Integrations changes in rust-v0.138.0]]
 - Later: 2026-06-09 · AnythingLLM · [[Changes/AnythingLLM/2026-06-09-apply-universal-sdk-timeout-by-timothycarambat-in-https-github-com-mintplex-labs|apply universal sdk timeout]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -1,23 +1,24 @@
 ---
 card_id: lovable-2026-07-27-ee2bd4
 date: '2026-07-27'
-description: 'Lovable · 2026-07-27 · Apps and Integrations: When you connect an existing
+description: 'Lovable · 2026-07-27 · Account and Access: When you connect an existing
   [Shopify](https://docs.lovable.dev/integrations/shopify.md) store, Lovable now sends…'
 diffusion:
-  first_in_tracked: '[[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If
-    you have a recording with each speaker with a different microphone, or saved…]]'
+  first_in_tracked: "[[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign
+    into Notion with your Apple ID \U0001F5DD️ The perfect combination of speedy and
+    secure]]"
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 2782
+  lag_days: 2190
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
-  theme: apps-integrations
+  theme: account-access
   tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 201f92712c0460b21bfbca8b5c31b788ba5ead9aee7516dd789a7c2467a5a22d
+machine_hash: 66f6631b90506f5074b413fbe5d458113d48c503002c7da5d0fc0f3c84926a1c
 product: lovable
 product_name: Lovable
 record:
@@ -46,27 +47,20 @@ record:
   slug: pick-your-shopify-store-from-a-list
   source_release: lovable-2026-07-27-2026-07-27-29809f38
   source_type: lovable_changelog
-  theme: apps-integrations
-  theme_matches:
-  - matched_terms:
-    - apps
-    - integrations
-    score: 100
-    theme: apps-integrations
-  - matched_terms:
-    - sign in
-    score: 60
-    theme: account-access
+  theme: account-access
+  theme_resolution: semantic-boundary-review-v1
   title: Pick your Shopify store from a list
   type: change
 related_changes:
-- '[[Changes/Replit/2026-07-24-bring-more-slack-context-to-agent|Bring more Slack
-  context to Agent]]'
-- '[[Changes/ElevenLabs/2026-07-27-sdk-releases|SDK Releases]]'
-- '[[Changes/Lovable/2026-07-27-connect-your-app-to-posthog|Connect your app to PostHog]]'
+- '[[Changes/v0/2026-07-21-2-account-and-access-changes-in-slash-commands-the-shopify|2
+  Account and Access changes in Slash commands, the Shopify…]]'
+- '[[Changes/Kimi Code/2026-07-24-add-environment-variables-to-configure-the-web-search-and-web-fetch-services-wit|Add
+  environment variables to configure the web search and web fetch services without…]]'
+- '[[Changes/Lovable/2026-07-24-report-abuse-and-submit-appeals-with-guided-forms|Report
+  abuse and submit appeals with guided forms]]'
 source_release: '[[Releases/Lovable/lovable-2026-07-27-2026-07-27-29809f38|lovable-2026-07-27-2026-07-27-29809f38]]'
 source_type: lovable_changelog
-theme: apps-integrations
+theme: account-access
 title: Pick your Shopify store from a list
 type: change
 ---
@@ -74,7 +68,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # Pick your Shopify store from a list
 
-**Lovable** · 2026-07-27 · [[Themes/apps-integrations|Apps and Integrations]] · Launch · [Official source](https://docs.lovable.dev/changelog) · from [[Releases/Lovable/lovable-2026-07-27-2026-07-27-29809f38|Lovable updates — 2026-07-27]]
+**Lovable** · 2026-07-27 · [[Themes/account-access|Account and Access]] · Launch · [Official source](https://docs.lovable.dev/changelog) · from [[Releases/Lovable/lovable-2026-07-27-2026-07-27-29809f38|Lovable updates — 2026-07-27]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -90,16 +86,16 @@ type: change
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Apps and Integrations
+## Nearby in Account and Access
 
-- Earlier: 2026-07-27 · ElevenLabs · [[Changes/ElevenLabs/2026-07-27-sdk-releases|SDK Releases]]
-- Later: 2026-07-27 · Open WebUI · [[Changes/Open WebUI/2026-07-27-6-apps-and-integrations-changes-in-v0-11-0|6 Apps and Integrations changes in v0.11.0]]
+- Earlier: 2026-07-24 · Lovable · [[Changes/Lovable/2026-07-24-report-abuse-and-submit-appeals-with-guided-forms|Report abuse and submit appeals with guided forms]]
+- Later: 2026-07-27 · Open WebUI · [[Changes/Open WebUI/2026-07-27-15-account-and-access-changes-in-v0-11-0|15 Account and Access changes in v0.11.0]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 05e3ac0a129f29281236247bc9d9e5dc34d6549dde90edd32dad33dcf7b10019
+machine_hash: c17f4de0515ab2460ecc799cbceeaa880a8f2216f643a380e6a398e619722356
 product: runway
 product_name: Runway
 record:
@@ -60,6 +60,8 @@ type: change
 # App Studio
 
 **Runway** · 2026-10-26 · [[Themes/model-support|Model Support]] · [Official source](https://runway.com/changelog) · from [[Releases/Runway/runway-2026-10-26-2026-10-26-app-studio-3accdc76|App Studio]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -82,7 +84,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 87d703a92d7fe00ad0610166ab3ff4dde1b38de9c7aec6a32a8ce74b785ab4c9
+machine_hash: 27cfec227c2f66bd9e883d359d5b6247f9abdc94a3ce9c4a96c29c8610015c7c
 product: v0
 product_name: v0
 record:
@@ -62,6 +62,8 @@ type: change
 # Team members with v0 edit access can manage team skills and memories without…
 
 **v0** · 2026-07-07 · [[Themes/memory|Memory and Personalization]] · [Official source](https://v0.app/changelog#2026-07-07) · from [[Releases/v0/v0-2026-07-07-2026-07-07-3495f67b|Grouped tool approvals, richer MCP tools, and team deployment policies]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -92,7 +94,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-20 · ChatGPT · [[Changes/ChatGPT/2023-07-20-we-re-starting-to-roll-out-custom-instructions-giving-you-more-control-over-chat-37833c|Custom instructions are rolling out in beta]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-20 · ChatGPT · [[Changes/ChatGPT/2023-07-20-we-re-starting-to-roll-out-custom-instructions-giving-you-more-control-over-chat-37833c|Custom instructions are rolling out in beta]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

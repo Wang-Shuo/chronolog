@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 8f26e325e39d7e7f80c4e44ac7ceb429b5f936ea910a8e5aa25babd7877a18f8
+machine_hash: a9f11f43816a2ade557d322bf74a7180117c9dc7c173d2f93bf2f0efafa2a2d9
 product: raycast
 product_name: Raycast
 record:
@@ -57,6 +57,8 @@ type: change
 # Dictation: Improved reliability when the active audio device changes
 
 **Raycast** · 2026-09-10 · [[Themes/voice|Voice and Audio]] · [Official source](https://www.raycast.com/changelog/ios/1-3-7) · from [[Releases/Raycast/raycast-2026-09-10-ios-1-3-7-b3823ae4|Raycast ios 1.3.7]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -85,7 +87,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

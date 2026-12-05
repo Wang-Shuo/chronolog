@@ -1,22 +1,24 @@
 ---
 card_id: aider-2025-06-27-1947c6
 date: '2025-06-27'
-description: 'Aider · 2025-06-27 · Editor Experience: Improved GitHub Copilot token
+description: 'Aider · 2025-06-27 · Account and Access: Improved GitHub Copilot token
   handling with better validation and error messages, by Vincent Taverna and Sebastian…'
 diffusion:
-  first_in_tracked: '[[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]'
+  first_in_tracked: "[[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign
+    into Notion with your Apple ID \U0001F5DD️ The perfect combination of speedy and
+    secure]]"
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 2420
+  lag_days: 1795
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
-  theme: editor-experience
+  theme: account-access
   tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 7937b065fd0dcd5cd7b0fce2d26fc8ee868e4e77974e07b9f2050b4dd9fc1dfc
+machine_hash: 358a834cde7d13c30a4dca7675b055fe215721be7fecff85ad4eb30668a3f4ff
 product: aider
 product_name: Aider
 record:
@@ -37,20 +39,26 @@ record:
   slug: improved-github-copilot-token-handling-with-better-validation-and-error-messages
   source_release: aider-2025-06-27-v0-85-0-github-228491827-20a4ecc7
   source_type: github_releases
-  theme: editor-experience
-  theme_matches: []
-  theme_resolution: manual-semantic-rule-v1
+  theme: account-access
+  theme_resolution: semantic-boundary-review-v1
+  theme_review:
+    rationale: Authentication token validation, not code completion.
+    reviewed_on: '2026-11-10'
+    reviewer: Codex · archived-evidence semantic review
+    source_sha256: 93ec7d30b5c99474c2eea5f1f7f4bc0bc07c15928f09d5b383e4bb97f1a12cec
+    theme: account-access
   title: Improved GitHub Copilot token handling with better validation and error messages…
   type: change
 related_changes:
-- '[[Changes/LM Studio/2025-06-25-cmd-shift-e-on-mac-or-ctrl-shift-e-on-pc-always-opens-the-system-prompt-editor-f|Cmd
-  + Shift + E on Mac or Ctrl + Shift + E on PC always opens the system prompt…]]'
-- '[[Changes/Descript/2025-06-26-there-s-also-a-new-dropdown-view-menu-in-the-upper-lefthand-side-of-the-screen-r|There’s
-  also a new dropdown View menu in the upper lefthand side of the screen…]]'
-- '[[Changes/Devin/2025-06-26-git-permissions-ui|Git Permissions UI]]'
+- '[[Changes/Dify/2025-06-16-login-rate-limit-clearing-after-a-password-reset-we-ve-made-sure-the-login-rate|Login
+  Rate Limit Clearing]]'
+- '[[Changes/Open WebUI/2025-06-16-2-account-and-access-changes-in-v0-6-15|2 Account
+  and Access changes in v0.6.15]]'
+- '[[Changes/Dify/2025-06-25-3-account-and-access-changes-in-1-5-0|3 Account and Access
+  changes in 1.5.0]]'
 source_release: '[[Releases/Aider/aider-2025-06-27-v0-85-0-github-228491827-20a4ecc7|aider-2025-06-27-v0-85-0-github-228491827-20a4ecc7]]'
 source_type: github_releases
-theme: editor-experience
+theme: account-access
 title: Improved GitHub Copilot token handling with better validation and error messages…
 type: change
 ---
@@ -58,7 +66,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # Improved GitHub Copilot token handling with better validation and error messages…
 
-**Aider** · 2025-06-27 · [[Themes/editor-experience|Editor Experience]] · [Official source](https://github.com/Aider-AI/aider/releases/tag/v0.85.0) · from [[Releases/Aider/aider-2025-06-27-v0-85-0-github-228491827-20a4ecc7|Aider v0.85.0]]
+**Aider** · 2025-06-27 · [[Themes/account-access|Account and Access]] · [Official source](https://github.com/Aider-AI/aider/releases/tag/v0.85.0) · from [[Releases/Aider/aider-2025-06-27-v0-85-0-github-228491827-20a4ecc7|Aider v0.85.0]]
+
+Theme classification reviewed: 2026-11-10 · Codex · archived-evidence semantic review. This is not a capability launch-date review.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -80,16 +90,16 @@ type: change
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Editor Experience
+## Nearby in Account and Access
 
-- Earlier: 2025-06-26 · Devin · [[Changes/Devin/2025-06-26-git-permissions-ui|Git Permissions UI]]
-- Later: 2025-07-01 · Gemini CLI · [[Changes/Gemini CLI/2025-07-01-2-editor-experience-changes-in-v0-1-8|2 Editor Experience changes in v0.1.8]]
+- Earlier: 2025-06-25 · Dify · [[Changes/Dify/2025-06-25-3-account-and-access-changes-in-1-5-0|3 Account and Access changes in 1.5.0]]
+- Later: 2025-07-01 · Gemini CLI · [[Changes/Gemini CLI/2025-07-01-rename-authtype-login-with-google-personal-login-with-google-by-scidomino-in-htt|Rename AuthType LOGIN_WITH_GOOGLE_PERSONAL - LOGIN_WITH_GOOGLE]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

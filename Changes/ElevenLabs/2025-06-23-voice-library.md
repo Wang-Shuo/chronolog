@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 7a824e84d36f75fd68122c798a5a7851d548fee542ca1ed045e30b2c98376990
+machine_hash: 5f976cb9d05b3c2ce60d61edb0783e2fe2861c4c6ab0a61525451722aeda0633
 product: elevenlabs
 product_name: ElevenLabs
 record:
@@ -60,6 +60,8 @@ type: change
 # Voice Library
 
 **ElevenLabs** · 2025-06-23 · [[Themes/voice|Voice and Audio]] · Launch · [Official source](https://elevenlabs.io/docs/changelog/2025/6/23) · from [[Releases/ElevenLabs/elevenlabs-2025-06-23-2025-06-23-92d9bf45|ElevenLabs updates — 2025-06-23]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -76,7 +78,7 @@ type: change
 ## Also in this release
 
 - [[Changes/ElevenLabs/2025-06-23-agents-platform|Agents Platform]] · Agent Mode
-- [[Changes/ElevenLabs/2025-06-23-tools-migration|Tools migration]] · Agent Mode
+- [[Changes/ElevenLabs/2025-06-23-tools-migration|Tools migration]] · Apps and Integrations
 - [[Changes/ElevenLabs/2025-06-23-sdks|SDKs]] · Agent Mode
 - [[Changes/ElevenLabs/2025-06-23-sip-trunking|SIP Trunking]] · Safety and Privacy
 - [[Changes/ElevenLabs/2025-06-23-agents-platform-8fab02|Agents Platform]] · Agent Mode
@@ -95,7 +97,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 132efd3657f8328cd1827420dcf88a9a6ee9cc4cf59f8d8cdbdc29c6d5b1306a
+machine_hash: 4b4f4652cf8da7b73b914bc149b09affd7d54dcd0698cb6ddac52366b79ec8d4
 product: notion
 product_name: Notion
 record:
@@ -67,6 +67,8 @@ type: change
 # Easy scheduling with Notion Calendar
 
 **Notion** · 2024-12-05 · [[Themes/collaboration|Collaboration]] · Launch · [Official source](https://www.notion.com/releases/2024-12-05) · from [[Releases/Notion/notion-2024-12-05-https-www-notion-com-releases-2024-12-05-73ff5e1f|2.47: More automations, answers from GitHub, and easy Calendar scheduling]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -95,7 +97,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
+- Earliest classified record in the tracked set (unreviewed): 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

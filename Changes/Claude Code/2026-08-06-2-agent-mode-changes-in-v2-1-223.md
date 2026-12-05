@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 3f8c112390a86b070502d9291e2b6d81023106ec1c4b3ff8b109cd322d3e40d7
+machine_hash: 08c9b33faf861d0ad4ea2af504b9048ea5e405073f9cb7ffa328e04c2c6f74db
 product: claude-code
 product_name: Claude Code
 record:
@@ -45,8 +45,7 @@ record:
   title: 2 Agent Mode changes in v2.1.223
   type: change
 related_changes:
-- '[[Changes/GitHub Copilot CLI/2026-08-03-a-run-whose-prompt-is-piped-over-stdin-now-treats-its-sessionend-hook-the-same-w|A
-  run whose prompt is piped over stdin now treats its sessionEnd hook the same way…]]'
+- '[[Changes/ElevenLabs/2026-08-03-packages|Packages]]'
 - '[[Changes/OpenHands/2026-08-03-3-agent-mode-changes-in-v1-9-0|3 Agent Mode changes
   in v1.9.0]]'
 - '[[Changes/Kimi Code/2026-08-05-run-the-cli-surfaces-interactive-tui-kimi-p-kimi-acp-kimi-export-kimi-provider-o|Run
@@ -62,6 +61,8 @@ type: change
 # 2 Agent Mode changes in v2.1.223
 
 **Claude Code** · 2026-08-06 · [[Themes/agent-mode|Agent Mode]] · Digest · [Official source](https://github.com/anthropics/claude-code/releases/tag/v2.1.223) · from [[Releases/Claude Code/claude-code-2026-08-06-v2-1-223-github-365870283-03a5b13d|v2.1.223]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -93,7 +94,7 @@ Source: https://github.com/anthropics/claude-code/releases/tag/v2.1.223
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 538853dd753133563000b21475d9d998f167d8f17b7ada30a63762759d91e8d1
+machine_hash: df0e7002b0f7f1df251e05890cca4b787c4a946f1a4c1cb6bc3b0e1944d0a751
 product: aider
 product_name: Aider
 record:
@@ -57,6 +57,8 @@ type: change
 # Detect supported audio sample rates for `/voice`
 
 **Aider** · 2024-06-04 · [[Themes/voice|Voice and Audio]] · [Official source](https://github.com/Aider-AI/aider/releases/tag/v0.37.0) · from [[Releases/Aider/aider-2024-06-04-v0-37-0-github-158850149-b4830675|v0.37.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -85,7 +87,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

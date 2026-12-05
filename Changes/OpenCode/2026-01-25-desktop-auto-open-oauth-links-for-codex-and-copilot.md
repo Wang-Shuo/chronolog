@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 23404bd57cdd64e62bffe2c47aef539f7103ef6320bfa8953974b2bf2f9dd7fe
+machine_hash: 26f5d8b7ec816629e16ecdb1ab054bd9e096f2b14eca8e4865e504a0b6dc04af
 product: opencode
 product_name: OpenCode
 record:
@@ -58,6 +58,8 @@ type: change
 # Desktop Auto-open OAuth links for Codex and Copilot
 
 **OpenCode** · 2026-01-25 · [[Themes/account-access|Account and Access]] · [Official source](https://opencode.ai/changelog/v1.1.35) · from [[Releases/OpenCode/opencode-2026-01-25-v1-1-35-267f5a19|v1.1.35]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -73,13 +75,13 @@ type: change
 - [[Changes/OpenCode/2026-01-25-9-model-support-changes-in-v1-1-35|9 Model Support changes in v1.1.35]] · Model Support
 - [[Changes/OpenCode/2026-01-25-desktop-add-state-to-pause-existing-audio-for-demo-menus-and-add-support-for-aud|Desktop Add state to pause existing audio for demo menus and add support for audio…]] · Voice and Audio
 - [[Changes/OpenCode/2026-01-25-2-apps-and-integrations-changes-in-v1-1-35|2 Apps and Integrations changes in v1.1.35]] · Apps and Integrations
-- [[Changes/OpenCode/2026-01-25-3-context-window-changes-in-v1-1-35|3 Context Window changes in v1.1.35]] · Context Window
 - [[Changes/OpenCode/2026-01-25-3-editor-experience-changes-in-v1-1-35|3 Editor Experience changes in v1.1.35]] · Editor Experience
 - [[Changes/OpenCode/2026-01-25-2-safety-and-privacy-changes-in-v1-1-35|2 Safety and Privacy changes in v1.1.35]] · Safety and Privacy
-- [[Changes/OpenCode/2026-01-25-2-agent-mode-changes-in-v1-1-35|2 Agent Mode changes in v1.1.35]] · Agent Mode
 - [[Changes/OpenCode/2026-01-25-66-mobile-and-desktop-changes-in-v1-1-35|66 Mobile and Desktop changes in v1.1.35]] · Mobile and Desktop
 - [[Changes/OpenCode/2026-01-25-3-reliability-and-performance-changes-in-v1-1-35|3 Reliability and Performance changes in v1.1.35]] · Reliability and Performance
+- [[Changes/OpenCode/2026-01-25-3-context-window-changes-in-v1-1-35|3 other changes in v1.1.35]] · Other changes
 - [[Changes/OpenCode/2026-01-25-4-other-changes-in-v1-1-35|4 other changes in v1.1.35]] · Other changes
+- [[Changes/OpenCode/2026-01-25-2-agent-mode-changes-in-v1-1-35|2 other changes in v1.1.35]] · Other changes
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
@@ -92,7 +94,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

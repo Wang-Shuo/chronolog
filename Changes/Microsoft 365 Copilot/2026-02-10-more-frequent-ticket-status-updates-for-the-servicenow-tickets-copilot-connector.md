@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: c10026e260b0851f5d93b279ae1b8b84248efb609a8eb623b9a51014e684f71d
+machine_hash: 60a4067a79655394697455a05153687c59720e02f33b7df34815f8c432cedc67
 product: microsoft-365-copilot
 product_name: Microsoft 365 Copilot
 record:
@@ -43,9 +43,10 @@ record:
   title: More frequent ticket status updates for the ServiceNow Tickets Copilot connector…
   type: change
 related_changes:
+- '[[Changes/Claude Code/2026-02-06-added-plugin-name-to-skill-descriptions-and-skills-menu-for-better-discoverabili|Added
+  plugin name to skill descriptions and /skills menu for better discoverability]]'
 - '[[Changes/GitHub Copilot CLI/2026-02-07-4-apps-and-integrations-changes-in-v0-0-406|4
   Apps and Integrations changes in v0.0.406]]'
-- '[[Changes/ElevenLabs/2026-02-09-sdk-releases|SDK Releases]]'
 - '[[Changes/Gemini CLI/2026-02-10-7-apps-and-integrations-changes-in-v0-28-0|7 Apps
   and Integrations changes in v0.28.0]]'
 source_release: '[[Releases/Microsoft 365 Copilot/microsoft-365-copilot-2026-02-10-2026-02-10-f68cbb6a|microsoft-365-copilot-2026-02-10-2026-02-10-f68cbb6a]]'
@@ -59,6 +60,8 @@ type: change
 # More frequent ticket status updates for the ServiceNow Tickets Copilot connector…
 
 **Microsoft 365 Copilot** · 2026-02-10 · [[Themes/apps-integrations|Apps and Integrations]] · Launch · [Official source](https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes#february-10-2026) · from [[Releases/Microsoft 365 Copilot/microsoft-365-copilot-2026-02-10-2026-02-10-f68cbb6a|Microsoft 365 Copilot updates — 2026-02-10]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -89,7 +92,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: launch
-machine_hash: a73787353a9282dc3723287417ae5a6897004a1bcdebb59c4b09e27048ff23d5
+machine_hash: 0b01c718e25de92e9f6ddc7f5cbfcbda7aa257610dbca60cf0b8fa938d9924b9
 product: elevenlabs
 product_name: ElevenLabs
 record:
@@ -61,9 +61,10 @@ record:
   title: ElevenAgents
   type: change
 related_changes:
+- '[[Changes/Replit/2026-05-22-agent-suggests-power-mode-when-you-re-stuck|Agent suggests
+  Power Mode when you''re stuck]]'
 - '[[Changes/Replit/2026-05-22-agent-settings-stay-yours-in-shared-projects|Agent
   settings stay yours in shared projects]]'
-- '[[Changes/Replit/2026-05-22-agent|Agent]]'
 - '[[Changes/GitHub Copilot CLI/2026-05-23-custom-agents-support-opt-in-deferred-tool-loading-via-deferred-tool-loading-in|Custom
   agents support opt-in deferred tool loading via deferred-tool-loading…]]'
 source_release: '[[Releases/ElevenLabs/elevenlabs-2026-05-25-2026-05-25-1b6f860f|elevenlabs-2026-05-25-2026-05-25-1b6f860f]]'
@@ -77,6 +78,8 @@ type: change
 # ElevenAgents
 
 **ElevenLabs** · 2026-05-25 · [[Themes/agent-mode|Agent Mode]] · Launch · [Official source](https://elevenlabs.io/docs/changelog/2026/5/25) · from [[Releases/ElevenLabs/elevenlabs-2026-05-25-2026-05-25-1b6f860f|ElevenLabs updates — 2026-05-25]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -102,7 +105,6 @@ type: change
 - [[Changes/ElevenLabs/2026-05-25-music|Music]] · Automation and Scheduling
 - [[Changes/ElevenLabs/2026-05-25-music-5f1ccf|Music]] · Multimodal Input
 - [[Changes/ElevenLabs/2026-05-25-javascript-sdk|JavaScript SDK]] · Apps and Integrations
-- [[Changes/ElevenLabs/2026-05-25-sdk-releases|SDK Releases]] · Apps and Integrations
 - [[Changes/ElevenLabs/2026-05-25-packages|Packages]] · Voice and Audio
 - [[Changes/ElevenLabs/2026-05-25-introducing-speech-engine|Introducing Speech Engine]] · Voice and Audio
 <!-- chronolog:end -->
@@ -117,7 +119,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

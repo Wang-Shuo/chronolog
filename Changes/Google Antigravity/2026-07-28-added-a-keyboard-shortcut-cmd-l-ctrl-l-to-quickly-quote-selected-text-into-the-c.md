@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: db9eba5ef524b14af4aafaf5fca0b82ee30b3e2bf376f78d9697444c5d498538
+machine_hash: 0018a4ed84341bb8a6d1d19d74b24a560e730c4ab3b0d25f50cea2835e4c11bd
 product: google-antigravity
 product_name: Google Antigravity
 record:
@@ -60,6 +60,8 @@ type: change
 # Added a keyboard shortcut (Cmd+L / Ctrl+L) to quickly quote selected text…
 
 **Google Antigravity** · 2026-07-28 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://antigravity.google/releases?tab=hub&version=2.4.3) · from [[Releases/Google Antigravity/google-antigravity-2026-07-28-rel-hub-2-4-3-0a1c9e19|HUB v2.4.3 — Preview tabs, MCP timeouts, file attachments, and performance fixes]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -92,7 +94,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

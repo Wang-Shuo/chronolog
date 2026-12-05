@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: launch
-machine_hash: ebd6d28a7327b7a01dafd6999faf6c769067666db6c217b51a055d2c014578c1
+machine_hash: 0c7e88f2cb041e1abb69d98f1157ae232a0300e6cc3bdbd3327fddf270e8f466
 product: replit
 product_name: Replit
 record:
@@ -51,11 +51,11 @@ record:
   title: Redesigned tool calls UI in Agent chat
   type: change
 related_changes:
+- '[[Changes/GitHub Copilot CLI/2026-01-16-2-agent-mode-changes-in-v0-0-384|2 Agent
+  Mode changes in v0.0.384]]'
 - '[[Changes/Lovable/2026-01-16-smarter-agent-capabilities|Smarter agent capabilities]]'
 - '[[Changes/Lovable/2026-01-16-vitest-is-now-included-in-the-react-template-enabling-the-agent-to-write-and-run|Vitest
   is now included in the React template, enabling the agent to write…]]'
-- '[[Changes/OpenCode/2026-01-16-3-agent-mode-changes-in-v1-1-24|3 Agent Mode changes
-  in v1.1.24]]'
 source_release: '[[Releases/Replit/replit-2026-01-16-2026-01-16-d287c407|replit-2026-01-16-2026-01-16-d287c407]]'
 source_type: replit_changelog
 theme: agent-mode
@@ -67,6 +67,8 @@ type: change
 # Redesigned tool calls UI in Agent chat
 
 **Replit** · 2026-01-16 · [[Themes/agent-mode|Agent Mode]] · Launch · [Official source](https://docs.replit.com/updates/2026/01/16/changelog) · from [[Releases/Replit/replit-2026-01-16-2026-01-16-d287c407|Replit updates — 2026-01-16]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -78,21 +80,21 @@ type: change
 <!-- chronolog:begin region="context" -->
 ## Also in this release
 
-- [[Changes/Replit/2026-01-16-mobile-apps-on-replit|Mobile Apps on Replit]] · Mobile and Desktop
+- [[Changes/Replit/2026-01-16-mobile-apps-on-replit|Mobile Apps on Replit]] · Pricing Model
 - [[Changes/Replit/2026-01-16-node-js-security-patch|Node.js security patch]] · Safety and Privacy
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Agent Mode
 
-- Earlier: 2026-01-16 · OpenCode · [[Changes/OpenCode/2026-01-16-3-agent-mode-changes-in-v1-1-24|3 Agent Mode changes in v1.1.24]]
+- Earlier: 2026-01-16 · Lovable · [[Changes/Lovable/2026-01-16-vitest-is-now-included-in-the-react-template-enabling-the-agent-to-write-and-run|Vitest is now included in the React template, enabling the agent to write…]]
 - Later: 2026-01-19 · ElevenLabs · [[Changes/ElevenLabs/2026-01-19-agents-platform|Agents Platform]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

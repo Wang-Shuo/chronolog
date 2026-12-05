@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: c993ed067effc3283fc97e4b922fcaf00a47d4e78527241abf44cd9f21025d2b
+machine_hash: 76d657182450f67318917d8d6f1f31e6847f335f2425f555176f2a5629012040
 product: v0
 product_name: v0
 record:
@@ -58,6 +58,8 @@ type: change
 # Improved chat performance and responsiveness
 
 **v0** · 2026-01-14 · [[Themes/reliability-performance|Reliability and Performance]] · [Official source](https://v0.app/changelog#2026-01-14) · from [[Releases/v0/v0-2026-01-14-2026-01-14-cce49812|Bug fixes and improvements for Jan 14th]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -77,14 +79,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Reliability and Performance
 
-- Earlier: 2026-01-14 · Z.ai API · [[Changes/Z.ai API/2026-01-14-the-update-significantly-enhances-performance-in-knowledge-intensive-scenarios-w|The update significantly enhances performance in knowledge-intensive scenarios…]]
+- Earlier: 2026-01-14 · Windsurf · [[Changes/Windsurf/2026-01-14-2-reliability-and-performance-changes-in-v1-13-8|2 Reliability and Performance changes in v1.13.8]]
 - Later: 2026-01-16 · Cursor · [[Changes/Cursor/2026-01-16-faster-message-queueing-and-ux|Faster message queueing and UX]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

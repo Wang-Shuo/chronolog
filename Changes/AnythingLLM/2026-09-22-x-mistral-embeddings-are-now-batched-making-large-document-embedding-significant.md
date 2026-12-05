@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: ad16219ca75d2314c91b75f2dc85b323fddf45e372a3ec848152cbe12f221d18
+machine_hash: 8161afbfc7c3bf589347a1063d2fecfe4e17549c92e37ebb7e87e924c618d03b
 product: anythingllm
 product_name: AnythingLLM
 record:
@@ -58,6 +58,8 @@ type: change
 # [x] Mistral embeddings are now batched, making large document embedding…
 
 **AnythingLLM** · 2026-09-22 · [[Themes/reliability-performance|Reliability and Performance]] · [Official source](https://github.com/Mintplex-Labs/anything-llm/releases/tag/v1.16.2) · from [[Releases/AnythingLLM/anythingllm-2026-09-22-v1-16-2-github-394031720-1ad70e48|AnythingLLM v1.16.2]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -90,7 +92,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

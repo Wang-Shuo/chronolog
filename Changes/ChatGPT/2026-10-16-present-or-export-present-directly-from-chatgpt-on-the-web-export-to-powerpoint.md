@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: b7df922d79c9cb941bd3679e9e34c9dbe6fc8f04794eb47625bdd6055b96a477
+machine_hash: 16f5e5e67d043d3e129346626508c697d890934b1476f0a249ba4992b15b7323
 product: chatgpt
 product_name: ChatGPT
 record:
@@ -77,6 +77,8 @@ type: change
 # Present or export. Present directly from ChatGPT
 
 **ChatGPT** · 2026-10-16 · [[Themes/mobile-desktop|Mobile and Desktop]] · [Official source](https://help.openai.com/en/articles/6825453-chatgpt-release-notes#create-and-collaborate-on-slides-in-chatgpt) · from [[Releases/ChatGPT/chatgpt-2026-10-16-create-and-collaborate-on-slides-in-chatgpt-0e009a16|Create and collaborate on slides in ChatGPT]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -99,13 +101,13 @@ type: change
 ## Nearby in Mobile and Desktop
 
 - Earlier: 2026-10-15 · Google Antigravity · [[Changes/Google Antigravity/2026-10-15-2-mobile-and-desktop-changes-in-hub-v2-24-0-redesigned-side-panel|2 Mobile and Desktop changes in HUB v2.24.0 — Redesigned side panel…]]
-- Later: 2026-10-16 · Lovable · [[Changes/Lovable/2026-10-16-removed-tabs-in-the-desktop-app|Removed: tabs in the desktop app]]
+- Later: 2026-10-16 · OpenClaw · [[Changes/OpenClaw/2026-10-16-replies-on-macos-fixed-a-macos-reply-failure-that-restarted-the-channel-and-repe|Replies on macOS]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

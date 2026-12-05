@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: policy
-machine_hash: 47f9e493f5924f8a0ed72d4f0ed531c591e1fa7083bd55ba5a4834c8c6a82591
+machine_hash: e384429cd799911617ee75f8d8d394c570459737032cd426bea531983fa50011
 product: v0
 product_name: v0
 record:
@@ -66,6 +66,8 @@ type: change
 # Deprecations
 
 **v0** · 2026-07-07 · [[Themes/pricing-model|Pricing Model]] · Policy · [Official source](https://v0.app/changelog#2026-07-07) · from [[Releases/v0/v0-2026-07-07-2026-07-07-3495f67b|Grouped tool approvals, richer MCP tools, and team deployment policies]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -96,7 +98,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

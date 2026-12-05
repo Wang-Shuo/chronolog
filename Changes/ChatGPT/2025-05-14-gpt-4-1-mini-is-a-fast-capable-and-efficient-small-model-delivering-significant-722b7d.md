@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 35a660827ba023d07d02939acce309c28620ecf88f2f0650799b800b56177490
+machine_hash: c69e45a983c25e959d7699130084b979a64b7de08adfa86b4ec05bc67ebfd5cb
 product: chatgpt
 product_name: ChatGPT
 record:
@@ -93,6 +93,8 @@ type: change
 # Introducing GPT-4.1 mini, replacing GPT-4o mini, in ChatGPT for all users
 
 **ChatGPT** · 2025-05-14 · [[Themes/model-support|Model Support]] · Launch · [Official source](https://help.openai.com/en/articles/6825453-chatgpt-release-notes#introducing-gpt-41-mini-replacing-gpt-4o-mini-in-chatgpt-for-all-users) · from [[Releases/ChatGPT/chatgpt-2025-05-14-introducing-gpt-4-1-mini-replacing-gpt-4o-mini-in-chatgpt-for-al-05dfeae0|Introducing GPT-4.1 mini, replacing GPT-4o mini, in ChatGPT for all users]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -115,7 +117,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

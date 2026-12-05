@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 373318773c396fa5388a3c031a7d28b71807dedb052405c48e7ab27ad4237b07
+machine_hash: 089747e4f3ccad7a599a5b69e08b4f66576cbb7af55db8135cbc4bfc462028e9
 product: midjourney
 product_name: Midjourney
 record:
@@ -58,8 +58,7 @@ record:
   title: Midjourney launches V7 model speedups today
   type: change
 related_changes:
-- '[[Changes/Raycast/2025-04-30-3-model-support-changes-in-raycast-macos-v1-1-97-0|3
-  Model Support changes in Raycast macos-v1 1.97.0]]'
+- '[[Changes/Raycast/2025-04-30-raycast-for-ios-is-here|Raycast for iOS is here]]'
 - '[[Changes/Recraft/2025-04-30-cost-per-generation|Cost per generation]]'
 - '[[Changes/Recraft/2025-04-30-you-can-now-generate-and-edit-with-gpt-4o-available-for-paid-subscribers-inside|Generate
   and edit with GPT-4o (available for paid subscribers) inside Recraft]]'
@@ -74,6 +73,8 @@ type: change
 # Midjourney launches V7 model speedups today
 
 **Midjourney** · 2025-05-02 · [[Themes/model-support|Model Support]] · Launch · [Official source](https://updates.midjourney.com/fast-mode-for-v7/) · from [[Releases/Midjourney/midjourney-2025-05-02-https-updates-midjourney-com-fast-mode-for-v7-23289fba|Fast mode for V7]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -106,7 +107,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

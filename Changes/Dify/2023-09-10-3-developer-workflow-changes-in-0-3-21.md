@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 7a3d2fdf3fb1c144baa93615a32bff28df530ea1ec75696af9db08cd4d3369da
+machine_hash: f53d693dd39fe245dd4039e579d24fffbcd706b5096ff2792cef5cccc5d4e287
 product: dify
 product_name: Dify
 record:
@@ -68,6 +68,8 @@ type: change
 # 3 Developer Workflow changes in 0.3.21
 
 **Dify** · 2023-09-10 · [[Themes/developer-workflow|Developer Workflow]] · Digest · [Official source](https://github.com/langgenius/dify/releases/tag/0.3.21) · from [[Releases/Dify/dify-2023-09-10-0-3-21-github-120538894-5afc54de|Version 0.3.21]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -99,7 +101,7 @@ Source: https://github.com/langgenius/dify/releases/tag/0.3.21
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
+- Earliest classified record in the tracked set (unreviewed): 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

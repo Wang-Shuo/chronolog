@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: change
-machine_hash: 388f90aa198ceb923c66a9b3ce5728dcfeaaa83b53bd846e45d38b6f8f8120ff
+machine_hash: 69f96741a76dfa757145bdaf39b822e021063d6d3643f6b64dd5e5ed1aae47a1
 product: descript
 product_name: Descript
 record:
@@ -61,12 +61,11 @@ record:
   title: 'New AI Action: Remove Retakes'
   type: change
 related_changes:
-- '[[Changes/Cursor/2023-11-27-interpreter-mode-beta-you-can-now-enable-interpreter-mode-in-the-more-tab-this-g|Interpreter
-  Mode Beta: You can now enable Interpreter Mode in the "More" tab]]'
 - '[[Changes/Cursor/2023-11-30-more-reliable-copilot-changes-less-flashing-better-highlighting-of-what-s-new|More
   reliable Copilot++ changes: less flashing, better highlighting of what''s new]]'
 - '[[Changes/Cursor/2023-12-02-running-cmd-enter-on-followups-should-result-in-much-better-codebase-results|Smarter
   Followups]]'
+- '[[Changes/Descript/2023-12-05-general-updates|General Updates]]'
 source_release: '[[Releases/Descript/descript-2023-12-06-656fb6ca4232ee6ca239e301-60b85572|descript-2023-12-06-656fb6ca4232ee6ca239e301-60b85572]]'
 source_type: canny_changelog
 theme: editor-experience
@@ -78,6 +77,8 @@ type: change
 # New AI Action: Remove Retakes
 
 **Descript** · 2023-12-06 · [[Themes/editor-experience|Editor Experience]] · [Official source](https://feedback.descript.com/changelog/new-ai-action-remove-retakes) · from [[Releases/Descript/descript-2023-12-06-656fb6ca4232ee6ca239e301-60b85572|New AI Action: Remove Retakes]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -101,14 +102,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Editor Experience
 
-- Earlier: 2023-12-02 · Cursor · [[Changes/Cursor/2023-12-02-running-cmd-enter-on-followups-should-result-in-much-better-codebase-results|Smarter Followups]]
+- Earlier: 2023-12-05 · Descript · [[Changes/Descript/2023-12-05-general-updates|General Updates]]
 - Later: 2023-12-08 · Dify · [[Changes/Dify/2023-12-08-chore-deps-bump-word-wrap-from-1-2-3-to-1-2-5-in-web-by-dependabot-in-https-gith|chore(deps): bump word-wrap from 1.2.3 to 1.2.5 in /web]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

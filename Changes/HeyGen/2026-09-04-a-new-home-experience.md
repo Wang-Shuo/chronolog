@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 9302389ed6be8049cbb64b5fd9c0dcbb870c7407b451312c9f4c2633b9b12778
+machine_hash: b88cc24f2b314a21b7b104e19c1b888b3a2cdc8c434c57b456f1687efde2fc1c
 product: heygen
 product_name: HeyGen
 record:
@@ -48,6 +48,12 @@ record:
   source_release: heygen-2026-09-04-https-heygen-noticeable-news-publications-september-2026-enterpr-39d060a6
   source_type: heygen_changelog
   theme: interface-experience
+  theme_review:
+    rationale: The archived excerpt supports this product/theme scope.
+    reviewed_on: '2026-11-10'
+    reviewer: Codex · archived-evidence semantic review
+    source_sha256: 9f3b4f773cbcf99863fa3099ff73c7d9d41e5e5995fc030f8fc0a4f1ff17a6cf
+    theme: interface-experience
   title: A new Home experience
   type: change
 related_changes:
@@ -68,6 +74,8 @@ type: change
 # A new Home experience
 
 **HeyGen** · 2026-09-04 · [[Themes/interface-experience|Interface Experience]] · Launch · [Official source](https://heygen.noticeable.news/publications/september-2026-enterprise-releases) · from [[Releases/HeyGen/heygen-2026-09-04-https-heygen-noticeable-news-publications-september-2026-enterpr-39d060a6|September 2026 Enterprise Releases]]
+
+Theme classification reviewed: 2026-11-10 · Codex · archived-evidence semantic review. This is not a capability launch-date review.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -108,7 +116,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

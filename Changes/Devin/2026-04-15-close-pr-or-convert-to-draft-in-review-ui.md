@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 579d80ba585dc6b867dd12abed0df0a07b2aa78774a0e86cf527ea04a47f8e62
+machine_hash: 6f2de53f17af648d493ac166378c399fd85018ae85b6eacce86e15db385d7deb
 product: devin
 product_name: Devin
 record:
@@ -62,6 +62,8 @@ type: change
 # Close PR or Convert to Draft in Review UI
 
 **Devin** · 2026-04-15 · [[Themes/developer-workflow|Developer Workflow]] · Launch · [Official source](https://docs.devin.ai/release-notes/2026) · from [[Releases/Devin/devin-2026-04-15-2026-04-15-d55fb74d|Devin updates — 2026-04-15]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -76,7 +78,7 @@ type: change
 - [[Changes/Devin/2026-04-15-inline-session-rename|Inline Session Rename]] · Interface Experience
 - [[Changes/Devin/2026-04-15-pagination-and-search-for-review-settings|Pagination and Search for Review Settings]] · Enterprise and Administration
 - [[Changes/Devin/2026-04-15-granola-mcp-server|Granola MCP Server]] · Apps and Integrations
-- [[Changes/Devin/2026-04-15-acp-summarizer|ACP Summarizer]] · Agent Mode
+- [[Changes/Devin/2026-04-15-acp-summarizer|ACP Summarizer]] · Apps and Integrations
 - [[Changes/Devin/2026-04-15-faster-sidebar-session-loading|Faster Sidebar Session Loading]] · Reliability and Performance
 - [[Changes/Devin/2026-04-15-this-release-also-includes-a-range-of-smaller-fixes-and-polish-including-a-prope|This release also includes a range of smaller fixes and polish, including a proper…]] · Reliability and Performance
 - [[Changes/Devin/2026-04-15-datadog-remote-mcp-server|Datadog Remote MCP Server]] · Apps and Integrations
@@ -92,7 +94,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
+- Earliest classified record in the tracked set (unreviewed): 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

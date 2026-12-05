@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: faf63f6127b6efa732c33e0f2e55cbe3607ea07ca9f2b35cd562dbc9a7b4f2a0
+machine_hash: aecb7ee3b15ca51d6b0c88507650d94aaba285582736ea85b2015c69a0ee65d0
 product: lm-studio
 product_name: LM Studio
 record:
@@ -59,6 +59,8 @@ type: change
 # Added `lms runtime get` and `lms runtime update` CLI commands to manage runtime…
 
 **LM Studio** · 2025-11-04 · [[Themes/developer-workflow|Developer Workflow]] · [Official source](https://lmstudio.ai/changelog/lmstudio/lmstudio-v0.3.31) · from [[Releases/LM Studio/lm-studio-2025-11-04-0-3-31-e276ddb1|LM Studio 0.3.31]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -88,7 +90,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
+- Earliest classified record in the tracked set (unreviewed): 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

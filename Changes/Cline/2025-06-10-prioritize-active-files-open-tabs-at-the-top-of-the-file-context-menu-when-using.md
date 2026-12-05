@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: add4a5c492109e107ce6dad5b5748af1d9927dc2ec81e1da332acdf0f9edfcf1
+machine_hash: 2e51e327dd9b3328692510718650fd8fec27872e29948e301f0240ec46dca66b
 product: cline
 product_name: Cline
 record:
@@ -71,6 +71,8 @@ type: change
 # Prioritize active files (open tabs) at the top of the file context menu when using…
 
 **Cline** · 2025-06-10 · [[Themes/context-window|Context Window]] · [Official source](https://github.com/cline/cline/releases/tag/v3.17.12) · from [[Releases/Cline/cline-2025-06-10-v3-17-12-github-224397391-8b81633a|v3.17.12]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -96,7 +98,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

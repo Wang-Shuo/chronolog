@@ -2,8 +2,8 @@
 changes_count: 1
 date: '2026-10-21'
 description: 'Synthesia release Choose a creative direction with Moodboards on 2026-10-21:
-  1 tracked change across Music Generation'
-machine_hash: a5212e61ca72dc4a007bb5a0e51ae3e01ed56ca6e6ae6a1c99f85e919a70e156
+  1 tracked change across Video Generation'
+machine_hash: 6fc0c4472d356ad7a0c86af3bf8e0e03245ac19e13ab45eb8562f796fd9b77b6
 product: synthesia
 product_name: Synthesia
 record:
@@ -44,5 +44,5 @@ Tracked 1 card from 1 candidate line.
 
 ## Change Cards
 <!-- chronolog:begin region="cards" -->
-- [[Changes/Synthesia/2026-10-21-preview-three-creative-directions-in-syren-before-generating-a-video-so-you-can|Choose a creative direction with Moodboards]] · Music Generation
+- [[Changes/Synthesia/2026-10-21-preview-three-creative-directions-in-syren-before-generating-a-video-so-you-can|Choose a creative direction with Moodboards]] · Video Generation
 <!-- chronolog:end -->

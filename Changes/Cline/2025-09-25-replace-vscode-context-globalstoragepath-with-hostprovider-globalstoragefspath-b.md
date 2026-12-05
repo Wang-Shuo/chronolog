@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 8fe2ca3d01d4197a44729d590c0acb5aebf28f487970f408d503d915f7c1fc5a
+machine_hash: 12f4e76fe0b8a05bcc36d0666c93607bf6296cc74fef3bf6d30d4395245b0753
 product: cline
 product_name: Cline
 record:
@@ -59,6 +59,8 @@ type: change
 # Replace vscode context.globalStoragePath with HostProvider.globalStorageFsPath
 
 **Cline** · 2025-09-25 · [[Themes/context-window|Context Window]] · [Official source](https://github.com/cline/cline/releases/tag/v3.31.0) · from [[Releases/Cline/cline-2025-09-25-v3-31-0-github-249851716-699f2598|v3.31.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,7 +88,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

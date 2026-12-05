@@ -1,23 +1,24 @@
 ---
 card_id: devin-2026-03-07-37230e
 date: '2026-03-07'
-description: 'Devin · 2026-03-07 · Editor Experience: The browser tab favicon now
+description: 'Devin · 2026-03-07 · Interface Experience: The browser tab favicon now
   shows a colored status dot on session pages (green when Devin is working, orange
-  when it''s…'
+  when…'
 diffusion:
-  first_in_tracked: '[[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]'
+  first_in_tracked: '[[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed
+    Sidebar]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 2673
+  lag_days: 2519
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
-  theme: editor-experience
+  theme: interface-experience
   tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: eee299c2769e965f70fdbc5549b431c781798894a27ec705724eeb099a235961
+machine_hash: c606f48a7a75dbedb5bd25a4da7522669b5e965658d98e097cb8de9227f2221e
 product: devin
 product_name: Devin
 record:
@@ -41,19 +42,19 @@ record:
   slug: session-status-in-browser-tab
   source_release: devin-2026-03-07-2026-03-07-7c43eb1e
   source_type: devin_changelog
-  theme: editor-experience
+  theme: interface-experience
+  theme_resolution: semantic-boundary-review-v1
   title: Session Status in Browser Tab
   type: change
 related_changes:
-- '[[Changes/Cline/2026-03-06-hooks-added-a-notification-hook-for-attention-and-completion-boundaries|Hooks:
-  Added a Notification hook for attention and completion boundaries]]'
-- '[[Changes/GitHub Copilot CLI/2026-03-06-to-commemorate-github-copilot-cli-reaching-general-availability-last-week-we-re|To
-  commemorate GitHub Copilot CLI reaching general availability last week, we''re…]]'
-- '[[Changes/OpenCode/2026-03-06-desktop-load-tab-when-opening-file|Desktop Load tab
-  when opening file]]'
+- '[[Changes/Claude Code/2026-03-06-vscode-added-spark-icon-in-vs-code-activity-bar-that-lists-all-claude-code-sessi|VSCode
+  Added spark icon in VS Code activity bar that lists all Claude Code…]]'
+- '[[Changes/OpenCode/2026-03-06-desktop-remove-keyboard-shortcut-tooltips-from-new-session-and-new-workspace-but|Desktop
+  Remove keyboard shortcut tooltips from new session and new workspace buttons…]]'
+- '[[Changes/Replit/2026-03-06-ai-chat-message-truncation|AI Chat message truncation]]'
 source_release: '[[Releases/Devin/devin-2026-03-07-2026-03-07-7c43eb1e|devin-2026-03-07-2026-03-07-7c43eb1e]]'
 source_type: devin_changelog
-theme: editor-experience
+theme: interface-experience
 title: Session Status in Browser Tab
 type: change
 ---
@@ -61,7 +62,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # Session Status in Browser Tab
 
-**Devin** · 2026-03-07 · [[Themes/editor-experience|Editor Experience]] · Launch · [Official source](https://docs.devin.ai/release-notes/2026) · from [[Releases/Devin/devin-2026-03-07-2026-03-07-7c43eb1e|Devin updates — 2026-03-07]]
+**Devin** · 2026-03-07 · [[Themes/interface-experience|Interface Experience]] · Launch · [Official source](https://docs.devin.ai/release-notes/2026) · from [[Releases/Devin/devin-2026-03-07-2026-03-07-7c43eb1e|Devin updates — 2026-03-07]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -78,16 +81,16 @@ type: change
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Editor Experience
+## Nearby in Interface Experience
 
-- Earlier: 2026-03-06 · OpenCode · [[Changes/OpenCode/2026-03-06-desktop-load-tab-when-opening-file|Desktop Load tab when opening file]]
-- Later: 2026-03-07 · OpenCode · [[Changes/OpenCode/2026-03-07-preserve-original-line-endings-in-edit-tool|Preserve original line endings in edit tool]]
+- Earlier: 2026-03-06 · Replit · [[Changes/Replit/2026-03-06-ai-chat-message-truncation|AI Chat message truncation]]
+- Later: 2026-03-07 · OpenCode · [[Changes/OpenCode/2026-03-07-2-interface-experience-changes-in-v1-2-21|2 Interface Experience changes in v1.2.21]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

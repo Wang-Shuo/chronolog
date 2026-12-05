@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: adbc486ecb68fbf7ff2843bad6f0fe13371b7b0aed4da6f8ef69b001d50bca4c
+machine_hash: 9a21af6b11e0640e28dfd4a861d5d32356f772a0ca84caa9c4b32f0a095dc230
 product: kimi-code
 product_name: Kimi Code
 record:
@@ -68,6 +68,8 @@ type: change
 # Remove redundant LLM request logging context plumbing
 
 **Kimi Code** · 2026-06-16 · [[Themes/context-window|Context Window]] · [Official source](https://github.com/MoonshotAI/kimi-code/blob/main/docs/en/release-notes/changelog.md) · from [[Releases/Kimi Code/kimi-code-2026-06-16-0-16-0-340aad9e|Kimi Code 0.16.0 (2026-06-16)]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -94,7 +96,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

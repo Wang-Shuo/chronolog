@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 8f098678d4014ebaaf46e42168e26ea5773af8a33ebf73090ee86ff02878b8f0
+machine_hash: e54928214424ca6bb0e6b809db4f564e5153b2d57a7c944e247bf8ccb1c25991
 product: opencode
 product_name: OpenCode
 record:
@@ -57,6 +57,8 @@ type: change
 # Core Experimental background agents now push updates without polling
 
 **OpenCode** · 2026-05-27 · [[Themes/agent-mode|Agent Mode]] · [Official source](https://opencode.ai/changelog/v1.15.11) · from [[Releases/OpenCode/opencode-2026-05-27-v1-15-11-11e93b8c|v1.15.11]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,7 +88,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

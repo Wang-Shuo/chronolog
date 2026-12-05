@@ -1,23 +1,22 @@
 ---
 card_id: synthesia-2023-04-19-5cb493
 date: '2023-04-19'
-description: 'Synthesia · 2023-04-19 · Music Generation: You can now control the volume
-  of music and videos files in STUDIO.'
+description: 'Synthesia · 2023-04-19 · Editor Experience: You can now control the
+  volume of music and videos files in STUDIO.'
 diffusion:
-  first_in_tracked: '[[Changes/Descript/2019-12-18-makes-it-easier-to-work-with-music-at-the-top-of-a-composition|Drag
-    pinned tracks into negative time -]]'
+  first_in_tracked: '[[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 1218
+  lag_days: 1620
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
-  theme: music-generation
+  theme: editor-experience
   tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: ecd0aa6fd49a5c6a349fb1bf86ae7e98c5cda1b0277e675ead3f0b34576ba9a1
+machine_hash: 0ed06bc00997acb60dfd6db7a80f7769d6e085fdb57d2a347fa5191728957b10
 product: synthesia
 product_name: Synthesia
 record:
@@ -37,18 +36,27 @@ record:
   slug: you-can-now-control-the-volume-of-music-and-videos-files-in-studio
   source_release: synthesia-2023-04-19-https-www-synthesia-io-updates-audio-controls-are-here-cc5741d7
   source_type: synthesia_changelog
-  theme: music-generation
+  theme: editor-experience
+  theme_resolution: evidence-bound-semantic-review-v1
+  theme_review:
+    rationale: Volume controls manipulate authored media assets in Studio; they do
+      not introduce a new audio-generation or video-generation capability.
+    reviewed_on: '2026-11-11'
+    reviewer: Codex · archived-evidence semantic review
+    source_sha256: 6758a79f7935b381acc2d13d882e4ebe6847502297f91a8637f290051e2b5c72
+    theme: editor-experience
   title: AUDIO controls are here!
   type: change
 related_changes:
-- '[[Changes/Descript/2019-12-18-makes-it-easier-to-work-with-music-at-the-top-of-a-composition|Drag
-  pinned tracks into negative time -]]'
-- '[[Changes/Descript/2022-06-02-replace-script-track|Replace script track]]'
-- '[[Changes/Descript/2022-11-15-premium-stock-media-https-help-descript-com-hc-en-us-articles-10165831753997-sto|Premium
-  stock…]]'
+- '[[Changes/Cursor/2023-04-06-transitioned-to-building-cursor-on-top-of-a-fork-of-vscodium|Transitioned
+  to building Cursor on top of a fork of VSCodium]]'
+- '[[Changes/Cursor/2023-04-14-hover-over-an-error-to-have-the-ai-explain-it-fix-it|Hover
+  over an error to have the AI explain it/fix it]]'
+- '[[Changes/Cursor/2023-04-16-nicer-edits-now-work-with-cmd-z|Nicer edits, now work
+  with cmd-Z]]'
 source_release: '[[Releases/Synthesia/synthesia-2023-04-19-https-www-synthesia-io-updates-audio-controls-are-here-cc5741d7|synthesia-2023-04-19-https-www-synthesia-io-updates-audio-controls-are-here-cc5741d7]]'
 source_type: synthesia_changelog
-theme: music-generation
+theme: editor-experience
 title: AUDIO controls are here!
 type: change
 ---
@@ -56,7 +64,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # AUDIO controls are here!
 
-**Synthesia** · 2023-04-19 · [[Themes/music-generation|Music Generation]] · [Official source](https://www.synthesia.io/updates/audio-controls-are-here) · from [[Releases/Synthesia/synthesia-2023-04-19-https-www-synthesia-io-updates-audio-controls-are-here-cc5741d7|AUDIO controls are here!]]
+**Synthesia** · 2023-04-19 · [[Themes/editor-experience|Editor Experience]] · [Official source](https://www.synthesia.io/updates/audio-controls-are-here) · from [[Releases/Synthesia/synthesia-2023-04-19-https-www-synthesia-io-updates-audio-controls-are-here-cc5741d7|AUDIO controls are here!]]
+
+Theme classification reviewed: 2026-11-11 · Codex · archived-evidence semantic review. This is not a capability launch-date review.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -70,16 +80,16 @@ type: change
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Music Generation
+## Nearby in Editor Experience
 
-- Earlier: 2022-11-15 · Descript · [[Changes/Descript/2022-11-15-premium-stock-media-https-help-descript-com-hc-en-us-articles-10165831753997-sto|Premium stock…]]
-- Later: 2023-12-23 · Suno · [[Changes/Suno/2023-12-23-make-a-holiday-song-a-limited-time-mode-for-the-holidays-meant-to-be-fun-and-whi|Make a Holiday Song   - A limited-time mode for the holidays…]]
+- Earlier: 2023-04-16 · Cursor · [[Changes/Cursor/2023-04-16-nicer-edits-now-work-with-cmd-z|Nicer edits, now work with cmd-Z]]
+- Later: 2023-04-28 · Raycast · [[Changes/Raycast/2023-04-28-quick-ai-beta|Quick AI Beta]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-12-18 · Descript · [[Changes/Descript/2019-12-18-makes-it-easier-to-work-with-music-at-the-top-of-a-composition|Drag pinned tracks into negative time -]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

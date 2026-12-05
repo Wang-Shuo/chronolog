@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 2645e35e540cf8a7879e7118ac1103beb8591727f6de2f35f136c933fa8cb782
+machine_hash: 2e3658783f873b3e0da5e3b9769d9de70bc260e1629a73fa5ef649b778249bea
 product: lm-studio
 product_name: LM Studio
 record:
@@ -42,10 +42,10 @@ record:
   title: '[gpt-oss] [OpenAI-compat API] Remove structural tokens (``, ``, etc...)…'
   type: change
 related_changes:
+- '[[Changes/Cursor/2025-07-29-at-the-end-of-a-conversation-you-can-now-see-how-much-of-the-context-window-is-u|View
+  context usage in Chat]]'
 - '[[Changes/Devin/2025-08-06-linear-org-auto-switch|Linear Org Auto-Switch]]'
 - '[[Changes/Devin/2025-08-06-idp-groups-settings-page|IdP Groups Settings Page]]'
-- '[[Changes/Gemini CLI/2025-08-06-3-context-window-changes-in-v0-1-18|3 Context Window
-  changes in v0.1.18]]'
 source_release: '[[Releases/LM Studio/lm-studio-2025-08-06-0-3-22-56288d72|lm-studio-2025-08-06-0-3-22-56288d72]]'
 source_type: lmstudio_changelog
 theme: context-window
@@ -57,6 +57,8 @@ type: change
 # [gpt-oss] [OpenAI-compat API] Remove structural tokens (``, ``, etc...)…
 
 **LM Studio** · 2025-08-06 · [[Themes/context-window|Context Window]] · [Official source](https://lmstudio.ai/changelog/lmstudio/lmstudio-v0.3.22) · from [[Releases/LM Studio/lm-studio-2025-08-06-0-3-22-56288d72|LM Studio 0.3.22]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -77,14 +79,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Context Window
 
-- Earlier: 2025-08-06 · Gemini CLI · [[Changes/Gemini CLI/2025-08-06-3-context-window-changes-in-v0-1-18|3 Context Window changes in v0.1.18]]
+- Earlier: 2025-08-06 · Devin · [[Changes/Devin/2025-08-06-idp-groups-settings-page|IdP Groups Settings Page]]
 - Later: 2025-08-08 · Replit · [[Changes/Replit/2025-08-08-improved-filesystem-search|Improved filesystem search]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

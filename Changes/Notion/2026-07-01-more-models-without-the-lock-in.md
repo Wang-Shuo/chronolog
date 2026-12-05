@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 5418161df66c6e59f9287c8d8fcde4793dab62bb8fa5d7b41f55fee0b7959200
+machine_hash: 48625b0eee34c5efc494cf12ea39d84a221b7e550483a8a5137d9e63a6dc3d67
 product: notion
 product_name: Notion
 record:
@@ -46,6 +46,12 @@ record:
   source_release: notion-2026-07-01-https-www-notion-com-releases-2026-07-01-6813fa59
   source_type: notion_changelog
   theme: model-support
+  theme_review:
+    rationale: Users can choose newly available named models.
+    reviewed_on: '2026-11-10'
+    reviewer: Codex · archived-evidence semantic review
+    source_sha256: 9376ec98276a45ba48d3fc3fb20b56998c95f6cd7a64fe72f6af7759b2770674
+    theme: model-support
   title: More models, without the lock-in
   type: change
 related_changes:
@@ -65,6 +71,8 @@ type: change
 # More models, without the lock-in
 
 **Notion** · 2026-07-01 · [[Themes/model-support|Model Support]] · Launch · [Official source](https://www.notion.com/releases/2026-07-01) · from [[Releases/Notion/notion-2026-07-01-https-www-notion-com-releases-2026-07-01-6813fa59|Notion 3.6: External Agents, HTML blocks, and more]]
+
+Theme classification reviewed: 2026-11-10 · Codex · archived-evidence semantic review. This is not a capability launch-date review.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -81,7 +89,7 @@ type: change
 - [[Changes/Notion/2026-07-01-five-new-mcp-connections-for-custom-agents|Five new MCP connections for Custom Agents]] · Apps and Integrations
 - [[Changes/Notion/2026-07-01-your-notion-agents-now-speak-microsoft|Your Notion Agents now speak Microsoft]] · Agent Mode
 - [[Changes/Notion/2026-07-01-smarter-meeting-summaries-with-speaker-labels|Smarter meeting summaries with speaker labels]] · Meeting Notes
-- [[Changes/Notion/2026-07-01-and-a-few-more|And a few more …]] · Agent Mode
+- [[Changes/Notion/2026-07-01-and-a-few-more|And a few more …]] · Apps and Integrations
 - [[Changes/Notion/2026-07-01-track-custom-agent-actions-in-the-audit-log|Track Custom Agent actions in the audit log]] · Agent Mode
 - [[Changes/Notion/2026-07-01-your-agents-shouldn-t-be-stuck-in-one-off-chats-now-you-can-bring-multiple-agent|Your agents shouldn’t be stuck in one-off chats]] · Collaboration
 - [[Changes/Notion/2026-07-01-orchestrate-external-agents-claude-cursor-and-more-soon|Orchestrate External Agents (Claude, Cursor, and more soon)]] · Agent Mode
@@ -98,7 +106,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

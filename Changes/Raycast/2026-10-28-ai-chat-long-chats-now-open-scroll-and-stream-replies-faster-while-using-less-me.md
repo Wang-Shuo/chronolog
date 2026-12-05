@@ -1,23 +1,23 @@
 ---
 card_id: raycast-2026-10-28-0e7964
 date: '2026-10-28'
-description: 'Raycast · 2026-10-28 · Memory and Personalization: AI Chat : Long chats
+description: 'Raycast · 2026-10-28 · Reliability and Performance: AI Chat : Long chats
   now open, scroll, and stream replies faster while using less memory'
 diffusion:
-  first_in_tracked: '[[Changes/ChatGPT/2023-07-20-we-re-starting-to-roll-out-custom-instructions-giving-you-more-control-over-chat-37833c|Custom
-    instructions are rolling out in beta]]'
+  first_in_tracked: '[[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening
+    Projects is now much faster]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 1196
+  lag_days: 2900
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
-  theme: memory
+  theme: reliability-performance
   tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 4c6dbc76f4ad95801fb52cf686ee6238af1228c59808ee85aa37f5a1dcd6aa5a
+machine_hash: af3dfbacd9b6a3db81ecc2a6ddd94ca2d7f83e09f78f8bc85c2558716486b84f
 product: raycast
 product_name: Raycast
 record:
@@ -38,29 +38,21 @@ record:
   slug: ai-chat-long-chats-now-open-scroll-and-stream-replies-faster-while-using-less-me
   source_release: raycast-2026-10-28-macos-2-10-11461f40
   source_type: raycast_changelog
-  theme: memory
-  theme_matches:
-  - matched_terms:
-    - memory
-    score: 110
-    theme: memory
-  - matched_terms:
-    - faster
-    score: 50
-    theme: reliability-performance
+  theme: reliability-performance
+  theme_resolution: semantic-boundary-review-v1
   title: 'AI Chat : Long chats now open, scroll, and stream replies faster while using
     less memory'
   type: change
 related_changes:
-- '[[Changes/OpenClaw/2026-10-27-4-memory-and-personalization-changes-in-v2026-10-8|4
-  Memory and Personalization changes in v2026.10.8]]'
-- '[[Changes/OpenCode/2026-10-27-8-memory-and-personalization-changes-in-v2-2-0|8
-  Memory and Personalization changes in v2.2.0]]'
-- '[[Changes/Kimi Code/2026-10-28-web-sessions-now-unload-from-memory-after-30-minutes-idle-and-resume-transparent|Web
-  sessions now unload from memory after 30 minutes idle and resume transparently…]]'
+- '[[Changes/Google Antigravity/2026-10-27-improved-performance-while-responses-stream-in-and-when-switching-between-conver|Improved
+  performance while responses stream in and when switching between conversations]]'
+- '[[Changes/Ollama/2026-10-27-faster-prompt-processing-on-apple-silicon-for-gemma-4-flint-and-laguna-models|Faster
+  prompt processing on Apple silicon for Gemma 4, Flint and Laguna models]]'
+- '[[Changes/OpenCode/2026-10-27-6-reliability-and-performance-changes-in-v2-2-0|6
+  Reliability and Performance changes in v2.2.0]]'
 source_release: '[[Releases/Raycast/raycast-2026-10-28-macos-2-10-11461f40|raycast-2026-10-28-macos-2-10-11461f40]]'
 source_type: raycast_changelog
-theme: memory
+theme: reliability-performance
 title: 'AI Chat : Long chats now open, scroll, and stream replies faster while using
   less memory'
 type: change
@@ -69,7 +61,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # AI Chat : Long chats now open, scroll, and stream replies faster while using less memory
 
-**Raycast** · 2026-10-28 · [[Themes/memory|Memory and Personalization]] · [Official source](https://www.raycast.com/changelog/macos/2-10) · from [[Releases/Raycast/raycast-2026-10-28-macos-2-10-11461f40|Raycast macos 2.10]]
+**Raycast** · 2026-10-28 · [[Themes/reliability-performance|Reliability and Performance]] · [Official source](https://www.raycast.com/changelog/macos/2-10) · from [[Releases/Raycast/raycast-2026-10-28-macos-2-10-11461f40|Raycast macos 2.10]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -93,16 +87,16 @@ type: change
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Memory and Personalization
+## Nearby in Reliability and Performance
 
-- Earlier: 2026-10-28 · Kimi Code · [[Changes/Kimi Code/2026-10-28-web-sessions-now-unload-from-memory-after-30-minutes-idle-and-resume-transparent|Web sessions now unload from memory after 30 minutes idle and resume transparently…]]
-- Later: 2026-10-28 · Raycast · [[Changes/Raycast/2026-10-28-ai-chat-long-chats-now-open-scroll-and-stream-replies-faster-while-using-less-me-e1c669|AI Chat : Long chats now open, scroll, and stream replies faster while using less memory]]
+- Earlier: 2026-10-27 · OpenCode · [[Changes/OpenCode/2026-10-27-6-reliability-and-performance-changes-in-v2-2-0|6 Reliability and Performance changes in v2.2.0]]
+- Later: 2026-10-28 · Raycast · [[Changes/Raycast/2026-10-28-2-reliability-and-performance-changes-in-raycast-windows-2-10|2 Reliability and Performance changes in Raycast windows 2.10]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-20 · ChatGPT · [[Changes/ChatGPT/2023-07-20-we-re-starting-to-roll-out-custom-instructions-giving-you-more-control-over-chat-37833c|Custom instructions are rolling out in beta]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

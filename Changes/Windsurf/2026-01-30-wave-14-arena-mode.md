@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 0eb519a706493c88cc57ac066bd331c675ea2bebf51004bb9ddaeb948adb5300
+machine_hash: fdb887475fa8bcf900cca93075aad4e9aea09a828f26c8b23bd84aca10cfb49c
 product: windsurf
 product_name: Windsurf
 record:
@@ -56,11 +56,12 @@ record:
   title: 'Wave 14: Arena Mode'
   type: change
 related_changes:
+- '[[Changes/GitHub Copilot CLI/2026-01-30-acp-server-supports-changing-models-during-a-session|ACP
+  server supports changing models during a session]]'
 - '[[Changes/LM Studio/2026-01-30-added-parallel-flag-to-lms-load-command-to-allow-loading-a-model-with-specified|Added
   --parallel  flag to lms load command to allow loading a model…]]'
 - '[[Changes/OpenCode/2026-01-30-desktop-free-model-layout-improvements-in-app|Desktop
   Free model layout improvements in app]]'
-- '[[Changes/Windsurf/2026-01-30-arena-mode|Arena Mode]]'
 source_release: '[[Releases/Windsurf/windsurf-2026-01-30-v1-9544-24-02c78afb|windsurf-2026-01-30-v1-9544-24-02c78afb]]'
 source_type: windsurf_changelog
 theme: model-support
@@ -72,6 +73,8 @@ type: change
 # Wave 14: Arena Mode
 
 **Windsurf** · 2026-01-30 · [[Themes/model-support|Model Support]] · Launch · [Official source](https://docs.devin.ai/desktop/changelog#v1-9544-24) · from [[Releases/Windsurf/windsurf-2026-01-30-v1-9544-24-02c78afb|v1.9544.24]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -85,8 +88,8 @@ type: change
 <!-- chronolog:begin region="context" -->
 ## Also in this release
 
-- [[Changes/Windsurf/2026-01-30-arena-mode|Arena Mode]] · Model Support
-- [[Changes/Windsurf/2026-01-30-admins-can-now-set-a-default-model-that-applies-to-all-team-members-when-they-fi|Admins can now set a default model that applies to all team members when they first…]] · Collaboration
+- [[Changes/Windsurf/2026-01-30-arena-mode|Arena Mode]] · Memory and Personalization
+- [[Changes/Windsurf/2026-01-30-admins-can-now-set-a-default-model-that-applies-to-all-team-members-when-they-fi|Admins can now set a default model that applies to all team members when they first…]] · Enterprise and Administration
 - [[Changes/Windsurf/2026-01-30-various-bug-fixes-and-performance-improvements|Various bug fixes and performance improvements]] · Reliability and Performance
 <!-- chronolog:end -->
 
@@ -100,7 +103,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

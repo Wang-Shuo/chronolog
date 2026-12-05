@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: fcaf20556a2cecd67e51171fc4ebdd4c45fcdbdae0db21ce7fb294249b0ef2c2
+machine_hash: 9d410eabe9aa4def04a891060952f1470fee459013c02631cfadb0da3a406abb
 product: aider
 product_name: Aider
 record:
@@ -57,6 +57,8 @@ type: change
 # Prompt caching for Anthropic models with `--cache-prompts`
 
 **Aider** · 2024-08-20 · [[Themes/model-support|Model Support]] · [Official source](https://github.com/Aider-AI/aider/releases/tag/v0.51.0) · from [[Releases/Aider/aider-2024-08-20-v0-51-0-github-171109140-6ace7052|Aider v0.51.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -83,7 +85,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

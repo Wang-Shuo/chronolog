@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 480d3a12f213c8b3c44622a833016b2e5bb7bcfe00a8df7793b2458a1830deb9
+machine_hash: 18df3b9e1a67bf007e420515ae2c356dbae1a67f72bedb9e89c5da9d86adb73b
 product: descript
 product_name: Descript
 record:
@@ -56,10 +56,10 @@ record:
   title: New colors in the app
   type: change
 related_changes:
+- '[[Changes/HeyGen/2026-02-20-heygen-s-homepage-has-been-redesigned-to-help-you-start-the-right-video-workflow|Introducing
+  the redesigned homepage]]'
 - "[[Changes/Open WebUI/2026-02-23-text-file-type-detection-fix-typescript-and-other-text-files-that-were-mis-detec|\U0001F4C4
   Text file type detection fix. TypeScript and other text files…]]"
-- '[[Changes/Ollama/2026-02-27-qwen-3-5-https-ollama-com-library-qwen3-5-a-family-of-open-source-multimodal-mod|Qwen
-  3.5((source link) a family of open-source multimodal…]]'
 - '[[Changes/Codex CLI/2026-03-02-2-multimodal-input-changes-in-rust-v0-107-0|2 Multimodal
   Input changes in rust-v0.107.0]]'
 source_release: '[[Releases/Descript/descript-2026-03-02-69a5fea964720fb1ccd2c350-123a08f0|descript-2026-03-02-69a5fea964720fb1ccd2c350-123a08f0]]'
@@ -73,6 +73,8 @@ type: change
 # New colors in the app
 
 **Descript** · 2026-03-02 · [[Themes/multimodal|Multimodal Input]] · Launch · [Official source](https://feedback.descript.com/changelog/release-roundupmarch-2nd-2026) · from [[Releases/Descript/descript-2026-03-02-69a5fea964720fb1ccd2c350-123a08f0|Release roundup—March 2nd, 2026]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -111,7 +113,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 0f5690ad0236cf2d07c14e43578f46b0482936157a9e75bc875bcdadd435c4db
+machine_hash: 2e76baf7e36d5b372829869b3751f0a06c0cd3db0c0e0012cc6536cb18a3e5db
 product: raycast
 product_name: Raycast
 record:
@@ -46,10 +46,9 @@ record:
   title: 3 Apps and Integrations changes in Raycast macos-v1 1.98.0
   type: change
 related_changes:
-- '[[Changes/Open WebUI/2025-05-05-2-apps-and-integrations-changes-in-v0-6-6|2 Apps
-  and Integrations changes in v0.6.6]]'
 - '[[Changes/AnythingLLM/2025-05-06-4-apps-and-integrations-changes-in-v1-8-1|4 Apps
   and Integrations changes in v1.8.1]]'
+- '[[Changes/Windsurf/2025-05-06-teams-windsurf-reviews|Teams: Windsurf Reviews]]'
 - '[[Changes/Windsurf/2025-05-07-cascade-plugins|Cascade Plugins]]'
 source_release: '[[Releases/Raycast/raycast-2025-05-08-macos-v1-1-98-0-b3129a7b|raycast-2025-05-08-macos-v1-1-98-0-b3129a7b]]'
 source_type: raycast_changelog
@@ -62,6 +61,8 @@ type: change
 # 3 Apps and Integrations changes in Raycast macos-v1 1.98.0
 
 **Raycast** · 2025-05-08 · [[Themes/apps-integrations|Apps and Integrations]] · Digest · [Official source](https://www.raycast.com/changelog/macos-v1/1-98-0) · from [[Releases/Raycast/raycast-2025-05-08-macos-v1-1-98-0-b3129a7b|Raycast macos-v1 1.98.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -93,7 +94,7 @@ Source: https://www.raycast.com/changelog/macos-v1/1-98-0
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

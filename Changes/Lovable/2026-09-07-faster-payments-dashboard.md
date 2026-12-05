@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: d090f29273aa4d7e3689340e908025c6345d868a0781f39083470b871fbb9517
+machine_hash: 11d0a875d2093bc66e944af7a42147d0ec4b830def4f99531332901c8ca5f598
 product: lovable
 product_name: Lovable
 record:
@@ -44,8 +44,8 @@ record:
   title: Faster payments dashboard
   type: change
 related_changes:
-- '[[Changes/Claude Code/2026-09-04-improved-streaming-performance-already-rendered-blocks-are-no-longer-re-checked|Improved
-  streaming performance]]'
+- '[[Changes/Superwhisper/2026-09-04-lower-memory-use-during-long-recordings|Lower
+  memory use during long recordings]]'
 - '[[Changes/Ollama/2026-09-05-this-release-also-improves-structured-output-performance-on-apple-silicon-adds-s|This
   release also improves structured output performance on Apple Silicon, adds…]]'
 - '[[Changes/OpenClaw/2026-09-05-3-reliability-and-performance-changes-in-v2026-9-2|3
@@ -61,6 +61,8 @@ type: change
 # Faster payments dashboard
 
 **Lovable** · 2026-09-07 · [[Themes/reliability-performance|Reliability and Performance]] · [Official source](https://docs.lovable.dev/changelog) · from [[Releases/Lovable/lovable-2026-09-07-2026-09-07-cf030a1d|Lovable updates — 2026-09-07]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -89,7 +91,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

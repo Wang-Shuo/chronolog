@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: launch
-machine_hash: 3d70e1e121ef81fed46e6489c89b04536a94ab4e157567eb101750469c829392
+machine_hash: 4ceccdeeb4625c0121ec4647a6eb1a8a26fe0401968401642a396b7ad44e9296
 product: elevenlabs
 product_name: ElevenLabs
 record:
@@ -63,8 +63,8 @@ record:
   title: Agents Platform
   type: change
 related_changes:
-- '[[Changes/Cursor/2025-06-12-you-can-now-launch-background-agents-directly-from-slack-by-mentioning-cursor-ag|Launch
-  Background Agents directly from Slack by mentioning @Cursor]]'
+- '[[Changes/Cursor/2025-06-12-use-cursor-where-your-team-works-3e7ca8|Use Cursor
+  where your team works]]'
 - '[[Changes/Cursor/2025-06-12-improved-background-agent-reliability|Improved Background
   Agent reliability]]'
 - '[[Changes/ElevenLabs/2025-06-17-agents-platform|Agents Platform]]'
@@ -79,6 +79,8 @@ type: change
 # Agents Platform
 
 **ElevenLabs** · 2025-06-17 · [[Themes/agent-mode|Agent Mode]] · Launch · [Official source](https://elevenlabs.io/docs/changelog/2025/6/17) · from [[Releases/ElevenLabs/elevenlabs-2025-06-17-2025-06-17-95385721|ElevenLabs updates — 2025-06-17]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -123,7 +125,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

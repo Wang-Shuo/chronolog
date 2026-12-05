@@ -1,24 +1,24 @@
 ---
 card_id: microsoft-365-copilot-2026-02-24-c4f166
 date: '2026-02-24'
-description: 'Microsoft 365 Copilot · 2026-02-24 · Collaboration: Users can connect
-  Microsoft 365 Copilot with Monday.com to track work and team progress using the
-  Copilot…'
+description: 'Microsoft 365 Copilot · 2026-02-24 · Apps and Integrations: Users can
+  connect Microsoft 365 Copilot with Monday.com to track work and team progress using
+  the…'
 diffusion:
-  first_in_tracked: '[[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create
-    a team here: (source link)]]'
+  first_in_tracked: '[[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If
+    you have a recording with each speaker with a different microphone, or saved…]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 2601
+  lag_days: 2629
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
-  theme: collaboration
+  theme: apps-integrations
   tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: b169537322e473a44b2eb751c37f09e921037a20691fa1d2c5fe4af3922023f4
+machine_hash: 145690b67c48c026687be6596dee70a5d984d6bffa83cbd81e27a7b82a5311d5
 product: microsoft-365-copilot
 product_name: Microsoft 365 Copilot
 record:
@@ -40,18 +40,20 @@ record:
   slug: connect-copilot-with-monday-com-to-track-work-and-team-progress-web-microsoft-36
   source_release: microsoft-365-copilot-2026-02-24-2026-02-24-b56af4f2
   source_type: m365_copilot_changelog
-  theme: collaboration
+  theme: apps-integrations
+  theme_resolution: semantic-boundary-review-v1
   title: Connect Copilot with Monday.com to track work and team progress…
   type: change
 related_changes:
-- '[[Changes/Midjourney/2026-02-17-thank-you-so-much-for-your-help-we-can-t-wait-to-share-v8-with-you-soon|Thank
-  you so much for your help!]]'
-- '[[Changes/ElevenLabs/2026-02-23-music|Music]]'
-- '[[Changes/Lovable/2026-02-23-external-collaborator-visibility|External collaborator
-  visibility]]'
+- '[[Changes/Microsoft 365 Copilot/2026-02-24-connect-copilot-with-wordpress-com-and-wordpress-org-web-microsoft-365-copilot-e|Connect
+  Copilot with WordPress.com and WordPress.org…]]'
+- '[[Changes/Microsoft 365 Copilot/2026-02-24-connect-copilot-with-veeva-web-microsoft-365-copilot-extensibility|Connect
+  Copilot with Veeva Web (Microsoft 365 Copilot extensibility)]]'
+- '[[Changes/Microsoft 365 Copilot/2026-02-24-connect-copilot-with-jira-data-center-to-manage-engineering-tasks-web-microsoft|Connect
+  Copilot with Jira Data Center to manage engineering tasks…]]'
 source_release: '[[Releases/Microsoft 365 Copilot/microsoft-365-copilot-2026-02-24-2026-02-24-b56af4f2|microsoft-365-copilot-2026-02-24-2026-02-24-b56af4f2]]'
 source_type: m365_copilot_changelog
-theme: collaboration
+theme: apps-integrations
 title: Connect Copilot with Monday.com to track work and team progress…
 type: change
 ---
@@ -59,7 +61,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # Connect Copilot with Monday.com to track work and team progress…
 
-**Microsoft 365 Copilot** · 2026-02-24 · [[Themes/collaboration|Collaboration]] · Launch · [Official source](https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes#february-24-2026) · from [[Releases/Microsoft 365 Copilot/microsoft-365-copilot-2026-02-24-2026-02-24-b56af4f2|Microsoft 365 Copilot updates — 2026-02-24]]
+**Microsoft 365 Copilot** · 2026-02-24 · [[Themes/apps-integrations|Apps and Integrations]] · Launch · [Official source](https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes#february-24-2026) · from [[Releases/Microsoft 365 Copilot/microsoft-365-copilot-2026-02-24-2026-02-24-b56af4f2|Microsoft 365 Copilot updates — 2026-02-24]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -77,7 +81,7 @@ type: change
 - [[Changes/Microsoft 365 Copilot/2026-02-24-copilot-studio-agent-report-enhancements-web-windows-mac-viva-insights|Copilot Studio agent report enhancements Web, Windows, Mac (Viva Insights)]] · Agent Mode
 - [[Changes/Microsoft 365 Copilot/2026-02-24-embedded-knowledge-support-for-declarative-agents-web-microsoft-365-copilot-exte|Embedded knowledge support for declarative agents…]] · Agent Mode
 - [[Changes/Microsoft 365 Copilot/2026-02-24-declarative-agents-upgraded-to-gpt-5-1-microsoft-365-copilot-extensibility|Declarative agents upgraded to GPT-5.1 (Microsoft 365 Copilot extensibility)]] · Model Support
-- [[Changes/Microsoft 365 Copilot/2026-02-24-out-of-box-filter-support-for-data-sources-in-copilot-search-web-microsoft-365-c|Out-of-box filter support for data sources in Copilot Search…]] · Enterprise and Administration
+- [[Changes/Microsoft 365 Copilot/2026-02-24-out-of-box-filter-support-for-data-sources-in-copilot-search-web-microsoft-365-c|Out-of-box filter support for data sources in Copilot Search…]] · Search and Browsing
 - [[Changes/Microsoft 365 Copilot/2026-02-24-scope-grounding-for-declarative-agents-to-specific-data-sources-windows-web-micr|Scope grounding for declarative agents to specific data sources Windows…]] · Agent Mode
 - [[Changes/Microsoft 365 Copilot/2026-02-24-use-copilot-to-get-a-detailed-and-contextual-explanation-web-windows-mac-powerpo|Use Copilot to get a detailed and contextual explanation Web, Windows, Mac (PowerPoint)]] · Presentation Creation
 - [[Changes/Microsoft 365 Copilot/2026-02-24-connect-copilot-with-jira-data-center-to-manage-engineering-tasks-web-microsoft|Connect Copilot with Jira Data Center to manage engineering tasks…]] · Apps and Integrations
@@ -85,16 +89,16 @@ type: change
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Collaboration
+## Nearby in Apps and Integrations
 
-- Earlier: 2026-02-23 · Lovable · [[Changes/Lovable/2026-02-23-external-collaborator-visibility|External collaborator visibility]]
-- Later: 2026-02-24 · Notion · [[Changes/Notion/2026-02-24-second-they-re-designed-for-teams-create-and-share-them-together-control-all-the|Second, they’re designed for teams]]
+- Earlier: 2026-02-24 · GitHub Copilot CLI · [[Changes/GitHub Copilot CLI/2026-02-24-block-third-party-mcp-servers-when-the-copilot-mcp-policy-does-not-allow-them|Block third-party MCP servers when the Copilot MCP policy does not allow them]]
+- Later: 2026-02-24 · Notion · [[Changes/Notion/2026-02-24-integrate-custom-agents-with-slack-mail-calendar-mcp|Integrate Custom Agents with Slack, Mail, Calendar, & MCP]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

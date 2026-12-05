@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: b758fe24c7a0840f67bc87525f4e6d52f3ac9ffdcb3889ba4c761cbef9706e41
+machine_hash: 89ea6a6f18db36ba2c8f713129ee85dac4957cb2a397c1e9df0887ed1ccda12b
 product: recraft
 product_name: Recraft
 record:
@@ -78,6 +78,8 @@ type: change
 # Drag & drop from history and community
 
 **Recraft** · 2025-07-25 · [[Themes/file-data|Files and Data]] · [Official source](https://feedback.recraft.ai/changelog/drag-drop-from-history-and-community) · from [[Releases/Recraft/recraft-2025-07-25-68af4f7639780768ec9efc2a-94f8ed01|Drag & drop from history and community]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -100,7 +102,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-in-document-export-there-s-a-field-where-the-user-can-add-the-number-of-seconds|Timecode offset]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-in-document-export-there-s-a-field-where-the-user-can-add-the-number-of-seconds|Timecode offset]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

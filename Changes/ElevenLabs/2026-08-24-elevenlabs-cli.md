@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 25c834ef2395c40318cc67914363e62422fd3c280bb160b954004db2e19fc5f5
+machine_hash: e2d47b43d611bef0a96ba89b9edfb920d5cd4b788e10f14e3d4563328830d85f
 product: elevenlabs
 product_name: ElevenLabs
 record:
@@ -64,6 +64,8 @@ type: change
 # ElevenLabs CLI
 
 **ElevenLabs** · 2026-08-24 · [[Themes/editor-experience|Editor Experience]] · Launch · [Official source](https://elevenlabs.io/docs/changelog/2026/8/24) · from [[Releases/ElevenLabs/elevenlabs-2026-08-24-2026-08-24-b7c01132|ElevenLabs updates — 2026-08-24]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -77,7 +79,6 @@ type: change
 <!-- chronolog:begin region="context" -->
 ## Also in this release
 
-- [[Changes/ElevenLabs/2026-08-24-sdk-releases|SDK Releases]] · Apps and Integrations
 - [[Changes/ElevenLabs/2026-08-24-swift-sdk|Swift SDK]] · Pricing Model
 - [[Changes/ElevenLabs/2026-08-24-javascript-sdk|JavaScript SDK]] · Apps and Integrations
 - [[Changes/ElevenLabs/2026-08-24-elevenagents|ElevenAgents]] · Agent Mode
@@ -97,7 +98,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

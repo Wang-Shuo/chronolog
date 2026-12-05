@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: policy
-machine_hash: 631e0ddc600ca32439704f29f9189808b4cc798597d7e2298aea2b1c6fb5f6bc
+machine_hash: c75bbb8d269910aea8f7b593997727cad75b7fd9d0c8e7070dcb2f5b8e6f8639
 product: gemini
 product_name: Gemini
 record:
@@ -74,6 +74,8 @@ type: change
 # Bard is available for more age groups
 
 **Gemini** · 2023-11-16 · [[Themes/interface-experience|Interface Experience]] · Policy · [Official source](https://gemini.google/us/release-notes/?hl=en) · from [[Releases/Gemini/gemini-2023-11-16-2023-11-16-942bdb18|Gemini updates — 2023-11-16]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -98,7 +100,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

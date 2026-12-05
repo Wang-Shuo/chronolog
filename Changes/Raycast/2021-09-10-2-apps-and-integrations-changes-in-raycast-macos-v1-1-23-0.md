@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 168f6fa64740675efb69e3e776eeaea680081eeca1acba9e2da72209bf5b3d70
+machine_hash: f4d20e201f746fc20d46aaf9673764fd33e7094fa7ca9fa4623fcef7627cbe29
 product: raycast
 product_name: Raycast
 record:
@@ -45,8 +45,8 @@ record:
   title: 2 Apps and Integrations changes in Raycast macos-v1 1.23.0
   type: change
 related_changes:
-- '[[Changes/Raycast/2021-07-29-root-search-add-support-for-detecting-apps-or-preferences-via-symlinked-folders|Root
-  Search : Add support for detecting apps or preferences via symlinked folders]]'
+- '[[Changes/Notion/2021-07-27-new-api-integrations-with-neeva-n8n|New API integrations
+  with Neeva & n8n]]'
 - '[[Changes/Notion/2021-08-24-new-api-integration-with-tactiq|New API integration
   with Tactiq]]'
 - '[[Changes/Raycast/2021-08-25-disabled-apps-and-quicklinks-will-now-be-hidden-as-expected-when-you-turn-on-the|Disabled
@@ -62,6 +62,8 @@ type: change
 # 2 Apps and Integrations changes in Raycast macos-v1 1.23.0
 
 **Raycast** · 2021-09-10 · [[Themes/apps-integrations|Apps and Integrations]] · Digest · [Official source](https://www.raycast.com/changelog/macos-v1/1-23-0) · from [[Releases/Raycast/raycast-2021-09-10-macos-v1-1-23-0-381279b7|Raycast macos-v1 1.23.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -79,7 +81,7 @@ Source: https://www.raycast.com/changelog/macos-v1/1-23-0
 
 - [[Changes/Raycast/2021-09-10-2-automation-and-scheduling-changes-in-raycast-macos-v1-1-23-0|2 Automation and Scheduling changes in Raycast macos-v1 1.23.0]] · Automation and Scheduling
 - [[Changes/Raycast/2021-09-10-scripts-invalid-script-encoding-is-now-detected-by-raycast-letting-the-user-re-e|Scripts : Invalid script encoding is now detected by Raycast, letting the user…]] · Editor Experience
-- [[Changes/Raycast/2021-09-10-improved-performance-in-the-root-search|Improved performance in the root search]] · Reliability and Performance
+- [[Changes/Raycast/2021-09-10-improved-performance-in-the-root-search|Improved performance in the root search]] · Interface Experience
 - [[Changes/Raycast/2021-09-10-8-other-changes-in-raycast-macos-v1-1-23-0|8 other changes in Raycast macos-v1 1.23.0]] · Other changes
 <!-- chronolog:end -->
 
@@ -93,7 +95,7 @@ Source: https://www.raycast.com/changelog/macos-v1/1-23-0
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

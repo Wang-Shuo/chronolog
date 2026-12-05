@@ -3,8 +3,8 @@ changes_count: 6
 date: '2024-11-22'
 description: 'ChatGPT release Updates to the ChatGPT Web experience on 2024-11-22:
   6 tracked changes across Interface Experience, Files and Data, Image Generation,
-  Mobile…'
-machine_hash: 9578c1993fb11dae23f9b885c3e1a1d34b05e52e51125a8f9f0b3ad91e07c4e4
+  Other…'
+machine_hash: db95afeea9c424ebae21d9624ab71e7b01dae2a2b1a6972d9d855f7bdf14f4f5
 product: chatgpt
 product_name: ChatGPT
 record:
@@ -48,7 +48,7 @@ Tracked 6 cards from 20 candidate lines.
 - [[Changes/ChatGPT/2024-11-22-the-new-chat-button-has-been-moved-to-the-left-of-the-model-picker-to-be-easier|The new chat button has been moved to the left of the Model Picker to be easier to access]] · Interface Experience
 - [[Changes/ChatGPT/2024-11-22-dall-e-focused-view-has-an-updated-layout|DALL-E focused view has an updated layout]] · Image Generation
 - [[Changes/ChatGPT/2024-11-22-the-sidebar-when-pinned-can-now-stay-open-with-an-active-canvas-if-enough-space|The sidebar when pinned can now stay open with an active Canvas if enough space…]] · Files and Data
-- [[Changes/ChatGPT/2024-11-22-improved-mobile-web-experience|Improved Mobile Web Experience]] · Mobile and Desktop
+- [[Changes/ChatGPT/2024-11-22-improved-mobile-web-experience|Improved Mobile Web Experience]] · Interface Experience
 - [[Changes/ChatGPT/2024-11-22-sidebar-redesign-e6413a|Sidebar redesign]] · Interface Experience · Launch
 - [[Changes/ChatGPT/2024-11-22-6-other-changes-in-updates-to-the-chatgpt-web-experience|6 other changes in Updates to the ChatGPT Web experience]] · Other changes · Digest
 <!-- chronolog:end -->

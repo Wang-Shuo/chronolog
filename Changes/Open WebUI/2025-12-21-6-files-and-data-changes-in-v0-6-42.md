@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 2e42b8650afa653c4d4bd344c6dafff4a5603b9ca8f50b6a3dbcb80aa1eee464
+machine_hash: c802f76dd87c52c1a9414d34b452e6bf1285e53487b4f653ebef3c058626eddb
 product: open-webui
 product_name: Open WebUI
 record:
@@ -86,6 +86,8 @@ type: change
 # 6 Files and Data changes in v0.6.42
 
 **Open WebUI** · 2025-12-21 · [[Themes/file-data|Files and Data]] · Digest · [Official source](https://github.com/open-webui/open-webui/releases/tag/v0.6.42) · from [[Releases/Open WebUI/open-webui-2025-12-21-v0-6-42-github-272053915-b8e46ad9|v0.6.42]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -132,13 +134,13 @@ Source: https://github.com/open-webui/open-webui/releases/tag/v0.6.42
 ## Nearby in Files and Data
 
 - Earlier: 2025-12-15 · ElevenLabs · [[Changes/ElevenLabs/2025-12-15-new-endpoints|New Endpoints]]
-- Later: 2025-12-22 · Z.ai API · [[Changes/Z.ai API/2025-12-22-the-update-brings-open-source-sota-performance-on-major-coding-and-reasoning-ben|The update brings open-source SOTA performance on major coding and reasoning…]]
+- Later: 2025-12-25 · Dify · [[Changes/Dify/2025-12-25-add-file-upload-enabled-check-and-new-i18n-message-by-halogen22-in-https-github|Add file upload enabled check and new i18n message]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-in-document-export-there-s-a-field-where-the-user-can-add-the-number-of-seconds|Timecode offset]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-in-document-export-there-s-a-field-where-the-user-can-add-the-number-of-seconds|Timecode offset]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

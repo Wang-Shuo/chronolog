@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 072fd8302b8de72ac3ee6e94a672ad21ae8173df9e223e502fe30fee192cae00
+machine_hash: db0c60902fa1f35a3d77fb66f42b8c6b9a4ff39b20f62cf438023ba332b85067
 product: raycast
 product_name: Raycast
 record:
@@ -43,7 +43,8 @@ record:
   title: 'Extensions : Restored @raycast/api 1.x compatibility'
   type: change
 related_changes:
-- '[[Changes/Krea/2026-09-01-krea-plugin-for-chatgpt|Krea plugin for ChatGPT]]'
+- '[[Changes/Codex CLI/2026-09-01-16-apps-and-integrations-changes-in-rust-v0-152-0|16
+  Apps and Integrations changes in rust-v0.152.0]]'
 - '[[Changes/Lovable/2026-09-01-connect-a-tool-from-a-pasted-api-key|Connect a tool
   from a pasted API key]]'
 - '[[Changes/OpenClaw/2026-09-01-9-apps-and-integrations-changes-in-v2026-8-2|9 Apps
@@ -59,6 +60,8 @@ type: change
 # Extensions : Restored @raycast/api 1.x compatibility
 
 **Raycast** · 2026-09-01 · [[Themes/apps-integrations|Apps and Integrations]] · [Official source](https://www.raycast.com/changelog/windows/2-1) · from [[Releases/Raycast/raycast-2026-09-01-windows-2-1-62e6c367|Raycast windows 2.1]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -70,7 +73,7 @@ type: change
 <!-- chronolog:begin region="context" -->
 ## Also in this release
 
-- [[Changes/Raycast/2026-09-01-root-search-tab-now-performs-primary-action-if-ai-or-tab-to-quick-ai-is-disabled|Root Search : Tab now performs primary action if AI or Tab to Quick AI is disabled]] · Editor Experience
+- [[Changes/Raycast/2026-09-01-root-search-tab-now-performs-primary-action-if-ai-or-tab-to-quick-ai-is-disabled|Root Search : Tab now performs primary action if AI or Tab to Quick AI is disabled]] · Interface Experience
 - [[Changes/Raycast/2026-09-01-3-interface-experience-changes-in-raycast-windows-2-1|3 Interface Experience changes in Raycast windows 2.1]] · Interface Experience
 - [[Changes/Raycast/2026-09-01-your-favorite-emojis-are-now-just-a-away-type-followed-by-an-emoji-name-to-open|Your favorite emojis are now just a : away]] · Interface Experience
 - [[Changes/Raycast/2026-09-01-6-other-changes-in-raycast-windows-2-1|6 other changes in Raycast windows 2.1]] · Other changes
@@ -86,7 +89,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

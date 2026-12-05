@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 2cc472c33fe4b30acaa8691682d97ce61dfc677ec30731ca0be8dcc2882dd17b
+machine_hash: 5413dcc5a31f0052ed6e840eb95017692c82a97720465a523c67d8e6aafa4bc8
 product: codex-cli
 product_name: Codex CLI
 record:
@@ -38,6 +38,12 @@ record:
   source_release: codex-cli-2026-06-09-rust-v0-139-0-github-336847772-eda0ee6f
   source_type: github_releases
   theme: memory
+  theme_review:
+    rationale: The change controls what is stored as memories.
+    reviewed_on: '2026-11-10'
+    reviewer: Codex · archived-evidence semantic review
+    source_sha256: d5b273d3aca87db5c8964b1db9fd760435265409278c426430a32992d7be1baa
+    theme: memory
   title: '#26821 [codex] Exclude external tool output from memories @rka-oai'
   type: change
 related_changes:
@@ -58,6 +64,8 @@ type: change
 # #26821 [codex] Exclude external tool output from memories @rka-oai
 
 **Codex CLI** · 2026-06-09 · [[Themes/memory|Memory and Personalization]] · [Official source](https://github.com/openai/codex/releases/tag/rust-v0.139.0) · from [[Releases/Codex CLI/codex-cli-2026-06-09-rust-v0-139-0-github-336847772-eda0ee6f|0.139.0]]
+
+Theme classification reviewed: 2026-11-10 · Codex · archived-evidence semantic review. This is not a capability launch-date review.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -91,7 +99,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-20 · ChatGPT · [[Changes/ChatGPT/2023-07-20-we-re-starting-to-roll-out-custom-instructions-giving-you-more-control-over-chat-37833c|Custom instructions are rolling out in beta]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-20 · ChatGPT · [[Changes/ChatGPT/2023-07-20-we-re-starting-to-roll-out-custom-instructions-giving-you-more-control-over-chat-37833c|Custom instructions are rolling out in beta]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

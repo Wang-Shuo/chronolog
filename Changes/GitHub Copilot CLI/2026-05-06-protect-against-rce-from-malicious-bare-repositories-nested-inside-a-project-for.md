@@ -1,23 +1,13 @@
 ---
 card_id: github-copilot-cli-2026-05-06-dad299
 date: '2026-05-06'
-description: 'GitHub Copilot CLI · 2026-05-06 · Safety and Privacy: Protect against
-  RCE from malicious bare repositories nested inside a project _(for more information…'
-diffusion:
-  first_in_tracked: '[[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke
-    Application Access]]'
-  inference: No adoption, equivalence, or causation claim.
-  lag_days: 2108
-  relation: same-theme-chronology
-  role: later-observed
-  scope: tracked-products-only
-  theme: safety-privacy
-  tracked_products_count: 45
+description: 'GitHub Copilot CLI · 2026-05-06 · Other changes: Protect against RCE
+  from malicious bare repositories nested inside a project _(for more information…'
 evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 6cddffdd603427e641eef7b535f2b08a72525af8a2e6b0d85a7769b32f218ba3
+machine_hash: 429cab0d7dde0663e37e8f2eaa78db031c192755d6c9c0d6d44ffd3190de98cb
 product: github-copilot-cli
 product_name: GitHub Copilot CLI
 record:
@@ -38,19 +28,14 @@ record:
   slug: protect-against-rce-from-malicious-bare-repositories-nested-inside-a-project-for
   source_release: github-copilot-cli-2026-05-06-v1-0-43-github-318656242-c81efbcc
   source_type: github_releases
-  theme: safety-privacy
+  theme: uncategorized
+  theme_resolution: semantic-boundary-review-v1
+  theme_review_reason: semantic boundary requires source-context review
   title: Protect against RCE from malicious bare repositories nested inside a project…
   type: change
-related_changes:
-- '[[Changes/GitHub Copilot CLI/2026-05-05-memory-tool-confirmation-prompt-now-shows-the-scope-repository-or-user-when-requ|Memory
-  tool confirmation prompt now shows the scope (repository or user)…]]'
-- '[[Changes/Claude Code/2026-05-06-fixed-permission-mode-flag-being-ignored-when-resuming-a-plan-mode-session-with|Fixed
-  --permission-mode flag being ignored when resuming a plan-mode session…]]'
-- '[[Changes/Claude Code/2026-05-06-fixed-session-title-chip-from-rename-disappearing-while-a-permission-or-other-di|Fixed
-  session title chip from /rename disappearing while a permission or other…]]'
 source_release: '[[Releases/GitHub Copilot CLI/github-copilot-cli-2026-05-06-v1-0-43-github-318656242-c81efbcc|github-copilot-cli-2026-05-06-v1-0-43-github-318656242-c81efbcc]]'
 source_type: github_releases
-theme: safety-privacy
+theme: uncategorized
 title: Protect against RCE from malicious bare repositories nested inside a project…
 type: change
 ---
@@ -58,7 +43,7 @@ type: change
 <!-- chronolog:begin region="header" -->
 # Protect against RCE from malicious bare repositories nested inside a project…
 
-**GitHub Copilot CLI** · 2026-05-06 · [[Themes/safety-privacy|Safety and Privacy]] · [Official source](https://github.com/github/copilot-cli/releases/tag/v1.0.43) · from [[Releases/GitHub Copilot CLI/github-copilot-cli-2026-05-06-v1-0-43-github-318656242-c81efbcc|1.0.43]]
+**GitHub Copilot CLI** · 2026-05-06 · Other changes · [Official source](https://github.com/github/copilot-cli/releases/tag/v1.0.43) · from [[Releases/GitHub Copilot CLI/github-copilot-cli-2026-05-06-v1-0-43-github-318656242-c81efbcc|1.0.43]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -77,16 +62,11 @@ type: change
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Safety and Privacy
 
-- Earlier: 2026-05-06 · Claude Code · [[Changes/Claude Code/2026-05-06-fixed-session-title-chip-from-rename-disappearing-while-a-permission-or-other-di|Fixed session title chip from /rename disappearing while a permission or other…]]
-- Later: 2026-05-07 · ChatGPT · [[Changes/ChatGPT/2026-05-07-over-the-coming-weeks-we-ll-be-rolling-out-trusted-contact-an-optional-safety-fe|Trusted contact in ChatGPT]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
-## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

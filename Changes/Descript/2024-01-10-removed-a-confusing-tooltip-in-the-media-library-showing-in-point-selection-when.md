@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 1638063271c8a9e9f6f2b7d81165a716896674807923a17b61e6af42cfcc773d
+machine_hash: 79e321c9d4c3d2b8a8d1d84321191bca736036a052fc6b4837810004e8d62536
 product: descript
 product_name: Descript
 record:
@@ -62,6 +62,8 @@ type: change
 # Removed a confusing tooltip in the media library showing In-point selection…
 
 **Descript** · 2024-01-10 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://feedback.descript.com/changelog/release-version-80) · from [[Releases/Descript/descript-2024-01-10-659d7ecd3c8af3aabfb226c7-4effc43f|Release Version 80]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -89,7 +91,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

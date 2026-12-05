@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 05027d5ada1d88fca55b6b1982996b819640fb41fb9a320bad9b0d77e2638a1a
+machine_hash: 8cd29b81876c3312e7d9176b05e384afc5d48c28df2d9cc16913e82b022f3d08
 product: aider
 product_name: Aider
 record:
@@ -63,6 +63,8 @@ type: change
 # Repo map is now optimized based on text of chat history as well as files added to chat
 
 **Aider** · 2024-06-04 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://github.com/Aider-AI/aider/releases/tag/v0.37.0) · from [[Releases/Aider/aider-2024-06-04-v0-37-0-github-158850149-b4830675|v0.37.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -85,13 +87,13 @@ type: change
 ## Nearby in Interface Experience
 
 - Earlier: 2024-06-03 · Open WebUI · [[Changes/Open WebUI/2024-06-03-mermaid-rendering-support-we-ve-included-support-for-mermaid-rendering-this-allo|🌊 Mermaid Rendering Support: We've included support for Mermaid rendering]]
-- Later: 2024-06-04 · Descript · [[Changes/Descript/2024-06-04-what-s-moving-where-a-high-level-overview|What’s Moving Where?]]
+- Later: 2024-06-04 · Descript · [[Changes/Descript/2024-06-04-introducing-underlord|Introducing Underlord]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 38d4d6dc31b9cef30fe5dd030c012d0ed612eabe20919eec319ef56729b1953f
+machine_hash: e348d619932d4a2926119e5cacaec46c212ad811093004afbc6e64986282add4
 product: kimi-code
 product_name: Kimi Code
 record:
@@ -47,12 +47,12 @@ record:
     session'
   type: change
 related_changes:
+- '[[Changes/Lovable/2026-08-27-restrict-external-invites-to-verified-email-domains|Restrict
+  external invites to verified email domains]]'
 - '[[Changes/Qoder/2026-08-27-harness-for-complex-tasks-qoder-s-harness-keeps-planning-execution-verification|Harness
   for complex tasks]]'
 - '[[Changes/Claude Code/2026-08-28-6-safety-and-privacy-changes-in-v2-1-251|6 Safety
   and Privacy changes in v2.1.251]]'
-- '[[Changes/Devin/2026-08-28-new-org-permission-manage-personal-automations|New Org
-  Permission: Manage Personal Automations]]'
 source_release: '[[Releases/Kimi Code/kimi-code-2026-08-28-0-39-1-ad96c726|kimi-code-2026-08-28-0-39-1-ad96c726]]'
 source_type: kimi_code_changelog
 theme: safety-privacy
@@ -65,6 +65,8 @@ type: change
 # web: Fix switching the permission mode in one session changing it for every session
 
 **Kimi Code** · 2026-08-28 · [[Themes/safety-privacy|Safety and Privacy]] · [Official source](https://github.com/MoonshotAI/kimi-code/blob/main/docs/en/release-notes/changelog.md) · from [[Releases/Kimi Code/kimi-code-2026-08-28-0-39-1-ad96c726|Kimi Code 0.39.1 (2026-08-28)]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -80,14 +82,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Safety and Privacy
 
-- Earlier: 2026-08-28 · Devin · [[Changes/Devin/2026-08-28-new-org-permission-manage-personal-automations|New Org Permission: Manage Personal Automations]]
+- Earlier: 2026-08-28 · Claude Code · [[Changes/Claude Code/2026-08-28-6-safety-and-privacy-changes-in-v2-1-251|6 Safety and Privacy changes in v2.1.251]]
 - Later: 2026-08-28 · v0 · [[Changes/v0/2026-08-28-2-safety-and-privacy-changes-in-gpt-5-6-sol-sign-in-inside-previews|2 Safety and Privacy changes in GPT-5.6 Sol, sign-in inside previews…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

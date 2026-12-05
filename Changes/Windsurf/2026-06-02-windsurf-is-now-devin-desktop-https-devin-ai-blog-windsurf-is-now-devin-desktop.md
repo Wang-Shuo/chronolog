@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 4b76d527029b5d36bca127e2b32096e63932e79b013c58d16e5d590e69ca8bd4
+machine_hash: 4813ae9ba03f97ba0d3c753b577397528cfb6538470ebb0ed027116ae628891a
 product: windsurf
 product_name: Windsurf
 record:
@@ -56,6 +56,8 @@ type: change
 # Windsurf is now [Devin Desktop](https://devin.ai/blog/windsurf-is-now-devin-desktop)
 
 **Windsurf** · 2026-06-02 · [[Themes/mobile-desktop|Mobile and Desktop]] · [Official source](https://docs.devin.ai/desktop/changelog#v3-0-12) · from [[Releases/Windsurf/windsurf-2026-06-02-v3-0-12-0c521421|v3.0.12]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -78,7 +80,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

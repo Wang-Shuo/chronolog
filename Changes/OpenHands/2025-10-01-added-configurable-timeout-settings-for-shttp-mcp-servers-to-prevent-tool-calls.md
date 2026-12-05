@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 7dd36f766b8831155d1fe8eef0d426b1a7334198a4831b0ba8861db8e9ba5f40
+machine_hash: 20a8c172eb0ab2336de124fde846ce710a1e283ce36c15667758d99861d0b503
 product: openhands
 product_name: OpenHands
 record:
@@ -44,7 +44,7 @@ record:
     calls…
   type: change
 related_changes:
-- '[[Changes/ElevenLabs/2025-09-29-sdk-releases|SDK Releases]]'
+- '[[Changes/ElevenLabs/2025-09-29-packages|Packages]]'
 - '[[Changes/Open WebUI/2025-09-29-3-apps-and-integrations-changes-in-v0-6-32|3 Apps
   and Integrations changes in v0.6.32]]'
 - '[[Changes/Gemini CLI/2025-10-01-11-apps-and-integrations-changes-in-v0-7-0|11 Apps
@@ -60,6 +60,8 @@ type: change
 # Added configurable timeout settings for SHTTP MCP servers to prevent tool calls…
 
 **OpenHands** · 2025-10-01 · [[Themes/apps-integrations|Apps and Integrations]] · [Official source](https://github.com/OpenHands/OpenHands/releases/tag/0.58.0) · from [[Releases/OpenHands/openhands-2025-10-01-0-58-0-github-251502981-7f6d8b33|0.58.0 - 2025-10-01]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,7 +88,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

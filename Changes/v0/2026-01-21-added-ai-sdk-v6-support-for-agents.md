@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 27032e09db265c500a216871d935c9731f7a379c516108dc007aeb9ac34f6f7a
+machine_hash: 1a70ce0a7ad3706b13fc4c5820dc68be3ed98ab9c84ef026e770ed051495ff11
 product: v0
 product_name: v0
 record:
@@ -59,6 +59,8 @@ type: change
 # Added AI SDK v6 support for agents
 
 **v0** · 2026-01-21 · [[Themes/agent-mode|Agent Mode]] · [Official source](https://v0.app/changelog#2026-01-21) · from [[Releases/v0/v0-2026-01-21-2026-01-21-c1ba7b6f|Bug fixes and improvements for Jan 21st]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -83,7 +85,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

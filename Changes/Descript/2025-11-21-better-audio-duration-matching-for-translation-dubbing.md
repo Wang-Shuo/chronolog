@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 232e00a6c6aadf1550777db579d4eaf0ca4d7d1d8d3b511b79890e7b7994e7ed
+machine_hash: 6b84d5401b0e5b4645f579f41fa2f7fbd5532c605e01dbdd9572ae1ec6b86d8f
 product: descript
 product_name: Descript
 record:
@@ -73,6 +73,8 @@ type: change
 # Better audio duration matching for translation dubbing
 
 **Descript** · 2025-11-21 · [[Themes/voice|Voice and Audio]] · [Official source](https://feedback.descript.com/changelog/release-roundupnovember-21st-2025) · from [[Releases/Descript/descript-2025-11-21-691f93d1f2015b6143a936e6-495dc9d9|Release roundup—November 21st, 2025]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -104,7 +106,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

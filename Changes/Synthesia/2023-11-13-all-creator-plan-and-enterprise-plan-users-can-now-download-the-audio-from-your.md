@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: af93960ef89c98180b162a7378bb432f17bfccf009801031a0b83d6e5e2af4db
+machine_hash: 9e1d8406ff7a9aeeec996f84f31aaebe8b7349cb849a9f9191ac9d72737507c6
 product: synthesia
 product_name: Synthesia
 record:
@@ -58,6 +58,8 @@ type: change
 # AUDIO download is here
 
 **Synthesia** · 2023-11-13 · [[Themes/voice|Voice and Audio]] · [Official source](https://www.synthesia.io/updates/audio-download-is-here) · from [[Releases/Synthesia/synthesia-2023-11-13-https-www-synthesia-io-updates-audio-download-is-here-26862081|AUDIO download is here]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -80,7 +82,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

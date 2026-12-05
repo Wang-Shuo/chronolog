@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: e108b342a064d43822d553011f48ecfc4098bbc34664ae890bdf68b035b4fcdf
+machine_hash: d89bac1701b98ca7928f1c4f448ac61630a8148aa96e540b6908d5a340717405
 product: v0
 product_name: v0
 record:
@@ -59,6 +59,8 @@ type: change
 # Added an inline chat in the new VS Code editor
 
 **v0** · 2026-01-08 · [[Themes/editor-experience|Editor Experience]] · [Official source](https://v0.app/changelog#2026-01-08-bug-fixes) · from [[Releases/v0/v0-2026-01-08-2026-01-08-bug-fixes-965907a3|Bug fixes and improvements for Jan 8th]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -85,7 +87,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

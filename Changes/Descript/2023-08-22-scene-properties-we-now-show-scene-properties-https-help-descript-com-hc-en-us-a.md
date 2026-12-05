@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 2f1e5200fe97a432e7c397fbfcd955d8cf3e0e4803493148d0beac30a61a75b6
+machine_hash: 7017f665a9feec87c8d16c0c636dca5a2e51ae3a007c38570aea9a8672d702a0
 product: descript
 product_name: Descript
 record:
@@ -63,6 +63,8 @@ type: change
 # **Scene properties**: We now show [scene…
 
 **Descript** · 2023-08-22 · [[Themes/multimodal|Multimodal Input]] · [Official source](https://feedback.descript.com/changelog/release-version-71) · from [[Releases/Descript/descript-2023-08-22-64e51d957de238097a7bdd9c-4db80053|Release Version 71]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -91,7 +93,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

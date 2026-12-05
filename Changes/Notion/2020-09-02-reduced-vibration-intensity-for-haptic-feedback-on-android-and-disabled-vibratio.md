@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 21cfdff7d2947592e365876249c793fbdec421f58dd883bece60e4a5e02d493e
+machine_hash: 20b0c05417e61a722255fdeb80d5f01ec4e5f6a64a8b57953b8d303b5f68fd9e
 product: notion
 product_name: Notion
 record:
@@ -59,6 +59,8 @@ type: change
 # Reduced vibration intensity for haptic feedback on Android, and disabled vibration…
 
 **Notion** · 2020-09-02 · [[Themes/mobile-desktop|Mobile and Desktop]] · [Official source](https://www.notion.com/releases/2020-09-02) · from [[Releases/Notion/notion-2020-09-02-https-www-notion-com-releases-2020-09-02-e355590b|Bug bash 🐞]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,7 +89,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

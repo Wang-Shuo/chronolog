@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: c19c5cb590aae630298802391973f64877b05288524e899975f320e21270ce14
+machine_hash: 9e76453983ba1327895fab8ee67b5d5a1060fcf65f2578a66cae7fdfcfed0d73
 product: devin
 product_name: Devin
 record:
@@ -52,7 +52,8 @@ record:
   title: Increased options for Enterprise users
   type: change
 related_changes:
-- '[[Changes/Devin/2024-09-03-enterprise-vpc-deployment|Enterprise VPC Deployment]]'
+- '[[Changes/Cline/2024-08-31-adds-support-for-reading-pdf-and-docx-files-try-turn-my-business-plan-docx-into|Adds
+  support for reading .pdf and .docx files…]]'
 - '[[Changes/Descript/2024-09-25-new-powers-for-enterprise-drive-admins|New powers
   for Enterprise Drive admins]]'
 - '[[Changes/Devin/2024-10-10-beta-devin-api|Beta Devin API]]'
@@ -67,6 +68,8 @@ type: change
 # Increased options for Enterprise users
 
 **Devin** · 2024-11-01 · [[Themes/enterprise-admin|Enterprise and Administration]] · Launch · [Official source](https://docs.devin.ai/release-notes/2024) · from [[Releases/Devin/devin-2024-11-01-2024-11-01-948ae570|Devin updates — 2024-11-01]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -103,7 +106,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
+- Earliest classified record in the tracked set (unreviewed): 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

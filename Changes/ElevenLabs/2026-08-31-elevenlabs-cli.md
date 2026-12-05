@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: launch
-machine_hash: 2fdaa163b7656e93fac86f58af7ab1ad1d260c1e7b01f00a2bd2be5934a1f1f8
+machine_hash: c088fdcb83f25ba3d58427f382c2780009512fb36977c30e84949457aeb78d13
 product: elevenlabs
 product_name: ElevenLabs
 record:
@@ -49,9 +49,10 @@ record:
   title: ElevenLabs CLI
   type: change
 related_changes:
+- '[[Changes/Notion/2026-08-28-your-agents-can-now-propose-changes-instead-of-making-them-directly-ask-your-age|Ask
+  your agent to suggest edits]]'
 - '[[Changes/Replit/2026-08-28-find-your-first-customers-with-growth-skills|Find your
   first customers with Growth Skills]]'
-- '[[Changes/Replit/2026-08-28-agent|Agent]]'
 - '[[Changes/Codex CLI/2026-08-29-2-agent-mode-changes-in-rust-v0-151-0|2 Agent Mode
   changes in rust-v0.151.0]]'
 source_release: '[[Releases/ElevenLabs/elevenlabs-2026-08-31-2026-08-31-cce0450b|elevenlabs-2026-08-31-2026-08-31-cce0450b]]'
@@ -65,6 +66,8 @@ type: change
 # ElevenLabs CLI
 
 **ElevenLabs** · 2026-08-31 · [[Themes/agent-mode|Agent Mode]] · Launch · [Official source](https://elevenlabs.io/docs/changelog/2026/8/31) · from [[Releases/ElevenLabs/elevenlabs-2026-08-31-2026-08-31-cce0450b|ElevenLabs updates — 2026-08-31]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -77,11 +80,10 @@ type: change
 ## Also in this release
 
 - [[Changes/ElevenLabs/2026-08-31-dubbing|Dubbing]] · Files and Data
-- [[Changes/ElevenLabs/2026-08-31-sdk-releases|SDK releases]] · Apps and Integrations
 - [[Changes/ElevenLabs/2026-08-31-elevenagents|ElevenAgents]] · Agent Mode
 - [[Changes/ElevenLabs/2026-08-31-python-sdk|Python SDK]] · Multimodal Input
 - [[Changes/ElevenLabs/2026-08-31-javascript-sdk|JavaScript SDK]] · Apps and Integrations
-- [[Changes/ElevenLabs/2026-08-31-android-sdk|Android SDK]] · Mobile and Desktop
+- [[Changes/ElevenLabs/2026-08-31-android-sdk|Android SDK]] · Apps and Integrations
 - [[Changes/ElevenLabs/2026-08-31-elevenagents-ca07b9|ElevenAgents]] · Multimodal Input
 <!-- chronolog:end -->
 
@@ -95,7 +97,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

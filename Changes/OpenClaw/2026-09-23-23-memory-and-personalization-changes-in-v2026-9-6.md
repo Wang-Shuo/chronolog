@@ -1,31 +1,20 @@
 ---
 card_id: openclaw-2026-09-23-b49b94
 date: '2026-09-23'
-description: 'OpenClaw · 2026-09-23 · Memory and Personalization: 23 changes in v2026.9.6
-  — New-session placement makes the cloud profile, operating system, machine size
-  and…'
-diffusion:
-  first_in_tracked: '[[Changes/ChatGPT/2023-07-20-we-re-starting-to-roll-out-custom-instructions-giving-you-more-control-over-chat-37833c|Custom
-    instructions are rolling out in beta]]'
-  inference: No adoption, equivalence, or causation claim.
-  lag_days: 1161
-  relation: same-theme-chronology
-  role: later-observed
-  scope: tracked-products-only
-  theme: memory
-  tracked_products_count: 45
+description: 'OpenClaw · 2026-09-23 · Other changes: 23 changes in v2026.9.6 — New-session
+  placement makes the cloud profile, operating system, machine size and starting…'
 evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 268229483f00cb4349e7fe036d75ae9fff5b989f023f66301a397bb0f77f7c46
+machine_hash: f6f1130c4c7448825a9207d6f88ff1ba6b466e134b5d0e4e5bca0da27e04aacf
 product: openclaw
 product_name: OpenClaw
 record:
   card_id: openclaw-2026-09-23-b49b94
   comparison: ''
   date: '2026-09-23'
-  description: 'OpenClaw — v2026.9.6: 23 Memory and Personalization changes'
+  description: 'OpenClaw — v2026.9.6: 23 other changes'
   evidence:
   - quote: New-session placement makes the cloud profile, operating system, machine
       size and starting branch easier to confirm, and submits the choices shown in
@@ -175,27 +164,22 @@ record:
   slug: 23-memory-and-personalization-changes-in-v2026-9-6
   source_release: openclaw-2026-09-23-v2026-9-6-3f12c824
   source_type: openclaw_changelog
-  theme: memory
-  title: 23 Memory and Personalization changes in v2026.9.6
+  theme: uncategorized
+  theme_resolution: semantic-boundary-review-v1
+  theme_review_reason: semantic boundary requires source-context review
+  title: 23 other changes in v2026.9.6
   type: change
-related_changes:
-- '[[Changes/Open WebUI/2026-09-21-6-memory-and-personalization-changes-in-v0-11-4|6
-  Memory and Personalization changes in v0.11.4]]'
-- '[[Changes/Codex CLI/2026-09-22-6-memory-and-personalization-changes-in-rust-v0-156-0|6
-  Memory and Personalization changes in rust-v0.156.0]]'
-- '[[Changes/GitHub Copilot CLI/2026-09-22-resuming-large-local-sessions-keeps-transcript-memory-bounded-for-smoother-cli-p|Resuming
-  large local sessions keeps transcript memory bounded for smoother CLI performance]]'
 source_release: '[[Releases/OpenClaw/openclaw-2026-09-23-v2026-9-6-3f12c824|openclaw-2026-09-23-v2026-9-6-3f12c824]]'
 source_type: openclaw_changelog
-theme: memory
-title: 23 Memory and Personalization changes in v2026.9.6
+theme: uncategorized
+title: 23 other changes in v2026.9.6
 type: change
 ---
 
 <!-- chronolog:begin region="header" -->
-# 23 Memory and Personalization changes in v2026.9.6
+# 23 other changes in v2026.9.6
 
-**OpenClaw** · 2026-09-23 · [[Themes/memory|Memory and Personalization]] · Digest · [Official source](https://docs.openclaw.ai/releases/2026.9.6) · from [[Releases/OpenClaw/openclaw-2026-09-23-v2026-9-6-3f12c824|v2026.9.6]]
+**OpenClaw** · 2026-09-23 · Other changes · Digest · [Official source](https://docs.openclaw.ai/releases/2026.9.6) · from [[Releases/OpenClaw/openclaw-2026-09-23-v2026-9-6-3f12c824|v2026.9.6]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -266,11 +250,11 @@ Source: https://docs.openclaw.ai/releases/2026.9.6
 - [[Changes/OpenClaw/2026-09-23-2-enterprise-and-administration-changes-in-v2026-9-6|2 Enterprise and Administration changes in v2026.9.6]] · Enterprise and Administration
 - [[Changes/OpenClaw/2026-09-23-31-developer-workflow-changes-in-v2026-9-6|31 Developer Workflow changes in v2026.9.6]] · Developer Workflow
 - [[Changes/OpenClaw/2026-09-23-8-pricing-model-changes-in-v2026-9-6|8 Pricing Model changes in v2026.9.6]] · Pricing Model
-- [[Changes/OpenClaw/2026-09-23-plugin-requested-answer-revisions-wait-for-session-history-to-become-available-a|Plugin-requested answer revisions wait for session history to become available…]] · Projects and Workspaces
+- [[Changes/OpenClaw/2026-09-23-plugin-requested-answer-revisions-wait-for-session-history-to-become-available-a|Plugin-requested answer revisions wait for session history to become available…]] · Apps and Integrations
 - [[Changes/OpenClaw/2026-09-23-6-files-and-data-changes-in-v2026-9-6|6 Files and Data changes in v2026.9.6]] · Files and Data
 - [[Changes/OpenClaw/2026-09-23-58-apps-and-integrations-changes-in-v2026-9-6|58 Apps and Integrations changes in v2026.9.6]] · Apps and Integrations
 - [[Changes/OpenClaw/2026-09-23-17-account-and-access-changes-in-v2026-9-6|17 Account and Access changes in v2026.9.6]] · Account and Access
-- [[Changes/OpenClaw/2026-09-23-background-image-video-and-music-generation-can-complete-independently-of-the-re|Background image, video, and music generation can complete independently…]] · Music Generation
+- [[Changes/OpenClaw/2026-09-23-background-image-video-and-music-generation-can-complete-independently-of-the-re|Background image, video, and music generation can complete independently…]] · Reliability and Performance
 - [[Changes/OpenClaw/2026-09-23-3-search-and-browsing-changes-in-v2026-9-6|3 Search and Browsing changes in v2026.9.6]] · Search and Browsing
 - [[Changes/OpenClaw/2026-09-23-19-interface-experience-changes-in-v2026-9-6|19 Interface Experience changes in v2026.9.6]] · Interface Experience
 - [[Changes/OpenClaw/2026-09-23-9-automation-and-scheduling-changes-in-v2026-9-6|9 Automation and Scheduling changes in v2026.9.6]] · Automation and Scheduling
@@ -279,16 +263,11 @@ Source: https://docs.openclaw.ai/releases/2026.9.6
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Memory and Personalization
 
-- Earlier: 2026-09-22 · GitHub Copilot CLI · [[Changes/GitHub Copilot CLI/2026-09-22-resuming-large-local-sessions-keeps-transcript-memory-bounded-for-smoother-cli-p|Resuming large local sessions keeps transcript memory bounded for smoother CLI performance]]
-- Later: 2026-09-25 · Claude Code · [[Changes/Claude Code/2026-09-25-improved-lists-in-help-hooks-copy-chrome-memory-ide-release-notes-rewind-diff-re|Improved lists in /help, /hooks, /copy, /chrome, /memory, /ide…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
-## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-20 · ChatGPT · [[Changes/ChatGPT/2023-07-20-we-re-starting-to-roll-out-custom-instructions-giving-you-more-control-over-chat-37833c|Custom instructions are rolling out in beta]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

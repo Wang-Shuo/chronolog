@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: aa1e34b33834a9380030e6270df563e1e1f4a525df6f24c58af90e3f68cba148
+machine_hash: 53a3f7c864f5f527821d34540a6c174b224e42f17dca39b2d14fb5ae5ce2defa
 product: notion
 product_name: Notion
 record:
@@ -75,6 +75,8 @@ type: change
 # Automate manual tasks with buttons
 
 **Notion** · 2023-03-23 · [[Themes/automation-scheduling|Automation and Scheduling]] · Launch · [Official source](https://www.notion.com/releases/2023-03-23) · from [[Releases/Notion/notion-2023-03-23-https-www-notion-com-releases-2023-03-23-2385aca7|Notion 2.22: Buttons to automate manual tasks]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -112,7 +114,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-change-gain-with-volume-automation|Change gain, with volume automation]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-change-gain-with-volume-automation|Change gain, with volume automation]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

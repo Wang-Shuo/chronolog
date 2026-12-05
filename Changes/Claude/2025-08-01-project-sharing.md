@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: fc174901605560be3499b48af0fedf49eaffd0b9ea706573b7e09b8a3f85e59d
+machine_hash: 321d96eba09d2f85e11a9d83673132798fdcbdb074cda1cabd2a7983701f0d61
 product: claude
 product_name: Claude
 record:
@@ -40,6 +40,12 @@ record:
   source_release: claude-2025-08-01-2025-08-01-3bbceb1a
   source_type: claude_changelog
   theme: collaboration
+  theme_review:
+    rationale: The archived excerpt supports this product/theme scope.
+    reviewed_on: '2026-11-10'
+    reviewer: Codex · archived-evidence semantic review
+    source_sha256: 42cd18f2d4fcc40e4475b2c47c07b3343302e8e5f83688b63ae8b63ecbf1e6fe
+    theme: collaboration
   title: Project Sharing
   type: change
 related_changes:
@@ -60,6 +66,8 @@ type: change
 # Project Sharing
 
 **Claude** · 2025-08-01 · [[Themes/collaboration|Collaboration]] · Launch · [Official source](https://support.claude.com/en/articles/12138966-release-notes#h_50901c2fd9) · from [[Releases/Claude/claude-2025-08-01-2025-08-01-3bbceb1a|Claude updates — 2025-08-01]]
+
+Theme classification reviewed: 2026-11-10 · Codex · archived-evidence semantic review. This is not a capability launch-date review.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -82,7 +90,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
+- Earliest classified record in the tracked set (unreviewed): 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

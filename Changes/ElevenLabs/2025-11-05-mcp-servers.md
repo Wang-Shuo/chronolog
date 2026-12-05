@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 68f1559c9d71ab9dffadc756d65612ddd54fa2de0f38c090711d01955be5e3c8
+machine_hash: 206dfc5a83b971b6c21898eaeb0cb60d145a1b860f6bbc1d0b46fdc177013fa9
 product: elevenlabs
 product_name: ElevenLabs
 record:
@@ -50,9 +50,9 @@ record:
   title: MCP Servers
   type: change
 related_changes:
-- '[[Changes/Windsurf/2025-11-04-mcp-enhancements|MCP Enhancements]]'
 - '[[Changes/ElevenLabs/2025-11-05-twilio-integration|Twilio Integration]]'
 - '[[Changes/ElevenLabs/2025-11-05-python-sdk|Python SDK]]'
+- '[[Changes/ElevenLabs/2025-11-05-android-sdk|Android SDK]]'
 source_release: '[[Releases/ElevenLabs/elevenlabs-2025-11-05-2025-11-05-d6fd95df|elevenlabs-2025-11-05-2025-11-05-d6fd95df]]'
 source_type: elevenlabs_changelog
 theme: apps-integrations
@@ -64,6 +64,8 @@ type: change
 # MCP Servers
 
 **ElevenLabs** · 2025-11-05 · [[Themes/apps-integrations|Apps and Integrations]] · Launch · [Official source](https://elevenlabs.io/docs/changelog/2025/11/5) · from [[Releases/ElevenLabs/elevenlabs-2025-11-05-2025-11-05-d6fd95df|ElevenLabs updates — 2025-11-05]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -89,11 +91,10 @@ type: change
 - [[Changes/ElevenLabs/2025-11-05-agents|Agents]] · Agent Mode
 - [[Changes/ElevenLabs/2025-11-05-python-sdk|Python SDK]] · Apps and Integrations
 - [[Changes/ElevenLabs/2025-11-05-billing|Billing]] · Pricing Model
-- [[Changes/ElevenLabs/2025-11-05-android-sdk|Android SDK]] · Mobile and Desktop
+- [[Changes/ElevenLabs/2025-11-05-android-sdk|Android SDK]] · Apps and Integrations
 - [[Changes/ElevenLabs/2025-11-05-tokens|Tokens]] · Context Window
-- [[Changes/ElevenLabs/2025-11-05-ios-sdk|iOS SDK]] · Mobile and Desktop
+- [[Changes/ElevenLabs/2025-11-05-ios-sdk|iOS SDK]] · Agent Mode
 - [[Changes/ElevenLabs/2025-11-05-text-to-dialogue-7d0842|Text to Dialogue]] · Voice and Audio
-- [[Changes/ElevenLabs/2025-11-05-sdk-releases|SDK Releases]] · Apps and Integrations
 - [[Changes/ElevenLabs/2025-11-05-agents-platform-acf28a|Agents Platform]] · Agent Mode
 - [[Changes/ElevenLabs/2025-11-05-agents-packages|Agents Packages]] · Agent Mode
 - [[Changes/ElevenLabs/2025-11-05-javascript-sdk|JavaScript SDK]] · Apps and Integrations
@@ -111,7 +112,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

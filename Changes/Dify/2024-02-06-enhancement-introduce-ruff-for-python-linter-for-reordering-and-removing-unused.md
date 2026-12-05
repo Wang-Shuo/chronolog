@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: bdfbefb099acdacadb2b0bdd3847aaea57df731aa97f721712ec8cf4c7bc9973
+machine_hash: 8b79075fe2c81e4cce43813a47d9e53c8219ec9a9fda96ae9161ccacf28efcb8
 product: dify
 product_name: Dify
 record:
@@ -64,6 +64,8 @@ type: change
 # enhancement: introduce Ruff for Python linter for reordering and removing unused…
 
 **Dify** · 2024-02-06 · [[Themes/developer-workflow|Developer Workflow]] · [Official source](https://github.com/langgenius/dify/releases/tag/0.5.4) · from [[Releases/Dify/dify-2024-02-06-0-5-4-github-140031028-49a25bac|v0.5.4]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -90,7 +92,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
+- Earliest classified record in the tracked set (unreviewed): 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

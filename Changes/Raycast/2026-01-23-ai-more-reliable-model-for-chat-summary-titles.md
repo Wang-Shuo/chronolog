@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 62758702dbf4f1f5c37405cf2fde485d2a2b08596ebbeec790831771890a496f
+machine_hash: c50a47731e3c5391525c592fe908393ba7e330f52083b98f0f833d698cd2ca22
 product: raycast
 product_name: Raycast
 record:
@@ -60,6 +60,8 @@ type: change
 # AI: More reliable model for chat summary titles
 
 **Raycast** · 2026-01-23 · [[Themes/model-support|Model Support]] · [Official source](https://www.raycast.com/changelog/ios/1-2-5) · from [[Releases/Raycast/raycast-2026-01-23-ios-1-2-5-5f0be754|Raycast ios 1.2.5]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,7 +88,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

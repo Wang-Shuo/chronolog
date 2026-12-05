@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 0bf5ef2ba87a0d9471e474fe6c4d35f0078ebd7ee356fdf40a420c9f379ad1d1
+machine_hash: c19b6a3aca6c14693900b19ce5be484680eccdf9097d89ab681a69852811d424
 product: microsoft-365-copilot
 product_name: Microsoft 365 Copilot
 record:
@@ -68,6 +68,8 @@ type: change
 # IT admins can enable Anthropic models for specific users and groups…
 
 **Microsoft 365 Copilot** · 2026-05-19 · [[Themes/editor-experience|Editor Experience]] · Launch · [Official source](https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes#may-19-2026) · from [[Releases/Microsoft 365 Copilot/microsoft-365-copilot-2026-05-19-2026-05-19-16a11edf|Microsoft 365 Copilot updates — 2026-05-19]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -99,7 +101,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

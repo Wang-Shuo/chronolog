@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: b05e31f34eeab4050045df2c17bf432fdaf28bc1cb84afce5055c9e48c82d8ef
+machine_hash: 9909ca54bd9924f48db473832ac61dadcf673e0d19db7e697851fbc22012cc81
 product: ollama
 product_name: Ollama
 record:
@@ -64,6 +64,8 @@ type: change
 # New experimental `OLLAMA_FLASH_ATTENTION=1` flag for `ollama serve` that improves…
 
 **Ollama** · 2024-05-22 · [[Themes/reliability-performance|Reliability and Performance]] · [Official source](https://github.com/ollama/ollama/releases/tag/v0.1.39) · from [[Releases/Ollama/ollama-2024-05-22-v0-1-39-github-156776386-fd903deb|v0.1.39]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -91,7 +93,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

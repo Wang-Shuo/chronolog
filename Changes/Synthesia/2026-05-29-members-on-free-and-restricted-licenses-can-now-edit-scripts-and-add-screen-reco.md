@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 4738c4223142ec589d27395255572338f3f744e58c667a2bfa4191e6d4afb583
+machine_hash: 726332048db37ca894db4eb026d204688ae3e419d78709cc832462ff3b34299d
 product: synthesia
 product_name: Synthesia
 record:
@@ -61,6 +61,8 @@ type: change
 # Let free workspace members help you edit
 
 **Synthesia** · 2026-05-29 · [[Themes/safety-privacy|Safety and Privacy]] · [Official source](https://www.synthesia.io/updates/let-free-workspace-members-help-you-edit) · from [[Releases/Synthesia/synthesia-2026-05-29-https-www-synthesia-io-updates-let-free-workspace-members-help-y-84fb7cd8|Let free workspace members help you edit]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -83,7 +85,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

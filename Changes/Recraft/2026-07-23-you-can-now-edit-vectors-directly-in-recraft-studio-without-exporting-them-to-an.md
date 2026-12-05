@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: a760feb645ad6a20119b2c79de0c066c8ecbec9716c514b1fe959970572ae882
+machine_hash: 879b7b64259925df91e224f9def7761c9cfa639f5aeaeb15a6535df42b741c8d
 product: recraft
 product_name: Recraft
 record:
@@ -55,9 +55,9 @@ record:
     tool
   type: change
 related_changes:
-- '[[Changes/Codex CLI/2026-07-21-4-editor-experience-changes-in-rust-v0-145-0|4 Editor
-  Experience changes in rust-v0.145.0]]'
 - '[[Changes/Devin/2026-07-22-code-scan-profile-filters|Code Scan Profile Filters]]'
+- '[[Changes/Lovable/2026-07-22-bulk-edit-your-shopify-catalog-in-one-approval|Bulk-edit
+  your Shopify catalog in one approval]]'
 - '[[Changes/GitHub Copilot CLI/2026-07-23-show-tab-in-settings-footer-to-switch-scope-tabs|Show
   Tab in /settings footer to switch scope tabs]]'
 source_release: '[[Releases/Recraft/recraft-2026-07-23-6a6cfa3f2b7abb7347e58b76-0728cb37|recraft-2026-07-23-6a6cfa3f2b7abb7347e58b76-0728cb37]]'
@@ -72,6 +72,8 @@ type: change
 # Edit vectors directly in Recraft Studio, without exporting them to another tool
 
 **Recraft** · 2026-07-23 · [[Themes/editor-experience|Editor Experience]] · [Official source](https://feedback.recraft.ai/changelog/edit-vectors-directly-in-recraft-studio) · from [[Releases/Recraft/recraft-2026-07-23-6a6cfa3f2b7abb7347e58b76-0728cb37|Edit vectors directly in Recraft Studio]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -106,7 +108,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

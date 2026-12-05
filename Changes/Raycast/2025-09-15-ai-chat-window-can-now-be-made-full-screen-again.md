@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 305411e376cfa344bc4fb885038673954ba50b3c1903c258f8a47a69b8edad08
+machine_hash: 4f0d4037c86efea88554e9eab21f6f1c40d6540fbcf1eab5f874d5c72e6877c9
 product: raycast
 product_name: Raycast
 record:
@@ -41,12 +41,11 @@ record:
   title: 'AI Chat: Window can now be made full-screen again'
   type: change
 related_changes:
-- '[[Changes/Cline/2025-09-11-2-interface-experience-changes-in-v3-28-0|2 Interface
-  Experience changes in v3.28.0]]'
-- '[[Changes/Cursor/2025-09-12-1-6-27-native-menu-notification-badge|1.6.27: Native
-  menu notification badge]]'
+- '[[Changes/Devin/2025-09-12-enterprise-settings-reorganization|Enterprise Settings
+  reorganization]]'
 - '[[Changes/Codex CLI/2025-09-15-5-interface-experience-changes-in-rust-v0-36-0|5
   Interface Experience changes in rust-v0.36.0]]'
+- '[[Changes/Raycast/2025-09-15-macos-tahoe-ready|macOS Tahoe Ready]]'
 source_release: '[[Releases/Raycast/raycast-2025-09-15-macos-v1-1-103-0-d8099efd|raycast-2025-09-15-macos-v1-1-103-0-d8099efd]]'
 source_type: raycast_changelog
 theme: interface-experience
@@ -58,6 +57,8 @@ type: change
 # AI Chat: Window can now be made full-screen again
 
 **Raycast** · 2025-09-15 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://www.raycast.com/changelog/macos-v1/1-103-0) · from [[Releases/Raycast/raycast-2025-09-15-macos-v1-1-103-0-d8099efd|Raycast macos-v1 1.103.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -69,7 +70,7 @@ type: change
 <!-- chronolog:begin region="context" -->
 ## Also in this release
 
-- [[Changes/Raycast/2025-09-15-macos-tahoe-ready|macOS Tahoe Ready]] · Mobile and Desktop
+- [[Changes/Raycast/2025-09-15-macos-tahoe-ready|macOS Tahoe Ready]] · Interface Experience
 - [[Changes/Raycast/2025-09-15-2-other-changes-in-raycast-macos-v1-1-103-0|2 other changes in Raycast macos-v1 1.103.0]] · Other changes
 <!-- chronolog:end -->
 
@@ -83,7 +84,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

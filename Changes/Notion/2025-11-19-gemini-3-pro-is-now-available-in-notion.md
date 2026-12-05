@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 43eea4c33ce157c7570132d4eb0a27581f282a122722919d73e6abf6322a6f98
+machine_hash: b556c12364cf115e1bb5b10e6b47beda8d40a74070be6856e24fe1419f287f3c
 product: notion
 product_name: Notion
 record:
@@ -63,6 +63,8 @@ type: change
 # Gemini 3 Pro is live
 
 **Notion** · 2025-11-19 · [[Themes/model-support|Model Support]] · Launch · [Official source](https://www.notion.com/releases/2025-11-19) · from [[Releases/Notion/notion-2025-11-19-https-www-notion-com-releases-2025-11-19-affed528|Gemini 3 Pro is live]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,7 +89,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

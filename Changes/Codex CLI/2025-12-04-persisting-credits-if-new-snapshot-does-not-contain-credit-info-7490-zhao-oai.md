@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: pricing
-machine_hash: 88999ba684295dae2e56991deaad03ce8a64868ba315848fab9ff560c8b6fd89
+machine_hash: 7e14f6e05ddd0a35af4530ee3ec4258ba666c03871738ea618977ffa3681e5c6
 product: codex-cli
 product_name: Codex CLI
 record:
@@ -46,9 +46,10 @@ record:
   title: 'persisting credits if new snapshot does not contain credit info #7490 @[zhao-oai]'
   type: change
 related_changes:
+- '[[Changes/Replit/2025-11-26-stripe-integrated-payments-for-core-users|Stripe Integrated
+  Payments for Core Users]]'
 - '[[Changes/ElevenLabs/2025-11-27-workspaces|Workspaces]]'
 - '[[Changes/Recraft/2025-11-28-cost-per-generation|Cost per generation]]'
-- '[[Changes/DeepSeek API/2025-12-01-deepseek-v3-2-speciale|DeepSeek-V3.2-Speciale]]'
 source_release: '[[Releases/Codex CLI/codex-cli-2025-12-04-rust-v0-65-0-github-267537191-959c7b4d|codex-cli-2025-12-04-rust-v0-65-0-github-267537191-959c7b4d]]'
 source_type: github_releases
 theme: pricing-model
@@ -60,6 +61,8 @@ type: change
 # persisting credits if new snapshot does not contain credit info #7490 @[zhao-oai]
 
 **Codex CLI** · 2025-12-04 · [[Themes/pricing-model|Pricing Model]] · Pricing · [Official source](https://github.com/openai/codex/releases/tag/rust-v0.65.0) · from [[Releases/Codex CLI/codex-cli-2025-12-04-rust-v0-65-0-github-267537191-959c7b4d|0.65.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -83,14 +86,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Pricing Model
 
-- Earlier: 2025-12-01 · DeepSeek API · [[Changes/DeepSeek API/2025-12-01-deepseek-v3-2-speciale|DeepSeek-V3.2-Speciale]]
-- Later: 2025-12-08 · ElevenLabs · [[Changes/ElevenLabs/2025-12-08-billing|Billing]]
+- Earlier: 2025-11-28 · Recraft · [[Changes/Recraft/2025-11-28-cost-per-generation|Cost per generation]]
+- Later: 2025-12-04 · Descript · [[Changes/Descript/2025-12-04-get-a-creative-plan-before-underlord-starts-editing|Get a creative plan before Underlord starts editing]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 0622114d5efaf1511a32e17ef19c417593d60961791cd089812609248e861d5c
+machine_hash: eb5cf345fbfca1006104c2ca9f5bf80d6627a20614140fb52d0e25ac55c07f37
 product: cursor
 product_name: Cursor
 record:
@@ -78,6 +78,8 @@ type: change
 # Copilot++ Improvements: We've spent some time improving the latency…
 
 **Cursor** · 2023-11-27 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://cursor.com/changelog/0-17-0) · from [[Releases/Cursor/cursor-2023-11-27-0-17-0-https-cursor-com-changelog-0-17-0-871d6ce3|Image Support, Interpreter Mode Beta, @ Folders]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -104,7 +106,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

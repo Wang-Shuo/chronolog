@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 95cca263bb23827346478a59af83fb7553058b0b8fd7b2abe32d9d50118e2fb8
+machine_hash: 4e9da303facc372ec173a08c5f0b8cf012e30086a9bf4465d725df38dc8820f3
 product: raycast
 product_name: Raycast
 record:
@@ -59,6 +59,8 @@ type: change
 # Login: Sorted out a JSON response that could fail when creating an account
 
 **Raycast** · 2026-02-04 · [[Themes/account-access|Account and Access]] · [Official source](https://www.raycast.com/changelog/ios/1-2-6) · from [[Releases/Raycast/raycast-2026-02-04-ios-1-2-6-ae096d80|Raycast ios 1.2.6]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -84,7 +86,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -19,7 +19,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 28a2c4473c4f8f95669b6748599e89d99372b20e8759e10ee12c8d5ba51458ef
+machine_hash: aa64b25dd548564324a40a3c3f381c7e4e6000ceb1ae4303cfdd1001d535f595
 product: github-copilot-cli
 product_name: GitHub Copilot CLI
 record:
@@ -54,8 +54,8 @@ record:
   title: Managed plugin commands load organization marketplace policy with environment…
   type: change
 related_changes:
-- '[[Changes/Codex CLI/2026-09-17-6-account-and-access-changes-in-rust-v0-155-0|6
-  Account and Access changes in rust-v0.155.0]]'
+- '[[Changes/Devin/2026-09-18-connect-enterprise-mcps-with-your-own-account|Connect
+  Enterprise MCPs with Your Own Account]]'
 - '[[Changes/OpenClaw/2026-09-19-28-account-and-access-changes-in-v2026-9-5|28 Account
   and Access changes in v2026.9.5]]'
 - '[[Changes/Devin/2026-09-21-link-your-bitbucket-data-center-account|Link Your Bitbucket
@@ -71,6 +71,8 @@ type: change
 # Managed plugin commands load organization marketplace policy with environment…
 
 **GitHub Copilot CLI** · 2026-09-21 · [[Themes/account-access|Account and Access]] · [Official source](https://github.com/github/copilot-cli/releases/tag/v1.0.87) · from [[Releases/GitHub Copilot CLI/github-copilot-cli-2026-09-21-v1-0-87-github-393077593-9fe949ec|1.0.87]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -103,7 +105,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 256fb3b0be114d07c1aa44039f9ac4e799ad40cbe362cd50740f3c0c4e2e7ce7
+machine_hash: 7df456915b5d1b52add4d45fe77885ae808786064d4766b69576fff6ab1094be
 product: cline
 product_name: Cline
 record:
@@ -45,10 +45,10 @@ record:
     util file
   type: change
 related_changes:
-- '[[Changes/Descript/2025-07-17-drive-owners-can-set-default-layout-packs-and-manage-share-branding|Drive
-  owners can set default layout packs and manage share branding]]'
 - '[[Changes/Descript/2025-07-17-set-default-layout-packs-ensure-every-new-project-starts-with-your-team-s-prefer|Set
   default layout packs - Ensure every new project starts with your team''s…]]'
+- "[[Changes/Open WebUI/2025-07-19-chat-preview-in-search-when-searching-chats-instantly-preview-results-in-context|\U0001F50E
+  Chat Preview in Search]]"
 - "[[Changes/Open WebUI/2025-07-19-user-group-add-remove-endpoints-effortlessly-add-or-remove-users-from-groups-wit|\U0001F465
   User Group Add/Remove Endpoints]]"
 source_release: '[[Releases/Cline/cline-2025-07-22-v3-19-8-github-234341731-78a40b25|cline-2025-07-22-v3-19-8-github-234341731-78a40b25]]'
@@ -63,6 +63,8 @@ type: change
 # Move duplicated code for loading the protobuf descriptor set into a shared util file
 
 **Cline** · 2025-07-22 · [[Themes/collaboration|Collaboration]] · [Official source](https://github.com/cline/cline/releases/tag/v3.19.8) · from [[Releases/Cline/cline-2025-07-22-v3-19-8-github-234341731-78a40b25|v3.19.8]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -93,7 +95,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
+- Earliest classified record in the tracked set (unreviewed): 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

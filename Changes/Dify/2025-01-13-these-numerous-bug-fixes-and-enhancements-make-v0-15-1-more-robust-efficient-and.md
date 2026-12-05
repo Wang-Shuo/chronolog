@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 26e23aba68a860f7968815e892d583c7e270093a2e91f9930def603fe97c69ef
+machine_hash: 59889dd63463ab54916268f1b8c78ce5654288352fda7f7a80bad9de87a50c35
 product: dify
 product_name: Dify
 record:
@@ -63,6 +63,8 @@ type: change
 # These numerous bug fixes and enhancements make v0.15.1 more robust, efficient…
 
 **Dify** · 2025-01-13 · [[Themes/reliability-performance|Reliability and Performance]] · [Official source](https://github.com/langgenius/dify/releases/tag/0.15.1) · from [[Releases/Dify/dify-2025-01-13-0-15-1-github-194401770-ca73c71e|v0.15.1]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -92,7 +94,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

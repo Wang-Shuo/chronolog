@@ -8,7 +8,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 1cf73aea1c928a760f482d406028c32c41f7b0aa0667450454bb996d964d0aa9
+machine_hash: fa9e2ba50d111a4c9e17fbcfaffc7bf3b74d07f79484e2861b0350e7a8e7df51
 product: raycast
 product_name: Raycast
 record:
@@ -73,7 +73,7 @@ Source: https://www.raycast.com/changelog/macos-v1/1-21-0
 - [[Changes/Raycast/2021-07-29-add-a-new-icon-for-the-dynamic-open-in-browser-command|Add a new icon for the dynamic Open in Browser command]] · Developer Workflow
 - [[Changes/Raycast/2021-07-29-2-interface-experience-changes-in-raycast-macos-v1-1-21-0|2 Interface Experience changes in Raycast macos-v1 1.21.0]] · Interface Experience
 - [[Changes/Raycast/2021-07-29-2-search-and-browsing-changes-in-raycast-macos-v1-1-21-0|2 Search and Browsing changes in Raycast macos-v1 1.21.0]] · Search and Browsing
-- [[Changes/Raycast/2021-07-29-root-search-add-support-for-detecting-apps-or-preferences-via-symlinked-folders|Root Search : Add support for detecting apps or preferences via symlinked folders]] · Apps and Integrations
+- [[Changes/Raycast/2021-07-29-root-search-add-support-for-detecting-apps-or-preferences-via-symlinked-folders|Root Search : Add support for detecting apps or preferences via symlinked folders]] · Interface Experience
 - [[Changes/Raycast/2021-07-29-improve-cold-start-performance-enhance-in-app-updates|Improve cold start performance, enhance in-app updates]] · Reliability and Performance
 <!-- chronolog:end -->
 

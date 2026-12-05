@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: e4f6445b0dbe9027166e26ffebed35861f9ae89253c2d0b05487d696b3ffba6e
+machine_hash: e19d8fad7265589c053afafa17702786a31c26c2de5db8799e7953928ac4b3ff
 product: descript
 product_name: Descript
 record:
@@ -41,10 +41,10 @@ record:
   title: Descript now automatically transcribes in realtime as you record your audio
   type: change
 related_changes:
+- '[[Changes/Descript/2019-11-10-we-overhauled-our-audio-playback-engine-you-ll-notice-that-playback-is-much-snap|Performance
+  improvements on complex audio Projects]]'
 - '[[Changes/Descript/2019-12-18-now-you-can-add-add-track-level-effects-in-descript-use-our-compressor-to-smooth|Now
   you can add add track-level effects in Descript]]'
-- '[[Changes/Descript/2020-04-14-more-info-http-help-descript-com-en-articles-3337734-recording-audio-with-descri|More
-  info: (source link)]]'
 - '[[Changes/Descript/2020-04-14-convert-overdub-to-normal-audio|Convert Overdub to
   normal audio]]'
 source_release: '[[Releases/Descript/descript-2020-04-14-5e954ce522c96c06c8f3f1e4-b128a957|descript-2020-04-14-5e954ce522c96c06c8f3f1e4-b128a957]]'
@@ -58,6 +58,8 @@ type: change
 # Descript now automatically transcribes in realtime as you record your audio
 
 **Descript** · 2020-04-14 · [[Themes/voice|Voice and Audio]] · [Official source](https://feedback.descript.com/changelog/live-transcription) · from [[Releases/Descript/descript-2020-04-14-5e954ce522c96c06c8f3f1e4-b128a957|Live Transcription]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -69,7 +71,7 @@ type: change
 <!-- chronolog:begin region="context" -->
 ## Also in this release
 
-- [[Changes/Descript/2020-04-14-more-info-http-help-descript-com-en-articles-3337734-recording-audio-with-descri|More info: (source link)]] · Voice and Audio
+- [[Changes/Descript/2020-04-14-more-info-http-help-descript-com-en-articles-3337734-recording-audio-with-descri|More info: (source link)]] · Other changes
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
@@ -82,7 +84,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

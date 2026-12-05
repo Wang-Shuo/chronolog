@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: b6a07223b61cd62b70a61c0e6c7f9e966eed262f4b5c9d8bdd88916d68bf0782
+machine_hash: 201e8db37c36de721cf7b319b3dbf330d4ab172f4925b2b33752c93406bb6045
 product: cline
 product_name: Cline
 record:
@@ -60,6 +60,8 @@ type: change
 # Add ability to generate commit message via cline (Thanks zapp88!)
 
 **Cline** · 2025-05-10 · [[Themes/developer-workflow|Developer Workflow]] · [Official source](https://github.com/cline/cline/releases/tag/v3.15.0) · from [[Releases/Cline/cline-2025-05-10-v3-15-0-github-217736982-d6f408d0|v3.15.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -80,13 +82,13 @@ type: change
 ## Nearby in Developer Workflow
 
 - Earlier: 2025-05-09 · Aider · [[Changes/Aider/2025-05-09-5-developer-workflow-changes-in-v0-83-0|5 Developer Workflow changes in v0.83.0]]
-- Later: 2025-05-19 · Open WebUI · [[Changes/Open WebUI/2025-05-19-preview-button-for-code-artifacts-instantly-jump-from-an-html-code-block-to-its|📝 Preview Button for Code Artifacts]]
+- Later: 2025-05-13 · Notion · [[Changes/Notion/2025-05-13-top-teams-love-notion-ai|Top teams love Notion AI]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
+- Earliest classified record in the tracked set (unreviewed): 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

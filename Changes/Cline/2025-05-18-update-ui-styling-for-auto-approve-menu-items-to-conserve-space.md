@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 330c2fb81418ee6fcd66c9a5503d45f2da70dd5b4a8f9e2187a607a8d5a2ce82
+machine_hash: 326f8a55b7a628cfe526afdb478bc3dd5ca18f6930747fcf38607fbcf1073d04
 product: cline
 product_name: Cline
 record:
@@ -56,6 +56,8 @@ type: change
 # Update UI styling for auto-approve menu items to conserve space
 
 **Cline** · 2025-05-18 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://github.com/cline/cline/releases/tag/v3.16.1) · from [[Releases/Cline/cline-2025-05-18-v3-16-1-github-219312836-a3303a68|v3.16.1]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -81,7 +83,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

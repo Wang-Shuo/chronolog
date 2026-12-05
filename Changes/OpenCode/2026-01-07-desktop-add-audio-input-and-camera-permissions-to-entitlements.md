@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 1c833157493e49fb608213f4608f81ac94f5c1714eae2daa21c9592f53427985
+machine_hash: 765bc96a99252ea7306e7f5a240387e6e0ae0dd4f5d5a0ebb3e96c9434c19445
 product: opencode
 product_name: OpenCode
 record:
@@ -66,6 +66,8 @@ type: change
 # Desktop Add audio input and camera permissions to entitlements
 
 **OpenCode** · 2026-01-07 · [[Themes/voice|Voice and Audio]] · [Official source](https://opencode.ai/changelog/v1.1.6) · from [[Releases/OpenCode/opencode-2026-01-07-v1-1-6-b60a582d|v1.1.6]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -95,7 +97,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: d2f997ee5f1d5be0e5acb5c6019c0899056b5f1675905a1925c52c187522fd07
+machine_hash: 5e365e988ddf1926eccc56b2400b48445bd29f6bc06f18c11391e6093aff8f20
 product: gemini-cli
 product_name: Gemini CLI
 record:
@@ -56,10 +56,10 @@ record:
   title: 6 Model Support changes in v0.6.0
   type: change
 related_changes:
-- '[[Changes/Codex CLI/2025-09-23-2-model-support-changes-in-rust-v0-40-0|2 Model
-  Support changes in rust-v0.40.0]]'
 - '[[Changes/Windsurf/2025-09-23-gpt-5-codex-is-now-in-windsurf|GPT-5-Codex is now
   in Windsurf!]]'
+- '[[Changes/Descript/2025-09-24-video-regenerate-beta-improvements|Video regenerate
+  (beta) improvements]]'
 - '[[Changes/Descript/2025-09-24-new-media-generation-model-selection-in-settings|New
   media generation model selection in Settings]]'
 source_release: '[[Releases/Gemini CLI/gemini-cli-2025-09-24-v0-6-0-github-249519586-83671b5c|gemini-cli-2025-09-24-v0-6-0-github-249519586-83671b5c]]'
@@ -73,6 +73,8 @@ type: change
 # 6 Model Support changes in v0.6.0
 
 **Gemini CLI** · 2025-09-24 · [[Themes/model-support|Model Support]] · Digest · [Official source](https://github.com/google-gemini/gemini-cli/releases/tag/v0.6.0) · from [[Releases/Gemini CLI/gemini-cli-2025-09-24-v0-6-0-github-249519586-83671b5c|Release v0.6.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -116,7 +118,7 @@ Source: https://github.com/google-gemini/gemini-cli/releases/tag/v0.6.0
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

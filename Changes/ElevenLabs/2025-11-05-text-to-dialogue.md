@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 97e620dcbee59fb3aae99d79d39905767382c7ab44c32fe639e9ed7858bff0d0
+machine_hash: 7f4ec6962f1eeaa6c2cc3c502f10ef145dba6e3c7fec3c5508bcd2fcca471a25
 product: elevenlabs
 product_name: ElevenLabs
 record:
@@ -60,6 +60,8 @@ type: change
 # Text to Dialogue
 
 **ElevenLabs** · 2025-11-05 · [[Themes/voice|Voice and Audio]] · Launch · [Official source](https://elevenlabs.io/docs/changelog/2025/11/5) · from [[Releases/ElevenLabs/elevenlabs-2025-11-05-2025-11-05-d6fd95df|ElevenLabs updates — 2025-11-05]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -78,12 +80,11 @@ type: change
 - [[Changes/ElevenLabs/2025-11-05-agents|Agents]] · Agent Mode
 - [[Changes/ElevenLabs/2025-11-05-python-sdk|Python SDK]] · Apps and Integrations
 - [[Changes/ElevenLabs/2025-11-05-billing|Billing]] · Pricing Model
-- [[Changes/ElevenLabs/2025-11-05-android-sdk|Android SDK]] · Mobile and Desktop
+- [[Changes/ElevenLabs/2025-11-05-android-sdk|Android SDK]] · Apps and Integrations
 - [[Changes/ElevenLabs/2025-11-05-tokens|Tokens]] · Context Window
-- [[Changes/ElevenLabs/2025-11-05-ios-sdk|iOS SDK]] · Mobile and Desktop
+- [[Changes/ElevenLabs/2025-11-05-ios-sdk|iOS SDK]] · Agent Mode
 - [[Changes/ElevenLabs/2025-11-05-mcp-servers|MCP Servers]] · Apps and Integrations
 - [[Changes/ElevenLabs/2025-11-05-text-to-dialogue-7d0842|Text to Dialogue]] · Voice and Audio
-- [[Changes/ElevenLabs/2025-11-05-sdk-releases|SDK Releases]] · Apps and Integrations
 - [[Changes/ElevenLabs/2025-11-05-agents-platform-acf28a|Agents Platform]] · Agent Mode
 - [[Changes/ElevenLabs/2025-11-05-agents-packages|Agents Packages]] · Agent Mode
 - [[Changes/ElevenLabs/2025-11-05-javascript-sdk|JavaScript SDK]] · Apps and Integrations
@@ -101,7 +102,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

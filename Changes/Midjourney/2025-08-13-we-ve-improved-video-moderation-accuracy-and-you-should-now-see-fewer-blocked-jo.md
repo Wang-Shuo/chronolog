@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 1e909e94f8a3bb76cb9e052140085de38a50100ed47f7f4b243e823cc5d23fd1
+machine_hash: 0c0f49a3fd5dd2bd46d1b0fa94b06a7c8e51bdc6942da83bc6fd03b72869724a
 product: midjourney
 product_name: Midjourney
 record:
@@ -64,6 +64,8 @@ type: change
 # Midjourney improves video moderation accuracy and you should now see fewer blocked jobs
 
 **Midjourney** · 2025-08-13 · [[Themes/multimodal|Multimodal Input]] · Launch · [Official source](https://updates.midjourney.com/new-video-options-and-a-home-for-moodboards/) · from [[Releases/Midjourney/midjourney-2025-08-13-https-updates-midjourney-com-new-video-options-and-a-home-for-mo-6507ae11|New video options and a home for moodboards]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -93,7 +95,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

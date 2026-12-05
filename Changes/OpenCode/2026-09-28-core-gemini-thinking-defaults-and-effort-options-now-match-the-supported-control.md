@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 72fb039c17687d990c4cf4ff928dedae2e96e1796e891d78e13048662feb4353
+machine_hash: 6b00ae5a51a8bf5260289a1974fda26ad8420014acf3cd86267c45b06089ac58
 product: opencode
 product_name: OpenCode
 record:
@@ -63,6 +63,8 @@ type: change
 # Core Gemini thinking defaults and effort options now match the supported controls…
 
 **OpenCode** · 2026-09-28 · [[Themes/model-support|Model Support]] · [Official source](https://opencode.ai/changelog/v1.18.33) · from [[Releases/OpenCode/opencode-2026-09-28-v1-18-33-4205a70a|v1.18.33]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -89,7 +91,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

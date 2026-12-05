@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: f0108c070a95c9d8e23482d014ccb7bca274067b41fccb22f8d2f1da14b675bc
+machine_hash: 163c5428171c5afe22ee2ab35cbd2d5b3ff5336219d44e33a3d555b9d2cb895c
 product: opencode
 product_name: OpenCode
 record:
@@ -68,6 +68,8 @@ type: change
 # Terminal Added pinned sessions with quick-switch slots in the session picker
 
 **OpenCode** · 2026-05-16 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://opencode.ai/changelog/v1.15.1) · from [[Releases/OpenCode/opencode-2026-05-16-v1-15-1-dcb15ee9|v1.15.1]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -93,7 +95,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

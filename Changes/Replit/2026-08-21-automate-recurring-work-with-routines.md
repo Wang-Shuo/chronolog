@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: f83ad6bf2897ba3261ae9fa1ce53e85b1df939f6af91a8c5b27967049a37ddce
+machine_hash: b72e10dad5984a6390a9a8f3e4888dac691774636911759577a54ff3b04e0123
 product: replit
 product_name: Replit
 record:
@@ -64,6 +64,8 @@ type: change
 # Automate recurring work with Routines
 
 **Replit** · 2026-08-21 · [[Themes/automation-scheduling|Automation and Scheduling]] · Launch · [Official source](https://docs.replit.com/updates/2026/08/21/changelog) · from [[Releases/Replit/replit-2026-08-21-2026-08-21-07917b7e|Replit updates — 2026-08-21]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -77,7 +79,6 @@ type: change
 <!-- chronolog:begin region="context" -->
 ## Also in this release
 
-- [[Changes/Replit/2026-08-21-agent|Agent]] · Agent Mode
 - [[Changes/Replit/2026-08-21-run-black-box-pen-tests|Run black-box pen tests]] · Safety and Privacy
 - [[Changes/Replit/2026-08-21-teams-and-enterprise|Teams and Enterprise]] · Enterprise and Administration
 - [[Changes/Replit/2026-08-21-work-in-free-mode|Work in Free Mode]] · Pricing Model
@@ -96,7 +97,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-change-gain-with-volume-automation|Change gain, with volume automation]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-change-gain-with-volume-automation|Change gain, with volume automation]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

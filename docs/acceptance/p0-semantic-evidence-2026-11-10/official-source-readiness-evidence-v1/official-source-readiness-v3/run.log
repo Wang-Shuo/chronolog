@@ -1,0 +1,82 @@
+{
+  "complete": true,
+  "reports": [
+    {
+      "product": "deepseek-api",
+      "official_url": "https://api-docs.deepseek.com/updates/",
+      "http_status": 200,
+      "response_sha256": "87061f0b988b0c03ed46107bcd8d36228049f83359257b34ce58af821466e6e7",
+      "same_response_reparsed": true,
+      "archived_release_count": 22,
+      "fetched_release_count": 22,
+      "archived_latest_date": "2026-10-17",
+      "fetched_latest_date": "2026-10-17",
+      "newly_present_release_count": 0,
+      "new_ordinary_candidate_count": 0,
+      "new_release_date_range": null,
+      "absent_archived_release_count": 0,
+      "changed_existing_metadata_count": 0,
+      "historical_body_comparison": "not available; baseline merged releases do not include body"
+    },
+    {
+      "product": "granola",
+      "official_url": "https://www.granola.ai/updates",
+      "http_status": 200,
+      "response_sha256": "47d39f6f3f0451b7a7737549a83e577b1a0c47fc8ade5c4f20c8636ee7c6784b",
+      "same_response_reparsed": true,
+      "archived_release_count": 25,
+      "fetched_release_count": 25,
+      "archived_latest_date": "2026-09-02",
+      "fetched_latest_date": "2026-09-02",
+      "newly_present_release_count": 0,
+      "new_ordinary_candidate_count": 0,
+      "new_release_date_range": null,
+      "absent_archived_release_count": 0,
+      "changed_existing_metadata_count": 0,
+      "historical_body_comparison": "not available; baseline merged releases do not include body"
+    }
+  ],
+  "new_ordinary_candidates": 0,
+  "current_eligible_count": 13106,
+  "proposed_eligible_count": 13106,
+  "original_deficient_strata": [
+    {
+      "product": "deepseek-api",
+      "period": "later",
+      "original_count": 10,
+      "eligible_count": 1,
+      "required_count": 2,
+      "quota_possible": false
+    },
+    {
+      "product": "granola",
+      "period": "later",
+      "original_count": 9,
+      "eligible_count": 1,
+      "required_count": 2,
+      "quota_possible": false
+    }
+  ],
+  "hypothetical_deficient_strata": [
+    {
+      "product": "deepseek-api",
+      "period": "later",
+      "original_count": 10,
+      "eligible_count": 1,
+      "required_count": 2,
+      "quota_possible": false
+    },
+    {
+      "product": "granola",
+      "period": "later",
+      "original_count": 9,
+      "eligible_count": 1,
+      "required_count": 2,
+      "quota_possible": false
+    }
+  ],
+  "hypothetical180_count_feasible": false,
+  "original_evaluation_protocol_changed": false,
+  "production_updated": false,
+  "new_independent_sample_selected": false
+}

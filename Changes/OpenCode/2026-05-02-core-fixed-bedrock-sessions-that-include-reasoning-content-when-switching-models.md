@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: af7de3fcb2e43fa75b4fb1d1b30bba64f1080e466fd02968731e4211cf663ea6
+machine_hash: cc3fec1ec5944ac655becd6c5bb3d1435932ccf09cf3ef5da58fd2fef27c385b
 product: opencode
 product_name: OpenCode
 record:
@@ -60,6 +60,8 @@ type: change
 # Core Fixed Bedrock sessions that include reasoning content when switching models
 
 **OpenCode** · 2026-05-02 · [[Themes/model-support|Model Support]] · [Official source](https://opencode.ai/changelog/v1.14.33) · from [[Releases/OpenCode/opencode-2026-05-02-v1-14-33-e41abc39|v1.14.33 + 1]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,7 +88,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

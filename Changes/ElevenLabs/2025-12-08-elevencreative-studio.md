@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: f5aec25ffce8d4e53d65af334ba5104b5df65d19de1f57ad6ce912fa860ff679
+machine_hash: 78e48c68abf2be53976db19cc79a37a4634fcb1cca202e890dcf3869a7ecacd2
 product: elevenlabs
 product_name: ElevenLabs
 record:
@@ -56,6 +56,8 @@ type: change
 # ElevenCreative Studio
 
 **ElevenLabs** · 2025-12-08 · [[Themes/voice|Voice and Audio]] · Launch · [Official source](https://elevenlabs.io/docs/changelog/2025/12/8) · from [[Releases/ElevenLabs/elevenlabs-2025-12-08-2025-12-08-7be8ac95|ElevenLabs updates — 2025-12-08]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -76,9 +78,8 @@ type: change
 - [[Changes/ElevenLabs/2025-12-08-billing-9b631f|Billing]] · Pricing Model
 - [[Changes/ElevenLabs/2025-12-08-webhook-tools|Webhook Tools]] · Account and Access
 - [[Changes/ElevenLabs/2025-12-08-new-endpoints|New Endpoints]] · Agent Mode
-- [[Changes/ElevenLabs/2025-12-08-ios-sdk|iOS SDK]] · Mobile and Desktop
+- [[Changes/ElevenLabs/2025-12-08-ios-sdk|iOS SDK]] · Agent Mode
 - [[Changes/ElevenLabs/2025-12-08-agents-platform-d0503f|Agents Platform]] · Agent Mode
-- [[Changes/ElevenLabs/2025-12-08-sdk-releases|SDK Releases]] · Apps and Integrations
 - [[Changes/ElevenLabs/2025-12-08-javascript-sdk|JavaScript SDK]] · Apps and Integrations
 - [[Changes/ElevenLabs/2025-12-08-python-sdk|Python SDK]] · Apps and Integrations
 - [[Changes/ElevenLabs/2025-12-08-lists-and-sorting|Lists and Sorting]] · Agent Mode
@@ -94,7 +95,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

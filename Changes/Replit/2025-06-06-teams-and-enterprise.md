@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 2c9e8c8cb851938de4b0993a2c96aeb7c004d3bd8748b493ce74b8fa121f3a6b
+machine_hash: 7992625ae567e10bf1f8b7f76d1b6b10243a46976b5cc66c25af452b950d53be
 product: replit
 product_name: Replit
 record:
@@ -49,10 +49,11 @@ record:
   title: Teams and Enterprise
   type: change
 related_changes:
-- '[[Changes/Replit/2025-05-30-teams-and-enterprise|Teams and Enterprise]]'
 - '[[Changes/Replit/2025-05-30-scim-provisioning-streamlined|SCIM provisioning streamlined]]'
 - '[[Changes/Cursor/2025-06-04-enterprise-users-can-only-access-stable-release-no-pre-release|Enterprise
   users can only access stable release (no pre-release)]]'
+- '[[Changes/Synthesia/2025-06-04-today-we-re-excited-to-roll-out-three-enterprise-grade-upgrades-that-help-you-wo|Enterprise
+  Update: Avatar Sharing, Bulk Actions & JIT Provisioning]]'
 source_release: '[[Releases/Replit/replit-2025-06-06-2025-06-06-4525a97e|replit-2025-06-06-2025-06-06-4525a97e]]'
 source_type: replit_changelog
 theme: enterprise-admin
@@ -64,6 +65,8 @@ type: change
 # Teams and Enterprise
 
 **Replit** · 2025-06-06 · [[Themes/enterprise-admin|Enterprise and Administration]] · Launch · [Official source](https://docs.replit.com/updates/2025/06/06/changelog) · from [[Releases/Replit/replit-2025-06-06-2025-06-06-4525a97e|Replit updates — 2025-06-06]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -84,14 +87,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Enterprise and Administration
 
-- Earlier: 2025-06-04 · Cursor · [[Changes/Cursor/2025-06-04-enterprise-users-can-only-access-stable-release-no-pre-release|Enterprise users can only access stable release (no pre-release)]]
+- Earlier: 2025-06-04 · Synthesia · [[Changes/Synthesia/2025-06-04-today-we-re-excited-to-roll-out-three-enterprise-grade-upgrades-that-help-you-wo|Enterprise Update: Avatar Sharing, Bulk Actions & JIT Provisioning]]
 - Later: 2025-06-10 · Open WebUI · [[Changes/Open WebUI/2025-06-10-looking-for-an-enterprise-plan-https-docs-openwebui-com-enterprise-speak-with-ou| Looking for an Enterprise Plan((source link)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
+- Earliest classified record in the tracked set (unreviewed): 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

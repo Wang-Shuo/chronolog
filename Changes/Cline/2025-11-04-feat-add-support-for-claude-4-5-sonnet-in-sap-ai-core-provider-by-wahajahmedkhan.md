@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 529cfee223e0d1215dec6ad7b4342f0e1ceae1e3be468d60bcda1eb648676e69
+machine_hash: 863f7d57540522aa077bf2d4643a1bab87f9d5c375e5932edc8c74c6a9a38a3c
 product: cline
 product_name: Cline
 record:
@@ -63,6 +63,8 @@ type: change
 # feat: Add support for Claude 4.5 Sonnet in SAP AI Core provider
 
 **Cline** · 2025-11-04 · [[Themes/model-support|Model Support]] · [Official source](https://github.com/cline/cline/releases/tag/v3.35.1) · from [[Releases/Cline/cline-2025-11-04-v3-35-1-github-259444613-fa15e807|v3.35.1]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -89,7 +91,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

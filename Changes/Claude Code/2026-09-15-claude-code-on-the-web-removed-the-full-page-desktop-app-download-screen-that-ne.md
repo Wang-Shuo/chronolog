@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: b950a11ec748a3fe99fda7c89f2687d28f37c86ea2ee504d88441835a49ffc32
+machine_hash: 2a8f7e9581e99746d175fa1b8519a7262da35c92c0e2dc4e9ab1864ba8606208
 product: claude-code
 product_name: Claude Code
 record:
@@ -47,9 +47,10 @@ record:
     that new…'
   type: change
 related_changes:
+- '[[Changes/Qoder/2026-09-12-file-openin-choose-whether-to-open-each-file-type-in-the-desktop-app-or-its-asso|File
+  openin: Choose whether to open each file type in the desktop app…]]'
 - '[[Changes/Claude Code/2026-09-14-improved-mobile-to-show-a-single-qr-code-for-claude-ai-mobile-which-opens-the-ri|Improved
   /mobile to show a single QR code for claude.ai/mobile, which opens…]]'
-- '[[Changes/ElevenLabs/2026-09-14-ios-sdk|iOS SDK]]'
 - '[[Changes/Raycast/2026-09-14-ui-updated-all-user-interfaces-to-support-macos-golden-gate|UI
   : Updated all user interfaces to support macOS Golden Gate]]'
 source_release: '[[Releases/Claude Code/claude-code-2026-09-15-v2-1-273-github-389362239-6ea37826|claude-code-2026-09-15-v2-1-273-github-389362239-6ea37826]]'
@@ -64,6 +65,8 @@ type: change
 # [Claude Code on the web] Removed the full-page desktop-app download screen that new…
 
 **Claude Code** · 2026-09-15 · [[Themes/mobile-desktop|Mobile and Desktop]] · [Official source](https://github.com/anthropics/claude-code/releases/tag/v2.1.273) · from [[Releases/Claude Code/claude-code-2026-09-15-v2-1-273-github-389362239-6ea37826|v2.1.273]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -99,7 +102,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

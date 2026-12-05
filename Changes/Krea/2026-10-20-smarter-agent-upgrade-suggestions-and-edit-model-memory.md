@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: launch
-machine_hash: 2015318cdf9be252d9de9b90b9ba1e260e55ac86f46865a7c1d5327715e979dc
+machine_hash: d3f6922fdb238c8eab9728c88e081fe175e7bb63edc03c63682de822bbf6f9ec
 product: krea
 product_name: Krea
 record:
@@ -66,8 +66,8 @@ record:
   title: Smarter Agent upgrade suggestions and Edit model memory
   type: change
 related_changes:
-- '[[Changes/Raycast/2026-10-16-lighter-at-startup-raycast-uses-about-20-less-memory-at-launch-and-starts-faster-bbc58a|Lighter
-  at startup : Raycast uses about 20% less memory at launch and starts faster]]'
+- '[[Changes/OpenClaw/2026-10-16-schedule-inspection-during-recovery-updates-and-doctor-can-continue-when-optiona|Schedule
+  inspection during recovery]]'
 - '[[Changes/OpenClaw/2026-10-18-memory-search-recognizes-more-accented-and-korean-spellings-and-keeps-keyword-se|Memory
   search recognizes more accented and Korean spellings and keeps keyword search…]]'
 - '[[Changes/Devin/2026-10-19-turn-off-nightly-memory-dreaming|Turn Off Nightly Memory
@@ -83,6 +83,8 @@ type: change
 # Smarter Agent upgrade suggestions and Edit model memory
 
 **Krea** · 2026-10-20 · [[Themes/memory|Memory and Personalization]] · Launch · [Official source](https://www.krea.ai/docs/changelog) · from [[Releases/Krea/krea-2026-10-20-2026-10-20-flux-3-max-video-agent-api-agent-in-blender-krea-cli-cf6b657c|FLUX 3 Max video, Agent API, Agent in Blender, Krea CLI sign-in, Krea 3 Ultra in the API, Krea 3 out of beta, and billing and reliability fixes]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -125,7 +127,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-20 · ChatGPT · [[Changes/ChatGPT/2023-07-20-we-re-starting-to-roll-out-custom-instructions-giving-you-more-control-over-chat-37833c|Custom instructions are rolling out in beta]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-20 · ChatGPT · [[Changes/ChatGPT/2023-07-20-we-re-starting-to-roll-out-custom-instructions-giving-you-more-control-over-chat-37833c|Custom instructions are rolling out in beta]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

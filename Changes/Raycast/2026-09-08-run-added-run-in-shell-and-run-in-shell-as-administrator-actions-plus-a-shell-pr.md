@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 6140b8ddd18b8476dff27cb7bf27b281f509ce038e87a949d18d860a6ae592ca
+machine_hash: 2ee7a65286a85361af392436e542f813626ab1b7057a31defb79808adb616ea2
 product: raycast
 product_name: Raycast
 record:
@@ -73,6 +73,8 @@ type: change
 # Run : Added Run in Shell and Run in Shell as Administrator actions, plus a Shell…
 
 **Raycast** · 2026-09-08 · [[Themes/enterprise-admin|Enterprise and Administration]] · [Official source](https://www.raycast.com/changelog/windows/2-2) · from [[Releases/Raycast/raycast-2026-09-08-windows-2-2-d49d222b|Raycast windows 2.2]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -88,7 +90,7 @@ type: change
 - [[Changes/Raycast/2026-09-08-run-searching-run-commands-now-matches-the-command-text-itself-not-just-its-name|Run : Searching Run Commands now matches the command text itself, not just its name…]] · Developer Workflow
 - [[Changes/Raycast/2026-09-08-window-management-apps-launched-by-a-custom-layout-can-now-be-given-command-line|Window Management : Apps launched by a custom layout can now be given command-line…]] · Apps and Integrations
 - [[Changes/Raycast/2026-09-08-bring-your-own-model-brings-three-familiar-ways-to-use-your-preferred-ai-models-ad9a1b|Bring Your Own Model brings three familiar ways to use your preferred AI models back…]] · Model Support
-- [[Changes/Raycast/2026-09-08-root-search-apps-can-now-be-found-by-their-executable-name-or-execution-alias-e|Root Search : Apps can now be found by their executable name or execution alias…]] · Collaboration
+- [[Changes/Raycast/2026-09-08-root-search-apps-can-now-be-found-by-their-executable-name-or-execution-alias-e|Root Search : Apps can now be found by their executable name or execution alias…]] · Interface Experience
 - [[Changes/Raycast/2026-09-08-window-management-added-create-layout-from-current-windows-command-allowing-for-e8862a|Window Management : Added Create Layout From Current Windows command allowing…]] · Editor Experience
 - [[Changes/Raycast/2026-09-08-9-other-changes-in-raycast-windows-2-2|9 other changes in Raycast windows 2.2]] · Other changes
 <!-- chronolog:end -->
@@ -103,7 +105,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
+- Earliest classified record in the tracked set (unreviewed): 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

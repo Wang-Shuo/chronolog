@@ -8,7 +8,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 981fda1d336b1751ee577c9bb7e0f89687430ae97af02deeaf850459246824a6
+machine_hash: a5469329019ee8bd806d1a01386157012c2f9c15756ee6ad66b22bc4ff21c878
 product: raycast
 product_name: Raycast
 record:
@@ -76,7 +76,7 @@ Source: https://www.raycast.com/changelog/macos-v1/1-66-0
 ## Also in this release
 
 - [[Changes/Raycast/2024-01-24-application-uninstaller-uninstalling-big-applications-is-now-much-faster-and-you|Application Uninstaller: Uninstalling big applications is now much faster and you…]] · Reliability and Performance
-- [[Changes/Raycast/2024-01-24-another-new-action-this-time-to-disable-commands-from-the-root-search-search-for|Another new action, this time to disable commands from the root search]] · Developer Workflow
+- [[Changes/Raycast/2024-01-24-another-new-action-this-time-to-disable-commands-from-the-root-search-search-for|Another new action, this time to disable commands from the root search]] · Interface Experience
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->

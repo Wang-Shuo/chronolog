@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: change
-machine_hash: 74d701814faaae1b627991bf0c167437fdb8e2c899f3719663c6c8d80249819a
+machine_hash: be9181ead4ae29ae0d688cfdf53fbec6ee33da0c3b3a88c6f517495a6ed651f2
 product: openhands
 product_name: OpenHands
 record:
@@ -52,8 +52,8 @@ record:
   title: 'feat: add persistent agent memory toggle'
   type: change
 related_changes:
-- '[[Changes/Open WebUI/2026-07-27-7-memory-and-personalization-changes-in-v0-11-0|7
-  Memory and Personalization changes in v0.11.0]]'
+- '[[Changes/Midjourney/2026-07-24-we-are-launching-our-v8-2-image-model-today-this-update-focuses-on-aesthetics-an|Midjourney
+  launches our V8.2 image model today]]'
 - '[[Changes/Dify/2026-07-28-test-use-sqlite-sessions-in-core-memory-by-asukaminato0721-in-https-github-com-l|test:
   use SQLite sessions in core memory]]'
 - '[[Changes/Codex CLI/2026-07-29-35530-track-model-and-personality-in-world-state-copyberry|♯35530
@@ -69,6 +69,8 @@ type: change
 # feat: add persistent agent memory toggle
 
 **OpenHands** · 2026-07-29 · [[Themes/memory|Memory and Personalization]] · [Official source](https://github.com/OpenHands/OpenHands/releases/tag/v1.7.0) · from [[Releases/OpenHands/openhands-2026-07-29-v1-7-0-github-362088149-8fdb1e1c|v1.7.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -98,7 +100,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-20 · ChatGPT · [[Changes/ChatGPT/2023-07-20-we-re-starting-to-roll-out-custom-instructions-giving-you-more-control-over-chat-37833c|Custom instructions are rolling out in beta]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-20 · ChatGPT · [[Changes/ChatGPT/2023-07-20-we-re-starting-to-roll-out-custom-instructions-giving-you-more-control-over-chat-37833c|Custom instructions are rolling out in beta]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

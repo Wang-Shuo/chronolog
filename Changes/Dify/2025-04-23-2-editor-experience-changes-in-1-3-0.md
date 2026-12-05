@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: b3a0c0085d97c1ad954fc52fcaf2a8c5bf1de56b5a11b5ab197c75f5cfdad231
+machine_hash: 08385f13c60067dfade31a6d334d843048bcb30129c46d7d98f6f80cbf646d7f
 product: dify
 product_name: Dify
 record:
@@ -42,11 +42,10 @@ record:
   title: 2 Editor Experience changes in 1.3.0
   type: change
 related_changes:
-- '[[Changes/Devin/2025-04-17-devin-knows-your-codebase-and-will-comment-on-each-ticket-in-minutes-with-a-summ|Devin
-  knows your codebase and will comment on each ticket in minutes with a summary…]]'
 - '[[Changes/Replit/2025-04-18-dev-preview-url-education|Dev preview URL education]]'
 - '[[Changes/Cline/2025-04-19-add-ability-to-edit-past-messages-with-options-to-restore-your-workspace-back-to|Add
   ability to edit past messages, with options to restore your workspace back…]]'
+- '[[Changes/Descript/2025-04-22-agent-underlord|Agent Underlord]]'
 source_release: '[[Releases/Dify/dify-2025-04-23-1-3-0-github-214141766-8d4f18a3|dify-2025-04-23-1-3-0-github-214141766-8d4f18a3]]'
 source_type: github_releases
 theme: editor-experience
@@ -58,6 +57,8 @@ type: change
 # 2 Editor Experience changes in 1.3.0
 
 **Dify** · 2025-04-23 · [[Themes/editor-experience|Editor Experience]] · Digest · [Official source](https://github.com/langgenius/dify/releases/tag/1.3.0) · from [[Releases/Dify/dify-2025-04-23-1-3-0-github-214141766-8d4f18a3|v1.3.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -89,14 +90,14 @@ Source: https://github.com/langgenius/dify/releases/tag/1.3.0
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Editor Experience
 
-- Earlier: 2025-04-19 · Cline · [[Changes/Cline/2025-04-19-add-ability-to-edit-past-messages-with-options-to-restore-your-workspace-back-to|Add ability to edit past messages, with options to restore your workspace back…]]
+- Earlier: 2025-04-22 · Descript · [[Changes/Descript/2025-04-22-agent-underlord|Agent Underlord]]
 - Later: 2025-04-23 · Midjourney · [[Changes/Midjourney/2025-04-23-lots-of-editor-improvements|Lots of editor improvements]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

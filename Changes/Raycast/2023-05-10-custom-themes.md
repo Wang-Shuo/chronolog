@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 957ec113bb397ee849c2ba899d14122d54f42872ba320abb1ce2e178f01afc26
+machine_hash: 8df29896ef8f55042fb2cb559a9308d2cb310650b9a27799d1ee0ec7476a2eb3
 product: raycast
 product_name: Raycast
 record:
@@ -64,6 +64,8 @@ type: change
 # Custom Themes
 
 **Raycast** · 2023-05-10 · [[Themes/collaboration|Collaboration]] · Launch · [Official source](https://www.raycast.com/changelog/macos-v1/1-51-0) · from [[Releases/Raycast/raycast-2023-05-10-macos-v1-1-51-0-e2202db7|Raycast macos-v1 1.51.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -90,7 +92,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
+- Earliest classified record in the tracked set (unreviewed): 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

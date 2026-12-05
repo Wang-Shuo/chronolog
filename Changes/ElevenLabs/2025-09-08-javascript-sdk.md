@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: adc613fae296bd4d6e74939a16bdd9d190aa7f5136ab7e6ad2a0a2d73dc9966d
+machine_hash: b8d57cfd7e4e41a8491fac00cfcf2b62a1f4c206859aea0ddfa6b20105601932
 product: elevenlabs
 product_name: ElevenLabs
 record:
@@ -43,8 +43,8 @@ record:
   title: JavaScript SDK
   type: change
 related_changes:
-- '[[Changes/Open WebUI/2025-08-21-2-voice-and-audio-changes-in-v0-6-23|2 Voice and
-  Audio changes in v0.6.23]]'
+- '[[Changes/Descript/2025-08-29-new-in-ai-speakers-eleven-labs-v3|New in AI Speakers—Eleven
+  Labs V3]]'
 - '[[Changes/ElevenLabs/2025-09-01-convai-packages|ConvAI packages]]'
 - '[[Changes/ElevenLabs/2025-09-01-dubbing|Dubbing]]'
 source_release: '[[Releases/ElevenLabs/elevenlabs-2025-09-08-2025-09-08-1e56b219|elevenlabs-2025-09-08-2025-09-08-1e56b219]]'
@@ -58,6 +58,8 @@ type: change
 # JavaScript SDK
 
 **ElevenLabs** · 2025-09-08 · [[Themes/voice|Voice and Audio]] · Launch · [Official source](https://elevenlabs.io/docs/changelog/2025/9/8) · from [[Releases/ElevenLabs/elevenlabs-2025-09-08-2025-09-08-1e56b219|ElevenLabs updates — 2025-09-08]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -75,7 +77,6 @@ type: change
 - [[Changes/ElevenLabs/2025-09-08-backward-compatible-changes|Backward Compatible Changes]] · Collaboration
 - [[Changes/ElevenLabs/2025-09-08-new-endpoints|New Endpoints]] · Voice and Audio
 - [[Changes/ElevenLabs/2025-09-08-agents-platform|Agents Platform]] · Agent Mode
-- [[Changes/ElevenLabs/2025-09-08-sdk-releases|SDK Releases]] · Apps and Integrations
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
@@ -88,7 +89,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

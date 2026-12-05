@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: afdb3768485c9cab7eae65e50dfca92c0153dca66ff4b8cdfc620061aa311f67
+machine_hash: 84576733f3a5d71bbf6ef976e46a3fe0acc5258769b617e53288d3a8f0b85b65
 product: cursor
 product_name: Cursor
 record:
@@ -46,10 +46,9 @@ record:
   title: Linux sandboxing for agents
   type: change
 related_changes:
-- '[[Changes/Claude/2025-12-18-skills-for-organizations-partners-and-the-ecosystem|Skills
-  for organizations, partners, and the ecosystem]]'
-- '[[Changes/Codex CLI/2025-12-18-3-agent-mode-changes-in-rust-v0-74-0|3 Agent Mode
-  changes in rust-v0.74.0]]'
+- '[[Changes/OpenHands/2025-12-16-new-openhands-1-0-0-using-the-new-software-agent-sdk-https-github-com-openhands|New
+  OpenHands 1.0.0 using the new…]]'
+- '[[Changes/Windsurf/2025-12-16-agents-tool-execution|Agents & Tool Execution]]'
 - '[[Changes/Cursor/2025-12-18-shared-agent-transcripts-164030|Shared agent transcripts]]'
 source_release: '[[Releases/Cursor/cursor-2025-12-18-enterprise-insights-billing-groups-service-accounts-and-improved-23eccccb|cursor-2025-12-18-enterprise-insights-billing-groups-service-accounts-and-improved-23eccccb]]'
 source_type: cursor_changelog
@@ -62,6 +61,8 @@ type: change
 # Linux sandboxing for agents
 
 **Cursor** · 2025-12-18 · [[Themes/agent-mode|Agent Mode]] · Launch · [Official source](https://cursor.com/changelog/enterprise-dec-2025) · from [[Releases/Cursor/cursor-2025-12-18-enterprise-insights-billing-groups-service-accounts-and-improved-23eccccb|Enterprise Insights, Billing Groups, Service Accounts, and Improved Security Controls]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -85,14 +86,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Agent Mode
 
-- Earlier: 2025-12-18 · Codex CLI · [[Changes/Codex CLI/2025-12-18-3-agent-mode-changes-in-rust-v0-74-0|3 Agent Mode changes in rust-v0.74.0]]
+- Earlier: 2025-12-16 · Windsurf · [[Changes/Windsurf/2025-12-16-agents-tool-execution|Agents & Tool Execution]]
 - Later: 2025-12-19 · Devin · [[Changes/Devin/2025-12-19-new-agent-upgrade|New Agent Upgrade]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

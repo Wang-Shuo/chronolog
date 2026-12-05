@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: pricing
-machine_hash: c2860f40336bdfbdd405393e354c657f8a8d4cb4db3af6440bf9f9034bb8d1c6
+machine_hash: 4816aca954f4328c422ce5ce1dece65f8674b132ce80d9005930ce1f01b4ea11
 product: suno
 product_name: Suno
 record:
@@ -42,6 +42,12 @@ record:
   theme: pricing-model
   theme_matches: []
   theme_resolution: manual-semantic-rule-v1
+  theme_review:
+    rationale: The archived excerpt supports this product/theme scope.
+    reviewed_on: '2026-11-10'
+    reviewer: Codex · archived-evidence semantic review
+    source_sha256: 4fcc7cc8cf34e16efe66024bc40adbbfe406b3f1b4a221965171666b7851cb7a
+    theme: pricing-model
   title: Pro / Premier creators now get 50 credits per day
   type: change
 related_changes:
@@ -61,6 +67,8 @@ type: change
 # Pro / Premier creators now get 50 credits per day
 
 **Suno** · 2024-08-12 · [[Themes/pricing-model|Pricing Model]] · Pricing · [Official source](https://suno.com/release-notes/pro-premier-creators-now-get-50-credits-per-day) · from [[Releases/Suno/suno-2024-08-12-e-pro-premier-creators-now-get-50-credits-per-day-443fdd6c|Pro / Premier creators now get 50 credits per day]]
+
+Theme classification reviewed: 2026-11-10 · Codex · archived-evidence semantic review. This is not a capability launch-date review.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -83,7 +91,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

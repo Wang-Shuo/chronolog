@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 0bf2ed077058fa53ba4b1a4a8a510370a8f1c301d4b18019dfbc41347e574ead
+machine_hash: 46fe6e421d8bfa6f51efb7c12532d7f512056544525041003e979f16a5882cc0
 product: ollama
 product_name: Ollama
 record:
@@ -44,12 +44,12 @@ record:
   title: 3 Mobile and Desktop changes in v0.23.0
   type: change
 related_changes:
+- '[[Changes/OpenCode/2026-04-28-desktop-per-workspace-icon-overrides-now-stay-applied-for-subdirectories-in-the|Desktop
+  Per-workspace icon overrides now stay applied for subdirectories in the same repo]]'
+- '[[Changes/Cursor/2026-04-29-the-agents-that-run-in-the-cursor-desktop-app-cli-and-web-app-are-now-accessible|The
+  agents that run in the Cursor desktop app, CLI, and web app are now accessible…]]'
 - '[[Changes/Codex CLI/2026-04-30-3-mobile-and-desktop-changes-in-rust-v0-128-0|3
   Mobile and Desktop changes in rust-v0.128.0]]'
-- '[[Changes/Wispr Flow/2026-05-01-scratchpad-a-notepad-that-lives-on-top-of-everything-beta-desktop|Scratchpad:
-  A notepad that lives on top of everything (Beta) (Desktop)]]'
-- '[[Changes/Wispr Flow/2026-05-01-transforms-rewrite-any-text-with-ai-beta-desktop|Transforms:
-  Rewrite any text with AI (Beta) (Desktop)]]'
 source_release: '[[Releases/Ollama/ollama-2026-05-03-v0-23-0-github-316795929-a73ed73c|ollama-2026-05-03-v0-23-0-github-316795929-a73ed73c]]'
 source_type: github_releases
 theme: mobile-desktop
@@ -61,6 +61,8 @@ type: change
 # 3 Mobile and Desktop changes in v0.23.0
 
 **Ollama** · 2026-05-03 · [[Themes/mobile-desktop|Mobile and Desktop]] · Digest · [Official source](https://github.com/ollama/ollama/releases/tag/v0.23.0) · from [[Releases/Ollama/ollama-2026-05-03-v0-23-0-github-316795929-a73ed73c|v0.23.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,14 +89,14 @@ Source: https://github.com/ollama/ollama/releases/tag/v0.23.0
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Mobile and Desktop
 
-- Earlier: 2026-05-01 · Wispr Flow · [[Changes/Wispr Flow/2026-05-01-transforms-rewrite-any-text-with-ai-beta-desktop|Transforms: Rewrite any text with AI (Beta) (Desktop)]]
-- Later: 2026-05-04 · ElevenLabs · [[Changes/ElevenLabs/2026-05-04-android-sdk|Android SDK]]
+- Earlier: 2026-04-30 · Codex CLI · [[Changes/Codex CLI/2026-04-30-3-mobile-and-desktop-changes-in-rust-v0-128-0|3 Mobile and Desktop changes in rust-v0.128.0]]
+- Later: 2026-05-04 · OpenCode · [[Changes/OpenCode/2026-05-04-2-mobile-and-desktop-changes-in-v1-14-34|2 Mobile and Desktop changes in v1.14.34]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

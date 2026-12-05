@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 392407765d8bee057c8d0912e0e1393eabccfdcc94861990a26ec275a7618bc7
+machine_hash: 50df51f38543fa72b3e02e1d2472cad61c145ce96fe9caf4411dc1d6ffe158ad
 product: notion
 product_name: Notion
 record:
@@ -83,6 +83,8 @@ type: change
 # Better comments
 
 **Notion** · 2021-09-21 · [[Themes/collaboration|Collaboration]] · [Official source](https://www.notion.com/releases/2021-09-21) · from [[Releases/Notion/notion-2021-09-21-https-www-notion-com-releases-2021-09-21-529023d6|Notion 2.12, now with better comments 💬]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -103,7 +105,7 @@ type: change
 - [[Changes/Notion/2021-09-21-api-integrations|API integrations]] · Apps and Integrations
 - [[Changes/Notion/2021-09-21-pages-with-large-images-now-load-faster-on-mobile|Pages with large images now load faster on mobile]] · Reliability and Performance
 - [[Changes/Notion/2021-09-21-create-siri-shortcuts-to-your-notion-pages|Create Siri Shortcuts to your Notion pages]] · Mobile and Desktop
-- [[Changes/Notion/2021-09-21-find-your-notion-pages-in-search-on-iphone-ipad|Find your Notion pages in Search on iPhone & iPad]] · Mobile and Desktop
+- [[Changes/Notion/2021-09-21-find-your-notion-pages-in-search-on-iphone-ipad|Find your Notion pages in Search on iPhone & iPad]] · Search and Browsing
 - [[Changes/Notion/2021-09-21-3-other-changes-in-notion-2-12-now-with-better-comments|3 other changes in Notion 2.12, now with better comments 💬]] · Other changes
 - [[Changes/Notion/2021-09-21-you-can-now-include-the-dynamic-mention-me-within-database-templates|Include the dynamic mention @me within database templates]] · Other changes
 <!-- chronolog:end -->
@@ -118,7 +120,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
+- Earliest classified record in the tracked set (unreviewed): 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

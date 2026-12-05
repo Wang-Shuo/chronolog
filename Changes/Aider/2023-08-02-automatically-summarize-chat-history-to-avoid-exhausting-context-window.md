@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: df56ae39e136b39bad333284dd644e9b91b7d2ca7dc9e6da38491a450527375d
+machine_hash: 07d20757cee09d80e3bf3a85265fe854fbab32eafd3b6ac33b7d99455022fb55
 product: aider
 product_name: Aider
 record:
@@ -40,6 +40,12 @@ record:
   theme: context-window
   theme_matches: []
   theme_resolution: manual-semantic-rule-v2
+  theme_review:
+    rationale: Summarization prevents exhaustion of the context window.
+    reviewed_on: '2026-11-10'
+    reviewer: Codex · archived-evidence semantic review
+    source_sha256: fe9b533679ba5e7f1971b7ad264e79259dbf64b106ed9992e4ba6948367a9d3b
+    theme: context-window
   title: Automatically summarize chat history to avoid exhausting context window
   type: change
 related_changes:
@@ -60,6 +66,8 @@ type: change
 # Automatically summarize chat history to avoid exhausting context window
 
 **Aider** · 2023-08-02 · [[Themes/context-window|Context Window]] · [Official source](https://github.com/Aider-AI/aider/releases/tag/v0.11.0) · from [[Releases/Aider/aider-2023-08-02-v0-11-0-github-114871173-07ca5a65|v0.11.0]]
+
+Theme classification reviewed: 2026-11-10 · Codex · archived-evidence semantic review. This is not a capability launch-date review.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -85,7 +93,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

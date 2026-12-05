@@ -1,23 +1,23 @@
 ---
 card_id: anythingllm-2025-01-29-0cd35d
 date: '2025-01-29'
-description: 'AnythingLLM · 2025-01-29 · Apps and Integrations: breakout latex plugin
-  for delims by @timothycarambat in…'
+description: 'AnythingLLM · 2025-01-29 · Developer Workflow: breakout latex plugin
+  for delims by @timothycarambat in https://github.com/Mintplex-Labs/anything-llm/pull/3040'
 diffusion:
-  first_in_tracked: '[[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If
-    you have a recording with each speaker with a different microphone, or saved…]]'
+  first_in_tracked: '[[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter
+    Colors]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 2238
+  lag_days: 2332
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
-  theme: apps-integrations
+  theme: developer-workflow
   tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: db85b6711dd3060bfaeef03d14ff4df5667a77e7ab662886660ab18073814a50
+machine_hash: fd0db5be49ef64c74cc802f5be6b5498400c793038882ea216f20e8552001766
 product: anythingllm
 product_name: AnythingLLM
 record:
@@ -37,18 +37,27 @@ record:
   slug: breakout-latex-plugin-for-delims-by-timothycarambat-in-https-github-com-mintplex
   source_release: anythingllm-2025-01-29-v1-4-0-github-197475018-328adb20
   source_type: github_releases
-  theme: apps-integrations
+  theme: developer-workflow
+  theme_resolution: evidence-bound-semantic-review-v1
+  theme_review:
+    rationale: The terse plugin breakout is an internal rendering-code refactor, not
+      a new integration.
+    reviewed_on: '2026-11-10'
+    reviewer: Codex · archived-evidence semantic review
+    source_sha256: 514e5617a7b75d882a2f2ce584d044f5ace663af8ea5a7a25578cdf71a1d6004
+    theme: developer-workflow
   title: breakout latex plugin for delims
   type: change
 related_changes:
-- '[[Changes/Cline/2025-01-21-add-on-off-toggle-for-mcp-servers-to-disable-them-when-not-in-use-and-auto-appro|Add
-  on/off toggle for MCP servers to disable them when not in use, and auto-approve…]]'
-- '[[Changes/Replit/2025-01-24-assistant-workflows|Assistant + Workflows]]'
-- '[[Changes/Lovable/2025-01-28-support-for-resend-has-improved-with-the-transition-to-the-node-sdk|Support
-  for Resend has improved with the transition to the Node SDK]]'
+- '[[Changes/Replit/2025-01-17-assistant-inline-shell-commands|Assistant inline shell
+  commands]]'
+- '[[Changes/Dify/2025-01-22-stop-the-service-command-please-execute-in-the-docker-directory|Stop
+  the service，Command, please execute in the docker directory]]'
+- '[[Changes/Cursor/2025-01-23-update-0-45-12-13-update-infrastructure-improvements-the-f1-check-for-updates-co|UPDATE
+  (0.45.12-13): Update infrastructure improvements]]'
 source_release: '[[Releases/AnythingLLM/anythingllm-2025-01-29-v1-4-0-github-197475018-328adb20|anythingllm-2025-01-29-v1-4-0-github-197475018-328adb20]]'
 source_type: github_releases
-theme: apps-integrations
+theme: developer-workflow
 title: breakout latex plugin for delims
 type: change
 ---
@@ -56,7 +65,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # breakout latex plugin for delims
 
-**AnythingLLM** · 2025-01-29 · [[Themes/apps-integrations|Apps and Integrations]] · [Official source](https://github.com/Mintplex-Labs/anything-llm/releases/tag/v1.4.0) · from [[Releases/AnythingLLM/anythingllm-2025-01-29-v1-4-0-github-197475018-328adb20|AnythingLLM 1.4.0]]
+**AnythingLLM** · 2025-01-29 · [[Themes/developer-workflow|Developer Workflow]] · [Official source](https://github.com/Mintplex-Labs/anything-llm/releases/tag/v1.4.0) · from [[Releases/AnythingLLM/anythingllm-2025-01-29-v1-4-0-github-197475018-328adb20|AnythingLLM 1.4.0]]
+
+Theme classification reviewed: 2026-11-10 · Codex · archived-evidence semantic review. This is not a capability launch-date review.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -80,16 +91,16 @@ type: change
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Apps and Integrations
+## Nearby in Developer Workflow
 
-- Earlier: 2025-01-28 · Lovable · [[Changes/Lovable/2025-01-28-support-for-resend-has-improved-with-the-transition-to-the-node-sdk|Support for Resend has improved with the transition to the Node SDK]]
-- Later: 2025-01-29 · OpenHands · [[Changes/OpenHands/2025-01-29-improved-performance-of-github-api-integration-by-using-modern-async-http-client|Improved performance of GitHub API integration by using modern async HTTP client]]
+- Earlier: 2025-01-23 · Cursor · [[Changes/Cursor/2025-01-23-update-0-45-12-13-update-infrastructure-improvements-the-f1-check-for-updates-co|UPDATE (0.45.12-13): Update infrastructure improvements]]
+- Later: 2025-01-30 · Devin · [[Changes/Devin/2025-01-30-this-information-helps-you-debug-why-devin-is-stuck-or-taking-a-long-time-use-it|This information helps you debug why Devin is stuck or taking a long time]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

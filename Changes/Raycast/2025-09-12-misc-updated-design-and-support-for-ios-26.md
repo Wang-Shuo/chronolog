@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 4bb31ee6bcca0eddbfe2b94c68c58e78ec9bf85feba564d3ba38bfe7b620bbc3
+machine_hash: e9f1711862534a17478c10dc10894a08187c51f83fe13152a8ef40e4b79f622c
 product: raycast
 product_name: Raycast
 record:
@@ -60,6 +60,8 @@ type: change
 # Misc: Updated design and support for iOS 26
 
 **Raycast** · 2025-09-12 · [[Themes/mobile-desktop|Mobile and Desktop]] · [Official source](https://www.raycast.com/changelog/ios/1-0-13) · from [[Releases/Raycast/raycast-2025-09-12-ios-1-0-13-b5c9c471|Raycast ios 1.0.13]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -80,13 +82,13 @@ type: change
 ## Nearby in Mobile and Desktop
 
 - Earlier: 2025-09-11 · Cline · [[Changes/Cline/2025-09-11-deep-planning-improvements-optimized-prompts-for-windows-powershell-environments|Deep Planning Improvements]]
-- Later: 2025-09-15 · Raycast · [[Changes/Raycast/2025-09-15-macos-tahoe-ready|macOS Tahoe Ready]]
+- Later: 2025-09-15 · Superwhisper · [[Changes/Superwhisper/2025-09-15-tahoe-icon-claude-improvements|Tahoe Icon & Claude Improvements]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

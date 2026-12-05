@@ -1,23 +1,23 @@
 ---
 card_id: raycast-2021-09-10-72c1f9
 date: '2021-09-10'
-description: 'Raycast · 2021-09-10 · Reliability and Performance: Improved performance
-  in the root search'
+description: 'Raycast · 2021-09-10 · Interface Experience: Improved performance in
+  the root search'
 diffusion:
-  first_in_tracked: '[[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening
-    Projects is now much faster]]'
+  first_in_tracked: '[[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed
+    Sidebar]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 1026
+  lag_days: 880
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
-  theme: reliability-performance
+  theme: interface-experience
   tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: bd0039c42244272937789d2dcbf8f3d8ab330d85e445eda62f3696197846b48d
+machine_hash: 5c50801977c365328ecb3fdb06e4cec7705c713f61f70dd865a1dfff75ae81db
 product: raycast
 product_name: Raycast
 record:
@@ -37,19 +37,20 @@ record:
   slug: improved-performance-in-the-root-search
   source_release: raycast-2021-09-10-macos-v1-1-23-0-381279b7
   source_type: raycast_changelog
-  theme: reliability-performance
+  theme: interface-experience
+  theme_resolution: semantic-boundary-review-v1
   title: Improved performance in the root search
   type: change
 related_changes:
-- '[[Changes/Descript/2021-08-24-2-reliability-and-performance-changes-in-version-21-release|2
-  Reliability and Performance changes in Version 21 Release]]'
-- '[[Changes/Descript/2021-09-03-improved-speed-of-uploaded-files-to-descript-servers|Improved
-  speed of uploaded files to Descript servers]]'
-- "[[Changes/Notion/2021-09-08-pages-load-faster-on-android|Pages load faster on Android
-  \U0001F4C8]]"
+- '[[Changes/Descript/2021-09-08-studio-sound-improvements|Studio Sound improvements]]'
+- '[[Changes/Notion/2021-09-08-on-ios-you-can-now-close-your-mobile-keyboard-by-swiping-it-down|On
+  iOS, you can now close your mobile keyboard by swiping it down]]'
+- '[[Changes/Notion/2021-09-08-now-it-s-much-easier-to-download-copy-share-images-from-ios-while-you-re-on-the|Now
+  it''s much easier to download, copy & share images from iOS while you''re on the
+  go]]'
 source_release: '[[Releases/Raycast/raycast-2021-09-10-macos-v1-1-23-0-381279b7|raycast-2021-09-10-macos-v1-1-23-0-381279b7]]'
 source_type: raycast_changelog
-theme: reliability-performance
+theme: interface-experience
 title: Improved performance in the root search
 type: change
 ---
@@ -57,7 +58,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # Improved performance in the root search
 
-**Raycast** · 2021-09-10 · [[Themes/reliability-performance|Reliability and Performance]] · [Official source](https://www.raycast.com/changelog/macos-v1/1-23-0) · from [[Releases/Raycast/raycast-2021-09-10-macos-v1-1-23-0-381279b7|Raycast macos-v1 1.23.0]]
+**Raycast** · 2021-09-10 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://www.raycast.com/changelog/macos-v1/1-23-0) · from [[Releases/Raycast/raycast-2021-09-10-macos-v1-1-23-0-381279b7|Raycast macos-v1 1.23.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -76,16 +79,16 @@ type: change
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Reliability and Performance
+## Nearby in Interface Experience
 
-- Earlier: 2021-09-08 · Notion · [[Changes/Notion/2021-09-08-pages-load-faster-on-android|Pages load faster on Android 📈]]
-- Later: 2021-09-21 · Notion · [[Changes/Notion/2021-09-21-pages-with-large-images-now-load-faster-on-mobile|Pages with large images now load faster on mobile]]
+- Earlier: 2021-09-08 · Notion · [[Changes/Notion/2021-09-08-now-it-s-much-easier-to-download-copy-share-images-from-ios-while-you-re-on-the|Now it's much easier to download, copy & share images from iOS while you're on the go]]
+- Later: 2021-09-21 · Descript · [[Changes/Descript/2021-09-21-preview-our-new-clip-inspector|Preview our new clip inspector]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

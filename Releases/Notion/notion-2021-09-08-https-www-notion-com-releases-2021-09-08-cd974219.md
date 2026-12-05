@@ -2,8 +2,9 @@
 changes_count: 7
 date: '2021-09-08'
 description: 'Notion release Acquiring Automate.io on 2021-09-08: 7 tracked changes
-  across Automation and Scheduling, Editor Experience, Enterprise and Administration…'
-machine_hash: b4829c18e4006e07db4a2a136d73bf95ee77e0b77ed8c255e56c8847dac29231
+  across Interface Experience, Automation and Scheduling, Editor Experience, Enterprise
+  and…'
+machine_hash: e0b15ff5b69245416f32362f881d2c9a8b2c8e954b33cf3a29f6e378677c14b4
 product: notion
 product_name: Notion
 record:
@@ -45,7 +46,7 @@ Tracked 7 cards from 24 candidate lines; 12 lines pending review.
 
 ## Change Cards
 <!-- chronolog:begin region="cards" -->
-- [[Changes/Notion/2021-09-08-on-ios-you-can-now-close-your-mobile-keyboard-by-swiping-it-down|On iOS, you can now close your mobile keyboard by swiping it down]] · Mobile and Desktop
+- [[Changes/Notion/2021-09-08-on-ios-you-can-now-close-your-mobile-keyboard-by-swiping-it-down|On iOS, you can now close your mobile keyboard by swiping it down]] · Interface Experience
 - [[Changes/Notion/2021-09-08-now-it-s-much-easier-to-download-copy-share-images-from-ios-while-you-re-on-the|Now it's much easier to download, copy & share images from iOS while you're on the go]] · Interface Experience
 - [[Changes/Notion/2021-09-08-pages-load-faster-on-android|Pages load faster on Android 📈]] · Reliability and Performance
 - [[Changes/Notion/2021-09-08-better-url-properties-in-databases|Better URL properties in databases]] · Editor Experience

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 25022c1115e9a6199a2b2cb7c288e3da10ce885c5225b21d00f0d134496a5fd6
+machine_hash: 070288a61de040495842f04e26c40a52ef267db4793c4e9f0358caf3fb0521c6
 product: dify
 product_name: Dify
 record:
@@ -40,6 +40,12 @@ record:
   theme: safety-privacy
   theme_matches: []
   theme_resolution: manual-semantic-rule-v2
+  theme_review:
+    rationale: An explicit security issue is fixed by dependency updates.
+    reviewed_on: '2026-11-10'
+    reviewer: Codex · archived-evidence semantic review
+    source_sha256: 76788a20fb93f038a80aa8279871c3ec97c81ce45101dd0e5d65ebdb3ee9d275
+    theme: safety-privacy
   title: nltk security issue and upgrade unstructured
   type: change
 related_changes:
@@ -60,6 +66,8 @@ type: change
 # nltk security issue and upgrade unstructured
 
 **Dify** · 2024-10-23 · [[Themes/safety-privacy|Safety and Privacy]] · [Official source](https://github.com/langgenius/dify/releases/tag/0.10.1) · from [[Releases/Dify/dify-2024-10-23-0-10-1-github-181515566-42cf5148|v0.10.1]]
+
+Theme classification reviewed: 2026-11-10 · Codex · archived-evidence semantic review. This is not a capability launch-date review.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -92,7 +100,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

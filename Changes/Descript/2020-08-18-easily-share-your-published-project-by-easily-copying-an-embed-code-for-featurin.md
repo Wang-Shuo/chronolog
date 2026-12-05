@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: bcdc2b7c996423b3662d76f34a3db05ae889d166b2234ce48dde68887d8bbda5
+machine_hash: 6821d119db17e25c81fea3da372a21b70aebfacbcc8ee343aa04ce252ef07604
 product: descript
 product_name: Descript
 record:
@@ -62,6 +62,8 @@ type: change
 # Embeddable Player
 
 **Descript** · 2020-08-18 · [[Themes/collaboration|Collaboration]] · [Official source](https://feedback.descript.com/changelog/embeddable-player) · from [[Releases/Descript/descript-2020-08-18-5f3c0b8e3ccb071aecb5192d-483900db|Embeddable Player]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -84,7 +86,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
+- Earliest classified record in the tracked set (unreviewed): 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

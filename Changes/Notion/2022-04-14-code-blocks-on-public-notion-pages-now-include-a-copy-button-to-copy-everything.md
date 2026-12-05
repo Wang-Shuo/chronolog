@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: e2220e009298922eeebdc344e2925e0eb565cb6f7977db2931f863abb7ce2b68
+machine_hash: fcc8dc903637918987d71e6ff8f33c7e5c9aa03f4d76acfca6b1625ca8890aff
 product: notion
 product_name: Notion
 record:
@@ -61,6 +61,8 @@ type: change
 # Code blocks on public Notion pages now include a Copy button to copy everything…
 
 **Notion** · 2022-04-14 · [[Themes/developer-workflow|Developer Workflow]] · [Official source](https://www.notion.com/releases/2022-04-14) · from [[Releases/Notion/notion-2022-04-14-https-www-notion-com-releases-2022-04-14-5dc68862|Notion 2.16, now with faster databases]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -91,7 +93,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
+- Earliest classified record in the tracked set (unreviewed): 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -1,23 +1,23 @@
 ---
 card_id: runway-2026-09-15-ced538
 date: '2026-09-15'
-description: 'Runway · 2026-09-15 · Context Window: You can now @-mention Agent directly
-  in comments on any asset page. Collaborate and iterate right in context, with…'
+description: 'Runway · 2026-09-15 · Agent Mode: You can now @-mention Agent directly
+  in comments on any asset page. Collaborate and iterate right in context, with Agent''s…'
 diffusion:
-  first_in_tracked: '[[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click
-    to select a range]]'
+  first_in_tracked: '[[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents,
+    new docs]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 2554
+  lag_days: 1167
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
-  theme: context-window
+  theme: agent-mode
   tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: change
-machine_hash: 72cc36a4243864c78b3758dfca75b10e68fd6337e0f6885aae731f8518594797
+machine_hash: 8c6fd03c91779a61bbe2bb9a71e38a18a8b36d5b75a7989574a0232ac45c8564
 product: runway
 product_name: Runway
 record:
@@ -42,29 +42,25 @@ record:
   slug: you-can-now-mention-agent-directly-in-comments-on-any-asset-page-collaborate-and
   source_release: runway-2026-09-15-2026-09-15-agent-in-asset-comments-1409536b
   source_type: runway_changelog
-  theme: context-window
-  theme_matches:
-  - matched_terms:
-    - agent
-    score: 50
+  theme: agent-mode
+  theme_resolution: semantic-boundary-review-v1
+  theme_review:
+    rationale: Agent invocation inside asset comments is the feature; in context does
+      not mean context-window capacity.
+    reviewed_on: '2026-11-10'
+    reviewer: Codex · archived-evidence semantic review
+    source_sha256: 462668b927693e478e3a09d0f698323c22e0c0a31e5d4212174bf80d6abcd62b
     theme: agent-mode
-  - matched_terms:
-    - context
-    score: 50
-    theme: context-window
-  theme_resolution: manual-semantic-rule-v1
   title: Agent in Asset Comments
   type: change
 related_changes:
-- '[[Changes/Ollama/2026-09-14-runaway-repeat-token-detection-now-requires-100-repeat-tokens-for-reduced-false|Runaway
-  repeat token detection now requires 100 repeat tokens for reduced false…]]'
-- '[[Changes/Claude Code/2026-09-15-added-x-claude-code-request-class-x-claude-code-agent-type-x-claude-code-prev-to|Added
-  x-claude-code-request-class, x-claude-code-agent-type…]]'
-- '[[Changes/Notion/2026-09-15-run-a-skill-the-moment-you-need-it|Run a skill the
-  moment you need it]]'
+- '[[Changes/Notion/2026-09-15-and-a-few-more|And a few more…]]'
+- '[[Changes/Notion/2026-09-15-custom-agents-can-do-the-post-meeting-work-for-you|Custom
+  Agents can do the post-meeting work for you]]'
+- '[[Changes/Notion/2026-09-15-on-the-go-use-the-notion-agents-ios-app|On the go?]]'
 source_release: '[[Releases/Runway/runway-2026-09-15-2026-09-15-agent-in-asset-comments-1409536b|runway-2026-09-15-2026-09-15-agent-in-asset-comments-1409536b]]'
 source_type: runway_changelog
-theme: context-window
+theme: agent-mode
 title: Agent in Asset Comments
 type: change
 ---
@@ -72,7 +68,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # Agent in Asset Comments
 
-**Runway** · 2026-09-15 · [[Themes/context-window|Context Window]] · [Official source](https://runway.com/changelog) · from [[Releases/Runway/runway-2026-09-15-2026-09-15-agent-in-asset-comments-1409536b|Agent in Asset Comments]]
+**Runway** · 2026-09-15 · [[Themes/agent-mode|Agent Mode]] · [Official source](https://runway.com/changelog) · from [[Releases/Runway/runway-2026-09-15-2026-09-15-agent-in-asset-comments-1409536b|Agent in Asset Comments]]
+
+Theme classification reviewed: 2026-11-10 · Codex · archived-evidence semantic review. This is not a capability launch-date review.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,16 +84,16 @@ type: change
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Context Window
+## Nearby in Agent Mode
 
-- Earlier: 2026-09-15 · Notion · [[Changes/Notion/2026-09-15-run-a-skill-the-moment-you-need-it|Run a skill the moment you need it]]
-- Later: 2026-09-16 · GitHub Copilot CLI · [[Changes/GitHub Copilot CLI/2026-09-16-3-context-window-changes-in-v1-0-85|3 Context Window changes in v1.0.85]]
+- Earlier: 2026-09-15 · Notion · [[Changes/Notion/2026-09-15-on-the-go-use-the-notion-agents-ios-app|On the go?]]
+- Later: 2026-09-16 · Devin · [[Changes/Devin/2026-09-16-agent-mode-icons-in-the-sidebar|Agent Mode Icons in the Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

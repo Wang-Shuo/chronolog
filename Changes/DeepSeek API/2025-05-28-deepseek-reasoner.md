@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 1e2f1f63f0a4c660fb1f3ef4889a7ea2d6e004787e3c7996639ba1fd3090f632
+machine_hash: 29784a032195486e91c5decb9f3a1593c18dbf37e8911f73387b85c69975a854
 product: deepseek-api
 product_name: DeepSeek API
 record:
@@ -72,10 +72,9 @@ record:
   title: deepseek-reasoner
   type: change
 related_changes:
+- '[[Changes/Replit/2025-05-23-sonnet-4-in-agent|Sonnet 4 in Agent]]'
 - '[[Changes/Open WebUI/2025-05-26-3-model-support-changes-in-v0-6-11|3 Model Support
   changes in v0.6.11]]'
-- '[[Changes/Dify/2025-05-27-3-model-support-changes-in-1-4-1|3 Model Support changes
-  in 1.4.1]]'
 - '[[Changes/Cline/2025-05-28-2-model-support-changes-in-v3-17-6|2 Model Support changes
   in v3.17.6]]'
 source_release: '[[Releases/DeepSeek API/deepseek-api-2025-05-28-2025-05-28-b06886c5|deepseek-api-2025-05-28-2025-05-28-b06886c5]]'
@@ -89,6 +88,8 @@ type: change
 # deepseek-reasoner
 
 **DeepSeek API** · 2025-05-28 · [[Themes/model-support|Model Support]] · Launch · [Official source](https://api-docs.deepseek.com/updates/#date-2025-05-28) · from [[Releases/DeepSeek API/deepseek-api-2025-05-28-2025-05-28-b06886c5|DeepSeek API updates — 2025-05-28]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -139,7 +140,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

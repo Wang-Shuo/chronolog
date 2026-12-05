@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 83c36fab03cdc92a81d4af5f52ef5de975f4b52196324bc0769177cc04f538ce
+machine_hash: bb8fb409cbb01bd2b24b16b2cb06a7d0baccc2bc395c3b1bdd4a7ae37bafa705
 product: notion
 product_name: Notion
 record:
@@ -65,6 +65,8 @@ type: change
 # Work offline in Notion
 
 **Notion** · 2025-08-19 · [[Themes/mobile-desktop|Mobile and Desktop]] · Launch · [Official source](https://www.notion.com/releases/2025-08-19) · from [[Releases/Notion/notion-2025-08-19-https-www-notion-com-releases-2025-08-19-87113ed0|Notion 2.53: Offline mode]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -92,7 +94,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

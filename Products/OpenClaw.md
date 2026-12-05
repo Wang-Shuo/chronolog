@@ -15,7 +15,7 @@ coverage:
 created: '2026-06-30'
 date: '2026-11-05'
 description: 'OpenClaw: 24 archived releases and 442 tracked changes.'
-machine_hash: 156f64c381ac280a38c924e6c906bcda7e1e41ad865320256af6a29bb665573a
+machine_hash: c8e6646fe0a3dba3b70ed16d91c0580fdf74dffe4f21b920e4ff2abc6adda889
 modified: '2026-11-05'
 product: openclaw
 product_name: OpenClaw
@@ -25,31 +25,31 @@ tags:
 title: OpenClaw
 top_themes:
 - agent-mode
-- apps-integrations
 - mobile-desktop
-- developer-workflow
-- memory
+- apps-integrations
 - model-support
+- developer-workflow
 - automation-scheduling
 - safety-privacy
 - account-access
+- voice
 - editor-experience
 - collaboration
-- voice
-- context-window
 - interface-experience
+- context-window
+- memory
+- reliability-performance
 - pricing-model
 - file-data
 - enterprise-admin
-- reliability-performance
 - search-browsing
 - multimodal
 - projects-workspaces
 - image-generation
 - accessibility-localization
-- music-generation
 - video-generation
 - presentation-creation
+- music-generation
 - meeting-notes
 verbosity_baseline: 18.42
 ---
@@ -92,14 +92,14 @@ No reviewed eras assigned yet. The release archive below is chronological.
 ## Themes
 <!-- chronolog:begin region="themes" -->
 - [[Themes/agent-mode|Agent Mode]] · 25 cards · ████████████
-- [[Themes/apps-integrations|Apps and Integrations]] · 25 cards · ████████████
+- [[Themes/apps-integrations|Apps and Integrations]] · 24 cards · ████████████
 - [[Themes/developer-workflow|Developer Workflow]] · 24 cards · ████████████
 - [[Themes/mobile-desktop|Mobile and Desktop]] · 24 cards · ████████████
-- [[Themes/memory|Memory and Personalization]] · 23 cards · ███████████
-- [[Themes/model-support|Model Support]] · 23 cards · ███████████
+- [[Themes/model-support|Model Support]] · 24 cards · ████████████
 - [[Themes/account-access|Account and Access]] · 21 cards · ██████████
 - [[Themes/automation-scheduling|Automation and Scheduling]] · 21 cards · ██████████
-- Other changes · 27 cards
+- [[Themes/safety-privacy|Safety and Privacy]] · 21 cards · ██████████
+- Other changes · 35 cards
 <!-- chronolog:end -->
 
 ## Recent releases
@@ -163,7 +163,7 @@ Acquisition details, how cards are made and known gaps: [[About]].
 
 - 2026-11-05 · Automation and Scheduling: [[Changes/OpenClaw/2026-11-05-keeps-the-windows-scheduled-task-available-during-update-recovery-until-the-gate|Keeps the Windows scheduled task available during update recovery until the Gateway…]]
 - 2026-11-05 · Developer Workflow: [[Changes/OpenClaw/2026-11-05-3-developer-workflow-changes-in-v2026-11-1|3 Developer Workflow changes in v2026.11.1]]
-- 2026-11-05 · Collaboration: [[Changes/OpenClaw/2026-11-05-allows-authorized-native-commands-to-restore-archived-source-sessions-and-report|Allows authorized native commands to restore archived source sessions, and reports…]]
+- 2026-11-05 · Projects and Workspaces: [[Changes/OpenClaw/2026-11-05-allows-authorized-native-commands-to-restore-archived-source-sessions-and-report|Allows authorized native commands to restore archived source sessions, and reports…]]
 - 2026-11-05 · Pricing Model: [[Changes/OpenClaw/2026-11-05-avoids-restoring-cold-archived-conversations-just-to-refresh-usage-and-cost-repo|Avoids restoring cold archived conversations just to refresh usage and cost reports…]]
 - 2026-11-05 · Account and Access: [[Changes/OpenClaw/2026-11-05-4-account-and-access-changes-in-v2026-11-1|4 Account and Access changes in v2026.11.1]]
 - 2026-11-05 · Agent Mode: [[Changes/OpenClaw/2026-11-05-4-agent-mode-changes-in-v2026-11-1|4 Agent Mode changes in v2026.11.1]]
@@ -190,7 +190,7 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2026-11-03 · Search and Browsing: [[Changes/OpenClaw/2026-11-03-web-search-now-honors-more-of-your-chosen-provider-settings-result-counts-and-ti|Web search now honors more of your chosen provider settings, result counts…]]
 - 2026-11-03 · Editor Experience: [[Changes/OpenClaw/2026-11-03-3-editor-experience-changes-in-v2026-10-10|3 Editor Experience changes in v2026.10.10]]
 - 2026-11-03 · Automation and Scheduling: [[Changes/OpenClaw/2026-11-03-4-automation-and-scheduling-changes-in-v2026-10-10|4 Automation and Scheduling changes in v2026.10.10]]
-- 2026-11-03 · Memory and Personalization: [[Changes/OpenClaw/2026-11-03-15-memory-and-personalization-changes-in-v2026-10-10|15 Memory and Personalization changes in v2026.10.10]]
+- 2026-11-03 · Other changes: [[Changes/OpenClaw/2026-11-03-15-memory-and-personalization-changes-in-v2026-10-10|15 other changes in v2026.10.10]]
 - 2026-11-03 · Context Window: [[Changes/OpenClaw/2026-11-03-5-context-window-changes-in-v2026-10-10|5 Context Window changes in v2026.10.10]]
 - 2026-11-03 · Agent Mode: [[Changes/OpenClaw/2026-11-03-you-can-now-work-directly-in-a-folder-on-another-computer-connected-to-openclaw|Work directly in a folder on another computer connected to OpenClaw]]
 - 2026-11-03 · Interface Experience: [[Changes/OpenClaw/2026-11-03-13-interface-experience-changes-in-v2026-10-10|13 Interface Experience changes in v2026.10.10]]
@@ -264,12 +264,12 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2026-10-18 · Agent Mode: [[Changes/OpenClaw/2026-10-18-2-agent-mode-changes-in-v2026-10-5|2 Agent Mode changes in v2026.10.5]]
 - 2026-10-18 · Developer Workflow: [[Changes/OpenClaw/2026-10-18-2-developer-workflow-changes-in-v2026-10-5|2 Developer Workflow changes in v2026.10.5]]
 - 2026-10-18 · Memory and Personalization: [[Changes/OpenClaw/2026-10-18-memory-search-recognizes-more-accented-and-korean-spellings-and-keeps-keyword-se|Memory search recognizes more accented and Korean spellings and keeps keyword search…]]
-- 2026-10-16 · Editor Experience: [[Changes/OpenClaw/2026-10-16-chat-refresh-after-updates-chats-stuck-on-server-updated-can-refresh-back-to-the|Chat refresh after updates]]
+- 2026-10-16 · Interface Experience: [[Changes/OpenClaw/2026-10-16-chat-refresh-after-updates-chats-stuck-on-server-updated-can-refresh-back-to-the|Chat refresh after updates]]
 - 2026-10-16 · Developer Workflow: [[Changes/OpenClaw/2026-10-16-3-developer-workflow-changes-in-v2026-10-4|3 Developer Workflow changes in v2026.10.4]]
 - 2026-10-16 · Mobile and Desktop: [[Changes/OpenClaw/2026-10-16-replies-on-macos-fixed-a-macos-reply-failure-that-restarted-the-channel-and-repe|Replies on macOS]]
 - 2026-10-16 · Model Support: [[Changes/OpenClaw/2026-10-16-openai-reasoning-with-tools-fixed-tool-call-failures-and-reasoning-being-switche|OpenAI reasoning with tools]]
 - 2026-10-16 · Reliability and Performance: [[Changes/OpenClaw/2026-10-16-node-worker-memory-limits-node-workers-can-honor-their-configured-javascript-hea|Node worker memory limits]]
-- 2026-10-16 · Apps and Integrations: [[Changes/OpenClaw/2026-10-16-maintenance-warnings-completed-plugin-upgrades-stop-leaving-stale-unfinished-war|Maintenance warnings]]
+- 2026-10-16 · Reliability and Performance: [[Changes/OpenClaw/2026-10-16-maintenance-warnings-completed-plugin-upgrades-stop-leaving-stale-unfinished-war|Maintenance warnings]]
 - 2026-10-16 · Context Window: [[Changes/OpenClaw/2026-10-16-manual-compaction-compact-gives-an-active-answer-up-to-60-seconds-to-finish-if-i|Manual compaction. /compact gives an active answer up to 60 seconds to finish]]
 - 2026-10-16 · Other changes: [[Changes/OpenClaw/2026-10-16-18-other-changes-in-v2026-10-4|18 other changes in v2026.10.4]]
 - 2026-10-16 · Memory and Personalization: [[Changes/OpenClaw/2026-10-16-schedule-inspection-during-recovery-updates-and-doctor-can-continue-when-optiona|Schedule inspection during recovery]]
@@ -282,7 +282,7 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2026-10-13 · Safety and Privacy: [[Changes/OpenClaw/2026-10-13-3-safety-and-privacy-changes-in-v2026-10-3|3 Safety and Privacy changes in v2026.10.3]]
 - 2026-10-13 · Automation and Scheduling: [[Changes/OpenClaw/2026-10-13-windows-service-accounts-updates-recognize-different-task-scheduler-names-for-th|Windows service accounts]]
 - 2026-10-13 · Developer Workflow: [[Changes/OpenClaw/2026-10-13-5-developer-workflow-changes-in-v2026-10-3|5 Developer Workflow changes in v2026.10.3]]
-- 2026-10-13 · Multimodal Input: [[Changes/OpenClaw/2026-10-13-muse-wonder-meta-users-can-select-muse-wonder-with-text-and-image-input-and-max|Muse Wonder. Meta users can select Muse Wonder with text and image input and max thinking]]
+- 2026-10-13 · Model Support: [[Changes/OpenClaw/2026-10-13-muse-wonder-meta-users-can-select-muse-wonder-with-text-and-image-input-and-max|Muse Wonder. Meta users can select Muse Wonder with text and image input and max thinking]]
 - 2026-10-13 · Apps and Integrations: [[Changes/OpenClaw/2026-10-13-7-apps-and-integrations-changes-in-v2026-10-3|7 Apps and Integrations changes in v2026.10.3]]
 - 2026-10-13 · Projects and Workspaces: [[Changes/OpenClaw/2026-10-13-claude-cli-session-tools-later-turns-keep-their-authorized-session-history-and-a|Claude CLI session tools]]
 - 2026-10-13 · Memory and Personalization: [[Changes/OpenClaw/2026-10-13-5-memory-and-personalization-changes-in-v2026-10-3|5 Memory and Personalization changes in v2026.10.3]]
@@ -381,12 +381,12 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2026-09-23 · Automation and Scheduling: [[Changes/OpenClaw/2026-09-23-9-automation-and-scheduling-changes-in-v2026-9-6|9 Automation and Scheduling changes in v2026.9.6]]
 - 2026-09-23 · Interface Experience: [[Changes/OpenClaw/2026-09-23-19-interface-experience-changes-in-v2026-9-6|19 Interface Experience changes in v2026.9.6]]
 - 2026-09-23 · Search and Browsing: [[Changes/OpenClaw/2026-09-23-3-search-and-browsing-changes-in-v2026-9-6|3 Search and Browsing changes in v2026.9.6]]
-- 2026-09-23 · Memory and Personalization: [[Changes/OpenClaw/2026-09-23-23-memory-and-personalization-changes-in-v2026-9-6|23 Memory and Personalization changes in v2026.9.6]]
-- 2026-09-23 · Music Generation: [[Changes/OpenClaw/2026-09-23-background-image-video-and-music-generation-can-complete-independently-of-the-re|Background image, video, and music generation can complete independently…]]
+- 2026-09-23 · Other changes: [[Changes/OpenClaw/2026-09-23-23-memory-and-personalization-changes-in-v2026-9-6|23 other changes in v2026.9.6]]
+- 2026-09-23 · Reliability and Performance: [[Changes/OpenClaw/2026-09-23-background-image-video-and-music-generation-can-complete-independently-of-the-re|Background image, video, and music generation can complete independently…]]
 - 2026-09-23 · Account and Access: [[Changes/OpenClaw/2026-09-23-17-account-and-access-changes-in-v2026-9-6|17 Account and Access changes in v2026.9.6]]
 - 2026-09-23 · Apps and Integrations: [[Changes/OpenClaw/2026-09-23-58-apps-and-integrations-changes-in-v2026-9-6|58 Apps and Integrations changes in v2026.9.6]]
 - 2026-09-23 · Files and Data: [[Changes/OpenClaw/2026-09-23-6-files-and-data-changes-in-v2026-9-6|6 Files and Data changes in v2026.9.6]]
-- 2026-09-23 · Projects and Workspaces: [[Changes/OpenClaw/2026-09-23-plugin-requested-answer-revisions-wait-for-session-history-to-become-available-a|Plugin-requested answer revisions wait for session history to become available…]]
+- 2026-09-23 · Apps and Integrations: [[Changes/OpenClaw/2026-09-23-plugin-requested-answer-revisions-wait-for-session-history-to-become-available-a|Plugin-requested answer revisions wait for session history to become available…]]
 - 2026-09-23 · Pricing Model: [[Changes/OpenClaw/2026-09-23-8-pricing-model-changes-in-v2026-9-6|8 Pricing Model changes in v2026.9.6]]
 - 2026-09-23 · Developer Workflow: [[Changes/OpenClaw/2026-09-23-31-developer-workflow-changes-in-v2026-9-6|31 Developer Workflow changes in v2026.9.6]]
 - 2026-09-23 · Enterprise and Administration: [[Changes/OpenClaw/2026-09-23-2-enterprise-and-administration-changes-in-v2026-9-6|2 Enterprise and Administration changes in v2026.9.6]]
@@ -410,8 +410,8 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2026-09-19 · Mobile and Desktop: [[Changes/OpenClaw/2026-09-19-23-mobile-and-desktop-changes-in-v2026-9-5|23 Mobile and Desktop changes in v2026.9.5]]
 - 2026-09-19 · Apps and Integrations: [[Changes/OpenClaw/2026-09-19-52-apps-and-integrations-changes-in-v2026-9-5|52 Apps and Integrations changes in v2026.9.5]]
 - 2026-09-19 · Other changes: [[Changes/OpenClaw/2026-09-19-171-other-changes-in-v2026-9-5|171 other changes in v2026.9.5]]
-- 2026-09-19 · Apps and Integrations: [[Changes/OpenClaw/2026-09-19-you-can-now-ask-btw-side-questions-about-photos-attached-to-the-current-message|Ask /btw side questions about photos attached to the current message when using…]]
-- 2026-09-19 · Memory and Personalization: [[Changes/OpenClaw/2026-09-19-31-memory-and-personalization-changes-in-v2026-9-5|31 Memory and Personalization changes in v2026.9.5]]
+- 2026-09-19 · Multimodal Input: [[Changes/OpenClaw/2026-09-19-you-can-now-ask-btw-side-questions-about-photos-attached-to-the-current-message|Ask /btw side questions about photos attached to the current message when using…]]
+- 2026-09-19 · Other changes: [[Changes/OpenClaw/2026-09-19-31-memory-and-personalization-changes-in-v2026-9-5|31 other changes in v2026.9.5]]
 - 2026-09-19 · Account and Access: [[Changes/OpenClaw/2026-09-19-28-account-and-access-changes-in-v2026-9-5|28 Account and Access changes in v2026.9.5]]
 - 2026-09-19 · Pricing Model: [[Changes/OpenClaw/2026-09-19-6-pricing-model-changes-in-v2026-9-5|6 Pricing Model changes in v2026.9.5]]
 - 2026-09-19 · Enterprise and Administration: [[Changes/OpenClaw/2026-09-19-you-can-now-install-the-cli-on-freebsd-with-install-cli-sh-using-system-node-and|Install the CLI on FreeBSD with install-cli.sh using system Node and npm]]
@@ -428,7 +428,7 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2026-09-19 · Developer Workflow: [[Changes/OpenClaw/2026-09-19-29-developer-workflow-changes-in-v2026-9-5|29 Developer Workflow changes in v2026.9.5]]
 - 2026-09-19 · Multimodal Input: [[Changes/OpenClaw/2026-09-19-the-browser-sidebar-gains-a-download-file-button-for-the-image-video-or-document|The Browser sidebar gains a Download file button for the image, video, or document…]]
 - 2026-09-19 · Collaboration: [[Changes/OpenClaw/2026-09-19-14-collaboration-changes-in-v2026-9-5|14 Collaboration changes in v2026.9.5]]
-- 2026-09-19 · Context Window: [[Changes/OpenClaw/2026-09-19-20-context-window-changes-in-v2026-9-5|20 Context Window changes in v2026.9.5]]
+- 2026-09-19 · Other changes: [[Changes/OpenClaw/2026-09-19-20-context-window-changes-in-v2026-9-5|20 other changes in v2026.9.5]]
 - 2026-09-11 · Context Window: [[Changes/OpenClaw/2026-09-11-2-context-window-changes-in-v2026-9-4|2 Context Window changes in v2026.9.4]]
 - 2026-09-11 · Agent Mode: [[Changes/OpenClaw/2026-09-11-25-agent-mode-changes-in-v2026-9-4|25 Agent Mode changes in v2026.9.4]]
 - 2026-09-11 · Collaboration: [[Changes/OpenClaw/2026-09-11-3-collaboration-changes-in-v2026-9-4|3 Collaboration changes in v2026.9.4]]
@@ -493,7 +493,7 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2026-09-05 · Agent Mode: [[Changes/OpenClaw/2026-09-05-34-agent-mode-changes-in-v2026-9-2|34 Agent Mode changes in v2026.9.2]]
 - 2026-09-05 · Music Generation: [[Changes/OpenClaw/2026-09-05-if-background-image-video-or-music-generation-finishes-but-final-delivery-fails|If background image, video or music generation finishes but final delivery fails…]]
 - 2026-09-05 · Enterprise and Administration: [[Changes/OpenClaw/2026-09-05-4-enterprise-and-administration-changes-in-v2026-9-2|4 Enterprise and Administration changes in v2026.9.2]]
-- 2026-09-05 · Memory and Personalization: [[Changes/OpenClaw/2026-09-05-21-memory-and-personalization-changes-in-v2026-9-2|21 Memory and Personalization changes in v2026.9.2]]
+- 2026-09-05 · Other changes: [[Changes/OpenClaw/2026-09-05-21-memory-and-personalization-changes-in-v2026-9-2|21 other changes in v2026.9.2]]
 - 2026-09-05 · Developer Workflow: [[Changes/OpenClaw/2026-09-05-16-developer-workflow-changes-in-v2026-9-2|16 Developer Workflow changes in v2026.9.2]]
 - 2026-09-05 · Model Support: [[Changes/OpenClaw/2026-09-05-17-model-support-changes-in-v2026-9-2|17 Model Support changes in v2026.9.2]]
 - 2026-09-05 · Account and Access: [[Changes/OpenClaw/2026-09-05-20-account-and-access-changes-in-v2026-9-2|20 Account and Access changes in v2026.9.2]]
@@ -517,7 +517,7 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2026-09-03 · Account and Access: [[Changes/OpenClaw/2026-09-03-12-account-and-access-changes-in-v2026-9-1|12 Account and Access changes in v2026.9.1]]
 - 2026-09-03 · Search and Browsing: [[Changes/OpenClaw/2026-09-03-2-search-and-browsing-changes-in-v2026-9-1|2 Search and Browsing changes in v2026.9.1]]
 - 2026-09-03 · Editor Experience: [[Changes/OpenClaw/2026-09-03-3-editor-experience-changes-in-v2026-9-1|3 Editor Experience changes in v2026.9.1]]
-- 2026-09-03 · Memory and Personalization: [[Changes/OpenClaw/2026-09-03-19-memory-and-personalization-changes-in-v2026-9-1|19 Memory and Personalization changes in v2026.9.1]]
+- 2026-09-03 · Other changes: [[Changes/OpenClaw/2026-09-03-19-memory-and-personalization-changes-in-v2026-9-1|19 other changes in v2026.9.1]]
 - 2026-09-03 · Mobile and Desktop: [[Changes/OpenClaw/2026-09-03-10-mobile-and-desktop-changes-in-v2026-9-1|10 Mobile and Desktop changes in v2026.9.1]]
 - 2026-09-03 · Collaboration: [[Changes/OpenClaw/2026-09-03-7-collaboration-changes-in-v2026-9-1|7 Collaboration changes in v2026.9.1]]
 - 2026-09-03 · Files and Data: [[Changes/OpenClaw/2026-09-03-2-files-and-data-changes-in-v2026-9-1|2 Files and Data changes in v2026.9.1]]
@@ -527,7 +527,7 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2026-09-01 · Search and Browsing: [[Changes/OpenClaw/2026-09-01-importing-or-returning-to-a-large-retained-history-also-requires-less-local-work|Importing or returning to a large retained history also requires less local work…]]
 - 2026-09-01 · Account and Access: [[Changes/OpenClaw/2026-09-01-2-account-and-access-changes-in-v2026-8-2|2 Account and Access changes in v2026.8.2]]
 - 2026-09-01 · Interface Experience: [[Changes/OpenClaw/2026-09-01-3-interface-experience-changes-in-v2026-8-2|3 Interface Experience changes in v2026.8.2]]
-- 2026-09-01 · Memory and Personalization: [[Changes/OpenClaw/2026-09-01-4-memory-and-personalization-changes-in-v2026-8-2|4 Memory and Personalization changes in v2026.8.2]]
+- 2026-09-01 · Other changes: [[Changes/OpenClaw/2026-09-01-4-memory-and-personalization-changes-in-v2026-8-2|4 other changes in v2026.8.2]]
 - 2026-09-01 · Apps and Integrations: [[Changes/OpenClaw/2026-09-01-9-apps-and-integrations-changes-in-v2026-8-2|9 Apps and Integrations changes in v2026.8.2]]
 - 2026-09-01 · Automation and Scheduling: [[Changes/OpenClaw/2026-09-01-2-automation-and-scheduling-changes-in-v2026-8-2|2 Automation and Scheduling changes in v2026.8.2]]
 - 2026-09-01 · Pricing Model: [[Changes/OpenClaw/2026-09-01-usage-and-status-views-now-carry-cumulative-output-token-totals-through-tool-cal|Usage and status views now carry cumulative output-token totals through tool calls…]]
@@ -558,7 +558,7 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2026-07-13 · Other changes: [[Changes/OpenClaw/2026-07-13-official-openclaw-container-images-are-now-available-from-docker-hub-as-well-as|Official OpenClaw container images are now available from Docker Hub as well…]]
 - 2026-07-13 · Search and Browsing: [[Changes/OpenClaw/2026-07-13-8-search-and-browsing-changes-in-v2026-7-1|8 Search and Browsing changes in v2026.7.1]]
 - 2026-07-13 · Apps and Integrations: [[Changes/OpenClaw/2026-07-13-213-apps-and-integrations-changes-in-v2026-7-1|213 Apps and Integrations changes in v2026.7.1]]
-- 2026-07-13 · Memory and Personalization: [[Changes/OpenClaw/2026-07-13-136-memory-and-personalization-changes-in-v2026-7-1|136 Memory and Personalization changes in v2026.7.1]]
+- 2026-07-13 · Other changes: [[Changes/OpenClaw/2026-07-13-136-memory-and-personalization-changes-in-v2026-7-1|136 other changes in v2026.7.1]]
 - 2026-07-13 · Presentation Creation: [[Changes/OpenClaw/2026-07-13-2-presentation-creation-changes-in-v2026-7-1|2 Presentation Creation changes in v2026.7.1]]
 - 2026-07-13 · Enterprise and Administration: [[Changes/OpenClaw/2026-07-13-4-enterprise-and-administration-changes-in-v2026-7-1|4 Enterprise and Administration changes in v2026.7.1]]
 - 2026-07-13 · Automation and Scheduling: [[Changes/OpenClaw/2026-07-13-channel-setup-warnings-are-now-available-as-structured-doctor-lint-findings-with|Channel setup warnings are now available as structured Doctor lint findings…]]
@@ -582,7 +582,7 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2026-07-13 · Projects and Workspaces: [[Changes/OpenClaw/2026-07-13-5-projects-and-workspaces-changes-in-v2026-7-1|5 Projects and Workspaces changes in v2026.7.1]]
 - 2026-06-30 · Other changes: [[Changes/OpenClaw/2026-06-30-96-other-changes-in-v2026-6-11|96 other changes in v2026.6.11]]
 - 2026-06-30 · Account and Access: [[Changes/OpenClaw/2026-06-30-2-account-and-access-changes-in-v2026-6-11|2 Account and Access changes in v2026.6.11]]
-- 2026-06-30 · Music Generation: [[Changes/OpenClaw/2026-06-30-background-image-video-and-music-results-now-return-to-the-chat-that-requested-t|Background image, video, and music results now return to the chat that requested…]]
+- 2026-06-30 · Reliability and Performance: [[Changes/OpenClaw/2026-06-30-background-image-video-and-music-results-now-return-to-the-chat-that-requested-t|Background image, video, and music results now return to the chat that requested…]]
 - 2026-06-30 · Image Generation: [[Changes/OpenClaw/2026-06-30-generated-images-from-a-remote-codex-app-server-now-arrive-as-attachments-instea|Generated images from a remote Codex app-server now arrive as attachments instead…]]
 - 2026-06-30 · Search and Browsing: [[Changes/OpenClaw/2026-06-30-more-official-channel-provider-and-web-search-plugins-can-now-be-installed-or-re|More official channel, provider, and web-search plugins can now be installed…]]
 - 2026-06-30 · Safety and Privacy: [[Changes/OpenClaw/2026-06-30-6-safety-and-privacy-changes-in-v2026-6-11|6 Safety and Privacy changes in v2026.6.11]]

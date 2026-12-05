@@ -5,10 +5,10 @@ description: "Open WebUI · 2026-11-03 · Artifact Creation: \U0001F9E9 **Nested
   previews.** Preview now opens code blocks inside lists, quotes and details blocks,
   so embedded…"
 diffusion:
-  first_in_tracked: '[[Changes/ChatGPT/2026-07-09-chatgpt-sites-lets-you-turn-your-work-or-ideas-into-an-interactive-website-or-li|ChatGPT
-    Sites lets you turn your work or ideas into an interactive website…]]'
+  first_in_tracked: '[[Changes/Notion/2022-05-10-bring-files-from-pitch-amplitude-grid-hex-into-notion|Bring
+    files from Pitch, Amplitude, GRID & Hex into Notion]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 117
+  lag_days: 1638
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: e0f772c59aeb99f43a53a61089b9e273b72e6ac4a355d579aae7dc00c5911dfe
+machine_hash: 039419d8ef89a860e9c49aeb2d99dc24f7a27db48d2c0d84c02f7c6d8dd2e013
 product: open-webui
 product_name: Open WebUI
 record:
@@ -46,8 +46,12 @@ record:
     lists, quotes…"
   type: change
 related_changes:
+- '[[Changes/ChatGPT/2026-06-08-interactive-charts-in-answers-chatgpt-can-now-turn-some-answers-into-rich-and-in|Interactive
+  charts in answers]]'
 - '[[Changes/ChatGPT/2026-07-09-chatgpt-sites-lets-you-turn-your-work-or-ideas-into-an-interactive-website-or-li|ChatGPT
   Sites lets you turn your work or ideas into an interactive website…]]'
+- '[[Changes/Qoder/2026-10-14-interactive-visualizations-agent-responses-in-local-tasks-can-now-display-intera|Interactive
+  visualizations: Agent responses in local tasks can now display…]]'
 source_release: '[[Releases/Open WebUI/open-webui-2026-11-03-v0-13-0-github-432661497-44290c10|open-webui-2026-11-03-v0-13-0-github-432661497-44290c10]]'
 source_type: github_releases
 theme: artifact-creation
@@ -60,6 +64,8 @@ type: change
 # 🧩 **Nested code previews.** Preview now opens code blocks inside lists, quotes…
 
 **Open WebUI** · 2026-11-03 · [[Themes/artifact-creation|Artifact Creation]] · [Official source](https://github.com/open-webui/open-webui/releases/tag/v0.13.0) · from [[Releases/Open WebUI/open-webui-2026-11-03-v0-13-0-github-432661497-44290c10|v0.13.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -94,13 +100,13 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Artifact Creation
 
-- Earlier: 2026-07-09 · ChatGPT · [[Changes/ChatGPT/2026-07-09-chatgpt-sites-lets-you-turn-your-work-or-ideas-into-an-interactive-website-or-li|ChatGPT Sites lets you turn your work or ideas into an interactive website…]]
+- Earlier: 2026-10-14 · Qoder · [[Changes/Qoder/2026-10-14-interactive-visualizations-agent-responses-in-local-tasks-can-now-display-intera|Interactive visualizations: Agent responses in local tasks can now display…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2026-07-09 · ChatGPT · [[Changes/ChatGPT/2026-07-09-chatgpt-sites-lets-you-turn-your-work-or-ideas-into-an-interactive-website-or-li|ChatGPT Sites lets you turn your work or ideas into an interactive website…]]
+- Earliest classified record in the tracked set (unreviewed): 2022-05-10 · Notion · [[Changes/Notion/2022-05-10-bring-files-from-pitch-amplitude-grid-hex-into-notion|Bring files from Pitch, Amplitude, GRID & Hex into Notion]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

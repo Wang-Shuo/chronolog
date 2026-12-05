@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 55331f78b3943477049574a114f0c981acd835def00a3d3f0bd7b93c14c5b543
+machine_hash: 7ca5ee04a64658451a296e716d224f4444b86ac48367a6e81bfe109bd4c25712
 product: synthesia
 product_name: Synthesia
 record:
@@ -61,6 +61,8 @@ type: change
 # Explore the new Voices page
 
 **Synthesia** · 2026-07-09 · [[Themes/voice|Voice and Audio]] · [Official source](https://www.synthesia.io/updates/explore-the-new-voices-page) · from [[Releases/Synthesia/synthesia-2026-07-09-https-www-synthesia-io-updates-explore-the-new-voices-page-f6e74808|Explore the new Voices page]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -77,13 +79,13 @@ type: change
 ## Nearby in Voice and Audio
 
 - Earlier: 2026-07-08 · ChatGPT · [[Changes/ChatGPT/2026-07-08-we-re-rolling-out-a-new-chatgpt-voice-experience-chatgpt-voice-is-now-powered-by|Introducing GPT-Live-1 in ChatGPT Voice]]
-- Later: 2026-07-10 · Superwhisper · [[Changes/Superwhisper/2026-07-10-improved-sound-effects-with-cleaner-audio-now-sounds-good-even-at-high-volume-on|Improved sound effects with cleaner audio, now sounds good even at high volume…]]
+- Later: 2026-07-09 · Wispr Flow · [[Changes/Wispr Flow/2026-07-09-canadian-english-desktop|Canadian English (Desktop)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: c14e5d1ef65ec700efbf7f75a8625ca2749d5af464c6604c80fa359f11bda6c8
+machine_hash: 7c7fb4ce592d768c27e1d4fb2a6b16365c3612cdbde6d6063a1cf029da2f4c54
 product: chatgpt
 product_name: ChatGPT
 record:
@@ -39,7 +39,8 @@ record:
   title: iOS widget (see below)
   type: change
 related_changes:
-- '[[Changes/Replit/2025-02-14-mobile-development|Mobile development]]'
+- '[[Changes/ChatGPT/2025-02-14-updated-launch-animations-and-composer-design-on-android|Updated
+  launch animations and composer design on Android]]'
 - '[[Changes/AnythingLLM/2025-02-18-lastly-we-skipped-a-few-docker-versions-to-make-docker-desktop-the-same-release|Lastly,
   we skipped a few Docker versions to make Docker = Desktop the same release…]]'
 - "[[Changes/Open WebUI/2025-02-20-mobile-hover-issue-resolved-users-can-now-edit-responses-smoothly-on-mobile-with|\U0001F4F1
@@ -55,6 +56,8 @@ type: change
 # iOS widget (see below)
 
 **ChatGPT** · 2025-02-21 · [[Themes/mobile-desktop|Mobile and Desktop]] · [Official source](https://help.openai.com/en/articles/6825453-chatgpt-release-notes) · from [[Releases/ChatGPT/chatgpt-2025-02-21-1-6b86b273|1⁠.]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -79,7 +82,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

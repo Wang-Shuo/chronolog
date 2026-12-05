@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 48ab6e1a47d058aedfffee533e5d65f83545433d1400859a0ba34a1bc2f77dc9
+machine_hash: 850cacf42db4fb1679bde94712a69a0cb255ce40ac742d81dfc018eb98dfc23d
 product: codex-cli
 product_name: Codex CLI
 record:
@@ -44,11 +44,12 @@ record:
   title: 2 Collaboration changes in rust-v0.162.0
   type: change
 related_changes:
-- '[[Changes/Claude/2026-10-07-monthly-api-credits-for-max-and-team-plans|Monthly
-  API credits for Max and Team plans]]'
+- '[[Changes/Synthesia/2026-10-01-automatically-label-every-video-your-team-creates-as-ai-generated-so-you-can-mee|Label
+  every video with an AI content watermark]]'
+- '[[Changes/v0/2026-10-06-personal-v0-accounts-are-now-team-workspaces-giving-everyone-access-to-v0-s-coll|Personal
+  accounts are now team workspaces]]'
 - '[[Changes/Codex CLI/2026-10-07-2-collaboration-changes-in-rust-v0-161-0|2 Collaboration
   changes in rust-v0.161.0]]'
-- '[[Changes/Devin/2026-10-07-microsoft-teams|Microsoft Teams]]'
 source_release: '[[Releases/Codex CLI/codex-cli-2026-10-08-rust-v0-162-0-github-407151970-b80d60db|codex-cli-2026-10-08-rust-v0-162-0-github-407151970-b80d60db]]'
 source_type: github_releases
 theme: collaboration
@@ -60,6 +61,8 @@ type: change
 # 2 Collaboration changes in rust-v0.162.0
 
 **Codex CLI** · 2026-10-08 · [[Themes/collaboration|Collaboration]] · Digest · [Official source](https://github.com/openai/codex/releases/tag/rust-v0.162.0) · from [[Releases/Codex CLI/codex-cli-2026-10-08-rust-v0-162-0-github-407151970-b80d60db|0.162.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -94,14 +97,14 @@ Source: https://github.com/openai/codex/releases/tag/rust-v0.162.0
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Collaboration
 
-- Earlier: 2026-10-07 · Devin · [[Changes/Devin/2026-10-07-microsoft-teams|Microsoft Teams]]
+- Earlier: 2026-10-07 · Codex CLI · [[Changes/Codex CLI/2026-10-07-2-collaboration-changes-in-rust-v0-161-0|2 Collaboration changes in rust-v0.161.0]]
 - Later: 2026-10-08 · Midjourney · [[Changes/Midjourney/2026-10-08-shared-folders|SHARED FOLDERS]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
+- Earliest classified record in the tracked set (unreviewed): 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: a5467f78679256a9fc8042e6e8f6aada0da1bc81f2d282ac4528586c2b973f46
+machine_hash: a26beb21d8c87c6684f7b2453e434904a7b4201ce199ea03645240aad15a5804
 product: descript
 product_name: Descript
 record:
@@ -72,6 +72,8 @@ type: change
 # You can hear a before and after sample below
 
 **Descript** · 2025-02-04 · [[Themes/voice|Voice and Audio]] · [Official source](https://feedback.descript.com/changelog/enterprise-users-get-ready-improved-custom-ai-speakers) · from [[Releases/Descript/descript-2025-02-04-67a23b91579cdd7886863af8-b12796a1|Enterprise users get ready - improved custom AI Speakers]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -84,7 +86,7 @@ type: change
 ## Also in this release
 
 - [[Changes/Descript/2025-02-04-these-upgrades-also-bring-faster-text-to-speech-generation-and-add-support-for-c|These upgrades also bring faster text-to-speech generation, and add support…]] · Reliability and Performance
-- [[Changes/Descript/2025-02-04-for-enterprise-users|For Enterprise users]] · Enterprise and Administration
+- [[Changes/Descript/2025-02-04-for-enterprise-users|For Enterprise users]] · Voice and Audio
 - [[Changes/Descript/2025-02-04-if-you-prefer-to-opt-out-you-can-let-us-know-by-submitting-a-ticket-to-our-suppo|If you prefer to opt out you can let us know by submitting a ticket to our support…]] · Collaboration
 <!-- chronolog:end -->
 
@@ -92,13 +94,13 @@ type: change
 ## Nearby in Voice and Audio
 
 - Earlier: 2025-01-29 · AnythingLLM · [[Changes/AnythingLLM/2025-01-29-audio-file-validations-by-shatfield4-in-https-github-com-mintplex-labs-anything|Audio file validations]]
-- Later: 2025-02-13 · Open WebUI · [[Changes/Open WebUI/2025-02-13-kokoro-js-tts-support-a-new-on-device-high-quality-text-to-speech-engine-has-bee|🎤 Kokoro-JS TTS Support]]
+- Later: 2025-02-11 · Descript · [[Changes/Descript/2025-02-11-exclusive-to-business-and-enterprise-users-improved-custom-ai-speakers|Exclusive to Business and Enterprise users — improved custom AI speakers]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

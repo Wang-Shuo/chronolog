@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 2eaa02ad976529bbb8df81c34f8649d78dcedf9f3559712c53ac396f060a652f
+machine_hash: 00b4cd78ea5c5f95774b9814f061850e37fe5d5f280fd86fe2034515693e9ac6
 product: devin
 product_name: Devin
 record:
@@ -65,10 +65,9 @@ record:
   title: Settings Dialogs Use the Updated Form Styling
   type: change
 related_changes:
-- '[[Changes/Devin/2026-10-02-compact-automation-cards-in-chat|Compact Automation
-  Cards in Chat]]'
 - '[[Changes/Claude Code/2026-10-05-changed-background-sessions-whose-scheduled-task-is-gone-they-now-move-to-comple|Changed
   background sessions whose scheduled task is gone]]'
+- '[[Changes/Devin/2026-10-05-microsoft-teams-improvements|Microsoft Teams Improvements]]'
 - '[[Changes/OpenHands/2026-10-06-5-automation-and-scheduling-changes-in-v1-25-0|5
   Automation and Scheduling changes in v1.25.0]]'
 source_release: '[[Releases/Devin/devin-2026-10-07-2026-10-07-b6b5dd50|devin-2026-10-07-2026-10-07-b6b5dd50]]'
@@ -82,6 +81,8 @@ type: change
 # Settings Dialogs Use the Updated Form Styling
 
 **Devin** · 2026-10-07 · [[Themes/automation-scheduling|Automation and Scheduling]] · Launch · [Official source](https://docs.devin.ai/release-notes/2026) · from [[Releases/Devin/devin-2026-10-07-2026-10-07-b6b5dd50|Devin updates — 2026-10-07]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -100,7 +101,7 @@ type: change
 - [[Changes/Devin/2026-10-07-analytics|Analytics]] · Editor Experience
 - [[Changes/Devin/2026-10-07-private-key-strings-are-redacted-more-aggressively|Private Key Strings Are Redacted More Aggressively]] · Developer Workflow
 - [[Changes/Devin/2026-10-07-devin-review-permissions|Devin Review Permissions]] · Safety and Privacy
-- [[Changes/Devin/2026-10-07-microsoft-teams|Microsoft Teams]] · Collaboration
+- [[Changes/Devin/2026-10-07-microsoft-teams|Microsoft Teams]] · Interface Experience
 - [[Changes/Devin/2026-10-07-notification-inbox|Notification Inbox]] · Interface Experience
 - [[Changes/Devin/2026-10-07-preview-chips-are-links|Preview Chips Are Links]] · Editor Experience
 - [[Changes/Devin/2026-10-07-slack|Slack]] · Files and Data
@@ -118,7 +119,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-change-gain-with-volume-automation|Change gain, with volume automation]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-change-gain-with-volume-automation|Change gain, with volume automation]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

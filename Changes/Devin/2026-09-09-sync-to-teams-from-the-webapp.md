@@ -1,24 +1,23 @@
 ---
 card_id: devin-2026-09-09-5463fd
 date: '2026-09-09'
-description: 'Devin · 2026-09-09 · Collaboration: Sessions connected to a Teams chat
-  can turn syncing on and off from the composer, the sidebar, and the command palette,
-  the…'
+description: 'Devin · 2026-09-09 · Interface Experience: Sessions connected to a Teams
+  chat can turn syncing on and off from the composer, the sidebar, and the command…'
 diffusion:
-  first_in_tracked: '[[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create
-    a team here: (source link)]]'
+  first_in_tracked: '[[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed
+    Sidebar]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 2798
+  lag_days: 2705
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
-  theme: collaboration
+  theme: interface-experience
   tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 652ddfcd32e436c99c6c687ab4ec2ec8444418d2b2489f46c027cc4243dbf0be
+machine_hash: 8353470fdb24050894ca8e1d4d5266e05b4be721fc73df8cd4f5f1dadec4cfef
 product: devin
 product_name: Devin
 record:
@@ -40,18 +39,20 @@ record:
   slug: sync-to-teams-from-the-webapp
   source_release: devin-2026-09-09-2026-09-09-1af9b744
   source_type: devin_changelog
-  theme: collaboration
+  theme: interface-experience
+  theme_resolution: semantic-boundary-review-v1
   title: Sync to Teams from the Webapp
   type: change
 related_changes:
-- '[[Changes/ChatGPT/2026-09-09-shared-folders-and-ownership|Shared folders and ownership]]'
-- '[[Changes/ChatGPT/2026-09-09-library-sharing-lets-you-share-files-and-folders-in-chatgpt-choose-who-can-acces|Library
-  sharing lets you share files and folders in ChatGPT, choose who can access…]]'
-- '[[Changes/Codex CLI/2026-09-09-6-collaboration-changes-in-rust-v0-154-0|6 Collaboration
-  changes in rust-v0.154.0]]'
+- '[[Changes/Claude Code/2026-09-09-improved-the-diff-panel-it-no-longer-flashes-0-files-changed-and-a-spinner-befor|Improved
+  the /diff panel]]'
+- '[[Changes/Codex CLI/2026-09-09-4-interface-experience-changes-in-rust-v0-154-0|4
+  Interface Experience changes in rust-v0.154.0]]'
+- '[[Changes/Devin/2026-09-09-slack-controls-in-the-sidebar|Slack Controls in the
+  Sidebar]]'
 source_release: '[[Releases/Devin/devin-2026-09-09-2026-09-09-1af9b744|devin-2026-09-09-2026-09-09-1af9b744]]'
 source_type: devin_changelog
-theme: collaboration
+theme: interface-experience
 title: Sync to Teams from the Webapp
 type: change
 ---
@@ -59,7 +60,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # Sync to Teams from the Webapp
 
-**Devin** · 2026-09-09 · [[Themes/collaboration|Collaboration]] · Launch · [Official source](https://docs.devin.ai/release-notes/2026) · from [[Releases/Devin/devin-2026-09-09-2026-09-09-1af9b744|Devin updates — 2026-09-09]]
+**Devin** · 2026-09-09 · [[Themes/interface-experience|Interface Experience]] · Launch · [Official source](https://docs.devin.ai/release-notes/2026) · from [[Releases/Devin/devin-2026-09-09-2026-09-09-1af9b744|Devin updates — 2026-09-09]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -94,16 +97,16 @@ type: change
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Collaboration
+## Nearby in Interface Experience
 
-- Earlier: 2026-09-09 · Codex CLI · [[Changes/Codex CLI/2026-09-09-6-collaboration-changes-in-rust-v0-154-0|6 Collaboration changes in rust-v0.154.0]]
-- Later: 2026-09-10 · Dify · [[Changes/Dify/2026-09-10-3-collaboration-changes-in-1-17-1|3 Collaboration changes in 1.17.1]]
+- Earlier: 2026-09-09 · Codex CLI · [[Changes/Codex CLI/2026-09-09-4-interface-experience-changes-in-rust-v0-154-0|4 Interface Experience changes in rust-v0.154.0]]
+- Later: 2026-09-09 · Google Antigravity · [[Changes/Google Antigravity/2026-09-09-5-interface-experience-changes-in-hub-v2-13-0-introducing-new-documents|5 Interface Experience changes in HUB v2.13.0 — Introducing new Documents…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

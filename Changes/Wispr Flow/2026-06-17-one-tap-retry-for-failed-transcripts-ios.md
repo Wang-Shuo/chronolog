@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 79c2b177fc42c99f58c80876cfe5936aa7ee552eeb76cc3afe7588bdb30a1512
+machine_hash: 0a15e4cf0d141b1ea10afd92a4a776497598a129d60426ab0494af9e51a3bd4b
 product: wispr-flow
 product_name: Wispr Flow
 record:
@@ -52,12 +52,12 @@ record:
   title: One-Tap Retry for Failed Transcripts (iOS)
   type: change
 related_changes:
+- '[[Changes/Windsurf/2026-06-16-the-3-2-series-brings-devin-local-enhancements-and-continued-devin-desktop-polis|The
+  3.2 series brings Devin Local enhancements and continued Devin Desktop polish]]'
+- '[[Changes/Claude Code/2026-06-17-2-mobile-and-desktop-changes-in-v2-1-181|2 Mobile
+  and Desktop changes in v2.1.181]]'
 - '[[Changes/OpenCode/2026-06-17-desktop-the-new-desktop-file-and-folder-picker-is-faster-and-easier-to-navigate|Desktop
   The new desktop file and folder picker is faster and easier to navigate…]]'
-- '[[Changes/Wispr Flow/2026-06-17-updated-data-controls-desktop|Updated data controls
-  (Desktop)]]'
-- '[[Changes/Wispr Flow/2026-06-17-a-more-reliable-wispr-flow-desktop|A more reliable
-  Wispr Flow (Desktop)]]'
 source_release: '[[Releases/Wispr Flow/wispr-flow-2026-06-17-2026-06-17-95ed7bc8|wispr-flow-2026-06-17-2026-06-17-95ed7bc8]]'
 source_type: wispr_flow_changelog
 theme: mobile-desktop
@@ -69,6 +69,8 @@ type: change
 # One-Tap Retry for Failed Transcripts (iOS)
 
 **Wispr Flow** · 2026-06-17 · [[Themes/mobile-desktop|Mobile and Desktop]] · Launch · [Official source](https://wisprflow.ai/whats-new#june-17-2026) · from [[Releases/Wispr Flow/wispr-flow-2026-06-17-2026-06-17-95ed7bc8|Wispr Flow updates — 2026-06-17]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -82,10 +84,10 @@ type: change
 <!-- chronolog:begin region="context" -->
 ## Also in this release
 
-- [[Changes/Wispr Flow/2026-06-17-updated-data-controls-desktop|Updated data controls (Desktop)]] · Mobile and Desktop
-- [[Changes/Wispr Flow/2026-06-17-a-more-reliable-wispr-flow-desktop|A more reliable Wispr Flow (Desktop)]] · Mobile and Desktop
+- [[Changes/Wispr Flow/2026-06-17-updated-data-controls-desktop|Updated data controls (Desktop)]] · Safety and Privacy
+- [[Changes/Wispr Flow/2026-06-17-a-more-reliable-wispr-flow-desktop|A more reliable Wispr Flow (Desktop)]] · Voice and Audio
 - [[Changes/Wispr Flow/2026-06-17-smarter-faster-backspace-ios|Smarter, Faster Backspace (iOS)]] · Reliability and Performance
-- [[Changes/Wispr Flow/2026-06-17-always-on-live-dictation-timer-ios|Always-On Live Dictation Timer (iOS)]] · Voice and Audio
+- [[Changes/Wispr Flow/2026-06-17-always-on-live-dictation-timer-ios|Always-On Live Dictation Timer (iOS)]] · Interface Experience
 - [[Changes/Wispr Flow/2026-06-17-never-lose-a-dictation-again-ios|Never Lose a Dictation Again (iOS)]] · Voice and Audio
 <!-- chronolog:end -->
 
@@ -99,7 +101,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

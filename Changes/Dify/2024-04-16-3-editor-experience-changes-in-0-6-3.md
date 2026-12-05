@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: f2dc568f3e9dc8f560d9d568e1bbf4b73a8a0614e0735a99a5fac7be50e7e294
+machine_hash: a4a2dda60fef147a90ba467a976d07a4dab961ed0756e75e0c560bfb7b18afff
 product: dify
 product_name: Dify
 record:
@@ -59,6 +59,8 @@ type: change
 # 3 Editor Experience changes in 0.6.3
 
 **Dify** · 2024-04-16 · [[Themes/editor-experience|Editor Experience]] · Digest · [Official source](https://github.com/langgenius/dify/releases/tag/0.6.3) · from [[Releases/Dify/dify-2024-04-16-0-6-3-github-151300363-b9531748|v0.6.3]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,13 +89,13 @@ Source: https://github.com/langgenius/dify/releases/tag/0.6.3
 ## Nearby in Editor Experience
 
 - Earlier: 2024-04-12 · Suno · [[Changes/Suno/2024-04-12-2-click-edit-profile|2️⃣ Click Edit Profile]]
-- Later: 2024-04-19 · Superwhisper · [[Changes/Superwhisper/2024-04-19-rename-speakers-tab-to-segments|Rename speakers tab to Segments]]
+- Later: 2024-04-24 · Aider · [[Changes/Aider/2024-04-24-allow-repo-map-for-whole-edit-format|Allow repo map for "whole" edit format]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

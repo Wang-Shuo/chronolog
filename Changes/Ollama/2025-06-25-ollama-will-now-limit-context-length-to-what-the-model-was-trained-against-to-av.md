@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: f8cea4a93d29cbe7933129fb49eae3126de2fa9646b51fd34fd9a25eb8d3eee6
+machine_hash: 70e6861f893e2c3c0b3a7c5903371780208f2fce032c387b4fe9c4e57c88f2ac
 product: ollama
 product_name: Ollama
 record:
@@ -73,6 +73,8 @@ type: change
 # Ollama will now limit context length to what the model was trained against to avoid…
 
 **Ollama** · 2025-06-25 · [[Themes/context-window|Context Window]] · [Official source](https://github.com/ollama/ollama/releases/tag/v0.9.3) · from [[Releases/Ollama/ollama-2025-06-25-v0-9-3-github-227503130-2fa7ce35|v0.9.3]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -97,7 +99,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

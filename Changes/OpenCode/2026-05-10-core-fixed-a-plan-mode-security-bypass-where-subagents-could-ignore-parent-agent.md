@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: change
-machine_hash: 558fac0ef2bc7f3e8bcdfb4a9c94c2a602b07c53bc4bb288263cd35b5a711a18
+machine_hash: 831972e9548475e18461c3decf68669cd5ff403a7fb2e5dc696fa14db697d50f
 product: opencode
 product_name: OpenCode
 record:
@@ -54,7 +54,8 @@ record:
   title: Core Fixed a Plan Mode security bypass where subagents could ignore parent-agent…
   type: change
 related_changes:
-- '[[Changes/Replit/2026-05-08-agent|Agent]]'
+- '[[Changes/Replit/2026-05-08-new-animated-icons-for-agent-modes|New animated icons
+  for Agent modes]]'
 - '[[Changes/Replit/2026-05-08-agent-accepts-svg-uploads|Agent accepts SVG uploads]]'
 - '[[Changes/OpenCode/2026-05-09-core-added-the-scout-agent-for-repo-research-docs-lookup-and-dependency-source-i|Core
   Added the Scout agent for repo research, docs lookup, and dependency-source…]]'
@@ -69,6 +70,8 @@ type: change
 # Core Fixed a Plan Mode security bypass where subagents could ignore parent-agent…
 
 **OpenCode** · 2026-05-10 · [[Themes/agent-mode|Agent Mode]] · [Official source](https://opencode.ai/changelog/v1.14.46) · from [[Releases/OpenCode/opencode-2026-05-10-v1-14-46-48f462e4|v1.14.46]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -96,7 +99,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

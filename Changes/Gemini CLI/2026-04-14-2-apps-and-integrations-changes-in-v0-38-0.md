@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 5d44c9613f3c024c7f7250da73a145989f45212a796c82eb3167e9f8628cc4d6
+machine_hash: 3b15b4b8d21b8374f510dfd49e6171e133f985888f4825eccca1cf6ead59f1b0
 product: gemini-cli
 product_name: Gemini CLI
 record:
@@ -44,7 +44,8 @@ record:
   title: 2 Apps and Integrations changes in v0.38.0
   type: change
 related_changes:
-- '[[Changes/ElevenLabs/2026-04-13-sdk-releases|SDK Releases]]'
+- '[[Changes/Claude Code/2026-04-13-3-apps-and-integrations-changes-in-v2-1-105|3
+  Apps and Integrations changes in v2.1.105]]'
 - '[[Changes/GitHub Copilot CLI/2026-04-13-5-apps-and-integrations-changes-in-v1-0-25|5
   Apps and Integrations changes in v1.0.25]]'
 - '[[Changes/GitHub Copilot CLI/2026-04-13-you-can-now-remote-control-your-cli-sessions-using-remote-or-remote|Remote
@@ -60,6 +61,8 @@ type: change
 # 2 Apps and Integrations changes in v0.38.0
 
 **Gemini CLI** · 2026-04-14 · [[Themes/apps-integrations|Apps and Integrations]] · Digest · [Official source](https://github.com/google-gemini/gemini-cli/releases/tag/v0.38.0) · from [[Releases/Gemini CLI/gemini-cli-2026-04-14-v0-38-0-github-309093275-47df3672|Release v0.38.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -95,7 +98,7 @@ Source: https://github.com/google-gemini/gemini-cli/releases/tag/v0.38.0
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

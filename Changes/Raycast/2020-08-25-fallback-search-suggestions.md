@@ -1,23 +1,23 @@
 ---
 card_id: raycast-2020-08-25-1b0c10
 date: '2020-08-25'
-description: 'Raycast · 2020-08-25 · Developer Workflow: Sometimes, you can''t find
+description: 'Raycast · 2020-08-25 · Interface Experience: Sometimes, you can''t find
   what you''re looking for in the root search of Raycast. Now you see a list of fallback…'
 diffusion:
-  first_in_tracked: '[[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter
-    Colors]]'
+  first_in_tracked: '[[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed
+    Sidebar]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 714
+  lag_days: 499
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
-  theme: developer-workflow
+  theme: interface-experience
   tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 5bf972baea92fca5b29732b26f66e69f2baea71e867d6f5a7dc16284881930a4
+machine_hash: 430424f15ea78fd5e28c2da46d0db0150f5e01a53a4c52cf606498dbdd169d31
 product: raycast
 product_name: Raycast
 record:
@@ -42,20 +42,19 @@ record:
   slug: fallback-search-suggestions
   source_release: raycast-2020-08-25-macos-v1-0-24-3-a3f89acc
   source_type: raycast_changelog
-  theme: developer-workflow
-  theme_matches: []
-  theme_resolution: manual-semantic-rule-v1
+  theme: interface-experience
+  theme_resolution: semantic-boundary-review-v1
   title: Fallback search suggestions
   type: change
 related_changes:
-- '[[Changes/Raycast/2020-08-03-new-store-your-email-address-in-the-send-feedback-command-less-typing-for-you-mo|New:
-  Store your email address in the Send Feedback command]]'
-- '[[Changes/Raycast/2020-08-03-clipboard-history|Clipboard History]]'
-- '[[Changes/Raycast/2020-08-03-new-the-update-flow-got-nicely-integrated-in-raycast-new-updates-show-up-on-the|New:
-  The update flow got nicely integrated in Raycast]]'
+- '[[Changes/Raycast/2020-08-17-smarter-root-search|Smarter Root Search]]'
+- "[[Changes/Notion/2020-08-18-switch-between-your-work-account-personal-account-use-notion-with-multiple-email|Switch
+  between your work account & personal account \U0001F504 Use Notion with multiple
+  emails?]]"
+- '[[Changes/Raycast/2020-08-25-slack-community|Slack community]]'
 source_release: '[[Releases/Raycast/raycast-2020-08-25-macos-v1-0-24-3-a3f89acc|raycast-2020-08-25-macos-v1-0-24-3-a3f89acc]]'
 source_type: raycast_changelog
-theme: developer-workflow
+theme: interface-experience
 title: Fallback search suggestions
 type: change
 ---
@@ -63,7 +62,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # Fallback search suggestions
 
-**Raycast** · 2020-08-25 · [[Themes/developer-workflow|Developer Workflow]] · Launch · [Official source](https://www.raycast.com/changelog/macos-v1/0-24-3) · from [[Releases/Raycast/raycast-2020-08-25-macos-v1-0-24-3-a3f89acc|Raycast macos-v1 0.24.3]]
+**Raycast** · 2020-08-25 · [[Themes/interface-experience|Interface Experience]] · Launch · [Official source](https://www.raycast.com/changelog/macos-v1/0-24-3) · from [[Releases/Raycast/raycast-2020-08-25-macos-v1-0-24-3-a3f89acc|Raycast macos-v1 0.24.3]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -81,16 +82,16 @@ type: change
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Developer Workflow
+## Nearby in Interface Experience
 
-- Earlier: 2020-08-03 · Raycast · [[Changes/Raycast/2020-08-03-new-the-update-flow-got-nicely-integrated-in-raycast-new-updates-show-up-on-the|New: The update flow got nicely integrated in Raycast]]
-- Later: 2020-09-02 · Notion · [[Changes/Notion/2020-09-02-new-slash-command-shortcut-create-a-link-to-page-block-with-the-slash-command-lt|New slash command shortcut]]
+- Earlier: 2020-08-18 · Notion · [[Changes/Notion/2020-08-18-switch-between-your-work-account-personal-account-use-notion-with-multiple-email|Switch between your work account & personal account 🔄 Use Notion with multiple emails?]]
+- Later: 2020-09-02 · Notion · [[Changes/Notion/2020-09-02-polished-some-rough-edges-on-the-full-template-gallery-button-at-the-bottom-righ|Polished some rough edges on the ↗ Full template gallery button at the bottom right…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

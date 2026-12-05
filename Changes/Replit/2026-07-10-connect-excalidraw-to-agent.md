@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: launch
-machine_hash: 08e00505df1e78c521dae9ad2fa3d9f7b41333de7f09d4aa8fbdd3ba8d7e841e
+machine_hash: 868ff93465ba0dc5e94dd26eee72f05ad66729b6edbe1b76b9d9571cb710b445
 product: replit
 product_name: Replit
 record:
@@ -63,6 +63,8 @@ type: change
 # Connect Excalidraw to Agent
 
 **Replit** · 2026-07-10 · [[Themes/agent-mode|Agent Mode]] · Launch · [Official source](https://docs.replit.com/updates/2026/07/10/changelog) · from [[Releases/Replit/replit-2026-07-10-2026-07-10-b0b0aa18|Replit updates — 2026-07-10]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -88,7 +90,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

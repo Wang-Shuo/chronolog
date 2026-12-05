@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 7f4840faf9ea6365645c24a0f60270780301f7ff6e6287812ca9c5cfe1b746d0
+machine_hash: 87a04bfcdc88b17fad71781426e0a27f7e3a44cc2a686e32c34693c98b0fda04
 product: kimi-code
 product_name: Kimi Code
 record:
@@ -43,11 +43,12 @@ record:
   title: Group the default model dropdown in web settings by provider
   type: change
 related_changes:
-- '[[Changes/ElevenLabs/2026-06-15-introducing-music-v2|Introducing Music v2]]'
 - '[[Changes/Kimi Code/2026-06-15-2-model-support-changes-in-kimi-code-0-15-0|2 Model
   Support changes in Kimi Code 0.15.0]]'
 - '[[Changes/Midjourney/2026-06-16-use-preview-to-test-new-features|Use --preview
   to test new features]]'
+- '[[Changes/Z.ai API/2026-06-16-achieves-open-source-sota-performance-on-coding-and-long-horizon-task-benchmarks|Achieves
+  open-source SOTA performance on coding and long-horizon task benchmarks…]]'
 source_release: '[[Releases/Kimi Code/kimi-code-2026-06-17-0-17-1-529d65d3|kimi-code-2026-06-17-0-17-1-529d65d3]]'
 source_type: kimi_code_changelog
 theme: model-support
@@ -59,6 +60,8 @@ type: change
 # Group the default model dropdown in web settings by provider
 
 **Kimi Code** · 2026-06-17 · [[Themes/model-support|Model Support]] · [Official source](https://github.com/MoonshotAI/kimi-code/blob/main/docs/en/release-notes/changelog.md) · from [[Releases/Kimi Code/kimi-code-2026-06-17-0-17-1-529d65d3|Kimi Code 0.17.1 (2026-06-17)]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -77,14 +80,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Model Support
 
-- Earlier: 2026-06-16 · Midjourney · [[Changes/Midjourney/2026-06-16-use-preview-to-test-new-features|Use --preview to test new features]]
+- Earlier: 2026-06-16 · Z.ai API · [[Changes/Z.ai API/2026-06-16-achieves-open-source-sota-performance-on-coding-and-long-horizon-task-benchmarks|Achieves open-source SOTA performance on coding and long-horizon task benchmarks…]]
 - Later: 2026-06-17 · Ollama · [[Changes/Ollama/2026-06-17-command-a-and-north-family-models-now-run-on-apple-silicon-with-the-mlx-engine|Command A and North family models now run on Apple Silicon with the MLX engine]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

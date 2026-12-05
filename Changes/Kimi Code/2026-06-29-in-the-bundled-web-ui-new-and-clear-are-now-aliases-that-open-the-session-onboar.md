@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 784d50911bac81ec157f356c4aa6d83b34234cefe9793b2ae74c67697dc05222
+machine_hash: 1423fc60f50d50d03729519d2a50fa81674f0674b95b2271e6a7c7bae08b4580
 product: kimi-code
 product_name: Kimi Code
 record:
@@ -49,10 +49,11 @@ record:
     session…
   type: change
 related_changes:
+- '[[Changes/OpenCode/2026-06-25-11-mobile-and-desktop-changes-in-v1-17-11|11 Mobile
+  and Desktop changes in v1.17.11]]'
 - '[[Changes/Claude Code/2026-06-29-improved-background-session-reliability-long-running-commands-and-workflows-now|Improved
   background session reliability]]'
 - '[[Changes/ElevenLabs/2026-06-29-ios-sdk|iOS SDK]]'
-- '[[Changes/ElevenLabs/2026-06-29-android-sdk|Android SDK]]'
 source_release: '[[Releases/Kimi Code/kimi-code-2026-06-29-0-20-2-a1391f13|kimi-code-2026-06-29-0-20-2-a1391f13]]'
 source_type: kimi_code_changelog
 theme: mobile-desktop
@@ -64,6 +65,8 @@ type: change
 # In the bundled web UI, `/new` and `/clear` are now aliases that open the session…
 
 **Kimi Code** · 2026-06-29 · [[Themes/mobile-desktop|Mobile and Desktop]] · [Official source](https://github.com/MoonshotAI/kimi-code/blob/main/docs/en/release-notes/changelog.md) · from [[Releases/Kimi Code/kimi-code-2026-06-29-0-20-2-a1391f13|Kimi Code 0.20.2 (2026-06-29)]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -81,7 +84,7 @@ type: change
 - [[Changes/Kimi Code/2026-06-29-remove-the-sessions-slash-command-from-the-web-ui-the-sidebar-already-covers-ses|Remove the /sessions slash command from the web UI]] · Search and Browsing
 - [[Changes/Kimi Code/2026-06-29-2-context-window-changes-in-kimi-code-0-20-2|2 Context Window changes in Kimi Code 0.20.2]] · Context Window
 - [[Changes/Kimi Code/2026-06-29-2-interface-experience-changes-in-kimi-code-0-20-2|2 Interface Experience changes in Kimi Code 0.20.2]] · Interface Experience
-- [[Changes/Kimi Code/2026-06-29-add-kimi-code-custom-headers-for-custom-outbound-llm-request-headers-and-send-th|Add KIMI_CODE_CUSTOM_HEADERS for custom outbound LLM request headers, and send…]] · Agent Mode
+- [[Changes/Kimi Code/2026-06-29-add-kimi-code-custom-headers-for-custom-outbound-llm-request-headers-and-send-th|Add KIMI_CODE_CUSTOM_HEADERS for custom outbound LLM request headers, and send…]] · Reliability and Performance
 - [[Changes/Kimi Code/2026-06-29-scope-the-web-composer-s-up-down-input-history-to-the-current-session-instead-of|Scope the web composer's up/down input history to the current session instead…]] · Collaboration
 - [[Changes/Kimi Code/2026-06-29-support-the-anthropic-compatible-protocol-for-kimi-code-including-video-input|Support the Anthropic-compatible protocol for Kimi Code, including video input]] · Multimodal Input
 - [[Changes/Kimi Code/2026-06-29-8-other-changes-in-kimi-code-0-20-2|8 other changes in Kimi Code 0.20.2]] · Other changes
@@ -90,14 +93,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Mobile and Desktop
 
-- Earlier: 2026-06-29 · ElevenLabs · [[Changes/ElevenLabs/2026-06-29-android-sdk|Android SDK]]
-- Later: 2026-06-29 · Lovable · [[Changes/Lovable/2026-06-29-fewer-taps-to-attach-images-on-mobile|Fewer taps to attach images on mobile]]
+- Earlier: 2026-06-29 · ElevenLabs · [[Changes/ElevenLabs/2026-06-29-ios-sdk|iOS SDK]]
+- Later: 2026-06-29 · Open WebUI · [[Changes/Open WebUI/2026-06-29-4-mobile-and-desktop-changes-in-v0-10-0|4 Mobile and Desktop changes in v0.10.0]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

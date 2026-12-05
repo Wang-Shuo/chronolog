@@ -8,7 +8,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: a509f49df5dc9e12819f9f617c293bd34d6cefd9e325e706575c783bb5888519
+machine_hash: 620dcdc652b3601ca2bb2f2d7a3aed1d41e6497febd70e6573c4b49a5fad89c8
 product: gemini-cli
 product_name: Gemini CLI
 record:
@@ -168,7 +168,7 @@ Source: https://github.com/google-gemini/gemini-cli/releases/tag/v0.19.0
 - [[Changes/Gemini CLI/2025-12-02-restore-bracketed-paste-mode-after-external-editor-exit-by-scidomino-in-https-gi|Restore bracketed paste mode after external editor exit]] · Editor Experience
 - [[Changes/Gemini CLI/2025-12-02-9-apps-and-integrations-changes-in-v0-19-0|9 Apps and Integrations changes in v0.19.0]] · Apps and Integrations
 - [[Changes/Gemini CLI/2025-12-02-5-model-support-changes-in-v0-19-0|5 Model Support changes in v0.19.0]] · Model Support
-- [[Changes/Gemini CLI/2025-12-02-improve-code-coverage-for-cli-src-ui-privacy-package-by-megha1188-in-https-githu|Improve code coverage for cli/src/ui/privacy package]] · Safety and Privacy
+- [[Changes/Gemini CLI/2025-12-02-improve-code-coverage-for-cli-src-ui-privacy-package-by-megha1188-in-https-githu|Improve code coverage for cli/src/ui/privacy package]] · Developer Workflow
 - [[Changes/Gemini CLI/2025-12-02-4-developer-workflow-changes-in-v0-19-0|4 Developer Workflow changes in v0.19.0]] · Developer Workflow
 <!-- chronolog:end -->
 

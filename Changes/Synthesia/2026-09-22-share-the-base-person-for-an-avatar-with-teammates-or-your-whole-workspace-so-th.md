@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 4fcebb6dd5a4596b2453039831e35bba76c8e058b6d42180f8decf11e5c331c0
+machine_hash: a46cdffa1ebf88e0e65e41fdbf6fcee6aac2b27679d356389730723755b4a371
 product: synthesia
 product_name: Synthesia
 record:
@@ -65,6 +65,8 @@ type: change
 # Share customizable avatars with your team
 
 **Synthesia** · 2026-09-22 · [[Themes/collaboration|Collaboration]] · [Official source](https://www.synthesia.io/updates/share-customizable-avatars-with-your-team) · from [[Releases/Synthesia/synthesia-2026-09-22-https-www-synthesia-io-updates-share-customizable-avatars-with-y-6e59959e|Share customizable avatars with your team]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -81,13 +83,13 @@ type: change
 ## Nearby in Collaboration
 
 - Earlier: 2026-09-22 · OpenHands · [[Changes/OpenHands/2026-09-22-test-strengthen-shared-utility-behavior-by-aivong-openhands-in-https-github-com|test: strengthen shared utility behavior]]
-- Later: 2026-09-23 · Cursor · [[Changes/Cursor/2026-09-23-team-rules|Team rules]]
+- Later: 2026-09-23 · OpenClaw · [[Changes/OpenClaw/2026-09-23-16-collaboration-changes-in-v2026-9-6|16 Collaboration changes in v2026.9.6]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
+- Earliest classified record in the tracked set (unreviewed): 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

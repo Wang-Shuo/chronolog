@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 7a92f9137967d4cb3bc03af74d4d30cb3c615bf2060bbdb68a7d4b13ffa51b16
+machine_hash: 48272271d31f7a1a48b554dc05104e32422b2fb4a65edb3b06776bda4faca062
 product: heygen
 product_name: HeyGen
 record:
@@ -60,6 +60,8 @@ type: change
 # Long-form stability
 
 **HeyGen** · 2026-04-08 · [[Themes/reliability-performance|Reliability and Performance]] · Launch · [Official source](https://heygen.noticeable.news/publications/introducing-avatar-v) · from [[Releases/HeyGen/heygen-2026-04-08-https-heygen-noticeable-news-publications-introducing-avatar-v-d73d6177|Introducing Avatar V]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -84,7 +86,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

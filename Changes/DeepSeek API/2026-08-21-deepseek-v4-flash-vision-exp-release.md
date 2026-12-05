@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: fd37c5f9149c5f8c2d06e18a7dfdfd301826535a054af5c5162b659bcdde1403
+machine_hash: 73f5a7e4f785e4fbada7f2a3faf0b3bc194b7a69080c484ae59352bdb50d4b8f
 product: deepseek-api
 product_name: DeepSeek API
 record:
@@ -95,6 +95,8 @@ type: change
 # DeepSeek-V4-Flash-Vision-Exp Release
 
 **DeepSeek API** · 2026-08-21 · [[Themes/multimodal|Multimodal Input]] · Launch · [Official source](https://api-docs.deepseek.com/updates/#date-2026-08-21) · from [[Releases/DeepSeek API/deepseek-api-2026-08-21-2026-08-21-07917b7e|DeepSeek API updates — 2026-08-21]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -143,7 +145,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

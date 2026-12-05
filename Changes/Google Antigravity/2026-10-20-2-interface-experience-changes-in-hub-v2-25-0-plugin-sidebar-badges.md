@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 4c6451210c0335e1f2b76a65dabf44b321119d1fa98d526408bbff2bc7a4baba
+machine_hash: e58d9df640a1def787bc7f040da650bd2f3c78111119176f60a91836aa79ab61
 product: google-antigravity
 product_name: Google Antigravity
 record:
@@ -62,6 +62,8 @@ type: change
 # 2 Interface Experience changes in HUB v2.25.0 — Plugin sidebar badges…
 
 **Google Antigravity** · 2026-10-20 · [[Themes/interface-experience|Interface Experience]] · Digest · [Official source](https://antigravity.google/releases?tab=hub&version=2.25.0) · from [[Releases/Google Antigravity/google-antigravity-2026-10-20-rel-hub-2-25-0-e07e509d|HUB v2.25.0 — Plugin sidebar badges, window shortcuts, and reliability fixes]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -91,7 +93,7 @@ Source: https://antigravity.google/releases?tab=hub&version=2.25.0
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

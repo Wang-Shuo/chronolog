@@ -1,24 +1,23 @@
 ---
 card_id: windsurf-2026-09-10-ec974f
 date: '2026-09-10'
-description: 'Windsurf · 2026-09-10 · Mobile and Desktop: **Remote agent hosts:**
-  connect to agents over SSH from the location selector, with saved hosts, status
-  dots, and a…'
+description: 'Windsurf · 2026-09-10 · Memory and Personalization: **Remote agent hosts:**
+  connect to agents over SSH from the location selector, with saved hosts, status…'
 diffusion:
-  first_in_tracked: '[[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command
-    + R to insert a speaker label (ctrl + R on Windows)]]'
+  first_in_tracked: '[[Changes/ChatGPT/2023-07-20-we-re-starting-to-roll-out-custom-instructions-giving-you-more-control-over-chat-37833c|Custom
+    instructions are rolling out in beta]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 2860
+  lag_days: 1148
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
-  theme: mobile-desktop
+  theme: memory
   tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: launch
-machine_hash: 642011d424bf04aa2242a1714eac7ef5cf33cd1d03e2b757603783d193a256f8
+machine_hash: ad37013c82c9da707047dd759da26e27427ebf87a1d51330459a8ee61197d132
 product: windsurf
 product_name: Windsurf
 record:
@@ -65,19 +64,20 @@ record:
   slug: devin-desktop
   source_release: windsurf-2026-09-10-v3-10-23-4196ed90
   source_type: windsurf_changelog
-  theme: mobile-desktop
+  theme: memory
+  theme_resolution: semantic-boundary-review-v1
   title: Devin Desktop
   type: change
 related_changes:
-- '[[Changes/Superwhisper/2026-09-09-superwhisper-is-now-available-on-android-tap-the-floating-bubble-to-dictate-into|Superwhisper
-  is now available on Android]]'
-- '[[Changes/Dify/2026-09-10-skill-packages-built-on-windows-failed-with-a-misleading-error-a-skill-md-using|Skill
-  packages built on Windows failed with a misleading error. A SKILL.md…]]'
-- '[[Changes/Windsurf/2026-09-10-introducing-fusion-in-devin-desktop-and-devin-cli-https-exafunction-github-io-pu|!Introducing
-  Fusion in Devin Desktop and Devin…]]'
+- '[[Changes/Codex CLI/2026-09-09-2-memory-and-personalization-changes-in-rust-v0-154-0|2
+  Memory and Personalization changes in rust-v0.154.0]]'
+- '[[Changes/Claude Code/2026-09-10-2-memory-and-personalization-changes-in-v2-1-268|2
+  Memory and Personalization changes in v2.1.268]]'
+- '[[Changes/Dify/2026-09-10-2-memory-and-personalization-changes-in-1-17-1|2 Memory
+  and Personalization changes in 1.17.1]]'
 source_release: '[[Releases/Windsurf/windsurf-2026-09-10-v3-10-23-4196ed90|windsurf-2026-09-10-v3-10-23-4196ed90]]'
 source_type: windsurf_changelog
-theme: mobile-desktop
+theme: memory
 title: Devin Desktop
 type: change
 ---
@@ -85,7 +85,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # Devin Desktop
 
-**Windsurf** · 2026-09-10 · [[Themes/mobile-desktop|Mobile and Desktop]] · Launch · [Official source](https://docs.devin.ai/desktop/changelog#v3-10-23) · from [[Releases/Windsurf/windsurf-2026-09-10-v3-10-23-4196ed90|v3.10.23]]
+**Windsurf** · 2026-09-10 · [[Themes/memory|Memory and Personalization]] · Launch · [Official source](https://docs.devin.ai/desktop/changelog#v3-10-23) · from [[Releases/Windsurf/windsurf-2026-09-10-v3-10-23-4196ed90|v3.10.23]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -118,16 +120,16 @@ type: change
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Mobile and Desktop
+## Nearby in Memory and Personalization
 
-- Earlier: 2026-09-10 · Dify · [[Changes/Dify/2026-09-10-skill-packages-built-on-windows-failed-with-a-misleading-error-a-skill-md-using|Skill packages built on Windows failed with a misleading error. A SKILL.md…]]
-- Later: 2026-09-11 · Claude Code · [[Changes/Claude Code/2026-09-11-changed-skills-synced-from-claude-ai-in-cloud-sessions-to-be-named-anthropic-ski|Changed skills synced from claude.ai in cloud sessions to be named…]]
+- Earlier: 2026-09-10 · Dify · [[Changes/Dify/2026-09-10-2-memory-and-personalization-changes-in-1-17-1|2 Memory and Personalization changes in 1.17.1]]
+- Later: 2026-09-11 · OpenClaw · [[Changes/OpenClaw/2026-09-11-14-memory-and-personalization-changes-in-v2026-9-4|14 Memory and Personalization changes in v2026.9.4]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-20 · ChatGPT · [[Changes/ChatGPT/2023-07-20-we-re-starting-to-roll-out-custom-instructions-giving-you-more-control-over-chat-37833c|Custom instructions are rolling out in beta]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 06b82884b36e4371b8204cf7412895f6ccdb04086862f9a03b6677a9c07ff3fe
+machine_hash: 59b6a1ae2cf22f7b8c3d6be8ad1d9c7c23fbf6b6f197bbf15d4013279a765736
 product: cline
 product_name: Cline
 record:
@@ -57,6 +57,8 @@ type: change
 # Add modal in the chat area to more easily enable or disable MCP servers
 
 **Cline** · 2025-04-08 · [[Themes/apps-integrations|Apps and Integrations]] · [Official source](https://github.com/cline/cline/releases/tag/v3.10.0) · from [[Releases/Cline/cline-2025-04-08-v3-10-0-github-211156875-766b3847|v3.10.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -83,7 +85,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

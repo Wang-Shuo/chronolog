@@ -19,7 +19,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: ed1bd1c1fea7a390e2869a6b774ba1d5472dc595f7faf7b29b62ec2a5689357d
+machine_hash: d01dba265b4f732586976a6309fd23e6e4ae8e2dd298883450cf0bb21c673a22
 product: replit
 product_name: Replit
 record:
@@ -65,6 +65,8 @@ type: change
 # Private publishing for everyone
 
 **Replit** · 2026-05-08 · [[Themes/account-access|Account and Access]] · Launch · [Official source](https://docs.replit.com/updates/2026/05/08/changelog) · from [[Releases/Replit/replit-2026-05-08-2026-05-08-5ea341bc|Replit updates — 2026-05-08]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -78,7 +80,6 @@ type: change
 
 - [[Changes/Replit/2026-05-08-new-animated-icons-for-agent-modes|New animated icons for Agent modes]] · Agent Mode
 - [[Changes/Replit/2026-05-08-external-access-tokens-for-private-deployments|External access tokens for Private Deployments]] · Context Window
-- [[Changes/Replit/2026-05-08-agent|Agent]] · Agent Mode
 - [[Changes/Replit/2026-05-08-agent-accepts-svg-uploads|Agent accepts SVG uploads]] · Agent Mode
 - [[Changes/Replit/2026-05-08-workspace-security-center-2-0|Workspace Security Center 2.0]] · Safety and Privacy
 - [[Changes/Replit/2026-05-08-speaker-notes-and-presenter-view-in-slide-decks|Speaker notes and Presenter view in Slide Decks]] · Apps and Integrations
@@ -94,7 +95,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

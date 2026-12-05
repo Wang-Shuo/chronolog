@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 9b363da5033afb8c561e5e65b7510d92fc4a1562a5fb37107bd3e2b2b147b3ee
+machine_hash: 73b2c99f680b30e8ba3ce7dced7f131131d560d65247a8fe8ce4571c903bc057
 product: gemini-cli
 product_name: Gemini CLI
 record:
@@ -74,6 +74,8 @@ type: change
 # 9 Apps and Integrations changes in v0.19.0
 
 **Gemini CLI** · 2025-12-02 · [[Themes/apps-integrations|Apps and Integrations]] · Digest · [Official source](https://github.com/google-gemini/gemini-cli/releases/tag/v0.19.0) · from [[Releases/Gemini CLI/gemini-cli-2025-12-02-v0-19-0-github-266913113-a3199048|Release v0.19.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -105,7 +107,7 @@ Source: https://github.com/google-gemini/gemini-cli/releases/tag/v0.19.0
 
 - [[Changes/Gemini CLI/2025-12-02-restore-bracketed-paste-mode-after-external-editor-exit-by-scidomino-in-https-gi|Restore bracketed paste mode after external editor exit]] · Editor Experience
 - [[Changes/Gemini CLI/2025-12-02-5-model-support-changes-in-v0-19-0|5 Model Support changes in v0.19.0]] · Model Support
-- [[Changes/Gemini CLI/2025-12-02-improve-code-coverage-for-cli-src-ui-privacy-package-by-megha1188-in-https-githu|Improve code coverage for cli/src/ui/privacy package]] · Safety and Privacy
+- [[Changes/Gemini CLI/2025-12-02-improve-code-coverage-for-cli-src-ui-privacy-package-by-megha1188-in-https-githu|Improve code coverage for cli/src/ui/privacy package]] · Developer Workflow
 - [[Changes/Gemini CLI/2025-12-02-4-developer-workflow-changes-in-v0-19-0|4 Developer Workflow changes in v0.19.0]] · Developer Workflow
 - [[Changes/Gemini CLI/2025-12-02-26-other-changes-in-v0-19-0|26 other changes in v0.19.0]] · Other changes
 <!-- chronolog:end -->
@@ -120,7 +122,7 @@ Source: https://github.com/google-gemini/gemini-cli/releases/tag/v0.19.0
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

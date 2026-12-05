@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: ed7964bfbd28fa0dcf82fc0ac7e9bb97a92eb1b45225dba0f79404d83d622e32
+machine_hash: 85672504134bb1725550898e55520a3fb21c4d0f28ba930bb6f45c2653dc4cb5
 product: kimi-code
 product_name: Kimi Code
 record:
@@ -43,10 +43,10 @@ record:
   title: Save shell commands to input history and recall them in bash mode
   type: change
 related_changes:
-- '[[Changes/OpenClaw/2026-06-30-more-official-channel-provider-and-web-search-plugins-can-now-be-installed-or-re|More
-  official channel, provider, and web-search plugins can now be installed…]]'
 - '[[Changes/GitHub Copilot CLI/2026-07-01-browse-resume-and-switch-between-sessions-from-the-agents-screen|Browse,
   resume, and switch between sessions from the agents screen]]'
+- '[[Changes/Microsoft 365 Copilot/2026-07-01-copilot-search-matches-on-people-s-department-web-microsoft-365-copilot-app|Copilot
+  Search Matches on People''s Department Web (Microsoft 365 Copilot app)]]'
 - "[[Changes/Open WebUI/2026-07-01-web-search-domain-filtering-domain-allow-and-block-rules-for-web-search-results|\U0001F512
   Web search domain filtering. Domain allow and block rules for web search…]]"
 source_release: '[[Releases/Kimi Code/kimi-code-2026-07-02-0-22-1-079b87c2|kimi-code-2026-07-02-0-22-1-079b87c2]]'
@@ -60,6 +60,8 @@ type: change
 # Save shell commands to input history and recall them in bash mode
 
 **Kimi Code** · 2026-07-02 · [[Themes/search-browsing|Search and Browsing]] · [Official source](https://github.com/MoonshotAI/kimi-code/blob/main/docs/en/release-notes/changelog.md) · from [[Releases/Kimi Code/kimi-code-2026-07-02-0-22-1-079b87c2|Kimi Code 0.22.1 (2026-07-02)]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -82,13 +84,13 @@ type: change
 ## Nearby in Search and Browsing
 
 - Earlier: 2026-07-01 · Open WebUI · [[Changes/Open WebUI/2026-07-01-web-search-domain-filtering-domain-allow-and-block-rules-for-web-search-results|🔒 Web search domain filtering. Domain allow and block rules for web search…]]
-- Later: 2026-07-06 · Kimi Code · [[Changes/Kimi Code/2026-07-06-web-add-an-archived-sessions-page-in-settings-to-browse-and-restore-archived-ses|web: Add an Archived sessions page in Settings to browse and restore archived sessions]]
+- Later: 2026-07-08 · Devin · [[Changes/Devin/2026-07-08-redesigned-review-comment-composer|Redesigned Review Comment Composer]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-05-28 · Descript · [[Changes/Descript/2020-05-28-added-ability-to-batch-delete-ignore-search-results|Added ability to batch delete/ignore search results]]
+- Earliest classified record in the tracked set (unreviewed): 2020-05-28 · Descript · [[Changes/Descript/2020-05-28-added-ability-to-batch-delete-ignore-search-results|Added ability to batch delete/ignore search results]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

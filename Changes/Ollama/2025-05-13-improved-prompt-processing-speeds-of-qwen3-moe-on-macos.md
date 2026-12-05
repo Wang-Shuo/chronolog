@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 7fa396666932f5b888d693e2e1b8f71d463bfb59013934b013d3be7975d7b972
+machine_hash: a033d027e56573db06e0d72057a7fd8779352d485c9c5109d1a3a5080abeeb58
 product: ollama
 product_name: Ollama
 record:
@@ -41,7 +41,8 @@ record:
   title: Improved prompt processing speeds of Qwen3 MoE on macOS
   type: change
 related_changes:
-- '[[Changes/Raycast/2025-04-30-raycast-for-ios-is-here|Raycast for iOS is here]]'
+- '[[Changes/Windsurf/2025-04-29-reduced-errors-for-edit-tool-calls-for-windows|Reduced
+  errors for edit tool calls for Windows]]'
 - '[[Changes/OpenHands/2025-05-05-made-small-tweaks-for-mobile-styles-by-rbren-in-https-github-com-all-hands-ai-op|Made
   small tweaks for mobile styles]]'
 - '[[Changes/Descript/2025-05-06-screen-recorder-updates|Screen recorder updates]]'
@@ -56,6 +57,8 @@ type: change
 # Improved prompt processing speeds of Qwen3 MoE on macOS
 
 **Ollama** · 2025-05-13 · [[Themes/mobile-desktop|Mobile and Desktop]] · [Official source](https://github.com/ollama/ollama/releases/tag/v0.7.0) · from [[Releases/Ollama/ollama-2025-05-13-v0-7-0-github-218121239-0c42c5c9|v0.7.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -82,7 +85,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

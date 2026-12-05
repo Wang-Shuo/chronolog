@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: bf1eb3d4a9ce20b05231ebd2f7c84b01021025bbc45134391fbeaab464cb1968
+machine_hash: 4296a05f6d01b950ae3698640b13452b1ebafbfbf143f70e2709764cbc3592ad
 product: raycast
 product_name: Raycast
 record:
@@ -64,6 +64,8 @@ type: change
 # New Extensions Preferences
 
 **Raycast** · 2021-03-08 · [[Themes/editor-experience|Editor Experience]] · Launch · [Official source](https://www.raycast.com/changelog/macos-v1/1-9-0) · from [[Releases/Raycast/raycast-2021-03-08-macos-v1-1-9-0-d997557b|Raycast macos-v1 1.9.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -79,7 +81,7 @@ type: change
 - [[Changes/Raycast/2021-03-08-2-developer-workflow-changes-in-raycast-macos-v1-1-9-0|2 Developer Workflow changes in Raycast macos-v1 1.9.0]] · Developer Workflow
 - [[Changes/Raycast/2021-03-08-calculator|Calculator]] · Context Window
 - [[Changes/Raycast/2021-03-08-added-an-action-to-duplicate-a-script-command-and-open-it-in-the-default-editor|Added an action to duplicate a script command and open it in the default editor]] · Editor Experience
-- [[Changes/Raycast/2021-03-08-added-an-action-to-show-info-in-finder-for-apps-in-the-root-search|Added an action to show info in Finder for apps in the root search]] · Apps and Integrations
+- [[Changes/Raycast/2021-03-08-added-an-action-to-show-info-in-finder-for-apps-in-the-root-search|Added an action to show info in Finder for apps in the root search]] · Interface Experience
 - [[Changes/Raycast/2021-03-08-2-other-changes-in-raycast-macos-v1-1-9-0|2 other changes in Raycast macos-v1 1.9.0]] · Other changes
 <!-- chronolog:end -->
 
@@ -93,7 +95,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

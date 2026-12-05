@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 07756e04eb52818446797b7bb729caba69031a9239ed7976de9a95aedb8481c9
+machine_hash: da1f5ac376caef3b22c3aa460d96f978f3780b84ea5dc34869f8d25c04d97cb6
 product: lm-studio
 product_name: LM Studio
 record:
@@ -69,6 +69,8 @@ type: change
 # Dramatically faster first-time model load times on RTX 50-series GPUs
 
 **LM Studio** · 2025-04-24 · [[Themes/reliability-performance|Reliability and Performance]] · [Official source](https://lmstudio.ai/changelog/lmstudio/lmstudio-v0.3.15) · from [[Releases/LM Studio/lm-studio-2025-04-24-0-3-15-dfc2f692|LM Studio 0.3.15]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -100,7 +102,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

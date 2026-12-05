@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: e7aa40443976020ee382bd14bc88914786001c43d80ea4e787696f1d57c2d472
+machine_hash: 1faed903f67632ef29a311680e762226f985ba1ca0b434436fe94970da58501a
 product: openclaw
 product_name: OpenClaw
 record:
@@ -61,6 +61,8 @@ type: change
 # Canvas/A2UI and Discord Activity now avoid unnecessary processing by rejecting…
 
 **OpenClaw** · 2026-10-29 · [[Themes/file-data|Files and Data]] · [Official source](https://docs.openclaw.ai/releases/2026.10.9) · from [[Releases/OpenClaw/openclaw-2026-10-29-v2026-10-9-69976f84|v2026.10.9]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -93,7 +95,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-in-document-export-there-s-a-field-where-the-user-can-add-the-number-of-seconds|Timecode offset]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-in-document-export-there-s-a-field-where-the-user-can-add-the-number-of-seconds|Timecode offset]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

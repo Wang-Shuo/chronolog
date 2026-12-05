@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 63a0f0466becfd6e8b57b452c6d8328b6955b48c62753df2043a409c189a0887
+machine_hash: 04cd35d651ed8c52a304c5661b812b31fdb60e0aa4691a96523f6f683aa29b87
 product: midjourney
 product_name: Midjourney
 record:
@@ -71,6 +71,8 @@ type: change
 # More about Omni-Reference
 
 **Midjourney** · 2025-05-01 · [[Themes/memory|Memory and Personalization]] · Launch · [Official source](https://updates.midjourney.com/omni-reference-oref/) · from [[Releases/Midjourney/midjourney-2025-05-01-https-updates-midjourney-com-omni-reference-oref-eb82cb4b|Omni-Reference --oref]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -101,7 +103,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-20 · ChatGPT · [[Changes/ChatGPT/2023-07-20-we-re-starting-to-roll-out-custom-instructions-giving-you-more-control-over-chat-37833c|Custom instructions are rolling out in beta]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-20 · ChatGPT · [[Changes/ChatGPT/2023-07-20-we-re-starting-to-roll-out-custom-instructions-giving-you-more-control-over-chat-37833c|Custom instructions are rolling out in beta]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

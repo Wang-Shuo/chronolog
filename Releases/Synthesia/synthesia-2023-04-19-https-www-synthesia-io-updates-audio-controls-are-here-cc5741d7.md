@@ -2,8 +2,8 @@
 changes_count: 1
 date: '2023-04-19'
 description: 'Synthesia release AUDIO controls are here! on 2023-04-19: 1 tracked
-  change across Music Generation'
-machine_hash: f7ec0f976f07c14bb51e967af7b06492fcf0208df10865bbbfdcd9426538cb4b
+  change across Editor Experience'
+machine_hash: 07abd36031cb7414f2c199714317c1fd991d5b2db419418c3fdc57237560116d
 product: synthesia
 product_name: Synthesia
 record:
@@ -43,5 +43,5 @@ Tracked 1 card from 1 candidate line.
 
 ## Change Cards
 <!-- chronolog:begin region="cards" -->
-- [[Changes/Synthesia/2023-04-19-you-can-now-control-the-volume-of-music-and-videos-files-in-studio|AUDIO controls are here!]] · Music Generation
+- [[Changes/Synthesia/2023-04-19-you-can-now-control-the-volume-of-music-and-videos-files-in-studio|AUDIO controls are here!]] · Editor Experience
 <!-- chronolog:end -->

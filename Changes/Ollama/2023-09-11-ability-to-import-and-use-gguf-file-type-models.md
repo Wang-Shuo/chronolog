@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 713430ca73006ab51e114ab3707bb5f6a7a601cef320e7e77974924af0dde354
+machine_hash: 3b781760c8baa552e7318c32fa51b16ba81c6799db22226ba29e6292c813d6f9
 product: ollama
 product_name: Ollama
 record:
@@ -40,12 +40,12 @@ record:
   title: Ability to import and use GGUF file type models
   type: change
 related_changes:
-- '[[Changes/Dify/2023-08-31-3-model-support-changes-in-0-3-19|3 Model Support changes
-  in 0.3.19]]'
 - '[[Changes/Ollama/2023-09-06-5-model-support-changes-in-v0-0-18|5 Model Support
   changes in v0.0.18]]'
 - '[[Changes/Raycast/2023-09-06-ai-chat-now-inherits-model-and-creativity-when-opening-a-command-in-ai-chat|AI:
   Chat now inherits model and creativity when opening a command in AI Chat]]'
+- '[[Changes/Cursor/2023-09-10-ask-a-question-about-an-edit-that-the-model-with-option-enter-or-bring-in-contex|Quick
+  question and @chat in cmd+k]]'
 source_release: '[[Releases/Ollama/ollama-2023-09-11-v0-0-19-github-120351292-635e9479|ollama-2023-09-11-v0-0-19-github-120351292-635e9479]]'
 source_type: github_releases
 theme: model-support
@@ -57,6 +57,8 @@ type: change
 # Ability to import and use GGUF file type models
 
 **Ollama** · 2023-09-11 · [[Themes/model-support|Model Support]] · [Official source](https://github.com/ollama/ollama/releases/tag/v0.0.19) · from [[Releases/Ollama/ollama-2023-09-11-v0-0-19-github-120351292-635e9479|v0.0.19]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -74,14 +76,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Model Support
 
-- Earlier: 2023-09-06 · Raycast · [[Changes/Raycast/2023-09-06-ai-chat-now-inherits-model-and-creativity-when-opening-a-command-in-ai-chat|AI: Chat now inherits model and creativity when opening a command in AI Chat]]
+- Earlier: 2023-09-10 · Cursor · [[Changes/Cursor/2023-09-10-ask-a-question-about-an-edit-that-the-model-with-option-enter-or-bring-in-contex|Quick question and @chat in cmd+k]]
 - Later: 2023-09-19 · Dify · [[Changes/Dify/2023-09-19-3-model-support-changes-in-0-3-23|3 Model Support changes in 0.3.23]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

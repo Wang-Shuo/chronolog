@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 9fcbc172e029f30b89566fc08a6ae55516bba902cb724b2d11b10ef44d260ecc
+machine_hash: 5a9ba9dfcdb32730280a858c6ce6bd067f88a55d291b82fe9e949fb6dcef9fc1
 product: cline
 product_name: Cline
 record:
@@ -60,6 +60,8 @@ type: change
 # Update Gemini in OpenRouter/Cline providers to use implicit caching
 
 **Cline** · 2025-05-12 · [[Themes/model-support|Model Support]] · [Official source](https://github.com/cline/cline/releases/tag/v3.15.2) · from [[Releases/Cline/cline-2025-05-12-v3-15-2-github-218118569-e8f21de0|v3.15.2]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -85,7 +87,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

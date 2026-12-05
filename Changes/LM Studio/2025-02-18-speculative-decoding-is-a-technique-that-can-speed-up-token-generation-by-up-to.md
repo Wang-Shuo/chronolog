@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: abe372bba6894918e7ba7d4886f4898b788787fc37cb64090afead22aac2912b
+machine_hash: 66c8d5463f42a850e782b40d7fdb8883aff7011bb7e9670410e24c60d2b547c3
 product: lm-studio
 product_name: LM Studio
 record:
@@ -39,6 +39,12 @@ record:
   source_release: lm-studio-2025-02-18-0-3-10-4e03c834
   source_type: lmstudio_changelog
   theme: reliability-performance
+  theme_review:
+    rationale: The archived excerpt supports this product/theme scope.
+    reviewed_on: '2026-11-10'
+    reviewer: Codex · archived-evidence semantic review
+    source_sha256: 834228903836146a617ae13f8591dff1cb6998bff6ec0be8c37afd1b91ab4594
+    theme: reliability-performance
   title: Speculative Decoding is a technique that can speed up token generation by
     up…
   type: change
@@ -58,6 +64,8 @@ type: change
 # Speculative Decoding is a technique that can speed up token generation by up…
 
 **LM Studio** · 2025-02-18 · [[Themes/reliability-performance|Reliability and Performance]] · [Official source](https://lmstudio.ai/changelog/lmstudio/lmstudio-v0.3.10) · from [[Releases/LM Studio/lm-studio-2025-02-18-0-3-10-4e03c834|LM Studio 0.3.10]]
+
+Theme classification reviewed: 2026-11-10 · Codex · archived-evidence semantic review. This is not a capability launch-date review.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -70,10 +78,10 @@ type: change
 ## Also in this release
 
 - [[Changes/LM Studio/2025-02-18-new-speculative-decoding-for-llama-cpp-and-mlx-models|New: 🔮 Speculative Decoding!]] · Model Support
+- [[Changes/LM Studio/2025-02-18-new-runtime-cmd-ctrl-shift-r-page-ui|New: Runtime (cmd/ctrl + shift + R) page UI]] · Interface Experience
 - [[Changes/LM Studio/2025-02-18-use-the-new-visualize-accepted-draft-tokens-feature-to-watch-speculative-decodin|Use the new "Visualize accepted draft tokens" feature to watch speculative decoding…]] · Context Window
 - [[Changes/LM Studio/2025-02-18-6-model-support-changes-in-lm-studio-0-3-10|6 Model Support changes in LM Studio 0.3.10]] · Model Support
 - [[Changes/LM Studio/2025-02-18-turn-on-in-chat-sidebar|Turn on in chat sidebar]] · Interface Experience
-- [[Changes/LM Studio/2025-02-18-new-runtime-cmd-ctrl-shift-r-page-ui|New: Runtime (cmd/ctrl + shift + R) page UI]] · Other changes
 - [[Changes/LM Studio/2025-02-18-10-other-changes-in-lm-studio-0-3-10|10 other changes in LM Studio 0.3.10]] · Other changes
 - [[Changes/LM Studio/2025-02-18-new-chat-appearance-expand-chat-container-to-window-width-option|New: Chat Appearance  "Expand chat container to window width" option]] · Other changes
 <!-- chronolog:end -->
@@ -88,7 +96,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

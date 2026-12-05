@@ -2,8 +2,8 @@
 changes_count: 1
 date: '2026-09-08'
 description: 'Runway release Introducing Runway Plugins for Adobe on 2026-09-08: 1
-  tracked change across Video Generation'
-machine_hash: e5bd42e8ee6d32f6e409c1bb3b68608fc1dcf939d609f000746d3742ad942d42
+  tracked change across Apps and Integrations'
+machine_hash: 522cd100a14b203216d08136a6957a282acec7d49a0ba109fdf036018ae30e8d
 product: runway
 product_name: Runway
 record:
@@ -47,5 +47,5 @@ Tracked 1 card from 1 candidate line.
 
 ## Change Cards
 <!-- chronolog:begin region="cards" -->
-- [[Changes/Runway/2026-09-08-runway-now-runs-in-a-panel-inside-adobe-premiere-pro-and-after-effects-generate|Introducing Runway Plugins for Adobe]] · Video Generation · Launch
+- [[Changes/Runway/2026-09-08-runway-now-runs-in-a-panel-inside-adobe-premiere-pro-and-after-effects-generate|Introducing Runway Plugins for Adobe]] · Apps and Integrations · Launch
 <!-- chronolog:end -->

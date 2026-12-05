@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 12aaee8ca09eebcba0a6e5ce82f34d83e191fda59e1454ed4de8869616d6b0ff
+machine_hash: 8fa3adcde1053f548f6a33506bbd7ad595ae6935271567d51450895ab9db82c5
 product: devin
 product_name: Devin
 record:
@@ -64,6 +64,8 @@ type: change
 # Send Devin code reviews in product
 
 **Devin** · 2024-09-03 · [[Themes/editor-experience|Editor Experience]] · Launch · [Official source](https://docs.devin.ai/release-notes/2024) · from [[Releases/Devin/devin-2024-09-03-2024-09-03-cf528823|Devin updates — 2024-09-03]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -78,7 +80,7 @@ type: change
 ## Also in this release
 
 - [[Changes/Devin/2024-09-03-devin-responds-to-comments-on-prs|Devin responds to comments on PRs]] · Mobile and Desktop
-- [[Changes/Devin/2024-09-03-enterprise-vpc-deployment|Enterprise VPC Deployment]] · Enterprise and Administration
+- [[Changes/Devin/2024-09-03-enterprise-vpc-deployment|Enterprise VPC Deployment]] · Safety and Privacy
 - [[Changes/Devin/2024-09-03-let-devin-create-devins-with-multidevin|Let Devin create Devins with MultiDevin]] · Collaboration
 <!-- chronolog:end -->
 
@@ -92,7 +94,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

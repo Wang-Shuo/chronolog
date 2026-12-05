@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: change
-machine_hash: f8f0a58fb392f899c9a957e34a361421baf00a96483fb5da822825a569395387
+machine_hash: b8fd5076ae806fb5635eae13b1ac3f1756debb3435b1d1d6d2413cffe6faef0b
 product: midjourney
 product_name: Midjourney
 record:
@@ -56,10 +56,9 @@ record:
     help…
   type: change
 related_changes:
-- '[[Changes/OpenCode/2026-04-25-core-gpt-5-5-with-openai-oauth-now-uses-the-correct-context-limits-to-avoid-comp|Core
-  GPT-5.5 with OpenAI OAuth now uses the correct context limits to avoid…]]'
 - '[[Changes/OpenCode/2026-04-26-core-fixed-openrouter-deepseek-reasoning-output-handling|Core
   Fixed OpenRouter DeepSeek reasoning output handling]]'
+- '[[Changes/ElevenLabs/2026-04-27-speech-to-text|Speech to Text]]'
 - '[[Changes/GitHub Copilot CLI/2026-04-27-2-model-support-changes-in-v1-0-37|2 Model
   Support changes in v1.0.37]]'
 source_release: '[[Releases/Midjourney/midjourney-2026-04-27-https-updates-midjourney-com-high-res-rating-e4042ca4|midjourney-2026-04-27-https-updates-midjourney-com-high-res-rating-e4042ca4]]'
@@ -74,6 +73,8 @@ type: change
 # We're preparing some major aesthetic updates for v8.1/8.2 and we want your help…
 
 **Midjourney** · 2026-04-27 · [[Themes/model-support|Model Support]] · [Official source](https://updates.midjourney.com/high-res-rating/) · from [[Releases/Midjourney/midjourney-2026-04-27-https-updates-midjourney-com-high-res-rating-e4042ca4|High-res rating]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -102,7 +103,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

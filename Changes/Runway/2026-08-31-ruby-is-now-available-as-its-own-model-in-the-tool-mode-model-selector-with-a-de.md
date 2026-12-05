@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 8884a952f48e0997350baf8db6ad98073129ba9d55f37ab15627c9bea9dedec9
+machine_hash: ccbfcf23e59703f045fc97658c9be2c5f2d61afaf73ce623ee635eba4970c39a
 product: runway
 product_name: Runway
 record:
@@ -64,6 +64,8 @@ type: change
 # Runway Ruby in Tool Mode
 
 **Runway** · 2026-08-31 · [[Themes/model-support|Model Support]] · Launch · [Official source](https://runway.com/changelog) · from [[Releases/Runway/runway-2026-08-31-2026-08-31-runway-ruby-in-tool-mode-e496a753|Runway Ruby in Tool Mode]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,7 +88,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

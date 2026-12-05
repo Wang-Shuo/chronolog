@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 1888005507f1a49c2bb3139f20f93d55c59fa96d4605c00d235e4c8df27342f1
+machine_hash: fe00e0e4b175f279a72b63c84cb20abdc84e97a895c4ec3a2e2af15591bf9de0
 product: kimi-code
 product_name: Kimi Code
 record:
@@ -60,6 +60,8 @@ type: change
 # 2 Interface Experience changes in Kimi Code 0.9.0
 
 **Kimi Code** · 2026-06-03 · [[Themes/interface-experience|Interface Experience]] · Digest · [Official source](https://github.com/MoonshotAI/kimi-code/blob/main/docs/en/release-notes/changelog.md) · from [[Releases/Kimi Code/kimi-code-2026-06-03-0-9-0-d6b33fef|Kimi Code 0.9.0 (2026-06-03)]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -84,13 +86,13 @@ Source: https://github.com/MoonshotAI/kimi-code/blob/main/docs/en/release-notes/
 ## Nearby in Interface Experience
 
 - Earlier: 2026-06-03 · Devin · [[Changes/Devin/2026-06-03-persisted-orange-sidebar-indicator-for-quota-suspended-sessions-made-question-an|Persisted orange sidebar indicator for quota-suspended sessions]]
-- Later: 2026-06-03 · Krea · [[Changes/Krea/2026-06-03-ideogram-v4-0-is-now-available-in-krea|Ideogram v4.0 is now available in Krea]]
+- Later: 2026-06-03 · Raycast · [[Changes/Raycast/2026-06-03-file-search-added-open-in-file-explorer-command-when-entering-a-file-path-in-the|File Search : Added “Open In File Explorer” command when entering a file path…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

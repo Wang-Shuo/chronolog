@@ -1,24 +1,23 @@
 ---
 card_id: raycast-2026-09-08-caebbf
 date: '2026-09-08'
-description: 'Raycast · 2026-09-08 · Collaboration: Root Search : Apps can now be
-  found by their executable name or execution alias (e.g. "devenv" finds Visual Studio),
-  and…'
+description: 'Raycast · 2026-09-08 · Interface Experience: Root Search : Apps can
+  now be found by their executable name or execution alias (e.g. "devenv" finds Visual…'
 diffusion:
-  first_in_tracked: '[[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create
-    a team here: (source link)]]'
+  first_in_tracked: '[[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed
+    Sidebar]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 2797
+  lag_days: 2704
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
-  theme: collaboration
+  theme: interface-experience
   tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: a735ae4585e993044cd5148f95ec671880366262e8eefa8409109e7dfab4d23a
+machine_hash: e745f95409445dace48f0c5bb193129d5c354cf8b1df40b2d4f7278d0d77514e
 product: raycast
 product_name: Raycast
 record:
@@ -41,20 +40,21 @@ record:
   slug: root-search-apps-can-now-be-found-by-their-executable-name-or-execution-alias-e
   source_release: raycast-2026-09-08-windows-2-2-d49d222b
   source_type: raycast_changelog
-  theme: collaboration
+  theme: interface-experience
+  theme_resolution: semantic-boundary-review-v1
   title: 'Root Search : Apps can now be found by their executable name or execution
     alias…'
   type: change
 related_changes:
-- '[[Changes/OpenClaw/2026-09-05-9-collaboration-changes-in-v2026-9-2|9 Collaboration
-  changes in v2026.9.2]]'
-- '[[Changes/ChatGPT/2026-09-08-share-a-prompt-share-the-prompt-for-a-generated-image-so-others-can-create-their|Share
-  a prompt]]'
-- '[[Changes/OpenClaw/2026-09-08-4-collaboration-changes-in-v2026-9-3|4 Collaboration
-  changes in v2026.9.3]]'
+- '[[Changes/OpenClaw/2026-09-05-21-interface-experience-changes-in-v2026-9-2|21 Interface
+  Experience changes in v2026.9.2]]'
+- '[[Changes/ChatGPT/2026-09-08-edit-and-comment-on-mobile-open-a-generated-image-full-screen-to-edit-it-or-add|Edit
+  and comment]]'
+- '[[Changes/OpenClaw/2026-09-08-11-interface-experience-changes-in-v2026-9-3|11 Interface
+  Experience changes in v2026.9.3]]'
 source_release: '[[Releases/Raycast/raycast-2026-09-08-windows-2-2-d49d222b|raycast-2026-09-08-windows-2-2-d49d222b]]'
 source_type: raycast_changelog
-theme: collaboration
+theme: interface-experience
 title: 'Root Search : Apps can now be found by their executable name or execution
   alias…'
 type: change
@@ -63,7 +63,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # Root Search : Apps can now be found by their executable name or execution alias…
 
-**Raycast** · 2026-09-08 · [[Themes/collaboration|Collaboration]] · [Official source](https://www.raycast.com/changelog/windows/2-2) · from [[Releases/Raycast/raycast-2026-09-08-windows-2-2-d49d222b|Raycast windows 2.2]]
+**Raycast** · 2026-09-08 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://www.raycast.com/changelog/windows/2-2) · from [[Releases/Raycast/raycast-2026-09-08-windows-2-2-d49d222b|Raycast windows 2.2]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -85,16 +87,16 @@ type: change
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Collaboration
+## Nearby in Interface Experience
 
-- Earlier: 2026-09-08 · OpenClaw · [[Changes/OpenClaw/2026-09-08-4-collaboration-changes-in-v2026-9-3|4 Collaboration changes in v2026.9.3]]
+- Earlier: 2026-09-08 · OpenClaw · [[Changes/OpenClaw/2026-09-08-11-interface-experience-changes-in-v2026-9-3|11 Interface Experience changes in v2026.9.3]]
 - Later: 2026-09-08 · Raycast · [[Changes/Raycast/2026-09-08-root-search-apps-sharing-a-name-are-now-disambiguated-in-search-and-app-pickers|Root Search : Apps sharing a name are now disambiguated in search and app pickers]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

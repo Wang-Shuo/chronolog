@@ -3,7 +3,7 @@ created: '2018-12-14'
 date: '2026-11-06'
 description: 'Research question: how do the tracked products connect to outside tools,
   and in what unit do they package those connections?'
-machine_hash: 733fd53e680560fadfd431115d91e8572c2fad17c0b6e234b76c2d97be4c18fa
+machine_hash: 77220b000fc0639583f78761bd8bacb0494df02cccce9fd2b140a99e7022f79d
 modified: '2026-11-06'
 products_involved:
 - Aider
@@ -59,7 +59,9 @@ title: Apps and Integrations
 <!-- chronolog:begin region="header" -->
 # Apps and Integrations
 
-2,006 tracked changes across Aider, AnythingLLM, ChatGPT, Claude, Claude Code, Cline, Codex CLI, Cursor, Descript, Devin, Dify, ElevenLabs, Gamma, Gemini, Gemini CLI, GitHub Copilot CLI, Google Antigravity, Granola, HeyGen, Kimi Code, Krea, LM Studio, Lovable, Manus, Microsoft 365 Copilot, Notion, Ollama, Open WebUI, OpenClaw, OpenCode, OpenHands, Qoder, Raycast, Recraft, Replit, Runway, Suno, Superwhisper, Synthesia, Windsurf and v0 · 2018-12-14 → 2026-11-06 · OpenClaw averages 18.4 cards per release, Microsoft 365 Copilot 11.2, ElevenLabs 8.1, Codex CLI 8.0, Open WebUI 7.6, Gemini CLI 7.5, Devin 7.5, AnythingLLM 7.3, Dify 7.2, Claude Code 7.0, GitHub Copilot CLI 6.3, OpenCode 6.0, HeyGen 5.3, Raycast 5.2, Google Antigravity 5.0, Replit 4.9, Kimi Code 4.5, Qoder 4.2, Cursor 4.0, Lovable 3.9, OpenHands 3.8, Aider 3.7, Notion 3.6, LM Studio 3.3, Cline 3.0, Krea 3.0, Ollama 3.0, Descript 2.9, v0 2.9, Windsurf 2.6, Suno 2.1, Superwhisper 2.1, Recraft 1.8, Gamma 1.8, ChatGPT 1.7, Gemini 1.5, Claude 1.3, Manus 1.2, Granola 1.0, Runway 1.0, Synthesia 1.0
+1,934 tracked changes across Aider, AnythingLLM, ChatGPT, Claude, Claude Code, Cline, Codex CLI, Cursor, Descript, Devin, Dify, ElevenLabs, Gamma, Gemini, Gemini CLI, GitHub Copilot CLI, Google Antigravity, Granola, HeyGen, Kimi Code, Krea, LM Studio, Lovable, Manus, Microsoft 365 Copilot, Notion, Ollama, Open WebUI, OpenClaw, OpenCode, OpenHands, Qoder, Raycast, Recraft, Replit, Runway, Suno, Superwhisper, Synthesia, Windsurf and v0 · 2018-12-14 → 2026-11-06 · OpenClaw averages 18.4 cards per release, Microsoft 365 Copilot 11.2, Codex CLI 8.0, Open WebUI 7.6, Gemini CLI 7.5, ElevenLabs 7.5, Devin 7.5, AnythingLLM 7.2, Dify 7.1, Claude Code 7.0, GitHub Copilot CLI 6.3, OpenCode 6.0, Raycast 5.2, HeyGen 5.2, Google Antigravity 5.0, Replit 4.7, Kimi Code 4.5, Qoder 4.1, Cursor 4.0, Lovable 3.9, OpenHands 3.8, Aider 3.7, Notion 3.6, LM Studio 3.3, Krea 3.0, Cline 3.0, Descript 2.9, Ollama 2.9, v0 2.9, Windsurf 2.6, Suno 2.1, Superwhisper 2.1, Recraft 1.8, Gamma 1.7, ChatGPT 1.7, Gemini 1.5, Claude 1.3, Manus 1.2, Granola 1.0, Runway 1.0, Synthesia 1.0
+
+Theme classification: **30 reviewed** · **1,904 unreviewed candidates**. Classification review does not establish first availability or equivalent capabilities.
 <!-- chronolog:end -->
 
 ## Research summary
@@ -77,21 +79,56 @@ Claude Code's archive opens with a plugin marketplace in place: [v2.0.73 on 2025
 
 ## Key moments
 <!-- chronolog:begin region="moments" -->
-Selected automatically from launches and standalone announcements.
+No capability evidence has been verified for this theme. Use the timeline to inspect unreviewed archive records.
 
-| Quarter | Aider | AnythingLLM | ChatGPT | Claude | Claude Code | Cline | Codex CLI | Cursor | Descript | Devin | Dify | ElevenLabs | Gamma | Gemini | Gemini CLI | GitHub Copilot CLI | Google Antigravity | Granola | HeyGen | Kimi Code | Krea | LM Studio | Lovable | Manus | Microsoft 365 Copilot | Notion | Ollama | Open WebUI | OpenClaw | OpenCode | OpenHands | Qoder | Raycast | Recraft | Replit | Runway | Suno | Superwhisper | Synthesia | Windsurf | v0 |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| **First in archive** | <time datetime="2023-07-12">2023-07-12</time> [[Changes/Aider/2023-07-12-install-docs-link-to-neovim-plugin-https-github-com-joshuavial-aider-nvim-by-jos\|Install docs link to NeoVim plugin((source link)]] | <time datetime="2024-07-26">2024-07-26</time> [[Changes/AnythingLLM/2024-07-26-11-apps-and-integrations-changes-in-v1-0-0\|11 Apps and Integrations changes in v1.0.0]] | <time datetime="2023-03-23">2023-03-23</time> [[Changes/ChatGPT/2023-03-23-we-are-announcing-experimental-support-for-ai-plugins-in-chatgpt-tools-designed-6b2581\|We are announcing experimental support for AI plugins in ChatGPT]] | <time datetime="2026-02-24">2026-02-24</time> [[Changes/Claude/2026-02-24-cowork-plugins-and-admin-controls\|Cowork plugins and admin controls]] | <time datetime="2025-12-19">2025-12-19</time> [[Changes/Claude Code/2025-12-19-2-apps-and-integrations-changes-in-v2-0-73\|2 Apps and Integrations changes in v2.0.73]] | <time datetime="2024-09-09">2024-09-09</time> [[Changes/Cline/2024-09-09-commands-now-run-directly-in-your-terminal-thanks-to-vscode-1-93-s-new-shell-int\|Commands now run directly in your terminal thanks to VSCode 1.93's new shell…]] | <time datetime="2025-07-19">2025-07-19</time> [[Changes/Codex CLI/2025-07-19-https-github-com-openai-codex-pull-1571-fixes-a-longstanding-issue-where-we-fail\|(source link) fixes a longstanding issue where we failed…]] | <time datetime="2023-05-04">2023-05-04</time> [[Changes/Cursor/2023-05-04-one-click-extension-import-from-vs-code-beta-as-a-highly-requested-feature-we-re\|One-Click Extension Import from VS Code (beta)]] | <time datetime="2018-12-14">2018-12-14</time> [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a\|If you have a recording with each speaker with a different microphone, or saved…]] | <time datetime="2024-05-13">2024-05-13</time> [[Changes/Devin/2024-05-13-organizations-integration-for-slack\|Organizations Integration for Slack]] | <time datetime="2023-05-25">2023-05-25</time> [[Changes/Dify/2023-05-25-3-apps-and-integrations-changes-in-0-2-2\|3 Apps and Integrations changes in 0.2.2]] | <time datetime="2025-04-07">2025-04-07</time> [[Changes/ElevenLabs/2025-04-07-text-to-speech\|Text to speech]] | <time datetime="2025-08-08">2025-08-08</time> [[Changes/Gamma/2025-08-08-we-ve-just-launched-our-generate-api-in-beta-for-gamma-pro-users-now-you-can-cre\|We’ve just launched our Generate API in beta for Gamma Pro users! Now you can…]] | <time datetime="2023-09-19">2023-09-19</time> [[Changes/Gemini/2023-09-19-bard-can-now-access-helpful-information-from-google-apps-and-services\|Bard can now access helpful information from Google apps and services]] | <time datetime="2025-07-01">2025-07-01</time> [[Changes/Gemini CLI/2025-07-01-feat-add-support-to-remote-mcp-servers-for-custom-http-headers-by-aspiers-in-htt\|feat: add support to remote MCP servers for custom HTTP headers]] | <time datetime="2025-10-08">2025-10-08</time> [[Changes/GitHub Copilot CLI/2025-10-08-added-validation-for-mcp-server-names-fixes-https-github-com-github-copilot-cli\|Added validation for MCP server names…]] | <time datetime="2025-12-04">2025-12-04</time> [[Changes/Google Antigravity/2025-12-04-google-one-integration\|Google One integration]] | <time datetime="2025-09-08">2025-09-08</time> [[Changes/Granola/2025-09-08-with-new-people-and-companies-views-plus-attio-and-zapier-integrations\|Three new features to help you build better customer relationships]] | <time datetime="2026-02-13">2026-02-13</time> [[Changes/HeyGen/2026-02-13-why-it-matters\|Why it matters]] | <time datetime="2026-05-27">2026-05-27</time> [[Changes/Kimi Code/2026-05-27-2-apps-and-integrations-changes-in-kimi-code-0-4-0\|2 Apps and Integrations changes in Kimi Code 0.4.0]] | <time datetime="2026-07-01">2026-07-01</time> [[Changes/Krea/2026-07-01-upload-local-files-through-mcp-with-get-upload-url\|Upload local files through MCP with get_upload_url]] | <time datetime="2025-03-27">2025-03-27</time> [[Changes/LM Studio/2025-03-27-3-apps-and-integrations-changes-in-lm-studio-0-3-14\|3 Apps and Integrations changes in LM Studio 0.3.14]] | <time datetime="2024-12-03">2024-12-03</time> [[Changes/Lovable/2024-12-03-introducing-feedback-lovable-dev-for-feature-and-integration-request\|Introducing feedback.lovable.dev for feature and integration request]] | <time datetime="2025-11-18">2025-11-18</time> [[Changes/Manus/2025-11-18-manus-can-now-perform-tasks-directly-in-your-browser-autonomously-it-securely-wo\|Introducing Manus Browser Operator]] | <time datetime="2026-01-13">2026-01-13</time> [[Changes/Microsoft 365 Copilot/2026-01-13-template-based-knowledge-ingestion-for-servicenow-knowledge-connector-web-micros\|Template-based knowledge ingestion for ServiceNow Knowledge Connector…]] | <time datetime="2021-05-13">2021-05-13</time> [[Changes/Notion/2021-05-13-zapier-integration\|Zapier integration]] | <time datetime="2023-08-10">2023-08-10</time> [[Changes/Ollama/2023-08-10-ollama-langchain-integration-https-python-langchain-com-docs-integrations-llms-o\|Ollama 🦜️🔗 LangChain…]] | <time datetime="2024-03-21">2024-03-21</time> [[Changes/Open WebUI/2024-03-21-webhook-integration-now-you-can-subscribe-to-new-user-sign-up-events-via-webhook\|🔗 Webhook Integration: Now you can subscribe to new user sign-up events via webhook]] | <time datetime="2026-06-30">2026-06-30</time> [[Changes/OpenClaw/2026-06-30-34-apps-and-integrations-changes-in-v2026-6-11\|34 Apps and Integrations changes in v2026.6.11]] | <time datetime="2025-12-29">2025-12-29</time> [[Changes/OpenCode/2025-12-29-core-install-local-plugin-dependencies-from-package-json\|Core Install local plugin dependencies from package.json]] | <time datetime="2024-06-04">2024-06-04</time> [[Changes/OpenHands/2024-06-04-2-apps-and-integrations-changes-in-0-6-1\|2 Apps and Integrations changes in 0.6.1]] | <time datetime="2026-08-27">2026-08-27</time> [[Changes/Qoder/2026-08-27-improved-mcp-authorization-reconnection-and-state-synchronization\|Improved MCP authorization, reconnection, and state synchronization]] | <time datetime="2020-08-03">2020-08-03</time> [[Changes/Raycast/2020-08-03-improvement-all-forms-like-the-jira-create-issue-command-follow-the-same-structu\|Improvement: All forms, like the Jira Create Issue command, follow the same…]] | <time datetime="2025-07-09">2025-07-09</time> [[Changes/Recraft/2025-07-09-with-mcp-ai-agents-like-claude-don-t-just-suggest-ideas-they-can-execute-them-di\|With MCP, AI agents like Claude don’t just suggest ideas]] | <time datetime="2024-12-13">2024-12-13</time> [[Changes/Replit/2024-12-13-more-beautiful-apps-improved-support-for-responsive-react-apps-allows-you-to-cre\|More Beautiful Apps: Improved support for responsive React apps allows you…]] | <time datetime="2025-10-14">2025-10-14</time> [[Changes/Runway/2025-10-14-apps-are-an-ever-growing-collection-of-use-case-specific-workflows-that-make-it\|Apps]] | <time datetime="2026-07-15">2026-07-15</time> [[Changes/Suno/2026-07-15-tap-the-icon-and-find-suno-in-your-imessage-app-extensions\|Tap the + icon and find Suno in your iMessage app extensions]] | <time datetime="2023-12-18">2023-12-18</time> [[Changes/Superwhisper/2023-12-18-deeper-integration-with-macos-dock-icon-main-menu-bar-etc\|Deeper integration with macOS (dock icon, main menu bar) etc]] | <time datetime="2020-11-02">2020-11-02</time> [[Changes/Synthesia/2020-11-02-zapier-enables-you-to-hook-up-synthesia-to-other-apps-and-send-users-personalize\|Our Zapier integration is ready!]] | <time datetime="2025-04-02">2025-04-02</time> [[Changes/Windsurf/2025-04-02-misc\|Misc]] | <time datetime="2025-10-31">2025-10-31</time> [[Changes/v0/2025-10-31-we-launched-a-new-integration-wizard-for-connecting-integrations-and-running-scr\|Integration Wizard]] |
-| 2026 Q4 | · | · | · | · | · | · | · | <time datetime="2026-10-13">2026-10-13</time> [[Changes/Cursor/2026-10-13-apps-for-your-stack\|Apps for your stack]] | <time datetime="2026-11-06">2026-11-06</time> [[Changes/Descript/2026-11-06-search-for-what-s-in-the-shot-b035ff\|Search for what's in the shot]] | <time datetime="2026-11-02">2026-11-02</time> [[Changes/Devin/2026-11-02-multiple-files-in-one-slack-post\|Multiple Files in One Slack Post]] | · | <time datetime="2026-10-19">2026-10-19</time> [[Changes/ElevenLabs/2026-10-19-sdk-releases\|SDK releases]] | <time datetime="2026-10-26">2026-10-26</time> [[Changes/Gamma/2026-10-26-introducing-gamma-5\|Introducing Gamma 5]] | <time datetime="2026-10-13">2026-10-13</time> [[Changes/Gemini/2026-10-13-an-easier-way-to-customize-how-gemini-works-for-you-and-more-connected-apps\|An easier way to customize how Gemini works for you and more connected apps]] | · | · | <time datetime="2026-10-29">2026-10-29</time> [[Changes/Google Antigravity/2026-10-29-partner-plugins-in-the-marketplace-and-plugin-sign-in\|Partner plugins in the Marketplace and plugin sign-in]] | · | · | · | <time datetime="2026-10-26">2026-10-26</time> [[Changes/Krea/2026-10-26-mcp-can-switch-workspaces-and-find-nodes\|MCP can switch workspaces and find Nodes]] | · | <time datetime="2026-11-02">2026-11-02</time> [[Changes/Lovable/2026-11-02-connect-your-app-to-bamboohr\|Connect your app to BambooHR]] | · | <time datetime="2026-11-04">2026-11-04</time> [[Changes/Microsoft 365 Copilot/2026-11-04-user-can-use-hubspot-connector-in-researcher-web-microsoft-365-copilot-extensibi\|User can use HubSpot Connector in Researcher Web (Microsoft 365 Copilot extensibility)]] | · | · | · | · | <time datetime="2026-11-06">2026-11-06</time> [[Changes/OpenCode/2026-11-06-shared-mcp-connections\|Shared MCP Connections]]<br><time datetime="2026-10-30">2026-10-30</time> [[Changes/OpenCode/2026-10-30-managed-policy-integration-use-covers-integrations-only\|Managed policy: integration.use covers integrations only]] | · | · | · | · | <time datetime="2026-10-23">2026-10-23</time> [[Changes/Replit/2026-10-23-keep-your-apps-running-when-credits-run-out\|Keep your apps running when credits run out]] | · | · | · | · | · | · |
-| 2026 Q3 | · | · | <time datetime="2026-08-28">2026-08-28</time> [[Changes/ChatGPT/2026-08-28-you-can-now-connect-multiple-accounts-for-gmail-google-calendar-and-google-conta-b4c5da\|Connect multiple Google accounts to ChatGPT]] | <time datetime="2026-09-25">2026-09-25</time> [[Changes/Claude/2026-09-25-build-plugins-for-claude\|Build plugins for Claude]] | <time datetime="2026-09-17">2026-09-17</time> [[Changes/Claude Code/2026-09-17-added-plugin-install-plugin-marketplace-source-which-offers-to-add-the-marketpla\|Added /plugin install plugin --marketplace source, which offers to add…]] | · | <time datetime="2026-07-08">2026-07-08</time> [[Changes/Codex CLI/2026-07-08-remote-plugins-are-now-enabled-by-default-with-richer-catalog-rows-npm-marketpla\|Remote plugins are now enabled by default, with richer catalog rows, npm marketplace…]] | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | <time datetime="2026-07-01">2026-07-01</time> [[Changes/Notion/2026-07-01-five-new-mcp-connections-for-custom-agents\|Five new MCP connections for Custom Agents]] | · | · | <time datetime="2026-09-19">2026-09-19</time> [[Changes/OpenClaw/2026-09-19-you-can-now-ask-btw-side-questions-about-photos-attached-to-the-current-message\|Ask /btw side questions about photos attached to the current message when using…]] | · | · | archive begins <time datetime="2026-08-27">2026-08-27</time> | · | · | · | <time datetime="2026-09-23">2026-09-23</time> [[Changes/Runway/2026-09-23-runway-mcp-is-now-available-on-cursor-s-marketplace-making-it-easy-to-bring-runw\|Runway MCP on Cursor]] | <time datetime="2026-09-02">2026-09-02</time> [[Changes/Suno/2026-09-02-copy-and-duplicate-plugins\|Copy and duplicate plugins]] | · | · | · | · |
-| 2026 Q2 | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | <time datetime="2026-06-05">2026-06-05</time> [[Changes/GitHub Copilot CLI/2026-06-05-mcp-tools-added-or-removed-by-a-server-mid-turn-are-now-available-immediately-in\|MCP tools added or removed by a server mid-turn are now available immediately…]] | · | · | <time datetime="2026-06-02">2026-06-02</time> [[Changes/HeyGen/2026-06-02-custom-gpt-integration-removed\|Custom GPT integration REMOVED]] | archive begins <time datetime="2026-05-26">2026-05-26</time> | archive begins <time datetime="2026-04-14">2026-04-14</time> | · | · | · | · | · | <time datetime="2026-04-12">2026-04-12</time> [[Changes/Ollama/2026-04-12-hermes-agent-https-docs-ollama-com-integrations-hermes-ollama-integration-guide\|Hermes agent((source link) Ollama integration guide…]] | · | archive begins <time datetime="2026-06-30">2026-06-30</time> | · | · | <span class="not-archived">not archived</span> | <time datetime="2026-05-08">2026-05-08</time> [[Changes/Raycast/2026-05-08-ai-extensions-built-in-and-third-party-extensions-are-now-available-in-quick-ai\|AI Extensions : Built-in and third-party extensions are now available in Quick AI…]] | · | · | · | · | · | · | <time datetime="2026-06-16">2026-06-16</time> [[Changes/Windsurf/2026-06-16-devin-local\|Devin Local]] | · |
-| 2026 Q1 | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | · | · | · | archive begins <time datetime="2026-01-13">2026-01-13</time> | · | · | · | <span class="not-archived">not archived</span> | · | · | <span class="not-archived">not archived</span> | · | · | · | · | · | · | · | · | · |
-| 2025 Q4 | · | · | · | · | archive begins <time datetime="2025-12-19">2025-12-19</time> | · | · | · | · | · | · | · | · | · | · | · | archive begins <time datetime="2025-11-18">2025-11-18</time> | · | archive begins <time datetime="2025-11-29">2025-11-29</time> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | · | · | <time datetime="2025-11-18">2025-11-18</time> [[Changes/Manus/2025-11-18-manus-can-now-perform-tasks-directly-in-your-browser-autonomously-it-securely-wo\|Introducing Manus Browser Operator]] | <span class="not-archived">not archived</span> | · | · | · | <span class="not-archived">not archived</span> | archive begins <time datetime="2025-12-19">2025-12-19</time> | · | <span class="not-archived">not archived</span> | · | · | · | · | · | · | · | · | <time datetime="2025-12-16">2025-12-16</time> [[Changes/v0/2025-12-16-you-can-now-connect-v0-to-your-linear-workspace-and-build-straight-from-your-bac\|Connect v0 to your Linear workspace and build straight from your backlog]] |
-| 2025 Q2 → 2025 Q3 | · | · | · | archive begins <time datetime="2025-08-01">2025-08-01</time> | <span class="not-archived">not archived</span> | · | archive begins <time datetime="2025-06-30">2025-06-30</time> | · | · | · | · | · | · | · | archive begins <time datetime="2025-06-28">2025-06-28</time> | archive begins <time datetime="2025-09-26">2025-09-26</time> | <span class="not-archived">not archived</span> | · | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | · | · | archive begins <time datetime="2025-05-11">2025-05-11</time> | <span class="not-archived">not archived</span> | · | · | · | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | · | <span class="not-archived">not archived</span> | · | · | · | · | · | · | · | archive begins <time datetime="2025-04-02">2025-04-02</time> | <span class="not-archived">not archived</span> |
-| 2025 Q1 | · | · | · | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <time datetime="2025-02-19">2025-02-19</time> [[Changes/Cline/2025-02-19-introducing-mcp-marketplace-you-can-now-discover-and-install-the-best-mcp-server\|Introducing MCP Marketplace!]] | <span class="not-archived">not archived</span> | · | · | · | · | · | · | · | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | · | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | · | · | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | · | · | · | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | · | <span class="not-archived">not archived</span> | · | archive begins <time datetime="2025-01-10">2025-01-10</time> | · | · | · | · | · | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> |
-| 2024 Q4 | · | · | · | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | · | <span class="not-archived">not archived</span> | · | · | · | <time datetime="2024-12-03">2024-12-03</time> [[Changes/Dify/2024-12-03-you-can-now-use-github-com-links-directly-for-dsls-instead-of-relying-on-raw-git\|Use github.com links directly for DSLs instead of relying on raw.githubusercontent.com]] | archive begins <time datetime="2024-10-13">2024-10-13</time> | · | · | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | · | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | archive begins <time datetime="2024-10-22">2024-10-22</time> | archive begins <time datetime="2024-12-03">2024-12-03</time> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | · | · | · | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | · | <span class="not-archived">not archived</span> | · | <span class="not-archived">not archived</span> | archive begins <time datetime="2024-12-13">2024-12-13</time> | · | · | · | · | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> |
+<details class="disclosure">
+<summary>Earliest classified records (unreviewed archive index)</summary>
 
-First in archive: each product's earliest tracked change in this theme. "·" marks a quarter without a key moment, and "not archived" a quarter before the product's archive begins. Archives begin: Aider 2023-06-07 · AnythingLLM 2024-07-26 · ChatGPT 2022-12-15 · Claude 2025-08-01 · Claude Code 2025-12-19 · Cline 2024-07-28 · Codex CLI 2025-06-30 · Cursor 2023-03-14 · Descript 2018-07-07 · Devin 2024-05-13 · Dify 2023-05-15 · ElevenLabs 2024-10-13 · Gamma 2024-02-14 · Gemini 2023-04-10 · Gemini CLI 2025-06-28 · GitHub Copilot CLI 2025-09-26 · Google Antigravity 2025-11-18 · Granola 2024-05-22 · HeyGen 2025-11-29 · Kimi Code 2026-05-26 · Krea 2026-04-14 · LM Studio 2024-10-22 · Lovable 2024-12-03 · Manus 2025-05-11 · Microsoft 365 Copilot 2026-01-13 · Notion 2020-01-09 · Ollama 2023-07-08 · Open WebUI 2024-02-23 · OpenClaw 2026-06-30 · OpenCode 2025-12-19 · OpenHands 2024-06-04 · Qoder 2026-08-27 · Raycast 2020-08-03 · Recraft 2025-01-10 · Replit 2024-12-13 · Runway 2024-01-08 · Suno 2023-12-23 · Superwhisper 2023-08-03 · Synthesia 2020-10-13 · Windsurf 2025-04-02 · v0 2025-10-01.
+These are the earliest records assigned to this theme, including fixes and digests. Classification alone does not verify a capability or its first availability.
+
+- Aider: 2023-07-12 · [[Changes/Aider/2023-07-12-install-docs-link-to-neovim-plugin-https-github-com-joshuavial-aider-nvim-by-jos|Install docs link to NeoVim plugin((source link)]]
+- AnythingLLM: 2024-07-26 · [[Changes/AnythingLLM/2024-07-26-11-apps-and-integrations-changes-in-v1-0-0|11 Apps and Integrations changes in v1.0.0]]
+- ChatGPT: 2023-03-23 · [[Changes/ChatGPT/2023-03-23-we-are-announcing-experimental-support-for-ai-plugins-in-chatgpt-tools-designed-6b2581|We are announcing experimental support for AI plugins in ChatGPT]]
+- Claude: 2025-12-18 · [[Changes/Claude/2025-12-18-skills-for-organizations-partners-and-the-ecosystem|Skills for organizations, partners, and the ecosystem]]
+- Claude Code: 2025-12-19 · [[Changes/Claude Code/2025-12-19-2-apps-and-integrations-changes-in-v2-0-73|2 Apps and Integrations changes in v2.0.73]]
+- Cline: 2024-09-09 · [[Changes/Cline/2024-09-09-commands-now-run-directly-in-your-terminal-thanks-to-vscode-1-93-s-new-shell-int|Commands now run directly in your terminal thanks to VSCode 1.93's new shell…]]
+- Codex CLI: 2025-07-19 · [[Changes/Codex CLI/2025-07-19-https-github-com-openai-codex-pull-1571-fixes-a-longstanding-issue-where-we-fail|(source link) fixes a longstanding issue where we failed…]]
+- Cursor: 2023-05-04 · [[Changes/Cursor/2023-05-04-one-click-extension-import-from-vs-code-beta-as-a-highly-requested-feature-we-re|One-Click Extension Import from VS Code (beta)]]
+- Descript: 2018-12-14 · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Devin: 2024-05-13 · [[Changes/Devin/2024-05-13-organizations-integration-for-slack|Organizations Integration for Slack]]
+- Dify: 2023-05-25 · [[Changes/Dify/2023-05-25-3-apps-and-integrations-changes-in-0-2-2|3 Apps and Integrations changes in 0.2.2]]
+- ElevenLabs: 2025-04-07 · [[Changes/ElevenLabs/2025-04-07-text-to-speech|Text to speech]]
+- Gamma: 2025-08-08 · [[Changes/Gamma/2025-08-08-we-ve-just-launched-our-generate-api-in-beta-for-gamma-pro-users-now-you-can-cre|We’ve just launched our Generate API in beta for Gamma Pro users! Now you can…]]
+- Gemini: 2024-10-06 · [[Changes/Gemini/2024-10-06-gemini-can-access-helpful-information-from-more-apps-and-services|Gemini can access helpful information from more apps and services]]
+- Gemini CLI: 2025-07-01 · [[Changes/Gemini CLI/2025-07-01-feat-add-support-to-remote-mcp-servers-for-custom-http-headers-by-aspiers-in-htt|feat: add support to remote MCP servers for custom HTTP headers]]
+- GitHub Copilot CLI: 2025-10-08 · [[Changes/GitHub Copilot CLI/2025-10-08-added-validation-for-mcp-server-names-fixes-https-github-com-github-copilot-cli|Added validation for MCP server names…]]
+- Google Antigravity: 2025-12-04 · [[Changes/Google Antigravity/2025-12-04-google-one-integration|Google One integration]]
+- Granola: 2025-07-28 · [[Changes/Granola/2025-07-28-granola-is-now-connected-with-zapier-so-you-can-connect-your-notes-to-over-8-000|Your meeting notes, now connected with 8,000+ apps]]
+- HeyGen: 2026-02-13 · [[Changes/HeyGen/2026-02-13-why-it-matters|Why it matters]]
+- Kimi Code: 2026-05-27 · [[Changes/Kimi Code/2026-05-27-2-apps-and-integrations-changes-in-kimi-code-0-4-0|2 Apps and Integrations changes in Kimi Code 0.4.0]]
+- Krea: 2026-07-01 · [[Changes/Krea/2026-07-01-upload-local-files-through-mcp-with-get-upload-url|Upload local files through MCP with get_upload_url]]
+- LM Studio: 2025-03-27 · [[Changes/LM Studio/2025-03-27-3-apps-and-integrations-changes-in-lm-studio-0-3-14|3 Apps and Integrations changes in LM Studio 0.3.14]]
+- Lovable: 2024-12-03 · [[Changes/Lovable/2024-12-03-introducing-feedback-lovable-dev-for-feature-and-integration-request|Introducing feedback.lovable.dev for feature and integration request]]
+- Manus: 2025-11-18 · [[Changes/Manus/2025-11-18-manus-can-now-perform-tasks-directly-in-your-browser-autonomously-it-securely-wo|Introducing Manus Browser Operator]]
+- Microsoft 365 Copilot: 2026-01-13 · [[Changes/Microsoft 365 Copilot/2026-01-13-template-based-knowledge-ingestion-for-servicenow-knowledge-connector-web-micros|Template-based knowledge ingestion for ServiceNow Knowledge Connector…]]
+- Notion: 2021-05-13 · [[Changes/Notion/2021-05-13-zapier-integration|Zapier integration]]
+- Ollama: 2023-08-10 · [[Changes/Ollama/2023-08-10-ollama-langchain-integration-https-python-langchain-com-docs-integrations-llms-o|Ollama 🦜️🔗 LangChain…]]
+- Open WebUI: 2024-03-21 · [[Changes/Open WebUI/2024-03-21-webhook-integration-now-you-can-subscribe-to-new-user-sign-up-events-via-webhook|🔗 Webhook Integration: Now you can subscribe to new user sign-up events via webhook]]
+- OpenClaw: 2026-06-30 · [[Changes/OpenClaw/2026-06-30-34-apps-and-integrations-changes-in-v2026-6-11|34 Apps and Integrations changes in v2026.6.11]]
+- OpenCode: 2025-12-29 · [[Changes/OpenCode/2025-12-29-core-install-local-plugin-dependencies-from-package-json|Core Install local plugin dependencies from package.json]]
+- OpenHands: 2024-06-04 · [[Changes/OpenHands/2024-06-04-2-apps-and-integrations-changes-in-0-6-1|2 Apps and Integrations changes in 0.6.1]]
+- Qoder: 2026-08-27 · [[Changes/Qoder/2026-08-27-improved-mcp-authorization-reconnection-and-state-synchronization|Improved MCP authorization, reconnection, and state synchronization]]
+- Raycast: 2020-08-03 · [[Changes/Raycast/2020-08-03-improvement-all-forms-like-the-jira-create-issue-command-follow-the-same-structu|Improvement: All forms, like the Jira Create Issue command, follow the same…]]
+- Recraft: 2025-07-09 · [[Changes/Recraft/2025-07-09-with-mcp-ai-agents-like-claude-don-t-just-suggest-ideas-they-can-execute-them-di|With MCP, AI agents like Claude don’t just suggest ideas]]
+- Replit: 2024-12-13 · [[Changes/Replit/2024-12-13-more-beautiful-apps-improved-support-for-responsive-react-apps-allows-you-to-cre|More Beautiful Apps: Improved support for responsive React apps allows you…]]
+- Runway: 2025-10-14 · [[Changes/Runway/2025-10-14-apps-are-an-ever-growing-collection-of-use-case-specific-workflows-that-make-it|Apps]]
+- Suno: 2026-07-15 · [[Changes/Suno/2026-07-15-tap-the-icon-and-find-suno-in-your-imessage-app-extensions|Tap the + icon and find Suno in your iMessage app extensions]]
+- Superwhisper: 2023-12-18 · [[Changes/Superwhisper/2023-12-18-deeper-integration-with-macos-dock-icon-main-menu-bar-etc|Deeper integration with macOS (dock icon, main menu bar) etc]]
+- Synthesia: 2020-11-02 · [[Changes/Synthesia/2020-11-02-zapier-enables-you-to-hook-up-synthesia-to-other-apps-and-send-users-personalize|Our Zapier integration is ready!]]
+- Windsurf: 2025-04-07 · [[Changes/Windsurf/2025-04-07-increased-stability-around-mcp-sse-connections|Increased stability around MCP SSE connections]]
+- v0: 2025-10-31 · [[Changes/v0/2025-10-31-we-launched-a-new-integration-wizard-for-connecting-integrations-and-running-scr|Integration Wizard]]
+
+</details>
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="scope" -->
@@ -105,10 +142,6 @@ Scope: tracked-products-only. Entries show same-theme chronology; they do not es
 
 ## Timeline
 <!-- chronolog:begin region="timeline" -->
-<div class="timeline">
-
-Launches, expansions, pricing and policy changes and standalone announcements come first in each year; fixes, digests and other changes are folded beneath them.
-
 <fieldset class="timeline-filter">
 <legend>Show</legend>
 <label><input type="radio" name="timeline-product" id="tl-only-all" checked> All</label>
@@ -155,8 +188,155 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 <label><input type="radio" name="timeline-product" id="tl-only-41"> v0</label>
 </fieldset>
 
+### Reviewed classifications
+
+<div class="timeline">
+
+Launches, expansions, pricing and policy changes and standalone announcements come first in each year; fixes, digests and other changes are folded beneath them.
+
 <details class="disclosure">
-<summary>2026 · 1,346 entries (AnythingLLM 10 · ChatGPT 25 · Claude 9 · Claude Code 157 · Cline 39 · Codex CLI 82 · Cursor 35 · Descript 8 · Devin 156 · Dify 17 · ElevenLabs 74 · Gamma 3 · Gemini 3 · Gemini CLI 24 · GitHub Copilot CLI 115 · Google Antigravity 25 · HeyGen 3 · Kimi Code 32 · Krea 14 · LM Studio 1 · Lovable 115 · Microsoft 365 Copilot 35 · Notion 7 · Ollama 17 · Open WebUI 18 · OpenClaw 25 · OpenCode 112 · OpenHands 25 · Qoder 8 · Raycast 63 · Recraft 2 · Replit 51 · Runway 4 · Suno 4 · Superwhisper 6 · Windsurf 8 · v0 14)</summary>
+<summary>2026 · 17 entries (ChatGPT 1 · Cline 1 · Codex CLI 1 · Devin 1 · ElevenLabs 1 · Gamma 1 · Gemini 1 · GitHub Copilot CLI 1 · Google Antigravity 1 · Lovable 1 · Microsoft 365 Copilot 2 · OpenClaw 1 · OpenCode 1 · Runway 1 · Superwhisper 1 · v0 1)</summary>
+
+**2026-09**
+
+- 2026-09-22 · <span class="tl-product tl-p23">**Lovable**</span> · [[Changes/Lovable/2026-09-22-connect-your-app-to-parallel|Connect your app to Parallel]] · Launch
+- 2026-09-08 · <span class="tl-product tl-p36">**Runway**</span> · [[Changes/Runway/2026-09-08-runway-now-runs-in-a-panel-inside-adobe-premiere-pro-and-after-effects-generate|Introducing Runway Plugins for Adobe]] · Launch
+
+**2026-08**
+
+- 2026-08-31 · <span class="tl-product tl-p12">**ElevenLabs**</span> · [[Changes/ElevenLabs/2026-08-31-android-sdk|Android SDK]] · Launch
+- 2026-08-28 · <span class="tl-product tl-p3">**ChatGPT**</span> · [[Changes/ChatGPT/2026-08-28-you-can-now-connect-multiple-accounts-for-gmail-google-calendar-and-google-conta-b4c5da|Connect multiple Google accounts to ChatGPT]] · Change
+- 2026-08-25 · <span class="tl-product tl-p25">**Microsoft 365 Copilot**</span> · [[Changes/Microsoft 365 Copilot/2026-08-25-open-outlook-emails-within-copilot-chat-windows-mac-web-microsoft-365-copilot|Open Outlook emails within Copilot Chat Windows, Mac, Web (Microsoft 365 Copilot)]] · Launch
+
+**2026-05**
+
+- 2026-05-29 · <span class="tl-product tl-p13">**Gamma**</span> · [[Changes/Gamma/2026-05-29-claude-and-chatgpt-connectors-just-got-smarter|Claude and ChatGPT connectors just got smarter]] · Launch
+- 2026-05-19 · <span class="tl-product tl-p14">**Gemini**</span> · [[Changes/Gemini/2026-05-19-gemini-can-connect-to-more-apps-starting-with-opentable-canva-and-instacart|Gemini can connect to more apps, starting with OpenTable, Canva, and Instacart]] · Launch
+
+**2026-04**
+
+- 2026-04-15 · <span class="tl-product tl-p10">**Devin**</span> · [[Changes/Devin/2026-04-15-acp-summarizer|ACP Summarizer]] · Launch
+
+**2026-02**
+
+- 2026-02-24 · <span class="tl-product tl-p25">**Microsoft 365 Copilot**</span> · [[Changes/Microsoft 365 Copilot/2026-02-24-connect-copilot-with-jira-data-center-to-manage-engineering-tasks-web-microsoft|Connect Copilot with Jira Data Center to manage engineering tasks…]] · Launch
+
+<details class="disclosure">
+<summary>Fixes, digests and other changes · 8 (Cline 1 · Codex CLI 1 · GitHub Copilot CLI 1 · Google Antigravity 1 · OpenClaw 1 · OpenCode 1 · Superwhisper 1 · v0 1)</summary>
+
+**2026-10**
+
+- 2026-10-28 · <span class="tl-product tl-p17">**Google Antigravity**</span> · [[Changes/Google Antigravity/2026-10-28-a-plugin-s-page-now-shows-its-developer-and-version-with-links-to-its-website-an|A plugin's page now shows its developer and version, with links to its website…]] · Change
+- 2026-10-28 · <span class="tl-product tl-p38">**Superwhisper**</span> · [[Changes/Superwhisper/2026-10-28-muffle-now-works-alongside-finetune-and-soundsource-and-steps-aside-for-backgrou|Muffle now works alongside FineTune and SoundSource, and steps aside for Background Music]] · Change
+
+**2026-09**
+
+- 2026-09-23 · <span class="tl-product tl-p29">**OpenClaw**</span> · [[Changes/OpenClaw/2026-09-23-plugin-requested-answer-revisions-wait-for-session-history-to-become-available-a|Plugin-requested answer revisions wait for session history to become available…]] · Change
+
+**2026-05**
+
+- 2026-05-18 · <span class="tl-product tl-p30">**OpenCode**</span> · [[Changes/OpenCode/2026-05-18-core-fix-plugin-tools-using-ask-so-tool-calls-complete-correctly|Core Fix plugin tools using ask so tool calls complete correctly]] · Change
+- 2026-05-11 · <span class="tl-product tl-p16">**GitHub Copilot CLI**</span> · [[Changes/GitHub Copilot CLI/2026-05-11-agentstop-hook-now-fires-correctly-when-the-agent-stops-via-task-complete|agentStop hook now fires correctly when the agent stops via task_complete]] · Change
+
+**2026-03**
+
+- 2026-03-11 · <span class="tl-product tl-p41">**v0**</span> · [[Changes/v0/2026-03-11-added-one-click-marketplace-integration-installation-for-ios-app|Added one-click marketplace integration installation for iOS app]] · Change
+
+**2026-02**
+
+- 2026-02-24 · <span class="tl-product tl-p6">**Cline**</span> · [[Changes/Cline/2026-02-24-add-mcp-enterprise-configuration-details|Add MCP enterprise configuration details]] · Change
+
+**2026-01**
+
+- 2026-01-16 · <span class="tl-product tl-p7">**Codex CLI**</span> · [[Changes/Codex CLI/2026-01-16-accepting-an-mcp-elicitation-now-sends-an-empty-json-payload-instead-of-null-to|Accepting an MCP elicitation now sends an empty JSON payload instead of null…]] · Change
+
+</details>
+
+</details>
+
+<details class="disclosure">
+<summary>2025 · 9 entries (Claude 1 · Cline 1 · Devin 1 · ElevenLabs 1 · Granola 1 · Notion 1 · Open WebUI 1 · OpenHands 1 · Windsurf 1)</summary>
+
+**2025-12**
+
+- 2025-12-18 · <span class="tl-product tl-p4">**Claude**</span> · [[Changes/Claude/2025-12-18-skills-for-organizations-partners-and-the-ecosystem|Skills for organizations, partners, and the ecosystem]] · Launch
+
+**2025-11**
+
+- 2025-11-13 · <span class="tl-product tl-p40">**Windsurf**</span> · [[Changes/Windsurf/2025-11-13-cascade-hooks|Cascade Hooks]] · Launch
+
+**2025-10**
+
+- 2025-10-17 · <span class="tl-product tl-p10">**Devin**</span> · [[Changes/Devin/2025-10-17-slack-enterprise-grid-support|Slack Enterprise Grid Support]] · Launch
+
+**2025-06**
+
+- 2025-06-23 · <span class="tl-product tl-p12">**ElevenLabs**</span> · [[Changes/ElevenLabs/2025-06-23-tools-migration|Tools migration]] · Policy
+
+<details class="disclosure">
+<summary>Fixes, digests and other changes · 5 (Cline 1 · Granola 1 · Notion 1 · Open WebUI 1 · OpenHands 1)</summary>
+
+**2025-11**
+
+- 2025-11-17 · <span class="tl-product tl-p26">**Notion**</span> · [[Changes/Notion/2025-11-17-create-a-two-way-sync-with-notion-calendar-and-your-databases-now-you-can-edit-t|Create a two-way sync with Notion Calendar and your databases!]] · Change
+
+**2025-10**
+
+- 2025-10-08 · <span class="tl-product tl-p6">**Cline**</span> · [[Changes/Cline/2025-10-08-move-mcp-marketplace-catalog-from-global-state-to-disk-cache-by-celestial-vault|Move MCP marketplace catalog from global state to disk cache]] · Change
+
+**2025-07**
+
+- 2025-07-28 · <span class="tl-product tl-p18">**Granola**</span> · [[Changes/Granola/2025-07-28-granola-is-now-connected-with-zapier-so-you-can-connect-your-notes-to-over-8-000|Your meeting notes, now connected with 8,000+ apps]] · Change
+- 2025-07-02 · <span class="tl-product tl-p31">**OpenHands**</span> · [[Changes/OpenHands/2025-07-02-disabled-jupyter-plugin-by-default-in-cli-runtime-by-li-boxuan-in-https-github-c|Disabled Jupyter plugin by default in CLI runtime]] · Change
+
+**2025-05**
+
+- 2025-05-10 · <span class="tl-product tl-p28">**Open WebUI**</span> · [[Changes/Open WebUI/2025-05-10-external-reranker-integration-functionality-restored-external-reranker-integrati|🤖 External Reranker Integration Functionality Restored]] · Change
+
+</details>
+
+</details>
+
+<details class="disclosure" open>
+<summary>2024 · 2 entries (Dify 1 · Gemini 1)</summary>
+
+**2024-12**
+
+- 2024-12-03 · <span class="tl-product tl-p11">**Dify**</span> · [[Changes/Dify/2024-12-03-you-can-now-use-github-com-links-directly-for-dsls-instead-of-relying-on-raw-git|Use github.com links directly for DSLs instead of relying on raw.githubusercontent.com]] · Change
+
+**2024-10**
+
+- 2024-10-06 · <span class="tl-product tl-p14">**Gemini**</span> · [[Changes/Gemini/2024-10-06-gemini-can-access-helpful-information-from-more-apps-and-services|Gemini can access helpful information from more apps and services]] · Launch
+
+</details>
+
+<details class="disclosure" open>
+<summary>2021 · 2 entries (Notion 1 · Synthesia 1)</summary>
+
+**2021-11**
+
+- 2021-11-26 · <span class="tl-product tl-p39">**Synthesia**</span> · [[Changes/Synthesia/2021-11-26-you-can-now-embed-synthesia-videos-directly-on-your-website-edits-in-studio-upda|Video embeds]] · Change
+
+**2021-05**
+
+- 2021-05-13 · <span class="tl-product tl-p26">**Notion**</span> · [[Changes/Notion/2021-05-13-typeform-integration|Typeform integration]] · Launch
+
+</details>
+
+</div>
+
+<details class="disclosure">
+
+<summary>Unreviewed archive candidates · 1,904</summary>
+
+These automatic theme suggestions may be incorrect. Use their official excerpts to assess relevance; they are excluded from the reviewed timeline and capability comparison.
+
+<div class="timeline">
+
+Launches, expansions, pricing and policy changes and standalone announcements come first in each year; fixes, digests and other changes are folded beneath them.
+
+<details class="disclosure">
+<summary>2026 · 1,282 entries (AnythingLLM 10 · ChatGPT 23 · Claude 11 · Claude Code 156 · Cline 38 · Codex CLI 81 · Cursor 36 · Descript 8 · Devin 159 · Dify 17 · ElevenLabs 30 · Gamma 2 · Gemini 2 · Gemini CLI 24 · GitHub Copilot CLI 118 · Google Antigravity 23 · HeyGen 3 · Kimi Code 31 · Krea 13 · LM Studio 1 · Lovable 102 · Microsoft 365 Copilot 35 · Notion 8 · Ollama 17 · Open WebUI 18 · OpenClaw 23 · OpenCode 112 · OpenHands 25 · Qoder 8 · Raycast 62 · Recraft 2 · Replit 47 · Runway 4 · Suno 4 · Superwhisper 6 · Windsurf 10 · v0 13)</summary>
 
 **2026-11**
 
@@ -197,14 +377,12 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 - 2026-10-23 · <span class="tl-product tl-p10">**Devin**</span> · [[Changes/Devin/2026-10-23-sensitivity-label-policy-unlabeled-files-and-files-mcp|Sensitivity-label Policy: Unlabeled Files and Files MCP]] · Launch
 - 2026-10-23 · <span class="tl-product tl-p10">**Devin**</span> · [[Changes/Devin/2026-10-23-sharepoint-support-in-the-microsoft-365-files-mcp|SharePoint Support in the Microsoft 365 Files MCP]] · Launch
 - 2026-10-23 · <span class="tl-product tl-p10">**Devin**</span> · [[Changes/Devin/2026-10-23-scan-complete-summaries-by-slack-dm-or-email|Scan-complete Summaries by Slack DM or Email]] · Launch
-- 2026-10-23 · <span class="tl-product tl-p35">**Replit**</span> · [[Changes/Replit/2026-10-23-keep-your-apps-running-when-credits-run-out|Keep your apps running when credits run out]] · Launch
 - 2026-10-21 · <span class="tl-product tl-p10">**Devin**</span> · [[Changes/Devin/2026-10-21-gerrit-webhooks-installed-automatically|Gerrit Webhooks Installed Automatically]] · Launch
 - 2026-10-20 · <span class="tl-product tl-p17">**Google Antigravity**</span> · [[Changes/Google Antigravity/2026-10-20-plugin-sidebar-badges-window-shortcuts-and-reliability-fixes|Plugin sidebar badges, window shortcuts, and reliability fixes]] · Launch
-- 2026-10-20 · <span class="tl-product tl-p23">**Lovable**</span> · [[Changes/Lovable/2026-10-20-let-lovable-create-your-supabase-project|Let Lovable create your Supabase project]] · Launch
 - 2026-10-20 · <span class="tl-product tl-p23">**Lovable**</span> · [[Changes/Lovable/2026-10-20-app-chat-connectors-llamaparse-platform-and-n8n|App + chat connectors: LlamaParse Platform and n8n]] · Launch
 - 2026-10-19 · <span class="tl-product tl-p10">**Devin**</span> · [[Changes/Devin/2026-10-19-propose-edits-to-shared-plugins-and-skills|Propose Edits to Shared Plugins and Skills]] · Launch
 - 2026-10-19 · <span class="tl-product tl-p10">**Devin**</span> · [[Changes/Devin/2026-10-19-devin-oncall-is-now-generally-available|Devin Oncall Is Now Generally Available]] · Launch
-- 2026-10-19 · <span class="tl-product tl-p12">**ElevenLabs**</span> · [[Changes/ElevenLabs/2026-10-19-sdk-releases|SDK releases]] · Launch
+- 2026-10-19 · <span class="tl-product tl-p10">**Devin**</span> · [[Changes/Devin/2026-10-19-teams-tag-mentions|Teams Tag Mentions]] · Launch
 - 2026-10-19 · <span class="tl-product tl-p12">**ElevenLabs**</span> · [[Changes/ElevenLabs/2026-10-19-python-sdk|Python SDK]] · Launch
 - 2026-10-19 · <span class="tl-product tl-p21">**Krea**</span> · [[Changes/Krea/2026-10-19-quote-a-generation-with-mcp-preflight|Quote a generation with MCP preflight]] · Launch
 - 2026-10-19 · <span class="tl-product tl-p23">**Lovable**</span> · [[Changes/Lovable/2026-10-19-connect-your-app-to-cube|Connect your app to Cube]] · Launch
@@ -219,14 +397,11 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 - 2026-10-14 · <span class="tl-product tl-p10">**Devin**</span> · [[Changes/Devin/2026-10-14-new-observability-plugins|New Observability Plugins]] · Launch
 - 2026-10-14 · <span class="tl-product tl-p10">**Devin**</span> · [[Changes/Devin/2026-10-14-clearer-mcp-server-and-plugin-approval-cards|Clearer MCP Server and Plugin Approval Cards]] · Launch
 - 2026-10-14 · <span class="tl-product tl-p23">**Lovable**</span> · [[Changes/Lovable/2026-10-14-connect-your-app-to-bing-webmaster-tools|Connect your app to Bing Webmaster Tools]] · Launch
-- 2026-10-13 · <span class="tl-product tl-p8">**Cursor**</span> · [[Changes/Cursor/2026-10-13-apps-for-your-stack|Apps for your stack]] · Launch
 - 2026-10-13 · <span class="tl-product tl-p14">**Gemini**</span> · [[Changes/Gemini/2026-10-13-an-easier-way-to-customize-how-gemini-works-for-you-and-more-connected-apps|An easier way to customize how Gemini works for you and more connected apps]] · Launch
 - 2026-10-13 · <span class="tl-product tl-p23">**Lovable**</span> · [[Changes/Lovable/2026-10-13-approve-every-tool-from-a-chat-connector-at-once|Approve every tool from a chat connector at once]] · Launch
-- 2026-10-12 · <span class="tl-product tl-p12">**ElevenLabs**</span> · [[Changes/ElevenLabs/2026-10-12-sdk-releases|SDK releases]] · Launch
 - 2026-10-12 · <span class="tl-product tl-p23">**Lovable**</span> · [[Changes/Lovable/2026-10-12-connect-your-app-to-loops|Connect your app to Loops]] · Launch
 - 2026-10-09 · <span class="tl-product tl-p10">**Devin**</span> · [[Changes/Devin/2026-10-09-microsoft-365-mcp|Microsoft 365 MCP]] · Launch
 - 2026-10-09 · <span class="tl-product tl-p10">**Devin**</span> · [[Changes/Devin/2026-10-09-atlassian-mcp-v2-endpoint|Atlassian MCP v2 endpoint]] · Launch
-- 2026-10-09 · <span class="tl-product tl-p10">**Devin**</span> · [[Changes/Devin/2026-10-09-user-preferences-sync-across-apps-and-devices|User preferences sync across apps and devices]] · Launch
 - 2026-10-09 · <span class="tl-product tl-p23">**Lovable**</span> · [[Changes/Lovable/2026-10-09-generate-a-secret-that-another-app-also-needs|Generate a secret that another app also needs]] · Launch
 - 2026-10-08 · <span class="tl-product tl-p23">**Lovable**</span> · [[Changes/Lovable/2026-10-08-app-chat-connectors-zendesk-neon-motherduck-oracle-autonomous-ai-database-ibm-db|App + chat connectors]] · Launch
 - 2026-10-08 · <span class="tl-product tl-p23">**Lovable**</span> · [[Changes/Lovable/2026-10-08-chat-connectors-loom|Chat connectors: Loom]] · Launch
@@ -235,16 +410,15 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 - 2026-10-06 · <span class="tl-product tl-p23">**Lovable**</span> · [[Changes/Lovable/2026-10-06-chat-connectors-excalidraw|Chat connectors: Excalidraw+]] · Launch
 - 2026-10-06 · <span class="tl-product tl-p23">**Lovable**</span> · [[Changes/Lovable/2026-10-06-connect-to-databricks-with-your-own-account|Connect to Databricks with your own account]] · Launch
 - 2026-10-06 · <span class="tl-product tl-p23">**Lovable**</span> · [[Changes/Lovable/2026-10-06-redesigned-model-list-for-the-built-in-ai-connector|Redesigned model list for the built-in AI connector]] · Launch
-- 2026-10-06 · <span class="tl-product tl-p25">**Microsoft 365 Copilot**</span> · [[Changes/Microsoft 365 Copilot/2026-10-06-seamless-search-and-chat-integration-windows-web-microsoft-365-copilot|Seamless Search and Chat Integration Windows, Web (Microsoft 365 Copilot)]] · Launch
 - 2026-10-06 · <span class="tl-product tl-p25">**Microsoft 365 Copilot**</span> · [[Changes/Microsoft 365 Copilot/2026-10-06-edit-query-string-and-user-identity-mapping-rules-for-copilot-connectors-windows|Edit query string and user identity mapping rules for Copilot connectors Windows…]] · Launch
 - 2026-10-05 · <span class="tl-product tl-p10">**Devin**</span> · [[Changes/Devin/2026-10-05-slack-user-group-mentions|Slack User-Group Mentions]] · Launch
 - 2026-10-05 · <span class="tl-product tl-p10">**Devin**</span> · [[Changes/Devin/2026-10-05-fetch-a-single-code-scan-via-api-and-mcp|Fetch a Single Code Scan via API and MCP]] · Launch
 - 2026-10-05 · <span class="tl-product tl-p12">**ElevenLabs**</span> · [[Changes/ElevenLabs/2026-10-05-swift-sdk|Swift SDK]] · Launch
-- 2026-10-05 · <span class="tl-product tl-p12">**ElevenLabs**</span> · [[Changes/ElevenLabs/2026-10-05-sdk-releases|SDK releases]] · Launch
 - 2026-10-05 · <span class="tl-product tl-p23">**Lovable**</span> · [[Changes/Lovable/2026-10-05-app-chat-connectors-beehiiv-and-ramp|App + chat connectors: beehiiv and Ramp]] · Launch
 - 2026-10-02 · <span class="tl-product tl-p10">**Devin**</span> · [[Changes/Devin/2026-10-02-azure-devops-bitbucket-gerrit-and-perforce|Azure DevOps, Bitbucket, Gerrit and Perforce]] · Launch
 - 2026-10-02 · <span class="tl-product tl-p10">**Devin**</span> · [[Changes/Devin/2026-10-02-slack|Slack]] · Launch
 - 2026-10-02 · <span class="tl-product tl-p10">**Devin**</span> · [[Changes/Devin/2026-10-02-mcp-connect-card-in-sessions|MCP Connect Card in Sessions]] · Launch
+- 2026-10-02 · <span class="tl-product tl-p10">**Devin**</span> · [[Changes/Devin/2026-10-02-microsoft-teams-polish|Microsoft Teams Polish]] · Launch
 - 2026-10-02 · <span class="tl-product tl-p10">**Devin**</span> · [[Changes/Devin/2026-10-02-plugin-previews-before-install|Plugin Previews Before Install]] · Launch
 - 2026-10-02 · <span class="tl-product tl-p10">**Devin**</span> · [[Changes/Devin/2026-10-02-jira-invalid-webhook-connections-surface-immediately|Jira: Invalid Webhook Connections Surface Immediately]] · Launch
 - 2026-10-02 · <span class="tl-product tl-p10">**Devin**</span> · [[Changes/Devin/2026-10-02-mcp-settings-show-only-the-controls-you-can-use|MCP Settings Show Only the Controls You Can Use]] · Launch
@@ -254,8 +428,6 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 
 - 2026-09-30 · <span class="tl-product tl-p10">**Devin**</span> · [[Changes/Devin/2026-09-30-skills-only-repositories-install-as-plugins|Skills-Only Repositories Install as Plugins]] · Launch
 - 2026-09-30 · <span class="tl-product tl-p10">**Devin**</span> · [[Changes/Devin/2026-09-30-slack-buttons-work-across-organizations|Slack: Buttons Work Across Organizations]] · Launch
-- 2026-09-29 · <span class="tl-product tl-p23">**Lovable**</span> · [[Changes/Lovable/2026-09-29-lovable-mcp-now-works-with-muse-by-meta|Lovable MCP now works with Muse by Meta]] · Launch
-- 2026-09-28 · <span class="tl-product tl-p12">**ElevenLabs**</span> · [[Changes/ElevenLabs/2026-09-28-sdk-releases|SDK releases]] · Launch
 - 2026-09-28 · <span class="tl-product tl-p17">**Google Antigravity**</span> · [[Changes/Google Antigravity/2026-09-28-manage-install-plugins-in-agy|Manage & Install plugins in AGY]] · Launch
 - 2026-09-28 · <span class="tl-product tl-p17">**Google Antigravity**</span> · [[Changes/Google Antigravity/2026-09-28-you-can-now-discover-install-and-manage-plugins-within-the-customizations-tab-wi|Discover, install and manage plugins within the Customizations tab, with curated…]] · Change
 - 2026-09-25 · <span class="tl-product tl-p4">**Claude**</span> · [[Changes/Claude/2026-09-25-build-plugins-for-claude|Build plugins for Claude]] · Launch
@@ -272,8 +444,7 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 - 2026-09-25 · <span class="tl-product tl-p23">**Lovable**</span> · [[Changes/Lovable/2026-09-25-app-chat-connectors-discord-and-google-business-profile|App + chat connectors: Discord and Google Business Profile]] · Launch
 - 2026-09-25 · <span class="tl-product tl-p35">**Replit**</span> · [[Changes/Replit/2026-09-25-build-and-test-airwallex-integrations|Build and test Airwallex integrations]] · Launch
 - 2026-09-25 · <span class="tl-product tl-p35">**Replit**</span> · [[Changes/Replit/2026-09-25-create-replit-apps-through-muse|Create Replit apps through Muse]] · Launch
-- 2026-09-25 · <span class="tl-product tl-p35">**Replit**</span> · [[Changes/Replit/2026-09-25-build-apps-for-meta-devices|Build apps for Meta devices]] · Launch
-- 2026-09-24 · <span class="tl-product tl-p23">**Lovable**</span> · [[Changes/Lovable/2026-09-24-create-update-and-publish-storyblok-content-from-your-app|Create, update, and publish Storyblok content from your app]] · Launch
+- 2026-09-24 · <span class="tl-product tl-p40">**Windsurf**</span> · [[Changes/Windsurf/2026-09-24-devin-desktop|Devin Desktop]] · Launch
 - 2026-09-23 · <span class="tl-product tl-p8">**Cursor**</span> · [[Changes/Cursor/2026-09-23-integrations|Integrations]] · Launch
 - 2026-09-23 · <span class="tl-product tl-p10">**Devin**</span> · [[Changes/Devin/2026-09-23-plugin-change-approvals-show-the-proposed-diff|Plugin Change Approvals Show the Proposed Diff]] · Launch
 - 2026-09-23 · <span class="tl-product tl-p10">**Devin**</span> · [[Changes/Devin/2026-09-23-slack-tables-render-natively|Slack: Tables Render Natively]] · Launch
@@ -285,14 +456,11 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 - 2026-09-23 · <span class="tl-product tl-p25">**Microsoft 365 Copilot**</span> · [[Changes/Microsoft 365 Copilot/2026-09-23-federated-copilot-connectors-web-microsoft-365-copilot-extensibility|Federated Copilot Connectors Web (Microsoft 365 Copilot extensibility)]] · Launch
 - 2026-09-23 · <span class="tl-product tl-p25">**Microsoft 365 Copilot**</span> · [[Changes/Microsoft 365 Copilot/2026-09-23-pre-setup-guides-editability-actionable-errors-alerting-support-available-for-co|Pre-setup guides, editability, actionable errors & alerting support available…]] · Launch
 - 2026-09-23 · <span class="tl-product tl-p36">**Runway**</span> · [[Changes/Runway/2026-09-23-runway-mcp-is-now-available-on-cursor-s-marketplace-making-it-easy-to-bring-runw|Runway MCP on Cursor]] · Launch
-- 2026-09-22 · <span class="tl-product tl-p23">**Lovable**</span> · [[Changes/Lovable/2026-09-22-connect-your-app-to-parallel|Connect your app to Parallel]] · Launch
 - 2026-09-21 · <span class="tl-product tl-p10">**Devin**</span> · [[Changes/Devin/2026-09-21-required-and-available-to-install-plugins|Required and Available-to-Install Plugins]] · Launch
 - 2026-09-21 · <span class="tl-product tl-p10">**Devin**</span> · [[Changes/Devin/2026-09-21-microsoft-365-mcp-servers-and-plugins|Microsoft 365 MCP Servers and Plugins]] · Launch
 - 2026-09-21 · <span class="tl-product tl-p10">**Devin**</span> · [[Changes/Devin/2026-09-21-google-workspace-mcps-through-plugins|Google Workspace MCPs Through Plugins]] · Launch
 - 2026-09-21 · <span class="tl-product tl-p10">**Devin**</span> · [[Changes/Devin/2026-09-21-personal-mcp-servers-are-private|Personal MCP Servers Are Private]] · Launch
 - 2026-09-21 · <span class="tl-product tl-p10">**Devin**</span> · [[Changes/Devin/2026-09-21-devin-can-manage-org-and-enterprise-plugins|Devin Can Manage Org and Enterprise Plugins]] · Launch
-- 2026-09-21 · <span class="tl-product tl-p12">**ElevenLabs**</span> · [[Changes/ElevenLabs/2026-09-21-sdk-releases|SDK releases]] · Launch
-- 2026-09-19 · <span class="tl-product tl-p29">**OpenClaw**</span> · [[Changes/OpenClaw/2026-09-19-you-can-now-ask-btw-side-questions-about-photos-attached-to-the-current-message|Ask /btw side questions about photos attached to the current message when using…]] · Change
 - 2026-09-18 · <span class="tl-product tl-p10">**Devin**</span> · [[Changes/Devin/2026-09-18-new-in-the-mcp-marketplace-activecampaign|New in the MCP Marketplace: ActiveCampaign]] · Launch
 - 2026-09-18 · <span class="tl-product tl-p10">**Devin**</span> · [[Changes/Devin/2026-09-18-plugin-management-in-customize|Plugin Management in Customize]] · Launch
 - 2026-09-18 · <span class="tl-product tl-p10">**Devin**</span> · [[Changes/Devin/2026-09-18-mcp-connection-status-and-reconnect|MCP Connection Status and Reconnect]] · Launch
@@ -308,7 +476,6 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 - 2026-09-16 · <span class="tl-product tl-p10">**Devin**</span> · [[Changes/Devin/2026-09-16-install-a-personal-plugin-from-a-directory|Install a Personal Plugin from a Directory]] · Launch
 - 2026-09-15 · <span class="tl-product tl-p4">**Claude**</span> · [[Changes/Claude/2026-09-15-launching-salesforce-in-claude-beta|Launching Salesforce in Claude (beta)]] · Launch
 - 2026-09-15 · <span class="tl-product tl-p23">**Lovable**</span> · [[Changes/Lovable/2026-09-15-connect-your-app-to-power-bi|Connect your app to Power BI]] · Launch
-- 2026-09-14 · <span class="tl-product tl-p12">**ElevenLabs**</span> · [[Changes/ElevenLabs/2026-09-14-sdk-releases|SDK releases]] · Launch
 - 2026-09-11 · <span class="tl-product tl-p3">**ChatGPT**</span> · [[Changes/ChatGPT/2026-09-11-we-re-planning-to-retire-custom-gpts-across-chatgpt-plans-and-provide-a-migratio|Planned custom GPT retirement and migration to plugins]] · Policy
 - 2026-09-11 · <span class="tl-product tl-p5">**Claude Code**</span> · [[Changes/Claude Code/2026-09-11-added-output-style-name-to-list-and-switch-output-styles-including-over-remote-c|Added /output-style name to list and switch output styles, including over Remote…]] · Change
 - 2026-09-11 · <span class="tl-product tl-p10">**Devin**</span> · [[Changes/Devin/2026-09-11-unified-plugin-marketplace|Unified Plugin Marketplace]] · Launch
@@ -316,19 +483,16 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 - 2026-09-11 · <span class="tl-product tl-p10">**Devin**</span> · [[Changes/Devin/2026-09-11-21-new-zero-config-oauth-mcp-servers|21 New Zero-Config OAuth MCP Servers]] · Launch
 - 2026-09-11 · <span class="tl-product tl-p10">**Devin**</span> · [[Changes/Devin/2026-09-11-datadog-mcp-on-the-stable-endpoint|Datadog MCP on the Stable Endpoint]] · Launch
 - 2026-09-11 · <span class="tl-product tl-p23">**Lovable**</span> · [[Changes/Lovable/2026-09-11-get-a-warning-when-another-lovable-project-already-uses-your-supabase-project|Get a warning when another Lovable project already uses your Supabase project]] · Launch
-- 2026-09-11 · <span class="tl-product tl-p23">**Lovable**</span> · [[Changes/Lovable/2026-09-11-connect-other-mcp-clients-to-the-lovable-mcp-server|Connect other MCP clients to the Lovable MCP server]] · Launch
 - 2026-09-11 · <span class="tl-product tl-p29">**OpenClaw**</span> · [[Changes/OpenClaw/2026-09-11-you-can-now-search-installed-and-available-plugins-together-browse-by-purpose-an|Search installed and available plugins together, browse by purpose, and keep…]] · Change
 - 2026-09-11 · <span class="tl-product tl-p35">**Replit**</span> · [[Changes/Replit/2026-09-11-use-managed-postgresql-in-databricks-apps|Use managed PostgreSQL in Databricks Apps]] · Launch
 - 2026-09-11 · <span class="tl-product tl-p35">**Replit**</span> · [[Changes/Replit/2026-09-11-use-replit-from-desktop-mcp-clients|Use Replit from desktop MCP clients]] · Launch
 - 2026-09-10 · <span class="tl-product tl-p23">**Lovable**</span> · [[Changes/Lovable/2026-09-10-chat-connectors-canva-and-wispr-flow|Chat connectors: Canva and Wispr Flow]] · Launch
-- 2026-09-10 · <span class="tl-product tl-p23">**Lovable**</span> · [[Changes/Lovable/2026-09-10-lovable-mcp-now-works-with-grok|Lovable MCP now works with Grok]] · Launch
 - 2026-09-10 · <span class="tl-product tl-p23">**Lovable**</span> · [[Changes/Lovable/2026-09-10-connect-your-app-to-cloudflare-api|Connect your app to Cloudflare API]] · Launch
 - 2026-09-09 · <span class="tl-product tl-p10">**Devin**</span> · [[Changes/Devin/2026-09-09-marketplace-updates|Marketplace Updates]] · Launch
 - 2026-09-09 · <span class="tl-product tl-p10">**Devin**</span> · [[Changes/Devin/2026-09-09-grayed-out-templates|Grayed-Out Templates]] · Launch
 - 2026-09-09 · <span class="tl-product tl-p10">**Devin**</span> · [[Changes/Devin/2026-09-09-re-scan-new-commits-and-bulk-remediate-via-mcp|Re-scan New Commits and Bulk Remediate via MCP]] · Launch
 - 2026-09-09 · <span class="tl-product tl-p10">**Devin**</span> · [[Changes/Devin/2026-09-09-webapp-answers-mirrored-to-slack|Webapp Answers Mirrored to Slack]] · Launch
 - 2026-09-09 · <span class="tl-product tl-p10">**Devin**</span> · [[Changes/Devin/2026-09-09-plugins|Plugins]] · Launch
-- 2026-09-07 · <span class="tl-product tl-p12">**ElevenLabs**</span> · [[Changes/ElevenLabs/2026-09-07-sdk-releases|SDK releases]] · Launch
 - 2026-09-07 · <span class="tl-product tl-p23">**Lovable**</span> · [[Changes/Lovable/2026-09-07-connect-your-app-to-gong|Connect your app to Gong]] · Launch
 - 2026-09-07 · <span class="tl-product tl-p23">**Lovable**</span> · [[Changes/Lovable/2026-09-07-connector-forms-are-split-into-collapsible-sections|Connector forms are split into collapsible sections]] · Launch
 - 2026-09-04 · <span class="tl-product tl-p10">**Devin**</span> · [[Changes/Devin/2026-09-04-google-workspace-mcp-setup-guidance|Google Workspace MCP Setup Guidance]] · Launch
@@ -336,15 +500,12 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 - 2026-09-03 · <span class="tl-product tl-p5">**Claude Code**</span> · [[Changes/Claude Code/2026-09-03-added-reload-plugins-to-headless-sessions-so-it-appears-in-the-claude-code-deskt|Added /reload-plugins to headless sessions, so it appears in the Claude Code…]] · Change
 - 2026-09-02 · <span class="tl-product tl-p10">**Devin**</span> · [[Changes/Devin/2026-09-02-clearer-reply-delivery|Clearer Reply Delivery]] · Launch
 - 2026-09-02 · <span class="tl-product tl-p37">**Suno**</span> · [[Changes/Suno/2026-09-02-copy-and-duplicate-plugins|Copy and duplicate plugins]] · Launch
-- 2026-09-01 · <span class="tl-product tl-p21">**Krea**</span> · [[Changes/Krea/2026-09-01-krea-plugin-for-chatgpt|Krea plugin for ChatGPT]] · Launch
 - 2026-09-01 · <span class="tl-product tl-p23">**Lovable**</span> · [[Changes/Lovable/2026-09-01-connect-a-tool-from-a-pasted-api-key|Connect a tool from a pasted API key]] · Launch
 
 **2026-08**
 
-- 2026-08-31 · <span class="tl-product tl-p12">**ElevenLabs**</span> · [[Changes/ElevenLabs/2026-08-31-sdk-releases|SDK releases]] · Launch
 - 2026-08-31 · <span class="tl-product tl-p12">**ElevenLabs**</span> · [[Changes/ElevenLabs/2026-08-31-javascript-sdk|JavaScript SDK]] · Launch
 - 2026-08-31 · <span class="tl-product tl-p23">**Lovable**</span> · [[Changes/Lovable/2026-08-31-create-a-connector-for-any-api|Create a connector for any API]] · Launch
-- 2026-08-28 · <span class="tl-product tl-p3">**ChatGPT**</span> · [[Changes/ChatGPT/2026-08-28-you-can-now-connect-multiple-accounts-for-gmail-google-calendar-and-google-conta-b4c5da|Connect multiple Google accounts to ChatGPT]] · Change
 - 2026-08-28 · <span class="tl-product tl-p10">**Devin**</span> · [[Changes/Devin/2026-08-28-new-mcp-marketplace-servers|New MCP Marketplace Servers]] · Launch
 - 2026-08-28 · <span class="tl-product tl-p10">**Devin**</span> · [[Changes/Devin/2026-08-28-clearer-mcp-install-approvals|Clearer MCP Install Approvals]] · Launch
 - 2026-08-28 · <span class="tl-product tl-p13">**Gamma**</span> · [[Changes/Gamma/2026-08-28-build-more-with-gamma-s-api-and-connectors|Build more with Gamma’s API and connectors]] · Launch
@@ -354,9 +515,9 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 - 2026-08-28 · <span class="tl-product tl-p35">**Replit**</span> · [[Changes/Replit/2026-08-28-integrations|Integrations]] · Launch
 - 2026-08-26 · <span class="tl-product tl-p10">**Devin**</span> · [[Changes/Devin/2026-08-26-smarter-mention-routing-in-slack-threads|Smarter @mention Routing in Slack Threads]] · Launch
 - 2026-08-26 · <span class="tl-product tl-p10">**Devin**</span> · [[Changes/Devin/2026-08-26-default-working-org-for-slack-channel-sessions|Default Working Org for Slack Channel Sessions]] · Launch
+- 2026-08-26 · <span class="tl-product tl-p23">**Lovable**</span> · [[Changes/Lovable/2026-08-26-add-your-app-to-slack-as-an-agent|Add your app to Slack as an agent]] · Launch
 - 2026-08-26 · <span class="tl-product tl-p23">**Lovable**</span> · [[Changes/Lovable/2026-08-26-connect-github-api-by-signing-in-with-your-github-account|Connect GitHub API by signing in with your GitHub account]] · Launch
 - 2026-08-26 · <span class="tl-product tl-p23">**Lovable**</span> · [[Changes/Lovable/2026-08-26-chat-with-lovable-in-slack|Chat with Lovable in Slack]] · Launch
-- 2026-08-24 · <span class="tl-product tl-p12">**ElevenLabs**</span> · [[Changes/ElevenLabs/2026-08-24-sdk-releases|SDK Releases]] · Launch
 - 2026-08-24 · <span class="tl-product tl-p12">**ElevenLabs**</span> · [[Changes/ElevenLabs/2026-08-24-javascript-sdk|JavaScript SDK]] · Launch
 - 2026-08-24 · <span class="tl-product tl-p23">**Lovable**</span> · [[Changes/Lovable/2026-08-24-add-an-mcp-registry-from-the-catalog-header|Add an MCP registry from the catalog header]] · Launch
 - 2026-08-24 · <span class="tl-product tl-p23">**Lovable**</span> · [[Changes/Lovable/2026-08-24-let-your-app-s-users-connect-their-own-github-account|Let your app's users connect their own GitHub account]] · Launch
@@ -368,17 +529,14 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 - 2026-08-20 · <span class="tl-product tl-p23">**Lovable**</span> · [[Changes/Lovable/2026-08-20-sort-connectors-and-add-an-mcp-server-from-the-catalog-header|Sort connectors and add an MCP server from the catalog header]] · Launch
 - 2026-08-19 · <span class="tl-product tl-p10">**Devin**</span> · [[Changes/Devin/2026-08-19-new-mcp-marketplace-entry|New MCP Marketplace Entry]] · Launch
 - 2026-08-19 · <span class="tl-product tl-p10">**Devin**</span> · [[Changes/Devin/2026-08-19-slack-mute-moves-the-session-to-the-webapp|Slack Mute Moves the Session to the Webapp]] · Launch
-- 2026-08-19 · <span class="tl-product tl-p23">**Lovable**</span> · [[Changes/Lovable/2026-08-19-per-user-access-for-amazon-redshift|Per-user access for Amazon Redshift]] · Launch
 - 2026-08-19 · <span class="tl-product tl-p23">**Lovable**</span> · [[Changes/Lovable/2026-08-19-lovable-can-use-your-connected-service-account-while-building|Lovable can use your connected service account while building]] · Launch
 - 2026-08-17 · <span class="tl-product tl-p8">**Cursor**</span> · [[Changes/Cursor/2026-08-17-app-extensions-for-cursor-repos|App extensions for Cursor repos]] · Launch
 - 2026-08-17 · <span class="tl-product tl-p8">**Cursor**</span> · [[Changes/Cursor/2026-08-17-settings|Settings]] · Launch
-- 2026-08-17 · <span class="tl-product tl-p12">**ElevenLabs**</span> · [[Changes/ElevenLabs/2026-08-17-sdk-releases|SDK Releases]] · Launch
 - 2026-08-16 · <span class="tl-product tl-p23">**Lovable**</span> · [[Changes/Lovable/2026-08-16-lovable-mcp-updates|Lovable MCP updates]] · Launch
 - 2026-08-14 · <span class="tl-product tl-p10">**Devin**</span> · [[Changes/Devin/2026-08-14-slack-thread-follow-ups|Slack Thread Follow-Ups]] · Launch
 - 2026-08-14 · <span class="tl-product tl-p35">**Replit**</span> · [[Changes/Replit/2026-08-14-connect-more-mcp-servers|Connect more MCP servers]] · Launch
 - 2026-08-14 · <span class="tl-product tl-p35">**Replit**</span> · [[Changes/Replit/2026-08-14-use-replit-through-mcp|Use Replit through MCP]] · Launch
 - 2026-08-14 · <span class="tl-product tl-p35">**Replit**</span> · [[Changes/Replit/2026-08-14-integrations|Integrations]] · Launch
-- 2026-08-13 · <span class="tl-product tl-p23">**Lovable**</span> · [[Changes/Lovable/2026-08-13-build-dashboards-from-your-snowflake-semantic-views|Build dashboards from your Snowflake semantic views]] · Launch
 - 2026-08-13 · <span class="tl-product tl-p36">**Runway**</span> · [[Changes/Runway/2026-08-13-ideogram-s-latest-image-model-is-now-available-in-runway-mcp-as-ideogram-4-for-t|Ideogram 4.0]] · Launch
 - 2026-08-12 · <span class="tl-product tl-p10">**Devin**</span> · [[Changes/Devin/2026-08-12-slack-improvements|Slack Improvements]] · Launch
 - 2026-08-12 · <span class="tl-product tl-p10">**Devin**</span> · [[Changes/Devin/2026-08-12-perplexity-mcp-in-the-marketplace|Perplexity MCP in the Marketplace]] · Launch
@@ -386,16 +544,11 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 - 2026-08-12 · <span class="tl-product tl-p10">**Devin**</span> · [[Changes/Devin/2026-08-12-slack-connection-management|Slack Connection Management]] · Launch
 - 2026-08-12 · <span class="tl-product tl-p23">**Lovable**</span> · [[Changes/Lovable/2026-08-12-unpublish-several-projects-at-once|Unpublish several projects at once]] · Launch
 - 2026-08-11 · <span class="tl-product tl-p25">**Microsoft 365 Copilot**</span> · [[Changes/Microsoft 365 Copilot/2026-08-11-servicenow-connectors-support-role-based-permissions-web-microsoft-365-copilot-e|ServiceNow connectors support role-based permissions…]] · Launch
-- 2026-08-10 · <span class="tl-product tl-p12">**ElevenLabs**</span> · [[Changes/ElevenLabs/2026-08-10-sdk-releases|SDK Releases]] · Launch
-- 2026-08-10 · <span class="tl-product tl-p12">**ElevenLabs**</span> · [[Changes/ElevenLabs/2026-08-10-mcp-server|MCP Server]] · Launch
-- 2026-08-10 · <span class="tl-product tl-p23">**Lovable**</span> · [[Changes/Lovable/2026-08-10-agent-integrations-for-workspace-published-apps|Agent integrations for workspace-published apps]] · Launch
 - 2026-08-10 · <span class="tl-product tl-p23">**Lovable**</span> · [[Changes/Lovable/2026-08-10-connect-mcp-servers-from-a-registry|Connect MCP servers from a registry]] · Launch
 - 2026-08-07 · <span class="tl-product tl-p10">**Devin**</span> · [[Changes/Devin/2026-08-07-request-channel-access-from-slack|Request Channel Access from Slack]] · Launch
 - 2026-08-07 · <span class="tl-product tl-p10">**Devin**</span> · [[Changes/Devin/2026-08-07-mcp-connection-improvements|MCP Connection Improvements]] · Launch
 - 2026-08-06 · <span class="tl-product tl-p4">**Claude**</span> · [[Changes/Claude/2026-08-06-skill-and-plugin-security-scanning-beta|Skill and plugin security scanning (beta)]] · Launch
 - 2026-08-05 · <span class="tl-product tl-p9">**Descript**</span> · [[Changes/Descript/2026-08-05-api-integrations|API & integrations]] · Launch
-- 2026-08-03 · <span class="tl-product tl-p12">**ElevenLabs**</span> · [[Changes/ElevenLabs/2026-08-03-mcp-server|MCP Server]] · Launch
-- 2026-08-03 · <span class="tl-product tl-p12">**ElevenLabs**</span> · [[Changes/ElevenLabs/2026-08-03-sdk-releases|SDK Releases]] · Launch
 - 2026-08-01 · <span class="tl-product tl-p30">**OpenCode**</span> · [[Changes/OpenCode/2026-08-01-stopped-mcp-sse-connections-from-getting-stuck-in-reconnect-loops-after-server-e|Stopped MCP SSE connections from getting stuck in reconnect loops after server error…]] · Launch
 
 **2026-07**
@@ -407,13 +560,11 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 - 2026-07-31 · <span class="tl-product tl-p35">**Replit**</span> · [[Changes/Replit/2026-07-31-connect-more-mcp-servers|Connect more MCP servers]] · Launch
 - 2026-07-29 · <span class="tl-product tl-p23">**Lovable**</span> · [[Changes/Lovable/2026-07-29-app-chat-connectors-amazon-redshift-and-microsoft-fabric|App + chat connectors: Amazon Redshift and Microsoft Fabric]] · Launch
 - 2026-07-29 · <span class="tl-product tl-p25">**Microsoft 365 Copilot**</span> · [[Changes/Microsoft 365 Copilot/2026-07-29-admins-can-now-edit-user-mappings-and-query-filters-for-servicenow-connector-web|Admins can now edit user mappings and query filters for ServiceNow Connector…]] · Launch
+- 2026-07-29 · <span class="tl-product tl-p40">**Windsurf**</span> · [[Changes/Windsurf/2026-07-29-devin-desktop|Devin Desktop]] · Launch
 - 2026-07-28 · <span class="tl-product tl-p17">**Google Antigravity**</span> · [[Changes/Google Antigravity/2026-07-28-preview-tabs-mcp-timeouts-file-attachments-and-performance-fixes|Preview tabs, MCP timeouts, file attachments, and performance fixes]] · Launch
 - 2026-07-28 · <span class="tl-product tl-p23">**Lovable**</span> · [[Changes/Lovable/2026-07-28-upgrade-an-older-project-to-tanstack-start|Upgrade an older project to TanStack Start]] · Launch
 - 2026-07-28 · <span class="tl-product tl-p23">**Lovable**</span> · [[Changes/Lovable/2026-07-28-app-chat-connectors-google-analytics-and-xero|App + chat connectors: Google Analytics and Xero]] · Launch
-- 2026-07-28 · <span class="tl-product tl-p23">**Lovable**</span> · [[Changes/Lovable/2026-07-28-connect-pipedrive-in-one-click|Connect Pipedrive in one click]] · Launch
-- 2026-07-27 · <span class="tl-product tl-p12">**ElevenLabs**</span> · [[Changes/ElevenLabs/2026-07-27-sdk-releases|SDK Releases]] · Launch
 - 2026-07-27 · <span class="tl-product tl-p23">**Lovable**</span> · [[Changes/Lovable/2026-07-27-connect-your-app-to-posthog|Connect your app to PostHog]] · Launch
-- 2026-07-27 · <span class="tl-product tl-p23">**Lovable**</span> · [[Changes/Lovable/2026-07-27-pick-your-shopify-store-from-a-list|Pick your Shopify store from a list]] · Launch
 - 2026-07-24 · <span class="tl-product tl-p10">**Devin**</span> · [[Changes/Devin/2026-07-24-approve-network-access-requests-from-slack|Approve Network Access Requests from Slack]] · Launch
 - 2026-07-24 · <span class="tl-product tl-p10">**Devin**</span> · [[Changes/Devin/2026-07-24-start-windows-sessions-from-slack|Start Windows Sessions from Slack]] · Launch
 - 2026-07-24 · <span class="tl-product tl-p35">**Replit**</span> · [[Changes/Replit/2026-07-24-integrations|Integrations]] · Launch
@@ -421,21 +572,17 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 - 2026-07-23 · <span class="tl-product tl-p23">**Lovable**</span> · [[Changes/Lovable/2026-07-23-let-your-app-s-users-connect-their-own-notion|Let your app's users connect their own Notion]] · Launch
 - 2026-07-23 · <span class="tl-product tl-p23">**Lovable**</span> · [[Changes/Lovable/2026-07-23-recommended-connectors-in-search|Recommended connectors in search]] · Launch
 - 2026-07-22 · <span class="tl-product tl-p10">**Devin**</span> · [[Changes/Devin/2026-07-22-safer-mcp-access-changes|Safer MCP Access Changes]] · Launch
-- 2026-07-22 · <span class="tl-product tl-p23">**Lovable**</span> · [[Changes/Lovable/2026-07-22-bulk-edit-your-shopify-catalog-in-one-approval|Bulk-edit your Shopify catalog in one approval]] · Launch
 - 2026-07-22 · <span class="tl-product tl-p23">**Lovable**</span> · [[Changes/Lovable/2026-07-22-lovable-mcp-is-now-a-codex-plugin|Lovable MCP is now a Codex plugin]] · Launch
 - 2026-07-21 · <span class="tl-product tl-p23">**Lovable**</span> · [[Changes/Lovable/2026-07-21-app-connectors-apify-and-tally|App connectors: Apify and Tally]] · Launch
-- 2026-07-20 · <span class="tl-product tl-p12">**ElevenLabs**</span> · [[Changes/ElevenLabs/2026-07-20-sdk-releases|SDK Releases]] · Launch
 - 2026-07-17 · <span class="tl-product tl-p8">**Cursor**</span> · [[Changes/Cursor/2026-07-17-multi-repo-environment-support-4b706e|Multi-repo environment support]] · Launch
 - 2026-07-17 · <span class="tl-product tl-p10">**Devin**</span> · [[Changes/Devin/2026-07-17-instant-slack-unsync-command|Instant Slack Unsync Command]] · Launch
 - 2026-07-17 · <span class="tl-product tl-p10">**Devin**</span> · [[Changes/Devin/2026-07-17-centralized-skill-management-via-plugins|Centralized Skill Management via Plugins]] · Launch
 - 2026-07-17 · <span class="tl-product tl-p10">**Devin**</span> · [[Changes/Devin/2026-07-17-custom-slack-emoji-rendering|Custom Slack Emoji Rendering]] · Launch
 - 2026-07-17 · <span class="tl-product tl-p10">**Devin**</span> · [[Changes/Devin/2026-07-17-enterprise-grade-plugin-governance|Enterprise-Grade Plugin Governance]] · Launch
 - 2026-07-17 · <span class="tl-product tl-p35">**Replit**</span> · [[Changes/Replit/2026-07-17-integrations|Integrations]] · Launch
-- 2026-07-16 · <span class="tl-product tl-p23">**Lovable**</span> · [[Changes/Lovable/2026-07-16-reuse-your-workspace-identity-in-the-apps-you-build|Reuse your workspace identity in the apps you build]] · Launch
 - 2026-07-16 · <span class="tl-product tl-p23">**Lovable**</span> · [[Changes/Lovable/2026-07-16-connect-your-app-to-apollo-io|Connect your app to Apollo.io]] · Launch
 - 2026-07-15 · <span class="tl-product tl-p25">**Microsoft 365 Copilot**</span> · [[Changes/Microsoft 365 Copilot/2026-07-15-manage-federated-copilot-connectors-in-microsoft-365-admin-center-connectors-tab|Manage Federated Copilot Connectors in Microsoft 365 admin center connectors tab…]] · Launch
 - 2026-07-15 · <span class="tl-product tl-p25">**Microsoft 365 Copilot**</span> · [[Changes/Microsoft 365 Copilot/2026-07-15-access-agents-with-model-context-protocol-in-office-apps-web-microsoft-365-copil|Access agents with Model Context Protocol in Office apps…]] · Launch
-- 2026-07-13 · <span class="tl-product tl-p12">**ElevenLabs**</span> · [[Changes/ElevenLabs/2026-07-13-sdk-releases|SDK Releases]] · Launch
 - 2026-07-13 · <span class="tl-product tl-p23">**Lovable**</span> · [[Changes/Lovable/2026-07-13-connect-klipy-in-one-click-no-api-key|Connect KLIPY in one click, no API key]] · Launch
 - 2026-07-13 · <span class="tl-product tl-p23">**Lovable**</span> · [[Changes/Lovable/2026-07-13-mapbox-connector|Mapbox connector]] · Launch
 - 2026-07-13 · <span class="tl-product tl-p23">**Lovable**</span> · [[Changes/Lovable/2026-07-13-let-your-app-s-users-connect-their-own-accounts|Let your app's users connect their own accounts]] · Launch
@@ -450,8 +597,8 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 - 2026-07-08 · <span class="tl-product tl-p23">**Lovable**</span> · [[Changes/Lovable/2026-07-08-reference-a-connector-in-chat|Reference a connector in chat]] · Launch
 - 2026-07-07 · <span class="tl-product tl-p4">**Claude**</span> · [[Changes/Claude/2026-07-07-write-tools-for-the-microsoft-365-connector|Write tools for the Microsoft 365 connector]] · Launch
 - 2026-07-07 · <span class="tl-product tl-p23">**Lovable**</span> · [[Changes/Lovable/2026-07-07-app-connector-github-api|App connector: GitHub API]] · Launch
-- 2026-07-06 · <span class="tl-product tl-p12">**ElevenLabs**</span> · [[Changes/ElevenLabs/2026-07-06-sdk-releases|SDK Releases]] · Launch
 - 2026-07-06 · <span class="tl-product tl-p12">**ElevenLabs**</span> · [[Changes/ElevenLabs/2026-07-06-elevenagents|ElevenAgents]] · Launch
+- 2026-07-06 · <span class="tl-product tl-p23">**Lovable**</span> · [[Changes/Lovable/2026-07-06-lovable-desktop-app-is-now-on-windows|Lovable Desktop app is now on Windows]] · Expansion
 - 2026-07-06 · <span class="tl-product tl-p30">**OpenCode**</span> · [[Changes/OpenCode/2026-07-06-added-a-code-mode-mcp-adapter-for-running-confined-orchestration-scripts-against|Added a code mode MCP adapter for running confined orchestration scripts against…]] · Launch
 - 2026-07-03 · <span class="tl-product tl-p10">**Devin**</span> · [[Changes/Devin/2026-07-03-mcp-run-as-creator-warning|MCP Run-As-Creator Warning]] · Launch
 - 2026-07-03 · <span class="tl-product tl-p35">**Replit**</span> · [[Changes/Replit/2026-07-03-integrations|Integrations]] · Launch
@@ -467,10 +614,11 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 - 2026-07-01 · <span class="tl-product tl-p21">**Krea**</span> · [[Changes/Krea/2026-07-01-media-url-inputs-are-consistent-across-the-api|Media URL inputs are consistent across the API]] · Launch
 - 2026-07-01 · <span class="tl-product tl-p21">**Krea**</span> · [[Changes/Krea/2026-07-01-choose-a-workspace-when-connecting-to-mcp|Choose a workspace when connecting to MCP]] · Launch
 - 2026-07-01 · <span class="tl-product tl-p26">**Notion**</span> · [[Changes/Notion/2026-07-01-five-new-mcp-connections-for-custom-agents|Five new MCP connections for Custom Agents]] · Launch
+- 2026-07-01 · <span class="tl-product tl-p26">**Notion**</span> · [[Changes/Notion/2026-07-01-and-a-few-more|And a few more …]] · Launch
 
 **2026-06**
 
-- 2026-06-29 · <span class="tl-product tl-p12">**ElevenLabs**</span> · [[Changes/ElevenLabs/2026-06-29-sdk-releases|SDK Releases]] · Launch
+- 2026-06-30 · <span class="tl-product tl-p8">**Cursor**</span> · [[Changes/Cursor/2026-06-30-team-mcps-in-team-marketplaces-27f9ef|Team MCPs in team marketplaces]] · Launch
 - 2026-06-29 · <span class="tl-product tl-p23">**Lovable**</span> · [[Changes/Lovable/2026-06-29-app-connector-x|App connector: X]] · Launch
 - 2026-06-26 · <span class="tl-product tl-p10">**Devin**</span> · [[Changes/Devin/2026-06-26-mcp-installation-out-of-date-banner|MCP "Installation Out of Date" Banner]] · Launch
 - 2026-06-26 · <span class="tl-product tl-p23">**Lovable**</span> · [[Changes/Lovable/2026-06-26-app-connectors-klipy-and-logo-dev|App connectors: KLIPY and Logo.dev]] · Launch
@@ -481,11 +629,10 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 - 2026-06-24 · <span class="tl-product tl-p23">**Lovable**</span> · [[Changes/Lovable/2026-06-24-app-connector-calendly|App connector: Calendly]] · Launch
 - 2026-06-24 · <span class="tl-product tl-p30">**OpenCode**</span> · [[Changes/OpenCode/2026-06-24-added-mcp-server-instructions-to-session-context|Added MCP server instructions to session context]] · Launch
 - 2026-06-23 · <span class="tl-product tl-p4">**Claude**</span> · [[Changes/Claude/2026-06-23-delegate-work-to-claude-in-slack-with-claude-tag|Delegate work to Claude in Slack with Claude Tag]] · Launch
-- 2026-06-23 · <span class="tl-product tl-p23">**Lovable**</span> · [[Changes/Lovable/2026-06-23-set-up-okta-sso-and-scim-from-the-okta-app-catalog|Set up Okta SSO and SCIM from the Okta app catalog]] · Launch
+- 2026-06-22 · <span class="tl-product tl-p8">**Cursor**</span> · [[Changes/Cursor/2026-06-22-new-team-marketplaces|New Team Marketplaces]] · Launch
 - 2026-06-22 · <span class="tl-product tl-p8">**Cursor**</span> · [[Changes/Cursor/2026-06-22-marketplace-leaderboard-654084|Marketplace leaderboard]] · Launch
 - 2026-06-22 · <span class="tl-product tl-p8">**Cursor**</span> · [[Changes/Cursor/2026-06-22-plugin-canvases|Plugin canvases]] · Launch
 - 2026-06-22 · <span class="tl-product tl-p12">**ElevenLabs**</span> · [[Changes/ElevenLabs/2026-06-22-python-sdk|Python SDK]] · Launch
-- 2026-06-22 · <span class="tl-product tl-p12">**ElevenLabs**</span> · [[Changes/ElevenLabs/2026-06-22-sdk-releases|SDK Releases]] · Launch
 - 2026-06-22 · <span class="tl-product tl-p12">**ElevenLabs**</span> · [[Changes/ElevenLabs/2026-06-22-mcp-server|MCP Server]] · Launch
 - 2026-06-22 · <span class="tl-product tl-p12">**ElevenLabs**</span> · [[Changes/ElevenLabs/2026-06-22-javascript-sdk|JavaScript SDK]] · Launch
 - 2026-06-22 · <span class="tl-product tl-p23">**Lovable**</span> · [[Changes/Lovable/2026-06-22-lovable-mcp-updates|Lovable MCP updates]] · Launch
@@ -505,7 +652,6 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 - 2026-06-16 · <span class="tl-product tl-p23">**Lovable**</span> · [[Changes/Lovable/2026-06-16-app-connectors-chargebee-gatewayapi-lexware-pipedrive-prestashop-sevdesk-wave-wi|App connectors: Chargebee, GatewayAPI, Lexware, Pipedrive, PrestaShop, Sevdesk…]] · Launch
 - 2026-06-16 · <span class="tl-product tl-p23">**Lovable**</span> · [[Changes/Lovable/2026-06-16-reference-web-pages-in-a-build-with-url-link|Reference web pages in a "Build with URL" link]] · Launch
 - 2026-06-16 · <span class="tl-product tl-p40">**Windsurf**</span> · [[Changes/Windsurf/2026-06-16-devin-local|Devin Local]] · Launch
-- 2026-06-15 · <span class="tl-product tl-p12">**ElevenLabs**</span> · [[Changes/ElevenLabs/2026-06-15-sdk-releases|SDK Releases]] · Launch
 - 2026-06-15 · <span class="tl-product tl-p12">**ElevenLabs**</span> · [[Changes/ElevenLabs/2026-06-15-packages|Packages]] · Launch
 - 2026-06-15 · <span class="tl-product tl-p23">**Lovable**</span> · [[Changes/Lovable/2026-06-15-app-connectors-aws-athena-and-replicate|App connectors: AWS Athena and Replicate]] · Launch
 - 2026-06-14 · <span class="tl-product tl-p30">**OpenCode**</span> · [[Changes/OpenCode/2026-06-14-mcp-servers-can-now-receive-the-current-workspace-as-a-client-root|MCP servers can now receive the current workspace as a client root]] · Launch
@@ -515,13 +661,12 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 - 2026-06-12 · <span class="tl-product tl-p30">**OpenCode**</span> · [[Changes/OpenCode/2026-06-12-added-cwd-support-for-local-mcp-servers-so-they-can-start-from-a-workspace-relat|Added cwd support for local MCP servers so they can start from a workspace-relative…]] · Launch
 - 2026-06-11 · <span class="tl-product tl-p9">**Descript**</span> · [[Changes/Descript/2026-06-11-how-to-find-it-c8519c|How to find it]] · Launch
 - 2026-06-11 · <span class="tl-product tl-p9">**Descript**</span> · [[Changes/Descript/2026-06-11-descript-in-claude-and-chatgpt|Descript in Claude and ChatGPT]] · Launch
+- 2026-06-10 · <span class="tl-product tl-p10">**Devin**</span> · [[Changes/Devin/2026-06-10-sent-from-slack-teams-linear-indicator|"Sent from Slack/Teams/Linear" Indicator]] · Launch
 - 2026-06-10 · <span class="tl-product tl-p10">**Devin**</span> · [[Changes/Devin/2026-06-10-echo-message-to-slack-toggle|Echo Message to Slack Toggle]] · Launch
 - 2026-06-10 · <span class="tl-product tl-p10">**Devin**</span> · [[Changes/Devin/2026-06-10-official-figma-mcp-integration|Official Figma MCP Integration]] · Launch
-- 2026-06-08 · <span class="tl-product tl-p12">**ElevenLabs**</span> · [[Changes/ElevenLabs/2026-06-08-sdk-releases|SDK Releases]] · Launch
 - 2026-06-05 · <span class="tl-product tl-p10">**Devin**</span> · [[Changes/Devin/2026-06-05-active-todo-in-slack-plan-header|Active Todo in Slack Plan Header]] · Launch
 - 2026-06-05 · <span class="tl-product tl-p10">**Devin**</span> · [[Changes/Devin/2026-06-05-jira-webhook-failure-recovery|Jira Webhook Failure Recovery]] · Launch
 - 2026-06-05 · <span class="tl-product tl-p16">**GitHub Copilot CLI**</span> · [[Changes/GitHub Copilot CLI/2026-06-05-mcp-tools-added-or-removed-by-a-server-mid-turn-are-now-available-immediately-in|MCP tools added or removed by a server mid-turn are now available immediately…]] · Launch
-- 2026-06-05 · <span class="tl-product tl-p35">**Replit**</span> · [[Changes/Replit/2026-06-05-build-data-apps-on-microsoft-fabric|Build data apps on Microsoft Fabric]] · Launch
 - 2026-06-05 · <span class="tl-product tl-p35">**Replit**</span> · [[Changes/Replit/2026-06-05-integrations|Integrations]] · Launch
 - 2026-06-04 · <span class="tl-product tl-p5">**Claude Code**</span> · [[Changes/Claude Code/2026-06-04-added-plugin-list-command-to-list-installed-plugins-with-enabled-disabled-filter|Added /plugin list command to list installed plugins…]] · Change
 - 2026-06-03 · <span class="tl-product tl-p10">**Devin**</span> · [[Changes/Devin/2026-06-03-child-sessions-tree-connector|Child Sessions: Tree Connector]] · Launch
@@ -530,7 +675,6 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 - 2026-06-03 · <span class="tl-product tl-p23">**Lovable**</span> · [[Changes/Lovable/2026-06-03-lovable-mcp-server-now-available-on-all-plans|Lovable MCP server now available on all plans]] · Launch
 - 2026-06-02 · <span class="tl-product tl-p19">**HeyGen**</span> · [[Changes/HeyGen/2026-06-02-custom-gpt-integration-removed|Custom GPT integration REMOVED]] · Launch
 - 2026-06-02 · <span class="tl-product tl-p25">**Microsoft 365 Copilot**</span> · [[Changes/Microsoft 365 Copilot/2026-06-02-federated-copilot-connectors-are-now-generally-available-web-microsoft-365-copil|Federated Copilot Connectors are now generally available…]] · Launch
-- 2026-06-01 · <span class="tl-product tl-p12">**ElevenLabs**</span> · [[Changes/ElevenLabs/2026-06-01-sdk-releases|SDK Releases]] · Launch
 - 2026-06-01 · <span class="tl-product tl-p12">**ElevenLabs**</span> · [[Changes/ElevenLabs/2026-06-01-elevenagents|ElevenAgents]] · Launch
 - 2026-06-01 · <span class="tl-product tl-p23">**Lovable**</span> · [[Changes/Lovable/2026-06-01-app-connector-salesforce|App connector: Salesforce]] · Launch
 
@@ -539,14 +683,12 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 - 2026-05-30 · <span class="tl-product tl-p30">**OpenCode**</span> · [[Changes/OpenCode/2026-05-30-sessions-can-now-store-custom-metadata-through-the-api-and-sdk|Sessions can now store custom metadata through the API and SDK]] · Launch
 - 2026-05-29 · <span class="tl-product tl-p10">**Devin**</span> · [[Changes/Devin/2026-05-29-raindrop-ai-mcp-in-marketplace|Raindrop.ai MCP in Marketplace]] · Launch
 - 2026-05-29 · <span class="tl-product tl-p10">**Devin**</span> · [[Changes/Devin/2026-05-29-new-command-palette|New Command Palette]] · Launch
-- 2026-05-29 · <span class="tl-product tl-p13">**Gamma**</span> · [[Changes/Gamma/2026-05-29-claude-and-chatgpt-connectors-just-got-smarter|Claude and ChatGPT connectors just got smarter]] · Launch
 - 2026-05-29 · <span class="tl-product tl-p35">**Replit**</span> · [[Changes/Replit/2026-05-29-integrations|Integrations]] · Launch
 - 2026-05-28 · <span class="tl-product tl-p4">**Claude**</span> · [[Changes/Claude/2026-05-28-enterprise-plans-can-manage-connector-access-with-custom-roles|Enterprise plans can manage connector access with custom roles]] · Launch
 - 2026-05-28 · <span class="tl-product tl-p23">**Lovable**</span> · [[Changes/Lovable/2026-05-28-app-connectors-algolia-linkedin-and-microsoft-sharepoint|App connectors: Algolia, LinkedIn, and Microsoft SharePoint]] · Launch
 - 2026-05-28 · <span class="tl-product tl-p30">**OpenCode**</span> · [[Changes/OpenCode/2026-05-28-acp-integrations-can-now-send-prompts-slash-commands-and-usage-updates-through-a|ACP integrations can now send prompts, slash commands, and usage updates through acp-next]] · Launch
 - 2026-05-25 · <span class="tl-product tl-p12">**ElevenLabs**</span> · [[Changes/ElevenLabs/2026-05-25-python-sdk|Python SDK]] · Launch
 - 2026-05-25 · <span class="tl-product tl-p12">**ElevenLabs**</span> · [[Changes/ElevenLabs/2026-05-25-javascript-sdk|JavaScript SDK]] · Launch
-- 2026-05-25 · <span class="tl-product tl-p12">**ElevenLabs**</span> · [[Changes/ElevenLabs/2026-05-25-sdk-releases|SDK Releases]] · Launch
 - 2026-05-25 · <span class="tl-product tl-p23">**Lovable**</span> · [[Changes/Lovable/2026-05-25-custom-mcp-servers-available-on-all-plans|Custom MCP servers available on all plans]] · Launch
 - 2026-05-22 · <span class="tl-product tl-p10">**Devin**</span> · [[Changes/Devin/2026-05-22-posthog-mcp|PostHog MCP]] · Launch
 - 2026-05-22 · <span class="tl-product tl-p10">**Devin**</span> · [[Changes/Devin/2026-05-22-slack-channel-override|Slack Channel Override]] · Launch
@@ -556,13 +698,10 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 - 2026-05-21 · <span class="tl-product tl-p23">**Lovable**</span> · [[Changes/Lovable/2026-05-21-app-connectors-google-maps-platform-semrush-and-tiktok|App connectors: Google Maps Platform, Semrush, and TikTok]] · Launch
 - 2026-05-19 · <span class="tl-product tl-p8">**Cursor**</span> · [[Changes/Cursor/2026-05-19-cursor-is-now-available-in-jira|Cursor is now available in Jira]] · Launch
 - 2026-05-19 · <span class="tl-product tl-p14">**Gemini**</span> · [[Changes/Gemini/2026-05-19-daily-brief-is-your-personalized-overview-of-what-matters-today|Daily Brief is your personalized overview of what matters today]] · Launch
-- 2026-05-19 · <span class="tl-product tl-p14">**Gemini**</span> · [[Changes/Gemini/2026-05-19-gemini-can-connect-to-more-apps-starting-with-opentable-canva-and-instacart|Gemini can connect to more apps, starting with OpenTable, Canva, and Instacart]] · Launch
 - 2026-05-19 · <span class="tl-product tl-p25">**Microsoft 365 Copilot**</span> · [[Changes/Microsoft 365 Copilot/2026-05-19-graph-api-enhancements-for-custom-connector-relevance-and-ux-web-microsoft-365-c|Graph API enhancements for custom connector relevance and UX…]] · Launch
-- 2026-05-18 · <span class="tl-product tl-p12">**ElevenLabs**</span> · [[Changes/ElevenLabs/2026-05-18-sdk-releases|SDK Releases]] · Launch
 - 2026-05-18 · <span class="tl-product tl-p23">**Lovable**</span> · [[Changes/Lovable/2026-05-18-lovable-mcp-server-research-preview|Lovable MCP server (research preview)]] · Expansion
 - 2026-05-18 · <span class="tl-product tl-p23">**Lovable**</span> · [[Changes/Lovable/2026-05-18-chat-connectors-heygen|Chat connectors: HeyGen]] · Launch
 - 2026-05-18 · <span class="tl-product tl-p23">**Lovable**</span> · [[Changes/Lovable/2026-05-18-app-connectors-airtable-attention-brevo-google-search-console-granola-mailgun-no|App connectors: Airtable, Attention, Brevo, Google Search Console, Granola, Mailgun…]] · Launch
-- 2026-05-18 · <span class="tl-product tl-p23">**Lovable**</span> · [[Changes/Lovable/2026-05-18-tanstack-start-is-now-the-default-for-new-apps|TanStack Start is now the default for new apps]] · Launch
 - 2026-05-18 · <span class="tl-product tl-p23">**Lovable**</span> · [[Changes/Lovable/2026-05-18-chat-with-lovable-in-telegram|Chat with Lovable in Telegram]] · Launch
 - 2026-05-17 · <span class="tl-product tl-p10">**Devin**</span> · [[Changes/Devin/2026-05-17-slack-improvements|Slack Improvements]] · Launch
 - 2026-05-17 · <span class="tl-product tl-p10">**Devin**</span> · [[Changes/Devin/2026-05-17-mcp-oauth-client-credentials|MCP OAuth Client Credentials]] · Launch
@@ -571,7 +710,6 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 - 2026-05-15 · <span class="tl-product tl-p35">**Replit**</span> · [[Changes/Replit/2026-05-15-nine-new-connectors-ready-to-use-out-of-the-box|Nine new connectors ready to use out of the box]] · Launch
 - 2026-05-15 · <span class="tl-product tl-p35">**Replit**</span> · [[Changes/Replit/2026-05-15-four-new-mcp-servers-in-the-directory|Four new MCP servers in the directory]] · Launch
 - 2026-05-13 · <span class="tl-product tl-p10">**Devin**</span> · [[Changes/Devin/2026-05-13-mcp-multiline-environment-variables|MCP Multiline Environment Variables]] · Launch
-- 2026-05-13 · <span class="tl-product tl-p12">**ElevenLabs**</span> · [[Changes/ElevenLabs/2026-05-13-sdk-releases|SDK Releases]] · Launch
 - 2026-05-11 · <span class="tl-product tl-p5">**Claude Code**</span> · [[Changes/Claude Code/2026-05-11-added-goal-command-set-a-completion-condition-and-claude-keeps-working-across-tu|Added /goal command]] · Change
 - 2026-05-10 · <span class="tl-product tl-p30">**OpenCode**</span> · [[Changes/OpenCode/2026-05-10-tui-plugins-using-the-deprecated-api-command-api-keep-working-while-you-migrate|TUI plugins using the deprecated api.command API keep working while you migrate…]] · Policy
 - 2026-05-08 · <span class="tl-product tl-p10">**Devin**</span> · [[Changes/Devin/2026-05-08-mcp-secret-scoping|MCP Secret Scoping]] · Launch
@@ -579,25 +717,22 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 - 2026-05-08 · <span class="tl-product tl-p33">**Raycast**</span> · [[Changes/Raycast/2026-05-08-ai-extensions-built-in-and-third-party-extensions-are-now-available-in-quick-ai|AI Extensions : Built-in and third-party extensions are now available in Quick AI…]] · Launch
 - 2026-05-08 · <span class="tl-product tl-p35">**Replit**</span> · [[Changes/Replit/2026-05-08-speaker-notes-and-presenter-view-in-slide-decks|Speaker notes and Presenter view in Slide Decks]] · Launch
 - 2026-05-06 · <span class="tl-product tl-p10">**Devin**</span> · [[Changes/Devin/2026-05-06-slack-tool-use-in-worklog|Slack Tool Use in Worklog]] · Launch
-- 2026-05-04 · <span class="tl-product tl-p12">**ElevenLabs**</span> · [[Changes/ElevenLabs/2026-05-04-sdk-releases|SDK Releases]] · Launch
 - 2026-05-04 · <span class="tl-product tl-p12">**ElevenLabs**</span> · [[Changes/ElevenLabs/2026-05-04-python-sdk|Python SDK]] · Launch
 - 2026-05-04 · <span class="tl-product tl-p12">**ElevenLabs**</span> · [[Changes/ElevenLabs/2026-05-04-javascript-sdk|JavaScript SDK]] · Launch
 - 2026-05-01 · <span class="tl-product tl-p10">**Devin**</span> · [[Changes/Devin/2026-05-01-session-origin-in-api|Session Origin in API]] · Launch
 - 2026-05-01 · <span class="tl-product tl-p10">**Devin**</span> · [[Changes/Devin/2026-05-01-jira-project-mapping-redesign|Jira Project Mapping Redesign]] · Launch
-- 2026-05-01 · <span class="tl-product tl-p35">**Replit**</span> · [[Changes/Replit/2026-05-01-replit-app-monitoring-keeps-an-eye-on-your-published-apps|Replit App Monitoring keeps an eye on your published apps]] · Launch
 
 **2026-04**
 
 - 2026-04-29 · <span class="tl-product tl-p8">**Cursor**</span> · [[Changes/Cursor/2026-04-29-we-re-introducing-the-cursor-sdk-so-you-can-build-agents-with-the-same-runtime-h|Cursor introduces the Cursor SDK so you can build agents with the same runtime…]] · Launch
 - 2026-04-29 · <span class="tl-product tl-p10">**Devin**</span> · [[Changes/Devin/2026-04-29-slack-trigger-message-in-sessions-list|Slack Trigger Message in Sessions List]] · Launch
-- 2026-04-27 · <span class="tl-product tl-p12">**ElevenLabs**</span> · [[Changes/ElevenLabs/2026-04-27-sdk-releases|SDK Releases]] · Launch
 - 2026-04-24 · <span class="tl-product tl-p23">**Lovable**</span> · [[Changes/Lovable/2026-04-24-data-app-connectors-bigquery-databricks-snowflake|Data app connectors: BigQuery, Databricks, Snowflake]] · Launch
 - 2026-04-24 · <span class="tl-product tl-p23">**Lovable**</span> · [[Changes/Lovable/2026-04-24-email-and-workflow-app-connectors-inngest-resend|Email and workflow app connectors: Inngest, Resend]] · Launch
 - 2026-04-24 · <span class="tl-product tl-p23">**Lovable**</span> · [[Changes/Lovable/2026-04-24-business-app-connectors-asana-ashby-hubspot|Business app connectors: Asana, Ashby, HubSpot]] · Launch
 - 2026-04-24 · <span class="tl-product tl-p23">**Lovable**</span> · [[Changes/Lovable/2026-04-24-connector-updates|Connector updates]] · Launch
 - 2026-04-24 · <span class="tl-product tl-p23">**Lovable**</span> · [[Changes/Lovable/2026-04-24-productivity-app-connectors-google-workspace-microsoft-365|Productivity app connectors: Google Workspace, Microsoft 365]] · Launch
-- 2026-04-24 · <span class="tl-product tl-p23">**Lovable**</span> · [[Changes/Lovable/2026-04-24-saml-2-0-single-sign-on-for-your-apps|SAML 2.0 single sign-on for your apps]] · Launch
 - 2026-04-24 · <span class="tl-product tl-p23">**Lovable**</span> · [[Changes/Lovable/2026-04-24-chat-connectors-sentry-mcp|Chat connectors: Sentry MCP]] · Launch
+- 2026-04-24 · <span class="tl-product tl-p23">**Lovable**</span> · [[Changes/Lovable/2026-04-24-lovable-desktop-app|Lovable desktop app]] · Expansion
 - 2026-04-24 · <span class="tl-product tl-p30">**OpenCode**</span> · [[Changes/OpenCode/2026-04-24-added-an-experimental-http-api-endpoint-for-mcp-server-status|Added an experimental HTTP API endpoint for MCP server status]] · Launch
 - 2026-04-24 · <span class="tl-product tl-p35">**Replit**</span> · [[Changes/Replit/2026-04-24-integrations|Integrations]] · Launch
 - 2026-04-24 · <span class="tl-product tl-p35">**Replit**</span> · [[Changes/Replit/2026-04-24-plaid-connector-is-live|Plaid connector is live]] · Launch
@@ -605,7 +740,6 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 - 2026-04-22 · <span class="tl-product tl-p10">**Devin**</span> · [[Changes/Devin/2026-04-22-mcp-auth-status-feedback|MCP Auth Status Feedback]] · Launch
 - 2026-04-22 · <span class="tl-product tl-p10">**Devin**</span> · [[Changes/Devin/2026-04-22-repository-permissions-decoupled-from-git-integrations|Repository Permissions Decoupled from Git Integrations]] · Launch
 - 2026-04-22 · <span class="tl-product tl-p10">**Devin**</span> · [[Changes/Devin/2026-04-22-mcp-oauth-token-expiry-warnings|MCP OAuth Token Expiry Warnings]] · Launch
-- 2026-04-20 · <span class="tl-product tl-p12">**ElevenLabs**</span> · [[Changes/ElevenLabs/2026-04-20-sdk-releases|SDK Releases]] · Launch
 - 2026-04-17 · <span class="tl-product tl-p10">**Devin**</span> · [[Changes/Devin/2026-04-17-wikigenerationitem-card|WikiGenerationItem Card]] · Launch
 - 2026-04-17 · <span class="tl-product tl-p10">**Devin**</span> · [[Changes/Devin/2026-04-17-ghes-links-in-integrations|GHES Links in Integrations]] · Launch
 - 2026-04-17 · <span class="tl-product tl-p35">**Replit**</span> · [[Changes/Replit/2026-04-17-integrations|Integrations]] · Launch
@@ -614,7 +748,6 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 - 2026-04-15 · <span class="tl-product tl-p30">**OpenCode**</span> · [[Changes/OpenCode/2026-04-15-export-ai-sdk-telemetry-spans-to-otlp-trace-backends|Export AI SDK telemetry spans to OTLP trace backends]] · Launch
 - 2026-04-15 · <span class="tl-product tl-p40">**Windsurf**</span> · [[Changes/Windsurf/2026-04-15-additional-changes|Additional Changes]] · Launch
 - 2026-04-14 · <span class="tl-product tl-p26">**Notion**</span> · [[Changes/Notion/2026-04-14-new-ai-connectors-salesforce-and-box|New AI connectors: Salesforce and Box]] · Launch
-- 2026-04-13 · <span class="tl-product tl-p12">**ElevenLabs**</span> · [[Changes/ElevenLabs/2026-04-13-sdk-releases|SDK Releases]] · Launch
 - 2026-04-13 · <span class="tl-product tl-p16">**GitHub Copilot CLI**</span> · [[Changes/GitHub Copilot CLI/2026-04-13-you-can-now-remote-control-your-cli-sessions-using-remote-or-remote|Remote control your CLI sessions using --remote or /remote]] · Change
 - 2026-04-12 · <span class="tl-product tl-p27">**Ollama**</span> · [[Changes/Ollama/2026-04-12-hermes-agent-https-docs-ollama-com-integrations-hermes-ollama-integration-guide|Hermes agent((source link) Ollama integration guide…]] · Launch
 - 2026-04-10 · <span class="tl-product tl-p10">**Devin**</span> · [[Changes/Devin/2026-04-10-personal-mcp-servers|Personal MCP Servers]] · Launch
@@ -629,20 +762,22 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 - 2026-04-08 · <span class="tl-product tl-p10">**Devin**</span> · [[Changes/Devin/2026-04-08-mcp-marketplace-upgrades|MCP Marketplace Upgrades]] · Launch
 - 2026-04-08 · <span class="tl-product tl-p10">**Devin**</span> · [[Changes/Devin/2026-04-08-mcp-audit-logs|MCP Audit Logs]] · Launch
 - 2026-04-07 · <span class="tl-product tl-p12">**ElevenLabs**</span> · [[Changes/ElevenLabs/2026-04-07-python-sdk|Python SDK]] · Launch
-- 2026-04-07 · <span class="tl-product tl-p12">**ElevenLabs**</span> · [[Changes/ElevenLabs/2026-04-07-sdk-releases|SDK Releases]] · Launch
 - 2026-04-07 · <span class="tl-product tl-p12">**ElevenLabs**</span> · [[Changes/ElevenLabs/2026-04-07-javascript-sdk|JavaScript SDK]] · Launch
+- 2026-04-07 · <span class="tl-product tl-p25">**Microsoft 365 Copilot**</span> · [[Changes/Microsoft 365 Copilot/2026-04-07-microsoft-365-copilot-chat-available-in-teams-chats-channels-and-meetings-window|Microsoft 365 Copilot Chat available in Teams chats, channels, and meetings…]] · Launch
 - 2026-04-03 · <span class="tl-product tl-p10">**Devin**</span> · [[Changes/Devin/2026-04-03-enterprise-mcp-registry-enforcement|Enterprise MCP Registry Enforcement]] · Launch
 - 2026-04-02 · <span class="tl-product tl-p23">**Lovable**</span> · [[Changes/Lovable/2026-04-02-app-connectors-aikido-gitlab-and-aws-s3|App connectors: Aikido, GitLab, and AWS S3]] · Launch
 - 2026-04-02 · <span class="tl-product tl-p23">**Lovable**</span> · [[Changes/Lovable/2026-04-02-chat-connectors-hex-confidence-and-posthog|Chat connectors: Hex, Confidence, and PostHog]] · Launch
+- 2026-04-01 · <span class="tl-product tl-p10">**Devin**</span> · [[Changes/Devin/2026-04-01-add-or-create-team|Add or Create Team]] · Launch
 - 2026-04-01 · <span class="tl-product tl-p10">**Devin**</span> · [[Changes/Devin/2026-04-01-slack-thread-permissions|Slack Thread Permissions]] · Launch
 - 2026-04-01 · <span class="tl-product tl-p12">**ElevenLabs**</span> · [[Changes/ElevenLabs/2026-04-01-elevenagents-2b20f8|ElevenAgents]] · Launch
-- 2026-04-01 · <span class="tl-product tl-p12">**ElevenLabs**</span> · [[Changes/ElevenLabs/2026-04-01-sdk-releases|SDK Releases]] · Launch
+- 2026-04-01 · <span class="tl-product tl-p12">**ElevenLabs**</span> · [[Changes/ElevenLabs/2026-04-01-packages|Packages]] · Launch
 
 **2026-03**
 
 - 2026-03-27 · <span class="tl-product tl-p10">**Devin**</span> · [[Changes/Devin/2026-03-27-jira-integration-enhancements|Jira Integration Enhancements]] · Launch
 - 2026-03-27 · <span class="tl-product tl-p10">**Devin**</span> · [[Changes/Devin/2026-03-27-redesigned-integration-settings|Redesigned Integration Settings]] · Launch
 - 2026-03-26 · <span class="tl-product tl-p7">**Codex CLI**</span> · [[Changes/Codex CLI/2026-03-26-the-app-server-backed-tui-is-now-enabled-by-default-and-the-plugin-app-rollout-f|The app-server-backed TUI is now enabled by default, and the plugin/app rollout…]] · Change
+- 2026-03-25 · <span class="tl-product tl-p4">**Claude**</span> · [[Changes/Claude/2026-03-25-interactive-apps-in-claude-for-ios-and-android|Interactive apps in Claude for iOS and Android]] · Launch
 - 2026-03-25 · <span class="tl-product tl-p17">**Google Antigravity**</span> · [[Changes/Google Antigravity/2026-03-25-linux-sandboxing-and-mcp-improvements|Linux Sandboxing and MCP Improvements]] · Policy
 - 2026-03-24 · <span class="tl-product tl-p25">**Microsoft 365 Copilot**</span> · [[Changes/Microsoft 365 Copilot/2026-03-24-query-coda-docs-and-wikis-with-copilot-connectors-web-microsoft-365-copilot-exte|Query Coda docs and wikis with Copilot connectors…]] · Launch
 - 2026-03-24 · <span class="tl-product tl-p25">**Microsoft 365 Copilot**</span> · [[Changes/Microsoft 365 Copilot/2026-03-24-connect-copilot-with-zendesk-help-center-to-retrieve-support-articles-web-micros|Connect Copilot with Zendesk Help Center to retrieve support articles…]] · Launch
@@ -653,17 +788,14 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 - 2026-03-24 · <span class="tl-product tl-p25">**Microsoft 365 Copilot**</span> · [[Changes/Microsoft 365 Copilot/2026-03-24-search-aha-features-and-ideas-in-copilot-with-a-connector-web-microsoft-365-copi|Search Aha! features and ideas in Copilot with a connector…]] · Launch
 - 2026-03-24 · <span class="tl-product tl-p25">**Microsoft 365 Copilot**</span> · [[Changes/Microsoft 365 Copilot/2026-03-24-connect-copilot-to-smartsheet-for-project-and-task-management-web-microsoft-365|Connect Copilot to Smartsheet for project and task management…]] · Launch
 - 2026-03-23 · <span class="tl-product tl-p12">**ElevenLabs**</span> · [[Changes/ElevenLabs/2026-03-23-workspaces|Workspaces]] · Launch
-- 2026-03-23 · <span class="tl-product tl-p12">**ElevenLabs**</span> · [[Changes/ElevenLabs/2026-03-23-sdk-releases|SDK Releases]] · Launch
 - 2026-03-19 · <span class="tl-product tl-p10">**Devin**</span> · [[Changes/Devin/2026-03-19-redesigned-integration-pages|Redesigned Integration Pages]] · Launch
 - 2026-03-16 · <span class="tl-product tl-p12">**ElevenLabs**</span> · [[Changes/ElevenLabs/2026-03-16-javascript-sdk|JavaScript SDK]] · Launch
-- 2026-03-16 · <span class="tl-product tl-p12">**ElevenLabs**</span> · [[Changes/ElevenLabs/2026-03-16-sdk-releases|SDK Releases]] · Launch
 - 2026-03-16 · <span class="tl-product tl-p23">**Lovable**</span> · [[Changes/Lovable/2026-03-16-app-connectors-twitch-twilio-linear-telegram-and-contentful|App connectors: Twitch, Twilio, Linear, Telegram, and Contentful]] · Launch
 - 2026-03-16 · <span class="tl-product tl-p23">**Lovable**</span> · [[Changes/Lovable/2026-03-16-chat-connectors-polar-and-sanity|Chat connectors: Polar and Sanity]] · Launch
 - 2026-03-11 · <span class="tl-product tl-p10">**Devin**</span> · [[Changes/Devin/2026-03-11-datadog-mcp-integration|Datadog MCP Integration]] · Launch
 - 2026-03-10 · <span class="tl-product tl-p25">**Microsoft 365 Copilot**</span> · [[Changes/Microsoft 365 Copilot/2026-03-10-connect-copilot-with-shortcut-to-manage-agile-development-workflows-web-microsof|Connect Copilot with Shortcut to manage agile development workflows…]] · Launch
 - 2026-03-10 · <span class="tl-product tl-p25">**Microsoft 365 Copilot**</span> · [[Changes/Microsoft 365 Copilot/2026-03-10-connect-copilot-to-amazon-s3-document-repositories-web-microsoft-365-copilot-ext|Connect Copilot to Amazon S3 document repositories…]] · Launch
 - 2026-03-10 · <span class="tl-product tl-p25">**Microsoft 365 Copilot**</span> · [[Changes/Microsoft 365 Copilot/2026-03-10-explainable-ai-with-deep-and-inline-citations-for-connectors-microsoft-365-copil|Explainable AI with deep and inline citations for connectors (Microsoft 365 Copilot Chat)]] · Launch
-- 2026-03-09 · <span class="tl-product tl-p12">**ElevenLabs**</span> · [[Changes/ElevenLabs/2026-03-09-sdk-releases|SDK Releases]] · Launch
 - 2026-03-09 · <span class="tl-product tl-p12">**ElevenLabs**</span> · [[Changes/ElevenLabs/2026-03-09-music|Music]] · Launch
 - 2026-03-09 · <span class="tl-product tl-p16">**GitHub Copilot CLI**</span> · [[Changes/GitHub Copilot CLI/2026-03-09-extensions-are-now-available-as-an-experimental-feature-ask-copilot-to-write-cus|Extensions are now available as an experimental feature]] · Launch
 - 2026-03-09 · <span class="tl-product tl-p40">**Windsurf**</span> · [[Changes/Windsurf/2026-03-09-mcp|MCP]] · Launch
@@ -676,7 +808,6 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 - 2026-03-03 · <span class="tl-product tl-p8">**Cursor**</span> · [[Changes/Cursor/2026-03-03-on-teams-and-enterprise-plans-admins-can-now-create-team-marketplaces-to-share-p|Team marketplaces for plugins]] · Launch
 - 2026-03-02 · <span class="tl-product tl-p12">**ElevenLabs**</span> · [[Changes/ElevenLabs/2026-03-02-javascript-sdk|JavaScript SDK]] · Launch
 - 2026-03-02 · <span class="tl-product tl-p12">**ElevenLabs**</span> · [[Changes/ElevenLabs/2026-03-02-python-sdk|Python SDK]] · Launch
-- 2026-03-02 · <span class="tl-product tl-p12">**ElevenLabs**</span> · [[Changes/ElevenLabs/2026-03-02-sdk-releases|SDK Releases]] · Launch
 
 **2026-02**
 
@@ -684,10 +815,9 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 - 2026-02-24 · <span class="tl-product tl-p4">**Claude**</span> · [[Changes/Claude/2026-02-24-cowork-plugins-and-admin-controls|Cowork plugins and admin controls]] · Launch
 - 2026-02-24 · <span class="tl-product tl-p25">**Microsoft 365 Copilot**</span> · [[Changes/Microsoft 365 Copilot/2026-02-24-connect-copilot-with-wordpress-com-and-wordpress-org-web-microsoft-365-copilot-e|Connect Copilot with WordPress.com and WordPress.org…]] · Launch
 - 2026-02-24 · <span class="tl-product tl-p25">**Microsoft 365 Copilot**</span> · [[Changes/Microsoft 365 Copilot/2026-02-24-connect-copilot-with-veeva-web-microsoft-365-copilot-extensibility|Connect Copilot with Veeva Web (Microsoft 365 Copilot extensibility)]] · Launch
-- 2026-02-24 · <span class="tl-product tl-p25">**Microsoft 365 Copilot**</span> · [[Changes/Microsoft 365 Copilot/2026-02-24-connect-copilot-with-jira-data-center-to-manage-engineering-tasks-web-microsoft|Connect Copilot with Jira Data Center to manage engineering tasks…]] · Launch
+- 2026-02-24 · <span class="tl-product tl-p25">**Microsoft 365 Copilot**</span> · [[Changes/Microsoft 365 Copilot/2026-02-24-connect-copilot-with-monday-com-to-track-work-and-team-progress-web-microsoft-36|Connect Copilot with Monday.com to track work and team progress…]] · Launch
 - 2026-02-24 · <span class="tl-product tl-p25">**Microsoft 365 Copilot**</span> · [[Changes/Microsoft 365 Copilot/2026-02-24-connect-copilot-with-azure-file-share-web-microsoft-365-copilot-extensibility|Connect Copilot with Azure File Share Web (Microsoft 365 Copilot extensibility)]] · Launch
 - 2026-02-24 · <span class="tl-product tl-p26">**Notion**</span> · [[Changes/Notion/2026-02-24-integrate-custom-agents-with-slack-mail-calendar-mcp|Integrate Custom Agents with Slack, Mail, Calendar, & MCP]] · Launch
-- 2026-02-23 · <span class="tl-product tl-p12">**ElevenLabs**</span> · [[Changes/ElevenLabs/2026-02-23-sdk-releases|SDK Releases]] · Launch
 - 2026-02-23 · <span class="tl-product tl-p12">**ElevenLabs**</span> · [[Changes/ElevenLabs/2026-02-23-python-sdk|Python SDK]] · Launch
 - 2026-02-23 · <span class="tl-product tl-p23">**Lovable**</span> · [[Changes/Lovable/2026-02-23-amplitude-mcp-available-as-a-chat-connector|Amplitude MCP available as a chat connector]] · Launch
 - 2026-02-23 · <span class="tl-product tl-p23">**Lovable**</span> · [[Changes/Lovable/2026-02-23-granola-mcp-available-as-a-chat-connector|Granola MCP available as a chat connector]] · Launch
@@ -699,7 +829,6 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 - 2026-02-17 · <span class="tl-product tl-p8">**Cursor**</span> · [[Changes/Cursor/2026-02-17-plugins-on-the-cursor-marketplace-0cef65|Plugins on the Cursor Marketplace]] · Launch
 - 2026-02-16 · <span class="tl-product tl-p12">**ElevenLabs**</span> · [[Changes/ElevenLabs/2026-02-16-javascript-sdk|JavaScript SDK]] · Launch
 - 2026-02-16 · <span class="tl-product tl-p12">**ElevenLabs**</span> · [[Changes/ElevenLabs/2026-02-16-python-sdk|Python SDK]] · Launch
-- 2026-02-16 · <span class="tl-product tl-p12">**ElevenLabs**</span> · [[Changes/ElevenLabs/2026-02-16-sdk-releases|SDK Releases]] · Launch
 - 2026-02-13 · <span class="tl-product tl-p19">**HeyGen**</span> · [[Changes/HeyGen/2026-02-13-why-it-matters|Why it matters]] · Launch
 - 2026-02-13 · <span class="tl-product tl-p35">**Replit**</span> · [[Changes/Replit/2026-02-13-bitbucket-integration-improvements|Bitbucket integration improvements]] · Launch
 - 2026-02-13 · <span class="tl-product tl-p35">**Replit**</span> · [[Changes/Replit/2026-02-13-open-in-replit-button-beta|Open in Replit button (Beta)]] · Launch
@@ -708,25 +837,20 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 - 2026-02-10 · <span class="tl-product tl-p25">**Microsoft 365 Copilot**</span> · [[Changes/Microsoft 365 Copilot/2026-02-10-field-teams-can-accelerate-copilot-adoption-using-champion-connectors-web-micros|Field teams can accelerate Copilot adoption using champion connectors…]] · Launch
 - 2026-02-10 · <span class="tl-product tl-p25">**Microsoft 365 Copilot**</span> · [[Changes/Microsoft 365 Copilot/2026-02-10-connect-copilot-to-github-server-with-copilot-connector-web-microsoft-365-copilo|Connect Copilot to GitHub Server with Copilot Connector…]] · Launch
 - 2026-02-10 · <span class="tl-product tl-p25">**Microsoft 365 Copilot**</span> · [[Changes/Microsoft 365 Copilot/2026-02-10-query-miro-boards-and-diagrams-with-copilot-connectors-web-microsoft-365-copilot|Query Miro boards and diagrams with Copilot connectors…]] · Launch
-- 2026-02-09 · <span class="tl-product tl-p12">**ElevenLabs**</span> · [[Changes/ElevenLabs/2026-02-09-sdk-releases|SDK Releases]] · Launch
 - 2026-02-05 · <span class="tl-product tl-p23">**Lovable**</span> · [[Changes/Lovable/2026-02-05-custom-mcp-servers-on-all-paid-plans|Custom MCP servers on all paid plans]] · Launch
 - 2026-02-05 · <span class="tl-product tl-p30">**OpenCode**</span> · [[Changes/OpenCode/2026-02-05-load-user-plugins-after-built-in-plugins|Load user plugins after built-in plugins]] · Launch
-- 2026-02-02 · <span class="tl-product tl-p12">**ElevenLabs**</span> · [[Changes/ElevenLabs/2026-02-02-sdk-releases|SDK Releases]] · Launch
 
 **2026-01**
 
 - 2026-01-31 · <span class="tl-product tl-p7">**Codex CLI**</span> · [[Changes/Codex CLI/2026-01-31-smart-approvals-are-now-enabled-by-default-with-explicit-approval-prompts-for-mc|Smart approvals are now enabled by default, with explicit approval prompts for MCP…]] · Change
 - 2026-01-31 · <span class="tl-product tl-p7">**Codex CLI**</span> · [[Changes/Codex CLI/2026-01-31-added-apps-to-browse-connectors-in-tui-and-insertion-for-app-prompts-9728|Added /apps to browse connectors in TUI and $ insertion for app prompts]] · Change
 - 2026-01-27 · <span class="tl-product tl-p25">**Microsoft 365 Copilot**</span> · [[Changes/Microsoft 365 Copilot/2026-01-27-advanced-understanding-for-comments-and-attachments-in-snow-kb-and-azure-devops|Advanced understanding for comments and attachments in SNOW KB and Azure DevOps…]] · Launch
-- 2026-01-26 · <span class="tl-product tl-p12">**ElevenLabs**</span> · [[Changes/ElevenLabs/2026-01-26-sdk-releases|SDK Releases]] · Launch
 - 2026-01-20 · <span class="tl-product tl-p26">**Notion**</span> · [[Changes/Notion/2026-01-20-do-more-with-notion-jira|Do more with Notion & Jira]] · Launch
 - 2026-01-20 · <span class="tl-product tl-p30">**OpenCode**</span> · [[Changes/OpenCode/2026-01-20-preserve-tool-input-from-running-state-for-mcp-tool-results|Preserve tool input from running state for MCP tool results]] · Launch
 - 2026-01-19 · <span class="tl-product tl-p12">**ElevenLabs**</span> · [[Changes/ElevenLabs/2026-01-19-modified-schemas|Modified Schemas]] · Launch
-- 2026-01-19 · <span class="tl-product tl-p12">**ElevenLabs**</span> · [[Changes/ElevenLabs/2026-01-19-sdk-releases|SDK Releases]] · Launch
 - 2026-01-13 · <span class="tl-product tl-p25">**Microsoft 365 Copilot**</span> · [[Changes/Microsoft 365 Copilot/2026-01-13-template-based-knowledge-ingestion-for-servicenow-knowledge-connector-web-micros|Template-based knowledge ingestion for ServiceNow Knowledge Connector…]] · Launch
 - 2026-01-13 · <span class="tl-product tl-p25">**Microsoft 365 Copilot**</span> · [[Changes/Microsoft 365 Copilot/2026-01-13-smart-document-management-with-google-drive-integration-web-microsoft-365-copilo|Smart document management with Google Drive integration…]] · Launch
-- 2026-01-12 · <span class="tl-product tl-p12">**ElevenLabs**</span> · [[Changes/ElevenLabs/2026-01-12-mcp-server|MCP Server]] · Launch
-- 2026-01-12 · <span class="tl-product tl-p12">**ElevenLabs**</span> · [[Changes/ElevenLabs/2026-01-12-sdk-releases|SDK Releases]] · Launch
+- 2026-01-12 · <span class="tl-product tl-p4">**Claude**</span> · [[Changes/Claude/2026-01-12-cowork-research-preview-on-claude-desktop-macos-only-for-max-plans|Cowork research preview on Claude Desktop (macOS only) for Max plans]] · Launch
 - 2026-01-12 · <span class="tl-product tl-p30">**OpenCode**</span> · [[Changes/OpenCode/2026-01-12-support-resource-content-type-in-mcp-tool-output|Support resource content type in MCP tool output]] · Launch
 - 2026-01-11 · <span class="tl-product tl-p30">**OpenCode**</span> · [[Changes/OpenCode/2026-01-11-ensure-codex-built-in-plugin-is-always-available|Ensure Codex built-in plugin is always available]] · Launch
 - 2026-01-09 · <span class="tl-product tl-p10">**Devin**</span> · [[Changes/Devin/2026-01-09-native-linear-integration|Native Linear Integration]] · Launch
@@ -735,10 +859,9 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 - 2026-01-08 · <span class="tl-product tl-p8">**Cursor**</span> · [[Changes/Cursor/2026-01-08-enable-and-disable-mcp-servers-on-the-fly-with-mcp-enable-and-mcp-disable-comman|Enabling MCP servers]] · Launch
 - 2026-01-08 · <span class="tl-product tl-p8">**Cursor**</span> · [[Changes/Cursor/2026-01-08-added-mcp-enable-mcp-disable-commands-to-manage-mcp-servers|Added /mcp enable, /mcp disable commands to manage MCP servers]] · Change
 - 2026-01-08 · <span class="tl-product tl-p8">**Cursor**</span> · [[Changes/Cursor/2026-01-08-this-release-introduces-new-cli-controls-for-models-mcp-management-rules-and-com|Cursor introduces new CLI controls for models, MCP management, rules and commands…]] · Launch
-- 2026-01-05 · <span class="tl-product tl-p12">**ElevenLabs**</span> · [[Changes/ElevenLabs/2026-01-05-sdk-releases|SDK Releases]] · Launch
 
 <details class="disclosure">
-<summary>Fixes, digests and other changes · 800 (AnythingLLM 10 · ChatGPT 22 · Claude Code 148 · Cline 39 · Codex CLI 77 · Cursor 18 · Descript 3 · Devin 3 · Dify 17 · ElevenLabs 2 · Gemini CLI 24 · GitHub Copilot CLI 112 · Google Antigravity 17 · HeyGen 1 · Kimi Code 32 · Krea 1 · LM Studio 1 · Lovable 1 · Notion 3 · Ollama 16 · Open WebUI 18 · OpenClaw 23 · OpenCode 86 · OpenHands 25 · Qoder 8 · Raycast 62 · Recraft 2 · Runway 2 · Suno 3 · Superwhisper 6 · Windsurf 4 · v0 14)</summary>
+<summary>Fixes, digests and other changes · 793 (AnythingLLM 10 · ChatGPT 21 · Claude Code 147 · Cline 38 · Codex CLI 76 · Cursor 18 · Descript 3 · Devin 3 · Dify 17 · ElevenLabs 2 · Gemini CLI 24 · GitHub Copilot CLI 115 · Google Antigravity 15 · HeyGen 1 · Kimi Code 31 · Krea 1 · LM Studio 1 · Lovable 1 · Notion 3 · Ollama 16 · Open WebUI 18 · OpenClaw 22 · OpenCode 86 · OpenHands 25 · Qoder 8 · Raycast 61 · Recraft 2 · Runway 2 · Suno 3 · Superwhisper 6 · Windsurf 4 · v0 13)</summary>
 
 **2026-11**
 
@@ -772,7 +895,6 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 - 2026-10-29 · <span class="tl-product tl-p29">**OpenClaw**</span> · [[Changes/OpenClaw/2026-10-29-2-apps-and-integrations-changes-in-v2026-10-9|2 Apps and Integrations changes in v2026.10.9]] · Digest
 - 2026-10-29 · <span class="tl-product tl-p30">**OpenCode**</span> · [[Changes/OpenCode/2026-10-29-3-apps-and-integrations-changes-in-v2-2-2|3 Apps and Integrations changes in v2.2.2]] · Digest
 - 2026-10-29 · <span class="tl-product tl-p30">**OpenCode**</span> · [[Changes/OpenCode/2026-10-29-5-apps-and-integrations-changes-in-v2-2-1|5 Apps and Integrations changes in v2.2.1]] · Digest
-- 2026-10-28 · <span class="tl-product tl-p17">**Google Antigravity**</span> · [[Changes/Google Antigravity/2026-10-28-a-plugin-s-page-now-shows-its-developer-and-version-with-links-to-its-website-an|A plugin's page now shows its developer and version, with links to its website…]] · Change
 - 2026-10-28 · <span class="tl-product tl-p20">**Kimi Code**</span> · [[Changes/Kimi Code/2026-10-28-reconnect-workspace-mcp-servers-automatically-with-backoff-when-the-initial-conn|Reconnect workspace MCP servers automatically with backoff when the initial…]] · Change
 - 2026-10-28 · <span class="tl-product tl-p37">**Suno**</span> · [[Changes/Suno/2026-10-28-connect-suno-to-claude-chatgpt-claude-code-and-other-mcp-clients-then-create-mus|Connect Suno to Claude, ChatGPT, Claude Code and other MCP clients, then create…]] · Change
 - 2026-10-27 · <span class="tl-product tl-p5">**Claude Code**</span> · [[Changes/Claude Code/2026-10-27-2-apps-and-integrations-changes-in-v2-1-312|2 Apps and Integrations changes in v2.1.312]] · Digest
@@ -813,7 +935,6 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 - 2026-10-17 · <span class="tl-product tl-p21">**Krea**</span> · [[Changes/Krea/2026-10-17-launch-pop-ups-no-longer-appear-inside-desktop-plugins|Launch pop-ups no longer appear inside desktop plugins]] · Change
 - 2026-10-16 · <span class="tl-product tl-p3">**ChatGPT**</span> · [[Changes/ChatGPT/2026-10-16-improved-use-of-plugins-and-tools-to-carry-out-tasks|Improved use of plugins and tools to carry out tasks]] · Change
 - 2026-10-16 · <span class="tl-product tl-p5">**Claude Code**</span> · [[Changes/Claude Code/2026-10-16-3-apps-and-integrations-changes-in-v2-1-302|3 Apps and Integrations changes in v2.1.302]] · Digest
-- 2026-10-16 · <span class="tl-product tl-p29">**OpenClaw**</span> · [[Changes/OpenClaw/2026-10-16-maintenance-warnings-completed-plugin-upgrades-stop-leaving-stale-unfinished-war|Maintenance warnings]] · Change
 - 2026-10-16 · <span class="tl-product tl-p33">**Raycast**</span> · [[Changes/Raycast/2026-10-16-ai-chat-made-mention-labels-clearer-by-distinguishing-skills-and-mcp-tools|AI Chat : Made mention labels clearer by distinguishing skills and MCP tools]] · Change
 - 2026-10-16 · <span class="tl-product tl-p33">**Raycast**</span> · [[Changes/Raycast/2026-10-16-ai-chat-made-mention-labels-clearer-by-distinguishing-skills-and-mcp-tools-a49be1|AI Chat : Made mention labels clearer by distinguishing skills and MCP tools]] · Change
 - 2026-10-16 · <span class="tl-product tl-p41">**v0**</span> · [[Changes/v0/2026-10-16-integration-icons-no-longer-fail-to-load-in-project-settings|Integration icons no longer fail to load in project settings]] · Change
@@ -990,7 +1111,6 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 - 2026-08-20 · <span class="tl-product tl-p17">**Google Antigravity**</span> · [[Changes/Google Antigravity/2026-08-20-refreshed-the-customizations-settings-screen-with-collapsible-sections-and-item|Refreshed the Customizations settings screen with collapsible sections and item…]] · Change
 - 2026-08-20 · <span class="tl-product tl-p20">**Kimi Code**</span> · [[Changes/Kimi Code/2026-08-20-add-13-data-sources-to-the-official-kimi-datasource-plugin-chinese-government-da|Add 13 data sources to the official Kimi Datasource plugin]] · Change
 - 2026-08-19 · <span class="tl-product tl-p5">**Claude Code**</span> · [[Changes/Claude Code/2026-08-19-sigterm-in-print-sdk-mode-no-longer-records-an-interrupted-turn-or-synthetic-too|SIGTERM in print/SDK mode no longer records an interrupted turn or synthetic tool…]] · Change
-- 2026-08-19 · <span class="tl-product tl-p20">**Kimi Code**</span> · [[Changes/Kimi Code/2026-08-19-make-several-refinements-and-internal-improvements-see-the-changelog-on-github-h|Make several refinements and internal improvements]] · Change
 - 2026-08-19 · <span class="tl-product tl-p33">**Raycast**</span> · [[Changes/Raycast/2026-08-19-2-apps-and-integrations-changes-in-raycast-windows-0-71|2 Apps and Integrations changes in Raycast windows 0.71]] · Digest
 - 2026-08-18 · <span class="tl-product tl-p7">**Codex CLI**</span> · [[Changes/Codex CLI/2026-08-18-57-apps-and-integrations-changes-in-rust-v0-148-0|57 Apps and Integrations changes in rust-v0.148.0]] · Digest
 - 2026-08-17 · <span class="tl-product tl-p5">**Claude Code**</span> · [[Changes/Claude Code/2026-08-17-remote-control-signing-this-computer-in-to-a-different-claude-ai-account-or-orga|Remote Control: signing this computer in to a different claude.ai account…]] · Change
@@ -1010,7 +1130,6 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 - 2026-08-07 · <span class="tl-product tl-p5">**Claude Code**</span> · [[Changes/Claude Code/2026-08-07-3-apps-and-integrations-changes-in-v2-1-224|3 Apps and Integrations changes in v2.1.224]] · Digest
 - 2026-08-07 · <span class="tl-product tl-p7">**Codex CLI**</span> · [[Changes/Codex CLI/2026-08-07-65-apps-and-integrations-changes-in-rust-v0-147-0|65 Apps and Integrations changes in rust-v0.147.0]] · Digest
 - 2026-08-07 · <span class="tl-product tl-p17">**Google Antigravity**</span> · [[Changes/Google Antigravity/2026-08-07-2-apps-and-integrations-changes-in-hub-v2-6-0-faster-long-conversations|2 Apps and Integrations changes in HUB v2.6.0 — Faster long conversations…]] · Digest
-- 2026-08-07 · <span class="tl-product tl-p17">**Google Antigravity**</span> · [[Changes/Google Antigravity/2026-08-07-faster-long-conversations-more-reliable-hooks-and-subagents|Faster long conversations, more reliable hooks and subagents]] · Change
 - 2026-08-06 · <span class="tl-product tl-p20">**Kimi Code**</span> · [[Changes/Kimi Code/2026-08-06-the-kimi-computer-use-plugin-now-supports-windows-x64-install-it-from-plugins|The Kimi Computer Use plugin now supports Windows x64 — install it from /plugins]] · Change
 - 2026-08-05 · <span class="tl-product tl-p6">**Cline**</span> · [[Changes/Cline/2026-08-05-map-reasoning-settings-onto-a-shared-path-across-ai-sdk-providers-so-effort-leve|Map reasoning settings onto a shared path across AI SDK providers, so effort levels…]] · Change
 - 2026-08-05 · <span class="tl-product tl-p6">**Cline**</span> · [[Changes/Cline/2026-08-05-2-apps-and-integrations-changes-in-v4-1-4|2 Apps and Integrations changes in v4.1.4]] · Digest
@@ -1022,6 +1141,7 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 - 2026-08-04 · <span class="tl-product tl-p20">**Kimi Code**</span> · [[Changes/Kimi Code/2026-08-04-add-four-hook-events-turnstarted-userpromptqueued-taskstarted-and-sessionheartbe|Add four hook events]] · Change
 - 2026-08-03 · <span class="tl-product tl-p8">**Cursor**</span> · [[Changes/Cursor/2026-08-03-cursor-can-now-read-write-and-act-across-your-google-workspace|Google Workspace Plugins]] · Change
 - 2026-08-03 · <span class="tl-product tl-p16">**GitHub Copilot CLI**</span> · [[Changes/GitHub Copilot CLI/2026-08-03-4-apps-and-integrations-changes-in-v1-0-78|4 Apps and Integrations changes in v1.0.78]] · Digest
+- 2026-08-03 · <span class="tl-product tl-p16">**GitHub Copilot CLI**</span> · [[Changes/GitHub Copilot CLI/2026-08-03-a-run-whose-prompt-is-piped-over-stdin-now-treats-its-sessionend-hook-the-same-w|A run whose prompt is piped over stdin now treats its sessionEnd hook the same way…]] · Change
 - 2026-08-03 · <span class="tl-product tl-p31">**OpenHands**</span> · [[Changes/OpenHands/2026-08-03-chore-bump-openhands-extensions-to-0-13-0-by-hieptl-in-https-github-com-openhand|chore: bump @openhands/extensions to 0.13.0]] · Change
 
 **2026-07**
@@ -1031,7 +1151,6 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 - 2026-07-30 · <span class="tl-product tl-p16">**GitHub Copilot CLI**</span> · [[Changes/GitHub Copilot CLI/2026-07-30-2-apps-and-integrations-changes-in-v1-0-76|2 Apps and Integrations changes in v1.0.76]] · Digest
 - 2026-07-30 · <span class="tl-product tl-p20">**Kimi Code**</span> · [[Changes/Kimi Code/2026-07-30-plugins-can-contribute-system-prompt-instructions-through-systemprompt-or-system|Plugins can contribute system prompt instructions through systemPrompt…]] · Change
 - 2026-07-30 · <span class="tl-product tl-p31">**OpenHands**</span> · [[Changes/OpenHands/2026-07-30-feat-enable-disable-an-installed-mcp-server-from-its-card-by-hieptl-in-https-git|feat: enable/disable an installed MCP server from its card]] · Change
-- 2026-07-29 · <span class="tl-product tl-p3">**ChatGPT**</span> · [[Changes/ChatGPT/2026-07-29-we-re-beginning-to-roll-out-sign-in-with-chatgpt-across-select-plugins-and-partn|Sign in with ChatGPT]] · Change
 - 2026-07-29 · <span class="tl-product tl-p7">**Codex CLI**</span> · [[Changes/Codex CLI/2026-07-29-47-apps-and-integrations-changes-in-rust-v0-146-0|47 Apps and Integrations changes in rust-v0.146.0]] · Digest
 - 2026-07-29 · <span class="tl-product tl-p10">**Devin**</span> · [[Changes/Devin/2026-07-29-this-release-also-includes-many-smaller-fixes-and-improvements-including-clearer|This release also includes many smaller fixes and improvements, including clearer…]] · Change
 - 2026-07-29 · <span class="tl-product tl-p20">**Kimi Code**</span> · [[Changes/Kimi Code/2026-07-29-2-apps-and-integrations-changes-in-kimi-code-0-30-0|2 Apps and Integrations changes in Kimi Code 0.30.0]] · Digest
@@ -1073,7 +1192,6 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 - 2026-07-09 · <span class="tl-product tl-p3">**ChatGPT**</span> · [[Changes/ChatGPT/2026-07-09-we-re-also-replacing-the-app-directory-with-the-plugin-directory-existing-app-co|We’re also replacing the App Directory with the Plugin Directory]] · Change
 - 2026-07-09 · <span class="tl-product tl-p7">**Codex CLI**</span> · [[Changes/Codex CLI/2026-07-09-11-apps-and-integrations-changes-in-rust-v0-144-0|11 Apps and Integrations changes in rust-v0.144.0]] · Digest
 - 2026-07-09 · <span class="tl-product tl-p31">**OpenHands**</span> · [[Changes/OpenHands/2026-07-09-chore-bump-sdk-packages-to-v1-34-0-by-all-hands-bot-in-https-github-com-openhand|chore: bump SDK packages to v1.34.0]] · Change
-- 2026-07-09 · <span class="tl-product tl-p33">**Raycast**</span> · [[Changes/Raycast/2026-07-09-applications-app-search-scopes-now-discover-shortcut-files-lnk-so-apps-reference|Applications : App search scopes now discover shortcut files (.lnk), so apps…]] · Change
 - 2026-07-08 · <span class="tl-product tl-p5">**Claude Code**</span> · [[Changes/Claude Code/2026-07-08-reserved-the-claude-browser-mcp-server-name-alongside-claude-preview-ahead-of-th|Reserved the "Claude Browser" MCP server name (alongside "Claude Preview") ahead…]] · Change
 - 2026-07-08 · <span class="tl-product tl-p7">**Codex CLI**</span> · [[Changes/Codex CLI/2026-07-08-66-apps-and-integrations-changes-in-rust-v0-143-0|66 Apps and Integrations changes in rust-v0.143.0]] · Digest
 - 2026-07-08 · <span class="tl-product tl-p20">**Kimi Code**</span> · [[Changes/Kimi Code/2026-07-08-add-the-vercel-plugin-to-the-bundled-plugin-marketplace-run-plugins-and-select-v|Add the Vercel plugin to the bundled plugin marketplace]] · Change
@@ -1096,6 +1214,7 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 - 2026-06-30 · <span class="tl-product tl-p16">**GitHub Copilot CLI**</span> · [[Changes/GitHub Copilot CLI/2026-06-30-9-apps-and-integrations-changes-in-v1-0-66|9 Apps and Integrations changes in v1.0.66]] · Digest
 - 2026-06-30 · <span class="tl-product tl-p16">**GitHub Copilot CLI**</span> · [[Changes/GitHub Copilot CLI/2026-06-30-allow-tool-calls-to-continue-when-hooks-time-out|Allow tool calls to continue when hooks time out]] · Change
 - 2026-06-30 · <span class="tl-product tl-p29">**OpenClaw**</span> · [[Changes/OpenClaw/2026-06-30-34-apps-and-integrations-changes-in-v2026-6-11|34 Apps and Integrations changes in v2026.6.11]] · Digest
+- 2026-06-30 · <span class="tl-product tl-p30">**OpenCode**</span> · [[Changes/OpenCode/2026-06-30-sdk-add-a-live-event-subscription-stream|SDK Add a live event subscription stream]] · Change
 - 2026-06-30 · <span class="tl-product tl-p30">**OpenCode**</span> · [[Changes/OpenCode/2026-06-30-8-apps-and-integrations-changes-in-v1-17-12|8 Apps and Integrations changes in v1.17.12]] · Digest
 - 2026-06-29 · <span class="tl-product tl-p5">**Claude Code**</span> · [[Changes/Claude Code/2026-06-29-remote-control-is-now-disabled-when-anthropic-base-url-points-at-a-non-anthropic|Remote Control is now disabled when ANTHROPIC_BASE_URL points at a non-Anthropic…]] · Change
 - 2026-06-29 · <span class="tl-product tl-p28">**Open WebUI**</span> · [[Changes/Open WebUI/2026-06-29-7-apps-and-integrations-changes-in-v0-10-0|7 Apps and Integrations changes in v0.10.0]] · Digest
@@ -1126,6 +1245,7 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 - 2026-06-18 · <span class="tl-product tl-p7">**Codex CLI**</span> · [[Changes/Codex CLI/2026-06-18-17-apps-and-integrations-changes-in-rust-v0-141-0|17 Apps and Integrations changes in rust-v0.141.0]] · Digest
 - 2026-06-18 · <span class="tl-product tl-p20">**Kimi Code**</span> · [[Changes/Kimi Code/2026-06-18-add-reload-suggestion-in-plugin-change-hints|Add /reload suggestion in plugin-change hints]] · Change
 - 2026-06-18 · <span class="tl-product tl-p33">**Raycast**</span> · [[Changes/Raycast/2026-06-18-mcp-you-can-now-install-mcp-servers-and-use-them-in-quick-ai-and-ai-chat|MCP : You can now install MCP servers and use them in Quick AI and AI Chat]] · Change
+- 2026-06-18 · <span class="tl-product tl-p33">**Raycast**</span> · [[Changes/Raycast/2026-06-18-ai-extensions-use-built-in-ai-extensions-like-file-explorer-selected-text-termin|AI Extensions : Use built-in AI extensions like @file-explorer , @selected-text…]] · Change
 - 2026-06-18 · <span class="tl-product tl-p33">**Raycast**</span> · [[Changes/Raycast/2026-06-18-it-s-your-space-for-real-back-and-forth-conversations-with-ai-quick-ai-is-great|It's your space for real, back-and-forth conversations with AI]] · Change
 - 2026-06-18 · <span class="tl-product tl-p40">**Windsurf**</span> · [[Changes/Windsurf/2026-06-18-made-mcp-registry-parsing-more-tolerant-of-old-and-inconsistent-schemas|Made MCP registry parsing more tolerant of old and inconsistent schemas]] · Change
 - 2026-06-17 · <span class="tl-product tl-p3">**ChatGPT**</span> · [[Changes/ChatGPT/2026-06-17-monitoring-tasks-can-search-the-web-and-check-connected-apps-for-changes-and-not|Monitoring tasks can search the web and check connected apps for changes and notify…]] · Change
@@ -1173,7 +1293,6 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 - 2026-06-04 · <span class="tl-product tl-p8">**Cursor**</span> · [[Changes/Cursor/2026-06-04-we-ve-shipped-a-batch-of-new-functionality-across-the-typescript-and-python-sdks|We've shipped a batch of new functionality across the TypeScript and Python SDKs]] · Change
 - 2026-06-04 · <span class="tl-product tl-p8">**Cursor**</span> · [[Changes/Cursor/2026-06-04-2-apps-and-integrations-changes-in-custom-stores-custom-tools|2 Apps and Integrations changes in Custom stores, custom tools…]] · Digest
 - 2026-06-04 · <span class="tl-product tl-p27">**Ollama**</span> · [[Changes/Ollama/2026-06-04-added-cline-cli-integration-docs|Added Cline CLI integration docs]] · Change
-- 2026-06-04 · <span class="tl-product tl-p33">**Raycast**</span> · [[Changes/Raycast/2026-06-04-root-search-improved-ranking-for-localized-apps-and-settings-when-using-the-non|Root Search: Improved ranking for localized apps and settings when using…]] · Change
 - 2026-06-03 · <span class="tl-product tl-p5">**Claude Code**</span> · [[Changes/Claude Code/2026-06-03-remote-control-now-shows-as-a-persistent-footer-pill-with-a-link-to-the-session|Remote Control now shows as a persistent footer pill (with a link to the session)…]] · Change
 - 2026-06-03 · <span class="tl-product tl-p20">**Kimi Code**</span> · [[Changes/Kimi Code/2026-06-03-allow-sdk-runtime-creation-to-use-a-separate-rpc-client-while-preserving-local-c|Allow SDK runtime creation to use a separate RPC client while preserving local CLI startup]] · Change
 - 2026-06-03 · <span class="tl-product tl-p33">**Raycast**</span> · [[Changes/Raycast/2026-06-03-store-added-support-for-filtering-by-installed-extensions|Store : Added support for filtering by “Installed” extensions]] · Change
@@ -1223,7 +1342,6 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 - 2026-05-19 · <span class="tl-product tl-p33">**Raycast**</span> · [[Changes/Raycast/2026-05-19-applications-use-alternate-name-for-creator-studio-apps|Applications: Use alternate name for Creator Studio apps]] · Change
 - 2026-05-18 · <span class="tl-product tl-p7">**Codex CLI**</span> · [[Changes/Codex CLI/2026-05-18-56-apps-and-integrations-changes-in-rust-v0-131-0|56 Apps and Integrations changes in rust-v0.131.0]] · Digest
 - 2026-05-18 · <span class="tl-product tl-p23">**Lovable**</span> · [[Changes/Lovable/2026-05-18-improved-github-integration|Improved GitHub integration]] · Change
-- 2026-05-18 · <span class="tl-product tl-p30">**OpenCode**</span> · [[Changes/OpenCode/2026-05-18-core-fix-plugin-tools-using-ask-so-tool-calls-complete-correctly|Core Fix plugin tools using ask so tool calls complete correctly]] · Change
 - 2026-05-15 · <span class="tl-product tl-p5">**Claude Code**</span> · [[Changes/Claude Code/2026-05-15-3-apps-and-integrations-changes-in-v2-1-143|3 Apps and Integrations changes in v2.1.143]] · Digest
 - 2026-05-15 · <span class="tl-product tl-p30">**OpenCode**</span> · [[Changes/OpenCode/2026-05-15-2-apps-and-integrations-changes-in-v1-15-0|2 Apps and Integrations changes in v1.15.0]] · Digest
 - 2026-05-15 · <span class="tl-product tl-p38">**Superwhisper**</span> · [[Changes/Superwhisper/2026-05-15-2-apps-and-integrations-changes-in-superwhisper-macos-2-14-0|2 Apps and Integrations changes in Superwhisper macOS 2.14.0]] · Digest
@@ -1333,6 +1451,7 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 - 2026-04-06 · <span class="tl-product tl-p16">**GitHub Copilot CLI**</span> · [[Changes/GitHub Copilot CLI/2026-04-06-2-apps-and-integrations-changes-in-v1-0-19|2 Apps and Integrations changes in v1.0.19]] · Digest
 - 2026-04-06 · <span class="tl-product tl-p30">**OpenCode**</span> · [[Changes/OpenCode/2026-04-06-extensions-fix-plugin-installs-from-npm-aliases-and-git-urls-including-windows-c|Extensions Fix plugin installs from npm aliases and git URLs, including Windows…]] · Change
 - 2026-04-04 · <span class="tl-product tl-p5">**Claude Code**</span> · [[Changes/Claude Code/2026-04-04-remote-control-session-names-now-use-your-hostname-as-the-default-prefix-e-g-myh|Remote Control session names now use your hostname as the default prefix…]] · Change
+- 2026-04-04 · <span class="tl-product tl-p16">**GitHub Copilot CLI**</span> · [[Changes/GitHub Copilot CLI/2026-04-04-add-notification-hook-event-that-fires-asynchronously-on-shell-completion-permis|Add notification hook event that fires asynchronously on shell completion…]] · Change
 - 2026-04-04 · <span class="tl-product tl-p30">**OpenCode**</span> · [[Changes/OpenCode/2026-04-04-3-apps-and-integrations-changes-in-v1-3-15-1|3 Apps and Integrations changes in v1.3.15 + 1]] · Digest
 - 2026-04-02 · <span class="tl-product tl-p2">**AnythingLLM**</span> · [[Changes/AnythingLLM/2026-04-02-2-apps-and-integrations-changes-in-v1-12-0|2 Apps and Integrations changes in v1.12.0]] · Digest
 - 2026-04-02 · <span class="tl-product tl-p5">**Claude Code**</span> · [[Changes/Claude Code/2026-04-02-4-apps-and-integrations-changes-in-v2-1-91|4 Apps and Integrations changes in v2.1.91]] · Digest
@@ -1353,7 +1472,6 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 - 2026-03-30 · <span class="tl-product tl-p31">**OpenHands**</span> · [[Changes/OpenHands/2026-03-30-added-support-for-hooks-by-xingyaoww-in-https-github-com-openhands-openhands-pul|Added support for hooks]] · Change
 - 2026-03-29 · <span class="tl-product tl-p30">**OpenCode**</span> · [[Changes/OpenCode/2026-03-29-8-apps-and-integrations-changes-in-v1-3-6-2|8 Apps and Integrations changes in v1.3.6 + 2]] · Digest
 - 2026-03-27 · <span class="tl-product tl-p3">**ChatGPT**</span> · [[Changes/ChatGPT/2026-03-27-we-re-rolling-out-updated-box-notion-linear-and-dropbox-apps-in-chatgpt-these-up-9f6ee9|Updated Box, Notion, Linear, and Dropbox apps]] · Change
-- 2026-03-27 · <span class="tl-product tl-p5">**Claude Code**</span> · [[Changes/Claude Code/2026-03-27-reduced-startup-event-loop-stalls-when-many-claude-ai-mcp-connectors-are-configu|Reduced startup event-loop stalls when many claude.ai MCP connectors are configured…]] · Change
 - 2026-03-27 · <span class="tl-product tl-p11">**Dify**</span> · [[Changes/Dify/2026-03-27-6-apps-and-integrations-changes-in-1-13-3|6 Apps and Integrations changes in 1.13.3]] · Digest
 - 2026-03-27 · <span class="tl-product tl-p33">**Raycast**</span> · [[Changes/Raycast/2026-03-27-2-apps-and-integrations-changes-in-raycast-macos-0-51|2 Apps and Integrations changes in Raycast macos 0.51]] · Digest
 - 2026-03-27 · <span class="tl-product tl-p33">**Raycast**</span> · [[Changes/Raycast/2026-03-27-clipboard-history-you-can-now-drag-and-drop-items-files-images-text-from-clipboa|Clipboard History: You can now drag and drop items (files, images, text)…]] · Change
@@ -1381,6 +1499,7 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 - 2026-03-17 · <span class="tl-product tl-p11">**Dify**</span> · [[Changes/Dify/2026-03-17-27-apps-and-integrations-changes-in-1-13-1|27 Apps and Integrations changes in 1.13.1]] · Digest
 - 2026-03-17 · <span class="tl-product tl-p15">**Gemini CLI**</span> · [[Changes/Gemini CLI/2026-03-17-4-apps-and-integrations-changes-in-v0-34-0|4 Apps and Integrations changes in v0.34.0]] · Digest
 - 2026-03-17 · <span class="tl-product tl-p16">**GitHub Copilot CLI**</span> · [[Changes/GitHub Copilot CLI/2026-03-17-add-experimental-sdk-session-apis-to-list-and-manage-skills-mcp-servers-and-plug|Add experimental SDK session APIs to list and manage skills, MCP servers…]] · Change
+- 2026-03-17 · <span class="tl-product tl-p16">**GitHub Copilot CLI**</span> · [[Changes/GitHub Copilot CLI/2026-03-17-add-subagentstart-hook-that-fires-when-a-subagent-is-spawned-with-support-for-in|Add subagentStart hook that fires when a subagent is spawned, with support…]] · Change
 - 2026-03-17 · <span class="tl-product tl-p27">**Ollama**</span> · [[Changes/Ollama/2026-03-17-docker-containers-spin-up-an-integration-as-a-pipeline-step-to-run-evals-test-pr|Docker/containers: spin up an integration as a pipeline step to run evals, test…]] · Change
 - 2026-03-16 · <span class="tl-product tl-p7">**Codex CLI**</span> · [[Changes/Codex CLI/2026-03-16-17-apps-and-integrations-changes-in-rust-v0-115-0|17 Apps and Integrations changes in rust-v0.115.0]] · Digest
 - 2026-03-16 · <span class="tl-product tl-p16">**GitHub Copilot CLI**</span> · [[Changes/GitHub Copilot CLI/2026-03-16-6-apps-and-integrations-changes-in-v1-0-6|6 Apps and Integrations changes in v1.0.6]] · Digest
@@ -1394,7 +1513,6 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 - 2026-03-11 · <span class="tl-product tl-p15">**Gemini CLI**</span> · [[Changes/Gemini CLI/2026-03-11-4-apps-and-integrations-changes-in-v0-33-0|4 Apps and Integrations changes in v0.33.0]] · Digest
 - 2026-03-11 · <span class="tl-product tl-p16">**GitHub Copilot CLI**</span> · [[Changes/GitHub Copilot CLI/2026-03-11-4-apps-and-integrations-changes-in-v1-0-4|4 Apps and Integrations changes in v1.0.4]] · Digest
 - 2026-03-11 · <span class="tl-product tl-p26">**Notion**</span> · [[Changes/Notion/2026-03-11-notion-ai-can-now-search-your-salesforce-data-accounts-leads-opportunities-and-c|Search Salesforce accounts, leads, opportunities, and contacts in Notion]] · Change
-- 2026-03-11 · <span class="tl-product tl-p41">**v0**</span> · [[Changes/v0/2026-03-11-added-one-click-marketplace-integration-installation-for-ios-app|Added one-click marketplace integration installation for iOS app]] · Change
 - 2026-03-10 · <span class="tl-product tl-p5">**Claude Code**</span> · [[Changes/Claude Code/2026-03-10-3-apps-and-integrations-changes-in-v2-1-72|3 Apps and Integrations changes in v2.1.72]] · Digest
 - 2026-03-10 · <span class="tl-product tl-p7">**Codex CLI**</span> · [[Changes/Codex CLI/2026-03-10-11-apps-and-integrations-changes-in-rust-v0-113-0|11 Apps and Integrations changes in rust-v0.113.0]] · Digest
 - 2026-03-09 · <span class="tl-product tl-p16">**GitHub Copilot CLI**</span> · [[Changes/GitHub Copilot CLI/2026-03-09-4-apps-and-integrations-changes-in-v1-0-3|4 Apps and Integrations changes in v1.0.3]] · Digest
@@ -1433,7 +1551,6 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 - 2026-02-25 · <span class="tl-product tl-p16">**GitHub Copilot CLI**</span> · [[Changes/GitHub Copilot CLI/2026-02-25-plugin-agents-specified-as-file-paths-in-plugin-json-load-correctly|Plugin agents specified as file paths in plugin.json load correctly]] · Change
 - 2026-02-25 · <span class="tl-product tl-p16">**GitHub Copilot CLI**</span> · [[Changes/GitHub Copilot CLI/2026-02-25-3-apps-and-integrations-changes-in-v0-0-417|3 Apps and Integrations changes in v0.0.417]] · Digest
 - 2026-02-24 · <span class="tl-product tl-p5">**Claude Code**</span> · [[Changes/Claude Code/2026-02-24-4-apps-and-integrations-changes-in-v2-1-51|4 Apps and Integrations changes in v2.1.51]] · Digest
-- 2026-02-24 · <span class="tl-product tl-p6">**Cline**</span> · [[Changes/Cline/2026-02-24-add-mcp-enterprise-configuration-details|Add MCP enterprise configuration details]] · Change
 - 2026-02-24 · <span class="tl-product tl-p6">**Cline**</span> · [[Changes/Cline/2026-02-24-added-cline-sdk-api-interface-for-programmatic-access-to-cline-features-and-tool|Added Cline SDK API interface for programmatic access to Cline features and tools…]] · Change
 - 2026-02-24 · <span class="tl-product tl-p16">**GitHub Copilot CLI**</span> · [[Changes/GitHub Copilot CLI/2026-02-24-block-third-party-mcp-servers-when-the-copilot-mcp-policy-does-not-allow-them|Block third-party MCP servers when the Copilot MCP policy does not allow them]] · Change
 - 2026-02-24 · <span class="tl-product tl-p30">**OpenCode**</span> · [[Changes/OpenCode/2026-02-24-3-apps-and-integrations-changes-in-v1-2-11|3 Apps and Integrations changes in v1.2.11]] · Digest
@@ -1538,7 +1655,6 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 - 2026-01-20 · <span class="tl-product tl-p16">**GitHub Copilot CLI**</span> · [[Changes/GitHub Copilot CLI/2026-01-20-enable-all-github-mcp-tools-flag-now-enables-read-write-github-mcp-tools|--enable-all-github-mcp-tools flag now enables read-write GitHub MCP tools]] · Change
 - 2026-01-20 · <span class="tl-product tl-p30">**OpenCode**</span> · [[Changes/OpenCode/2026-01-20-core-ensure-truncation-handling-applies-to-mcp-servers|Core Ensure truncation handling applies to MCP servers]] · Change
 - 2026-01-19 · <span class="tl-product tl-p30">**OpenCode**</span> · [[Changes/OpenCode/2026-01-19-extensions-add-use-github-token-to-example|Extensions Add use_github_token to example]] · Change
-- 2026-01-16 · <span class="tl-product tl-p7">**Codex CLI**</span> · [[Changes/Codex CLI/2026-01-16-accepting-an-mcp-elicitation-now-sends-an-empty-json-payload-instead-of-null-to|Accepting an MCP elicitation now sends an empty JSON payload instead of null…]] · Change
 - 2026-01-16 · <span class="tl-product tl-p7">**Codex CLI**</span> · [[Changes/Codex CLI/2026-01-16-3-apps-and-integrations-changes-in-rust-v0-87-0|3 Apps and Integrations changes in rust-v0.87.0]] · Digest
 - 2026-01-16 · <span class="tl-product tl-p16">**GitHub Copilot CLI**</span> · [[Changes/GitHub Copilot CLI/2026-01-16-mcp-servers-now-start-correctly-for-custom-agents|MCP servers now start correctly for custom agents]] · Change
 - 2026-01-16 · <span class="tl-product tl-p30">**OpenCode**</span> · [[Changes/OpenCode/2026-01-16-core-reinstall-plugins-when-cache-module-is-missing|Core Reinstall plugins when cache module is missing]] · Change
@@ -1578,7 +1694,7 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 </details>
 
 <details class="disclosure">
-<summary>2025 · 444 entries (Aider 1 · AnythingLLM 8 · ChatGPT 10 · Claude Code 1 · Cline 42 · Codex CLI 32 · Cursor 16 · Devin 34 · Dify 30 · ElevenLabs 53 · Gamma 3 · Gemini 3 · Gemini CLI 32 · GitHub Copilot CLI 9 · Google Antigravity 1 · Granola 1 · LM Studio 5 · Lovable 18 · Manus 1 · Notion 7 · Ollama 3 · Open WebUI 28 · OpenCode 5 · OpenHands 16 · Raycast 24 · Recraft 1 · Replit 39 · Runway 2 · Superwhisper 1 · Synthesia 1 · Windsurf 11 · v0 6)</summary>
+<summary>2025 · 424 entries (Aider 1 · AnythingLLM 7 · ChatGPT 10 · Claude Code 1 · Cline 41 · Codex CLI 32 · Cursor 16 · Devin 34 · Dify 30 · ElevenLabs 40 · Gamma 3 · Gemini 3 · Gemini CLI 32 · GitHub Copilot CLI 9 · Google Antigravity 1 · Granola 1 · LM Studio 5 · Lovable 16 · Manus 1 · Notion 7 · Ollama 3 · Open WebUI 27 · OpenCode 5 · OpenHands 15 · Raycast 23 · Recraft 1 · Replit 40 · Runway 2 · Superwhisper 1 · Synthesia 1 · Windsurf 10 · v0 6)</summary>
 
 **2025-12**
 
@@ -1592,7 +1708,6 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 - 2025-12-18 · <span class="tl-product tl-p3">**ChatGPT**</span> · [[Changes/ChatGPT/2025-12-18-you-can-now-browse-and-add-approved-apps-in-the-new-app-directory-apps-let-you-w|Introducing the app directory in ChatGPT]] · Launch
 - 2025-12-16 · <span class="tl-product tl-p14">**Gemini**</span> · [[Changes/Gemini/2025-12-16-introducing-a-new-kind-of-gem|Introducing a new kind of Gem]] · Launch
 - 2025-12-16 · <span class="tl-product tl-p41">**v0**</span> · [[Changes/v0/2025-12-16-you-can-now-connect-v0-to-your-linear-workspace-and-build-straight-from-your-bac|Connect v0 to your Linear workspace and build straight from your backlog]] · Change
-- 2025-12-15 · <span class="tl-product tl-p12">**ElevenLabs**</span> · [[Changes/ElevenLabs/2025-12-15-sdk-releases|SDK Releases]] · Launch
 - 2025-12-15 · <span class="tl-product tl-p12">**ElevenLabs**</span> · [[Changes/ElevenLabs/2025-12-15-whatsapp-integration|WhatsApp Integration]] · Launch
 - 2025-12-15 · <span class="tl-product tl-p12">**ElevenLabs**</span> · [[Changes/ElevenLabs/2025-12-15-whatsapp-integration-fdcc9d|WhatsApp Integration]] · Launch
 - 2025-12-12 · <span class="tl-product tl-p10">**Devin**</span> · [[Changes/Devin/2025-12-12-microsoft-teams-integration|Microsoft Teams Integration]] · Launch
@@ -1604,7 +1719,6 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 - 2025-12-10 · <span class="tl-product tl-p23">**Lovable**</span> · [[Changes/Lovable/2025-12-10-connectors-hub-formerly-integrations|Connectors hub (formerly Integrations)]] · Launch
 - 2025-12-10 · <span class="tl-product tl-p40">**Windsurf**</span> · [[Changes/Windsurf/2025-12-10-mcp-servers|MCP Servers]] · Launch
 - 2025-12-10 · <span class="tl-product tl-p40">**Windsurf**</span> · [[Changes/Windsurf/2025-12-10-cascade-hooks-on-user-prompts|Cascade Hooks on User Prompts]] · Launch
-- 2025-12-08 · <span class="tl-product tl-p12">**ElevenLabs**</span> · [[Changes/ElevenLabs/2025-12-08-sdk-releases|SDK Releases]] · Launch
 - 2025-12-08 · <span class="tl-product tl-p12">**ElevenLabs**</span> · [[Changes/ElevenLabs/2025-12-08-javascript-sdk|JavaScript SDK]] · Launch
 - 2025-12-08 · <span class="tl-product tl-p12">**ElevenLabs**</span> · [[Changes/ElevenLabs/2025-12-08-python-sdk|Python SDK]] · Launch
 - 2025-12-05 · <span class="tl-product tl-p10">**Devin**</span> · [[Changes/Devin/2025-12-05-data-analyst-devin-dana|Data Analyst Devin (Dana)]] · Launch
@@ -1619,7 +1733,6 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 - 2025-11-26 · <span class="tl-product tl-p23">**Lovable**</span> · [[Changes/Lovable/2025-11-26-integrations-hub|Integrations hub]] · Launch
 - 2025-11-21 · <span class="tl-product tl-p10">**Devin**</span> · [[Changes/Devin/2025-11-21-mcp-usage-tracking-for-enterprises|MCP Usage Tracking for Enterprises]] · Launch
 - 2025-11-21 · <span class="tl-product tl-p12">**ElevenLabs**</span> · [[Changes/ElevenLabs/2025-11-21-packages|Packages]] · Launch
-- 2025-11-21 · <span class="tl-product tl-p12">**ElevenLabs**</span> · [[Changes/ElevenLabs/2025-11-21-sdk-releases|SDK Releases]] · Launch
 - 2025-11-21 · <span class="tl-product tl-p35">**Replit**</span> · [[Changes/Replit/2025-11-21-enterprise-data-warehouse-connectors|Enterprise data warehouse connectors]] · Expansion
 - 2025-11-21 · <span class="tl-product tl-p35">**Replit**</span> · [[Changes/Replit/2025-11-21-enhanced-atlassian-connectors|Enhanced Atlassian connectors]] · Launch
 - 2025-11-21 · <span class="tl-product tl-p35">**Replit**</span> · [[Changes/Replit/2025-11-21-new-connector-todoist|New connector: Todoist]] · Launch
@@ -1627,16 +1740,14 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 - 2025-11-18 · <span class="tl-product tl-p24">**Manus**</span> · [[Changes/Manus/2025-11-18-manus-can-now-perform-tasks-directly-in-your-browser-autonomously-it-securely-wo|Introducing Manus Browser Operator]] · Launch
 - 2025-11-17 · <span class="tl-product tl-p26">**Notion**</span> · [[Changes/Notion/2025-11-17-search-private-slack-messages|Search private Slack messages]] · Launch
 - 2025-11-16 · <span class="tl-product tl-p35">**Replit**</span> · [[Changes/Replit/2025-11-16-azure-marketplace-integration|Azure Marketplace integration]] · Launch
-- 2025-11-13 · <span class="tl-product tl-p40">**Windsurf**</span> · [[Changes/Windsurf/2025-11-13-cascade-hooks|Cascade Hooks]] · Launch
 - 2025-11-13 · <span class="tl-product tl-p40">**Windsurf**</span> · [[Changes/Windsurf/2025-11-13-mcp-improvements|MCP Improvements]] · Launch
 - 2025-11-12 · <span class="tl-product tl-p12">**ElevenLabs**</span> · [[Changes/ElevenLabs/2025-11-12-api-integration-triggers|API Integration Triggers]] · Launch
-- 2025-11-12 · <span class="tl-product tl-p12">**ElevenLabs**</span> · [[Changes/ElevenLabs/2025-11-12-sdk-releases|SDK Releases]] · Launch
 - 2025-11-07 · <span class="tl-product tl-p10">**Devin**</span> · [[Changes/Devin/2025-11-07-redshift-mcp-production-ready|Redshift MCP Production Ready]] · Launch
 - 2025-11-07 · <span class="tl-product tl-p35">**Replit**</span> · [[Changes/Replit/2025-11-07-connectors-support-for-remixing|Connectors support for remixing]] · Launch
 - 2025-11-05 · <span class="tl-product tl-p12">**ElevenLabs**</span> · [[Changes/ElevenLabs/2025-11-05-twilio-integration|Twilio Integration]] · Launch
 - 2025-11-05 · <span class="tl-product tl-p12">**ElevenLabs**</span> · [[Changes/ElevenLabs/2025-11-05-python-sdk|Python SDK]] · Launch
+- 2025-11-05 · <span class="tl-product tl-p12">**ElevenLabs**</span> · [[Changes/ElevenLabs/2025-11-05-android-sdk|Android SDK]] · Launch
 - 2025-11-05 · <span class="tl-product tl-p12">**ElevenLabs**</span> · [[Changes/ElevenLabs/2025-11-05-mcp-servers|MCP Servers]] · Launch
-- 2025-11-05 · <span class="tl-product tl-p12">**ElevenLabs**</span> · [[Changes/ElevenLabs/2025-11-05-sdk-releases|SDK Releases]] · Launch
 - 2025-11-05 · <span class="tl-product tl-p12">**ElevenLabs**</span> · [[Changes/ElevenLabs/2025-11-05-javascript-sdk|JavaScript SDK]] · Launch
 - 2025-11-05 · <span class="tl-product tl-p12">**ElevenLabs**</span> · [[Changes/ElevenLabs/2025-11-05-mcp-tool-configuration|MCP Tool Configuration]] · Launch
 - 2025-11-05 · <span class="tl-product tl-p23">**Lovable**</span> · [[Changes/Lovable/2025-11-05-lovable-shopify-integration|Lovable × Shopify Integration]] · Launch
@@ -1650,21 +1761,16 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 - 2025-10-31 · <span class="tl-product tl-p35">**Replit**</span> · [[Changes/Replit/2025-10-31-zendesk-connector|Zendesk connector]] · Launch
 - 2025-10-31 · <span class="tl-product tl-p35">**Replit**</span> · [[Changes/Replit/2025-10-31-agentmail-connector|Agentmail connector]] · Launch
 - 2025-10-27 · <span class="tl-product tl-p12">**ElevenLabs**</span> · [[Changes/ElevenLabs/2025-10-27-mcp-servers|MCP Servers]] · Launch
-- 2025-10-27 · <span class="tl-product tl-p12">**ElevenLabs**</span> · [[Changes/ElevenLabs/2025-10-27-sdk-releases|SDK Releases]] · Launch
 - 2025-10-27 · <span class="tl-product tl-p12">**ElevenLabs**</span> · [[Changes/ElevenLabs/2025-10-27-python-sdk|Python SDK]] · Launch
 - 2025-10-27 · <span class="tl-product tl-p12">**ElevenLabs**</span> · [[Changes/ElevenLabs/2025-10-27-javascript-sdk|JavaScript SDK]] · Launch
 - 2025-10-24 · <span class="tl-product tl-p10">**Devin**</span> · [[Changes/Devin/2025-10-24-searchable-channel-dropdown|Searchable Channel Dropdown]] · Launch
-- 2025-10-20 · <span class="tl-product tl-p12">**ElevenLabs**</span> · [[Changes/ElevenLabs/2025-10-20-sdk-releases|SDK Releases]] · Launch
 - 2025-10-17 · <span class="tl-product tl-p10">**Devin**</span> · [[Changes/Devin/2025-10-17-gitlab-ci-cd-integration|GitLab CI/CD Integration]] · Launch
 - 2025-10-17 · <span class="tl-product tl-p35">**Replit**</span> · [[Changes/Replit/2025-10-17-build-mode-redesign-for-react-apps|Build mode redesign for React apps]] · Launch
 - 2025-10-17 · <span class="tl-product tl-p35">**Replit**</span> · [[Changes/Replit/2025-10-17-clickup-integration|ClickUp integration]] · Launch
 - 2025-10-15 · <span class="tl-product tl-p27">**Ollama**</span> · [[Changes/Ollama/2025-10-15-experimental-support-for-vulkan-is-now-available-when-you-build-locally-from-sou|Experimental support for Vulkan is now available when you build locally from source]] · Launch
-- 2025-10-14 · <span class="tl-product tl-p12">**ElevenLabs**</span> · [[Changes/ElevenLabs/2025-10-14-sdk-releases|SDK Releases]] · Launch
 - 2025-10-07 · <span class="tl-product tl-p12">**ElevenLabs**</span> · [[Changes/ElevenLabs/2025-10-07-javascript-sdk|JavaScript SDK]] · Launch
 - 2025-10-07 · <span class="tl-product tl-p12">**ElevenLabs**</span> · [[Changes/ElevenLabs/2025-10-07-python-sdk|Python SDK]] · Launch
-- 2025-10-07 · <span class="tl-product tl-p12">**ElevenLabs**</span> · [[Changes/ElevenLabs/2025-10-07-sdk-releases|SDK Releases]] · Launch
 - 2025-10-07 · <span class="tl-product tl-p12">**ElevenLabs**</span> · [[Changes/ElevenLabs/2025-10-07-mcp-server|MCP Server]] · Launch
-- 2025-10-06 · <span class="tl-product tl-p23">**Lovable**</span> · [[Changes/Lovable/2025-10-06-turn-your-files-into-apps|Turn your files into apps]] · Launch
 - 2025-10-06 · <span class="tl-product tl-p23">**Lovable**</span> · [[Changes/Lovable/2025-10-06-stripe-integration|Stripe integration]] · Launch
 - 2025-10-03 · <span class="tl-product tl-p35">**Replit**</span> · [[Changes/Replit/2025-10-03-connectors-platform-launch|Connectors platform launch]] · Launch
 - 2025-10-03 · <span class="tl-product tl-p35">**Replit**</span> · [[Changes/Replit/2025-10-03-git-source-control-enhancements|Git source control enhancements]] · Launch
@@ -1675,30 +1781,24 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 
 - 2025-09-29 · <span class="tl-product tl-p12">**ElevenLabs**</span> · [[Changes/ElevenLabs/2025-09-29-javascript-sdk|JavaScript SDK]] · Launch
 - 2025-09-29 · <span class="tl-product tl-p12">**ElevenLabs**</span> · [[Changes/ElevenLabs/2025-09-29-packages|Packages]] · Launch
-- 2025-09-29 · <span class="tl-product tl-p12">**ElevenLabs**</span> · [[Changes/ElevenLabs/2025-09-29-sdk-releases|SDK Releases]] · Launch
 - 2025-09-26 · <span class="tl-product tl-p10">**Devin**</span> · [[Changes/Devin/2025-09-26-bitbucket-integration-beta|Bitbucket Integration (Beta)]] · Launch
 - 2025-09-26 · <span class="tl-product tl-p10">**Devin**</span> · [[Changes/Devin/2025-09-26-mcp-observability-for-enterprises|MCP Observability for Enterprises]] · Expansion
 - 2025-09-22 · <span class="tl-product tl-p12">**ElevenLabs**</span> · [[Changes/ElevenLabs/2025-09-22-deprecated-endpoints|Deprecated Endpoints]] · Policy
 - 2025-09-22 · <span class="tl-product tl-p12">**ElevenLabs**</span> · [[Changes/ElevenLabs/2025-09-22-javascript-sdk|JavaScript SDK]] · Launch
 - 2025-09-22 · <span class="tl-product tl-p12">**ElevenLabs**</span> · [[Changes/ElevenLabs/2025-09-22-python-sdk|Python SDK]] · Launch
 - 2025-09-22 · <span class="tl-product tl-p12">**ElevenLabs**</span> · [[Changes/ElevenLabs/2025-09-22-new-endpoints|New Endpoints]] · Policy
-- 2025-09-22 · <span class="tl-product tl-p12">**ElevenLabs**</span> · [[Changes/ElevenLabs/2025-09-22-sdk-releases|SDK Releases]] · Launch
 - 2025-09-19 · <span class="tl-product tl-p35">**Replit**</span> · [[Changes/Replit/2025-09-19-mobile-connectors-support|Mobile connectors support]] · Launch
 - 2025-09-18 · <span class="tl-product tl-p26">**Notion**</span> · [[Changes/Notion/2025-09-18-notion-s-mcp-ecosystem-just-got-bigger|Notion’s MCP ecosystem just got bigger]] · Launch
 - 2025-09-15 · <span class="tl-product tl-p12">**ElevenLabs**</span> · [[Changes/ElevenLabs/2025-09-15-packages|Packages]] · Launch
 - 2025-09-15 · <span class="tl-product tl-p12">**ElevenLabs**</span> · [[Changes/ElevenLabs/2025-09-15-mcp-server|MCP Server]] · Launch
-- 2025-09-15 · <span class="tl-product tl-p12">**ElevenLabs**</span> · [[Changes/ElevenLabs/2025-09-15-sdk-releases|SDK Releases]] · Launch
 - 2025-09-12 · <span class="tl-product tl-p8">**Cursor**</span> · [[Changes/Cursor/2025-09-12-mcp-resources-support|MCP Resources support]] · Launch
 - 2025-09-12 · <span class="tl-product tl-p10">**Devin**</span> · [[Changes/Devin/2025-09-12-integrations-page-access|Integrations page access]] · Launch
 - 2025-09-12 · <span class="tl-product tl-p10">**Devin**</span> · [[Changes/Devin/2025-09-12-slack-ux-improvements|Slack UX improvements]] · Launch
 - 2025-09-12 · <span class="tl-product tl-p35">**Replit**</span> · [[Changes/Replit/2025-09-12-app-connectors-and-integrations|App connectors and integrations]] · Launch
 - 2025-09-08 · <span class="tl-product tl-p12">**ElevenLabs**</span> · [[Changes/ElevenLabs/2025-09-08-mcp-server|MCP Server]] · Launch
-- 2025-09-08 · <span class="tl-product tl-p12">**ElevenLabs**</span> · [[Changes/ElevenLabs/2025-09-08-sdk-releases|SDK Releases]] · Launch
 - 2025-09-05 · <span class="tl-product tl-p10">**Devin**</span> · [[Changes/Devin/2025-09-05-enhanced-mcp-configuration|Enhanced MCP Configuration]] · Launch
 - 2025-09-05 · <span class="tl-product tl-p35">**Replit**</span> · [[Changes/Replit/2025-09-05-gcp-marketplace-integration|GCP Marketplace integration]] · Launch
-- 2025-09-01 · <span class="tl-product tl-p12">**ElevenLabs**</span> · [[Changes/ElevenLabs/2025-09-01-sdk-releases|SDK Releases]] · Launch
 - 2025-09-01 · <span class="tl-product tl-p12">**ElevenLabs**</span> · [[Changes/ElevenLabs/2025-09-01-mcp-server|MCP Server]] · Launch
-- 2025-09-01 · <span class="tl-product tl-p23">**Lovable**</span> · [[Changes/Lovable/2025-09-01-smarter-seo-for-new-apps|Smarter SEO for new apps]] · Launch
 
 **2025-08**
 
@@ -1744,6 +1844,7 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 
 - 2025-05-30 · <span class="tl-product tl-p35">**Replit**</span> · [[Changes/Replit/2025-05-30-stripe-checkout-release|Stripe Checkout release]] · Launch
 - 2025-05-22 · <span class="tl-product tl-p10">**Devin**</span> · [[Changes/Devin/2025-05-22-deepwiki-mcp-server|DeepWiki MCP Server]] · Launch
+- 2025-05-16 · <span class="tl-product tl-p35">**Replit**</span> · [[Changes/Replit/2025-05-16-scim-for-enterprise-customers|SCIM for Enterprise customers]] · Launch
 - 2025-05-15 · <span class="tl-product tl-p3">**ChatGPT**</span> · [[Changes/ChatGPT/2025-05-15-the-github-connector-is-now-available-globally-to-plus-pro-team-users-including|GitHub connector for deep research]] · Expansion
 - 2025-05-15 · <span class="tl-product tl-p8">**Cursor**</span> · [[Changes/Cursor/2025-05-15-refreshed-inline-edit-cmd-ctrl-k-with-agent-integration|Refreshed Inline Edit (Cmd/Ctrl+K) with Agent integration]] · Launch
 - 2025-05-15 · <span class="tl-product tl-p10">**Devin**</span> · [[Changes/Devin/2025-05-15-upgrades-to-linear-jira-integrations|Upgrades to Linear & Jira Integrations]] · Launch
@@ -1751,6 +1852,7 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 - 2025-05-09 · <span class="tl-product tl-p35">**Replit**</span> · [[Changes/Replit/2025-05-09-paypal-checkout-integration|PayPal checkout integration]] · Launch
 - 2025-05-09 · <span class="tl-product tl-p35">**Replit**</span> · [[Changes/Replit/2025-05-09-notion-integration|Notion integration]] · Launch
 - 2025-05-07 · <span class="tl-product tl-p40">**Windsurf**</span> · [[Changes/Windsurf/2025-05-07-cascade-plugins|Cascade Plugins]] · Launch
+- 2025-05-06 · <span class="tl-product tl-p40">**Windsurf**</span> · [[Changes/Windsurf/2025-05-06-teams-windsurf-reviews|Teams: Windsurf Reviews]] · Launch
 
 **2025-04**
 
@@ -1759,7 +1861,6 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 - 2025-04-11 · <span class="tl-product tl-p35">**Replit**</span> · [[Changes/Replit/2025-04-11-app-idea-generator-for-logged-out-visitors|App idea generator for logged-out visitors]] · Launch
 - 2025-04-08 · <span class="tl-product tl-p10">**Devin**</span> · [[Changes/Devin/2025-04-08-our-native-linear-integration-is-now-available-turn-tickets-into-prs-by-launchin|Our native Linear integration is now available!]] · Launch
 - 2025-04-07 · <span class="tl-product tl-p12">**ElevenLabs**</span> · [[Changes/ElevenLabs/2025-04-07-text-to-speech|Text to speech]] · Launch
-- 2025-04-02 · <span class="tl-product tl-p40">**Windsurf**</span> · [[Changes/Windsurf/2025-04-02-misc|Misc]] · Launch
 
 **2025-03**
 
@@ -1787,7 +1888,7 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 - 2025-01-03 · <span class="tl-product tl-p35">**Replit**</span> · [[Changes/Replit/2025-01-03-react-by-default|React by default]] · Launch
 
 <details class="disclosure">
-<summary>Fixes, digests and other changes · 274 (Aider 1 · AnythingLLM 8 · ChatGPT 7 · Claude Code 1 · Cline 41 · Codex CLI 31 · Cursor 11 · Devin 7 · Dify 30 · Gamma 3 · Gemini CLI 32 · GitHub Copilot CLI 9 · Google Antigravity 1 · Granola 1 · LM Studio 5 · Lovable 4 · Notion 1 · Ollama 2 · Open WebUI 28 · OpenCode 4 · OpenHands 16 · Raycast 20 · Recraft 1 · Runway 2 · Superwhisper 1 · Synthesia 1 · Windsurf 2 · v0 4)</summary>
+<summary>Fixes, digests and other changes · 269 (Aider 1 · AnythingLLM 7 · ChatGPT 7 · Claude Code 1 · Cline 40 · Codex CLI 31 · Cursor 11 · Devin 7 · Dify 30 · Gamma 3 · Gemini CLI 32 · GitHub Copilot CLI 9 · Google Antigravity 1 · Granola 1 · LM Studio 5 · Lovable 4 · Notion 1 · Ollama 2 · Open WebUI 27 · OpenCode 4 · OpenHands 15 · Raycast 19 · Recraft 1 · Runway 2 · Superwhisper 1 · Synthesia 1 · Windsurf 2 · v0 4)</summary>
 
 **2025-12**
 
@@ -1888,7 +1989,6 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 - 2025-10-09 · <span class="tl-product tl-p2">**AnythingLLM**</span> · [[Changes/AnythingLLM/2025-10-09-2-apps-and-integrations-changes-in-v1-9-0|2 Apps and Integrations changes in v1.9.0]] · Digest
 - 2025-10-09 · <span class="tl-product tl-p3">**ChatGPT**</span> · [[Changes/ChatGPT/2025-10-09-we-re-adding-notion-and-linear-as-synced-connectors-for-pro-users-so-you-can-sec|Adding Notion & Linear synced connectors]] · Change
 - 2025-10-09 · <span class="tl-product tl-p7">**Codex CLI**</span> · [[Changes/Codex CLI/2025-10-09-6-apps-and-integrations-changes-in-rust-v0-46-0|6 Apps and Integrations changes in rust-v0.46.0]] · Digest
-- 2025-10-08 · <span class="tl-product tl-p6">**Cline**</span> · [[Changes/Cline/2025-10-08-move-mcp-marketplace-catalog-from-global-state-to-disk-cache-by-celestial-vault|Move MCP marketplace catalog from global state to disk cache]] · Change
 - 2025-10-08 · <span class="tl-product tl-p16">**GitHub Copilot CLI**</span> · [[Changes/GitHub Copilot CLI/2025-10-08-added-validation-for-mcp-server-names-fixes-https-github-com-github-copilot-cli|Added validation for MCP server names…]] · Change
 - 2025-10-07 · <span class="tl-product tl-p15">**Gemini CLI**</span> · [[Changes/Gemini CLI/2025-10-07-14-apps-and-integrations-changes-in-v0-8-0|14 Apps and Integrations changes in v0.8.0]] · Digest
 - 2025-10-07 · <span class="tl-product tl-p28">**Open WebUI**</span> · [[Changes/Open WebUI/2025-10-07-3-apps-and-integrations-changes-in-v0-6-33|3 Apps and Integrations changes in v0.6.33]] · Digest
@@ -1988,7 +2088,6 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 - 2025-07-02 · <span class="tl-product tl-p11">**Dify**</span> · [[Changes/Dify/2025-07-02-7-apps-and-integrations-changes-in-1-5-1|7 Apps and Integrations changes in 1.5.1]] · Digest
 - 2025-07-02 · <span class="tl-product tl-p15">**Gemini CLI**</span> · [[Changes/Gemini CLI/2025-07-02-add-excludedtools-to-extensions-by-scidomino-in-https-github-com-google-gemini-g|Add excludedTools to extensions]] · Change
 - 2025-07-02 · <span class="tl-product tl-p27">**Ollama**</span> · [[Changes/Ollama/2025-07-02-add-nativemind-to-community-integrations-by-xukecheng-in-https-github-com-ollama|Add NativeMind to Community Integrations]] · Change
-- 2025-07-02 · <span class="tl-product tl-p31">**OpenHands**</span> · [[Changes/OpenHands/2025-07-02-disabled-jupyter-plugin-by-default-in-cli-runtime-by-li-boxuan-in-https-github-c|Disabled Jupyter plugin by default in CLI runtime]] · Change
 - 2025-07-01 · <span class="tl-product tl-p15">**Gemini CLI**</span> · [[Changes/Gemini CLI/2025-07-01-feat-add-support-to-remote-mcp-servers-for-custom-http-headers-by-aspiers-in-htt|feat: add support to remote MCP servers for custom HTTP headers]] · Change
 
 **2025-06**
@@ -2029,7 +2128,6 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 - 2025-05-15 · <span class="tl-product tl-p11">**Dify**</span> · [[Changes/Dify/2025-05-15-5-apps-and-integrations-changes-in-1-4-0|5 Apps and Integrations changes in 1.4.0]] · Digest
 - 2025-05-12 · <span class="tl-product tl-p31">**OpenHands**</span> · [[Changes/OpenHands/2025-05-12-2-apps-and-integrations-changes-in-0-38-0|2 Apps and Integrations changes in 0.38.0]] · Digest
 - 2025-05-10 · <span class="tl-product tl-p28">**Open WebUI**</span> · [[Changes/Open WebUI/2025-05-10-external-reranker-support-for-knowledge-base-search-supercharge-your-retrieval-a|🏆 External Reranker Support for Knowledge Base Search]] · Change
-- 2025-05-10 · <span class="tl-product tl-p28">**Open WebUI**</span> · [[Changes/Open WebUI/2025-05-10-external-reranker-integration-functionality-restored-external-reranker-integrati|🤖 External Reranker Integration Functionality Restored]] · Change
 - 2025-05-08 · <span class="tl-product tl-p33">**Raycast**</span> · [[Changes/Raycast/2025-05-08-3-apps-and-integrations-changes-in-raycast-macos-v1-1-98-0|3 Apps and Integrations changes in Raycast macos-v1 1.98.0]] · Digest
 - 2025-05-08 · <span class="tl-product tl-p33">**Raycast**</span> · [[Changes/Raycast/2025-05-08-raycast-now-includes-integration-with-the-model-context-protocol-mcp-you-can-ins|Raycast now includes integration with the Model Context Protocol (MCP)]] · Change
 - 2025-05-06 · <span class="tl-product tl-p2">**AnythingLLM**</span> · [[Changes/AnythingLLM/2025-05-06-4-apps-and-integrations-changes-in-v1-8-1|4 Apps and Integrations changes in v1.8.1]] · Digest
@@ -2048,7 +2146,6 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 - 2025-04-16 · <span class="tl-product tl-p31">**OpenHands**</span> · [[Changes/OpenHands/2025-04-16-added-support-for-mcp-servers-natively-via-codeactagent-by-ducphamle2-in-https-g|Added support for MCP servers natively via CodeActAgent]] · Change
 - 2025-04-13 · <span class="tl-product tl-p28">**Open WebUI**</span> · [[Changes/Open WebUI/2025-04-13-openapi-yaml-format-support-external-tools-can-now-use-yaml-format-openapi-specs|📄 OpenAPI YAML Format Support]] · Change
 - 2025-04-12 · <span class="tl-product tl-p6">**Cline**</span> · [[Changes/Cline/2025-04-12-add-settings-button-to-mcp-popover-to-easily-modify-installed-servers|Add settings button to MCP popover to easily modify installed servers]] · Change
-- 2025-04-10 · <span class="tl-product tl-p33">**Raycast**</span> · [[Changes/Raycast/2025-04-10-following-snippets-we-re-now-releasing-the-first-iteration-of-quicklinks-a-power|Following snippets, we’re now releasing the first iteration of Quicklinks]] · Change
 - 2025-04-09 · <span class="tl-product tl-p11">**Dify**</span> · [[Changes/Dify/2025-04-09-6-apps-and-integrations-changes-in-1-2-0|6 Apps and Integrations changes in 1.2.0]] · Digest
 - 2025-04-09 · <span class="tl-product tl-p33">**Raycast**</span> · [[Changes/Raycast/2025-04-09-quit-all-apps-except-frontmost-improved-handling-when-finder-or-raycast-are-fron|Quit All Apps Except Frontmost]] · Change
 - 2025-04-08 · <span class="tl-product tl-p6">**Cline**</span> · [[Changes/Cline/2025-04-08-add-modal-in-the-chat-area-to-more-easily-enable-or-disable-mcp-servers|Add modal in the chat area to more easily enable or disable MCP servers]] · Change
@@ -2091,7 +2188,6 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 **2025-01**
 
 - 2025-01-30 · <span class="tl-product tl-p6">**Cline**</span> · [[Changes/Cline/2025-01-30-add-advanced-settings-to-remove-mcp-prompts-from-requests-to-save-tokens-enable|Add Advanced Settings to remove MCP prompts from requests to save tokens…]] · Change
-- 2025-01-29 · <span class="tl-product tl-p2">**AnythingLLM**</span> · [[Changes/AnythingLLM/2025-01-29-breakout-latex-plugin-for-delims-by-timothycarambat-in-https-github-com-mintplex|breakout latex plugin for delims]] · Change
 - 2025-01-29 · <span class="tl-product tl-p31">**OpenHands**</span> · [[Changes/OpenHands/2025-01-29-improved-performance-of-github-api-integration-by-using-modern-async-http-client|Improved performance of GitHub API integration by using modern async HTTP client]] · Change
 - 2025-01-28 · <span class="tl-product tl-p23">**Lovable**</span> · [[Changes/Lovable/2025-01-28-support-for-resend-has-improved-with-the-transition-to-the-node-sdk|Support for Resend has improved with the transition to the Node SDK]] · Change
 - 2025-01-21 · <span class="tl-product tl-p6">**Cline**</span> · [[Changes/Cline/2025-01-21-add-on-off-toggle-for-mcp-servers-to-disable-them-when-not-in-use-and-auto-appro|Add on/off toggle for MCP servers to disable them when not in use, and auto-approve…]] · Change
@@ -2104,7 +2200,7 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 </details>
 
 <details class="disclosure">
-<summary>2024 · 101 entries (Aider 1 · AnythingLLM 5 · ChatGPT 2 · Cline 3 · Cursor 3 · Descript 1 · Devin 7 · Dify 32 · Gemini 2 · Lovable 1 · Notion 5 · Ollama 1 · Open WebUI 16 · OpenHands 8 · Raycast 9 · Replit 4 · Superwhisper 1)</summary>
+<summary>2024 · 99 entries (Aider 1 · AnythingLLM 5 · ChatGPT 2 · Cline 3 · Cursor 3 · Descript 1 · Devin 7 · Dify 31 · Gemini 1 · Lovable 1 · Notion 5 · Ollama 1 · Open WebUI 16 · OpenHands 8 · Raycast 9 · Replit 4 · Superwhisper 1)</summary>
 
 **2024-12**
 
@@ -2114,17 +2210,12 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 - 2024-12-13 · <span class="tl-product tl-p35">**Replit**</span> · [[Changes/Replit/2024-12-13-build-beautiful-apps|Build Beautiful Apps]] · Launch
 - 2024-12-05 · <span class="tl-product tl-p26">**Notion**</span> · [[Changes/Notion/2024-12-05-get-answers-from-github-beta|Get answers from GitHub Beta]] · Launch
 - 2024-12-04 · <span class="tl-product tl-p33">**Raycast**</span> · [[Changes/Raycast/2024-12-04-manage-auto-quits|Manage Auto Quits]] · Launch
-- 2024-12-03 · <span class="tl-product tl-p11">**Dify**</span> · [[Changes/Dify/2024-12-03-you-can-now-use-github-com-links-directly-for-dsls-instead-of-relying-on-raw-git|Use github.com links directly for DSLs instead of relying on raw.githubusercontent.com]] · Change
 - 2024-12-03 · <span class="tl-product tl-p23">**Lovable**</span> · [[Changes/Lovable/2024-12-03-introducing-feedback-lovable-dev-for-feature-and-integration-request|Introducing feedback.lovable.dev for feature and integration request]] · Launch
 - 2024-12-02 · <span class="tl-product tl-p14">**Gemini**</span> · [[Changes/Gemini/2024-12-02-expanding-workspace-extensions-to-more-languages-keep-and-tasks|Expanding Workspace extensions to more languages: Keep and Tasks]] · Expansion
 
 **2024-11**
 
 - 2024-11-22 · <span class="tl-product tl-p10">**Devin**</span> · [[Changes/Devin/2024-11-22-bring-devin-into-conversations-just-as-you-would-with-human-teammates|Bring Devin into conversations just as you would with human teammates]] · Launch
-
-**2024-10**
-
-- 2024-10-06 · <span class="tl-product tl-p14">**Gemini**</span> · [[Changes/Gemini/2024-10-06-gemini-can-access-helpful-information-from-more-apps-and-services|Gemini can access helpful information from more apps and services]] · Launch
 
 **2024-09**
 
@@ -2278,7 +2369,7 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 </details>
 
 <details class="disclosure">
-<summary>2023 · 53 entries (Aider 1 · ChatGPT 5 · Cursor 17 · Descript 2 · Dify 9 · Gemini 1 · Notion 5 · Ollama 1 · Raycast 11 · Superwhisper 1)</summary>
+<summary>2023 · 48 entries (Aider 1 · ChatGPT 5 · Cursor 16 · Descript 2 · Dify 9 · Notion 5 · Ollama 1 · Raycast 8 · Superwhisper 1)</summary>
 
 **2023-12**
 
@@ -2290,10 +2381,6 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 - 2023-11-07 · <span class="tl-product tl-p26">**Notion**</span> · [[Changes/Notion/2023-11-07-new-siem-dlp-integrations|New SIEM & DLP integrations]] · Launch
 - 2023-11-06 · <span class="tl-product tl-p3">**ChatGPT**</span> · [[Changes/ChatGPT/2023-11-06-you-can-now-create-custom-versions-of-chatgpt-that-combine-instructions-extra-kn-5c0997|Introducing GPTs]] · Launch
 - 2023-11-02 · <span class="tl-product tl-p33">**Raycast**</span> · [[Changes/Raycast/2023-11-02-shortcuts-improvements|Shortcuts Improvements]] · Launch
-
-**2023-09**
-
-- 2023-09-19 · <span class="tl-product tl-p14">**Gemini**</span> · [[Changes/Gemini/2023-09-19-bard-can-now-access-helpful-information-from-google-apps-and-services|Bard can now access helpful information from Google apps and services]] · Launch
 
 **2023-08**
 
@@ -2320,7 +2407,7 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 - 2023-03-23 · <span class="tl-product tl-p26">**Notion**</span> · [[Changes/Notion/2023-03-23-embed-content-from-2-000-apps-like-mixpanel-and-twitch|Embed content from 2,000 apps like Mixpanel and Twitch]] · Launch
 
 <details class="disclosure">
-<summary>Fixes, digests and other changes · 38 (Aider 1 · ChatGPT 2 · Cursor 15 · Descript 2 · Dify 9 · Ollama 1 · Raycast 7 · Superwhisper 1)</summary>
+<summary>Fixes, digests and other changes · 34 (Aider 1 · ChatGPT 2 · Cursor 14 · Descript 2 · Dify 9 · Ollama 1 · Raycast 4 · Superwhisper 1)</summary>
 
 **2023-12**
 
@@ -2341,7 +2428,6 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 
 **2023-09**
 
-- 2023-09-21 · <span class="tl-product tl-p33">**Raycast**</span> · [[Changes/Raycast/2023-09-21-root-search-support-searching-apps-by-english-names-when-using-a-non-english-lan|Root Search: Support searching apps by English names when using a non-English language]] · Change
 - 2023-09-17 · <span class="tl-product tl-p8">**Cursor**</span> · [[Changes/Cursor/2023-09-17-we-point-to-a-different-marketplace-for-downloading-extensions-and-use-a-fork-of|Cursor Python and Cursor Marketplace]] · Change
 - 2023-09-11 · <span class="tl-product tl-p8">**Cursor**</span> · [[Changes/Cursor/2023-09-11-we-serve-extensions-now-using-cursor-s-extension-marketplace|Cursor Marketplace]] · Change
 - 2023-09-09 · <span class="tl-product tl-p11">**Dify**</span> · [[Changes/Dify/2023-09-09-chore-handle-workspace-apps-scrollbar-by-iamjoel-in-https-github-com-langgenius|chore: handle workspace apps scrollbar]] · Change
@@ -2350,7 +2436,6 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 
 - 2023-08-14 · <span class="tl-product tl-p11">**Dify**</span> · [[Changes/Dify/2023-08-14-add-ruby-s-sdk-implement-code-by-benjaminx-in-https-github-com-langgenius-dify-p|Add Ruby's SDK implement code]] · Change
 - 2023-08-10 · <span class="tl-product tl-p27">**Ollama**</span> · [[Changes/Ollama/2023-08-10-ollama-langchain-integration-https-python-langchain-com-docs-integrations-llms-o|Ollama 🦜️🔗 LangChain…]] · Change
-- 2023-08-09 · <span class="tl-product tl-p33">**Raycast**</span> · [[Changes/Raycast/2023-08-09-root-search-improved-app-running-indicator-to-properly-differentiate-between-app|Root Search : Improved app running indicator to properly differentiate between apps…]] · Change
 
 **2023-07**
 
@@ -2358,7 +2443,6 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 - 2023-07-18 · <span class="tl-product tl-p11">**Dify**</span> · [[Changes/Dify/2023-07-18-feat-add-ruby-sdk-by-crazywoola-in-https-github-com-langgenius-dify-pull-583|Feat/add ruby sdk]] · Change
 - 2023-07-14 · <span class="tl-product tl-p11">**Dify**</span> · [[Changes/Dify/2023-07-14-chat-apps-can-be-embedded-into-webpages|Chat apps can be embedded into webpages 💻]] · Change
 - 2023-07-12 · <span class="tl-product tl-p1">**Aider**</span> · [[Changes/Aider/2023-07-12-install-docs-link-to-neovim-plugin-https-github-com-joshuavial-aider-nvim-by-jos|Install docs link to NeoVim plugin((source link)]] · Change
-- 2023-07-07 · <span class="tl-product tl-p8">**Cursor**</span> · [[Changes/Cursor/2023-07-07-improved-the-add-new-doc-experience|Improved the "@Add new doc" experience]] · Change
 - 2023-07-07 · <span class="tl-product tl-p8">**Cursor**</span> · [[Changes/Cursor/2023-07-07-makes-it-clearer-which-docs-are-being-looked-at-by-the-ai-c07254|Makes it clearer which docs are being looked at by the AI]] · Change
 - 2023-07-07 · <span class="tl-product tl-p8">**Cursor**</span> · [[Changes/Cursor/2023-07-07-importing-vs-code-extensions-now-takes-into-account-enabled-disabled|Importing VS Code extensions now takes into account enabled/disabled]] · Change
 - 2023-07-03 · <span class="tl-product tl-p8">**Cursor**</span> · [[Changes/Cursor/2023-07-03-also-cursor-s-ai-will-now-use-popular-documentation-to-improve-the-answers-to-yo|Also, Cursor's AI will now use popular documentation to improve the answers…]] · Change
@@ -2386,7 +2470,6 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 
 **2023-03**
 
-- 2023-03-29 · <span class="tl-product tl-p33">**Raycast**</span> · [[Changes/Raycast/2023-03-29-root-search-parallels-apps-are-now-automatically-discovered-and-can-be-opened-in|Root Search: Parallels apps are now automatically discovered and can be opened…]] · Change
 - 2023-03-21 · <span class="tl-product tl-p9">**Descript**</span> · [[Changes/Descript/2023-03-21-projects-created-using-our-zapier-integration-now-create-storyboard-projects|Projects created using our Zapier integration now create Storyboard projects]] · Change
 
 **2023-02**
@@ -2398,7 +2481,7 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 </details>
 
 <details class="disclosure">
-<summary>2022 · 14 entries (Notion 3 · Raycast 11)</summary>
+<summary>2022 · 12 entries (Notion 3 · Raycast 9)</summary>
 
 **2022-12**
 
@@ -2417,7 +2500,7 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 - 2022-03-24 · <span class="tl-product tl-p33">**Raycast**</span> · [[Changes/Raycast/2022-03-24-rich-extension-metadata|Rich Extension Metadata]] · Launch
 
 <details class="disclosure">
-<summary>Fixes, digests and other changes · 10 (Notion 2 · Raycast 8)</summary>
+<summary>Fixes, digests and other changes · 8 (Notion 2 · Raycast 6)</summary>
 
 **2022-12**
 
@@ -2425,7 +2508,6 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 
 **2022-10**
 
-- 2022-10-26 · <span class="tl-product tl-p33">**Raycast**</span> · [[Changes/Raycast/2022-10-26-root-search-newly-installed-apps-and-extensions-are-up-ranked-and-get-suggested|Root Search: Newly installed apps and extensions are up-ranked and get suggested]] · Change
 - 2022-10-12 · <span class="tl-product tl-p33">**Raycast**</span> · [[Changes/Raycast/2022-10-12-search-finder-aliases-are-now-followed-when-indexing-apps|Search : Finder aliases are now followed when indexing apps]] · Change
 
 **2022-09**
@@ -2441,10 +2523,6 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 
 - 2022-07-20 · <span class="tl-product tl-p26">**Notion**</span> · [[Changes/Notion/2022-07-20-better-inline-link-previews|Better inline link previews]] · Change
 
-**2022-03**
-
-- 2022-03-24 · <span class="tl-product tl-p33">**Raycast**</span> · [[Changes/Raycast/2022-03-24-root-search-running-app-activity-indicator-now-respects-dock-s-show-indicator-fo|Root Search: Running app activity indicator now respects Dock’s…]] · Change
-
 **2022-02**
 
 - 2022-02-23 · <span class="tl-product tl-p33">**Raycast**</span> · [[Changes/Raycast/2022-02-23-2-apps-and-integrations-changes-in-raycast-macos-v1-1-29-0|2 Apps and Integrations changes in Raycast macos-v1 1.29.0]] · Digest
@@ -2455,7 +2533,7 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 </details>
 
 <details class="disclosure">
-<summary>2021 · 25 entries (Descript 2 · Notion 10 · Raycast 13)</summary>
+<summary>2021 · 21 entries (Descript 2 · Notion 9 · Raycast 10)</summary>
 
 **2021-11**
 
@@ -2488,10 +2566,9 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 **2021-05**
 
 - 2021-05-13 · <span class="tl-product tl-p26">**Notion**</span> · [[Changes/Notion/2021-05-13-zapier-integration|Zapier integration]] · Launch
-- 2021-05-13 · <span class="tl-product tl-p26">**Notion**</span> · [[Changes/Notion/2021-05-13-typeform-integration|Typeform integration]] · Launch
 
 <details class="disclosure">
-<summary>Fixes, digests and other changes · 13 (Descript 1 · Notion 1 · Raycast 11)</summary>
+<summary>Fixes, digests and other changes · 10 (Descript 1 · Notion 1 · Raycast 8)</summary>
 
 **2021-10**
 
@@ -2507,7 +2584,6 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 
 **2021-07**
 
-- 2021-07-29 · <span class="tl-product tl-p33">**Raycast**</span> · [[Changes/Raycast/2021-07-29-root-search-add-support-for-detecting-apps-or-preferences-via-symlinked-folders|Root Search : Add support for detecting apps or preferences via symlinked folders]] · Change
 - 2021-07-27 · <span class="tl-product tl-p26">**Notion**</span> · [[Changes/Notion/2021-07-27-better-access-management-for-your-api-integrations|Better access management for your API integrations]] · Change
 - 2021-07-01 · <span class="tl-product tl-p33">**Raycast**</span> · [[Changes/Raycast/2021-07-01-window-management-use-presets-to-assign-default-hotkeys-of-magnet-rectangle-or-s|Window Management: Use presets to assign default hotkeys of Magnet, Rectangle…]] · Change
 
@@ -2521,12 +2597,7 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 
 **2021-04**
 
-- 2021-04-28 · <span class="tl-product tl-p33">**Raycast**</span> · [[Changes/Raycast/2021-04-28-root-search-added-ability-to-hide-individual-applications-in-preferences-extensi|Root Search : Added ability to hide individual applications in Preferences…]] · Change
 - 2021-04-13 · <span class="tl-product tl-p33">**Raycast**</span> · [[Changes/Raycast/2021-04-13-2-apps-and-integrations-changes-in-raycast-macos-v1-1-12-0|2 Apps and Integrations changes in Raycast macos-v1 1.12.0]] · Digest
-
-**2021-03**
-
-- 2021-03-08 · <span class="tl-product tl-p33">**Raycast**</span> · [[Changes/Raycast/2021-03-08-added-an-action-to-show-info-in-finder-for-apps-in-the-root-search|Added an action to show info in Finder for apps in the root search]] · Change
 
 **2021-02**
 
@@ -2541,29 +2612,23 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 </details>
 
 <details class="disclosure">
-<summary>2020 · 22 entries (Descript 1 · Raycast 20 · Synthesia 1)</summary>
+<summary>2020 · 17 entries (Descript 1 · Raycast 15 · Synthesia 1)</summary>
 
 **2020-12**
 
 - 2020-12-22 · <span class="tl-product tl-p33">**Raycast**</span> · [[Changes/Raycast/2020-12-22-floating-notes|Floating Notes]] · Launch
 
-**2020-10**
-
-- 2020-10-16 · <span class="tl-product tl-p33">**Raycast**</span> · [[Changes/Raycast/2020-10-16-favorites|Favorites]] · Launch
-
 **2020-09**
 
 - 2020-09-02 · <span class="tl-product tl-p33">**Raycast**</span> · [[Changes/Raycast/2020-09-02-github-create-pull-requests|GitHub: Create pull requests]] · Launch
-- 2020-09-02 · <span class="tl-product tl-p33">**Raycast**</span> · [[Changes/Raycast/2020-09-02-jira-global-search-for-issues|Jira: Global search for issues]] · Launch
 - 2020-09-02 · <span class="tl-product tl-p33">**Raycast**</span> · [[Changes/Raycast/2020-09-02-jira-my-filters|Jira: My filters]] · Launch
 
 **2020-08**
 
-- 2020-08-17 · <span class="tl-product tl-p33">**Raycast**</span> · [[Changes/Raycast/2020-08-17-smarter-root-search|Smarter Root Search]] · Launch
 - 2020-08-17 · <span class="tl-product tl-p33">**Raycast**</span> · [[Changes/Raycast/2020-08-17-jira-epics-sub-tasks-and-custom-fields|Jira: Epics, sub-tasks and custom fields]] · Launch
 
 <details class="disclosure">
-<summary>Fixes, digests and other changes · 15 (Descript 1 · Raycast 13 · Synthesia 1)</summary>
+<summary>Fixes, digests and other changes · 13 (Descript 1 · Raycast 11 · Synthesia 1)</summary>
 
 **2020-12**
 
@@ -2578,13 +2643,11 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 **2020-10**
 
 - 2020-10-27 · <span class="tl-product tl-p33">**Raycast**</span> · [[Changes/Raycast/2020-10-27-2-apps-and-integrations-changes-in-raycast-macos-v1-0-33-3|2 Apps and Integrations changes in Raycast macos-v1 0.33.3]] · Digest
-- 2020-10-21 · <span class="tl-product tl-p33">**Raycast**</span> · [[Changes/Raycast/2020-10-21-root-search-installed-chrome-apps-can-now-also-be-found-and-launched-via-root-se|Root Search : Installed Chrome apps can now also be found and launched via root search]] · Change
 - 2020-10-16 · <span class="tl-product tl-p33">**Raycast**</span> · [[Changes/Raycast/2020-10-16-jira-projects-and-filters-are-now-searchable-and-not-limited-to-a-fixed-number-o|Jira : Projects and filters are now searchable and not limited to a fixed number…]] · Change
 - 2020-10-07 · <span class="tl-product tl-p33">**Raycast**</span> · [[Changes/Raycast/2020-10-07-jira-show-avatar-as-icon-for-the-assign-to-me-un-assign-from-me-action|Jira: Show avatar as icon for the assign to me / un-assign from me action]] · Change
 
 **2020-09**
 
-- 2020-09-22 · <span class="tl-product tl-p33">**Raycast**</span> · [[Changes/Raycast/2020-09-22-root-search-added-support-for-more-partial-search-terms-including-the-package-na|Root Search: Added support for more partial search terms including the package name…]] · Change
 - 2020-09-16 · <span class="tl-product tl-p33">**Raycast**</span> · [[Changes/Raycast/2020-09-16-4-apps-and-integrations-changes-in-raycast-macos-v1-0-27-1|4 Apps and Integrations changes in Raycast macos-v1 0.27.1]] · Digest
 - 2020-09-08 · <span class="tl-product tl-p33">**Raycast**</span> · [[Changes/Raycast/2020-09-08-3-apps-and-integrations-changes-in-raycast-macos-v1-0-26-3|3 Apps and Integrations changes in Raycast macos-v1 0.26.3]] · Digest
 - 2020-09-02 · <span class="tl-product tl-p33">**Raycast**</span> · [[Changes/Raycast/2020-09-02-2-apps-and-integrations-changes-in-raycast-macos-v1-0-25-1|2 Apps and Integrations changes in Raycast macos-v1 0.25.1]] · Digest
@@ -2612,4 +2675,6 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 </details>
 
 </div>
+
+</details>
 <!-- chronolog:end -->

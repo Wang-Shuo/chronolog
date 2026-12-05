@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: ef2b9ae236562d363415a0a42620b75d8cc1730e910bb6eaae90ce476ec9465d
+machine_hash: 507502129ad82f25066e13aaa608dfe14cb7f1f7916bdada91968674fa9257d6
 product: lovable
 product_name: Lovable
 record:
@@ -73,6 +73,8 @@ type: change
 # Leaked API keys are revoked automatically
 
 **Lovable** · 2026-07-25 · [[Themes/context-window|Context Window]] · Launch · [Official source](https://docs.lovable.dev/changelog) · from [[Releases/Lovable/lovable-2026-07-25-2026-07-25-f2b969c3|Lovable updates — 2026-07-25]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -95,7 +97,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

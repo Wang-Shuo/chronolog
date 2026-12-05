@@ -2,8 +2,8 @@
 changes_count: 1
 date: '2024-09-27'
 description: 'Runway release Generative Video time editing on 2024-09-27: 1 tracked
-  change across Reliability and Performance'
-machine_hash: a74c0c349c1bf781e42cbc62af0a8d87d72188e4d65e6c050cb8154823f390b5
+  change across Video Generation'
+machine_hash: 114fc22fb407b113b1c0c649b18aa4fb0611bca8aa5920a07b53cb79eb732dd6
 product: runway
 product_name: Runway
 record:
@@ -43,5 +43,5 @@ Tracked 1 card from 1 candidate line.
 
 ## Change Cards
 <!-- chronolog:begin region="cards" -->
-- [[Changes/Runway/2024-09-27-edit-generations-by-trimming-reversing-and-adjusting-video-speed|Generative Video time editing]] · Reliability and Performance
+- [[Changes/Runway/2024-09-27-edit-generations-by-trimming-reversing-and-adjusting-video-speed|Generative Video time editing]] · Video Generation
 <!-- chronolog:end -->

@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 9f825003af749fe0bbca3df6b7355d119417bb4e5c33145c73d8ab84851ffd3f
+machine_hash: 41ea8cf401c7b71cb114f4568bdd3480475b31ef0187e2be81bef8ca894c7949
 product: claude-code
 product_name: Claude Code
 record:
@@ -48,7 +48,8 @@ related_changes:
   Mode changes in v1.0.40]]'
 - '[[Changes/Replit/2026-05-01-create-full-slide-decks-with-agent|Create full Slide
   Decks with Agent]]'
-- '[[Changes/Replit/2026-05-01-agent|Agent]]'
+- '[[Changes/Replit/2026-05-01-replit-app-monitoring-keeps-an-eye-on-your-published-apps|Replit
+  App Monitoring keeps an eye on your published apps]]'
 source_release: '[[Releases/Claude Code/claude-code-2026-05-04-v2-1-128-github-317391175-a20e13a2|claude-code-2026-05-04-v2-1-128-github-317391175-a20e13a2]]'
 source_type: github_releases
 theme: agent-mode
@@ -60,6 +61,8 @@ type: change
 # Auto mode: when the classifier can't evaluate an action, the error now includes…
 
 **Claude Code** · 2026-05-04 · [[Themes/agent-mode|Agent Mode]] · [Official source](https://github.com/anthropics/claude-code/releases/tag/v2.1.128) · from [[Releases/Claude Code/claude-code-2026-05-04-v2-1-128-github-317391175-a20e13a2|v2.1.128]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -82,14 +85,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Agent Mode
 
-- Earlier: 2026-05-01 · Replit · [[Changes/Replit/2026-05-01-agent|Agent]]
+- Earlier: 2026-05-01 · Replit · [[Changes/Replit/2026-05-01-replit-app-monitoring-keeps-an-eye-on-your-published-apps|Replit App Monitoring keeps an eye on your published apps]]
 - Later: 2026-05-04 · OpenCode · [[Changes/OpenCode/2026-05-04-core-improve-shell-command-handling-for-bash-powershell-and-cmd-sessions|Core Improve shell command handling for Bash, PowerShell, and cmd sessions]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

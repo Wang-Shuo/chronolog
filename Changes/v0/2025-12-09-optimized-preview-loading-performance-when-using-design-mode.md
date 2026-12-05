@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 92c0a1448b555cc3c6fbd9e081a2ea2514d10016e1611b33d3660aa17899bbe6
+machine_hash: b1b9878d55d56403b138f45a1a5205413bf6e37c178f0b674cb07fcf180748ea
 product: v0
 product_name: v0
 record:
@@ -58,6 +58,8 @@ type: change
 # Optimized preview loading performance when using Design Mode
 
 **v0** · 2025-12-09 · [[Themes/reliability-performance|Reliability and Performance]] · [Official source](https://v0.app/changelog#2025-12-09-bug-fixes) · from [[Releases/v0/v0-2025-12-09-2025-12-09-bug-fixes-1ab6f77e|Bug fixes and improvements for Dec 9th]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -83,7 +85,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

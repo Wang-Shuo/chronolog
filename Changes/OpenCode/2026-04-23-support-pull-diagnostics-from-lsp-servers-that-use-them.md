@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 5edf3fdf89a3b57cea6be631d0674cb5354072474a4c34187c4a47e5751d873c
+machine_hash: 182126314ab86e914da1851d6ce6a72e6360e0c5f032418f357e7a5f249b2adc
 product: opencode
 product_name: OpenCode
 record:
@@ -44,10 +44,10 @@ record:
   title: Support pull diagnostics from LSP servers that use them
   type: change
 related_changes:
-- '[[Changes/Codex CLI/2026-04-23-11-developer-workflow-changes-in-rust-v0-123-0|11
-  Developer Workflow changes in rust-v0.123.0]]'
 - '[[Changes/Gemini CLI/2026-04-23-3-developer-workflow-changes-in-v0-39-0|3 Developer
   Workflow changes in v0.39.0]]'
+- '[[Changes/Gemini CLI/2026-04-23-use-macos-latest-large-runner-where-applicable-by-scidomino-in-https-github-com|use
+  macos-latest-large runner where applicable]]'
 - '[[Changes/GitHub Copilot CLI/2026-04-23-4-developer-workflow-changes-in-v1-0-35|4
   Developer Workflow changes in v1.0.35]]'
 source_release: '[[Releases/OpenCode/opencode-2026-04-23-v1-14-22-f8578b78|opencode-2026-04-23-v1-14-22-f8578b78]]'
@@ -61,6 +61,8 @@ type: change
 # Support pull diagnostics from LSP servers that use them
 
 **OpenCode** · 2026-04-23 · [[Themes/developer-workflow|Developer Workflow]] · Launch · [Official source](https://opencode.ai/changelog/v1.14.22) · from [[Releases/OpenCode/opencode-2026-04-23-v1-14-22-f8578b78|v1.14.22 + 1]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -90,7 +92,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
+- Earliest classified record in the tracked set (unreviewed): 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

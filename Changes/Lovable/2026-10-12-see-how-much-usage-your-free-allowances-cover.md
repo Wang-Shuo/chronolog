@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: pricing
-machine_hash: 43cec869f3ed572d221f8fc68aa13f39a90a2d56ae7828f004b6a42aac6b5bd0
+machine_hash: 89f1fd5c86f8b507b46391fef9ea3ff823f43f9c2981b80c0bb464d14de2e4ad
 product: lovable
 product_name: Lovable
 record:
@@ -69,6 +69,8 @@ type: change
 # See how much usage your free allowances cover
 
 **Lovable** · 2026-10-12 · [[Themes/pricing-model|Pricing Model]] · Pricing · [Official source](https://docs.lovable.dev/changelog) · from [[Releases/Lovable/lovable-2026-10-12-2026-10-12-16e5a6a0|Lovable updates — 2026-10-12]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -94,7 +96,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

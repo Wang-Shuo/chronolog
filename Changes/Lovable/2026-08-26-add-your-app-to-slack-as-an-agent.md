@@ -1,23 +1,23 @@
 ---
 card_id: lovable-2026-08-26-1f3e4a
 date: '2026-08-26'
-description: 'Lovable · 2026-08-26 · Agent Mode: You can now [add an app you built
-  to your team''s Slack…'
+description: 'Lovable · 2026-08-26 · Apps and Integrations: You can now [add an app
+  you built to your team''s Slack…'
 diffusion:
-  first_in_tracked: '[[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents,
-    new docs]]'
+  first_in_tracked: '[[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If
+    you have a recording with each speaker with a different microphone, or saved…]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 1147
+  lag_days: 2812
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
-  theme: agent-mode
+  theme: apps-integrations
   tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: launch
-machine_hash: 38cf62ed58c4337c1e2df8cb52ef3c9c47fbf2e269e56c06b645a0806368049c
+machine_hash: 6c86487f3daa19f1672a47673572dd3d386c67eeb3fc469b8dacaa8b238333d7
 product: lovable
 product_name: Lovable
 record:
@@ -53,19 +53,20 @@ record:
   slug: add-your-app-to-slack-as-an-agent
   source_release: lovable-2026-08-26-2026-08-26-bad08262
   source_type: lovable_changelog
-  theme: agent-mode
+  theme: apps-integrations
+  theme_resolution: semantic-boundary-review-v1
   title: Add your app to Slack as an agent
   type: change
 related_changes:
-- '[[Changes/Raycast/2026-08-25-2-agent-mode-changes-in-raycast-macos-2-0|2 Agent
-  Mode changes in Raycast macos 2.0]]'
-- '[[Changes/Codex CLI/2026-08-26-14-agent-mode-changes-in-rust-v0-150-0|14 Agent
-  Mode changes in rust-v0.150.0]]'
-- '[[Changes/Google Antigravity/2026-08-26-3-agent-mode-changes-in-hub-v2-11-0-generative-ui-and-ui|3
-  Agent Mode changes in HUB v2.11.0 — Generative UI and UI…]]'
+- '[[Changes/Codex CLI/2026-08-26-24-apps-and-integrations-changes-in-rust-v0-150-0|24
+  Apps and Integrations changes in rust-v0.150.0]]'
+- '[[Changes/Devin/2026-08-26-smarter-mention-routing-in-slack-threads|Smarter @mention
+  Routing in Slack Threads]]'
+- '[[Changes/Devin/2026-08-26-default-working-org-for-slack-channel-sessions|Default
+  Working Org for Slack Channel Sessions]]'
 source_release: '[[Releases/Lovable/lovable-2026-08-26-2026-08-26-bad08262|lovable-2026-08-26-2026-08-26-bad08262]]'
 source_type: lovable_changelog
-theme: agent-mode
+theme: apps-integrations
 title: Add your app to Slack as an agent
 type: change
 ---
@@ -73,7 +74,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # Add your app to Slack as an agent
 
-**Lovable** · 2026-08-26 · [[Themes/agent-mode|Agent Mode]] · Launch · [Official source](https://docs.lovable.dev/changelog) · from [[Releases/Lovable/lovable-2026-08-26-2026-08-26-bad08262|Lovable updates — 2026-08-26]]
+**Lovable** · 2026-08-26 · [[Themes/apps-integrations|Apps and Integrations]] · Launch · [Official source](https://docs.lovable.dev/changelog) · from [[Releases/Lovable/lovable-2026-08-26-2026-08-26-bad08262|Lovable updates — 2026-08-26]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -96,16 +99,16 @@ type: change
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Agent Mode
+## Nearby in Apps and Integrations
 
-- Earlier: 2026-08-26 · Google Antigravity · [[Changes/Google Antigravity/2026-08-26-3-agent-mode-changes-in-hub-v2-11-0-generative-ui-and-ui|3 Agent Mode changes in HUB v2.11.0 — Generative UI and UI…]]
-- Later: 2026-08-27 · AnythingLLM · [[Changes/AnythingLLM/2026-08-27-2-agent-mode-changes-in-v1-16-1|2 Agent Mode changes in v1.16.1]]
+- Earlier: 2026-08-26 · Devin · [[Changes/Devin/2026-08-26-default-working-org-for-slack-channel-sessions|Default Working Org for Slack Channel Sessions]]
+- Later: 2026-08-26 · Superwhisper · [[Changes/Superwhisper/2026-08-26-agent-plugin-support-for-deepseek-harness|Agent plugin support for DeepSeek Harness]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

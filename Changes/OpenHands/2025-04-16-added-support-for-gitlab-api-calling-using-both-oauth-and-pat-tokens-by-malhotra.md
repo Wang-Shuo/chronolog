@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 87ca37f588070fd0aa2fc3b9895f9a6594029cf09aff62bb3b3445695f7f31af
+machine_hash: f1b74df2e41c98051a5fce9a03744b0d1326ee28816642a26cae8bda9123b4bb
 product: openhands
 product_name: OpenHands
 record:
@@ -72,6 +72,8 @@ type: change
 # Added support for GitLab API calling using both OAuth and PAT tokens
 
 **OpenHands** · 2025-04-16 · [[Themes/account-access|Account and Access]] · [Official source](https://github.com/OpenHands/OpenHands/releases/tag/0.33.0) · from [[Releases/OpenHands/openhands-2025-04-16-0-33-0-github-212925112-8094af39|0.33.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -99,7 +101,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

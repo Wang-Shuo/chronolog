@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 4e58721df621ad443db0ab75a41a42bf12bc2c4e7e886cedca04ee81f1b0975a
+machine_hash: c9f36fd3540ac016cc7024330ffd06f99e5bb6bd2c3c5cbecd518478c266ecf8
 product: codex-cli
 product_name: Codex CLI
 record:
@@ -87,6 +87,8 @@ type: change
 # 15 Model Support changes in rust-v0.99.0
 
 **Codex CLI** · 2026-02-11 · [[Themes/model-support|Model Support]] · Digest · [Official source](https://github.com/openai/codex/releases/tag/rust-v0.99.0) · from [[Releases/Codex CLI/codex-cli-2026-02-11-rust-v0-99-0-github-285424682-f7f48016|0.99.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -149,13 +151,13 @@ Source: https://github.com/openai/codex/releases/tag/rust-v0.99.0
 ## Nearby in Model Support
 
 - Earlier: 2026-02-10 · OpenCode · [[Changes/OpenCode/2026-02-10-6-model-support-changes-in-v1-1-54|6 Model Support changes in v1.1.54]]
-- Later: 2026-02-11 · Dify · [[Changes/Dify/2026-02-11-2-model-support-changes-in-1-13-0|2 Model Support changes in 1.13.0]]
+- Later: 2026-02-11 · GitHub Copilot CLI · [[Changes/GitHub Copilot CLI/2026-02-11-2-model-support-changes-in-v0-0-407|2 Model Support changes in v0.0.407]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

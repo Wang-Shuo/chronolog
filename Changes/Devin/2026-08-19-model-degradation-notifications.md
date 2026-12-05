@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 1960c04191924d3c966ef6c2d89f454df57cbe3a25c3bfa6bbcd86b1b27f3d7d
+machine_hash: b941f842aad43243883aaab683d7953dbaf4cf0af9fa82b82b5f10d5e92d6144
 product: devin
 product_name: Devin
 record:
@@ -44,10 +44,10 @@ record:
   title: Model Degradation Notifications
   type: change
 related_changes:
-- '[[Changes/Krea/2026-08-18-report-open-source-model-usage-with-post-oss-usage|Report
-  open-source model usage with POST /oss/usage]]'
 - '[[Changes/Lovable/2026-08-18-gemini-3-7-flash-is-now-the-default-model-for-your-app-s-ai-features|Gemini
   3.7 Flash is now the default model for your app''s AI features]]'
+- '[[Changes/Z.ai API/2026-08-18-stronger-coding-capabilities-glm-5-3-delivers-a-significant-improvement-in-codin|Stronger
+  Coding Capabilities]]'
 - '[[Changes/Claude Code/2026-08-19-added-anthropic-default-model-environment-variable-sets-the-model-new-sessions-s|Added
   ANTHROPIC_DEFAULT_MODEL environment variable]]'
 source_release: '[[Releases/Devin/devin-2026-08-19-2026-08-19-776e1b54|devin-2026-08-19-2026-08-19-776e1b54]]'
@@ -61,6 +61,8 @@ type: change
 # Model Degradation Notifications
 
 **Devin** · 2026-08-19 · [[Themes/model-support|Model Support]] · Launch · [Official source](https://docs.devin.ai/release-notes/2026) · from [[Releases/Devin/devin-2026-08-19-2026-08-19-776e1b54|Devin updates — 2026-08-19]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -91,7 +93,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

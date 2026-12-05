@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 8e48559c81e8c3385ab92c1cb69ac7ac5dddc4e79a1e49b71396032a912ec59e
+machine_hash: eed3a8f5b828dac668655ee93fdbdeddfd2422b9586a7ae6566229b056122582
 product: open-webui
 product_name: Open WebUI
 record:
@@ -46,15 +46,20 @@ record:
   theme: developer-workflow
   theme_matches: []
   theme_resolution: manual-semantic-rule-v1
+  theme_review:
+    rationale: The archived excerpt supports this product/theme scope.
+    reviewed_on: '2026-11-10'
+    reviewer: Codex · archived-evidence semantic review
+    source_sha256: e56f3ee2c963738dc617225e0fbe7d24f2f5e45482c8149528d001149ca311ae
+    theme: developer-workflow
   title: "\U0001F4DD **Preview Button for Code Artifacts**"
   type: change
 related_changes:
-- '[[Changes/Cline/2025-05-03-2-developer-workflow-changes-in-v3-14-0|2 Developer
-  Workflow changes in v3.14.0]]'
 - '[[Changes/Aider/2025-05-09-5-developer-workflow-changes-in-v0-83-0|5 Developer
   Workflow changes in v0.83.0]]'
 - '[[Changes/Cline/2025-05-10-add-ability-to-generate-commit-message-via-cline-thanks-zapp88|Add
   ability to generate commit message via cline (Thanks zapp88!)]]'
+- '[[Changes/Notion/2025-05-13-top-teams-love-notion-ai|Top teams love Notion AI]]'
 source_release: '[[Releases/Open WebUI/open-webui-2025-05-19-v0-6-10-github-219374495-760ea7a9|open-webui-2025-05-19-v0-6-10-github-219374495-760ea7a9]]'
 source_type: github_releases
 theme: developer-workflow
@@ -66,6 +71,8 @@ type: change
 # 📝 **Preview Button for Code Artifacts**
 
 **Open WebUI** · 2025-05-19 · [[Themes/developer-workflow|Developer Workflow]] · [Official source](https://github.com/open-webui/open-webui/releases/tag/v0.6.10) · from [[Releases/Open WebUI/open-webui-2025-05-19-v0-6-10-github-219374495-760ea7a9|v0.6.10]]
+
+Theme classification reviewed: 2026-11-10 · Codex · archived-evidence semantic review. This is not a capability launch-date review.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -93,14 +100,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Developer Workflow
 
-- Earlier: 2025-05-10 · Cline · [[Changes/Cline/2025-05-10-add-ability-to-generate-commit-message-via-cline-thanks-zapp88|Add ability to generate commit message via cline (Thanks zapp88!)]]
+- Earlier: 2025-05-13 · Notion · [[Changes/Notion/2025-05-13-top-teams-love-notion-ai|Top teams love Notion AI]]
 - Later: 2025-05-23 · LM Studio · [[Changes/LM Studio/2025-05-23-add-lms-chat-command-to-the-cli-to-chat-with-a-model-in-the-terminal-thanks-mayf|Add lms chat command to the CLI to chat with a model in the terminal (Thanks @mayfer!)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
+- Earliest classified record in the tracked set (unreviewed): 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

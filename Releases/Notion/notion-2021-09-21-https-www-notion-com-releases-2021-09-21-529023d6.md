@@ -2,8 +2,8 @@
 changes_count: 7
 date: '2021-09-21'
 description: "Notion release Notion 2.12, now with better comments \U0001F4AC on 2021-09-21:
-  7 tracked changes across Mobile and Desktop, Apps and Integrations, Collaboration…"
-machine_hash: 73178c6fd4cd54324bf8b84840c4cc909de5338a951c3bfa35142b37e1f19c2b
+  7 tracked changes across Apps and Integrations, Collaboration, Mobile and Desktop…"
+machine_hash: 0cdce8156966516bfa188642703d1d1a9d9256a5c905013d00ce5089c8ebce73
 product: notion
 product_name: Notion
 record:
@@ -50,7 +50,7 @@ Tracked 7 cards from 31 candidate lines; 9 lines pending review.
 - [[Changes/Notion/2021-09-21-pages-with-large-images-now-load-faster-on-mobile|Pages with large images now load faster on mobile]] · Reliability and Performance
 - [[Changes/Notion/2021-09-21-create-siri-shortcuts-to-your-notion-pages|Create Siri Shortcuts to your Notion pages]] · Mobile and Desktop · Launch
 - [[Changes/Notion/2021-09-21-better-comments|Better comments]] · Collaboration
-- [[Changes/Notion/2021-09-21-find-your-notion-pages-in-search-on-iphone-ipad|Find your Notion pages in Search on iPhone & iPad]] · Mobile and Desktop · Launch
+- [[Changes/Notion/2021-09-21-find-your-notion-pages-in-search-on-iphone-ipad|Find your Notion pages in Search on iPhone & iPad]] · Search and Browsing · Launch
 - [[Changes/Notion/2021-09-21-3-other-changes-in-notion-2-12-now-with-better-comments|3 other changes in Notion 2.12, now with better comments 💬]] · Other changes · Digest
 - [[Changes/Notion/2021-09-21-you-can-now-include-the-dynamic-mention-me-within-database-templates|Include the dynamic mention @me within database templates]] · Other changes
 <!-- chronolog:end -->

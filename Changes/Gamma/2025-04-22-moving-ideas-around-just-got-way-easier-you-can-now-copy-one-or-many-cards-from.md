@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: c5f856a7b0386f8e535ed5dc60e3f144f81f0426d7f701d5bc2012459c973df5
+machine_hash: e7e6967d59ae76f1eaf8f23fe583a0b51ba8655075f52dc696682cd5be434b7e
 product: gamma
 product_name: Gamma
 record:
@@ -61,6 +61,8 @@ type: change
 # Moving ideas around just got way easier
 
 **Gamma** · 2025-04-22 · [[Themes/developer-workflow|Developer Workflow]] · [Official source](https://ideas.gamma.app/changelog/copy-card-to-deck-is-here) · from [[Releases/Gamma/gamma-2025-04-22-68081f3cfdfa187527f6fc64-1273b537|🪄✨ Copy Card to Deck is Here!]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -70,9 +72,7 @@ type: change
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="context" -->
-## Also in this release
 
-- [[Changes/Gamma/2025-04-22-just-right-click-from-the-filmstrip-or-tap-the-menu-on-a-card-and-choose-copy-to|Just right-click from the filmstrip or tap the ... menu on a card and choose…]] · Interface Experience
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
@@ -85,7 +85,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
+- Earliest classified record in the tracked set (unreviewed): 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

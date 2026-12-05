@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: b4107c95f45d43e2c3a989b24255802a87019b79d5f2a7d120983b5ca4ee594c
+machine_hash: 63765c5d1a880cc47dd2f15a6afc07b408a7d6ffdd5cc7c77b1503a58547df1c
 product: notion
 product_name: Notion
 record:
@@ -68,6 +68,8 @@ type: change
 # Write your notes by hand on iPad ✍️
 
 **Notion** · 2020-09-29 · [[Themes/mobile-desktop|Mobile and Desktop]] · Launch · [Official source](https://www.notion.com/releases/2020-09-29) · from [[Releases/Notion/notion-2020-09-29-https-www-notion-com-releases-2020-09-29-aa9896a3|September 29, 2020]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -95,7 +97,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

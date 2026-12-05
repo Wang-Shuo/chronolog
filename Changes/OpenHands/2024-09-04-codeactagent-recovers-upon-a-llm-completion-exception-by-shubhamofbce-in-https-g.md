@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: c7355abd5f19214ac54f69ffd3348fb3c2692f3cad1ea2f701bc8a12b3b44866
+machine_hash: b2cc0153d04bdd1d8f325bb0810c8a22cd475912ee24ac233094f9e57f0bff60
 product: openhands
 product_name: OpenHands
 record:
@@ -69,6 +69,8 @@ type: change
 # CodeActAgent recovers upon a llm completion exception
 
 **OpenHands** · 2024-09-04 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://github.com/OpenHands/OpenHands/releases/tag/0.9.2) · from [[Releases/OpenHands/openhands-2024-09-04-0-9-2-github-173488185-b7500959|0.9.2 - 2024-09-04]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -95,7 +97,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

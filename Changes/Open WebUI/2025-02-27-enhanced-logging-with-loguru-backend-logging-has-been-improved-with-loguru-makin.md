@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 97dabd8b491d79e6a06e6d3f57c2ce8c7ea2a5c84bb549335e25ed9f0fb777c8
+machine_hash: caece36b8075a7c2532c52c78ef8204305fed8b9755fef0ac0244ea7fdf879c2
 product: open-webui
 product_name: Open WebUI
 record:
@@ -44,8 +44,7 @@ record:
   title: "**\U0001F4C8 Enhanced Logging with Loguru**"
   type: change
 related_changes:
-- '[[Changes/OpenHands/2025-02-13-limit-resource-usage-of-command-to-avoid-oom-runtime-kill-by-xingyaoww-in-https|Limit
-  resource usage of command to avoid OOM Runtime Kill]]'
+- '[[Changes/Replit/2025-02-14-mobile-development|Mobile development]]'
 - '[[Changes/Cline/2025-02-19-new-git-to-reference-the-current-working-changes-or-specific-commits-thanks-mrub|New
   @git to reference the current working changes or specific commits…]]'
 - '[[Changes/Devin/2025-02-26-2-developer-workflow-changes-in-devin-updates-2025-02-26|2
@@ -61,6 +60,8 @@ type: change
 # **📈 Enhanced Logging with Loguru**
 
 **Open WebUI** · 2025-02-27 · [[Themes/developer-workflow|Developer Workflow]] · [Official source](https://github.com/open-webui/open-webui/releases/tag/v0.5.17) · from [[Releases/Open WebUI/open-webui-2025-02-27-v0-5-17-github-202772600-cff31e12|v0.5.17]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -92,7 +93,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
+- Earliest classified record in the tracked set (unreviewed): 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

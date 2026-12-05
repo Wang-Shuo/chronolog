@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 9312a10bf1b18c4e68fd2b59498394d8b66e80e115bfd4034947fd7a49dffe2f
+machine_hash: 5cd514d6033b07b16fd7a46237819cd77d4c8bc0e019efa7f655e9d8b88322aa
 product: google-antigravity
 product_name: Google Antigravity
 record:
@@ -55,7 +55,8 @@ record:
     curated…
   type: change
 related_changes:
-- '[[Changes/ElevenLabs/2026-09-28-sdk-releases|SDK releases]]'
+- '[[Changes/Codex CLI/2026-09-28-13-apps-and-integrations-changes-in-rust-v0-158-0|13
+  Apps and Integrations changes in rust-v0.158.0]]'
 - '[[Changes/GitHub Copilot CLI/2026-09-28-4-apps-and-integrations-changes-in-v1-0-89|4
   Apps and Integrations changes in v1.0.89]]'
 - '[[Changes/Google Antigravity/2026-09-28-manage-install-plugins-in-agy|Manage &
@@ -71,6 +72,8 @@ type: change
 # Discover, install and manage plugins within the Customizations tab, with curated…
 
 **Google Antigravity** · 2026-09-28 · [[Themes/apps-integrations|Apps and Integrations]] · [Official source](https://antigravity.google/releases?tab=hub&version=2.18.1) · from [[Releases/Google Antigravity/google-antigravity-2026-09-28-rel-hub-2-18-1-a2b7b3a3|HUB v2.18.1 — Manage & Install plugins in AGY]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -104,7 +107,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 24bb2477992c5abcdb6a564f47cfb881321ebb0cab209c876037684e965ceb18
+machine_hash: 811b32647276e0c12fe4be0fc86927176c58e6f277a9f93597dfa7188cd5c213
 product: opencode
 product_name: OpenCode
 record:
@@ -42,7 +42,8 @@ record:
   title: 2 Mobile and Desktop changes in v1.2.27
   type: change
 related_changes:
-- '[[Changes/ElevenLabs/2026-03-16-ios-sdk|iOS SDK]]'
+- '[[Changes/Codex CLI/2026-03-16-2-mobile-and-desktop-changes-in-rust-v0-115-0|2
+  Mobile and Desktop changes in rust-v0.115.0]]'
 - '[[Changes/GitHub Copilot CLI/2026-03-16-3-mobile-and-desktop-changes-in-v1-0-6|3
   Mobile and Desktop changes in v1.0.6]]'
 - '[[Changes/Manus/2026-03-16-download-manus-desktop-to-unlock-my-computer-giving-manus-direct-access-to-your|Bring
@@ -58,6 +59,8 @@ type: change
 # 2 Mobile and Desktop changes in v1.2.27
 
 **OpenCode** · 2026-03-16 · [[Themes/mobile-desktop|Mobile and Desktop]] · Digest · [Official source](https://opencode.ai/changelog/v1.2.27) · from [[Releases/OpenCode/opencode-2026-03-16-v1-2-27-238e6544|v1.2.27]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -88,7 +91,7 @@ Source: https://opencode.ai/changelog/v1.2.27
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

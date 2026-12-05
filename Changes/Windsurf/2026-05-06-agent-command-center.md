@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: launch
-machine_hash: 89cd3ce1477594a43133390921045716de2d901051510d710927d0150365c8b8
+machine_hash: fe2430416369ae3f35b5c0b2ad01064b33310cd3ea9933f00774aae0b2721bcc
 product: windsurf
 product_name: Windsurf
 record:
@@ -46,12 +46,12 @@ record:
   title: Agent Command Center
   type: change
 related_changes:
+- '[[Changes/Notion/2026-05-05-scale-agents-with-built-in-guardrails|Scale agents
+  with built-in guardrails]]'
 - '[[Changes/GitHub Copilot CLI/2026-05-06-add-rubber-duck-agent-for-gpt-sessions-powered-by-claude-available-in-experiment|Add
   rubber-duck agent for GPT sessions, powered by Claude (available in /experimental)]]'
 - '[[Changes/Notion/2026-05-06-custom-agents-now-have-a-dedicated-place-in-your-library-use-the-custom-agent-di|Custom
   Agents now have a dedicated place in your Library]]'
-- '[[Changes/Windsurf/2026-05-06-improved-reliability-of-devin-local-agent|Improved
-  reliability of Devin Local agent]]'
 source_release: '[[Releases/Windsurf/windsurf-2026-05-06-v2-2-17-cdf424d7|windsurf-2026-05-06-v2-2-17-cdf424d7]]'
 source_type: windsurf_changelog
 theme: agent-mode
@@ -63,6 +63,8 @@ type: change
 # Agent Command Center
 
 **Windsurf** · 2026-05-06 · [[Themes/agent-mode|Agent Mode]] · Launch · [Official source](https://docs.devin.ai/desktop/changelog#v2-2-17) · from [[Releases/Windsurf/windsurf-2026-05-06-v2-2-17-cdf424d7|v2.2.17]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -78,7 +80,7 @@ type: change
 <!-- chronolog:begin region="context" -->
 ## Also in this release
 
-- [[Changes/Windsurf/2026-05-06-improved-reliability-of-devin-local-agent|Improved reliability of Devin Local agent]] · Agent Mode
+- [[Changes/Windsurf/2026-05-06-improved-reliability-of-devin-local-agent|Improved reliability of Devin Local agent]] · Reliability and Performance
 - [[Changes/Windsurf/2026-05-06-windows-updates|Windows updates]] · Mobile and Desktop
 - [[Changes/Windsurf/2026-05-06-devin-review-quick-review|Devin Review & Quick Review]] · Pricing Model
 <!-- chronolog:end -->
@@ -93,7 +95,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

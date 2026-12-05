@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 62eb4c1a95b2c968d69c40e37283f340609569ed9d682ca192137b22977b38f1
+machine_hash: f58191864047db0b0d5ae1e755209aab184b0a766c57f6846df05e8456bc5689
 product: opencode
 product_name: OpenCode
 record:
@@ -39,9 +39,9 @@ record:
   title: Core Autocomplete configured @mentions in prompts
   type: change
 related_changes:
+- '[[Changes/Cursor/2026-05-13-improved-pr-tabs-by-adding-clearer-review-states-better-reviewer-thread-visibili|Improved
+  PR tabs by adding clearer review states, better reviewer/thread visibility…]]'
 - '[[Changes/ElevenLabs/2026-05-13-workspaces|Workspaces]]'
-- '[[Changes/Krea/2026-05-13-recipients-can-generate-using-your-moodboard-but-not-edit-it|Recipients
-  can generate using your moodboard, but not edit it]]'
 - '[[Changes/Notion/2026-05-13-manage-all-connections-from-one-tab|Manage all connections
   from one tab]]'
 source_release: '[[Releases/OpenCode/opencode-2026-05-13-v1-14-49-e73e3778|opencode-2026-05-13-v1-14-49-e73e3778]]'
@@ -55,6 +55,8 @@ type: change
 # Core Autocomplete configured @mentions in prompts
 
 **OpenCode** · 2026-05-13 · [[Themes/editor-experience|Editor Experience]] · [Official source](https://opencode.ai/changelog/v1.14.49) · from [[Releases/OpenCode/opencode-2026-05-13-v1-14-49-e73e3778|v1.14.49]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,7 +88,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

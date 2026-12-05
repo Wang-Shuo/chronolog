@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 72ce1824ec1814ee135d955b01da80092d929f558f20ebe2bbe4687cd62bc897
+machine_hash: bb82293e8b29a172f4f659e9b1cbc7c87ada0b9ac967b99305666f0477657507
 product: cline
 product_name: Cline
 record:
@@ -74,6 +74,8 @@ type: change
 # feat(oca-ui): add OCA provider with model picker and auth integration
 
 **Cline** · 2025-09-20 · [[Themes/apps-integrations|Apps and Integrations]] · [Official source](https://github.com/cline/cline/releases/tag/v3.30.3) · from [[Releases/Cline/cline-2025-09-20-v3-30-3-github-248753210-713b4a4c|v3.30.3]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -98,7 +100,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

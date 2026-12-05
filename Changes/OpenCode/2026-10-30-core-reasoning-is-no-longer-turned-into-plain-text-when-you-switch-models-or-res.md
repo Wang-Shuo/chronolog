@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 754d68dca90e1e3aa01cb3143dd3f17f7a9f6d624394aa850004934ad0002987
+machine_hash: 0d1c99ccc47be1d4fc78f0277b7d49f3b754b9757895b7bfe7932a3e430ca6d2
 product: opencode
 product_name: OpenCode
 record:
@@ -44,9 +44,10 @@ record:
     or resume…
   type: change
 related_changes:
+- '[[Changes/Superwhisper/2026-10-29-3-model-support-changes-in-superwhisper-windows-1-6-11|3
+  Model Support changes in Superwhisper Windows 1.6.11]]'
 - '[[Changes/Claude Code/2026-10-30-2-model-support-changes-in-v2-1-314|2 Model Support
   changes in v2.1.314]]'
-- '[[Changes/Devin/2026-10-30-typed-finding-tags|Typed Finding Tags]]'
 - '[[Changes/OpenCode/2026-10-30-2-model-support-changes-in-v2-2-3|2 Model Support
   changes in v2.2.3]]'
 source_release: '[[Releases/OpenCode/opencode-2026-10-30-v2-2-5-7ac090eb|opencode-2026-10-30-v2-2-5-7ac090eb]]'
@@ -61,6 +62,8 @@ type: change
 # Core Reasoning is no longer turned into plain text when you switch models or resume…
 
 **OpenCode** · 2026-10-30 · [[Themes/model-support|Model Support]] · [Official source](https://opencode.ai/changelog/v2.2.5) · from [[Releases/OpenCode/opencode-2026-10-30-v2-2-5-7ac090eb|v2.2.5]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -92,7 +95,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

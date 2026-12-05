@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: dd65335c526b5fa1e2f3794b2846cfb0046a2827e500a43c40ee7debc550e2dc
+machine_hash: e2e44cb7417740769e0f037bc6b52824cef605a57a0f6ce99a5f0cbd63c9c94a
 product: krea
 product_name: Krea
 record:
@@ -72,6 +72,8 @@ type: change
 # Reference-to-video for MiniMax H3 Max
 
 **Krea** · 2026-09-01 · [[Themes/voice|Voice and Audio]] · Launch · [Official source](https://www.krea.ai/docs/changelog) · from [[Releases/Krea/krea-2026-09-01-2026-09-01-krea-in-chatgpt-reference-to-video-for-minimax-h3-max-453759ff|Krea in ChatGPT, reference-to-video for MiniMax H3 Max, and the Reve retirement]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -90,7 +92,7 @@ type: change
 ## Also in this release
 
 - [[Changes/Krea/2026-09-01-reve-retired|Reve retired]] · Model Support
-- [[Changes/Krea/2026-09-01-krea-plugin-for-chatgpt|Krea plugin for ChatGPT]] · Apps and Integrations
+- [[Changes/Krea/2026-09-01-krea-plugin-for-chatgpt|Krea plugin for ChatGPT]] · Account and Access
 - [[Changes/Krea/2026-09-01-minimax-h3-max-launch-pricing-ended|MiniMax H3 Max launch pricing ended]] · Pricing Model
 <!-- chronolog:end -->
 
@@ -104,7 +106,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

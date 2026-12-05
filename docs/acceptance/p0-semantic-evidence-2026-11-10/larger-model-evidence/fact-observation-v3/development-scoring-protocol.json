@@ -1,0 +1,18 @@
+{
+  "purpose": "Freeze the original old90 labels and shared scoring code before second-stage inference",
+  "sample_size": 90,
+  "threshold": 0.9,
+  "base_protocol_sha256": "be371ea22521af4605e48a6ac5323735eb07ca06b1ebc61e15260d6e7da91390",
+  "development_protocol_sha256": "a02776cf0870f3c4df2f37e09a9670ca638f198f173f616d8dfacb03bac6cee4",
+  "labels_changed": false,
+  "new_independent_sample_selected": false,
+  "artifacts_sha256": {
+    "_pipeline/semantic-lab/score_fact_development_v3.py": "454b7c5bf4bd1fc28d02ae7e8c06aa369740a2165e1034bb469975f300b5b42b",
+    "docs/acceptance/p0-semantic-evidence-2026-11-10/confirmatory-sample.json": "6a702e1787e1b72fea42d199a56c8e9cd7f877c603a66e9ad3b89e4befbe47f5",
+    "docs/acceptance/p0-semantic-evidence-2026-11-10/confirmatory-labels.json": "79aa0ea3b8518f71103f587bb0ea73cda006733820ac11358a7bb9e85ab0956b",
+    "_pipeline/semantic-lab/fact-observation-v3/development-protocol.json": "a02776cf0870f3c4df2f37e09a9670ca638f198f173f616d8dfacb03bac6cee4",
+    "_pipeline/semantic-lab/fact-observation-v3/protocol.json": "be371ea22521af4605e48a6ac5323735eb07ca06b1ebc61e15260d6e7da91390",
+    "_scripts/score_semantic_classification.py": "1510e48fceab40a86081af184294d1c5f083f305cc549a562a66250d7d32f56f",
+    "_scripts/semantic_candidates.py": "4cfc2d67451e976de78f7a36ea4260bb670856d70bf3967b5d592406f9c2b711"
+  }
+}

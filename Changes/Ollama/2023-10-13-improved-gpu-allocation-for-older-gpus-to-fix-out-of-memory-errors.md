@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 1c0d01f060060d5ec78354f4693397af35527672d689525636f66a66befc824c
+machine_hash: 5e82c6679838c59fb2b805e26d619bccaffc82d3c90a6f0aa286c5e2e8afab12
 product: ollama
 product_name: Ollama
 record:
@@ -60,6 +60,8 @@ type: change
 # Improved GPU allocation for older GPUs to fix "out of memory" errors
 
 **Ollama** · 2023-10-13 · [[Themes/reliability-performance|Reliability and Performance]] · [Official source](https://github.com/ollama/ollama/releases/tag/v0.1.3) · from [[Releases/Ollama/ollama-2023-10-13-v0-1-3-github-125063131-3441ac58|v0.1.3]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -79,13 +81,13 @@ type: change
 ## Nearby in Reliability and Performance
 
 - Earlier: 2023-10-12 · Ollama · [[Changes/Ollama/2023-10-12-2-reliability-and-performance-changes-in-v0-1-2|2 Reliability and Performance changes in v0.1.2]]
-- Later: 2023-10-17 · Descript · [[Changes/Descript/2023-10-17-a-major-advancement-in-speed-quality-of-ai-speech|A major advancement in speed & quality of AI speech]]
+- Later: 2023-10-20 · Ollama · [[Changes/Ollama/2023-10-20-ollama-run-will-now-show-more-descriptive-errors-when-encountering-runtime-issue|ollama run will now show more descriptive errors when encountering runtime issues…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

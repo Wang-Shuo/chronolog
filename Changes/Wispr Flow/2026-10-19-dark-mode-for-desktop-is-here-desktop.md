@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 22ccd294f74e5c74e6f78b735ac89a8d45013d93e825763eaad7484986d77b01
+machine_hash: 4e00ddc656e8fc7bbea4798440e68569ee95329d2b1587b107c6feaa75fa46a3
 product: wispr-flow
 product_name: Wispr Flow
 record:
@@ -48,10 +48,10 @@ record:
   title: Dark Mode for Desktop Is Here (Desktop)
   type: change
 related_changes:
+- '[[Changes/ChatGPT/2026-10-16-present-or-export-present-directly-from-chatgpt-on-the-web-export-to-powerpoint|Present
+  or export. Present directly from ChatGPT]]'
 - '[[Changes/OpenClaw/2026-10-16-replies-on-macos-fixed-a-macos-reply-failure-that-restarted-the-channel-and-repe|Replies
   on macOS]]'
-- '[[Changes/Lovable/2026-10-17-jump-to-your-last-chat-in-the-desktop-app|Jump to
-  your last chat in the desktop app]]'
 - '[[Changes/Claude Code/2026-10-19-windows-improved-git-command-start-up-with-a-standard-git-for-windows-install-by|Windows:
   Improved git command start-up with a standard Git for Windows install…]]'
 source_release: '[[Releases/Wispr Flow/wispr-flow-2026-10-19-2026-10-19-dd219c14|wispr-flow-2026-10-19-2026-10-19-dd219c14]]'
@@ -65,6 +65,8 @@ type: change
 # Dark Mode for Desktop Is Here (Desktop)
 
 **Wispr Flow** · 2026-10-19 · [[Themes/mobile-desktop|Mobile and Desktop]] · Launch · [Official source](https://wisprflow.ai/whats-new#dark-mode) · from [[Releases/Wispr Flow/wispr-flow-2026-10-19-2026-10-19-dd219c14|Wispr Flow updates — 2026-10-19]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,7 +89,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

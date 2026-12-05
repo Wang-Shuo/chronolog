@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 473386556d7604bf7bd3fd511baef2695b96608cb5fbb3febb9e7843f6ae17a8
+machine_hash: f433a76620edcd76a906c4d6b8ce12d198ad4547da3680be0af3721ac57b72a0
 product: aider
 product_name: Aider
 record:
@@ -68,6 +68,8 @@ type: change
 # Add images to the chat to automatically use GPT-4 Vision, by @joshuavial
 
 **Aider** · 2024-01-04 · [[Themes/model-support|Model Support]] · [Official source](https://github.com/Aider-AI/aider/releases/tag/v0.20.0) · from [[Releases/Aider/aider-2024-01-04-v0-20-0-github-135845423-1a95dda2|v0.20.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -93,7 +95,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

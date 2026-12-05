@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: e483453407c17869c658c988ea8e4358bf0e1c36053fb19e3131d2144971b511
+machine_hash: 20eb8ec627b1dff6dbc5b422721fc4d5b39123f70eb9084889afa7e162d33d49
 product: raycast
 product_name: Raycast
 record:
@@ -44,10 +44,10 @@ record:
   title: 2 Interface Experience changes in Raycast windows 0.62
   type: change
 related_changes:
-- '[[Changes/Kimi Code/2026-06-03-2-interface-experience-changes-in-kimi-code-0-9-0|2
-  Interface Experience changes in Kimi Code 0.9.0]]'
-- '[[Changes/Krea/2026-06-03-ideogram-v4-0-is-now-available-in-krea|Ideogram v4.0
-  is now available in Krea]]'
+- '[[Changes/Raycast/2026-06-03-file-search-added-open-in-file-explorer-command-when-entering-a-file-path-in-the|File
+  Search : Added “Open In File Explorer” command when entering a file path…]]'
+- '[[Changes/Raycast/2026-06-03-file-search-added-open-in-finder-command-when-entering-a-file-path-in-the-root-s|File
+  Search : Added “Open In Finder” command when entering a file path in the root search]]'
 - '[[Changes/Raycast/2026-06-03-emoji-picker-search-screenshots-add-zoom-support-to-customize-grid-size|Emoji
   Picker & Search Screenshots: Add zoom support to customize grid size]]'
 source_release: '[[Releases/Raycast/raycast-2026-06-03-windows-0-62-00226600|raycast-2026-06-03-windows-0-62-00226600]]'
@@ -61,6 +61,8 @@ type: change
 # 2 Interface Experience changes in Raycast windows 0.62
 
 **Raycast** · 2026-06-03 · [[Themes/interface-experience|Interface Experience]] · Digest · [Official source](https://www.raycast.com/changelog/windows/0-62) · from [[Releases/Raycast/raycast-2026-06-03-windows-0-62-00226600|Raycast windows 0.62]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -77,7 +79,7 @@ Source: https://www.raycast.com/changelog/windows/0-62
 ## Also in this release
 
 - [[Changes/Raycast/2026-06-03-store-added-support-for-filtering-by-installed-extensions|Store : Added support for filtering by “Installed” extensions]] · Apps and Integrations
-- [[Changes/Raycast/2026-06-03-file-search-added-open-in-file-explorer-command-when-entering-a-file-path-in-the|File Search : Added “Open In File Explorer” command when entering a file path…]] · Developer Workflow
+- [[Changes/Raycast/2026-06-03-file-search-added-open-in-file-explorer-command-when-entering-a-file-path-in-the|File Search : Added “Open In File Explorer” command when entering a file path…]] · Interface Experience
 - [[Changes/Raycast/2026-06-03-11-other-changes-in-raycast-windows-0-62|11 other changes in Raycast windows 0.62]] · Other changes
 <!-- chronolog:end -->
 
@@ -91,7 +93,7 @@ Source: https://www.raycast.com/changelog/windows/0-62
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

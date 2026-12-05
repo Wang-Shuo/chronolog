@@ -1,23 +1,24 @@
 ---
 card_id: chatgpt-2023-05-24-d0a573
 date: '2023-05-24'
-description: 'ChatGPT · 2023-05-24 · Mobile and Desktop: You can now disable your
-  chat history on iOS. Conversations started on your device when chat history is disabled…'
+description: 'ChatGPT · 2023-05-24 · Model Support: You can now disable your chat
+  history on iOS. Conversations started on your device when chat history is disabled
+  won’t be…'
 diffusion:
-  first_in_tracked: '[[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command
-    + R to insert a speaker label (ctrl + R on Windows)]]'
+  first_in_tracked: '[[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We
+    made more improvements to the ChatGPT model!]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 1655
+  lag_days: 135
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
-  theme: mobile-desktop
+  theme: model-support
   tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: a12734219447dac6c8ed58b4188f2da05e634e652dd09f4f4e104bffd7790aad
+machine_hash: 0c7f09e758192d6ac025518002a372b64c1b5d50679dcc55d6ac0f85578c19d3
 product: chatgpt
 product_name: ChatGPT
 record:
@@ -45,18 +46,18 @@ record:
   slug: disable-chat-history-on-ios
   source_release: chatgpt-2023-05-24-ios-app-available-in-more-countries-shared-links-in-alpha-bing-p-9800ed96
   source_type: chatgpt_changelog
-  theme: mobile-desktop
+  theme: model-support
+  theme_resolution: semantic-boundary-review-v1
   title: Disable chat history on iOS
   type: change
 related_changes:
-- "[[Changes/Cursor/2023-03-14-windows-and-linux-support|Windows and Linux support
-  \U0001F973]]"
-- '[[Changes/Raycast/2023-03-29-history|History]]'
-- '[[Changes/ChatGPT/2023-05-24-good-news-we-re-expanding-availability-of-the-chatgpt-app-for-ios-to-more-countr-1a3e7f|ChatGPT
-  app for iOS in more countries]]'
+- '[[Changes/Cursor/2023-05-04-gpt-4-support-now-available-for-project-generation|GPT-4
+  support now available for project generation]]'
+- '[[Changes/Gemini/2023-05-15-more-concise-summaries|More concise summaries]]'
+- '[[Changes/Cursor/2023-05-20-upgrades-to-gpt-4-e59675|Upgrades to GPT-4]]'
 source_release: '[[Releases/ChatGPT/chatgpt-2023-05-24-ios-app-available-in-more-countries-shared-links-in-alpha-bing-p-9800ed96|chatgpt-2023-05-24-ios-app-available-in-more-countries-shared-links-in-alpha-bing-p-9800ed96]]'
 source_type: chatgpt_changelog
-theme: mobile-desktop
+theme: model-support
 title: Disable chat history on iOS
 type: change
 ---
@@ -64,7 +65,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # Disable chat history on iOS
 
-**ChatGPT** · 2023-05-24 · [[Themes/mobile-desktop|Mobile and Desktop]] · Launch · [Official source](https://help.openai.com/en/articles/6825453-chatgpt-release-notes#ios-app-available-in-more-countries-shared-links-in-alpha-bing-plugin-disable-history-on-ios) · from [[Releases/ChatGPT/chatgpt-2023-05-24-ios-app-available-in-more-countries-shared-links-in-alpha-bing-p-9800ed96|iOS app available in more countries, shared links in alpha, Bing Plugin, disable history on iOS]]
+**ChatGPT** · 2023-05-24 · [[Themes/model-support|Model Support]] · Launch · [Official source](https://help.openai.com/en/articles/6825453-chatgpt-release-notes#ios-app-available-in-more-countries-shared-links-in-alpha-bing-plugin-disable-history-on-ios) · from [[Releases/ChatGPT/chatgpt-2023-05-24-ios-app-available-in-more-countries-shared-links-in-alpha-bing-p-9800ed96|iOS app available in more countries, shared links in alpha, Bing Plugin, disable history on iOS]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -82,16 +85,16 @@ type: change
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Mobile and Desktop
+## Nearby in Model Support
 
-- Earlier: 2023-03-29 · Raycast · [[Changes/Raycast/2023-03-29-history|History]]
-- Later: 2023-06-22 · ChatGPT · [[Changes/ChatGPT/2023-06-22-we-ve-made-two-updates-to-the-mobile-chatgpt-app|ChatGPT makes two updates to the mobile ChatGPT app]]
+- Earlier: 2023-05-20 · Cursor · [[Changes/Cursor/2023-05-20-upgrades-to-gpt-4-e59675|Upgrades to GPT-4]]
+- Later: 2023-05-25 · Dify · [[Changes/Dify/2023-05-25-feat-gpt4-max-token-set-to-8k-by-iamjoel-in-https-github-com-langgenius-dify-pul|feat: gpt4 max token set to 8k]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

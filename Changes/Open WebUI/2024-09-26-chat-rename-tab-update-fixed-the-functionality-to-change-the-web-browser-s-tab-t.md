@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 2bd2429865bc88fe407eb380bc808e909f10bc64a21f782ba8c6a57beab41ec9
+machine_hash: 9a3619f21bc9e06b03277fa031872548bedf6b18daa16d42241308ec462f1c44
 product: open-webui
 product_name: Open WebUI
 record:
@@ -44,9 +44,10 @@ record:
   title: "**\U0001F3F7️ Chat Rename Tab Update**"
   type: change
 related_changes:
+- '[[Changes/Gamma/2024-09-17-we-ve-introduced-a-powerful-new-ai-feature-for-pro-subscribers-that-lets-you-edi|We''ve
+  introduced a powerful new AI feature for Pro subscribers that lets you edit…]]'
 - "[[Changes/Open WebUI/2024-09-19-enhanced-error-messaging-system-now-displays-helpful-error-messages-directly-to|\U0001F9E0
   Enhanced Error Messaging]]"
-- '[[Changes/Descript/2024-09-25-additional-editor-updates|Additional editor updates]]'
 - '[[Changes/Notion/2024-09-25-generate-edit-docs-in-your-own-style|Generate & edit
   docs in your own style]]'
 source_release: '[[Releases/Open WebUI/open-webui-2024-09-26-v0-3-30-github-176962132-1aac9ab1|open-webui-2024-09-26-v0-3-30-github-176962132-1aac9ab1]]'
@@ -60,6 +61,8 @@ type: change
 # **🏷️ Chat Rename Tab Update**
 
 **Open WebUI** · 2024-09-26 · [[Themes/editor-experience|Editor Experience]] · [Official source](https://github.com/open-webui/open-webui/releases/tag/v0.3.30) · from [[Releases/Open WebUI/open-webui-2024-09-26-v0-3-30-github-176962132-1aac9ab1|v0.3.30]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,7 +89,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

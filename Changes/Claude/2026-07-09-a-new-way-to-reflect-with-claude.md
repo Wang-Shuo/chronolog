@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: b1d4ec4d25243f2eaa09b380eb8c3f44e87416cf355766c2484c5c8ee58c7932
+machine_hash: 134c74f775b20b4ca0c3d6bab3d9007e5617d71644834d79e10f66bead01a6a8
 product: claude
 product_name: Claude
 record:
@@ -72,6 +72,8 @@ type: change
 # A new way to reflect with Claude
 
 **Claude** · 2026-07-09 · [[Themes/memory|Memory and Personalization]] · Launch · [Official source](https://support.claude.com/en/articles/12138966-release-notes#h_881cb4b0e7) · from [[Releases/Claude/claude-2026-07-09-2026-07-09-a1337b9a|Claude updates — 2026-07-09]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -94,7 +96,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-20 · ChatGPT · [[Changes/ChatGPT/2023-07-20-we-re-starting-to-roll-out-custom-instructions-giving-you-more-control-over-chat-37833c|Custom instructions are rolling out in beta]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-20 · ChatGPT · [[Changes/ChatGPT/2023-07-20-we-re-starting-to-roll-out-custom-instructions-giving-you-more-control-over-chat-37833c|Custom instructions are rolling out in beta]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

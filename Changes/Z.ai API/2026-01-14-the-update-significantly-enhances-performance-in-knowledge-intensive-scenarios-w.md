@@ -1,23 +1,23 @@
 ---
 card_id: zai-api-2026-01-14-cef537
 date: '2026-01-14'
-description: 'Z.ai API · 2026-01-14 · Reliability and Performance: The update significantly
-  enhances performance in knowledge-intensive scenarios, with more stable and…'
+description: 'Z.ai API · 2026-01-14 · Image Generation: The update significantly enhances
+  performance in knowledge-intensive scenarios, with more stable and accurate text…'
 diffusion:
-  first_in_tracked: '[[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening
-    Projects is now much faster]]'
+  first_in_tracked: '[[Changes/Descript/2023-06-26-text-to-image-generation|Text-to-image
+    generation]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 2613
+  lag_days: 933
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
-  theme: reliability-performance
+  theme: image-generation
   tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 79c6cf6f83365add56da27d68e2a6fa2eb7d65911796273331837b39f1a7274d
+machine_hash: c254b5304d4bbf66baa4f5f9475d6e003e9cc3a0e21e1f9ca01fd03dc77727c8
 product: zai-api
 product_name: Z.ai API
 record:
@@ -43,19 +43,27 @@ record:
   slug: the-update-significantly-enhances-performance-in-knowledge-intensive-scenarios-w
   source_release: zai-api-2026-01-14-2026-01-14-glm-image-870d9bec
   source_type: zai_changelog
-  theme: reliability-performance
+  theme: image-generation
+  theme_resolution: evidence-bound-semantic-review-v1
+  theme_review:
+    rationale: Text rendering inside generated images is image output quality, not
+      runtime performance.
+    reviewed_on: '2026-11-10'
+    reviewer: Codex · archived-evidence semantic review
+    source_sha256: 3cfd8781eb725fe4218bd23a93f92e53837c2c0dac23d4393c5f944f1d703cc4
+    theme: image-generation
   title: The update significantly enhances performance in knowledge-intensive scenarios…
   type: change
 related_changes:
-- '[[Changes/v0/2026-01-14-improved-chat-performance-and-responsiveness|Improved chat
-  performance and responsiveness]]'
-- '[[Changes/v0/2026-01-14-improved-front-end-performance-across-the-application|Improved
-  front-end performance across the application]]'
-- '[[Changes/Windsurf/2026-01-14-2-reliability-and-performance-changes-in-v1-13-8|2
-  Reliability and Performance changes in v1.13.8]]'
+- '[[Changes/Ollama/2026-01-10-new-experimental-support-for-image-generation-models-powered-by-mlx|New
+  experimental support for image generation models, powered by MLX]]'
+- '[[Changes/Ollama/2026-01-14-experimental-image-generation-models-are-available-for-macos-and-linux-cuda-in-o|Experimental
+  image generation models are available for macOS and Linux…]]'
+- '[[Changes/Z.ai API/2026-01-14-we-ve-launched-glm-image-a-state-of-the-art-image-generation-model-built-on-a-mu|We’ve
+  launched GLM-Image, a state-of-the-art image generation model built…]]'
 source_release: '[[Releases/Z.ai API/zai-api-2026-01-14-2026-01-14-glm-image-870d9bec|zai-api-2026-01-14-2026-01-14-glm-image-870d9bec]]'
 source_type: zai_changelog
-theme: reliability-performance
+theme: image-generation
 title: The update significantly enhances performance in knowledge-intensive scenarios…
 type: change
 ---
@@ -63,7 +71,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # The update significantly enhances performance in knowledge-intensive scenarios…
 
-**Z.ai API** · 2026-01-14 · [[Themes/reliability-performance|Reliability and Performance]] · [Official source](https://docs.z.ai/release-notes/new-released) · from [[Releases/Z.ai API/zai-api-2026-01-14-2026-01-14-glm-image-870d9bec|GLM-Image]]
+**Z.ai API** · 2026-01-14 · [[Themes/image-generation|Image Generation]] · [Official source](https://docs.z.ai/release-notes/new-released) · from [[Releases/Z.ai API/zai-api-2026-01-14-2026-01-14-glm-image-870d9bec|GLM-Image]]
+
+Theme classification reviewed: 2026-11-10 · Codex · archived-evidence semantic review. This is not a capability launch-date review.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -79,16 +89,16 @@ type: change
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Reliability and Performance
+## Nearby in Image Generation
 
-- Earlier: 2026-01-14 · Windsurf · [[Changes/Windsurf/2026-01-14-2-reliability-and-performance-changes-in-v1-13-8|2 Reliability and Performance changes in v1.13.8]]
-- Later: 2026-01-14 · v0 · [[Changes/v0/2026-01-14-improved-chat-performance-and-responsiveness|Improved chat performance and responsiveness]]
+- Earlier: 2026-01-14 · Ollama · [[Changes/Ollama/2026-01-14-experimental-image-generation-models-are-available-for-macos-and-linux-cuda-in-o|Experimental image generation models are available for macOS and Linux…]]
+- Later: 2026-01-16 · Ollama · [[Changes/Ollama/2026-01-16-2-image-generation-changes-in-v0-14-3|2 Image Generation changes in v0.14.3]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2023-06-26 · Descript · [[Changes/Descript/2023-06-26-text-to-image-generation|Text-to-image generation]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

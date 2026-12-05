@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 3ba4dfa6b5c704e8bbdaf7d1e18344299fcde1be0650476a99af1ee229c5d322
+machine_hash: b1502e48019dd4082f00b96e6bf5bb35ef3cbf0ace0caf25191887c113cd6be6
 product: cline
 product_name: Cline
 record:
@@ -59,6 +59,8 @@ type: change
 # Add feature tips tooltip during thinking state
 
 **Cline** · 2026-03-19 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://github.com/cline/cline/releases/tag/v3.74.0) · from [[Releases/Cline/cline-2026-03-19-v3-74-0-github-298757168-70068641|v3.74.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,7 +88,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

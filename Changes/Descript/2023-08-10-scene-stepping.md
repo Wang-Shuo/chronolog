@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 07904d1e5b3441d9b336ed69fba2bd3041f2a5b0a9b7d8c3585aa25eed26c49b
+machine_hash: 1b0d2b0532e24a89c1d3f29d098425e66022768b9893dde8c32d123720e224ab
 product: descript
 product_name: Descript
 record:
@@ -50,8 +50,6 @@ record:
 related_changes:
 - '[[Changes/Synthesia/2021-07-09-you-can-now-import-powerpoint-presentations-and-turn-them-into-engaging-videos|Import
   PowerPoint presentations]]'
-- '[[Changes/Notion/2022-05-10-bring-files-from-pitch-amplitude-grid-hex-into-notion|Bring
-  files from Pitch, Amplitude, GRID & Hex into Notion]]'
 - '[[Changes/Descript/2022-11-15-new-properties-panel-https-help-descript-com-hc-en-us-articles-10327905838349-pr|New
   properties…]]'
 source_release: '[[Releases/Descript/descript-2023-08-10-64c1d8ac5108a209947a7b85-26767a6a|descript-2023-08-10-64c1d8ac5108a209947a7b85-26767a6a]]'
@@ -65,6 +63,8 @@ type: change
 # Scene stepping
 
 **Descript** · 2023-08-10 · [[Themes/presentation-creation|Presentation Creation]] · Launch · [Official source](https://feedback.descript.com/changelog/version-70-release) · from [[Releases/Descript/descript-2023-08-10-64c1d8ac5108a209947a7b85-26767a6a|Version 70 Release]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -91,7 +91,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2021-07-09 · Synthesia · [[Changes/Synthesia/2021-07-09-you-can-now-import-powerpoint-presentations-and-turn-them-into-engaging-videos|Import PowerPoint presentations]]
+- Earliest classified record in the tracked set (unreviewed): 2021-07-09 · Synthesia · [[Changes/Synthesia/2021-07-09-you-can-now-import-powerpoint-presentations-and-turn-them-into-engaging-videos|Import PowerPoint presentations]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

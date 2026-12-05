@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 20315e5ff301849277bee3e19770560b9d2c44801b47f8a56013f420dba49976
+machine_hash: ae9d1745a1d52c79c8fafa5944b26a2eaba426b9494a094b132b76ed349beacb
 product: suno
 product_name: Suno
 record:
@@ -59,6 +59,8 @@ type: change
 # Edit in a multitrack timeline → Arrange, layer, and refine with precision
 
 **Suno** · 2025-09-25 · [[Themes/editor-experience|Editor Experience]] · [Official source](https://suno.com/release-notes/introducing-suno-studio) · from [[Releases/Suno/suno-2025-09-25-e-introducing-suno-studio-8fa9ba67|Introducing Suno Studio]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -85,7 +87,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

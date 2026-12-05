@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 93900aba2cc70e7e2f9ebd89052da82bc79f584e4c0971feaf3434f22f1f7cf9
+machine_hash: 51ff201f1798e2066972972d4510df90adfb46cdb8c7f3753f8ff339fbac416a
 product: cursor
 product_name: Cursor
 record:
@@ -71,6 +71,8 @@ type: change
 # Polish
 
 **Cursor** · 2024-03-01 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://cursor.com/changelog/0-29-x) · from [[Releases/Cursor/cursor-2024-03-01-0-29-x-https-cursor-com-changelog-0-29-x-259e5626|Polish]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,13 +89,13 @@ type: change
 ## Nearby in Interface Experience
 
 - Earlier: 2024-02-23 · Descript · [[Changes/Descript/2024-02-23-reverts-changes-to-the-selection-toolbar|Reverts changes to the selection toolbar]]
-- Later: 2024-03-07 · Raycast · [[Changes/Raycast/2024-03-07-ai-chat-new-sidebar-to-switch-between-chats-and-search-chats-via-their-content|AI Chat: New sidebar to switch between chats, and search chats via their content]]
+- Later: 2024-03-05 · Suno · [[Changes/Suno/2024-03-05-multi-select-actions-you-can-select-multiple-songs-and-add-them-to-a-playlist-or|Multi-select actions - You can select multiple songs and add them to a playlist…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

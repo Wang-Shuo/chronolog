@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 2f767dcf7bcadf73addd87861e73cc4d07d68e29fa563f97b28be5841041f73c
+machine_hash: ad5abf2cb24d58c2f9799e1515323c514689054c02619ca88706b5f3da141e0a
 product: devin
 product_name: Devin
 record:
@@ -45,12 +45,11 @@ record:
   title: VPC Repo Indexing
   type: change
 related_changes:
-- '[[Changes/Open WebUI/2025-08-09-10-safety-and-privacy-changes-in-v0-6-19|10 Safety
-  and Privacy changes in v0.6.19]]'
 - "[[Changes/Open WebUI/2025-08-10-opentelemetry-configuration-consistency-fixed-an-issue-where-opentelemetry-metri|\U0001F6E0️
   OpenTelemetry Configuration Consistency]]"
 - '[[Changes/Dify/2025-08-11-3-safety-and-privacy-changes-in-1-7-2|3 Safety and Privacy
   changes in 1.7.2]]'
+- '[[Changes/Lovable/2025-08-11-lovable-business-plan|Lovable Business plan]]'
 source_release: '[[Releases/Devin/devin-2025-08-12-2025-08-12-ee606d1b|devin-2025-08-12-2025-08-12-ee606d1b]]'
 source_type: devin_changelog
 theme: safety-privacy
@@ -62,6 +61,8 @@ type: change
 # VPC Repo Indexing
 
 **Devin** · 2025-08-12 · [[Themes/safety-privacy|Safety and Privacy]] · Launch · [Official source](https://docs.devin.ai/release-notes/2025) · from [[Releases/Devin/devin-2025-08-12-2025-08-12-ee606d1b|Devin updates — 2025-08-12]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -74,7 +75,7 @@ type: change
 ## Also in this release
 
 - [[Changes/Devin/2025-08-12-enhanced-enterprise-consumption-dashboard|Enhanced Enterprise Consumption Dashboard]] · Enterprise and Administration
-- [[Changes/Devin/2025-08-12-enterprise-logout-access|Enterprise Logout Access]] · Enterprise and Administration
+- [[Changes/Devin/2025-08-12-enterprise-logout-access|Enterprise Logout Access]] · Interface Experience
 - [[Changes/Devin/2025-08-12-enhanced-mcp-marketplace|Enhanced MCP Marketplace]] · Apps and Integrations
 - [[Changes/Devin/2025-08-12-improved-integration-for-slack|Improved Integration for Slack]] · Apps and Integrations
 - [[Changes/Devin/2025-08-12-various-reliability-performance-and-usability-improvements-across-the-app|Various reliability, performance, and usability improvements across the app]] · Reliability and Performance
@@ -83,14 +84,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Safety and Privacy
 
-- Earlier: 2025-08-11 · Dify · [[Changes/Dify/2025-08-11-3-safety-and-privacy-changes-in-1-7-2|3 Safety and Privacy changes in 1.7.2]]
+- Earlier: 2025-08-11 · Lovable · [[Changes/Lovable/2025-08-11-lovable-business-plan|Lovable Business plan]]
 - Later: 2025-08-12 · Gemini CLI · [[Changes/Gemini CLI/2025-08-12-2-safety-and-privacy-changes-in-v0-1-19|2 Safety and Privacy changes in v0.1.19]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

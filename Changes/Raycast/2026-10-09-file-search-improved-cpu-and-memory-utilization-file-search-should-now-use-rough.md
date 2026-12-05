@@ -1,23 +1,23 @@
 ---
 card_id: raycast-2026-10-09-0b6178
 date: '2026-10-09'
-description: 'Raycast · 2026-10-09 · Memory and Personalization: File Search : Improved
-  CPU and memory utilization. File Search should now use roughly up to ~80% less memory…'
+description: 'Raycast · 2026-10-09 · Reliability and Performance: File Search : Improved
+  CPU and memory utilization. File Search should now use roughly up to ~80% less…'
 diffusion:
-  first_in_tracked: '[[Changes/ChatGPT/2023-07-20-we-re-starting-to-roll-out-custom-instructions-giving-you-more-control-over-chat-37833c|Custom
-    instructions are rolling out in beta]]'
+  first_in_tracked: '[[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening
+    Projects is now much faster]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 1177
+  lag_days: 2881
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
-  theme: memory
+  theme: reliability-performance
   tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 7a1045c44ac04bf6c612d7d01aa62b15f374657f9644568734926d87817d7fe0
+machine_hash: 951c8215def1cd2686392f9888bcede73144610d316f098e3b466cd5a1edba2a
 product: raycast
 product_name: Raycast
 record:
@@ -42,30 +42,20 @@ record:
   slug: file-search-improved-cpu-and-memory-utilization-file-search-should-now-use-rough
   source_release: raycast-2026-10-09-windows-2-7-96930609
   source_type: raycast_changelog
-  theme: memory
-  theme_matches:
-  - matched_terms:
-    - memory
-    score: 110
-    theme: memory
-  - matched_terms:
-    - documents
-    score: 50
-    theme: file-data
-  - matched_terms:
-    - faster
-    score: 50
-    theme: reliability-performance
+  theme: reliability-performance
+  theme_resolution: semantic-boundary-review-v1
   title: 'File Search : Improved CPU and memory utilization'
   type: change
 related_changes:
-- '[[Changes/Midjourney/2026-10-08-organization-improvements|ORGANIZATION IMPROVEMENTS]]'
-- '[[Changes/OpenClaw/2026-10-08-2-memory-and-personalization-changes-in-v2026-9-9|2
-  Memory and Personalization changes in v2026.9.9]]'
-- '[[Changes/Devin/2026-10-09-memory-and-dreaming|Memory and dreaming]]'
+- '[[Changes/Midjourney/2026-10-08-we-re-trying-to-both-improve-performance-and-just-generally-investigate-this-dir|We''re
+  trying to both improve performance and just generally investigate…]]'
+- '[[Changes/Ollama/2026-10-08-models-downloaded-with-earlier-versions-of-ollama-are-upgraded-in-the-background|Models
+  downloaded with earlier versions of Ollama are upgraded in the background…]]'
+- '[[Changes/Claude Code/2026-10-09-improved-transcript-toggle-ctrl-o-responsiveness-in-code-heavy-conversations-by|Improved
+  transcript toggle (ctrl+o) responsiveness in code-heavy conversations…]]'
 source_release: '[[Releases/Raycast/raycast-2026-10-09-windows-2-7-96930609|raycast-2026-10-09-windows-2-7-96930609]]'
 source_type: raycast_changelog
-theme: memory
+theme: reliability-performance
 title: 'File Search : Improved CPU and memory utilization'
 type: change
 ---
@@ -73,7 +63,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # File Search : Improved CPU and memory utilization
 
-**Raycast** · 2026-10-09 · [[Themes/memory|Memory and Personalization]] · [Official source](https://www.raycast.com/changelog/windows/2-7) · from [[Releases/Raycast/raycast-2026-10-09-windows-2-7-96930609|Raycast windows 2.7]]
+**Raycast** · 2026-10-09 · [[Themes/reliability-performance|Reliability and Performance]] · [Official source](https://www.raycast.com/changelog/windows/2-7) · from [[Releases/Raycast/raycast-2026-10-09-windows-2-7-96930609|Raycast windows 2.7]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -99,16 +91,16 @@ type: change
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Memory and Personalization
+## Nearby in Reliability and Performance
 
-- Earlier: 2026-10-09 · Devin · [[Changes/Devin/2026-10-09-memory-and-dreaming|Memory and dreaming]]
-- Later: 2026-10-09 · Raycast · [[Changes/Raycast/2026-10-09-we-made-more-memory-and-performance-improvements-ai-chat-notes-and-settings-now|We made more memory and performance improvements]]
+- Earlier: 2026-10-09 · Claude Code · [[Changes/Claude Code/2026-10-09-improved-transcript-toggle-ctrl-o-responsiveness-in-code-heavy-conversations-by|Improved transcript toggle (ctrl+o) responsiveness in code-heavy conversations…]]
+- Later: 2026-10-09 · Raycast · [[Changes/Raycast/2026-10-09-3-reliability-and-performance-changes-in-raycast-macos-2-7|3 Reliability and Performance changes in Raycast macos 2.7]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-20 · ChatGPT · [[Changes/ChatGPT/2023-07-20-we-re-starting-to-roll-out-custom-instructions-giving-you-more-control-over-chat-37833c|Custom instructions are rolling out in beta]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: a9b145fbdbcb589130014d41e1d001c47ca223c87d9476e7af2bc616e1351927
+machine_hash: 383dd5c39e062c1de573663162a06a450f89ef323c9ba83326b90b751cb5a6fd
 product: cline
 product_name: Cline
 record:
@@ -60,8 +60,8 @@ record:
     Code…
   type: change
 related_changes:
-- '[[Changes/Open WebUI/2026-06-29-25-model-support-changes-in-v0-10-0|25 Model Support
-  changes in v0.10.0]]'
+- '[[Changes/Runway/2026-06-29-generate-up-to-120-seconds-of-dynamic-speech-sound-design-and-music-with-simple|Seed
+  Audio 1.0]]'
 - '[[Changes/Claude/2026-06-30-claude-sonnet-5-launch|Claude Sonnet 5 launch]]'
 - '[[Changes/Claude Code/2026-06-30-introducing-claude-sonnet-5-now-the-default-model-in-claude-code-with-a-native-1|Introducing
   Claude Sonnet 5]]'
@@ -77,6 +77,8 @@ type: change
 # Add support for Claude Sonnet 5 across the Anthropic, Bedrock, Vertex, Claude Code…
 
 **Cline** · 2026-06-30 · [[Themes/model-support|Model Support]] · [Official source](https://github.com/cline/cline/releases/tag/v4.0.5) · from [[Releases/Cline/cline-2026-06-30-v4-0-5-github-347073726-bcc213b8|v4.0.5]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -99,7 +101,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -1,0 +1,14 @@
+{
+  "complete": true,
+  "protocol_sha256": "46ac5ac215279cf2e1d4362afc17e42f84a889a4fbe69dc91603b798ac3e40c1",
+  "rows": 820,
+  "chunks": 823,
+  "max_full_input_tokens": 860,
+  "full_source_token_coverage": true,
+  "vectors_sha256": "5e27fbbc5d5acf418d5c01a2efa3917fc7e3edf9cc5be722ebceae7df4c7e4ed",
+  "retrieved_examples_sha256": "ae0e3fc539970fe756865ad58c3a141a20fe5ea197778272bf73af7a813611fd",
+  "elapsed_s": 19.245,
+  "all_model_files_verified_before_and_after": true,
+  "ranking_uses_no_query_labels": true,
+  "new_independent_samples_selected": false
+}

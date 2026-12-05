@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 93cbbf4c4b9dc76025886c82fb73cd26e6025004b3184830eb786e451367b317
+machine_hash: d21425c9e211abe4aa8492142aae4b2026412737c60f17a04c623bbad4a66c3d
 product: raycast
 product_name: Raycast
 record:
@@ -66,6 +66,8 @@ type: change
 # Rich Extension Metadata
 
 **Raycast** · 2022-03-24 · [[Themes/apps-integrations|Apps and Integrations]] · Launch · [Official source](https://www.raycast.com/changelog/macos-v1/1-31-0) · from [[Releases/Raycast/raycast-2022-03-24-macos-v1-1-31-0-de2d41b4|Raycast macos-v1 1.31.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -80,7 +82,7 @@ type: change
 - [[Changes/Raycast/2022-03-24-confetti-celebrate-all-your-computer-accomplishments-with-our-brand-new-confetti|Confetti: Celebrate all your computer accomplishments with our brand new confetti…]] · Developer Workflow
 - [[Changes/Raycast/2022-03-24-memory-set-a-lower-cache-size-for-images-this-may-reduce-the-app-s-memory-footpr|Memory: Set a lower cache size for images]] · Reliability and Performance
 - [[Changes/Raycast/2022-03-24-2-interface-experience-changes-in-raycast-macos-v1-1-31-0|2 Interface Experience changes in Raycast macos-v1 1.31.0]] · Interface Experience
-- [[Changes/Raycast/2022-03-24-root-search-running-app-activity-indicator-now-respects-dock-s-show-indicator-fo|Root Search: Running app activity indicator now respects Dock’s…]] · Apps and Integrations
+- [[Changes/Raycast/2022-03-24-root-search-running-app-activity-indicator-now-respects-dock-s-show-indicator-fo|Root Search: Running app activity indicator now respects Dock’s…]] · Interface Experience
 - [[Changes/Raycast/2022-03-24-3-other-changes-in-raycast-macos-v1-1-31-0|3 other changes in Raycast macos-v1 1.31.0]] · Other changes
 <!-- chronolog:end -->
 
@@ -94,7 +96,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: launch
-machine_hash: ffa9033734ad0a2f420754a0fe605b8ddd62c351024688e625f0790108592538
+machine_hash: 603ba8823e3e38dc1e06b4e3c215bd245267302c60ac1b1395a98672194bbd6e
 product: lovable
 product_name: Lovable
 record:
@@ -71,6 +71,8 @@ type: change
 # Productivity app connectors: Google Workspace, Microsoft 365
 
 **Lovable** · 2026-04-24 · [[Themes/apps-integrations|Apps and Integrations]] · Launch · [Official source](https://docs.lovable.dev/changelog) · from [[Releases/Lovable/lovable-2026-04-24-2026-04-24-4062672c|Lovable updates — 2026-04-24]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -99,10 +101,10 @@ type: change
 - [[Changes/Lovable/2026-04-24-group-based-access-and-granular-publishing|Group-based access and granular publishing]] · Enterprise and Administration
 - [[Changes/Lovable/2026-04-24-knowledge-and-content-app-connectors-fireflies-gemini-enterprise-wordpress|Knowledge and content app connectors: Fireflies, Gemini Enterprise, WordPress]] · Model Support
 - [[Changes/Lovable/2026-04-24-labs-tab-the-labs-tab-has-been-removed-from-settings-github-branch-switching-is|Labs tab. The Labs tab has been removed from settings]] · Editor Experience
-- [[Changes/Lovable/2026-04-24-saml-2-0-single-sign-on-for-your-apps|SAML 2.0 single sign-on for your apps]] · Apps and Integrations
+- [[Changes/Lovable/2026-04-24-saml-2-0-single-sign-on-for-your-apps|SAML 2.0 single sign-on for your apps]] · Account and Access
 - [[Changes/Lovable/2026-04-24-chat-connectors-sentry-mcp|Chat connectors: Sentry MCP]] · Apps and Integrations
 - [[Changes/Lovable/2026-04-24-workspace-provisioning|Workspace provisioning]] · Enterprise and Administration
-- [[Changes/Lovable/2026-04-24-lovable-desktop-app|Lovable desktop app]] · Mobile and Desktop
+- [[Changes/Lovable/2026-04-24-lovable-desktop-app|Lovable desktop app]] · Apps and Integrations
 - [[Changes/Lovable/2026-04-24-public-project-visibility-public-project-visibility-has-been-removed-all-public|Public project visibility. Public project visibility has been removed]] · Other changes
 <!-- chronolog:end -->
 
@@ -116,7 +118,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

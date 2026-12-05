@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 3d55691868fb6e61df9015a95d9bc268204c32976db7c92c27279c95f467857b
+machine_hash: 8b2476b2c15622793adec4a08e07784ea5e26d07033afb4231d4bd6e0790129c
 product: descript
 product_name: Descript
 record:
@@ -61,6 +61,8 @@ type: change
 # Using Remove ignored text in Edit for clarity will now close the Underlord sidebar
 
 **Descript** · 2024-09-25 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://feedback.descript.com/changelog/release-version-99) · from [[Releases/Descript/descript-2024-09-25-66f1ed3467f5b0cbdcc0d155-14be1212|Release Version 99]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -73,7 +75,7 @@ type: change
 ## Also in this release
 
 - [[Changes/Descript/2024-09-25-new-powers-for-enterprise-drive-admins|New powers for Enterprise Drive admins]] · Enterprise and Administration
-- [[Changes/Descript/2024-09-25-additional-editor-updates|Additional editor updates]] · Editor Experience
+- [[Changes/Descript/2024-09-25-additional-editor-updates|Additional editor updates]] · Files and Data
 - [[Changes/Descript/2024-09-25-new-scene-toolbar-under-the-canvas|New scene toolbar under the Canvas]] · Files and Data
 <!-- chronolog:end -->
 
@@ -87,7 +89,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

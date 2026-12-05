@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 9e0a74f388a73ebb630d2ca3dacc597f3f4175f27530faf158f25327709e5181
+machine_hash: 5eea62808ecddd628f3c116719c36ffa4c98bad76d57ed5b1162a696a559c92e
 product: notion
 product_name: Notion
 record:
@@ -59,6 +59,8 @@ type: change
 # Create dynamic previews of GitHub PRs, Slack messages, Jira issues & more
 
 **Notion** · 2021-11-02 · [[Themes/apps-integrations|Apps and Integrations]] · Launch · [Official source](https://www.notion.com/releases/2021-11-02) · from [[Releases/Notion/notion-2021-11-02-https-www-notion-com-releases-2021-11-02-08ecdf08|Link previews 🔗]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -77,13 +79,13 @@ type: change
 ## Nearby in Apps and Integrations
 
 - Earlier: 2021-10-19 · Notion · [[Changes/Notion/2021-10-19-any-workspace-member-can-add-integrations|Any workspace member can add integrations]]
-- Later: 2021-11-30 · Raycast · [[Changes/Raycast/2021-11-30-extension-store-api|Extension Store & API]]
+- Later: 2021-11-26 · Synthesia · [[Changes/Synthesia/2021-11-26-you-can-now-embed-synthesia-videos-directly-on-your-website-edits-in-studio-upda|Video embeds]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

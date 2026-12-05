@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: a11b8dcf714b4c4567af4717fee84f9ccf092e58f2caefe23cc4afe620d5330e
+machine_hash: d5f55cd01068ad57b1e2d934d97ad0ad825e1dbbb28dbe96d112aa8b0ef0ea8a
 product: descript
 product_name: Descript
 record:
@@ -55,6 +55,8 @@ type: change
 # Right-click menu in Media Library
 
 **Descript** · 2019-09-18 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://feedback.descript.com/changelog/right-click-menu-in-media-library) · from [[Releases/Descript/descript-2019-09-18-5d81c8a2a2715129a5de8902-0ab50d6b|Right-click menu in Media Library]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -77,7 +79,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

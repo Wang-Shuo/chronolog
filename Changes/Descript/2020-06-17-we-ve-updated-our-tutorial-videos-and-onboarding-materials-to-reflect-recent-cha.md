@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: ba6262935a5a4ae6b6be1fcf6e150c8bacc2182b8f95694cad0520652b57fa3a
+machine_hash: bee9e00760cf3b298c61181aae624f77969a42dc00eca34d271ad7ea85d70026
 product: descript
 product_name: Descript
 record:
@@ -64,6 +64,8 @@ type: change
 # Descript Tutorials
 
 **Descript** · 2020-06-17 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://feedback.descript.com/changelog/descript-tutorials) · from [[Releases/Descript/descript-2020-06-17-5ee95447b61a0867029c7092-ef6e18bb|Descript Tutorials]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,7 +88,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

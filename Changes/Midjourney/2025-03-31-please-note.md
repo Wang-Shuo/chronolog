@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: a0a16dcf02f1ae47af1a1915e27abe76bee139095315074c751207273467e111
+machine_hash: bd64d7edf16d6179a65174b0b5558fc18917f0a2bf5ec8f645e637b5617e165d
 product: midjourney
 product_name: Midjourney
 record:
@@ -48,10 +48,11 @@ record:
   title: Please Note
   type: change
 related_changes:
+- '[[Changes/LM Studio/2025-03-27-7-model-support-changes-in-lm-studio-0-3-14|7 Model
+  Support changes in LM Studio 0.3.14]]'
 - '[[Changes/Midjourney/2025-03-30-please-note|Please Note]]'
 - '[[Changes/Aider/2025-03-31-3-model-support-changes-in-v0-80-0|3 Model Support changes
   in v0.80.0]]'
-- '[[Changes/ElevenLabs/2025-03-31-text-to-speech|Text to speech]]'
 source_release: '[[Releases/Midjourney/midjourney-2025-03-31-https-updates-midjourney-com-v7-rating-party-round-3-7a38130a|midjourney-2025-03-31-https-updates-midjourney-com-v7-rating-party-round-3-7a38130a]]'
 source_type: midjourney_changelog
 theme: model-support
@@ -63,6 +64,8 @@ type: change
 # Please Note
 
 **Midjourney** · 2025-03-31 · [[Themes/model-support|Model Support]] · Launch · [Official source](https://updates.midjourney.com/v7-rating-party-round-3/) · from [[Releases/Midjourney/midjourney-2025-03-31-https-updates-midjourney-com-v7-rating-party-round-3-7a38130a|V7 Rating Party - Round 3]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -84,14 +87,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Model Support
 
-- Earlier: 2025-03-31 · ElevenLabs · [[Changes/ElevenLabs/2025-03-31-text-to-speech|Text to speech]]
+- Earlier: 2025-03-31 · Aider · [[Changes/Aider/2025-03-31-3-model-support-changes-in-v0-80-0|3 Model Support changes in v0.80.0]]
 - Later: 2025-04-01 · Cline · [[Changes/Cline/2025-04-01-3-model-support-changes-in-v3-8-5|3 Model Support changes in v3.8.5]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

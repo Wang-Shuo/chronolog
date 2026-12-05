@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 20a210ce88677a5657ebcdd272b23e925a54d215da2295f6186936d4b7ac6d30
+machine_hash: 9fd87e409250cd12a11c5e00543bdddda5f7b5e85afe01d3b286ee68e0b52037
 product: suno
 product_name: Suno
 record:
@@ -83,6 +83,8 @@ type: change
 # V3 is coming soon, and we believe it has the potential to redefine…
 
 **Suno** · 2024-02-22 · [[Themes/model-support|Model Support]] · [Official source](https://suno.com/release-notes/v3-alpha-access-for-pro-premier-members) · from [[Releases/Suno/suno-2024-02-22-e-v3-alpha-access-for-pro-premier-members-a35c7878|V3 Alpha Access for Pro & Premier Members]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -110,7 +112,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

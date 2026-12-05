@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 0d0c406b1558c8922cb6a45efd0c25c0e9a73476680890bf8a452137a4683158
+machine_hash: b0852164e71140243c300ea4a6ccea77393ed84c0043ad38ad57edabeb9e1800
 product: ollama
 product_name: Ollama
 record:
@@ -43,10 +43,9 @@ record:
   title: '`ollama serve` will now print prompt when `OLLAMA_DEBUG=1` is set'
   type: change
 related_changes:
+- '[[Changes/Cursor/2024-01-15-working-wsl-codebase-search|Working WSL codebase search]]'
 - '[[Changes/Ollama/2024-01-20-2-developer-workflow-changes-in-v0-1-21|2 Developer
   Workflow changes in v0.1.21]]'
-- '[[Changes/Raycast/2024-01-24-another-new-action-this-time-to-disable-commands-from-the-root-search-search-for|Another
-  new action, this time to disable commands from the root search]]'
 - '[[Changes/Dify/2024-02-01-2-developer-workflow-changes-in-0-5-3|2 Developer Workflow
   changes in 0.5.3]]'
 source_release: '[[Releases/Ollama/ollama-2024-02-02-v0-1-23-github-139618642-fffe661f|ollama-2024-02-02-v0-1-23-github-139618642-fffe661f]]'
@@ -60,6 +59,8 @@ type: change
 # `ollama serve` will now print prompt when `OLLAMA_DEBUG=1` is set
 
 **Ollama** · 2024-02-02 · [[Themes/developer-workflow|Developer Workflow]] · [Official source](https://github.com/ollama/ollama/releases/tag/v0.1.23) · from [[Releases/Ollama/ollama-2024-02-02-v0-1-23-github-139618642-fffe661f|v0.1.23]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,7 +88,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
+- Earliest classified record in the tracked set (unreviewed): 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

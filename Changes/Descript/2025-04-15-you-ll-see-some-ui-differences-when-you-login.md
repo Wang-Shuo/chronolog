@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 2cf492dfd4511a927051f4a078d608c0bf510d362e2d967e470583a283d08abc
+machine_hash: 788069eaa68beeace313689720cb9e73a78ca9d079493ceb008369e208d0a497
 product: descript
 product_name: Descript
 record:
@@ -74,6 +74,8 @@ type: change
 # A new look for login
 
 **Descript** · 2025-04-15 · [[Themes/account-access|Account and Access]] · [Official source](https://feedback.descript.com/changelog/a-new-look-for-login) · from [[Releases/Descript/descript-2025-04-15-67fed4ad12dea558ccc2b92b-f724db99|A new look for login]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -108,7 +110,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

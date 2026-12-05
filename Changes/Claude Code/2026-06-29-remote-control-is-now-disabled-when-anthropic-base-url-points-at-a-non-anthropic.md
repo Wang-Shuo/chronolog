@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 798bfbd0d7df6fa15227c046c03dff456da0786fa894ea28d7a87dae78a69e64
+machine_hash: a158f2ba1da6abb5c94b1cd6c13acde04355005ca08f8da43b8fcfd9a8c85912
 product: claude-code
 product_name: Claude Code
 record:
@@ -61,6 +61,8 @@ type: change
 # Remote Control is now disabled when `ANTHROPIC_BASE_URL` points at a non-Anthropic…
 
 **Claude Code** · 2026-06-29 · [[Themes/apps-integrations|Apps and Integrations]] · [Official source](https://github.com/anthropics/claude-code/releases/tag/v2.1.196) · from [[Releases/Claude Code/claude-code-2026-06-29-v2-1-196-github-346482381-e21be272|v2.1.196]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,13 +88,13 @@ type: change
 ## Nearby in Apps and Integrations
 
 - Earlier: 2026-06-28 · Cline · [[Changes/Cline/2026-06-28-roll-the-stable-vs-code-extension-back-to-the-pre-sdk-migration-codebase-to-reso|Roll the stable VS Code extension back to the pre-SDK-migration codebase to resolve…]]
-- Later: 2026-06-29 · ElevenLabs · [[Changes/ElevenLabs/2026-06-29-sdk-releases|SDK Releases]]
+- Later: 2026-06-29 · Lovable · [[Changes/Lovable/2026-06-29-app-connector-x|App connector: X]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

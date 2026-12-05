@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 5471fd5dac94b6f173feb015f05202342494fde4bdac7187c10afc356e302dc5
+machine_hash: 0e7df0c371fcc562438700f672dfd64a1b9c5aab6280381b68f25bb2fbd24a2c
 product: raycast
 product_name: Raycast
 record:
@@ -60,6 +60,8 @@ type: change
 # My Schedule: Meetings should now be opened in the native application if available…
 
 **Raycast** · 2026-04-10 · [[Themes/collaboration|Collaboration]] · [Official source](https://www.raycast.com/changelog/macos/0-53) · from [[Releases/Raycast/raycast-2026-04-10-macos-0-53-d57fb79a|Raycast macos 0.53]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -72,7 +74,7 @@ type: change
 ## Also in this release
 
 - [[Changes/Raycast/2026-04-10-raycast-notes-added-show-notes-toggle-in-menu-bar-and-escape-key-loses-focus-set|Raycast Notes: Added “Show Notes Toggle in Menu Bar” and “Escape Key Loses Focus” settings]] · Interface Experience
-- [[Changes/Raycast/2026-04-10-what-s-new-added-a-setting-to-the-changelog-command-to-disable-what-s-new-items|What’s New : Added a setting to the Changelog command to disable “What’s new?” items…]] · Developer Workflow
+- [[Changes/Raycast/2026-04-10-what-s-new-added-a-setting-to-the-changelog-command-to-disable-what-s-new-items|What’s New : Added a setting to the Changelog command to disable “What’s new?” items…]] · Interface Experience
 - [[Changes/Raycast/2026-04-10-2-reliability-and-performance-changes-in-raycast-macos-0-53|2 Reliability and Performance changes in Raycast macos 0.53]] · Reliability and Performance
 - [[Changes/Raycast/2026-04-10-7-other-changes-in-raycast-macos-0-53|7 other changes in Raycast macos 0.53]] · Other changes
 <!-- chronolog:end -->
@@ -87,7 +89,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
+- Earliest classified record in the tracked set (unreviewed): 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

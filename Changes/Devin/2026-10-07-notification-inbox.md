@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: e498b18e2ad327d1cf345d8f71bbb05f26df2c95a25ee6bba48a4132ecbd095e
+machine_hash: 41b81127d2e1510726cb87dfac1d2e3f921cb483e7e38e824cd0b014b1f65c28
 product: devin
 product_name: Devin
 record:
@@ -55,11 +55,10 @@ record:
   title: Notification Inbox
   type: change
 related_changes:
-- '[[Changes/OpenHands/2026-10-06-feat-outline-the-back-navigation-control-on-settings-sub-pages-by-errmakov-in-ht|feat:
-  outline the back navigation control on settings sub-pages]]'
 - '[[Changes/Codex CLI/2026-10-07-49856-support-daybreak-selection-in-codex-exec-etraut-openai|♯49856
   Support Daybreak selection in codex exec @etraut-openai]]'
 - '[[Changes/Devin/2026-10-07-command-palette-refinements|Command Palette Refinements]]'
+- '[[Changes/Devin/2026-10-07-microsoft-teams|Microsoft Teams]]'
 source_release: '[[Releases/Devin/devin-2026-10-07-2026-10-07-b6b5dd50|devin-2026-10-07-2026-10-07-b6b5dd50]]'
 source_type: devin_changelog
 theme: interface-experience
@@ -71,6 +70,8 @@ type: change
 # Notification Inbox
 
 **Devin** · 2026-10-07 · [[Themes/interface-experience|Interface Experience]] · Launch · [Official source](https://docs.devin.ai/release-notes/2026) · from [[Releases/Devin/devin-2026-10-07-2026-10-07-b6b5dd50|Devin updates — 2026-10-07]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -90,7 +91,7 @@ type: change
 - [[Changes/Devin/2026-10-07-analytics|Analytics]] · Editor Experience
 - [[Changes/Devin/2026-10-07-private-key-strings-are-redacted-more-aggressively|Private Key Strings Are Redacted More Aggressively]] · Developer Workflow
 - [[Changes/Devin/2026-10-07-devin-review-permissions|Devin Review Permissions]] · Safety and Privacy
-- [[Changes/Devin/2026-10-07-microsoft-teams|Microsoft Teams]] · Collaboration
+- [[Changes/Devin/2026-10-07-microsoft-teams|Microsoft Teams]] · Interface Experience
 - [[Changes/Devin/2026-10-07-preview-chips-are-links|Preview Chips Are Links]] · Editor Experience
 - [[Changes/Devin/2026-10-07-slack|Slack]] · Files and Data
 - [[Changes/Devin/2026-10-07-merge-queue-status-across-the-app|Merge Queue Status Across the App]] · Developer Workflow
@@ -107,7 +108,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: eec03c4b3998d7ad93aa54e870bf49a32fc02edc92811ad9353cf910e7cf86cb
+machine_hash: 01c1f3c0a9ed5bfd1e4f22a0437ee61e025808f9758c9345051cc6765f56afa6
 product: github-copilot-cli
 product_name: GitHub Copilot CLI
 record:
@@ -41,6 +41,12 @@ record:
   theme: model-support
   theme_matches: []
   theme_resolution: manual-semantic-rule-v2
+  theme_review:
+    rationale: Prompting for a named model changes its behavior.
+    reviewed_on: '2026-11-10'
+    reviewer: Codex · archived-evidence semantic review
+    source_sha256: 255bc9ffb308fd24b1c6711f5c0788963287e83506c7a38b9df1b355c5b5a7cb
+    theme: model-support
   title: Improved prompting for Sonnet 4.5 to reduce the number of intermediate markdown…
   type: change
 related_changes:
@@ -61,6 +67,8 @@ type: change
 # Improved prompting for Sonnet 4.5 to reduce the number of intermediate markdown…
 
 **GitHub Copilot CLI** · 2025-10-24 · [[Themes/model-support|Model Support]] · [Official source](https://github.com/github/copilot-cli/releases/tag/v0.0.351) · from [[Releases/GitHub Copilot CLI/github-copilot-cli-2025-10-24-v0-0-351-github-257144222-0cb79d81|0.0.351]]
+
+Theme classification reviewed: 2026-11-10 · Codex · archived-evidence semantic review. This is not a capability launch-date review.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,7 +95,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

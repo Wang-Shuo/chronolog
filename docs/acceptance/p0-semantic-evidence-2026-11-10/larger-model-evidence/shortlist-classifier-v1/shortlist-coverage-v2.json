@@ -1,0 +1,39 @@
+{
+  "purpose": "Coverage diagnostic on known133 development examples; an upper bound, never classification accuracy",
+  "top5_plus_skip_and_uncategorized": 127,
+  "total": 133,
+  "uncovered": [
+    {
+      "card_id": "claude-code-2026-04-02-76e8e8",
+      "expected": "projects-workspaces",
+      "prediction": "reliability-performance"
+    },
+    {
+      "card_id": "superwhisper-2026-04-15-443a28",
+      "expected": "model-support",
+      "prediction": "interface-experience"
+    },
+    {
+      "card_id": "ollama-2025-07-02-1783f9",
+      "expected": "model-support",
+      "prediction": "file-data"
+    },
+    {
+      "card_id": "openclaw-2026-10-13-75bafa",
+      "expected": "multimodal",
+      "prediction": "model-support"
+    },
+    {
+      "card_id": "opencode-2026-04-19-9807e8",
+      "expected": "model-support",
+      "prediction": "reliability-performance"
+    },
+    {
+      "card_id": "ollama-2026-11-03-03398c",
+      "expected": "search-browsing",
+      "prediction": "reliability-performance"
+    }
+  ],
+  "candidate_selection_uses_only_existing_model_probabilities": true,
+  "labels_used_only_for_this_diagnostic": true
+}

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 2f335b17a621053f6573c76538871971aa05c65dbde0f9034ca35c634454e069
+machine_hash: fbd6aec204ebeab8ac4d58e4fa23798959d49b796e8774719a42f4a7c9a4634e
 product: notion
 product_name: Notion
 record:
@@ -60,6 +60,8 @@ type: change
 # Notifications to stay in the loop
 
 **Notion** · 2023-05-31 · [[Themes/automation-scheduling|Automation and Scheduling]] · Launch · [Official source](https://www.notion.com/releases/2023-05-31) · from [[Releases/Notion/notion-2023-05-31-https-www-notion-com-releases-2023-05-31-be6ec354|Notion 2.30: Project Management]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -85,7 +87,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-change-gain-with-volume-automation|Change gain, with volume automation]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-change-gain-with-volume-automation|Change gain, with volume automation]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

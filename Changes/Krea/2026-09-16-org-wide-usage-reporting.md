@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 948c1ab4a452acac7c4ed555c57fe67f587b130d547944df47ea86731a35676c
+machine_hash: e398c686732dc9ed2450d17b2290fb465a7451bcbc9054aa57839cb21aaab8f1
 product: krea
 product_name: Krea
 record:
@@ -62,10 +62,10 @@ record:
   title: Org-wide Usage reporting
   type: change
 related_changes:
-- '[[Changes/Lovable/2026-09-15-removed-workspace-level-ai-model-training-setting|Removed:
-  workspace-level AI model training setting]]'
 - '[[Changes/Notion/2026-09-15-browse-every-model-and-see-which-is-best-for-the-job|Browse
   every model, and see which is best for the job]]'
+- '[[Changes/Notion/2026-09-15-take-your-team-s-skills-to-claude-code-codex-cursor-and-more|Take
+  your team’s skills to Claude Code, Codex, Cursor, and more]]'
 - '[[Changes/GitHub Copilot CLI/2026-09-16-13-model-support-changes-in-v1-0-85|13
   Model Support changes in v1.0.85]]'
 source_release: '[[Releases/Krea/krea-2026-09-16-2026-09-16-organizations-opens-to-everyone-plus-workspace-captur-fa5d8cfc|krea-2026-09-16-2026-09-16-organizations-opens-to-everyone-plus-workspace-captur-fa5d8cfc]]'
@@ -79,6 +79,8 @@ type: change
 # Org-wide Usage reporting
 
 **Krea** · 2026-09-16 · [[Themes/model-support|Model Support]] · Launch · [Official source](https://www.krea.ai/docs/changelog) · from [[Releases/Krea/krea-2026-09-16-2026-09-16-organizations-opens-to-everyone-plus-workspace-captur-fa5d8cfc|Organizations opens to everyone, plus workspace capture, tags, member usage limits, and org-wide Usage reporting]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -106,7 +108,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

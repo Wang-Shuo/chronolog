@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: c5329ac82818a15be92c5004441a3a028f93e039f693638e6ffcb80fe914163f
+machine_hash: 44ed77bf9ae7df5c62fcdc07547aa78232c2c89edd3cc1ed57108940d27820fd
 product: cline
 product_name: Cline
 record:
@@ -60,6 +60,8 @@ type: change
 # Add ability to detect when user edits files manually so Cline knows to re-read…
 
 **Cline** · 2025-04-06 · [[Themes/editor-experience|Editor Experience]] · [Official source](https://github.com/cline/cline/releases/tag/v3.9.2) · from [[Releases/Cline/cline-2025-04-06-v3-9-2-github-210579054-7c606c67|v3.9.2]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,7 +88,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

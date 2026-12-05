@@ -1,30 +1,20 @@
 ---
 card_id: gemini-cli-2025-07-30-8ad7f6
 date: '2025-07-30'
-description: 'Gemini CLI · 2025-07-30 · Context Window: 2 changes in Release v0.1.15
+description: 'Gemini CLI · 2025-07-30 · Other changes: 2 changes in Release v0.1.15
   — bug(ux): update context percentage when /clear command is run by @nsalerni in…'
-diffusion:
-  first_in_tracked: '[[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click
-    to select a range]]'
-  inference: No adoption, equivalence, or causation claim.
-  lag_days: 2142
-  relation: same-theme-chronology
-  role: later-observed
-  scope: tracked-products-only
-  theme: context-window
-  tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 10d3ade496cacf50c8439c77bfc92bec42694b932fb1f08a60e754e7605a064a
+machine_hash: 3f98056b3e8557b135ca4b001ada3c98c07f7e9086c7c16164351d25de5409df
 product: gemini-cli
 product_name: Gemini CLI
 record:
   card_id: gemini-cli-2025-07-30-8ad7f6
   comparison: ''
   date: '2025-07-30'
-  description: 'Gemini CLI — Release v0.1.15: 2 Context Window changes'
+  description: 'Gemini CLI — Release v0.1.15: 2 other changes'
   evidence:
   - quote: 'bug(ux): update context percentage when /clear command is run by @nsalerni
       in https://github.com/google-gemini/gemini-cli/pull/4162'
@@ -40,27 +30,22 @@ record:
   slug: 2-context-window-changes-in-v0-1-15
   source_release: gemini-cli-2025-07-30-v0-1-15-github-236146632-10a2efdb
   source_type: github_releases
-  theme: context-window
-  title: 2 Context Window changes in v0.1.15
+  theme: uncategorized
+  theme_resolution: semantic-boundary-review-v1
+  theme_review_reason: semantic boundary requires source-context review
+  title: 2 other changes in v0.1.15
   type: change
-related_changes:
-- '[[Changes/Gemini CLI/2025-07-25-2-context-window-changes-in-v0-1-14|2 Context Window
-  changes in v0.1.14]]'
-- '[[Changes/Cline/2025-07-26-change-the-claude-code-max-output-tokens-by-barreirot-in-https-github-com-cline|Change
-  the CLAUDE_CODE_MAX_OUTPUT_TOKENS]]'
-- '[[Changes/Cursor/2025-07-29-at-the-end-of-a-conversation-you-can-now-see-how-much-of-the-context-window-is-u|View
-  context usage in Chat]]'
 source_release: '[[Releases/Gemini CLI/gemini-cli-2025-07-30-v0-1-15-github-236146632-10a2efdb|gemini-cli-2025-07-30-v0-1-15-github-236146632-10a2efdb]]'
 source_type: github_releases
-theme: context-window
-title: 2 Context Window changes in v0.1.15
+theme: uncategorized
+title: 2 other changes in v0.1.15
 type: change
 ---
 
 <!-- chronolog:begin region="header" -->
-# 2 Context Window changes in v0.1.15
+# 2 other changes in v0.1.15
 
-**Gemini CLI** · 2025-07-30 · [[Themes/context-window|Context Window]] · Digest · [Official source](https://github.com/google-gemini/gemini-cli/releases/tag/v0.1.15) · from [[Releases/Gemini CLI/gemini-cli-2025-07-30-v0-1-15-github-236146632-10a2efdb|Release v0.1.15]]
+**Gemini CLI** · 2025-07-30 · Other changes · Digest · [Official source](https://github.com/google-gemini/gemini-cli/releases/tag/v0.1.15) · from [[Releases/Gemini CLI/gemini-cli-2025-07-30-v0-1-15-github-236146632-10a2efdb|Release v0.1.15]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -92,16 +77,11 @@ Source: https://github.com/google-gemini/gemini-cli/releases/tag/v0.1.15
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Context Window
 
-- Earlier: 2025-07-29 · Cursor · [[Changes/Cursor/2025-07-29-at-the-end-of-a-conversation-you-can-now-see-how-much-of-the-context-window-is-u|View context usage in Chat]]
-- Later: 2025-08-02 · Gemini CLI · [[Changes/Gemini CLI/2025-08-02-3-context-window-changes-in-v0-1-16|3 Context Window changes in v0.1.16]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
-## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

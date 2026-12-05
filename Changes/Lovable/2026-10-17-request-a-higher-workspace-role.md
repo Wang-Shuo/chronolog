@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 646256a19f97952c1b8118426fa346945d2676d2398be332858a6e3250fc89a8
+machine_hash: 63c839320b61b872881f7ad66ae18ecd8129b65ac9ea3e6a7f98fb07f930e8e5
 product: lovable
 product_name: Lovable
 record:
@@ -58,10 +58,10 @@ record:
   title: Request a higher workspace role
   type: change
 related_changes:
+- '[[Changes/Lovable/2026-10-16-formatted-markdown-previews-in-the-files-tab|Formatted
+  Markdown previews in the Files tab]]'
 - '[[Changes/Open WebUI/2026-10-16-2-editor-experience-changes-in-v0-12-3|2 Editor
   Experience changes in v0.12.3]]'
-- '[[Changes/OpenClaw/2026-10-16-chat-refresh-after-updates-chats-stuck-on-server-updated-can-refresh-back-to-the|Chat
-  refresh after updates]]'
 - '[[Changes/v0/2026-10-16-large-files-that-cannot-be-previewed-can-be-downloaded-from-the-code-tab-which-s|Large
   files that cannot be previewed can be downloaded from the Code tab…]]'
 source_release: '[[Releases/Lovable/lovable-2026-10-17-2026-10-17-2905e67c|lovable-2026-10-17-2026-10-17-2905e67c]]'
@@ -75,6 +75,8 @@ type: change
 # Request a higher workspace role
 
 **Lovable** · 2026-10-17 · [[Themes/editor-experience|Editor Experience]] · Launch · [Official source](https://docs.lovable.dev/changelog) · from [[Releases/Lovable/lovable-2026-10-17-2026-10-17-2905e67c|Lovable updates — 2026-10-17]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,7 +88,7 @@ type: change
 <!-- chronolog:begin region="context" -->
 ## Also in this release
 
-- [[Changes/Lovable/2026-10-17-jump-to-your-last-chat-in-the-desktop-app|Jump to your last chat in the desktop app]] · Mobile and Desktop
+- [[Changes/Lovable/2026-10-17-jump-to-your-last-chat-in-the-desktop-app|Jump to your last chat in the desktop app]] · Interface Experience
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
@@ -99,7 +101,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

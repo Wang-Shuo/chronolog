@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: pricing
-machine_hash: d5a85407142c66c3c3bfa74362954a32834deb100f9a7f47fe28b515168cf934
+machine_hash: 1c5db62e962bcb0d6b918ef00d6ae8c32d2abc35580c7b06f22da342f7b79b84
 product: heygen
 product_name: HeyGen
 record:
@@ -61,6 +61,8 @@ type: change
 # Sub-workspace management: Refreshed UI for billing setup, cleaner management…
 
 **HeyGen** · 2026-03-25 · [[Themes/pricing-model|Pricing Model]] · Pricing · [Official source](https://heygen.noticeable.news/publications/new-admin-controls-for-enterprise) · from [[Releases/HeyGen/heygen-2026-03-25-https-heygen-noticeable-news-publications-new-admin-controls-for-9d316a4b|New admin controls for Enterprise]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,7 +89,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

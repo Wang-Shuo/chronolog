@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: policy
-machine_hash: 6ab47bc804f9c661294d594a4d0ef402f837de22c6aec1e30226a4907115dfa4
+machine_hash: 8b8973727f4e1c574f8ee7bc046c6d2830ece83f83bffd5546360f7915d8d962
 product: chatgpt
 product_name: ChatGPT
 record:
@@ -64,6 +64,8 @@ type: change
 # Legacy deep research mode deprecation notice
 
 **ChatGPT** · 2026-03-19 · [[Themes/search-browsing|Search and Browsing]] · Policy · [Official source](https://help.openai.com/en/articles/6825453-chatgpt-release-notes#legacy-deep-research-mode-deprecation-notice) · from [[Releases/ChatGPT/chatgpt-2026-03-19-legacy-deep-research-mode-deprecation-notice-99d97534|Legacy deep research mode deprecation notice]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,7 +88,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-05-28 · Descript · [[Changes/Descript/2020-05-28-added-ability-to-batch-delete-ignore-search-results|Added ability to batch delete/ignore search results]]
+- Earliest classified record in the tracked set (unreviewed): 2020-05-28 · Descript · [[Changes/Descript/2020-05-28-added-ability-to-batch-delete-ignore-search-results|Added ability to batch delete/ignore search results]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

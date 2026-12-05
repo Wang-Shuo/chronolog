@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 3e1c313b0101ab7a76d1541d8f198f3bdbee8bb525eaa2590d0bb094e163dfc4
+machine_hash: 9cadc0e0cc476f667dccd67f123ac33ed6337e9db3f4e1b3b4e0c9664ee957a8
 product: opencode
 product_name: OpenCode
 record:
@@ -69,6 +69,8 @@ type: change
 # Core Preserve Cerebras max_completion_tokens without applying an extra output cap
 
 **OpenCode** · 2026-08-21 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://opencode.ai/changelog/v1.18.20) · from [[Releases/OpenCode/opencode-2026-08-21-v1-18-20-9ff3d03e|v1.18.20]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -96,7 +98,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

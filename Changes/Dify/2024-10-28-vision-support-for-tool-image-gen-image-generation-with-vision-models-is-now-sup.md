@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 49bb07440c074de95a3fc5970c4b2a9e6940c9223f9cd3f75b2c99e4f4c4788d
+machine_hash: 37fed37c1e2bef08ccbd807c10c2d2001abe07d47408843618b2bcd4e173e844
 product: dify
 product_name: Dify
 record:
@@ -77,6 +77,8 @@ type: change
 # **Vision Support for Tool Image Gen:** Image generation with vision models is now…
 
 **Dify** · 2024-10-28 · [[Themes/image-generation|Image Generation]] · [Official source](https://github.com/langgenius/dify/releases/tag/0.10.2) · from [[Releases/Dify/dify-2024-10-28-0-10-2-github-182221061-a0360387|v0.10.2]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -108,7 +110,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-06-26 · Descript · [[Changes/Descript/2023-06-26-text-to-image-generation|Text-to-image generation]]
+- Earliest classified record in the tracked set (unreviewed): 2023-06-26 · Descript · [[Changes/Descript/2023-06-26-text-to-image-generation|Text-to-image generation]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

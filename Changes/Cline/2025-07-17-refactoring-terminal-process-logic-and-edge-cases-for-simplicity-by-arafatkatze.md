@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: b37cd96ecc1b9dc866caec8983c7420bf6ba00828beb5d95f3e2a7173862ed37
+machine_hash: bd8ec6fa6397575c5483b0cb9c026841b86a67e1726059bcc22d0853b5c8f4e2
 product: cline
 product_name: Cline
 record:
@@ -59,6 +59,8 @@ type: change
 # Refactoring terminal process logic and edge cases for simplicity
 
 **Cline** · 2025-07-17 · [[Themes/developer-workflow|Developer Workflow]] · [Official source](https://github.com/cline/cline/releases/tag/v3.19.6) · from [[Releases/Cline/cline-2025-07-17-v3-19-6-github-233014056-18f53a4b|v3.19.6]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -84,7 +86,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
+- Earliest classified record in the tracked set (unreviewed): 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

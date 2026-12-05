@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: d4940d8fcc8ead5a790850c2fa2c2c51b1901301c2ac6bc5b859a29d0686c9ef
+machine_hash: 04ed0c1c4c108d195a7c9eb6bb2bab834b12e2792cfd6e93de2aafee78f34af9
 product: devin
 product_name: Devin
 record:
@@ -60,6 +60,8 @@ type: change
 # Slack UX improvements
 
 **Devin** · 2025-09-12 · [[Themes/apps-integrations|Apps and Integrations]] · Launch · [Official source](https://docs.devin.ai/release-notes/2025) · from [[Releases/Devin/devin-2025-09-12-2025-09-12-019d2e90|Devin updates — 2025-09-12]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -71,7 +73,7 @@ type: change
 <!-- chronolog:begin region="context" -->
 ## Also in this release
 
-- [[Changes/Devin/2025-09-12-enterprise-settings-reorganization|Enterprise Settings reorganization]] · Enterprise and Administration
+- [[Changes/Devin/2025-09-12-enterprise-settings-reorganization|Enterprise Settings reorganization]] · Interface Experience
 - [[Changes/Devin/2025-09-12-integrations-page-access|Integrations page access]] · Apps and Integrations
 - [[Changes/Devin/2025-09-12-api-v2-knowledge-sharing|API v2 knowledge sharing]] · Collaboration
 <!-- chronolog:end -->
@@ -86,7 +88,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

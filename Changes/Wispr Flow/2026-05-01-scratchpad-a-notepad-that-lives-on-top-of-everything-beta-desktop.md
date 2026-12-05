@@ -1,23 +1,24 @@
 ---
 card_id: wispr-flow-2026-05-01-1fed5e
 date: '2026-05-01'
-description: 'Wispr Flow · 2026-05-01 · Mobile and Desktop: Scratchpad replaces Flow
-  Notes on Desktop. It''s a lightweight notepad you can pull up with a keyboard shortcut…'
+description: 'Wispr Flow · 2026-05-01 · Interface Experience: Scratchpad replaces
+  Flow Notes on Desktop. It''s a lightweight notepad you can pull up with a keyboard
+  shortcut…'
 diffusion:
-  first_in_tracked: '[[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command
-    + R to insert a speaker label (ctrl + R on Windows)]]'
+  first_in_tracked: '[[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed
+    Sidebar]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 2728
+  lag_days: 2574
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
-  theme: mobile-desktop
+  theme: interface-experience
   tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 3b95726af92932b61c32d62b033b62ace9612b0d0f4569a27ab5678868757812
+machine_hash: 1cd0dffa3f43b5b781e656efd8ff725d6d5651795ef2939bd8f600cca4668b3e
 product: wispr-flow
 product_name: Wispr Flow
 record:
@@ -54,19 +55,20 @@ record:
   slug: scratchpad-a-notepad-that-lives-on-top-of-everything-beta-desktop
   source_release: wispr-flow-2026-05-01-2026-05-01-1a235a49
   source_type: wispr_flow_changelog
-  theme: mobile-desktop
+  theme: interface-experience
+  theme_resolution: semantic-boundary-review-v1
   title: 'Scratchpad: A notepad that lives on top of everything (Beta) (Desktop)'
   type: change
 related_changes:
-- '[[Changes/OpenCode/2026-04-28-desktop-per-workspace-icon-overrides-now-stay-applied-for-subdirectories-in-the|Desktop
-  Per-workspace icon overrides now stay applied for subdirectories in the same repo]]'
-- '[[Changes/Cursor/2026-04-29-the-agents-that-run-in-the-cursor-desktop-app-cli-and-web-app-are-now-accessible|The
-  agents that run in the Cursor desktop app, CLI, and web app are now accessible…]]'
-- '[[Changes/Codex CLI/2026-04-30-3-mobile-and-desktop-changes-in-rust-v0-128-0|3
-  Mobile and Desktop changes in rust-v0.128.0]]'
+- '[[Changes/Codex CLI/2026-04-30-2-interface-experience-changes-in-rust-v0-128-0|2
+  Interface Experience changes in rust-v0.128.0]]'
+- '[[Changes/Raycast/2026-04-30-snippets-quickly-create-snippets-from-ai-chat-composer-or-notes-through-the-edit|Snippets:
+  Quickly create snippets from AI chat, composer or notes through the edit menu]]'
+- '[[Changes/GitHub Copilot CLI/2026-05-01-3-interface-experience-changes-in-v1-0-40|3
+  Interface Experience changes in v1.0.40]]'
 source_release: '[[Releases/Wispr Flow/wispr-flow-2026-05-01-2026-05-01-1a235a49|wispr-flow-2026-05-01-2026-05-01-1a235a49]]'
 source_type: wispr_flow_changelog
-theme: mobile-desktop
+theme: interface-experience
 title: 'Scratchpad: A notepad that lives on top of everything (Beta) (Desktop)'
 type: change
 ---
@@ -74,7 +76,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # Scratchpad: A notepad that lives on top of everything (Beta) (Desktop)
 
-**Wispr Flow** · 2026-05-01 · [[Themes/mobile-desktop|Mobile and Desktop]] · Launch · [Official source](https://wisprflow.ai/whats-new#may-1-2026) · from [[Releases/Wispr Flow/wispr-flow-2026-05-01-2026-05-01-1a235a49|Wispr Flow updates — 2026-05-01]]
+**Wispr Flow** · 2026-05-01 · [[Themes/interface-experience|Interface Experience]] · Launch · [Official source](https://wisprflow.ai/whats-new#may-1-2026) · from [[Releases/Wispr Flow/wispr-flow-2026-05-01-2026-05-01-1a235a49|Wispr Flow updates — 2026-05-01]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -94,20 +98,20 @@ type: change
 <!-- chronolog:begin region="context" -->
 ## Also in this release
 
-- [[Changes/Wispr Flow/2026-05-01-transforms-rewrite-any-text-with-ai-beta-desktop|Transforms: Rewrite any text with AI (Beta) (Desktop)]] · Mobile and Desktop
+- [[Changes/Wispr Flow/2026-05-01-transforms-rewrite-any-text-with-ai-beta-desktop|Transforms: Rewrite any text with AI (Beta) (Desktop)]] · Pricing Model
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Mobile and Desktop
+## Nearby in Interface Experience
 
-- Earlier: 2026-04-30 · Codex CLI · [[Changes/Codex CLI/2026-04-30-3-mobile-and-desktop-changes-in-rust-v0-128-0|3 Mobile and Desktop changes in rust-v0.128.0]]
-- Later: 2026-05-03 · Ollama · [[Changes/Ollama/2026-05-03-3-mobile-and-desktop-changes-in-v0-23-0|3 Mobile and Desktop changes in v0.23.0]]
+- Earlier: 2026-05-01 · GitHub Copilot CLI · [[Changes/GitHub Copilot CLI/2026-05-01-3-interface-experience-changes-in-v1-0-40|3 Interface Experience changes in v1.0.40]]
+- Later: 2026-05-04 · Claude Code · [[Changes/Claude Code/2026-05-04-bare-color-no-args-now-picks-a-random-session-color|Bare /color (no args) now picks a random session color]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

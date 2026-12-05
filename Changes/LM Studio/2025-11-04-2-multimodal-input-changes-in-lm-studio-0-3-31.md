@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 64e2352903ffe1acef58abb6b1d97b01bcdf5ad2811113a5f9c4062bd669e4da
+machine_hash: 284ed2dd9d16a616eb4fdd30c5b19ce80e86f34f7d116f8a79ab58581a9dfe6c
 product: lm-studio
 product_name: LM Studio
 record:
@@ -43,9 +43,10 @@ record:
   title: 2 Multimodal Input changes in LM Studio 0.3.31
   type: change
 related_changes:
+- '[[Changes/Synthesia/2025-09-26-time-for-the-next-chapter-in-our-story-synthesia-3-0-on-october-1st-our-ceo-vict|Synthesia
+  3.0: you''re invited]]'
 - '[[Changes/Midjourney/2025-10-06-we-bumped-up-the-number-of-styles-in-the-style-explorer-and-the-style-search-fea|10x
   more styles]]'
-- '[[Changes/AnythingLLM/2025-10-09-video-src-https-github-com-user-attachments-assets-fbbfab37-e1b0-442b-b7d4-277aa|video…]]'
 - '[[Changes/Descript/2025-10-14-changing-camera-angles|Changing camera angles]]'
 source_release: '[[Releases/LM Studio/lm-studio-2025-11-04-0-3-31-e276ddb1|lm-studio-2025-11-04-0-3-31-e276ddb1]]'
 source_type: lmstudio_changelog
@@ -58,6 +59,8 @@ type: change
 # 2 Multimodal Input changes in LM Studio 0.3.31
 
 **LM Studio** · 2025-11-04 · [[Themes/multimodal|Multimodal Input]] · Digest · [Official source](https://lmstudio.ai/changelog/lmstudio/lmstudio-v0.3.31) · from [[Releases/LM Studio/lm-studio-2025-11-04-0-3-31-e276ddb1|LM Studio 0.3.31]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -91,7 +94,7 @@ Source: https://lmstudio.ai/changelog/lmstudio/lmstudio-v0.3.31
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

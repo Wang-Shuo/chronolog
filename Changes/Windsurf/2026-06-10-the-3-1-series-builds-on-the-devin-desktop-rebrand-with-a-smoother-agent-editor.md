@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: change
-machine_hash: 4e6b12b51df733a83b43cc3bcfb778c06fdaf26ade3c4c77ef747a6773cea900
+machine_hash: 1cfb00aba61a95d0bff7b609688975b7970ea7aff84a8ed629308057a1154252
 product: windsurf
 product_name: Windsurf
 record:
@@ -51,6 +51,12 @@ record:
     - agent
     score: 50
     theme: agent-mode
+  theme_review:
+    rationale: The archived excerpt supports this product/theme scope.
+    reviewed_on: '2026-11-10'
+    reviewer: Codex · archived-evidence semantic review
+    source_sha256: ea2efd2911248478810e8bf77660a59292cdec216451f324793a8a354c6f9261
+    theme: editor-experience
   title: The 3.1 series builds on the Devin Desktop rebrand with a smoother Agent/Editor…
   type: change
 related_changes:
@@ -71,6 +77,8 @@ type: change
 # The 3.1 series builds on the Devin Desktop rebrand with a smoother Agent/Editor…
 
 **Windsurf** · 2026-06-10 · [[Themes/editor-experience|Editor Experience]] · [Official source](https://docs.devin.ai/desktop/changelog#v3-1-7) · from [[Releases/Windsurf/windsurf-2026-06-10-v3-1-7-782b7243|v3.1.7]]
+
+Theme classification reviewed: 2026-11-10 · Codex · archived-evidence semantic review. This is not a capability launch-date review.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -96,7 +104,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

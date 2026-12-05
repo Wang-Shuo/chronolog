@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: cdca07fe27671932ff9e21c6f0f5846b083440ce2265c301944945dcb90b193f
+machine_hash: 68f2097b625175c7fbc39e6371e209fed81954ecae77d028929b8f0a05a7e517
 product: chatgpt
 product_name: ChatGPT
 record:
@@ -85,6 +85,8 @@ type: change
 # ChatGPT Image Library
 
 **ChatGPT** · 2025-04-15 · [[Themes/image-generation|Image Generation]] · [Official source](https://help.openai.com/en/articles/6825453-chatgpt-release-notes#chatgpt-image-library) · from [[Releases/ChatGPT/chatgpt-2025-04-15-chatgpt-image-library-83e31577|ChatGPT Image Library]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -107,7 +109,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-06-26 · Descript · [[Changes/Descript/2023-06-26-text-to-image-generation|Text-to-image generation]]
+- Earliest classified record in the tracked set (unreviewed): 2023-06-26 · Descript · [[Changes/Descript/2023-06-26-text-to-image-generation|Text-to-image generation]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

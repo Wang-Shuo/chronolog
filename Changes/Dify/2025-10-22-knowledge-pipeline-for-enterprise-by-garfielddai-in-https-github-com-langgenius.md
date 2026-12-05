@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 5fff5385e760a38ac5737ea76a9158f6193b4733759f59e54c9c89521701fbbd
+machine_hash: 6a50fef860b05d296ac717659107e7cced245a9d6a14b61ff01bab1412a5ac74
 product: dify
 product_name: Dify
 record:
@@ -41,8 +41,7 @@ record:
   title: knowledge-pipeline-for-enterprise
   type: change
 related_changes:
-- '[[Changes/Devin/2025-10-17-slack-enterprise-grid-support|Slack Enterprise Grid
-  Support]]'
+- '[[Changes/Replit/2025-10-10-teams-and-enterprise|Teams and Enterprise]]'
 - '[[Changes/Devin/2025-10-17-enterprise-playbooks-api-v2|Enterprise Playbooks API
   v2]]'
 - '[[Changes/Replit/2025-10-17-teams-and-enterprise|Teams and Enterprise]]'
@@ -57,6 +56,8 @@ type: change
 # knowledge-pipeline-for-enterprise
 
 **Dify** · 2025-10-22 · [[Themes/enterprise-admin|Enterprise and Administration]] · [Official source](https://github.com/langgenius/dify/releases/tag/1.9.2) · from [[Releases/Dify/dify-2025-10-22-1-9-2-github-255984243-4bd350a7|v1.9.2 - Sharper, Faster, and More Reliable]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -92,7 +93,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
+- Earliest classified record in the tracked set (unreviewed): 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

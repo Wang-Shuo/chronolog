@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 44f179ee8315485692162d1e4ab9a29c10b0fbaa6c2162aa73dc9dcd096736b8
+machine_hash: 084602a06515185e3ca9f975f8afae77a5a5bc33b41f201f7fe0dd35894ab4d5
 product: midjourney
 product_name: Midjourney
 record:
@@ -65,6 +65,8 @@ type: change
 # Midjourney changes the thumbnails on video jobs so they show the last frame
 
 **Midjourney** · 2025-08-13 · [[Themes/multimodal|Multimodal Input]] · Launch · [Official source](https://updates.midjourney.com/new-video-options-and-a-home-for-moodboards/) · from [[Releases/Midjourney/midjourney-2025-08-13-https-updates-midjourney-com-new-video-options-and-a-home-for-mo-6507ae11|New video options and a home for moodboards]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -94,7 +96,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

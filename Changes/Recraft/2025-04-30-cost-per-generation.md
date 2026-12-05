@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 06cce11da69e7f3e3c7ad747fd552599cb8784e4aa4aaaa9327bbc477d172439
+machine_hash: 31c01f58fe8e370b43ce0346c6f580a341039d070376f3ad77cfa6e6e054bd53
 product: recraft
 product_name: Recraft
 record:
@@ -45,11 +45,10 @@ record:
   title: Cost per generation
   type: change
 related_changes:
-- '[[Changes/Superwhisper/2025-04-29-background-model-loading-nova-3-fixes|Background
-  Model Loading & Nova 3 Fixes]]'
 - '[[Changes/Midjourney/2025-04-30-new-v7-image-model-update|New V7 image model update]]'
 - '[[Changes/Raycast/2025-04-30-3-model-support-changes-in-raycast-macos-v1-1-97-0|3
   Model Support changes in Raycast macos-v1 1.97.0]]'
+- '[[Changes/Raycast/2025-04-30-raycast-for-ios-is-here|Raycast for iOS is here]]'
 source_release: '[[Releases/Recraft/recraft-2025-04-30-68af37926a41a3344f94f442-72a15848|recraft-2025-04-30-68af37926a41a3344f94f442-72a15848]]'
 source_type: canny_changelog
 theme: model-support
@@ -61,6 +60,8 @@ type: change
 # Cost per generation
 
 **Recraft** · 2025-04-30 · [[Themes/model-support|Model Support]] · Launch · [Official source](https://feedback.recraft.ai/changelog/new-external-model-gpt-4o) · from [[Releases/Recraft/recraft-2025-04-30-68af37926a41a3344f94f442-72a15848|New external model: GPT-4o]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -82,14 +83,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Model Support
 
-- Earlier: 2025-04-30 · Raycast · [[Changes/Raycast/2025-04-30-3-model-support-changes-in-raycast-macos-v1-1-97-0|3 Model Support changes in Raycast macos-v1 1.97.0]]
+- Earlier: 2025-04-30 · Raycast · [[Changes/Raycast/2025-04-30-raycast-for-ios-is-here|Raycast for iOS is here]]
 - Later: 2025-05-02 · Midjourney · [[Changes/Midjourney/2025-05-02-we-re-launching-v7-model-speedups-today-this-includes-the-release-of-the-default|Midjourney launches V7 model speedups today]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 1b250a5775b66bf8a16859cefc068b7ca01bef8112fd32be8dbc72224916e80b
+machine_hash: 6116506165d1220f99305ff5c81b8fd2b75642e6e0ce9d5b58aecbf72d256066
 product: windsurf
 product_name: Windsurf
 record:
@@ -59,6 +59,8 @@ type: change
 # 2 Reliability and Performance changes in v1.13.8
 
 **Windsurf** · 2026-01-14 · [[Themes/reliability-performance|Reliability and Performance]] · Digest · [Official source](https://docs.devin.ai/desktop/changelog#v1-13-8) · from [[Releases/Windsurf/windsurf-2026-01-14-v1-13-8-54ec1e09|v1.13.8]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -82,13 +84,13 @@ Source: https://docs.devin.ai/desktop/changelog#v1-13-8
 ## Nearby in Reliability and Performance
 
 - Earlier: 2026-01-14 · OpenCode · [[Changes/OpenCode/2026-01-14-terminal-track-all-timeouts-in-footer-component-to-prevent-memory-leaks|Terminal Track all timeouts in Footer component to prevent memory leaks]]
-- Later: 2026-01-14 · Z.ai API · [[Changes/Z.ai API/2026-01-14-the-update-significantly-enhances-performance-in-knowledge-intensive-scenarios-w|The update significantly enhances performance in knowledge-intensive scenarios…]]
+- Later: 2026-01-14 · v0 · [[Changes/v0/2026-01-14-improved-chat-performance-and-responsiveness|Improved chat performance and responsiveness]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

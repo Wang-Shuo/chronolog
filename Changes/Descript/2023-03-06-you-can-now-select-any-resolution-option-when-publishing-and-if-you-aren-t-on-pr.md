@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 34875efcaba67bd5479588e6fc4163d412c5bed05bc9b7009af26e1c368e1ea2
+machine_hash: c00381d059b6667096cfb56abcb61bc4450fca0ca4b0c48279a36332a2cf306e
 product: descript
 product_name: Descript
 record:
@@ -62,6 +62,8 @@ type: change
 # Select any resolution option when publishing, and if you aren’t on Pro or Enterprise…
 
 **Descript** · 2023-03-06 · [[Themes/enterprise-admin|Enterprise and Administration]] · [Official source](https://feedback.descript.com/changelog/version-59-release) · from [[Releases/Descript/descript-2023-03-06-64064357b78c0a451541c0be-6a0feeb9|Version 59 Release]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -89,7 +91,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
+- Earliest classified record in the tracked set (unreviewed): 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

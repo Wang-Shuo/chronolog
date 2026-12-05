@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: d1da9c8e38b649ad881c085f3e594c71cfaa173d211d3f48cb167e6b704c99dc
+machine_hash: 6468739790b828d63f20eafcaf953c52bb8935af7dc0087822b1a64a9efe40fb
 product: anythingllm
 product_name: AnythingLLM
 record:
@@ -63,6 +63,8 @@ type: change
 # 2 Agent Mode changes in v1.11.0
 
 **AnythingLLM** · 2026-02-18 · [[Themes/agent-mode|Agent Mode]] · Digest · [Official source](https://github.com/Mintplex-Labs/anything-llm/releases/tag/v1.11.0) · from [[Releases/AnythingLLM/anythingllm-2026-02-18-v1-11-0-github-287769284-f143c253|AnythingLLM v1.11.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -82,7 +84,6 @@ Source: https://github.com/Mintplex-Labs/anything-llm/releases/tag/v1.11.0
 - [[Changes/AnythingLLM/2026-02-18-new-login-page-ui-by-shatfield4-in-https-github-com-mintplex-labs-anything-llm-p|New login page UI]] · Account and Access
 - [[Changes/AnythingLLM/2026-02-18-2-interface-experience-changes-in-v1-11-0|2 Interface Experience changes in v1.11.0]] · Interface Experience
 - [[Changes/AnythingLLM/2026-02-18-2-context-window-changes-in-v1-11-0|2 Context Window changes in v1.11.0]] · Context Window
-- [[Changes/AnythingLLM/2026-02-18-this-is-a-free-desktop-specific-feature| this is a free & desktop specific feature!]] · Mobile and Desktop
 - [[Changes/AnythingLLM/2026-02-18-4-model-support-changes-in-v1-11-0|4 Model Support changes in v1.11.0]] · Model Support
 - [[Changes/AnythingLLM/2026-02-18-12-other-changes-in-v1-11-0|12 other changes in v1.11.0]] · Other changes
 <!-- chronolog:end -->
@@ -97,7 +98,7 @@ Source: https://github.com/Mintplex-Labs/anything-llm/releases/tag/v1.11.0
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

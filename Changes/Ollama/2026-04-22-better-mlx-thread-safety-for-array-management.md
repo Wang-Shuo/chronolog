@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 73ed9b7ec483164457159edf348f73a0817d7cbcceba32c0b7c1ec22e3573c2d
+machine_hash: e985fd02ff7fcbbe489e925f4d2a7bb9b927cd6e40450c92b45c62157d363629
 product: ollama
 product_name: Ollama
 record:
@@ -56,6 +56,8 @@ type: change
 # **Better MLX thread safety** for array management
 
 **Ollama** · 2026-04-22 · [[Themes/safety-privacy|Safety and Privacy]] · [Official source](https://github.com/ollama/ollama/releases/tag/v0.21.1) · from [[Releases/Ollama/ollama-2026-04-22-v0-21-1-github-311489814-9e26ae27|v0.21.1]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -85,7 +87,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

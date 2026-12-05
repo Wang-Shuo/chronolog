@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: ee9bad6e125efc73f0f275e42a83f3f79b671f9ff238bf6fe3badd4ace68b3fb
+machine_hash: 7089d582d981d97b22b9e7dbfcde5cc460d104cba65f0e4e4496f30653caf6e7
 product: opencode
 product_name: OpenCode
 record:
@@ -59,6 +59,8 @@ type: change
 # Core Stopped subagents from launching nested subagents by default…
 
 **OpenCode** · 2026-07-15 · [[Themes/agent-mode|Agent Mode]] · [Official source](https://opencode.ai/changelog/v1.18.2) · from [[Releases/OpenCode/opencode-2026-07-15-v1-18-2-1cf399ef|v1.18.2]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -85,7 +87,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

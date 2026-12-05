@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 130a277c0f5e08c15709e36d82a06c2a8d8f9f0760c195ca117b0c469aeb5df3
+machine_hash: 77641bdf3530ea29e83d061123b23b44cd1fa96bfc837a0bcd0d43ee56656aa8
 product: elevenlabs
 product_name: ElevenLabs
 record:
@@ -48,6 +48,7 @@ related_changes:
   MCP error messages]]'
 source_release: '[[Releases/ElevenLabs/elevenlabs-2026-07-06-2026-07-06-2f81327c|elevenlabs-2026-07-06-2026-07-06-2f81327c]]'
 source_type: elevenlabs_changelog
+superseded: true
 theme: apps-integrations
 title: SDK Releases
 type: change

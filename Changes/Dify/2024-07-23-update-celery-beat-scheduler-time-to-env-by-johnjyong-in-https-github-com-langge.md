@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: d3fe445790d987f23d2802b3bf17a3b8a8394dc367da3584a20a1b4074a73553
+machine_hash: 40a47a7753d1b6282b405ea28f18b0a1ed855e772c7d602a4f64de11affc3047
 product: dify
 product_name: Dify
 record:
@@ -58,6 +58,8 @@ type: change
 # update celery beat scheduler time to env
 
 **Dify** · 2024-07-23 · [[Themes/automation-scheduling|Automation and Scheduling]] · [Official source](https://github.com/langgenius/dify/releases/tag/0.6.15) · from [[Releases/Dify/dify-2024-07-23-0-6-15-github-166727210-9df490d0|v0.6.15]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -88,7 +90,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-change-gain-with-volume-automation|Change gain, with volume automation]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-change-gain-with-volume-automation|Change gain, with volume automation]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

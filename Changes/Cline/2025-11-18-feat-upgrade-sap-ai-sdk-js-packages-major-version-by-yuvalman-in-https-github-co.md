@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: change
-machine_hash: c705203394aa8cf99646e55b58db2f87722648aedf3b043880c351312e16d4f4
+machine_hash: baa4164e6c9780e4e04ecdd93f75f211aad965fae9b453fe865be154c54e94c5
 product: cline
 product_name: Cline
 record:
@@ -45,7 +45,8 @@ record:
   title: 'feat: upgrade sap ai-sdk-js packages major version'
   type: change
 related_changes:
-- '[[Changes/Replit/2025-11-16-azure-marketplace-integration|Azure Marketplace integration]]'
+- '[[Changes/Notion/2025-11-17-create-a-two-way-sync-with-notion-calendar-and-your-databases-now-you-can-edit-t|Create
+  a two-way sync with Notion Calendar and your databases!]]'
 - '[[Changes/Notion/2025-11-17-the-figma-notion-mcp-integration-is-live-here-s-a-demo-that-connects-figma-make|The
   Figma × Notion MCP integration is live!]]'
 - '[[Changes/Notion/2025-11-17-search-private-slack-messages|Search private Slack
@@ -61,6 +62,8 @@ type: change
 # feat: upgrade sap ai-sdk-js packages major version
 
 **Cline** · 2025-11-18 · [[Themes/apps-integrations|Apps and Integrations]] · [Official source](https://github.com/cline/cline/releases/tag/v3.38.0) · from [[Releases/Cline/cline-2025-11-18-v3-38-0-github-263429874-ca504559|v3.38.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -88,7 +91,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

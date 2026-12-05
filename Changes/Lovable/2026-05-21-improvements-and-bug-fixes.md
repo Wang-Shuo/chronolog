@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 07025cd57f69127eedad6cff2939a4af1ea377dc85d6473174c59ba79052f316
+machine_hash: d82d1704c44540e7a04ea1c7c568e8eecd2b320c423c0f683b0d88a01e128248
 product: lovable
 product_name: Lovable
 record:
@@ -101,6 +101,8 @@ type: change
 # Improvements and bug fixes
 
 **Lovable** · 2026-05-21 · [[Themes/mobile-desktop|Mobile and Desktop]] · [Official source](https://docs.lovable.dev/changelog) · from [[Releases/Lovable/lovable-2026-05-21-2026-05-21-42edfd96|Lovable updates — 2026-05-21]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -141,7 +143,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

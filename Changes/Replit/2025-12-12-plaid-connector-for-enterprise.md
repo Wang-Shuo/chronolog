@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 6d42faede4bd08aeeb9732a1de5a22a96b66c4d081c7c83031791a43bdd7a173
+machine_hash: c891ff5bbbbdf4740c8b8f22cbcf882f2db70b58b2bac38165db7e944941ead7
 product: replit
 product_name: Replit
 record:
@@ -76,6 +76,8 @@ type: change
 # Plaid Connector for Enterprise
 
 **Replit** · 2025-12-12 · [[Themes/apps-integrations|Apps and Integrations]] · Launch · [Official source](https://docs.replit.com/updates/2025/12/12/changelog) · from [[Releases/Replit/replit-2025-12-12-2025-12-12-ae737b71|Replit updates — 2025-12-12]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -113,7 +115,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

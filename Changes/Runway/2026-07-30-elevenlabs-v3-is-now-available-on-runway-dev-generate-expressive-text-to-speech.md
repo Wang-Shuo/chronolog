@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 58fdba63ed9ebc04236c098b44f2e343d98d6841b9e5eb7d3542727d282d0f80
+machine_hash: e167bf64978205a2cf9870c010e358c47d185bb93eb72938526a844f87b29006
 product: runway
 product_name: Runway
 record:
@@ -59,6 +59,8 @@ type: change
 # Eleven v3
 
 **Runway** · 2026-07-30 · [[Themes/voice|Voice and Audio]] · Launch · [Official source](https://runway.com/changelog) · from [[Releases/Runway/runway-2026-07-30-2026-07-30-eleven-v3-2adc1643|Eleven v3]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -81,7 +83,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

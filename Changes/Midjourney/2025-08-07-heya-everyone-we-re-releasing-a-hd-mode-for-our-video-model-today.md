@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: d929469089e991cbecf2d10d8c270863704ac095128b375e5faf62064586aab8
+machine_hash: 1307671602adc1f055758f3096a6c2e94d2d42a8918aed3284a8e19421390e47
 product: midjourney
 product_name: Midjourney
 record:
@@ -59,6 +59,8 @@ type: change
 # Heya everyone, we're releasing a HD mode for our video model today!
 
 **Midjourney** · 2025-08-07 · [[Themes/model-support|Model Support]] · [Official source](https://updates.midjourney.com/hd-mode-for-video/) · from [[Releases/Midjourney/midjourney-2025-08-07-https-updates-midjourney-com-hd-mode-for-video-7961c4e5|HD mode for video]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -85,7 +87,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

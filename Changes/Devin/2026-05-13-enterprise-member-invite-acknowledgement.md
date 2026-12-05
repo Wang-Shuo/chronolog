@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 8c0013f849fb1d3119bfca293c06f186702fde49e8e34aa52bedcc0e08ca5155
+machine_hash: cf839a01126ef24ca5fd136c70d1759874e1cff6f73b96ebec93cb59b375a6ab
 product: devin
 product_name: Devin
 record:
@@ -64,6 +64,8 @@ type: change
 # Enterprise Member Invite Acknowledgement
 
 **Devin** · 2026-05-13 · [[Themes/enterprise-admin|Enterprise and Administration]] · Launch · [Official source](https://docs.devin.ai/release-notes/2026) · from [[Releases/Devin/devin-2026-05-13-2026-05-13-1809b47f|Devin updates — 2026-05-13]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -82,20 +84,20 @@ type: change
 - [[Changes/Devin/2026-05-13-devin-review-mobile-improvements|Devin Review Mobile Improvements]] · Mobile and Desktop
 - [[Changes/Devin/2026-05-13-mcp-multiline-environment-variables|MCP Multiline Environment Variables]] · Apps and Integrations
 - [[Changes/Devin/2026-05-13-sub-devin-sidebar-improvements|Sub-Devin Sidebar Improvements]] · Interface Experience
-- [[Changes/Devin/2026-05-13-share-session-on-mobile|Share Session on Mobile]] · Mobile and Desktop
+- [[Changes/Devin/2026-05-13-share-session-on-mobile|Share Session on Mobile]] · Interface Experience
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Enterprise and Administration
 
 - Earlier: 2026-05-13 · Claude Code · [[Changes/Claude Code/2026-05-13-added-anthropic-workspace-id-environment-variable-for-workload-identity-federati|Added ANTHROPIC_WORKSPACE_ID environment variable for workload identity federation]]
-- Later: 2026-05-15 · Replit · [[Changes/Replit/2026-05-15-buy-enterprise-online-with-automated-sso-setup|Buy Enterprise online with automated SSO setup]]
+- Later: 2026-05-15 · Replit · [[Changes/Replit/2026-05-15-per-user-spend-limits-for-enterprise-workspaces|Per-user spend limits for Enterprise workspaces]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
+- Earliest classified record in the tracked set (unreviewed): 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

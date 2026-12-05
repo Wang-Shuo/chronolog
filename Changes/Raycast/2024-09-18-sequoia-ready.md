@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: launch
-machine_hash: 475f149fcc572063d571f4da8880a3323a12a90a60ef509e2374e34ee58e005e
+machine_hash: 6a1b9924238fce9642e7a26132527f5f7fae118e585ce5151353d444e8fcc9e6
 product: raycast
 product_name: Raycast
 record:
@@ -63,6 +63,8 @@ type: change
 # Sequoia Ready
 
 **Raycast** · 2024-09-18 · [[Themes/reliability-performance|Reliability and Performance]] · Launch · [Official source](https://www.raycast.com/changelog/macos-v1/1-83-0) · from [[Releases/Raycast/raycast-2024-09-18-macos-v1-1-83-0-234a7141|Raycast macos-v1 1.83.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -88,7 +90,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

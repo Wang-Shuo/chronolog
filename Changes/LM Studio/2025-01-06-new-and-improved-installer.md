@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: fa1ad635d19dcbd002b80190a3226cf1dc397c2ddff4702ca7048a7593327455
+machine_hash: 30a375d77b77c8675444b726b17ee482403d4b7ebfb5cab7574a453831ea33ad
 product: lm-studio
 product_name: LM Studio
 record:
@@ -59,10 +59,9 @@ record:
   title: New and improved installer
   type: change
 related_changes:
-- '[[Changes/OpenHands/2024-12-12-make-layout-responsive-for-mobile-devices-by-tofarr-in-https-github-com-all-hand|Make
-  layout responsive for mobile devices]]'
 - '[[Changes/Aider/2024-12-26-improved-environment-variable-setup-messages-on-windows|Improved
   environment variable setup messages on Windows]]'
+- '[[Changes/Replit/2024-12-27-replit-teams-updates|Replit Teams updates]]'
 - "[[Changes/Open WebUI/2025-01-05-native-notifications-for-channel-messages-stay-informed-with-integrated-desktop|\U0001F4E3
   Native Notifications for Channel Messages]]"
 source_release: '[[Releases/LM Studio/lm-studio-2025-01-06-0-3-6-d7e261dd|lm-studio-2025-01-06-0-3-6-d7e261dd]]'
@@ -76,6 +75,8 @@ type: change
 # New and improved installer
 
 **LM Studio** · 2025-01-06 · [[Themes/mobile-desktop|Mobile and Desktop]] · Launch · [Official source](https://lmstudio.ai/changelog/lmstudio/lmstudio-v0.3.6) · from [[Releases/LM Studio/lm-studio-2025-01-06-0-3-6-d7e261dd|LM Studio 0.3.6]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -114,7 +115,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

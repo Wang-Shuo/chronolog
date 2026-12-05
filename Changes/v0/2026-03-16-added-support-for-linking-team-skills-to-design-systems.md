@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 13b5769e45db27e2fc64536b82eeed91e5b9c952adc3d05794054ea8209e9097
+machine_hash: 0b00be8fabbb52cfabc7f5ae3a4b4604e19baf61c7623947800613451d5b1f6f
 product: v0
 product_name: v0
 record:
@@ -59,6 +59,8 @@ type: change
 # Added support for linking team skills to design systems
 
 **v0** · 2026-03-16 · [[Themes/collaboration|Collaboration]] · [Official source](https://v0.app/changelog#2026-03-16) · from [[Releases/v0/v0-2026-03-16-2026-03-16-c52d3abb|Bug fixes and improvements for Mar 16th]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,7 +89,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
+- Earliest classified record in the tracked set (unreviewed): 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

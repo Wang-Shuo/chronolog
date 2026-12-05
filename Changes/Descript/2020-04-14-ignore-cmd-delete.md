@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 6ee74c8ef2796b040268810a1c60d08d00798b473619b4d9a7040e4598d9452c
+machine_hash: 4c86652b25a63d7bbbb761d3bdfad162264ded8b52536cf4c96039511a3cc123
 product: descript
 product_name: Descript
 record:
@@ -66,6 +66,8 @@ type: change
 # Keyboard Shortcut Updates
 
 **Descript** · 2020-04-14 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://feedback.descript.com/changelog/keyboard-shortcut-updates) · from [[Releases/Descript/descript-2020-04-14-5e9540749124e106b0d0988f-62da7d5f|Keyboard Shortcut Updates]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -98,7 +100,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

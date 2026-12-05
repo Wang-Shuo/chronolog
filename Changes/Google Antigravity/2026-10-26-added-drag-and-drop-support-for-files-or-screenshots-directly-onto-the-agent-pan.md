@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: change
-machine_hash: 62783c585e5f43b669b5612e9a2322cae7b707c566bce7206d85a6fd50c8877c
+machine_hash: c7913838f5c18fa29e2de3680ee887db1eeacf8643731ef3de7f6049de53278c
 product: google-antigravity
 product_name: Google Antigravity
 record:
@@ -46,9 +46,8 @@ record:
     panel
   type: change
 related_changes:
-- '[[Changes/ElevenLabs/2026-10-26-knowledge-base-crawl-exclusions|Knowledge base
-  crawl exclusions]]'
 - '[[Changes/ElevenLabs/2026-10-26-elevenagents|ElevenAgents]]'
+- '[[Changes/ElevenLabs/2026-10-26-android-sdk|Android SDK]]'
 - '[[Changes/ElevenLabs/2026-10-26-9-agent-mode-changes-in-elevenlabs-updates-2026-10-26|9
   Agent Mode changes in ElevenLabs updates — 2026-10-26]]'
 source_release: '[[Releases/Google Antigravity/google-antigravity-2026-10-26-rel-ide-2-6-0-18b8017a|google-antigravity-2026-10-26-rel-ide-2-6-0-18b8017a]]'
@@ -63,6 +62,8 @@ type: change
 # Added drag-and-drop support for files or screenshots directly onto the Agent panel
 
 **Google Antigravity** · 2026-10-26 · [[Themes/agent-mode|Agent Mode]] · [Official source](https://antigravity.google/releases?tab=ide&version=2.6.0) · from [[Releases/Google Antigravity/google-antigravity-2026-10-26-rel-ide-2-6-0-18b8017a|IDE v2.6.0 — Gemini 4 Argon, Refreshed Agent Interface, and Inline Diff Shortcuts]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -91,7 +92,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

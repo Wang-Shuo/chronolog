@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 9693f7b033ab78c5a483685e757fc3e5e6e6c07cd352075f2da4a47d87eb4391
+machine_hash: 80aa72cba1ef8e1bdb786d241c04d8362eb62bca436e2e62e2b9988f823bee05
 product: ollama
 product_name: Ollama
 record:
@@ -61,6 +61,8 @@ type: change
 # Decision models are now available on MLX as well
 
 **Ollama** · 2026-09-25 · [[Themes/model-support|Model Support]] · Launch · [Official source](https://github.com/ollama/ollama/releases/tag/v0.40.0) · from [[Releases/Ollama/ollama-2026-09-25-v0-40-0-github-396253453-a67307c7|v0.40.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -85,7 +87,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

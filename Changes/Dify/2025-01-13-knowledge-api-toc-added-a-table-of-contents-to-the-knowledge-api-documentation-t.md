@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: c7da45b03d8e6fd927735a0fab1520c7e6d0fe1cc83ba6cf1f080ede861d55af
+machine_hash: 0e406b72405d07b9de9154362a7d24274badf274405237133a162f4fe5fe3b89
 product: dify
 product_name: Dify
 record:
@@ -57,6 +57,8 @@ type: change
 # **Knowledge API ToC**
 
 **Dify** · 2025-01-13 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://github.com/langgenius/dify/releases/tag/0.15.1) · from [[Releases/Dify/dify-2025-01-13-0-15-1-github-194401770-ca73c71e|v0.15.1]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,7 +88,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

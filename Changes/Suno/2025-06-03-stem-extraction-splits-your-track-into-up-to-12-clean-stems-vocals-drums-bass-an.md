@@ -5,10 +5,10 @@ description: 'Suno · 2025-06-03 · Music Generation: Stem Extraction : splits y
   track into up to 12 clean stems—vocals, drums, bass, and more—ready to preview and
   download.'
 diffusion:
-  first_in_tracked: '[[Changes/Descript/2019-12-18-makes-it-easier-to-work-with-music-at-the-top-of-a-composition|Drag
-    pinned tracks into negative time -]]'
+  first_in_tracked: '[[Changes/Descript/2022-06-02-replace-script-track|Replace script
+    track]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 1994
+  lag_days: 1097
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 215d75d4f3950baac16216738c011e4a751ec3a3d00b448627358697a4a19ba4
+machine_hash: 40f5c9a7bcfe02765e759fb87386a40f21329b0128da83fa8f3c67a7e3d31e62
 product: suno
 product_name: Suno
 record:
@@ -65,6 +65,8 @@ type: change
 # Stem Extraction : splits your track into up to 12 clean stems—vocals, drums, bass…
 
 **Suno** · 2025-06-03 · [[Themes/music-generation|Music Generation]] · [Official source](https://suno.com/release-notes/a-whole-new-level-of-creative-control) · from [[Releases/Suno/suno-2025-06-03-e-a-whole-new-level-of-creative-control-81ee459b|🚨A whole new level of creative control.]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -84,13 +86,13 @@ type: change
 ## Nearby in Music Generation
 
 - Earlier: 2025-05-01 · Suno · [[Changes/Suno/2025-05-01-greater-variety-and-accuracy-in-genres-more-music-styles-with-better-genre-quali|Greater variety and accuracy in genres — More music styles with better genre quality]]
-- Later: 2025-08-20 · Superwhisper · [[Changes/Superwhisper/2025-08-20-media-pause-super-mode-improvements|Media Pause & Super Mode Improvements]]
+- Later: 2025-09-22 · Suno · [[Changes/Suno/2025-09-22-introducing-hooks-a-new-way-to-bring-your-suno-songs-to-life-through-short-form|Introducing Hooks!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-12-18 · Descript · [[Changes/Descript/2019-12-18-makes-it-easier-to-work-with-music-at-the-top-of-a-composition|Drag pinned tracks into negative time -]]
+- Earliest classified record in the tracked set (unreviewed): 2022-06-02 · Descript · [[Changes/Descript/2022-06-02-replace-script-track|Replace script track]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: pricing
-machine_hash: 95eed78513124a4918c11e91bc54428c061145f492c0c93b826d37aae351785b
+machine_hash: ee4503fdb803cb612ce7da72dc053ec6d72dd2b65d3505ad00386efe5bf5db22
 product: dify
 product_name: Dify
 record:
@@ -58,6 +58,8 @@ type: change
 # add segment function billing check for SAAS env
 
 **Dify** · 2024-04-08 · [[Themes/pricing-model|Pricing Model]] · Pricing · [Official source](https://github.com/langgenius/dify/releases/tag/0.6.0) · from [[Releases/Dify/dify-2024-04-08-0-6-0-github-150191925-0ce534e4|v0.6.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -90,7 +92,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

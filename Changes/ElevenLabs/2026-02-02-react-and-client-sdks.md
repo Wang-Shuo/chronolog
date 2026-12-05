@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: launch
-machine_hash: 69ace12918a61a3c6a03882f71b1f64acd9a2d6a06d2c87bb2d108d3ef5e3b66
+machine_hash: bbeb5f17e121415eef2944a8661dd8cb926d1b66440a080bf3b49846285bf5ee
 product: elevenlabs
 product_name: ElevenLabs
 record:
@@ -85,6 +85,8 @@ type: change
 # React and Client SDKs
 
 **ElevenLabs** · 2026-02-02 · [[Themes/voice|Voice and Audio]] · Launch · [Official source](https://elevenlabs.io/docs/changelog/2026/2/2) · from [[Releases/ElevenLabs/elevenlabs-2026-02-02-2026-02-02-2180766f|ElevenLabs updates — 2026-02-02]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -105,7 +107,6 @@ type: change
 - [[Changes/ElevenLabs/2026-02-02-workspaces|Workspaces]] · Safety and Privacy
 - [[Changes/ElevenLabs/2026-02-02-new-schemas|New Schemas]] · Voice and Audio
 - [[Changes/ElevenLabs/2026-02-02-python-sdk|Python SDK]] · Agent Mode
-- [[Changes/ElevenLabs/2026-02-02-sdk-releases|SDK Releases]] · Apps and Integrations
 - [[Changes/ElevenLabs/2026-02-02-eleven-v3|Eleven v3]] · Reliability and Performance
 - [[Changes/ElevenLabs/2026-02-02-text-to-dialogue|Text-to-Dialogue]] · Model Support
 - [[Changes/ElevenLabs/2026-02-02-widget-packages|Widget Packages]] · Voice and Audio
@@ -125,7 +126,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: pricing
-machine_hash: 4e8c5c7f434d2165a6c43a90789f2a05c760dbbd60e9c7adaa897b74e40b9ff1
+machine_hash: 7f0a61de0f8a26ddda3fab27b651e68a7dcba8461498832806fb07dec9cc1ea3
 product: recraft
 product_name: Recraft
 record:
@@ -59,6 +59,8 @@ type: change
 # Cost: 18 credits per generation for 480p and 41 credits for 720p
 
 **Recraft** · 2026-08-13 · [[Themes/pricing-model|Pricing Model]] · Pricing · [Official source](https://feedback.recraft.ai/changelog/new-model-seedance-25) · from [[Releases/Recraft/recraft-2026-08-13-6a7c9e582d16912f9df48e7b-a56bc32f|New Model: Seedance 2.5]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -83,7 +85,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

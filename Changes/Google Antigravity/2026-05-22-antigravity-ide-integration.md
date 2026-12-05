@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: ea86eea38d7a2d33179984f2bdcf25759e11ea3801b12adaae6d43890419bfd6
+machine_hash: e672cc86dbdf69a08cf4fe4cd15c89aa778620ca767f26f8635e2a73a96198cb
 product: google-antigravity
 product_name: Google Antigravity
 record:
@@ -68,6 +68,8 @@ type: change
 # Antigravity IDE integration
 
 **Google Antigravity** · 2026-05-22 · [[Themes/apps-integrations|Apps and Integrations]] · Launch · [Official source](https://antigravity.google/releases?tab=hub&version=2.0.6) · from [[Releases/Google Antigravity/google-antigravity-2026-05-22-rel-hub-2-0-6-37934609|HUB v2.0.6 — Antigravity IDE integration]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -92,7 +94,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

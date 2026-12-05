@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: d7ddbb1055649bff11e86f8a41d84a4a3ed65c94c38210d8076d1ba1ebfa38f2
+machine_hash: 0c5268136d307abe38433259d36ce2e1dc63a0b5afe0d71281584642011fa068
 product: openhands
 product_name: OpenHands
 record:
@@ -45,10 +45,10 @@ record:
   title: 3 Agent Mode changes in v1.9.0
   type: change
 related_changes:
+- '[[Changes/Google Antigravity/2026-07-31-reduced-typing-lag-while-the-agent-streams-responses|Reduced
+  typing lag while the agent streams responses]]'
 - '[[Changes/ElevenLabs/2026-08-03-elevenagents|ElevenAgents]]'
 - '[[Changes/ElevenLabs/2026-08-03-packages|Packages]]'
-- '[[Changes/GitHub Copilot CLI/2026-08-03-a-run-whose-prompt-is-piped-over-stdin-now-treats-its-sessionend-hook-the-same-w|A
-  run whose prompt is piped over stdin now treats its sessionEnd hook the same way…]]'
 source_release: '[[Releases/OpenHands/openhands-2026-08-03-v1-9-0-github-364430310-2b7bf9ea|openhands-2026-08-03-v1-9-0-github-364430310-2b7bf9ea]]'
 source_type: github_releases
 theme: agent-mode
@@ -60,6 +60,8 @@ type: change
 # 3 Agent Mode changes in v1.9.0
 
 **OpenHands** · 2026-08-03 · [[Themes/agent-mode|Agent Mode]] · Digest · [Official source](https://github.com/OpenHands/OpenHands/releases/tag/v1.9.0) · from [[Releases/OpenHands/openhands-2026-08-03-v1-9-0-github-364430310-2b7bf9ea|v1.9.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -85,14 +87,14 @@ Source: https://github.com/OpenHands/OpenHands/releases/tag/v1.9.0
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Agent Mode
 
-- Earlier: 2026-08-03 · GitHub Copilot CLI · [[Changes/GitHub Copilot CLI/2026-08-03-a-run-whose-prompt-is-piped-over-stdin-now-treats-its-sessionend-hook-the-same-w|A run whose prompt is piped over stdin now treats its sessionEnd hook the same way…]]
+- Earlier: 2026-08-03 · ElevenLabs · [[Changes/ElevenLabs/2026-08-03-packages|Packages]]
 - Later: 2026-08-05 · Kimi Code · [[Changes/Kimi Code/2026-08-05-run-the-cli-surfaces-interactive-tui-kimi-p-kimi-acp-kimi-export-kimi-provider-o|Run the CLI surfaces…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: da009a119770afc27448ee26d0f06fdbf61354a408f491f061b09021732b7c25
+machine_hash: d833259d7bb5cbdbec932151f90831ef666c9812d10f95a1c59fc156b4e62b69
 product: cline
 product_name: Cline
 record:
@@ -43,10 +43,10 @@ record:
   title: auto compact - context management
   type: change
 related_changes:
+- '[[Changes/Cline/2025-08-13-5-context-window-changes-in-v3-24-0|5 Context Window
+  changes in v3.24.0]]'
 - '[[Changes/OpenHands/2025-08-13-2-context-window-changes-in-0-52-0|2 Context Window
   changes in 0.52.0]]'
-- '[[Changes/Gemini CLI/2025-08-14-6-context-window-changes-in-v0-1-21|6 Context Window
-  changes in v0.1.21]]'
 - '[[Changes/AnythingLLM/2025-08-15-3-context-window-changes-in-v1-8-5|3 Context Window
   changes in v1.8.5]]'
 source_release: '[[Releases/Cline/cline-2025-08-15-v3-25-0-github-240134710-d0776390|cline-2025-08-15-v3-25-0-github-240134710-d0776390]]'
@@ -60,6 +60,8 @@ type: change
 # auto compact - context management
 
 **Cline** · 2025-08-15 · [[Themes/context-window|Context Window]] · [Official source](https://github.com/cline/cline/releases/tag/v3.25.0) · from [[Releases/Cline/cline-2025-08-15-v3-25-0-github-240134710-d0776390|v3.25.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -85,7 +87,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

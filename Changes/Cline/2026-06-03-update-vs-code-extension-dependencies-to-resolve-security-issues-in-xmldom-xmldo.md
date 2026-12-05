@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: a4e333a051692a9f83958c16670acd69d2d86707ff3808b651ebe1430ee6fd4f
+machine_hash: 606230bace922861aabbd4627dae72216b097f8ea19d05b21c32c73a1854fb0c
 product: cline
 product_name: Cline
 record:
@@ -60,6 +60,8 @@ type: change
 # Update VS Code extension dependencies to resolve security issues…
 
 **Cline** · 2026-06-03 · [[Themes/safety-privacy|Safety and Privacy]] · [Official source](https://github.com/cline/cline/releases/tag/v3.87.0) · from [[Releases/Cline/cline-2026-06-03-v3-87-0-github-333988697-daa42aa3|v3.87.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -84,7 +86,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

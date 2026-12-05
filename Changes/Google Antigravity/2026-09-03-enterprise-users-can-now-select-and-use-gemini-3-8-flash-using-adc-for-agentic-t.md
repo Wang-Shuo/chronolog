@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: b9c2aa86ded11c7a23587239e13c3b2dcaaf470319e1d800fac452660d5f531d
+machine_hash: 64f1ffa8b19570aa41cc33ee31361fcf2ac54afd0930088fcee314f08c5bfc8b
 product: google-antigravity
 product_name: Google Antigravity
 record:
@@ -72,6 +72,8 @@ type: change
 # Enterprise users can now select and use Gemini 3.8 Flash using ADC for agentic tasks
 
 **Google Antigravity** · 2026-09-03 · [[Themes/model-support|Model Support]] · [Official source](https://antigravity.google/releases?tab=hub&version=2.12.2) · from [[Releases/Google Antigravity/google-antigravity-2026-09-03-rel-hub-2-12-2-0d1f552f|HUB v2.12.2 — Gemini 3.8 Flash using ADC in AGY Enterprise]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -96,7 +98,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 705ee42602e431b7a8297d8d889180a4c2bde69746099a8e313da54a276eaf24
+machine_hash: e086d747b3e0259462736ce5c7f87fceca753ad18ae6c194107e06f37983128a
 product: chatgpt
 product_name: ChatGPT
 record:
@@ -95,6 +95,8 @@ type: change
 # GPT-5.5 Instant in ChatGPT
 
 **ChatGPT** · 2026-05-05 · [[Themes/model-support|Model Support]] · [Official source](https://help.openai.com/en/articles/6825453-chatgpt-release-notes#gpt-55-instant-in-chatgpt) · from [[Releases/ChatGPT/chatgpt-2026-05-05-gpt-5-5-instant-in-chatgpt-6a2694d3|GPT-5.5 Instant in ChatGPT]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -117,7 +119,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

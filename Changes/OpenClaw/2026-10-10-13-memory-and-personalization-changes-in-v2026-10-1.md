@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 048b05140d90cce4597ce7f7eadde580da68d2faeb09ca08634a1fe6b37ccc0d
+machine_hash: 412172cd6911956bc4446ca1d8702aecfb896dadc13ae1a2681edbf686e7571e
 product: openclaw
 product_name: OpenClaw
 record:
@@ -119,10 +119,9 @@ record:
   title: 13 Memory and Personalization changes in v2026.10.1
   type: change
 related_changes:
-- '[[Changes/Raycast/2026-10-09-we-made-more-memory-and-performance-improvements-ai-chat-notes-and-settings-now|We
-  made more memory and performance improvements]]'
-- '[[Changes/Raycast/2026-10-09-2-memory-and-personalization-changes-in-raycast-macos-2-7|2
-  Memory and Personalization changes in Raycast macos 2.7]]'
+- '[[Changes/Devin/2026-10-09-memory-and-dreaming|Memory and dreaming]]'
+- '[[Changes/Devin/2026-10-09-user-preferences-sync-across-apps-and-devices|User preferences
+  sync across apps and devices]]'
 - '[[Changes/Open WebUI/2026-10-10-2-memory-and-personalization-changes-in-v0-12-0|2
   Memory and Personalization changes in v0.12.0]]'
 source_release: '[[Releases/OpenClaw/openclaw-2026-10-10-v2026-10-1-d64e4e93|openclaw-2026-10-10-v2026-10-1-d64e4e93]]'
@@ -136,6 +135,8 @@ type: change
 # 13 Memory and Personalization changes in v2026.10.1
 
 **OpenClaw** · 2026-10-10 · [[Themes/memory|Memory and Personalization]] · Digest · [Official source](https://docs.openclaw.ai/releases/2026.10.1) · from [[Releases/OpenClaw/openclaw-2026-10-10-v2026-10-1-d64e4e93|v2026.10.1]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -208,7 +209,7 @@ Source: https://docs.openclaw.ai/releases/2026.10.1
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-20 · ChatGPT · [[Changes/ChatGPT/2023-07-20-we-re-starting-to-roll-out-custom-instructions-giving-you-more-control-over-chat-37833c|Custom instructions are rolling out in beta]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-20 · ChatGPT · [[Changes/ChatGPT/2023-07-20-we-re-starting-to-roll-out-custom-instructions-giving-you-more-control-over-chat-37833c|Custom instructions are rolling out in beta]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

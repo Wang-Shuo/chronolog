@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: expansion
-machine_hash: 39813a0891e06e121808ba931a6561baf012332d32abe0526856175ea663bc40
+machine_hash: df91a52689ceeea1ff57bf847326e24a8d596d9ca1570e66a3223fb4f37f0774
 product: chatgpt
 product_name: ChatGPT
 record:
@@ -41,6 +41,12 @@ record:
   source_release: chatgpt-2025-10-28-chatgpt-go-now-available-in-brazil-6c8c9319
   source_type: chatgpt_changelog
   theme: pricing-model
+  theme_review:
+    rationale: A paid plan is launched in an additional country.
+    reviewed_on: '2026-11-10'
+    reviewer: Codex · archived-evidence semantic review
+    source_sha256: 74d506d9f35719c6d827a1f48187ebb1f538c7d3bbb83d6a4cbf2c7144462da4
+    theme: pricing-model
   title: ChatGPT launches ChatGPT Go, our low cost subscription plan, in Brazil
   type: change
 related_changes:
@@ -61,6 +67,8 @@ type: change
 # ChatGPT launches ChatGPT Go, our low cost subscription plan, in Brazil
 
 **ChatGPT** · 2025-10-28 · [[Themes/pricing-model|Pricing Model]] · Expansion · [Official source](https://help.openai.com/en/articles/6825453-chatgpt-release-notes#chatgpt-go-now-available-in-brazil) · from [[Releases/ChatGPT/chatgpt-2025-10-28-chatgpt-go-now-available-in-brazil-6c8c9319|ChatGPT Go now available in Brazil]]
+
+Theme classification reviewed: 2026-11-10 · Codex · archived-evidence semantic review. This is not a capability launch-date review.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,7 +94,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

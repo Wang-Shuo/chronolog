@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 5ecd2d6dd89e8ac6e8e527192e6ae3d687515feca23df53faf1934cb10e52643
+machine_hash: 09deeff96459b58ef8973388d790848aefc79367fa5cd7230d148b8b69ffea9a
 product: dify
 product_name: Dify
 record:
@@ -53,12 +53,11 @@ record:
   title: 4 Model Support changes in 1.3.0
   type: change
 related_changes:
-- '[[Changes/AnythingLLM/2025-04-18-4-model-support-changes-in-v1-8-0|4 Model Support
-  changes in v1.8.0]]'
 - '[[Changes/Cline/2025-04-19-4-model-support-changes-in-v3-13-0|4 Model Support changes
   in v3.13.0]]'
 - '[[Changes/Gemini/2025-04-19-update-to-2-0-flash-in-gemini|Update to 2.0 Flash in
   Gemini]]'
+- '[[Changes/ElevenLabs/2025-04-21-agents-platform|Agents Platform]]'
 source_release: '[[Releases/Dify/dify-2025-04-23-1-3-0-github-214141766-8d4f18a3|dify-2025-04-23-1-3-0-github-214141766-8d4f18a3]]'
 source_type: github_releases
 theme: model-support
@@ -70,6 +69,8 @@ type: change
 # 4 Model Support changes in 1.3.0
 
 **Dify** · 2025-04-23 · [[Themes/model-support|Model Support]] · Digest · [Official source](https://github.com/langgenius/dify/releases/tag/1.3.0) · from [[Releases/Dify/dify-2025-04-23-1-3-0-github-214141766-8d4f18a3|v1.3.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -105,14 +106,14 @@ Source: https://github.com/langgenius/dify/releases/tag/1.3.0
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Model Support
 
-- Earlier: 2025-04-19 · Gemini · [[Changes/Gemini/2025-04-19-update-to-2-0-flash-in-gemini|Update to 2.0 Flash in Gemini]]
+- Earlier: 2025-04-21 · ElevenLabs · [[Changes/ElevenLabs/2025-04-21-agents-platform|Agents Platform]]
 - Later: 2025-04-23 · Superwhisper · [[Changes/Superwhisper/2025-04-23-gpt-4-1-models-api-key-encryption|GPT-4.1 Models & API Key Encryption]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

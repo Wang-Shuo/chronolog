@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 1185a196a5bf5b35530dbb2819d1418b758a556f0227dbea3208f2f41a6d0b32
+machine_hash: de3a67515d62fb52fcc12dcd5186d3f79d6e81ef92975a7fd3b3a08ab651090a
 product: descript
 product_name: Descript
 record:
@@ -60,6 +60,8 @@ type: change
 # Added support for FLAC files
 
 **Descript** · 2019-10-08 · [[Themes/voice|Voice and Audio]] · [Official source](https://feedback.descript.com/changelog/added-support-for-flac-files) · from [[Releases/Descript/descript-2019-10-08-5d9bcdf51c573249e995b18b-12eafac6|Added support for FLAC files]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -82,7 +84,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

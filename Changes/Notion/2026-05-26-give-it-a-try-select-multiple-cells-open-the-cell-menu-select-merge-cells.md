@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 4d6825a7edcc30355e6c84f2f2c36e0fa7e80966979533f6114f70d89493bc30
+machine_hash: 2cb514f54e1f6978d33e76cdc56622f8ed2ae51ee9c4503ed9db87e3ce9e049d
 product: notion
 product_name: Notion
 record:
@@ -60,6 +60,8 @@ type: change
 # Give it a try: select multiple cells → open the cell menu → select Merge cells
 
 **Notion** · 2026-05-26 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://www.notion.com/releases/2026-05-26) · from [[Releases/Notion/notion-2026-05-26-https-www-notion-com-releases-2026-05-26-22d88215|Merge cells in simple tables]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -82,7 +84,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

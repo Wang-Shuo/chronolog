@@ -1,24 +1,24 @@
 ---
 card_id: microsoft-365-copilot-2026-04-07-27fb22
 date: '2026-04-07'
-description: 'Microsoft 365 Copilot · 2026-04-07 · Files and Data: Declarative Agents
+description: 'Microsoft 365 Copilot · 2026-04-07 · Multimodal Input: Declarative Agents
   can now interpret and ground responses using embedded images in Word, PowerPoint,
   and…'
 diffusion:
-  first_in_tracked: '[[Changes/Descript/2019-09-18-in-document-export-there-s-a-field-where-the-user-can-add-the-number-of-seconds|Timecode
-    offset]]'
+  first_in_tracked: '[[Changes/Descript/2018-11-16-descript-now-supports-video|Video
+    Playback]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 2393
+  lag_days: 2699
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
-  theme: file-data
+  theme: multimodal
   tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 7a5de1ade235b1378dbec5d872c1433743988e5057b3a88bed011d46b3750c9b
+machine_hash: 0c91eca766fcecd80b1d38f8129b096527e9f363f90ed8b03bee8a362d810e03
 product: microsoft-365-copilot
 product_name: Microsoft 365 Copilot
 record:
@@ -44,29 +44,25 @@ record:
   slug: smarter-answers-with-embedded-image-understanding-windows-microsoft-365-copilot
   source_release: microsoft-365-copilot-2026-04-07-2026-04-07-1ced55b5
   source_type: m365_copilot_changelog
-  theme: file-data
-  theme_matches:
-  - matched_terms:
-    - agents
-    score: 50
-    theme: agent-mode
-  - matched_terms:
-    - powerpoint
-    score: 50
-    theme: presentation-creation
-  theme_resolution: manual-semantic-rule-v1
+  theme: multimodal
+  theme_resolution: semantic-boundary-review-v1
+  theme_review:
+    rationale: Understanding embedded images is the capability; file types are its
+      context.
+    reviewed_on: '2026-11-10'
+    reviewer: Codex · archived-evidence semantic review
+    source_sha256: 583c6c66e79b0f8e237ff537139ddee82901ea7bf0788b598e454b2b78bd8b05
+    theme: multimodal
   title: Smarter answers with embedded image understanding…
   type: change
 related_changes:
-- '[[Changes/AnythingLLM/2026-04-02-feat-auto-select-newly-uploaded-docs-urls-in-my-documents-list-by-nehaaprasad-in|feat
-  : auto-select newly uploaded docs/URLs in my documents list]]'
-- '[[Changes/HeyGen/2026-04-02-supported-file-types-ppt-pptx-pdf-max-50mb|Supported
-  file types: PPT, PPTX, PDF (max 50MB)]]'
-- '[[Changes/Lovable/2026-04-02-generate-files-and-analyze-data|Generate files and
-  analyze data]]'
+- '[[Changes/HeyGen/2026-04-02-avatar-shot-lets-you-place-your-digital-twin-in-any-cinematic-scene-powered-by-s|Avatar
+  Shot lets you place your Digital Twin in any cinematic scene]]'
+- '[[Changes/HeyGen/2026-04-06-why-we-built-this|Why we built this]]'
+- '[[Changes/ElevenLabs/2026-04-07-packages|Packages]]'
 source_release: '[[Releases/Microsoft 365 Copilot/microsoft-365-copilot-2026-04-07-2026-04-07-1ced55b5|microsoft-365-copilot-2026-04-07-2026-04-07-1ced55b5]]'
 source_type: m365_copilot_changelog
-theme: file-data
+theme: multimodal
 title: Smarter answers with embedded image understanding…
 type: change
 ---
@@ -74,7 +70,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # Smarter answers with embedded image understanding…
 
-**Microsoft 365 Copilot** · 2026-04-07 · [[Themes/file-data|Files and Data]] · Launch · [Official source](https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes#april-7-2026) · from [[Releases/Microsoft 365 Copilot/microsoft-365-copilot-2026-04-07-2026-04-07-1ced55b5|Microsoft 365 Copilot updates — 2026-04-07]]
+**Microsoft 365 Copilot** · 2026-04-07 · [[Themes/multimodal|Multimodal Input]] · Launch · [Official source](https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes#april-7-2026) · from [[Releases/Microsoft 365 Copilot/microsoft-365-copilot-2026-04-07-2026-04-07-1ced55b5|Microsoft 365 Copilot updates — 2026-04-07]]
+
+Theme classification reviewed: 2026-11-10 · Codex · archived-evidence semantic review. This is not a capability launch-date review.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -91,20 +89,20 @@ type: change
 - [[Changes/Microsoft 365 Copilot/2026-04-07-share-onedrive-files-with-a-copilot-generated-summary-in-windows-windows-onedriv|Share OneDrive files with a Copilot-generated summary in Windows Windows (OneDrive)]] · Collaboration
 - [[Changes/Microsoft 365 Copilot/2026-04-07-fewer-confirmation-prompts-for-copilot-actions-web-microsoft-365-copilot-extensi|Fewer confirmation prompts for Copilot actions Web (Microsoft 365 Copilot extensibility)]] · Safety and Privacy
 - [[Changes/Microsoft 365 Copilot/2026-04-07-edit-scheduled-prompts-for-copilot-windows-mac-web-microsoft-365-copilot-chat|Edit scheduled prompts for Copilot Windows, Mac, Web (Microsoft 365 Copilot chat)]] · Automation and Scheduling
-- [[Changes/Microsoft 365 Copilot/2026-04-07-microsoft-365-copilot-chat-available-in-teams-chats-channels-and-meetings-window|Microsoft 365 Copilot Chat available in Teams chats, channels, and meetings…]] · Collaboration
+- [[Changes/Microsoft 365 Copilot/2026-04-07-microsoft-365-copilot-chat-available-in-teams-chats-channels-and-meetings-window|Microsoft 365 Copilot Chat available in Teams chats, channels, and meetings…]] · Apps and Integrations
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Files and Data
+## Nearby in Multimodal Input
 
-- Earlier: 2026-04-02 · Lovable · [[Changes/Lovable/2026-04-02-generate-files-and-analyze-data|Generate files and analyze data]]
-- Later: 2026-04-13 · Cursor · [[Changes/Cursor/2026-04-13-plan-tabs-now-get-the-same-document-behaviors-as-files-support-for-reliable-load|Plan tabs now get the same document behaviors as files]]
+- Earlier: 2026-04-07 · ElevenLabs · [[Changes/ElevenLabs/2026-04-07-packages|Packages]]
+- Later: 2026-04-08 · HeyGen · [[Changes/HeyGen/2026-04-08-avatar-v-is-our-most-advanced-avatar-model-yet-for-the-first-time-you-get-the-fl|Avatar V is our most advanced avatar model yet]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-in-document-export-there-s-a-field-where-the-user-can-add-the-number-of-seconds|Timecode offset]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

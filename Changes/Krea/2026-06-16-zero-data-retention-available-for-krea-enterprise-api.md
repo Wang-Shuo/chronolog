@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 02ca5f697a707722e4a12b6e6950ae1d9277afab325d392226f5ebfdcd42fd1a
+machine_hash: de5b8914ce2d3451b1dd66ec721717916ce3376ef7035eb5fc9b1f8b17fbd687
 product: krea
 product_name: Krea
 record:
@@ -70,6 +70,8 @@ type: change
 # Zero Data Retention available for Krea enterprise API
 
 **Krea** · 2026-06-16 · [[Themes/enterprise-admin|Enterprise and Administration]] · Launch · [Official source](https://www.krea.ai/docs/changelog) · from [[Releases/Krea/krea-2026-06-16-2026-06-16-zero-data-retention-for-krea-2-389baecc|Zero Data Retention for Krea 2]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -98,7 +100,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
+- Earliest classified record in the tracked set (unreviewed): 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

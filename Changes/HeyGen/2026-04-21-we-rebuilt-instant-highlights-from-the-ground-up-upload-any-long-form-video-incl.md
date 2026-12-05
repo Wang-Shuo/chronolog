@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: f663ae81ecf062a7bcb691fb81321a878861e7a9d27122d0d0ebf68fec21b519
+machine_hash: 6c0af5867ad4cb370714d5aad20f19a2fb86946355b5a5e7d54bffd1d1779ba9
 product: heygen
 product_name: HeyGen
 record:
@@ -64,6 +64,8 @@ type: change
 # We rebuilt Instant Highlights from the ground up
 
 **HeyGen** · 2026-04-21 · [[Themes/multimodal|Multimodal Input]] · [Official source](https://heygen.noticeable.news/publications/introducing-instant-highlights-v2) · from [[Releases/HeyGen/heygen-2026-04-21-https-heygen-noticeable-news-publications-introducing-instant-hi-176c98f0|Introducing Instant Highlights v2]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -90,7 +92,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

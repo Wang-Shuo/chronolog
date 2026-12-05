@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: e2de55f63b2eec3cccb57e52da2cfaeff3639eeba4170cda4ee56502eba66dfb
+machine_hash: 709567d51e201a56a2b95969d639aeb5a96371f69b796fbd72a5d507a9b1d2d7
 product: raycast
 product_name: Raycast
 record:
@@ -43,12 +43,12 @@ record:
   title: 2 Interface Experience changes in Raycast macos 0.68
   type: change
 related_changes:
-- '[[Changes/Cline/2026-07-09-2-interface-experience-changes-in-v4-0-7|2 Interface
-  Experience changes in v4.0.7]]'
 - '[[Changes/Codex CLI/2026-07-09-3-interface-experience-changes-in-rust-v0-144-0|3
   Interface Experience changes in rust-v0.144.0]]'
 - '[[Changes/Raycast/2026-07-09-you-can-now-edit-any-message-you-ve-sent-in-ai-chat-just-hit-the-edit-button-use|Edit
   any message you''ve sent in AI Chat]]'
+- '[[Changes/Raycast/2026-07-09-root-search-removed-tab-to-browse-on-file-search-items-to-improve-consistency-ar|Root
+  Search : Removed Tab to browse on file search items to improve consistency…]]'
 source_release: '[[Releases/Raycast/raycast-2026-07-09-macos-0-68-0a05e36b|raycast-2026-07-09-macos-0-68-0a05e36b]]'
 source_type: raycast_changelog
 theme: interface-experience
@@ -60,6 +60,8 @@ type: change
 # 2 Interface Experience changes in Raycast macos 0.68
 
 **Raycast** · 2026-07-09 · [[Themes/interface-experience|Interface Experience]] · Digest · [Official source](https://www.raycast.com/changelog/macos/0-68) · from [[Releases/Raycast/raycast-2026-07-09-macos-0-68-0a05e36b|Raycast macos 0.68]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -76,7 +78,7 @@ Source: https://www.raycast.com/changelog/macos/0-68
 ## Also in this release
 
 - [[Changes/Raycast/2026-07-09-you-can-now-edit-any-message-you-ve-sent-in-ai-chat-just-hit-the-edit-button-use|Edit any message you've sent in AI Chat]] · Interface Experience
-- [[Changes/Raycast/2026-07-09-root-search-removed-tab-to-browse-on-file-search-items-to-improve-consistency-ar|Root Search : Removed Tab to browse on file search items to improve consistency…]] · Search and Browsing
+- [[Changes/Raycast/2026-07-09-root-search-removed-tab-to-browse-on-file-search-items-to-improve-consistency-ar|Root Search : Removed Tab to browse on file search items to improve consistency…]] · Interface Experience
 - [[Changes/Raycast/2026-07-09-ai-chat-reorder-and-edit-queued-messages-before-they-re-sent|AI Chat : Reorder and edit queued messages before they're sent]] · Editor Experience
 - [[Changes/Raycast/2026-07-09-5-other-changes-in-raycast-macos-0-68|5 other changes in Raycast macos 0.68]] · Other changes
 <!-- chronolog:end -->
@@ -85,13 +87,13 @@ Source: https://www.raycast.com/changelog/macos/0-68
 ## Nearby in Interface Experience
 
 - Earlier: 2026-07-09 · Codex CLI · [[Changes/Codex CLI/2026-07-09-3-interface-experience-changes-in-rust-v0-144-0|3 Interface Experience changes in rust-v0.144.0]]
-- Later: 2026-07-09 · Raycast · [[Changes/Raycast/2026-07-09-you-can-now-edit-any-message-you-ve-sent-in-ai-chat-just-hit-the-edit-button-use-a64a2e|Edit any message you've sent in AI Chat]]
+- Later: 2026-07-09 · Raycast · [[Changes/Raycast/2026-07-09-applications-app-search-scopes-now-discover-shortcut-files-lnk-so-apps-reference|Applications : App search scopes now discover shortcut files (.lnk), so apps…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: f2fd0c48d964d6a49ac5d9fd064dc4f17c2fdb8d965ef977568c1ae51d6e8397
+machine_hash: 0dc48e402f9d2a9bd84143faae22b00c619343d2d98dbc7a991fe0549b2228c3
 product: descript
 product_name: Descript
 record:
@@ -62,6 +62,8 @@ type: change
 # Long-pause indicator
 
 **Descript** · 2020-11-10 · [[Themes/voice|Voice and Audio]] · [Official source](https://feedback.descript.com/changelog/long-pause-indicator) · from [[Releases/Descript/descript-2020-11-10-5faad79a2522ab0214671290-d9a3617b|Long-pause indicator]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -84,7 +86,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

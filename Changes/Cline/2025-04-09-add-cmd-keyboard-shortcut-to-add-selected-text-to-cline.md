@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: c500676a122172712775065b97f86a56bae1f4f93a10c059902277ca1d5d72c3
+machine_hash: 753f3b4b926e9bcc87b29996e2fec3f16cf2d7e4df66c7501f247f328c72799e
 product: cline
 product_name: Cline
 record:
@@ -57,6 +57,8 @@ type: change
 # Add CMD+' keyboard shortcut to add selected text to Cline
 
 **Cline** · 2025-04-09 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://github.com/cline/cline/releases/tag/v3.10.1) · from [[Releases/Cline/cline-2025-04-09-v3-10-1-github-211238675-e7306060|v3.10.1]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -76,13 +78,13 @@ type: change
 ## Nearby in Interface Experience
 
 - Earlier: 2025-04-04 · Superwhisper · [[Changes/Superwhisper/2025-04-04-full-screen-support-stability-improvements|Full-screen Support & Stability Improvements]]
-- Later: 2025-04-13 · Open WebUI · [[Changes/Open WebUI/2025-04-13-translation-updates-across-multiple-languages-refined-catalan-russian-chinese-si|🌍 Translation Updates Across Multiple Languages]]
+- Later: 2025-04-10 · Raycast · [[Changes/Raycast/2025-04-10-you-can-now-access-the-info-panel-of-a-file-in-root-search-through-a-new-quick-a|Access the info panel of a file in root search through a new quick action Show…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: e11675cef3d21c3146afd2ce924717bcac4dbacf3da532dde631406eaf9aab47
+machine_hash: 0836d8666f6c3fbaea2c3da06ecdafd64aab12379a3f5175de976a23da675a1b
 product: notion
 product_name: Notion
 record:
@@ -66,6 +66,8 @@ type: change
 # 3 Enterprise and Administration changes in Comment reactions, progress bars & more
 
 **Notion** · 2022-08-11 · [[Themes/enterprise-admin|Enterprise and Administration]] · Digest · [Official source](https://www.notion.com/releases/2022-08-11) · from [[Releases/Notion/notion-2022-08-11-https-www-notion-com-releases-2022-08-11-ccc8ec72|Comment reactions, progress bars & more]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -84,7 +86,7 @@ Source: https://www.notion.com/releases/2022-08-11
 ## Also in this release
 
 - [[Changes/Notion/2022-08-11-1-page-limit-for-database-relations|1-page limit for database relations]] · Collaboration
-- [[Changes/Notion/2022-08-11-improved-reliability-of-sign-in-with-apple-on-ios|Improved reliability of Sign in with Apple on iOS]] · Account and Access
+- [[Changes/Notion/2022-08-11-improved-reliability-of-sign-in-with-apple-on-ios|Improved reliability of Sign in with Apple on iOS]] · Reliability and Performance
 - [[Changes/Notion/2022-08-11-align-images-and-other-embedded-content|Align images and other embedded content]] · Interface Experience
 - [[Changes/Notion/2022-08-11-show-numbers-formulas-as-progress-bars|Show numbers & formulas as progress bars]] · Editor Experience
 - [[Changes/Notion/2022-08-11-new-icon-set-for-pages-callouts|New icon set for pages & callouts]] · Editor Experience
@@ -103,7 +105,7 @@ Source: https://www.notion.com/releases/2022-08-11
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
+- Earliest classified record in the tracked set (unreviewed): 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

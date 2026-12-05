@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 581d4a0cb62849d7a07268d493dfda2699b80b1f06922f56c20f48fb12d69866
+machine_hash: f5faa1fc36a85b90b9331be846ba3714419645386e5b74ac4e4a4a1069856e25
 product: raycast
 product_name: Raycast
 record:
@@ -45,11 +45,12 @@ record:
     number…'
   type: change
 related_changes:
-- '[[Changes/Raycast/2020-09-22-root-search-added-support-for-more-partial-search-terms-including-the-package-na|Root
-  Search: Added support for more partial search terms including the package name…]]'
+- '[[Changes/Raycast/2020-09-08-3-apps-and-integrations-changes-in-raycast-macos-v1-0-26-3|3
+  Apps and Integrations changes in Raycast macos-v1 0.26.3]]'
+- '[[Changes/Raycast/2020-09-16-4-apps-and-integrations-changes-in-raycast-macos-v1-0-27-1|4
+  Apps and Integrations changes in Raycast macos-v1 0.27.1]]'
 - '[[Changes/Raycast/2020-10-07-jira-show-avatar-as-icon-for-the-assign-to-me-un-assign-from-me-action|Jira:
   Show avatar as icon for the assign to me / un-assign from me action]]'
-- '[[Changes/Raycast/2020-10-16-favorites|Favorites]]'
 source_release: '[[Releases/Raycast/raycast-2020-10-16-macos-v1-0-31-0-ca7eddc3|raycast-2020-10-16-macos-v1-0-31-0-ca7eddc3]]'
 source_type: raycast_changelog
 theme: apps-integrations
@@ -62,6 +63,8 @@ type: change
 # Jira : Projects and filters are now searchable and not limited to a fixed number…
 
 **Raycast** · 2020-10-16 · [[Themes/apps-integrations|Apps and Integrations]] · [Official source](https://www.raycast.com/changelog/macos-v1/0-31-0) · from [[Releases/Raycast/raycast-2020-10-16-macos-v1-0-31-0-ca7eddc3|Raycast macos-v1 0.31.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -73,11 +76,11 @@ type: change
 <!-- chronolog:begin region="context" -->
 ## Also in this release
 
-- [[Changes/Raycast/2020-10-16-command-w-now-also-pops-to-the-root-search-in-addition-to-closing-the-raycast-wi|Command W now also pops to the root search in addition to closing the Raycast window]] · Developer Workflow
-- [[Changes/Raycast/2020-10-16-favorites|Favorites]] · Apps and Integrations
-- [[Changes/Raycast/2020-10-16-improved-performance-of-the-root-search|Improved performance of the root search]] · Reliability and Performance
+- [[Changes/Raycast/2020-10-16-command-w-now-also-pops-to-the-root-search-in-addition-to-closing-the-raycast-wi|Command W now also pops to the root search in addition to closing the Raycast window]] · Interface Experience
+- [[Changes/Raycast/2020-10-16-favorites|Favorites]] · Interface Experience
+- [[Changes/Raycast/2020-10-16-improved-performance-of-the-root-search|Improved performance of the root search]] · Interface Experience
 - [[Changes/Raycast/2020-10-16-important-we-changed-permission-scopes-required-to-use-github-so-you-will-be-ask|⚠️ Important: We changed permission scopes required to use GitHub so you will…]] · Safety and Privacy
-- [[Changes/Raycast/2020-10-16-dashboards|Dashboards]] · Automation and Scheduling
+- [[Changes/Raycast/2020-10-16-dashboards|Dashboards]] · Interface Experience
 - [[Changes/Raycast/2020-10-16-2-other-changes-in-raycast-macos-v1-0-31-0|2 other changes in Raycast macos-v1 0.31.0]] · Other changes
 <!-- chronolog:end -->
 
@@ -85,13 +88,13 @@ type: change
 ## Nearby in Apps and Integrations
 
 - Earlier: 2020-10-07 · Raycast · [[Changes/Raycast/2020-10-07-jira-show-avatar-as-icon-for-the-assign-to-me-un-assign-from-me-action|Jira: Show avatar as icon for the assign to me / un-assign from me action]]
-- Later: 2020-10-21 · Raycast · [[Changes/Raycast/2020-10-21-root-search-installed-chrome-apps-can-now-also-be-found-and-launched-via-root-se|Root Search : Installed Chrome apps can now also be found and launched via root search]]
+- Later: 2020-10-27 · Raycast · [[Changes/Raycast/2020-10-27-2-apps-and-integrations-changes-in-raycast-macos-v1-0-33-3|2 Apps and Integrations changes in Raycast macos-v1 0.33.3]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

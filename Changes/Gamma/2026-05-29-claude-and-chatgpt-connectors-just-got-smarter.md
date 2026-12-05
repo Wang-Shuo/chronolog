@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 32c6d84ff10fd2637d78851e3551a09236a618c2d22ebf48e41e72415d5aa44f
+machine_hash: b5e39902653d721735c22bddf411ce9e88acf0f7dbb581c006cac60c5f294de0
 product: gamma
 product_name: Gamma
 record:
@@ -44,6 +44,13 @@ record:
   source_release: gamma-2026-05-29-6a0c9b3c7fd2e7ae2339a213-8ddc732b
   source_type: gamma_changelog
   theme: apps-integrations
+  theme_review:
+    rationale: Existing Claude and ChatGPT connectors gain instruction reliability
+      and plan checks.
+    reviewed_on: '2026-11-10'
+    reviewer: Codex · archived-evidence semantic review
+    source_sha256: 37d0d691cd97b93b0079037552550a56f6f39abf333f0d1da86991e61eeede1c
+    theme: apps-integrations
   title: Claude and ChatGPT connectors just got smarter
   type: change
 related_changes:
@@ -62,6 +69,8 @@ type: change
 # Claude and ChatGPT connectors just got smarter
 
 **Gamma** · 2026-05-29 · [[Themes/apps-integrations|Apps and Integrations]] · Launch · [Official source](https://ideas.gamma.app/changelog/whats-new-in-gamma-may-29) · from [[Releases/Gamma/gamma-2026-05-29-6a0c9b3c7fd2e7ae2339a213-8ddc732b|What's New in Gamma  /  May 29]]
+
+Theme classification reviewed: 2026-11-10 · Codex · archived-evidence semantic review. This is not a capability launch-date review.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,7 +96,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

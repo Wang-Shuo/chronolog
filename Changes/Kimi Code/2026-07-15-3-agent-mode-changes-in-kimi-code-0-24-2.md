@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 22ba4cd5bce4cd22e9b080e48c1391b7ba0e4fa284d8e289ca0d815cfc8488aa
+machine_hash: fba21cb491f5789c6eb9570107127dec5949d5df96f116eb7dcabf74c4b8c07d
 product: kimi-code
 product_name: Kimi Code
 record:
@@ -47,8 +47,8 @@ record:
   title: 3 Agent Mode changes in Kimi Code 0.24.2
   type: change
 related_changes:
-- '[[Changes/Kimi Code/2026-07-14-4-agent-mode-changes-in-kimi-code-0-24-0|4 Agent
-  Mode changes in Kimi Code 0.24.0]]'
+- '[[Changes/Claude Code/2026-07-14-3-agent-mode-changes-in-v2-1-210|3 Agent Mode
+  changes in v2.1.210]]'
 - '[[Changes/Lovable/2026-07-14-see-images-videos-and-files-the-agent-works-with-in-chat|See
   images, videos, and files the agent works with in chat]]'
 - '[[Changes/Claude Code/2026-07-15-2-agent-mode-changes-in-v2-1-211|2 Agent Mode
@@ -64,6 +64,8 @@ type: change
 # 3 Agent Mode changes in Kimi Code 0.24.2
 
 **Kimi Code** · 2026-07-15 · [[Themes/agent-mode|Agent Mode]] · Digest · [Official source](https://github.com/MoonshotAI/kimi-code/blob/main/docs/en/release-notes/changelog.md) · from [[Releases/Kimi Code/kimi-code-2026-07-15-0-24-2-2faa0103|Kimi Code 0.24.2 (2026-07-15)]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -96,7 +98,7 @@ Source: https://github.com/MoonshotAI/kimi-code/blob/main/docs/en/release-notes/
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

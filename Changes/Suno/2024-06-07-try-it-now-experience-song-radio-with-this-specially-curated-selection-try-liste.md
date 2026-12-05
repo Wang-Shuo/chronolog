@@ -4,10 +4,10 @@ date: '2024-06-07'
 description: 'Suno · 2024-06-07 · Music Generation: Try It Now: Experience Song Radio
   with this specially curated selection: Try listening to this song radio here.'
 diffusion:
-  first_in_tracked: '[[Changes/Descript/2019-12-18-makes-it-easier-to-work-with-music-at-the-top-of-a-composition|Drag
-    pinned tracks into negative time -]]'
+  first_in_tracked: '[[Changes/Descript/2022-06-02-replace-script-track|Replace script
+    track]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 1633
+  lag_days: 736
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: f5a60618c86e942c2cfd4cee8ac0a40e74fb31ef6db22875b378269d074f1adc
+machine_hash: 11aecc7fe23b0be3c4defc6e427ce97487280a85eead2dd6d1f292cddaa0015c
 product: suno
 product_name: Suno
 record:
@@ -45,7 +45,8 @@ record:
     Try…'
   type: change
 related_changes:
-- '[[Changes/Descript/2024-06-04-music|Music]]'
+- '[[Changes/Suno/2024-06-03-looking-for-inspiration-or-some-new-music-to-listen-to-search-playlists-by-title|Suno
+  playlists are searchable]]'
 - '[[Changes/Suno/2024-06-07-as-you-explore-new-songs-please-let-us-know-what-you-think-by-giving-songs-a-thu|As
   you explore new songs, please let us know what you think by giving songs…]]'
 - '[[Changes/Suno/2024-06-07-introducing-song-radio-now-by-just-clicking-on-of-any-song-you-can-start-a-song|Introducing
@@ -61,6 +62,8 @@ type: change
 # Try It Now: Experience Song Radio with this specially curated selection: Try…
 
 **Suno** · 2024-06-07 · [[Themes/music-generation|Music Generation]] · [Official source](https://suno.com/release-notes/song-radio) · from [[Releases/Suno/suno-2024-06-07-e-song-radio-8ac0e070|Song Radio]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -79,14 +82,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Music Generation
 
-- Earlier: 2024-06-04 · Descript · [[Changes/Descript/2024-06-04-music|Music]]
+- Earlier: 2024-06-03 · Suno · [[Changes/Suno/2024-06-03-looking-for-inspiration-or-some-new-music-to-listen-to-search-playlists-by-title|Suno playlists are searchable]]
 - Later: 2024-06-12 · Suno · [[Changes/Suno/2024-06-12-we-are-excited-to-release-our-audio-input-feature-where-you-can-make-a-song-from|Audio Inputs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-12-18 · Descript · [[Changes/Descript/2019-12-18-makes-it-easier-to-work-with-music-at-the-top-of-a-composition|Drag pinned tracks into negative time -]]
+- Earliest classified record in the tracked set (unreviewed): 2022-06-02 · Descript · [[Changes/Descript/2022-06-02-replace-script-track|Replace script track]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

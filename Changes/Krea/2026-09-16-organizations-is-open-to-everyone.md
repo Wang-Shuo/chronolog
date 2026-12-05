@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: pricing
-machine_hash: 918dcdff08aa1ac19734f96b3a73de9b47ef34c895306c2642560a140b692f0c
+machine_hash: 3ee5383f4557a5013d4669de8139ccd8b6c0908aedd89a8b1582ce53657a714e
 product: krea
 product_name: Krea
 record:
@@ -62,6 +62,8 @@ type: change
 # Organizations is open to everyone
 
 **Krea** · 2026-09-16 · [[Themes/pricing-model|Pricing Model]] · Pricing · [Official source](https://www.krea.ai/docs/changelog) · from [[Releases/Krea/krea-2026-09-16-2026-09-16-organizations-opens-to-everyone-plus-workspace-captur-fa5d8cfc|Organizations opens to everyone, plus workspace capture, tags, member usage limits, and org-wide Usage reporting]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,7 +89,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

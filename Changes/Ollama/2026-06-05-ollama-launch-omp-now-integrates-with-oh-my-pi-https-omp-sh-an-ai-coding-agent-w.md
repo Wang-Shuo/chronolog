@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: change
-machine_hash: 2c3d790aa1d811b7ab890b6e93b476d00b00d83991955113af707cfd21d9b5c7
+machine_hash: a7c4efa487f405a6c0e32484dd55d5228e764275929a2b36f4445aa8ac04720c
 product: ollama
 product_name: Ollama
 record:
@@ -75,6 +75,8 @@ type: change
 # `ollama launch omp` now integrates with [Oh My Pi](https://omp.sh), an AI coding…
 
 **Ollama** · 2026-06-05 · [[Themes/apps-integrations|Apps and Integrations]] · [Official source](https://github.com/ollama/ollama/releases/tag/v0.30.6) · from [[Releases/Ollama/ollama-2026-06-05-v0-30-6-github-334697151-afed40f0|v0.30.6]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -100,7 +102,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

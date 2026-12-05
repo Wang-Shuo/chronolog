@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 5f574fa8e85047b4a9895fcb447be8e0fe6dfe7179ef21828839ed568d3bb2f1
+machine_hash: cdd228a1e6618a90d6b4b9d253cc0d4f5f235948d8a6265155e7d68da6c7892b
 product: midjourney
 product_name: Midjourney
 record:
@@ -65,6 +65,8 @@ type: change
 # Action Bar
 
 **Midjourney** · 2024-12-11 · [[Themes/interface-experience|Interface Experience]] · Launch · [Official source](https://updates.midjourney.com/patchwork-user-guide/) · from [[Releases/Midjourney/midjourney-2024-12-11-https-updates-midjourney-com-patchwork-user-guide-1dbd383a|Patchwork User Guide]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -90,7 +92,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

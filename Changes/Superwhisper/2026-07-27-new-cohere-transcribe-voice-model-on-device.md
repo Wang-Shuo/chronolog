@@ -1,23 +1,23 @@
 ---
 card_id: superwhisper-2026-07-27-ee79f0
 date: '2026-07-27'
-description: 'Superwhisper · 2026-07-27 · Voice and Audio: New Cohere Transcribe voice
+description: 'Superwhisper · 2026-07-27 · Model Support: New Cohere Transcribe voice
   model (on-device)'
 diffusion:
-  first_in_tracked: '[[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support
-    for Inline Notes]]'
+  first_in_tracked: '[[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We
+    made more improvements to the ChatGPT model!]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 2940
+  lag_days: 1295
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
-  theme: voice
+  theme: model-support
   tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 91c7d6971a8c2fdb29e5548424a4c1dd10db6b8cccffe8b5c9186646b47d2bcc
+machine_hash: d2ad91b76457bc346901d47e0069b25280edeeb5cdae503d88e93576c6ae070f
 product: superwhisper
 product_name: Superwhisper
 record:
@@ -39,26 +39,26 @@ record:
   slug: new-cohere-transcribe-voice-model-on-device
   source_release: superwhisper-2026-07-27-ios-2-18-290e0be0
   source_type: superwhisper_changelog
-  theme: voice
-  theme_matches:
-  - matched_terms:
-    - voice
-    score: 110
-    theme: voice
-  - matched_terms:
-    - model
-    score: 50
+  theme: model-support
+  theme_resolution: evidence-bound-semantic-review-v1
+  theme_review:
+    rationale: The change announces a new selectable on-device transcription model.
+    reviewed_on: '2026-11-10'
+    reviewer: Codex · archived-evidence semantic review
+    source_sha256: 2d1e6d9047ab5450603064f7a1d82b598e772c65105efb6c6bd5e7a0078092f6
     theme: model-support
   title: New Cohere Transcribe voice model (on-device)
   type: change
 related_changes:
-- '[[Changes/ElevenLabs/2026-07-27-javascript-sdk|JavaScript SDK]]'
-- '[[Changes/ElevenLabs/2026-07-27-voices|Voices]]'
-- '[[Changes/Open WebUI/2026-07-27-4-voice-and-audio-changes-in-v0-11-0|4 Voice and
-  Audio changes in v0.11.0]]'
+- '[[Changes/OpenCode/2026-07-24-core-preserve-mistral-reasoning-history-across-turns|Core
+  Preserve Mistral reasoning history across turns]]'
+- '[[Changes/Ollama/2026-07-25-quantize-draft-model-output-heads-at-the-requested-type-when-creating-speculativ|Quantize
+  draft-model output heads at the requested type when creating…]]'
+- '[[Changes/Open WebUI/2026-07-27-39-model-support-changes-in-v0-11-0|39 Model Support
+  changes in v0.11.0]]'
 source_release: '[[Releases/Superwhisper/superwhisper-2026-07-27-ios-2-18-290e0be0|superwhisper-2026-07-27-ios-2-18-290e0be0]]'
 source_type: superwhisper_changelog
-theme: voice
+theme: model-support
 title: New Cohere Transcribe voice model (on-device)
 type: change
 ---
@@ -66,7 +66,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # New Cohere Transcribe voice model (on-device)
 
-**Superwhisper** · 2026-07-27 · [[Themes/voice|Voice and Audio]] · [Official source](https://superwhisper.com/changelog?platform=ios) · from [[Releases/Superwhisper/superwhisper-2026-07-27-ios-2-18-290e0be0|Superwhisper iOS 2.18]]
+**Superwhisper** · 2026-07-27 · [[Themes/model-support|Model Support]] · [Official source](https://superwhisper.com/changelog?platform=ios) · from [[Releases/Superwhisper/superwhisper-2026-07-27-ios-2-18-290e0be0|Superwhisper iOS 2.18]]
+
+Theme classification reviewed: 2026-11-10 · Codex · archived-evidence semantic review. This is not a capability launch-date review.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -80,16 +82,16 @@ type: change
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Voice and Audio
+## Nearby in Model Support
 
-- Earlier: 2026-07-27 · Open WebUI · [[Changes/Open WebUI/2026-07-27-4-voice-and-audio-changes-in-v0-11-0|4 Voice and Audio changes in v0.11.0]]
-- Later: 2026-07-28 · Dify · [[Changes/Dify/2026-07-28-returned-400-instead-of-500-when-file-field-is-missing-from-audio-to-text-endpoi|Returned 400 instead of 500 when file field is missing from audio-to-text…]]
+- Earlier: 2026-07-27 · Open WebUI · [[Changes/Open WebUI/2026-07-27-39-model-support-changes-in-v0-11-0|39 Model Support changes in v0.11.0]]
+- Later: 2026-07-28 · Cline · [[Changes/Cline/2026-07-28-add-support-for-free-cline-models-shown-as-free-in-the-model-picker-with-a-dedic|Add support for free Cline models, shown as "(free)" in the model picker…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

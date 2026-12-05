@@ -1,30 +1,20 @@
 ---
 card_id: gemini-cli-2025-07-01-fc53c3
 date: '2025-07-01'
-description: 'Gemini CLI · 2025-07-01 · Model Support: 5 changes in v0.1.8 — add issue
+description: 'Gemini CLI · 2025-07-01 · Other changes: 5 changes in v0.1.8 — add issue
   triage using gemini cli by @jerop in…'
-diffusion:
-  first_in_tracked: '[[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We
-    made more improvements to the ChatGPT model!]]'
-  inference: No adoption, equivalence, or causation claim.
-  lag_days: 904
-  relation: same-theme-chronology
-  role: later-observed
-  scope: tracked-products-only
-  theme: model-support
-  tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 53895c910acd4ab5a6e962ddb660d98977a7b952797d5674752fc3672cdbd702
+machine_hash: e15d99166e44684cc29cf3a70da6f0c5ad5ae13a015c496945f66a4ac722105c
 product: gemini-cli
 product_name: Gemini CLI
 record:
   card_id: gemini-cli-2025-07-01-fc53c3
   comparison: ''
   date: '2025-07-01'
-  description: 'Gemini CLI — v0.1.8: 5 Model Support changes'
+  description: 'Gemini CLI — v0.1.8: 5 other changes'
   evidence:
   - quote: add issue triage using gemini cli by @jerop in https://github.com/google-gemini/gemini-cli/pull/2310
     source_release: https://github.com/google-gemini/gemini-cli/releases/tag/v0.1.8
@@ -47,27 +37,22 @@ record:
   slug: 5-model-support-changes-in-v0-1-8
   source_release: gemini-cli-2025-07-01-v0-1-8-github-229252035-f46324ec
   source_type: github_releases
-  theme: model-support
-  title: 5 Model Support changes in v0.1.8
+  theme: uncategorized
+  theme_resolution: semantic-boundary-review-v1
+  theme_review_reason: semantic boundary requires source-context review
+  title: 5 other changes in v0.1.8
   type: change
-related_changes:
-- '[[Changes/Gemini CLI/2025-06-28-release-notes-at-https-github-com-google-gemini-gemini-cli-discussions-2301|Release
-  notes at: (source link)]]'
-- '[[Changes/Gemini CLI/2025-06-28-release-notes-for-0-1-6-at-https-github-com-google-gemini-gemini-cli-discussions|Release
-  Notes for 0.1.6 at (source link)]]'
-- '[[Changes/Cline/2025-06-29-2-model-support-changes-in-v3-18-1|2 Model Support changes
-  in v3.18.1]]'
 source_release: '[[Releases/Gemini CLI/gemini-cli-2025-07-01-v0-1-8-github-229252035-f46324ec|gemini-cli-2025-07-01-v0-1-8-github-229252035-f46324ec]]'
 source_type: github_releases
-theme: model-support
-title: 5 Model Support changes in v0.1.8
+theme: uncategorized
+title: 5 other changes in v0.1.8
 type: change
 ---
 
 <!-- chronolog:begin region="header" -->
-# 5 Model Support changes in v0.1.8
+# 5 other changes in v0.1.8
 
-**Gemini CLI** · 2025-07-01 · [[Themes/model-support|Model Support]] · Digest · [Official source](https://github.com/google-gemini/gemini-cli/releases/tag/v0.1.8) · from [[Releases/Gemini CLI/gemini-cli-2025-07-01-v0-1-8-github-229252035-f46324ec|v0.1.8]]
+**Gemini CLI** · 2025-07-01 · Other changes · Digest · [Official source](https://github.com/google-gemini/gemini-cli/releases/tag/v0.1.8) · from [[Releases/Gemini CLI/gemini-cli-2025-07-01-v0-1-8-github-229252035-f46324ec|v0.1.8]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -102,16 +87,11 @@ Source: https://github.com/google-gemini/gemini-cli/releases/tag/v0.1.8
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Model Support
 
-- Earlier: 2025-06-29 · Cline · [[Changes/Cline/2025-06-29-2-model-support-changes-in-v3-18-1|2 Model Support changes in v3.18.1]]
-- Later: 2025-07-02 · Dify · [[Changes/Dify/2025-07-02-4-model-support-changes-in-1-5-1|4 Model Support changes in 1.5.1]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
-## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: launch
-machine_hash: 0bcb33a5f41035f6ea731d6d94f40c081ab34f8e5778ef2816c9d11d77607826
+machine_hash: a53da45802011d8d43771eb738d4f3c3e977b292ff6d988008aed9b5d0a68793
 product: replit
 product_name: Replit
 record:
@@ -48,12 +48,12 @@ record:
   title: Visual Editor
   type: change
 related_changes:
+- '[[Changes/Devin/2025-03-19-tag-sessions-with-custom-tags-that-you-can-filter-by-in-the-session-manager-clic|Tag
+  sessions with custom tags that you can filter by in the Session Manager]]'
 - '[[Changes/Devin/2025-03-19-easily-tag-file-name-to-reference-files-in-devin-s-input-box-so-devin-can-quickl|Easily
   tag @file_name to reference files in Devin''s input box so Devin can quickly…]]'
 - '[[Changes/Raycast/2025-03-19-focus-added-a-toggle-in-the-extension-setting-to-allow-all-websites-in-allow-mod|Focus:
   Added a toggle in the extension setting to allow all websites in Allow mode…]]'
-- '[[Changes/Aider/2025-03-21-added-commands-to-switch-between-model-types-editor-model-for-editor-model-and-w|Added
-  commands to switch between model types]]'
 source_release: '[[Releases/Replit/replit-2025-03-21-2025-03-21-245c8626|replit-2025-03-21-2025-03-21-245c8626]]'
 source_type: replit_changelog
 theme: editor-experience
@@ -65,6 +65,8 @@ type: change
 # Visual Editor
 
 **Replit** · 2025-03-21 · [[Themes/editor-experience|Editor Experience]] · Launch · [Official source](https://docs.replit.com/updates/2025/03/21/changelog) · from [[Releases/Replit/replit-2025-03-21-2025-03-21-245c8626|Replit updates — 2025-03-21]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,14 +88,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Editor Experience
 
-- Earlier: 2025-03-21 · Aider · [[Changes/Aider/2025-03-21-added-commands-to-switch-between-model-types-editor-model-for-editor-model-and-w|Added commands to switch between model types]]
+- Earlier: 2025-03-19 · Raycast · [[Changes/Raycast/2025-03-19-focus-added-a-toggle-in-the-extension-setting-to-allow-all-websites-in-allow-mod|Focus: Added a toggle in the extension setting to allow all websites in Allow mode…]]
 - Later: 2025-03-23 · Cline · [[Changes/Cline/2025-03-23-add-fix-with-cline-code-action-when-you-see-a-lightbulb-icon-in-your-editor-you|Add Fix with Cline code action - when you see a lightbulb icon in your editor, you…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: ffc4c22ba884caf91a96762aa23631e5bb79bd99b65973c10c87a7ab4a44f4a4
+machine_hash: 756eaa570100a9d99cfe17ec5e54a93343fd7a20af34fe91957b65287aec23b8
 product: chatgpt
 product_name: ChatGPT
 record:
@@ -46,6 +46,12 @@ record:
   theme: context-window
   theme_matches: []
   theme_resolution: manual-semantic-rule-v1
+  theme_review:
+    rationale: The archived excerpt supports this product/theme scope.
+    reviewed_on: '2026-11-10'
+    reviewer: Codex · archived-evidence semantic review
+    source_sha256: 6c17e9ebd866aa8ba82ceca21eb3c7433104d13413f642f943ffbeba6fe9a450
+    theme: context-window
   title: For more information on our rollout process, please check out the article
     here
   type: change
@@ -67,6 +73,8 @@ type: change
 # For more information on our rollout process, please check out the article here
 
 **ChatGPT** · 2023-05-12 · [[Themes/context-window|Context Window]] · [Official source](https://help.openai.com/en/articles/6825453-chatgpt-release-notes#web-browsing-and-plugins-are-now-rolling-out-in-beta) · from [[Releases/ChatGPT/chatgpt-2023-05-12-web-browsing-and-plugins-are-now-rolling-out-in-beta-5dbe86e7|Web browsing and Plugins are now rolling out in beta]]
+
+Theme classification reviewed: 2026-11-10 · Codex · archived-evidence semantic review. This is not a capability launch-date review.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -93,7 +101,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

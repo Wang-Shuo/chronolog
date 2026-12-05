@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 6fd5438a025275eb4ce4492c11d892118bc39ed793d5ef1c069afbc5fe0bdbfc
+machine_hash: 2bd71cd4e5b1e4de1104bc1e6b2b905eea733f6411bd35a98322abf0a0b3e297
 product: elevenlabs
 product_name: ElevenLabs
 record:
@@ -93,6 +93,8 @@ type: change
 # Speech to Text
 
 **ElevenLabs** · 2026-03-23 · [[Themes/voice|Voice and Audio]] · Launch · [Official source](https://elevenlabs.io/docs/changelog/2026/3/23) · from [[Releases/ElevenLabs/elevenlabs-2026-03-23-2026-03-23-c7dac693|ElevenLabs updates — 2026-03-23]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -131,12 +133,11 @@ type: change
 ## Also in this release
 
 - [[Changes/ElevenLabs/2026-03-23-packages|Packages]] · Multimodal Input
-- [[Changes/ElevenLabs/2026-03-23-ios-sdk|iOS SDK]] · Mobile and Desktop
+- [[Changes/ElevenLabs/2026-03-23-ios-sdk|iOS SDK]] · Agent Mode
 - [[Changes/ElevenLabs/2026-03-23-workspaces|Workspaces]] · Apps and Integrations
 - [[Changes/ElevenLabs/2026-03-23-new-schemas|New Schemas]] · Model Support
 - [[Changes/ElevenLabs/2026-03-23-packages-v1-0-0-release-candidate|Packages v1.0.0 Release Candidate]] · Reliability and Performance
 - [[Changes/ElevenLabs/2026-03-23-elevenagents|ElevenAgents]] · Agent Mode
-- [[Changes/ElevenLabs/2026-03-23-sdk-releases|SDK Releases]] · Apps and Integrations
 - [[Changes/ElevenLabs/2026-03-23-javascript-sdk|JavaScript SDK]] · Multimodal Input
 - [[Changes/ElevenLabs/2026-03-23-python-sdk|Python SDK]] · Agent Mode
 <!-- chronolog:end -->
@@ -151,7 +152,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

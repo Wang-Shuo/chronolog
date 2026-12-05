@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: fa04c07ae700043ca05c1c0f0e96a4969f08506be950bf5d3ef8f70932926020
+machine_hash: 23162dfac7f13e0d514b86784f5c66837da87a1b95421f821127c48208c36b97
 product: devin
 product_name: Devin
 record:
@@ -42,10 +42,9 @@ record:
   title: Enterprise Playbooks API v2
   type: change
 related_changes:
+- '[[Changes/Replit/2025-10-03-teams-and-enterprise|Teams and Enterprise]]'
 - '[[Changes/Devin/2025-10-10-enterprise-playbooks|Enterprise Playbooks]]'
 - '[[Changes/Replit/2025-10-10-teams-and-enterprise|Teams and Enterprise]]'
-- '[[Changes/Devin/2025-10-17-slack-enterprise-grid-support|Slack Enterprise Grid
-  Support]]'
 source_release: '[[Releases/Devin/devin-2025-10-17-2025-10-17-32d063da|devin-2025-10-17-2025-10-17-32d063da]]'
 source_type: devin_changelog
 theme: enterprise-admin
@@ -57,6 +56,8 @@ type: change
 # Enterprise Playbooks API v2
 
 **Devin** · 2025-10-17 · [[Themes/enterprise-admin|Enterprise and Administration]] · Launch · [Official source](https://docs.devin.ai/release-notes/2025) · from [[Releases/Devin/devin-2025-10-17-2025-10-17-32d063da|Devin updates — 2025-10-17]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -69,7 +70,7 @@ type: change
 ## Also in this release
 
 - [[Changes/Devin/2025-10-17-gitlab-ci-cd-integration|GitLab CI/CD Integration]] · Apps and Integrations
-- [[Changes/Devin/2025-10-17-slack-enterprise-grid-support|Slack Enterprise Grid Support]] · Enterprise and Administration
+- [[Changes/Devin/2025-10-17-slack-enterprise-grid-support|Slack Enterprise Grid Support]] · Apps and Integrations
 - [[Changes/Devin/2025-10-17-steerable-wiki-for-github-and-gitlab|Steerable Wiki for GitHub and Gitlab]] · Collaboration
 - [[Changes/Devin/2025-10-17-3-other-changes-in-devin-updates-2025-10-17|3 other changes in Devin updates — 2025-10-17]] · Other changes
 <!-- chronolog:end -->
@@ -84,7 +85,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
+- Earliest classified record in the tracked set (unreviewed): 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

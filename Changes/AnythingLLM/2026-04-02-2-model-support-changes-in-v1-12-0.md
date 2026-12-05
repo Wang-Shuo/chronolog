@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 75fb7070e96fa223d6b73213eabd61b14b1ea3402ccd4b236bcef87af4bc1c4a
+machine_hash: 05947a1cfaa6043cf836da3419654a4d22f937973dec196f3ce6dd525bf0fc36
 product: anythingllm
 product_name: AnythingLLM
 record:
@@ -43,10 +43,10 @@ record:
   title: 2 Model Support changes in v1.12.0
   type: change
 related_changes:
+- '[[Changes/OpenCode/2026-03-31-add-a-dedicated-system-prompt-for-kimi-models|Add
+  a dedicated system prompt for Kimi models]]'
 - '[[Changes/Claude Code/2026-04-01-usage-now-hides-redundant-current-week-sonnet-only-bar-for-pro-and-enterprise-pl|/usage
   now hides redundant "Current week (Sonnet only)" bar for Pro and Enterprise plans]]'
-- '[[Changes/Gemini CLI/2026-04-01-7-model-support-changes-in-v0-36-0|7 Model Support
-  changes in v0.36.0]]'
 - '[[Changes/GitHub Copilot CLI/2026-04-01-remove-support-for-gpt-5-1-codex-gpt-5-1-codex-mini-and-gpt-5-1-codex-max-models|Remove
   support for gpt-5.1-codex, gpt-5.1-codex-mini, and gpt-5.1-codex-max models]]'
 source_release: '[[Releases/AnythingLLM/anythingllm-2026-04-02-v1-12-0-github-304840982-8a90a2f2|anythingllm-2026-04-02-v1-12-0-github-304840982-8a90a2f2]]'
@@ -60,6 +60,8 @@ type: change
 # 2 Model Support changes in v1.12.0
 
 **AnythingLLM** · 2026-04-02 · [[Themes/model-support|Model Support]] · Digest · [Official source](https://github.com/Mintplex-Labs/anything-llm/releases/tag/v1.12.0) · from [[Releases/AnythingLLM/anythingllm-2026-04-02-v1-12-0-github-304840982-8a90a2f2|AnythingLLM v1.12.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -75,8 +77,7 @@ Source: https://github.com/Mintplex-Labs/anything-llm/releases/tag/v1.12.0
 <!-- chronolog:begin region="context" -->
 ## Also in this release
 
-- [[Changes/AnythingLLM/2026-04-02-we-have-added-a-new-built-in-agent-for-document-generation-https-docs-anythingll|AnythingLLM adds a new built-in agent for Document…]] · Presentation Creation
-- [[Changes/AnythingLLM/2026-04-02-8-agent-mode-changes-in-v1-12-0|8 Agent Mode changes in v1.12.0]] · Agent Mode
+- [[Changes/AnythingLLM/2026-04-02-we-have-added-a-new-built-in-agent-for-document-generation-https-docs-anythingll|AnythingLLM adds a new built-in agent for Document…]] · Files and Data
 - [[Changes/AnythingLLM/2026-04-02-anythingllm-docker-and-desktop-now-support-a-telegram-bot-https-docs-anythingllm|AnythingLLM Docker and Desktop now support a Telegram…]] · Mobile and Desktop
 - [[Changes/AnythingLLM/2026-04-02-2-apps-and-integrations-changes-in-v1-12-0|2 Apps and Integrations changes in v1.12.0]] · Apps and Integrations
 - [[Changes/AnythingLLM/2026-04-02-we-have-added-a-new-feature-called-intelligent-tool-selection-https-docs-anythin|AnythingLLM adds a new feature called Intelligent Tool…]] · Context Window
@@ -84,6 +85,7 @@ Source: https://github.com/Mintplex-Labs/anything-llm/releases/tag/v1.12.0
 - [[Changes/AnythingLLM/2026-04-02-feat-auto-select-newly-uploaded-docs-urls-in-my-documents-list-by-nehaaprasad-in|feat : auto-select newly uploaded docs/URLs in my documents list]] · Files and Data
 - [[Changes/AnythingLLM/2026-04-02-4-interface-experience-changes-in-v1-12-0|4 Interface Experience changes in v1.12.0]] · Interface Experience
 - [[Changes/AnythingLLM/2026-04-02-15-other-changes-in-v1-12-0|15 other changes in v1.12.0]] · Other changes
+- [[Changes/AnythingLLM/2026-04-02-8-agent-mode-changes-in-v1-12-0|8 other changes in v1.12.0]] · Other changes
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
@@ -96,7 +98,7 @@ Source: https://github.com/Mintplex-Labs/anything-llm/releases/tag/v1.12.0
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 6f8bf8cbb102b5490a6871427e0c5f16bec0fc8930e817a5e6874b898f36fcd0
+machine_hash: 343db488621af2081a5f253438230e503ba29882ffee634c95576dedbf8699d5
 product: synthesia
 product_name: Synthesia
 record:
@@ -63,6 +63,8 @@ type: change
 # Dub videos at scale with the Localization API
 
 **Synthesia** · 2026-10-27 · [[Themes/accessibility-localization|Accessibility and Localization]] · [Official source](https://www.synthesia.io/updates/dub-videos-at-scale-with-the-localization-api) · from [[Releases/Synthesia/synthesia-2026-10-27-https-www-synthesia-io-updates-dub-videos-at-scale-with-the-loca-d89ae0f1|Dub videos at scale with the Localization API]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -85,7 +87,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-11-19 · Raycast · [[Changes/Raycast/2020-11-19-improved-searching-for-localized-application-and-preference-names|Improved searching for localized application and preference names]]
+- Earliest classified record in the tracked set (unreviewed): 2020-11-19 · Raycast · [[Changes/Raycast/2020-11-19-improved-searching-for-localized-application-and-preference-names|Improved searching for localized application and preference names]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: launch
-machine_hash: 08f54a07c15af3e8fdb61f73ef06a2bccfbe3cc3432a6176a4cd309d7d1048ab
+machine_hash: 906e4af41766c8205a848aa19274cbba05d49f388db2258f75ba06143e1b10fe
 product: descript
 product_name: Descript
 record:
@@ -80,6 +80,8 @@ type: change
 # File upload limits
 
 **Descript** · 2024-07-16 · [[Themes/file-data|Files and Data]] · Launch · [Official source](https://feedback.descript.com/changelog/release-version-94) · from [[Releases/Descript/descript-2024-07-16-6696a8f5b4bfbbdd0e357e35-249bec50|Release Version 94]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -117,7 +119,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-in-document-export-there-s-a-field-where-the-user-can-add-the-number-of-seconds|Timecode offset]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-in-document-export-there-s-a-field-where-the-user-can-add-the-number-of-seconds|Timecode offset]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

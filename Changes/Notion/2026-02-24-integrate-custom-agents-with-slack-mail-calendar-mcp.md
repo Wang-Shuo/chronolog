@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 57d26eca88ef1fa0a012914a7817c1713decf9d6f605fb810d0dd766b2b8c81b
+machine_hash: fd4145bc059ac06a64ed6eed956715fdb74759d5ffa8d01da19ea090eca31ae0
 product: notion
 product_name: Notion
 record:
@@ -58,10 +58,10 @@ record:
   title: Integrate Custom Agents with Slack, Mail, Calendar, & MCP
   type: change
 related_changes:
-- '[[Changes/Microsoft 365 Copilot/2026-02-24-connect-copilot-with-veeva-web-microsoft-365-copilot-extensibility|Connect
-  Copilot with Veeva Web (Microsoft 365 Copilot extensibility)]]'
 - '[[Changes/Microsoft 365 Copilot/2026-02-24-connect-copilot-with-jira-data-center-to-manage-engineering-tasks-web-microsoft|Connect
   Copilot with Jira Data Center to manage engineering tasks…]]'
+- '[[Changes/Microsoft 365 Copilot/2026-02-24-connect-copilot-with-monday-com-to-track-work-and-team-progress-web-microsoft-36|Connect
+  Copilot with Monday.com to track work and team progress…]]'
 - '[[Changes/Microsoft 365 Copilot/2026-02-24-connect-copilot-with-azure-file-share-web-microsoft-365-copilot-extensibility|Connect
   Copilot with Azure File Share Web (Microsoft 365 Copilot extensibility)]]'
 source_release: '[[Releases/Notion/notion-2026-02-24-https-www-notion-com-releases-2026-02-24-44f3629d|notion-2026-02-24-https-www-notion-com-releases-2026-02-24-44f3629d]]'
@@ -75,6 +75,8 @@ type: change
 # Integrate Custom Agents with Slack, Mail, Calendar, & MCP
 
 **Notion** · 2026-02-24 · [[Themes/apps-integrations|Apps and Integrations]] · Launch · [Official source](https://www.notion.com/releases/2026-02-24) · from [[Releases/Notion/notion-2026-02-24-https-www-notion-com-releases-2026-02-24-44f3629d|Notion 3.3: Custom Agents]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -111,7 +113,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

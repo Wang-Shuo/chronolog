@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 33a52222c8b3236a81881d8409e395f439333a906cbd2f0147c6256c5a0e121a
+machine_hash: 22693c49e22bd17093e29883f4b0f5abde8676994370e1414b02935a7b319550
 product: raycast
 product_name: Raycast
 record:
@@ -72,6 +72,8 @@ type: change
 # Dictation is now faster, more reliable, and better than ever
 
 **Raycast** · 2025-11-12 · [[Themes/voice|Voice and Audio]] · [Official source](https://www.raycast.com/changelog/ios/1-1-3) · from [[Releases/Raycast/raycast-2025-11-12-ios-1-1-3-adaf47a5|Raycast ios 1.1.3]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -96,7 +98,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

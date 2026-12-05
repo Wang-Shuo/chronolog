@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 18462b221edad8a6640dd06717cfab88c39824f1ad8b77cbce614e0387b70a29
+machine_hash: 12f1c452a95ef707e186a8ffb47a40a493127f0a1e2bcc21e16825b3e30b308d
 product: github-copilot-cli
 product_name: GitHub Copilot CLI
 record:
@@ -52,9 +52,10 @@ record:
   title: 5 Apps and Integrations changes in v1.0.57
   type: change
 related_changes:
+- '[[Changes/OpenCode/2026-05-30-sessions-can-now-store-custom-metadata-through-the-api-and-sdk|Sessions
+  can now store custom metadata through the API and SDK]]'
 - '[[Changes/Codex CLI/2026-06-01-20-apps-and-integrations-changes-in-rust-v0-136-0|20
   Apps and Integrations changes in rust-v0.136.0]]'
-- '[[Changes/ElevenLabs/2026-06-01-sdk-releases|SDK Releases]]'
 - '[[Changes/ElevenLabs/2026-06-01-elevenagents|ElevenAgents]]'
 source_release: '[[Releases/GitHub Copilot CLI/github-copilot-cli-2026-06-01-v1-0-57-github-332702409-1dd8346d|github-copilot-cli-2026-06-01-v1-0-57-github-332702409-1dd8346d]]'
 source_type: github_releases
@@ -67,6 +68,8 @@ type: change
 # 5 Apps and Integrations changes in v1.0.57
 
 **GitHub Copilot CLI** · 2026-06-01 · [[Themes/apps-integrations|Apps and Integrations]] · Digest · [Official source](https://github.com/github/copilot-cli/releases/tag/v1.0.57) · from [[Releases/GitHub Copilot CLI/github-copilot-cli-2026-06-01-v1-0-57-github-332702409-1dd8346d|1.0.57]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -109,7 +112,7 @@ Source: https://github.com/github/copilot-cli/releases/tag/v1.0.57
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

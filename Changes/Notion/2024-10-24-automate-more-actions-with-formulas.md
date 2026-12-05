@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 7ea36524444244c9cdb859b09841bd0f6b98029f631b60097720bce1f944688a
+machine_hash: a68b98501d405fb776f98523d13013e969aefa8efde616f7fc0f71985bc21b2d
 product: notion
 product_name: Notion
 record:
@@ -50,8 +50,8 @@ record:
   title: Automate more actions with formulas
   type: change
 related_changes:
-- '[[Changes/Gemini/2024-08-28-gemini-advanced-and-gemini-for-google-workspace-add-on-priority-access-introduci|Gemini
-  Advanced and Gemini for Google Workspace add-on priority access]]'
+- '[[Changes/Raycast/2024-08-14-my-schedule-updated-the-logo-for-webex|My Schedule
+  : updated the logo for Webex]]'
 - '[[Changes/OpenHands/2024-09-04-better-syntax-error-loop-detection-by-tobitege-in-https-github-com-all-hands-ai|Better
   syntax error loop detection]]'
 - "[[Changes/Open WebUI/2024-09-19-enhanced-automatic1111-settings-users-can-now-configure-cfg-scale-sampler-and-sc|\U0001F527
@@ -67,6 +67,8 @@ type: change
 # Automate more actions with formulas
 
 **Notion** · 2024-10-24 · [[Themes/automation-scheduling|Automation and Scheduling]] · Launch · [Official source](https://www.notion.com/releases/2024-10-24) · from [[Releases/Notion/notion-2024-10-24-https-www-notion-com-releases-2024-10-24-3455a764|Notion 2.46: Forms, Mail, layouts, new automations, and more!]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -95,7 +97,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-change-gain-with-volume-automation|Change gain, with volume automation]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-change-gain-with-volume-automation|Change gain, with volume automation]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

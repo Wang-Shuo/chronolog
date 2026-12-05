@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: launch
-machine_hash: 40ccb791379a60b0f920d76acf8d7773833a96d5905feba569583e2e1d644222
+machine_hash: eff4480867c78c7bce229710311468bbfcaab6659bdd2f2a732eeeea04e14916
 product: qoder
 product_name: Qoder
 record:
@@ -51,9 +51,10 @@ record:
   title: A New Space for Human and Agent Collaboration
   type: change
 related_changes:
+- '[[Changes/OpenHands/2026-09-22-test-strengthen-shared-utility-behavior-by-aivong-openhands-in-https-github-com|test:
+  strengthen shared utility behavior]]'
 - '[[Changes/Synthesia/2026-09-22-share-the-base-person-for-an-avatar-with-teammates-or-your-whole-workspace-so-th|Share
   customizable avatars with your team]]'
-- '[[Changes/Cursor/2026-09-23-team-rules|Team rules]]'
 - '[[Changes/OpenClaw/2026-09-23-16-collaboration-changes-in-v2026-9-6|16 Collaboration
   changes in v2026.9.6]]'
 source_release: '[[Releases/Qoder/qoder-2026-09-23-0-4-1-cd1ea33d|qoder-2026-09-23-0-4-1-cd1ea33d]]'
@@ -67,6 +68,8 @@ type: change
 # A New Space for Human and Agent Collaboration
 
 **Qoder** · 2026-09-23 · [[Themes/collaboration|Collaboration]] · Launch · [Official source](https://changelog.qoder.com/app#0.4.1) · from [[Releases/Qoder/qoder-2026-09-23-0-4-1-cd1ea33d|Qoder 0.4.1]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -95,7 +98,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
+- Earliest classified record in the tracked set (unreviewed): 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

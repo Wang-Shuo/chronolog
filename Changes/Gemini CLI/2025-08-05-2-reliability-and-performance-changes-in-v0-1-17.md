@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 1fb3899b96e335c46ee88a52c44a9cff25767fa85352dc64a10e0a1aec49f52b
+machine_hash: 00fd964a8c38657e2dd0c5cc5d9274ad4465f56286db35497ce2d683578b1339
 product: gemini-cli
 product_name: Gemini CLI
 record:
@@ -61,6 +61,8 @@ type: change
 # 2 Reliability and Performance changes in v0.1.17
 
 **Gemini CLI** · 2025-08-05 · [[Themes/reliability-performance|Reliability and Performance]] · Digest · [Official source](https://github.com/google-gemini/gemini-cli/releases/tag/v0.1.17) · from [[Releases/Gemini CLI/gemini-cli-2025-08-05-v0-1-17-github-237516230-dacc1754|Release v0.1.17]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -80,14 +82,14 @@ Source: https://github.com/google-gemini/gemini-cli/releases/tag/v0.1.17
 - [[Changes/Gemini CLI/2025-08-05-4-safety-and-privacy-changes-in-v0-1-17|4 Safety and Privacy changes in v0.1.17]] · Safety and Privacy
 - [[Changes/Gemini CLI/2025-08-05-6-agent-mode-changes-in-v0-1-17|6 Agent Mode changes in v0.1.17]] · Agent Mode
 - [[Changes/Gemini CLI/2025-08-05-2-memory-and-personalization-changes-in-v0-1-17|2 Memory and Personalization changes in v0.1.17]] · Memory and Personalization
-- [[Changes/Gemini CLI/2025-08-05-20-model-support-changes-in-v0-1-17|20 Model Support changes in v0.1.17]] · Model Support
 - [[Changes/Gemini CLI/2025-08-05-30-developer-workflow-changes-in-v0-1-17|30 Developer Workflow changes in v0.1.17]] · Developer Workflow
-- [[Changes/Gemini CLI/2025-08-05-3-context-window-changes-in-v0-1-17|3 Context Window changes in v0.1.17]] · Context Window
 - [[Changes/Gemini CLI/2025-08-05-26-editor-experience-changes-in-v0-1-17|26 Editor Experience changes in v0.1.17]] · Editor Experience
 - [[Changes/Gemini CLI/2025-08-05-6-automation-and-scheduling-changes-in-v0-1-17|6 Automation and Scheduling changes in v0.1.17]] · Automation and Scheduling
 - [[Changes/Gemini CLI/2025-08-05-24-apps-and-integrations-changes-in-v0-1-17|24 Apps and Integrations changes in v0.1.17]] · Apps and Integrations
 - [[Changes/Gemini CLI/2025-08-05-6-account-and-access-changes-in-v0-1-17|6 Account and Access changes in v0.1.17]] · Account and Access
 - [[Changes/Gemini CLI/2025-08-05-2-mobile-and-desktop-changes-in-v0-1-17|2 Mobile and Desktop changes in v0.1.17]] · Mobile and Desktop
+- [[Changes/Gemini CLI/2025-08-05-20-model-support-changes-in-v0-1-17|20 other changes in v0.1.17]] · Other changes
+- [[Changes/Gemini CLI/2025-08-05-3-context-window-changes-in-v0-1-17|3 other changes in v0.1.17]] · Other changes
 - [[Changes/Gemini CLI/2025-08-05-102-other-changes-in-v0-1-17|102 other changes in v0.1.17]] · Other changes
 <!-- chronolog:end -->
 
@@ -101,7 +103,7 @@ Source: https://github.com/google-gemini/gemini-cli/releases/tag/v0.1.17
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

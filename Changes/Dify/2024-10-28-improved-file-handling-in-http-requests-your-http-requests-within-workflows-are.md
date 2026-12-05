@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: acda125d86d9eefe9f420ebb1f6c207d647756155ce9d19d8bd3abee58cb4d60
+machine_hash: cf23115ff20337a8bfbe071d8dd82001eab4a3990a9154a434f9ce6009c3dfc4
 product: dify
 product_name: Dify
 record:
@@ -62,6 +62,8 @@ type: change
 # **Improved File Handling in HTTP Requests:** Your HTTP requests within workflows…
 
 **Dify** · 2024-10-28 · [[Themes/reliability-performance|Reliability and Performance]] · [Official source](https://github.com/langgenius/dify/releases/tag/0.10.2) · from [[Releases/Dify/dify-2024-10-28-0-10-2-github-182221061-a0360387|v0.10.2]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -93,7 +95,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

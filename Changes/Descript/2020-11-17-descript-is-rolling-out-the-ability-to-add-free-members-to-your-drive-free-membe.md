@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: b35d01a7d0a8b08fedd5b4f1c7b69655dbe99651b3630ecc86431650206f0fa1
+machine_hash: a0cbddc94a2d1d38754b88cc007487bfcb510de5ce960452124d85c3ecb0c222
 product: descript
 product_name: Descript
 record:
@@ -65,6 +65,8 @@ type: change
 # New Role: Free Drive Member
 
 **Descript** · 2020-11-17 · [[Themes/voice|Voice and Audio]] · [Official source](https://feedback.descript.com/changelog/new-role-free-drive-member) · from [[Releases/Descript/descript-2020-11-17-5f8e871f7b0e0b1c5db63679-dbbe5b7e|New Role: Free Drive Member]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,7 +89,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

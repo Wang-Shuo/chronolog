@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 2f7ba0af72a5c68b245ab0292d06a62b9672ca553bc2895312f94cbe8a35333f
+machine_hash: a5e24972013202ad14d170c1b1ed370d3b7e2070558a08355ee5335fd4fafa11
 product: openhands
 product_name: OpenHands
 record:
@@ -41,11 +41,12 @@ record:
   title: Make layout responsive for mobile devices
   type: change
 related_changes:
+- '[[Changes/Notion/2024-12-05-capture-notes-with-new-ios-shortcuts|Capture notes
+  with new iOS shortcuts]]'
 - '[[Changes/Suno/2024-12-06-exciting-news-try-v4-for-free-when-you-download-the-mobile-app-now-available-on|Exciting
   news!]]'
 - '[[Changes/Suno/2024-12-06-this-is-the-first-version-of-suno-for-android-we-wanted-to-get-it-into-your-hand|This
   is the first version of Suno for Android]]'
-- '[[Changes/Descript/2024-12-10-new-desktop-experience|New Desktop experience]]'
 source_release: '[[Releases/OpenHands/openhands-2024-12-12-0-15-2-github-190457676-246dd60a|openhands-2024-12-12-0-15-2-github-190457676-246dd60a]]'
 source_type: github_releases
 theme: mobile-desktop
@@ -57,6 +58,8 @@ type: change
 # Make layout responsive for mobile devices
 
 **OpenHands** · 2024-12-12 · [[Themes/mobile-desktop|Mobile and Desktop]] · [Official source](https://github.com/OpenHands/OpenHands/releases/tag/0.15.2) · from [[Releases/OpenHands/openhands-2024-12-12-0-15-2-github-190457676-246dd60a|0.15.2 - 2024-12-12]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -75,14 +78,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Mobile and Desktop
 
-- Earlier: 2024-12-10 · Descript · [[Changes/Descript/2024-12-10-new-desktop-experience|New Desktop experience]]
+- Earlier: 2024-12-06 · Suno · [[Changes/Suno/2024-12-06-this-is-the-first-version-of-suno-for-android-we-wanted-to-get-it-into-your-hand|This is the first version of Suno for Android]]
 - Later: 2024-12-26 · Aider · [[Changes/Aider/2024-12-26-improved-environment-variable-setup-messages-on-windows|Improved environment variable setup messages on Windows]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -1,23 +1,23 @@
 ---
 card_id: devin-2026-04-01-057f51
 date: '2026-04-01'
-description: 'Devin · 2026-04-01 · Collaboration: New button in the account dropdown
-  to create a team without going through the GitHub integration flow.'
+description: 'Devin · 2026-04-01 · Apps and Integrations: New button in the account
+  dropdown to create a team without going through the GitHub integration flow.'
 diffusion:
-  first_in_tracked: '[[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create
-    a team here: (source link)]]'
+  first_in_tracked: '[[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If
+    you have a recording with each speaker with a different microphone, or saved…]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 2637
+  lag_days: 2665
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
-  theme: collaboration
+  theme: apps-integrations
   tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 385f2fe1e75be4cc94b445cba3cc9244c4b3a726729c368481745ed11e5c0317
+machine_hash: 3114eef0cc3507ca3de5d4b0f72eb7780a353bf88d3611feb11c9b1122f84325
 product: devin
 product_name: Devin
 record:
@@ -40,19 +40,20 @@ record:
   slug: add-or-create-team
   source_release: devin-2026-04-01-2026-04-01-d4336c3f
   source_type: devin_changelog
-  theme: collaboration
+  theme: apps-integrations
+  theme_resolution: semantic-boundary-review-v1
   title: Add or Create Team
   type: change
 related_changes:
-- '[[Changes/Dify/2026-03-27-test-workflow-reorganize-specs-into-tests-and-align-with-shared-test-infrastruct|test(workflow):
-  reorganize specs into tests and align with shared test infrastructure]]'
-- '[[Changes/Raycast/2026-03-27-teams-create-and-manage-webhook-commands|Teams : Create
-  and Manage Webhook Commands]]'
-- '[[Changes/Codex CLI/2026-03-31-4-collaboration-changes-in-rust-v0-118-0|4 Collaboration
-  changes in rust-v0.118.0]]'
+- '[[Changes/OpenCode/2026-03-31-4-apps-and-integrations-changes-in-v1-3-12-2|4 Apps
+  and Integrations changes in v1.3.12 + 2]]'
+- '[[Changes/Claude Code/2026-04-01-3-apps-and-integrations-changes-in-v2-1-89|3 Apps
+  and Integrations changes in v2.1.89]]'
+- '[[Changes/Claude Code/2026-04-01-2-apps-and-integrations-changes-in-v2-1-90|2 Apps
+  and Integrations changes in v2.1.90]]'
 source_release: '[[Releases/Devin/devin-2026-04-01-2026-04-01-d4336c3f|devin-2026-04-01-2026-04-01-d4336c3f]]'
 source_type: devin_changelog
-theme: collaboration
+theme: apps-integrations
 title: Add or Create Team
 type: change
 ---
@@ -60,7 +61,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # Add or Create Team
 
-**Devin** · 2026-04-01 · [[Themes/collaboration|Collaboration]] · Launch · [Official source](https://docs.devin.ai/release-notes/2026) · from [[Releases/Devin/devin-2026-04-01-2026-04-01-d4336c3f|Devin updates — 2026-04-01]]
+**Devin** · 2026-04-01 · [[Themes/apps-integrations|Apps and Integrations]] · Launch · [Official source](https://docs.devin.ai/release-notes/2026) · from [[Releases/Devin/devin-2026-04-01-2026-04-01-d4336c3f|Devin updates — 2026-04-01]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -85,16 +88,16 @@ type: change
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Collaboration
+## Nearby in Apps and Integrations
 
-- Earlier: 2026-03-31 · Codex CLI · [[Changes/Codex CLI/2026-03-31-4-collaboration-changes-in-rust-v0-118-0|4 Collaboration changes in rust-v0.118.0]]
-- Later: 2026-04-02 · Cursor · [[Changes/Cursor/2026-04-02-2-collaboration-changes-in-3-0|2 Collaboration changes in 3.0]]
+- Earlier: 2026-04-01 · Claude Code · [[Changes/Claude Code/2026-04-01-2-apps-and-integrations-changes-in-v2-1-90|2 Apps and Integrations changes in v2.1.90]]
+- Later: 2026-04-01 · ElevenLabs · [[Changes/ElevenLabs/2026-04-01-elevenagents-2b20f8|ElevenAgents]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 5dcee5842494d3ee91cac75ac209d9eb6f80119378cd4a69cd01294120c3aa9b
+machine_hash: 765fcbaabfbea977adc685838a0a75ec52f17e6bef1dad988882ed8d7f166ff4
 product: runway
 product_name: Runway
 record:
@@ -59,6 +59,8 @@ type: change
 # Updated Gen-2 UI
 
 **Runway** · 2024-04-05 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://runway.com/changelog) · from [[Releases/Runway/runway-2024-04-05-2024-04-05-updated-gen-2-ui-00929215|Updated Gen-2 UI]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -81,7 +83,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 9b8829ace9bcb4b40d882f19b9f10caa8b8c5d77cb3061c1276ccccf8098acf2
+machine_hash: 22540d533b976cba259644d17a4cd75dc83816d32f83f7fdbbe0fb0112aa7de1
 product: dify
 product_name: Dify
 record:
@@ -44,10 +44,9 @@ record:
   title: '**File Upload Corrections**'
   type: change
 related_changes:
-- '[[Changes/AnythingLLM/2024-10-03-improve-remove-document-ux-by-shatfield4-in-https-github-com-mintplex-labs-anyth|Improve
-  remove document UX]]'
 - '[[Changes/Open WebUI/2024-10-07-2-files-and-data-changes-in-v0-3-31|2 Files and
   Data changes in v0.3.31]]'
+- '[[Changes/Descript/2024-10-08-editor-updates|Editor Updates]]'
 - '[[Changes/Dify/2024-10-21-2-files-and-data-changes-in-0-10-0|2 Files and Data changes
   in 0.10.0]]'
 source_release: '[[Releases/Dify/dify-2024-10-23-0-10-1-github-181515566-42cf5148|dify-2024-10-23-0-10-1-github-181515566-42cf5148]]'
@@ -61,6 +60,8 @@ type: change
 # **File Upload Corrections**
 
 **Dify** · 2024-10-23 · [[Themes/file-data|Files and Data]] · [Official source](https://github.com/langgenius/dify/releases/tag/0.10.1) · from [[Releases/Dify/dify-2024-10-23-0-10-1-github-181515566-42cf5148|v0.10.1]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -93,7 +94,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-in-document-export-there-s-a-field-where-the-user-can-add-the-number-of-seconds|Timecode offset]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-in-document-export-there-s-a-field-where-the-user-can-add-the-number-of-seconds|Timecode offset]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

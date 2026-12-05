@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 1c37847f710e41f5d5e6837a765618c57f987ddfbbe4cd8ea5d2923adf92f845
+machine_hash: a2aa4b586e63b9341b622787765f0cbd9ba9e9b60ec7b84011389cfdac47dc09
 product: kimi-code
 product_name: Kimi Code
 record:
@@ -39,6 +39,12 @@ record:
   source_release: kimi-code-2026-05-26-0-2-0-3e226658
   source_type: kimi_code_changelog
   theme: interface-experience
+  theme_review:
+    rationale: The archived excerpt supports this product/theme scope.
+    reviewed_on: '2026-11-10'
+    reviewer: Codex · archived-evidence semantic review
+    source_sha256: f7950fe8464be64c8de93d1b13a34c9cdd66cd02add539f66e39cab75f5f8b5e
+    theme: interface-experience
   title: Hide the empty current session from the sessions picker while keeping other
     empty…
   type: change
@@ -61,6 +67,8 @@ type: change
 # Hide the empty current session from the sessions picker while keeping other empty…
 
 **Kimi Code** · 2026-05-26 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://github.com/MoonshotAI/kimi-code/blob/main/docs/en/release-notes/changelog.md) · from [[Releases/Kimi Code/kimi-code-2026-05-26-0-2-0-3e226658|Kimi Code 0.2.0 (2026-05-26)]]
+
+Theme classification reviewed: 2026-11-10 · Codex · archived-evidence semantic review. This is not a capability launch-date review.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -90,7 +98,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

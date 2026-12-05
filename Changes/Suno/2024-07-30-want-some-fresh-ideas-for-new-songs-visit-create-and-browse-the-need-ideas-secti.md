@@ -5,10 +5,10 @@ description: 'Suno · 2024-07-30 · Music Generation: Want some fresh ideas for 
   songs? Visit Create and browse the “Need ideas?” section for suggestions. Just select
   a…'
 diffusion:
-  first_in_tracked: '[[Changes/Descript/2019-12-18-makes-it-easier-to-work-with-music-at-the-top-of-a-composition|Drag
-    pinned tracks into negative time -]]'
+  first_in_tracked: '[[Changes/Descript/2022-06-02-replace-script-track|Replace script
+    track]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 1686
+  lag_days: 789
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 66d3ae87d32e068a385e1f28f0bf87ca11782694da4ea171318c286a96905955
+machine_hash: b30ca1c0fa0fa2b9074fe060e0087078ac95c16f48b651a25231a5bcb5e98b45
 product: suno
 product_name: Suno
 record:
@@ -75,6 +75,8 @@ type: change
 # New song ideas available on Create
 
 **Suno** · 2024-07-30 · [[Themes/music-generation|Music Generation]] · [Official source](https://suno.com/release-notes/new-song-ideas-available-on-create) · from [[Releases/Suno/suno-2024-07-30-e-new-song-ideas-available-on-create-da4c1cdc|New song ideas available on Create]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -97,7 +99,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-12-18 · Descript · [[Changes/Descript/2019-12-18-makes-it-easier-to-work-with-music-at-the-top-of-a-composition|Drag pinned tracks into negative time -]]
+- Earliest classified record in the tracked set (unreviewed): 2022-06-02 · Descript · [[Changes/Descript/2022-06-02-replace-script-track|Replace script track]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

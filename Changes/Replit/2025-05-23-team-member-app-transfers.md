@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 83247d7fc14c32739fe0f5e891be534317eb4359924bdcd0fc9f6296a268a8b2
+machine_hash: d03517a07185f8cc4589ccf4d47fd9ffc1b2f70e92ed3aba1fbffb1011a03532
 product: replit
 product_name: Replit
 record:
@@ -45,8 +45,9 @@ record:
   title: Team member app transfers
   type: change
 related_changes:
+- '[[Changes/Replit/2025-05-16-viewer-seats-for-replit-teams|Viewer seats for Replit
+  Teams]]'
 - '[[Changes/ElevenLabs/2025-05-19-voices|Voices]]'
-- '[[Changes/Descript/2025-05-20-drive-invite-links|Drive invite links]]'
 - '[[Changes/Cline/2025-05-22-add-support-for-global-workflows-allowing-workflows-to-be-shared-across-workspac|Add
   support for global workflows, allowing workflows to be shared across workspaces…]]'
 source_release: '[[Releases/Replit/replit-2025-05-23-2025-05-23-071101e9|replit-2025-05-23-2025-05-23-071101e9]]'
@@ -60,6 +61,8 @@ type: change
 # Team member app transfers
 
 **Replit** · 2025-05-23 · [[Themes/collaboration|Collaboration]] · Launch · [Official source](https://docs.replit.com/updates/2025/05/23/changelog) · from [[Releases/Replit/replit-2025-05-23-2025-05-23-071101e9|Replit updates — 2025-05-23]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -89,7 +92,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
+- Earliest classified record in the tracked set (unreviewed): 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

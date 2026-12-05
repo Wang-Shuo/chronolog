@@ -1,0 +1,1074 @@
+{
+  "purpose": "Release-group model-selection validation, not independent acceptance",
+  "requested": 133,
+  "valid_predictions": 133,
+  "correct": 88,
+  "cached_native_agreement": 133,
+  "cases": [
+    {
+      "card_id": "anythingllm-2025-03-04-22ef24",
+      "expected": "interface-experience",
+      "prediction": "interface-experience",
+      "native_prediction": "interface-experience",
+      "native_correct": true,
+      "same_prediction": true
+    },
+    {
+      "card_id": "chatgpt-2022-12-15-6d306d",
+      "expected": "pricing-model",
+      "prediction": "pricing-model",
+      "native_prediction": "pricing-model",
+      "native_correct": true,
+      "same_prediction": true
+    },
+    {
+      "card_id": "chatgpt-2026-07-09-ad1325",
+      "expected": "agent-mode",
+      "prediction": "agent-mode",
+      "native_prediction": "agent-mode",
+      "native_correct": true,
+      "same_prediction": true
+    },
+    {
+      "card_id": "chatgpt-2026-08-28-b4c5da",
+      "expected": "apps-integrations",
+      "prediction": "apps-integrations",
+      "native_prediction": "apps-integrations",
+      "native_correct": true,
+      "same_prediction": true
+    },
+    {
+      "card_id": "chatgpt-2026-09-29-24bef5",
+      "expected": "agent-mode",
+      "prediction": "agent-mode",
+      "native_prediction": "agent-mode",
+      "native_correct": true,
+      "same_prediction": true
+    },
+    {
+      "card_id": "claude-2025-09-29-f3f888",
+      "expected": "model-support",
+      "prediction": "model-support",
+      "native_prediction": "model-support",
+      "native_correct": true,
+      "same_prediction": true
+    },
+    {
+      "card_id": "claude-code-2026-03-26-a40ae1",
+      "expected": "reliability-performance",
+      "prediction": "reliability-performance",
+      "native_prediction": "reliability-performance",
+      "native_correct": true,
+      "same_prediction": true
+    },
+    {
+      "card_id": "claude-code-2026-05-28-fe5ca3",
+      "expected": "developer-workflow",
+      "prediction": "developer-workflow",
+      "native_prediction": "developer-workflow",
+      "native_correct": true,
+      "same_prediction": true
+    },
+    {
+      "card_id": "cline-2025-08-20-3ab5b9",
+      "expected": "developer-workflow",
+      "prediction": "developer-workflow",
+      "native_prediction": "developer-workflow",
+      "native_correct": true,
+      "same_prediction": true
+    },
+    {
+      "card_id": "cline-2026-10-26-3b664d",
+      "expected": "interface-experience",
+      "prediction": "interface-experience",
+      "native_prediction": "interface-experience",
+      "native_correct": true,
+      "same_prediction": true
+    },
+    {
+      "card_id": "codex-cli-2026-10-27-4a08f0",
+      "expected": "interface-experience",
+      "prediction": "interface-experience",
+      "native_prediction": "interface-experience",
+      "native_correct": true,
+      "same_prediction": true
+    },
+    {
+      "card_id": "cursor-2025-06-04-8b35dc",
+      "expected": "agent-mode",
+      "prediction": "agent-mode",
+      "native_prediction": "agent-mode",
+      "native_correct": true,
+      "same_prediction": true
+    },
+    {
+      "card_id": "cursor-2026-01-22-66b299",
+      "expected": "agent-mode",
+      "prediction": "agent-mode",
+      "native_prediction": "agent-mode",
+      "native_correct": true,
+      "same_prediction": true
+    },
+    {
+      "card_id": "cursor-2026-05-20-cd58e1",
+      "expected": "automation-scheduling",
+      "prediction": "agent-mode",
+      "native_prediction": "agent-mode",
+      "native_correct": false,
+      "same_prediction": true
+    },
+    {
+      "card_id": "cursor-2026-09-10-2aba56",
+      "expected": "agent-mode",
+      "prediction": "agent-mode",
+      "native_prediction": "agent-mode",
+      "native_correct": true,
+      "same_prediction": true
+    },
+    {
+      "card_id": "deepseek-api-2024-07-24-eb6924",
+      "expected": "model-support",
+      "prediction": "model-support",
+      "native_prediction": "model-support",
+      "native_correct": true,
+      "same_prediction": true
+    },
+    {
+      "card_id": "descript-2025-10-14-a48255",
+      "expected": "video-generation",
+      "prediction": "skip",
+      "native_prediction": "skip",
+      "native_correct": false,
+      "same_prediction": true
+    },
+    {
+      "card_id": "devin-2026-09-11-220737",
+      "expected": "automation-scheduling",
+      "prediction": "apps-integrations",
+      "native_prediction": "apps-integrations",
+      "native_correct": false,
+      "same_prediction": true
+    },
+    {
+      "card_id": "devin-2026-09-16-bc59b8",
+      "expected": "interface-experience",
+      "prediction": "interface-experience",
+      "native_prediction": "interface-experience",
+      "native_correct": true,
+      "same_prediction": true
+    },
+    {
+      "card_id": "dify-2024-09-30-1730be",
+      "expected": "accessibility-localization",
+      "prediction": "skip",
+      "native_prediction": "skip",
+      "native_correct": false,
+      "same_prediction": true
+    },
+    {
+      "card_id": "elevenlabs-2025-06-23-5686e6",
+      "expected": "apps-integrations",
+      "prediction": "apps-integrations",
+      "native_prediction": "apps-integrations",
+      "native_correct": true,
+      "same_prediction": true
+    },
+    {
+      "card_id": "elevenlabs-2026-08-24-3d1765",
+      "expected": "agent-mode",
+      "prediction": "uncategorized",
+      "native_prediction": "uncategorized",
+      "native_correct": false,
+      "same_prediction": true
+    },
+    {
+      "card_id": "gamma-2026-05-15-78de63",
+      "expected": "presentation-creation",
+      "prediction": "image-generation",
+      "native_prediction": "image-generation",
+      "native_correct": false,
+      "same_prediction": true
+    },
+    {
+      "card_id": "gemini-cli-2025-12-09-5d2dcc",
+      "expected": "safety-privacy",
+      "prediction": "safety-privacy",
+      "native_prediction": "safety-privacy",
+      "native_correct": true,
+      "same_prediction": true
+    },
+    {
+      "card_id": "gemini-cli-2026-04-23-9cfb80",
+      "expected": "developer-workflow",
+      "prediction": "developer-workflow",
+      "native_prediction": "developer-workflow",
+      "native_correct": true,
+      "same_prediction": true
+    },
+    {
+      "card_id": "gemini-cli-2026-06-03-75931d",
+      "expected": "uncategorized",
+      "prediction": "context-window",
+      "native_prediction": "context-window",
+      "native_correct": false,
+      "same_prediction": true
+    },
+    {
+      "card_id": "github-copilot-cli-2026-02-21-fec56e",
+      "expected": "safety-privacy",
+      "prediction": "safety-privacy",
+      "native_prediction": "safety-privacy",
+      "native_correct": true,
+      "same_prediction": true
+    },
+    {
+      "card_id": "google-antigravity-2026-10-29-bceb8e",
+      "expected": "interface-experience",
+      "prediction": "interface-experience",
+      "native_prediction": "interface-experience",
+      "native_correct": true,
+      "same_prediction": true
+    },
+    {
+      "card_id": "granola-2025-05-14-993bda",
+      "expected": "collaboration",
+      "prediction": "projects-workspaces",
+      "native_prediction": "projects-workspaces",
+      "native_correct": false,
+      "same_prediction": true
+    },
+    {
+      "card_id": "granola-2026-07-01-c97dd6",
+      "expected": "mobile-desktop",
+      "prediction": "mobile-desktop",
+      "native_prediction": "mobile-desktop",
+      "native_correct": true,
+      "same_prediction": true
+    },
+    {
+      "card_id": "heygen-2026-09-04-2315c5",
+      "expected": "interface-experience",
+      "prediction": "interface-experience",
+      "native_prediction": "interface-experience",
+      "native_correct": true,
+      "same_prediction": true
+    },
+    {
+      "card_id": "heygen-2026-10-13-4e36a8",
+      "expected": "uncategorized",
+      "prediction": "uncategorized",
+      "native_prediction": "uncategorized",
+      "native_correct": true,
+      "same_prediction": true
+    },
+    {
+      "card_id": "kimi-code-2026-05-28-80607f",
+      "expected": "automation-scheduling",
+      "prediction": "automation-scheduling",
+      "native_prediction": "automation-scheduling",
+      "native_correct": true,
+      "same_prediction": true
+    },
+    {
+      "card_id": "krea-2026-06-03-ab7a97",
+      "expected": "model-support",
+      "prediction": "model-support",
+      "native_prediction": "model-support",
+      "native_correct": true,
+      "same_prediction": true
+    },
+    {
+      "card_id": "krea-2026-08-27-7a079d",
+      "expected": "model-support",
+      "prediction": "model-support",
+      "native_prediction": "model-support",
+      "native_correct": true,
+      "same_prediction": true
+    },
+    {
+      "card_id": "lm-studio-2025-02-18-0beb95",
+      "expected": "interface-experience",
+      "prediction": "interface-experience",
+      "native_prediction": "interface-experience",
+      "native_correct": true,
+      "same_prediction": true
+    },
+    {
+      "card_id": "lm-studio-2025-02-18-d46549",
+      "expected": "reliability-performance",
+      "prediction": "reliability-performance",
+      "native_prediction": "reliability-performance",
+      "native_correct": true,
+      "same_prediction": true
+    },
+    {
+      "card_id": "lm-studio-2026-01-28-2f13c9",
+      "expected": "context-window",
+      "prediction": "interface-experience",
+      "native_prediction": "interface-experience",
+      "native_correct": false,
+      "same_prediction": true
+    },
+    {
+      "card_id": "lovable-2026-04-24-e304ae",
+      "expected": "enterprise-admin",
+      "prediction": "enterprise-admin",
+      "native_prediction": "enterprise-admin",
+      "native_correct": true,
+      "same_prediction": true
+    },
+    {
+      "card_id": "microsoft-365-copilot-2026-01-13-96909b",
+      "expected": "file-data",
+      "prediction": "file-data",
+      "native_prediction": "file-data",
+      "native_correct": true,
+      "same_prediction": true
+    },
+    {
+      "card_id": "midjourney-2024-04-27-86010d",
+      "expected": "collaboration",
+      "prediction": "interface-experience",
+      "native_prediction": "interface-experience",
+      "native_correct": false,
+      "same_prediction": true
+    },
+    {
+      "card_id": "midjourney-2024-12-16-127117",
+      "expected": "memory",
+      "prediction": "memory",
+      "native_prediction": "memory",
+      "native_correct": true,
+      "same_prediction": true
+    },
+    {
+      "card_id": "midjourney-2025-05-07-9dbf73",
+      "expected": "skip",
+      "prediction": "skip",
+      "native_prediction": "skip",
+      "native_correct": true,
+      "same_prediction": true
+    },
+    {
+      "card_id": "notion-2020-01-14-3b31c0",
+      "expected": "collaboration",
+      "prediction": "safety-privacy",
+      "native_prediction": "safety-privacy",
+      "native_correct": false,
+      "same_prediction": true
+    },
+    {
+      "card_id": "notion-2021-03-10-55a5e6",
+      "expected": "interface-experience",
+      "prediction": "interface-experience",
+      "native_prediction": "interface-experience",
+      "native_correct": true,
+      "same_prediction": true
+    },
+    {
+      "card_id": "notion-2021-05-13-dff8db",
+      "expected": "apps-integrations",
+      "prediction": "apps-integrations",
+      "native_prediction": "apps-integrations",
+      "native_correct": true,
+      "same_prediction": true
+    },
+    {
+      "card_id": "notion-2021-09-08-228e3b",
+      "expected": "mobile-desktop",
+      "prediction": "interface-experience",
+      "native_prediction": "interface-experience",
+      "native_correct": false,
+      "same_prediction": true
+    },
+    {
+      "card_id": "ollama-2025-07-02-1783f9",
+      "expected": "model-support",
+      "prediction": "apps-integrations",
+      "native_prediction": "apps-integrations",
+      "native_correct": false,
+      "same_prediction": true
+    },
+    {
+      "card_id": "ollama-2026-11-03-03398c",
+      "expected": "search-browsing",
+      "prediction": "apps-integrations",
+      "native_prediction": "apps-integrations",
+      "native_correct": false,
+      "same_prediction": true
+    },
+    {
+      "card_id": "openclaw-2026-10-13-75bafa",
+      "expected": "multimodal",
+      "prediction": "model-support",
+      "native_prediction": "model-support",
+      "native_correct": false,
+      "same_prediction": true
+    },
+    {
+      "card_id": "openclaw-2026-11-05-d8b733",
+      "expected": "projects-workspaces",
+      "prediction": "projects-workspaces",
+      "native_prediction": "projects-workspaces",
+      "native_correct": true,
+      "same_prediction": true
+    },
+    {
+      "card_id": "opencode-2026-05-30-f72621",
+      "expected": "model-support",
+      "prediction": "model-support",
+      "native_prediction": "model-support",
+      "native_correct": true,
+      "same_prediction": true
+    },
+    {
+      "card_id": "openhands-2026-09-25-5c50ca",
+      "expected": "safety-privacy",
+      "prediction": "apps-integrations",
+      "native_prediction": "apps-integrations",
+      "native_correct": false,
+      "same_prediction": true
+    },
+    {
+      "card_id": "openhands-2026-10-27-8e1484",
+      "expected": "uncategorized",
+      "prediction": "developer-workflow",
+      "native_prediction": "developer-workflow",
+      "native_correct": false,
+      "same_prediction": true
+    },
+    {
+      "card_id": "qoder-2026-09-03-f88ada",
+      "expected": "developer-workflow",
+      "prediction": "interface-experience",
+      "native_prediction": "interface-experience",
+      "native_correct": false,
+      "same_prediction": true
+    },
+    {
+      "card_id": "raycast-2026-04-07-cd8052",
+      "expected": "uncategorized",
+      "prediction": "apps-integrations",
+      "native_prediction": "apps-integrations",
+      "native_correct": false,
+      "same_prediction": true
+    },
+    {
+      "card_id": "runway-2026-07-21-b49513",
+      "expected": "model-support",
+      "prediction": "model-support",
+      "native_prediction": "model-support",
+      "native_correct": true,
+      "same_prediction": true
+    },
+    {
+      "card_id": "runway-2026-09-08-37986b",
+      "expected": "apps-integrations",
+      "prediction": "apps-integrations",
+      "native_prediction": "apps-integrations",
+      "native_correct": true,
+      "same_prediction": true
+    },
+    {
+      "card_id": "superwhisper-2024-04-19-df74ae",
+      "expected": "interface-experience",
+      "prediction": "interface-experience",
+      "native_prediction": "interface-experience",
+      "native_correct": true,
+      "same_prediction": true
+    },
+    {
+      "card_id": "superwhisper-2025-08-20-4330c9",
+      "expected": "voice",
+      "prediction": "voice",
+      "native_prediction": "voice",
+      "native_correct": true,
+      "same_prediction": true
+    },
+    {
+      "card_id": "superwhisper-2026-04-15-443a28",
+      "expected": "model-support",
+      "prediction": "interface-experience",
+      "native_prediction": "interface-experience",
+      "native_correct": false,
+      "same_prediction": true
+    },
+    {
+      "card_id": "synthesia-2021-11-26-496b18",
+      "expected": "apps-integrations",
+      "prediction": "video-generation",
+      "native_prediction": "video-generation",
+      "native_correct": false,
+      "same_prediction": true
+    },
+    {
+      "card_id": "zai-api-2026-04-07-de3f85",
+      "expected": "agent-mode",
+      "prediction": "agent-mode",
+      "native_prediction": "agent-mode",
+      "native_correct": true,
+      "same_prediction": true
+    },
+    {
+      "card_id": "aider-2024-08-10-5891dc",
+      "expected": "reliability-performance",
+      "prediction": "reliability-performance",
+      "native_prediction": "reliability-performance",
+      "native_correct": true,
+      "same_prediction": true
+    },
+    {
+      "card_id": "chatgpt-2025-08-12-9ea6d6",
+      "expected": "apps-integrations",
+      "prediction": "apps-integrations",
+      "native_prediction": "apps-integrations",
+      "native_correct": true,
+      "same_prediction": true
+    },
+    {
+      "card_id": "claude-2026-01-16-6665a2",
+      "expected": "model-support",
+      "prediction": "model-support",
+      "native_prediction": "model-support",
+      "native_correct": true,
+      "same_prediction": true
+    },
+    {
+      "card_id": "claude-2026-06-23-b66b78",
+      "expected": "agent-mode",
+      "prediction": "agent-mode",
+      "native_prediction": "agent-mode",
+      "native_correct": true,
+      "same_prediction": true
+    },
+    {
+      "card_id": "claude-2026-10-07-7358c8",
+      "expected": "model-support",
+      "prediction": "model-support",
+      "native_prediction": "model-support",
+      "native_correct": true,
+      "same_prediction": true
+    },
+    {
+      "card_id": "claude-code-2026-02-28-506d57",
+      "expected": "interface-experience",
+      "prediction": "interface-experience",
+      "native_prediction": "interface-experience",
+      "native_correct": true,
+      "same_prediction": true
+    },
+    {
+      "card_id": "claude-code-2026-05-21-b0bdbe",
+      "expected": "developer-workflow",
+      "prediction": "agent-mode",
+      "native_prediction": "agent-mode",
+      "native_correct": false,
+      "same_prediction": true
+    },
+    {
+      "card_id": "claude-code-2026-04-02-76e8e8",
+      "expected": "projects-workspaces",
+      "prediction": "reliability-performance",
+      "native_prediction": "reliability-performance",
+      "native_correct": false,
+      "same_prediction": true
+    },
+    {
+      "card_id": "cline-2026-02-05-8fcb57",
+      "expected": "model-support",
+      "prediction": "skip",
+      "native_prediction": "skip",
+      "native_correct": false,
+      "same_prediction": true
+    },
+    {
+      "card_id": "codex-cli-2025-08-12-5d9459",
+      "expected": "reliability-performance",
+      "prediction": "context-window",
+      "native_prediction": "context-window",
+      "native_correct": false,
+      "same_prediction": true
+    },
+    {
+      "card_id": "codex-cli-2026-01-06-156461",
+      "expected": "reliability-performance",
+      "prediction": "reliability-performance",
+      "native_prediction": "reliability-performance",
+      "native_correct": true,
+      "same_prediction": true
+    },
+    {
+      "card_id": "codex-cli-2026-10-01-f6f90b",
+      "expected": "interface-experience",
+      "prediction": "interface-experience",
+      "native_prediction": "interface-experience",
+      "native_correct": true,
+      "same_prediction": true
+    },
+    {
+      "card_id": "codex-cli-2026-04-30-9ff2a7",
+      "expected": "skip",
+      "prediction": "model-support",
+      "native_prediction": "model-support",
+      "native_correct": false,
+      "same_prediction": true
+    },
+    {
+      "card_id": "cursor-2024-02-02-35dabe",
+      "expected": "multimodal",
+      "prediction": "multimodal",
+      "native_prediction": "multimodal",
+      "native_correct": true,
+      "same_prediction": true
+    },
+    {
+      "card_id": "deepseek-api-2024-12-10-7e955c",
+      "expected": "model-support",
+      "prediction": "model-support",
+      "native_prediction": "model-support",
+      "native_correct": true,
+      "same_prediction": true
+    },
+    {
+      "card_id": "deepseek-api-2024-12-26-9c93fb",
+      "expected": "model-support",
+      "prediction": "model-support",
+      "native_prediction": "model-support",
+      "native_correct": true,
+      "same_prediction": true
+    },
+    {
+      "card_id": "descript-2026-02-10-aa152c",
+      "expected": "skip",
+      "prediction": "skip",
+      "native_prediction": "skip",
+      "native_correct": true,
+      "same_prediction": true
+    },
+    {
+      "card_id": "descript-2026-03-17-ccbf7e",
+      "expected": "interface-experience",
+      "prediction": "interface-experience",
+      "native_prediction": "interface-experience",
+      "native_correct": true,
+      "same_prediction": true
+    },
+    {
+      "card_id": "devin-2026-06-24-65247f",
+      "expected": "automation-scheduling",
+      "prediction": "enterprise-admin",
+      "native_prediction": "enterprise-admin",
+      "native_correct": false,
+      "same_prediction": true
+    },
+    {
+      "card_id": "devin-2026-05-08-6e0ee0",
+      "expected": "interface-experience",
+      "prediction": "interface-experience",
+      "native_prediction": "interface-experience",
+      "native_correct": true,
+      "same_prediction": true
+    },
+    {
+      "card_id": "dify-2023-07-18-d3d307",
+      "expected": "developer-workflow",
+      "prediction": "developer-workflow",
+      "native_prediction": "developer-workflow",
+      "native_correct": true,
+      "same_prediction": true
+    },
+    {
+      "card_id": "elevenlabs-2026-07-06-932d4a",
+      "expected": "pricing-model",
+      "prediction": "pricing-model",
+      "native_prediction": "pricing-model",
+      "native_correct": true,
+      "same_prediction": true
+    },
+    {
+      "card_id": "gamma-2025-04-16-e6cb5f",
+      "expected": "presentation-creation",
+      "prediction": "interface-experience",
+      "native_prediction": "interface-experience",
+      "native_correct": false,
+      "same_prediction": true
+    },
+    {
+      "card_id": "gamma-2026-05-15-1fde70",
+      "expected": "image-generation",
+      "prediction": "image-generation",
+      "native_prediction": "image-generation",
+      "native_correct": true,
+      "same_prediction": true
+    },
+    {
+      "card_id": "gemini-2024-05-23-6acdd0",
+      "expected": "enterprise-admin",
+      "prediction": "enterprise-admin",
+      "native_prediction": "enterprise-admin",
+      "native_correct": true,
+      "same_prediction": true
+    },
+    {
+      "card_id": "gemini-2024-02-08-c25986",
+      "expected": "mobile-desktop",
+      "prediction": "uncategorized",
+      "native_prediction": "uncategorized",
+      "native_correct": false,
+      "same_prediction": true
+    },
+    {
+      "card_id": "gemini-cli-2025-11-20-6d3cfe",
+      "expected": "interface-experience",
+      "prediction": "interface-experience",
+      "native_prediction": "interface-experience",
+      "native_correct": true,
+      "same_prediction": true
+    },
+    {
+      "card_id": "gemini-cli-2026-05-05-42946d",
+      "expected": "voice",
+      "prediction": "voice",
+      "native_prediction": "voice",
+      "native_correct": true,
+      "same_prediction": true
+    },
+    {
+      "card_id": "github-copilot-cli-2026-04-10-8698fd",
+      "expected": "interface-experience",
+      "prediction": "agent-mode",
+      "native_prediction": "agent-mode",
+      "native_correct": false,
+      "same_prediction": true
+    },
+    {
+      "card_id": "github-copilot-cli-2026-05-14-2c8093",
+      "expected": "interface-experience",
+      "prediction": "interface-experience",
+      "native_prediction": "interface-experience",
+      "native_correct": true,
+      "same_prediction": true
+    },
+    {
+      "card_id": "granola-2025-09-30-7e2576",
+      "expected": "meeting-notes",
+      "prediction": "meeting-notes",
+      "native_prediction": "meeting-notes",
+      "native_correct": true,
+      "same_prediction": true
+    },
+    {
+      "card_id": "granola-2025-07-24-6ce749",
+      "expected": "editor-experience",
+      "prediction": "meeting-notes",
+      "native_prediction": "meeting-notes",
+      "native_correct": false,
+      "same_prediction": true
+    },
+    {
+      "card_id": "heygen-2026-03-31-c9ade8",
+      "expected": "skip",
+      "prediction": "video-generation",
+      "native_prediction": "video-generation",
+      "native_correct": false,
+      "same_prediction": true
+    },
+    {
+      "card_id": "heygen-2026-05-19-00919f",
+      "expected": "model-support",
+      "prediction": "model-support",
+      "native_prediction": "model-support",
+      "native_correct": true,
+      "same_prediction": true
+    },
+    {
+      "card_id": "heygen-2026-03-25-3e67c4",
+      "expected": "interface-experience",
+      "prediction": "interface-experience",
+      "native_prediction": "interface-experience",
+      "native_correct": true,
+      "same_prediction": true
+    },
+    {
+      "card_id": "heygen-2026-10-14-e809e6",
+      "expected": "apps-integrations",
+      "prediction": "voice",
+      "native_prediction": "voice",
+      "native_correct": false,
+      "same_prediction": true
+    },
+    {
+      "card_id": "kimi-code-2026-07-02-d602f0",
+      "expected": "interface-experience",
+      "prediction": "interface-experience",
+      "native_prediction": "interface-experience",
+      "native_correct": true,
+      "same_prediction": true
+    },
+    {
+      "card_id": "krea-2026-06-13-e762e3",
+      "expected": "account-access",
+      "prediction": "apps-integrations",
+      "native_prediction": "apps-integrations",
+      "native_correct": false,
+      "same_prediction": true
+    },
+    {
+      "card_id": "krea-2026-09-01-e7c627",
+      "expected": "pricing-model",
+      "prediction": "pricing-model",
+      "native_prediction": "pricing-model",
+      "native_correct": true,
+      "same_prediction": true
+    },
+    {
+      "card_id": "lm-studio-2025-02-18-005727",
+      "expected": "reliability-performance",
+      "prediction": "model-support",
+      "native_prediction": "model-support",
+      "native_correct": false,
+      "same_prediction": true
+    },
+    {
+      "card_id": "lm-studio-2025-07-22-b978a2",
+      "expected": "model-support",
+      "prediction": "interface-experience",
+      "native_prediction": "interface-experience",
+      "native_correct": false,
+      "same_prediction": true
+    },
+    {
+      "card_id": "lm-studio-2025-12-12-a66e88",
+      "expected": "model-support",
+      "prediction": "model-support",
+      "native_prediction": "model-support",
+      "native_correct": true,
+      "same_prediction": true
+    },
+    {
+      "card_id": "lovable-2026-05-18-0322dd",
+      "expected": "apps-integrations",
+      "prediction": "apps-integrations",
+      "native_prediction": "apps-integrations",
+      "native_correct": true,
+      "same_prediction": true
+    },
+    {
+      "card_id": "lovable-2026-07-24-e80d19",
+      "expected": "safety-privacy",
+      "prediction": "safety-privacy",
+      "native_prediction": "safety-privacy",
+      "native_correct": true,
+      "same_prediction": true
+    },
+    {
+      "card_id": "manus-2025-06-20-92e236",
+      "expected": "account-access",
+      "prediction": "agent-mode",
+      "native_prediction": "agent-mode",
+      "native_correct": false,
+      "same_prediction": true
+    },
+    {
+      "card_id": "microsoft-365-copilot-2026-03-24-c439b6",
+      "expected": "apps-integrations",
+      "prediction": "apps-integrations",
+      "native_prediction": "apps-integrations",
+      "native_correct": true,
+      "same_prediction": true
+    },
+    {
+      "card_id": "microsoft-365-copilot-2026-08-11-b87a75",
+      "expected": "enterprise-admin",
+      "prediction": "enterprise-admin",
+      "native_prediction": "enterprise-admin",
+      "native_correct": true,
+      "same_prediction": true
+    },
+    {
+      "card_id": "midjourney-2024-10-23-dd109e",
+      "expected": "image-generation",
+      "prediction": "image-generation",
+      "native_prediction": "image-generation",
+      "native_correct": true,
+      "same_prediction": true
+    },
+    {
+      "card_id": "midjourney-2024-03-21-d31ba8",
+      "expected": "image-generation",
+      "prediction": "image-generation",
+      "native_prediction": "image-generation",
+      "native_correct": true,
+      "same_prediction": true
+    },
+    {
+      "card_id": "notion-2020-02-13-e0339b",
+      "expected": "interface-experience",
+      "prediction": "account-access",
+      "native_prediction": "account-access",
+      "native_correct": false,
+      "same_prediction": true
+    },
+    {
+      "card_id": "notion-2023-02-09-1beed8",
+      "expected": "uncategorized",
+      "prediction": "enterprise-admin",
+      "native_prediction": "enterprise-admin",
+      "native_correct": false,
+      "same_prediction": true
+    },
+    {
+      "card_id": "ollama-2025-08-05-ddb149",
+      "expected": "agent-mode",
+      "prediction": "agent-mode",
+      "native_prediction": "agent-mode",
+      "native_correct": true,
+      "same_prediction": true
+    },
+    {
+      "card_id": "ollama-2026-10-27-279a06",
+      "expected": "model-support",
+      "prediction": "uncategorized",
+      "native_prediction": "uncategorized",
+      "native_correct": false,
+      "same_prediction": true
+    },
+    {
+      "card_id": "open-webui-2025-08-21-70f4c1",
+      "expected": "skip",
+      "prediction": "skip",
+      "native_prediction": "skip",
+      "native_correct": true,
+      "same_prediction": true
+    },
+    {
+      "card_id": "opencode-2026-04-19-9807e8",
+      "expected": "model-support",
+      "prediction": "apps-integrations",
+      "native_prediction": "apps-integrations",
+      "native_correct": false,
+      "same_prediction": true
+    },
+    {
+      "card_id": "opencode-2026-01-05-b74485",
+      "expected": "apps-integrations",
+      "prediction": "apps-integrations",
+      "native_prediction": "apps-integrations",
+      "native_correct": true,
+      "same_prediction": true
+    },
+    {
+      "card_id": "openhands-2025-09-02-201a46",
+      "expected": "safety-privacy",
+      "prediction": "safety-privacy",
+      "native_prediction": "safety-privacy",
+      "native_correct": true,
+      "same_prediction": true
+    },
+    {
+      "card_id": "openhands-2026-08-27-03a61a",
+      "expected": "interface-experience",
+      "prediction": "interface-experience",
+      "native_prediction": "interface-experience",
+      "native_correct": true,
+      "same_prediction": true
+    },
+    {
+      "card_id": "openhands-2026-09-25-3bbc2a",
+      "expected": "skip",
+      "prediction": "skip",
+      "native_prediction": "skip",
+      "native_correct": true,
+      "same_prediction": true
+    },
+    {
+      "card_id": "openhands-2025-11-05-f31376",
+      "expected": "developer-workflow",
+      "prediction": "interface-experience",
+      "native_prediction": "interface-experience",
+      "native_correct": false,
+      "same_prediction": true
+    },
+    {
+      "card_id": "qoder-2026-09-03-c6ae1f",
+      "expected": "projects-workspaces",
+      "prediction": "interface-experience",
+      "native_prediction": "interface-experience",
+      "native_correct": false,
+      "same_prediction": true
+    },
+    {
+      "card_id": "recraft-2025-05-22-8f9701",
+      "expected": "pricing-model",
+      "prediction": "pricing-model",
+      "native_prediction": "pricing-model",
+      "native_correct": true,
+      "same_prediction": true
+    },
+    {
+      "card_id": "replit-2025-05-30-855756",
+      "expected": "enterprise-admin",
+      "prediction": "enterprise-admin",
+      "native_prediction": "enterprise-admin",
+      "native_correct": true,
+      "same_prediction": true
+    },
+    {
+      "card_id": "runway-2026-09-08-cfd68b",
+      "expected": "apps-integrations",
+      "prediction": "apps-integrations",
+      "native_prediction": "apps-integrations",
+      "native_correct": true,
+      "same_prediction": true
+    },
+    {
+      "card_id": "suno-2024-12-06-0bc64a",
+      "expected": "skip",
+      "prediction": "mobile-desktop",
+      "native_prediction": "mobile-desktop",
+      "native_correct": false,
+      "same_prediction": true
+    },
+    {
+      "card_id": "suno-2025-05-01-9fe936",
+      "expected": "music-generation",
+      "prediction": "music-generation",
+      "native_prediction": "music-generation",
+      "native_correct": true,
+      "same_prediction": true
+    },
+    {
+      "card_id": "superwhisper-2023-09-15-789ea8",
+      "expected": "reliability-performance",
+      "prediction": "reliability-performance",
+      "native_prediction": "reliability-performance",
+      "native_correct": true,
+      "same_prediction": true
+    },
+    {
+      "card_id": "superwhisper-2023-10-11-4afaf8",
+      "expected": "interface-experience",
+      "prediction": "voice",
+      "native_prediction": "voice",
+      "native_correct": false,
+      "same_prediction": true
+    },
+    {
+      "card_id": "synthesia-2026-01-20-7f21f9",
+      "expected": "collaboration",
+      "prediction": "collaboration",
+      "native_prediction": "collaboration",
+      "native_correct": true,
+      "same_prediction": true
+    },
+    {
+      "card_id": "v0-2026-05-15-26c20b",
+      "expected": "interface-experience",
+      "prediction": "interface-experience",
+      "native_prediction": "interface-experience",
+      "native_correct": true,
+      "same_prediction": true
+    }
+  ],
+  "prediction_sha256": "452de2e2f8aa4e3249fb9aea5f530ff8672457eddc761d82575d4eec3eeb37c2"
+}

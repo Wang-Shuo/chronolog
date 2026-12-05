@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 88c72941ef562c30e000501ffa51317ebf384bcb388304aa7eb1090653f42b72
+machine_hash: 5771488480e63fbf9280fd36ef5e12102207e6183b9aeea39c17f1ddba51ae3d
 product: runway
 product_name: Runway
 record:
@@ -58,6 +58,8 @@ type: change
 # Voices
 
 **Runway** · 2025-08-20 · [[Themes/voice|Voice and Audio]] · [Official source](https://runway.com/changelog) · from [[Releases/Runway/runway-2025-08-20-2025-08-20-voices-576c7146|Voices]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -74,13 +76,13 @@ type: change
 ## Nearby in Voice and Audio
 
 - Earlier: 2025-08-20 · ElevenLabs · [[Changes/ElevenLabs/2025-08-20-speech-to-text|Speech to Text]]
-- Later: 2025-08-21 · Open WebUI · [[Changes/Open WebUI/2025-08-21-2-voice-and-audio-changes-in-v0-6-23|2 Voice and Audio changes in v0.6.23]]
+- Later: 2025-08-20 · Superwhisper · [[Changes/Superwhisper/2025-08-20-media-pause-super-mode-improvements|Media Pause & Super Mode Improvements]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

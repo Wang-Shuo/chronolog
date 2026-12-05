@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 1e9ad4bcaede48e0d833cd26010080f3c5fcc2e978fd55c7a9c06a76852cd67c
+machine_hash: bc9e0354ab78f7b41ddaad651c8f1aa492868f344429c307590e9ab9534b6e4b
 product: v0
 product_name: v0
 record:
@@ -40,6 +40,12 @@ record:
   theme: model-support
   theme_matches: []
   theme_resolution: manual-semantic-rule-v2
+  theme_review:
+    rationale: The archived excerpt supports this product/theme scope.
+    reviewed_on: '2026-11-10'
+    reviewer: Codex · archived-evidence semantic review
+    source_sha256: c1bb96eaa44d7d5a8ccee9e2731d80ed308ee6adc0f15bc2aaa01d815db22cd2
+    theme: model-support
   title: Gemini 3 Pro Preview
   type: change
 related_changes:
@@ -60,6 +66,8 @@ type: change
 # Gemini 3 Pro Preview
 
 **v0** · 2025-11-18 · [[Themes/model-support|Model Support]] · [Official source](https://v0.app/changelog#2025-11-18-gemini-3-pro) · from [[Releases/v0/v0-2025-11-18-2025-11-18-gemini-3-pro-0c0e316f|Gemini 3 Pro Preview]]
+
+Theme classification reviewed: 2026-11-10 · Codex · archived-evidence semantic review. This is not a capability launch-date review.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -82,7 +90,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

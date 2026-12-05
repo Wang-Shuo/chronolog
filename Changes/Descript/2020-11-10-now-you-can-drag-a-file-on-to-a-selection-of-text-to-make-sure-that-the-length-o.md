@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: e1f9728f92b5aa2c5e53d56169469653071528047147655ba370ef3bf0965269
+machine_hash: 94a60b25c2b1a7fc38955a5690ccc9ecd35a3d921fd0a9ff98378c3143e8e124
 product: descript
 product_name: Descript
 record:
@@ -46,12 +46,11 @@ record:
   title: Drag file onto a selection
   type: change
 related_changes:
-- '[[Changes/Raycast/2020-09-30-improved-date-picker-to-match-more-autocompletions-and-show-time-in-hint|Improved
-  date picker to match more autocompletions and show time in hint]]'
-- '[[Changes/Descript/2020-10-02-we-ve-added-a-new-clip-properties-menu-in-the-track-inspector-which-allows-you-t|Clip
-  Properties Menu Accessible]]'
+- '[[Changes/Raycast/2020-10-16-dashboards|Dashboards]]'
 - '[[Changes/Raycast/2020-10-21-root-search-added-initial-command-suggestions-based-on-the-onboarding-selections|Root
   Search : Added initial command suggestions based on the onboarding selections]]'
+- '[[Changes/Raycast/2020-10-21-root-search-installed-chrome-apps-can-now-also-be-found-and-launched-via-root-se|Root
+  Search : Installed Chrome apps can now also be found and launched via root search]]'
 source_release: '[[Releases/Descript/descript-2020-11-10-5faab6769aeca15e6ea004e4-1968761b|descript-2020-11-10-5faab6769aeca15e6ea004e4-1968761b]]'
 source_type: canny_changelog
 theme: interface-experience
@@ -63,6 +62,8 @@ type: change
 # Drag file onto a selection
 
 **Descript** · 2020-11-10 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://feedback.descript.com/changelog/drag-file-onto-a-selection) · from [[Releases/Descript/descript-2020-11-10-5faab6769aeca15e6ea004e4-1968761b|Drag file onto a selection]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -78,14 +79,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Interface Experience
 
-- Earlier: 2020-10-21 · Raycast · [[Changes/Raycast/2020-10-21-root-search-added-initial-command-suggestions-based-on-the-onboarding-selections|Root Search : Added initial command suggestions based on the onboarding selections]]
+- Earlier: 2020-10-21 · Raycast · [[Changes/Raycast/2020-10-21-root-search-installed-chrome-apps-can-now-also-be-found-and-launched-via-root-se|Root Search : Installed Chrome apps can now also be found and launched via root search]]
 - Later: 2020-11-10 · Descript · [[Changes/Descript/2020-11-10-in-addition-to-full-screen-descript-now-supports-theater-mode-on-your-published|Theater mode for published pages]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

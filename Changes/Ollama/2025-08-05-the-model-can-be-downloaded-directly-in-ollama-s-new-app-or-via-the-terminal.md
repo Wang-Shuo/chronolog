@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: e38fca228d2483e0c2f6ddc6f274e6515f32769c722cd34542547ccfa2b9ebf3
+machine_hash: 36f00e77496eab8d3790bea246810d44e558fa42973c73bfb8627b263e8f0830
 product: ollama
 product_name: Ollama
 record:
@@ -70,6 +70,8 @@ type: change
 # The model can be downloaded directly in Ollama’s new app or via the terminal
 
 **Ollama** · 2025-08-05 · [[Themes/developer-workflow|Developer Workflow]] · [Official source](https://github.com/ollama/ollama/releases/tag/v0.11.0) · from [[Releases/Ollama/ollama-2025-08-05-v0-11-0-github-237715736-1e21e755|v0.11.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -97,7 +99,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
+- Earliest classified record in the tracked set (unreviewed): 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

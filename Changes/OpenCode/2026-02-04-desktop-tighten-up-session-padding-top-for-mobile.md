@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 2180699e2a2b4a098ad52a41e24041230f6a811115d0c676948918f517279b77
+machine_hash: 0df1e7b07157756463c2c09c00f23782fb89097ec606cf48d27b41f4e0d0113c
 product: opencode
 product_name: OpenCode
 record:
@@ -57,6 +57,8 @@ type: change
 # Desktop Tighten up session padding-top for mobile
 
 **OpenCode** · 2026-02-04 · [[Themes/mobile-desktop|Mobile and Desktop]] · [Official source](https://opencode.ai/changelog/v1.1.51) · from [[Releases/OpenCode/opencode-2026-02-04-v1-1-51-372aa0a3|v1.1.51]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -69,7 +71,6 @@ type: change
 ## Also in this release
 
 - [[Changes/OpenCode/2026-02-04-core-prioritize-opencode-config-dir-for-agents-md|Core Prioritize OPENCODE_CONFIG_DIR for AGENTS.md]] · Agent Mode
-- [[Changes/OpenCode/2026-02-04-document-the-built-in-agents|Document the built-in agents]] · Agent Mode
 - [[Changes/OpenCode/2026-02-04-terminal-restore-direct-osc52-support|Terminal Restore direct OSC52 support]] · Developer Workflow
 - [[Changes/OpenCode/2026-02-04-core-prevent-double-prefixing-of-bedrock-cross-region-inference-models|Core Prevent double-prefixing of Bedrock cross-region inference models]] · Model Support
 - [[Changes/OpenCode/2026-02-04-core-revert-change-that-caused-headers-to-be-double-merged-if-provider-was-authe|Core Revert change that caused headers to be double merged if provider…]] · Other changes
@@ -85,7 +86,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

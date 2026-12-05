@@ -1,24 +1,24 @@
 ---
 card_id: runway-2026-09-17-a37dcc
 date: '2026-09-17'
-description: 'Runway · 2026-09-17 · Video Generation: Runway is now available as a
-  plugin in Grok Bot. Sign in with your Runway account to generate images and video
-  directly…'
+description: 'Runway · 2026-09-17 · Account and Access: Runway is now available as
+  a plugin in Grok Bot. Sign in with your Runway account to generate images and video…'
 diffusion:
-  first_in_tracked: '[[Changes/Descript/2020-10-21-descript-now-supports-additional-video-editing-features-to-help-you-create-profe|Descript
-    now supports additional video editing features to help you create…]]'
+  first_in_tracked: "[[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign
+    into Notion with your Apple ID \U0001F5DD️ The perfect combination of speedy and
+    secure]]"
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 2157
+  lag_days: 2242
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
-  theme: video-generation
+  theme: account-access
   tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 67cc6719b05e845619ae39b3e14b352c68a68f4f53cecc2a3af27ac66845c81d
+machine_hash: e6f11d17e8bd5ea0aa39ef7811e89e1c61c39af6fb07cf295eecdb4b39a1cd5f
 product: runway
 product_name: Runway
 record:
@@ -40,33 +40,20 @@ record:
   slug: runway-is-now-available-as-a-plugin-in-grok-bot-sign-in-with-your-runway-account
   source_release: runway-2026-09-17-2026-09-17-runway-mcp-for-grok-bot-c4458f21
   source_type: runway_changelog
-  theme: video-generation
-  theme_matches:
-  - matched_terms:
-    - sign in
-    score: 60
-    theme: account-access
-  - matched_terms:
-    - generate images
-    score: 60
-    theme: image-generation
-  - matched_terms:
-    - plugin
-    score: 50
-    theme: apps-integrations
-  theme_resolution: manual-semantic-rule-v2
+  theme: account-access
+  theme_resolution: semantic-boundary-review-v1
   title: Runway MCP for Grok Bot
   type: change
 related_changes:
-- '[[Changes/Synthesia/2026-09-03-reassign-create-and-rename-speakers-in-a-dubbed-video-with-one-click-available-o|Adjust
-  speaker attribution for dubbed videos]]'
-- '[[Changes/Krea/2026-09-07-compute-estimates-before-you-generate|Compute estimates
-  before you generate]]'
-- '[[Changes/Runway/2026-09-08-runway-now-runs-in-a-panel-inside-adobe-premiere-pro-and-after-effects-generate|Introducing
-  Runway Plugins for Adobe]]'
+- '[[Changes/Claude Code/2026-09-17-improved-claude-apps-gateway-sign-in-rate-limit-errors-login-now-explains-the-re|Improved
+  Claude apps gateway sign-in rate limit errors]]'
+- '[[Changes/Claude Code/2026-09-17-added-the-signed-in-account-to-claude-apps-gateway-sign-in-when-the-gateway-name|Added
+  the signed-in account to Claude apps gateway sign-in]]'
+- '[[Changes/Codex CLI/2026-09-17-6-account-and-access-changes-in-rust-v0-155-0|6
+  Account and Access changes in rust-v0.155.0]]'
 source_release: '[[Releases/Runway/runway-2026-09-17-2026-09-17-runway-mcp-for-grok-bot-c4458f21|runway-2026-09-17-2026-09-17-runway-mcp-for-grok-bot-c4458f21]]'
 source_type: runway_changelog
-theme: video-generation
+theme: account-access
 title: Runway MCP for Grok Bot
 type: change
 ---
@@ -74,7 +61,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # Runway MCP for Grok Bot
 
-**Runway** · 2026-09-17 · [[Themes/video-generation|Video Generation]] · Launch · [Official source](https://runway.com/changelog) · from [[Releases/Runway/runway-2026-09-17-2026-09-17-runway-mcp-for-grok-bot-c4458f21|Runway MCP for Grok Bot]]
+**Runway** · 2026-09-17 · [[Themes/account-access|Account and Access]] · Launch · [Official source](https://runway.com/changelog) · from [[Releases/Runway/runway-2026-09-17-2026-09-17-runway-mcp-for-grok-bot-c4458f21|Runway MCP for Grok Bot]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -88,16 +77,16 @@ type: change
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Video Generation
+## Nearby in Account and Access
 
-- Earlier: 2026-09-08 · Runway · [[Changes/Runway/2026-09-08-runway-now-runs-in-a-panel-inside-adobe-premiere-pro-and-after-effects-generate|Introducing Runway Plugins for Adobe]]
-- Later: 2026-09-19 · OpenClaw · [[Changes/OpenClaw/2026-09-19-shared-helpers-consolidate-repeated-implementation-including-preparation-and-res|Shared helpers consolidate repeated implementation, including preparation…]]
+- Earlier: 2026-09-17 · Codex CLI · [[Changes/Codex CLI/2026-09-17-6-account-and-access-changes-in-rust-v0-155-0|6 Account and Access changes in rust-v0.155.0]]
+- Later: 2026-09-18 · Devin · [[Changes/Devin/2026-09-18-connect-enterprise-mcps-with-your-own-account|Connect Enterprise MCPs with Your Own Account]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-10-21 · Descript · [[Changes/Descript/2020-10-21-descript-now-supports-additional-video-editing-features-to-help-you-create-profe|Descript now supports additional video editing features to help you create…]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

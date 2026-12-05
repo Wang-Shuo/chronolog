@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 9d373071eed171bf494823c2940981ffb120e3bc80532728b6c5557e6a174761
+machine_hash: c5af28269d667e71975b92e0ff8e88177eb07d09365cbd99071c5345ffcc30ab
 product: descript
 product_name: Descript
 record:
@@ -57,6 +57,8 @@ type: change
 # Improved UI responsiveness when in a Room with only 1 participant
 
 **Descript** · 2024-10-10 · [[Themes/reliability-performance|Reliability and Performance]] · [Official source](https://feedback.descript.com/changelog/rooms-beta-progress-update) · from [[Releases/Descript/descript-2024-10-10-6707098f3b81b493fa60dc1a-c901d569|Rooms beta — progress update]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -84,7 +86,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

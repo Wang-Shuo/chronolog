@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: cbb90fcef3681f1ec14c1481cc638bc57ad55b646c43ff51ac16284071fc881a
+machine_hash: d89c44aff3baee08514377f83466d70bf4a33e5a5be0b668bf988723fea20371
 product: notion
 product_name: Notion
 record:
@@ -70,6 +70,8 @@ type: change
 # New API integration with Back
 
 **Notion** · 2021-07-14 · [[Themes/apps-integrations|Apps and Integrations]] · Launch · [Official source](https://www.notion.com/releases/2021-07-14) · from [[Releases/Notion/notion-2021-07-14-https-www-notion-com-releases-2021-07-14-f11936cb|Better mobile apps & public pages 🌐]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -83,7 +85,7 @@ type: change
 <!-- chronolog:begin region="context" -->
 ## Also in this release
 
-- [[Changes/Notion/2021-07-14-brand-new-formatting-toolbar-on-ios-android|Brand new formatting toolbar on iOS & Android]] · Mobile and Desktop
+- [[Changes/Notion/2021-07-14-brand-new-formatting-toolbar-on-ios-android|Brand new formatting toolbar on iOS & Android]] · Reliability and Performance
 - [[Changes/Notion/2021-07-14-better-quote-blocks|Better quote blocks]] · Interface Experience
 - [[Changes/Notion/2021-07-14-public-pages-are-now-hosted-at-yourdomain-notion-site|Public pages are now hosted at yourdomain.notion.site]] · Collaboration
 - [[Changes/Notion/2021-07-14-we-now-have-hand-picked-sans-and-serif-typefaces-for-chinese-simplified-traditio|We now have hand-picked sans and serif typefaces for Chinese…]] · Interface Experience
@@ -100,7 +102,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

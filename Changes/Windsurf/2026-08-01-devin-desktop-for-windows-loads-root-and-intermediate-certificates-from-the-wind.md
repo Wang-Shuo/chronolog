@@ -19,7 +19,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: dc9d59fb4cf492a642f168a076c337becfd38fdd6cd8e7a3b3e4633fc32f9eae
+machine_hash: d0865e72dd6d3b27c31546ab7d8319ad9970bb9b738957c5b235557cd9dd1700
 product: windsurf
 product_name: Windsurf
 record:
@@ -67,6 +67,8 @@ type: change
 # Devin Desktop for Windows loads root and intermediate certificates from the Windows…
 
 **Windsurf** · 2026-08-01 · [[Themes/account-access|Account and Access]] · [Official source](https://docs.devin.ai/desktop/changelog#v3-6-27) · from [[Releases/Windsurf/windsurf-2026-08-01-v3-6-27-9624899b|v3.6.27]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -91,7 +93,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 404c6efebe487602c8348b869ad59993ebe39ec81f879f3d7f408b58f86f7f6d
+machine_hash: 67a57573ad3dc37aaff9cefc94d6f16494b8d660abbb2f47a31d77a5c0eebbd3
 product: microsoft-365-copilot
 product_name: Microsoft 365 Copilot
 record:
@@ -84,6 +84,8 @@ type: change
 # Access agents with Model Context Protocol in Office apps…
 
 **Microsoft 365 Copilot** · 2026-07-15 · [[Themes/apps-integrations|Apps and Integrations]] · Launch · [Official source](https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes#july-15-2026) · from [[Releases/Microsoft 365 Copilot/microsoft-365-copilot-2026-07-15-2026-07-15-41bc4811|Microsoft 365 Copilot updates — 2026-07-15]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -113,7 +115,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

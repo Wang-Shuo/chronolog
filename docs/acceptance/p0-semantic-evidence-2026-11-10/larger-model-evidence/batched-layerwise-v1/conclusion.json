@@ -1,0 +1,14 @@
+{
+  "measurement_complete": true,
+  "predeclared_equivalence_gate_passed": false,
+  "all_selected_labels_equal": true,
+  "max_absolute_logit_difference": 0.1875,
+  "native_seconds": 24.101922458001354,
+  "layerwise_seconds": 42.22863791599957,
+  "peak_gpu_gib": 0.4152223113924265,
+  "decision": "Do not expand or replace the verified serial execution. Preserve failed exact-equivalence evidence; no tolerance relaxation.",
+  "expanded": false,
+  "original_labels_used": false,
+  "new_independent_samples_selected": false,
+  "production_code_changed_by_experiment": false
+}

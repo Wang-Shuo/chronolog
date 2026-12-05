@@ -1,23 +1,13 @@
 ---
 card_id: descript-2021-12-07-698b60
 date: '2021-12-07'
-description: 'Descript · 2021-12-07 · Voice and Audio: Grab a copy of the Santa Cards
+description: 'Descript · 2021-12-07 · Other changes: Grab a copy of the Santa Cards
   project from the [Learning…'
-diffusion:
-  first_in_tracked: '[[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support
-    for Inline Notes]]'
-  inference: No adoption, equivalence, or causation claim.
-  lag_days: 1247
-  relation: same-theme-chronology
-  role: later-observed
-  scope: tracked-products-only
-  theme: voice
-  tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: f2ba0f4da5a25aedf807013f62b8a6928a139903c01dc349498e33540e6dcd3a
+machine_hash: c41bc732618626d9434ea69a0d5106c252b2836b583d1eddc4d3b1e73539feb7
 product: descript
 product_name: Descript
 record:
@@ -39,17 +29,14 @@ record:
   slug: create-your-own-santa-audiogram-with-his-voice
   source_release: descript-2021-12-07-6390c9da4a4a0d64fa5648dc-11494d94
   source_type: canny_changelog
-  theme: voice
+  theme: uncategorized
+  theme_resolution: semantic-boundary-review-v1
+  theme_review_reason: semantic boundary requires source-context review
   title: Create your own Santa Audiogram with his voice
   type: change
-related_changes:
-- '[[Changes/Descript/2021-10-07-new-and-improved-overdub|New and improved Overdub]]'
-- '[[Changes/Descript/2021-10-07-full-suite-of-audio-effects|Full suite of audio effects]]'
-- '[[Changes/Descript/2021-11-02-2-voice-and-audio-changes-in-version-26-release|2
-  Voice and Audio changes in Version 26 Release]]'
 source_release: '[[Releases/Descript/descript-2021-12-07-6390c9da4a4a0d64fa5648dc-11494d94|descript-2021-12-07-6390c9da4a4a0d64fa5648dc-11494d94]]'
 source_type: canny_changelog
-theme: voice
+theme: uncategorized
 title: Create your own Santa Audiogram with his voice
 type: change
 ---
@@ -57,7 +44,7 @@ type: change
 <!-- chronolog:begin region="header" -->
 # Create your own Santa Audiogram with his voice
 
-**Descript** · 2021-12-07 · [[Themes/voice|Voice and Audio]] · Launch · [Official source](https://feedback.descript.com/changelog/version-28-release) · from [[Releases/Descript/descript-2021-12-07-6390c9da4a4a0d64fa5648dc-11494d94|Version 28 Release]]
+**Descript** · 2021-12-07 · Other changes · Launch · [Official source](https://feedback.descript.com/changelog/version-28-release) · from [[Releases/Descript/descript-2021-12-07-6390c9da4a4a0d64fa5648dc-11494d94|Version 28 Release]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -74,16 +61,11 @@ type: change
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Voice and Audio
 
-- Earlier: 2021-11-02 · Descript · [[Changes/Descript/2021-11-02-2-voice-and-audio-changes-in-version-26-release|2 Voice and Audio changes in Version 26 Release]]
-- Later: 2022-02-07 · Synthesia · [[Changes/Synthesia/2022-02-07-you-can-now-replace-a-selected-voice-and-accent-on-all-slides|Replace voice]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
-## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

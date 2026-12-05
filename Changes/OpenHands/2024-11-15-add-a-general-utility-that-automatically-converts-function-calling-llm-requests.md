@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: bfe4b5479db6b0b165e587ce0b7a346b18e082e08519b7797c4fe683cf740ad6
+machine_hash: 80ec58a993d1dcaf47222268e1bd69e349b717e2aa8f64a0759b14f7b1b6bfd2
 product: openhands
 product_name: OpenHands
 record:
@@ -43,10 +43,10 @@ record:
   title: Add a general utility that automatically converts function-calling LLM requests…
   type: change
 related_changes:
+- '[[Changes/Dify/2024-11-05-17-model-support-changes-in-0-11-0|17 Model Support changes
+  in 0.11.0]]'
 - '[[Changes/Dify/2024-11-11-6-model-support-changes-in-0-11-1|6 Model Support changes
   in 0.11.1]]'
-- '[[Changes/Aider/2024-11-13-web-command-just-adds-the-page-to-the-chat-without-triggering-an-llm-response|/web
-  command just adds the page to the chat, without triggering an LLM response]]'
 - '[[Changes/Ollama/2024-11-15-2-model-support-changes-in-v0-4-2|2 Model Support changes
   in v0.4.2]]'
 source_release: '[[Releases/OpenHands/openhands-2024-11-15-0-14-0-github-185663564-a321b3fb|openhands-2024-11-15-0-14-0-github-185663564-a321b3fb]]'
@@ -60,6 +60,8 @@ type: change
 # Add a general utility that automatically converts function-calling LLM requests…
 
 **OpenHands** · 2024-11-15 · [[Themes/model-support|Model Support]] · [Official source](https://github.com/OpenHands/OpenHands/releases/tag/0.14.0) · from [[Releases/OpenHands/openhands-2024-11-15-0-14-0-github-185663564-a321b3fb|0.14.0 - 2024-11-15]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -85,7 +87,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

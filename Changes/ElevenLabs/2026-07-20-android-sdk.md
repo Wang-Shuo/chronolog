@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: a2bb429e98c5af7a8ea8ac6a95ca088a07009537960fb9fa1756301208e5d64d
+machine_hash: 999a6fe8bff284dafd73a4536dc7b6febde7d472705d09f4235baece72bc3ba7
 product: elevenlabs
 product_name: ElevenLabs
 record:
@@ -41,6 +41,7 @@ record:
   source_release: elevenlabs-2026-07-20-2026-07-20-b16c37ed
   source_type: elevenlabs_changelog
   theme: mobile-desktop
+  theme_resolution: semantic-boundary-review-v1
   title: Android SDK
   type: change
 related_changes:
@@ -60,6 +61,8 @@ type: change
 # Android SDK
 
 **ElevenLabs** · 2026-07-20 · [[Themes/mobile-desktop|Mobile and Desktop]] · Launch · [Official source](https://elevenlabs.io/docs/changelog/2026/7/20) · from [[Releases/ElevenLabs/elevenlabs-2026-07-20-2026-07-20-b16c37ed|ElevenLabs updates — 2026-07-20]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -80,7 +83,6 @@ type: change
 - [[Changes/ElevenLabs/2026-07-20-elevenagents|ElevenAgents]] · Agent Mode
 - [[Changes/ElevenLabs/2026-07-20-packages|Packages]] · Voice and Audio
 - [[Changes/ElevenLabs/2026-07-20-javascript-sdk|JavaScript SDK]] · Voice and Audio
-- [[Changes/ElevenLabs/2026-07-20-sdk-releases|SDK Releases]] · Apps and Integrations
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
@@ -93,7 +95,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 676aa0cbd33bdbed48d93e8530652005d8986083f40c0c2b57f8e765774daed6
+machine_hash: 44d91b194e6d7c76f4deb226d0b0f79354b413f78c897659f834d78ffd566bc8
 product: google-antigravity
 product_name: Google Antigravity
 record:
@@ -70,6 +70,8 @@ type: change
 # Introducing new Documents section and several UX enhancements for organization and control
 
 **Google Antigravity** · 2026-09-09 · [[Themes/file-data|Files and Data]] · Launch · [Official source](https://antigravity.google/releases?tab=hub&version=2.13.0) · from [[Releases/Google Antigravity/google-antigravity-2026-09-09-rel-hub-2-13-0-0c6af7b7|HUB v2.13.0 — Introducing new Documents section and several UX enhancements for organization and control]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -101,7 +103,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-in-document-export-there-s-a-field-where-the-user-can-add-the-number-of-seconds|Timecode offset]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-in-document-export-there-s-a-field-where-the-user-can-add-the-number-of-seconds|Timecode offset]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

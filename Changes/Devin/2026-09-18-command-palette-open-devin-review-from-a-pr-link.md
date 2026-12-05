@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: c14fa86d0184e7a105d4d6c20aa9445a901f2ebe9cd57c14305c9724e1e9fe72
+machine_hash: 001e6a3b01322541bb574508c09fc38adda6a008b17c74f2f5429d129a5a4a39
 product: devin
 product_name: Devin
 record:
@@ -67,6 +67,8 @@ type: change
 # Command Palette: Open Devin Review from a PR Link
 
 **Devin** · 2026-09-18 · [[Themes/editor-experience|Editor Experience]] · Launch · [Official source](https://docs.devin.ai/release-notes/2026) · from [[Releases/Devin/devin-2026-09-18-2026-09-18-bb95ac6d|Devin updates — 2026-09-18]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -88,7 +90,7 @@ type: change
 - [[Changes/Devin/2026-09-18-grafana-oauth-plugin-support|Grafana (OAuth) Plugin Support]] · Apps and Integrations
 - [[Changes/Devin/2026-09-18-enterprise-api-audit-logs-pagination|Enterprise API: Audit-Logs Pagination]] · Enterprise and Administration
 - [[Changes/Devin/2026-09-18-knowledge-is-moving-to-skills|Knowledge Is Moving to Skills]] · Apps and Integrations
-- [[Changes/Devin/2026-09-18-connect-enterprise-mcps-with-your-own-account|Connect Enterprise MCPs with Your Own Account]] · Enterprise and Administration
+- [[Changes/Devin/2026-09-18-connect-enterprise-mcps-with-your-own-account|Connect Enterprise MCPs with Your Own Account]] · Account and Access
 - [[Changes/Devin/2026-09-18-filter-sessions-by-origin|Filter Sessions by Origin]] · Interface Experience
 <!-- chronolog:end -->
 
@@ -102,7 +104,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: launch
-machine_hash: 832919ec0cc00ecfc842673cc3fc640a189a83a3800266a8fe785d45b4fdab2d
+machine_hash: 02f79dc05c286f9b8181e9e83c8967672723977255b50373def9f5926c802cbb
 product: gemini
 product_name: Gemini
 record:
@@ -73,6 +73,8 @@ type: change
 # Gemini Spark is your 24/7 personal AI agent
 
 **Gemini** · 2026-05-19 · [[Themes/agent-mode|Agent Mode]] · Launch · [Official source](https://gemini.google/us/release-notes/?hl=en) · from [[Releases/Gemini/gemini-2026-05-19-2026-05-19-16a11edf|Gemini updates — 2026-05-19]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -105,7 +107,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

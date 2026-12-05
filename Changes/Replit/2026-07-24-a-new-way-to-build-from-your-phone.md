@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: launch
-machine_hash: e6c950a42624ab9abac75c6d608e863a9380178e684e0a92b381538ccfd93903
+machine_hash: 0b7689e83f10b9b0dffe5304658cdf0a6b4c562a363d8ce1db8cdb74a13a9ad5
 product: replit
 product_name: Replit
 record:
@@ -77,6 +77,8 @@ type: change
 # A new way to build from your phone
 
 **Replit** · 2026-07-24 · [[Themes/voice|Voice and Audio]] · Launch · [Official source](https://docs.replit.com/updates/2026/07/24/changelog) · from [[Releases/Replit/replit-2026-07-24-2026-07-24-b0f18b89|Replit updates — 2026-07-24]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -105,7 +107,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

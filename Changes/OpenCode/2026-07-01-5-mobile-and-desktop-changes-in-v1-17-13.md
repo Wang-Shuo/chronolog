@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 2191bdbce1f9d939946d6ef5dacdef42fc3c8ff152323a85eb49296ed28fde70
+machine_hash: 92de3b4e027d754b0a1379bf05ddf4fe2b9753cb82e826d47596cc84c9227e56
 product: opencode
 product_name: OpenCode
 record:
@@ -53,10 +53,10 @@ record:
   title: 5 Mobile and Desktop changes in v1.17.13
   type: change
 related_changes:
+- '[[Changes/Microsoft 365 Copilot/2026-07-01-enable-watermarks-for-ai-generated-content-for-microsoft-365-copilot-android-win|Enable
+  watermarks for AI-generated content for Microsoft 365 Copilot Android…]]'
 - '[[Changes/Microsoft 365 Copilot/2026-07-01-copilot-notebook-in-onenote-for-iphone-and-ipad-ios-onenote|Copilot
   Notebook in OneNote for iPhone and iPad iOS (OneNote)]]'
-- '[[Changes/Microsoft 365 Copilot/2026-07-01-copilot-chat-in-outlook-expands-to-reason-over-inbox-calendar-and-enterprise-dat|Copilot
-  Chat in Outlook expands to reason over inbox, calendar, and enterprise data…]]'
 - '[[Changes/Microsoft 365 Copilot/2026-07-01-generated-files-inherit-sensitivity-labels-android-windows-ios-mac-web-microsoft|Generated
   files inherit sensitivity labels Android, Windows, iOS, Mac…]]'
 source_release: '[[Releases/OpenCode/opencode-2026-07-01-v1-17-13-e66684a1|opencode-2026-07-01-v1-17-13-e66684a1]]'
@@ -70,6 +70,8 @@ type: change
 # 5 Mobile and Desktop changes in v1.17.13
 
 **OpenCode** · 2026-07-01 · [[Themes/mobile-desktop|Mobile and Desktop]] · Digest · [Official source](https://opencode.ai/changelog/v1.17.13) · from [[Releases/OpenCode/opencode-2026-07-01-v1-17-13-e66684a1|v1.17.13]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -100,13 +102,13 @@ Source: https://opencode.ai/changelog/v1.17.13
 ## Nearby in Mobile and Desktop
 
 - Earlier: 2026-07-01 · Microsoft 365 Copilot · [[Changes/Microsoft 365 Copilot/2026-07-01-generated-files-inherit-sensitivity-labels-android-windows-ios-mac-web-microsoft|Generated files inherit sensitivity labels Android, Windows, iOS, Mac…]]
-- Later: 2026-07-02 · Wispr Flow · [[Changes/Wispr Flow/2026-07-02-flow-now-switches-back-automatically-for-more-apps-ios|Flow now switches back automatically for more apps (iOS)]]
+- Later: 2026-07-03 · Kimi Code · [[Changes/Kimi Code/2026-07-03-keep-automatic-background-updates-from-flashing-a-console-window-on-windows|Keep automatic background updates from flashing a console window on Windows]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

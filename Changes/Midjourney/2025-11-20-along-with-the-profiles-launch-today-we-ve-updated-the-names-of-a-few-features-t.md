@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: f9964339cdb9ed7fe26fee3f65f46af720071e9cc4c2de9fe9ad121c409be787
+machine_hash: fa1b7ac0c2e1914a02d273a3e7b9a951a068b7ca3cedac707731b8c100597370
 product: midjourney
 product_name: Midjourney
 record:
@@ -70,6 +70,8 @@ type: change
 # Along with the Profiles launch today, we’ve updated the names of a few features…
 
 **Midjourney** · 2025-11-20 · [[Themes/mobile-desktop|Mobile and Desktop]] · [Official source](https://updates.midjourney.com/web-updates-3/) · from [[Releases/Midjourney/midjourney-2025-11-20-https-updates-midjourney-com-web-updates-3-d5daff6c|Web Updates]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -106,7 +108,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

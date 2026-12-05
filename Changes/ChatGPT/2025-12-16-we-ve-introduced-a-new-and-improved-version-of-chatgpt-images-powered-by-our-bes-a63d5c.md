@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 9cdd3acf90c53ec1f6cac6c377ae1173f89150f3b15c5c93156947d26ca67dfa
+machine_hash: c76d8a72fff471f087f20e906386169c4653a95e223dd91fba2a6db90c097b44
 product: chatgpt
 product_name: ChatGPT
 record:
@@ -89,6 +89,8 @@ type: change
 # ChatGPT Images on Web and Mobile (iOS & Android)
 
 **ChatGPT** · 2025-12-16 · [[Themes/image-generation|Image Generation]] · [Official source](https://help.openai.com/en/articles/6825453-chatgpt-release-notes#chatgpt-images-on-web-and-mobile-ios-android) · from [[Releases/ChatGPT/chatgpt-2025-12-16-chatgpt-images-on-web-and-mobile-ios-android-bd6b2208|ChatGPT Images on Web and Mobile (iOS & Android)]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -111,7 +113,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-06-26 · Descript · [[Changes/Descript/2023-06-26-text-to-image-generation|Text-to-image generation]]
+- Earliest classified record in the tracked set (unreviewed): 2023-06-26 · Descript · [[Changes/Descript/2023-06-26-text-to-image-generation|Text-to-image generation]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

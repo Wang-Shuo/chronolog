@@ -1,0 +1,23 @@
+{
+  "verified": true,
+  "registration_script_sha256": "829f3c0b5d68a3f2d8d5d28fb5b280f4d29fcbf0d164631c678a900e767cbe36",
+  "exposed_paths_conservative_superset": 246,
+  "associated_original_cards": 737,
+  "new_exclusions": 572,
+  "supplemental_registry_count": 1708,
+  "merged_exclusion_count": 2138,
+  "eligible_ordinary_cards": 12676,
+  "products": 45,
+  "strata": 90,
+  "sample_size": 180,
+  "previous_quotas_and_both90_percent_targets_unchanged": true,
+  "all_strata_still_sufficient": true,
+  "card_selection_hashes_computed": false,
+  "new_holdout_selected": false,
+  "classifier_frozen": false,
+  "selection_allowed_now": false,
+  "previous_registry_sha256": "1639e6f5618d8004a9b92baa69eddcca448193f685d458ac8aa595b509a30740",
+  "current_registry_sha256": "918ca36418a5c3d5b99be50165663f90f0f4afd7465a84196678ac1de3639ba6",
+  "scope": "Filename exposure reconciliation only; no source text/labels/predictions examined, no model result or P0 acceptance."
+}
+

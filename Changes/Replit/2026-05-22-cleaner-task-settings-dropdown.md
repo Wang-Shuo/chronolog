@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: b8df71a456d63ce70bb6601d371dcf145b6d26198e55d6daaee9786f20265ffb
+machine_hash: c2ec7e4500d0a87185219a749332ba5f7cffae904467b4207fb59fdc50266375
 product: replit
 product_name: Replit
 record:
@@ -76,6 +76,8 @@ type: change
 # Cleaner task settings dropdown
 
 **Replit** · 2026-05-22 · [[Themes/automation-scheduling|Automation and Scheduling]] · Launch · [Official source](https://docs.replit.com/updates/2026/05/22/changelog) · from [[Releases/Replit/replit-2026-05-22-2026-05-22-243c68d8|Replit updates — 2026-05-22]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -91,7 +93,6 @@ type: change
 - [[Changes/Replit/2026-05-22-agent-settings-stay-yours-in-shared-projects|Agent settings stay yours in shared projects]] · Agent Mode
 - [[Changes/Replit/2026-05-22-layout-controls-in-the-visual-editor|Layout controls in the Visual Editor]] · Editor Experience
 - [[Changes/Replit/2026-05-22-integrations|Integrations]] · Apps and Integrations
-- [[Changes/Replit/2026-05-22-agent|Agent]] · Agent Mode
 - [[Changes/Replit/2026-05-22-two-new-connectors-quiver-ai-and-browserbase|Two new connectors: Quiver AI and Browserbase]] · Apps and Integrations
 <!-- chronolog:end -->
 
@@ -105,7 +106,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-change-gain-with-volume-automation|Change gain, with volume automation]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-change-gain-with-volume-automation|Change gain, with volume automation]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

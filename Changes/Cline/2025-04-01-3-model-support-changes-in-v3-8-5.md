@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 1a4187ddaeace2531740c5a379f918a9410b4a599c89fb31e3383ea929dd0c31
+machine_hash: 5b3fca0856f1d1881c0e4038f52139b1a86787afe184e7ffb9229eaee627546d
 product: cline
 product_name: Cline
 record:
@@ -44,9 +44,9 @@ record:
   title: 3 Model Support changes in v3.8.5
   type: change
 related_changes:
+- '[[Changes/Midjourney/2025-03-30-please-note|Please Note]]'
 - '[[Changes/Aider/2025-03-31-3-model-support-changes-in-v0-80-0|3 Model Support changes
   in v0.80.0]]'
-- '[[Changes/ElevenLabs/2025-03-31-text-to-speech|Text to speech]]'
 - '[[Changes/Midjourney/2025-03-31-please-note|Please Note]]'
 source_release: '[[Releases/Cline/cline-2025-04-01-v3-8-5-github-209483266-bf57367b|cline-2025-04-01-v3-8-5-github-209483266-bf57367b]]'
 source_type: github_releases
@@ -59,6 +59,8 @@ type: change
 # 3 Model Support changes in v3.8.5
 
 **Cline** · 2025-04-01 · [[Themes/model-support|Model Support]] · Digest · [Official source](https://github.com/cline/cline/releases/tag/v3.8.5) · from [[Releases/Cline/cline-2025-04-01-v3-8-5-github-209483266-bf57367b|v3.8.5]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -91,7 +93,7 @@ Source: https://github.com/cline/cline/releases/tag/v3.8.5
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

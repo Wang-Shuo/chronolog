@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 5e4c2ede0885833e1c27fee8b2047a6458bb2eb1d64dc7d52ef92b0e8f8a9088
+machine_hash: 4851ce96dc0e3d4836f0d7e5a11df8dc5030919380a65b8021a2a0b676844067
 product: ollama
 product_name: Ollama
 record:
@@ -61,6 +61,8 @@ type: change
 # [Cogito-V2.1](https://ollama.com/library/cogito-2.1): instruction tuned generative…
 
 **Ollama** · 2025-11-19 · [[Themes/model-support|Model Support]] · [Official source](https://github.com/ollama/ollama/releases/tag/v0.13.0) · from [[Releases/Ollama/ollama-2025-11-19-v0-13-0-github-263513243-ba692e80|v0.13.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,7 +89,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

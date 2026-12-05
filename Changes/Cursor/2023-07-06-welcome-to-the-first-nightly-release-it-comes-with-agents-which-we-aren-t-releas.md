@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: e4ee5d59ad3905c2e426c6d99292d3eb4a12a3319fd38d77688971a95b134e35
+machine_hash: 3e8edfd4e43445ddb4eb0c2d3ea06a5cbd8a35c9f3fc8871b91136adeee3172b
 product: cursor
 product_name: Cursor
 record:
@@ -56,6 +56,8 @@ type: change
 # Agents, new docs
 
 **Cursor** · 2023-07-06 · [[Themes/agent-mode|Agent Mode]] · [Official source](https://cursor.com/changelog/0-2-44-nightly) · from [[Releases/Cursor/cursor-2023-07-06-0-2-44-nightly-https-cursor-com-changelog-0-2-44-nightly-3bedc80b|Agents, new docs]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -77,7 +79,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry among the 45 tracked products.
+- Earliest classified record among the 45 tracked products (unreviewed; not a capability launch date).
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -7,7 +7,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 1fee5cc1cc124120b22cccc0a8ae9105d314143ffa11404c91051199309b02f2
+machine_hash: 37afe705b83e9cdecd64e8b1d637b78af53a9c819c598361d1e8a3cd44a03d5e
 product: descript
 product_name: Descript
 record:
@@ -60,7 +60,7 @@ type: change
 <!-- chronolog:begin region="context" -->
 ## Also in this release
 
-- [[Changes/Descript/2021-11-16-pause-screen-recordings-on-macos|Pause screen recordings on macOS]] · Mobile and Desktop
+- [[Changes/Descript/2021-11-16-pause-screen-recordings-on-macos|Pause screen recordings on macOS]] · Multimodal Input
 - [[Changes/Descript/2021-11-16-custom-branding|Custom branding]] · Enterprise and Administration
 - [[Changes/Descript/2021-11-16-you-can-now-toggle-whether-your-published-pages-show-the-author-from-the-publish|Toggle whether your published pages show the author from the publish settings on the page]] · Other changes
 <!-- chronolog:end -->

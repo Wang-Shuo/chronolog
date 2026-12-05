@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 659c3d15dcb70fb8b090eb1df35dd90e06d4c43864312830e3eca173a2e48058
+machine_hash: d2d2a1e2556f6eb387b557830dff90ba4b4155ea61e4003b11d0673d3c304372
 product: open-webui
 product_name: Open WebUI
 record:
@@ -58,6 +58,8 @@ type: change
 # **🏷️ Tag Autocomplete**: Dropdown feature added for effortless chat tagging
 
 **Open WebUI** · 2024-03-31 · [[Themes/editor-experience|Editor Experience]] · [Official source](https://github.com/open-webui/open-webui/releases/tag/v0.1.116) · from [[Releases/Open WebUI/open-webui-2024-03-31-v0-1-116-github-149129164-4c8e7e16|v0.1.116]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -85,7 +87,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

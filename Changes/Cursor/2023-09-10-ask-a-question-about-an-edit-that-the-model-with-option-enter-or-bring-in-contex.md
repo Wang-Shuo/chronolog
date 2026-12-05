@@ -1,23 +1,23 @@
 ---
 card_id: cursor-2023-09-10-c91c4b
 date: '2023-09-10'
-description: 'Cursor · 2023-09-10 · Context Window: Ask a question about an edit that
+description: 'Cursor · 2023-09-10 · Model Support: Ask a question about an edit that
   the model with option+enter, or bring in context from the chat with @chat! An early…'
 diffusion:
-  first_in_tracked: '[[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click
-    to select a range]]'
+  first_in_tracked: '[[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We
+    made more improvements to the ChatGPT model!]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 1453
+  lag_days: 244
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
-  theme: context-window
+  theme: model-support
   tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 7d2020618cb9cc79bac875a6d2bbfc167f1ec35bee607a918d87a11d90b81832
+machine_hash: d3cc3702557e453cda5d496b63567bdb59db9bd719eb9788eadf49c43a80af1e
 product: cursor
 product_name: Cursor
 record:
@@ -42,28 +42,20 @@ record:
   slug: ask-a-question-about-an-edit-that-the-model-with-option-enter-or-bring-in-contex
   source_release: cursor-2023-09-10-0-10-4-nightly-https-cursor-com-changelog-0-10-4-nightly-5b4d809f
   source_type: cursor_changelog
-  theme: context-window
-  theme_matches:
-  - matched_terms:
-    - context
-    score: 50
-    theme: context-window
-  - matched_terms:
-    - model
-    score: 50
-    theme: model-support
-  theme_resolution: manual-semantic-rule-v1
+  theme: model-support
+  theme_resolution: semantic-boundary-review-v1
   title: Quick question and @chat in cmd+k
   type: change
 related_changes:
-- '[[Changes/Cursor/2023-08-26-have-the-advanced-context-button-show-up-for-non-git-repos|Advanced
-  Button]]'
-- '[[Changes/Cursor/2023-08-30-for-with-codebase-chats-you-can-now-see-the-codebase-context-that-cursor-shows-g|For
-  "with codebase" chats, you can now see the codebase context that Cursor shows GPT-4]]'
-- '[[Changes/Cursor/2023-09-08-long-files-in-chat|Long files in chat]]'
+- '[[Changes/Dify/2023-08-31-3-model-support-changes-in-0-3-19|3 Model Support changes
+  in 0.3.19]]'
+- '[[Changes/Ollama/2023-09-06-5-model-support-changes-in-v0-0-18|5 Model Support
+  changes in v0.0.18]]'
+- '[[Changes/Raycast/2023-09-06-ai-chat-now-inherits-model-and-creativity-when-opening-a-command-in-ai-chat|AI:
+  Chat now inherits model and creativity when opening a command in AI Chat]]'
 source_release: '[[Releases/Cursor/cursor-2023-09-10-0-10-4-nightly-https-cursor-com-changelog-0-10-4-nightly-5b4d809f|cursor-2023-09-10-0-10-4-nightly-https-cursor-com-changelog-0-10-4-nightly-5b4d809f]]'
 source_type: cursor_changelog
-theme: context-window
+theme: model-support
 title: Quick question and @chat in cmd+k
 type: change
 ---
@@ -71,7 +63,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # Quick question and @chat in cmd+k
 
-**Cursor** · 2023-09-10 · [[Themes/context-window|Context Window]] · [Official source](https://cursor.com/changelog/0-10-4-nightly) · from [[Releases/Cursor/cursor-2023-09-10-0-10-4-nightly-https-cursor-com-changelog-0-10-4-nightly-5b4d809f|Quick question and @chat in cmd+k]]
+**Cursor** · 2023-09-10 · [[Themes/model-support|Model Support]] · [Official source](https://cursor.com/changelog/0-10-4-nightly) · from [[Releases/Cursor/cursor-2023-09-10-0-10-4-nightly-https-cursor-com-changelog-0-10-4-nightly-5b4d809f|Quick question and @chat in cmd+k]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -85,16 +79,16 @@ type: change
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Context Window
+## Nearby in Model Support
 
-- Earlier: 2023-09-08 · Cursor · [[Changes/Cursor/2023-09-08-long-files-in-chat|Long files in chat]]
-- Later: 2023-09-28 · Dify · [[Changes/Dify/2023-09-28-feat-support-binding-context-var-by-garfielddai-in-https-github-com-langgenius-d|feat: support binding context var]]
+- Earlier: 2023-09-06 · Raycast · [[Changes/Raycast/2023-09-06-ai-chat-now-inherits-model-and-creativity-when-opening-a-command-in-ai-chat|AI: Chat now inherits model and creativity when opening a command in AI Chat]]
+- Later: 2023-09-11 · Ollama · [[Changes/Ollama/2023-09-11-ability-to-import-and-use-gguf-file-type-models|Ability to import and use GGUF file type models]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

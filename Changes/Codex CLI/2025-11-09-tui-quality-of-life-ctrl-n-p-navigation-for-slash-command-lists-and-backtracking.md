@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 8c5494d4d6b33583af07e5d237edfb4caf47696add1925a6d1f30ae0eddfd299
+machine_hash: b18224f043d8581771a795b439e74d1d19c51940858f12b0bb9aae1d196c5d2b
 product: codex-cli
 product_name: Codex CLI
 record:
@@ -39,6 +39,12 @@ record:
   source_release: codex-cli-2025-11-09-rust-v0-57-0-github-260963239-baa7573b
   source_type: github_releases
   theme: interface-experience
+  theme_review:
+    rationale: The archived excerpt supports this product/theme scope.
+    reviewed_on: '2026-11-10'
+    reviewer: Codex · archived-evidence semantic review
+    source_sha256: aecdeeab590b9ce5f8d320ff313003bf146aba6cfa74fe0fd631af0c25e366dc
+    theme: interface-experience
   title: 'TUI quality-of-life: ctrl-n/p navigation for slash command lists and backtracking…'
   type: change
 related_changes:
@@ -59,6 +65,8 @@ type: change
 # TUI quality-of-life: ctrl-n/p navigation for slash command lists and backtracking…
 
 **Codex CLI** · 2025-11-09 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://github.com/openai/codex/releases/tag/rust-v0.57.0) · from [[Releases/Codex CLI/codex-cli-2025-11-09-rust-v0-57-0-github-260963239-baa7573b|0.57.0]]
+
+Theme classification reviewed: 2026-11-10 · Codex · archived-evidence semantic review. This is not a capability launch-date review.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,7 +95,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: launch
-machine_hash: adcb607daed83f4ba4870e38b03a3a9dabb0d7d181c21a9546f11312b4ee3820
+machine_hash: 8713804d0b7087abe2c8b794aa14ff40c1164b02777e72d6c9702d219b3245e9
 product: replit
 product_name: Replit
 record:
@@ -66,6 +66,8 @@ type: change
 # Integrations
 
 **Replit** · 2024-12-27 · [[Themes/apps-integrations|Apps and Integrations]] · Launch · [Official source](https://docs.replit.com/updates/2024/12/27/changelog) · from [[Releases/Replit/replit-2024-12-27-2024-12-27-e5c636ef|Replit updates — 2024-12-27]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -79,9 +81,9 @@ type: change
 <!-- chronolog:begin region="context" -->
 ## Also in this release
 
-- [[Changes/Replit/2024-12-27-build-notifications|Build notifications]] · Voice and Audio
+- [[Changes/Replit/2024-12-27-build-notifications|Build notifications]] · Interface Experience
 - [[Changes/Replit/2024-12-27-agent-improvements|Agent improvements]] · Agent Mode
-- [[Changes/Replit/2024-12-27-replit-teams-updates|Replit Teams updates]] · Collaboration
+- [[Changes/Replit/2024-12-27-replit-teams-updates|Replit Teams updates]] · Mobile and Desktop
 - [[Changes/Replit/2024-12-27-database-polish|Database polish]] · Agent Mode
 - [[Changes/Replit/2024-12-27-teams-and-enterprise|Teams and Enterprise]] · Enterprise and Administration
 - [[Changes/Replit/2024-12-27-happy-holidays|Happy Holidays!]] · Other changes
@@ -97,7 +99,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

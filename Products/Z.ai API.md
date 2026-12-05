@@ -15,7 +15,7 @@ coverage:
 created: '2025-09-30'
 date: '2026-08-26'
 description: 'Z.ai API: 8 archived releases and 17 tracked changes.'
-machine_hash: e4c5bcfdf0a56b93d54636cdb53e58ff34007f6d8a6ff68d6ec2a511cf09779f
+machine_hash: a8937d97592f853fb803793d974c273bcf18049a19abc69b7ffa5ff78906d66b
 modified: '2026-08-26'
 product: zai-api
 product_name: Z.ai API
@@ -24,14 +24,12 @@ tags:
 - product
 title: Z.ai API
 top_themes:
-- reliability-performance
-- context-window
 - model-support
-- file-data
+- context-window
 - image-generation
-- automation-scheduling
+- agent-mode
 - safety-privacy
-- developer-workflow
+- file-data
 verbosity_baseline: 2.12
 ---
 
@@ -72,14 +70,13 @@ No reviewed eras assigned yet. The release archive below is chronological.
 
 ## Themes
 <!-- chronolog:begin region="themes" -->
-- [[Themes/context-window|Context Window]] · 4 cards · ████████████
-- [[Themes/reliability-performance|Reliability and Performance]] · 4 cards · ████████████
-- [[Themes/model-support|Model Support]] · 3 cards · █████████
-- [[Themes/file-data|Files and Data]] · 2 cards · ██████
-- [[Themes/automation-scheduling|Automation and Scheduling]] · 1 card · ███
-- [[Themes/developer-workflow|Developer Workflow]] · 1 card · ███
-- [[Themes/image-generation|Image Generation]] · 1 card · ███
-- [[Themes/safety-privacy|Safety and Privacy]] · 1 card · ███
+- [[Themes/model-support|Model Support]] · 7 cards · ████████████
+- [[Themes/context-window|Context Window]] · 4 cards · ███████
+- [[Themes/image-generation|Image Generation]] · 2 cards · ███
+- [[Themes/agent-mode|Agent Mode]] · 1 card · ██
+- [[Themes/file-data|Files and Data]] · 1 card · ██
+- [[Themes/safety-privacy|Safety and Privacy]] · 1 card · ██
+- Other changes · 1 card
 <!-- chronolog:end -->
 
 ## Recent releases
@@ -125,24 +122,24 @@ Acquisition details, how cards are made and known gaps: [[About]].
 
 - 2026-08-26 · Model Support: [[Changes/Z.ai API/2026-08-26-native-visual-capabilities-enable-the-model-to-observe-interfaces-rendering-resu|Native visual capabilities enable the model to observe interfaces, rendering…]]
 - 2026-08-26 · Files and Data: [[Changes/Z.ai API/2026-08-26-beyond-coding-supports-office-document-and-financial-research-workflows-autonomo|Beyond coding: Supports office document and financial research workflows…]]
-- 2026-08-18 · Developer Workflow: [[Changes/Z.ai API/2026-08-18-stronger-coding-capabilities-glm-5-3-delivers-a-significant-improvement-in-codin|Stronger Coding Capabilities]]
+- 2026-08-18 · Model Support: [[Changes/Z.ai API/2026-08-18-stronger-coding-capabilities-glm-5-3-delivers-a-significant-improvement-in-codin|Stronger Coding Capabilities]]
 - 2026-08-18 · Safety and Privacy: [[Changes/Z.ai API/2026-08-18-emergent-cybersecurity-capabilities-glm-5-3-matches-mythos-5-in-white-box-code-r|Emergent Cybersecurity Capabilities]]
 - 2026-06-16 · Context Window: [[Changes/Z.ai API/2026-06-16-significantly-improves-the-real-world-developer-experience-with-more-reliable-pr|Significantly improves the real-world developer experience, with more reliable…]]
 - 2026-06-16 · Context Window: [[Changes/Z.ai API/2026-06-16-supports-1m-lossless-context-significantly-improving-long-horizon-task-capabilit|Supports 1M lossless context, significantly improving long-horizon task capabilities…]]
-- 2026-06-16 · Reliability and Performance: [[Changes/Z.ai API/2026-06-16-achieves-open-source-sota-performance-on-coding-and-long-horizon-task-benchmarks|Achieves open-source SOTA performance on coding and long-horizon task benchmarks…]]
+- 2026-06-16 · Model Support: [[Changes/Z.ai API/2026-06-16-achieves-open-source-sota-performance-on-coding-and-long-horizon-task-benchmarks|Achieves open-source SOTA performance on coding and long-horizon task benchmarks…]]
 - 2026-04-07 · Model Support: [[Changes/Z.ai API/2026-04-07-it-demonstrates-stronger-engineering-intelligence-across-autonomous-planning-sus|It demonstrates stronger engineering intelligence across autonomous planning…]]
-- 2026-04-07 · Automation and Scheduling: [[Changes/Z.ai API/2026-04-07-designed-for-long-horizon-tasks-glm-5-1-can-work-independently-for-up-to-8-hours|Designed for long-horizon tasks, GLM-5.1 can work independently for up to 8 hours…]]
-- 2026-02-12 · Reliability and Performance: [[Changes/Z.ai API/2026-02-12-designed-for-complex-system-engineering-and-long-range-agent-tasks-glm-5-shifts|Designed for complex system engineering and long-range Agent tasks, GLM-5 shifts…]]
+- 2026-04-07 · Agent Mode: [[Changes/Z.ai API/2026-04-07-designed-for-long-horizon-tasks-glm-5-1-can-work-independently-for-up-to-8-hours|Designed for long-horizon tasks, GLM-5.1 can work independently for up to 8 hours…]]
+- 2026-02-12 · Model Support: [[Changes/Z.ai API/2026-02-12-designed-for-complex-system-engineering-and-long-range-agent-tasks-glm-5-shifts|Designed for complex system engineering and long-range Agent tasks, GLM-5 shifts…]]
 - 2026-02-12 · Model Support: [[Changes/Z.ai API/2026-02-12-it-directly-benchmarks-against-claude-opus-4-5-in-code-logic-density-and-systems|It directly benchmarks against Claude Opus 4.5 in code-logic density…]]
-- 2026-01-14 · Reliability and Performance: [[Changes/Z.ai API/2026-01-14-the-update-significantly-enhances-performance-in-knowledge-intensive-scenarios-w|The update significantly enhances performance in knowledge-intensive scenarios…]]
+- 2026-01-14 · Image Generation: [[Changes/Z.ai API/2026-01-14-the-update-significantly-enhances-performance-in-knowledge-intensive-scenarios-w|The update significantly enhances performance in knowledge-intensive scenarios…]]
 - 2026-01-14 · Image Generation: [[Changes/Z.ai API/2026-01-14-we-ve-launched-glm-image-a-state-of-the-art-image-generation-model-built-on-a-mu|We’ve launched GLM-Image, a state-of-the-art image generation model built…]]
 
 **2025** · 4 cards
 
-- 2025-12-22 · Files and Data: [[Changes/Z.ai API/2025-12-22-the-update-brings-open-source-sota-performance-on-major-coding-and-reasoning-ben|The update brings open-source SOTA performance on major coding and reasoning…]]
+- 2025-12-22 · Other changes: [[Changes/Z.ai API/2025-12-22-the-update-brings-open-source-sota-performance-on-major-coding-and-reasoning-ben|The update brings open-source SOTA performance on major coding and reasoning…]]
 - 2025-12-22 · Context Window: [[Changes/Z.ai API/2025-12-22-we-ve-released-glm-4-7-our-foundation-model-with-significant-improvements-in-cod|We’ve released GLM-4.7, our foundation model with significant improvements…]]
 - 2025-09-30 · Context Window: [[Changes/Z.ai API/2025-09-30-the-update-also-expands-the-context-window-to-200k-improving-its-ability-to-hand|The update also expands the context window to 200K, improving its ability to handle…]]
-- 2025-09-30 · Reliability and Performance: [[Changes/Z.ai API/2025-09-30-we-ve-launched-glm-4-6-the-flagship-coding-model-showcasing-enhanced-performance|We’ve launched GLM-4.6, the flagship coding model, showcasing enhanced performance…]]
+- 2025-09-30 · Model Support: [[Changes/Z.ai API/2025-09-30-we-ve-launched-glm-4-6-the-flagship-coding-model-showcasing-enhanced-performance|We’ve launched GLM-4.6, the flagship coding model, showcasing enhanced performance…]]
 
 </details>
 <!-- chronolog:end -->

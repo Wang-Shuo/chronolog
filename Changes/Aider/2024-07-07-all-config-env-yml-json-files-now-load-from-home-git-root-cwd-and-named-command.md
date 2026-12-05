@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: b9bc4c7fa4f7825664c8a00b1a523de3649982b4c4ceac3d4f6d69e647f9e859
+machine_hash: e322aab37cda5b293320ddee683b98730e07d4ad92489906ec58385e1970d0dd
 product: aider
 product_name: Aider
 record:
@@ -61,6 +61,8 @@ type: change
 # All config/env/yml/json files now load from home, git root, cwd and named command…
 
 **Aider** · 2024-07-07 · [[Themes/developer-workflow|Developer Workflow]] · [Official source](https://github.com/Aider-AI/aider/releases/tag/v0.43.0) · from [[Releases/Aider/aider-2024-07-07-v0-43-0-github-164297468-f52d3cbd|Aider v0.43.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,7 +88,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
+- Earliest classified record in the tracked set (unreviewed): 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

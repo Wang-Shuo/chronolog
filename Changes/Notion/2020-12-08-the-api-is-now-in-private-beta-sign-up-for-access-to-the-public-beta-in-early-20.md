@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: d887939b32c15815a5abad3e2ce337561838ae41452b4c9adac4e4d02f30a6ba
+machine_hash: 9111ddfb144ed665556a18e4c582673340239a17a5012632277d83623fff9833
 product: notion
 product_name: Notion
 record:
@@ -57,10 +57,10 @@ record:
   title: The API is now in private beta!
   type: change
 related_changes:
+- '[[Changes/Raycast/2020-08-17-quick-actions-got-more-responsive-in-jira-lists-to-allow-faster-transitioning-of|Quick
+  actions got more responsive in Jira lists to allow faster transitioning…]]'
 - '[[Changes/Raycast/2020-09-02-improved-the-scrolling-performance-in-jira-lists|Improved
   the scrolling performance in Jira lists]]'
-- '[[Changes/Raycast/2020-10-16-improved-performance-of-the-root-search|Improved performance
-  of the root search]]'
 - '[[Changes/Descript/2020-11-10-we-ve-now-increased-the-maximum-playback-speed-from-2x-to-3x|Increased
   playback speed]]'
 source_release: '[[Releases/Notion/notion-2020-12-08-https-www-notion-com-releases-2020-12-08-3b9fce38|notion-2020-12-08-https-www-notion-com-releases-2020-12-08-3b9fce38]]'
@@ -74,6 +74,8 @@ type: change
 # The API is now in private beta!
 
 **Notion** · 2020-12-08 · [[Themes/reliability-performance|Reliability and Performance]] · Launch · [Official source](https://www.notion.com/releases/2020-12-08) · from [[Releases/Notion/notion-2020-12-08-https-www-notion-com-releases-2020-12-08-3b9fce38|API private beta 🙊]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -102,7 +104,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

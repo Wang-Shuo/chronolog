@@ -13,7 +13,7 @@ coverage:
 created: '2024-02-23'
 date: '2026-11-03'
 description: 'Open WebUI: 178 archived releases and 1284 tracked changes.'
-machine_hash: eeacc930b2f86eef02b06dc008aa80b9f9cd816f5b5a4ec6317dda74eee57412
+machine_hash: 6e8d0bf738bbc4874e7470b2d2e91dba0502e1238f7f9a99a6517e94c20b38ed
 modified: '2026-11-03'
 product: open-webui
 product_name: Open WebUI
@@ -86,15 +86,15 @@ No reviewed eras assigned yet. The release archive below is chronological.
 
 ## Themes
 <!-- chronolog:begin region="themes" -->
-- [[Themes/model-support|Model Support]] · 115 cards · ████████████
-- [[Themes/reliability-performance|Reliability and Performance]] · 101 cards · ███████████
-- [[Themes/interface-experience|Interface Experience]] · 86 cards · █████████
+- [[Themes/model-support|Model Support]] · 114 cards · ████████████
+- [[Themes/reliability-performance|Reliability and Performance]] · 104 cards · ███████████
+- [[Themes/interface-experience|Interface Experience]] · 85 cards · █████████
 - [[Themes/safety-privacy|Safety and Privacy]] · 72 cards · ████████
 - [[Themes/account-access|Account and Access]] · 70 cards · ███████
 - [[Themes/file-data|Files and Data]] · 66 cards · ███████
-- [[Themes/apps-integrations|Apps and Integrations]] · 62 cards · ██████
+- [[Themes/apps-integrations|Apps and Integrations]] · 62 cards · ███████
 - [[Themes/editor-experience|Editor Experience]] · 57 cards · ██████
-- Other changes · 154 cards
+- Other changes · 158 cards
 <!-- chronolog:end -->
 
 ## Recent releases
@@ -344,7 +344,7 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2026-10-29 · Collaboration: [[Changes/Open WebUI/2026-10-29-knowledge-base-api-responses-trimmed-adding-updating-or-removing-knowledge-base|📃 Knowledge base API responses trimmed. Adding, updating or removing knowledge…]]
 - 2026-10-29 · Agent Mode: [[Changes/Open WebUI/2026-10-29-photos-for-sub-agents-models-can-now-hand-a-photo-attached-in-the-chat-to-a-sub|🤖 Photos for sub-agents. Models can now hand a photo attached in the chat…]]
 - 2026-10-29 · Automation and Scheduling: [[Changes/Open WebUI/2026-10-29-2-automation-and-scheduling-changes-in-v0-12-5|2 Automation and Scheduling changes in v0.12.5]]
-- 2026-10-29 · Memory and Personalization: [[Changes/Open WebUI/2026-10-29-2-memory-and-personalization-changes-in-v0-12-5|2 Memory and Personalization changes in v0.12.5]]
+- 2026-10-29 · Other changes: [[Changes/Open WebUI/2026-10-29-2-memory-and-personalization-changes-in-v0-12-5|2 other changes in v0.12.5]]
 - 2026-10-29 · Context Window: [[Changes/Open WebUI/2026-10-29-provider-details-for-models-administrators-editing-a-model-now-see-a-provider-de|📇 Provider details for models. Administrators editing a model now see a Provider…]]
 - 2026-10-29 · Accessibility and Localization: [[Changes/Open WebUI/2026-10-29-improved-ui-accessibility-screen-reader-and-keyboard-users-can-now-move-through|♿ Improved UI accessibility. Screen reader and keyboard users can now move…]]
 - 2026-10-25 · Search and Browsing: [[Changes/Open WebUI/2026-10-25-web-search-settings-save-admins-can-now-save-web-search-settings-such-as-the-web|🌍 Web Search settings save. Admins can now save Web Search settings such…]]
@@ -498,7 +498,7 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2026-07-27 · Account and Access: [[Changes/Open WebUI/2026-07-27-15-account-and-access-changes-in-v0-11-0|15 Account and Access changes in v0.11.0]]
 - 2026-07-27 · Multimodal Input: [[Changes/Open WebUI/2026-07-27-media-types-an-extraction-engine-may-handle-administrators-can-now-list-which-im|🖼️ Media types an extraction engine may handle. Administrators can now list…]]
 - 2026-07-27 · Agent Mode: [[Changes/Open WebUI/2026-07-27-sub-agents-administrators-can-now-enable-sub-agents-which-let-a-model-hand-parts|🤖 Sub-agents. Administrators can now enable sub-agents, which let a model hand…]]
-- 2026-07-27 · Memory and Personalization: [[Changes/Open WebUI/2026-07-27-7-memory-and-personalization-changes-in-v0-11-0|7 Memory and Personalization changes in v0.11.0]]
+- 2026-07-27 · Other changes: [[Changes/Open WebUI/2026-07-27-7-memory-and-personalization-changes-in-v0-11-0|7 other changes in v0.11.0]]
 - 2026-07-27 · Interface Experience: [[Changes/Open WebUI/2026-07-27-19-interface-experience-changes-in-v0-11-0|19 Interface Experience changes in v0.11.0]]
 - 2026-07-27 · Developer Workflow: [[Changes/Open WebUI/2026-07-27-62-developer-workflow-changes-in-v0-11-0|62 Developer Workflow changes in v0.11.0]]
 - 2026-07-27 · Voice and Audio: [[Changes/Open WebUI/2026-07-27-4-voice-and-audio-changes-in-v0-11-0|4 Voice and Audio changes in v0.11.0]]
@@ -533,7 +533,7 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2026-06-29 · Model Support: [[Changes/Open WebUI/2026-06-29-25-model-support-changes-in-v0-10-0|25 Model Support changes in v0.10.0]]
 - 2026-06-29 · Search and Browsing: [[Changes/Open WebUI/2026-06-29-8-search-and-browsing-changes-in-v0-10-0|8 Search and Browsing changes in v0.10.0]]
 - 2026-06-29 · Enterprise and Administration: [[Changes/Open WebUI/2026-06-29-scim-sync-can-t-demote-an-admin-a-scim-provisioning-sync-that-marks-a-user-inact|🛟 SCIM sync can't demote an admin. A SCIM provisioning sync that marks a user…]]
-- 2026-06-29 · Agent Mode: [[Changes/Open WebUI/2026-06-29-client-user-agent-forwarded-to-model-backends-the-browser-s-user-agent-is-now-pa|🪪 Client User-Agent forwarded to model backends. The browser's User-Agent is now…]]
+- 2026-06-29 · Reliability and Performance: [[Changes/Open WebUI/2026-06-29-client-user-agent-forwarded-to-model-backends-the-browser-s-user-agent-is-now-pa|🪪 Client User-Agent forwarded to model backends. The browser's User-Agent is now…]]
 - 2026-06-29 · Collaboration: [[Changes/Open WebUI/2026-06-29-4-collaboration-changes-in-v0-10-0|4 Collaboration changes in v0.10.0]]
 - 2026-06-29 · Interface Experience: [[Changes/Open WebUI/2026-06-29-14-interface-experience-changes-in-v0-10-0|14 Interface Experience changes in v0.10.0]]
 - 2026-06-29 · Voice and Audio: [[Changes/Open WebUI/2026-06-29-3-voice-and-audio-changes-in-v0-10-0|3 Voice and Audio changes in v0.10.0]]
@@ -561,7 +561,7 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2026-06-01 · Other changes: [[Changes/Open WebUI/2026-06-01-20-other-changes-in-v0-9-6|20 other changes in v0.9.6]]
 - 2026-06-01 · Automation and Scheduling: [[Changes/Open WebUI/2026-06-01-bulk-enable-or-disable-automations-automations-can-now-be-enabled-or-disabled-in|🔘 Bulk enable or disable automations. Automations can now be enabled or disabled…]]
 - 2026-05-10 · Account and Access: [[Changes/Open WebUI/2026-05-10-redirect-based-ssrf-protection-all-outbound-http-requests-now-block-3xx-redirect|🛡️ Redirect-based SSRF protection. All outbound HTTP requests now block 3xx…]]
-- 2026-05-10 · Model Support: [[Changes/Open WebUI/2026-05-10-3-model-support-changes-in-v0-9-5|3 Model Support changes in v0.9.5]]
+- 2026-05-10 · Other changes: [[Changes/Open WebUI/2026-05-10-3-model-support-changes-in-v0-9-5|3 other changes in v0.9.5]]
 - 2026-05-10 · Other changes: [[Changes/Open WebUI/2026-05-10-6-other-changes-in-v0-9-5|6 other changes in v0.9.5]]
 - 2026-05-10 · Context Window: [[Changes/Open WebUI/2026-05-10-file-ownership-in-folder-and-knowledge-attachments-attaching-files-to-folders-or|🔐 File ownership in folder and knowledge attachments. Attaching files to folders…]]
 - 2026-05-10 · Interface Experience: [[Changes/Open WebUI/2026-05-10-2-interface-experience-changes-in-v0-9-5|2 Interface Experience changes in v0.9.5]]
@@ -604,7 +604,7 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2026-04-21 · Interface Experience: [[Changes/Open WebUI/2026-04-21-17-interface-experience-changes-in-v0-9-0|17 Interface Experience changes in v0.9.0]]
 - 2026-04-21 · Mobile and Desktop: [[Changes/Open WebUI/2026-04-21-2-mobile-and-desktop-changes-in-v0-9-0|2 Mobile and Desktop changes in v0.9.0]]
 - 2026-04-21 · Other changes: [[Changes/Open WebUI/2026-04-21-2-other-changes-in-v0-9-1|2 other changes in v0.9.1]]
-- 2026-04-21 · Memory and Personalization: [[Changes/Open WebUI/2026-04-21-7-memory-and-personalization-changes-in-v0-9-0|7 Memory and Personalization changes in v0.9.0]]
+- 2026-04-21 · Other changes: [[Changes/Open WebUI/2026-04-21-7-memory-and-personalization-changes-in-v0-9-0|7 other changes in v0.9.0]]
 - 2026-04-21 · Automation and Scheduling: [[Changes/Open WebUI/2026-04-21-8-automation-and-scheduling-changes-in-v0-9-0|8 Automation and Scheduling changes in v0.9.0]]
 - 2026-04-21 · Developer Workflow: [[Changes/Open WebUI/2026-04-21-46-developer-workflow-changes-in-v0-9-0|46 Developer Workflow changes in v0.9.0]]
 - 2026-04-21 · Apps and Integrations: [[Changes/Open WebUI/2026-04-21-4-apps-and-integrations-changes-in-v0-9-0|4 Apps and Integrations changes in v0.9.0]]
@@ -649,7 +649,7 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2026-03-08 · Model Support: [[Changes/Open WebUI/2026-03-08-9-model-support-changes-in-v0-8-9|9 Model Support changes in v0.8.9]]
 - 2026-03-08 · Reliability and Performance: [[Changes/Open WebUI/2026-03-08-13-reliability-and-performance-changes-in-v0-8-9|13 Reliability and Performance changes in v0.8.9]]
 - 2026-03-08 · Automation and Scheduling: [[Changes/Open WebUI/2026-03-08-artifacts-reactive-loop-fix-fixed-an-infinite-reactive-loop-in-chat-when-artifac|♾️ Artifacts reactive loop fix. Fixed an infinite reactive loop in chat…]]
-- 2026-03-08 · Memory and Personalization: [[Changes/Open WebUI/2026-03-08-system-metrics-via-opentelemetry-administrators-can-now-monitor-python-runtime-a|📡 System metrics via OpenTelemetry. Administrators can now monitor Python…]]
+- 2026-03-08 · Reliability and Performance: [[Changes/Open WebUI/2026-03-08-system-metrics-via-opentelemetry-administrators-can-now-monitor-python-runtime-a|📡 System metrics via OpenTelemetry. Administrators can now monitor Python…]]
 - 2026-03-08 · Other changes: [[Changes/Open WebUI/2026-03-08-14-other-changes-in-v0-8-9|14 other changes in v0.8.9]]
 - 2026-03-08 · Editor Experience: [[Changes/Open WebUI/2026-03-08-open-terminal-html-editing-users-can-now-edit-html-source-files-in-open-terminal|✏️ Open Terminal HTML editing. Users can now edit HTML source files in Open…]]
 - 2026-03-08 · Search and Browsing: [[Changes/Open WebUI/2026-03-08-2-search-and-browsing-changes-in-v0-8-9|2 Search and Browsing changes in v0.8.9]]
@@ -1007,7 +1007,7 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2025-07-19 · Safety and Privacy: [[Changes/Open WebUI/2025-07-19-2-safety-and-privacy-changes-in-v0-6-17|2 Safety and Privacy changes in v0.6.17]]
 - 2025-07-19 · Collaboration: [[Changes/Open WebUI/2025-07-19-user-group-add-remove-endpoints-effortlessly-add-or-remove-users-from-groups-wit|👥 User Group Add/Remove Endpoints]]
 - 2025-07-19 · Enterprise and Administration: [[Changes/Open WebUI/2025-07-19-traceability-with-log-trace-and-span-ids-each-log-entry-now-carries-detailed-tra|🏷️ Traceability with Log Trace and Span IDs]]
-- 2025-07-19 · Context Window: [[Changes/Open WebUI/2025-07-19-chat-preview-in-search-when-searching-chats-instantly-preview-results-in-context|🔎 Chat Preview in Search]]
+- 2025-07-19 · Collaboration: [[Changes/Open WebUI/2025-07-19-chat-preview-in-search-when-searching-chats-instantly-preview-results-in-context|🔎 Chat Preview in Search]]
 - 2025-07-19 · Search and Browsing: [[Changes/Open WebUI/2025-07-19-file-deletion-now-removes-related-vector-data-when-files-are-deleted-from-storag|🧑💻 File Deletion Now Removes Related Vector Data]]
 - 2025-07-19 · Reliability and Performance: [[Changes/Open WebUI/2025-07-19-2-reliability-and-performance-changes-in-v0-6-17|2 Reliability and Performance changes in v0.6.17]]
 - 2025-07-19 · Other changes: [[Changes/Open WebUI/2025-07-19-10-other-changes-in-v0-6-17|10 other changes in v0.6.17]]
@@ -1273,7 +1273,7 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2024-12-26 · Other changes: [[Changes/Open WebUI/2024-12-26-5-other-changes-in-v0-5-1|5 other changes in v0.5.1]]
 - 2024-12-26 · Image Generation: [[Changes/Open WebUI/2024-12-26-image-generation-error-fixed-the-issue-causing-get-automatic1111-api-auth-errors|🖼️ Image Generation Error]]
 - 2024-12-25 · Account and Access: [[Changes/Open WebUI/2024-12-25-oauth-management-for-user-groups-enable-group-level-management-via-oauth-integra|🛠️ OAuth Management for User Groups]]
-- 2024-12-25 · Interface Experience: [[Changes/Open WebUI/2024-12-25-quick-screen-capture-button-effortlessly-capture-your-screen-with-a-single-click|📸 Quick Screen Capture Button]]
+- 2024-12-25 · Multimodal Input: [[Changes/Open WebUI/2024-12-25-quick-screen-capture-button-effortlessly-capture-your-screen-with-a-single-click|📸 Quick Screen Capture Button]]
 - 2024-12-25 · Reliability and Performance: [[Changes/Open WebUI/2024-12-25-2-reliability-and-performance-changes-in-v0-5-0|2 Reliability and Performance changes in v0.5.0]]
 - 2024-12-25 · Agent Mode: [[Changes/Open WebUI/2024-12-25-true-asynchronous-chat-support-create-chats-navigate-away-and-return-anytime-wit|💬 True Asynchronous Chat Support]]
 - 2024-12-25 · Apps and Integrations: [[Changes/Open WebUI/2024-12-25-notification-webhook-integration-get-alerts-via-webhooks-even-when-your-tab-is-c|🌐 Notification Webhook Integration]]
@@ -1412,7 +1412,7 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2024-09-04 · Apps and Integrations: [[Changes/Open WebUI/2024-09-04-automatic-rewrite-of-import-statements-in-tools-functions-tool-and-function-scri|🔄 Automatic Rewrite of Import Statements in Tools & Functions]]
 - 2024-09-04 · Search and Browsing: [[Changes/Open WebUI/2024-09-04-2-search-and-browsing-changes-in-v0-3-17|2 Search and Browsing changes in v0.3.17]]
 - 2024-09-04 · Editor Experience: [[Changes/Open WebUI/2024-09-04-missing-chat-completion-response-headers-ensured-proper-return-of-proxied-respon|🔄 Missing Chat Completion Response Headers]]
-- 2024-09-04 · Agent Mode: [[Changes/Open WebUI/2024-09-04-user-agent-in-comfyui-added-default-headers-in-comfyui-to-fix-access-issues-impr|🛠️ User Agent in ComfyUI]]
+- 2024-09-04 · Reliability and Performance: [[Changes/Open WebUI/2024-09-04-user-agent-in-comfyui-added-default-headers-in-comfyui-to-fix-access-issues-impr|🛠️ User Agent in ComfyUI]]
 - 2024-09-04 · Safety and Privacy: [[Changes/Open WebUI/2024-09-04-dependency-updates-updated-several-backend-dependencies-like-aiohttp-authlib-duc|🚧 Dependency Updates]]
 - 2024-09-04 · Reliability and Performance: [[Changes/Open WebUI/2024-09-04-websocket-connection-prioritization-modified-socket-io-configuration-to-prefer-w|🔗 Websocket Connection Prioritization]]
 - 2024-09-04 · Accessibility and Localization: [[Changes/Open WebUI/2024-09-04-accessibility-enhancements-added-missing-aria-labels-for-buttons-improving-acces|🎭 Accessibility Enhancements]]

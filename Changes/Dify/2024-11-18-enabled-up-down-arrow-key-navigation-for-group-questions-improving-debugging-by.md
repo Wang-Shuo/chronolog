@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 8df7baa69f099f1ecbdab2e45824ad7b26bff281ab11ae5172715237abafbbb8
+machine_hash: 54aed79059373f76222845ceec677ba299b032a0e5dd0b601b2b67a2c1d96e98
 product: dify
 product_name: Dify
 record:
@@ -69,6 +69,8 @@ type: change
 # Enabled up/down arrow key navigation for group questions, improving debugging…
 
 **Dify** · 2024-11-18 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://github.com/langgenius/dify/releases/tag/0.11.2) · from [[Releases/Dify/dify-2024-11-18-0-11-2-github-185892448-8c6602e8|v0.11.2]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -98,7 +100,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

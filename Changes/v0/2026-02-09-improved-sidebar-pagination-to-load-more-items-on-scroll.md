@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: ceb85b72c179ffd05c1466d40690d0b3b7dedc50f0491336c82a8fe79c43b626
+machine_hash: 1b1dd959c115e36a222da796618f3aaa3c7a0bf7537efd114f0512ce50ef6e88
 product: v0
 product_name: v0
 record:
@@ -41,8 +41,8 @@ record:
   title: Improved sidebar pagination to load more items on scroll
   type: change
 related_changes:
-- '[[Changes/Claude Code/2026-02-06-2-interface-experience-changes-in-v2-1-33|2 Interface
-  Experience changes in v2.1.33]]'
+- '[[Changes/Devin/2026-02-06-enterprise-organization-selection|Enterprise Organization
+  Selection]]'
 - '[[Changes/Raycast/2026-02-06-run-added-shell-selection-cmd-powershell-etc-when-creating-or-editing-custom-run|Run
   : Added shell selection (CMD, PowerShell, etc.) when creating or editing custom…]]'
 - '[[Changes/ElevenLabs/2026-02-09-user-interface|User Interface]]'
@@ -57,6 +57,8 @@ type: change
 # Improved sidebar pagination to load more items on scroll
 
 **v0** · 2026-02-09 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://v0.app/changelog#2026-02-09) · from [[Releases/v0/v0-2026-02-09-2026-02-09-4b81b7a2|Bug fixes and improvements for Feb 9th]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -82,7 +84,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

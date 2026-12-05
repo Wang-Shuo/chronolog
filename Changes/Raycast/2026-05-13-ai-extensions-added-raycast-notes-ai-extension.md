@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 7a71f058cf55d1342f06207b78aebc7ebc45d2fc3b473a781c7e93552f5380e2
+machine_hash: f9c16d01092f593443a2b1de4e8ee07900cd18eb4c6429e548db61fe2b218c5d
 product: raycast
 product_name: Raycast
 record:
@@ -43,9 +43,10 @@ record:
   title: 'AI Extensions : Added Raycast Notes AI Extension'
   type: change
 related_changes:
+- '[[Changes/Cursor/2026-05-13-improved-mcp-auth-token-lifecycle-handling|Improved
+  MCP auth token lifecycle handling]]'
 - '[[Changes/Devin/2026-05-13-mcp-multiline-environment-variables|MCP Multiline Environment
   Variables]]'
-- '[[Changes/ElevenLabs/2026-05-13-sdk-releases|SDK Releases]]'
 - '[[Changes/HeyGen/2026-05-13-getting-started-is-easy-go-to-codex-click-on-plugins-type-in-heygen-and-click-ad|Getting
   started is easy]]'
 source_release: '[[Releases/Raycast/raycast-2026-05-13-macos-0-59-22d48e4c|raycast-2026-05-13-macos-0-59-22d48e4c]]'
@@ -59,6 +60,8 @@ type: change
 # AI Extensions : Added Raycast Notes AI Extension
 
 **Raycast** · 2026-05-13 · [[Themes/apps-integrations|Apps and Integrations]] · [Official source](https://www.raycast.com/changelog/macos/0-59) · from [[Releases/Raycast/raycast-2026-05-13-macos-0-59-22d48e4c|Raycast macos 0.59]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -90,7 +93,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

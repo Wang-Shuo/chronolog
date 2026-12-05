@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 482a6b1599dba207fcd46679d8529c7ed90addb2a7d23044e79983755b95a509
+machine_hash: 78dedb45ec9af2257032a135c22225c464eac63d00db002cc241383518871c4b
 product: aider
 product_name: Aider
 record:
@@ -60,6 +60,8 @@ type: change
 # Automatically summarize chat history to avoid exhausting context window
 
 **Aider** · 2023-08-08 · [[Themes/context-window|Context Window]] · [Official source](https://github.com/Aider-AI/aider/releases/tag/v0.11.1) · from [[Releases/Aider/aider-2023-08-08-v0-11-1-github-115635796-6f17bbc9|v0.11.1]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -85,7 +87,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

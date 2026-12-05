@@ -1,23 +1,23 @@
 ---
 card_id: wispr-flow-2026-06-10-9da119
 date: '2026-06-10'
-description: 'Wispr Flow · 2026-06-10 · Mobile and Desktop: We had two separate issues
+description: 'Wispr Flow · 2026-06-10 · Voice and Audio: We had two separate issues
   over the past two weeks:'
 diffusion:
-  first_in_tracked: '[[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command
-    + R to insert a speaker label (ctrl + R on Windows)]]'
+  first_in_tracked: '[[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support
+    for Inline Notes]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 2768
+  lag_days: 2893
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
-  theme: mobile-desktop
+  theme: voice
   tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 152a790bfb18d2671abf8288bdbb6d349e09b6a56b9a589cf39be8413b735c6c
+machine_hash: d33fd47cfb1ee99b15feb4033d6e19390eeee127e7d2e072237cd9e792a94c4b
 product: wispr-flow
 product_name: Wispr Flow
 record:
@@ -46,18 +46,19 @@ record:
   slug: what-went-wrong-desktop
   source_release: wispr-flow-2026-06-10-2026-06-10-11cd5a10
   source_type: wispr_flow_changelog
-  theme: mobile-desktop
+  theme: voice
+  theme_resolution: semantic-boundary-review-v1
   title: What went wrong (Desktop)
   type: change
 related_changes:
-- '[[Changes/Wispr Flow/2026-06-10-see-the-flow-hub-in-four-new-languages-desktop|See
-  the Flow Hub in four new languages (Desktop)]]'
-- '[[Changes/Wispr Flow/2026-06-10-what-we-re-doing-about-it-desktop|What we''re doing
-  about it (Desktop)]]'
-- '[[Changes/Wispr Flow/2026-06-10-stay-updated-desktop|Stay updated (Desktop)]]'
+- '[[Changes/ElevenLabs/2026-06-08-packages|Packages]]'
+- '[[Changes/HeyGen/2026-06-08-unlike-most-video-tools-which-cut-the-audio-and-leave-the-video-jumping-at-every|Unlike
+  most video tools, which cut the audio and leave the video jumping at every…]]'
+- '[[Changes/AnythingLLM/2026-06-09-feat-add-server-side-speech-to-text-with-openai-provider-by-shatfield4-in-https|feat:
+  add server-side speech-to-text with OpenAI provider]]'
 source_release: '[[Releases/Wispr Flow/wispr-flow-2026-06-10-2026-06-10-11cd5a10|wispr-flow-2026-06-10-2026-06-10-11cd5a10]]'
 source_type: wispr_flow_changelog
-theme: mobile-desktop
+theme: voice
 title: What went wrong (Desktop)
 type: change
 ---
@@ -65,7 +66,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # What went wrong (Desktop)
 
-**Wispr Flow** · 2026-06-10 · [[Themes/mobile-desktop|Mobile and Desktop]] · Launch · [Official source](https://wisprflow.ai/whats-new#june-10-2026-reliability-and-localization) · from [[Releases/Wispr Flow/wispr-flow-2026-06-10-2026-06-10-11cd5a10|Wispr Flow updates — 2026-06-10]]
+**Wispr Flow** · 2026-06-10 · [[Themes/voice|Voice and Audio]] · Launch · [Official source](https://wisprflow.ai/whats-new#june-10-2026-reliability-and-localization) · from [[Releases/Wispr Flow/wispr-flow-2026-06-10-2026-06-10-11cd5a10|Wispr Flow updates — 2026-06-10]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -90,16 +93,16 @@ type: change
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Mobile and Desktop
+## Nearby in Voice and Audio
 
-- Earlier: 2026-06-10 · OpenCode · [[Changes/OpenCode/2026-06-10-8-mobile-and-desktop-changes-in-v1-17-0|8 Mobile and Desktop changes in v1.17.0]]
-- Later: 2026-06-13 · GitHub Copilot CLI · [[Changes/GitHub Copilot CLI/2026-06-13-git-commands-no-longer-flash-a-console-window-on-windows|Git commands no longer flash a console window on Windows]]
+- Earlier: 2026-06-09 · AnythingLLM · [[Changes/AnythingLLM/2026-06-09-feat-add-server-side-speech-to-text-with-openai-provider-by-shatfield4-in-https|feat: add server-side speech-to-text with OpenAI provider]]
+- Later: 2026-06-11 · Descript · [[Changes/Descript/2026-06-11-transcription|Transcription]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

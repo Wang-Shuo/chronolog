@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: dde5f0ef6c06646b0ebfc37c4d0e3421165ccec5e0c611fd7959bd880c96eed3
+machine_hash: 9617153edcf756680f767b734f2208919b38559c43b5fbeea9b56368e8147f8d
 product: v0
 product_name: v0
 record:
@@ -71,6 +71,8 @@ type: change
 # If you prefer the typical Git workflow, you can still create and merge pull requests…
 
 **v0** · 2026-09-01 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://v0.app/changelog#2026-09-01) · from [[Releases/v0/v0-2026-09-01-2026-09-01-13cb07e2|Publish GitHub projects in one step]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -106,7 +108,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

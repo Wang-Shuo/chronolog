@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: launch
-machine_hash: ba5b2174efafc49557c3dd0c6576eb683497813b7b2bd2ddbadd8e5bf87cf7a2
+machine_hash: 0f9a9ef4feb6d6c0f38e6e9b7d2424fe6d5683dbb23a757db49138eb799a0ad6
 product: elevenlabs
 product_name: ElevenLabs
 record:
@@ -58,6 +58,8 @@ type: change
 # WebSocket Events
 
 **ElevenLabs** · 2025-10-07 · [[Themes/agent-mode|Agent Mode]] · Launch · [Official source](https://elevenlabs.io/docs/changelog/2025/10/7) · from [[Releases/ElevenLabs/elevenlabs-2025-10-07-2025-10-07-a74f7acb|ElevenLabs updates — 2025-10-07]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -75,7 +77,6 @@ type: change
 - [[Changes/ElevenLabs/2025-10-07-python-sdk|Python SDK]] · Apps and Integrations
 - [[Changes/ElevenLabs/2025-10-07-agents-platform-821aa5|Agents Platform]] · Agent Mode
 - [[Changes/ElevenLabs/2025-10-07-new-llm-models|New LLM Models]] · Model Support
-- [[Changes/ElevenLabs/2025-10-07-sdk-releases|SDK Releases]] · Apps and Integrations
 - [[Changes/ElevenLabs/2025-10-07-voice-management-a4407c|Voice Management]] · Voice and Audio
 - [[Changes/ElevenLabs/2025-10-07-agents-platform-f78196|Agents Platform]] · Agent Mode
 - [[Changes/ElevenLabs/2025-10-07-mcp-server|MCP Server]] · Apps and Integrations
@@ -91,7 +92,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

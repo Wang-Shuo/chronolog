@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 4ab70bce2dad7524bcb695a7899ae06b4e10d57b39da63640f1b179d3b42f28f
+machine_hash: 02c79ad7204f5238d8d6f6e793c78dc7993f75347fd238fa59ee50ee6eab1b6b
 product: granola
 product_name: Granola
 record:
@@ -43,8 +43,8 @@ record:
   title: 'What''s New: January 16, 2026'
   type: change
 related_changes:
-- '[[Changes/Dify/2026-01-15-redirect-after-login-we-ve-sorted-out-the-login-redirects-to-bring-you-back-to-y|Redirect
-  After Login]]'
+- '[[Changes/Granola/2026-01-15-granola-now-works-seamlessly-for-the-tens-of-millions-of-people-who-work-on-team|Sign
+  in with Microsoft is here]]'
 - '[[Changes/Cursor/2026-01-16-one-click-mcp-authentication|One-click MCP authentication]]'
 - '[[Changes/GitHub Copilot CLI/2026-01-16-2-account-and-access-changes-in-v0-0-384|2
   Account and Access changes in v0.0.384]]'
@@ -59,6 +59,8 @@ type: change
 # What's New: January 16, 2026
 
 **Granola** · 2026-01-16 · [[Themes/account-access|Account and Access]] · [Official source](https://www.granola.ai/updates/whats-new-2026-01-16) · from [[Releases/Granola/granola-2026-01-16-https-www-granola-ai-updates-whats-new-2026-01-16-0dc40c84|What's New: January 16, 2026]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -81,7 +83,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -1,31 +1,21 @@
 ---
 card_id: dify-2023-07-27-33449c
 date: '2023-07-27'
-description: "Dify · 2023-07-27 · Agent Mode: 3 changes in Version 0.3.11 — \U0001F916
+description: "Dify · 2023-07-27 · Other changes: 3 changes in Version 0.3.11 — \U0001F916
   We have released the **universal chat**, which now supports searching, reading web
   pages and…"
-diffusion:
-  first_in_tracked: '[[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents,
-    new docs]]'
-  inference: No adoption, equivalence, or causation claim.
-  lag_days: 21
-  relation: same-theme-chronology
-  role: later-observed
-  scope: tracked-products-only
-  theme: agent-mode
-  tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 8f88fda7a9d027cfec5f390d2071caeb6e64e81195acf6f698cca5cb434ba8ed
+machine_hash: 1358abbebe219c1440be56be7dc75019f30b222ecdbc2fe7f926ab8d1981510c
 product: dify
 product_name: Dify
 record:
   card_id: dify-2023-07-27-33449c
   comparison: ''
   date: '2023-07-27'
-  description: 'Dify — Version 0.3.11: 3 Agent Mode changes'
+  description: 'Dify — Version 0.3.11: 3 other changes'
   evidence:
   - quote: "\U0001F916 We have released the **universal chat**, which now supports
       searching, reading web pages and wikipedia. We implemented this using the `function
@@ -43,27 +33,22 @@ record:
   slug: 3-agent-mode-changes-in-0-3-11
   source_release: dify-2023-07-27-0-3-11-github-113840517-6494b531
   source_type: github_releases
-  theme: agent-mode
-  title: 3 Agent Mode changes in 0.3.11
+  theme: uncategorized
+  theme_resolution: semantic-boundary-review-v1
+  theme_review_reason: semantic boundary requires source-context review
+  title: 3 other changes in 0.3.11
   type: change
-related_changes:
-- '[[Changes/Cursor/2023-07-10-this-nightly-build-comes-with-experimental-interface-agent-support|This
-  nightly build comes with experimental interface agent support!]]'
-- '[[Changes/Cursor/2023-07-10-the-goal-you-write-an-interface-specification-and-an-agent-writes-both-the-tests|The
-  goal: you write an interface specification, and an agent writes both the tests…]]'
-- '[[Changes/Dify/2023-07-18-feat-hide-password-setting-and-invitation-link-in-cloud-version-by-jzongkvo-in-h|Feat:
-  hide password setting and invitation link in cloud version]]'
 source_release: '[[Releases/Dify/dify-2023-07-27-0-3-11-github-113840517-6494b531|dify-2023-07-27-0-3-11-github-113840517-6494b531]]'
 source_type: github_releases
-theme: agent-mode
-title: 3 Agent Mode changes in 0.3.11
+theme: uncategorized
+title: 3 other changes in 0.3.11
 type: change
 ---
 
 <!-- chronolog:begin region="header" -->
-# 3 Agent Mode changes in 0.3.11
+# 3 other changes in 0.3.11
 
-**Dify** · 2023-07-27 · [[Themes/agent-mode|Agent Mode]] · Digest · [Official source](https://github.com/langgenius/dify/releases/tag/0.3.11) · from [[Releases/Dify/dify-2023-07-27-0-3-11-github-113840517-6494b531|Version 0.3.11]]
+**Dify** · 2023-07-27 · Other changes · Digest · [Official source](https://github.com/langgenius/dify/releases/tag/0.3.11) · from [[Releases/Dify/dify-2023-07-27-0-3-11-github-113840517-6494b531|Version 0.3.11]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,16 +72,11 @@ Source: https://github.com/langgenius/dify/releases/tag/0.3.11
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Agent Mode
 
-- Earlier: 2023-07-18 · Dify · [[Changes/Dify/2023-07-18-feat-hide-password-setting-and-invitation-link-in-cloud-version-by-jzongkvo-in-h|Feat: hide password setting and invitation link in cloud version]]
-- Later: 2023-08-23 · Dify · [[Changes/Dify/2023-08-23-feat-optimize-error-record-in-agent-by-takatost-in-https-github-com-langgenius-d|feat: optimize error record in agent]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
-## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: ff62961f873771b8664c4a3b99aacacc3d2effc0d9ff650463f5ea1e429aa292
+machine_hash: 8fef940811be879f6ad3f3150934fc71f5a277332533d7f47107d44a32c22212
 product: synthesia
 product_name: Synthesia
 record:
@@ -69,6 +69,8 @@ type: change
 # STUDIO Library update
 
 **Synthesia** · 2023-04-04 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://www.synthesia.io/updates/studio-library-update) · from [[Releases/Synthesia/synthesia-2023-04-04-https-www-synthesia-io-updates-studio-library-update-c587237c|STUDIO Library update]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -91,7 +93,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

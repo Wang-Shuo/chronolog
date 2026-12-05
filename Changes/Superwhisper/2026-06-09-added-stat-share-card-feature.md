@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: df36eebdb58c7381b2c4599cbf4c83438cc99d3b3184db3782fedb7019556dd1
+machine_hash: 07fd3e2fa26aa1d9f22aa8205ded9de521f4d25cdfc14179d6a5fa6d3200245b
 product: superwhisper
 product_name: Superwhisper
 record:
@@ -57,6 +57,8 @@ type: change
 # Added Stat share card feature
 
 **Superwhisper** · 2026-06-09 · [[Themes/collaboration|Collaboration]] · [Official source](https://superwhisper.com/changelog?platform=macos) · from [[Releases/Superwhisper/superwhisper-2026-06-09-macos-2-16-0-c145fdcb|Superwhisper macOS 2.16.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -77,13 +79,13 @@ type: change
 ## Nearby in Collaboration
 
 - Earlier: 2026-06-09 · Lovable · [[Changes/Lovable/2026-06-09-workspace-view-only-sharing|Workspace view-only sharing]]
-- Later: 2026-06-10 · Devin · [[Changes/Devin/2026-06-10-sent-from-slack-teams-linear-indicator|"Sent from Slack/Teams/Linear" Indicator]]
+- Later: 2026-06-11 · Descript · [[Changes/Descript/2026-06-11-classic-color-theme|Classic color theme]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
+- Earliest classified record in the tracked set (unreviewed): 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

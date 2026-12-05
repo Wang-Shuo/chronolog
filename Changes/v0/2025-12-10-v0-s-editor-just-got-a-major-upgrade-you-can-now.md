@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: change
-machine_hash: 6936e948279bad2103d4df5bde8b60d2143a38dfbbcf497bb32710c2fd5c284c
+machine_hash: 359f25dd6f5335e800d5900d9392cc29329b0df55bd6a88fdf28f172b5449b9d
 product: v0
 product_name: v0
 record:
@@ -68,6 +68,8 @@ type: change
 # v0's editor just got a major upgrade
 
 **v0** · 2025-12-10 · [[Themes/editor-experience|Editor Experience]] · [Official source](https://v0.app/changelog#2025-12-10-vscode-editor) · from [[Releases/v0/v0-2025-12-10-2025-12-10-vscode-editor-176ab115|v0's editor just got a major upgrade]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -100,7 +102,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

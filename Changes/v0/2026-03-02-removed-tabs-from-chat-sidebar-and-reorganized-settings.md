@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 7b7a2205e5f5d3403ec78a06cd20888d3318ca88f0a3bd0403f7c854540c65ba
+machine_hash: 6dde26959540a59fad949a6356da50c1d1f0a340910d8566b15d850ca04eacae
 product: v0
 product_name: v0
 record:
@@ -57,6 +57,8 @@ type: change
 # Removed tabs from chat sidebar and reorganized settings
 
 **v0** · 2026-03-02 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://v0.app/changelog#2026-03-02) · from [[Releases/v0/v0-2026-03-02-2026-03-02-97fa6f5d|Bug fixes and improvements for Mar 2nd]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -82,7 +84,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

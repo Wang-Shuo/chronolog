@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 3a9273c87f9e80fac6f8bce3a227d79a9cda4a97c411c20476742ac2c7393ab5
+machine_hash: 22890b329c3ee6658e7f0cc31cef715df21da9bf9f25c17d3aeec21beaf3023f
 product: lovable
 product_name: Lovable
 record:
@@ -60,6 +60,8 @@ type: change
 # 2 Reliability and Performance changes in Lovable updates — 2024-12-03
 
 **Lovable** · 2024-12-03 · [[Themes/reliability-performance|Reliability and Performance]] · Digest · [Official source](https://docs.lovable.dev/changelog) · from [[Releases/Lovable/lovable-2024-12-03-2024-12-03-ac3aafd9|Lovable updates — 2024-12-03]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -91,7 +93,7 @@ Source: https://docs.lovable.dev/changelog
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

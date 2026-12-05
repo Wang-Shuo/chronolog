@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 14986561580aa3f150c50d195a028c98ae12de5e2ece79ec711d65dc37b9c65f
+machine_hash: 6d13429a31c1dc66ce6c836e753cc7679f1c8e768b23026f6c5a19c50fd1d943
 product: lovable
 product_name: Lovable
 record:
@@ -52,8 +52,7 @@ record:
   title: 'App connector: WordPress (self-hosted)'
   type: change
 related_changes:
-- '[[Changes/Notion/2026-07-01-five-new-mcp-connections-for-custom-agents|Five new
-  MCP connections for Custom Agents]]'
+- '[[Changes/Notion/2026-07-01-and-a-few-more|And a few more …]]'
 - '[[Changes/Claude Code/2026-07-02-stacked-slash-skill-invocations-like-skill-a-skill-b-do-xyz-now-load-all-leading|Stacked
   slash-skill invocations like /skill-a /skill-b do XYZ now load all leading…]]'
 - '[[Changes/Lovable/2026-07-02-connectors-page-in-projects|Connectors page in projects]]'
@@ -68,6 +67,8 @@ type: change
 # App connector: WordPress (self-hosted)
 
 **Lovable** · 2026-07-02 · [[Themes/apps-integrations|Apps and Integrations]] · Launch · [Official source](https://docs.lovable.dev/changelog) · from [[Releases/Lovable/lovable-2026-07-02-2026-07-02-ebacd7f2|Lovable updates — 2026-07-02]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -94,7 +95,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

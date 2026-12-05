@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 25aaf206908ecc1e8b6f04e9675a02cf0a2d8a2ec63eaba5777a3f55b44e6622
+machine_hash: 1c4688769d7948a301c225f155e5404d03659e3381548d2fa9a465be091cb489
 product: descript
 product_name: Descript
 record:
@@ -62,6 +62,8 @@ type: change
 # AI Speaker authorization has been simplified, so you can Upload a consent statement…
 
 **Descript** · 2023-12-05 · [[Themes/safety-privacy|Safety and Privacy]] · [Official source](https://feedback.descript.com/changelog/release-version-7821) · from [[Releases/Descript/descript-2023-12-05-656e26a9b35bd6ff6af3afdf-ae239196|Release Version 78.2.1]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -75,7 +77,7 @@ type: change
 
 - [[Changes/Descript/2023-12-05-we-ve-fixed-several-bugs-related-to-the-new-wordless-media-in-the-script-that-sh|Descript fixes several bugs related to the new wordless media in the script…]] · Reliability and Performance
 - [[Changes/Descript/2023-12-05-command-e-https-help-descript-com-hc-en-us-articles-10255582172173-keyboard-shor|Command…]] · Memory and Personalization
-- [[Changes/Descript/2023-12-05-general-updates|General Updates]] · Reliability and Performance
+- [[Changes/Descript/2023-12-05-general-updates|General Updates]] · Editor Experience
 - [[Changes/Descript/2023-12-05-ai-action-groups|AI Action groups]] · Interface Experience
 - [[Changes/Descript/2023-12-05-the-escape-key-no-longer-resets-your-tool-selection-in-previous-versions-pressin|The escape key no longer resets your Tool selection]] · Interface Experience
 - [[Changes/Descript/2023-12-05-stock-ai-speakers-can-no-longer-be-used-to-replace-overdub-pre-recorded-material|Stock AI Speakers can no longer be used to Replace → Overdub pre-recorded material]] · Other changes
@@ -91,7 +93,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

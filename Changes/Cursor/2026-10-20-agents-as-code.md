@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: launch
-machine_hash: 538faee554b9573741246815efe8cdb352f6ae1e5f1aa545fe28d6b71255a706
+machine_hash: 8bc31ea41fa4bc772f9b9666668dead0b35e927ae11f8c617c4ecf27b447a83c
 product: cursor
 product_name: Cursor
 record:
@@ -66,6 +66,8 @@ type: change
 # Agents as code
 
 **Cursor** · 2026-10-20 · [[Themes/agent-mode|Agent Mode]] · Launch · [Official source](https://cursor.com/changelog/agent-sdk) · from [[Releases/Cursor/cursor-2026-10-20-agent-sdk-https-cursor-com-changelog-agent-sdk-00fcb04c|Agent SDK]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -94,7 +96,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

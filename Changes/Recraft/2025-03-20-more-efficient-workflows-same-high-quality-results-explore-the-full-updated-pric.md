@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: pricing
-machine_hash: e6bff4d993775fb8c05df1355c720c5908ad54dc6102d1d48a28b20181269f51
+machine_hash: 0237de1d868b67ff06b634fe5a8fd25ff498dace3286be78228c16fafdf6a8be
 product: recraft
 product_name: Recraft
 record:
@@ -60,6 +60,8 @@ type: change
 # More efficient workflows, same high-quality results
 
 **Recraft** · 2025-03-20 · [[Themes/pricing-model|Pricing Model]] · Pricing · [Official source](https://feedback.recraft.ai/changelog/new-api-pricing) · from [[Releases/Recraft/recraft-2025-03-20-68af31ed1c1b60b5f20b5f71-a1ca2ffc|New API pricing]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -90,7 +92,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

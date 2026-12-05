@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 3a85e2bc399eaae22c0c96e55edb0fba04968a361539f6a36669be6097fb5aba
+machine_hash: a12364a56179f24d4c62fa43ac1f359bebcc448c5da58d1247710db7a735d5a0
 product: elevenlabs
 product_name: ElevenLabs
 record:
@@ -78,7 +78,8 @@ record:
   title: ElevenAgents
   type: change
 related_changes:
-- '[[Changes/Replit/2026-08-28-agent|Agent]]'
+- '[[Changes/Replit/2026-08-28-find-your-first-customers-with-growth-skills|Find your
+  first customers with Growth Skills]]'
 - '[[Changes/Codex CLI/2026-08-29-2-agent-mode-changes-in-rust-v0-151-0|2 Agent Mode
   changes in rust-v0.151.0]]'
 - '[[Changes/ElevenLabs/2026-08-31-elevenlabs-cli|ElevenLabs CLI]]'
@@ -93,6 +94,8 @@ type: change
 # ElevenAgents
 
 **ElevenLabs** · 2026-08-31 · [[Themes/agent-mode|Agent Mode]] · Launch · [Official source](https://elevenlabs.io/docs/changelog/2026/8/31) · from [[Releases/ElevenLabs/elevenlabs-2026-08-31-2026-08-31-cce0450b|ElevenLabs updates — 2026-08-31]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -126,10 +129,9 @@ type: change
 
 - [[Changes/ElevenLabs/2026-08-31-dubbing|Dubbing]] · Files and Data
 - [[Changes/ElevenLabs/2026-08-31-elevenlabs-cli|ElevenLabs CLI]] · Agent Mode
-- [[Changes/ElevenLabs/2026-08-31-sdk-releases|SDK releases]] · Apps and Integrations
 - [[Changes/ElevenLabs/2026-08-31-python-sdk|Python SDK]] · Multimodal Input
 - [[Changes/ElevenLabs/2026-08-31-javascript-sdk|JavaScript SDK]] · Apps and Integrations
-- [[Changes/ElevenLabs/2026-08-31-android-sdk|Android SDK]] · Mobile and Desktop
+- [[Changes/ElevenLabs/2026-08-31-android-sdk|Android SDK]] · Apps and Integrations
 - [[Changes/ElevenLabs/2026-08-31-elevenagents-ca07b9|ElevenAgents]] · Multimodal Input
 <!-- chronolog:end -->
 
@@ -143,7 +145,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

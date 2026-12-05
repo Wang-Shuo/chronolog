@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 36b08e3933766a4d1ccad735d3c0a3447431ca9ce16ffc1f0eb75b0da017d79d
+machine_hash: 3d5b7e386e7da8c73debbfc83083346001a4a5848b5fb1a01cbc349f686895d0
 product: dify
 product_name: Dify
 record:
@@ -64,6 +64,8 @@ type: change
 # 3 Safety and Privacy changes in 1.7.2
 
 **Dify** · 2025-08-11 · [[Themes/safety-privacy|Safety and Privacy]] · Digest · [Official source](https://github.com/langgenius/dify/releases/tag/1.7.2) · from [[Releases/Dify/dify-2025-08-11-1-7-2-github-238903756-6cc5a2a0|v1.7.2]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -98,13 +100,13 @@ Source: https://github.com/langgenius/dify/releases/tag/1.7.2
 ## Nearby in Safety and Privacy
 
 - Earlier: 2025-08-10 · Open WebUI · [[Changes/Open WebUI/2025-08-10-opentelemetry-configuration-consistency-fixed-an-issue-where-opentelemetry-metri|🛠️ OpenTelemetry Configuration Consistency]]
-- Later: 2025-08-12 · Devin · [[Changes/Devin/2025-08-12-vpc-repo-indexing|VPC Repo Indexing]]
+- Later: 2025-08-11 · Lovable · [[Changes/Lovable/2025-08-11-lovable-business-plan|Lovable Business plan]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

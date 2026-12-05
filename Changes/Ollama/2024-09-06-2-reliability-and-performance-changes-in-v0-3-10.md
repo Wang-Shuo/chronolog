@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: e0d92cbbe3932ef4cc1d506518c195c52aebe9b5e44479e45af13ac1b0b91212
+machine_hash: b290e3d8374c56a52693653d9c335902fb55113a5b8d1ab93d7b788264e26c3f
 product: ollama
 product_name: Ollama
 record:
@@ -46,12 +46,12 @@ record:
   title: 2 Reliability and Performance changes in v0.3.10
   type: change
 related_changes:
-- '[[Changes/Dify/2024-08-26-feat-speed-up-the-docker-build-for-dify-api-for-chinese-developers-by-erigo-in-h|feat:
-  speed up the Docker build for dify-api for Chinese developers]]'
 - '[[Changes/Gemini/2024-08-30-responses-in-gemini-became-faster|Responses in Gemini
   became faster]]'
 - "[[Changes/Open WebUI/2024-09-04-websocket-connection-prioritization-modified-socket-io-configuration-to-prefer-w|\U0001F517
   Websocket Connection Prioritization]]"
+- "[[Changes/Open WebUI/2024-09-04-user-agent-in-comfyui-added-default-headers-in-comfyui-to-fix-access-issues-impr|\U0001F6E0️
+  User Agent in ComfyUI]]"
 source_release: '[[Releases/Ollama/ollama-2024-09-06-v0-3-10-github-173755218-41654aac|ollama-2024-09-06-v0-3-10-github-173755218-41654aac]]'
 source_type: github_releases
 theme: reliability-performance
@@ -63,6 +63,8 @@ type: change
 # 2 Reliability and Performance changes in v0.3.10
 
 **Ollama** · 2024-09-06 · [[Themes/reliability-performance|Reliability and Performance]] · Digest · [Official source](https://github.com/ollama/ollama/releases/tag/v0.3.10) · from [[Releases/Ollama/ollama-2024-09-06-v0-3-10-github-173755218-41654aac|v0.3.10]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -84,14 +86,14 @@ Source: https://github.com/ollama/ollama/releases/tag/v0.3.10
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Reliability and Performance
 
-- Earlier: 2024-09-04 · Open WebUI · [[Changes/Open WebUI/2024-09-04-websocket-connection-prioritization-modified-socket-io-configuration-to-prefer-w|🔗 Websocket Connection Prioritization]]
+- Earlier: 2024-09-04 · Open WebUI · [[Changes/Open WebUI/2024-09-04-user-agent-in-comfyui-added-default-headers-in-comfyui-to-fix-access-issues-impr|🛠️ User Agent in ComfyUI]]
 - Later: 2024-09-07 · Open WebUI · [[Changes/Open WebUI/2024-09-07-message-re-rendering-fixed-an-issue-causing-all-response-messages-to-re-render-w|🔄 Message Re-rendering]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

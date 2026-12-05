@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 85315dc09ce7438649c72b0240d73cb915473cbba6159f68c745142e30841a0f
+machine_hash: 00eceabe9335b74869d9d478e80ff0582c84da04ae99e6e9fe5fcc8791d2cff9
 product: anythingllm
 product_name: AnythingLLM
 record:
@@ -58,6 +58,8 @@ type: change
 # Migrate AWS Sdk to OpenAI
 
 **AnythingLLM** · 2026-06-22 · [[Themes/apps-integrations|Apps and Integrations]] · [Official source](https://github.com/Mintplex-Labs/anything-llm/releases/tag/v1.14.2) · from [[Releases/AnythingLLM/anythingllm-2026-06-22-v1-14-2-github-343154199-a2bde7e6|AnythingLLM 1.14.2]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -84,7 +86,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

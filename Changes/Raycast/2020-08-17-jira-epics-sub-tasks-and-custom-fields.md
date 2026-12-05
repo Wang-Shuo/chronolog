@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: a68c9264e78d988726538b4851695973fbca12ae17fe69a8801cbf06bbbf1412
+machine_hash: 5229f6b90904375c7b64ed26b7961bb4b2ccdb496160d0d97991d511b7c21539
 product: raycast
 product_name: Raycast
 record:
@@ -51,11 +51,12 @@ record:
   title: 'Jira: Epics, sub-tasks and custom fields'
   type: change
 related_changes:
+- '[[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If
+  you have a recording with each speaker with a different microphone, or saved…]]'
 - '[[Changes/Descript/2020-05-28-publishing-integrations-enjoy-quicker-exports-with-one-click-integrations-to-thi|Publishing
   Integrations: Enjoy quicker exports with one-click integrations…]]'
 - '[[Changes/Raycast/2020-08-03-improvement-all-forms-like-the-jira-create-issue-command-follow-the-same-structu|Improvement:
   All forms, like the Jira Create Issue command, follow the same…]]'
-- '[[Changes/Raycast/2020-08-17-smarter-root-search|Smarter Root Search]]'
 source_release: '[[Releases/Raycast/raycast-2020-08-17-macos-v1-0-23-0-33dd6f01|raycast-2020-08-17-macos-v1-0-23-0-33dd6f01]]'
 source_type: raycast_changelog
 theme: apps-integrations
@@ -67,6 +68,8 @@ type: change
 # Jira: Epics, sub-tasks and custom fields
 
 **Raycast** · 2020-08-17 · [[Themes/apps-integrations|Apps and Integrations]] · Launch · [Official source](https://www.raycast.com/changelog/macos-v1/0-23-0) · from [[Releases/Raycast/raycast-2020-08-17-macos-v1-0-23-0-33dd6f01|Raycast macos-v1 0.23.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -81,7 +84,7 @@ type: change
 - [[Changes/Raycast/2020-08-17-quick-actions-got-more-responsive-in-jira-lists-to-allow-faster-transitioning-of|Quick actions got more responsive in Jira lists to allow faster transitioning…]] · Reliability and Performance
 - [[Changes/Raycast/2020-08-17-added-login-for-jira-via-the-preferences-window|Added login for Jira via the preferences window]] · Account and Access
 - [[Changes/Raycast/2020-08-17-improved-tooltip-with-shortcuts-each-key-is-now-separated-to-make-it-easy-to-lea|Improved tooltip with shortcuts]] · Interface Experience
-- [[Changes/Raycast/2020-08-17-smarter-root-search|Smarter Root Search]] · Apps and Integrations
+- [[Changes/Raycast/2020-08-17-smarter-root-search|Smarter Root Search]] · Interface Experience
 - [[Changes/Raycast/2020-08-17-2-other-changes-in-raycast-macos-v1-0-23-0|2 other changes in Raycast macos-v1 0.23.0]] · Other changes
 <!-- chronolog:end -->
 
@@ -95,7 +98,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

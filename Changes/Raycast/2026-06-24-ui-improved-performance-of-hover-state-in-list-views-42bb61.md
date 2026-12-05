@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: d571f556b0c3d0172bc2eddd7474c0c8fdc7a63a1e4d532f269b37e19db5b814
+machine_hash: 2b5446ec3fa4c1ac2321eba77023a04120c6acdd4d89fcc2ea4ac08d0758fae0
 product: raycast
 product_name: Raycast
 record:
@@ -58,6 +58,8 @@ type: change
 # UI : Improved performance of hover state in list views
 
 **Raycast** · 2026-06-24 · [[Themes/reliability-performance|Reliability and Performance]] · [Official source](https://www.raycast.com/changelog/windows/0-66) · from [[Releases/Raycast/raycast-2026-06-24-windows-0-66-30683fde|Raycast windows 0.66]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,7 +89,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

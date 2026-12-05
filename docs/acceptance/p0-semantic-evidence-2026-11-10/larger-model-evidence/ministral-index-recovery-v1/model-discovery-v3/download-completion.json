@@ -1,0 +1,11 @@
+{
+  "complete": false,
+  "model": "mlx-community/Ministral-3-14B-Reasoning-2512-4bit",
+  "revision": "5f29dd2a57643b321229b4471029b678d4eab00f",
+  "supervisor": {
+    "exit_code": 1,
+    "watchdog_stop": null,
+    "elapsed_s": 3012.35
+  },
+  "free_disk_bytes": 10059497472
+}

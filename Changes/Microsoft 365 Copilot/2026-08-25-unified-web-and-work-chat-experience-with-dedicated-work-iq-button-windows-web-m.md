@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 01c06302066844b82e20493cd2793d1fa4721cc8f6f95fbb9a6029b561014bb4
+machine_hash: a0bb14afc6899cda346e28742c4dc0e5627eaf9e30d8abf544156f9ce91ce018
 product: microsoft-365-copilot
 product_name: Microsoft 365 Copilot
 record:
@@ -46,12 +46,12 @@ record:
   title: Unified web and work chat experience with dedicated Work IQ button [Windows…
   type: change
 related_changes:
+- '[[Changes/Claude Code/2026-08-25-added-the-turn-s-completion-time-to-the-end-of-turn-duration-line-e-g-saut-ed-fo|Added
+  the turn''s completion time to the end-of-turn duration line…]]'
 - '[[Changes/Dify/2026-08-25-4-editor-experience-changes-in-1-17-0|4 Editor Experience
   changes in 1.17.0]]'
 - '[[Changes/Microsoft 365 Copilot/2026-08-25-viva-engage-private-content-in-microsoft-365-copilot-web-microsoft-365-copilot|Viva
   Engage private content in Microsoft 365 Copilot Web (Microsoft 365 Copilot)]]'
-- '[[Changes/Microsoft 365 Copilot/2026-08-25-updated-copilot-notebooks-ux-web-microsoft-365-copilot|Updated
-  Copilot Notebooks UX Web (Microsoft 365 Copilot)]]'
 source_release: '[[Releases/Microsoft 365 Copilot/microsoft-365-copilot-2026-08-25-2026-08-25-2f630735|microsoft-365-copilot-2026-08-25-2026-08-25-2f630735]]'
 source_type: m365_copilot_changelog
 theme: editor-experience
@@ -63,6 +63,8 @@ type: change
 # Unified web and work chat experience with dedicated Work IQ button [Windows…
 
 **Microsoft 365 Copilot** · 2026-08-25 · [[Themes/editor-experience|Editor Experience]] · Launch · [Official source](https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes#august-25-2026) · from [[Releases/Microsoft 365 Copilot/microsoft-365-copilot-2026-08-25-2026-08-25-2f630735|Microsoft 365 Copilot updates — 2026-08-25]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -78,7 +80,7 @@ type: change
 - [[Changes/Microsoft 365 Copilot/2026-08-25-select-models-when-using-researcher-in-copilot-chat-windows-web-microsoft-365-co|Select models when using Researcher in Copilot Chat Windows…]] · Model Support
 - [[Changes/Microsoft 365 Copilot/2026-08-25-viva-engage-private-content-in-microsoft-365-copilot-web-microsoft-365-copilot|Viva Engage private content in Microsoft 365 Copilot Web (Microsoft 365 Copilot)]] · Editor Experience
 - [[Changes/Microsoft 365 Copilot/2026-08-25-reference-an-email-with-when-using-copilot-in-powerpoint-to-create-a-presentatio|Reference an email with when using Copilot in PowerPoint to create a presentation…]] · Presentation Creation
-- [[Changes/Microsoft 365 Copilot/2026-08-25-updated-copilot-notebooks-ux-web-microsoft-365-copilot|Updated Copilot Notebooks UX Web (Microsoft 365 Copilot)]] · Editor Experience
+- [[Changes/Microsoft 365 Copilot/2026-08-25-updated-copilot-notebooks-ux-web-microsoft-365-copilot|Updated Copilot Notebooks UX Web (Microsoft 365 Copilot)]] · Interface Experience
 - [[Changes/Microsoft 365 Copilot/2026-08-25-outlook-emails-in-copilot-notebooks-windows-web-microsoft-365-copilot|Outlook Emails in Copilot Notebooks Windows, Web (Microsoft 365 Copilot)]] · Context Window
 - [[Changes/Microsoft 365 Copilot/2026-08-25-page-steering-and-auto-triggering-of-pages-on-mobile-android-ios-microsoft-365-c|Page steering and auto-triggering of pages on mobile Android…]] · Mobile and Desktop
 - [[Changes/Microsoft 365 Copilot/2026-08-25-scheduling-with-copilot-chat-in-classic-outlook-for-windows-windows-outlook|Scheduling with Copilot chat in classic Outlook for Windows Windows (Outlook)]] · Automation and Scheduling
@@ -86,8 +88,8 @@ type: change
 - [[Changes/Microsoft 365 Copilot/2026-08-25-explain-slide-selection-during-powerpoint-live-with-microsoft-365-copilot-window|Explain slide selection during PowerPoint Live with Microsoft 365 Copilot…]] · Presentation Creation
 - [[Changes/Microsoft 365 Copilot/2026-08-25-use-voice-for-q-a-during-read-aloud-in-word-windows-word|Use voice for Q&A during Read Aloud in Word Windows (Word)]] · Voice and Audio
 - [[Changes/Microsoft 365 Copilot/2026-08-25-copilot-chat-available-when-using-copilot-search-windows-web-microsoft-365-copil|Copilot Chat available when using Copilot Search Windows, Web (Microsoft 365 Copilot)]] · Search and Browsing
-- [[Changes/Microsoft 365 Copilot/2026-08-25-generate-and-edit-images-in-copilot-cowork-android-windows-ios-mac-web-microsoft|Generate and edit images in Copilot Cowork Android, Windows, iOS, Mac…]] · Mobile and Desktop
-- [[Changes/Microsoft 365 Copilot/2026-08-25-open-outlook-emails-within-copilot-chat-windows-mac-web-microsoft-365-copilot|Open Outlook emails within Copilot Chat Windows, Mac, Web (Microsoft 365 Copilot)]] · Search and Browsing
+- [[Changes/Microsoft 365 Copilot/2026-08-25-generate-and-edit-images-in-copilot-cowork-android-windows-ios-mac-web-microsoft|Generate and edit images in Copilot Cowork Android, Windows, iOS, Mac…]] · Model Support
+- [[Changes/Microsoft 365 Copilot/2026-08-25-open-outlook-emails-within-copilot-chat-windows-mac-web-microsoft-365-copilot|Open Outlook emails within Copilot Chat Windows, Mac, Web (Microsoft 365 Copilot)]] · Apps and Integrations
 - [[Changes/Microsoft 365 Copilot/2026-08-25-enable-sonnet-5-in-models-menu-web-word|Enable Sonnet 5 in models menu Web (Word)]] · Model Support
 - [[Changes/Microsoft 365 Copilot/2026-08-25-teams-meetings-in-copilot-notebooks-android-windows-ios-web-onenote|Teams Meetings in Copilot Notebooks Android, Windows, iOS, Web (OneNote)]] · Mobile and Desktop
 - [[Changes/Microsoft 365 Copilot/2026-08-25-use-python-when-editing-with-copilot-in-excel-windows-mac-web-excel|Use Python when Editing with Copilot in Excel Windows, Mac, Web (Excel)]] · Automation and Scheduling
@@ -103,7 +105,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

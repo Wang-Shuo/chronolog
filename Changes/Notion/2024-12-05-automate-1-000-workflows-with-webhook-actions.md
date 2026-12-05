@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: b0ad722cc652ef35912ca7f2bed1d56165d5f7954d7fdac2206b9e4751d003df
+machine_hash: 64e7e5f003d6d5505d6194c47dbf2f2d7e73851f8098afe2987e82d1b914ccc9
 product: notion
 product_name: Notion
 record:
@@ -68,6 +68,8 @@ type: change
 # Automate 1,000+ workflows with webhook actions
 
 **Notion** · 2024-12-05 · [[Themes/automation-scheduling|Automation and Scheduling]] · Launch · [Official source](https://www.notion.com/releases/2024-12-05) · from [[Releases/Notion/notion-2024-12-05-https-www-notion-com-releases-2024-12-05-73ff5e1f|2.47: More automations, answers from GitHub, and easy Calendar scheduling]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -96,7 +98,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-change-gain-with-volume-automation|Change gain, with volume automation]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-change-gain-with-volume-automation|Change gain, with volume automation]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 09848ca9c7e918e03b1d54947eb5ae49eda6cd07c2d2318b25e2b494271d8dcd
+machine_hash: 35812b1c75dab91a8e5d5b69af29f581cdb12bc2c98dcbe64e77b5c84a8dc555
 product: descript
 product_name: Descript
 record:
@@ -64,6 +64,8 @@ type: change
 # Drive Admins for Enterprise Plans
 
 **Descript** · 2024-01-10 · [[Themes/enterprise-admin|Enterprise and Administration]] · Launch · [Official source](https://feedback.descript.com/changelog/release-version-80) · from [[Releases/Descript/descript-2024-01-10-659d7ecd3c8af3aabfb226c7-4effc43f|Release Version 80]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -91,7 +93,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
+- Earliest classified record in the tracked set (unreviewed): 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

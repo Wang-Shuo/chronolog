@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 488a15672a5bb103438b48e68d59fd54d24b071f55b4e8b592907b03cc59c15d
+machine_hash: 7b54dcd4e10116d5eb8b4b02ad2e6495baca09260c67899584daf5a0cda2d9eb
 product: cursor
 product_name: Cursor
 record:
@@ -46,10 +46,10 @@ record:
   type: change
 related_changes:
 - '[[Changes/ElevenLabs/2025-09-08-agents-platform|Agents Platform]]'
+- '[[Changes/OpenHands/2025-09-09-added-new-microagent-management-feature-by-hieptl-in-https-github-com-all-hands|Added
+  new microagent management feature]]'
 - '[[Changes/OpenHands/2025-09-09-2-agent-mode-changes-in-0-56-0|2 Agent Mode changes
   in 0.56.0]]'
-- '[[Changes/Codex CLI/2025-09-10-3436-make-user-agent-optional-3436|♯3436 Make user_agent
-  optional (♯3436)]]'
 source_release: '[[Releases/Cursor/cursor-2025-09-12-1-6-https-cursor-com-changelog-1-6-f33fb3ea|cursor-2025-09-12-1-6-https-cursor-com-changelog-1-6-f33fb3ea]]'
 source_type: cursor_changelog
 theme: agent-mode
@@ -61,6 +61,8 @@ type: change
 # 3 Agent Mode changes in 1.6
 
 **Cursor** · 2025-09-12 · [[Themes/agent-mode|Agent Mode]] · Digest · [Official source](https://cursor.com/changelog/1-6) · from [[Releases/Cursor/cursor-2025-09-12-1-6-https-cursor-com-changelog-1-6-f33fb3ea|Slash commands, summarization, and improved Agent terminal]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -93,14 +95,14 @@ Source: https://cursor.com/changelog/1-6
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Agent Mode
 
-- Earlier: 2025-09-10 · Codex CLI · [[Changes/Codex CLI/2025-09-10-3436-make-user-agent-optional-3436|♯3436 Make user_agent optional (♯3436)]]
+- Earlier: 2025-09-09 · OpenHands · [[Changes/OpenHands/2025-09-09-2-agent-mode-changes-in-0-56-0|2 Agent Mode changes in 0.56.0]]
 - Later: 2025-09-12 · Replit · [[Changes/Replit/2025-09-12-agents-automations-beta|Agents & Automations (beta)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

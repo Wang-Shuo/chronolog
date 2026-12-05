@@ -3,10 +3,10 @@ card_id: suno-2024-09-12-32e0e0
 date: '2024-09-12'
 description: 'Suno · 2024-09-12 · Music Generation: Early Access Beta'
 diffusion:
-  first_in_tracked: '[[Changes/Descript/2019-12-18-makes-it-easier-to-work-with-music-at-the-top-of-a-composition|Drag
-    pinned tracks into negative time -]]'
+  first_in_tracked: '[[Changes/Descript/2022-06-02-replace-script-track|Replace script
+    track]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 1730
+  lag_days: 833
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 63c0fb575c6b8f5c8dcc81e70d274b383061c30a3ca1dea872fdb13f5e58eeeb
+machine_hash: 1a6aa744fe72cd0c17dcf0be1543dc34ca9549ac670f11dfa2f8cebd664ffe73
 product: suno
 product_name: Suno
 record:
@@ -63,6 +63,8 @@ type: change
 # Early Access Beta
 
 **Suno** · 2024-09-12 · [[Themes/music-generation|Music Generation]] · [Official source](https://suno.com/release-notes/covers-reimagine-the-music-you-love) · from [[Releases/Suno/suno-2024-09-12-e-covers-reimagine-the-music-you-love-374b7b0b|Covers - Reimagine the music you love]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -91,7 +93,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-12-18 · Descript · [[Changes/Descript/2019-12-18-makes-it-easier-to-work-with-music-at-the-top-of-a-composition|Drag pinned tracks into negative time -]]
+- Earliest classified record in the tracked set (unreviewed): 2022-06-02 · Descript · [[Changes/Descript/2022-06-02-replace-script-track|Replace script track]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

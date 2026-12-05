@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 0f6d125b5db8b0f545f2f971729422a921fd731b7b0a3d2d39b8d7bc6cdd952d
+machine_hash: ecb10834bf82e87d92403f7b72c68ada5d9c77ce706f31b4708f4d71b8ec2401
 product: cursor
 product_name: Cursor
 record:
@@ -59,8 +59,8 @@ record:
   title: Cursor introduces Design Mode for faster canvas editing, new ways to understand…
   type: change
 related_changes:
-- '[[Changes/Gemini CLI/2026-06-03-feat-context-complete-simplification-work-by-joshualitt-in-https-github-com-goog|feat(context):
-  Complete simplification work]]'
+- '[[Changes/Kimi Code/2026-06-02-append-the-current-todo-list-as-markdown-to-compaction-summaries-before-writing|Append
+  the current todo list as markdown to compaction summaries before writing them…]]'
 - '[[Changes/Ollama/2026-06-03-the-llama-cpp-backend-now-includes-cached-prompt-tokens-in-token-accounting-impr|The
   llama.cpp backend now includes cached prompt tokens in token accounting…]]'
 - '[[Changes/Codex CLI/2026-06-04-3-context-window-changes-in-rust-v0-137-0|3 Context
@@ -76,6 +76,8 @@ type: change
 # Cursor introduces Design Mode for faster canvas editing, new ways to understand…
 
 **Cursor** · 2026-06-04 · [[Themes/context-window|Context Window]] · Launch · [Official source](https://cursor.com/changelog/canvas-improvements) · from [[Releases/Cursor/cursor-2026-06-04-3-7-https-cursor-com-changelog-canvas-improvements-6f42df85|Canvas Design Mode and Context Usage Report]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -106,7 +108,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

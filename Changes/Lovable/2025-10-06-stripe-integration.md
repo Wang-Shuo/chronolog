@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 0f2d0cae3489494b8f95be22d87e0287e8ebae80c5ba8a04ff52c856674ad45f
+machine_hash: 5fad4be134c83fd70ed62f423ae7a431ab2640e2a55bf5acf8b05b97071c88bc
 product: lovable
 product_name: Lovable
 record:
@@ -47,9 +47,10 @@ record:
   title: Stripe integration**
   type: change
 related_changes:
+- '[[Changes/Replit/2025-10-03-git-source-control-enhancements|Git source control
+  enhancements]]'
 - '[[Changes/Replit/2025-10-03-connectors-admin-management|Connectors admin management]]'
 - '[[Changes/Replit/2025-10-03-vercel-import-integration|Vercel import integration]]'
-- '[[Changes/Lovable/2025-10-06-turn-your-files-into-apps|Turn your files into apps]]'
 source_release: '[[Releases/Lovable/lovable-2025-10-06-2025-10-06-d7db7508|lovable-2025-10-06-2025-10-06-d7db7508]]'
 source_type: lovable_changelog
 theme: apps-integrations
@@ -61,6 +62,8 @@ type: change
 # Stripe integration**
 
 **Lovable** · 2025-10-06 · [[Themes/apps-integrations|Apps and Integrations]] · Launch · [Official source](https://docs.lovable.dev/changelog) · from [[Releases/Lovable/lovable-2025-10-06-2025-10-06-d7db7508|Lovable updates — 2025-10-06]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -73,7 +76,7 @@ type: change
 ## Also in this release
 
 - [[Changes/Lovable/2025-10-06-lovable-cloud|Lovable Cloud]] · Account and Access
-- [[Changes/Lovable/2025-10-06-turn-your-files-into-apps|Turn your files into apps]] · Apps and Integrations
+- [[Changes/Lovable/2025-10-06-turn-your-files-into-apps|Turn your files into apps]] · Presentation Creation
 - [[Changes/Lovable/2025-10-06-voice-mode|Voice mode]] · Voice and Audio
 - [[Changes/Lovable/2025-10-06-better-workspace-management|Better workspace management]] · Safety and Privacy
 - [[Changes/Lovable/2025-10-06-updated-community-resources|Updated community resources]] · Reliability and Performance
@@ -93,7 +96,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

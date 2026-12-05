@@ -1,23 +1,25 @@
 ---
 card_id: replit-2025-08-22-37fe75
 date: '2025-08-22'
-description: 'Replit · 2025-08-22 · Enterprise and Administration: Enterprise customers
-  can now configure multiple SSO providers and set up multiple organizations per…'
+description: 'Replit · 2025-08-22 · Account and Access: Enterprise customers can now
+  configure multiple SSO providers and set up multiple organizations per provider.
+  This…'
 diffusion:
-  first_in_tracked: '[[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export
-    members as CSV (for Enterprise Plans) Quickly download a list of the people…]]'
+  first_in_tracked: "[[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign
+    into Notion with your Apple ID \U0001F5DD️ The perfect combination of speedy and
+    secure]]"
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 2047
+  lag_days: 1851
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
-  theme: enterprise-admin
+  theme: account-access
   tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 0883a5da8bbe14a3562b8588a855522141d9a23cf8fc4a139362385c4c9b4142
+machine_hash: a7f2d502f7e919597fe41db558d780794626ceb8b62123f1af445df62f6a4617
 product: replit
 product_name: Replit
 record:
@@ -43,18 +45,19 @@ record:
   slug: multiple-sso-providers-for-enterprise
   source_release: replit-2025-08-22-2025-08-22-b06c1525
   source_type: replit_changelog
-  theme: enterprise-admin
+  theme: account-access
+  theme_resolution: semantic-boundary-review-v1
   title: Multiple SSO providers for Enterprise
   type: change
 related_changes:
-- '[[Changes/Claude/2025-08-21-admin-controls-for-desktop-extensions|Admin controls
-  for desktop extensions]]'
-- '[[Changes/Open WebUI/2025-08-21-looking-for-an-enterprise-plan-https-docs-openwebui-com-enterprise-speak-with-ou|
-  Looking for an Enterprise Plan((source link)]]'
-- '[[Changes/Devin/2025-08-22-enterprise-api-key-management|Enterprise API Key Management]]'
+- '[[Changes/Open WebUI/2025-08-21-3-account-and-access-changes-in-v0-6-23|3 Account
+  and Access changes in v0.6.23]]'
+- '[[Changes/Devin/2025-08-22-figma-mcp-oauth-support|Figma MCP OAuth Support]]'
+- "[[Changes/Open WebUI/2025-08-22-redis-user-session-reliability-fixed-a-problem-affecting-the-saving-of-user-sess|\U0001F6E1️
+  Redis User Session Reliability]]"
 source_release: '[[Releases/Replit/replit-2025-08-22-2025-08-22-b06c1525|replit-2025-08-22-2025-08-22-b06c1525]]'
 source_type: replit_changelog
-theme: enterprise-admin
+theme: account-access
 title: Multiple SSO providers for Enterprise
 type: change
 ---
@@ -62,7 +65,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # Multiple SSO providers for Enterprise
 
-**Replit** · 2025-08-22 · [[Themes/enterprise-admin|Enterprise and Administration]] · Launch · [Official source](https://docs.replit.com/updates/2025/08/22/changelog) · from [[Releases/Replit/replit-2025-08-22-2025-08-22-b06c1525|Replit updates — 2025-08-22]]
+**Replit** · 2025-08-22 · [[Themes/account-access|Account and Access]] · Launch · [Official source](https://docs.replit.com/updates/2025/08/22/changelog) · from [[Releases/Replit/replit-2025-08-22-2025-08-22-b06c1525|Replit updates — 2025-08-22]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -79,16 +84,16 @@ type: change
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Enterprise and Administration
+## Nearby in Account and Access
 
-- Earlier: 2025-08-22 · Devin · [[Changes/Devin/2025-08-22-enterprise-api-key-management|Enterprise API Key Management]]
-- Later: 2025-08-25 · Raycast · [[Changes/Raycast/2025-08-25-please-note-that-enabling-or-disabling-this-feature-requires-administrator-privi|Please note that enabling or disabling this feature requires administrator privileges]]
+- Earlier: 2025-08-22 · Open WebUI · [[Changes/Open WebUI/2025-08-22-redis-user-session-reliability-fixed-a-problem-affecting-the-saving-of-user-sess|🛡️ Redis User Session Reliability]]
+- Later: 2025-08-26 · Codex CLI · [[Changes/Codex CLI/2025-08-26-2528-fix-login-for-internal-employees|♯2528 Fix login for internal employees]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

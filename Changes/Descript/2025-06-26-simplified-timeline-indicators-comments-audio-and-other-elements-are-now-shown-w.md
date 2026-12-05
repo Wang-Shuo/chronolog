@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 62d8e8d31180db67522ea95364f8d4a13bf73745f5d824f4954e4cc09f477cf1
+machine_hash: 0fa1ab32b073c2fa7747c9af644b9d7cb7431d261f2f3518f7b11e3b1c1a74e0
 product: descript
 product_name: Descript
 record:
@@ -69,6 +69,8 @@ type: change
 # **Simplified timeline indicators:** Comments, audio, and other elements are now…
 
 **Descript** · 2025-06-26 · [[Themes/voice|Voice and Audio]] · [Official source](https://feedback.descript.com/changelog/the-new-timeline-is-on) · from [[Releases/Descript/descript-2025-06-26-685dcfebdae93acd4370d711-3b49d7b8|The new timeline is ON]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -99,7 +101,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

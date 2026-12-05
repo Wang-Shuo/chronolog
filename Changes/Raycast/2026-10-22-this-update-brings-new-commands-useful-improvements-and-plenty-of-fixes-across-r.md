@@ -1,23 +1,24 @@
 ---
 card_id: raycast-2026-10-22-d736bb
 date: '2026-10-22'
-description: 'Raycast · 2026-10-22 · Memory and Personalization: This update brings
-  new commands, useful improvements, and plenty of fixes across Raycast. Send Notes…'
+description: 'Raycast · 2026-10-22 · Interface Experience: This update brings new
+  commands, useful improvements, and plenty of fixes across Raycast. Send Notes directly
+  to…'
 diffusion:
-  first_in_tracked: '[[Changes/ChatGPT/2023-07-20-we-re-starting-to-roll-out-custom-instructions-giving-you-more-control-over-chat-37833c|Custom
-    instructions are rolling out in beta]]'
+  first_in_tracked: '[[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed
+    Sidebar]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 1190
+  lag_days: 2748
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
-  theme: memory
+  theme: interface-experience
   tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: f1e897f4e740d4c37a5599ae1b0e442e7c6c8112b2614f61cecee89aabee2465
+machine_hash: b63f0d8798eefeba241088e7f5f87d23397e1a40a69789252b096c637d4008c7
 product: raycast
 product_name: Raycast
 record:
@@ -46,31 +47,21 @@ record:
   slug: this-update-brings-new-commands-useful-improvements-and-plenty-of-fixes-across-r
   source_release: raycast-2026-10-22-macos-2-9-da1edb0b
   source_type: raycast_changelog
-  theme: memory
-  theme_matches:
-  - matched_terms:
-    - memory
-    score: 110
-    theme: memory
-  - matched_terms:
-    - faster
-    - performance
-    score: 100
-    theme: reliability-performance
-  theme_resolution: manual-semantic-rule-v1
+  theme: interface-experience
+  theme_resolution: semantic-boundary-review-v1
   title: This update brings new commands, useful improvements, and plenty of fixes
     across Raycast
   type: change
 related_changes:
-- '[[Changes/Devin/2026-10-19-turn-off-nightly-memory-dreaming|Turn Off Nightly Memory
-  Dreaming]]'
-- '[[Changes/Krea/2026-10-20-smarter-agent-upgrade-suggestions-and-edit-model-memory|Smarter
-  Agent upgrade suggestions and Edit model memory]]'
-- '[[Changes/OpenClaw/2026-10-22-4-memory-and-personalization-changes-in-v2026-10-6|4
-  Memory and Personalization changes in v2026.10.6]]'
+- '[[Changes/Qoder/2026-10-22-sidebar-customization-reorder-navigation-entries-move-them-between-sections-and|Sidebar
+  customization: Reorder navigation entries, move them between sections…]]'
+- '[[Changes/Raycast/2026-10-22-2-interface-experience-changes-in-raycast-windows-2-9|2
+  Interface Experience changes in Raycast windows 2.9]]'
+- '[[Changes/Raycast/2026-10-22-2-interface-experience-changes-in-raycast-macos-2-9|2
+  Interface Experience changes in Raycast macos 2.9]]'
 source_release: '[[Releases/Raycast/raycast-2026-10-22-macos-2-9-da1edb0b|raycast-2026-10-22-macos-2-9-da1edb0b]]'
 source_type: raycast_changelog
-theme: memory
+theme: interface-experience
 title: This update brings new commands, useful improvements, and plenty of fixes across
   Raycast
 type: change
@@ -79,7 +70,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # This update brings new commands, useful improvements, and plenty of fixes across Raycast
 
-**Raycast** · 2026-10-22 · [[Themes/memory|Memory and Personalization]] · [Official source](https://www.raycast.com/changelog/macos/2-9) · from [[Releases/Raycast/raycast-2026-10-22-macos-2-9-da1edb0b|Raycast macos 2.9]]
+**Raycast** · 2026-10-22 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://www.raycast.com/changelog/macos/2-9) · from [[Releases/Raycast/raycast-2026-10-22-macos-2-9-da1edb0b|Raycast macos 2.9]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -102,16 +95,16 @@ type: change
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Memory and Personalization
+## Nearby in Interface Experience
 
-- Earlier: 2026-10-22 · OpenClaw · [[Changes/OpenClaw/2026-10-22-4-memory-and-personalization-changes-in-v2026-10-6|4 Memory and Personalization changes in v2026.10.6]]
+- Earlier: 2026-10-22 · Raycast · [[Changes/Raycast/2026-10-22-2-interface-experience-changes-in-raycast-windows-2-9|2 Interface Experience changes in Raycast windows 2.9]]
 - Later: 2026-10-22 · Raycast · [[Changes/Raycast/2026-10-22-this-update-brings-new-commands-useful-improvements-and-plenty-of-fixes-across-r-e70c05|This update brings new commands, useful improvements, and plenty of fixes across Raycast]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-20 · ChatGPT · [[Changes/ChatGPT/2023-07-20-we-re-starting-to-roll-out-custom-instructions-giving-you-more-control-over-chat-37833c|Custom instructions are rolling out in beta]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

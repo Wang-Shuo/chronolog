@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 88c0be0e20d284982181200e34c3b312ca5ca8e07741c59a056c3133d5f91b0e
+machine_hash: 36f8bae58fe7f4f66ec4e4684d1c78c6bdbbfa9d43e4a6efab71d9cf7f804c65
 product: descript
 product_name: Descript
 record:
@@ -70,8 +70,8 @@ record:
   title: Smaller tweaks
   type: change
 related_changes:
-- '[[Changes/Raycast/2022-09-28-root-search-search-index-is-partially-rebuilt-after-each-triggered-search-result|Root
-  Search : Search index is partially rebuilt after each triggered search result]]'
+- '[[Changes/Notion/2022-09-13-browse-through-a-page-s-images-from-one-place|Browse
+  through a page’s images from one place]]'
 - '[[Changes/Raycast/2023-02-01-flight-tracker-don-t-show-it-when-the-flight-number-matches-aliases-quicklinks-n|Flight
   Tracker: Don’t show it when the flight number matches aliases, Quicklinks…]]'
 - '[[Changes/ChatGPT/2023-03-23-browsing-an-experimental-model-that-knows-when-and-how-to-browse-the-internet|Browsing:
@@ -87,6 +87,8 @@ type: change
 # Smaller tweaks
 
 **Descript** · 2023-05-01 · [[Themes/search-browsing|Search and Browsing]] · Launch · [Official source](https://feedback.descript.com/changelog/version-63-release) · from [[Releases/Descript/descript-2023-05-01-645049ad41656608fecedbe4-93d218e2|Version 63 Release]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -133,7 +135,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-05-28 · Descript · [[Changes/Descript/2020-05-28-added-ability-to-batch-delete-ignore-search-results|Added ability to batch delete/ignore search results]]
+- Earliest classified record in the tracked set (unreviewed): 2020-05-28 · Descript · [[Changes/Descript/2020-05-28-added-ability-to-batch-delete-ignore-search-results|Added ability to batch delete/ignore search results]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: a3eb1f71a0bddf743715c40df17392cc95d9cfbad4278250279852e82bf25a1a
+machine_hash: 9692d1693677470204071e9e3113f6efaf15d36a5276f176bc3945eacd5c1821
 product: descript
 product_name: Descript
 record:
@@ -67,6 +67,8 @@ type: change
 # Edit for Clarity intelligently identifies and removes distracting filler words…
 
 **Descript** · 2024-01-16 · [[Themes/multimodal|Multimodal Input]] · [Official source](https://feedback.descript.com/changelog/new-ai-action-edit-for-clarity) · from [[Releases/Descript/descript-2024-01-16-65a6d658491f6c29a0aecc79-738324e3|New AI Action: Edit For Clarity]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -92,7 +94,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

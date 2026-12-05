@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: f7fa98f4572f8b04d7dd5a73dd6491b398aeea9201300d1403e28b9cbbbb3d27
+machine_hash: a4037af318fd08174eb6409090c82fd29c894760eaf5d2b13146ce9c2ade218a
 product: google-antigravity
 product_name: Google Antigravity
 record:
@@ -81,6 +81,8 @@ type: change
 # Plugins that connect to an account now have an Accounts tab on their page, where you…
 
 **Google Antigravity** · 2026-10-29 · [[Themes/account-access|Account and Access]] · [Official source](https://antigravity.google/releases?tab=hub&version=2.28.2) · from [[Releases/Google Antigravity/google-antigravity-2026-10-29-rel-hub-2-28-2-cea25f26|HUB v2.28.2 — Partner plugins in the Marketplace and plugin sign-in]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -108,7 +110,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

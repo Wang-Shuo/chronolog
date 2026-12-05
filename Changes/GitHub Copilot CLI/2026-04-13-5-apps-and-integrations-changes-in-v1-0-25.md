@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 9a83882f525dcba4ee5cda998d70569685e6b7581fdd35c2cf2ea4dfb1faf5b8
+machine_hash: 78c0324dbad6b6f7cd5ece5ea9990bfe4704e1affa51ace25db1a84aaee2d0c7
 product: github-copilot-cli
 product_name: GitHub Copilot CLI
 record:
@@ -53,11 +53,12 @@ record:
   title: 5 Apps and Integrations changes in v1.0.25
   type: change
 related_changes:
+- '[[Changes/Codex CLI/2026-04-11-4-apps-and-integrations-changes-in-rust-v0-120-0|4
+  Apps and Integrations changes in rust-v0.120.0]]'
 - '[[Changes/Ollama/2026-04-12-hermes-agent-https-docs-ollama-com-integrations-hermes-ollama-integration-guide|Hermes
   agent((source link) Ollama integration guide…]]'
 - '[[Changes/Claude Code/2026-04-13-3-apps-and-integrations-changes-in-v2-1-105|3
   Apps and Integrations changes in v2.1.105]]'
-- '[[Changes/ElevenLabs/2026-04-13-sdk-releases|SDK Releases]]'
 source_release: '[[Releases/GitHub Copilot CLI/github-copilot-cli-2026-04-13-v1-0-25-github-308357690-3753e85b|github-copilot-cli-2026-04-13-v1-0-25-github-308357690-3753e85b]]'
 source_type: github_releases
 theme: apps-integrations
@@ -69,6 +70,8 @@ type: change
 # 5 Apps and Integrations changes in v1.0.25
 
 **GitHub Copilot CLI** · 2026-04-13 · [[Themes/apps-integrations|Apps and Integrations]] · Digest · [Official source](https://github.com/github/copilot-cli/releases/tag/v1.0.25) · from [[Releases/GitHub Copilot CLI/github-copilot-cli-2026-04-13-v1-0-25-github-308357690-3753e85b|1.0.25]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -103,14 +106,14 @@ Source: https://github.com/github/copilot-cli/releases/tag/v1.0.25
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Apps and Integrations
 
-- Earlier: 2026-04-13 · ElevenLabs · [[Changes/ElevenLabs/2026-04-13-sdk-releases|SDK Releases]]
+- Earlier: 2026-04-13 · Claude Code · [[Changes/Claude Code/2026-04-13-3-apps-and-integrations-changes-in-v2-1-105|3 Apps and Integrations changes in v2.1.105]]
 - Later: 2026-04-14 · Gemini CLI · [[Changes/Gemini CLI/2026-04-14-2-apps-and-integrations-changes-in-v0-38-0|2 Apps and Integrations changes in v0.38.0]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 89f1e09846f97d1a4aeeb1bd4f960f6fbda31d932593e493fbb638037adf3d30
+machine_hash: b4ed9c231b98579062df05d6057977a59d38511acdec77608f839b766f77157b
 product: qoder
 product_name: Qoder
 record:
@@ -57,6 +57,8 @@ type: change
 # Improved live voice usage alerts and draft handling
 
 **Qoder** · 2026-08-27 · [[Themes/voice|Voice and Audio]] · [Official source](https://changelog.qoder.com/app#0.1.1) · from [[Releases/Qoder/qoder-2026-08-27-0-1-1-3497a8d1|Qoder 0.1.1]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -84,7 +86,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

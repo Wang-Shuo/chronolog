@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 471fbae62f76298d19474180d497285ea3e08305b2a3a16d8b6a6fde23bf4def
+machine_hash: 4c39b54681cdf349b5d007dacbf9c67a3e6bca4f1d5bb405e17cdf524a07d66b
 product: github-copilot-cli
 product_name: GitHub Copilot CLI
 record:
@@ -66,6 +66,8 @@ type: change
 # Add the /voice command to dictate prompts using local speech-to-text models
 
 **GitHub Copilot CLI** · 2026-06-02 · [[Themes/voice|Voice and Audio]] · [Official source](https://github.com/github/copilot-cli/releases/tag/v1.0.59) · from [[Releases/GitHub Copilot CLI/github-copilot-cli-2026-06-02-v1-0-59-github-333374487-d071e1d4|1.0.59]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -88,7 +90,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 6effc25dbe879eb4c7f0668f420d59ecf50ee232fdb2545e69e5120f7e0fb765
+machine_hash: ab6edac81a03bd49d8b2271e7f18893fc709e3bc4f14fece87bd8e97d7be481d
 product: replit
 product_name: Replit
 record:
@@ -63,6 +63,8 @@ type: change
 # Image generation full rollout
 
 **Replit** · 2025-08-08 · [[Themes/image-generation|Image Generation]] · Launch · [Official source](https://docs.replit.com/updates/2025/08/08/changelog) · from [[Releases/Replit/replit-2025-08-08-2025-08-08-cb053c3d|Replit updates — 2025-08-08]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -76,7 +78,7 @@ type: change
 
 - [[Changes/Replit/2025-08-08-object-storage-agent-integration|Object Storage Agent integration]] · Account and Access
 - [[Changes/Replit/2025-08-08-improved-filesystem-search|Improved filesystem search]] · Context Window
-- [[Changes/Replit/2025-08-08-streamline-your-team-management-with-enhanced-scim-https-docs-replit-com-teams-i|Streamline your team management with enhanced…]] · Collaboration
+- [[Changes/Replit/2025-08-08-streamline-your-team-management-with-enhanced-scim-https-docs-replit-com-teams-i|Streamline your team management with enhanced…]] · Enterprise and Administration
 - [[Changes/Replit/2025-08-08-enterprise|Enterprise]] · Enterprise and Administration
 - [[Changes/Replit/2025-08-08-replit-app-to-organization-transfer|Replit App to Organization transfer]] · Collaboration
 - [[Changes/Replit/2025-08-08-live-activities-on-ios|Live activities on iOS]] · Mobile and Desktop
@@ -94,7 +96,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-06-26 · Descript · [[Changes/Descript/2023-06-26-text-to-image-generation|Text-to-image generation]]
+- Earliest classified record in the tracked set (unreviewed): 2023-06-26 · Descript · [[Changes/Descript/2023-06-26-text-to-image-generation|Text-to-image generation]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

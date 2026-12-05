@@ -2,8 +2,8 @@
 changes_count: 3
 date: '2024-01-24'
 description: 'Raycast release Raycast macos-v1 1.66.0 on 2024-01-24: 3 tracked changes
-  across Developer Workflow, Reliability and Performance, Other changes'
-machine_hash: 66de0c3fa913e714dc307dbac156b576ac9f0334fdc0bc0379618d2af8855cb1
+  across Interface Experience, Reliability and Performance, Other changes'
+machine_hash: 941353b50dd4b9b38ae56997d6ab01095c89c7553a58af4813c115501a5312cc
 product: raycast
 product_name: Raycast
 record:
@@ -46,6 +46,6 @@ Tracked 3 cards from 9 candidate lines; 1 line pending review.
 ## Change Cards
 <!-- chronolog:begin region="cards" -->
 - [[Changes/Raycast/2024-01-24-application-uninstaller-uninstalling-big-applications-is-now-much-faster-and-you|Application Uninstaller: Uninstalling big applications is now much faster and you…]] · Reliability and Performance
-- [[Changes/Raycast/2024-01-24-another-new-action-this-time-to-disable-commands-from-the-root-search-search-for|Another new action, this time to disable commands from the root search]] · Developer Workflow
+- [[Changes/Raycast/2024-01-24-another-new-action-this-time-to-disable-commands-from-the-root-search-search-for|Another new action, this time to disable commands from the root search]] · Interface Experience
 - [[Changes/Raycast/2024-01-24-5-other-changes-in-raycast-macos-v1-1-66-0|5 other changes in Raycast macos-v1 1.66.0]] · Other changes · Digest
 <!-- chronolog:end -->

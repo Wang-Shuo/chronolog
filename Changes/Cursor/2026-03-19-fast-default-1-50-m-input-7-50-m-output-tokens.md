@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: pricing
-machine_hash: d0c37a273eca964eea2d0e7dbc44a2cb0d83d8907cc64f36fa0e3fd8235f208f
+machine_hash: 737927cb5b05283d565f26c9805a8edf55bee95bf2834d51b235bce3be7e619d
 product: cursor
 product_name: Cursor
 record:
@@ -40,6 +40,14 @@ record:
   theme: pricing-model
   theme_matches: []
   theme_resolution: manual-semantic-rule-v2
+  theme_review:
+    rationale: 'Capability evidence also supports this primary theme: Announce Fast
+      Composer 2 rates of $1.50 per million input tokens and $7.50 per million output
+      tokens.'
+    reviewed_on: '2026-11-10'
+    reviewer: Codex · archived-evidence semantic review
+    source_sha256: 4dbec925ad089e7a769392ceda6074efd4f718fed68bc1ac0a00d65d80c0f100
+    theme: pricing-model
   title: 'Fast (default): $1.50/M input, $7.50/M output tokens'
   type: change
 related_changes:
@@ -59,6 +67,8 @@ type: change
 # Fast (default): $1.50/M input, $7.50/M output tokens
 
 **Cursor** · 2026-03-19 · [[Themes/pricing-model|Pricing Model]] · Pricing · [Official source](https://cursor.com/changelog/composer-2) · from [[Releases/Cursor/cursor-2026-03-19-composer-2-https-cursor-com-changelog-composer-2-8a6d25c8|Composer 2]]
+
+Theme classification reviewed: 2026-11-10 · Codex · archived-evidence semantic review. This is not a capability launch-date review.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -84,7 +94,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

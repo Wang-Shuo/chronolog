@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: b2efe3b2998224c9aff2b8666c904f04cad5f071e9039342fcdc5fe24af8e105
+machine_hash: 2029207f197ce3e4bc34761804ed1bcf94047679a0ee77e86f0e688a3d4aad79
 product: wispr-flow
 product_name: Wispr Flow
 record:
@@ -44,8 +44,9 @@ record:
   title: An idle Teams window no longer triggers meeting pop-ups (Notetaker)
   type: change
 related_changes:
+- '[[Changes/Devin/2026-10-09-hide-microsoft-teams-sessions-from-your-team|Hide Microsoft
+  Teams sessions from your team]]'
 - '[[Changes/Devin/2026-10-09-team-sync|Team sync]]'
-- '[[Changes/Devin/2026-10-09-microsoft-teams|Microsoft Teams]]'
 - '[[Changes/Wispr Flow/2026-10-09-speaker-detection-in-teams-gallery-view-and-google-meet-notetaker|Speaker
   detection in Teams gallery view and Google Meet (Notetaker)]]'
 source_release: '[[Releases/Wispr Flow/wispr-flow-2026-10-09-2026-10-09-58884c93|wispr-flow-2026-10-09-2026-10-09-58884c93]]'
@@ -59,6 +60,8 @@ type: change
 # An idle Teams window no longer triggers meeting pop-ups (Notetaker)
 
 **Wispr Flow** · 2026-10-09 · [[Themes/collaboration|Collaboration]] · Launch · [Official source](https://wisprflow.ai/whats-new#wispr-changelog-2026-10-05) · from [[Releases/Wispr Flow/wispr-flow-2026-10-09-2026-10-09-58884c93|Wispr Flow updates — 2026-10-09]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -82,14 +85,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Collaboration
 
-- Earlier: 2026-10-09 · Devin · [[Changes/Devin/2026-10-09-microsoft-teams|Microsoft Teams]]
+- Earlier: 2026-10-09 · Devin · [[Changes/Devin/2026-10-09-team-sync|Team sync]]
 - Later: 2026-10-10 · Open WebUI · [[Changes/Open WebUI/2026-10-10-13-collaboration-changes-in-v0-12-0|13 Collaboration changes in v0.12.0]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
+- Earliest classified record in the tracked set (unreviewed): 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

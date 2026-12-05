@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 0e9a0a907e85b90c8305a948ce8c616e72b76b1b6ce28283734dc8f290907541
+machine_hash: f96bc7df8f65f9f49b05300c9b645b28b06930e36ec746715e1657307c724031
 product: raycast
 product_name: Raycast
 record:
@@ -58,6 +58,8 @@ type: change
 # Added login for Jira via the preferences window
 
 **Raycast** · 2020-08-17 · [[Themes/account-access|Account and Access]] · [Official source](https://www.raycast.com/changelog/macos-v1/0-23-0) · from [[Releases/Raycast/raycast-2020-08-17-macos-v1-0-23-0-33dd6f01|Raycast macos-v1 0.23.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -71,7 +73,7 @@ type: change
 
 - [[Changes/Raycast/2020-08-17-quick-actions-got-more-responsive-in-jira-lists-to-allow-faster-transitioning-of|Quick actions got more responsive in Jira lists to allow faster transitioning…]] · Reliability and Performance
 - [[Changes/Raycast/2020-08-17-improved-tooltip-with-shortcuts-each-key-is-now-separated-to-make-it-easy-to-lea|Improved tooltip with shortcuts]] · Interface Experience
-- [[Changes/Raycast/2020-08-17-smarter-root-search|Smarter Root Search]] · Apps and Integrations
+- [[Changes/Raycast/2020-08-17-smarter-root-search|Smarter Root Search]] · Interface Experience
 - [[Changes/Raycast/2020-08-17-jira-epics-sub-tasks-and-custom-fields|Jira: Epics, sub-tasks and custom fields]] · Apps and Integrations
 - [[Changes/Raycast/2020-08-17-2-other-changes-in-raycast-macos-v1-0-23-0|2 other changes in Raycast macos-v1 0.23.0]] · Other changes
 <!-- chronolog:end -->
@@ -86,7 +88,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

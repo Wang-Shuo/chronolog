@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 8bf5b8397e2eb6558f0a47be45371adc04ccc93a3cb4e4d914ae09029d66f5c3
+machine_hash: 41645ff64b86b6cf329a8e000b035e48e1276e7cf3ae92d94affbad5fe3462a5
 product: dify
 product_name: Dify
 record:
@@ -44,7 +44,8 @@ record:
   title: 'feat(api): Add image multimodal support for LLMNode'
   type: change
 related_changes:
-- '[[Changes/Descript/2025-05-06-new-in-home-ai-video-maker|New in Home—AI video maker]]'
+- '[[Changes/Ollama/2025-04-26-add-support-for-meta-s-llama-4-https-ollama-com-library-llama4-multimodal-models|Add
+  support for Meta''s Llama 4((source link) multimodal models]]'
 - '[[Changes/Descript/2025-05-08-in-order-to-resolve-an-issue-related-to-content-protection-the-screen-recorder-o|In
   order to resolve an issue related to content protection, the Screen recorder…]]'
 - '[[Changes/Ollama/2025-05-13-2-multimodal-input-changes-in-v0-7-0|2 Multimodal Input
@@ -60,6 +61,8 @@ type: change
 # feat(api): Add image multimodal support for LLMNode
 
 **Dify** · 2025-05-15 · [[Themes/multimodal|Multimodal Input]] · [Official source](https://github.com/langgenius/dify/releases/tag/1.4.0) · from [[Releases/Dify/dify-2025-05-15-1-4-0-github-218877198-a895b1ee|v1.4.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -94,7 +97,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

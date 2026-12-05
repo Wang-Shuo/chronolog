@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: d9b65229b166e4c94bee141e7a3c0b75d11f00112202c29fe3ea3403356bc111
+machine_hash: fbd79b253b1b3be3fce5cb6048d100638c4a530a304c8f72856819549d22c836
 product: notion
 product_name: Notion
 record:
@@ -67,6 +67,8 @@ type: change
 # More ways to connect and govern context
 
 **Notion** · 2026-10-13 · [[Themes/context-window|Context Window]] · Launch · [Official source](https://www.notion.com/releases/2026-10-13) · from [[Releases/Notion/notion-2026-10-13-https-www-notion-com-releases-2026-10-13-a75e0ec7|Notion 3.8: Context for your agents]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -103,7 +105,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

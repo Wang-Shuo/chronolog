@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 13c5fcb387abe0867284eec1735d2799da5d113d21c41ffc32530f8f8ab74e56
+machine_hash: b7ba07ca598b99fb012232f353bcc458836b0f16f4344c5dc7b5a580db6feaf1
 product: runway
 product_name: Runway
 record:
@@ -44,10 +44,10 @@ record:
   title: Gen-4.5
   type: change
 related_changes:
+- '[[Changes/Cline/2025-12-11-11-model-support-changes-in-v3-41-0|11 Model Support
+  changes in v3.41.0]]'
 - '[[Changes/Codex CLI/2025-12-11-introducing-gpt-5-2-our-latest-frontier-model-with-improvements-across-knowledge|Introducing
   gpt-5.2 our latest frontier model with improvements across knowledge…]]'
-- '[[Changes/Dify/2025-12-11-9-model-support-changes-in-1-11-0|9 Model Support changes
-  in 1.11.0]]'
 - '[[Changes/GitHub Copilot CLI/2025-12-11-add-support-for-gpt-5-2|Add support for
   GPT-5.2]]'
 source_release: '[[Releases/Runway/runway-2025-12-11-2025-12-11-gen-4-5-97f20272|runway-2025-12-11-2025-12-11-gen-4-5-97f20272]]'
@@ -61,6 +61,8 @@ type: change
 # Gen-4.5
 
 **Runway** · 2025-12-11 · [[Themes/model-support|Model Support]] · Launch · [Official source](https://runway.com/changelog) · from [[Releases/Runway/runway-2025-12-11-2025-12-11-gen-4-5-97f20272|Gen-4.5]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -83,7 +85,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

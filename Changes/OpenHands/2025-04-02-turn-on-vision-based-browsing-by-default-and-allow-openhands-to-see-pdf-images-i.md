@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 3f26b99cbc204a2cb9e23bdf71d4483ba2c6d234fc5572f141d940c0add4ec01
+machine_hash: 343b83eabc737ec6d5fc1ab2a88bf1e0cc141355d28fe0c646d4455fc458507f
 product: openhands
 product_name: OpenHands
 record:
@@ -70,6 +70,8 @@ type: change
 # Turn on vision-based browsing by default and allow OpenHands to see PDF / images…
 
 **OpenHands** · 2025-04-02 · [[Themes/search-browsing|Search and Browsing]] · [Official source](https://github.com/OpenHands/OpenHands/releases/tag/0.31.0) · from [[Releases/OpenHands/openhands-2025-04-02-0-31-0-github-209939505-1b9e3a2d|0.31.0 - 2025-04-02]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -96,7 +98,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-05-28 · Descript · [[Changes/Descript/2020-05-28-added-ability-to-batch-delete-ignore-search-results|Added ability to batch delete/ignore search results]]
+- Earliest classified record in the tracked set (unreviewed): 2020-05-28 · Descript · [[Changes/Descript/2020-05-28-added-ability-to-batch-delete-ignore-search-results|Added ability to batch delete/ignore search results]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

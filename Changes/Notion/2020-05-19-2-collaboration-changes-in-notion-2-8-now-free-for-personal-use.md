@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: b04d57837fd4f3570bfbe16f9bc5505d201de8afa15483b692f022d0b0fc2d3d
+machine_hash: d9d53da8d0a7a6156c84f3ceeeb8c39f9ae69c02097f839d5f0cecbdc3cede4d
 product: notion
 product_name: Notion
 record:
@@ -69,6 +69,8 @@ type: change
 # 2 Collaboration changes in Notion 2.8, now free for personal use 🤘
 
 **Notion** · 2020-05-19 · [[Themes/collaboration|Collaboration]] · Digest · [Official source](https://www.notion.com/releases/2020-05-19) · from [[Releases/Notion/notion-2020-05-19-https-www-notion-com-releases-2020-05-19-52004e7d|Notion 2.8, now free for personal use 🤘]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -101,7 +103,7 @@ Source: https://www.notion.com/releases/2020-05-19
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
+- Earliest classified record in the tracked set (unreviewed): 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

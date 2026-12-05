@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: c4e0179d46cc2c325c6fe902faaa5fb7e5c805567fb533abc53304f67f2469ae
+machine_hash: 55480da2930b0d295bf41fa4362d75e7abae3bc0228d22b5b0517317445a3959
 product: aider
 product_name: Aider
 record:
@@ -60,6 +60,8 @@ type: change
 # Provide GPT with detailed error if it makes a bad edit block, ask for a retry
 
 **Aider** · 2023-07-22 · [[Themes/editor-experience|Editor Experience]] · [Official source](https://github.com/Aider-AI/aider/releases/tag/v0.10.0) · from [[Releases/Aider/aider-2023-07-22-v0-10-0-github-113187659-b0aea783|v0.10.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,7 +89,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

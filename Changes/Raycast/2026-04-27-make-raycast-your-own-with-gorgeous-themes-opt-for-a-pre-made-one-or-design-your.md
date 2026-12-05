@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 21c6a1bbe75e2c9630cd8e4db29bba059c628855a33c0729dd5a51dd210994e5
+machine_hash: fd9354780259814ba0ef55f67cbaecddd5beee07d5222de6eabf275354395528
 product: raycast
 product_name: Raycast
 record:
@@ -51,10 +51,10 @@ record:
   title: Make Raycast your own with gorgeous themes
   type: change
 related_changes:
+- "[[Changes/Open WebUI/2026-04-21-shared-chat-access-controls-you-can-now-control-who-has-access-to-a-shared-chat|\U0001F517
+  Shared chat access controls. You can now control who has access to a shared…]]"
 - '[[Changes/Codex CLI/2026-04-23-2-collaboration-changes-in-rust-v0-123-0|2 Collaboration
   changes in rust-v0.123.0]]'
-- '[[Changes/Codex CLI/2026-04-24-windows-bazel-ci-now-uses-a-stable-path-and-shared-query-startup-path-for-better|Windows
-  Bazel CI now uses a stable PATH and shared query startup path for better…]]'
 - '[[Changes/ElevenLabs/2026-04-27-other|Other]]'
 source_release: '[[Releases/Raycast/raycast-2026-04-27-windows-0-55-35781314|raycast-2026-04-27-windows-0-55-35781314]]'
 source_type: raycast_changelog
@@ -67,6 +67,8 @@ type: change
 # Make Raycast your own with gorgeous themes
 
 **Raycast** · 2026-04-27 · [[Themes/collaboration|Collaboration]] · [Official source](https://www.raycast.com/changelog/windows/0-55) · from [[Releases/Raycast/raycast-2026-04-27-windows-0-55-35781314|Raycast windows 0.55]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -97,7 +99,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
+- Earliest classified record in the tracked set (unreviewed): 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

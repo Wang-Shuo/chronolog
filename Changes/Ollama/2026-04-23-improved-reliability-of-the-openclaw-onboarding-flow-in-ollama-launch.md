@@ -1,23 +1,23 @@
 ---
 card_id: ollama-2026-04-23-71e24c
 date: '2026-04-23'
-description: 'Ollama · 2026-04-23 · Interface Experience: Improved reliability of
-  the OpenClaw onboarding flow in `ollama launch`'
+description: 'Ollama · 2026-04-23 · Reliability and Performance: Improved reliability
+  of the OpenClaw onboarding flow in `ollama launch`'
 diffusion:
-  first_in_tracked: '[[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed
-    Sidebar]]'
+  first_in_tracked: '[[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening
+    Projects is now much faster]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 2566
+  lag_days: 2712
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
-  theme: interface-experience
+  theme: reliability-performance
   tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 39acfd0bf0ba17bcff5040c1f8190468dafb87600b9c188f431b841f03da8975
+machine_hash: 7b61b4274034be01f86222d653d5ae22023dd19cafbd1a6c67ff5eded1ea0ffe
 product: ollama
 product_name: Ollama
 record:
@@ -37,21 +37,20 @@ record:
   slug: improved-reliability-of-the-openclaw-onboarding-flow-in-ollama-launch
   source_release: ollama-2026-04-23-v0-21-2-github-312498850-5f25f839
   source_type: github_releases
-  theme: interface-experience
-  theme_matches: []
-  theme_resolution: manual-semantic-rule-v1
+  theme: reliability-performance
+  theme_resolution: semantic-boundary-review-v1
   title: Improved reliability of the OpenClaw onboarding flow in `ollama launch`
   type: change
 related_changes:
-- '[[Changes/Codex CLI/2026-04-23-18633-use-app-server-thread-names-in-tui-picker-etraut-openai|♯18633
-  Use app server thread names in TUI picker @etraut-openai]]'
-- '[[Changes/Gemini CLI/2026-04-23-stop-showing-scrollbar-unless-we-are-in-terminalbuffer-mode-by-jacob314-in-https|Stop
-  showing scrollbar unless we are in terminalBuffer mode]]'
-- '[[Changes/GitHub Copilot CLI/2026-04-23-4-interface-experience-changes-in-v1-0-35|4
-  Interface Experience changes in v1.0.35]]'
+- '[[Changes/Codex CLI/2026-04-23-18662-feat-add-metric-to-track-the-number-of-turns-with-memory-usage-jif-oai|♯18662
+  feat: add metric to track the number of turns with memory usage @jif-oai]]'
+- '[[Changes/Gemini CLI/2026-04-23-2-reliability-and-performance-changes-in-v0-39-0|2
+  Reliability and Performance changes in v0.39.0]]'
+- '[[Changes/GitHub Copilot CLI/2026-04-23-improve-rendering-performance-when-displaying-large-amounts-of-text-in-the-timel|Improve
+  rendering performance when displaying large amounts of text in the timeline]]'
 source_release: '[[Releases/Ollama/ollama-2026-04-23-v0-21-2-github-312498850-5f25f839|ollama-2026-04-23-v0-21-2-github-312498850-5f25f839]]'
 source_type: github_releases
-theme: interface-experience
+theme: reliability-performance
 title: Improved reliability of the OpenClaw onboarding flow in ollama launch
 type: change
 ---
@@ -59,7 +58,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # Improved reliability of the OpenClaw onboarding flow in `ollama launch`
 
-**Ollama** · 2026-04-23 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://github.com/ollama/ollama/releases/tag/v0.21.2) · from [[Releases/Ollama/ollama-2026-04-23-v0-21-2-github-312498850-5f25f839|v0.21.2]]
+**Ollama** · 2026-04-23 · [[Themes/reliability-performance|Reliability and Performance]] · [Official source](https://github.com/ollama/ollama/releases/tag/v0.21.2) · from [[Releases/Ollama/ollama-2026-04-23-v0-21-2-github-312498850-5f25f839|v0.21.2]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -76,16 +77,16 @@ type: change
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Interface Experience
+## Nearby in Reliability and Performance
 
-- Earlier: 2026-04-23 · GitHub Copilot CLI · [[Changes/GitHub Copilot CLI/2026-04-23-4-interface-experience-changes-in-v1-0-35|4 Interface Experience changes in v1.0.35]]
-- Later: 2026-04-23 · OpenCode · [[Changes/OpenCode/2026-04-23-desktop-keep-project-avatar-previews-consistent-between-the-sidebar-and-edit-dia|Desktop Keep project avatar previews consistent between the sidebar and edit dialog]]
+- Earlier: 2026-04-23 · GitHub Copilot CLI · [[Changes/GitHub Copilot CLI/2026-04-23-improve-rendering-performance-when-displaying-large-amounts-of-text-in-the-timel|Improve rendering performance when displaying large amounts of text in the timeline]]
+- Later: 2026-04-24 · Cline · [[Changes/Cline/2026-04-24-add-periodic-memory-usage-logging|add periodic memory usage logging]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

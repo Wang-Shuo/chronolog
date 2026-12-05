@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 349d13ec741cc849d04f0ca750e849746c8c8fab353b2287c12fb3099726b043
+machine_hash: c7b281f7f3720db2dd3c15ab1a8e433aab07ff031823746943fd91c32b73e8f1
 product: heygen
 product_name: HeyGen
 record:
@@ -68,6 +68,8 @@ type: change
 # A faster, cleaner editing experience
 
 **HeyGen** · 2025-12-01 · [[Themes/reliability-performance|Reliability and Performance]] · Launch · [Official source](https://heygen.noticeable.news/publications/ai-studio-updates) · from [[Releases/HeyGen/heygen-2025-12-01-https-heygen-noticeable-news-publications-ai-studio-updates-a4035392|AI Studio updates]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -97,7 +99,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

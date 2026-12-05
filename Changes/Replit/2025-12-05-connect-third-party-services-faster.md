@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 0da9d3ee904eb93690e9ff9de35b4cf723ad2a9e0f962a635b946222d48dae47
+machine_hash: f3fa3356325f01916da3eea1de30331994778fc072399d5d79b8b9c441864150
 product: replit
 product_name: Replit
 record:
@@ -66,6 +66,8 @@ type: change
 # Connect third-party services faster
 
 **Replit** · 2025-12-05 · [[Themes/reliability-performance|Reliability and Performance]] · Launch · [Official source](https://docs.replit.com/updates/2025/12/05/changelog) · from [[Releases/Replit/replit-2025-12-05-2025-12-05-a5f5ba3b|Replit updates — 2025-12-05]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -92,7 +94,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

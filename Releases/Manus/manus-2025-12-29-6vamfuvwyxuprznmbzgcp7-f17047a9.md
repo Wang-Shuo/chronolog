@@ -2,8 +2,8 @@
 changes_count: 1
 date: '2025-12-29'
 description: 'Manus release Manus''s next step on 2025-12-29: 1 tracked change across
-  Agent Mode'
-machine_hash: f55fce3a3e10739e24bba787eea2d22ad082297ae0304efcce42268d031bf863
+  Other changes'
+machine_hash: 6c660fca35885978eae82291a9d76a7de77c29c2264aed23eab63932990c8c8d
 product: manus
 product_name: Manus
 record:
@@ -45,5 +45,5 @@ Tracked 1 card from 1 candidate line.
 
 ## Change Cards
 <!-- chronolog:begin region="cards" -->
-- [[Changes/Manus/2025-12-29-manus-is-joining-meta-nothing-changes-for-you-same-team-same-product-same-commit|Manus's next step]] · Agent Mode
+- [[Changes/Manus/2025-12-29-manus-is-joining-meta-nothing-changes-for-you-same-team-same-product-same-commit|Manus's next step]] · Other changes
 <!-- chronolog:end -->

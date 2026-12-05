@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: fc14474bd5b972c43d8ecbaf2171bae3c3bb79b72c70a7f4871f46df17313ec1
+machine_hash: f38c66cb66644f1c8fd2607e4c05958db06b50e845ee54b19f2e970fdf97afe4
 product: cline
 product_name: Cline
 record:
@@ -65,6 +65,8 @@ type: change
 # Add support for Gemini 2.5 Pro Preview 06-05 model to Vertex AI and Google Gemini…
 
 **Cline** · 2025-06-05 · [[Themes/model-support|Model Support]] · [Official source](https://github.com/cline/cline/releases/tag/v3.17.11) · from [[Releases/Cline/cline-2025-06-05-v3-17-11-github-223476992-8ed0e1af|v3.17.11]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,7 +89,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

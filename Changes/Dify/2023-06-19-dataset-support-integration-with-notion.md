@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 422874a17d97871a34f31c19540729c76e041afb26556ee6e32e17bd3d9ef6a8
+machine_hash: 2bf71080bfe9c36da0d3be9b77c80b18cab4a9c3974b0ce527ee837b61aef954
 product: dify
 product_name: Dify
 record:
@@ -60,6 +60,8 @@ type: change
 # 📃 Dataset support integration with **Notion**
 
 **Dify** · 2023-06-19 · [[Themes/apps-integrations|Apps and Integrations]] · [Official source](https://github.com/langgenius/dify/releases/tag/0.3.4) · from [[Releases/Dify/dify-2023-06-19-0-3-4-github-109059654-5434073b|Version 0.3.4]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -84,7 +86,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

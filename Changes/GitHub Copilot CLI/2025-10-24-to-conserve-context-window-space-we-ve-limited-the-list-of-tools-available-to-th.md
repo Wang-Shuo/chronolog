@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 5a0d11f11147b02aa376ab48018cd39780ce5f7cea952c2c02ef61d2d4a26af1
+machine_hash: a25e97884af83f94b50a3529d2f8ac8dcb5cede3f01b8d48087543eed830c85e
 product: github-copilot-cli
 product_name: GitHub Copilot CLI
 record:
@@ -82,6 +82,8 @@ type: change
 # To conserve context window space, we've limited the list of tools available…
 
 **GitHub Copilot CLI** · 2025-10-24 · [[Themes/context-window|Context Window]] · [Official source](https://github.com/github/copilot-cli/releases/tag/v0.0.350) · from [[Releases/GitHub Copilot CLI/github-copilot-cli-2025-10-24-v0-0-350-github-256864744-709fc85c|0.0.350]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -104,13 +106,13 @@ type: change
 ## Nearby in Context Window
 
 - Earlier: 2025-10-24 · Devin · [[Changes/Devin/2025-10-24-pre-selected-user-roles|Pre-selected User Roles]]
-- Later: 2025-10-29 · Cursor · [[Changes/Cursor/2025-10-29-improved-prompt-ui|Improved Prompt UI]]
+- Later: 2025-10-29 · Cursor · [[Changes/Cursor/2025-10-29-team-commands|Team Commands]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

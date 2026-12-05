@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 72c12e93330972e60b32d9a2fba02c52da6c775c763b944ebdba13bf40c3189d
+machine_hash: 4221534c9d4883a540ec13261dcc31731f5f8a546bf488b4ac3716972b4ee734
 product: dify
 product_name: Dify
 record:
@@ -41,10 +41,10 @@ record:
   title: 'feat(web): locate workflow nodes by node_id in the workflow editor'
   type: change
 related_changes:
-- '[[Changes/Recraft/2026-07-23-you-can-now-edit-vectors-directly-in-recraft-studio-without-exporting-them-to-an|Edit
-  vectors directly in Recraft Studio, without exporting them to another tool]]'
 - '[[Changes/Devin/2026-07-24-this-release-also-includes-many-smaller-fixes-and-improvements-including-faster|This
   release also includes many smaller fixes and improvements, including faster…]]'
+- '[[Changes/Lovable/2026-07-24-open-projects-in-background-tabs-on-desktop|Open projects
+  in background tabs on desktop]]'
 - '[[Changes/Open WebUI/2026-07-27-7-editor-experience-changes-in-v0-11-0|7 Editor
   Experience changes in v0.11.0]]'
 source_release: '[[Releases/Dify/dify-2026-07-28-1-16-1-github-360820489-855a9365|dify-2026-07-28-1-16-1-github-360820489-855a9365]]'
@@ -58,6 +58,8 @@ type: change
 # feat(web): locate workflow nodes by node_id in the workflow editor
 
 **Dify** · 2026-07-28 · [[Themes/editor-experience|Editor Experience]] · [Official source](https://github.com/langgenius/dify/releases/tag/1.16.1) · from [[Releases/Dify/dify-2026-07-28-1-16-1-github-360820489-855a9365|v1.16.1 - Bug Fixes and Security Enhancements]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -99,7 +101,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

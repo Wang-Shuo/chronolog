@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: a7502d0265402cf8989105b2edd69115f6a701bc041e1e58c6074ac74861cbfc
+machine_hash: bff324a70f4fd4fac0f39e7bcb948c550fbf9c026d822ff197bd95d071cda0ae
 product: raycast
 product_name: Raycast
 record:
@@ -43,10 +43,10 @@ record:
     anymore'
   type: change
 related_changes:
-- '[[Changes/Notion/2022-05-03-one-property-default-add-items-from-database-b-to-database-a-without-creating-an|One
-  property (default)]]'
 - '[[Changes/Raycast/2022-05-04-2-interface-experience-changes-in-raycast-macos-v1-1-34-0|2
   Interface Experience changes in Raycast macos-v1 1.34.0]]'
+- '[[Changes/Raycast/2022-05-18-various-optimizations-that-should-improve-the-app-s-cold-start-time-reduce-the-a|Various
+  optimizations that should improve the app’s cold start time, reduce…]]'
 - '[[Changes/Raycast/2022-05-18-declined-events-aren-t-displayed-in-the-menu-bar-anymore|Declined
   events aren’t displayed in the menu bar anymore]]'
 source_release: '[[Releases/Raycast/raycast-2022-06-07-macos-v1-1-36-0-e142f311|raycast-2022-06-07-macos-v1-1-36-0-e142f311]]'
@@ -61,6 +61,8 @@ type: change
 # Calendar : Events longer than 24h should not be displayed in the menu bar anymore
 
 **Raycast** · 2022-06-07 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://www.raycast.com/changelog/macos-v1/1-36-0) · from [[Releases/Raycast/raycast-2022-06-07-macos-v1-1-36-0-e142f311|Raycast macos-v1 1.36.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,7 +89,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

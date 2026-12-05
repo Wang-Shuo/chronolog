@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 49437837690438263845ef061a8ac03f711aef3c88c5a2a424146dacf23bb41e
+machine_hash: f6a1f8c1533d0b1c02fc25701e1638f55ad171988d2c3ad870aecc840e6c5f33
 product: deepseek-api
 product_name: DeepSeek API
 record:
@@ -53,6 +53,12 @@ record:
   source_release: deepseek-api-2026-10-17-2026-10-17-2905e67c
   source_type: deepseek_changelog
   theme: search-browsing
+  theme_review:
+    rationale: The archived excerpt supports this product/theme scope.
+    reviewed_on: '2026-11-10'
+    reviewer: Codex · archived-evidence semantic review
+    source_sha256: 3d5d218297638bc46e639c190ae6f73dc9d48e6d3cf6d7134a62c20d7fb0000d
+    theme: search-browsing
   title: Opening up the in-house search API
   type: change
 related_changes:
@@ -73,6 +79,8 @@ type: change
 # Opening up the in-house search API
 
 **DeepSeek API** · 2026-10-17 · [[Themes/search-browsing|Search and Browsing]] · Launch · [Official source](https://api-docs.deepseek.com/updates/#date-2026-10-17) · from [[Releases/DeepSeek API/deepseek-api-2026-10-17-2026-10-17-2905e67c|DeepSeek API updates — 2026-10-17]]
+
+Theme classification reviewed: 2026-11-10 · Codex · archived-evidence semantic review. This is not a capability launch-date review.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -97,7 +105,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-05-28 · Descript · [[Changes/Descript/2020-05-28-added-ability-to-batch-delete-ignore-search-results|Added ability to batch delete/ignore search results]]
+- Earliest classified record in the tracked set (unreviewed): 2020-05-28 · Descript · [[Changes/Descript/2020-05-28-added-ability-to-batch-delete-ignore-search-results|Added ability to batch delete/ignore search results]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

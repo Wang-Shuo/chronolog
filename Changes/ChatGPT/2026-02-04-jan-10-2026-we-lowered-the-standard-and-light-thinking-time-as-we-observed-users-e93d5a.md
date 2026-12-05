@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: e26db5afbf8de5efaa9840ba62979eb27f59d3384348e724f914136fe7343720
+machine_hash: 8415014de4c3a314051e3b1c13ab6ad0e0d3fdf3e36fa13deeb6413d07e45e28
 product: chatgpt
 product_name: ChatGPT
 record:
@@ -89,8 +89,8 @@ record:
     users…'
   type: change
 related_changes:
-- '[[Changes/Dify/2026-02-03-5-model-support-changes-in-1-12-0|5 Model Support changes
-  in 1.12.0]]'
+- '[[Changes/Claude Code/2026-02-03-changed-model-to-execute-immediately-instead-of-being-queued|Changed
+  /model to execute immediately instead of being queued]]'
 - '[[Changes/GitHub Copilot CLI/2026-02-03-improve-handling-of-chat-history-when-switching-between-model-families|Improve
   handling of chat history when switching between model families]]'
 - '[[Changes/OpenCode/2026-02-03-5-model-support-changes-in-v1-1-49|5 Model Support
@@ -107,6 +107,8 @@ type: change
 # Jan 10, 2026: We lowered the Standard and Light thinking time as we observed users…
 
 **ChatGPT** · 2026-02-04 · [[Themes/model-support|Model Support]] · [Official source](https://help.openai.com/en/articles/6825453-chatgpt-release-notes#update-on-thinking-time-settings-for-gpt-52-thinking-in-chatgpt) · from [[Releases/ChatGPT/chatgpt-2026-02-04-update-on-thinking-time-settings-for-gpt-5-2-thinking-in-chatgpt-6e7ea431|Update on thinking time settings for GPT-5.2 Thinking in ChatGPT]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -129,7 +131,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 77ea4746de5d18ca527b92e781db7bf3cebfc8cfc4dcc2f4496a35b073400384
+machine_hash: 9829c987399dfab845e2f69fb31043dff4c49706434508acc4bde5a0106c7164
 product: github-copilot-cli
 product_name: GitHub Copilot CLI
 record:
@@ -50,12 +50,12 @@ record:
   title: 4 Developer Workflow changes in v1.0.35
   type: change
 related_changes:
-- '[[Changes/Codex CLI/2026-04-23-2-developer-workflow-changes-in-rust-v0-124-0|2
-  Developer Workflow changes in rust-v0.124.0]]'
 - '[[Changes/Codex CLI/2026-04-23-11-developer-workflow-changes-in-rust-v0-123-0|11
   Developer Workflow changes in rust-v0.123.0]]'
 - '[[Changes/Gemini CLI/2026-04-23-3-developer-workflow-changes-in-v0-39-0|3 Developer
   Workflow changes in v0.39.0]]'
+- '[[Changes/Gemini CLI/2026-04-23-use-macos-latest-large-runner-where-applicable-by-scidomino-in-https-github-com|use
+  macos-latest-large runner where applicable]]'
 source_release: '[[Releases/GitHub Copilot CLI/github-copilot-cli-2026-04-23-v1-0-35-github-312982689-0111445c|github-copilot-cli-2026-04-23-v1-0-35-github-312982689-0111445c]]'
 source_type: github_releases
 theme: developer-workflow
@@ -67,6 +67,8 @@ type: change
 # 4 Developer Workflow changes in v1.0.35
 
 **GitHub Copilot CLI** · 2026-04-23 · [[Themes/developer-workflow|Developer Workflow]] · Digest · [Official source](https://github.com/github/copilot-cli/releases/tag/v1.0.35) · from [[Releases/GitHub Copilot CLI/github-copilot-cli-2026-04-23-v1-0-35-github-312982689-0111445c|1.0.35]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -102,14 +104,14 @@ Source: https://github.com/github/copilot-cli/releases/tag/v1.0.35
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Developer Workflow
 
-- Earlier: 2026-04-23 · Gemini CLI · [[Changes/Gemini CLI/2026-04-23-3-developer-workflow-changes-in-v0-39-0|3 Developer Workflow changes in v0.39.0]]
+- Earlier: 2026-04-23 · Gemini CLI · [[Changes/Gemini CLI/2026-04-23-use-macos-latest-large-runner-where-applicable-by-scidomino-in-https-github-com|use macos-latest-large runner where applicable]]
 - Later: 2026-04-23 · OpenCode · [[Changes/OpenCode/2026-04-23-support-pull-diagnostics-from-lsp-servers-that-use-them|Support pull diagnostics from LSP servers that use them]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
+- Earliest classified record in the tracked set (unreviewed): 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

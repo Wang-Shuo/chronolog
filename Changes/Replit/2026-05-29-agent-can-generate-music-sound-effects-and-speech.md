@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: launch
-machine_hash: 62e39f32f9869251d29fdf68f10fc4e9b1b07f2288c3309ac4947096a72ecdec
+machine_hash: 8214c90617653e12d6ea52231dd2a9cf8276be0e6f2e09e6d20ba1870a205c37
 product: replit
 product_name: Replit
 record:
@@ -47,11 +47,12 @@ record:
   title: Agent can generate music, sound effects, and speech
   type: change
 related_changes:
+- '[[Changes/Cursor/2026-05-29-auto-review-is-a-new-run-mode-that-allows-cursor-to-work-for-longer-with-fewer-a-61df08|Auto-review
+  Run Mode]]'
 - '[[Changes/GitHub Copilot CLI/2026-05-29-add-builtinagents-rubberduck-setting-to-enable-or-disable-the-rubber-duck-agent|Add
   builtInAgents.rubberDuck setting to enable or disable the rubber duck agent…]]'
 - '[[Changes/Kimi Code/2026-05-29-3-agent-mode-changes-in-kimi-code-0-6-0|3 Agent
   Mode changes in Kimi Code 0.6.0]]'
-- '[[Changes/Replit/2026-05-29-agent|Agent]]'
 source_release: '[[Releases/Replit/replit-2026-05-29-2026-05-29-e3cfe151|replit-2026-05-29-2026-05-29-e3cfe151]]'
 source_type: replit_changelog
 theme: agent-mode
@@ -63,6 +64,8 @@ type: change
 # Agent can generate music, sound effects, and speech
 
 **Replit** · 2026-05-29 · [[Themes/agent-mode|Agent Mode]] · Launch · [Official source](https://docs.replit.com/updates/2026/05/29/changelog) · from [[Releases/Replit/replit-2026-05-29-2026-05-29-e3cfe151|Replit updates — 2026-05-29]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -74,8 +77,6 @@ type: change
 <!-- chronolog:begin region="context" -->
 ## Also in this release
 
-- [[Changes/Replit/2026-05-29-teams-and-enterprise|Teams and Enterprise]] · Enterprise and Administration
-- [[Changes/Replit/2026-05-29-agent|Agent]] · Agent Mode
 - [[Changes/Replit/2026-05-29-upgrade-to-enterprise-without-leaving-replit|Upgrade to Enterprise without leaving Replit]] · Enterprise and Administration
 - [[Changes/Replit/2026-05-29-generate-media-right-on-canvas|Generate media right on Canvas]] · Files and Data
 - [[Changes/Replit/2026-05-29-billing|Billing]] · Pricing Model
@@ -93,7 +94,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

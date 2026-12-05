@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 13fcab3e8402212663325c83044b15fbdbc58733fdc12d300b496775ac942619
+machine_hash: c58ab3bcd1bb17a682b61349da9c3f8dae2422ef82619911303cdf73ad94a663
 product: replit
 product_name: Replit
 record:
@@ -65,6 +65,8 @@ type: change
 # Teams and Enterprise
 
 **Replit** · 2026-02-13 · [[Themes/enterprise-admin|Enterprise and Administration]] · Launch · [Official source](https://docs.replit.com/updates/2026/02/13/changelog) · from [[Releases/Replit/replit-2026-02-13-2026-02-13-6a679506|Replit updates — 2026-02-13]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -88,13 +90,13 @@ type: change
 ## Nearby in Enterprise and Administration
 
 - Earlier: 2026-02-13 · Claude · [[Changes/Claude/2026-02-13-analytics-api-for-enterprise-plans|Analytics API for Enterprise plans]]
-- Later: 2026-02-20 · Devin · [[Changes/Devin/2026-02-20-devin-review-for-github-enterprise-server|Devin Review for GitHub Enterprise Server]]
+- Later: 2026-02-20 · Replit · [[Changes/Replit/2026-02-20-deployment-visibility-settings|Deployment visibility settings]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
+- Earliest classified record in the tracked set (unreviewed): 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -1,23 +1,24 @@
 ---
 card_id: cursor-2025-02-19-6504aa
 date: '2025-02-19'
-description: 'Cursor · 2025-02-19 · Context Window: UI refresh: Phase one of a fresh
-  coat of paint with new default Cursor themes designed for focus. We''ve also simplified…'
+description: 'Cursor · 2025-02-19 · Agent Mode: UI refresh: Phase one of a fresh coat
+  of paint with new default Cursor themes designed for focus. We''ve also simplified
+  the…'
 diffusion:
-  first_in_tracked: '[[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click
-    to select a range]]'
+  first_in_tracked: '[[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents,
+    new docs]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 1981
+  lag_days: 594
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
-  theme: context-window
+  theme: agent-mode
   tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: change
-machine_hash: b66f618966c0fd9b80d2b358af7bdfe9f2ec76077d3fe4e9381e43bebdcff050
+machine_hash: 0ee8207dd5963e1bb65dcaecf52405875fac8ba4e178c43cdf39d48206cdd373
 product: cursor
 product_name: Cursor
 record:
@@ -42,33 +43,18 @@ record:
   slug: ui-refresh-phase-one-of-a-fresh-coat-of-paint-with-new-default-cursor-themes-des
   source_release: cursor-2025-02-19-0-46-x-https-cursor-com-changelog-0-46-x-640a0a10
   source_type: cursor_changelog
-  theme: context-window
-  theme_matches:
-  - matched_terms:
-    - agent
-    score: 50
-    theme: agent-mode
-  - matched_terms:
-    - context
-    score: 50
-    theme: context-window
-  - matched_terms:
-    - menu
-    score: 50
-    theme: interface-experience
-  theme_resolution: manual-semantic-rule-v1
+  theme: agent-mode
+  theme_resolution: semantic-boundary-review-v1
   title: 'UI refresh: Phase one of a fresh coat of paint with new default Cursor themes…'
   type: change
 related_changes:
-- '[[Changes/Dify/2025-02-07-feat-add-completion-mode-and-context-size-options-for-llm-configuration-by-laipz|feat:
-  add completion mode and context size options for LLM configuration]]'
-- '[[Changes/LM Studio/2025-02-18-use-the-new-visualize-accepted-draft-tokens-feature-to-watch-speculative-decodin|Use
-  the new "Visualize accepted draft tokens" feature to watch speculative decoding…]]'
-- '[[Changes/Cline/2025-02-19-new-advanced-setting-to-disable-the-browser-tool-improved-support-for-aws-bedroc|New
-  advanced setting to disable the browser tool, improved support for AWS Bedrock…]]'
+- '[[Changes/ElevenLabs/2025-02-17-agents-platform|Agents Platform]]'
+- '[[Changes/ElevenLabs/2025-02-17-api|API]]'
+- '[[Changes/AnythingLLM/2025-02-18-2-agent-mode-changes-in-v1-7-4|2 Agent Mode changes
+  in v1.7.4]]'
 source_release: '[[Releases/Cursor/cursor-2025-02-19-0-46-x-https-cursor-com-changelog-0-46-x-640a0a10|cursor-2025-02-19-0-46-x-https-cursor-com-changelog-0-46-x-640a0a10]]'
 source_type: cursor_changelog
-theme: context-window
+theme: agent-mode
 title: 'UI refresh: Phase one of a fresh coat of paint with new default Cursor themes…'
 type: change
 ---
@@ -76,7 +62,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # UI refresh: Phase one of a fresh coat of paint with new default Cursor themes…
 
-**Cursor** · 2025-02-19 · [[Themes/context-window|Context Window]] · [Official source](https://cursor.com/changelog/0-46-x) · from [[Releases/Cursor/cursor-2025-02-19-0-46-x-https-cursor-com-changelog-0-46-x-640a0a10|Agent is ready and UI refresh]]
+**Cursor** · 2025-02-19 · [[Themes/agent-mode|Agent Mode]] · [Official source](https://cursor.com/changelog/0-46-x) · from [[Releases/Cursor/cursor-2025-02-19-0-46-x-https-cursor-com-changelog-0-46-x-640a0a10|Agent is ready and UI refresh]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -102,16 +90,16 @@ type: change
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Context Window
+## Nearby in Agent Mode
 
-- Earlier: 2025-02-19 · Cline · [[Changes/Cline/2025-02-19-new-advanced-setting-to-disable-the-browser-tool-improved-support-for-aws-bedroc|New advanced setting to disable the browser tool, improved support for AWS Bedrock…]]
-- Later: 2025-02-20 · Gemini · [[Changes/Gemini/2025-02-20-document-upload-is-now-available-to-all-gemini-users|Document upload is now available to all Gemini users]]
+- Earlier: 2025-02-18 · AnythingLLM · [[Changes/AnythingLLM/2025-02-18-2-agent-mode-changes-in-v1-7-4|2 Agent Mode changes in v1.7.4]]
+- Later: 2025-02-21 · Replit · [[Changes/Replit/2025-02-21-improved-international-character-support-in-screenshots|Improved international character support in screenshots]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

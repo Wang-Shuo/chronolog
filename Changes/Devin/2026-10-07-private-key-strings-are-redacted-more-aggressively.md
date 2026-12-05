@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 0d9a54093149a420fd683d130a8ba12e2ae5b987efa592994933727234d334ba
+machine_hash: fa21145538eeae4f74d3eecf5707d7eaf8f3cb7e8638085d8a140a16a6cec702
 product: devin
 product_name: Devin
 record:
@@ -64,6 +64,8 @@ type: change
 # Private Key Strings Are Redacted More Aggressively
 
 **Devin** · 2026-10-07 · [[Themes/developer-workflow|Developer Workflow]] · Launch · [Official source](https://docs.devin.ai/release-notes/2026) · from [[Releases/Devin/devin-2026-10-07-2026-10-07-b6b5dd50|Devin updates — 2026-10-07]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -82,7 +84,7 @@ type: change
 - [[Changes/Devin/2026-10-07-settings-dialogs-use-the-updated-form-styling|Settings Dialogs Use the Updated Form Styling]] · Automation and Scheduling
 - [[Changes/Devin/2026-10-07-analytics|Analytics]] · Editor Experience
 - [[Changes/Devin/2026-10-07-devin-review-permissions|Devin Review Permissions]] · Safety and Privacy
-- [[Changes/Devin/2026-10-07-microsoft-teams|Microsoft Teams]] · Collaboration
+- [[Changes/Devin/2026-10-07-microsoft-teams|Microsoft Teams]] · Interface Experience
 - [[Changes/Devin/2026-10-07-notification-inbox|Notification Inbox]] · Interface Experience
 - [[Changes/Devin/2026-10-07-preview-chips-are-links|Preview Chips Are Links]] · Editor Experience
 - [[Changes/Devin/2026-10-07-slack|Slack]] · Files and Data
@@ -100,7 +102,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
+- Earliest classified record in the tracked set (unreviewed): 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

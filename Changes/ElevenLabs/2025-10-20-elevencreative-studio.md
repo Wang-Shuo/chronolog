@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 7f0ac4d54bb28cea1e3c92476b83e43c33692e766c9e9564ce7843bef058d555
+machine_hash: f9104ef592af0359df5feec35009ab8dada43b1eb9313cfb151d14956d2b85bd
 product: elevenlabs
 product_name: ElevenLabs
 record:
@@ -59,6 +59,8 @@ type: change
 # ElevenCreative Studio
 
 **ElevenLabs** · 2025-10-20 · [[Themes/safety-privacy|Safety and Privacy]] · Launch · [Official source](https://elevenlabs.io/docs/changelog/2025/10/20) · from [[Releases/ElevenLabs/elevenlabs-2025-10-20-2025-10-20-1507f269|ElevenLabs updates — 2025-10-20]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -70,7 +72,6 @@ type: change
 <!-- chronolog:begin region="context" -->
 ## Also in this release
 
-- [[Changes/ElevenLabs/2025-10-20-sdk-releases|SDK Releases]] · Apps and Integrations
 - [[Changes/ElevenLabs/2025-10-20-agents-cli|Agents CLI]] · Agent Mode
 - [[Changes/ElevenLabs/2025-10-20-agents-platform|Agents Platform]] · Agent Mode
 - [[Changes/ElevenLabs/2025-10-20-javascript-sdk|JavaScript SDK]] · Agent Mode
@@ -87,7 +88,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

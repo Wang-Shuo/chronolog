@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: e248ff6237c85104a8c3e06c18a60dcf3253cafcfa7cb8e629d2cc4000a89006
+machine_hash: 3cf590f68cee7dcd5b4be46dd38a802174da4c21e0dd53137d1a5b42377e5dd3
 product: deepseek-api
 product_name: DeepSeek API
 record:
@@ -77,6 +77,8 @@ type: change
 # deepseek-chat
 
 **DeepSeek API** · 2024-05-17 · [[Themes/model-support|Model Support]] · Launch · [Official source](https://api-docs.deepseek.com/updates/#date-2024-05-17) · from [[Releases/DeepSeek API/deepseek-api-2024-05-17-2024-05-17-335f8333|DeepSeek API updates — 2024-05-17]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -101,7 +103,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

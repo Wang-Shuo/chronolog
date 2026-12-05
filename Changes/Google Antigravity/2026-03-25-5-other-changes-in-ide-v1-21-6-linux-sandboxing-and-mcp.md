@@ -7,7 +7,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 9e995e7f859aff588b01c976eba29a432625b93bac26bf143c59b55051bba2f2
+machine_hash: d07bc11b4e5ebfd0557a702082be33ee1c4094fb3ca543c800e2fc7b4a813534
 product: google-antigravity
 product_name: Google Antigravity
 record:
@@ -70,7 +70,7 @@ Source: https://antigravity.google/releases?tab=ide&version=1.21.6
 <!-- chronolog:begin region="context" -->
 ## Also in this release
 
-- [[Changes/Google Antigravity/2026-03-25-added-support-for-reading-rules-from-agents-md-in-addition-to-gemini-md|Added support for reading rules from AGENTS.md in addition to GEMINI.md]] · Model Support
+- [[Changes/Google Antigravity/2026-03-25-added-support-for-reading-rules-from-agents-md-in-addition-to-gemini-md|Added support for reading rules from AGENTS.md in addition to GEMINI.md]] · Projects and Workspaces
 - [[Changes/Google Antigravity/2026-03-25-various-layout-and-ux-improvements-in-the-agent-manager|Various layout and UX improvements in the agent manager]] · Agent Mode
 - [[Changes/Google Antigravity/2026-03-25-improved-mcp-authentication|Improved MCP authentication]] · Account and Access
 - [[Changes/Google Antigravity/2026-03-25-improved-sidebar-design|Improved sidebar design]] · Interface Experience

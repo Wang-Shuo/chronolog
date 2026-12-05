@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 1f352a039a500610e648da182769d60d1a96a2056c86537471d12635d2e941d6
+machine_hash: 5021deded1f1042b34e7c1cccb7bffa05da0254ea72903a0cb5096e061953137
 product: google-antigravity
 product_name: Google Antigravity
 record:
@@ -62,6 +62,8 @@ type: change
 # Windows sandbox support
 
 **Google Antigravity** · 2026-09-19 · [[Themes/safety-privacy|Safety and Privacy]] · Launch · [Official source](https://antigravity.google/releases?tab=hub&version=2.15.1) · from [[Releases/Google Antigravity/google-antigravity-2026-09-19-rel-hub-2-15-1-619838a7|HUB v2.15.1 — Windows sandbox support]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,7 +88,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

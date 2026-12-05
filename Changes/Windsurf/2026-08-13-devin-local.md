@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: c125cfffb4d9e114645575364e00295f5f3f82736c1c8f2628f632198274e53e
+machine_hash: ee720ad61e51c3d32d56e186eafaba6874ba0fc3d14158d41baf902e07c5a385
 product: windsurf
 product_name: Windsurf
 record:
@@ -47,13 +47,13 @@ record:
   title: Devin Local
   type: change
 related_changes:
-- '[[Changes/Superwhisper/2026-08-10-all-time-stats-view-with-x-share-card|All-time
-  stats view with X share card]]'
 - '[[Changes/ChatGPT/2026-08-13-the-initial-experience-includes-my-drive-and-files-and-folders-shared-directly-w|The
   initial experience includes My Drive and files and folders shared directly with
   you]]'
 - '[[Changes/Claude Code/2026-08-13-hardened-the-auto-generated-cross-session-messaging-socket-directory-on-shared-t|Hardened
   the auto-generated cross-session messaging socket directory on shared /tmp]]'
+- '[[Changes/Lovable/2026-08-13-build-dashboards-from-your-snowflake-semantic-views|Build
+  dashboards from your Snowflake semantic views]]'
 source_release: '[[Releases/Windsurf/windsurf-2026-08-13-v3-7-25-ed4fb4e7|windsurf-2026-08-13-v3-7-25-ed4fb4e7]]'
 source_type: windsurf_changelog
 theme: collaboration
@@ -65,6 +65,8 @@ type: change
 # Devin Local
 
 **Windsurf** · 2026-08-13 · [[Themes/collaboration|Collaboration]] · Launch · [Official source](https://docs.devin.ai/desktop/changelog#v3-7-25) · from [[Releases/Windsurf/windsurf-2026-08-13-v3-7-25-ed4fb4e7|v3.7.25]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -76,20 +78,20 @@ type: change
 <!-- chronolog:begin region="context" -->
 ## Also in this release
 
-- [[Changes/Windsurf/2026-08-13-devin-desktop|Devin Desktop]] · Mobile and Desktop
+- [[Changes/Windsurf/2026-08-13-devin-desktop|Devin Desktop]] · Automation and Scheduling
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Collaboration
 
-- Earlier: 2026-08-13 · Claude Code · [[Changes/Claude Code/2026-08-13-hardened-the-auto-generated-cross-session-messaging-socket-directory-on-shared-t|Hardened the auto-generated cross-session messaging socket directory on shared /tmp]]
+- Earlier: 2026-08-13 · Lovable · [[Changes/Lovable/2026-08-13-build-dashboards-from-your-snowflake-semantic-views|Build dashboards from your Snowflake semantic views]]
 - Later: 2026-08-14 · Devin · [[Changes/Devin/2026-08-14-preview-toolbar-improvements|Preview Toolbar Improvements]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
+- Earliest classified record in the tracked set (unreviewed): 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

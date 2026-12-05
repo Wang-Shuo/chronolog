@@ -1,0 +1,18 @@
+{"time": "2026-11-11T02:47:19.106776+00:00", "stage": "checking-verified-local-checkpoint"}
+{"time": "2026-11-11T02:47:19.110473+00:00", "stage": "method-freeze-started"}
+{"time": "2026-11-11T02:47:36.028550+00:00", "stage": "method-freeze-finished", "exit_code": 0}
+{"time": "2026-11-11T02:47:36.034292+00:00", "stage": "probe-inference-started"}
+{"time": "2026-11-11T02:48:54.247382+00:00", "stage": "probe-inference-finished", "exit_code": 0}
+{"time": "2026-11-11T02:48:54.254896+00:00", "stage": "probe-application-replay-started"}
+{"time": "2026-11-11T02:48:54.684987+00:00", "stage": "probe-application-replay-finished", "exit_code": 0}
+{"time": "2026-11-11T02:48:54.690412+00:00", "stage": "probe-verification-started"}
+{"time": "2026-11-11T02:48:54.826624+00:00", "stage": "probe-verification-finished", "exit_code": 0}
+{"time": "2026-11-11T02:48:54.831774+00:00", "stage": "validation-inference-started"}
+{"time": "2026-11-11T02:52:38.322136+00:00", "stage": "validation-inference-finished", "exit_code": 0}
+{"time": "2026-11-11T02:52:38.329511+00:00", "stage": "validation-scoring-started"}
+{"time": "2026-11-11T02:52:38.525735+00:00", "stage": "validation-scoring-finished", "exit_code": 0}
+{"time": "2026-11-11T02:52:38.532142+00:00", "stage": "validation-application-replay-started"}
+{"time": "2026-11-11T02:52:38.982992+00:00", "stage": "validation-application-replay-finished", "exit_code": 0}
+{"time": "2026-11-11T02:52:38.987897+00:00", "stage": "validation-verification-started"}
+{"time": "2026-11-11T02:52:39.130581+00:00", "stage": "validation-verification-finished", "exit_code": 0}
+{"time": "2026-11-11T02:52:39.136366+00:00", "stage": "pipeline-finished", "experiment_finished": true, "pipeline_complete": true, "candidate_installed": false, "new_independent_samples_selected": false, "archive_content_uploaded": false, "old_labels_changed": false, "validation": {"complete": true, "sample_size": 133, "valid_predictions": 133, "correct": 68, "predeclared_expansion_gate_passed": false}, "old90_run": false, "decision": "Do not expand or install: original133 did not strictly exceed96 correct.", "protocol_sha256": "e7ac045ddcbae5a6ee70f4fa67d3e9568f9c2bcc9b63250c5b41f213707357f5"}

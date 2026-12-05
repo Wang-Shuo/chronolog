@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: f69707452bab55d3067ae99dd244fb02c994f4933757a36b2f788fdfbd91b8b2
+machine_hash: f7cbc1dc700843d707c1415ac2f65a3ff5c6103234a6ae8179aaaee2a96118b5
 product: opencode
 product_name: OpenCode
 record:
@@ -61,6 +61,8 @@ type: change
 # Support adaptive thinking for Claude Sonnet 4.6
 
 **OpenCode** · 2026-02-19 · [[Themes/model-support|Model Support]] · Launch · [Official source](https://opencode.ai/changelog/v1.2.8) · from [[Releases/OpenCode/opencode-2026-02-19-v1-2-8-c8a46339|v1.2.8]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,7 +88,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

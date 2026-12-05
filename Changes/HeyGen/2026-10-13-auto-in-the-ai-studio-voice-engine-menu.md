@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 015a07bd424c85ced18f2ad8c5e824c551fb4b9f923105ef0a2a127d1bdf1c67
+machine_hash: 81c9218118b5b88259ef695c1886c3d8ba04bef58ed9432330d4ff9e045cd79d
 product: heygen
 product_name: HeyGen
 record:
@@ -57,10 +57,9 @@ record:
   title: Auto in the AI Studio voice engine menu
   type: change
 related_changes:
+- '[[Changes/HeyGen/2026-10-13-voice-tuning-sliders|Voice-tuning sliders]]'
 - '[[Changes/HeyGen/2026-10-13-heygen-voice-professional-voice-clone|HeyGen Voice:
   Professional Voice Clone]]'
-- '[[Changes/HeyGen/2026-10-13-here-s-what-s-new-in-the-heygen-api-this-month-the-heygen-video-api-is-live-you|Here''s
-  what''s new in the HeyGen API this month]]'
 - '[[Changes/HeyGen/2026-10-13-orca-similarity-and-delivery-presets|Orca similarity
   and delivery presets]]'
 source_release: '[[Releases/HeyGen/heygen-2026-10-13-https-heygen-noticeable-news-publications-october-2026-enterpris-4784ae14|heygen-2026-10-13-https-heygen-noticeable-news-publications-october-2026-enterpris-4784ae14]]'
@@ -74,6 +73,8 @@ type: change
 # Auto in the AI Studio voice engine menu
 
 **HeyGen** · 2026-10-13 · [[Themes/voice|Voice and Audio]] · Launch · [Official source](https://heygen.noticeable.news/publications/october-2026-enterprise-web-releases) · from [[Releases/HeyGen/heygen-2026-10-13-https-heygen-noticeable-news-publications-october-2026-enterpris-4784ae14|October 2026 Enterprise Web Releases]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -114,14 +115,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Voice and Audio
 
-- Earlier: 2026-10-13 · HeyGen · [[Changes/HeyGen/2026-10-13-here-s-what-s-new-in-the-heygen-api-this-month-the-heygen-video-api-is-live-you|Here's what's new in the HeyGen API this month]]
+- Earlier: 2026-10-13 · HeyGen · [[Changes/HeyGen/2026-10-13-heygen-voice-professional-voice-clone|HeyGen Voice: Professional Voice Clone]]
 - Later: 2026-10-13 · HeyGen · [[Changes/HeyGen/2026-10-13-good-to-know|Good to know]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

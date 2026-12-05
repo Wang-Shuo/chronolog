@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 1d75c63e0b0010cdad67d9e93b991a2d47eaa3258f8ae1687193ef69786044f4
+machine_hash: 461e753f85a517c059926db7bdf06e4ec1a1d8a4b84f3789591e869891feee7d
 product: raycast
 product_name: Raycast
 record:
@@ -45,11 +45,12 @@ record:
     Create…'
   type: change
 related_changes:
+- '[[Changes/Notion/2021-03-10-improved-slash-command-support-for-japanese-keyboards|Improved
+  slash command support for Japanese keyboards]]'
 - '[[Changes/Raycast/2021-04-06-2-developer-workflow-changes-in-raycast-macos-v1-1-11-0|2
   Developer Workflow changes in Raycast macos-v1 1.11.0]]'
 - '[[Changes/Raycast/2021-04-13-script-commands-add-refreshtime-parameter-for-inline-scripts-to-the-create-scrip|Script
   Commands: Add refreshTime parameter for inline scripts…]]'
-- '[[Changes/Raycast/2021-05-12-quicklinks|Quicklinks]]'
 source_release: '[[Releases/Raycast/raycast-2021-05-12-macos-v1-1-14-0-14b953e6|raycast-2021-05-12-macos-v1-1-14-0-14b953e6]]'
 source_type: raycast_changelog
 theme: developer-workflow
@@ -61,6 +62,8 @@ type: change
 # Linear : Added a preference for remembering the last selected project in Create…
 
 **Raycast** · 2021-05-12 · [[Themes/developer-workflow|Developer Workflow]] · [Official source](https://www.raycast.com/changelog/macos-v1/1-14-0) · from [[Releases/Raycast/raycast-2021-05-12-macos-v1-1-14-0-14b953e6|Raycast macos-v1 1.14.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -74,7 +77,7 @@ type: change
 
 - [[Changes/Raycast/2021-05-12-hotkey-recorder-it-s-now-possible-to-use-hotkeys-previously-reported-as-used-by|Hotkey Recorder : It's now possible to use hotkeys previously reported as used…]] · Interface Experience
 - [[Changes/Raycast/2021-05-12-2-automation-and-scheduling-changes-in-raycast-macos-v1-1-14-0|2 Automation and Scheduling changes in Raycast macos-v1 1.14.0]] · Automation and Scheduling
-- [[Changes/Raycast/2021-05-12-quicklinks|Quicklinks]] · Developer Workflow
+- [[Changes/Raycast/2021-05-12-quicklinks|Quicklinks]] · Interface Experience
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
@@ -87,7 +90,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
+- Earliest classified record in the tracked set (unreviewed): 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: ae0d4bf293e9d46b01d51afacd56a7592829ba152a8962902fc34d02ba20a150
+machine_hash: 5fdc8d2c5ec8bc81d46b1d0cc808afb2427825f9332eea4b8c2dd51eec390f78
 product: windsurf
 product_name: Windsurf
 record:
@@ -57,6 +57,8 @@ type: change
 # Now you can @-mention terminal in Cascade
 
 **Windsurf** · 2025-07-17 · [[Themes/developer-workflow|Developer Workflow]] · [Official source](https://docs.devin.ai/desktop/changelog#v1-11-0) · from [[Releases/Windsurf/windsurf-2025-07-17-v1-11-0-705f6ab2|v1.11.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,7 +88,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
+- Earliest classified record in the tracked set (unreviewed): 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

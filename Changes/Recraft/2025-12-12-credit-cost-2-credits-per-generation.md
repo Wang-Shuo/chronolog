@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: pricing
-machine_hash: b622dc2a171ccaa08acba8820f04735929b97bdae9b440ccc867342fd125f172
+machine_hash: a9fe6a54718fc4feeff949da7618d8db13d0bed601e5cade533897d85538d1b2
 product: recraft
 product_name: Recraft
 record:
@@ -57,6 +57,8 @@ type: change
 # Credit cost: 2 credits per generation
 
 **Recraft** · 2025-12-12 · [[Themes/pricing-model|Pricing Model]] · Pricing · [Official source](https://feedback.recraft.ai/changelog/new-external-model-seedream-v45) · from [[Releases/Recraft/recraft-2025-12-12-693c815169808c244b38e4dc-a4d86d1d|New external model: Seedream v4.5]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -79,7 +81,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

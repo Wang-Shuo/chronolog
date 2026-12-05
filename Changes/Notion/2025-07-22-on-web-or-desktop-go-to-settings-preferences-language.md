@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: a17d3b432fbe6d44345868b008f225f4ada03cac97504c3b626b6d52cde52406
+machine_hash: 62300e0b943fd4e4aa066ebb56a4badc4c8edaf28d3559817ee9569354d93567
 product: notion
 product_name: Notion
 record:
@@ -58,6 +58,8 @@ type: change
 # On web or desktop, go to Settings → Preferences → Language
 
 **Notion** · 2025-07-22 · [[Themes/mobile-desktop|Mobile and Desktop]] · [Official source](https://www.notion.com/releases/2025-07-22) · from [[Releases/Notion/notion-2025-07-22-https-www-notion-com-releases-2025-07-22-9be1a7a6|Notion in Indonesian, Thai, and Vietnamese]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -83,7 +85,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

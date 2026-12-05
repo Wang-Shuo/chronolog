@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 0ed3aae1d962af57393fbe7c637fec567603b405e0913c26074db5efa0af0eef
+machine_hash: 115edd019a21e72f582c406c7885e0ea89c2758cee87866d78805c5edd2becd8
 product: gamma
 product_name: Gamma
 record:
@@ -65,6 +65,8 @@ type: change
 # New image model: Nano Banana Pro
 
 **Gamma** · 2025-11-24 · [[Themes/model-support|Model Support]] · [Official source](https://ideas.gamma.app/changelog/new-image-model-nano-banana-pro) · from [[Releases/Gamma/gamma-2025-11-24-6924e97292e7bf4ad5ffebbb-7275c0b2|New image model: Nano Banana Pro]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -89,7 +91,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

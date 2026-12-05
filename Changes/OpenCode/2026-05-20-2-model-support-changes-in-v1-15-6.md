@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: e1aa6dab1f8957d75de2c3d1fc2dcf58608c96da80ac8728d3757cf34f92b914
+machine_hash: bb9c57bd4c4f215f442447b21cbd86d0985173f8cb588afe14dbb5d14d80bf18
 product: opencode
 product_name: OpenCode
 record:
@@ -43,10 +43,10 @@ record:
   title: 2 Model Support changes in v1.15.6
   type: change
 related_changes:
+- '[[Changes/Microsoft 365 Copilot/2026-05-19-openai-s-gpt-5-5-thinking-available-in-copilot-chat-android-windows-ios-mac-web|OpenAI''s
+  GPT 5.5 Thinking available in Copilot Chat Android, Windows, iOS, Mac…]]'
 - '[[Changes/Microsoft 365 Copilot/2026-05-19-openai-s-gpt-5-5-instant-available-in-copilot-chat-android-windows-ios-mac-web-m|OpenAI''s
   GPT‑5.5 Instant available in Copilot Chat Android, Windows, iOS, Mac…]]'
-- '[[Changes/Codex CLI/2026-05-20-23069-multiagent-trim-model-visible-description-cap-to-5-models-sayan-oai|♯23069
-  multiagent: trim model-visible description, cap to 5 models @sayan-oai]]'
 - '[[Changes/GitHub Copilot CLI/2026-05-20-shell-tool-calls-succeed-even-when-the-model-omits-the-description-parameter|Shell
   tool calls succeed even when the model omits the description parameter]]'
 source_release: '[[Releases/OpenCode/opencode-2026-05-20-v1-15-6-eb9820d5|opencode-2026-05-20-v1-15-6-eb9820d5]]'
@@ -60,6 +60,8 @@ type: change
 # 2 Model Support changes in v1.15.6
 
 **OpenCode** · 2026-05-20 · [[Themes/model-support|Model Support]] · Digest · [Official source](https://opencode.ai/changelog/v1.15.6) · from [[Releases/OpenCode/opencode-2026-05-20-v1-15-6-eb9820d5|v1.15.6]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -98,7 +100,7 @@ Source: https://opencode.ai/changelog/v1.15.6
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

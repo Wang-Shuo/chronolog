@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 260815fa6dca593ed8f7f6131a7ea26c2c3b00ae09fcf295a2f04c176e711cbb
+machine_hash: ecc9b35daf7af24a7d666d7c6bbcf4ecd523d27e83e342758e40ed685e9c0449
 product: aider
 product_name: Aider
 record:
@@ -60,6 +60,8 @@ type: change
 # Bulk accept/reject a series of add url and run shell confirmations
 
 **Aider** · 2024-08-27 · [[Themes/developer-workflow|Developer Workflow]] · [Official source](https://github.com/Aider-AI/aider/releases/tag/v0.53.0) · from [[Releases/Aider/aider-2024-08-27-v0-53-0-github-172157209-6d1857f0|Aider v0.53.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -88,7 +90,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
+- Earliest classified record in the tracked set (unreviewed): 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

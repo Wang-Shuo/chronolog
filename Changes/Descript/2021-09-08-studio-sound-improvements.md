@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: fa3c5171ccebeda4da1b66d5377af5ccbadbbe661cd1ab0a1b54205c20a7d05a
+machine_hash: 618795248b2649409020b517afc6afe64183c3ec85319d5074cebb3c9e4b3d0d
 product: descript
 product_name: Descript
 record:
@@ -59,12 +59,12 @@ record:
   title: Studio Sound improvements
   type: change
 related_changes:
-- '[[Changes/Notion/2021-07-14-we-now-have-hand-picked-sans-and-serif-typefaces-for-chinese-simplified-traditio|We
-  now have hand-picked sans and serif typefaces for Chinese…]]'
-- '[[Changes/Raycast/2021-07-29-2-interface-experience-changes-in-raycast-macos-v1-1-21-0|2
-  Interface Experience changes in Raycast macos-v1 1.21.0]]'
+- '[[Changes/Raycast/2021-07-29-root-search-add-support-for-detecting-apps-or-preferences-via-symlinked-folders|Root
+  Search : Add support for detecting apps or preferences via symlinked folders]]'
 - '[[Changes/Raycast/2021-08-25-3-interface-experience-changes-in-raycast-macos-v1-1-22-0|3
   Interface Experience changes in Raycast macos-v1 1.22.0]]'
+- '[[Changes/Raycast/2021-08-25-the-configure-command-action-panel-item-on-the-root-search-will-now-always-take|The
+  Configure Command action panel item ( ⌘ ⇧ , ) on the root search will now always…]]'
 source_release: '[[Releases/Descript/descript-2021-09-08-6390c9c64a4a0d64fa56466c-ad41d82d|descript-2021-09-08-6390c9c64a4a0d64fa56466c-ad41d82d]]'
 source_type: canny_changelog
 theme: interface-experience
@@ -76,6 +76,8 @@ type: change
 # Studio Sound improvements
 
 **Descript** · 2021-09-08 · [[Themes/interface-experience|Interface Experience]] · Launch · [Official source](https://feedback.descript.com/changelog/version-22-release) · from [[Releases/Descript/descript-2021-09-08-6390c9c64a4a0d64fa56466c-ad41d82d|Version 22 Release]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -96,14 +98,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Interface Experience
 
-- Earlier: 2021-08-25 · Raycast · [[Changes/Raycast/2021-08-25-3-interface-experience-changes-in-raycast-macos-v1-1-22-0|3 Interface Experience changes in Raycast macos-v1 1.22.0]]
-- Later: 2021-09-08 · Notion · [[Changes/Notion/2021-09-08-now-it-s-much-easier-to-download-copy-share-images-from-ios-while-you-re-on-the|Now it's much easier to download, copy & share images from iOS while you're on the go]]
+- Earlier: 2021-08-25 · Raycast · [[Changes/Raycast/2021-08-25-the-configure-command-action-panel-item-on-the-root-search-will-now-always-take|The Configure Command action panel item ( ⌘ ⇧ , ) on the root search will now always…]]
+- Later: 2021-09-08 · Notion · [[Changes/Notion/2021-09-08-on-ios-you-can-now-close-your-mobile-keyboard-by-swiping-it-down|On iOS, you can now close your mobile keyboard by swiping it down]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -7,7 +7,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: f780237a1acd4bb91dc0d68eb716b763acf0d7389c6c224e7865b29e865f5bc2
+machine_hash: 89cf7dddf37b4cd1431f6d5935cc6961afcd40e84647295ddc4464e5cdc1ceff
 product: raycast
 product_name: Raycast
 record:
@@ -82,8 +82,8 @@ Source: https://www.raycast.com/changelog/windows/0-21
 <!-- chronolog:begin region="context" -->
 ## Also in this release
 
-- [[Changes/Raycast/2025-04-10-following-snippets-we-re-now-releasing-the-first-iteration-of-quicklinks-a-power|Following snippets, we’re now releasing the first iteration of Quicklinks]] · Apps and Integrations
-- [[Changes/Raycast/2025-04-10-you-can-now-access-the-info-panel-of-a-file-in-root-search-through-a-new-quick-a|Access the info panel of a file in root search through a new quick action Show…]] · Other changes
+- [[Changes/Raycast/2025-04-10-you-can-now-access-the-info-panel-of-a-file-in-root-search-through-a-new-quick-a|Access the info panel of a file in root search through a new quick action Show…]] · Interface Experience
+- [[Changes/Raycast/2025-04-10-following-snippets-we-re-now-releasing-the-first-iteration-of-quicklinks-a-power|Following snippets, we’re now releasing the first iteration of Quicklinks]] · Interface Experience
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 43248f19c52fe3067e10e3bd5bbfaade646934b3ecb6864a24343c2898f2fed4
+machine_hash: 2aebb5caec09586878f8a235ab6e368172af059f0a05a9c1ac97bab530fc9a07
 product: v0
 product_name: v0
 record:
@@ -72,6 +72,8 @@ type: change
 # Redesigned Chat Sidebar
 
 **v0** · 2025-10-30 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://v0.app/changelog#2025-10-30-chat-sidebar-redesign) · from [[Releases/v0/v0-2025-10-30-2025-10-30-chat-sidebar-redesign-820df99c|Redesigned Chat Sidebar]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -96,7 +98,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

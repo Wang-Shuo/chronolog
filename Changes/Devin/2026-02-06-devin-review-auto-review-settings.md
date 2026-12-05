@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 5c6bd8d094ff1a0f4b89fdd81b33f11c7805869f9bdcce2b263688f1f87959c4
+machine_hash: c96a9e951a0dcecb16efc9a79e071fec5d715672b3951f912eabb7276471ea73
 product: devin
 product_name: Devin
 record:
@@ -60,6 +60,8 @@ type: change
 # Devin Review: Auto-Review Settings
 
 **Devin** · 2026-02-06 · [[Themes/reliability-performance|Reliability and Performance]] · Launch · [Official source](https://docs.devin.ai/release-notes/2026) · from [[Releases/Devin/devin-2026-02-06-2026-02-06-b4b1f73a|Devin updates — 2026-02-06]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -75,7 +77,7 @@ type: change
 - [[Changes/Devin/2026-02-06-devin-review-hide-comment-highlights|Devin Review: Hide Comment Highlights]] · Editor Experience
 - [[Changes/Devin/2026-02-06-schedule-from-the-input-box|Schedule from the Input Box]] · Automation and Scheduling
 - [[Changes/Devin/2026-02-06-various-bug-fixes-and-performance-improvements-across-the-platform|Various bug fixes and performance improvements across the platform]] · Reliability and Performance
-- [[Changes/Devin/2026-02-06-enterprise-organization-selection|Enterprise Organization Selection]] · Enterprise and Administration
+- [[Changes/Devin/2026-02-06-enterprise-organization-selection|Enterprise Organization Selection]] · Interface Experience
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
@@ -88,7 +90,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

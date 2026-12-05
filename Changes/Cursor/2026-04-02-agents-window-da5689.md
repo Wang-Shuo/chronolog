@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 361d71be5f291320195c632e34a3097918d0a0fd2269a77a7ec33c5dae2e4fb4
+machine_hash: cad9bde6d2ace1a9edcecfc78e71631a88a19ac80bf571fa5d571de42bf537c7
 product: cursor
 product_name: Cursor
 record:
@@ -54,8 +54,7 @@ record:
   title: Agents Window
   type: change
 related_changes:
-- '[[Changes/AnythingLLM/2026-04-02-8-agent-mode-changes-in-v1-12-0|8 Agent Mode changes
-  in v1.12.0]]'
+- '[[Changes/ElevenLabs/2026-04-01-new-endpoints|New Endpoints]]'
 - '[[Changes/Cursor/2026-04-02-4-agent-mode-changes-in-3-0|4 Agent Mode changes in
   3.0]]'
 - '[[Changes/Cursor/2026-04-02-design-mode|Design Mode]]'
@@ -70,6 +69,8 @@ type: change
 # Agents Window
 
 **Cursor** · 2026-04-02 · [[Themes/agent-mode|Agent Mode]] · Launch · [Official source](https://cursor.com/changelog/3-0) · from [[Releases/Cursor/cursor-2026-04-02-3-0-https-cursor-com-changelog-3-0-c58cd2ad|New Cursor Interface]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -105,14 +106,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Agent Mode
 
-- Earlier: 2026-04-02 · AnythingLLM · [[Changes/AnythingLLM/2026-04-02-8-agent-mode-changes-in-v1-12-0|8 Agent Mode changes in v1.12.0]]
+- Earlier: 2026-04-01 · ElevenLabs · [[Changes/ElevenLabs/2026-04-01-new-endpoints|New Endpoints]]
 - Later: 2026-04-02 · Lovable · [[Changes/Lovable/2026-04-02-ai-powered-visual-edits|AI-powered visual edits]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

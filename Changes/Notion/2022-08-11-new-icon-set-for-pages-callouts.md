@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 8c7e0350dd09cb06295d96407906fc0306e498d958b84359395f183bb8353cde
+machine_hash: 0cfc1c0355fc11e4a61b2214cf1197803e95eec9bd7f6ed76a9fcfa6461fe4c0
 product: notion
 product_name: Notion
 record:
@@ -68,6 +68,8 @@ type: change
 # New icon set for pages & callouts
 
 **Notion** · 2022-08-11 · [[Themes/editor-experience|Editor Experience]] · Launch · [Official source](https://www.notion.com/releases/2022-08-11) · from [[Releases/Notion/notion-2022-08-11-https-www-notion-com-releases-2022-08-11-ccc8ec72|Comment reactions, progress bars & more]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -80,7 +82,7 @@ type: change
 ## Also in this release
 
 - [[Changes/Notion/2022-08-11-1-page-limit-for-database-relations|1-page limit for database relations]] · Collaboration
-- [[Changes/Notion/2022-08-11-improved-reliability-of-sign-in-with-apple-on-ios|Improved reliability of Sign in with Apple on iOS]] · Account and Access
+- [[Changes/Notion/2022-08-11-improved-reliability-of-sign-in-with-apple-on-ios|Improved reliability of Sign in with Apple on iOS]] · Reliability and Performance
 - [[Changes/Notion/2022-08-11-align-images-and-other-embedded-content|Align images and other embedded content]] · Interface Experience
 - [[Changes/Notion/2022-08-11-show-numbers-formulas-as-progress-bars|Show numbers & formulas as progress bars]] · Editor Experience
 - [[Changes/Notion/2022-08-11-lots-of-performance-reliability-improvements-across-the-ios-android-apps|Lots of performance & reliability improvements across the iOS & Android apps]] · Reliability and Performance
@@ -99,7 +101,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

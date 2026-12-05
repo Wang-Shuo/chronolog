@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: launch
-machine_hash: 3e0703c5704662a1cce39641b988bebc78a5aa457068a46e7d2ed32ea2089614
+machine_hash: 9d5dc7ed090a02feb5ded4e8b9b63b863f677ff405239eb815b02c15deb1d318
 product: cursor
 product_name: Cursor
 record:
@@ -51,6 +51,13 @@ record:
   source_release: cursor-2025-05-15-0-50-https-cursor-com-changelog-0-50-dc290998
   source_type: cursor_changelog
   theme: agent-mode
+  theme_review:
+    rationale: 'Capability evidence also supports this primary theme: Run multiple
+      background coding agents in independent remote environments.'
+    reviewed_on: '2026-11-10'
+    reviewer: Codex · archived-evidence semantic review
+    source_sha256: d28315db1cfb5666c2bdb75b8f354be0524d2885709dc3c918710e5a54d082ad
+    theme: agent-mode
   title: Background Agent (Preview)
   type: change
 related_changes:
@@ -70,6 +77,8 @@ type: change
 # Background Agent (Preview)
 
 **Cursor** · 2025-05-15 · [[Themes/agent-mode|Agent Mode]] · Launch · [Official source](https://cursor.com/changelog/0-50) · from [[Releases/Cursor/cursor-2025-05-15-0-50-https-cursor-com-changelog-0-50-dc290998|Simplified Pricing, Background Agent and Refreshed Inline Edit]]
+
+Theme classification reviewed: 2026-11-10 · Codex · archived-evidence semantic review. This is not a capability launch-date review.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -105,7 +114,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

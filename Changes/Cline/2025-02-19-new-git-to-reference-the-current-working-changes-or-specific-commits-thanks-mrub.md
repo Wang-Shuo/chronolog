@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 115d8dae97995051bba36a5a2b4fbfe9263c342ce897ad304c79e1d3fb239e85
+machine_hash: c88216c816317478779c7168752bcea800d693bd0cfa8f910306e1cf7b16252f
 product: cline
 product_name: Cline
 record:
@@ -47,12 +47,11 @@ record:
   title: New `@git` to reference the current working changes or specific commits…
   type: change
 related_changes:
-- '[[Changes/LM Studio/2025-01-30-for-command-line-use-lms-load-ttl|For command line
-  use: lms load --ttl ]]'
 - '[[Changes/Dify/2025-02-07-stop-the-service-command-please-execute-in-the-docker-directory|Stop
   the service，Command, please execute in the docker directory]]'
 - '[[Changes/OpenHands/2025-02-13-limit-resource-usage-of-command-to-avoid-oom-runtime-kill-by-xingyaoww-in-https|Limit
   resource usage of command to avoid OOM Runtime Kill]]'
+- '[[Changes/Replit/2025-02-14-mobile-development|Mobile development]]'
 source_release: '[[Releases/Cline/cline-2025-02-19-v3-4-0-github-201249725-2b8f1358|cline-2025-02-19-v3-4-0-github-201249725-2b8f1358]]'
 source_type: github_releases
 theme: developer-workflow
@@ -64,6 +63,8 @@ type: change
 # New `@git` to reference the current working changes or specific commits…
 
 **Cline** · 2025-02-19 · [[Themes/developer-workflow|Developer Workflow]] · [Official source](https://github.com/cline/cline/releases/tag/v3.4.0) · from [[Releases/Cline/cline-2025-02-19-v3-4-0-github-201249725-2b8f1358|v3.4.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -83,14 +84,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Developer Workflow
 
-- Earlier: 2025-02-13 · OpenHands · [[Changes/OpenHands/2025-02-13-limit-resource-usage-of-command-to-avoid-oom-runtime-kill-by-xingyaoww-in-https|Limit resource usage of command to avoid OOM Runtime Kill]]
+- Earlier: 2025-02-14 · Replit · [[Changes/Replit/2025-02-14-mobile-development|Mobile development]]
 - Later: 2025-02-26 · Devin · [[Changes/Devin/2025-02-26-2-developer-workflow-changes-in-devin-updates-2025-02-26|2 Developer Workflow changes in Devin updates — 2025-02-26]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
+- Earliest classified record in the tracked set (unreviewed): 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

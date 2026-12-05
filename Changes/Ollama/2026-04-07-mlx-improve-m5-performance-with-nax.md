@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: d974dfb93db02d719b13cf3cebacc1cf7f10f8eb99ecbc0cef86c36ecb27140c
+machine_hash: 6f2d09b08afad0010214a7d98fef8a5bd0891ce4b126c4255daf2e53cf7ef3e1
 product: ollama
 product_name: Ollama
 record:
@@ -56,6 +56,8 @@ type: change
 # mlx: Improve M5 performance with NAX
 
 **Ollama** · 2026-04-07 · [[Themes/reliability-performance|Reliability and Performance]] · [Official source](https://github.com/ollama/ollama/releases/tag/v0.20.4) · from [[Releases/Ollama/ollama-2026-04-07-v0-20-4-github-306207405-01911344|v0.20.4]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -80,7 +82,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: pricing
-machine_hash: 886e22917f5184e0d545689fb28a5177a5bfbee79e2502931173eee9632d9ad0
+machine_hash: 51a1308521ede912f7700068ba8b1f1e278ab1e035f33448797a578eb4b36648
 product: aider
 product_name: Aider
 record:
@@ -59,6 +59,8 @@ type: change
 # Improved token and cost reporting for infinite output
 
 **Aider** · 2024-08-13 · [[Themes/pricing-model|Pricing Model]] · Pricing · [Official source](https://github.com/Aider-AI/aider/releases/tag/v0.50.0) · from [[Releases/Aider/aider-2024-08-13-v0-50-0-github-170044522-4391dc3d|Aider v0.50.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -81,13 +83,13 @@ type: change
 ## Nearby in Pricing Model
 
 - Earlier: 2024-08-12 · Suno · [[Changes/Suno/2024-08-12-effective-immediately-all-pro-premier-creators-will-receive-50-free-credits-per|Pro / Premier creators now get 50 credits per day]]
-- Later: 2024-08-14 · Descript · [[Changes/Descript/2024-08-14-ai-usage-monitoring-in-settings|AI Usage monitoring in Settings]]
+- Later: 2024-08-20 · Aider · [[Changes/Aider/2024-08-20-improved-cost-estimate-logic-for-caching|Improved cost estimate logic for caching]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

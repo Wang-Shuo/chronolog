@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 6d9444984f24528cf355ce5c8e470e00c69df8bda13e246d6df92233203d927c
+machine_hash: e6656474f70a89ca9bdcf593ed71a4468130d6c5dd638e748d0a65c5766a7be2
 product: cline
 product_name: Cline
 record:
@@ -54,12 +54,12 @@ record:
   title: Strip notebook cell outputs when extracting text content from Jupyter notebooks…
   type: change
 related_changes:
+- '[[Changes/OpenCode/2026-01-22-2-context-window-changes-in-v1-1-32|2 Context Window
+  changes in v1.1.32]]'
 - '[[Changes/GitHub Copilot CLI/2026-01-23-show-conversation-compaction-status-as-timeline-messages-instead-of-header-indic|Show
   conversation compaction status as timeline messages instead of header indicator]]'
 - '[[Changes/GitHub Copilot CLI/2026-01-24-3-context-window-changes-in-v0-0-394|3
   Context Window changes in v0.0.394]]'
-- '[[Changes/OpenCode/2026-01-25-3-context-window-changes-in-v1-1-35|3 Context Window
-  changes in v1.1.35]]'
 source_release: '[[Releases/Cline/cline-2026-01-27-v3-54-0-github-280361451-f31b8c09|cline-2026-01-27-v3-54-0-github-280361451-f31b8c09]]'
 source_type: github_releases
 theme: context-window
@@ -71,6 +71,8 @@ type: change
 # Strip notebook cell outputs when extracting text content from Jupyter notebooks…
 
 **Cline** · 2026-01-27 · [[Themes/context-window|Context Window]] · [Official source](https://github.com/cline/cline/releases/tag/v3.54.0) · from [[Releases/Cline/cline-2026-01-27-v3-54-0-github-280361451-f31b8c09|v3.54.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -91,14 +93,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Context Window
 
-- Earlier: 2026-01-25 · OpenCode · [[Changes/OpenCode/2026-01-25-3-context-window-changes-in-v1-1-35|3 Context Window changes in v1.1.35]]
+- Earlier: 2026-01-24 · GitHub Copilot CLI · [[Changes/GitHub Copilot CLI/2026-01-24-3-context-window-changes-in-v0-0-394|3 Context Window changes in v0.0.394]]
 - Later: 2026-01-27 · GitHub Copilot CLI · [[Changes/GitHub Copilot CLI/2026-01-27-simplify-compaction-timeline-entries|Simplify compaction timeline entries]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

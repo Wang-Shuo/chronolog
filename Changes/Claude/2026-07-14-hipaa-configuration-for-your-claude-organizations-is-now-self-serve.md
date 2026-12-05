@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: e4687de4535f59ff0ddbc2a07c32fd8832f36a0414a7bcae6b73977a99b08ac9
+machine_hash: 8313378f79d095e5729a4a16c57b2f28d73ebe5d0fe89bcbce4121853a191eae
 product: claude
 product_name: Claude
 record:
@@ -66,6 +66,8 @@ type: change
 # HIPAA configuration for your Claude organizations is now self-serve
 
 **Claude** · 2026-07-14 · [[Themes/enterprise-admin|Enterprise and Administration]] · Launch · [Official source](https://support.claude.com/en/articles/12138966-release-notes#h_a90c8544e7) · from [[Releases/Claude/claude-2026-07-14-2026-07-14-0c63f428|Claude updates — 2026-07-14]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -88,7 +90,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
+- Earliest classified record in the tracked set (unreviewed): 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

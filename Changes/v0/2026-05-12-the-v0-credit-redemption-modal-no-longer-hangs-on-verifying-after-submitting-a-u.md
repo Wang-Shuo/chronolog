@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: pricing
-machine_hash: b9ce143ab336727f491159003cab2343d223a4cc0a11b8e4a507844636a9cfd0
+machine_hash: 2de4c32dcefc8c1125ed6a0ccea11515a863718b60d896a0183719f3364161a3
 product: v0
 product_name: v0
 record:
@@ -62,6 +62,8 @@ type: change
 # The v0 credit redemption modal no longer hangs on "Verifying" after submitting…
 
 **v0** · 2026-05-12 · [[Themes/pricing-model|Pricing Model]] · Pricing · [Official source](https://v0.app/changelog#2026-05-12) · from [[Releases/v0/v0-2026-05-12-2026-05-12-83608f42|Run terminal commands with v0, faster sandboxes, and more]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -91,7 +93,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

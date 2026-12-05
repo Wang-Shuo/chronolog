@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 17f44284816c73e52fb80e5ce70bf878e6f9b3aa36216feb6ae8d698fa33de9c
+machine_hash: 9c2ad919194b0de42db870f7b6b0878073c7fd2919975f9228d7f236a3672eb9
 product: opencode
 product_name: OpenCode
 record:
@@ -47,10 +47,10 @@ record:
   title: 3 Mobile and Desktop changes in v1.16.2
   type: change
 related_changes:
+- '[[Changes/Suno/2026-06-04-two-new-ios-updates-for-more-streamlined-creation|Two
+  new iOS updates for more streamlined creation]]'
 - '[[Changes/Windsurf/2026-06-04-added-a-new-command-for-devin-desktop-to-rerun-the-migration-from-windsurf-this|Added
   a new command for Devin Desktop to rerun the migration from Windsurf]]'
-- '[[Changes/Wispr Flow/2026-06-04-an-update-on-wispr-flow-reliability-desktop|An
-  Update on Wispr Flow Reliability (Desktop)]]'
 - '[[Changes/GitHub Copilot CLI/2026-06-05-2-mobile-and-desktop-changes-in-v1-0-60|2
   Mobile and Desktop changes in v1.0.60]]'
 source_release: '[[Releases/OpenCode/opencode-2026-06-05-v1-16-2-1b5b7f0d|opencode-2026-06-05-v1-16-2-1b5b7f0d]]'
@@ -64,6 +64,8 @@ type: change
 # 3 Mobile and Desktop changes in v1.16.2
 
 **OpenCode** · 2026-06-05 · [[Themes/mobile-desktop|Mobile and Desktop]] · Digest · [Official source](https://opencode.ai/changelog/v1.16.2) · from [[Releases/OpenCode/opencode-2026-06-05-v1-16-2-1b5b7f0d|v1.16.2]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -102,7 +104,7 @@ Source: https://opencode.ai/changelog/v1.16.2
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

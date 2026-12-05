@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: a9d263f89b62fca6dbd91f1c284cce2b12f8a2fa09692f2f707884e8298f8584
+machine_hash: c77d67137dec6fbb2a30a038d622fdd8608a95bd01b80d0659226d0bade7504b
 product: aider
 product_name: Aider
 record:
@@ -59,6 +59,8 @@ type: change
 # Ask to create a git repo if none found, to better track GPT's code changes
 
 **Aider** · 2023-07-08 · [[Themes/developer-workflow|Developer Workflow]] · [Official source](https://github.com/Aider-AI/aider/releases/tag/v0.8.2) · from [[Releases/Aider/aider-2023-07-08-v0-8-2-github-111498168-d0c535d5|v0.8.2]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,7 +88,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
+- Earliest classified record in the tracked set (unreviewed): 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

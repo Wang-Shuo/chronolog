@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: f93eda21274c40ae6cae6932602d98614b6e9f01a34564d9d6416684b63bdac1
+machine_hash: 0a18a1de51f3238fc58c35b9814c59370b6555e340e9ca04746407c4ed49c9f5
 product: raycast
 product_name: Raycast
 record:
@@ -63,6 +63,8 @@ type: change
 # Added a new action to annotate images with CleanShot X in the Search Screenshots…
 
 **Raycast** · 2022-05-04 · [[Themes/developer-workflow|Developer Workflow]] · [Official source](https://www.raycast.com/changelog/macos-v1/1-34-0) · from [[Releases/Raycast/raycast-2022-05-04-macos-v1-1-34-0-5f6dae84|Raycast macos-v1 1.34.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -76,7 +78,7 @@ type: change
 
 - [[Changes/Raycast/2022-05-04-2-interface-experience-changes-in-raycast-macos-v1-1-34-0|2 Interface Experience changes in Raycast macos-v1 1.34.0]] · Interface Experience
 - [[Changes/Raycast/2022-05-04-emoji-search|Emoji Search]] · Files and Data
-- [[Changes/Raycast/2022-05-04-raycast-for-teams-beta|Raycast for Teams (Beta)]] · Collaboration
+- [[Changes/Raycast/2022-05-04-raycast-for-teams-beta|Raycast for Teams (Beta)]] · Reliability and Performance
 - [[Changes/Raycast/2022-05-04-3-other-changes-in-raycast-macos-v1-1-34-0|3 other changes in Raycast macos-v1 1.34.0]] · Other changes
 <!-- chronolog:end -->
 
@@ -90,7 +92,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
+- Earliest classified record in the tracked set (unreviewed): 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

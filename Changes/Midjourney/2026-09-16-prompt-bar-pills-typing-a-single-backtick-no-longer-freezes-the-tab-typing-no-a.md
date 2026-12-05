@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: d813ee5e78a9c90d72992147e025b10a235a8cbfe44a69a9546a3f3e2669c4d7
+machine_hash: 47a64d644278fea26c0004f8067c5343bb097da2cea0e4b1c8586024c63b8d17
 product: midjourney
 product_name: Midjourney
 record:
@@ -67,6 +67,8 @@ type: change
 # PROMPT BAR & PILLS Typing a single backtick no longer freezes the tab
 
 **Midjourney** · 2026-09-16 · [[Themes/editor-experience|Editor Experience]] · [Official source](https://updates.midjourney.com/alpha-changelog-9-16-26/) · from [[Releases/Midjourney/midjourney-2026-09-16-https-updates-midjourney-com-alpha-changelog-9-16-26-6cfac023|Alpha Changelog - 9/16/26]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -93,7 +95,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

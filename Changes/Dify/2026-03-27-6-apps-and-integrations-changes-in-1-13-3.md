@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: dfb15558c3080ae1c906f4a0e83121ac7a80e5649b3d39ce7d4f74c3fd7bd442
+machine_hash: 1a7cc358b9303fc7af24f160a5478102f89a2b8d63fc9b5530b0651c1fefa6a6
 product: dify
 product_name: Dify
 record:
@@ -57,8 +57,8 @@ record:
   title: 6 Apps and Integrations changes in 1.13.3
   type: change
 related_changes:
-- '[[Changes/Claude Code/2026-03-27-reduced-startup-event-loop-stalls-when-many-claude-ai-mcp-connectors-are-configu|Reduced
-  startup event-loop stalls when many claude.ai MCP connectors are configured…]]'
+- '[[Changes/ChatGPT/2026-03-27-we-re-rolling-out-updated-box-notion-linear-and-dropbox-apps-in-chatgpt-these-up-9f6ee9|Updated
+  Box, Notion, Linear, and Dropbox apps]]'
 - '[[Changes/Devin/2026-03-27-jira-integration-enhancements|Jira Integration Enhancements]]'
 - '[[Changes/Devin/2026-03-27-redesigned-integration-settings|Redesigned Integration
   Settings]]'
@@ -73,6 +73,8 @@ type: change
 # 6 Apps and Integrations changes in 1.13.3
 
 **Dify** · 2026-03-27 · [[Themes/apps-integrations|Apps and Integrations]] · Digest · [Official source](https://github.com/langgenius/dify/releases/tag/1.13.3) · from [[Releases/Dify/dify-2026-03-27-1-13-3-github-302258183-3ff73e84|v1.13.3]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -121,7 +123,7 @@ Source: https://github.com/langgenius/dify/releases/tag/1.13.3
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

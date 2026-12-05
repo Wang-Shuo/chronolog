@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 3d2226933ca6ccd35baf75ef5019080e389ac9a4fe38f7ea98c6faf8bcc017f8
+machine_hash: 15ea07be4c52690b0c149d33af6def49778d0fbe4cf2349d299c221d73078c58
 product: opencode
 product_name: OpenCode
 record:
@@ -42,12 +42,12 @@ record:
   title: 2 Projects and Workspaces changes in v1.2.26
   type: change
 related_changes:
-- '[[Changes/ChatGPT/2026-02-25-sources-from-chats-save-useful-chatgpt-responses-into-your-project-so-great-outp|Sources
-  from chats]]'
 - '[[Changes/GitHub Copilot CLI/2026-02-27-add-chronicle-command-with-standup-tips-and-improve-subcommands-powered-by-sessi|Add
   /chronicle command with standup, tips, and improve subcommands powered…]]'
 - '[[Changes/Claude Code/2026-03-06-improved-rename-to-work-while-claude-is-processing-instead-of-being-silently-que|Improved
   /rename to work while Claude is processing, instead of being silently queued]]'
+- '[[Changes/Google Antigravity/2026-03-09-added-support-for-reading-rules-from-agents-md-in-addition-to-gemini-md|Added
+  support for reading rules from AGENTS.md in addition to GEMINI.md]]'
 source_release: '[[Releases/OpenCode/opencode-2026-03-13-v1-2-26-936b97fb|opencode-2026-03-13-v1-2-26-936b97fb]]'
 source_type: opencode_changelog
 theme: projects-workspaces
@@ -59,6 +59,8 @@ type: change
 # 2 Projects and Workspaces changes in v1.2.26
 
 **OpenCode** · 2026-03-13 · [[Themes/projects-workspaces|Projects and Workspaces]] · Digest · [Official source](https://opencode.ai/changelog/v1.2.26) · from [[Releases/OpenCode/opencode-2026-03-13-v1-2-26-936b97fb|v1.2.26]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,14 +88,14 @@ Source: https://opencode.ai/changelog/v1.2.26
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Projects and Workspaces
 
-- Earlier: 2026-03-06 · Claude Code · [[Changes/Claude Code/2026-03-06-improved-rename-to-work-while-claude-is-processing-instead-of-being-silently-que|Improved /rename to work while Claude is processing, instead of being silently queued]]
+- Earlier: 2026-03-09 · Google Antigravity · [[Changes/Google Antigravity/2026-03-09-added-support-for-reading-rules-from-agents-md-in-addition-to-gemini-md|Added support for reading rules from AGENTS.md in addition to GEMINI.md]]
 - Later: 2026-03-14 · Claude Code · [[Changes/Claude Code/2026-03-14-added-n-name-name-cli-flag-to-set-a-display-name-for-the-session-at-startup|Added -n / --name name CLI flag to set a display name for the session at startup]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2022-12-15 · ChatGPT · [[Changes/ChatGPT/2022-12-15-conversation-history-you-ll-soon-be-able-to-view-past-conversations-with-chatgpt|Conversation history: You’ll soon be able to view past conversations with ChatGPT…]]
+- Earliest classified record in the tracked set (unreviewed): 2022-12-15 · ChatGPT · [[Changes/ChatGPT/2022-12-15-conversation-history-you-ll-soon-be-able-to-view-past-conversations-with-chatgpt|Conversation history: You’ll soon be able to view past conversations with ChatGPT…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

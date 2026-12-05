@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 75d0a0c7dad8054a7411e96b171da0d127324d2526b219417b7e376709985221
+machine_hash: da9dea43b0dee0f83515859d8d3d46cdb165c25f882e84df4bb4bac1c165a343
 product: raycast
 product_name: Raycast
 record:
@@ -46,11 +46,12 @@ record:
   title: Raycast on Windows now supports Quick Look!
   type: change
 related_changes:
+- '[[Changes/Codex CLI/2026-03-19-14986-temporarily-disable-private-desktop-until-it-works-with-elevated-ipc-path|♯14986
+  temporarily disable private desktop until it works with elevated IPC path…]]'
 - '[[Changes/Replit/2026-03-20-replit-pwa-on-microsoft-app-store|Replit PWA on Microsoft
   App Store]]'
 - '[[Changes/OpenCode/2026-03-22-5-mobile-and-desktop-changes-in-v1-3-0|5 Mobile and
   Desktop changes in v1.3.0]]'
-- '[[Changes/ElevenLabs/2026-03-23-ios-sdk|iOS SDK]]'
 source_release: '[[Releases/Raycast/raycast-2026-03-23-windows-0-50-467d211f|raycast-2026-03-23-windows-0-50-467d211f]]'
 source_type: raycast_changelog
 theme: mobile-desktop
@@ -62,6 +63,8 @@ type: change
 # Raycast on Windows now supports Quick Look!
 
 **Raycast** · 2026-03-23 · [[Themes/mobile-desktop|Mobile and Desktop]] · [Official source](https://www.raycast.com/changelog/windows/0-50) · from [[Releases/Raycast/raycast-2026-03-23-windows-0-50-467d211f|Raycast windows 0.50]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -82,14 +85,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Mobile and Desktop
 
-- Earlier: 2026-03-23 · ElevenLabs · [[Changes/ElevenLabs/2026-03-23-ios-sdk|iOS SDK]]
+- Earlier: 2026-03-22 · OpenCode · [[Changes/OpenCode/2026-03-22-5-mobile-and-desktop-changes-in-v1-3-0|5 Mobile and Desktop changes in v1.3.0]]
 - Later: 2026-03-24 · Microsoft 365 Copilot · [[Changes/Microsoft 365 Copilot/2026-03-24-scatter-image-effect-android-windows-ios-mac-web-microsoft-365-copilot-app|Scatter image effect Android, Windows, iOS, Mac, Web (Microsoft 365 Copilot app)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

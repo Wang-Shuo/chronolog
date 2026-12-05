@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 39fb6588f075e50fe84645cc270185e73fd7bbb816cb88da31f75d71f1eb4c3c
+machine_hash: eb9bbda602d31ac32f101f215da79df8afb19dcabb939a73e669613d02c0f706
 product: wispr-flow
 product_name: Wispr Flow
 record:
@@ -75,6 +75,8 @@ type: change
 # Reliability & Stability (Android)
 
 **Wispr Flow** · 2026-07-02 · [[Themes/reliability-performance|Reliability and Performance]] · Launch · [Official source](https://wisprflow.ai/whats-new#july-2-2026) · from [[Releases/Wispr Flow/wispr-flow-2026-07-02-2026-07-02-ebacd7f2|Wispr Flow updates — 2026-07-02]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -94,7 +96,7 @@ type: change
 <!-- chronolog:begin region="context" -->
 ## Also in this release
 
-- [[Changes/Wispr Flow/2026-07-02-flow-now-switches-back-automatically-for-more-apps-ios|Flow now switches back automatically for more apps (iOS)]] · Mobile and Desktop
+- [[Changes/Wispr Flow/2026-07-02-flow-now-switches-back-automatically-for-more-apps-ios|Flow now switches back automatically for more apps (iOS)]] · Model Support
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
@@ -107,7 +109,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

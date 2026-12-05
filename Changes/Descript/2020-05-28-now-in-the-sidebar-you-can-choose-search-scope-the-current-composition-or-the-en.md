@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 7e912250cd54716cb407f7a7b6638d21b7b96596135ac7686c13e3d9ef4d931a
+machine_hash: 8569c10a8ca46a599e269c7fe44bd5baf21d80acf00de510b7e5d851f3cdeff0
 product: descript
 product_name: Descript
 record:
@@ -60,6 +60,8 @@ type: change
 # Moved Composition search to the search sidebar
 
 **Descript** · 2020-05-28 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://feedback.descript.com/changelog/moved-composition-search-to-the-search-sidebar) · from [[Releases/Descript/descript-2020-05-28-5ed00e8acf2a860547fab21f-c9c521b1|Moved Composition search to the search sidebar]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -82,7 +84,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: launch
-machine_hash: 3fc77efcca14fb574298f79ea382c5452a91fc810a34940de35e1055ec85feee
+machine_hash: 252b1ac649c4e55dfe91f652a5f60867dbd0a438e3ad3b8125400bee2eb90975
 product: gemini
 product_name: Gemini
 record:
@@ -81,6 +81,8 @@ type: change
 # Meet your new AI browsing assistant: Gemini in Chrome
 
 **Gemini** · 2026-01-28 · [[Themes/search-browsing|Search and Browsing]] · Launch · [Official source](https://gemini.google/us/release-notes/?hl=en) · from [[Releases/Gemini/gemini-2026-01-28-2026-01-28-27ea870c|Gemini updates — 2026-01-28]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -105,7 +107,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-05-28 · Descript · [[Changes/Descript/2020-05-28-added-ability-to-batch-delete-ignore-search-results|Added ability to batch delete/ignore search results]]
+- Earliest classified record in the tracked set (unreviewed): 2020-05-28 · Descript · [[Changes/Descript/2020-05-28-added-ability-to-batch-delete-ignore-search-results|Added ability to batch delete/ignore search results]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

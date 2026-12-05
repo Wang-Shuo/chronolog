@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 41d7b8c7446a300377bd5365c54a5e87a50af994c182287eace9bffcaf348fa0
+machine_hash: bdfc19ba5f2e8be61078ce8f68335473da90add710164fed58ee8f8c134d8e8b
 product: devin
 product_name: Devin
 record:
@@ -64,6 +64,8 @@ type: change
 # Share wikis and answers to keep everyone on the same page
 
 **Devin** · 2025-04-25 · [[Themes/collaboration|Collaboration]] · [Official source](https://docs.devin.ai/release-notes/2025) · from [[Releases/Devin/devin-2025-04-25-2025-04-25-d2967d56|Devin updates — 2025-04-25]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -90,7 +92,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
+- Earliest classified record in the tracked set (unreviewed): 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

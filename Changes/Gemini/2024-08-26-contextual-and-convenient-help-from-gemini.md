@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 43ce9f1f3f4fcff560c1c95794a78c0c4418b8071a3b52e988992d557d2a832e
+machine_hash: b624310005b8648a8588cc3802f9c6e64ebb64151350e015cbdb34ccf774b348
 product: gemini
 product_name: Gemini
 record:
@@ -52,8 +52,8 @@ record:
   title: Contextual and convenient help from Gemini
   type: change
 related_changes:
-- '[[Changes/Descript/2024-08-14-flatten-tracks-on-web-and-desktop-preview|Flatten
-  Tracks on Web and Desktop preview]]'
+- '[[Changes/Descript/2024-07-31-file-upload-speed-boost-on-web|File upload speed
+  boost on Web]]'
 - "[[Changes/Open WebUI/2024-08-14-haptic-feedback-on-support-devices-android-devices-now-support-haptic-feedback-f|\U0001F933
   Haptic Feedback on Support Devices]]"
 - '[[Changes/Raycast/2024-08-14-send-screen-to-ai-chat-addressed-issue-where-the-attachment-would-not-load-in-ma|Send
@@ -70,6 +70,8 @@ type: change
 # Contextual and convenient help from Gemini
 
 **Gemini** · 2024-08-26 · [[Themes/mobile-desktop|Mobile and Desktop]] · Launch · [Official source](https://gemini.google/us/release-notes/?hl=en) · from [[Releases/Gemini/gemini-2024-08-26-2024-08-26-b4a7fc10|Gemini updates — 2024-08-26]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -96,7 +98,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

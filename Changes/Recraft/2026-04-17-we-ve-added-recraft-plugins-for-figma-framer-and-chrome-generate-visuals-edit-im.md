@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: d1f9148209a58077dd9abf0a6f7a6e2d6a3918dda864f4f97e40ccb031676c02
+machine_hash: cd8b802fc39aa3f5245ee6e59039fb0914b64dbf162a75ffd3a6e325cd4ecfbf
 product: recraft
 product_name: Recraft
 record:
@@ -60,6 +60,8 @@ type: change
 # Recraft adds Recraft plugins for Figma, Framer, and Chrome
 
 **Recraft** · 2026-04-17 · [[Themes/apps-integrations|Apps and Integrations]] · [Official source](https://feedback.recraft.ai/changelog/recraft-plugins) · from [[Releases/Recraft/recraft-2026-04-17-69ee8513e5a8c990192a4d03-4335e6de|Recraft Plugins ]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -88,7 +90,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

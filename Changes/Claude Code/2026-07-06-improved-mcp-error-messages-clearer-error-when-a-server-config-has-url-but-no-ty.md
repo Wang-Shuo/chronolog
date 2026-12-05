@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 57e0804bdb6e803ab283065e38af2df97d4c7ca9dd1e138b074d2e5bdc63c6dc
+machine_hash: 74ecfb4bfe133355655addfa47c6b949bda96de3e68385cacf5fa5c6f33e49ae
 product: claude-code
 product_name: Claude Code
 record:
@@ -60,6 +60,8 @@ type: change
 # Improved MCP error messages
 
 **Claude Code** · 2026-07-06 · [[Themes/apps-integrations|Apps and Integrations]] · [Official source](https://github.com/anthropics/claude-code/releases/tag/v2.1.202) · from [[Releases/Claude Code/claude-code-2026-07-06-v2-1-202-github-349856235-58e6d3e8|v2.1.202]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -80,13 +82,13 @@ type: change
 ## Nearby in Apps and Integrations
 
 - Earlier: 2026-07-03 · Replit · [[Changes/Replit/2026-07-03-integrations|Integrations]]
-- Later: 2026-07-06 · ElevenLabs · [[Changes/ElevenLabs/2026-07-06-sdk-releases|SDK Releases]]
+- Later: 2026-07-06 · ElevenLabs · [[Changes/ElevenLabs/2026-07-06-elevenagents|ElevenAgents]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

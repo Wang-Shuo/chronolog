@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 05902d1e3e5d3ca17e2848d678a8515ecedc93e36c74b25d8b095c0fb7c50b3c
+machine_hash: 37cd023d455edb710455566aef79657b3d6934dcdcf03b0440f80080b2691c74
 product: ollama
 product_name: Ollama
 record:
@@ -43,11 +43,11 @@ record:
     MLX-based models'
   type: change
 related_changes:
-- '[[Changes/Microsoft 365 Copilot/2026-06-02-use-microsoft-365-copilot-in-model-driven-apps-work-iq-web-microsoft-copilot-app|Use
-  Microsoft 365 Copilot in model‑driven apps (Work IQ) Web (Microsoft Copilot app)]]'
 - '[[Changes/Claude Code/2026-06-03-2-model-support-changes-in-v2-1-162|2 Model Support
   changes in v2.1.162]]'
 - '[[Changes/Cline/2026-06-03-add-minimax-m3-model-support|Add MiniMax M3 model support]]'
+- '[[Changes/Krea/2026-06-03-ideogram-v4-0-is-now-available-in-krea|Ideogram v4.0
+  is now available in Krea]]'
 source_release: '[[Releases/Ollama/ollama-2026-06-03-v0-30-4-github-333924925-ef7a97f1|ollama-2026-06-03-v0-30-4-github-333924925-ef7a97f1]]'
 source_type: github_releases
 theme: model-support
@@ -60,6 +60,8 @@ type: change
 # `ollama create --experimental` now respects `REQUIRES` in Modelfiles for MLX-based models
 
 **Ollama** · 2026-06-03 · [[Themes/model-support|Model Support]] · [Official source](https://github.com/ollama/ollama/releases/tag/v0.30.4) · from [[Releases/Ollama/ollama-2026-06-03-v0-30-4-github-333924925-ef7a97f1|v0.30.4]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -79,14 +81,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Model Support
 
-- Earlier: 2026-06-03 · Cline · [[Changes/Cline/2026-06-03-add-minimax-m3-model-support|Add MiniMax M3 model support]]
+- Earlier: 2026-06-03 · Krea · [[Changes/Krea/2026-06-03-ideogram-v4-0-is-now-available-in-krea|Ideogram v4.0 is now available in Krea]]
 - Later: 2026-06-03 · Ollama · [[Changes/Ollama/2026-06-03-2-model-support-changes-in-v0-30-2|2 Model Support changes in v0.30.2]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

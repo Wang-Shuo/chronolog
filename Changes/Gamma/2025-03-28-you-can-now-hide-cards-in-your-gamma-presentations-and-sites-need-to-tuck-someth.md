@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: ec0b2cf1545badc4737d1d8ed6664db438ae26a06fed50656d776de4186dcd3f
+machine_hash: 9abb67f92758db457ff5f2e05f3c50b4f5331bb1c0b3f307f59ac221ed1a1ccd
 product: gamma
 product_name: Gamma
 record:
@@ -70,6 +70,8 @@ type: change
 # 🎩 Now you see it, now you don't – hide cards in Gamma!
 
 **Gamma** · 2025-03-28 · [[Themes/presentation-creation|Presentation Creation]] · [Official source](https://ideas.gamma.app/changelog/now-you-see-it-now-you-dont-hide-cards-in-gamma) · from [[Releases/Gamma/gamma-2025-03-28-67e71ed42f0403bf14bc2484-92766059|🎩 Now you see it, now you don't – hide cards in Gamma!]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -96,7 +98,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2021-07-09 · Synthesia · [[Changes/Synthesia/2021-07-09-you-can-now-import-powerpoint-presentations-and-turn-them-into-engaging-videos|Import PowerPoint presentations]]
+- Earliest classified record in the tracked set (unreviewed): 2021-07-09 · Synthesia · [[Changes/Synthesia/2021-07-09-you-can-now-import-powerpoint-presentations-and-turn-them-into-engaging-videos|Import PowerPoint presentations]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 371a5a7031b75c5756a3f1f7ae52486ee5b7d50d629245941fc66f358ba0522a
+machine_hash: a9e8442ea558d9c531a856b465c0508b6ac3bbb3cf6f33861afcf86b73803674
 product: lovable
 product_name: Lovable
 record:
@@ -57,6 +57,8 @@ type: change
 # Supabase functions now get deployed when updated in code editor
 
 **Lovable** · 2025-03-28 · [[Themes/editor-experience|Editor Experience]] · [Official source](https://docs.lovable.dev/changelog) · from [[Releases/Lovable/lovable-2025-03-28-2025-03-28-e7e91c08|Lovable updates — 2025-03-28]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -81,7 +83,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

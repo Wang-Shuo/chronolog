@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: d6fa5df6efe0526c024430f8d2c75cf9680d89238a2ecb01bd54c43de9c4a00c
+machine_hash: 4a10c85336646007e7037a0158979353e1437768a375519efd9432544859e6a1
 product: cline
 product_name: Cline
 record:
@@ -56,6 +56,8 @@ type: change
 # Enable OpenRouter prompt cache control for Qwen models
 
 **Cline** · 2026-05-13 · [[Themes/model-support|Model Support]] · [Official source](https://github.com/cline/cline/releases/tag/v3.83.0) · from [[Releases/Cline/cline-2026-05-13-v3-83-0-github-322019752-5cd466dd|v3.83.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -82,7 +84,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

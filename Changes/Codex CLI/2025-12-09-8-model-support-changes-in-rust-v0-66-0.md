@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: a416b41a2d4d2ed803f035087f14429c15dbe12b801fe4e5200ad2c7184cc946
+machine_hash: beb227cfab0130a143459714f14a48b511225bdac53cb7598d24117023f13daf
 product: codex-cli
 product_name: Codex CLI
 record:
@@ -71,6 +71,8 @@ type: change
 # 8 Model Support changes in rust-v0.66.0
 
 **Codex CLI** · 2025-12-09 · [[Themes/model-support|Model Support]] · Digest · [Official source](https://github.com/openai/codex/releases/tag/rust-v0.66.0) · from [[Releases/Codex CLI/codex-cli-2025-12-09-rust-v0-66-0-github-268559734-698ec8f9|0.66.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -115,13 +117,13 @@ Source: https://github.com/openai/codex/releases/tag/rust-v0.66.0
 ## Nearby in Model Support
 
 - Earlier: 2025-12-09 · AnythingLLM · [[Changes/AnythingLLM/2025-12-09-6-model-support-changes-in-v1-9-1|6 Model Support changes in v1.9.1]]
-- Later: 2025-12-09 · Gemini CLI · [[Changes/Gemini CLI/2025-12-09-7-model-support-changes-in-v0-20-0|7 Model Support changes in v0.20.0]]
+- Later: 2025-12-09 · LM Studio · [[Changes/LM Studio/2025-12-09-support-for-essentialai-s-rnj-1-model|Support for EssentialAI's rnj-1 model]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

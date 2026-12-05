@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: dfed8c7502c43afbb8b9dd407320b7e607920b567e4887693459064f0d9f1c9f
+machine_hash: 8c41d7b801764ca8e2b12d7425beb580a34fa0d28603cc4ad9f2e92fb6decccb
 product: runway
 product_name: Runway
 record:
@@ -71,6 +71,8 @@ type: change
 # Fish Audio Drama 3
 
 **Runway** · 2026-10-14 · [[Themes/voice|Voice and Audio]] · Launch · [Official source](https://runway.com/changelog) · from [[Releases/Runway/runway-2026-10-14-2026-10-14-fish-audio-drama-3-a06d13b9|Fish Audio Drama 3]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -93,7 +95,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

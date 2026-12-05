@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 285077053156845f15faeee7ed8c35379cd199c7d2b0ddd842c267e96b54dc43
+machine_hash: 803da3ddf7c17ce3466d498d18a9079105185cc9d7492cea6dd8eeec49466ee2
 product: anythingllm
 product_name: AnythingLLM
 record:
@@ -72,6 +72,8 @@ type: change
 # [x] Meeting Assistant context window overflow handling is much better now - so small…
 
 **AnythingLLM** · 2026-06-16 · [[Themes/context-window|Context Window]] · [Official source](https://github.com/Mintplex-Labs/anything-llm/releases/tag/v1.14.1) · from [[Releases/AnythingLLM/anythingllm-2026-06-16-v1-14-1-github-340389709-179cde7c|AnythingLLM v1.14.1]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -104,7 +106,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

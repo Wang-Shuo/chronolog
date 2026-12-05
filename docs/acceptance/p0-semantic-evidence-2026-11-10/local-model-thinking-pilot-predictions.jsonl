@@ -1,0 +1,1 @@
+{"ids": [0, 1, 2, 3, 4], "response": "", "raw_output_sha256": "10e64a06497f67bf51b89914cb4834f2a2ddda799aa81f6a2b63f2e3b6e9ccd3", "elapsed_s": 148.91, "generation_tokens": 4800, "generation_tps": 32.77072176071552, "peak_memory": 5.877058178, "validation_error": "model response is not a JSON array"}

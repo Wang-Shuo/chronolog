@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: launch
-machine_hash: 7df78af889f215dd1794ec66d64f71b28b6bd3cbcc83c691762578b2cc0a6e73
+machine_hash: 41e68352b475da253bab5fabd3ab6cbb67a3223c46f97d6f53a4cd16fa723dc8
 product: notion
 product_name: Notion
 record:
@@ -68,6 +68,8 @@ type: change
 # Generate images, charts, slides, diagrams
 
 **Notion** · 2026-03-26 · [[Themes/image-generation|Image Generation]] · Launch · [Official source](https://www.notion.com/releases/2026-03-26) · from [[Releases/Notion/notion-2026-03-26-https-www-notion-com-releases-2026-03-26-2057dcb3|Notion 3.4, part 1]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -96,7 +98,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-06-26 · Descript · [[Changes/Descript/2023-06-26-text-to-image-generation|Text-to-image generation]]
+- Earliest classified record in the tracked set (unreviewed): 2023-06-26 · Descript · [[Changes/Descript/2023-06-26-text-to-image-generation|Text-to-image generation]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

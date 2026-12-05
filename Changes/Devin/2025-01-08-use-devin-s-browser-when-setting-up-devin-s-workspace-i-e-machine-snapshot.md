@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 82f73103e10ccbd99d0c0e5c0af9309874e5903124dd26d9d4790c3e1223158e
+machine_hash: 839fd2a2eb30393b2f73af224e4b116035c50571c2a044fc7dd025225a21b777
 product: devin
 product_name: Devin
 record:
@@ -67,6 +67,8 @@ type: change
 # Use Devin's Browser when setting up Devin's workspace (i.e. machine snapshot)
 
 **Devin** · 2025-01-08 · [[Themes/account-access|Account and Access]] · Launch · [Official source](https://docs.devin.ai/release-notes/2025) · from [[Releases/Devin/devin-2025-01-08-2025-01-08-d55c9284|Devin updates — 2025-01-08]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,13 +89,13 @@ type: change
 ## Nearby in Account and Access
 
 - Earlier: 2025-01-03 · Replit · [[Changes/Replit/2025-01-03-replit-teams-login|Replit Teams login]]
-- Later: 2025-01-28 · Lovable · [[Changes/Lovable/2025-01-28-when-creating-signup-and-login-flows-lovable-builds-custom-authentication-uis-ta|When creating signup and login flows, Lovable builds custom authentication UIs…]]
+- Later: 2025-01-31 · Replit · [[Changes/Replit/2025-01-31-x-login|X login]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

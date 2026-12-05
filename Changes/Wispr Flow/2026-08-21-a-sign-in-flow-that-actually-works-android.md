@@ -19,7 +19,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 1cf4584f48c50e9257ae89aba0a55932dcb19b0b2da6ce451ccc89d123ab3e0c
+machine_hash: 4ce69d73fae34f274a25e39f864d4277a469b1c4c7d617b15dd92205b04b34d9
 product: wispr-flow
 product_name: Wispr Flow
 record:
@@ -55,12 +55,12 @@ record:
   title: A Sign-In Flow That Actually Works (Android)
   type: change
 related_changes:
-- '[[Changes/Codex CLI/2026-08-18-16-account-and-access-changes-in-rust-v0-148-0|16
-  Account and Access changes in rust-v0.148.0]]'
-- '[[Changes/Codex CLI/2026-08-20-8-account-and-access-changes-in-rust-v0-149-0|8
-  Account and Access changes in rust-v0.149.0]]'
 - '[[Changes/Kimi Code/2026-08-20-support-two-oauth-login-methods-kimi-ai-and-kimi-com|Support
   two OAuth login methods — kimi.ai and kimi.com]]'
+- '[[Changes/Wispr Flow/2026-08-21-quality-of-life-improvements-desktop|Quality-of-Life
+  Improvements (Desktop)]]'
+- '[[Changes/Wispr Flow/2026-08-21-a-smoother-windows-experience-desktop|A Smoother
+  Windows Experience (Desktop)]]'
 source_release: '[[Releases/Wispr Flow/wispr-flow-2026-08-21-2026-08-21-07917b7e|wispr-flow-2026-08-21-2026-08-21-07917b7e]]'
 source_type: wispr_flow_changelog
 theme: account-access
@@ -72,6 +72,8 @@ type: change
 # A Sign-In Flow That Actually Works (Android)
 
 **Wispr Flow** · 2026-08-21 · [[Themes/account-access|Account and Access]] · Launch · [Official source](https://wisprflow.ai/whats-new#august-21-2026) · from [[Releases/Wispr Flow/wispr-flow-2026-08-21-2026-08-21-07917b7e|Wispr Flow updates — 2026-08-21]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,12 +89,12 @@ type: change
 <!-- chronolog:begin region="context" -->
 ## Also in this release
 
-- [[Changes/Wispr Flow/2026-08-21-quality-of-life-improvements-desktop|Quality-of-Life Improvements (Desktop)]] · Mobile and Desktop
+- [[Changes/Wispr Flow/2026-08-21-quality-of-life-improvements-desktop|Quality-of-Life Improvements (Desktop)]] · Account and Access
 - [[Changes/Wispr Flow/2026-08-21-for-teams-enterprise-desktop|For Teams & Enterprise (Desktop)]] · Enterprise and Administration
-- [[Changes/Wispr Flow/2026-08-21-a-smoother-windows-experience-desktop|A Smoother Windows Experience (Desktop)]] · Mobile and Desktop
-- [[Changes/Wispr Flow/2026-08-21-dictate-through-any-mic-including-virtual-ones-desktop|Dictate Through Any Mic, Including Virtual Ones (Desktop)]] · Mobile and Desktop
-- [[Changes/Wispr Flow/2026-08-21-shortcuts-controls-desktop|Shortcuts & Controls (Desktop)]] · Mobile and Desktop
-- [[Changes/Wispr Flow/2026-08-21-reports-that-never-get-lost-android|Reports That Never Get Lost (Android)]] · Mobile and Desktop
+- [[Changes/Wispr Flow/2026-08-21-a-smoother-windows-experience-desktop|A Smoother Windows Experience (Desktop)]] · Account and Access
+- [[Changes/Wispr Flow/2026-08-21-dictate-through-any-mic-including-virtual-ones-desktop|Dictate Through Any Mic, Including Virtual Ones (Desktop)]] · Voice and Audio
+- [[Changes/Wispr Flow/2026-08-21-shortcuts-controls-desktop|Shortcuts & Controls (Desktop)]] · Interface Experience
+- [[Changes/Wispr Flow/2026-08-21-reports-that-never-get-lost-android|Reports That Never Get Lost (Android)]] · Voice and Audio
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
@@ -105,7 +107,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

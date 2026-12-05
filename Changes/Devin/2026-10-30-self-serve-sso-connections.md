@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: e00bd6aece11e0bfaa0bcd1e05932bba55c564008086deaf891de4b0dcc5a350
+machine_hash: c94048f5033ab22019d38cdbaaf0ad8abde26250c3d89b7311e75c0d489f8b45
 product: devin
 product_name: Devin
 record:
@@ -75,6 +75,8 @@ type: change
 # Self-serve SSO Connections
 
 **Devin** · 2026-10-30 · [[Themes/enterprise-admin|Enterprise and Administration]] · Launch · [Official source](https://docs.devin.ai/release-notes/2026) · from [[Releases/Devin/devin-2026-10-30-2026-10-30-8c94fa6c|Devin updates — 2026-10-30]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -93,7 +95,6 @@ type: change
 - [[Changes/Devin/2026-10-30-share-a-private-reply-with-the-chat|Share a Private Reply with the Chat]] · Collaboration
 - [[Changes/Devin/2026-10-30-rendered-previews-for-markdown-and-patch-files-from-devin-s-machine|Rendered Previews for Markdown and Patch Files from Devin's Machine]] · Editor Experience
 - [[Changes/Devin/2026-10-30-remediation-and-search-in-the-api-and-devin-mcp|Remediation and Search in the API and Devin MCP]] · Apps and Integrations
-- [[Changes/Devin/2026-10-30-typed-finding-tags|Typed Finding Tags]] · Model Support
 - [[Changes/Devin/2026-10-30-personal-plugins-live-reload-into-running-sessions|Personal Plugins Live-Reload into Running Sessions]] · Apps and Integrations
 - [[Changes/Devin/2026-10-30-files-tab-improvements|Files Tab Improvements]] · Editor Experience
 - [[Changes/Devin/2026-10-30-budgets|Budgets]] · Enterprise and Administration
@@ -102,6 +103,7 @@ type: change
 - [[Changes/Devin/2026-10-30-header-scripts-for-mcp-servers-on-the-session-machine|Header Scripts for MCP Servers on the Session Machine]] · Apps and Integrations
 - [[Changes/Devin/2026-10-30-personal-access-tokens-default-to-approval-required|Personal Access Tokens Default to Approval Required]] · Context Window
 - [[Changes/Devin/2026-10-30-network-access-request-outcomes-in-teams|Network Access Request Outcomes in Teams]] · Collaboration
+- [[Changes/Devin/2026-10-30-typed-finding-tags|Typed Finding Tags]] · Other changes
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
@@ -114,7 +116,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
+- Earliest classified record in the tracked set (unreviewed): 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

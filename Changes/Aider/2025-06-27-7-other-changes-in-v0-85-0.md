@@ -7,7 +7,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 5358a0f3dcf181b31d0074c04f368295798edd93130e4b4a6890e66edd2030fe
+machine_hash: e25f890d6fc363c97600d687dca7ef166902e03456ad99177ac3ea9f3f753ac2
 product: aider
 product_name: Aider
 record:
@@ -80,7 +80,7 @@ Source: https://github.com/Aider-AI/aider/releases/tag/v0.85.0
 <!-- chronolog:begin region="context" -->
 ## Also in this release
 
-- [[Changes/Aider/2025-06-27-improved-github-copilot-token-handling-with-better-validation-and-error-messages|Improved GitHub Copilot token handling with better validation and error messages…]] · Editor Experience
+- [[Changes/Aider/2025-06-27-improved-github-copilot-token-handling-with-better-validation-and-error-messages|Improved GitHub Copilot token handling with better validation and error messages…]] · Account and Access
 - [[Changes/Aider/2025-06-27-enhanced-thinking-tokens-support-can-now-be-disabled-by-setting-to-0-and-improve|Enhanced thinking tokens support]] · Context Window
 - [[Changes/Aider/2025-06-27-2-interface-experience-changes-in-v0-85-0|2 Interface Experience changes in v0.85.0]] · Interface Experience
 - [[Changes/Aider/2025-06-27-5-model-support-changes-in-v0-85-0|5 Model Support changes in v0.85.0]] · Model Support

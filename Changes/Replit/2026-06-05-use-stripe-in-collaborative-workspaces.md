@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: e25b95c36742685a2f99e752b827660a3da2a939aab3dee0db353ce506395195
+machine_hash: db70e13a2efe45aa4b15417eb4ae097efca5766fe3cd52d5133d5646449f794c
 product: replit
 product_name: Replit
 record:
@@ -62,6 +62,8 @@ type: change
 # Use Stripe in collaborative workspaces
 
 **Replit** · 2026-06-05 · [[Themes/collaboration|Collaboration]] · Launch · [Official source](https://docs.replit.com/updates/2026/06/05/changelog) · from [[Releases/Replit/replit-2026-06-05-2026-06-05-95c49499|Replit updates — 2026-06-05]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -73,8 +75,7 @@ type: change
 <!-- chronolog:begin region="context" -->
 ## Also in this release
 
-- [[Changes/Replit/2026-06-05-build-data-apps-on-microsoft-fabric|Build data apps on Microsoft Fabric]] · Apps and Integrations
-- [[Changes/Replit/2026-06-05-agent|Agent]] · Agent Mode
+- [[Changes/Replit/2026-06-05-build-data-apps-on-microsoft-fabric|Build data apps on Microsoft Fabric]] · Account and Access
 - [[Changes/Replit/2026-06-05-improve-your-search-ranking-with-seo-agent|Improve your search ranking with SEO Agent]] · Agent Mode
 - [[Changes/Replit/2026-06-05-integrations|Integrations]] · Apps and Integrations
 - [[Changes/Replit/2026-06-05-billing|Billing]] · Pricing Model
@@ -91,7 +92,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
+- Earliest classified record in the tracked set (unreviewed): 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

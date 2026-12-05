@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: fe55c86c1a9a9d6ec7688a34d688a0a688f032a035aa3e6883414cbc3ba79bf7
+machine_hash: 2be7fa769569dc04f28b91189700e091ff125d9900a49a7c48ed01e768cfa02f
 product: descript
 product_name: Descript
 record:
@@ -57,6 +57,8 @@ type: change
 # Updated fonts modal for easier browsing
 
 **Descript** · 2025-10-28 · [[Themes/search-browsing|Search and Browsing]] · [Official source](https://feedback.descript.com/changelog/newbrand-studio-updates-and-sora-2) · from [[Releases/Descript/descript-2025-10-28-69011cafb870a7b6c53a3ff5-5b47667d|New—Brand studio updates and Sora 2]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -85,7 +87,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-05-28 · Descript · [[Changes/Descript/2020-05-28-added-ability-to-batch-delete-ignore-search-results|Added ability to batch delete/ignore search results]]
+- Earliest classified record in the tracked set (unreviewed): 2020-05-28 · Descript · [[Changes/Descript/2020-05-28-added-ability-to-batch-delete-ignore-search-results|Added ability to batch delete/ignore search results]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

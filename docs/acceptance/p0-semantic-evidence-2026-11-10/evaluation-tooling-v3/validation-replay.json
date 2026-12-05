@@ -1,0 +1,577 @@
+{
+  "application_contract": "production-shared-semantic-replay-v1",
+  "sample_fingerprint": "a03b28f44540a0d9c0b623a0e669e4db8cd44b531539f74d50c6b70f9a79b8e4",
+  "manifest_fingerprint": "64114c6e253da0a73b1f8a866c7cc70ae9156cdae2ecf9cf5b183f3bc7dbf0c1",
+  "predictions_fingerprint": "ca605d17dbf7ff625e12c171bc4189d5257d217907acb5d29199bf11537d41bd",
+  "completion_fingerprint": "7d6d7a90158ad1df35cb230e22a4650916098bec4e79c285683cb8b3ef35a3ab",
+  "releases_fingerprint": "927113cce5686d884e5a58e25303e11c1182016e2ecd24b3781b9668275b5ee3",
+  "classification_contract_sha256": {
+    "themes.yaml": "21784a9361225f82c610eee05f3bb80641e86cf65745c715c1e01da924b88877",
+    "semantic_model.py": "80bd97ba0b997039f8772e6925418e54f3c5343bebfef9f694f8d9bee14d9f1a",
+    "semantic_text.py": "9dd324c463c455e6ed92fe00e42ec56fbb681469fa2fde57e37ec888d04aa411"
+  },
+  "application_code_sha256": {
+    "semantic_candidates.py": "4cfc2d67451e976de78f7a36ea4260bb670856d70bf3967b5d592406f9c2b711",
+    "semantic_repair.py": "ec9760b7a055618865fc37b84a1d8aa80e2054bce6c240b78fdd8430761f0359",
+    "semantic_review.py": "70d1121039de04aa3ec103b4464b4a33743ce8b249837015ce0481398217e9b7",
+    "extract.py": "4b413a74b9ba4252c0db7f624f9db8ac3fc76875531a37699a198748099bb7ae",
+    "semantic_evaluation.py": "f1c9e594d25703b23854c5d437eb8743140c11fdb7182c3644e7797973c4175b"
+  },
+  "selected_inputs": 133,
+  "exact_output_replay": true,
+  "source_fingerprints_preserved": true,
+  "editorial_reviews_supplied": 0,
+  "application_report": {
+    "bundle_predictions": 133,
+    "applied": 133,
+    "retired": 4,
+    "reviewed_overrides": 0,
+    "uncovered_ordinary_cards": 0,
+    "policy_sha256": "fcd3578601fb77499c24089d3c1430991b1a0cdbf306278ac417e4a9d6820e31",
+    "model": {
+      "name": "Fixed mixture of original precision ensemble and source observation classifier",
+      "revision": "c1740a6d208a6c49814c509d415030903878b9c53591853558cdfb0297edf000",
+      "runtime": "Complete frozen component runs; deterministic float64 probability mixture; no review overrides",
+      "decoding": {
+        "observation_weight": 0.25,
+        "decision": "maximum mixed conditional-category probability"
+      }
+    },
+    "unused_predictions": 0
+  },
+  "applied_predictions": [
+    {
+      "card_id": "chatgpt-2022-12-15-6d306d",
+      "theme": "pricing-model"
+    },
+    {
+      "card_id": "deepseek-api-2024-12-26-9c93fb",
+      "theme": "model-support"
+    },
+    {
+      "card_id": "heygen-2026-03-25-3e67c4",
+      "theme": "enterprise-admin"
+    },
+    {
+      "card_id": "krea-2026-08-27-7a079d",
+      "theme": "model-support"
+    },
+    {
+      "card_id": "devin-2026-05-08-6e0ee0",
+      "theme": "interface-experience"
+    },
+    {
+      "card_id": "lovable-2026-07-24-e80d19",
+      "theme": "safety-privacy"
+    },
+    {
+      "card_id": "krea-2026-06-03-ab7a97",
+      "theme": "model-support"
+    },
+    {
+      "card_id": "codex-cli-2026-04-30-9ff2a7",
+      "theme": "model-support"
+    },
+    {
+      "card_id": "codex-cli-2026-01-06-156461",
+      "theme": "reliability-performance"
+    },
+    {
+      "card_id": "cursor-2026-09-10-2aba56",
+      "theme": "agent-mode"
+    },
+    {
+      "card_id": "gemini-2024-02-08-c25986",
+      "theme": "mobile-desktop"
+    },
+    {
+      "card_id": "lm-studio-2026-01-28-2f13c9",
+      "theme": "context-window"
+    },
+    {
+      "card_id": "openhands-2026-09-25-3bbc2a",
+      "theme": "skip"
+    },
+    {
+      "card_id": "aider-2024-08-10-5891dc",
+      "theme": "reliability-performance"
+    },
+    {
+      "card_id": "cursor-2026-01-22-66b299",
+      "theme": "agent-mode"
+    },
+    {
+      "card_id": "github-copilot-cli-2026-05-14-2c8093",
+      "theme": "context-window"
+    },
+    {
+      "card_id": "claude-code-2026-04-02-76e8e8",
+      "theme": "reliability-performance"
+    },
+    {
+      "card_id": "krea-2026-06-13-e762e3",
+      "theme": "apps-integrations"
+    },
+    {
+      "card_id": "lm-studio-2025-02-18-005727",
+      "theme": "reliability-performance"
+    },
+    {
+      "card_id": "claude-code-2026-03-26-a40ae1",
+      "theme": "reliability-performance"
+    },
+    {
+      "card_id": "chatgpt-2026-07-09-ad1325",
+      "theme": "agent-mode"
+    },
+    {
+      "card_id": "chatgpt-2026-08-28-b4c5da",
+      "theme": "apps-integrations"
+    },
+    {
+      "card_id": "gamma-2026-05-15-78de63",
+      "theme": "presentation-creation"
+    },
+    {
+      "card_id": "claude-2026-01-16-6665a2",
+      "theme": "model-support"
+    },
+    {
+      "card_id": "devin-2026-06-24-65247f",
+      "theme": "automation-scheduling"
+    },
+    {
+      "card_id": "gemini-cli-2025-11-20-6d3cfe",
+      "theme": "interface-experience"
+    },
+    {
+      "card_id": "microsoft-365-copilot-2026-08-11-b87a75",
+      "theme": "enterprise-admin"
+    },
+    {
+      "card_id": "elevenlabs-2026-08-24-3d1765",
+      "theme": "apps-integrations"
+    },
+    {
+      "card_id": "qoder-2026-09-03-c6ae1f",
+      "theme": "projects-workspaces"
+    },
+    {
+      "card_id": "midjourney-2024-04-27-86010d",
+      "theme": "collaboration"
+    },
+    {
+      "card_id": "ollama-2026-10-27-279a06",
+      "theme": "reliability-performance"
+    },
+    {
+      "card_id": "microsoft-365-copilot-2026-03-24-c439b6",
+      "theme": "apps-integrations"
+    },
+    {
+      "card_id": "notion-2021-03-10-55a5e6",
+      "theme": "interface-experience"
+    },
+    {
+      "card_id": "manus-2025-06-20-92e236",
+      "theme": "agent-mode"
+    },
+    {
+      "card_id": "cursor-2025-06-04-8b35dc",
+      "theme": "agent-mode"
+    },
+    {
+      "card_id": "midjourney-2025-05-07-9dbf73",
+      "theme": "skip"
+    },
+    {
+      "card_id": "gemini-cli-2026-05-05-42946d",
+      "theme": "voice"
+    },
+    {
+      "card_id": "synthesia-2021-11-26-496b18",
+      "theme": "apps-integrations"
+    },
+    {
+      "card_id": "claude-code-2026-05-28-fe5ca3",
+      "theme": "developer-workflow"
+    },
+    {
+      "card_id": "cursor-2026-05-20-cd58e1",
+      "theme": "automation-scheduling"
+    },
+    {
+      "card_id": "deepseek-api-2024-07-24-eb6924",
+      "theme": "model-support"
+    },
+    {
+      "card_id": "suno-2024-12-06-0bc64a",
+      "theme": "mobile-desktop"
+    },
+    {
+      "card_id": "notion-2021-09-08-228e3b",
+      "theme": "interface-experience"
+    },
+    {
+      "card_id": "openhands-2026-09-25-5c50ca",
+      "theme": "apps-integrations"
+    },
+    {
+      "card_id": "midjourney-2024-03-21-d31ba8",
+      "theme": "image-generation"
+    },
+    {
+      "card_id": "cursor-2024-02-02-35dabe",
+      "theme": "multimodal"
+    },
+    {
+      "card_id": "runway-2026-09-08-cfd68b",
+      "theme": "apps-integrations"
+    },
+    {
+      "card_id": "superwhisper-2024-04-19-df74ae",
+      "theme": "interface-experience"
+    },
+    {
+      "card_id": "zai-api-2026-04-07-de3f85",
+      "theme": "agent-mode"
+    },
+    {
+      "card_id": "claude-code-2026-05-21-b0bdbe",
+      "theme": "developer-workflow"
+    },
+    {
+      "card_id": "deepseek-api-2024-12-10-7e955c",
+      "theme": "model-support"
+    },
+    {
+      "card_id": "google-antigravity-2026-10-29-bceb8e",
+      "theme": "interface-experience"
+    },
+    {
+      "card_id": "microsoft-365-copilot-2026-01-13-96909b",
+      "theme": "file-data"
+    },
+    {
+      "card_id": "superwhisper-2026-04-15-443a28",
+      "theme": "interface-experience"
+    },
+    {
+      "card_id": "krea-2026-09-01-e7c627",
+      "theme": "pricing-model"
+    },
+    {
+      "card_id": "elevenlabs-2025-06-23-5686e6",
+      "theme": "apps-integrations"
+    },
+    {
+      "card_id": "kimi-code-2026-07-02-d602f0",
+      "theme": "interface-experience"
+    },
+    {
+      "card_id": "dify-2024-09-30-1730be",
+      "theme": "accessibility-localization"
+    },
+    {
+      "card_id": "devin-2026-09-16-bc59b8",
+      "theme": "interface-experience"
+    },
+    {
+      "card_id": "ollama-2025-07-02-1783f9",
+      "theme": "file-data"
+    },
+    {
+      "card_id": "suno-2025-05-01-9fe936",
+      "theme": "music-generation"
+    },
+    {
+      "card_id": "notion-2020-01-14-3b31c0",
+      "theme": "interface-experience"
+    },
+    {
+      "card_id": "opencode-2026-01-05-b74485",
+      "theme": "reliability-performance"
+    },
+    {
+      "card_id": "github-copilot-cli-2026-04-10-8698fd",
+      "theme": "agent-mode"
+    },
+    {
+      "card_id": "heygen-2026-09-04-2315c5",
+      "theme": "interface-experience"
+    },
+    {
+      "card_id": "notion-2021-05-13-dff8db",
+      "theme": "apps-integrations"
+    },
+    {
+      "card_id": "chatgpt-2025-08-12-9ea6d6",
+      "theme": "apps-integrations"
+    },
+    {
+      "card_id": "claude-2026-06-23-b66b78",
+      "theme": "apps-integrations"
+    },
+    {
+      "card_id": "gemini-cli-2026-04-23-9cfb80",
+      "theme": "developer-workflow"
+    },
+    {
+      "card_id": "superwhisper-2025-08-20-4330c9",
+      "theme": "voice"
+    },
+    {
+      "card_id": "lovable-2026-05-18-0322dd",
+      "theme": "apps-integrations"
+    },
+    {
+      "card_id": "descript-2025-10-14-a48255",
+      "theme": "video-generation"
+    },
+    {
+      "card_id": "lovable-2026-04-24-e304ae",
+      "theme": "enterprise-admin"
+    },
+    {
+      "card_id": "openclaw-2026-10-13-75bafa",
+      "theme": "model-support"
+    },
+    {
+      "card_id": "claude-2026-10-07-7358c8",
+      "theme": "model-support"
+    },
+    {
+      "card_id": "kimi-code-2026-05-28-80607f",
+      "theme": "automation-scheduling"
+    },
+    {
+      "card_id": "heygen-2026-05-19-00919f",
+      "theme": "model-support"
+    },
+    {
+      "card_id": "anythingllm-2025-03-04-22ef24",
+      "theme": "interface-experience"
+    },
+    {
+      "card_id": "granola-2025-09-30-7e2576",
+      "theme": "memory"
+    },
+    {
+      "card_id": "heygen-2026-10-13-4e36a8",
+      "theme": "apps-integrations"
+    },
+    {
+      "card_id": "codex-cli-2025-08-12-5d9459",
+      "theme": "reliability-performance"
+    },
+    {
+      "card_id": "github-copilot-cli-2026-02-21-fec56e",
+      "theme": "safety-privacy"
+    },
+    {
+      "card_id": "gemini-2024-05-23-6acdd0",
+      "theme": "enterprise-admin"
+    },
+    {
+      "card_id": "gemini-cli-2025-12-09-5d2dcc",
+      "theme": "safety-privacy"
+    },
+    {
+      "card_id": "midjourney-2024-12-16-127117",
+      "theme": "memory"
+    },
+    {
+      "card_id": "claude-code-2026-02-28-506d57",
+      "theme": "interface-experience"
+    },
+    {
+      "card_id": "openclaw-2026-11-05-d8b733",
+      "theme": "projects-workspaces"
+    },
+    {
+      "card_id": "heygen-2026-03-31-c9ade8",
+      "theme": "image-generation"
+    },
+    {
+      "card_id": "granola-2025-07-24-6ce749",
+      "theme": "meeting-notes"
+    },
+    {
+      "card_id": "synthesia-2026-01-20-7f21f9",
+      "theme": "collaboration"
+    },
+    {
+      "card_id": "granola-2025-05-14-993bda",
+      "theme": "uncategorized"
+    },
+    {
+      "card_id": "recraft-2025-05-22-8f9701",
+      "theme": "pricing-model"
+    },
+    {
+      "card_id": "open-webui-2025-08-21-70f4c1",
+      "theme": "skip"
+    },
+    {
+      "card_id": "cline-2026-10-26-3b664d",
+      "theme": "interface-experience"
+    },
+    {
+      "card_id": "openhands-2025-11-05-f31376",
+      "theme": "interface-experience"
+    },
+    {
+      "card_id": "lm-studio-2025-12-12-a66e88",
+      "theme": "model-support"
+    },
+    {
+      "card_id": "openhands-2025-09-02-201a46",
+      "theme": "safety-privacy"
+    },
+    {
+      "card_id": "notion-2023-02-09-1beed8",
+      "theme": "interface-experience"
+    },
+    {
+      "card_id": "opencode-2026-04-19-9807e8",
+      "theme": "reliability-performance"
+    },
+    {
+      "card_id": "elevenlabs-2026-07-06-932d4a",
+      "theme": "pricing-model"
+    },
+    {
+      "card_id": "codex-cli-2026-10-01-f6f90b",
+      "theme": "interface-experience"
+    },
+    {
+      "card_id": "lm-studio-2025-02-18-d46549",
+      "theme": "reliability-performance"
+    },
+    {
+      "card_id": "lm-studio-2025-02-18-0beb95",
+      "theme": "interface-experience"
+    },
+    {
+      "card_id": "notion-2020-02-13-e0339b",
+      "theme": "account-access"
+    },
+    {
+      "card_id": "codex-cli-2026-10-27-4a08f0",
+      "theme": "interface-experience"
+    },
+    {
+      "card_id": "descript-2026-02-10-aa152c",
+      "theme": "skip"
+    },
+    {
+      "card_id": "runway-2026-07-21-b49513",
+      "theme": "model-support"
+    },
+    {
+      "card_id": "gamma-2026-05-15-1fde70",
+      "theme": "image-generation"
+    },
+    {
+      "card_id": "gamma-2025-04-16-e6cb5f",
+      "theme": "interface-experience"
+    },
+    {
+      "card_id": "raycast-2026-04-07-cd8052",
+      "theme": "interface-experience"
+    },
+    {
+      "card_id": "ollama-2025-08-05-ddb149",
+      "theme": "agent-mode"
+    },
+    {
+      "card_id": "devin-2026-09-11-220737",
+      "theme": "apps-integrations"
+    },
+    {
+      "card_id": "superwhisper-2023-10-11-4afaf8",
+      "theme": "interface-experience"
+    },
+    {
+      "card_id": "lm-studio-2025-07-22-b978a2",
+      "theme": "interface-experience"
+    },
+    {
+      "card_id": "replit-2025-05-30-855756",
+      "theme": "enterprise-admin"
+    },
+    {
+      "card_id": "midjourney-2024-10-23-dd109e",
+      "theme": "image-generation"
+    },
+    {
+      "card_id": "openhands-2026-10-27-8e1484",
+      "theme": "developer-workflow"
+    },
+    {
+      "card_id": "cline-2026-02-05-8fcb57",
+      "theme": "uncategorized"
+    },
+    {
+      "card_id": "cline-2025-08-20-3ab5b9",
+      "theme": "developer-workflow"
+    },
+    {
+      "card_id": "openhands-2026-08-27-03a61a",
+      "theme": "interface-experience"
+    },
+    {
+      "card_id": "gemini-cli-2026-06-03-75931d",
+      "theme": "uncategorized"
+    },
+    {
+      "card_id": "heygen-2026-10-14-e809e6",
+      "theme": "voice"
+    },
+    {
+      "card_id": "chatgpt-2026-09-29-24bef5",
+      "theme": "agent-mode"
+    },
+    {
+      "card_id": "qoder-2026-09-03-f88ada",
+      "theme": "interface-experience"
+    },
+    {
+      "card_id": "descript-2026-03-17-ccbf7e",
+      "theme": "interface-experience"
+    },
+    {
+      "card_id": "claude-2025-09-29-f3f888",
+      "theme": "model-support"
+    },
+    {
+      "card_id": "runway-2026-09-08-37986b",
+      "theme": "apps-integrations"
+    },
+    {
+      "card_id": "v0-2026-05-15-26c20b",
+      "theme": "interface-experience"
+    },
+    {
+      "card_id": "superwhisper-2023-09-15-789ea8",
+      "theme": "reliability-performance"
+    },
+    {
+      "card_id": "ollama-2026-11-03-03398c",
+      "theme": "reliability-performance"
+    },
+    {
+      "card_id": "granola-2026-07-01-c97dd6",
+      "theme": "mobile-desktop"
+    },
+    {
+      "card_id": "opencode-2026-05-30-f72621",
+      "theme": "reliability-performance"
+    },
+    {
+      "card_id": "dify-2023-07-18-d3d307",
+      "theme": "developer-workflow"
+    }
+  ],
+  "scope": "Production shared application helper only; no archive installation, full-vault transaction, publication, or semantic quality approval."
+}

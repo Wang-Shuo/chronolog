@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: bdc8e39bda8a1bc3d077a1b0f1f4874062e31a6a111dae108a9a26e21a25a757
+machine_hash: 2d66c5b1cd1ecbfad789cde83ae5a8ae9ae06fe0c680ca258b056b2a0e886f9c
 product: aider
 product_name: Aider
 record:
@@ -61,6 +61,8 @@ type: change
 # Catch `/voice` transcription exceptions, show the WAV file so the user can recover it
 
 **Aider** · 2024-09-04 · [[Themes/voice|Voice and Audio]] · [Official source](https://github.com/Aider-AI/aider/releases/tag/v0.55.0) · from [[Releases/Aider/aider-2024-09-04-v0-55-0-github-173466209-522ef089|Aider v0.55.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -88,7 +90,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 3496c91e7509237730b1cc8d154dc87d8c7e2d78965c0fcf6db6ecef8e2c25f2
+machine_hash: 6d8bbbf1690cad3191dedab8f35e7219efb2867cee846b1828ed1bc04f981bc0
 product: elevenlabs
 product_name: ElevenLabs
 record:
@@ -61,6 +61,8 @@ type: change
 # JavaScript SDK
 
 **ElevenLabs** · 2026-03-16 · [[Themes/apps-integrations|Apps and Integrations]] · Launch · [Official source](https://elevenlabs.io/docs/changelog/2026/3/16) · from [[Releases/ElevenLabs/elevenlabs-2026-03-16-2026-03-16-c52d3abb|ElevenLabs updates — 2026-03-16]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -74,9 +76,8 @@ type: change
 
 - [[Changes/ElevenLabs/2026-03-16-packages|Packages]] · Voice and Audio
 - [[Changes/ElevenLabs/2026-03-16-python-sdk|Python SDK]] · Multimodal Input
-- [[Changes/ElevenLabs/2026-03-16-sdk-releases|SDK Releases]] · Apps and Integrations
 - [[Changes/ElevenLabs/2026-03-16-music|Music]] · Model Support
-- [[Changes/ElevenLabs/2026-03-16-ios-sdk|iOS SDK]] · Mobile and Desktop
+- [[Changes/ElevenLabs/2026-03-16-ios-sdk|iOS SDK]] · Voice and Audio
 - [[Changes/ElevenLabs/2026-03-16-elevenagents|ElevenAgents]] · Agent Mode
 - [[Changes/ElevenLabs/2026-03-16-elevencreative-studio|ElevenCreative Studio]] · Model Support
 <!-- chronolog:end -->
@@ -91,7 +92,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

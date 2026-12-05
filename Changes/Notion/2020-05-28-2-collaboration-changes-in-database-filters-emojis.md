@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 902be8d9a6470c6e4d663428de06487ee9aa6ac80c4df310e927c20823fc8526
+machine_hash: 31d940250312d2f11ba99619e33fcb068b3997ee5af16ffe5be5bce5a0c2d8e5
 product: notion
 product_name: Notion
 record:
@@ -61,6 +61,8 @@ type: change
 # 2 Collaboration changes in Database filters & emojis 🤓
 
 **Notion** · 2020-05-28 · [[Themes/collaboration|Collaboration]] · Digest · [Official source](https://www.notion.com/releases/2020-05-28) · from [[Releases/Notion/notion-2020-05-28-https-www-notion-com-releases-2020-05-28-76176f80|Database filters & emojis 🤓]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -91,7 +93,7 @@ Source: https://www.notion.com/releases/2020-05-28
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
+- Earliest classified record in the tracked set (unreviewed): 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

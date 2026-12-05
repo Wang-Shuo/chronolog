@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: a3c43c16a4c6f9e8afa576f6c2715b8afca4529d2495cd5b9f6613bc8e72d04f
+machine_hash: 13fc1120ab98395cb7e429524bed925594f6076384514af44c1545073823e1d5
 product: recraft
 product_name: Recraft
 record:
@@ -60,6 +60,8 @@ type: change
 # Recraft adds Seedream 5.0 Pro for image generation in Recraft Studio
 
 **Recraft** · 2026-07-15 · [[Themes/image-generation|Image Generation]] · [Official source](https://feedback.recraft.ai/changelog/new-image-model-seedream-50-pro) · from [[Releases/Recraft/recraft-2026-07-15-6a6cfb5a80f7892d8167d7fb-46e24b4d|New image model: Seedream 5.0 Pro]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -84,7 +86,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-06-26 · Descript · [[Changes/Descript/2023-06-26-text-to-image-generation|Text-to-image generation]]
+- Earliest classified record in the tracked set (unreviewed): 2023-06-26 · Descript · [[Changes/Descript/2023-06-26-text-to-image-generation|Text-to-image generation]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

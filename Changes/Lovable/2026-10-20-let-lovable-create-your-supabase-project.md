@@ -1,24 +1,14 @@
 ---
 card_id: lovable-2026-10-20-5647e6
 date: '2026-10-20'
-description: 'Lovable · 2026-10-20 · Apps and Integrations: You can now ask Lovable
-  to [create a Supabase project](https://docs.lovable.dev/integrations/supabase.md)
-  for an…'
-diffusion:
-  first_in_tracked: '[[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If
-    you have a recording with each speaker with a different microphone, or saved…]]'
-  inference: No adoption, equivalence, or causation claim.
-  lag_days: 2867
-  relation: same-theme-chronology
-  role: later-observed
-  scope: tracked-products-only
-  theme: apps-integrations
-  tracked_products_count: 45
+description: 'Lovable · 2026-10-20 · Other changes: You can now ask Lovable to [create
+  a Supabase project](https://docs.lovable.dev/integrations/supabase.md) for an app
+  that…'
 evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 7172e0d6171379e7dac33ee8ffc5cbcb928e3e493ed0a3f8cd6082ded3a36043
+machine_hash: 090c915c926ea1f8fbd743aaab76df568399a23baa7506f102605fa0c5e1cf48
 product: lovable
 product_name: Lovable
 record:
@@ -48,19 +38,14 @@ record:
   slug: let-lovable-create-your-supabase-project
   source_release: lovable-2026-10-20-2026-10-20-0d2d0ef5
   source_type: lovable_changelog
-  theme: apps-integrations
+  theme: uncategorized
+  theme_resolution: semantic-boundary-review-v1
+  theme_review_reason: semantic boundary requires source-context review
   title: Let Lovable create your Supabase project
   type: change
-related_changes:
-- '[[Changes/GitHub Copilot CLI/2026-10-20-4-apps-and-integrations-changes-in-v1-0-101|4
-  Apps and Integrations changes in v1.0.101]]'
-- '[[Changes/Google Antigravity/2026-10-20-plugin-sidebar-badges-window-shortcuts-and-reliability-fixes|Plugin
-  sidebar badges, window shortcuts, and reliability fixes]]'
-- '[[Changes/Google Antigravity/2026-10-20-project-folders-managed-by-ui-plugins-now-display-a-dedicated-plugin-badge-in-th|Project
-  folders managed by UI plugins now display a dedicated plugin badge in the sidebar]]'
 source_release: '[[Releases/Lovable/lovable-2026-10-20-2026-10-20-0d2d0ef5|lovable-2026-10-20-2026-10-20-0d2d0ef5]]'
 source_type: lovable_changelog
-theme: apps-integrations
+theme: uncategorized
 title: Let Lovable create your Supabase project
 type: change
 ---
@@ -68,7 +53,7 @@ type: change
 <!-- chronolog:begin region="header" -->
 # Let Lovable create your Supabase project
 
-**Lovable** · 2026-10-20 · [[Themes/apps-integrations|Apps and Integrations]] · Launch · [Official source](https://docs.lovable.dev/changelog) · from [[Releases/Lovable/lovable-2026-10-20-2026-10-20-0d2d0ef5|Lovable updates — 2026-10-20]]
+**Lovable** · 2026-10-20 · Other changes · Launch · [Official source](https://docs.lovable.dev/changelog) · from [[Releases/Lovable/lovable-2026-10-20-2026-10-20-0d2d0ef5|Lovable updates — 2026-10-20]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,16 +72,11 @@ type: change
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Apps and Integrations
 
-- Earlier: 2026-10-20 · Google Antigravity · [[Changes/Google Antigravity/2026-10-20-project-folders-managed-by-ui-plugins-now-display-a-dedicated-plugin-badge-in-th|Project folders managed by UI plugins now display a dedicated plugin badge in the sidebar]]
-- Later: 2026-10-20 · OpenHands · [[Changes/OpenHands/2026-10-20-2-apps-and-integrations-changes-in-v1-29-0|2 Apps and Integrations changes in v1.29.0]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
-## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

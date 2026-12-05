@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: e106af83b1b6b8cbc53489254feb9bd891dcc82e155fc1646277ca700c6d4ef4
+machine_hash: 9768bb96089d378aab9f8c4f9b3ae28f4a9e88c4efc826d0fa051d4703fddd6b
 product: gemini-cli
 product_name: Gemini CLI
 record:
@@ -53,9 +53,10 @@ record:
   title: 6 Apps and Integrations changes in v0.5.3
   type: change
 related_changes:
+- '[[Changes/Codex CLI/2025-09-15-5-apps-and-integrations-changes-in-rust-v0-36-0|5
+  Apps and Integrations changes in rust-v0.36.0]]'
 - '[[Changes/ElevenLabs/2025-09-15-packages|Packages]]'
 - '[[Changes/ElevenLabs/2025-09-15-mcp-server|MCP Server]]'
-- '[[Changes/ElevenLabs/2025-09-15-sdk-releases|SDK Releases]]'
 source_release: '[[Releases/Gemini CLI/gemini-cli-2025-09-17-v0-5-3-github-248106224-41cde85c|gemini-cli-2025-09-17-v0-5-3-github-248106224-41cde85c]]'
 source_type: github_releases
 theme: apps-integrations
@@ -67,6 +68,8 @@ type: change
 # 6 Apps and Integrations changes in v0.5.3
 
 **Gemini CLI** · 2025-09-17 · [[Themes/apps-integrations|Apps and Integrations]] · Digest · [Official source](https://github.com/google-gemini/gemini-cli/releases/tag/v0.5.3) · from [[Releases/Gemini CLI/gemini-cli-2025-09-17-v0-5-3-github-248106224-41cde85c|Release v0.5.3]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -102,14 +105,14 @@ Source: https://github.com/google-gemini/gemini-cli/releases/tag/v0.5.3
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Apps and Integrations
 
-- Earlier: 2025-09-15 · ElevenLabs · [[Changes/ElevenLabs/2025-09-15-sdk-releases|SDK Releases]]
+- Earlier: 2025-09-15 · ElevenLabs · [[Changes/ElevenLabs/2025-09-15-mcp-server|MCP Server]]
 - Later: 2025-09-17 · Open WebUI · [[Changes/Open WebUI/2025-09-17-2-apps-and-integrations-changes-in-v0-6-29|2 Apps and Integrations changes in v0.6.29]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

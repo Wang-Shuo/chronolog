@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 10a4784635ad36ee0669cba1bc118d0b2790cd34939298bbf43d81b0b2800b5f
+machine_hash: fa7cfcc7b2d35d72eb09116823d23ec1f01758bf7537eaa5c6597fb51bdef52f
 product: runway
 product_name: Runway
 record:
@@ -59,6 +59,8 @@ type: change
 # Act-One in Gen-3 Alpha Turbo
 
 **Runway** · 2024-11-23 · [[Themes/reliability-performance|Reliability and Performance]] · [Official source](https://runway.com/changelog) · from [[Releases/Runway/runway-2024-11-23-2024-11-23-act-one-in-gen-3-alpha-turbo-7f1a8215|Act-One in Gen-3 Alpha Turbo]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -81,7 +83,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

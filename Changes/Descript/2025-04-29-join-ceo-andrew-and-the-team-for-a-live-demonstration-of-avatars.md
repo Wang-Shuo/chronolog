@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 2948522d9f2360fc5c1010e90a1fe9afaed0a11cccf6f6158c0d6f29e9a089de
+machine_hash: a4ce9f5040c514d2d34837f1d93fe21c0e3531208eaa91ce8e93b7d479791b40
 product: descript
 product_name: Descript
 record:
@@ -60,6 +60,8 @@ type: change
 # Join CEO Andrew and the team for a live demonstration of Avatars
 
 **Descript** · 2025-04-29 · [[Themes/collaboration|Collaboration]] · [Official source](https://feedback.descript.com/changelog/descript-season-9-avatars-are-here) · from [[Releases/Descript/descript-2025-04-29-6810fa96108000cd0e90472a-888e9880|Descript Season 9: Avatars are here]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,7 +89,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
+- Earliest classified record in the tracked set (unreviewed): 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

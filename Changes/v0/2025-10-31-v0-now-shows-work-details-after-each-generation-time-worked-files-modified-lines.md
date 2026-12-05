@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: pricing
-machine_hash: 02993f87bcf10aa73ba4515a53f5ad352187dc602b631acd4e5b09d466c618b0
+machine_hash: 96bc54b9ecf589830aa92be607cc1cff958836d80807ce9c927b2ad3bffd0d23
 product: v0
 product_name: v0
 record:
@@ -60,6 +60,8 @@ type: change
 # Work Details
 
 **v0** · 2025-10-31 · [[Themes/pricing-model|Pricing Model]] · Pricing · [Official source](https://v0.app/changelog#2025-10-31-work-details) · from [[Releases/v0/v0-2025-10-31-2025-10-31-work-details-a1502888|Work Details]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -82,7 +84,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

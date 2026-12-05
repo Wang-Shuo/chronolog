@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 28a52b46d1133d24e68c6dc9ad41e3fd7ed5032506f126b43f02168cb69c5c30
+machine_hash: 5d3984d5160cf170175616090bbf7988e03354a72ddf7a201ffd3a178e40ea32
 product: suno
 product_name: Suno
 record:
@@ -64,6 +64,8 @@ type: change
 # Clip fade curves
 
 **Suno** · 2026-10-08 · [[Themes/voice|Voice and Audio]] · Launch · [Official source](https://suno.com/release-notes/studio-updates-oct26) · from [[Releases/Suno/suno-2026-10-08-e-studio-updates-oct26-b45cd5ad|Improvements to Studio: Tighter timing, clip stretching and fade curves.]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,7 +88,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

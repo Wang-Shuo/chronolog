@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: launch
-machine_hash: ab4e19eee0ac762c86d198215ef21158c1d66ddcb77488f67132d1e2604433a4
+machine_hash: 02860f6c40ec938f8d28d5b49414a29353319511211d0c4fa8ae17c6b388a312
 product: elevenlabs
 product_name: ElevenLabs
 record:
@@ -51,10 +51,11 @@ record:
   title: New Endpoints
   type: change
 related_changes:
+- '[[Changes/Claude Code/2026-04-01-3-agent-mode-changes-in-v2-1-89|3 Agent Mode changes
+  in v2.1.89]]'
 - '[[Changes/Cline/2026-04-01-exclude-new-task-tool-from-system-prompt-in-yolo-headless-mode|Exclude
   new_task tool from system prompt in yolo/headless mode]]'
 - '[[Changes/ElevenLabs/2026-04-01-elevenagents|ElevenAgents]]'
-- '[[Changes/ElevenLabs/2026-04-01-packages|Packages]]'
 source_release: '[[Releases/ElevenLabs/elevenlabs-2026-04-01-2026-04-01-d4336c3f|elevenlabs-2026-04-01-2026-04-01-d4336c3f]]'
 source_type: elevenlabs_changelog
 theme: agent-mode
@@ -66,6 +67,8 @@ type: change
 # New Endpoints
 
 **ElevenLabs** · 2026-04-01 · [[Themes/agent-mode|Agent Mode]] · Launch · [Official source](https://elevenlabs.io/docs/changelog/2026/4/1) · from [[Releases/ElevenLabs/elevenlabs-2026-04-01-2026-04-01-d4336c3f|ElevenLabs updates — 2026-04-01]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -84,25 +87,24 @@ type: change
 - [[Changes/ElevenLabs/2026-04-01-elevenagents|ElevenAgents]] · Agent Mode
 - [[Changes/ElevenLabs/2026-04-01-elevenagents-2b20f8|ElevenAgents]] · Apps and Integrations
 - [[Changes/ElevenLabs/2026-04-01-javascript-sdk|JavaScript SDK]] · Multimodal Input
-- [[Changes/ElevenLabs/2026-04-01-packages|Packages]] · Agent Mode
-- [[Changes/ElevenLabs/2026-04-01-voices|Voices]] · Voice and Audio
+- [[Changes/ElevenLabs/2026-04-01-packages|Packages]] · Apps and Integrations
+- [[Changes/ElevenLabs/2026-04-01-voices|Voices]] · Collaboration
 - [[Changes/ElevenLabs/2026-04-01-voices-7b77ff|Voices]] · Voice and Audio
 - [[Changes/ElevenLabs/2026-04-01-speech-to-text-8868d1|Speech to Text]] · Voice and Audio
 - [[Changes/ElevenLabs/2026-04-01-music|Music]] · Multimodal Input
-- [[Changes/ElevenLabs/2026-04-01-sdk-releases|SDK Releases]] · Apps and Integrations
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Agent Mode
 
 - Earlier: 2026-04-01 · Cline · [[Changes/Cline/2026-04-01-exclude-new-task-tool-from-system-prompt-in-yolo-headless-mode|Exclude new_task tool from system prompt in yolo/headless mode]]
-- Later: 2026-04-01 · Gemini CLI · [[Changes/Gemini CLI/2026-04-01-10-agent-mode-changes-in-v0-36-0|10 Agent Mode changes in v0.36.0]]
+- Later: 2026-04-02 · Cursor · [[Changes/Cursor/2026-04-02-4-agent-mode-changes-in-3-0|4 Agent Mode changes in 3.0]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

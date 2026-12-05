@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 3cf74feb5b596269081d669c792fd2130a1ed85ddbc79b8a6b3e22b86701c725
+machine_hash: af08d86dcd8d732d3ffb8dad9e50e79b96573b5ef482c00a1a8d2534465273c8
 product: superwhisper
 product_name: Superwhisper
 record:
@@ -43,8 +43,8 @@ record:
     to iCloud
   type: change
 related_changes:
-- '[[Changes/ChatGPT/2023-07-06-we-re-rolling-out-code-interpreter-to-all-chatgpt-plus-users-over-the-next-week-66255e|Code
-  interpreter is now rolling out in beta on web]]'
+- '[[Changes/Cursor/2023-07-07-improved-the-add-new-doc-experience|Improved the "@Add
+  new doc" experience]]'
 - '[[Changes/Dify/2023-07-17-add-document-limit-check-by-johnjyong-in-https-github-com-langgenius-dify-pull-5|add
   document limit check]]'
 - '[[Changes/Descript/2023-07-24-canvas-layer-order-hiding-layers|Canvas layer order
@@ -61,6 +61,8 @@ type: change
 # Recordings now stored within superwhisper directory in Documents, not synced to iCloud
 
 **Superwhisper** · 2023-08-12 · [[Themes/file-data|Files and Data]] · [Official source](https://superwhisper.com/changelog?platform=macos) · from [[Releases/Superwhisper/superwhisper-2023-08-12-macos-1-12-1-478a12e8|Superwhisper macOS 1.12.1]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -85,7 +87,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-in-document-export-there-s-a-field-where-the-user-can-add-the-number-of-seconds|Timecode offset]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-in-document-export-there-s-a-field-where-the-user-can-add-the-number-of-seconds|Timecode offset]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -1,24 +1,24 @@
 ---
 card_id: raycast-2020-09-02-5d5be3
 date: '2020-09-02'
-description: 'Raycast · 2020-09-02 · Apps and Integrations: So far you could filter
+description: 'Raycast · 2020-09-02 · Interface Experience: So far you could filter
   selected Jira lists by various fields, but there might have been cases when you
   still…'
 diffusion:
-  first_in_tracked: '[[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If
-    you have a recording with each speaker with a different microphone, or saved…]]'
+  first_in_tracked: '[[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed
+    Sidebar]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 628
+  lag_days: 507
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
-  theme: apps-integrations
+  theme: interface-experience
   tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: b4377235ea79d008481f2c03f3d732c4062b660dd6eb360f54b61fcf3737c9a4
+machine_hash: 1ad5dda246686667bb4f296ad7630e6e48ec30c344063d819e658b5d9dfd941e
 product: raycast
 product_name: Raycast
 record:
@@ -46,20 +46,18 @@ record:
   slug: jira-global-search-for-issues
   source_release: raycast-2020-09-02-macos-v1-0-25-1-f0a66f68
   source_type: raycast_changelog
-  theme: apps-integrations
-  theme_matches: []
-  theme_resolution: manual-semantic-rule-v1
+  theme: interface-experience
+  theme_resolution: semantic-boundary-review-v1
   title: 'Jira: Global search for issues'
   type: change
 related_changes:
-- '[[Changes/Raycast/2020-08-17-jira-epics-sub-tasks-and-custom-fields|Jira: Epics,
-  sub-tasks and custom fields]]'
-- '[[Changes/Raycast/2020-08-25-3-apps-and-integrations-changes-in-raycast-macos-v1-0-24-3|3
-  Apps and Integrations changes in Raycast macos-v1 0.24.3]]'
-- '[[Changes/Raycast/2020-09-02-github-create-pull-requests|GitHub: Create pull requests]]'
+- '[[Changes/Raycast/2020-08-25-slack-community|Slack community]]'
+- '[[Changes/Raycast/2020-08-25-fallback-search-suggestions|Fallback search suggestions]]'
+- '[[Changes/Notion/2020-09-02-polished-some-rough-edges-on-the-full-template-gallery-button-at-the-bottom-righ|Polished
+  some rough edges on the ↗ Full template gallery button at the bottom right…]]'
 source_release: '[[Releases/Raycast/raycast-2020-09-02-macos-v1-0-25-1-f0a66f68|raycast-2020-09-02-macos-v1-0-25-1-f0a66f68]]'
 source_type: raycast_changelog
-theme: apps-integrations
+theme: interface-experience
 title: 'Jira: Global search for issues'
 type: change
 ---
@@ -67,7 +65,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # Jira: Global search for issues
 
-**Raycast** · 2020-09-02 · [[Themes/apps-integrations|Apps and Integrations]] · Launch · [Official source](https://www.raycast.com/changelog/macos-v1/0-25-1) · from [[Releases/Raycast/raycast-2020-09-02-macos-v1-0-25-1-f0a66f68|Raycast macos-v1 0.25.1]]
+**Raycast** · 2020-09-02 · [[Themes/interface-experience|Interface Experience]] · Launch · [Official source](https://www.raycast.com/changelog/macos-v1/0-25-1) · from [[Releases/Raycast/raycast-2020-09-02-macos-v1-0-25-1-f0a66f68|Raycast macos-v1 0.25.1]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,16 +87,16 @@ type: change
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Apps and Integrations
+## Nearby in Interface Experience
 
-- Earlier: 2020-08-25 · Raycast · [[Changes/Raycast/2020-08-25-3-apps-and-integrations-changes-in-raycast-macos-v1-0-24-3|3 Apps and Integrations changes in Raycast macos-v1 0.24.3]]
-- Later: 2020-09-08 · Raycast · [[Changes/Raycast/2020-09-08-3-apps-and-integrations-changes-in-raycast-macos-v1-0-26-3|3 Apps and Integrations changes in Raycast macos-v1 0.26.3]]
+- Earlier: 2020-09-02 · Notion · [[Changes/Notion/2020-09-02-polished-some-rough-edges-on-the-full-template-gallery-button-at-the-bottom-righ|Polished some rough edges on the ↗ Full template gallery button at the bottom right…]]
+- Later: 2020-09-08 · Descript · [[Changes/Descript/2020-09-08-now-you-can-name-or-rename-published-pages-directly-in-the-published-pages-menu|Rename Published Pages]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

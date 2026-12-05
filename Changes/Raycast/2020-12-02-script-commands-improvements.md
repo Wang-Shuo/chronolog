@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 43c0d9f00a4cc7a6ff475de4547454ed9a9b62e497344d2b50e708a105731965
+machine_hash: ac47b57fbcb00ac196423c4672261e1ef3c901cb6876589f43368aed1f609b7c
 product: raycast
 product_name: Raycast
 record:
@@ -78,6 +78,8 @@ type: change
 # Script Commands Improvements
 
 **Raycast** · 2020-12-02 · [[Themes/safety-privacy|Safety and Privacy]] · Launch · [Official source](https://www.raycast.com/changelog/macos-v1/1-3-0) · from [[Releases/Raycast/raycast-2020-12-02-macos-v1-1-3-0-454adfc9|Raycast macos-v1 1.3.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -114,7 +116,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

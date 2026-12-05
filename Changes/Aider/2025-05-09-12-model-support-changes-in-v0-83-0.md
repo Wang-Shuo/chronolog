@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 7a69af8f4ee2da13bb480824af39c73a98b73171b082892c78e30f1e29c43066
+machine_hash: 5455de2c744e1c42b8123c55c08b34e8c6aa56342c4ef49052059cbea9dd5c87
 product: aider
 product_name: Aider
 record:
@@ -68,10 +68,9 @@ record:
   title: 12 Model Support changes in v0.83.0
   type: change
 related_changes:
-- '[[Changes/Gemini/2025-05-06-2-5-pro-experimental-got-a-major-upgrade-for-coding|2.5
-  Pro (experimental) got a major upgrade for coding]]'
 - "[[Changes/Open WebUI/2025-05-06-automatic1111-image-model-setting-applied-properly-fixed-an-issue-where-switchin|\U0001F3A8
   Automatic1111 Image Model Setting Applied Properly]]"
+- '[[Changes/Windsurf/2025-05-06-teams-analytics|Teams Analytics]]'
 - '[[Changes/Windsurf/2025-05-07-cascade-ux-improvements|Cascade UX Improvements]]'
 source_release: '[[Releases/Aider/aider-2025-05-09-v0-83-0-github-217725361-c9b2b84c|aider-2025-05-09-v0-83-0-github-217725361-c9b2b84c]]'
 source_type: github_releases
@@ -84,6 +83,8 @@ type: change
 # 12 Model Support changes in v0.83.0
 
 **Aider** · 2025-05-09 · [[Themes/model-support|Model Support]] · Digest · [Official source](https://github.com/Aider-AI/aider/releases/tag/v0.83.0) · from [[Releases/Aider/aider-2025-05-09-v0-83-0-github-217725361-c9b2b84c|Aider v0.83.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -136,7 +137,7 @@ Source: https://github.com/Aider-AI/aider/releases/tag/v0.83.0
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

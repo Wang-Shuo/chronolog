@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 06784f70deac16e751dd87f12549d290223b942008a27216633533528cf5e84b
+machine_hash: f70410d4611cf44b46286a6dab9e6173500be5a95746ba33ce36bda168bbb39f
 product: lovable
 product_name: Lovable
 record:
@@ -53,8 +53,8 @@ record:
   title: Set a default design system for each group
   type: change
 related_changes:
-- '[[Changes/Devin/2026-09-18-connect-enterprise-mcps-with-your-own-account|Connect
-  Enterprise MCPs with Your Own Account]]'
+- '[[Changes/Devin/2026-09-18-enterprise-api-audit-logs-pagination|Enterprise API:
+  Audit-Logs Pagination]]'
 - '[[Changes/OpenClaw/2026-09-19-2-enterprise-and-administration-changes-in-v2026-9-5|2
   Enterprise and Administration changes in v2026.9.5]]'
 - '[[Changes/OpenClaw/2026-09-19-you-can-now-install-the-cli-on-freebsd-with-install-cli-sh-using-system-node-and|Install
@@ -70,6 +70,8 @@ type: change
 # Set a default design system for each group
 
 **Lovable** · 2026-09-21 · [[Themes/enterprise-admin|Enterprise and Administration]] · Launch · [Official source](https://docs.lovable.dev/changelog) · from [[Releases/Lovable/lovable-2026-09-21-2026-09-21-6d2d4d80|Lovable updates — 2026-09-21]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -96,7 +98,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
+- Earliest classified record in the tracked set (unreviewed): 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

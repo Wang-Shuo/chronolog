@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 22307ad1cb7eeb1d33c8478a1efbb258b9b9cdfe3950abcc135dc50bc8e4547b
+machine_hash: 4c823117d53e1150b219e72456f7d7b7f69b24b9b0d2440ed55cb4af7c85f30c
 product: midjourney
 product_name: Midjourney
 record:
@@ -71,6 +71,8 @@ type: change
 # 10x more styles
 
 **Midjourney** · 2025-10-06 · [[Themes/multimodal|Multimodal Input]] · [Official source](https://updates.midjourney.com/10x-more-styles/) · from [[Releases/Midjourney/midjourney-2025-10-06-https-updates-midjourney-com-10x-more-styles-7b15a311|10x more styles]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -93,13 +95,13 @@ type: change
 ## Nearby in Multimodal Input
 
 - Earlier: 2025-09-26 · Synthesia · [[Changes/Synthesia/2025-09-26-time-for-the-next-chapter-in-our-story-synthesia-3-0-on-october-1st-our-ceo-vict|Synthesia 3.0: you're invited]]
-- Later: 2025-10-09 · AnythingLLM · [[Changes/AnythingLLM/2025-10-09-video-src-https-github-com-user-attachments-assets-fbbfab37-e1b0-442b-b7d4-277aa|video…]]
+- Later: 2025-10-14 · Descript · [[Changes/Descript/2025-10-14-changing-camera-angles|Changing camera angles]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 47e1e9f8ede5de66b6f9a43c2d437fed8ca4eba339bf96e2034628bb1da49911
+machine_hash: a4c8ab46f89f89b6e4a90f9e22240906ccfda16b584704c59b78d9b2fa3425ca
 product: descript
 product_name: Descript
 record:
@@ -49,11 +49,11 @@ record:
   title: The Descript Telethon kicks off today, [**May 14 at 10:00 AM…
   type: change
 related_changes:
-- '[[Changes/Cursor/2026-05-11-cursor-is-now-available-in-microsoft-teams|Cursor is
-  now available in Microsoft Teams]]'
 - '[[Changes/Krea/2026-05-13-a-link-sharing-toggle-lets-you-enable-disable-access-at-any-time-shows-the-date|A
   Link sharing toggle lets you enable/disable access at any time (shows the date shared)]]'
 - '[[Changes/Krea/2026-05-13-moodboard-sharing|Moodboard Sharing]]'
+- '[[Changes/Krea/2026-05-13-recipients-can-generate-using-your-moodboard-but-not-edit-it|Recipients
+  can generate using your moodboard, but not edit it]]'
 source_release: '[[Releases/Descript/descript-2026-05-14-6a05e75cbbef22ce4b0633c9-b87fafc2|descript-2026-05-14-6a05e75cbbef22ce4b0633c9-b87fafc2]]'
 source_type: canny_changelog
 theme: collaboration
@@ -65,6 +65,8 @@ type: change
 # The Descript Telethon kicks off today, [**May 14 at 10:00 AM…
 
 **Descript** · 2026-05-14 · [[Themes/collaboration|Collaboration]] · [Official source](https://feedback.descript.com/changelog/the-descript-telethon-begins-but-first-releases) · from [[Releases/Descript/descript-2026-05-14-6a05e75cbbef22ce4b0633c9-b87fafc2|The Descript Telethon begins, but first... releases]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -94,14 +96,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Collaboration
 
-- Earlier: 2026-05-13 · Krea · [[Changes/Krea/2026-05-13-moodboard-sharing|Moodboard Sharing]]
+- Earlier: 2026-05-13 · Krea · [[Changes/Krea/2026-05-13-recipients-can-generate-using-your-moodboard-but-not-edit-it|Recipients can generate using your moodboard, but not edit it]]
 - Later: 2026-05-15 · v0 · [[Changes/v0/2026-05-15-snowflake-teams-with-multiple-accounts-can-pick-which-account-a-chat-connects-to|Snowflake teams with multiple accounts can pick which account a chat connects…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
+- Earliest classified record in the tracked set (unreviewed): 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

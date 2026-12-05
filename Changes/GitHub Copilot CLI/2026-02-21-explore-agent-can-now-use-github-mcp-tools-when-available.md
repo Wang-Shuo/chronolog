@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: change
-machine_hash: 76542f96058af8af296d13ab76f9d80f387ed43cf10edcc96a8c553bd3c31bf6
+machine_hash: e389b0f1d2fcf969d1b6a1c1006f379d9e2cadaf53c3ece058cc88be58bc8a9a
 product: github-copilot-cli
 product_name: GitHub Copilot CLI
 record:
@@ -68,6 +68,8 @@ type: change
 # Explore agent can now use GitHub MCP tools when available
 
 **GitHub Copilot CLI** · 2026-02-21 · [[Themes/apps-integrations|Apps and Integrations]] · [Official source](https://github.com/github/copilot-cli/releases/tag/v0.0.414) · from [[Releases/GitHub Copilot CLI/github-copilot-cli-2026-02-21-v0-0-414-github-288928471-d3403112|0.0.414]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,13 +88,13 @@ type: change
 ## Nearby in Apps and Integrations
 
 - Earlier: 2026-02-20 · Replit · [[Changes/Replit/2026-02-20-expanded-default-mcp-list|Expanded default MCP list]]
-- Later: 2026-02-23 · ElevenLabs · [[Changes/ElevenLabs/2026-02-23-sdk-releases|SDK Releases]]
+- Later: 2026-02-23 · ElevenLabs · [[Changes/ElevenLabs/2026-02-23-python-sdk|Python SDK]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

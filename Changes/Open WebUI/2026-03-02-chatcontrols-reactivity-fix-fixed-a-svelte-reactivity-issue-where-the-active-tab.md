@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 33e6393a282753b1b23142ac33288c3fdc7500ef5ab261f7ac60ca611e1a9ef0
+machine_hash: bedfae4ade6d5664d3e43620adbc4c896881c768093e4ef3caf5e936c887aa13
 product: open-webui
 product_name: Open WebUI
 record:
@@ -60,6 +60,8 @@ type: change
 # ⚡ **ChatControls reactivity fix.** Fixed a Svelte reactivity issue where the active…
 
 **Open WebUI** · 2026-03-02 · [[Themes/editor-experience|Editor Experience]] · [Official source](https://github.com/open-webui/open-webui/releases/tag/v0.8.8) · from [[Releases/Open WebUI/open-webui-2026-03-02-v0-8-8-github-292312215-9d692419|v0.8.8]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,7 +89,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

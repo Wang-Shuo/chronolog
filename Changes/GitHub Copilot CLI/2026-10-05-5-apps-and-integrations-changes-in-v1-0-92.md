@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 610a4eb1c5125e3f352e7d6af2912e039f9834d3f8ae47f54da40651e94c0285
+machine_hash: 014cb02cfba796fe77dfd5f4517637359d7f8029a634d0dad27ecfaf1af60966
 product: github-copilot-cli
 product_name: GitHub Copilot CLI
 record:
@@ -50,10 +50,10 @@ record:
   title: 5 Apps and Integrations changes in v1.0.92
   type: change
 related_changes:
+- '[[Changes/Devin/2026-10-05-slack-user-group-mentions|Slack User-Group Mentions]]'
 - '[[Changes/Devin/2026-10-05-fetch-a-single-code-scan-via-api-and-mcp|Fetch a Single
   Code Scan via API and MCP]]'
 - '[[Changes/ElevenLabs/2026-10-05-swift-sdk|Swift SDK]]'
-- '[[Changes/ElevenLabs/2026-10-05-sdk-releases|SDK releases]]'
 source_release: '[[Releases/GitHub Copilot CLI/github-copilot-cli-2026-10-05-v1-0-92-github-404054639-a6ba3455|github-copilot-cli-2026-10-05-v1-0-92-github-404054639-a6ba3455]]'
 source_type: github_releases
 theme: apps-integrations
@@ -65,6 +65,8 @@ type: change
 # 5 Apps and Integrations changes in v1.0.92
 
 **GitHub Copilot CLI** · 2026-10-05 · [[Themes/apps-integrations|Apps and Integrations]] · Digest · [Official source](https://github.com/github/copilot-cli/releases/tag/v1.0.92) · from [[Releases/GitHub Copilot CLI/github-copilot-cli-2026-10-05-v1-0-92-github-404054639-a6ba3455|1.0.92]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -105,14 +107,14 @@ Source: https://github.com/github/copilot-cli/releases/tag/v1.0.92
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Apps and Integrations
 
-- Earlier: 2026-10-05 · ElevenLabs · [[Changes/ElevenLabs/2026-10-05-sdk-releases|SDK releases]]
+- Earlier: 2026-10-05 · ElevenLabs · [[Changes/ElevenLabs/2026-10-05-swift-sdk|Swift SDK]]
 - Later: 2026-10-05 · Lovable · [[Changes/Lovable/2026-10-05-app-chat-connectors-beehiiv-and-ramp|App + chat connectors: beehiiv and Ramp]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: b88c5f6d21e6bfebbb293c1786e53365b21334e0be1c53c68ddfb44ea07d13ef
+machine_hash: c55faee8be31cbe35ff35c47a2171f7df302a26e40ef61d49c25e905d6ade76d
 product: manus
 product_name: Manus
 record:
@@ -54,9 +54,10 @@ record:
   title: Bring Manus to Your Desktop
   type: change
 related_changes:
+- '[[Changes/OpenCode/2026-03-13-9-mobile-and-desktop-changes-in-v1-2-26|9 Mobile
+  and Desktop changes in v1.2.26]]'
 - '[[Changes/Codex CLI/2026-03-16-2-mobile-and-desktop-changes-in-rust-v0-115-0|2
   Mobile and Desktop changes in rust-v0.115.0]]'
-- '[[Changes/ElevenLabs/2026-03-16-ios-sdk|iOS SDK]]'
 - '[[Changes/GitHub Copilot CLI/2026-03-16-3-mobile-and-desktop-changes-in-v1-0-6|3
   Mobile and Desktop changes in v1.0.6]]'
 source_release: '[[Releases/Manus/manus-2026-03-16-kwfy9ahuskfl8ngnxxnqrn-e9cb2a8e|manus-2026-03-16-kwfy9ahuskfl8ngnxxnqrn-e9cb2a8e]]'
@@ -70,6 +71,8 @@ type: change
 # Bring Manus to Your Desktop
 
 **Manus** · 2026-03-16 · [[Themes/mobile-desktop|Mobile and Desktop]] · [Official source](https://www.manus.im/updates) · from [[Releases/Manus/manus-2026-03-16-kwfy9ahuskfl8ngnxxnqrn-e9cb2a8e|Bring Manus to Your Desktop]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -92,7 +95,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

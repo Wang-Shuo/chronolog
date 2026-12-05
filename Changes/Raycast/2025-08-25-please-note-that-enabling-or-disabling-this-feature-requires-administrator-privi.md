@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: d2c59c9a32ef2dbc1bec42631e6a4152539ee6a5d503da1dbf43ccf2b38df2aa
+machine_hash: f2bba50b0f1ea2e418ae4314e3bbf029eba0cf15715fc43df09a292210940b6a
 product: raycast
 product_name: Raycast
 record:
@@ -43,9 +43,9 @@ record:
     privileges
   type: change
 related_changes:
+- '[[Changes/Open WebUI/2025-08-21-looking-for-an-enterprise-plan-https-docs-openwebui-com-enterprise-speak-with-ou|
+  Looking for an Enterprise Plan((source link)]]'
 - '[[Changes/Devin/2025-08-22-enterprise-api-key-management|Enterprise API Key Management]]'
-- '[[Changes/Replit/2025-08-22-multiple-sso-providers-for-enterprise|Multiple SSO
-  providers for Enterprise]]'
 - '[[Changes/Replit/2025-08-22-teams-and-enterprise|Teams and Enterprise]]'
 source_release: '[[Releases/Raycast/raycast-2025-08-25-windows-0-29-12e12fb5|raycast-2025-08-25-windows-0-29-12e12fb5]]'
 source_type: raycast_changelog
@@ -59,6 +59,8 @@ type: change
 # Please note that enabling or disabling this feature requires administrator privileges
 
 **Raycast** · 2025-08-25 · [[Themes/enterprise-admin|Enterprise and Administration]] · [Official source](https://www.raycast.com/changelog/windows/0-29) · from [[Releases/Raycast/raycast-2025-08-25-windows-0-29-12e12fb5|Raycast windows 0.29]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,7 +88,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
+- Earliest classified record in the tracked set (unreviewed): 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

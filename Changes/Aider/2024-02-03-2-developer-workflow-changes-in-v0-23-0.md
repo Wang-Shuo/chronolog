@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 202f260514648cab970eb4802dbd8769a473164fc364c5162ac10635d5d259cb
+machine_hash: 2de54c9837d68879773eb16e9379377dbc48078b8d3db72b4ae0aa5ddbc3775b
 product: aider
 product_name: Aider
 record:
@@ -44,8 +44,8 @@ record:
   title: 2 Developer Workflow changes in v0.23.0
   type: change
 related_changes:
-- '[[Changes/Raycast/2024-01-24-another-new-action-this-time-to-disable-commands-from-the-root-search-search-for|Another
-  new action, this time to disable commands from the root search]]'
+- '[[Changes/Ollama/2024-01-20-2-developer-workflow-changes-in-v0-1-21|2 Developer
+  Workflow changes in v0.1.21]]'
 - '[[Changes/Dify/2024-02-01-2-developer-workflow-changes-in-0-5-3|2 Developer Workflow
   changes in 0.5.3]]'
 - '[[Changes/Ollama/2024-02-02-ollama-serve-will-now-print-prompt-when-ollama-debug-1-is-set|ollama
@@ -61,6 +61,8 @@ type: change
 # 2 Developer Workflow changes in v0.23.0
 
 **Aider** · 2024-02-03 · [[Themes/developer-workflow|Developer Workflow]] · Digest · [Official source](https://github.com/Aider-AI/aider/releases/tag/v0.23.0) · from [[Releases/Aider/aider-2024-02-03-v0-23-0-github-139777047-d2a08520|v0.23.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -91,7 +93,7 @@ Source: https://github.com/Aider-AI/aider/releases/tag/v0.23.0
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
+- Earliest classified record in the tracked set (unreviewed): 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

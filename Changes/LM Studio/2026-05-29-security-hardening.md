@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 581c0b8a7dcb101ce6d9808eefffcf582321960dd93f0e2ff84b64a7148cbdb1
+machine_hash: 7c749b28f9f7d1d3c6e1c2e3840965686b10712f6ca63a70b6441f483c7239cd
 product: lm-studio
 product_name: LM Studio
 record:
@@ -36,6 +36,12 @@ record:
   source_release: lm-studio-2026-05-29-0-4-15-9aa85005
   source_type: lmstudio_changelog
   theme: safety-privacy
+  theme_review:
+    rationale: The archived excerpt supports this product/theme scope.
+    reviewed_on: '2026-11-10'
+    reviewer: Codex · archived-evidence semantic review
+    source_sha256: 74658e78c9fcca6305197ca8378324bb1b325fb923c1d0dacb1c3de8961cc4ea
+    theme: safety-privacy
   title: Security hardening
   type: change
 related_changes:
@@ -56,6 +62,8 @@ type: change
 # Security hardening
 
 **LM Studio** · 2026-05-29 · [[Themes/safety-privacy|Safety and Privacy]] · [Official source](https://lmstudio.ai/changelog/lmstudio/lmstudio-v0.4.15) · from [[Releases/LM Studio/lm-studio-2026-05-29-0-4-15-9aa85005|LM Studio 0.4.15]]
+
+Theme classification reviewed: 2026-11-10 · Codex · archived-evidence semantic review. This is not a capability launch-date review.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -81,7 +89,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

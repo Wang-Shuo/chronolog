@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: fd0c1560e890b4b3b9af48a70ef5fea780aae54332c8f704173cc39369de1a28
+machine_hash: c601eeaac43cf06b6c59462e05ee2f9662511d064a6abd8bf624d67d6cf2ed7e
 product: descript
 product_name: Descript
 record:
@@ -65,6 +65,8 @@ type: change
 # We released a backend hotfix to address a bug causing Descript Share pages load…
 
 **Descript** · 2024-03-19 · [[Themes/collaboration|Collaboration]] · [Official source](https://feedback.descript.com/changelog/publishing-share-page-hotfix) · from [[Releases/Descript/descript-2024-03-19-65f9ded4026e22936d18ed73-6d838356|Publishing: Share Page Hotfix]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,7 +89,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
+- Earliest classified record in the tracked set (unreviewed): 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: cf823924968dabb3a332610cdfd0d936906f550981f6efccfcc6bf0735973f99
+machine_hash: 97381385e246a1c81464ed107301c36a537a0ea0c9fa1c62825ca41b0ad35d26
 product: lm-studio
 product_name: LM Studio
 record:
@@ -36,11 +36,17 @@ record:
   source_release: lm-studio-2025-04-24-0-3-15-dfc2f692
   source_type: lmstudio_changelog
   theme: interface-experience
+  theme_review:
+    rationale: Sidebar width is a visual interface change.
+    reviewed_on: '2026-11-10'
+    reviewer: Codex · archived-evidence semantic review
+    source_sha256: a30454b18bb51f325c7ea952a0ad3e5827645b6f9368b49452bdf0c127074616
+    theme: interface-experience
   title: Slimmer app sidebar
   type: change
 related_changes:
-- '[[Changes/Gamma/2025-04-22-just-right-click-from-the-filmstrip-or-tap-the-menu-on-a-card-and-choose-copy-to|Just
-  right-click from the filmstrip or tap the ... menu on a card and choose…]]'
+- '[[Changes/Cline/2025-04-19-add-new-slash-command-menu-letting-you-type-to-do-quick-actions-like-creating-ne|Add
+  new slash command menu letting you type…]]'
 - '[[Changes/Dify/2025-04-23-2-interface-experience-changes-in-1-3-0|2 Interface Experience
   changes in 1.3.0]]'
 - '[[Changes/Recraft/2025-04-23-precision-matters-when-editing-specific-parts-of-an-image-with-recraft-s-updated|Updated
@@ -56,6 +62,8 @@ type: change
 # Slimmer app sidebar
 
 **LM Studio** · 2025-04-24 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://lmstudio.ai/changelog/lmstudio/lmstudio-v0.3.15) · from [[Releases/LM Studio/lm-studio-2025-04-24-0-3-15-dfc2f692|LM Studio 0.3.15]]
+
+Theme classification reviewed: 2026-11-10 · Codex · archived-evidence semantic review. This is not a capability launch-date review.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,7 +95,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

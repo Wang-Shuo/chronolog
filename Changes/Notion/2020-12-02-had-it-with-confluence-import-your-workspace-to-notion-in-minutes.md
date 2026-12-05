@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: f4fb6553eaf4c59accc4b4d0eaeddea96da3f5b19982753e5ff6201ef8cf8665
+machine_hash: 49c88ed9f738c83cda5fba603844ff9a71a3dfb179bec3790831013dbb601727
 product: notion
 product_name: Notion
 record:
@@ -80,6 +80,8 @@ type: change
 # Had it with Confluence?
 
 **Notion** · 2020-12-02 · [[Themes/collaboration|Collaboration]] · Launch · [Official source](https://www.notion.com/releases/2020-12-02) · from [[Releases/Notion/notion-2020-12-02-https-www-notion-com-releases-2020-12-02-55a10472|Switch from Confluence 📘]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -115,7 +117,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
+- Earliest classified record in the tracked set (unreviewed): 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

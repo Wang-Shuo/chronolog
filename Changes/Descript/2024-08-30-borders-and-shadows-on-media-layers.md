@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 361d5fc35847239c44f0683ee8df8ebb798b598dc5f034fb2b9cf43c1a05e188
+machine_hash: a4dc7e5179cbfcfafa6ff477afd0b47c80d6b2564b59dd902ca9be5b07b6b2ad
 product: descript
 product_name: Descript
 record:
@@ -68,6 +68,8 @@ type: change
 # Borders and shadows on media layers
 
 **Descript** · 2024-08-30 · [[Themes/multimodal|Multimodal Input]] · Launch · [Official source](https://feedback.descript.com/changelog/new-text-animations-borders-and-shadows-on-video-layers) · from [[Releases/Descript/descript-2024-08-30-66cfc24033c5093767d7d21a-8379a232|New text animations + borders and shadows on video layers]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -92,7 +94,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

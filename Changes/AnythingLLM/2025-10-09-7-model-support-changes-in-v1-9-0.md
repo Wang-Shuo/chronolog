@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: b2fb9e0fc5884853b2e3b1140269870f4f8c3085093900968efc56162a0f0838
+machine_hash: db66ed18f7ca3d3488c6d1b7299abf35dac2089032cfb66436c93dee7b109c73
 product: anythingllm
 product_name: AnythingLLM
 record:
@@ -71,6 +71,8 @@ type: change
 # 7 Model Support changes in v1.9.0
 
 **AnythingLLM** · 2025-10-09 · [[Themes/model-support|Model Support]] · Digest · [Official source](https://github.com/Mintplex-Labs/anything-llm/releases/tag/v1.9.0) · from [[Releases/AnythingLLM/anythingllm-2025-10-09-v1-9-0-github-253490461-30425365|AnythingLLM v1.9.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -97,12 +99,11 @@ Source: https://github.com/Mintplex-Labs/anything-llm/releases/tag/v1.9.0
 ## Also in this release
 
 - [[Changes/AnythingLLM/2025-10-09-2-files-and-data-changes-in-v1-9-0|2 Files and Data changes in v1.9.0]] · Files and Data
-- [[Changes/AnythingLLM/2025-10-09-video-src-https-github-com-user-attachments-assets-fbbfab37-e1b0-442b-b7d4-277aa|video…]] · Multimodal Input
 - [[Changes/AnythingLLM/2025-10-09-agent-system-prompt-passthrough-user-context-awareness|Agent system prompt passthrough + user context awareness]] · Context Window
-- [[Changes/AnythingLLM/2025-10-09-10-agent-mode-changes-in-v1-9-0|10 Agent Mode changes in v1.9.0]] · Agent Mode
 - [[Changes/AnythingLLM/2025-10-09-2-apps-and-integrations-changes-in-v1-9-0|2 Apps and Integrations changes in v1.9.0]] · Apps and Integrations
 - [[Changes/AnythingLLM/2025-10-09-add-support-for-simple-sso-no-login-redirect-config-setting-by-timothycarambat-i|Add support for SIMPLE_SSO_NO_LOGIN_REDIRECT config setting]] · Account and Access
 - [[Changes/AnythingLLM/2025-10-09-28-other-changes-in-v1-9-0|28 other changes in v1.9.0]] · Other changes
+- [[Changes/AnythingLLM/2025-10-09-10-agent-mode-changes-in-v1-9-0|10 other changes in v1.9.0]] · Other changes
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
@@ -115,7 +116,7 @@ Source: https://github.com/Mintplex-Labs/anything-llm/releases/tag/v1.9.0
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

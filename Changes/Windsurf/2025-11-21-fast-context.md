@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 43d17122b933b69a65e9ba2fa91e03fd882cecd0012ddca5961ca3abbe98c8c0
+machine_hash: 20dbc3895f32afc856e10c2b95415da0f3fdcb1e8a00ff4a68d24889ff5597f0
 product: windsurf
 product_name: Windsurf
 record:
@@ -43,12 +43,12 @@ record:
   title: Fast Context
   type: change
 related_changes:
+- '[[Changes/Cline/2025-11-18-feat-bedrock-add-context-window-error-detection-and-retry-handling-by-arafatkatz|feat(bedrock):
+  add context window error detection and retry handling]]'
+- '[[Changes/Codex CLI/2025-11-19-6-context-window-changes-in-rust-v0-59-0|6 Context
+  Window changes in rust-v0.59.0]]'
 - '[[Changes/Codex CLI/2025-11-20-ux-fixes-corrected-reasoning-display-preserved-review-footer-context-after-revie|UX
   fixes: corrected reasoning display, preserved review footer context after…]]'
-- '[[Changes/Cursor/2025-11-21-rules-in-home-folder-cursor-rules-will-be-included-in-context|Rules
-  in home folder (~/.cursor/rules) will be included in context]]'
-- '[[Changes/ElevenLabs/2025-11-21-generate-single-use-token-https-elevenlabs-io-docs-api-reference-tokens-create|Generate
-  single-use token((source link)]]'
 source_release: '[[Releases/Windsurf/windsurf-2025-11-21-v1-12-35-8e2bec15|windsurf-2025-11-21-v1-12-35-8e2bec15]]'
 source_type: windsurf_changelog
 theme: context-window
@@ -60,6 +60,8 @@ type: change
 # Fast Context
 
 **Windsurf** · 2025-11-21 · [[Themes/context-window|Context Window]] · Launch · [Official source](https://docs.devin.ai/desktop/changelog#v1-12-35) · from [[Releases/Windsurf/windsurf-2025-11-21-v1-12-35-8e2bec15|v1.12.35]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -83,14 +85,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Context Window
 
-- Earlier: 2025-11-21 · ElevenLabs · [[Changes/ElevenLabs/2025-11-21-generate-single-use-token-https-elevenlabs-io-docs-api-reference-tokens-create|Generate single-use token((source link)]]
+- Earlier: 2025-11-20 · Codex CLI · [[Changes/Codex CLI/2025-11-20-ux-fixes-corrected-reasoning-display-preserved-review-footer-context-after-revie|UX fixes: corrected reasoning display, preserved review footer context after…]]
 - Later: 2025-11-24 · Claude · [[Changes/Claude/2025-11-24-context-window-compaction|Context window compaction]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

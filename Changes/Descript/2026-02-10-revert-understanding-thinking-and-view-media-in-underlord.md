@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: launch
-machine_hash: 3aae927178fed4a898c275985be98edefc95a20a182188351427a3211bcbd180
+machine_hash: 8b71109637962f5f7403320e4d0644d35f3323addd9eeef6f1a68a8002c5b00e
 product: descript
 product_name: Descript
 record:
@@ -87,6 +87,8 @@ type: change
 # Revert, understanding thinking, and view media in Underlord
 
 **Descript** · 2026-02-10 · [[Themes/editor-experience|Editor Experience]] · Launch · [Official source](https://feedback.descript.com/changelog/release-roundupfebruary-10th-2026) · from [[Releases/Descript/descript-2026-02-10-698b53cfff8de99c84c132f7-0801d6da|Release roundup—February 10th, 2026]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -133,7 +135,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 3dd92f65011ad471be150040dd1c0fc2863fb9f7fd11d8012f8e753df10c7020
+machine_hash: 90c3cd346a21ba0c0ba33b0a21c464a2a9bb109e8cadd074e9c68ec9f5abacd7
 product: lovable
 product_name: Lovable
 record:
@@ -60,6 +60,8 @@ type: change
 # Support for Resend has improved with the transition to the Node SDK
 
 **Lovable** · 2025-01-28 · [[Themes/apps-integrations|Apps and Integrations]] · [Official source](https://docs.lovable.dev/changelog) · from [[Releases/Lovable/lovable-2025-01-28-2025-01-28-4ade2f04|Lovable updates — 2025-01-28]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -71,20 +73,20 @@ type: change
 <!-- chronolog:begin region="context" -->
 ## Also in this release
 
-- [[Changes/Lovable/2025-01-28-when-creating-signup-and-login-flows-lovable-builds-custom-authentication-uis-ta|When creating signup and login flows, Lovable builds custom authentication UIs…]] · Account and Access
+- [[Changes/Lovable/2025-01-28-when-creating-signup-and-login-flows-lovable-builds-custom-authentication-uis-ta|When creating signup and login flows, Lovable builds custom authentication UIs…]] · Artifact Creation
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Apps and Integrations
 
 - Earlier: 2025-01-24 · Replit · [[Changes/Replit/2025-01-24-assistant-workflows|Assistant + Workflows]]
-- Later: 2025-01-29 · AnythingLLM · [[Changes/AnythingLLM/2025-01-29-breakout-latex-plugin-for-delims-by-timothycarambat-in-https-github-com-mintplex|breakout latex plugin for delims]]
+- Later: 2025-01-29 · OpenHands · [[Changes/OpenHands/2025-01-29-improved-performance-of-github-api-integration-by-using-modern-async-http-client|Improved performance of GitHub API integration by using modern async HTTP client]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

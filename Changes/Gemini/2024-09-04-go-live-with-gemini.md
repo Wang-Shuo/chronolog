@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 8ae9e9bf4d7e6cadf982563dd6cca87bca1369515ba8dc57b6382531fca10064
+machine_hash: bb86961ea1ff1283fe78381b6cc1e003f38463c612d9a3e60ef11021a2efd278
 product: gemini
 product_name: Gemini
 record:
@@ -72,6 +72,8 @@ type: change
 # Go Live with Gemini
 
 **Gemini** · 2024-09-04 · [[Themes/voice|Voice and Audio]] · Launch · [Official source](https://gemini.google/us/release-notes/?hl=en) · from [[Releases/Gemini/gemini-2024-09-04-2024-09-04-aa1a42e9|Gemini updates — 2024-09-04]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -98,7 +100,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

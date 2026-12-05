@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 10b75814abef4897065ffac315e98d4c7551d157c0e46c3888e59829baf9bc11
+machine_hash: af78bd8fd601ffae71cb3e82e1648c603dfaecffe4c26e21b4ab10bfa6600cc3
 product: descript
 product_name: Descript
 record:
@@ -66,6 +66,8 @@ type: change
 # **Templates**: In addition to making it easier…
 
 **Descript** · 2023-08-22 · [[Themes/search-browsing|Search and Browsing]] · [Official source](https://feedback.descript.com/changelog/release-version-71) · from [[Releases/Descript/descript-2023-08-22-64e51d957de238097a7bdd9c-4db80053|Release Version 71]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -94,7 +96,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-05-28 · Descript · [[Changes/Descript/2020-05-28-added-ability-to-batch-delete-ignore-search-results|Added ability to batch delete/ignore search results]]
+- Earliest classified record in the tracked set (unreviewed): 2020-05-28 · Descript · [[Changes/Descript/2020-05-28-added-ability-to-batch-delete-ignore-search-results|Added ability to batch delete/ignore search results]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

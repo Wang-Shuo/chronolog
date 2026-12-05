@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: e94ead99d067284eea92eed98154854d64c580a336d11cdd19835c1b47dc90d1
+machine_hash: 4298ceff14fbcb10645b4854cd0ff2cc5676493252182b47c770d9e9127f21df
 product: dify
 product_name: Dify
 record:
@@ -58,6 +58,8 @@ type: change
 # Revert "fix: total tokens is wrong which is zero in inter way, close …
 
 **Dify** · 2024-12-16 · [[Themes/context-window|Context Window]] · [Official source](https://github.com/langgenius/dify/releases/tag/0.14.0) · from [[Releases/Dify/dify-2024-12-16-0-14-0-github-190879511-d35927cf|v0.14.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -88,7 +90,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

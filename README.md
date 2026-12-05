@@ -9,7 +9,9 @@ content design recommendations for the reader-facing site are in the
 [design review (2026-10-15)](docs/design-review-2026-10-15.md); delivery progress is
 summarised in the [progress record (2026-10-17)](docs/progress-2026-10-17.md). The
 [project review (2026-10-31)](docs/review-2026-10-31.md) covers product, content, code
-and operations together and sets the current priorities.
+and operations together. The latest [product and content review (2026-11-10)](docs/review-2026-11-10/README.md)
+sets the current priorities; [P0 implementation and acceptance evidence](docs/acceptance/p0-semantic-evidence-2026-11-10/README.md)
+records the local fixes, verified behavior, and the semantic accuracy target that remains unmet.
 The pipeline merges historical Markdown with each new batch, validates a staged vault,
 and publishes through a recoverable transaction. Content-quality and public-release
 acceptance remain separate milestones.
@@ -180,6 +182,149 @@ A historical snapshot is not a fresh observation of the upstream site.
 
 ## Failure gates, review and recovery
 
+### Offline semantic refresh
+
+```bash
+python _scripts/run_pipeline.py --refresh --run-id semantic-refresh-001
+```
+
+This reprocesses the durable Markdown archive with current semantic rules and
+editorial decisions, validates records and links, and atomically rebuilds affected
+pages. It does not fetch sources, advance acquisition timestamps or create new
+source-silence observations. Use a fresh run ID each time. Collection, fixtures,
+backfill and reconciliation options cannot be combined with `--refresh`.
+
+`_scripts/semantic_reviews.yaml` stores ordinary-card corrections (including
+`uncategorized` and `skip`) with rationale, reviewer, review date and a SHA-256 of
+the exact original evidence and source identity. Extraction and historical refresh
+apply them only while that fingerprint matches. Retired cards keep their original
+path and evidence with `superseded: true`; a correction never rewrites a quotation.
+These decisions are editorial corrections, not an independent accuracy benchmark.
+Theme pages show individually reviewed classifications first and keep automatic
+suggestions in a separate, folded **Unreviewed archive candidates** section. Cards
+state their classification status. A primary-theme review alone does not authorize
+a key moment or a first-availability claim. Displayed review status is rebuilt from
+the current registry and expires if the source fingerprint or assigned theme changes.
+
+An optional `_scripts/semantic_candidates.json` supplies offline model candidates
+to the same application path for new collections and historical refreshes. No model
+bundle is installed by default, and ordinary pipeline runs never load model weights
+or contact an inference service. A bundle must bind every prediction to its original
+evidence, prepared input, model revision, policy, and input-preparation/vocabulary
+version. A stale prediction for a current unreviewed card blocks the transaction;
+valid editorial decisions take precedence. Model labels remain unreviewed and cannot
+create capability evidence. Non-events retain their original Markdown when retired.
+
+The P0 model experiment ended on 2026-11-11. Its downloaded checkpoints, dedicated
+Python environment, caches and temporary experiment scripts have been removed.
+Source inputs, predictions, review decisions and experiment code are retained in a
+compressed evidence archive. The optional tools below remain available but require
+a separately prepared model and environment; ordinary builds need neither. See the
+[P0 closeout and cleanup record](docs/acceptance/p0-semantic-evidence-2026-11-10/cleanup-2026-11-11/README.md).
+The independent 90% classification accuracy gate remains unmet.
+
+For a local, native Qwen3.5 MLX checkpoint, the optional layerwise runner evaluates
+complete inputs while loading one decoder layer at a time. Run it in a Python
+environment with `mlx`, `mlx-lm`, `transformers` and the repository dependencies:
+
+```bash
+python _scripts/run_layerwise_classification.py \
+  --input /path/to/cards.json --releases /path/to/releases.json \
+  --model /path/to/native-model --model-name owner/model --model-revision pinned-revision \
+  --expected-model-files /path/to/download-completion.json \
+  --purpose development --output /path/to/new-predictions.jsonl
+```
+
+The optional download manifest must contain `complete: true`, matching `model` and
+`revision`, and `files_sha256` for every inference file. All listed files, including
+metadata, are verified. The runner does not download weights. It freezes the model
+files, source inputs, policy, code and resource limits; rejects truncated evidence
+and development-only remapped checkpoints; and keeps each input's cache separate.
+`--dry-run` prepares inputs without loading GPU dependencies; use another output
+path for the actual run, since previous runs are never overwritten.
+
+Use `--purpose confirmatory` only with a previously frozen independent sample;
+digest records in that sample are rejected rather than silently omitted.
+`--purpose archive` omits mixed digests and reports their count. Defaults are at
+most 128 records and 32,000 suffix tokens per group, a 3 GiB GPU allocation limit,
+a 90-second heartbeat deadline and a one-hour total limit. A full archive may need
+an explicitly longer `--max-total-seconds`; these bounds are resource controls,
+not performance guarantees. The final `.completion.json` is written only after the
+supervisor observes the worker's exit. Runs declaring this completion contract
+cannot be packaged after a failed, missing or mismatched receipt, even if prediction
+rows were already written. Successful execution does not establish theme accuracy.
+The scoring tool enforces the same completion check: a failed receipt leaves the
+full sample denominator visible but cannot produce `complete` or `threshold_met`.
+
+For the predeclared v3 evaluation, save a read-only replay before label review:
+
+```bash
+python _scripts/replay_semantic_classification.py \
+  --sample /path/to/frozen-sample.json --releases /path/to/frozen-releases.json \
+  --predictions /path/to/predictions.jsonl --output /path/to/new-application.json
+```
+
+The sample must include `evaluation_design.protocol_fingerprint` and
+`evaluation_design.allocation_fingerprint`, using `semantic_model.fingerprint`
+on the parsed protocol and allocation. Each case uses `stratum: earlier` or
+`stratum: later`. After reviewing labels, bind their `evaluation_evidence` to
+`sample_fingerprint` and `application_fingerprint` with the same canonical JSON
+fingerprint function. These are content bindings; they do not prove blind review
+or review chronology. Keep the independent review record separately.
+
+```bash
+python _scripts/score_semantic_classification.py \
+  --sample /path/to/frozen-sample.json --labels /path/to/labels.json \
+  --predictions /path/to/predictions.jsonl --output /path/to/new-score.json \
+  --evaluation-protocol /path/to/frozen-protocol.json \
+  --allocation /path/to/allocation.json --population /path/to/original-cards.json \
+  --exclusions /path/to/exclusion-ids.json --releases /path/to/frozen-releases.json \
+  --application /path/to/new-application.json
+```
+
+Supply all six design options together. V3 retains all 180 records, verifies the
+45-product/90-stratum quotas against the original population and exclusions, and
+requires both `correct / 180 >= 0.90` and the mean of all 90 stratum accuracies
+to reach 0.90. A retired prediction remains in both denominators. The saved replay
+must still match the current production helper, inputs and successful completion
+receipt; missing evidence prevents a pass. Design-bound samples cannot use the
+legacy scoring path. Output files cannot replace existing evidence.
+
+These tools do not select records, freeze a classifier, establish independent
+human approval, or publish candidates. The current design still prohibits new
+sample selection until those prerequisites are met; see the
+[P0 acceptance record](docs/acceptance/p0-semantic-evidence-2026-11-10/README.md).
+
+Package a complete inference run only after its manifest has frozen the current
+`classification_contract_sha256`. Use a new output path, then rehearse in an isolated
+vault with the explicit `--semantic-candidates /path/to/bundle.json` option:
+
+```bash
+python _scripts/package_semantic_candidates.py \
+  --predictions /path/to/predictions.jsonl --output /path/to/bundle.json
+python _scripts/run_pipeline.py --root /path/to/disposable-vault \
+  --refresh --run-id model-replay-001 --semantic-candidates /path/to/bundle.json
+```
+
+Packaging is not a quality approval. Development output must stay in isolated
+vaults; install a bundle in the main archive only after the classifier's declared
+quality evaluation. Keep that installed bundle with the archive configuration for
+later runs. The run manifest reports applied, retired, overridden, uncovered and
+unused predictions. Ordinary cards absent from a bundle retain existing rule-based
+handling and are reported as uncovered, not as model successes. Candidate coverage
+and independent accuracy must therefore be reported separately. Evidence-only
+digests stay under their existing rules.
+
+`_scripts/capability_reviews.yaml` separately defines research-comparison evidence.
+Each selected node requires a capability description, announcement date, official
+excerpt and URL, coverage scope, named reviewer/date and evidence fingerprint.
+Its active card and archived release must agree on product, source and date. Stale
+or missing reviews generate warnings and are excluded, without automatic fallback.
+The earliest selected review is not a product launch date. Automatic earliest
+theme matches remain in a separately labeled, unreviewed archive index.
+
+### Publication gates
+
 Any requested source failure (unless `--allow-partial` is given, as in the daily
 workflow), invalid extracted card (Round 1 DLQ), machine-region conflict, broken link
 or failed publication-set check blocks publication. Pending theme candidates are
@@ -196,11 +341,13 @@ review-decision update promotes them; resolved review records and notes remain u
 so deleting completed run JSON does not remove historical inputs. Human regions,
 custom frontmatter and `human_overrides` remain preserved; `human_overrides` is not
 yet applied to titles or themes (review 2026-10-31, item 8), so correct a card's theme
-with a decision in `_scripts/backfill_review.yaml`.
+with an evidence-bound decision in `_scripts/semantic_reviews.yaml` for an archived
+card, or `_scripts/backfill_review.yaml` for the existing extraction review queue.
 
 Inspect `_pipeline/<run-id>/` for:
 
-- `manifest.json`: source status, scope/completeness, evaluation date, phase and outcome.
+- `manifest.json`: source status, scope/completeness, evaluation date, phase, outcome,
+  semantic changes and editorial warnings.
 - `01-collected/` and `02-extracted/`: the current batch and theme candidates.
 - `03-merged/`: reconstructed historical inputs plus the new batch.
 - `03a-analyzed-per/`, `03b-analyzed-cross/`, `03c-silence/`: merged analyses.

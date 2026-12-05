@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: a740a3c3a1e98b18d195d6aa2b755b18c709bdbaadd048e13f489e07a935470c
+machine_hash: ce8e7e056ccf97211c90a3927c4093f62b87d90e211dadaa6e85836037b4a033
 product: anythingllm
 product_name: AnythingLLM
 record:
@@ -52,12 +52,12 @@ record:
   title: 3 Context Window changes in v1.8.5
   type: change
 related_changes:
+- '[[Changes/Gemini CLI/2025-08-12-3-context-window-changes-in-v0-1-19|3 Context Window
+  changes in v0.1.19]]'
 - '[[Changes/Cline/2025-08-13-5-context-window-changes-in-v3-24-0|5 Context Window
   changes in v3.24.0]]'
 - '[[Changes/OpenHands/2025-08-13-2-context-window-changes-in-0-52-0|2 Context Window
   changes in 0.52.0]]'
-- '[[Changes/Gemini CLI/2025-08-14-6-context-window-changes-in-v0-1-21|6 Context Window
-  changes in v0.1.21]]'
 source_release: '[[Releases/AnythingLLM/anythingllm-2025-08-15-v1-8-5-github-240123881-3d302e39|anythingllm-2025-08-15-v1-8-5-github-240123881-3d302e39]]'
 source_type: github_releases
 theme: context-window
@@ -69,6 +69,8 @@ type: change
 # 3 Context Window changes in v1.8.5
 
 **AnythingLLM** · 2025-08-15 · [[Themes/context-window|Context Window]] · Digest · [Official source](https://github.com/Mintplex-Labs/anything-llm/releases/tag/v1.8.5) · from [[Releases/AnythingLLM/anythingllm-2025-08-15-v1-8-5-github-240123881-3d302e39|AnythingLLM v1.8.5 🎉  Mobile support + RAG improvements]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -100,14 +102,14 @@ Source: https://github.com/Mintplex-Labs/anything-llm/releases/tag/v1.8.5
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Context Window
 
-- Earlier: 2025-08-14 · Gemini CLI · [[Changes/Gemini CLI/2025-08-14-6-context-window-changes-in-v0-1-21|6 Context Window changes in v0.1.21]]
+- Earlier: 2025-08-13 · OpenHands · [[Changes/OpenHands/2025-08-13-2-context-window-changes-in-0-52-0|2 Context Window changes in 0.52.0]]
 - Later: 2025-08-15 · Cline · [[Changes/Cline/2025-08-15-auto-compact-context-management-by-0xtoshii-in-https-github-com-cline-cline-pull|auto compact - context management]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

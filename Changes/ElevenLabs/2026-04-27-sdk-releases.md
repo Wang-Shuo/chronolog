@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 067e58d0ead7b93783860037037f06145e5abc00ad5269ff37cdc7018749797b
+machine_hash: 78b8137ba60ce72d9b5e834a30ffec077beaa8fa6e785c00a36ef48d27368277
 product: elevenlabs
 product_name: ElevenLabs
 record:
@@ -47,6 +47,7 @@ related_changes:
 - '[[Changes/Replit/2026-04-24-plaid-connector-is-live|Plaid connector is live]]'
 source_release: '[[Releases/ElevenLabs/elevenlabs-2026-04-27-2026-04-27-7b6333fc|elevenlabs-2026-04-27-2026-04-27-7b6333fc]]'
 source_type: elevenlabs_changelog
+superseded: true
 theme: apps-integrations
 title: SDK Releases
 type: change

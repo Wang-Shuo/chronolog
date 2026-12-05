@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: change
-machine_hash: 4995a28cfebec426b34e0cb8d8fa65b38a878f2fca5d07699dd37e03cda87c6c
+machine_hash: e2d9029ed942869fef14d56e2a6f4afc0b654544ff49cd4df77eb8eb8ea23993
 product: cursor
 product_name: Cursor
 record:
@@ -85,6 +85,8 @@ type: change
 # Early version of an agent in composer that can pick its own context and use the terminal
 
 **Cursor** · 2024-11-24 · [[Themes/context-window|Context Window]] · [Official source](https://cursor.com/changelog/0-43-x) · from [[Releases/Cursor/cursor-2024-11-24-0-43-x-https-cursor-com-changelog-0-43-x-18aee492|New Composer UI, Agent, Commit Messages]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -118,7 +120,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

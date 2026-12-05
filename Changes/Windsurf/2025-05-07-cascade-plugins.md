@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 966b51544e75496f883de5c9b84c8976a1171af88535edfbe39b646861e32a63
+machine_hash: 0f39cbec7f9dc9224f38ea25adedc0f8803e08a0953c63185ca64421b1cfcd79
 product: windsurf
 product_name: Windsurf
 record:
@@ -50,12 +50,11 @@ record:
   title: Cascade Plugins
   type: change
 related_changes:
-- '[[Changes/Cline/2025-05-03-refactor-message-handling-to-not-show-the-mcp-view-of-the-server-modal|Refactor
-  message handling to not show the MCP View of the server modal]]'
 - '[[Changes/Open WebUI/2025-05-05-2-apps-and-integrations-changes-in-v0-6-6|2 Apps
   and Integrations changes in v0.6.6]]'
 - '[[Changes/AnythingLLM/2025-05-06-4-apps-and-integrations-changes-in-v1-8-1|4 Apps
   and Integrations changes in v1.8.1]]'
+- '[[Changes/Windsurf/2025-05-06-teams-windsurf-reviews|Teams: Windsurf Reviews]]'
 source_release: '[[Releases/Windsurf/windsurf-2025-05-07-v1-8-2-20e2205d|windsurf-2025-05-07-v1-8-2-20e2205d]]'
 source_type: windsurf_changelog
 theme: apps-integrations
@@ -67,6 +66,8 @@ type: change
 # Cascade Plugins
 
 **Windsurf** · 2025-05-07 · [[Themes/apps-integrations|Apps and Integrations]] · Launch · [Official source](https://docs.devin.ai/desktop/changelog#v1-8-2) · from [[Releases/Windsurf/windsurf-2025-05-07-v1-8-2-20e2205d|v1.8.2]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -92,14 +93,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Apps and Integrations
 
-- Earlier: 2025-05-06 · AnythingLLM · [[Changes/AnythingLLM/2025-05-06-4-apps-and-integrations-changes-in-v1-8-1|4 Apps and Integrations changes in v1.8.1]]
+- Earlier: 2025-05-06 · Windsurf · [[Changes/Windsurf/2025-05-06-teams-windsurf-reviews|Teams: Windsurf Reviews]]
 - Later: 2025-05-08 · Raycast · [[Changes/Raycast/2025-05-08-3-apps-and-integrations-changes-in-raycast-macos-v1-1-98-0|3 Apps and Integrations changes in Raycast macos-v1 1.98.0]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

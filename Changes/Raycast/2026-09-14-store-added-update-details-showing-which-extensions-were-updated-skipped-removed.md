@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: ad2fa4feab531b769a48af28c05ab0f0d47c0442804c8f3cf29382d71477ebc7
+machine_hash: 9233c05d4998a65f6edc09b8d12bc758c43c8820a066f055e922f9fbb9a37672
 product: raycast
 product_name: Raycast
 record:
@@ -46,11 +46,12 @@ record:
   title: 'Store : Added update details showing which extensions were updated, skipped…'
   type: change
 related_changes:
+- '[[Changes/ChatGPT/2026-09-14-for-new-health-plugin-connections-chatgpt-will-now-default-to-each-user-s-global|For
+  new Health plugin connections, ChatGPT will now default to each user’s global…]]'
 - '[[Changes/ChatGPT/2026-09-14-you-can-change-your-health-permissions-anytime-in-settings-plugins-health-learn|You
   can change your Health permissions anytime in Settings → Plugins → Health]]'
 - '[[Changes/Claude Code/2026-09-14-5-apps-and-integrations-changes-in-v2-1-271|5
   Apps and Integrations changes in v2.1.271]]'
-- '[[Changes/ElevenLabs/2026-09-14-sdk-releases|SDK releases]]'
 source_release: '[[Releases/Raycast/raycast-2026-09-14-windows-2-4-f4b95aa8|raycast-2026-09-14-windows-2-4-f4b95aa8]]'
 source_type: raycast_changelog
 theme: apps-integrations
@@ -62,6 +63,8 @@ type: change
 # Store : Added update details showing which extensions were updated, skipped…
 
 **Raycast** · 2026-09-14 · [[Themes/apps-integrations|Apps and Integrations]] · [Official source](https://www.raycast.com/changelog/windows/2-4) · from [[Releases/Raycast/raycast-2026-09-14-windows-2-4-f4b95aa8|Raycast windows 2.4]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -73,21 +76,21 @@ type: change
 <!-- chronolog:begin region="context" -->
 ## Also in this release
 
-- [[Changes/Raycast/2026-09-14-system-new-toggle-airplane-mode-command-to-switch-airplane-mode-on-and-off-strai|System : New Toggle Airplane Mode command to switch airplane mode on and off…]] · Developer Workflow
+- [[Changes/Raycast/2026-09-14-system-new-toggle-airplane-mode-command-to-switch-airplane-mode-on-and-off-strai|System : New Toggle Airplane Mode command to switch airplane mode on and off…]] · Interface Experience
 - [[Changes/Raycast/2026-09-14-5-other-changes-in-raycast-windows-2-4|5 other changes in Raycast windows 2.4]] · Other changes
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Apps and Integrations
 
-- Earlier: 2026-09-14 · ElevenLabs · [[Changes/ElevenLabs/2026-09-14-sdk-releases|SDK releases]]
+- Earlier: 2026-09-14 · Claude Code · [[Changes/Claude Code/2026-09-14-5-apps-and-integrations-changes-in-v2-1-271|5 Apps and Integrations changes in v2.1.271]]
 - Later: 2026-09-14 · Raycast · [[Changes/Raycast/2026-09-14-2-apps-and-integrations-changes-in-raycast-macos-2-4|2 Apps and Integrations changes in Raycast macos 2.4]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

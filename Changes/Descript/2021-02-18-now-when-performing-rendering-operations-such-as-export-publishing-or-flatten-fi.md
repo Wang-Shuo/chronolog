@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: b8c31ff2c61e7fdeba30420397a6de34d81b3d54b5b9bc739496efd76d003f74
+machine_hash: 7c85cbe7b39697a8bbea499800a349cdc49cd63137d0ba8d77eefb245bddfe5c
 product: descript
 product_name: Descript
 record:
@@ -64,6 +64,8 @@ type: change
 # Use original media when rendering files (by default)
 
 **Descript** · 2021-02-18 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://feedback.descript.com/changelog/use-original-media-when-rendering-files-by-default) · from [[Releases/Descript/descript-2021-02-18-602b918fed0cbf3933d2bb8e-e1b92b06|Use original media when rendering files (by default)]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,7 +88,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

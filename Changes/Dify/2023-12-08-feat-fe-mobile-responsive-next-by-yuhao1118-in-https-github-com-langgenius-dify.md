@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: b51ef439ba5c2fac9620c4b199b4ce72052b97e5d35af1d87920803cf0a2606f
+machine_hash: b2dbd93811dc69d17040afe05a392ad602f412651d34ab726a0cab48b9a89c48
 product: dify
 product_name: Dify
 record:
@@ -40,7 +40,8 @@ record:
   title: 'feat: fe mobile responsive next'
   type: change
 related_changes:
-- '[[Changes/Descript/2023-09-18-new-add-layer-panel|New add layer panel]]'
+- '[[Changes/Ollama/2023-09-06-note-cmake-is-required-to-build-dependencies-on-macos-it-can-be-installed-with-b|Note:
+  cmake is required to build dependencies]]'
 - '[[Changes/Ollama/2023-10-13-ollama-for-macos-will-now-always-update-to-the-latest-version-even-if-earlier-up|Ollama
   for macOS will now always update to the latest version, even if earlier…]]'
 - '[[Changes/Descript/2023-10-16-simplified-script-tools|Simplified Script tools]]'
@@ -55,6 +56,8 @@ type: change
 # feat: fe mobile responsive next
 
 **Dify** · 2023-12-08 · [[Themes/mobile-desktop|Mobile and Desktop]] · [Official source](https://github.com/langgenius/dify/releases/tag/0.3.33) · from [[Releases/Dify/dify-2023-12-08-0-3-33-github-133127964-bf22df9f|v0.3.33]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -82,7 +85,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -1,23 +1,23 @@
 ---
 card_id: google-antigravity-2026-09-15-9382b0
 date: '2026-09-15'
-description: 'Google Antigravity · 2026-09-15 · Memory and Personalization: Conversations
+description: 'Google Antigravity · 2026-09-15 · Reliability and Performance: Conversations
   with very long histories now load faster and use less memory.'
 diffusion:
-  first_in_tracked: '[[Changes/ChatGPT/2023-07-20-we-re-starting-to-roll-out-custom-instructions-giving-you-more-control-over-chat-37833c|Custom
-    instructions are rolling out in beta]]'
+  first_in_tracked: '[[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening
+    Projects is now much faster]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 1153
+  lag_days: 2857
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
-  theme: memory
+  theme: reliability-performance
   tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 1532a3fe7c71a178490aa79d5361a0cc429ee19605d805d65bb548565e73668c
+machine_hash: 25ebea93a142e49ba2556e58b4bd0f856a8817df1f6327f63bd93665de8d343b
 product: google-antigravity
 product_name: Google Antigravity
 record:
@@ -38,26 +38,20 @@ record:
   slug: conversations-with-very-long-histories-now-load-faster-and-use-less-memory
   source_release: google-antigravity-2026-09-15-rel-hub-2-14-0-a79096fb
   source_type: antigravity_changelog
-  theme: memory
-  theme_matches:
-  - matched_terms:
-    - memory
-    score: 110
-    theme: memory
-  - matched_terms:
-    - faster
-    score: 50
-    theme: reliability-performance
+  theme: reliability-performance
+  theme_resolution: semantic-boundary-review-v1
   title: Conversations with very long histories now load faster and use less memory
   type: change
 related_changes:
-- '[[Changes/OpenClaw/2026-09-11-14-memory-and-personalization-changes-in-v2026-9-4|14
-  Memory and Personalization changes in v2026.9.4]]'
-- '[[Changes/Raycast/2026-09-11-projects|Projects]]'
-- '[[Changes/Raycast/2026-09-11-projects-6239fd|Projects]]'
+- '[[Changes/Raycast/2026-09-14-2-reliability-and-performance-changes-in-raycast-macos-2-4|2
+  Reliability and Performance changes in Raycast macos 2.4]]'
+- '[[Changes/Superwhisper/2026-09-14-faster-offline-model-startup|Faster offline model
+  startup]]'
+- '[[Changes/Claude Code/2026-09-15-improved-responsiveness-in-long-sessions-hook-progress-and-sub-agent-activity-no|Improved
+  responsiveness in long sessions]]'
 source_release: '[[Releases/Google Antigravity/google-antigravity-2026-09-15-rel-hub-2-14-0-a79096fb|google-antigravity-2026-09-15-rel-hub-2-14-0-a79096fb]]'
 source_type: antigravity_changelog
-theme: memory
+theme: reliability-performance
 title: Conversations with very long histories now load faster and use less memory
 type: change
 ---
@@ -65,7 +59,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # Conversations with very long histories now load faster and use less memory
 
-**Google Antigravity** · 2026-09-15 · [[Themes/memory|Memory and Personalization]] · [Official source](https://antigravity.google/releases?tab=hub&version=2.14.0) · from [[Releases/Google Antigravity/google-antigravity-2026-09-15-rel-hub-2-14-0-a79096fb|HUB v2.14.0 — New Permissions System & Terminal and Git version control for Enterprise]]
+**Google Antigravity** · 2026-09-15 · [[Themes/reliability-performance|Reliability and Performance]] · [Official source](https://antigravity.google/releases?tab=hub&version=2.14.0) · from [[Releases/Google Antigravity/google-antigravity-2026-09-15-rel-hub-2-14-0-a79096fb|HUB v2.14.0 — New Permissions System & Terminal and Git version control for Enterprise]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,16 +83,16 @@ type: change
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Memory and Personalization
+## Nearby in Reliability and Performance
 
-- Earlier: 2026-09-11 · Raycast · [[Changes/Raycast/2026-09-11-projects-6239fd|Projects]]
-- Later: 2026-09-16 · GitHub Copilot CLI · [[Changes/GitHub Copilot CLI/2026-09-16-3-memory-and-personalization-changes-in-v1-0-85|3 Memory and Personalization changes in v1.0.85]]
+- Earlier: 2026-09-15 · Claude Code · [[Changes/Claude Code/2026-09-15-improved-responsiveness-in-long-sessions-hook-progress-and-sub-agent-activity-no|Improved responsiveness in long sessions]]
+- Later: 2026-09-16 · GitHub Copilot CLI · [[Changes/GitHub Copilot CLI/2026-09-16-speed-up-startup-when-resuming-an-existing-local-session-by-its-exact-uuid-with|Speed up startup when resuming an existing local session by its exact UUID with --resume]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-20 · ChatGPT · [[Changes/ChatGPT/2023-07-20-we-re-starting-to-roll-out-custom-instructions-giving-you-more-control-over-chat-37833c|Custom instructions are rolling out in beta]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

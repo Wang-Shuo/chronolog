@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 01fb1e8c06fd986a41e27c4ef2b06fe0ad44aeb3c2c0218741773fb009f58bc1
+machine_hash: 6e565d0ad365f0e318c7116451840f4f7a3d5fa827e8ec84e999de5c9bd3c22c
 product: open-webui
 product_name: Open WebUI
 record:
@@ -57,10 +57,10 @@ record:
   title: "\U0001F30F **Localization Upgrades**"
   type: change
 related_changes:
-- '[[Changes/Open WebUI/2025-05-26-2-interface-experience-changes-in-v0-6-11|2 Interface
-  Experience changes in v0.6.11]]'
 - '[[Changes/Dify/2025-05-27-feat-workflow-add-variable-node-jump-navigation-and-persist-node-dimensions-posi|feat(workflow):
   Add variable node jump navigation and persist node dimensions/position]]'
+- '[[Changes/Dify/2025-05-27-2-voice-and-audio-changes-in-1-4-1|2 Interface Experience
+  changes in 1.4.1]]'
 - '[[Changes/Cline/2025-05-28-add-improved-onboarding-experience-for-new-users-with-guided-setup|Add
   improved onboarding experience for new users with guided setup]]'
 source_release: '[[Releases/Open WebUI/open-webui-2025-05-29-v0-6-13-github-221945814-5ebe71ac|open-webui-2025-05-29-v0-6-13-github-221945814-5ebe71ac]]'
@@ -74,6 +74,8 @@ type: change
 # 🌏 **Localization Upgrades**
 
 **Open WebUI** · 2025-05-29 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://github.com/open-webui/open-webui/releases/tag/v0.6.13) · from [[Releases/Open WebUI/open-webui-2025-05-29-v0-6-13-github-221945814-5ebe71ac|v0.6.13]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -102,7 +104,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

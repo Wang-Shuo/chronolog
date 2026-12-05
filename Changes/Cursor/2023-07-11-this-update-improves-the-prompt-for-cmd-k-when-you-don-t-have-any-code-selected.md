@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 74b4f9ecc02d542f8ec2223d17ee4e15f0062ae5763859ba5ca1d8df812df0b5
+machine_hash: 39fb2f700be6150c2b85089cc2e18dc2bf8301d2dc77dddeb428cd83d318bc0f
 product: cursor
 product_name: Cursor
 record:
@@ -58,6 +58,8 @@ type: change
 # 0.2.46 - Patch for Cmd-k Generates
 
 **Cursor** · 2023-07-11 · [[Themes/editor-experience|Editor Experience]] · [Official source](https://cursor.com/changelog/0-2-46) · from [[Releases/Cursor/cursor-2023-07-11-0-2-46-https-cursor-com-changelog-0-2-46-80f7cf5d|0.2.46 - Patch for Cmd-k Generates]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -80,7 +82,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

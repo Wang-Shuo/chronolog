@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: e0f5633067958164783bd0445b7622f6047f6a537a2180ae6e024369e8f34af0
+machine_hash: f381f3797d9d58c36e296463bc7f81d454da3515393eba75d14a8fd85e5e8ea5
 product: synthesia
 product_name: Synthesia
 record:
@@ -42,11 +42,11 @@ record:
   title: Match to script
   type: change
 related_changes:
-- '[[Changes/Notion/2021-04-21-improved-the-speed-of-displaying-page-history-versions-with-a-lot-of-content|Improved
-  the speed of displaying page history versions with a lot of content]]'
 - "[[Changes/Notion/2021-04-21-pages-load-50-faster|Pages load 50% faster \U0001F955]]"
 - '[[Changes/Raycast/2021-06-16-my-schedule-improved-performance-by-fetching-only-events-of-the-next-month-inste|My
   Schedule: Improved performance by fetching only events of the next month instead…]]'
+- '[[Changes/Notion/2021-07-14-brand-new-formatting-toolbar-on-ios-android|Brand new
+  formatting toolbar on iOS & Android]]'
 source_release: '[[Releases/Synthesia/synthesia-2021-07-16-https-www-synthesia-io-updates-match-to-script-21f30795|synthesia-2021-07-16-https-www-synthesia-io-updates-match-to-script-21f30795]]'
 source_type: synthesia_changelog
 theme: reliability-performance
@@ -58,6 +58,8 @@ type: change
 # Match to script
 
 **Synthesia** · 2021-07-16 · [[Themes/reliability-performance|Reliability and Performance]] · [Official source](https://www.synthesia.io/updates/match-to-script) · from [[Releases/Synthesia/synthesia-2021-07-16-https-www-synthesia-io-updates-match-to-script-21f30795|Match to script]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -73,14 +75,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Reliability and Performance
 
-- Earlier: 2021-06-16 · Raycast · [[Changes/Raycast/2021-06-16-my-schedule-improved-performance-by-fetching-only-events-of-the-next-month-inste|My Schedule: Improved performance by fetching only events of the next month instead…]]
+- Earlier: 2021-07-14 · Notion · [[Changes/Notion/2021-07-14-brand-new-formatting-toolbar-on-ios-android|Brand new formatting toolbar on iOS & Android]]
 - Later: 2021-07-29 · Raycast · [[Changes/Raycast/2021-07-29-improve-cold-start-performance-enhance-in-app-updates|Improve cold start performance, enhance in-app updates]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

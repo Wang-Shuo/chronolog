@@ -4,12 +4,12 @@ date: '2022-06-02'
 description: 'Descript · 2022-06-02 · Music Generation: Now you can [swap out your
   script track](https://help.descript.com/hc/en-us/articles/6567410329357) (ie, your…'
 diffusion:
-  first_in_tracked: '[[Changes/Descript/2019-12-18-makes-it-easier-to-work-with-music-at-the-top-of-a-composition|Drag
-    pinned tracks into negative time -]]'
+  first_in_tracked: '[[Changes/Descript/2022-06-02-replace-script-track|Replace script
+    track]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 897
+  lag_days: 0
   relation: same-theme-chronology
-  role: later-observed
+  role: first-observed
   scope: tracked-products-only
   theme: music-generation
   tracked_products_count: 45
@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 4d547abffe3724052610a0e9ef5d8d6e1548007d7b54a35ad78f02744cf358f1
+machine_hash: 94020e571a2b495c5182a786cfd35ec02638f6db340e162baf2b976780abf5e1
 product: descript
 product_name: Descript
 record:
@@ -66,9 +66,6 @@ record:
   theme: music-generation
   title: Replace script track
   type: change
-related_changes:
-- '[[Changes/Descript/2019-12-18-makes-it-easier-to-work-with-music-at-the-top-of-a-composition|Drag
-  pinned tracks into negative time -]]'
 source_release: '[[Releases/Descript/descript-2022-06-02-6390c9ff4a4a0d64fa564d5f-b80871d8|descript-2022-06-02-6390c9ff4a4a0d64fa564d5f-b80871d8]]'
 source_type: canny_changelog
 theme: music-generation
@@ -80,6 +77,8 @@ type: change
 # Replace script track
 
 **Descript** · 2022-06-02 · [[Themes/music-generation|Music Generation]] · Launch · [Official source](https://feedback.descript.com/changelog/version-40-release) · from [[Releases/Descript/descript-2022-06-02-6390c9ff4a4a0d64fa564d5f-b80871d8|Version 40 Release]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -103,14 +102,13 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Music Generation
 
-- Earlier: 2019-12-18 · Descript · [[Changes/Descript/2019-12-18-makes-it-easier-to-work-with-music-at-the-top-of-a-composition|Drag pinned tracks into negative time -]]
-- Later: 2022-11-15 · Descript · [[Changes/Descript/2022-11-15-premium-stock-media-https-help-descript-com-hc-en-us-articles-10165831753997-sto|Premium stock…]]
+- Later: 2023-12-23 · Suno · [[Changes/Suno/2023-12-23-make-a-holiday-song-a-limited-time-mode-for-the-holidays-meant-to-be-fun-and-whi|Make a Holiday Song   - A limited-time mode for the holidays…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-12-18 · Descript · [[Changes/Descript/2019-12-18-makes-it-easier-to-work-with-music-at-the-top-of-a-composition|Drag pinned tracks into negative time -]]
+- Earliest classified record among the 45 tracked products (unreviewed; not a capability launch date).
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

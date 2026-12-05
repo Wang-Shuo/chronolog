@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 5ab91b8f8cfd42fb5dfd067ad129fae90f636dfbbcd49e64dc8cebb5aee5e3f1
+machine_hash: 493a4417caeccc0d63f5d05dd1b94097314602a0cc04d9f377708a0ad2f67944
 product: lm-studio
 product_name: LM Studio
 record:
@@ -50,8 +50,8 @@ record:
   title: 4 Model Support changes in LM Studio 0.3.27
   type: change
 related_changes:
-- '[[Changes/Windsurf/2025-09-23-gpt-5-codex-is-now-in-windsurf|GPT-5-Codex is now
-  in Windsurf!]]'
+- '[[Changes/Descript/2025-09-24-video-regenerate-beta-improvements|Video regenerate
+  (beta) improvements]]'
 - '[[Changes/Descript/2025-09-24-new-media-generation-model-selection-in-settings|New
   media generation model selection in Settings]]'
 - '[[Changes/Gemini CLI/2025-09-24-6-model-support-changes-in-v0-6-0|6 Model Support
@@ -67,6 +67,8 @@ type: change
 # 4 Model Support changes in LM Studio 0.3.27
 
 **LM Studio** · 2025-09-24 · [[Themes/model-support|Model Support]] · Digest · [Official source](https://lmstudio.ai/changelog/lmstudio/lmstudio-v0.3.27) · from [[Releases/LM Studio/lm-studio-2025-09-24-0-3-27-3f204dc9|LM Studio 0.3.27]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,7 +88,7 @@ Source: https://lmstudio.ai/changelog/lmstudio/lmstudio-v0.3.27
 <!-- chronolog:begin region="context" -->
 ## Also in this release
 
-- [[Changes/LM Studio/2025-09-24-2-memory-and-personalization-changes-in-lm-studio-0-3-27|2 Memory and Personalization changes in LM Studio 0.3.27]] · Memory and Personalization
+- [[Changes/LM Studio/2025-09-24-2-memory-and-personalization-changes-in-lm-studio-0-3-27|2 Reliability and Performance changes in LM Studio 0.3.27]] · Reliability and Performance
 - [[Changes/LM Studio/2025-09-24-new-sort-chats-sidebar-by-date-updated-date-created-or-token-count|New: Sort chats sidebar by date updated, date created, or token count]] · Interface Experience
 - [[Changes/LM Studio/2025-09-24-improved-memory-usage-estimation-used-for-model-loading-guardrails|Improved memory usage estimation used for model loading guardrails]] · Reliability and Performance
 - [[Changes/LM Studio/2025-09-24-new-find-in-chat-cmd-ctrl-f-and-search-all-chats-cmd-ctrl-shift-f|New: Find in Chat (Cmd/Ctrl+F) and Search All Chats (Cmd/Ctrl+Shift+F)]] · Other changes
@@ -103,7 +105,7 @@ Source: https://lmstudio.ai/changelog/lmstudio/lmstudio-v0.3.27
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

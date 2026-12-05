@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 8604a08a037d482cbf8dd3e1e2464a982b2cd7a35c6ad7c76dcbc0f6630c2077
+machine_hash: ed370f4149fea554b2c3b169ed05ac11f57bf85d93c48fa9f472bf6939ff1950
 product: cline
 product_name: Cline
 record:
@@ -57,6 +57,8 @@ type: change
 # Add linter check for proto files and add auto-formatting
 
 **Cline** · 2025-10-27 · [[Themes/developer-workflow|Developer Workflow]] · [Official source](https://github.com/cline/cline/releases/tag/v3.34.1) · from [[Releases/Cline/cline-2025-10-27-v3-34-1-github-257652345-ef5f96f4|v3.34.1]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -82,7 +84,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
+- Earliest classified record in the tracked set (unreviewed): 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 22d6f197041cdf74524b48f2522b64cd4a37a6452108f617a8fe5639f0184a21
+machine_hash: 0340258d96c7f17539ee84a3705c73b06ab8ddd3864f79f54e2c962f22d0b494
 product: claude-code
 product_name: Claude Code
 record:
@@ -62,6 +62,8 @@ type: change
 # Added clickable `[Image #N]` links that open attached images in the default viewer
 
 **Claude Code** · 2025-12-19 · [[Themes/multimodal|Multimodal Input]] · [Official source](https://github.com/anthropics/claude-code/releases/tag/v2.0.73) · from [[Releases/Claude Code/claude-code-2025-12-19-v2-0-73-github-271620087-160adbe9|v2.0.73]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -89,7 +91,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

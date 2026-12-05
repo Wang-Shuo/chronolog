@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 2d5ce78f2d0903dd31f5e4697c197a6ee4ec2cbdb41ff749b771ca5e1ecb6811
+machine_hash: 8586255c81c4a663803114d7647d11213a84d2f51624022dcefe5346486d0faf
 product: devin
 product_name: Devin
 record:
@@ -62,6 +62,8 @@ type: change
 # Accessibility Improvements
 
 **Devin** · 2026-08-26 · [[Themes/accessibility-localization|Accessibility and Localization]] · Launch · [Official source](https://docs.devin.ai/release-notes/2026) · from [[Releases/Devin/devin-2026-08-26-2026-08-26-bad08262|Devin updates — 2026-08-26]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -96,7 +98,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-11-19 · Raycast · [[Changes/Raycast/2020-11-19-improved-searching-for-localized-application-and-preference-names|Improved searching for localized application and preference names]]
+- Earliest classified record in the tracked set (unreviewed): 2020-11-19 · Raycast · [[Changes/Raycast/2020-11-19-improved-searching-for-localized-application-and-preference-names|Improved searching for localized application and preference names]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

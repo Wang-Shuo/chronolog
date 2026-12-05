@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 6a71dd69f0e63b0b15942d3a4fda4284eb71eb32c6d1f21aa010d2b9e3f533df
+machine_hash: d504f68552930d5e5c57ae6da91b99a9d10f4e81b3a72b2078f73f774f7fc942
 product: opencode
 product_name: OpenCode
 record:
@@ -51,10 +51,10 @@ record:
   title: Terminal Show the session ID in the sidebar on non-production channels
   type: change
 related_changes:
-- '[[Changes/GitHub Copilot CLI/2026-04-16-2-interface-experience-changes-in-v1-0-28|2
-  Interface Experience changes in v1.0.28]]'
 - '[[Changes/Claude Code/2026-04-17-3-interface-experience-changes-in-v2-1-113|3 Interface
   Experience changes in v2.1.113]]'
+- '[[Changes/Devin/2026-04-17-this-release-also-includes-a-range-of-smaller-fixes-and-polish-sessions-now-indi|This
+  release also includes a range of smaller fixes and polish]]'
 - '[[Changes/GitHub Copilot CLI/2026-04-17-2-interface-experience-changes-in-v1-0-32|2
   Interface Experience changes in v1.0.32]]'
 source_release: '[[Releases/OpenCode/opencode-2026-04-19-v1-14-18-ba7bad5b|opencode-2026-04-19-v1-14-18-ba7bad5b]]'
@@ -68,6 +68,8 @@ type: change
 # Terminal Show the session ID in the sidebar on non-production channels
 
 **OpenCode** · 2026-04-19 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://opencode.ai/changelog/v1.14.18) · from [[Releases/OpenCode/opencode-2026-04-19-v1-14-18-ba7bad5b|v1.14.18 + 1]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -96,7 +98,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

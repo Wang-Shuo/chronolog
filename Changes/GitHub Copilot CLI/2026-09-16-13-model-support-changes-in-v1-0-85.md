@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 4e0bb6415f4737ec0561c3f480e466e66b39612a35d3f6d9ab5280abdac025b1
+machine_hash: 60d1681e34837002a9042b03da77f09a22b429eaf8f605bbedc7f215264baf1e
 product: github-copilot-cli
 product_name: GitHub Copilot CLI
 record:
@@ -76,12 +76,12 @@ record:
   title: 13 Model Support changes in v1.0.85
   type: change
 related_changes:
-- '[[Changes/Claude Code/2026-09-15-changed-bug-and-feedback-reports-to-include-only-model-behavior-params-model-sys|Changed
-  /bug and /feedback reports to include only model-behavior params…]]'
 - '[[Changes/Lovable/2026-09-15-removed-workspace-level-ai-model-training-setting|Removed:
   workspace-level AI model training setting]]'
 - '[[Changes/Notion/2026-09-15-browse-every-model-and-see-which-is-best-for-the-job|Browse
   every model, and see which is best for the job]]'
+- '[[Changes/Notion/2026-09-15-take-your-team-s-skills-to-claude-code-codex-cursor-and-more|Take
+  your team’s skills to Claude Code, Codex, Cursor, and more]]'
 source_release: '[[Releases/GitHub Copilot CLI/github-copilot-cli-2026-09-16-v1-0-85-github-389603482-889a46d9|github-copilot-cli-2026-09-16-v1-0-85-github-389603482-889a46d9]]'
 source_type: github_releases
 theme: model-support
@@ -93,6 +93,8 @@ type: change
 # 13 Model Support changes in v1.0.85
 
 **GitHub Copilot CLI** · 2026-09-16 · [[Themes/model-support|Model Support]] · Digest · [Official source](https://github.com/github/copilot-cli/releases/tag/v1.0.85) · from [[Releases/GitHub Copilot CLI/github-copilot-cli-2026-09-16-v1-0-85-github-389603482-889a46d9|1.0.85]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -152,14 +154,14 @@ Source: https://github.com/github/copilot-cli/releases/tag/v1.0.85
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Model Support
 
-- Earlier: 2026-09-15 · Notion · [[Changes/Notion/2026-09-15-browse-every-model-and-see-which-is-best-for-the-job|Browse every model, and see which is best for the job]]
+- Earlier: 2026-09-15 · Notion · [[Changes/Notion/2026-09-15-take-your-team-s-skills-to-claude-code-codex-cursor-and-more|Take your team’s skills to Claude Code, Codex, Cursor, and more]]
 - Later: 2026-09-16 · Krea · [[Changes/Krea/2026-09-16-org-wide-usage-reporting|Org-wide Usage reporting]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

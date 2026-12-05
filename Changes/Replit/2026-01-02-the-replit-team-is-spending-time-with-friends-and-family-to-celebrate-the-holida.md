@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 5521d0ecfb95c75cef95afea1520388fe30993c46ddd010cab5fe8fed203c635
+machine_hash: 257322b727102ab74f9fa363995caa41cd2e38a68cf86113ec0de056d8e03625
 product: replit
 product_name: Replit
 record:
@@ -63,6 +63,8 @@ type: change
 # Replit updates — 2026-01-02
 
 **Replit** · 2026-01-02 · [[Themes/collaboration|Collaboration]] · [Official source](https://docs.replit.com/updates/2026/01/02/changelog) · from [[Releases/Replit/replit-2026-01-02-2026-01-02-76d02586|Replit updates — 2026-01-02]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,7 +89,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
+- Earliest classified record in the tracked set (unreviewed): 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -1,24 +1,24 @@
 ---
 card_id: recraft-2026-11-05-88c261
 date: '2026-11-05'
-description: 'Recraft · 2026-11-05 · Files and Data: Generate at 1K or 2K, then edit,
-  upscale, or vectorize right on your project canvas. Turn on model comparison to
-  see it…'
+description: 'Recraft · 2026-11-05 · Image Generation: Generate at 1K or 2K, then
+  edit, upscale, or vectorize right on your project canvas. Turn on model comparison
+  to see…'
 diffusion:
-  first_in_tracked: '[[Changes/Descript/2019-09-18-in-document-export-there-s-a-field-where-the-user-can-add-the-number-of-seconds|Timecode
-    offset]]'
+  first_in_tracked: '[[Changes/Descript/2023-06-26-text-to-image-generation|Text-to-image
+    generation]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 2605
+  lag_days: 1228
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
-  theme: file-data
+  theme: image-generation
   tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 1c09f8a4c023b6ab3dbbbab3f7efc18d21d1753c82110ba112bc3a6588e13451
+machine_hash: d0198243e889966066c1930eac738839d524d8df1b199bc9418862f15a6272c5
 product: recraft
 product_name: Recraft
 record:
@@ -48,30 +48,28 @@ record:
   slug: generate-at-1k-or-2k-then-edit-upscale-or-vectorize-right-on-your-project-canvas
   source_release: recraft-2026-11-05-6aec9f24585bd295af54e6f0-4fab8898
   source_type: canny_changelog
-  theme: file-data
-  theme_matches:
-  - matched_terms:
-    - canvas
-    score: 50
-    theme: file-data
-  - matched_terms:
-    - model
-    score: 50
-    theme: model-support
-  theme_resolution: manual-semantic-rule-v1
+  theme: image-generation
+  theme_resolution: evidence-bound-semantic-review-v1
+  theme_review:
+    rationale: Image generation and transformation are the main workflow; plan/model
+      settings are secondary.
+    reviewed_on: '2026-11-10'
+    reviewer: Codex · archived-evidence semantic review
+    source_sha256: 3eb93206356dcc2726694294bbefd047046fd21b707b91165f4e3874c077b36d
+    theme: image-generation
   title: Generate at 1K or 2K, then edit, upscale, or vectorize right on your project
     canvas
   type: change
 related_changes:
-- '[[Changes/Dify/2026-11-04-6-files-and-data-changes-in-1-19-0|6 Files and Data changes
-  in 1.19.0]]'
-- '[[Changes/Qoder/2026-11-05-take-documents-and-sites-further|Take Documents and
-  Sites Further]]'
-- '[[Changes/Qoder/2026-11-05-sites-design-canvas-adjust-site-page-content-and-layout-on-a-design-canvas-and-u|Sites
-  design canvas]]'
+- '[[Changes/OpenCode/2026-10-29-core-associated-image-generation-notices-with-the-correct-background-job|Core
+  Associated image-generation notices with the correct background job]]'
+- '[[Changes/OpenCode/2026-10-29-core-offer-gpt-image-2-after-codex-sign-in-and-add-minimax-and-meta-muse-image-g|Core
+  Offer GPT Image 2 after Codex sign-in and add MiniMax and Meta Muse image…]]'
+- '[[Changes/OpenClaw/2026-11-03-image-generation-and-editing-now-reject-invalid-size-and-shape-options-before-co|Image
+  generation and editing now reject invalid size and shape options before…]]'
 source_release: '[[Releases/Recraft/recraft-2026-11-05-6aec9f24585bd295af54e6f0-4fab8898|recraft-2026-11-05-6aec9f24585bd295af54e6f0-4fab8898]]'
 source_type: canny_changelog
-theme: file-data
+theme: image-generation
 title: Generate at 1K or 2K, then edit, upscale, or vectorize right on your project
   canvas
 type: change
@@ -80,7 +78,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # Generate at 1K or 2K, then edit, upscale, or vectorize right on your project canvas
 
-**Recraft** · 2026-11-05 · [[Themes/file-data|Files and Data]] · [Official source](https://feedback.recraft.ai/changelog/new-model-gpt-image-26) · from [[Releases/Recraft/recraft-2026-11-05-6aec9f24585bd295af54e6f0-4fab8898|New Model: GPT Image 2.6]]
+**Recraft** · 2026-11-05 · [[Themes/image-generation|Image Generation]] · [Official source](https://feedback.recraft.ai/changelog/new-model-gpt-image-26) · from [[Releases/Recraft/recraft-2026-11-05-6aec9f24585bd295af54e6f0-4fab8898|New Model: GPT Image 2.6]]
+
+Theme classification reviewed: 2026-11-10 · Codex · archived-evidence semantic review. This is not a capability launch-date review.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -101,16 +101,16 @@ type: change
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Files and Data
+## Nearby in Image Generation
 
-- Earlier: 2026-11-05 · Qoder · [[Changes/Qoder/2026-11-05-sites-design-canvas-adjust-site-page-content-and-layout-on-a-design-canvas-and-u|Sites design canvas]]
-- Later: 2026-11-06 · GitHub Copilot CLI · [[Changes/GitHub Copilot CLI/2026-11-06-2-files-and-data-changes-in-v1-0-106|2 Files and Data changes in v1.0.106]]
+- Earlier: 2026-11-03 · OpenClaw · [[Changes/OpenClaw/2026-11-03-image-generation-and-editing-now-reject-invalid-size-and-shape-options-before-co|Image generation and editing now reject invalid size and shape options before…]]
+- Later: 2026-11-06 · GitHub Copilot CLI · [[Changes/GitHub Copilot CLI/2026-11-06-2-image-generation-changes-in-v1-0-106|2 Image Generation changes in v1.0.106]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-in-document-export-there-s-a-field-where-the-user-can-add-the-number-of-seconds|Timecode offset]]
+- Earliest classified record in the tracked set (unreviewed): 2023-06-26 · Descript · [[Changes/Descript/2023-06-26-text-to-image-generation|Text-to-image generation]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

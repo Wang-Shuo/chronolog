@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 34c9e4545e1d267552002453251d43d2f3ce3f0a0e8a7604ce63e05cc53e8298
+machine_hash: 911d7dbd916ea0740939aa1c803a47cc77384566ee937c0cbf5d0153ff2642ae
 product: replit
 product_name: Replit
 record:
@@ -61,6 +61,8 @@ type: change
 # AI Chat message truncation
 
 **Replit** · 2026-03-06 · [[Themes/interface-experience|Interface Experience]] · Launch · [Official source](https://docs.replit.com/updates/2026/03/06/changelog) · from [[Releases/Replit/replit-2026-03-06-2026-03-06-63efb5ba|Replit updates — 2026-03-06]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -82,13 +84,13 @@ type: change
 ## Nearby in Interface Experience
 
 - Earlier: 2026-03-06 · OpenCode · [[Changes/OpenCode/2026-03-06-desktop-remove-keyboard-shortcut-tooltips-from-new-session-and-new-workspace-but|Desktop Remove keyboard shortcut tooltips from new session and new workspace buttons…]]
-- Later: 2026-03-07 · Devin · [[Changes/Devin/2026-03-07-install-devin-as-an-app|Install Devin as an App]]
+- Later: 2026-03-07 · Devin · [[Changes/Devin/2026-03-07-session-status-in-browser-tab|Session Status in Browser Tab]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

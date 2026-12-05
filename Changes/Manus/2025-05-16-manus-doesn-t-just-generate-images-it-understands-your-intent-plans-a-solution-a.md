@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 5cc6e743702266dadcc9a97cba2050e4803bb71af03a7aebf1593817f7da1ad8
+machine_hash: bf36847ad9bf45c3633d0a409c130df7928b72b87e8d8e08d1e164ca8ec8199c
 product: manus
 product_name: Manus
 record:
@@ -61,6 +61,8 @@ type: change
 # Manus image generation
 
 **Manus** · 2025-05-16 · [[Themes/image-generation|Image Generation]] · [Official source](https://www.manus.im/updates) · from [[Releases/Manus/manus-2025-05-16-h6jee7rvtzce7nk5rhbypz-5b0b1993|Manus image generation]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -83,7 +85,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-06-26 · Descript · [[Changes/Descript/2023-06-26-text-to-image-generation|Text-to-image generation]]
+- Earliest classified record in the tracked set (unreviewed): 2023-06-26 · Descript · [[Changes/Descript/2023-06-26-text-to-image-generation|Text-to-image generation]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

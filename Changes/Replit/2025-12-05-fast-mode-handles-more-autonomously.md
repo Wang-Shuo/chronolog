@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: launch
-machine_hash: 2eed0a5b57af48d8ff043bb18fa5a72105e2949f08476aed56b94b3c0320e5a8
+machine_hash: 65f392239cb52fb86c8163076967a6d26a2324e5551f7965c197c7f468831e56
 product: replit
 product_name: Replit
 record:
@@ -73,6 +73,8 @@ type: change
 # Fast Mode handles more autonomously
 
 **Replit** · 2025-12-05 · [[Themes/reliability-performance|Reliability and Performance]] · Launch · [Official source](https://docs.replit.com/updates/2025/12/05/changelog) · from [[Releases/Replit/replit-2025-12-05-2025-12-05-a5f5ba3b|Replit updates — 2025-12-05]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -99,7 +101,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 882ee89ddc7519240f059fa09f1fc930328c82416a600ead1322709340870c0d
+machine_hash: 24cde9b75719b2d2abe972b9ceadd19b25ef2fba0502966ea3bb7a434496923e
 product: raycast
 product_name: Raycast
 record:
@@ -51,8 +51,8 @@ record:
   title: Make Raycast your own with gorgeous themes
   type: change
 related_changes:
-- '[[Changes/Codex CLI/2026-04-24-windows-bazel-ci-now-uses-a-stable-path-and-shared-query-startup-path-for-better|Windows
-  Bazel CI now uses a stable PATH and shared query startup path for better…]]'
+- '[[Changes/Codex CLI/2026-04-23-2-collaboration-changes-in-rust-v0-123-0|2 Collaboration
+  changes in rust-v0.123.0]]'
 - '[[Changes/ElevenLabs/2026-04-27-other|Other]]'
 - '[[Changes/Raycast/2026-04-27-make-raycast-your-own-with-gorgeous-themes-opt-for-a-pre-made-one-or-design-your|Make
   Raycast your own with gorgeous themes]]'
@@ -67,6 +67,8 @@ type: change
 # Make Raycast your own with gorgeous themes
 
 **Raycast** · 2026-04-27 · [[Themes/collaboration|Collaboration]] · [Official source](https://www.raycast.com/changelog/macos/0-55) · from [[Releases/Raycast/raycast-2026-04-27-macos-0-55-cf37c451|Raycast macos 0.55]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -102,7 +104,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
+- Earliest classified record in the tracked set (unreviewed): 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

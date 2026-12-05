@@ -7,7 +7,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 978373b4b25751fba41b3b5f3b1d07483e2268b202e4119d8916515db1731a0f
+machine_hash: 0478b6a9856fd93dfbc7f64ce021b9f4ef6ffdbdb76bfe357fdce7291207f744
 product: raycast
 product_name: Raycast
 record:
@@ -81,7 +81,7 @@ Source: https://www.raycast.com/changelog/ios/1-2-10
 ## Also in this release
 
 - [[Changes/Raycast/2026-04-07-misc-added-keyboard-shortcut-for-create-new-inside-list-views-n|Misc : Added keyboard shortcut for create new inside list views (⌘+N)]] · Interface Experience
-- [[Changes/Raycast/2026-04-07-calculator-new-calculator-command|Calculator : New Calculator command]] · Developer Workflow
+- [[Changes/Raycast/2026-04-07-calculator-new-calculator-command|Calculator : New Calculator command]] · Other changes
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 9ed6d78f3f307109d30da3eab6f1ef95a80717242ad65e5da5f6f385d384a76c
+machine_hash: db16cdd15f7c7c93dee1bd4d9011ca93e21239c8dcc3083a7847343b3b84495f
 product: v0
 product_name: v0
 record:
@@ -69,6 +69,8 @@ type: change
 # v0 iOS App
 
 **v0** · 2025-10-23 · [[Themes/mobile-desktop|Mobile and Desktop]] · [Official source](https://v0.app/changelog#2025-10-23-ios-app) · from [[Releases/v0/v0-2025-10-23-2025-10-23-ios-app-8bf12060|v0 iOS App]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -91,7 +93,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

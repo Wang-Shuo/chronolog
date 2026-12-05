@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: c4b1efe0a5eae49db91c25c990b7b36d2dca80e69d5f0de63c67f55db9999edf
+machine_hash: b01c2b2c229bf6ad733cb01c7693aff232ce7b4b72c3a94c26b723ebfd6ddb72
 product: opencode
 product_name: OpenCode
 record:
@@ -47,7 +47,8 @@ record:
   title: 4 Mobile and Desktop changes in v1.18.10
   type: change
 related_changes:
-- '[[Changes/Windsurf/2026-07-29-devin-desktop-9e1a9d|Devin Desktop]]'
+- '[[Changes/Microsoft 365 Copilot/2026-07-29-list-email-attachments-in-microsoft-365-copilot-android-windows-ios-mac-web-micr|List
+  email attachments in Microsoft 365 Copilot Android, Windows, iOS, Mac…]]'
 - '[[Changes/Wispr Flow/2026-07-29-snippets-now-support-rich-text-formatting-desktop|Snippets
   now support rich text formatting (Desktop)]]'
 - '[[Changes/Notion/2026-07-30-try-it-by-going-to-settings-preferences-appearance-available-on-desktop-and-web|Try
@@ -63,6 +64,8 @@ type: change
 # 4 Mobile and Desktop changes in v1.18.10
 
 **OpenCode** · 2026-07-30 · [[Themes/mobile-desktop|Mobile and Desktop]] · Digest · [Official source](https://opencode.ai/changelog/v1.18.10) · from [[Releases/OpenCode/opencode-2026-07-30-v1-18-10-d6e57a7d|v1.18.10]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -97,7 +100,7 @@ Source: https://opencode.ai/changelog/v1.18.10
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

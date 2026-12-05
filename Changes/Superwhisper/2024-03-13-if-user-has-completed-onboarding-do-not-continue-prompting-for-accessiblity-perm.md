@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 2a37c0bfa50318719cb70a9d8d3573104bb0e03a8e9c50f3e919845991d35ed2
+machine_hash: 88c6a798cab3f5bd0919fd6d6992cd05588b5ce9398e18214ca61caff9cc8ca6
 product: superwhisper
 product_name: Superwhisper
 record:
@@ -45,10 +45,10 @@ record:
     permission
   type: change
 related_changes:
-- '[[Changes/Gemini/2023-12-18-expanding-bard-extensions-to-new-languages|Expanding
-  Bard Extensions to new languages]]'
 - '[[Changes/Raycast/2024-01-10-grabbing-your-text-selection-is-now-faster-when-accessibility-permission-is-enab|Grabbing
   your text selection is now faster when accessibility permission is enabled]]'
+- '[[Changes/Descript/2024-02-05-quick-recorder-gets-a-major-upgrade-on-macos|Quick
+  Recorder gets a major upgrade on MacOS]]'
 - '[[Changes/Dify/2024-02-28-2-safety-and-privacy-changes-in-0-5-7|2 Safety and Privacy
   changes in 0.5.7]]'
 source_release: '[[Releases/Superwhisper/superwhisper-2024-03-13-macos-1-30-0-45ca2445|superwhisper-2024-03-13-macos-1-30-0-45ca2445]]'
@@ -63,6 +63,8 @@ type: change
 # If user has completed onboarding, do not continue prompting for accessiblity permission
 
 **Superwhisper** · 2024-03-13 · [[Themes/safety-privacy|Safety and Privacy]] · [Official source](https://superwhisper.com/changelog?platform=macos) · from [[Releases/Superwhisper/superwhisper-2024-03-13-macos-1-30-0-45ca2445|Superwhisper macOS 1.30.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -89,7 +91,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

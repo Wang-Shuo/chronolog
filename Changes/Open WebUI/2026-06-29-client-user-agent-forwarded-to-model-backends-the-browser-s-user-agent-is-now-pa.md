@@ -1,24 +1,24 @@
 ---
 card_id: open-webui-2026-06-29-26101b
 date: '2026-06-29'
-description: "Open WebUI · 2026-06-29 · Agent Mode: \U0001FAAA **Client User-Agent
-  forwarded to model backends.** The browser's User-Agent is now passed through to
-  all model…"
+description: "Open WebUI · 2026-06-29 · Reliability and Performance: \U0001FAAA **Client
+  User-Agent forwarded to model backends.** The browser's User-Agent is now passed
+  through to…"
 diffusion:
-  first_in_tracked: '[[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents,
-    new docs]]'
+  first_in_tracked: '[[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening
+    Projects is now much faster]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 1089
+  lag_days: 2779
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
-  theme: agent-mode
+  theme: reliability-performance
   tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: change
-machine_hash: 97f77615f71ac430154ee04fd2776d2e5fddb708cbddee16ce07537cb01ba854
+machine_hash: f4ad06db87e28a3e0bd63070b4cf4ddc898a3b84dc81fc100eac678905c436f1
 product: open-webui
 product_name: Open WebUI
 record:
@@ -43,28 +43,21 @@ record:
   slug: client-user-agent-forwarded-to-model-backends-the-browser-s-user-agent-is-now-pa
   source_release: open-webui-2026-06-29-v0-10-0-github-346459817-fd55ed01
   source_type: github_releases
-  theme: agent-mode
-  theme_matches:
-  - matched_terms:
-    - agent
-    score: 50
-    theme: agent-mode
-  - matched_terms:
-    - model
-    score: 50
-    theme: model-support
-  theme_resolution: manual-semantic-rule-v1
+  theme: reliability-performance
+  theme_resolution: semantic-boundary-review-v1
   title: "\U0001FAAA **Client User-Agent forwarded to model backends.** The browser's
     User-Agent is now…"
   type: change
 related_changes:
-- '[[Changes/ElevenLabs/2026-06-29-elevenagents-a80e26|ElevenAgents]]'
-- '[[Changes/ElevenLabs/2026-06-29-elevenagents-d1c29a|ElevenAgents]]'
+- '[[Changes/Ollama/2026-06-25-llm-size-mmproj-offload-by-projector-memory-by-dhiltgen-in-https-github-com-olla|llm:
+  size mmproj offload by projector memory]]'
+- '[[Changes/Kimi Code/2026-06-29-upgrade-web-markdown-renderer-dependencies-katex-markstream-vue-shiki-for-bug-fi|Upgrade
+  web markdown renderer dependencies (katex, markstream-vue, shiki) for bug…]]'
 - '[[Changes/Kimi Code/2026-06-29-add-kimi-code-custom-headers-for-custom-outbound-llm-request-headers-and-send-th|Add
   KIMI_CODE_CUSTOM_HEADERS for custom outbound LLM request headers, and send…]]'
 source_release: '[[Releases/Open WebUI/open-webui-2026-06-29-v0-10-0-github-346459817-fd55ed01|open-webui-2026-06-29-v0-10-0-github-346459817-fd55ed01]]'
 source_type: github_releases
-theme: agent-mode
+theme: reliability-performance
 title: "\U0001FAAA Client User-Agent forwarded to model backends. The browser's User-Agent
   is now…"
 type: change
@@ -73,7 +66,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # 🪪 **Client User-Agent forwarded to model backends.** The browser's User-Agent is now…
 
-**Open WebUI** · 2026-06-29 · [[Themes/agent-mode|Agent Mode]] · [Official source](https://github.com/open-webui/open-webui/releases/tag/v0.10.0) · from [[Releases/Open WebUI/open-webui-2026-06-29-v0-10-0-github-346459817-fd55ed01|v0.10.0]]
+**Open WebUI** · 2026-06-29 · [[Themes/reliability-performance|Reliability and Performance]] · [Official source](https://github.com/open-webui/open-webui/releases/tag/v0.10.0) · from [[Releases/Open WebUI/open-webui-2026-06-29-v0-10-0-github-346459817-fd55ed01|v0.10.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -109,16 +104,16 @@ type: change
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Agent Mode
+## Nearby in Reliability and Performance
 
 - Earlier: 2026-06-29 · Kimi Code · [[Changes/Kimi Code/2026-06-29-add-kimi-code-custom-headers-for-custom-outbound-llm-request-headers-and-send-th|Add KIMI_CODE_CUSTOM_HEADERS for custom outbound LLM request headers, and send…]]
-- Later: 2026-06-30 · GitHub Copilot CLI · [[Changes/GitHub Copilot CLI/2026-06-30-2-agent-mode-changes-in-v1-0-67|2 Agent Mode changes in v1.0.67]]
+- Later: 2026-06-30 · GitHub Copilot CLI · [[Changes/GitHub Copilot CLI/2026-06-30-perform-tokenizer-warmup-in-parallel-on-a-background-thread-for-better-startup-p|Perform tokenizer warmup in parallel on a background thread for better startup performance]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

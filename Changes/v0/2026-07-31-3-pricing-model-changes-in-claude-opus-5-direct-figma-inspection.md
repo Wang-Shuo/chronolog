@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: ccbd870bb0b10033adab6d052104ecac9648e29a9a92daea0d2976cc846f022f
+machine_hash: d94f12cfc7291f94984d5e5ccb30ebc0c72f0d35305e5b4fe16048e53a359a29
 product: v0
 product_name: v0
 record:
@@ -63,6 +63,8 @@ type: change
 # 3 Pricing Model changes in Claude Opus 5, direct Figma inspection…
 
 **v0** · 2026-07-31 · [[Themes/pricing-model|Pricing Model]] · Digest · [Official source](https://v0.app/changelog#2026-07-31) · from [[Releases/v0/v0-2026-07-31-2026-07-31-9665255c|Claude Opus 5, direct Figma inspection, and composer prompt history]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -97,7 +99,7 @@ Source: https://v0.app/changelog#2026-07-31
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

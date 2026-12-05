@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 57afc9881428c33b3e5fd6298f97609fad20e66061e15b85ca14190b4064c9f8
+machine_hash: 4e5c1ed157438427a5236a8c2b92fcb4d376c2e885de1383bb957fd14df661c8
 product: descript
 product_name: Descript
 record:
@@ -64,6 +64,8 @@ type: change
 # You can then make edits as if they’re one file, and then when you’re done, export…
 
 **Descript** · 2018-12-14 · [[Themes/editor-experience|Editor Experience]] · [Official source](https://feedback.descript.com/changelog/multitrack-transcription-w-automatic-speaker-labels) · from [[Releases/Descript/descript-2018-12-14-5d2802d910d495516607236f-f9a8211c|Multitrack Transcription w/ Automatic Speaker Labels]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -88,7 +90,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

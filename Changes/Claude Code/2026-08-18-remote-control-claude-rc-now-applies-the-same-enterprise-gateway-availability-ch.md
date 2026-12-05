@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 408f95602cd299494b53bd4fce7e831e782419a5896fef5e213212b447fda022
+machine_hash: ae1433f657c68b95c5278911cb0bf8df5c874efa337c5da796042659fccba79f
 product: claude-code
 product_name: Claude Code
 record:
@@ -42,9 +42,10 @@ record:
   title: 'Remote Control: `claude rc` now applies the same enterprise-gateway availability…'
   type: change
 related_changes:
-- '[[Changes/Replit/2026-08-14-teams-and-enterprise|Teams and Enterprise]]'
 - '[[Changes/Lovable/2026-08-16-set-member-credit-limits-in-bulk-with-a-csv|Set member
   credit limits in bulk with a CSV]]'
+- '[[Changes/Lovable/2026-08-17-improved-validation-for-attachment-uploads|Improved
+  validation for attachment uploads]]'
 - '[[Changes/Lovable/2026-08-17-trust-center-is-now-disabled-by-default|Trust center
   is now disabled by default]]'
 source_release: '[[Releases/Claude Code/claude-code-2026-08-18-v2-1-235-github-372521030-3c3fae7f|claude-code-2026-08-18-v2-1-235-github-372521030-3c3fae7f]]'
@@ -58,6 +59,8 @@ type: change
 # Remote Control: `claude rc` now applies the same enterprise-gateway availability…
 
 **Claude Code** · 2026-08-18 · [[Themes/enterprise-admin|Enterprise and Administration]] · [Official source](https://github.com/anthropics/claude-code/releases/tag/v2.1.235) · from [[Releases/Claude Code/claude-code-2026-08-18-v2-1-235-github-372521030-3c3fae7f|v2.1.235]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -85,7 +88,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
+- Earliest classified record in the tracked set (unreviewed): 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

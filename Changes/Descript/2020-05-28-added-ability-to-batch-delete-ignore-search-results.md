@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 6cd274ecb5e762b729e4f375966ec3df900d2730f6b97ba9a3514fa2edc313d4
+machine_hash: bdbe06b66b12ca54a3577e4edf091ba9019672105518c9e1f8dfae9f60bbbd1b
 product: descript
 product_name: Descript
 record:
@@ -51,6 +51,8 @@ type: change
 # Added ability to batch delete/ignore search results
 
 **Descript** · 2020-05-28 · [[Themes/search-browsing|Search and Browsing]] · [Official source](https://feedback.descript.com/changelog/added-ability-to-batch-deleteignore-search-results) · from [[Releases/Descript/descript-2020-05-28-5ed00f6ab20a130633e34732-16b870c1|Added ability to batch delete/ignore search results]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -72,7 +74,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry among the 45 tracked products.
+- Earliest classified record among the 45 tracked products (unreviewed; not a capability launch date).
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

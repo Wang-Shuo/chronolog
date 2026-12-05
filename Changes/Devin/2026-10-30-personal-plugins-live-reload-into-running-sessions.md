@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: e65d3bab78b0789ce1dfd428121e6e7764047b6e77824ba99bcdf3354b6ba6fb
+machine_hash: 1b8e855b3a4ac1f75ae7e67dea81f369470e947fe93bbebf5e37d7b6723ed673
 product: devin
 product_name: Devin
 record:
@@ -67,6 +67,8 @@ type: change
 # Personal Plugins Live-Reload into Running Sessions
 
 **Devin** · 2026-10-30 · [[Themes/apps-integrations|Apps and Integrations]] · Launch · [Official source](https://docs.devin.ai/release-notes/2026) · from [[Releases/Devin/devin-2026-10-30-2026-10-30-8c94fa6c|Devin updates — 2026-10-30]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,7 +88,6 @@ type: change
 - [[Changes/Devin/2026-10-30-share-a-private-reply-with-the-chat|Share a Private Reply with the Chat]] · Collaboration
 - [[Changes/Devin/2026-10-30-rendered-previews-for-markdown-and-patch-files-from-devin-s-machine|Rendered Previews for Markdown and Patch Files from Devin's Machine]] · Editor Experience
 - [[Changes/Devin/2026-10-30-remediation-and-search-in-the-api-and-devin-mcp|Remediation and Search in the API and Devin MCP]] · Apps and Integrations
-- [[Changes/Devin/2026-10-30-typed-finding-tags|Typed Finding Tags]] · Model Support
 - [[Changes/Devin/2026-10-30-files-tab-improvements|Files Tab Improvements]] · Editor Experience
 - [[Changes/Devin/2026-10-30-budgets|Budgets]] · Enterprise and Administration
 - [[Changes/Devin/2026-10-30-opt-out-of-access-request-dms|Opt Out of Access-Request DMs]] · Enterprise and Administration
@@ -94,6 +95,7 @@ type: change
 - [[Changes/Devin/2026-10-30-header-scripts-for-mcp-servers-on-the-session-machine|Header Scripts for MCP Servers on the Session Machine]] · Apps and Integrations
 - [[Changes/Devin/2026-10-30-personal-access-tokens-default-to-approval-required|Personal Access Tokens Default to Approval Required]] · Context Window
 - [[Changes/Devin/2026-10-30-network-access-request-outcomes-in-teams|Network Access Request Outcomes in Teams]] · Collaboration
+- [[Changes/Devin/2026-10-30-typed-finding-tags|Typed Finding Tags]] · Other changes
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
@@ -106,7 +108,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

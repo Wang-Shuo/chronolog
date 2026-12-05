@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 9dd6842ab38d9ffa59f17cc24b7760c91269b2236cb57eb573c2a157c7cde014
+machine_hash: e12c097b5961ea671bf600f5868a588861d7f1d0265660257a5dd2abb7ce61d7
 product: open-webui
 product_name: Open WebUI
 record:
@@ -44,9 +44,10 @@ record:
   title: "**\U0001F4F1 Mobile Hover Issue Resolved**"
   type: change
 related_changes:
+- '[[Changes/ChatGPT/2025-02-14-confirmation-dialog-for-logging-out-ios-web|Confirmation
+  dialog for logging out (iOS, web)]]'
 - '[[Changes/ChatGPT/2025-02-14-updated-launch-animations-and-composer-design-on-android|Updated
   launch animations and composer design on Android]]'
-- '[[Changes/Replit/2025-02-14-mobile-development|Mobile development]]'
 - '[[Changes/AnythingLLM/2025-02-18-lastly-we-skipped-a-few-docker-versions-to-make-docker-desktop-the-same-release|Lastly,
   we skipped a few Docker versions to make Docker = Desktop the same release…]]'
 source_release: '[[Releases/Open WebUI/open-webui-2025-02-20-v0-5-15-github-201382514-b512c8e3|open-webui-2025-02-20-v0-5-15-github-201382514-b512c8e3]]'
@@ -60,6 +61,8 @@ type: change
 # **📱 Mobile Hover Issue Resolved**
 
 **Open WebUI** · 2025-02-20 · [[Themes/mobile-desktop|Mobile and Desktop]] · [Official source](https://github.com/open-webui/open-webui/releases/tag/v0.5.15) · from [[Releases/Open WebUI/open-webui-2025-02-20-v0-5-15-github-201382514-b512c8e3|v0.5.15]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -88,7 +91,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

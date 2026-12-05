@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 054a27656ff5efaf9da2d11998e7c16736aabd4d54b830749121e6120321e4db
+machine_hash: 7181eae52dda21845d988b8272aa879e173183627e6700a1765c81e8e3714601
 product: raycast
 product_name: Raycast
 record:
@@ -61,8 +61,7 @@ record:
   title: Raycast now includes integration with the Model Context Protocol (MCP)
   type: change
 related_changes:
-- '[[Changes/AnythingLLM/2025-05-06-4-apps-and-integrations-changes-in-v1-8-1|4 Apps
-  and Integrations changes in v1.8.1]]'
+- '[[Changes/Windsurf/2025-05-06-teams-windsurf-reviews|Teams: Windsurf Reviews]]'
 - '[[Changes/Windsurf/2025-05-07-cascade-plugins|Cascade Plugins]]'
 - '[[Changes/Raycast/2025-05-08-3-apps-and-integrations-changes-in-raycast-macos-v1-1-98-0|3
   Apps and Integrations changes in Raycast macos-v1 1.98.0]]'
@@ -77,6 +76,8 @@ type: change
 # Raycast now includes integration with the Model Context Protocol (MCP)
 
 **Raycast** · 2025-05-08 · [[Themes/apps-integrations|Apps and Integrations]] · [Official source](https://www.raycast.com/changelog/macos-v1/1-98-0) · from [[Releases/Raycast/raycast-2025-05-08-macos-v1-1-98-0-b3129a7b|Raycast macos-v1 1.98.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -102,7 +103,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

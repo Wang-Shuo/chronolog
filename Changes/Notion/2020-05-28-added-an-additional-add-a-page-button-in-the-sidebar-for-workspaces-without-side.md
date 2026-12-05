@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: b750532b1552a0b4565d51ef88f0040a077d4e9f5404f22c4a6ccfe186f1f53a
+machine_hash: e27f71eb3979c7b00062d0e26f75cbefeddf9f208602d6067eeed2f2b5ca0dfd
 product: notion
 product_name: Notion
 record:
@@ -61,6 +61,8 @@ type: change
 # Added an additional Add a page button in the sidebar for workspaces without sidebar…
 
 **Notion** · 2020-05-28 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://www.notion.com/releases/2020-05-28) · from [[Releases/Notion/notion-2020-05-28-https-www-notion-com-releases-2020-05-28-76176f80|Database filters & emojis 🤓]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,7 +89,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

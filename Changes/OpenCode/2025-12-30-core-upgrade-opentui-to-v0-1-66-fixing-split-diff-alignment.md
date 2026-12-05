@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 43d7d0846df944cb1acef11065d56b4ad9b051f2746e8ece9e36fe40c172b8d1
+machine_hash: 6dcdb1b1ad083ac9a0d6d0188a0b7ea238152e749fbc24c1a79a93a57e5d5ea7
 product: opencode
 product_name: OpenCode
 record:
@@ -58,6 +58,8 @@ type: change
 # Core Upgrade OpenTUI to v0.1.66 fixing split diff alignment
 
 **OpenCode** · 2025-12-30 · [[Themes/editor-experience|Editor Experience]] · [Official source](https://opencode.ai/changelog/v1.0.210) · from [[Releases/OpenCode/opencode-2025-12-30-v1-0-210-bdf5c639|v1.0.210]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -85,7 +87,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: c97d3b433b6f79d86d785de12d09b46e226470a66e4d22e6eef0760e8db882b5
+machine_hash: d35434cf5b5e06c93b50c08dc87e27eb13354d5e676bbbb689c6d003ab208965
 product: raycast
 product_name: Raycast
 record:
@@ -62,6 +62,8 @@ type: change
 # AI : Edit highlights are now supported in AI Commands (Like fix spelling and grammar)
 
 **Raycast** · 2026-03-11 · [[Themes/editor-experience|Editor Experience]] · [Official source](https://www.raycast.com/changelog/ios/1-2-8) · from [[Releases/Raycast/raycast-2026-03-11-ios-1-2-8-bc1de43b|Raycast ios 1.2.8]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,7 +89,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

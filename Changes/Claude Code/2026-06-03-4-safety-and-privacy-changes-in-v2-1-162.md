@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: c1c0fcdc381410dce75418b1be31191784c83a6af7073af520638279c87d72e2
+machine_hash: c4c30b363cacaf9760c59e1cbefd1d49be6a7c8a4a88eabdae54401e4d1302a2
 product: claude-code
 product_name: Claude Code
 record:
@@ -54,8 +54,8 @@ record:
   title: 4 Safety and Privacy changes in v2.1.162
   type: change
 related_changes:
-- '[[Changes/ChatGPT/2026-06-02-we-re-rolling-out-active-sessions-a-new-security-feature-in-chatgpt-that-helps-u-51e977|ChatGPT
-  rolls out Active sessions, a new security feature that helps users review…]]'
+- '[[Changes/Claude/2026-06-02-enterprise-plans-can-manage-admin-permissions-with-custom-roles|Enterprise
+  plans can manage admin permissions with custom roles]]'
 - '[[Changes/HeyGen/2026-06-02-we-ve-introduced-a-new-workspace-controls-section-for-admins-bringing-workspace|We''ve
   introduced a new Workspace Controls section for admins, bringing workspace…]]'
 - '[[Changes/Kimi Code/2026-06-02-add-approval-lifecycle-hook-events-for-observing-pending-and-completed-permissio|Add
@@ -71,6 +71,8 @@ type: change
 # 4 Safety and Privacy changes in v2.1.162
 
 **Claude Code** · 2026-06-03 · [[Themes/safety-privacy|Safety and Privacy]] · Digest · [Official source](https://github.com/anthropics/claude-code/releases/tag/v2.1.162) · from [[Releases/Claude Code/claude-code-2026-06-03-v2-1-162-github-333906405-cdc7c67c|v2.1.162]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -109,7 +111,7 @@ Source: https://github.com/anthropics/claude-code/releases/tag/v2.1.162
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

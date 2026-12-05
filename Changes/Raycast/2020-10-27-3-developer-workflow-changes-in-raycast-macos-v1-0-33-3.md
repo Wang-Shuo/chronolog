@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 70e98cf28d54023603d1c44b985024d9ab9f25a70aa597345e2c2d37b7c0950d
+machine_hash: 6d67c6c199451d63181811bdc63b42dfba6208d11f9beb4574b150f212105b37
 product: raycast
 product_name: Raycast
 record:
@@ -49,10 +49,10 @@ record:
   title: 3 Developer Workflow changes in Raycast macos-v1 0.33.3
   type: change
 related_changes:
+- '[[Changes/Raycast/2020-09-30-3-developer-workflow-changes-in-raycast-macos-v1-0-29-0|3
+  Developer Workflow changes in Raycast macos-v1 0.29.0]]'
 - '[[Changes/Raycast/2020-10-07-3-developer-workflow-changes-in-raycast-macos-v1-0-30-0|3
   Developer Workflow changes in Raycast macos-v1 0.30.0]]'
-- '[[Changes/Raycast/2020-10-16-command-w-now-also-pops-to-the-root-search-in-addition-to-closing-the-raycast-wi|Command
-  W now also pops to the root search in addition to closing the Raycast window]]'
 - '[[Changes/Raycast/2020-10-21-2-developer-workflow-changes-in-raycast-macos-v1-0-32-2|2
   Developer Workflow changes in Raycast macos-v1 0.32.2]]'
 source_release: '[[Releases/Raycast/raycast-2020-10-27-macos-v1-0-33-3-244a6b18|raycast-2020-10-27-macos-v1-0-33-3-244a6b18]]'
@@ -66,6 +66,8 @@ type: change
 # 3 Developer Workflow changes in Raycast macos-v1 0.33.3
 
 **Raycast** · 2020-10-27 · [[Themes/developer-workflow|Developer Workflow]] · Digest · [Official source](https://www.raycast.com/changelog/macos-v1/0-33-3) · from [[Releases/Raycast/raycast-2020-10-27-macos-v1-0-33-3-244a6b18|Raycast macos-v1 0.33.3]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -98,7 +100,7 @@ Source: https://www.raycast.com/changelog/macos-v1/0-33-3
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
+- Earliest classified record in the tracked set (unreviewed): 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

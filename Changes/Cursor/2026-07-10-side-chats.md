@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: launch
-machine_hash: 3f8c7e5e675d51dcf732c36e38d54d063c7c96dfa1599e8ae9a116609cc6fc39
+machine_hash: 66849d0baa7bebeb9237039f58fb2f79766bc3f0e4262a5a88f27271c72a89ac
 product: cursor
 product_name: Cursor
 record:
@@ -82,6 +82,8 @@ type: change
 # Side chats
 
 **Cursor** · 2026-07-10 · [[Themes/context-window|Context Window]] · Launch · [Official source](https://cursor.com/changelog/side-chat) · from [[Releases/Cursor/cursor-2026-07-10-3-11-https-cursor-com-changelog-side-chat-c762410d|Side Chats and Conversation Search]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -115,7 +117,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

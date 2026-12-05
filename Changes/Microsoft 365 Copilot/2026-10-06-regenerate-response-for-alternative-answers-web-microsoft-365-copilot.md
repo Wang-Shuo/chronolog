@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: c4cc1f5061cabff2df1088f77211a441bb87a61e7c45925508c67e36c3b48cb3
+machine_hash: 88a2b6b741fb0bf201563fcd2bbc5fd754037cb8fbdaecbeb1416e2c75dab11b
 product: microsoft-365-copilot
 product_name: Microsoft 365 Copilot
 record:
@@ -64,6 +64,8 @@ type: change
 # Regenerate response for alternative answers [Web] (Microsoft 365 Copilot)
 
 **Microsoft 365 Copilot** · 2026-10-06 · [[Themes/model-support|Model Support]] · Launch · [Official source](https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes#october-06-2026) · from [[Releases/Microsoft 365 Copilot/microsoft-365-copilot-2026-10-06-2026-10-06-b5a5d383|Microsoft 365 Copilot updates — 2026-10-06]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -76,7 +78,7 @@ type: change
 ## Also in this release
 
 - [[Changes/Microsoft 365 Copilot/2026-10-06-reference-files-saved-in-sharepoint-libraries-and-onedrive-folders-when-creating|Reference files saved in SharePoint libraries and OneDrive folders when creating…]] · Presentation Creation
-- [[Changes/Microsoft 365 Copilot/2026-10-06-seamless-search-and-chat-integration-windows-web-microsoft-365-copilot|Seamless Search and Chat Integration Windows, Web (Microsoft 365 Copilot)]] · Apps and Integrations
+- [[Changes/Microsoft 365 Copilot/2026-10-06-seamless-search-and-chat-integration-windows-web-microsoft-365-copilot|Seamless Search and Chat Integration Windows, Web (Microsoft 365 Copilot)]] · Search and Browsing
 - [[Changes/Microsoft 365 Copilot/2026-10-06-create-custom-skills-in-copilot-in-powerpoint-windows-powerpoint|Create custom skills in Copilot in PowerPoint Windows (PowerPoint)]] · Presentation Creation
 - [[Changes/Microsoft 365 Copilot/2026-10-06-admin-center-detailed-report-on-everyone-except-external-user-permissions-web-mi|Admin Center - detailed report on Everyone except external user permissions…]] · Enterprise and Administration
 - [[Changes/Microsoft 365 Copilot/2026-10-06-edit-query-string-and-user-identity-mapping-rules-for-copilot-connectors-windows|Edit query string and user identity mapping rules for Copilot connectors Windows…]] · Apps and Integrations
@@ -93,7 +95,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

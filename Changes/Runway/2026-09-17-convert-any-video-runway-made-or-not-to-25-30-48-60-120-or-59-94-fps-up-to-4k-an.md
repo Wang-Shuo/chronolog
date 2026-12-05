@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: change
-machine_hash: 7738e13deeddd7b0ee602b1beca10f25f7306e57bbca61fa76495a985827708d
+machine_hash: 0a73f70d75fbf8c07fd7d7ebb47b1aaa28315b620ce0467499d57462961f8cec
 product: runway
 product_name: Runway
 record:
@@ -73,6 +73,8 @@ type: change
 # Enhance Frame Rate
 
 **Runway** · 2026-09-17 · [[Themes/multimodal|Multimodal Input]] · [Official source](https://runway.com/changelog) · from [[Releases/Runway/runway-2026-09-17-2026-09-17-enhance-frame-rate-f35d40f2|Enhance Frame Rate]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -95,7 +97,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

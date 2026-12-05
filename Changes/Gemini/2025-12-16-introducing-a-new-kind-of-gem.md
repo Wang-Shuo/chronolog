@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: d13e7f4225dd44ded33108aef89beeb19d8c7e27724d102e275208a42e81b031
+machine_hash: 33ca56c458d447d63cb3e270c20433ade523db29a58d002df34beaa4a78b14cf
 product: gemini
 product_name: Gemini
 record:
@@ -56,7 +56,8 @@ record:
   title: Introducing a new kind of Gem
   type: change
 related_changes:
-- '[[Changes/ElevenLabs/2025-12-15-sdk-releases|SDK Releases]]'
+- '[[Changes/Codex CLI/2025-12-15-7962-docs-update-the-docs-for-openai-codex-shell-tool-mcp|♯7962
+  docs: update the docs for @openai/codex-shell-tool-mcp]]'
 - '[[Changes/ElevenLabs/2025-12-15-whatsapp-integration|WhatsApp Integration]]'
 - '[[Changes/ElevenLabs/2025-12-15-whatsapp-integration-fdcc9d|WhatsApp Integration]]'
 source_release: '[[Releases/Gemini/gemini-2025-12-16-2025-12-16-cb2ece47|gemini-2025-12-16-2025-12-16-cb2ece47]]'
@@ -70,6 +71,8 @@ type: change
 # Introducing a new kind of Gem
 
 **Gemini** · 2025-12-16 · [[Themes/apps-integrations|Apps and Integrations]] · Launch · [Official source](https://gemini.google/us/release-notes/?hl=en) · from [[Releases/Gemini/gemini-2025-12-16-2025-12-16-cb2ece47|Gemini updates — 2025-12-16]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -94,7 +97,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

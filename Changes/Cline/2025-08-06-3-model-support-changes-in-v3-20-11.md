@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: cd1b1c3047cadc43f561113117154144123fea6759a0aeb019a6a3e6e296d04d
+machine_hash: 39fd19ebcbaecba05fbddec79804923050c1f8540b88ab745fee69ad93f4afcf
 product: cline
 product_name: Cline
 record:
@@ -44,8 +44,8 @@ record:
   title: 3 Model Support changes in v3.20.11
   type: change
 related_changes:
-- '[[Changes/Gemini CLI/2025-08-05-20-model-support-changes-in-v0-1-17|20 Model Support
-  changes in v0.1.17]]'
+- '[[Changes/Codex CLI/2025-08-05-introduces-the-oss-flag-so-codex-cli-can-be-used-with-the-new-open-weight-models|Introduces
+  the --oss flag so Codex CLI can be used with the new open-weight models…]]'
 - '[[Changes/LM Studio/2025-08-05-by-default-filter-staff-picks-to-models-that-can-fit-on-your-device|By
   default, filter Staff Picks to models that can fit on your device]]'
 - '[[Changes/Ollama/2025-08-05-3-model-support-changes-in-v0-11-0|3 Model Support
@@ -61,6 +61,8 @@ type: change
 # 3 Model Support changes in v3.20.11
 
 **Cline** · 2025-08-06 · [[Themes/model-support|Model Support]] · Digest · [Official source](https://github.com/cline/cline/releases/tag/v3.20.11) · from [[Releases/Cline/cline-2025-08-06-v3-20-11-github-237845536-5cab9a83|v3.20.11]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -91,7 +93,7 @@ Source: https://github.com/cline/cline/releases/tag/v3.20.11
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

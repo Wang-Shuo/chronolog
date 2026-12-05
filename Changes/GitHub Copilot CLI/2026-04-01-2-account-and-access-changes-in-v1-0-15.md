@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 983b2f92fa26d1fd191fee9ffc0c50b050fcb0a6239fcb83235883c0270e4d51
+machine_hash: 0ccc96e34b3aa864e30a417280f8adfbdff84b3bf5ffa568c9851b883a94f0ea
 product: github-copilot-cli
 product_name: GitHub Copilot CLI
 record:
@@ -45,10 +45,9 @@ record:
   title: 2 Account and Access changes in v1.0.15
   type: change
 related_changes:
-- '[[Changes/Codex CLI/2026-03-31-4-account-and-access-changes-in-rust-v0-118-0|4
-  Account and Access changes in rust-v0.118.0]]'
-- '[[Changes/GitHub Copilot CLI/2026-03-31-mcp-server-oauth-authentication-works-when-the-cli-runs-in-acp-mode|MCP
-  server OAuth authentication works when the CLI runs in ACP mode]]'
+- '[[Changes/Wispr Flow/2026-03-31-secure-sign-out-android|Secure Sign-Out (Android)]]'
+- '[[Changes/Wispr Flow/2026-03-31-more-desktop-updates-desktop|More Desktop Updates
+  (Desktop)]]'
 - '[[Changes/Gemini CLI/2026-04-01-feat-core-change-user-facing-auth-type-from-oauth2-to-oauth-by-adamfweidman-in-h|feat(core):
   change user-facing auth type from oauth2 to oauth]]'
 source_release: '[[Releases/GitHub Copilot CLI/github-copilot-cli-2026-04-01-v1-0-15-github-304307238-4db7dc28|github-copilot-cli-2026-04-01-v1-0-15-github-304307238-4db7dc28]]'
@@ -62,6 +61,8 @@ type: change
 # 2 Account and Access changes in v1.0.15
 
 **GitHub Copilot CLI** · 2026-04-01 · [[Themes/account-access|Account and Access]] · Digest · [Official source](https://github.com/github/copilot-cli/releases/tag/v1.0.15) · from [[Releases/GitHub Copilot CLI/github-copilot-cli-2026-04-01-v1-0-15-github-304307238-4db7dc28|1.0.15]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -96,7 +97,7 @@ Source: https://github.com/github/copilot-cli/releases/tag/v1.0.15
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

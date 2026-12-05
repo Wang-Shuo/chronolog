@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 37be3ef7cb8c31412308c11686cfd299683ef0af72dd08782ef219c2f376f276
+machine_hash: e2368996a75f1a0c1a5e7ec81ee45a463852abc214fa97089cb68be87ab55936
 product: dify
 product_name: Dify
 record:
@@ -40,8 +40,7 @@ record:
   title: 'feat: add context missing warning'
   type: change
 related_changes:
-- '[[Changes/Cursor/2023-09-10-ask-a-question-about-an-edit-that-the-model-with-option-enter-or-bring-in-contex|Quick
-  question and @chat in cmd+k]]'
+- '[[Changes/Cursor/2023-09-08-long-files-in-chat|Long files in chat]]'
 - '[[Changes/Dify/2023-09-28-feat-support-binding-context-var-by-garfielddai-in-https-github-com-langgenius-d|feat:
   support binding context var]]'
 - '[[Changes/Ollama/2023-11-04-3-context-window-changes-in-v0-1-8|3 Context Window
@@ -57,6 +56,8 @@ type: change
 # feat: add context missing warning
 
 **Dify** · 2023-11-06 · [[Themes/context-window|Context Window]] · [Official source](https://github.com/langgenius/dify/releases/tag/0.3.29) · from [[Releases/Dify/dify-2023-11-06-0-3-29-github-128131785-01fb4204|v0.3.29]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -84,7 +85,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

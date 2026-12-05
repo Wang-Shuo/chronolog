@@ -1,23 +1,23 @@
 ---
 card_id: replit-2025-08-08-280242
 date: '2025-08-08'
-description: 'Replit · 2025-08-08 · Collaboration: Streamline your team management
-  with enhanced [SCIM](https://docs.replit.com/teams/identity-and-access-management/scim.md)…'
+description: 'Replit · 2025-08-08 · Enterprise and Administration: Streamline your
+  team management with enhanced…'
 diffusion:
-  first_in_tracked: '[[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create
-    a team here: (source link)]]'
+  first_in_tracked: '[[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export
+    members as CSV (for Enterprise Plans) Quickly download a list of the people…]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 2401
+  lag_days: 2033
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
-  theme: collaboration
+  theme: enterprise-admin
   tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 27d690e14123f32bcca674abc70a7a831b40130e020869310ab94c67c6ac165e
+machine_hash: 38b4ef9fccb8b944a55b805674e512df7857698ba1293b4b9aaada7c0a066d00
 product: replit
 product_name: Replit
 record:
@@ -43,28 +43,18 @@ record:
   slug: streamline-your-team-management-with-enhanced-scim-https-docs-replit-com-teams-i
   source_release: replit-2025-08-08-2025-08-08-cb053c3d
   source_type: replit_changelog
-  theme: collaboration
-  theme_matches:
-  - matched_terms:
-    - team
-    - teams
-    score: 100
-    theme: collaboration
-  - matched_terms:
-    - enterprise
-    score: 50
-    theme: enterprise-admin
+  theme: enterprise-admin
+  theme_resolution: semantic-boundary-review-v1
   title: Streamline your team management with enhanced…
   type: change
 related_changes:
-- '[[Changes/Descript/2025-07-31-quick-share-multi-track-support|Quick Share & multi-track
-  support]]'
-- '[[Changes/Claude/2025-08-01-project-sharing|Project Sharing]]'
-- '[[Changes/Cursor/2025-08-06-ai-code-tracking-api-get-commit-level-visibility-into-ai-usage-and-accepted-chan|AI
-  code tracking API]]'
+- '[[Changes/Devin/2025-08-06-enterprise-api-key-governance|Enterprise API Key Governance]]'
+- '[[Changes/Devin/2025-08-06-enterprise-members-overhaul|Enterprise Members Overhaul]]'
+- '[[Changes/Devin/2025-08-08-enhanced-enterprise-members-management|Enhanced Enterprise
+  Members Management]]'
 source_release: '[[Releases/Replit/replit-2025-08-08-2025-08-08-cb053c3d|replit-2025-08-08-2025-08-08-cb053c3d]]'
 source_type: replit_changelog
-theme: collaboration
+theme: enterprise-admin
 title: Streamline your team management with enhanced…
 type: change
 ---
@@ -72,7 +62,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # Streamline your team management with enhanced…
 
-**Replit** · 2025-08-08 · [[Themes/collaboration|Collaboration]] · [Official source](https://docs.replit.com/updates/2025/08/08/changelog) · from [[Releases/Replit/replit-2025-08-08-2025-08-08-cb053c3d|Replit updates — 2025-08-08]]
+**Replit** · 2025-08-08 · [[Themes/enterprise-admin|Enterprise and Administration]] · [Official source](https://docs.replit.com/updates/2025/08/08/changelog) · from [[Releases/Replit/replit-2025-08-08-2025-08-08-cb053c3d|Replit updates — 2025-08-08]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -95,16 +87,16 @@ type: change
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Collaboration
+## Nearby in Enterprise and Administration
 
-- Earlier: 2025-08-06 · Cursor · [[Changes/Cursor/2025-08-06-ai-code-tracking-api-get-commit-level-visibility-into-ai-usage-and-accepted-chan|AI code tracking API]]
-- Later: 2025-08-09 · Open WebUI · [[Changes/Open WebUI/2025-08-09-3-collaboration-changes-in-v0-6-19|3 Collaboration changes in v0.6.19]]
+- Earlier: 2025-08-08 · Devin · [[Changes/Devin/2025-08-08-enhanced-enterprise-members-management|Enhanced Enterprise Members Management]]
+- Later: 2025-08-08 · Synthesia · [[Changes/Synthesia/2025-08-08-turn-a-simple-text-prompt-into-an-8-second-1080p-video-clip-then-reuse-it-anywhe|Create video assets with Veo 3]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
+- Earliest classified record in the tracked set (unreviewed): 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

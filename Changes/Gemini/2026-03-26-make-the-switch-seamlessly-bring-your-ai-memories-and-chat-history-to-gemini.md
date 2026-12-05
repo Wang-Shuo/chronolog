@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 551a199999adecd6f2bcb47bff9f43ff8d5b3dae1e452fb8a8c2045dbc8bf1d9
+machine_hash: 4ef8f90d82c03cce6620826a06df7dc711924b2cb0e256d1507e1b43597ca271
 product: gemini
 product_name: Gemini
 record:
@@ -82,6 +82,8 @@ type: change
 # Make the switch: Seamlessly bring your AI memories and chat history to Gemini
 
 **Gemini** · 2026-03-26 · [[Themes/memory|Memory and Personalization]] · Launch · [Official source](https://gemini.google/us/release-notes/?hl=en) · from [[Releases/Gemini/gemini-2026-03-26-2026-03-26-d1ec6051|Gemini updates — 2026-03-26]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -106,7 +108,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-20 · ChatGPT · [[Changes/ChatGPT/2023-07-20-we-re-starting-to-roll-out-custom-instructions-giving-you-more-control-over-chat-37833c|Custom instructions are rolling out in beta]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-20 · ChatGPT · [[Changes/ChatGPT/2023-07-20-we-re-starting-to-roll-out-custom-instructions-giving-you-more-control-over-chat-37833c|Custom instructions are rolling out in beta]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

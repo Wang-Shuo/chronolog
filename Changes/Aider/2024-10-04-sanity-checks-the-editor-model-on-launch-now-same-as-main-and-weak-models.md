@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: a6c437043ca6ca0bfd79b00d2bd9805b8819f4da683f4c2af150801788bb9cad
+machine_hash: d4bde58bba11959967cfc6bd730ad40094b66e9733b147211202ebf2c4d939a1
 product: aider
 product_name: Aider
 record:
@@ -71,6 +71,8 @@ type: change
 # Sanity checks the `--editor-model` on launch now, same as main and weak models
 
 **Aider** · 2024-10-04 · [[Themes/model-support|Model Support]] · [Official source](https://github.com/Aider-AI/aider/releases/tag/v0.59.0) · from [[Releases/Aider/aider-2024-10-04-v0-59-0-github-178490526-875f6306|v0.59.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -96,7 +98,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

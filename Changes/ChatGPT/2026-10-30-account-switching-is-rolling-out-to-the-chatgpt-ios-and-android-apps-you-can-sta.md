@@ -1,24 +1,24 @@
 ---
 card_id: chatgpt-2026-10-30-496520
 date: '2026-10-30'
-description: 'ChatGPT · 2026-10-30 · Memory and Personalization: Account switching
-  is rolling out to the ChatGPT iOS and Android apps. You can stay signed in to up
-  to 2…'
+description: 'ChatGPT · 2026-10-30 · Account and Access: Account switching is rolling
+  out to the ChatGPT iOS and Android apps. You can stay signed in to up to 2 ChatGPT…'
 diffusion:
-  first_in_tracked: '[[Changes/ChatGPT/2023-07-20-we-re-starting-to-roll-out-custom-instructions-giving-you-more-control-over-chat-37833c|Custom
-    instructions are rolling out in beta]]'
+  first_in_tracked: "[[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign
+    into Notion with your Apple ID \U0001F5DD️ The perfect combination of speedy and
+    secure]]"
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 1198
+  lag_days: 2285
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
-  theme: memory
+  theme: account-access
   tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: cb655ad317b4e4e4bdeb1c8e2f434673a9bf18ab84be0fb3bcc0ecc855f345ae
+machine_hash: f04d855c643e53efc72472dbc2c0dcd67cc38330c1e9d13ec7919067ee97554e
 product: chatgpt
 product_name: ChatGPT
 record:
@@ -45,19 +45,27 @@ record:
   slug: account-switching-is-rolling-out-to-the-chatgpt-ios-and-android-apps-you-can-sta
   source_release: chatgpt-2026-10-30-account-switching-on-ios-and-android-911d7929
   source_type: chatgpt_changelog
-  theme: memory
+  theme: account-access
+  theme_resolution: semantic-boundary-review-v1
+  theme_review:
+    rationale: Account switching is the feature; separate memories describe account
+      isolation.
+    reviewed_on: '2026-11-10'
+    reviewer: Codex · archived-evidence semantic review
+    source_sha256: 5ec9aa5571de04ec58a5b26e93c14ca4ee3486c38e0cde2e3c314b6ececbdefd
+    theme: account-access
   title: Account switching on iOS and Android
   type: change
 related_changes:
-- '[[Changes/Codex CLI/2026-10-29-2-memory-and-personalization-changes-in-rust-v0-166-0|2
-  Memory and Personalization changes in rust-v0.166.0]]'
-- '[[Changes/LM Studio/2026-10-29-mac-added-maximum-memory-and-neural-engine-prefill-controls-for-splash-models|Mac
-  Added maximum-memory and Neural Engine Prefill controls for Splash models]]'
-- '[[Changes/Open WebUI/2026-10-29-2-memory-and-personalization-changes-in-v0-12-5|2
-  Memory and Personalization changes in v0.12.5]]'
+- '[[Changes/Lovable/2026-10-29-log-in-with-one-click-using-google|Log in with one
+  click using Google]]'
+- '[[Changes/OpenClaw/2026-10-29-google-sign-in-client-secrets-are-now-masked-in-console-and-log-tail-output-raw|Google
+  sign-in client secrets are now masked in console and log-tail output]]'
+- '[[Changes/Raycast/2026-10-29-ai-chat-offer-browser-sign-in-for-mcp-email-links|AI
+  Chat: Offer browser sign-in for MCP email links]]'
 source_release: '[[Releases/ChatGPT/chatgpt-2026-10-30-account-switching-on-ios-and-android-911d7929|chatgpt-2026-10-30-account-switching-on-ios-and-android-911d7929]]'
 source_type: chatgpt_changelog
-theme: memory
+theme: account-access
 title: Account switching on iOS and Android
 type: change
 ---
@@ -65,7 +73,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # Account switching on iOS and Android
 
-**ChatGPT** · 2026-10-30 · [[Themes/memory|Memory and Personalization]] · [Official source](https://help.openai.com/en/articles/6825453-chatgpt-release-notes#account-switching-on-ios-and-android) · from [[Releases/ChatGPT/chatgpt-2026-10-30-account-switching-on-ios-and-android-911d7929|Account switching on iOS and Android]]
+**ChatGPT** · 2026-10-30 · [[Themes/account-access|Account and Access]] · [Official source](https://help.openai.com/en/articles/6825453-chatgpt-release-notes#account-switching-on-ios-and-android) · from [[Releases/ChatGPT/chatgpt-2026-10-30-account-switching-on-ios-and-android-911d7929|Account switching on iOS and Android]]
+
+Theme classification reviewed: 2026-11-10 · Codex · archived-evidence semantic review. This is not a capability launch-date review.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -79,16 +89,16 @@ type: change
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Memory and Personalization
+## Nearby in Account and Access
 
-- Earlier: 2026-10-29 · Open WebUI · [[Changes/Open WebUI/2026-10-29-2-memory-and-personalization-changes-in-v0-12-5|2 Memory and Personalization changes in v0.12.5]]
-- Later: 2026-10-30 · Lovable · [[Changes/Lovable/2026-10-30-lovable-remembers-what-you-tell-it|Lovable remembers what you tell it]]
+- Earlier: 2026-10-29 · Raycast · [[Changes/Raycast/2026-10-29-ai-chat-offer-browser-sign-in-for-mcp-email-links|AI Chat: Offer browser sign-in for MCP email links]]
+- Later: 2026-10-30 · Claude Code · [[Changes/Claude Code/2026-10-30-improved-the-cloud-session-error-shown-while-a-request-refused-for-your-claude-a|Improved the cloud session error shown while a request refused for your claude.ai…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-20 · ChatGPT · [[Changes/ChatGPT/2023-07-20-we-re-starting-to-roll-out-custom-instructions-giving-you-more-control-over-chat-37833c|Custom instructions are rolling out in beta]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

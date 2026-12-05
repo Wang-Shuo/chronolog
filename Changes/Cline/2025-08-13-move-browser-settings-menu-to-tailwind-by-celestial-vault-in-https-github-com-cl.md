@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: f8f3b933d1d1dc444d6e95eb1c2f1fddeb97f19cb80fb41f12679ad35829e960
+machine_hash: 22786759f3360c2f9dce490c1709568c3abf9cf039de4040bc95e4f0b6f33868
 product: cline
 product_name: Cline
 record:
@@ -41,10 +41,9 @@ record:
   title: move browser settings menu to tailwind
   type: change
 related_changes:
-- '[[Changes/Dify/2025-08-11-4-interface-experience-changes-in-1-7-2|4 Interface Experience
-  changes in 1.7.2]]'
 - '[[Changes/Open WebUI/2025-08-11-general-ui-ux-enhancements-implemented-various-user-interface-and-experience-imp|✨
   General UI/UX Enhancements]]'
+- '[[Changes/Devin/2025-08-12-enterprise-logout-access|Enterprise Logout Access]]'
 - '[[Changes/Gemini CLI/2025-08-12-5356-minor-fix-remove-duplicate-binding-and-add-complete-navigation-command-by-l|♯5356
   Minor fix: Remove duplicate binding and add complete navigation command]]'
 source_release: '[[Releases/Cline/cline-2025-08-13-v3-24-0-github-239802341-38ee512f|cline-2025-08-13-v3-24-0-github-239802341-38ee512f]]'
@@ -58,6 +57,8 @@ type: change
 # move browser settings menu to tailwind
 
 **Cline** · 2025-08-13 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://github.com/cline/cline/releases/tag/v3.24.0) · from [[Releases/Cline/cline-2025-08-13-v3-24-0-github-239802341-38ee512f|v3.24.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,7 +88,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

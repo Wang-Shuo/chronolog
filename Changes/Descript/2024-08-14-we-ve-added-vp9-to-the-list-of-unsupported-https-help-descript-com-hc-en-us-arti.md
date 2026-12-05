@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 588f686bf06bbac4a48a2fa2ec33eb9a0b6ff6bd1f253f813955984dd9c6a91a
+machine_hash: 0b9fefd97873f714bfa8d904187f5b5976d5a7dfc153aad5bbad729a93b1691d
 product: descript
 product_name: Descript
 record:
@@ -61,6 +61,8 @@ type: change
 # Descript adds VP9 to [the list…
 
 **Descript** · 2024-08-14 · [[Themes/multimodal|Multimodal Input]] · [Official source](https://feedback.descript.com/changelog/descript-season-7-release-version-96) · from [[Releases/Descript/descript-2024-08-14-66bbbc3d5113288e1d0cca63-f6dbdde9|Descript Season 7 - Release Version 96]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -77,8 +79,8 @@ type: change
 - [[Changes/Descript/2024-08-14-the-title-field-has-been-added-back-to-compositions-so-you-can-update-the-title|The Title field has been added back to Compositions so you can update the title…]] · Interface Experience
 - [[Changes/Descript/2024-08-14-regenerate-with-sequences|Regenerate with Sequences]] · Multimodal Input
 - [[Changes/Descript/2024-08-14-import-from-zoom|Import from Zoom]] · Editor Experience
-- [[Changes/Descript/2024-08-14-ai-usage-monitoring-in-settings|AI Usage monitoring in Settings]] · Pricing Model
-- [[Changes/Descript/2024-08-14-flatten-tracks-on-web-and-desktop-preview|Flatten Tracks on Web and Desktop preview]] · Mobile and Desktop
+- [[Changes/Descript/2024-08-14-ai-usage-monitoring-in-settings|AI Usage monitoring in Settings]] · Interface Experience
+- [[Changes/Descript/2024-08-14-flatten-tracks-on-web-and-desktop-preview|Flatten Tracks on Web and Desktop preview]] · Reliability and Performance
 - [[Changes/Descript/2024-08-14-3-other-changes-in-descript-season-7-release-version-96|3 other changes in Descript Season 7 - Release Version 96]] · Other changes
 <!-- chronolog:end -->
 
@@ -92,7 +94,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

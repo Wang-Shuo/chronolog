@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 876b7fa6ce03ad66d8e5e24a80ee957aba79cee62af77e839e8d366fd9b2985f
+machine_hash: b08323024f3b7d50827f5cc6e526d73a4d7dc5fed900ecd305a49c3bec28ad7e
 product: ollama
 product_name: Ollama
 record:
@@ -57,6 +57,8 @@ type: change
 # `ollama launch` will now download missing models instead of erroring
 
 **Ollama** · 2026-02-07 · [[Themes/model-support|Model Support]] · [Official source](https://github.com/ollama/ollama/releases/tag/v0.15.6) · from [[Releases/Ollama/ollama-2026-02-07-v0-15-6-github-283958750-de388f3b|v0.15.6]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -79,7 +81,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

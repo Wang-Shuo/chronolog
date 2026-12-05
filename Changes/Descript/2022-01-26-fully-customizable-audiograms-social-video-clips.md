@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 2311d7b9af2e9e95ea50ea15cb53dd7ac66e9785b9e85d98e04aeedf68188417
+machine_hash: 4eabcab4801767dc2b03a1ae8488ad56087ab4e8073ec3964131f1a73d83c3f9
 product: descript
 product_name: Descript
 record:
@@ -65,6 +65,8 @@ type: change
 # Fully customizable audiograms & social video clips
 
 **Descript** · 2022-01-26 · [[Themes/multimodal|Multimodal Input]] · Launch · [Official source](https://feedback.descript.com/changelog/version-31-release) · from [[Releases/Descript/descript-2022-01-26-6390c9e04a4a0d64fa56499c-ee4e1bb1|Version 31 Release]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -94,7 +96,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

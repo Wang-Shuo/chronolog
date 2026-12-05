@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 75eee82c15e7bab3afc2f3ecd72b24758cb690de39610ff10e16b9c5efb2607e
+machine_hash: a1f8a21b9294fda6acfeab48c4225c5ce250c8b8ab65a02b6d2b29c522efccfc
 product: notion
 product_name: Notion
 record:
@@ -84,6 +84,8 @@ type: change
 # Lock your team's Workspace pages 🔒 The Workspace section of the sidebar is where…
 
 **Notion** · 2020-07-28 · [[Themes/enterprise-admin|Enterprise and Administration]] · [Official source](https://www.notion.com/releases/2020-07-28) · from [[Releases/Notion/notion-2020-07-28-https-www-notion-com-releases-2020-07-28-3450c910|Sign in with Apple 🍎]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -110,7 +112,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
+- Earliest classified record in the tracked set (unreviewed): 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

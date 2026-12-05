@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 7bde9acc93e5d2b80fef835eafa1c75fe21adb3b6414cd9f3fdc10b55d4ca2ad
+machine_hash: 2f4c375ec1dfb636605730e2e7820946cdd15687a6b29dd1da3164a27217ca56
 product: descript
 product_name: Descript
 record:
@@ -64,6 +64,8 @@ type: change
 # Eyedropper
 
 **Descript** · 2023-07-24 · [[Themes/interface-experience|Interface Experience]] · Launch · [Official source](https://feedback.descript.com/changelog/version-69-release) · from [[Releases/Descript/descript-2023-07-24-64beb9832d8629095cea0062-3cd6b9ab|Version 69 Release]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -89,7 +91,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

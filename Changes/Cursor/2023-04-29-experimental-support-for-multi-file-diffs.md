@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 09bb6fe5ad0b875a5141d11479305702a22a93412a15f51570c1e96a1debbb8d
+machine_hash: 3b1dd4ef1333fea20f79c5e1e647ddda8d9c8cc4fe64fa3d5b8ed2f7afa030f1
 product: cursor
 product_name: Cursor
 record:
@@ -46,8 +46,8 @@ record:
 related_changes:
 - '[[Changes/Cursor/2023-04-16-nicer-edits-now-work-with-cmd-z|Nicer edits, now work
   with cmd-Z]]'
-- '[[Changes/Descript/2023-04-17-drawer-resizing-the-media-library-and-composition-drawers-are-now-freely-resizab|Drawer
-  resizing: The Media Library and Composition Drawers are now freely…]]'
+- '[[Changes/Synthesia/2023-04-19-you-can-now-control-the-volume-of-music-and-videos-files-in-studio|AUDIO
+  controls are here!]]'
 - '[[Changes/Raycast/2023-04-28-quick-ai-beta|Quick AI Beta]]'
 source_release: '[[Releases/Cursor/cursor-2023-04-29-0-2-8-https-cursor-com-changelog-0-2-8-dcee1ea7|cursor-2023-04-29-0-2-8-https-cursor-com-changelog-0-2-8-dcee1ea7]]'
 source_type: cursor_changelog
@@ -60,6 +60,8 @@ type: change
 # Experimental support for multi-file diffs
 
 **Cursor** · 2023-04-29 · [[Themes/editor-experience|Editor Experience]] · [Official source](https://cursor.com/changelog/0-2-8) · from [[Releases/Cursor/cursor-2023-04-29-0-2-8-https-cursor-com-changelog-0-2-8-dcee1ea7|Multi-File Diffs & Remote SSH (2023-04-29)]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -84,7 +86,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

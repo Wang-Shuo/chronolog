@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 1c00acdbba6221b2157a16b08f2946f607ce87b5f0f1e772c45306de6e7b6d3c
+machine_hash: 47eae6b224a5eceeb4b673c128f9cf8660b8473c13306b934795518c06e57182
 product: opencode
 product_name: OpenCode
 record:
@@ -42,7 +42,7 @@ record:
   title: Export AI SDK telemetry spans to OTLP trace backends
   type: change
 related_changes:
-- '[[Changes/Devin/2026-04-15-granola-mcp-server|Granola MCP Server]]'
+- '[[Changes/Devin/2026-04-15-acp-summarizer|ACP Summarizer]]'
 - '[[Changes/Devin/2026-04-15-datadog-remote-mcp-server|Datadog Remote MCP Server]]'
 - '[[Changes/GitHub Copilot CLI/2026-04-15-add-copilot-plugin-marketplace-update-command-to-refresh-plugin-catalogs|Add
   copilot plugin marketplace update command to refresh plugin catalogs]]'
@@ -57,6 +57,8 @@ type: change
 # Export AI SDK telemetry spans to OTLP trace backends
 
 **OpenCode** · 2026-04-15 · [[Themes/apps-integrations|Apps and Integrations]] · Launch · [Official source](https://opencode.ai/changelog/v1.4.5) · from [[Releases/OpenCode/opencode-2026-04-15-v1-4-5-b9d5e6e9|v1.4.5]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -82,7 +84,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: fa5bf629112f22af8242cf12525ac14d50be2acc396c39e0869fb85902e27c40
+machine_hash: b5b9a276ce95de38679447a55155c8e62c4494f0e8dd0c2a08af968886245707
 product: runway
 product_name: Runway
 record:
@@ -59,6 +59,8 @@ type: change
 # Custom Gen-2 presets
 
 **Runway** · 2024-04-05 · [[Themes/multimodal|Multimodal Input]] · [Official source](https://runway.com/changelog) · from [[Releases/Runway/runway-2024-04-05-2024-04-05-custom-gen-2-presets-d10a344b|Custom Gen-2 presets]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -81,7 +83,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

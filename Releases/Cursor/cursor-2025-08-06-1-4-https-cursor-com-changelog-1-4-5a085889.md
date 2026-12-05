@@ -2,8 +2,8 @@
 changes_count: 11
 date: '2025-08-06'
 description: 'Cursor release Improved Agent tools, steerability, and usage visibility
-  on 2025-08-06: 11 tracked changes across Agent Mode, Collaboration, Context Window…'
-machine_hash: f4434057d162501342b582f0bc47ae6a4a63050d7e228dc4ef55f4cc85f5e0a6
+  on 2025-08-06: 11 tracked changes across Agent Mode, Collaboration, Model Support…'
+machine_hash: c96e4c2a7b00f8ef83f9e9b5b84020ebddbb7e72131f0c835fff2a7131d9a4d8
 product: cursor
 product_name: Cursor
 record:
@@ -52,6 +52,6 @@ Tracked 11 cards from 24 candidate lines; 1 line pending review.
 - [[Changes/Cursor/2025-08-06-sending-messages-while-cursor-is-working-now-does-a-better-job-of-steering-the-a|More Agent steerability]] · Agent Mode · Launch
 - [[Changes/Cursor/2025-08-06-1-4-5-improved-performance|1.4.5: Improved performance]] · Reliability and Performance
 - [[Changes/Cursor/2025-08-06-ai-code-tracking-api-get-commit-level-visibility-into-ai-usage-and-accepted-chan|AI code tracking API]] · Collaboration
-- [[Changes/Cursor/2025-08-06-admin-api-for-blocklists-block-specific-files-or-directories-from-being-indexed|Admin API for blocklists]] · Context Window
 - [[Changes/Cursor/2025-08-06-member-exports-export-all-workspace-members-to-csv-from-the-dashboard|Member exports: Export all workspace members to CSV from the dashboard]] · Other changes
+- [[Changes/Cursor/2025-08-06-admin-api-for-blocklists-block-specific-files-or-directories-from-being-indexed|Admin API for blocklists]] · Other changes
 <!-- chronolog:end -->

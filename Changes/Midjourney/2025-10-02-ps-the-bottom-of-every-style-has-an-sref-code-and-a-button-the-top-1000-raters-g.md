@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: f0f766b1cb8ce57d94b33df41ee0020f9a8e4696fd4ae7b505f1b52222392e92
+machine_hash: 72445e4a32f4d210f4f34306f3f7e07898f7668dd996961c0fe63c2d2fb0ae84
 product: midjourney
 product_name: Midjourney
 record:
@@ -62,6 +62,8 @@ type: change
 # PS: The bottom of every style has an --sref code and a ❤️ button
 
 **Midjourney** · 2025-10-02 · [[Themes/memory|Memory and Personalization]] · [Official source](https://updates.midjourney.com/style-ranking/) · from [[Releases/Midjourney/midjourney-2025-10-02-https-updates-midjourney-com-style-ranking-e632541d|Style ranking]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,7 +88,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-20 · ChatGPT · [[Changes/ChatGPT/2023-07-20-we-re-starting-to-roll-out-custom-instructions-giving-you-more-control-over-chat-37833c|Custom instructions are rolling out in beta]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-20 · ChatGPT · [[Changes/ChatGPT/2023-07-20-we-re-starting-to-roll-out-custom-instructions-giving-you-more-control-over-chat-37833c|Custom instructions are rolling out in beta]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

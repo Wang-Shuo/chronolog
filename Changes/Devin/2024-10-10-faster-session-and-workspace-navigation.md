@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 028ae2b9fb2cad0104cb1800abaf169c70ae61e8d9372954938c959540f72d67
+machine_hash: 99c3576e3d41780bd196356ad4129b950145e63ff5fc7346f41221564f63afea
 product: devin
 product_name: Devin
 record:
@@ -71,6 +71,8 @@ type: change
 # Faster session and workspace navigation
 
 **Devin** · 2024-10-10 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://docs.devin.ai/release-notes/2024) · from [[Releases/Devin/devin-2024-10-10-2024-10-10-6384ccbd|Devin updates — 2024-10-10]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -97,7 +99,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

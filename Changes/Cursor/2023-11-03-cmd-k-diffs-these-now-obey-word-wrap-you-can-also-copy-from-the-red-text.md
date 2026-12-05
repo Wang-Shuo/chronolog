@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 99ba16da0cbf32c811c323aec648690de1656adf85a54879b3b04f3f9b4d3d4a
+machine_hash: 919fb994a4a062efcbd799bc6c286c80ec40cc6a2017eb98c17ec13c0c876dc7
 product: cursor
 product_name: Cursor
 record:
@@ -41,11 +41,12 @@ record:
   title: 'Cmd-K diffs: these now obey word-wrap!'
   type: change
 related_changes:
+- '[[Changes/Raycast/2023-10-18-misc-you-can-now-customize-the-path-environment-variable-passed-when-launching-a|Misc
+  : You can now customize the PATH environment variable passed when launching…]]'
 - '[[Changes/Aider/2023-10-29-2-editor-experience-changes-in-v0-16-0|2 Editor Experience
   changes in v0.16.0]]'
 - '[[Changes/Aider/2023-10-31-2-editor-experience-changes-in-v0-16-1|2 Editor Experience
   changes in v0.16.1]]'
-- '[[Changes/Raycast/2023-11-02-smarter-quick-ai|Smarter Quick AI]]'
 source_release: '[[Releases/Cursor/cursor-2023-11-03-0-14-0-https-cursor-com-changelog-0-14-0-45a47acf|cursor-2023-11-03-0-14-0-https-cursor-com-changelog-0-14-0-45a47acf]]'
 source_type: cursor_changelog
 theme: editor-experience
@@ -57,6 +58,8 @@ type: change
 # Cmd-K diffs: these now obey word-wrap!
 
 **Cursor** · 2023-11-03 · [[Themes/editor-experience|Editor Experience]] · [Official source](https://cursor.com/changelog/0-14-0) · from [[Releases/Cursor/cursor-2023-11-03-0-14-0-https-cursor-com-changelog-0-14-0-45a47acf|Pro++, Word-wrapping diffs, and more]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -77,14 +80,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Editor Experience
 
-- Earlier: 2023-11-02 · Raycast · [[Changes/Raycast/2023-11-02-smarter-quick-ai|Smarter Quick AI]]
+- Earlier: 2023-10-31 · Aider · [[Changes/Aider/2023-10-31-2-editor-experience-changes-in-v0-16-1|2 Editor Experience changes in v0.16.1]]
 - Later: 2023-11-06 · Dify · [[Changes/Dify/2023-11-06-chore-deps-bump-word-wrap-from-1-2-3-to-1-2-5-in-web-by-dependabot-in-https-gith|chore(deps): bump word-wrap from 1.2.3 to 1.2.5 in /web]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

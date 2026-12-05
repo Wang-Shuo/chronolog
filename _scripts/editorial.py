@@ -1,5 +1,8 @@
 """Cited editorial narratives, activated only when their evidence is in the run."""
 from pathlib import Path
+from datetime import date
+import hashlib
+import json
 import re
 from typing import Any
 from urllib.parse import urlsplit
@@ -8,7 +11,11 @@ from _scripts.common import read_yaml
 
 def load_editorial(root: Path) -> dict[str, Any]:
     path = root / '_scripts/editorial.yaml'
-    return read_yaml(path) if path.exists() else {}
+    editorial = read_yaml(path) if path.exists() else {}
+    reviews = root / '_scripts/capability_reviews.yaml'
+    if reviews.exists():
+        editorial['key_moments'] = (read_yaml(reviews) or {}).get('themes', {})
+    return editorial
 
 
 def attach_editorial(analysis: dict, releases: list[dict], editorial: dict) -> None:
@@ -61,35 +68,83 @@ def theme_narratives(editorial: dict, releases: list[dict]) -> tuple[dict[str, s
 
 KEY_MOMENT_UNKNOWN = 'not an active card of this theme; ignored'
 KEY_MOMENT_DUPLICATE = 'listed more than once; later entries ignored'
-KEY_MOMENT_NOT_A_LIST = 'key_moments entry must be a list of card ids; ignored'
+KEY_MOMENT_NOT_A_LIST = 'key_moments entry must be a list of evidence reviews; ignored'
+KEY_MOMENT_UNVERIFIED = 'missing, incomplete, or stale capability evidence review; not shown'
 
 
-def key_moments(editorial: dict, cards: list[dict]) -> tuple[dict[str, list[str]], list[dict[str, str]]]:
-    """Validated editorial ``key_moments`` (``{theme: [card_id, ...]}``, optional).
+def evidence_fingerprint(card: dict) -> str:
+    """Bind an editorial judgment to its exact dated evidence and theme.
 
-    A listed id must name an active card of that theme; unknown ids and repeats are
-    dropped and returned as warnings (the pipeline records them in the run manifest as
-    ``editorial_warnings``; they never block a run). A theme whose list keeps no id
-    falls back to the auto-selected key moments.
+    A changed quote, source, date, or classification must be reviewed again. Titles
+    are presentation and may change without changing the underlying claim.
+    """
+    value = {key: card.get(key) for key in
+             ('card_id', 'product', 'theme', 'date', 'source_release', 'evidence')}
+    return hashlib.sha256(json.dumps(value, sort_keys=True, ensure_ascii=False,
+                                    separators=(',', ':')).encode()).hexdigest()
+
+
+def review_matches_card(review: dict, card: dict) -> bool:
+    if not isinstance(review, dict) or review.get('status') != 'reviewed':
+        return False
+    if card.get('kind') in {'digest', 'fix'} or card.get('theme') == 'uncategorized':
+        return False
+    fields = ('capability', 'scope', 'reviewer', 'reviewed_on', 'announcement_date',
+              'source_url', 'quote', 'evidence_sha256')
+    if any(not isinstance(review.get(key), str) or not review[key].strip() for key in fields):
+        return False
+    try:
+        if date.fromisoformat(review['reviewed_on']) < date.fromisoformat(review['announcement_date']):
+            return False
+    except ValueError:
+        return False
+    return (review.get('card_id') == card.get('card_id')
+            and review['announcement_date'] == card.get('date')
+            and review['evidence_sha256'] == evidence_fingerprint(card)
+            and len(review['quote'].strip()) >= 20
+            and any(review['source_url'] == evidence.get('source_release')
+                    and review['quote'] in evidence.get('quote', '')
+                    for evidence in card.get('evidence', [])))
+
+
+def key_moments(editorial: dict, cards: list[dict], releases: list[dict] | None = None
+                ) -> tuple[dict[str, list[dict]], list[dict[str, str]]]:
+    """Only reviewed capability evidence enters the research comparison.
+
+    Missing/stale reviews are omitted with a manifest warning, with no automatic
+    fallback. Release identity, date and official URL must agree with the archive.
+    A bare legacy card id is a selection, not an evidence review.
     """
     spec = editorial.get('key_moments') or {}
-    themes_of = {str(card['card_id']): card['theme'] for card in cards}
-    curated: dict[str, list[str]] = {}
+    by_id = {str(card['card_id']): card for card in cards}
+    release_by_id = {r['release_id']: r for r in releases or []}
+    curated: dict[str, list[dict]] = {}
     warnings: list[dict[str, str]] = []
     if not isinstance(spec, dict):
         return {}, [{'theme': '', 'card_id': '', 'reason': KEY_MOMENT_NOT_A_LIST}]
-    for theme, ids in spec.items():
-        if not isinstance(ids, list):
+    for theme, reviews in spec.items():
+        if not isinstance(reviews, list):
             warnings.append({'theme': str(theme), 'card_id': '', 'reason': KEY_MOMENT_NOT_A_LIST})
             continue
-        kept: list[str] = []
-        for card_id in map(str, ids):
-            if themes_of.get(card_id) != theme:
+        kept: list[dict] = []
+        seen = set()
+        for review in reviews:
+            card_id = str(review.get('card_id', '')) if isinstance(review, dict) else str(review)
+            card = by_id.get(card_id, {})
+            release = release_by_id.get(card.get('source_release'), {})
+            if card.get('theme') != theme:
                 warnings.append({'theme': str(theme), 'card_id': card_id, 'reason': KEY_MOMENT_UNKNOWN})
-            elif card_id in kept:
+            elif card_id in seen:
                 warnings.append({'theme': str(theme), 'card_id': card_id, 'reason': KEY_MOMENT_DUPLICATE})
+            elif (not review_matches_card(review, card)
+                  or release.get('product') != card.get('product')
+                  or release.get('date') != card.get('date')
+                  or release.get('source_url') != review.get('source_url')
+                  or urlsplit(review['source_url']).scheme != 'https'):
+                warnings.append({'theme': str(theme), 'card_id': card_id, 'reason': KEY_MOMENT_UNVERIFIED})
             else:
-                kept.append(card_id)
+                kept.append(review)
+                seen.add(card_id)
         if kept:
             curated[str(theme)] = kept
     return curated, warnings

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 91d7b61ddec534a6e7c6b707f655058f7f47e4bd26b6b92248cf4215c659f538
+machine_hash: 98b48b33f861584d4b2439fb29b89a4539f0a6e4c5b20d73d47ad7e828197b8f
 product: raycast
 product_name: Raycast
 record:
@@ -60,6 +60,8 @@ type: change
 # 2 Apps and Integrations changes in Raycast macos-v1 1.40.0
 
 **Raycast** · 2022-09-28 · [[Themes/apps-integrations|Apps and Integrations]] · Digest · [Official source](https://www.raycast.com/changelog/macos-v1/1-40-0) · from [[Releases/Raycast/raycast-2022-09-28-macos-v1-1-40-0-22c8b088|Raycast macos-v1 1.40.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -77,7 +79,7 @@ Source: https://www.raycast.com/changelog/macos-v1/1-40-0
 
 - [[Changes/Raycast/2022-09-28-you-can-now-disable-the-show-events-in-menu-bar-preference-by-dragging-the-calen|Disable the Show events in menu bar preference by dragging the Calendar Events Menu…]] · Interface Experience
 - [[Changes/Raycast/2022-09-28-improved-calculator|Improved Calculator]] · Reliability and Performance
-- [[Changes/Raycast/2022-09-28-root-search-search-index-is-partially-rebuilt-after-each-triggered-search-result|Root Search : Search index is partially rebuilt after each triggered search result]] · Search and Browsing
+- [[Changes/Raycast/2022-09-28-root-search-search-index-is-partially-rebuilt-after-each-triggered-search-result|Root Search : Search index is partially rebuilt after each triggered search result]] · Interface Experience
 - [[Changes/Raycast/2022-09-28-lightsaber-we-have-temporarily-removed-the-lightsaber-command|Lightsaber: We have temporarily removed the Lightsaber command]] · Developer Workflow
 - [[Changes/Raycast/2022-09-28-8-other-changes-in-raycast-macos-v1-1-40-0|8 other changes in Raycast macos-v1 1.40.0]] · Other changes
 <!-- chronolog:end -->
@@ -92,7 +94,7 @@ Source: https://www.raycast.com/changelog/macos-v1/1-40-0
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

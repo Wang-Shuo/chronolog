@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 6928f6f66b1a29e6c65eba0a183b42196195e4f7aa0dc6f75523eb4c077e246b
+machine_hash: 3dfb31092ede0af0a1f6441577f091d858617e5fde8149a8677015ce4a775215
 product: v0
 product_name: v0
 record:
@@ -61,6 +61,8 @@ type: change
 # Custom Instructions
 
 **v0** · 2025-10-06 · [[Themes/memory|Memory and Personalization]] · Launch · [Official source](https://v0.app/changelog#2025-10-06-custom-instructions) · from [[Releases/v0/v0-2025-10-06-2025-10-06-custom-instructions-f8946da3|Custom Instructions]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -83,7 +85,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-20 · ChatGPT · [[Changes/ChatGPT/2023-07-20-we-re-starting-to-roll-out-custom-instructions-giving-you-more-control-over-chat-37833c|Custom instructions are rolling out in beta]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-20 · ChatGPT · [[Changes/ChatGPT/2023-07-20-we-re-starting-to-roll-out-custom-instructions-giving-you-more-control-over-chat-37833c|Custom instructions are rolling out in beta]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 432492a1fbb956e83b2467fc838a4af94fe630b19e61c270f1909316f74b905d
+machine_hash: d50a6c7d31ce5b6630d653119b59b81f63ca5329abb7b2fe21a0dc05c2558195
 product: lovable
 product_name: Lovable
 record:
@@ -50,10 +50,10 @@ record:
   title: Default design templates (Business and Enterprise)
   type: change
 related_changes:
-- '[[Changes/Microsoft 365 Copilot/2026-01-27-copilot-icon-visibility-in-microsoft-edge-web-microsoft-365-copilot-chat|Copilot
-  icon visibility in Microsoft Edge Web (Microsoft 365 Copilot Chat)]]'
 - '[[Changes/Gemini CLI/2026-01-28-feat-admin-implement-admin-controls-polling-and-restart-prompt-by-skeshive-in-ht|feat(admin):
   implement admin controls polling and restart prompt]]'
+- '[[Changes/Windsurf/2026-01-30-admins-can-now-set-a-default-model-that-applies-to-all-team-members-when-they-fi|Admins
+  can now set a default model that applies to all team members when they first…]]'
 - '[[Changes/Dify/2026-02-03-2-enterprise-and-administration-changes-in-1-12-0|2 Enterprise
   and Administration changes in 1.12.0]]'
 source_release: '[[Releases/Lovable/lovable-2026-02-05-2026-02-05-46bfa67d|lovable-2026-02-05-2026-02-05-46bfa67d]]'
@@ -67,6 +67,8 @@ type: change
 # Default design templates (Business and Enterprise)
 
 **Lovable** · 2026-02-05 · [[Themes/enterprise-admin|Enterprise and Administration]] · Launch · [Official source](https://docs.lovable.dev/changelog) · from [[Releases/Lovable/lovable-2026-02-05-2026-02-05-46bfa67d|Lovable updates — 2026-02-05]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -96,13 +98,13 @@ type: change
 ## Nearby in Enterprise and Administration
 
 - Earlier: 2026-02-03 · Dify · [[Changes/Dify/2026-02-03-2-enterprise-and-administration-changes-in-1-12-0|2 Enterprise and Administration changes in 1.12.0]]
-- Later: 2026-02-06 · Devin · [[Changes/Devin/2026-02-06-enterprise-organization-selection|Enterprise Organization Selection]]
+- Later: 2026-02-11 · Codex CLI · [[Changes/Codex CLI/2026-02-11-enterprise-admin-requirements-can-now-restrict-web-search-modes-and-define-netwo|Enterprise/admin requirements can now restrict web search modes and define network…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
+- Earliest classified record in the tracked set (unreviewed): 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

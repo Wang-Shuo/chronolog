@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: cbe312f1e8db3b5470a1eaf0893b55a5f99ea9fb1bfc983f1689c51ac8c6e8f0
+machine_hash: f5f6a54409bd3704b7194b64202bd1abba8fd1314d60146f5eb78059883653d6
 product: cline
 product_name: Cline
 record:
@@ -58,6 +58,8 @@ type: change
 # Improved WhatsNew modal responsiveness and cleaned up redundant UI elements
 
 **Cline** · 2025-12-17 · [[Themes/reliability-performance|Reliability and Performance]] · [Official source](https://github.com/cline/cline/releases/tag/v3.44.2) · from [[Releases/Cline/cline-2025-12-17-v3-44-2-github-271127302-325aa080|v3.44.2]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -82,7 +84,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

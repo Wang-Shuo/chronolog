@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: a9c852e7e72cdd525c95bc39598b4a185f9d04fc00ddc8fe74bca071ce4bfb08
+machine_hash: dbc2e6cb1bcdbf0ff7c7da2693122fffdce386fd4a2c3b4e8ad2a869f3628d6c
 product: wispr-flow
 product_name: Wispr Flow
 record:
@@ -46,10 +46,10 @@ record:
   title: Reliability improvements (Android)
   type: change
 related_changes:
-- '[[Changes/Replit/2026-04-24-add-a-mobile-app-to-older-projects|Add a mobile app
-  to older projects]]'
-- '[[Changes/Replit/2026-04-24-preview-on-an-ios-simulator-or-android-emulator|Preview
-  on an iOS Simulator or Android Emulator]]'
+- '[[Changes/OpenCode/2026-04-23-3-mobile-and-desktop-changes-in-v1-14-22-1|3 Mobile
+  and Desktop changes in v1.14.22 + 1]]'
+- '[[Changes/Codex CLI/2026-04-24-19167-ci-add-macos-keychain-entitlements-euroelessar|♯19167
+  ci: add macOS keychain entitlements @euroelessar]]'
 - '[[Changes/Wispr Flow/2026-04-24-less-bubble-more-screen-android|Less bubble, more
   screen (Android)]]'
 source_release: '[[Releases/Wispr Flow/wispr-flow-2026-04-24-2026-04-24-4062672c|wispr-flow-2026-04-24-2026-04-24-4062672c]]'
@@ -63,6 +63,8 @@ type: change
 # Reliability improvements (Android)
 
 **Wispr Flow** · 2026-04-24 · [[Themes/mobile-desktop|Mobile and Desktop]] · Launch · [Official source](https://wisprflow.ai/whats-new#april-2026) · from [[Releases/Wispr Flow/wispr-flow-2026-04-24-2026-04-24-4062672c|Wispr Flow updates — 2026-04-24]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -76,27 +78,27 @@ type: change
 
 - [[Changes/Wispr Flow/2026-04-24-less-bubble-more-screen-android|Less bubble, more screen (Android)]] · Mobile and Desktop
 - [[Changes/Wispr Flow/2026-04-24-quick-dictation-to-notes-shortcut-ios|Quick Dictation to Notes shortcut (iOS)]] · Voice and Audio
-- [[Changes/Wispr Flow/2026-04-24-reliability-improvements-desktop|Reliability improvements (Desktop)]] · Mobile and Desktop
-- [[Changes/Wispr Flow/2026-04-24-control-how-your-transcripts-are-stored-desktop|Control how your transcripts are stored (Desktop)]] · Mobile and Desktop
+- [[Changes/Wispr Flow/2026-04-24-reliability-improvements-desktop|Reliability improvements (Desktop)]] · Account and Access
+- [[Changes/Wispr Flow/2026-04-24-control-how-your-transcripts-are-stored-desktop|Control how your transcripts are stored (Desktop)]] · Safety and Privacy
 - [[Changes/Wispr Flow/2026-04-24-cleaner-notification-tray-android|Cleaner notification tray (Android)]] · Mobile and Desktop
 - [[Changes/Wispr Flow/2026-04-24-copy-button-after-dictation-android|Copy button after dictation (Android)]] · Voice and Audio
 - [[Changes/Wispr Flow/2026-04-24-adjustable-bubble-opacity-android|Adjustable bubble opacity (Android)]] · Mobile and Desktop
 - [[Changes/Wispr Flow/2026-04-24-share-an-invite-link-to-grow-your-team-desktop|Share an invite link to grow your team (Desktop)]] · Enterprise and Administration
-- [[Changes/Wispr Flow/2026-04-24-insights-see-how-you-use-flow-desktop|Insights: see how you use Flow (Desktop)]] · Mobile and Desktop
-- [[Changes/Wispr Flow/2026-04-24-auto-cleanup-choose-how-much-flow-edits-for-you-desktop|Auto Cleanup: choose how much Flow edits for you (Desktop)]] · Mobile and Desktop
+- [[Changes/Wispr Flow/2026-04-24-insights-see-how-you-use-flow-desktop|Insights: see how you use Flow (Desktop)]] · Voice and Audio
+- [[Changes/Wispr Flow/2026-04-24-auto-cleanup-choose-how-much-flow-edits-for-you-desktop|Auto Cleanup: choose how much Flow edits for you (Desktop)]] · Voice and Audio
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Mobile and Desktop
 
-- Earlier: 2026-04-24 · Replit · [[Changes/Replit/2026-04-24-preview-on-an-ios-simulator-or-android-emulator|Preview on an iOS Simulator or Android Emulator]]
+- Earlier: 2026-04-24 · Codex CLI · [[Changes/Codex CLI/2026-04-24-19167-ci-add-macos-keychain-entitlements-euroelessar|♯19167 ci: add macOS keychain entitlements @euroelessar]]
 - Later: 2026-04-28 · OpenCode · [[Changes/OpenCode/2026-04-28-desktop-per-workspace-icon-overrides-now-stay-applied-for-subdirectories-in-the|Desktop Per-workspace icon overrides now stay applied for subdirectories in the same repo]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

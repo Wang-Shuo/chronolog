@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: eae8674cc15a9edd1966126e97c0319c65aae7df018406c1d81c6b64bff2f04a
+machine_hash: 143f4f166516db81ed186aba339a4ddb55fe00b9d97b17a13e93095187bb5cf0
 product: dify
 product_name: Dify
 record:
@@ -73,6 +73,8 @@ type: change
 # feat: add completion mode and context size options for LLM configuration
 
 **Dify** · 2025-02-07 · [[Themes/context-window|Context Window]] · [Official source](https://github.com/langgenius/dify/releases/tag/0.15.3) · from [[Releases/Dify/dify-2025-02-07-0-15-3-github-198990350-49c4f467|v0.15.3]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -103,7 +105,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

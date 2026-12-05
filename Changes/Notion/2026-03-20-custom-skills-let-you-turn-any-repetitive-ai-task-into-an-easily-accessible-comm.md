@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: change
-machine_hash: 64acde51115fc899ea95ed3e768e44fa6682eb1f11e42fb06fb7838e35ced02b
+machine_hash: 4fa65028ebcae989d6e446a3bc977345fad5b69110b52c92c59de074a86e3ace
 product: notion
 product_name: Notion
 record:
@@ -78,6 +78,8 @@ type: change
 # Custom skills for Notion AI
 
 **Notion** · 2026-03-20 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://www.notion.com/releases/2026-03-20) · from [[Releases/Notion/notion-2026-03-20-https-www-notion-com-releases-2026-03-20-9459655d|Custom skills for Notion AI]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -102,7 +104,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: fix
-machine_hash: 1d88e167c300c76655efcec76b2f379531abdf303673695b293b3ee247a857d6
+machine_hash: 6a0eea69e0f42fd64e99cc53475dd528ef0722611ee889e343734fdd0ce1e920
 product: claude-code
 product_name: Claude Code
 record:
@@ -64,6 +64,8 @@ type: change
 # [VSCode] Fixed Focus view folding away the latest to-do list, a pending question's…
 
 **Claude Code** · 2026-08-08 · [[Themes/interface-experience|Interface Experience]] · Fix · [Official source](https://github.com/anthropics/claude-code/releases/tag/v2.1.225) · from [[Releases/Claude Code/claude-code-2026-08-08-v2-1-225-github-367046190-ccb40049|v2.1.225]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -90,7 +92,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

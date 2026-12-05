@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 82029866c7cefc886a02754d365f345859d96b45f4074ace306c0b82d44ced12
+machine_hash: 4a8a5b9ae75f995754ffca0243b49c957e69eeec451f3128964de3dc7538b4f0
 product: notion
 product_name: Notion
 record:
@@ -65,6 +65,8 @@ type: change
 # Webhooks are here!
 
 **Notion** · 2025-03-26 · [[Themes/apps-integrations|Apps and Integrations]] · Launch · [Official source](https://www.notion.com/releases/2025-03-26) · from [[Releases/Notion/notion-2025-03-26-https-www-notion-com-releases-2025-03-26-3cd33458|Notion 2.49: Page verification, Notion Forms with conditional logic, and more!]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -94,7 +96,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

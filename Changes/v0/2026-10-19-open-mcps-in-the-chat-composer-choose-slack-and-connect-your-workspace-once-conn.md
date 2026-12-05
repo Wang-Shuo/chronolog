@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: bfb81bf2210bbac2ad7e726366d6c3e506030e3332eaf3977835fdf980bccc85
+machine_hash: e47a26fb4159bf004119e54f61bf692363024d452b4b4775eda665e997375615
 product: v0
 product_name: v0
 record:
@@ -63,6 +63,8 @@ type: change
 # Open + → MCPs in the chat composer, choose Slack , and connect your workspace
 
 **v0** · 2026-10-19 · [[Themes/context-window|Context Window]] · [Official source](https://v0.app/changelog#2026-10-19-slack-mcp) · from [[Releases/v0/v0-2026-10-19-2026-10-19-slack-mcp-d88c5c2f|Connect Slack to v0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -89,7 +91,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

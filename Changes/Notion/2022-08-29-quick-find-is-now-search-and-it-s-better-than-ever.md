@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 4065c6a6f892412a0343e6056a99efb0d87fc290659e37892c60c4a0e8d08dfb
+machine_hash: f9986cdd58d61285165e70c4835cfe6e0da70cfc36f0de6288e324581af46595
 product: notion
 product_name: Notion
 record:
@@ -74,6 +74,8 @@ type: change
 # “Quick find” is now “Search,” and it’s better than ever
 
 **Notion** · 2022-08-29 · [[Themes/context-window|Context Window]] · Launch · [Official source](https://www.notion.com/releases/2022-08-29) · from [[Releases/Notion/notion-2022-08-29-https-www-notion-com-releases-2022-08-29-2326b51c|Notion 2.18, now with teamspaces]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -108,7 +110,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

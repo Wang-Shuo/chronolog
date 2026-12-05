@@ -1,23 +1,23 @@
 ---
 card_id: lovable-2026-04-24-ff0ef8
 date: '2026-04-24'
-description: 'Lovable · 2026-04-24 · Mobile and Desktop: [Lovable desktop](https://docs.lovable.dev/integrations/desktop-app.md)
-  is now available as a native app for macOS…'
+description: 'Lovable · 2026-04-24 · Apps and Integrations: [Lovable desktop](https://docs.lovable.dev/integrations/desktop-app.md)
+  is now available as a native app for…'
 diffusion:
-  first_in_tracked: '[[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command
-    + R to insert a speaker label (ctrl + R on Windows)]]'
+  first_in_tracked: '[[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If
+    you have a recording with each speaker with a different microphone, or saved…]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 2721
+  lag_days: 2688
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
-  theme: mobile-desktop
+  theme: apps-integrations
   tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: expansion
-machine_hash: ec5e83657d98e07d028b41ae5686976afc231a5bd02b3c86976931716c24f00a
+machine_hash: 8061135aa0bee27a5a1cced57a8091f2250babb7b36331a1f32272f1ff8f44d2
 product: lovable
 product_name: Lovable
 record:
@@ -48,19 +48,19 @@ record:
   slug: lovable-desktop-app
   source_release: lovable-2026-04-24-2026-04-24-4062672c
   source_type: lovable_changelog
-  theme: mobile-desktop
+  theme: apps-integrations
+  theme_resolution: semantic-boundary-review-v1
   title: Lovable desktop app
   type: change
 related_changes:
-- '[[Changes/GitHub Copilot CLI/2026-04-23-tool-availability-detection-works-correctly-on-windows|Tool
-  availability detection works correctly on Windows]]'
-- '[[Changes/OpenCode/2026-04-23-3-mobile-and-desktop-changes-in-v1-14-22-1|3 Mobile
-  and Desktop changes in v1.14.22 + 1]]'
-- '[[Changes/Codex CLI/2026-04-24-19167-ci-add-macos-keychain-entitlements-euroelessar|♯19167
-  ci: add macOS keychain entitlements @euroelessar]]'
+- '[[Changes/Lovable/2026-04-24-connector-updates|Connector updates]]'
+- '[[Changes/Lovable/2026-04-24-productivity-app-connectors-google-workspace-microsoft-365|Productivity
+  app connectors: Google Workspace, Microsoft 365]]'
+- '[[Changes/Lovable/2026-04-24-chat-connectors-sentry-mcp|Chat connectors: Sentry
+  MCP]]'
 source_release: '[[Releases/Lovable/lovable-2026-04-24-2026-04-24-4062672c|lovable-2026-04-24-2026-04-24-4062672c]]'
 source_type: lovable_changelog
-theme: mobile-desktop
+theme: apps-integrations
 title: Lovable desktop app
 type: change
 ---
@@ -68,7 +68,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # Lovable desktop app
 
-**Lovable** · 2026-04-24 · [[Themes/mobile-desktop|Mobile and Desktop]] · Expansion · [Official source](https://docs.lovable.dev/changelog) · from [[Releases/Lovable/lovable-2026-04-24-2026-04-24-4062672c|Lovable updates — 2026-04-24]]
+**Lovable** · 2026-04-24 · [[Themes/apps-integrations|Apps and Integrations]] · Expansion · [Official source](https://docs.lovable.dev/changelog) · from [[Releases/Lovable/lovable-2026-04-24-2026-04-24-4062672c|Lovable updates — 2026-04-24]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -96,23 +98,23 @@ type: change
 - [[Changes/Lovable/2026-04-24-knowledge-and-content-app-connectors-fireflies-gemini-enterprise-wordpress|Knowledge and content app connectors: Fireflies, Gemini Enterprise, WordPress]] · Model Support
 - [[Changes/Lovable/2026-04-24-labs-tab-the-labs-tab-has-been-removed-from-settings-github-branch-switching-is|Labs tab. The Labs tab has been removed from settings]] · Editor Experience
 - [[Changes/Lovable/2026-04-24-productivity-app-connectors-google-workspace-microsoft-365|Productivity app connectors: Google Workspace, Microsoft 365]] · Apps and Integrations
-- [[Changes/Lovable/2026-04-24-saml-2-0-single-sign-on-for-your-apps|SAML 2.0 single sign-on for your apps]] · Apps and Integrations
+- [[Changes/Lovable/2026-04-24-saml-2-0-single-sign-on-for-your-apps|SAML 2.0 single sign-on for your apps]] · Account and Access
 - [[Changes/Lovable/2026-04-24-chat-connectors-sentry-mcp|Chat connectors: Sentry MCP]] · Apps and Integrations
 - [[Changes/Lovable/2026-04-24-workspace-provisioning|Workspace provisioning]] · Enterprise and Administration
 - [[Changes/Lovable/2026-04-24-public-project-visibility-public-project-visibility-has-been-removed-all-public|Public project visibility. Public project visibility has been removed]] · Other changes
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Mobile and Desktop
+## Nearby in Apps and Integrations
 
-- Earlier: 2026-04-24 · Codex CLI · [[Changes/Codex CLI/2026-04-24-19167-ci-add-macos-keychain-entitlements-euroelessar|♯19167 ci: add macOS keychain entitlements @euroelessar]]
-- Later: 2026-04-24 · Replit · [[Changes/Replit/2026-04-24-add-a-mobile-app-to-older-projects|Add a mobile app to older projects]]
+- Earlier: 2026-04-24 · GitHub Copilot CLI · [[Changes/GitHub Copilot CLI/2026-04-24-remote-command-shows-current-status-and-supports-remote-on-and-remote-off-to-tog|/remote command shows current status and supports /remote on and /remote off…]]
+- Later: 2026-04-24 · Open WebUI · [[Changes/Open WebUI/2026-04-24-2-apps-and-integrations-changes-in-v0-9-2|2 Apps and Integrations changes in v0.9.2]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

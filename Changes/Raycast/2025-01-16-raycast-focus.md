@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 8f2e765e556d9b8e956880703727e1ce9a952ee40fecc0a158c7858cd2430604
+machine_hash: afb7006d500b01a0d618bca500dfda16f9b2dddf2639f24a78181b81642ef5f8
 product: raycast
 product_name: Raycast
 record:
@@ -68,6 +68,8 @@ type: change
 # Raycast Focus
 
 **Raycast** · 2025-01-16 · [[Themes/context-window|Context Window]] · Launch · [Official source](https://www.raycast.com/changelog/macos-v1/1-89-0) · from [[Releases/Raycast/raycast-2025-01-16-macos-v1-1-89-0-49c789a0|Raycast macos-v1 1.89.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -95,7 +97,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

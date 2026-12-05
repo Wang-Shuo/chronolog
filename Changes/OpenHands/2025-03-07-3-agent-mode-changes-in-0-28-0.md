@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: e7c2fb00c365c98d6780c62465597ac6b7eda8f948103fcb0bac162851604660
+machine_hash: ad34a0a2ca0126993de3f0abd8d87fb322d293f0cfac2f7a6737649cb6b063a2
 product: openhands
 product_name: OpenHands
 record:
@@ -46,10 +46,9 @@ record:
   title: 3 Agent Mode changes in 0.28.0
   type: change
 related_changes:
+- '[[Changes/Replit/2025-02-28-deployment-improvements|Deployment improvements]]'
 - '[[Changes/Replit/2025-02-28-agent-v2|Agent v2]]'
 - '[[Changes/ElevenLabs/2025-03-03-agents-platform|Agents Platform]]'
-- '[[Changes/AnythingLLM/2025-03-04-new-thinking-agent-animation-ui-by-shatfield4-in-https-github-com-mintplex-labs|New
-  thinking/agent animation + UI]]'
 source_release: '[[Releases/OpenHands/openhands-2025-03-07-0-28-0-github-204383834-ab2a02bd|openhands-2025-03-07-0-28-0-github-204383834-ab2a02bd]]'
 source_type: github_releases
 theme: agent-mode
@@ -61,6 +60,8 @@ type: change
 # 3 Agent Mode changes in 0.28.0
 
 **OpenHands** · 2025-03-07 · [[Themes/agent-mode|Agent Mode]] · Digest · [Official source](https://github.com/OpenHands/OpenHands/releases/tag/0.28.0) · from [[Releases/OpenHands/openhands-2025-03-07-0-28-0-github-204383834-ab2a02bd|0.28.0 - 2025-03-07]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,14 +87,14 @@ Source: https://github.com/OpenHands/OpenHands/releases/tag/0.28.0
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Agent Mode
 
-- Earlier: 2025-03-04 · AnythingLLM · [[Changes/AnythingLLM/2025-03-04-new-thinking-agent-animation-ui-by-shatfield4-in-https-github-com-mintplex-labs|New thinking/agent animation + UI]]
+- Earlier: 2025-03-03 · ElevenLabs · [[Changes/ElevenLabs/2025-03-03-agents-platform|Agents Platform]]
 - Later: 2025-03-10 · ElevenLabs · [[Changes/ElevenLabs/2025-03-10-agents-platform|Agents Platform]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

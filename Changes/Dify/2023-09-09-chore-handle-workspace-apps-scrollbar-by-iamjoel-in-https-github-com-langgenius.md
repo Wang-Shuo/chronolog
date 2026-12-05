@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: e38433c0eb6a80c6cb6ae1475ff549679423bd44579bb3f599e575fb81d67b7c
+machine_hash: 4c6c8c0ffe298a95db958aa783893ae7004cf914beb627c25d15a7f5a37a5b7c
 product: dify
 product_name: Dify
 record:
@@ -41,8 +41,8 @@ record:
   title: 'chore: handle workspace apps scrollbar'
   type: change
 related_changes:
-- '[[Changes/Raycast/2023-08-09-root-search-improved-app-running-indicator-to-properly-differentiate-between-app|Root
-  Search : Improved app running indicator to properly differentiate between apps…]]'
+- '[[Changes/Notion/2023-08-08-new-integrations-and-integration-gallery|New integrations
+  and integration gallery]]'
 - "[[Changes/Ollama/2023-08-10-ollama-langchain-integration-https-python-langchain-com-docs-integrations-llms-o|Ollama
   \U0001F99C️\U0001F517 LangChain…]]"
 - '[[Changes/Dify/2023-08-14-add-ruby-s-sdk-implement-code-by-benjaminx-in-https-github-com-langgenius-dify-p|Add
@@ -58,6 +58,8 @@ type: change
 # chore: handle workspace apps scrollbar
 
 **Dify** · 2023-09-09 · [[Themes/apps-integrations|Apps and Integrations]] · [Official source](https://github.com/langgenius/dify/releases/tag/0.3.20) · from [[Releases/Dify/dify-2023-09-09-0-3-20-github-120522598-0f1bc894|Version 0.3.20]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -84,7 +86,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

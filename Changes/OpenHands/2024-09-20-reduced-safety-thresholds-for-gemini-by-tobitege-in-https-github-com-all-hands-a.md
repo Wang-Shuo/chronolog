@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 07e6456e1ed8279e8be6c1475509e98b2edef40b7fdfc0c94231661c1e3fbfdb
+machine_hash: e6ef59ff17302b4f1dad9938c7e516ac818d84b0982c7899b9dba18a7f97b44a
 product: openhands
 product_name: OpenHands
 record:
@@ -68,6 +68,8 @@ type: change
 # Reduced safety thresholds for Gemini
 
 **OpenHands** · 2024-09-20 · [[Themes/model-support|Model Support]] · [Official source](https://github.com/OpenHands/OpenHands/releases/tag/0.9.4) · from [[Releases/OpenHands/openhands-2024-09-20-0-9-4-github-176168688-527b3e55|0.9.4 - 2024-09-20]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -92,7 +94,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 7797dbfc47d686d9db76b297ecc2134553a94cc4e6499edfc05e8e8f201f1999
+machine_hash: 391136b38e60b2323c5290f0a33febb416cf4d74b351b99d2e50d83d3acd925f
 product: raycast
 product_name: Raycast
 record:
@@ -48,12 +48,12 @@ record:
   title: 3 Interface Experience changes in Raycast windows 2.1
   type: change
 related_changes:
-- '[[Changes/Krea/2026-09-01-open-docs-pages-in-chatgpt-claude-or-perplexity|Open
-  docs pages in ChatGPT, Claude, or Perplexity]]'
-- '[[Changes/Lovable/2026-09-01-empty-project-groups-no-longer-show-in-the-sidebar|Empty
-  project groups no longer show in the sidebar]]'
 - '[[Changes/OpenClaw/2026-09-01-3-interface-experience-changes-in-v2026-8-2|3 Interface
   Experience changes in v2026.8.2]]'
+- '[[Changes/Raycast/2026-09-01-root-search-tab-now-performs-primary-action-if-ai-or-tab-to-quick-ai-is-disabled|Root
+  Search : Tab now performs primary action if AI or Tab to Quick AI is disabled]]'
+- '[[Changes/Raycast/2026-09-01-root-search-tab-now-performs-primary-action-if-ai-or-tab-to-quick-ai-is-disabled-2c4967|Root
+  Search : Tab now performs primary action if AI or Tab to Quick AI is disabled]]'
 source_release: '[[Releases/Raycast/raycast-2026-09-01-windows-2-1-62e6c367|raycast-2026-09-01-windows-2-1-62e6c367]]'
 source_type: raycast_changelog
 theme: interface-experience
@@ -65,6 +65,8 @@ type: change
 # 3 Interface Experience changes in Raycast windows 2.1
 
 **Raycast** · 2026-09-01 · [[Themes/interface-experience|Interface Experience]] · Digest · [Official source](https://www.raycast.com/changelog/windows/2-1) · from [[Releases/Raycast/raycast-2026-09-01-windows-2-1-62e6c367|Raycast windows 2.1]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -82,7 +84,7 @@ Source: https://www.raycast.com/changelog/windows/2-1
 <!-- chronolog:begin region="context" -->
 ## Also in this release
 
-- [[Changes/Raycast/2026-09-01-root-search-tab-now-performs-primary-action-if-ai-or-tab-to-quick-ai-is-disabled|Root Search : Tab now performs primary action if AI or Tab to Quick AI is disabled]] · Editor Experience
+- [[Changes/Raycast/2026-09-01-root-search-tab-now-performs-primary-action-if-ai-or-tab-to-quick-ai-is-disabled|Root Search : Tab now performs primary action if AI or Tab to Quick AI is disabled]] · Interface Experience
 - [[Changes/Raycast/2026-09-01-your-favorite-emojis-are-now-just-a-away-type-followed-by-an-emoji-name-to-open|Your favorite emojis are now just a : away]] · Interface Experience
 - [[Changes/Raycast/2026-09-01-extensions-restored-raycast-api-1-x-compatibility|Extensions : Restored @raycast/api 1.x compatibility]] · Apps and Integrations
 - [[Changes/Raycast/2026-09-01-6-other-changes-in-raycast-windows-2-1|6 other changes in Raycast windows 2.1]] · Other changes
@@ -91,14 +93,14 @@ Source: https://www.raycast.com/changelog/windows/2-1
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Interface Experience
 
-- Earlier: 2026-09-01 · OpenClaw · [[Changes/OpenClaw/2026-09-01-3-interface-experience-changes-in-v2026-8-2|3 Interface Experience changes in v2026.8.2]]
+- Earlier: 2026-09-01 · Raycast · [[Changes/Raycast/2026-09-01-root-search-tab-now-performs-primary-action-if-ai-or-tab-to-quick-ai-is-disabled-2c4967|Root Search : Tab now performs primary action if AI or Tab to Quick AI is disabled]]
 - Later: 2026-09-01 · Raycast · [[Changes/Raycast/2026-09-01-3-interface-experience-changes-in-raycast-macos-2-1|3 Interface Experience changes in Raycast macos 2.1]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: e86bb4e9b7d5b54a55dfc8403cb89e9f7fb9645839c209270491b8f98539d2e7
+machine_hash: a123c0b3f617adad144fa9485e07cdf75374173487e32eeb60b751b39689cd5e
 product: raycast
 product_name: Raycast
 record:
@@ -41,9 +41,10 @@ record:
   title: 'Application Hotkey : improved the behavior for minimized applications'
   type: change
 related_changes:
-- '[[Changes/Descript/2024-01-22-animation-curve-presets|Animation Curve Presets]]'
 - '[[Changes/Dify/2024-01-24-for-ease-of-use-tools-has-been-relocated-to-the-main-product-menu-centralizing-c|For
   ease of use, "Tools" has been relocated to the main product menu, centralizing…]]'
+- '[[Changes/Raycast/2024-01-24-another-new-action-this-time-to-disable-commands-from-the-root-search-search-for|Another
+  new action, this time to disable commands from the root search]]'
 - '[[Changes/Cursor/2024-02-02-you-can-now-drag-images-into-the-command-k-prompt-bar|Drag
   images into the Command-K prompt bar!]]'
 source_release: '[[Releases/Raycast/raycast-2024-02-07-macos-v1-1-67-0-eb45e8f0|raycast-2024-02-07-macos-v1-1-67-0-eb45e8f0]]'
@@ -57,6 +58,8 @@ type: change
 # Application Hotkey : improved the behavior for minimized applications
 
 **Raycast** · 2024-02-07 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://www.raycast.com/changelog/macos-v1/1-67-0) · from [[Releases/Raycast/raycast-2024-02-07-macos-v1-1-67-0-eb45e8f0|Raycast macos-v1 1.67.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -82,7 +85,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 675d40d59b2c130e08bdbb7d33f7749abb098dc0fc5d3bb37eb2ac3ff1150a56
+machine_hash: 4dba30969623d8f86bcfd914a10e6b4f39f2298933188da733e4da56749b8ed9
 product: replit
 product_name: Replit
 record:
@@ -60,6 +60,8 @@ type: change
 # Python run performance improvements
 
 **Replit** · 2025-06-20 · [[Themes/reliability-performance|Reliability and Performance]] · Launch · [Official source](https://docs.replit.com/updates/2025/06/20/changelog) · from [[Releases/Replit/replit-2025-06-20-2025-06-20-5f136b4d|Replit updates — 2025-06-20]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,7 +88,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

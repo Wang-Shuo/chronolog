@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: change
-machine_hash: 81ab1a3d661480747b8f5926df94af07b6130bec98ea8ef23c425b47107fb3f6
+machine_hash: 7528f449b1f4c63a2e4e4aebc23a59a181541a110a07cdabebd9f50bbe6d040d
 product: kimi-code
 product_name: Kimi Code
 record:
@@ -76,6 +76,8 @@ type: change
 # Have context-compaction notes capture a forward plan for the remaining work
 
 **Kimi Code** · 2026-07-03 · [[Themes/context-window|Context Window]] · [Official source](https://github.com/MoonshotAI/kimi-code/blob/main/docs/en/release-notes/changelog.md) · from [[Releases/Kimi Code/kimi-code-2026-07-03-0-22-2-40f69b2e|Kimi Code 0.22.2 (2026-07-03)]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -104,7 +106,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 41b19c7754ebc4a66ee552e42aee29bf95cd7e4d792afdfd98be355ce8c4946f
+machine_hash: 0462232314ea250b5d7442bb826e147199c448c52307c410bef49fd96e6ff5f5
 product: windsurf
 product_name: Windsurf
 record:
@@ -60,6 +60,8 @@ type: change
 # Improvements to Windsurf Tab
 
 **Windsurf** · 2025-04-02 · [[Themes/editor-experience|Editor Experience]] · [Official source](https://docs.devin.ai/desktop/changelog#v1-6-1) · from [[Releases/Windsurf/windsurf-2025-04-02-v1-6-1-9d892c6f|v1.6.1]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -75,7 +77,7 @@ type: change
 
 - [[Changes/Windsurf/2025-04-02-improvements-to-memories|Improvements to Memories]] · Memory and Personalization
 - [[Changes/Windsurf/2025-04-02-commit-message-generation-beta|Commit Message Generation (Beta)]] · Developer Workflow
-- [[Changes/Windsurf/2025-04-02-misc|Misc]] · Apps and Integrations
+- [[Changes/Windsurf/2025-04-02-misc|Misc]] · Other changes
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
@@ -88,7 +90,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

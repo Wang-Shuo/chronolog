@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: bb2d557b96056ae0791381c091471d0ddecdf62857d71f79601210a7ba4f43ac
+machine_hash: 2d83e789786a7172e29cc1a9aea47576f76a13470198fd4f96cc27e709ca5f3a
 product: raycast
 product_name: Raycast
 record:
@@ -41,6 +41,12 @@ record:
   source_release: raycast-2026-06-24-windows-0-66-30683fde
   source_type: raycast_changelog
   theme: model-support
+  theme_review:
+    rationale: The archived excerpt supports this product/theme scope.
+    reviewed_on: '2026-11-10'
+    reviewer: Codex · archived-evidence semantic review
+    source_sha256: 4bb7f582c55598666cd6b669469096d05f924b9069307906f264e53720ad1bc0
+    theme: model-support
   title: 'AI Chat : When switching models, an info card now pops up with a brief description…'
   type: change
 related_changes:
@@ -61,6 +67,8 @@ type: change
 # AI Chat : When switching models, an info card now pops up with a brief description…
 
 **Raycast** · 2026-06-24 · [[Themes/model-support|Model Support]] · [Official source](https://www.raycast.com/changelog/windows/0-66) · from [[Releases/Raycast/raycast-2026-06-24-windows-0-66-30683fde|Raycast windows 0.66]]
+
+Theme classification reviewed: 2026-11-10 · Codex · archived-evidence semantic review. This is not a capability launch-date review.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -90,7 +98,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

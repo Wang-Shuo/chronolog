@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: b39b20fa9facad1fc59ba06d2f6b4a5b86dfce3b781d9050a9b0cc9c5c2c3219
+machine_hash: 2f44aeaa6151a3579c48600f1ffebca4e4c44398b46d9d196f28dd28f3d13541
 product: synthesia
 product_name: Synthesia
 record:
@@ -61,6 +61,8 @@ type: change
 # Improve videos created by Assistant with curated b-roll
 
 **Synthesia** · 2026-09-15 · [[Themes/multimodal|Multimodal Input]] · [Official source](https://www.synthesia.io/updates/improve-videos-created-by-assistant-with-curated-b-roll) · from [[Releases/Synthesia/synthesia-2026-09-15-https-www-synthesia-io-updates-improve-videos-created-by-assista-4db2877a|Improve videos created by Assistant with curated b-roll]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -83,7 +85,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: launch
-machine_hash: f7f76dfe16353fb86e1cf4cfc9b1809ae82869cddc73f67873f65bcc2be34f9b
+machine_hash: 72126af64d1b7ed4ae1847e21024c8bf77c122700def9122dd02e4d20c3d0215
 product: replit
 product_name: Replit
 record:
@@ -47,12 +47,12 @@ record:
   title: Ask for inline charts
   type: change
 related_changes:
+- '[[Changes/OpenHands/2026-08-13-chore-enforce-typed-openhands-typescript-client-for-agent-server-api-calls-no-ad|chore:
+  enforce typed @openhands/typescript-client for agent-server API calls…]]'
 - '[[Changes/Claude Code/2026-08-14-improved-claude-self-hosted-runner-session-start-time-the-session-branch-is-now|Improved
   claude self-hosted-runner session start time]]'
 - '[[Changes/Ollama/2026-08-14-2-agent-mode-changes-in-v0-32-11|2 Agent Mode changes
   in v0.32.11]]'
-- '[[Changes/Ollama/2026-08-14-this-release-adds-the-support-of-qwen-3-8-27b-https-ollama-com-library-qwen3-8-q|Ollama
-  adds the support of Qwen 3.8 27B((source link)]]'
 source_release: '[[Releases/Replit/replit-2026-08-14-2026-08-14-e5550355|replit-2026-08-14-2026-08-14-e5550355]]'
 source_type: replit_changelog
 theme: agent-mode
@@ -64,6 +64,8 @@ type: change
 # Ask for inline charts
 
 **Replit** · 2026-08-14 · [[Themes/agent-mode|Agent Mode]] · Launch · [Official source](https://docs.replit.com/updates/2026/08/14/changelog) · from [[Releases/Replit/replit-2026-08-14-2026-08-14-e5550355|Replit updates — 2026-08-14]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -88,14 +90,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Agent Mode
 
-- Earlier: 2026-08-14 · Ollama · [[Changes/Ollama/2026-08-14-this-release-adds-the-support-of-qwen-3-8-27b-https-ollama-com-library-qwen3-8-q|Ollama adds the support of Qwen 3.8 27B((source link)]]
+- Earlier: 2026-08-14 · Ollama · [[Changes/Ollama/2026-08-14-2-agent-mode-changes-in-v0-32-11|2 Agent Mode changes in v0.32.11]]
 - Later: 2026-08-14 · v0 · [[Changes/v0/2026-08-14-the-paused-agent-timeout-card-shows-resuming-and-resumed-states|The paused-agent timeout card shows Resuming and Resumed states]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 410675b24b6da7895a72db7794c79f7fe4adefdca8f7916d7e792eb4b340384d
+machine_hash: f1d0b9350221fcb337d883ca1a640805e197cac11fe3f46a9c93f80b3c633fe9
 product: cline
 product_name: Cline
 record:
@@ -42,10 +42,10 @@ record:
   title: Add SAP AI Core support for additional hosted models
   type: change
 related_changes:
-- '[[Changes/Cursor/2026-05-18-it-s-a-substantial-improvement-in-intelligence-and-behavior-over-composer-2-it-i|It''s
-  a substantial improvement in intelligence and behavior over Composer 2]]'
 - '[[Changes/Lovable/2026-05-18-lovable-ai-models-for-app-features|Lovable AI models
   for app features]]'
+- '[[Changes/Lovable/2026-05-18-tanstack-start-is-now-the-default-for-new-apps|TanStack
+  Start is now the default for new apps]]'
 - '[[Changes/Claude Code/2026-05-19-resumed-sessions-now-keep-the-model-they-were-using-instead-of-picking-up-anothe|Resumed
   sessions now keep the model they were using instead of picking up another…]]'
 source_release: '[[Releases/Cline/cline-2026-05-19-v3-84-0-github-325191933-76f45c64|cline-2026-05-19-v3-84-0-github-325191933-76f45c64]]'
@@ -59,6 +59,8 @@ type: change
 # Add SAP AI Core support for additional hosted models
 
 **Cline** · 2026-05-19 · [[Themes/model-support|Model Support]] · [Official source](https://github.com/cline/cline/releases/tag/v3.84.0) · from [[Releases/Cline/cline-2026-05-19-v3-84-0-github-325191933-76f45c64|v3.84.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -84,7 +86,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

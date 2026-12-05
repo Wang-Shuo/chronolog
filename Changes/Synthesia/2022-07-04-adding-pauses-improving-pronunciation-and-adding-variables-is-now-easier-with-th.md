@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 0fbf534ee74f6fba0ed7d075c113e798817d1fc8edadd08d7ec39000393cbc3b
+machine_hash: 0da9ca18ba19cc345d1bd508268e14b1184ac6883b173314afbd6c191776ae65
 product: synthesia
 product_name: Synthesia
 record:
@@ -52,8 +52,8 @@ record:
   title: Script context menu
   type: change
 related_changes:
-- '[[Changes/Raycast/2021-04-28-root-search-when-you-have-multiple-apps-with-the-same-name-in-different-paths-we|Root
-  Search : When you have multiple apps with the same name in different paths, we…]]'
+- '[[Changes/Raycast/2021-04-06-calculator-is-more-context-aware-in-that-it-will-not-just-pop-up-whenever-you-en|Calculator
+  is more context-aware in that it will not just pop up whenever you enter…]]'
 - '[[Changes/Raycast/2021-08-25-contacts-added-name-to-the-action-panel-for-more-context|Contacts:
   Added name to the Action Panel for more context]]'
 - '[[Changes/Synthesia/2021-11-18-you-can-now-right-click-on-any-canvas-element-slides-or-image-and-select-from-th|Context
@@ -69,6 +69,8 @@ type: change
 # Script context menu
 
 **Synthesia** · 2022-07-04 · [[Themes/context-window|Context Window]] · [Official source](https://www.synthesia.io/updates/script-context-menu) · from [[Releases/Synthesia/synthesia-2022-07-04-https-www-synthesia-io-updates-script-context-menu-7455a4db|Script context menu]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -91,7 +93,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

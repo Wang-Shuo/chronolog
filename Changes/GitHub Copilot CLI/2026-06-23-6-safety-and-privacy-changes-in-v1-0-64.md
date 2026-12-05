@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 6cb2a136026ae3058f418741d5371894ff774ade0526d733be84ab2213ab5639
+machine_hash: 8b3f15ca11f9c035c203da96b1c08a396a9547dc7859532d19a9a790a3d8f3f4
 product: github-copilot-cli
 product_name: GitHub Copilot CLI
 record:
@@ -52,8 +52,8 @@ record:
   title: 6 Safety and Privacy changes in v1.0.64
   type: change
 related_changes:
-- '[[Changes/Google Antigravity/2026-06-22-fixed-agent-permission-issue-fixed-the-bug-where-changes-to-the-agent-security-m|Fixed
-  Agent Permission Issue]]'
+- '[[Changes/Google Antigravity/2026-06-22-new-entries-in-the-sensitive-paths-list-vscode-and-cache-are-now-recognized-as-s|New
+  entries in the sensitive paths list]]'
 - '[[Changes/Google Antigravity/2026-06-22-model-quota-screen-and-agent-security-fixes|Model
   quota screen and agent security fixes]]'
 - '[[Changes/Claude Code/2026-06-23-2-safety-and-privacy-changes-in-v2-1-187|2 Safety
@@ -69,6 +69,8 @@ type: change
 # 6 Safety and Privacy changes in v1.0.64
 
 **GitHub Copilot CLI** · 2026-06-23 · [[Themes/safety-privacy|Safety and Privacy]] · Digest · [Official source](https://github.com/github/copilot-cli/releases/tag/v1.0.64) · from [[Releases/GitHub Copilot CLI/github-copilot-cli-2026-06-23-v1-0-64-github-343650012-6d4aa4bd|1.0.64]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -121,7 +123,7 @@ Source: https://github.com/github/copilot-cli/releases/tag/v1.0.64
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 6f7c0c8356911e9849e18c2bf518a3279bf064b8e4056bb4ae140a9365d3a7df
+machine_hash: 430e92ec7b5761a6db3732ec0d2831c05872bcb0c9840cee4c41c349cf71bfc6
 product: descript
 product_name: Descript
 record:
@@ -67,6 +67,8 @@ type: change
 # Video player with interactive transcript + Slack integration
 
 **Descript** · 2021-10-07 · [[Themes/apps-integrations|Apps and Integrations]] · Launch · [Official source](https://feedback.descript.com/changelog/version-24-release) · from [[Releases/Descript/descript-2021-10-07-6390c9cd4a4a0d64fa56472c-f35f9385|Version 24 Release]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -97,7 +99,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 6680c0b65fa8703ae8a51fd7543f62c0b4cca5a596951e8863e5c1a6d7c58a21
+machine_hash: dcb57ae227490f27576eaeadda03cc85b46cdfeec118adb3bd15475d847b5a2e
 product: synthesia
 product_name: Synthesia
 record:
@@ -60,6 +60,8 @@ type: change
 # Duplicate videos across accounts
 
 **Synthesia** · 2021-08-26 · [[Themes/collaboration|Collaboration]] · [Official source](https://www.synthesia.io/updates/duplicate-videos-across-accounts) · from [[Releases/Synthesia/synthesia-2021-08-26-https-www-synthesia-io-updates-duplicate-videos-across-accounts-a79fd925|Duplicate videos across accounts]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -82,7 +84,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
+- Earliest classified record in the tracked set (unreviewed): 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

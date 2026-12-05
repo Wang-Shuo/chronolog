@@ -1,24 +1,24 @@
 ---
 card_id: open-webui-2024-12-25-da625a
 date: '2024-12-25'
-description: "Open WebUI · 2024-12-25 · Interface Experience: **\U0001F4F8 Quick Screen
+description: "Open WebUI · 2024-12-25 · Multimodal Input: **\U0001F4F8 Quick Screen
   Capture Button**: Effortlessly capture your screen with a single click from the
-  message input…"
+  message input menu."
 diffusion:
-  first_in_tracked: '[[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed
-    Sidebar]]'
+  first_in_tracked: '[[Changes/Descript/2018-11-16-descript-now-supports-video|Video
+    Playback]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 2082
+  lag_days: 2231
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
-  theme: interface-experience
+  theme: multimodal
   tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 0bfc269947bb6532d753a60bf9b7d11ec3e271725520878ded50d5006020d03c
+machine_hash: 9dc09d6a386dcff2df46beb0005e1dcfd9b5a1383bdd4524450f6377e3c38832
 product: open-webui
 product_name: Open WebUI
 record:
@@ -39,18 +39,26 @@ record:
   slug: quick-screen-capture-button-effortlessly-capture-your-screen-with-a-single-click
   source_release: open-webui-2024-12-25-v0-5-0-github-192314599-7712f16c
   source_type: github_releases
-  theme: interface-experience
+  theme: multimodal
+  theme_resolution: evidence-bound-semantic-review-v1
+  theme_review:
+    rationale: Screen capture enables visual input from the message composer.
+    reviewed_on: '2026-11-10'
+    reviewer: Codex · archived-evidence semantic review
+    source_sha256: 14547e90452f17eecfa0f2340c483263d03d85b7e242a14aa80fccdf619b5e11
+    theme: multimodal
   title: "**\U0001F4F8 Quick Screen Capture Button**"
   type: change
 related_changes:
-- '[[Changes/Midjourney/2024-12-11-action-bar|Action Bar]]'
-- '[[Changes/Descript/2024-12-13-when-you-re-ready-to-swap-in-your-final-content-just-select-the-placeholder-laye|When
-  you’re ready to swap in your final content, just select the Placeholder layer…]]'
-- '[[Changes/Devin/2024-12-24-more-options-to-customize-devin|More options to customize
-  Devin]]'
+- '[[Changes/Midjourney/2024-12-11-to-learn-more-about-how-to-use-patchwork-read-through-the-user-guide-and-watch-t|To
+  learn more about how to use Patchwork, read through the user guide and watch…]]'
+- '[[Changes/ChatGPT/2024-12-12-use-the-controls-at-the-bottom-of-the-screen-like-the-camera-button-below-to-get|Use
+  the controls at the bottom of the screen, like the camera button below, to get started]]'
+- '[[Changes/Dify/2024-12-16-feat-add-grok-2-1212-and-grok-2-vision-1212-by-hjlarry-in-https-github-com-langg|feat:
+  add grok-2-1212 and grok-2-vision-1212]]'
 source_release: '[[Releases/Open WebUI/open-webui-2024-12-25-v0-5-0-github-192314599-7712f16c|open-webui-2024-12-25-v0-5-0-github-192314599-7712f16c]]'
 source_type: github_releases
-theme: interface-experience
+theme: multimodal
 title: "\U0001F4F8 Quick Screen Capture Button"
 type: change
 ---
@@ -58,7 +66,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # **📸 Quick Screen Capture Button**
 
-**Open WebUI** · 2024-12-25 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://github.com/open-webui/open-webui/releases/tag/v0.5.0) · from [[Releases/Open WebUI/open-webui-2024-12-25-v0-5-0-github-192314599-7712f16c|v0.5.0]]
+**Open WebUI** · 2024-12-25 · [[Themes/multimodal|Multimodal Input]] · [Official source](https://github.com/open-webui/open-webui/releases/tag/v0.5.0) · from [[Releases/Open WebUI/open-webui-2024-12-25-v0-5-0-github-192314599-7712f16c|v0.5.0]]
+
+Theme classification reviewed: 2026-11-10 · Codex · archived-evidence semantic review. This is not a capability launch-date review.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -84,16 +94,16 @@ type: change
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Interface Experience
+## Nearby in Multimodal Input
 
-- Earlier: 2024-12-24 · Devin · [[Changes/Devin/2024-12-24-more-options-to-customize-devin|More options to customize Devin]]
-- Later: 2024-12-26 · Aider · [[Changes/Aider/2024-12-26-https-aider-chat-history-html|(source link)]]
+- Earlier: 2024-12-16 · Dify · [[Changes/Dify/2024-12-16-feat-add-grok-2-1212-and-grok-2-vision-1212-by-hjlarry-in-https-github-com-langg|feat: add grok-2-1212 and grok-2-vision-1212]]
+- Later: 2025-02-11 · Descript · [[Changes/Descript/2025-02-11-eye-contact|Eye contact]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

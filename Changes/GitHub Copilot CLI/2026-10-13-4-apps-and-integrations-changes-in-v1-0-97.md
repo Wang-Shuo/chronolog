@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 2cc41f4e42347db19ad2c8fcb1b1fe2653b00d677c9c190f1eb5dcc972f4b559
+machine_hash: b3e3d2615dbfd2087b147325e780d7d319e2337f08e96805bf2afbc9ef117f92
 product: github-copilot-cli
 product_name: GitHub Copilot CLI
 record:
@@ -50,9 +50,10 @@ record:
   title: 4 Apps and Integrations changes in v1.0.97
   type: change
 related_changes:
+- '[[Changes/Cline/2026-10-13-an-mcp-server-or-hook-that-exits-before-reading-all-of-its-input-no-longer-crash|An
+  MCP server or hook that exits before reading all of its input no longer crashes…]]'
 - '[[Changes/Cursor/2026-10-13-2-apps-and-integrations-changes-in-origin-app-marketplace|2
   Apps and Integrations changes in Origin App Marketplace]]'
-- '[[Changes/Cursor/2026-10-13-apps-for-your-stack|Apps for your stack]]'
 - '[[Changes/Gemini/2026-10-13-an-easier-way-to-customize-how-gemini-works-for-you-and-more-connected-apps|An
   easier way to customize how Gemini works for you and more connected apps]]'
 source_release: '[[Releases/GitHub Copilot CLI/github-copilot-cli-2026-10-13-v1-0-97-github-411990782-ee7b7038|github-copilot-cli-2026-10-13-v1-0-97-github-411990782-ee7b7038]]'
@@ -66,6 +67,8 @@ type: change
 # 4 Apps and Integrations changes in v1.0.97
 
 **GitHub Copilot CLI** · 2026-10-13 · [[Themes/apps-integrations|Apps and Integrations]] · Digest · [Official source](https://github.com/github/copilot-cli/releases/tag/v1.0.97) · from [[Releases/GitHub Copilot CLI/github-copilot-cli-2026-10-13-v1-0-97-github-411990782-ee7b7038|1.0.97]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -105,7 +108,7 @@ Source: https://github.com/github/copilot-cli/releases/tag/v1.0.97
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

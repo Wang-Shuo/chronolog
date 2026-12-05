@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: policy
-machine_hash: 2a1770ea644f382c234bac985affad4b90a1fb9c4459211431f657c5438a22c7
+machine_hash: e61d2108f1ad7d2c1356baa925e44f84261d873efa424f2b4f8538c968adb7aa
 product: midjourney
 product_name: Midjourney
 record:
@@ -47,8 +47,7 @@ record:
   title: Midjourney sailboat trips
   type: change
 related_changes:
-- '[[Changes/Replit/2025-10-10-support-seat-access-for-teams|Support seat access for
-  teams]]'
+- '[[Changes/Devin/2025-10-10-knowledge-sharing-by-default|Knowledge Sharing by Default]]'
 - '[[Changes/Descript/2025-10-14-join-ceo-laura-and-the-team-for-a-live-demonstration-of-descript-s-generative-vi|Join
   CEO Laura and the team for a live demonstration of Descript''s generative video…]]'
 - '[[Changes/Devin/2025-10-17-steerable-wiki-for-github-and-gitlab|Steerable Wiki
@@ -64,6 +63,8 @@ type: change
 # Midjourney sailboat trips
 
 **Midjourney** · 2025-10-17 · [[Themes/collaboration|Collaboration]] · Policy · [Official source](https://updates.midjourney.com/midjourney-sailboat-trips/) · from [[Releases/Midjourney/midjourney-2025-10-17-https-updates-midjourney-com-midjourney-sailboat-trips-32db0d8a|Midjourney sailboat trips]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,7 +87,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
+- Earliest classified record in the tracked set (unreviewed): 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

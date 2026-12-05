@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: pricing
-machine_hash: c71097eddc3ab3ac99e9189782eea06b41c35665227d2a253581f1a4d3e0fe86
+machine_hash: f38d2cca87d0583fb42581f7d6ab9f388b31c7170a1d210bb2b88e410cb865e5
 product: gemini
 product_name: Gemini
 record:
@@ -89,6 +89,8 @@ type: change
 # Workspace Extensions now available in Beta for Gemini for Google Workspace add-on…
 
 **Gemini** · 2024-07-15 · [[Themes/pricing-model|Pricing Model]] · Pricing · [Official source](https://gemini.google/us/release-notes/?hl=en) · from [[Releases/Gemini/gemini-2024-07-15-2024-07-15-37728ba9|Gemini updates — 2024-07-15]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -113,7 +115,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 4e839b79863c59431ba9e7e04ab7519e3a3134cafbeffa889460d6e42a66eb97
+machine_hash: 7fd58697479a2cc1b08310f930bf12cf1d51ac41700f385b8d682f476612f785
 product: notion
 product_name: Notion
 record:
@@ -68,6 +68,8 @@ type: change
 # SOC 2 Type 2 certification
 
 **Notion** · 2021-08-10 · [[Themes/collaboration|Collaboration]] · Launch · [Official source](https://www.notion.com/releases/2021-08-10) · from [[Releases/Notion/notion-2021-08-10-https-www-notion-com-releases-2021-08-10-30ee755d|SOC 2 compliance 🔒]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -97,7 +99,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
+- Earliest classified record in the tracked set (unreviewed): 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

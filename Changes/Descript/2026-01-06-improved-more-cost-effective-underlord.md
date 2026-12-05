@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 5c9b791000b3284230d2d4210b2eda2a61be1ce7f17083ab4448b0494b28ad45
+machine_hash: e80e80b34a10cbf96d1b1cf5c9376e801817e5b6b17144fca098036311649a0c
 product: descript
 product_name: Descript
 record:
@@ -86,6 +86,8 @@ type: change
 # Improved, more cost-effective Underlord
 
 **Descript** · 2026-01-06 · [[Themes/editor-experience|Editor Experience]] · [Official source](https://feedback.descript.com/changelog/announcingunderlord-v2) · from [[Releases/Descript/descript-2026-01-06-695d8c261791e8a1ac173e7a-d8a269af|Announcing—Underlord v2]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -129,7 +131,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: launch
-machine_hash: 5768c870029472c70e8d7b93d4d520cac4f92732f2d85166c609a873cd760da3
+machine_hash: f5d47e16d74cc9d3097c7bcd7923ea32e85deac8f0a74c162556f5903ba28343
 product: elevenlabs
 product_name: ElevenLabs
 record:
@@ -65,12 +65,11 @@ record:
   title: JavaScript SDK
   type: change
 related_changes:
-- '[[Changes/Raycast/2026-05-13-7-voice-and-audio-changes-in-raycast-macos-0-59|7
-  Voice and Audio changes in Raycast macos 0.59]]'
 - '[[Changes/Descript/2026-05-14-improved-transcription-with-elevenlabs-scribe-v2|Improved
   transcription with ElevenLabs Scribe v2]]'
 - '[[Changes/Superwhisper/2026-05-15-enhanced-audio-processing-with-improved-dynamic-normalization-and-live-waveform|Enhanced
   audio processing with improved dynamic normalization and live waveform gating]]'
+- '[[Changes/ElevenLabs/2026-05-18-ios-sdk|iOS SDK]]'
 source_release: '[[Releases/ElevenLabs/elevenlabs-2026-05-18-2026-05-18-640aaf83|elevenlabs-2026-05-18-2026-05-18-640aaf83]]'
 source_type: elevenlabs_changelog
 theme: voice
@@ -82,6 +81,8 @@ type: change
 # JavaScript SDK
 
 **ElevenLabs** · 2026-05-18 · [[Themes/voice|Voice and Audio]] · Launch · [Official source](https://elevenlabs.io/docs/changelog/2026/5/18) · from [[Releases/ElevenLabs/elevenlabs-2026-05-18-2026-05-18-640aaf83|ElevenLabs updates — 2026-05-18]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -94,11 +95,10 @@ type: change
 ## Also in this release
 
 - [[Changes/ElevenLabs/2026-05-18-elevenagents|ElevenAgents]] · Agent Mode
-- [[Changes/ElevenLabs/2026-05-18-ios-sdk|iOS SDK]] · Mobile and Desktop
+- [[Changes/ElevenLabs/2026-05-18-ios-sdk|iOS SDK]] · Voice and Audio
 - [[Changes/ElevenLabs/2026-05-18-voice-isolator|Voice Isolator]] · Voice and Audio
 - [[Changes/ElevenLabs/2026-05-18-elevenagents-ddcb34|ElevenAgents]] · Agent Mode
 - [[Changes/ElevenLabs/2026-05-18-python-sdk|Python SDK]] · Voice and Audio
-- [[Changes/ElevenLabs/2026-05-18-sdk-releases|SDK Releases]] · Apps and Integrations
 - [[Changes/ElevenLabs/2026-05-18-voice-isolator-f9327f|Voice Isolator]] · Voice and Audio
 <!-- chronolog:end -->
 
@@ -112,7 +112,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

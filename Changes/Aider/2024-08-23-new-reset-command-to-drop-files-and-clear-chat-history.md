@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 4ae0d937f4caf434299ac6ac98d9275bf09736cc44c780e3a758ded9a94f9f0d
+machine_hash: 59052ea44077e8c9811d6bd8c714563ef9f48c7da7b8943757a2d6939a9198df
 product: aider
 product_name: Aider
 record:
@@ -62,6 +62,8 @@ type: change
 # New `/reset` command to `/drop` files and `/clear` chat history
 
 **Aider** · 2024-08-23 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://github.com/Aider-AI/aider/releases/tag/v0.52.0) · from [[Releases/Aider/aider-2024-08-23-v0-52-0-github-171697898-902b71ba|Aider v0.52.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -88,7 +90,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

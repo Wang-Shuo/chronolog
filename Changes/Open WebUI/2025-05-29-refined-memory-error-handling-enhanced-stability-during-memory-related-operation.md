@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: a9f92aa575ec691f0dc6c0f3e7cd2d5cf25b171e115a40420fbbfc8ba5f6eae2
+machine_hash: 52066d5c90d00f7a356033b5f282c7cbe4986edacf617d203eccf64d68eb5486
 product: open-webui
 product_name: Open WebUI
 record:
@@ -55,10 +55,10 @@ record:
   title: "\U0001F9E0 **Refined Memory Error Handling**"
   type: change
 related_changes:
+- '[[Changes/ChatGPT/2025-05-08-saved-memories-and-chat-history-are-offered-only-to-plus-and-pro-accounts-free-t|Saved
+  memories and Chat history are offered only to Plus and Pro…]]'
 - '[[Changes/ChatGPT/2025-05-08-enhanced-memory-rolling-out-to-all-plus-and-pro-users-including-the-eu-the-new-m|Enhanced
   memory rolling out to all Plus and Pro users (including the EU)]]'
-- '[[Changes/LM Studio/2025-05-23-add-offload-kv-cache-to-gpu-memory-option-to-model-load-options-and-gpu-settings|Add
-  "Offload KV Cache to GPU Memory" option to model load options and GPU settings]]'
 - '[[Changes/Open WebUI/2025-05-26-2-memory-and-personalization-changes-in-v0-6-11|2
   Memory and Personalization changes in v0.6.11]]'
 source_release: '[[Releases/Open WebUI/open-webui-2025-05-29-v0-6-13-github-221945814-5ebe71ac|open-webui-2025-05-29-v0-6-13-github-221945814-5ebe71ac]]'
@@ -72,6 +72,8 @@ type: change
 # 🧠 **Refined Memory Error Handling**
 
 **Open WebUI** · 2025-05-29 · [[Themes/memory|Memory and Personalization]] · [Official source](https://github.com/open-webui/open-webui/releases/tag/v0.6.13) · from [[Releases/Open WebUI/open-webui-2025-05-29-v0-6-13-github-221945814-5ebe71ac|v0.6.13]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -100,7 +102,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-20 · ChatGPT · [[Changes/ChatGPT/2023-07-20-we-re-starting-to-roll-out-custom-instructions-giving-you-more-control-over-chat-37833c|Custom instructions are rolling out in beta]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-20 · ChatGPT · [[Changes/ChatGPT/2023-07-20-we-re-starting-to-roll-out-custom-instructions-giving-you-more-control-over-chat-37833c|Custom instructions are rolling out in beta]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

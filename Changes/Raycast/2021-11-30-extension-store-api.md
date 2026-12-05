@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 6ee9982888660399c3ef822ec585425c7939c94ffd9a0edc847f2d21a1d76fb8
+machine_hash: a0d7c96dc5b72597cac074f4cd7cac06a738632ef3eb9d50fe00a39f8380d046
 product: raycast
 product_name: Raycast
 record:
@@ -56,11 +56,12 @@ record:
   title: Extension Store & API
   type: change
 related_changes:
-- '[[Changes/Raycast/2021-10-13-extensions-api-store-beta|Extensions API & Store Beta]]'
 - '[[Changes/Notion/2021-10-19-any-workspace-member-can-add-integrations|Any workspace
   member can add integrations]]'
 - '[[Changes/Notion/2021-11-02-create-dynamic-previews-of-github-prs-slack-messages-jira-issues-more|Create
   dynamic previews of GitHub PRs, Slack messages, Jira issues & more]]'
+- '[[Changes/Synthesia/2021-11-26-you-can-now-embed-synthesia-videos-directly-on-your-website-edits-in-studio-upda|Video
+  embeds]]'
 source_release: '[[Releases/Raycast/raycast-2021-11-30-macos-v1-1-26-0-49ca1b70|raycast-2021-11-30-macos-v1-1-26-0-49ca1b70]]'
 source_type: raycast_changelog
 theme: apps-integrations
@@ -72,6 +73,8 @@ type: change
 # Extension Store & API
 
 **Raycast** · 2021-11-30 · [[Themes/apps-integrations|Apps and Integrations]] · Launch · [Official source](https://www.raycast.com/changelog/macos-v1/1-26-0) · from [[Releases/Raycast/raycast-2021-11-30-macos-v1-1-26-0-49ca1b70|Raycast macos-v1 1.26.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -96,14 +99,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Apps and Integrations
 
-- Earlier: 2021-11-02 · Notion · [[Changes/Notion/2021-11-02-create-dynamic-previews-of-github-prs-slack-messages-jira-issues-more|Create dynamic previews of GitHub PRs, Slack messages, Jira issues & more]]
+- Earlier: 2021-11-26 · Synthesia · [[Changes/Synthesia/2021-11-26-you-can-now-embed-synthesia-videos-directly-on-your-website-edits-in-studio-upda|Video embeds]]
 - Later: 2022-02-09 · Raycast · [[Changes/Raycast/2022-02-09-2-apps-and-integrations-changes-in-raycast-macos-v1-1-28-0|2 Apps and Integrations changes in Raycast macos-v1 1.28.0]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

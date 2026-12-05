@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 00b01917c87462a760119ee6c6b406f5cca284aad2f2e2be865fd51aea41891b
+machine_hash: 4a257df82266cc7c7482af8e4140874ec72da66141ecac335125e061ec36a77b
 product: cursor
 product_name: Cursor
 record:
@@ -58,6 +58,8 @@ type: change
 # Cursor-Python LSP
 
 **Cursor** · 2023-09-05 · [[Themes/developer-workflow|Developer Workflow]] · [Official source](https://cursor.com/changelog/0-9-5-nightly) · from [[Releases/Cursor/cursor-2023-09-05-0-9-5-nightly-https-cursor-com-changelog-0-9-5-nightly-83383c54|Cursor-Python LSP]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -80,7 +82,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
+- Earliest classified record in the tracked set (unreviewed): 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

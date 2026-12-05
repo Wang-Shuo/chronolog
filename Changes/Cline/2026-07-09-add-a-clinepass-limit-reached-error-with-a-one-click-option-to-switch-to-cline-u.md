@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: pricing
-machine_hash: 878234c6ed24ed017a932214f2dd01b0eec13f00ff9a9e4638da74a0ef2f1d06
+machine_hash: df74ad166e4d12ef61f66260195d6f76ce03eab5936609096fa26d9e49eec133
 product: cline
 product_name: Cline
 record:
@@ -59,6 +59,8 @@ type: change
 # Add a ClinePass limit-reached error with a one-click option to switch to Cline…
 
 **Cline** · 2026-07-09 · [[Themes/pricing-model|Pricing Model]] · Pricing · [Official source](https://github.com/cline/cline/releases/tag/v4.0.7) · from [[Releases/Cline/cline-2026-07-09-v4-0-7-github-351278875-29c28c0c|v4.0.7]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -85,7 +87,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -1,0 +1,94 @@
+W1111 00:36:07.089000 70345 _pipeline/semantic-lab/venv/lib/python3.11/site-packages/torch/distributed/elastic/multiprocessing/redirects.py:35] NOTE: Redirects are currently not supported in MacOs.
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 10835.18it/s]
+{"device": "mps", "rows": 477, "chunks": 478, "max_full_input_tokens": 488}
+*** Terminating app due to uncaught exception 'NSInvalidArgumentException', reason: '-[MPSNDArray arrayViewWithShape:strides:]: unrecognized selector sent to instance 0x164ef9ec0'
+*** First throw call stack:
+(
+	0   CoreFoundation                      0x000000018189b27c __exceptionPreprocess + 176
+	1   libobjc.A.dylib                     0x000000018137e158 objc_exception_throw + 60
+	2   CoreFoundation                      0x000000018194d518 -[NSObject(NSObject) __retain_OA] + 0
+	3   CoreFoundation                      0x0000000181804ecc ___forwarding___ + 1580
+	4   CoreFoundation                      0x00000001818047e0 _CF_forwarding_prep_0 + 96
+	5   libtorch_cpu.dylib                  0x0000000304a436bc _ZN2at6native3mps20getStridedMPSNDArrayERKNS_10TensorBaseEP10MPSNDArray + 924
+	6   libtorch_cpu.dylib                  0x0000000304a43278 _ZN2at6native3mps13getMPSNDArrayERKNS_10TensorBaseEP7NSArrayIP8NSNumberES9_ + 392
+	7   libtorch_cpu.dylib                  0x0000000304adf794 ___ZN2at6nativeL19_mps_linear_nographERKNS_6TensorES3_S3_RS1__block_invoke + 212
+	8   libtorch_cpu.dylib                  0x0000000304a3e884 ___ZN2at3mps26dispatch_sync_with_rethrowEPU28objcproto17OS_dispatch_queue8NSObjectU13block_pointerFvvE_block_invoke + 32
+	9   libdispatch.dylib                   0x00000001815963e8 _dispatch_client_callout + 20
+	10  libdispatch.dylib                   0x00000001815a58d8 _dispatch_lane_barrier_sync_invoke_and_complete + 56
+	11  libtorch_cpu.dylib                  0x0000000304a3da50 _ZN2at3mps26dispatch_sync_with_rethrowEPU28objcproto17OS_dispatch_queue8NSObjectU13block_pointerFvvE + 124
+	12  libtorch_cpu.dylib                  0x0000000304adf590 _ZN2at6nativeL19_mps_linear_nographERKNS_6TensorES3_S3_RS1_ + 568
+	13  libtorch_cpu.dylib                  0x0000000304adeaf8 _ZN2at6native11_mps_linearERKNS_6TensorES3_RKNSt3__18optionalIS1_EE + 6968
+	14  libtorch_cpu.dylib                  0x0000000300b1cc5c _ZN2at4_ops6linear4callERKNS_6TensorES4_RKNSt3__18optionalIS2_EE + 340
+	15  libtorch_python.dylib               0x0000000113143760 _ZN5torch8autogradL18THPVariable_linearEP7_objectS2_S2_ + 1452
+	16  libpython3.11.dylib                 0x0000000103e1f9c0 cfunction_call + 60
+	17  libpython3.11.dylib                 0x0000000103c95d70 _PyEval_EvalFrameDefault + 181652
+	18  libpython3.11.dylib                 0x0000000103ddab58 _PyFunction_Vectorcall + 472
+	19  libpython3.11.dylib                 0x0000000103ea6ff8 method_vectorcall + 156
+	20  libpython3.11.dylib                 0x0000000103c999ac _PyEval_EvalFrameDefault + 197072
+	21  libpython3.11.dylib                 0x0000000103ddab58 _PyFunction_Vectorcall + 472
+	22  libpython3.11.dylib                 0x0000000103ea6ff8 method_vectorcall + 156
+	23  libpython3.11.dylib                 0x0000000103c999ac _PyEval_EvalFrameDefault + 197072
+	24  libpython3.11.dylib                 0x0000000103ddab58 _PyFunction_Vectorcall + 472
+	25  libpython3.11.dylib                 0x0000000103ce0f9c _PyObject_Call_Prepend + 152
+	26  libpython3.11.dylib                 0x0000000103ce0cb4 slot_tp_call + 104
+	27  libpython3.11.dylib                 0x0000000103c95d70 _PyEval_EvalFrameDefault + 181652
+	28  libpython3.11.dylib                 0x0000000103ddab58 _PyFunction_Vectorcall + 472
+	29  libpython3.11.dylib                 0x0000000103ea7070 method_vectorcall + 276
+	30  libpython3.11.dylib                 0x0000000103c99c78 _PyEval_EvalFrameDefault + 197788
+	31  libpython3.11.dylib                 0x0000000103ddab58 _PyFunction_Vectorcall + 472
+	32  libpython3.11.dylib                 0x0000000103ea7070 method_vectorcall + 276
+	33  libpython3.11.dylib                 0x0000000103c99c78 _PyEval_EvalFrameDefault + 197788
+	34  libpython3.11.dylib                 0x0000000103ddab58 _PyFunction_Vectorcall + 472
+	35  libpython3.11.dylib                 0x0000000103ce102c _PyObject_Call_Prepend + 296
+	36  libpython3.11.dylib                 0x0000000103ce0cb4 slot_tp_call + 104
+	37  libpython3.11.dylib                 0x0000000103c99a58 _PyEval_EvalFrameDefault + 197244
+	38  libpython3.11.dylib                 0x0000000103ddab58 _PyFunction_Vectorcall + 472
+	39  libpython3.11.dylib                 0x0000000103ea7070 method_vectorcall + 276
+	40  libpython3.11.dylib                 0x0000000103c99c78 _PyEval_EvalFrameDefault + 197788
+	41  libpython3.11.dylib                 0x0000000103ddab58 _PyFunction_Vectorcall + 472
+	42  libpython3.11.dylib                 0x0000000103ea7070 method_vectorcall + 276
+	43  libpython3.11.dylib                 0x0000000103c99c78 _PyEval_EvalFrameDefault + 197788
+	44  libpython3.11.dylib                 0x0000000103ddab58 _PyFunction_Vectorcall + 472
+	45  libpython3.11.dylib                 0x0000000103ce102c _PyObject_Call_Prepend + 296
+	46  libpython3.11.dylib                 0x0000000103ce0cb4 slot_tp_call + 104
+	47  libpython3.11.dylib                 0x0000000103c99a58 _PyEval_EvalFrameDefault + 197244
+	48  libpython3.11.dylib                 0x0000000103ddab58 _PyFunction_Vectorcall + 472
+	49  libpython3.11.dylib                 0x0000000103ea7070 method_vectorcall + 276
+	50  libpython3.11.dylib                 0x0000000103c99c78 _PyEval_EvalFrameDefault + 197788
+	51  libpython3.11.dylib                 0x0000000103ddab58 _PyFunction_Vectorcall + 472
+	52  libpython3.11.dylib                 0x0000000103ea7070 method_vectorcall + 276
+	53  libpython3.11.dylib                 0x0000000103c99c78 _PyEval_EvalFrameDefault + 197788
+	54  libpython3.11.dylib                 0x0000000103ddab58 _PyFunction_Vectorcall + 472
+	55  libpython3.11.dylib                 0x0000000103ea7070 method_vectorcall + 276
+	56  libpython3.11.dylib                 0x0000000103c99c78 _PyEval_EvalFrameDefault + 197788
+	57  libpython3.11.dylib                 0x0000000103ddab58 _PyFunction_Vectorcall + 472
+	58  libpython3.11.dylib                 0x0000000103ce102c _PyObject_Call_Prepend + 296
+	59  libpython3.11.dylib                 0x0000000103ce0cb4 slot_tp_call + 104
+	60  libpython3.11.dylib                 0x0000000103c99a58 _PyEval_EvalFrameDefault + 197244
+	61  libpython3.11.dylib                 0x0000000103ddab58 _PyFunction_Vectorcall + 472
+	62  libpython3.11.dylib                 0x0000000103ea7070 method_vectorcall + 276
+	63  libpython3.11.dylib                 0x0000000103c99c78 _PyEval_EvalFrameDefault + 197788
+	64  libpython3.11.dylib                 0x0000000103ddab58 _PyFunction_Vectorcall + 472
+	65  libpython3.11.dylib                 0x0000000103ea7070 method_vectorcall + 276
+	66  libpython3.11.dylib                 0x0000000103c99c78 _PyEval_EvalFrameDefault + 197788
+	67  libpython3.11.dylib                 0x0000000103ddab58 _PyFunction_Vectorcall + 472
+	68  libpython3.11.dylib                 0x0000000103ce102c _PyObject_Call_Prepend + 296
+	69  libpython3.11.dylib                 0x0000000103ce0cb4 slot_tp_call + 104
+	70  libpython3.11.dylib                 0x0000000103c99a58 _PyEval_EvalFrameDefault + 197244
+	71  libpython3.11.dylib                 0x0000000103ddab58 _PyFunction_Vectorcall + 472
+	72  libpython3.11.dylib                 0x0000000103c99c78 _PyEval_EvalFrameDefault + 197788
+	73  libpython3.11.dylib                 0x0000000103ddab58 _PyFunction_Vectorcall + 472
+	74  libpython3.11.dylib                 0x0000000103c99c78 _PyEval_EvalFrameDefault + 197788
+	75  libpython3.11.dylib                 0x0000000103ddab58 _PyFunction_Vectorcall + 472
+	76  libpython3.11.dylib                 0x0000000103ea7070 method_vectorcall + 276
+	77  libpython3.11.dylib                 0x0000000103c99c78 _PyEval_EvalFrameDefault + 197788
+	78  libpython3.11.dylib                 0x0000000103ddab58 _PyFunction_Vectorcall + 472
+	79  libpython3.11.dylib                 0x0000000103ea7070 method_vectorcall + 276
+	80  libpython3.11.dylib                 0x0000000103c99c78 _PyEval_EvalFrameDefault + 197788
+	81  libpython3.11.dylib                 0x0000000103ddab58 _PyFunction_Vectorcall + 472
+	82  libpython3.11.dylib                 0x0000000103ce102c _PyObject_Call_Prepend + 296
+	83  libpython3.11.dylib                 0x0000000103ce0cb4 slot_tp_call + 104
+	84  libpython3.11.dylib    
+libc++abi: terminating due to uncaught exception of type NSException
+/Users/wangshuo/.local/share/uv/python/cpython-3.11.15-macos-aarch64-none/lib/python3.11/multiprocessing/resource_tracker.py:254: UserWarning: resource_tracker: There appear to be 1 leaked semaphore objects to clean up at shutdown
+  warnings.warn('resource_tracker: There appear to be %d '

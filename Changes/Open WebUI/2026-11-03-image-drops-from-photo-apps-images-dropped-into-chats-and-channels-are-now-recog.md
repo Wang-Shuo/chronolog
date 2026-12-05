@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 743e87348e4ba4ffc3385f0b5995a9e0d4093c046959df361fbbb7411e4a00ad
+machine_hash: a8657376191820b9f7606a4f5932411cd77c053e33f2dab19966c72d2aa0a004
 product: open-webui
 product_name: Open WebUI
 record:
@@ -58,11 +58,11 @@ record:
     channels are now…"
   type: change
 related_changes:
+- '[[Changes/OpenCode/2026-10-30-persistent-desktop-terminals|Persistent Desktop Terminals]]'
 - '[[Changes/OpenCode/2026-10-30-14-mobile-and-desktop-changes-in-v2-2-3|14 Mobile
   and Desktop changes in v2.2.3]]'
 - '[[Changes/Superwhisper/2026-10-30-optimized-for-iphone-duo|Optimized for iPhone
   Duo!]]'
-- '[[Changes/ElevenLabs/2026-11-02-android-sdk|Android SDK]]'
 source_release: '[[Releases/Open WebUI/open-webui-2026-11-03-v0-13-0-github-432661497-44290c10|open-webui-2026-11-03-v0-13-0-github-432661497-44290c10]]'
 source_type: github_releases
 theme: mobile-desktop
@@ -75,6 +75,8 @@ type: change
 # 🖼️ **Image drops from photo apps.** Images dropped into chats and channels are now…
 
 **Open WebUI** · 2026-11-03 · [[Themes/mobile-desktop|Mobile and Desktop]] · [Official source](https://github.com/open-webui/open-webui/releases/tag/v0.13.0) · from [[Releases/Open WebUI/open-webui-2026-11-03-v0-13-0-github-432661497-44290c10|v0.13.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -109,14 +111,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Mobile and Desktop
 
-- Earlier: 2026-11-02 · ElevenLabs · [[Changes/ElevenLabs/2026-11-02-android-sdk|Android SDK]]
+- Earlier: 2026-10-30 · Superwhisper · [[Changes/Superwhisper/2026-10-30-optimized-for-iphone-duo|Optimized for iPhone Duo!]]
 - Later: 2026-11-03 · OpenClaw · [[Changes/OpenClaw/2026-11-03-4-mobile-and-desktop-changes-in-v2026-10-10|4 Mobile and Desktop changes in v2026.10.10]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

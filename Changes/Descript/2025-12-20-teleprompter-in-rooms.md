@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 8635f28fadb3c37a6696d3601308c8a4128efff30aca9927a1de4bb6073a12e7
+machine_hash: 8532fdb7ea744fc58cdbd4c46dbd7aeeb22bfcf026f1a1d1b631b83547f7bfec
 product: descript
 product_name: Descript
 record:
@@ -64,6 +64,8 @@ type: change
 # Teleprompter in Rooms**
 
 **Descript** · 2025-12-20 · [[Themes/multimodal|Multimodal Input]] · Launch · [Official source](https://feedback.descript.com/changelog/release-roundupdecember-20th-2025) · from [[Releases/Descript/descript-2025-12-20-6945e963a88aa53ad74ae6ad-f9e37c73|Release roundup—December 20th, 2025]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -92,7 +94,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 1d01e739601f3d22a6c2d13935d743d57fd6c250f56b926c93f215f403048acf
+machine_hash: e5cf915930c11ffca77f6b58907aa05aa045c371b65271077db22871915d96f4
 product: anythingllm
 product_name: AnythingLLM
 record:
@@ -62,6 +62,8 @@ type: change
 # [x] Ability to select the provider and model for the workspace without leaving the page
 
 **AnythingLLM** · 2026-03-18 · [[Themes/model-support|Model Support]] · [Official source](https://github.com/Mintplex-Labs/anything-llm/releases/tag/v1.11.2) · from [[Releases/AnythingLLM/anythingllm-2026-03-18-v1-11-2-github-298198229-73b3335a|AnythingLLM v1.11.2]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -74,9 +76,9 @@ type: change
 ## Also in this release
 
 - [[Changes/AnythingLLM/2026-03-18-3-search-and-browsing-changes-in-v1-11-2|3 Search and Browsing changes in v1.11.2]] · Search and Browsing
-- [[Changes/AnythingLLM/2026-03-18-5-agent-mode-changes-in-v1-11-2|5 Agent Mode changes in v1.11.2]] · Agent Mode
 - [[Changes/AnythingLLM/2026-03-18-feat-add-document-count-indicators-to-workspace-document-management-modal-by-ang|feat: Add document count indicators to workspace document management modal]] · Files and Data
 - [[Changes/AnythingLLM/2026-03-18-3-interface-experience-changes-in-v1-11-2|3 Interface Experience changes in v1.11.2]] · Interface Experience
+- [[Changes/AnythingLLM/2026-03-18-5-agent-mode-changes-in-v1-11-2|5 other changes in v1.11.2]] · Other changes
 - [[Changes/AnythingLLM/2026-03-18-16-other-changes-in-v1-11-2|16 other changes in v1.11.2]] · Other changes
 <!-- chronolog:end -->
 
@@ -90,7 +92,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 1a8868f7bbf353e0cd5980950ad7dd637bd7537b920483531c66de5438e90287
+machine_hash: d00e0a906afce1819562215dad715a68428c846b59f9c4469e2761b79ce1dd0a
 product: claude-code
 product_name: Claude Code
 record:
@@ -56,7 +56,7 @@ record:
   title: 6 Apps and Integrations changes in v2.1.121
   type: change
 related_changes:
-- '[[Changes/ElevenLabs/2026-04-27-sdk-releases|SDK Releases]]'
+- '[[Changes/Replit/2026-04-24-plaid-connector-is-live|Plaid connector is live]]'
 - '[[Changes/Raycast/2026-04-27-extensions-restored-ability-to-delete-tokens-by-clicking-in-tag-picker|Extensions
   : Restored ability to delete tokens by clicking × in tag picker]]'
 - '[[Changes/Claude Code/2026-04-28-2-apps-and-integrations-changes-in-v2-1-122|2
@@ -72,6 +72,8 @@ type: change
 # 6 Apps and Integrations changes in v2.1.121
 
 **Claude Code** · 2026-04-28 · [[Themes/apps-integrations|Apps and Integrations]] · Digest · [Official source](https://github.com/anthropics/claude-code/releases/tag/v2.1.121) · from [[Releases/Claude Code/claude-code-2026-04-28-v2-1-121-github-314262096-ff31d5ce|v2.1.121]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -115,7 +117,7 @@ Source: https://github.com/anthropics/claude-code/releases/tag/v2.1.121
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

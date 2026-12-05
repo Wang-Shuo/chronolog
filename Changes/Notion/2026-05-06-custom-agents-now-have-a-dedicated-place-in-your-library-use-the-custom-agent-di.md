@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: change
-machine_hash: 00ebe644fa777f3e7cbe3edc6bd1c0add4362dc3458468a188e9f8378f242905
+machine_hash: a811b1aff536922a88713ed6eeaa393507591b7d9e3dba131d4e782c391b66a1
 product: notion
 product_name: Notion
 record:
@@ -78,6 +78,8 @@ type: change
 # Custom Agents now have a dedicated place in your Library
 
 **Notion** · 2026-05-06 · [[Themes/agent-mode|Agent Mode]] · [Official source](https://www.notion.com/releases/2026-05-06) · from [[Releases/Notion/notion-2026-05-06-https-www-notion-com-releases-2026-05-06-ba55e3f1|New Custom Agent Directory]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -96,13 +98,13 @@ type: change
 ## Nearby in Agent Mode
 
 - Earlier: 2026-05-06 · GitHub Copilot CLI · [[Changes/GitHub Copilot CLI/2026-05-06-add-rubber-duck-agent-for-gpt-sessions-powered-by-claude-available-in-experiment|Add rubber-duck agent for GPT sessions, powered by Claude (available in /experimental)]]
-- Later: 2026-05-06 · Windsurf · [[Changes/Windsurf/2026-05-06-improved-reliability-of-devin-local-agent|Improved reliability of Devin Local agent]]
+- Later: 2026-05-06 · Windsurf · [[Changes/Windsurf/2026-05-06-agent-command-center|Agent Command Center]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

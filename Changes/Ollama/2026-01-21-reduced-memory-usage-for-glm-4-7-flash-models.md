@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 956ab0c10fcde46e4e13411b7a3ee79254d4b58d83dc8bc1266665804decb90a
+machine_hash: 22fd948acdaf68d8b8bd8e9bc75c0074a64016025cc2f6f804b24fcdfb3bdd90
 product: ollama
 product_name: Ollama
 record:
@@ -67,6 +67,8 @@ type: change
 # Reduced memory usage for GLM-4.7-Flash models
 
 **Ollama** · 2026-01-21 · [[Themes/reliability-performance|Reliability and Performance]] · [Official source](https://github.com/ollama/ollama/releases/tag/v0.15.0) · from [[Releases/Ollama/ollama-2026-01-21-v0-15-0-github-278806936-5a0f1601|v0.15.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -93,7 +95,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

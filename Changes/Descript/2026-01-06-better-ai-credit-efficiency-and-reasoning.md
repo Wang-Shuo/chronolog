@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: e89a7fc368ba3c0636924d2fbc5704893424ea50e436d8f27a5e8d585c29f5f3
+machine_hash: b120e80b089982e12c6de168eb1f6e60997eb0e923c8065bfc795974d32f86c7
 product: descript
 product_name: Descript
 record:
@@ -71,6 +71,8 @@ type: change
 # Better AI-credit efficiency and reasoning
 
 **Descript** · 2026-01-06 · [[Themes/pricing-model|Pricing Model]] · [Official source](https://feedback.descript.com/changelog/announcingunderlord-v2) · from [[Releases/Descript/descript-2026-01-06-695d8c261791e8a1ac173e7a-d8a269af|Announcing—Underlord v2]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -102,7 +104,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

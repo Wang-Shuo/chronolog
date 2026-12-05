@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 644bad3040bf017eeb840aed07796bfe38231de567af2b47f2031a45e735f279
+machine_hash: eb92cb26e8c9e19375af7d1c1bfd401e64a6d774f1133df384d022cb921b38eb
 product: openhands
 product_name: OpenHands
 record:
@@ -71,10 +71,10 @@ record:
   title: 11 Automation and Scheduling changes in v1.36.0
   type: change
 related_changes:
-- '[[Changes/OpenHands/2026-11-03-6-automation-and-scheduling-changes-in-v1-35-0|6
-  Automation and Scheduling changes in v1.35.0]]'
 - '[[Changes/Dify/2026-11-04-3-automation-and-scheduling-changes-in-1-19-0|3 Automation
   and Scheduling changes in 1.19.0]]'
+- '[[Changes/Microsoft 365 Copilot/2026-11-04-ai-workflows-in-workflows-app-windows-mac-teams|AI
+  Workflows in Workflows app Windows, Mac (Teams)]]'
 - '[[Changes/OpenClaw/2026-11-05-keeps-the-windows-scheduled-task-available-during-update-recovery-until-the-gate|Keeps
   the Windows scheduled task available during update recovery until the Gateway…]]'
 source_release: '[[Releases/OpenHands/openhands-2026-11-05-v1-36-0-github-435773936-3d3cf53c|openhands-2026-11-05-v1-36-0-github-435773936-3d3cf53c]]'
@@ -88,6 +88,8 @@ type: change
 # 11 Automation and Scheduling changes in v1.36.0
 
 **OpenHands** · 2026-11-05 · [[Themes/automation-scheduling|Automation and Scheduling]] · Digest · [Official source](https://github.com/OpenHands/OpenHands/releases/tag/v1.36.0) · from [[Releases/OpenHands/openhands-2026-11-05-v1-36-0-github-435773936-3d3cf53c|v1.36.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -138,7 +140,7 @@ Source: https://github.com/OpenHands/OpenHands/releases/tag/v1.36.0
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-change-gain-with-volume-automation|Change gain, with volume automation]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-change-gain-with-volume-automation|Change gain, with volume automation]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 6bb8bc6018695b73e9281d44fa7e022c26b53c9c8b2e82b225cb5de94e007b97
+machine_hash: e4ae2651e57036ae9f5251dca773b7f887d568af2f6bf5901d56b17cab1ad327
 product: descript
 product_name: Descript
 record:
@@ -60,6 +60,8 @@ type: change
 # When a video is embedded, the Descript logo now directs back…
 
 **Descript** · 2021-08-24 · [[Themes/multimodal|Multimodal Input]] · [Official source](https://feedback.descript.com/changelog/version-21-release) · from [[Releases/Descript/descript-2021-08-24-6390c9bd4a4a0d64fa56454c-6699b120|Version 21 Release]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -88,7 +90,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

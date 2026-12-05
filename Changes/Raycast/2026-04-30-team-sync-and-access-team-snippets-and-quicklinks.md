@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 4c38e270ccf6dcf11636cbe5c2d72b2394cd74cd6302abd62b7bb3d8c24478f4
+machine_hash: d09b71f48a3245fc140b8ef2a47f10a997fd8e37c54207043ce0642edd38ac69
 product: raycast
 product_name: Raycast
 record:
@@ -58,6 +58,8 @@ type: change
 # Team : Sync and access team Snippets and Quicklinks
 
 **Raycast** · 2026-04-30 · [[Themes/collaboration|Collaboration]] · [Official source](https://www.raycast.com/changelog/ios/1-2-11) · from [[Releases/Raycast/raycast-2026-04-30-ios-1-2-11-2ba2c83d|Raycast ios 1.2.11]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,7 +88,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
+- Earliest classified record in the tracked set (unreviewed): 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 33b6d2de1d86d2077f286bc6490546a942c6b8429db770bcd8507ea027c8db00
+machine_hash: 0b6125f42ece6abcaeff8e0d36d46bdd46b78e6739cf2e8a5b0a4e386be73a33
 product: descript
 product_name: Descript
 record:
@@ -58,6 +58,8 @@ type: change
 # [Exporting Video](https://help.descript.com/hc/en-us/articles/360044503412)
 
 **Descript** · 2020-06-16 · [[Themes/multimodal|Multimodal Input]] · [Official source](https://feedback.descript.com/changelog/batch-export) · from [[Releases/Descript/descript-2020-06-16-5ee942d91bc3be26853344c7-03a4bf2d|Batch Export]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -82,7 +84,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

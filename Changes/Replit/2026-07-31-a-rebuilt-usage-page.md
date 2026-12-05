@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 170f7e00b3bc048de4f0290b5a0c5f8015698e01eaeebdfa20f2b1e2d622ebbb
+machine_hash: 1f3637b0a45d875873331184aad0d8867919da868eee4d0865989ebf3fa69a70
 product: replit
 product_name: Replit
 record:
@@ -64,6 +64,8 @@ type: change
 # A rebuilt usage page
 
 **Replit** · 2026-07-31 · [[Themes/projects-workspaces|Projects and Workspaces]] · Launch · [Official source](https://docs.replit.com/updates/2026/07/31/changelog) · from [[Releases/Replit/replit-2026-07-31-2026-07-31-9665255c|Replit updates — 2026-07-31]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -78,7 +80,6 @@ type: change
 - [[Changes/Replit/2026-07-31-teams-and-enterprise|Teams and Enterprise]] · Enterprise and Administration
 - [[Changes/Replit/2026-07-31-billing|Billing]] · Pricing Model
 - [[Changes/Replit/2026-07-31-connect-more-mcp-servers|Connect more MCP servers]] · Apps and Integrations
-- [[Changes/Replit/2026-07-31-agent|Agent]] · Agent Mode
 - [[Changes/Replit/2026-07-31-stay-signed-in-longer|Stay signed in longer]] · Enterprise and Administration
 - [[Changes/Replit/2026-07-31-choose-agent-s-primary-model|Choose Agent's primary model]] · Model Support
 <!-- chronolog:end -->
@@ -93,7 +94,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2022-12-15 · ChatGPT · [[Changes/ChatGPT/2022-12-15-conversation-history-you-ll-soon-be-able-to-view-past-conversations-with-chatgpt|Conversation history: You’ll soon be able to view past conversations with ChatGPT…]]
+- Earliest classified record in the tracked set (unreviewed): 2022-12-15 · ChatGPT · [[Changes/ChatGPT/2022-12-15-conversation-history-you-ll-soon-be-able-to-view-past-conversations-with-chatgpt|Conversation history: You’ll soon be able to view past conversations with ChatGPT…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

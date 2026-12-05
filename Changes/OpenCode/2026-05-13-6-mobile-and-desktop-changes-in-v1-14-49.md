@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 5d73f68ebed3ef6dae87ca7e61732c86371a36820ae64f6264bf0c049a84b424
+machine_hash: 5edf37738e8e40b395dd9b92cc5afb8cda4f6f495df84d58467cfa74f58ee470
 product: opencode
 product_name: OpenCode
 record:
@@ -50,9 +50,10 @@ record:
   title: 6 Mobile and Desktop changes in v1.14.49
   type: change
 related_changes:
+- '[[Changes/ChatGPT/2026-05-12-free-users-in-chatgpt-will-now-see-more-inline-images-from-the-web-to-help-make|More
+  images in answers for Free users]]'
 - '[[Changes/Devin/2026-05-13-devin-review-mobile-improvements|Devin Review Mobile
   Improvements]]'
-- '[[Changes/Devin/2026-05-13-share-session-on-mobile|Share Session on Mobile]]'
 - '[[Changes/Ollama/2026-05-13-laguna-xs-2-is-not-yet-supported-on-windows-linux|laguna-xs.2
   is not yet supported on Windows/Linux]]'
 source_release: '[[Releases/OpenCode/opencode-2026-05-13-v1-14-49-e73e3778|opencode-2026-05-13-v1-14-49-e73e3778]]'
@@ -66,6 +67,8 @@ type: change
 # 6 Mobile and Desktop changes in v1.14.49
 
 **OpenCode** · 2026-05-13 · [[Themes/mobile-desktop|Mobile and Desktop]] · Digest · [Official source](https://opencode.ai/changelog/v1.14.49) · from [[Releases/OpenCode/opencode-2026-05-13-v1-14-49-e73e3778|v1.14.49]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -109,7 +112,7 @@ Source: https://opencode.ai/changelog/v1.14.49
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

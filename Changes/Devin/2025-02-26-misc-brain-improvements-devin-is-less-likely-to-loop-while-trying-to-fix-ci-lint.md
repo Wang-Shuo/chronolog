@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: adf0336291d46d980acc32d779a9f8579d5da263c1cc58c7b4307778865fb94f
+machine_hash: b852b70d74a8999b00a831daca34c35a93597dd3bc70c22a8596fbd2263afd47
 product: devin
 product_name: Devin
 record:
@@ -63,6 +63,8 @@ type: change
 # **Misc brain improvements**
 
 **Devin** · 2025-02-26 · [[Themes/automation-scheduling|Automation and Scheduling]] · [Official source](https://docs.devin.ai/release-notes/2025) · from [[Releases/Devin/devin-2025-02-26-2025-02-26-8a0b1d67|Devin updates — 2025-02-26]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -91,7 +93,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-change-gain-with-volume-automation|Change gain, with volume automation]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-change-gain-with-volume-automation|Change gain, with volume automation]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

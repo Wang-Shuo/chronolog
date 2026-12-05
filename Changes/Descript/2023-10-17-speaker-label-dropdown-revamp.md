@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: fae5a33e5e8d6dd67e9074fe5841e01cdb29ddb5bff019ee73efd6827e04a9d0
+machine_hash: b8d31d32e932bd98baa831c355eebcda5559fc7105dcd7b3aa65e0d4668457a3
 product: descript
 product_name: Descript
 record:
@@ -46,8 +46,8 @@ record:
   title: Speaker label dropdown revamp
   type: change
 related_changes:
-- '[[Changes/Superwhisper/2023-10-11-realtime-audio-soundwave-visualization|Realtime
-  audio soundwave visualization]]'
+- '[[Changes/Descript/2023-10-17-a-major-advancement-in-speed-quality-of-ai-speech|A
+  major advancement in speed & quality of AI speech]]'
 - '[[Changes/Descript/2023-10-17-instant-speaker-creation|Instant speaker creation]]'
 - '[[Changes/Descript/2023-10-17-overdub-generation-improvements|Overdub generation
   improvements]]'
@@ -62,6 +62,8 @@ type: change
 # Speaker label dropdown revamp
 
 **Descript** · 2023-10-17 · [[Themes/voice|Voice and Audio]] · Launch · [Official source](https://feedback.descript.com/changelog/introducing-ai-speakers) · from [[Releases/Descript/descript-2023-10-17-6529b7089d86ac6046817e11-eb5c0e53|Introducing AI Speakers]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -75,7 +77,7 @@ type: change
 <!-- chronolog:begin region="context" -->
 ## Also in this release
 
-- [[Changes/Descript/2023-10-17-a-major-advancement-in-speed-quality-of-ai-speech|A major advancement in speed & quality of AI speech]] · Reliability and Performance
+- [[Changes/Descript/2023-10-17-a-major-advancement-in-speed-quality-of-ai-speech|A major advancement in speed & quality of AI speech]] · Voice and Audio
 - [[Changes/Descript/2023-10-17-instant-speaker-creation|Instant speaker creation]] · Voice and Audio
 - [[Changes/Descript/2023-10-17-overdub-generation-improvements|Overdub generation improvements]] · Voice and Audio
 <!-- chronolog:end -->
@@ -90,7 +92,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

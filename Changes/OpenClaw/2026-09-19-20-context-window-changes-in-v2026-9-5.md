@@ -1,30 +1,20 @@
 ---
 card_id: openclaw-2026-09-19-025c61
 date: '2026-09-19'
-description: 'OpenClaw · 2026-09-19 · Context Window: 20 changes in v2026.9.5 — In
+description: 'OpenClaw · 2026-09-19 · Other changes: 20 changes in v2026.9.5 — In
   shared sessions, each person’s live draft now appears in a softer chat bubble labeled…'
-diffusion:
-  first_in_tracked: '[[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click
-    to select a range]]'
-  inference: No adoption, equivalence, or causation claim.
-  lag_days: 2558
-  relation: same-theme-chronology
-  role: later-observed
-  scope: tracked-products-only
-  theme: context-window
-  tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: c3fa30668e185037a61470e5e37123cd85162c7ec9b6ac302234a79a04013c8b
+machine_hash: 3897c48aaa7280015718d9cc4788c33feac178687fe91a9ac89c5ab96acc4862
 product: openclaw
 product_name: OpenClaw
 record:
   card_id: openclaw-2026-09-19-025c61
   comparison: ''
   date: '2026-09-19'
-  description: 'OpenClaw — v2026.9.5: 20 Context Window changes'
+  description: 'OpenClaw — v2026.9.5: 20 other changes'
   evidence:
   - quote: In shared sessions, each person’s live draft now appears in a softer chat
       bubble labeled Typing · not sent , or as their own typing dots. These temporary
@@ -152,27 +142,22 @@ record:
   slug: 20-context-window-changes-in-v2026-9-5
   source_release: openclaw-2026-09-19-v2026-9-5-506f537c
   source_type: openclaw_changelog
-  theme: context-window
-  title: 20 Context Window changes in v2026.9.5
+  theme: uncategorized
+  theme_resolution: semantic-boundary-review-v1
+  theme_review_reason: semantic boundary requires source-context review
+  title: 20 other changes in v2026.9.5
   type: change
-related_changes:
-- '[[Changes/Cline/2026-09-17-long-tasks-now-compact-when-they-actually-need-to-rather-than-running-out-of-roo|Long
-  tasks now compact when they actually need to rather than running out of room]]'
-- '[[Changes/Codex CLI/2026-09-17-20-context-window-changes-in-rust-v0-155-0|20 Context
-  Window changes in rust-v0.155.0]]'
-- '[[Changes/Lovable/2026-09-18-type-or-to-add-context-and-skills-where-you-type|Type
-  @ or / to add context and skills where you type]]'
 source_release: '[[Releases/OpenClaw/openclaw-2026-09-19-v2026-9-5-506f537c|openclaw-2026-09-19-v2026-9-5-506f537c]]'
 source_type: openclaw_changelog
-theme: context-window
-title: 20 Context Window changes in v2026.9.5
+theme: uncategorized
+title: 20 other changes in v2026.9.5
 type: change
 ---
 
 <!-- chronolog:begin region="header" -->
-# 20 Context Window changes in v2026.9.5
+# 20 other changes in v2026.9.5
 
-**OpenClaw** · 2026-09-19 · [[Themes/context-window|Context Window]] · Digest · [Official source](https://docs.openclaw.ai/releases/2026.9.5) · from [[Releases/OpenClaw/openclaw-2026-09-19-v2026-9-5-506f537c|v2026.9.5]]
+**OpenClaw** · 2026-09-19 · Other changes · Digest · [Official source](https://docs.openclaw.ai/releases/2026.9.5) · from [[Releases/OpenClaw/openclaw-2026-09-19-v2026-9-5-506f537c|v2026.9.5]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -240,8 +225,7 @@ Source: https://docs.openclaw.ai/releases/2026.9.5
 - [[Changes/OpenClaw/2026-09-19-you-can-now-install-the-cli-on-freebsd-with-install-cli-sh-using-system-node-and|Install the CLI on FreeBSD with install-cli.sh using system Node and npm]] · Enterprise and Administration
 - [[Changes/OpenClaw/2026-09-19-6-pricing-model-changes-in-v2026-9-5|6 Pricing Model changes in v2026.9.5]] · Pricing Model
 - [[Changes/OpenClaw/2026-09-19-28-account-and-access-changes-in-v2026-9-5|28 Account and Access changes in v2026.9.5]] · Account and Access
-- [[Changes/OpenClaw/2026-09-19-31-memory-and-personalization-changes-in-v2026-9-5|31 Memory and Personalization changes in v2026.9.5]] · Memory and Personalization
-- [[Changes/OpenClaw/2026-09-19-you-can-now-ask-btw-side-questions-about-photos-attached-to-the-current-message|Ask /btw side questions about photos attached to the current message when using…]] · Apps and Integrations
+- [[Changes/OpenClaw/2026-09-19-you-can-now-ask-btw-side-questions-about-photos-attached-to-the-current-message|Ask /btw side questions about photos attached to the current message when using…]] · Multimodal Input
 - [[Changes/OpenClaw/2026-09-19-52-apps-and-integrations-changes-in-v2026-9-5|52 Apps and Integrations changes in v2026.9.5]] · Apps and Integrations
 - [[Changes/OpenClaw/2026-09-19-23-mobile-and-desktop-changes-in-v2026-9-5|23 Mobile and Desktop changes in v2026.9.5]] · Mobile and Desktop
 - [[Changes/OpenClaw/2026-09-19-6-search-and-browsing-changes-in-v2026-9-5|6 Search and Browsing changes in v2026.9.5]] · Search and Browsing
@@ -250,20 +234,16 @@ Source: https://docs.openclaw.ai/releases/2026.9.5
 - [[Changes/OpenClaw/2026-09-19-7-files-and-data-changes-in-v2026-9-5|7 Files and Data changes in v2026.9.5]] · Files and Data
 - [[Changes/OpenClaw/2026-09-19-15-voice-and-audio-changes-in-v2026-9-5|15 Voice and Audio changes in v2026.9.5]] · Voice and Audio
 - [[Changes/OpenClaw/2026-09-19-shared-helpers-consolidate-repeated-implementation-including-preparation-and-res|Shared helpers consolidate repeated implementation, including preparation…]] · Video Generation
+- [[Changes/OpenClaw/2026-09-19-31-memory-and-personalization-changes-in-v2026-9-5|31 other changes in v2026.9.5]] · Other changes
 - [[Changes/OpenClaw/2026-09-19-171-other-changes-in-v2026-9-5|171 other changes in v2026.9.5]] · Other changes
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Context Window
 
-- Earlier: 2026-09-18 · Lovable · [[Changes/Lovable/2026-09-18-type-or-to-add-context-and-skills-where-you-type|Type @ or / to add context and skills where you type]]
-- Later: 2026-09-21 · Devin · [[Changes/Devin/2026-09-21-rotate-bitbucket-data-center-tokens|Rotate Bitbucket Data Center Tokens]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
-## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

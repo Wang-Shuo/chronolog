@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: aca2fe822b7d14717fd3ec107b49c76f6ee76b8939767602aa4ffa5df31fd381
+machine_hash: f0f80a135cd8ba4cca892a74e0ae2582e0cef7a9523a863289891ca4080f4897
 product: dify
 product_name: Dify
 record:
@@ -42,10 +42,9 @@ record:
   title: 2 Files and Data changes in 0.3.27
   type: change
 related_changes:
-- '[[Changes/Dify/2023-08-31-document-limit-by-johnjyong-in-https-github-com-langgenius-dify-pull-999|document
-  limit]]'
 - '[[Changes/Dify/2023-09-09-feat-optimize-high-load-sql-query-of-document-segment-by-takatost-in-https-githu|feat:
   optimize high load sql query of document segment]]'
+- '[[Changes/Descript/2023-09-18-new-add-layer-panel|New add layer panel]]'
 - '[[Changes/Dify/2023-10-11-document-segmentapi-add-get-update-delete-operate-by-charli117-in-https-github-c|document
   segmentApi Add get&update&delete operate]]'
 source_release: '[[Releases/Dify/dify-2023-10-12-0-3-27-github-124847543-d3e6351f|dify-2023-10-12-0-3-27-github-124847543-d3e6351f]]'
@@ -59,6 +58,8 @@ type: change
 # 2 Files and Data changes in 0.3.27
 
 **Dify** · 2023-10-12 · [[Themes/file-data|Files and Data]] · Digest · [Official source](https://github.com/langgenius/dify/releases/tag/0.3.27) · from [[Releases/Dify/dify-2023-10-12-0-3-27-github-124847543-d3e6351f|v0.3.27]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -88,7 +89,7 @@ Source: https://github.com/langgenius/dify/releases/tag/0.3.27
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-in-document-export-there-s-a-field-where-the-user-can-add-the-number-of-seconds|Timecode offset]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-in-document-export-there-s-a-field-where-the-user-can-add-the-number-of-seconds|Timecode offset]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

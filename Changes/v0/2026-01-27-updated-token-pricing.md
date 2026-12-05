@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: pricing
-machine_hash: a31cfd8400b39012aa07c0fcceec7e40983a38cac135817a387f12aba2ff267e
+machine_hash: 59491dbceaca402ee89895e45fe1e246185be68e7a6667d0055216c612ef2862
 product: v0
 product_name: v0
 record:
@@ -41,8 +41,7 @@ record:
   title: Updated token pricing
   type: change
 related_changes:
-- '[[Changes/OpenCode/2026-01-19-core-use-single-global-event-subscription-and-route-by-session-id-in-acp|Core
-  Use single global event subscription and route by session ID in ACP]]'
+- '[[Changes/Replit/2026-01-16-mobile-apps-on-replit|Mobile Apps on Replit]]'
 - '[[Changes/v0/2026-01-19-improved-pricing-structure|Improved pricing structure]]'
 - '[[Changes/Suno/2026-01-27-to-try-it-for-yourself-go-to-create-choose-sounds-from-the-custom-dropdown-and-m|To
   try it for yourself, go to Create, choose Sounds from the Custom dropdown…]]'
@@ -57,6 +56,8 @@ type: change
 # Updated token pricing
 
 **v0** · 2026-01-27 · [[Themes/pricing-model|Pricing Model]] · Pricing · [Official source](https://v0.app/changelog#2026-01-27) · from [[Releases/v0/v0-2026-01-27-2026-01-27-d9e1a54f|Bug fixes and improvements for Jan 27th]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -79,7 +80,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

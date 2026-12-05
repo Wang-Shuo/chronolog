@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: d6bd4987a5d0c167b94364eba9ae556f89f95b22b84d6c4028193ef51e6f4580
+machine_hash: c490836db39010a79df021bf6445a4fdd9635bf907f0bb378fe6ae9125b49f68
 product: aider
 product_name: Aider
 record:
@@ -42,10 +42,9 @@ record:
   title: 2 Mobile and Desktop changes in v0.8.0
   type: change
 related_changes:
+- '[[Changes/Raycast/2023-03-29-history|History]]'
 - '[[Changes/ChatGPT/2023-05-24-good-news-we-re-expanding-availability-of-the-chatgpt-app-for-ios-to-more-countr-1a3e7f|ChatGPT
   app for iOS in more countries]]'
-- '[[Changes/ChatGPT/2023-05-24-you-can-now-disable-your-chat-history-on-ios-conversations-started-on-your-devic|Disable
-  chat history on iOS]]'
 - '[[Changes/ChatGPT/2023-06-22-we-ve-made-two-updates-to-the-mobile-chatgpt-app|ChatGPT
   makes two updates to the mobile ChatGPT app]]'
 source_release: '[[Releases/Aider/aider-2023-07-06-v0-8-0-github-111327840-d84e85ae|aider-2023-07-06-v0-8-0-github-111327840-d84e85ae]]'
@@ -59,6 +58,8 @@ type: change
 # 2 Mobile and Desktop changes in v0.8.0
 
 **Aider** · 2023-07-06 · [[Themes/mobile-desktop|Mobile and Desktop]] · Digest · [Official source](https://github.com/Aider-AI/aider/releases/tag/v0.8.0) · from [[Releases/Aider/aider-2023-07-06-v0-8-0-github-111327840-d84e85ae|v0.8.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -88,7 +89,7 @@ Source: https://github.com/Aider-AI/aider/releases/tag/v0.8.0
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

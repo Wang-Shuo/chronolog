@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 84c86f38ca5e8962aa9763cbb71d13c40b86b4c7c79584ee040dfcfbf8adebff
+machine_hash: 3610811afe8554a02b7d0659e4a8700ae69164f284a4e64b8b1f1dfdd0726a23
 product: midjourney
 product_name: Midjourney
 record:
@@ -63,6 +63,8 @@ type: change
 # How to enable HD Video mode
 
 **Midjourney** · 2025-08-07 · [[Themes/multimodal|Multimodal Input]] · Launch · [Official source](https://updates.midjourney.com/hd-mode-for-video/) · from [[Releases/Midjourney/midjourney-2025-08-07-https-updates-midjourney-com-hd-mode-for-video-7961c4e5|HD mode for video]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -89,7 +91,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -1,0 +1,17 @@
+{
+  "purpose": "Complete generic entry regression with multiple bounded groups; reuse existing 133 development records only",
+  "prior_manifest_sha256": "b7dce485fd581ac459e742a6ce0db067703c25739eb38ff5116db286518f4a09",
+  "inputs": 133,
+  "max_batch_records": 64,
+  "max_batch_tokens": 32000,
+  "max_total_seconds": 3600,
+  "requirements": [
+    "exact frozen inputs",
+    "exact all31 probabilities and themes against v31",
+    "successful final supervisor",
+    "packaging and empty-review application fidelity"
+  ],
+  "new_quality_experiment": false,
+  "new_independent_samples_selected": false,
+  "candidate_installed": false
+}

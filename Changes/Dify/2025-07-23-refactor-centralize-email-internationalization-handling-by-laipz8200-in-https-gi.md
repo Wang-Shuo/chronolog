@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 1ae3bbf09afdf4335a1a312df7d89144aea4e034683fec8a44a1a80eb627125e
+machine_hash: f8356c2b4a861a1caf2a7d8339ff1375ca9726fcabf9b81183c2c5d2ca33c6ce
 product: dify
 product_name: Dify
 record:
@@ -59,6 +59,8 @@ type: change
 # refactor: centralize email internationalization handling
 
 **Dify** · 2025-07-23 · [[Themes/accessibility-localization|Accessibility and Localization]] · [Official source](https://github.com/langgenius/dify/releases/tag/1.7.0) · from [[Releases/Dify/dify-2025-07-23-1-7-0-github-234517527-27158f09|v1.7.0 - Tool OAuth & Plugin Auto-Upgrade Enhanced]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -79,7 +81,7 @@ type: change
 - [[Changes/Dify/2025-07-23-minor-typo-fix-remove-debug-code-and-fix-typo-by-neatguycoding-in-https-github-c|minor typo fix: remove debug code and fix typo]] · Developer Workflow
 - [[Changes/Dify/2025-07-23-3-interface-experience-changes-in-1-7-0|3 Interface Experience changes in 1.7.0]] · Interface Experience
 - [[Changes/Dify/2025-07-23-2-voice-and-audio-changes-in-1-7-0|2 Voice and Audio changes in 1.7.0]] · Voice and Audio
-- [[Changes/Dify/2025-07-23-2-model-support-changes-in-1-7-0|2 Model Support changes in 1.7.0]] · Model Support
+- [[Changes/Dify/2025-07-23-2-model-support-changes-in-1-7-0|2 other changes in 1.7.0]] · Other changes
 - [[Changes/Dify/2025-07-23-90-other-changes-in-1-7-0|90 other changes in 1.7.0]] · Other changes
 <!-- chronolog:end -->
 
@@ -93,7 +95,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-11-19 · Raycast · [[Changes/Raycast/2020-11-19-improved-searching-for-localized-application-and-preference-names|Improved searching for localized application and preference names]]
+- Earliest classified record in the tracked set (unreviewed): 2020-11-19 · Raycast · [[Changes/Raycast/2020-11-19-improved-searching-for-localized-application-and-preference-names|Improved searching for localized application and preference names]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

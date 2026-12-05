@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: change
-machine_hash: 5bc601c51d2a4dc5f4f4c391b37049a9c732e28a7c85b1e7031f7441bcedd0df
+machine_hash: ec220dc49d6fec67842c9598e40a74502db5e4fcdce873a34b0fdb45592d92b4
 product: cline
 product_name: Cline
 record:
@@ -59,6 +59,8 @@ type: change
 # Add Skills system for reusable, on-demand agent instructions
 
 **Cline** · 2026-01-09 · [[Themes/agent-mode|Agent Mode]] · [Official source](https://github.com/cline/cline/releases/tag/v3.48.0) · from [[Releases/Cline/cline-2026-01-09-v3-48-0-github-275594973-5b3ea2b9|v3.48.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -85,7 +87,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

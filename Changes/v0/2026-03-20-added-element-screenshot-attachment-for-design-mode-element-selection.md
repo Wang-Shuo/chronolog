@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 8504ffc22c0a5199e0a249024f2b82213ef33add9452d2031b33e9ef133e58b2
+machine_hash: f68d7cf3916670c9d82951bfe06eb9a99581ecac36f71764c873783de9c9a52a
 product: v0
 product_name: v0
 record:
@@ -59,6 +59,8 @@ type: change
 # Added element screenshot attachment for design mode element selection
 
 **v0** · 2026-03-20 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://v0.app/changelog#2026-03-20) · from [[Releases/v0/v0-2026-03-20-2026-03-20-d0928006|Bug fixes and improvements for Mar 20th]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -83,7 +85,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

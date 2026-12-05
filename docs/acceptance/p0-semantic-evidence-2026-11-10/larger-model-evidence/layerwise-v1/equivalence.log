@@ -1,0 +1,45 @@
+{"stage": "native-reference", "completed": 1, "total": 6}
+{"stage": "native-reference", "completed": 2, "total": 6}
+{"stage": "native-reference", "completed": 3, "total": 6}
+{"stage": "native-reference", "completed": 4, "total": 6}
+{"stage": "native-reference", "completed": 5, "total": 6}
+{"stage": "native-reference", "completed": 6, "total": 6}
+{"stage": "layerwise-embedding", "inputs": 6, "prefix_tokens": 2889, "suffix_tokens": 1044, "active_gib": 0.04140165261924267}
+{"stage": "layerwise-layer", "completed": 1, "total": 32, "elapsed_s": 2.862, "active_gib": 0.030044564977288246, "peak_gib": 0.3808725234121084}
+{"stage": "layerwise-layer", "completed": 2, "total": 32, "elapsed_s": 1.668, "active_gib": 0.030044564977288246, "peak_gib": 0.3808725234121084}
+{"stage": "layerwise-layer", "completed": 3, "total": 32, "elapsed_s": 1.666, "active_gib": 0.030044564977288246, "peak_gib": 0.3808725234121084}
+{"stage": "layerwise-layer", "completed": 4, "total": 32, "elapsed_s": 1.141, "active_gib": 0.030059823766350746, "peak_gib": 0.3808725234121084}
+{"stage": "layerwise-layer", "completed": 5, "total": 32, "elapsed_s": 1.665, "active_gib": 0.030044564977288246, "peak_gib": 0.3808725234121084}
+{"stage": "layerwise-layer", "completed": 6, "total": 32, "elapsed_s": 1.675, "active_gib": 0.030044564977288246, "peak_gib": 0.3808725234121084}
+{"stage": "layerwise-layer", "completed": 7, "total": 32, "elapsed_s": 1.66, "active_gib": 0.030044564977288246, "peak_gib": 0.3808725234121084}
+{"stage": "layerwise-layer", "completed": 8, "total": 32, "elapsed_s": 1.153, "active_gib": 0.030059823766350746, "peak_gib": 0.3808725234121084}
+{"stage": "layerwise-layer", "completed": 9, "total": 32, "elapsed_s": 1.658, "active_gib": 0.030044564977288246, "peak_gib": 0.3808725234121084}
+{"stage": "layerwise-layer", "completed": 10, "total": 32, "elapsed_s": 1.65, "active_gib": 0.030044564977288246, "peak_gib": 0.3808725234121084}
+{"stage": "layerwise-layer", "completed": 11, "total": 32, "elapsed_s": 1.679, "active_gib": 0.030044564977288246, "peak_gib": 0.3808725234121084}
+{"stage": "layerwise-layer", "completed": 12, "total": 32, "elapsed_s": 1.139, "active_gib": 0.030059823766350746, "peak_gib": 0.3808725234121084}
+{"stage": "layerwise-layer", "completed": 13, "total": 32, "elapsed_s": 1.689, "active_gib": 0.030044564977288246, "peak_gib": 0.3808725234121084}
+{"stage": "layerwise-layer", "completed": 14, "total": 32, "elapsed_s": 1.666, "active_gib": 0.030044564977288246, "peak_gib": 0.3808725234121084}
+{"stage": "layerwise-layer", "completed": 15, "total": 32, "elapsed_s": 1.668, "active_gib": 0.030044564977288246, "peak_gib": 0.3808725234121084}
+{"stage": "layerwise-layer", "completed": 16, "total": 32, "elapsed_s": 1.155, "active_gib": 0.030059823766350746, "peak_gib": 0.3808725234121084}
+{"stage": "layerwise-layer", "completed": 17, "total": 32, "elapsed_s": 1.689, "active_gib": 0.030044564977288246, "peak_gib": 0.3808725234121084}
+{"stage": "layerwise-layer", "completed": 18, "total": 32, "elapsed_s": 1.666, "active_gib": 0.030044564977288246, "peak_gib": 0.3808725234121084}
+{"stage": "layerwise-layer", "completed": 19, "total": 32, "elapsed_s": 1.655, "active_gib": 0.030044564977288246, "peak_gib": 0.3808725234121084}
+{"stage": "layerwise-layer", "completed": 20, "total": 32, "elapsed_s": 1.138, "active_gib": 0.030059823766350746, "peak_gib": 0.3808725234121084}
+{"stage": "layerwise-layer", "completed": 21, "total": 32, "elapsed_s": 1.658, "active_gib": 0.030044564977288246, "peak_gib": 0.3808725234121084}
+{"stage": "layerwise-layer", "completed": 22, "total": 32, "elapsed_s": 1.676, "active_gib": 0.030044564977288246, "peak_gib": 0.3808725234121084}
+{"stage": "layerwise-layer", "completed": 23, "total": 32, "elapsed_s": 1.661, "active_gib": 0.030044564977288246, "peak_gib": 0.3808725234121084}
+{"stage": "layerwise-layer", "completed": 24, "total": 32, "elapsed_s": 1.139, "active_gib": 0.030059823766350746, "peak_gib": 0.3808725234121084}
+{"stage": "layerwise-layer", "completed": 25, "total": 32, "elapsed_s": 1.707, "active_gib": 0.030044564977288246, "peak_gib": 0.3808725234121084}
+{"stage": "layerwise-layer", "completed": 26, "total": 32, "elapsed_s": 1.675, "active_gib": 0.030044564977288246, "peak_gib": 0.3808725234121084}
+{"stage": "layerwise-layer", "completed": 27, "total": 32, "elapsed_s": 1.67, "active_gib": 0.030044564977288246, "peak_gib": 0.3808725234121084}
+{"stage": "layerwise-layer", "completed": 28, "total": 32, "elapsed_s": 1.142, "active_gib": 0.030059823766350746, "peak_gib": 0.3808725234121084}
+{"stage": "layerwise-layer", "completed": 29, "total": 32, "elapsed_s": 1.721, "active_gib": 0.030044564977288246, "peak_gib": 0.3808725234121084}
+{"stage": "layerwise-layer", "completed": 30, "total": 32, "elapsed_s": 1.693, "active_gib": 0.030044564977288246, "peak_gib": 0.3808725234121084}
+{"stage": "layerwise-layer", "completed": 31, "total": 32, "elapsed_s": 1.742, "active_gib": 0.030044564977288246, "peak_gib": 0.3808725234121084}
+{"stage": "layerwise-layer", "completed": 32, "total": 32, "elapsed_s": 1.059, "active_gib": 0.030059823766350746, "peak_gib": 0.3808725234121084}
+{"complete": true, "quality_evaluated": false, "expected_labels_used": false, "model": "original Qwen3.5-9B 4bit, native BF16", "native_chunk_tokens": 32, "layerwise_chunk_tokens": 32, "all_scores_exact": false, "all_selected_labels_equal": true, "native_seconds": 23.769659040997794, "native_peak_gpu_gib": 5.250949325039983, "limitation": "Six old development inputs verify implementation equivalence, not classification quality or independent acceptance."}
+Traceback (most recent call last):
+  File "/Users/wangshuo/SideProjects/chronolog/_pipeline/semantic-lab/verify_layerwise_model.py", line 106, in <module>
+    assert result['all_scores_exact'] and result['all_selected_labels_equal']
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

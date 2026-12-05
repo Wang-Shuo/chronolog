@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: change
-machine_hash: b4680aefb7ea0d54fb5e1cb48ec5cb80a1e0ddcd12905aff9f013bed704e3227
+machine_hash: ec82f289ed01a0fde5a1aae0f4a78d0c1e7e1d1817090be50898f99a9aa71fc1
 product: ollama
 product_name: Ollama
 record:
@@ -76,6 +76,8 @@ type: change
 # Agent web search and fetch now tell users to run `ollama signin` when authentication…
 
 **Ollama** · 2026-07-16 · [[Themes/account-access|Account and Access]] · [Official source](https://github.com/ollama/ollama/releases/tag/v0.32.1) · from [[Releases/Ollama/ollama-2026-07-16-v0-32-1-github-354673173-8c5519c6|v0.32.1]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -102,7 +104,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

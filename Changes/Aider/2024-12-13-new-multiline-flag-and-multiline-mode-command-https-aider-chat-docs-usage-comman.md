@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: d6a40481232f6c7cf8a58ee02821eee5863ac1bbb2943e68eb84c39464b8d59a
+machine_hash: e44bd8d9e09cf2fd8cb814d1f5187e2c71e5a742e1133c2361d6ad9f85a1664e
 product: aider
 product_name: Aider
 record:
@@ -64,6 +64,8 @@ type: change
 # [New `--multiline` flag and `/multiline-mode`…
 
 **Aider** · 2024-12-13 · [[Themes/developer-workflow|Developer Workflow]] · [Official source](https://github.com/Aider-AI/aider/releases/tag/v0.69.0) · from [[Releases/Aider/aider-2024-12-13-v0-69-0-github-190706820-c74597ab|Aider v0.69.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -91,7 +93,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
+- Earliest classified record in the tracked set (unreviewed): 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

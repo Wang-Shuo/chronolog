@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 9ad44bdc6045f0f917e72c6b5f301a328c3bc1e49795d2afb352dfd40aea26fb
+machine_hash: 566b2238adc3d56826ea146b74c6184a829125182da657d8a1ebb9b9ee99b709
 product: github-copilot-cli
 product_name: GitHub Copilot CLI
 record:
@@ -41,8 +41,8 @@ record:
   title: Long-running sessions refresh enterprise managed settings hourly
   type: change
 related_changes:
-- '[[Changes/Lovable/2026-07-09-enterprise-member-profiles-are-now-private-by-default|Enterprise
-  member profiles are now private by default]]'
+- '[[Changes/Lovable/2026-07-09-workspace-invitations-expire-after-30-days|Workspace
+  invitations expire after 30 days]]'
 - '[[Changes/Devin/2026-07-10-this-release-also-includes-a-working-organization-filter-on-the-enterprise-sessi|This
   release also includes a working organization filter on the enterprise sessions…]]'
 - '[[Changes/Devin/2026-07-10-redesigned-account-switcher|Redesigned Account Switcher]]'
@@ -57,6 +57,8 @@ type: change
 # Long-running sessions refresh enterprise managed settings hourly
 
 **GitHub Copilot CLI** · 2026-07-10 · [[Themes/enterprise-admin|Enterprise and Administration]] · [Official source](https://github.com/github/copilot-cli/releases/tag/v1.0.70) · from [[Releases/GitHub Copilot CLI/github-copilot-cli-2026-07-10-v1-0-70-github-351853788-0192ae35|1.0.70]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -90,7 +92,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
+- Earliest classified record in the tracked set (unreviewed): 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

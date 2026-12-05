@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 2ddb2416399bc667713d0a337b94fd8daa6aa5ee3e96a20ea381c7ef253f6c94
+machine_hash: cd8df32db68035ae1a4540960ebe56c1dcf0b8fd11a8a672867b4e0d88255dea
 product: raycast
 product_name: Raycast
 record:
@@ -68,6 +68,8 @@ type: change
 # Meet your new keyboard
 
 **Raycast** · 2026-10-29 · [[Themes/voice|Voice and Audio]] · Launch · [Official source](https://www.raycast.com/changelog/ios/1-5-0) · from [[Releases/Raycast/raycast-2026-10-29-ios-1-5-0-079ff10a|Raycast ios 1.5.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -97,7 +99,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

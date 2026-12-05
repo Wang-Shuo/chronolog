@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 32154bed9a0cd73e634b50f18209162205c4c478ed35ea5a784d32ee7aa6aa99
+machine_hash: ff2d13ef3e893d556bc1dc10f271466ca7d1b444bbbd28e08ae860ef4dae826d
 product: cline
 product_name: Cline
 record:
@@ -58,6 +58,8 @@ type: change
 # Add Claude Sonnet 4.5
 
 **Cline** · 2025-09-29 · [[Themes/model-support|Model Support]] · [Official source](https://github.com/cline/cline/releases/tag/v3.32.2) · from [[Releases/Cline/cline-2025-09-29-v3-32-2-github-250891897-c4382ca3|v3.32.2]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -83,7 +85,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

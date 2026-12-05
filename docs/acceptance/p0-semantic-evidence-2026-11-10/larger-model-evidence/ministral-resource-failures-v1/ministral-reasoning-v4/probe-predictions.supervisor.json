@@ -1,0 +1,6 @@
+{
+  "exit_code": -15,
+  "watchdog_stop": "fixed free-disk reserve crossed",
+  "elapsed_s": 18.502,
+  "free_disk_bytes": 4638212096
+}

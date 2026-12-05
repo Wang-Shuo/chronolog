@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 74cf1e495c7bbcbc2f5169c6c205dae89d730fbf924305f50b213ef08a1ad814
+machine_hash: 5b926de173a2de7295764b99e870a80e510d26a89d5902f3426af76fe38e19b7
 product: descript
 product_name: Descript
 record:
@@ -62,6 +62,8 @@ type: change
 # Batch clip editing
 
 **Descript** · 2021-05-12 · [[Themes/editor-experience|Editor Experience]] · [Official source](https://feedback.descript.com/changelog/batch-clip-editing) · from [[Releases/Descript/descript-2021-05-12-6390c9a24a4a0d64fa5641ec-ffe9a6d0|Batch clip editing]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -84,7 +86,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

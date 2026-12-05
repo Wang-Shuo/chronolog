@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 8876bbb3cb87699187ac6123f6c729eafe514b83c4f6a9e10bd923fcb8487bfd
+machine_hash: d7567e55804f3ea2fea29212f5a432b55f89e8bd291b2176190ac3ae2b38a46d
 product: replit
 product_name: Replit
 record:
@@ -63,6 +63,8 @@ type: change
 # Live activities on iOS
 
 **Replit** · 2025-08-08 · [[Themes/mobile-desktop|Mobile and Desktop]] · Launch · [Official source](https://docs.replit.com/updates/2025/08/08/changelog) · from [[Releases/Replit/replit-2025-08-08-2025-08-08-cb053c3d|Replit updates — 2025-08-08]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -77,7 +79,7 @@ type: change
 - [[Changes/Replit/2025-08-08-object-storage-agent-integration|Object Storage Agent integration]] · Account and Access
 - [[Changes/Replit/2025-08-08-improved-filesystem-search|Improved filesystem search]] · Context Window
 - [[Changes/Replit/2025-08-08-image-generation-full-rollout|Image generation full rollout]] · Image Generation
-- [[Changes/Replit/2025-08-08-streamline-your-team-management-with-enhanced-scim-https-docs-replit-com-teams-i|Streamline your team management with enhanced…]] · Collaboration
+- [[Changes/Replit/2025-08-08-streamline-your-team-management-with-enhanced-scim-https-docs-replit-com-teams-i|Streamline your team management with enhanced…]] · Enterprise and Administration
 - [[Changes/Replit/2025-08-08-enterprise|Enterprise]] · Enterprise and Administration
 - [[Changes/Replit/2025-08-08-replit-app-to-organization-transfer|Replit App to Organization transfer]] · Collaboration
 - [[Changes/Replit/2025-08-08-visual-editor-focus-improvement|Visual Editor focus improvement]] · Editor Experience
@@ -94,7 +96,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

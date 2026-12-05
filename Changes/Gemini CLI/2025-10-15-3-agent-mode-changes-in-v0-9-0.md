@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 79ad87e417d5b797ba4a67988449d5c7b3adc3ee2566c4667dd088ebf249bc39
+machine_hash: 0339e54682f72d51905f828832cd7b0333f960835f856c441e90d0dfca6448e1
 product: gemini-cli
 product_name: Gemini CLI
 record:
@@ -61,6 +61,8 @@ type: change
 # 3 Agent Mode changes in v0.9.0
 
 **Gemini CLI** · 2025-10-15 · [[Themes/agent-mode|Agent Mode]] · Digest · [Official source](https://github.com/google-gemini/gemini-cli/releases/tag/v0.9.0) · from [[Releases/Gemini CLI/gemini-cli-2025-10-15-v0-9-0-github-254729703-41b9b488|Release v0.9.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -78,11 +80,11 @@ Source: https://github.com/google-gemini/gemini-cli/releases/tag/v0.9.0
 <!-- chronolog:begin region="context" -->
 ## Also in this release
 
-- [[Changes/Gemini CLI/2025-10-15-3-model-support-changes-in-v0-9-0|3 Model Support changes in v0.9.0]] · Model Support
 - [[Changes/Gemini CLI/2025-10-15-3-developer-workflow-changes-in-v0-9-0|3 Developer Workflow changes in v0.9.0]] · Developer Workflow
 - [[Changes/Gemini CLI/2025-10-15-cleanup-useselectionlist-and-fix-infinite-loop-in-debug-mode-issues-by-jacob314|Cleanup useSelectionList and fix infinite loop in debug mode issues]] · Automation and Scheduling
 - [[Changes/Gemini CLI/2025-10-15-4-editor-experience-changes-in-v0-9-0|4 Editor Experience changes in v0.9.0]] · Editor Experience
 - [[Changes/Gemini CLI/2025-10-15-3-apps-and-integrations-changes-in-v0-9-0|3 Apps and Integrations changes in v0.9.0]] · Apps and Integrations
+- [[Changes/Gemini CLI/2025-10-15-3-model-support-changes-in-v0-9-0|3 other changes in v0.9.0]] · Other changes
 - [[Changes/Gemini CLI/2025-10-15-26-other-changes-in-v0-9-0|26 other changes in v0.9.0]] · Other changes
 <!-- chronolog:end -->
 
@@ -96,7 +98,7 @@ Source: https://github.com/google-gemini/gemini-cli/releases/tag/v0.9.0
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

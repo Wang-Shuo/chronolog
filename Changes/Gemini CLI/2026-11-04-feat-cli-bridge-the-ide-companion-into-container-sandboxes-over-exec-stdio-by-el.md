@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 8ed9d5d48db8e9192c80eced9b9c80466509bbd63c20d3a63838e449cc8a5991
+machine_hash: cdd12135c31aac3d9d53899014ebe1ce246a8ef0234d09e57789f82ab019e000
 product: gemini-cli
 product_name: Gemini CLI
 record:
@@ -58,6 +58,8 @@ type: change
 # feat(cli): bridge the IDE companion into container sandboxes over exec stdio
 
 **Gemini CLI** · 2026-11-04 · [[Themes/editor-experience|Editor Experience]] · [Official source](https://github.com/google-gemini/gemini-cli/releases/tag/v0.67.0) · from [[Releases/Gemini CLI/gemini-cli-2026-11-04-v0-67-0-github-434415349-61471746|Release v0.67.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -78,13 +80,13 @@ type: change
 ## Nearby in Editor Experience
 
 - Earlier: 2026-11-04 · Dify · [[Changes/Dify/2026-11-04-3-editor-experience-changes-in-1-19-0|3 Editor Experience changes in 1.19.0]]
-- Later: 2026-11-04 · Microsoft 365 Copilot · [[Changes/Microsoft 365 Copilot/2026-11-04-authoritative-content-management-for-microsoft-365-copilot-search-web-microsoft|Authoritative content management for Microsoft 365 Copilot Search…]]
+- Later: 2026-11-04 · Microsoft 365 Copilot · [[Changes/Microsoft 365 Copilot/2026-11-04-copilot-cowork-supports-local-microsoft-edge-browser-use-web-microsoft-365-copil|Copilot Cowork supports local Microsoft Edge browser use Web (Microsoft 365 Copilot)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

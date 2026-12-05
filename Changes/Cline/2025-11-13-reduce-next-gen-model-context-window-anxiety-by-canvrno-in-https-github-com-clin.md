@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 451417d415f46c2797dcb23648f0b62c543aa0e082f8a44cac9a6ea62ba61991
+machine_hash: 0ddc96f137c8e74a947ab7b66b9c616d51633bebd3946454cd636dc4cfe1e5a8
 product: cline
 product_name: Cline
 record:
@@ -71,6 +71,8 @@ type: change
 # Reduce next-gen model context window anxiety
 
 **Cline** · 2025-11-13 · [[Themes/context-window|Context Window]] · [Official source](https://github.com/cline/cline/releases/tag/v3.37.0) · from [[Releases/Cline/cline-2025-11-13-v3-37-0-github-262246065-f6c1ac93|v3.37.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -102,7 +104,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

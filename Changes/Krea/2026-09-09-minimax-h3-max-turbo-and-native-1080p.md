@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: a34e8a26dde63774aa5380b7d55c0396b3e0823acbb02fffa64c6fa54e559e83
+machine_hash: 2996957d237e6aecd821ace17d3416a63f564f63670b15249ef7b679a5c6bfd5
 product: krea
 product_name: Krea
 record:
@@ -84,6 +84,8 @@ type: change
 # MiniMax H3 Max Turbo and native 1080p
 
 **Krea** · 2026-09-09 · [[Themes/reliability-performance|Reliability and Performance]] · Launch · [Official source](https://www.krea.ai/docs/changelog) · from [[Releases/Krea/krea-2026-09-09-2026-09-09-elements-in-seedance-studio-gpt-image-2-5-models-mini-abc5ae0d|Elements in Seedance Studio, GPT Image 2.5 models, MiniMax H3 Max Turbo with native 1080p, postpaid invoicing, and Kling retirements]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -118,7 +120,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

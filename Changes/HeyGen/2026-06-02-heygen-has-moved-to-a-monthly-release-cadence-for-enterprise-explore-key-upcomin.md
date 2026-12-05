@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 13a2f5d248a9ea26d51bb2d861eae64a968e770766438fd7d7f9649992b0fb66
+machine_hash: e3a7a4efc415e79a0843955bb373877d00cc124fdc21d4dc9a113e7443f6b2d3
 product: heygen
 product_name: HeyGen
 record:
@@ -43,12 +43,11 @@ record:
   title: HeyGen has moved to a monthly release cadence for enterprise
   type: change
 related_changes:
+- '[[Changes/Gamma/2026-05-29-api-delete-is-here|API delete is here]]'
 - '[[Changes/Replit/2026-05-29-upgrade-to-enterprise-without-leaving-replit|Upgrade
   to Enterprise without leaving Replit]]'
 - '[[Changes/Open WebUI/2026-06-01-2-enterprise-and-administration-changes-in-v0-9-6|2
   Enterprise and Administration changes in v0.9.6]]'
-- '[[Changes/Claude/2026-06-02-enterprise-plans-can-manage-admin-permissions-with-custom-roles|Enterprise
-  plans can manage admin permissions with custom roles]]'
 source_release: '[[Releases/HeyGen/heygen-2026-06-02-https-heygen-noticeable-news-publications-june-2026-enterprise-r-c322a0ce|heygen-2026-06-02-https-heygen-noticeable-news-publications-june-2026-enterprise-r-c322a0ce]]'
 source_type: heygen_changelog
 theme: enterprise-admin
@@ -60,6 +59,8 @@ type: change
 # HeyGen has moved to a monthly release cadence for enterprise
 
 **HeyGen** · 2026-06-02 · [[Themes/enterprise-admin|Enterprise and Administration]] · [Official source](https://heygen.noticeable.news/publications/june-2026-enterprise-releases) · from [[Releases/HeyGen/heygen-2026-06-02-https-heygen-noticeable-news-publications-june-2026-enterprise-r-c322a0ce|June 2026 Enterprise Releases]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -74,7 +75,6 @@ type: change
 - [[Changes/HeyGen/2026-06-02-new-brand-section|New Brand section]] · Enterprise and Administration
 - [[Changes/HeyGen/2026-06-02-7-enterprise-and-administration-changes-in-june-2026-enterprise-releases|7 Enterprise and Administration changes in June 2026 Enterprise Releases]] · Enterprise and Administration
 - [[Changes/HeyGen/2026-06-02-voices-tab-refresh|Voices tab refresh]] · Editor Experience
-- [[Changes/HeyGen/2026-06-02-workspace-controls|Workspace controls]] · Enterprise and Administration
 - [[Changes/HeyGen/2026-06-02-we-ve-redesigned-the-organization-experience-by-consolidating-the-previous-membe|We've redesigned the Organization experience by consolidating the previous Members…]] · Editor Experience
 - [[Changes/HeyGen/2026-06-02-ai-governance-provides-a-centralized-place-for-admins-to-manage-how-ai-powered-f|AI Governance – Provides a centralized place for admins to manage how AI-powered…]] · Model Support
 - [[Changes/HeyGen/2026-06-02-the-organization-tab-now-begins-with-a-team-overview-section-where-admins-can-vi|The Organization tab now begins with a Team Overview section, where admins can view…]] · Collaboration
@@ -92,14 +92,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Enterprise and Administration
 
-- Earlier: 2026-06-02 · Claude · [[Changes/Claude/2026-06-02-enterprise-plans-can-manage-admin-permissions-with-custom-roles|Enterprise plans can manage admin permissions with custom roles]]
+- Earlier: 2026-06-01 · Open WebUI · [[Changes/Open WebUI/2026-06-01-2-enterprise-and-administration-changes-in-v0-9-6|2 Enterprise and Administration changes in v0.9.6]]
 - Later: 2026-06-02 · Microsoft 365 Copilot · [[Changes/Microsoft 365 Copilot/2026-06-02-automate-agent-lifecycle-management-with-policy-based-rules-windows-web-microsof|Automate agent lifecycle management with policy-based rules Windows…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
+- Earliest classified record in the tracked set (unreviewed): 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

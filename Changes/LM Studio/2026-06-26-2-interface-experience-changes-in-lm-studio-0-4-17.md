@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: f7e8699919b0dfbf73f5ae1fcefd81ee353d4006b2b5cb3618c4b3f69f9441eb
+machine_hash: 74d8486d3ed5f22faa1c098ad3b559491a30d953a0800b78977f4d812e26bf10
 product: lm-studio
 product_name: LM Studio
 record:
@@ -58,6 +58,8 @@ type: change
 # 2 Interface Experience changes in LM Studio 0.4.17
 
 **LM Studio** · 2026-06-26 · [[Themes/interface-experience|Interface Experience]] · Digest · [Official source](https://lmstudio.ai/changelog/lmstudio/lmstudio-v0.4.17) · from [[Releases/LM Studio/lm-studio-2026-06-26-0-4-17-019e1fa2|LM Studio 0.4.17]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -88,7 +90,7 @@ Source: https://lmstudio.ai/changelog/lmstudio/lmstudio-v0.4.17
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

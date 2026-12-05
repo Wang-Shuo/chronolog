@@ -1,23 +1,23 @@
 ---
 card_id: kimi-code-2026-06-29-a2d0d6
 date: '2026-06-29'
-description: 'Kimi Code · 2026-06-29 · Agent Mode: Add `KIMI_CODE_CUSTOM_HEADERS`
-  for custom outbound LLM request headers, and send the `User-Agent` header to non-Kimi…'
+description: 'Kimi Code · 2026-06-29 · Reliability and Performance: Add `KIMI_CODE_CUSTOM_HEADERS`
+  for custom outbound LLM request headers, and send the `User-Agent` header…'
 diffusion:
-  first_in_tracked: '[[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents,
-    new docs]]'
+  first_in_tracked: '[[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening
+    Projects is now much faster]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 1089
+  lag_days: 2779
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
-  theme: agent-mode
+  theme: reliability-performance
   tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: change
-machine_hash: d9c4433537992da742e7dfe2d24a68669b2897f67a9bf4e9341efe854924aa70
+machine_hash: b6acbf238b568aa8a995b4193300d41256393c8128dfcae19f574f28e045cb7a
 product: kimi-code
 product_name: Kimi Code
 record:
@@ -42,27 +42,21 @@ record:
   slug: add-kimi-code-custom-headers-for-custom-outbound-llm-request-headers-and-send-th
   source_release: kimi-code-2026-06-29-0-20-2-a1391f13
   source_type: kimi_code_changelog
-  theme: agent-mode
-  theme_matches:
-  - matched_terms:
-    - agent
-    score: 50
-    theme: agent-mode
-  - matched_terms:
-    - llm
-    score: 50
-    theme: model-support
-  theme_resolution: manual-semantic-rule-v1
+  theme: reliability-performance
+  theme_resolution: semantic-boundary-review-v1
   title: Add `KIMI_CODE_CUSTOM_HEADERS` for custom outbound LLM request headers, and
     send…
   type: change
 related_changes:
-- '[[Changes/ElevenLabs/2026-06-29-elevenagents|ElevenAgents]]'
-- '[[Changes/ElevenLabs/2026-06-29-elevenagents-a80e26|ElevenAgents]]'
-- '[[Changes/ElevenLabs/2026-06-29-elevenagents-d1c29a|ElevenAgents]]'
+- '[[Changes/Google Antigravity/2026-06-25-optimized-file-watching-notifications-to-prevent-visual-flickering-and-improve-p|Optimized
+  file watching notifications to prevent visual flickering and improve…]]'
+- '[[Changes/Ollama/2026-06-25-llm-size-mmproj-offload-by-projector-memory-by-dhiltgen-in-https-github-com-olla|llm:
+  size mmproj offload by projector memory]]'
+- '[[Changes/Kimi Code/2026-06-29-upgrade-web-markdown-renderer-dependencies-katex-markstream-vue-shiki-for-bug-fi|Upgrade
+  web markdown renderer dependencies (katex, markstream-vue, shiki) for bug…]]'
 source_release: '[[Releases/Kimi Code/kimi-code-2026-06-29-0-20-2-a1391f13|kimi-code-2026-06-29-0-20-2-a1391f13]]'
 source_type: kimi_code_changelog
-theme: agent-mode
+theme: reliability-performance
 title: Add KIMI_CODE_CUSTOM_HEADERS for custom outbound LLM request headers, and send…
 type: change
 ---
@@ -70,7 +64,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # Add `KIMI_CODE_CUSTOM_HEADERS` for custom outbound LLM request headers, and send…
 
-**Kimi Code** · 2026-06-29 · [[Themes/agent-mode|Agent Mode]] · [Official source](https://github.com/MoonshotAI/kimi-code/blob/main/docs/en/release-notes/changelog.md) · from [[Releases/Kimi Code/kimi-code-2026-06-29-0-20-2-a1391f13|Kimi Code 0.20.2 (2026-06-29)]]
+**Kimi Code** · 2026-06-29 · [[Themes/reliability-performance|Reliability and Performance]] · [Official source](https://github.com/MoonshotAI/kimi-code/blob/main/docs/en/release-notes/changelog.md) · from [[Releases/Kimi Code/kimi-code-2026-06-29-0-20-2-a1391f13|Kimi Code 0.20.2 (2026-06-29)]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -95,16 +91,16 @@ type: change
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Agent Mode
+## Nearby in Reliability and Performance
 
-- Earlier: 2026-06-29 · ElevenLabs · [[Changes/ElevenLabs/2026-06-29-elevenagents-d1c29a|ElevenAgents]]
+- Earlier: 2026-06-25 · Ollama · [[Changes/Ollama/2026-06-25-llm-size-mmproj-offload-by-projector-memory-by-dhiltgen-in-https-github-com-olla|llm: size mmproj offload by projector memory]]
 - Later: 2026-06-29 · Open WebUI · [[Changes/Open WebUI/2026-06-29-client-user-agent-forwarded-to-model-backends-the-browser-s-user-agent-is-now-pa|🪪 Client User-Agent forwarded to model backends. The browser's User-Agent is now…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

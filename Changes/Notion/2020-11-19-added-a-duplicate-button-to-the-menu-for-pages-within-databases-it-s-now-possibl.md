@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 3669456c36d752cb583573648344fc4a4bd6a7ec916427fb23aa1b1730215605
+machine_hash: a8297e43d2d0339f25115abc7dff8f3dabb06ee2084380cb24a7afdb5d55650a
 product: notion
 product_name: Notion
 record:
@@ -61,6 +61,8 @@ type: change
 # Added a Duplicate button to the ••• menu for pages within databases
 
 **Notion** · 2020-11-19 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://www.notion.com/releases/2020-11-19) · from [[Releases/Notion/notion-2020-11-19-https-www-notion-com-releases-2020-11-19-b4b1ddbb|SCIM + Bug Bash 🐛]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -81,13 +83,13 @@ type: change
 ## Nearby in Interface Experience
 
 - Earlier: 2020-11-11 · Raycast · [[Changes/Raycast/2020-11-11-2-interface-experience-changes-in-raycast-macos-v1-1-1-0|2 Interface Experience changes in Raycast macos-v1 1.1.0]]
-- Later: 2020-12-02 · Raycast · [[Changes/Raycast/2020-12-02-navigation-typing-alias-space-expands-associated-command-now-e-g-if-you-assign-f|Navigation: Typing alias + space expands associated command now]]
+- Later: 2020-11-19 · Raycast · [[Changes/Raycast/2020-11-19-feature-previews|Feature Previews]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

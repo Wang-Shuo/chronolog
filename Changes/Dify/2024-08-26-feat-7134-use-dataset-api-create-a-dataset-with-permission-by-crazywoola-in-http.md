@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 92f0550b48047a636aebffe23a0b5aa81ac4fc64b1bf75823af6ddde3258c467
+machine_hash: 3a0a0a4207c66105ee8ab2ce367bebfd62b58484ad6d414593fcecc0d569399c
 product: dify
 product_name: Dify
 record:
@@ -61,6 +61,8 @@ type: change
 # Feat/7134 use dataset api create a dataset with permission
 
 **Dify** · 2024-08-26 · [[Themes/safety-privacy|Safety and Privacy]] · [Official source](https://github.com/langgenius/dify/releases/tag/0.7.2) · from [[Releases/Dify/dify-2024-08-26-0-7-2-github-171932546-d3609102|v0.7.2]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -89,7 +91,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 14b4974af37bbd67b2e35913f841066806b13649d11f47dd0af22576c2771367
+machine_hash: a82e9841e1eef0754e99d9a9b164ff88478702d4e20bf9d9c90ef56b2cdddb34
 product: claude
 product_name: Claude
 record:
@@ -49,12 +49,13 @@ record:
   title: Claude Sonnet 5 launch
   type: change
 related_changes:
-- '[[Changes/ElevenLabs/2026-06-29-workspaces-e487d5|Workspaces]]'
 - '[[Changes/Kimi Code/2026-06-29-route-kimi-code-models-on-the-anthropic-compatible-protocol-through-the-beta-mes|Route
   Kimi Code models on the Anthropic-compatible protocol through the beta Messages
   API]]'
 - '[[Changes/Open WebUI/2026-06-29-25-model-support-changes-in-v0-10-0|25 Model Support
   changes in v0.10.0]]'
+- '[[Changes/Runway/2026-06-29-generate-up-to-120-seconds-of-dynamic-speech-sound-design-and-music-with-simple|Seed
+  Audio 1.0]]'
 source_release: '[[Releases/Claude/claude-2026-06-30-2026-06-30-11e709aa|claude-2026-06-30-2026-06-30-11e709aa]]'
 source_type: claude_changelog
 theme: model-support
@@ -66,6 +67,8 @@ type: change
 # Claude Sonnet 5 launch
 
 **Claude** · 2026-06-30 · [[Themes/model-support|Model Support]] · Launch · [Official source](https://support.claude.com/en/articles/12138966-release-notes#h_20613bbcea) · from [[Releases/Claude/claude-2026-06-30-2026-06-30-11e709aa|Claude updates — 2026-06-30]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -81,14 +84,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Model Support
 
-- Earlier: 2026-06-29 · Open WebUI · [[Changes/Open WebUI/2026-06-29-25-model-support-changes-in-v0-10-0|25 Model Support changes in v0.10.0]]
+- Earlier: 2026-06-29 · Runway · [[Changes/Runway/2026-06-29-generate-up-to-120-seconds-of-dynamic-speech-sound-design-and-music-with-simple|Seed Audio 1.0]]
 - Later: 2026-06-30 · Claude Code · [[Changes/Claude Code/2026-06-30-introducing-claude-sonnet-5-now-the-default-model-in-claude-code-with-a-native-1|Introducing Claude Sonnet 5]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 29c6bf40c18bef5fe29c656dbde5f6b4bddc234edd9ea08830f4a49daa02ef68
+machine_hash: 33fa055fe18939b30e4a455cf20f3a8ace7d97671d49b767d59f63b96a2f50ce
 product: midjourney
 product_name: Midjourney
 record:
@@ -74,6 +74,8 @@ type: change
 # ICYMI – last week, we launched a few features on alpha.midjourney.com that we're…
 
 **Midjourney** · 2026-10-02 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://updates.midjourney.com/alpha-changelog-10-1-26/) · from [[Releases/Midjourney/midjourney-2026-10-02-https-updates-midjourney-com-alpha-changelog-10-1-26-83e7ba5a|Alpha Changelog - 10/1/26]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -102,7 +104,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

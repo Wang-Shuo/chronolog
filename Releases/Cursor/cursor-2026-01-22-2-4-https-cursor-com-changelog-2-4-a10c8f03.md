@@ -2,8 +2,9 @@
 changes_count: 19
 date: '2026-01-22'
 description: 'Cursor release Subagents, Skills, and Image Generation on 2026-01-22:
-  19 tracked changes across Agent Mode, Account and Access, Apps and Integrations…'
-machine_hash: d9d2fa096e860a07f83fff56b3ba1acf34338685c658c752715179ad9190c965
+  19 tracked changes across Agent Mode, Interface Experience, Account and Access,
+  Apps and…'
+machine_hash: 1acf83e99135e0867567f6ff1ec118a82d3d19eaedbb30c48d29bdd3724c1b84
 product: cursor
 product_name: Cursor
 record:
@@ -53,7 +54,7 @@ Tracked 19 cards from 61 candidate lines.
 - [[Changes/Cursor/2026-01-22-skills|Skills]] · Agent Mode · Launch
 - [[Changes/Cursor/2026-01-22-browser-can-now-request-local-network-permissions-fixing-authentication-flows-wi|Browser can now request local network permissions, fixing authentication flows…]] · Account and Access
 - [[Changes/Cursor/2026-01-22-4-agent-mode-changes-in-2-4|4 Agent Mode changes in 2.4]] · Agent Mode · Digest
-- [[Changes/Cursor/2026-01-22-windows-notifications-now-have-accept-reject-buttons-like-macos|Windows notifications now have accept/reject buttons like MacOS]] · Mobile and Desktop
+- [[Changes/Cursor/2026-01-22-windows-notifications-now-have-accept-reject-buttons-like-macos|Windows notifications now have accept/reject buttons like MacOS]] · Interface Experience
 - [[Changes/Cursor/2026-01-22-agents-are-solving-increasingly-complex-long-running-tasks-across-your-codebase|Agents are solving increasingly complex, long-running tasks across your codebase]] · Agent Mode
 - [[Changes/Cursor/2026-01-22-subagents|Subagents]] · Agent Mode · Launch
 - [[Changes/Cursor/2026-01-22-2-interface-experience-changes-in-2-4|2 Interface Experience changes in 2.4]] · Interface Experience · Digest

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 61e2da316a823342c04c74c6c2d3ff4ed95ced3310925a9038f2b9594853fda6
+machine_hash: f393bbe8e0d7f6806f15eea31d01cd101c7b147f34d1e502b76f2ef3ed136862
 product: kimi-code
 product_name: Kimi Code
 record:
@@ -57,6 +57,8 @@ type: change
 # web: Add a flat view to the sidebar session list
 
 **Kimi Code** · 2026-08-06 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://github.com/MoonshotAI/kimi-code/blob/main/docs/en/release-notes/changelog.md) · from [[Releases/Kimi Code/kimi-code-2026-08-06-0-34-0-c752f3e6|Kimi Code 0.34.0 (2026-08-06)]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -78,13 +80,13 @@ type: change
 ## Nearby in Interface Experience
 
 - Earlier: 2026-08-05 · Kimi Code · [[Changes/Kimi Code/2026-08-05-web-pin-sessions-to-the-top-of-the-sidebar|web: Pin sessions to the top of the sidebar]]
-- Later: 2026-08-06 · Superwhisper · [[Changes/Superwhisper/2026-08-06-faster-smoother-settings-window-with-refined-picker-disclosure-and-appearance-ca|Faster, smoother settings window with refined picker, disclosure, and Appearance…]]
+- Later: 2026-08-06 · Lovable · [[Changes/Lovable/2026-08-06-show-the-ai-s-thinking-in-your-app|Show the AI's thinking in your app]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

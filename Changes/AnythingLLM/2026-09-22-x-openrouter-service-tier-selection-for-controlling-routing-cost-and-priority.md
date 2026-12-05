@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: pricing
-machine_hash: c64626db2f5d95b9876e7b07b261f451d0ae05b2a7d515bb55ff38180bf04428
+machine_hash: 08cf22d2194f4a0643085b038aac71ca1005dc7c34467ea52f3fb2889f6d6356
 product: anythingllm
 product_name: AnythingLLM
 record:
@@ -44,8 +44,8 @@ record:
   title: '[x] OpenRouter service tier selection for controlling routing cost and priority'
   type: change
 related_changes:
-- '[[Changes/Claude Code/2026-09-19-changed-auto-mode-for-claude-api-and-enterprise-users-and-on-bedrock-vertex-foun|Changed
-  auto mode for Claude API and Enterprise users, and on Bedrock, Vertex…]]'
+- '[[Changes/Lovable/2026-09-18-use-firecrawl-without-a-firecrawl-account|Use Firecrawl
+  without a Firecrawl account]]'
 - '[[Changes/OpenClaw/2026-09-19-6-pricing-model-changes-in-v2026-9-5|6 Pricing Model
   changes in v2026.9.5]]'
 - '[[Changes/ElevenLabs/2026-09-21-user|User]]'
@@ -60,6 +60,8 @@ type: change
 # [x] OpenRouter service tier selection for controlling routing cost and priority
 
 **AnythingLLM** · 2026-09-22 · [[Themes/pricing-model|Pricing Model]] · Pricing · [Official source](https://github.com/Mintplex-Labs/anything-llm/releases/tag/v1.16.2) · from [[Releases/AnythingLLM/anythingllm-2026-09-22-v1-16-2-github-394031720-1ad70e48|AnythingLLM v1.16.2]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -92,7 +94,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

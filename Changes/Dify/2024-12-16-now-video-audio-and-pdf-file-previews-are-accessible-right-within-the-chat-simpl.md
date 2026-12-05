@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 6fbdee1729acc45d79c8dc5a5c26271aa9446e496b56bc62881c04f40b8d0149
+machine_hash: 096f11db68c816e830e63e45d5342f43bf63883a95ac7494e28e6bfd42d8dc41
 product: dify
 product_name: Dify
 record:
@@ -63,6 +63,8 @@ type: change
 # Now, video, audio, and PDF file previews are accessible right within the chat…
 
 **Dify** · 2024-12-16 · [[Themes/voice|Voice and Audio]] · [Official source](https://github.com/langgenius/dify/releases/tag/0.14.0) · from [[Releases/Dify/dify-2024-12-16-0-14-0-github-190879511-d35927cf|v0.14.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -93,7 +95,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

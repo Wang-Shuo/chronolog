@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 4745da6b1ba1fd753f2d84f4648e6e25ceb8ebd285acf8f1c0f0eb146130b9bf
+machine_hash: 1ffd86e66bb8a1405ebd307cbfbd1b6b1b64d369b5913631aae6bd35a8b21ab6
 product: descript
 product_name: Descript
 record:
@@ -94,6 +94,8 @@ type: change
 # Welcome to Descript Season 8 - which is focused on features that make you look good…
 
 **Descript** · 2025-02-26 · [[Themes/multimodal|Multimodal Input]] · [Official source](https://feedback.descript.com/changelog/descript-season-8) · from [[Releases/Descript/descript-2025-02-26-67bf40cdb942379190027575-de2ca988|Descript Season 8]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -124,7 +126,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

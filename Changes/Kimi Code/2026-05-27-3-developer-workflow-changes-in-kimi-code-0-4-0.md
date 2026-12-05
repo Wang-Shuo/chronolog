@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 8fc3b526520cd4036d3de335f94d76a385786804c780158b440dfc216994f036
+machine_hash: f8024b5e9a5da668783501b37612038b2ee9c0a2ba2a5fbeccfe7acd503c2ef8
 product: kimi-code
 product_name: Kimi Code
 record:
@@ -47,12 +47,12 @@ record:
   title: 3 Developer Workflow changes in Kimi Code 0.4.0
   type: change
 related_changes:
-- '[[Changes/Claude Code/2026-05-27-2-developer-workflow-changes-in-v2-1-152|2 Developer
-  Workflow changes in v2.1.152]]'
 - '[[Changes/Claude Code/2026-05-27-added-reload-skills-command-to-re-scan-skill-directories-without-restarting-the|Added
   /reload-skills command to re-scan skill directories without restarting the session]]'
 - '[[Changes/Gemini CLI/2026-05-27-feat-core-expose-rag-snippets-to-local-log-file-for-debugging-by-spencer426-in-h|feat(core):
   expose RAG snippets to local log file for debugging]]'
+- '[[Changes/Gemini CLI/2026-05-27-refactor-decouple-auto-model-description-and-configuration-from-releasechannel-b|refactor:
+  decouple auto model description and configuration from releaseChannel]]'
 source_release: '[[Releases/Kimi Code/kimi-code-2026-05-27-0-4-0-75d802d3|kimi-code-2026-05-27-0-4-0-75d802d3]]'
 source_type: kimi_code_changelog
 theme: developer-workflow
@@ -64,6 +64,8 @@ type: change
 # 3 Developer Workflow changes in Kimi Code 0.4.0
 
 **Kimi Code** · 2026-05-27 · [[Themes/developer-workflow|Developer Workflow]] · Digest · [Official source](https://github.com/MoonshotAI/kimi-code/blob/main/docs/en/release-notes/changelog.md) · from [[Releases/Kimi Code/kimi-code-2026-05-27-0-4-0-75d802d3|Kimi Code 0.4.0 (2026-05-27)]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -91,14 +93,14 @@ Source: https://github.com/MoonshotAI/kimi-code/blob/main/docs/en/release-notes/
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Developer Workflow
 
-- Earlier: 2026-05-27 · Gemini CLI · [[Changes/Gemini CLI/2026-05-27-feat-core-expose-rag-snippets-to-local-log-file-for-debugging-by-spencer426-in-h|feat(core): expose RAG snippets to local log file for debugging]]
+- Earlier: 2026-05-27 · Gemini CLI · [[Changes/Gemini CLI/2026-05-27-refactor-decouple-auto-model-description-and-configuration-from-releasechannel-b|refactor: decouple auto model description and configuration from releaseChannel]]
 - Later: 2026-05-27 · OpenCode · [[Changes/OpenCode/2026-05-27-3-developer-workflow-changes-in-v1-15-11|3 Developer Workflow changes in v1.15.11]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
+- Earliest classified record in the tracked set (unreviewed): 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

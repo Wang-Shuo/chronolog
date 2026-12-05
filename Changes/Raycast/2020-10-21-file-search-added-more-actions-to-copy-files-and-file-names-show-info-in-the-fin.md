@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 3038526cccf558e518a489f8d6c91eabef0277a74c88602ef9fd914f50e23efb
+machine_hash: b23b668e15be13b6732fbddd81764125eabd93d5547a504c69d742e81588c7d5
 product: raycast
 product_name: Raycast
 record:
@@ -61,6 +61,8 @@ type: change
 # File Search: Added more actions to copy files and file names, show info…
 
 **Raycast** · 2020-10-21 · [[Themes/mobile-desktop|Mobile and Desktop]] · [Official source](https://www.raycast.com/changelog/macos-v1/0-32-2) · from [[Releases/Raycast/raycast-2020-10-21-macos-v1-0-32-2-720de949|Raycast macos-v1 0.32.2]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -75,7 +77,7 @@ type: change
 - [[Changes/Raycast/2020-10-21-2-developer-workflow-changes-in-raycast-macos-v1-0-32-2|2 Developer Workflow changes in Raycast macos-v1 0.32.2]] · Developer Workflow
 - [[Changes/Raycast/2020-10-21-root-search-added-initial-command-suggestions-based-on-the-onboarding-selections|Root Search : Added initial command suggestions based on the onboarding selections]] · Interface Experience
 - [[Changes/Raycast/2020-10-21-github-clear-your-notifications|GitHub: Clear your notifications]] · Collaboration
-- [[Changes/Raycast/2020-10-21-root-search-installed-chrome-apps-can-now-also-be-found-and-launched-via-root-se|Root Search : Installed Chrome apps can now also be found and launched via root search]] · Apps and Integrations
+- [[Changes/Raycast/2020-10-21-root-search-installed-chrome-apps-can-now-also-be-found-and-launched-via-root-se|Root Search : Installed Chrome apps can now also be found and launched via root search]] · Interface Experience
 - [[Changes/Raycast/2020-10-21-3-other-changes-in-raycast-macos-v1-0-32-2|3 other changes in Raycast macos-v1 0.32.2]] · Other changes
 <!-- chronolog:end -->
 
@@ -89,7 +91,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

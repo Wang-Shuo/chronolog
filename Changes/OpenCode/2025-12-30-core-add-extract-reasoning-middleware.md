@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 4d97cc5abc6d41b81f70815bd5cdccb58b4c35248119a94c1cbaa437e466c92e
+machine_hash: 14616e87cfc53123d66c0fcc7757d662c22d8139c92c49fa1dcd341ace558c0f
 product: opencode
 product_name: OpenCode
 record:
@@ -56,6 +56,8 @@ type: change
 # Core Add extract reasoning middleware
 
 **OpenCode** · 2025-12-30 · [[Themes/model-support|Model Support]] · [Official source](https://opencode.ai/changelog/v1.0.218) · from [[Releases/OpenCode/opencode-2025-12-30-v1-0-218-500d63f4|v1.0.218 + 7]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -85,7 +87,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

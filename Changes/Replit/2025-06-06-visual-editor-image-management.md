@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 23aab3c0684fe7677ab1812874d0a6fa1911f3a7955f23b3d59bb829a0abab0f
+machine_hash: e155f89a0cc63db2cc97f01abb67efe1babdda09cefd4c65ca1c15ff5e25bead
 product: replit
 product_name: Replit
 record:
@@ -66,6 +66,8 @@ type: change
 # Visual Editor image management
 
 **Replit** · 2025-06-06 · [[Themes/editor-experience|Editor Experience]] · Launch · [Official source](https://docs.replit.com/updates/2025/06/06/changelog) · from [[Releases/Replit/replit-2025-06-06-2025-06-06-4525a97e|Replit updates — 2025-06-06]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -93,7 +95,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

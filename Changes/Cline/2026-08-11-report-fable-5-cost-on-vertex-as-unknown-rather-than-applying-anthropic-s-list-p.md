@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: pricing
-machine_hash: cb33b61d5641a57691f869add382796ecf2a41172a9143263c988137e23075eb
+machine_hash: 1f0c12ab09f2cfe3b4993a183279d18d396ce18d2fb6795e57cf8ca1e7126b0c
 product: cline
 product_name: Cline
 record:
@@ -61,6 +61,8 @@ type: change
 # Report Fable 5 cost on Vertex as unknown rather than applying Anthropic's list…
 
 **Cline** · 2026-08-11 · [[Themes/pricing-model|Pricing Model]] · Pricing · [Official source](https://github.com/cline/cline/releases/tag/v4.1.8) · from [[Releases/Cline/cline-2026-08-11-v4-1-8-github-368323449-3edb942e|v4.1.8]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -89,7 +91,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

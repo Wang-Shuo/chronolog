@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 55db86550b5120c645fa98323a9a9c9093ac5ca345efefd92811f4b6a3658b68
+machine_hash: 33c186a238b71c1eba7f8ce2e4fd04f0fc21d219d30010fe6f308b017dd5a060
 product: dify
 product_name: Dify
 record:
@@ -59,6 +59,8 @@ type: change
 # **Inputs on iOS Devices**
 
 **Dify** · 2025-03-24 · [[Themes/mobile-desktop|Mobile and Desktop]] · [Official source](https://github.com/langgenius/dify/releases/tag/1.1.3) · from [[Releases/Dify/dify-2025-03-24-1-1-3-github-207803784-dc6c1b33|v1.1.3]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -89,7 +91,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

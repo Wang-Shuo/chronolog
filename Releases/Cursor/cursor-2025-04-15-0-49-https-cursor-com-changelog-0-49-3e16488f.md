@@ -2,8 +2,8 @@
 changes_count: 7
 date: '2025-04-15'
 description: 'Cursor release Rules generation, improved agent terminal and MCP images
-  on 2025-04-15: 7 tracked changes across Context Window, Agent Mode, Apps and…'
-machine_hash: 6ea7bbbf192605746cf0825a6e45accf3bbfa85df77bce5e5438334baf07ccdc
+  on 2025-04-15: 7 tracked changes across Interface Experience, Agent Mode, Apps and…'
+machine_hash: 3fda2a610203ff0e788bd0020e9bee678af0391f27379a06b9707443b810b403
 product: cursor
 product_name: Cursor
 record:
@@ -49,5 +49,5 @@ Tracked 7 cards from 10 candidate lines; 1 line pending review.
 - [[Changes/Cursor/2025-04-15-new-models|New models]] · Model Support · Launch
 - [[Changes/Cursor/2025-04-15-chat-history-has-moved-into-the-command-palette-you-can-access-it-from-the-show|More accessible history]] · Interface Experience · Launch
 - [[Changes/Cursor/2025-04-15-images-in-mcp|Images in MCP]] · Apps and Integrations · Launch
-- [[Changes/Cursor/2025-04-15-project-structure-in-context-beta|Project structure in context (Beta)]] · Context Window · Launch
+- [[Changes/Cursor/2025-04-15-project-structure-in-context-beta|Project structure in context (Beta)]] · Interface Experience · Launch
 <!-- chronolog:end -->

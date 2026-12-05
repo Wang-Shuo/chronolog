@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 0bb37e019c95861e3336ce626b95a65bd22d6fe3abcdf77fe031f6a5eab79223
+machine_hash: c2d73b56fc58a6657c21daaca7cfb51f0aec971b32e6dee24654d9c1fe2135e4
 product: recraft
 product_name: Recraft
 record:
@@ -65,6 +65,8 @@ type: change
 # Recraft is now on Substack: Follow for creative tips and inspiration
 
 **Recraft** · 2025-09-22 · [[Themes/collaboration|Collaboration]] · [Official source](https://feedback.recraft.ai/changelog/recraft-is-now-on-substack-follow-for-creative-tips-and-inspiration) · from [[Releases/Recraft/recraft-2025-09-22-68d16d1b35fa5e14c48358d3-78943351|Recraft is now on Substack: Follow for creative tips and inspiration]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -91,7 +93,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
+- Earliest classified record in the tracked set (unreviewed): 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

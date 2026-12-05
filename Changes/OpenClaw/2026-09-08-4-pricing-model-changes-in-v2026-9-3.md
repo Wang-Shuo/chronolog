@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 1baf5d81d88ac043b76d1db22fdf19dd0c37e1ca8217251add34c9394355defa
+machine_hash: c8e3451eb94cf94c964e685e1c4a1b8f86c6a81cc0dd7f90adcc4355e0e5805b
 product: openclaw
 product_name: OpenClaw
 record:
@@ -58,8 +58,8 @@ record:
   title: 4 Pricing Model changes in v2026.9.3
   type: change
 related_changes:
-- '[[Changes/Codex CLI/2026-09-03-41944-https-github-com-openai-codex-pull-41944-emit-turn-cost-telemetry-for-chat|♯41944((source
-  link) Emit turn cost telemetry…]]'
+- '[[Changes/Claude Code/2026-09-04-added-skill-doctor-to-show-which-loaded-skills-go-unused-and-what-they-cost-in-c|Added
+  /skill-doctor to show which loaded skills go unused and what they cost…]]'
 - '[[Changes/OpenClaw/2026-09-05-3-pricing-model-changes-in-v2026-9-2|3 Pricing Model
   changes in v2026.9.2]]'
 - '[[Changes/Lovable/2026-09-07-transfer-primary-ownership-of-your-workspace|Transfer
@@ -75,6 +75,8 @@ type: change
 # 4 Pricing Model changes in v2026.9.3
 
 **OpenClaw** · 2026-09-08 · [[Themes/pricing-model|Pricing Model]] · Digest · [Official source](https://docs.openclaw.ai/releases/2026.9.3) · from [[Releases/OpenClaw/openclaw-2026-09-08-v2026-9-3-dfcfef48|v2026.9.3]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -127,7 +129,7 @@ Source: https://docs.openclaw.ai/releases/2026.9.3
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

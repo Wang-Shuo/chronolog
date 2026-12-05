@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 56cfbf0d1bc02823e1abe9980577fc28edc4f7dcdab45d2c1e4e42f3753a4fec
+machine_hash: 4432d6837b3eba521f4d25d2237eb1622cfddbfa56cc47cd7560b3d2ff4a6601
 product: midjourney
 product_name: Midjourney
 record:
@@ -61,6 +61,8 @@ type: change
 # Niji V7 features improved anime coherence, prompt understanding, text rendering…
 
 **Midjourney** · 2026-01-09 · [[Themes/reliability-performance|Reliability and Performance]] · [Official source](https://updates.midjourney.com/niji-v7/) · from [[Releases/Midjourney/midjourney-2026-01-09-https-updates-midjourney-com-niji-v7-59c57267|Niji V7!]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,7 +89,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

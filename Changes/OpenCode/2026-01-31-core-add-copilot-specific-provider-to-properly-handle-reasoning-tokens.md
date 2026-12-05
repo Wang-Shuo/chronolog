@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 8076134ed32682b18f5c4979a1ecd37f6f472a641ce1fdeac93ecac7898cb3c1
+machine_hash: 3ae74da41a8e80ec3aa8b44fff41c9884c9d02af4af9ce81a1e0a6067e8a37bc
 product: opencode
 product_name: OpenCode
 record:
@@ -58,6 +58,8 @@ type: change
 # Core Add Copilot-specific provider to properly handle reasoning tokens
 
 **OpenCode** · 2026-01-31 · [[Themes/context-window|Context Window]] · [Official source](https://opencode.ai/changelog/v1.1.48) · from [[Releases/OpenCode/opencode-2026-01-31-v1-1-48-694bafa3|v1.1.48]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,7 +88,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: b1ad901501f06588832dab758d9d160fba723a2c7dd5cf1d16d5adc6a8979875
+machine_hash: 791acf0db80b39090b8a8fc1ef44d57d3ff78116fccd2643f8f0a45fdc324254
 product: midjourney
 product_name: Midjourney
 record:
@@ -44,10 +44,10 @@ record:
   title: V7 launches in two modes
   type: change
 related_changes:
-- '[[Changes/Dify/2025-03-24-2-reliability-and-performance-changes-in-1-1-3|2 Reliability
-  and Performance changes in 1.1.3]]'
 - '[[Changes/Descript/2025-03-25-smart-transitions-and-wordless-media|Smart transitions,
   and Wordless media]]'
+- '[[Changes/LM Studio/2025-03-27-2-memory-and-personalization-changes-in-lm-studio-0-3-14|2
+  Reliability and Performance changes in LM Studio 0.3.14]]'
 - '[[Changes/Open WebUI/2025-04-01-3-reliability-and-performance-changes-in-v0-6-0|3
   Reliability and Performance changes in v0.6.0]]'
 source_release: '[[Releases/Midjourney/midjourney-2025-04-04-https-updates-midjourney-com-v7-alpha-46eca73c|midjourney-2025-04-04-https-updates-midjourney-com-v7-alpha-46eca73c]]'
@@ -61,6 +61,8 @@ type: change
 # V7 launches in two modes
 
 **Midjourney** · 2025-04-04 · [[Themes/reliability-performance|Reliability and Performance]] · Launch · [Official source](https://updates.midjourney.com/v7-alpha/) · from [[Releases/Midjourney/midjourney-2025-04-04-https-updates-midjourney-com-v7-alpha-46eca73c|V7 Alpha]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -88,7 +90,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

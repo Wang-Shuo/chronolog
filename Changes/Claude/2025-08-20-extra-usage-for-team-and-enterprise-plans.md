@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: policy
-machine_hash: d0d7a24bdc1891945bb92caace18e71038750d9cbf539e8b6b45c74efead1ddc
+machine_hash: 36895d1e87af2aa50cbffb6f57ddc3943d10301fd3b95875a2b5f5f921ea797a
 product: claude
 product_name: Claude
 record:
@@ -57,7 +57,8 @@ record:
   title: Extra usage for Team and Enterprise plans
   type: change
 related_changes:
-- '[[Changes/Devin/2025-08-12-enterprise-logout-access|Enterprise Logout Access]]'
+- '[[Changes/Devin/2025-08-12-enhanced-enterprise-consumption-dashboard|Enhanced Enterprise
+  Consumption Dashboard]]'
 - '[[Changes/Notion/2025-08-19-download-pages-for-offline-use|Download pages for offline
   use]]'
 - '[[Changes/Claude/2025-08-20-premium-seats-with-claude-code-for-team-and-enterprise-plans|Premium
@@ -73,6 +74,8 @@ type: change
 # Extra usage for Team and Enterprise plans
 
 **Claude** · 2025-08-20 · [[Themes/enterprise-admin|Enterprise and Administration]] · Policy · [Official source](https://support.claude.com/en/articles/12138966-release-notes#h_ecf9770e2f) · from [[Releases/Claude/claude-2025-08-20-2025-08-20-8e826e02|Claude updates — 2025-08-20]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -97,7 +100,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
+- Earliest classified record in the tracked set (unreviewed): 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

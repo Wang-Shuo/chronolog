@@ -1,0 +1,8 @@
+{
+  "experiment_finished": true,
+  "inference_started": false,
+  "method_protocol_frozen": false,
+  "stopped_at": "Initial download final verification failed; queued reasoning process correctly refused to proceed.",
+  "candidate_installed": false,
+  "independent_samples_selected": false
+}

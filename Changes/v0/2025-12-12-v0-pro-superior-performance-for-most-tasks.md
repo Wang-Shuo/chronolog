@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 881947ce768144cc2401ac54c809f79b319ea0379682251735cf991be7017ac6
+machine_hash: 777009f054062d60191d4686ac743e30860dab3ab3612141e68d31e7e688b2eb
 product: v0
 product_name: v0
 record:
@@ -58,6 +58,8 @@ type: change
 # v0 Pro : Superior performance for most tasks
 
 **v0** · 2025-12-12 · [[Themes/reliability-performance|Reliability and Performance]] · [Official source](https://v0.app/changelog#2025-12-12-model-selection) · from [[Releases/v0/v0-2025-12-12-2025-12-12-model-selection-efc511d2|Three new models to choose from]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -83,7 +85,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -19,7 +19,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 16b3539b04c5c2743b8c38cac97db77f73f4867f23975fb79dc7f792d38926ce
+machine_hash: fdbbc916ce7b298fbbd75ab85351207d22ce1b79efd650830f58109dd19077ce
 product: wispr-flow
 product_name: Wispr Flow
 record:
@@ -64,6 +64,8 @@ type: change
 # A Smoother Sign-In Handoff (Android)
 
 **Wispr Flow** · 2026-09-04 · [[Themes/account-access|Account and Access]] · Launch · [Official source](https://wisprflow.ai/whats-new#september-4-2026) · from [[Releases/Wispr Flow/wispr-flow-2026-09-04-2026-09-04-ccf2eec3|Wispr Flow updates — 2026-09-04]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -76,7 +78,7 @@ type: change
 ## Also in this release
 
 - [[Changes/Wispr Flow/2026-09-04-for-teams-enterprise-desktop|For Teams & Enterprise (Desktop)]] · Enterprise and Administration
-- [[Changes/Wispr Flow/2026-09-04-import-your-otter-transcripts-to-notetaker-desktop|Import Your Otter Transcripts to Notetaker (Desktop)]] · Mobile and Desktop
+- [[Changes/Wispr Flow/2026-09-04-import-your-otter-transcripts-to-notetaker-desktop|Import Your Otter Transcripts to Notetaker (Desktop)]] · Voice and Audio
 - [[Changes/Wispr Flow/2026-09-04-quality-of-life-improvements-desktop|Quality-of-Life Improvements (Desktop)]] · Mobile and Desktop
 <!-- chronolog:end -->
 
@@ -90,7 +92,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

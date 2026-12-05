@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 89ae7640331497e9acd1779691f289ae739e37028f2f894c64ad3cd2f5d32712
+machine_hash: e6640ea1b5901555961b6c6970be45f0a8378656df72cbda9739cfc4ca6b000d
 product: cline
 product_name: Cline
 record:
@@ -54,8 +54,8 @@ record:
   title: __New model:__ Added Kimi-K2.5 model to Moonshot provider…
   type: change
 related_changes:
-- '[[Changes/LM Studio/2026-01-28-bring-back-context-fullness-indicator-and-current-input-token-counter|Bring
-  back context fullness indicator and current input token counter]]'
+- '[[Changes/Gemini CLI/2026-01-28-feat-core-enhanced-anchored-iterative-context-compression-with-self-verification|feat(core):
+  enhanced anchored iterative context compression with self-verification]]'
 - '[[Changes/OpenCode/2026-01-28-core-handle-venice-cache-creation-tokens|Core Handle
   Venice cache creation tokens]]'
 - '[[Changes/GitHub Copilot CLI/2026-01-29-compaction-messages-show-clearer-command-hints-to-view-checkpoint-summaries|Compaction
@@ -71,6 +71,8 @@ type: change
 # __New model:__ Added Kimi-K2.5 model to Moonshot provider…
 
 **Cline** · 2026-01-30 · [[Themes/context-window|Context Window]] · [Official source](https://github.com/cline/cline/releases/tag/v3.56.1) · from [[Releases/Cline/cline-2026-01-30-v3-56-1-github-281368867-936d9b63|v3.56.1]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -98,7 +100,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

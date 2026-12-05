@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 43b37c06e51434577836099737e1c073aeede2fbf8b879b5233f13e981559dca
+machine_hash: 080b1ebdfe71fff2e5d85f670e6f5a25ca54c21648aab7b3cd9e6913769241ad
 product: descript
 product_name: Descript
 record:
@@ -77,8 +77,8 @@ record:
   title: Model picker is now available from the AI tools panel
   type: change
 related_changes:
-- '[[Changes/Descript/2025-08-29-what-is-optimize-file-size|What is "Optimize File
-  Size"?]]'
+- '[[Changes/Synthesia/2025-09-15-we-re-thrilled-to-announce-that-express-2-avatars-are-live-across-all-plans-with|Express-2
+  Avatars are here]]'
 - '[[Changes/Descript/2025-09-24-4-video-generation-changes-in-release-roundup-september-24th-2025|4
   Video Generation changes in Release roundup—September 24th, 2025]]'
 - '[[Changes/Descript/2025-09-24-video-generation-models|Video generation models]]'
@@ -93,6 +93,8 @@ type: change
 # Model picker is now available from the AI tools panel
 
 **Descript** · 2025-10-09 · [[Themes/video-generation|Video Generation]] · Launch · [Official source](https://feedback.descript.com/changelog/release-roundupoctober-9th-2025) · from [[Releases/Descript/descript-2025-10-09-68e7d9ed49008132ccb9626b-3840242a|Release roundup—October 9th, 2025]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -134,7 +136,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-10-21 · Descript · [[Changes/Descript/2020-10-21-descript-now-supports-additional-video-editing-features-to-help-you-create-profe|Descript now supports additional video editing features to help you create…]]
+- Earliest classified record in the tracked set (unreviewed): 2020-10-21 · Descript · [[Changes/Descript/2020-10-21-descript-now-supports-additional-video-editing-features-to-help-you-create-profe|Descript now supports additional video editing features to help you create…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: launch
-machine_hash: 40bd2215ec8f9853257ef03efb5cb56b113be6b3096c709182c7786bad166364
+machine_hash: d7e99e723159fcee137eede4c974a333602e09d9d21a5888ff93f6bc4cd2de14
 product: replit
 product_name: Replit
 record:
@@ -66,6 +66,8 @@ type: change
 # Monitoring Agent
 
 **Replit** · 2026-10-23 · [[Themes/agent-mode|Agent Mode]] · Launch · [Official source](https://docs.replit.com/updates/2026/10/23/changelog) · from [[Releases/Replit/replit-2026-10-23-2026-10-23-22527b8b|Replit updates — 2026-10-23]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -81,7 +83,7 @@ type: change
 
 - [[Changes/Replit/2026-10-23-stripe-atlas-on-replit|Stripe Atlas on Replit]] · Agent Mode
 - [[Changes/Replit/2026-10-23-chat-and-asset-sharing|Chat and asset sharing]] · Collaboration
-- [[Changes/Replit/2026-10-23-keep-your-apps-running-when-credits-run-out|Keep your apps running when credits run out]] · Apps and Integrations
+- [[Changes/Replit/2026-10-23-keep-your-apps-running-when-credits-run-out|Keep your apps running when credits run out]] · Pricing Model
 - [[Changes/Replit/2026-10-23-create-and-update-skills-with-agent|Create and update skills with Agent]] · Agent Mode
 <!-- chronolog:end -->
 
@@ -95,7 +97,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

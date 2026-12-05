@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: d169756ea2cb1f0dd3b14091132b55b178e38110a8ce707e5ddad054c3782e65
+machine_hash: 05d1bd54dd3e8dd639c194c3fab81e958850f487e04889243acbf9556849590d
 product: chatgpt
 product_name: ChatGPT
 record:
@@ -85,12 +85,12 @@ record:
   title: Location Sharing
   type: change
 related_changes:
+- '[[Changes/Raycast/2026-03-23-raycast-on-windows-now-supports-quick-look|Raycast
+  on Windows now supports Quick Look!]]'
 - '[[Changes/Microsoft 365 Copilot/2026-03-24-scatter-image-effect-android-windows-ios-mac-web-microsoft-365-copilot-app|Scatter
   image effect Android, Windows, iOS, Mac, Web (Microsoft 365 Copilot app)]]'
 - '[[Changes/Microsoft 365 Copilot/2026-03-24-delegate-calendar-search-in-microsoft-365-copilot-android-windows-ios-mac-web-mi|Delegate
   calendar search in Microsoft 365 Copilot Android, Windows, iOS, Mac…]]'
-- '[[Changes/Claude/2026-03-25-interactive-apps-in-claude-for-ios-and-android|Interactive
-  apps in Claude for iOS and Android]]'
 source_release: '[[Releases/ChatGPT/chatgpt-2026-03-26-location-sharing-b07f88a6|chatgpt-2026-03-26-location-sharing-b07f88a6]]'
 source_type: chatgpt_changelog
 theme: mobile-desktop
@@ -102,6 +102,8 @@ type: change
 # Location Sharing
 
 **ChatGPT** · 2026-03-26 · [[Themes/mobile-desktop|Mobile and Desktop]] · [Official source](https://help.openai.com/en/articles/6825453-chatgpt-release-notes#location-sharing) · from [[Releases/ChatGPT/chatgpt-2026-03-26-location-sharing-b07f88a6|Location Sharing]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -117,14 +119,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Mobile and Desktop
 
-- Earlier: 2026-03-25 · Claude · [[Changes/Claude/2026-03-25-interactive-apps-in-claude-for-ios-and-android|Interactive apps in Claude for iOS and Android]]
+- Earlier: 2026-03-24 · Microsoft 365 Copilot · [[Changes/Microsoft 365 Copilot/2026-03-24-delegate-calendar-search-in-microsoft-365-copilot-android-windows-ios-mac-web-mi|Delegate calendar search in Microsoft 365 Copilot Android, Windows, iOS, Mac…]]
 - Later: 2026-03-26 · Claude Code · [[Changes/Claude Code/2026-03-26-added-powershell-tool-for-windows-as-an-opt-in-preview-learn-more-at-https-code|Added PowerShell tool for Windows as an opt-in preview]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

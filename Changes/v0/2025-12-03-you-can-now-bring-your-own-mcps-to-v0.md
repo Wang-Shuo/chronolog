@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 7e5d00d7e73706a2a93d18c9307b850e62320e20d7b0496252a1917561c54525
+machine_hash: 4c364f58767a44d19b1cb9e5bc79cbbf1897f4c49c6e034143e53e78bdf1ae03
 product: v0
 product_name: v0
 record:
@@ -60,6 +60,8 @@ type: change
 # Bring your own MCPs
 
 **v0** · 2025-12-03 · [[Themes/apps-integrations|Apps and Integrations]] · [Official source](https://v0.app/changelog#2025-12-03-mcps) · from [[Releases/v0/v0-2025-12-03-2025-12-03-mcps-47c514ff|Bring your own MCPs]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -84,7 +86,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: d85daeb84bff50044c11ee85e6730a13bb3dbe563c7c337ef2ea61f8b90f7760
+machine_hash: ed6fd7c06bee7bef985d46fb4c1bcd5fb3da9c4f44363d58d68cdf6d44c1c088
 product: recraft
 product_name: Recraft
 record:
@@ -65,6 +65,8 @@ type: change
 # **Create**, for starting from scratch or working with references, including AI…
 
 **Recraft** · 2026-08-21 · [[Themes/multimodal|Multimodal Input]] · [Official source](https://feedback.recraft.ai/changelog/recraft-studios-new-interface) · from [[Releases/Recraft/recraft-2026-08-21-6a88bc59720085f4d45c3f79-ffaaf7fc|Recraft Studio's new interface]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -89,7 +91,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

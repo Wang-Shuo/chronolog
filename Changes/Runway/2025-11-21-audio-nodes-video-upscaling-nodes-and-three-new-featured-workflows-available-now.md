@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 7cda2127cb968f4637c0563c3859aa3d3d9e282fad1de72cd372da42f3fd3a4b
+machine_hash: 06c6aee9df59d85815865eabc56fb5b155c5be26e2b1b3a422c3764d0404f597
 product: runway
 product_name: Runway
 record:
@@ -59,6 +59,8 @@ type: change
 # Workflows Updates
 
 **Runway** · 2025-11-21 · [[Themes/voice|Voice and Audio]] · [Official source](https://runway.com/changelog) · from [[Releases/Runway/runway-2025-11-21-2025-11-21-workflows-updates-3b512061|Workflows Updates]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -81,7 +83,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

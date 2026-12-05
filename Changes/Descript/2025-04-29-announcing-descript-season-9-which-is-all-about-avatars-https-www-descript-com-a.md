@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: eae7bfd708e9a9d934a834f423d58cbce0725a70625383539a19440c914ed371
+machine_hash: 7fc0cd2d379a509377c053ffb6e8b4089c6d5ba01b948ee198dd9f8d92c973e9
 product: descript
 product_name: Descript
 record:
@@ -80,6 +80,8 @@ type: change
 # Announcing Descript Season 9, which is all about…
 
 **Descript** · 2025-04-29 · [[Themes/video-generation|Video Generation]] · Launch · [Official source](https://feedback.descript.com/changelog/descript-season-9-avatars-are-here) · from [[Releases/Descript/descript-2025-04-29-6810fa96108000cd0e90472a-888e9880|Descript Season 9: Avatars are here]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -107,7 +109,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-10-21 · Descript · [[Changes/Descript/2020-10-21-descript-now-supports-additional-video-editing-features-to-help-you-create-profe|Descript now supports additional video editing features to help you create…]]
+- Earliest classified record in the tracked set (unreviewed): 2020-10-21 · Descript · [[Changes/Descript/2020-10-21-descript-now-supports-additional-video-editing-features-to-help-you-create-profe|Descript now supports additional video editing features to help you create…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

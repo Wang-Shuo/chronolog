@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 38d90f0686ef23df0e1f83213f422ae3eed52b4749c3c414eaac87921d9d303a
+machine_hash: 5a40c5cbc04bbbe436d4480b0796bfdc005095a88ea5404bca553d426fee90c1
 product: descript
 product_name: Descript
 record:
@@ -55,11 +55,11 @@ record:
   title: A note on releases
   type: change
 related_changes:
+- '[[Changes/Aider/2025-05-30-improved-openrouter-model-metadata-handling-by-introducing-a-local-cache-increas|Improved
+  OpenRouter model metadata handling by introducing a local cache, increasing…]]'
 - '[[Changes/Replit/2025-05-30-ai-latency-improvements|AI latency improvements]]'
 - '[[Changes/Cursor/2025-06-04-faster-responses-with-parallel-tool-calls|Faster responses
   with parallel tool calls]]'
-- '[[Changes/Synthesia/2025-06-04-today-we-re-excited-to-roll-out-three-enterprise-grade-upgrades-that-help-you-wo|Enterprise
-  Update: Avatar Sharing, Bulk Actions & JIT Provisioning]]'
 source_release: '[[Releases/Descript/descript-2025-06-05-6841ee1b9657d2b26e00c125-386b248a|descript-2025-06-05-6841ee1b9657d2b26e00c125-386b248a]]'
 source_type: canny_changelog
 theme: reliability-performance
@@ -71,6 +71,8 @@ type: change
 # A note on releases
 
 **Descript** · 2025-06-05 · [[Themes/reliability-performance|Reliability and Performance]] · Launch · [Official source](https://feedback.descript.com/changelog/release-roundupjune-5th-2025) · from [[Releases/Descript/descript-2025-06-05-6841ee1b9657d2b26e00c125-386b248a|Release roundup—June 5th, 2025]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -93,14 +95,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Reliability and Performance
 
-- Earlier: 2025-06-04 · Synthesia · [[Changes/Synthesia/2025-06-04-today-we-re-excited-to-roll-out-three-enterprise-grade-upgrades-that-help-you-wo|Enterprise Update: Avatar Sharing, Bulk Actions & JIT Provisioning]]
+- Earlier: 2025-06-04 · Cursor · [[Changes/Cursor/2025-06-04-faster-responses-with-parallel-tool-calls|Faster responses with parallel tool calls]]
 - Later: 2025-06-05 · Superwhisper · [[Changes/Superwhisper/2025-06-05-custom-providers-performance-tracking|Custom Providers & Performance Tracking]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

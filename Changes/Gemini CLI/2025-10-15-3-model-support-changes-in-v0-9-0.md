@@ -1,30 +1,20 @@
 ---
 card_id: gemini-cli-2025-10-15-066420
 date: '2025-10-15'
-description: 'Gemini CLI · 2025-10-15 · Model Support: 3 changes in Release v0.9.0
+description: 'Gemini CLI · 2025-10-15 · Other changes: 3 changes in Release v0.9.0
   — Adding list sub command to memoryCommand to list the path of GEMINI.md files by…'
-diffusion:
-  first_in_tracked: '[[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We
-    made more improvements to the ChatGPT model!]]'
-  inference: No adoption, equivalence, or causation claim.
-  lag_days: 1010
-  relation: same-theme-chronology
-  role: later-observed
-  scope: tracked-products-only
-  theme: model-support
-  tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 6bd94d1fa4f08039a42a5493850ab955ae1fc2e85010bdc09d6c43846479436e
+machine_hash: 620ce64410634ad33b8ebfe6fcd99643a7ce86c14cbaeadf49a300978fc8c851
 product: gemini-cli
 product_name: Gemini CLI
 record:
   card_id: gemini-cli-2025-10-15-066420
   comparison: ''
   date: '2025-10-15'
-  description: 'Gemini CLI — Release v0.9.0: 3 Model Support changes'
+  description: 'Gemini CLI — Release v0.9.0: 3 other changes'
   evidence:
   - quote: Adding list sub command to memoryCommand to list the path of GEMINI.md
       files by @sgnagnarella in https://github.com/google-gemini/gemini-cli/pull/10108
@@ -42,25 +32,22 @@ record:
   slug: 3-model-support-changes-in-v0-9-0
   source_release: gemini-cli-2025-10-15-v0-9-0-github-254729703-41b9b488
   source_type: github_releases
-  theme: model-support
-  title: 3 Model Support changes in v0.9.0
+  theme: uncategorized
+  theme_resolution: semantic-boundary-review-v1
+  theme_review_reason: semantic boundary requires source-context review
+  title: 3 other changes in v0.9.0
   type: change
-related_changes:
-- '[[Changes/Ollama/2025-10-10-thinking-models-now-support-structured-outputs-when-using-the-api-chat-api|Thinking
-  models now support structured outputs when using the /api/chat API]]'
-- '[[Changes/Claude/2025-10-15-claude-in-chrome-updates|Claude in Chrome updates]]'
-- '[[Changes/Claude/2025-10-15-claude-haiku-4-5-launch|Claude Haiku 4.5 launch]]'
 source_release: '[[Releases/Gemini CLI/gemini-cli-2025-10-15-v0-9-0-github-254729703-41b9b488|gemini-cli-2025-10-15-v0-9-0-github-254729703-41b9b488]]'
 source_type: github_releases
-theme: model-support
-title: 3 Model Support changes in v0.9.0
+theme: uncategorized
+title: 3 other changes in v0.9.0
 type: change
 ---
 
 <!-- chronolog:begin region="header" -->
-# 3 Model Support changes in v0.9.0
+# 3 other changes in v0.9.0
 
-**Gemini CLI** · 2025-10-15 · [[Themes/model-support|Model Support]] · Digest · [Official source](https://github.com/google-gemini/gemini-cli/releases/tag/v0.9.0) · from [[Releases/Gemini CLI/gemini-cli-2025-10-15-v0-9-0-github-254729703-41b9b488|Release v0.9.0]]
+**Gemini CLI** · 2025-10-15 · Other changes · Digest · [Official source](https://github.com/google-gemini/gemini-cli/releases/tag/v0.9.0) · from [[Releases/Gemini CLI/gemini-cli-2025-10-15-v0-9-0-github-254729703-41b9b488|Release v0.9.0]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,16 +74,11 @@ Source: https://github.com/google-gemini/gemini-cli/releases/tag/v0.9.0
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Model Support
 
-- Earlier: 2025-10-15 · Claude · [[Changes/Claude/2025-10-15-claude-haiku-4-5-launch|Claude Haiku 4.5 launch]]
-- Later: 2025-10-15 · GitHub Copilot CLI · [[Changes/GitHub Copilot CLI/2025-10-15-added-each-model-s-premium-request-multiplier-to-the-model-list-currently-all-ou|Added each model's premium request multiplier to the /model list…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
-## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 923cb0ea849128d0fbf8b18055b3099acf5248549ec184d4c8cc2390bfe8f963
+machine_hash: 4fd638a1ef4fcda3a5660e974a33167888b333eaa4fa5c36d153387e1589775b
 product: replit
 product_name: Replit
 record:
@@ -79,6 +79,8 @@ type: change
 # GitLab and Bitbucket support
 
 **Replit** · 2025-11-16 · [[Themes/developer-workflow|Developer Workflow]] · Launch · [Official source](https://docs.replit.com/updates/2025/11/16/changelog) · from [[Releases/Replit/replit-2025-11-16-2025-11-16-5a312963|Replit updates — 2025-11-16]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -111,7 +113,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
+- Earliest classified record in the tracked set (unreviewed): 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

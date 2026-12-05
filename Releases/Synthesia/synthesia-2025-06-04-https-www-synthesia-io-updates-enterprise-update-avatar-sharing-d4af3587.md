@@ -2,8 +2,8 @@
 changes_count: 1
 date: '2025-06-04'
 description: 'Synthesia release Enterprise Update: Avatar Sharing, Bulk Actions &
-  JIT Provisioning on 2025-06-04: 1 tracked change across Reliability and Performance'
-machine_hash: d13b8d73f57153c60e88037fbf93150e5f4e7fff87614feba1811a9cd01658e2
+  JIT Provisioning on 2025-06-04: 1 tracked change across Enterprise and Administration'
+machine_hash: d818f9e9ceb19e9f3a0458b4a45bffc32cf4fe1600af427396870bb2de1c1f5d
 product: synthesia
 product_name: Synthesia
 record:
@@ -44,5 +44,5 @@ Tracked 1 card from 1 candidate line.
 
 ## Change Cards
 <!-- chronolog:begin region="cards" -->
-- [[Changes/Synthesia/2025-06-04-today-we-re-excited-to-roll-out-three-enterprise-grade-upgrades-that-help-you-wo|Enterprise Update: Avatar Sharing, Bulk Actions & JIT Provisioning]] · Reliability and Performance
+- [[Changes/Synthesia/2025-06-04-today-we-re-excited-to-roll-out-three-enterprise-grade-upgrades-that-help-you-wo|Enterprise Update: Avatar Sharing, Bulk Actions & JIT Provisioning]] · Enterprise and Administration
 <!-- chronolog:end -->

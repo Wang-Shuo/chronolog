@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: fbdbc3a6a20cafe46bbf1bc1a95bce0d092113cc04cc73502ad0da1d281dac83
+machine_hash: a9ce98d09efd13b5a49eefbba54e6d4934162ac0392cd6bf23ec9447d589998e
 product: lm-studio
 product_name: LM Studio
 record:
@@ -60,6 +60,8 @@ type: change
 # New Experimental API
 
 **LM Studio** · 2025-01-30 · [[Themes/editor-experience|Editor Experience]] · [Official source](https://lmstudio.ai/changelog/lmstudio/lmstudio-v0.3.9) · from [[Releases/LM Studio/lm-studio-2025-01-30-0-3-9-82c1097f|LM Studio 0.3.9]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -95,7 +97,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

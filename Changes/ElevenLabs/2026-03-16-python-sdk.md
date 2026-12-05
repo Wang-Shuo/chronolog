@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 7cc226ec162da7d884b7f9553b75dea611a9a4dcbeec6170130a4c73f83f8cdf
+machine_hash: 42e495abe7374b26b7987cc6ab7a88c4e7714a364cf2eb72d02aa086d041622f
 product: elevenlabs
 product_name: ElevenLabs
 record:
@@ -64,6 +64,8 @@ type: change
 # Python SDK
 
 **ElevenLabs** · 2026-03-16 · [[Themes/multimodal|Multimodal Input]] · Launch · [Official source](https://elevenlabs.io/docs/changelog/2026/3/16) · from [[Releases/ElevenLabs/elevenlabs-2026-03-16-2026-03-16-c52d3abb|ElevenLabs updates — 2026-03-16]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -79,9 +81,8 @@ type: change
 
 - [[Changes/ElevenLabs/2026-03-16-packages|Packages]] · Voice and Audio
 - [[Changes/ElevenLabs/2026-03-16-javascript-sdk|JavaScript SDK]] · Apps and Integrations
-- [[Changes/ElevenLabs/2026-03-16-sdk-releases|SDK Releases]] · Apps and Integrations
 - [[Changes/ElevenLabs/2026-03-16-music|Music]] · Model Support
-- [[Changes/ElevenLabs/2026-03-16-ios-sdk|iOS SDK]] · Mobile and Desktop
+- [[Changes/ElevenLabs/2026-03-16-ios-sdk|iOS SDK]] · Voice and Audio
 - [[Changes/ElevenLabs/2026-03-16-elevenagents|ElevenAgents]] · Agent Mode
 - [[Changes/ElevenLabs/2026-03-16-elevencreative-studio|ElevenCreative Studio]] · Model Support
 <!-- chronolog:end -->
@@ -96,7 +97,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

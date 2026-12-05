@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: bea00d2f7a53f1b91ec1cf2914e13a90db9df66a3a12fa8e16fed3961a7649ff
+machine_hash: 002aa4482de8c3bd3f5d451514749af2be56c4a424ac4ef6b12240846d0eb38a
 product: descript
 product_name: Descript
 record:
@@ -69,6 +69,8 @@ type: change
 # **Removal of Pages tab:** With this update we've removed the "Pages" tab in the Drive View
 
 **Descript** · 2022-06-02 · [[Themes/editor-experience|Editor Experience]] · [Official source](https://feedback.descript.com/changelog/version-40-release) · from [[Releases/Descript/descript-2022-06-02-6390c9ff4a4a0d64fa564d5f-b80871d8|Version 40 Release]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -95,7 +97,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

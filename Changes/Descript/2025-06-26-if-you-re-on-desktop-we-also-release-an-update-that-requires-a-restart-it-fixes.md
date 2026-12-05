@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 5c34ff6f7a8ba2e8abd90948bfb28dec880aad622d60a6e7c2112c9a8ef7c558
+machine_hash: 1bb71dd05fcc8faaf1a23560441cac31f5365a67282609f73166f0a6194197b4
 product: descript
 product_name: Descript
 record:
@@ -58,6 +58,8 @@ type: change
 # If you're on Desktop, we also release an update that requires a restart
 
 **Descript** · 2025-06-26 · [[Themes/mobile-desktop|Mobile and Desktop]] · [Official source](https://feedback.descript.com/changelog/the-new-timeline-is-on) · from [[Releases/Descript/descript-2025-06-26-685dcfebdae93acd4370d711-3b49d7b8|The new timeline is ON]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -88,7 +90,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

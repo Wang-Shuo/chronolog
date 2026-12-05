@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: be125be1f11dfd79b5c476de20fbce6205474ab7b0ce23f0c143aa90e618b678
+machine_hash: b4818c087acf912578b564c364d27686254d187f224dac5888a54e154d17305f
 product: midjourney
 product_name: Midjourney
 record:
@@ -63,6 +63,8 @@ type: change
 # CREATE FEED
 
 **Midjourney** · 2026-10-02 · [[Themes/interface-experience|Interface Experience]] · Launch · [Official source](https://updates.midjourney.com/alpha-changelog-10-1-26/) · from [[Releases/Midjourney/midjourney-2026-10-02-https-updates-midjourney-com-alpha-changelog-10-1-26-83e7ba5a|Alpha Changelog - 10/1/26]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -91,7 +93,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

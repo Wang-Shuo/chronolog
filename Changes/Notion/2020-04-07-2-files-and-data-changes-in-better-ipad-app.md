@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: cbf6182d48ddb3da64a12d201e6fedaaacf9cfc1b6cb23e7662ef0e102a7ed69
+machine_hash: 9dc8bfa5f2373b5d93ae2d945009b59f8488e065b8553c16a7ba1784bfe949b2
 product: notion
 product_name: Notion
 record:
@@ -56,6 +56,8 @@ type: change
 # 2 Files and Data changes in Better iPad app
 
 **Notion** · 2020-04-07 · [[Themes/file-data|Files and Data]] · Digest · [Official source](https://www.notion.com/releases/2020-04-07) · from [[Releases/Notion/notion-2020-04-07-https-www-notion-com-releases-2020-04-07-0bb317c7|Better iPad app]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,7 +89,7 @@ Source: https://www.notion.com/releases/2020-04-07
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-in-document-export-there-s-a-field-where-the-user-can-add-the-number-of-seconds|Timecode offset]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-in-document-export-there-s-a-field-where-the-user-can-add-the-number-of-seconds|Timecode offset]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

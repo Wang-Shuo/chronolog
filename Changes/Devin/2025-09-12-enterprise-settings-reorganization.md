@@ -1,23 +1,23 @@
 ---
 card_id: devin-2025-09-12-42b725
 date: '2025-09-12'
-description: 'Devin · 2025-09-12 · Enterprise and Administration: Reorganized Enterprise
-  Settings sidebar into logical sections: Membership, Governance, Infrastructure…'
+description: 'Devin · 2025-09-12 · Interface Experience: Reorganized Enterprise Settings
+  sidebar into logical sections: Membership, Governance, Infrastructure, Integrations…'
 diffusion:
-  first_in_tracked: '[[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export
-    members as CSV (for Enterprise Plans) Quickly download a list of the people…]]'
+  first_in_tracked: '[[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed
+    Sidebar]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 2068
+  lag_days: 2343
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
-  theme: enterprise-admin
+  theme: interface-experience
   tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 7b93f74ebd45a234bccebc8d7eafec6445656a5b9910f8bf2fb88bdc98981696
+machine_hash: e52b7dcd28b7c8a0f17e28375620808c658f6dd2b50498974ff51ebed4ddf13a
 product: devin
 product_name: Devin
 record:
@@ -39,19 +39,20 @@ record:
   slug: enterprise-settings-reorganization
   source_release: devin-2025-09-12-2025-09-12-019d2e90
   source_type: devin_changelog
-  theme: enterprise-admin
+  theme: interface-experience
+  theme_resolution: semantic-boundary-review-v1
   title: Enterprise Settings reorganization
   type: change
 related_changes:
-- '[[Changes/Devin/2025-09-05-enterprise-infrastructure-management|Enterprise Infrastructure
-  Management]]'
-- '[[Changes/Devin/2025-09-05-enterprise-dashboard-enhancements|Enterprise Dashboard
-  Enhancements]]'
-- '[[Changes/Open WebUI/2025-09-09-looking-for-an-enterprise-plan-https-docs-openwebui-com-enterprise-speak-with-ou|
-  Looking for an Enterprise Plan((source link)]]'
+- "[[Changes/Open WebUI/2025-09-09-follow-up-tooltip-duplication-is-removed-streamlining-the-user-interface-and-pre|\U0001F4AC
+  Follow-up tooltip duplication is removed, streamlining the user interface…]]"
+- '[[Changes/Cline/2025-09-11-2-interface-experience-changes-in-v3-28-0|2 Interface
+  Experience changes in v3.28.0]]'
+- '[[Changes/Cursor/2025-09-12-1-6-27-native-menu-notification-badge|1.6.27: Native
+  menu notification badge]]'
 source_release: '[[Releases/Devin/devin-2025-09-12-2025-09-12-019d2e90|devin-2025-09-12-2025-09-12-019d2e90]]'
 source_type: devin_changelog
-theme: enterprise-admin
+theme: interface-experience
 title: Enterprise Settings reorganization
 type: change
 ---
@@ -59,7 +60,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # Enterprise Settings reorganization
 
-**Devin** · 2025-09-12 · [[Themes/enterprise-admin|Enterprise and Administration]] · Launch · [Official source](https://docs.devin.ai/release-notes/2025) · from [[Releases/Devin/devin-2025-09-12-2025-09-12-019d2e90|Devin updates — 2025-09-12]]
+**Devin** · 2025-09-12 · [[Themes/interface-experience|Interface Experience]] · Launch · [Official source](https://docs.devin.ai/release-notes/2025) · from [[Releases/Devin/devin-2025-09-12-2025-09-12-019d2e90|Devin updates — 2025-09-12]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -77,16 +80,16 @@ type: change
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Enterprise and Administration
+## Nearby in Interface Experience
 
-- Earlier: 2025-09-09 · Open WebUI · [[Changes/Open WebUI/2025-09-09-looking-for-an-enterprise-plan-https-docs-openwebui-com-enterprise-speak-with-ou| Looking for an Enterprise Plan((source link)]]
-- Later: 2025-09-17 · Open WebUI · [[Changes/Open WebUI/2025-09-17-looking-for-an-enterprise-plan-https-docs-openwebui-com-enterprise-speak-with-ou| Looking for an Enterprise Plan((source link)]]
+- Earlier: 2025-09-12 · Cursor · [[Changes/Cursor/2025-09-12-1-6-27-native-menu-notification-badge|1.6.27: Native menu notification badge]]
+- Later: 2025-09-15 · Codex CLI · [[Changes/Codex CLI/2025-09-15-5-interface-experience-changes-in-rust-v0-36-0|5 Interface Experience changes in rust-v0.36.0]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

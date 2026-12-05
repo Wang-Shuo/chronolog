@@ -4,10 +4,10 @@ date: '2024-06-28'
 description: 'Suno · 2024-06-28 · Music Generation: 3 - Once uploaded, choose “extend”
   from the uploaded clip. Choose a time stamp to extend from, provide a genre, and…'
 diffusion:
-  first_in_tracked: '[[Changes/Descript/2019-12-18-makes-it-easier-to-work-with-music-at-the-top-of-a-composition|Drag
-    pinned tracks into negative time -]]'
+  first_in_tracked: '[[Changes/Descript/2022-06-02-replace-script-track|Replace script
+    track]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 1654
+  lag_days: 757
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 6997b64ba5eabfa09cb9b495c6429ca1ffa621f1b451589a55335ad5b76c1f2b
+machine_hash: 25529fb2f57c5f569d278638582d1d60757c88d3afed9194460387e6b94696a9
 product: suno
 product_name: Suno
 record:
@@ -68,6 +68,8 @@ type: change
 # 3 - Once uploaded, choose “extend” from the uploaded clip
 
 **Suno** · 2024-06-28 · [[Themes/music-generation|Music Generation]] · [Official source](https://suno.com/release-notes/audio-inputs-for-everyone) · from [[Releases/Suno/suno-2024-06-28-e-audio-inputs-for-everyone-03475cf6|Audio Inputs for Everyone]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -96,7 +98,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-12-18 · Descript · [[Changes/Descript/2019-12-18-makes-it-easier-to-work-with-music-at-the-top-of-a-composition|Drag pinned tracks into negative time -]]
+- Earliest classified record in the tracked set (unreviewed): 2022-06-02 · Descript · [[Changes/Descript/2022-06-02-replace-script-track|Replace script track]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

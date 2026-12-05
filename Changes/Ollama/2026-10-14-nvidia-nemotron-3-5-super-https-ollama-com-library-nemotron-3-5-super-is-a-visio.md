@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 044740e6e131a9e9bdb3271b38b134f19ef623237c0548438f2b2a6035bdefe8
+machine_hash: 08db0dc75cf579f124d90c8fa4ce3b6da21d56a301d0aba8e0537f651b201927
 product: ollama
 product_name: Ollama
 record:
@@ -81,6 +81,8 @@ type: change
 # [NVIDIA Nemotron 3.5 Super](https://ollama.com/library/nemotron-3.5-super)…
 
 **Ollama** · 2026-10-14 · [[Themes/context-window|Context Window]] · [Official source](https://github.com/ollama/ollama/releases/tag/v0.40.5) · from [[Releases/Ollama/ollama-2026-10-14-v0-40-5-github-413093320-5ea8d6c0|v0.40.5]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -108,7 +110,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

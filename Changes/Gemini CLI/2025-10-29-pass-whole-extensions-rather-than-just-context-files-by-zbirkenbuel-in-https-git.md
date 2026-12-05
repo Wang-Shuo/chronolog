@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: a3e9930866d347ec5bdcd6c9dc9376575a31e9754701dc7c688485468089fc60
+machine_hash: bbfd7cb16edf12ce102cd95a80320899c9dc0058d6605b7070b1e2ca87a2e525
 product: gemini-cli
 product_name: Gemini CLI
 record:
@@ -42,9 +42,9 @@ record:
   title: Pass whole extensions rather than just context files
   type: change
 related_changes:
-- '[[Changes/Devin/2025-10-24-pre-selected-user-roles|Pre-selected User Roles]]'
 - '[[Changes/GitHub Copilot CLI/2025-10-24-to-conserve-context-window-space-we-ve-limited-the-list-of-tools-available-to-th|To
   conserve context window space, we''ve limited the list of tools available…]]'
+- '[[Changes/Cursor/2025-10-29-team-commands|Team Commands]]'
 - '[[Changes/Cursor/2025-10-29-improved-prompt-ui|Improved Prompt UI]]'
 source_release: '[[Releases/Gemini CLI/gemini-cli-2025-10-29-v0-11-0-github-258016924-cf04d23a|gemini-cli-2025-10-29-v0-11-0-github-258016924-cf04d23a]]'
 source_type: github_releases
@@ -57,6 +57,8 @@ type: change
 # Pass whole extensions rather than just context files
 
 **Gemini CLI** · 2025-10-29 · [[Themes/context-window|Context Window]] · [Official source](https://github.com/google-gemini/gemini-cli/releases/tag/v0.11.0) · from [[Releases/Gemini CLI/gemini-cli-2025-10-29-v0-11-0-github-258016924-cf04d23a|Release v0.11.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -90,7 +92,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

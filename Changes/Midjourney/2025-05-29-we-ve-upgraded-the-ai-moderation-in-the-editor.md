@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: ac62ff54cd3a72f6bc7e3fd77fa883128880dfc85bc7c8b00b9777c436e302eb
+machine_hash: 62248b522b723077fa7a8ac2563b939810334dd486f1554ac0254976d88c46ee
 product: midjourney
 product_name: Midjourney
 record:
@@ -60,6 +60,8 @@ type: change
 # We’ve upgraded the AI moderation in the editor
 
 **Midjourney** · 2025-05-29 · [[Themes/editor-experience|Editor Experience]] · Launch · [Official source](https://updates.midjourney.com/faster-v7-ideas-ranking-party-and-better-moderation/) · from [[Releases/Midjourney/midjourney-2025-05-29-https-updates-midjourney-com-faster-v7-ideas-ranking-party-and-b-f00e9838|Faster V7, ideas ranking party, and better moderation]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,7 +88,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

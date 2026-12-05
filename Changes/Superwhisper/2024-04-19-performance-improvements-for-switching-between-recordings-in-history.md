@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 93e0269c5356d7be4b7ea315fda26721d3181e926494b52808744f63f300257a
+machine_hash: d9720ff80f520cf250ab7e9dd2c27a458aa3cc9fdb36caaf5b9f36ba6e203826
 product: superwhisper
 product_name: Superwhisper
 record:
@@ -58,6 +58,8 @@ type: change
 # Performance improvements for switching between recordings in History
 
 **Superwhisper** · 2024-04-19 · [[Themes/reliability-performance|Reliability and Performance]] · [Official source](https://superwhisper.com/changelog?platform=macos) · from [[Releases/Superwhisper/superwhisper-2024-04-19-macos-1-33-1-e6b1623f|Superwhisper macOS 1.33.1]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -70,7 +72,7 @@ type: change
 ## Also in this release
 
 - [[Changes/Superwhisper/2024-04-19-progress-bar-speed-adapts-to-estimate-time-more-closely|Progress bar speed adapts to estimate time more closely]] · Reliability and Performance
-- [[Changes/Superwhisper/2024-04-19-rename-speakers-tab-to-segments|Rename speakers tab to Segments]] · Editor Experience
+- [[Changes/Superwhisper/2024-04-19-rename-speakers-tab-to-segments|Rename speakers tab to Segments]] · Interface Experience
 - [[Changes/Superwhisper/2024-04-19-performance-improvements-for-history-open|Performance improvements for History open]] · Reliability and Performance
 <!-- chronolog:end -->
 
@@ -84,7 +86,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

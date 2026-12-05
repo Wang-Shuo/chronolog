@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 67d16664e5cffa4f9187cb19bf8a5ceef086e8ae50cc1fc34be6010ca08cf1bc
+machine_hash: 074f03234d03d40a7a3f37244b4bac65dfd74d21fbb130eac5a4a5cc0ff722f0
 product: lm-studio
 product_name: LM Studio
 record:
@@ -61,6 +61,8 @@ type: change
 # Added `--stats` command to `lms chat` command to show prediction statistics…
 
 **LM Studio** · 2025-06-25 · [[Themes/developer-workflow|Developer Workflow]] · [Official source](https://lmstudio.ai/changelog/lmstudio/lmstudio-v0.3.17) · from [[Releases/LM Studio/lm-studio-2025-06-25-0-3-17-d6975d83|LM Studio 0.3.17]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -91,7 +93,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
+- Earliest classified record in the tracked set (unreviewed): 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

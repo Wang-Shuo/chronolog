@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 376b96fa2ec1035edd329e413ff95780792adbb5fd56f4c63789b21cd7e72953
+machine_hash: e05a2c6ef8cad52040517033445eecd050db7e390fdbe313b5c24995ac99bf45
 product: descript
 product_name: Descript
 record:
@@ -49,6 +49,13 @@ record:
   theme: video-generation
   theme_matches: []
   theme_resolution: manual-semantic-rule-v2
+  theme_review:
+    rationale: Users create and customize AI avatars from images for the product's
+      avatar workflow.
+    reviewed_on: '2026-11-10'
+    reviewer: Codex · archived-evidence semantic review
+    source_sha256: eede3798ae8b199d9a4f15113d19c570b8e7453ae7dc5607b7aa968daf5ca940
+    theme: video-generation
   title: Introducing Image-to-Avatar Customization
   type: change
 related_changes:
@@ -69,6 +76,8 @@ type: change
 # Introducing Image-to-Avatar Customization
 
 **Descript** · 2025-08-14 · [[Themes/video-generation|Video Generation]] · Launch · [Official source](https://feedback.descript.com/changelog/release-roundupaugust-14th-2025) · from [[Releases/Descript/descript-2025-08-14-689cc1a7b085b5834e3bf896-ac84359e|Release roundup—August 14th, 2025]]
+
+Theme classification reviewed: 2026-11-10 · Codex · archived-evidence semantic review. This is not a capability launch-date review.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -100,7 +109,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-10-21 · Descript · [[Changes/Descript/2020-10-21-descript-now-supports-additional-video-editing-features-to-help-you-create-profe|Descript now supports additional video editing features to help you create…]]
+- Earliest classified record in the tracked set (unreviewed): 2020-10-21 · Descript · [[Changes/Descript/2020-10-21-descript-now-supports-additional-video-editing-features-to-help-you-create-profe|Descript now supports additional video editing features to help you create…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

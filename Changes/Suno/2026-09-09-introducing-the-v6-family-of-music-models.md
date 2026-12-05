@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: d2152e2955510736965eb83d9ee06deeaf66a144ba828c2fd876fedf9f31b0fb
+machine_hash: dc0cc3f1a6d252d476d37f8967f7b21206c512f2b937377197e4e0c19e7c6f49
 product: suno
 product_name: Suno
 record:
@@ -77,6 +77,8 @@ type: change
 # Introducing the v6 family of music models
 
 **Suno** · 2026-09-09 · [[Themes/model-support|Model Support]] · Launch · [Official source](https://suno.com/release-notes/introducing-v6) · from [[Releases/Suno/suno-2026-09-09-e-introducing-v6-2635dba9|Introducing v6]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -105,7 +107,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

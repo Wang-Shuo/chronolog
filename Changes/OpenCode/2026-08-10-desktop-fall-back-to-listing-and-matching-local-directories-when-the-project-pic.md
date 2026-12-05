@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: acb6ef62915ac57aede5fad96def5d9ec5b025cb60bd36634d7bb22496c93192
+machine_hash: 0474284964c21c35b6f2fd1903e6ea573577faa1c20bf417a98dbc5820987d78
 product: opencode
 product_name: OpenCode
 record:
@@ -63,6 +63,8 @@ type: change
 # Desktop Fall back to listing and matching local directories when the project picker…
 
 **OpenCode** · 2026-08-10 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://opencode.ai/changelog/v1.18.16) · from [[Releases/OpenCode/opencode-2026-08-10-v1-18-16-aaa17c40|v1.18.16]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -89,7 +91,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

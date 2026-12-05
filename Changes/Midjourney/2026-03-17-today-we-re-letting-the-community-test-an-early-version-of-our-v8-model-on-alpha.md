@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 5707f1786dceb9d92f5912e159acd9692305d71df9fdfaff992886a1f5771438
+machine_hash: 7b881bbdb37de328bee6f5a55f5b796de81e30991656d66cb261a872787c4856
 product: midjourney
 product_name: Midjourney
 record:
@@ -61,6 +61,8 @@ type: change
 # Today we’re letting the community test an early version of our V8 model…
 
 **Midjourney** · 2026-03-17 · [[Themes/model-support|Model Support]] · [Official source](https://updates.midjourney.com/v8-alpha/) · from [[Releases/Midjourney/midjourney-2026-03-17-https-updates-midjourney-com-v8-alpha-8527fed9|V8 Alpha]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -88,7 +90,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

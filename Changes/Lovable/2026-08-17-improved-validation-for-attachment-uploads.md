@@ -1,23 +1,23 @@
 ---
 card_id: lovable-2026-08-17-07ea95
 date: '2026-08-17'
-description: 'Lovable · 2026-08-17 · Context Window: Files you [attach in chat](https://docs.lovable.dev/features/projects/chat.md#attach-files-as-context)
-  are now validated…'
+description: 'Lovable · 2026-08-17 · Enterprise and Administration: Files you [attach
+  in chat](https://docs.lovable.dev/features/projects/chat.md#attach-files-as-context)…'
 diffusion:
-  first_in_tracked: '[[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click
-    to select a range]]'
+  first_in_tracked: '[[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export
+    members as CSV (for Enterprise Plans) Quickly download a list of the people…]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 2525
+  lag_days: 2407
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
-  theme: context-window
+  theme: enterprise-admin
   tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: ca8f65593bc54a7b8f8c5b427e9536885dd23a804dbabe7205767caa37f54a8c
+machine_hash: 537bd1b0375c058c6155e9d30e8ea601075459eed7a93200409eb983ca5943ec
 product: lovable
 product_name: Lovable
 record:
@@ -44,19 +44,19 @@ record:
   slug: improved-validation-for-attachment-uploads
   source_release: lovable-2026-08-17-2026-08-17-6196d42b
   source_type: lovable_changelog
-  theme: context-window
+  theme: enterprise-admin
+  theme_resolution: semantic-boundary-review-v1
   title: Improved validation for attachment uploads
   type: change
 related_changes:
-- '[[Changes/Claude Code/2026-08-14-improved-apps-gateway-error-forwarding-400-413-errors-from-vertex-foundry-and-cl|Improved
-  apps gateway error forwarding]]'
-- '[[Changes/v0/2026-08-14-redesigned-the-sidebar-resize-it-to-a-width-that-persists-across-sessions-chats|Redesigned
-  the sidebar]]'
-- '[[Changes/Claude Code/2026-08-17-2-context-window-changes-in-v2-1-234|2 Context
-  Window changes in v2.1.234]]'
+- '[[Changes/Replit/2026-08-14-share-and-manage-workspace-skills|Share and manage
+  workspace skills]]'
+- '[[Changes/Replit/2026-08-14-teams-and-enterprise|Teams and Enterprise]]'
+- '[[Changes/Lovable/2026-08-16-set-member-credit-limits-in-bulk-with-a-csv|Set member
+  credit limits in bulk with a CSV]]'
 source_release: '[[Releases/Lovable/lovable-2026-08-17-2026-08-17-6196d42b|lovable-2026-08-17-2026-08-17-6196d42b]]'
 source_type: lovable_changelog
-theme: context-window
+theme: enterprise-admin
 title: Improved validation for attachment uploads
 type: change
 ---
@@ -64,7 +64,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # Improved validation for attachment uploads
 
-**Lovable** · 2026-08-17 · [[Themes/context-window|Context Window]] · [Official source](https://docs.lovable.dev/changelog) · from [[Releases/Lovable/lovable-2026-08-17-2026-08-17-6196d42b|Lovable updates — 2026-08-17]]
+**Lovable** · 2026-08-17 · [[Themes/enterprise-admin|Enterprise and Administration]] · [Official source](https://docs.lovable.dev/changelog) · from [[Releases/Lovable/lovable-2026-08-17-2026-08-17-6196d42b|Lovable updates — 2026-08-17]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -78,23 +80,23 @@ type: change
 
 - [[Changes/Lovable/2026-08-17-workspace-insights-is-now-security-insights|Workspace insights is now Security insights]] · Safety and Privacy
 - [[Changes/Lovable/2026-08-17-trust-center-is-now-disabled-by-default|Trust center is now disabled by default]] · Enterprise and Administration
-- [[Changes/Lovable/2026-08-17-improved-image-viewer|Improved image viewer]] · Context Window
 - [[Changes/Lovable/2026-08-17-credit-check-ins-for-long-running-messages-beta|Credit check-ins for long-running messages (beta)]] · Pricing Model
-- [[Changes/Lovable/2026-08-17-copy-a-project-link-in-the-mobile-and-desktop-apps|Copy a project link in the mobile and desktop apps]] · Mobile and Desktop
+- [[Changes/Lovable/2026-08-17-copy-a-project-link-in-the-mobile-and-desktop-apps|Copy a project link in the mobile and desktop apps]] · Interface Experience
 - [[Changes/Lovable/2026-08-17-gemini-3-7-flash-for-your-app-s-ai-features|Gemini 3.7 Flash for your app's AI features]] · Model Support
+- [[Changes/Lovable/2026-08-17-improved-image-viewer|Improved image viewer]] · Other changes
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Context Window
+## Nearby in Enterprise and Administration
 
-- Earlier: 2026-08-17 · Claude Code · [[Changes/Claude Code/2026-08-17-2-context-window-changes-in-v2-1-234|2 Context Window changes in v2.1.234]]
-- Later: 2026-08-18 · Claude Code · [[Changes/Claude Code/2026-08-18-improved-the-context-limit-error-to-say-when-auto-compact-is-off-and-point-to-co|Improved the context-limit error to say when auto-compact is off and point…]]
+- Earlier: 2026-08-16 · Lovable · [[Changes/Lovable/2026-08-16-set-member-credit-limits-in-bulk-with-a-csv|Set member credit limits in bulk with a CSV]]
+- Later: 2026-08-18 · Claude Code · [[Changes/Claude Code/2026-08-18-remote-control-claude-rc-now-applies-the-same-enterprise-gateway-availability-ch|Remote Control: claude rc now applies the same enterprise-gateway availability…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
+- Earliest classified record in the tracked set (unreviewed): 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

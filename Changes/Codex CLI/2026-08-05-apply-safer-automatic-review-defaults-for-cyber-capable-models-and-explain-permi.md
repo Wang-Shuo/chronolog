@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 7d6fcafee6bba6bb13aecd47b52c2a9c669a710ce2a56c40fca1e69a8cdab6a0
+machine_hash: 0018fb5eeae5eb1f639a6acd53ab1fa426a1058c31d4fa0ededaf0f6ad4a04f7
 product: codex-cli
 product_name: Codex CLI
 record:
@@ -52,10 +52,10 @@ record:
   title: Apply safer automatic-review defaults for cyber-capable models and explain…
   type: change
 related_changes:
-- '[[Changes/GitHub Copilot CLI/2026-08-03-3-safety-and-privacy-changes-in-v1-0-78|3
-  Safety and Privacy changes in v1.0.78]]'
 - '[[Changes/Claude Code/2026-08-04-improved-auto-mode-safety-messages-sent-to-other-agent-sessions-via-sendmessage|Improved
   auto mode safety]]'
+- '[[Changes/Claude Code/2026-08-04-improved-the-refusal-when-claude-tries-to-invoke-a-skill-with-disable-model-invo|Improved
+  the refusal when Claude tries to invoke a skill with disable-model-invocation]]'
 - '[[Changes/Claude Code/2026-08-04-7-safety-and-privacy-changes-in-v2-1-221|7 Safety
   and Privacy changes in v2.1.221]]'
 source_release: '[[Releases/Codex CLI/codex-cli-2026-08-05-rust-v0-146-1-github-365644216-b63d1875|codex-cli-2026-08-05-rust-v0-146-1-github-365644216-b63d1875]]'
@@ -69,6 +69,8 @@ type: change
 # Apply safer automatic-review defaults for cyber-capable models and explain…
 
 **Codex CLI** · 2026-08-05 · [[Themes/safety-privacy|Safety and Privacy]] · [Official source](https://github.com/openai/codex/releases/tag/rust-v0.146.1) · from [[Releases/Codex CLI/codex-cli-2026-08-05-rust-v0-146-1-github-365644216-b63d1875|0.146.1]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -93,7 +95,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

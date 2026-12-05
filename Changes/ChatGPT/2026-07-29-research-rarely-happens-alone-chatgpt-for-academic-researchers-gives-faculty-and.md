@@ -1,24 +1,24 @@
 ---
 card_id: chatgpt-2026-07-29-aad3b3
 date: '2026-07-29'
-description: 'ChatGPT · 2026-07-29 · Pricing Model: Research rarely happens alone.
-  ChatGPT for Academic Researchers gives faculty and postdoctoral researchers the
-  ability to…'
+description: 'ChatGPT · 2026-07-29 · Account and Access: Research rarely happens alone.
+  ChatGPT for Academic Researchers gives faculty and postdoctoral researchers the…'
 diffusion:
-  first_in_tracked: '[[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer
-    Invoices]]'
+  first_in_tracked: "[[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign
+    into Notion with your Apple ID \U0001F5DD️ The perfect combination of speedy and
+    secure]]"
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 2940
+  lag_days: 2192
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
-  theme: pricing-model
+  theme: account-access
   tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
-kind: pricing
-machine_hash: 5c6d3b5e2c2cd3010c9a6c41d05f476c3e64d27bb150706700d1130fb6ebffe5
+kind: change
+machine_hash: e8bdff6e04c9a391ca295b1441fd2911c991089e6d5fbecb4a2c68fc86cac976
 product: chatgpt
 product_name: ChatGPT
 record:
@@ -56,27 +56,26 @@ record:
     source_release: https://help.openai.com/en/articles/6825453-chatgpt-release-notes#chatgpt-for-academic-researchers
   extractor_version: fallback-v5
   impact: incremental
-  kind: pricing
+  kind: change
   product: chatgpt
   product_name: ChatGPT
   slug: research-rarely-happens-alone-chatgpt-for-academic-researchers-gives-faculty-and
   source_release: chatgpt-2026-07-29-chatgpt-for-academic-researchers-9c67fb00
   source_type: chatgpt_changelog
-  theme: pricing-model
-  theme_matches: []
-  theme_resolution: manual-semantic-rule-v2
+  theme: account-access
+  theme_resolution: semantic-boundary-review-v1
   title: ChatGPT for Academic Researchers
   type: change
 related_changes:
-- '[[Changes/Cursor/2026-07-28-local-pricing-at-649-per-month-tax-inclusive-billed-in-inr-with-upi-or-card|Local
-  pricing at ₹649 per month, tax inclusive, billed in INR with UPI or card]]'
-- '[[Changes/Cursor/2026-07-28-we-re-introducing-cursor-start-a-new-649-monthly-plan-for-developers-in-india-ma|Cursor
-  introduces Cursor Start, a new ₹649 monthly plan for developers in India…]]'
-- '[[Changes/Dify/2026-07-28-2-pricing-model-changes-in-1-16-1|2 Pricing Model changes
-  in 1.16.1]]'
+- '[[Changes/OpenCode/2026-07-28-improved-compatibility-with-newer-mcp-servers-and-oauth-flows|Improved
+  compatibility with newer MCP servers and OAuth flows]]'
+- '[[Changes/OpenCode/2026-07-28-core-honors-configured-mcp-oauth-callback-ports-in-mcp-debug|Core
+  Honors configured MCP OAuth callback ports in mcp debug]]'
+- '[[Changes/ChatGPT/2026-07-29-we-re-beginning-to-roll-out-sign-in-with-chatgpt-across-select-plugins-and-partn|Sign
+  in with ChatGPT]]'
 source_release: '[[Releases/ChatGPT/chatgpt-2026-07-29-chatgpt-for-academic-researchers-9c67fb00|chatgpt-2026-07-29-chatgpt-for-academic-researchers-9c67fb00]]'
 source_type: chatgpt_changelog
-theme: pricing-model
+theme: account-access
 title: ChatGPT for Academic Researchers
 type: change
 ---
@@ -84,7 +83,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # ChatGPT for Academic Researchers
 
-**ChatGPT** · 2026-07-29 · [[Themes/pricing-model|Pricing Model]] · Pricing · [Official source](https://help.openai.com/en/articles/6825453-chatgpt-release-notes#chatgpt-for-academic-researchers) · from [[Releases/ChatGPT/chatgpt-2026-07-29-chatgpt-for-academic-researchers-9c67fb00|ChatGPT for Academic Researchers]]
+**ChatGPT** · 2026-07-29 · [[Themes/account-access|Account and Access]] · [Official source](https://help.openai.com/en/articles/6825453-chatgpt-release-notes#chatgpt-for-academic-researchers) · from [[Releases/ChatGPT/chatgpt-2026-07-29-chatgpt-for-academic-researchers-9c67fb00|ChatGPT for Academic Researchers]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -98,16 +99,16 @@ type: change
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Pricing Model
+## Nearby in Account and Access
 
-- Earlier: 2026-07-28 · Dify · [[Changes/Dify/2026-07-28-2-pricing-model-changes-in-1-16-1|2 Pricing Model changes in 1.16.1]]
-- Later: 2026-07-30 · Runway · [[Changes/Runway/2026-07-30-api-responses-now-include-the-credit-cost-of-each-task-both-while-running-as-an|Task Cost API]]
+- Earlier: 2026-07-29 · ChatGPT · [[Changes/ChatGPT/2026-07-29-we-re-beginning-to-roll-out-sign-in-with-chatgpt-across-select-plugins-and-partn|Sign in with ChatGPT]]
+- Later: 2026-07-29 · Codex CLI · [[Changes/Codex CLI/2026-07-29-34643-migrate-login-http-construction-to-httpclient-copyberry|♯34643 Migrate login HTTP construction to HttpClient @copyberry]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

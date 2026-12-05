@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 421fc64760f06c0240c681b4d2da91937866f8a81e6f35479a93c92cc3f62f08
+machine_hash: e765eb710a7a93a2e9fcc4f607aaa0e20c71c4559bcea736849b6953cc106f49
 product: gamma
 product_name: Gamma
 record:
@@ -60,7 +60,8 @@ record:
   title: Introducing social content
   type: change
 related_changes:
-- '[[Changes/Replit/2024-12-27-replit-teams-updates|Replit Teams updates]]'
+- "[[Changes/Open WebUI/2024-12-27-typing-indicators-in-channels-know-exactly-who-s-typing-in-real-time-within-your|\U0001F58A️
+  Typing Indicators in Channels]]"
 - '[[Changes/Replit/2025-01-03-the-team-took-some-time-to-recharge-but-updates-keep-coming|The
   team took some time to recharge, but updates keep coming]]'
 - "[[Changes/Open WebUI/2025-01-05-clone-shared-chats-effortlessly-clone-shared-chats-to-save-time-and-streamline-c|\U0001F504
@@ -76,6 +77,8 @@ type: change
 # Introducing social content
 
 **Gamma** · 2025-01-23 · [[Themes/collaboration|Collaboration]] · Launch · [Official source](https://ideas.gamma.app/changelog/introducing-social-content) · from [[Releases/Gamma/gamma-2025-01-23-67928b61b4d97ccf1a032222-d0a5b14b|Introducing social content]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -100,7 +103,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
+- Earliest classified record in the tracked set (unreviewed): 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

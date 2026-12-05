@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: a0e873ca95f4f87dbfa7e37387f2eef2f6917cfdeffc71612d0c4bc6d6a19984
+machine_hash: 4e28a21f16728fc3da347b6f9bb92fdebb150e58834465e238351dc69ec6398e
 product: open-webui
 product_name: Open WebUI
 record:
@@ -47,12 +47,11 @@ record:
   title: "**\U0001F3A4 Kokoro-JS TTS Support**"
   type: change
 related_changes:
-- '[[Changes/Descript/2025-01-28-auto-detect-transcription-language|Auto-detect transcription
-  language]]'
-- '[[Changes/AnythingLLM/2025-01-29-audio-file-validations-by-shatfield4-in-https-github-com-mintplex-labs-anything|Audio
-  file validations]]'
 - '[[Changes/Descript/2025-02-04-you-can-hear-a-before-and-after-sample-below-this-voice-was-trained-first-on-our|You
   can hear a before and after sample below]]'
+- '[[Changes/Descript/2025-02-04-for-enterprise-users|For Enterprise users]]'
+- '[[Changes/Descript/2025-02-11-exclusive-to-business-and-enterprise-users-improved-custom-ai-speakers|Exclusive
+  to Business and Enterprise users — improved custom AI speakers]]'
 source_release: '[[Releases/Open WebUI/open-webui-2025-02-13-v0-5-11-github-200072492-646a9b00|open-webui-2025-02-13-v0-5-11-github-200072492-646a9b00]]'
 source_type: github_releases
 theme: voice
@@ -64,6 +63,8 @@ type: change
 # **🎤 Kokoro-JS TTS Support**
 
 **Open WebUI** · 2025-02-13 · [[Themes/voice|Voice and Audio]] · [Official source](https://github.com/open-webui/open-webui/releases/tag/v0.5.11) · from [[Releases/Open WebUI/open-webui-2025-02-13-v0-5-11-github-200072492-646a9b00|v0.5.11]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,14 +88,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Voice and Audio
 
-- Earlier: 2025-02-04 · Descript · [[Changes/Descript/2025-02-04-you-can-hear-a-before-and-after-sample-below-this-voice-was-trained-first-on-our|You can hear a before and after sample below]]
+- Earlier: 2025-02-11 · Descript · [[Changes/Descript/2025-02-11-exclusive-to-business-and-enterprise-users-improved-custom-ai-speakers|Exclusive to Business and Enterprise users — improved custom AI speakers]]
 - Later: 2025-02-14 · ChatGPT · [[Changes/ChatGPT/2025-02-14-whisper-chatgpt-s-voice-to-text-feature-now-shows-a-text-preview-of-dictated-tex|Whisper (ChatGPT's voice-to-text feature) now shows a text preview of dictated text…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

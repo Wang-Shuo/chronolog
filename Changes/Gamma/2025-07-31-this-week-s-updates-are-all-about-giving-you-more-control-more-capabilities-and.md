@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 938724f0ccbeeeee13b67a0aeadefcb5e2938cbde84904bd7962f22418dfc111
+machine_hash: 1288a5a2fdbba4d60d8e8f91d0160181858428a2c0b9a6c8f2255cff91b6ee52
 product: gamma
 product_name: Gamma
 record:
@@ -64,6 +64,8 @@ type: change
 # This week’s updates are all about giving you more control, more capabilities…
 
 **Gamma** · 2025-07-31 · [[Themes/image-generation|Image Generation]] · [Official source](https://ideas.gamma.app/changelog/increased-ai-limits-new-visuals-menu-improved-settings) · from [[Releases/Gamma/gamma-2025-07-31-688bc96c0a9c28a3d3acb3b1-82b8c5ff|Increased AI limits, new visuals menu, improved settings]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -88,7 +90,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-06-26 · Descript · [[Changes/Descript/2023-06-26-text-to-image-generation|Text-to-image generation]]
+- Earliest classified record in the tracked set (unreviewed): 2023-06-26 · Descript · [[Changes/Descript/2023-06-26-text-to-image-generation|Text-to-image generation]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

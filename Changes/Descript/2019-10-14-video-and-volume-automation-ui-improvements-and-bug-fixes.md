@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 2c12d2eea9078ba5c83f4cf899142f440dbdd78a454677c192e3e8713dd3bb74
+machine_hash: 04372cbc83af321d808de448b547bee262acbac44d6ca6eed051f0a9360859ad
 product: descript
 product_name: Descript
 record:
@@ -54,6 +54,8 @@ type: change
 # Video and volume automation UI improvements and bug fixes
 
 **Descript** · 2019-10-14 · [[Themes/automation-scheduling|Automation and Scheduling]] · [Official source](https://feedback.descript.com/changelog/bug-fixes-and-ui-improvements) · from [[Releases/Descript/descript-2019-10-14-5da4d4f021a99b29e201e8f4-22d7cdec|Bug fixes and UI improvements]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -70,13 +72,13 @@ type: change
 ## Nearby in Automation and Scheduling
 
 - Earlier: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-change-gain-with-volume-automation|Change gain, with volume automation]]
-- Later: 2020-09-08 · Raycast · [[Changes/Raycast/2020-09-08-calendar-check-your-schedule-and-join-conference-calls|Calendar: Check your schedule and join conference calls]]
+- Later: 2020-09-16 · Raycast · [[Changes/Raycast/2020-09-16-added-an-action-to-delete-events-and-event-series-in-the-my-schedule-command|Added an action to delete events and event series in the My Schedule command]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-change-gain-with-volume-automation|Change gain, with volume automation]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-change-gain-with-volume-automation|Change gain, with volume automation]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

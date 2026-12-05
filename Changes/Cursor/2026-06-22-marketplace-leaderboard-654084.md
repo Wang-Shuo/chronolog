@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: ecb124d7b907ee5229030118559448846745d2e2439861cc71acf4a1fe4999e7
+machine_hash: d42c589dfda4afa42ed0ea21308f1a2e44a28735df0ec1834b33d25686e3e3c9
 product: cursor
 product_name: Cursor
 record:
@@ -45,12 +45,11 @@ record:
   title: Marketplace leaderboard
   type: change
 related_changes:
-- '[[Changes/Claude Code/2026-06-22-2-apps-and-integrations-changes-in-v2-1-186|2
-  Apps and Integrations changes in v2.1.186]]'
 - '[[Changes/Codex CLI/2026-06-22-37-apps-and-integrations-changes-in-rust-v0-142-0|37
   Apps and Integrations changes in rust-v0.142.0]]'
 - '[[Changes/Cursor/2026-06-22-plugins-skills-and-mcps-let-you-customize-cursor-for-your-workflows-the-new-cust-241c4b|Plugins,
   skills, and MCPs let you customize Cursor for your workflows]]'
+- '[[Changes/Cursor/2026-06-22-new-team-marketplaces|New Team Marketplaces]]'
 source_release: '[[Releases/Cursor/cursor-2026-06-22-3-9-https-cursor-com-changelog-customize-7ff4b6b2|cursor-2026-06-22-3-9-https-cursor-com-changelog-customize-7ff4b6b2]]'
 source_type: cursor_changelog
 theme: apps-integrations
@@ -62,6 +61,8 @@ type: change
 # Marketplace leaderboard
 
 **Cursor** · 2026-06-22 · [[Themes/apps-integrations|Apps and Integrations]] · Launch · [Official source](https://cursor.com/changelog/customize) · from [[Releases/Cursor/cursor-2026-06-22-3-9-https-cursor-com-changelog-customize-7ff4b6b2|Customize Cursor]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -76,7 +77,7 @@ type: change
 ## Also in this release
 
 - [[Changes/Cursor/2026-06-22-plugins-skills-and-mcps-let-you-customize-cursor-for-your-workflows-the-new-cust-241c4b|Plugins, skills, and MCPs let you customize Cursor for your workflows]] · Apps and Integrations
-- [[Changes/Cursor/2026-06-22-new-team-marketplaces|New Team Marketplaces]] · Collaboration
+- [[Changes/Cursor/2026-06-22-new-team-marketplaces|New Team Marketplaces]] · Apps and Integrations
 - [[Changes/Cursor/2026-06-22-plugin-canvases|Plugin canvases]] · Apps and Integrations
 <!-- chronolog:end -->
 
@@ -90,7 +91,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

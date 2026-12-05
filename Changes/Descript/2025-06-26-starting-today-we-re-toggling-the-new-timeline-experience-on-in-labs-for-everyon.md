@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: fee962d2033f1ebc1fee3bfd15ce90d8b4b14dbc3d912053c1d272476f4ed4ca
+machine_hash: f0044d2ec8ea1a34e4d51f41b64af59cf70842e26451c69adff068be2a99d039
 product: descript
 product_name: Descript
 record:
@@ -82,6 +82,8 @@ type: change
 # Starting today, we’re toggling the new timeline experience ON in Labs for everyone
 
 **Descript** · 2025-06-26 · [[Themes/multimodal|Multimodal Input]] · [Official source](https://feedback.descript.com/changelog/the-new-timeline-is-on) · from [[Releases/Descript/descript-2025-06-26-685dcfebdae93acd4370d711-3b49d7b8|The new timeline is ON]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -118,7 +120,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

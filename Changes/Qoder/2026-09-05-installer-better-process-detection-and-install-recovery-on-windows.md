@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: df759ce93ad4aa6563c926717e7035a22dba7f8c8bc786e713721e49572b6088
+machine_hash: 55a93819f5486568167acc51d5ed88248d3fe452c2341128ec1ac63bce22ee8e
 product: qoder
 product_name: Qoder
 record:
@@ -43,8 +43,8 @@ record:
   title: '**Installer**: Better process detection and install recovery on Windows'
   type: change
 related_changes:
-- '[[Changes/Wispr Flow/2026-09-04-import-your-otter-transcripts-to-notetaker-desktop|Import
-  Your Otter Transcripts to Notetaker (Desktop)]]'
+- '[[Changes/OpenCode/2026-09-04-desktop-increase-the-open-in-app-icon-size-for-better-visibility|Desktop
+  Increase the open-in app icon size for better visibility]]'
 - '[[Changes/Wispr Flow/2026-09-04-quality-of-life-improvements-desktop|Quality-of-Life
   Improvements (Desktop)]]'
 - '[[Changes/OpenClaw/2026-09-05-10-mobile-and-desktop-changes-in-v2026-9-2|10 Mobile
@@ -60,6 +60,8 @@ type: change
 # **Installer**: Better process detection and install recovery on Windows
 
 **Qoder** · 2026-09-05 · [[Themes/mobile-desktop|Mobile and Desktop]] · [Official source](https://changelog.qoder.com/app#0.1.8) · from [[Releases/Qoder/qoder-2026-09-05-0-1-8-a74ae884|Qoder 0.1.8]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -85,7 +87,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

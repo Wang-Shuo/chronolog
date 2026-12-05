@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: b0f9ced0999d62ffadf14ffe56198c320850cb0ea428a9a5e6bb26dd7420e768
+machine_hash: 9ede863e1037432a167c5f6bbb582d43397d602f2a982f34a1a6e277003a1766
 product: notion
 product_name: Notion
 record:
@@ -79,6 +79,8 @@ type: change
 # Flexible sub-page permissions 📑
 
 **Notion** · 2020-11-11 · [[Themes/safety-privacy|Safety and Privacy]] · Launch · [Official source](https://www.notion.com/releases/2020-11-11) · from [[Releases/Notion/notion-2020-11-11-https-www-notion-com-releases-2020-11-11-02a5341a|Notion 2.10, now with Timeline 🕗]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -116,7 +118,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

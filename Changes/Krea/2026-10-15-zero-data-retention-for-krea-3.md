@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 21b2f39261d7efaf9fbab4d2e318a9c98d0b29f85e6cd7046b96cdbf57052657
+machine_hash: f71e9bfaea419a541230838da8a11ce6901123e831ba2b8db21978bb784b30b2
 product: krea
 product_name: Krea
 record:
@@ -45,8 +45,8 @@ record:
   title: Zero Data Retention for Krea 3
   type: change
 related_changes:
-- '[[Changes/Qoder/2026-10-14-locked-use-beta-on-macos-14-4-or-later-enable-locked-use-in-settings-computer-us|Locked
-  use (Beta)]]'
+- "[[Changes/Open WebUI/2026-10-14-scim-cannot-delete-admins-an-identity-provider-can-no-longer-delete-administrato|\U0001F46E
+  SCIM cannot delete admins. An identity provider can no longer delete…]]"
 - '[[Changes/Superwhisper/2026-10-14-improved-paste-reliability-notification-when-attempting-to-paste-into-apps-runni|Improved
   paste reliability + notification when attempting to paste into apps running…]]'
 - '[[Changes/ChatGPT/2026-10-15-applications-are-now-open-to-labs-at-u-s-universities-if-you-re-a-principal-inve|Applications
@@ -62,6 +62,8 @@ type: change
 # Zero Data Retention for Krea 3
 
 **Krea** · 2026-10-15 · [[Themes/enterprise-admin|Enterprise and Administration]] · Launch · [Official source](https://www.krea.ai/docs/changelog) · from [[Releases/Krea/krea-2026-10-15-2026-10-15-krea-3-api-in-early-access-with-zero-data-retention-a-30f7359e|Krea 3 API in early access, with Zero Data Retention and renamed thinking modes]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,7 +88,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
+- Earliest classified record in the tracked set (unreviewed): 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

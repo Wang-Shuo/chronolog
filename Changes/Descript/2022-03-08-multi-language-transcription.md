@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 4a351668c5df5dedc28660ba45df473fe36237ee88c3b02c46b5a4df90b81e9d
+machine_hash: f20da7f66a6c22ed0fa30475cccfab6e7e846fa5e3d3dd098b12b99f9128782f
 product: descript
 product_name: Descript
 record:
@@ -49,10 +49,9 @@ record:
   title: Multi-language transcription
   type: change
 related_changes:
+- '[[Changes/Descript/2021-10-07-full-suite-of-audio-effects|Full suite of audio effects]]'
 - '[[Changes/Descript/2021-11-02-2-voice-and-audio-changes-in-version-26-release|2
   Voice and Audio changes in Version 26 Release]]'
-- '[[Changes/Descript/2021-12-07-create-your-own-santa-audiogram-with-his-voice|Create
-  your own Santa Audiogram with his voice]]'
 - '[[Changes/Synthesia/2022-02-07-you-can-now-replace-a-selected-voice-and-accent-on-all-slides|Replace
   voice]]'
 source_release: '[[Releases/Descript/descript-2022-03-08-6390c9ed4a4a0d64fa564b1d-a86ac733|descript-2022-03-08-6390c9ed4a4a0d64fa564b1d-a86ac733]]'
@@ -66,6 +65,8 @@ type: change
 # Multi-language transcription
 
 **Descript** · 2022-03-08 · [[Themes/voice|Voice and Audio]] · Launch · [Official source](https://feedback.descript.com/changelog/version-34-release) · from [[Releases/Descript/descript-2022-03-08-6390c9ed4a4a0d64fa564b1d-a86ac733|Version 34 Release]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -88,7 +89,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

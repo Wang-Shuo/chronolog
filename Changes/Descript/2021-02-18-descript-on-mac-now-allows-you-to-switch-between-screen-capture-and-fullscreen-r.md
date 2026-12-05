@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 544c485d033a6008121db202604a0639cf6e13d57d8a14df2833fd1d93eae17b
+machine_hash: 6b0f16f8be3397c15667e4414faba212cff4b0f153635ea04bba43fc59b43e91
 product: descript
 product_name: Descript
 record:
@@ -60,6 +60,8 @@ type: change
 # Fullscreen webcam recording (Mac)
 
 **Descript** · 2021-02-18 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://feedback.descript.com/changelog/fullscreen-webcam-recording-mac) · from [[Releases/Descript/descript-2021-02-18-602b89bbbbf7d71130e81335-139a34d8|Fullscreen webcam recording (Mac)]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -82,7 +84,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

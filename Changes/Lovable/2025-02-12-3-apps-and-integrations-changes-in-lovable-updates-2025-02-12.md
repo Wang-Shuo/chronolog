@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: a6f4a8e1a26023fdbacac8770d2812154465219f9838bfe4ca1d551757a0747d
+machine_hash: e9c9b46ba64a031d31f2c0f6dbd7b1bfd9ee50284910b3291164b4311606f623
 product: lovable
 product_name: Lovable
 record:
@@ -61,6 +61,8 @@ type: change
 # 3 Apps and Integrations changes in Lovable updates — 2025-02-12
 
 **Lovable** · 2025-02-12 · [[Themes/apps-integrations|Apps and Integrations]] · Digest · [Official source](https://docs.lovable.dev/changelog) · from [[Releases/Lovable/lovable-2025-02-12-2025-02-12-1a430007|Lovable updates — 2025-02-12]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -94,7 +96,7 @@ Source: https://docs.lovable.dev/changelog
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

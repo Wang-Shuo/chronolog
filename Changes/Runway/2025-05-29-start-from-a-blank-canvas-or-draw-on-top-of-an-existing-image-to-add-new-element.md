@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: f7505f2b3abfe2911424348de673723ccfcae84a7502340bd437559bd411e34a
+machine_hash: ead46bc114f20aec342e7565c2025f4c7af42f2c7c1ce70d054255878c772b00
 product: runway
 product_name: Runway
 record:
@@ -63,6 +63,8 @@ type: change
 # Layout Sketch for Gen-4 References
 
 **Runway** · 2025-05-29 · [[Themes/file-data|Files and Data]] · [Official source](https://runway.com/changelog) · from [[Releases/Runway/runway-2025-05-29-2025-05-29-layout-sketch-for-gen-4-references-9749d2a4|Layout Sketch for Gen-4 References]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -85,7 +87,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-in-document-export-there-s-a-field-where-the-user-can-add-the-number-of-seconds|Timecode offset]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-in-document-export-there-s-a-field-where-the-user-can-add-the-number-of-seconds|Timecode offset]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -1,24 +1,13 @@
 ---
 card_id: lovable-2025-11-26-2d79ef
 date: '2025-11-26'
-description: 'Lovable · 2025-11-26 · Account and Access: Educators can create temporary
+description: 'Lovable · 2025-11-26 · Other changes: Educators can create temporary
   student accounts at lovable.dev/login/temp for classroom use.'
-diffusion:
-  first_in_tracked: "[[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign
-    into Notion with your Apple ID \U0001F5DD️ The perfect combination of speedy and
-    secure]]"
-  inference: No adoption, equivalence, or causation claim.
-  lag_days: 1947
-  relation: same-theme-chronology
-  role: later-observed
-  scope: tracked-products-only
-  theme: account-access
-  tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 9fa455cc910b047d39968f3706822c5ce3f4d6404d8a74d15543bd300f6a7979
+machine_hash: 3fc3d87daa64bbbd645713fbbc11f00c0fc0b2ec2f38aa475eaa96d8e9cd2354
 product: lovable
 product_name: Lovable
 record:
@@ -39,19 +28,14 @@ record:
   slug: temporary-education-logins
   source_release: lovable-2025-11-26-2025-11-26-b469983e
   source_type: lovable_changelog
-  theme: account-access
+  theme: uncategorized
+  theme_resolution: semantic-boundary-review-v1
+  theme_review_reason: semantic boundary requires source-context review
   title: Temporary education logins**
   type: change
-related_changes:
-- "[[Changes/Open WebUI/2025-11-25-breaking-docling-configuration-has-been-consolidated-from-individual-environment|\U0001F527
-  BREAKING: Docling configuration has been consolidated from individual environment…]]"
-- '[[Changes/Dify/2025-11-26-feat-implement-rfc-compliant-oauth-discovery-with-dynamic-scope-selection-for-mc|feat:
-  implement RFC-compliant OAuth discovery with dynamic scope selection for MCP…]]'
-- '[[Changes/Google Antigravity/2025-11-26-added-better-error-states-for-onboarding-users-during-authentication-flow|Added
-  better error states for onboarding users during authentication flow]]'
 source_release: '[[Releases/Lovable/lovable-2025-11-26-2025-11-26-b469983e|lovable-2025-11-26-2025-11-26-b469983e]]'
 source_type: lovable_changelog
-theme: account-access
+theme: uncategorized
 title: Temporary education logins
 type: change
 ---
@@ -59,7 +43,7 @@ type: change
 <!-- chronolog:begin region="header" -->
 # Temporary education logins**
 
-**Lovable** · 2025-11-26 · [[Themes/account-access|Account and Access]] · Launch · [Official source](https://docs.lovable.dev/changelog) · from [[Releases/Lovable/lovable-2025-11-26-2025-11-26-b469983e|Lovable updates — 2025-11-26]]
+**Lovable** · 2025-11-26 · Other changes · Launch · [Official source](https://docs.lovable.dev/changelog) · from [[Releases/Lovable/lovable-2025-11-26-2025-11-26-b469983e|Lovable updates — 2025-11-26]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -89,16 +73,11 @@ type: change
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Account and Access
 
-- Earlier: 2025-11-26 · Google Antigravity · [[Changes/Google Antigravity/2025-11-26-added-better-error-states-for-onboarding-users-during-authentication-flow|Added better error states for onboarding users during authentication flow]]
-- Later: 2025-11-27 · Raycast · [[Changes/Raycast/2025-11-27-authentication-removed-the-required-login-step-before-getting-started|Authentication : Removed the required login step before getting started]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
-## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

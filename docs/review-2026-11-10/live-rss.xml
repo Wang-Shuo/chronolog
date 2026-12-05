@@ -1,0 +1,219 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<rss version="2.0">
+  <channel>
+    <title>ChronoLog</title>
+    <link>https://wang-shuo.github.io/chronolog</link>
+    <description>Tracked changes in AI products, from official release notes</description>
+    <language>en</language>
+    <item>
+      <title>12 Apps and Integrations changes in rust-v0.167.0</title>
+      <link>https://wang-shuo.github.io/chronolog/Changes/Codex-CLI/2026-11-06-12-apps-and-integrations-changes-in-rust-v0-167-0</link>
+      <guid>https://wang-shuo.github.io/chronolog/Changes/Codex-CLI/2026-11-06-12-apps-and-integrations-changes-in-rust-v0-167-0</guid>
+      <description>Codex CLI · 2026-11-06 · Apps and Integrations: 12 changes in 0.167.0 — #57855 Load TUI plugin mentions from installed plugins @zamoshchin-openai</description>
+      <pubDate>Fri, 06 Nov 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>13 Interface Experience changes in rust-v0.167.0</title>
+      <link>https://wang-shuo.github.io/chronolog/Changes/Codex-CLI/2026-11-06-13-interface-experience-changes-in-rust-v0-167-0</link>
+      <guid>https://wang-shuo.github.io/chronolog/Changes/Codex-CLI/2026-11-06-13-interface-experience-changes-in-rust-v0-167-0</guid>
+      <description>Codex CLI · 2026-11-06 · Interface Experience: 13 changes in 0.167.0 — Switch between connected backends from the terminal session picker and keep your drafts…</description>
+      <pubDate>Fri, 06 Nov 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>2 Editor Experience changes in rust-v0.167.0</title>
+      <link>https://wang-shuo.github.io/chronolog/Changes/Codex-CLI/2026-11-06-2-editor-experience-changes-in-rust-v0-167-0</link>
+      <guid>https://wang-shuo.github.io/chronolog/Changes/Codex-CLI/2026-11-06-2-editor-experience-changes-in-rust-v0-167-0</guid>
+      <description>Codex CLI · 2026-11-06 · Editor Experience: 2 changes in 0.167.0 — #58166 Make rollout recording failures and completion explicit @cassirer-openai</description>
+      <pubDate>Fri, 06 Nov 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>2 Memory and Personalization changes in rust-v0.167.0</title>
+      <link>https://wang-shuo.github.io/chronolog/Changes/Codex-CLI/2026-11-06-2-memory-and-personalization-changes-in-rust-v0-167-0</link>
+      <guid>https://wang-shuo.github.io/chronolog/Changes/Codex-CLI/2026-11-06-2-memory-and-personalization-changes-in-rust-v0-167-0</guid>
+      <description>Codex CLI · 2026-11-06 · Memory and Personalization: 2 changes in 0.167.0 — Linux musl builds use fewer allocator arenas to reduce idle memory after…</description>
+      <pubDate>Fri, 06 Nov 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>2 Mobile and Desktop changes in rust-v0.167.0</title>
+      <link>https://wang-shuo.github.io/chronolog/Changes/Codex-CLI/2026-11-06-2-mobile-and-desktop-changes-in-rust-v0-167-0</link>
+      <guid>https://wang-shuo.github.io/chronolog/Changes/Codex-CLI/2026-11-06-2-mobile-and-desktop-changes-in-rust-v0-167-0</guid>
+      <description>Codex CLI · 2026-11-06 · Mobile and Desktop: 2 changes in 0.167.0 — Opt into macOS or Windows system proxy settings from `/experimental` (#58157).</description>
+      <pubDate>Fri, 06 Nov 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>3 Search and Browsing changes in rust-v0.167.0</title>
+      <link>https://wang-shuo.github.io/chronolog/Changes/Codex-CLI/2026-11-06-3-search-and-browsing-changes-in-rust-v0-167-0</link>
+      <guid>https://wang-shuo.github.io/chronolog/Changes/Codex-CLI/2026-11-06-3-search-and-browsing-changes-in-rust-v0-167-0</guid>
+      <description>Codex CLI · 2026-11-06 · Search and Browsing: 3 changes in 0.167.0 — #58140 Route standalone web search through the thread&#039;s workspace context @sgarg-oai</description>
+      <pubDate>Fri, 06 Nov 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>4 Voice and Audio changes in rust-v0.167.0</title>
+      <link>https://wang-shuo.github.io/chronolog/Changes/Codex-CLI/2026-11-06-4-voice-and-audio-changes-in-rust-v0-167-0</link>
+      <guid>https://wang-shuo.github.io/chronolog/Changes/Codex-CLI/2026-11-06-4-voice-and-audio-changes-in-rust-v0-167-0</guid>
+      <description>Codex CLI · 2026-11-06 · Voice and Audio: 4 changes in 0.167.0 — #58430 Add audio file references with explicit runtime rejection @hung-oai</description>
+      <pubDate>Fri, 06 Nov 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>5 Account and Access changes in rust-v0.167.0</title>
+      <link>https://wang-shuo.github.io/chronolog/Changes/Codex-CLI/2026-11-06-5-account-and-access-changes-in-rust-v0-167-0</link>
+      <guid>https://wang-shuo.github.io/chronolog/Changes/Codex-CLI/2026-11-06-5-account-and-access-changes-in-rust-v0-167-0</guid>
+      <description>Codex CLI · 2026-11-06 · Account and Access: 5 changes in 0.167.0 — Find API key and cloud provider options under “Sign in another way.” Enable…</description>
+      <pubDate>Fri, 06 Nov 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>♯57985 Skip read-only volume-root expansion in the MXC sandbox @iceweasel-oai</title>
+      <link>https://wang-shuo.github.io/chronolog/Changes/Codex-CLI/2026-11-06-57985-skip-read-only-volume-root-expansion-in-the-mxc-sandbox-iceweasel-oai</link>
+      <guid>https://wang-shuo.github.io/chronolog/Changes/Codex-CLI/2026-11-06-57985-skip-read-only-volume-root-expansion-in-the-mxc-sandbox-iceweasel-oai</guid>
+      <description>Codex CLI · 2026-11-06 · Safety and Privacy: #57985 Skip read-only volume-root expansion in the MXC sandbox @iceweasel-oai</description>
+      <pubDate>Fri, 06 Nov 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>6 Agent Mode changes in rust-v0.167.0</title>
+      <link>https://wang-shuo.github.io/chronolog/Changes/Codex-CLI/2026-11-06-6-agent-mode-changes-in-rust-v0-167-0</link>
+      <guid>https://wang-shuo.github.io/chronolog/Changes/Codex-CLI/2026-11-06-6-agent-mode-changes-in-rust-v0-167-0</guid>
+      <description>Codex CLI · 2026-11-06 · Agent Mode: 6 changes in 0.167.0 — Open the agent command center with `codex agents --no-daemon`. The command center and session…</description>
+      <pubDate>Fri, 06 Nov 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>6 Developer Workflow changes in rust-v0.167.0</title>
+      <link>https://wang-shuo.github.io/chronolog/Changes/Codex-CLI/2026-11-06-6-developer-workflow-changes-in-rust-v0-167-0</link>
+      <guid>https://wang-shuo.github.io/chronolog/Changes/Codex-CLI/2026-11-06-6-developer-workflow-changes-in-rust-v0-167-0</guid>
+      <description>Codex CLI · 2026-11-06 · Developer Workflow: 6 changes in 0.167.0 — `Ctrl+L` clears the terminal display while keeping earlier messages available through…</description>
+      <pubDate>Fri, 06 Nov 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>65 other changes in rust-v0.167.0</title>
+      <link>https://wang-shuo.github.io/chronolog/Changes/Codex-CLI/2026-11-06-65-other-changes-in-rust-v0-167-0</link>
+      <guid>https://wang-shuo.github.io/chronolog/Changes/Codex-CLI/2026-11-06-65-other-changes-in-rust-v0-167-0</guid>
+      <description>Codex CLI · 2026-11-06 · Other changes: 65 changes in 0.167.0 — Preview local image attachments while composing on supported terminals, and open viewed local…</description>
+      <pubDate>Fri, 06 Nov 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>7 Model Support changes in rust-v0.167.0</title>
+      <link>https://wang-shuo.github.io/chronolog/Changes/Codex-CLI/2026-11-06-7-model-support-changes-in-rust-v0-167-0</link>
+      <guid>https://wang-shuo.github.io/chronolog/Changes/Codex-CLI/2026-11-06-7-model-support-changes-in-rust-v0-167-0</guid>
+      <description>Codex CLI · 2026-11-06 · Model Support: 7 changes in 0.167.0 — Saved chats stay visible after you switch model providers. If a chat can’t resume, you can read…</description>
+      <pubDate>Fri, 06 Nov 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>8 Context Window changes in rust-v0.167.0</title>
+      <link>https://wang-shuo.github.io/chronolog/Changes/Codex-CLI/2026-11-06-8-context-window-changes-in-rust-v0-167-0</link>
+      <guid>https://wang-shuo.github.io/chronolog/Changes/Codex-CLI/2026-11-06-8-context-window-changes-in-rust-v0-167-0</guid>
+      <description>Codex CLI · 2026-11-06 · Context Window: 8 changes in 0.167.0 — Automatic context compaction now accounts for retained output from failed responses and…</description>
+      <pubDate>Fri, 06 Nov 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>2 Interface Experience changes in Release roundup—November 6, 2026</title>
+      <link>https://wang-shuo.github.io/chronolog/Changes/Descript/2026-11-06-2-interface-experience-changes-in-release-roundup-november-6-2026</link>
+      <guid>https://wang-shuo.github.io/chronolog/Changes/Descript/2026-11-06-2-interface-experience-changes-in-release-roundup-november-6-2026</guid>
+      <description>Descript · 2026-11-06 · Interface Experience: 2 changes in Release roundup—November 6, 2026 — The timeline no longer freezes after you delete a clip from its…</description>
+      <pubDate>Fri, 06 Nov 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>2 Voice and Audio changes in Release roundup—November 6, 2026</title>
+      <link>https://wang-shuo.github.io/chronolog/Changes/Descript/2026-11-06-2-voice-and-audio-changes-in-release-roundup-november-6-2026</link>
+      <guid>https://wang-shuo.github.io/chronolog/Changes/Descript/2026-11-06-2-voice-and-audio-changes-in-release-roundup-november-6-2026</guid>
+      <description>Descript · 2026-11-06 · Voice and Audio: 2 changes in Release roundup—November 6, 2026 — AAF export: audio no longer turns into static, clips stay in place…</description>
+      <pubDate>Fri, 06 Nov 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>3 Mobile and Desktop changes in Release roundup—November 6, 2026</title>
+      <link>https://wang-shuo.github.io/chronolog/Changes/Descript/2026-11-06-3-mobile-and-desktop-changes-in-release-roundup-november-6-2026</link>
+      <guid>https://wang-shuo.github.io/chronolog/Changes/Descript/2026-11-06-3-mobile-and-desktop-changes-in-release-roundup-november-6-2026</guid>
+      <description>Descript · 2026-11-06 · Mobile and Desktop: 3 changes in Release roundup—November 6, 2026 — USB foot pedals now connect in the desktop app.</description>
+      <pubDate>Fri, 06 Nov 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>9 other changes in Release roundup—November 6, 2026</title>
+      <link>https://wang-shuo.github.io/chronolog/Changes/Descript/2026-11-06-9-other-changes-in-release-roundup-november-6-2026</link>
+      <guid>https://wang-shuo.github.io/chronolog/Changes/Descript/2026-11-06-9-other-changes-in-release-roundup-november-6-2026</guid>
+      <description>Descript · 2026-11-06 · Other changes: 9 changes in Release roundup—November 6, 2026 — Volume keyframes at the start and end of a clip aren&#039;t hidden behind the…</description>
+      <pubDate>Fri, 06 Nov 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Claude Code and Codex can connect to the Descript MCP now</title>
+      <link>https://wang-shuo.github.io/chronolog/Changes/Descript/2026-11-06-claude-code-and-codex-can-connect-to-the-descript-mcp-now-if-it-failed-before-re</link>
+      <guid>https://wang-shuo.github.io/chronolog/Changes/Descript/2026-11-06-claude-code-and-codex-can-connect-to-the-descript-mcp-now-if-it-failed-before-re</guid>
+      <description>Descript · 2026-11-06 · Apps and Integrations: Claude Code and Codex can connect to the Descript MCP now. If it failed before, remove the Descript server and…</description>
+      <pubDate>Fri, 06 Nov 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Get a deleted project back</title>
+      <link>https://wang-shuo.github.io/chronolog/Changes/Descript/2026-11-06-get-a-deleted-project-back</link>
+      <guid>https://wang-shuo.github.io/chronolog/Changes/Descript/2026-11-06-get-a-deleted-project-back</guid>
+      <description>Descript · 2026-11-06 · Interface Experience: Deleting a project now moves it to the trash. Click Trash in your sidebar to see what you deleted and restore it…</description>
+      <pubDate>Fri, 06 Nov 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Hand over your brand guidelines</title>
+      <link>https://wang-shuo.github.io/chronolog/Changes/Descript/2026-11-06-hand-over-your-brand-guidelines-get-back-a-layout-pack</link>
+      <guid>https://wang-shuo.github.io/chronolog/Changes/Descript/2026-11-06-hand-over-your-brand-guidelines-get-back-a-layout-pack</guid>
+      <description>Descript · 2026-11-06 · Multimodal Input: This is a big one. Building on-brand layouts by hand means hours of nudging text boxes. Now you give Descript your…</description>
+      <pubDate>Fri, 06 Nov 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>How to find it</title>
+      <link>https://wang-shuo.github.io/chronolog/Changes/Descript/2026-11-06-how-to-find-it</link>
+      <guid>https://wang-shuo.github.io/chronolog/Changes/Descript/2026-11-06-how-to-find-it</guid>
+      <description>Descript · 2026-11-06 · Interface Experience: In the top section of the left sidebar, click on Home.</description>
+      <pubDate>Fri, 06 Nov 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>How to find it</title>
+      <link>https://wang-shuo.github.io/chronolog/Changes/Descript/2026-11-06-how-to-find-it-8b7715</link>
+      <guid>https://wang-shuo.github.io/chronolog/Changes/Descript/2026-11-06-how-to-find-it-8b7715</guid>
+      <description>Descript · 2026-11-06 · Interface Experience: In the bottom section of the left sidebar under &quot;Tools&quot;, click on Layout packs.</description>
+      <pubDate>Fri, 06 Nov 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Import from other projects now shows every project in your drive, not just ones…</title>
+      <link>https://wang-shuo.github.io/chronolog/Changes/Descript/2026-11-06-import-from-other-projects-now-shows-every-project-in-your-drive-not-just-ones-s</link>
+      <guid>https://wang-shuo.github.io/chronolog/Changes/Descript/2026-11-06-import-from-other-projects-now-shows-every-project-in-your-drive-not-just-ones-s</guid>
+      <description>Descript · 2026-11-06 · Collaboration: Import from other projects now shows every project in your drive, not just ones shared with you.</description>
+      <pubDate>Fri, 06 Nov 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Know when a camera or mic goes quiet in Rooms</title>
+      <link>https://wang-shuo.github.io/chronolog/Changes/Descript/2026-11-06-know-when-a-camera-or-mic-goes-quiet-in-rooms</link>
+      <guid>https://wang-shuo.github.io/chronolog/Changes/Descript/2026-11-06-know-when-a-camera-or-mic-goes-quiet-in-rooms</guid>
+      <description>Descript · 2026-11-06 · Multimodal Input: Usually you find out about a dead mic after the call. Now Rooms warns you while you record. If a camera or screen…</description>
+      <pubDate>Fri, 06 Nov 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Script text no longer shakes up and down while you edit</title>
+      <link>https://wang-shuo.github.io/chronolog/Changes/Descript/2026-11-06-script-text-no-longer-shakes-up-and-down-while-you-edit</link>
+      <guid>https://wang-shuo.github.io/chronolog/Changes/Descript/2026-11-06-script-text-no-longer-shakes-up-and-down-while-you-edit</guid>
+      <description>Descript · 2026-11-06 · Editor Experience: Script text no longer shakes up and down while you edit.</description>
+      <pubDate>Fri, 06 Nov 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Search for what’s in the shot</title>
+      <link>https://wang-shuo.github.io/chronolog/Changes/Descript/2026-11-06-search-for-what-s-in-the-shot</link>
+      <guid>https://wang-shuo.github.io/chronolog/Changes/Descript/2026-11-06-search-for-what-s-in-the-shot</guid>
+      <description>Descript · 2026-11-06 · Enterprise and Administration: You remember the shot. The whiteboard, the product on the desk, the sunset over the parking lot. You…</description>
+      <pubDate>Fri, 06 Nov 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Search for what&#039;s in the shot</title>
+      <link>https://wang-shuo.github.io/chronolog/Changes/Descript/2026-11-06-search-for-what-s-in-the-shot-b035ff</link>
+      <guid>https://wang-shuo.github.io/chronolog/Changes/Descript/2026-11-06-search-for-what-s-in-the-shot-b035ff</guid>
+      <description>Descript · 2026-11-06 · Apps and Integrations: On Enterprise drives, search finds images and videos by what&#039;s in them, not just by file name. You can find the…</description>
+      <pubDate>Fri, 06 Nov 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Teach Underlord your workflow</title>
+      <link>https://wang-shuo.github.io/chronolog/Changes/Descript/2026-11-06-teach-underlord-your-workflow</link>
+      <guid>https://wang-shuo.github.io/chronolog/Changes/Descript/2026-11-06-teach-underlord-your-workflow</guid>
+      <description>Descript · 2026-11-06 · Editor Experience: Typing the same instructions into Underlord every time gets old. A skill is a set of instructions Underlord can…</description>
+      <pubDate>Fri, 06 Nov 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Upload to Descript from ChatGPT</title>
+      <link>https://wang-shuo.github.io/chronolog/Changes/Descript/2026-11-06-upload-to-descript-from-chatgpt</link>
+      <guid>https://wang-shuo.github.io/chronolog/Changes/Descript/2026-11-06-upload-to-descript-from-chatgpt</guid>
+      <description>Descript · 2026-11-06 · Editor Experience: When you use Descript in ChatGPT, it can open an upload panel. Pick a file from your device, and it goes straight…</description>
+      <pubDate>Fri, 06 Nov 2026 00:00:00 GMT</pubDate>
+    </item>
+  </channel>
+</rss>

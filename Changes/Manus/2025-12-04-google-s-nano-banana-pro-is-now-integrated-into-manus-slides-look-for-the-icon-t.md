@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 65e46d568bc5c9b01f7f2d3784a3414b0b57530cdefff68c66c0babc99b73fdc
+machine_hash: d168cb33c158f525236a3b5f2530c681c8c1ea4bc87f89ebd4d43a17b0204003
 product: manus
 product_name: Manus
 record:
@@ -44,12 +44,11 @@ record:
   title: Nano Banana Pro Now in Slides
   type: change
 related_changes:
-- '[[Changes/Gamma/2025-08-08-creating-presentations-manually-for-every-project-or-client-can-be-time-consumin|Creating
-  presentations manually for every project or client can be time-consuming…]]'
 - "[[Changes/Gamma/2025-08-29-automatically-send-your-gamma-to-google-drive-trigger-notifications-in-slack-whe|\U0001F680
   Automatically send your Gamma to Google Drive, trigger notifications in Slack…]]"
 - '[[Changes/Gamma/2025-09-16-creating-presentations-used-to-mean-staring-at-blank-pages-fighting-with-layouts|Creating
   presentations used to mean staring at blank pages, fighting with layouts…]]'
+- '[[Changes/Lovable/2025-10-06-turn-your-files-into-apps|Turn your files into apps]]'
 source_release: '[[Releases/Manus/manus-2025-12-04-k5rifvnanwrirxt7qfdmf7-6eeed531|manus-2025-12-04-k5rifvnanwrirxt7qfdmf7-6eeed531]]'
 source_type: manus_changelog
 theme: presentation-creation
@@ -61,6 +60,8 @@ type: change
 # Nano Banana Pro Now in Slides
 
 **Manus** · 2025-12-04 · [[Themes/presentation-creation|Presentation Creation]] · [Official source](https://www.manus.im/updates) · from [[Releases/Manus/manus-2025-12-04-k5rifvnanwrirxt7qfdmf7-6eeed531|Nano Banana Pro Now in Slides]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -76,14 +77,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Presentation Creation
 
-- Earlier: 2025-09-16 · Gamma · [[Changes/Gamma/2025-09-16-creating-presentations-used-to-mean-staring-at-blank-pages-fighting-with-layouts|Creating presentations used to mean staring at blank pages, fighting with layouts…]]
+- Earlier: 2025-10-06 · Lovable · [[Changes/Lovable/2025-10-06-turn-your-files-into-apps|Turn your files into apps]]
 - Later: 2026-01-23 · Synthesia · [[Changes/Synthesia/2026-01-23-introducing-updated-powerpoint-to-video-turn-static-slides-into-narrated-videos|Introducing updated PowerPoint to Video]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2021-07-09 · Synthesia · [[Changes/Synthesia/2021-07-09-you-can-now-import-powerpoint-presentations-and-turn-them-into-engaging-videos|Import PowerPoint presentations]]
+- Earliest classified record in the tracked set (unreviewed): 2021-07-09 · Synthesia · [[Changes/Synthesia/2021-07-09-you-can-now-import-powerpoint-presentations-and-turn-them-into-engaging-videos|Import PowerPoint presentations]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

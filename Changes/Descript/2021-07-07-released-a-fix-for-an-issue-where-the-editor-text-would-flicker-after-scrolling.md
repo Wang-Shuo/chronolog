@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: e8cd2501bc47d5e6e9ea990315ccf4b5a9c25937f73c700243c9da30d9aaaa98
+machine_hash: 506aaaeb96bbce365b76b7588530af7bec07c073d32a71c4294896aa6d5d1964
 product: descript
 product_name: Descript
 record:
@@ -58,6 +58,8 @@ type: change
 # Released a fix for an issue where the editor text would flicker after scrolling…
 
 **Descript** · 2021-07-07 · [[Themes/editor-experience|Editor Experience]] · [Official source](https://feedback.descript.com/changelog/patch-1712) · from [[Releases/Descript/descript-2021-07-07-6390c9b34a4a0d64fa5643fc-85a0f392|Patch 17.1.2]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -80,7 +82,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

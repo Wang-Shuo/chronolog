@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: b4761b27f18e33c0b7c1a046e05e0d64dc63ab8055b4869c88d82e00a2d16235
+machine_hash: 2bdeb833aeab9fd140db5deab8d406051bd847088a3963c9f7706a4e9b6963c7
 product: opencode
 product_name: OpenCode
 record:
@@ -60,6 +60,8 @@ type: change
 # Support Azure model options on both chat and responses paths
 
 **OpenCode** · 2026-04-06 · [[Themes/model-support|Model Support]] · Launch · [Official source](https://opencode.ai/changelog/v1.3.17) · from [[Releases/OpenCode/opencode-2026-04-06-v1-3-17-b9ca7e8d|v1.3.17 + 1]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -88,7 +90,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

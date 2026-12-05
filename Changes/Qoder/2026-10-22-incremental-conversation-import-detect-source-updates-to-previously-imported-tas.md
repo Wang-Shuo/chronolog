@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 1221f055dc7264ce10a037352c61db013a227f4b5e8c9c33bc9e3d426be8a627
+machine_hash: 5fd08e27cda90d15c17bcd2e33260d7b83b142b28f5910a4fbe9cdcb81d2383d
 product: qoder
 product_name: Qoder
 record:
@@ -62,6 +62,8 @@ type: change
 # **Incremental conversation import**
 
 **Qoder** · 2026-10-22 · [[Themes/editor-experience|Editor Experience]] · [Official source](https://changelog.qoder.com/app#0.4.9) · from [[Releases/Qoder/qoder-2026-10-22-0-4-9-ce83161d|Qoder 0.4.9]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -91,7 +93,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

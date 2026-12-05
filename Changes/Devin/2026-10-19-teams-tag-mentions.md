@@ -1,24 +1,24 @@
 ---
 card_id: devin-2026-10-19-c44f37
 date: '2026-10-19'
-description: 'Devin · 2026-10-19 · Collaboration: Devin can mention a Teams tag (for
-  example @Design Reviewers) when it posts to a channel through the Microsoft 365
-  MCP, so…'
+description: 'Devin · 2026-10-19 · Apps and Integrations: Devin can mention a Teams
+  tag (for example @Design Reviewers) when it posts to a channel through the Microsoft
+  365…'
 diffusion:
-  first_in_tracked: '[[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create
-    a team here: (source link)]]'
+  first_in_tracked: '[[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If
+    you have a recording with each speaker with a different microphone, or saved…]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 2838
+  lag_days: 2866
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
-  theme: collaboration
+  theme: apps-integrations
   tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 625749fdf4fccb3e95d8c443bc3a7dffe2c68bbcba872ab65dcb111cff89d519
+machine_hash: 6963cf48c3cc7eeaafe180e2d3a2d89067fe066bdb7df81aa8a799fe86a07e72
 product: devin
 product_name: Devin
 record:
@@ -40,18 +40,20 @@ record:
   slug: teams-tag-mentions
   source_release: devin-2026-10-19-2026-10-19-dd219c14
   source_type: devin_changelog
-  theme: collaboration
+  theme: apps-integrations
+  theme_resolution: semantic-boundary-review-v1
   title: Teams Tag Mentions
   type: change
 related_changes:
-- '[[Changes/OpenClaw/2026-10-18-review-the-conversation-before-publishing-the-link-exposes-existing-and-future-u|Review
-  the conversation before publishing]]'
-- '[[Changes/Claude Code/2026-10-19-added-a-warning-on-pro-and-max-plans-when-resuming-an-inactive-conversation-woul|Added
-  a warning on Pro and Max plans when resuming an inactive conversation would…]]'
-- '[[Changes/Devin/2026-10-19-teams-admin-alerts|Teams Admin Alerts]]'
+- '[[Changes/Claude Code/2026-10-19-8-apps-and-integrations-changes-in-v2-1-304|8
+  Apps and Integrations changes in v2.1.304]]'
+- '[[Changes/Devin/2026-10-19-propose-edits-to-shared-plugins-and-skills|Propose Edits
+  to Shared Plugins and Skills]]'
+- '[[Changes/Devin/2026-10-19-devin-oncall-is-now-generally-available|Devin Oncall
+  Is Now Generally Available]]'
 source_release: '[[Releases/Devin/devin-2026-10-19-2026-10-19-dd219c14|devin-2026-10-19-2026-10-19-dd219c14]]'
 source_type: devin_changelog
-theme: collaboration
+theme: apps-integrations
 title: Teams Tag Mentions
 type: change
 ---
@@ -59,7 +61,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # Teams Tag Mentions
 
-**Devin** · 2026-10-19 · [[Themes/collaboration|Collaboration]] · Launch · [Official source](https://docs.devin.ai/release-notes/2026) · from [[Releases/Devin/devin-2026-10-19-2026-10-19-dd219c14|Devin updates — 2026-10-19]]
+**Devin** · 2026-10-19 · [[Themes/apps-integrations|Apps and Integrations]] · Launch · [Official source](https://docs.devin.ai/release-notes/2026) · from [[Releases/Devin/devin-2026-10-19-2026-10-19-dd219c14|Devin updates — 2026-10-19]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -84,16 +88,16 @@ type: change
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Collaboration
+## Nearby in Apps and Integrations
 
-- Earlier: 2026-10-19 · Claude Code · [[Changes/Claude Code/2026-10-19-added-a-warning-on-pro-and-max-plans-when-resuming-an-inactive-conversation-woul|Added a warning on Pro and Max plans when resuming an inactive conversation would…]]
-- Later: 2026-10-19 · OpenHands · [[Changes/OpenHands/2026-10-19-feat-verify-openhands-adopt-the-shared-known-bug-contract-by-enyst-in-https-gith|feat(verify-openhands): adopt the shared known-bug contract]]
+- Earlier: 2026-10-19 · Claude Code · [[Changes/Claude Code/2026-10-19-8-apps-and-integrations-changes-in-v2-1-304|8 Apps and Integrations changes in v2.1.304]]
+- Later: 2026-10-19 · ElevenLabs · [[Changes/ElevenLabs/2026-10-19-python-sdk|Python SDK]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

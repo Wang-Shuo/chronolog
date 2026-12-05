@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 87e1c8cbac2b86d4ddf31904fb5b428fea2732e8793d83fd4726c608248f73b1
+machine_hash: df5c5a2f5637b31f4490fb76ce36aeaba759f26c7e2f77ae301a15475d5aac2d
 product: cursor
 product_name: Cursor
 record:
@@ -48,11 +48,10 @@ record:
   title: 4 Agent Mode changes in 3.0
   type: change
 related_changes:
+- '[[Changes/Cline/2026-04-01-exclude-new-task-tool-from-system-prompt-in-yolo-headless-mode|Exclude
+  new_task tool from system prompt in yolo/headless mode]]'
+- '[[Changes/ElevenLabs/2026-04-01-elevenagents|ElevenAgents]]'
 - '[[Changes/ElevenLabs/2026-04-01-new-endpoints|New Endpoints]]'
-- '[[Changes/Gemini CLI/2026-04-01-10-agent-mode-changes-in-v0-36-0|10 Agent Mode
-  changes in v0.36.0]]'
-- '[[Changes/AnythingLLM/2026-04-02-8-agent-mode-changes-in-v1-12-0|8 Agent Mode changes
-  in v1.12.0]]'
 source_release: '[[Releases/Cursor/cursor-2026-04-02-3-0-https-cursor-com-changelog-3-0-c58cd2ad|cursor-2026-04-02-3-0-https-cursor-com-changelog-3-0-c58cd2ad]]'
 source_type: cursor_changelog
 theme: agent-mode
@@ -64,6 +63,8 @@ type: change
 # 4 Agent Mode changes in 3.0
 
 **Cursor** · 2026-04-02 · [[Themes/agent-mode|Agent Mode]] · Digest · [Official source](https://cursor.com/changelog/3-0) · from [[Releases/Cursor/cursor-2026-04-02-3-0-https-cursor-com-changelog-3-0-c58cd2ad|New Cursor Interface]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -101,14 +102,14 @@ Source: https://cursor.com/changelog/3-0
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Agent Mode
 
-- Earlier: 2026-04-02 · AnythingLLM · [[Changes/AnythingLLM/2026-04-02-8-agent-mode-changes-in-v1-12-0|8 Agent Mode changes in v1.12.0]]
+- Earlier: 2026-04-01 · ElevenLabs · [[Changes/ElevenLabs/2026-04-01-new-endpoints|New Endpoints]]
 - Later: 2026-04-02 · Lovable · [[Changes/Lovable/2026-04-02-ai-powered-visual-edits|AI-powered visual edits]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

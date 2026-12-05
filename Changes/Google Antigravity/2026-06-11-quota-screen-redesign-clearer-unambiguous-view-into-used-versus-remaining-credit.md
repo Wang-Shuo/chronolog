@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: policy
-machine_hash: c3c32d86db762aba65d5389417622b6a9746d14e8b05f4f0ac55b3cfb99dd25f
+machine_hash: 8ec40888359a7d47dae1e123e5efe3e0aa7e3becd37d618ef8c4953f6b55dc1b
 product: google-antigravity
 product_name: Google Antigravity
 record:
@@ -71,6 +71,8 @@ type: change
 # Quota screen redesign
 
 **Google Antigravity** · 2026-06-11 · [[Themes/pricing-model|Pricing Model]] · Policy · [Official source](https://antigravity.google/releases?tab=hub&version=2.1.4) · from [[Releases/Google Antigravity/google-antigravity-2026-06-11-rel-hub-2-1-4-62efd910|HUB v2.1.4 — Quota Screen Redesign and PDF Support]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -101,7 +103,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

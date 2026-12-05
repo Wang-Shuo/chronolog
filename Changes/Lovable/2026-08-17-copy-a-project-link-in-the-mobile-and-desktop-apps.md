@@ -1,23 +1,23 @@
 ---
 card_id: lovable-2026-08-17-af59fe
 date: '2026-08-17'
-description: 'Lovable · 2026-08-17 · Mobile and Desktop: The [mobile app](https://docs.lovable.dev/integrations/lovable-mobile-app.md)
+description: 'Lovable · 2026-08-17 · Interface Experience: The [mobile app](https://docs.lovable.dev/integrations/lovable-mobile-app.md)
   and [desktop…'
 diffusion:
-  first_in_tracked: '[[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command
-    + R to insert a speaker label (ctrl + R on Windows)]]'
+  first_in_tracked: '[[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed
+    Sidebar]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 2836
+  lag_days: 2682
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
-  theme: mobile-desktop
+  theme: interface-experience
   tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 9133227c44fb9fce070a7b2a5b41c5b0de7d00f62ac60e6efe4d4bd92899744b
+machine_hash: 978960abe76dcd79aace4471ae4379b110785ce0edf602a0dc35ca61291fbd30
 product: lovable
 product_name: Lovable
 record:
@@ -46,19 +46,25 @@ record:
   slug: copy-a-project-link-in-the-mobile-and-desktop-apps
   source_release: lovable-2026-08-17-2026-08-17-6196d42b
   source_type: lovable_changelog
-  theme: mobile-desktop
+  theme: interface-experience
+  theme_resolution: evidence-bound-semantic-review-v1
+  theme_review:
+    rationale: Copy project link is an interface action; mobile and desktop are surfaces.
+    reviewed_on: '2026-11-10'
+    reviewer: Codex · archived-evidence semantic review
+    source_sha256: 081a63c9ca6071ea4707fb12f5ba489376bd753cedf6eca6def1f498917a8ced
+    theme: interface-experience
   title: Copy a project link in the mobile and desktop apps
   type: change
 related_changes:
-- '[[Changes/ChatGPT/2026-08-14-learning-projects-and-personalized-suggestions|Learning,
-  Projects, and personalized suggestions]]'
-- '[[Changes/ChatGPT/2026-08-14-use-chatgpt-and-codex-on-linux-the-desktop-app-is-now-available-globally-in-publ|Use
-  ChatGPT and Codex on Linux]]'
-- '[[Changes/Lovable/2026-08-16-attach-a-figma-file-in-chat|Attach a Figma file in
-  chat]]'
+- '[[Changes/Replit/2026-08-14-choose-a-workspace-region|Choose a workspace region]]'
+- '[[Changes/v0/2026-08-14-4-interface-experience-changes-in-a-redesigned-sidebar-a-richer|4
+  Interface Experience changes in A redesigned sidebar, a richer…]]'
+- '[[Changes/Claude Code/2026-08-17-3-interface-experience-changes-in-v2-1-234|3 Interface
+  Experience changes in v2.1.234]]'
 source_release: '[[Releases/Lovable/lovable-2026-08-17-2026-08-17-6196d42b|lovable-2026-08-17-2026-08-17-6196d42b]]'
 source_type: lovable_changelog
-theme: mobile-desktop
+theme: interface-experience
 title: Copy a project link in the mobile and desktop apps
 type: change
 ---
@@ -66,7 +72,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # Copy a project link in the mobile and desktop apps
 
-**Lovable** · 2026-08-17 · [[Themes/mobile-desktop|Mobile and Desktop]] · Launch · [Official source](https://docs.lovable.dev/changelog) · from [[Releases/Lovable/lovable-2026-08-17-2026-08-17-6196d42b|Lovable updates — 2026-08-17]]
+**Lovable** · 2026-08-17 · [[Themes/interface-experience|Interface Experience]] · Launch · [Official source](https://docs.lovable.dev/changelog) · from [[Releases/Lovable/lovable-2026-08-17-2026-08-17-6196d42b|Lovable updates — 2026-08-17]]
+
+Theme classification reviewed: 2026-11-10 · Codex · archived-evidence semantic review. This is not a capability launch-date review.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -78,25 +86,25 @@ type: change
 <!-- chronolog:begin region="context" -->
 ## Also in this release
 
-- [[Changes/Lovable/2026-08-17-improved-validation-for-attachment-uploads|Improved validation for attachment uploads]] · Context Window
+- [[Changes/Lovable/2026-08-17-improved-validation-for-attachment-uploads|Improved validation for attachment uploads]] · Enterprise and Administration
 - [[Changes/Lovable/2026-08-17-workspace-insights-is-now-security-insights|Workspace insights is now Security insights]] · Safety and Privacy
 - [[Changes/Lovable/2026-08-17-trust-center-is-now-disabled-by-default|Trust center is now disabled by default]] · Enterprise and Administration
-- [[Changes/Lovable/2026-08-17-improved-image-viewer|Improved image viewer]] · Context Window
 - [[Changes/Lovable/2026-08-17-credit-check-ins-for-long-running-messages-beta|Credit check-ins for long-running messages (beta)]] · Pricing Model
 - [[Changes/Lovable/2026-08-17-gemini-3-7-flash-for-your-app-s-ai-features|Gemini 3.7 Flash for your app's AI features]] · Model Support
+- [[Changes/Lovable/2026-08-17-improved-image-viewer|Improved image viewer]] · Other changes
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Mobile and Desktop
+## Nearby in Interface Experience
 
-- Earlier: 2026-08-16 · Lovable · [[Changes/Lovable/2026-08-16-attach-a-figma-file-in-chat|Attach a Figma file in chat]]
-- Later: 2026-08-18 · Codex CLI · [[Changes/Codex CLI/2026-08-18-3-mobile-and-desktop-changes-in-rust-v0-148-0|3 Mobile and Desktop changes in rust-v0.148.0]]
+- Earlier: 2026-08-17 · Claude Code · [[Changes/Claude Code/2026-08-17-3-interface-experience-changes-in-v2-1-234|3 Interface Experience changes in v2.1.234]]
+- Later: 2026-08-18 · Codex CLI · [[Changes/Codex CLI/2026-08-18-13-interface-experience-changes-in-rust-v0-148-0|13 Interface Experience changes in rust-v0.148.0]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

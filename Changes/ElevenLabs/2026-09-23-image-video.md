@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: policy
-machine_hash: 90bcea61ad778fb918cc4a63c3eba6b3134d8f04383f3080b9d096c9383f19ca
+machine_hash: 3d01f8946f7a062d33c1658aebaa6783db2c9808845e8be3d58abbe73034bbf7
 product: elevenlabs
 product_name: ElevenLabs
 record:
@@ -82,6 +82,8 @@ type: change
 # Image & Video
 
 **ElevenLabs** · 2026-09-23 · [[Themes/model-support|Model Support]] · Policy · [Official source](https://elevenlabs.io/docs/changelog/2026/9/23) · from [[Releases/ElevenLabs/elevenlabs-2026-09-23-2026-09-23-6719e501|ElevenLabs updates — 2026-09-23]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -104,7 +106,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

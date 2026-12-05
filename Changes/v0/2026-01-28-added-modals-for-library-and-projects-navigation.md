@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 4df5616b168d0a877725f379b6b6b8f9e6b7e01316c8292e610921e00bf69d16
+machine_hash: 413a4679ebcaa11099ded6a0c1303af156c656768d9c074a99450cff7bb3e9cc
 product: v0
 product_name: v0
 record:
@@ -41,8 +41,8 @@ record:
   title: Added modals for Library and Projects navigation
   type: change
 related_changes:
-- '[[Changes/LM Studio/2026-01-28-7-interface-experience-changes-in-lm-studio-0-4-0|7
-  Interface Experience changes in LM Studio 0.4.0]]'
+- "[[Changes/LM Studio/2026-01-28-introducing-developer-mode-a-simplification-of-the-previous-developer-power-user|Introducing
+  \U0001F527 Developer Mode]]"
 - '[[Changes/OpenCode/2026-01-28-desktop-enable-ctrl-n-and-ctrl-p-for-popover-navigation-in-desktop-app|Desktop
   Enable ctrl+n and ctrl+p for popover navigation in desktop app]]'
 - '[[Changes/OpenCode/2026-01-28-7-interface-experience-changes-in-v1-1-37|7 Interface
@@ -58,6 +58,8 @@ type: change
 # Added modals for Library and Projects navigation
 
 **v0** · 2026-01-28 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://v0.app/changelog#2026-01-28) · from [[Releases/v0/v0-2026-01-28-2026-01-28-27ea870c|Bug fixes and improvements for Jan 28th]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -83,7 +85,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

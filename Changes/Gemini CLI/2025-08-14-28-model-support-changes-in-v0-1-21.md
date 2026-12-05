@@ -1,30 +1,20 @@
 ---
 card_id: gemini-cli-2025-08-14-e9ac27
 date: '2025-08-14'
-description: 'Gemini CLI · 2025-08-14 · Model Support: 28 changes in Release v0.1.21
+description: 'Gemini CLI · 2025-08-14 · Other changes: 28 changes in Release v0.1.21
   — Set port dynamically in VSCode extension and read from it in gemini-cli and send…'
-diffusion:
-  first_in_tracked: '[[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We
-    made more improvements to the ChatGPT model!]]'
-  inference: No adoption, equivalence, or causation claim.
-  lag_days: 948
-  relation: same-theme-chronology
-  role: later-observed
-  scope: tracked-products-only
-  theme: model-support
-  tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 6dbaa4a6c5ed0da93c0f47eeecfb957e767d3c37e643e3f6b59616cc9e2c8376
+machine_hash: 9d458a2261c1c5e4917b3744a46b3a496f053e0583ead1298a42ddefc753ff8e
 product: gemini-cli
 product_name: Gemini CLI
 record:
   card_id: gemini-cli-2025-08-14-e9ac27
   comparison: ''
   date: '2025-08-14'
-  description: 'Gemini CLI — Release v0.1.21: 28 Model Support changes'
+  description: 'Gemini CLI — Release v0.1.21: 28 other changes'
   evidence:
   - quote: Set port dynamically in VSCode extension and read from it in gemini-cli
       and send initial notification by @chrstnb in https://github.com/google-gemini/gemini-cli/pull/4255
@@ -110,27 +100,22 @@ record:
   slug: 28-model-support-changes-in-v0-1-21
   source_release: gemini-cli-2025-08-14-v0-1-21-github-239867721-f576cbaa
   source_type: github_releases
-  theme: model-support
-  title: 28 Model Support changes in v0.1.21
+  theme: uncategorized
+  theme_resolution: semantic-boundary-review-v1
+  theme_review_reason: semantic boundary requires source-context review
+  title: 28 other changes in v0.1.21
   type: change
-related_changes:
-- '[[Changes/Superwhisper/2025-08-12-messages-mode-custom-model-fixes|Messages Mode
-  & Custom Model Fixes]]'
-- '[[Changes/Cline/2025-08-13-4-model-support-changes-in-v3-24-0|4 Model Support changes
-  in v3.24.0]]'
-- '[[Changes/OpenHands/2025-08-13-3-model-support-changes-in-0-52-0|3 Model Support
-  changes in 0.52.0]]'
 source_release: '[[Releases/Gemini CLI/gemini-cli-2025-08-14-v0-1-21-github-239867721-f576cbaa|gemini-cli-2025-08-14-v0-1-21-github-239867721-f576cbaa]]'
 source_type: github_releases
-theme: model-support
-title: 28 Model Support changes in v0.1.21
+theme: uncategorized
+title: 28 other changes in v0.1.21
 type: change
 ---
 
 <!-- chronolog:begin region="header" -->
-# 28 Model Support changes in v0.1.21
+# 28 other changes in v0.1.21
 
-**Gemini CLI** · 2025-08-14 · [[Themes/model-support|Model Support]] · Digest · [Official source](https://github.com/google-gemini/gemini-cli/releases/tag/v0.1.21) · from [[Releases/Gemini CLI/gemini-cli-2025-08-14-v0-1-21-github-239867721-f576cbaa|Release v0.1.21]]
+**Gemini CLI** · 2025-08-14 · Other changes · Digest · [Official source](https://github.com/google-gemini/gemini-cli/releases/tag/v0.1.21) · from [[Releases/Gemini CLI/gemini-cli-2025-08-14-v0-1-21-github-239867721-f576cbaa|Release v0.1.21]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -203,7 +188,6 @@ Source: https://github.com/google-gemini/gemini-cli/releases/tag/v0.1.21
 - [[Changes/Gemini CLI/2025-08-14-3-interface-experience-changes-in-v0-1-21|3 Interface Experience changes in v0.1.21]] · Interface Experience
 - [[Changes/Gemini CLI/2025-08-14-6-reliability-and-performance-changes-in-v0-1-21|6 Reliability and Performance changes in v0.1.21]] · Reliability and Performance
 - [[Changes/Gemini CLI/2025-08-14-feat-core-parse-multimodal-mcp-tool-responses-by-luccasparoni-in-https-github-co|feat(core): Parse Multimodal MCP Tool responses]] · Multimodal Input
-- [[Changes/Gemini CLI/2025-08-14-6-context-window-changes-in-v0-1-21|6 Context Window changes in v0.1.21]] · Context Window
 - [[Changes/Gemini CLI/2025-08-14-41-apps-and-integrations-changes-in-v0-1-21|41 Apps and Integrations changes in v0.1.21]] · Apps and Integrations
 - [[Changes/Gemini CLI/2025-08-14-2-mobile-and-desktop-changes-in-v0-1-21|2 Mobile and Desktop changes in v0.1.21]] · Mobile and Desktop
 - [[Changes/Gemini CLI/2025-08-14-3-memory-and-personalization-changes-in-v0-1-21|3 Memory and Personalization changes in v0.1.21]] · Memory and Personalization
@@ -212,20 +196,16 @@ Source: https://github.com/google-gemini/gemini-cli/releases/tag/v0.1.21
 - [[Changes/Gemini CLI/2025-08-14-7-account-and-access-changes-in-v0-1-21|7 Account and Access changes in v0.1.21]] · Account and Access
 - [[Changes/Gemini CLI/2025-08-14-7-safety-and-privacy-changes-in-v0-1-21|7 Safety and Privacy changes in v0.1.21]] · Safety and Privacy
 - [[Changes/Gemini CLI/2025-08-14-35-editor-experience-changes-in-v0-1-21|35 Editor Experience changes in v0.1.21]] · Editor Experience
+- [[Changes/Gemini CLI/2025-08-14-6-context-window-changes-in-v0-1-21|6 other changes in v0.1.21]] · Other changes
 - [[Changes/Gemini CLI/2025-08-14-181-other-changes-in-v0-1-21|181 other changes in v0.1.21]] · Other changes
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Model Support
 
-- Earlier: 2025-08-13 · OpenHands · [[Changes/OpenHands/2025-08-13-3-model-support-changes-in-0-52-0|3 Model Support changes in 0.52.0]]
-- Later: 2025-08-14 · Raycast · [[Changes/Raycast/2025-08-14-ai-access-qwen-models-with-the-added-preset|AI : Access Qwen models with the added preset]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
-## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

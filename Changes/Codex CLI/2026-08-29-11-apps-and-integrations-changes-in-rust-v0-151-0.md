@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: a2f88df85c0c4b1f13aaa29ec2a8a6435d29166842e7d86f16ac97a9c13348ad
+machine_hash: 402ba3e075bcf23ef79a6ee2c769c3d8cee4013c023d76311fb7848bb2ea7ce7
 product: codex-cli
 product_name: Codex CLI
 record:
@@ -81,6 +81,8 @@ type: change
 # 11 Apps and Integrations changes in rust-v0.151.0
 
 **Codex CLI** · 2026-08-29 · [[Themes/apps-integrations|Apps and Integrations]] · Digest · [Official source](https://github.com/openai/codex/releases/tag/rust-v0.151.0) · from [[Releases/Codex CLI/codex-cli-2026-08-29-rust-v0-151-0-github-378941035-5571827d|0.151.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -124,13 +126,13 @@ Source: https://github.com/openai/codex/releases/tag/rust-v0.151.0
 ## Nearby in Apps and Integrations
 
 - Earlier: 2026-08-28 · v0 · [[Changes/v0/2026-08-28-2-apps-and-integrations-changes-in-gpt-5-6-sol-sign-in-inside-previews|2 Apps and Integrations changes in GPT-5.6 Sol, sign-in inside previews…]]
-- Later: 2026-08-31 · ElevenLabs · [[Changes/ElevenLabs/2026-08-31-sdk-releases|SDK releases]]
+- Later: 2026-08-31 · ElevenLabs · [[Changes/ElevenLabs/2026-08-31-javascript-sdk|JavaScript SDK]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

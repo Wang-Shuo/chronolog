@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 194bd3d9a7b09cd48d0dda0bdc98ec0ed00342b28245e14d4b96cfecb6aedbc5
+machine_hash: ce340977639792ecc65aaaaa0eba5f6e0a0f54ea5bb111dfb7320d122e368770
 product: raycast
 product_name: Raycast
 record:
@@ -60,6 +60,8 @@ type: change
 # 2 Automation and Scheduling changes in Raycast macos-v1 1.23.0
 
 **Raycast** · 2021-09-10 · [[Themes/automation-scheduling|Automation and Scheduling]] · Digest · [Official source](https://www.raycast.com/changelog/macos-v1/1-23-0) · from [[Releases/Raycast/raycast-2021-09-10-macos-v1-1-23-0-381279b7|Raycast macos-v1 1.23.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -77,7 +79,7 @@ Source: https://www.raycast.com/changelog/macos-v1/1-23-0
 
 - [[Changes/Raycast/2021-09-10-2-apps-and-integrations-changes-in-raycast-macos-v1-1-23-0|2 Apps and Integrations changes in Raycast macos-v1 1.23.0]] · Apps and Integrations
 - [[Changes/Raycast/2021-09-10-scripts-invalid-script-encoding-is-now-detected-by-raycast-letting-the-user-re-e|Scripts : Invalid script encoding is now detected by Raycast, letting the user…]] · Editor Experience
-- [[Changes/Raycast/2021-09-10-improved-performance-in-the-root-search|Improved performance in the root search]] · Reliability and Performance
+- [[Changes/Raycast/2021-09-10-improved-performance-in-the-root-search|Improved performance in the root search]] · Interface Experience
 - [[Changes/Raycast/2021-09-10-8-other-changes-in-raycast-macos-v1-1-23-0|8 other changes in Raycast macos-v1 1.23.0]] · Other changes
 <!-- chronolog:end -->
 
@@ -91,7 +93,7 @@ Source: https://www.raycast.com/changelog/macos-v1/1-23-0
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-change-gain-with-volume-automation|Change gain, with volume automation]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-change-gain-with-volume-automation|Change gain, with volume automation]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

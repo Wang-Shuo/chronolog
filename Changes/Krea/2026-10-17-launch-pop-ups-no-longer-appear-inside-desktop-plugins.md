@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 96f877279e59980a4cda06f2397625c2b5ebd783e4e4ffd5b49bbd4952cbd6f4
+machine_hash: 6172069b6f6d72b191381767f4ef90475d0fe62fbaf379f8e9934e9632e9e4b1
 product: krea
 product_name: Krea
 record:
@@ -58,6 +58,8 @@ type: change
 # Launch pop-ups no longer appear inside desktop plugins
 
 **Krea** · 2026-10-17 · [[Themes/apps-integrations|Apps and Integrations]] · [Official source](https://www.krea.ai/docs/changelog) · from [[Releases/Krea/krea-2026-10-17-2026-10-17-wan-3-0-prime-for-video-cost-quotes-in-agent-and-mcp-5e288ebe|Wan 3.0 Prime for video, cost quotes in Agent and MCP, and Krea 3 fixes]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,7 +88,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

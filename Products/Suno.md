@@ -13,8 +13,8 @@ coverage:
   url: https://suno.com/release-notes
 created: '2023-12-23'
 date: '2026-11-06'
-description: 'Suno: 76 archived releases and 152 tracked changes.'
-machine_hash: f56e3b3b2db4be68a7bcaa5efb685686a20d64d4fa358492628ec5f128792c35
+description: 'Suno: 76 archived releases and 151 tracked changes.'
+machine_hash: eab94a27dede62715a7f5f172b562b1843ca929c3d2bdc6e802fba7b0fe367f1
 modified: '2026-11-06'
 product: suno
 product_name: Suno
@@ -30,16 +30,16 @@ top_themes:
 - editor-experience
 - reliability-performance
 - pricing-model
-- collaboration
-- apps-integrations
 - interface-experience
+- apps-integrations
+- collaboration
 - automation-scheduling
 - accessibility-localization
 - account-access
 - image-generation
 - multimodal
 - search-browsing
-verbosity_baseline: 2.14
+verbosity_baseline: 2.13
 ---
 
 <!-- chronolog:begin region="header" -->
@@ -79,14 +79,14 @@ No reviewed eras assigned yet. The release archive below is chronological.
 
 ## Themes
 <!-- chronolog:begin region="themes" -->
-- [[Themes/music-generation|Music Generation]] · 84 cards · ████████████
+- [[Themes/music-generation|Music Generation]] · 82 cards · ████████████
 - [[Themes/mobile-desktop|Mobile and Desktop]] · 14 cards · ██
 - [[Themes/voice|Voice and Audio]] · 13 cards · ██
 - [[Themes/model-support|Model Support]] · 8 cards · █
-- [[Themes/editor-experience|Editor Experience]] · 5 cards · █
+- [[Themes/editor-experience|Editor Experience]] · 6 cards · █
 - [[Themes/reliability-performance|Reliability and Performance]] · 5 cards · █
 - [[Themes/apps-integrations|Apps and Integrations]] · 4 cards · █
-- [[Themes/collaboration|Collaboration]] · 4 cards · █
+- [[Themes/interface-experience|Interface Experience]] · 4 cards · █
 - Other changes · 1 card
 <!-- chronolog:end -->
 
@@ -197,7 +197,7 @@ Acquisition details, how cards are made and known gaps: [[About]].
 
 <!-- chronolog:begin region="changes" -->
 <details class="disclosure">
-<summary>All tracked changes (152 cards)</summary>
+<summary>All tracked changes (151 cards)</summary>
 
 **2026** · 60 cards
 
@@ -239,7 +239,7 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2026-07-15 · Music Generation: [[Changes/Suno/2026-07-15-record-using-your-voice-or-type-in-your-song-lyrics-using-your-keyboard|Record using your voice or type in your song lyrics using your keyboard]]
 - 2026-07-09 · Music Generation: [[Changes/Suno/2026-07-09-we-ve-redesigned-lyrics-so-that-it-s-even-easier-to-draft-and-iterate|We've redesigned lyrics so that it's even easier to draft and iterate]]
 - 2026-07-09 · Music Generation: [[Changes/Suno/2026-07-09-more-creative-control|More creative control]]
-- 2026-07-09 · Music Generation: [[Changes/Suno/2026-07-09-nothing-gets-lost|Nothing gets lost]]
+- 2026-07-09 · Editor Experience: [[Changes/Suno/2026-07-09-nothing-gets-lost|Nothing gets lost]]
 - 2026-07-09 · Interface Experience: [[Changes/Suno/2026-07-09-real-writing-environment|Real writing environment]]
 - 2026-07-07 · Mobile and Desktop: [[Changes/Suno/2026-07-07-on-our-mobile-app-there-s-a-new-way-to-create-a-soccer-anthem|On our mobile app, there's a new way to create a soccer anthem]]
 - 2026-07-07 · Mobile and Desktop: [[Changes/Suno/2026-07-07-open-the-app-and-try-it-now-available-on-the-latest-version-of-the-ios-and-andro|Open the app and try it now]]
@@ -284,7 +284,7 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2025-01-14 · Music Generation: [[Changes/Suno/2025-01-14-tip-multi-select-songs-by-holding-shift-and-clicking-on-several-songs-then-right|Tip: Multi-select songs by holding shift and clicking on several songs]]
 - 2025-01-14 · Music Generation: [[Changes/Suno/2025-01-14-you-ve-been-knocking-at-the-door-for-a-way-to-organize-all-your-creations-we-re|You’ve been knocking at the door for a way to organize all your creations -- we’re…]]
 
-**2024** · 71 cards
+**2024** · 70 cards
 
 - 2024-12-06 · Mobile and Desktop: [[Changes/Suno/2024-12-06-this-is-the-first-version-of-suno-for-android-we-wanted-to-get-it-into-your-hand|This is the first version of Suno for Android]]
 - 2024-12-06 · Music Generation: [[Changes/Suno/2024-12-06-create-music-from-anywhere-and-share-with-your-friends-all-from-your-mobile-devi|Create music from anywhere and share with your friends, all from your mobile device!]]
@@ -342,7 +342,6 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2024-05-22 · Music Generation: [[Changes/Suno/2024-05-22-we-ve-simplified-the-creation-and-navigation-experience-on-mobile-to-make-it-eas|Better Mobile Creation and Navigation]]
 - 2024-05-22 · Music Generation: [[Changes/Suno/2024-05-22-we-re-excited-to-announce-that-you-can-search-for-any-public-song-on-suno-you-ca|You can search for any public song on Suno]]
 - 2024-05-22 · Image Generation: [[Changes/Suno/2024-05-22-pro-and-premier-members-now-have-the-ability-to-upload-profile-cover-and-playlis|🖼️ Customize Images (Pro and Premier)]]
-- 2024-04-12 · Collaboration: [[Changes/Suno/2024-04-12-5-click-save-you-can-now-share-your-suno-creations-with-the-world-more-easily|5️⃣ Click Save]]
 - 2024-04-12 · Music Generation: [[Changes/Suno/2024-04-12-we-added-dynamic-categories-of-music-to-the-new-homepage-so-you-can-more-easily|Home Page]]
 - 2024-04-12 · Music Generation: [[Changes/Suno/2024-04-12-you-may-have-noticed-the-shiny-beta-tag-on-the-homepage-our-first-dedicated-list|Explore (Beta)]]
 - 2024-04-12 · Account and Access: [[Changes/Suno/2024-04-12-1-sign-in-and-click-your-avatar-in-the-bottom-left-on-desktop-or-the-menu-icon-i|1️⃣ Sign in, and click your avatar in the bottom left on desktop or the menu icon…]]
@@ -351,7 +350,7 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2024-03-05 · Accessibility and Localization: [[Changes/Suno/2024-03-05-miscellaneous-accessibility-fixes|Miscellaneous accessibility fixes]]
 - 2024-03-05 · Collaboration: [[Changes/Suno/2024-03-05-you-can-share-playlists-using-their-link-only-people-with-access-to-the-link-can|You can share playlists using their link]]
 - 2024-03-05 · Music Generation: [[Changes/Suno/2024-03-05-use-playlists-to-organize-your-library-create-listening-experiences-and-save-son|Use playlists to organize your library, create listening experiences, and save songs…]]
-- 2024-03-05 · Music Generation: [[Changes/Suno/2024-03-05-multi-select-actions-you-can-select-multiple-songs-and-add-them-to-a-playlist-or|Multi-select actions - You can select multiple songs and add them to a playlist…]]
+- 2024-03-05 · Interface Experience: [[Changes/Suno/2024-03-05-multi-select-actions-you-can-select-multiple-songs-and-add-them-to-a-playlist-or|Multi-select actions - You can select multiple songs and add them to a playlist…]]
 - 2024-02-22 · Music Generation: [[Changes/Suno/2024-02-22-faster-song-generation|🚀 Faster song generation]]
 - 2024-02-22 · Model Support: [[Changes/Suno/2024-02-22-v3-is-coming-soon-and-we-believe-it-has-the-potential-to-redefine-the-state-of-t|V3 is coming soon, and we believe it has the potential to redefine…]]
 - 2024-02-22 · Voice and Audio: [[Changes/Suno/2024-02-22-v3-alpha-has-better-audio-quality-and-increased-expressiveness-among-other-heavi|V3 Alpha has better audio quality and increased expressiveness among other heavily…]]

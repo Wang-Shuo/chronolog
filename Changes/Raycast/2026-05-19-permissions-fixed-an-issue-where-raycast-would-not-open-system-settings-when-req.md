@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: fix
-machine_hash: e0fcc4d51e309ef1d696a02719339268c8873410d2b1076ee702956571d7fb51
+machine_hash: b8831ad7a6d89fdc5636559afe6c5839984c72421b07de33df94b2dfcc26f8b7
 product: raycast
 product_name: Raycast
 record:
@@ -61,6 +61,8 @@ type: change
 # Permissions: Fixed an issue where Raycast would not open System Settings…
 
 **Raycast** · 2026-05-19 · [[Themes/safety-privacy|Safety and Privacy]] · Fix · [Official source](https://www.raycast.com/changelog/macos/0-60) · from [[Releases/Raycast/raycast-2026-05-19-macos-0-60-8cc3919b|Raycast macos 0.60]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,7 +89,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

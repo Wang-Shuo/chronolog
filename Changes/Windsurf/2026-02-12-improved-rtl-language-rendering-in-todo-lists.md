@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 736b080968871e61769fc7c94d6b8bdc9b79b889d61647b62d464b7ff2891342
+machine_hash: e2048adbcc908213b30c7a92bf21dd1b45eb46e16d11c763e7d9ad156c09ff93
 product: windsurf
 product_name: Windsurf
 record:
@@ -59,6 +59,8 @@ type: change
 # Improved RTL language rendering in todo lists
 
 **Windsurf** · 2026-02-12 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://docs.devin.ai/desktop/changelog#v1-9552-21) · from [[Releases/Windsurf/windsurf-2026-02-12-v1-9552-21-a7b8c5ab|v1.9552.21]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -71,7 +73,7 @@ type: change
 ## Also in this release
 
 - [[Changes/Windsurf/2026-02-12-addressed-multiple-memory-leaks|Addressed multiple memory leaks]] · Reliability and Performance
-- [[Changes/Windsurf/2026-02-12-enterprise-team-improvements|Enterprise & Team Improvements]] · Collaboration
+- [[Changes/Windsurf/2026-02-12-enterprise-team-improvements|Enterprise & Team Improvements]] · Account and Access
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
@@ -84,7 +86,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

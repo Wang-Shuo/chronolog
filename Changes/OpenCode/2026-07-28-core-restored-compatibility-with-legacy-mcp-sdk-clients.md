@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: ae3d1898fbd500a30087e3321a51d31ccfc56de64efc12edc969740d22eca881
+machine_hash: 88f3750f954e48fbcff30175bd64e5cbdc4cf4769eae337e981868af6c1616e3
 product: opencode
 product_name: OpenCode
 record:
@@ -41,10 +41,10 @@ record:
   title: Core Restored compatibility with legacy MCP SDK clients
   type: change
 related_changes:
+- '[[Changes/Lovable/2026-07-28-upgrade-an-older-project-to-tanstack-start|Upgrade
+  an older project to TanStack Start]]'
 - '[[Changes/Lovable/2026-07-28-app-chat-connectors-google-analytics-and-xero|App
   + chat connectors: Google Analytics and Xero]]'
-- '[[Changes/Lovable/2026-07-28-connect-pipedrive-in-one-click|Connect Pipedrive in
-  one click]]'
 - '[[Changes/OpenCode/2026-07-28-2-apps-and-integrations-changes-in-v1-18-8|2 Apps
   and Integrations changes in v1.18.8]]'
 source_release: '[[Releases/OpenCode/opencode-2026-07-28-v1-18-9-f4bf375e|opencode-2026-07-28-v1-18-9-f4bf375e]]'
@@ -58,6 +58,8 @@ type: change
 # Core Restored compatibility with legacy MCP SDK clients
 
 **OpenCode** · 2026-07-28 · [[Themes/apps-integrations|Apps and Integrations]] · [Official source](https://opencode.ai/changelog/v1.18.9) · from [[Releases/OpenCode/opencode-2026-07-28-v1-18-9-f4bf375e|v1.18.9]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -78,13 +80,13 @@ type: change
 ## Nearby in Apps and Integrations
 
 - Earlier: 2026-07-28 · OpenCode · [[Changes/OpenCode/2026-07-28-2-apps-and-integrations-changes-in-v1-18-8|2 Apps and Integrations changes in v1.18.8]]
-- Later: 2026-07-29 · ChatGPT · [[Changes/ChatGPT/2026-07-29-we-re-beginning-to-roll-out-sign-in-with-chatgpt-across-select-plugins-and-partn|Sign in with ChatGPT]]
+- Later: 2026-07-29 · Codex CLI · [[Changes/Codex CLI/2026-07-29-47-apps-and-integrations-changes-in-rust-v0-146-0|47 Apps and Integrations changes in rust-v0.146.0]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 4f7b8317988490e85832a96a3e7aa380ec5dec7b360ac5437ceb08aefabb0931
+machine_hash: 714a7f104dea66d49dd9290f0dce46e4c0352302eebebfe5bdf0f3aab36f50cc
 product: open-webui
 product_name: Open WebUI
 record:
@@ -62,6 +62,8 @@ type: change
 # 2 Interface Experience changes in v0.1.119
 
 **Open WebUI** · 2024-04-16 · [[Themes/interface-experience|Interface Experience]] · Digest · [Official source](https://github.com/open-webui/open-webui/releases/tag/v0.1.119) · from [[Releases/Open WebUI/open-webui-2024-04-16-v0-1-119-github-151455027-5e225ace|v0.1.119]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,13 +89,13 @@ Source: https://github.com/open-webui/open-webui/releases/tag/v0.1.119
 ## Nearby in Interface Experience
 
 - Earlier: 2024-04-16 · Dify · [[Changes/Dify/2024-04-16-chore-improve-reference-variable-picker-user-experience-by-iamjoel-in-https-gith|chore: improve reference variable picker user experience]]
-- Later: 2024-04-21 · Open WebUI · [[Changes/Open WebUI/2024-04-21-archive-chat-feature-easily-archive-chats-with-a-new-sidebar-button-and-access-a|📦 Archive Chat Feature]]
+- Later: 2024-04-19 · Superwhisper · [[Changes/Superwhisper/2024-04-19-rename-speakers-tab-to-segments|Rename speakers tab to Segments]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

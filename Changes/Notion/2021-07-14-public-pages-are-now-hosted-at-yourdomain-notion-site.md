@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 3c1a3ef8de66f4ef05557efea3f051179dd98de4541d03705c055da8ff45fd91
+machine_hash: ac72c77dd0a3dfb1d6bbbd0676c41b21f767f4dbd51c940ac8c922d47013b938
 product: notion
 product_name: Notion
 record:
@@ -72,6 +72,8 @@ type: change
 # Public pages are now hosted at [yourdomain].notion.site
 
 **Notion** · 2021-07-14 · [[Themes/collaboration|Collaboration]] · Launch · [Official source](https://www.notion.com/releases/2021-07-14) · from [[Releases/Notion/notion-2021-07-14-https-www-notion-com-releases-2021-07-14-f11936cb|Better mobile apps & public pages 🌐]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -90,7 +92,7 @@ type: change
 ## Also in this release
 
 - [[Changes/Notion/2021-07-14-new-api-integration-with-back|New API integration with Back]] · Apps and Integrations
-- [[Changes/Notion/2021-07-14-brand-new-formatting-toolbar-on-ios-android|Brand new formatting toolbar on iOS & Android]] · Mobile and Desktop
+- [[Changes/Notion/2021-07-14-brand-new-formatting-toolbar-on-ios-android|Brand new formatting toolbar on iOS & Android]] · Reliability and Performance
 - [[Changes/Notion/2021-07-14-better-quote-blocks|Better quote blocks]] · Interface Experience
 - [[Changes/Notion/2021-07-14-we-now-have-hand-picked-sans-and-serif-typefaces-for-chinese-simplified-traditio|We now have hand-picked sans and serif typefaces for Chinese…]] · Interface Experience
 - [[Changes/Notion/2021-07-14-syntax-highlighting-for-julia-is-now-supported-in-code-blocks|Syntax highlighting for Julia is now supported in code blocks]] · Other changes
@@ -106,7 +108,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
+- Earliest classified record in the tracked set (unreviewed): 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 8489c5c80e03dd9678ebcd0c5aabf5b6ba0d119f5f019e1d0b3ac20a460d223e
+machine_hash: 2848da827909fbdcdcceb76789d27d357188ce80f451f03f97966f2e847b1730
 product: chatgpt
 product_name: ChatGPT
 record:
@@ -57,6 +57,8 @@ type: change
 # Factuality and mathematical improvements
 
 **ChatGPT** · 2023-01-30 · [[Themes/model-support|Model Support]] · [Official source](https://help.openai.com/en/articles/6825453-chatgpt-release-notes#factuality-and-mathematical-improvements) · from [[Releases/ChatGPT/chatgpt-2023-01-30-factuality-and-mathematical-improvements-bde45cd9|Factuality and mathematical improvements]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -79,7 +81,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

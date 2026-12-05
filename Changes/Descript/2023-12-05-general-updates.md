@@ -1,22 +1,21 @@
 ---
 card_id: descript-2023-12-05-8215dd
 date: '2023-12-05'
-description: 'Descript · 2023-12-05 · Reliability and Performance: We added a [Correct…'
+description: 'Descript · 2023-12-05 · Editor Experience: We added a [Correct all](https://help.descript.com/hc/en-us/articles/10119613609229-Correcting-your-transcript)…'
 diffusion:
-  first_in_tracked: '[[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening
-    Projects is now much faster]]'
+  first_in_tracked: '[[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 1842
+  lag_days: 1850
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
-  theme: reliability-performance
+  theme: editor-experience
   tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: d064af0ace40ac686bd8a02b0c8f8ffd9983b4a7024699c0a3f4ac52dbf6ba81
+machine_hash: 1cdec8967e523da8af1f08da9f2264d7a1f8548077d6904c7dbc7652d9120268
 product: descript
 product_name: Descript
 record:
@@ -45,29 +44,27 @@ record:
   slug: general-updates
   source_release: descript-2023-12-05-656e26a9b35bd6ff6af3afdf-ae239196
   source_type: canny_changelog
-  theme: reliability-performance
-  theme_matches:
-  - matched_terms:
-    - menu
-    score: 50
-    theme: interface-experience
-  - matched_terms:
-    - faster
-    score: 50
-    theme: reliability-performance
-  theme_resolution: manual-semantic-rule-v1
+  theme: editor-experience
+  theme_resolution: evidence-bound-semantic-review-v1
+  theme_review:
+    rationale: Correct-all editing and insertion/transcription are editor operations,
+      not runtime performance.
+    reviewed_on: '2026-11-10'
+    reviewer: Codex · archived-evidence semantic review
+    source_sha256: ff1ebe6e86d1960dcd5f2cb9c8467564614fe5117c3e67b58652cb87601ca93e
+    theme: editor-experience
   title: General Updates
   type: change
 related_changes:
-- '[[Changes/Cursor/2023-11-30-faster-copilot-a-few-hundred-milliseconds-faster-through-various-networking-opti|Faster
-  Copilot++: a few hundred milliseconds faster, through various networking…]]'
-- '[[Changes/Ollama/2023-11-30-improved-progress-bar-when-running-ollama-pull-with-a-simpler-design-that-displa|Improved
-  progress bar when running ollama pull with a simpler design that displays…]]'
-- '[[Changes/Descript/2023-12-05-we-ve-fixed-several-bugs-related-to-the-new-wordless-media-in-the-script-that-sh|Descript
-  fixes several bugs related to the new wordless media in the script…]]'
+- '[[Changes/Cursor/2023-11-27-interpreter-mode-beta-you-can-now-enable-interpreter-mode-in-the-more-tab-this-g|Interpreter
+  Mode Beta: You can now enable Interpreter Mode in the "More" tab]]'
+- '[[Changes/Cursor/2023-11-30-more-reliable-copilot-changes-less-flashing-better-highlighting-of-what-s-new|More
+  reliable Copilot++ changes: less flashing, better highlighting of what''s new]]'
+- '[[Changes/Cursor/2023-12-02-running-cmd-enter-on-followups-should-result-in-much-better-codebase-results|Smarter
+  Followups]]'
 source_release: '[[Releases/Descript/descript-2023-12-05-656e26a9b35bd6ff6af3afdf-ae239196|descript-2023-12-05-656e26a9b35bd6ff6af3afdf-ae239196]]'
 source_type: canny_changelog
-theme: reliability-performance
+theme: editor-experience
 title: General Updates
 type: change
 ---
@@ -75,7 +72,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # General Updates
 
-**Descript** · 2023-12-05 · [[Themes/reliability-performance|Reliability and Performance]] · Launch · [Official source](https://feedback.descript.com/changelog/release-version-7821) · from [[Releases/Descript/descript-2023-12-05-656e26a9b35bd6ff6af3afdf-ae239196|Release Version 78.2.1]]
+**Descript** · 2023-12-05 · [[Themes/editor-experience|Editor Experience]] · Launch · [Official source](https://feedback.descript.com/changelog/release-version-7821) · from [[Releases/Descript/descript-2023-12-05-656e26a9b35bd6ff6af3afdf-ae239196|Release Version 78.2.1]]
+
+Theme classification reviewed: 2026-11-10 · Codex · archived-evidence semantic review. This is not a capability launch-date review.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -98,16 +97,16 @@ type: change
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Reliability and Performance
+## Nearby in Editor Experience
 
-- Earlier: 2023-11-30 · Ollama · [[Changes/Ollama/2023-11-30-improved-progress-bar-when-running-ollama-pull-with-a-simpler-design-that-displa|Improved progress bar when running ollama pull with a simpler design that displays…]]
-- Later: 2023-12-13 · Superwhisper · [[Changes/Superwhisper/2023-12-13-performance-improvements-for-file-reading|Performance improvements for file reading]]
+- Earlier: 2023-12-02 · Cursor · [[Changes/Cursor/2023-12-02-running-cmd-enter-on-followups-should-result-in-much-better-codebase-results|Smarter Followups]]
+- Later: 2023-12-06 · Descript · [[Changes/Descript/2023-12-06-sometimes-you-need-a-few-sometimes-you-need-a-few-tries-before-sometimes-you-nee|New AI Action: Remove Retakes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

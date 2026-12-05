@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 7036259cf2d5bf88967e0737e302f5431457dec3300463de9fb5adeb181b4bf8
+machine_hash: 9c37461e4dc224e19c71e532cfc7330f56d4620be508b685dc0c59216cc2a624
 product: heygen
 product_name: HeyGen
 record:
@@ -55,6 +55,8 @@ type: change
 # Translate (Speed)
 
 **HeyGen** · 2026-03-02 · [[Themes/reliability-performance|Reliability and Performance]] · [Official source](https://heygen.noticeable.news/publications/heygen-is-now-live-on-fal) · from [[Releases/HeyGen/heygen-2026-03-02-https-heygen-noticeable-news-publications-heygen-is-now-live-on-e4a57638|HeyGen is now live on fal]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -80,7 +82,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

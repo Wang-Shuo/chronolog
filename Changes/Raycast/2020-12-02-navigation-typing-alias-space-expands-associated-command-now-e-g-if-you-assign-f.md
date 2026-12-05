@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: f7e69a398ebec76f7cdec9d24297159da7f06c52f4f17b4dd22ed8fde4dc41bb
+machine_hash: 65168709cc96922b2761664a2da82b59d25adeb515f968032845b1cb1eb3d64e
 product: raycast
 product_name: Raycast
 record:
@@ -44,12 +44,10 @@ record:
   title: 'Navigation: Typing alias + space expands associated command now'
   type: change
 related_changes:
-- "[[Changes/Notion/2020-11-11-show-backlinks-in-a-popup-or-hide-them|Show backlinks
-  in a popup, or hide them \U0001F5EF️]]"
-- '[[Changes/Raycast/2020-11-11-2-interface-experience-changes-in-raycast-macos-v1-1-1-0|2
-  Interface Experience changes in Raycast macos-v1 1.1.0]]'
 - '[[Changes/Notion/2020-11-19-added-a-duplicate-button-to-the-menu-for-pages-within-databases-it-s-now-possibl|Added
   a Duplicate button to the ••• menu for pages within databases]]'
+- '[[Changes/Raycast/2020-11-19-feature-previews|Feature Previews]]'
+- "[[Changes/Notion/2020-11-24-new-widgets-for-ios-14|New widgets for iOS 14 \U0001F4CC]]"
 source_release: '[[Releases/Raycast/raycast-2020-12-02-macos-v1-1-3-0-454adfc9|raycast-2020-12-02-macos-v1-1-3-0-454adfc9]]'
 source_type: raycast_changelog
 theme: interface-experience
@@ -61,6 +59,8 @@ type: change
 # Navigation: Typing alias + space expands associated command now
 
 **Raycast** · 2020-12-02 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://www.raycast.com/changelog/macos-v1/1-3-0) · from [[Releases/Raycast/raycast-2020-12-02-macos-v1-1-3-0-454adfc9|Raycast macos-v1 1.3.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -82,14 +82,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Interface Experience
 
-- Earlier: 2020-11-19 · Notion · [[Changes/Notion/2020-11-19-added-a-duplicate-button-to-the-menu-for-pages-within-databases-it-s-now-possibl|Added a Duplicate button to the ••• menu for pages within databases]]
-- Later: 2020-12-22 · Raycast · [[Changes/Raycast/2020-12-22-preferences-added-keyboard-navigation-for-the-extension-list|Preferences : Added keyboard navigation ( ⌥ + ↑ / ↓ ) for the extension list]]
+- Earlier: 2020-11-24 · Notion · [[Changes/Notion/2020-11-24-new-widgets-for-ios-14|New widgets for iOS 14 📌]]
+- Later: 2020-12-10 · Raycast · [[Changes/Raycast/2020-12-10-root-search-results-with-aliases-set-are-downranked-when-the-alias-is-not-matche|Root Search : Results with aliases set are downranked when the alias is not matched]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 5870a2d79ff8ecb569ae1c886f4d790e9219da5ece878960da601ff139bba313
+machine_hash: 03a6fd8c1dd745dcfadc57c46f83c992480f4657c8a21ca474ec634e7426133b
 product: open-webui
 product_name: Open WebUI
 record:
@@ -48,12 +48,11 @@ record:
   title: 2 Apps and Integrations changes in v0.6.10
   type: change
 related_changes:
-- '[[Changes/Devin/2025-05-15-upgrades-to-linear-jira-integrations|Upgrades to Linear
-  & Jira Integrations]]'
 - '[[Changes/Dify/2025-05-15-5-apps-and-integrations-changes-in-1-4-0|5 Apps and Integrations
   changes in 1.4.0]]'
 - '[[Changes/Cline/2025-05-16-add-tailwind-css-intellisense-to-the-recommended-extensions-list|Add
   Tailwind CSS IntelliSense to the recommended extensions list]]'
+- '[[Changes/Replit/2025-05-16-scim-for-enterprise-customers|SCIM for Enterprise customers]]'
 source_release: '[[Releases/Open WebUI/open-webui-2025-05-19-v0-6-10-github-219374495-760ea7a9|open-webui-2025-05-19-v0-6-10-github-219374495-760ea7a9]]'
 source_type: github_releases
 theme: apps-integrations
@@ -65,6 +64,8 @@ type: change
 # 2 Apps and Integrations changes in v0.6.10
 
 **Open WebUI** · 2025-05-19 · [[Themes/apps-integrations|Apps and Integrations]] · Digest · [Official source](https://github.com/open-webui/open-webui/releases/tag/v0.6.10) · from [[Releases/Open WebUI/open-webui-2025-05-19-v0-6-10-github-219374495-760ea7a9|v0.6.10]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -96,14 +97,14 @@ Source: https://github.com/open-webui/open-webui/releases/tag/v0.6.10
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Apps and Integrations
 
-- Earlier: 2025-05-16 · Cline · [[Changes/Cline/2025-05-16-add-tailwind-css-intellisense-to-the-recommended-extensions-list|Add Tailwind CSS IntelliSense to the recommended extensions list]]
+- Earlier: 2025-05-16 · Replit · [[Changes/Replit/2025-05-16-scim-for-enterprise-customers|SCIM for Enterprise customers]]
 - Later: 2025-05-21 · Raycast · [[Changes/Raycast/2025-05-21-4-apps-and-integrations-changes-in-raycast-macos-v1-1-99-0|4 Apps and Integrations changes in Raycast macos-v1 1.99.0]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

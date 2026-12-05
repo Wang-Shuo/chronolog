@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 561abb32dee42e75fcc16d3aa6871832ce96da68597578cb13d1e9b8d27bf2cb
+machine_hash: 830a821035117772c19a2e5b15260bb8d951e7b4daae7d08a6274295e7b4dbd9
 product: notion
 product_name: Notion
 record:
@@ -61,6 +61,8 @@ type: change
 # Members who have been removed from a team workspace will now need to re-verify…
 
 **Notion** · 2020-07-02 · [[Themes/collaboration|Collaboration]] · [Official source](https://www.notion.com/releases/2020-07-02) · from [[Releases/Notion/notion-2020-07-02-https-www-notion-com-releases-2020-07-02-becb4230|July 2, 2020]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,7 +89,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
+- Earliest classified record in the tracked set (unreviewed): 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

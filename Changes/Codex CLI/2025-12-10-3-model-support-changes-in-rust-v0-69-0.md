@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: fc7762eb8ba8559e17e701bfcc424f4f82faf0daf22008868145003fec2f3a66
+machine_hash: ae4b36c9d0557ebed406ac39b3b96c75bc9e9ccffb0bf0feba7f3f5805f7737d
 product: codex-cli
 product_name: Codex CLI
 record:
@@ -45,8 +45,8 @@ record:
   title: 3 Model Support changes in rust-v0.69.0
   type: change
 related_changes:
-- '[[Changes/Gemini CLI/2025-12-09-7-model-support-changes-in-v0-20-0|7 Model Support
-  changes in v0.20.0]]'
+- '[[Changes/Codex CLI/2025-12-09-8-model-support-changes-in-rust-v0-66-0|8 Model
+  Support changes in rust-v0.66.0]]'
 - '[[Changes/LM Studio/2025-12-09-support-for-essentialai-s-rnj-1-model|Support for
   EssentialAI''s rnj-1 model]]'
 - '[[Changes/Ollama/2025-12-09-4-model-support-changes-in-v0-13-3|4 Model Support
@@ -62,6 +62,8 @@ type: change
 # 3 Model Support changes in rust-v0.69.0
 
 **Codex CLI** · 2025-12-10 · [[Themes/model-support|Model Support]] · Digest · [Official source](https://github.com/openai/codex/releases/tag/rust-v0.69.0) · from [[Releases/Codex CLI/codex-cli-2025-12-10-rust-v0-69-0-github-269307708-4ae297da|0.69.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -97,7 +99,7 @@ Source: https://github.com/openai/codex/releases/tag/rust-v0.69.0
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

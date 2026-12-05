@@ -4,10 +4,10 @@ date: '2024-07-10'
 description: 'Suno · 2024-07-10 · Music Generation: User-search has arrived. Click
   on Search and select "Users" to try it, or click here to do your first user search…'
 diffusion:
-  first_in_tracked: '[[Changes/Descript/2019-12-18-makes-it-easier-to-work-with-music-at-the-top-of-a-composition|Drag
-    pinned tracks into negative time -]]'
+  first_in_tracked: '[[Changes/Descript/2022-06-02-replace-script-track|Replace script
+    track]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 1666
+  lag_days: 769
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: a2354b636e3b54b98e70a73b567d0618ee8e28ace292a2fd0b8ff7d633ad8db1
+machine_hash: 5fc21adc378952a11d1405c9cc0400acbe0682c5e5dcaf7121ce0a49cb667a34
 product: suno
 product_name: Suno
 record:
@@ -65,6 +65,8 @@ type: change
 # User Search and Jump-to- Library Pages
 
 **Suno** · 2024-07-10 · [[Themes/music-generation|Music Generation]] · [Official source](https://suno.com/release-notes/user-search-and-jump-to-library-pages) · from [[Releases/Suno/suno-2024-07-10-e-user-search-and-jump-to-library-pages-e1ecc34a|User Search and Jump-to- Library Pages]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -89,7 +91,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-12-18 · Descript · [[Changes/Descript/2019-12-18-makes-it-easier-to-work-with-music-at-the-top-of-a-composition|Drag pinned tracks into negative time -]]
+- Earliest classified record in the tracked set (unreviewed): 2022-06-02 · Descript · [[Changes/Descript/2022-06-02-replace-script-track|Replace script track]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

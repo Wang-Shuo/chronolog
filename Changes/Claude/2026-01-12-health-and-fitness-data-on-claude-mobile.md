@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: dc3b8feadcc8926d65773f10bb170b7d6d340eb10482e977f3b997f74d1b8115
+machine_hash: 087a3743a86757d00fae793ee1b198fbf00ff2f4f6df0b69034a3912ae9eb742
 product: claude
 product_name: Claude
 record:
@@ -69,6 +69,8 @@ type: change
 # Health and fitness data on Claude Mobile
 
 **Claude** · 2026-01-12 · [[Themes/mobile-desktop|Mobile and Desktop]] · Launch · [Official source](https://support.claude.com/en/articles/12138966-release-notes#h_8ada72e390) · from [[Releases/Claude/claude-2026-01-12-2026-01-12-102f5bca|Claude updates — 2026-01-12]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,7 +89,7 @@ type: change
 ## Also in this release
 
 - [[Changes/Claude/2026-01-12-hipaa-ready-enterprise-plans|HIPAA-ready Enterprise plans]] · Enterprise and Administration
-- [[Changes/Claude/2026-01-12-cowork-research-preview-on-claude-desktop-macos-only-for-max-plans|Cowork research preview on Claude Desktop (macOS only) for Max plans]] · Mobile and Desktop
+- [[Changes/Claude/2026-01-12-cowork-research-preview-on-claude-desktop-macos-only-for-max-plans|Cowork research preview on Claude Desktop (macOS only) for Max plans]] · Apps and Integrations
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
@@ -100,7 +102,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -1,31 +1,30 @@
 ---
 card_id: dify-2025-05-27-72e01b
 date: '2025-05-27'
-description: 'Dify · 2025-05-27 · Voice and Audio: 2 changes in v1.4.1 — **Web Media
-  Element Enhancements**: Added support for both `<video>` and `<audio>` elements
-  with…'
+description: 'Dify · 2025-05-27 · Interface Experience: 2 changes in v1.4.1 — **Web
+  Media Element Enhancements**: Added support for both `<video>` and `<audio>` elements…'
 diffusion:
-  first_in_tracked: '[[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support
-    for Inline Notes]]'
+  first_in_tracked: '[[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed
+    Sidebar]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 2514
+  lag_days: 2235
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
-  theme: voice
+  theme: interface-experience
   tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: af7f7c26e4e420b5bedbda0f0efbffb737f3b7912d86f07d5beae769859239a0
+machine_hash: 35b4f28a3b76e7721577861e0ad2862f6033b117edff0fe22c66201389d3edca
 product: dify
 product_name: Dify
 record:
   card_id: dify-2025-05-27-72e01b
   comparison: ''
   date: '2025-05-27'
-  description: 'Dify — v1.4.1: 2 Voice and Audio changes'
+  description: 'Dify — v1.4.1: 2 Interface Experience changes'
   evidence:
   - quote: '**Web Media Element Enhancements**: Added support for both `<video>` and
       `<audio>` elements with `src` attributes, bringing you more flexibility when
@@ -42,25 +41,37 @@ record:
   slug: 2-voice-and-audio-changes-in-1-4-1
   source_release: dify-2025-05-27-1-4-1-github-221175130-8bd5e73e
   source_type: github_releases
-  theme: voice
-  title: 2 Voice and Audio changes in 1.4.1
+  theme: interface-experience
+  theme_resolution: evidence-bound-semantic-review-v1
+  theme_review:
+    rationale: Both excerpts describe rendering HTML video and audio elements with
+      src attributes in the web interface, not a new speech capability. Literal element
+      names describe the change and must not be treated as embedded player markup.
+    reviewed_on: '2026-11-10'
+    reviewer: Codex · archived-evidence semantic review
+    source_sha256: 351f58b462cdd5bfbc09c6ec73a009dd1f5a56c961bbf9ce9f05f8ed08a4f915
+    theme: interface-experience
+  title: 2 Interface Experience changes in 1.4.1
   type: change
 related_changes:
-- '[[Changes/ElevenLabs/2025-05-26-audio-native|Audio Native]]'
-- '[[Changes/ElevenLabs/2025-05-26-text-to-speech|Text to Speech]]'
-- '[[Changes/Open WebUI/2025-05-26-2-voice-and-audio-changes-in-v0-6-11|2 Voice and
-  Audio changes in v0.6.11]]'
+- '[[Changes/Lovable/2025-05-24-improvements|Improvements]]'
+- '[[Changes/Open WebUI/2025-05-26-2-interface-experience-changes-in-v0-6-11|2 Interface
+  Experience changes in v0.6.11]]'
+- '[[Changes/Dify/2025-05-27-feat-workflow-add-variable-node-jump-navigation-and-persist-node-dimensions-posi|feat(workflow):
+  Add variable node jump navigation and persist node dimensions/position]]'
 source_release: '[[Releases/Dify/dify-2025-05-27-1-4-1-github-221175130-8bd5e73e|dify-2025-05-27-1-4-1-github-221175130-8bd5e73e]]'
 source_type: github_releases
-theme: voice
-title: 2 Voice and Audio changes in 1.4.1
+theme: interface-experience
+title: 2 Interface Experience changes in 1.4.1
 type: change
 ---
 
 <!-- chronolog:begin region="header" -->
-# 2 Voice and Audio changes in 1.4.1
+# 2 Interface Experience changes in 1.4.1
 
-**Dify** · 2025-05-27 · [[Themes/voice|Voice and Audio]] · Digest · [Official source](https://github.com/langgenius/dify/releases/tag/1.4.1) · from [[Releases/Dify/dify-2025-05-27-1-4-1-github-221175130-8bd5e73e|v1.4.1]]
+**Dify** · 2025-05-27 · [[Themes/interface-experience|Interface Experience]] · Digest · [Official source](https://github.com/langgenius/dify/releases/tag/1.4.1) · from [[Releases/Dify/dify-2025-05-27-1-4-1-github-221175130-8bd5e73e|v1.4.1]]
+
+Theme classification reviewed: 2026-11-10 · Codex · archived-evidence semantic review. This is not a capability launch-date review.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -77,27 +88,27 @@ Source: https://github.com/langgenius/dify/releases/tag/1.4.1
 ## Also in this release
 
 - [[Changes/Dify/2025-05-27-3-safety-and-privacy-changes-in-1-4-1|3 Safety and Privacy changes in 1.4.1]] · Safety and Privacy
-- [[Changes/Dify/2025-05-27-3-model-support-changes-in-1-4-1|3 Model Support changes in 1.4.1]] · Model Support
 - [[Changes/Dify/2025-05-27-performance-optimizations-improved-several-workflows-including-the-validation-lo|Performance Optimizations: Improved several workflows, including the validation…]] · Reliability and Performance
 - [[Changes/Dify/2025-05-27-2-developer-workflow-changes-in-1-4-1|2 Developer Workflow changes in 1.4.1]] · Developer Workflow
 - [[Changes/Dify/2025-05-27-feat-workflow-add-variable-node-jump-navigation-and-persist-node-dimensions-posi|feat(workflow): Add variable node jump navigation and persist node dimensions/position]] · Interface Experience
 - [[Changes/Dify/2025-05-27-refactor-consolidate-flask-login-authentication-logic-by-laipz8200-in-https-gith|refactor: Consolidate Flask-Login Authentication Logic]] · Account and Access
 - [[Changes/Dify/2025-05-27-3-files-and-data-changes-in-1-4-1|3 Files and Data changes in 1.4.1]] · Files and Data
 - [[Changes/Dify/2025-05-27-5-apps-and-integrations-changes-in-1-4-1|5 Apps and Integrations changes in 1.4.1]] · Apps and Integrations
+- [[Changes/Dify/2025-05-27-3-model-support-changes-in-1-4-1|3 other changes in 1.4.1]] · Other changes
 - [[Changes/Dify/2025-05-27-47-other-changes-in-1-4-1|47 other changes in 1.4.1]] · Other changes
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Voice and Audio
+## Nearby in Interface Experience
 
-- Earlier: 2025-05-26 · Open WebUI · [[Changes/Open WebUI/2025-05-26-2-voice-and-audio-changes-in-v0-6-11|2 Voice and Audio changes in v0.6.11]]
-- Later: 2025-05-28 · Open WebUI · [[Changes/Open WebUI/2025-05-28-reliable-read-aloud-text-to-speech-read-aloud-now-works-seamlessly-across-messag|🔊 Reliable Read Aloud (Text-to-Speech)]]
+- Earlier: 2025-05-26 · Open WebUI · [[Changes/Open WebUI/2025-05-26-2-interface-experience-changes-in-v0-6-11|2 Interface Experience changes in v0.6.11]]
+- Later: 2025-05-28 · Cline · [[Changes/Cline/2025-05-28-add-improved-onboarding-experience-for-new-users-with-guided-setup|Add improved onboarding experience for new users with guided setup]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

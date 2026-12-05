@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 156192b80b320441e8a370756f8c150b642a7068251d902ed624f9aadf0321bb
+machine_hash: b0a7df03d0a62221426d510e209f1a2e3e27f511d26be37a4f8dca97fc061726
 product: ollama
 product_name: Ollama
 record:
@@ -42,11 +42,12 @@ record:
   title: Ollama for macOS will now always update to the latest version, even if earlier…
   type: change
 related_changes:
+- '[[Changes/Aider/2023-07-12-2-mobile-and-desktop-changes-in-v0-8-3|2 Mobile and
+  Desktop changes in v0.8.3]]'
 - '[[Changes/ChatGPT/2023-07-25-chatgpt-for-android-is-now-available-for-download-in-the-united-states-india-ban-6b21e9|Introducing
   the ChatGPT app for Android]]'
 - '[[Changes/Ollama/2023-09-06-note-cmake-is-required-to-build-dependencies-on-macos-it-can-be-installed-with-b|Note:
   cmake is required to build dependencies]]'
-- '[[Changes/Descript/2023-09-18-new-add-layer-panel|New add layer panel]]'
 source_release: '[[Releases/Ollama/ollama-2023-10-13-v0-1-3-github-125063131-3441ac58|ollama-2023-10-13-v0-1-3-github-125063131-3441ac58]]'
 source_type: github_releases
 theme: mobile-desktop
@@ -58,6 +59,8 @@ type: change
 # Ollama for macOS will now always update to the latest version, even if earlier…
 
 **Ollama** · 2023-10-13 · [[Themes/mobile-desktop|Mobile and Desktop]] · [Official source](https://github.com/ollama/ollama/releases/tag/v0.1.3) · from [[Releases/Ollama/ollama-2023-10-13-v0-1-3-github-125063131-3441ac58|v0.1.3]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -76,14 +79,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Mobile and Desktop
 
-- Earlier: 2023-09-18 · Descript · [[Changes/Descript/2023-09-18-new-add-layer-panel|New add layer panel]]
+- Earlier: 2023-09-06 · Ollama · [[Changes/Ollama/2023-09-06-note-cmake-is-required-to-build-dependencies-on-macos-it-can-be-installed-with-b|Note: cmake is required to build dependencies]]
 - Later: 2023-10-16 · Descript · [[Changes/Descript/2023-10-16-simplified-script-tools|Simplified Script tools]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

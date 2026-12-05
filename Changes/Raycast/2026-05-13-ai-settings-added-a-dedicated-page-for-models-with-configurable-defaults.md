@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 7b44e78d616db46fc200ff4bdfa9e69bbde5809bef9bea01d5eb8a2f7bdc4c3e
+machine_hash: 3bf156c5a5f80b7581b36f60c89cc896c1609cf09cebdd53a60f6ec9c927a390
 product: raycast
 product_name: Raycast
 record:
@@ -58,6 +58,8 @@ type: change
 # AI Settings : Added a dedicated page for models with configurable defaults
 
 **Raycast** · 2026-05-13 · [[Themes/model-support|Model Support]] · [Official source](https://www.raycast.com/changelog/windows/0-59) · from [[Releases/Raycast/raycast-2026-05-13-windows-0-59-8d0a1920|Raycast windows 0.59]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -84,7 +86,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: c0045e444ced62c3f2f42ef41b8f0caf3d03863089ed213d5ecaa31dae776fcd
+machine_hash: 82d786419525e6751428fe80889d3bf2dbdc424b4c4f584efe68033470f5064b
 product: lm-studio
 product_name: LM Studio
 record:
@@ -61,6 +61,8 @@ type: change
 # Added `--parallel ` flag to `lms load` command to allow loading a model…
 
 **LM Studio** · 2026-01-30 · [[Themes/model-support|Model Support]] · [Official source](https://lmstudio.ai/changelog/lmstudio/lmstudio-v0.4.1) · from [[Releases/LM Studio/lm-studio-2026-01-30-0-4-1-cd1ea33d|LM Studio 0.4.1]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,7 +88,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

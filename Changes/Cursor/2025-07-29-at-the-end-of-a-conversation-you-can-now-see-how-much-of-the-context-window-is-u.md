@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: e003d4b6510501bc6c845eac1d502e015f8d7fa8ab7704353f9d16c4cb547135
+machine_hash: 09f15710515a4d55e756e24d01658965913557d1a9da0668b539aa0fe168ff16
 product: cursor
 product_name: Cursor
 record:
@@ -43,10 +43,10 @@ record:
   title: View context usage in Chat
   type: change
 related_changes:
+- '[[Changes/Ollama/2025-07-18-ollama-ps-will-now-show-the-context-length-of-loaded-models|ollama
+  ps will now show the context length of loaded models]]'
 - '[[Changes/Cline/2025-07-22-change-available-cerebras-models-modify-context-window-by-arafatkatze-in-https-g|Change
   available Cerebras models + modify context window]]'
-- '[[Changes/Gemini CLI/2025-07-25-2-context-window-changes-in-v0-1-14|2 Context Window
-  changes in v0.1.14]]'
 - '[[Changes/Cline/2025-07-26-change-the-claude-code-max-output-tokens-by-barreirot-in-https-github-com-cline|Change
   the CLAUDE_CODE_MAX_OUTPUT_TOKENS]]'
 source_release: '[[Releases/Cursor/cursor-2025-07-29-1-3-https-cursor-com-changelog-1-3-d153efc3|cursor-2025-07-29-1-3-https-cursor-com-changelog-1-3-d153efc3]]'
@@ -60,6 +60,8 @@ type: change
 # View context usage in Chat
 
 **Cursor** · 2025-07-29 · [[Themes/context-window|Context Window]] · Launch · [Official source](https://cursor.com/changelog/1-3) · from [[Releases/Cursor/cursor-2025-07-29-1-3-https-cursor-com-changelog-1-3-d153efc3|Shared terminal with Agent, context usage in chat, and faster edits]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,13 +89,13 @@ type: change
 ## Nearby in Context Window
 
 - Earlier: 2025-07-26 · Cline · [[Changes/Cline/2025-07-26-change-the-claude-code-max-output-tokens-by-barreirot-in-https-github-com-cline|Change the CLAUDE_CODE_MAX_OUTPUT_TOKENS]]
-- Later: 2025-07-30 · Gemini CLI · [[Changes/Gemini CLI/2025-07-30-2-context-window-changes-in-v0-1-15|2 Context Window changes in v0.1.15]]
+- Later: 2025-08-06 · Devin · [[Changes/Devin/2025-08-06-linear-org-auto-switch|Linear Org Auto-Switch]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

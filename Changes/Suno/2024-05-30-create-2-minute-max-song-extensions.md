@@ -4,10 +4,10 @@ date: '2024-05-30'
 description: 'Suno · 2024-05-30 · Music Generation: Create 2-minute max song extensions
   .'
 diffusion:
-  first_in_tracked: '[[Changes/Descript/2019-12-18-makes-it-easier-to-work-with-music-at-the-top-of-a-composition|Drag
-    pinned tracks into negative time -]]'
+  first_in_tracked: '[[Changes/Descript/2022-06-02-replace-script-track|Replace script
+    track]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 1625
+  lag_days: 728
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: e50bf8e85fe85338b772554bace3b1b36b9990d6e4dc74fdd12684b98809e7cd
+machine_hash: 17c4e88018e09414f527768599ec7c6bd5973500fd0411c573ad09bdaa846ff0
 product: suno
 product_name: Suno
 record:
@@ -40,6 +40,12 @@ record:
   theme: music-generation
   theme_matches: []
   theme_resolution: manual-semantic-rule-v2
+  theme_review:
+    rationale: The archived excerpt supports this product/theme scope.
+    reviewed_on: '2026-11-10'
+    reviewer: Codex · archived-evidence semantic review
+    source_sha256: 0e2188f5c82a7adecc000b0f24e64dafd1968e92a3020e5a3e062c58d65ab177
+    theme: music-generation
   title: Create 2-minute max song extensions
   type: change
 related_changes:
@@ -59,6 +65,8 @@ type: change
 # Create 2-minute max song extensions
 
 **Suno** · 2024-05-30 · [[Themes/music-generation|Music Generation]] · [Official source](https://suno.com/release-notes/v3-5-is-available-to-everyone) · from [[Releases/Suno/suno-2024-05-30-e-v3-5-is-available-to-everyone-dd89fd7b|v3.5 is Available to Everyone]]
+
+Theme classification reviewed: 2026-11-10 · Codex · archived-evidence semantic review. This is not a capability launch-date review.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,7 +94,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-12-18 · Descript · [[Changes/Descript/2019-12-18-makes-it-easier-to-work-with-music-at-the-top-of-a-composition|Drag pinned tracks into negative time -]]
+- Earliest classified record in the tracked set (unreviewed): 2022-06-02 · Descript · [[Changes/Descript/2022-06-02-replace-script-track|Replace script track]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

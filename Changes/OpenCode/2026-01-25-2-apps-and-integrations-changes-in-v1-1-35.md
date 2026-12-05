@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: af8b60a56c3e405771eb9a7e87edefb89af11277986b2492824ecf94aa9255c5
+machine_hash: 3aa68a656c55ac0802444ff7b7e354b8df714308a127f95604ea4a23e4685df2
 product: opencode
 product_name: OpenCode
 record:
@@ -59,6 +59,8 @@ type: change
 # 2 Apps and Integrations changes in v1.1.35
 
 **OpenCode** · 2026-01-25 · [[Themes/apps-integrations|Apps and Integrations]] · Digest · [Official source](https://opencode.ai/changelog/v1.1.35) · from [[Releases/OpenCode/opencode-2026-01-25-v1-1-35-267f5a19|v1.1.35]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -77,27 +79,27 @@ Source: https://opencode.ai/changelog/v1.1.35
 - [[Changes/OpenCode/2026-01-25-6-developer-workflow-changes-in-v1-1-35|6 Developer Workflow changes in v1.1.35]] · Developer Workflow
 - [[Changes/OpenCode/2026-01-25-9-model-support-changes-in-v1-1-35|9 Model Support changes in v1.1.35]] · Model Support
 - [[Changes/OpenCode/2026-01-25-desktop-add-state-to-pause-existing-audio-for-demo-menus-and-add-support-for-aud|Desktop Add state to pause existing audio for demo menus and add support for audio…]] · Voice and Audio
-- [[Changes/OpenCode/2026-01-25-3-context-window-changes-in-v1-1-35|3 Context Window changes in v1.1.35]] · Context Window
 - [[Changes/OpenCode/2026-01-25-3-editor-experience-changes-in-v1-1-35|3 Editor Experience changes in v1.1.35]] · Editor Experience
 - [[Changes/OpenCode/2026-01-25-2-safety-and-privacy-changes-in-v1-1-35|2 Safety and Privacy changes in v1.1.35]] · Safety and Privacy
-- [[Changes/OpenCode/2026-01-25-2-agent-mode-changes-in-v1-1-35|2 Agent Mode changes in v1.1.35]] · Agent Mode
 - [[Changes/OpenCode/2026-01-25-desktop-auto-open-oauth-links-for-codex-and-copilot|Desktop Auto-open OAuth links for Codex and Copilot]] · Account and Access
 - [[Changes/OpenCode/2026-01-25-66-mobile-and-desktop-changes-in-v1-1-35|66 Mobile and Desktop changes in v1.1.35]] · Mobile and Desktop
 - [[Changes/OpenCode/2026-01-25-3-reliability-and-performance-changes-in-v1-1-35|3 Reliability and Performance changes in v1.1.35]] · Reliability and Performance
+- [[Changes/OpenCode/2026-01-25-3-context-window-changes-in-v1-1-35|3 other changes in v1.1.35]] · Other changes
 - [[Changes/OpenCode/2026-01-25-4-other-changes-in-v1-1-35|4 other changes in v1.1.35]] · Other changes
+- [[Changes/OpenCode/2026-01-25-2-agent-mode-changes-in-v1-1-35|2 other changes in v1.1.35]] · Other changes
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Apps and Integrations
 
 - Earlier: 2026-01-25 · Codex CLI · [[Changes/Codex CLI/2026-01-25-3-apps-and-integrations-changes-in-rust-v0-90-0|3 Apps and Integrations changes in rust-v0.90.0]]
-- Later: 2026-01-26 · ElevenLabs · [[Changes/ElevenLabs/2026-01-26-sdk-releases|SDK Releases]]
+- Later: 2026-01-26 · GitHub Copilot CLI · [[Changes/GitHub Copilot CLI/2026-01-26-3-apps-and-integrations-changes-in-v0-0-395|3 Apps and Integrations changes in v0.0.395]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

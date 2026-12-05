@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 3c1cb22fc1bf0a59fd3d8c2c95920e2fe93333db9b8e7647fe8dee58f6dc579d
+machine_hash: 2ca4354c6887753c7dd687f84171d2b9203383409174a60748181127d40b542c
 product: notion
 product_name: Notion
 record:
@@ -48,11 +48,11 @@ record:
   title: Research mode drafts detailed docs in minutes
   type: change
 related_changes:
+- '[[Changes/Windsurf/2025-05-06-teams-conversation-sharing|Teams: Conversation Sharing]]'
 - '[[Changes/Descript/2025-05-09-this-patch-addresses-more-issues-related-to-project-collaboration-and-viewing-pr|This
   patch addresses more issues related to project collaboration and viewing projects]]'
 - '[[Changes/Lovable/2025-05-09-project-visibility-settings-have-returned-to-team-workspaces-but-will-be-disable|Project
   visibility settings have returned to team workspaces, but will be disabled for now]]'
-- '[[Changes/Notion/2025-05-13-top-teams-love-notion-ai|Top teams love Notion AI]]'
 source_release: '[[Releases/Notion/notion-2025-05-13-https-www-notion-com-releases-2025-05-13-2fb69023|notion-2025-05-13-https-www-notion-com-releases-2025-05-13-2fb69023]]'
 source_type: notion_changelog
 theme: collaboration
@@ -64,6 +64,8 @@ type: change
 # Research mode drafts detailed docs in minutes
 
 **Notion** · 2025-05-13 · [[Themes/collaboration|Collaboration]] · Launch · [Official source](https://www.notion.com/releases/2025-05-13) · from [[Releases/Notion/notion-2025-05-13-https-www-notion-com-releases-2025-05-13-2fb69023|Notion 2.51: AI Meeting Notes, Enterprise Search & more]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -77,7 +79,7 @@ type: change
 
 - [[Changes/Notion/2025-05-13-leave-the-note-taking-to-us-with-ai-meeting-notes|Leave the note-taking to us, with AI meeting notes]] · Meeting Notes
 - [[Changes/Notion/2025-05-13-chat-directly-with-the-latest-ai-models|Chat directly with the latest AI models]] · Model Support
-- [[Changes/Notion/2025-05-13-top-teams-love-notion-ai|Top teams love Notion AI]] · Collaboration
+- [[Changes/Notion/2025-05-13-top-teams-love-notion-ai|Top teams love Notion AI]] · Developer Workflow
 - [[Changes/Notion/2025-05-13-search-across-even-more-tools|Search across even more tools …]] · Apps and Integrations
 - [[Changes/Notion/2025-05-13-find-anything-with-enterprise-search|Find anything with enterprise search]] · Enterprise and Administration
 - [[Changes/Notion/2025-05-13-new-plans-with-all-in-one-ai-pricing|New plans with all-in-one AI pricing]] · Pricing Model
@@ -94,7 +96,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
+- Earliest classified record in the tracked set (unreviewed): 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 6e658c4fd2a306afe66788a694bdde86abd709497c838fcd7db84117904bcab7
+machine_hash: bac1e177856c695dacc142ca3ff8f31f268eef52f8d1e71a10cb26f6fedae9fd
 product: lovable
 product_name: Lovable
 record:
@@ -55,12 +55,12 @@ record:
   title: 'App + chat connectors: LlamaParse Platform and n8n'
   type: change
 related_changes:
+- '[[Changes/GitHub Copilot CLI/2026-10-20-4-apps-and-integrations-changes-in-v1-0-101|4
+  Apps and Integrations changes in v1.0.101]]'
 - '[[Changes/Google Antigravity/2026-10-20-plugin-sidebar-badges-window-shortcuts-and-reliability-fixes|Plugin
   sidebar badges, window shortcuts, and reliability fixes]]'
 - '[[Changes/Google Antigravity/2026-10-20-project-folders-managed-by-ui-plugins-now-display-a-dedicated-plugin-badge-in-th|Project
   folders managed by UI plugins now display a dedicated plugin badge in the sidebar]]'
-- '[[Changes/Lovable/2026-10-20-let-lovable-create-your-supabase-project|Let Lovable
-  create your Supabase project]]'
 source_release: '[[Releases/Lovable/lovable-2026-10-20-2026-10-20-0d2d0ef5|lovable-2026-10-20-2026-10-20-0d2d0ef5]]'
 source_type: lovable_changelog
 theme: apps-integrations
@@ -72,6 +72,8 @@ type: change
 # App + chat connectors: LlamaParse Platform and n8n
 
 **Lovable** · 2026-10-20 · [[Themes/apps-integrations|Apps and Integrations]] · Launch · [Official source](https://docs.lovable.dev/changelog) · from [[Releases/Lovable/lovable-2026-10-20-2026-10-20-0d2d0ef5|Lovable updates — 2026-10-20]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,10 +89,10 @@ type: change
 <!-- chronolog:begin region="context" -->
 ## Also in this release
 
-- [[Changes/Lovable/2026-10-20-let-lovable-create-your-supabase-project|Let Lovable create your Supabase project]] · Apps and Integrations
 - [[Changes/Lovable/2026-10-20-group-your-workspaces-into-an-organization|Group your workspaces into an organization]] · Enterprise and Administration
 - [[Changes/Lovable/2026-10-20-redesigned-more-menu|Redesigned More menu]] · Interface Experience
 - [[Changes/Lovable/2026-10-20-seedream-5-pro-and-seedance-2-5-for-your-app-s-ai-features|Seedream 5 Pro and Seedance 2.5 for your app's AI features]] · Model Support
+- [[Changes/Lovable/2026-10-20-let-lovable-create-your-supabase-project|Let Lovable create your Supabase project]] · Other changes
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
@@ -103,7 +105,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

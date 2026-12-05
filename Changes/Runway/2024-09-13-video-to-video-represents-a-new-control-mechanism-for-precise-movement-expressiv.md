@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 09a8cc4b8d7371128d43a4502ff97e47c4b3cc89cc5e985f48bae5426a45a0e7
+machine_hash: ac4e26f425697a01fb5b0c0b9273955e2b1be4f21319d5f891118a553dc1b280
 product: runway
 product_name: Runway
 record:
@@ -65,6 +65,8 @@ type: change
 # Video to Video in Gen-3 Alpha
 
 **Runway** · 2024-09-13 · [[Themes/video-generation|Video Generation]] · [Official source](https://runway.com/changelog) · from [[Releases/Runway/runway-2024-09-13-2024-09-13-video-to-video-in-gen-3-alpha-ba2dc539|Video to Video in Gen-3 Alpha]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,7 +89,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-10-21 · Descript · [[Changes/Descript/2020-10-21-descript-now-supports-additional-video-editing-features-to-help-you-create-profe|Descript now supports additional video editing features to help you create…]]
+- Earliest classified record in the tracked set (unreviewed): 2020-10-21 · Descript · [[Changes/Descript/2020-10-21-descript-now-supports-additional-video-editing-features-to-help-you-create-profe|Descript now supports additional video editing features to help you create…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 0372be8a4505dbd6d0c586a74f170540f6607a41d2df8c234dde898354656916
+machine_hash: 1e31527467c5d588f58061e9127ea4fe21d6a5e71e3e1fdbb07240b749e7d5ba
 product: anythingllm
 product_name: AnythingLLM
 record:
@@ -67,6 +67,8 @@ type: change
 # 5 Apps and Integrations changes in v1.10.0
 
 **AnythingLLM** · 2026-01-22 · [[Themes/apps-integrations|Apps and Integrations]] · Digest · [Official source](https://github.com/Mintplex-Labs/anything-llm/releases/tag/v1.10.0) · from [[Releases/AnythingLLM/anythingllm-2026-01-22-v1-10-0-github-278828738-4cce5b78|AnythingLLM v1.10.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -107,7 +109,7 @@ Source: https://github.com/Mintplex-Labs/anything-llm/releases/tag/v1.10.0
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

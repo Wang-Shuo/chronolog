@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: a4492f3529633008fd1a967dc97087538244222b8b3612dcf8fe633ed0993d22
+machine_hash: 24df66913882b45cd8da422602fb469c4925de7eadeaa6cb5035081425c9d55d
 product: opencode
 product_name: OpenCode
 record:
@@ -59,6 +59,8 @@ type: change
 # Core Surface resumable subagent failures instead of returning an empty result
 
 **OpenCode** · 2026-08-21 · [[Themes/agent-mode|Agent Mode]] · [Official source](https://opencode.ai/changelog/v1.18.20) · from [[Releases/OpenCode/opencode-2026-08-21-v1-18-20-9ff3d03e|v1.18.20]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,7 +88,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

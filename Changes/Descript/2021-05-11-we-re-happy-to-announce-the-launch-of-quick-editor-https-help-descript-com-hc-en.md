@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 4bf1bb7464c28cf4f2a8588ceaf760afd8ae2038bda48793a88e01d06bc2b09e
+machine_hash: 2bb6b57ecf796fbc283227c2c536e7c49431d5d9130df93a60f427ed6de7fb5b
 product: descript
 product_name: Descript
 record:
@@ -60,6 +60,8 @@ type: change
 # Quick Editor
 
 **Descript** · 2021-05-11 · [[Themes/editor-experience|Editor Experience]] · Launch · [Official source](https://feedback.descript.com/changelog/quick-editor) · from [[Releases/Descript/descript-2021-05-11-6390c9994a4a0d64fa5640cc-946cc97e|Quick Editor]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -82,7 +84,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

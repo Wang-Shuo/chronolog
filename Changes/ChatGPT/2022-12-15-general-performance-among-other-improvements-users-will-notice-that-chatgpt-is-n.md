@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 32fdc05b0a84c645f1097a6fd8719bf6d0ba3fb2d52cca82899542a5bd0498bb
+machine_hash: df6f97ca7007b53a598e22c15e5faaef7c977e0a8c047a9c9a5b676e54666f74
 product: chatgpt
 product_name: ChatGPT
 record:
@@ -61,6 +61,8 @@ type: change
 # General performance: Among other improvements, users will notice that ChatGPT is now…
 
 **ChatGPT** · 2022-12-15 · [[Themes/reliability-performance|Reliability and Performance]] · [Official source](https://help.openai.com/en/articles/6825453-chatgpt-release-notes#performance-updates-to-chatgpt) · from [[Releases/ChatGPT/chatgpt-2022-12-15-performance-updates-to-chatgpt-d9abf59d|Performance updates to ChatGPT]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -80,13 +82,13 @@ type: change
 ## Nearby in Reliability and Performance
 
 - Earlier: 2022-11-12 · Descript · [[Changes/Descript/2022-11-12-note-windows-7-reached-end-of-life-status-eol-unsupported-by-microsoft-on-januar|Note: Windows 7 reached "end of life" status (EOL / unsupported) by Microsoft…]]
-- Later: 2023-01-23 · Descript · [[Changes/Descript/2023-01-23-unmodified-quick-recordings-published-to-a-web-link-are-now-processed-and-ready|Unmodified quick recordings published to a web link are now processed and ready…]]
+- Later: 2022-12-15 · Notion · [[Changes/Notion/2022-12-15-always-open-links-in-your-desktop-app|Always open links in your desktop app]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

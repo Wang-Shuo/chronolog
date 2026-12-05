@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: eec1b19341b3fde92a336f82228bde397e09dc80e59b50a5e39bc683c0bd8c22
+machine_hash: 608defe8b595a5ac85489b116d2f06e25be403941e7f7e8447e09aab0a5825f2
 product: claude-code
 product_name: Claude Code
 record:
@@ -63,8 +63,8 @@ record:
   title: 9 Reliability and Performance changes in v2.1.69
   type: change
 related_changes:
-- "[[Changes/Open WebUI/2026-03-02-general-improvements-various-improvements-were-implemented-across-the-applicatio|\U0001F504
-  General improvements. Various improvements were implemented across…]]"
+- '[[Changes/Cline/2026-03-03-add-user-agent-header-to-requests-sent-to-the-cline-backend|Add
+  User-Agent header to requests sent to the Cline backend]]'
 - '[[Changes/Cursor/2026-03-03-modals-load-faster|Modals load faster]]'
 - '[[Changes/OpenCode/2026-03-03-2-reliability-and-performance-changes-in-v1-2-16|2
   Reliability and Performance changes in v1.2.16]]'
@@ -79,6 +79,8 @@ type: change
 # 9 Reliability and Performance changes in v2.1.69
 
 **Claude Code** · 2026-03-05 · [[Themes/reliability-performance|Reliability and Performance]] · Digest · [Official source](https://github.com/anthropics/claude-code/releases/tag/v2.1.69) · from [[Releases/Claude Code/claude-code-2026-03-05-v2-1-69-github-293216328-162b2e44|v2.1.69]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -133,7 +135,7 @@ Source: https://github.com/anthropics/claude-code/releases/tag/v2.1.69
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

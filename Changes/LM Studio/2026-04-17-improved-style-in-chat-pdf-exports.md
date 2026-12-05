@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 466d01e9e35ed89eb65719dde19a6c3db1a27a35f35a44a768b8a0760a091548
+machine_hash: 6daf98cd422f360993f397eec7ca4587f2229746d580dd7e6de4d325aa7a6752
 product: lm-studio
 product_name: LM Studio
 record:
@@ -58,6 +58,8 @@ type: change
 # Improved style in chat PDF exports
 
 **LM Studio** · 2026-04-17 · [[Themes/file-data|Files and Data]] · [Official source](https://lmstudio.ai/changelog/lmstudio/lmstudio-v0.4.12) · from [[Releases/LM Studio/lm-studio-2026-04-17-0-4-12-f4b90a36|LM Studio 0.4.12]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -83,7 +85,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-in-document-export-there-s-a-field-where-the-user-can-add-the-number-of-seconds|Timecode offset]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-in-document-export-there-s-a-field-where-the-user-can-add-the-number-of-seconds|Timecode offset]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

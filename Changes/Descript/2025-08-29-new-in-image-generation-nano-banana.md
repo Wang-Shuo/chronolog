@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: b7e2ac95ac633bf797ee01259fece107058134a775ec29fa4dfe3c5bb234c008
+machine_hash: 905a3a7fd25f9eae2d420971f51b08bfaf598332f581ede06b7176e67de93692
 product: descript
 product_name: Descript
 record:
@@ -62,6 +62,8 @@ type: change
 # New in image generation—Nano Banana
 
 **Descript** · 2025-08-29 · [[Themes/image-generation|Image Generation]] · Launch · [Official source](https://feedback.descript.com/changelog/release-roundupaugust-29th-2025) · from [[Releases/Descript/descript-2025-08-29-68b1e395b74af4d306806f9e-cb74db75|Release roundup—August 29th, 2025]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -79,7 +81,7 @@ type: change
 - [[Changes/Descript/2025-08-29-export-menu-updates|Export menu updates]] · Interface Experience
 - [[Changes/Descript/2025-08-29-what-s-new|What’s new?]] · Editor Experience
 - [[Changes/Descript/2025-08-29-what-is-optimize-file-size|What is "Optimize File Size"?]] · Video Generation
-- [[Changes/Descript/2025-08-29-new-in-ai-speakers-eleven-labs-v3|New in AI Speakers—Eleven Labs V3]] · Model Support
+- [[Changes/Descript/2025-08-29-new-in-ai-speakers-eleven-labs-v3|New in AI Speakers—Eleven Labs V3]] · Voice and Audio
 - [[Changes/Descript/2025-08-29-5-other-changes-in-release-roundup-august-29th-2025|5 other changes in Release roundup—August 29th, 2025]] · Other changes
 <!-- chronolog:end -->
 
@@ -93,7 +95,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-06-26 · Descript · [[Changes/Descript/2023-06-26-text-to-image-generation|Text-to-image generation]]
+- Earliest classified record in the tracked set (unreviewed): 2023-06-26 · Descript · [[Changes/Descript/2023-06-26-text-to-image-generation|Text-to-image generation]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

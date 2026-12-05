@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 9407aa496cde53cc2635b2f880ebb8ad9d03aacae85308ecbc56ecf1742362e3
+machine_hash: 35255426d907b54744c6946ee184d1beddbb5114201d03b6ebecffa3c0a0c9bd
 product: notion
 product_name: Notion
 record:
@@ -83,6 +83,8 @@ type: change
 # We launched Custom Agents a few weeks ago, and teams are building faster than we can…
 
 **Notion** · 2026-04-14 · [[Themes/reliability-performance|Reliability and Performance]] · [Official source](https://www.notion.com/releases/2026-04-14) · from [[Releases/Notion/notion-2026-04-14-https-www-notion-com-releases-2026-04-14-ea5c0ba5|Notion 3.4, part 2]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -121,7 +123,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

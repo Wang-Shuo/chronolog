@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 30dec72e816981bde97fa7bb2a9c08d11a902078e31f2454f0dd8ebc9eeeb78d
+machine_hash: 136249fbf6743c07531cfd35f6e497dd653733c3f3825667baff92175e919680
 product: v0
 product_name: v0
 record:
@@ -62,12 +62,12 @@ record:
   title: Connect your ChatGPT account
   type: change
 related_changes:
-- '[[Changes/GitHub Copilot CLI/2026-09-28-2-account-and-access-changes-in-v1-0-89|2
-  Account and Access changes in v1.0.89]]'
 - '[[Changes/Claude Code/2026-09-29-changed-team-and-enterprise-sessions-and-sessions-whose-sign-in-plan-claude-code|Changed
   Team and Enterprise sessions, and sessions whose sign-in plan Claude Code…]]'
 - '[[Changes/Codex CLI/2026-09-29-3-account-and-access-changes-in-rust-v0-159-0|3
   Account and Access changes in rust-v0.159.0]]'
+- '[[Changes/Lovable/2026-09-29-lovable-mcp-now-works-with-muse-by-meta|Lovable MCP
+  now works with Muse by Meta]]'
 source_release: '[[Releases/v0/v0-2026-09-29-2026-09-29-chatgpt-subscription-674fbcd7|v0-2026-09-29-2026-09-29-chatgpt-subscription-674fbcd7]]'
 source_type: v0_changelog
 theme: account-access
@@ -79,6 +79,8 @@ type: change
 # Connect your ChatGPT account
 
 **v0** · 2026-09-29 · [[Themes/account-access|Account and Access]] · Launch · [Official source](https://v0.app/changelog#2026-09-29-chatgpt-subscription) · from [[Releases/v0/v0-2026-09-29-2026-09-29-chatgpt-subscription-674fbcd7|Use your ChatGPT subscription in v0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -112,7 +114,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

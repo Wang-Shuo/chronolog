@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 32e6b38d0cb43b6a992851f02c93407bb04bba17c59e98c5be9228df06ce0f74
+machine_hash: 25d59adc44556dd138234bd57f5c08992c3c9f79c45d02665cfe0bafe8a27f52
 product: cline
 product_name: Cline
 record:
@@ -76,6 +76,8 @@ type: change
 # Commands now run directly in your terminal thanks to VSCode 1.93's new shell…
 
 **Cline** · 2024-09-09 · [[Themes/apps-integrations|Apps and Integrations]] · [Official source](https://github.com/cline/cline/releases/tag/v1.6.0) · from [[Releases/Cline/cline-2024-09-09-v1-6-0-github-174213894-f9d0fda4|v1.6.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -85,9 +87,7 @@ type: change
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="context" -->
-## Also in this release
 
-- [[Changes/Cline/2024-09-09-preview-2024-09-09-16-45-11-https-github-com-user-attachments-assets-9e77780e-a1|!Preview 2024-09-09 16 45…]] · Other changes
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
@@ -100,7 +100,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

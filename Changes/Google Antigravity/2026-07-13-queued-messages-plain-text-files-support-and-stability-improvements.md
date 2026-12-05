@@ -1,24 +1,24 @@
 ---
 card_id: google-antigravity-2026-07-13-a12e75
 date: '2026-07-13'
-description: 'Google Antigravity · 2026-07-13 · Reliability and Performance: Added
-  support for queued messages, settings to configure message execution, a send now
-  option…'
+description: 'Google Antigravity · 2026-07-13 · Interface Experience: Added support
+  for queued messages, settings to configure message execution, a send now option,
+  plain…'
 diffusion:
-  first_in_tracked: '[[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening
-    Projects is now much faster]]'
+  first_in_tracked: '[[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed
+    Sidebar]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 2793
+  lag_days: 2647
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
-  theme: reliability-performance
+  theme: interface-experience
   tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 3154f0d1aecb5bfeb19c16bc125b3aad83f47141ba0ec03f6175bbef8aed866c
+machine_hash: 4094153ee0e453ddac21075f6efd89903ff55c880c603565eea81b6f2e449e3f
 product: google-antigravity
 product_name: Google Antigravity
 record:
@@ -43,18 +43,27 @@ record:
   slug: queued-messages-plain-text-files-support-and-stability-improvements
   source_release: google-antigravity-2026-07-13-rel-hub-2-3-0-3267f493
   source_type: antigravity_changelog
-  theme: reliability-performance
+  theme: interface-experience
+  theme_resolution: evidence-bound-semantic-review-v1
+  theme_review:
+    rationale: Queued-message controls dominate the bundled change; attachments and
+      fixes are secondary.
+    reviewed_on: '2026-11-10'
+    reviewer: Codex · archived-evidence semantic review
+    source_sha256: 891947e9d385c555ef4ae572fb8eb0b8813e5e6642b670105bcf23ddb3d35f39
+    theme: interface-experience
   title: Queued messages, plain text files support, and stability improvements
   type: change
 related_changes:
-- '[[Changes/Raycast/2026-07-09-2-reliability-and-performance-changes-in-raycast-windows-0-68|2
-  Reliability and Performance changes in Raycast windows 0.68]]'
-- '[[Changes/ElevenLabs/2026-07-13-packages|Packages]]'
-- '[[Changes/Google Antigravity/2026-07-13-streamlined-startup-performance-by-optimizing-file-watching-and-the-application|Streamlined
-  startup performance by optimizing file watching and the application…]]'
+- '[[Changes/Lovable/2026-07-10-see-project-status-in-your-browser-tab|See project
+  status in your browser tab]]'
+- '[[Changes/Claude Code/2026-07-11-improved-agent-view-pasting-the-same-text-again-now-expands-the-collapsed-pasted|Improved
+  agent view]]'
+- '[[Changes/Kimi Code/2026-07-12-web-add-workspaces-by-typing-an-absolute-path-directly-in-the-workspace-picker-s|web:
+  Add workspaces by typing an absolute path directly in the workspace picker''s…]]'
 source_release: '[[Releases/Google Antigravity/google-antigravity-2026-07-13-rel-hub-2-3-0-3267f493|google-antigravity-2026-07-13-rel-hub-2-3-0-3267f493]]'
 source_type: antigravity_changelog
-theme: reliability-performance
+theme: interface-experience
 title: Queued messages, plain text files support, and stability improvements
 type: change
 ---
@@ -62,7 +71,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # Queued messages, plain text files support, and stability improvements
 
-**Google Antigravity** · 2026-07-13 · [[Themes/reliability-performance|Reliability and Performance]] · Launch · [Official source](https://antigravity.google/releases?tab=hub&version=2.3.0) · from [[Releases/Google Antigravity/google-antigravity-2026-07-13-rel-hub-2-3-0-3267f493|HUB v2.3.0 — Queued messages, plain text files support, and stability improvements]]
+**Google Antigravity** · 2026-07-13 · [[Themes/interface-experience|Interface Experience]] · Launch · [Official source](https://antigravity.google/releases?tab=hub&version=2.3.0) · from [[Releases/Google Antigravity/google-antigravity-2026-07-13-rel-hub-2-3-0-3267f493|HUB v2.3.0 — Queued messages, plain text files support, and stability improvements]]
+
+Theme classification reviewed: 2026-11-10 · Codex · archived-evidence semantic review. This is not a capability launch-date review.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -82,16 +93,16 @@ type: change
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Reliability and Performance
+## Nearby in Interface Experience
 
-- Earlier: 2026-07-13 · ElevenLabs · [[Changes/ElevenLabs/2026-07-13-packages|Packages]]
-- Later: 2026-07-13 · OpenClaw · [[Changes/OpenClaw/2026-07-13-38-reliability-and-performance-changes-in-v2026-7-1|38 Reliability and Performance changes in v2026.7.1]]
+- Earlier: 2026-07-12 · Kimi Code · [[Changes/Kimi Code/2026-07-12-web-add-workspaces-by-typing-an-absolute-path-directly-in-the-workspace-picker-s|web: Add workspaces by typing an absolute path directly in the workspace picker's…]]
+- Later: 2026-07-13 · OpenClaw · [[Changes/OpenClaw/2026-07-13-64-interface-experience-changes-in-v2026-7-1|64 Interface Experience changes in v2026.7.1]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

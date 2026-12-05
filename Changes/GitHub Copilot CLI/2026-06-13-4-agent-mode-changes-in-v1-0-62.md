@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 427f585bfeaaef193c766d97b94b2ac4d54b1772ad2f61aeb19fb13c45c3d196
+machine_hash: dcb3f8045304974f1259ffa52edad3366b01c740f79ea0d66c9500c537a7809c
 product: github-copilot-cli
 product_name: GitHub Copilot CLI
 record:
@@ -52,11 +52,12 @@ record:
   title: 4 Agent Mode changes in v1.0.62
   type: change
 related_changes:
+- '[[Changes/Kimi Code/2026-06-12-prevent-overlapping-interactive-agent-requests-from-using-the-wrong-active-agent|Prevent
+  overlapping interactive agent requests from using the wrong active agent]]'
 - '[[Changes/Replit/2026-06-12-block-malicious-packages-with-package-firewall|Block
   malicious packages with Package Firewall]]'
 - '[[Changes/Replit/2026-06-12-customize-agent-with-workspace-instructions-and-skills|Customize
   Agent with workspace instructions and skills]]'
-- '[[Changes/Replit/2026-06-12-agent|Agent]]'
 source_release: '[[Releases/GitHub Copilot CLI/github-copilot-cli-2026-06-13-v1-0-62-github-339039020-f6ff7e5e|github-copilot-cli-2026-06-13-v1-0-62-github-339039020-f6ff7e5e]]'
 source_type: github_releases
 theme: agent-mode
@@ -68,6 +69,8 @@ type: change
 # 4 Agent Mode changes in v1.0.62
 
 **GitHub Copilot CLI** · 2026-06-13 · [[Themes/agent-mode|Agent Mode]] · Digest · [Official source](https://github.com/github/copilot-cli/releases/tag/v1.0.62) · from [[Releases/GitHub Copilot CLI/github-copilot-cli-2026-06-13-v1-0-62-github-339039020-f6ff7e5e|1.0.62]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -107,14 +110,14 @@ Source: https://github.com/github/copilot-cli/releases/tag/v1.0.62
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Agent Mode
 
-- Earlier: 2026-06-12 · Replit · [[Changes/Replit/2026-06-12-agent|Agent]]
+- Earlier: 2026-06-12 · Replit · [[Changes/Replit/2026-06-12-customize-agent-with-workspace-instructions-and-skills|Customize Agent with workspace instructions and skills]]
 - Later: 2026-06-15 · Claude Code · [[Changes/Claude Code/2026-06-15-2-agent-mode-changes-in-v2-1-178|2 Agent Mode changes in v2.1.178]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 706010912b137c34a6bb486432d44c4031488c6ea2b36c84c7bcc6154c6c24e6
+machine_hash: 06cd529b6ed41e5a01477942e97ebac973fabf22f908c11dd7f9298a02e8cf0e
 product: runway
 product_name: Runway
 record:
@@ -61,6 +61,8 @@ type: change
 # Support SSO login initiated from IdP
 
 **Runway** · 2024-04-05 · [[Themes/account-access|Account and Access]] · [Official source](https://runway.com/changelog) · from [[Releases/Runway/runway-2024-04-05-2024-04-05-support-sso-login-initiated-from-idp-b5dfedf1|Support SSO login initiated from IdP]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -83,7 +85,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

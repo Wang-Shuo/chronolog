@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 1d30513f7db74037c58e309d1c04db3c48116214c8420677d678d6352071373e
+machine_hash: 6c23c40a3a4d8d24518c77508c53f1f1ca588f38ec749580fc737d1b77850221
 product: chatgpt
 product_name: ChatGPT
 record:
@@ -48,6 +48,13 @@ record:
   source_release: chatgpt-2025-09-29-introducing-instant-checkout-and-the-agentic-commerce-protocol-6ba1bd7e
   source_type: chatgpt_changelog
   theme: agent-mode
+  theme_review:
+    rationale: 'Capability evidence also supports this primary theme: Buy from participating
+      merchants directly in chat through Instant Checkout.'
+    reviewed_on: '2026-11-10'
+    reviewer: Codex · archived-evidence semantic review
+    source_sha256: 159833b0ecb27e450e620fc8c7789a61429c1436875013a6e669700cf04bde25
+    theme: agent-mode
   title: ChatGPT introduces Instant Checkout and the Agentic Commerce Protocol that
     powers…
   type: change
@@ -69,6 +76,8 @@ type: change
 # ChatGPT introduces Instant Checkout and the Agentic Commerce Protocol that powers…
 
 **ChatGPT** · 2025-09-29 · [[Themes/agent-mode|Agent Mode]] · Launch · [Official source](https://help.openai.com/en/articles/6825453-chatgpt-release-notes#introducing-instant-checkout-and-the-agentic-commerce-protocol) · from [[Releases/ChatGPT/chatgpt-2025-09-29-introducing-instant-checkout-and-the-agentic-commerce-protocol-6ba1bd7e|Introducing Instant Checkout and the Agentic Commerce Protocol]]
+
+Theme classification reviewed: 2026-11-10 · Codex · archived-evidence semantic review. This is not a capability launch-date review.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -93,7 +102,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

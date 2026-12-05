@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: c3ee8c32dfafc55727fe4f8e20a66d366bd0bfe00d1139c678026dcc13d89a72
+machine_hash: 7dc8a0099641b0820e34f0ae8d283ce9408afd831a7e7fc206198c9b6395a28f
 product: wispr-flow
 product_name: Wispr Flow
 record:
@@ -82,6 +82,8 @@ type: change
 # Meet Canto, our first speech model (All platforms)
 
 **Wispr Flow** · 2026-09-17 · [[Themes/model-support|Model Support]] · Launch · [Official source](https://wisprflow.ai/whats-new#september-17-2026-meet-canto) · from [[Releases/Wispr Flow/wispr-flow-2026-09-17-2026-09-17-90228cca|Wispr Flow updates — 2026-09-17]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -114,7 +116,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

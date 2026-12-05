@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: efebba420638a11c06d4216c3e577f16ec89c253996abfae01682348d480466a
+machine_hash: c0754f2b98df7318a887732b44521011299d6ed4ccf0b9cbc121645aa956865c
 product: replit
 product_name: Replit
 record:
@@ -48,7 +48,7 @@ record:
   title: 'New connector: Todoist'
   type: change
 related_changes:
-- '[[Changes/ElevenLabs/2025-11-21-sdk-releases|SDK Releases]]'
+- '[[Changes/ElevenLabs/2025-11-21-packages|Packages]]'
 - '[[Changes/Replit/2025-11-21-enterprise-data-warehouse-connectors|Enterprise data
   warehouse connectors]]'
 - '[[Changes/Replit/2025-11-21-enhanced-atlassian-connectors|Enhanced Atlassian connectors]]'
@@ -63,6 +63,8 @@ type: change
 # New connector: Todoist
 
 **Replit** · 2025-11-21 · [[Themes/apps-integrations|Apps and Integrations]] · Launch · [Official source](https://docs.replit.com/updates/2025/11/21/changelog) · from [[Releases/Replit/replit-2025-11-21-2025-11-21-d3d6b6ca|Replit updates — 2025-11-21]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -88,14 +90,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Apps and Integrations
 
-- Earlier: 2025-11-21 · ElevenLabs · [[Changes/ElevenLabs/2025-11-21-sdk-releases|SDK Releases]]
+- Earlier: 2025-11-21 · ElevenLabs · [[Changes/ElevenLabs/2025-11-21-packages|Packages]]
 - Later: 2025-11-21 · Windsurf · [[Changes/Windsurf/2025-11-21-mcp-servers|MCP Servers]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

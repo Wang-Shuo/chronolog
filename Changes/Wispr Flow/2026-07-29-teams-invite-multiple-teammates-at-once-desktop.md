@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: f0022ffdb27da0f888a9f203c64c6ab725287beabf02a221e865a48f9431b78d
+machine_hash: df34faca43fb23a8a9fb651dccf8ef6e1717b7b94434c13eac0afb330e119760
 product: wispr-flow
 product_name: Wispr Flow
 record:
@@ -65,6 +65,8 @@ type: change
 # Teams: Invite multiple teammates at once (Desktop)
 
 **Wispr Flow** · 2026-07-29 · [[Themes/enterprise-admin|Enterprise and Administration]] · Launch · [Official source](https://wisprflow.ai/whats-new#july-29-2026) · from [[Releases/Wispr Flow/wispr-flow-2026-07-29-2026-07-29-599fab6b|Wispr Flow updates — 2026-07-29]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -90,7 +92,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
+- Earliest classified record in the tracked set (unreviewed): 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -7,7 +7,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: b9a0cf12047845f887d30a825ed55b70d53afdefee742f9612d65a15580a7401
+machine_hash: 28d41d9cb4c5e24a8c6660119c567ca9606da3ac958e2e802ca2f1262133c3f7
 product: raycast
 product_name: Raycast
 record:
@@ -66,7 +66,7 @@ Source: https://www.raycast.com/changelog/macos-v1/1-4-0
 
 - [[Changes/Raycast/2020-12-10-calendar-select-first-upcoming-meeting-in-my-schedule-command|Calendar: Select first upcoming meeting in My Schedule command]] · Automation and Scheduling
 - [[Changes/Raycast/2020-12-10-performance-general-improvements-to-make-the-app-snappier|Performance : General improvements to make the app snappier]] · Reliability and Performance
-- [[Changes/Raycast/2020-12-10-root-search-results-with-aliases-set-are-downranked-when-the-alias-is-not-matche|Root Search : Results with aliases set are downranked when the alias is not matched]] · Search and Browsing
+- [[Changes/Raycast/2020-12-10-root-search-results-with-aliases-set-are-downranked-when-the-alias-is-not-matche|Root Search : Results with aliases set are downranked when the alias is not matched]] · Interface Experience
 - [[Changes/Raycast/2020-12-10-shortcuts-you-can-now-assign-aliases-and-hotkeys-to-apps-and-system-preferences|Shortcuts: You can now assign aliases and hotkeys to apps and system preferences]] · Apps and Integrations
 <!-- chronolog:end -->
 

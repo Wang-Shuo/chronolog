@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: b6387a5b7b872ef96b160c675b8401571903a80e424e0185881b6b8629b1d323
+machine_hash: e40a283868642ad154515b095968840bd59e03e17f090f906dc5ec36086ff0f4
 product: suno
 product_name: Suno
 record:
@@ -65,6 +65,8 @@ type: change
 # Auto-stretch for Added Audio
 
 **Suno** · 2026-10-29 · [[Themes/voice|Voice and Audio]] · Launch · [Official source](https://suno.com/release-notes/more-studio-updates-oct26) · from [[Releases/Suno/suno-2026-10-29-e-more-studio-updates-oct26-37e23464|Suno Studio Updates, Shaped by your Feedback]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -90,7 +92,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

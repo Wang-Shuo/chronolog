@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 01936437e143ec703abe603d5773f38637fffe2c86d1b6934146679880c3763b
+machine_hash: 91e64fd4706e3eaa8119baa94a61084df1721cb535aa214089c79ec50195168f
 product: suno
 product_name: Suno
 record:
@@ -39,12 +39,12 @@ record:
   title: Browse your library
   type: change
 related_changes:
+- '[[Changes/Open WebUI/2026-05-09-5-search-and-browsing-changes-in-v0-9-3|5 Search
+  and Browsing changes in v0.9.3]]'
 - '[[Changes/OpenCode/2026-05-09-core-limited-openai-deep-research-models-to-the-reasoning-level-they-actually-su|Core
   Limited OpenAI deep research models to the reasoning level they actually support]]'
 - '[[Changes/Raycast/2026-05-12-2-search-and-browsing-changes-in-raycast-windows-0-58|2
   Search and Browsing changes in Raycast windows 0.58]]'
-- '[[Changes/Raycast/2026-05-12-root-search-simplified-file-browsing-ux-by-automatically-moving-into-file-search|Root
-  Search : Simplified file browsing UX by automatically moving into File Search]]'
 source_release: '[[Releases/Suno/suno-2026-05-13-e-android-auto-and-carplay-integration-d4563416|suno-2026-05-13-e-android-auto-and-carplay-integration-d4563416]]'
 source_type: suno_changelog
 theme: search-browsing
@@ -56,6 +56,8 @@ type: change
 # Browse your library
 
 **Suno** · 2026-05-13 · [[Themes/search-browsing|Search and Browsing]] · [Official source](https://suno.com/release-notes/android-auto-and-carplay-integration) · from [[Releases/Suno/suno-2026-05-13-e-android-auto-and-carplay-integration-d4563416|Android Auto and CarPlay Integration]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -74,14 +76,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Search and Browsing
 
-- Earlier: 2026-05-12 · Raycast · [[Changes/Raycast/2026-05-12-root-search-simplified-file-browsing-ux-by-automatically-moving-into-file-search|Root Search : Simplified file browsing UX by automatically moving into File Search]]
+- Earlier: 2026-05-12 · Raycast · [[Changes/Raycast/2026-05-12-2-search-and-browsing-changes-in-raycast-windows-0-58|2 Search and Browsing changes in Raycast windows 0.58]]
 - Later: 2026-05-14 · Krea · [[Changes/Krea/2026-05-14-a-new-gallery-feed|A new gallery feed]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-05-28 · Descript · [[Changes/Descript/2020-05-28-added-ability-to-batch-delete-ignore-search-results|Added ability to batch delete/ignore search results]]
+- Earliest classified record in the tracked set (unreviewed): 2020-05-28 · Descript · [[Changes/Descript/2020-05-28-added-ability-to-batch-delete-ignore-search-results|Added ability to batch delete/ignore search results]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

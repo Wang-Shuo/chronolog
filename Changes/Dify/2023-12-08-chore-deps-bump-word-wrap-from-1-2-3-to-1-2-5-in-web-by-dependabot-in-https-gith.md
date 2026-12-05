@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 1d4df4486f7033aaef9f03a323169d32cf4e32af8b0ab73f3a4c196e7137f760
+machine_hash: 20738ef99ea2bca34e2699ecf36c80385e443674948706e019516f1aad60f591
 product: dify
 product_name: Dify
 record:
@@ -43,10 +43,9 @@ record:
   title: 'chore(deps): bump word-wrap from 1.2.3 to 1.2.5 in /web'
   type: change
 related_changes:
-- '[[Changes/Cursor/2023-11-30-more-reliable-copilot-changes-less-flashing-better-highlighting-of-what-s-new|More
-  reliable Copilot++ changes: less flashing, better highlighting of what''s new]]'
 - '[[Changes/Cursor/2023-12-02-running-cmd-enter-on-followups-should-result-in-much-better-codebase-results|Smarter
   Followups]]'
+- '[[Changes/Descript/2023-12-05-general-updates|General Updates]]'
 - '[[Changes/Descript/2023-12-06-sometimes-you-need-a-few-sometimes-you-need-a-few-tries-before-sometimes-you-nee|New
   AI Action: Remove Retakes]]'
 source_release: '[[Releases/Dify/dify-2023-12-08-0-3-33-github-133127964-bf22df9f|dify-2023-12-08-0-3-33-github-133127964-bf22df9f]]'
@@ -60,6 +59,8 @@ type: change
 # chore(deps): bump word-wrap from 1.2.3 to 1.2.5 in /web
 
 **Dify** · 2023-12-08 · [[Themes/editor-experience|Editor Experience]] · [Official source](https://github.com/langgenius/dify/releases/tag/0.3.33) · from [[Releases/Dify/dify-2023-12-08-0-3-33-github-133127964-bf22df9f|v0.3.33]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,7 +88,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

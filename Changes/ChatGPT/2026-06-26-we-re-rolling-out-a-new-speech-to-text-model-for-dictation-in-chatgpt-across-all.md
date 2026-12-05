@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 85f5539bc3f9c56e378d186d03a554e21650849fac92caf28caf7a896518a0b2
+machine_hash: 472d717321b935f49056e4aa74d203ad3e476c15fa9ee1755c717a1bf5d38c5d
 product: chatgpt
 product_name: ChatGPT
 record:
@@ -90,6 +90,8 @@ type: change
 # Improved dictation in ChatGPT
 
 **ChatGPT** · 2026-06-26 · [[Themes/voice|Voice and Audio]] · [Official source](https://help.openai.com/en/articles/6825453-chatgpt-release-notes#improved-dictation-in-chatgpt) · from [[Releases/ChatGPT/chatgpt-2026-06-26-improved-dictation-in-chatgpt-19d2c1ea|Improved dictation in ChatGPT]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -112,7 +114,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 6b8108a775ba0a71b7e90fb59279eb5a519f8f566214f824d69646043fd842db
+machine_hash: 3d6175510410d0be5bd79f355319f123898d2c4f33dd1ecd1c666e276f1efd40
 product: heygen
 product_name: HeyGen
 record:
@@ -65,6 +65,8 @@ type: change
 # Keep one consistent sound with Exact Mode
 
 **HeyGen** · 2026-10-14 · [[Themes/voice|Voice and Audio]] · Launch · [Official source](https://heygen.noticeable.news/publications/introducing-heygen-voice) · from [[Releases/HeyGen/heygen-2026-10-14-https-heygen-noticeable-news-publications-introducing-heygen-voi-45e0f458|Introducing HeyGen Voice]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -77,7 +79,7 @@ type: change
 ## Also in this release
 
 - [[Changes/HeyGen/2026-10-14-create-your-voice-from-a-short-recording|Create your voice from a short recording]] · Voice and Audio
-- [[Changes/HeyGen/2026-10-14-heygen-voice-is-our-new-voice-model-and-the-first-built-to-adapt-to-video-it-ran|HeyGen Voice is our new voice model, and the first built to adapt to video]] · Voice and Audio
+- [[Changes/HeyGen/2026-10-14-heygen-voice-is-our-new-voice-model-and-the-first-built-to-adapt-to-video-it-ran|HeyGen Voice is our new voice model, and the first built to adapt to video]] · Model Support
 - [[Changes/HeyGen/2026-10-14-match-your-voice-to-the-scene-with-adaptive-mode|Match your voice to the scene with Adaptive Mode]] · Voice and Audio
 - [[Changes/HeyGen/2026-10-14-go-further-with-professional-voice-clone|Go further with Professional Voice Clone]] · Voice and Audio
 - [[Changes/HeyGen/2026-10-14-use-your-voice-in-other-languages|Use your voice in other languages]] · Voice and Audio
@@ -95,7 +97,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

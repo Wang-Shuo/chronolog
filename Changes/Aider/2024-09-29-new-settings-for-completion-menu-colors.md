@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: c387e12155af6456922b3792e67e4de8eec4d1c563cf2ffc78bba5ff2710c3d8
+machine_hash: 35280f913c8d42756f9c9da6631fbca76755bc96e2927c3e522f9d6ba8b1e124
 product: aider
 product_name: Aider
 record:
@@ -69,6 +69,8 @@ type: change
 # New settings for completion menu colors
 
 **Aider** · 2024-09-29 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://github.com/Aider-AI/aider/releases/tag/v0.58.0) · from [[Releases/Aider/aider-2024-09-29-v0-58-0-github-177475417-38cf7d0f|Aider v0.58.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -96,7 +98,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

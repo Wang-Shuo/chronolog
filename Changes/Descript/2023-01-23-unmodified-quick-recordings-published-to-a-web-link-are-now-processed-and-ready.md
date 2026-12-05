@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: fcfdd3a3ad3c6beb3461c0260385a43b84b060745b0e7bcb6beec7103afd1fc4
+machine_hash: 7a7e47d8c1d26deb610e1806a399088eada17105fe8f0548b5b7f0650f473537
 product: descript
 product_name: Descript
 record:
@@ -44,11 +44,12 @@ record:
     ready…
   type: change
 related_changes:
-- '[[Changes/Raycast/2022-09-28-improved-calculator|Improved Calculator]]'
 - '[[Changes/Descript/2022-11-12-note-windows-7-reached-end-of-life-status-eol-unsupported-by-microsoft-on-januar|Note:
   Windows 7 reached "end of life" status (EOL / unsupported) by Microsoft…]]'
 - '[[Changes/ChatGPT/2022-12-15-general-performance-among-other-improvements-users-will-notice-that-chatgpt-is-n|General
   performance: Among other improvements, users will notice that ChatGPT is now…]]'
+- '[[Changes/Notion/2022-12-15-always-open-links-in-your-desktop-app|Always open links
+  in your desktop app]]'
 source_release: '[[Releases/Descript/descript-2023-01-23-63cef435b90bf20af9838137-7aa64b2a|descript-2023-01-23-63cef435b90bf20af9838137-7aa64b2a]]'
 source_type: canny_changelog
 theme: reliability-performance
@@ -60,6 +61,8 @@ type: change
 # Unmodified quick recordings published to a web link are now processed and ready…
 
 **Descript** · 2023-01-23 · [[Themes/reliability-performance|Reliability and Performance]] · [Official source](https://feedback.descript.com/changelog/version-56-release) · from [[Releases/Descript/descript-2023-01-23-63cef435b90bf20af9838137-7aa64b2a|Version 56 Release]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -72,7 +75,7 @@ type: change
 ## Also in this release
 
 - [[Changes/Descript/2023-01-23-made-it-easier-to-apply-changes-from-one-scene-to-all-scenes-that-a-layer-spans|Made it easier to apply changes from one scene to all scenes that a layer spans]] · Interface Experience
-- [[Changes/Descript/2023-01-23-moved-how-you-enable-audio-only-multitrack-recording-the-recorder-previously-had|Moved how you enable audio-only multitrack recording]] · Voice and Audio
+- [[Changes/Descript/2023-01-23-moved-how-you-enable-audio-only-multitrack-recording-the-recorder-previously-had|Moved how you enable audio-only multitrack recording]] · Interface Experience
 - [[Changes/Descript/2023-01-23-improved-the-audio-recorder-stability-in-descript|Improved the audio recorder stability in Descript]] · Voice and Audio
 - [[Changes/Descript/2023-01-23-added-the-ability-to-record-computer-audio-on-windows|Added the ability to record computer audio on Windows]] · Voice and Audio
 <!-- chronolog:end -->
@@ -80,14 +83,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Reliability and Performance
 
-- Earlier: 2022-12-15 · ChatGPT · [[Changes/ChatGPT/2022-12-15-general-performance-among-other-improvements-users-will-notice-that-chatgpt-is-n|General performance: Among other improvements, users will notice that ChatGPT is now…]]
+- Earlier: 2022-12-15 · Notion · [[Changes/Notion/2022-12-15-always-open-links-in-your-desktop-app|Always open links in your desktop app]]
 - Later: 2023-02-06 · Descript · [[Changes/Descript/2023-02-06-drive-view-load-time-is-now-6x-faster-in-the-app-and-12x-faster-on-the-web|Drive View load time is now 6x faster in the app and 12x faster on the web]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

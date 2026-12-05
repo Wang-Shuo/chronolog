@@ -1,23 +1,23 @@
 ---
 card_id: google-antigravity-2026-03-25-6ab61a
 date: '2026-03-25'
-description: 'Google Antigravity · 2026-03-25 · Model Support: Added support for reading
-  rules from AGENTS.md in addition to GEMINI.md'
+description: 'Google Antigravity · 2026-03-25 · Projects and Workspaces: Added support
+  for reading rules from AGENTS.md in addition to GEMINI.md'
 diffusion:
-  first_in_tracked: '[[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We
-    made more improvements to the ChatGPT model!]]'
+  first_in_tracked: '[[Changes/ChatGPT/2022-12-15-conversation-history-you-ll-soon-be-able-to-view-past-conversations-with-chatgpt|Conversation
+    history: You’ll soon be able to view past conversations with ChatGPT…]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 1171
+  lag_days: 1196
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
-  theme: model-support
+  theme: projects-workspaces
   tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 5f7171af487de5c4083a3cc1a1307d1cc37e169d8063aa8caaa85363119c7471
+machine_hash: bd51757a2ba62320526d109df40edc4229157d549c10c6fadcdf5239c246de47
 product: google-antigravity
 product_name: Google Antigravity
 record:
@@ -39,28 +39,26 @@ record:
   slug: added-support-for-reading-rules-from-agents-md-in-addition-to-gemini-md
   source_release: google-antigravity-2026-03-25-rel-ide-1-21-6-f3a90048
   source_type: antigravity_changelog
-  theme: model-support
-  theme_matches:
-  - matched_terms:
-    - agents
-    score: 50
-    theme: agent-mode
-  - matched_terms:
-    - gemini
-    score: 50
-    theme: model-support
-  theme_resolution: manual-semantic-rule-v2
+  theme: projects-workspaces
+  theme_resolution: evidence-bound-semantic-review-v1
+  theme_review:
+    rationale: Repository instruction files are loaded; GEMINI.md is not a model announcement.
+    reviewed_on: '2026-11-10'
+    reviewer: Codex · archived-evidence semantic review
+    source_sha256: 879bbe954aa5a026599c94ca456c64ce4ae967641a332ff72b0399cd1aaf816b
+    theme: projects-workspaces
   title: Added support for reading rules from AGENTS.md in addition to GEMINI.md
   type: change
 related_changes:
-- '[[Changes/ElevenLabs/2026-03-23-new-schemas|New Schemas]]'
-- '[[Changes/GitHub Copilot CLI/2026-03-23-ensure-models-appear-in-picker-correctly-display-model-names-where-possible|Ensure
-  models appear in picker correctly, display model names where possible]]'
-- '[[Changes/Gemini CLI/2026-03-24-7-model-support-changes-in-v0-35-0|7 Model Support
-  changes in v0.35.0]]'
+- '[[Changes/Claude Code/2026-03-14-added-n-name-name-cli-flag-to-set-a-display-name-for-the-session-at-startup|Added
+  -n / --name name CLI flag to set a display name for the session at startup]]'
+- '[[Changes/GitHub Copilot CLI/2026-03-17-session-resume-no-longer-fails-with-session-file-is-corrupted-for-sessions-creat|Session
+  resume no longer fails with ''Session file is corrupted'' for sessions created…]]'
+- '[[Changes/GitHub Copilot CLI/2026-03-20-session-history-is-no-longer-lost-when-exiting-via-quit-ctrl-c-or-restart|Session
+  history is no longer lost when exiting via /quit, Ctrl+C, or restart]]'
 source_release: '[[Releases/Google Antigravity/google-antigravity-2026-03-25-rel-ide-1-21-6-f3a90048|google-antigravity-2026-03-25-rel-ide-1-21-6-f3a90048]]'
 source_type: antigravity_changelog
-theme: model-support
+theme: projects-workspaces
 title: Added support for reading rules from AGENTS.md in addition to GEMINI.md
 type: change
 ---
@@ -68,7 +66,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # Added support for reading rules from AGENTS.md in addition to GEMINI.md
 
-**Google Antigravity** · 2026-03-25 · [[Themes/model-support|Model Support]] · [Official source](https://antigravity.google/releases?tab=ide&version=1.21.6) · from [[Releases/Google Antigravity/google-antigravity-2026-03-25-rel-ide-1-21-6-f3a90048|IDE v1.21.6 — Linux Sandboxing and MCP Improvements]]
+**Google Antigravity** · 2026-03-25 · [[Themes/projects-workspaces|Projects and Workspaces]] · [Official source](https://antigravity.google/releases?tab=ide&version=1.21.6) · from [[Releases/Google Antigravity/google-antigravity-2026-03-25-rel-ide-1-21-6-f3a90048|IDE v1.21.6 — Linux Sandboxing and MCP Improvements]]
+
+Theme classification reviewed: 2026-11-10 · Codex · archived-evidence semantic review. This is not a capability launch-date review.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -88,16 +88,16 @@ type: change
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Model Support
+## Nearby in Projects and Workspaces
 
-- Earlier: 2026-03-24 · Gemini CLI · [[Changes/Gemini CLI/2026-03-24-7-model-support-changes-in-v0-35-0|7 Model Support changes in v0.35.0]]
-- Later: 2026-03-25 · Ollama · [[Changes/Ollama/2026-03-25-if-you-have-ollama-installed-any-local-or-cloud-model-from-ollama-can-be-selecte|If you have Ollama installed, any local or cloud model from Ollama can be selected…]]
+- Earlier: 2026-03-20 · GitHub Copilot CLI · [[Changes/GitHub Copilot CLI/2026-03-20-session-history-is-no-longer-lost-when-exiting-via-quit-ctrl-c-or-restart|Session history is no longer lost when exiting via /quit, Ctrl+C, or restart]]
+- Later: 2026-03-26 · Codex CLI · [[Changes/Codex CLI/2026-03-26-14945-feat-tui-restore-composer-history-in-app-server-tui-fcoury|♯14945 feat(tui): restore composer history in app-server tui @fcoury]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2022-12-15 · ChatGPT · [[Changes/ChatGPT/2022-12-15-conversation-history-you-ll-soon-be-able-to-view-past-conversations-with-chatgpt|Conversation history: You’ll soon be able to view past conversations with ChatGPT…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

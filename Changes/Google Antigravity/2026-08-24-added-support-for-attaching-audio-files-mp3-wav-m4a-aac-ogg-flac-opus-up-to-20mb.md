@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 4549e5467f6913768a0a7a027b2411e4ae3563168a623f72cd1366923170384b
+machine_hash: 4fa42e6c42d1ad3d0c7ff78ee70bd4d343ba805f3f50d4d6603e101672b5effb
 product: google-antigravity
 product_name: Google Antigravity
 record:
@@ -78,6 +78,8 @@ type: change
 # Added support for attaching audio files (MP3, WAV, M4A, AAC, OGG, FLAC, OPUS) up…
 
 **Google Antigravity** · 2026-08-24 · [[Themes/model-support|Model Support]] · [Official source](https://antigravity.google/releases?tab=hub&version=2.10.0) · from [[Releases/Google Antigravity/google-antigravity-2026-08-24-rel-hub-2-10-0-bac68ed9|HUB v2.10.0 — Embedded Terminals, Git Version Control, and Audio Attachments]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -108,7 +110,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 82ba455c8f8e625eb8ec31838c83bfc41b69eb66e7abbbf379a63b32b3df8695
+machine_hash: 6cdd7bed557e49bfd7a8975162da55794252c371b1b7a03d6d017c53877d3c8b
 product: notion
 product_name: Notion
 record:
@@ -61,6 +61,8 @@ type: change
 # The current block type is now indicated with a checkmark in the “Turn into” menu
 
 **Notion** · 2022-02-08 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://www.notion.com/releases/2022-02-08) · from [[Releases/Notion/notion-2022-02-08-https-www-notion-com-releases-2022-02-08-786c2af6|New database permissions 🔒]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -88,7 +90,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

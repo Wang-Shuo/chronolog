@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: expansion
-machine_hash: adfc7f13f977ad1edb44718a51c610748cb6f5ff43739b281c3aeefcc3cfd649
+machine_hash: 2c77f88f1dc4be5966ffb1111308f3d794df3a9d8f99f879f4ff45f89f2b77c1
 product: claude-code
 product_name: Claude Code
 record:
@@ -71,6 +71,8 @@ type: change
 # Auto mode is now available on Bedrock, Vertex, and Foundry for Opus 4.7 and Opus 4.8
 
 **Claude Code** · 2026-05-30 · [[Themes/model-support|Model Support]] · Expansion · [Official source](https://github.com/anthropics/claude-code/releases/tag/v2.1.158) · from [[Releases/Claude Code/claude-code-2026-05-30-v2-1-158-github-331845855-ec9308fc|v2.1.158]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -93,7 +95,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 9c0d6edf0c8c5a0764f7b09c8b8c94bcdb47f82544ec9330473d39e1f66ab055
+machine_hash: cf0c4d11816c92e0a3df93e1a64cb4109c61a7961297df53c70bb6fa4e1622df
 product: notion
 product_name: Notion
 record:
@@ -63,6 +63,8 @@ type: change
 # Perfect for every new hire
 
 **Notion** · 2023-11-14 · [[Themes/interface-experience|Interface Experience]] · Launch · [Official source](https://www.notion.com/releases/2023-11-14) · from [[Releases/Notion/notion-2023-11-14-https-www-notion-com-releases-2023-11-14-a3f76103|Notion 2.35: Introducing Q&A by Notion AI (now in beta)]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,7 +89,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

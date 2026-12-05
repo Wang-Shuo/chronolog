@@ -1,0 +1,17 @@
+{
+  "original_source_records_checked": 21692,
+  "source_identity_and_quotes_preserved": true,
+  "tracked_archive_paths_preserved": true,
+  "source_coverage_unchanged": true,
+  "active_releases": 6008,
+  "active_cards": 21587,
+  "retired_original_cards": 105,
+  "pending_extraction_review": 2834,
+  "semantic_decisions": 442,
+  "active_reviewed_classifications": 419,
+  "capability_reviews": {
+    "pricing-model": 12,
+    "agent-mode": 13
+  },
+  "errors": []
+}

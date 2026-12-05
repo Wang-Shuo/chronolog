@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 0d8ad8917c1e962f34807f6f5690fd1fd232dce69e83e7a33276d4c6e3606d90
+machine_hash: 2e8985283c2dfcfd6d72dba501afbd4a39cad38cc8b5b3c66d588a49bf103b17
 product: krea
 product_name: Krea
 record:
@@ -73,6 +73,8 @@ type: change
 # GPT Image 2.5 Flare and GPT Image 2.5 Sunburst
 
 **Krea** · 2026-09-09 · [[Themes/image-generation|Image Generation]] · Launch · [Official source](https://www.krea.ai/docs/changelog) · from [[Releases/Krea/krea-2026-09-09-2026-09-09-elements-in-seedance-studio-gpt-image-2-5-models-mini-abc5ae0d|Elements in Seedance Studio, GPT Image 2.5 models, MiniMax H3 Max Turbo with native 1080p, postpaid invoicing, and Kling retirements]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -105,7 +107,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-06-26 · Descript · [[Changes/Descript/2023-06-26-text-to-image-generation|Text-to-image generation]]
+- Earliest classified record in the tracked set (unreviewed): 2023-06-26 · Descript · [[Changes/Descript/2023-06-26-text-to-image-generation|Text-to-image generation]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

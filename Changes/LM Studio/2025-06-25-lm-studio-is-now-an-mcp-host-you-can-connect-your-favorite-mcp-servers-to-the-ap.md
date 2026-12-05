@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 3dc257d88eb50329c391834f47302894c85076114b2863ff4c4b9dec35f2a70f
+machine_hash: 8a2978e5a68fc0e038584b39e63f188970004e26df94c0c65a859062fa25addd
 product: lm-studio
 product_name: LM Studio
 record:
@@ -53,8 +53,7 @@ record:
   title: '**LM Studio is now an MCP host!** You can connect your favorite MCP servers…'
   type: change
 related_changes:
-- '[[Changes/Raycast/2025-06-20-extensions-we-have-added-a-load-of-new-extensions-including-linear-github-notion|Extensions:
-  We have added a load of new extensions, including Linear, Github…]]'
+- '[[Changes/ElevenLabs/2025-06-23-tools-migration|Tools migration]]'
 - '[[Changes/ChatGPT/2025-06-24-pro-users-are-now-able-to-use-chat-search-connectors-in-addition-to-deep-researc-9d5a85|Chat
   search connectors (Pro)]]'
 - '[[Changes/Dify/2025-06-25-11-apps-and-integrations-changes-in-1-5-0|11 Apps and
@@ -70,6 +69,8 @@ type: change
 # **LM Studio is now an MCP host!** You can connect your favorite MCP servers…
 
 **LM Studio** · 2025-06-25 · [[Themes/apps-integrations|Apps and Integrations]] · [Official source](https://lmstudio.ai/changelog/lmstudio/lmstudio-v0.3.17) · from [[Releases/LM Studio/lm-studio-2025-06-25-0-3-17-d6975d83|LM Studio 0.3.17]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -100,7 +101,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

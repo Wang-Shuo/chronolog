@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: fd7eb71b069fb63161871de8976eba6ef8ee990f5bde8aadb117fa93715584ec
+machine_hash: 6452606a2e6d23a39c5f586633276d29af2f4d17c9394f9f99750589accfead0
 product: raycast
 product_name: Raycast
 record:
@@ -51,8 +51,8 @@ record:
     Others…'
   type: change
 related_changes:
-- '[[Changes/Lovable/2026-09-11-connect-other-mcp-clients-to-the-lovable-mcp-server|Connect
-  other MCP clients to the Lovable MCP server]]'
+- '[[Changes/Lovable/2026-09-11-get-a-warning-when-another-lovable-project-already-uses-your-supabase-project|Get
+  a warning when another Lovable project already uses your Supabase project]]'
 - '[[Changes/OpenClaw/2026-09-11-22-apps-and-integrations-changes-in-v2026-9-4|22
   Apps and Integrations changes in v2026.9.4]]'
 - '[[Changes/OpenClaw/2026-09-11-you-can-now-search-installed-and-available-plugins-together-browse-by-purpose-an|Search
@@ -69,6 +69,8 @@ type: change
 # Window Management : Custom layouts have a new Other Windows option: Minimize Others…
 
 **Raycast** · 2026-09-11 · [[Themes/apps-integrations|Apps and Integrations]] · [Official source](https://www.raycast.com/changelog/windows/2-3) · from [[Releases/Raycast/raycast-2026-09-11-windows-2-3-dbd3d8f1|Raycast windows 2.3]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -105,7 +107,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

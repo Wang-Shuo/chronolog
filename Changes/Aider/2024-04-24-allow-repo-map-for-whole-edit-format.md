@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 3d36f899b3c6f5a5177059445cb1dfbb4a1b936c3f73d9956c966dbb8785bdd7
+machine_hash: b9eec4b7ffbb9b340fa925d6cc9bd9d4e2ad6aab586b01932a9ee02a510347a7
 product: aider
 product_name: Aider
 record:
@@ -41,11 +41,11 @@ record:
   title: Allow repo map for "whole" edit format
   type: change
 related_changes:
+- '[[Changes/Cursor/2024-04-12-copilot-ux-suggestion-previews-now-have-syntax-highlighting-which-we-find-makes|Copilot++
+  UX: Suggestion previews now have syntax highlighting, which we find makes…]]'
 - '[[Changes/Suno/2024-04-12-2-click-edit-profile|2️⃣ Click Edit Profile]]'
 - '[[Changes/Dify/2024-04-16-3-editor-experience-changes-in-0-6-3|3 Editor Experience
   changes in 0.6.3]]'
-- '[[Changes/Superwhisper/2024-04-19-rename-speakers-tab-to-segments|Rename speakers
-  tab to Segments]]'
 source_release: '[[Releases/Aider/aider-2024-04-24-v0-30-0-github-152501578-f64b607d|aider-2024-04-24-v0-30-0-github-152501578-f64b607d]]'
 source_type: github_releases
 theme: editor-experience
@@ -57,6 +57,8 @@ type: change
 # Allow repo map for "whole" edit format
 
 **Aider** · 2024-04-24 · [[Themes/editor-experience|Editor Experience]] · [Official source](https://github.com/Aider-AI/aider/releases/tag/v0.30.0) · from [[Releases/Aider/aider-2024-04-24-v0-30-0-github-152501578-f64b607d|v0.30.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -74,14 +76,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Editor Experience
 
-- Earlier: 2024-04-19 · Superwhisper · [[Changes/Superwhisper/2024-04-19-rename-speakers-tab-to-segments|Rename speakers tab to Segments]]
+- Earlier: 2024-04-16 · Dify · [[Changes/Dify/2024-04-16-3-editor-experience-changes-in-0-6-3|3 Editor Experience changes in 0.6.3]]
 - Later: 2024-04-24 · Open WebUI · [[Changes/Open WebUI/2024-04-24-filereader-optimization-implemented-filereader-initialization-per-image-in-multi|📜 FileReader Optimization]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

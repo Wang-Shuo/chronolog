@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 34bf3d87f8b2a8abc90303a8bf06a2027342c56d9d7acd7cd95d96846b5faf92
+machine_hash: 8f501644738c433acf8cddf6cb8191b9643b7296bcc4547c14c7e7f5f5598af7
 product: raycast
 product_name: Raycast
 record:
@@ -41,12 +41,12 @@ record:
   title: 'UI : Aligned date picker icon/indicator treatment with other selects'
   type: change
 related_changes:
-- '[[Changes/Raycast/2026-07-02-ai-added-support-to-search-for-providers-in-model-picker|AI:
-  Added support to search for providers in model picker]]'
-- '[[Changes/Claude Code/2026-07-03-changed-askuserquestion-dialogs-to-no-longer-auto-continue-by-default-opt-into-a|Changed
-  AskUserQuestion dialogs to no longer auto-continue by default]]'
 - '[[Changes/Raycast/2026-07-03-ui-aligned-date-picker-icon-indicator-treatment-with-other-selects|UI
   : Aligned date picker icon/indicator treatment with other selects]]'
+- '[[Changes/Raycast/2026-07-03-file-search-can-now-help-you-find-files-by-their-text-contents-662015|File
+  Search can now help you find files by their text contents]]'
+- '[[Changes/Raycast/2026-07-03-file-search-you-can-now-search-contents-of-text-documents-from-within-file-searc-8dbcea|File
+  Search : You can now search contents of text documents from within File Search…]]'
 source_release: '[[Releases/Raycast/raycast-2026-07-03-macos-0-67-dd0a157a|raycast-2026-07-03-macos-0-67-dd0a157a]]'
 source_type: raycast_changelog
 theme: interface-experience
@@ -58,6 +58,8 @@ type: change
 # UI : Aligned date picker icon/indicator treatment with other selects
 
 **Raycast** · 2026-07-03 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://www.raycast.com/changelog/macos/0-67) · from [[Releases/Raycast/raycast-2026-07-03-macos-0-67-dd0a157a|Raycast macos 0.67]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -69,8 +71,8 @@ type: change
 <!-- chronolog:begin region="context" -->
 ## Also in this release
 
-- [[Changes/Raycast/2026-07-03-file-search-you-can-now-search-contents-of-text-documents-from-within-file-searc|File Search : You can now search contents of text documents from within File Search…]] · Files and Data
-- [[Changes/Raycast/2026-07-03-file-search-can-now-help-you-find-files-by-their-text-contents|File Search can now help you find files by their text contents]] · Files and Data
+- [[Changes/Raycast/2026-07-03-file-search-you-can-now-search-contents-of-text-documents-from-within-file-searc|File Search : You can now search contents of text documents from within File Search…]] · Interface Experience
+- [[Changes/Raycast/2026-07-03-file-search-can-now-help-you-find-files-by-their-text-contents|File Search can now help you find files by their text contents]] · Interface Experience
 - [[Changes/Raycast/2026-07-03-file-search-new-file-search-index-backend-which-should-improve-indexing-and-sear|File Search : New File Search index backend which should improve indexing and search…]] · Reliability and Performance
 - [[Changes/Raycast/2026-07-03-hyper-key-added-secure-input-compatibility-mode-when-enabled-you-can-use-hyper-k|Hyper Key : Added Secure Input Compatibility mode]] · Context Window
 - [[Changes/Raycast/2026-07-03-10-other-changes-in-raycast-macos-0-67|10 other changes in Raycast macos 0.67]] · Other changes
@@ -79,14 +81,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Interface Experience
 
-- Earlier: 2026-07-03 · Raycast · [[Changes/Raycast/2026-07-03-ui-aligned-date-picker-icon-indicator-treatment-with-other-selects|UI : Aligned date picker icon/indicator treatment with other selects]]
+- Earlier: 2026-07-03 · Raycast · [[Changes/Raycast/2026-07-03-file-search-you-can-now-search-contents-of-text-documents-from-within-file-searc-8dbcea|File Search : You can now search contents of text documents from within File Search…]]
 - Later: 2026-07-04 · Kimi Code · [[Changes/Kimi Code/2026-07-04-revert-the-recent-tui-transcript-rendering-changes-to-the-original-upstream-beha|Revert the recent TUI transcript rendering changes to the original upstream behavior…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

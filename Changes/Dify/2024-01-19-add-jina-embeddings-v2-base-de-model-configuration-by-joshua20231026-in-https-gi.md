@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: dbd8faa5c367d84229a894ec0a61a83f0c8f2259150bc3337d6f2052a42f4fdb
+machine_hash: 920cb84f1913cf48f237ae6e02bd585dc4b3960692862a5037b1b0280485c9fe
 product: dify
 product_name: Dify
 record:
@@ -61,6 +61,8 @@ type: change
 # Add jina-embeddings-v2-base-de model configuration
 
 **Dify** · 2024-01-19 · [[Themes/model-support|Model Support]] · [Official source](https://github.com/langgenius/dify/releases/tag/0.4.9) · from [[Releases/Dify/dify-2024-01-19-0-4-9-github-137727555-7bb624b0|v0.4.9]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -88,7 +90,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

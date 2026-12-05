@@ -1,0 +1,13 @@
+{
+  "passed": true,
+  "count": 133,
+  "protocol_sha256": "de89c76134405288190829c8cb9f8fac5498b8d5e0d83d05c9b88ae95287ddc9",
+  "completion_sha256": "575dd831a4114f7f5c21fc9774e7109ef5cb29d12bcbebaeaec15023914ca2c7",
+  "production_application_replay_passed": true,
+  "all_original_checkpoint_files_verified": true,
+  "all64_shared_prefix_caches_unchanged": true,
+  "exemplar_selection_source_bound_without_query_labels": true,
+  "reasoning_generation_or_model_eos_not_claimed": true,
+  "candidate_installed": false,
+  "new_independent_samples_selected": false
+}

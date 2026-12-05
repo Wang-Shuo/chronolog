@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 67af8a25a0bd4604842a0304e6caf0a1d73a840b92dafa087c4893bec9fa9954
+machine_hash: 504be8b6abeec5752901aeaed4851caa887e957c043b4f2fc98f9a36ee46b98d
 product: replit
 product_name: Replit
 record:
@@ -57,6 +57,8 @@ type: change
 # Shell bash completion
 
 **Replit** · 2025-01-10 · [[Themes/editor-experience|Editor Experience]] · Launch · [Official source](https://docs.replit.com/updates/2025/01/10/changelog) · from [[Releases/Replit/replit-2025-01-10-2025-01-10-f947321a|Replit updates — 2025-01-10]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -85,7 +87,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

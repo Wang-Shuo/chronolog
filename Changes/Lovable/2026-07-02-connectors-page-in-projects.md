@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: af51164f8cf8115feeddc78925653ca019401c8a72c366b45d60590375a9c576
+machine_hash: 29cff5be640e9f6d85d1d34382f976041aee799287e43c667dce6afc177ed0d6
 product: lovable
 product_name: Lovable
 record:
@@ -50,10 +50,9 @@ record:
   title: Connectors page in projects
   type: change
 related_changes:
-- '[[Changes/Krea/2026-07-01-choose-a-workspace-when-connecting-to-mcp|Choose a workspace
-  when connecting to MCP]]'
 - '[[Changes/Notion/2026-07-01-five-new-mcp-connections-for-custom-agents|Five new
   MCP connections for Custom Agents]]'
+- '[[Changes/Notion/2026-07-01-and-a-few-more|And a few more …]]'
 - '[[Changes/Claude Code/2026-07-02-stacked-slash-skill-invocations-like-skill-a-skill-b-do-xyz-now-load-all-leading|Stacked
   slash-skill invocations like /skill-a /skill-b do XYZ now load all leading…]]'
 source_release: '[[Releases/Lovable/lovable-2026-07-02-2026-07-02-ebacd7f2|lovable-2026-07-02-2026-07-02-ebacd7f2]]'
@@ -67,6 +66,8 @@ type: change
 # Connectors page in projects
 
 **Lovable** · 2026-07-02 · [[Themes/apps-integrations|Apps and Integrations]] · Launch · [Official source](https://docs.lovable.dev/changelog) · from [[Releases/Lovable/lovable-2026-07-02-2026-07-02-ebacd7f2|Lovable updates — 2026-07-02]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -93,7 +94,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

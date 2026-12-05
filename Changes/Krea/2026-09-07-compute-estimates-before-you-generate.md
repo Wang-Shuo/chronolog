@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 2066f5f3eb04fd49955390902cbe5dfc0267426c7cb693fa72bb3385a8a8c3da
+machine_hash: 39172fc5241e2b80672bbe88f870143d0f63142f7ae20b4f7b0528cbab91e5e2
 product: krea
 product_name: Krea
 record:
@@ -50,8 +50,8 @@ record:
   title: Compute estimates before you generate
   type: change
 related_changes:
-- '[[Changes/Runway/2026-08-13-xai-s-grok-imagine-1-5-is-now-available-in-runway-mcp-as-grok-imagine-1-5-suppor|Grok
-  Imagine 1.5 Video]]'
+- '[[Changes/HeyGen/2026-08-20-your-avatar-doesn-t-have-to-be-stuck-with-the-day-you-recorded-it-edit-look-lets|Your
+  avatar doesn''t have to be stuck with the day you recorded it]]'
 - '[[Changes/Runway/2026-08-24-wan-3-0-is-now-available-in-runway-in-tool-mode-and-workflows-generate-near-stat|Wan
   3.0]]'
 - '[[Changes/Synthesia/2026-09-03-reassign-create-and-rename-speakers-in-a-dubbed-video-with-one-click-available-o|Adjust
@@ -67,6 +67,8 @@ type: change
 # Compute estimates before you generate
 
 **Krea** · 2026-09-07 · [[Themes/video-generation|Video Generation]] · Launch · [Official source](https://www.krea.ai/docs/changelog) · from [[Releases/Krea/krea-2026-09-07-2026-09-07-realtime-director-soft-launch-upfront-compute-estimat-91ee6ead|Realtime Director soft launch, upfront compute estimates, SSO auto-join, and a sign-in fix]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -89,13 +91,13 @@ type: change
 ## Nearby in Video Generation
 
 - Earlier: 2026-09-03 · Synthesia · [[Changes/Synthesia/2026-09-03-reassign-create-and-rename-speakers-in-a-dubbed-video-with-one-click-available-o|Adjust speaker attribution for dubbed videos]]
-- Later: 2026-09-08 · Runway · [[Changes/Runway/2026-09-08-runway-now-runs-in-a-panel-inside-adobe-premiere-pro-and-after-effects-generate|Introducing Runway Plugins for Adobe]]
+- Later: 2026-09-19 · OpenClaw · [[Changes/OpenClaw/2026-09-19-shared-helpers-consolidate-repeated-implementation-including-preparation-and-res|Shared helpers consolidate repeated implementation, including preparation…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-10-21 · Descript · [[Changes/Descript/2020-10-21-descript-now-supports-additional-video-editing-features-to-help-you-create-profe|Descript now supports additional video editing features to help you create…]]
+- Earliest classified record in the tracked set (unreviewed): 2020-10-21 · Descript · [[Changes/Descript/2020-10-21-descript-now-supports-additional-video-editing-features-to-help-you-create-profe|Descript now supports additional video editing features to help you create…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

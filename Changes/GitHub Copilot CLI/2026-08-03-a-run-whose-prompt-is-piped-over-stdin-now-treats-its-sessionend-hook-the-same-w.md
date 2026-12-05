@@ -1,24 +1,24 @@
 ---
 card_id: github-copilot-cli-2026-08-03-305d7a
 date: '2026-08-03'
-description: 'GitHub Copilot CLI · 2026-08-03 · Agent Mode: A run whose prompt is
-  piped over stdin now treats its `sessionEnd` hook the same way `-p` does: the hook
-  fires…'
+description: 'GitHub Copilot CLI · 2026-08-03 · Apps and Integrations: A run whose
+  prompt is piped over stdin now treats its `sessionEnd` hook the same way `-p` does:
+  the…'
 diffusion:
-  first_in_tracked: '[[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents,
-    new docs]]'
+  first_in_tracked: '[[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If
+    you have a recording with each speaker with a different microphone, or saved…]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 1124
+  lag_days: 2789
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
-  theme: agent-mode
+  theme: apps-integrations
   tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: change
-machine_hash: 0a5d5e7f658a735671dd9c5d5c79d2b25b194be8bd281161dc3551967cd5f6ac
+machine_hash: 40aed195bb25098223efd8c39aef28456f38115955c391bcc06585ef600b9395
 product: github-copilot-cli
 product_name: GitHub Copilot CLI
 record:
@@ -47,17 +47,21 @@ record:
   slug: a-run-whose-prompt-is-piped-over-stdin-now-treats-its-sessionend-hook-the-same-w
   source_release: github-copilot-cli-2026-08-03-v1-0-78-github-364543196-53a079bc
   source_type: github_releases
-  theme: agent-mode
+  theme: apps-integrations
+  theme_resolution: semantic-boundary-review-v1
   title: A run whose prompt is piped over stdin now treats its `sessionEnd` hook the
     same way…
   type: change
 related_changes:
-- '[[Changes/Replit/2026-07-31-agent|Agent]]'
-- '[[Changes/ElevenLabs/2026-08-03-elevenagents|ElevenAgents]]'
-- '[[Changes/ElevenLabs/2026-08-03-packages|Packages]]'
+- '[[Changes/OpenCode/2026-08-01-stopped-mcp-sse-connections-from-getting-stuck-in-reconnect-loops-after-server-e|Stopped
+  MCP SSE connections from getting stuck in reconnect loops after server error…]]'
+- '[[Changes/Cursor/2026-08-03-cursor-can-now-read-write-and-act-across-your-google-workspace|Google
+  Workspace Plugins]]'
+- '[[Changes/GitHub Copilot CLI/2026-08-03-4-apps-and-integrations-changes-in-v1-0-78|4
+  Apps and Integrations changes in v1.0.78]]'
 source_release: '[[Releases/GitHub Copilot CLI/github-copilot-cli-2026-08-03-v1-0-78-github-364543196-53a079bc|github-copilot-cli-2026-08-03-v1-0-78-github-364543196-53a079bc]]'
 source_type: github_releases
-theme: agent-mode
+theme: apps-integrations
 title: A run whose prompt is piped over stdin now treats its sessionEnd hook the same
   way…
 type: change
@@ -66,7 +70,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # A run whose prompt is piped over stdin now treats its `sessionEnd` hook the same way…
 
-**GitHub Copilot CLI** · 2026-08-03 · [[Themes/agent-mode|Agent Mode]] · [Official source](https://github.com/github/copilot-cli/releases/tag/v1.0.78) · from [[Releases/GitHub Copilot CLI/github-copilot-cli-2026-08-03-v1-0-78-github-364543196-53a079bc|1.0.78]]
+**GitHub Copilot CLI** · 2026-08-03 · [[Themes/apps-integrations|Apps and Integrations]] · [Official source](https://github.com/github/copilot-cli/releases/tag/v1.0.78) · from [[Releases/GitHub Copilot CLI/github-copilot-cli-2026-08-03-v1-0-78-github-364543196-53a079bc|1.0.78]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -90,16 +96,16 @@ type: change
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Agent Mode
+## Nearby in Apps and Integrations
 
-- Earlier: 2026-08-03 · ElevenLabs · [[Changes/ElevenLabs/2026-08-03-packages|Packages]]
-- Later: 2026-08-03 · OpenHands · [[Changes/OpenHands/2026-08-03-3-agent-mode-changes-in-v1-9-0|3 Agent Mode changes in v1.9.0]]
+- Earlier: 2026-08-03 · Cursor · [[Changes/Cursor/2026-08-03-cursor-can-now-read-write-and-act-across-your-google-workspace|Google Workspace Plugins]]
+- Later: 2026-08-03 · OpenHands · [[Changes/OpenHands/2026-08-03-chore-bump-openhands-extensions-to-0-13-0-by-hieptl-in-https-github-com-openhand|chore: bump @openhands/extensions to 0.13.0]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

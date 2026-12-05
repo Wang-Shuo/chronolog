@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: b6ecd7eaff8cecc17c8faf74979bb05036dc97a517eb5d83814ecaffd14510d2
+machine_hash: f7f3489a4ed4391aad3190eaef625640b00079bce41f0427c67e9507abe2f2e5
 product: suno
 product_name: Suno
 record:
@@ -63,6 +63,8 @@ type: change
 # Fine Pitch Adjustment
 
 **Suno** · 2026-10-29 · [[Themes/voice|Voice and Audio]] · Launch · [Official source](https://suno.com/release-notes/more-studio-updates-oct26) · from [[Releases/Suno/suno-2026-10-29-e-more-studio-updates-oct26-37e23464|Suno Studio Updates, Shaped by your Feedback]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -88,7 +90,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

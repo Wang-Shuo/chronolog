@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 436d24b60fa1464a25482c876d10271196c3fd6a2ef1592a9bd72ef934dae398
+machine_hash: 1a041610038f9298abed8f223ad1c94574da49b49f0aa3311413ae2f1f101420
 product: ollama
 product_name: Ollama
 record:
@@ -41,6 +41,12 @@ record:
   source_release: ollama-2026-09-05-v0-34-0-github-383028723-ab16dad6
   source_type: github_releases
   theme: model-support
+  theme_review:
+    rationale: The archived excerpt supports this product/theme scope.
+    reviewed_on: '2026-11-10'
+    reviewer: Codex · archived-evidence semantic review
+    source_sha256: 2a5f52079191c408f91cfd0ac550b94ff267a29dd82bc4d0ecd903bf71fb875f
+    theme: model-support
   title: Ollama models can now be used directly in ChatGPT Desktop, so you can keep…
   type: change
 related_changes:
@@ -61,6 +67,8 @@ type: change
 # Ollama models can now be used directly in ChatGPT Desktop, so you can keep…
 
 **Ollama** · 2026-09-05 · [[Themes/model-support|Model Support]] · [Official source](https://github.com/ollama/ollama/releases/tag/v0.34.0) · from [[Releases/Ollama/ollama-2026-09-05-v0-34-0-github-383028723-ab16dad6|v0.34.0]]
+
+Theme classification reviewed: 2026-11-10 · Codex · archived-evidence semantic review. This is not a capability launch-date review.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -73,7 +81,6 @@ type: change
 ## Also in this release
 
 - [[Changes/Ollama/2026-09-05-this-release-also-improves-structured-output-performance-on-apple-silicon-adds-s|This release also improves structured output performance on Apple Silicon, adds…]] · Reliability and Performance
-- [[Changes/Ollama/2026-09-05-img-width-1374-height-1300-alt-cleanshot-2026-09-08-at-11-04-07-am-2x-src-https|img…]] · Other changes
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
@@ -86,7 +93,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

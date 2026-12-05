@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: b947462200a31d9c4f5c8a1c00d504381105d410fb304dbcb2f68f18cffc1e14
+machine_hash: d3cb12eb2e3da86b070ad3d0e61cceafa796a47cff6f7d6cc28c7ed05330ff62
 product: elevenlabs
 product_name: ElevenLabs
 record:
@@ -60,8 +60,8 @@ record:
   title: Scribe v2 Medical
   type: change
 related_changes:
-- '[[Changes/Dify/2026-09-10-76-model-support-changes-in-1-17-1|76 Model Support changes
-  in 1.17.1]]'
+- '[[Changes/DeepSeek API/2026-09-10-deepseek-v4-1-flash-release|DeepSeek-V4.1-Flash
+  Release]]'
 - '[[Changes/Raycast/2026-09-10-ai-models-are-now-grouped-more-consistently-by-provider-including-models-from-ve|AI:
   Models are now grouped more consistently by provider, including models…]]'
 - '[[Changes/Claude Code/2026-09-11-added-claude-code-gateway-model-discovery-timeout-ms-to-extend-the-llm-gateway-v|Added
@@ -77,6 +77,8 @@ type: change
 # Scribe v2 Medical
 
 **ElevenLabs** · 2026-09-11 · [[Themes/model-support|Model Support]] · Launch · [Official source](https://elevenlabs.io/docs/changelog/2026/9/11) · from [[Releases/ElevenLabs/elevenlabs-2026-09-11-2026-09-11-fe1ab3d8|ElevenLabs updates — 2026-09-11]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -101,7 +103,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

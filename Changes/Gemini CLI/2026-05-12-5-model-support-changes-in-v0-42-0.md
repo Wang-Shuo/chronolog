@@ -1,30 +1,20 @@
 ---
 card_id: gemini-cli-2026-05-12-af0bd1
 date: '2026-05-12'
-description: 'Gemini CLI · 2026-05-12 · Model Support: 5 changes in Release v0.42.0
+description: 'Gemini CLI · 2026-05-12 · Other changes: 5 changes in Release v0.42.0
   — Add the ability to @ mention the gemini robot. by @gundermanc in…'
-diffusion:
-  first_in_tracked: '[[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We
-    made more improvements to the ChatGPT model!]]'
-  inference: No adoption, equivalence, or causation claim.
-  lag_days: 1219
-  relation: same-theme-chronology
-  role: later-observed
-  scope: tracked-products-only
-  theme: model-support
-  tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 5641e36fdfcfd33807145f46cd59fbd9e0021ae38053218ecf81481d95249c98
+machine_hash: b00c10da4bc6ed5ece0b6deac370b35ea4ea6dee4fd09eb985c6fa10159691d0
 product: gemini-cli
 product_name: Gemini CLI
 record:
   card_id: gemini-cli-2026-05-12-af0bd1
   comparison: ''
   date: '2026-05-12'
-  description: 'Gemini CLI — Release v0.42.0: 5 Model Support changes'
+  description: 'Gemini CLI — Release v0.42.0: 5 other changes'
   evidence:
   - quote: Add the ability to @ mention the gemini robot. by @gundermanc in https://github.com/google-gemini/gemini-cli/pull/26207
     source_release: https://github.com/google-gemini/gemini-cli/releases/tag/v0.42.0
@@ -47,27 +37,22 @@ record:
   slug: 5-model-support-changes-in-v0-42-0
   source_release: gemini-cli-2026-05-12-v0-42-0-github-321461714-faa5f8a3
   source_type: github_releases
-  theme: model-support
-  title: 5 Model Support changes in v0.42.0
+  theme: uncategorized
+  theme_resolution: semantic-boundary-review-v1
+  theme_review_reason: semantic boundary requires source-context review
+  title: 5 other changes in v0.42.0
   type: change
-related_changes:
-- '[[Changes/Cursor/2026-05-11-custom-describe-in-natural-language-when-bugbot-should-use-default-or-high-effor|Custom:
-  Describe in natural language when Bugbot should use default or high effort]]'
-- '[[Changes/OpenCode/2026-05-11-2-model-support-changes-in-v1-14-48-1|2 Model Support
-  changes in v1.14.48 + 1]]'
-- '[[Changes/Dify/2026-05-12-2-model-support-changes-in-1-14-1|2 Model Support changes
-  in 1.14.1]]'
 source_release: '[[Releases/Gemini CLI/gemini-cli-2026-05-12-v0-42-0-github-321461714-faa5f8a3|gemini-cli-2026-05-12-v0-42-0-github-321461714-faa5f8a3]]'
 source_type: github_releases
-theme: model-support
-title: 5 Model Support changes in v0.42.0
+theme: uncategorized
+title: 5 other changes in v0.42.0
 type: change
 ---
 
 <!-- chronolog:begin region="header" -->
-# 5 Model Support changes in v0.42.0
+# 5 other changes in v0.42.0
 
-**Gemini CLI** · 2026-05-12 · [[Themes/model-support|Model Support]] · Digest · [Official source](https://github.com/google-gemini/gemini-cli/releases/tag/v0.42.0) · from [[Releases/Gemini CLI/gemini-cli-2026-05-12-v0-42-0-github-321461714-faa5f8a3|Release v0.42.0]]
+**Gemini CLI** · 2026-05-12 · Other changes · Digest · [Official source](https://github.com/google-gemini/gemini-cli/releases/tag/v0.42.0) · from [[Releases/Gemini CLI/gemini-cli-2026-05-12-v0-42-0-github-321461714-faa5f8a3|Release v0.42.0]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -101,16 +86,11 @@ Source: https://github.com/google-gemini/gemini-cli/releases/tag/v0.42.0
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Model Support
 
-- Earlier: 2026-05-12 · Dify · [[Changes/Dify/2026-05-12-2-model-support-changes-in-1-14-1|2 Model Support changes in 1.14.1]]
-- Later: 2026-05-12 · GitHub Copilot CLI · [[Changes/GitHub Copilot CLI/2026-05-12-display-a-warning-when-the-cli-version-is-deprecated-and-premium-model-access-ma|Display a warning when the CLI version is deprecated and premium model access may be lost]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
-## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

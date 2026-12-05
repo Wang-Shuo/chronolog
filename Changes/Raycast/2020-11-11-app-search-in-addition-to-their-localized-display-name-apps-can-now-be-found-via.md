@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 979941f1eb4a3a2a15fb50b59e3c328548df1b97be8f8aee4f9a5e94d5ded37a
+machine_hash: b016fc7673b72cf8238d97bb0f37e33aa0293164fe7355551600fcf35de1f954
 product: raycast
 product_name: Raycast
 record:
@@ -43,8 +43,8 @@ record:
     found…'
   type: change
 related_changes:
-- '[[Changes/Raycast/2020-10-21-root-search-installed-chrome-apps-can-now-also-be-found-and-launched-via-root-se|Root
-  Search : Installed Chrome apps can now also be found and launched via root search]]'
+- '[[Changes/Raycast/2020-10-16-jira-projects-and-filters-are-now-searchable-and-not-limited-to-a-fixed-number-o|Jira
+  : Projects and filters are now searchable and not limited to a fixed number…]]'
 - '[[Changes/Raycast/2020-10-27-2-apps-and-integrations-changes-in-raycast-macos-v1-0-33-3|2
   Apps and Integrations changes in Raycast macos-v1 0.33.3]]'
 - '[[Changes/Synthesia/2020-11-02-zapier-enables-you-to-hook-up-synthesia-to-other-apps-and-send-users-personalize|Our
@@ -60,6 +60,8 @@ type: change
 # App Search: In addition to their localized display name, apps can now be found…
 
 **Raycast** · 2020-11-11 · [[Themes/apps-integrations|Apps and Integrations]] · [Official source](https://www.raycast.com/changelog/macos-v1/1-1-0) · from [[Releases/Raycast/raycast-2020-11-11-macos-v1-1-1-0-b27a7e39|Raycast macos-v1 1.1.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,7 +89,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

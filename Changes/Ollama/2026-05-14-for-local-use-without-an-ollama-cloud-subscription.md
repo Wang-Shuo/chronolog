@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: pricing
-machine_hash: fde9f3046520958d2e20fbe8c09fbd808fdd746cfce18b51ea60c60e8f2770fc
+machine_hash: d581e7460f4d8810ffd350fc7eb16f834ce5329a5e82ef7720ba0ee41e36f45b
 product: ollama
 product_name: Ollama
 record:
@@ -57,6 +57,8 @@ type: change
 # For local use without an Ollama Cloud subscription
 
 **Ollama** · 2026-05-14 · [[Themes/pricing-model|Pricing Model]] · Pricing · [Official source](https://github.com/ollama/ollama/releases/tag/v0.24.0) · from [[Releases/Ollama/ollama-2026-05-14-v0-24-0-github-322272827-9537ae42|v0.24.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -84,7 +86,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

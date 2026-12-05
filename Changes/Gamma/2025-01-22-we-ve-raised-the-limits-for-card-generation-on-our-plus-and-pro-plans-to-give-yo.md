@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 53e8fdda1f6fac75100d0aea9e4a72292b1cd1cca6c89d3775800eeb7c28ca02
+machine_hash: 1da4f3c6b64a4c18d27a2e4aaa21b8c62a418e011fbe3c70f84e0a234809f54b
 product: gamma
 product_name: Gamma
 record:
@@ -75,6 +75,8 @@ type: change
 # Generate up to 50 cards!
 
 **Gamma** · 2025-01-22 · [[Themes/context-window|Context Window]] · [Official source](https://ideas.gamma.app/changelog/generate-up-to-50-cards) · from [[Releases/Gamma/gamma-2025-01-22-67914a15dcb2879de9635e2f-3cefd8bc|Generate up to 50 cards!]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -111,7 +113,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

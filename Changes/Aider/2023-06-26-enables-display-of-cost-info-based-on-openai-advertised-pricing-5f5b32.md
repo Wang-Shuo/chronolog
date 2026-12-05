@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: pricing
-machine_hash: 58c242213e83e9845951f01fb2f8a4db6624a5c234bc62b6a33d203db197d858
+machine_hash: 102eb067f7f5702f7688b5ca76739181ef4e426dffde78fd8bff629067888a04
 product: aider
 product_name: Aider
 record:
@@ -60,6 +60,8 @@ type: change
 # Enables display of cost info based on OpenAI advertised pricing
 
 **Aider** · 2023-06-26 · [[Themes/pricing-model|Pricing Model]] · Pricing · [Official source](https://github.com/Aider-AI/aider/releases/tag/v0.7.1) · from [[Releases/Aider/aider-2023-06-26-v0-7-1-github-109837718-1268ec80|v0.7.1]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,7 +88,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

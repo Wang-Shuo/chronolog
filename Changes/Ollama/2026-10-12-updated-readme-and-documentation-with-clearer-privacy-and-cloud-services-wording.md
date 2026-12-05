@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: afc76c15d92eeff643f7727862eb067a5f13522cd0a4b8dd7a90b9210b1e2e87
+machine_hash: a6cb95945d4a5a8648f526dc4d24f77039cb7fcaf22e496626c5aa023b628936
 product: ollama
 product_name: Ollama
 record:
@@ -62,6 +62,8 @@ type: change
 # Updated README and documentation with clearer privacy and cloud-services wording
 
 **Ollama** · 2026-10-12 · [[Themes/safety-privacy|Safety and Privacy]] · [Official source](https://github.com/ollama/ollama/releases/tag/v0.40.4) · from [[Releases/Ollama/ollama-2026-10-12-v0-40-4-github-410905890-5db61c07|v0.40.4]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -91,7 +93,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

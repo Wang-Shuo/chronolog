@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 7a9f09d380101c606fc695caa7ec3835f87a3aea7af6ad919be5b008193b8e55
+machine_hash: fe5085c1d41b70d24c29e54c553b9026d95200abd54dcff6c11058e11a7a5da6
 product: midjourney
 product_name: Midjourney
 record:
@@ -67,6 +67,8 @@ type: change
 # We're now in the FINAL ROUND of the V8 image rating party
 
 **Midjourney** · 2026-02-20 · [[Themes/memory|Memory and Personalization]] · [Official source](https://updates.midjourney.com/v8-rating-party-final-round/) · from [[Releases/Midjourney/midjourney-2026-02-20-https-updates-midjourney-com-v8-rating-party-final-round-1066cafb|V8 Rating Party - FINAL ROUND]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -97,7 +99,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-20 · ChatGPT · [[Changes/ChatGPT/2023-07-20-we-re-starting-to-roll-out-custom-instructions-giving-you-more-control-over-chat-37833c|Custom instructions are rolling out in beta]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-20 · ChatGPT · [[Changes/ChatGPT/2023-07-20-we-re-starting-to-roll-out-custom-instructions-giving-you-more-control-over-chat-37833c|Custom instructions are rolling out in beta]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

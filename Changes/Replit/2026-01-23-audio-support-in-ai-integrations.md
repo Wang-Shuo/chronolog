@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 44c335a811d30ee0d5fd08fcc4d04abee9d87a783453b0e1bed85d0a63cc8eeb
+machine_hash: fedb281f7ef43777c6b8c336c7289f73ca44a75ea011bb1ba7b85a3724af03ea
 product: replit
 product_name: Replit
 record:
@@ -81,6 +81,8 @@ type: change
 # Audio support in AI integrations
 
 **Replit** · 2026-01-23 · [[Themes/voice|Voice and Audio]] · Launch · [Official source](https://docs.replit.com/updates/2026/01/23/changelog) · from [[Releases/Replit/replit-2026-01-23-2026-01-23-0f161827|Replit updates — 2026-01-23]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -112,7 +114,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: pricing
-machine_hash: c9ad35fbc54827f0359d76a176bab9af418c1e87bcde60a5bfdc5a97d61b84fe
+machine_hash: 8673116bebcd457fe636904cffc3c62a43ec092da4afe10f12bdadbd52ae43db
 product: dify
 product_name: Dify
 record:
@@ -58,6 +58,8 @@ type: change
 # feat: show more usage info in billing page
 
 **Dify** · 2024-06-04 · [[Themes/pricing-model|Pricing Model]] · Pricing · [Official source](https://github.com/langgenius/dify/releases/tag/0.6.10) · from [[Releases/Dify/dify-2024-06-04-0-6-10-github-158857109-2981a4ee|v0.6.10]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,7 +88,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

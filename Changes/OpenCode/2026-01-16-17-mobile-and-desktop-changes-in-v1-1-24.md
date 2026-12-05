@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 83f55c41da9e319127473f9102140fc97df47b3be7f0f5c35e9a1ce16218f35a
+machine_hash: fac9db0c32e008d81034c841e3dc100bae0edd00ccd00c173a784012dfe46891
 product: opencode
 product_name: OpenCode
 record:
@@ -89,6 +89,8 @@ type: change
 # 17 Mobile and Desktop changes in v1.1.24
 
 **OpenCode** · 2026-01-16 · [[Themes/mobile-desktop|Mobile and Desktop]] · Digest · [Official source](https://opencode.ai/changelog/v1.1.24) · from [[Releases/OpenCode/opencode-2026-01-16-v1-1-24-47fd5949|v1.1.24]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -134,26 +136,26 @@ Source: https://opencode.ai/changelog/v1.1.24
 <!-- chronolog:begin region="context" -->
 ## Also in this release
 
-- [[Changes/OpenCode/2026-01-16-3-agent-mode-changes-in-v1-1-24|3 Agent Mode changes in v1.1.24]] · Agent Mode
 - [[Changes/OpenCode/2026-01-16-3-apps-and-integrations-changes-in-v1-1-24|3 Apps and Integrations changes in v1.1.24]] · Apps and Integrations
 - [[Changes/OpenCode/2026-01-16-6-interface-experience-changes-in-v1-1-24|6 Interface Experience changes in v1.1.24]] · Interface Experience
 - [[Changes/OpenCode/2026-01-16-4-developer-workflow-changes-in-v1-1-24|4 Developer Workflow changes in v1.1.24]] · Developer Workflow
 - [[Changes/OpenCode/2026-01-16-2-model-support-changes-in-v1-1-24|2 Model Support changes in v1.1.24]] · Model Support
 - [[Changes/OpenCode/2026-01-16-core-add-oauth-redirect-uri-configuration-for-mcp-servers|Core Add OAuth redirect URI configuration for MCP servers]] · Account and Access
 - [[Changes/OpenCode/2026-01-16-9-other-changes-in-v1-1-24|9 other changes in v1.1.24]] · Other changes
+- [[Changes/OpenCode/2026-01-16-3-agent-mode-changes-in-v1-1-24|3 other changes in v1.1.24]] · Other changes
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Mobile and Desktop
 
 - Earlier: 2026-01-16 · OpenCode · [[Changes/OpenCode/2026-01-16-4-mobile-and-desktop-changes-in-v1-1-25|4 Mobile and Desktop changes in v1.1.25]]
-- Later: 2026-01-16 · Replit · [[Changes/Replit/2026-01-16-mobile-apps-on-replit|Mobile Apps on Replit]]
+- Later: 2026-01-19 · OpenCode · [[Changes/OpenCode/2026-01-19-50-mobile-and-desktop-changes-in-v1-1-26|50 Mobile and Desktop changes in v1.1.26]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

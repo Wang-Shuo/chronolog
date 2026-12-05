@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 1e8c3de1055eb591bb7871d67bac3992024ab5490dedcaa8e35341d71122bb80
+machine_hash: 009d3c3ea61edee115c483b22f1563ac4145cd0562feb6960a5bc455c996427d
 product: cursor
 product_name: Cursor
 record:
@@ -60,6 +60,8 @@ type: change
 # Includes some updates to "Option+Enter" in the chat
 
 **Cursor** · 2023-05-09 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://cursor.com/changelog/0-2-11) · from [[Releases/Cursor/cursor-2023-05-09-0-2-11-https-cursor-com-changelog-0-2-11-c9d7431c|Enhanced Chat Experience (2023-05-09)]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -82,7 +84,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

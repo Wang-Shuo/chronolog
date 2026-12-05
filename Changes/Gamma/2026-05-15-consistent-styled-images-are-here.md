@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 816389104f25ae38d80e6a7511a5fc690637d5361a6f3283c9e626acf33a60f3
+machine_hash: 710d0e9143797edd9c25339127ae5084a3e9b7fad9184425a18a5567eaf968a9
 product: gamma
 product_name: Gamma
 record:
@@ -44,11 +44,17 @@ record:
   source_release: gamma-2026-05-15-6a07a2d3b4c145e648b34b1b-8b82c948
   source_type: gamma_changelog
   theme: presentation-creation
+  theme_review:
+    rationale: The archived excerpt supports this product/theme scope.
+    reviewed_on: '2026-11-10'
+    reviewer: Codex · archived-evidence semantic review
+    source_sha256: 25272d68b42cd2fc53acb7e72618afddbe5a83f6f488c0c23c9fafec0976275d
+    theme: presentation-creation
   title: Consistent styled images are here
   type: change
 related_changes:
-- '[[Changes/AnythingLLM/2026-04-02-we-have-added-a-new-built-in-agent-for-document-generation-https-docs-anythingll|AnythingLLM
-  adds a new built-in agent for Document…]]'
+- '[[Changes/Notion/2026-03-26-finally-a-proper-presentation-mode|Finally, a proper
+  presentation mode!]]'
 - '[[Changes/HeyGen/2026-04-02-multi-character-support|Multi-character support]]'
 - '[[Changes/Gamma/2026-05-15-your-fonts-travel-with-your-cards-now|Your fonts travel
   with your cards now]]'
@@ -63,6 +69,8 @@ type: change
 # Consistent styled images are here
 
 **Gamma** · 2026-05-15 · [[Themes/presentation-creation|Presentation Creation]] · Launch · [Official source](https://ideas.gamma.app/changelog/whats-new-in-gamma-may-15) · from [[Releases/Gamma/gamma-2026-05-15-6a07a2d3b4c145e648b34b1b-8b82c948|What's New in Gamma  /  May 15]]
+
+Theme classification reviewed: 2026-11-10 · Codex · archived-evidence semantic review. This is not a capability launch-date review.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -89,7 +97,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2021-07-09 · Synthesia · [[Changes/Synthesia/2021-07-09-you-can-now-import-powerpoint-presentations-and-turn-them-into-engaging-videos|Import PowerPoint presentations]]
+- Earliest classified record in the tracked set (unreviewed): 2021-07-09 · Synthesia · [[Changes/Synthesia/2021-07-09-you-can-now-import-powerpoint-presentations-and-turn-them-into-engaging-videos|Import PowerPoint presentations]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

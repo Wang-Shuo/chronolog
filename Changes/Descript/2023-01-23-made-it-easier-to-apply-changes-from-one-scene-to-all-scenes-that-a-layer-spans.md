@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 06a6c7f25d7a74744188b160a3d86e606e22dc84df15b5056f51c6929a37672f
+machine_hash: c43a11d80979694fde217ea28447a845cf833a2e83e682b0d1bde730ce090d84
 product: descript
 product_name: Descript
 record:
@@ -64,6 +64,8 @@ type: change
 # Made it easier to apply changes from one scene to all scenes that a layer spans
 
 **Descript** · 2023-01-23 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://feedback.descript.com/changelog/version-56-release) · from [[Releases/Descript/descript-2023-01-23-63cef435b90bf20af9838137-7aa64b2a|Version 56 Release]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -75,7 +77,7 @@ type: change
 <!-- chronolog:begin region="context" -->
 ## Also in this release
 
-- [[Changes/Descript/2023-01-23-moved-how-you-enable-audio-only-multitrack-recording-the-recorder-previously-had|Moved how you enable audio-only multitrack recording]] · Voice and Audio
+- [[Changes/Descript/2023-01-23-moved-how-you-enable-audio-only-multitrack-recording-the-recorder-previously-had|Moved how you enable audio-only multitrack recording]] · Interface Experience
 - [[Changes/Descript/2023-01-23-unmodified-quick-recordings-published-to-a-web-link-are-now-processed-and-ready|Unmodified quick recordings published to a web link are now processed and ready…]] · Reliability and Performance
 - [[Changes/Descript/2023-01-23-improved-the-audio-recorder-stability-in-descript|Improved the audio recorder stability in Descript]] · Voice and Audio
 - [[Changes/Descript/2023-01-23-added-the-ability-to-record-computer-audio-on-windows|Added the ability to record computer audio on Windows]] · Voice and Audio
@@ -91,7 +93,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

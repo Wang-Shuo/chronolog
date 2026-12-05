@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: launch
-machine_hash: 961b411d8688a1a01691b55142e6006d0e4b8fc8e5c2c009e2cc67f61f7c1ae5
+machine_hash: 0b784a6739e9f3e2befc13afc50eac35b95809741579d1efa7be869fd29aa5ce
 product: cursor
 product_name: Cursor
 record:
@@ -63,6 +63,8 @@ type: change
 # A live preview, right in the browser
 
 **Cursor** · 2026-08-27 · [[Themes/agent-mode|Agent Mode]] · Launch · [Official source](https://cursor.com/changelog/start-from-scratch) · from [[Releases/Cursor/cursor-2026-08-27-start-from-scratch-without-a-repo-https-cursor-com-changelog-sta-d75d62ae|Start from scratch, without a repo]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -88,7 +90,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

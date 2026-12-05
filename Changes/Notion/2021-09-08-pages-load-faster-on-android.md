@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: bf5b09798ab9e95acc3e5c0256ab7ed55d2501a4075013c2a23674e9fe130ff4
+machine_hash: 55b8bffa171b718231421d6e57b8c045010f0c3b95d49af6624841897205c445
 product: notion
 product_name: Notion
 record:
@@ -57,6 +57,8 @@ type: change
 # Pages load faster on Android 📈
 
 **Notion** · 2021-09-08 · [[Themes/reliability-performance|Reliability and Performance]] · [Official source](https://www.notion.com/releases/2021-09-08) · from [[Releases/Notion/notion-2021-09-08-https-www-notion-com-releases-2021-09-08-cd974219|Acquiring Automate.io]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -68,7 +70,7 @@ type: change
 <!-- chronolog:begin region="context" -->
 ## Also in this release
 
-- [[Changes/Notion/2021-09-08-on-ios-you-can-now-close-your-mobile-keyboard-by-swiping-it-down|On iOS, you can now close your mobile keyboard by swiping it down]] · Mobile and Desktop
+- [[Changes/Notion/2021-09-08-on-ios-you-can-now-close-your-mobile-keyboard-by-swiping-it-down|On iOS, you can now close your mobile keyboard by swiping it down]] · Interface Experience
 - [[Changes/Notion/2021-09-08-now-it-s-much-easier-to-download-copy-share-images-from-ios-while-you-re-on-the|Now it's much easier to download, copy & share images from iOS while you're on the go]] · Interface Experience
 - [[Changes/Notion/2021-09-08-better-url-properties-in-databases|Better URL properties in databases]] · Editor Experience
 - [[Changes/Notion/2021-09-08-admins-in-enterprise-plan-workspaces-can-now-generate-a-scim-api-token-in-the-se|Admins in Enterprise Plan workspaces can now generate a SCIM API token…]] · Enterprise and Administration
@@ -80,13 +82,13 @@ type: change
 ## Nearby in Reliability and Performance
 
 - Earlier: 2021-09-03 · Descript · [[Changes/Descript/2021-09-03-improved-speed-of-uploaded-files-to-descript-servers|Improved speed of uploaded files to Descript servers]]
-- Later: 2021-09-10 · Raycast · [[Changes/Raycast/2021-09-10-improved-performance-in-the-root-search|Improved performance in the root search]]
+- Later: 2021-09-21 · Notion · [[Changes/Notion/2021-09-21-pages-with-large-images-now-load-faster-on-mobile|Pages with large images now load faster on mobile]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

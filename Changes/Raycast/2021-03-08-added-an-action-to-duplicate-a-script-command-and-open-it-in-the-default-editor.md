@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 59b3d0cf2976f71bf03e80b75b75138eda652d3a64f691e0789fc59017ba38ea
+machine_hash: 1b85d294e634976fe3d6ce9720b7d2bfddd6d6c66cb8effd2494ff4c9b894b01
 product: raycast
 product_name: Raycast
 record:
@@ -59,6 +59,8 @@ type: change
 # Added an action to duplicate a script command and open it in the default editor
 
 **Raycast** · 2021-03-08 · [[Themes/editor-experience|Editor Experience]] · [Official source](https://www.raycast.com/changelog/macos-v1/1-9-0) · from [[Releases/Raycast/raycast-2021-03-08-macos-v1-1-9-0-d997557b|Raycast macos-v1 1.9.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -74,7 +76,7 @@ type: change
 - [[Changes/Raycast/2021-03-08-2-developer-workflow-changes-in-raycast-macos-v1-1-9-0|2 Developer Workflow changes in Raycast macos-v1 1.9.0]] · Developer Workflow
 - [[Changes/Raycast/2021-03-08-calculator|Calculator]] · Context Window
 - [[Changes/Raycast/2021-03-08-new-extensions-preferences|New Extensions Preferences]] · Editor Experience
-- [[Changes/Raycast/2021-03-08-added-an-action-to-show-info-in-finder-for-apps-in-the-root-search|Added an action to show info in Finder for apps in the root search]] · Apps and Integrations
+- [[Changes/Raycast/2021-03-08-added-an-action-to-show-info-in-finder-for-apps-in-the-root-search|Added an action to show info in Finder for apps in the root search]] · Interface Experience
 - [[Changes/Raycast/2021-03-08-2-other-changes-in-raycast-macos-v1-1-9-0|2 other changes in Raycast macos-v1 1.9.0]] · Other changes
 <!-- chronolog:end -->
 
@@ -88,7 +90,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

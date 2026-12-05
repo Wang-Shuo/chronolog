@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 19bf31c2a6722d701dc3f9dea35469678722cde61aebf26b18bf71c7a0d65183
+machine_hash: f35cf496bcbd29d552684a85a691d2314e9850954d9182f2a652945bda85cf7f
 product: microsoft-365-copilot
 product_name: Microsoft 365 Copilot
 record:
@@ -69,6 +69,8 @@ type: change
 # Create Word documents from Copilot Notebooks [Windows, Web] (Microsoft 365 Copilot app)
 
 **Microsoft 365 Copilot** · 2026-07-01 · [[Themes/file-data|Files and Data]] · Launch · [Official source](https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes#july-01-2026) · from [[Releases/Microsoft 365 Copilot/microsoft-365-copilot-2026-07-01-2026-07-01-070e4e1f|Microsoft 365 Copilot updates — 2026-07-01]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -88,7 +90,7 @@ type: change
 - [[Changes/Microsoft 365 Copilot/2026-07-01-mind-maps-in-copilot-notebooks-windows-web-microsoft-365-copilot-app|Mind maps in Copilot Notebooks Windows, Web (Microsoft 365 Copilot app)]] · Editor Experience
 - [[Changes/Microsoft 365 Copilot/2026-07-01-quickly-launch-the-microsoft-365-copilot-app-on-your-ios-device-ios-microsoft-36|Quickly launch the Microsoft 365 Copilot app on your iOS device…]] · Mobile and Desktop
 - [[Changes/Microsoft 365 Copilot/2026-07-01-apply-brand-kit-and-style-to-visual-creations-in-copilot-chat-windows-mac-web-mi|Apply brand kit and style to visual creations in Copilot chat Windows, Mac…]] · Editor Experience
-- [[Changes/Microsoft 365 Copilot/2026-07-01-copilot-search-matches-on-people-s-department-web-microsoft-365-copilot-app|Copilot Search Matches on People's Department Web (Microsoft 365 Copilot app)]] · Editor Experience
+- [[Changes/Microsoft 365 Copilot/2026-07-01-copilot-search-matches-on-people-s-department-web-microsoft-365-copilot-app|Copilot Search Matches on People's Department Web (Microsoft 365 Copilot app)]] · Search and Browsing
 - [[Changes/Microsoft 365 Copilot/2026-07-01-share-agents-to-teams-web-microsoft-365-copilot-studio|Share agents to Teams Web (Microsoft 365 Copilot Studio)]] · Agent Mode
 - [[Changes/Microsoft 365 Copilot/2026-07-01-reuse-content-and-style-from-existing-powerpoint-presentations-with-copilot-in-p|Reuse content and style from existing PowerPoint presentations with Copilot…]] · Presentation Creation
 - [[Changes/Microsoft 365 Copilot/2026-07-01-open-word-excel-and-powerpoint-and-pdf-files-in-copilot-chat-windows-mac-web-mic|Open Word, Excel, and PowerPoint, and PDF files in Copilot Chat Windows, Mac…]] · Presentation Creation
@@ -97,7 +99,7 @@ type: change
 - [[Changes/Microsoft 365 Copilot/2026-07-01-copilot-notebook-in-onenote-for-iphone-and-ipad-ios-onenote|Copilot Notebook in OneNote for iPhone and iPad iOS (OneNote)]] · Mobile and Desktop
 - [[Changes/Microsoft 365 Copilot/2026-07-01-reference-a-teams-meeting-or-chat-when-creating-a-presentation-with-agent-mode-i|Reference a Teams meeting or chat when creating a presentation with Agent Mode…]] · Agent Mode
 - [[Changes/Microsoft 365 Copilot/2026-07-01-edit-capability-for-selecting-permission-reading-option-for-existing-servicenow|Edit capability for selecting permission reading option for existing ServiceNow…]] · Safety and Privacy
-- [[Changes/Microsoft 365 Copilot/2026-07-01-copilot-chat-in-outlook-expands-to-reason-over-inbox-calendar-and-enterprise-dat|Copilot Chat in Outlook expands to reason over inbox, calendar, and enterprise data…]] · Mobile and Desktop
+- [[Changes/Microsoft 365 Copilot/2026-07-01-copilot-chat-in-outlook-expands-to-reason-over-inbox-calendar-and-enterprise-dat|Copilot Chat in Outlook expands to reason over inbox, calendar, and enterprise data…]] · Enterprise and Administration
 - [[Changes/Microsoft 365 Copilot/2026-07-01-scheduled-prompts-for-agents-windows-mac-web-microsoft-365-copilot-app|Scheduled prompts for Agents Windows, Mac, Web (Microsoft 365 Copilot app)]] · Agent Mode
 - [[Changes/Microsoft 365 Copilot/2026-07-01-multimodal-capture-in-copilot-notebooks-iphone-ios-onenote|Multimodal capture in Copilot Notebooks (iPhone) iOS (OneNote)]] · Multimodal Input
 - [[Changes/Microsoft 365 Copilot/2026-07-01-real-time-voice-interactions-with-audio-overview-web-word|Real-time voice interactions with Audio Overview Web (Word)]] · Voice and Audio
@@ -112,13 +114,13 @@ type: change
 ## Nearby in Files and Data
 
 - Earlier: 2026-06-30 · OpenClaw · [[Changes/OpenClaw/2026-06-30-canvas-a2ui-now-serves-only-the-current-app-assets-after-each-build-so-outdated|Canvas A2UI now serves only the current app assets after each build, so outdated…]]
-- Later: 2026-07-03 · Raycast · [[Changes/Raycast/2026-07-03-file-search-you-can-now-search-contents-of-text-documents-from-within-file-searc|File Search : You can now search contents of text documents from within File Search…]]
+- Later: 2026-07-06 · OpenHands · [[Changes/OpenHands/2026-07-06-docs-bring-readme-md-over-from-agent-canvas-by-rbren-in-https-github-com-openhan|docs: Bring README.md over from Agent Canvas]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-in-document-export-there-s-a-field-where-the-user-can-add-the-number-of-seconds|Timecode offset]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-in-document-export-there-s-a-field-where-the-user-can-add-the-number-of-seconds|Timecode offset]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

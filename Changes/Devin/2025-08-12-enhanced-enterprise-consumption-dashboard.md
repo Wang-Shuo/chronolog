@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: cd00638aa2fcce9c9b88a3a0ca163a8aba8ecec84852ecfc5999395e1f979415
+machine_hash: 0e1c88d9a09cda36ee536a192be6be2c3f7b8fa18c4897b5634ad75850adde52
 product: devin
 product_name: Devin
 record:
@@ -44,11 +44,11 @@ record:
   title: Enhanced Enterprise Consumption Dashboard
   type: change
 related_changes:
+- '[[Changes/Replit/2025-08-08-enterprise|Enterprise]]'
 - '[[Changes/Synthesia/2025-08-08-turn-a-simple-text-prompt-into-an-8-second-1080p-video-clip-then-reuse-it-anywhe|Create
   video assets with Veo 3]]'
 - '[[Changes/Open WebUI/2025-08-09-3-enterprise-and-administration-changes-in-v0-6-19|3
   Enterprise and Administration changes in v0.6.19]]'
-- '[[Changes/Lovable/2025-08-11-lovable-business-plan|Lovable Business plan]]'
 source_release: '[[Releases/Devin/devin-2025-08-12-2025-08-12-ee606d1b|devin-2025-08-12-2025-08-12-ee606d1b]]'
 source_type: devin_changelog
 theme: enterprise-admin
@@ -60,6 +60,8 @@ type: change
 # Enhanced Enterprise Consumption Dashboard
 
 **Devin** · 2025-08-12 · [[Themes/enterprise-admin|Enterprise and Administration]] · Launch · [Official source](https://docs.devin.ai/release-notes/2025) · from [[Releases/Devin/devin-2025-08-12-2025-08-12-ee606d1b|Devin updates — 2025-08-12]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -71,7 +73,7 @@ type: change
 <!-- chronolog:begin region="context" -->
 ## Also in this release
 
-- [[Changes/Devin/2025-08-12-enterprise-logout-access|Enterprise Logout Access]] · Enterprise and Administration
+- [[Changes/Devin/2025-08-12-enterprise-logout-access|Enterprise Logout Access]] · Interface Experience
 - [[Changes/Devin/2025-08-12-enhanced-mcp-marketplace|Enhanced MCP Marketplace]] · Apps and Integrations
 - [[Changes/Devin/2025-08-12-improved-integration-for-slack|Improved Integration for Slack]] · Apps and Integrations
 - [[Changes/Devin/2025-08-12-various-reliability-performance-and-usability-improvements-across-the-app|Various reliability, performance, and usability improvements across the app]] · Reliability and Performance
@@ -81,14 +83,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Enterprise and Administration
 
-- Earlier: 2025-08-11 · Lovable · [[Changes/Lovable/2025-08-11-lovable-business-plan|Lovable Business plan]]
+- Earlier: 2025-08-09 · Open WebUI · [[Changes/Open WebUI/2025-08-09-3-enterprise-and-administration-changes-in-v0-6-19|3 Enterprise and Administration changes in v0.6.19]]
 - Later: 2025-08-19 · Notion · [[Changes/Notion/2025-08-19-download-pages-for-offline-use|Download pages for offline use]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
+- Earliest classified record in the tracked set (unreviewed): 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

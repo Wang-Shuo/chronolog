@@ -1,23 +1,23 @@
 ---
 card_id: recraft-2025-09-12-2bbced
 date: '2025-09-12'
-description: 'Recraft · 2025-09-12 · Collaboration: We’ve added the ability to seamlessly
+description: 'Recraft · 2025-09-12 · Pricing Model: We’ve added the ability to seamlessly
   switch between a personal account and a team workspace. Each space is a fully…'
 diffusion:
-  first_in_tracked: '[[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create
-    a team here: (source link)]]'
+  first_in_tracked: '[[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer
+    Invoices]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 2436
+  lag_days: 2620
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
-  theme: collaboration
+  theme: pricing-model
   tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: ae8be3042fba4b2091cad73a9aa4948ae1d09ea0c68b9bf70bd8cc7c5b5d1d64
+machine_hash: b3502a4982a3f20dafc58aba0af7026856bf9d298f72a538bdb816f303808dc0
 product: recraft
 product_name: Recraft
 record:
@@ -42,18 +42,19 @@ record:
   slug: we-ve-added-the-ability-to-seamlessly-switch-between-a-personal-account-and-a-te
   source_release: recraft-2025-09-12-68c403a9b9bab022df908ac7-2f05b3d3
   source_type: canny_changelog
-  theme: collaboration
+  theme: pricing-model
+  theme_resolution: semantic-boundary-review-v1
   title: Personal & Team Workspace switcher
   type: change
 related_changes:
-- '[[Changes/ElevenLabs/2025-09-08-backward-compatible-changes|Backward Compatible
-  Changes]]'
-- '[[Changes/Devin/2025-09-12-api-v2-knowledge-sharing|API v2 knowledge sharing]]'
-- '[[Changes/Manus/2025-09-12-collaborate-with-your-team-in-real-time-stay-on-the-latest-version-and-keep-work|Introducing
-  Manus collaboration]]'
+- '[[Changes/Replit/2025-08-29-organization-subscription-cancellation|Organization
+  subscription cancellation]]'
+- '[[Changes/Suno/2025-08-29-help-shape-suno-s-future-by-using-listen-rank-a-new-feature-to-rate-clips-by-oth|Listen
+  and Rank, Earn Free Credits!]]'
+- '[[Changes/Lovable/2025-09-01-flexible-plan-management|Flexible plan management]]'
 source_release: '[[Releases/Recraft/recraft-2025-09-12-68c403a9b9bab022df908ac7-2f05b3d3|recraft-2025-09-12-68c403a9b9bab022df908ac7-2f05b3d3]]'
 source_type: canny_changelog
-theme: collaboration
+theme: pricing-model
 title: Personal & Team Workspace switcher
 type: change
 ---
@@ -61,7 +62,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # Personal & Team Workspace switcher
 
-**Recraft** · 2025-09-12 · [[Themes/collaboration|Collaboration]] · [Official source](https://feedback.recraft.ai/changelog/personal-team-workspace-switcher) · from [[Releases/Recraft/recraft-2025-09-12-68c403a9b9bab022df908ac7-2f05b3d3|Personal & Team Workspace switcher]]
+**Recraft** · 2025-09-12 · [[Themes/pricing-model|Pricing Model]] · [Official source](https://feedback.recraft.ai/changelog/personal-team-workspace-switcher) · from [[Releases/Recraft/recraft-2025-09-12-68c403a9b9bab022df908ac7-2f05b3d3|Personal & Team Workspace switcher]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -77,16 +80,16 @@ type: change
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Collaboration
+## Nearby in Pricing Model
 
-- Earlier: 2025-09-12 · Manus · [[Changes/Manus/2025-09-12-collaborate-with-your-team-in-real-time-stay-on-the-latest-version-and-keep-work|Introducing Manus collaboration]]
-- Later: 2025-09-16 · Gamma · [[Changes/Gamma/2025-09-16-gamma-for-teams-effortlessly-on-brand|Gamma for teams: Effortlessly on-brand]]
+- Earlier: 2025-09-01 · Lovable · [[Changes/Lovable/2025-09-01-flexible-plan-management|Flexible plan management]]
+- Later: 2025-09-22 · ChatGPT · [[Changes/ChatGPT/2025-09-22-we-re-launching-chatgpt-go-our-low-cost-subscription-plan-in-indonesia-for-rp-75|ChatGPT launches ChatGPT Go, our low cost subscription plan, in Indonesia]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

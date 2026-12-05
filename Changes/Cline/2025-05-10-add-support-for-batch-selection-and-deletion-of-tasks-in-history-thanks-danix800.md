@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 5d74ffc8bfbed6c91bf775b2d80e005f21c20352bb3d13c5306b381308c8d8ff
+machine_hash: 68c8a325f4a507c665d1c8b5ae6c81bf0a894fdb31e13ac42a73a43c5ab051f4
 product: cline
 product_name: Cline
 record:
@@ -64,6 +64,8 @@ type: change
 # Add support for batch selection and deletion of tasks in history (Thanks danix800!)
 
 **Cline** · 2025-05-10 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://github.com/cline/cline/releases/tag/v3.15.0) · from [[Releases/Cline/cline-2025-05-10-v3-15-0-github-217736982-d6f408d0|v3.15.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -90,7 +92,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

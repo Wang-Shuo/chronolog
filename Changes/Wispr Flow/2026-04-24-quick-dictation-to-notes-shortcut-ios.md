@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 4731ab323424197d403ab4ceeeaeb69a8d05c681bf51e587758ae6ec561e9ad8
+machine_hash: c518e30e2e506818ecad9d23aefa726de0d70ef531f5392c2801484887c114d0
 product: wispr-flow
 product_name: Wispr Flow
 record:
@@ -65,6 +65,8 @@ type: change
 # Quick Dictation to Notes shortcut (iOS)
 
 **Wispr Flow** · 2026-04-24 · [[Themes/voice|Voice and Audio]] · Launch · [Official source](https://wisprflow.ai/whats-new#april-2026) · from [[Releases/Wispr Flow/wispr-flow-2026-04-24-2026-04-24-4062672c|Wispr Flow updates — 2026-04-24]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -80,14 +82,14 @@ type: change
 
 - [[Changes/Wispr Flow/2026-04-24-less-bubble-more-screen-android|Less bubble, more screen (Android)]] · Mobile and Desktop
 - [[Changes/Wispr Flow/2026-04-24-reliability-improvements-android|Reliability improvements (Android)]] · Mobile and Desktop
-- [[Changes/Wispr Flow/2026-04-24-reliability-improvements-desktop|Reliability improvements (Desktop)]] · Mobile and Desktop
-- [[Changes/Wispr Flow/2026-04-24-control-how-your-transcripts-are-stored-desktop|Control how your transcripts are stored (Desktop)]] · Mobile and Desktop
+- [[Changes/Wispr Flow/2026-04-24-reliability-improvements-desktop|Reliability improvements (Desktop)]] · Account and Access
+- [[Changes/Wispr Flow/2026-04-24-control-how-your-transcripts-are-stored-desktop|Control how your transcripts are stored (Desktop)]] · Safety and Privacy
 - [[Changes/Wispr Flow/2026-04-24-cleaner-notification-tray-android|Cleaner notification tray (Android)]] · Mobile and Desktop
 - [[Changes/Wispr Flow/2026-04-24-copy-button-after-dictation-android|Copy button after dictation (Android)]] · Voice and Audio
 - [[Changes/Wispr Flow/2026-04-24-adjustable-bubble-opacity-android|Adjustable bubble opacity (Android)]] · Mobile and Desktop
 - [[Changes/Wispr Flow/2026-04-24-share-an-invite-link-to-grow-your-team-desktop|Share an invite link to grow your team (Desktop)]] · Enterprise and Administration
-- [[Changes/Wispr Flow/2026-04-24-insights-see-how-you-use-flow-desktop|Insights: see how you use Flow (Desktop)]] · Mobile and Desktop
-- [[Changes/Wispr Flow/2026-04-24-auto-cleanup-choose-how-much-flow-edits-for-you-desktop|Auto Cleanup: choose how much Flow edits for you (Desktop)]] · Mobile and Desktop
+- [[Changes/Wispr Flow/2026-04-24-insights-see-how-you-use-flow-desktop|Insights: see how you use Flow (Desktop)]] · Voice and Audio
+- [[Changes/Wispr Flow/2026-04-24-auto-cleanup-choose-how-much-flow-edits-for-you-desktop|Auto Cleanup: choose how much Flow edits for you (Desktop)]] · Voice and Audio
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
@@ -100,7 +102,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

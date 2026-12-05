@@ -7,7 +7,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 1ceddb0a81528a70c34cf190a0d95cac4e26b85a8e2befaefd014ab7e07666e2
+machine_hash: 6c0722f41369d6f4a96381abaead54d458b5471eef2731da126afa345ce47061
 product: raycast
 product_name: Raycast
 record:
@@ -97,7 +97,7 @@ Source: https://www.raycast.com/changelog/windows/2-9
 - [[Changes/Raycast/2026-10-22-ai-newly-installed-extension-provided-models-are-now-searchable-in-model-pickers-a5ceb9|AI : Newly installed Extension-provided models are now searchable in model pickers]] · Model Support
 - [[Changes/Raycast/2026-10-22-ai-chat-commands-sent-to-ai-chat-such-as-send-to-ai-chat-or-dictation-now-respec-d0fe95|AI Chat : Commands sent to AI Chat (such as Send to AI Chat or Dictation) now…]] · Voice and Audio
 - [[Changes/Raycast/2026-10-22-restart-frontmost-app-new-command-that-quits-and-reopens-the-app-you-re-currentl|Restart Frontmost App : New command that quits and reopens the app you're currently using]] · Developer Workflow
-- [[Changes/Raycast/2026-10-22-this-update-brings-new-commands-useful-improvements-and-plenty-of-fixes-across-r-e70c05|This update brings new commands, useful improvements, and plenty of fixes across Raycast]] · Memory and Personalization
+- [[Changes/Raycast/2026-10-22-this-update-brings-new-commands-useful-improvements-and-plenty-of-fixes-across-r-e70c05|This update brings new commands, useful improvements, and plenty of fixes across Raycast]] · Interface Experience
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: change
-machine_hash: c44ef8b372de9401c3d538b8b8e5d9b0c56aceeb34f415050a9713fd9ba73ac4
+machine_hash: 6962ba53e44959088e18be60cd4c31b8d95c44e0bdc8b62c98c5e15f1a7e082a
 product: openhands
 product_name: OpenHands
 record:
@@ -60,6 +60,8 @@ type: change
 # feat: add a typed agent action for launching local or Cloud child conversations
 
 **OpenHands** · 2026-08-07 · [[Themes/agent-mode|Agent Mode]] · [Official source](https://github.com/OpenHands/OpenHands/releases/tag/v1.11.0) · from [[Releases/OpenHands/openhands-2026-08-07-v1-11-0-github-366925866-b56d8fd7|v1.11.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -82,13 +84,13 @@ type: change
 ## Nearby in Agent Mode
 
 - Earlier: 2026-08-07 · HeyGen · [[Changes/HeyGen/2026-08-07-hyperframes-in-video-agent|Hyperframes in Video Agent]]
-- Later: 2026-08-07 · Replit · [[Changes/Replit/2026-08-07-agent|Agent]]
+- Later: 2026-08-10 · Ollama · [[Changes/Ollama/2026-08-10-muse-glimmer-is-now-available-on-all-platforms-muse-glimmer-can-power-coding-age|Muse Glimmer is now available on all platforms]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

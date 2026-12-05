@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 96cb099f2bbee807a7ce2c98cd6a06c759a17bbee148a3638bb52c56d6d71f25
+machine_hash: 2e229856c4a260da674712d280a2c6b5716e0c14e440bf3846e3d4a1184ec0ec
 product: ollama
 product_name: Ollama
 record:
@@ -54,12 +54,12 @@ record:
   title: '[IBM Granite 3.3](https://ollama.com/library/granite3.3)'
   type: change
 related_changes:
+- '[[Changes/Cline/2025-04-13-use-improved-context-management|Use improved context
+  management]]'
 - '[[Changes/Cline/2025-04-14-2-context-window-changes-in-v3-12-2|2 Context Window
   changes in v3.12.2]]'
 - '[[Changes/Cursor/2025-04-15-automated-and-improved-rules-15afc6|Automated and improved
   rules]]'
-- '[[Changes/Cursor/2025-04-15-project-structure-in-context-beta|Project structure
-  in context (Beta)]]'
 source_release: '[[Releases/Ollama/ollama-2025-04-17-v0-6-6-github-212992425-44f7b6e3|ollama-2025-04-17-v0-6-6-github-212992425-44f7b6e3]]'
 source_type: github_releases
 theme: context-window
@@ -71,6 +71,8 @@ type: change
 # [IBM Granite 3.3](https://ollama.com/library/granite3.3)
 
 **Ollama** · 2025-04-17 · [[Themes/context-window|Context Window]] · [Official source](https://github.com/ollama/ollama/releases/tag/v0.6.6) · from [[Releases/Ollama/ollama-2025-04-17-v0-6-6-github-212992425-44f7b6e3|v0.6.6]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -90,14 +92,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Context Window
 
-- Earlier: 2025-04-15 · Cursor · [[Changes/Cursor/2025-04-15-project-structure-in-context-beta|Project structure in context (Beta)]]
+- Earlier: 2025-04-15 · Cursor · [[Changes/Cursor/2025-04-15-automated-and-improved-rules-15afc6|Automated and improved rules]]
 - Later: 2025-04-24 · LM Studio · [[Changes/LM Studio/2025-04-24-chat-sidebar-segments-context-and-model|Chat sidebar segments: Context and Model]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

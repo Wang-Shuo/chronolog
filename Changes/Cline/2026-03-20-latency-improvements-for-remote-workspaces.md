@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 5ae23f71936a00e4e66e1ee851b04b07fb2bf152afa9efdb46b436667c0095a7
+machine_hash: bd5a489a1b113389b90d6b413d079615f27636333e1746b235e62d3000ce0154
 product: cline
 product_name: Cline
 record:
@@ -57,6 +57,8 @@ type: change
 # Latency improvements for remote workspaces
 
 **Cline** · 2026-03-20 · [[Themes/reliability-performance|Reliability and Performance]] · [Official source](https://github.com/cline/cline/releases/tag/v3.75.0) · from [[Releases/Cline/cline-2026-03-20-v3-75-0-github-299635451-bdc74f9a|v3.75.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -81,7 +83,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

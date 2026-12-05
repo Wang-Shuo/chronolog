@@ -2,8 +2,8 @@
 changes_count: 1
 date: '2026-07-29'
 description: 'ChatGPT release ChatGPT for Academic Researchers on 2026-07-29: 1 tracked
-  change across Pricing Model'
-machine_hash: 752c0839516c2d6f9b74badfbd7126a9b97ba8a6489eaa781eb644c002c96088
+  change across Account and Access'
+machine_hash: 05b0aedb0508bc429d811f0202407c160679dcd9f7e7d7661953ee683fce683a
 product: chatgpt
 product_name: ChatGPT
 record:
@@ -47,5 +47,5 @@ Tracked 1 card from 1 candidate line.
 
 ## Change Cards
 <!-- chronolog:begin region="cards" -->
-- [[Changes/ChatGPT/2026-07-29-research-rarely-happens-alone-chatgpt-for-academic-researchers-gives-faculty-and|ChatGPT for Academic Researchers]] · Pricing Model · Pricing
+- [[Changes/ChatGPT/2026-07-29-research-rarely-happens-alone-chatgpt-for-academic-researchers-gives-faculty-and|ChatGPT for Academic Researchers]] · Account and Access
 <!-- chronolog:end -->

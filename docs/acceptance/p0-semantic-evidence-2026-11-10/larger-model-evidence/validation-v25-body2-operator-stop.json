@@ -1,0 +1,13 @@
+{
+  "operator_stopped": true,
+  "at": "2026-11-10T19:54:16.538048+00:00",
+  "worker_pids": [
+    21387
+  ],
+  "predictions_completed_at_signal": 6,
+  "reason": "Full 133 validation exposed a 284-token input taking about 92 seconds after the three short resource inputs. Stop for operational resource diagnosis and a smaller prompt-cache representation before expanding further. No labels or correctness results were inspected to make this stop decision.",
+  "predeclared_hard_limit_triggered": false,
+  "quality_result": null,
+  "new_holdout_selected": false,
+  "all_artifacts_preserved": true
+}

@@ -1,23 +1,23 @@
 ---
 card_id: elevenlabs-2026-08-03-3ed992
 date: '2026-08-03'
-description: 'ElevenLabs · 2026-08-03 · Apps and Integrations: [v0.12.1](https://github.com/elevenlabs/elevenlabs-mcp/releases/tag/v0.12.1)
-  - Includes the v0.11 tool updates…'
+description: 'ElevenLabs · 2026-08-03 · Voice and Audio: [v0.12.1](https://github.com/elevenlabs/elevenlabs-mcp/releases/tag/v0.12.1)
+  - Includes the v0.11 tool updates and a…'
 diffusion:
-  first_in_tracked: '[[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If
-    you have a recording with each speaker with a different microphone, or saved…]]'
+  first_in_tracked: '[[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support
+    for Inline Notes]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 2789
+  lag_days: 2947
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
-  theme: apps-integrations
+  theme: voice
   tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: be4d3a7bf20002bbe826d8b8c0c8af1b6bb007ebd7d731435e04ea399415ac87
+machine_hash: 58b58d1d00d89b5e98de12fe9ec248f2d2e1267a49a95f7e8e5b9d0bcbd9e45a
 product: elevenlabs
 product_name: ElevenLabs
 record:
@@ -46,18 +46,20 @@ record:
   slug: mcp-server
   source_release: elevenlabs-2026-08-03-2026-08-03-8b25a66a
   source_type: elevenlabs_changelog
-  theme: apps-integrations
+  theme: voice
+  theme_resolution: semantic-boundary-review-v1
   title: MCP Server
   type: change
 related_changes:
-- '[[Changes/Replit/2026-07-31-connect-more-mcp-servers|Connect more MCP servers]]'
-- '[[Changes/OpenCode/2026-08-01-stopped-mcp-sse-connections-from-getting-stuck-in-reconnect-loops-after-server-e|Stopped
-  MCP SSE connections from getting stuck in reconnect loops after server error…]]'
-- '[[Changes/Cursor/2026-08-03-cursor-can-now-read-write-and-act-across-your-google-workspace|Google
-  Workspace Plugins]]'
+- '[[Changes/GitHub Copilot CLI/2026-07-30-voice-mode-pauses-playing-media-before-recording-and-resumes-it-afterward-where|Voice
+  mode pauses playing media before recording and resumes it afterward, where…]]'
+- '[[Changes/Runway/2026-07-30-elevenlabs-v3-is-now-available-on-runway-dev-generate-expressive-text-to-speech|Eleven
+  v3]]'
+- '[[Changes/Google Antigravity/2026-07-31-increased-voice-recording-limits|Increased
+  voice recording limits]]'
 source_release: '[[Releases/ElevenLabs/elevenlabs-2026-08-03-2026-08-03-8b25a66a|elevenlabs-2026-08-03-2026-08-03-8b25a66a]]'
 source_type: elevenlabs_changelog
-theme: apps-integrations
+theme: voice
 title: MCP Server
 type: change
 ---
@@ -65,7 +67,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # MCP Server
 
-**ElevenLabs** · 2026-08-03 · [[Themes/apps-integrations|Apps and Integrations]] · Launch · [Official source](https://elevenlabs.io/docs/changelog/2026/8/3) · from [[Releases/ElevenLabs/elevenlabs-2026-08-03-2026-08-03-8b25a66a|ElevenLabs updates — 2026-08-03]]
+**ElevenLabs** · 2026-08-03 · [[Themes/voice|Voice and Audio]] · Launch · [Official source](https://elevenlabs.io/docs/changelog/2026/8/3) · from [[Releases/ElevenLabs/elevenlabs-2026-08-03-2026-08-03-8b25a66a|ElevenLabs updates — 2026-08-03]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -80,26 +84,25 @@ type: change
 ## Also in this release
 
 - [[Changes/ElevenLabs/2026-08-03-elevenagents|ElevenAgents]] · Agent Mode
-- [[Changes/ElevenLabs/2026-08-03-speech-to-text|Speech to Text]] · Voice and Audio
 - [[Changes/ElevenLabs/2026-08-03-voices|Voices]] · Voice and Audio
 - [[Changes/ElevenLabs/2026-08-03-voices-73a8c6|Voices]] · Voice and Audio
 - [[Changes/ElevenLabs/2026-08-03-voices-78649b|Voices]] · Voice and Audio
 - [[Changes/ElevenLabs/2026-08-03-text-to-speech|Text to Speech]] · Voice and Audio
-- [[Changes/ElevenLabs/2026-08-03-sdk-releases|SDK Releases]] · Apps and Integrations
 - [[Changes/ElevenLabs/2026-08-03-packages|Packages]] · Agent Mode
+- [[Changes/ElevenLabs/2026-08-03-speech-to-text|Speech to Text]] · Other changes
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Apps and Integrations
+## Nearby in Voice and Audio
 
-- Earlier: 2026-08-03 · Cursor · [[Changes/Cursor/2026-08-03-cursor-can-now-read-write-and-act-across-your-google-workspace|Google Workspace Plugins]]
-- Later: 2026-08-03 · GitHub Copilot CLI · [[Changes/GitHub Copilot CLI/2026-08-03-4-apps-and-integrations-changes-in-v1-0-78|4 Apps and Integrations changes in v1.0.78]]
+- Earlier: 2026-07-31 · Google Antigravity · [[Changes/Google Antigravity/2026-07-31-increased-voice-recording-limits|Increased voice recording limits]]
+- Later: 2026-08-05 · Descript · [[Changes/Descript/2026-08-05-filler-word-removal-in-five-more-languages|Filler-word removal in five more languages]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

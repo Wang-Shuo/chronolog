@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 2ef73c4575912473e2a14b0a7cb0f9150e06fb0daffde531269083fb45c73f53
+machine_hash: 36c09e6d050d3f660ce37b320c5474c47edd05703bec1945c99cda209ce8344c
 product: windsurf
 product_name: Windsurf
 record:
@@ -60,6 +60,8 @@ type: change
 # Hardened migration from Windsurf on Windows to preserve shortcut icon
 
 **Windsurf** · 2026-06-06 · [[Themes/mobile-desktop|Mobile and Desktop]] · [Official source](https://docs.devin.ai/desktop/changelog#v3-0-28) · from [[Releases/Windsurf/windsurf-2026-06-06-v3-0-28-9d5b371b|v3.0.28]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,7 +88,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 52eb69299b0586f1f1fcaa33369a0d778399eee7f069887cb111e0df7d5cef55
+machine_hash: 56f44d8945016db77aa66f1e9fd08d02803b393cac118b58112a51a7f622b49b
 product: suno
 product_name: Suno
 record:
@@ -59,6 +59,8 @@ type: change
 # The mobile app just got better
 
 **Suno** · 2026-05-14 · [[Themes/mobile-desktop|Mobile and Desktop]] · [Official source](https://suno.com/release-notes/mobile-app-improvements) · from [[Releases/Suno/suno-2026-05-14-e-mobile-app-improvements-51a0c9d7|Mobile App Improvements]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -83,7 +85,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

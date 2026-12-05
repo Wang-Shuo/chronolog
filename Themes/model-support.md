@@ -3,7 +3,7 @@ created: '2023-01-09'
 date: '2026-11-06'
 description: 'Research question: how do the tracked products add, choose between and
   retire models?'
-machine_hash: add5d6a8be9c8b4d84ae4ac9b6a9c1d8f90f3dd9f661c8d9ff8f2702eaebcb36
+machine_hash: f76b849ad2c9980461ef00da779e4bbce2a219a003e1778db4739bf5d7ae1cf5
 modified: '2026-11-06'
 products_involved:
 - Aider
@@ -61,7 +61,9 @@ title: Model Support
 <!-- chronolog:begin region="header" -->
 # Model Support
 
-2,142 tracked changes across Aider, AnythingLLM, ChatGPT, Claude, Claude Code, Cline, Codex CLI, Cursor, DeepSeek API, Descript, Devin, Dify, ElevenLabs, Gamma, Gemini, Gemini CLI, GitHub Copilot CLI, Google Antigravity, HeyGen, Kimi Code, Krea, LM Studio, Lovable, Manus, Microsoft 365 Copilot, Midjourney, Notion, Ollama, Open WebUI, OpenClaw, OpenCode, OpenHands, Qoder, Raycast, Recraft, Replit, Runway, Suno, Superwhisper, Windsurf, Wispr Flow, Z.ai API and v0 · 2023-01-09 → 2026-11-06 · OpenClaw averages 18.4 cards per release, Microsoft 365 Copilot 11.2, ElevenLabs 8.1, Codex CLI 8.0, Open WebUI 7.6, Gemini CLI 7.5, Devin 7.5, AnythingLLM 7.3, Dify 7.2, Claude Code 7.0, GitHub Copilot CLI 6.3, OpenCode 6.0, HeyGen 5.3, Raycast 5.2, Google Antigravity 5.0, Replit 4.9, Kimi Code 4.5, Qoder 4.2, Cursor 4.0, Lovable 3.9, OpenHands 3.8, Wispr Flow 3.8, Aider 3.7, Notion 3.6, LM Studio 3.3, Cline 3.0, Krea 3.0, Ollama 3.0, Descript 2.9, v0 2.9, Midjourney 2.7, Windsurf 2.6, Suno 2.1, Superwhisper 2.1, Z.ai API 2.1, Recraft 1.8, Gamma 1.8, ChatGPT 1.7, Gemini 1.5, Claude 1.3, Manus 1.2, DeepSeek API 1.1, Runway 1.0
+2,129 tracked changes across Aider, AnythingLLM, ChatGPT, Claude, Claude Code, Cline, Codex CLI, Cursor, DeepSeek API, Descript, Devin, Dify, ElevenLabs, Gamma, Gemini, Gemini CLI, GitHub Copilot CLI, Google Antigravity, HeyGen, Kimi Code, Krea, LM Studio, Lovable, Manus, Microsoft 365 Copilot, Midjourney, Notion, Ollama, Open WebUI, OpenClaw, OpenCode, OpenHands, Qoder, Raycast, Recraft, Replit, Runway, Suno, Superwhisper, Windsurf, Wispr Flow, Z.ai API and v0 · 2023-01-09 → 2026-11-06 · OpenClaw averages 18.4 cards per release, Microsoft 365 Copilot 11.2, Codex CLI 8.0, Open WebUI 7.6, Gemini CLI 7.5, ElevenLabs 7.5, Devin 7.5, AnythingLLM 7.2, Dify 7.1, Claude Code 7.0, GitHub Copilot CLI 6.3, OpenCode 6.0, Raycast 5.2, HeyGen 5.2, Google Antigravity 5.0, Replit 4.7, Kimi Code 4.5, Qoder 4.1, Cursor 4.0, Lovable 3.9, OpenHands 3.8, Wispr Flow 3.8, Aider 3.7, Notion 3.6, LM Studio 3.3, Krea 3.0, Cline 3.0, Descript 2.9, Ollama 2.9, v0 2.9, Midjourney 2.7, Windsurf 2.6, Suno 2.1, Superwhisper 2.1, Z.ai API 2.1, Recraft 1.8, Gamma 1.7, ChatGPT 1.7, Gemini 1.5, Claude 1.3, Manus 1.2, DeepSeek API 1.1, Runway 1.0
+
+Theme classification: **54 reviewed** · **2,075 unreviewed candidates**. Classification review does not establish first availability or equivalent capabilities.
 <!-- chronolog:end -->
 
 ## Research summary
@@ -79,17 +81,58 @@ Claude Code announces models inside its releases: [v2.1.32 on 2026-02-05](https:
 
 ## Key moments
 <!-- chronolog:begin region="moments" -->
-Selected automatically from launches and standalone announcements.
+No capability evidence has been verified for this theme. Use the timeline to inspect unreviewed archive records.
 
-| Quarter | Aider | AnythingLLM | ChatGPT | Claude | Claude Code | Cline | Codex CLI | Cursor | DeepSeek API | Descript | Devin | Dify | ElevenLabs | Gamma | Gemini | Gemini CLI | GitHub Copilot CLI | Google Antigravity | HeyGen | Kimi Code | Krea | LM Studio | Lovable | Manus | Microsoft 365 Copilot | Midjourney | Notion | Ollama | Open WebUI | OpenClaw | OpenCode | OpenHands | Qoder | Raycast | Recraft | Replit | Runway | Suno | Superwhisper | Windsurf | Wispr Flow | Z.ai API | v0 |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| **First in archive** | <time datetime="2023-06-07">2023-06-07</time> [[Changes/Aider/2023-06-07-added-support-for-gpt-3-5-turbo-and-gpt-4-32k\|Added support for gpt-3.5-turbo and gpt-4-32k]] | <time datetime="2024-07-26">2024-07-26</time> [[Changes/AnythingLLM/2024-07-26-47-model-support-changes-in-v1-0-0\|47 Model Support changes in v1.0.0]] | <time datetime="2023-01-09">2023-01-09</time> [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr\|We made more improvements to the ChatGPT model!]] | <time datetime="2025-08-05">2025-08-05</time> [[Changes/Claude/2025-08-05-claude-opus-4-1\|Claude Opus 4.1]] | <time datetime="2026-01-09">2026-01-09</time> [[Changes/Claude Code/2026-01-09-merged-slash-commands-and-skills-simplifying-the-mental-model-with-no-change-in\|Merged slash commands and skills, simplifying the mental model with no change in behavior]] | <time datetime="2024-08-11">2024-08-11</time> [[Changes/Cline/2024-08-11-adds-option-to-choose-other-claude-models-gpt-4o-deepseek-and-mistral-if-you-use\|Adds option to choose other Claude models…]] | <time datetime="2025-07-08">2025-07-08</time> [[Changes/Codex CLI/2025-07-08-makes-it-possible-to-configure-custom-http-headers-when-making-requests-to-model\|Makes it possible to configure custom HTTP headers when making requests to model providers]] | <time datetime="2023-03-30">2023-03-30</time> [[Changes/Cursor/2023-03-30-use-an-openai-api-key-for-unlimited-requests-at-cost-gpt-4-access-if-available\|Use an OpenAI API key for unlimited requests at cost (GPT-4 access if available)]] | <time datetime="2024-05-17">2024-05-17</time> [[Changes/DeepSeek API/2024-05-17-deepseek-chat\|deepseek-chat]] | <time datetime="2025-08-29">2025-08-29</time> [[Changes/Descript/2025-08-29-how-to-access-eleven-labs-v3\|How to access Eleven Labs V3]] | <time datetime="2025-02-26">2025-02-26</time> [[Changes/Devin/2025-02-26-sonnet-3-7-in-devin-we-incorporated-sonnet-3-7-in-devin-on-2-24-with-optimizatio\|Sonnet 3.7 in Devin]] | <time datetime="2023-05-25">2023-05-25</time> [[Changes/Dify/2023-05-25-feat-gpt4-max-token-set-to-8k-by-iamjoel-in-https-github-com-langgenius-dify-pul\|feat: gpt4 max token set to 8k]] | <time datetime="2024-10-13">2024-10-13</time> [[Changes/ElevenLabs/2024-10-13-model\|Model]] | <time datetime="2025-11-24">2025-11-24</time> [[Changes/Gamma/2025-11-24-nano-banana-pro-now-available-in-gamma-it-s-the-first-model-that-can-perfectly-h\|New image model: Nano Banana Pro]] | <time datetime="2023-05-15">2023-05-15</time> [[Changes/Gemini/2023-05-15-more-concise-summaries\|More concise summaries]] | <time datetime="2025-06-28">2025-06-28</time> [[Changes/Gemini CLI/2025-06-28-release-notes-at-https-github-com-google-gemini-gemini-cli-discussions-2301\|Release notes at: (source link)]] | <time datetime="2025-09-29">2025-09-29</time> [[Changes/GitHub Copilot CLI/2025-09-29-3-model-support-changes-in-v0-0-329\|3 Model Support changes in v0.0.329]] | <time datetime="2025-12-17">2025-12-17</time> [[Changes/Google Antigravity/2025-12-17-2-model-support-changes-in-ide-v1-12-4-gemini-3-flash\|2 Model Support changes in IDE v1.12.4 — Gemini 3 Flash]] | <time datetime="2026-03-31">2026-03-31</time> [[Changes/HeyGen/2026-03-31-we-ll-take-footage-at-any-resolution-and-give-you-a-crisp-sharp-4k-file-powered\|We’ll take footage at any resolution and give you a crisp, sharp 4K file, powered…]] | <time datetime="2026-05-26">2026-05-26</time> [[Changes/Kimi Code/2026-05-26-3-model-support-changes-in-kimi-code-0-2-0\|3 Model Support changes in Kimi Code 0.2.0]] | <time datetime="2026-04-14">2026-04-14</time> [[Changes/Krea/2026-04-14-compare-models-side-by-side\|Compare models side by side]] | <time datetime="2024-10-22">2024-10-22</time> [[Changes/LM Studio/2024-10-22-8-model-support-changes-in-lm-studio-0-3-5\|8 Model Support changes in LM Studio 0.3.5]] | <time datetime="2025-02-12">2025-02-12</time> [[Changes/Lovable/2025-02-12-increased-capacity-for-llm-calls-reducing-the-risk-of-mid-process-rate-limits\|Increased capacity for LLM calls, reducing the risk of mid-process rate limits]] | <time datetime="2025-06-09">2025-06-09</time> [[Changes/Manus/2025-06-09-veo3-allows-for-that-extra-visual-finesse-in-comparison-to-our-default-model-the\|Veo3 allows for that extra visual finesse in comparison to our default model]] | <time datetime="2026-01-13">2026-01-13</time> [[Changes/Microsoft 365 Copilot/2026-01-13-build-smarter-agents-with-gpt-5-in-agent-builder-android-windows-ios-mac-web-mic\|Build smarter agents with GPT-5 in Agent Builder Android, Windows, iOS, Mac…]] | <time datetime="2024-06-17">2024-06-17</time> [[Changes/Midjourney/2024-06-17-we-re-starting-a-new-research-project-to-explore-the-origins-of-beauty-basically\|We're starting a new research project to explore the origins of beauty.]] | <time datetime="2024-06-18">2024-06-18</time> [[Changes/Notion/2024-06-18-now-with-gpt-4\|Now with GPT-4]] | <time datetime="2023-07-21">2023-07-21</time> [[Changes/Ollama/2023-07-21-3-model-support-changes-in-v0-0-11\|3 Model Support changes in v0.0.11]] | <time datetime="2024-03-10">2024-03-10</time> [[Changes/Open WebUI/2024-03-10-4-model-support-changes-in-v0-1-111\|4 Model Support changes in v0.1.111]] | <time datetime="2026-06-30">2026-06-30</time> [[Changes/OpenClaw/2026-06-30-32-model-support-changes-in-v2026-6-11\|32 Model Support changes in v2026.6.11]] | <time datetime="2025-12-30">2025-12-30</time> [[Changes/OpenCode/2025-12-30-core-add-extract-reasoning-middleware\|Core Add extract reasoning middleware]] | <time datetime="2024-06-29">2024-06-29</time> [[Changes/OpenHands/2024-06-29-2-model-support-changes-in-0-7-0\|2 Model Support changes in 0.7.0]] | <time datetime="2026-08-27">2026-08-27</time> [[Changes/Qoder/2026-08-27-added-original-and-discounted-usage-multipliers-to-the-model-menu\|Added original and discounted usage multipliers to the model menu]] | <time datetime="2023-07-27">2023-07-27</time> [[Changes/Raycast/2023-07-27-gpt-4-everywhere-on-your-mac\|GPT-4 Everywhere on Your Mac]] | <time datetime="2025-04-03">2025-04-03</time> [[Changes/Recraft/2025-04-03-creativity-thrives-on-options-that-s-why-we-re-expanding-recraft-to-support-exte\|Creativity thrives on options]] | <time datetime="2025-02-28">2025-02-28</time> [[Changes/Replit/2025-02-28-claude-3-7-sonnet-release\|Claude 3.7 Sonnet release]] | <time datetime="2024-04-15">2024-04-15</time> [[Changes/Runway/2024-04-15-a-newly-designed-ai-training-page-lets-you-easily-find-all-custom-models-and-you\|Redesigned AI Training]] | <time datetime="2024-02-22">2024-02-22</time> [[Changes/Suno/2024-02-22-v3-is-coming-soon-and-we-believe-it-has-the-potential-to-redefine-the-state-of-t\|V3 is coming soon, and we believe it has the potential to redefine…]] | <time datetime="2023-08-03">2023-08-03</time> [[Changes/Superwhisper/2023-08-03-added-nano-model-between-the-smallest-fast-model-and-the-standard-model\|Added "Nano" model, between the smallest "Fast" model and the "Standard" model]] | <time datetime="2025-04-14">2025-04-14</time> [[Changes/Windsurf/2025-04-14-gpt-4-1-available\|GPT 4.1 Available]] | <time datetime="2026-06-24">2026-06-24</time> [[Changes/Wispr Flow/2026-06-24-more-consistent-and-accurate-formatting-all-platforms\|More consistent and accurate formatting (All platforms)]] | <time datetime="2026-02-12">2026-02-12</time> [[Changes/Z.ai API/2026-02-12-it-directly-benchmarks-against-claude-opus-4-5-in-code-logic-density-and-systems\|It directly benchmarks against Claude Opus 4.5 in code-logic density…]] | <time datetime="2025-11-18">2025-11-18</time> [[Changes/v0/2025-11-18-all-users-can-now-try-v0-with-gemini-3-pro-preview-for-one-week\|Gemini 3 Pro Preview]] |
-| 2026 Q4 | · | · | <time datetime="2026-10-07">2026-10-07</time> [[Changes/ChatGPT/2026-10-07-we-re-introducing-gpt-6-with-intelligent-ui-in-chatgpt-chatgpt-can-now-combine-t\|GPT-6 and Intelligent UI in ChatGPT]] | <time datetime="2026-10-07">2026-10-07</time> [[Changes/Claude/2026-10-07-claude-haiku-5-5-launch\|Claude Haiku 5.5 launch]] | · | · | · | · | <time datetime="2026-10-17">2026-10-17</time> [[Changes/DeepSeek API/2026-10-17-deepseek-v4-1-flash-1017-update\|DeepSeek-V4.1-Flash-1017 Update]] | <time datetime="2026-10-13">2026-10-13</time> [[Changes/Descript/2026-10-13-a-year-of-usage-history\|A year of usage history]] | <time datetime="2026-10-30">2026-10-30</time> [[Changes/Devin/2026-10-30-typed-finding-tags\|Typed Finding Tags]] | · | <time datetime="2026-11-02">2026-11-02</time> [[Changes/ElevenLabs/2026-11-02-sfx-v3\|SFX v3]] | · | <time datetime="2026-10-13">2026-10-13</time> [[Changes/Gemini/2026-10-13-introducing-gemini-4-argon-our-frontier-model-for-complex-tasks\|Introducing Gemini 4 Argon: our frontier model for complex tasks]] | · | · | <time datetime="2026-10-26">2026-10-26</time> [[Changes/Google Antigravity/2026-10-26-gemini-4-argon-refreshed-agent-interface-and-inline-diff-shortcuts\|Gemini 4 Argon, Refreshed Agent Interface, and Inline Diff Shortcuts]] | <time datetime="2026-10-13">2026-10-13</time> [[Changes/HeyGen/2026-10-13-elevenlabs-v4-for-speech\|ElevenLabs v4 for speech]] | · | <time datetime="2026-11-04">2026-11-04</time> [[Changes/Krea/2026-11-04-model-access-is-now-access-controls\|Model Access is now Access Controls]] | · | <time datetime="2026-10-20">2026-10-20</time> [[Changes/Lovable/2026-10-20-seedream-5-pro-and-seedance-2-5-for-your-app-s-ai-features\|Seedream 5 Pro and Seedance 2.5 for your app's AI features]] | · | <time datetime="2026-10-06">2026-10-06</time> [[Changes/Microsoft 365 Copilot/2026-10-06-regenerate-response-for-alternative-answers-web-microsoft-365-copilot\|Regenerate response for alternative answers Web (Microsoft 365 Copilot)]] | · | <time datetime="2026-10-19">2026-10-19</time> [[Changes/Notion/2026-10-19-meet-auto-our-upgraded-model-router\|Meet Auto, our upgraded model router 🔀]] | <time datetime="2026-10-14">2026-10-14</time> [[Changes/Ollama/2026-10-14-decision-models-are-now-available-on-cloud-use-clef-cloud-and-clef-flash-cloud-t\|Decision models are now available on cloud]] | · | · | <time datetime="2026-10-29">2026-10-29</time> [[Changes/OpenCode/2026-10-29-new-default-model-picker\|New Default Model Picker]] | · | · | <time datetime="2026-10-05">2026-10-05</time> [[Changes/Raycast/2026-10-05-auto-model-7d9429\|Auto Model]] | · | <time datetime="2026-10-30">2026-10-30</time> [[Changes/Replit/2026-10-30-gpt-6-1-terra-in-the-model-selector\|GPT-6.1 Terra in the model selector]] | · | <time datetime="2026-10-01">2026-10-01</time> [[Changes/Suno/2026-10-01-meet-the-first-model-to-create-a-speech-and-its-soundtrack-together-in-one-take\|Introducing Speech (beta)]] | · | · | · | · | · |
-| 2026 Q3 | · | · | · | · | <time datetime="2026-08-26">2026-08-26</time> [[Changes/Claude Code/2026-08-26-added-claude-api-cost-optimize-to-profile-an-existing-project-s-claude-api-spend\|Added /claude-api cost-optimize to profile an existing project's Claude API spend…]] | · | <time datetime="2026-09-09">2026-09-09</time> [[Changes/Codex CLI/2026-09-09-gpt-6-astra-is-now-available-in-the-model-picker-and-amazon-bedrock-catalogs-428\|GPT-6-Astra is now available in the model picker and Amazon Bedrock catalogs]] | <time datetime="2026-07-22">2026-07-22</time> [[Changes/Cursor/2026-07-22-optimization-modes-e62142\|Optimization modes]] | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | <time datetime="2026-08-21">2026-08-21</time> [[Changes/Midjourney/2026-08-21-prompt-bar-and-pills\|Prompt bar and pills]] | · | · | · | · | · | · | archive begins <time datetime="2026-08-27">2026-08-27</time> | · | · | · | <time datetime="2026-09-18">2026-09-18</time> [[Changes/Runway/2026-09-18-kling-o3-4k-kling-3-0-standard-kling-o3-standard-and-kling-3-0-motion-control-ar\|Kling Models on Runway MCP]] | · | <time datetime="2026-08-06">2026-08-06</time> [[Changes/Superwhisper/2026-08-06-introducing-the-s1-family-of-models\|Introducing the S1 family of models]] | · | <time datetime="2026-09-17">2026-09-17</time> [[Changes/Wispr Flow/2026-09-17-meet-canto-our-first-speech-model-all-platforms\|Meet Canto, our first speech model (All platforms)]] | · | <time datetime="2026-09-29">2026-09-29</time> [[Changes/v0/2026-09-29-what-counts-towards-chatgpt-usage\|What counts towards ChatGPT usage?]] |
-| 2026 Q2 | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | archive begins <time datetime="2026-05-26">2026-05-26</time> | archive begins <time datetime="2026-04-14">2026-04-14</time> | · | · | · | · | · | · | · | · | archive begins <time datetime="2026-06-30">2026-06-30</time> | · | · | <span class="not-archived">not archived</span> | · | <time datetime="2026-05-14">2026-05-14</time> [[Changes/Recraft/2026-05-14-v4-1-utility-built-for-simplicity\|V4.1 Utility: Built for Simplicity]] | · | · | · | · | <time datetime="2026-04-08">2026-04-08</time> [[Changes/Windsurf/2026-04-08-adaptive-fix\|Adaptive Fix]] | · | · | · |
-| 2026 Q1 | · | <time datetime="2026-03-02">2026-03-02</time> [[Changes/AnythingLLM/2026-03-02-you-can-now-run-complex-multi-step-tool-calls-with-your-llm-provider-and-model\|Run complex, multi-step tool calls with your LLM provider and model]] | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <time datetime="2026-03-18">2026-03-18</time> [[Changes/LM Studio/2026-03-18-new-default-separate-reasoning-content-and-content-in-api-responses-is-now-on-by\|New default: "separate reasoning_content and content in API responses" is now…]] | · | · | archive begins <time datetime="2026-01-13">2026-01-13</time> | · | · | · | · | <span class="not-archived">not archived</span> | · | · | <span class="not-archived">not archived</span> | · | · | · | · | · | · | · | archive begins <time datetime="2026-03-31">2026-03-31</time> | · | · |
+<details class="disclosure">
+<summary>Earliest classified records (unreviewed archive index)</summary>
 
-First in archive: each product's earliest tracked change in this theme. "·" marks a quarter without a key moment, and "not archived" a quarter before the product's archive begins. Archives begin: Aider 2023-06-07 · AnythingLLM 2024-07-26 · ChatGPT 2022-12-15 · Claude 2025-08-01 · Claude Code 2025-12-19 · Cline 2024-07-28 · Codex CLI 2025-06-30 · Cursor 2023-03-14 · DeepSeek API 2024-05-17 · Descript 2018-07-07 · Devin 2024-05-13 · Dify 2023-05-15 · ElevenLabs 2024-10-13 · Gamma 2024-02-14 · Gemini 2023-04-10 · Gemini CLI 2025-06-28 · GitHub Copilot CLI 2025-09-26 · Google Antigravity 2025-11-18 · HeyGen 2025-11-29 · Kimi Code 2026-05-26 · Krea 2026-04-14 · LM Studio 2024-10-22 · Lovable 2024-12-03 · Manus 2025-05-11 · Microsoft 365 Copilot 2026-01-13 · Midjourney 2024-03-07 · Notion 2020-01-09 · Ollama 2023-07-08 · Open WebUI 2024-02-23 · OpenClaw 2026-06-30 · OpenCode 2025-12-19 · OpenHands 2024-06-04 · Qoder 2026-08-27 · Raycast 2020-08-03 · Recraft 2025-01-10 · Replit 2024-12-13 · Runway 2024-01-08 · Suno 2023-12-23 · Superwhisper 2023-08-03 · Windsurf 2025-04-02 · Wispr Flow 2026-03-31 · Z.ai API 2025-09-30 · v0 2025-10-01.
+These are the earliest records assigned to this theme, including fixes and digests. Classification alone does not verify a capability or its first availability.
+
+- Aider: 2023-06-07 · [[Changes/Aider/2023-06-07-added-support-for-gpt-3-5-turbo-and-gpt-4-32k|Added support for gpt-3.5-turbo and gpt-4-32k]]
+- AnythingLLM: 2024-07-26 · [[Changes/AnythingLLM/2024-07-26-47-model-support-changes-in-v1-0-0|47 Model Support changes in v1.0.0]]
+- ChatGPT: 2023-01-09 · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Claude: 2025-08-05 · [[Changes/Claude/2025-08-05-claude-opus-4-1|Claude Opus 4.1]]
+- Claude Code: 2026-01-16 · [[Changes/Claude Code/2026-01-16-added-support-for-pretooluse-hooks-to-return-additionalcontext-to-the-model|Added support for PreToolUse hooks to return additionalContext to the model]]
+- Cline: 2024-08-11 · [[Changes/Cline/2024-08-11-adds-option-to-choose-other-claude-models-gpt-4o-deepseek-and-mistral-if-you-use|Adds option to choose other Claude models…]]
+- Codex CLI: 2025-07-08 · [[Changes/Codex CLI/2025-07-08-makes-it-possible-to-configure-custom-http-headers-when-making-requests-to-model|Makes it possible to configure custom HTTP headers when making requests to model providers]]
+- Cursor: 2023-03-30 · [[Changes/Cursor/2023-03-30-use-an-openai-api-key-for-unlimited-requests-at-cost-gpt-4-access-if-available|Use an OpenAI API key for unlimited requests at cost (GPT-4 access if available)]]
+- DeepSeek API: 2024-05-17 · [[Changes/DeepSeek API/2024-05-17-deepseek-chat|deepseek-chat]]
+- Descript: 2025-08-29 · [[Changes/Descript/2025-08-29-how-to-access-eleven-labs-v3|How to access Eleven Labs V3]]
+- Devin: 2025-02-26 · [[Changes/Devin/2025-02-26-sonnet-3-7-in-devin-we-incorporated-sonnet-3-7-in-devin-on-2-24-with-optimizatio|Sonnet 3.7 in Devin]]
+- Dify: 2023-05-25 · [[Changes/Dify/2023-05-25-feat-gpt4-max-token-set-to-8k-by-iamjoel-in-https-github-com-langgenius-dify-pul|feat: gpt4 max token set to 8k]]
+- ElevenLabs: 2024-10-13 · [[Changes/ElevenLabs/2024-10-13-model|Model]]
+- Gamma: 2025-11-24 · [[Changes/Gamma/2025-11-24-nano-banana-pro-now-available-in-gamma-it-s-the-first-model-that-can-perfectly-h|New image model: Nano Banana Pro]]
+- Gemini: 2023-05-15 · [[Changes/Gemini/2023-05-15-more-concise-summaries|More concise summaries]]
+- Gemini CLI: 2025-07-11 · [[Changes/Gemini CLI/2025-07-11-5-model-support-changes-in-v0-1-10|5 Model Support changes in v0.1.10]]
+- GitHub Copilot CLI: 2025-09-29 · [[Changes/GitHub Copilot CLI/2025-09-29-3-model-support-changes-in-v0-0-329|3 Model Support changes in v0.0.329]]
+- Google Antigravity: 2025-12-17 · [[Changes/Google Antigravity/2025-12-17-2-model-support-changes-in-ide-v1-12-4-gemini-3-flash|2 Model Support changes in IDE v1.12.4 — Gemini 3 Flash]]
+- HeyGen: 2026-03-31 · [[Changes/HeyGen/2026-03-31-we-ll-take-footage-at-any-resolution-and-give-you-a-crisp-sharp-4k-file-powered|We’ll take footage at any resolution and give you a crisp, sharp 4K file, powered…]]
+- Kimi Code: 2026-05-26 · [[Changes/Kimi Code/2026-05-26-3-model-support-changes-in-kimi-code-0-2-0|3 Model Support changes in Kimi Code 0.2.0]]
+- Krea: 2026-04-14 · [[Changes/Krea/2026-04-14-compare-models-side-by-side|Compare models side by side]]
+- LM Studio: 2024-10-22 · [[Changes/LM Studio/2024-10-22-8-model-support-changes-in-lm-studio-0-3-5|8 Model Support changes in LM Studio 0.3.5]]
+- Lovable: 2025-02-12 · [[Changes/Lovable/2025-02-12-increased-capacity-for-llm-calls-reducing-the-risk-of-mid-process-rate-limits|Increased capacity for LLM calls, reducing the risk of mid-process rate limits]]
+- Manus: 2025-06-09 · [[Changes/Manus/2025-06-09-veo3-allows-for-that-extra-visual-finesse-in-comparison-to-our-default-model-the|Veo3 allows for that extra visual finesse in comparison to our default model]]
+- Microsoft 365 Copilot: 2026-01-13 · [[Changes/Microsoft 365 Copilot/2026-01-13-build-smarter-agents-with-gpt-5-in-agent-builder-android-windows-ios-mac-web-mic|Build smarter agents with GPT-5 in Agent Builder Android, Windows, iOS, Mac…]]
+- Midjourney: 2024-06-17 · [[Changes/Midjourney/2024-06-17-we-re-starting-a-new-research-project-to-explore-the-origins-of-beauty-basically|We're starting a new research project to explore the origins of beauty.]]
+- Notion: 2024-06-18 · [[Changes/Notion/2024-06-18-now-with-gpt-4|Now with GPT-4]]
+- Ollama: 2023-07-21 · [[Changes/Ollama/2023-07-21-3-model-support-changes-in-v0-0-11|3 Model Support changes in v0.0.11]]
+- Open WebUI: 2024-03-10 · [[Changes/Open WebUI/2024-03-10-4-model-support-changes-in-v0-1-111|4 Model Support changes in v0.1.111]]
+- OpenClaw: 2026-06-30 · [[Changes/OpenClaw/2026-06-30-32-model-support-changes-in-v2026-6-11|32 Model Support changes in v2026.6.11]]
+- OpenCode: 2025-12-30 · [[Changes/OpenCode/2025-12-30-core-add-extract-reasoning-middleware|Core Add extract reasoning middleware]]
+- OpenHands: 2024-06-29 · [[Changes/OpenHands/2024-06-29-2-model-support-changes-in-0-7-0|2 Model Support changes in 0.7.0]]
+- Qoder: 2026-08-27 · [[Changes/Qoder/2026-08-27-added-original-and-discounted-usage-multipliers-to-the-model-menu|Added original and discounted usage multipliers to the model menu]]
+- Raycast: 2023-07-27 · [[Changes/Raycast/2023-07-27-gpt-4-everywhere-on-your-mac|GPT-4 Everywhere on Your Mac]]
+- Recraft: 2025-04-03 · [[Changes/Recraft/2025-04-03-creativity-thrives-on-options-that-s-why-we-re-expanding-recraft-to-support-exte|Creativity thrives on options]]
+- Replit: 2025-02-28 · [[Changes/Replit/2025-02-28-claude-3-7-sonnet-release|Claude 3.7 Sonnet release]]
+- Runway: 2024-04-15 · [[Changes/Runway/2024-04-15-a-newly-designed-ai-training-page-lets-you-easily-find-all-custom-models-and-you|Redesigned AI Training]]
+- Suno: 2024-02-22 · [[Changes/Suno/2024-02-22-v3-is-coming-soon-and-we-believe-it-has-the-potential-to-redefine-the-state-of-t|V3 is coming soon, and we believe it has the potential to redefine…]]
+- Superwhisper: 2023-08-03 · [[Changes/Superwhisper/2023-08-03-added-nano-model-between-the-smallest-fast-model-and-the-standard-model|Added "Nano" model, between the smallest "Fast" model and the "Standard" model]]
+- Windsurf: 2025-04-14 · [[Changes/Windsurf/2025-04-14-gpt-4-1-available|GPT 4.1 Available]]
+- Wispr Flow: 2026-06-24 · [[Changes/Wispr Flow/2026-06-24-more-consistent-and-accurate-formatting-all-platforms|More consistent and accurate formatting (All platforms)]]
+- Z.ai API: 2025-09-30 · [[Changes/Z.ai API/2025-09-30-we-ve-launched-glm-4-6-the-flagship-coding-model-showcasing-enhanced-performance|We’ve launched GLM-4.6, the flagship coding model, showcasing enhanced performance…]]
+- v0: 2025-11-18 · [[Changes/v0/2025-11-18-all-users-can-now-try-v0-with-gemini-3-pro-preview-for-one-week|Gemini 3 Pro Preview]]
+
+</details>
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="scope" -->
@@ -103,10 +146,6 @@ Scope: tracked-products-only. Entries show same-theme chronology; they do not es
 
 ## Timeline
 <!-- chronolog:begin region="timeline" -->
-<div class="timeline">
-
-Launches, expansions, pricing and policy changes and standalone announcements come first in each year; fixes, digests and other changes are folded beneath them.
-
 <fieldset class="timeline-filter">
 <legend>Show</legend>
 <label><input type="radio" name="timeline-product" id="tl-only-all" checked> All</label>
@@ -155,8 +194,220 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 <label><input type="radio" name="timeline-product" id="tl-only-43"> v0</label>
 </fieldset>
 
+### Reviewed classifications
+
+<div class="timeline">
+
+Launches, expansions, pricing and policy changes and standalone announcements come first in each year; fixes, digests and other changes are folded beneath them.
+
 <details class="disclosure">
-<summary>2026 · 1,142 entries (AnythingLLM 14 · ChatGPT 37 · Claude 15 · Claude Code 96 · Cline 68 · Codex CLI 86 · Cursor 14 · DeepSeek API 4 · Descript 14 · Devin 5 · Dify 16 · ElevenLabs 41 · Gemini 6 · Gemini CLI 28 · GitHub Copilot CLI 89 · Google Antigravity 20 · HeyGen 5 · Kimi Code 38 · Krea 20 · LM Studio 17 · Lovable 37 · Microsoft 365 Copilot 10 · Midjourney 21 · Notion 9 · Ollama 62 · Open WebUI 32 · OpenClaw 23 · OpenCode 140 · OpenHands 18 · Qoder 5 · Raycast 44 · Recraft 8 · Replit 12 · Runway 5 · Suno 7 · Superwhisper 43 · Windsurf 14 · Wispr Flow 2 · Z.ai API 3 · v0 14)</summary>
+<summary>2026 · 33 entries (ChatGPT 1 · Claude 2 · Claude Code 1 · DeepSeek API 2 · Gemini CLI 1 · GitHub Copilot CLI 1 · Google Antigravity 1 · Kimi Code 1 · Krea 5 · LM Studio 1 · Notion 1 · Ollama 3 · OpenClaw 1 · OpenCode 2 · Raycast 1 · Recraft 1 · Runway 3 · Suno 1 · Superwhisper 1 · Z.ai API 3)</summary>
+
+**2026-10**
+
+- 2026-10-20 · <span class="tl-product tl-p21">**Krea**</span> · [[Changes/Krea/2026-10-20-krea-3-in-the-chatgpt-app|Krea 3 in the ChatGPT app]] · Launch
+
+**2026-09**
+
+- 2026-09-10 · <span class="tl-product tl-p9">**DeepSeek API**</span> · [[Changes/DeepSeek API/2026-09-10-deepseek-v4-1-flash-release|DeepSeek-V4.1-Flash Release]] · Launch
+- 2026-09-03 · <span class="tl-product tl-p18">**Google Antigravity**</span> · [[Changes/Google Antigravity/2026-09-03-gemini-3-8-flash-using-adc-in-agy-enterprise|Gemini 3.8 Flash using ADC in AGY Enterprise]] · Launch
+
+**2026-08**
+
+- 2026-08-28 · <span class="tl-product tl-p21">**Krea**</span> · [[Changes/Krea/2026-08-28-veo-2-and-veo-3-sunset|Veo 2 and Veo 3 sunset]] · Policy
+- 2026-08-27 · <span class="tl-product tl-p21">**Krea**</span> · [[Changes/Krea/2026-08-27-minimax-h3-and-minimax-h3-max|MiniMax H3 and MiniMax H3 Max]] · Launch
+- 2026-08-14 · <span class="tl-product tl-p28">**Ollama**</span> · [[Changes/Ollama/2026-08-14-this-release-adds-the-support-of-qwen-3-8-27b-https-ollama-com-library-qwen3-8-q|Ollama adds the support of Qwen 3.8 27B((source link)]] · Launch
+
+**2026-07**
+
+- 2026-07-31 · <span class="tl-product tl-p9">**DeepSeek API**</span> · [[Changes/DeepSeek API/2026-07-31-deepseek-v4-flash-update|DeepSeek-V4-Flash Update]] · Launch
+- 2026-07-21 · <span class="tl-product tl-p37">**Runway**</span> · [[Changes/Runway/2026-07-21-two-new-lightweight-seedance-2-0-tiers-are-now-available-through-runway-mcp-seed|Seedance 2.0 Mini and Fast]] · Launch
+- 2026-07-01 · <span class="tl-product tl-p27">**Notion**</span> · [[Changes/Notion/2026-07-01-more-models-without-the-lock-in|More models, without the lock-in]] · Launch
+
+**2026-06**
+
+- 2026-06-09 · <span class="tl-product tl-p4">**Claude**</span> · [[Changes/Claude/2026-06-09-claude-fable-5-launch|Claude Fable 5 launch]] · Launch
+- 2026-06-04 · <span class="tl-product tl-p21">**Krea**</span> · [[Changes/Krea/2026-06-04-introducing-krea-2-turbo|Introducing Krea 2 Turbo]] · Launch
+- 2026-06-03 · <span class="tl-product tl-p21">**Krea**</span> · [[Changes/Krea/2026-06-03-ideogram-v4-0-is-now-available-in-krea|Ideogram v4.0 is now available in Krea]] · Launch
+
+**2026-04**
+
+- 2026-04-16 · <span class="tl-product tl-p4">**Claude**</span> · [[Changes/Claude/2026-04-16-claude-opus-4-7-launch|Claude Opus 4.7 launch]] · Launch
+
+**2026-03**
+
+- 2026-03-18 · <span class="tl-product tl-p22">**LM Studio**</span> · [[Changes/LM Studio/2026-03-18-new-default-separate-reasoning-content-and-content-in-api-responses-is-now-on-by|New default: "separate reasoning_content and content in API responses" is now…]] · Change
+
+<details class="disclosure">
+<summary>Fixes, digests and other changes · 19 (ChatGPT 1 · Claude Code 1 · Gemini CLI 1 · GitHub Copilot CLI 1 · Kimi Code 1 · Ollama 2 · OpenClaw 1 · OpenCode 2 · Raycast 1 · Recraft 1 · Runway 2 · Suno 1 · Superwhisper 1 · Z.ai API 3)</summary>
+
+**2026-11**
+
+- 2026-11-04 · <span class="tl-product tl-p16">**Gemini CLI**</span> · [[Changes/Gemini CLI/2026-11-04-feat-cli-add-models-command-and-list-models-flag-for-model-discovery-by-urielefr|feat(cli): add models command and --list-models flag for model discovery]] · Change
+
+**2026-10**
+
+- 2026-10-26 · <span class="tl-product tl-p20">**Kimi Code**</span> · [[Changes/Kimi Code/2026-10-26-update-model-switch-confirmation-prompts|Update model switch confirmation prompts]] · Change
+- 2026-10-23 · <span class="tl-product tl-p28">**Ollama**</span> · [[Changes/Ollama/2026-10-23-the-model-includes-a-dflash-draft-for-speculative-decoding|The model includes a DFlash draft for speculative decoding]] · Change
+- 2026-10-13 · <span class="tl-product tl-p30">**OpenClaw**</span> · [[Changes/OpenClaw/2026-10-13-muse-wonder-meta-users-can-select-muse-wonder-with-text-and-image-input-and-max|Muse Wonder. Meta users can select Muse Wonder with text and image input and max thinking]] · Change
+
+**2026-09**
+
+- 2026-09-09 · <span class="tl-product tl-p5">**Claude Code**</span> · [[Changes/Claude Code/2026-09-09-added-maxeffortlevel-setting-top-level-or-per-model-under-modelsettings-caps-the|Added maxEffortLevel setting (top-level or per model under modelSettings)]] · Change
+- 2026-09-05 · <span class="tl-product tl-p28">**Ollama**</span> · [[Changes/Ollama/2026-09-05-ollama-models-can-now-be-used-directly-in-chatgpt-desktop-so-you-can-keep-your-e|Ollama models can now be used directly in ChatGPT Desktop, so you can keep…]] · Change
+
+**2026-08**
+
+- 2026-08-24 · <span class="tl-product tl-p35">**Recraft**</span> · [[Changes/Recraft/2026-08-24-take-total-control-over-your-output-before-you-hit-generate-choose-your-batch-si|Multi-Generation & Model Comparison]] · Change
+- 2026-08-18 · <span class="tl-product tl-p42">**Z.ai API**</span> · [[Changes/Z.ai API/2026-08-18-stronger-coding-capabilities-glm-5-3-delivers-a-significant-improvement-in-codin|Stronger Coding Capabilities]] · Change
+- 2026-08-03 · <span class="tl-product tl-p37">**Runway**</span> · [[Changes/Runway/2026-08-03-every-live-routed-request-is-now-recorded-so-you-can-see-which-model-your-model|Model Router Routing History]] · Change
+
+**2026-07**
+
+- 2026-07-27 · <span class="tl-product tl-p39">**Superwhisper**</span> · [[Changes/Superwhisper/2026-07-27-new-cohere-transcribe-voice-model-on-device|New Cohere Transcribe voice model (on-device)]] · Change
+
+**2026-06**
+
+- 2026-06-29 · <span class="tl-product tl-p37">**Runway**</span> · [[Changes/Runway/2026-06-29-generate-up-to-120-seconds-of-dynamic-speech-sound-design-and-music-with-simple|Seed Audio 1.0]] · Change
+- 2026-06-24 · <span class="tl-product tl-p34">**Raycast**</span> · [[Changes/Raycast/2026-06-24-ai-chat-when-switching-models-an-info-card-now-pops-up-with-a-brief-description|AI Chat : When switching models, an info card now pops up with a brief description…]] · Change
+- 2026-06-16 · <span class="tl-product tl-p42">**Z.ai API**</span> · [[Changes/Z.ai API/2026-06-16-achieves-open-source-sota-performance-on-coding-and-long-horizon-task-benchmarks|Achieves open-source SOTA performance on coding and long-horizon task benchmarks…]] · Change
+
+**2026-05**
+
+- 2026-05-30 · <span class="tl-product tl-p31">**OpenCode**</span> · [[Changes/OpenCode/2026-05-30-core-gateway-anthropic-opus-4-7-adaptive-reasoning-now-keeps-summarized-thinking|Core Gateway Anthropic Opus 4.7+ adaptive reasoning now keeps summarized thinking…]] · Change
+
+**2026-03**
+
+- 2026-03-26 · <span class="tl-product tl-p17">**GitHub Copilot CLI**</span> · [[Changes/GitHub Copilot CLI/2026-03-26-model-display-header-shows-the-active-reasoning-effort-level-e-g-high-next-to-th|Model display header shows the active reasoning effort level (e.g. "(high)") next…]] · Change
+- 2026-03-26 · <span class="tl-product tl-p38">**Suno**</span> · [[Changes/Suno/2026-03-26-v5-5-our-newest-model-richer-arrangements-sharper-vocals-and-more-dynamic-sound|v5.5 Our newest model]] · Change
+- 2026-03-17 · <span class="tl-product tl-p3">**ChatGPT**</span> · [[Changes/ChatGPT/2026-03-17-thinking-deeper-reasoning-for-more-complex-tasks|Thinking – deeper reasoning for more complex tasks]] · Change
+
+**2026-02**
+
+- 2026-02-12 · <span class="tl-product tl-p31">**OpenCode**</span> · [[Changes/OpenCode/2026-02-12-core-tool-outputs-are-now-more-llm-friendly|Core Tool outputs are now more LLM-friendly]] · Change
+- 2026-02-12 · <span class="tl-product tl-p42">**Z.ai API**</span> · [[Changes/Z.ai API/2026-02-12-designed-for-complex-system-engineering-and-long-range-agent-tasks-glm-5-shifts|Designed for complex system engineering and long-range Agent tasks, GLM-5 shifts…]] · Change
+
+</details>
+
+</details>
+
+<details class="disclosure">
+<summary>2025 · 14 entries (Aider 1 · ChatGPT 1 · Claude 1 · Cline 1 · Cursor 1 · DeepSeek API 1 · GitHub Copilot CLI 1 · Manus 1 · Ollama 1 · Open WebUI 1 · OpenHands 1 · Superwhisper 1 · Z.ai API 1 · v0 1)</summary>
+
+**2025-09**
+
+- 2025-09-29 · <span class="tl-product tl-p4">**Claude**</span> · [[Changes/Claude/2025-09-29-claude-sonnet-4-5-launch|Claude Sonnet 4.5 launch]] · Launch
+
+**2025-04**
+
+- 2025-04-29 · <span class="tl-product tl-p39">**Superwhisper**</span> · [[Changes/Superwhisper/2025-04-29-background-model-loading-nova-3-fixes|Background Model Loading & Nova 3 Fixes]] · Launch
+- 2025-04-15 · <span class="tl-product tl-p8">**Cursor**</span> · [[Changes/Cursor/2025-04-15-new-models|New models]] · Launch
+
+**2025-03**
+
+- 2025-03-27 · <span class="tl-product tl-p3">**ChatGPT**</span> · [[Changes/ChatGPT/2025-03-27-early-testers-say-that-the-model-seems-to-better-understand-the-implied-intent-b|“Fuzzy” improvements]] · Launch
+
+<details class="disclosure">
+<summary>Fixes, digests and other changes · 10 (Aider 1 · Cline 1 · DeepSeek API 1 · GitHub Copilot CLI 1 · Manus 1 · Ollama 1 · Open WebUI 1 · OpenHands 1 · Z.ai API 1 · v0 1)</summary>
+
+**2025-12**
+
+- 2025-12-01 · <span class="tl-product tl-p9">**DeepSeek API**</span> · [[Changes/DeepSeek API/2025-12-01-deepseek-v3-2-speciale|DeepSeek-V3.2-Speciale]] · Change
+
+**2025-11**
+
+- 2025-11-18 · <span class="tl-product tl-p43">**v0**</span> · [[Changes/v0/2025-11-18-all-users-can-now-try-v0-with-gemini-3-pro-preview-for-one-week|Gemini 3 Pro Preview]] · Change
+
+**2025-10**
+
+- 2025-10-24 · <span class="tl-product tl-p17">**GitHub Copilot CLI**</span> · [[Changes/GitHub Copilot CLI/2025-10-24-improved-prompting-for-sonnet-4-5-to-reduce-the-number-of-intermediate-markdown|Improved prompting for Sonnet 4.5 to reduce the number of intermediate markdown…]] · Change
+
+**2025-09**
+
+- 2025-09-30 · <span class="tl-product tl-p42">**Z.ai API**</span> · [[Changes/Z.ai API/2025-09-30-we-ve-launched-glm-4-6-the-flagship-coding-model-showcasing-enhanced-performance|We’ve launched GLM-4.6, the flagship coding model, showcasing enhanced performance…]] · Change
+
+**2025-07**
+
+- 2025-07-02 · <span class="tl-product tl-p28">**Ollama**</span> · [[Changes/Ollama/2025-07-02-the-directory-in-which-models-are-stored-can-now-be-modified-this-allows-models|The directory in which models are stored can now be modified!]] · Change
+
+**2025-06**
+
+- 2025-06-09 · <span class="tl-product tl-p24">**Manus**</span> · [[Changes/Manus/2025-06-09-veo3-allows-for-that-extra-visual-finesse-in-comparison-to-our-default-model-the|Veo3 allows for that extra visual finesse in comparison to our default model]] · Change
+
+**2025-05**
+
+- 2025-05-12 · <span class="tl-product tl-p32">**OpenHands**</span> · [[Changes/OpenHands/2025-05-12-enabled-prompt-caching-for-claude-3-7-sonnet-model-through-openrouter-by-polly20|Enabled prompt caching for claude-3.7-sonnet model through OpenRouter]] · Change
+
+**2025-03**
+
+- 2025-03-21 · <span class="tl-product tl-p1">**Aider**</span> · [[Changes/Aider/2025-03-21-added-commands-to-switch-between-model-types-editor-model-for-editor-model-and-w|Added commands to switch between model types]] · Change
+
+**2025-02**
+
+- 2025-02-27 · <span class="tl-product tl-p29">**Open WebUI**</span> · [[Changes/Open WebUI/2025-02-27-models-now-display-correctly-with-enable-forward-user-info-headers-addressed-a-b|🛠️ Models Now Display Correctly with ENABLE_FORWARD_USER_INFO_HEADERS]] · Change
+
+**2025-01**
+
+- 2025-01-30 · <span class="tl-product tl-p6">**Cline**</span> · [[Changes/Cline/2025-01-30-save-last-used-api-model-when-switching-between-plan-and-act-for-users-that-like|Save last used API/model when switching between Plan and Act, for users that like…]] · Change
+
+</details>
+
+</details>
+
+<details class="disclosure">
+<summary>2024 · 6 entries (DeepSeek API 4 · Ollama 1 · Superwhisper 1)</summary>
+
+**2024-09**
+
+- 2024-09-05 · <span class="tl-product tl-p9">**DeepSeek API**</span> · [[Changes/DeepSeek API/2024-09-05-deepseek-coder-deepseek-chat-upgraded-to-deepseek-v2-5-model|deepseek-coder & deepseek-chat Upgraded to DeepSeek V2.5 Model]] · Launch
+
+**2024-07**
+
+- 2024-07-24 · <span class="tl-product tl-p9">**DeepSeek API**</span> · [[Changes/DeepSeek API/2024-07-24-deepseek-coder|deepseek-coder]] · Launch
+
+**2024-06**
+
+- 2024-06-28 · <span class="tl-product tl-p9">**DeepSeek API**</span> · [[Changes/DeepSeek API/2024-06-28-deepseek-chat|deepseek-chat]] · Launch
+- 2024-06-14 · <span class="tl-product tl-p9">**DeepSeek API**</span> · [[Changes/DeepSeek API/2024-06-14-deepseek-coder|deepseek-coder]] · Launch
+
+<details class="disclosure">
+<summary>Fixes, digests and other changes · 2 (Ollama 1 · Superwhisper 1)</summary>
+
+**2024-12**
+
+- 2024-12-12 · <span class="tl-product tl-p39">**Superwhisper**</span> · [[Changes/Superwhisper/2024-12-12-new-medically-focused-nova-medical-cloud-model|New medically focused 'Nova Medical (Cloud)' model]] · Change
+
+**2024-03**
+
+- 2024-03-10 · <span class="tl-product tl-p28">**Ollama**</span> · [[Changes/Ollama/2024-03-10-experimental-support-for-importing-safetensors-models-using-the-from-directory-w|Experimental support for importing Safetensors models using…]] · Change
+
+</details>
+
+</details>
+
+<details class="disclosure" open>
+<summary>2023 · 1 entry (Aider 1)</summary>
+
+**2023-06**
+
+- 2023-06-07 · <span class="tl-product tl-p1">**Aider**</span> · [[Changes/Aider/2023-06-07-added-support-for-gpt-3-5-turbo-and-gpt-4-32k|Added support for gpt-3.5-turbo and gpt-4-32k]] · Change
+
+</details>
+
+</div>
+
+<details class="disclosure">
+
+<summary>Unreviewed archive candidates · 2,075</summary>
+
+These automatic theme suggestions may be incorrect. Use their official excerpts to assess relevance; they are excluded from the reviewed timeline and capability comparison.
+
+<div class="timeline">
+
+Launches, expansions, pricing and policy changes and standalone announcements come first in each year; fixes, digests and other changes are folded beneath them.
+
+<details class="disclosure">
+<summary>2026 · 1,102 entries (AnythingLLM 14 · ChatGPT 36 · Claude 13 · Claude Code 91 · Cline 68 · Codex CLI 85 · Cursor 14 · DeepSeek API 3 · Descript 15 · Devin 4 · Dify 11 · ElevenLabs 44 · Gemini 6 · Gemini CLI 18 · GitHub Copilot CLI 88 · Google Antigravity 17 · HeyGen 6 · Kimi Code 36 · Krea 17 · LM Studio 16 · Lovable 37 · Microsoft 365 Copilot 11 · Midjourney 21 · Notion 9 · Ollama 61 · Open WebUI 31 · OpenClaw 23 · OpenCode 138 · OpenHands 17 · Qoder 5 · Raycast 43 · Recraft 7 · Replit 12 · Runway 4 · Suno 6 · Superwhisper 42 · Windsurf 13 · Wispr Flow 3 · Z.ai API 3 · v0 14)</summary>
 
 **2026-11**
 
@@ -166,7 +417,6 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 **2026-10**
 
 - 2026-10-31 · <span class="tl-product tl-p5">**Claude Code**</span> · [[Changes/Claude Code/2026-10-31-deprecated-fast-mode-for-opus-4-8-as-of-october-30-2026-it-will-be-removed-on-no|Deprecated fast mode for Opus 4.8 as of October 30, 2026]] · Policy
-- 2026-10-30 · <span class="tl-product tl-p11">**Devin**</span> · [[Changes/Devin/2026-10-30-typed-finding-tags|Typed Finding Tags]] · Launch
 - 2026-10-30 · <span class="tl-product tl-p36">**Replit**</span> · [[Changes/Replit/2026-10-30-gpt-6-1-terra-in-the-model-selector|GPT-6.1 Terra in the model selector]] · Launch
 - 2026-10-29 · <span class="tl-product tl-p31">**OpenCode**</span> · [[Changes/OpenCode/2026-10-29-new-default-model-picker|New Default Model Picker]] · Launch
 - 2026-10-27 · <span class="tl-product tl-p21">**Krea**</span> · [[Changes/Krea/2026-10-27-gpt-6-1-terra-in-agent|GPT-6.1 Terra in Agent]] · Launch
@@ -176,7 +426,6 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 - 2026-10-26 · <span class="tl-product tl-p21">**Krea**</span> · [[Changes/Krea/2026-10-26-workspace-and-model-updates|Workspace and model updates]] · Launch
 - 2026-10-23 · <span class="tl-product tl-p11">**Devin**</span> · [[Changes/Devin/2026-10-23-llm-filter-in-the-v3-api-and-terraform-provider|LLM Filter in the v3 API and Terraform Provider]] · Launch
 - 2026-10-22 · <span class="tl-product tl-p23">**Lovable**</span> · [[Changes/Lovable/2026-10-22-gemini-2-5-chat-models-are-retired-for-your-app-s-ai-features|Gemini 2.5 chat models are retired for your app's AI features]] · Policy
-- 2026-10-20 · <span class="tl-product tl-p21">**Krea**</span> · [[Changes/Krea/2026-10-20-krea-3-in-the-chatgpt-app|Krea 3 in the ChatGPT app]] · Launch
 - 2026-10-20 · <span class="tl-product tl-p23">**Lovable**</span> · [[Changes/Lovable/2026-10-20-seedream-5-pro-and-seedance-2-5-for-your-app-s-ai-features|Seedream 5 Pro and Seedance 2.5 for your app's AI features]] · Launch
 - 2026-10-19 · <span class="tl-product tl-p27">**Notion**</span> · [[Changes/Notion/2026-10-19-meet-auto-our-upgraded-model-router|Meet Auto, our upgraded model router 🔀]] · Launch
 - 2026-10-17 · <span class="tl-product tl-p9">**DeepSeek API**</span> · [[Changes/DeepSeek API/2026-10-17-deepseek-v4-1-flash-1017-update|DeepSeek-V4.1-Flash-1017 Update]] · Launch
@@ -233,6 +482,7 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 - 2026-09-16 · <span class="tl-product tl-p21">**Krea**</span> · [[Changes/Krea/2026-09-16-org-wide-usage-reporting|Org-wide Usage reporting]] · Launch
 - 2026-09-15 · <span class="tl-product tl-p23">**Lovable**</span> · [[Changes/Lovable/2026-09-15-removed-workspace-level-ai-model-training-setting|Removed: workspace-level AI model training setting]] · Launch
 - 2026-09-15 · <span class="tl-product tl-p27">**Notion**</span> · [[Changes/Notion/2026-09-15-browse-every-model-and-see-which-is-best-for-the-job|Browse every model, and see which is best for the job]] · Launch
+- 2026-09-15 · <span class="tl-product tl-p27">**Notion**</span> · [[Changes/Notion/2026-09-15-take-your-team-s-skills-to-claude-code-codex-cursor-and-more|Take your team’s skills to Claude Code, Codex, Cursor, and more]] · Launch
 - 2026-09-14 · <span class="tl-product tl-p3">**ChatGPT**</span> · [[Changes/ChatGPT/2026-09-14-we-re-retiring-automatic-switching-from-instant-to-thinking-reasoning-for-chatgp|Changes to automatic switching to thinking in ChatGPT (Plus and Pro)]] · Policy
 - 2026-09-14 · <span class="tl-product tl-p13">**ElevenLabs**</span> · [[Changes/ElevenLabs/2026-09-14-javascript-sdk|JavaScript SDK]] · Launch
 - 2026-09-14 · <span class="tl-product tl-p13">**ElevenLabs**</span> · [[Changes/ElevenLabs/2026-09-14-python-sdk|Python SDK]] · Launch
@@ -248,7 +498,6 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 - 2026-09-08 · <span class="tl-product tl-p23">**Lovable**</span> · [[Changes/Lovable/2026-09-08-gpt-6-astra-gemini-3-8-flash-and-gemini-3-5-transcribe-for-your-app-s-ai-feature|GPT-6 Astra, Gemini 3.8 Flash, and Gemini 3.5 Transcribe for your app's AI features]] · Launch
 - 2026-09-04 · <span class="tl-product tl-p31">**OpenCode**</span> · [[Changes/OpenCode/2026-09-04-allow-codex-oauth-model-filtering-to-recognize-integer-gpt-versions-like-gpt-6|Allow Codex OAuth model filtering to recognize integer GPT versions like gpt-6]] · Launch
 - 2026-09-03 · <span class="tl-product tl-p3">**ChatGPT**</span> · [[Changes/ChatGPT/2026-09-03-today-we-re-introducing-gpt-6-astra-with-improvements-in-coding-research-compute-069f67|Introducing GPT-6 Astra]] · Launch
-- 2026-09-03 · <span class="tl-product tl-p18">**Google Antigravity**</span> · [[Changes/Google Antigravity/2026-09-03-gemini-3-8-flash-using-adc-in-agy-enterprise|Gemini 3.8 Flash using ADC in AGY Enterprise]] · Launch
 - 2026-09-03 · <span class="tl-product tl-p23">**Lovable**</span> · [[Changes/Lovable/2026-09-03-gemini-omni-1-1-flash-for-your-app-s-ai-features|Gemini Omni 1.1 Flash for your app's AI features]] · Launch
 - 2026-09-02 · <span class="tl-product tl-p31">**OpenCode**</span> · [[Changes/OpenCode/2026-09-02-default-provider-header-timeouts-to-five-minutes-so-slow-model-startups-fail-les|Default provider header timeouts to five minutes so slow model startups fail less often]] · Launch
 - 2026-09-01 · <span class="tl-product tl-p4">**Claude**</span> · [[Changes/Claude/2026-09-01-claude-fable-5-1-and-claude-mythos-5-1-launch|Claude Fable 5.1 and Claude Mythos 5.1 launch]] · Launch
@@ -258,13 +507,12 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 
 - 2026-08-31 · <span class="tl-product tl-p23">**Lovable**</span> · [[Changes/Lovable/2026-08-31-priority-processing-now-works-with-gemini-chat-models|Priority processing now works with Gemini chat models]] · Launch
 - 2026-08-31 · <span class="tl-product tl-p37">**Runway**</span> · [[Changes/Runway/2026-08-31-ruby-is-now-available-as-its-own-model-in-the-tool-mode-model-selector-with-a-de|Runway Ruby in Tool Mode]] · Launch
-- 2026-08-28 · <span class="tl-product tl-p21">**Krea**</span> · [[Changes/Krea/2026-08-28-veo-2-and-veo-3-sunset|Veo 2 and Veo 3 sunset]] · Policy
 - 2026-08-28 · <span class="tl-product tl-p36">**Replit**</span> · [[Changes/Replit/2026-08-28-intelligent-model-routing|Intelligent model routing]] · Launch
 - 2026-08-28 · <span class="tl-product tl-p36">**Replit**</span> · [[Changes/Replit/2026-08-28-intelligent-model-routing-for-enterprise|Intelligent model routing for Enterprise]] · Launch
 - 2026-08-27 · <span class="tl-product tl-p21">**Krea**</span> · [[Changes/Krea/2026-08-27-gemini-omni-flash-1-1|Gemini Omni Flash 1.1]] · Launch
-- 2026-08-27 · <span class="tl-product tl-p21">**Krea**</span> · [[Changes/Krea/2026-08-27-minimax-h3-and-minimax-h3-max|MiniMax H3 and MiniMax H3 Max]] · Launch
 - 2026-08-26 · <span class="tl-product tl-p5">**Claude Code**</span> · [[Changes/Claude Code/2026-08-26-added-claude-api-cost-optimize-to-profile-an-existing-project-s-claude-api-spend|Added /claude-api cost-optimize to profile an existing project's Claude API spend…]] · Change
 - 2026-08-25 · <span class="tl-product tl-p25">**Microsoft 365 Copilot**</span> · [[Changes/Microsoft 365 Copilot/2026-08-25-select-models-when-using-researcher-in-copilot-chat-windows-web-microsoft-365-co|Select models when using Researcher in Copilot Chat Windows…]] · Launch
+- 2026-08-25 · <span class="tl-product tl-p25">**Microsoft 365 Copilot**</span> · [[Changes/Microsoft 365 Copilot/2026-08-25-generate-and-edit-images-in-copilot-cowork-android-windows-ios-mac-web-microsoft|Generate and edit images in Copilot Cowork Android, Windows, iOS, Mac…]] · Launch
 - 2026-08-25 · <span class="tl-product tl-p25">**Microsoft 365 Copilot**</span> · [[Changes/Microsoft 365 Copilot/2026-08-25-enable-sonnet-5-in-models-menu-web-word|Enable Sonnet 5 in models menu Web (Word)]] · Launch
 - 2026-08-24 · <span class="tl-product tl-p23">**Lovable**</span> · [[Changes/Lovable/2026-08-24-chat-latest-for-your-app-s-ai-features|Chat Latest for your app's AI features]] · Launch
 - 2026-08-21 · <span class="tl-product tl-p26">**Midjourney**</span> · [[Changes/Midjourney/2026-08-21-prompt-bar-and-pills|Prompt bar and pills]] · Launch
@@ -281,13 +529,11 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 - 2026-08-11 · <span class="tl-product tl-p25">**Microsoft 365 Copilot**</span> · [[Changes/Microsoft 365 Copilot/2026-08-11-choose-anthropic-models-when-editing-with-copilot-in-word-web-word|Choose Anthropic models when editing with Copilot in Word Web (Word)]] · Launch
 - 2026-08-07 · <span class="tl-product tl-p23">**Lovable**</span> · [[Changes/Lovable/2026-08-07-reworked-ai-model-training-settings|Reworked AI model training settings]] · Launch
 - 2026-08-07 · <span class="tl-product tl-p23">**Lovable**</span> · [[Changes/Lovable/2026-08-07-veo-3-1-video-models-for-your-app-s-ai-features|Veo 3.1 video models for your app's AI features]] · Launch
-- 2026-08-06 · <span class="tl-product tl-p23">**Lovable**</span> · [[Changes/Lovable/2026-08-06-show-the-ai-s-thinking-in-your-app|Show the AI's thinking in your app]] · Launch
 - 2026-08-06 · <span class="tl-product tl-p39">**Superwhisper**</span> · [[Changes/Superwhisper/2026-08-06-introducing-the-s1-family-of-models|Introducing the S1 family of models]] · Launch
 - 2026-08-05 · <span class="tl-product tl-p10">**Descript**</span> · [[Changes/Descript/2026-08-05-two-more-models-to-choose-from|Two more models to choose from]] · Launch
 
 **2026-07**
 
-- 2026-07-31 · <span class="tl-product tl-p9">**DeepSeek API**</span> · [[Changes/DeepSeek API/2026-07-31-deepseek-v4-flash-update|DeepSeek-V4-Flash Update]] · Launch
 - 2026-07-31 · <span class="tl-product tl-p18">**Google Antigravity**</span> · [[Changes/Google Antigravity/2026-07-31-enterprise-sign-in-gemini-enterprise-accounts-and-workforce-identity-federation|Enterprise sign-in: Gemini Enterprise accounts and Workforce Identity Federation]] · Launch
 - 2026-07-31 · <span class="tl-product tl-p23">**Lovable**</span> · [[Changes/Lovable/2026-07-31-opt-out-of-ai-model-training|Opt out of AI model training]] · Launch
 - 2026-07-31 · <span class="tl-product tl-p36">**Replit**</span> · [[Changes/Replit/2026-07-31-choose-agent-s-primary-model|Choose Agent's primary model]] · Launch
@@ -303,9 +549,9 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 - 2026-07-07 · <span class="tl-product tl-p23">**Lovable**</span> · [[Changes/Lovable/2026-07-07-nano-banana-2-lite-image-model-for-ai-features-in-your-app|Nano Banana 2 Lite image model for AI features in your app]] · Launch
 - 2026-07-06 · <span class="tl-product tl-p13">**ElevenLabs**</span> · [[Changes/ElevenLabs/2026-07-06-elevencreative-studio|ElevenCreative Studio]] · Launch
 - 2026-07-06 · <span class="tl-product tl-p13">**ElevenLabs**</span> · [[Changes/ElevenLabs/2026-07-06-elevencreative-studio-d7b18f|ElevenCreative Studio]] · Launch
+- 2026-07-02 · <span class="tl-product tl-p41">**Wispr Flow**</span> · [[Changes/Wispr Flow/2026-07-02-flow-now-switches-back-automatically-for-more-apps-ios|Flow now switches back automatically for more apps (iOS)]] · Launch
 - 2026-07-01 · <span class="tl-product tl-p4">**Claude**</span> · [[Changes/Claude/2026-07-01-model-entitlements-for-enterprise-plans-beta|Model entitlements for Enterprise plans (beta)]] · Launch
 - 2026-07-01 · <span class="tl-product tl-p11">**Devin**</span> · [[Changes/Devin/2026-07-01-persist-model-selection|Persist Model Selection]] · Launch
-- 2026-07-01 · <span class="tl-product tl-p27">**Notion**</span> · [[Changes/Notion/2026-07-01-more-models-without-the-lock-in|More models, without the lock-in]] · Launch
 
 **2026-06**
 
@@ -325,7 +571,6 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 - 2026-06-12 · <span class="tl-product tl-p3">**ChatGPT**</span> · [[Changes/ChatGPT/2026-06-12-as-of-june-12-2026-gpt-5-2-models-are-no-longer-available-in-chatgpt-this-applie|Retiring GPT-5.2 models]] · Policy
 - 2026-06-11 · <span class="tl-product tl-p10">**Descript**</span> · [[Changes/Descript/2026-06-11-opus-4-8-is-now-in-the-model-picker|Opus 4.8 is now in the model picker]] · Launch
 - 2026-06-11 · <span class="tl-product tl-p26">**Midjourney**</span> · [[Changes/Midjourney/2026-06-11-a-reminder-of-what-s-new-in-v8-1|A reminder of what's new in V8.1]] · Launch
-- 2026-06-09 · <span class="tl-product tl-p4">**Claude**</span> · [[Changes/Claude/2026-06-09-claude-fable-5-launch|Claude Fable 5 launch]] · Launch
 - 2026-06-09 · <span class="tl-product tl-p5">**Claude Code**</span> · [[Changes/Claude Code/2026-06-09-introducing-claude-fable-5-a-mythos-class-model-that-we-ve-made-safe-for-general|Introducing Claude Fable 5: a Mythos-class model that we’ve made safe for general use]] · Launch
 - 2026-06-08 · <span class="tl-product tl-p13">**ElevenLabs**</span> · [[Changes/ElevenLabs/2026-06-08-python-sdk|Python SDK]] · Launch
 - 2026-06-08 · <span class="tl-product tl-p13">**ElevenLabs**</span> · [[Changes/ElevenLabs/2026-06-08-text-to-speech|Text to Speech]] · Policy
@@ -346,6 +591,7 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 - 2026-05-19 · <span class="tl-product tl-p25">**Microsoft 365 Copilot**</span> · [[Changes/Microsoft 365 Copilot/2026-05-19-openai-s-gpt-5-5-thinking-available-in-copilot-chat-android-windows-ios-mac-web|OpenAI's GPT 5.5 Thinking available in Copilot Chat Android, Windows, iOS, Mac…]] · Launch
 - 2026-05-19 · <span class="tl-product tl-p25">**Microsoft 365 Copilot**</span> · [[Changes/Microsoft 365 Copilot/2026-05-19-openai-s-gpt-5-5-instant-available-in-copilot-chat-android-windows-ios-mac-web-m|OpenAI's GPT‑5.5 Instant available in Copilot Chat Android, Windows, iOS, Mac…]] · Launch
 - 2026-05-18 · <span class="tl-product tl-p23">**Lovable**</span> · [[Changes/Lovable/2026-05-18-lovable-ai-models-for-app-features|Lovable AI models for app features]] · Launch
+- 2026-05-18 · <span class="tl-product tl-p23">**Lovable**</span> · [[Changes/Lovable/2026-05-18-tanstack-start-is-now-the-default-for-new-apps|TanStack Start is now the default for new apps]] · Launch
 - 2026-05-15 · <span class="tl-product tl-p21">**Krea**</span> · [[Changes/Krea/2026-05-15-k2-is-now-available-for-pro|K2 is now available for Pro]] · Expansion
 - 2026-05-14 · <span class="tl-product tl-p35">**Recraft**</span> · [[Changes/Recraft/2026-05-14-v4-1-utility-built-for-simplicity|V4.1 Utility: Built for Simplicity]] · Launch
 - 2026-05-13 · <span class="tl-product tl-p31">**OpenCode**</span> · [[Changes/OpenCode/2026-05-13-added-the-v2-model-and-provider-listing-api|Added the v2 model and provider listing API]] · Launch
@@ -355,6 +601,7 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 
 **2026-04**
 
+- 2026-04-27 · <span class="tl-product tl-p13">**ElevenLabs**</span> · [[Changes/ElevenLabs/2026-04-27-speech-to-text|Speech to Text]] · Launch
 - 2026-04-24 · <span class="tl-product tl-p9">**DeepSeek API**</span> · [[Changes/DeepSeek API/2026-04-24-deepseek-v4|DeepSeek-V4]] · Launch
 - 2026-04-24 · <span class="tl-product tl-p23">**Lovable**</span> · [[Changes/Lovable/2026-04-24-opus-4-7|Opus 4.7]] · Launch
 - 2026-04-24 · <span class="tl-product tl-p23">**Lovable**</span> · [[Changes/Lovable/2026-04-24-knowledge-and-content-app-connectors-fireflies-gemini-enterprise-wordpress|Knowledge and content app connectors: Fireflies, Gemini Enterprise, WordPress]] · Launch
@@ -362,7 +609,6 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 - 2026-04-17 · <span class="tl-product tl-p4">**Claude**</span> · [[Changes/Claude/2026-04-17-claude-design-by-anthropic-labs|Claude Design by Anthropic Labs]] · Launch
 - 2026-04-17 · <span class="tl-product tl-p31">**OpenCode**</span> · [[Changes/OpenCode/2026-04-17-added-llm-gateway-as-a-provider|Added LLM Gateway as a provider]] · Launch
 - 2026-04-17 · <span class="tl-product tl-p36">**Replit**</span> · [[Changes/Replit/2026-04-17-claude-opus-4-7-powers-power-mode|Claude Opus 4.7 powers Power mode]] · Launch
-- 2026-04-16 · <span class="tl-product tl-p4">**Claude**</span> · [[Changes/Claude/2026-04-16-claude-opus-4-7-launch|Claude Opus 4.7 launch]] · Launch
 - 2026-04-16 · <span class="tl-product tl-p5">**Claude Code**</span> · [[Changes/Claude Code/2026-04-16-auto-mode-is-now-available-for-max-subscribers-when-using-opus-4-7|Auto mode is now available for Max subscribers when using Opus 4.7]] · Expansion
 - 2026-04-16 · <span class="tl-product tl-p31">**OpenCode**</span> · [[Changes/OpenCode/2026-04-16-github-copilot-gpt-5-mini-now-uses-low-reasoning-effort-for-better-request-compa|GitHub Copilot gpt-5-mini now uses low reasoning effort for better request compatibility]] · Launch
 - 2026-04-14 · <span class="tl-product tl-p21">**Krea**</span> · [[Changes/Krea/2026-04-14-compare-models-side-by-side|Compare models side by side]] · Launch
@@ -381,7 +627,6 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 
 - 2026-03-31 · <span class="tl-product tl-p31">**OpenCode**</span> · [[Changes/OpenCode/2026-03-31-add-a-dedicated-system-prompt-for-kimi-models|Add a dedicated system prompt for Kimi models]] · Launch
 - 2026-03-23 · <span class="tl-product tl-p13">**ElevenLabs**</span> · [[Changes/ElevenLabs/2026-03-23-new-schemas|New Schemas]] · Launch
-- 2026-03-18 · <span class="tl-product tl-p22">**LM Studio**</span> · [[Changes/LM Studio/2026-03-18-new-default-separate-reasoning-content-and-content-in-api-responses-is-now-on-by|New default: "separate reasoning_content and content in API responses" is now…]] · Change
 - 2026-03-17 · <span class="tl-product tl-p10">**Descript**</span> · [[Changes/Descript/2026-03-17-ai-models-have-their-own-section-in-settings|AI Models have their own section in Settings]] · Launch
 - 2026-03-17 · <span class="tl-product tl-p10">**Descript**</span> · [[Changes/Descript/2026-03-17-model-picker-on-home|Model picker on Home]] · Launch
 - 2026-03-17 · <span class="tl-product tl-p10">**Descript**</span> · [[Changes/Descript/2026-03-17-heads-up-for-existing-projects|Heads up for existing projects]] · Launch
@@ -405,6 +650,7 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 
 - 2026-02-25 · <span class="tl-product tl-p40">**Windsurf**</span> · [[Changes/Windsurf/2026-02-25-new-model-picker|New Model Picker]] · Launch
 - 2026-02-24 · <span class="tl-product tl-p25">**Microsoft 365 Copilot**</span> · [[Changes/Microsoft 365 Copilot/2026-02-24-declarative-agents-upgraded-to-gpt-5-1-microsoft-365-copilot-extensibility|Declarative agents upgraded to GPT-5.1 (Microsoft 365 Copilot extensibility)]] · Launch
+- 2026-02-23 · <span class="tl-product tl-p13">**ElevenLabs**</span> · [[Changes/ElevenLabs/2026-02-23-elevenagents-f6efef|ElevenAgents]] · Launch
 - 2026-02-23 · <span class="tl-product tl-p23">**Lovable**</span> · [[Changes/Lovable/2026-02-23-opus-4-6|Opus 4.6]] · Launch
 - 2026-02-20 · <span class="tl-product tl-p26">**Midjourney**</span> · [[Changes/Midjourney/2026-02-20-please-note|Please Note]] · Launch
 - 2026-02-19 · <span class="tl-product tl-p15">**Gemini**</span> · [[Changes/Gemini/2026-02-19-gemini-3-1-pro-a-smarter-model-for-your-most-complex-tasks|Gemini 3.1 Pro: A smarter model for your most complex tasks]] · Launch
@@ -441,7 +687,6 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 
 **2026-01**
 
-- 2026-01-30 · <span class="tl-product tl-p40">**Windsurf**</span> · [[Changes/Windsurf/2026-01-30-arena-mode|Arena Mode]] · Launch
 - 2026-01-30 · <span class="tl-product tl-p40">**Windsurf**</span> · [[Changes/Windsurf/2026-01-30-wave-14-arena-mode|Wave 14: Arena Mode]] · Launch
 - 2026-01-29 · <span class="tl-product tl-p3">**ChatGPT**</span> · [[Changes/ChatGPT/2026-01-29-on-february-13-2026-alongside-the-previously-announced-retirement-of-gpt-5-insta|Retiring GPT-4o and other legacy models]] · Policy
 - 2026-01-29 · <span class="tl-product tl-p31">**OpenCode**</span> · [[Changes/OpenCode/2026-01-29-ensure-variants-for-copilot-models-work-with-maxtokens-being-set|Ensure variants for Copilot models work with maxTokens being set]] · Launch
@@ -456,6 +701,7 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 - 2026-01-14 · <span class="tl-product tl-p40">**Windsurf**</span> · [[Changes/Windsurf/2026-01-14-gpt-5-2-codex|GPT-5.2-Codex]] · Launch
 - 2026-01-13 · <span class="tl-product tl-p25">**Microsoft 365 Copilot**</span> · [[Changes/Microsoft 365 Copilot/2026-01-13-build-smarter-agents-with-gpt-5-in-agent-builder-android-windows-ios-mac-web-mic|Build smarter agents with GPT-5 in Agent Builder Android, Windows, iOS, Mac…]] · Launch
 - 2026-01-12 · <span class="tl-product tl-p13">**ElevenLabs**</span> · [[Changes/ElevenLabs/2026-01-12-scribe-v2|Scribe v2]] · Launch
+- 2026-01-12 · <span class="tl-product tl-p13">**ElevenLabs**</span> · [[Changes/ElevenLabs/2026-01-12-mcp-server|MCP Server]] · Launch
 - 2026-01-10 · <span class="tl-product tl-p31">**OpenCode**</span> · [[Changes/OpenCode/2026-01-10-ensure-gpt-5-2-codex-has-variants|Ensure GPT-5.2-codex has variants]] · Launch
 - 2026-01-09 · <span class="tl-product tl-p31">**OpenCode**</span> · [[Changes/OpenCode/2026-01-09-core-fix-model-dialog-search-issues-in-favorites-recents-list-and-prevent-deprec|Core Fix model dialog search issues in favorites/recents list and prevent deprecated…]] · Policy
 - 2026-01-08 · <span class="tl-product tl-p8">**Cursor**</span> · [[Changes/Cursor/2026-01-08-use-the-new-agent-models-command-list-models-flag-or-models-slash-command-to-lis|Model list and selection]] · Launch
@@ -463,7 +709,7 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 - 2026-01-02 · <span class="tl-product tl-p39">**Superwhisper**</span> · [[Changes/Superwhisper/2026-01-02-model-library|Model Library]] · Launch
 
 <details class="disclosure">
-<summary>Fixes, digests and other changes · 871 (AnythingLLM 13 · ChatGPT 26 · Claude Code 86 · Cline 68 · Codex CLI 83 · Cursor 10 · Descript 3 · Dify 16 · ElevenLabs 2 · Gemini CLI 28 · GitHub Copilot CLI 87 · Google Antigravity 16 · HeyGen 3 · Kimi Code 38 · Krea 1 · LM Studio 16 · Midjourney 10 · Notion 4 · Ollama 59 · Open WebUI 32 · OpenClaw 23 · OpenCode 112 · OpenHands 18 · Qoder 5 · Raycast 40 · Recraft 6 · Runway 3 · Suno 4 · Superwhisper 40 · Windsurf 3 · Z.ai API 3 · v0 13)</summary>
+<summary>Fixes, digests and other changes · 836 (AnythingLLM 13 · ChatGPT 25 · Claude Code 81 · Cline 68 · Codex CLI 82 · Cursor 10 · Descript 4 · Dify 11 · ElevenLabs 2 · Gemini CLI 18 · GitHub Copilot CLI 86 · Google Antigravity 14 · HeyGen 4 · Kimi Code 36 · Krea 1 · LM Studio 16 · Midjourney 10 · Notion 4 · Ollama 58 · Open WebUI 31 · OpenClaw 23 · OpenCode 110 · OpenHands 17 · Qoder 5 · Raycast 39 · Recraft 5 · Runway 2 · Suno 3 · Superwhisper 39 · Windsurf 3 · Z.ai API 3 · v0 13)</summary>
 
 **2026-11**
 
@@ -473,7 +719,6 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 - 2026-11-05 · <span class="tl-product tl-p30">**OpenClaw**</span> · [[Changes/OpenClaw/2026-11-05-4-model-support-changes-in-v2026-11-1|4 Model Support changes in v2026.11.1]] · Digest
 - 2026-11-05 · <span class="tl-product tl-p35">**Recraft**</span> · [[Changes/Recraft/2026-11-05-gpt-image-2-6-openai-s-newest-image-model-is-now-in-recraft-studio-in-two-versio|GPT Image 2.6, OpenAI's newest image model, is now in Recraft Studio in two versions]] · Change
 - 2026-11-04 · <span class="tl-product tl-p12">**Dify**</span> · [[Changes/Dify/2026-11-04-4-model-support-changes-in-1-19-0|4 Model Support changes in 1.19.0]] · Digest
-- 2026-11-04 · <span class="tl-product tl-p16">**Gemini CLI**</span> · [[Changes/Gemini CLI/2026-11-04-feat-cli-add-models-command-and-list-models-flag-for-model-discovery-by-urielefr|feat(cli): add models command and --list-models flag for model discovery]] · Change
 - 2026-11-04 · <span class="tl-product tl-p34">**Raycast**</span> · [[Changes/Raycast/2026-11-04-ai-chat-improved-handling-of-unavailable-models|AI Chat : Improved handling of unavailable models]] · Change
 - 2026-11-04 · <span class="tl-product tl-p34">**Raycast**</span> · [[Changes/Raycast/2026-11-04-ai-chat-improved-handling-of-unavailable-models-fd1d45|AI Chat : Improved handling of unavailable models]] · Change
 - 2026-11-03 · <span class="tl-product tl-p18">**Google Antigravity**</span> · [[Changes/Google Antigravity/2026-11-03-voice-mode-enabled-by-gemini-live-lets-you-talk-to-antigravity-and-hand-requests|Voice mode, enabled by Gemini Live, lets you talk to Antigravity and hand requests…]] · Change
@@ -505,21 +750,18 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 - 2026-10-27 · <span class="tl-product tl-p28">**Ollama**</span> · [[Changes/Ollama/2026-10-27-speculative-decoding-now-supports-dflash2-draft-models-on-mlx|Speculative decoding now supports DFlash2 draft models on MLX]] · Change
 - 2026-10-27 · <span class="tl-product tl-p30">**OpenClaw**</span> · [[Changes/OpenClaw/2026-10-27-6-model-support-changes-in-v2026-10-8|6 Model Support changes in v2026.10.8]] · Digest
 - 2026-10-27 · <span class="tl-product tl-p31">**OpenCode**</span> · [[Changes/OpenCode/2026-10-27-13-model-support-changes-in-v2-2-0|13 Model Support changes in v2.2.0]] · Digest
-- 2026-10-27 · <span class="tl-product tl-p32">**OpenHands**</span> · [[Changes/OpenHands/2026-10-27-refactor-settings-use-existing-model-profile-theme-aliases-by-enyst-in-https-git|refactor(settings): use existing model-profile theme aliases]] · Change
 - 2026-10-26 · <span class="tl-product tl-p2">**AnythingLLM**</span> · [[Changes/AnythingLLM/2026-10-26-6-model-support-changes-in-v1-19-0|6 Model Support changes in v1.19.0]] · Digest
 - 2026-10-26 · <span class="tl-product tl-p3">**ChatGPT**</span> · [[Changes/ChatGPT/2026-10-26-gpt-6-1-terra-is-rolling-out-in-chatgpt-work-and-codex-it-supports-a-range-of-ta|GPT-6.1 Terra]] · Change
 - 2026-10-26 · <span class="tl-product tl-p5">**Claude Code**</span> · [[Changes/Claude Code/2026-10-26-5-model-support-changes-in-v2-1-311|5 Model Support changes in v2.1.311]] · Digest
 - 2026-10-26 · <span class="tl-product tl-p6">**Cline**</span> · [[Changes/Cline/2026-10-26-10-model-support-changes-in-v4-1-26|10 Model Support changes in v4.1.26]] · Digest
 - 2026-10-26 · <span class="tl-product tl-p13">**ElevenLabs**</span> · [[Changes/ElevenLabs/2026-10-26-3-model-support-changes-in-elevenlabs-updates-2026-10-26|3 Model Support changes in ElevenLabs updates — 2026-10-26]] · Digest
 - 2026-10-26 · <span class="tl-product tl-p18">**Google Antigravity**</span> · [[Changes/Google Antigravity/2026-10-26-enabled-gemini-4-argon-in-antigravity-ide-for-eligible-tiers-bringing-google-s-n|Enabled Gemini 4 Argon in Antigravity IDE for eligible tiers, bringing Google's…]] · Change
-- 2026-10-26 · <span class="tl-product tl-p20">**Kimi Code**</span> · [[Changes/Kimi Code/2026-10-26-update-model-switch-confirmation-prompts|Update model switch confirmation prompts]] · Change
 - 2026-10-26 · <span class="tl-product tl-p37">**Runway**</span> · [[Changes/Runway/2026-10-26-describe-the-creative-app-you-need-in-plain-language-and-app-studio-builds-it-wi|App Studio]] · Change
 - 2026-10-25 · <span class="tl-product tl-p29">**Open WebUI**</span> · [[Changes/Open WebUI/2026-10-25-16-model-support-changes-in-v0-12-4|16 Model Support changes in v0.12.4]] · Digest
 - 2026-10-24 · <span class="tl-product tl-p28">**Ollama**</span> · [[Changes/Ollama/2026-10-24-d3-https-ollama-com-library-d3-brings-vllm-semantic-router-s-decision-models-to|d3((source link) brings vLLM Semantic Router's decision models…]] · Change
 - 2026-10-24 · <span class="tl-product tl-p30">**OpenClaw**</span> · [[Changes/OpenClaw/2026-10-24-2-model-support-changes-in-v2026-10-7|2 Model Support changes in v2026.10.7]] · Digest
 - 2026-10-23 · <span class="tl-product tl-p7">**Codex CLI**</span> · [[Changes/Codex CLI/2026-10-23-9-model-support-changes-in-rust-v0-164-0|9 Model Support changes in rust-v0.164.0]] · Digest
 - 2026-10-23 · <span class="tl-product tl-p12">**Dify**</span> · [[Changes/Dify/2026-10-23-operations-archive-storage-supports-configurable-s3-addressing-style-the-api-ima|Operations: archive storage supports configurable S3 addressing style]] · Change
-- 2026-10-23 · <span class="tl-product tl-p28">**Ollama**</span> · [[Changes/Ollama/2026-10-23-the-model-includes-a-dflash-draft-for-speculative-decoding|The model includes a DFlash draft for speculative decoding]] · Change
 - 2026-10-23 · <span class="tl-product tl-p33">**Qoder**</span> · [[Changes/Qoder/2026-10-23-2-model-support-changes-in-qoder-0-4-11|2 Model Support changes in Qoder 0.4.11]] · Digest
 - 2026-10-22 · <span class="tl-product tl-p17">**GitHub Copilot CLI**</span> · [[Changes/GitHub Copilot CLI/2026-10-22-3-model-support-changes-in-v1-0-103|3 Model Support changes in v1.0.103]] · Digest
 - 2026-10-22 · <span class="tl-product tl-p30">**OpenClaw**</span> · [[Changes/OpenClaw/2026-10-22-4-model-support-changes-in-v2026-10-6|4 Model Support changes in v2026.10.6]] · Digest
@@ -547,6 +789,7 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 - 2026-10-14 · <span class="tl-product tl-p5">**Claude Code**</span> · [[Changes/Claude Code/2026-10-14-2-model-support-changes-in-v2-1-299|2 Model Support changes in v2.1.299]] · Digest
 - 2026-10-14 · <span class="tl-product tl-p5">**Claude Code**</span> · [[Changes/Claude Code/2026-10-14-improved-the-note-claude-3-models-get-about-an-mentioned-pdf-so-they-less-often|Improved the note Claude 3 models get about an @-mentioned PDF, so they less often…]] · Change
 - 2026-10-14 · <span class="tl-product tl-p17">**GitHub Copilot CLI**</span> · [[Changes/GitHub Copilot CLI/2026-10-14-add-support-for-gemini-4-argon|Add support for Gemini 4 Argon]] · Change
+- 2026-10-14 · <span class="tl-product tl-p19">**HeyGen**</span> · [[Changes/HeyGen/2026-10-14-heygen-voice-is-our-new-voice-model-and-the-first-built-to-adapt-to-video-it-ran|HeyGen Voice is our new voice model, and the first built to adapt to video]] · Change
 - 2026-10-14 · <span class="tl-product tl-p29">**Open WebUI**</span> · [[Changes/Open WebUI/2026-10-14-9-model-support-changes-in-v0-12-1|9 Model Support changes in v0.12.1]] · Digest
 - 2026-10-14 · <span class="tl-product tl-p29">**Open WebUI**</span> · [[Changes/Open WebUI/2026-10-14-4-model-support-changes-in-v0-12-2|4 Model Support changes in v0.12.2]] · Digest
 - 2026-10-13 · <span class="tl-product tl-p6">**Cline**</span> · [[Changes/Cline/2026-10-13-3-model-support-changes-in-v4-1-24|3 Model Support changes in v4.1.24]] · Digest
@@ -628,7 +871,6 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 - 2026-09-18 · <span class="tl-product tl-p7">**Codex CLI**</span> · [[Changes/Codex CLI/2026-09-18-2-model-support-changes-in-rust-v0-155-1|2 Model Support changes in rust-v0.155.1]] · Digest
 - 2026-09-18 · <span class="tl-product tl-p18">**Google Antigravity**</span> · [[Changes/Google Antigravity/2026-09-18-a-malformed-tool-call-from-the-model-now-appears-as-a-short-invalid-tool-call-no|A malformed tool call from the model now appears as a short "Invalid tool call" note…]] · Change
 - 2026-09-17 · <span class="tl-product tl-p5">**Claude Code**</span> · [[Changes/Claude Code/2026-09-17-2-model-support-changes-in-v2-1-274|2 Model Support changes in v2.1.274]] · Digest
-- 2026-09-17 · <span class="tl-product tl-p5">**Claude Code**</span> · [[Changes/Claude Code/2026-09-17-added-a-send-now-key-ctrl-enter-or-ctrl-x-ctrl-s-that-interrupts-the-current-tur|Added a send-now key (ctrl+enter, or ctrl+x ctrl+s) that interrupts the current turn…]] · Change
 - 2026-09-17 · <span class="tl-product tl-p6">**Cline**</span> · [[Changes/Cline/2026-09-17-13-model-support-changes-in-v4-1-19|13 Model Support changes in v4.1.19]] · Digest
 - 2026-09-17 · <span class="tl-product tl-p7">**Codex CLI**</span> · [[Changes/Codex CLI/2026-09-17-13-model-support-changes-in-rust-v0-155-0|13 Model Support changes in rust-v0.155.0]] · Digest
 - 2026-09-17 · <span class="tl-product tl-p17">**GitHub Copilot CLI**</span> · [[Changes/GitHub Copilot CLI/2026-09-17-expanded-reasoning-text-in-the-compact-timeline-is-no-longer-dimmed-so-it-is-as|Expanded reasoning text in the compact timeline is no longer dimmed, so it…]] · Change
@@ -644,10 +886,8 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 - 2026-09-11 · <span class="tl-product tl-p34">**Raycast**</span> · [[Changes/Raycast/2026-09-11-4-model-support-changes-in-raycast-windows-2-3|4 Model Support changes in Raycast windows 2.3]] · Digest
 - 2026-09-11 · <span class="tl-product tl-p34">**Raycast**</span> · [[Changes/Raycast/2026-09-11-4-model-support-changes-in-raycast-macos-2-3|4 Model Support changes in Raycast macos 2.3]] · Digest
 - 2026-09-10 · <span class="tl-product tl-p5">**Claude Code**</span> · [[Changes/Claude Code/2026-09-10-2-model-support-changes-in-v2-1-268|2 Model Support changes in v2.1.268]] · Digest
-- 2026-09-10 · <span class="tl-product tl-p12">**Dify**</span> · [[Changes/Dify/2026-09-10-76-model-support-changes-in-1-17-1|76 Model Support changes in 1.17.1]] · Digest
 - 2026-09-10 · <span class="tl-product tl-p34">**Raycast**</span> · [[Changes/Raycast/2026-09-10-ai-models-are-now-grouped-more-consistently-by-provider-including-models-from-ve|AI: Models are now grouped more consistently by provider, including models…]] · Change
 - 2026-09-09 · <span class="tl-product tl-p3">**ChatGPT**</span> · [[Changes/ChatGPT/2026-09-09-chatgpt-voice-can-now-use-gpt-5-6-or-gpt-6-astra-when-it-needs-to-search-or-reas-848954|ChatGPT Voice can now use GPT-5.6 or GPT-6 Astra when it needs to search or reason…]] · Change
-- 2026-09-09 · <span class="tl-product tl-p5">**Claude Code**</span> · [[Changes/Claude Code/2026-09-09-added-maxeffortlevel-setting-top-level-or-per-model-under-modelsettings-caps-the|Added maxEffortLevel setting (top-level or per model under modelSettings)]] · Change
 - 2026-09-09 · <span class="tl-product tl-p7">**Codex CLI**</span> · [[Changes/Codex CLI/2026-09-09-21-model-support-changes-in-rust-v0-154-0|21 Model Support changes in rust-v0.154.0]] · Digest
 - 2026-09-09 · <span class="tl-product tl-p18">**Google Antigravity**</span> · [[Changes/Google Antigravity/2026-09-09-2-model-support-changes-in-hub-v2-13-0-introducing-new-documents|2 Model Support changes in HUB v2.13.0 — Introducing new Documents…]] · Digest
 - 2026-09-09 · <span class="tl-product tl-p20">**Kimi Code**</span> · [[Changes/Kimi Code/2026-09-09-2-model-support-changes-in-kimi-code-0-42-0|2 Model Support changes in Kimi Code 0.42.0]] · Digest
@@ -660,7 +900,6 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 - 2026-09-08 · <span class="tl-product tl-p34">**Raycast**</span> · [[Changes/Raycast/2026-09-08-bring-your-own-model-brings-three-familiar-ways-to-use-your-preferred-ai-models|Bring Your Own Model brings three familiar ways to use your preferred AI models back…]] · Change
 - 2026-09-08 · <span class="tl-product tl-p34">**Raycast**</span> · [[Changes/Raycast/2026-09-08-ai-added-support-openai-compatible-custom-providers-local-models-via-ollama-and-872926|AI : Added support OpenAI-compatible custom providers, local models via Ollama…]] · Change
 - 2026-09-08 · <span class="tl-product tl-p34">**Raycast**</span> · [[Changes/Raycast/2026-09-08-bring-your-own-model-brings-three-familiar-ways-to-use-your-preferred-ai-models-ad9a1b|Bring Your Own Model brings three familiar ways to use your preferred AI models back…]] · Change
-- 2026-09-05 · <span class="tl-product tl-p28">**Ollama**</span> · [[Changes/Ollama/2026-09-05-ollama-models-can-now-be-used-directly-in-chatgpt-desktop-so-you-can-keep-your-e|Ollama models can now be used directly in ChatGPT Desktop, so you can keep…]] · Change
 - 2026-09-05 · <span class="tl-product tl-p30">**OpenClaw**</span> · [[Changes/OpenClaw/2026-09-05-17-model-support-changes-in-v2026-9-2|17 Model Support changes in v2026.9.2]] · Digest
 - 2026-09-05 · <span class="tl-product tl-p33">**Qoder**</span> · [[Changes/Qoder/2026-09-05-custom-byok-endpoints-personal-plan-byok-now-supports-custom-base-urls-for-any-o|Custom BYOK endpoints]] · Change
 - 2026-09-04 · <span class="tl-product tl-p5">**Claude Code**</span> · [[Changes/Claude Code/2026-09-04-improved-the-model-picker-and-the-vs-code-model-pill-to-show-a-model-s-name-inst|Improved the /model picker and the VS Code model pill to show a model's name…]] · Change
@@ -708,14 +947,12 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 - 2026-08-26 · <span class="tl-product tl-p28">**Ollama**</span> · [[Changes/Ollama/2026-08-26-mlxrunner-avoid-metal-gpu-timeouts-when-loading-models-from-slow-storage|mlxrunner: avoid Metal GPU timeouts when loading models from slow storage]] · Change
 - 2026-08-26 · <span class="tl-product tl-p39">**Superwhisper**</span> · [[Changes/Superwhisper/2026-08-26-whisper-models-are-now-free-for-everyone|Whisper Models are now free for everyone!]] · Change
 - 2026-08-26 · <span class="tl-product tl-p42">**Z.ai API**</span> · [[Changes/Z.ai API/2026-08-26-native-visual-capabilities-enable-the-model-to-observe-interfaces-rendering-resu|Native visual capabilities enable the model to observe interfaces, rendering…]] · Change
-- 2026-08-25 · <span class="tl-product tl-p12">**Dify**</span> · [[Changes/Dify/2026-08-25-93-model-support-changes-in-1-17-0|93 Model Support changes in 1.17.0]] · Digest
 - 2026-08-25 · <span class="tl-product tl-p29">**Open WebUI**</span> · [[Changes/Open WebUI/2026-08-25-56-model-support-changes-in-v0-11-1|56 Model Support changes in v0.11.1]] · Digest
 - 2026-08-25 · <span class="tl-product tl-p31">**OpenCode**</span> · [[Changes/OpenCode/2026-08-25-2-model-support-changes-in-v1-18-23|2 Model Support changes in v1.18.23]] · Digest
 - 2026-08-25 · <span class="tl-product tl-p34">**Raycast**</span> · [[Changes/Raycast/2026-08-25-2-model-support-changes-in-raycast-macos-2-0|2 Model Support changes in Raycast macos 2.0]] · Digest
 - 2026-08-25 · <span class="tl-product tl-p34">**Raycast**</span> · [[Changes/Raycast/2026-08-25-2-model-support-changes-in-raycast-windows-2-0|2 Model Support changes in Raycast windows 2.0]] · Digest
 - 2026-08-25 · <span class="tl-product tl-p34">**Raycast**</span> · [[Changes/Raycast/2026-08-25-to-help-with-the-transition-signing-in-gives-you-a-7-day-free-trial-of-pro-inclu|To help with the transition, signing in gives you a 7 day free trial of Pro…]] · Change
 - 2026-08-24 · <span class="tl-product tl-p18">**Google Antigravity**</span> · [[Changes/Google Antigravity/2026-08-24-added-support-for-attaching-audio-files-mp3-wav-m4a-aac-ogg-flac-opus-up-to-20mb|Added support for attaching audio files (MP3, WAV, M4A, AAC, OGG, FLAC, OPUS) up…]] · Change
-- 2026-08-24 · <span class="tl-product tl-p35">**Recraft**</span> · [[Changes/Recraft/2026-08-24-take-total-control-over-your-output-before-you-hit-generate-choose-your-batch-si|Multi-Generation & Model Comparison]] · Change
 - 2026-08-23 · <span class="tl-product tl-p6">**Cline**</span> · [[Changes/Cline/2026-08-23-refresh-the-built-in-model-catalog-new-entries-include-claude-fable-5-grok-4-6-o|Refresh the built-in model catalog]] · Change
 - 2026-08-22 · <span class="tl-product tl-p6">**Cline**</span> · [[Changes/Cline/2026-08-22-restore-tool-calling-for-custom-openai-compatible-models-whose-capability-list-w|Restore tool calling for custom OpenAI-Compatible models whose capability list…]] · Change
 - 2026-08-21 · <span class="tl-product tl-p6">**Cline**</span> · [[Changes/Cline/2026-08-21-restore-tool-calling-for-custom-openai-compatible-models-whose-stored-capability|Restore tool calling for custom OpenAI-Compatible models whose stored capability…]] · Change
@@ -739,7 +976,6 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 - 2026-08-14 · <span class="tl-product tl-p17">**GitHub Copilot CLI**</span> · [[Changes/GitHub Copilot CLI/2026-08-14-update-model-configurations|Update model configurations]] · Change
 - 2026-08-14 · <span class="tl-product tl-p27">**Notion**</span> · [[Changes/Notion/2026-08-14-no-more-guessing-which-model-to-use|Model selection, simplified]] · Change
 - 2026-08-13 · <span class="tl-product tl-p2">**AnythingLLM**</span> · [[Changes/AnythingLLM/2026-08-13-5-model-support-changes-in-v1-16-0|5 Model Support changes in v1.16.0]] · Digest
-- 2026-08-13 · <span class="tl-product tl-p20">**Kimi Code**</span> · [[Changes/Kimi Code/2026-08-13-set-kimi-code-experimental-secondary-model-1-or-the-master-flag-kimi-code-experi|Set KIMI_CODE_EXPERIMENTAL_SECONDARY_MODEL=1…]] · Change
 - 2026-08-13 · <span class="tl-product tl-p31">**OpenCode**</span> · [[Changes/OpenCode/2026-08-13-core-fix-xhigh-reasoning-effort-for-xai-models|Core Fix xhigh reasoning effort for xai models]] · Change
 - 2026-08-12 · <span class="tl-product tl-p18">**Google Antigravity**</span> · [[Changes/Google Antigravity/2026-08-12-improved-the-model-selector-dropdown-to-choose-thinking-levels-per-model-low-med|Improved the model selector dropdown to choose thinking levels per-model…]] · Change
 - 2026-08-12 · <span class="tl-product tl-p22">**LM Studio**</span> · [[Changes/LM Studio/2026-08-12-improved-llama-cpp-model-load-error-messages|Improved llama.cpp model-load error messages]] · Change
@@ -751,7 +987,6 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 - 2026-08-10 · <span class="tl-product tl-p39">**Superwhisper**</span> · [[Changes/Superwhisper/2026-08-10-2-model-support-changes-in-superwhisper-ios-2-20|2 Model Support changes in Superwhisper iOS 2.20]] · Digest
 - 2026-08-10 · <span class="tl-product tl-p39">**Superwhisper**</span> · [[Changes/Superwhisper/2026-08-10-3-model-support-changes-in-superwhisper-windows-1-5-10|3 Model Support changes in Superwhisper Windows 1.5.10]] · Digest
 - 2026-08-09 · <span class="tl-product tl-p6">**Cline**</span> · [[Changes/Cline/2026-08-09-retry-network-interruptions-that-happen-mid-stream-but-before-any-model-output-i|Retry network interruptions that happen mid-stream but before any model output…]] · Change
-- 2026-08-07 · <span class="tl-product tl-p5">**Claude Code**</span> · [[Changes/Claude Code/2026-08-07-changed-the-bash-tool-description-to-always-note-that-command-output-is-displaye|Changed the Bash tool description to always note that command output is displayed…]] · Change
 - 2026-08-07 · <span class="tl-product tl-p7">**Codex CLI**</span> · [[Changes/Codex CLI/2026-08-07-13-model-support-changes-in-rust-v0-147-0|13 Model Support changes in rust-v0.147.0]] · Digest
 - 2026-08-07 · <span class="tl-product tl-p32">**OpenHands**</span> · [[Changes/OpenHands/2026-08-07-feat-clarify-free-openhands-model-endpoints-by-juanmichelini-in-https-github-com|feat: clarify free OpenHands model endpoints]] · Change
 - 2026-08-07 · <span class="tl-product tl-p32">**OpenHands**</span> · [[Changes/OpenHands/2026-08-07-feat-show-per-run-llm-cost-in-the-activity-log-and-exports-by-hieptl-in-https-gi|feat: show per-run LLM cost in the Activity Log and exports]] · Change
@@ -763,12 +998,10 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 - 2026-08-05 · <span class="tl-product tl-p7">**Codex CLI**</span> · [[Changes/Codex CLI/2026-08-05-37057-0-146-backport-safer-cyber-model-auto-review-defaults-anp-oai|♯37057 0.146 Backport safer cyber-model auto-review defaults @anp-oai]] · Change
 - 2026-08-05 · <span class="tl-product tl-p10">**Descript**</span> · [[Changes/Descript/2026-08-05-a-solstice-a-red-moon-and-a-slew-of-new-descript-features-early-summer-had-it-al|A solstice, a red moon, and a slew of new Descript features—early summer had it all]] · Change
 - 2026-08-04 · <span class="tl-product tl-p5">**Claude Code**</span> · [[Changes/Claude Code/2026-08-04-3-model-support-changes-in-v2-1-221|3 Model Support changes in v2.1.221]] · Digest
-- 2026-08-04 · <span class="tl-product tl-p5">**Claude Code**</span> · [[Changes/Claude Code/2026-08-04-improved-the-refusal-when-claude-tries-to-invoke-a-skill-with-disable-model-invo|Improved the refusal when Claude tries to invoke a skill with disable-model-invocation]] · Change
 - 2026-08-04 · <span class="tl-product tl-p20">**Kimi Code**</span> · [[Changes/Kimi Code/2026-08-04-fall-back-to-the-built-in-models-dev-catalog-snapshot-when-the-public-catalog-is|Fall back to the built-in models.dev catalog snapshot when the public catalog…]] · Change
 - 2026-08-04 · <span class="tl-product tl-p28">**Ollama**</span> · [[Changes/Ollama/2026-08-04-ollama-run-kimi-k3-now-offers-kimi-k3-cloud-for-cloud-only-models-that-publish-n|ollama run kimi-k3 now offers kimi-k3:cloud for cloud-only models that publish…]] · Change
 - 2026-08-04 · <span class="tl-product tl-p39">**Superwhisper**</span> · [[Changes/Superwhisper/2026-08-04-updates-to-models-library|Updates to Models Library]] · Change
 - 2026-08-03 · <span class="tl-product tl-p17">**GitHub Copilot CLI**</span> · [[Changes/GitHub Copilot CLI/2026-08-03-the-allow-all-auto-safety-judge-model-is-no-longer-user-configurable-the-judge-m|The /allow-all auto safety-judge model is no longer user-configurable]] · Change
-- 2026-08-03 · <span class="tl-product tl-p37">**Runway**</span> · [[Changes/Runway/2026-08-03-every-live-routed-request-is-now-recorded-so-you-can-see-which-model-your-model|Model Router Routing History]] · Change
 - 2026-08-02 · <span class="tl-product tl-p6">**Cline**</span> · [[Changes/Cline/2026-08-02-4-model-support-changes-in-v4-1-3|4 Model Support changes in v4.1.3]] · Digest
 - 2026-08-01 · <span class="tl-product tl-p31">**OpenCode**</span> · [[Changes/OpenCode/2026-08-01-core-fixed-provider-model-configs-that-use-interleaved-reasoning-fields-like-rea|Core Fixed provider model configs that use interleaved reasoning fields like…]] · Change
 
@@ -882,7 +1115,6 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 - 2026-06-24 · <span class="tl-product tl-p3">**ChatGPT**</span> · [[Changes/ChatGPT/2026-06-24-we-re-updating-gpt-5-5-instant-our-most-used-model-in-chatgpt-to-improve-convers|GPT-5.5 Instant Update]] · Change
 - 2026-06-24 · <span class="tl-product tl-p17">**GitHub Copilot CLI**</span> · [[Changes/GitHub Copilot CLI/2026-06-24-2-model-support-changes-in-v1-0-65|2 Model Support changes in v1.0.65]] · Digest
 - 2026-06-24 · <span class="tl-product tl-p31">**OpenCode**</span> · [[Changes/OpenCode/2026-06-24-core-hid-gpt-5-5-pro-when-using-codex-oauth|Core Hid gpt-5.5-pro when using Codex OAuth]] · Change
-- 2026-06-24 · <span class="tl-product tl-p34">**Raycast**</span> · [[Changes/Raycast/2026-06-24-ai-chat-when-switching-models-an-info-card-now-pops-up-with-a-brief-description|AI Chat : When switching models, an info card now pops up with a brief description…]] · Change
 - 2026-06-23 · <span class="tl-product tl-p17">**GitHub Copilot CLI**</span> · [[Changes/GitHub Copilot CLI/2026-06-23-7-model-support-changes-in-v1-0-64|7 Model Support changes in v1.0.64]] · Digest
 - 2026-06-22 · <span class="tl-product tl-p7">**Codex CLI**</span> · [[Changes/Codex CLI/2026-06-22-3-model-support-changes-in-rust-v0-142-0|3 Model Support changes in rust-v0.142.0]] · Digest
 - 2026-06-22 · <span class="tl-product tl-p20">**Kimi Code**</span> · [[Changes/Kimi Code/2026-06-22-detect-the-real-image-format-from-file-contents-when-reading-media-so-a-mismatch|Detect the real image format from file contents when reading media, so a mismatched…]] · Change
@@ -949,7 +1181,6 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 
 **2026-05**
 
-- 2026-05-30 · <span class="tl-product tl-p31">**OpenCode**</span> · [[Changes/OpenCode/2026-05-30-core-gateway-anthropic-opus-4-7-adaptive-reasoning-now-keeps-summarized-thinking|Core Gateway Anthropic Opus 4.7+ adaptive reasoning now keeps summarized thinking…]] · Change
 - 2026-05-29 · <span class="tl-product tl-p17">**GitHub Copilot CLI**</span> · [[Changes/GitHub Copilot CLI/2026-05-29-2-model-support-changes-in-v1-0-56|2 Model Support changes in v1.0.56]] · Digest
 - 2026-05-29 · <span class="tl-product tl-p20">**Kimi Code**</span> · [[Changes/Kimi Code/2026-05-29-4-model-support-changes-in-kimi-code-0-6-0|4 Model Support changes in Kimi Code 0.6.0]] · Digest
 - 2026-05-29 · <span class="tl-product tl-p22">**LM Studio**</span> · [[Changes/LM Studio/2026-05-29-cuda-added-tensor-parallelism-support-for-multi-gpu-model-loading|CUDA Added tensor parallelism support for multi-GPU model loading]] · Change
@@ -960,7 +1191,6 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 - 2026-05-28 · <span class="tl-product tl-p17">**GitHub Copilot CLI**</span> · [[Changes/GitHub Copilot CLI/2026-05-28-3-model-support-changes-in-v1-0-55|3 Model Support changes in v1.0.55]] · Digest
 - 2026-05-28 · <span class="tl-product tl-p31">**OpenCode**</span> · [[Changes/OpenCode/2026-05-28-2-model-support-changes-in-v1-15-12|2 Model Support changes in v1.15.12]] · Digest
 - 2026-05-27 · <span class="tl-product tl-p5">**Claude Code**</span> · [[Changes/Claude Code/2026-05-27-2-model-support-changes-in-v2-1-152|2 Model Support changes in v2.1.152]] · Digest
-- 2026-05-27 · <span class="tl-product tl-p16">**Gemini CLI**</span> · [[Changes/Gemini CLI/2026-05-27-refactor-decouple-auto-model-description-and-configuration-from-releasechannel-b|refactor: decouple auto model description and configuration from releaseChannel]] · Change
 - 2026-05-27 · <span class="tl-product tl-p20">**Kimi Code**</span> · [[Changes/Kimi Code/2026-05-27-use-one-retry-classification-for-transient-llm-failures-across-regular-turns-and|Use one retry classification for transient LLM failures across regular turns…]] · Change
 - 2026-05-27 · <span class="tl-product tl-p31">**OpenCode**</span> · [[Changes/OpenCode/2026-05-27-3-model-support-changes-in-v1-15-11|3 Model Support changes in v1.15.11]] · Digest
 - 2026-05-26 · <span class="tl-product tl-p2">**AnythingLLM**</span> · [[Changes/AnythingLLM/2026-05-26-11-model-support-changes-in-v1-13-0|11 Model Support changes in v1.13.0]] · Digest
@@ -975,7 +1205,6 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 - 2026-05-22 · <span class="tl-product tl-p39">**Superwhisper**</span> · [[Changes/Superwhisper/2026-05-22-2-model-support-changes-in-superwhisper-windows-1-3-13|2 Model Support changes in Superwhisper Windows 1.3.13]] · Digest
 - 2026-05-21 · <span class="tl-product tl-p7">**Codex CLI**</span> · [[Changes/Codex CLI/2026-05-21-18868-add-mitm-hook-config-model-evawong-oai|♯18868 Add MITM hook config model @evawong-oai]] · Change
 - 2026-05-21 · <span class="tl-product tl-p31">**OpenCode**</span> · [[Changes/OpenCode/2026-05-21-core-restored-openai-reasoning-streams|Core Restored OpenAI reasoning streams]] · Change
-- 2026-05-20 · <span class="tl-product tl-p7">**Codex CLI**</span> · [[Changes/Codex CLI/2026-05-20-23069-multiagent-trim-model-visible-description-cap-to-5-models-sayan-oai|♯23069 multiagent: trim model-visible description, cap to 5 models @sayan-oai]] · Change
 - 2026-05-20 · <span class="tl-product tl-p17">**GitHub Copilot CLI**</span> · [[Changes/GitHub Copilot CLI/2026-05-20-shell-tool-calls-succeed-even-when-the-model-omits-the-description-parameter|Shell tool calls succeed even when the model omits the description parameter]] · Change
 - 2026-05-20 · <span class="tl-product tl-p31">**OpenCode**</span> · [[Changes/OpenCode/2026-05-20-2-model-support-changes-in-v1-15-6|2 Model Support changes in v1.15.6]] · Digest
 - 2026-05-19 · <span class="tl-product tl-p5">**Claude Code**</span> · [[Changes/Claude Code/2026-05-19-resumed-sessions-now-keep-the-model-they-were-using-instead-of-picking-up-anothe|Resumed sessions now keep the model they were using instead of picking up another…]] · Change
@@ -999,13 +1228,11 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 - 2026-05-13 · <span class="tl-product tl-p34">**Raycast**</span> · [[Changes/Raycast/2026-05-13-ai-settings-added-a-dedicated-page-for-models-with-configurable-defaults|AI Settings : Added a dedicated page for models with configurable defaults]] · Change
 - 2026-05-13 · <span class="tl-product tl-p34">**Raycast**</span> · [[Changes/Raycast/2026-05-13-ai-settings-added-a-dedicated-page-for-models-with-configurable-defaults-fb8760|AI Settings : Added a dedicated page for models with configurable defaults]] · Change
 - 2026-05-12 · <span class="tl-product tl-p12">**Dify**</span> · [[Changes/Dify/2026-05-12-2-model-support-changes-in-1-14-1|2 Model Support changes in 1.14.1]] · Digest
-- 2026-05-12 · <span class="tl-product tl-p16">**Gemini CLI**</span> · [[Changes/Gemini CLI/2026-05-12-5-model-support-changes-in-v0-42-0|5 Model Support changes in v0.42.0]] · Digest
 - 2026-05-12 · <span class="tl-product tl-p28">**Ollama**</span> · [[Changes/Ollama/2026-05-12-mlx-refined-model-push-behavior-by-dhiltgen-in-https-github-com-ollama-ollama-pu|mlx: refined model push behavior]] · Change
 - 2026-05-11 · <span class="tl-product tl-p5">**Claude Code**</span> · [[Changes/Claude Code/2026-05-11-compaction-prompt-now-asks-the-model-to-preserve-sensitive-user-instructions|Compaction prompt now asks the model to preserve sensitive user instructions]] · Change
 - 2026-05-11 · <span class="tl-product tl-p8">**Cursor**</span> · [[Changes/Cursor/2026-05-11-high-bugbot-spends-more-time-reasoning-reviews-are-more-expensive-and-take-longe|High: Bugbot spends more time reasoning]] · Change
 - 2026-05-11 · <span class="tl-product tl-p8">**Cursor**</span> · [[Changes/Cursor/2026-05-11-custom-describe-in-natural-language-when-bugbot-should-use-default-or-high-effor|Custom: Describe in natural language when Bugbot should use default or high effort]] · Change
 - 2026-05-11 · <span class="tl-product tl-p31">**OpenCode**</span> · [[Changes/OpenCode/2026-05-11-2-model-support-changes-in-v1-14-48-1|2 Model Support changes in v1.14.48 + 1]] · Digest
-- 2026-05-10 · <span class="tl-product tl-p29">**Open WebUI**</span> · [[Changes/Open WebUI/2026-05-10-3-model-support-changes-in-v0-9-5|3 Model Support changes in v0.9.5]] · Digest
 - 2026-05-10 · <span class="tl-product tl-p31">**OpenCode**</span> · [[Changes/OpenCode/2026-05-10-core-provider-configs-and-api-responses-now-accept-models-marked-as-active|Core Provider configs and API responses now accept models marked as active]] · Change
 - 2026-05-09 · <span class="tl-product tl-p29">**Open WebUI**</span> · [[Changes/Open WebUI/2026-05-09-9-model-support-changes-in-v0-9-3|9 Model Support changes in v0.9.3]] · Digest
 - 2026-05-09 · <span class="tl-product tl-p31">**OpenCode**</span> · [[Changes/OpenCode/2026-05-09-3-model-support-changes-in-v1-14-44-2|3 Model Support changes in v1.14.44 + 2]] · Digest
@@ -1032,7 +1259,6 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 
 - 2026-04-30 · <span class="tl-product tl-p7">**Codex CLI**</span> · [[Changes/Codex CLI/2026-04-30-10-model-support-changes-in-rust-v0-128-0|10 Model Support changes in rust-v0.128.0]] · Digest
 - 2026-04-30 · <span class="tl-product tl-p34">**Raycast**</span> · [[Changes/Raycast/2026-04-30-ai-search-models-in-model-sheet|AI: Search models in model sheet]] · Change
-- 2026-04-29 · <span class="tl-product tl-p12">**Dify**</span> · [[Changes/Dify/2026-04-29-27-model-support-changes-in-1-14-0|27 Model Support changes in 1.14.0]] · Digest
 - 2026-04-29 · <span class="tl-product tl-p31">**OpenCode**</span> · [[Changes/OpenCode/2026-04-29-4-model-support-changes-in-v1-14-30|4 Model Support changes in v1.14.30]] · Digest
 - 2026-04-29 · <span class="tl-product tl-p39">**Superwhisper**</span> · [[Changes/Superwhisper/2026-04-29-model-favorites-ui|Model favorites UI]] · Change
 - 2026-04-29 · <span class="tl-product tl-p39">**Superwhisper**</span> · [[Changes/Superwhisper/2026-04-29-added-support-for-byok-bring-your-own-keys-opus-4-6-and-4-7-models|Added support for BYOK (bring your own keys) Opus 4.6 and 4.7 models]] · Change
@@ -1070,6 +1296,7 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 - 2026-04-17 · <span class="tl-product tl-p31">**OpenCode**</span> · [[Changes/OpenCode/2026-04-17-core-normalized-provider-metadata-defaults-so-models-still-load-when-catalog-dat|Core Normalized provider metadata defaults so models still load when catalog data…]] · Change
 - 2026-04-16 · <span class="tl-product tl-p5">**Claude Code**</span> · [[Changes/Claude Code/2026-04-16-3-model-support-changes-in-v2-1-111|3 Model Support changes in v2.1.111]] · Digest
 - 2026-04-16 · <span class="tl-product tl-p6">**Cline**</span> · [[Changes/Cline/2026-04-16-add-claude-opus-4-7-model-support|Add Claude Opus 4.7 model support]] · Change
+- 2026-04-16 · <span class="tl-product tl-p10">**Descript**</span> · [[Changes/Descript/2026-04-16-underlord-https-help-descript-com-hc-en-us-articles-36803785502221-underlord-bet|Underlord…]] · Change
 - 2026-04-16 · <span class="tl-product tl-p17">**GitHub Copilot CLI**</span> · [[Changes/GitHub Copilot CLI/2026-04-16-add-support-for-claude-opus-4-7|Add support for Claude Opus 4.7]] · Change
 - 2026-04-16 · <span class="tl-product tl-p27">**Notion**</span> · [[Changes/Notion/2026-04-16-claude-opus-4-7-anthropic-s-latest-model-is-now-in-notion-it-uses-fewer-tokens-m|Opus 4.7, now in Notion]] · Change
 - 2026-04-16 · <span class="tl-product tl-p28">**Ollama**</span> · [[Changes/Ollama/2026-04-16-gemma-4-on-mlx-added-support-for-running-gemma-4-via-mlx-on-apple-silicon-includ|Gemma 4 on MLX. Added support for running Gemma 4 via MLX on Apple Silicon…]] · Change
@@ -1077,7 +1304,6 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 - 2026-04-15 · <span class="tl-product tl-p7">**Codex CLI**</span> · [[Changes/Codex CLI/2026-04-15-3-model-support-changes-in-rust-v0-121-0|3 Model Support changes in rust-v0.121.0]] · Digest
 - 2026-04-15 · <span class="tl-product tl-p34">**Raycast**</span> · [[Changes/Raycast/2026-04-15-ai-gpt-5-4-mini-for-free-during-the-raycast-beta|AI : GPT-5.4 Mini for free during the Raycast Beta]] · Change
 - 2026-04-15 · <span class="tl-product tl-p34">**Raycast**</span> · [[Changes/Raycast/2026-04-15-ai-we-switched-to-gpt-5-4-mini-as-the-free-model-during-the-raycast-beta|AI : We switched to GPT-5.4 Mini as the free model during the Raycast Beta]] · Change
-- 2026-04-15 · <span class="tl-product tl-p39">**Superwhisper**</span> · [[Changes/Superwhisper/2026-04-15-tweaks-to-model-library-filtering-interface|Tweaks to model library filtering interface]] · Change
 - 2026-04-14 · <span class="tl-product tl-p5">**Claude Code**</span> · [[Changes/Claude Code/2026-04-14-improved-model-to-warn-before-switching-models-mid-conversation-since-the-next-r|Improved /model to warn before switching models mid-conversation, since the next…]] · Change
 - 2026-04-14 · <span class="tl-product tl-p8">**Cursor**</span> · [[Changes/Cursor/2026-04-14-trigger-the-model-picker-from-anywhere-to-switch-models-without-clearing-your-pr|Trigger the model picker from anywhere to switch models without clearing your prompt first]] · Change
 - 2026-04-14 · <span class="tl-product tl-p26">**Midjourney**</span> · [[Changes/Midjourney/2026-04-14-thanks-for-testing-our-v8-0-model-over-the-last-month-today-we-re-releasing-our|Thanks for testing our V8.0 model over the last month!]] · Change
@@ -1099,7 +1325,6 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 - 2026-04-02 · <span class="tl-product tl-p2">**AnythingLLM**</span> · [[Changes/AnythingLLM/2026-04-02-2-model-support-changes-in-v1-12-0|2 Model Support changes in v1.12.0]] · Digest
 - 2026-04-02 · <span class="tl-product tl-p28">**Ollama**</span> · [[Changes/Ollama/2026-04-02-26b-mixture-of-experts-model-with-4b-active-parameters|26B (Mixture of Experts model with 4B active parameters)]] · Change
 - 2026-04-01 · <span class="tl-product tl-p5">**Claude Code**</span> · [[Changes/Claude Code/2026-04-01-usage-now-hides-redundant-current-week-sonnet-only-bar-for-pro-and-enterprise-pl|/usage now hides redundant "Current week (Sonnet only)" bar for Pro and Enterprise plans]] · Change
-- 2026-04-01 · <span class="tl-product tl-p16">**Gemini CLI**</span> · [[Changes/Gemini CLI/2026-04-01-7-model-support-changes-in-v0-36-0|7 Model Support changes in v0.36.0]] · Digest
 - 2026-04-01 · <span class="tl-product tl-p17">**GitHub Copilot CLI**</span> · [[Changes/GitHub Copilot CLI/2026-04-01-remove-support-for-gpt-5-1-codex-gpt-5-1-codex-mini-and-gpt-5-1-codex-max-models|Remove support for gpt-5.1-codex, gpt-5.1-codex-mini, and gpt-5.1-codex-max models]] · Change
 
 **2026-03**
@@ -1115,16 +1340,12 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 - 2026-03-27 · <span class="tl-product tl-p34">**Raycast**</span> · [[Changes/Raycast/2026-03-27-2-model-support-changes-in-raycast-macos-0-51|2 Model Support changes in Raycast macos 0.51]] · Digest
 - 2026-03-26 · <span class="tl-product tl-p5">**Claude Code**</span> · [[Changes/Claude Code/2026-03-26-added-anthropic-default-opus-sonnet-haiku-model-supports-env-vars-to-override-ef|Added ANTHROPIC_DEFAULT{OPUS,SONNET,HAIKU}MODEL_SUPPORTS env vars to override…]] · Change
 - 2026-03-26 · <span class="tl-product tl-p7">**Codex CLI**</span> · [[Changes/Codex CLI/2026-03-26-3-model-support-changes-in-rust-v0-117-0|3 Model Support changes in rust-v0.117.0]] · Digest
-- 2026-03-26 · <span class="tl-product tl-p17">**GitHub Copilot CLI**</span> · [[Changes/GitHub Copilot CLI/2026-03-26-model-display-header-shows-the-active-reasoning-effort-level-e-g-high-next-to-th|Model display header shows the active reasoning effort level (e.g. "(high)") next…]] · Change
 - 2026-03-26 · <span class="tl-product tl-p22">**LM Studio**</span> · [[Changes/LM Studio/2026-03-26-adds-a-reasoning-field-to-the-api-v1-models-api-response-indicating-each-model-s|Adds a reasoning field to the /api/v1/models API response, indicating each…]] · Change
-- 2026-03-26 · <span class="tl-product tl-p38">**Suno**</span> · [[Changes/Suno/2026-03-26-v5-5-our-newest-model-richer-arrangements-sharper-vocals-and-more-dynamic-sound|v5.5 Our newest model]] · Change
 - 2026-03-26 · <span class="tl-product tl-p38">**Suno**</span> · [[Changes/Suno/2026-03-26-custom-models-upload-at-least-6-tracks-from-your-catalog-to-train-a-personalized|Custom Models Upload at least 6 tracks from your catalog to train a personalized…]] · Change
 - 2026-03-26 · <span class="tl-product tl-p38">**Suno**</span> · [[Changes/Suno/2026-03-26-today-we-launched-v5-5-our-best-and-most-personal-model-yet-it-powers-three-new|Today we launched v5.5, our best and most personal model yet]] · Change
 - 2026-03-26 · <span class="tl-product tl-p39">**Superwhisper**</span> · [[Changes/Superwhisper/2026-03-26-parakeet-english-only-model-with-real-time-support-added|Parakeet English only model with real-time support added]] · Change
-- 2026-03-25 · <span class="tl-product tl-p18">**Google Antigravity**</span> · [[Changes/Google Antigravity/2026-03-25-added-support-for-reading-rules-from-agents-md-in-addition-to-gemini-md|Added support for reading rules from AGENTS.md in addition to GEMINI.md]] · Change
 - 2026-03-25 · <span class="tl-product tl-p28">**Ollama**</span> · [[Changes/Ollama/2026-03-25-if-you-have-ollama-installed-any-local-or-cloud-model-from-ollama-can-be-selecte|If you have Ollama installed, any local or cloud model from Ollama can be selected…]] · Change
 - 2026-03-25 · <span class="tl-product tl-p29">**Open WebUI**</span> · [[Changes/Open WebUI/2026-03-25-23-model-support-changes-in-v0-8-11|23 Model Support changes in v0.8.11]] · Digest
-- 2026-03-24 · <span class="tl-product tl-p16">**Gemini CLI**</span> · [[Changes/Gemini CLI/2026-03-24-7-model-support-changes-in-v0-35-0|7 Model Support changes in v0.35.0]] · Digest
 - 2026-03-23 · <span class="tl-product tl-p17">**GitHub Copilot CLI**</span> · [[Changes/GitHub Copilot CLI/2026-03-23-ensure-models-appear-in-picker-correctly-display-model-names-where-possible|Ensure models appear in picker correctly, display model names where possible]] · Change
 - 2026-03-22 · <span class="tl-product tl-p31">**OpenCode**</span> · [[Changes/OpenCode/2026-03-22-3-model-support-changes-in-v1-3-0|3 Model Support changes in v1.3.0]] · Digest
 - 2026-03-20 · <span class="tl-product tl-p17">**GitHub Copilot CLI**</span> · [[Changes/GitHub Copilot CLI/2026-03-20-2-model-support-changes-in-v1-0-10|2 Model Support changes in v1.0.10]] · Digest
@@ -1138,7 +1359,6 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 - 2026-03-18 · <span class="tl-product tl-p22">**LM Studio**</span> · [[Changes/LM Studio/2026-03-18-3-model-support-changes-in-lm-studio-0-4-7|3 Model Support changes in LM Studio 0.4.7]] · Digest
 - 2026-03-17 · <span class="tl-product tl-p3">**ChatGPT**</span> · [[Changes/ChatGPT/2026-03-17-instant-fast-responses-for-everyday-questions|Instant – fast responses for everyday questions]] · Change
 - 2026-03-17 · <span class="tl-product tl-p3">**ChatGPT**</span> · [[Changes/ChatGPT/2026-03-17-pro-the-most-advanced-reasoning-models|Pro – the most advanced reasoning models]] · Change
-- 2026-03-17 · <span class="tl-product tl-p3">**ChatGPT**</span> · [[Changes/ChatGPT/2026-03-17-thinking-deeper-reasoning-for-more-complex-tasks|Thinking – deeper reasoning for more complex tasks]] · Change
 - 2026-03-17 · <span class="tl-product tl-p5">**Claude Code**</span> · [[Changes/Claude Code/2026-03-17-increased-default-maximum-output-token-limits-for-claude-opus-4-6-to-64k-tokens|Increased default maximum output token limits for Claude Opus 4.6 to 64k tokens…]] · Change
 - 2026-03-17 · <span class="tl-product tl-p10">**Descript**</span> · [[Changes/Descript/2026-03-17-improved-regenerate-model|Improved Regenerate model]] · Change
 - 2026-03-17 · <span class="tl-product tl-p10">**Descript**</span> · [[Changes/Descript/2026-03-17-updated-the-underlying-model-powering-regenerate-to-improve-how-natural-the-outp|Updated the underlying model powering Regenerate to improve how natural the output sounds]] · Change
@@ -1168,7 +1388,6 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 - 2026-03-11 · <span class="tl-product tl-p39">**Superwhisper**</span> · [[Changes/Superwhisper/2026-03-11-add-gpt-5-3-instant-f75b60|Add GPT-5.3 Instant]] · Change
 - 2026-03-10 · <span class="tl-product tl-p7">**Codex CLI**</span> · [[Changes/Codex CLI/2026-03-10-14123-pass-on-save-info-to-model-ui-tweaks-won-openai|♯14123 pass on save info to model + ui tweaks @won-openai]] · Change
 - 2026-03-10 · <span class="tl-product tl-p43">**v0**</span> · [[Changes/v0/2026-03-10-updated-auto-model-icon-to-new-radial-design|Updated auto model icon to new radial design]] · Change
-- 2026-03-09 · <span class="tl-product tl-p18">**Google Antigravity**</span> · [[Changes/Google Antigravity/2026-03-09-added-support-for-reading-rules-from-agents-md-in-addition-to-gemini-md|Added support for reading rules from AGENTS.md in addition to GEMINI.md]] · Change
 - 2026-03-09 · <span class="tl-product tl-p29">**Open WebUI**</span> · [[Changes/Open WebUI/2026-03-09-3-model-support-changes-in-v0-8-10|3 Model Support changes in v0.8.10]] · Digest
 - 2026-03-09 · <span class="tl-product tl-p31">**OpenCode**</span> · [[Changes/OpenCode/2026-03-09-core-add-copilot-gpt-5-4-xhigh-support|Core Add Copilot GPT-5.4 xhigh support]] · Change
 - 2026-03-08 · <span class="tl-product tl-p7">**Codex CLI**</span> · [[Changes/Codex CLI/2026-03-08-13617-update-models-json-aibrahim-oai|♯13617 Update models.json @aibrahim-oai]] · Change
@@ -1197,12 +1416,11 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 **2026-02**
 
 - 2026-02-27 · <span class="tl-product tl-p6">**Cline**</span> · [[Changes/Cline/2026-02-27-4-model-support-changes-in-v3-68-0|4 Model Support changes in v3.68.0]] · Digest
-- 2026-02-27 · <span class="tl-product tl-p16">**Gemini CLI**</span> · [[Changes/Gemini CLI/2026-02-27-11-model-support-changes-in-v0-31-0|11 Model Support changes in v0.31.0]] · Digest
 - 2026-02-27 · <span class="tl-product tl-p22">**LM Studio**</span> · [[Changes/LM Studio/2026-02-27-connect-to-remote-instances-of-lm-studio-load-your-models-and-use-them-as-if-the|Connect to remote instances of LM Studio, load your models, and use them as if they…]] · Change
+- 2026-02-27 · <span class="tl-product tl-p28">**Ollama**</span> · [[Changes/Ollama/2026-02-27-qwen-3-5-https-ollama-com-library-qwen3-5-a-family-of-open-source-multimodal-mod|Qwen 3.5((source link) a family of open-source multimodal…]] · Change
 - 2026-02-27 · <span class="tl-product tl-p28">**Ollama**</span> · [[Changes/Ollama/2026-02-27-lfm-2-https-ollama-com-library-lfm2-lfm2-is-a-family-of-hybrid-models-designed-f|LFM 2((source link) LFM2 is a family of hybrid models designed…]] · Change
 - 2026-02-26 · <span class="tl-product tl-p7">**Codex CLI**</span> · [[Changes/Codex CLI/2026-02-26-4-model-support-changes-in-rust-v0-106-0|4 Model Support changes in rust-v0.106.0]] · Digest
 - 2026-02-25 · <span class="tl-product tl-p7">**Codex CLI**</span> · [[Changes/Codex CLI/2026-02-25-6-model-support-changes-in-rust-v0-105-0|6 Model Support changes in rust-v0.105.0]] · Digest
-- 2026-02-25 · <span class="tl-product tl-p16">**Gemini CLI**</span> · [[Changes/Gemini CLI/2026-02-25-8-model-support-changes-in-v0-30-0|8 Model Support changes in v0.30.0]] · Digest
 - 2026-02-25 · <span class="tl-product tl-p22">**LM Studio**</span> · [[Changes/LM Studio/2026-02-25-2-model-support-changes-in-lm-studio-0-4-5|2 Model Support changes in LM Studio 0.4.5]] · Digest
 - 2026-02-24 · <span class="tl-product tl-p5">**Claude Code**</span> · [[Changes/Claude Code/2026-02-24-the-model-picker-now-shows-human-readable-labels-e-g-sonnet-4-5-instead-of-raw-m|The /model picker now shows human-readable labels (e.g., "Sonnet 4.5") instead…]] · Change
 - 2026-02-24 · <span class="tl-product tl-p6">**Cline**</span> · [[Changes/Cline/2026-02-24-added-codex-5-3-model-support|Added Codex 5.3 model support]] · Change
@@ -1225,7 +1443,6 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 - 2026-02-18 · <span class="tl-product tl-p2">**AnythingLLM**</span> · [[Changes/AnythingLLM/2026-02-18-4-model-support-changes-in-v1-11-0|4 Model Support changes in v1.11.0]] · Digest
 - 2026-02-18 · <span class="tl-product tl-p7">**Codex CLI**</span> · [[Changes/Codex CLI/2026-02-18-2-model-support-changes-in-rust-v0-104-0|2 Model Support changes in rust-v0.104.0]] · Digest
 - 2026-02-18 · <span class="tl-product tl-p8">**Cursor**</span> · [[Changes/Cursor/2026-02-18-2-model-support-changes-in-cli-improvements-and-mermaid-ascii|2 Model Support changes in CLI Improvements and Mermaid ASCII…]] · Digest
-- 2026-02-18 · <span class="tl-product tl-p16">**Gemini CLI**</span> · [[Changes/Gemini CLI/2026-02-18-11-model-support-changes-in-v0-29-0|11 Model Support changes in v0.29.0]] · Digest
 - 2026-02-18 · <span class="tl-product tl-p32">**OpenHands**</span> · [[Changes/OpenHands/2026-02-18-add-minimax-m2-5-model-support-by-neubig-in-https-github-com-openhands-openhands|Add MiniMax-M2.5 model support]] · Change
 - 2026-02-17 · <span class="tl-product tl-p5">**Claude Code**</span> · [[Changes/Claude Code/2026-02-17-added-support-for-claude-sonnet-4-6|Added support for Claude Sonnet 4.6]] · Change
 - 2026-02-17 · <span class="tl-product tl-p7">**Codex CLI**</span> · [[Changes/Codex CLI/2026-02-17-11-model-support-changes-in-rust-v0-102-0|11 Model Support changes in rust-v0.102.0]] · Digest
@@ -1248,10 +1465,8 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 - 2026-02-12 · <span class="tl-product tl-p29">**Open WebUI**</span> · [[Changes/Open WebUI/2026-02-12-19-model-support-changes-in-v0-8-0|19 Model Support changes in v0.8.0]] · Digest
 - 2026-02-12 · <span class="tl-product tl-p31">**OpenCode**</span> · [[Changes/OpenCode/2026-02-12-2-model-support-changes-in-v1-1-60|2 Model Support changes in v1.1.60]] · Digest
 - 2026-02-12 · <span class="tl-product tl-p31">**OpenCode**</span> · [[Changes/OpenCode/2026-02-12-2-model-support-changes-in-v1-1-64-1|2 Model Support changes in v1.1.64 + 1]] · Digest
-- 2026-02-12 · <span class="tl-product tl-p31">**OpenCode**</span> · [[Changes/OpenCode/2026-02-12-core-tool-outputs-are-now-more-llm-friendly|Core Tool outputs are now more LLM-friendly]] · Change
 - 2026-02-12 · <span class="tl-product tl-p42">**Z.ai API**</span> · [[Changes/Z.ai API/2026-02-12-it-directly-benchmarks-against-claude-opus-4-5-in-code-logic-density-and-systems|It directly benchmarks against Claude Opus 4.5 in code-logic density…]] · Change
 - 2026-02-11 · <span class="tl-product tl-p7">**Codex CLI**</span> · [[Changes/Codex CLI/2026-02-11-15-model-support-changes-in-rust-v0-99-0|15 Model Support changes in rust-v0.99.0]] · Digest
-- 2026-02-11 · <span class="tl-product tl-p12">**Dify**</span> · [[Changes/Dify/2026-02-11-2-model-support-changes-in-1-13-0|2 Model Support changes in 1.13.0]] · Digest
 - 2026-02-11 · <span class="tl-product tl-p17">**GitHub Copilot CLI**</span> · [[Changes/GitHub Copilot CLI/2026-02-11-2-model-support-changes-in-v0-0-407|2 Model Support changes in v0.0.407]] · Digest
 - 2026-02-10 · <span class="tl-product tl-p3">**ChatGPT**</span> · [[Changes/ChatGPT/2026-02-10-we-re-making-an-update-to-gpt-5-2-instant-in-chatgpt-and-the-api-that-improves-r|GPT-5.2 Instant Update]] · Change
 - 2026-02-10 · <span class="tl-product tl-p16">**Gemini CLI**</span> · [[Changes/Gemini CLI/2026-02-10-docs-document-gemini-cli-home-environment-variable-by-adamfweidman-in-https-gith|docs: document GEMINI_CLI_HOME environment variable]] · Change
@@ -1270,11 +1485,9 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 - 2026-02-04 · <span class="tl-product tl-p3">**ChatGPT**</span> · [[Changes/ChatGPT/2026-02-04-jan-10-2026-we-lowered-the-standard-and-light-thinking-time-as-we-observed-users-e93d5a|Jan 10, 2026: We lowered the Standard and Light thinking time as we observed users…]] · Change
 - 2026-02-04 · <span class="tl-product tl-p5">**Claude Code**</span> · [[Changes/Claude Code/2026-02-04-improved-system-prompts-to-more-clearly-guide-the-model-toward-using-dedicated-t|Improved system prompts to more clearly guide the model toward using dedicated tools…]] · Change
 - 2026-02-04 · <span class="tl-product tl-p7">**Codex CLI**</span> · [[Changes/Codex CLI/2026-02-04-2-model-support-changes-in-rust-v0-95-0|2 Model Support changes in rust-v0.95.0]] · Digest
-- 2026-02-04 · <span class="tl-product tl-p16">**Gemini CLI**</span> · [[Changes/Gemini CLI/2026-02-04-6-model-support-changes-in-v0-27-0|6 Model Support changes in v0.27.0]] · Digest
 - 2026-02-04 · <span class="tl-product tl-p31">**OpenCode**</span> · [[Changes/OpenCode/2026-02-04-6-model-support-changes-in-v1-1-50|6 Model Support changes in v1.1.50]] · Digest
 - 2026-02-04 · <span class="tl-product tl-p31">**OpenCode**</span> · [[Changes/OpenCode/2026-02-04-core-prevent-double-prefixing-of-bedrock-cross-region-inference-models|Core Prevent double-prefixing of Bedrock cross-region inference models]] · Change
 - 2026-02-03 · <span class="tl-product tl-p5">**Claude Code**</span> · [[Changes/Claude Code/2026-02-03-changed-model-to-execute-immediately-instead-of-being-queued|Changed /model to execute immediately instead of being queued]] · Change
-- 2026-02-03 · <span class="tl-product tl-p12">**Dify**</span> · [[Changes/Dify/2026-02-03-5-model-support-changes-in-1-12-0|5 Model Support changes in 1.12.0]] · Digest
 - 2026-02-03 · <span class="tl-product tl-p17">**GitHub Copilot CLI**</span> · [[Changes/GitHub Copilot CLI/2026-02-03-improve-handling-of-chat-history-when-switching-between-model-families|Improve handling of chat history when switching between model families]] · Change
 - 2026-02-03 · <span class="tl-product tl-p31">**OpenCode**</span> · [[Changes/OpenCode/2026-02-03-5-model-support-changes-in-v1-1-49|5 Model Support changes in v1.1.49]] · Digest
 - 2026-02-02 · <span class="tl-product tl-p7">**Codex CLI**</span> · [[Changes/Codex CLI/2026-02-02-10373-chore-core-gpt-5-2-codex-personality-template-dylan-hurd-oai|♯10373 chore(core) gpt-5.2-codex personality template @dylan-hurd-oai]] · Change
@@ -1292,7 +1505,6 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 - 2026-01-30 · <span class="tl-product tl-p31">**OpenCode**</span> · [[Changes/OpenCode/2026-01-30-desktop-free-model-layout-improvements-in-app|Desktop Free model layout improvements in app]] · Change
 - 2026-01-29 · <span class="tl-product tl-p31">**OpenCode**</span> · [[Changes/OpenCode/2026-01-29-core-fix-frontmatter-adding-newlines-causing-invalid-model-ids|Core Fix frontmatter adding newlines causing invalid model IDs]] · Change
 - 2026-01-28 · <span class="tl-product tl-p6">**Cline**</span> · [[Changes/Cline/2026-01-28-2-model-support-changes-in-v3-55-0|2 Model Support changes in v3.55.0]] · Digest
-- 2026-01-28 · <span class="tl-product tl-p16">**Gemini CLI**</span> · [[Changes/Gemini CLI/2026-01-28-4-model-support-changes-in-v0-26-0|4 Model Support changes in v0.26.0]] · Digest
 - 2026-01-28 · <span class="tl-product tl-p22">**LM Studio**</span> · [[Changes/LM Studio/2026-01-28-19-model-support-changes-in-lm-studio-0-4-0|19 Model Support changes in LM Studio 0.4.0]] · Digest
 - 2026-01-28 · <span class="tl-product tl-p31">**OpenCode**</span> · [[Changes/OpenCode/2026-01-28-8-model-support-changes-in-v1-1-37|8 Model Support changes in v1.1.37]] · Digest
 - 2026-01-27 · <span class="tl-product tl-p6">**Cline**</span> · [[Changes/Cline/2026-01-27-3-model-support-changes-in-v3-54-0|3 Model Support changes in v3.54.0]] · Digest
@@ -1351,7 +1563,6 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 - 2026-01-10 · <span class="tl-product tl-p6">**Cline**</span> · [[Changes/Cline/2026-01-10-removing-minimax-2-1-from-free-model-list-as-the-free-trial-has-ended|Removing Minimax-2.1 from free model list as the free trial has ended]] · Change
 - 2026-01-10 · <span class="tl-product tl-p28">**Ollama**</span> · [[Changes/Ollama/2026-01-10-a-new-requires-command-for-the-modelfile-allows-declaring-which-version-of-ollam|A new REQUIRES command for the Modelfile allows declaring which version…]] · Change
 - 2026-01-10 · <span class="tl-product tl-p29">**Open WebUI**</span> · [[Changes/Open WebUI/2026-01-10-users-no-longer-experience-database-connection-timeouts-under-high-concurrency-d|⚡ Users no longer experience database connection timeouts under high concurrency due…]] · Change
-- 2026-01-09 · <span class="tl-product tl-p5">**Claude Code**</span> · [[Changes/Claude Code/2026-01-09-merged-slash-commands-and-skills-simplifying-the-mental-model-with-no-change-in|Merged slash commands and skills, simplifying the mental model with no change in behavior]] · Change
 - 2026-01-09 · <span class="tl-product tl-p6">**Cline**</span> · [[Changes/Cline/2026-01-09-2-model-support-changes-in-v3-48-0|2 Model Support changes in v3.48.0]] · Digest
 - 2026-01-09 · <span class="tl-product tl-p7">**Codex CLI**</span> · [[Changes/Codex CLI/2026-01-09-4-model-support-changes-in-rust-v0-80-0|4 Model Support changes in rust-v0.80.0]] · Digest
 - 2026-01-09 · <span class="tl-product tl-p26">**Midjourney**</span> · [[Changes/Midjourney/2026-01-09-niji-v7-is-now-live-for-those-who-don-t-know-this-is-our-version-of-our-image-mo|Niji V7 is now live!]] · Change
@@ -1374,7 +1585,7 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 </details>
 
 <details class="disclosure">
-<summary>2025 · 589 entries (Aider 17 · AnythingLLM 10 · ChatGPT 32 · Claude 5 · Cline 81 · Codex CLI 42 · Cursor 14 · DeepSeek API 3 · Descript 7 · Devin 3 · Dify 27 · ElevenLabs 12 · Gamma 1 · Gemini 19 · Gemini CLI 35 · GitHub Copilot CLI 25 · Google Antigravity 2 · LM Studio 32 · Lovable 7 · Manus 1 · Midjourney 22 · Notion 3 · Ollama 33 · Open WebUI 44 · OpenCode 4 · OpenHands 20 · Raycast 20 · Recraft 11 · Replit 7 · Runway 5 · Superwhisper 13 · Windsurf 29 · v0 3)</summary>
+<summary>2025 · 567 entries (Aider 17 · AnythingLLM 10 · ChatGPT 31 · Claude 4 · Cline 80 · Codex CLI 42 · Cursor 13 · DeepSeek API 3 · Descript 7 · Devin 3 · Dify 23 · ElevenLabs 12 · Gamma 1 · Gemini 19 · Gemini CLI 25 · GitHub Copilot CLI 24 · Google Antigravity 2 · LM Studio 32 · Lovable 7 · Midjourney 22 · Notion 3 · Ollama 32 · Open WebUI 43 · OpenCode 4 · OpenHands 19 · Raycast 21 · Recraft 11 · Replit 7 · Runway 5 · Superwhisper 13 · Windsurf 30 · v0 2)</summary>
 
 **2025-12**
 
@@ -1441,7 +1652,6 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 **2025-09**
 
 - 2025-09-29 · <span class="tl-product tl-p3">**ChatGPT**</span> · [[Changes/ChatGPT/2025-09-29-opt-out-of-model-training-so-their-teen-s-conversations-won-t-be-used-to-improve|Opt out of model training, so their teen’s conversations won’t be used to improve…]] · Policy
-- 2025-09-29 · <span class="tl-product tl-p4">**Claude**</span> · [[Changes/Claude/2025-09-29-claude-sonnet-4-5-launch|Claude Sonnet 4.5 launch]] · Launch
 - 2025-09-29 · <span class="tl-product tl-p10">**Descript**</span> · [[Changes/Descript/2025-09-29-why-choose-different-models|Why choose different models?]] · Launch
 - 2025-09-29 · <span class="tl-product tl-p10">**Descript**</span> · [[Changes/Descript/2025-09-29-you-can-now-select-which-ai-model-powers-your-underlord-https-help-descript-com|Select which AI model powers…]] · Change
 - 2025-09-29 · <span class="tl-product tl-p11">**Devin**</span> · [[Changes/Devin/2025-09-29-new-agent-preview-using-sonnet-4-5|New Agent Preview using Sonnet 4.5]] · Launch
@@ -1449,14 +1659,15 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 - 2025-09-29 · <span class="tl-product tl-p17">**GitHub Copilot CLI**</span> · [[Changes/GitHub Copilot CLI/2025-09-29-added-model-slash-command-to-easily-change-the-model-fixes-https-github-com-gith|Added /model slash command to easily change the model…]] · Change
 - 2025-09-29 · <span class="tl-product tl-p39">**Superwhisper**</span> · [[Changes/Superwhisper/2025-09-29-claude-sonnet-4-5-ui-stability-improvements|Claude Sonnet 4.5, UI & Stability Improvements]] · Launch
 - 2025-09-29 · <span class="tl-product tl-p40">**Windsurf**</span> · [[Changes/Windsurf/2025-09-29-claude-sonnet-4-5|Claude Sonnet 4.5]] · Launch
+- 2025-09-24 · <span class="tl-product tl-p10">**Descript**</span> · [[Changes/Descript/2025-09-24-video-regenerate-beta-improvements|Video regenerate (beta) improvements]] · Launch
 - 2025-09-24 · <span class="tl-product tl-p10">**Descript**</span> · [[Changes/Descript/2025-09-24-new-media-generation-model-selection-in-settings|New media generation model selection in Settings]] · Launch
+- 2025-09-23 · <span class="tl-product tl-p39">**Superwhisper**</span> · [[Changes/Superwhisper/2025-09-23-macos-26-design-ultra-translation-updates|macOS 26 Design & Ultra Translation Updates]] · Launch
 - 2025-09-23 · <span class="tl-product tl-p40">**Windsurf**</span> · [[Changes/Windsurf/2025-09-23-gpt-5-codex-is-now-in-windsurf|GPT-5-Codex is now in Windsurf!]] · Launch
 - 2025-09-18 · <span class="tl-product tl-p27">**Notion**</span> · [[Changes/Notion/2025-09-18-the-best-ai-models-built-in|The best AI models, built in]] · Launch
 
 **2025-08**
 
 - 2025-08-29 · <span class="tl-product tl-p10">**Descript**</span> · [[Changes/Descript/2025-08-29-how-to-access-eleven-labs-v3|How to access Eleven Labs V3]] · Launch
-- 2025-08-29 · <span class="tl-product tl-p10">**Descript**</span> · [[Changes/Descript/2025-08-29-new-in-ai-speakers-eleven-labs-v3|New in AI Speakers—Eleven Labs V3]] · Launch
 - 2025-08-28 · <span class="tl-product tl-p35">**Recraft**</span> · [[Changes/Recraft/2025-08-28-how-to-edit-with-nano-banana|How to edit with Nano Banana]] · Launch
 - 2025-08-19 · <span class="tl-product tl-p37">**Runway**</span> · [[Changes/Runway/2025-08-19-added-support-for-select-third-party-models-within-chat-mode-and-gen-4-image-tur|More Ways to Create]] · Launch
 - 2025-08-12 · <span class="tl-product tl-p3">**ChatGPT**</span> · [[Changes/ChatGPT/2025-08-12-gmail-google-calendar-and-google-contacts-are-now-available-to-connect-and-use-i-9ea6d6|Gmail, Google Calendar, and Google Contacts Connectors in ChatGPT (Pro)]] · Launch
@@ -1511,21 +1722,22 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 - 2025-05-13 · <span class="tl-product tl-p27">**Notion**</span> · [[Changes/Notion/2025-05-13-chat-directly-with-the-latest-ai-models|Chat directly with the latest AI models]] · Launch
 - 2025-05-07 · <span class="tl-product tl-p40">**Windsurf**</span> · [[Changes/Windsurf/2025-05-07-cascade-ux-improvements|Cascade UX Improvements]] · Launch
 - 2025-05-06 · <span class="tl-product tl-p15">**Gemini**</span> · [[Changes/Gemini/2025-05-06-2-5-pro-experimental-got-a-major-upgrade-for-coding|2.5 Pro (experimental) got a major upgrade for coding]] · Launch
+- 2025-05-06 · <span class="tl-product tl-p40">**Windsurf**</span> · [[Changes/Windsurf/2025-05-06-teams-analytics|Teams Analytics]] · Launch
 - 2025-05-02 · <span class="tl-product tl-p26">**Midjourney**</span> · [[Changes/Midjourney/2025-05-02-we-re-launching-v7-model-speedups-today-this-includes-the-release-of-the-default|Midjourney launches V7 model speedups today]] · Launch
 
 **2025-04**
 
 - 2025-04-30 · <span class="tl-product tl-p26">**Midjourney**</span> · [[Changes/Midjourney/2025-04-30-new-v7-image-model-update|New V7 image model update]] · Launch
+- 2025-04-30 · <span class="tl-product tl-p34">**Raycast**</span> · [[Changes/Raycast/2025-04-30-raycast-for-ios-is-here|Raycast for iOS is here]] · Launch
 - 2025-04-30 · <span class="tl-product tl-p35">**Recraft**</span> · [[Changes/Recraft/2025-04-30-cost-per-generation|Cost per generation]] · Launch
 - 2025-04-30 · <span class="tl-product tl-p35">**Recraft**</span> · [[Changes/Recraft/2025-04-30-you-can-now-generate-and-edit-with-gpt-4o-available-for-paid-subscribers-inside|Generate and edit with GPT-4o (available for paid subscribers) inside Recraft]] · Change
-- 2025-04-29 · <span class="tl-product tl-p39">**Superwhisper**</span> · [[Changes/Superwhisper/2025-04-29-background-model-loading-nova-3-fixes|Background Model Loading & Nova 3 Fixes]] · Launch
 - 2025-04-27 · <span class="tl-product tl-p40">**Windsurf**</span> · [[Changes/Windsurf/2025-04-27-misc|Misc]] · Launch
 - 2025-04-23 · <span class="tl-product tl-p39">**Superwhisper**</span> · [[Changes/Superwhisper/2025-04-23-gpt-4-1-models-api-key-encryption|GPT-4.1 Models & API Key Encryption]] · Launch
+- 2025-04-21 · <span class="tl-product tl-p13">**ElevenLabs**</span> · [[Changes/ElevenLabs/2025-04-21-agents-platform|Agents Platform]] · Launch
 - 2025-04-17 · <span class="tl-product tl-p15">**Gemini**</span> · [[Changes/Gemini/2025-04-17-try-our-2-5-flash-experimental-model|Try our 2.5 Flash (experimental) model]] · Launch
 - 2025-04-16 · <span class="tl-product tl-p3">**ChatGPT**</span> · [[Changes/ChatGPT/2025-04-16-today-we-re-releasing-openai-o3-and-o4-mini-the-latest-in-our-o-series-of-models|o3 and o4-mini in ChatGPT]] · Launch
 - 2025-04-16 · <span class="tl-product tl-p40">**Windsurf**</span> · [[Changes/Windsurf/2025-04-16-new-o4-mini-models-available-and-free-limited-time|New o4-mini models available and Free (Limited Time)]] · Launch
 - 2025-04-16 · <span class="tl-product tl-p40">**Windsurf**</span> · [[Changes/Windsurf/2025-04-16-o4-mini-available|o4-mini Available]] · Launch
-- 2025-04-15 · <span class="tl-product tl-p8">**Cursor**</span> · [[Changes/Cursor/2025-04-15-new-models|New models]] · Launch
 - 2025-04-14 · <span class="tl-product tl-p40">**Windsurf**</span> · [[Changes/Windsurf/2025-04-14-gpt-4-1-available|GPT 4.1 Available]] · Launch
 - 2025-04-14 · <span class="tl-product tl-p40">**Windsurf**</span> · [[Changes/Windsurf/2025-04-14-new-gpt-4-1-model-available-and-free-limited-time|New GPT 4.1 Model available and Free (Limited Time)]] · Launch
 - 2025-04-10 · <span class="tl-product tl-p3">**ChatGPT**</span> · [[Changes/ChatGPT/2025-04-10-effective-april-30-2025-gpt-4-will-be-retired-from-chatgpt-and-fully-replaced-by-d03b3b|Sunsetting GPT‑4 in ChatGPT]] · Policy
@@ -1535,10 +1747,8 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 
 **2025-03**
 
-- 2025-03-31 · <span class="tl-product tl-p13">**ElevenLabs**</span> · [[Changes/ElevenLabs/2025-03-31-text-to-speech|Text to speech]] · Launch
 - 2025-03-31 · <span class="tl-product tl-p26">**Midjourney**</span> · [[Changes/Midjourney/2025-03-31-please-note|Please Note]] · Launch
 - 2025-03-30 · <span class="tl-product tl-p26">**Midjourney**</span> · [[Changes/Midjourney/2025-03-30-please-note|Please Note]] · Launch
-- 2025-03-27 · <span class="tl-product tl-p3">**ChatGPT**</span> · [[Changes/ChatGPT/2025-03-27-early-testers-say-that-the-model-seems-to-better-understand-the-implied-intent-b|“Fuzzy” improvements]] · Launch
 - 2025-03-27 · <span class="tl-product tl-p3">**ChatGPT**</span> · [[Changes/ChatGPT/2025-03-27-gpt-4o-has-further-improved-its-capability-to-tackle-complex-technical-and-codin|Smarter problem-solving in STEM and coding]] · Launch
 - 2025-03-27 · <span class="tl-product tl-p3">**ChatGPT**</span> · [[Changes/ChatGPT/2025-03-27-gpt-4o-is-now-more-adept-at-following-detailed-instructions-especially-for-promp|Enhanced instruction-following and formatting accuracy]] · Launch
 - 2025-03-26 · <span class="tl-product tl-p39">**Superwhisper**</span> · [[Changes/Superwhisper/2025-03-26-translation-model-clarity|Translation Model Clarity]] · Launch
@@ -1570,7 +1780,7 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 - 2025-01-20 · <span class="tl-product tl-p22">**LM Studio**</span> · [[Changes/LM Studio/2025-01-20-new-kv-cache-quantization-for-llama-cpp-models-requires-llama-cpp-1-9-0-runtime|New: KV Cache quantization for llama.cpp models (requires llama.cpp/1.9.0+ runtime)]] · Change
 
 <details class="disclosure">
-<summary>Fixes, digests and other changes · 432 (Aider 16 · AnythingLLM 9 · ChatGPT 20 · Cline 81 · Codex CLI 39 · Cursor 8 · Devin 1 · Dify 27 · ElevenLabs 1 · Gemini 3 · Gemini CLI 35 · GitHub Copilot CLI 19 · Google Antigravity 1 · LM Studio 26 · Lovable 2 · Manus 1 · Midjourney 11 · Ollama 32 · Open WebUI 41 · OpenCode 4 · OpenHands 19 · Raycast 16 · Recraft 7 · Replit 1 · Runway 3 · Superwhisper 4 · Windsurf 4 · v0 1)</summary>
+<summary>Fixes, digests and other changes · 411 (Aider 16 · AnythingLLM 9 · ChatGPT 20 · Cline 80 · Codex CLI 39 · Cursor 8 · Devin 1 · Dify 23 · ElevenLabs 1 · Gemini 3 · Gemini CLI 25 · GitHub Copilot CLI 18 · Google Antigravity 1 · LM Studio 26 · Lovable 2 · Midjourney 11 · Ollama 31 · Open WebUI 40 · OpenCode 4 · OpenHands 18 · Raycast 16 · Recraft 7 · Replit 1 · Runway 3 · Superwhisper 4 · Windsurf 4)</summary>
 
 **2025-12**
 
@@ -1600,14 +1810,12 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 - 2025-12-13 · <span class="tl-product tl-p7">**Codex CLI**</span> · [[Changes/Codex CLI/2025-12-13-5-model-support-changes-in-rust-v0-72-0|5 Model Support changes in rust-v0.72.0]] · Digest
 - 2025-12-13 · <span class="tl-product tl-p28">**Ollama**</span> · [[Changes/Ollama/2025-12-13-2-model-support-changes-in-v0-13-4|2 Model Support changes in v0.13.4]] · Digest
 - 2025-12-11 · <span class="tl-product tl-p6">**Cline**</span> · [[Changes/Cline/2025-12-11-11-model-support-changes-in-v3-41-0|11 Model Support changes in v3.41.0]] · Digest
-- 2025-12-11 · <span class="tl-product tl-p12">**Dify**</span> · [[Changes/Dify/2025-12-11-9-model-support-changes-in-1-11-0|9 Model Support changes in 1.11.0]] · Digest
 - 2025-12-11 · <span class="tl-product tl-p17">**GitHub Copilot CLI**</span> · [[Changes/GitHub Copilot CLI/2025-12-11-add-support-for-gpt-5-2|Add support for GPT-5.2]] · Change
 - 2025-12-11 · <span class="tl-product tl-p40">**Windsurf**</span> · [[Changes/Windsurf/2025-12-11-1-12-43-gpt-5-2-changelog-banner|1.12.43 GPT-5.2 changelog banner]] · Change
 - 2025-12-10 · <span class="tl-product tl-p7">**Codex CLI**</span> · [[Changes/Codex CLI/2025-12-10-3-model-support-changes-in-rust-v0-69-0|3 Model Support changes in rust-v0.69.0]] · Digest
 - 2025-12-10 · <span class="tl-product tl-p17">**GitHub Copilot CLI**</span> · [[Changes/GitHub Copilot CLI/2025-12-10-add-grep-tool-codex-models|Add grep tool Codex models]] · Change
 - 2025-12-09 · <span class="tl-product tl-p2">**AnythingLLM**</span> · [[Changes/AnythingLLM/2025-12-09-6-model-support-changes-in-v1-9-1|6 Model Support changes in v1.9.1]] · Digest
 - 2025-12-09 · <span class="tl-product tl-p7">**Codex CLI**</span> · [[Changes/Codex CLI/2025-12-09-8-model-support-changes-in-rust-v0-66-0|8 Model Support changes in rust-v0.66.0]] · Digest
-- 2025-12-09 · <span class="tl-product tl-p16">**Gemini CLI**</span> · [[Changes/Gemini CLI/2025-12-09-7-model-support-changes-in-v0-20-0|7 Model Support changes in v0.20.0]] · Digest
 - 2025-12-09 · <span class="tl-product tl-p22">**LM Studio**</span> · [[Changes/LM Studio/2025-12-09-support-for-essentialai-s-rnj-1-model|Support for EssentialAI's rnj-1 model]] · Change
 - 2025-12-09 · <span class="tl-product tl-p28">**Ollama**</span> · [[Changes/Ollama/2025-12-09-4-model-support-changes-in-v0-13-3|4 Model Support changes in v0.13.3]] · Digest
 - 2025-12-05 · <span class="tl-product tl-p34">**Raycast**</span> · [[Changes/Raycast/2025-12-05-4-model-support-changes-in-raycast-ios-1-2-0|4 Model Support changes in Raycast ios 1.2.0]] · Digest
@@ -1644,13 +1852,11 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 - 2025-11-19 · <span class="tl-product tl-p28">**Ollama**</span> · [[Changes/Ollama/2025-11-19-cogito-v2-1-https-ollama-com-library-cogito-2-1-instruction-tuned-generative-mod|Cogito-V2.1((source link) instruction tuned generative…]] · Change
 - 2025-11-18 · <span class="tl-product tl-p6">**Cline**</span> · [[Changes/Cline/2025-11-18-6-model-support-changes-in-v3-38-0|6 Model Support changes in v3.38.0]] · Digest
 - 2025-11-18 · <span class="tl-product tl-p16">**Gemini CLI**</span> · [[Changes/Gemini CLI/2025-11-18-feat-launch-gemini-3-in-gemini-cli-by-skeshive-in-https-github-com-google-gemini|feat: launch Gemini 3 in Gemini CLI 🚀🚀🚀]] · Change
-- 2025-11-18 · <span class="tl-product tl-p43">**v0**</span> · [[Changes/v0/2025-11-18-all-users-can-now-try-v0-with-gemini-3-pro-preview-for-one-week|Gemini 3 Pro Preview]] · Change
 - 2025-11-14 · <span class="tl-product tl-p6">**Cline**</span> · [[Changes/Cline/2025-11-14-feat-models-add-free-minimax-mimax-m2-model-to-the-model-picker-by-saoudrizwan-i|feat(models): Add free minimax/mimax-m2 model to the model picker]] · Change
 - 2025-11-14 · <span class="tl-product tl-p16">**Gemini CLI**</span> · [[Changes/Gemini CLI/2025-11-14-4-model-support-changes-in-v0-15-0|4 Model Support changes in v0.15.0]] · Digest
 - 2025-11-14 · <span class="tl-product tl-p17">**GitHub Copilot CLI**</span> · [[Changes/GitHub Copilot CLI/2025-11-14-recovery-release-to-fix-availability-of-gpt-5-1-gpt-5-1-codex-and-gpt-5-1-codex|Recovery release to fix availability of GPT-5.1, GPT-5.1-Codex…]] · Change
 - 2025-11-13 · <span class="tl-product tl-p6">**Cline**</span> · [[Changes/Cline/2025-11-13-8-model-support-changes-in-v3-37-0|8 Model Support changes in v3.37.0]] · Digest
 - 2025-11-13 · <span class="tl-product tl-p7">**Codex CLI**</span> · [[Changes/Codex CLI/2025-11-13-11-model-support-changes-in-rust-v0-58-0|11 Model Support changes in rust-v0.58.0]] · Digest
-- 2025-11-13 · <span class="tl-product tl-p12">**Dify**</span> · [[Changes/Dify/2025-11-13-5-model-support-changes-in-1-10-0|5 Model Support changes in 1.10.0]] · Digest
 - 2025-11-12 · <span class="tl-product tl-p3">**ChatGPT**</span> · [[Changes/ChatGPT/2025-11-12-we-re-updating-chatgpt-s-tone-controls-so-it-s-easier-to-make-responses-sound-th-d3a253|New tone and personalization controls]] · Change
 - 2025-11-12 · <span class="tl-product tl-p3">**ChatGPT**</span> · [[Changes/ChatGPT/2025-11-12-we-re-updating-gpt-5-to-gpt-5-1-instant-and-gpt-5-1-thinking-making-answers-both-d702c4|GPT-5.1 in ChatGPT]] · Change
 - 2025-11-12 · <span class="tl-product tl-p16">**Gemini CLI**</span> · [[Changes/Gemini CLI/2025-11-12-docs-add-model-documentation-by-jkcinouye-in-https-github-com-google-gemini-gemi|Docs: Add /model documentation]] · Change
@@ -1677,7 +1883,6 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 - 2025-10-29 · <span class="tl-product tl-p28">**Ollama**</span> · [[Changes/Ollama/2025-10-29-4-model-support-changes-in-v0-12-7|4 Model Support changes in v0.12.7]] · Digest
 - 2025-10-27 · <span class="tl-product tl-p6">**Cline**</span> · [[Changes/Cline/2025-10-27-3-model-support-changes-in-v3-34-1|3 Model Support changes in v3.34.1]] · Digest
 - 2025-10-27 · <span class="tl-product tl-p17">**GitHub Copilot CLI**</span> · [[Changes/GitHub Copilot CLI/2025-10-27-improve-error-message-from-model-model-command-when-using-an-unsupported-model|Improve error message from /model model command when using an unsupported model]] · Change
-- 2025-10-24 · <span class="tl-product tl-p17">**GitHub Copilot CLI**</span> · [[Changes/GitHub Copilot CLI/2025-10-24-improved-prompting-for-sonnet-4-5-to-reduce-the-number-of-intermediate-markdown|Improved prompting for Sonnet 4.5 to reduce the number of intermediate markdown…]] · Change
 - 2025-10-24 · <span class="tl-product tl-p37">**Runway**</span> · [[Changes/Runway/2025-10-24-create-your-own-custom-node-based-workflows-chaining-together-multiple-models-mo|Workflows]] · Change
 - 2025-10-24 · <span class="tl-product tl-p39">**Superwhisper**</span> · [[Changes/Superwhisper/2025-10-24-3-model-support-changes-in-superwhisper-macos-2-6-3|3 Model Support changes in Superwhisper macOS 2.6.3]] · Digest
 - 2025-10-23 · <span class="tl-product tl-p6">**Cline**</span> · [[Changes/Cline/2025-10-23-6-model-support-changes-in-v3-34-0|6 Model Support changes in v3.34.0]] · Digest
@@ -1691,7 +1896,6 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 - 2025-10-16 · <span class="tl-product tl-p17">**GitHub Copilot CLI**</span> · [[Changes/GitHub Copilot CLI/2025-10-16-added-debug-logging-when-calls-to-model-result-in-copilot-api-errors-this-should|Added debug logging when calls to /model result in Copilot API errors]] · Change
 - 2025-10-16 · <span class="tl-product tl-p17">**GitHub Copilot CLI**</span> · [[Changes/GitHub Copilot CLI/2025-10-16-2-model-support-changes-in-v0-0-343|2 Model Support changes in v0.0.343]] · Digest
 - 2025-10-16 · <span class="tl-product tl-p29">**Open WebUI**</span> · [[Changes/Open WebUI/2025-10-16-2-model-support-changes-in-v0-6-34|2 Model Support changes in v0.6.34]] · Digest
-- 2025-10-15 · <span class="tl-product tl-p16">**Gemini CLI**</span> · [[Changes/Gemini CLI/2025-10-15-3-model-support-changes-in-v0-9-0|3 Model Support changes in v0.9.0]] · Digest
 - 2025-10-15 · <span class="tl-product tl-p17">**GitHub Copilot CLI**</span> · [[Changes/GitHub Copilot CLI/2025-10-15-added-each-model-s-premium-request-multiplier-to-the-model-list-currently-all-ou|Added each model's premium request multiplier to the /model list…]] · Change
 - 2025-10-15 · <span class="tl-product tl-p28">**Ollama**</span> · [[Changes/Ollama/2025-10-15-2-model-support-changes-in-v0-12-6|2 Model Support changes in v0.12.6]] · Digest
 - 2025-10-10 · <span class="tl-product tl-p17">**GitHub Copilot CLI**</span> · [[Changes/GitHub Copilot CLI/2025-10-10-improved-the-error-handling-in-the-model-picker-when-no-models-are-available-fix|Improved the error handling in the /model picker when no models are available…]] · Change
@@ -1782,7 +1986,6 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 - 2025-08-15 · <span class="tl-product tl-p3">**ChatGPT**</span> · [[Changes/ChatGPT/2025-08-15-we-re-making-gpt-5-s-default-personality-warmer-and-more-familiar-this-is-in-res-19a03e|GPT-5 Updates]] · Change
 - 2025-08-15 · <span class="tl-product tl-p6">**Cline**</span> · [[Changes/Cline/2025-08-15-add-support-for-200k-context-for-claude-sonnet-4-using-openrouter-cline-by-saoud|Add support for 200k context for claude sonnet 4 using openrouter/cline]] · Change
 - 2025-08-15 · <span class="tl-product tl-p28">**Ollama**</span> · [[Changes/Ollama/2025-08-15-ollama-flash-attention-1-will-also-enable-flash-attention-for-pure-cpu-models|OLLAMA_FLASH_ATTENTION=1 will also enable flash attention for pure-CPU models]] · Change
-- 2025-08-14 · <span class="tl-product tl-p16">**Gemini CLI**</span> · [[Changes/Gemini CLI/2025-08-14-28-model-support-changes-in-v0-1-21|28 Model Support changes in v0.1.21]] · Digest
 - 2025-08-14 · <span class="tl-product tl-p34">**Raycast**</span> · [[Changes/Raycast/2025-08-14-ai-access-qwen-models-with-the-added-preset|AI : Access Qwen models with the added preset]] · Change
 - 2025-08-13 · <span class="tl-product tl-p6">**Cline**</span> · [[Changes/Cline/2025-08-13-4-model-support-changes-in-v3-24-0|4 Model Support changes in v3.24.0]] · Digest
 - 2025-08-13 · <span class="tl-product tl-p32">**OpenHands**</span> · [[Changes/OpenHands/2025-08-13-3-model-support-changes-in-0-52-0|3 Model Support changes in 0.52.0]] · Digest
@@ -1800,17 +2003,14 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 - 2025-08-07 · <span class="tl-product tl-p28">**Ollama**</span> · [[Changes/Ollama/2025-08-07-openai-always-provide-reasoning-by-drifkin-in-https-github-com-ollama-ollama-pul|openai: always provide reasoning]] · Change
 - 2025-08-06 · <span class="tl-product tl-p6">**Cline**</span> · [[Changes/Cline/2025-08-06-3-model-support-changes-in-v3-20-11|3 Model Support changes in v3.20.11]] · Digest
 - 2025-08-06 · <span class="tl-product tl-p6">**Cline**</span> · [[Changes/Cline/2025-08-06-add-prompt-caching-for-opus-4-1-by-saoudrizwan-in-https-github-com-cline-cline-p|Add prompt caching for Opus 4.1]] · Change
-- 2025-08-06 · <span class="tl-product tl-p16">**Gemini CLI**</span> · [[Changes/Gemini CLI/2025-08-06-20-model-support-changes-in-v0-1-18|20 Model Support changes in v0.1.18]] · Digest
 - 2025-08-06 · <span class="tl-product tl-p22">**LM Studio**</span> · [[Changes/LM Studio/2025-08-06-there-are-2-models-gpt-oss-20b-and-gpt-oss-120b|There are 2 models: gpt-oss-20b and gpt-oss-120b]] · Change
 - 2025-08-06 · <span class="tl-product tl-p22">**LM Studio**</span> · [[Changes/LM Studio/2025-08-06-we-partnered-with-openai-to-bring-their-open-source-models-to-lm-studio-on-launc|We partnered with OpenAI to bring their open-source models to LM Studio on launch day]] · Change
 - 2025-08-06 · <span class="tl-product tl-p22">**LM Studio**</span> · [[Changes/LM Studio/2025-08-06-support-for-openai-s-gpt-oss-models|🎉 Support for OpenAI's gpt-oss models!]] · Change
 - 2025-08-05 · <span class="tl-product tl-p6">**Cline**</span> · [[Changes/Cline/2025-08-05-adding-anthropic-opus-4-1-by-arafatkatze-in-https-github-com-cline-cline-pull-53|Adding Anthropic opus 4.1]] · Change
 - 2025-08-05 · <span class="tl-product tl-p7">**Codex CLI**</span> · [[Changes/Codex CLI/2025-08-05-introduces-the-oss-flag-so-codex-cli-can-be-used-with-the-new-open-weight-models|Introduces the --oss flag so Codex CLI can be used with the new open-weight models…]] · Change
-- 2025-08-05 · <span class="tl-product tl-p16">**Gemini CLI**</span> · [[Changes/Gemini CLI/2025-08-05-20-model-support-changes-in-v0-1-17|20 Model Support changes in v0.1.17]] · Digest
 - 2025-08-05 · <span class="tl-product tl-p22">**LM Studio**</span> · [[Changes/LM Studio/2025-08-05-by-default-filter-staff-picks-to-models-that-can-fit-on-your-device|By default, filter Staff Picks to models that can fit on your device]] · Change
 - 2025-08-05 · <span class="tl-product tl-p28">**Ollama**</span> · [[Changes/Ollama/2025-08-05-3-model-support-changes-in-v0-11-0|3 Model Support changes in v0.11.0]] · Digest
 - 2025-08-04 · <span class="tl-product tl-p35">**Recraft**</span> · [[Changes/Recraft/2025-08-04-we-ve-added-qwen-image-as-a-new-external-model-in-recraft|Recraft adds Qwen Image as a new external model]] · Change
-- 2025-08-02 · <span class="tl-product tl-p16">**Gemini CLI**</span> · [[Changes/Gemini CLI/2025-08-02-20-model-support-changes-in-v0-1-16|20 Model Support changes in v0.1.16]] · Digest
 - 2025-08-01 · <span class="tl-product tl-p6">**Cline**</span> · [[Changes/Cline/2025-08-01-update-cerebras-models-by-arafatkatze-in-https-github-com-cline-cline-pull-5282|Update Cerebras models]] · Change
 
 **2025-07**
@@ -1822,7 +2022,6 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 - 2025-07-25 · <span class="tl-product tl-p16">**Gemini CLI**</span> · [[Changes/Gemini CLI/2025-07-25-11-model-support-changes-in-v0-1-14|11 Model Support changes in v0.1.14]] · Digest
 - 2025-07-24 · <span class="tl-product tl-p32">**OpenHands**</span> · [[Changes/OpenHands/2025-07-24-2-model-support-changes-in-0-50-0|2 Model Support changes in 0.50.0]] · Digest
 - 2025-07-23 · <span class="tl-product tl-p6">**Cline**</span> · [[Changes/Cline/2025-07-23-adding-support-for-new-models-qwen-3-models-on-qwen-provider-by-arafatkatze-in-h|Adding support for new models Qwen 3 models on Qwen provider]] · Change
-- 2025-07-23 · <span class="tl-product tl-p12">**Dify**</span> · [[Changes/Dify/2025-07-23-2-model-support-changes-in-1-7-0|2 Model Support changes in 1.7.0]] · Digest
 - 2025-07-22 · <span class="tl-product tl-p6">**Cline**</span> · [[Changes/Cline/2025-07-22-separate-plan-act-model-settings-by-celestial-vault-in-https-github-com-cline-cl|Separate plan act model settings]] · Change
 - 2025-07-22 · <span class="tl-product tl-p22">**LM Studio**</span> · [[Changes/LM Studio/2025-07-22-added-think-toggle-button-into-chat-input-for-models-that-support-turning-thinki|Added "Think" toggle button into chat input for models that support turning thinking…]] · Change
 - 2025-07-19 · <span class="tl-product tl-p7">**Codex CLI**</span> · [[Changes/Codex CLI/2025-07-19-as-of-https-github-com-openai-codex-pull-1594-we-now-stream-the-response-from-th|As of (source link) we now stream the response…]] · Change
@@ -1846,16 +2045,11 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 - 2025-07-03 · <span class="tl-product tl-p6">**Cline**</span> · [[Changes/Cline/2025-07-03-add-support-for-claude-sonnet-4-and-opus-4-model-in-sap-ai-core-provider-thanks|Add support for Claude Sonnet 4 and Opus 4 model in SAP AI Core provider…]] · Change
 - 2025-07-03 · <span class="tl-product tl-p8">**Cursor**</span> · [[Changes/Cursor/2025-07-03-improved-embeddings-for-semantic-search|Improved embeddings for semantic search]] · Change
 - 2025-07-02 · <span class="tl-product tl-p12">**Dify**</span> · [[Changes/Dify/2025-07-02-4-model-support-changes-in-1-5-1|4 Model Support changes in 1.5.1]] · Digest
-- 2025-07-02 · <span class="tl-product tl-p16">**Gemini CLI**</span> · [[Changes/Gemini CLI/2025-07-02-2-model-support-changes-in-v0-1-9|2 Model Support changes in v0.1.9]] · Digest
-- 2025-07-02 · <span class="tl-product tl-p28">**Ollama**</span> · [[Changes/Ollama/2025-07-02-the-directory-in-which-models-are-stored-can-now-be-modified-this-allows-models|The directory in which models are stored can now be modified!]] · Change
 - 2025-07-02 · <span class="tl-product tl-p32">**OpenHands**</span> · [[Changes/OpenHands/2025-07-02-updating-llm-settings-are-now-applied-to-existing-conversations-after-stopping-a|Updating LLM settings are now applied to existing conversations after stopping…]] · Change
-- 2025-07-01 · <span class="tl-product tl-p16">**Gemini CLI**</span> · [[Changes/Gemini CLI/2025-07-01-5-model-support-changes-in-v0-1-8|5 Model Support changes in v0.1.8]] · Digest
 
 **2025-06**
 
 - 2025-06-29 · <span class="tl-product tl-p6">**Cline**</span> · [[Changes/Cline/2025-06-29-2-model-support-changes-in-v3-18-1|2 Model Support changes in v3.18.1]] · Digest
-- 2025-06-28 · <span class="tl-product tl-p16">**Gemini CLI**</span> · [[Changes/Gemini CLI/2025-06-28-release-notes-at-https-github-com-google-gemini-gemini-cli-discussions-2301|Release notes at: (source link)]] · Change
-- 2025-06-28 · <span class="tl-product tl-p16">**Gemini CLI**</span> · [[Changes/Gemini CLI/2025-06-28-release-notes-for-0-1-6-at-https-github-com-google-gemini-gemini-cli-discussions|Release Notes for 0.1.6 at (source link)]] · Change
 - 2025-06-27 · <span class="tl-product tl-p1">**Aider**</span> · [[Changes/Aider/2025-06-27-5-model-support-changes-in-v0-85-0|5 Model Support changes in v0.85.0]] · Digest
 - 2025-06-27 · <span class="tl-product tl-p28">**Ollama**</span> · [[Changes/Ollama/2025-06-27-the-directory-in-which-models-are-stored-can-now-be-modified-this-allows-models|The directory in which models are stored can now be modified!]] · Change
 - 2025-06-26 · <span class="tl-product tl-p6">**Cline**</span> · [[Changes/Cline/2025-06-26-3-model-support-changes-in-v3-18-0|3 Model Support changes in v3.18.0]] · Digest
@@ -1886,7 +2080,6 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 - 2025-06-10 · <span class="tl-product tl-p6">**Cline**</span> · [[Changes/Cline/2025-06-10-free-grok-model-available-access-grok-3-completely-free-through-the-cline-provid|Free Grok Model Available! Access Grok 3 completely free through the Cline provider]] · Change
 - 2025-06-10 · <span class="tl-product tl-p29">**Open WebUI**</span> · [[Changes/Open WebUI/2025-06-10-3-model-support-changes-in-v0-6-14|3 Model Support changes in v0.6.14]] · Digest
 - 2025-06-10 · <span class="tl-product tl-p32">**OpenHands**</span> · [[Changes/OpenHands/2025-06-10-prevented-llm-settings-reset-when-page-loses-focus-during-initial-setup-by-llama|Prevented LLM settings reset when page loses focus during initial setup]] · Change
-- 2025-06-09 · <span class="tl-product tl-p24">**Manus**</span> · [[Changes/Manus/2025-06-09-veo3-allows-for-that-extra-visual-finesse-in-comparison-to-our-default-model-the|Veo3 allows for that extra visual finesse in comparison to our default model]] · Change
 - 2025-06-09 · <span class="tl-product tl-p28">**Ollama**</span> · [[Changes/Ollama/2025-06-09-6-model-support-changes-in-v0-9-1|6 Model Support changes in v0.9.1]] · Digest
 - 2025-06-05 · <span class="tl-product tl-p6">**Cline**</span> · [[Changes/Cline/2025-06-05-3-model-support-changes-in-v3-17-10|3 Model Support changes in v3.17.10]] · Digest
 - 2025-06-05 · <span class="tl-product tl-p6">**Cline**</span> · [[Changes/Cline/2025-06-05-add-support-for-gemini-2-5-pro-preview-06-05-model-to-vertex-ai-and-google-gemin|Add support for Gemini 2.5 Pro Preview 06-05 model to Vertex AI and Google Gemini…]] · Change
@@ -1899,7 +2092,6 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 - 2025-05-29 · <span class="tl-product tl-p29">**Open WebUI**</span> · [[Changes/Open WebUI/2025-05-29-2-model-support-changes-in-v0-6-13|2 Model Support changes in v0.6.13]] · Digest
 - 2025-05-28 · <span class="tl-product tl-p6">**Cline**</span> · [[Changes/Cline/2025-05-28-2-model-support-changes-in-v3-17-6|2 Model Support changes in v3.17.6]] · Digest
 - 2025-05-28 · <span class="tl-product tl-p29">**Open WebUI**</span> · [[Changes/Open WebUI/2025-05-28-custom-advanced-model-parameters-you-can-now-add-your-own-tailor-made-advanced-p|🧩 Custom Advanced Model Parameters]] · Change
-- 2025-05-27 · <span class="tl-product tl-p12">**Dify**</span> · [[Changes/Dify/2025-05-27-3-model-support-changes-in-1-4-1|3 Model Support changes in 1.4.1]] · Digest
 - 2025-05-26 · <span class="tl-product tl-p29">**Open WebUI**</span> · [[Changes/Open WebUI/2025-05-26-3-model-support-changes-in-v0-6-11|3 Model Support changes in v0.6.11]] · Digest
 - 2025-05-23 · <span class="tl-product tl-p22">**LM Studio**</span> · [[Changes/LM Studio/2025-05-23-ability-to-use-gguf-llms-as-text-embedding-models-override-in-my-models|Ability to use GGUF LLMs as text embedding models (override in My Models  ⚙️)]] · Change
 - 2025-05-23 · <span class="tl-product tl-p22">**LM Studio**</span> · [[Changes/LM Studio/2025-05-23-7-model-support-changes-in-lm-studio-0-3-16|7 Model Support changes in LM Studio 0.3.16]] · Digest
@@ -1915,7 +2107,6 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 - 2025-05-14 · <span class="tl-product tl-p3">**ChatGPT**</span> · [[Changes/ChatGPT/2025-05-14-since-its-launch-in-the-api-in-april-gpt-4-1-has-become-a-favorite-among-develop-286eb2|Releasing GPT-4.1 in ChatGPT for all paid users]] · Change
 - 2025-05-14 · <span class="tl-product tl-p6">**Cline**</span> · [[Changes/Cline/2025-05-14-2-model-support-changes-in-v3-15-4|2 Model Support changes in v3.15.4]] · Digest
 - 2025-05-12 · <span class="tl-product tl-p6">**Cline**</span> · [[Changes/Cline/2025-05-12-update-gemini-in-openrouter-cline-providers-to-use-implicit-caching|Update Gemini in OpenRouter/Cline providers to use implicit caching]] · Change
-- 2025-05-12 · <span class="tl-product tl-p32">**OpenHands**</span> · [[Changes/OpenHands/2025-05-12-enabled-prompt-caching-for-claude-3-7-sonnet-model-through-openrouter-by-polly20|Enabled prompt caching for claude-3.7-sonnet model through OpenRouter]] · Change
 - 2025-05-10 · <span class="tl-product tl-p6">**Cline**</span> · [[Changes/Cline/2025-05-10-7-model-support-changes-in-v3-15-0|7 Model Support changes in v3.15.0]] · Digest
 - 2025-05-10 · <span class="tl-product tl-p29">**Open WebUI**</span> · [[Changes/Open WebUI/2025-05-10-clear-alerts-for-private-task-models-when-interacting-with-private-task-models-t|🚨 Clear Alerts for Private Task Models]] · Change
 - 2025-05-09 · <span class="tl-product tl-p1">**Aider**</span> · [[Changes/Aider/2025-05-09-12-model-support-changes-in-v0-83-0|12 Model Support changes in v0.83.0]] · Digest
@@ -2000,7 +2191,6 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 - 2025-02-28 · <span class="tl-product tl-p36">**Replit**</span> · [[Changes/Replit/2025-02-28-better-documentation|Better documentation]] · Change
 - 2025-02-27 · <span class="tl-product tl-p28">**Ollama**</span> · [[Changes/Ollama/2025-02-27-2-model-support-changes-in-v0-5-13|2 Model Support changes in v0.5.13]] · Digest
 - 2025-02-27 · <span class="tl-product tl-p29">**Open WebUI**</span> · [[Changes/Open WebUI/2025-02-27-reliable-model-imports-from-the-community-platform-resolved-import-failures-allo|🔄 Reliable Model Imports from the Community Platform]] · Change
-- 2025-02-27 · <span class="tl-product tl-p29">**Open WebUI**</span> · [[Changes/Open WebUI/2025-02-27-models-now-display-correctly-with-enable-forward-user-info-headers-addressed-a-b|🛠️ Models Now Display Correctly with ENABLE_FORWARD_USER_INFO_HEADERS]] · Change
 - 2025-02-27 · <span class="tl-product tl-p32">**OpenHands**</span> · [[Changes/OpenHands/2025-02-27-allow-selecting-the-claude-3-7-model-from-via-the-anthropic-provider-by-amanape|Allow selecting the Claude 3.7 model from via the Anthropic provider]] · Change
 - 2025-02-26 · <span class="tl-product tl-p11">**Devin**</span> · [[Changes/Devin/2025-02-26-sonnet-3-7-in-devin-we-incorporated-sonnet-3-7-in-devin-on-2-24-with-optimizatio|Sonnet 3.7 in Devin]] · Change
 - 2025-02-20 · <span class="tl-product tl-p28">**Ollama**</span> · [[Changes/Ollama/2025-02-20-2-model-support-changes-in-v0-5-12|2 Model Support changes in v0.5.12]] · Digest
@@ -2021,7 +2211,6 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 **2025-01**
 
 - 2025-01-31 · <span class="tl-product tl-p1">**Aider**</span> · [[Changes/Aider/2025-01-31-5-model-support-changes-in-v0-73-0|5 Model Support changes in v0.73.0]] · Digest
-- 2025-01-30 · <span class="tl-product tl-p6">**Cline**</span> · [[Changes/Cline/2025-01-30-save-last-used-api-model-when-switching-between-plan-and-act-for-users-that-like|Save last used API/model when switching between Plan and Act, for users that like…]] · Change
 - 2025-01-30 · <span class="tl-product tl-p22">**LM Studio**</span> · [[Changes/LM Studio/2025-01-30-5-model-support-changes-in-lm-studio-0-3-9|5 Model Support changes in LM Studio 0.3.9]] · Digest
 - 2025-01-30 · <span class="tl-product tl-p34">**Raycast**</span> · [[Changes/Raycast/2025-01-30-6-model-support-changes-in-raycast-macos-v1-1-90-0|6 Model Support changes in Raycast macos-v1 1.90.0]] · Digest
 - 2025-01-29 · <span class="tl-product tl-p2">**AnythingLLM**</span> · [[Changes/AnythingLLM/2025-01-29-13-model-support-changes-in-v1-4-0|13 Model Support changes in v1.4.0]] · Digest
@@ -2045,7 +2234,7 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 </details>
 
 <details class="disclosure">
-<summary>2024 · 305 entries (Aider 45 · AnythingLLM 7 · ChatGPT 3 · Cline 6 · Cursor 10 · DeepSeek API 7 · Dify 60 · ElevenLabs 3 · Gemini 11 · LM Studio 1 · Midjourney 5 · Notion 3 · Ollama 48 · Open WebUI 39 · OpenHands 11 · Raycast 7 · Runway 2 · Suno 1 · Superwhisper 36)</summary>
+<summary>2024 · 299 entries (Aider 44 · AnythingLLM 7 · ChatGPT 3 · Cline 6 · Cursor 10 · DeepSeek API 3 · Dify 60 · ElevenLabs 3 · Gemini 12 · LM Studio 1 · Midjourney 5 · Notion 3 · Ollama 47 · Open WebUI 39 · OpenHands 11 · Raycast 7 · Runway 2 · Suno 1 · Superwhisper 35)</summary>
 
 **2024-12**
 
@@ -2068,7 +2257,6 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 
 - 2024-09-30 · <span class="tl-product tl-p12">**Dify**</span> · [[Changes/Dify/2024-09-30-stream-for-gemini-now-available-aaee86-in-8678-https-github-com-langgenius-dify|Stream for Gemini now available…]] · Change
 - 2024-09-25 · <span class="tl-product tl-p27">**Notion**</span> · [[Changes/Notion/2024-09-25-chat-about-anything|Chat about anything]] · Launch
-- 2024-09-05 · <span class="tl-product tl-p9">**DeepSeek API**</span> · [[Changes/DeepSeek API/2024-09-05-deepseek-coder-deepseek-chat-upgraded-to-deepseek-v2-5-model|deepseek-coder & deepseek-chat Upgraded to DeepSeek V2.5 Model]] · Launch
 
 **2024-08**
 
@@ -2081,19 +2269,17 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 - 2024-07-30 · <span class="tl-product tl-p26">**Midjourney**</span> · [[Changes/Midjourney/2024-07-30-other-important-notes|Other important notes]] · Launch
 - 2024-07-29 · <span class="tl-product tl-p27">**Notion**</span> · [[Changes/Notion/2024-07-29-one-ai-tool-to-chat-search|One AI tool to chat & search]] · Launch
 - 2024-07-25 · <span class="tl-product tl-p15">**Gemini**</span> · [[Changes/Gemini/2024-07-25-introducing-gemini-1-5-flash-to-gemini|Introducing Gemini 1.5 Flash to Gemini]] · Launch
-- 2024-07-24 · <span class="tl-product tl-p9">**DeepSeek API**</span> · [[Changes/DeepSeek API/2024-07-24-deepseek-coder|deepseek-coder]] · Launch
 - 2024-07-23 · <span class="tl-product tl-p12">**Dify**</span> · [[Changes/Dify/2024-07-23-openai-gpt-4o-mini-support-now-available-by-takatost-in-6442|OpenAI GPT-4o-mini Support: Now available, by @takatost in ♯6442]] · Change
 - 2024-07-18 · <span class="tl-product tl-p3">**ChatGPT**</span> · [[Changes/ChatGPT/2024-07-18-we-re-introducing-gpt-4o-mini-the-most-capable-and-cost-efficient-small-model-av-af297b|Introducing GPT-4o mini]] · Launch
 - 2024-07-09 · <span class="tl-product tl-p39">**Superwhisper**</span> · [[Changes/Superwhisper/2024-07-09-deprecate-ultra-turbo-model|Deprecate Ultra Turbo model]] · Policy
 
 **2024-06**
 
-- 2024-06-28 · <span class="tl-product tl-p9">**DeepSeek API**</span> · [[Changes/DeepSeek API/2024-06-28-deepseek-chat|deepseek-chat]] · Launch
 - 2024-06-18 · <span class="tl-product tl-p27">**Notion**</span> · [[Changes/Notion/2024-06-18-now-with-gpt-4|Now with GPT-4]] · Launch
-- 2024-06-14 · <span class="tl-product tl-p9">**DeepSeek API**</span> · [[Changes/DeepSeek API/2024-06-14-deepseek-coder|deepseek-coder]] · Launch
 
 **2024-05**
 
+- 2024-05-23 · <span class="tl-product tl-p15">**Gemini**</span> · [[Changes/Gemini/2024-05-23-enterprise-grade-data-protections-for-workspace-for-education-customers-is-now-a|Enterprise-grade data protections for Workspace for Education customers is now…]] · Launch
 - 2024-05-17 · <span class="tl-product tl-p9">**DeepSeek API**</span> · [[Changes/DeepSeek API/2024-05-17-deepseek-chat|deepseek-chat]] · Launch
 - 2024-05-14 · <span class="tl-product tl-p15">**Gemini**</span> · [[Changes/Gemini/2024-05-14-introducing-gemini-1-5-pro-to-gemini-advanced|Introducing Gemini 1.5 Pro to Gemini Advanced]] · Launch
 - 2024-05-13 · <span class="tl-product tl-p3">**ChatGPT**</span> · [[Changes/ChatGPT/2024-05-13-gpt-4o-is-our-newest-flagship-model-that-provides-gpt-4-level-intelligence-that-297427|Introducing GPT-4o]] · Launch
@@ -2110,7 +2296,7 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 - 2024-02-01 · <span class="tl-product tl-p15">**Gemini**</span> · [[Changes/Gemini/2024-02-01-bard-with-gemini-pro-is-coming-to-more-languages|Bard with Gemini Pro is coming to more languages]] · Launch
 
 <details class="disclosure">
-<summary>Fixes, digests and other changes · 270 (Aider 45 · AnythingLLM 7 · ChatGPT 1 · Cline 6 · Cursor 10 · Dify 58 · Gemini 1 · LM Studio 1 · Midjourney 2 · Ollama 47 · Open WebUI 39 · OpenHands 11 · Raycast 5 · Runway 2 · Suno 1 · Superwhisper 34)</summary>
+<summary>Fixes, digests and other changes · 267 (Aider 44 · AnythingLLM 7 · ChatGPT 1 · Cline 6 · Cursor 10 · Dify 58 · Gemini 1 · LM Studio 1 · Midjourney 2 · Ollama 46 · Open WebUI 39 · OpenHands 11 · Raycast 5 · Runway 2 · Suno 1 · Superwhisper 33)</summary>
 
 **2024-12**
 
@@ -2123,7 +2309,6 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 - 2024-12-16 · <span class="tl-product tl-p12">**Dify**</span> · [[Changes/Dify/2024-12-16-9-model-support-changes-in-0-14-0|9 Model Support changes in 0.14.0]] · Digest
 - 2024-12-13 · <span class="tl-product tl-p1">**Aider**</span> · [[Changes/Aider/2024-12-13-2-model-support-changes-in-v0-69-0|2 Model Support changes in v0.69.0]] · Digest
 - 2024-12-13 · <span class="tl-product tl-p3">**ChatGPT**</span> · [[Changes/ChatGPT/2024-12-13-projects-provide-a-new-way-to-group-files-and-chats-for-personal-use-simplifying|Projects provide a new way to group files and chats for personal use, simplifying…]] · Change
-- 2024-12-12 · <span class="tl-product tl-p39">**Superwhisper**</span> · [[Changes/Superwhisper/2024-12-12-new-medically-focused-nova-medical-cloud-model|New medically focused 'Nova Medical (Cloud)' model]] · Change
 - 2024-12-12 · <span class="tl-product tl-p39">**Superwhisper**</span> · [[Changes/Superwhisper/2024-12-12-new-super-fast-ultra-cloud-model|New super fast, 'Ultra (Cloud)' model]] · Change
 - 2024-12-12 · <span class="tl-product tl-p39">**Superwhisper**</span> · [[Changes/Superwhisper/2024-12-12-new-super-fast-ultra-v3-turbo-local-model|New super fast, 'Ultra V3 Turbo' local model]] · Change
 - 2024-12-11 · <span class="tl-product tl-p26">**Midjourney**</span> · [[Changes/Midjourney/2024-12-11-in-the-future-we-plan-for-the-characters-worlds-and-other-materials-you-create-i|In the future, we plan for the characters, worlds, and other materials you create…]] · Change
@@ -2156,7 +2341,6 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 - 2024-11-18 · <span class="tl-product tl-p12">**Dify**</span> · [[Changes/Dify/2024-11-18-10-model-support-changes-in-0-11-2|10 Model Support changes in 0.11.2]] · Digest
 - 2024-11-15 · <span class="tl-product tl-p28">**Ollama**</span> · [[Changes/Ollama/2024-11-15-2-model-support-changes-in-v0-4-2|2 Model Support changes in v0.4.2]] · Digest
 - 2024-11-15 · <span class="tl-product tl-p32">**OpenHands**</span> · [[Changes/OpenHands/2024-11-15-add-a-general-utility-that-automatically-converts-function-calling-llm-requests|Add a general utility that automatically converts function-calling LLM requests…]] · Change
-- 2024-11-13 · <span class="tl-product tl-p1">**Aider**</span> · [[Changes/Aider/2024-11-13-web-command-just-adds-the-page-to-the-chat-without-triggering-an-llm-response|/web command just adds the page to the chat, without triggering an LLM response]] · Change
 - 2024-11-11 · <span class="tl-product tl-p12">**Dify**</span> · [[Changes/Dify/2024-11-11-6-model-support-changes-in-0-11-1|6 Model Support changes in 0.11.1]] · Digest
 - 2024-11-05 · <span class="tl-product tl-p12">**Dify**</span> · [[Changes/Dify/2024-11-05-17-model-support-changes-in-0-11-0|17 Model Support changes in 0.11.0]] · Digest
 - 2024-11-04 · <span class="tl-product tl-p1">**Aider**</span> · [[Changes/Aider/2024-11-04-4-model-support-changes-in-v0-62-0|4 Model Support changes in v0.62.0]] · Digest
@@ -2367,7 +2551,6 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 - 2024-03-13 · <span class="tl-product tl-p39">**Superwhisper**</span> · [[Changes/Superwhisper/2024-03-13-speaker-separation-feature-available-for-nova-2-models|Speaker separation feature available for Nova 2 models]] · Change
 - 2024-03-12 · <span class="tl-product tl-p8">**Cursor**</span> · [[Changes/Cursor/2024-03-12-if-you-re-a-pro-or-business-user-you-can-add-claude-3-opus-as-a-custom-model-in|Claude Support]] · Change
 - 2024-03-12 · <span class="tl-product tl-p12">**Dify**</span> · [[Changes/Dify/2024-03-12-8-model-support-changes-in-0-5-9|8 Model Support changes in 0.5.9]] · Digest
-- 2024-03-10 · <span class="tl-product tl-p28">**Ollama**</span> · [[Changes/Ollama/2024-03-10-experimental-support-for-importing-safetensors-models-using-the-from-directory-w|Experimental support for importing Safetensors models using…]] · Change
 - 2024-03-10 · <span class="tl-product tl-p29">**Open WebUI**</span> · [[Changes/Open WebUI/2024-03-10-4-model-support-changes-in-v0-1-111|4 Model Support changes in v0.1.111]] · Digest
 - 2024-03-08 · <span class="tl-product tl-p1">**Aider**</span> · [[Changes/Aider/2024-03-08-2-model-support-changes-in-v0-26-0|2 Model Support changes in v0.26.0]] · Digest
 - 2024-03-04 · <span class="tl-product tl-p12">**Dify**</span> · [[Changes/Dify/2024-03-04-3-model-support-changes-in-0-5-8|3 Model Support changes in 0.5.8]] · Digest
@@ -2423,7 +2606,7 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 </details>
 
 <details class="disclosure">
-<summary>2023 · 106 entries (Aider 17 · ChatGPT 13 · Cursor 10 · Dify 16 · Gemini 4 · Ollama 25 · Raycast 6 · Superwhisper 15)</summary>
+<summary>2023 · 107 entries (Aider 16 · ChatGPT 14 · Cursor 11 · Dify 16 · Gemini 4 · Ollama 25 · Raycast 6 · Superwhisper 15)</summary>
 
 **2023-12**
 
@@ -2452,6 +2635,7 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 
 **2023-05**
 
+- 2023-05-24 · <span class="tl-product tl-p3">**ChatGPT**</span> · [[Changes/ChatGPT/2023-05-24-you-can-now-disable-your-chat-history-on-ios-conversations-started-on-your-devic|Disable chat history on iOS]] · Launch
 - 2023-05-20 · <span class="tl-product tl-p8">**Cursor**</span> · [[Changes/Cursor/2023-05-20-upgrades-to-gpt-4-e59675|Upgrades to GPT-4]] · Launch
 - 2023-05-15 · <span class="tl-product tl-p15">**Gemini**</span> · [[Changes/Gemini/2023-05-15-more-concise-summaries|More concise summaries]] · Launch
 - 2023-05-03 · <span class="tl-product tl-p3">**ChatGPT**</span> · [[Changes/ChatGPT/2023-05-03-we-are-deprecating-the-legacy-gpt-3-5-model-on-may-10th-users-will-be-able-to-co|We are deprecating the Legacy (GPT-3.5) model on May 10th]] · Policy
@@ -2461,7 +2645,7 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 - 2023-03-14 · <span class="tl-product tl-p3">**ChatGPT**</span> · [[Changes/ChatGPT/2023-03-14-we-re-excited-to-bring-gpt-4-our-latest-model-to-our-chatgpt-plus-subscribers-gp-7153e9|Announcing GPT-4 in ChatGPT]] · Launch
 
 <details class="disclosure">
-<summary>Fixes, digests and other changes · 92 (Aider 17 · ChatGPT 10 · Cursor 8 · Dify 16 · Ollama 23 · Raycast 3 · Superwhisper 15)</summary>
+<summary>Fixes, digests and other changes · 92 (Aider 16 · ChatGPT 10 · Cursor 9 · Dify 16 · Ollama 23 · Raycast 3 · Superwhisper 15)</summary>
 
 **2023-12**
 
@@ -2522,6 +2706,7 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 - 2023-09-22 · <span class="tl-product tl-p28">**Ollama**</span> · [[Changes/Ollama/2023-09-22-2-model-support-changes-in-v0-0-20|2 Model Support changes in v0.0.20]] · Digest
 - 2023-09-19 · <span class="tl-product tl-p12">**Dify**</span> · [[Changes/Dify/2023-09-19-3-model-support-changes-in-0-3-23|3 Model Support changes in 0.3.23]] · Digest
 - 2023-09-11 · <span class="tl-product tl-p28">**Ollama**</span> · [[Changes/Ollama/2023-09-11-ability-to-import-and-use-gguf-file-type-models|Ability to import and use GGUF file type models]] · Change
+- 2023-09-10 · <span class="tl-product tl-p8">**Cursor**</span> · [[Changes/Cursor/2023-09-10-ask-a-question-about-an-edit-that-the-model-with-option-enter-or-bring-in-contex|Quick question and @chat in cmd+k]] · Change
 - 2023-09-06 · <span class="tl-product tl-p28">**Ollama**</span> · [[Changes/Ollama/2023-09-06-5-model-support-changes-in-v0-0-18|5 Model Support changes in v0.0.18]] · Digest
 - 2023-09-06 · <span class="tl-product tl-p34">**Raycast**</span> · [[Changes/Raycast/2023-09-06-ai-chat-now-inherits-model-and-creativity-when-opening-a-command-in-ai-chat|AI: Chat now inherits model and creativity when opening a command in AI Chat]] · Change
 
@@ -2562,7 +2747,6 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 
 - 2023-06-22 · <span class="tl-product tl-p3">**ChatGPT**</span> · [[Changes/ChatGPT/2023-06-22-browsing-plus-users-can-now-use-browsing-to-get-comprehensive-answers-and-curren|Browsing: Plus users can now use Browsing to get comprehensive answers and current…]] · Change
 - 2023-06-17 · <span class="tl-product tl-p1">**Aider**</span> · [[Changes/Aider/2023-06-17-2-model-support-changes-in-v0-6-2|2 Model Support changes in v0.6.2]] · Digest
-- 2023-06-07 · <span class="tl-product tl-p1">**Aider**</span> · [[Changes/Aider/2023-06-07-added-support-for-gpt-3-5-turbo-and-gpt-4-32k|Added support for gpt-3.5-turbo and gpt-4-32k]] · Change
 - 2023-06-01 · <span class="tl-product tl-p8">**Cursor**</span> · [[Changes/Cursor/2023-06-01-check-out-the-more-tab-to-have-gpt-3-5-or-gpt-4-review-your-code-periodically-fo|AI Linting]] · Change
 
 **2023-05**
@@ -2596,4 +2780,6 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 </details>
 
 </div>
+
+</details>
 <!-- chronolog:end -->

@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 016043af769db4b6fd23cb600eef0cd7174205c44e153f2072538ebeb6076cd7
+machine_hash: 41f1b104b6fe70f1c6f4b07a527b21e38bc00cfd5a0e92fdd22adf034b36d0a8
 product: anythingllm
 product_name: AnythingLLM
 record:
@@ -49,8 +49,9 @@ record:
   title: 4 Agent Mode changes in v1.8.2
   type: change
 related_changes:
+- '[[Changes/Replit/2025-06-06-new-agent-entrypoints-in-workspace|New Agent entrypoints
+  in workspace]]'
 - '[[Changes/ElevenLabs/2025-06-08-agents-platform|Agents Platform]]'
-- '[[Changes/ElevenLabs/2025-06-08-agents-platform-5c0653|Agents Platform]]'
 - '[[Changes/ElevenLabs/2025-06-08-agents-platform-ce4a03|Agents Platform]]'
 source_release: '[[Releases/AnythingLLM/anythingllm-2025-06-10-v1-8-2-github-224464415-cf4d148c|anythingllm-2025-06-10-v1-8-2-github-224464415-cf4d148c]]'
 source_type: github_releases
@@ -63,6 +64,8 @@ type: change
 # 4 Agent Mode changes in v1.8.2
 
 **AnythingLLM** · 2025-06-10 · [[Themes/agent-mode|Agent Mode]] · Digest · [Official source](https://github.com/Mintplex-Labs/anything-llm/releases/tag/v1.8.2) · from [[Releases/AnythingLLM/anythingllm-2025-06-10-v1-8-2-github-224464415-cf4d148c|AnythingLLM v1.8.2]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -101,7 +104,7 @@ Source: https://github.com/Mintplex-Labs/anything-llm/releases/tag/v1.8.2
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

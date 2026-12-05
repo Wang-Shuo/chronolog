@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 8803bbb4dfbeee6ec8161c1a2d0ad5c495a183f1fe60308c3f4825643511db3d
+machine_hash: 9fc2683c8b8b28abf9a616840c40d34895b86fb8d02b2942554e2fc69bc59414
 product: elevenlabs
 product_name: ElevenLabs
 record:
@@ -49,6 +49,7 @@ related_changes:
   launch claude no longer shows a warning about Claude connectors]]'
 source_release: '[[Releases/ElevenLabs/elevenlabs-2026-10-12-2026-10-12-16e5a6a0|elevenlabs-2026-10-12-2026-10-12-16e5a6a0]]'
 source_type: elevenlabs_changelog
+superseded: true
 theme: apps-integrations
 title: SDK releases
 type: change

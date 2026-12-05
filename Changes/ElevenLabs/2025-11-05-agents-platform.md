@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: launch
-machine_hash: 5f7b97addc141e71e099a320e248d17f751bec49547c7401b3480ceafc77b1bf
+machine_hash: 425d1e603fd41b36fa74cae6c96334313c43b157303ade1ca02aa577e9fc5f0a
 product: elevenlabs
 product_name: ElevenLabs
 record:
@@ -51,8 +51,8 @@ record:
   title: Agents Platform
   type: change
 related_changes:
-- '[[Changes/Gamma/2025-11-03-now-when-you-edit-an-ai-generated-image-with-agent-those-changes-are-automatical|Now
-  when you edit an AI-generated image with Agent, those changes are automatically…]]'
+- '[[Changes/Devin/2025-10-31-unified-agent-selection-experience|Unified Agent Selection
+  Experience]]'
 - '[[Changes/GitHub Copilot CLI/2025-11-03-custom-agents-with-special-characters-in-filenames-no-longer-fail|Custom
   agents with special characters in filenames no longer fail]]'
 - '[[Changes/Gemini CLI/2025-11-04-add-regression-tests-for-shell-command-parsing-by-cornmander-in-https-github-com|Add
@@ -68,6 +68,8 @@ type: change
 # Agents Platform
 
 **ElevenLabs** · 2025-11-05 · [[Themes/agent-mode|Agent Mode]] · Launch · [Official source](https://elevenlabs.io/docs/changelog/2025/11/5) · from [[Releases/ElevenLabs/elevenlabs-2025-11-05-2025-11-05-d6fd95df|ElevenLabs updates — 2025-11-05]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -88,12 +90,11 @@ type: change
 - [[Changes/ElevenLabs/2025-11-05-agents|Agents]] · Agent Mode
 - [[Changes/ElevenLabs/2025-11-05-python-sdk|Python SDK]] · Apps and Integrations
 - [[Changes/ElevenLabs/2025-11-05-billing|Billing]] · Pricing Model
-- [[Changes/ElevenLabs/2025-11-05-android-sdk|Android SDK]] · Mobile and Desktop
+- [[Changes/ElevenLabs/2025-11-05-android-sdk|Android SDK]] · Apps and Integrations
 - [[Changes/ElevenLabs/2025-11-05-tokens|Tokens]] · Context Window
-- [[Changes/ElevenLabs/2025-11-05-ios-sdk|iOS SDK]] · Mobile and Desktop
+- [[Changes/ElevenLabs/2025-11-05-ios-sdk|iOS SDK]] · Agent Mode
 - [[Changes/ElevenLabs/2025-11-05-mcp-servers|MCP Servers]] · Apps and Integrations
 - [[Changes/ElevenLabs/2025-11-05-text-to-dialogue-7d0842|Text to Dialogue]] · Voice and Audio
-- [[Changes/ElevenLabs/2025-11-05-sdk-releases|SDK Releases]] · Apps and Integrations
 - [[Changes/ElevenLabs/2025-11-05-agents-platform-acf28a|Agents Platform]] · Agent Mode
 - [[Changes/ElevenLabs/2025-11-05-agents-packages|Agents Packages]] · Agent Mode
 - [[Changes/ElevenLabs/2025-11-05-javascript-sdk|JavaScript SDK]] · Apps and Integrations
@@ -111,7 +112,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

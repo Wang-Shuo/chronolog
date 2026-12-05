@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: c29aa893fc3a4378262a9fb0480cd7de56377ebba4d7830fd167beb14a6e4591
+machine_hash: 65d6b327cd3f5c5fe08b05e81be7c1f350b192356f46f30bddccee926fe0b566
 product: descript
 product_name: Descript
 record:
@@ -61,6 +61,8 @@ type: change
 # [Green…
 
 **Descript** · 2022-11-15 · [[Themes/multimodal|Multimodal Input]] · [Official source](https://feedback.descript.com/changelog/version-52-release) · from [[Releases/Descript/descript-2022-11-15-6390ca244a4a0d64fa5651e3-75c38e8c|Version 52 Release]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -73,7 +75,7 @@ type: change
 ## Also in this release
 
 - [[Changes/Descript/2022-11-15-new-properties-panel-https-help-descript-com-hc-en-us-articles-10327905838349-pr|New properties…]] · Presentation Creation
-- [[Changes/Descript/2022-11-15-premium-stock-media-https-help-descript-com-hc-en-us-articles-10165831753997-sto|Premium stock…]] · Music Generation
+- [[Changes/Descript/2022-11-15-premium-stock-media-https-help-descript-com-hc-en-us-articles-10165831753997-sto|Premium stock…]] · Files and Data
 - [[Changes/Descript/2022-11-15-the-all-new-version-of-descript|The all-new version of Descript]] · Video Generation
 - [[Changes/Descript/2022-11-15-multitrack-screen-recording-https-help-descript-com-hc-en-us-articles-1016588157|Multitrack screen…]] · Editor Experience
 - [[Changes/Descript/2022-11-15-7-other-changes-in-version-52-release|7 other changes in Version 52 Release]] · Other changes
@@ -89,7 +91,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

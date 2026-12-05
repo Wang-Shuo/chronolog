@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: e5ac1fee1ad09a2ddf362ffad275222470693f2ca5bb3e80a2b029d1b5627584
+machine_hash: 580593b143e90025010c9eb5ffbfc92ab7a77d7e8916062fe7c302a7d1b9d608
 product: opencode
 product_name: OpenCode
 record:
@@ -60,6 +60,8 @@ type: change
 # Core Fixed provider model configs that use interleaved reasoning fields like…
 
 **OpenCode** · 2026-08-01 · [[Themes/model-support|Model Support]] · [Official source](https://opencode.ai/changelog/v1.18.11) · from [[Releases/OpenCode/opencode-2026-08-01-v1-18-11-fe6c9c73|v1.18.11]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,7 +89,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

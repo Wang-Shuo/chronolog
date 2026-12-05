@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: efbce346620bc6530c31ee6f13c27f5fb7c842fe632088cb7516094a6f3d7327
+machine_hash: 9389db9337f7b5562eaa66d91955ffc17d3a1eac3710045504e86adf306eaf09
 product: ollama
 product_name: Ollama
 record:
@@ -42,8 +42,8 @@ record:
   title: Increased default context window to 4096 tokens
   type: change
 related_changes:
-- '[[Changes/Cursor/2025-04-15-project-structure-in-context-beta|Project structure
-  in context (Beta)]]'
+- '[[Changes/Cursor/2025-04-15-automated-and-improved-rules-15afc6|Automated and improved
+  rules]]'
 - '[[Changes/Ollama/2025-04-17-ibm-granite-3-3-https-ollama-com-library-granite3-3-2b-and-8b-models-with-128k-c|IBM
   Granite 3.3((source link)]]'
 - '[[Changes/LM Studio/2025-04-24-chat-sidebar-segments-context-and-model|Chat sidebar
@@ -59,6 +59,8 @@ type: change
 # Increased default context window to 4096 tokens
 
 **Ollama** · 2025-04-26 · [[Themes/context-window|Context Window]] · [Official source](https://github.com/ollama/ollama/releases/tag/v0.6.7) · from [[Releases/Ollama/ollama-2025-04-26-v0-6-7-github-214934730-f82e5c91|v0.6.7]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -85,7 +87,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

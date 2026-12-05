@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 240158faf1f2ca59e11999635a3498920dd7c66b9a458a3e99996fc5c31e6a80
+machine_hash: c517c410664738f379c874624e580f85d5e95c56c04ba56efaffce9f1394f0ab
 product: cline
 product_name: Cline
 record:
@@ -70,6 +70,8 @@ type: change
 # There is now a ‘See new changes’ button when Cline completes a task, giving you…
 
 **Cline** · 2025-01-06 · [[Themes/automation-scheduling|Automation and Scheduling]] · [Official source](https://github.com/cline/cline/releases/tag/v3.1.0) · from [[Releases/Cline/cline-2025-01-06-v3-1-0-github-193383290-c6ffdbb3|v3.1.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -96,7 +98,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-change-gain-with-volume-automation|Change gain, with volume automation]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-change-gain-with-volume-automation|Change gain, with volume automation]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

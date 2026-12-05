@@ -2,9 +2,8 @@
 changes_count: 8
 date: '2026-09-08'
 description: 'Raycast release Raycast windows 2.2 on 2026-09-08: 8 tracked changes
-  across Model Support, Apps and Integrations, Collaboration, Developer Workflow,
-  Editor…'
-machine_hash: ecf20aaa70f726730ab405aedcf495e317d9fbc0132f904cb243a43018de20de
+  across Model Support, Apps and Integrations, Developer Workflow, Editor Experience…'
+machine_hash: f669f0488477f0be5bc8684e9e6c87ef7cf9f8f2b7d73237117a779c78c7257c
 product: raycast
 product_name: Raycast
 record:
@@ -53,7 +52,7 @@ Tracked 8 cards from 25 candidate lines.
 - [[Changes/Raycast/2026-09-08-window-management-apps-launched-by-a-custom-layout-can-now-be-given-command-line|Window Management : Apps launched by a custom layout can now be given command-line…]] · Apps and Integrations
 - [[Changes/Raycast/2026-09-08-run-added-run-in-shell-and-run-in-shell-as-administrator-actions-plus-a-shell-pr|Run : Added Run in Shell and Run in Shell as Administrator actions, plus a Shell…]] · Enterprise and Administration
 - [[Changes/Raycast/2026-09-08-bring-your-own-model-brings-three-familiar-ways-to-use-your-preferred-ai-models-ad9a1b|Bring Your Own Model brings three familiar ways to use your preferred AI models back…]] · Model Support
-- [[Changes/Raycast/2026-09-08-root-search-apps-can-now-be-found-by-their-executable-name-or-execution-alias-e|Root Search : Apps can now be found by their executable name or execution alias…]] · Collaboration
+- [[Changes/Raycast/2026-09-08-root-search-apps-can-now-be-found-by-their-executable-name-or-execution-alias-e|Root Search : Apps can now be found by their executable name or execution alias…]] · Interface Experience
 - [[Changes/Raycast/2026-09-08-window-management-added-create-layout-from-current-windows-command-allowing-for-e8862a|Window Management : Added Create Layout From Current Windows command allowing…]] · Editor Experience
 - [[Changes/Raycast/2026-09-08-9-other-changes-in-raycast-windows-2-2|9 other changes in Raycast windows 2.2]] · Other changes · Digest
 <!-- chronolog:end -->

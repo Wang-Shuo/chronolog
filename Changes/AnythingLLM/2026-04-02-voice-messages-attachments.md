@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: da04e661d57152fbf2810c7edeb359801930f9cc1f025114c8950e2284aad79c
+machine_hash: 7f518702b7ed2744f6cc40e66e3f68b9077e7a6b6c53fab0923bd1c00bade8ba
 product: anythingllm
 product_name: AnythingLLM
 record:
@@ -39,7 +39,7 @@ record:
   title: Voice messages & Attachments
   type: change
 related_changes:
-- '[[Changes/ElevenLabs/2026-04-01-voices|Voices]]'
+- '[[Changes/ElevenLabs/2026-04-01-python-sdk|Python SDK]]'
 - '[[Changes/ElevenLabs/2026-04-01-voices-7b77ff|Voices]]'
 - '[[Changes/ElevenLabs/2026-04-01-speech-to-text-8868d1|Speech to Text]]'
 source_release: '[[Releases/AnythingLLM/anythingllm-2026-04-02-v1-12-0-github-304840982-8a90a2f2|anythingllm-2026-04-02-v1-12-0-github-304840982-8a90a2f2]]'
@@ -53,6 +53,8 @@ type: change
 # Voice messages & Attachments
 
 **AnythingLLM** · 2026-04-02 · [[Themes/voice|Voice and Audio]] · [Official source](https://github.com/Mintplex-Labs/anything-llm/releases/tag/v1.12.0) · from [[Releases/AnythingLLM/anythingllm-2026-04-02-v1-12-0-github-304840982-8a90a2f2|AnythingLLM v1.12.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -65,14 +67,14 @@ type: change
 ## Also in this release
 
 - [[Changes/AnythingLLM/2026-04-02-2-model-support-changes-in-v1-12-0|2 Model Support changes in v1.12.0]] · Model Support
-- [[Changes/AnythingLLM/2026-04-02-we-have-added-a-new-built-in-agent-for-document-generation-https-docs-anythingll|AnythingLLM adds a new built-in agent for Document…]] · Presentation Creation
-- [[Changes/AnythingLLM/2026-04-02-8-agent-mode-changes-in-v1-12-0|8 Agent Mode changes in v1.12.0]] · Agent Mode
+- [[Changes/AnythingLLM/2026-04-02-we-have-added-a-new-built-in-agent-for-document-generation-https-docs-anythingll|AnythingLLM adds a new built-in agent for Document…]] · Files and Data
 - [[Changes/AnythingLLM/2026-04-02-anythingllm-docker-and-desktop-now-support-a-telegram-bot-https-docs-anythingllm|AnythingLLM Docker and Desktop now support a Telegram…]] · Mobile and Desktop
 - [[Changes/AnythingLLM/2026-04-02-2-apps-and-integrations-changes-in-v1-12-0|2 Apps and Integrations changes in v1.12.0]] · Apps and Integrations
 - [[Changes/AnythingLLM/2026-04-02-we-have-added-a-new-feature-called-intelligent-tool-selection-https-docs-anythin|AnythingLLM adds a new feature called Intelligent Tool…]] · Context Window
 - [[Changes/AnythingLLM/2026-04-02-feat-auto-select-newly-uploaded-docs-urls-in-my-documents-list-by-nehaaprasad-in|feat : auto-select newly uploaded docs/URLs in my documents list]] · Files and Data
 - [[Changes/AnythingLLM/2026-04-02-4-interface-experience-changes-in-v1-12-0|4 Interface Experience changes in v1.12.0]] · Interface Experience
 - [[Changes/AnythingLLM/2026-04-02-15-other-changes-in-v1-12-0|15 other changes in v1.12.0]] · Other changes
+- [[Changes/AnythingLLM/2026-04-02-8-agent-mode-changes-in-v1-12-0|8 other changes in v1.12.0]] · Other changes
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
@@ -85,7 +87,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: change
-machine_hash: 2e804712391bd65304c6ce09b966764de326b1044050793ac8c6f436591d6f80
+machine_hash: f097e7ff3ab5280255300471a14da070824f36a301f3583a4bd1fb11a8f501fe
 product: qoder
 product_name: Qoder
 record:
@@ -65,6 +65,8 @@ type: change
 # **Response annotations**: Enable this feature in Settings-Experimental Features…
 
 **Qoder** · 2026-09-18 · [[Themes/agent-mode|Agent Mode]] · [Official source](https://changelog.qoder.com/app#0.3.3) · from [[Releases/Qoder/qoder-2026-09-18-0-3-3-82ff3ac1|Qoder 0.3.3]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -94,7 +96,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

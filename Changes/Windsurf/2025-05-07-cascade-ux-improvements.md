@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 9e9cf9cac9c128110d41b722853f210eebd660d0fae65a33cf52585af759823d
+machine_hash: 90c7e06844f2f9382d8af28f45e13020825cdadaeb32feb5239aaefb680f30ea
 product: windsurf
 product_name: Windsurf
 record:
@@ -53,12 +53,11 @@ record:
   title: Cascade UX Improvements
   type: change
 related_changes:
-- '[[Changes/AnythingLLM/2025-05-06-2-model-support-changes-in-v1-8-1|2 Model Support
-  changes in v1.8.1]]'
 - '[[Changes/Gemini/2025-05-06-2-5-pro-experimental-got-a-major-upgrade-for-coding|2.5
   Pro (experimental) got a major upgrade for coding]]'
 - "[[Changes/Open WebUI/2025-05-06-automatic1111-image-model-setting-applied-properly-fixed-an-issue-where-switchin|\U0001F3A8
   Automatic1111 Image Model Setting Applied Properly]]"
+- '[[Changes/Windsurf/2025-05-06-teams-analytics|Teams Analytics]]'
 source_release: '[[Releases/Windsurf/windsurf-2025-05-07-v1-8-2-20e2205d|windsurf-2025-05-07-v1-8-2-20e2205d]]'
 source_type: windsurf_changelog
 theme: model-support
@@ -70,6 +69,8 @@ type: change
 # Cascade UX Improvements
 
 **Windsurf** · 2025-05-07 · [[Themes/model-support|Model Support]] · Launch · [Official source](https://docs.devin.ai/desktop/changelog#v1-8-2) · from [[Releases/Windsurf/windsurf-2025-05-07-v1-8-2-20e2205d|v1.8.2]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -99,14 +100,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Model Support
 
-- Earlier: 2025-05-06 · Open WebUI · [[Changes/Open WebUI/2025-05-06-automatic1111-image-model-setting-applied-properly-fixed-an-issue-where-switchin|🎨 Automatic1111 Image Model Setting Applied Properly]]
+- Earlier: 2025-05-06 · Windsurf · [[Changes/Windsurf/2025-05-06-teams-analytics|Teams Analytics]]
 - Later: 2025-05-09 · Aider · [[Changes/Aider/2025-05-09-12-model-support-changes-in-v0-83-0|12 Model Support changes in v0.83.0]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

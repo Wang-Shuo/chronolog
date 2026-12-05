@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: launch
-machine_hash: a72391daf6b72f7800d3b8564c9c81fefbe26842a4d87d1bfb208ae7344e8c41
+machine_hash: 95abce8c817e2cf12f974a6eb93bf2d5cbb3915275def55ddd2c58f8cee71ee1
 product: elevenlabs
 product_name: ElevenLabs
 record:
@@ -73,6 +73,8 @@ type: change
 # Turn and Conversation Configuration
 
 **ElevenLabs** · 2025-11-12 · [[Themes/agent-mode|Agent Mode]] · Launch · [Official source](https://elevenlabs.io/docs/changelog/2025/11/12) · from [[Releases/ElevenLabs/elevenlabs-2025-11-12-2025-11-12-b02f262e|ElevenLabs updates — 2025-11-12]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -97,11 +99,10 @@ type: change
 - [[Changes/ElevenLabs/2025-11-12-speech-to-text|Speech to Text]] · Voice and Audio
 - [[Changes/ElevenLabs/2025-11-12-billing|Billing]] · Pricing Model
 - [[Changes/ElevenLabs/2025-11-12-api-integration-triggers|API Integration Triggers]] · Apps and Integrations
-- [[Changes/ElevenLabs/2025-11-12-android-sdk|Android SDK]] · Mobile and Desktop
+- [[Changes/ElevenLabs/2025-11-12-android-sdk|Android SDK]] · Voice and Audio
 - [[Changes/ElevenLabs/2025-11-12-billing-47b5b4|Billing]] · Pricing Model
 - [[Changes/ElevenLabs/2025-11-12-scribe-v2-realtime|Scribe v2 Realtime]] · Model Support
 - [[Changes/ElevenLabs/2025-11-12-professional-voice-cloning-pvc|Professional Voice Cloning (PVC)]] · Voice and Audio
-- [[Changes/ElevenLabs/2025-11-12-sdk-releases|SDK Releases]] · Apps and Integrations
 - [[Changes/ElevenLabs/2025-11-12-music-api|Music API]] · Voice and Audio
 - [[Changes/ElevenLabs/2025-11-12-agent-configuration|Agent Configuration]] · Agent Mode
 - [[Changes/ElevenLabs/2025-11-12-elevencreative-studio|ElevenCreative Studio]] · Voice and Audio
@@ -123,7 +124,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

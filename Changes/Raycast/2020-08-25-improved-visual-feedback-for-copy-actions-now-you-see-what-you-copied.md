@@ -7,7 +7,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 874d088db19b64d9693b6d3a57cc705a379efd23429f401ec38392ddd6d1f7bc
+machine_hash: 91b61ffed2711e2cad985d5a40be53fbe8c9ac886a25622602decacf35f40c49
 product: raycast
 product_name: Raycast
 record:
@@ -56,7 +56,7 @@ type: change
 ## Also in this release
 
 - [[Changes/Raycast/2020-08-25-slack-community|Slack community]] · Interface Experience
-- [[Changes/Raycast/2020-08-25-fallback-search-suggestions|Fallback search suggestions]] · Developer Workflow
+- [[Changes/Raycast/2020-08-25-fallback-search-suggestions|Fallback search suggestions]] · Interface Experience
 - [[Changes/Raycast/2020-08-25-3-apps-and-integrations-changes-in-raycast-macos-v1-0-24-3|3 Apps and Integrations changes in Raycast macos-v1 0.24.3]] · Apps and Integrations
 <!-- chronolog:end -->
 

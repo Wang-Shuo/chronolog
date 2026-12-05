@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 876ab0625fff0771316574d6373785f202f30ffecddc155c0cfd9ca5cedd017e
+machine_hash: e6e7fcb083c614c75079e8ba90e406bf521e11a798e26cdfee0acb55b2989b34
 product: ollama
 product_name: Ollama
 record:
@@ -44,12 +44,12 @@ record:
   title: The llama.cpp backend now includes cached prompt tokens in token accounting…
   type: change
 related_changes:
+- '[[Changes/Codex CLI/2026-06-01-9-context-window-changes-in-rust-v0-136-0|9 Context
+  Window changes in rust-v0.136.0]]'
 - '[[Changes/Open WebUI/2026-06-01-4-context-window-changes-in-v0-9-6|4 Context Window
   changes in v0.9.6]]'
 - '[[Changes/Kimi Code/2026-06-02-append-the-current-todo-list-as-markdown-to-compaction-summaries-before-writing|Append
   the current todo list as markdown to compaction summaries before writing them…]]'
-- '[[Changes/Gemini CLI/2026-06-03-feat-context-complete-simplification-work-by-joshualitt-in-https-github-com-goog|feat(context):
-  Complete simplification work]]'
 source_release: '[[Releases/Ollama/ollama-2026-06-03-v0-30-2-github-333440259-35bd6401|ollama-2026-06-03-v0-30-2-github-333440259-35bd6401]]'
 source_type: github_releases
 theme: context-window
@@ -61,6 +61,8 @@ type: change
 # The llama.cpp backend now includes cached prompt tokens in token accounting…
 
 **Ollama** · 2026-06-03 · [[Themes/context-window|Context Window]] · [Official source](https://github.com/ollama/ollama/releases/tag/v0.30.2) · from [[Releases/Ollama/ollama-2026-06-03-v0-30-2-github-333440259-35bd6401|v0.30.2]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -80,14 +82,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Context Window
 
-- Earlier: 2026-06-03 · Gemini CLI · [[Changes/Gemini CLI/2026-06-03-feat-context-complete-simplification-work-by-joshualitt-in-https-github-com-goog|feat(context): Complete simplification work]]
+- Earlier: 2026-06-02 · Kimi Code · [[Changes/Kimi Code/2026-06-02-append-the-current-todo-list-as-markdown-to-compaction-summaries-before-writing|Append the current todo list as markdown to compaction summaries before writing them…]]
 - Later: 2026-06-04 · Codex CLI · [[Changes/Codex CLI/2026-06-04-3-context-window-changes-in-rust-v0-137-0|3 Context Window changes in rust-v0.137.0]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

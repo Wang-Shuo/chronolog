@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 57516500976cd61b517466726d7347d7f1cbaaf72f16eeffacdc930fc5a0d04d
+machine_hash: 01b5a232ace9ad2ad3a1c1d1d9cdbbd2202cd60b34ec46ffe314a91a5943f3dc
 product: codex-cli
 product_name: Codex CLI
 record:
@@ -61,6 +61,8 @@ type: change
 # Added `thread/compact` to the v2 app-server API as an async trigger RPC, so clients…
 
 **Codex CLI** · 2026-02-04 · [[Themes/editor-experience|Editor Experience]] · [Official source](https://github.com/openai/codex/releases/tag/rust-v0.96.0) · from [[Releases/Codex CLI/codex-cli-2026-02-04-rust-v0-96-0-github-283083942-f92045dd|0.96.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,7 +89,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

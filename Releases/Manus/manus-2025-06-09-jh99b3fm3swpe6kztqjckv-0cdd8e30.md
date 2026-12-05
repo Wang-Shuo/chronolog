@@ -2,8 +2,8 @@
 changes_count: 2
 date: '2025-06-09'
 description: 'Manus release Today, Manus Integrates Veo3! on 2025-06-09: 2 tracked
-  changes across Model Support, Voice and Audio'
-machine_hash: 2a3349b3441139f2747a6069a42459a2095573c67aa661cec6e0acaa3d92f789
+  changes across Model Support, Video Generation'
+machine_hash: e6eb551231ee07394d4cfb851db50f3eb098977d4caaea99612ab87a73f4f0a4
 product: manus
 product_name: Manus
 record:
@@ -46,6 +46,6 @@ Tracked 2 cards from 2 candidate lines.
 
 ## Change Cards
 <!-- chronolog:begin region="cards" -->
-- [[Changes/Manus/2025-06-09-manus-isn-t-just-where-you-generate-videos-it-s-where-you-craft-cinematic-experi|Manus isn't just where you generate videos — it's where you craft cinematic experiences]] · Voice and Audio
+- [[Changes/Manus/2025-06-09-manus-isn-t-just-where-you-generate-videos-it-s-where-you-craft-cinematic-experi|Manus isn't just where you generate videos — it's where you craft cinematic experiences]] · Video Generation
 - [[Changes/Manus/2025-06-09-veo3-allows-for-that-extra-visual-finesse-in-comparison-to-our-default-model-the|Veo3 allows for that extra visual finesse in comparison to our default model]] · Model Support
 <!-- chronolog:end -->

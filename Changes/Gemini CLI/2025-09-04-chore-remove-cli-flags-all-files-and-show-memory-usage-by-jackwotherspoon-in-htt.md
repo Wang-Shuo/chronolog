@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 31d1964a5170dbcf223576f22b350328dbf2e5da4e2b05474d6d5cdc4e626ca9
+machine_hash: f85b2fec766d61cc89d5bfad8d93d80c824ee41412d3b03c04782696ee1c94db
 product: gemini-cli
 product_name: Gemini CLI
 record:
@@ -41,6 +41,12 @@ record:
   theme: reliability-performance
   theme_matches: []
   theme_resolution: manual-semantic-rule-v2
+  theme_review:
+    rationale: The archived excerpt supports this product/theme scope.
+    reviewed_on: '2026-11-10'
+    reviewer: Codex · archived-evidence semantic review
+    source_sha256: e484eaf7084eff86c104f02aa005af168e4a475d62d9784eaa8552e23a2942d0
+    theme: reliability-performance
   title: 'chore: remove CLI flags `all_files` and `show_memory_usage`'
   type: change
 related_changes:
@@ -61,6 +67,8 @@ type: change
 # chore: remove CLI flags `all_files` and `show_memory_usage`
 
 **Gemini CLI** · 2025-09-04 · [[Themes/reliability-performance|Reliability and Performance]] · [Official source](https://github.com/google-gemini/gemini-cli/releases/tag/v0.3.0) · from [[Releases/Gemini CLI/gemini-cli-2025-09-04-v0-3-0-github-244870431-556b0abc|Release v0.3.0]]
+
+Theme classification reviewed: 2026-11-10 · Codex · archived-evidence semantic review. This is not a capability launch-date review.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -98,7 +106,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: b63e71b58374b3dc05de54d3172c5d76755b80940054d8ca46453cdc486db1ac
+machine_hash: bbe72ae6cc5060768f407d71955290961478f11c92d330c491beab10ec69ec82
 product: opencode
 product_name: OpenCode
 record:
@@ -56,6 +56,8 @@ type: change
 # Auto-hide the menu bar on Linux and Windows
 
 **OpenCode** · 2026-05-15 · [[Themes/interface-experience|Interface Experience]] · Launch · [Official source](https://opencode.ai/changelog/v1.15.0) · from [[Releases/OpenCode/opencode-2026-05-15-v1-15-0-3ca1d4c1|v1.15.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -82,7 +84,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

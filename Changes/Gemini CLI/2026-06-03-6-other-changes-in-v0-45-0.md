@@ -7,7 +7,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: b9c40e4ba93d0b08a7d56aa1bed7971a9032368660b5c9668314d394e8b0f46c
+machine_hash: 838e8ddc00b03fffd62f18cbf5ce294326e5ee543b7a0174bcbdd7c5c84820c0
 product: gemini-cli
 product_name: Gemini CLI
 record:
@@ -75,7 +75,7 @@ Source: https://github.com/google-gemini/gemini-cli/releases/tag/v0.45.0
 <!-- chronolog:begin region="context" -->
 ## Also in this release
 
-- [[Changes/Gemini CLI/2026-06-03-feat-context-complete-simplification-work-by-joshualitt-in-https-github-com-goog|feat(context): Complete simplification work]] · Context Window
+- [[Changes/Gemini CLI/2026-06-03-feat-context-complete-simplification-work-by-joshualitt-in-https-github-com-goog|feat(context): Complete simplification work]] · Other changes
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->

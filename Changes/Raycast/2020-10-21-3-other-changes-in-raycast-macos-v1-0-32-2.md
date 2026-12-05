@@ -8,7 +8,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: ed47a416d3f0a08be9f3586a7d19a4a1f81642c30d115f7042ebc30e90af4f9c
+machine_hash: b920b69c24e9d1861cd5e2a6732e6c65b0635b0338c5a9a91d743ad9b4534497
 product: raycast
 product_name: Raycast
 record:
@@ -68,7 +68,7 @@ Source: https://www.raycast.com/changelog/macos-v1/0-32-2
 - [[Changes/Raycast/2020-10-21-2-developer-workflow-changes-in-raycast-macos-v1-0-32-2|2 Developer Workflow changes in Raycast macos-v1 0.32.2]] · Developer Workflow
 - [[Changes/Raycast/2020-10-21-root-search-added-initial-command-suggestions-based-on-the-onboarding-selections|Root Search : Added initial command suggestions based on the onboarding selections]] · Interface Experience
 - [[Changes/Raycast/2020-10-21-github-clear-your-notifications|GitHub: Clear your notifications]] · Collaboration
-- [[Changes/Raycast/2020-10-21-root-search-installed-chrome-apps-can-now-also-be-found-and-launched-via-root-se|Root Search : Installed Chrome apps can now also be found and launched via root search]] · Apps and Integrations
+- [[Changes/Raycast/2020-10-21-root-search-installed-chrome-apps-can-now-also-be-found-and-launched-via-root-se|Root Search : Installed Chrome apps can now also be found and launched via root search]] · Interface Experience
 - [[Changes/Raycast/2020-10-21-file-search-added-more-actions-to-copy-files-and-file-names-show-info-in-the-fin|File Search: Added more actions to copy files and file names, show info…]] · Mobile and Desktop
 <!-- chronolog:end -->
 

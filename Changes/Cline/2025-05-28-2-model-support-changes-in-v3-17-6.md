@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: eaa7fd52040e29a613570a833e15f6e49cdd6c58a93e905791f2546d6121d43b
+machine_hash: ac47c45557e231db59321f620a8c7d017cf7f8fd3ab136f5aae75a2120683afc
 product: cline
 product_name: Cline
 record:
@@ -43,11 +43,11 @@ record:
   title: 2 Model Support changes in v3.17.6
   type: change
 related_changes:
+- '[[Changes/Midjourney/2025-05-23-we-re-getting-ready-to-make-our-v7-model-the-default-model-but-a-lot-of-us-still|We''re
+  getting ready to make our V7 model the ''default'' model but a lot of us still…]]'
 - '[[Changes/Replit/2025-05-23-sonnet-4-in-agent|Sonnet 4 in Agent]]'
 - '[[Changes/Open WebUI/2025-05-26-3-model-support-changes-in-v0-6-11|3 Model Support
   changes in v0.6.11]]'
-- '[[Changes/Dify/2025-05-27-3-model-support-changes-in-1-4-1|3 Model Support changes
-  in 1.4.1]]'
 source_release: '[[Releases/Cline/cline-2025-05-28-v3-17-6-github-221411446-d46f957a|cline-2025-05-28-v3-17-6-github-221411446-d46f957a]]'
 source_type: github_releases
 theme: model-support
@@ -59,6 +59,8 @@ type: change
 # 2 Model Support changes in v3.17.6
 
 **Cline** · 2025-05-28 · [[Themes/model-support|Model Support]] · Digest · [Official source](https://github.com/cline/cline/releases/tag/v3.17.6) · from [[Releases/Cline/cline-2025-05-28-v3-17-6-github-221411446-d46f957a|v3.17.6]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -83,14 +85,14 @@ Source: https://github.com/cline/cline/releases/tag/v3.17.6
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Model Support
 
-- Earlier: 2025-05-27 · Dify · [[Changes/Dify/2025-05-27-3-model-support-changes-in-1-4-1|3 Model Support changes in 1.4.1]]
+- Earlier: 2025-05-26 · Open WebUI · [[Changes/Open WebUI/2025-05-26-3-model-support-changes-in-v0-6-11|3 Model Support changes in v0.6.11]]
 - Later: 2025-05-28 · DeepSeek API · [[Changes/DeepSeek API/2025-05-28-deepseek-reasoner|deepseek-reasoner]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

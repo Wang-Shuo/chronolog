@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: f9b9d299eba2d02aa768ee3a551527d9fc76264532a9f6c2624a3ec71b30c3f1
+machine_hash: c675b9de7f5794b1f3204fff3c70c162916bee2f9e22c9f29701a00c2b05ccb3
 product: opencode
 product_name: OpenCode
 record:
@@ -43,12 +43,12 @@ record:
     dialog
   type: change
 related_changes:
+- '[[Changes/Codex CLI/2026-04-23-18633-use-app-server-thread-names-in-tui-picker-etraut-openai|♯18633
+  Use app server thread names in TUI picker @etraut-openai]]'
 - '[[Changes/Gemini CLI/2026-04-23-stop-showing-scrollbar-unless-we-are-in-terminalbuffer-mode-by-jacob314-in-https|Stop
   showing scrollbar unless we are in terminalBuffer mode]]'
 - '[[Changes/GitHub Copilot CLI/2026-04-23-4-interface-experience-changes-in-v1-0-35|4
   Interface Experience changes in v1.0.35]]'
-- '[[Changes/Ollama/2026-04-23-improved-reliability-of-the-openclaw-onboarding-flow-in-ollama-launch|Improved
-  reliability of the OpenClaw onboarding flow in ollama launch]]'
 source_release: '[[Releases/OpenCode/opencode-2026-04-23-v1-14-22-f8578b78|opencode-2026-04-23-v1-14-22-f8578b78]]'
 source_type: opencode_changelog
 theme: interface-experience
@@ -61,6 +61,8 @@ type: change
 # Desktop Keep project avatar previews consistent between the sidebar and edit dialog
 
 **OpenCode** · 2026-04-23 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://opencode.ai/changelog/v1.14.22) · from [[Releases/OpenCode/opencode-2026-04-23-v1-14-22-f8578b78|v1.14.22 + 1]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -83,14 +85,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Interface Experience
 
-- Earlier: 2026-04-23 · Ollama · [[Changes/Ollama/2026-04-23-improved-reliability-of-the-openclaw-onboarding-flow-in-ollama-launch|Improved reliability of the OpenClaw onboarding flow in ollama launch]]
+- Earlier: 2026-04-23 · GitHub Copilot CLI · [[Changes/GitHub Copilot CLI/2026-04-23-4-interface-experience-changes-in-v1-0-35|4 Interface Experience changes in v1.0.35]]
 - Later: 2026-04-24 · GitHub Copilot CLI · [[Changes/GitHub Copilot CLI/2026-04-24-subcommand-picker-shows-a-selection-indicator-next-to-the-highlighted-item|Subcommand picker shows a selection indicator (❯) next to the highlighted item]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: b873fb3bad83d6c42fd4540b6e0a5d452f6fbd3cc6c0c83e2ce3a0970d96440e
+machine_hash: 01eb13000db03274e25351afc01b3ceade49f87a5e2111922b6e4d962f9b5c11
 product: dify
 product_name: Dify
 record:
@@ -60,6 +60,8 @@ type: change
 # Mermaid front end rendering
 
 **Dify** · 2023-09-19 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://github.com/langgenius/dify/releases/tag/0.3.23) · from [[Releases/Dify/dify-2023-09-19-0-3-23-github-121733755-0e2f942d|Version 0.3.23]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,7 +88,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

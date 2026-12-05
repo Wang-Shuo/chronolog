@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 8070c96aeb0ac568d2d56aab41b6be6f17fdb63b66d699c78aef32df461ebb29
+machine_hash: b398a5806b892f5704c9a7989da15c44cb7fc22bcc87fbc50dd03dd4d9f2773e
 product: raycast
 product_name: Raycast
 record:
@@ -79,6 +79,8 @@ type: change
 # This release aims to fix a number of instability issues that you have experienced…
 
 **Raycast** · 2025-06-11 · [[Themes/safety-privacy|Safety and Privacy]] · [Official source](https://www.raycast.com/changelog/windows/0-23) · from [[Releases/Raycast/raycast-2025-06-11-windows-0-23-a5418986|Raycast windows 0.23]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -107,7 +109,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

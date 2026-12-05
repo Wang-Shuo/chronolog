@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 68ae794d00c0f222eadeef107029a77a3556966f5e1be2608f2b8ddc04df1c28
+machine_hash: e52b2c753493092b951bcacbed56f960869022fa5c277d5d53061384b49c91f1
 product: raycast
 product_name: Raycast
 record:
@@ -61,6 +61,8 @@ type: change
 # Sonoma ready
 
 **Raycast** · 2023-09-21 · [[Themes/interface-experience|Interface Experience]] · Launch · [Official source](https://www.raycast.com/changelog/macos-v1/1-59-0) · from [[Releases/Raycast/raycast-2023-09-21-macos-v1-1-59-0-9c8e24fb|Raycast macos-v1 1.59.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -73,7 +75,7 @@ type: change
 ## Also in this release
 
 - [[Changes/Raycast/2023-09-21-dynamic-placeholders-automatically-set-the-selection-in-the-right-place-when-ins|Dynamic Placeholders : Automatically set the selection in the right place…]] · Interface Experience
-- [[Changes/Raycast/2023-09-21-root-search-support-searching-apps-by-english-names-when-using-a-non-english-lan|Root Search: Support searching apps by English names when using a non-English language]] · Apps and Integrations
+- [[Changes/Raycast/2023-09-21-root-search-support-searching-apps-by-english-names-when-using-a-non-english-lan|Root Search: Support searching apps by English names when using a non-English language]] · Interface Experience
 - [[Changes/Raycast/2023-09-21-my-schedule-icon-is-now-dynamically-showing-the-current-date|My Schedule: Icon is now dynamically showing the current date]] · Automation and Scheduling
 - [[Changes/Raycast/2023-09-21-scheduled-exports-pro|Scheduled Exports (Pro)]] · Automation and Scheduling
 - [[Changes/Raycast/2023-09-21-3-other-changes-in-raycast-macos-v1-1-59-0|3 other changes in Raycast macos-v1 1.59.0]] · Other changes
@@ -89,7 +91,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

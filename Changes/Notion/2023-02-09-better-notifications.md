@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: fefadff01f1be7bbfdf6a7387e432a99a0f52ba26b573562032dc6537d79111b
+machine_hash: 5a0bbf7c04549a3cd7ba80a4ff2e0b56048c06cac2d76dc032df7a38e73f1807
 product: notion
 product_name: Notion
 record:
@@ -62,6 +62,8 @@ type: change
 # Better notifications
 
 **Notion** · 2023-02-09 · [[Themes/editor-experience|Editor Experience]] · [Official source](https://www.notion.com/releases/2023-02-09) · from [[Releases/Notion/notion-2023-02-09-https-www-notion-com-releases-2023-02-09-cab04881|Notion 2.20, now with page and workspace analytics]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -91,7 +93,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

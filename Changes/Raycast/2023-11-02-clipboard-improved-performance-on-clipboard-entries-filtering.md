@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 6ac2ac8dc8350498c87c93aeebb483746a2f4cd6080d268395bf2afb4ff92779
+machine_hash: f22a9b1df6771fd65c5c834c20b8f8d96ad57ad8068871ae13d2ce848e6a0f6c
 product: raycast
 product_name: Raycast
 record:
@@ -41,8 +41,8 @@ record:
   title: 'Clipboard: Improved performance on clipboard entries filtering'
   type: change
 related_changes:
-- '[[Changes/Descript/2023-10-17-a-major-advancement-in-speed-quality-of-ai-speech|A
-  major advancement in speed & quality of AI speech]]'
+- '[[Changes/Ollama/2023-10-13-improved-gpu-allocation-for-older-gpus-to-fix-out-of-memory-errors|Improved
+  GPU allocation for older GPUs to fix "out of memory" errors]]'
 - '[[Changes/Ollama/2023-10-20-ollama-run-will-now-show-more-descriptive-errors-when-encountering-runtime-issue|ollama
   run will now show more descriptive errors when encountering runtime issues…]]'
 - '[[Changes/Ollama/2023-10-27-2-reliability-and-performance-changes-in-v0-1-6|2 Reliability
@@ -58,6 +58,8 @@ type: change
 # Clipboard: Improved performance on clipboard entries filtering
 
 **Raycast** · 2023-11-02 · [[Themes/reliability-performance|Reliability and Performance]] · [Official source](https://www.raycast.com/changelog/macos-v1/1-61-0) · from [[Releases/Raycast/raycast-2023-11-02-macos-v1-1-61-0-a7c7de6f|Raycast macos-v1 1.61.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -70,7 +72,7 @@ type: change
 ## Also in this release
 
 - [[Changes/Raycast/2023-11-02-shortcuts-improvements|Shortcuts Improvements]] · Apps and Integrations
-- [[Changes/Raycast/2023-11-02-smarter-quick-ai|Smarter Quick AI]] · Editor Experience
+- [[Changes/Raycast/2023-11-02-smarter-quick-ai|Smarter Quick AI]] · Interface Experience
 - [[Changes/Raycast/2023-11-02-4-other-changes-in-raycast-macos-v1-1-61-0|4 other changes in Raycast macos-v1 1.61.0]] · Other changes
 <!-- chronolog:end -->
 
@@ -84,7 +86,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

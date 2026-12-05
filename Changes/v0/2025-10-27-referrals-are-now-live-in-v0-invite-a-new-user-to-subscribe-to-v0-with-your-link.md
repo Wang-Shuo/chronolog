@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: pricing
-machine_hash: f1076117b944e5e0e81f3809d8df3e0847f87de370104414a1fbc3ebfc01b7ee
+machine_hash: 77ccac2c4f56a748abda571e4cfe1971e3a1cbbb9ce3a3d0df821d7958f9765d
 product: v0
 product_name: v0
 record:
@@ -62,6 +62,8 @@ type: change
 # Referrals Program
 
 **v0** · 2025-10-27 · [[Themes/pricing-model|Pricing Model]] · Pricing · [Official source](https://v0.app/changelog#2025-10-27-referrals-program) · from [[Releases/v0/v0-2025-10-27-2025-10-27-referrals-program-42d814cf|Referrals Program]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -84,7 +86,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

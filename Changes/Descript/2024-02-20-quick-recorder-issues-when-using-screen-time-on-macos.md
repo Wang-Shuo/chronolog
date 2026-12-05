@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: c9f353c3f644c8d2a618c88d64895e9d235c4cb1db8c49d04b95f05181ef2d3f
+machine_hash: 1941e38bd0c9b7be968259abc301853ca247dd5720a9b9392162e9c3b4636289
 product: descript
 product_name: Descript
 record:
@@ -48,10 +48,10 @@ record:
   title: Quick Recorder issues when using Screen Time on MacOS
   type: change
 related_changes:
+- '[[Changes/Superwhisper/2023-12-14-minimum-system-version-is-now-macos-13|Minimum
+  system version is now macOS 13]]'
 - '[[Changes/Aider/2024-01-04-prevent-false-auto-commits-on-windows-by-ctoth|Prevent
   false auto-commits on Windows, by @ctoth]]'
-- '[[Changes/Descript/2024-02-05-quick-recorder-gets-a-major-upgrade-on-macos|Quick
-  Recorder gets a major upgrade on MacOS]]'
 - '[[Changes/Ollama/2024-02-14-ollama-on-windows-is-now-available-in-preview|Ollama
   on Windows is now available in preview]]'
 source_release: '[[Releases/Descript/descript-2024-02-20-65d4eab1ad5d54d52ed3c0fa-c2fa414f|descript-2024-02-20-65d4eab1ad5d54d52ed3c0fa-c2fa414f]]'
@@ -65,6 +65,8 @@ type: change
 # Quick Recorder issues when using Screen Time on MacOS
 
 **Descript** · 2024-02-20 · [[Themes/mobile-desktop|Mobile and Desktop]] · Launch · [Official source](https://feedback.descript.com/changelog/release-version-83) · from [[Releases/Descript/descript-2024-02-20-65d4eab1ad5d54d52ed3c0fa-c2fa414f|Release Version 83]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -91,7 +93,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

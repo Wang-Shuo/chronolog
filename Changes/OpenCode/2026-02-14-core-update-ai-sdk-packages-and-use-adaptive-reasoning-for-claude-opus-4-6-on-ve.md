@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: afd541a882ad9ff89b793bdb4c61e72132b3cd96df8ddaac1844f27bb7559542
+machine_hash: d20c9e592bee0f18773e32e68ec9582d41b5280f87d91007dfa4ebb73f5e1a11
 product: opencode
 product_name: OpenCode
 record:
@@ -60,6 +60,8 @@ type: change
 # Core Update AI SDK packages and use adaptive reasoning for Claude Opus 4.6…
 
 **OpenCode** · 2026-02-14 · [[Themes/model-support|Model Support]] · [Official source](https://opencode.ai/changelog/v1.2.0) · from [[Releases/OpenCode/opencode-2026-02-14-v1-2-0-11b2ee7c|v1.2.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,7 +89,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

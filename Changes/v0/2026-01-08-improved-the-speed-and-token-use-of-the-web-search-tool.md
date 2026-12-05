@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 06b6e4f8b5f7092dcd9ea254bd9d091c076f5ac1654881a5dae239eb58a90fa9
+machine_hash: 6e7ffa3863116b40c74b495c2696413882d882f2131ca064b83587504ea1c45c
 product: v0
 product_name: v0
 record:
@@ -68,6 +68,8 @@ type: change
 # Improved the speed and token use of the Web Search tool
 
 **v0** · 2026-01-08 · [[Themes/search-browsing|Search and Browsing]] · [Official source](https://v0.app/changelog#2026-01-08-bug-fixes) · from [[Releases/v0/v0-2026-01-08-2026-01-08-bug-fixes-965907a3|Bug fixes and improvements for Jan 8th]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -94,7 +96,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-05-28 · Descript · [[Changes/Descript/2020-05-28-added-ability-to-batch-delete-ignore-search-results|Added ability to batch delete/ignore search results]]
+- Earliest classified record in the tracked set (unreviewed): 2020-05-28 · Descript · [[Changes/Descript/2020-05-28-added-ability-to-batch-delete-ignore-search-results|Added ability to batch delete/ignore search results]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

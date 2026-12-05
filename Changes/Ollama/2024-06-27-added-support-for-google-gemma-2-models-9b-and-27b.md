@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: f4c3f7af7a23764ed525660c28905b256d46bb02c57de153b5ff0b78d758f76a
+machine_hash: c6fadc8ffb83903d0702c26e9461e36d00f58428d9d828a55d26ab5aec9c38b9
 product: ollama
 product_name: Ollama
 record:
@@ -60,6 +60,8 @@ type: change
 # Added support for Google Gemma 2 models (9B and 27B)
 
 **Ollama** · 2024-06-27 · [[Themes/model-support|Model Support]] · [Official source](https://github.com/ollama/ollama/releases/tag/v0.1.47) · from [[Releases/Ollama/ollama-2024-06-27-v0-1-47-github-162695424-8a7142b7|v0.1.47]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -72,7 +74,6 @@ type: change
 ## Also in this release
 
 - [[Changes/Ollama/2024-06-27-a-special-thank-you-to-the-google-cloud-and-deepmind-team-members-for-gemma-2-su|A special thank you to the Google Cloud and DeepMind team members for Gemma 2 support]] · Collaboration
-- [[Changes/Ollama/2024-06-27-ollama-gemma-2-illustration-https-github-com-ollama-ollama-assets-3325447-3dc55e|!Ollama Gemma 2…]] · Other changes
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
@@ -85,7 +86,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

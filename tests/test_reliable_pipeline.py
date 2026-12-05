@@ -61,6 +61,46 @@ def cards(vault):
     return [frontmatter.load(p) for p in (vault / "Changes").rglob("*.md")]
 
 
+def test_archive_refresh_repairs_old_semantics_without_fetching_or_losing_evidence(vault, monkeypatch):
+    from _scripts import extract
+    body = ('- Added maximum-memory controls for local models.\n'
+            '<summary><strong>Improvements: accessibility and operations</strong></summary>')
+    # Model the old published state, not a fresh extraction that already has the fix.
+    with monkeypatch.context() as legacy:
+        legacy.setattr(pipeline, 'repair_semantics', lambda records, themes, reviews: (records, []))
+        legacy.setattr(extract, 'non_event_markup', lambda text: False)
+        legacy.setattr(extract, 'semantic_preclassification_override',
+                       lambda text, themes, product=None: 'memory' if 'maximum-memory' in text else None)
+        run(vault, 'legacy', collection([release(body=body)]))
+    paths = list((vault / 'Changes').rglob('*.md'))
+    original = {frontmatter.load(path)['card_id']: (path, frontmatter.load(path)['record']) for path in paths}
+    assert len(original) == 2
+    ram_id = next(key for key, (_, card) in original.items() if card['theme'] == 'memory')
+    ram_path, ram_record = original[ram_id]
+    ram_path.write_text(ram_path.read_text() + '\n\nReader note: keep this context.\n')
+    coverage = frontmatter.load(vault / 'Products/Cursor.md')['coverage']
+    monkeypatch.setattr(pipeline, 'collect_live', lambda *a, **k: pytest.fail('refresh fetched the network'))
+    result = pipeline.run_pipeline(vault, 'refresh', refresh=True, today=DAY)
+    assert result['input_kind'] == 'archive-refresh'
+    assert len(result['semantic_changes']) == 2
+    current = frontmatter.load(ram_path)
+    assert current['theme'] == 'reliability-performance'
+    assert current['record']['evidence'] == ram_record['evidence']
+    assert 'Reader note: keep this context.' in current.content
+    assert frontmatter.load(vault / 'Products/Cursor.md')['coverage'] == coverage
+    assert 'No tracked changes yet.' in (vault / 'Themes/memory.md').read_text()
+    assert sum(c.get('superseded') is True for c in cards(vault)) == 1
+    assert result['round1']['failed'] == 0
+    second = pipeline.run_pipeline(vault, 'refresh-again', refresh=True, today=DAY)
+    assert second['status'] == 'no-change' and second['semantic_changes'] == []
+
+
+def test_archive_refresh_rejects_collection_and_reconciliation_options(vault):
+    for kwargs in ({'reconcile': True}, {'fixture': True}, {'collection': collection([release()])}):
+        with pytest.raises(ValueError, match='archive refresh cannot be combined'):
+            pipeline.run_pipeline(vault, 'invalid-refresh', refresh=True, **kwargs)
+
+
 def test_a1_full_then_incremental_uses_markdown_without_previous_run_json(vault):
     old, recent = release(date="2025-01-01"), release()
     full = collection([old, recent, release("chatgpt")])

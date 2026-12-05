@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 38c40ffd631f5009093639919eb1166ebd29619f76ce33bc905237cd2f1e1903
+machine_hash: 971112942f7450e1bb5430e4e4ce99e003f09787ef2f0dfa246c1c11fa0498de
 product: github-copilot-cli
 product_name: GitHub Copilot CLI
 record:
@@ -44,7 +44,7 @@ record:
   title: Azure OpenAI BYOK defaults to the GA versionless v1 route when no API version…
   type: change
 related_changes:
-- '[[Changes/ElevenLabs/2026-04-07-sdk-releases|SDK Releases]]'
+- '[[Changes/ElevenLabs/2026-04-07-python-sdk|Python SDK]]'
 - '[[Changes/ElevenLabs/2026-04-07-javascript-sdk|JavaScript SDK]]'
 - '[[Changes/GitHub Copilot CLI/2026-04-07-2-apps-and-integrations-changes-in-v1-0-21|2
   Apps and Integrations changes in v1.0.21]]'
@@ -59,6 +59,8 @@ type: change
 # Azure OpenAI BYOK defaults to the GA versionless v1 route when no API version…
 
 **GitHub Copilot CLI** · 2026-04-07 · [[Themes/apps-integrations|Apps and Integrations]] · [Official source](https://github.com/github/copilot-cli/releases/tag/v1.0.20) · from [[Releases/GitHub Copilot CLI/github-copilot-cli-2026-04-07-v1-0-20-github-306069199-98f9e272|1.0.20]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -79,13 +81,13 @@ type: change
 ## Nearby in Apps and Integrations
 
 - Earlier: 2026-04-07 · GitHub Copilot CLI · [[Changes/GitHub Copilot CLI/2026-04-07-2-apps-and-integrations-changes-in-v1-0-21|2 Apps and Integrations changes in v1.0.21]]
-- Later: 2026-04-08 · Cursor · [[Changes/Cursor/2026-04-08-give-bugbot-access-to-mcp-servers-for-additional-context-during-code-reviews-on|Bugbot MCP Support]]
+- Later: 2026-04-07 · Microsoft 365 Copilot · [[Changes/Microsoft 365 Copilot/2026-04-07-microsoft-365-copilot-chat-available-in-teams-chats-channels-and-meetings-window|Microsoft 365 Copilot Chat available in Teams chats, channels, and meetings…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

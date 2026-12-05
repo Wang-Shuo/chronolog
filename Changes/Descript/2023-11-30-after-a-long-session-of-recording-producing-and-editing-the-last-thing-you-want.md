@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 1750a4c73d896f0d2f6391590cf4de1083f377571cbadcf559330412e00a9a54
+machine_hash: 7132f5352937f1819b16d119293664d2509795fa91c09ec2a6f9abfa2eb7ff87
 product: descript
 product_name: Descript
 record:
@@ -83,6 +83,8 @@ type: change
 # New AI Action: Find Good Clips
 
 **Descript** · 2023-11-30 · [[Themes/multimodal|Multimodal Input]] · [Official source](https://feedback.descript.com/changelog/new-ai-action-find-good-clips) · from [[Releases/Descript/descript-2023-11-30-6568ccbe7ece8b4ef3dbc42e-85433d79|New AI Action: Find Good Clips]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -121,7 +123,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

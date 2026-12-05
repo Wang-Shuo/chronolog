@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: f75cb6a6d6869c4899725d48f871d5a2da9a73adde941b092824ff5f3ff7ab5e
+machine_hash: f4c1346d86123da71604aaefd48d1de326ecab233b1bd188cca85c9fa1868a05
 product: dify
 product_name: Dify
 record:
@@ -44,8 +44,7 @@ record:
   title: add dify-sandbox health check in docker-compose.yaml (#8121)
   type: change
 related_changes:
-- '[[Changes/Gemini/2024-08-29-added-data-protection-for-google-workspace-for-education-users|Added
-  data protection for Google Workspace for Education users]]'
+- '[[Changes/Devin/2024-09-03-enterprise-vpc-deployment|Enterprise VPC Deployment]]'
 - '[[Changes/Dify/2024-09-03-4-safety-and-privacy-changes-in-0-7-3|4 Safety and Privacy
   changes in 0.7.3]]'
 - "[[Changes/Open WebUI/2024-09-04-dependency-updates-updated-several-backend-dependencies-like-aiohttp-authlib-duc|\U0001F6A7
@@ -61,6 +60,8 @@ type: change
 # add dify-sandbox health check in docker-compose.yaml (#8121)
 
 **Dify** · 2024-09-10 · [[Themes/safety-privacy|Safety and Privacy]] · [Official source](https://github.com/langgenius/dify/releases/tag/0.8.0) · from [[Releases/Dify/dify-2024-09-10-0-8-0-github-174308904-2a45a31c|v0.8.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -92,7 +93,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

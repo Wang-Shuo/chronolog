@@ -1,0 +1,1836 @@
+{
+  "method": "Previously inspected diagnostic samples. Rule changes used these examples; neither the rule results nor editorial corrections are an independent accuracy estimate. The second sample deliberately overrepresents the five risky themes.",
+  "samples": [
+    {
+      "sample": "round5-sample.json",
+      "total": 45,
+      "cases": [
+        {
+          "card_id": "aider-2023-08-02-0cc9fc",
+          "product": "aider",
+          "date": "2023-08-02",
+          "source_type": "github_releases",
+          "original_theme": "context-window",
+          "rule_prediction_after_diagnostic_fixes": "context-window",
+          "expected": "context-window",
+          "title": "Automatically summarize chat history to avoid exhausting context window",
+          "evidence": [
+            {
+              "quote": "Automatically summarize chat history to avoid exhausting context window.",
+              "source_release": "https://github.com/Aider-AI/aider/releases/tag/v0.11.0"
+            }
+          ],
+          "rationale": "Summarization prevents exhaustion of the context window."
+        },
+        {
+          "card_id": "anythingllm-2025-06-10-1b7322",
+          "product": "anythingllm",
+          "date": "2025-06-10",
+          "source_type": "github_releases",
+          "original_theme": "context-window",
+          "rule_prediction_after_diagnostic_fixes": "context-window",
+          "expected": "context-window",
+          "title": "Automatic Context window detection",
+          "evidence": [
+            {
+              "quote": "Automatic Context window detection by @timothycarambat in https://github.com/Mintplex-Labs/anything-llm/pull/3817",
+              "source_release": "https://github.com/Mintplex-Labs/anything-llm/releases/tag/v1.8.2"
+            }
+          ],
+          "rationale": "The change detects context-window capacity."
+        },
+        {
+          "card_id": "chatgpt-2026-07-23-b62f3b",
+          "product": "chatgpt",
+          "date": "2026-07-23",
+          "source_type": "chatgpt_changelog",
+          "original_theme": "file-data",
+          "rule_prediction_after_diagnostic_fixes": "file-data",
+          "expected": "file-data",
+          "title": "We’re starting to roll out a new health experience in ChatGPT",
+          "evidence": [
+            {
+              "quote": "We’re starting to roll out a new health experience in ChatGPT. Logged-in Free, Go, Plus, and Pro users in the United States who are 18 or older can securely connect supported health records and Apple Health data, see a dashboard of their health information, and ask questions grounded in their personal health context.",
+              "source_release": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes#health-in-chatgpt"
+            },
+            {
+              "quote": "Available on web and iOS, Health lets you view lab results, medications, activity, sleep, and other health information in one place. You can ask questions directly in ChatGPT or use the Health tab to explore trends, prepare for appointments, understand test results, track wellness goals, and think through questions to discuss with a healthcare professional. The experience builds on feedback from early testers and gives you control over what you connect and when ChatGPT can use it.",
+              "source_release": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes#health-in-chatgpt"
+            }
+          ],
+          "rationale": "The main capability brings health records and data into the assistant."
+        },
+        {
+          "card_id": "claude-2025-12-18-67c40a",
+          "product": "claude",
+          "date": "2025-12-18",
+          "source_type": "claude_changelog",
+          "original_theme": "agent-mode",
+          "rule_prediction_after_diagnostic_fixes": "apps-integrations",
+          "expected": "apps-integrations",
+          "title": "Skills for organizations, partners, and the ecosystem",
+          "evidence": [
+            {
+              "quote": "In October, we introduced skills—a way to teach Claude repeatable workflows tailored to how you work. Skills are now easier to deploy, discover, and build with organization-wide management for Team and Enterprise plans , a directory of partner-built skills, and an open standard ( Agent Skills ) so skills work across AI platforms.",
+              "source_release": "https://support.claude.com/en/articles/12138966-release-notes#h_7556dc943a"
+            }
+          ],
+          "rationale": "This extends skill distribution, deployment and interoperability rather than announcing execution autonomy."
+        },
+        {
+          "card_id": "claude-code-2026-09-17-a922c8",
+          "product": "claude-code",
+          "date": "2026-09-17",
+          "source_type": "github_releases",
+          "original_theme": "model-support",
+          "rule_prediction_after_diagnostic_fixes": "interface-experience",
+          "expected": "interface-experience",
+          "title": "Added a send-now key (ctrl+enter, or ctrl+x ctrl+s) that interrupts the current turn…",
+          "evidence": [
+            {
+              "quote": "Added a send-now key (ctrl+enter, or ctrl+x ctrl+s) that interrupts the current turn and sends all queued messages at once; sent and queued messages show in gray until the model receives them",
+              "source_release": "https://github.com/anthropics/claude-code/releases/tag/v2.1.275"
+            }
+          ],
+          "rationale": "The send-now key and queued-message colors change input interaction."
+        },
+        {
+          "card_id": "cline-2025-10-08-283efa",
+          "product": "cline",
+          "date": "2025-10-08",
+          "source_type": "github_releases",
+          "original_theme": "apps-integrations",
+          "rule_prediction_after_diagnostic_fixes": "apps-integrations",
+          "expected": "apps-integrations",
+          "title": "Move MCP marketplace catalog from global state to disk cache",
+          "evidence": [
+            {
+              "quote": "Move MCP marketplace catalog from global state to disk cache by @celestial-vault in https://github.com/cline/cline/pull/5835",
+              "source_release": "https://github.com/cline/cline/releases/tag/v3.32.7"
+            }
+          ],
+          "rationale": "The MCP marketplace catalog cache supports the existing integration."
+        },
+        {
+          "card_id": "codex-cli-2026-10-27-4a08f0",
+          "product": "codex-cli",
+          "date": "2026-10-27",
+          "source_type": "github_releases",
+          "original_theme": "interface-experience",
+          "rule_prediction_after_diagnostic_fixes": "interface-experience",
+          "expected": "interface-experience",
+          "title": "Added a repository filter to the session picker and directory grouping to the agent…",
+          "evidence": [
+            {
+              "quote": "Added a repository filter to the session picker and directory grouping to the agent command center, making it easier to navigate sessions across linked worktrees. (#56308)",
+              "source_release": "https://github.com/openai/codex/releases/tag/rust-v0.165.0"
+            }
+          ],
+          "rationale": "Repository filters and directory groups change the session picker."
+        },
+        {
+          "card_id": "cursor-2025-04-15-493a9c",
+          "product": "cursor",
+          "date": "2025-04-15",
+          "source_type": "cursor_changelog",
+          "original_theme": "model-support",
+          "rule_prediction_after_diagnostic_fixes": "model-support",
+          "expected": "model-support",
+          "title": "New models",
+          "evidence": [
+            {
+              "quote": "We’ve recently added many more models you can use. Try out Gemini 2.5 Pro, Gemini 2.5 Flash, Grok 3, Grok 3 Mini, GPT-4.1, o3 and o4-mini from model settings.",
+              "source_release": "https://cursor.com/changelog/0-49"
+            }
+          ],
+          "rationale": "The excerpt explicitly announces additional selectable models."
+        },
+        {
+          "card_id": "deepseek-api-2026-07-31-e75da7",
+          "product": "deepseek-api",
+          "date": "2026-07-31",
+          "source_type": "deepseek_changelog",
+          "original_theme": "model-support",
+          "rule_prediction_after_diagnostic_fixes": "model-support",
+          "expected": "model-support",
+          "title": "DeepSeek-V4-Flash Update",
+          "evidence": [
+            {
+              "quote": "The official release of the DeepSeek-V4-Flash API is now in public beta. The API calling method remains unchanged — simply set the model name to deepseek-v4-flash to use the latest version.",
+              "source_release": "https://api-docs.deepseek.com/updates/#date-2026-07-31"
+            },
+            {
+              "quote": "Terminal Bench 2.1: 82.7",
+              "source_release": "https://api-docs.deepseek.com/updates/#date-2026-07-31"
+            },
+            {
+              "quote": "NL2Repo: 54.2",
+              "source_release": "https://api-docs.deepseek.com/updates/#date-2026-07-31"
+            },
+            {
+              "quote": "Cybergym: 76.7",
+              "source_release": "https://api-docs.deepseek.com/updates/#date-2026-07-31"
+            },
+            {
+              "quote": "DeepSWE: 54.4",
+              "source_release": "https://api-docs.deepseek.com/updates/#date-2026-07-31"
+            },
+            {
+              "quote": "Toolathlon verified: 70.3",
+              "source_release": "https://api-docs.deepseek.com/updates/#date-2026-07-31"
+            },
+            {
+              "quote": "Agent Last Exam: 25.2",
+              "source_release": "https://api-docs.deepseek.com/updates/#date-2026-07-31"
+            },
+            {
+              "quote": "Automation Bench (Public): 25.1",
+              "source_release": "https://api-docs.deepseek.com/updates/#date-2026-07-31"
+            },
+            {
+              "quote": "DSBench-FullStack: 68.7",
+              "source_release": "https://api-docs.deepseek.com/updates/#date-2026-07-31"
+            },
+            {
+              "quote": "DSBench-Hard: 59.6",
+              "source_release": "https://api-docs.deepseek.com/updates/#date-2026-07-31"
+            },
+            {
+              "quote": "Note 1: For the Code Agent tasks in the public benchmark sets, the official DeepSeek-V4-Flash was tested using the DeepSeek Harness minimal mode (to be released soon) as the framework, with the max effort level, topp=0.95, and temperature=1.0 Note 2: DSBench-FullStack is an internal full-stack development test set, and DSBench-Hard is an internal Coding Agent hard-problem test set",
+              "source_release": "https://api-docs.deepseek.com/updates/#date-2026-07-31"
+            }
+          ],
+          "rationale": "A named model API becomes available; benchmarks describe that model."
+        },
+        {
+          "card_id": "descript-2025-01-07-2c99ee",
+          "product": "descript",
+          "date": "2025-01-07",
+          "source_type": "canny_changelog",
+          "original_theme": "editor-experience",
+          "rule_prediction_after_diagnostic_fixes": "editor-experience",
+          "expected": "editor-experience",
+          "title": "Editor updates",
+          "evidence": [
+            {
+              "quote": "Audio sliders are now represented by a percentage (%) value rather than a dB (decibel) value by default. This should be clearer for users without a background in audio production. r → View → Show volume as decibels.",
+              "source_release": "https://feedback.descript.com/changelog/release-version-105"
+            },
+            {
+              "quote": "For users who prefer a decibel meter, you can toggle that on under the in-project app menu in the upper left corner.",
+              "source_release": "https://feedback.descript.com/changelog/release-version-105"
+            },
+            {
+              "quote": "The forward and back buttons in the [playback control](https://help.descript.com/hc/en-us/articles/10164534109837-Playback-and-navigation) panel will now navigate between scenes, rather than skipping between Markers.",
+              "source_release": "https://feedback.descript.com/changelog/release-version-105"
+            },
+            {
+              "quote": "The option to *Apply properties to all scenes* has been removed from the 3 dot menu on the layer and [scene](https://help.descript.com/hc/en-us/articles/10248991554957-Scene-properties) panel in favor of the more obvious top bar Current Scene / All Scenes button on both the canvas and layer panel.",
+              "source_release": "https://feedback.descript.com/changelog/release-version-105"
+            }
+          ],
+          "rationale": "Audio sliders, scene navigation and property controls change the editor."
+        },
+        {
+          "card_id": "devin-2026-09-11-220737",
+          "product": "devin",
+          "date": "2026-09-11",
+          "source_type": "devin_changelog",
+          "original_theme": "automation-scheduling",
+          "rule_prediction_after_diagnostic_fixes": "automation-scheduling",
+          "expected": "automation-scheduling",
+          "title": "PagerDuty Integration for Oncall and Automations",
+          "evidence": [
+            {
+              "quote": "Connect PagerDuty to Devin to trigger automations on incident events (triggered, acknowledged, resolved, and updated) and to let Devin act as an oncall responder that triages PagerDuty incidents and posts its investigation as incident notes.",
+              "source_release": "https://docs.devin.ai/release-notes/2026"
+            }
+          ],
+          "rationale": "Incident events trigger scheduled/automated responder workflows."
+        },
+        {
+          "card_id": "dify-2024-09-30-1730be",
+          "product": "dify",
+          "date": "2024-09-30",
+          "source_type": "github_releases",
+          "original_theme": "accessibility-localization",
+          "rule_prediction_after_diagnostic_fixes": "accessibility-localization",
+          "expected": "accessibility-localization",
+          "title": "Added English versions for customizable model scale documentation to broaden…",
+          "evidence": [
+            {
+              "quote": "Added English versions for customizable model scale documentation to broaden accessibility (@hwzhuhao in #8871).",
+              "source_release": "https://github.com/langgenius/dify/releases/tag/0.9.0"
+            }
+          ],
+          "rationale": "English documentation expands language availability."
+        },
+        {
+          "card_id": "elevenlabs-2025-06-23-5686e6",
+          "product": "elevenlabs",
+          "date": "2025-06-23",
+          "source_type": "elevenlabs_changelog",
+          "original_theme": "agent-mode",
+          "rule_prediction_after_diagnostic_fixes": "agent-mode",
+          "expected": "apps-integrations",
+          "title": "Tools migration",
+          "evidence": [
+            {
+              "quote": "**Agents Platform tools migration**: The way tools in Agents Platform are handled is being migrated, please see the guide here to understand [what's changing and how to migrate](https://elevenlabs.io/docs/eleven-agents/customization/tools/agent-tools-deprecation)",
+              "source_release": "https://elevenlabs.io/docs/changelog/2025/6/23"
+            }
+          ],
+          "rationale": "The announcement migrates the agent tool interface and links a migration guide."
+        },
+        {
+          "card_id": "gamma-2026-10-26-bd95c9",
+          "product": "gamma",
+          "date": "2026-10-26",
+          "source_type": "gamma_changelog",
+          "original_theme": "pricing-model",
+          "rule_prediction_after_diagnostic_fixes": "pricing-model",
+          "expected": "pricing-model",
+          "title": "Clearer credit balances",
+          "evidence": [
+            {
+              "quote": "Check your balance more easily from your home screen and Billing settings, with clearer credit information and an out-of-credits state. Learn how credits work.",
+              "source_release": "https://ideas.gamma.app/changelog/whats-new-in-gamma-septemberoctober-2026"
+            }
+          ],
+          "rationale": "The change clarifies credit balances and exhaustion state, not a price change."
+        },
+        {
+          "card_id": "gemini-2024-06-18-2579df",
+          "product": "gemini",
+          "date": "2024-06-18",
+          "source_type": "gemini_changelog",
+          "original_theme": "context-window",
+          "rule_prediction_after_diagnostic_fixes": "context-window",
+          "expected": "uncategorized",
+          "title": "Gemini Advanced features available in India",
+          "evidence": [
+            {
+              "quote": "What: We’re making more Gemini Advanced features available in India, including Google’s next-generation model, 1.5 Pro, together with exclusive capabilities such as the ability to upload your documents, analyze your data, and process significantly more information with a 1 million token context window.",
+              "source_release": "https://gemini.google/us/release-notes/?hl=en"
+            },
+            {
+              "quote": "Why: As we continue to build Gemini responsibly, we’re expanding access to more countries and languages.",
+              "source_release": "https://gemini.google/us/release-notes/?hl=en"
+            }
+          ],
+          "rationale": "The regional rollout bundles models, files and context capacity without a single primary capability."
+        },
+        {
+          "card_id": "gemini-cli-2025-12-02-47487a",
+          "product": "gemini-cli",
+          "date": "2025-12-02",
+          "source_type": "github_releases",
+          "original_theme": "safety-privacy",
+          "rule_prediction_after_diagnostic_fixes": "developer-workflow",
+          "expected": "developer-workflow",
+          "title": "Improve code coverage for cli/src/ui/privacy package",
+          "evidence": [
+            {
+              "quote": "Improve code coverage for cli/src/ui/privacy package by @megha1188 in https://github.com/google-gemini/gemini-cli/pull/13493",
+              "source_release": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.19.0"
+            }
+          ],
+          "rationale": "Test coverage for an internal package does not change its privacy policy."
+        },
+        {
+          "card_id": "github-copilot-cli-2025-10-01-b49906",
+          "product": "github-copilot-cli",
+          "date": "2025-10-01",
+          "source_type": "github_releases",
+          "original_theme": "interface-experience",
+          "rule_prediction_after_diagnostic_fixes": "interface-experience",
+          "expected": "interface-experience",
+          "title": "Added a scrollbar to the `@` file mentioning picker and increased the size…",
+          "evidence": [
+            {
+              "quote": "Added a scrollbar to the `@` file mentioning picker and increased the size of the active buffer to 10 items",
+              "source_release": "https://github.com/github/copilot-cli/releases/tag/v0.0.331"
+            }
+          ],
+          "rationale": "Scrollbar and picker size are interface behavior."
+        },
+        {
+          "card_id": "google-antigravity-2026-06-22-acc846",
+          "product": "google-antigravity",
+          "date": "2026-06-22",
+          "source_type": "antigravity_changelog",
+          "original_theme": "agent-mode",
+          "rule_prediction_after_diagnostic_fixes": "safety-privacy",
+          "expected": "safety-privacy",
+          "title": "New entries in the sensitive paths list",
+          "evidence": [
+            {
+              "quote": "New entries in the sensitive paths list: .vscode and .cache are now recognized as sensitive paths that require explicit user confirmation before the agent can access them in strict mode.",
+              "source_release": "https://antigravity.google/releases?tab=ide&version=2.1.1"
+            }
+          ],
+          "rationale": "Sensitive paths require explicit confirmation; this changes an access boundary."
+        },
+        {
+          "card_id": "granola-2025-05-14-993bda",
+          "product": "granola",
+          "date": "2025-05-14",
+          "source_type": "granola_changelog",
+          "original_theme": "collaboration",
+          "rule_prediction_after_diagnostic_fixes": "collaboration",
+          "expected": "collaboration",
+          "title": "Granola 2.0: A second brain for your team",
+          "evidence": [
+            {
+              "quote": "Introducing the next chapter for Granola: bringing all your team's conversations into one place, and unlocking them with AI",
+              "source_release": "https://www.granola.ai/blog/two-dot-zero"
+            }
+          ],
+          "rationale": "Shared team conversations are the main subject."
+        },
+        {
+          "card_id": "heygen-2026-02-11-98d6de",
+          "product": "heygen",
+          "date": "2026-02-11",
+          "source_type": "heygen_changelog",
+          "original_theme": "multimodal",
+          "rule_prediction_after_diagnostic_fixes": "skip",
+          "expected": "skip",
+          "title": "How it works: Open any video → tap Edit Styles → pick a template → post",
+          "evidence": [
+            {
+              "quote": "How it works: Open any video → tap Edit Styles → pick a template → post.",
+              "source_release": "https://heygen.noticeable.news/publications/introducing-edit-styles-for-heygen-mobile"
+            }
+          ],
+          "rationale": "An isolated How it works instruction is not an independent change."
+        },
+        {
+          "card_id": "kimi-code-2026-08-13-b4ed33",
+          "product": "kimi-code",
+          "date": "2026-08-13",
+          "source_type": "kimi_code_changelog",
+          "original_theme": "model-support",
+          "rule_prediction_after_diagnostic_fixes": "skip",
+          "expected": "skip",
+          "title": "Set `KIMI_CODE_EXPERIMENTAL_SECONDARY_MODEL=1`…",
+          "evidence": [
+            {
+              "quote": "Set `KIMI_CODE_EXPERIMENTAL_SECONDARY_MODEL=1` (or the master flag `KIMI_CODE_EXPERIMENTAL_FLAG=1`) before starting Kimi to enable it.",
+              "source_release": "https://github.com/MoonshotAI/kimi-code/blob/main/docs/en/release-notes/changelog.md"
+            }
+          ],
+          "rationale": "The environment-variable instruction does not identify the capability referred to as it."
+        },
+        {
+          "card_id": "krea-2026-06-03-ab7a97",
+          "product": "krea",
+          "date": "2026-06-03",
+          "source_type": "krea_changelog",
+          "original_theme": "interface-experience",
+          "rule_prediction_after_diagnostic_fixes": "model-support",
+          "expected": "model-support",
+          "title": "Ideogram v4.0 is now available in Krea",
+          "evidence": [
+            {
+              "quote": "Ideogram v4.0 is now available in Krea, with 2K native resolution, excellent text rendering, and support for JSON prompts.",
+              "source_release": "https://www.krea.ai/docs/changelog"
+            }
+          ],
+          "rationale": "The named Ideogram model becomes available."
+        },
+        {
+          "card_id": "lm-studio-2026-01-13-9f17ef",
+          "product": "lm-studio",
+          "date": "2026-01-13",
+          "source_type": "lmstudio_changelog",
+          "original_theme": "reliability-performance",
+          "rule_prediction_after_diagnostic_fixes": "reliability-performance",
+          "expected": "reliability-performance",
+          "title": "[Mac][M5] Enable auto-upgrade to MLX NAX engine to fix MLX model crashes and improve…",
+          "evidence": [
+            {
+              "quote": "[Mac][M5] Enable auto-upgrade to MLX NAX engine to fix MLX model crashes and improve performance",
+              "source_release": "https://lmstudio.ai/changelog/lmstudio/lmstudio-v0.3.38"
+            }
+          ],
+          "rationale": "Engine selection fixes crashes and improves runtime performance."
+        },
+        {
+          "card_id": "lovable-2026-01-16-03af7d",
+          "product": "lovable",
+          "date": "2026-01-16",
+          "source_type": "lovable_changelog",
+          "original_theme": "agent-mode",
+          "rule_prediction_after_diagnostic_fixes": "agent-mode",
+          "expected": "agent-mode",
+          "title": "Smarter agent capabilities",
+          "evidence": [
+            {
+              "quote": "The Lovable agent continues to get more capable and helpful:",
+              "source_release": "https://docs.lovable.dev/changelog"
+            },
+            {
+              "quote": "Generates videos when prompted",
+              "source_release": "https://docs.lovable.dev/changelog"
+            },
+            {
+              "quote": "Suggests publishing at the right moment and opens the publish menu",
+              "source_release": "https://docs.lovable.dev/changelog"
+            },
+            {
+              "quote": "Cleans up unused edge functions to keep projects tidy",
+              "source_release": "https://docs.lovable.dev/changelog"
+            },
+            {
+              "quote": "Tests authenticated edge functions while you’re logged in, improving reliability for features that require authentication",
+              "source_release": "https://docs.lovable.dev/changelog"
+            },
+            {
+              "quote": "Responds faster by selecting relevant information more efficiently during generation",
+              "source_release": "https://docs.lovable.dev/changelog"
+            },
+            {
+              "quote": "Understands TypeScript projects more deeply, with IDE-level code intelligence for types, references, and relationships",
+              "source_release": "https://docs.lovable.dev/changelog"
+            }
+          ],
+          "rationale": "The feature expands the agent execution toolkit across generation, cleanup and testing."
+        },
+        {
+          "card_id": "manus-2025-05-11-91b8e3",
+          "product": "manus",
+          "date": "2025-05-11",
+          "source_type": "manus_changelog",
+          "original_theme": "pricing-model",
+          "rule_prediction_after_diagnostic_fixes": "pricing-model",
+          "expected": "pricing-model",
+          "title": "One free daily task for all users (300 credits)",
+          "evidence": [
+            {
+              "quote": "One free daily task for all users (300 credits)",
+              "source_release": "https://www.manus.im/updates"
+            }
+          ],
+          "rationale": "One free task and 300 credits define an entitlement."
+        },
+        {
+          "card_id": "microsoft-365-copilot-2026-01-13-96909b",
+          "product": "microsoft-365-copilot",
+          "date": "2026-01-13",
+          "source_type": "m365_copilot_changelog",
+          "original_theme": "mobile-desktop",
+          "rule_prediction_after_diagnostic_fixes": "file-data",
+          "expected": "file-data",
+          "title": "Access all your Copilot-generated content in one library [Android, Windows, iOS…",
+          "evidence": [
+            {
+              "quote": "Use the new Library in the Microsoft 365 Copilot app to easily find and manage your Copilot-created images and pages.",
+              "source_release": "https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes#january-13-2026"
+            }
+          ],
+          "rationale": "The new library organizes generated images and pages; device names are availability context."
+        },
+        {
+          "card_id": "midjourney-2024-04-27-86010d",
+          "product": "midjourney",
+          "date": "2024-04-27",
+          "source_type": "midjourney_changelog",
+          "original_theme": "voice",
+          "rule_prediction_after_diagnostic_fixes": "collaboration",
+          "expected": "collaboration",
+          "title": "A few cool features in rooms",
+          "evidence": [
+            {
+              "quote": "It has text chat and voice chat",
+              "source_release": "https://updates.midjourney.com/rooms-are-open-to-the-1k-club/"
+            },
+            {
+              "quote": "Text is separated from images so creation doesn't affect chat",
+              "source_release": "https://updates.midjourney.com/rooms-are-open-to-the-1k-club/"
+            },
+            {
+              "quote": "You can make images together, see only your own, or view images that the room has liked (filter buttons on top)",
+              "source_release": "https://updates.midjourney.com/rooms-are-open-to-the-1k-club/"
+            },
+            {
+              "quote": "You can easily drag images into chat to talk about them",
+              "source_release": "https://updates.midjourney.com/rooms-are-open-to-the-1k-club/"
+            },
+            {
+              "quote": "You can resize the chat / image columns by hovering then dragging on the space in-between them",
+              "source_release": "https://updates.midjourney.com/rooms-are-open-to-the-1k-club/"
+            }
+          ],
+          "rationale": "Rooms enable people to chat and make images together."
+        },
+        {
+          "card_id": "notion-2021-05-13-dff8db",
+          "product": "notion",
+          "date": "2021-05-13",
+          "source_type": "notion_changelog",
+          "original_theme": "apps-integrations",
+          "rule_prediction_after_diagnostic_fixes": "apps-integrations",
+          "expected": "apps-integrations",
+          "title": "Typeform integration",
+          "evidence": [
+            {
+              "quote": "Share beautifully designed forms to collect data at scale, with responses that populate a Notion database! Match your database's properties to questions from your Typeform, then watch the answers update in real-time.",
+              "source_release": "https://www.notion.com/releases/2021-05-13"
+            },
+            {
+              "quote": "Add the Typeform integration to your workspace →",
+              "source_release": "https://www.notion.com/releases/2021-05-13"
+            }
+          ],
+          "rationale": "Typeform responses populate Notion databases through an integration."
+        },
+        {
+          "card_id": "ollama-2026-08-14-64947b",
+          "product": "ollama",
+          "date": "2026-08-14",
+          "source_type": "github_releases",
+          "original_theme": "agent-mode",
+          "rule_prediction_after_diagnostic_fixes": "model-support",
+          "expected": "model-support",
+          "title": "Ollama adds the support of [Qwen 3.8 27B](https://ollama.com/library/qwen3.8)",
+          "evidence": [
+            {
+              "quote": "This release adds the support of [Qwen 3.8 27B](https://ollama.com/library/qwen3.8). Qwen3.8 delivers substantial gains across coding, professional work, research, and long-horizon agentic tasks.",
+              "source_release": "https://github.com/ollama/ollama/releases/tag/v0.32.12"
+            }
+          ],
+          "rationale": "A named Qwen model is added; agentic tasks are its benchmark context."
+        },
+        {
+          "card_id": "open-webui-2025-09-09-3849b9",
+          "product": "open-webui",
+          "date": "2025-09-09",
+          "source_type": "github_releases",
+          "original_theme": "file-data",
+          "rule_prediction_after_diagnostic_fixes": "file-data",
+          "expected": "file-data",
+          "title": "📁 Unicode filename support is improved for external document loaders by properly…",
+          "evidence": [
+            {
+              "quote": "📁 Unicode filename support is improved for external document loaders by properly URL-encoding filenames in HTTP headers. [#17013](https://github.com/open-webui/open-webui/pull/17013), [#17000](https://github.com/open-webui/open-webui/issues/17000)",
+              "source_release": "https://github.com/open-webui/open-webui/releases/tag/v0.6.27"
+            }
+          ],
+          "rationale": "Filename encoding changes external document loading."
+        },
+        {
+          "card_id": "openclaw-2026-11-05-d8b733",
+          "product": "openclaw",
+          "date": "2026-11-05",
+          "source_type": "openclaw_changelog",
+          "original_theme": "collaboration",
+          "rule_prediction_after_diagnostic_fixes": "projects-workspaces",
+          "expected": "projects-workspaces",
+          "title": "Allows authorized native commands to restore archived source sessions, and reports…",
+          "evidence": [
+            {
+              "quote": "Allows authorized native commands to restore archived source sessions, and reports session sharing discovery failures.",
+              "source_release": "https://docs.openclaw.ai/releases/2026.11.1"
+            }
+          ],
+          "rationale": "Commands restore archived sessions; sharing failure reporting is related session behavior."
+        },
+        {
+          "card_id": "opencode-2026-01-14-a55487",
+          "product": "opencode",
+          "date": "2026-01-14",
+          "source_type": "opencode_changelog",
+          "original_theme": "agent-mode",
+          "rule_prediction_after_diagnostic_fixes": "agent-mode",
+          "expected": "agent-mode",
+          "title": "Do not allow agent to ask custom-less questions",
+          "evidence": [
+            {
+              "quote": "Do not allow agent to ask custom-less questions",
+              "source_release": "https://opencode.ai/changelog/v1.1.19"
+            }
+          ],
+          "rationale": "The restriction changes what questions an agent may ask during execution."
+        },
+        {
+          "card_id": "openhands-2025-05-12-054f17",
+          "product": "openhands",
+          "date": "2025-05-12",
+          "source_type": "github_releases",
+          "original_theme": "model-support",
+          "rule_prediction_after_diagnostic_fixes": "model-support",
+          "expected": "model-support",
+          "title": "Enabled prompt caching for claude-3.7-sonnet model through OpenRouter",
+          "evidence": [
+            {
+              "quote": "Enabled prompt caching for claude-3.7-sonnet model through OpenRouter by @Polly2014 in https://github.com/All-Hands-AI/OpenHands/pull/8426",
+              "source_release": "https://github.com/OpenHands/OpenHands/releases/tag/0.38.0"
+            }
+          ],
+          "rationale": "The change enables caching compatibility for a specific model and provider."
+        },
+        {
+          "card_id": "qoder-2026-11-05-2c9cc7",
+          "product": "qoder",
+          "date": "2026-11-05",
+          "source_type": "qoder_changelog",
+          "original_theme": "account-access",
+          "rule_prediction_after_diagnostic_fixes": "developer-workflow",
+          "expected": "developer-workflow",
+          "title": "**SSH and WSL**: Improves connection management and workspace creation, including…",
+          "evidence": [
+            {
+              "quote": "**SSH and WSL**: Improves connection management and workspace creation, including direct SSH host entry, authentication selection, and connection reassociation. Manually disconnecting pauses automatic reconnection while preserving workspaces and task records.",
+              "source_release": "https://changelog.qoder.com/app#0.5.5"
+            }
+          ],
+          "rationale": "SSH/WSL connection and workspace lifecycle are the main subject, with authentication as one option."
+        },
+        {
+          "card_id": "raycast-2026-04-07-cd8052",
+          "product": "raycast",
+          "date": "2026-04-07",
+          "source_type": "raycast_changelog",
+          "original_theme": "developer-workflow",
+          "rule_prediction_after_diagnostic_fixes": "uncategorized",
+          "expected": "uncategorized",
+          "title": "Calculator : New Calculator command",
+          "evidence": [
+            {
+              "quote": "Calculator : New Calculator command",
+              "source_release": "https://www.raycast.com/changelog/ios/1-2-10"
+            }
+          ],
+          "rationale": "A calculator launcher command is outside the current theme vocabulary."
+        },
+        {
+          "card_id": "recraft-2026-02-27-601c53",
+          "product": "recraft",
+          "date": "2026-02-27",
+          "source_type": "canny_changelog",
+          "original_theme": "pricing-model",
+          "rule_prediction_after_diagnostic_fixes": "pricing-model",
+          "expected": "pricing-model",
+          "title": "Cost per generation",
+          "evidence": [
+            {
+              "quote": "Nano Banana 2: 17 credits",
+              "source_release": "https://feedback.recraft.ai/changelog/new-model-nano-banana-2"
+            },
+            {
+              "quote": "Nano Banana 2 4K: 34 credits",
+              "source_release": "https://feedback.recraft.ai/changelog/new-model-nano-banana-2"
+            }
+          ],
+          "rationale": "The quoted numbers are credits charged per generation."
+        },
+        {
+          "card_id": "replit-2026-08-21-c863f5",
+          "product": "replit",
+          "date": "2026-08-21",
+          "source_type": "replit_changelog",
+          "original_theme": "enterprise-admin",
+          "rule_prediction_after_diagnostic_fixes": "enterprise-admin",
+          "expected": "enterprise-admin",
+          "title": "Control Agent models across Workspaces",
+          "evidence": [
+            {
+              "quote": "Enterprise account admins can set an account policy for each model provider, then choose which models are available in individual Workspaces. Use **Enable all**, **Enable selected**, or **Disabled** to match your organization's policy.",
+              "source_release": "https://docs.replit.com/updates/2026/08/21/changelog"
+            },
+            {
+              "quote": "Set provider policies and manage model access from Advanced settings.",
+              "source_release": "https://docs.replit.com/updates/2026/08/21/changelog"
+            }
+          ],
+          "rationale": "Organization admins control model availability across workspaces."
+        },
+        {
+          "card_id": "runway-2026-07-21-b49513",
+          "product": "runway",
+          "date": "2026-07-21",
+          "source_type": "runway_changelog",
+          "original_theme": "video-generation",
+          "rule_prediction_after_diagnostic_fixes": "model-support",
+          "expected": "model-support",
+          "title": "Seedance 2.0 Mini and Fast",
+          "evidence": [
+            {
+              "quote": "Two new lightweight Seedance 2.0 tiers are now available through Runway MCP. Seedance 2.0 Fast delivers quick 480p/720p turnaround with full text-to-video, image-to-video, audio, and keyframe support, while Seedance 2.0 Mini offers the cheapest and fastest option for rapid iteration, free in explore mode.",
+              "source_release": "https://runway.com/changelog"
+            }
+          ],
+          "rationale": "Two named model tiers become available; video is their output modality."
+        },
+        {
+          "card_id": "suno-2026-10-29-870a1c",
+          "product": "suno",
+          "date": "2026-10-29",
+          "source_type": "suno_changelog",
+          "original_theme": "interface-experience",
+          "rule_prediction_after_diagnostic_fixes": "interface-experience",
+          "expected": "interface-experience",
+          "title": "Clearer Clip Settings & Info Panel",
+          "evidence": [
+            {
+              "quote": "We heard from a lot of you that the Clip Settings in Studio 2.0 were hard to find and difficult to read, due to their small size. Now, Clip Settings are in a sidebar to the left of the waveform viewer. Double-click on a clip to access volume, pitch, loop, reverse and timestretching features, all from one clearer and more spacious panel.",
+              "source_release": "https://suno.com/release-notes/more-studio-updates-oct26"
+            },
+            {
+              "quote": "A clip’s lyrics, style tags, and stem separation can now be found in the new Clip Info panel, accessible from the \"Clip Info\" item in the audio clip right click menu, or the button at the bottom of the new Clip Settings sidebar.",
+              "source_release": "https://suno.com/release-notes/more-studio-updates-oct26"
+            }
+          ],
+          "rationale": "Clip controls and information move into clearer panels."
+        },
+        {
+          "card_id": "superwhisper-2026-07-27-ee79f0",
+          "product": "superwhisper",
+          "date": "2026-07-27",
+          "source_type": "superwhisper_changelog",
+          "original_theme": "voice",
+          "rule_prediction_after_diagnostic_fixes": "model-support",
+          "expected": "model-support",
+          "title": "New Cohere Transcribe voice model (on-device)",
+          "evidence": [
+            {
+              "quote": "New Cohere Transcribe voice model (on-device)",
+              "source_release": "https://superwhisper.com/changelog?platform=ios"
+            }
+          ],
+          "rationale": "The change announces a new selectable on-device transcription model."
+        },
+        {
+          "card_id": "synthesia-2026-05-05-5e6d41",
+          "product": "synthesia",
+          "date": "2026-05-05",
+          "source_type": "synthesia_changelog",
+          "original_theme": "collaboration",
+          "rule_prediction_after_diagnostic_fixes": "collaboration",
+          "expected": "collaboration",
+          "title": "Share avatar outfits and spaces",
+          "evidence": [
+            {
+              "quote": "Share customizable Avatar outfits and Spaces with your teammates—or your whole workspace.",
+              "source_release": "https://www.synthesia.io/updates/share-avatar-outfits-and-spaces"
+            }
+          ],
+          "rationale": "Avatar assets can be shared with teammates or a workspace."
+        },
+        {
+          "card_id": "v0-2026-10-16-655a98",
+          "product": "v0",
+          "date": "2026-10-16",
+          "source_type": "v0_changelog",
+          "original_theme": "pricing-model",
+          "rule_prediction_after_diagnostic_fixes": "pricing-model",
+          "expected": "pricing-model",
+          "title": "Members with a scheduled-ending or cancelled Premium subscription keep…",
+          "evidence": [
+            {
+              "quote": "Members with a scheduled-ending or cancelled Premium subscription keep their remaining paid access through the Plus migration instead of moving to the free plan.",
+              "source_release": "https://v0.app/changelog#2026-10-16"
+            }
+          ],
+          "rationale": "Paid access is preserved through a subscription migration."
+        },
+        {
+          "card_id": "windsurf-2026-05-06-2d8d58",
+          "product": "windsurf",
+          "date": "2026-05-06",
+          "source_type": "windsurf_changelog",
+          "original_theme": "agent-mode",
+          "rule_prediction_after_diagnostic_fixes": "reliability-performance",
+          "expected": "reliability-performance",
+          "title": "Improved reliability of Devin Local agent",
+          "evidence": [
+            {
+              "quote": "Improved reliability of Devin Local agent",
+              "source_release": "https://docs.devin.ai/desktop/changelog#v2-2-17"
+            }
+          ],
+          "rationale": "Only improved reliability is announced; agent identifies the affected component."
+        },
+        {
+          "card_id": "wispr-flow-2026-06-24-b18eb7",
+          "product": "wispr-flow",
+          "date": "2026-06-24",
+          "source_type": "wispr_flow_changelog",
+          "original_theme": "mobile-desktop",
+          "rule_prediction_after_diagnostic_fixes": "voice",
+          "expected": "voice",
+          "title": "Let Flow pick the right microphone automatically (Desktop)",
+          "evidence": [
+            {
+              "quote": "Rank your microphones once and Flow uses your top available one without you switching manually. Plug in a headset and Flow picks it up; unplug it mid-dictation and Flow falls back to your next-ranked mic without interrupting you. Find it: Settings > General > Microphone",
+              "source_release": "https://wisprflow.ai/whats-new#june-24-2026"
+            }
+          ],
+          "rationale": "Microphone priority and fallback preserve dictation."
+        },
+        {
+          "card_id": "zai-api-2026-08-18-ec41dc",
+          "product": "zai-api",
+          "date": "2026-08-18",
+          "source_type": "zai_changelog",
+          "original_theme": "developer-workflow",
+          "rule_prediction_after_diagnostic_fixes": "model-support",
+          "expected": "model-support",
+          "title": "Stronger Coding Capabilities",
+          "evidence": [
+            {
+              "quote": "Stronger Coding Capabilities: GLM-5.3 delivers a significant improvement in coding capabilities, achieving a 50% gain over GLM-5.2 on Z.ai Code Bench and reaching state-of-the-art (SOTA) performance among open-source models on public benchmarks, including Terminal Bench 3.0.",
+              "source_release": "https://docs.z.ai/release-notes/new-released"
+            }
+          ],
+          "rationale": "The source reports a named model version and its claimed benchmark performance."
+        }
+      ]
+    },
+    {
+      "sample": "boundary-holdout.json",
+      "total": 50,
+      "cases": [
+        {
+          "card_id": "gemini-cli-2026-01-21-0d7d88",
+          "product": "gemini-cli",
+          "date": "2026-01-21",
+          "source_type": "github_releases",
+          "original_theme": "memory",
+          "rule_prediction_after_diagnostic_fixes": "memory",
+          "expected": "memory",
+          "title": "feat(a2a): Introduce /memory command for a2a server",
+          "evidence": [
+            {
+              "quote": "feat(a2a): Introduce /memory command for a2a server by @cocosheng-g in https://github.com/google-gemini/gemini-cli/pull/14456",
+              "source_release": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.25.0"
+            }
+          ],
+          "rationale": "An explicit /memory command is a product memory interface."
+        },
+        {
+          "card_id": "devin-2026-10-19-310bf2",
+          "product": "devin",
+          "date": "2026-10-19",
+          "source_type": "devin_changelog",
+          "original_theme": "memory",
+          "rule_prediction_after_diagnostic_fixes": "memory",
+          "expected": "memory",
+          "title": "Turn Off Nightly Memory Dreaming",
+          "evidence": [
+            {
+              "quote": "You can now turn off nightly memory dreaming from the Memory tab while keeping personal memory on in your sessions.",
+              "source_release": "https://docs.devin.ai/release-notes/2026"
+            }
+          ],
+          "rationale": "Users can disable background memory maintenance while retaining personal memory."
+        },
+        {
+          "card_id": "midjourney-2024-12-16-127117",
+          "product": "midjourney",
+          "date": "2024-12-16",
+          "source_type": "midjourney_changelog",
+          "original_theme": "memory",
+          "rule_prediction_after_diagnostic_fixes": "memory",
+          "expected": "memory",
+          "title": "Flagship features",
+          "evidence": [
+            {
+              "quote": "You can now have multiple personalization profiles",
+              "source_release": "https://updates.midjourney.com/profiles-and-moodboards/"
+            },
+            {
+              "quote": "Setting up personalization is now much faster (up to 5x faster)",
+              "source_release": "https://updates.midjourney.com/profiles-and-moodboards/"
+            },
+            {
+              "quote": "You can now personalize models with moodboards of uploaded images",
+              "source_release": "https://updates.midjourney.com/profiles-and-moodboards/"
+            }
+          ],
+          "rationale": "Multiple personalization profiles and moodboards customize later generation."
+        },
+        {
+          "card_id": "codex-cli-2026-06-09-c9ba58",
+          "product": "codex-cli",
+          "date": "2026-06-09",
+          "source_type": "github_releases",
+          "original_theme": "memory",
+          "rule_prediction_after_diagnostic_fixes": "memory",
+          "expected": "memory",
+          "title": "#26821 [codex] Exclude external tool output from memories @rka-oai",
+          "evidence": [
+            {
+              "quote": "#26821 [codex] Exclude external tool output from memories @rka-oai",
+              "source_release": "https://github.com/openai/codex/releases/tag/rust-v0.139.0"
+            }
+          ],
+          "rationale": "The change controls what is stored as memories."
+        },
+        {
+          "card_id": "gemini-cli-2025-10-22-a38ffd",
+          "product": "gemini-cli",
+          "date": "2025-10-22",
+          "source_type": "github_releases",
+          "original_theme": "memory",
+          "rule_prediction_after_diagnostic_fixes": "reliability-performance",
+          "expected": "reliability-performance",
+          "title": "[Part 4/6] feat(telemetry): add memory monitor with activity-aware recording and tests",
+          "evidence": [
+            {
+              "quote": "[Part 4/6] feat(telemetry): add memory monitor with activity-aware recording and tests by @eLyiN in https://github.com/google-gemini/gemini-cli/pull/8122",
+              "source_release": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.10.0"
+            }
+          ],
+          "rationale": "Telemetry monitors process memory, not remembered user facts."
+        },
+        {
+          "card_id": "open-webui-2026-10-14-eda298",
+          "product": "open-webui",
+          "date": "2026-10-14",
+          "source_type": "github_releases",
+          "original_theme": "memory",
+          "rule_prediction_after_diagnostic_fixes": "memory",
+          "expected": "memory",
+          "title": "🧠 **Memory in automations.** Automations now get the memory tools when the user has…",
+          "evidence": [
+            {
+              "quote": "🧠 **Memory in automations.** Automations now get the memory tools when the user has memory turned on, following the user's setting, the default interface settings or the memory setting for everyone, where they were left out. [Commit](https://github.com/open-webui/open-webui/commit/a70e96525d88f9cb362b6451e5451c9b72618a92), [#32337](https://github.com/open-webui/open-webui/issues/32337)",
+              "source_release": "https://github.com/open-webui/open-webui/releases/tag/v0.12.1"
+            }
+          ],
+          "rationale": "Automations gain access to memory tools according to user settings."
+        },
+        {
+          "card_id": "claude-code-2026-02-05-b2014f",
+          "product": "claude-code",
+          "date": "2026-02-05",
+          "source_type": "github_releases",
+          "original_theme": "memory",
+          "rule_prediction_after_diagnostic_fixes": "memory",
+          "expected": "memory",
+          "title": "Claude now automatically records and recalls memories as it works",
+          "evidence": [
+            {
+              "quote": "Claude now automatically records and recalls memories as it works",
+              "source_release": "https://github.com/anthropics/claude-code/releases/tag/v2.1.32"
+            }
+          ],
+          "rationale": "The product explicitly records and recalls memories."
+        },
+        {
+          "card_id": "open-webui-2026-03-08-ba0d6d",
+          "product": "open-webui",
+          "date": "2026-03-08",
+          "source_type": "github_releases",
+          "original_theme": "memory",
+          "rule_prediction_after_diagnostic_fixes": "reliability-performance",
+          "expected": "reliability-performance",
+          "title": "📡 **System metrics via OpenTelemetry.** Administrators can now monitor Python…",
+          "evidence": [
+            {
+              "quote": "📡 **System metrics via OpenTelemetry.** Administrators can now monitor Python runtime and system metrics including CPU, memory, garbage collection, and thread counts through the existing OpenTelemetry pipeline. [#22265](https://github.com/open-webui/open-webui/pull/22265)",
+              "source_release": "https://github.com/open-webui/open-webui/releases/tag/v0.8.9"
+            }
+          ],
+          "rationale": "CPU, memory, garbage collection and threads are runtime metrics."
+        },
+        {
+          "card_id": "heygen-2026-08-07-8c3018",
+          "product": "heygen",
+          "date": "2026-08-07",
+          "source_type": "heygen_changelog",
+          "original_theme": "memory",
+          "rule_prediction_after_diagnostic_fixes": "video-generation",
+          "expected": "video-generation",
+          "title": "When users enable Generate Script with AI , they can now specify the script’s goal…",
+          "evidence": [
+            {
+              "quote": "When users enable Generate Script with AI , they can now specify the script’s goal, length per slide, audience, tone, and language. They can also add custom instructions for any additional guidance.",
+              "source_release": "https://heygen.noticeable.news/publications/august-2026-enterprise-releases"
+            }
+          ],
+          "rationale": "Custom instructions are one-time inputs to generating a video script, not persistent personalization."
+        },
+        {
+          "card_id": "midjourney-2026-08-27-4a280e",
+          "product": "midjourney",
+          "date": "2026-08-27",
+          "source_type": "midjourney_changelog",
+          "original_theme": "memory",
+          "rule_prediction_after_diagnostic_fixes": "memory",
+          "expected": "memory",
+          "title": "Using personalization, moodboards and srefs…",
+          "evidence": [
+            {
+              "quote": "Using personalization, moodboards and srefs (moodboards/srefs may work best with some extra prompt direction in this version)",
+              "source_release": "https://updates.midjourney.com/edit-model-for-v8/"
+            }
+          ],
+          "rationale": "Personalization profiles and references apply to generated output."
+        },
+        {
+          "card_id": "notion-2026-10-19-f379ab",
+          "product": "notion",
+          "date": "2026-10-19",
+          "source_type": "notion_changelog",
+          "original_theme": "agent-mode",
+          "rule_prediction_after_diagnostic_fixes": "pricing-model",
+          "expected": "pricing-model",
+          "title": "Connect your ChatGPT Plus, Pro, or Go plan to your personal Notion Agent",
+          "evidence": [
+            {
+              "quote": "Connect your ChatGPT Plus, Pro, or Go plan to your personal Notion Agent.",
+              "source_release": "https://www.notion.com/releases/2026-10-19"
+            },
+            {
+              "quote": "Or Bring Your Own Key (now in private alpha for Ent).",
+              "source_release": "https://www.notion.com/releases/2026-10-19"
+            },
+            {
+              "quote": "A new credit system for Notion AI.",
+              "source_release": "https://www.notion.com/releases/2026-10-19"
+            },
+            {
+              "quote": "Your agents can do more now, and increasingly Notion Agent, Custom Agents, and many outside AI tools can all work in one place.",
+              "source_release": "https://www.notion.com/releases/2026-10-19"
+            },
+            {
+              "quote": "So, now we’re bringing together all AI usage under a new credit system.",
+              "source_release": "https://www.notion.com/releases/2026-10-19"
+            },
+            {
+              "quote": "https://www.notion.com/blog/notion-ai-more-for-less",
+              "source_release": "https://www.notion.com/releases/2026-10-19"
+            }
+          ],
+          "rationale": "The excerpt introduces a unified AI credit system alongside plan/key connection options."
+        },
+        {
+          "card_id": "github-copilot-cli-2026-05-11-4e1102",
+          "product": "github-copilot-cli",
+          "date": "2026-05-11",
+          "source_type": "github_releases",
+          "original_theme": "agent-mode",
+          "rule_prediction_after_diagnostic_fixes": "apps-integrations",
+          "expected": "apps-integrations",
+          "title": "agentStop hook now fires correctly when the agent stops via task_complete",
+          "evidence": [
+            {
+              "quote": "agentStop hook now fires correctly when the agent stops via task_complete",
+              "source_release": "https://github.com/github/copilot-cli/releases/tag/v1.0.45"
+            }
+          ],
+          "rationale": "A hook event firing is integration behavior, not new autonomy."
+        },
+        {
+          "card_id": "devin-2026-04-15-7fd3f7",
+          "product": "devin",
+          "date": "2026-04-15",
+          "source_type": "devin_changelog",
+          "original_theme": "agent-mode",
+          "rule_prediction_after_diagnostic_fixes": "apps-integrations",
+          "expected": "apps-integrations",
+          "title": "ACP Summarizer",
+          "evidence": [
+            {
+              "quote": "Agent Client Protocol now supports a summarizer method for generating session summaries programmatically, useful for integrations that need a concise recap of what Devin accomplished.",
+              "source_release": "https://docs.devin.ai/release-notes/2026"
+            }
+          ],
+          "rationale": "An Agent Client Protocol method exposes session summaries programmatically."
+        },
+        {
+          "card_id": "devin-2026-09-21-4798bb",
+          "product": "devin",
+          "date": "2026-09-21",
+          "source_type": "devin_changelog",
+          "original_theme": "agent-mode",
+          "rule_prediction_after_diagnostic_fixes": "developer-workflow",
+          "expected": "developer-workflow",
+          "title": "Shell Command Durations in the Worklog",
+          "evidence": [
+            {
+              "quote": "Finished shell commands in the session worklog now show how long they took, so slow commands are easy to spot.",
+              "source_release": "https://docs.devin.ai/release-notes/2026"
+            }
+          ],
+          "rationale": "The worklog reports shell-command duration."
+        },
+        {
+          "card_id": "google-antigravity-2026-04-07-c57070",
+          "product": "google-antigravity",
+          "date": "2026-04-07",
+          "source_type": "antigravity_changelog",
+          "original_theme": "agent-mode",
+          "rule_prediction_after_diagnostic_fixes": "safety-privacy",
+          "expected": "safety-privacy",
+          "title": "Agent Permissions",
+          "evidence": [
+            {
+              "quote": "New unified permissions system to control agent actions.",
+              "source_release": "https://antigravity.google/releases?tab=ide&version=1.22.2"
+            }
+          ],
+          "rationale": "A unified permission system controls agent actions."
+        },
+        {
+          "card_id": "anythingllm-2025-03-04-22ef24",
+          "product": "anythingllm",
+          "date": "2025-03-04",
+          "source_type": "github_releases",
+          "original_theme": "agent-mode",
+          "rule_prediction_after_diagnostic_fixes": "interface-experience",
+          "expected": "interface-experience",
+          "title": "New thinking/agent animation + UI",
+          "evidence": [
+            {
+              "quote": "New thinking/agent animation + UI by @shatfield4 in https://github.com/Mintplex-Labs/anything-llm/pull/3302",
+              "source_release": "https://github.com/Mintplex-Labs/anything-llm/releases/tag/v1.7.5"
+            }
+          ],
+          "rationale": "The change is a thinking/agent animation and UI."
+        },
+        {
+          "card_id": "v0-2026-06-19-0ef27f",
+          "product": "v0",
+          "date": "2026-06-19",
+          "source_type": "v0_changelog",
+          "original_theme": "agent-mode",
+          "rule_prediction_after_diagnostic_fixes": "interface-experience",
+          "expected": "interface-experience",
+          "title": "Annotations mode lets you click elements in the preview to drop numbered comments…",
+          "evidence": [
+            {
+              "quote": "Annotations mode lets you click elements in the preview to drop numbered comments and send them to the agent as one batch of feedback.",
+              "source_release": "https://v0.app/changelog#2026-06-19"
+            }
+          ],
+          "rationale": "Preview annotations collect numbered comments for agent feedback."
+        },
+        {
+          "card_id": "elevenlabs-2025-06-08-5c0653",
+          "product": "elevenlabs",
+          "date": "2025-06-08",
+          "source_type": "elevenlabs_changelog",
+          "original_theme": "agent-mode",
+          "rule_prediction_after_diagnostic_fixes": "agent-mode",
+          "expected": "uncategorized",
+          "title": "Agents Platform",
+          "evidence": [
+            {
+              "quote": "**Batch Calling**:",
+              "source_release": "https://elevenlabs.io/docs/changelog/2025/6/8"
+            },
+            {
+              "quote": "[Cancel batch call](https://elevenlabs.io/docs/api-reference/batch-calling/cancel) - Cancel a running batch call and set all recipients to cancelled status",
+              "source_release": "https://elevenlabs.io/docs/changelog/2025/6/8"
+            },
+            {
+              "quote": "[Retry batch call](https://elevenlabs.io/docs/api-reference/batch-calling/retry) - Retry a batch call by setting completed recipients back to pending status",
+              "source_release": "https://elevenlabs.io/docs/changelog/2025/6/8"
+            },
+            {
+              "quote": "**Knowledge Base RAG**:",
+              "source_release": "https://elevenlabs.io/docs/changelog/2025/6/8"
+            },
+            {
+              "quote": "[Get document RAG indexes](https://elevenlabs.io/docs/api-reference/knowledge-base/get-rag-index) - Get information about all RAG indexes of a knowledge base document",
+              "source_release": "https://elevenlabs.io/docs/changelog/2025/6/8"
+            },
+            {
+              "quote": "[Delete document RAG index](https://elevenlabs.io/docs/api-reference/knowledge-base/delete-rag-index) - Delete a specific RAG index for a knowledge base document",
+              "source_release": "https://elevenlabs.io/docs/changelog/2025/6/8"
+            },
+            {
+              "quote": "[RAG index overview](https://elevenlabs.io/docs/api-reference/knowledge-base/rag-index-overview) - Get total size and information of RAG indexes used by knowledge base documents",
+              "source_release": "https://elevenlabs.io/docs/changelog/2025/6/8"
+            }
+          ],
+          "rationale": "A generic platform heading bundles unrelated calling and knowledge-base endpoint changes."
+        },
+        {
+          "card_id": "replit-2026-04-10-d03e91",
+          "product": "replit",
+          "date": "2026-04-10",
+          "source_type": "replit_changelog",
+          "original_theme": "agent-mode",
+          "rule_prediction_after_diagnostic_fixes": "agent-mode",
+          "expected": "agent-mode",
+          "title": "Recreate any UI from a screenshot",
+          "evidence": [
+            {
+              "quote": "Paste a screenshot into Agent and ask it to \"build this\" or \"recreate this UI.\" Agent reproduces the design at high fidelity in a single pass, across web apps and slide decks. This is useful for replicating existing designs, rebuilding reference UIs, or quickly prototyping from a mockup.",
+              "source_release": "https://docs.replit.com/updates/2026/04/10/changelog"
+            }
+          ],
+          "rationale": "An agent accepts a screenshot and builds an app or deck in one pass."
+        },
+        {
+          "card_id": "opencode-2026-02-04-5eb485",
+          "product": "opencode",
+          "date": "2026-02-04",
+          "source_type": "opencode_changelog",
+          "original_theme": "agent-mode",
+          "rule_prediction_after_diagnostic_fixes": "skip",
+          "expected": "skip",
+          "title": "Document the built-in agents",
+          "evidence": [
+            {
+              "quote": "Document the built-in agents",
+              "source_release": "https://opencode.ai/changelog/v1.1.51"
+            }
+          ],
+          "rationale": "Documenting existing built-in agents is not a capability announcement."
+        },
+        {
+          "card_id": "krea-2026-10-17-306f57",
+          "product": "krea",
+          "date": "2026-10-17",
+          "source_type": "krea_changelog",
+          "original_theme": "pricing-model",
+          "rule_prediction_after_diagnostic_fixes": "pricing-model",
+          "expected": "pricing-model",
+          "title": "Corrected API pricing details",
+          "evidence": [
+            {
+              "quote": "Corrected API pricing details. See [API keys and billing](https://www.krea.ai/docs/developers/api-keys-and-billing.md).",
+              "source_release": "https://www.krea.ai/docs/changelog"
+            }
+          ],
+          "rationale": "Documentation of API pricing is corrected; no price change is asserted."
+        },
+        {
+          "card_id": "aider-2023-06-25-5b5365",
+          "product": "aider",
+          "date": "2023-06-25",
+          "source_type": "github_releases",
+          "original_theme": "pricing-model",
+          "rule_prediction_after_diagnostic_fixes": "pricing-model",
+          "expected": "pricing-model",
+          "title": "Enables display of cost info based on OpenAI advertised pricing",
+          "evidence": [
+            {
+              "quote": "Enables display of cost info based on OpenAI advertised pricing.",
+              "source_release": "https://github.com/Aider-AI/aider/releases/tag/v0.7.0"
+            }
+          ],
+          "rationale": "The client displays cost estimates using advertised prices."
+        },
+        {
+          "card_id": "recraft-2026-02-28-a74bc3",
+          "product": "recraft",
+          "date": "2026-02-28",
+          "source_type": "canny_changelog",
+          "original_theme": "pricing-model",
+          "rule_prediction_after_diagnostic_fixes": "pricing-model",
+          "expected": "pricing-model",
+          "title": "Cost per generation",
+          "evidence": [
+            {
+              "quote": "Qwen Image 2.0: 6 credits",
+              "source_release": "https://feedback.recraft.ai/changelog/new-image-generation-models"
+            },
+            {
+              "quote": "Qwen Image 2.0 Pro: 12 credits",
+              "source_release": "https://feedback.recraft.ai/changelog/new-image-generation-models"
+            },
+            {
+              "quote": "Flux 1 Schnell: 1 credit",
+              "source_release": "https://feedback.recraft.ai/changelog/new-image-generation-models"
+            },
+            {
+              "quote": "Grok Imagine Image: 4 credits",
+              "source_release": "https://feedback.recraft.ai/changelog/new-image-generation-models"
+            }
+          ],
+          "rationale": "The quoted figures specify credits per generated image."
+        },
+        {
+          "card_id": "qoder-2026-09-12-e1794a",
+          "product": "qoder",
+          "date": "2026-09-12",
+          "source_type": "qoder_changelog",
+          "original_theme": "pricing-model",
+          "rule_prediction_after_diagnostic_fixes": "pricing-model",
+          "expected": "interface-experience",
+          "title": "Creative achievements: Your profile now includes Credits and activity stats, along…",
+          "evidence": [
+            {
+              "quote": "Creative achievements: Your profile now includes Credits and activity stats, along with achievement stickers for 7-, 30-, and 100-day creative streaks.",
+              "source_release": "https://changelog.qoder.com/app#0.2.5"
+            }
+          ],
+          "rationale": "Profile statistics and achievement stickers are display features; Credits alone does not establish a billing change."
+        },
+        {
+          "card_id": "github-copilot-cli-2026-06-05-24292f",
+          "product": "github-copilot-cli",
+          "date": "2026-06-05",
+          "source_type": "github_releases",
+          "original_theme": "pricing-model",
+          "rule_prediction_after_diagnostic_fixes": "pricing-model",
+          "expected": "pricing-model",
+          "title": "Add `billing` help topic with an overview of AI credit usage features",
+          "evidence": [
+            {
+              "quote": "Add `billing` help topic with an overview of AI credit usage features",
+              "source_release": "https://github.com/github/copilot-cli/releases/tag/v1.0.60"
+            }
+          ],
+          "rationale": "The help topic explains billed credits; this is documentation, not a new plan."
+        },
+        {
+          "card_id": "chatgpt-2025-10-28-0fda81",
+          "product": "chatgpt",
+          "date": "2025-10-28",
+          "source_type": "chatgpt_changelog",
+          "original_theme": "pricing-model",
+          "rule_prediction_after_diagnostic_fixes": "pricing-model",
+          "expected": "pricing-model",
+          "title": "ChatGPT launches ChatGPT Go, our low cost subscription plan, in Brazil",
+          "evidence": [
+            {
+              "quote": "We're launching ChatGPT Go, our low cost subscription plan, in Brazil. ChatGPT Go provides everything included in the Free plan, and:",
+              "source_release": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes#chatgpt-go-now-available-in-brazil"
+            }
+          ],
+          "rationale": "A paid plan is launched in an additional country."
+        },
+        {
+          "card_id": "raycast-2026-09-11-4c6d50",
+          "product": "raycast",
+          "date": "2026-09-11",
+          "source_type": "raycast_changelog",
+          "original_theme": "pricing-model",
+          "rule_prediction_after_diagnostic_fixes": "pricing-model",
+          "expected": "pricing-model",
+          "title": "Tasks like these cost more to run than a single question, which is why this release…",
+          "evidence": [
+            {
+              "quote": "Tasks like these cost more to run than a single question, which is why this release also changes how we charge for AI. Our plans move from rate-limited to usage-based, all subscription prices stay the same, and there's a new Max plan for heavier usage. Read the full reasoning on our blog .",
+              "source_release": "https://www.raycast.com/changelog/windows/2-3"
+            },
+            {
+              "quote": "But there is more…",
+              "source_release": "https://www.raycast.com/changelog/windows/2-3"
+            }
+          ],
+          "rationale": "Plans change to usage-based charging and add Max; existing prices remain unchanged."
+        },
+        {
+          "card_id": "aider-2024-08-20-39887c",
+          "product": "aider",
+          "date": "2024-08-20",
+          "source_type": "github_releases",
+          "original_theme": "pricing-model",
+          "rule_prediction_after_diagnostic_fixes": "pricing-model",
+          "expected": "pricing-model",
+          "title": "Improved cost estimate logic for caching",
+          "evidence": [
+            {
+              "quote": "Improved cost estimate logic for caching.",
+              "source_release": "https://github.com/Aider-AI/aider/releases/tag/v0.51.0"
+            }
+          ],
+          "rationale": "The client adjusts cost estimates; this does not establish a provider price change."
+        },
+        {
+          "card_id": "cline-2025-07-15-efa6a4",
+          "product": "cline",
+          "date": "2025-07-15",
+          "source_type": "github_releases",
+          "original_theme": "pricing-model",
+          "rule_prediction_after_diagnostic_fixes": "pricing-model",
+          "expected": "pricing-model",
+          "title": "Removing reasoning UX for Grok 4 models and correct pricing",
+          "evidence": [
+            {
+              "quote": "Removing reasoning UX for Grok 4 models and correct pricing by @arafatkatze in https://github.com/cline/cline/pull/4849",
+              "source_release": "https://github.com/cline/cline/releases/tag/v3.18.15"
+            }
+          ],
+          "rationale": "The mixed item explicitly includes a pricing correction for the named model."
+        },
+        {
+          "card_id": "notion-2021-04-21-d0ae9e",
+          "product": "notion",
+          "date": "2021-04-21",
+          "source_type": "notion_changelog",
+          "original_theme": "pricing-model",
+          "rule_prediction_after_diagnostic_fixes": "pricing-model",
+          "expected": "pricing-model",
+          "title": "Upgrade with Apple Pay & Google Pay 💳",
+          "evidence": [
+            {
+              "quote": "Now there's even more options for managing your Notion subscription — we've added Apple Pay and Google Pay capabilities alongside the credit card, debit card, and ACH wire transfer options.",
+              "source_release": "https://www.notion.com/releases/2021-04-21"
+            },
+            {
+              "quote": "Apple Pay will appear as a payment option in Safari for supported devices with Touch ID, if your card has been added and is active",
+              "source_release": "https://www.notion.com/releases/2021-04-21"
+            },
+            {
+              "quote": "Google Pay will appear as a payment option in Chrome, if your card has been added and is active",
+              "source_release": "https://www.notion.com/releases/2021-04-21"
+            }
+          ],
+          "rationale": "Apple Pay and Google Pay become subscription payment methods."
+        },
+        {
+          "card_id": "krea-2026-10-20-c70b51",
+          "product": "krea",
+          "date": "2026-10-20",
+          "source_type": "krea_changelog",
+          "original_theme": "model-support",
+          "rule_prediction_after_diagnostic_fixes": "model-support",
+          "expected": "model-support",
+          "title": "Krea 3 in the ChatGPT app",
+          "evidence": [
+            {
+              "quote": "**Pick Krea 3 from the model selector in [Krea for ChatGPT](https://www.krea.ai/plugins/chatgpt).**",
+              "source_release": "https://www.krea.ai/docs/changelog"
+            }
+          ],
+          "rationale": "A named model becomes selectable."
+        },
+        {
+          "card_id": "claude-code-2026-09-09-dfdb1b",
+          "product": "claude-code",
+          "date": "2026-09-09",
+          "source_type": "github_releases",
+          "original_theme": "model-support",
+          "rule_prediction_after_diagnostic_fixes": "model-support",
+          "expected": "model-support",
+          "title": "Added `maxEffortLevel` setting (top-level or per model under `modelSettings`)",
+          "evidence": [
+            {
+              "quote": "Added `maxEffortLevel` setting (top-level or per model under `modelSettings`): caps the effort level on every provider, including Bedrock, Vertex and Foundry; users can still pick a lower level",
+              "source_release": "https://github.com/anthropics/claude-code/releases/tag/v2.1.267"
+            }
+          ],
+          "rationale": "A setting caps model inference effort across providers."
+        },
+        {
+          "card_id": "lovable-2026-08-06-ef21b8",
+          "product": "lovable",
+          "date": "2026-08-06",
+          "source_type": "lovable_changelog",
+          "original_theme": "model-support",
+          "rule_prediction_after_diagnostic_fixes": "model-support",
+          "expected": "interface-experience",
+          "title": "Show the AI's thinking in your app",
+          "evidence": [
+            {
+              "quote": "Your app's [AI features](https://docs.lovable.dev/integrations/ai) can now show the model's thinking above the answer as it works, so people see progress instead of waiting at a blank screen. Ask Lovable to show the model's thinking and it sets that up on the model your app already uses. What appears is a summary of how the model worked through the problem, not its raw internal steps, and it only appears when your app asks for it.",
+              "source_release": "https://docs.lovable.dev/changelog"
+            },
+            {
+              "quote": "Thinking counts toward the answer's output, so showing it costs more than the same answer without it.",
+              "source_release": "https://docs.lovable.dev/changelog"
+            }
+          ],
+          "rationale": "A progress/thinking summary changes the app display without changing model availability."
+        },
+        {
+          "card_id": "google-antigravity-2026-03-25-6ab61a",
+          "product": "google-antigravity",
+          "date": "2026-03-25",
+          "source_type": "antigravity_changelog",
+          "original_theme": "model-support",
+          "rule_prediction_after_diagnostic_fixes": "projects-workspaces",
+          "expected": "projects-workspaces",
+          "title": "Added support for reading rules from AGENTS.md in addition to GEMINI.md",
+          "evidence": [
+            {
+              "quote": "Added support for reading rules from AGENTS.md in addition to GEMINI.md",
+              "source_release": "https://antigravity.google/releases?tab=ide&version=1.21.6"
+            }
+          ],
+          "rationale": "Repository instruction files are loaded; GEMINI.md is not a model announcement."
+        },
+        {
+          "card_id": "claude-code-2026-08-07-ee8e08",
+          "product": "claude-code",
+          "date": "2026-08-07",
+          "source_type": "github_releases",
+          "original_theme": "model-support",
+          "rule_prediction_after_diagnostic_fixes": "developer-workflow",
+          "expected": "developer-workflow",
+          "title": "Changed the Bash tool description to always note that command output is displayed…",
+          "evidence": [
+            {
+              "quote": "Changed the Bash tool description to always note that command output is displayed to the model, not reliably to the user",
+              "source_release": "https://github.com/anthropics/claude-code/releases/tag/v2.1.224"
+            }
+          ],
+          "rationale": "The Bash tool description clarifies output delivery; model is the recipient."
+        },
+        {
+          "card_id": "ollama-2025-07-02-1783f9",
+          "product": "ollama",
+          "date": "2025-07-02",
+          "source_type": "github_releases",
+          "original_theme": "model-support",
+          "rule_prediction_after_diagnostic_fixes": "model-support",
+          "expected": "model-support",
+          "title": "The directory in which models are stored can now be modified!",
+          "evidence": [
+            {
+              "quote": "The directory in which models are stored can now be modified! This allows models to be stored on external hard disks or alternative directories than the default.",
+              "source_release": "https://github.com/ollama/ollama/releases/tag/v0.9.5"
+            }
+          ],
+          "rationale": "Local model storage locations can be configured."
+        },
+        {
+          "card_id": "gemini-cli-2026-11-04-c759df",
+          "product": "gemini-cli",
+          "date": "2026-11-04",
+          "source_type": "github_releases",
+          "original_theme": "model-support",
+          "rule_prediction_after_diagnostic_fixes": "model-support",
+          "expected": "model-support",
+          "title": "feat(cli): add models command and --list-models flag for model discovery",
+          "evidence": [
+            {
+              "quote": "feat(cli): add models command and --list-models flag for model discovery by @urielefrenvirtusa in https://github.com/google-gemini/gemini-cli/pull/29880",
+              "source_release": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.67.0"
+            }
+          ],
+          "rationale": "Commands and flags expose model discovery."
+        },
+        {
+          "card_id": "lm-studio-2026-03-18-cfcffe",
+          "product": "lm-studio",
+          "date": "2026-03-18",
+          "source_type": "lmstudio_changelog",
+          "original_theme": "model-support",
+          "rule_prediction_after_diagnostic_fixes": "model-support",
+          "expected": "model-support",
+          "title": "New default: \"separate `reasoning_content` and `content` in API responses\" is now…",
+          "evidence": [
+            {
+              "quote": "New default: \"separate `reasoning_content` and `content` in API responses\" is now ON by default in order to improve compatibility with /v1/chat/completions clients",
+              "source_release": "https://lmstudio.ai/changelog/lmstudio/lmstudio-v0.4.7"
+            }
+          ],
+          "rationale": "Response fields change compatibility with model-serving clients."
+        },
+        {
+          "card_id": "github-copilot-cli-2025-10-24-6c9ede",
+          "product": "github-copilot-cli",
+          "date": "2025-10-24",
+          "source_type": "github_releases",
+          "original_theme": "model-support",
+          "rule_prediction_after_diagnostic_fixes": "model-support",
+          "expected": "model-support",
+          "title": "Improved prompting for Sonnet 4.5 to reduce the number of intermediate markdown…",
+          "evidence": [
+            {
+              "quote": "Improved prompting for Sonnet 4.5 to reduce the number of intermediate markdown files left in the workspace",
+              "source_release": "https://github.com/github/copilot-cli/releases/tag/v0.0.351"
+            }
+          ],
+          "rationale": "Prompting for a named model changes its behavior."
+        },
+        {
+          "card_id": "ollama-2026-10-23-3c9354",
+          "product": "ollama",
+          "date": "2026-10-23",
+          "source_type": "github_releases",
+          "original_theme": "model-support",
+          "rule_prediction_after_diagnostic_fixes": "model-support",
+          "expected": "model-support",
+          "title": "The model includes a DFlash draft for speculative decoding",
+          "evidence": [
+            {
+              "quote": "The model includes a DFlash draft for speculative decoding.",
+              "source_release": "https://github.com/ollama/ollama/releases/tag/v0.40.10"
+            }
+          ],
+          "rationale": "Speculative decoding is a model execution capability."
+        },
+        {
+          "card_id": "descript-2024-06-04-47c66f",
+          "product": "descript",
+          "date": "2024-06-04",
+          "source_type": "canny_changelog",
+          "original_theme": "music-generation",
+          "rule_prediction_after_diagnostic_fixes": "file-data",
+          "expected": "file-data",
+          "title": "Music",
+          "evidence": [
+            {
+              "quote": "This panel contains our audio libraries with:",
+              "source_release": "https://feedback.descript.com/changelog/descript-season-6-release-version-91"
+            },
+            {
+              "quote": "Stock sound effects",
+              "source_release": "https://feedback.descript.com/changelog/descript-season-6-release-version-91"
+            }
+          ],
+          "rationale": "A library of stock sound effects is asset access, not music generation."
+        },
+        {
+          "card_id": "superwhisper-2026-10-28-6ae7f4",
+          "product": "superwhisper",
+          "date": "2026-10-28",
+          "source_type": "superwhisper_changelog",
+          "original_theme": "music-generation",
+          "rule_prediction_after_diagnostic_fixes": "apps-integrations",
+          "expected": "apps-integrations",
+          "title": "Muffle now works alongside FineTune and SoundSource, and steps aside for Background Music",
+          "evidence": [
+            {
+              "quote": "Muffle now works alongside FineTune and SoundSource, and steps aside for Background Music",
+              "source_release": "https://superwhisper.com/changelog?platform=macos"
+            }
+          ],
+          "rationale": "Background Music is another application with which Muffle interoperates."
+        },
+        {
+          "card_id": "suno-2024-03-05-0aa532",
+          "product": "suno",
+          "date": "2024-03-05",
+          "source_type": "suno_changelog",
+          "original_theme": "music-generation",
+          "rule_prediction_after_diagnostic_fixes": "interface-experience",
+          "expected": "interface-experience",
+          "title": "Multi-select actions - You can select multiple songs and add them to a playlist…",
+          "evidence": [
+            {
+              "quote": "Multi-select actions - You can select multiple songs and add them to a playlist (or move them to trash)",
+              "source_release": "https://suno.com/release-notes/playlists"
+            }
+          ],
+          "rationale": "Multi-select, playlist and trash operations manage existing songs."
+        },
+        {
+          "card_id": "suno-2026-07-09-683358",
+          "product": "suno",
+          "date": "2026-07-09",
+          "source_type": "suno_changelog",
+          "original_theme": "music-generation",
+          "rule_prediction_after_diagnostic_fixes": "editor-experience",
+          "expected": "editor-experience",
+          "title": "Nothing gets lost",
+          "evidence": [
+            {
+              "quote": "Autosave : Your lyrics save automatically as you write",
+              "source_release": "https://suno.com/release-notes/lyrics-improvements-on-web"
+            }
+          ],
+          "rationale": "Autosave preserves authored lyrics; it does not generate music."
+        },
+        {
+          "card_id": "descript-2022-11-15-53239e",
+          "product": "descript",
+          "date": "2022-11-15",
+          "source_type": "canny_changelog",
+          "original_theme": "music-generation",
+          "rule_prediction_after_diagnostic_fixes": "file-data",
+          "expected": "file-data",
+          "title": "[Premium stock…",
+          "evidence": [
+            {
+              "quote": "[Premium stock media](https://help.descript.com/hc/en-us/articles/10165831753997-Stock-media) Descript now includes free access to millions of premium stock videos, images, sound effects, and music track",
+              "source_release": "https://feedback.descript.com/changelog/version-52-release"
+            }
+          ],
+          "rationale": "Stock videos, images and audio are a media library."
+        },
+        {
+          "card_id": "openclaw-2026-06-30-f0a06f",
+          "product": "openclaw",
+          "date": "2026-06-30",
+          "source_type": "openclaw_changelog",
+          "original_theme": "music-generation",
+          "rule_prediction_after_diagnostic_fixes": "reliability-performance",
+          "expected": "reliability-performance",
+          "title": "Background image, video, and music results now return to the chat that requested…",
+          "evidence": [
+            {
+              "quote": "Background image, video, and music results now return to the chat that requested them when the task starts without a full conversation target, instead of appearing to fail after creation or being sent to the wrong peer as the session moves. #89949 Related #86034 . Thanks @tianxiaochannel-oss88, @wangwllu.",
+              "source_release": "https://docs.openclaw.ai/releases/2026.6.11"
+            }
+          ],
+          "rationale": "Background result routing is repaired across several output modalities."
+        },
+        {
+          "card_id": "openclaw-2026-09-23-ae886a",
+          "product": "openclaw",
+          "date": "2026-09-23",
+          "source_type": "openclaw_changelog",
+          "original_theme": "music-generation",
+          "rule_prediction_after_diagnostic_fixes": "reliability-performance",
+          "expected": "reliability-performance",
+          "title": "Background image, video, and music generation can complete independently…",
+          "evidence": [
+            {
+              "quote": "Background image, video, and music generation can complete independently of the request that started it, avoiding a wait cycle that could trap the originating request in completion work. Managed-image metadata reads also move off the Gateway’s main thread.",
+              "source_release": "https://docs.openclaw.ai/releases/2026.9.6"
+            }
+          ],
+          "rationale": "Independent completion avoids a wait cycle; music is one output type."
+        },
+        {
+          "card_id": "superwhisper-2025-08-20-4330c9",
+          "product": "superwhisper",
+          "date": "2025-08-20",
+          "source_type": "superwhisper_changelog",
+          "original_theme": "music-generation",
+          "rule_prediction_after_diagnostic_fixes": "voice",
+          "expected": "voice",
+          "title": "Media Pause & Super Mode Improvements",
+          "evidence": [
+            {
+              "quote": "Pause music/video while recording now works perfectly for sources",
+              "source_release": "https://superwhisper.com/changelog?platform=macos"
+            },
+            {
+              "quote": "Active App description now included Super mode and App context enabled prompts",
+              "source_release": "https://superwhisper.com/changelog?platform=macos"
+            }
+          ],
+          "rationale": "Playback is paused during recording, unrelated to creating songs."
+        },
+        {
+          "card_id": "runway-2026-06-29-cb03db",
+          "product": "runway",
+          "date": "2026-06-29",
+          "source_type": "runway_changelog",
+          "original_theme": "music-generation",
+          "rule_prediction_after_diagnostic_fixes": "music-generation",
+          "expected": "music-generation",
+          "title": "Seed Audio 1.0",
+          "evidence": [
+            {
+              "quote": "Generate up to 120 seconds of dynamic speech, sound design and music with simple text prompts.",
+              "source_release": "https://runway.com/changelog"
+            }
+          ],
+          "rationale": "The excerpt explicitly generates music and audio from text."
+        },
+        {
+          "card_id": "heygen-2026-07-23-bae252",
+          "product": "heygen",
+          "date": "2026-07-23",
+          "source_type": "heygen_changelog",
+          "original_theme": "music-generation",
+          "rule_prediction_after_diagnostic_fixes": "video-generation",
+          "expected": "video-generation",
+          "title": "Result: One prompt produces a complete video: presenter, B-roll, captions, music…",
+          "evidence": [
+            {
+              "quote": "Result: One prompt produces a complete video: presenter, B-roll, captions, music, and now fully custom motion graphics.",
+              "source_release": "https://heygen.noticeable.news/publications/hyperframes-is-now-inside-video-agent"
+            }
+          ],
+          "rationale": "One prompt produces a complete video; music is a constituent asset."
+        }
+      ]
+    }
+  ]
+}

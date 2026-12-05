@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 1035bc965871cc47edcaecfdf22cf98b76780bf7f9e39b5e50807cabe6e5d4e0
+machine_hash: ed4f18a7cd8e872ce9aa82780ddf9e1cdce126eea53ce5c64dba8706dd6762c6
 product: raycast
 product_name: Raycast
 record:
@@ -63,6 +63,8 @@ type: change
 # Window Management : Added Create Layout From Current Windows command allowing…
 
 **Raycast** · 2026-09-08 · [[Themes/editor-experience|Editor Experience]] · [Official source](https://www.raycast.com/changelog/macos/2-2) · from [[Releases/Raycast/raycast-2026-09-08-macos-2-2-d2755462|Raycast macos 2.2]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -77,7 +79,7 @@ type: change
 - [[Changes/Raycast/2026-09-08-bring-your-own-model-brings-three-familiar-ways-to-use-your-preferred-ai-models|Bring Your Own Model brings three familiar ways to use your preferred AI models back…]] · Model Support
 - [[Changes/Raycast/2026-09-08-ai-added-support-openai-compatible-custom-providers-local-models-via-ollama-and-872926|AI : Added support OpenAI-compatible custom providers, local models via Ollama…]] · Model Support
 - [[Changes/Raycast/2026-09-08-window-management-apps-launched-by-a-custom-layout-can-now-be-given-command-line-f3e19b|Window Management : Apps launched by a custom layout can now be given command-line…]] · Apps and Integrations
-- [[Changes/Raycast/2026-09-08-root-search-apps-sharing-a-name-are-now-disambiguated-in-search-and-app-pickers|Root Search : Apps sharing a name are now disambiguated in search and app pickers]] · Collaboration
+- [[Changes/Raycast/2026-09-08-root-search-apps-sharing-a-name-are-now-disambiguated-in-search-and-app-pickers|Root Search : Apps sharing a name are now disambiguated in search and app pickers]] · Interface Experience
 - [[Changes/Raycast/2026-09-08-7-other-changes-in-raycast-macos-2-2|7 other changes in Raycast macos 2.2]] · Other changes
 <!-- chronolog:end -->
 
@@ -91,7 +93,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

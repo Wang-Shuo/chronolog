@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 7b12b0639d40c09ed576b6964fa282d34dae8fed57f0408c44dcfb7a24dad029
+machine_hash: 06317e0788d555fe9947bee2a0b7c81370e693f610ccbe442543edd9ddbc522a
 product: lovable
 product_name: Lovable
 record:
@@ -41,9 +41,10 @@ record:
   title: Upgraded the [Stripe integration](https://docs.lovable.dev/integrations/stripe.md)
   type: change
 related_changes:
+- '[[Changes/Cline/2025-04-01-3-apps-and-integrations-changes-in-v3-8-5|3 Apps and
+  Integrations changes in v3.8.5]]'
 - '[[Changes/Open WebUI/2025-04-01-2-apps-and-integrations-changes-in-v0-6-0|2 Apps
   and Integrations changes in v0.6.0]]'
-- '[[Changes/Windsurf/2025-04-02-misc|Misc]]'
 - '[[Changes/Cline/2025-04-04-add-a-tab-for-configuring-local-mcp-servers|Add a tab
   for configuring local MCP Servers]]'
 source_release: '[[Releases/Lovable/lovable-2025-04-04-2025-04-04-fa12a476|lovable-2025-04-04-2025-04-04-fa12a476]]'
@@ -57,6 +58,8 @@ type: change
 # Upgraded the [Stripe integration](https://docs.lovable.dev/integrations/stripe.md)
 
 **Lovable** · 2025-04-04 · [[Themes/apps-integrations|Apps and Integrations]] · [Official source](https://docs.lovable.dev/changelog) · from [[Releases/Lovable/lovable-2025-04-04-2025-04-04-fa12a476|Lovable updates — 2025-04-04]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -83,7 +86,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

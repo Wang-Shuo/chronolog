@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 27fbcf998d87a4858fa451706962a3bbc968be02ae27f6ef8ec80ad2ea5bf37c
+machine_hash: 3bdb4c9f637ae9d65e6870b810a280cd672a94c8d2dde941a7a1a72328dcf5ae
 product: cursor
 product_name: Cursor
 record:
@@ -55,6 +55,8 @@ type: change
 # Built-in terminal
 
 **Cursor** · 2023-03-18 · [[Themes/developer-workflow|Developer Workflow]] · [Official source](https://cursor.com/changelog/0-1-2) · from [[Releases/Cursor/cursor-2023-03-18-0-1-2-https-cursor-com-changelog-0-1-2-154cc875|v0.1.2-0.1.3 (2023-03-18)]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -80,7 +82,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
+- Earliest classified record in the tracked set (unreviewed): 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

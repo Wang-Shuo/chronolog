@@ -1,23 +1,14 @@
 ---
 card_id: dify-2026-10-23-290cef
 date: '2026-10-23'
-description: 'Dify · 2026-10-23 · Memory and Personalization: 3 changes in v1.18.0
-  — Smarter Agent Routing, Portable Apps, Deeper Workflow Visibility — Remove unsupported…'
-diffusion:
-  first_in_tracked: '[[Changes/ChatGPT/2023-07-20-we-re-starting-to-roll-out-custom-instructions-giving-you-more-control-over-chat-37833c|Custom
-    instructions are rolling out in beta]]'
-  inference: No adoption, equivalence, or causation claim.
-  lag_days: 1191
-  relation: same-theme-chronology
-  role: later-observed
-  scope: tracked-products-only
-  theme: memory
-  tracked_products_count: 45
+description: 'Dify · 2026-10-23 · Other changes: 3 changes in v1.18.0 — Smarter Agent
+  Routing, Portable Apps, Deeper Workflow Visibility — Remove unsupported Chatflow
+  memory…'
 evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: d5f436526f3f3342d3efedef5d4c28cccf7b42681cdc1ae001f0375633452398
+machine_hash: 5e9b868d4b716934783e54e7fa923b9eeb17d214ff24a42be0d56bbebcdb6bc7
 product: dify
 product_name: Dify
 record:
@@ -25,7 +16,7 @@ record:
   comparison: ''
   date: '2026-10-23'
   description: 'Dify — v1.18.0 — Smarter Agent Routing, Portable Apps, Deeper Workflow
-    Visibility: 3 Memory and Personalization changes'
+    Visibility: 3 other changes'
   evidence:
   - quote: 'Remove unsupported Chatflow memory settings when pasting into a Workflow
       and when loading/saving Workflow graphs in the editor. Existing published versions
@@ -48,27 +39,22 @@ record:
   slug: 3-memory-and-personalization-changes-in-1-18-0
   source_release: dify-2026-10-23-1-18-0-github-421489030-879b0613
   source_type: github_releases
-  theme: memory
-  title: 3 Memory and Personalization changes in 1.18.0
+  theme: uncategorized
+  theme_resolution: semantic-boundary-review-v1
+  theme_review_reason: semantic boundary requires source-context review
+  title: 3 other changes in 1.18.0
   type: change
-related_changes:
-- '[[Changes/Raycast/2026-10-22-this-update-brings-new-commands-useful-improvements-and-plenty-of-fixes-across-r|This
-  update brings new commands, useful improvements, and plenty of fixes across Raycast]]'
-- '[[Changes/Raycast/2026-10-22-this-update-brings-new-commands-useful-improvements-and-plenty-of-fixes-across-r-e70c05|This
-  update brings new commands, useful improvements, and plenty of fixes across Raycast]]'
-- '[[Changes/Codex CLI/2026-10-23-4-memory-and-personalization-changes-in-rust-v0-164-0|4
-  Memory and Personalization changes in rust-v0.164.0]]'
 source_release: '[[Releases/Dify/dify-2026-10-23-1-18-0-github-421489030-879b0613|dify-2026-10-23-1-18-0-github-421489030-879b0613]]'
 source_type: github_releases
-theme: memory
-title: 3 Memory and Personalization changes in 1.18.0
+theme: uncategorized
+title: 3 other changes in 1.18.0
 type: change
 ---
 
 <!-- chronolog:begin region="header" -->
-# 3 Memory and Personalization changes in 1.18.0
+# 3 other changes in 1.18.0
 
-**Dify** · 2026-10-23 · [[Themes/memory|Memory and Personalization]] · Digest · [Official source](https://github.com/langgenius/dify/releases/tag/1.18.0) · from [[Releases/Dify/dify-2026-10-23-1-18-0-github-421489030-879b0613|v1.18.0 — Smarter Agent Routing, Portable Apps, Deeper Workflow Visibility]]
+**Dify** · 2026-10-23 · Other changes · Digest · [Official source](https://github.com/langgenius/dify/releases/tag/1.18.0) · from [[Releases/Dify/dify-2026-10-23-1-18-0-github-421489030-879b0613|v1.18.0 — Smarter Agent Routing, Portable Apps, Deeper Workflow Visibility]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -104,16 +90,11 @@ Source: https://github.com/langgenius/dify/releases/tag/1.18.0
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Memory and Personalization
 
-- Earlier: 2026-10-23 · Codex CLI · [[Changes/Codex CLI/2026-10-23-4-memory-and-personalization-changes-in-rust-v0-164-0|4 Memory and Personalization changes in rust-v0.164.0]]
-- Later: 2026-10-24 · OpenClaw · [[Changes/OpenClaw/2026-10-24-2-memory-and-personalization-changes-in-v2026-10-7|2 Memory and Personalization changes in v2026.10.7]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
-## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-20 · ChatGPT · [[Changes/ChatGPT/2023-07-20-we-re-starting-to-roll-out-custom-instructions-giving-you-more-control-over-chat-37833c|Custom instructions are rolling out in beta]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

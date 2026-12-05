@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 30f23cdd79baca920d802a7d7d5b02585fae2d030d4fe13a45ef318b81a1515c
+machine_hash: 8c8c49c02ce5e3f66bc898f968f09231bab846e545ef8a8a4db38126cee158a3
 product: cursor
 product_name: Cursor
 record:
@@ -52,12 +52,12 @@ record:
   title: Gemini 1.5 Flash is available in long-context mode
   type: change
 related_changes:
-- '[[Changes/Ollama/2024-05-22-5-model-support-changes-in-v0-1-39|5 Model Support
-  changes in v0.1.39]]'
 - '[[Changes/Superwhisper/2024-05-22-recordings-longer-than-30-minutes-will-now-work-with-nova-2-model|Recordings
   longer than 30 minutes will now work with Nova 2 model]]'
 - '[[Changes/Superwhisper/2024-05-22-pro-tier-includes-gpt-4o-and-claude-sonnet|Pro
   tier includes GPT-4o and Claude Sonnet]]'
+- '[[Changes/Gemini/2024-05-23-enterprise-grade-data-protections-for-workspace-for-education-customers-is-now-a|Enterprise-grade
+  data protections for Workspace for Education customers is now…]]'
 source_release: '[[Releases/Cursor/cursor-2024-05-26-0-34-x-https-cursor-com-changelog-0-34-x-a468f0bc|cursor-2024-05-26-0-34-x-https-cursor-com-changelog-0-34-x-a468f0bc]]'
 source_type: cursor_changelog
 theme: model-support
@@ -69,6 +69,8 @@ type: change
 # Gemini 1.5 Flash is available in long-context mode
 
 **Cursor** · 2024-05-26 · [[Themes/model-support|Model Support]] · [Official source](https://cursor.com/changelog/0-34-x) · from [[Releases/Cursor/cursor-2024-05-26-0-34-x-https-cursor-com-changelog-0-34-x-a468f0bc|VS Code 1.89, New Cursor Prediction UI, Gemini 1.5 Flash, Copilot++ partial completion]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -88,14 +90,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Model Support
 
-- Earlier: 2024-05-22 · Superwhisper · [[Changes/Superwhisper/2024-05-22-pro-tier-includes-gpt-4o-and-claude-sonnet|Pro tier includes GPT-4o and Claude Sonnet]]
+- Earlier: 2024-05-23 · Gemini · [[Changes/Gemini/2024-05-23-enterprise-grade-data-protections-for-workspace-for-education-customers-is-now-a|Enterprise-grade data protections for Workspace for Education customers is now…]]
 - Later: 2024-05-27 · Dify · [[Changes/Dify/2024-05-27-13-model-support-changes-in-0-6-9|13 Model Support changes in 0.6.9]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

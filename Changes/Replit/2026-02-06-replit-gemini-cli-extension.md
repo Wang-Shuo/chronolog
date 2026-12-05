@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 67e326f479cf05c5b7cc04e8aad5236dae5de4b1476fabbb57b2f86a67c475ba
+machine_hash: b17bbf33f12ca64adbf78453927be2a309a28ed788ff578d0f9b97e7331d5b43
 product: replit
 product_name: Replit
 record:
@@ -60,6 +60,8 @@ type: change
 # Replit + Gemini CLI extension
 
 **Replit** · 2026-02-06 · [[Themes/model-support|Model Support]] · Launch · [Official source](https://docs.replit.com/updates/2026/02/06/changelog) · from [[Releases/Replit/replit-2026-02-06-2026-02-06-b4b1f73a|Replit updates — 2026-02-06]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,7 +88,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

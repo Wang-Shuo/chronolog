@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: fb96fd3a1044273dde4e5087cbed974135a6f54e23dc3172db8b8b5dc8c359f7
+machine_hash: d3426f93c81953e44461e81b66f3cfd65c12c72a7f414054fe1e00e946240693
 product: cline
 product_name: Cline
 record:
@@ -57,6 +57,8 @@ type: change
 # Handle streamable HTTP MCP reconnects more reliably after disconnects
 
 **Cline** · 2026-03-06 · [[Themes/apps-integrations|Apps and Integrations]] · [Official source](https://github.com/cline/cline/releases/tag/v3.71.0) · from [[Releases/Cline/cline-2026-03-06-v3-71-0-github-294051339-3a3148c3|v3.71.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -82,7 +84,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

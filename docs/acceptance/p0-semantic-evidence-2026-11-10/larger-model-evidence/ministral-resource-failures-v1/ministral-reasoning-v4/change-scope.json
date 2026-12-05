@@ -1,0 +1,9 @@
+{
+  "purpose": "Reduce cache residency after a preserved resource failure",
+  "changed": "Recompute the same prefix per record and release all record-local caches; total full-run deadlines cover the full record count at the unchanged300-second per-record bound plus600 seconds of setup",
+  "unchanged": "All complete prompts, model weights, native forward function, token sampling, seed, output parsing, per-record deadline, GPU limit and5GiB disk reserve",
+  "source_runner_sha256": "f9540543a316dffb2248f30a0aafcaa6f299175735436f19d202b7776e9c1bc9",
+  "new_runner_sha256": "581bb6598f1722c037ac1302b3685f6bfdf13b24cce54466b4fa8002c108e87f",
+  "prior_full_probe_valid": false,
+  "no_quality_score_claim": true
+}

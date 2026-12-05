@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 2a2c603d5f6797ab8ad9a685aeff8a41d14f3c02007d1e295790fd3f900c705a
+machine_hash: b79fb75d1c5da05ea7d421c61d61d14d1c907763ff69be0a535b2ec584adad1c
 product: claude-code
 product_name: Claude Code
 record:
@@ -46,8 +46,8 @@ record:
     retry…'
   type: change
 related_changes:
-- '[[Changes/Z.ai API/2026-06-16-achieves-open-source-sota-performance-on-coding-and-long-horizon-task-benchmarks|Achieves
-  open-source SOTA performance on coding and long-horizon task benchmarks…]]'
+- '[[Changes/AnythingLLM/2026-06-16-4-reliability-and-performance-changes-in-v1-14-1|4
+  Reliability and Performance changes in v1.14.1]]'
 - '[[Changes/ChatGPT/2026-06-17-with-scheduled-tasks-users-can-ask-chatgpt-to-send-reminders-handle-recurring-wo|With
   scheduled tasks, users can ask ChatGPT to send reminders, handle recurring…]]'
 - '[[Changes/ChatGPT/2026-06-17-all-tasks-are-faster-and-more-reliable|All tasks are
@@ -63,6 +63,8 @@ type: change
 # Improved auto-retry: API connection drops mid-thinking now automatically retry…
 
 **Claude Code** · 2026-06-17 · [[Themes/reliability-performance|Reliability and Performance]] · [Official source](https://github.com/anthropics/claude-code/releases/tag/v2.1.181) · from [[Releases/Claude Code/claude-code-2026-06-17-v2-1-181-github-340975229-c771c493|v2.1.181]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -93,7 +95,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

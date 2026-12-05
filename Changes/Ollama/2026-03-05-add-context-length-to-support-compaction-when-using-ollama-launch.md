@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: f33249ed754e8498359c1ff8c38d117c9a4e8c4b3796792a620b2d6e31bb1428
+machine_hash: f82251c0f451f799c265bb2ad67e3f4e25a896008437182c856f0c95662d4c9a
 product: ollama
 product_name: Ollama
 record:
@@ -43,12 +43,12 @@ record:
   title: Add context length to support compaction when using `ollama launch`
   type: change
 related_changes:
+- '[[Changes/Claude Code/2026-03-05-3-context-window-changes-in-v2-1-69|3 Context
+  Window changes in v2.1.69]]'
 - '[[Changes/Codex CLI/2026-03-05-resuming-a-thread-now-preserves-its-stored-git-context-and-keeps-apps-enabled-av|Resuming
   a thread now preserves its stored git context and keeps apps enabled…]]'
 - '[[Changes/Codex CLI/2026-03-05-3-context-window-changes-in-rust-v0-110-0|3 Context
   Window changes in rust-v0.110.0]]'
-- '[[Changes/GitHub Copilot CLI/2026-03-05-session-usage-metrics-requests-tokens-code-changes-are-now-persisted-to-events-j|Session
-  usage metrics (requests, tokens, code changes) are now persisted…]]'
 source_release: '[[Releases/Ollama/ollama-2026-03-05-v0-17-7-github-293197220-f9bb1080|ollama-2026-03-05-v0-17-7-github-293197220-f9bb1080]]'
 source_type: github_releases
 theme: context-window
@@ -60,6 +60,8 @@ type: change
 # Add context length to support compaction when using `ollama launch`
 
 **Ollama** · 2026-03-05 · [[Themes/context-window|Context Window]] · [Official source](https://github.com/ollama/ollama/releases/tag/v0.17.7) · from [[Releases/Ollama/ollama-2026-03-05-v0-17-7-github-293197220-f9bb1080|v0.17.7]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -77,14 +79,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Context Window
 
-- Earlier: 2026-03-05 · GitHub Copilot CLI · [[Changes/GitHub Copilot CLI/2026-03-05-session-usage-metrics-requests-tokens-code-changes-are-now-persisted-to-events-j|Session usage metrics (requests, tokens, code changes) are now persisted…]]
+- Earlier: 2026-03-05 · Codex CLI · [[Changes/Codex CLI/2026-03-05-3-context-window-changes-in-rust-v0-110-0|3 Context Window changes in rust-v0.110.0]]
 - Later: 2026-03-06 · GitHub Copilot CLI · [[Changes/GitHub Copilot CLI/2026-03-06-improve-explore-agent-precision-and-large-repository-support-with-better-context|Improve explore agent precision and large repository support with better context sharing]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

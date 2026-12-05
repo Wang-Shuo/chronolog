@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 82225f63167a43c0c9ffb19dbb4ffd5f45dfcf03ca81d8979c7be90d4d9ec52d
+machine_hash: ce9a375d430a494f32db7366dc4bd6af78a385ef4c52e7552073993e6363d104
 product: cursor
 product_name: Cursor
 record:
@@ -57,10 +57,10 @@ record:
   title: The agents that run in the Cursor desktop app, CLI, and web app are now accessible…
   type: change
 related_changes:
-- '[[Changes/Wispr Flow/2026-04-24-insights-see-how-you-use-flow-desktop|Insights:
-  see how you use Flow (Desktop)]]'
-- '[[Changes/Wispr Flow/2026-04-24-auto-cleanup-choose-how-much-flow-edits-for-you-desktop|Auto
-  Cleanup: choose how much Flow edits for you (Desktop)]]'
+- '[[Changes/Wispr Flow/2026-04-24-cleaner-notification-tray-android|Cleaner notification
+  tray (Android)]]'
+- '[[Changes/Wispr Flow/2026-04-24-adjustable-bubble-opacity-android|Adjustable bubble
+  opacity (Android)]]'
 - '[[Changes/OpenCode/2026-04-28-desktop-per-workspace-icon-overrides-now-stay-applied-for-subdirectories-in-the|Desktop
   Per-workspace icon overrides now stay applied for subdirectories in the same repo]]'
 source_release: '[[Releases/Cursor/cursor-2026-04-29-build-programmatic-agents-with-the-cursor-sdk-https-cursor-com-c-b4665fa3|cursor-2026-04-29-build-programmatic-agents-with-the-cursor-sdk-https-cursor-com-c-b4665fa3]]'
@@ -74,6 +74,8 @@ type: change
 # The agents that run in the Cursor desktop app, CLI, and web app are now accessible…
 
 **Cursor** · 2026-04-29 · [[Themes/mobile-desktop|Mobile and Desktop]] · [Official source](https://cursor.com/changelog/sdk-release) · from [[Releases/Cursor/cursor-2026-04-29-build-programmatic-agents-with-the-cursor-sdk-https-cursor-com-c-b4665fa3|Build programmatic agents with the Cursor SDK]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -101,7 +103,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: pricing
-machine_hash: c91119bfafe845d4d046ee46c2fdf3a68c265ec162da9182560922ec6915334a
+machine_hash: 4ab957e67a54f78b7718676e6f98feb5a5934ff3df3eb9d388b2a8ed38b37151
 product: kimi-code
 product_name: Kimi Code
 record:
@@ -56,8 +56,8 @@ record:
   title: Automatically compress oversized images before they reach the model, downsampling…
   type: change
 related_changes:
-- '[[Changes/OpenCode/2026-06-30-sdk-add-a-live-event-subscription-stream|SDK Add
-  a live event subscription stream]]'
+- '[[Changes/OpenClaw/2026-06-30-when-a-codex-subscription-reaches-its-usage-limit-openclaw-now-moves-to-configur|When
+  a Codex subscription reaches its usage limit, OpenClaw now moves to configured…]]'
 - '[[Changes/Recraft/2026-07-01-credit-cost-is-21-credits-per-second|Credit cost is
   21 credits per second]]'
 - '[[Changes/Recraft/2026-07-01-cost-7-credits-per-generation|Cost: 7 credits per
@@ -73,6 +73,8 @@ type: change
 # Automatically compress oversized images before they reach the model, downsampling…
 
 **Kimi Code** · 2026-07-02 · [[Themes/pricing-model|Pricing Model]] · Pricing · [Official source](https://github.com/MoonshotAI/kimi-code/blob/main/docs/en/release-notes/changelog.md) · from [[Releases/Kimi Code/kimi-code-2026-07-02-0-22-0-964e2a9d|Kimi Code 0.22.0 (2026-07-02)]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -103,7 +105,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 2175fc388271669565ec3bbc7a2a21a12f75f15a165378ef422eadd7046936b5
+machine_hash: aeff37eb5540804c916e29607f5d4a06b5a1c97bb19c259ce6b32a30c9dd40ba
 product: claude-code
 product_name: Claude Code
 record:
@@ -41,10 +41,10 @@ record:
   title: '`--resume`/`--continue` now resurrects unexpired scheduled tasks'
   type: change
 related_changes:
+- '[[Changes/Raycast/2026-04-03-calendar-improve-auto-join-scheduler-reliability-during-sleep-wake-cycles|Calendar:
+  Improve auto-join scheduler reliability during sleep/wake cycles]]'
 - '[[Changes/Microsoft 365 Copilot/2026-04-07-edit-scheduled-prompts-for-copilot-windows-mac-web-microsoft-365-copilot-chat|Edit
   scheduled prompts for Copilot Windows, Mac, Web (Microsoft 365 Copilot chat)]]'
-- '[[Changes/Z.ai API/2026-04-07-designed-for-long-horizon-tasks-glm-5-1-can-work-independently-for-up-to-8-hours|Designed
-  for long-horizon tasks, GLM-5.1 can work independently for up to 8 hours…]]'
 - '[[Changes/Claude Code/2026-04-13-proactive-is-now-an-alias-for-loop|/proactive
   is now an alias for /loop]]'
 source_release: '[[Releases/Claude Code/claude-code-2026-04-15-v2-1-110-github-309583669-83ce1e59|claude-code-2026-04-15-v2-1-110-github-309583669-83ce1e59]]'
@@ -58,6 +58,8 @@ type: change
 # `--resume`/`--continue` now resurrects unexpired scheduled tasks
 
 **Claude Code** · 2026-04-15 · [[Themes/automation-scheduling|Automation and Scheduling]] · [Official source](https://github.com/anthropics/claude-code/releases/tag/v2.1.110) · from [[Releases/Claude Code/claude-code-2026-04-15-v2-1-110-github-309583669-83ce1e59|v2.1.110]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -89,7 +91,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-change-gain-with-volume-automation|Change gain, with volume automation]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-change-gain-with-volume-automation|Change gain, with volume automation]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

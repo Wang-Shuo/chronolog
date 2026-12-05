@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: d6c7bac148103703b556b9a65316297bc3311dd90a0993bca84646997ad61e0a
+machine_hash: c593ec1db2253760124a50788557b44a96d53172bfd9642b84fda1e45cfc1ae1
 product: cursor
 product_name: Cursor
 record:
@@ -59,6 +59,8 @@ type: change
 # C# and F# now properly render in the chat
 
 **Cursor** · 2023-07-27 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://cursor.com/changelog/0-5-0) · from [[Releases/Cursor/cursor-2023-07-27-0-5-0-https-cursor-com-changelog-0-5-0-55901f62|Enterprise subscription support & misc fixes]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -84,7 +86,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

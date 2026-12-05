@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 2cb50b1e7a98491c1a1c2f2f20537216dc5db77113ceee197afec26a34439355
+machine_hash: 4d2ac93d930aa09e448b26a07412016d135c9e558f610a5e501b5dd107b0b49b
 product: cline
 product_name: Cline
 record:
@@ -65,6 +65,8 @@ type: change
 # Adds support for Azure OpenAI and Google Gemini (free for up to 15 requests per minute!)
 
 **Cline** · 2024-09-12 · [[Themes/model-support|Model Support]] · [Official source](https://github.com/cline/cline/releases/tag/v1.6.5) · from [[Releases/Cline/cline-2024-09-12-v1-6-5-github-174813626-863c9e42|v1.6.5]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -90,7 +92,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

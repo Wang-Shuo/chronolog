@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 4d0d5ec3a76f1fb4d89b3407a08d1fb1ee9f0fe5f5f6e6ac6c93e226f548b159
+machine_hash: 57518339ce0581e2f9fc62b0d8312bcce5a98002c7dd77c8d371bd9b972d917f
 product: heygen
 product_name: HeyGen
 record:
@@ -61,6 +61,8 @@ type: change
 # HeyGen is officially available on Android in the U.S
 
 **HeyGen** · 2025-11-30 · [[Themes/video-generation|Video Generation]] · [Official source](https://heygen.noticeable.news/publications/heygen-now-on-android) · from [[Releases/HeyGen/heygen-2025-11-30-https-heygen-noticeable-news-publications-heygen-now-on-android-9c2d416b|HeyGen now on Android]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -85,7 +87,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-10-21 · Descript · [[Changes/Descript/2020-10-21-descript-now-supports-additional-video-editing-features-to-help-you-create-profe|Descript now supports additional video editing features to help you create…]]
+- Earliest classified record in the tracked set (unreviewed): 2020-10-21 · Descript · [[Changes/Descript/2020-10-21-descript-now-supports-additional-video-editing-features-to-help-you-create-profe|Descript now supports additional video editing features to help you create…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

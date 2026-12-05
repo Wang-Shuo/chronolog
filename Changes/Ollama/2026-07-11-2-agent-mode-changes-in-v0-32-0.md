@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 895ad654f012bdcae04ee2d025a981fe03170720aa363d1929cf48b9267c7316
+machine_hash: 44f70918e8470b8e6057c1b809d0aafdfd8f9ad54cfab63ab17b9a5e841e6882
 product: ollama
 product_name: Ollama
 record:
@@ -62,6 +62,8 @@ type: change
 # 2 Agent Mode changes in v0.32.0
 
 **Ollama** · 2026-07-11 · [[Themes/agent-mode|Agent Mode]] · Digest · [Official source](https://github.com/ollama/ollama/releases/tag/v0.32.0) · from [[Releases/Ollama/ollama-2026-07-11-v0-32-0-github-351850301-68b2e6d4|v0.32.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -90,7 +92,7 @@ Source: https://github.com/ollama/ollama/releases/tag/v0.32.0
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

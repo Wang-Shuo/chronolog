@@ -39,8 +39,8 @@ def active_cards() -> list[dict]:
         meta = frontmatter.load(path).metadata
         if meta.get('superseded') is True or meta.get('source_type') == 'fixture':
             continue
-        cards.append({'card_id': str(meta['card_id']), 'theme': meta['theme'],
-                      'product': meta.get('product')})
+        if meta.get('record'):
+            cards.append(meta['record'])
     return cards
 
 
@@ -110,17 +110,25 @@ def test_product_positioning_limitations_and_contiguous_eras(product):
 
 def test_curated_key_moments_are_active_cards_of_their_theme_and_balanced():
     cards = active_cards()
-    curated, warnings = key_moments(EDITORIAL, cards)
+    selected = {review['card_id'] for reviews in EDITORIAL['key_moments'].values() for review in reviews}
+    release_ids = {card['source_release'] for card in cards if card['card_id'] in selected}
+    releases = [frontmatter.load(path)['record'] for path in (ROOT / 'Releases').glob('*/*.md')
+                if path.stem in release_ids]
+    curated, warnings = key_moments(EDITORIAL, cards, releases)
     assert warnings == []
     product_of = {card['card_id']: card['product'] for card in cards}
     for theme in ('agent-mode', 'pricing-model'):
-        ids = curated[theme]
+        ids = [review['card_id'] for review in curated[theme]]
         assert 10 <= len(ids) <= 16, theme
         products = {product_of[card_id] for card_id in ids}
         years = {card_id.split('-')[-4] if card_id.startswith('claude-code') else card_id.split('-')[1]
                  for card_id in ids}
         assert products == {'chatgpt', 'cursor', 'claude-code'}, theme
-        assert len(years) >= 3, theme
+        # The vague 2023 "agents" nightly note no longer proves an execution
+        # capability. Do not manufacture older evidence to meet a year quota.
+        assert len(years) >= (2 if theme == 'agent-mode' else 3), theme
+    assert 'cursor-2023-07-06-d7057e' not in selected
+    assert 'claude-code-2026-05-19-3cdb1c' not in selected
 
 
 def test_theme_narratives_show_only_when_every_cited_release_is_in_the_run():

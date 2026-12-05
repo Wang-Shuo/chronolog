@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 78ab8fd6a4cf456c3ee83816516818b03ef34e6a322d6225568e9ea2636edced
+machine_hash: 94bae87713d4df32812e2ec826944988c3194939eabed9cea0d2b4acd7d75a25
 product: aider
 product_name: Aider
 record:
@@ -56,6 +56,8 @@ type: change
 # Properly override `GIT_EDITOR` env for commits if it is already set
 
 **Aider** · 2024-06-04 · [[Themes/editor-experience|Editor Experience]] · [Official source](https://github.com/Aider-AI/aider/releases/tag/v0.37.0) · from [[Releases/Aider/aider-2024-06-04-v0-37-0-github-158850149-b4830675|v0.37.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -84,7 +86,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

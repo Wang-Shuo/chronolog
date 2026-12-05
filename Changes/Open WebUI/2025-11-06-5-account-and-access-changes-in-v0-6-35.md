@@ -19,7 +19,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: e232fd5f7e14b7ddf00cdeeb35bc3a45ec929ebce1a490c3a9cbef04c0da4bbf
+machine_hash: 10c73b01488940aef064e2a55b2825b7d8fa92de6acdcebf84380a4267e8a2b8
 product: open-webui
 product_name: Open WebUI
 record:
@@ -60,8 +60,8 @@ record:
   title: 5 Account and Access changes in v0.6.35
   type: change
 related_changes:
-- '[[Changes/Gemini CLI/2025-11-04-disable-model-routing-for-oauth-users-by-mrcabbage972-in-https-github-com-google|Disable
-  model routing for oauth users]]'
+- '[[Changes/Lovable/2025-11-05-workspace-only-publishing-business-enterprise-plans|Workspace-only
+  publishing (Business & Enterprise plans)]]'
 - '[[Changes/Ollama/2025-11-05-ollama-will-now-show-login-instructions-when-switching-to-a-cloud-model-in-inter|Ollama
   will now show login instructions when switching to a cloud model…]]'
 - "[[Changes/Open WebUI/2025-11-06-oauth-group-parsing-now-supports-configurable-separators-via-the-oauth-groups-se|\U0001F510
@@ -77,6 +77,8 @@ type: change
 # 5 Account and Access changes in v0.6.35
 
 **Open WebUI** · 2025-11-06 · [[Themes/account-access|Account and Access]] · Digest · [Official source](https://github.com/open-webui/open-webui/releases/tag/v0.6.35) · from [[Releases/Open WebUI/open-webui-2025-11-06-v0-6-35-github-260376122-7fa65234|v0.6.35]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -128,7 +130,7 @@ Source: https://github.com/open-webui/open-webui/releases/tag/v0.6.35
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

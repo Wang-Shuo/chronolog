@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 9397d5f3fe86a3c1f40f76f457fd7bc1b7a15c0bef51c2fad2236f4879ddf2f5
+machine_hash: c46d19a1061629ac4641eb7b511b105d8aaeaf98a5658fb594f15c3267feb747
 product: dify
 product_name: Dify
 record:
@@ -60,6 +60,8 @@ type: change
 # Chore: Add type files and unit test ci for Node.js SDK
 
 **Dify** · 2024-02-19 · [[Themes/apps-integrations|Apps and Integrations]] · [Official source](https://github.com/langgenius/dify/releases/tag/0.5.6) · from [[Releases/Dify/dify-2024-02-19-0-5-6-github-142556067-45a96eb6|v0.5.6]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,7 +88,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

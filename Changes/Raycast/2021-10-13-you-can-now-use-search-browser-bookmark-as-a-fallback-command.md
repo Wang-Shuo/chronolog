@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: e56df592da20b7ec6ff9f18c4701f698fd82eed955252707365d1570c4583dc8
+machine_hash: 9c688a6f697b1d297448645b097e180420a135aba691a2d87e5ebb5e883352fa
 product: raycast
 product_name: Raycast
 record:
@@ -60,6 +60,8 @@ type: change
 # Use Search Browser Bookmark as a Fallback Command
 
 **Raycast** · 2021-10-13 · [[Themes/developer-workflow|Developer Workflow]] · [Official source](https://www.raycast.com/changelog/macos-v1/1-25-0) · from [[Releases/Raycast/raycast-2021-10-13-macos-v1-1-25-0-fb22d58d|Raycast macos-v1 1.25.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -73,8 +75,8 @@ type: change
 
 - [[Changes/Raycast/2021-10-13-command-1-9-shortcuts-now-work-as-expected-in-the-search-menu-items-command|Command + 1...9 shortcuts now work as expected in the Search Menu Items command]] · Interface Experience
 - [[Changes/Raycast/2021-10-13-extensions-api-store-beta|Extensions API & Store Beta]] · Apps and Integrations
+- [[Changes/Raycast/2021-10-13-you-can-now-navigate-to-any-extension-in-preferences-directly-from-the-root-sear|Navigate to any extension in Preferences directly from the root search using the new…]] · Interface Experience
 - [[Changes/Raycast/2021-10-13-the-calculator-now-automatically-handles-daylight-times-when-working-with-easter|The Calculator now automatically handles daylight times when working with Eastern…]] · Other changes
-- [[Changes/Raycast/2021-10-13-you-can-now-navigate-to-any-extension-in-preferences-directly-from-the-root-sear|Navigate to any extension in Preferences directly from the root search using the new…]] · Other changes
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
@@ -87,7 +89,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
+- Earliest classified record in the tracked set (unreviewed): 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

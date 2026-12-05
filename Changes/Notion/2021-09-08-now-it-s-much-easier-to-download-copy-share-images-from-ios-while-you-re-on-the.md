@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: e1a0fdae9a1f5fbc3154929397f81106d8659ffb322da90eca8b8e5a85fb2160
+machine_hash: ada17e67a5b3e338e6ddbfe961e1f53ec43a00b76c053f4b8a4df9c4e81d4044
 product: notion
 product_name: Notion
 record:
@@ -46,11 +46,11 @@ record:
     on the go
   type: change
 related_changes:
-- '[[Changes/Raycast/2021-07-29-2-interface-experience-changes-in-raycast-macos-v1-1-21-0|2
-  Interface Experience changes in Raycast macos-v1 1.21.0]]'
-- '[[Changes/Raycast/2021-08-25-3-interface-experience-changes-in-raycast-macos-v1-1-22-0|3
-  Interface Experience changes in Raycast macos-v1 1.22.0]]'
+- '[[Changes/Raycast/2021-08-25-the-configure-command-action-panel-item-on-the-root-search-will-now-always-take|The
+  Configure Command action panel item ( ⌘ ⇧ , ) on the root search will now always…]]'
 - '[[Changes/Descript/2021-09-08-studio-sound-improvements|Studio Sound improvements]]'
+- '[[Changes/Notion/2021-09-08-on-ios-you-can-now-close-your-mobile-keyboard-by-swiping-it-down|On
+  iOS, you can now close your mobile keyboard by swiping it down]]'
 source_release: '[[Releases/Notion/notion-2021-09-08-https-www-notion-com-releases-2021-09-08-cd974219|notion-2021-09-08-https-www-notion-com-releases-2021-09-08-cd974219]]'
 source_type: notion_changelog
 theme: interface-experience
@@ -63,6 +63,8 @@ type: change
 # Now it's much easier to download, copy & share images from iOS while you're on the go
 
 **Notion** · 2021-09-08 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://www.notion.com/releases/2021-09-08) · from [[Releases/Notion/notion-2021-09-08-https-www-notion-com-releases-2021-09-08-cd974219|Acquiring Automate.io]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -74,7 +76,7 @@ type: change
 <!-- chronolog:begin region="context" -->
 ## Also in this release
 
-- [[Changes/Notion/2021-09-08-on-ios-you-can-now-close-your-mobile-keyboard-by-swiping-it-down|On iOS, you can now close your mobile keyboard by swiping it down]] · Mobile and Desktop
+- [[Changes/Notion/2021-09-08-on-ios-you-can-now-close-your-mobile-keyboard-by-swiping-it-down|On iOS, you can now close your mobile keyboard by swiping it down]] · Interface Experience
 - [[Changes/Notion/2021-09-08-pages-load-faster-on-android|Pages load faster on Android 📈]] · Reliability and Performance
 - [[Changes/Notion/2021-09-08-better-url-properties-in-databases|Better URL properties in databases]] · Editor Experience
 - [[Changes/Notion/2021-09-08-admins-in-enterprise-plan-workspaces-can-now-generate-a-scim-api-token-in-the-se|Admins in Enterprise Plan workspaces can now generate a SCIM API token…]] · Enterprise and Administration
@@ -86,13 +88,13 @@ type: change
 ## Nearby in Interface Experience
 
 - Earlier: 2021-09-08 · Descript · [[Changes/Descript/2021-09-08-studio-sound-improvements|Studio Sound improvements]]
-- Later: 2021-09-21 · Descript · [[Changes/Descript/2021-09-21-preview-our-new-clip-inspector|Preview our new clip inspector]]
+- Later: 2021-09-10 · Raycast · [[Changes/Raycast/2021-09-10-improved-performance-in-the-root-search|Improved performance in the root search]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

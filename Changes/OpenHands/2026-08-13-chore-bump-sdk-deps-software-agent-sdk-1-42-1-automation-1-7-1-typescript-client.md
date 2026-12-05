@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: change
-machine_hash: c2d3bba44b6fffb0fc8210e348433a0f966e580aec6b15f3f553ca2d2459bb22
+machine_hash: 43ca09e741059cc2c61a8bd721a1e7f2e25833a25ac5aca7840e8450e6b5c51d
 product: openhands
 product_name: OpenHands
 record:
@@ -72,6 +72,8 @@ type: change
 # chore: bump SDK deps…
 
 **OpenHands** · 2026-08-13 · [[Themes/automation-scheduling|Automation and Scheduling]] · [Official source](https://github.com/OpenHands/OpenHands/releases/tag/v1.13.0) · from [[Releases/OpenHands/openhands-2026-08-13-v1-13-0-github-369624211-7e45f0bf|v1.13.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -99,7 +101,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-change-gain-with-volume-automation|Change gain, with volume automation]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-change-gain-with-volume-automation|Change gain, with volume automation]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

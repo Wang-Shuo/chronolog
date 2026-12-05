@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: pricing
-machine_hash: d5fb8e3c2034d6f532a04761ee76bed1346cd66ccaa0d01025b512b7cc79931e
+machine_hash: 6ab4aa1c13f03a50171aefbecc31a84b9cb899b874bb412c6e53ba45604814c6
 product: recraft
 product_name: Recraft
 record:
@@ -58,6 +58,8 @@ type: change
 # New model: Seedream 5.0 Lite
 
 **Recraft** · 2026-02-27 · [[Themes/pricing-model|Pricing Model]] · Pricing · [Official source](https://feedback.recraft.ai/changelog/new-model-seedream-50-lite) · from [[Releases/Recraft/recraft-2026-02-27-69a207c6fa6387600a33ada4-e955954d|New model: Seedream 5.0 Lite]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -80,7 +82,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

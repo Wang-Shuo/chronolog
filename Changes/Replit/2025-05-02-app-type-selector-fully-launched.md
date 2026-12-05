@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 4f65a360629e5d64df80dc2148c38cbc9675a91a583d9129a5adf8c2748563f1
+machine_hash: 504a2b89d31e95dbfe9cb7620b513fbbb61df1bd460de5ce8b1c3b60edd8fa24
 product: replit
 product_name: Replit
 record:
@@ -64,6 +64,8 @@ type: change
 # App type selector fully launched
 
 **Replit** · 2025-05-02 · [[Themes/reliability-performance|Reliability and Performance]] · Launch · [Official source](https://docs.replit.com/updates/2025/05/02/changelog) · from [[Releases/Replit/replit-2025-05-02-2025-05-02-ceaa92ef|Replit updates — 2025-05-02]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -90,7 +92,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

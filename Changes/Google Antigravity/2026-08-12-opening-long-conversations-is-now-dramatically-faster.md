@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 896db0f0c69898b8047bd60ac9c6314e4393015a58c52767f18c7ec8fd59fbc9
+machine_hash: b063ecdf4f3144c0c49ab6db8696123f423ccc920cbb8d52bd229cbcd7cd8125
 product: google-antigravity
 product_name: Google Antigravity
 record:
@@ -58,6 +58,8 @@ type: change
 # Opening long conversations is now dramatically faster
 
 **Google Antigravity** · 2026-08-12 · [[Themes/reliability-performance|Reliability and Performance]] · [Official source](https://antigravity.google/releases?tab=ide&version=2.5.2) · from [[Releases/Google Antigravity/google-antigravity-2026-08-12-rel-ide-2-5-2-37e14a82|IDE v2.5.2 — Queued Messages, File Attachments, and Performance Improvements]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,7 +89,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

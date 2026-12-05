@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: f35ed2514d39f2763fcc57f6648b5608327d956e3bc084f4af7a7913dbb4b254
+machine_hash: 559397d058028373a2fd0f6d4bc0a5eb0ac4873dd925197ee1cd12d2d9eea30b
 product: descript
 product_name: Descript
 record:
@@ -52,6 +52,8 @@ type: change
 # Support for Inline Notes
 
 **Descript** · 2018-07-09 · [[Themes/voice|Voice and Audio]] · [Official source](https://feedback.descript.com/changelog/support-for-inline-notes) · from [[Releases/Descript/descript-2018-07-09-5d28116ee4e70b72d4eda222-c251f274|Support for Inline Notes]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -73,7 +75,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry among the 45 tracked products.
+- Earliest classified record among the 45 tracked products (unreviewed; not a capability launch date).
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

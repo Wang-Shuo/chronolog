@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: cfb268c0131529d28ac8bc8e5b8ce8d8dfee2608416056dd37793612015ca4a2
+machine_hash: cf6d002596f8cdc6031a330ec8baac4aa0b2b2633f254028076e0168432b8826
 product: lm-studio
 product_name: LM Studio
 record:
@@ -63,6 +63,8 @@ type: change
 # [Mac] Added support for the Splash engine on Apple Silicon M3 or newer running macOS…
 
 **LM Studio** · 2026-09-19 · [[Themes/mobile-desktop|Mobile and Desktop]] · [Official source](https://lmstudio.ai/changelog/lmstudio/lmstudio-v0.4.25) · from [[Releases/LM Studio/lm-studio-2026-09-19-0-4-25-edcb168c|LM Studio 0.4.25]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -85,7 +87,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

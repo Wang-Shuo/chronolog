@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: pricing
-machine_hash: 248312eae9620e80401c2eab3c0bd41dabdd5dd7af58216b8373155a61b80522
+machine_hash: 52b0bbb906143e1837b139354d4a535c21f7b8d4c62f4439823662032b78189b
 product: synthesia
 product_name: Synthesia
 record:
@@ -64,6 +64,8 @@ type: change
 # Track credit usage with the Billing API
 
 **Synthesia** · 2026-09-09 · [[Themes/pricing-model|Pricing Model]] · Pricing · [Official source](https://www.synthesia.io/updates/track-credit-usage-with-the-billing-api) · from [[Releases/Synthesia/synthesia-2026-09-09-https-www-synthesia-io-updates-track-credit-usage-with-the-billi-a84c547e|Track credit usage with the Billing API]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,7 +88,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

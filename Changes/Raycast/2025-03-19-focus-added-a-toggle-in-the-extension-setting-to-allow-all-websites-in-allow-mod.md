@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: a4869139999f0e98b34bd65e1a63856bc8697072fdf836a69e5f925045e2dc8f
+machine_hash: 0acd092e399e672e8eb9ebedbb0b19c5af6add55e653f124880fa8a51b7568c1
 product: raycast
 product_name: Raycast
 record:
@@ -63,6 +63,8 @@ type: change
 # Focus: Added a toggle in the extension setting to allow all websites in Allow mode…
 
 **Raycast** · 2025-03-19 · [[Themes/editor-experience|Editor Experience]] · [Official source](https://www.raycast.com/changelog/macos-v1/1-94-0) · from [[Releases/Raycast/raycast-2025-03-19-macos-v1-1-94-0-1e85a2ef|Raycast macos-v1 1.94.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -83,13 +85,13 @@ type: change
 ## Nearby in Editor Experience
 
 - Earlier: 2025-03-19 · Devin · [[Changes/Devin/2025-03-19-easily-tag-file-name-to-reference-files-in-devin-s-input-box-so-devin-can-quickl|Easily tag @file_name to reference files in Devin's input box so Devin can quickly…]]
-- Later: 2025-03-21 · Aider · [[Changes/Aider/2025-03-21-added-commands-to-switch-between-model-types-editor-model-for-editor-model-and-w|Added commands to switch between model types]]
+- Later: 2025-03-21 · Replit · [[Changes/Replit/2025-03-21-visual-editor|Visual Editor]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

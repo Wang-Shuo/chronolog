@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: f3d569d70995b45d39d0b42330d6f4e398c602d0cb6b7ddbbc02eee68fa3d4d4
+machine_hash: e9fc1b533893b6893cb265f4ecf330e8322b91ce5e1206d9ffa628e32eb152a6
 product: elevenlabs
 product_name: ElevenLabs
 record:
@@ -69,6 +69,8 @@ type: change
 # ElevenCreative Studio
 
 **ElevenLabs** · 2026-03-16 · [[Themes/model-support|Model Support]] · Launch · [Official source](https://elevenlabs.io/docs/changelog/2026/3/16) · from [[Releases/ElevenLabs/elevenlabs-2026-03-16-2026-03-16-c52d3abb|ElevenLabs updates — 2026-03-16]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,9 +89,8 @@ type: change
 - [[Changes/ElevenLabs/2026-03-16-packages|Packages]] · Voice and Audio
 - [[Changes/ElevenLabs/2026-03-16-javascript-sdk|JavaScript SDK]] · Apps and Integrations
 - [[Changes/ElevenLabs/2026-03-16-python-sdk|Python SDK]] · Multimodal Input
-- [[Changes/ElevenLabs/2026-03-16-sdk-releases|SDK Releases]] · Apps and Integrations
 - [[Changes/ElevenLabs/2026-03-16-music|Music]] · Model Support
-- [[Changes/ElevenLabs/2026-03-16-ios-sdk|iOS SDK]] · Mobile and Desktop
+- [[Changes/ElevenLabs/2026-03-16-ios-sdk|iOS SDK]] · Voice and Audio
 - [[Changes/ElevenLabs/2026-03-16-elevenagents|ElevenAgents]] · Agent Mode
 <!-- chronolog:end -->
 
@@ -103,7 +104,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

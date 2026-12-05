@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: d04044796ec5bb5b2fc8736e53a548ac4aba24d9a69388429b38da7a44c5bd83
+machine_hash: 468c165c0a7160a0f9fa9a3601cd49ce14151ce10235b20f580f3f97c64ae3e2
 product: notion
 product_name: Notion
 record:
@@ -51,10 +51,12 @@ record:
   title: Download pages for offline use
   type: change
 related_changes:
-- '[[Changes/Lovable/2025-08-11-lovable-business-plan|Lovable Business plan]]'
+- '[[Changes/Synthesia/2025-08-08-turn-a-simple-text-prompt-into-an-8-second-1080p-video-clip-then-reuse-it-anywhe|Create
+  video assets with Veo 3]]'
+- '[[Changes/Open WebUI/2025-08-09-3-enterprise-and-administration-changes-in-v0-6-19|3
+  Enterprise and Administration changes in v0.6.19]]'
 - '[[Changes/Devin/2025-08-12-enhanced-enterprise-consumption-dashboard|Enhanced Enterprise
   Consumption Dashboard]]'
-- '[[Changes/Devin/2025-08-12-enterprise-logout-access|Enterprise Logout Access]]'
 source_release: '[[Releases/Notion/notion-2025-08-19-https-www-notion-com-releases-2025-08-19-87113ed0|notion-2025-08-19-https-www-notion-com-releases-2025-08-19-87113ed0]]'
 source_type: notion_changelog
 theme: enterprise-admin
@@ -66,6 +68,8 @@ type: change
 # Download pages for offline use
 
 **Notion** · 2025-08-19 · [[Themes/enterprise-admin|Enterprise and Administration]] · Launch · [Official source](https://www.notion.com/releases/2025-08-19) · from [[Releases/Notion/notion-2025-08-19-https-www-notion-com-releases-2025-08-19-87113ed0|Notion 2.53: Offline mode]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,14 +90,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Enterprise and Administration
 
-- Earlier: 2025-08-12 · Devin · [[Changes/Devin/2025-08-12-enterprise-logout-access|Enterprise Logout Access]]
+- Earlier: 2025-08-12 · Devin · [[Changes/Devin/2025-08-12-enhanced-enterprise-consumption-dashboard|Enhanced Enterprise Consumption Dashboard]]
 - Later: 2025-08-20 · Claude · [[Changes/Claude/2025-08-20-premium-seats-with-claude-code-for-team-and-enterprise-plans|Premium seats with Claude Code for Team and Enterprise plans]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
+- Earliest classified record in the tracked set (unreviewed): 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

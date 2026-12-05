@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: ae71ce7100cd863d8a95d08af2bbb3780698f8524bb810988c21f36fff2923fb
+machine_hash: 0a656a5fa12df7d9f0c037ac0ef3f5548b1b885437cee102beb2d5ca705100df
 product: devin
 product_name: Devin
 record:
@@ -46,10 +46,10 @@ record:
   title: Bulk import secrets
   type: change
 related_changes:
-- '[[Changes/Aider/2024-11-21-improved-model-settings-configuration-https-aider-chat-docs-config-adv-model-set|Improved
-  model settings…]]'
 - '[[Changes/ChatGPT/2024-11-22-the-new-chat-button-has-been-moved-to-the-left-of-the-model-picker-to-be-easier|The
   new chat button has been moved to the left of the Model Picker to be easier to access]]'
+- '[[Changes/ChatGPT/2024-11-22-improved-mobile-web-experience|Improved Mobile Web
+  Experience]]'
 - '[[Changes/ChatGPT/2024-11-22-sidebar-redesign-e6413a|Sidebar redesign]]'
 source_release: '[[Releases/Devin/devin-2024-11-22-2024-11-22-acc63d9d|devin-2024-11-22-2024-11-22-acc63d9d]]'
 source_type: devin_changelog
@@ -62,6 +62,8 @@ type: change
 # Bulk import secrets
 
 **Devin** · 2024-11-22 · [[Themes/interface-experience|Interface Experience]] · Launch · [Official source](https://docs.devin.ai/release-notes/2024) · from [[Releases/Devin/devin-2024-11-22-2024-11-22-acc63d9d|Devin updates — 2024-11-22]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -89,7 +91,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

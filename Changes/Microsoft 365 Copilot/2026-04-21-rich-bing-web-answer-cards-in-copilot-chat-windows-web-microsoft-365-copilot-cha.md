@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 7643cf982c4ffa9c78a95a14ba9a3343de5394f4481d687adc9c4721ee82ea4e
+machine_hash: 2d851c7e9213c5990d54f161c900f24eb6bca95753a46a76697650950455e621
 product: microsoft-365-copilot
 product_name: Microsoft 365 Copilot
 record:
@@ -65,6 +65,8 @@ type: change
 # Rich Bing web answer cards in Copilot Chat [Windows, Web] (Microsoft 365 Copilot chat)
 
 **Microsoft 365 Copilot** · 2026-04-21 · [[Themes/editor-experience|Editor Experience]] · Launch · [Official source](https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes#april-21-2026) · from [[Releases/Microsoft 365 Copilot/microsoft-365-copilot-2026-04-21-2026-04-21-ee8b8ec6|Microsoft 365 Copilot updates — 2026-04-21]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -91,7 +93,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

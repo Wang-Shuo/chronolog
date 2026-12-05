@@ -1,23 +1,24 @@
 ---
 card_id: microsoft-365-copilot-2026-01-13-96909b
 date: '2026-01-13'
-description: 'Microsoft 365 Copilot · 2026-01-13 · Mobile and Desktop: Use the new
-  Library in the Microsoft 365 Copilot app to easily find and manage your Copilot-created…'
+description: 'Microsoft 365 Copilot · 2026-01-13 · Files and Data: Use the new Library
+  in the Microsoft 365 Copilot app to easily find and manage your Copilot-created
+  images…'
 diffusion:
-  first_in_tracked: '[[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command
-    + R to insert a speaker label (ctrl + R on Windows)]]'
+  first_in_tracked: '[[Changes/Descript/2019-09-18-in-document-export-there-s-a-field-where-the-user-can-add-the-number-of-seconds|Timecode
+    offset]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 2620
+  lag_days: 2309
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
-  theme: mobile-desktop
+  theme: file-data
   tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: a5b32a2c94b82679e4cbcb04b5c1914290cd51ab0e14662d525fdbc7cb29561c
+machine_hash: 713d80085fcde1ccfb62197074f9a25425d1a43cf312d8290dbeedba56775bec
 product: microsoft-365-copilot
 product_name: Microsoft 365 Copilot
 record:
@@ -41,20 +42,27 @@ record:
   slug: access-all-your-copilot-generated-content-in-one-library-android-windows-ios-mac
   source_release: microsoft-365-copilot-2026-01-13-2026-01-13-8b630154
   source_type: m365_copilot_changelog
-  theme: mobile-desktop
+  theme: file-data
+  theme_resolution: evidence-bound-semantic-review-v1
+  theme_review:
+    rationale: The new library organizes generated images and pages; device names
+      are availability context.
+    reviewed_on: '2026-11-10'
+    reviewer: Codex · archived-evidence semantic review
+    source_sha256: 81801b97c39bcba9c7800c0cfb98b9ae920985fb63673263e9328a841c7b4103
+    theme: file-data
   title: Access all your Copilot-generated content in one library [Android, Windows,
     iOS…
   type: change
 related_changes:
-- '[[Changes/Claude/2026-01-12-cowork-research-preview-on-claude-desktop-macos-only-for-max-plans|Cowork
-  research preview on Claude Desktop (macOS only) for Max plans]]'
-- '[[Changes/OpenCode/2026-01-12-3-mobile-and-desktop-changes-in-v1-1-15|3 Mobile
-  and Desktop changes in v1.1.15]]'
-- '[[Changes/OpenCode/2026-01-12-desktop-add-image-preview-support-for-image-attachments-in-desktop|Desktop
-  Add image preview support for image attachments in desktop]]'
+- '[[Changes/ElevenLabs/2026-01-12-knowledge-base|Knowledge Base]]'
+- '[[Changes/Dify/2026-01-13-4-files-and-data-changes-in-1-11-3|4 Files and Data changes
+  in 1.11.3]]'
+- '[[Changes/Microsoft 365 Copilot/2026-01-13-generate-office-documents-from-agents-in-copilot-studio-lite-windows-web-microso|Generate
+  Office documents from agents in Copilot Studio lite Windows…]]'
 source_release: '[[Releases/Microsoft 365 Copilot/microsoft-365-copilot-2026-01-13-2026-01-13-8b630154|microsoft-365-copilot-2026-01-13-2026-01-13-8b630154]]'
 source_type: m365_copilot_changelog
-theme: mobile-desktop
+theme: file-data
 title: Access all your Copilot-generated content in one library Android, Windows,
   iOS…
 type: change
@@ -63,7 +71,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # Access all your Copilot-generated content in one library [Android, Windows, iOS…
 
-**Microsoft 365 Copilot** · 2026-01-13 · [[Themes/mobile-desktop|Mobile and Desktop]] · Launch · [Official source](https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes#january-13-2026) · from [[Releases/Microsoft 365 Copilot/microsoft-365-copilot-2026-01-13-2026-01-13-8b630154|Microsoft 365 Copilot updates — 2026-01-13]]
+**Microsoft 365 Copilot** · 2026-01-13 · [[Themes/file-data|Files and Data]] · Launch · [Official source](https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes#january-13-2026) · from [[Releases/Microsoft 365 Copilot/microsoft-365-copilot-2026-01-13-2026-01-13-8b630154|Microsoft 365 Copilot updates — 2026-01-13]]
+
+Theme classification reviewed: 2026-11-10 · Codex · archived-evidence semantic review. This is not a capability launch-date review.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -88,16 +98,16 @@ type: change
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Mobile and Desktop
+## Nearby in Files and Data
 
-- Earlier: 2026-01-12 · OpenCode · [[Changes/OpenCode/2026-01-12-desktop-add-image-preview-support-for-image-attachments-in-desktop|Desktop Add image preview support for image attachments in desktop]]
-- Later: 2026-01-13 · OpenCode · [[Changes/OpenCode/2026-01-13-3-mobile-and-desktop-changes-in-v1-1-17|3 Mobile and Desktop changes in v1.1.17]]
+- Earlier: 2026-01-13 · Dify · [[Changes/Dify/2026-01-13-4-files-and-data-changes-in-1-11-3|4 Files and Data changes in 1.11.3]]
+- Later: 2026-01-14 · Codex CLI · [[Changes/Codex CLI/2026-01-14-9020-fix-tui-document-paste-burst-state-machine-joshka-oai|♯9020 fix(tui): document paste-burst state machine @joshka-oai]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-in-document-export-there-s-a-field-where-the-user-can-add-the-number-of-seconds|Timecode offset]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

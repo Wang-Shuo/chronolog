@@ -8,7 +8,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 2e8214ed8dace9b10be4d306e6dcb2207567d7ea5ed60a664e45c7870a53f768
+machine_hash: ce3af1b14229edee2002fad1d4bead752afef8e90cf9a383e073c4d0b169ee4b
 product: raycast
 product_name: Raycast
 record:
@@ -76,7 +76,7 @@ Source: https://www.raycast.com/changelog/windows/2-4
 ## Also in this release
 
 - [[Changes/Raycast/2026-09-14-store-added-update-details-showing-which-extensions-were-updated-skipped-removed|Store : Added update details showing which extensions were updated, skipped…]] · Apps and Integrations
-- [[Changes/Raycast/2026-09-14-system-new-toggle-airplane-mode-command-to-switch-airplane-mode-on-and-off-strai|System : New Toggle Airplane Mode command to switch airplane mode on and off…]] · Developer Workflow
+- [[Changes/Raycast/2026-09-14-system-new-toggle-airplane-mode-command-to-switch-airplane-mode-on-and-off-strai|System : New Toggle Airplane Mode command to switch airplane mode on and off…]] · Interface Experience
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->

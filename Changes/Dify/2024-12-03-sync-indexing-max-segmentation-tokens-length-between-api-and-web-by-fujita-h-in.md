@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: e57a3a0246ae99a694af102be7f7110e099f0afa4f9efaf2e647808e16920033
+machine_hash: ae2183df455adc8194aeb1b4be561e7e981b7ee6ccbed7c9060a63a7213264cd
 product: dify
 product_name: Dify
 record:
@@ -59,6 +59,8 @@ type: change
 # Sync INDEXING_MAX_SEGMENTATION_TOKENS_LENGTH between API and Web
 
 **Dify** · 2024-12-03 · [[Themes/context-window|Context Window]] · [Official source](https://github.com/langgenius/dify/releases/tag/0.13.0) · from [[Releases/Dify/dify-2024-12-03-0-13-0-github-188658250-1aa233f6|v0.13.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -89,7 +91,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

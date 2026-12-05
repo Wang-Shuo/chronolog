@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 211eda165a1cdc1f8e3c2472271412a705b4a6ec08191105e95de3ab10d426e3
+machine_hash: af41c0f571f7973d5b8991cd58b0f42cbfa504581b3958af9b7c3651ffc57eeb
 product: open-webui
 product_name: Open WebUI
 record:
@@ -46,10 +46,10 @@ record:
   title: 2 Reliability and Performance changes in v0.8.1
   type: change
 related_changes:
-- '[[Changes/Devin/2026-02-13-various-bug-fixes-and-performance-improvements-across-the-platform|Various
-  bug fixes and performance improvements across the platform]]'
 - '[[Changes/Superwhisper/2026-02-13-whisper-model-stability-improvements|Whisper
   model stability improvements]]'
+- '[[Changes/GitHub Copilot CLI/2026-02-14-reduced-memory-growth-in-long-sessions-by-evicting-transient-events-after-compac|Reduced
+  memory growth in long sessions by evicting transient events after compaction]]'
 - '[[Changes/GitHub Copilot CLI/2026-02-14-reduce-memory-usage-from-encoding-streaming-chunks|Reduce
   memory usage from encoding streaming chunks]]'
 source_release: '[[Releases/Open WebUI/open-webui-2026-02-14-v0-8-1-github-286288526-aa333d77|open-webui-2026-02-14-v0-8-1-github-286288526-aa333d77]]'
@@ -63,6 +63,8 @@ type: change
 # 2 Reliability and Performance changes in v0.8.1
 
 **Open WebUI** · 2026-02-14 · [[Themes/reliability-performance|Reliability and Performance]] · Digest · [Official source](https://github.com/open-webui/open-webui/releases/tag/v0.8.1) · from [[Releases/Open WebUI/open-webui-2026-02-14-v0-8-1-github-286288526-aa333d77|v0.8.1]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -99,7 +101,7 @@ Source: https://github.com/open-webui/open-webui/releases/tag/v0.8.1
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

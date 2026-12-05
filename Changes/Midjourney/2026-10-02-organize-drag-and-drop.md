@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 9b24a9009fd1c945a92875b667de65cad4f6810d16dbe59ff83047b79cb7270d
+machine_hash: 94791a41ab5f81bf87dd088586300c56f6572e721bcbeedefc3171466192d635
 product: midjourney
 product_name: Midjourney
 record:
@@ -46,6 +46,12 @@ record:
   theme: interface-experience
   theme_matches: []
   theme_resolution: manual-semantic-rule-v1
+  theme_review:
+    rationale: The archived excerpt supports this product/theme scope.
+    reviewed_on: '2026-11-10'
+    reviewer: Codex · archived-evidence semantic review
+    source_sha256: 673880439199428c4db4e33069ac2cb912032798d3de571218938a6e70afee4c
+    theme: interface-experience
   title: ORGANIZE & DRAG AND DROP
   type: change
 related_changes:
@@ -64,6 +70,8 @@ type: change
 # ORGANIZE & DRAG AND DROP
 
 **Midjourney** · 2026-10-02 · [[Themes/interface-experience|Interface Experience]] · Launch · [Official source](https://updates.midjourney.com/alpha-changelog-10-1-26/) · from [[Releases/Midjourney/midjourney-2026-10-02-https-updates-midjourney-com-alpha-changelog-10-1-26-83e7ba5a|Alpha Changelog - 10/1/26]]
+
+Theme classification reviewed: 2026-11-10 · Codex · archived-evidence semantic review. This is not a capability launch-date review.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -92,7 +100,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

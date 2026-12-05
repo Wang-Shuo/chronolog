@@ -1,23 +1,23 @@
 ---
 card_id: synthesia-2025-09-15-ee833f
 date: '2025-09-15'
-description: 'Synthesia · 2025-09-15 · Pricing Model: We''re thrilled to announce
+description: 'Synthesia · 2025-09-15 · Video Generation: We''re thrilled to announce
   that Express-2 avatars are live across all plans—with no limits and no extra cost.'
 diffusion:
-  first_in_tracked: '[[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer
-    Invoices]]'
+  first_in_tracked: '[[Changes/Descript/2020-10-21-descript-now-supports-additional-video-editing-features-to-help-you-create-profe|Descript
+    now supports additional video editing features to help you create…]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 2623
+  lag_days: 1790
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
-  theme: pricing-model
+  theme: video-generation
   tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 3c34577fa2771be2c8daebc31536e7ee0f8b9fb0b3fa1d921bf5663188d20599
+machine_hash: fdc060478cbd3539f0e997be795cbcd91ac768e068a0fe804cf2c98e3ac2888d
 product: synthesia
 product_name: Synthesia
 record:
@@ -38,20 +38,26 @@ record:
   slug: we-re-thrilled-to-announce-that-express-2-avatars-are-live-across-all-plans-with
   source_release: synthesia-2025-09-15-https-www-synthesia-io-updates-express-2-avatars-are-here-c998a9fc
   source_type: synthesia_changelog
-  theme: pricing-model
-  theme_matches: []
-  theme_resolution: manual-semantic-rule-v1
+  theme: video-generation
+  theme_resolution: evidence-bound-semantic-review-v1
+  theme_review:
+    rationale: Express-2 avatars become available; unchanged price is a rollout qualification.
+    reviewed_on: '2026-11-10'
+    reviewer: Codex · archived-evidence semantic review
+    source_sha256: 55d30b5f2eb71041bb7f92b19c78b3c1cc5e446c5edad2737f351e78e4136952
+    theme: video-generation
   title: Express-2 Avatars are here
   type: change
 related_changes:
-- '[[Changes/Replit/2025-08-29-organization-subscription-cancellation|Organization
-  subscription cancellation]]'
-- '[[Changes/Suno/2025-08-29-help-shape-suno-s-future-by-using-listen-rank-a-new-feature-to-rate-clips-by-oth|Listen
-  and Rank, Earn Free Credits!]]'
-- '[[Changes/Lovable/2025-09-01-flexible-plan-management|Flexible plan management]]'
+- '[[Changes/Descript/2025-08-14-introducing-image-to-avatar-customization|Introducing
+  Image-to-Avatar Customization]]'
+- '[[Changes/Descript/2025-08-14-good-looking-video-any-way-you-generate-it|Good-looking
+  video, any way you generate it]]'
+- '[[Changes/Descript/2025-08-29-what-is-optimize-file-size|What is "Optimize File
+  Size"?]]'
 source_release: '[[Releases/Synthesia/synthesia-2025-09-15-https-www-synthesia-io-updates-express-2-avatars-are-here-c998a9fc|synthesia-2025-09-15-https-www-synthesia-io-updates-express-2-avatars-are-here-c998a9fc]]'
 source_type: synthesia_changelog
-theme: pricing-model
+theme: video-generation
 title: Express-2 Avatars are here
 type: change
 ---
@@ -59,7 +65,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # Express-2 Avatars are here
 
-**Synthesia** · 2025-09-15 · [[Themes/pricing-model|Pricing Model]] · Launch · [Official source](https://www.synthesia.io/updates/express-2-avatars-are-here) · from [[Releases/Synthesia/synthesia-2025-09-15-https-www-synthesia-io-updates-express-2-avatars-are-here-c998a9fc|Express-2 Avatars are here]]
+**Synthesia** · 2025-09-15 · [[Themes/video-generation|Video Generation]] · Launch · [Official source](https://www.synthesia.io/updates/express-2-avatars-are-here) · from [[Releases/Synthesia/synthesia-2025-09-15-https-www-synthesia-io-updates-express-2-avatars-are-here-c998a9fc|Express-2 Avatars are here]]
+
+Theme classification reviewed: 2026-11-10 · Codex · archived-evidence semantic review. This is not a capability launch-date review.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -73,16 +81,16 @@ type: change
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Pricing Model
+## Nearby in Video Generation
 
-- Earlier: 2025-09-01 · Lovable · [[Changes/Lovable/2025-09-01-flexible-plan-management|Flexible plan management]]
-- Later: 2025-09-22 · ChatGPT · [[Changes/ChatGPT/2025-09-22-we-re-launching-chatgpt-go-our-low-cost-subscription-plan-in-indonesia-for-rp-75|ChatGPT launches ChatGPT Go, our low cost subscription plan, in Indonesia]]
+- Earlier: 2025-08-29 · Descript · [[Changes/Descript/2025-08-29-what-is-optimize-file-size|What is "Optimize File Size"?]]
+- Later: 2025-09-24 · Descript · [[Changes/Descript/2025-09-24-4-video-generation-changes-in-release-roundup-september-24th-2025|4 Video Generation changes in Release roundup—September 24th, 2025]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
+- Earliest classified record in the tracked set (unreviewed): 2020-10-21 · Descript · [[Changes/Descript/2020-10-21-descript-now-supports-additional-video-editing-features-to-help-you-create-profe|Descript now supports additional video editing features to help you create…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

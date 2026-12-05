@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: change
-machine_hash: d9e8799d7f9bf20f62241f8d460014fc15582f26a7753bd2d99f4713999354e2
+machine_hash: d778e62d2d03dc1006a13c592f0f742b52253f9845314618b84ac615730dfd92
 product: devin
 product_name: Devin
 record:
@@ -61,6 +61,8 @@ type: change
 # **Improved Repo Context**
 
 **Devin** · 2025-01-16 · [[Themes/context-window|Context Window]] · [Official source](https://docs.devin.ai/release-notes/2025) · from [[Releases/Devin/devin-2025-01-16-2025-01-16-0c36b1df|Devin updates — 2025-01-16]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -88,7 +90,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

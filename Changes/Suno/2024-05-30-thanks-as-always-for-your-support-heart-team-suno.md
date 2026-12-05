@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: ddcc14890f5b33df1784e17743af81789c8368b211f18f3a32dfa6594ed35b78
+machine_hash: 074c2a68032c12c845f48cd4a4dbd01a7b80887208766972d38592f47dc5352c
 product: suno
 product_name: Suno
 record:
@@ -43,8 +43,8 @@ record:
   title: Thanks, as always, for your support
   type: change
 related_changes:
-- "[[Changes/Open WebUI/2024-04-21-share-link-copy-button-fixed-bug-where-the-copy-button-wasn-t-copying-links-in-s|\U0001F517
-  Share Link Copy Button]]"
+- '[[Changes/Midjourney/2024-04-27-a-few-cool-features-in-rooms|A few cool features
+  in rooms]]'
 - "[[Changes/Open WebUI/2024-05-19-shared-chat-update-shared-chat-now-includes-creator-user-information|\U0001F464
   Shared Chat Update: Shared chat now includes creator user information]]"
 - '[[Changes/Devin/2024-05-29-playbooks-library|Playbooks Library]]'
@@ -59,6 +59,8 @@ type: change
 # Thanks, as always, for your support
 
 **Suno** · 2024-05-30 · [[Themes/collaboration|Collaboration]] · [Official source](https://suno.com/release-notes/v3-5-is-available-to-everyone) · from [[Releases/Suno/suno-2024-05-30-e-v3-5-is-available-to-everyone-dd89fd7b|v3.5 is Available to Everyone]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,7 +88,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
+- Earliest classified record in the tracked set (unreviewed): 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

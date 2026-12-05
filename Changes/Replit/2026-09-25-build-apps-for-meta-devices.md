@@ -1,23 +1,23 @@
 ---
 card_id: replit-2026-09-25-a715dc
 date: '2026-09-25'
-description: 'Replit · 2026-09-25 · Apps and Integrations: Describe your idea, and
-  Replit helps you build apps for Meta devices. Announced at Meta Connect, the new…'
+description: 'Replit · 2026-09-25 · Agent Mode: Describe your idea, and Replit helps
+  you build apps for Meta devices. Announced at Meta Connect, the new experience includes…'
 diffusion:
-  first_in_tracked: '[[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If
-    you have a recording with each speaker with a different microphone, or saved…]]'
+  first_in_tracked: '[[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents,
+    new docs]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 2842
+  lag_days: 1177
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
-  theme: apps-integrations
+  theme: agent-mode
   tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: launch
-machine_hash: f642b99f5335a9fc3c6f355c04b8a46d39801c455f4e3021f3c9be28cd72221d
+machine_hash: fa4f35ad41fd1dd32010411c4c7fd9b2be1dee8e2920cd82b8beb24b7e01dcbe
 product: replit
 product_name: Replit
 record:
@@ -45,19 +45,20 @@ record:
   slug: build-apps-for-meta-devices
   source_release: replit-2026-09-25-2026-09-25-5a45f4f9
   source_type: replit_changelog
-  theme: apps-integrations
+  theme: agent-mode
+  theme_resolution: semantic-boundary-review-v1
   title: Build apps for Meta devices
   type: change
 related_changes:
-- '[[Changes/OpenHands/2026-09-25-chore-deps-bump-openhands-extensions-to-0-24-0-by-devinvinson-in-https-github-co|chore(deps):
-  bump @openhands/extensions to 0.24.0]]'
-- '[[Changes/Replit/2026-09-25-build-and-test-airwallex-integrations|Build and test
-  Airwallex integrations]]'
-- '[[Changes/Replit/2026-09-25-create-replit-apps-through-muse|Create Replit apps
-  through Muse]]'
+- '[[Changes/Claude Code/2026-09-25-improved-startup-claude-p-and-claude-code-remote-no-longer-load-the-interactive|Improved
+  startup: claude -p and Claude Code Remote no longer load the interactive…]]'
+- '[[Changes/Codex CLI/2026-09-25-13-agent-mode-changes-in-rust-v0-157-0|13 Agent
+  Mode changes in rust-v0.157.0]]'
+- '[[Changes/OpenHands/2026-09-25-docs-correct-outdated-cloud-proxy-rule-2-in-agents-md-by-juanmichelini-in-https|docs:
+  correct outdated cloud-proxy Rule 2 in AGENTS.md]]'
 source_release: '[[Releases/Replit/replit-2026-09-25-2026-09-25-5a45f4f9|replit-2026-09-25-2026-09-25-5a45f4f9]]'
 source_type: replit_changelog
-theme: apps-integrations
+theme: agent-mode
 title: Build apps for Meta devices
 type: change
 ---
@@ -65,7 +66,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # Build apps for Meta devices
 
-**Replit** · 2026-09-25 · [[Themes/apps-integrations|Apps and Integrations]] · Launch · [Official source](https://docs.replit.com/updates/2026/09/25/changelog) · from [[Releases/Replit/replit-2026-09-25-2026-09-25-5a45f4f9|Replit updates — 2026-09-25]]
+**Replit** · 2026-09-25 · [[Themes/agent-mode|Agent Mode]] · Launch · [Official source](https://docs.replit.com/updates/2026/09/25/changelog) · from [[Releases/Replit/replit-2026-09-25-2026-09-25-5a45f4f9|Replit updates — 2026-09-25]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,16 +89,16 @@ type: change
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Apps and Integrations
+## Nearby in Agent Mode
 
-- Earlier: 2026-09-25 · OpenHands · [[Changes/OpenHands/2026-09-25-chore-deps-bump-openhands-extensions-to-0-24-0-by-devinvinson-in-https-github-co|chore(deps): bump @openhands/extensions to 0.24.0]]
-- Later: 2026-09-28 · Claude Code · [[Changes/Claude Code/2026-09-28-8-apps-and-integrations-changes-in-v2-1-284|8 Apps and Integrations changes in v2.1.284]]
+- Earlier: 2026-09-25 · OpenHands · [[Changes/OpenHands/2026-09-25-docs-correct-outdated-cloud-proxy-rule-2-in-agents-md-by-juanmichelini-in-https|docs: correct outdated cloud-proxy Rule 2 in AGENTS.md]]
+- Later: 2026-09-28 · Claude Code · [[Changes/Claude Code/2026-09-28-added-a-yes-but-ask-again-next-time-answer-to-auto-mode-s-prompt-before-a-read-o|Added a "Yes, but ask again next time" answer to auto mode's prompt before a read…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

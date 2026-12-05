@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: b493f2ee5961c8bc09807e5161253ccd5bbd06a511b87192d9b502dc7ba618a0
+machine_hash: 70d91f8c26040403536d9a0c3013eab149c1da6ab0507ff0bf2a83309527b577
 product: open-webui
 product_name: Open WebUI
 record:
@@ -51,9 +51,10 @@ record:
   title: 3 Apps and Integrations changes in v0.6.32
   type: change
 related_changes:
+- '[[Changes/Dify/2025-09-29-5-apps-and-integrations-changes-in-1-9-1|5 Apps and Integrations
+  changes in 1.9.1]]'
 - '[[Changes/ElevenLabs/2025-09-29-javascript-sdk|JavaScript SDK]]'
 - '[[Changes/ElevenLabs/2025-09-29-packages|Packages]]'
-- '[[Changes/ElevenLabs/2025-09-29-sdk-releases|SDK Releases]]'
 source_release: '[[Releases/Open WebUI/open-webui-2025-09-29-v0-6-32-github-250677450-a8a0a44e|open-webui-2025-09-29-v0-6-32-github-250677450-a8a0a44e]]'
 source_type: github_releases
 theme: apps-integrations
@@ -65,6 +66,8 @@ type: change
 # 3 Apps and Integrations changes in v0.6.32
 
 **Open WebUI** · 2025-09-29 · [[Themes/apps-integrations|Apps and Integrations]] · Digest · [Official source](https://github.com/open-webui/open-webui/releases/tag/v0.6.32) · from [[Releases/Open WebUI/open-webui-2025-09-29-v0-6-32-github-250677450-a8a0a44e|v0.6.32]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -91,14 +94,14 @@ Source: https://github.com/open-webui/open-webui/releases/tag/v0.6.32
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Apps and Integrations
 
-- Earlier: 2025-09-29 · ElevenLabs · [[Changes/ElevenLabs/2025-09-29-sdk-releases|SDK Releases]]
+- Earlier: 2025-09-29 · ElevenLabs · [[Changes/ElevenLabs/2025-09-29-packages|Packages]]
 - Later: 2025-10-01 · Gemini CLI · [[Changes/Gemini CLI/2025-10-01-11-apps-and-integrations-changes-in-v0-7-0|11 Apps and Integrations changes in v0.7.0]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

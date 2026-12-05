@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: dc249780c5599bbf2a2f07bb9180da07455d1bae2401631cfc96da73282ceb63
+machine_hash: d449b6831f72f35fe0bc57b8385547a94b466b97d9b68e4002bf9281211f9e3f
 product: raycast
 product_name: Raycast
 record:
@@ -53,12 +53,12 @@ record:
     is enabled
   type: change
 related_changes:
-- '[[Changes/Ollama/2023-11-17-fix-permission-denied-issues-when-running-ollama-create-on-linux|Fix
-  permission denied issues when running ollama create on Linux]]'
 - '[[Changes/Descript/2023-12-05-ai-speaker-authorization-has-been-simplified-so-you-can-upload-a-consent-stateme|AI
   Speaker authorization has been simplified, so you can Upload a consent statement…]]'
 - '[[Changes/Gemini/2023-12-18-expanding-bard-extensions-to-new-languages|Expanding
   Bard Extensions to new languages]]'
+- '[[Changes/ChatGPT/2024-01-10-we-re-launching-a-new-chatgpt-plan-for-teams-of-all-sizes-which-provides-a-secur-c68432|Use
+  ChatGPT alongside your team]]'
 source_release: '[[Releases/Raycast/raycast-2024-01-10-macos-v1-1-65-0-fe558ca0|raycast-2024-01-10-macos-v1-1-65-0-fe558ca0]]'
 source_type: raycast_changelog
 theme: safety-privacy
@@ -71,6 +71,8 @@ type: change
 # Grabbing your text selection is now faster when accessibility permission is enabled
 
 **Raycast** · 2024-01-10 · [[Themes/safety-privacy|Safety and Privacy]] · [Official source](https://www.raycast.com/changelog/macos-v1/1-65-0) · from [[Releases/Raycast/raycast-2024-01-10-macos-v1-1-65-0-fe558ca0|Raycast macos-v1 1.65.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -94,14 +96,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Safety and Privacy
 
-- Earlier: 2023-12-18 · Gemini · [[Changes/Gemini/2023-12-18-expanding-bard-extensions-to-new-languages|Expanding Bard Extensions to new languages]]
-- Later: 2024-02-28 · Dify · [[Changes/Dify/2024-02-28-2-safety-and-privacy-changes-in-0-5-7|2 Safety and Privacy changes in 0.5.7]]
+- Earlier: 2024-01-10 · ChatGPT · [[Changes/ChatGPT/2024-01-10-we-re-launching-a-new-chatgpt-plan-for-teams-of-all-sizes-which-provides-a-secur-c68432|Use ChatGPT alongside your team]]
+- Later: 2024-02-05 · Descript · [[Changes/Descript/2024-02-05-quick-recorder-gets-a-major-upgrade-on-macos|Quick Recorder gets a major upgrade on MacOS]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

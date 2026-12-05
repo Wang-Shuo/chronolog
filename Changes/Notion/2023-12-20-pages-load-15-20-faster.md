@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: c556b0548eea43e8afdfc37f57aa9980c52dcbc29b992053bd46f5603fb015e0
+machine_hash: 930a96084e1dc57cffdc253cf68e6fcaf457aeb881b262711fa9e88d1d7201ae
 product: notion
 product_name: Notion
 record:
@@ -41,7 +41,8 @@ record:
   title: Pages load 15-20% faster
   type: change
 related_changes:
-- '[[Changes/Descript/2023-12-05-general-updates|General Updates]]'
+- '[[Changes/Descript/2023-12-05-we-ve-fixed-several-bugs-related-to-the-new-wordless-media-in-the-script-that-sh|Descript
+  fixes several bugs related to the new wordless media in the script…]]'
 - '[[Changes/Superwhisper/2023-12-13-performance-improvements-for-file-reading|Performance
   improvements for file reading]]'
 - '[[Changes/Ollama/2023-12-14-this-release-adds-support-mixtral-and-other-models-based-on-its-mixture-of-exper|Ollama
@@ -57,6 +58,8 @@ type: change
 # Pages load 15-20% faster
 
 **Notion** · 2023-12-20 · [[Themes/reliability-performance|Reliability and Performance]] · Launch · [Official source](https://www.notion.com/releases/2023-12-20) · from [[Releases/Notion/notion-2023-12-20-https-www-notion-com-releases-2023-12-20-24610a48|Notion 2.36: speed improvements, better search, and upgrades to web publishing]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -83,7 +86,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

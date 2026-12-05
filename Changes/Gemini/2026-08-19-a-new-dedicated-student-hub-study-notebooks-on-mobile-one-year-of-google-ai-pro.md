@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 6bcd71e09cdb83f2568d498119aeca2ea628193eea1e9c882ca0441db1c2b9a8
+machine_hash: 6ce31c95b1dc1c57601f5720bbc6524d07e5e7225cdec0d79f70d017bb109589
 product: gemini
 product_name: Gemini
 record:
@@ -64,8 +64,8 @@ record:
     AI Pro…
   type: change
 related_changes:
-- '[[Changes/Lovable/2026-08-17-copy-a-project-link-in-the-mobile-and-desktop-apps|Copy
-  a project link in the mobile and desktop apps]]'
+- '[[Changes/Lovable/2026-08-16-attach-a-figma-file-in-chat|Attach a Figma file in
+  chat]]'
 - '[[Changes/Codex CLI/2026-08-18-3-mobile-and-desktop-changes-in-rust-v0-148-0|3
   Mobile and Desktop changes in rust-v0.148.0]]'
 - '[[Changes/Claude Code/2026-08-19-added-notify-when-idle-to-cross-session-sendmessage-ask-another-claude-code-sess|Added
@@ -82,6 +82,8 @@ type: change
 # A new dedicated student hub, study notebooks on mobile, one year of Google AI Pro…
 
 **Gemini** · 2026-08-19 · [[Themes/mobile-desktop|Mobile and Desktop]] · Launch · [Official source](https://gemini.google/us/release-notes/?hl=en) · from [[Releases/Gemini/gemini-2026-08-19-2026-08-19-776e1b54|Gemini updates — 2026-08-19]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -108,7 +110,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

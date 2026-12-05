@@ -4,10 +4,10 @@ date: '2025-09-25'
 description: 'Suno · 2025-09-25 · Music Generation: Start with any audio → Upload
   samples, pull from your Suno library, or break things down into stems.'
 diffusion:
-  first_in_tracked: '[[Changes/Descript/2019-12-18-makes-it-easier-to-work-with-music-at-the-top-of-a-composition|Drag
-    pinned tracks into negative time -]]'
+  first_in_tracked: '[[Changes/Descript/2022-06-02-replace-script-track|Replace script
+    track]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 2108
+  lag_days: 1211
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 87e8f9c193bd74e208ed25f1d71597a8b92953c87e18b55a9eb6d8d5c67478bd
+machine_hash: dd568e786a45477d1521d8506c218d50bff593bdd876cb4f88673c1e52d87449
 product: suno
 product_name: Suno
 record:
@@ -70,6 +70,8 @@ type: change
 # Start with any audio → Upload samples, pull from your Suno library, or break things…
 
 **Suno** · 2025-09-25 · [[Themes/music-generation|Music Generation]] · [Official source](https://suno.com/release-notes/introducing-suno-studio) · from [[Releases/Suno/suno-2025-09-25-e-introducing-suno-studio-8fa9ba67|Introducing Suno Studio]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -96,7 +98,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-12-18 · Descript · [[Changes/Descript/2019-12-18-makes-it-easier-to-work-with-music-at-the-top-of-a-composition|Drag pinned tracks into negative time -]]
+- Earliest classified record in the tracked set (unreviewed): 2022-06-02 · Descript · [[Changes/Descript/2022-06-02-replace-script-track|Replace script track]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: c271b1283964b40b59b3153cdba68d3949e1367b81093b2231119ae4f27c9d4f
+machine_hash: fd40fdb899a3348558a6a3b8799bdb53185ad41b319d344b0a9be63a63765fb3
 product: gemini-cli
 product_name: Gemini CLI
 record:
@@ -49,11 +49,12 @@ record:
   title: 4 Developer Workflow changes in v0.19.0
   type: change
 related_changes:
-- '[[Changes/Raycast/2025-11-27-confetti|Confetti]]'
 - '[[Changes/Cline/2025-12-02-2-developer-workflow-changes-in-v3-39-0|2 Developer
   Workflow changes in v3.39.0]]'
 - '[[Changes/Codex CLI/2025-12-02-4-developer-workflow-changes-in-rust-v0-64-0|4 Developer
   Workflow changes in rust-v0.64.0]]'
+- '[[Changes/Gemini CLI/2025-12-02-improve-code-coverage-for-cli-src-ui-privacy-package-by-megha1188-in-https-githu|Improve
+  code coverage for cli/src/ui/privacy package]]'
 source_release: '[[Releases/Gemini CLI/gemini-cli-2025-12-02-v0-19-0-github-266913113-a3199048|gemini-cli-2025-12-02-v0-19-0-github-266913113-a3199048]]'
 source_type: github_releases
 theme: developer-workflow
@@ -65,6 +66,8 @@ type: change
 # 4 Developer Workflow changes in v0.19.0
 
 **Gemini CLI** · 2025-12-02 · [[Themes/developer-workflow|Developer Workflow]] · Digest · [Official source](https://github.com/google-gemini/gemini-cli/releases/tag/v0.19.0) · from [[Releases/Gemini CLI/gemini-cli-2025-12-02-v0-19-0-github-266913113-a3199048|Release v0.19.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,7 +90,7 @@ Source: https://github.com/google-gemini/gemini-cli/releases/tag/v0.19.0
 - [[Changes/Gemini CLI/2025-12-02-restore-bracketed-paste-mode-after-external-editor-exit-by-scidomino-in-https-gi|Restore bracketed paste mode after external editor exit]] · Editor Experience
 - [[Changes/Gemini CLI/2025-12-02-9-apps-and-integrations-changes-in-v0-19-0|9 Apps and Integrations changes in v0.19.0]] · Apps and Integrations
 - [[Changes/Gemini CLI/2025-12-02-5-model-support-changes-in-v0-19-0|5 Model Support changes in v0.19.0]] · Model Support
-- [[Changes/Gemini CLI/2025-12-02-improve-code-coverage-for-cli-src-ui-privacy-package-by-megha1188-in-https-githu|Improve code coverage for cli/src/ui/privacy package]] · Safety and Privacy
+- [[Changes/Gemini CLI/2025-12-02-improve-code-coverage-for-cli-src-ui-privacy-package-by-megha1188-in-https-githu|Improve code coverage for cli/src/ui/privacy package]] · Developer Workflow
 - [[Changes/Gemini CLI/2025-12-02-26-other-changes-in-v0-19-0|26 other changes in v0.19.0]] · Other changes
 <!-- chronolog:end -->
 
@@ -101,7 +104,7 @@ Source: https://github.com/google-gemini/gemini-cli/releases/tag/v0.19.0
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
+- Earliest classified record in the tracked set (unreviewed): 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

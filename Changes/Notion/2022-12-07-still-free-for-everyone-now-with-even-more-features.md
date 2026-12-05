@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: pricing
-machine_hash: 75323100034b1ce25e3c6fd7dbeda01fa1ab446d952763a6a382275d7a8f8aa1
+machine_hash: 70238001183d0aa977f26dcd50d1b680e00e76164234ba4ebc98b580ec48626c
 product: notion
 product_name: Notion
 record:
@@ -76,6 +76,8 @@ type: change
 # Still free for everyone
 
 **Notion** · 2022-12-07 · [[Themes/pricing-model|Pricing Model]] · Pricing · [Official source](https://www.notion.com/releases/2022-12-07) · from [[Releases/Notion/notion-2022-12-07-https-www-notion-com-releases-2022-12-07-81057ab5|Expanded Free Plan & new Business Plan]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -108,7 +110,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

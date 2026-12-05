@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 4fd7a88eb065da65a3db13c61572df13fec90d12aa8d7f28fd375dedf389d911
+machine_hash: 5f7736c22ca45821dc78927f6cea6c8748c2dc908bbbc89b1008f64847ed6691
 product: dify
 product_name: Dify
 record:
@@ -59,6 +59,8 @@ type: change
 # add max_tokens parameter rule for zhipuai glm4 and glm4v
 
 **Dify** · 2024-03-19 · [[Themes/context-window|Context Window]] · [Official source](https://github.com/langgenius/dify/releases/tag/0.5.10) · from [[Releases/Dify/dify-2024-03-19-0-5-10-github-147241291-79cab280|v0.5.10]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,7 +89,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

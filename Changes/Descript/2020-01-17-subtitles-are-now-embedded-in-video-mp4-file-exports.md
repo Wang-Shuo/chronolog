@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 6e14b0c25e92b9bc8a5946634c128935c14c598b530ff04ca9a9500adc601742
+machine_hash: 8fa1fa6501b1c37301b4cd7b1db34e53635bf32ccc6b6d716377acb089e63a33
 product: descript
 product_name: Descript
 record:
@@ -57,6 +57,8 @@ type: change
 # Subtitles are now embedded in video (mp4) file exports
 
 **Descript** · 2020-01-17 · [[Themes/multimodal|Multimodal Input]] · [Official source](https://feedback.descript.com/changelog/subtitles-are-now-embedded-in-video-mp4-file-exports) · from [[Releases/Descript/descript-2020-01-17-5e21dfa8794d9736e410290a-7cc6af1f|Subtitles are now embedded in video (mp4) file exports]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -79,7 +81,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

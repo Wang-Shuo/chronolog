@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: f4da6ea548db70e35bb5a8ab49abe31b1cb43afaf1084ced85e2b4a632f38bd9
+machine_hash: 57dbcf29ec148e56ddcf8af07c93f1e58dd0cb1293febe7adc2c50497985880f
 product: replit
 product_name: Replit
 record:
@@ -49,11 +49,10 @@ record:
   title: Teams and Enterprise
   type: change
 related_changes:
-- '[[Changes/Replit/2025-05-02-teams-and-enterprise|Teams and Enterprise]]'
-- '[[Changes/Open WebUI/2025-05-05-looking-for-an-enterprise-plan-https-docs-openwebui-com-enterprise-speak-with-ou|
-  Looking for an Enterprise Plan((source link)]]'
 - "[[Changes/Open WebUI/2025-05-06-custom-azure-tts-api-url-support-added-you-can-now-define-a-custom-azure-text-to|\U0001F310
   Custom Azure TTS API URL Support Added]]"
+- '[[Changes/Windsurf/2025-05-06-teams-knowledge|Teams: Knowledge]]'
+- '[[Changes/Windsurf/2025-05-06-teams-deploys|Teams Deploys]]'
 source_release: '[[Releases/Replit/replit-2025-05-09-2025-05-09-48bfa2be|replit-2025-05-09-2025-05-09-48bfa2be]]'
 source_type: replit_changelog
 theme: enterprise-admin
@@ -65,6 +64,8 @@ type: change
 # Teams and Enterprise
 
 **Replit** · 2025-05-09 · [[Themes/enterprise-admin|Enterprise and Administration]] · Launch · [Official source](https://docs.replit.com/updates/2025/05/09/changelog) · from [[Releases/Replit/replit-2025-05-09-2025-05-09-48bfa2be|Replit updates — 2025-05-09]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -84,14 +85,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Enterprise and Administration
 
-- Earlier: 2025-05-06 · Open WebUI · [[Changes/Open WebUI/2025-05-06-custom-azure-tts-api-url-support-added-you-can-now-define-a-custom-azure-text-to|🌐 Custom Azure TTS API URL Support Added]]
+- Earlier: 2025-05-06 · Windsurf · [[Changes/Windsurf/2025-05-06-teams-deploys|Teams Deploys]]
 - Later: 2025-05-10 · Open WebUI · [[Changes/Open WebUI/2025-05-10-temporary-chat-admin-controls-session-cleanliness-admins-are-now-able-to-properl|💬 Temporary Chat Admin Controls & Session Cleanliness]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
+- Earliest classified record in the tracked set (unreviewed): 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: launch
-machine_hash: c2aa89ac4db0f854dc973f55117eebea74de33f6ad6e71bf0f9c59aaf67df888
+machine_hash: 6ea598d06dda5a456b5dc88eef73016289fead0adfe11bb95b59ee974ddb236c
 product: replit
 product_name: Replit
 record:
@@ -63,10 +63,10 @@ record:
   title: Agents & Automations (beta)
   type: change
 related_changes:
+- '[[Changes/OpenHands/2025-09-09-added-new-microagent-management-feature-by-hieptl-in-https-github-com-all-hands|Added
+  new microagent management feature]]'
 - '[[Changes/OpenHands/2025-09-09-2-agent-mode-changes-in-0-56-0|2 Agent Mode changes
   in 0.56.0]]'
-- '[[Changes/Codex CLI/2025-09-10-3436-make-user-agent-optional-3436|♯3436 Make user_agent
-  optional (♯3436)]]'
 - '[[Changes/Cursor/2025-09-12-3-agent-mode-changes-in-1-6|3 Agent Mode changes in
   1.6]]'
 source_release: '[[Releases/Replit/replit-2025-09-12-2025-09-12-019d2e90|replit-2025-09-12-2025-09-12-019d2e90]]'
@@ -80,6 +80,8 @@ type: change
 # Agents & Automations (beta)
 
 **Replit** · 2025-09-12 · [[Themes/agent-mode|Agent Mode]] · Launch · [Official source](https://docs.replit.com/updates/2025/09/12/changelog) · from [[Releases/Replit/replit-2025-09-12-2025-09-12-019d2e90|Replit updates — 2025-09-12]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -113,7 +115,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

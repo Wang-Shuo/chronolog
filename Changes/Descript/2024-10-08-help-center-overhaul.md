@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 549373fb4df28c7ab42a66b3f4b4635ee2e47b121824a1413431a67b186deae2
+machine_hash: 5ba3a202c9b493e859b7e9c26c7822eadf0bb38fcc2ebba77c798de7e426f7f0
 product: descript
 product_name: Descript
 record:
@@ -77,6 +77,8 @@ type: change
 # Help center overhaul
 
 **Descript** · 2024-10-08 · [[Themes/interface-experience|Interface Experience]] · Launch · [Official source](https://feedback.descript.com/changelog/release-version-100) · from [[Releases/Descript/descript-2024-10-08-670564dc958faa93e6166a33-dd601db4|Release Version 100]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -103,7 +105,7 @@ type: change
 ## Also in this release
 
 - [[Changes/Descript/2024-10-08-data-sharing-is-disabled-for-enterprise-drives|Data sharing is disabled for Enterprise Drives]] · Collaboration
-- [[Changes/Descript/2024-10-08-editor-updates|Editor Updates]] · Editor Experience
+- [[Changes/Descript/2024-10-08-editor-updates|Editor Updates]] · Files and Data
 - [[Changes/Descript/2024-10-08-subscription-management-and-checkout-improvements|Subscription management and checkout improvements]] · Pricing Model
 - [[Changes/Descript/2024-10-08-default-ai-speaker-setting|Default AI Speaker setting]] · Voice and Audio
 <!-- chronolog:end -->
@@ -118,7 +120,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

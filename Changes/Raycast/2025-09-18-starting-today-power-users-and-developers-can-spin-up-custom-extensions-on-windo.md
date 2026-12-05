@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: b28f788855ea2e302084b48e0e0dc48a48168de8f9874566e2d5798a20da83e2
+machine_hash: 229968f08ba8af4585eefc9f1c551379b438a6f3a9b804ef528a59d336f255a9
 product: raycast
 product_name: Raycast
 record:
@@ -73,6 +73,8 @@ type: change
 # Starting today, power users and developers can spin up custom extensions on Windows
 
 **Raycast** · 2025-09-18 · [[Themes/apps-integrations|Apps and Integrations]] · [Official source](https://www.raycast.com/changelog/windows/0-31) · from [[Releases/Raycast/raycast-2025-09-18-windows-0-31-19f94e0c|Raycast windows 0.31]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -98,7 +100,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

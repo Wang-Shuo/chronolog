@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 501dbc8c6d8277448265910e2dd18d9225f0ab0440166f8be86a329a19a4fe30
+machine_hash: dadcd821a6265d7f046161b340150bd9c7994c32b3c675f51822e9853935c8c4
 product: opencode
 product_name: OpenCode
 record:
@@ -61,6 +61,8 @@ type: change
 # Core Normalized provider metadata defaults so models still load when catalog data…
 
 **OpenCode** · 2026-04-17 · [[Themes/model-support|Model Support]] · [Official source](https://opencode.ai/changelog/v1.4.10) · from [[Releases/OpenCode/opencode-2026-04-17-v1-4-10-0e68ad1b|v1.4.10]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,7 +88,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

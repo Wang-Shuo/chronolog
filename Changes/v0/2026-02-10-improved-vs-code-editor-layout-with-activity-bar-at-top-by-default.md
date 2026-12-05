@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: d3ac78c5175f3b49cff814be5f5f98cdd667a9232d676cdda6f33db72f82cc42
+machine_hash: 2594485977024bec94dc813f22a8abda329bc256c72d7f507551d936ac118338
 product: v0
 product_name: v0
 record:
@@ -57,6 +57,8 @@ type: change
 # Improved VS Code editor layout with activity bar at top by default
 
 **v0** · 2026-02-10 · [[Themes/editor-experience|Editor Experience]] · [Official source](https://v0.app/changelog#2026-02-10) · from [[Releases/v0/v0-2026-02-10-2026-02-10-f68cbb6a|Bug fixes and improvements for Feb 10th]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -82,7 +84,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

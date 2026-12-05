@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: change
-machine_hash: 5b70f71cc197a56aee8421f27ae997094e193a0abc5c816e244263ae4d358d0e
+machine_hash: 0f5b9cb02270718714d02c1b4948a370e92f1f761a55d0f66b77c6e14a1de586
 product: notion
 product_name: Notion
 record:
@@ -78,6 +78,8 @@ type: change
 # Run Custom Agents for less with MiniMax M2.5
 
 **Notion** · 2026-03-03 · [[Themes/agent-mode|Agent Mode]] · [Official source](https://www.notion.com/releases/2026-03-03) · from [[Releases/Notion/notion-2026-03-03-https-www-notion-com-releases-2026-03-03-0b13e449|Run Custom Agents for less with MiniMax M2.5]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -100,7 +102,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

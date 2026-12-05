@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 6d7cd29c9b0a9f2e6175524f31ce085f6e32708c4ce8b6ab36c5e5e5c52d2e77
+machine_hash: 976dc38d0db179e8d2fac5c495670c7c9cda4184a91b52b6b629df8ae12ada9e
 product: descript
 product_name: Descript
 record:
@@ -70,6 +70,8 @@ type: change
 # New Canvas Options
 
 **Descript** · 2023-12-18 · [[Themes/file-data|Files and Data]] · Launch · [Official source](https://feedback.descript.com/changelog/release-version-7910) · from [[Releases/Descript/descript-2023-12-18-658093f19d17b2db493d619c-9a7277e4|Release Version 79.1.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -96,7 +98,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-in-document-export-there-s-a-field-where-the-user-can-add-the-number-of-seconds|Timecode offset]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-in-document-export-there-s-a-field-where-the-user-can-add-the-number-of-seconds|Timecode offset]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

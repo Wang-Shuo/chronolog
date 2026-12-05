@@ -1,0 +1,3474 @@
+[
+  {
+    "card_id": "chatgpt-2022-12-15-6d306d",
+    "input": {
+      "product": "ChatGPT",
+      "title": "Daily limit: To ensure a high-quality experience for all ChatGPT users, we…",
+      "release_context": "Performance updates to ChatGPT",
+      "evidence": [
+        "Daily limit: To ensure a high-quality experience for all ChatGPT users, we are experimenting with a daily message cap. If you’re included in this group, you’ll be presented with an option to extend your access by providing feedback to ChatGPT."
+      ]
+    },
+    "input_sha256": "f363cd1cd3af9e838517778b3ad5d245c1a35d20d414f05d2316a4e19111f802",
+    "source_sha256": "86984fe387ad4c77c24078861b5eef0d75eec9cd1f0907817285c6d67a092d6f",
+    "group": "chatgpt-2022-12-15-performance-updates-to-chatgpt-d9abf59d",
+    "split": "validation"
+  },
+  {
+    "card_id": "deepseek-api-2024-12-26-9c93fb",
+    "input": {
+      "product": "DeepSeek API",
+      "title": "deepseek-chat",
+      "release_context": "DeepSeek API updates — 2024-12-26",
+      "evidence": [
+        "The deepseek-chat model has been upgraded to DeepSeek-V3. The API remains unchanged. You can invoke DeepSeek-V3 by specifying model='deepseek-chat' ."
+      ]
+    },
+    "input_sha256": "a7b4878f4cc33f18d9381243d660ff4ffa7fca8981ed46d499bd26efc452077b",
+    "source_sha256": "dc9362ab8b29bd1516d729fab5e6a0b07766124a9a689063ac0949ac8df1b5cf",
+    "group": "deepseek-api-2024-12-26-2024-12-26-dda99199",
+    "split": "validation"
+  },
+  {
+    "card_id": "heygen-2026-03-25-3e67c4",
+    "input": {
+      "product": "HeyGen",
+      "title": "Sub-workspace management: Refreshed UI for billing setup, cleaner management…",
+      "release_context": "New admin controls for Enterprise",
+      "evidence": [
+        "Sub-workspace management: Refreshed UI for billing setup, cleaner management of avatar slots, generative credits, and API credits, and pagination for large member lists."
+      ]
+    },
+    "input_sha256": "04d6382aaff30f9806b2de18e98697010c6e519104e8762363b1afe1e0f1e5ec",
+    "source_sha256": "54091805556e3f6d5173c7f349ba4e42d407c3b6fbfa97bb78ab08bc8c8803e1",
+    "group": "heygen-2026-03-25-https-heygen-noticeable-news-publications-new-admin-controls-for-9d316a4b",
+    "split": "validation"
+  },
+  {
+    "card_id": "krea-2026-08-27-7a079d",
+    "input": {
+      "product": "Krea",
+      "title": "MiniMax H3 and MiniMax H3 Max",
+      "release_context": "MiniMax H3 and H3 Max, Gemini Omni Flash 1.1, and a workspace usage API",
+      "evidence": [
+        "Two new MiniMax video models are available in the Video tool and the API. MiniMax H3 is a frontier 2K model built for reference-driven generation. MiniMax H3 Max is a post-trained H3 variant with stronger prompt adherence and better aesthetics.",
+        "MiniMax H3 accepts up to 9 reference images, plus reference videos and audio, and animates between start and end frames. Clips run 5 to 15 seconds.",
+        "MiniMax H3 Max generates at 480p or 768p, supports start and end frames, and adds seed control and prompt expansion modes (`disabled`, `fast`, `balanced`, `quality`).",
+        "Both models accept prompts up to 7,000 characters, so elaborate, programmatic direction fits without trimming.",
+        "H3 Max launch pricing: $0.025 per second at 480p and $0.04 per second at 768p through the API. These are promotional rates at 50% off; the discount ends September 1."
+      ]
+    },
+    "input_sha256": "9e03ce7092428c072c8018ca96ac7e3aa6d90963b8cd3869286cf8feeb5b0f6e",
+    "source_sha256": "b91a3db2537ef01eb84f6c3763a288213d2acbddba9c6cf1216287bd56814081",
+    "group": "krea-2026-08-27-2026-08-27-minimax-h3-and-h3-max-gemini-omni-flash-1-1-and-a-wor-7350de0b",
+    "split": "validation"
+  },
+  {
+    "card_id": "devin-2026-05-08-6e0ee0",
+    "input": {
+      "product": "Devin",
+      "title": "Ask Devin in PR Discussions",
+      "release_context": "Devin updates — 2026-05-08",
+      "evidence": [
+        "The \"Ask Devin\" button is now available on discussion tab thread comments in Devin Review, making it easy to ask follow-up questions or request changes directly within review conversation threads."
+      ]
+    },
+    "input_sha256": "3acd6bb7eb5affe5cd6b756212791f0d81a67b74b23b8f356727634ec866f29c",
+    "source_sha256": "ec4bb3c44631846b88dd542ff1795162e59a682333eaafb6bf0609dcbe596f6e",
+    "group": "devin-2026-05-08-2026-05-08-5ea341bc",
+    "split": "validation"
+  },
+  {
+    "card_id": "lovable-2026-07-24-e80d19",
+    "input": {
+      "product": "Lovable",
+      "title": "Report abuse and submit appeals with guided forms",
+      "release_context": "Lovable updates — 2026-07-24",
+      "evidence": [
+        "Trust and Safety requests now go through structured forms at instead of emailing abuse@lovable.dev. You can file an abuse report, a website takedown appeal, a disabled account appeal, a DMCA takedown notice, a DMCA counter-notification, or a trademark complaint, and each submission includes a quick captcha step. Most forms are open to everyone, while website takedown appeals and DMCA counter-notifications ask you to sign in first."
+      ]
+    },
+    "input_sha256": "e53d1ca294fe748d5ef283a42a7f46b6748c3e52f1d3f05be0b572ffa2f18a04",
+    "source_sha256": "afa26b6d8091df46f6b4a0cef79f914a56bbb616f044d8fb0dfd159339b9d8da",
+    "group": "lovable-2026-07-24-2026-07-24-b0f18b89",
+    "split": "validation"
+  },
+  {
+    "card_id": "krea-2026-06-03-ab7a97",
+    "input": {
+      "product": "Krea",
+      "title": "Ideogram v4.0 is now available in Krea",
+      "release_context": "Ideogram v4.0 is now available in Krea",
+      "evidence": [
+        "Ideogram v4.0 is now available in Krea, with 2K native resolution, excellent text rendering, and support for JSON prompts."
+      ]
+    },
+    "input_sha256": "a2d8f43256335fd3b78138fdaca37315a999094eabed5fed68afacfa6c3169d8",
+    "source_sha256": "5234bdbfe01e9ccc4fb7fa514d70476cd048ac6741a5801b94982147a6a05dcf",
+    "group": "krea-2026-06-03-2026-06-03-ideogram-v4-0-is-now-available-in-krea-6116723c",
+    "split": "validation"
+  },
+  {
+    "card_id": "codex-cli-2026-04-30-9ff2a7",
+    "input": {
+      "product": "Codex CLI",
+      "title": "#19443 Add gpt-image-2 to bundled OpenAI Docs skill",
+      "release_context": "0.128.0",
+      "evidence": [
+        "#19443 Add gpt-image-2 to bundled OpenAI Docs skill"
+      ]
+    },
+    "input_sha256": "231d23f08716c139fd67c7a298002d09d9f569daf762e4c47a392329537d87cb",
+    "source_sha256": "5dd892852317432d115dab7d8df82348bc394bb90992ec4090f2c8ac32446f2d",
+    "group": "codex-cli-2026-04-30-rust-v0-128-0-github-315916672-1708ab89",
+    "split": "validation"
+  },
+  {
+    "card_id": "codex-cli-2026-01-06-156461",
+    "input": {
+      "product": "Codex CLI",
+      "title": "Performance tuning for TUIs",
+      "release_context": "0.78.0",
+      "evidence": [
+        "Performance tuning for TUIs: cap redraw scheduling and reduce unnecessary rerenders during streaming to lower CPU usage. (#8499, #8681, #8693)"
+      ]
+    },
+    "input_sha256": "378a3d21a927d8bdbe757b0a665544ae2ed13d537a1f2ff859f992ee0a8f9e33",
+    "source_sha256": "2b037a9480387191bd82b056a9cf4c8a4a381c3354c34087399397135a3afb7b",
+    "group": "codex-cli-2026-01-06-rust-v0-78-0-github-274610568-c3df153a",
+    "split": "validation"
+  },
+  {
+    "card_id": "cursor-2026-09-10-2aba56",
+    "input": {
+      "product": "Cursor",
+      "title": "Powered by Cloud Agents",
+      "release_context": "Cursor Projects",
+      "evidence": [
+        "A Project runs on its own computer in the cloud, so closing your laptop doesn't stop it. When something needs testing on your machine, the coordinator spins up a local agent to run it there."
+      ]
+    },
+    "input_sha256": "fb89ccf19a9940abf5392adac8f0826e1469dba9ab90257f13e602af2393fab4",
+    "source_sha256": "6b5be6f15d6ddede5a5361a8aa84bec44f84078ec6d25d13ed7c9dfc1d549fd2",
+    "group": "cursor-2026-09-10-cursor-projects-https-cursor-com-changelog-projects-105aab75",
+    "split": "validation"
+  },
+  {
+    "card_id": "gemini-2024-02-08-c25986",
+    "input": {
+      "product": "Gemini",
+      "title": "Chat to supercharge your ideas in the Gemini app",
+      "release_context": "Gemini updates — 2024-02-08",
+      "evidence": [
+        "What: Get help learning in new ways, writing thank you notes, planning events, and more with Google AI on your phone. Gemini is integrated with Google apps like Gmail, Maps, and YouTube, making it easy to get things done on your phone. You can interact with it through text, voice or images. To chat with Gemini on Android, download the Gemini app in the Google Play Store. On iOS, try Gemini in the Google app. The Gemini app will be launching on select devices in English in the US. In the coming days, it will be available in Japanese, Korean, and English globally except for the UK, Switzerland, European Economic Area countries, and associated territories. More countries and languages will be coming soon.",
+        "Why: This is a step towards our vision to deliver the world’s most helpful AI assistant."
+      ]
+    },
+    "input_sha256": "a9b6c01673d9571a58d9f114ec6e29d76f87b5c782cf092e8d5390cad64a6c2a",
+    "source_sha256": "5ef1692d3f57afb5baad6bfb616b696cfef6c6ae55cbc69b21ba5494658e8176",
+    "group": "gemini-2024-02-08-2024-02-08-d9ed44d5",
+    "split": "validation"
+  },
+  {
+    "card_id": "lm-studio-2026-01-28-2f13c9",
+    "input": {
+      "product": "LM Studio",
+      "title": "Bring back context fullness indicator and current input token counter",
+      "release_context": "LM Studio 0.4.0",
+      "evidence": [
+        "Bring back context fullness indicator and current input token counter"
+      ]
+    },
+    "input_sha256": "38d17da1507f21fbe569eaae35131b61ebe18b560e7564b0d791f4a115709cd6",
+    "source_sha256": "135b5734e1eefe95fc826227b606c43b2dbcd76fc19170d376044ba6699ad2b3",
+    "group": "lm-studio-2026-01-28-0-4-0-75d802d3",
+    "split": "validation"
+  },
+  {
+    "card_id": "openhands-2026-09-25-3bbc2a",
+    "input": {
+      "product": "OpenHands",
+      "title": "docs: correct outdated cloud-proxy Rule 2 in AGENTS.md",
+      "release_context": "v1.24.0",
+      "evidence": [
+        "docs: correct outdated cloud-proxy Rule 2 in AGENTS.md"
+      ]
+    },
+    "input_sha256": "d27adfee6a0da31023464451264a5289c512a2d8ece1d05a3f7277e945c02802",
+    "source_sha256": "cc86d62061398ee06fadb5dec9b23e6243661d08d5165c9f9ec54d61cfb68857",
+    "group": "openhands-2026-09-25-v1-24-0-github-396708686-384650c4",
+    "split": "validation"
+  },
+  {
+    "card_id": "aider-2024-08-10-5891dc",
+    "input": {
+      "product": "Aider",
+      "title": "Performance improvements for repo map calculation",
+      "release_context": "Aider v0.49.0",
+      "evidence": [
+        "Performance improvements for repo map calculation."
+      ]
+    },
+    "input_sha256": "d3f93a8fb0a449e5192e4460854c22e2c74a8b2c53cb82404e3eb7f4d7acdfea",
+    "source_sha256": "79e66ef99acf6f2ebdcc929797c27002264752a699e80c5c8b114b25914933e7",
+    "group": "aider-2024-08-10-v0-49-0-github-169642017-dab576d9",
+    "split": "validation"
+  },
+  {
+    "card_id": "cursor-2026-01-22-66b299",
+    "input": {
+      "product": "Cursor",
+      "title": "Subagents",
+      "release_context": "Subagents, Skills, and Image Generation",
+      "evidence": [
+        "Subagents are independent agents specialized to handle discrete parts of a parent agent's task. They run in parallel, use their own context, and can be configured with custom prompts, tool access, and models.",
+        "The result is faster overall execution, more focused context in your main conversation, and specialized expertise for each subtask.",
+        "Cursor includes default subagents for researching your codebase, running terminal commands, and executing parallel work streams. These will automatically start improving the quality of your agent conversations in the editor and the Cursor CLI.",
+        "Optionally, you can define custom subagents. Learn more in our docs."
+      ]
+    },
+    "input_sha256": "13e91c9ce959c2d6d34b23cd493d416147f444c5325ad6a734b000e4c5a19a26",
+    "source_sha256": "a698598c76cab93e05b5ef29ef5acf7cbb491225b71bb13e9317c26d93627b29",
+    "group": "cursor-2026-01-22-2-4-https-cursor-com-changelog-2-4-a10c8f03",
+    "split": "validation"
+  },
+  {
+    "card_id": "github-copilot-cli-2026-05-14-2c8093",
+    "input": {
+      "product": "GitHub Copilot CLI",
+      "title": "/context shows correct token limits for all models instead of always showing 128k",
+      "release_context": "1.0.48",
+      "evidence": [
+        "/context shows correct token limits for all models instead of always showing 128k"
+      ]
+    },
+    "input_sha256": "2b8044fd4f7ba8473fadaa3745864c03240c7aa65d395d2e88308179e989334d",
+    "source_sha256": "a269ea77531b8bad49bfd4962a672cecb3e122469ba006451644554e2814805a",
+    "group": "github-copilot-cli-2026-05-14-v1-0-48-github-322570462-ca4cae52",
+    "split": "validation"
+  },
+  {
+    "card_id": "claude-code-2026-04-02-76e8e8",
+    "input": {
+      "product": "Claude Code",
+      "title": "Fixed plan mode in remote sessions losing track of the plan file after a container…",
+      "release_context": "v2.1.91",
+      "evidence": [
+        "Fixed plan mode in remote sessions losing track of the plan file after a container restart, which caused permission prompts on plan edits and an empty plan-approval modal"
+      ]
+    },
+    "input_sha256": "a649cdf329924c2edeb499ae330046442eafcdfe0dd9500cabb050d3d3ef5747",
+    "source_sha256": "30da50ae168c2af91b98a193d8d553639bbd85f90497ee87d22f1c4a4c49dfe0",
+    "group": "claude-code-2026-04-02-v2-1-91-github-304899951-a56266fc",
+    "split": "validation"
+  },
+  {
+    "card_id": "krea-2026-06-13-e762e3",
+    "input": {
+      "product": "Krea",
+      "title": "OAuth sign-in for the Krea MCP server",
+      "release_context": "OAuth sign-in for MCP",
+      "evidence": [
+        "Sign in to the Krea MCP server with OAuth. You can now connect MCP-compatible clients to Krea without creating an API key — just point your client at ` and complete the browser sign-in.",
+        "Works out of the box with Claude Code, Codex, Cursor, and other clients that support OAuth.",
+        "API token authentication is still supported for clients that don't speak OAuth."
+      ]
+    },
+    "input_sha256": "3a42b02f15014ea1bb17f712a988f979d6b2d43267f10a72cfc4f2a72d73214c",
+    "source_sha256": "c27836111b9cb2e2191a209e22cfd99d630df0aaf77930f51dfbd732fb2b1333",
+    "group": "krea-2026-06-13-2026-06-13-oauth-sign-in-for-mcp-ab37fc56",
+    "split": "validation"
+  },
+  {
+    "card_id": "lm-studio-2025-02-18-005727",
+    "input": {
+      "product": "LM Studio",
+      "title": "New: 🔮 Speculative Decoding!",
+      "release_context": "LM Studio 0.3.10",
+      "evidence": [
+        "New: 🔮 Speculative Decoding! (for llama.cpp and MLX models)"
+      ]
+    },
+    "input_sha256": "e45754d5715f4684892c82abea4cf04df80350e1dc298b0ba3dc9cc99fdd4be6",
+    "source_sha256": "34ac3cf96eab1ef44b1623267f7365e7bc2774a2ac1e16b59894918c7f9a8ae6",
+    "group": "lm-studio-2025-02-18-0-3-10-4e03c834",
+    "split": "validation"
+  },
+  {
+    "card_id": "claude-code-2026-03-26-a40ae1",
+    "input": {
+      "product": "Claude Code",
+      "title": "Reduced UI stutter when compaction triggers on large sessions",
+      "release_context": "v2.1.85",
+      "evidence": [
+        "Reduced UI stutter when compaction triggers on large sessions"
+      ]
+    },
+    "input_sha256": "d7ba1f494113bd15239043ba8addb0591950e5190f8dca555942cc98a483f448",
+    "source_sha256": "5ee1f0dd940e3446308cded4839e99483509ad5e068f4cd16ca22eda5a192bbd",
+    "group": "claude-code-2026-03-26-v2-1-85-github-302129484-6eb9dcd7",
+    "split": "validation"
+  },
+  {
+    "card_id": "chatgpt-2026-07-09-ad1325",
+    "input": {
+      "product": "ChatGPT",
+      "title": "ChatGPT Work is an agent for longer, more involved tasks",
+      "release_context": "Introducing ChatGPT Work",
+      "evidence": [
+        "ChatGPT Work is an agent for longer, more involved tasks. It can research and analyze information, work across connected apps and files, and create finished documents, spreadsheets, presentations, reports, and Sites. You can follow its progress, answer questions, change direction, and approve important actions as it works."
+      ]
+    },
+    "input_sha256": "c2fd666ac7de17ce8c548afdd7009b0c3415f2952c690350fb0814a367ee1fa8",
+    "source_sha256": "a7e9afd938716424af4f5293ed2358f3bd3ab66d8fd439037e982cb990873771",
+    "group": "chatgpt-2026-07-09-introducing-chatgpt-work-eff9f272",
+    "split": "validation"
+  },
+  {
+    "card_id": "chatgpt-2026-08-28-b4c5da",
+    "input": {
+      "product": "ChatGPT",
+      "title": "Connect multiple Google accounts to ChatGPT",
+      "release_context": "Connect multiple Google accounts to ChatGPT",
+      "evidence": [
+        "You can now connect multiple accounts for Gmail, Google Calendar, and Google Contacts plugins in ChatGPT, bringing your personal and work accounts into the same conversation. Ask ChatGPT to check your calendars together when planning your day or find emails across your connected inboxes.",
+        "Available globally on supported Plus, Pro, Business, and Enterprise plans across web, desktop, iOS, and Android."
+      ]
+    },
+    "input_sha256": "510cfefb3bf729cfc018ca0332f4aa9e48ee908e05fd64b0c1b89d8bd11fee4d",
+    "source_sha256": "21f510e22faf1eb7bf9459637647ac708bef646ba8564b72b78ad15b30108e94",
+    "group": "chatgpt-2026-08-28-connect-multiple-google-accounts-to-chatgpt-06db9b52",
+    "split": "validation"
+  },
+  {
+    "card_id": "gamma-2026-05-15-78de63",
+    "input": {
+      "product": "Gamma",
+      "title": "Consistent styled images are here",
+      "release_context": "What's New in Gamma | May 15",
+      "evidence": [
+        "This allows generating a deck with consistent illustrations, photo, or abstract styles, with a suggested style based on your topic. Every image in your presentation - illustrations, photos, or abstract art - now fits together like it was designed that way."
+      ]
+    },
+    "input_sha256": "bc63ebfd768bd6418495f1489f67003b8b1553f683027ac6d451658cc02cf0ae",
+    "source_sha256": "25272d68b42cd2fc53acb7e72618afddbe5a83f6f488c0c23c9fafec0976275d",
+    "group": "gamma-2026-05-15-6a07a2d3b4c145e648b34b1b-8b82c948",
+    "split": "validation"
+  },
+  {
+    "card_id": "claude-2026-01-16-6665a2",
+    "input": {
+      "product": "Claude",
+      "title": "Opus 4 and 4.1 deprecated from Claude and Claude Code",
+      "release_context": "Claude updates — 2026-01-16",
+      "evidence": [
+        "We’ve removed Claude Opus 4 and 4.1 from the Claude model selector and Claude Code. Refer to this article for further details and recommendations: Adapting to new model personas after deprecations ."
+      ]
+    },
+    "input_sha256": "32b027bd600fbd260e4817d451ef6ee297d59523d372fce49f7f62fd3078a531",
+    "source_sha256": "5bc4e43f060ed5426a50a0eb56a7f7498c6fb22481a0cc3d4b8e9f15289b0eaf",
+    "group": "claude-2026-01-16-2026-01-16-d287c407",
+    "split": "validation"
+  },
+  {
+    "card_id": "devin-2026-06-24-65247f",
+    "input": {
+      "product": "Devin",
+      "title": "Enterprise Wide Snapshot Build Schedule",
+      "release_context": "Devin updates — 2026-06-24",
+      "evidence": [
+        "Enterprises can now configure a snapshot build schedule, controlling when environment builds run. Blueprint settings also display drift warnings when the environment is out of sync, with actionable buttons to trigger a re-sync."
+      ]
+    },
+    "input_sha256": "457877bef6b149e6a2a9a70d695d6b3e5ebfa75800fedf3f7ca761b8089748c4",
+    "source_sha256": "2f3d852dd23849734c304bee0eb536b3b2c08867190bd4ea47a35174828c2902",
+    "group": "devin-2026-06-24-2026-06-24-3a83c77f",
+    "split": "validation"
+  },
+  {
+    "card_id": "gemini-cli-2025-11-20-6d3cfe",
+    "input": {
+      "product": "Gemini CLI",
+      "title": "bug(ui) make it clear when users need to enter selection mode and fix clear issue",
+      "release_context": "Release v0.17.0",
+      "evidence": [
+        "bug(ui) make it clear when users need to enter selection mode and fix clear issue."
+      ]
+    },
+    "input_sha256": "3570dca7aafbdc86de137699a6532b69a95b5abb5a79aeee8981ac3d22b4b58f",
+    "source_sha256": "f0656c1d8fb4b1acd9bdb7e3763acee10076a5e7fd20bc59c44f7e22c115a252",
+    "group": "gemini-cli-2025-11-20-v0-17-0-github-264144730-908dc66b",
+    "split": "validation"
+  },
+  {
+    "card_id": "microsoft-365-copilot-2026-08-11-b87a75",
+    "input": {
+      "product": "Microsoft 365 Copilot",
+      "title": "SharePoint: Authoritative Sites [Windows, Web] (Microsoft 365 SharePoint)",
+      "release_context": "Microsoft 365 Copilot updates — 2026-08-11",
+      "evidence": [
+        "Authoritative Sites feature empowers administrators to designate specific SharePoint sites as official, trusted sources of information. By classifying these sites as authoritative, high quality and credible content such as company news, policies, and updates are prioritized across Copilot Search experiences."
+      ]
+    },
+    "input_sha256": "57feec7d1a2dc40f25c129ba42a028a88e6a51aa3f1555693670ad19cdc2565e",
+    "source_sha256": "6d29514f3049d7f684e6150488d85c387fad2e2b272ec1564fdb2b94963bea6c",
+    "group": "microsoft-365-copilot-2026-08-11-2026-08-11-f4ffa740",
+    "split": "validation"
+  },
+  {
+    "card_id": "elevenlabs-2026-08-24-3d1765",
+    "input": {
+      "product": "ElevenLabs",
+      "title": "ElevenAgents",
+      "release_context": "ElevenLabs updates — 2026-08-24",
+      "evidence": [
+        "Agent update requests add optional nullable `procedures` (`object`). Each value requires `procedure_id` and `version_id` (strings). An empty object removes all procedures.",
+        "Conversation initiation configuration adds `enable_procedure_ids_from_client` (boolean, default `false`). Initiation data adds optional nullable `procedure_ids` (string array); an empty array disables all procedures for the starting agent.",
+        "`ClientEvent` adds `context_usage`.",
+        "Soft-timeout overrides add optional nullable `additional_soft_timeout_messages` (string array).",
+        "Constant values in analysis and schema override models now accept `null`.",
+        "Widget configuration defaults for `mic_muting_enabled` and `transcript_enabled` changed from `false` to `true`. Set them explicitly to `false` to preserve the previous behavior."
+      ]
+    },
+    "input_sha256": "a3c8d2876ab30c2e7b32022dee7d6c75ce4baccbcb752d5619fe0aef4ab6eb58",
+    "source_sha256": "b6723404e750d9f3f3cf0394901bd3ef719bbb3bc9f65843fea55bd371041e12",
+    "group": "elevenlabs-2026-08-24-2026-08-24-b7c01132",
+    "split": "validation"
+  },
+  {
+    "card_id": "qoder-2026-09-03-c6ae1f",
+    "input": {
+      "product": "Qoder",
+      "title": "Batch tasks archiving",
+      "release_context": "Qoder 0.1.6",
+      "evidence": [
+        "Batch tasks archiving: Multi-select tasks in the sidebar to archive them, and switch work modes with one click."
+      ]
+    },
+    "input_sha256": "2faae482dea305c1f4f5991be8324af7d5d7ef6b11d61ed0f0380a8d0508a1cb",
+    "source_sha256": "69444dbc3eb7e3bce7268b2b1ab85ee67ec2578f54e29fd830039c2addb4d5cb",
+    "group": "qoder-2026-09-03-0-1-6-2e6fa241",
+    "split": "validation"
+  },
+  {
+    "card_id": "midjourney-2024-04-27-86010d",
+    "input": {
+      "product": "Midjourney",
+      "title": "A few cool features in rooms",
+      "release_context": "Rooms Are Open to the 1K Club",
+      "evidence": [
+        "It has text chat and voice chat",
+        "Text is separated from images so creation doesn't affect chat",
+        "You can make images together, see only your own, or view images that the room has liked (filter buttons on top)",
+        "You can easily drag images into chat to talk about them",
+        "You can resize the chat / image columns by hovering then dragging on the space in-between them"
+      ]
+    },
+    "input_sha256": "c379e091a73053a3ad5b36ded785ceaf0b363e8be92cef79fec1f570c67b8757",
+    "source_sha256": "2065df18410a1e75af2f377fa4161f11b0438654b3855d4fef8a2e4e7b282329",
+    "group": "midjourney-2024-04-27-https-updates-midjourney-com-rooms-are-open-to-the-1k-club-708025df",
+    "split": "validation"
+  },
+  {
+    "card_id": "ollama-2026-10-27-279a06",
+    "input": {
+      "product": "Ollama",
+      "title": "Speculative decoding now supports DFlash2 draft models on MLX",
+      "release_context": "v0.40.12",
+      "evidence": [
+        "Speculative decoding now supports DFlash2 draft models on MLX"
+      ]
+    },
+    "input_sha256": "894b75ac9d7dc622a34115b59563e1dfff6e3743c98171b7ef06f988b754b629",
+    "source_sha256": "90a9664e25337f4dc4254abfa0aecb2ce031c6246ae3450a9c8083eb961d8ad8",
+    "group": "ollama-2026-10-27-v0-40-12-github-424898500-14e64d40",
+    "split": "validation"
+  },
+  {
+    "card_id": "microsoft-365-copilot-2026-03-24-c439b6",
+    "input": {
+      "product": "Microsoft 365 Copilot",
+      "title": "Query GitLab merge requests and content with Copilot connectors…",
+      "release_context": "Microsoft 365 Copilot updates — 2026-03-24",
+      "evidence": [
+        "Connect Microsoft 365 Copilot to GitLab with Copilot connectors so you can query merge requests and related repository activity."
+      ]
+    },
+    "input_sha256": "afda304a49a315176facde07d2a51e9706d5a27f9d01f1feb2f1fe4fa37c0d00",
+    "source_sha256": "158bac058afa19840d85ebf0a7aa8dcb607a169c6c1fb6e820771cbed2e0a363",
+    "group": "microsoft-365-copilot-2026-03-24-2026-03-24-bbda4f48",
+    "split": "validation"
+  },
+  {
+    "card_id": "notion-2021-03-10-55a5e6",
+    "input": {
+      "product": "Notion",
+      "title": "Organize your shred pages 🧹",
+      "release_context": "Organize your shared pages 🧹",
+      "evidence": [
+        "Notion's left-hand sidebar is the front door to your digital office, storing all your team's wiki pages, notes & tasks. Now it's much easier to keep your sidebar organized! You'll have easy access to the pages you need, without the added clutter of old one-off docs.",
+        "As a quick reminder:",
+        "Pages in the WORKSPACE section are visible to your whole team",
+        "Pages in the SHARED section are only visible to specific people on your team",
+        "Pages in the PRIVATE section are only visible to you",
+        "In the new-and-improved SHARED section, you decide which pages stay in your sidebar. Everything else can be searched and sorted, pinned and unpinned in the new View all popover menu 👇"
+      ]
+    },
+    "input_sha256": "0d7c15e601b0cbb1aff798aebe9cca36ba0c18eeb540375f1e975f2c4cb79ff5",
+    "source_sha256": "bef04c2f0939c69fc28c73d5fadd9f710624e99c1ce1f965124add1ee9d5e687",
+    "group": "notion-2021-03-10-https-www-notion-com-releases-2021-03-10-8743b25a",
+    "split": "validation"
+  },
+  {
+    "card_id": "manus-2025-06-20-92e236",
+    "input": {
+      "product": "Manus",
+      "title": "Introducing Manus Cloud Browser",
+      "release_context": "Introducing Manus Cloud Browser",
+      "evidence": [
+        "Open the browser in a session → Log in manually once → We encrypt & save your login status (with your consent required)→ Automatic carryover to future sessions → Zero interruptions during automation → Final say on critical actions."
+      ]
+    },
+    "input_sha256": "d26ca32973707159717d0ef2a8a5cda9f4f9684e5c684919e3d5ebfb0f9d35fa",
+    "source_sha256": "e27aaee32d4c252984bacb75577d8837d5cbcc67b37ed3d9c8dfc2677e437198",
+    "group": "manus-2025-06-20-sbzep8qbtsbg2zdm2qzv6l-c22fa3c3",
+    "split": "validation"
+  },
+  {
+    "card_id": "cursor-2025-06-04-8b35dc",
+    "input": {
+      "product": "Cursor",
+      "title": "Background Agent for everyone",
+      "release_context": "Bugbot, Background Agent access to everyone, and one-click MCP install",
+      "evidence": [
+        "Since we released Background Agent, our remote coding agent, in early access a few weeks ago, early signals have been positive.",
+        "We're now excited to expand Background Agent to all users! You can start using it right away by clicking the cloud icon in chat or hitting Cmd/Ctrl+E if you have privacy mode disabled. For users with privacy mode enabled, we'll soon have a way to enable it for you too!"
+      ]
+    },
+    "input_sha256": "a4874ebf09c543c87925a531761a49587cee78286b0ffea87ec7c066aaea6cf8",
+    "source_sha256": "fd296a8911b396b63185689121d586876fb00be91f6966f18d2dcab1dfebf8df",
+    "group": "cursor-2025-06-04-1-0-https-cursor-com-changelog-1-0-237767ca",
+    "split": "validation"
+  },
+  {
+    "card_id": "midjourney-2025-05-07-9dbf73",
+    "input": {
+      "product": "Midjourney",
+      "title": "Share your ideas!",
+      "release_context": "Share your ideas!",
+      "evidence": [
+        "We're preparing to do a new community idea-ranking activity later this week. Before we put it up, we want to give everyone an opportunity to share ideas for what we should work on. These ideas may be included in the voting.",
+        "If you have time please fill out this survey to share your ideas"
+      ]
+    },
+    "input_sha256": "308d0ebdec60d8df3b470ae16ca10b2323dc09cef3386feee497e6051ea3905e",
+    "source_sha256": "4629cc8c9abb1baaaa207a8e582e26b52d456c3ab6d6f1b36991862050cd4b47",
+    "group": "midjourney-2025-05-07-https-updates-midjourney-com-share-your-ideas-d8604ccf",
+    "split": "validation"
+  },
+  {
+    "card_id": "gemini-cli-2026-05-05-42946d",
+    "input": {
+      "product": "Gemini CLI",
+      "title": "feat(voice): implement real-time voice mode with cloud and local backends",
+      "release_context": "Release v0.41.0",
+      "evidence": [
+        "feat(voice): implement real-time voice mode with cloud and local backends"
+      ]
+    },
+    "input_sha256": "1f0f96828aff1ce339d2198b4f06446fe50ba3fd6d777b52e819a470000f20a5",
+    "source_sha256": "d685b74f425bb2a45f58674db04732df4caa978c10e2b24db4a7aceb4f47fe07",
+    "group": "gemini-cli-2026-05-05-v0-41-0-github-318058458-3befafe6",
+    "split": "validation"
+  },
+  {
+    "card_id": "synthesia-2021-11-26-496b18",
+    "input": {
+      "product": "Synthesia",
+      "title": "Video embeds",
+      "release_context": "Video embeds",
+      "evidence": [
+        "You can now embed Synthesia videos directly on your website. Edits in STUDIO update the video on your site automatically."
+      ]
+    },
+    "input_sha256": "a0a7057526dc5b7a8d313f9be5c74900db991230214c6ebfd42c495fb134229b",
+    "source_sha256": "c37d3e2e8e9c954ccc727411789d2dc2fbef273e8d8a8b5b2c9195f5781e4493",
+    "group": "synthesia-2021-11-26-https-www-synthesia-io-updates-video-embeds-63df6928",
+    "split": "validation"
+  },
+  {
+    "card_id": "claude-code-2026-05-28-fe5ca3",
+    "input": {
+      "product": "Claude Code",
+      "title": "Status line commands now receive `COLUMNS` and `LINES` environment variables…",
+      "release_context": "v2.1.153",
+      "evidence": [
+        "Status line commands now receive `COLUMNS` and `LINES` environment variables so scripts can size output to the terminal width"
+      ]
+    },
+    "input_sha256": "79fa05fa4b65087921592b3b5ff751ac2f21b6fe78ba9a55375195aa42130758",
+    "source_sha256": "baead7c0b82ce6e76eecbe1108ee8ca32e3fb0c949e36bb8316b2847189e9a67",
+    "group": "claude-code-2026-05-28-v2-1-153-github-330532213-2fa9c18a",
+    "split": "validation"
+  },
+  {
+    "card_id": "cursor-2026-05-20-cd58e1",
+    "input": {
+      "product": "Cursor",
+      "title": "Cursor brings Cursor Automations to the Agents Window and introduces the ability…",
+      "release_context": "Improvements to Cursor Automations",
+      "evidence": [
+        "This release brings Cursor Automations to the Agents Window and introduces the ability to configure automations with multiple attached repos or no repos at all.",
+        "For the next 7 days, all agent runs for newly created automations are 50% off."
+      ]
+    },
+    "input_sha256": "32da3f26611049250e0a36a9ad7f5a0d8a8acf3fe893f9359f4b8c97e08bbf11",
+    "source_sha256": "bae39c431d18eb2d3fa5190625fe39859d17b2afc5fd4360680e26e6cd6c45aa",
+    "group": "cursor-2026-05-20-3-5-https-cursor-com-changelog-05-20-26-f6af79ab",
+    "split": "validation"
+  },
+  {
+    "card_id": "deepseek-api-2024-07-24-eb6924",
+    "input": {
+      "product": "DeepSeek API",
+      "title": "deepseek-coder",
+      "release_context": "DeepSeek API updates — 2024-07-24",
+      "evidence": [
+        "The deepseek-coder model has been upgraded to DeepSeek-Coder-V2-0724."
+      ]
+    },
+    "input_sha256": "a887272b1b26d91faeed62fa606a8def1d37ccb50c2ddcd95efd465e82023293",
+    "source_sha256": "371bb5d020091beeabce28c4d3d103a9d47d886b9637db783c50cd51520a8ecb",
+    "group": "deepseek-api-2024-07-24-2024-07-24-d90159ca",
+    "split": "validation"
+  },
+  {
+    "card_id": "suno-2024-12-06-0bc64a",
+    "input": {
+      "product": "Suno",
+      "title": "Create music from anywhere and share with your friends, all from your mobile device!",
+      "release_context": "Suno is now available on Android 💚",
+      "evidence": [
+        "Create music from anywhere and share with your friends, all from your mobile device!"
+      ]
+    },
+    "input_sha256": "f1f2e782db9f9cc0408139425cc46fb88453d110bd11159c616802a9dc315833",
+    "source_sha256": "fc83d671c62f897b9e291c989d468192dbce89194e2c6dff1a97c4cb9def9e95",
+    "group": "suno-2024-12-06-e-suno-is-now-available-on-android-f3391984",
+    "split": "validation"
+  },
+  {
+    "card_id": "notion-2021-09-08-228e3b",
+    "input": {
+      "product": "Notion",
+      "title": "On iOS, you can now close your mobile keyboard by swiping it down",
+      "release_context": "Acquiring Automate.io",
+      "evidence": [
+        "On iOS, you can now close your mobile keyboard by swiping it down"
+      ]
+    },
+    "input_sha256": "e157f2c7faab7d2cc1342001cbd82fa93525cfd668615561785329a3b5bb29b4",
+    "source_sha256": "82287597b8eedf1632f8bc149d12c630a75cc3f20a1c8c2d62c9dde0e674f5dc",
+    "group": "notion-2021-09-08-https-www-notion-com-releases-2021-09-08-cd974219",
+    "split": "validation"
+  },
+  {
+    "card_id": "openhands-2026-09-25-5c50ca",
+    "input": {
+      "product": "OpenHands",
+      "title": "fix(mcp): keep OAuth credentials on cloud saves and skip consent when tokens still work",
+      "release_context": "v1.24.0",
+      "evidence": [
+        "fix(mcp): keep OAuth credentials on cloud saves and skip consent when tokens still work"
+      ]
+    },
+    "input_sha256": "194bd9981af5ae5d57ab00c59969ab5dbd199bd1dc55510c4e7a5a98e44c2df8",
+    "source_sha256": "5ffcc9f26cd329b3b84fb1224d0d1a943d2de89c8fbd2cb20637fe02edc59e6b",
+    "group": "openhands-2026-09-25-v1-24-0-github-396708686-384650c4",
+    "split": "validation"
+  },
+  {
+    "card_id": "midjourney-2024-03-21-d31ba8",
+    "input": {
+      "product": "Midjourney",
+      "title": "--sv 3 A new version of sv1 with better performance and more 'vibey' than sv2",
+      "release_context": "New Style Refs and the return of free GPU hours",
+      "evidence": [
+        "--sv 3 A new version of sv1 with better performance and more 'vibey' than sv2"
+      ]
+    },
+    "input_sha256": "bb997a61357f7e974eff5c45106986c1420504458aae45b23a2d69e6355a198f",
+    "source_sha256": "e2754834230e2a8f3c11db353fa409e7482ed716bdc47ca42c3a171e55e3f05a",
+    "group": "midjourney-2024-03-21-https-updates-midjourney-com-new-style-refs-and-5c98cf33",
+    "split": "validation"
+  },
+  {
+    "card_id": "cursor-2024-02-02-35dabe",
+    "input": {
+      "product": "Cursor",
+      "title": "Drag images into the Command-K prompt bar!",
+      "release_context": "Command-K Vision Support",
+      "evidence": [
+        "You can now drag images into the Command-K prompt bar!"
+      ]
+    },
+    "input_sha256": "f6633b62df27a4219d0f351303fd9d6c30e058b2ec761d8b785e0a118653a4b0",
+    "source_sha256": "2b825ffb1b800d1c40854cf83d35836d7f20b94847aed0d93a13c60fce15e5f5",
+    "group": "cursor-2024-02-02-0-25-x-https-cursor-com-changelog-0-25-x-29976ab7",
+    "split": "validation"
+  },
+  {
+    "card_id": "runway-2026-09-08-cfd68b",
+    "input": {
+      "product": "Runway",
+      "title": "Runway Adobe Plugins",
+      "release_context": "Runway Adobe Plugins",
+      "evidence": [
+        "Runway is now available directly inside Premiere Pro and After Effects. Bring the full power of Runway into your existing creative workflow without leaving your editor."
+      ]
+    },
+    "input_sha256": "c6b6f1c1c6866302f7169326c5beba44e124a495cf33543c80c9cd462acc744f",
+    "source_sha256": "6a10c8cbced7e9ffcdeadfffbfb2c3b3d836ad67a57fe8eaa83aaddac6b6c63b",
+    "group": "runway-2026-09-08-2026-09-08-runway-adobe-plugins-89f7e532",
+    "split": "validation"
+  },
+  {
+    "card_id": "superwhisper-2024-04-19-df74ae",
+    "input": {
+      "product": "Superwhisper",
+      "title": "Rename speakers tab to Segments",
+      "release_context": "Superwhisper macOS 1.33.1",
+      "evidence": [
+        "Rename speakers tab to Segments"
+      ]
+    },
+    "input_sha256": "3d588efbc5d37275518e8cb5a0eedd77cc651833309170bad0b74f7da45c8329",
+    "source_sha256": "2d416e4fd7f680210785f08f287f3906b3790344b6657945c511a3a5856840e3",
+    "group": "superwhisper-2024-04-19-macos-1-33-1-e6b1623f",
+    "split": "validation"
+  },
+  {
+    "card_id": "zai-api-2026-04-07-de3f85",
+    "input": {
+      "product": "Z.ai API",
+      "title": "Designed for long-horizon tasks, GLM-5.1 can work independently for up to 8 hours…",
+      "release_context": "GLM-5.1",
+      "evidence": [
+        "Designed for long-horizon tasks, GLM-5.1 can work independently for up to 8 hours in a single run, enabling a full loop from planning and execution to iterative refinement and final delivery."
+      ]
+    },
+    "input_sha256": "1571db222d841b68063f9672c30fed574e831ac7ec14713bb4775ff507c5d6ea",
+    "source_sha256": "129d52db9e98f9fc77f69bbe0398218d12ea37945db98500b29c74b75ffd47cd",
+    "group": "zai-api-2026-04-07-2026-04-07-glm-5-1-d7acaef2",
+    "split": "validation"
+  },
+  {
+    "card_id": "claude-code-2026-05-21-b0bdbe",
+    "input": {
+      "product": "Claude Code",
+      "title": "Renamed `/simplify` to `/code-review`",
+      "release_context": "v2.1.147",
+      "evidence": [
+        "Renamed `/simplify` to `/code-review`. It now reports correctness bugs at a chosen effort level (e.g., `/code-review high`); pass `--comment` to post findings as inline GitHub PR comments. The old cleanup-and-fix behavior has been removed"
+      ]
+    },
+    "input_sha256": "0b7480605e6442e122b67a6ce65758675c0d6400c0e1a096cf22b921132e4b21",
+    "source_sha256": "0c01151992847c1f0d0a3cc9426719e412c8c4ca070b5a7cdc7eea80f211505f",
+    "group": "claude-code-2026-05-21-v2-1-147-github-327133263-73928fcd",
+    "split": "validation"
+  },
+  {
+    "card_id": "deepseek-api-2024-12-10-7e955c",
+    "input": {
+      "product": "DeepSeek API",
+      "title": "deepseek-chat",
+      "release_context": "DeepSeek API updates — 2024-12-10",
+      "evidence": [
+        "The deepseek-chat model has been upgraded to DeepSeek-V2.5-1210 , with improvements across various capabilities. Relevant benchmarking results include:",
+        "Mathematical: Performance on the MATH-500 benchmark has improved from 74.8% to 82.8% .",
+        "Coding: Accuracy on the LiveCodebench (08.01 - 12.01) benchmark has increased from 29.2% to 34.38% .",
+        "Writing and Reasoning: Corresponding improvements have been observed in internal test datasets.",
+        "Additionally, the new version of the model has optimized the user experience for file upload and webpage summarization functionalities."
+      ]
+    },
+    "input_sha256": "9461afde0b641bf303fbfbf3512c8929cca8f21d88ff4e7d2d588460f46558b0",
+    "source_sha256": "e0af2b92b252c1816f945a55803f79b8a5fc06a3a6acc772e8d510464b85d851",
+    "group": "deepseek-api-2024-12-10-2024-12-10-9434db4a",
+    "split": "validation"
+  },
+  {
+    "card_id": "google-antigravity-2026-10-29-bceb8e",
+    "input": {
+      "product": "Google Antigravity",
+      "title": "There's no longer a separate Conversation History page",
+      "release_context": "HUB v2.28.2 — Partner plugins in the Marketplace and plugin sign-in",
+      "evidence": [
+        "There's no longer a separate Conversation History page. Search your conversations with the search button at the top left, and find archived conversations in the filter menu in the sidebar."
+      ]
+    },
+    "input_sha256": "d13c85de0fb2b1405357cc23e128e99548ee9408c1ee0c5c1db99271e6337978",
+    "source_sha256": "b350b7001d5620b5b7d43feea49b6e29cde4f531c889bcd0a95e402564e93d59",
+    "group": "google-antigravity-2026-10-29-rel-hub-2-28-2-cea25f26",
+    "split": "validation"
+  },
+  {
+    "card_id": "microsoft-365-copilot-2026-01-13-96909b",
+    "input": {
+      "product": "Microsoft 365 Copilot",
+      "title": "Access all your Copilot-generated content in one library [Android, Windows, iOS…",
+      "release_context": "Microsoft 365 Copilot updates — 2026-01-13",
+      "evidence": [
+        "Use the new Library in the Microsoft 365 Copilot app to easily find and manage your Copilot-created images and pages."
+      ]
+    },
+    "input_sha256": "51e216d5de19336559782d00914f8408958e9c3937818d0af1726db656e9c566",
+    "source_sha256": "81801b97c39bcba9c7800c0cfb98b9ae920985fb63673263e9328a841c7b4103",
+    "group": "microsoft-365-copilot-2026-01-13-2026-01-13-8b630154",
+    "split": "validation"
+  },
+  {
+    "card_id": "superwhisper-2026-04-15-443a28",
+    "input": {
+      "product": "Superwhisper",
+      "title": "Tweaks to model library filtering interface",
+      "release_context": "Superwhisper macOS 2.12.1",
+      "evidence": [
+        "Tweaks to model library filtering interface"
+      ]
+    },
+    "input_sha256": "5f85f6c15e1b77c26d62acdbed3122865d20eca94217bd740483b5894ca4c2b9",
+    "source_sha256": "36ecbd778592ef94e288a8d41c2f1597149b3162776969a4791fd03c33566e15",
+    "group": "superwhisper-2026-04-15-macos-2-12-1-09f810df",
+    "split": "validation"
+  },
+  {
+    "card_id": "krea-2026-09-01-e7c627",
+    "input": {
+      "product": "Krea",
+      "title": "MiniMax H3 Max launch pricing ended",
+      "release_context": "Krea in ChatGPT, reference-to-video for MiniMax H3 Max, and the Reve retirement",
+      "evidence": [
+        "The 50% launch discount on MiniMax H3 Max ended on September 1, as scheduled. API generations now bill at the list rates of $0.05 per second at 480p and $0.08 per second at 768p."
+      ]
+    },
+    "input_sha256": "7f2da42d23f14640472f851ca92ae2571ee10868d87d1a501021a18969ecc033",
+    "source_sha256": "1de2eb7bc84db7b45afeca1d6ced00d7222edd13926b381c7ca3093ee347c1cb",
+    "group": "krea-2026-09-01-2026-09-01-krea-in-chatgpt-reference-to-video-for-minimax-h3-max-453759ff",
+    "split": "validation"
+  },
+  {
+    "card_id": "elevenlabs-2025-06-23-5686e6",
+    "input": {
+      "product": "ElevenLabs",
+      "title": "Tools migration",
+      "release_context": "ElevenLabs updates — 2025-06-23",
+      "evidence": [
+        "Agents Platform tools migration: The way tools in Agents Platform are handled is being migrated, please see the guide here to understand what's changing and how to migrate"
+      ]
+    },
+    "input_sha256": "63f046045b14cdea2aee72364282d5756257c0fcad84e10118bec7f1817bfaa4",
+    "source_sha256": "fdf9599910a57ea6ec99fef808b205c953b7d739efae9baee5e4cd433b281f5d",
+    "group": "elevenlabs-2025-06-23-2025-06-23-92d9bf45",
+    "split": "validation"
+  },
+  {
+    "card_id": "kimi-code-2026-07-02-d602f0",
+    "input": {
+      "product": "Kimi Code",
+      "title": "Let the web sidebar collapse an expanded workspace session list back to its first page",
+      "release_context": "Kimi Code 0.22.1 (2026-07-02)",
+      "evidence": [
+        "Let the web sidebar collapse an expanded workspace session list back to its first page."
+      ]
+    },
+    "input_sha256": "10bbbffc1e2a3275e2e24b37c7b54bac8c8596e6200be3ae33ede019de8cedee",
+    "source_sha256": "12cf936fa4adf256ba70b2b3b1589068ee055be2a29b67ed3bb24a4c582ce7a5",
+    "group": "kimi-code-2026-07-02-0-22-1-079b87c2",
+    "split": "validation"
+  },
+  {
+    "card_id": "dify-2024-09-30-1730be",
+    "input": {
+      "product": "Dify",
+      "title": "Added English versions for customizable model scale documentation to broaden…",
+      "release_context": "v0.9.0",
+      "evidence": [
+        "Added English versions for customizable model scale documentation to broaden accessibility ( in #8871)."
+      ]
+    },
+    "input_sha256": "ce98de8fe8b0fededf19fb05d4b3ee9583e3b55e2468b0c1e1e56b10fffdd7bb",
+    "source_sha256": "97d6de885c51687ee979b7eaed71d9bc69c98c1f99ed84478f829fc2c64d6095",
+    "group": "dify-2024-09-30-0-9-0-github-177564351-208577ea",
+    "split": "validation"
+  },
+  {
+    "card_id": "devin-2026-09-16-bc59b8",
+    "input": {
+      "product": "Devin",
+      "title": "Copied Messages Keep Their Formatting",
+      "release_context": "Devin updates — 2026-09-16",
+      "evidence": [
+        "Copying a Devin message now preserves formatting when pasted into email or documents, still pastes as Markdown into code editors, and keeps bullets and links when pasted back into the Devin composer. Transcript copies include each speaker's name."
+      ]
+    },
+    "input_sha256": "502fd54bba40bcd90b90c90038b5146e3adda020e05f0b645f0fa1220a26753e",
+    "source_sha256": "78206ca5156cd25d8410e57f895e6b26922616338148ac132f33521ef804c0e6",
+    "group": "devin-2026-09-16-2026-09-16-cc8072e1",
+    "split": "validation"
+  },
+  {
+    "card_id": "ollama-2025-07-02-1783f9",
+    "input": {
+      "product": "Ollama",
+      "title": "The directory in which models are stored can now be modified!",
+      "release_context": "v0.9.5",
+      "evidence": [
+        "The directory in which models are stored can now be modified! This allows models to be stored on external hard disks or alternative directories than the default."
+      ]
+    },
+    "input_sha256": "96153c9e80d8bdf19f10bf6c26b2d38e92ef19beaf8cbbca759e8e008ad4615d",
+    "source_sha256": "ed34ae9ffc0a78d860c7825e55e7b2d8b08e4961a9aa42d800d73442dfffd71b",
+    "group": "ollama-2025-07-02-v0-9-5-github-229485359-af2d8085",
+    "split": "validation"
+  },
+  {
+    "card_id": "suno-2025-05-01-9fe936",
+    "input": {
+      "product": "Suno",
+      "title": "Greater variety and accuracy in genres — More music styles with better genre quality",
+      "release_context": "v4.5 levels up creativity. 🔥",
+      "evidence": [
+        "Greater variety and accuracy in genres — More music styles with better genre quality"
+      ]
+    },
+    "input_sha256": "f026b5457a0e47b4e578ac641d6be18e4050ba740eabc36885f2fcb2917148db",
+    "source_sha256": "ee45e23b4ab1d2f6964b8384bf662f5a2802e8e6066c743b588d08bff0f4977c",
+    "group": "suno-2025-05-01-e-v4-5-levels-up-creativity-c1350db5",
+    "split": "validation"
+  },
+  {
+    "card_id": "notion-2020-01-14-3b31c0",
+    "input": {
+      "product": "Notion",
+      "title": "Added new warning messages for actions that might impact your whole team",
+      "release_context": "Notion 2.7 🎊",
+      "evidence": [
+        "Added new warning messages for actions that might impact your whole team — like when you create a new top-level page for a 10+ person workspace."
+      ]
+    },
+    "input_sha256": "945293d8159964a81ebebe941f8c1d0f09b195e1a177ac3a6366931b237c622a",
+    "source_sha256": "687a3ab1240b83a54270d7f704aef5bad8171bab9d0f5072979dfed1f11d48d5",
+    "group": "notion-2020-01-14-https-www-notion-com-releases-2020-01-14-e42cbd41",
+    "split": "validation"
+  },
+  {
+    "card_id": "opencode-2026-01-05-b74485",
+    "input": {
+      "product": "OpenCode",
+      "title": "Core Filter out empty messages and reasoning for Anthropic API compatibility",
+      "release_context": "v1.1.3",
+      "evidence": [
+        "Core Filter out empty messages and reasoning for Anthropic API compatibility"
+      ]
+    },
+    "input_sha256": "de8f8b7b65377454c5b211b3b9f0db0aa58c05b230aa27697eb7c2421272aea8",
+    "source_sha256": "f59235c2d321fe419d57acb963323d227f15d591490e73b9d17b2d01b25e2f64",
+    "group": "opencode-2026-01-05-v1-1-3-53212bb5",
+    "split": "validation"
+  },
+  {
+    "card_id": "github-copilot-cli-2026-04-10-8698fd",
+    "input": {
+      "product": "GitHub Copilot CLI",
+      "title": "Add --mode, --autopilot, and --plan flags to start the CLI directly in a specific…",
+      "release_context": "1.0.23",
+      "evidence": [
+        "Add --mode, --autopilot, and --plan flags to start the CLI directly in a specific agent mode"
+      ]
+    },
+    "input_sha256": "e718e22aa37fee6f0dcebf2c360fb24f9ceec672dee600230228d3804a09acd1",
+    "source_sha256": "9ae86a79acec405da0fa42259bdd88c22d4211f638326fb6fbd7dc9de61b81fc",
+    "group": "github-copilot-cli-2026-04-10-v1-0-23-github-307566282-7106e30b",
+    "split": "validation"
+  },
+  {
+    "card_id": "heygen-2026-09-04-2315c5",
+    "input": {
+      "product": "HeyGen",
+      "title": "A new Home experience",
+      "release_context": "September 2026 Enterprise Releases",
+      "evidence": [
+        "The new Home page unifies your creation workflow from start to finish. All primary creation entry points are now conveniently organized in the sidebar for a fast, one-stop experience. Meanwhile, a guided path takes you smoothly from creating your digital twin to producing your first video, complete with ready-to-go prompts just a click away."
+      ]
+    },
+    "input_sha256": "c55d4cf3fd06e839326cb05550e11f5d32eb96196e0ed2e98fc671823cb2af7c",
+    "source_sha256": "9f3b4f773cbcf99863fa3099ff73c7d9d41e5e5995fc030f8fc0a4f1ff17a6cf",
+    "group": "heygen-2026-09-04-https-heygen-noticeable-news-publications-september-2026-enterpr-39d060a6",
+    "split": "validation"
+  },
+  {
+    "card_id": "notion-2021-05-13-dff8db",
+    "input": {
+      "product": "Notion",
+      "title": "Typeform integration",
+      "release_context": "Start building with the API 👷🏻♀️👷🏾♂️",
+      "evidence": [
+        "Share beautifully designed forms to collect data at scale, with responses that populate a Notion database! Match your database's properties to questions from your Typeform, then watch the answers update in real-time.",
+        "Add the Typeform integration to your workspace →"
+      ]
+    },
+    "input_sha256": "8ca09ce23f7af8d15ae59db2e378046de1cf19ef27984bfe09743c8d490deb3f",
+    "source_sha256": "c56a4d7aba58c0cd41f8647918b5ac7723bfe85e51a64f8f199bcb3305e82e34",
+    "group": "notion-2021-05-13-https-www-notion-com-releases-2021-05-13-33c4406d",
+    "split": "validation"
+  },
+  {
+    "card_id": "chatgpt-2025-08-12-9ea6d6",
+    "input": {
+      "product": "ChatGPT",
+      "title": "Gmail, Google Calendar, and Google Contacts Connectors in ChatGPT (Pro)",
+      "release_context": "Gmail, Google Calendar, and Google Contacts Connectors in ChatGPT (Pro)",
+      "evidence": [
+        "Gmail, Google Calendar, and Google Contacts are now available to connect and use in chat. Once you enable them, ChatGPT will automatically reference them when relevant, making it faster and easier to bring information from these tools into your conversations without having to manually select them each time.This capability is part of GPT-5 and will begin rolling out to Pro users globally this week, followed by Plus, Team, Enterprise, and Edu plans in the coming weeks. To enable, visit Settings → Connectors→ Connect on the application.If you already have Gmail or Google Calendar enabled for deep research, you can now also use them in chat. To use them in deep research, you will still need to enable each connector separately and select it every time you start a new deep research request.Learn more about connectors."
+      ]
+    },
+    "input_sha256": "f484c3ec61a908f5e717a48f4eb28fd3483ca36a870ebf794dd031fc9c9f65b4",
+    "source_sha256": "e152a93241b2067703992d5162b155ca726f8d5bf5b4940e85c1fa5f08d1e744",
+    "group": "chatgpt-2025-08-12-gmail-google-calendar-and-google-contacts-connectors-in-chatgpt-db727e12",
+    "split": "validation"
+  },
+  {
+    "card_id": "claude-2026-06-23-b66b78",
+    "input": {
+      "product": "Claude",
+      "title": "Delegate work to Claude in Slack with Claude Tag",
+      "release_context": "Claude updates — 2026-06-23",
+      "evidence": [
+        "Team and Enterprise plans can now tag Claude directly in Slack conversations and delegate tasks to it while they focus on other work. For more information, see our blog post: Introducing Claude Tag ."
+      ]
+    },
+    "input_sha256": "f52a95a697d01f0d4770c46a9037d35baeb2303f9a634b994e225a67961ec0c9",
+    "source_sha256": "494de4adfe39fdbcf7fe45e47fcea5c514a9785d38f86312d9fd805d5417f9e0",
+    "group": "claude-2026-06-23-2026-06-23-478b64ef",
+    "split": "validation"
+  },
+  {
+    "card_id": "gemini-cli-2026-04-23-9cfb80",
+    "input": {
+      "product": "Gemini CLI",
+      "title": "use macos-latest-large runner where applicable",
+      "release_context": "Release v0.39.0",
+      "evidence": [
+        "use macos-latest-large runner where applicable."
+      ]
+    },
+    "input_sha256": "f7065e3ac413b86487a36c4412f060c38671ef2f0b14290c98172dcc329c4ceb",
+    "source_sha256": "870d03c89b51e3f08a994f266f23cb2add67cc9b70c28c2fac488e47fde7686d",
+    "group": "gemini-cli-2026-04-23-v0-39-0-github-312542426-bb57739c",
+    "split": "validation"
+  },
+  {
+    "card_id": "superwhisper-2025-08-20-4330c9",
+    "input": {
+      "product": "Superwhisper",
+      "title": "Media Pause & Super Mode Improvements",
+      "release_context": "Superwhisper macOS 2.2.4",
+      "evidence": [
+        "Pause music/video while recording now works perfectly for sources",
+        "Active App description now included Super mode and App context enabled prompts"
+      ]
+    },
+    "input_sha256": "381ac93ea03987d833e529454ceb44101a270965e325c6e97804f09c4870c99b",
+    "source_sha256": "9a522dd54abf76d695711440ae4ff293659e196ad80a8343889d506bb01e88ff",
+    "group": "superwhisper-2025-08-20-macos-2-2-4-490b2112",
+    "split": "validation"
+  },
+  {
+    "card_id": "lovable-2026-05-18-0322dd",
+    "input": {
+      "product": "Lovable",
+      "title": "Lovable MCP server (research preview)",
+      "release_context": "Lovable updates — 2026-05-18",
+      "evidence": [
+        "The Lovable Model Context Protocol (MCP) server is now available in research preview for Pro and Business plans at ` letting external AI clients connect to Lovable and manage projects through natural language.",
+        "Use Claude Desktop, Claude Code, Cursor, or other MCP-compatible tools to create projects, send messages to the Lovable agent, inspect files and diffs, enable Lovable Cloud, run SQL, query analytics, or deploy apps without leaving your AI client."
+      ]
+    },
+    "input_sha256": "d5f939f3be340e2b050ec56ba373575437b4bf373d5e3e3d256f4644dfd53a95",
+    "source_sha256": "2daa367077f75a588e729616bd142c4b2aaae4254e454a8909dfc992d6f94a14",
+    "group": "lovable-2026-05-18-2026-05-18-640aaf83",
+    "split": "validation"
+  },
+  {
+    "card_id": "descript-2025-10-14-a48255",
+    "input": {
+      "product": "Descript",
+      "title": "We’ve launched a ton of new ways to [generate…",
+      "release_context": "Descript Season 11: Generative video workflows in Descript",
+      "evidence": [
+        "We’ve launched a ton of new ways to generate video and images in Descript over the last few months, and we’re hosting a live demo to walk you through all the best stuff, and even better, how to use it to level up your content with generated B-roll, animating images, and so much more."
+      ]
+    },
+    "input_sha256": "c5d0a6e35631773d384359f6acca0c99014b8474e51a8792baef44c7a701d4a6",
+    "source_sha256": "65c3940c09f61a8377efc9aa8d3d908500c54f8c4cb2aaf874317b9ce999df3f",
+    "group": "descript-2025-10-14-68ee6f9dba654d8837fc6993-94d95427",
+    "split": "validation"
+  },
+  {
+    "card_id": "lovable-2026-04-24-e304ae",
+    "input": {
+      "product": "Lovable",
+      "title": "Workspace provisioning",
+      "release_context": "Lovable updates — 2026-04-24",
+      "evidence": [
+        "Bulk-provision all users from a verified email domain into your workspace in a single action. Select a domain, preview users, assign a default role, and provision your organization at once. Available on Enterprise plans in Settings → Identity."
+      ]
+    },
+    "input_sha256": "9faa51488ea68112ccd745e0d939c97487af0d4bc175a7949cd176f12e43ffa4",
+    "source_sha256": "a2e6e6ae0357a0f9e87da2de55a84463d9021de61064dfe38ee8caeeb46a3194",
+    "group": "lovable-2026-04-24-2026-04-24-4062672c",
+    "split": "validation"
+  },
+  {
+    "card_id": "openclaw-2026-10-13-75bafa",
+    "input": {
+      "product": "OpenClaw",
+      "title": "Muse Wonder. Meta users can select Muse Wonder with text and image input and max thinking",
+      "release_context": "v2026.10.3",
+      "evidence": [
+        "Muse Wonder. Meta users can select Muse Wonder with text and image input and max thinking. Spark 1.3 Standard also supports max thinking and remains the setup default. The API supports Wonder Standard; max effort does not select Wonder Full. See the Meta guide . #170232 , thanks to ."
+      ]
+    },
+    "input_sha256": "7fd9186aea764f43e8fdc4e008b2feae23718de80670317ee7a974e7a74bd125",
+    "source_sha256": "42aac3189cc020aa6fa521d21e039f5a6fc73cd6304a53525a25b26ffbfe93dd",
+    "group": "openclaw-2026-10-13-v2026-10-3-54cedb60",
+    "split": "validation"
+  },
+  {
+    "card_id": "claude-2026-10-07-7358c8",
+    "input": {
+      "product": "Claude",
+      "title": "Claude Haiku 5.5 launch",
+      "release_context": "Claude updates — 2026-10-07",
+      "evidence": [
+        "We just launched Claude Haiku 5.5, the cheapest, fastest, and most capable small model we’ve released, designed for high-volume, cost-sensitive tasks. For more information, see our blog post: Claude Haiku 5.5 ."
+      ]
+    },
+    "input_sha256": "ce533d4746e54fd10fdba9419fad2016422bd7a920976f5a7b3653401283e296",
+    "source_sha256": "5f3129ee6a65faaa762f9e3d541c8148ddf846ec09485a69ba470d833b3f065f",
+    "group": "claude-2026-10-07-2026-10-07-b6b5dd50",
+    "split": "validation"
+  },
+  {
+    "card_id": "kimi-code-2026-05-28-80607f",
+    "input": {
+      "product": "Kimi Code",
+      "title": "Ask the agent to remind you at a specific time, run a task on a recurring cron…",
+      "release_context": "Kimi Code 0.5.0 (2026-05-28)",
+      "evidence": [
+        "You can now ask the agent to remind you at a specific time, run a task on a recurring cron schedule (for example, check a deploy every 5 minutes or run a daily report every weekday at 9am), or come back on its own in a few minutes to continue what it was doing."
+      ]
+    },
+    "input_sha256": "0092a48684b4db1e1c21ebd56d66032d1e39a556e8b505e0330a7cecc269ae11",
+    "source_sha256": "f5e0f1f027ea01aab9627cda81639ea246a45af8f02ff93b67ff8179e8400edb",
+    "group": "kimi-code-2026-05-28-0-5-0-ecce1ca9",
+    "split": "validation"
+  },
+  {
+    "card_id": "heygen-2026-05-19-00919f",
+    "input": {
+      "product": "HeyGen",
+      "title": "Avatar V is now accessible through the HeyGen API, bringing production-grade avatar…",
+      "release_context": "Avatar V is now available via API",
+      "evidence": [
+        "Avatar V is now accessible through the HeyGen API, bringing production-grade avatar generation to your stack.",
+        "Tested head-to-head against Kling O3 Pro, Veo 3.1, OmniHuman 1.5, and Seedance 2.0 on cross-scene talking-head generation. Avatar V wins on every perceptual dimension:",
+        "Identity consistency",
+        "Lip sync accuracy",
+        "Motion naturalness",
+        "Artifact control",
+        "Visual quality",
+        "Priced at 5 cents per second for our avatar models (Avatar IV and V), it’s practical enough to build real products, not just demos."
+      ]
+    },
+    "input_sha256": "fd33f2341f0bab0f2eec88b10941d497aed51423b5bb1827044b54e1f572daa6",
+    "source_sha256": "e599162512ef2fd1759b2790aa849d0def05bad523dc3246c2d25c51511665c6",
+    "group": "heygen-2026-05-19-https-heygen-noticeable-news-publications-avatar-v-is-now-availa-f3941b43",
+    "split": "validation"
+  },
+  {
+    "card_id": "anythingllm-2025-03-04-22ef24",
+    "input": {
+      "product": "AnythingLLM",
+      "title": "New thinking/agent animation + UI",
+      "release_context": "AnythingLLM v1.7.5",
+      "evidence": [
+        "New thinking/agent animation + UI"
+      ]
+    },
+    "input_sha256": "feb0563b8ce47eb3ef5dade3a31c2b0b85f9ab22efe7fa4918efb94081e49784",
+    "source_sha256": "f5fe9363bbe9b4c2c5fde472db64a4f0f7ea426a6bf62a200f6c0d559bbd4d2b",
+    "group": "anythingllm-2025-03-04-v1-7-5-github-203716721-eb07c9b9",
+    "split": "validation"
+  },
+  {
+    "card_id": "granola-2025-09-30-7e2576",
+    "input": {
+      "product": "Granola",
+      "title": "Introducing Recipes, in the all-new Granola Chat",
+      "release_context": "Introducing Recipes, in the all-new Granola Chat",
+      "evidence": [
+        "Recipes are saved prompts written by experts that work with your meeting notes, combining the power of great AI prompts with the nuance of your work conversations."
+      ]
+    },
+    "input_sha256": "1afdd649b215669e070b0dd6288348bf7d9eebfd5e45a3cd149186833f781d0e",
+    "source_sha256": "7e9135f15d477839c3ba50418eb4e5f73c0b2bb74885206ee330cff3e16e6bd5",
+    "group": "granola-2025-09-30-https-www-granola-ai-blog-say-hello-to-recipes-6bb985b8",
+    "split": "validation"
+  },
+  {
+    "card_id": "heygen-2026-10-13-4e36a8",
+    "input": {
+      "product": "HeyGen",
+      "title": "Here's what's new in the HeyGen API this month",
+      "release_context": "October 2026 Enterprise API Releases",
+      "evidence": [
+        "Here's what's new in the HeyGen API this month. The HeyGen Video API is live, you can now create templates through the API, and ElevenLabs v4 is available for speech. Professional Voice Clone and Look Packs have also arrived, with simpler scene editing in Video Agent. Each update links to a guide to help you get started. Please give it a read, and let us know what you build."
+      ]
+    },
+    "input_sha256": "db37744e9a1afd54d6b4c897e2cf341d85c041dfc458be658c41b111a968e81a",
+    "source_sha256": "a7dcf134a53e9f2c318cafeca067b5ec2f9b6a5647cdc0272a163abd1e43fdfc",
+    "group": "heygen-2026-10-13-https-heygen-noticeable-news-publications-october-2026-enterpris-cc77e6d1",
+    "split": "validation"
+  },
+  {
+    "card_id": "codex-cli-2025-08-12-5d9459",
+    "input": {
+      "product": "Codex CLI",
+      "title": "send prompt cache key for better caching…",
+      "release_context": "0.21.0",
+      "evidence": [
+        "send prompt cache key for better caching (should improve token efficiency!)"
+      ]
+    },
+    "input_sha256": "ad847797e68cb2d47fa9c58ac6b936c62e9fe8c28bd254d5af08f6ba9944ad82",
+    "source_sha256": "c17a25208f86ec5df231ccc463146b7d54e102c8a11e8538cd466a142a43b423",
+    "group": "codex-cli-2025-08-12-rust-v0-21-0-github-239240731-76e29b83",
+    "split": "validation"
+  },
+  {
+    "card_id": "github-copilot-cli-2026-02-21-fec56e",
+    "input": {
+      "product": "GitHub Copilot CLI",
+      "title": "Show permission elevation dialog when accepting a plan with autopilot to prevent…",
+      "release_context": "0.0.414",
+      "evidence": [
+        "Show permission elevation dialog when accepting a plan with autopilot to prevent auto-denied tool errors"
+      ]
+    },
+    "input_sha256": "bef9eb9f5cb709b52d47d3ff8b460b3d9de926bd2f6a3f78da5c0d613573ab62",
+    "source_sha256": "cb9b86e058f350be1811bfdb9b1a63be7c3a6a5eed4eb6a464752dcd2cc2ec1b",
+    "group": "github-copilot-cli-2026-02-21-v0-0-414-github-288928471-d3403112",
+    "split": "validation"
+  },
+  {
+    "card_id": "gemini-2024-05-23-6acdd0",
+    "input": {
+      "product": "Gemini",
+      "title": "Enterprise-grade data protections for Workspace for Education customers is now…",
+      "release_context": "Gemini updates — 2024-05-23",
+      "evidence": [
+        "What: Available today, the new Gemini Education and Gemini Education Premium add-ons give Google Workspace for Education customers access to 1.5 Pro - Google’s most capable AI model widely available today, with enterprise-grade data protections. Administrators can manage Gemini settings within the Google Workspace Admin Console. The Gemini Education add-ons are available and optimized in English in over 150 countries and territories",
+        "Why: With Gemini Education, education leaders, staff and students 18 years and older can save time, make learning more personal, inspire creativity and learn confidently in a private and secure environment. Gemini Education add-ons are covered under the Google Workspace for Education Terms of Service; your data is not reviewed by anyone, used to train AI models, or shared with other users or organizations."
+      ]
+    },
+    "input_sha256": "5e1cebdc2d24673c861e16bc984c1202b50d111df2a82484bb280dd7afb3d90b",
+    "source_sha256": "49eec4a4382ef1882a8dd2c2cf803df331cb62ce4d965255fb0eb387f48941e9",
+    "group": "gemini-2024-05-23-2024-05-23-e7c92409",
+    "split": "validation"
+  },
+  {
+    "card_id": "gemini-cli-2025-12-09-5d2dcc",
+    "input": {
+      "product": "Gemini CLI",
+      "title": "Add consent flag to Link command",
+      "release_context": "Release v0.20.0",
+      "evidence": [
+        "Add consent flag to Link command"
+      ]
+    },
+    "input_sha256": "1336efbbe59456674bfc101d2197a79969af8512146137ff084731f3d532a92d",
+    "source_sha256": "b93c0be60cba22d7defe5d35e817c9dada7cf852ef89ea1b966962188c81762a",
+    "group": "gemini-cli-2025-12-09-v0-20-0-github-268880631-841db492",
+    "split": "validation"
+  },
+  {
+    "card_id": "midjourney-2024-12-16-127117",
+    "input": {
+      "product": "Midjourney",
+      "title": "Flagship features",
+      "release_context": "Profiles and Moodboards",
+      "evidence": [
+        "You can now have multiple personalization profiles",
+        "Setting up personalization is now much faster (up to 5x faster)",
+        "You can now personalize models with moodboards of uploaded images"
+      ]
+    },
+    "input_sha256": "70801515568ca3f5597083ae0e0510bb237cca898d570aaa665b1cbb0fcbdd75",
+    "source_sha256": "0b8df49661c48cccbc507bfc1aef725cbfdd01b0d9193407737a1123d951c50c",
+    "group": "midjourney-2024-12-16-https-updates-midjourney-com-profiles-and-moodboards-ababbfd3",
+    "split": "validation"
+  },
+  {
+    "card_id": "claude-code-2026-02-28-506d57",
+    "input": {
+      "product": "Claude Code",
+      "title": "Improved `/model` command to show the currently active model in the slash command menu",
+      "release_context": "v2.1.63",
+      "evidence": [
+        "Improved `/model` command to show the currently active model in the slash command menu"
+      ]
+    },
+    "input_sha256": "ca10d83945284f64ef2fe677be7f4e44f8d0c9a85d8d4c5b23e8a540cd2bef01",
+    "source_sha256": "104245b615d671fbba81233d40395793cc72603513013313487566a5ae325c08",
+    "group": "claude-code-2026-02-28-v2-1-63-github-291579549-8767ab9c",
+    "split": "validation"
+  },
+  {
+    "card_id": "openclaw-2026-11-05-d8b733",
+    "input": {
+      "product": "OpenClaw",
+      "title": "Allows authorized native commands to restore archived source sessions, and reports…",
+      "release_context": "v2026.11.1",
+      "evidence": [
+        "Allows authorized native commands to restore archived source sessions, and reports session sharing discovery failures."
+      ]
+    },
+    "input_sha256": "1a3e224fe73a8827ad18e14696f5641cc2c4e30086a562ffce25e4dbd6fa0528",
+    "source_sha256": "69ec417e0fde84e26d635b0ebd31d1eb16e388c13e501fdf933599f8b3365bab",
+    "group": "openclaw-2026-11-05-v2026-11-1-7d3de823",
+    "split": "validation"
+  },
+  {
+    "card_id": "heygen-2026-03-31-c9ade8",
+    "input": {
+      "product": "HeyGen",
+      "title": "Choose between Standard (faster, fewer credits) and Precise (sharper results)…",
+      "release_context": "Enhance any video to 4K quality",
+      "evidence": [
+        "Choose between Standard (faster, fewer credits) and Precise (sharper results) upscaling engines"
+      ]
+    },
+    "input_sha256": "d208ed7c321267cc665b8db59bfa53f816ec512d023c95c49b2f091d91ab8a34",
+    "source_sha256": "68132cabae0e53b808e9586245c40196332068739997719bea29379451a9d591",
+    "group": "heygen-2026-03-31-https-heygen-noticeable-news-publications-enhance-any-video-to-4-4a4556c2",
+    "split": "validation"
+  },
+  {
+    "card_id": "granola-2025-07-24-6ce749",
+    "input": {
+      "product": "Granola",
+      "title": "New for meeting notes",
+      "release_context": "Edit your meeting notes just by asking",
+      "evidence": [
+        "New for meeting notes: now you can tweak tone, change length or make precise edits, just by asking Granola."
+      ]
+    },
+    "input_sha256": "2d8b6190654b4fed1b5278f3d150c77ef99a7716d3a26d80078de910d6c78193",
+    "source_sha256": "783013aef7aa0f5aed4af2610394f3c3f520ecf257f48cb3397d2d2410220371",
+    "group": "granola-2025-07-24-https-www-granola-ai-updates-edit-notes-just-by-asking-4ff5fa98",
+    "split": "validation"
+  },
+  {
+    "card_id": "synthesia-2026-01-20-7f21f9",
+    "input": {
+      "product": "Synthesia",
+      "title": "Control access with folder sharing",
+      "release_context": "Control access with folder sharing",
+      "evidence": [
+        "Set default access on folders (view, comment, edit, or full) and share with specific people for clearer, safer collaboration."
+      ]
+    },
+    "input_sha256": "674bd019fb194273abf74ce0a67b00e71b3e963cf34fd7461f28c9ddd4234e05",
+    "source_sha256": "bead7eca63cbc2f66550f1e8c158fd1f4834215e32f23328a67d179ed08d440d",
+    "group": "synthesia-2026-01-20-https-www-synthesia-io-updates-control-access-with-folder-sharin-e592b497",
+    "split": "validation"
+  },
+  {
+    "card_id": "granola-2025-05-14-993bda",
+    "input": {
+      "product": "Granola",
+      "title": "Granola 2.0: A second brain for your team",
+      "release_context": "Granola 2.0: A second brain for your team",
+      "evidence": [
+        "Introducing the next chapter for Granola: bringing all your team's conversations into one place, and unlocking them with AI"
+      ]
+    },
+    "input_sha256": "c51ba9895ee04099d9e64084153e7fde66719732fa2dc2fe4dfb7256c80b2964",
+    "source_sha256": "73bb63242a3a71cb479229334daa66ca0c10faec7ba87c12040569689694fcb0",
+    "group": "granola-2025-05-14-https-www-granola-ai-blog-two-dot-zero-dbd83a53",
+    "split": "validation"
+  },
+  {
+    "card_id": "recraft-2025-05-22-8f9701",
+    "input": {
+      "product": "Recraft",
+      "title": "Cost per generation",
+      "release_context": "New external models: Imagen 4 and Imagen 4 Ultra",
+      "evidence": [
+        "Imagen 4: 2 credits",
+        "Imagen 4 Ultra: 3 credits"
+      ]
+    },
+    "input_sha256": "370457fa9dfe2115eef1a79dd10096afd881e2e117f0a520cae199975243cb83",
+    "source_sha256": "9ee20ef852ebc6e800a1060d9304ecfa98d50e621f475e4c006046840a90037b",
+    "group": "recraft-2025-05-22-68af3b9ba7b915972d10e177-0fe76fce",
+    "split": "validation"
+  },
+  {
+    "card_id": "open-webui-2025-08-21-70f4c1",
+    "input": {
+      "product": "Open WebUI",
+      "title": "Looking for an Enterprise Plan?",
+      "release_context": "v0.6.23",
+      "evidence": [
+        "Looking for an Enterprise Plan? – Speak with Our Sales Team Today!"
+      ]
+    },
+    "input_sha256": "d0e5955d25c189ee5c9aa82c0603dd025d63f0cddd7650cb4610abbd66714e63",
+    "source_sha256": "289f17ede6dda1c6bbd497196c63402b66a07ebae4a2fa65d28ad82bdc2eb283",
+    "group": "open-webui-2025-08-21-v0-6-23-github-241603918-5e4a7f46",
+    "split": "validation"
+  },
+  {
+    "card_id": "cline-2026-10-26-3b664d",
+    "input": {
+      "product": "Cline",
+      "title": "Starting or resuming a cloud sandbox shows a progress card with the repo, branch…",
+      "release_context": "v4.1.26",
+      "evidence": [
+        "Starting or resuming a cloud sandbox shows a progress card with the repo, branch and steps (start sandbox, clone repository, start agent). It collapses once the agent starts."
+      ]
+    },
+    "input_sha256": "63c7e3af7b30138a852bc3f78ad321c7f37285fb85d6be438ccb877519f3d7be",
+    "source_sha256": "4ebc2600dcf1468c9c68452987f9d5d195485ee6d645c6a8ca3b6d8a891e69bb",
+    "group": "cline-2026-10-26-v4-1-26-github-424033561-1dc8e551",
+    "split": "validation"
+  },
+  {
+    "card_id": "openhands-2025-11-05-f31376",
+    "input": {
+      "product": "OpenHands",
+      "title": "Made terminal tab read-only",
+      "release_context": "0.61.0 - 2025-11-05",
+      "evidence": [
+        "Made terminal tab read-only"
+      ]
+    },
+    "input_sha256": "b8c063372da3554aee18baced59931cb2fddab8fac9046f4ad6644b467e106f2",
+    "source_sha256": "c9e050b38c69e13531ac32b69d63e1a5db050246a70899c16cc3f1de354af15e",
+    "group": "openhands-2025-11-05-0-61-0-github-260040608-a8779d3b",
+    "split": "validation"
+  },
+  {
+    "card_id": "lm-studio-2025-12-12-a66e88",
+    "input": {
+      "product": "LM Studio",
+      "title": "[MLX] Support for Devstral-2 and GLM-4.6V",
+      "release_context": "LM Studio 0.3.35",
+      "evidence": [
+        "[MLX] Support for Devstral-2 and GLM-4.6V"
+      ]
+    },
+    "input_sha256": "412b6929aed1cd9cabc29b6db38a8d527542061da4bd09725d249a85ede8777d",
+    "source_sha256": "933209c478d01558c83e019492323d92688b316b98d2c7e8708b75609af3ac5a",
+    "group": "lm-studio-2025-12-12-0-3-35-206f2829",
+    "split": "validation"
+  },
+  {
+    "card_id": "openhands-2025-09-02-201a46",
+    "input": {
+      "product": "OpenHands",
+      "title": "Added LLM risk analyzer",
+      "release_context": "0.55.0",
+      "evidence": [
+        "Added LLM risk analyzer"
+      ]
+    },
+    "input_sha256": "1177bb6a58e0da3a921850bd35806aa456e499597a697dfc79699a24f64bceae",
+    "source_sha256": "9624097b3946d4cd8c3944b2af53537ab2e2cc3562f31e2ad67612d89bbcf0a6",
+    "group": "openhands-2025-09-02-0-55-0-github-244207227-058913b0",
+    "split": "validation"
+  },
+  {
+    "card_id": "notion-2023-02-09-1beed8",
+    "input": {
+      "product": "Notion",
+      "title": "Page Analytics",
+      "release_context": "Notion 2.20, now with page and workspace analytics",
+      "evidence": [
+        "Is your idea resonating with your audience? Now you can see how many people are engaging with a page—with views, viewers, and editor information shown right in the sidebar. Use it next time you share a product spec or publish a blog post."
+      ]
+    },
+    "input_sha256": "29e30600f99cd252ba71091a517ba3c3adb23b1ec235e7d8e36b4394e94b95ab",
+    "source_sha256": "e01190baa92f8d934c05f33e2dec69cf2c16a77cd7be9e30d144e0a301e6434e",
+    "group": "notion-2023-02-09-https-www-notion-com-releases-2023-02-09-cab04881",
+    "split": "validation"
+  },
+  {
+    "card_id": "opencode-2026-04-19-9807e8",
+    "input": {
+      "product": "OpenCode",
+      "title": "Core Fix GitHub Copilot Anthropic Haiku requests by disabling unsupported tool streaming",
+      "release_context": "v1.14.18 + 1",
+      "evidence": [
+        "Core Fix GitHub Copilot Anthropic Haiku requests by disabling unsupported tool streaming."
+      ]
+    },
+    "input_sha256": "9b1106c96710f5b78c8206bbfe85dd868593b399cc403073e5eb23f11a17937d",
+    "source_sha256": "b0ec96a77cc41d5a0bea228ed226bb478c0dbd078cfe7ea267567a05bfb004b9",
+    "group": "opencode-2026-04-19-v1-14-18-ba7bad5b",
+    "split": "validation"
+  },
+  {
+    "card_id": "elevenlabs-2026-07-06-932d4a",
+    "input": {
+      "product": "ElevenLabs",
+      "title": "Workspaces",
+      "release_context": "ElevenLabs updates — 2026-07-06",
+      "evidence": [
+        "Professional voice slot tracking: Subscription-style models add optional `professional_voice_slots_used_in_workspace` alongside clarified group-wide `professional_voice_slots_used` for consolidated billing visibility."
+      ]
+    },
+    "input_sha256": "5582609c22f88c24a43c0d806915ab6e1c9474a3a89b5c5586d80b027c47920e",
+    "source_sha256": "d074f5ab5515bf0280d71b8385d2394965291ba56d7294cb03b7fc8a5cd52bc8",
+    "group": "elevenlabs-2026-07-06-2026-07-06-2f81327c",
+    "split": "validation"
+  },
+  {
+    "card_id": "codex-cli-2026-10-01-f6f90b",
+    "input": {
+      "product": "Codex CLI",
+      "title": "#49073 Surface realtime voice catalog failures in the TUI",
+      "release_context": "0.160.0",
+      "evidence": [
+        "#49073 Surface realtime voice catalog failures in the TUI"
+      ]
+    },
+    "input_sha256": "26436e6a32a7b9245d1a96d25cc1b09be3afdda9d9c9d0c6fb61cf28ed60c622",
+    "source_sha256": "78f9fae28a3f93cae39e86fde389289678d9a7e4552a5d1d090d2718a994e110",
+    "group": "codex-cli-2026-10-01-rust-v0-160-0-github-401312540-620e0269",
+    "split": "validation"
+  },
+  {
+    "card_id": "lm-studio-2025-02-18-d46549",
+    "input": {
+      "product": "LM Studio",
+      "title": "Speculative Decoding is a technique that can speed up token generation by up…",
+      "release_context": "LM Studio 0.3.10",
+      "evidence": [
+        "Speculative Decoding is a technique that can speed up token generation by up to 1.5x-3x in some cases."
+      ]
+    },
+    "input_sha256": "2dcd2fa57ddb5a19f2b21d8a1f40e971ccbbd96c8925376954fee66974a99ac7",
+    "source_sha256": "834228903836146a617ae13f8591dff1cb6998bff6ec0be8c37afd1b91ab4594",
+    "group": "lm-studio-2025-02-18-0-3-10-4e03c834",
+    "split": "validation"
+  },
+  {
+    "card_id": "lm-studio-2025-02-18-0beb95",
+    "input": {
+      "product": "LM Studio",
+      "title": "New: Runtime (cmd/ctrl + shift + R) page UI",
+      "release_context": "LM Studio 0.3.10",
+      "evidence": [
+        "New: Runtime (cmd/ctrl + shift + R) page UI"
+      ]
+    },
+    "input_sha256": "47a0c06fcaf74cff74a899fc10deca42b9f8b7ae633f0ae98a69459e1e9f6c42",
+    "source_sha256": "e9a39e934004990d11e627ad6ed1d85d39790d98a32ee780677d9a186ae781a5",
+    "group": "lm-studio-2025-02-18-0-3-10-4e03c834",
+    "split": "validation"
+  },
+  {
+    "card_id": "notion-2020-02-13-e0339b",
+    "input": {
+      "product": "Notion",
+      "title": "Brand new sign-up experience 📋 A much better first-time onboarding flow for folks…",
+      "release_context": "February 13, 2020",
+      "evidence": [
+        "Brand new sign-up experience 📋 A much better first-time onboarding flow for folks signing up for a new account. Workspace settings and templates are custom tailored depending on who you're using Notion with, and what you're using Notion for."
+      ]
+    },
+    "input_sha256": "07552f89b207dea52619aaa3c67230c3824829d58862b5fe931cfc23f7bb7496",
+    "source_sha256": "9cf544ba4abadffa0b47c25f1960a4321d9816cd22ed7fa611f391b09b4a832e",
+    "group": "notion-2020-02-13-https-www-notion-com-releases-2020-02-13-8e2f2161",
+    "split": "validation"
+  },
+  {
+    "card_id": "codex-cli-2026-10-27-4a08f0",
+    "input": {
+      "product": "Codex CLI",
+      "title": "Added a repository filter to the session picker and directory grouping to the agent…",
+      "release_context": "0.165.0",
+      "evidence": [
+        "Added a repository filter to the session picker and directory grouping to the agent command center, making it easier to navigate sessions across linked worktrees. (#56308)"
+      ]
+    },
+    "input_sha256": "17777561d008aa36564293198ebd5894a7c5135849a7babd0850d1b1019ad2e7",
+    "source_sha256": "1c86ea9b98ab3e75e589c6dffea8ad0f9ee65ad08953c34c1fec02511237a1e4",
+    "group": "codex-cli-2026-10-27-rust-v0-165-0-github-425927431-1fa685eb",
+    "split": "validation"
+  },
+  {
+    "card_id": "descript-2026-02-10-aa152c",
+    "input": {
+      "product": "Descript",
+      "title": "It has been awhile",
+      "release_context": "Release roundup—February 10th, 2026",
+      "evidence": [
+        "It has been awhile. Thank you so much for all of the feedback you gave in response to Laura’s letter. You can expect to see ideas taken directly from user suggestions throughout the year - including quite a few below! (Resizable sidebar, British English, better avatars.) Here’s what’s changed since we last posted."
+      ]
+    },
+    "input_sha256": "62fe0ab52b9c62bbc01682fbffcc8fbffddeebe2ef297b3813f66f984f63ed8b",
+    "source_sha256": "a5faf36f311e8ce89e0bea43e4864eba26d28e47f6a3c2d6ef78c39d1b6b8480",
+    "group": "descript-2026-02-10-698b53cfff8de99c84c132f7-0801d6da",
+    "split": "validation"
+  },
+  {
+    "card_id": "runway-2026-07-21-b49513",
+    "input": {
+      "product": "Runway",
+      "title": "Seedance 2.0 Mini and Fast",
+      "release_context": "Seedance 2.0 Mini and Fast",
+      "evidence": [
+        "Two new lightweight Seedance 2.0 tiers are now available through Runway MCP. Seedance 2.0 Fast delivers quick 480p/720p turnaround with full text-to-video, image-to-video, audio, and keyframe support, while Seedance 2.0 Mini offers the cheapest and fastest option for rapid iteration, free in explore mode."
+      ]
+    },
+    "input_sha256": "16a6b9404c74f52222beb15a8b40130c29c5505011bdba696467fab12cd5cc33",
+    "source_sha256": "0a1af9bddcb17848975207cbf52a665b0ee1bc6fc92ed1cb4eed3723bd17f872",
+    "group": "runway-2026-07-21-2026-07-21-seedance-2-0-mini-and-fast-eefaf8bc",
+    "split": "validation"
+  },
+  {
+    "card_id": "gamma-2026-05-15-1fde70",
+    "input": {
+      "product": "Gamma",
+      "title": "Brainstorm, generate, and edit images in chat",
+      "release_context": "What's New in Gamma | May 15",
+      "evidence": [
+        "Imagine just got a whole lot smarter. Chat your way from blank-page uncertainty to a finished visual without ever leaving the conversation. Brainstorm ideas back and forth with the agent, generate images from a simple prompt, and edit anything on your canvas using natural language. Your entire canvas is now in view, so the agent can see, reason about, and refine everything you're working on."
+      ]
+    },
+    "input_sha256": "33e06dfb57878e311d5f8010185f3b991be742a5af69854a610a768da8df94ce",
+    "source_sha256": "bb804c5f916756458c79011ba34a94f62c160420d3cf2bd1728394acbed0a6b7",
+    "group": "gamma-2026-05-15-6a07a2d3b4c145e648b34b1b-8b82c948",
+    "split": "validation"
+  },
+  {
+    "card_id": "gamma-2025-04-16-e6cb5f",
+    "input": {
+      "product": "Gamma",
+      "title": "Card numbers for easier navigation in PDFs or decks",
+      "release_context": "Now available for Pro users: card headers & footers!",
+      "evidence": [
+        "Card numbers for easier navigation in PDFs or decks"
+      ]
+    },
+    "input_sha256": "3779cb698251aa27cc632eff522feea02ec8e6d761d672b5ae43bf532c9ea7e3",
+    "source_sha256": "503da82796f4d6bc7d5c5e2b93032875b032d6665c6a71f97c95bffe46f4c555",
+    "group": "gamma-2025-04-16-67f6ac04e794198f0f9b0893-c9980f64",
+    "split": "validation"
+  },
+  {
+    "card_id": "raycast-2026-04-07-cd8052",
+    "input": {
+      "product": "Raycast",
+      "title": "Calculator : New Calculator command",
+      "release_context": "Raycast ios 1.2.10",
+      "evidence": [
+        "Calculator : New Calculator command"
+      ]
+    },
+    "input_sha256": "307e1fb171aafbb55b7255d041eff259f12ac6e1adaa2cfa3202155a7d5ae71c",
+    "source_sha256": "e88650158b47b38cc620db466843c6ce4cbac70b0baebe07fe3f91df400f159c",
+    "group": "raycast-2026-04-07-ios-1-2-10-daaf4f2f",
+    "split": "validation"
+  },
+  {
+    "card_id": "ollama-2025-08-05-ddb149",
+    "input": {
+      "product": "Ollama",
+      "title": "Agentic capabilities: Use the models’ native capabilities for function calling…",
+      "release_context": "v0.11.0",
+      "evidence": [
+        "Agentic capabilities: Use the models’ native capabilities for function calling, web browsing (Ollama is providing a built-in web search that can be optionally enabled to augment the model with the latest information), python tool calls, and structured outputs."
+      ]
+    },
+    "input_sha256": "d0bee8580e9383b65b3bbd115e5e46c6ff135fcd48d81cec2228dd9261820f8e",
+    "source_sha256": "39606637860db4a94cc92489733a6736faaf756d0b8dbeb3585d0615bcfa6edd",
+    "group": "ollama-2025-08-05-v0-11-0-github-237715736-1e21e755",
+    "split": "validation"
+  },
+  {
+    "card_id": "devin-2026-09-11-220737",
+    "input": {
+      "product": "Devin",
+      "title": "PagerDuty Integration for Oncall and Automations",
+      "release_context": "Devin updates — 2026-09-11",
+      "evidence": [
+        "Connect PagerDuty to Devin to trigger automations on incident events (triggered, acknowledged, resolved, and updated) and to let Devin act as an oncall responder that triages PagerDuty incidents and posts its investigation as incident notes."
+      ]
+    },
+    "input_sha256": "3e20244e9f1c661b359faf44a6d71c6fc89a8e53238b9f772ecf2b35a043fd62",
+    "source_sha256": "06b4d94866cfed9aa87573fb5de5131fcc49e2b740b724da3962c864a39594df",
+    "group": "devin-2026-09-11-2026-09-11-fe1ab3d8",
+    "split": "validation"
+  },
+  {
+    "card_id": "superwhisper-2023-10-11-4afaf8",
+    "input": {
+      "product": "Superwhisper",
+      "title": "Realtime audio soundwave visualization",
+      "release_context": "Superwhisper macOS 1.15.0",
+      "evidence": [
+        "Realtime audio soundwave visualization"
+      ]
+    },
+    "input_sha256": "00e828d4a2c13618b2f7b605636adbf2eb21aef15e066a859c687f4e0c8b4297",
+    "source_sha256": "53d71b6743fe6b24c33dc27ff4d67bb72806148c68bf662092fd412a2bde19ec",
+    "group": "superwhisper-2023-10-11-macos-1-15-0-13a512fb",
+    "split": "validation"
+  },
+  {
+    "card_id": "lm-studio-2025-07-22-b978a2",
+    "input": {
+      "product": "LM Studio",
+      "title": "Added \"Think\" toggle button into chat input for models that support turning thinking…",
+      "release_context": "LM Studio 0.3.19",
+      "evidence": [
+        "Added \"Think\" toggle button into chat input for models that support turning thinking on/off (e.g. Qwen3, Magistral)"
+      ]
+    },
+    "input_sha256": "ffeb637d811eaaaad7396200eeb17bca5e78d4f48317be29471b229d0d73d14b",
+    "source_sha256": "2a007fc28191d37e258d27399d98736841dbd653f6a1b25a8c6788c50bb18d46",
+    "group": "lm-studio-2025-07-22-0-3-19-abfc2ca4",
+    "split": "validation"
+  },
+  {
+    "card_id": "replit-2025-05-30-855756",
+    "input": {
+      "product": "Replit",
+      "title": "SCIM provisioning streamlined",
+      "release_context": "Replit updates — 2025-05-30",
+      "evidence": [
+        "Enterprise user onboarding just got significantly easier with improved SCIM account provisioning flow. New users are automatically set up without manual steps, creating a frictionless experience for enterprise Teams growing on Replit."
+      ]
+    },
+    "input_sha256": "1825562bdcf32cd6a003cb5e6d0a6a0d7db3f22a049d639aa632fc41c352fd03",
+    "source_sha256": "b5e13cda66a3c811d2a0c674b8aa81f6908f9a30ee2866c549b522bfeb860d43",
+    "group": "replit-2025-05-30-2025-05-30-a19846cf",
+    "split": "validation"
+  },
+  {
+    "card_id": "midjourney-2024-10-23-dd109e",
+    "input": {
+      "product": "Midjourney",
+      "title": "The image editor",
+      "release_context": "External Image Editor",
+      "evidence": [
+        "lets you upload images from your computer and then expand, crop, repaint, add, or modify things in the scene.",
+        "We’re also releasing an ‘ image retexturing mode ’ that estimates the shape of the scene and then ‘retextures it’ so that all of the lighting, materials, and surfaces are different.",
+        "All image editing actions can be controlled via text prompting and region selection. The editor is compatible with model personalization, style references, character references, and image prompting.",
+        "Along with these features, we’re testing a more nuanced and intelligent V2 AI moderator. This moderator holistically examines your prompts, images, painting masks, and output images. We think this may be the most intelligent AI moderator ever, and we hope some aspects of it make it out to our regular generation pipelines in the future so we can reduce false positives and give people more freedom than ever.",
+        "All of these things are very new, and we want to give the community and human moderation staff time to ease into it gently, so for this first release phase, we’re opening up these features to the following community groups :",
+        "People who have generated at least 10,000 images",
+        "People with yearly memberships",
+        "People who have been monthly subscribers for the past 12 months (we tried to be more nuanced, but it’s complicated with the database, sorry!)"
+      ]
+    },
+    "input_sha256": "b7d2506782cad24f7e88fd073a363308db3754c351bcef9f229d44b7388bdac7",
+    "source_sha256": "31c061797dd6d217e9d3b3a336856f8f2090c47a72cf7f8c0deba486d4fb6b61",
+    "group": "midjourney-2024-10-23-https-updates-midjourney-com-external-image-editor-08e65064",
+    "split": "validation"
+  },
+  {
+    "card_id": "openhands-2026-10-27-8e1484",
+    "input": {
+      "product": "OpenHands",
+      "title": "refactor(settings): use existing model-profile theme aliases",
+      "release_context": "v1.34.0",
+      "evidence": [
+        "refactor(settings): use existing model-profile theme aliases"
+      ]
+    },
+    "input_sha256": "cdd5b5ef3e6b4ad5b5113dbab01677d0b82d42c26e927524f1262567acb447b3",
+    "source_sha256": "27d133606f1f95ad7a6656e9775519bfbf5cf48a11d2643da647249655fef5ba",
+    "group": "openhands-2026-10-27-v1-34-0-github-425575573-3f638892",
+    "split": "validation"
+  },
+  {
+    "card_id": "cline-2026-02-05-8fcb57",
+    "input": {
+      "product": "Cline",
+      "title": "Anthopic Opus 4.6",
+      "release_context": "v3.57.0",
+      "evidence": [
+        "Anthopic Opus 4.6"
+      ]
+    },
+    "input_sha256": "7f7c4f8b26f46b9071823727bc1ab903d58340664a2ea8d8c9f831c383e34dfe",
+    "source_sha256": "f70a3d6f74768145275fe8d2f58a473c46bbc05d1efa1b8468ab1410fe624b86",
+    "group": "cline-2026-02-05-v3-57-0-github-283519671-3f414ec4",
+    "split": "validation"
+  },
+  {
+    "card_id": "cline-2025-08-20-3ab5b9",
+    "input": {
+      "product": "Cline",
+      "title": "Remove unused code from the commit-message-generator",
+      "release_context": "v3.26.0",
+      "evidence": [
+        "Remove unused code from the commit-message-generator"
+      ]
+    },
+    "input_sha256": "1fe10500b96de5bdd035fc43665ac7f72f920c3cf0f608fd30e57b36cd3af7f9",
+    "source_sha256": "ca9030035c1c817a7d7c2560dee07d7d869176245ea8c1d7e62bd330a21c19ff",
+    "group": "cline-2025-08-20-v3-26-0-github-241074389-d79f2faa",
+    "split": "validation"
+  },
+  {
+    "card_id": "openhands-2026-08-27-03a61a",
+    "input": {
+      "product": "OpenHands",
+      "title": "feat: pin a favorite sidebar page as the home route",
+      "release_context": "v1.16.0",
+      "evidence": [
+        "feat: pin a favorite sidebar page as the home route"
+      ]
+    },
+    "input_sha256": "42d4bb91968f98973470a2f1b8fc60c0401a0b97e4d82952e5c2c8e8a274be2b",
+    "source_sha256": "0f592d86e73c32e9e83d17704f90b9fd6f3923c9fa05f97a2d3d0dbd2e59960e",
+    "group": "openhands-2026-08-27-v1-16-0-github-378032404-772fe69a",
+    "split": "validation"
+  },
+  {
+    "card_id": "gemini-cli-2026-06-03-75931d",
+    "input": {
+      "product": "Gemini CLI",
+      "title": "feat(context): Complete simplification work",
+      "release_context": "Release v0.45.0",
+      "evidence": [
+        "feat(context): Complete simplification work."
+      ]
+    },
+    "input_sha256": "4972481f120a99d013ac5653208e2a0e5ebec6f9acb89ad537f5ba9cb8d7c0ec",
+    "source_sha256": "2790aad72b798719923aeab65453e9b863e20063e18bfeca6268bd0ce142b7cd",
+    "group": "gemini-cli-2026-06-03-v0-45-0-github-333446430-371faa63",
+    "split": "validation"
+  },
+  {
+    "card_id": "heygen-2026-10-14-e809e6",
+    "input": {
+      "product": "HeyGen",
+      "title": "Build with the API",
+      "release_context": "Introducing HeyGen Voice",
+      "evidence": [
+        "Generate speech from your professional voice clone with one REST request, or stream audio as it’s generated, with optional word timestamps for captions. It’s $30 per million characters, with no packages or minimums."
+      ]
+    },
+    "input_sha256": "7167d976f45b4b1c0623736042a28d611066dc06cadac46f7831d17c6e6a9909",
+    "source_sha256": "76d46cbb6c5883cf9582758d60d6ed6061eafcbb47c8ac4da702a82f5a4b66d4",
+    "group": "heygen-2026-10-14-https-heygen-noticeable-news-publications-introducing-heygen-voi-45e0f458",
+    "split": "validation"
+  },
+  {
+    "card_id": "chatgpt-2026-09-29-24bef5",
+    "input": {
+      "product": "ChatGPT",
+      "title": "ChatGPT introduces dots",
+      "release_context": "Meet your dot",
+      "evidence": [
+        "We’re introducing dots: always-on agents in ChatGPT that can take on ongoing work and keep making progress between conversations. Give your dot a goal, connect the apps it needs, and define what it can do on its own. Powered by GPT-6 Astra, your dot has its own cloud computer and can bring results back for your review.",
+        "Dots are rolling out gradually to eligible Pro and Business Premium users aged 18 and older in supported markets. Pro access excludes the European Economic Area, Switzerland, and the UK at launch. Enterprise access is a beta and is off by default. Create your dot in the ChatGPT desktop app or on desktop web."
+      ]
+    },
+    "input_sha256": "ce8c6d8bdc66762a09918f331d5130239261af321ccdfa099a47f55200cc47c6",
+    "source_sha256": "ff17dbd60297b71f90fe93d61e44ad3a69d3e4422852389cda11674fe893b022",
+    "group": "chatgpt-2026-09-29-meet-your-dot-8b9f914b",
+    "split": "validation"
+  },
+  {
+    "card_id": "qoder-2026-09-03-f88ada",
+    "input": {
+      "product": "Qoder",
+      "title": "Clickable terminal links: HTTP/HTTPS links in the terminal now open directly",
+      "release_context": "Qoder 0.1.6",
+      "evidence": [
+        "Clickable terminal links: HTTP/HTTPS links in the terminal now open directly."
+      ]
+    },
+    "input_sha256": "1bcbbe4b3d3dc18d34b84c29ddf83d7fc654341338aa5227f8e15dae75f9538c",
+    "source_sha256": "8093a04605d95ef92b304e0d487f66a2fde657c285bae8ddf3a05446c86d8ce6",
+    "group": "qoder-2026-09-03-0-1-6-2e6fa241",
+    "split": "validation"
+  },
+  {
+    "card_id": "descript-2026-03-17-ccbf7e",
+    "input": {
+      "product": "Descript",
+      "title": "The redesigned Color adjustments settings are now in the Properties panel instead…",
+      "release_context": "Release roundup—March 17th, 2026",
+      "evidence": [
+        "The redesigned Color adjustments settings are now in the Properties panel instead of the Effects menu."
+      ]
+    },
+    "input_sha256": "0b3b1b0ba132e8773bc25f1a1a456ebf2bb3e1d74f77db5599af3352b4f2a232",
+    "source_sha256": "0ebb1bdb59cc2950cad621c23c828d58614a72c8a3356d32dc8236df03866fcc",
+    "group": "descript-2026-03-17-69b3257b60b225e10f6a3a28-246aeffc",
+    "split": "validation"
+  },
+  {
+    "card_id": "claude-2025-09-29-f3f888",
+    "input": {
+      "product": "Claude",
+      "title": "Claude Sonnet 4.5 launch",
+      "release_context": "Claude updates — 2025-09-29",
+      "evidence": [
+        "We released our newest model, Sonnet 4.5. This is the best model in the world for real-world agents, coding, and computer use. Read our blog post here: Claude Sonnet 4.5 ."
+      ]
+    },
+    "input_sha256": "e31f8b768c3419af406cf2e9fc5aa235cd9e8450a8398c4837b9878dfba09ac8",
+    "source_sha256": "d2c28fdd2c32bee1d0cc79b776641175b7e7325a2c11deeb667b37308c53f6f8",
+    "group": "claude-2025-09-29-2025-09-29-3f5c7c91",
+    "split": "validation"
+  },
+  {
+    "card_id": "runway-2026-09-08-37986b",
+    "input": {
+      "product": "Runway",
+      "title": "Introducing Runway Plugins for Adobe",
+      "release_context": "Introducing Runway Plugins for Adobe",
+      "evidence": [
+        "Runway now runs in a panel inside Adobe Premiere Pro and After Effects. Generate images and video with Runway's full model lineup, restyle the footage already on your timeline with Aleph 2 and place every result directly into your comp or sequence, without leaving your edit. Free download for macOS and Windows, works with your existing paid plan and credits."
+      ]
+    },
+    "input_sha256": "6ba6326c7c07f45d8c3d7c567acca0cedb92d0b02570578e849e173f761ec4e2",
+    "source_sha256": "c6914423bcfe6434012f35119d5d370b5359786079303f7ae2dd3e8914d4a6e7",
+    "group": "runway-2026-09-08-2026-09-08-introducing-runway-plugins-for-adobe-76126a4a",
+    "split": "validation"
+  },
+  {
+    "card_id": "v0-2026-05-15-26c20b",
+    "input": {
+      "product": "v0",
+      "title": "The \"built with v0\" badge respects branding settings on deployed apps…",
+      "release_context": "Claude Opus 4.7 Fast, agent browser screenshots, and more",
+      "evidence": [
+        "The \"built with v0\" badge respects branding settings on deployed apps, and the preview no longer shows the badge."
+      ]
+    },
+    "input_sha256": "20b0c7da6a3dcb13c109f378956df4f42e7ee065721b827242af7f43119752d2",
+    "source_sha256": "cede9ff9801f8f38eca63045d850258e8b67672024364078196e542655093cb0",
+    "group": "v0-2026-05-15-2026-05-15-d142aa2e",
+    "split": "validation"
+  },
+  {
+    "card_id": "superwhisper-2023-09-15-789ea8",
+    "input": {
+      "product": "Superwhisper",
+      "title": "Resolve performance regression",
+      "release_context": "Superwhisper macOS 1.14.4",
+      "evidence": [
+        "Resolve performance regression"
+      ]
+    },
+    "input_sha256": "80d5a99672b8f27a1c2bb4cb74f8868b8bfcad2356ac589486b5344dbbbd5b71",
+    "source_sha256": "33dce55e3170dfbbeaf152ee7058eb2ab96fff918e01b0fe630036f7f1de20e1",
+    "group": "superwhisper-2023-09-15-macos-1-14-4-49a34561",
+    "split": "validation"
+  },
+  {
+    "card_id": "ollama-2026-11-03-03398c",
+    "input": {
+      "product": "Ollama",
+      "title": "Cloud web search responses on `/api/chat` are now decoded correctly, including…",
+      "release_context": "v0.40.14",
+      "evidence": [
+        "Cloud web search responses on `/api/chat` are now decoded correctly, including compressed responses"
+      ]
+    },
+    "input_sha256": "588465801f7574c1e2fd03dc3033780298d08e11af74f428681c26306d471c4a",
+    "source_sha256": "479ae26679eb191afbc6f4aff2dcabef09fbd685d534497ceeebe4f159ddf0a1",
+    "group": "ollama-2026-11-03-v0-40-14-github-432169781-b3886e93",
+    "split": "validation"
+  },
+  {
+    "card_id": "granola-2026-07-01-c97dd6",
+    "input": {
+      "product": "Granola",
+      "title": "Granola for Android is here!",
+      "release_context": "Granola for Android is here!",
+      "evidence": [
+        "Now Android users can take notes anywhere. Leave the laptop behind and take notes with your phone instead."
+      ]
+    },
+    "input_sha256": "74d3117776754fd53d9c75e30b529cd4abf5a8819d7b7cb1826fe6d863c44d76",
+    "source_sha256": "0d4b521187530e2b3a3cc744e14fbec8f8169f5f96a38d99c80832e5a66d6f12",
+    "group": "granola-2026-07-01-https-www-granola-ai-blog-introducing-granola-for-android-373a6bd3",
+    "split": "validation"
+  },
+  {
+    "card_id": "opencode-2026-05-30-f72621",
+    "input": {
+      "product": "OpenCode",
+      "title": "Core Gateway Anthropic Opus 4.7+ adaptive reasoning now keeps summarized thinking…",
+      "release_context": "v1.15.13",
+      "evidence": [
+        "Core Gateway Anthropic Opus 4.7+ adaptive reasoning now keeps summarized thinking instead of returning empty thinking blocks."
+      ]
+    },
+    "input_sha256": "fcf336df12a4d71b0b596a32aca5ccaa2ee91266272a1f751bdd62303440a197",
+    "source_sha256": "72b6c947777394244b30d28ae7c66f3362be4eb660eb6655c4a9f5208c3f77f9",
+    "group": "opencode-2026-05-30-v1-15-13-9e1a2e19",
+    "split": "validation"
+  },
+  {
+    "card_id": "dify-2023-07-18-d3d307",
+    "input": {
+      "product": "Dify",
+      "title": "feat: add bash before entrypoint.sh in Dockerfile",
+      "release_context": "Version 0.3.10",
+      "evidence": [
+        "feat: add bash before entrypoint.sh in Dockerfile"
+      ]
+    },
+    "input_sha256": "cce4971b2dfd7537a5d0ada3b17905ec52bed2e52f3f19f1e84e4a8cad1726fb",
+    "source_sha256": "a5ac5f6770f1a9d341895d3691d6130586ee1d14594af314e996825b6c24ff06",
+    "group": "dify-2023-07-18-0-3-10-github-112637329-b61295aa",
+    "split": "validation"
+  },
+  {
+    "card_id": "aider-2023-06-07-5011c5",
+    "input": {
+      "product": "Aider",
+      "title": "Added support for `gpt-3.5-turbo` and `gpt-4-32k`",
+      "release_context": "v0.5.0",
+      "evidence": [
+        "Added support for `gpt-3.5-turbo` and `gpt-4-32k`."
+      ]
+    },
+    "input_sha256": "609f45ec6b783552d8866436e4c184adcb0183d8e1f779e20cbbda91c2ce7903",
+    "source_sha256": "4ffe480bd5425b702929e526c08a88438cd4544bd874837eb6cf7e5ec7d350e3",
+    "group": "aider-2023-06-07-v0-5-0-github-107758471-29563196",
+    "split": "development"
+  },
+  {
+    "card_id": "aider-2024-11-13-2eba8a",
+    "input": {
+      "product": "Aider",
+      "title": "`/web` command just adds the page to the chat, without triggering an LLM response",
+      "release_context": "Aider v0.63.0",
+      "evidence": [
+        "`/web` command just adds the page to the chat, without triggering an LLM response."
+      ]
+    },
+    "input_sha256": "5c509b4fbae87b840642d34c854bbf0d599d702593eff91b5e6e807b0044f2e2",
+    "source_sha256": "da34a5af11d6456014c8e90704dcbbeb840c791fd4e2faf6a76b09557a318467",
+    "group": "aider-2024-11-13-v0-63-0-github-185299564-5c703ef1",
+    "split": "development"
+  },
+  {
+    "card_id": "anythingllm-2025-01-29-0cd35d",
+    "input": {
+      "product": "AnythingLLM",
+      "title": "breakout latex plugin for delims",
+      "release_context": "AnythingLLM 1.4.0",
+      "evidence": [
+        "breakout latex plugin for delims"
+      ]
+    },
+    "input_sha256": "0ce6bdc3412e9a9b55906d21fcdeee94c649f2c12885f6005109a912e60ac818",
+    "source_sha256": "514e5617a7b75d882a2f2ce584d044f5ace663af8ea5a7a25578cdf71a1d6004",
+    "group": "anythingllm-2025-01-29-v1-4-0-github-197475018-328adb20",
+    "split": "development"
+  },
+  {
+    "card_id": "anythingllm-2025-10-09-6df6a5",
+    "input": {
+      "product": "AnythingLLM",
+      "title": "",
+      "release_context": "AnythingLLM v1.9.0",
+      "evidence": [
+        ""
+      ]
+    },
+    "input_sha256": "5e4ba9c5dce977e534f88cc996871e7e24f397a654710b676c53a850eedea51f",
+    "source_sha256": "489374d01fbc8c932716076391a8c72c3013f862a984cd2ef7755065ee386538",
+    "group": "anythingllm-2025-10-09-v1-9-0-github-253490461-30425365",
+    "split": "development"
+  },
+  {
+    "card_id": "chatgpt-2025-03-27-800de1",
+    "input": {
+      "product": "ChatGPT",
+      "title": "“Fuzzy” improvements",
+      "release_context": "Improvements to GPT-4o",
+      "evidence": [
+        "Early testers say that the model seems to better understand the implied intent behind their prompts, especially when it comes to creative and collaborative tasks. It’s also slightly more concise and clear, using fewer markdown hierarchies and emojis for responses that are easier to read, less cluttered, and more focused. We're curious to see if our users also find this to be the case.This model is now available in ChatGPT and in the API as the newest snapshot of chatgpt-4o-latest. We plan to bring these improvements to a dated model in the API in the coming weeks."
+      ]
+    },
+    "input_sha256": "06b1a38d18579382da37a37c02747cd4859cd0ae14e345c03b9843be68eb89be",
+    "source_sha256": "234f17455fb24d1df08e23a83fb7fce1659f40d624c30512548a4c4fdd94d672",
+    "group": "chatgpt-2025-03-27-improvements-to-gpt-4o-4bcfc1a7",
+    "split": "development"
+  },
+  {
+    "card_id": "chatgpt-2026-03-17-acdeda",
+    "input": {
+      "product": "ChatGPT",
+      "title": "Thinking – deeper reasoning for more complex tasks",
+      "release_context": "Updates to the model picker in ChatGPT",
+      "evidence": [
+        "Thinking – deeper reasoning for more complex tasks"
+      ]
+    },
+    "input_sha256": "48114da1c3f99a7840afae3405da023fa1bf28c9f1fe774a0ed8e9028dee3a43",
+    "source_sha256": "88e13c1abfb42e885a6322d5845d22c64029faf2f06c20b73718f10fc1f031d5",
+    "group": "chatgpt-2026-03-17-updates-to-the-model-picker-in-chatgpt-764a9949",
+    "split": "development"
+  },
+  {
+    "card_id": "claude-2025-09-29-0bd39b",
+    "input": {
+      "product": "Claude",
+      "title": "Creating and editing files with Claude for Pro plans and mobile",
+      "release_context": "Claude updates — 2025-09-29",
+      "evidence": [
+        "Pro users can now leverage Claude’s file creation and editing capabilities, and users on all paid plans can access these features on Claude for iOS or Android. See this updated article for more information: Create and edit files with Claude ."
+      ]
+    },
+    "input_sha256": "f980940c9100ce99fd262b3a47f4fccac24165ad690c137fc24d35f8f4d2ff49",
+    "source_sha256": "a4e44b589570837a58f98db5a63c7ed0465c51049cbfa905fd0b864cd050318d",
+    "group": "claude-2025-09-29-2025-09-29-3f5c7c91",
+    "split": "development"
+  },
+  {
+    "card_id": "claude-2026-07-07-ef39fb",
+    "input": {
+      "product": "Claude",
+      "title": "Claude Cowork on web and mobile",
+      "release_context": "Claude updates — 2026-07-07",
+      "evidence": [
+        "Claude Cowork is now available on web and mobile in addition to desktop. We are rolling this capability out over the next several weeks starting with the Max plan, with more plans to follow. Cowork runs your sessions remotely (in beta), so your sessions and files are saved to your Claude account and go where you go, on any device. Work continues when you close your laptop, and scheduled tasks run with no device online. Chat and Cowork also share one home now, with one place for your projects and artifacts across both. For more information, see Use Claude Cowork on web, desktop, and mobile ."
+      ]
+    },
+    "input_sha256": "5c7a101fc6e3219dd707912fe0ea23ce1a8aafd6efe1e3cbbd236570d5e93b72",
+    "source_sha256": "d4fae72eb5829c568ec784cac0d03a91dc3fbb04d36b15318629f893fb49423e",
+    "group": "claude-2026-07-07-2026-07-07-3495f67b",
+    "split": "development"
+  },
+  {
+    "card_id": "claude-code-2026-04-04-a16052",
+    "input": {
+      "product": "Claude Code",
+      "title": "Added interactive Bedrock setup wizard accessible from the login screen…",
+      "release_context": "v2.1.92",
+      "evidence": [
+        "Added interactive Bedrock setup wizard accessible from the login screen when selecting \"3rd-party platform\" — guides you through AWS authentication, region configuration, credential verification, and model pinning"
+      ]
+    },
+    "input_sha256": "0b4a3178b2bf1c40e6d3671cf90fca055052c933a433d75473942a12912b0c13",
+    "source_sha256": "f176002b873830f8f9948c754599574bfa68ea100b852433716ff8f3036a2df0",
+    "group": "claude-code-2026-04-04-v2-1-92-github-305189904-2eb020f5",
+    "split": "development"
+  },
+  {
+    "card_id": "claude-code-2026-09-23-b4f28b",
+    "input": {
+      "product": "Claude Code",
+      "title": "Improved `/deep-research` reliability on long research briefs by removing unused…",
+      "release_context": "v2.1.281",
+      "evidence": [
+        "Improved `/deep-research` reliability on long research briefs by removing unused required fields from the scope step's output"
+      ]
+    },
+    "input_sha256": "4de72af2c9ee76326f123599a3b79231fa80c58c2a61d4b0a39adf8093c36dcc",
+    "source_sha256": "5fcc3836c962c031e6ce93dcedcfccbc61a8f7080ee309d7053905b7a0a3aa28",
+    "group": "claude-code-2026-09-23-v2-1-281-github-394877414-9173ae95",
+    "split": "development"
+  },
+  {
+    "card_id": "cline-2024-08-11-6921d8",
+    "input": {
+      "product": "Cline",
+      "title": "Adds option to add custom instructions to the end of the system prompt",
+      "release_context": "v1.1.1",
+      "evidence": [
+        "Adds option to add custom instructions to the end of the system prompt"
+      ]
+    },
+    "input_sha256": "5e964aa17aee481241b34055197baed40887007e4b02b453be7a749e9515d53b",
+    "source_sha256": "8b650e1a1d7c3617ae4648f245ba60c5b6f9a06c574cbf1b89c1f097e1335106",
+    "group": "cline-2024-08-11-v1-1-1-github-169687977-cae7895b",
+    "split": "development"
+  },
+  {
+    "card_id": "cline-2025-11-07-2f67c4",
+    "input": {
+      "product": "Cline",
+      "title": "Share provider information",
+      "release_context": "v3.36.1",
+      "evidence": [
+        "Share provider information"
+      ]
+    },
+    "input_sha256": "568b6dc5f6de2f3d836ad23217d1198647e294fcde58b6c2035aebe686b3e551",
+    "source_sha256": "98e4590493ebe2b38a060f2006cb821305f1c620f55bb74b1a61e9b3c3092604",
+    "group": "cline-2025-11-07-v3-36-1-github-260470182-789b6594",
+    "split": "development"
+  },
+  {
+    "card_id": "codex-cli-2026-01-16-07217c",
+    "input": {
+      "product": "Codex CLI",
+      "title": "Accepting an MCP elicitation now sends an empty JSON payload instead of null…",
+      "release_context": "0.86.0",
+      "evidence": [
+        "Accepting an MCP elicitation now sends an empty JSON payload instead of null to satisfy servers expecting content (#9196)"
+      ]
+    },
+    "input_sha256": "dba39c6211155bb3c4661150ada10d8f1f7bbebd084092c82101de7e30f60e53",
+    "source_sha256": "4bda0b6980c0108780a7584b37478e155b5674e0f2fa45d20588d1b197c8ac47",
+    "group": "codex-cli-2026-01-16-rust-v0-86-0-github-277242575-5861dc84",
+    "split": "development"
+  },
+  {
+    "card_id": "codex-cli-2026-05-20-78b5f5",
+    "input": {
+      "product": "Codex CLI",
+      "title": "#23069 multiagent: trim model-visible description, cap to 5 models",
+      "release_context": "0.132.0",
+      "evidence": [
+        "#23069 multiagent: trim model-visible description, cap to 5 models"
+      ]
+    },
+    "input_sha256": "9b90f161fdf64307e64125fe87550fa377445642b459ab26e9b2fe6347cf6e78",
+    "source_sha256": "eef63bdc5503b273be60279e7ccc464b4dfdf40ee293de3dfbfbb4efcc0d6038",
+    "group": "codex-cli-2026-05-20-rust-v0-132-0-github-325545332-3345c1c4",
+    "split": "development"
+  },
+  {
+    "card_id": "cursor-2025-07-03-4a34b1",
+    "input": {
+      "product": "Cursor",
+      "title": "Queued messages",
+      "release_context": "Agent Planning, Better Context & Faster Tab",
+      "evidence": [
+        "You can now queue follow-up messages for Agent once it's done with current task. Just type your instructions and send. Once in queue, you can reorder tasks and start executing without waiting."
+      ]
+    },
+    "input_sha256": "92693c492407e5e406b0fa6009dd21d12c0207d01f643a80f819f739322eaf22",
+    "source_sha256": "a2f021334504aec600e0c093cd25997394b8d87ef2a9ae9e00f242043b48c7fb",
+    "group": "cursor-2025-07-03-1-2-https-cursor-com-changelog-1-2-27872f5d",
+    "split": "development"
+  },
+  {
+    "card_id": "cursor-2026-01-22-4b8c32",
+    "input": {
+      "product": "Cursor",
+      "title": "Windows notifications now have accept/reject buttons like MacOS",
+      "release_context": "Subagents, Skills, and Image Generation",
+      "evidence": [
+        "Windows notifications now have accept/reject buttons like MacOS."
+      ]
+    },
+    "input_sha256": "d541ed6610dee5d9d8efc5f9cf1846f455abf4dc6ede196bf47b3e4879df15d5",
+    "source_sha256": "3bd1733aabe4293d156c22374af1a10e36e0c0c38681c1afce98c8da08e01b86",
+    "group": "cursor-2026-01-22-2-4-https-cursor-com-changelog-2-4-a10c8f03",
+    "split": "development"
+  },
+  {
+    "card_id": "deepseek-api-2024-09-05-4a7ffc",
+    "input": {
+      "product": "DeepSeek API",
+      "title": "deepseek-coder & deepseek-chat Upgraded to DeepSeek V2.5 Model",
+      "release_context": "DeepSeek API updates — 2024-09-05",
+      "evidence": [
+        "The DeepSeek V2 Chat and DeepSeek Coder V2 models have been merged and upgraded into the new model, DeepSeek V2.5.",
+        "For backward compatibility, API users can access the new model through either deepseek-coder or deepseek-chat .",
+        "The new model significantly surpasses the previous versions in both general capabilities and code abilities.",
+        "The new model better aligns with human preferences and has been optimized in various areas such as writing tasks and instruction following:",
+        "ArenaHard win rate improved from 68.3% to 76.3%",
+        "AlpacaEval 2.0 LC win rate increased from 46.61% to 50.52%",
+        "MT-Bench score rose from 8.84 to 9.02",
+        "AlignBench score increased from 7.88 to 8.04",
+        "The new model has further enhanced its code generation capabilities based on the original Coder model, optimized for common programming application scenarios, and achieved the following results on the standard test set:",
+        "HumanEval: 89%",
+        "LiveCodeBench (January-September): 41%"
+      ]
+    },
+    "input_sha256": "3f8a366fe2bae155507f073dc514f8225cb7d562c1866ab5330a31743afbd658",
+    "source_sha256": "f629f5a34693070993a9650d25fc0983d641d46c48386f47bd3a764f1d3ab672",
+    "group": "deepseek-api-2024-09-05-2024-09-05-fafe6eae",
+    "split": "development"
+  },
+  {
+    "card_id": "deepseek-api-2026-09-10-efa903",
+    "input": {
+      "product": "DeepSeek API",
+      "title": "DeepSeek-V4.1-Flash Release",
+      "release_context": "DeepSeek API updates — 2026-09-10",
+      "evidence": [
+        "Today, we officially release the DeepSeek-V4.1-Flash model. It is the smallest model in our new architecture family, with native multimodal visual understanding. The new architecture is designed for a higher capability ceiling, faster inference, higher throughput, and scaling to larger models.",
+        "GPQA Diamond: 90.9",
+        "HLE: 36.8 (39.1)",
+        "Codeforces (Rating): 3471",
+        "MathArena Apex: 65.6",
+        "Terminal-Bench 2.1: 90.6",
+        "Terminal-Bench 3.0: 30.0",
+        "Terminal-Bench 4.0: 31.2",
+        "DeepSWE v1.1: 74.2",
+        "ProgramBench: 20.3",
+        "NL2Repo-Bench: 65.4",
+        "CyberGym: 88.1",
+        "SEC-Bench Pro: 62.8",
+        "ExploitGym: 15.3",
+        "HLE (w/tools): 63.9",
+        "Automation-Bench: 54.8",
+        "Agents' Last Exam: 31.8",
+        "Chartography (w/tools): 78.9",
+        "BabyVision (w/tools): 89.6",
+        "ZeroBench-main (w/tools): 49.0",
+        "Tested only on the pure-text subset of the HLE benchmark set.",
+        "DeepSeek V4.1 Flash is now available on the DeepSeek API with native multimodal support. Change the model name to deepseek-flash to call the latest V4.1 Flash model. The previous-generation models V4 Flash and V4 Flash Vision Exp have been retired; for compatibility, the model names deepseek-v4-flash and deepseek-v4-flash-vision-exp are temporarily routed to V4.1 Flash.",
+        "In response to user demand, we have decided to continue providing API services for DeepSeek V4 Pro after September 14, 2026, with the billing method remaining unchanged. We will provide further notice should there be any changes. Thank you for your understanding and support!",
+        "With the release of DeepSeek-V4.1-Flash, API prices have been reduced accordingly. For details, please refer to Models & Pricing .",
+        "For more details, please refer to this documentation ."
+      ]
+    },
+    "input_sha256": "5307d68852704ec56c37554b789a39c595916365f4e63a7da23219f78799bd5f",
+    "source_sha256": "4aa228605ebed1d0d83f4bda6acd73a38930ff773ec73808db1e60bf0a69b717",
+    "group": "deepseek-api-2026-09-10-2026-09-10-3c3f563a",
+    "split": "development"
+  },
+  {
+    "card_id": "descript-2023-01-23-6e8d43",
+    "input": {
+      "product": "Descript",
+      "title": "Moved how you enable audio-only multitrack recording",
+      "release_context": "Version 56 Release",
+      "evidence": [
+        "Moved how you enable audio-only multitrack recording. The Recorder previously had a `+` button to add and assign additional channels for multitrack recording when in \"Audio only\". Now, you simply click the Settings icon next to the audio input and enable the \"Separate channels\" option. Descript will now automatically record all active channels from your audio input device to separate tracks of a Sequence."
+      ]
+    },
+    "input_sha256": "d6545e6ac2e5b24e625284f01fc950e6ae98bceef399add4d7d3fbb6c0e8dfe2",
+    "source_sha256": "3551c81b619385023f15bb1e8290a66c2ffb0602bfa5fece6ebe1b61ad1b3b54",
+    "group": "descript-2023-01-23-63cef435b90bf20af9838137-7aa64b2a",
+    "split": "development"
+  },
+  {
+    "card_id": "descript-2025-08-14-a54d70",
+    "input": {
+      "product": "Descript",
+      "title": "Introducing Image-to-Avatar Customization",
+      "release_context": "Release roundup—August 14th, 2025",
+      "evidence": [
+        "You can now create and customize AI avatars based on images you upload. Once you've created an avatar, you can generate variations just by entering a text prompt. Adjust your avatar's background, clothing or art style. These custom avatars can then be used just like our stock avatars.",
+        "Just click Create a custom avatar in the speaker menu to get started."
+      ]
+    },
+    "input_sha256": "0375da709f374131b7b68cdb8d47c22e5c35e6efcc90b74e9df8445c40f58cb6",
+    "source_sha256": "eede3798ae8b199d9a4f15113d19c570b8e7453ae7dc5607b7aa968daf5ca940",
+    "group": "descript-2025-08-14-689cc1a7b085b5834e3bf896-ac84359e",
+    "split": "development"
+  },
+  {
+    "card_id": "devin-2026-04-17-cfd06c",
+    "input": {
+      "product": "Devin",
+      "title": "This release also includes a range of smaller fixes and polish",
+      "release_context": "Devin updates — 2026-04-17",
+      "evidence": [
+        "This release also includes a range of smaller fixes and polish: sessions now indicate which are in an \"Action Required\" state, fixed the playback speed dropdown not opening on click, resolved invisible text in chat inputs on light backgrounds, fixed sidebar glyph flickering, corrected the Context Growth chart x-axis to use continuous datetime, removed checkboxes from combobox options, fixed seat type dropdown clipping, improved seat invitation copy for proper singular/plural phrasing, clarified the \"available full seats\" invite warning, updated flex seats to show as unlimited on the members page, and hid the Connect GitHub banner for GitLab MRs and during the Review intro overlay."
+      ]
+    },
+    "input_sha256": "cc138e0607613ad1d89210839cf39531a12ccd117fdc3429ac827b886489427a",
+    "source_sha256": "bee9175e9c80a754988243d8fdb89ccfd9c155fe02b14eed66bd15abe7fd2466",
+    "group": "devin-2026-04-17-2026-04-17-97599a7a",
+    "split": "development"
+  },
+  {
+    "card_id": "devin-2026-08-28-33003c",
+    "input": {
+      "product": "Devin",
+      "title": "New Org Permission: Manage Personal Automations",
+      "release_context": "Devin updates — 2026-08-28",
+      "evidence": [
+        "Org admins can control who can manage personal automations independently from who can manage system user automations. Account-level automation permissions are also now more granular."
+      ]
+    },
+    "input_sha256": "29a648caa5b493cc965678a60943929a3c6a596d221edfe94a6519fd0a2b5c08",
+    "source_sha256": "da5d5af26a2c1e85d4b4dc6e9b5e1e591f9a9637e3e1c55e85cf6c440461472a",
+    "group": "devin-2026-08-28-2026-08-28-1fac4f32",
+    "split": "development"
+  },
+  {
+    "card_id": "dify-2024-10-23-a9bd9e",
+    "input": {
+      "product": "Dify",
+      "title": "nltk security issue and upgrade unstructured",
+      "release_context": "v0.10.1",
+      "evidence": [
+        "nltk security issue and upgrade unstructured"
+      ]
+    },
+    "input_sha256": "e0a6c131e0c3638d51ccd5a2c7595c92ab7dacf4882bcceb4c930e0ae1492bae",
+    "source_sha256": "76788a20fb93f038a80aa8279871c3ec97c81ce45101dd0e5d65ebdb3ee9d275",
+    "group": "dify-2024-10-23-0-10-1-github-181515566-42cf5148",
+    "split": "development"
+  },
+  {
+    "card_id": "dify-2024-12-03-2b68bd",
+    "input": {
+      "product": "Dify",
+      "title": "Use `github.com` links directly for DSLs instead of relying on `raw.githubusercontent.com`",
+      "release_context": "v0.13.0",
+      "evidence": [
+        "You can now use `github.com` links directly for DSLs instead of relying on `raw.githubusercontent.com`. This makes integration smoother and more intuitive. Thanks to in #11125."
+      ]
+    },
+    "input_sha256": "16b10e2a6a48f25111018ffc13a2582b157c48358394373ac3a96d0cbf5e3270",
+    "source_sha256": "d652ad458af1a77223a36b1fc4a6e2fb4778791f6d78982e4d4fb4d82c042089",
+    "group": "dify-2024-12-03-0-13-0-github-188658250-1aa233f6",
+    "split": "development"
+  },
+  {
+    "card_id": "elevenlabs-2025-12-15-9526fd",
+    "input": {
+      "product": "ElevenLabs",
+      "title": "Agents Platform",
+      "release_context": "ElevenLabs updates — 2025-12-15",
+      "evidence": [
+        "Create agent, Update agent, Get agent",
+        "Added `hinglish_mode` (boolean, default `false`) to agent configuration",
+        "Added `hinglish_mode` to workflow override schemas (nullable boolean)",
+        "Widget configuration endpoints",
+        "Added `conversation_mode_toggle_enabled` (boolean, default `false`) to widget settings",
+        "Batch calling endpoints",
+        "Added `retry_count` (integer, default `0`) to batch call response models",
+        "Conversation token model",
+        "Added `token_requester_user_id` (string, nullable) for identifying token requester"
+      ]
+    },
+    "input_sha256": "3617151ecef6a43920b08fe77d48dc47046e1f47a0a98f245f3bd31175be7c2e",
+    "source_sha256": "96bd2bc1c61d946354de79d77fc59c2361e939af7e5991ae4046e653d23064a0",
+    "group": "elevenlabs-2025-12-15-2025-12-15-32e7dec9",
+    "split": "development"
+  },
+  {
+    "card_id": "elevenlabs-2026-08-31-bde500",
+    "input": {
+      "product": "ElevenLabs",
+      "title": "Android SDK",
+      "release_context": "ElevenLabs updates — 2026-08-31",
+      "evidence": [
+        "v0.12.2 - Preserved the `onUnhandledClientToolCall` callback when wiring session events. Unhandled client tool calls that expect a response now receive the automatic error response instead of remaining unresolved."
+      ]
+    },
+    "input_sha256": "33640060775a2e76008ac005bd0d4546e8b552618967e8e5d4ea8b407ad2e672",
+    "source_sha256": "e898d0c9b5fc515b11740cdc6afd2aaa7435613fb33fdc6e3b29e32f7ca622a9",
+    "group": "elevenlabs-2026-08-31-2026-08-31-cce0450b",
+    "split": "development"
+  },
+  {
+    "card_id": "gamma-2025-04-22-b3459e",
+    "input": {
+      "product": "Gamma",
+      "title": "Just right-click from the filmstrip or tap the ... menu on a card and choose…",
+      "release_context": "🪄✨ Copy Card to Deck is Here!",
+      "evidence": [
+        "Just right-click from the filmstrip or tap the ... menu on a card and choose “Copy to deck.” Boom. Done. Magic. 💫",
+        "Whether you’re remixing slides, reusing your best work, or just feeling ✨extra organized✨, this one’s for you."
+      ]
+    },
+    "input_sha256": "2f531cbd3e45f71cdf97757ea1bdcb82f5253ca7080f0ad78a149f8400bc3b8f",
+    "source_sha256": "c6b45cae15ac05a7ddb5cdd9478bce41481669e0ac7a21013f2af1c11d69ec79",
+    "group": "gamma-2025-04-22-68081f3cfdfa187527f6fc64-1273b537",
+    "split": "development"
+  },
+  {
+    "card_id": "gamma-2026-05-29-f53fdf",
+    "input": {
+      "product": "Gamma",
+      "title": "Claude and ChatGPT connectors just got smarter",
+      "release_context": "What's New in Gamma | May 29",
+      "evidence": [
+        "The Gamma connectors for Claude and ChatGPT now follow your instructions more reliably, including naming decks, setting card counts, applying brand colors, and more. They also check your plan before generating, so you spend less time hitting limits you didn't see coming."
+      ]
+    },
+    "input_sha256": "a8e6d73a0b8e53535b5a0bd5acae040bd9880007150ebb7b991a3468d689fd9c",
+    "source_sha256": "37d0d691cd97b93b0079037552550a56f6f39abf333f0d1da86991e61eeede1c",
+    "group": "gamma-2026-05-29-6a0c9b3c7fd2e7ae2339a213-8ddc732b",
+    "split": "development"
+  },
+  {
+    "card_id": "gemini-2024-08-28-d16cf0",
+    "input": {
+      "product": "Gemini",
+      "title": "Gemini Advanced and Gemini for Google Workspace add-on priority access",
+      "release_context": "Gemini updates — 2024-08-28",
+      "evidence": [
+        "What: Gems are a simple way to customize Gemini towards your specific goals. In a few steps, you can create a Gem by listing specific instructions, details, or even step-by-step workflows. Gems simplify your work, automate repetitive prompts, and empower you to accomplish more with less effort. Your Gems can even act as an expert and adopt your preferred tone or style to help you accomplish your personal goals. Gems are available in most languages for Gemini Advanced users and Gemini for Workspace add-on subscribers.",
+        "Why: With Gems you can complete tasks more efficiently, in the way you want them done. Whether you need guidance or need to turn your day-to-day productivity and creativity tasks into repeatable workflows, Gems are your custom team of AI experts to help you minimize repetitive prompting and focus on deeper, more creative collaboration with Gemini."
+      ]
+    },
+    "input_sha256": "2ce29cede0dbc91366d734b946a142562ea1f95023271e57822e6a8210de0334",
+    "source_sha256": "d1caacd09687044bc6bb4de781510fd98220297bdfeaad039e53d2729f6fc66a",
+    "group": "gemini-2024-08-28-2024-08-28-caa99c78",
+    "split": "development"
+  },
+  {
+    "card_id": "gemini-2025-08-06-fb7659",
+    "input": {
+      "product": "Gemini",
+      "title": "Understand Complex Topics Faster with Integrated Visuals and YouTube videos",
+      "release_context": "Gemini updates — 2025-08-06",
+      "evidence": [
+        "What: Gemini now provides a richer learning experience by automatically integrating high-quality images, diagrams, and YouTube videos directly into its responses. When you ask about complex topics like photosynthesis or the parts of a cell, Gemini will seamlessly weave in visuals and YouTube videos alongside the text to help you understand the information more easily. Integration of high quality images, diagrams and YouTube videos is available to all users.",
+        "Why: We believe seeing a concept is key to truly understanding it. Gemini now uses visuals to make complex information more digestible and memorable. This helps turn abstract ideas into concrete knowledge, making learning faster and more effective for everyone."
+      ]
+    },
+    "input_sha256": "7aa5d6242704f76146463dcc4d1c9e1986d3ec15453d7b50883e086a6da753c0",
+    "source_sha256": "e503e577253aa9515933f4fd954b26ea6e36d407f6a83859bb3ba0ad458706ee",
+    "group": "gemini-2025-08-06-2025-08-06-0a3b54f6",
+    "split": "development"
+  },
+  {
+    "card_id": "gemini-cli-2025-09-04-93a7c5",
+    "input": {
+      "product": "Gemini CLI",
+      "title": "Introduce initial screen reader mode handling and flag",
+      "release_context": "Release v0.3.0",
+      "evidence": [
+        "Introduce initial screen reader mode handling and flag"
+      ]
+    },
+    "input_sha256": "4c3241b804b00431ee3270c827a5118734782f47f6aac7d1b7e5fce15b913c8a",
+    "source_sha256": "b61c51ff3fb03abeaf1f55699ec08d3c6635eb4e473d7553f76a913d52f233dd",
+    "group": "gemini-cli-2025-09-04-v0-3-0-github-244870431-556b0abc",
+    "split": "development"
+  },
+  {
+    "card_id": "gemini-cli-2026-05-27-bee581",
+    "input": {
+      "product": "Gemini CLI",
+      "title": "refactor: decouple auto model description and configuration from releaseChannel",
+      "release_context": "Release v0.44.0",
+      "evidence": [
+        "refactor: decouple auto model description and configuration from releaseChannel"
+      ]
+    },
+    "input_sha256": "e5d1a08f7866c3edd4251338922e012749ae871b48cb5d8c14779b10ea711757",
+    "source_sha256": "adf4d646c82b0961dc0ecd0316f2292d3643668dd8d4e4758545f8e4e6a75b9d",
+    "group": "gemini-cli-2026-05-27-v0-44-0-github-330514896-d104c1be",
+    "split": "development"
+  },
+  {
+    "card_id": "github-copilot-cli-2026-03-05-295cec",
+    "input": {
+      "product": "GitHub Copilot CLI",
+      "title": "Session usage metrics (requests, tokens, code changes) are now persisted…",
+      "release_context": "0.0.422",
+      "evidence": [
+        "Session usage metrics (requests, tokens, code changes) are now persisted to events.jsonl after each session ends"
+      ]
+    },
+    "input_sha256": "daa2e205a55a471bae255136598fc03358bc4d35c875f82298f2873c0d5aaa64",
+    "source_sha256": "ffade2fa6a2f8bb4fbed97bc16619748916541641065868c5afb99d386f35fa8",
+    "group": "github-copilot-cli-2026-03-05-v0-0-422-github-293731015-4b06f61c",
+    "split": "development"
+  },
+  {
+    "card_id": "github-copilot-cli-2026-09-22-39fcd9",
+    "input": {
+      "product": "GitHub Copilot CLI",
+      "title": "In the Sessions tab, rows you can dismiss now take x then x again to confirm",
+      "release_context": "1.0.88",
+      "evidence": [
+        "In the Sessions tab, rows you can dismiss now take x then x again to confirm: a local session is permanently deleted, while a session backed by a server is only closed and its conversation is left on the server. The footer says which of the two the highlighted row will do, and shows no x hint for rows that cannot be dismissed."
+      ]
+    },
+    "input_sha256": "786b53bdc84bf96ee3408978ca1baffeec67d98ae728ed90f618c4a5d251287b",
+    "source_sha256": "171c3f12640355817465978ab47e457520f66c2f10962e0abdf514a128adc1e7",
+    "group": "github-copilot-cli-2026-09-22-v1-0-88-github-394076851-2894d283",
+    "split": "development"
+  },
+  {
+    "card_id": "google-antigravity-2026-07-13-a12e75",
+    "input": {
+      "product": "Google Antigravity",
+      "title": "Queued messages, plain text files support, and stability improvements",
+      "release_context": "HUB v2.3.0 — Queued messages, plain text files support, and stability improvements",
+      "evidence": [
+        "Added support for queued messages, settings to configure message execution, a send now option, plain text file attachments, and various bug fixes and improvements."
+      ]
+    },
+    "input_sha256": "52e4fa651a1ade0fce1f5336ae869ad60062c0071ca064db8c4d6651e4dba427",
+    "source_sha256": "891947e9d385c555ef4ae572fb8eb0b8813e5e6642b670105bcf23ddb3d35f39",
+    "group": "google-antigravity-2026-07-13-rel-hub-2-3-0-3267f493",
+    "split": "development"
+  },
+  {
+    "card_id": "google-antigravity-2026-10-22-0422e9",
+    "input": {
+      "product": "Google Antigravity",
+      "title": "The more-actions menu on conversations in the sidebar now includes Pin and Archive…",
+      "release_context": "HUB v2.26.0 — Notifications settings, docked question prompts, and conversation palette filters",
+      "evidence": [
+        "The more-actions menu on conversations in the sidebar now includes Pin and Archive alongside their keyboard shortcuts, matching the context menu."
+      ]
+    },
+    "input_sha256": "9ac6407b136ce530ad2a0d5523d5bc096cc4c2ece049fa763c3015bb7bb3347e",
+    "source_sha256": "051c0d46e625fdab884de70211f47a39832f9332713aca8ec37825041b564a15",
+    "group": "google-antigravity-2026-10-22-rel-hub-2-26-0-335d6d26",
+    "split": "development"
+  },
+  {
+    "card_id": "granola-2025-07-28-6e39cd",
+    "input": {
+      "product": "Granola",
+      "title": "Your meeting notes, now connected with 8,000+ apps",
+      "release_context": "Your meeting notes, now connected with 8,000+ apps",
+      "evidence": [
+        "Granola is now connected with Zapier! So you can connect your notes to over 8,000 apps and automate what happens when your meeting's finished."
+      ]
+    },
+    "input_sha256": "0a3a71c8e29e4fe151df2fa15ea41603a93268741b4f822b5dc30005389274a4",
+    "source_sha256": "a1f50e87117ac324ad1b5bf098c8a73f73531a077cc700f4ed11625f992ebaa2",
+    "group": "granola-2025-07-28-https-www-granola-ai-updates-your-meeting-notes-now-connected-wi-c2775598",
+    "split": "development"
+  },
+  {
+    "card_id": "granola-2026-04-21-85a040",
+    "input": {
+      "product": "Granola",
+      "title": "Granola Chat just got smarter",
+      "release_context": "Granola Chat just got smarter",
+      "evidence": [
+        "Granola Chat is rebuilt to be agentic: faster across your notes, Team Space, and what's shared with you, with inline citations and new Recipes."
+      ]
+    },
+    "input_sha256": "39d63b325819043c4a372d529b630221006895ca49df89a565f0e8f364b4bc89",
+    "source_sha256": "e391ef713b6faaaece991d4bf123364a056b6f176a9091e4f2345abcfb3212c1",
+    "group": "granola-2026-04-21-https-www-granola-ai-blog-granola-chat-just-got-smarter-12b37908",
+    "split": "development"
+  },
+  {
+    "card_id": "heygen-2026-06-02-54f0b3",
+    "input": {
+      "product": "HeyGen",
+      "title": "Workspace controls",
+      "release_context": "June 2026 Enterprise Releases",
+      "evidence": [
+        "Workspace controls"
+      ]
+    },
+    "input_sha256": "4c5db2cc028ec97250e470ffe8fca233c2394a6499ae66ae416f70bb6298d2d3",
+    "source_sha256": "9c66225f6977b81699376fec10d6a52a60d6e2a4fd2f2f7def2b9ca03bfa00c6",
+    "group": "heygen-2026-06-02-https-heygen-noticeable-news-publications-june-2026-enterprise-r-c322a0ce",
+    "split": "development"
+  },
+  {
+    "card_id": "heygen-2026-08-20-0f97ef",
+    "input": {
+      "product": "HeyGen",
+      "title": "Your avatar doesn't have to be stuck with the day you recorded it",
+      "release_context": "Introducing Edit Look",
+      "evidence": [
+        "Your avatar doesn't have to be stuck with the day you recorded it. Edit Look lets you smooth and refine your avatar's appearance after the fact, so it matches how you actually see yourself."
+      ]
+    },
+    "input_sha256": "a5790d0e352ec3db08098e23881520a911c5eb130c5292de334f7a3a3c35c38a",
+    "source_sha256": "1f2f7a36be3f646a33443827c90ffe6c4caacfd44d874b468eb19e2800afa104",
+    "group": "heygen-2026-08-20-https-heygen-noticeable-news-publications-introducing-edit-look-354581f4",
+    "split": "development"
+  },
+  {
+    "card_id": "kimi-code-2026-06-18-023248",
+    "input": {
+      "product": "Kimi Code",
+      "title": "Redesign the web OAuth login dialog so the order of steps is unambiguous",
+      "release_context": "Kimi Code 0.18.0 (2026-06-18)",
+      "evidence": [
+        "Redesign the web OAuth login dialog so the order of steps is unambiguous."
+      ]
+    },
+    "input_sha256": "2164ca42dfa01f159c248268c895c9f88d5ba5cd8f6235097af9781e1502466f",
+    "source_sha256": "270b41e9bdc04bef2146c814c8906dd3c77c464ad63ca37ab542af5ea3437f8e",
+    "group": "kimi-code-2026-06-18-0-18-0-63c4290a",
+    "split": "development"
+  },
+  {
+    "card_id": "kimi-code-2026-08-27-79c7d9",
+    "input": {
+      "product": "Kimi Code",
+      "title": "web: Improve mobile UI styling",
+      "release_context": "Kimi Code 0.39.0 (2026-08-27)",
+      "evidence": [
+        "web: Improve mobile UI styling."
+      ]
+    },
+    "input_sha256": "e4760d5cb133a155a89beb516abdd738a24c12d291f345de902172f8960939d8",
+    "source_sha256": "984e6cdd656fe9b22cc21a8779caaecf2b0d35cb134fca6eb3e4d7ab2db9f313",
+    "group": "kimi-code-2026-08-27-0-39-0-fcb1a786",
+    "split": "development"
+  },
+  {
+    "card_id": "krea-2026-06-04-531b29",
+    "input": {
+      "product": "Krea",
+      "title": "Introducing Krea 2 Turbo",
+      "release_context": "Introducing Krea 2 Turbo",
+      "evidence": [
+        "Introducing Krea 2 Turbo. Generate high-quality images in just 2 seconds with a faster Krea 2 experience, compatible with style references, moodboards, and LoRAs."
+      ]
+    },
+    "input_sha256": "5dd7f3ef1cac117f9936d238d7995a0f1f8b911538d35bdac353577cba4a52fc",
+    "source_sha256": "e0847b55d0261a4418f8dff9e3028b748cffaf9194aae05043626ef8ba08a307",
+    "group": "krea-2026-06-04-2026-06-04-introducing-krea-2-turbo-2cac7f20",
+    "split": "development"
+  },
+  {
+    "card_id": "krea-2026-10-24-58a559",
+    "input": {
+      "product": "Krea",
+      "title": "Video upscale picks up where you left off",
+      "release_context": "Audio tool and voice cloning for everyone, Nodes Apps management, workspace usage by member, model retirements including ChatGPT Image, bounding boxes and regional edits with Krea 3 Ultra and Zero Data Retention, and video fixes",
+      "evidence": [
+        "A running video upscale resumes after you reload the page.",
+        "Your selected video stays selected through sign-in.",
+        "When you hit a limit, Krea now shows the actual reason."
+      ]
+    },
+    "input_sha256": "77f9729ab4cad6082e908ca094a6c37cb469e42e0f88d06d295caf8ccede0f19",
+    "source_sha256": "46bf3efdc5d0071013a6902356e0ec17095386460a2a7ad40ed95d16a997ad15",
+    "group": "krea-2026-10-24-2026-10-24-audio-tool-and-voice-cloning-for-everyone-nodes-apps-ec55257e",
+    "split": "development"
+  },
+  {
+    "card_id": "lm-studio-2025-04-24-135323",
+    "input": {
+      "product": "LM Studio",
+      "title": "Slimmer app sidebar",
+      "release_context": "LM Studio 0.3.15",
+      "evidence": [
+        "Slimmer app sidebar"
+      ]
+    },
+    "input_sha256": "04b3db0d002aeaf770e0d1fe1d565f68e5d58c795c0b5cbdb9ee937cdebc92c4",
+    "source_sha256": "a30454b18bb51f325c7ea952a0ad3e5827645b6f9368b49452bdf0c127074616",
+    "group": "lm-studio-2025-04-24-0-3-15-dfc2f692",
+    "split": "development"
+  },
+  {
+    "card_id": "lm-studio-2026-01-28-b2cdc8",
+    "input": {
+      "product": "LM Studio",
+      "title": "Introducing 🔧 Developer Mode",
+      "release_context": "LM Studio 0.4.0",
+      "evidence": [
+        "Introducing 🔧 Developer Mode: a simplification of the previous Developer/Power User/User 3 mode switch."
+      ]
+    },
+    "input_sha256": "ff51511b0fece3b6587aaab2e628e6bb41293e55a39796af9b0d09eac0e356ee",
+    "source_sha256": "02825cb8fd41fca91890d56d798bee1107e230a92aab86f1456b082a7eeaef2f",
+    "group": "lm-studio-2026-01-28-0-4-0-75d802d3",
+    "split": "development"
+  },
+  {
+    "card_id": "lovable-2026-06-23-5dbfeb",
+    "input": {
+      "product": "Lovable",
+      "title": "Set up Okta SSO and SCIM from the Okta app catalog",
+      "release_context": "Lovable updates — 2026-06-23",
+      "evidence": [
+        "Lovable is now a verified app in the Okta Integration Network. Workspace admins and owners can search for Lovable in their Okta app catalog and set up single sign-on and SCIM provisioning through a guided, pre-built flow, instead of copying metadata, ACS URLs, and SCIM endpoints by hand."
+      ]
+    },
+    "input_sha256": "5c06307ed7ecb6ba859512bbc962f83ae7f3081435175d876253887dd18f9bd2",
+    "source_sha256": "23f860ef0ac734550532394e8a8cadb27cf28191f119207d65394823099950f5",
+    "group": "lovable-2026-06-23-2026-06-23-478b64ef",
+    "split": "development"
+  },
+  {
+    "card_id": "lovable-2026-08-17-af59fe",
+    "input": {
+      "product": "Lovable",
+      "title": "Copy a project link in the mobile and desktop apps",
+      "release_context": "Lovable updates — 2026-08-17",
+      "evidence": [
+        "The mobile app and desktop app have no address bar, so there was no way to copy a project's URL. Now you can tap or click the project name and choose Copy project link to copy a link that opens the project. If copying fails with an error in the mobile app, update the app to the latest version."
+      ]
+    },
+    "input_sha256": "b232618e5619fd048329888e42958e7933e6970626f323e4a476ae2cc4b1c1e5",
+    "source_sha256": "081a63c9ca6071ea4707fb12f5ba489376bd753cedf6eca6def1f498917a8ced",
+    "group": "lovable-2026-08-17-2026-08-17-6196d42b",
+    "split": "development"
+  },
+  {
+    "card_id": "manus-2025-06-09-b56c6e",
+    "input": {
+      "product": "Manus",
+      "title": "Manus isn't just where you generate videos — it's where you craft cinematic experiences",
+      "release_context": "Today, Manus Integrates Veo3!",
+      "evidence": [
+        "Manus isn't just where you generate videos — it's where you craft cinematic experiences. Characters speak naturally with synchronized audio, scenes unfold longer to tell complete narratives, and everything feels sharper, richer, more alive than ever before."
+      ]
+    },
+    "input_sha256": "eae94f0600f6dc999ad206df27475c708d15b366d5c32cb05140a6f542b76020",
+    "source_sha256": "b69c8692c643dffbd7d93cbd25ae682a154915f10e2a1251d9a9d0e0476d782c",
+    "group": "manus-2025-06-09-jh99b3fm3swpe6kztqjckv-0cdd8e30",
+    "split": "development"
+  },
+  {
+    "card_id": "manus-2025-12-29-dfc79e",
+    "input": {
+      "product": "Manus",
+      "title": "Manus's next step",
+      "release_context": "Manus's next step",
+      "evidence": [
+        "Manus is joining Meta. Nothing changes for you — same team, same product, same commitment. We're now better positioned to bring general AI agents to more people worldwide."
+      ]
+    },
+    "input_sha256": "c6deb13da14cdf2bdcc91cb04aad24f056b5bfadf42c2fe40e363028a7b1c1bf",
+    "source_sha256": "46daae5960bf2fc9ea8649312fb74402eef3b8f27767fbbcebcc9221aa539f59",
+    "group": "manus-2025-12-29-6vamfuvwyxuprznmbzgcp7-f17047a9",
+    "split": "development"
+  },
+  {
+    "card_id": "microsoft-365-copilot-2026-02-24-c0a794",
+    "input": {
+      "product": "Microsoft 365 Copilot",
+      "title": "Connect Copilot with Jira Data Center to manage engineering tasks…",
+      "release_context": "Microsoft 365 Copilot updates — 2026-02-24",
+      "evidence": [
+        "Users can connect Microsoft 365 Copilot with Jira Data Center to track and manage engineering tasks using the Copilot Connector."
+      ]
+    },
+    "input_sha256": "4362dd9e5799291ebbaee1a3d7f417bca67877d9ba86e92f6ff7a945ac9eb311",
+    "source_sha256": "ec785716d51ea400dd5417e61aae4887e0c5a9cce6adda0e738791ee2eede102",
+    "group": "microsoft-365-copilot-2026-02-24-2026-02-24-b56af4f2",
+    "split": "development"
+  },
+  {
+    "card_id": "microsoft-365-copilot-2026-08-25-c8833b",
+    "input": {
+      "product": "Microsoft 365 Copilot",
+      "title": "Open Outlook emails within Copilot Chat [Windows, Mac, Web] (Microsoft 365 Copilot)",
+      "release_context": "Microsoft 365 Copilot updates — 2026-08-25",
+      "evidence": [
+        "You can now open Outlook emails directly within any full-app Microsoft 365 Copilot experience for faster browsing and reference."
+      ]
+    },
+    "input_sha256": "6b56e448a555490e710794715834c5aab71f3c68e52734ac3d1b1a517f2333f7",
+    "source_sha256": "a493bf7f8ba95b448ef96f809282c6a063c862284eaa9c594328f72450f55867",
+    "group": "microsoft-365-copilot-2026-08-25-2026-08-25-2f630735",
+    "split": "development"
+  },
+  {
+    "card_id": "midjourney-2025-06-17-b054ba",
+    "input": {
+      "product": "Midjourney",
+      "title": "If you wanna switch back to V6.1 go under the web settings on your prompt bar…",
+      "release_context": "V7 is now the default model!",
+      "evidence": [
+        "If you wanna switch back to V6.1 go under the web settings on your prompt bar or type /settings on Discord and select V6.1 (or type --v 6.1 after your prompt)"
+      ]
+    },
+    "input_sha256": "8fa78f74d66b94556b98d53e6e0ba0dd181f8cd3ced11a987b0c20545ee2bd2c",
+    "source_sha256": "feebf1700859b34b350054b33bf389aff649f0477e322ed51a439b8400ca61e1",
+    "group": "midjourney-2025-06-17-https-updates-midjourney-com-v7-is-now-the-default-model-0e85202c",
+    "split": "development"
+  },
+  {
+    "card_id": "midjourney-2026-07-23-1c6725",
+    "input": {
+      "product": "Midjourney",
+      "title": "Midjourney’s First Acquisition",
+      "release_context": "Midjourney’s First Acquisition",
+      "evidence": [
+        "As a kid, all I wanted was a cool-place to work on cool-projects with cool-people. Projects to help people and push the world towards beauty, awe, and splendor.",
+        "As an adult I find myself in the unusual position of having everything I wanted and two questions come to mind next: How can I use this opportunity to make baby David proud? And what the heck did Baby David know anyway?",
+        "The answer will look like the slow blossoming of a very unusual research lab. The beginning of which you’re starting to see with Midjourney Medical. The maturation will look like the announcement of half a dozen similarly ambitious projects over the next 6 months.",
+        "Frankly, it’s exciting, and scary, and the only thing I know for sure is I’m gonna need help.",
+        "So this is why we’re announcing our first acquisition today which is: Co–Star.",
+        "I first met Banu, the founder of Co–Star, a little over 5 years ago as I was thinking about the ways people reflect and make decisions both in the present, future, and over the past thousands of years.",
+        "Over half a decade we began to talk quite frequently, often several hours a week! I respect her insights immensely and am excited to have an opportunity to have her and her amazing team join Midjourney to help build a broader organization around Product and Design.",
+        "Co–Star itself is a wonderful project, and it will remain entirely under Banu’s control and direction. But now she will have radically expanded resources and teams to help us going forward on all of our projects.",
+        "Welcome Banu and her team to Midjourney! We’ve got a lot to do.",
+        "And if you want to be part of our growing team – we’re hiring !"
+      ]
+    },
+    "input_sha256": "e98fd8cebc3dc8a4790dfad64489506e8e3fa719f15f47fcc6d5d174b0cecdbe",
+    "source_sha256": "72ad25a8f107bc9080ae047408b8fd4157db802b3e6a99a4c39d8291139bb8e4",
+    "group": "midjourney-2026-07-23-https-updates-midjourney-com-midjourneys-first-acquisition-2556e665",
+    "split": "development"
+  },
+  {
+    "card_id": "notion-2022-02-15-67da30",
+    "input": {
+      "product": "Notion",
+      "title": "Now you can copy links to multiple pages or blocks simultaneously",
+      "release_context": "Notion in French 🇫🇷🎊",
+      "evidence": [
+        "Now you can copy links to multiple pages or blocks simultaneously — just click the ⋮⋮ to the left of a selection, then Copy links to all"
+      ]
+    },
+    "input_sha256": "d851759fb3f4607ffdf84a531bb2cb4ea71461c52177172e3b8369d6ebf03f34",
+    "source_sha256": "a1916e129ad3c3b54ecd1ca5c507c0887e8ecc7836d38a2aa4a8d5050d1905ef",
+    "group": "notion-2022-02-15-https-www-notion-com-releases-2022-02-15-c99cf41f",
+    "split": "development"
+  },
+  {
+    "card_id": "notion-2026-07-01-3fdd2f",
+    "input": {
+      "product": "Notion",
+      "title": "More models, without the lock-in",
+      "release_context": "Notion 3.6: External Agents, HTML blocks, and more",
+      "evidence": [
+        "Your agents support a fresh lineup of new models, so you can pick the right brain for the job, whether you need speed, deeper reasoning, or a creative spark. Use the latest frontier intelligence from Opus 4.8 or Grok 4.3 , or choose a more cost-efficient model like the new open-weight GLM 5.2 ."
+      ]
+    },
+    "input_sha256": "22fd6aa52550f5eb8bc0fa88eb2bf7679ebcde3fe81d6ebfc04a8524eb78d05b",
+    "source_sha256": "9376ec98276a45ba48d3fc3fb20b56998c95f6cd7a64fe72f6af7759b2770674",
+    "group": "notion-2026-07-01-https-www-notion-com-releases-2026-07-01-6813fa59",
+    "split": "development"
+  },
+  {
+    "card_id": "ollama-2023-11-30-6911ab",
+    "input": {
+      "product": "Ollama",
+      "title": "Set the context size to 16K: `/set parameter num_ctx 16384`",
+      "release_context": "v0.1.13",
+      "evidence": [
+        "Set the context size to 16K: `/set parameter num_ctx 16384`"
+      ]
+    },
+    "input_sha256": "687b4d19a448ff43dd4e23fd490a59f07e04bc5c10469c42807882f68ede7b91",
+    "source_sha256": "e6d704faa9aed69399f73bfbbab6ae8ae1dba40cfd7b02ec7b27726e04cf8c14",
+    "group": "ollama-2023-11-30-v0-1-13-github-132016464-45c6b30c",
+    "split": "development"
+  },
+  {
+    "card_id": "ollama-2026-06-25-21c644",
+    "input": {
+      "product": "Ollama",
+      "title": "docs: document max think level",
+      "release_context": "v0.30.11",
+      "evidence": [
+        "docs: document max think level"
+      ]
+    },
+    "input_sha256": "9ce8855e489ae5f85eae13026245ed319a408fe0d94ddbda97f4c11fbdafb8a1",
+    "source_sha256": "fc7c56a97734802eecfb199c8f531cca76dca972492fdff992560f0f150e4b01",
+    "group": "ollama-2026-06-25-v0-30-11-github-344434965-aea66c2d",
+    "split": "development"
+  },
+  {
+    "card_id": "open-webui-2024-12-25-da625a",
+    "input": {
+      "product": "Open WebUI",
+      "title": "📸 Quick Screen Capture Button",
+      "release_context": "v0.5.0",
+      "evidence": [
+        "📸 Quick Screen Capture Button: Effortlessly capture your screen with a single click from the message input menu."
+      ]
+    },
+    "input_sha256": "9185d74da952ab00856d32d37f50c7c3310e2a88c126d5487310890c2a7f8948",
+    "source_sha256": "14547e90452f17eecfa0f2340c483263d03d85b7e242a14aa80fccdf619b5e11",
+    "group": "open-webui-2024-12-25-v0-5-0-github-192314599-7712f16c",
+    "split": "development"
+  },
+  {
+    "card_id": "open-webui-2025-05-10-cc8db0",
+    "input": {
+      "product": "Open WebUI",
+      "title": "🤖 External Reranker Integration Functionality Restored",
+      "release_context": "v0.6.9",
+      "evidence": [
+        "🤖 External Reranker Integration Functionality Restored: External reranker integrations now work correctly, allowing you to fully leverage advanced ranking services for sharper, more relevant search results in your RAG and knowledge base workflows."
+      ]
+    },
+    "input_sha256": "bdd2428ff1d0a7f28559a5453df1a59c23f84cd3084c3f8ff61c12631ec2f018",
+    "source_sha256": "4367ea13bc22ff19cfdf1ee1de5fb7505274f6e15818827f1ff5cd9020354f31",
+    "group": "open-webui-2025-05-10-v0-6-9-github-217796273-0ef5ec63",
+    "split": "development"
+  },
+  {
+    "card_id": "openclaw-2026-09-19-89025e",
+    "input": {
+      "product": "OpenClaw",
+      "title": "Ask /btw side questions about photos attached to the current message when using…",
+      "release_context": "v2026.9.5",
+      "evidence": [
+        "You can now ask /btw side questions about photos attached to the current message when using a direct model provider or the bundled Codex integration. Reply photos are included when the channel supplies them. CLI runtimes instead report how many images were omitted, and third-party agent integrations may ignore images. Images already described by media understanding remain excluded, and their descriptions are not forwarded instead."
+      ]
+    },
+    "input_sha256": "d574682bc2ef84cc0b4248a224c255d6216b837fe29766bc166e0535800b285e",
+    "source_sha256": "7678269d0e83a66330c27baf4e551a2422be374231a1c9408357db55f8f49f91",
+    "group": "openclaw-2026-09-19-v2026-9-5-506f537c",
+    "split": "development"
+  },
+  {
+    "card_id": "openclaw-2026-10-16-c08e5c",
+    "input": {
+      "product": "OpenClaw",
+      "title": "Maintenance warnings",
+      "release_context": "v2026.10.4",
+      "evidence": [
+        "Maintenance warnings. Completed plugin upgrades stop leaving stale “unfinished” warnings in update history . Expected database maintenance also stops producing false checkpoint-failure warnings."
+      ]
+    },
+    "input_sha256": "46ec172027fe71d06c094c5f9ef7cd2a675b01e0361a3ffaa261eb580bb675d2",
+    "source_sha256": "26387379f29854b111bd112ac8eee632d7ce2af0c8a2ee194b1ac0f493c936a5",
+    "group": "openclaw-2026-10-16-v2026-10-4-c8c204e0",
+    "split": "development"
+  },
+  {
+    "card_id": "opencode-2026-04-15-ddca31",
+    "input": {
+      "product": "OpenCode",
+      "title": "Core Fixed OTEL header parsing when a header value contains =",
+      "release_context": "v1.4.6",
+      "evidence": [
+        "Core Fixed OTEL header parsing when a header value contains = ."
+      ]
+    },
+    "input_sha256": "ffc2dfc696876e66375d692ddd12e8e9dbb72dbf6f0e135c3a50477afc2a31f4",
+    "source_sha256": "3b0d66ec13a44e553ae07c09ca185d0a85507c2dd50afacabe7dced5a7a30b3e",
+    "group": "opencode-2026-04-15-v1-4-6-fcea31d1",
+    "split": "development"
+  },
+  {
+    "card_id": "opencode-2026-10-15-958448",
+    "input": {
+      "product": "OpenCode",
+      "title": "Session sharing has been discontinued",
+      "release_context": "v1.19.1",
+      "evidence": [
+        "Session sharing has been discontinued. Existing share links and session-sharing commands are no longer available, and importing sessions from share URLs is unsupported."
+      ]
+    },
+    "input_sha256": "dfc2560fe1c2bccbe0f8d02bc9568a9f1cfde0161df00fa874df27f05478113f",
+    "source_sha256": "9f022356ebd769a0d5f2e0a412e1e419a80c1a5bcd56139b87b9d805c1094205",
+    "group": "opencode-2026-10-15-v1-19-1-b98be4fa",
+    "split": "development"
+  },
+  {
+    "card_id": "openhands-2025-09-09-0ece91",
+    "input": {
+      "product": "OpenHands",
+      "title": "Added new microagent management feature",
+      "release_context": "0.56.0 - 2025-09-09",
+      "evidence": [
+        "Added new microagent management feature"
+      ]
+    },
+    "input_sha256": "ff205bb8e104f7d24bc6eda94bbe39d7cdbf45fd0fc7b64d030884533cd768ea",
+    "source_sha256": "501ecb022bddf3852918eed14c060c70317fae01f50546e6163b71515886baca",
+    "group": "openhands-2025-09-09-0-56-0-github-245867616-0d832853",
+    "split": "development"
+  },
+  {
+    "card_id": "openhands-2026-08-05-c0fa43",
+    "input": {
+      "product": "OpenHands",
+      "title": "chore(deps): bump monaco-editor from 0.55.1 to 0.56.0 in the monaco group across 1…",
+      "release_context": "v1.10.0",
+      "evidence": [
+        "chore(deps): bump monaco-editor from 0.55.1 to 0.56.0 in the monaco group across 1 directory [bot] in"
+      ]
+    },
+    "input_sha256": "605589c148284c78013c248cd970f4071623d083ff892578a56b52883bed3b91",
+    "source_sha256": "1c1f400d9018839d8138bf08b52a343142e315a37f6e8d3f4b646878c38657b6",
+    "group": "openhands-2026-08-05-v1-10-0-github-365644892-3a7bd834",
+    "split": "development"
+  },
+  {
+    "card_id": "qoder-2026-08-27-088d53",
+    "input": {
+      "product": "Qoder",
+      "title": "As Coding becomes a universal capability, a coding agent gives anyone the power…",
+      "release_context": "Qoder 0.1.0",
+      "evidence": [
+        "As Coding becomes a universal capability, a coding agent gives anyone the power to turn ideas into reality."
+      ]
+    },
+    "input_sha256": "a07bbfae675c943ada293b28be07ac2e7fcfbd64171791efe307f441a4cc974b",
+    "source_sha256": "88adca4ccad22fc9301d541326d729df5f4eccf168bfd4b27cbe0f498331b6b2",
+    "group": "qoder-2026-08-27-0-1-0-908a5947",
+    "split": "development"
+  },
+  {
+    "card_id": "qoder-2026-11-06-06d0fc",
+    "input": {
+      "product": "Qoder",
+      "title": "Credits confirmation: Clicking “Continue” in supported quota notices explicitly…",
+      "release_context": "Qoder 0.5.6",
+      "evidence": [
+        "Credits confirmation: Clicking “Continue” in supported quota notices explicitly authorizes Credits usage for that continuation request. The confirmation can also be sent through mobile remote control and does not automatically carry over to later messages."
+      ]
+    },
+    "input_sha256": "c28a150c1403825680e9cc41eef5f758af451acf501bb5e6b3de9e90f7c33f53",
+    "source_sha256": "c08d4287607c53b41164ae1687c22fad5f41234d6a212a28d65473298ead230f",
+    "group": "qoder-2026-11-06-0-5-6-380e4610",
+    "split": "development"
+  },
+  {
+    "card_id": "raycast-2022-11-23-a2524d",
+    "input": {
+      "product": "Raycast",
+      "title": "Export Settings & Data",
+      "release_context": "Raycast macos-v1 1.44.0",
+      "evidence": [
+        "Export Settings & Data : You can now edit and view the export password in the command’s preferences."
+      ]
+    },
+    "input_sha256": "0e11601621680d87fb6bb7788b9af90aefbe5f5b1e4dcd9d091c060b71b49f06",
+    "source_sha256": "82ff83e443bdbee82b09271ff97ff28a16a25f6f2917f6e0909f6f344db08d55",
+    "group": "raycast-2022-11-23-macos-v1-1-44-0-95c6743e",
+    "split": "development"
+  },
+  {
+    "card_id": "raycast-2026-08-25-ea772d",
+    "input": {
+      "product": "Raycast",
+      "title": "During the beta, all of our Pro features were available for free while we tested…",
+      "release_context": "Raycast windows 2.0",
+      "evidence": [
+        "During the beta, all of our Pro features were available for free while we tested and improved the experience. With this release, those features are now part of Raycast Pro, including Dictation and AI Chat."
+      ]
+    },
+    "input_sha256": "de8b240a9d23cb38d0245e00ffb5c3df1ecebf00f0e3e3c9b9dc037300ce093c",
+    "source_sha256": "bcd294230a122d9a9db4546842b143825a99590c46bb8fe4023081f92d419225",
+    "group": "raycast-2026-08-25-windows-2-0-327831d3",
+    "split": "development"
+  },
+  {
+    "card_id": "recraft-2025-04-15-caf42f",
+    "input": {
+      "product": "Recraft",
+      "title": "With a Teams subscription, teams will receive",
+      "release_context": "Recraft Teams",
+      "evidence": [
+        "9000 credits monthly",
+        "Priority support",
+        "Centralized account management",
+        "All standard Recraft benefits, including full ownership and commercial rights for any generation.",
+        "Full details in the blog."
+      ]
+    },
+    "input_sha256": "ea50187355868d196c4b8ea28c01f97526a90342a48a0475ef2c46533f9ae79e",
+    "source_sha256": "a89779c3a617400781da6068b63f2381699c609913f92c91fd197527a5692bdf",
+    "group": "recraft-2025-04-15-68af34177d0624740ff99796-aea2a036",
+    "split": "development"
+  },
+  {
+    "card_id": "recraft-2026-11-05-88c261",
+    "input": {
+      "product": "Recraft",
+      "title": "Generate at 1K or 2K, then edit, upscale, or vectorize right on your project canvas",
+      "release_context": "New Model: GPT Image 2.6",
+      "evidence": [
+        "Generate at 1K or 2K, then edit, upscale, or vectorize right on your project canvas. Turn on model comparison to see it next to any other model on the same prompt.",
+        "Sunburst is available on the Free plan with default settings. Flare and all quality levels come with paid plans.",
+        "Try it in Recraft Studio"
+      ]
+    },
+    "input_sha256": "c873b0522914701d670b9e4ee49fedd2950dcd7715a0310501f86b79bf411d92",
+    "source_sha256": "3eb93206356dcc2726694294bbefd047046fd21b707b91165f4e3874c077b36d",
+    "group": "recraft-2026-11-05-6aec9f24585bd295af54e6f0-4fab8898",
+    "split": "development"
+  },
+  {
+    "card_id": "replit-2025-05-16-1c507c",
+    "input": {
+      "product": "Replit",
+      "title": "Viewer seats for Replit Teams",
+      "release_context": "Replit updates — 2025-05-16",
+      "evidence": [
+        "Introducing Viewer Seats for Replit Teams. Share your applications with stakeholders who only view and interact with your apps—not edit them—without requiring full team licenses.",
+        "Perfect for sharing with executives, clients, or teammates who use but don't build your tools. Learn how to set up and manage Viewer Seats."
+      ]
+    },
+    "input_sha256": "31a4e6dba1834fdb3a39995afa806eedc02d0c031a911ba27ceff0f0d42e82f5",
+    "source_sha256": "258025d306ad615c79cac24482b32bf23ae1c4863d8774654d9c29d9d1bb7448",
+    "group": "replit-2025-05-16-2025-05-16-6ddbb27c",
+    "split": "development"
+  },
+  {
+    "card_id": "replit-2026-05-29-2ef8a2",
+    "input": {
+      "product": "Replit",
+      "title": "Teams and Enterprise",
+      "release_context": "Replit updates — 2026-05-29",
+      "evidence": [
+        "Teams and Enterprise"
+      ]
+    },
+    "input_sha256": "894e5b4628e03e0eae54ded5194cf80d99f5b98e5a20a36c382882688acab7e4",
+    "source_sha256": "e6689ef989c77173308320fe759e88b38184d2af6cbab2d8bddca56ac8ff2f1e",
+    "group": "replit-2026-05-29-2026-05-29-e3cfe151",
+    "split": "development"
+  },
+  {
+    "card_id": "runway-2024-09-27-61e158",
+    "input": {
+      "product": "Runway",
+      "title": "Generative Video time editing",
+      "release_context": "Generative Video time editing",
+      "evidence": [
+        "Edit generations by trimming, reversing and adjusting video speed."
+      ]
+    },
+    "input_sha256": "b4e78265d533ec42c2d781262e0e749302dd401cee2e4c6e598b7c3f4605ac1d",
+    "source_sha256": "ecfcdfb22a11e6adb69544f9f70d4deb5af214912e91591b156e021c3eeeaa70",
+    "group": "runway-2024-09-27-2024-09-27-generative-video-time-editing-0921c628",
+    "split": "development"
+  },
+  {
+    "card_id": "runway-2026-08-03-daa095",
+    "input": {
+      "product": "Runway",
+      "title": "Model Router Routing History",
+      "release_context": "Model Router Routing History",
+      "evidence": [
+        "Every live routed request is now recorded, so you can see which model your Model Router picked and why. View it in the Activity tab of the dev portal or fetch the same records via the public API, and click any row for the full pipeline breakdown."
+      ]
+    },
+    "input_sha256": "0d40a0459969417f63d35a7abb0a128545ac660ec7671682d2fac147c0e9835b",
+    "source_sha256": "b5f0330bc8133585de3b0ac89a006e0e7d42c0b285886f4ef73428460e1ea2ff",
+    "group": "runway-2026-08-03-2026-08-03-model-router-routing-history-a2780fff",
+    "split": "development"
+  },
+  {
+    "card_id": "suno-2024-04-12-b94ffb",
+    "input": {
+      "product": "Suno",
+      "title": "5️⃣ Click Save",
+      "release_context": "Profiles",
+      "evidence": [
+        "5️⃣ Click Save . You can now share your Suno creations with the world more easily 🥳"
+      ]
+    },
+    "input_sha256": "c2defca7dba03df6d9d61e882c5c6d652d78931798b322d54381fc1c52799727",
+    "source_sha256": "81e1b13886b5244b67ab0c44bb03936a8e88e80541e5f77e617173c023415812",
+    "group": "suno-2024-04-12-e-profiles-1e03c03f",
+    "split": "development"
+  },
+  {
+    "card_id": "suno-2025-06-03-ff0fea",
+    "input": {
+      "product": "Suno",
+      "title": "Song Editor : you can reorder, rewrite, and remake your track section by section…",
+      "release_context": "🚨A whole new level of creative control.",
+      "evidence": [
+        "Song Editor : you can reorder, rewrite, and remake your track section by section, directly from the waveform."
+      ]
+    },
+    "input_sha256": "4b2aedbfeeddc2fc0c5f3839a407f97a27c4197ee83a56d0bd556f48060a01cc",
+    "source_sha256": "16c0bc8d6e05b299cd8bd082a6a91ac7cafcc361930605ef1ade1c46b8a48d9e",
+    "group": "suno-2025-06-03-e-a-whole-new-level-of-creative-control-81ee459b",
+    "split": "development"
+  },
+  {
+    "card_id": "superwhisper-2024-06-06-668b81",
+    "input": {
+      "product": "Superwhisper",
+      "title": "New Super mode (experimental still - see launch video)",
+      "release_context": "Superwhisper macOS 1.36.1",
+      "evidence": [
+        "New Super mode (experimental still - see launch video)"
+      ]
+    },
+    "input_sha256": "7c50223f0e209a19ac3249569a80389ee89c5c308ff901076e25c09db5a32e7b",
+    "source_sha256": "a56440d37f003cc574a114b4a38a4b326e18ae5b1c0eaac7da34d42a306f690b",
+    "group": "superwhisper-2024-06-06-macos-1-36-1-8ebb04b7",
+    "split": "development"
+  },
+  {
+    "card_id": "superwhisper-2026-07-06-8224d8",
+    "input": {
+      "product": "Superwhisper",
+      "title": "Agent Escape/Enter shortcuts now respond only when the relevant window is focused",
+      "release_context": "Superwhisper macOS 2.16.2",
+      "evidence": [
+        "Agent Escape/Enter shortcuts now respond only when the relevant window is focused"
+      ]
+    },
+    "input_sha256": "b225b86aa09db0448fab7d581d9c859ec943c9dca2b5cb1e4e93f52a54b06f23",
+    "source_sha256": "622667fc5327a2dc0dba9b02113dc2e220b0a1085730a36a938d692b4eb77a3e",
+    "group": "superwhisper-2026-07-06-macos-2-16-2-3305a07a",
+    "split": "development"
+  },
+  {
+    "card_id": "synthesia-2021-02-26-3d22cd",
+    "input": {
+      "product": "Synthesia",
+      "title": "Add Text/Shape Overlays and Voice-only Clips!",
+      "release_context": "Add Text/Shape Overlays and Voice-only Clips!",
+      "evidence": [
+        "We've released text overlays, shape overlays, voice-only clips, and support for up to 50 slides per video."
+      ]
+    },
+    "input_sha256": "3a7c24bc0ae454f518e5a71cee5687de548631bcbf0aeec9bb69933f252a573b",
+    "source_sha256": "7bda3e54a58b6b2cc309bb7d6c45768b9bb1be803d7127011db6683594e82141",
+    "group": "synthesia-2021-02-26-https-www-synthesia-io-updates-add-text-shape-overlays-and-voice-55973c59",
+    "split": "development"
+  },
+  {
+    "card_id": "synthesia-2025-09-15-ee833f",
+    "input": {
+      "product": "Synthesia",
+      "title": "Express-2 Avatars are here",
+      "release_context": "Express-2 Avatars are here",
+      "evidence": [
+        "We're thrilled to announce that Express-2 avatars are live across all plans—with no limits and no extra cost."
+      ]
+    },
+    "input_sha256": "3c549db851d67a6bf69bcfeca8eef5092d2858b50fbc7a73f5b653a377efea39",
+    "source_sha256": "55d30b5f2eb71041bb7f92b19c78b3c1cc5e446c5edad2737f351e78e4136952",
+    "group": "synthesia-2025-09-15-https-www-synthesia-io-updates-express-2-avatars-are-here-c998a9fc",
+    "split": "development"
+  },
+  {
+    "card_id": "v0-2025-12-09-d104f1",
+    "input": {
+      "product": "v0",
+      "title": "React2Shell Vulnerability Patch",
+      "release_context": "React2Shell Vulnerability Patch",
+      "evidence": [
+        "v0 has now automatically updated every React2Shell-vulnerable project deployed with v0, covering more than 800,000 affected deployments.",
+        "Going forward, the v0 agent will detect and recommend a free fix for any projects using vulnerable React or Next.js versions."
+      ]
+    },
+    "input_sha256": "d4d360be26c566c546e9f1ffc82261c8e85c485b63810c0b9379b96a296bc888",
+    "source_sha256": "dfc0160bddf0af6799f98ca53ae7e1aebc61633263d65da46daae0efe26353ea",
+    "group": "v0-2025-12-09-2025-12-09-react2shell-patch-e2ad8066",
+    "split": "development"
+  },
+  {
+    "card_id": "v0-2026-03-11-c96efa",
+    "input": {
+      "product": "v0",
+      "title": "Added one-click marketplace integration installation for iOS app",
+      "release_context": "Bug fixes and improvements for Mar 11th",
+      "evidence": [
+        "Added one-click marketplace integration installation for iOS app"
+      ]
+    },
+    "input_sha256": "f03c7c1683bf32faabe07e5360570b5a53c0d6f7293024bb70cd67eb76c5257a",
+    "source_sha256": "5f08165ee40bab533ced00f69735e2b64593092615d76f853ffa000ca2ff8f48",
+    "group": "v0-2026-03-11-2026-03-11-7da43764",
+    "split": "development"
+  },
+  {
+    "card_id": "windsurf-2025-10-16-b1e28b",
+    "input": {
+      "product": "Windsurf",
+      "title": "Fast Context: Introduced Fast Context subagent powered by SWE-grep, enabling…",
+      "release_context": "v1.12.20",
+      "evidence": [
+        "Fast Context: Introduced Fast Context subagent powered by SWE-grep, enabling agents to find relevant code context up to 20x faster with >2,800 tokens per second throughput."
+      ]
+    },
+    "input_sha256": "a7ae70e702a96a6c86b3de58ae69044b6453f16e5056fe748fa05debb9c553e3",
+    "source_sha256": "2bdc4a6f7f07ad37f8eb866048771765b668de48afe5dc632c658500f7506c16",
+    "group": "windsurf-2025-10-16-v1-12-20-13ea1abb",
+    "split": "development"
+  },
+  {
+    "card_id": "windsurf-2026-04-06-4d4c74",
+    "input": {
+      "product": "Windsurf",
+      "title": "Updated Model Picker with Pricing Context",
+      "release_context": "v1.9600.38",
+      "evidence": [
+        "The model picker now shows token pricing information directly, so you can see the exact rate extra usage is billed at.",
+        "Token pricing display - Per-model input, output, and cache read token rates visible in the picker.",
+        "Prompt cache timer - A new prompt cache timer is integrated into the context window indicator to help you track caching status.",
+        "Token counts in response cards - Response cards after messages now include token counts so you can understand exactly how each message cost was calculated."
+      ]
+    },
+    "input_sha256": "70ba833fdd95959a19f6cd75e43ab2a1d67edd7e17586dfcb1f1db940c7506bf",
+    "source_sha256": "1b9bde0bac91102ea936f689b9344ebac140e2cf62098aacb1fb6106d4f5bf59",
+    "group": "windsurf-2026-04-06-v1-9600-38-86c634e8",
+    "split": "development"
+  },
+  {
+    "card_id": "wispr-flow-2026-03-31-c78128",
+    "input": {
+      "product": "Wispr Flow",
+      "title": "Dictionary Upgrades (Desktop)",
+      "release_context": "Wispr Flow updates — 2026-03-31",
+      "evidence": [
+        "As custom dictionaries grow, it gets harder to find and manage the words that matter most. This month we added three improvements:",
+        "Star important words: Pin your most critical terms so Flow prioritizes them during transcription.",
+        "Usage-based ranking: Dictionary entries now sort by how often you use them, so your most relevant words are always at the top.",
+        "Smarter auto-add: Auto-add now properly filters apostrophe variants, preventing duplicate entries from cluttering your list.",
+        "Dictionary also launched on Android this month (more on that below).",
+        "[Help Center: Teach Flow Your Words with the Dictionary ]"
+      ]
+    },
+    "input_sha256": "eb737a2ca99937151abf4b1bc3c59621f33086fb0390d6b777256a9f8b1e3114",
+    "source_sha256": "51791410be847d67cb333f3a047ceef668ad00d394fb71e9c39c5cfe8b2c67a2",
+    "group": "wispr-flow-2026-03-31-2026-03-31-924f7741",
+    "split": "development"
+  },
+  {
+    "card_id": "wispr-flow-2026-06-17-e1d46c",
+    "input": {
+      "product": "Wispr Flow",
+      "title": "Always-On Live Dictation Timer (iOS)",
+      "release_context": "Wispr Flow updates — 2026-06-17",
+      "evidence": [
+        "The Dynamic Island and Lock Screen Live Activity now show a running timer for every dictation, not just the ones you start with the Action Button. Whether you kick things off from the keyboard or anywhere else, you'll always have a clear visual signal that Flow is listening, so you can speak with confidence without peeking at the screen or restarting unnecessarily."
+      ]
+    },
+    "input_sha256": "8af8101dced00ee4994174c007d6ce70381c3c77d53213db9432f406d1833e1f",
+    "source_sha256": "d9054934f5a218eb30038f117a3b63cc1325bf4ccd2e44cbe58d368a0ce5e1c7",
+    "group": "wispr-flow-2026-06-17-2026-06-17-95ed7bc8",
+    "split": "development"
+  },
+  {
+    "card_id": "zai-api-2026-02-12-9ed0d7",
+    "input": {
+      "product": "Z.ai API",
+      "title": "Designed for complex system engineering and long-range Agent tasks, GLM-5 shifts…",
+      "release_context": "GLM-5",
+      "evidence": [
+        "Designed for complex system engineering and long-range Agent tasks, GLM-5 shifts the paradigm from coding to engineering, demonstrating strong deep-reasoning performance in backend architecture, complex algorithms, and stubborn bug fixing."
+      ]
+    },
+    "input_sha256": "21fb8dd9d0c0872cdb0461117bd5b4430c13c332886627399ec311ceba236585",
+    "source_sha256": "9d476ee57ff1c4bf30a68c4d812f3a298feb5f583387db4300a4a947315102d7",
+    "group": "zai-api-2026-02-12-2026-02-12-glm-5-6afae301",
+    "split": "development"
+  },
+  {
+    "card_id": "zai-api-2026-06-16-e1a347",
+    "input": {
+      "product": "Z.ai API",
+      "title": "Achieves open-source SOTA performance on coding and long-horizon task benchmarks…",
+      "release_context": "GLM-5.2",
+      "evidence": [
+        "Achieves open-source SOTA performance on coding and long-horizon task benchmarks, delivering more stable results in complex system engineering and deep debugging"
+      ]
+    },
+    "input_sha256": "212505b72c254d7a38e6deffa1d3199f1f8b2934407f2540980d057276aba0dd",
+    "source_sha256": "8d6bd5649ec41bdb6bbb0a4e907c1e596aefd79d87e7ea520ef6859c4b949877",
+    "group": "zai-api-2026-06-16-2026-06-16-glm-5-2-0c96d2bf",
+    "split": "development"
+  }
+]

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 87909a77dab977c9c5de6a26b3ac7d7e24ab9694a1fc8316989012ce7fad8de5
+machine_hash: dd38071496df0ff45457c9ec561774f726977b430d26ea5ccdb922cbc4001020
 product: ollama
 product_name: Ollama
 record:
@@ -68,6 +68,8 @@ type: change
 # Experimental image generation models are available for **macOS** and **Linux…
 
 **Ollama** · 2026-01-14 · [[Themes/image-generation|Image Generation]] · [Official source](https://github.com/ollama/ollama/releases/tag/v0.14.1) · from [[Releases/Ollama/ollama-2026-01-14-v0-14-1-github-276825791-f06d0e6e|v0.14.1]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -94,7 +96,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-06-26 · Descript · [[Changes/Descript/2023-06-26-text-to-image-generation|Text-to-image generation]]
+- Earliest classified record in the tracked set (unreviewed): 2023-06-26 · Descript · [[Changes/Descript/2023-06-26-text-to-image-generation|Text-to-image generation]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

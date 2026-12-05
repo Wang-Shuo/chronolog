@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: change
-machine_hash: 1367a363266777b6bbdd8a184fd8d3273a023ee5bbc4939174ac6324563054d2
+machine_hash: 7b3d0bcb8be0beb90675be95e95a084931f63ac3c5f5208907cfef06d296235f
 product: github-copilot-cli
 product_name: GitHub Copilot CLI
 record:
@@ -48,7 +48,8 @@ record:
     command
   type: change
 related_changes:
-- '[[Changes/Replit/2026-05-29-agent|Agent]]'
+- '[[Changes/Kimi Code/2026-05-29-3-agent-mode-changes-in-kimi-code-0-6-0|3 Agent
+  Mode changes in Kimi Code 0.6.0]]'
 - '[[Changes/Replit/2026-05-29-agent-can-generate-music-sound-effects-and-speech|Agent
   can generate music, sound effects, and speech]]'
 - '[[Changes/Codex CLI/2026-06-01-3-agent-mode-changes-in-rust-v0-136-0|3 Agent Mode
@@ -65,6 +66,8 @@ type: change
 # Canceling a running shell command (Ctrl+C on a !command, or aborting an agent command
 
 **GitHub Copilot CLI** · 2026-06-01 · [[Themes/agent-mode|Agent Mode]] · [Official source](https://github.com/github/copilot-cli/releases/tag/v1.0.57) · from [[Releases/GitHub Copilot CLI/github-copilot-cli-2026-06-01-v1-0-57-github-332702409-1dd8346d|1.0.57]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -97,7 +100,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

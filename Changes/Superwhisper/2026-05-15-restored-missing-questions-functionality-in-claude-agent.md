@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: change
-machine_hash: f3a515779c7131cf791ee1d4ecbcee9cbe10f20172ed0586cca64e6227dc340a
+machine_hash: 08e6019fae9e2e2685ef8f5662800a160ab575450fb4ea78b4764a080a507d24
 product: superwhisper
 product_name: Superwhisper
 record:
@@ -43,11 +43,12 @@ record:
   title: Restored missing questions functionality in Claude agent
   type: change
 related_changes:
+- '[[Changes/Ollama/2026-05-14-for-difficult-coding-and-agentic-tasks|For difficult
+  coding and agentic tasks]]'
 - '[[Changes/Claude Code/2026-05-15-2-agent-mode-changes-in-v2-1-143|2 Agent Mode
   changes in v2.1.143]]'
 - '[[Changes/OpenCode/2026-05-15-added-experimental-background-subagents-so-tasks-can-keep-running-while-you-cont|Added
   experimental background subagents so tasks can keep running while you continue…]]'
-- '[[Changes/Replit/2026-05-15-agent|Agent]]'
 source_release: '[[Releases/Superwhisper/superwhisper-2026-05-15-macos-2-14-0-753e12c4|superwhisper-2026-05-15-macos-2-14-0-753e12c4]]'
 source_type: superwhisper_changelog
 theme: agent-mode
@@ -59,6 +60,8 @@ type: change
 # Restored missing questions functionality in Claude agent
 
 **Superwhisper** · 2026-05-15 · [[Themes/agent-mode|Agent Mode]] · [Official source](https://superwhisper.com/changelog?platform=macos) · from [[Releases/Superwhisper/superwhisper-2026-05-15-macos-2-14-0-753e12c4|Superwhisper macOS 2.14.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -79,14 +82,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Agent Mode
 
-- Earlier: 2026-05-15 · Replit · [[Changes/Replit/2026-05-15-agent|Agent]]
+- Earlier: 2026-05-15 · OpenCode · [[Changes/OpenCode/2026-05-15-added-experimental-background-subagents-so-tasks-can-keep-running-while-you-cont|Added experimental background subagents so tasks can keep running while you continue…]]
 - Later: 2026-05-15 · v0 · [[Changes/v0/2026-05-15-2-agent-mode-changes-in-claude-opus-4-7-fast-agent-browser|2 Agent Mode changes in Claude Opus 4.7 Fast, agent browser…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

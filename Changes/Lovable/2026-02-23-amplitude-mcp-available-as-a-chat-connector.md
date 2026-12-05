@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: launch
-machine_hash: e92b835be496201c43fa6650340346f6c3f489168bfe216ad30130963570da0a
+machine_hash: 242a5694026136d87fdc0e8d90157c5ed9c4ac29e361b1c944cebeeeb0771f41
 product: lovable
 product_name: Lovable
 record:
@@ -48,7 +48,8 @@ record:
   title: Amplitude MCP available as a chat connector
   type: change
 related_changes:
-- '[[Changes/ElevenLabs/2026-02-23-sdk-releases|SDK Releases]]'
+- '[[Changes/GitHub Copilot CLI/2026-02-21-explore-agent-can-now-use-github-mcp-tools-when-available|Explore
+  agent can now use GitHub MCP tools when available]]'
 - '[[Changes/ElevenLabs/2026-02-23-python-sdk|Python SDK]]'
 - '[[Changes/GitHub Copilot CLI/2026-02-23-5-apps-and-integrations-changes-in-v0-0-415|5
   Apps and Integrations changes in v0.0.415]]'
@@ -63,6 +64,8 @@ type: change
 # Amplitude MCP available as a chat connector
 
 **Lovable** · 2026-02-23 · [[Themes/apps-integrations|Apps and Integrations]] · Launch · [Official source](https://docs.lovable.dev/changelog) · from [[Releases/Lovable/lovable-2026-02-23-2026-02-23-19067983|Lovable updates — 2026-02-23]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -99,7 +102,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

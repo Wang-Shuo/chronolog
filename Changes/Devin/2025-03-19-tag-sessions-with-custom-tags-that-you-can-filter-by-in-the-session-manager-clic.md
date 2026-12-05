@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 4580754c2ebc5850621baefa965d5ab57ed3cd498fe1103cc6a714ac1be3d594
+machine_hash: 343a2d1b7038d87564403c95214d7636f6e62b68a1e33d6325bcde4122485037
 product: devin
 product_name: Devin
 record:
@@ -60,6 +60,8 @@ type: change
 # Tag sessions with **custom tags** that you can filter by in the Session Manager
 
 **Devin** · 2025-03-19 · [[Themes/editor-experience|Editor Experience]] · [Official source](https://docs.devin.ai/release-notes/2025) · from [[Releases/Devin/devin-2025-03-19-2025-03-19-d4545bef|Devin updates — 2025-03-19]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -85,7 +87,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

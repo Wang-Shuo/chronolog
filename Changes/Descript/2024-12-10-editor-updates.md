@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: aa32db6fe17930023f40c2cd5caeb9f4ffbbf778caba5608cddc9e2ea26eab00
+machine_hash: f661ab499fb2ed4e499a1ff6078f8dd6ad8433cb3272e00599ebed12c939ff5d
 product: descript
 product_name: Descript
 record:
@@ -63,6 +63,8 @@ type: change
 # Editor updates
 
 **Descript** · 2024-12-10 · [[Themes/editor-experience|Editor Experience]] · Launch · [Official source](https://feedback.descript.com/changelog/release-version-104) · from [[Releases/Descript/descript-2024-12-10-67587babd7b29e4528d4ed4a-3e643447|Release Version 104]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -76,7 +78,7 @@ type: change
 <!-- chronolog:begin region="context" -->
 ## Also in this release
 
-- [[Changes/Descript/2024-12-10-new-desktop-experience|New Desktop experience]] · Mobile and Desktop
+- [[Changes/Descript/2024-12-10-new-desktop-experience|New Desktop experience]] · Reliability and Performance
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
@@ -89,7 +91,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

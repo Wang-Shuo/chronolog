@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: fbce66c564ac7d75ff947d80abbd78e014afac79b3efd5f9f4399442880fe4ee
+machine_hash: 23fd19812bcdf4f35c1bea4a7ee71c63006f62c5b4682fd3b7db679aa9a388e0
 product: cursor
 product_name: Cursor
 record:
@@ -62,6 +62,8 @@ type: change
 # If you @ reference a long file that will be cutoff by the context limit, you'll…
 
 **Cursor** · 2023-08-22 · [[Themes/context-window|Context Window]] · [Official source](https://cursor.com/changelog/0-8-2) · from [[Releases/Cursor/cursor-2023-08-22-0-8-2-https-cursor-com-changelog-0-8-2-866d920f|Cmd-k Followups, chat with large files, and more]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -90,7 +92,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

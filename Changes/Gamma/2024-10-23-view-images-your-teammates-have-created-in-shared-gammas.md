@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 9f1f534640e6c1d0af33b67756598a10de4168d26814b7b270f23b574a188c69
+machine_hash: bbff764d38fced1c6ea99dce6b9616f9540066be7098a57850a9c38fd10d3a31
 product: gamma
 product_name: Gamma
 record:
@@ -60,6 +60,8 @@ type: change
 # View images your teammates have created in shared gammas
 
 **Gamma** · 2024-10-23 · [[Themes/collaboration|Collaboration]] · [Official source](https://ideas.gamma.app/changelog/ai-images-dashboard) · from [[Releases/Gamma/gamma-2024-10-23-67193a9920732f7ead00385b-f74bea0c|AI images dashboard]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,7 +88,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
+- Earliest classified record in the tracked set (unreviewed): 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

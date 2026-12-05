@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: aef559166c6e826d2f4bd2b15adcd4e1342f252c024d82d116afbebccc7fcbcb
+machine_hash: 78d0e9ad6697f83cab37e0e8436452b13e2a9190bca528f93a3451b6f94a0d66
 product: google-antigravity
 product_name: Google Antigravity
 record:
@@ -67,6 +67,8 @@ type: change
 # 3 Agent Mode changes in HUB v2.1.4 — Quota Screen Redesign…
 
 **Google Antigravity** · 2026-06-11 · [[Themes/agent-mode|Agent Mode]] · Digest · [Official source](https://antigravity.google/releases?tab=hub&version=2.1.4) · from [[Releases/Google Antigravity/google-antigravity-2026-06-11-rel-hub-2-1-4-62efd910|HUB v2.1.4 — Quota Screen Redesign and PDF Support]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -103,7 +105,7 @@ Source: https://antigravity.google/releases?tab=hub&version=2.1.4
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

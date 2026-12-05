@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 04537de92da068757f75d19f8b1e65b8e658934c9c5477c354634ab46e722248
+machine_hash: 1747ea3c9adfd54a9b08c0e0005527d242ac169f1bf36280a6d41638a72b29ee
 product: codex-cli
 product_name: Codex CLI
 record:
@@ -43,9 +43,9 @@ record:
   title: Add a `completion` subcommand to the CLI…
   type: change
 related_changes:
+- '[[Changes/Descript/2025-06-26-there-s-also-a-new-dropdown-view-menu-in-the-upper-lefthand-side-of-the-screen-r|There’s
+  also a new dropdown View menu in the upper lefthand side of the screen…]]'
 - '[[Changes/Devin/2025-06-26-git-permissions-ui|Git Permissions UI]]'
-- '[[Changes/Aider/2025-06-27-improved-github-copilot-token-handling-with-better-validation-and-error-messages|Improved
-  GitHub Copilot token handling with better validation and error messages…]]'
 - '[[Changes/Gemini CLI/2025-07-01-2-editor-experience-changes-in-v0-1-8|2 Editor
   Experience changes in v0.1.8]]'
 source_release: '[[Releases/Codex CLI/codex-cli-2025-07-09-rust-v0-4-0-github-231049628-00dba433|codex-cli-2025-07-09-rust-v0-4-0-github-231049628-00dba433]]'
@@ -59,6 +59,8 @@ type: change
 # Add a `completion` subcommand to the CLI…
 
 **Codex CLI** · 2025-07-09 · [[Themes/editor-experience|Editor Experience]] · [Official source](https://github.com/openai/codex/releases/tag/rust-v0.4.0) · from [[Releases/Codex CLI/codex-cli-2025-07-09-rust-v0-4-0-github-231049628-00dba433|0.4.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -83,7 +85,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "frozen_at": "2026-11-10T23:22:58.766805+00:00",
+  "scope": "Exact fixed mixture transformation frozen before any old90 combined result",
+  "artifacts_sha256": {
+    "_pipeline/semantic-lab/combine_precision_predictions_v1.py": "beded06341d916d838f90e121243a9d74826dfb80fb28baa6e04a0b1b3029b74",
+    "_pipeline/semantic-lab/precision-ensemble-v1/protocol.json": "773277366fe6c850aa052af3643c0b2003469b81dda7f286beb48ddf4427bc22",
+    "_pipeline/semantic-lab/precision-ensemble-v1/validation-result.json": "8eaa9db87c695e7a613c967855b56c5ba0dba2eb12505d32a8087f4bc8cb4028",
+    "_pipeline/semantic-lab/precision-ensemble-v1/development-protocol.json": "b95dc99afd62370339d5eda0986000e7cf527d907a41bab234c4714a009847eb",
+    "_scripts/run_layerwise_classification.py": "50929a8cf66ac5c03c550d99969997b92f5973ae40c84a989425e726e9a87489",
+    "_scripts/semantic_candidates.py": "4cfc2d67451e976de78f7a36ea4260bb670856d70bf3967b5d592406f9c2b711",
+    "_scripts/semantic_model.py": "80bd97ba0b997039f8772e6925418e54f3c5343bebfef9f694f8d9bee14d9f1a"
+  }
+}

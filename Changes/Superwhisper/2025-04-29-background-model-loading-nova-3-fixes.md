@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 21dec9e64c3a619da098e51533a20674f710c0acd7b6d6750016f627f28c8c87
+machine_hash: 4da78bda284b0d548866d41eef4cda967f3db50176b5729479562690cc6f06d6
 product: superwhisper
 product_name: Superwhisper
 record:
@@ -40,6 +40,12 @@ record:
   source_release: superwhisper-2025-04-29-macos-1-45-14-e84e2128
   source_type: superwhisper_changelog
   theme: model-support
+  theme_review:
+    rationale: The archived excerpt supports this product/theme scope.
+    reviewed_on: '2026-11-10'
+    reviewer: Codex · archived-evidence semantic review
+    source_sha256: 92fd48bf8d2202896524b37eca5790c7e289f7222038ba9a842cd0bb98e4fb75
+    theme: model-support
   title: Background Model Loading & Nova 3 Fixes
   type: change
 related_changes:
@@ -59,6 +65,8 @@ type: change
 # Background Model Loading & Nova 3 Fixes
 
 **Superwhisper** · 2025-04-29 · [[Themes/model-support|Model Support]] · Launch · [Official source](https://superwhisper.com/changelog?platform=macos) · from [[Releases/Superwhisper/superwhisper-2025-04-29-macos-1-45-14-e84e2128|Superwhisper macOS 1.45.14]]
+
+Theme classification reviewed: 2026-11-10 · Codex · archived-evidence semantic review. This is not a capability launch-date review.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -81,7 +89,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

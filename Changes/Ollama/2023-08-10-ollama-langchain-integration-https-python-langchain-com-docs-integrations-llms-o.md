@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 61ac8e020dcbdba313e324e0b24793c0e46a2a0cca863ff32748ac6454f50f55
+machine_hash: 6282fb7e98f7eb647a6849964577492d487f73f0d5c84e50a4d1a2d0d8e8f5e8
 product: ollama
 product_name: Ollama
 record:
@@ -43,12 +43,12 @@ record:
   title: "**Ollama \U0001F99C️\U0001F517 LangChain…"
   type: change
 related_changes:
+- '[[Changes/Dify/2023-07-18-feat-add-ruby-sdk-by-crazywoola-in-https-github-com-langgenius-dify-pull-583|Feat/add
+  ruby sdk]]'
 - '[[Changes/Cursor/2023-07-28-more-robust-extension-handling-you-can-now-use-pre-release-extensions-again|More
   robust extension handling]]'
 - '[[Changes/Notion/2023-08-08-new-integrations-and-integration-gallery|New integrations
   and integration gallery]]'
-- '[[Changes/Raycast/2023-08-09-root-search-improved-app-running-indicator-to-properly-differentiate-between-app|Root
-  Search : Improved app running indicator to properly differentiate between apps…]]'
 source_release: '[[Releases/Ollama/ollama-2023-08-10-v0-0-14-github-115991991-1d94f37b|ollama-2023-08-10-v0-0-14-github-115991991-1d94f37b]]'
 source_type: github_releases
 theme: apps-integrations
@@ -60,6 +60,8 @@ type: change
 # **Ollama 🦜️🔗 LangChain…
 
 **Ollama** · 2023-08-10 · [[Themes/apps-integrations|Apps and Integrations]] · [Official source](https://github.com/ollama/ollama/releases/tag/v0.0.14) · from [[Releases/Ollama/ollama-2023-08-10-v0-0-14-github-115991991-1d94f37b|v0.0.14]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -80,14 +82,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Apps and Integrations
 
-- Earlier: 2023-08-09 · Raycast · [[Changes/Raycast/2023-08-09-root-search-improved-app-running-indicator-to-properly-differentiate-between-app|Root Search : Improved app running indicator to properly differentiate between apps…]]
+- Earlier: 2023-08-08 · Notion · [[Changes/Notion/2023-08-08-new-integrations-and-integration-gallery|New integrations and integration gallery]]
 - Later: 2023-08-14 · Dify · [[Changes/Dify/2023-08-14-add-ruby-s-sdk-implement-code-by-benjaminx-in-https-github-com-langgenius-dify-p|Add Ruby's SDK implement code]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

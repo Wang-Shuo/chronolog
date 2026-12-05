@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 88a2df5789843bf079a83ce73ce4d14877c8480d90e518b18c593107a0526e63
+machine_hash: da562909da565f97dd01615212d10c866c71b86609dc0ab41f07f0a73872a224
 product: anythingllm
 product_name: AnythingLLM
 record:
@@ -40,6 +40,12 @@ record:
   theme: context-window
   theme_matches: []
   theme_resolution: manual-semantic-rule-v2
+  theme_review:
+    rationale: The change detects context-window capacity.
+    reviewed_on: '2026-11-10'
+    reviewer: Codex · archived-evidence semantic review
+    source_sha256: b3356683a341376e8e69dff8ac736d52f496e8a9c315c28e33c368038fa7fbe1
+    theme: context-window
   title: Automatic Context window detection
   type: change
 related_changes:
@@ -60,6 +66,8 @@ type: change
 # Automatic Context window detection
 
 **AnythingLLM** · 2025-06-10 · [[Themes/context-window|Context Window]] · [Official source](https://github.com/Mintplex-Labs/anything-llm/releases/tag/v1.8.2) · from [[Releases/AnythingLLM/anythingllm-2025-06-10-v1-8-2-github-224464415-cf4d148c|AnythingLLM v1.8.2]]
+
+Theme classification reviewed: 2026-11-10 · Codex · archived-evidence semantic review. This is not a capability launch-date review.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -90,7 +98,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

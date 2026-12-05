@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 405456f00a2b3dadbd3baa94de259bd89c7e8247891f4f7f27b64aab6d5063a6
+machine_hash: edc02dcb745409f26d4d255f34688926430ecefe0876980a3801194f7fc15a81
 product: gamma
 product_name: Gamma
 record:
@@ -64,6 +64,8 @@ type: change
 # Build more with Gamma’s API and connectors
 
 **Gamma** · 2026-08-28 · [[Themes/apps-integrations|Apps and Integrations]] · Launch · [Official source](https://ideas.gamma.app/changelog/whats-new-in-gamma-august-28) · from [[Releases/Gamma/gamma-2026-08-28-6a91d076c7db3a7f05cc7f12-5820041f|What’s New in Gamma  /  August 28]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -92,7 +94,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

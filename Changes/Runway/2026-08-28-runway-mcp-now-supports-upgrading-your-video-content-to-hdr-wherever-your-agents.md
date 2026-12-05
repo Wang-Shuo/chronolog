@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: a49817acd7693b52b348a6035c421b21b420081050922d0ce7bd43c26d38c5bb
+machine_hash: 6531295a80dd114f4b55c7292bb5fc20133ad9b3e4e6c7feb30a6de7e776cb84
 product: runway
 product_name: Runway
 record:
@@ -70,6 +70,8 @@ type: change
 # HDR Video Conversion on Runway MCP
 
 **Runway** · 2026-08-28 · [[Themes/multimodal|Multimodal Input]] · [Official source](https://runway.com/changelog) · from [[Releases/Runway/runway-2026-08-28-2026-08-28-hdr-video-conversion-on-runway-mcp-18a9c396|HDR Video Conversion on Runway MCP]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -92,7 +94,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

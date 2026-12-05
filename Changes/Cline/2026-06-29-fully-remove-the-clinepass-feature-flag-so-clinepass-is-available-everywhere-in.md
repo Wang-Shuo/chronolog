@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 93efce436b2c8799f09daa7901b443c304154300c9a4fb1188e3a8acf07f6397
+machine_hash: e4cc770f3d22a784edd344d6de0791282832a190e6d3808eaa029c22644e1de9
 product: cline
 product_name: Cline
 record:
@@ -66,6 +66,8 @@ type: change
 # Fully remove the ClinePass feature flag so ClinePass is available everywhere in the UI
 
 **Cline** · 2026-06-29 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://github.com/cline/cline/releases/tag/v4.0.4) · from [[Releases/Cline/cline-2026-06-29-v4-0-4-github-346492914-8f0d1522|v4.0.4]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -88,7 +90,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

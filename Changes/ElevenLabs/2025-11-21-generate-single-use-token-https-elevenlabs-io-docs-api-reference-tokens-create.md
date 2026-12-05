@@ -1,22 +1,12 @@
 ---
 card_id: elevenlabs-2025-11-21-066a77
 date: '2025-11-21'
-description: 'ElevenLabs · 2025-11-21 · Context Window: [Generate single-use token](https://elevenlabs.io/docs/api-reference/tokens/create)'
-diffusion:
-  first_in_tracked: '[[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click
-    to select a range]]'
-  inference: No adoption, equivalence, or causation claim.
-  lag_days: 2256
-  relation: same-theme-chronology
-  role: later-observed
-  scope: tracked-products-only
-  theme: context-window
-  tracked_products_count: 45
+description: 'ElevenLabs · 2025-11-21 · Other changes: [Generate single-use token](https://elevenlabs.io/docs/api-reference/tokens/create)'
 evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 1392c146cc9a52aab0e52e9af0fc7e0b9de2545c4339201686d8be0a8755e440
+machine_hash: 34dded85c6d5830cde6e9480a01fcfe2b6fe2d409e7de9faeaa855fd29044dff
 product: elevenlabs
 product_name: ElevenLabs
 record:
@@ -36,19 +26,14 @@ record:
   slug: generate-single-use-token-https-elevenlabs-io-docs-api-reference-tokens-create
   source_release: elevenlabs-2025-11-21-2025-11-21-d3d6b6ca
   source_type: elevenlabs_changelog
-  theme: context-window
+  theme: uncategorized
+  theme_resolution: semantic-boundary-review-v1
+  theme_review_reason: semantic boundary requires source-context review
   title: '[Generate single-use token](https://elevenlabs.io/docs/api-reference/tokens/create)'
   type: change
-related_changes:
-- '[[Changes/Codex CLI/2025-11-19-6-context-window-changes-in-rust-v0-59-0|6 Context
-  Window changes in rust-v0.59.0]]'
-- '[[Changes/Codex CLI/2025-11-20-ux-fixes-corrected-reasoning-display-preserved-review-footer-context-after-revie|UX
-  fixes: corrected reasoning display, preserved review footer context after…]]'
-- '[[Changes/Cursor/2025-11-21-rules-in-home-folder-cursor-rules-will-be-included-in-context|Rules
-  in home folder (~/.cursor/rules) will be included in context]]'
 source_release: '[[Releases/ElevenLabs/elevenlabs-2025-11-21-2025-11-21-d3d6b6ca|elevenlabs-2025-11-21-2025-11-21-d3d6b6ca]]'
 source_type: elevenlabs_changelog
-theme: context-window
+theme: uncategorized
 title: Generate single-use token((source link)
 type: change
 ---
@@ -56,7 +41,7 @@ type: change
 <!-- chronolog:begin region="header" -->
 # [Generate single-use token](https://elevenlabs.io/docs/api-reference/tokens/create)
 
-**ElevenLabs** · 2025-11-21 · [[Themes/context-window|Context Window]] · [Official source](https://elevenlabs.io/docs/changelog/2025/11/21) · from [[Releases/ElevenLabs/elevenlabs-2025-11-21-2025-11-21-d3d6b6ca|ElevenLabs updates — 2025-11-21]]
+**ElevenLabs** · 2025-11-21 · Other changes · [Official source](https://elevenlabs.io/docs/changelog/2025/11/21) · from [[Releases/ElevenLabs/elevenlabs-2025-11-21-2025-11-21-d3d6b6ca|ElevenLabs updates — 2025-11-21]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -75,7 +60,6 @@ type: change
 - [[Changes/ElevenLabs/2025-11-21-elevencreative-studio|ElevenCreative Studio]] · Voice and Audio
 - [[Changes/ElevenLabs/2025-11-21-javascript-sdk|JavaScript SDK]] · Model Support
 - [[Changes/ElevenLabs/2025-11-21-packages|Packages]] · Apps and Integrations
-- [[Changes/ElevenLabs/2025-11-21-sdk-releases|SDK Releases]] · Apps and Integrations
 - [[Changes/ElevenLabs/2025-11-21-4-voice-and-audio-changes-in-elevenlabs-updates-2025-11-21|4 Voice and Audio changes in ElevenLabs updates — 2025-11-21]] · Voice and Audio
 - [[Changes/ElevenLabs/2025-11-21-agents-platform-bffd62|Agents Platform]] · Agent Mode
 - [[Changes/ElevenLabs/2025-11-21-get-user-subscription-https-elevenlabs-io-docs-api-reference-user-subscription-g|Get user subscription((source link)]] · Pricing Model
@@ -84,16 +68,11 @@ type: change
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Context Window
 
-- Earlier: 2025-11-21 · Cursor · [[Changes/Cursor/2025-11-21-rules-in-home-folder-cursor-rules-will-be-included-in-context|Rules in home folder (~/.cursor/rules) will be included in context]]
-- Later: 2025-11-21 · Windsurf · [[Changes/Windsurf/2025-11-21-fast-context|Fast Context]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
-## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

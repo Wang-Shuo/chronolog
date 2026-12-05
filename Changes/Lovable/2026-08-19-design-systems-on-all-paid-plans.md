@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 5fd37f1791c3a51c190124232c8d2721eb9b725cf4af4b17fc53a86172582263
+machine_hash: ebbc7a2fc71759352e30add1eaec1248478b1145117c0f04b9c711060dfbcf56
 product: lovable
 product_name: Lovable
 record:
@@ -47,7 +47,8 @@ record:
   title: Design systems on all paid plans
   type: change
 related_changes:
-- '[[Changes/Lovable/2026-08-17-improved-image-viewer|Improved image viewer]]'
+- '[[Changes/Claude Code/2026-08-17-2-context-window-changes-in-v2-1-234|2 Context
+  Window changes in v2.1.234]]'
 - '[[Changes/Claude Code/2026-08-18-improved-the-context-limit-error-to-say-when-auto-compact-is-off-and-point-to-co|Improved
   the context-limit error to say when auto-compact is off and point…]]'
 - '[[Changes/Codex CLI/2026-08-18-13-context-window-changes-in-rust-v0-148-0|13 Context
@@ -63,6 +64,8 @@ type: change
 # Design systems on all paid plans
 
 **Lovable** · 2026-08-19 · [[Themes/context-window|Context Window]] · Launch · [Official source](https://docs.lovable.dev/changelog) · from [[Releases/Lovable/lovable-2026-08-19-2026-08-19-776e1b54|Lovable updates — 2026-08-19]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -74,7 +77,7 @@ type: change
 <!-- chronolog:begin region="context" -->
 ## Also in this release
 
-- [[Changes/Lovable/2026-08-19-per-user-access-for-amazon-redshift|Per-user access for Amazon Redshift]] · Apps and Integrations
+- [[Changes/Lovable/2026-08-19-per-user-access-for-amazon-redshift|Per-user access for Amazon Redshift]] · Account and Access
 - [[Changes/Lovable/2026-08-19-faster-preview-loading|Faster preview loading]] · Reliability and Performance
 - [[Changes/Lovable/2026-08-19-lovable-can-use-your-connected-service-account-while-building|Lovable can use your connected service account while building]] · Apps and Integrations
 - [[Changes/Lovable/2026-08-19-a-simpler-publish-dialog|A simpler Publish dialog]] · Safety and Privacy
@@ -90,7 +93,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: pricing
-machine_hash: 9403cf7a1b3595f662e1830038ca734e0ce5fb09b729bacf6c2da826478cd9a1
+machine_hash: 5cd865dd37f773559847ac8ee96a449473dd7de00e2a27e1cfba403d1ceab1ad
 product: elevenlabs
 product_name: ElevenLabs
 record:
@@ -63,6 +63,8 @@ type: change
 # Text to Speech
 
 **ElevenLabs** · 2025-12-15 · [[Themes/pricing-model|Pricing Model]] · Pricing · [Official source](https://elevenlabs.io/docs/changelog/2025/12/15) · from [[Releases/ElevenLabs/elevenlabs-2025-12-15-2025-12-15-32e7dec9|ElevenLabs updates — 2025-12-15]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -75,16 +77,15 @@ type: change
 ## Also in this release
 
 - [[Changes/ElevenLabs/2025-12-15-javascript-sdk|JavaScript SDK]] · Voice and Audio
-- [[Changes/ElevenLabs/2025-12-15-android-sdk|Android SDK]] · Mobile and Desktop
+- [[Changes/ElevenLabs/2025-12-15-android-sdk|Android SDK]] · Agent Mode
 - [[Changes/ElevenLabs/2025-12-15-packages|Packages]] · Voice and Audio
 - [[Changes/ElevenLabs/2025-12-15-knowledge-base|Knowledge Base]] · Files and Data
-- [[Changes/ElevenLabs/2025-12-15-agents-platform|Agents Platform]] · Agent Mode
 - [[Changes/ElevenLabs/2025-12-15-python-sdk|Python SDK]] · Voice and Audio
 - [[Changes/ElevenLabs/2025-12-15-new-endpoints|New Endpoints]] · Files and Data
-- [[Changes/ElevenLabs/2025-12-15-sdk-releases|SDK Releases]] · Apps and Integrations
 - [[Changes/ElevenLabs/2025-12-15-agents-platform-ef857c|Agents Platform]] · Agent Mode
 - [[Changes/ElevenLabs/2025-12-15-whatsapp-integration|WhatsApp Integration]] · Apps and Integrations
 - [[Changes/ElevenLabs/2025-12-15-whatsapp-integration-fdcc9d|WhatsApp Integration]] · Apps and Integrations
+- [[Changes/ElevenLabs/2025-12-15-agents-platform|Agents Platform]] · Other changes
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
@@ -97,7 +98,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

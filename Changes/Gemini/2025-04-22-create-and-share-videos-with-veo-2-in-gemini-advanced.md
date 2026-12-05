@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: aac159d0b53cdf9a47320a63f07684c1c211cd0f0cccc1a92330a5b87f9b67d0
+machine_hash: 1d627e4a380e13c7a9639b38971be24aa5690753c3c5d4f0cc851fe5838a7617
 product: gemini
 product_name: Gemini
 record:
@@ -76,6 +76,8 @@ type: change
 # Create and share videos with Veo 2 in Gemini Advanced
 
 **Gemini** · 2025-04-22 · [[Themes/collaboration|Collaboration]] · Launch · [Official source](https://gemini.google/us/release-notes/?hl=en) · from [[Releases/Gemini/gemini-2025-04-22-2025-04-22-c9dc8138|Gemini updates — 2025-04-22]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -104,7 +106,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
+- Earliest classified record in the tracked set (unreviewed): 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

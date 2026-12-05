@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: bf735ffa59af7a86ef63d074e0db87b74d128f1027dc29dab373e2fa3eb7c5c9
+machine_hash: 7c890574978057e54a44d189c02b805e31a44124038deecb2ceaee04bf54b088
 product: heygen
 product_name: HeyGen
 record:
@@ -42,8 +42,8 @@ record:
   title: Use your voice in other languages
   type: change
 related_changes:
-- '[[Changes/HeyGen/2026-10-14-heygen-voice-is-our-new-voice-model-and-the-first-built-to-adapt-to-video-it-ran|HeyGen
-  Voice is our new voice model, and the first built to adapt to video]]'
+- '[[Changes/HeyGen/2026-10-14-create-your-voice-from-a-short-recording|Create your
+  voice from a short recording]]'
 - '[[Changes/HeyGen/2026-10-14-match-your-voice-to-the-scene-with-adaptive-mode|Match
   your voice to the scene with Adaptive Mode]]'
 - '[[Changes/HeyGen/2026-10-14-go-further-with-professional-voice-clone|Go further
@@ -59,6 +59,8 @@ type: change
 # Use your voice in other languages
 
 **HeyGen** · 2026-10-14 · [[Themes/voice|Voice and Audio]] · Launch · [Official source](https://heygen.noticeable.news/publications/introducing-heygen-voice) · from [[Releases/HeyGen/heygen-2026-10-14-https-heygen-noticeable-news-publications-introducing-heygen-voi-45e0f458|Introducing HeyGen Voice]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -71,7 +73,7 @@ type: change
 ## Also in this release
 
 - [[Changes/HeyGen/2026-10-14-create-your-voice-from-a-short-recording|Create your voice from a short recording]] · Voice and Audio
-- [[Changes/HeyGen/2026-10-14-heygen-voice-is-our-new-voice-model-and-the-first-built-to-adapt-to-video-it-ran|HeyGen Voice is our new voice model, and the first built to adapt to video]] · Voice and Audio
+- [[Changes/HeyGen/2026-10-14-heygen-voice-is-our-new-voice-model-and-the-first-built-to-adapt-to-video-it-ran|HeyGen Voice is our new voice model, and the first built to adapt to video]] · Model Support
 - [[Changes/HeyGen/2026-10-14-match-your-voice-to-the-scene-with-adaptive-mode|Match your voice to the scene with Adaptive Mode]] · Voice and Audio
 - [[Changes/HeyGen/2026-10-14-go-further-with-professional-voice-clone|Go further with Professional Voice Clone]] · Voice and Audio
 - [[Changes/HeyGen/2026-10-14-keep-one-consistent-sound-with-exact-mode|Keep one consistent sound with Exact Mode]] · Voice and Audio
@@ -89,7 +91,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

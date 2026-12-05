@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 7c1fb8ac1a303c5c89d6d81445bac084cbde43449e0feb7619fb8db439b33257
+machine_hash: 3f1b8ebc2cee246591a8d63de0d188401b5cd957553e5376ee6dc338735848e7
 product: google-antigravity
 product_name: Google Antigravity
 record:
@@ -58,6 +58,8 @@ type: change
 # Improved sidebar design
 
 **Google Antigravity** · 2026-03-25 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://antigravity.google/releases?tab=ide&version=1.21.6) · from [[Releases/Google Antigravity/google-antigravity-2026-03-25-rel-ide-1-21-6-f3a90048|IDE v1.21.6 — Linux Sandboxing and MCP Improvements]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -69,7 +71,7 @@ type: change
 <!-- chronolog:begin region="context" -->
 ## Also in this release
 
-- [[Changes/Google Antigravity/2026-03-25-added-support-for-reading-rules-from-agents-md-in-addition-to-gemini-md|Added support for reading rules from AGENTS.md in addition to GEMINI.md]] · Model Support
+- [[Changes/Google Antigravity/2026-03-25-added-support-for-reading-rules-from-agents-md-in-addition-to-gemini-md|Added support for reading rules from AGENTS.md in addition to GEMINI.md]] · Projects and Workspaces
 - [[Changes/Google Antigravity/2026-03-25-various-layout-and-ux-improvements-in-the-agent-manager|Various layout and UX improvements in the agent manager]] · Agent Mode
 - [[Changes/Google Antigravity/2026-03-25-improved-mcp-authentication|Improved MCP authentication]] · Account and Access
 - [[Changes/Google Antigravity/2026-03-25-linux-sandboxing-and-mcp-improvements|Linux Sandboxing and MCP Improvements]] · Apps and Integrations
@@ -86,7 +88,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

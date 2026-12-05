@@ -15,7 +15,7 @@ created: '2023-06-07'
 date: '2025-08-09'
 description: Terminal AI pair-programming tool, tracked through stable releases in
   the official Aider-AI/aider repository.
-machine_hash: 3c276c5c3a172a9a122b5e882ca17c2e4cbc69af9837ec105f0c198471659230
+machine_hash: 26659824cfcca173b2100a384d0088da03903d9a70c23a43c352a75186691bb0
 modified: '2025-08-09'
 product: aider
 product_name: Aider
@@ -36,10 +36,11 @@ top_themes:
 - apps-integrations
 - safety-privacy
 - accessibility-localization
+- account-access
 - agent-mode
 - collaboration
-- account-access
 - multimodal
+- search-browsing
 verbosity_baseline: 3.7
 ---
 
@@ -82,7 +83,7 @@ No reviewed eras assigned yet. The release archive below is chronological.
 <!-- chronolog:begin region="themes" -->
 - [[Themes/model-support|Model Support]] · 79 cards · ████████████
 - [[Themes/developer-workflow|Developer Workflow]] · 47 cards · ███████
-- [[Themes/editor-experience|Editor Experience]] · 32 cards · █████
+- [[Themes/editor-experience|Editor Experience]] · 30 cards · █████
 - [[Themes/context-window|Context Window]] · 26 cards · ████
 - [[Themes/interface-experience|Interface Experience]] · 20 cards · ███
 - [[Themes/reliability-performance|Reliability and Performance]] · 13 cards · ██
@@ -230,7 +231,7 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2025-06-27 · Other changes: [[Changes/Aider/2025-06-27-7-other-changes-in-v0-85-0|7 other changes in v0.85.0]]
 - 2025-06-27 · Interface Experience: [[Changes/Aider/2025-06-27-2-interface-experience-changes-in-v0-85-0|2 Interface Experience changes in v0.85.0]]
 - 2025-06-27 · Context Window: [[Changes/Aider/2025-06-27-enhanced-thinking-tokens-support-can-now-be-disabled-by-setting-to-0-and-improve|Enhanced thinking tokens support]]
-- 2025-06-27 · Editor Experience: [[Changes/Aider/2025-06-27-improved-github-copilot-token-handling-with-better-validation-and-error-messages|Improved GitHub Copilot token handling with better validation and error messages…]]
+- 2025-06-27 · Account and Access: [[Changes/Aider/2025-06-27-improved-github-copilot-token-handling-with-better-validation-and-error-messages|Improved GitHub Copilot token handling with better validation and error messages…]]
 - 2025-05-30 · Reliability and Performance: [[Changes/Aider/2025-05-30-improved-openrouter-model-metadata-handling-by-introducing-a-local-cache-increas|Improved OpenRouter model metadata handling by introducing a local cache, increasing…]]
 - 2025-05-30 · Model Support: [[Changes/Aider/2025-05-30-6-model-support-changes-in-v0-84-0|6 Model Support changes in v0.84.0]]
 - 2025-05-30 · Editor Experience: [[Changes/Aider/2025-05-30-2-editor-experience-changes-in-v0-84-0|2 Editor Experience changes in v0.84.0]]
@@ -261,7 +262,7 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2025-03-25 · Model Support: [[Changes/Aider/2025-03-25-2-model-support-changes-in-v0-79-0|2 Model Support changes in v0.79.0]]
 - 2025-03-25 · Other changes: [[Changes/Aider/2025-03-25-3-other-changes-in-v0-79-0|3 other changes in v0.79.0]]
 - 2025-03-21 · Interface Experience: [[Changes/Aider/2025-03-21-3-interface-experience-changes-in-v0-78-0|3 Interface Experience changes in v0.78.0]]
-- 2025-03-21 · Editor Experience: [[Changes/Aider/2025-03-21-added-commands-to-switch-between-model-types-editor-model-for-editor-model-and-w|Added commands to switch between model types]]
+- 2025-03-21 · Model Support: [[Changes/Aider/2025-03-21-added-commands-to-switch-between-model-types-editor-model-for-editor-model-and-w|Added commands to switch between model types]]
 - 2025-03-21 · Other changes: [[Changes/Aider/2025-03-21-6-other-changes-in-v0-78-0|6 other changes in v0.78.0]]
 - 2025-03-21 · Model Support: [[Changes/Aider/2025-03-21-6-model-support-changes-in-v0-78-0|6 Model Support changes in v0.78.0]]
 - 2025-03-21 · Apps and Integrations: [[Changes/Aider/2025-03-21-added-git-commit-verify-flag-default-false-to-control-whether-git-commit-hooks-a|Added --git-commit-verify flag (default]]
@@ -336,7 +337,7 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2024-11-21 · Model Support: [[Changes/Aider/2024-11-21-7-model-support-changes-in-v0-64-0|7 Model Support changes in v0.64.0]]
 - 2024-11-21 · Developer Workflow: [[Changes/Aider/2024-11-21-2-developer-workflow-changes-in-v0-64-0|2 Developer Workflow changes in v0.64.0]]
 - 2024-11-13 · Other changes: [[Changes/Aider/2024-11-13-5-other-changes-in-v0-63-0|5 other changes in v0.63.0]]
-- 2024-11-13 · Model Support: [[Changes/Aider/2024-11-13-web-command-just-adds-the-page-to-the-chat-without-triggering-an-llm-response|/web command just adds the page to the chat, without triggering an LLM response]]
+- 2024-11-13 · Search and Browsing: [[Changes/Aider/2024-11-13-web-command-just-adds-the-page-to-the-chat-without-triggering-an-llm-response|/web command just adds the page to the chat, without triggering an LLM response]]
 - 2024-11-04 · Editor Experience: [[Changes/Aider/2024-11-04-run-aider-apply-clipboard-edits-file-to-edit-js|Run aider --apply-clipboard-edits file-to-edit.js]]
 - 2024-11-04 · Other changes: [[Changes/Aider/2024-11-04-6-other-changes-in-v0-62-0|6 other changes in v0.62.0]]
 - 2024-11-04 · Model Support: [[Changes/Aider/2024-11-04-4-model-support-changes-in-v0-62-0|4 Model Support changes in v0.62.0]]

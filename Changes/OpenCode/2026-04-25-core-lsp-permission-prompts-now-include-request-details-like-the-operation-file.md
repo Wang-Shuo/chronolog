@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 2be06e750d4a807f4429b29c4217c8abca558f972cdb344714ba06ec54b9d219
+machine_hash: a928a5c4775c06e1e40083aede0561a871b286e9d84f0515df4e0b9cefca0e87
 product: opencode
 product_name: OpenCode
 record:
@@ -45,11 +45,11 @@ record:
     file…
   type: change
 related_changes:
-- '[[Changes/GitHub Copilot CLI/2026-04-23-permission-prompts-appear-correctly-in-remote-sessions-for-the-cli-tui|Permission
-  prompts appear correctly in remote sessions for the CLI TUI]]'
 - '[[Changes/Codex CLI/2026-04-24-9-safety-and-privacy-changes-in-rust-v0-125-0|9
   Safety and Privacy changes in rust-v0.125.0]]'
 - '[[Changes/Lovable/2026-04-24-security-updates|Security updates]]'
+- '[[Changes/Wispr Flow/2026-04-24-control-how-your-transcripts-are-stored-desktop|Control
+  how your transcripts are stored (Desktop)]]'
 source_release: '[[Releases/OpenCode/opencode-2026-04-25-v1-14-25-1d475c00|opencode-2026-04-25-v1-14-25-1d475c00]]'
 source_type: opencode_changelog
 theme: safety-privacy
@@ -62,6 +62,8 @@ type: change
 # Core LSP permission prompts now include request details like the operation, file…
 
 **OpenCode** · 2026-04-25 · [[Themes/safety-privacy|Safety and Privacy]] · [Official source](https://opencode.ai/changelog/v1.14.25) · from [[Releases/OpenCode/opencode-2026-04-25-v1-14-25-1d475c00|v1.14.25]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -80,14 +82,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Safety and Privacy
 
-- Earlier: 2026-04-24 · Lovable · [[Changes/Lovable/2026-04-24-security-updates|Security updates]]
+- Earlier: 2026-04-24 · Wispr Flow · [[Changes/Wispr Flow/2026-04-24-control-how-your-transcripts-are-stored-desktop|Control how your transcripts are stored (Desktop)]]
 - Later: 2026-04-27 · GitHub Copilot CLI · [[Changes/GitHub Copilot CLI/2026-04-27-location-based-permission-persistence-is-now-enabled-by-default-so-approvals-car|Location-based permission persistence is now enabled by default, so approvals carry…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

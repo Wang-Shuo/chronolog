@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 7fdb6bf395c94dd56545b18aa869b45b454a5503119cf2bb153ed78f468f2948
+machine_hash: 71780a04bc145495f8cb5346c113948ad1971ddd47d6efebdaf1f43de5202524
 product: ollama
 product_name: Ollama
 record:
@@ -56,6 +56,8 @@ type: change
 # For difficult coding and agentic tasks
 
 **Ollama** · 2026-05-14 · [[Themes/agent-mode|Agent Mode]] · [Official source](https://github.com/ollama/ollama/releases/tag/v0.24.0) · from [[Releases/Ollama/ollama-2026-05-14-v0-24-0-github-322272827-9537ae42|v0.24.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -83,7 +85,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

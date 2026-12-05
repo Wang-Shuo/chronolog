@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 409581b84b4250e9b96a52f5b1e466d619cdaceab880845ce172d3713e6c8da9
+machine_hash: 0f4d9d5b592aeef6ccb9bb5d47488cba721ebfba8ca1216678c563e69dcbf3ad
 product: krea
 product_name: Krea
 record:
@@ -89,6 +89,8 @@ type: change
 # Seedance Studio
 
 **Krea** · 2026-08-27 · [[Themes/multimodal|Multimodal Input]] · Launch · [Official source](https://www.krea.ai/docs/changelog) · from [[Releases/Krea/krea-2026-08-27-2026-08-27-seedance-studio-for-directing-images-and-video-4ebbf651|Seedance Studio for directing images and video]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -121,7 +123,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

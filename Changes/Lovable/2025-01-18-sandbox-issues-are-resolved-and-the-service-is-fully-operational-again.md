@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: c8355cd88fedd76726023670f65e689f76a9b59047f5cdcf3bc6cec290c3b4b4
+machine_hash: b44c61f32f422f27f9e72523daede9f8ae524f0fa4fa1763ca37314d71872ea9
 product: lovable
 product_name: Lovable
 record:
@@ -60,6 +60,8 @@ type: change
 # Sandbox issues are resolved, and the service is fully operational again
 
 **Lovable** · 2025-01-18 · [[Themes/safety-privacy|Safety and Privacy]] · [Official source](https://docs.lovable.dev/changelog) · from [[Releases/Lovable/lovable-2025-01-18-2025-01-18-55e5da3f|Lovable updates — 2025-01-18]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -82,7 +84,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -1,23 +1,23 @@
 ---
 card_id: lovable-2026-05-18-968d26
 date: '2026-05-18'
-description: 'Lovable · 2026-05-18 · Mobile and Desktop: The [Lovable mobile app](https://lovable.dev/blog/mobile-app)
-  is now available globally on iOS and Android. Build…'
+description: 'Lovable · 2026-05-18 · Agent Mode: The [Lovable mobile app](https://lovable.dev/blog/mobile-app)
+  is now available globally on iOS and Android. Build and…'
 diffusion:
-  first_in_tracked: '[[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command
-    + R to insert a speaker label (ctrl + R on Windows)]]'
+  first_in_tracked: '[[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents,
+    new docs]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 2745
+  lag_days: 1047
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
-  theme: mobile-desktop
+  theme: agent-mode
   tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: expansion
-machine_hash: cfbc01a5a911c59a46cb523dff995681086cf3eafa3b1888d28f86faeadc68d2
+machine_hash: c8a37c048ad5ff21cc629d9b00868a4519a8e2fe0f63190833454ea915dec4c3
 product: lovable
 product_name: Lovable
 record:
@@ -44,18 +44,18 @@ record:
   slug: lovable-mobile-app
   source_release: lovable-2026-05-18-2026-05-18-640aaf83
   source_type: lovable_changelog
-  theme: mobile-desktop
+  theme: agent-mode
+  theme_resolution: semantic-boundary-review-v1
   title: Lovable mobile app
   type: change
 related_changes:
-- '[[Changes/v0/2026-05-15-3-mobile-and-desktop-changes-in-claude-opus-4-7-fast-agent-browser|3
-  Mobile and Desktop changes in Claude Opus 4.7 Fast, agent browser…]]'
-- '[[Changes/Codex CLI/2026-05-18-10-mobile-and-desktop-changes-in-rust-v0-131-0|10
-  Mobile and Desktop changes in rust-v0.131.0]]'
-- '[[Changes/ElevenLabs/2026-05-18-ios-sdk|iOS SDK]]'
+- '[[Changes/Cursor/2026-05-18-composer-2-5-is-now-available-in-cursor|Composer 2.5
+  is now available in Cursor]]'
+- '[[Changes/ElevenLabs/2026-05-18-elevenagents|ElevenAgents]]'
+- '[[Changes/ElevenLabs/2026-05-18-elevenagents-ddcb34|ElevenAgents]]'
 source_release: '[[Releases/Lovable/lovable-2026-05-18-2026-05-18-640aaf83|lovable-2026-05-18-2026-05-18-640aaf83]]'
 source_type: lovable_changelog
-theme: mobile-desktop
+theme: agent-mode
 title: Lovable mobile app
 type: change
 ---
@@ -63,7 +63,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # Lovable mobile app
 
-**Lovable** · 2026-05-18 · [[Themes/mobile-desktop|Mobile and Desktop]] · Expansion · [Official source](https://docs.lovable.dev/changelog) · from [[Releases/Lovable/lovable-2026-05-18-2026-05-18-640aaf83|Lovable updates — 2026-05-18]]
+**Lovable** · 2026-05-18 · [[Themes/agent-mode|Agent Mode]] · Expansion · [Official source](https://docs.lovable.dev/changelog) · from [[Releases/Lovable/lovable-2026-05-18-2026-05-18-640aaf83|Lovable updates — 2026-05-18]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -81,7 +83,6 @@ type: change
 - [[Changes/Lovable/2026-05-18-security-memory|Security memory]] · Memory and Personalization
 - [[Changes/Lovable/2026-05-18-wiz-security-scanning|Wiz security scanning]] · Safety and Privacy
 - [[Changes/Lovable/2026-05-18-lovable-ai-models-for-app-features|Lovable AI models for app features]] · Model Support
-- [[Changes/Lovable/2026-05-18-build-and-plan-mode-switch|Build and Plan mode switch]] · Agent Mode
 - [[Changes/Lovable/2026-05-18-draw-on-images|Draw on images]] · Context Window
 - [[Changes/Lovable/2026-05-18-workspace-skills|Workspace skills]] · Accessibility and Localization
 - [[Changes/Lovable/2026-05-18-seo-and-ai-search|SEO and AI search]] · Editor Experience
@@ -89,22 +90,23 @@ type: change
 - [[Changes/Lovable/2026-05-18-admin-and-security-updates|Admin and security updates]] · Safety and Privacy
 - [[Changes/Lovable/2026-05-18-github-button-in-editor-top-navigation-the-github-https-docs-lovable-dev-integra|GitHub button in editor top…]] · Interface Experience
 - [[Changes/Lovable/2026-05-18-improvements-and-bug-fixes|Improvements and bug fixes]] · Image Generation
-- [[Changes/Lovable/2026-05-18-tanstack-start-is-now-the-default-for-new-apps|TanStack Start is now the default for new apps]] · Apps and Integrations
+- [[Changes/Lovable/2026-05-18-tanstack-start-is-now-the-default-for-new-apps|TanStack Start is now the default for new apps]] · Model Support
 - [[Changes/Lovable/2026-05-18-improved-github-integration|Improved GitHub integration]] · Apps and Integrations
 - [[Changes/Lovable/2026-05-18-chat-with-lovable-in-telegram|Chat with Lovable in Telegram]] · Apps and Integrations
+- [[Changes/Lovable/2026-05-18-build-and-plan-mode-switch|Build and Plan mode switch]] · Other changes
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Mobile and Desktop
+## Nearby in Agent Mode
 
-- Earlier: 2026-05-18 · ElevenLabs · [[Changes/ElevenLabs/2026-05-18-ios-sdk|iOS SDK]]
-- Later: 2026-05-18 · OpenCode · [[Changes/OpenCode/2026-05-18-6-mobile-and-desktop-changes-in-v1-15-5|6 Mobile and Desktop changes in v1.15.5]]
+- Earlier: 2026-05-18 · ElevenLabs · [[Changes/ElevenLabs/2026-05-18-elevenagents-ddcb34|ElevenAgents]]
+- Later: 2026-05-19 · Claude Code · [[Changes/Claude Code/2026-05-19-added-resume-support-for-background-sessions-sessions-started-via-claude-bg-or-a|Added /resume support for background sessions]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

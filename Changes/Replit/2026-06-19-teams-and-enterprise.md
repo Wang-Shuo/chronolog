@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: b39d96b38260cc6e8ffec80730fc924f2cbdaf3ad747cc470c5bfad30b819f0f
+machine_hash: f6952fc4b10611d836c8453046e0a48f8621dbfe2e89e072fb70246841d99f52
 product: replit
 product_name: Replit
 record:
@@ -49,12 +49,12 @@ record:
   title: Teams and Enterprise
   type: change
 related_changes:
+- '[[Changes/Lovable/2026-06-18-change-nameservers-for-a-domain-bought-through-lovable|Change
+  nameservers for a domain bought through Lovable]]'
 - '[[Changes/Lovable/2026-06-18-publish-and-install-private-npm-packages|Publish and
   install private npm packages]]'
 - '[[Changes/Devin/2026-06-19-user-only-pr-author-enforcement|"User Only" PR Author
   Enforcement]]'
-- '[[Changes/Krea/2026-06-19-organizations-in-private-beta-for-enterprise|Organizations
-  in private beta for enterprise]]'
 source_release: '[[Releases/Replit/replit-2026-06-19-2026-06-19-ff036602|replit-2026-06-19-2026-06-19-ff036602]]'
 source_type: replit_changelog
 theme: enterprise-admin
@@ -66,6 +66,8 @@ type: change
 # Teams and Enterprise
 
 **Replit** · 2026-06-19 · [[Themes/enterprise-admin|Enterprise and Administration]] · Launch · [Official source](https://docs.replit.com/updates/2026/06/19/changelog) · from [[Releases/Replit/replit-2026-06-19-2026-06-19-ff036602|Replit updates — 2026-06-19]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -82,20 +84,19 @@ type: change
 - [[Changes/Replit/2026-06-19-new-mcp-servers-apollo-and-black-forest-labs|New MCP servers: Apollo and Black Forest Labs]] · Apps and Integrations
 - [[Changes/Replit/2026-06-19-use-replit-from-claude|Use Replit from Claude]] · Apps and Integrations
 - [[Changes/Replit/2026-06-19-invite-external-guests-to-enterprise-workspaces|Invite external guests to Enterprise workspaces]] · Enterprise and Administration
-- [[Changes/Replit/2026-06-19-agent|Agent]] · Agent Mode
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Enterprise and Administration
 
-- Earlier: 2026-06-19 · Krea · [[Changes/Krea/2026-06-19-organizations-in-private-beta-for-enterprise|Organizations in private beta for enterprise]]
+- Earlier: 2026-06-19 · Devin · [[Changes/Devin/2026-06-19-user-only-pr-author-enforcement|"User Only" PR Author Enforcement]]
 - Later: 2026-06-22 · Lovable · [[Changes/Lovable/2026-06-22-verified-domain-teammates-now-join-projects-with-the-right-workspace-role|Verified-domain teammates now join projects with the right workspace role]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
+- Earliest classified record in the tracked set (unreviewed): 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

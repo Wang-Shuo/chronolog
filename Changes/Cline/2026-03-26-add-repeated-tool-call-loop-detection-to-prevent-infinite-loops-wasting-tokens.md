@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: c2108584e8f2f65ba3fd7d716853c81fcb10d827a6ce34897080d35f44845323
+machine_hash: 03336128a25c62cbedb93a6e6791b28c02d468ba444d4060e2bbc447e3f3f4de
 product: cline
 product_name: Cline
 record:
@@ -42,10 +42,10 @@ record:
   title: Add repeated tool call loop detection to prevent infinite loops wasting tokens
   type: change
 related_changes:
+- '[[Changes/ChatGPT/2026-03-25-starting-today-for-chatgpt-plus-pro-and-business-users-long-pastes-are-handled-d|Large
+  pastes are now handled as attachments]]'
 - '[[Changes/Open WebUI/2026-03-25-3-context-window-changes-in-v0-8-11|3 Context Window
   changes in v0.8.11]]'
-- '[[Changes/Claude Code/2026-03-26-reduced-ui-stutter-when-compaction-triggers-on-large-sessions|Reduced
-  UI stutter when compaction triggers on large sessions]]'
 - '[[Changes/Claude Code/2026-03-26-2-context-window-changes-in-v2-1-84|2 Context
   Window changes in v2.1.84]]'
 source_release: '[[Releases/Cline/cline-2026-03-26-v3-76-0-github-301936246-9bb0a598|cline-2026-03-26-v3-76-0-github-301936246-9bb0a598]]'
@@ -59,6 +59,8 @@ type: change
 # Add repeated tool call loop detection to prevent infinite loops wasting tokens
 
 **Cline** · 2026-03-26 · [[Themes/context-window|Context Window]] · [Official source](https://github.com/cline/cline/releases/tag/v3.76.0) · from [[Releases/Cline/cline-2026-03-26-v3-76-0-github-301936246-9bb0a598|v3.76.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -83,7 +85,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

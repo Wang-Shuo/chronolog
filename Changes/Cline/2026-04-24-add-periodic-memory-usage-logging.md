@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 0d4c107ab0300f11dc0a52633d13ddd7dba40b85bdd0ce6f37ec4aff7a0eebfb
+machine_hash: 20f5dc7809991cb7546fd3549f1767bb801c7e2c4d349e3616254fa87f2b9cc1
 product: cline
 product_name: Cline
 record:
@@ -42,12 +42,12 @@ record:
   title: add periodic memory usage logging
   type: change
 related_changes:
-- '[[Changes/Codex CLI/2026-04-23-18662-feat-add-metric-to-track-the-number-of-turns-with-memory-usage-jif-oai|♯18662
-  feat: add metric to track the number of turns with memory usage @jif-oai]]'
 - '[[Changes/Gemini CLI/2026-04-23-2-reliability-and-performance-changes-in-v0-39-0|2
   Reliability and Performance changes in v0.39.0]]'
 - '[[Changes/GitHub Copilot CLI/2026-04-23-improve-rendering-performance-when-displaying-large-amounts-of-text-in-the-timel|Improve
   rendering performance when displaying large amounts of text in the timeline]]'
+- '[[Changes/Ollama/2026-04-23-improved-reliability-of-the-openclaw-onboarding-flow-in-ollama-launch|Improved
+  reliability of the OpenClaw onboarding flow in ollama launch]]'
 source_release: '[[Releases/Cline/cline-2026-04-24-v3-81-0-github-313292081-20889ce3|cline-2026-04-24-v3-81-0-github-313292081-20889ce3]]'
 source_type: github_releases
 theme: reliability-performance
@@ -59,6 +59,8 @@ type: change
 # add periodic memory usage logging
 
 **Cline** · 2026-04-24 · [[Themes/reliability-performance|Reliability and Performance]] · [Official source](https://github.com/cline/cline/releases/tag/v3.81.0) · from [[Releases/Cline/cline-2026-04-24-v3-81-0-github-313292081-20889ce3|v3.81.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -79,14 +81,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Reliability and Performance
 
-- Earlier: 2026-04-23 · GitHub Copilot CLI · [[Changes/GitHub Copilot CLI/2026-04-23-improve-rendering-performance-when-displaying-large-amounts-of-text-in-the-timel|Improve rendering performance when displaying large amounts of text in the timeline]]
+- Earlier: 2026-04-23 · Ollama · [[Changes/Ollama/2026-04-23-improved-reliability-of-the-openclaw-onboarding-flow-in-ollama-launch|Improved reliability of the OpenClaw onboarding flow in ollama launch]]
 - Later: 2026-04-24 · Open WebUI · [[Changes/Open WebUI/2026-04-24-3-reliability-and-performance-changes-in-v0-9-2|3 Reliability and Performance changes in v0.9.2]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

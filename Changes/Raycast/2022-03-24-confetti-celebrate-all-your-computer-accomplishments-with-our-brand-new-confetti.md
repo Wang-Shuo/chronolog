@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: d642a74718741a49c0cebbe81cc5835ef08691e6e7f616b31a747088ec88abbe
+machine_hash: 23b1e24e164d24aafce95a67c1f5cc65ddbea6ec37c011b121d9d24cd60161f9
 product: raycast
 product_name: Raycast
 record:
@@ -67,6 +67,8 @@ type: change
 # Confetti: Celebrate all your computer accomplishments with our brand new confetti…
 
 **Raycast** · 2022-03-24 · [[Themes/developer-workflow|Developer Workflow]] · [Official source](https://www.raycast.com/changelog/macos-v1/1-31-0) · from [[Releases/Raycast/raycast-2022-03-24-macos-v1-1-31-0-de2d41b4|Raycast macos-v1 1.31.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -81,7 +83,7 @@ type: change
 - [[Changes/Raycast/2022-03-24-memory-set-a-lower-cache-size-for-images-this-may-reduce-the-app-s-memory-footpr|Memory: Set a lower cache size for images]] · Reliability and Performance
 - [[Changes/Raycast/2022-03-24-2-interface-experience-changes-in-raycast-macos-v1-1-31-0|2 Interface Experience changes in Raycast macos-v1 1.31.0]] · Interface Experience
 - [[Changes/Raycast/2022-03-24-rich-extension-metadata|Rich Extension Metadata]] · Apps and Integrations
-- [[Changes/Raycast/2022-03-24-root-search-running-app-activity-indicator-now-respects-dock-s-show-indicator-fo|Root Search: Running app activity indicator now respects Dock’s…]] · Apps and Integrations
+- [[Changes/Raycast/2022-03-24-root-search-running-app-activity-indicator-now-respects-dock-s-show-indicator-fo|Root Search: Running app activity indicator now respects Dock’s…]] · Interface Experience
 - [[Changes/Raycast/2022-03-24-3-other-changes-in-raycast-macos-v1-1-31-0|3 other changes in Raycast macos-v1 1.31.0]] · Other changes
 <!-- chronolog:end -->
 
@@ -95,7 +97,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
+- Earliest classified record in the tracked set (unreviewed): 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

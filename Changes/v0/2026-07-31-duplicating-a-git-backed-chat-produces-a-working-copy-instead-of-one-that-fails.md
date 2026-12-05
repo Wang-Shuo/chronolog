@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 08384746207bb8d29c35dd63968121a1a76f48f1fdb230f04212f88e1fa32e6a
+machine_hash: ffff9e07cfdb4f25c5982b1cc59bc36a66e49d66a12534401cf9672fbda28a2d
 product: v0
 product_name: v0
 record:
@@ -64,6 +64,8 @@ type: change
 # Duplicating a Git-backed chat produces a working copy instead of one that fails to render
 
 **v0** · 2026-07-31 · [[Themes/developer-workflow|Developer Workflow]] · [Official source](https://v0.app/changelog#2026-07-31) · from [[Releases/v0/v0-2026-07-31-2026-07-31-9665255c|Claude Opus 5, direct Figma inspection, and composer prompt history]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -92,7 +94,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
+- Earliest classified record in the tracked set (unreviewed): 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

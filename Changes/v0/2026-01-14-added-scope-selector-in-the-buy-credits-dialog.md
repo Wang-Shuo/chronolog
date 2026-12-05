@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: pricing
-machine_hash: b90e3bd55bdd944fb8dede44b9489bb5e2d70586cd749f4eadda10b968f419e2
+machine_hash: e780a8e58f49b1766d08b712066483c6dfa86291c7b649ed41841eb92450a159
 product: v0
 product_name: v0
 record:
@@ -59,6 +59,8 @@ type: change
 # Added scope selector in the buy credits dialog
 
 **v0** · 2026-01-14 · [[Themes/pricing-model|Pricing Model]] · Pricing · [Official source](https://v0.app/changelog#2026-01-14) · from [[Releases/v0/v0-2026-01-14-2026-01-14-cce49812|Bug fixes and improvements for Jan 14th]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -85,7 +87,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

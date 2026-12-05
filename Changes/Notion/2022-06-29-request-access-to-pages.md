@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 4ecac0ab401c0af4f0d2ecdb86ff5af44be7b1797ae0cfedc5e0760c0698aef3
+machine_hash: aba7796bf43db66d26b8933c7499b1d75160599381c78ede013d4a375cf827ea
 product: notion
 product_name: Notion
 record:
@@ -69,6 +69,8 @@ type: change
 # Request access to pages
 
 **Notion** · 2022-06-29 · [[Themes/safety-privacy|Safety and Privacy]] · Launch · [Official source](https://www.notion.com/releases/2022-06-29) · from [[Releases/Notion/notion-2022-06-29-https-www-notion-com-releases-2022-06-29-e1db44dd|Notion 2.17, now with Synced Databases, status property & more]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -96,7 +98,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

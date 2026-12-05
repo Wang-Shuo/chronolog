@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 4555f0adbd93057696b5c59d20d8131b0d0c2ebf615484f17a908450d700d083
+machine_hash: 8541bc68ffb91d6e400d4124a0ce40369f61ee34d37d56c08efaa6197a4438d1
 product: synthesia
 product_name: Synthesia
 record:
@@ -41,11 +41,10 @@ record:
   title: Replace voice
   type: change
 related_changes:
+- '[[Changes/Descript/2021-10-07-new-and-improved-overdub|New and improved Overdub]]'
 - '[[Changes/Descript/2021-10-07-full-suite-of-audio-effects|Full suite of audio effects]]'
 - '[[Changes/Descript/2021-11-02-2-voice-and-audio-changes-in-version-26-release|2
   Voice and Audio changes in Version 26 Release]]'
-- '[[Changes/Descript/2021-12-07-create-your-own-santa-audiogram-with-his-voice|Create
-  your own Santa Audiogram with his voice]]'
 source_release: '[[Releases/Synthesia/synthesia-2022-02-07-https-www-synthesia-io-updates-replace-voice-cc0da0c2|synthesia-2022-02-07-https-www-synthesia-io-updates-replace-voice-cc0da0c2]]'
 source_type: synthesia_changelog
 theme: voice
@@ -57,6 +56,8 @@ type: change
 # Replace voice
 
 **Synthesia** · 2022-02-07 · [[Themes/voice|Voice and Audio]] · [Official source](https://www.synthesia.io/updates/replace-voice) · from [[Releases/Synthesia/synthesia-2022-02-07-https-www-synthesia-io-updates-replace-voice-cc0da0c2|Replace voice]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -72,14 +73,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Voice and Audio
 
-- Earlier: 2021-12-07 · Descript · [[Changes/Descript/2021-12-07-create-your-own-santa-audiogram-with-his-voice|Create your own Santa Audiogram with his voice]]
+- Earlier: 2021-11-02 · Descript · [[Changes/Descript/2021-11-02-2-voice-and-audio-changes-in-version-26-release|2 Voice and Audio changes in Version 26 Release]]
 - Later: 2022-03-08 · Descript · [[Changes/Descript/2022-03-08-multi-language-transcription|Multi-language transcription]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

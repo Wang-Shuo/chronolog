@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 8739198994ce9b5ef197d3a8722563a04d21782d1f4b64eab5b955e71fab8621
+machine_hash: d9e5730f39b174a84619d1cce89e7cc43a7e5c22a99f423b12ff40e744dca56e
 product: qoder
 product_name: Qoder
 record:
@@ -67,6 +67,8 @@ type: change
 # Fast Models: Faster Responses, Less Waiting
 
 **Qoder** · 2026-10-10 · [[Themes/reliability-performance|Reliability and Performance]] · Launch · [Official source](https://changelog.qoder.com/app#0.4.4) · from [[Releases/Qoder/qoder-2026-10-10-0-4-4-8f99fc4a|Qoder 0.4.4]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -91,7 +93,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

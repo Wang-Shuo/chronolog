@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: dcea981e3494da09de11ce6745b6be5eb4ce3181e06425e21917933728d671bb
+machine_hash: eb2e7e91ac502c686c07359d5704b1e6716fa293ff873fb816bfda747391b930
 product: cursor
 product_name: Cursor
 record:
@@ -62,6 +62,8 @@ type: change
 # New Default Model: We've made Claude 3.5 Sonnet the default model for users
 
 **Cursor** · 2024-07-23 · [[Themes/model-support|Model Support]] · [Official source](https://cursor.com/changelog/0-38-x) · from [[Releases/Cursor/cursor-2024-07-23-0-38-x-https-cursor-com-changelog-0-38-x-e6d087df|Copilot++ Chunked Streaming (beta), Composer improvements]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -88,7 +90,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

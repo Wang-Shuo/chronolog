@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 39554b5db5b7cb7944822ab5e5d1c731524969b0c709fd4215e20d8cd98022e2
+machine_hash: 51f4de49abe5613af24cf915b18dc688c73da44a2b13f5cd9def3ccddcc41f25
 product: opencode
 product_name: OpenCode
 record:
@@ -86,6 +86,8 @@ type: change
 # 12 Mobile and Desktop changes in v1.17.16
 
 **OpenCode** · 2026-07-09 · [[Themes/mobile-desktop|Mobile and Desktop]] · Digest · [Official source](https://opencode.ai/changelog/v1.17.16) · from [[Releases/OpenCode/opencode-2026-07-09-v1-17-16-8c4a42fa|v1.17.16]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -128,13 +130,13 @@ Source: https://opencode.ai/changelog/v1.17.16
 ## Nearby in Mobile and Desktop
 
 - Earlier: 2026-07-09 · OpenCode · [[Changes/OpenCode/2026-07-09-2-mobile-and-desktop-changes-in-v1-17-18-1|2 Mobile and Desktop changes in v1.17.18 + 1]]
-- Later: 2026-07-09 · Wispr Flow · [[Changes/Wispr Flow/2026-07-09-canadian-english-desktop|Canadian English (Desktop)]]
+- Later: 2026-07-09 · Wispr Flow · [[Changes/Wispr Flow/2026-07-09-put-the-flow-bar-wherever-works-best-for-you-desktop|Put the Flow Bar wherever works best for you (Desktop)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

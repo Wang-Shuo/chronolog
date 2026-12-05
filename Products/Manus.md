@@ -15,7 +15,7 @@ coverage:
 created: '2025-05-11'
 date: '2026-09-29'
 description: 'Manus: 35 archived releases and 21 tracked changes.'
-machine_hash: 034170651fadcad7f1d78c70b97ba83a420798e7ad9fab4c32d9e3b27a3aef84
+machine_hash: 74954bf4d31e250b3dcccd87d58b4d9e2f93f9c1e45c54cfcad90d3e5825461c
 modified: '2026-09-29'
 product: manus
 product_name: Manus
@@ -31,9 +31,8 @@ top_themes:
 - safety-privacy
 - image-generation
 - multimodal
-- voice
+- video-generation
 - model-support
-- reliability-performance
 - collaboration
 - account-access
 - apps-integrations
@@ -86,6 +85,7 @@ No reviewed eras assigned yet. The release archive below is chronological.
 - [[Themes/account-access|Account and Access]] · 1 card · ████
 - [[Themes/apps-integrations|Apps and Integrations]] · 1 card · ████
 - [[Themes/collaboration|Collaboration]] · 1 card · ████
+- Other changes · 1 card
 <!-- chronolog:end -->
 
 ## Recent releases
@@ -163,19 +163,19 @@ Acquisition details, how cards are made and known gaps: [[About]].
 
 **2025** · 19 cards
 
-- 2025-12-29 · Agent Mode: [[Changes/Manus/2025-12-29-manus-is-joining-meta-nothing-changes-for-you-same-team-same-product-same-commit|Manus's next step]]
+- 2025-12-29 · Other changes: [[Changes/Manus/2025-12-29-manus-is-joining-meta-nothing-changes-for-you-same-team-same-product-same-commit|Manus's next step]]
 - 2025-12-15 · Agent Mode: [[Changes/Manus/2025-12-15-we-ve-just-released-a-major-upgrade-with-a-new-flagship-agent-manus-1-6-max-plus|Welcome Manus 1.6]]
 - 2025-12-04 · Presentation Creation: [[Changes/Manus/2025-12-04-google-s-nano-banana-pro-is-now-integrated-into-manus-slides-look-for-the-icon-t|Nano Banana Pro Now in Slides]]
 - 2025-11-18 · Apps and Integrations: [[Changes/Manus/2025-11-18-manus-can-now-perform-tasks-directly-in-your-browser-autonomously-it-securely-wo|Introducing Manus Browser Operator]]
 - 2025-11-12 · Safety and Privacy: [[Changes/Manus/2025-11-12-the-moment-you-enable-payments-manus-spins-up-a-temporary-stripe-sandbox-so-you|Start testing payments instantly with Stripe]]
 - 2025-10-16 · Account and Access: [[Changes/Manus/2025-10-16-we-released-manus-1-5-https-manus-im-blog-manus-1-5-release-faster-higher-qualit|Introducing Manus 1.5]]
 - 2025-09-12 · Collaboration: [[Changes/Manus/2025-09-12-collaborate-with-your-team-in-real-time-stay-on-the-latest-version-and-keep-work|Introducing Manus collaboration]]
-- 2025-06-26 · Reliability and Performance: [[Changes/Manus/2025-06-26-we-now-offer-two-specialized-modes-for-all-manus-paid-subscribers-choose-between|Introducing Agent preference]]
+- 2025-06-26 · Agent Mode: [[Changes/Manus/2025-06-26-we-now-offer-two-specialized-modes-for-all-manus-paid-subscribers-choose-between|Introducing Agent preference]]
 - 2025-06-20 · Safety and Privacy: [[Changes/Manus/2025-06-20-open-the-browser-in-a-session-log-in-manually-once-we-encrypt-save-your-login-st|Introducing Manus Cloud Browser]]
 - 2025-06-13 · Automation and Scheduling: [[Changes/Manus/2025-06-13-let-manus-handle-routine-and-repetitive-work-reclaim-your-time-and-elevate-your|Introducing Manus Scheduled Task]]
 - 2025-06-11 · Agent Mode: [[Changes/Manus/2025-06-11-start-free-by-asking-any-question-and-get-instant-answers-need-more-power-one-cl|Introducing Manus FREE Chat Mode!]]
 - 2025-06-09 · Model Support: [[Changes/Manus/2025-06-09-veo3-allows-for-that-extra-visual-finesse-in-comparison-to-our-default-model-the|Veo3 allows for that extra visual finesse in comparison to our default model]]
-- 2025-06-09 · Voice and Audio: [[Changes/Manus/2025-06-09-manus-isn-t-just-where-you-generate-videos-it-s-where-you-craft-cinematic-experi|Manus isn't just where you generate videos — it's where you craft cinematic experiences]]
+- 2025-06-09 · Video Generation: [[Changes/Manus/2025-06-09-manus-isn-t-just-where-you-generate-videos-it-s-where-you-craft-cinematic-experi|Manus isn't just where you generate videos — it's where you craft cinematic experiences]]
 - 2025-06-03 · Multimodal Input: [[Changes/Manus/2025-06-03-manus-transforms-your-prompts-into-complete-stories-structured-sequenced-and-rea|Introducing Manus video generation]]
 - 2025-05-29 · Presentation Creation: [[Changes/Manus/2025-05-29-manus-creates-stunning-structured-presentations-instantly-with-a-single-prompt-m|Introducing Manus slides]]
 - 2025-05-16 · Image Generation: [[Changes/Manus/2025-05-16-manus-doesn-t-just-generate-images-it-understands-your-intent-plans-a-solution-a|Manus image generation]]

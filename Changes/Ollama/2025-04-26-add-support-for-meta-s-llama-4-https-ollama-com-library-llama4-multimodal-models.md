@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: b370d54693935267b3ba6ca73604940ba721a19ba1f47622332e69fdb77b22b7
+machine_hash: dd821589bd9dbcbf5f9fbce0279a288ae466eb20b838f346e6d5318ba7f1228f
 product: ollama
 product_name: Ollama
 record:
@@ -70,6 +70,8 @@ type: change
 # Add support for Meta's [Llama 4](https://ollama.com/library/llama4) multimodal models
 
 **Ollama** · 2025-04-26 · [[Themes/multimodal|Multimodal Input]] · [Official source](https://github.com/ollama/ollama/releases/tag/v0.6.7) · from [[Releases/Ollama/ollama-2025-04-26-v0-6-7-github-214934730-f82e5c91|v0.6.7]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -90,13 +92,13 @@ type: change
 ## Nearby in Multimodal Input
 
 - Earlier: 2025-04-22 · Descript · [[Changes/Descript/2025-04-22-avatars|Avatars]]
-- Later: 2025-05-06 · Descript · [[Changes/Descript/2025-05-06-new-in-home-ai-video-maker|New in Home—AI video maker]]
+- Later: 2025-05-08 · Descript · [[Changes/Descript/2025-05-08-in-order-to-resolve-an-issue-related-to-content-protection-the-screen-recorder-o|In order to resolve an issue related to content protection, the Screen recorder…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

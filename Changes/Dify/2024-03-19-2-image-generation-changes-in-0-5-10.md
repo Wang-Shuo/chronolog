@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: c66b25ec5aaf409f3bb9cfa897d83466e4cf40116cde8034794bb216b690326d
+machine_hash: 8666d144683db0b2cde3edd0ba98b96645f5c9d481768c9d44cfdb0f715de3e3
 product: dify
 product_name: Dify
 record:
@@ -61,6 +61,8 @@ type: change
 # 2 Image Generation changes in 0.5.10
 
 **Dify** · 2024-03-19 · [[Themes/image-generation|Image Generation]] · Digest · [Official source](https://github.com/langgenius/dify/releases/tag/0.5.10) · from [[Releases/Dify/dify-2024-03-19-0-5-10-github-147241291-79cab280|v0.5.10]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -93,7 +95,7 @@ Source: https://github.com/langgenius/dify/releases/tag/0.5.10
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-06-26 · Descript · [[Changes/Descript/2023-06-26-text-to-image-generation|Text-to-image generation]]
+- Earliest classified record in the tracked set (unreviewed): 2023-06-26 · Descript · [[Changes/Descript/2023-06-26-text-to-image-generation|Text-to-image generation]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

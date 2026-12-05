@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 39ced2fba67ff658bb939edeb04ca4eca9183c90ec621979d17941bacdda1e72
+machine_hash: 469f93f334e2ad79c1ec3626e8130d726b09f9f18e1e5dbf9ac495846da255b7
 product: opencode
 product_name: OpenCode
 record:
@@ -62,6 +62,8 @@ type: change
 # 3 Account and Access changes in v1.1.26
 
 **OpenCode** · 2026-01-19 · [[Themes/account-access|Account and Access]] · Digest · [Official source](https://opencode.ai/changelog/v1.1.26) · from [[Releases/OpenCode/opencode-2026-01-19-v1-1-26-f8186a31|v1.1.26]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -80,7 +82,6 @@ Source: https://opencode.ai/changelog/v1.1.26
 ## Also in this release
 
 - [[Changes/OpenCode/2026-01-19-core-add-scheduler-and-cleanup-module|Core Add scheduler and cleanup module]] · Automation and Scheduling
-- [[Changes/OpenCode/2026-01-19-core-use-single-global-event-subscription-and-route-by-session-id-in-acp|Core Use single global event subscription and route by session ID in ACP]] · Pricing Model
 - [[Changes/OpenCode/2026-01-19-16-developer-workflow-changes-in-v1-1-26|16 Developer Workflow changes in v1.1.26]] · Developer Workflow
 - [[Changes/OpenCode/2026-01-19-4-model-support-changes-in-v1-1-26|4 Model Support changes in v1.1.26]] · Model Support
 - [[Changes/OpenCode/2026-01-19-50-mobile-and-desktop-changes-in-v1-1-26|50 Mobile and Desktop changes in v1.1.26]] · Mobile and Desktop
@@ -89,6 +90,7 @@ Source: https://opencode.ai/changelog/v1.1.26
 - [[Changes/OpenCode/2026-01-19-core-restore-persisted-model-and-agent-when-loading-acp-session|Core Restore persisted model and agent when loading ACP session]] · Agent Mode
 - [[Changes/OpenCode/2026-01-19-extensions-add-use-github-token-to-example|Extensions Add use_github_token to example]] · Apps and Integrations
 - [[Changes/OpenCode/2026-01-19-2-interface-experience-changes-in-v1-1-26|2 Interface Experience changes in v1.1.26]] · Interface Experience
+- [[Changes/OpenCode/2026-01-19-core-use-single-global-event-subscription-and-route-by-session-id-in-acp|Core Use single global event subscription and route by session ID in ACP]] · Other changes
 - [[Changes/OpenCode/2026-01-19-21-other-changes-in-v1-1-26|21 other changes in v1.1.26]] · Other changes
 <!-- chronolog:end -->
 
@@ -102,7 +104,7 @@ Source: https://opencode.ai/changelog/v1.1.26
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

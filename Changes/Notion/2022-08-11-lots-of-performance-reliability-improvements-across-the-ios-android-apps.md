@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 8e1933abc0b9d517b292eb3b12dc7a3e1dca6f64c231c6edf0d07622bdd30335
+machine_hash: 75f61005658d58103aba6cd599cf8022a63c4d9d28490241a29eefa9b28dd6db
 product: notion
 product_name: Notion
 record:
@@ -42,12 +42,11 @@ record:
   title: Lots of performance & reliability improvements across the iOS & Android apps
   type: change
 related_changes:
-- '[[Changes/Notion/2022-04-14-large-databases-load-2-5-faster|Large databases load
-  2.5× faster]]'
-- '[[Changes/Raycast/2022-05-18-various-optimizations-that-should-improve-the-app-s-cold-start-time-reduce-the-a|Various
-  optimizations that should improve the app’s cold start time, reduce…]]'
+- '[[Changes/Raycast/2022-05-04-raycast-for-teams-beta|Raycast for Teams (Beta)]]'
 - '[[Changes/Raycast/2022-06-29-you-can-now-opt-in-to-create-a-quicklink-even-faster-as-we-automatically-fill-th|Opt-in
   to create a Quicklink even faster as we automatically fill the form based…]]'
+- '[[Changes/Notion/2022-08-11-improved-reliability-of-sign-in-with-apple-on-ios|Improved
+  reliability of Sign in with Apple on iOS]]'
 source_release: '[[Releases/Notion/notion-2022-08-11-https-www-notion-com-releases-2022-08-11-ccc8ec72|notion-2022-08-11-https-www-notion-com-releases-2022-08-11-ccc8ec72]]'
 source_type: notion_changelog
 theme: reliability-performance
@@ -59,6 +58,8 @@ type: change
 # Lots of performance & reliability improvements across the iOS & Android apps
 
 **Notion** · 2022-08-11 · [[Themes/reliability-performance|Reliability and Performance]] · [Official source](https://www.notion.com/releases/2022-08-11) · from [[Releases/Notion/notion-2022-08-11-https-www-notion-com-releases-2022-08-11-ccc8ec72|Comment reactions, progress bars & more]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -71,7 +72,7 @@ type: change
 ## Also in this release
 
 - [[Changes/Notion/2022-08-11-1-page-limit-for-database-relations|1-page limit for database relations]] · Collaboration
-- [[Changes/Notion/2022-08-11-improved-reliability-of-sign-in-with-apple-on-ios|Improved reliability of Sign in with Apple on iOS]] · Account and Access
+- [[Changes/Notion/2022-08-11-improved-reliability-of-sign-in-with-apple-on-ios|Improved reliability of Sign in with Apple on iOS]] · Reliability and Performance
 - [[Changes/Notion/2022-08-11-align-images-and-other-embedded-content|Align images and other embedded content]] · Interface Experience
 - [[Changes/Notion/2022-08-11-show-numbers-formulas-as-progress-bars|Show numbers & formulas as progress bars]] · Editor Experience
 - [[Changes/Notion/2022-08-11-new-icon-set-for-pages-callouts|New icon set for pages & callouts]] · Editor Experience
@@ -90,7 +91,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

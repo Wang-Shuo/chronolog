@@ -1,31 +1,21 @@
 ---
 card_id: anythingllm-2025-10-09-ad4fc7
 date: '2025-10-09'
-description: 'AnythingLLM · 2025-10-09 · Agent Mode: 10 changes in AnythingLLM v1.9.0
-  — When anythingllm first launched, the word "agent" was not in the vocabulary of
-  the…'
-diffusion:
-  first_in_tracked: '[[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents,
-    new docs]]'
-  inference: No adoption, equivalence, or causation claim.
-  lag_days: 826
-  relation: same-theme-chronology
-  role: later-observed
-  scope: tracked-products-only
-  theme: agent-mode
-  tracked_products_count: 45
+description: 'AnythingLLM · 2025-10-09 · Other changes: 10 changes in AnythingLLM
+  v1.9.0 — When anythingllm first launched, the word "agent" was not in the vocabulary
+  of the…'
 evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 82e9fa2554ded088c9706594bdf24f65ca009bf8e1f5b137531591f480043758
+machine_hash: 4edab46d8a286d55396848ea61c108a1d471488bb0c8e533a05dd1d990f71870
 product: anythingllm
 product_name: AnythingLLM
 record:
   card_id: anythingllm-2025-10-09-ad4fc7
   comparison: ''
   date: '2025-10-09'
-  description: 'AnythingLLM — AnythingLLM v1.9.0: 10 Agent Mode changes'
+  description: 'AnythingLLM — AnythingLLM v1.9.0: 10 other changes'
   evidence:
   - quote: When anythingllm first launched, the word "agent" was not in the vocabulary
       of the LLM world. Agents are quickly becoming the standard for building AI applications
@@ -62,25 +52,22 @@ record:
   slug: 10-agent-mode-changes-in-v1-9-0
   source_release: anythingllm-2025-10-09-v1-9-0-github-253490461-30425365
   source_type: github_releases
-  theme: agent-mode
-  title: 10 Agent Mode changes in v1.9.0
+  theme: uncategorized
+  theme_resolution: semantic-boundary-review-v1
+  theme_review_reason: semantic boundary requires source-context review
+  title: 10 other changes in v1.9.0
   type: change
-related_changes:
-- '[[Changes/ElevenLabs/2025-10-07-agents-platform-f78196|Agents Platform]]'
-- '[[Changes/ElevenLabs/2025-10-07-websocket-events|WebSocket Events]]'
-- '[[Changes/Gemini CLI/2025-10-07-2-agent-mode-changes-in-v0-8-0|2 Agent Mode changes
-  in v0.8.0]]'
 source_release: '[[Releases/AnythingLLM/anythingllm-2025-10-09-v1-9-0-github-253490461-30425365|anythingllm-2025-10-09-v1-9-0-github-253490461-30425365]]'
 source_type: github_releases
-theme: agent-mode
-title: 10 Agent Mode changes in v1.9.0
+theme: uncategorized
+title: 10 other changes in v1.9.0
 type: change
 ---
 
 <!-- chronolog:begin region="header" -->
-# 10 Agent Mode changes in v1.9.0
+# 10 other changes in v1.9.0
 
-**AnythingLLM** · 2025-10-09 · [[Themes/agent-mode|Agent Mode]] · Digest · [Official source](https://github.com/Mintplex-Labs/anything-llm/releases/tag/v1.9.0) · from [[Releases/AnythingLLM/anythingllm-2025-10-09-v1-9-0-github-253490461-30425365|AnythingLLM v1.9.0]]
+**AnythingLLM** · 2025-10-09 · Other changes · Digest · [Official source](https://github.com/Mintplex-Labs/anything-llm/releases/tag/v1.9.0) · from [[Releases/AnythingLLM/anythingllm-2025-10-09-v1-9-0-github-253490461-30425365|AnythingLLM v1.9.0]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -113,7 +100,6 @@ Source: https://github.com/Mintplex-Labs/anything-llm/releases/tag/v1.9.0
 ## Also in this release
 
 - [[Changes/AnythingLLM/2025-10-09-2-files-and-data-changes-in-v1-9-0|2 Files and Data changes in v1.9.0]] · Files and Data
-- [[Changes/AnythingLLM/2025-10-09-video-src-https-github-com-user-attachments-assets-fbbfab37-e1b0-442b-b7d4-277aa|video…]] · Multimodal Input
 - [[Changes/AnythingLLM/2025-10-09-agent-system-prompt-passthrough-user-context-awareness|Agent system prompt passthrough + user context awareness]] · Context Window
 - [[Changes/AnythingLLM/2025-10-09-2-apps-and-integrations-changes-in-v1-9-0|2 Apps and Integrations changes in v1.9.0]] · Apps and Integrations
 - [[Changes/AnythingLLM/2025-10-09-add-support-for-simple-sso-no-login-redirect-config-setting-by-timothycarambat-i|Add support for SIMPLE_SSO_NO_LOGIN_REDIRECT config setting]] · Account and Access
@@ -122,16 +108,11 @@ Source: https://github.com/Mintplex-Labs/anything-llm/releases/tag/v1.9.0
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Agent Mode
 
-- Earlier: 2025-10-07 · Gemini CLI · [[Changes/Gemini CLI/2025-10-07-2-agent-mode-changes-in-v0-8-0|2 Agent Mode changes in v0.8.0]]
-- Later: 2025-10-10 · Replit · [[Changes/Replit/2025-10-10-webview-logging-experience|Webview logging experience]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
-## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

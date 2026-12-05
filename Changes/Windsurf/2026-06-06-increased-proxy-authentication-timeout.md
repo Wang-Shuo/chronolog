@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: d2e7ee4a79c23fa59f267a3e3464525b925e6b669030e0263ed4b6419fe5ffea
+machine_hash: 9f427d18414bf7beb082f43593d2c7622bd09920c19e3318bb0ef72bfe5d4ddb
 product: windsurf
 product_name: Windsurf
 record:
@@ -41,12 +41,12 @@ record:
   title: Increased proxy authentication timeout
   type: change
 related_changes:
-- '[[Changes/Kimi Code/2026-06-02-clarify-kimi-platform-api-key-login-labels-and-prompt-details|Clarify
-  Kimi Platform API key login labels and prompt details]]'
 - '[[Changes/Kimi Code/2026-06-04-keep-managed-oauth-credentials-scoped-to-their-configured-authentication-and-api|Keep
   managed OAuth credentials scoped to their configured authentication and API endpoints]]'
 - '[[Changes/GitHub Copilot CLI/2026-06-05-mcp-oauth-re-authentication-no-longer-fails-with-an-address-in-use-error-when-a|MCP
   OAuth re-authentication no longer fails with an address-in-use error…]]'
+- '[[Changes/Replit/2026-06-05-build-data-apps-on-microsoft-fabric|Build data apps
+  on Microsoft Fabric]]'
 source_release: '[[Releases/Windsurf/windsurf-2026-06-06-v3-0-28-9d5b371b|windsurf-2026-06-06-v3-0-28-9d5b371b]]'
 source_type: windsurf_changelog
 theme: account-access
@@ -58,6 +58,8 @@ type: change
 # Increased proxy authentication timeout
 
 **Windsurf** · 2026-06-06 · [[Themes/account-access|Account and Access]] · [Official source](https://docs.devin.ai/desktop/changelog#v3-0-28) · from [[Releases/Windsurf/windsurf-2026-06-06-v3-0-28-9d5b371b|v3.0.28]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -77,14 +79,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Account and Access
 
-- Earlier: 2026-06-05 · GitHub Copilot CLI · [[Changes/GitHub Copilot CLI/2026-06-05-mcp-oauth-re-authentication-no-longer-fails-with-an-address-in-use-error-when-a|MCP OAuth re-authentication no longer fails with an address-in-use error…]]
+- Earlier: 2026-06-05 · Replit · [[Changes/Replit/2026-06-05-build-data-apps-on-microsoft-fabric|Build data apps on Microsoft Fabric]]
 - Later: 2026-06-08 · Claude Code · [[Changes/Claude Code/2026-06-08-improved-the-error-message-shown-when-your-organization-has-disabled-api-key-aut|Improved the error message shown when your organization has disabled API key…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

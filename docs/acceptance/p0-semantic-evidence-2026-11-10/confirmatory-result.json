@@ -1,0 +1,910 @@
+{
+  "total": 90,
+  "correct": 28,
+  "accuracy": 0.3111111111111111,
+  "target": 0.9,
+  "target_met": false,
+  "scope": "Equal-product, earlier/later ordinary-card sample; not corpus-weighted accuracy, not human signoff, and not accuracy of a subsequently corrected sample. Predictions and source-code hashes were frozen before labels.",
+  "cases": [
+    {
+      "index": 0,
+      "card_id": "aider-2023-06-07-5011c5",
+      "product": "aider",
+      "period": "earlier",
+      "prediction": "model-support",
+      "expected": "model-support",
+      "correct": true,
+      "title": "Added support for `gpt-3.5-turbo` and `gpt-4-32k`"
+    },
+    {
+      "index": 1,
+      "card_id": "aider-2024-11-13-2eba8a",
+      "product": "aider",
+      "period": "later",
+      "prediction": "model-support",
+      "expected": "search-browsing",
+      "correct": false,
+      "title": "`/web` command just adds the page to the chat, without triggering an LLM response"
+    },
+    {
+      "index": 2,
+      "card_id": "anythingllm-2025-01-29-0cd35d",
+      "product": "anythingllm",
+      "period": "earlier",
+      "prediction": "apps-integrations",
+      "expected": "developer-workflow",
+      "correct": false,
+      "title": "breakout latex plugin for delims"
+    },
+    {
+      "index": 3,
+      "card_id": "anythingllm-2025-10-09-6df6a5",
+      "product": "anythingllm",
+      "period": "later",
+      "prediction": "multimodal",
+      "expected": "skip",
+      "correct": false,
+      "title": "<video…"
+    },
+    {
+      "index": 4,
+      "card_id": "chatgpt-2025-03-27-800de1",
+      "product": "chatgpt",
+      "period": "earlier",
+      "prediction": "model-support",
+      "expected": "model-support",
+      "correct": true,
+      "title": "“Fuzzy” improvements"
+    },
+    {
+      "index": 5,
+      "card_id": "chatgpt-2026-03-17-acdeda",
+      "product": "chatgpt",
+      "period": "later",
+      "prediction": "model-support",
+      "expected": "model-support",
+      "correct": true,
+      "title": "Thinking – deeper reasoning for more complex tasks"
+    },
+    {
+      "index": 6,
+      "card_id": "claude-2025-09-29-0bd39b",
+      "product": "claude",
+      "period": "earlier",
+      "prediction": "mobile-desktop",
+      "expected": "file-data",
+      "correct": false,
+      "title": "Creating and editing files with Claude for Pro plans and mobile"
+    },
+    {
+      "index": 7,
+      "card_id": "claude-2026-07-07-ef39fb",
+      "product": "claude",
+      "period": "later",
+      "prediction": "automation-scheduling",
+      "expected": "agent-mode",
+      "correct": false,
+      "title": "Claude Cowork on web and mobile"
+    },
+    {
+      "index": 8,
+      "card_id": "claude-code-2026-04-04-a16052",
+      "product": "claude-code",
+      "period": "earlier",
+      "prediction": "account-access",
+      "expected": "account-access",
+      "correct": true,
+      "title": "Added interactive Bedrock setup wizard accessible from the login screen…"
+    },
+    {
+      "index": 9,
+      "card_id": "claude-code-2026-09-23-b4f28b",
+      "product": "claude-code",
+      "period": "later",
+      "prediction": "search-browsing",
+      "expected": "reliability-performance",
+      "correct": false,
+      "title": "Improved `/deep-research` reliability on long research briefs by removing unused…"
+    },
+    {
+      "index": 10,
+      "card_id": "cline-2024-08-11-6921d8",
+      "product": "cline",
+      "period": "earlier",
+      "prediction": "memory",
+      "expected": "memory",
+      "correct": true,
+      "title": "Adds option to add custom instructions to the end of the system prompt"
+    },
+    {
+      "index": 11,
+      "card_id": "cline-2025-11-07-2f67c4",
+      "product": "cline",
+      "period": "later",
+      "prediction": "collaboration",
+      "expected": "uncategorized",
+      "correct": false,
+      "title": "Share provider information"
+    },
+    {
+      "index": 12,
+      "card_id": "codex-cli-2026-01-16-07217c",
+      "product": "codex-cli",
+      "period": "earlier",
+      "prediction": "apps-integrations",
+      "expected": "apps-integrations",
+      "correct": true,
+      "title": "Accepting an MCP elicitation now sends an empty JSON payload instead of null…"
+    },
+    {
+      "index": 13,
+      "card_id": "codex-cli-2026-05-20-78b5f5",
+      "product": "codex-cli",
+      "period": "later",
+      "prediction": "model-support",
+      "expected": "uncategorized",
+      "correct": false,
+      "title": "#23069 multiagent: trim model-visible description, cap to 5 models @sayan-oai"
+    },
+    {
+      "index": 14,
+      "card_id": "cursor-2025-07-03-4a34b1",
+      "product": "cursor",
+      "period": "earlier",
+      "prediction": "agent-mode",
+      "expected": "interface-experience",
+      "correct": false,
+      "title": "Queued messages"
+    },
+    {
+      "index": 15,
+      "card_id": "cursor-2026-01-22-4b8c32",
+      "product": "cursor",
+      "period": "later",
+      "prediction": "mobile-desktop",
+      "expected": "interface-experience",
+      "correct": false,
+      "title": "Windows notifications now have accept/reject buttons like MacOS"
+    },
+    {
+      "index": 16,
+      "card_id": "deepseek-api-2024-09-05-4a7ffc",
+      "product": "deepseek-api",
+      "period": "earlier",
+      "prediction": "model-support",
+      "expected": "model-support",
+      "correct": true,
+      "title": "deepseek-coder & deepseek-chat Upgraded to DeepSeek V2.5 Model"
+    },
+    {
+      "index": 17,
+      "card_id": "deepseek-api-2026-09-10-efa903",
+      "product": "deepseek-api",
+      "period": "later",
+      "prediction": "multimodal",
+      "expected": "model-support",
+      "correct": false,
+      "title": "DeepSeek-V4.1-Flash Release"
+    },
+    {
+      "index": 18,
+      "card_id": "descript-2023-01-23-6e8d43",
+      "product": "descript",
+      "period": "earlier",
+      "prediction": "voice",
+      "expected": "interface-experience",
+      "correct": false,
+      "title": "Moved how you enable audio-only multitrack recording"
+    },
+    {
+      "index": 19,
+      "card_id": "descript-2025-08-14-a54d70",
+      "product": "descript",
+      "period": "later",
+      "prediction": "video-generation",
+      "expected": "video-generation",
+      "correct": true,
+      "title": "Introducing Image-to-Avatar Customization"
+    },
+    {
+      "index": 20,
+      "card_id": "devin-2026-04-17-cfd06c",
+      "product": "devin",
+      "period": "earlier",
+      "prediction": "context-window",
+      "expected": "interface-experience",
+      "correct": false,
+      "title": "This release also includes a range of smaller fixes and polish"
+    },
+    {
+      "index": 21,
+      "card_id": "devin-2026-08-28-33003c",
+      "product": "devin",
+      "period": "later",
+      "prediction": "safety-privacy",
+      "expected": "enterprise-admin",
+      "correct": false,
+      "title": "New Org Permission: Manage Personal Automations"
+    },
+    {
+      "index": 22,
+      "card_id": "dify-2024-10-23-a9bd9e",
+      "product": "dify",
+      "period": "earlier",
+      "prediction": "safety-privacy",
+      "expected": "safety-privacy",
+      "correct": true,
+      "title": "nltk security issue and upgrade unstructured"
+    },
+    {
+      "index": 23,
+      "card_id": "dify-2024-12-03-2b68bd",
+      "product": "dify",
+      "period": "later",
+      "prediction": "apps-integrations",
+      "expected": "apps-integrations",
+      "correct": true,
+      "title": "Use `github.com` links directly for DSLs instead of relying on `raw.githubusercontent.com`"
+    },
+    {
+      "index": 24,
+      "card_id": "elevenlabs-2025-12-15-9526fd",
+      "product": "elevenlabs",
+      "period": "earlier",
+      "prediction": "agent-mode",
+      "expected": "uncategorized",
+      "correct": false,
+      "title": "Agents Platform"
+    },
+    {
+      "index": 25,
+      "card_id": "elevenlabs-2026-08-31-bde500",
+      "product": "elevenlabs",
+      "period": "later",
+      "prediction": "mobile-desktop",
+      "expected": "apps-integrations",
+      "correct": false,
+      "title": "Android SDK"
+    },
+    {
+      "index": 26,
+      "card_id": "gamma-2025-04-22-b3459e",
+      "product": "gamma",
+      "period": "earlier",
+      "prediction": "interface-experience",
+      "expected": "skip",
+      "correct": false,
+      "title": "Just right-click from the filmstrip or tap the ... menu on a card and choose…"
+    },
+    {
+      "index": 27,
+      "card_id": "gamma-2026-05-29-f53fdf",
+      "product": "gamma",
+      "period": "later",
+      "prediction": "apps-integrations",
+      "expected": "apps-integrations",
+      "correct": true,
+      "title": "Claude and ChatGPT connectors just got smarter"
+    },
+    {
+      "index": 28,
+      "card_id": "gemini-2024-08-28-d16cf0",
+      "product": "gemini",
+      "period": "earlier",
+      "prediction": "automation-scheduling",
+      "expected": "memory",
+      "correct": false,
+      "title": "Gemini Advanced and Gemini for Google Workspace add-on priority access"
+    },
+    {
+      "index": 29,
+      "card_id": "gemini-2025-08-06-fb7659",
+      "product": "gemini",
+      "period": "later",
+      "prediction": "reliability-performance",
+      "expected": "learning-tools",
+      "correct": false,
+      "title": "Understand Complex Topics Faster with Integrated Visuals and YouTube videos"
+    },
+    {
+      "index": 30,
+      "card_id": "gemini-cli-2025-09-04-93a7c5",
+      "product": "gemini-cli",
+      "period": "earlier",
+      "prediction": "accessibility-localization",
+      "expected": "accessibility-localization",
+      "correct": true,
+      "title": "Introduce initial screen reader mode handling and flag"
+    },
+    {
+      "index": 31,
+      "card_id": "gemini-cli-2026-05-27-bee581",
+      "product": "gemini-cli",
+      "period": "later",
+      "prediction": "model-support",
+      "expected": "developer-workflow",
+      "correct": false,
+      "title": "refactor: decouple auto model description and configuration from releaseChannel"
+    },
+    {
+      "index": 32,
+      "card_id": "github-copilot-cli-2026-03-05-295cec",
+      "product": "github-copilot-cli",
+      "period": "earlier",
+      "prediction": "context-window",
+      "expected": "developer-workflow",
+      "correct": false,
+      "title": "Session usage metrics (requests, tokens, code changes) are now persisted…"
+    },
+    {
+      "index": 33,
+      "card_id": "github-copilot-cli-2026-09-22-39fcd9",
+      "product": "github-copilot-cli",
+      "period": "later",
+      "prediction": "editor-experience",
+      "expected": "interface-experience",
+      "correct": false,
+      "title": "In the Sessions tab, rows you can dismiss now take x then x again to confirm"
+    },
+    {
+      "index": 34,
+      "card_id": "google-antigravity-2026-07-13-a12e75",
+      "product": "google-antigravity",
+      "period": "earlier",
+      "prediction": "reliability-performance",
+      "expected": "interface-experience",
+      "correct": false,
+      "title": "Queued messages, plain text files support, and stability improvements"
+    },
+    {
+      "index": 35,
+      "card_id": "google-antigravity-2026-10-22-0422e9",
+      "product": "google-antigravity",
+      "period": "later",
+      "prediction": "interface-experience",
+      "expected": "interface-experience",
+      "correct": true,
+      "title": "The more-actions menu on conversations in the sidebar now includes Pin and Archive…"
+    },
+    {
+      "index": 36,
+      "card_id": "granola-2025-07-28-6e39cd",
+      "product": "granola",
+      "period": "earlier",
+      "prediction": "automation-scheduling",
+      "expected": "apps-integrations",
+      "correct": false,
+      "title": "Your meeting notes, now connected with 8,000+ apps"
+    },
+    {
+      "index": 37,
+      "card_id": "granola-2026-04-21-85a040",
+      "product": "granola",
+      "period": "later",
+      "prediction": "reliability-performance",
+      "expected": "agent-mode",
+      "correct": false,
+      "title": "Granola Chat just got smarter"
+    },
+    {
+      "index": 38,
+      "card_id": "heygen-2026-06-02-54f0b3",
+      "product": "heygen",
+      "period": "earlier",
+      "prediction": "enterprise-admin",
+      "expected": "skip",
+      "correct": false,
+      "title": "Workspace controls"
+    },
+    {
+      "index": 39,
+      "card_id": "heygen-2026-08-20-0f97ef",
+      "product": "heygen",
+      "period": "later",
+      "prediction": "editor-experience",
+      "expected": "video-generation",
+      "correct": false,
+      "title": "Your avatar doesn't have to be stuck with the day you recorded it"
+    },
+    {
+      "index": 40,
+      "card_id": "kimi-code-2026-06-18-023248",
+      "product": "kimi-code",
+      "period": "earlier",
+      "prediction": "account-access",
+      "expected": "interface-experience",
+      "correct": false,
+      "title": "Redesign the web OAuth login dialog so the order of steps is unambiguous"
+    },
+    {
+      "index": 41,
+      "card_id": "kimi-code-2026-08-27-79c7d9",
+      "product": "kimi-code",
+      "period": "later",
+      "prediction": "mobile-desktop",
+      "expected": "interface-experience",
+      "correct": false,
+      "title": "web: Improve mobile UI styling"
+    },
+    {
+      "index": 42,
+      "card_id": "krea-2026-06-04-531b29",
+      "product": "krea",
+      "period": "earlier",
+      "prediction": "reliability-performance",
+      "expected": "model-support",
+      "correct": false,
+      "title": "Introducing Krea 2 Turbo"
+    },
+    {
+      "index": 43,
+      "card_id": "krea-2026-10-24-58a559",
+      "product": "krea",
+      "period": "later",
+      "prediction": "multimodal",
+      "expected": "reliability-performance",
+      "correct": false,
+      "title": "Video upscale picks up where you left off"
+    },
+    {
+      "index": 44,
+      "card_id": "lm-studio-2025-04-24-135323",
+      "product": "lm-studio",
+      "period": "earlier",
+      "prediction": "interface-experience",
+      "expected": "interface-experience",
+      "correct": true,
+      "title": "Slimmer app sidebar"
+    },
+    {
+      "index": 45,
+      "card_id": "lm-studio-2026-01-28-b2cdc8",
+      "product": "lm-studio",
+      "period": "later",
+      "prediction": "uncategorized",
+      "expected": "interface-experience",
+      "correct": false,
+      "title": "Introducing 🔧 Developer Mode"
+    },
+    {
+      "index": 46,
+      "card_id": "lovable-2026-06-23-5dbfeb",
+      "product": "lovable",
+      "period": "earlier",
+      "prediction": "apps-integrations",
+      "expected": "enterprise-admin",
+      "correct": false,
+      "title": "Set up Okta SSO and SCIM from the Okta app catalog"
+    },
+    {
+      "index": 47,
+      "card_id": "lovable-2026-08-17-af59fe",
+      "product": "lovable",
+      "period": "later",
+      "prediction": "mobile-desktop",
+      "expected": "interface-experience",
+      "correct": false,
+      "title": "Copy a project link in the mobile and desktop apps"
+    },
+    {
+      "index": 48,
+      "card_id": "manus-2025-06-09-b56c6e",
+      "product": "manus",
+      "period": "earlier",
+      "prediction": "voice",
+      "expected": "video-generation",
+      "correct": false,
+      "title": "Manus isn't just where you generate videos — it's where you craft cinematic experiences"
+    },
+    {
+      "index": 49,
+      "card_id": "manus-2025-12-29-dfc79e",
+      "product": "manus",
+      "period": "later",
+      "prediction": "agent-mode",
+      "expected": "uncategorized",
+      "correct": false,
+      "title": "Manus's next step"
+    },
+    {
+      "index": 50,
+      "card_id": "microsoft-365-copilot-2026-02-24-c0a794",
+      "product": "microsoft-365-copilot",
+      "period": "earlier",
+      "prediction": "apps-integrations",
+      "expected": "apps-integrations",
+      "correct": true,
+      "title": "Connect Copilot with Jira Data Center to manage engineering tasks…"
+    },
+    {
+      "index": 51,
+      "card_id": "microsoft-365-copilot-2026-08-25-c8833b",
+      "product": "microsoft-365-copilot",
+      "period": "later",
+      "prediction": "search-browsing",
+      "expected": "apps-integrations",
+      "correct": false,
+      "title": "Open Outlook emails within Copilot Chat [Windows, Mac, Web] (Microsoft 365 Copilot)"
+    },
+    {
+      "index": 52,
+      "card_id": "midjourney-2025-06-17-b054ba",
+      "product": "midjourney",
+      "period": "earlier",
+      "prediction": "interface-experience",
+      "expected": "skip",
+      "correct": false,
+      "title": "If you wanna switch back to V6.1 go under the web settings on your prompt bar…"
+    },
+    {
+      "index": 53,
+      "card_id": "midjourney-2026-07-23-1c6725",
+      "product": "midjourney",
+      "period": "later",
+      "prediction": "collaboration",
+      "expected": "uncategorized",
+      "correct": false,
+      "title": "Midjourney’s First Acquisition"
+    },
+    {
+      "index": 54,
+      "card_id": "notion-2022-02-15-67da30",
+      "product": "notion",
+      "period": "earlier",
+      "prediction": "interface-experience",
+      "expected": "interface-experience",
+      "correct": true,
+      "title": "Now you can copy links to multiple pages or blocks simultaneously"
+    },
+    {
+      "index": 55,
+      "card_id": "notion-2026-07-01-3fdd2f",
+      "product": "notion",
+      "period": "later",
+      "prediction": "model-support",
+      "expected": "model-support",
+      "correct": true,
+      "title": "More models, without the lock-in"
+    },
+    {
+      "index": 56,
+      "card_id": "ollama-2023-11-30-6911ab",
+      "product": "ollama",
+      "period": "earlier",
+      "prediction": "context-window",
+      "expected": "skip",
+      "correct": false,
+      "title": "Set the context size to 16K: `/set parameter num_ctx 16384`"
+    },
+    {
+      "index": 57,
+      "card_id": "ollama-2026-06-25-21c644",
+      "product": "ollama",
+      "period": "later",
+      "prediction": "file-data",
+      "expected": "skip",
+      "correct": false,
+      "title": "docs: document max think level"
+    },
+    {
+      "index": 58,
+      "card_id": "open-webui-2024-12-25-da625a",
+      "product": "open-webui",
+      "period": "earlier",
+      "prediction": "interface-experience",
+      "expected": "multimodal",
+      "correct": false,
+      "title": "**📸 Quick Screen Capture Button**"
+    },
+    {
+      "index": 59,
+      "card_id": "open-webui-2025-05-10-cc8db0",
+      "product": "open-webui",
+      "period": "later",
+      "prediction": "apps-integrations",
+      "expected": "apps-integrations",
+      "correct": true,
+      "title": "🤖 **External Reranker Integration Functionality Restored**"
+    },
+    {
+      "index": 60,
+      "card_id": "openclaw-2026-09-19-89025e",
+      "product": "openclaw",
+      "period": "earlier",
+      "prediction": "apps-integrations",
+      "expected": "multimodal",
+      "correct": false,
+      "title": "Ask /btw side questions about photos attached to the current message when using…"
+    },
+    {
+      "index": 61,
+      "card_id": "openclaw-2026-10-16-c08e5c",
+      "product": "openclaw",
+      "period": "later",
+      "prediction": "apps-integrations",
+      "expected": "reliability-performance",
+      "correct": false,
+      "title": "Maintenance warnings"
+    },
+    {
+      "index": 62,
+      "card_id": "opencode-2026-04-15-ddca31",
+      "product": "opencode",
+      "period": "earlier",
+      "prediction": "uncategorized",
+      "expected": "reliability-performance",
+      "correct": false,
+      "title": "Core Fixed OTEL header parsing when a header value contains ="
+    },
+    {
+      "index": 63,
+      "card_id": "opencode-2026-10-15-958448",
+      "product": "opencode",
+      "period": "later",
+      "prediction": "collaboration",
+      "expected": "collaboration",
+      "correct": true,
+      "title": "Session sharing has been discontinued"
+    },
+    {
+      "index": 64,
+      "card_id": "openhands-2025-09-09-0ece91",
+      "product": "openhands",
+      "period": "earlier",
+      "prediction": "uncategorized",
+      "expected": "agent-mode",
+      "correct": false,
+      "title": "Added new microagent management feature"
+    },
+    {
+      "index": 65,
+      "card_id": "openhands-2026-08-05-c0fa43",
+      "product": "openhands",
+      "period": "later",
+      "prediction": "editor-experience",
+      "expected": "developer-workflow",
+      "correct": false,
+      "title": "chore(deps): bump monaco-editor from 0.55.1 to 0.56.0 in the monaco group across 1…"
+    },
+    {
+      "index": 66,
+      "card_id": "qoder-2026-08-27-088d53",
+      "product": "qoder",
+      "period": "earlier",
+      "prediction": "agent-mode",
+      "expected": "skip",
+      "correct": false,
+      "title": "As Coding becomes a universal capability, a coding agent gives anyone the power…"
+    },
+    {
+      "index": 67,
+      "card_id": "qoder-2026-11-06-06d0fc",
+      "product": "qoder",
+      "period": "later",
+      "prediction": "pricing-model",
+      "expected": "pricing-model",
+      "correct": true,
+      "title": "**Credits confirmation**: Clicking “Continue” in supported quota notices explicitly…"
+    },
+    {
+      "index": 68,
+      "card_id": "raycast-2022-11-23-a2524d",
+      "product": "raycast",
+      "period": "earlier",
+      "prediction": "editor-experience",
+      "expected": "interface-experience",
+      "correct": false,
+      "title": "Export Settings & Data"
+    },
+    {
+      "index": 69,
+      "card_id": "raycast-2026-08-25-ea772d",
+      "product": "raycast",
+      "period": "later",
+      "prediction": "voice",
+      "expected": "pricing-model",
+      "correct": false,
+      "title": "During the beta, all of our Pro features were available for free while we tested…"
+    },
+    {
+      "index": 70,
+      "card_id": "recraft-2025-04-15-caf42f",
+      "product": "recraft",
+      "period": "earlier",
+      "prediction": "pricing-model",
+      "expected": "pricing-model",
+      "correct": true,
+      "title": "With a Teams subscription, teams will receive"
+    },
+    {
+      "index": 71,
+      "card_id": "recraft-2026-11-05-88c261",
+      "product": "recraft",
+      "period": "later",
+      "prediction": "file-data",
+      "expected": "image-generation",
+      "correct": false,
+      "title": "Generate at 1K or 2K, then edit, upscale, or vectorize right on your project canvas"
+    },
+    {
+      "index": 72,
+      "card_id": "replit-2025-05-16-1c507c",
+      "product": "replit",
+      "period": "earlier",
+      "prediction": "collaboration",
+      "expected": "collaboration",
+      "correct": true,
+      "title": "Viewer seats for Replit Teams"
+    },
+    {
+      "index": 73,
+      "card_id": "replit-2026-05-29-2ef8a2",
+      "product": "replit",
+      "period": "later",
+      "prediction": "enterprise-admin",
+      "expected": "skip",
+      "correct": false,
+      "title": "Teams and Enterprise"
+    },
+    {
+      "index": 74,
+      "card_id": "runway-2024-09-27-61e158",
+      "product": "runway",
+      "period": "earlier",
+      "prediction": "reliability-performance",
+      "expected": "video-generation",
+      "correct": false,
+      "title": "Generative Video time editing"
+    },
+    {
+      "index": 75,
+      "card_id": "runway-2026-08-03-daa095",
+      "product": "runway",
+      "period": "later",
+      "prediction": "model-support",
+      "expected": "model-support",
+      "correct": true,
+      "title": "Model Router Routing History"
+    },
+    {
+      "index": 76,
+      "card_id": "suno-2024-04-12-b94ffb",
+      "product": "suno",
+      "period": "earlier",
+      "prediction": "collaboration",
+      "expected": "skip",
+      "correct": false,
+      "title": "5️⃣ Click Save"
+    },
+    {
+      "index": 77,
+      "card_id": "suno-2025-06-03-ff0fea",
+      "product": "suno",
+      "period": "later",
+      "prediction": "music-generation",
+      "expected": "music-generation",
+      "correct": true,
+      "title": "Song Editor : you can reorder, rewrite, and remake your track section by section…"
+    },
+    {
+      "index": 78,
+      "card_id": "superwhisper-2024-06-06-668b81",
+      "product": "superwhisper",
+      "period": "earlier",
+      "prediction": "multimodal",
+      "expected": "uncategorized",
+      "correct": false,
+      "title": "New Super mode (experimental still - see launch video)"
+    },
+    {
+      "index": 79,
+      "card_id": "superwhisper-2026-07-06-8224d8",
+      "product": "superwhisper",
+      "period": "later",
+      "prediction": "agent-mode",
+      "expected": "interface-experience",
+      "correct": false,
+      "title": "Agent Escape/Enter shortcuts now respond only when the relevant window is focused"
+    },
+    {
+      "index": 80,
+      "card_id": "synthesia-2021-02-26-3d22cd",
+      "product": "synthesia",
+      "period": "earlier",
+      "prediction": "voice",
+      "expected": "video-generation",
+      "correct": false,
+      "title": "Add Text/Shape Overlays and Voice-only Clips!"
+    },
+    {
+      "index": 81,
+      "card_id": "synthesia-2025-09-15-ee833f",
+      "product": "synthesia",
+      "period": "later",
+      "prediction": "pricing-model",
+      "expected": "video-generation",
+      "correct": false,
+      "title": "Express-2 Avatars are here"
+    },
+    {
+      "index": 82,
+      "card_id": "v0-2025-12-09-d104f1",
+      "product": "v0",
+      "period": "earlier",
+      "prediction": "agent-mode",
+      "expected": "safety-privacy",
+      "correct": false,
+      "title": "React2Shell Vulnerability Patch"
+    },
+    {
+      "index": 83,
+      "card_id": "v0-2026-03-11-c96efa",
+      "product": "v0",
+      "period": "later",
+      "prediction": "apps-integrations",
+      "expected": "apps-integrations",
+      "correct": true,
+      "title": "Added one-click marketplace integration installation for iOS app"
+    },
+    {
+      "index": 84,
+      "card_id": "windsurf-2025-10-16-b1e28b",
+      "product": "windsurf",
+      "period": "earlier",
+      "prediction": "context-window",
+      "expected": "context-window",
+      "correct": true,
+      "title": "**Fast Context**: Introduced Fast Context subagent powered by SWE-grep, enabling…"
+    },
+    {
+      "index": 85,
+      "card_id": "windsurf-2026-04-06-4d4c74",
+      "product": "windsurf",
+      "period": "later",
+      "prediction": "pricing-model",
+      "expected": "pricing-model",
+      "correct": true,
+      "title": "Updated Model Picker with Pricing Context"
+    },
+    {
+      "index": 86,
+      "card_id": "wispr-flow-2026-03-31-c78128",
+      "product": "wispr-flow",
+      "period": "earlier",
+      "prediction": "voice",
+      "expected": "voice",
+      "correct": true,
+      "title": "Dictionary Upgrades (Desktop)"
+    },
+    {
+      "index": 87,
+      "card_id": "wispr-flow-2026-06-17-e1d46c",
+      "product": "wispr-flow",
+      "period": "later",
+      "prediction": "voice",
+      "expected": "interface-experience",
+      "correct": false,
+      "title": "Always-On Live Dictation Timer (iOS)"
+    },
+    {
+      "index": 88,
+      "card_id": "zai-api-2026-02-12-9ed0d7",
+      "product": "zai-api",
+      "period": "earlier",
+      "prediction": "reliability-performance",
+      "expected": "model-support",
+      "correct": false,
+      "title": "Designed for complex system engineering and long-range Agent tasks, GLM-5 shifts…"
+    },
+    {
+      "index": 89,
+      "card_id": "zai-api-2026-06-16-e1a347",
+      "product": "zai-api",
+      "period": "later",
+      "prediction": "reliability-performance",
+      "expected": "model-support",
+      "correct": false,
+      "title": "Achieves open-source SOTA performance on coding and long-horizon task benchmarks…"
+    }
+  ]
+}

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 27598c3dcca116c8d72d0f19101b79a3d926f3526d542208de90826b9a324dba
+machine_hash: 10ea5cadb6dd4b33099bde28758efffc6582fe91f72d0da9620c51843616bb29
 product: aider
 product_name: Aider
 record:
@@ -58,6 +58,8 @@ type: change
 # 2 Interface Experience changes in v0.67.0
 
 **Aider** · 2024-12-06 · [[Themes/interface-experience|Interface Experience]] · Digest · [Official source](https://github.com/Aider-AI/aider/releases/tag/v0.67.0) · from [[Releases/Aider/aider-2024-12-06-v0-67-0-github-189421051-c32a4de1|Aider v0.67.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -88,7 +90,7 @@ Source: https://github.com/Aider-AI/aider/releases/tag/v0.67.0
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

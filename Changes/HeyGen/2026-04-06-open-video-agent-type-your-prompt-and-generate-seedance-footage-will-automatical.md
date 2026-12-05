@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: change
-machine_hash: cfda1eb2d7eec9bc9a286a13d299775f6d03e84bfacc22ced7b951f0fb78f5d3
+machine_hash: f06dcb387bcf728c53b934eae3ba7f1e1502bb3aa2da2275e3567f309f124e74
 product: heygen
 product_name: HeyGen
 record:
@@ -46,9 +46,9 @@ record:
   title: Open Video Agent, type your prompt, and generate
   type: change
 related_changes:
+- '[[Changes/Lovable/2026-04-02-ai-powered-visual-edits|AI-powered visual edits]]'
 - '[[Changes/GitHub Copilot CLI/2026-04-03-built-in-skills-are-now-included-with-the-cli-starting-with-a-guide-for-customiz|Built-in
   skills are now included with the CLI, starting with a guide for customizing…]]'
-- '[[Changes/Replit/2026-04-03-agent|Agent]]'
 - '[[Changes/GitHub Copilot CLI/2026-04-06-2-agent-mode-changes-in-v1-0-19|2 Agent
   Mode changes in v1.0.19]]'
 source_release: '[[Releases/HeyGen/heygen-2026-04-06-https-heygen-noticeable-news-publications-seedance-2-0-inside-vi-241443d3|heygen-2026-04-06-https-heygen-noticeable-news-publications-seedance-2-0-inside-vi-241443d3]]'
@@ -62,6 +62,8 @@ type: change
 # Open Video Agent, type your prompt, and generate
 
 **HeyGen** · 2026-04-06 · [[Themes/agent-mode|Agent Mode]] · [Official source](https://heygen.noticeable.news/publications/seedance-2-0-inside-video-agent) · from [[Releases/HeyGen/heygen-2026-04-06-https-heygen-noticeable-news-publications-seedance-2-0-inside-vi-241443d3|Seedance 2.0 inside Video Agent]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,7 +89,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

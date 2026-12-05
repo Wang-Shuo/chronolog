@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: a3372a6f5e28d989bbb2033a3a8f695b30c0f80a5f115dc8b791e5df699064d8
+machine_hash: 3855b8a907b9d1e9277967aaab3056c047b2bd37fadd270dffd0cfe2d54c86bb
 product: raycast
 product_name: Raycast
 record:
@@ -82,6 +82,8 @@ type: change
 # AI Model Picker Details
 
 **Raycast** · 2026-05-08 · [[Themes/context-window|Context Window]] · [Official source](https://www.raycast.com/changelog/macos/0-57) · from [[Releases/Raycast/raycast-2026-05-08-macos-0-57-0bde5a1b|Raycast macos 0.57]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -114,7 +116,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

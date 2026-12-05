@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: f6de1ab55b7706d8956880c9f8d30714569d2c4fc3731ebbb325996eb67d2754
+machine_hash: 10368fe0c87a13a96a21dbab1bda57ec0f7914f6f3dd5a3d8dd9223eaf9d9bee
 product: anythingllm
 product_name: AnythingLLM
 record:
@@ -43,9 +43,10 @@ record:
   title: apply universal sdk timeout
   type: change
 related_changes:
+- '[[Changes/Ollama/2026-06-07-ollama-launch-now-supports-hermes-desktop-a-native-desktop-interface-for-the-her|Ollama
+  Launch now supports Hermes Desktop, a native desktop interface for the Hermes agent]]'
 - '[[Changes/Codex CLI/2026-06-08-19-apps-and-integrations-changes-in-rust-v0-138-0|19
   Apps and Integrations changes in rust-v0.138.0]]'
-- '[[Changes/ElevenLabs/2026-06-08-sdk-releases|SDK Releases]]'
 - '[[Changes/v0/2026-06-08-4-apps-and-integrations-changes-in-changelog-update|4 Apps
   and Integrations changes in Changelog update]]'
 source_release: '[[Releases/AnythingLLM/anythingllm-2026-06-09-v1-14-0-github-336352928-dfed7ccf|anythingllm-2026-06-09-v1-14-0-github-336352928-dfed7ccf]]'
@@ -59,6 +60,8 @@ type: change
 # apply universal sdk timeout
 
 **AnythingLLM** · 2026-06-09 · [[Themes/apps-integrations|Apps and Integrations]] · [Official source](https://github.com/Mintplex-Labs/anything-llm/releases/tag/v1.14.0) · from [[Releases/AnythingLLM/anythingllm-2026-06-09-v1-14-0-github-336352928-dfed7ccf|AnythingLLM v1.14.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -91,7 +94,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: e05c4c3d211f3e3844b9e91046661196059fcf884f538e84e8725b34d847d400
+machine_hash: d9e76f432222133f964441d94439f11079d792a4bd168651d3d0fe615a16f81d
 product: descript
 product_name: Descript
 record:
@@ -59,6 +59,8 @@ type: change
 # Convert to mono / Separate into mono files
 
 **Descript** · 2019-09-18 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://feedback.descript.com/changelog/convert-to-mono-separate-into-mono-files-1) · from [[Releases/Descript/descript-2019-09-18-5d81c9864084551dfd8f857a-42f10d60|Convert to mono / Separate into mono files]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -81,7 +83,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

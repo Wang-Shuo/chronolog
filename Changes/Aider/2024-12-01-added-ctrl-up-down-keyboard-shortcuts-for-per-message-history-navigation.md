@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: c853ec0d751b4e96d6f3b553124f79004c162354a277e8011232ad6ff2ba4c90
+machine_hash: b0ef4973e80039a929be9f5eb64b7403ab95ca1ee057a33bfeeead57e5540a0b
 product: aider
 product_name: Aider
 record:
@@ -58,6 +58,8 @@ type: change
 # Added Ctrl-Up/Down keyboard shortcuts for per-message history navigation
 
 **Aider** · 2024-12-01 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://github.com/Aider-AI/aider/releases/tag/v0.66.0) · from [[Releases/Aider/aider-2024-12-01-v0-66-0-github-188357801-0e641110|Aider v0.66.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -85,7 +87,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

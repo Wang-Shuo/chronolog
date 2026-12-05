@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: e56e22f69398c48fe96fdeb6a4523c307a46cb8c6d86f7e9cc0c92d394c75754
+machine_hash: 86be49c6a934a58ae4e4edbf355357d4bda27335a60b2600d23613f440c5647e
 product: descript
 product_name: Descript
 record:
@@ -71,6 +71,8 @@ type: change
 # Live Transcription in Windows App
 
 **Descript** · 2021-05-11 · [[Themes/mobile-desktop|Mobile and Desktop]] · [Official source](https://feedback.descript.com/changelog/live-transcription-in-windows-app) · from [[Releases/Descript/descript-2021-05-11-6390c99d4a4a0d64fa56415c-0d374a27|Live Transcription in Windows App]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -93,7 +95,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

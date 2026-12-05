@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: b2dff009f753cfb0045d2a9024501e215dc665a72ec4bf3d19f932ba0f2880ed
+machine_hash: 50e6a9ec561d811b30e2f4b129793c86e107d9b8971078a95db88eaa40b73f73
 product: gamma
 product_name: Gamma
 record:
@@ -69,6 +69,8 @@ type: change
 # Ready to get started?
 
 **Gamma** · 2025-08-29 · [[Themes/automation-scheduling|Automation and Scheduling]] · Launch · [Official source](https://ideas.gamma.app/changelog/automate-your-workflow-with-zapier) · from [[Releases/Gamma/gamma-2025-08-29-68b09edd47a20a04c5c20a0f-3eb92e31|Automate your workflow with Zapier]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -100,7 +102,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-change-gain-with-volume-automation|Change gain, with volume automation]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-change-gain-with-volume-automation|Change gain, with volume automation]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

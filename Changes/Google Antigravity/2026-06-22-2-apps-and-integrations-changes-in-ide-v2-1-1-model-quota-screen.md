@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 3eb3d50a82cf7646e2e5c18f6031c00f3a44205f42683e7534c635bf17a12673
+machine_hash: e52a5afad698b59ff53b51198f7289cca8fadc55fca6dfaec898b3020673261d
 product: google-antigravity
 product_name: Google Antigravity
 record:
@@ -46,7 +46,7 @@ record:
   title: 2 Apps and Integrations changes in IDE v2.1.1 — Model quota screen…
   type: change
 related_changes:
-- '[[Changes/ElevenLabs/2026-06-22-sdk-releases|SDK Releases]]'
+- '[[Changes/ElevenLabs/2026-06-22-python-sdk|Python SDK]]'
 - '[[Changes/ElevenLabs/2026-06-22-mcp-server|MCP Server]]'
 - '[[Changes/ElevenLabs/2026-06-22-javascript-sdk|JavaScript SDK]]'
 source_release: '[[Releases/Google Antigravity/google-antigravity-2026-06-22-rel-ide-2-1-1-6777845b|google-antigravity-2026-06-22-rel-ide-2-1-1-6777845b]]'
@@ -60,6 +60,8 @@ type: change
 # 2 Apps and Integrations changes in IDE v2.1.1 — Model quota screen…
 
 **Google Antigravity** · 2026-06-22 · [[Themes/apps-integrations|Apps and Integrations]] · Digest · [Official source](https://antigravity.google/releases?tab=ide&version=2.1.1) · from [[Releases/Google Antigravity/google-antigravity-2026-06-22-rel-ide-2-1-1-6777845b|IDE v2.1.1 — Model quota screen and agent security fixes]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -77,7 +79,7 @@ Source: https://antigravity.google/releases?tab=ide&version=2.1.1
 
 - [[Changes/Google Antigravity/2026-06-22-fixed-agent-permission-issue-fixed-the-bug-where-changes-to-the-agent-security-m|Fixed Agent Permission Issue]] · Safety and Privacy
 - [[Changes/Google Antigravity/2026-06-22-quota-screen-redesign-clearer-unambiguous-view-into-used-versus-remaining-credit|Quota screen redesign]] · Pricing Model
-- [[Changes/Google Antigravity/2026-06-22-new-entries-in-the-sensitive-paths-list-vscode-and-cache-are-now-recognized-as-s|New entries in the sensitive paths list]] · Agent Mode
+- [[Changes/Google Antigravity/2026-06-22-new-entries-in-the-sensitive-paths-list-vscode-and-cache-are-now-recognized-as-s|New entries in the sensitive paths list]] · Safety and Privacy
 - [[Changes/Google Antigravity/2026-06-22-model-quota-screen-and-agent-security-fixes|Model quota screen and agent security fixes]] · Safety and Privacy
 <!-- chronolog:end -->
 
@@ -91,7 +93,7 @@ Source: https://antigravity.google/releases?tab=ide&version=2.1.1
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

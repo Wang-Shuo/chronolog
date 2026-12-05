@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 56920f989e869b38eb374d0fe3a2786bd88b8765148252a5aab066fc81f1cbcf
+machine_hash: 6d4f06ab702008e1878e6bd998ceb6897ba02d6af8faae101b924ddbec185ef6
 product: descript
 product_name: Descript
 record:
@@ -70,6 +70,8 @@ type: change
 # View counts
 
 **Descript** · 2021-08-24 · [[Themes/multimodal|Multimodal Input]] · Launch · [Official source](https://feedback.descript.com/changelog/version-21-release) · from [[Releases/Descript/descript-2021-08-24-6390c9bd4a4a0d64fa56454c-6699b120|Version 21 Release]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -98,7 +100,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: b76f20d5fb1f1219926660c510a7600f437b7beb5b5cc8b80391a9dc6ebd2fb6
+machine_hash: aa40c5957cd12d201b1c0d56165f2bba3cff283eab20b0a9cb499d1593b06e94
 product: gemini
 product_name: Gemini
 record:
@@ -66,6 +66,8 @@ type: change
 # Exclusive to Gemini Advanced: Data Analysis
 
 **Gemini** · 2024-05-21 · [[Themes/file-data|Files and Data]] · Launch · [Official source](https://gemini.google/us/release-notes/?hl=en) · from [[Releases/Gemini/gemini-2024-05-21-2024-05-21-449ab798|Gemini updates — 2024-05-21]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -90,7 +92,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-in-document-export-there-s-a-field-where-the-user-can-add-the-number-of-seconds|Timecode offset]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-in-document-export-there-s-a-field-where-the-user-can-add-the-number-of-seconds|Timecode offset]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

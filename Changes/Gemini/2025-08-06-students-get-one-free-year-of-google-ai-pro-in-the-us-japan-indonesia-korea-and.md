@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 853c87377c197ab065c8e76d39d10a48337c6655c4f9bcb75a2f0b055b462fc5
+machine_hash: 1d978bfc51b4ff176c3e6dafc42dfeb0c63be3111f6255fb1ea3bb2eca456c16
 product: gemini
 product_name: Gemini
 record:
@@ -91,6 +91,8 @@ type: change
 # Students get one free year of Google AI Pro in the US, Japan, Indonesia, Korea, and Brazil
 
 **Gemini** · 2025-08-06 · [[Themes/model-support|Model Support]] · Launch · [Official source](https://gemini.google/us/release-notes/?hl=en) · from [[Releases/Gemini/gemini-2025-08-06-2025-08-06-0a3b54f6|Gemini updates — 2025-08-06]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -105,20 +107,20 @@ type: change
 ## Also in this release
 
 - [[Changes/Gemini/2025-08-06-go-beyond-the-answer-with-step-by-step-guided-learning|Go Beyond the Answer with Step-by-Step Guided Learning]] · Mobile and Desktop
-- [[Changes/Gemini/2025-08-06-understand-complex-topics-faster-with-integrated-visuals-and-youtube-videos|Understand Complex Topics Faster with Integrated Visuals and YouTube videos]] · Reliability and Performance
+- [[Changes/Gemini/2025-08-06-understand-complex-topics-faster-with-integrated-visuals-and-youtube-videos|Understand Complex Topics Faster with Integrated Visuals and YouTube videos]] · Learning Tools
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Model Support
 
 - Earlier: 2025-08-06 · Cursor · [[Changes/Cursor/2025-08-06-separate-models-per-agent|Separate models per Agent]]
-- Later: 2025-08-06 · Gemini CLI · [[Changes/Gemini CLI/2025-08-06-20-model-support-changes-in-v0-1-18|20 Model Support changes in v0.1.18]]
+- Later: 2025-08-06 · LM Studio · [[Changes/LM Studio/2025-08-06-there-are-2-models-gpt-oss-20b-and-gpt-oss-120b|There are 2 models: gpt-oss-20b and gpt-oss-120b]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

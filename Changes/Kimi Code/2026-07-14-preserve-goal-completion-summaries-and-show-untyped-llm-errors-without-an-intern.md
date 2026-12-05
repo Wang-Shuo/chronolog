@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 11d6907fbe49f98ed1ef2f38b1073009b1c31c6bf4b4e0fdb0a8d47575871baa
+machine_hash: 20e8a98aef9d01ca29a79f204cd8d590c150f1e5d2299da3217e5c76c26249cb
 product: kimi-code
 product_name: Kimi Code
 record:
@@ -72,6 +72,8 @@ type: change
 # Preserve goal completion summaries and show untyped LLM errors without an internal…
 
 **Kimi Code** · 2026-07-14 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://github.com/MoonshotAI/kimi-code/blob/main/docs/en/release-notes/changelog.md) · from [[Releases/Kimi Code/kimi-code-2026-07-14-0-24-1-1816bf3a|Kimi Code 0.24.1 (2026-07-14)]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -96,7 +98,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

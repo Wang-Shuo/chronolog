@@ -1,30 +1,20 @@
 ---
 card_id: gemini-cli-2026-02-04-db1787
 date: '2026-02-04'
-description: 'Gemini CLI · 2026-02-04 · Model Support: 6 changes in Release v0.27.0
+description: 'Gemini CLI · 2026-02-04 · Other changes: 6 changes in Release v0.27.0
   — Run evals for all models. by @gundermanc in…'
-diffusion:
-  first_in_tracked: '[[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We
-    made more improvements to the ChatGPT model!]]'
-  inference: No adoption, equivalence, or causation claim.
-  lag_days: 1122
-  relation: same-theme-chronology
-  role: later-observed
-  scope: tracked-products-only
-  theme: model-support
-  tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 8803c846e8abbb304530cb5aeced42a6687d57d4a333ab61ed17fd614a08bb49
+machine_hash: 90deb6ea53637affba394e4f41f2ca6bc68999e98ce90796ecfe4a14e55c39f4
 product: gemini-cli
 product_name: Gemini CLI
 record:
   card_id: gemini-cli-2026-02-04-db1787
   comparison: ''
   date: '2026-02-04'
-  description: 'Gemini CLI — Release v0.27.0: 6 Model Support changes'
+  description: 'Gemini CLI — Release v0.27.0: 6 other changes'
   evidence:
   - quote: Run evals for all models. by @gundermanc in https://github.com/google-gemini/gemini-cli/pull/17123
     source_release: https://github.com/google-gemini/gemini-cli/releases/tag/v0.27.0
@@ -49,27 +39,22 @@ record:
   slug: 6-model-support-changes-in-v0-27-0
   source_release: gemini-cli-2026-02-04-v0-27-0-github-282779403-9d866835
   source_type: github_releases
-  theme: model-support
-  title: 6 Model Support changes in v0.27.0
+  theme: uncategorized
+  theme_resolution: semantic-boundary-review-v1
+  theme_review_reason: semantic boundary requires source-context review
+  title: 6 other changes in v0.27.0
   type: change
-related_changes:
-- '[[Changes/Claude Code/2026-02-04-improved-system-prompts-to-more-clearly-guide-the-model-toward-using-dedicated-t|Improved
-  system prompts to more clearly guide the model toward using dedicated tools…]]'
-- '[[Changes/Codex CLI/2026-02-04-added-websocket-side-rate-limit-signaling-via-a-new-codex-rate-limits-event-with|Added
-  websocket-side rate limit signaling via a new codex.rate_limits event…]]'
-- '[[Changes/Codex CLI/2026-02-04-2-model-support-changes-in-rust-v0-95-0|2 Model
-  Support changes in rust-v0.95.0]]'
 source_release: '[[Releases/Gemini CLI/gemini-cli-2026-02-04-v0-27-0-github-282779403-9d866835|gemini-cli-2026-02-04-v0-27-0-github-282779403-9d866835]]'
 source_type: github_releases
-theme: model-support
-title: 6 Model Support changes in v0.27.0
+theme: uncategorized
+title: 6 other changes in v0.27.0
 type: change
 ---
 
 <!-- chronolog:begin region="header" -->
-# 6 Model Support changes in v0.27.0
+# 6 other changes in v0.27.0
 
-**Gemini CLI** · 2026-02-04 · [[Themes/model-support|Model Support]] · Digest · [Official source](https://github.com/google-gemini/gemini-cli/releases/tag/v0.27.0) · from [[Releases/Gemini CLI/gemini-cli-2026-02-04-v0-27-0-github-282779403-9d866835|Release v0.27.0]]
+**Gemini CLI** · 2026-02-04 · Other changes · Digest · [Official source](https://github.com/google-gemini/gemini-cli/releases/tag/v0.27.0) · from [[Releases/Gemini CLI/gemini-cli-2026-02-04-v0-27-0-github-282779403-9d866835|Release v0.27.0]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -104,16 +89,11 @@ Source: https://github.com/google-gemini/gemini-cli/releases/tag/v0.27.0
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Model Support
 
-- Earlier: 2026-02-04 · Codex CLI · [[Changes/Codex CLI/2026-02-04-2-model-support-changes-in-rust-v0-95-0|2 Model Support changes in rust-v0.95.0]]
-- Later: 2026-02-04 · OpenCode · [[Changes/OpenCode/2026-02-04-6-model-support-changes-in-v1-1-50|6 Model Support changes in v1.1.50]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
-## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

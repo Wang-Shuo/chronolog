@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: bb0faf85723664e18baa549a77fc1b8f72ad2f046c76f3b35ab3952667ac7139
+machine_hash: 24d501fc6df8b4fec09fc5d73728b5d3157765e3c8aa9399355c77912fdb0a19
 product: heygen
 product_name: HeyGen
 record:
@@ -42,6 +42,12 @@ record:
   source_release: heygen-2025-11-30-https-heygen-noticeable-news-publications-heygen-now-on-android-9c2d416b
   source_type: heygen_changelog
   theme: mobile-desktop
+  theme_review:
+    rationale: The archived excerpt supports this product/theme scope.
+    reviewed_on: '2026-11-10'
+    reviewer: Codex · archived-evidence semantic review
+    source_sha256: 28021eaf8e889654c2194e843db71dee8dedcd8382a3653cb60814397b1cfeea
+    theme: mobile-desktop
   title: For course creators, coaches, and anyone who needs to move fast, the Android
     app…
   type: change
@@ -63,6 +69,8 @@ type: change
 # For course creators, coaches, and anyone who needs to move fast, the Android app…
 
 **HeyGen** · 2025-11-30 · [[Themes/mobile-desktop|Mobile and Desktop]] · [Official source](https://heygen.noticeable.news/publications/heygen-now-on-android) · from [[Releases/HeyGen/heygen-2025-11-30-https-heygen-noticeable-news-publications-heygen-now-on-android-9c2d416b|HeyGen now on Android]]
+
+Theme classification reviewed: 2026-11-10 · Codex · archived-evidence semantic review. This is not a capability launch-date review.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,7 +95,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

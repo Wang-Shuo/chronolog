@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 3b0147db4582c6d64749ab21c4fbb361ff7f4a07c90ff0ba46f9a0193aa861ec
+machine_hash: 768c2bbd3f87fa8c87ba7d082810fc4b0eb1ec8bca20e3b7e2b048e5f0a682d4
 product: replit
 product_name: Replit
 record:
@@ -60,6 +60,8 @@ type: change
 # 2 Agent Mode changes in Replit updates — 2024-12-13
 
 **Replit** · 2024-12-13 · [[Themes/agent-mode|Agent Mode]] · Digest · [Official source](https://docs.replit.com/updates/2024/12/13/changelog) · from [[Releases/Replit/replit-2024-12-13-2024-12-13-bc147372|Replit updates — 2024-12-13]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -96,7 +98,7 @@ Source: https://docs.replit.com/updates/2024/12/13/changelog
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

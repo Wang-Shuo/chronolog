@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: change
-machine_hash: e3ce86111d10bb19c0ce0d3b54705aa2033175bed4cbd7fa4535b0a61a3e9230
+machine_hash: b7690e5cdfd406a7133ed187feaa81938bfe0cb6ee0b39f8146ad9b2550ed3c8
 product: windsurf
 product_name: Windsurf
 record:
@@ -74,6 +74,8 @@ type: change
 # IDE mode now offers Devin Cloud whenever your account has Cloud access, the same…
 
 **Windsurf** · 2026-10-26 · [[Themes/collaboration|Collaboration]] · [Official source](https://docs.devin.ai/desktop/changelog#v3-11-228) · from [[Releases/Windsurf/windsurf-2026-10-26-v3-11-228-40b60cc1|v3.11.228]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -102,7 +104,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
+- Earliest classified record in the tracked set (unreviewed): 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

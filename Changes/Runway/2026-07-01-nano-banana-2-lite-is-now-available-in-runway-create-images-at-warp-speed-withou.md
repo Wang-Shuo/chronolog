@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 7d44a35c08d0ec7256297bc68a0d66abdd170d835614e35e9745f6c86f66617f
+machine_hash: 22dea0026b70e36231f86c49dc6181250d82914fed55914e1fd5b8f0bc41de57
 product: runway
 product_name: Runway
 record:
@@ -59,6 +59,8 @@ type: change
 # Nano Banana 2 Lite
 
 **Runway** · 2026-07-01 · [[Themes/reliability-performance|Reliability and Performance]] · Launch · [Official source](https://runway.com/changelog) · from [[Releases/Runway/runway-2026-07-01-2026-07-01-nano-banana-2-lite-7d4e53e4|Nano Banana 2 Lite]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -81,7 +83,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

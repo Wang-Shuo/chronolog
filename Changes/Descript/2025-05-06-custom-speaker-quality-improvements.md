@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: launch
-machine_hash: a62dec3365dac93005ada8380746449d5c745899a55a78195c095d4c809d5c7d
+machine_hash: 2931f9ccf1df5a2141edc04776ba1d06bd991579b4447119ac2f582abd4cd812
 product: descript
 product_name: Descript
 record:
@@ -89,6 +89,8 @@ type: change
 # Custom speaker quality improvements
 
 **Descript** · 2025-05-06 · [[Themes/voice|Voice and Audio]] · Launch · [Official source](https://feedback.descript.com/changelog/release-version-114) · from [[Releases/Descript/descript-2025-05-06-68156e35817977d45976ec98-d702eeed|Release Version 114]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -101,7 +103,7 @@ type: change
 ## Also in this release
 
 - [[Changes/Descript/2025-05-06-screen-recorder-updates|Screen recorder updates]] · Mobile and Desktop
-- [[Changes/Descript/2025-05-06-new-in-home-ai-video-maker|New in Home—AI video maker]] · Multimodal Input
+- [[Changes/Descript/2025-05-06-new-in-home-ai-video-maker|New in Home—AI video maker]] · Files and Data
 - [[Changes/Descript/2025-05-06-rooms-bug-fixes|Rooms bug fixes]] · Editor Experience
 - [[Changes/Descript/2025-05-06-editor-updates|Editor updates]] · Editor Experience
 <!-- chronolog:end -->
@@ -116,7 +118,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

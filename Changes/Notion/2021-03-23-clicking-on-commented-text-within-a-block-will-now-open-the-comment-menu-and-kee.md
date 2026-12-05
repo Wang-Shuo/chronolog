@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: a2c7c280a1b33d18ae186ae89a392cb2659084d32d9901eff9a0503555996d59
+machine_hash: f47a38f3a1c366cca0020f8f48cd3f16bd0239eb874d00f33d89a45139652ebe
 product: notion
 product_name: Notion
 record:
@@ -45,10 +45,10 @@ record:
     and keep…
   type: change
 related_changes:
-- '[[Changes/Raycast/2021-02-18-2-interface-experience-changes-in-raycast-macos-v1-1-8-0|2
-  Interface Experience changes in Raycast macos-v1 1.8.0]]'
 - '[[Changes/Raycast/2021-03-08-navigation-pressing-the-delete-backspace-key-to-go-back-now-also-work-on-screens|Navigation:
   Pressing the delete (backspace) key to go back now also work on screens…]]'
+- '[[Changes/Raycast/2021-03-08-added-an-action-to-show-info-in-finder-for-apps-in-the-root-search|Added
+  an action to show info in Finder for apps in the root search]]'
 - "[[Changes/Notion/2021-03-10-organize-your-shred-pages|Organize your shred pages
   \U0001F9F9]]"
 source_release: '[[Releases/Notion/notion-2021-03-23-https-www-notion-com-releases-2021-03-23-fc3387c0|notion-2021-03-23-https-www-notion-com-releases-2021-03-23-fc3387c0]]'
@@ -63,6 +63,8 @@ type: change
 # Clicking on commented text within a block will now open the comment menu and keep…
 
 **Notion** · 2021-03-23 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://www.notion.com/releases/2021-03-23) · from [[Releases/Notion/notion-2021-03-23-https-www-notion-com-releases-2021-03-23-fc3387c0|Android widget 📱]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -88,7 +90,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

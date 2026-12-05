@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: pricing
-machine_hash: 647c0ceebc087a20ce08cad0286a7bd874588ea5c8b0b4fe83812cc82e7f5a48
+machine_hash: 8c8cd2f8f629d4d2efa85a219b69575132bb9e0b9264cdf722e2f31539a36cdd
 product: recraft
 product_name: Recraft
 record:
@@ -63,6 +63,8 @@ type: change
 # Credit cost is 20 to 33 credits per second of video, depending on the selected settings
 
 **Recraft** · 2026-06-04 · [[Themes/pricing-model|Pricing Model]] · Pricing · [Official source](https://feedback.recraft.ai/changelog/new-video-generation-model-alibaba-happy-horse-10) · from [[Releases/Recraft/recraft-2026-06-04-6a3039b2cf7cba4abca7f52b-53c31388|New video generation model: Alibaba Happy Horse 1.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,7 +89,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

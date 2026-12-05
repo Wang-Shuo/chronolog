@@ -1,0 +1,32 @@
+{
+  "recorded_at": "2026-11-11T04:02:52.029788+00:00",
+  "resource_probe_complete": true,
+  "resource_probe_count": 6,
+  "parent_elapsed_s": 179.674,
+  "peak_gpu_gib": 0.3158427719026804,
+  "production_application_replay_passed": true,
+  "full133_started": true,
+  "full133_complete": false,
+  "full133_quality_result_available": false,
+  "active_exec_session_observed_by_caller": 19776,
+  "remaining_work": "Follow the same active process to terminal state; verify complete133 quality and replay, follow the frozen old90 gate, then execute the predeclared mixture comparison. Never restart because observation expired.",
+  "old_development_best_unchanged": {
+    "correct": 74,
+    "total": 90
+  },
+  "grouped_development_best_unchanged": {
+    "correct": 96,
+    "total": 133
+  },
+  "original_frozen_result_unchanged": {
+    "correct": 28,
+    "total": 90
+  },
+  "old_labels_changed": false,
+  "candidate_installed": false,
+  "new_independent_samples_selected": false,
+  "archive_content_uploaded": false,
+  "protocol_sha256": "de89c76134405288190829c8cb9f8fac5498b8d5e0d83d05c9b88ae95287ddc9",
+  "probe_completion_sha256": "2d1720caaa23c0492c46be1bf815be6c9b34ec3a32aa7e174a9df27339db7c01",
+  "product_integrity_sha256": "322b74ca5c2fe295f761f0b1a132bfda5e91c3aef32134bbf13e172da0c39c2b"
+}

@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 18074fe27cb17256f42d28904071ac85336b6cacc99253d9cca6d317cdf6a88d
+machine_hash: fa664b6a896bbe48f608bdd69a7613dda730bb710d50a186a1dba7ec71442554
 product: descript
 product_name: Descript
 record:
@@ -68,6 +68,8 @@ type: change
 # In this release we've got a new feature that enables you to write your script…
 
 **Descript** · 2022-06-02 · [[Themes/multimodal|Multimodal Input]] · [Official source](https://feedback.descript.com/changelog/version-40-release) · from [[Releases/Descript/descript-2022-06-02-6390c9ff4a4a0d64fa564d5f-b80871d8|Version 40 Release]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -94,7 +96,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: c3d45dae64e65c67304fcf4d5c2a5e7d79c01c842c0ca38ba7086e585416a2b6
+machine_hash: afa119d674f166d4a9407802881b1dc197d82b0b384444dc8359700a66d62de7
 product: dify
 product_name: Dify
 record:
@@ -61,6 +61,8 @@ type: change
 # feat: add bash before entrypoint.sh in Dockerfile
 
 **Dify** · 2023-07-18 · [[Themes/developer-workflow|Developer Workflow]] · [Official source](https://github.com/langgenius/dify/releases/tag/0.3.10) · from [[Releases/Dify/dify-2023-07-18-0-3-10-github-112637329-b61295aa|Version 0.3.10]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -88,7 +90,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
+- Earliest classified record in the tracked set (unreviewed): 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -2,8 +2,8 @@
 changes_count: 1
 date: '2026-04-21'
 description: 'Granola release Granola Chat just got smarter on 2026-04-21: 1 tracked
-  change across Reliability and Performance'
-machine_hash: b80d39888a2d9528c47c8f01ce7615b40995b85d32f8a247327e4f5cec6d701e
+  change across Agent Mode'
+machine_hash: ae74080905c1fb6d737600ac771db5cbf204fef7d92cd55e783aa344ed58a261
 product: granola
 product_name: Granola
 record:
@@ -44,5 +44,5 @@ Tracked 1 card from 1 candidate line.
 
 ## Change Cards
 <!-- chronolog:begin region="cards" -->
-- [[Changes/Granola/2026-04-21-granola-chat-is-rebuilt-to-be-agentic-faster-across-your-notes-team-space-and-wh|Granola Chat just got smarter]] · Reliability and Performance
+- [[Changes/Granola/2026-04-21-granola-chat-is-rebuilt-to-be-agentic-faster-across-your-notes-team-space-and-wh|Granola Chat just got smarter]] · Agent Mode
 <!-- chronolog:end -->

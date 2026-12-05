@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: dd08604654848155306ed6d574bcaabf9b3fc5e8a7738f402aab1acaa0ef7fa3
+machine_hash: 4ed45879c9b4a8e883f77688459f12396d4ea2910a7499a8e3249819cadd52fe
 product: notion
 product_name: Notion
 record:
@@ -65,6 +65,8 @@ type: change
 # Deeply nested sub-pages load 50% faster
 
 **Notion** · 2022-03-15 · [[Themes/reliability-performance|Reliability and Performance]] · Launch · [Official source](https://www.notion.com/releases/2022-03-15) · from [[Releases/Notion/notion-2022-03-15-https-www-notion-com-releases-2022-03-15-19f1dccb|Notion 2.15, now with better databases]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -93,7 +95,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

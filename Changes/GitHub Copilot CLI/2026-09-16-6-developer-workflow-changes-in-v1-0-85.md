@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: fe182fa6503695460c5ca1a0b70f848667f2424c2046851bc0c1b706cb26ef95
+machine_hash: 29ad732d9d9cccb81f7cdbbf133cb49bc4080b64102c59eb26e9a3186ae1b7ee
 product: github-copilot-cli
 product_name: GitHub Copilot CLI
 record:
@@ -57,10 +57,9 @@ record:
   title: 6 Developer Workflow changes in v1.0.85
   type: change
 related_changes:
-- '[[Changes/Google Antigravity/2026-09-15-the-command-palette-now-opens-over-a-dimmed-backdrop-with-enter-and-exit-animati|The
-  command palette now opens over a dimmed backdrop with enter and exit animations…]]'
 - '[[Changes/Kimi Code/2026-09-15-add-native-clipboard-support-on-linux-x11-so-copying-from-the-tui-no-longer-depe|Add
   native clipboard support on Linux X11, so copying from the TUI no longer depends…]]'
+- '[[Changes/Devin/2026-09-16-teams-improvements|Teams Improvements]]'
 - '[[Changes/Devin/2026-09-16-blueprint-source-in-the-v3-api|Blueprint Source in the
   v3 API]]'
 source_release: '[[Releases/GitHub Copilot CLI/github-copilot-cli-2026-09-16-v1-0-85-github-389603482-889a46d9|github-copilot-cli-2026-09-16-v1-0-85-github-389603482-889a46d9]]'
@@ -74,6 +73,8 @@ type: change
 # 6 Developer Workflow changes in v1.0.85
 
 **GitHub Copilot CLI** · 2026-09-16 · [[Themes/developer-workflow|Developer Workflow]] · Digest · [Official source](https://github.com/github/copilot-cli/releases/tag/v1.0.85) · from [[Releases/GitHub Copilot CLI/github-copilot-cli-2026-09-16-v1-0-85-github-389603482-889a46d9|1.0.85]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -126,7 +127,7 @@ Source: https://github.com/github/copilot-cli/releases/tag/v1.0.85
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
+- Earliest classified record in the tracked set (unreviewed): 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

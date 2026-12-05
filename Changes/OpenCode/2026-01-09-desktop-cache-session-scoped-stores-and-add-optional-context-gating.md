@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 55c1993427eeaca6cf062bd0f565ffa3ff9eb1770f475c2ad28555697846902d
+machine_hash: 0a9641424f0b8ef7073e7c18bdc6dcc0271034650ba738cc814583750ef95f5a
 product: opencode
 product_name: OpenCode
 record:
@@ -57,6 +57,8 @@ type: change
 # Desktop Cache session-scoped stores and add optional context gating
 
 **OpenCode** · 2026-01-09 · [[Themes/context-window|Context Window]] · [Official source](https://opencode.ai/changelog/v1.1.8) · from [[Releases/OpenCode/opencode-2026-01-09-v1-1-8-f98d35e8|v1.1.8]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,7 +88,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

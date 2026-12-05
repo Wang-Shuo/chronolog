@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: pricing
-machine_hash: c0006f11dd099f44bdae635f8fd5b10e24423cd581a8a418d13b01ef913768f0
+machine_hash: d9f72cf81120d0a9b9738e4fb44e1a88d937202ecd8a6dbb2c7a9ae5260e0982
 product: v0
 product_name: v0
 record:
@@ -42,6 +42,12 @@ record:
   source_release: v0-2026-10-16-2026-10-16-3443a38d
   source_type: v0_changelog
   theme: pricing-model
+  theme_review:
+    rationale: Paid access is preserved through a subscription migration.
+    reviewed_on: '2026-11-10'
+    reviewer: Codex · archived-evidence semantic review
+    source_sha256: 8f08f396ad2b6b039cf3c53f6efcf877b31ba57f314c6f090bf7eddf8d3f4874
+    theme: pricing-model
   title: Members with a scheduled-ending or cancelled Premium subscription keep…
   type: change
 related_changes:
@@ -62,6 +68,8 @@ type: change
 # Members with a scheduled-ending or cancelled Premium subscription keep…
 
 **v0** · 2026-10-16 · [[Themes/pricing-model|Pricing Model]] · Pricing · [Official source](https://v0.app/changelog#2026-10-16) · from [[Releases/v0/v0-2026-10-16-2026-10-16-3443a38d|Downloads in the Code tab, new iOS pickers, and preview fixes]]
+
+Theme classification reviewed: 2026-11-10 · Codex · archived-evidence semantic review. This is not a capability launch-date review.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -76,7 +84,7 @@ type: change
 - [[Changes/v0/2026-10-16-integration-icons-no-longer-fail-to-load-in-project-settings|Integration icons no longer fail to load in project settings]] · Apps and Integrations
 - [[Changes/v0/2026-10-16-2-interface-experience-changes-in-downloads-in-the-code-tab-new-ios|2 Interface Experience changes in Downloads in the Code tab, new iOS…]] · Interface Experience
 - [[Changes/v0/2026-10-16-large-files-that-cannot-be-previewed-can-be-downloaded-from-the-code-tab-which-s|Large files that cannot be previewed can be downloaded from the Code tab…]] · Editor Experience
-- [[Changes/v0/2026-10-16-team-avatar-changes-show-immediately-in-the-scope-switcher-instead-of-a-cached-i|Team avatar changes show immediately in the scope switcher instead of a cached image]] · Collaboration
+- [[Changes/v0/2026-10-16-team-avatar-changes-show-immediately-in-the-scope-switcher-instead-of-a-cached-i|Team avatar changes show immediately in the scope switcher instead of a cached image]] · Interface Experience
 - [[Changes/v0/2026-10-16-gemini-4-requests-no-longer-fail-when-run-at-higher-effort-levels|Gemini 4 requests no longer fail when run at higher effort levels]] · Model Support
 - [[Changes/v0/2026-10-16-polished-the-design-mode-canvas-toolbar-and-panel-with-crisper-selection-real-fo|Polished the Design Mode canvas, toolbar, and panel, with crisper selection, real…]] · Files and Data
 - [[Changes/v0/2026-10-16-4-other-changes-in-downloads-in-the-code-tab-new-ios|4 other changes in Downloads in the Code tab, new iOS…]] · Other changes
@@ -92,7 +100,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

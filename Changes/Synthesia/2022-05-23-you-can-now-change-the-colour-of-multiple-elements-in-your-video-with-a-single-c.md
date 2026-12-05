@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 80f187e231e3f5305372a73046ad4b5de4b00592eadfa1697c33b24e36ffe409
+machine_hash: d418aaf088a53f19165058ccf14a27b6a30a2dd557f3e69065063e9769fa5c1a
 product: synthesia
 product_name: Synthesia
 record:
@@ -61,6 +61,8 @@ type: change
 # Bulk color change
 
 **Synthesia** · 2022-05-23 · [[Themes/multimodal|Multimodal Input]] · [Official source](https://www.synthesia.io/updates/bulk-color-change) · from [[Releases/Synthesia/synthesia-2022-05-23-https-www-synthesia-io-updates-bulk-color-change-32e79b53|Bulk color change]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -83,7 +85,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

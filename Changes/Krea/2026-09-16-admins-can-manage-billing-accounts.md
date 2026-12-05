@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: pricing
-machine_hash: 4045ce8dda16623b9932fc5389404be7eeaead3792921980b1a65777476de7b4
+machine_hash: 661a85435bacbf7398444db5746f8099538511dfed56489c476a6c941a94dbae
 product: krea
 product_name: Krea
 record:
@@ -55,8 +55,8 @@ record:
   title: Admins can manage billing accounts
   type: change
 related_changes:
-- '[[Changes/Qoder/2026-09-12-creative-achievements-your-profile-now-includes-credits-and-activity-stats-along|Creative
-  achievements: Your profile now includes Credits and activity stats, along…]]'
+- '[[Changes/Raycast/2026-09-11-tasks-like-these-cost-more-to-run-than-a-single-question-which-is-why-this-relea-58f43c|Tasks
+  like these cost more to run than a single question, which is why this release…]]'
 - '[[Changes/Claude Code/2026-09-14-added-support-for-a-multiplier-above-1-up-to-10-in-the-modelpricing-managed-sett|Added
   support for a multiplier above 1, up to 10, in the modelPricing managed…]]'
 - '[[Changes/GitHub Copilot CLI/2026-09-16-usage-shows-per-model-ai-credit-consumption-in-usage-breakdowns|/usage
@@ -72,6 +72,8 @@ type: change
 # Admins can manage billing accounts
 
 **Krea** · 2026-09-16 · [[Themes/pricing-model|Pricing Model]] · Pricing · [Official source](https://www.krea.ai/docs/changelog) · from [[Releases/Krea/krea-2026-09-16-2026-09-16-organizations-opens-to-everyone-plus-workspace-captur-fa5d8cfc|Organizations opens to everyone, plus workspace capture, tags, member usage limits, and org-wide Usage reporting]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -97,7 +99,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

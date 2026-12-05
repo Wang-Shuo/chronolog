@@ -7,7 +7,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: d14e635904e31d75eec09603f543482353f250118aff73d60d3d6da4a69b1794
+machine_hash: 0e956376c9e43091b8ade28c302b0f8740b8124b4ec72ae6a70efb7d3dabf572
 product: heygen
 product_name: HeyGen
 record:
@@ -69,7 +69,7 @@ Source: https://heygen.noticeable.news/publications/introducing-edit-look
 <!-- chronolog:begin region="context" -->
 ## Also in this release
 
-- [[Changes/HeyGen/2026-08-20-your-avatar-doesn-t-have-to-be-stuck-with-the-day-you-recorded-it-edit-look-lets|Your avatar doesn't have to be stuck with the day you recorded it]] · Editor Experience
+- [[Changes/HeyGen/2026-08-20-your-avatar-doesn-t-have-to-be-stuck-with-the-day-you-recorded-it-edit-look-lets|Your avatar doesn't have to be stuck with the day you recorded it]] · Video Generation
 - [[Changes/HeyGen/2026-08-20-why-it-matters|Why it matters]] · Multimodal Input
 <!-- chronolog:end -->
 

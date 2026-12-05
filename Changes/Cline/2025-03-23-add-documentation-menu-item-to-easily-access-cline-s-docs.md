@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 6d347a47a9905a86a55769dc4965a0bf66e803e13eff78362e9a77f6548e9492
+machine_hash: e969d150eeb6391554cb7f9fdcad26b0de175773ba11709671160d9b30d8cb9f
 product: cline
 product_name: Cline
 record:
@@ -58,6 +58,8 @@ type: change
 # Add 'Documentation' menu item to easily access Cline's docs
 
 **Cline** · 2025-03-23 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://github.com/cline/cline/releases/tag/v3.8.0) · from [[Releases/Cline/cline-2025-03-23-v3-8-0-github-207655603-f6979596|v3.8.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,7 +89,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

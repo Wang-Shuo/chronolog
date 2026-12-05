@@ -1,24 +1,24 @@
 ---
 card_id: raycast-2025-04-10-42add5
 date: '2025-04-10'
-description: 'Raycast · 2025-04-10 · Apps and Integrations: Following snippets, we’re
+description: 'Raycast · 2025-04-10 · Interface Experience: Following snippets, we’re
   now releasing the first iteration of Quicklinks: a powerful way to save time by
   storing…'
 diffusion:
-  first_in_tracked: '[[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If
-    you have a recording with each speaker with a different microphone, or saved…]]'
+  first_in_tracked: '[[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed
+    Sidebar]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 2309
+  lag_days: 2188
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
-  theme: apps-integrations
+  theme: interface-experience
   tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 2d2e8fc3e563eec943fb03ab68a118f218fb261276058cdb1567bac601635914
+machine_hash: 24b0ca42b80aa2786c26583128676359e29ce64d48ba03b4fe50b68f1ec7f785
 product: raycast
 product_name: Raycast
 record:
@@ -54,19 +54,20 @@ record:
   slug: following-snippets-we-re-now-releasing-the-first-iteration-of-quicklinks-a-power
   source_release: raycast-2025-04-10-windows-0-21-2b5e1759
   source_type: raycast_changelog
-  theme: apps-integrations
+  theme: interface-experience
+  theme_resolution: semantic-boundary-review-v1
   title: Following snippets, we’re now releasing the first iteration of Quicklinks
   type: change
 related_changes:
-- '[[Changes/Devin/2025-04-08-our-native-linear-integration-is-now-available-turn-tickets-into-prs-by-launchin|Our
-  native Linear integration is now available!]]'
-- '[[Changes/Dify/2025-04-09-6-apps-and-integrations-changes-in-1-2-0|6 Apps and Integrations
-  changes in 1.2.0]]'
-- '[[Changes/Raycast/2025-04-09-quit-all-apps-except-frontmost-improved-handling-when-finder-or-raycast-are-fron|Quit
-  All Apps Except Frontmost]]'
+- '[[Changes/Superwhisper/2025-04-04-full-screen-support-stability-improvements|Full-screen
+  Support & Stability Improvements]]'
+- '[[Changes/Cline/2025-04-09-add-cmd-keyboard-shortcut-to-add-selected-text-to-cline|Add
+  CMD+'' keyboard shortcut to add selected text to Cline]]'
+- '[[Changes/Raycast/2025-04-10-you-can-now-access-the-info-panel-of-a-file-in-root-search-through-a-new-quick-a|Access
+  the info panel of a file in root search through a new quick action Show…]]'
 source_release: '[[Releases/Raycast/raycast-2025-04-10-windows-0-21-2b5e1759|raycast-2025-04-10-windows-0-21-2b5e1759]]'
 source_type: raycast_changelog
-theme: apps-integrations
+theme: interface-experience
 title: Following snippets, we’re now releasing the first iteration of Quicklinks
 type: change
 ---
@@ -74,7 +75,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # Following snippets, we’re now releasing the first iteration of Quicklinks
 
-**Raycast** · 2025-04-10 · [[Themes/apps-integrations|Apps and Integrations]] · [Official source](https://www.raycast.com/changelog/windows/0-21) · from [[Releases/Raycast/raycast-2025-04-10-windows-0-21-2b5e1759|Raycast windows 0.21]]
+**Raycast** · 2025-04-10 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://www.raycast.com/changelog/windows/0-21) · from [[Releases/Raycast/raycast-2025-04-10-windows-0-21-2b5e1759|Raycast windows 0.21]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -98,21 +101,21 @@ type: change
 <!-- chronolog:begin region="context" -->
 ## Also in this release
 
-- [[Changes/Raycast/2025-04-10-you-can-now-access-the-info-panel-of-a-file-in-root-search-through-a-new-quick-a|Access the info panel of a file in root search through a new quick action Show…]] · Other changes
+- [[Changes/Raycast/2025-04-10-you-can-now-access-the-info-panel-of-a-file-in-root-search-through-a-new-quick-a|Access the info panel of a file in root search through a new quick action Show…]] · Interface Experience
 - [[Changes/Raycast/2025-04-10-7-other-changes-in-raycast-windows-0-21|7 other changes in Raycast windows 0.21]] · Other changes
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Apps and Integrations
+## Nearby in Interface Experience
 
-- Earlier: 2025-04-09 · Raycast · [[Changes/Raycast/2025-04-09-quit-all-apps-except-frontmost-improved-handling-when-finder-or-raycast-are-fron|Quit All Apps Except Frontmost]]
-- Later: 2025-04-11 · Replit · [[Changes/Replit/2025-04-11-app-idea-generator-for-logged-out-visitors|App idea generator for logged-out visitors]]
+- Earlier: 2025-04-09 · Cline · [[Changes/Cline/2025-04-09-add-cmd-keyboard-shortcut-to-add-selected-text-to-cline|Add CMD+' keyboard shortcut to add selected text to Cline]]
+- Later: 2025-04-13 · Open WebUI · [[Changes/Open WebUI/2025-04-13-translation-updates-across-multiple-languages-refined-catalan-russian-chinese-si|🌍 Translation Updates Across Multiple Languages]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

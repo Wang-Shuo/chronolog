@@ -1,31 +1,21 @@
 ---
 card_id: open-webui-2026-10-29-0ef02b
 date: '2026-10-29'
-description: 'Open WebUI · 2026-10-29 · Memory and Personalization: 2 changes in v0.12.5
-  — ⚡ **Faster knowledge base commands.** Knowledge base commands such as ls, cat
-  and…'
-diffusion:
-  first_in_tracked: '[[Changes/ChatGPT/2023-07-20-we-re-starting-to-roll-out-custom-instructions-giving-you-more-control-over-chat-37833c|Custom
-    instructions are rolling out in beta]]'
-  inference: No adoption, equivalence, or causation claim.
-  lag_days: 1197
-  relation: same-theme-chronology
-  role: later-observed
-  scope: tracked-products-only
-  theme: memory
-  tracked_products_count: 45
+description: 'Open WebUI · 2026-10-29 · Other changes: 2 changes in v0.12.5 — ⚡ **Faster
+  knowledge base commands.** Knowledge base commands such as ls, cat and grep and
+  the…'
 evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: d3d840f5209c1d97197aac89057fe90fc713c11782756345e85e44ba70b72802
+machine_hash: 524bb0cc792f27af19838f7795400b3bf8912d2ca14d67d6123ca6c8ddc2c6d9
 product: open-webui
 product_name: Open WebUI
 record:
   card_id: open-webui-2026-10-29-0ef02b
   comparison: ''
   date: '2026-10-29'
-  description: 'Open WebUI — v0.12.5: 2 Memory and Personalization changes'
+  description: 'Open WebUI — v0.12.5: 2 other changes'
   evidence:
   - quote: ⚡ **Faster knowledge base commands.** Knowledge base commands such as ls,
       cat and grep and the knowledge base sync check now list files without loading
@@ -45,27 +35,22 @@ record:
   slug: 2-memory-and-personalization-changes-in-v0-12-5
   source_release: open-webui-2026-10-29-v0-12-5-github-427647877-d6957e2e
   source_type: github_releases
-  theme: memory
-  title: 2 Memory and Personalization changes in v0.12.5
+  theme: uncategorized
+  theme_resolution: semantic-boundary-review-v1
+  theme_review_reason: semantic boundary requires source-context review
+  title: 2 other changes in v0.12.5
   type: change
-related_changes:
-- '[[Changes/Raycast/2026-10-28-ai-chat-long-chats-now-open-scroll-and-stream-replies-faster-while-using-less-me-e1c669|AI
-  Chat : Long chats now open, scroll, and stream replies faster while using less memory]]'
-- '[[Changes/Codex CLI/2026-10-29-2-memory-and-personalization-changes-in-rust-v0-166-0|2
-  Memory and Personalization changes in rust-v0.166.0]]'
-- '[[Changes/LM Studio/2026-10-29-mac-added-maximum-memory-and-neural-engine-prefill-controls-for-splash-models|Mac
-  Added maximum-memory and Neural Engine Prefill controls for Splash models]]'
 source_release: '[[Releases/Open WebUI/open-webui-2026-10-29-v0-12-5-github-427647877-d6957e2e|open-webui-2026-10-29-v0-12-5-github-427647877-d6957e2e]]'
 source_type: github_releases
-theme: memory
-title: 2 Memory and Personalization changes in v0.12.5
+theme: uncategorized
+title: 2 other changes in v0.12.5
 type: change
 ---
 
 <!-- chronolog:begin region="header" -->
-# 2 Memory and Personalization changes in v0.12.5
+# 2 other changes in v0.12.5
 
-**Open WebUI** · 2026-10-29 · [[Themes/memory|Memory and Personalization]] · Digest · [Official source](https://github.com/open-webui/open-webui/releases/tag/v0.12.5) · from [[Releases/Open WebUI/open-webui-2026-10-29-v0-12-5-github-427647877-d6957e2e|v0.12.5]]
+**Open WebUI** · 2026-10-29 · Other changes · Digest · [Official source](https://github.com/open-webui/open-webui/releases/tag/v0.12.5) · from [[Releases/Open WebUI/open-webui-2026-10-29-v0-12-5-github-427647877-d6957e2e|v0.12.5]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -101,16 +86,11 @@ Source: https://github.com/open-webui/open-webui/releases/tag/v0.12.5
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Memory and Personalization
 
-- Earlier: 2026-10-29 · LM Studio · [[Changes/LM Studio/2026-10-29-mac-added-maximum-memory-and-neural-engine-prefill-controls-for-splash-models|Mac Added maximum-memory and Neural Engine Prefill controls for Splash models]]
-- Later: 2026-10-30 · ChatGPT · [[Changes/ChatGPT/2026-10-30-account-switching-is-rolling-out-to-the-chatgpt-ios-and-android-apps-you-can-sta|Account switching on iOS and Android]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
-## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-20 · ChatGPT · [[Changes/ChatGPT/2023-07-20-we-re-starting-to-roll-out-custom-instructions-giving-you-more-control-over-chat-37833c|Custom instructions are rolling out in beta]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

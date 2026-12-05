@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 23241d612d68f4f40cc6d134727bc6e52e336ae8470943a720d4ec20a1721ba2
+machine_hash: 02f5db0d74d5f8685696094e14621dc2719adec07af01f403c88312104c5633d
 product: deepseek-api
 product_name: DeepSeek API
 record:
@@ -67,6 +67,12 @@ record:
   source_release: deepseek-api-2026-07-31-2026-07-31-9665255c
   source_type: deepseek_changelog
   theme: model-support
+  theme_review:
+    rationale: A named model API becomes available; benchmarks describe that model.
+    reviewed_on: '2026-11-10'
+    reviewer: Codex · archived-evidence semantic review
+    source_sha256: 569b7048bb840024a2f86fe4e2b8956b0f1b9040f0c6d4b04aaca2071c2be9ef
+    theme: model-support
   title: DeepSeek-V4-Flash Update
   type: change
 related_changes:
@@ -87,6 +93,8 @@ type: change
 # DeepSeek-V4-Flash Update
 
 **DeepSeek API** · 2026-07-31 · [[Themes/model-support|Model Support]] · Launch · [Official source](https://api-docs.deepseek.com/updates/#date-2026-07-31) · from [[Releases/DeepSeek API/deepseek-api-2026-07-31-2026-07-31-9665255c|DeepSeek API updates — 2026-07-31]]
+
+Theme classification reviewed: 2026-11-10 · Codex · archived-evidence semantic review. This is not a capability launch-date review.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -129,7 +137,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

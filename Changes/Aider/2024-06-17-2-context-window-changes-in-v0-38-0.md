@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 0926dfd7483a0a627b919d16ee30783de4eae218114ccb6d47dad63f352596b7
+machine_hash: 06fb68c9c7a19b3186833f57b01037f1ab63ccc0adde6bbf74d363e23037e2cb
 product: aider
 product_name: Aider
 record:
@@ -59,6 +59,8 @@ type: change
 # 2 Context Window changes in v0.38.0
 
 **Aider** · 2024-06-17 · [[Themes/context-window|Context Window]] · Digest · [Official source](https://github.com/Aider-AI/aider/releases/tag/v0.38.0) · from [[Releases/Aider/aider-2024-06-17-v0-38-0-github-160759747-1e2df2e4|v0.38.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -82,13 +84,13 @@ Source: https://github.com/Aider-AI/aider/releases/tag/v0.38.0
 ## Nearby in Context Window
 
 - Earlier: 2024-06-15 · Ollama · [[Changes/Ollama/2024-06-15-2-context-window-changes-in-v0-1-45|2 Context Window changes in v0.1.45]]
-- Later: 2024-06-18 · Gemini · [[Changes/Gemini/2024-06-18-gemini-advanced-features-available-in-india|Gemini Advanced features available in India]]
+- Later: 2024-06-24 · Aider · [[Changes/Aider/2024-06-24-improved-error-info-for-token-limit-errors|Improved error info for token limit errors]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

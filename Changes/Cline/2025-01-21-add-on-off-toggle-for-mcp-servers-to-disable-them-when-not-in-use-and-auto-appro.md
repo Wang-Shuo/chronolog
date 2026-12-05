@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: b534ecd66b80eee2b8cc2602231c1ada6698f405ae3403599f30633ffbbdcd1b
+machine_hash: 91cfc07238ffce0f25bdb87ed142d5f33b0a864ba40efa7c04f3b5ffa03c85ed
 product: cline
 product_name: Cline
 record:
@@ -59,6 +59,8 @@ type: change
 # Add on/off toggle for MCP servers to disable them when not in use, and auto-approve…
 
 **Cline** · 2025-01-21 · [[Themes/apps-integrations|Apps and Integrations]] · [Official source](https://github.com/cline/cline/releases/tag/v3.2.0) · from [[Releases/Cline/cline-2025-01-21-v3-2-0-github-195907436-b610f726|v3.2.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -84,7 +86,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

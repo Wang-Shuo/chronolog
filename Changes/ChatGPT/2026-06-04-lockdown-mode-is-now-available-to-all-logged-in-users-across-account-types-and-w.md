@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: launch
-machine_hash: 5714a17d31ee3e229a3eda3e4d2d994c9d7ab3d7d9464bacf29a47b794bb52c7
+machine_hash: cd3722a0a38e554c5efd4194fcbed2fc0a3da936367be9107549fe0be4c8006a
 product: chatgpt
 product_name: ChatGPT
 record:
@@ -78,10 +78,9 @@ record:
   title: Lockdown Mode is now available to all logged-in users
   type: change
 related_changes:
-- '[[Changes/Cline/2026-06-03-update-vs-code-extension-dependencies-to-resolve-security-issues-in-xmldom-xmldo|Update
-  VS Code extension dependencies to resolve security issues…]]'
 - '[[Changes/Cursor/2026-06-03-enterprise-customers-can-now-manage-multiple-cursor-teams-from-one-place-with-di|Enterprise
   customers can now manage multiple Cursor teams from one place…]]'
+- '[[Changes/Cursor/2026-06-03-teams|Teams]]'
 - '[[Changes/Devin/2026-06-03-settings-improvements|Settings Improvements]]'
 source_release: '[[Releases/ChatGPT/chatgpt-2026-06-04-lockdown-mode-is-now-available-to-all-logged-in-users-f7dcb357|chatgpt-2026-06-04-lockdown-mode-is-now-available-to-all-logged-in-users-f7dcb357]]'
 source_type: chatgpt_changelog
@@ -94,6 +93,8 @@ type: change
 # Lockdown Mode is now available to all logged-in users
 
 **ChatGPT** · 2026-06-04 · [[Themes/safety-privacy|Safety and Privacy]] · Launch · [Official source](https://help.openai.com/en/articles/6825453-chatgpt-release-notes#lockdown-mode-is-now-available-to-all-logged-in-users) · from [[Releases/ChatGPT/chatgpt-2026-06-04-lockdown-mode-is-now-available-to-all-logged-in-users-f7dcb357|Lockdown Mode is now available to all logged-in users]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -116,7 +117,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

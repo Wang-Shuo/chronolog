@@ -1,23 +1,24 @@
 ---
 card_id: replit-2025-02-07-87ed8d
 date: '2025-02-07'
-description: 'Replit · 2025-02-07 · Mobile and Desktop: Replit Mobile has been completely
-  rebuilt from the ground up! The new mobile app delivers a faster, more intuitive…'
+description: 'Replit · 2025-02-07 · Reliability and Performance: Replit Mobile has
+  been completely rebuilt from the ground up! The new mobile app delivers a faster,
+  more…'
 diffusion:
-  first_in_tracked: '[[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command
-    + R to insert a speaker label (ctrl + R on Windows)]]'
+  first_in_tracked: '[[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening
+    Projects is now much faster]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 2280
+  lag_days: 2272
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
-  theme: mobile-desktop
+  theme: reliability-performance
   tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 7b545b77483c6dc6ba6c35a6f4f3fe4f5384eaeb559e502dd4639d0124fdcfa7
+machine_hash: faca06b9821e29f979c213f1a5ab60babde0e415519154119133f47b0b2322d5
 product: replit
 product_name: Replit
 record:
@@ -41,19 +42,19 @@ record:
   slug: replit-mobile
   source_release: replit-2025-02-07-2025-02-07-c5bc91d9
   source_type: replit_changelog
-  theme: mobile-desktop
+  theme: reliability-performance
+  theme_resolution: semantic-boundary-review-v1
   title: Replit Mobile
   type: change
 related_changes:
-- '[[Changes/Ollama/2025-02-05-new-ollama-darwin-tgz-package-for-macos-that-replaces-the-previous-ollama-darwin|New
-  ollama-darwin.tgz package for macOS that replaces the previous ollama-darwin…]]'
-- "[[Changes/Suno/2025-02-06-expand-your-favorite-track-moments-and-make-your-sound-hit-even-harder-covers-pe|\U0001F6A8
-  Extend is live on iOS!]]"
-- '[[Changes/Suno/2025-02-06-hype-up-your-friends-give-props-where-they-re-due-or-start-a-lyrical-debate-the|Hype
-  up your friends, give props where they’re due, or start a lyrical debate—the…]]'
+- '[[Changes/Dify/2025-02-07-2-reliability-and-performance-changes-in-0-15-3|2 Reliability
+  and Performance changes in 0.15.3]]'
+- '[[Changes/Lovable/2025-02-07-from-python-to-go-https-lovable-dev-blog-from-python-to-go-for-stability-respons|From
+  Python to Go((source link) for stability…]]'
+- '[[Changes/Replit/2025-02-07-improved-database-viewer|Improved database viewer]]'
 source_release: '[[Releases/Replit/replit-2025-02-07-2025-02-07-c5bc91d9|replit-2025-02-07-2025-02-07-c5bc91d9]]'
 source_type: replit_changelog
-theme: mobile-desktop
+theme: reliability-performance
 title: Replit Mobile
 type: change
 ---
@@ -61,7 +62,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # Replit Mobile
 
-**Replit** · 2025-02-07 · [[Themes/mobile-desktop|Mobile and Desktop]] · Launch · [Official source](https://docs.replit.com/updates/2025/02/07/changelog) · from [[Releases/Replit/replit-2025-02-07-2025-02-07-c5bc91d9|Replit updates — 2025-02-07]]
+**Replit** · 2025-02-07 · [[Themes/reliability-performance|Reliability and Performance]] · Launch · [Official source](https://docs.replit.com/updates/2025/02/07/changelog) · from [[Releases/Replit/replit-2025-02-07-2025-02-07-c5bc91d9|Replit updates — 2025-02-07]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -80,16 +83,16 @@ type: change
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Mobile and Desktop
+## Nearby in Reliability and Performance
 
-- Earlier: 2025-02-06 · Suno · [[Changes/Suno/2025-02-06-hype-up-your-friends-give-props-where-they-re-due-or-start-a-lyrical-debate-the|Hype up your friends, give props where they’re due, or start a lyrical debate—the…]]
-- Later: 2025-02-14 · ChatGPT · [[Changes/ChatGPT/2025-02-14-confirmation-dialog-for-logging-out-ios-web|Confirmation dialog for logging out (iOS, web)]]
+- Earlier: 2025-02-07 · Lovable · [[Changes/Lovable/2025-02-07-from-python-to-go-https-lovable-dev-blog-from-python-to-go-for-stability-respons|From Python to Go((source link) for stability…]]
+- Later: 2025-02-11 · Gamma · [[Changes/Gamma/2025-02-11-finding-the-perfect-layout-just-got-easier-you-can-now-search-within-the-insert|Search in the Insert Menu!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: b37f5743c5e7456f56464abf46219003e9b8bb839c44d0492b13925c75b106aa
+machine_hash: e47a11c5d5046c1061a069a598ebb0f4a633984f6fb59b52b73adfee875023a1
 product: raycast
 product_name: Raycast
 record:
@@ -45,11 +45,11 @@ record:
     Raycast'
   type: change
 related_changes:
+- '[[Changes/Raycast/2024-05-08-open-camera-added-a-setting-to-exclude-wallpaper-from-the-photo|Open
+  Camera: Added a setting to exclude wallpaper from the photo]]'
 - '[[Changes/Descript/2024-06-04-import-media-from-a-youtube-and-giphy|Import media
   from a YouTube and GIPHY]]'
 - '[[Changes/Descript/2024-06-04-media|Media]]'
-- '[[Changes/Superwhisper/2024-06-06-new-super-mode-experimental-still-see-launch-video|New
-  Super mode (experimental still - see launch video)]]'
 source_release: '[[Releases/Raycast/raycast-2024-06-19-macos-v1-1-77-0-b1271bee|raycast-2024-06-19-macos-v1-1-77-0-b1271bee]]'
 source_type: raycast_changelog
 theme: multimodal
@@ -62,6 +62,8 @@ type: change
 # Calendar: You can now join FaceTime and chorus.ai video meetings right from Raycast
 
 **Raycast** · 2024-06-19 · [[Themes/multimodal|Multimodal Input]] · [Official source](https://www.raycast.com/changelog/macos-v1/1-77-0) · from [[Releases/Raycast/raycast-2024-06-19-macos-v1-1-77-0-b1271bee|Raycast macos-v1 1.77.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -81,14 +83,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Multimodal Input
 
-- Earlier: 2024-06-06 · Superwhisper · [[Changes/Superwhisper/2024-06-06-new-super-mode-experimental-still-see-launch-video|New Super mode (experimental still - see launch video)]]
+- Earlier: 2024-06-04 · Descript · [[Changes/Descript/2024-06-04-media|Media]]
 - Later: 2024-07-01 · Runway · [[Changes/Runway/2024-07-01-gen-3-alpha-is-the-first-of-an-upcoming-series-of-models-trained-by-runway-on-a|Gen-3 Alpha Text to Video]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

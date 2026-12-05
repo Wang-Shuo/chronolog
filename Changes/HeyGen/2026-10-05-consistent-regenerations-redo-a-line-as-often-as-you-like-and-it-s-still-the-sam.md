@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 1dff49d938a9f04190da2f3a8a757220130751c30753ac6a3c5fffff8a0d9fb0
+machine_hash: f5e68109171205711db72bceb2ab711f80ebdb3c2b5828e6e73ed183eb59c9b4
 product: heygen
 product_name: HeyGen
 record:
@@ -60,6 +60,8 @@ type: change
 # Consistent regenerations: Redo a line as often as you like and it's still the same voice
 
 **HeyGen** · 2026-10-05 · [[Themes/voice|Voice and Audio]] · [Official source](https://heygen.noticeable.news/publications/heygen-voices-now-supports-elevenlabs-v4) · from [[Releases/HeyGen/heygen-2026-10-05-https-heygen-noticeable-news-publications-heygen-voices-now-supp-71bff816|HeyGen Voices now supports ElevenLabs v4]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -85,7 +87,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

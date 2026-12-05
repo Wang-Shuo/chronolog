@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 2b8c74d28d654a8d0189e099e0643fb2fc0bb80470ddaba256d0bfd176aa777f
+machine_hash: 8e48b7b377275bb1d7c53d7e2983b56a342e80df540212d12caa297d6bbd3538
 product: superwhisper
 product_name: Superwhisper
 record:
@@ -54,10 +54,10 @@ record:
   title: Improved handling of longer recordings with the S1-mini model for more reliable…
   type: change
 related_changes:
-- '[[Changes/Google Antigravity/2026-09-22-right-clicking-an-image-caption-or-an-enlarged-image-no-longer-pops-open-the-thu|Right-clicking
-  an image caption or an enlarged image no longer pops open…]]'
 - '[[Changes/ChatGPT/2026-09-23-live-now-supports-plugins-on-web-ios-and-android-you-can-use-the-plugins-and-con-88a242|Use
   plugins in Voice and get work done by speaking]]'
+- '[[Changes/Microsoft 365 Copilot/2026-09-23-find-meetings-based-on-topics-and-keywords-android-windows-ios-mac-microsoft-365|Find
+  meetings based on topics and keywords Android, Windows, iOS…]]'
 - '[[Changes/OpenClaw/2026-09-23-18-voice-and-audio-changes-in-v2026-9-6|18 Voice
   and Audio changes in v2026.9.6]]'
 source_release: '[[Releases/Superwhisper/superwhisper-2026-09-23-macos-2-18-4-e9d52beb|superwhisper-2026-09-23-macos-2-18-4-e9d52beb]]'
@@ -71,6 +71,8 @@ type: change
 # Improved handling of longer recordings with the S1-mini model for more reliable…
 
 **Superwhisper** · 2026-09-23 · [[Themes/voice|Voice and Audio]] · [Official source](https://superwhisper.com/changelog?platform=macos) · from [[Releases/Superwhisper/superwhisper-2026-09-23-macos-2-18-4-e9d52beb|Superwhisper macOS 2.18.4]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -96,7 +98,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

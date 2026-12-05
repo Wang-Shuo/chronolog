@@ -1,23 +1,23 @@
 ---
 card_id: ollama-2026-02-27-5ebe9e
 date: '2026-02-27'
-description: 'Ollama · 2026-02-27 · Multimodal Input: [Qwen 3.5](https://ollama.com/library/qwen3.5):
+description: 'Ollama · 2026-02-27 · Model Support: [Qwen 3.5](https://ollama.com/library/qwen3.5):
   a family of open-source multimodal models that delivers exceptional…'
 diffusion:
-  first_in_tracked: '[[Changes/Descript/2018-11-16-descript-now-supports-video|Video
-    Playback]]'
+  first_in_tracked: '[[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We
+    made more improvements to the ChatGPT model!]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 2660
+  lag_days: 1145
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
-  theme: multimodal
+  theme: model-support
   tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 5686aa44bd60a35aad130be17bfb4d6675d1ae62f7b323297eadf53684d33225
+machine_hash: f264767859c9b4bcb577d8913cdaa48e94ea327201c23a479e8fb3bfc3c2feed
 product: ollama
 product_name: Ollama
 record:
@@ -39,33 +39,21 @@ record:
   slug: qwen-3-5-https-ollama-com-library-qwen3-5-a-family-of-open-source-multimodal-mod
   source_release: ollama-2026-02-27-v0-17-4-github-291188052-d7cfa045
   source_type: github_releases
-  theme: multimodal
-  theme_matches:
-  - matched_terms:
-    - multimodal
-    score: 110
-    theme: multimodal
-  - matched_terms:
-    - models
-    score: 50
-    theme: model-support
-  - matched_terms:
-    - performance
-    score: 50
-    theme: reliability-performance
+  theme: model-support
+  theme_resolution: semantic-boundary-review-v1
   title: '[Qwen 3.5](https://ollama.com/library/qwen3.5): a family of open-source
     multimodal…'
   type: change
 related_changes:
-- '[[Changes/HeyGen/2026-02-17-why-it-matters-the-best-video-ideas-happen-mid-conversation-now-you-don-t-have-t|Why
-  it matters: The best video ideas happen mid-conversation]]'
-- '[[Changes/HeyGen/2026-02-20-heygen-s-homepage-has-been-redesigned-to-help-you-start-the-right-video-workflow|Introducing
-  the redesigned homepage]]'
-- "[[Changes/Open WebUI/2026-02-23-text-file-type-detection-fix-typescript-and-other-text-files-that-were-mis-detec|\U0001F4C4
-  Text file type detection fix. TypeScript and other text files…]]"
+- '[[Changes/Codex CLI/2026-02-26-4-model-support-changes-in-rust-v0-106-0|4 Model
+  Support changes in rust-v0.106.0]]'
+- '[[Changes/Cline/2026-02-27-4-model-support-changes-in-v3-68-0|4 Model Support changes
+  in v3.68.0]]'
+- '[[Changes/LM Studio/2026-02-27-connect-to-remote-instances-of-lm-studio-load-your-models-and-use-them-as-if-the|Connect
+  to remote instances of LM Studio, load your models, and use them as if they…]]'
 source_release: '[[Releases/Ollama/ollama-2026-02-27-v0-17-4-github-291188052-d7cfa045|ollama-2026-02-27-v0-17-4-github-291188052-d7cfa045]]'
 source_type: github_releases
-theme: multimodal
+theme: model-support
 title: Qwen 3.5((source link) a family of open-source multimodal…
 type: change
 ---
@@ -73,7 +61,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # [Qwen 3.5](https://ollama.com/library/qwen3.5): a family of open-source multimodal…
 
-**Ollama** · 2026-02-27 · [[Themes/multimodal|Multimodal Input]] · [Official source](https://github.com/ollama/ollama/releases/tag/v0.17.4) · from [[Releases/Ollama/ollama-2026-02-27-v0-17-4-github-291188052-d7cfa045|v0.17.4]]
+**Ollama** · 2026-02-27 · [[Themes/model-support|Model Support]] · [Official source](https://github.com/ollama/ollama/releases/tag/v0.17.4) · from [[Releases/Ollama/ollama-2026-02-27-v0-17-4-github-291188052-d7cfa045|v0.17.4]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -90,16 +80,16 @@ type: change
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Multimodal Input
+## Nearby in Model Support
 
-- Earlier: 2026-02-23 · Open WebUI · [[Changes/Open WebUI/2026-02-23-text-file-type-detection-fix-typescript-and-other-text-files-that-were-mis-detec|📄 Text file type detection fix. TypeScript and other text files…]]
-- Later: 2026-03-02 · Codex CLI · [[Changes/Codex CLI/2026-03-02-2-multimodal-input-changes-in-rust-v0-107-0|2 Multimodal Input changes in rust-v0.107.0]]
+- Earlier: 2026-02-27 · LM Studio · [[Changes/LM Studio/2026-02-27-connect-to-remote-instances-of-lm-studio-load-your-models-and-use-them-as-if-the|Connect to remote instances of LM Studio, load your models, and use them as if they…]]
+- Later: 2026-03-01 · Open WebUI · [[Changes/Open WebUI/2026-03-01-8-model-support-changes-in-v0-8-6|8 Model Support changes in v0.8.6]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

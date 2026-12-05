@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 6e5eb9cfc26f85a8072d98ae7832c245fdb3e7be14c99c427541b87a0ec48b62
+machine_hash: 065bc2982eac7193ec3f016b241a02e2f5129e7b31d5b2bf01bf22957f7f6756
 product: descript
 product_name: Descript
 record:
@@ -59,6 +59,8 @@ type: change
 # Improved aliasing issues when downscaling images and video
 
 **Descript** · 2024-08-27 · [[Themes/multimodal|Multimodal Input]] · [Official source](https://feedback.descript.com/changelog/release-version-97) · from [[Releases/Descript/descript-2024-08-27-66cdf5a851f2c1fb7962ec40-174db0e1|Release Version 97]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -85,7 +87,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

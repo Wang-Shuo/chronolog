@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: d12eb9dd540e07efdc3b035aa9ad12f99a2744553682b72bfb3b9606dea55f42
+machine_hash: 480b9e5c38ce958f29059071f467b2071553c6ba8b0bfa7a3903e485208839ae
 product: claude-code
 product_name: Claude Code
 record:
@@ -62,6 +62,8 @@ type: change
 # WSL2: image paste from Windows clipboard now works via a PowerShell fallback…
 
 **Claude Code** · 2026-05-08 · [[Themes/multimodal|Multimodal Input]] · [Official source](https://github.com/anthropics/claude-code/releases/tag/v2.1.136) · from [[Releases/Claude Code/claude-code-2026-05-08-v2-1-136-github-319609716-58f21368|v2.1.136]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -89,7 +91,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

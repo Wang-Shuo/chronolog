@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 360980d37303afcd804cbe83bae1fb91dd26743bb09308678fdcf23ad7833b84
+machine_hash: 1a6972c3ff4e5e0def41b3d329fb4325739639bc15190fabd5210d9a84ca9190
 product: raycast
 product_name: Raycast
 record:
@@ -42,7 +42,8 @@ record:
     keys'
   type: change
 related_changes:
-- '[[Changes/Descript/2024-10-08-editor-updates|Editor Updates]]'
+- '[[Changes/AnythingLLM/2024-10-03-1417-completion-timeout-by-timothycarambat-in-https-github-com-mintplex-labs-any|1417
+  completion timeout]]'
 - '[[Changes/Cline/2024-10-09-no-more-staring-at-loading-spinners-responses-are-now-streamed-into-the-editor-a|No
   more staring at loading spinners: Responses are now streamed into the editor…]]'
 - '[[Changes/Cursor/2024-10-09-vs-code-1-93-1-cursor-is-now-based-on-vs-code-1-93-1-c087f6|VS
@@ -59,6 +60,8 @@ type: change
 # Search Emoji & Symbols : Added symbols for Return, Tab, Escape, and Forward-Delete keys
 
 **Raycast** · 2024-10-09 · [[Themes/editor-experience|Editor Experience]] · [Official source](https://www.raycast.com/changelog/macos-v1/1-84-0) · from [[Releases/Raycast/raycast-2024-10-09-macos-v1-1-84-0-e92e4815|Raycast macos-v1 1.84.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,7 +89,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

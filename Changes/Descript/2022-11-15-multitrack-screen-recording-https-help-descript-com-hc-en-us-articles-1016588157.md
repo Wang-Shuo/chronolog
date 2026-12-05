@@ -15,7 +15,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 73834e41455259b7b13c225a3f66165cb0bb9185b68b69c56d5128f2bfc2969f
+machine_hash: eebe7df3ed83d6c48c78df06cdb32ea65bd6a2d6336d122fd98f5d157b84cf57
 product: descript
 product_name: Descript
 record:
@@ -68,6 +68,8 @@ type: change
 # [Multitrack screen…
 
 **Descript** · 2022-11-15 · [[Themes/editor-experience|Editor Experience]] · [Official source](https://feedback.descript.com/changelog/version-52-release) · from [[Releases/Descript/descript-2022-11-15-6390ca244a4a0d64fa5651e3-75c38e8c|Version 52 Release]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -80,7 +82,7 @@ type: change
 ## Also in this release
 
 - [[Changes/Descript/2022-11-15-new-properties-panel-https-help-descript-com-hc-en-us-articles-10327905838349-pr|New properties…]] · Presentation Creation
-- [[Changes/Descript/2022-11-15-premium-stock-media-https-help-descript-com-hc-en-us-articles-10165831753997-sto|Premium stock…]] · Music Generation
+- [[Changes/Descript/2022-11-15-premium-stock-media-https-help-descript-com-hc-en-us-articles-10165831753997-sto|Premium stock…]] · Files and Data
 - [[Changes/Descript/2022-11-15-the-all-new-version-of-descript|The all-new version of Descript]] · Video Generation
 - [[Changes/Descript/2022-11-15-green-screen-https-help-descript-com-hc-en-us-articles-10327693275405-green-scre|Green…]] · Multimodal Input
 - [[Changes/Descript/2022-11-15-7-other-changes-in-version-52-release|7 other changes in Version 52 Release]] · Other changes
@@ -96,7 +98,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 889f40426913bb78ef85cac7440a56ceb25b1729b8c958969a23729359f5ee28
+machine_hash: e3a50919b2294466285ccee2685db419712310d1f37c068b688db91acd8e30ad
 product: superwhisper
 product_name: Superwhisper
 record:
@@ -43,10 +43,10 @@ record:
   title: New accessibility installation dialog and confirmation flow
   type: change
 related_changes:
+- '[[Changes/Raycast/2022-02-09-window-management-moving-and-resizing-windows-now-works-correctly-when-enhanced|Window
+  Management: Moving and resizing windows now works correctly…]]'
 - '[[Changes/Raycast/2022-10-26-ventura-settings-improved-compatibility-with-settings-in-ventura-including-suppo|Ventura
   Settings: Improved compatibility with settings in Ventura, including support…]]'
-- '[[Changes/Raycast/2022-11-09-root-search-application-names-should-be-correctly-localized-even-if-spotlight-in|Root
-  Search: Application names should be correctly localized even if Spotlight…]]'
 - '[[Changes/Raycast/2023-05-24-theme-studio-the-color-indicators-in-the-inspector-now-have-borders-to-improve-a|Theme
   Studio: The color indicators in the inspector now have borders to improve…]]'
 source_release: '[[Releases/Superwhisper/superwhisper-2023-08-17-macos-1-12-3-601e1917|superwhisper-2023-08-17-macos-1-12-3-601e1917]]'
@@ -60,6 +60,8 @@ type: change
 # New accessibility installation dialog and confirmation flow
 
 **Superwhisper** · 2023-08-17 · [[Themes/accessibility-localization|Accessibility and Localization]] · [Official source](https://superwhisper.com/changelog?platform=macos) · from [[Releases/Superwhisper/superwhisper-2023-08-17-macos-1-12-3-601e1917|Superwhisper macOS 1.12.3]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -84,7 +86,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-11-19 · Raycast · [[Changes/Raycast/2020-11-19-improved-searching-for-localized-application-and-preference-names|Improved searching for localized application and preference names]]
+- Earliest classified record in the tracked set (unreviewed): 2020-11-19 · Raycast · [[Changes/Raycast/2020-11-19-improved-searching-for-localized-application-and-preference-names|Improved searching for localized application and preference names]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

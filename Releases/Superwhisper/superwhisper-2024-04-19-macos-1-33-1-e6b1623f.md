@@ -2,8 +2,8 @@
 changes_count: 4
 date: '2024-04-19'
 description: 'Superwhisper release Superwhisper macOS 1.33.1 on 2024-04-19: 4 tracked
-  changes across Reliability and Performance, Editor Experience'
-machine_hash: fc4281812c939baa31922ce827c048e39c2e3ec5a7b24b2c12bf901e6bff03f2
+  changes across Reliability and Performance, Interface Experience'
+machine_hash: fd857b87e697feeba0a20d69930625453c0de42ce00a93fe327e02ba2bffa535
 product: superwhisper
 product_name: Superwhisper
 record:
@@ -45,6 +45,6 @@ Tracked 4 cards from 5 candidate lines; 1 line pending review.
 <!-- chronolog:begin region="cards" -->
 - [[Changes/Superwhisper/2024-04-19-performance-improvements-for-switching-between-recordings-in-history|Performance improvements for switching between recordings in History]] · Reliability and Performance
 - [[Changes/Superwhisper/2024-04-19-progress-bar-speed-adapts-to-estimate-time-more-closely|Progress bar speed adapts to estimate time more closely]] · Reliability and Performance
-- [[Changes/Superwhisper/2024-04-19-rename-speakers-tab-to-segments|Rename speakers tab to Segments]] · Editor Experience
+- [[Changes/Superwhisper/2024-04-19-rename-speakers-tab-to-segments|Rename speakers tab to Segments]] · Interface Experience
 - [[Changes/Superwhisper/2024-04-19-performance-improvements-for-history-open|Performance improvements for History open]] · Reliability and Performance
 <!-- chronolog:end -->

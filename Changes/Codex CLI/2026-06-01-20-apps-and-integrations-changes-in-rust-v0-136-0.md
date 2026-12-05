@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 7b059415e58d9f8ef9274c7c9bbe91f7a56807063c6580358e2c399c92afff29
+machine_hash: b0daa1ad1e6d11e76eb87160c064aa60445f34d4577bd171f9efe8c7d36e9e92
 product: codex-cli
 product_name: Codex CLI
 record:
@@ -109,6 +109,8 @@ type: change
 # 20 Apps and Integrations changes in rust-v0.136.0
 
 **Codex CLI** · 2026-06-01 · [[Themes/apps-integrations|Apps and Integrations]] · Digest · [Official source](https://github.com/openai/codex/releases/tag/rust-v0.136.0) · from [[Releases/Codex CLI/codex-cli-2026-06-01-rust-v0-136-0-github-332669350-976b06b6|0.136.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -178,13 +180,13 @@ Source: https://github.com/openai/codex/releases/tag/rust-v0.136.0
 ## Nearby in Apps and Integrations
 
 - Earlier: 2026-05-30 · OpenCode · [[Changes/OpenCode/2026-05-30-sessions-can-now-store-custom-metadata-through-the-api-and-sdk|Sessions can now store custom metadata through the API and SDK]]
-- Later: 2026-06-01 · ElevenLabs · [[Changes/ElevenLabs/2026-06-01-sdk-releases|SDK Releases]]
+- Later: 2026-06-01 · ElevenLabs · [[Changes/ElevenLabs/2026-06-01-elevenagents|ElevenAgents]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

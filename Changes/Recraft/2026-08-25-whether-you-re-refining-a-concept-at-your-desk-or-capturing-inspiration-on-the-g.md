@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: d4d06b9b70dd72d4a1cdea804d6ce3520e56f86fefe7b9352fd1f5a5962cc07c
+machine_hash: b37186e527748d362cf263a555d37b19e0b140c8b5eef582f6e8857790c4c7d9
 product: recraft
 product_name: Recraft
 record:
@@ -57,10 +57,10 @@ record:
     the go…
   type: change
 related_changes:
-- '[[Changes/Raycast/2026-08-25-raycast-2-0-is-out-of-beta-9d780d|Raycast 2.0 is out
-  of Beta!]]'
-- '[[Changes/Raycast/2026-08-25-during-the-beta-all-of-our-pro-features-were-available-for-free-while-we-tested|During
-  the beta, all of our Pro features were available for free while we tested…]]'
+- '[[Changes/Open WebUI/2026-08-25-4-voice-and-audio-changes-in-v0-11-1|4 Voice and
+  Audio changes in v0.11.1]]'
+- '[[Changes/Raycast/2026-08-25-dictation-added-a-word-count-to-the-details-of-each-entry-in-dictation-history|Dictation
+  : Added a word count to the details of each entry in dictation history]]'
 - '[[Changes/Raycast/2026-08-25-5-voice-and-audio-changes-in-raycast-windows-2-0|5
   Voice and Audio changes in Raycast windows 2.0]]'
 source_release: '[[Releases/Recraft/recraft-2026-08-25-6a9adcf7a2814679902add91-8f272a53|recraft-2026-08-25-6a9adcf7a2814679902add91-8f272a53]]'
@@ -75,6 +75,8 @@ type: change
 # Whether you're refining a concept at your desk or capturing inspiration on the go…
 
 **Recraft** · 2026-08-25 · [[Themes/voice|Voice and Audio]] · [Official source](https://feedback.recraft.ai/changelog/voice-input) · from [[Releases/Recraft/recraft-2026-08-25-6a9adcf7a2814679902add91-8f272a53|Voice Input]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -99,7 +101,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

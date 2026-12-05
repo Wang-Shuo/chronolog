@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 27fbf67a882e97a2c64c86762caa75728da61b6fc93734ab4f1b2668a9f25e95
+machine_hash: 31af7650b7879e4e6a843bcbcd93a35cf08a26b0013329fa1bea9c70b7a4d115
 product: ollama
 product_name: Ollama
 record:
@@ -64,6 +64,8 @@ type: change
 # 3 Voice and Audio changes in v0.40.12
 
 **Ollama** · 2026-10-27 · [[Themes/voice|Voice and Audio]] · Digest · [Official source](https://github.com/ollama/ollama/releases/tag/v0.40.12) · from [[Releases/Ollama/ollama-2026-10-27-v0-40-12-github-424898500-14e64d40|v0.40.12]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -97,7 +99,7 @@ Source: https://github.com/ollama/ollama/releases/tag/v0.40.12
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

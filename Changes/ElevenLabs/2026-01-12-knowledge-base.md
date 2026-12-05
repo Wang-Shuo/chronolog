@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 2fa31e88b0866811f6fcd9aef6ac76f8cd7d989ac0af762b16d094a5776e0606
+machine_hash: 0c3d23677d75c58bc96518af48021a91c680beab88325419df4aa907bb3a9b7a
 product: elevenlabs
 product_name: ElevenLabs
 record:
@@ -63,6 +63,8 @@ type: change
 # Knowledge Base
 
 **ElevenLabs** · 2026-01-12 · [[Themes/file-data|Files and Data]] · Launch · [Official source](https://elevenlabs.io/docs/changelog/2026/1/12) · from [[Releases/ElevenLabs/elevenlabs-2026-01-12-2026-01-12-102f5bca|ElevenLabs updates — 2026-01-12]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -84,8 +86,7 @@ type: change
 - [[Changes/ElevenLabs/2026-01-12-agents-platform|Agents Platform]] · Agent Mode
 - [[Changes/ElevenLabs/2026-01-12-speech-to-text|Speech to Text]] · Voice and Audio
 - [[Changes/ElevenLabs/2026-01-12-speech-to-text-995b34|Speech to Text]] · Voice and Audio
-- [[Changes/ElevenLabs/2026-01-12-mcp-server|MCP Server]] · Apps and Integrations
-- [[Changes/ElevenLabs/2026-01-12-sdk-releases|SDK Releases]] · Apps and Integrations
+- [[Changes/ElevenLabs/2026-01-12-mcp-server|MCP Server]] · Model Support
 - [[Changes/ElevenLabs/2026-01-12-python-sdk|Python SDK]] · Voice and Audio
 - [[Changes/ElevenLabs/2026-01-12-javascript-sdk|JavaScript SDK]] · Voice and Audio
 - [[Changes/ElevenLabs/2026-01-12-agents-platform-dbe011|Agents Platform]] · Agent Mode
@@ -101,7 +102,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-in-document-export-there-s-a-field-where-the-user-can-add-the-number-of-seconds|Timecode offset]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-in-document-export-there-s-a-field-where-the-user-can-add-the-number-of-seconds|Timecode offset]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

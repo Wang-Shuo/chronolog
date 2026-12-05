@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: afb629b42c72febf9128dafd66db32b725f97e2ae4f6cfa89effedbacdcde426
+machine_hash: a0dd811d079a078d5890eb8d0a4ad5fcf753dee8ffd044b4fb1b04a8d0d9d5d7
 product: aider
 product_name: Aider
 record:
@@ -60,6 +60,8 @@ type: change
 # Default OpenAI model is now `gpt-4o-2024-08-06`
 
 **Aider** · 2024-08-23 · [[Themes/model-support|Model Support]] · [Official source](https://github.com/Aider-AI/aider/releases/tag/v0.52.0) · from [[Releases/Aider/aider-2024-08-23-v0-52-0-github-171697898-902b71ba|Aider v0.52.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,7 +88,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

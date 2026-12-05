@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: acdc5fc461480e84e4c0dc6c1ec593087262fa61de011468d9d93778146d1e95
+machine_hash: d0237a6ae3c35a6f957bba3a5561321b08c6b9f25af71dd932764f97d0563113
 product: heygen
 product_name: HeyGen
 record:
@@ -67,6 +67,8 @@ type: change
 # Pick from 12 templates that automatically add visual hooks pulled from your script…
 
 **HeyGen** · 2026-02-11 · [[Themes/multimodal|Multimodal Input]] · [Official source](https://heygen.noticeable.news/publications/introducing-edit-styles-for-heygen-mobile) · from [[Releases/HeyGen/heygen-2026-02-11-https-heygen-noticeable-news-publications-introducing-edit-style-f7692b2c|Introducing Edit Styles for HeyGen Mobile]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -79,7 +81,6 @@ type: change
 ## Also in this release
 
 - [[Changes/HeyGen/2026-02-11-if-you-ve-been-exporting-to-capcut-or-another-editor-just-to-add-captions-and-ef|If you've been exporting to CapCut or another editor just to add captions…]] · Editor Experience
-- [[Changes/HeyGen/2026-02-11-how-it-works-open-any-video-tap-edit-styles-pick-a-template-post|How it works: Open any video → tap Edit Styles → pick a template → post]] · Multimodal Input
 - [[Changes/HeyGen/2026-02-11-turn-your-avatar-videos-into-post-ready-content-in-seconds|Turn your avatar videos into post-ready content in seconds]] · Video Generation
 - [[Changes/HeyGen/2026-02-11-what-s-new-12-templates-4-visual-hooks-8-caption-styles-automatic-hook-extractio|What's new: → 12 templates (4 visual hooks + 8 caption styles) → Automatic hook…]] · Video Generation
 <!-- chronolog:end -->
@@ -94,7 +95,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

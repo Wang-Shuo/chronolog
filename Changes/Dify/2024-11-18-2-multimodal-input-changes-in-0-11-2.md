@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: edb6dec673bfb0f1dd1d24102619ddd6b958c6a2f4ecbab59cc63e0592caf226
+machine_hash: ef0fc81fd51618fa14458408df4aa7e86c61a6612272feac739d92374a804419
 product: dify
 product_name: Dify
 record:
@@ -60,6 +60,8 @@ type: change
 # 2 Multimodal Input changes in 0.11.2
 
 **Dify** · 2024-11-18 · [[Themes/multimodal|Multimodal Input]] · Digest · [Official source](https://github.com/langgenius/dify/releases/tag/0.11.2) · from [[Releases/Dify/dify-2024-11-18-0-11-2-github-185892448-8c6602e8|v0.11.2]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -93,7 +95,7 @@ Source: https://github.com/langgenius/dify/releases/tag/0.11.2
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

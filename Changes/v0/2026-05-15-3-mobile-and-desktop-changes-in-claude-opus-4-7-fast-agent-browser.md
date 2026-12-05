@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: cb75a9c972345f7b4bd3af69859673f3324e88f3ab3539d4d273d5d8c4d36be6
+machine_hash: 55e5c0918f2e652be72a3f520f88adf41545cfa2200b65e39ad26af69708ad31
 product: v0
 product_name: v0
 record:
@@ -62,6 +62,8 @@ type: change
 # 3 Mobile and Desktop changes in Claude Opus 4.7 Fast, agent browser…
 
 **v0** · 2026-05-15 · [[Themes/mobile-desktop|Mobile and Desktop]] · Digest · [Official source](https://v0.app/changelog#2026-05-15) · from [[Releases/v0/v0-2026-05-15-2026-05-15-d142aa2e|Claude Opus 4.7 Fast, agent browser screenshots, and more]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -100,7 +102,7 @@ Source: https://v0.app/changelog#2026-05-15
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -4,7 +4,7 @@ date: '2026-06-03'
 description: 'Cursor release Organizations for Cursor Enterprise on 2026-06-03: 7
   tracked changes across Collaboration, Enterprise and Administration, Safety and
   Privacy…'
-machine_hash: def81c56dabb2968131505b837ad2cd680295bd5c500b7fe4584aee70f1dbcd0
+machine_hash: cffbc603a31a74ca2cd2efa5babc29397cf06952c3f0a7ac13867ffcb870c039
 product: cursor
 product_name: Cursor
 record:
@@ -51,6 +51,6 @@ Tracked 7 cards from 12 candidate lines.
 - [[Changes/Cursor/2026-06-03-3-collaboration-changes-in-organizations-for-cursor-enterprise|3 Collaboration changes in Organizations for Cursor Enterprise]] · Collaboration · Digest
 - [[Changes/Cursor/2026-06-03-groups-are-a-lightweight-collection-of-users-that-can-sit-across-or-within-teams|Groups]] · Collaboration · Launch
 - [[Changes/Cursor/2026-06-03-enterprise-customers-can-now-manage-multiple-cursor-teams-from-one-place-with-di|Enterprise customers can now manage multiple Cursor teams from one place…]] · Safety and Privacy
-- [[Changes/Cursor/2026-06-03-teams|Teams]] · Collaboration · Launch
+- [[Changes/Cursor/2026-06-03-teams|Teams]] · Safety and Privacy · Launch
 - [[Changes/Cursor/2026-06-03-organization-level-idp-management|Organization-level IDP management]] · Other changes
 <!-- chronolog:end -->

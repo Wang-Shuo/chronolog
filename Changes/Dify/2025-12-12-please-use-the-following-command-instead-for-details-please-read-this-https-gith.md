@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: ccb57bf6c87f6a26a2b4835d582303f72798384818535b1524bbba233695d12c
+machine_hash: 23a812b01fa0c295f8c7c5dbaf39dbfe6bb533aef6d35c6cd08b3fb4faffee71
 product: dify
 product_name: Dify
 record:
@@ -61,6 +61,8 @@ type: change
 # > Please use the following command instead
 
 **Dify** · 2025-12-12 · [[Themes/developer-workflow|Developer Workflow]] · [Official source](https://github.com/langgenius/dify/releases/tag/1.11.1) · from [[Releases/Dify/dify-2025-12-12-1-11-1-github-269775785-2add8858|v1.11.1]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -89,7 +91,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
+- Earliest classified record in the tracked set (unreviewed): 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

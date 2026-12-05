@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 8d357a3c6d4f10dcba72de1c6b2eda1ff85de872ec3faf3d473307a8bc2296ba
+machine_hash: 8b58d1fc19c472c5bac91d138df0bb178e1ebfd9c977995d6076bfd6dfe996a9
 product: opencode
 product_name: OpenCode
 record:
@@ -43,10 +43,10 @@ record:
     tabs…
   type: change
 related_changes:
-- '[[Changes/Raycast/2026-07-09-root-search-removed-tab-to-browse-on-file-search-items-to-improve-consistency-ar|Root
-  Search : Removed Tab to browse on file search items to improve consistency…]]'
-- '[[Changes/Raycast/2026-07-09-root-search-removed-tab-to-browse-on-file-search-items-to-improve-consistency-ar-fe8486|Root
-  Search : Removed Tab to browse on file search items to improve consistency…]]'
+- '[[Changes/Devin/2026-07-08-redesigned-review-comment-composer|Redesigned Review
+  Comment Composer]]'
+- '[[Changes/Codex CLI/2026-07-09-31525-core-migrate-standalone-web-search-to-extension-owned-turn-items-owenlin0|♯31525
+  core: migrate standalone web search to extension-owned turn items @owenlin0]]'
 - '[[Changes/OpenClaw/2026-07-13-8-search-and-browsing-changes-in-v2026-7-1|8 Search
   and Browsing changes in v2026.7.1]]'
 source_release: '[[Releases/OpenCode/opencode-2026-07-13-v1-17-20-71b89dbf|opencode-2026-07-13-v1-17-20-71b89dbf]]'
@@ -61,6 +61,8 @@ type: change
 # Desktop Updated the review panel with persistent file browsing, better file tabs…
 
 **OpenCode** · 2026-07-13 · [[Themes/search-browsing|Search and Browsing]] · [Official source](https://opencode.ai/changelog/v1.17.20) · from [[Releases/OpenCode/opencode-2026-07-13-v1-17-20-71b89dbf|v1.17.20 + 1]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -91,7 +93,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-05-28 · Descript · [[Changes/Descript/2020-05-28-added-ability-to-batch-delete-ignore-search-results|Added ability to batch delete/ignore search results]]
+- Earliest classified record in the tracked set (unreviewed): 2020-05-28 · Descript · [[Changes/Descript/2020-05-28-added-ability-to-batch-delete-ignore-search-results|Added ability to batch delete/ignore search results]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

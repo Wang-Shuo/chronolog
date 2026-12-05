@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: change
-machine_hash: 4d5b4768aec2ec1e2249abde66e036c3602b120618abce1af473424c87d3f3a0
+machine_hash: 3ebe74fd19bac9b37320fe0572db540e8cc69265952067740013137978c1bda5
 product: google-antigravity
 product_name: Google Antigravity
 record:
@@ -76,6 +76,8 @@ type: change
 # Performance improvements for Agent Manager and for long conversations in editor windows
 
 **Google Antigravity** · 2025-12-17 · [[Themes/editor-experience|Editor Experience]] · [Official source](https://antigravity.google/releases?tab=ide&version=1.12.4) · from [[Releases/Google Antigravity/google-antigravity-2025-12-17-rel-ide-1-12-4-cf0ff614|IDE v1.12.4 — Gemini 3 Flash]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -102,7 +104,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

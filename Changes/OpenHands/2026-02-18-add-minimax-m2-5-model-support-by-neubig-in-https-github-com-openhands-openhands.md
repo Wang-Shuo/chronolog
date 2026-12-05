@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 35dfa4cd196c37211771ad1aa60683e5efc086886387d1eb30794e8cc375c686
+machine_hash: 1ef07340e94df196bbe3fb84d9f374810dafbe9ad27d45381a2c9084957a661f
 product: openhands
 product_name: OpenHands
 record:
@@ -43,10 +43,10 @@ record:
   title: Add MiniMax-M2.5 model support
   type: change
 related_changes:
+- '[[Changes/Codex CLI/2026-02-18-2-model-support-changes-in-rust-v0-104-0|2 Model
+  Support changes in rust-v0.104.0]]'
 - '[[Changes/Cursor/2026-02-18-2-model-support-changes-in-cli-improvements-and-mermaid-ascii|2
   Model Support changes in CLI Improvements and Mermaid ASCII…]]'
-- '[[Changes/Gemini CLI/2026-02-18-11-model-support-changes-in-v0-29-0|11 Model Support
-  changes in v0.29.0]]'
 - '[[Changes/Midjourney/2026-02-18-please-note|Please Note]]'
 source_release: '[[Releases/OpenHands/openhands-2026-02-18-1-4-0-github-287748059-9b5e1334|openhands-2026-02-18-1-4-0-github-287748059-9b5e1334]]'
 source_type: github_releases
@@ -59,6 +59,8 @@ type: change
 # Add MiniMax-M2.5 model support
 
 **OpenHands** · 2026-02-18 · [[Themes/model-support|Model Support]] · [Official source](https://github.com/OpenHands/OpenHands/releases/tag/1.4.0) · from [[Releases/OpenHands/openhands-2026-02-18-1-4-0-github-287748059-9b5e1334|1.4.0 - 2026-02-17]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -81,7 +83,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

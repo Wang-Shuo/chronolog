@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 730f731a706e4fda3b02fa301c8fcda535f47b11a5a6664b574cea4ca1cc49f3
+machine_hash: 8bea9960a862c75fd7cc84c469c3709df2de12256e83336243fa2a2ed4aee75f
 product: synthesia
 product_name: Synthesia
 record:
@@ -66,6 +66,8 @@ type: change
 # Create any images with FLUX.2 & Nanobanana Pro
 
 **Synthesia** · 2025-11-26 · [[Themes/image-generation|Image Generation]] · [Official source](https://www.synthesia.io/updates/create-any-images-with-flux-2-nanobanana-pro) · from [[Releases/Synthesia/synthesia-2025-11-26-https-www-synthesia-io-updates-create-any-images-with-flux-2-nan-e960d25d|Create any images with FLUX.2 & Nanobanana Pro]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -88,7 +90,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-06-26 · Descript · [[Changes/Descript/2023-06-26-text-to-image-generation|Text-to-image generation]]
+- Earliest classified record in the tracked set (unreviewed): 2023-06-26 · Descript · [[Changes/Descript/2023-06-26-text-to-image-generation|Text-to-image generation]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

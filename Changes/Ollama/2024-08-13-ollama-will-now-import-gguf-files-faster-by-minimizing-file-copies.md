@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: d3c98486213f6212368b91d152f9994aa36caeb4111dc9e9f34db10c3b79a1b4
+machine_hash: 6508618cc4343980ef78cbf732f41c85c0192a9d9f4843f2a895f2331a24110d
 product: ollama
 product_name: Ollama
 record:
@@ -58,6 +58,8 @@ type: change
 # Ollama will now import GGUF files faster by minimizing file copies
 
 **Ollama** · 2024-08-13 · [[Themes/reliability-performance|Reliability and Performance]] · [Official source](https://github.com/ollama/ollama/releases/tag/v0.3.6) · from [[Releases/Ollama/ollama-2024-08-13-v0-3-6-github-170052645-0cbb2851|v0.3.6]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -77,13 +79,13 @@ type: change
 ## Nearby in Reliability and Performance
 
 - Earlier: 2024-08-13 · Aider · [[Changes/Aider/2024-08-13-web-scraper-is-more-robust-if-page-never-idles|Web scraper is more robust if page never idles]]
-- Later: 2024-08-14 · Open WebUI · [[Changes/Open WebUI/2024-08-14-2-reliability-and-performance-changes-in-v0-3-13|2 Reliability and Performance changes in v0.3.13]]
+- Later: 2024-08-14 · Descript · [[Changes/Descript/2024-08-14-flatten-tracks-on-web-and-desktop-preview|Flatten Tracks on Web and Desktop preview]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

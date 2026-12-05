@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 43b59a53f3974b39ed4b44a613a41f4f2411e389a9c6495f9aa33625e7b5d7a4
+machine_hash: 11bbd565d77be253d653eea50b6ac3eadc625d2be7ec147e06ab0ef5dcafc179
 product: descript
 product_name: Descript
 record:
@@ -72,6 +72,8 @@ type: change
 # Wordless Media
 
 **Descript** · 2023-10-31 · [[Themes/voice|Voice and Audio]] · Launch · [Official source](https://feedback.descript.com/changelog/release-version-76) · from [[Releases/Descript/descript-2023-10-31-653ffa527a62af7120988567-19ddd0b4|Release Version 76]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -101,7 +103,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

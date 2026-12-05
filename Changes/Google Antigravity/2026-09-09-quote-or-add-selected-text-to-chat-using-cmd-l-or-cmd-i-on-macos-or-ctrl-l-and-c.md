@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: d9ea5ae7076c03d4da78809811c9aef1b62cbf3417802f512257004279083d5f
+machine_hash: 37fe6b647b5119a44539c4f526e779d4636b0948b91f5f9b615bbda89e35f157
 product: google-antigravity
 product_name: Google Antigravity
 record:
@@ -45,7 +45,8 @@ record:
   title: Quote or add selected text to chat using Cmd+L or Cmd+I on macOS, or Ctrl+L…
   type: change
 related_changes:
-- '[[Changes/Windsurf/2026-09-08-devin-desktop|Devin Desktop]]'
+- '[[Changes/Qoder/2026-09-08-mobile-remote-control-is-supported|Mobile remote control
+  is supported]]'
 - '[[Changes/Codex CLI/2026-09-09-6-mobile-and-desktop-changes-in-rust-v0-154-0|6
   Mobile and Desktop changes in rust-v0.154.0]]'
 - '[[Changes/Devin/2026-09-09-git-bash-on-windows|Git Bash on Windows]]'
@@ -60,6 +61,8 @@ type: change
 # Quote or add selected text to chat using Cmd+L or Cmd+I on macOS, or Ctrl+L…
 
 **Google Antigravity** · 2026-09-09 · [[Themes/mobile-desktop|Mobile and Desktop]] · [Official source](https://antigravity.google/releases?tab=hub&version=2.13.0) · from [[Releases/Google Antigravity/google-antigravity-2026-09-09-rel-hub-2-13-0-0c6af7b7|HUB v2.13.0 — Introducing new Documents section and several UX enhancements for organization and control]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -91,7 +94,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 4b7e27bbbc5761e902b64f71c140b3ccb979bb2a1e6800934760d779e137acde
+machine_hash: 003e38c7f40c92bac23871504b7445053ef8542b8bbbc9c0bfdfc5787c232406
 product: notion
 product_name: Notion
 record:
@@ -60,6 +60,8 @@ type: change
 # Automate with database buttons
 
 **Notion** · 2024-02-26 · [[Themes/automation-scheduling|Automation and Scheduling]] · Launch · [Official source](https://www.notion.com/releases/2024-02-26) · from [[Releases/Notion/notion-2024-02-26-https-www-notion-com-releases-2024-02-26-e818fd56|Notion 2.38: Home]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -84,7 +86,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-change-gain-with-volume-automation|Change gain, with volume automation]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-change-gain-with-volume-automation|Change gain, with volume automation]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

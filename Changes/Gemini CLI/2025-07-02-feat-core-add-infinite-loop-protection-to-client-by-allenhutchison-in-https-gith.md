@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 6cc8b2178f0349ea7b78409aa01dda43bf203cd07e5d193788c46c641687ac9e
+machine_hash: fb29334b27c3c7c657898590044038f9b2ecc25847aa8e4203ca6a5bfc3bf793
 product: gemini-cli
 product_name: Gemini CLI
 record:
@@ -61,6 +61,8 @@ type: change
 # feat(core): Add infinite loop protection to client
 
 **Gemini CLI** · 2025-07-02 · [[Themes/automation-scheduling|Automation and Scheduling]] · [Official source](https://github.com/google-gemini/gemini-cli/releases/tag/v0.1.9) · from [[Releases/Gemini CLI/gemini-cli-2025-07-02-v0-1-9-github-229261098-c313e569|v0.1.9]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -73,8 +75,8 @@ type: change
 ## Also in this release
 
 - [[Changes/Gemini CLI/2025-07-02-add-excludedtools-to-extensions-by-scidomino-in-https-github-com-google-gemini-g|Add excludedTools to extensions]] · Apps and Integrations
-- [[Changes/Gemini CLI/2025-07-02-2-model-support-changes-in-v0-1-9|2 Model Support changes in v0.1.9]] · Model Support
 - [[Changes/Gemini CLI/2025-07-02-5-other-changes-in-v0-1-9|5 other changes in v0.1.9]] · Other changes
+- [[Changes/Gemini CLI/2025-07-02-2-model-support-changes-in-v0-1-9|2 other changes in v0.1.9]] · Other changes
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
@@ -87,7 +89,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-change-gain-with-volume-automation|Change gain, with volume automation]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-change-gain-with-volume-automation|Change gain, with volume automation]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

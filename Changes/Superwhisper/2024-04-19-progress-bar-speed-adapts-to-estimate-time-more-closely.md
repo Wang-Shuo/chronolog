@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 166c35c65b839596d8b7ffa213a3bed466dc5d4f96afdca5f6064efe8a82a69f
+machine_hash: 9b9b9d83c87d0d67952ad3fed09b4a3dc173959fa1b1ec3f1d05b09c8070a314
 product: superwhisper
 product_name: Superwhisper
 record:
@@ -58,6 +58,8 @@ type: change
 # Progress bar speed adapts to estimate time more closely
 
 **Superwhisper** · 2024-04-19 · [[Themes/reliability-performance|Reliability and Performance]] · [Official source](https://superwhisper.com/changelog?platform=macos) · from [[Releases/Superwhisper/superwhisper-2024-04-19-macos-1-33-1-e6b1623f|Superwhisper macOS 1.33.1]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -70,7 +72,7 @@ type: change
 ## Also in this release
 
 - [[Changes/Superwhisper/2024-04-19-performance-improvements-for-switching-between-recordings-in-history|Performance improvements for switching between recordings in History]] · Reliability and Performance
-- [[Changes/Superwhisper/2024-04-19-rename-speakers-tab-to-segments|Rename speakers tab to Segments]] · Editor Experience
+- [[Changes/Superwhisper/2024-04-19-rename-speakers-tab-to-segments|Rename speakers tab to Segments]] · Interface Experience
 - [[Changes/Superwhisper/2024-04-19-performance-improvements-for-history-open|Performance improvements for History open]] · Reliability and Performance
 <!-- chronolog:end -->
 
@@ -84,7 +86,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

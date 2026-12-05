@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: pricing
-machine_hash: 92bd618c22b11054bf30c6d404d8547b1b9f34fb6aee7bf6c8e149d6dc08bbeb
+machine_hash: cc72d91a84bd6a67ba9b0392c90be56bee2c973ec97a7b500de67e07dde861b4
 product: chatgpt
 product_name: ChatGPT
 record:
@@ -40,6 +40,13 @@ record:
   theme: pricing-model
   theme_matches: []
   theme_resolution: manual-semantic-rule-v1
+  theme_review:
+    rationale: 'Capability evidence also supports this primary theme: Expand international
+      purchasing of ChatGPT Plus.'
+    reviewed_on: '2026-11-10'
+    reviewer: Codex · archived-evidence semantic review
+    source_sha256: b5bdf35caf2d661a264c7cacdd89fccb8ef2995760d99516ee7d39a972bbb699
+    theme: pricing-model
   title: We rolled out the ability to purchase ChatGPT Plus internationally
   type: change
 related_changes:
@@ -60,6 +67,8 @@ type: change
 # We rolled out the ability to purchase ChatGPT Plus internationally
 
 **ChatGPT** · 2023-02-13 · [[Themes/pricing-model|Pricing Model]] · Pricing · [Official source](https://help.openai.com/en/articles/6825453-chatgpt-release-notes#updates-to-chatgpt) · from [[Releases/ChatGPT/chatgpt-2023-02-13-updates-to-chatgpt-0d776ee3|Updates to ChatGPT]]
+
+Theme classification reviewed: 2026-11-10 · Codex · archived-evidence semantic review. This is not a capability launch-date review.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -85,7 +94,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

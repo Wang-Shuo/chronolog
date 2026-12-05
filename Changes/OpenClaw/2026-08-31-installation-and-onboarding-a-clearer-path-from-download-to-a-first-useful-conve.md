@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 9f057b25361701fa2602a204f8c45db6ff97fa22add387762a4d76f90871e677
+machine_hash: 9128304222d87a579b12e7186d2cda03835dd6df981e292c374d97d9a9bb2825
 product: openclaw
 product_name: OpenClaw
 record:
@@ -44,9 +44,10 @@ record:
   title: Installation and Onboarding - A clearer path from download to a first useful…
   type: change
 related_changes:
+- '[[Changes/ChatGPT/2026-08-31-share-your-stickers-in-messaging-apps-download-your-pack-or-add-it-to-imessage-o|Share
+  your stickers in messaging apps]]'
 - '[[Changes/ChatGPT/2026-08-31-chatgpt-work-and-codex-can-now-use-tools-that-supported-websites-provide-directl|ChatGPT
   Work and Codex can now use tools that supported websites provide directly…]]'
-- '[[Changes/ElevenLabs/2026-08-31-android-sdk|Android SDK]]'
 - "[[Changes/Open WebUI/2026-08-31-code-interpreter-starts-on-windows-the-built-in-code-interpreter-now-serves-its|\U0001F40D
   Code interpreter starts on Windows. The built-in code interpreter now serves…]]"
 source_release: '[[Releases/OpenClaw/openclaw-2026-08-31-v2026-8-1-8b97785d|openclaw-2026-08-31-v2026-8-1-8b97785d]]'
@@ -60,6 +61,8 @@ type: change
 # Installation and Onboarding - A clearer path from download to a first useful…
 
 **OpenClaw** · 2026-08-31 · [[Themes/mobile-desktop|Mobile and Desktop]] · [Official source](https://docs.openclaw.ai/releases/2026.8.1) · from [[Releases/OpenClaw/openclaw-2026-08-31-v2026-8-1-8b97785d|v2026.8.1]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -92,7 +95,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

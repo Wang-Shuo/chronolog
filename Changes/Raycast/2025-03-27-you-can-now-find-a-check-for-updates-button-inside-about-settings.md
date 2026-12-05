@@ -7,7 +7,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 2177291fa66dac6127c6705caeff9c9c784e3490798337c023c619364a768f4f
+machine_hash: fd30aaaceb07c6e8edc3c47fba6a48a3d25f762d64cfe9c7ccf0c346ffe453a3
 product: raycast
 product_name: Raycast
 record:
@@ -57,7 +57,7 @@ type: change
 
 - [[Changes/Raycast/2025-03-27-you-can-now-customise-the-emoji-picker-s-columns-primary-action-and-skin-tone-th|Customise the Emoji Picker’s columns, primary action, and skin tone through…]] · Interface Experience
 - [[Changes/Raycast/2025-03-27-you-can-now-assign-a-hotkey-to-any-command-not-just-applications|Assign a hotkey to any command, not just applications]] · Interface Experience
-- [[Changes/Raycast/2025-03-27-there-is-now-a-new-quick-open-command-that-opens-any-url-passed-to-root-search|There is now a new Quick Open command that opens any URL passed to root search]] · Developer Workflow
+- [[Changes/Raycast/2025-03-27-there-is-now-a-new-quick-open-command-that-opens-any-url-passed-to-root-search|There is now a new Quick Open command that opens any URL passed to root search]] · Interface Experience
 - [[Changes/Raycast/2025-03-27-there-are-new-system-commands-for-controlling-audio-playback|There are new system commands for controlling audio playback]] · Voice and Audio
 - [[Changes/Raycast/2025-03-27-6-other-changes-in-raycast-windows-0-20|6 other changes in Raycast windows 0.20]] · Other changes
 <!-- chronolog:end -->

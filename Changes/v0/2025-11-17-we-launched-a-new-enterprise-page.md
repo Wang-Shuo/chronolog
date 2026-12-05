@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 2816b7f6e8051562523c4337873eb2ac9b1efcde2d60180eddf5dda4e5ce1d2b
+machine_hash: 0acb7e8d5c637c10de4fd2a66e2ee9b47621d4b5298adab63be7254a13759f74
 product: v0
 product_name: v0
 record:
@@ -58,6 +58,8 @@ type: change
 # Enterprise
 
 **v0** · 2025-11-17 · [[Themes/enterprise-admin|Enterprise and Administration]] · [Official source](https://v0.app/changelog#2025-11-17-enterprise-page) · from [[Releases/v0/v0-2025-11-17-2025-11-17-enterprise-page-165e2644|Enterprise]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -80,7 +82,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
+- Earliest classified record in the tracked set (unreviewed): 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

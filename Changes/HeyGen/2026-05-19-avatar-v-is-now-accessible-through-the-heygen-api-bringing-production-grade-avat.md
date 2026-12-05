@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 1f87aa634caee66e1c851410420d8cf29cb60eaf11ac3c7bf9e580f21c4aa1c6
+machine_hash: 0e3fc9faebd072a7ab8a08e9635b122332cb385ea5d8f26b31cc9d8dbc6cad35
 product: heygen
 product_name: HeyGen
 record:
@@ -80,6 +80,8 @@ type: change
 # Avatar V is now accessible through the HeyGen API, bringing production-grade avatar…
 
 **HeyGen** · 2026-05-19 · [[Themes/model-support|Model Support]] · [Official source](https://heygen.noticeable.news/publications/avatar-v-is-now-available-via-api) · from [[Releases/HeyGen/heygen-2026-05-19-https-heygen-noticeable-news-publications-avatar-v-is-now-availa-f3941b43|Avatar V is now available via API]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -118,7 +120,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

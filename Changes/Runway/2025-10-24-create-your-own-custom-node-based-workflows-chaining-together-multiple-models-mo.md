@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: df4bafc106d248b804f739a2c285f42c8e45dfd27f5b696f35e632015b859799
+machine_hash: ac540d1b60074416399eb3aaec5485b3155fb67361f4a8d73148b89fab75d7d2
 product: runway
 product_name: Runway
 record:
@@ -62,6 +62,8 @@ type: change
 # Workflows
 
 **Runway** · 2025-10-24 · [[Themes/model-support|Model Support]] · [Official source](https://runway.com/changelog) · from [[Releases/Runway/runway-2025-10-24-2025-10-24-workflows-23df181c|Workflows]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -84,7 +86,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

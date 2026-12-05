@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: policy
-machine_hash: f4f16a887830582ca656927fd859b805de3d3f97d250ba2edc8ca8e48a0dd043
+machine_hash: 0b8709aceeeb657a075d3a6c53bfc1369cd0f46ca1c640c489998cbc3ec27fa5
 product: lovable
 product_name: Lovable
 record:
@@ -59,6 +59,8 @@ type: change
 # Increased capacity for LLM calls, reducing the risk of mid-process rate limits
 
 **Lovable** · 2025-02-12 · [[Themes/model-support|Model Support]] · Policy · [Official source](https://docs.lovable.dev/changelog) · from [[Releases/Lovable/lovable-2025-02-12-2025-02-12-1a430007|Lovable updates — 2025-02-12]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,7 +88,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

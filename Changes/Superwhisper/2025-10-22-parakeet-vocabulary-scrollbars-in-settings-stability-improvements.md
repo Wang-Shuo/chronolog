@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 807b9a83a6567c684947ec89250bc5443d056a185b237d6d77934e0877aac0bc
+machine_hash: b32bf18b88524faa034e2bc31480ebd19803c0af84a62075f889f6ffc8b9641e
 product: superwhisper
 product_name: Superwhisper
 record:
@@ -47,10 +47,10 @@ record:
   title: Parakeet Vocabulary, Scrollbars in settings, Stability improvements
   type: change
 related_changes:
-- '[[Changes/Gamma/2025-10-21-need-to-create-similar-content-with-a-consistent-structure-and-formatting|Need
-  to create similar content with a consistent structure and formatting?]]'
 - '[[Changes/Dify/2025-10-22-5-reliability-and-performance-changes-in-1-9-2|5 Reliability
   and Performance changes in 1.9.2]]'
+- '[[Changes/Gemini CLI/2025-10-22-part-4-6-feat-telemetry-add-memory-monitor-with-activity-aware-recording-and-tes|Part
+  4/6 feat(telemetry): add memory monitor with activity-aware recording and tests]]'
 - '[[Changes/GitHub Copilot CLI/2025-10-22-made-improvements-to-the-memory-footprint-of-copilot-cli-especially-when-dealing|Made
   improvements to the memory footprint of Copilot CLI, especially when dealing…]]'
 source_release: '[[Releases/Superwhisper/superwhisper-2025-10-22-macos-2-6-2-d0f6b736|superwhisper-2025-10-22-macos-2-6-2-d0f6b736]]'
@@ -64,6 +64,8 @@ type: change
 # Parakeet Vocabulary, Scrollbars in settings, Stability improvements
 
 **Superwhisper** · 2025-10-22 · [[Themes/reliability-performance|Reliability and Performance]] · Launch · [Official source](https://superwhisper.com/changelog?platform=macos) · from [[Releases/Superwhisper/superwhisper-2025-10-22-macos-2-6-2-d0f6b736|Superwhisper macOS 2.6.2]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -90,7 +92,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: ef7f10516324edb64cb02c38ca171699afed1d42adbdcea0b205739ccb9f112e
+machine_hash: 030d31922bd57d36419ff3e17458a05a27aeb2245626c126384fa41740f1b933
 product: qoder
 product_name: Qoder
 record:
@@ -63,6 +63,8 @@ type: change
 # **Remote Control**: Syncs task-wide pin and unpin actions in both directions between…
 
 **Qoder** · 2026-11-06 · [[Themes/mobile-desktop|Mobile and Desktop]] · [Official source](https://changelog.qoder.com/app#0.5.6) · from [[Releases/Qoder/qoder-2026-11-06-0-5-6-380e4610|Qoder 0.5.6]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -88,7 +90,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

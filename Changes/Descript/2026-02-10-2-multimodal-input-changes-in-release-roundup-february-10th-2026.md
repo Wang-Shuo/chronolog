@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 0e108f8c4869fff5016b4f6fbadf2cbfc6f1acceec15007a6c33d1989f8e3e8c
+machine_hash: b184f284cfc18ef2c417b804e7871f45f494c258442b3a5c97acebe40c40e408
 product: descript
 product_name: Descript
 record:
@@ -64,6 +64,8 @@ type: change
 # 2 Multimodal Input changes in Release roundup—February 10th, 2026
 
 **Descript** · 2026-02-10 · [[Themes/multimodal|Multimodal Input]] · Digest · [Official source](https://feedback.descript.com/changelog/release-roundupfebruary-10th-2026) · from [[Releases/Descript/descript-2026-02-10-698b53cfff8de99c84c132f7-0801d6da|Release roundup—February 10th, 2026]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -106,7 +108,7 @@ Source: https://feedback.descript.com/changelog/release-roundupfebruary-10th-202
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

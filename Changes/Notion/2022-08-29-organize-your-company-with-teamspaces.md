@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: e3001bf71a6d9159b8a97b611d2a0f90ec15c1b6d987230a0648d12b7ed3af0e
+machine_hash: cdd98954921041261a17d6bc5a28753e677068fa16b971a0ccf20461c53211fa
 product: notion
 product_name: Notion
 record:
@@ -88,6 +88,8 @@ type: change
 # Organize your company with teamspaces
 
 **Notion** · 2022-08-29 · [[Themes/collaboration|Collaboration]] · Launch · [Official source](https://www.notion.com/releases/2022-08-29) · from [[Releases/Notion/notion-2022-08-29-https-www-notion-com-releases-2022-08-29-2326b51c|Notion 2.18, now with teamspaces]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -126,7 +128,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
+- Earliest classified record in the tracked set (unreviewed): 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

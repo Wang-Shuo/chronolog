@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: change
-machine_hash: dac64cd0cad58c1b21f3740a9f504705a4876240da4f160d18a654853262c6e3
+machine_hash: bd2d7ecd3b27b1cd96420fbdbce9b15cd24a4b26fe25bbe11e7486f1a067ba05
 product: chatgpt
 product_name: ChatGPT
 record:
@@ -89,6 +89,8 @@ type: change
 # GPT-6.1 Terra
 
 **ChatGPT** · 2026-10-26 · [[Themes/model-support|Model Support]] · [Official source](https://help.openai.com/en/articles/6825453-chatgpt-release-notes#gpt-61-terra) · from [[Releases/ChatGPT/chatgpt-2026-10-26-gpt-6-1-terra-d321b573|GPT-6.1 Terra]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -111,7 +113,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

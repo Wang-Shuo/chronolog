@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: efceb62f506f3f5ca7fa12d32e42937088f4bc02ee5ecc154d25bcca8c3ac98a
+machine_hash: 00daf72f40829b6a4d4221cb75498d6514dc3d04f1634cf8cdf2be7a297bc759
 product: midjourney
 product_name: Midjourney
 record:
@@ -76,6 +76,8 @@ type: change
 # How to Use Omni-Reference
 
 **Midjourney** · 2025-05-01 · [[Themes/interface-experience|Interface Experience]] · Launch · [Official source](https://updates.midjourney.com/omni-reference-oref/) · from [[Releases/Midjourney/midjourney-2025-05-01-https-updates-midjourney-com-omni-reference-oref-eb82cb4b|Omni-Reference --oref]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -102,7 +104,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

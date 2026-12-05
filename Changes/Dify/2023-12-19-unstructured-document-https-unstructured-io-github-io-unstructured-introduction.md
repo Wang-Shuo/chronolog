@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 5c899df49bdebc023af90740e0d259cff9847e41830a941ea31789cf6b6e3907
+machine_hash: 2a583d2468f6ed7ae627bce6efbd3680b9858bea1367b600d5404c55b17cf127
 product: dify
 product_name: Dify
 record:
@@ -56,6 +56,8 @@ type: change
 # [Unstructured Document](https://unstructured-io.github.io/unstructured/introduction.html)
 
 **Dify** · 2023-12-19 · [[Themes/file-data|Files and Data]] · [Official source](https://github.com/langgenius/dify/releases/tag/0.3.34) · from [[Releases/Dify/dify-2023-12-19-0-3-34-github-134420185-925cc49c|v0.3.34]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -83,7 +85,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-in-document-export-there-s-a-field-where-the-user-can-add-the-number-of-seconds|Timecode offset]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-in-document-export-there-s-a-field-where-the-user-can-add-the-number-of-seconds|Timecode offset]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

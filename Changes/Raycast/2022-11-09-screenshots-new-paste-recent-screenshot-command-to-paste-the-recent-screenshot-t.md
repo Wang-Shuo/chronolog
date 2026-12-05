@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: a2c825523a7bd83e42a5209bd4c164a87c433974497e86d2f16ab243d0f64527
+machine_hash: 80a45f49a7eb6e78ec1abdc6d8dded04099e24005c43890a4e2f5ef6b1bc2f1a
 product: raycast
 product_name: Raycast
 record:
@@ -62,6 +62,8 @@ type: change
 # Screenshots: New Paste Recent Screenshot command to paste the recent screenshot…
 
 **Raycast** · 2022-11-09 · [[Themes/developer-workflow|Developer Workflow]] · [Official source](https://www.raycast.com/changelog/macos-v1/1-43-0) · from [[Releases/Raycast/raycast-2022-11-09-macos-v1-1-43-0-3c4ac50e|Raycast macos-v1 1.43.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -73,7 +75,7 @@ type: change
 <!-- chronolog:begin region="context" -->
 ## Also in this release
 
-- [[Changes/Raycast/2022-11-09-root-search-application-names-should-be-correctly-localized-even-if-spotlight-in|Root Search: Application names should be correctly localized even if Spotlight…]] · Accessibility and Localization
+- [[Changes/Raycast/2022-11-09-root-search-application-names-should-be-correctly-localized-even-if-spotlight-in|Root Search: Application names should be correctly localized even if Spotlight…]] · Interface Experience
 - [[Changes/Raycast/2022-11-09-calculator-history|Calculator History]] · Developer Workflow
 - [[Changes/Raycast/2022-11-09-4-other-changes-in-raycast-macos-v1-1-43-0|4 other changes in Raycast macos-v1 1.43.0]] · Other changes
 <!-- chronolog:end -->
@@ -88,7 +90,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
+- Earliest classified record in the tracked set (unreviewed): 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

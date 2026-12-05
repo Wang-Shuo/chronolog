@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: cd0ad6331005169d81bec99d0a5ea95c42fb16e637f77f0abaf414b4b316c4f9
+machine_hash: 6802b1cbc5390f4bdfc3eb5516dc10f51112ee8dcaafcaed9a1acd7aa9c69374
 product: open-webui
 product_name: Open WebUI
 record:
@@ -83,8 +83,8 @@ record:
   title: 10 Reliability and Performance changes in v0.8.4
   type: change
 related_changes:
-- '[[Changes/GitHub Copilot CLI/2026-02-20-improve-code-search-speed-in-large-repos|Improve
-  code search speed in large repos]]'
+- '[[Changes/OpenCode/2026-02-20-core-remove-user-agent-header-assertion-from-llm-test-to-fix-failing-test|Core
+  Remove User-Agent header assertion from LLM test to fix failing test]]'
 - '[[Changes/Ollama/2026-02-21-improved-tokenizer-performance|Improved tokenizer performance]]'
 - '[[Changes/Lovable/2026-02-23-project-search-has-been-improved-with-faster-full-text-search-better-substring-m|Project
   search has been improved with faster full-text search, better substring…]]'
@@ -99,6 +99,8 @@ type: change
 # 10 Reliability and Performance changes in v0.8.4
 
 **Open WebUI** · 2026-02-23 · [[Themes/reliability-performance|Reliability and Performance]] · Digest · [Official source](https://github.com/open-webui/open-webui/releases/tag/v0.8.4) · from [[Releases/Open WebUI/open-webui-2026-02-23-v0-8-4-github-289302856-177fc54c|v0.8.4]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -156,7 +158,7 @@ Source: https://github.com/open-webui/open-webui/releases/tag/v0.8.4
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

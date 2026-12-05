@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 43fdad67ce564a60fa5cb3487431456547569bdb31d6956c92dd6e453c3a66ab
+machine_hash: 69b9973c7c220df4fde2ec3ce7f8e6e10e4368e70bde5b1d47b69d359628749d
 product: cline
 product_name: Cline
 record:
@@ -43,7 +43,7 @@ record:
   title: Improve prompting for new task tool
   type: change
 related_changes:
-- '[[Changes/Descript/2025-04-22-agent-underlord|Agent Underlord]]'
+- '[[Changes/ElevenLabs/2025-04-21-agents-platform-acb364|Agents Platform]]'
 - '[[Changes/Dify/2025-04-23-3-agent-mode-changes-in-1-3-0|3 Agent Mode changes in
   1.3.0]]'
 - '[[Changes/OpenHands/2025-04-23-improved-logic-to-prevent-agent-from-getting-stuck-by-rbren-in-https-github-com|Improved
@@ -59,6 +59,8 @@ type: change
 # Improve prompting for new task tool
 
 **Cline** · 2025-04-24 · [[Themes/agent-mode|Agent Mode]] · [Official source](https://github.com/cline/cline/releases/tag/v3.13.2) · from [[Releases/Cline/cline-2025-04-24-v3-13-2-github-214623274-8a6a3c52|v3.13.2]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -85,7 +87,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

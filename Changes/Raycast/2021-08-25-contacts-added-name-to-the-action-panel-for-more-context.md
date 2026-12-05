@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: dc82947c42d71daf929d2fac3a118386cb85f8ce0ced91e806766c484cf7f692
+machine_hash: d190a9f480f59c544ff786a4c17047cbee156bf44a202ffc91f684364865db65
 product: raycast
 product_name: Raycast
 record:
@@ -41,11 +41,11 @@ record:
   title: 'Contacts: Added name to the Action Panel for more context'
   type: change
 related_changes:
+- '[[Changes/Descript/2020-07-28-descript-s-most-advanced-handling-of-filler-words-takes-context-into-account-to|Filler
+  Words Pro]]'
 - '[[Changes/Raycast/2021-03-08-calculator|Calculator]]'
 - '[[Changes/Raycast/2021-04-06-calculator-is-more-context-aware-in-that-it-will-not-just-pop-up-whenever-you-en|Calculator
   is more context-aware in that it will not just pop up whenever you enter…]]'
-- '[[Changes/Raycast/2021-04-28-root-search-when-you-have-multiple-apps-with-the-same-name-in-different-paths-we|Root
-  Search : When you have multiple apps with the same name in different paths, we…]]'
 source_release: '[[Releases/Raycast/raycast-2021-08-25-macos-v1-1-22-0-74bc9705|raycast-2021-08-25-macos-v1-1-22-0-74bc9705]]'
 source_type: raycast_changelog
 theme: context-window
@@ -57,6 +57,8 @@ type: change
 # Contacts: Added name to the Action Panel for more context
 
 **Raycast** · 2021-08-25 · [[Themes/context-window|Context Window]] · [Official source](https://www.raycast.com/changelog/macos-v1/1-22-0) · from [[Releases/Raycast/raycast-2021-08-25-macos-v1-1-22-0-74bc9705|Raycast macos-v1 1.22.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -70,7 +72,7 @@ type: change
 
 - [[Changes/Raycast/2021-08-25-3-developer-workflow-changes-in-raycast-macos-v1-1-22-0|3 Developer Workflow changes in Raycast macos-v1 1.22.0]] · Developer Workflow
 - [[Changes/Raycast/2021-08-25-3-interface-experience-changes-in-raycast-macos-v1-1-22-0|3 Interface Experience changes in Raycast macos-v1 1.22.0]] · Interface Experience
-- [[Changes/Raycast/2021-08-25-the-configure-command-action-panel-item-on-the-root-search-will-now-always-take|The Configure Command action panel item ( ⌘ ⇧ , ) on the root search will now always…]] · Editor Experience
+- [[Changes/Raycast/2021-08-25-the-configure-command-action-panel-item-on-the-root-search-will-now-always-take|The Configure Command action panel item ( ⌘ ⇧ , ) on the root search will now always…]] · Interface Experience
 - [[Changes/Raycast/2021-08-25-improve-on-login-start-performance|Improve on-login start performance]] · Account and Access
 - [[Changes/Raycast/2021-08-25-file-search-now-prompts-for-removable-volume-access-permission-if-required-this|File search: Now prompts for "Removable Volume" access permission if required]] · Safety and Privacy
 - [[Changes/Raycast/2021-08-25-disabled-apps-and-quicklinks-will-now-be-hidden-as-expected-when-you-turn-on-the|Disabled apps and quicklinks will now be hidden as expected when you turn…]] · Apps and Integrations
@@ -80,14 +82,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Context Window
 
-- Earlier: 2021-04-28 · Raycast · [[Changes/Raycast/2021-04-28-root-search-when-you-have-multiple-apps-with-the-same-name-in-different-paths-we|Root Search : When you have multiple apps with the same name in different paths, we…]]
+- Earlier: 2021-04-06 · Raycast · [[Changes/Raycast/2021-04-06-calculator-is-more-context-aware-in-that-it-will-not-just-pop-up-whenever-you-en|Calculator is more context-aware in that it will not just pop up whenever you enter…]]
 - Later: 2021-11-18 · Synthesia · [[Changes/Synthesia/2021-11-18-you-can-now-right-click-on-any-canvas-element-slides-or-image-and-select-from-th|Context menu for quicker interactions]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

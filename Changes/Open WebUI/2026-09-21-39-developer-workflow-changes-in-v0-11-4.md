@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: f146ea9ff81944355a97202480bb4905ccb0a851c7ffd8db0a67166f527bf757
+machine_hash: 6be80558e713c26b2136baf5c80dc79155938bd131ba9e4d1092b6eb29a6acf6
 product: open-webui
 product_name: Open WebUI
 record:
@@ -275,8 +275,8 @@ record:
   title: 39 Developer Workflow changes in v0.11.4
   type: change
 related_changes:
-- '[[Changes/Devin/2026-09-21-devin-review-for-bitbucket-data-center|Devin Review
-  for Bitbucket Data Center]]'
+- '[[Changes/Devin/2026-09-21-shell-command-durations-in-the-worklog|Shell Command
+  Durations in the Worklog]]'
 - '[[Changes/Devin/2026-09-21-azure-devops-improvements|Azure DevOps Improvements]]'
 - '[[Changes/GitHub Copilot CLI/2026-09-21-5-developer-workflow-changes-in-v1-0-87|5
   Developer Workflow changes in v1.0.87]]'
@@ -291,6 +291,8 @@ type: change
 # 39 Developer Workflow changes in v0.11.4
 
 **Open WebUI** · 2026-09-21 · [[Themes/developer-workflow|Developer Workflow]] · Digest · [Official source](https://github.com/open-webui/open-webui/releases/tag/v0.11.4) · from [[Releases/Open WebUI/open-webui-2026-09-21-v0-11-4-github-393232555-90de9130|v0.11.4]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -410,7 +412,7 @@ Source: https://github.com/open-webui/open-webui/releases/tag/v0.11.4
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
+- Earliest classified record in the tracked set (unreviewed): 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

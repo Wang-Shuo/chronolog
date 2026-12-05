@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: d8a3445d58b14c39199aee0dc8820e24231941d07a57e13a54bbef415dbafd2a
+machine_hash: 36588451cb3b0cb604502ba8f41e2be5470c44261eac58382b659eed46018c72
 product: raycast
 product_name: Raycast
 record:
@@ -45,12 +45,10 @@ record:
     selections'
   type: change
 related_changes:
-- "[[Changes/Notion/2020-09-29-log-out-of-notion-from-all-your-devices-remotely|Log
-  out of Notion from all your devices, remotely \U0001F4E1]]"
-- '[[Changes/Raycast/2020-09-30-improved-date-picker-to-match-more-autocompletions-and-show-time-in-hint|Improved
-  date picker to match more autocompletions and show time in hint]]'
-- '[[Changes/Descript/2020-10-02-we-ve-added-a-new-clip-properties-menu-in-the-track-inspector-which-allows-you-t|Clip
-  Properties Menu Accessible]]'
+- '[[Changes/Raycast/2020-10-16-favorites|Favorites]]'
+- '[[Changes/Raycast/2020-10-16-improved-performance-of-the-root-search|Improved performance
+  of the root search]]'
+- '[[Changes/Raycast/2020-10-16-dashboards|Dashboards]]'
 source_release: '[[Releases/Raycast/raycast-2020-10-21-macos-v1-0-32-2-720de949|raycast-2020-10-21-macos-v1-0-32-2-720de949]]'
 source_type: raycast_changelog
 theme: interface-experience
@@ -62,6 +60,8 @@ type: change
 # Root Search : Added initial command suggestions based on the onboarding selections
 
 **Raycast** · 2020-10-21 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://www.raycast.com/changelog/macos-v1/0-32-2) · from [[Releases/Raycast/raycast-2020-10-21-macos-v1-0-32-2-720de949|Raycast macos-v1 0.32.2]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -75,7 +75,7 @@ type: change
 
 - [[Changes/Raycast/2020-10-21-2-developer-workflow-changes-in-raycast-macos-v1-0-32-2|2 Developer Workflow changes in Raycast macos-v1 0.32.2]] · Developer Workflow
 - [[Changes/Raycast/2020-10-21-github-clear-your-notifications|GitHub: Clear your notifications]] · Collaboration
-- [[Changes/Raycast/2020-10-21-root-search-installed-chrome-apps-can-now-also-be-found-and-launched-via-root-se|Root Search : Installed Chrome apps can now also be found and launched via root search]] · Apps and Integrations
+- [[Changes/Raycast/2020-10-21-root-search-installed-chrome-apps-can-now-also-be-found-and-launched-via-root-se|Root Search : Installed Chrome apps can now also be found and launched via root search]] · Interface Experience
 - [[Changes/Raycast/2020-10-21-file-search-added-more-actions-to-copy-files-and-file-names-show-info-in-the-fin|File Search: Added more actions to copy files and file names, show info…]] · Mobile and Desktop
 - [[Changes/Raycast/2020-10-21-3-other-changes-in-raycast-macos-v1-0-32-2|3 other changes in Raycast macos-v1 0.32.2]] · Other changes
 <!-- chronolog:end -->
@@ -83,14 +83,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Interface Experience
 
-- Earlier: 2020-10-02 · Descript · [[Changes/Descript/2020-10-02-we-ve-added-a-new-clip-properties-menu-in-the-track-inspector-which-allows-you-t|Clip Properties Menu Accessible]]
+- Earlier: 2020-10-16 · Raycast · [[Changes/Raycast/2020-10-16-dashboards|Dashboards]]
 - Later: 2020-11-10 · Descript · [[Changes/Descript/2020-11-10-now-you-can-drag-a-file-on-to-a-selection-of-text-to-make-sure-that-the-length-o|Drag file onto a selection]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

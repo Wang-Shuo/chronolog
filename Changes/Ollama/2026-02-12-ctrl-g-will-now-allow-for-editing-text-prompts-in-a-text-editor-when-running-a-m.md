@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 3c35f3cf0ccad24e1aae745efa67c3c881e83f31b23e4b7f0cfc6855d5bed677
+machine_hash: 8a115d6d696fe69442969a1d64b8e34ba64ba31611350e52209aa3cc8426cb0e
 product: ollama
 product_name: Ollama
 record:
@@ -72,6 +72,8 @@ type: change
 # Ctrl+G will now allow for editing text prompts in a text editor when running a model
 
 **Ollama** · 2026-02-12 · [[Themes/editor-experience|Editor Experience]] · [Official source](https://github.com/ollama/ollama/releases/tag/v0.16.0) · from [[Releases/Ollama/ollama-2026-02-12-v0-16-0-github-285497225-a3a46619|v0.16.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -97,7 +99,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

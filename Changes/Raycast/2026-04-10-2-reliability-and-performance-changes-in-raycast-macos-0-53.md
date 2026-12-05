@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: f7d920eeda4d8e90a85292fc13c3e27dc488e81a4a8a1788b7abe89982dc9e47
+machine_hash: b9c1164eb75539294081f1cc31957abf787893b040ae67b84b6f6c08d9d94eb2
 product: raycast
 product_name: Raycast
 record:
@@ -62,6 +62,8 @@ type: change
 # 2 Reliability and Performance changes in Raycast macos 0.53
 
 **Raycast** · 2026-04-10 · [[Themes/reliability-performance|Reliability and Performance]] · Digest · [Official source](https://www.raycast.com/changelog/macos/0-53) · from [[Releases/Raycast/raycast-2026-04-10-macos-0-53-d57fb79a|Raycast macos 0.53]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -78,7 +80,7 @@ Source: https://www.raycast.com/changelog/macos/0-53
 ## Also in this release
 
 - [[Changes/Raycast/2026-04-10-raycast-notes-added-show-notes-toggle-in-menu-bar-and-escape-key-loses-focus-set|Raycast Notes: Added “Show Notes Toggle in Menu Bar” and “Escape Key Loses Focus” settings]] · Interface Experience
-- [[Changes/Raycast/2026-04-10-what-s-new-added-a-setting-to-the-changelog-command-to-disable-what-s-new-items|What’s New : Added a setting to the Changelog command to disable “What’s new?” items…]] · Developer Workflow
+- [[Changes/Raycast/2026-04-10-what-s-new-added-a-setting-to-the-changelog-command-to-disable-what-s-new-items|What’s New : Added a setting to the Changelog command to disable “What’s new?” items…]] · Interface Experience
 - [[Changes/Raycast/2026-04-10-my-schedule-meetings-should-now-be-opened-in-the-native-application-if-available|My Schedule: Meetings should now be opened in the native application if available…]] · Collaboration
 - [[Changes/Raycast/2026-04-10-7-other-changes-in-raycast-macos-0-53|7 other changes in Raycast macos 0.53]] · Other changes
 <!-- chronolog:end -->
@@ -93,7 +95,7 @@ Source: https://www.raycast.com/changelog/macos/0-53
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

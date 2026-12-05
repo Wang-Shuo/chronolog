@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: aa70e179f24eaaf6293dfef5601fa6f75ebd448cf7fa4efb5855b9adedf76397
+machine_hash: 8ac594655f89e7dfcae882a1832e1af4c23345b081cc8215a19ecd625c785fa0
 product: raycast
 product_name: Raycast
 record:
@@ -60,6 +60,8 @@ type: change
 # Memory: Set a lower cache size for images
 
 **Raycast** · 2022-03-24 · [[Themes/reliability-performance|Reliability and Performance]] · [Official source](https://www.raycast.com/changelog/macos-v1/1-31-0) · from [[Releases/Raycast/raycast-2022-03-24-macos-v1-1-31-0-de2d41b4|Raycast macos-v1 1.31.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -74,7 +76,7 @@ type: change
 - [[Changes/Raycast/2022-03-24-confetti-celebrate-all-your-computer-accomplishments-with-our-brand-new-confetti|Confetti: Celebrate all your computer accomplishments with our brand new confetti…]] · Developer Workflow
 - [[Changes/Raycast/2022-03-24-2-interface-experience-changes-in-raycast-macos-v1-1-31-0|2 Interface Experience changes in Raycast macos-v1 1.31.0]] · Interface Experience
 - [[Changes/Raycast/2022-03-24-rich-extension-metadata|Rich Extension Metadata]] · Apps and Integrations
-- [[Changes/Raycast/2022-03-24-root-search-running-app-activity-indicator-now-respects-dock-s-show-indicator-fo|Root Search: Running app activity indicator now respects Dock’s…]] · Apps and Integrations
+- [[Changes/Raycast/2022-03-24-root-search-running-app-activity-indicator-now-respects-dock-s-show-indicator-fo|Root Search: Running app activity indicator now respects Dock’s…]] · Interface Experience
 - [[Changes/Raycast/2022-03-24-3-other-changes-in-raycast-macos-v1-1-31-0|3 other changes in Raycast macos-v1 1.31.0]] · Other changes
 <!-- chronolog:end -->
 
@@ -82,13 +84,13 @@ type: change
 ## Nearby in Reliability and Performance
 
 - Earlier: 2022-03-15 · Notion · [[Changes/Notion/2022-03-15-deeply-nested-sub-pages-load-50-faster|Deeply nested sub-pages load 50% faster]]
-- Later: 2022-04-06 · Raycast · [[Changes/Raycast/2022-04-06-root-search-improved-the-performance-of-indexing-apps-and-preferences|Root Search : Improved the performance of indexing apps and preferences]]
+- Later: 2022-04-14 · Notion · [[Changes/Notion/2022-04-14-if-you-think-of-notion-like-a-kitchen-our-engineers-are-constantly-cooking-up-ne|If you think of Notion like a kitchen, our engineers are constantly cooking up new…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 36d3282bffeaf2ad1821d8d6610135a1baab378ea0c80f8bdf20f55c1bd7138c
+machine_hash: 01b1148c3da399b0aac0178bebf7b9ff50d62b3005609fcc1ccc61ae82b8b0e3
 product: replit
 product_name: Replit
 record:
@@ -66,6 +66,8 @@ type: change
 # Better documentation
 
 **Replit** · 2025-02-28 · [[Themes/model-support|Model Support]] · [Official source](https://docs.replit.com/updates/2025/02/28/changelog) · from [[Releases/Replit/replit-2025-02-28-2025-02-28-81625fa9|Replit updates — 2025-02-28]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -99,7 +101,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

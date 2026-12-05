@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: pricing
-machine_hash: 3cdac7d24daf61bd488a6690f44862849a629138f1bd2abd957bd420af39755a
+machine_hash: a7ab0a5ee44c566dc6990813c7d2c50084e443bc429a76660128d7f2bec4215c
 product: raycast
 product_name: Raycast
 record:
@@ -63,10 +63,10 @@ record:
     much faster…'
   type: change
 related_changes:
-- '[[Changes/Claude Code/2026-10-09-updated-cost-the-status-line-max-budget-usd-and-the-sdk-s-cost-figures-to-price|Updated
-  /cost, the status line, --max-budget-usd and the SDK''s cost figures…]]'
 - '[[Changes/Lovable/2026-10-09-get-a-warning-before-your-credits-run-out|Get a warning
   before your credits run out]]'
+- '[[Changes/Lovable/2026-10-09-enterprise-credit-balances-now-appear-as-numbers|Enterprise
+  credit balances now appear as numbers]]'
 - '[[Changes/Raycast/2026-10-09-ai-made-ai-requests-smaller-so-local-models-reply-to-a-simple-message-much-faste|AI
   : Made AI requests smaller, so local models reply to a simple message much faster…]]'
 source_release: '[[Releases/Raycast/raycast-2026-10-09-macos-2-7-72853197|raycast-2026-10-09-macos-2-7-72853197]]'
@@ -81,6 +81,8 @@ type: change
 # AI : Made AI requests smaller, so local models reply to a simple message much faster…
 
 **Raycast** · 2026-10-09 · [[Themes/pricing-model|Pricing Model]] · Pricing · [Official source](https://www.raycast.com/changelog/macos/2-7) · from [[Releases/Raycast/raycast-2026-10-09-macos-2-7-72853197|Raycast macos 2.7]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -95,16 +97,16 @@ type: change
 - [[Changes/Raycast/2026-10-09-2-voice-and-audio-changes-in-raycast-macos-2-7|2 Voice and Audio changes in Raycast macos 2.7]] · Voice and Audio
 - [[Changes/Raycast/2026-10-09-2-apps-and-integrations-changes-in-raycast-macos-2-7|2 Apps and Integrations changes in Raycast macos 2.7]] · Apps and Integrations
 - [[Changes/Raycast/2026-10-09-2-model-support-changes-in-raycast-macos-2-7|2 Model Support changes in Raycast macos 2.7]] · Model Support
-- [[Changes/Raycast/2026-10-09-we-made-more-memory-and-performance-improvements-ai-chat-notes-and-settings-now|We made more memory and performance improvements]] · Memory and Personalization
-- [[Changes/Raycast/2026-10-09-root-search-localized-application-names-should-now-correctly-be-searchable|Root Search : Localized application names should now correctly be searchable]] · Accessibility and Localization
+- [[Changes/Raycast/2026-10-09-we-made-more-memory-and-performance-improvements-ai-chat-notes-and-settings-now|We made more memory and performance improvements]] · Interface Experience
+- [[Changes/Raycast/2026-10-09-root-search-localized-application-names-should-now-correctly-be-searchable|Root Search : Localized application names should now correctly be searchable]] · Interface Experience
 - [[Changes/Raycast/2026-10-09-clipboard-history-added-an-option-to-save-universal-clipboard-items-from-your-ip|Clipboard History : Added an option to save Universal Clipboard items…]] · Mobile and Desktop
 - [[Changes/Raycast/2026-10-09-2-automation-and-scheduling-changes-in-raycast-macos-2-7|2 Automation and Scheduling changes in Raycast macos 2.7]] · Automation and Scheduling
-- [[Changes/Raycast/2026-10-09-2-memory-and-personalization-changes-in-raycast-macos-2-7|2 Memory and Personalization changes in Raycast macos 2.7]] · Memory and Personalization
 - [[Changes/Raycast/2026-10-09-custom-ai-providers-you-can-now-give-custom-provider-models-raycast-s-web-search-a80f41|Custom AI Providers]] · Search and Browsing
 - [[Changes/Raycast/2026-10-09-4-interface-experience-changes-in-raycast-macos-2-7|4 Interface Experience changes in Raycast macos 2.7]] · Interface Experience
 - [[Changes/Raycast/2026-10-09-send-context-to-ai|Send Context to AI]] · Context Window
 - [[Changes/Raycast/2026-10-09-3-reliability-and-performance-changes-in-raycast-macos-2-7|3 Reliability and Performance changes in Raycast macos 2.7]] · Reliability and Performance
 - [[Changes/Raycast/2026-10-09-12-other-changes-in-raycast-macos-2-7|12 other changes in Raycast macos 2.7]] · Other changes
+- [[Changes/Raycast/2026-10-09-2-memory-and-personalization-changes-in-raycast-macos-2-7|2 other changes in Raycast macos 2.7]] · Other changes
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
@@ -117,7 +119,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

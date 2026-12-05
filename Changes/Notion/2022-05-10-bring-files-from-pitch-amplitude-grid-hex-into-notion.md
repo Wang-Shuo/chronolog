@@ -1,23 +1,23 @@
 ---
 card_id: notion-2022-05-10-95d6eb
 date: '2022-05-10'
-description: 'Notion · 2022-05-10 · Presentation Creation: View charts, graphs, and
-  presentations, right inside your Notion docs and tasks. Just paste a link from Pitch…'
+description: 'Notion · 2022-05-10 · Artifact Creation: View charts, graphs, and presentations,
+  right inside your Notion docs and tasks. Just paste a link from Pitch…'
 diffusion:
-  first_in_tracked: '[[Changes/Synthesia/2021-07-09-you-can-now-import-powerpoint-presentations-and-turn-them-into-engaging-videos|Import
-    PowerPoint presentations]]'
+  first_in_tracked: '[[Changes/Notion/2022-05-10-bring-files-from-pitch-amplitude-grid-hex-into-notion|Bring
+    files from Pitch, Amplitude, GRID & Hex into Notion]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 305
+  lag_days: 0
   relation: same-theme-chronology
-  role: later-observed
+  role: first-observed
   scope: tracked-products-only
-  theme: presentation-creation
+  theme: artifact-creation
   tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: d4918f7f0cf49595edaea451714ccf4b792a8f41e7db958ce5684932d99de959
+machine_hash: 5617b5f24c31d14da29e1482e7e8c27439e7650a2ca6cb40e0908f978ff1f357
 product: notion
 product_name: Notion
 record:
@@ -54,15 +54,13 @@ record:
   slug: bring-files-from-pitch-amplitude-grid-hex-into-notion
   source_release: notion-2022-05-10-https-www-notion-com-releases-2022-05-10-895898f5
   source_type: notion_changelog
-  theme: presentation-creation
+  theme: artifact-creation
+  theme_resolution: semantic-boundary-review-v1
   title: Bring files from Pitch, Amplitude, GRID & Hex into Notion
   type: change
-related_changes:
-- '[[Changes/Synthesia/2021-07-09-you-can-now-import-powerpoint-presentations-and-turn-them-into-engaging-videos|Import
-  PowerPoint presentations]]'
 source_release: '[[Releases/Notion/notion-2022-05-10-https-www-notion-com-releases-2022-05-10-895898f5|notion-2022-05-10-https-www-notion-com-releases-2022-05-10-895898f5]]'
 source_type: notion_changelog
-theme: presentation-creation
+theme: artifact-creation
 title: Bring files from Pitch, Amplitude, GRID & Hex into Notion
 type: change
 ---
@@ -70,7 +68,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # Bring files from Pitch, Amplitude, GRID & Hex into Notion
 
-**Notion** · 2022-05-10 · [[Themes/presentation-creation|Presentation Creation]] · Launch · [Official source](https://www.notion.com/releases/2022-05-10) · from [[Releases/Notion/notion-2022-05-10-https-www-notion-com-releases-2022-05-10-895898f5|New API, integrations & link previews]]
+**Notion** · 2022-05-10 · [[Themes/artifact-creation|Artifact Creation]] · Launch · [Official source](https://www.notion.com/releases/2022-05-10) · from [[Releases/Notion/notion-2022-05-10-https-www-notion-com-releases-2022-05-10-895898f5|New API, integrations & link previews]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -99,16 +99,15 @@ type: change
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Presentation Creation
+## Nearby in Artifact Creation
 
-- Earlier: 2021-07-09 · Synthesia · [[Changes/Synthesia/2021-07-09-you-can-now-import-powerpoint-presentations-and-turn-them-into-engaging-videos|Import PowerPoint presentations]]
-- Later: 2022-11-15 · Descript · [[Changes/Descript/2022-11-15-new-properties-panel-https-help-descript-com-hc-en-us-articles-10327905838349-pr|New properties…]]
+- Later: 2025-01-28 · Lovable · [[Changes/Lovable/2025-01-28-when-creating-signup-and-login-flows-lovable-builds-custom-authentication-uis-ta|When creating signup and login flows, Lovable builds custom authentication UIs…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2021-07-09 · Synthesia · [[Changes/Synthesia/2021-07-09-you-can-now-import-powerpoint-presentations-and-turn-them-into-engaging-videos|Import PowerPoint presentations]]
+- Earliest classified record among the 45 tracked products (unreviewed; not a capability launch date).
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

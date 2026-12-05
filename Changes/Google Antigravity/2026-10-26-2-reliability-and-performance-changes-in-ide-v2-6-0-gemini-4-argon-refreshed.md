@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 3de81041c97eb90b447789a1d67fff943532befd9215b14dbb7ba414a2598755
+machine_hash: 75e2bdec0e079f1b52a48fbe6c20f38561294032bb9ac305ad2f0b369852e4d9
 product: google-antigravity
 product_name: Google Antigravity
 record:
@@ -46,10 +46,10 @@ record:
   title: 2 Reliability and Performance changes in IDE v2.6.0 — Gemini 4 Argon, Refreshed…
   type: change
 related_changes:
-- '[[Changes/Codex CLI/2026-10-23-2-reliability-and-performance-changes-in-rust-v0-164-0|2
-  Reliability and Performance changes in rust-v0.164.0]]'
 - '[[Changes/Dify/2026-10-23-2-reliability-and-performance-changes-in-1-18-0|2 Reliability
   and Performance changes in 1.18.0]]'
+- '[[Changes/Krea/2026-10-24-video-upscale-picks-up-where-you-left-off|Video upscale
+  picks up where you left off]]'
 - '[[Changes/Open WebUI/2026-10-25-3-reliability-and-performance-changes-in-v0-12-4|3
   Reliability and Performance changes in v0.12.4]]'
 source_release: '[[Releases/Google Antigravity/google-antigravity-2026-10-26-rel-ide-2-6-0-18b8017a|google-antigravity-2026-10-26-rel-ide-2-6-0-18b8017a]]'
@@ -63,6 +63,8 @@ type: change
 # 2 Reliability and Performance changes in IDE v2.6.0 — Gemini 4 Argon, Refreshed…
 
 **Google Antigravity** · 2026-10-26 · [[Themes/reliability-performance|Reliability and Performance]] · Digest · [Official source](https://antigravity.google/releases?tab=ide&version=2.6.0) · from [[Releases/Google Antigravity/google-antigravity-2026-10-26-rel-ide-2-6-0-18b8017a|IDE v2.6.0 — Gemini 4 Argon, Refreshed Agent Interface, and Inline Diff Shortcuts]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -95,7 +97,7 @@ Source: https://antigravity.google/releases?tab=ide&version=2.6.0
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

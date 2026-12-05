@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 2e2edaa449b52615f67801ca8900597b5503bfba01cd714c582df920c3cfb4fe
+machine_hash: ab5766165a59ccc19f293d1a419e9176d24d421c604f2fd25e4a39264c4ff014
 product: ollama
 product_name: Ollama
 record:
@@ -76,6 +76,8 @@ type: change
 # Ollama's MLX engine provides state-of-the-art performance on Apple Silicon…
 
 **Ollama** · 2026-08-10 · [[Themes/multimodal|Multimodal Input]] · [Official source](https://github.com/ollama/ollama/releases/tag/v0.32.8) · from [[Releases/Ollama/ollama-2026-08-10-v0-32-8-github-368253532-6ac96d92|v0.32.8]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -102,7 +104,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

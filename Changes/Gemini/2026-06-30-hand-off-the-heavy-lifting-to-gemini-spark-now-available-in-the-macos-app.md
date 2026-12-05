@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: expansion
-machine_hash: f319b22f5e2ccfb12cd5a254e0a4672c286e76622664c12a3d49c60cec23b692
+machine_hash: bc54f79550b967db1d3aa417a06f14a434398d740fdc5f5a2485f8c0dfc06c6a
 product: gemini
 product_name: Gemini
 record:
@@ -65,10 +65,9 @@ record:
   title: Hand off the heavy lifting to Gemini Spark, now available in the macOS app
   type: change
 related_changes:
+- '[[Changes/ElevenLabs/2026-06-29-ios-sdk|iOS SDK]]'
 - '[[Changes/Kimi Code/2026-06-29-in-the-bundled-web-ui-new-and-clear-are-now-aliases-that-open-the-session-onboar|In
   the bundled web UI, /new and /clear are now aliases that open the session…]]'
-- '[[Changes/Lovable/2026-06-29-fewer-taps-to-attach-images-on-mobile|Fewer taps to
-  attach images on mobile]]'
 - '[[Changes/Open WebUI/2026-06-29-4-mobile-and-desktop-changes-in-v0-10-0|4 Mobile
   and Desktop changes in v0.10.0]]'
 source_release: '[[Releases/Gemini/gemini-2026-06-30-2026-06-30-11e709aa|gemini-2026-06-30-2026-06-30-11e709aa]]'
@@ -82,6 +81,8 @@ type: change
 # Hand off the heavy lifting to Gemini Spark, now available in the macOS app
 
 **Gemini** · 2026-06-30 · [[Themes/mobile-desktop|Mobile and Desktop]] · Expansion · [Official source](https://gemini.google/us/release-notes/?hl=en) · from [[Releases/Gemini/gemini-2026-06-30-2026-06-30-11e709aa|Gemini updates — 2026-06-30]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -106,7 +107,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

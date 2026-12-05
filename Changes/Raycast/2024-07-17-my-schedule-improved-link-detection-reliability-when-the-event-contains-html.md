@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 83b856de1e318ac65d49c243a200856371a602a5e6e9b3ea5deb933b4fc1c88f
+machine_hash: 0877f18a851668c52591250ca9b3b5db8666fe603dacb69c153b9f6203da3928
 product: raycast
 product_name: Raycast
 record:
@@ -62,6 +62,8 @@ type: change
 # My Schedule: Improved link detection reliability when the event contains HTML
 
 **Raycast** · 2024-07-17 · [[Themes/automation-scheduling|Automation and Scheduling]] · [Official source](https://www.raycast.com/changelog/macos-v1/1-79-0) · from [[Releases/Raycast/raycast-2024-07-17-macos-v1-1-79-0-84546c50|Raycast macos-v1 1.79.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -90,7 +92,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-change-gain-with-volume-automation|Change gain, with volume automation]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-change-gain-with-volume-automation|Change gain, with volume automation]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

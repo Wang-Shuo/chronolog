@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: pricing
-machine_hash: 56c86fb844dccc288055d698ddfe77bfec7515d2b12711d24b4d51d2d6c21831
+machine_hash: 724aa1eb9a1159e0421b72074dc07e392825878d9f2add3be4b68b9e84313f46
 product: synthesia
 product_name: Synthesia
 record:
@@ -61,6 +61,8 @@ type: change
 # Buy credits and set auto top-ups
 
 **Synthesia** · 2026-09-09 · [[Themes/pricing-model|Pricing Model]] · Pricing · [Official source](https://www.synthesia.io/updates/buy-credits-and-set-auto-top-ups) · from [[Releases/Synthesia/synthesia-2026-09-09-https-www-synthesia-io-updates-buy-credits-and-set-auto-top-ups-79258047|Buy credits and set auto top-ups]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -83,7 +85,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

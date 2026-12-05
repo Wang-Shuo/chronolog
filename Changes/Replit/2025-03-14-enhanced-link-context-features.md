@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: launch
-machine_hash: 0169735ba9110858791ab544b857c339d6d01cd78cf8b224097a770ea75ba162
+machine_hash: 45b1486d0d41071ec6a697f37f6d75393e06955b7526967eaf79d6a094e1be0e
 product: replit
 product_name: Replit
 record:
@@ -63,6 +63,8 @@ type: change
 # Enhanced link context features
 
 **Replit** · 2025-03-14 · [[Themes/context-window|Context Window]] · Launch · [Official source](https://docs.replit.com/updates/2025/03/14/changelog) · from [[Releases/Replit/replit-2025-03-14-2025-03-14-667c20db|Replit updates — 2025-03-14]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -89,7 +91,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: c799f4049a298cdf7df4b6fae048debd7463af0c01ed712c37da78dd8a7fcde9
+machine_hash: 0b0b340e29bfd0b0e31187ea112cce0bd1fb85d37b319708bcc827a6e62436cc
 product: recraft
 product_name: Recraft
 record:
@@ -75,6 +75,8 @@ type: change
 # GPT Image 2.6, OpenAI's newest image model, is now in Recraft Studio in two versions
 
 **Recraft** · 2026-11-05 · [[Themes/model-support|Model Support]] · [Official source](https://feedback.recraft.ai/changelog/new-model-gpt-image-26) · from [[Releases/Recraft/recraft-2026-11-05-6aec9f24585bd295af54e6f0-4fab8898|New Model: GPT Image 2.6]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -89,7 +91,7 @@ type: change
 ## Also in this release
 
 - [[Changes/Recraft/2026-11-05-sunburst-keeps-edits-consistent-so-the-details-you-didn-t-ask-to-change-stay-unt|Sunburst keeps edits consistent, so the details you didn't ask to change stay…]] · Editor Experience
-- [[Changes/Recraft/2026-11-05-generate-at-1k-or-2k-then-edit-upscale-or-vectorize-right-on-your-project-canvas|Generate at 1K or 2K, then edit, upscale, or vectorize right on your project canvas]] · Files and Data
+- [[Changes/Recraft/2026-11-05-generate-at-1k-or-2k-then-edit-upscale-or-vectorize-right-on-your-project-canvas|Generate at 1K or 2K, then edit, upscale, or vectorize right on your project canvas]] · Image Generation
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
@@ -102,7 +104,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

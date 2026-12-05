@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: e0ac0a83a1e3e6a6d028497a6e88c23d0179667f283821c707b980cd15373ab8
+machine_hash: fc413ec9ac621bed1fd08e6b6f246bf41291a6a1a633f000ee3964011f842d32
 product: cursor
 product_name: Cursor
 record:
@@ -59,6 +59,8 @@ type: change
 # You should now be able to sign in with GitHub again
 
 **Cursor** · 2023-09-01 · [[Themes/account-access|Account and Access]] · [Official source](https://cursor.com/changelog/0-9-3) · from [[Releases/Cursor/cursor-2023-09-01-0-9-3-https-cursor-com-changelog-0-9-3-b92abfc8|Hotfix Github Auth]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -81,7 +83,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 653c4843440657dd4f2898562192467ec5ab2d69f34dff5182ab2db40375a0ec
+machine_hash: 8afaacf2a7a0a7375ca0a647845c069e7bd03254de9e70913932dfb423534cb8
 product: wispr-flow
 product_name: Wispr Flow
 record:
@@ -71,6 +71,8 @@ type: change
 # What we're doing about it (Desktop)
 
 **Wispr Flow** · 2026-06-10 · [[Themes/mobile-desktop|Mobile and Desktop]] · Launch · [Official source](https://wisprflow.ai/whats-new#june-10-2026-reliability-and-localization) · from [[Releases/Wispr Flow/wispr-flow-2026-06-10-2026-06-10-11cd5a10|Wispr Flow updates — 2026-06-10]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -92,7 +94,7 @@ type: change
 
 - [[Changes/Wispr Flow/2026-06-10-see-the-flow-hub-in-four-new-languages-desktop|See the Flow Hub in four new languages (Desktop)]] · Mobile and Desktop
 - [[Changes/Wispr Flow/2026-06-10-stay-updated-desktop|Stay updated (Desktop)]] · Mobile and Desktop
-- [[Changes/Wispr Flow/2026-06-10-what-went-wrong-desktop|What went wrong (Desktop)]] · Mobile and Desktop
+- [[Changes/Wispr Flow/2026-06-10-what-went-wrong-desktop|What went wrong (Desktop)]] · Voice and Audio
 - [[Changes/Wispr Flow/2026-06-10-reliability-where-things-stand-desktop|Reliability: where things stand (Desktop)]] · Mobile and Desktop
 <!-- chronolog:end -->
 
@@ -106,7 +108,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

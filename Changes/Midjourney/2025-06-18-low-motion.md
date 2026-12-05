@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 3c9326d37b47992f1578891d5ebfc52235790a3bd7a9328337ef2b82fa35c7db
+machine_hash: ce6f3086c9eddbb702290c653594d4ebc565042e0c981913e4ab4794b91285f1
 product: midjourney
 product_name: Midjourney
 record:
@@ -45,12 +45,12 @@ record:
   title: Low motion
   type: change
 related_changes:
+- '[[Changes/Midjourney/2025-06-11-please-visit-https-www-midjourney-com-rank-video-and-help-us-rate-videos|Please
+  visit (source link) and help us rate videos]]'
 - '[[Changes/Midjourney/2025-06-13-we-ve-really-appreciated-your-video-ratings-the-last-two-days-now-we-ve-made-a-s|We''ve
   really appreciated your video ratings the last two days]]'
 - '[[Changes/Midjourney/2025-06-13-please-visit-midjourney-com-rank-video-and-help-us-rate-videos|Please
   visit midjourney.com/rank-video and help us rate videos]]'
-- '[[Changes/Midjourney/2025-06-16-please-go-there-and-pick-which-video-you-like-better-midjourney-com-rank-real|Please
-  go there and pick which video you like better: midjourney.com/rank-real]]'
 source_release: '[[Releases/Midjourney/midjourney-2025-06-18-https-updates-midjourney-com-introducing-our-v1-video-model-3b25dd23|midjourney-2025-06-18-https-updates-midjourney-com-introducing-our-v1-video-model-3b25dd23]]'
 source_type: midjourney_changelog
 theme: multimodal
@@ -62,6 +62,8 @@ type: change
 # Low motion
 
 **Midjourney** · 2025-06-18 · [[Themes/multimodal|Multimodal Input]] · Launch · [Official source](https://updates.midjourney.com/introducing-our-v1-video-model/) · from [[Releases/Midjourney/midjourney-2025-06-18-https-updates-midjourney-com-introducing-our-v1-video-model-3b25dd23|Introducing Our V1 Video Model]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -84,14 +86,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Multimodal Input
 
-- Earlier: 2025-06-16 · Midjourney · [[Changes/Midjourney/2025-06-16-please-go-there-and-pick-which-video-you-like-better-midjourney-com-rank-real|Please go there and pick which video you like better: midjourney.com/rank-real]]
+- Earlier: 2025-06-13 · Midjourney · [[Changes/Midjourney/2025-06-13-please-visit-midjourney-com-rank-video-and-help-us-rate-videos|Please visit midjourney.com/rank-video and help us rate videos]]
 - Later: 2025-06-19 · Midjourney · [[Changes/Midjourney/2025-06-19-pro-and-mega-tiers-can-help-us-test-video-relax-mode-right-now-unlimited-generat|Pro and Mega tiers can help us test "video relax mode" right now…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

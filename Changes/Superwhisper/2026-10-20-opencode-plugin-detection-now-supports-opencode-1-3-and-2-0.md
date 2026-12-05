@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: a4036089ad14ad6f3962ccb02ab1d4797be052b339310761cc65f88da4c2feb5
+machine_hash: 1db62b0637cb8784b4e3071146943118413965aac8e1b2fd8c25ab02f981cf86
 product: superwhisper
 product_name: Superwhisper
 record:
@@ -41,8 +41,8 @@ record:
   title: OpenCode plugin detection now supports OpenCode 1.3 and 2.0
   type: change
 related_changes:
-- '[[Changes/Lovable/2026-10-20-let-lovable-create-your-supabase-project|Let Lovable
-  create your Supabase project]]'
+- '[[Changes/Google Antigravity/2026-10-20-project-folders-managed-by-ui-plugins-now-display-a-dedicated-plugin-badge-in-th|Project
+  folders managed by UI plugins now display a dedicated plugin badge in the sidebar]]'
 - '[[Changes/Lovable/2026-10-20-app-chat-connectors-llamaparse-platform-and-n8n|App
   + chat connectors: LlamaParse Platform and n8n]]'
 - '[[Changes/OpenHands/2026-10-20-2-apps-and-integrations-changes-in-v1-29-0|2 Apps
@@ -58,6 +58,8 @@ type: change
 # OpenCode plugin detection now supports OpenCode 1.3 and 2.0
 
 **Superwhisper** · 2026-10-20 · [[Themes/apps-integrations|Apps and Integrations]] · [Official source](https://superwhisper.com/changelog?platform=macos) · from [[Releases/Superwhisper/superwhisper-2026-10-20-macos-3-0-2-11dc7cb7|Superwhisper macOS 3.0.2]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -88,7 +90,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

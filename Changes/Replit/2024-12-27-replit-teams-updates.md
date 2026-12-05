@@ -1,23 +1,23 @@
 ---
 card_id: replit-2024-12-27-3a8e7a
 date: '2024-12-27'
-description: 'Replit · 2024-12-27 · Collaboration: Here are a few exciting updates
+description: 'Replit · 2024-12-27 · Mobile and Desktop: Here are a few exciting updates
   for Teams:'
 diffusion:
-  first_in_tracked: '[[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create
-    a team here: (source link)]]'
+  first_in_tracked: '[[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command
+    + R to insert a speaker label (ctrl + R on Windows)]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 2177
+  lag_days: 2238
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
-  theme: collaboration
+  theme: mobile-desktop
   tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 11f478442e252c91e2ea1dfdb9a1df2e518674744d366202de75ebcc427c849b
+machine_hash: 85702d71e9084a7cc2b1cdb8a621b5067addfe8bbbfabd1520371d5ae353ae29
 product: replit
 product_name: Replit
 record:
@@ -45,19 +45,20 @@ record:
   slug: replit-teams-updates
   source_release: replit-2024-12-27-2024-12-27-e5c636ef
   source_type: replit_changelog
-  theme: collaboration
+  theme: mobile-desktop
+  theme_resolution: semantic-boundary-review-v1
   title: Replit Teams updates
   type: change
 related_changes:
-- '[[Changes/Synthesia/2024-12-17-you-share-your-feedback-and-we-work-on-turning-it-into-helpful-ui-updates-today|10
-  improvements and fixes based on your feedback]]'
-- '[[Changes/Open WebUI/2024-12-25-2-collaboration-changes-in-v0-5-0|2 Collaboration
-  changes in v0.5.0]]'
-- "[[Changes/Open WebUI/2024-12-27-typing-indicators-in-channels-know-exactly-who-s-typing-in-real-time-within-your|\U0001F58A️
-  Typing Indicators in Channels]]"
+- '[[Changes/Suno/2024-12-06-this-is-the-first-version-of-suno-for-android-we-wanted-to-get-it-into-your-hand|This
+  is the first version of Suno for Android]]'
+- '[[Changes/OpenHands/2024-12-12-make-layout-responsive-for-mobile-devices-by-tofarr-in-https-github-com-all-hand|Make
+  layout responsive for mobile devices]]'
+- '[[Changes/Aider/2024-12-26-improved-environment-variable-setup-messages-on-windows|Improved
+  environment variable setup messages on Windows]]'
 source_release: '[[Releases/Replit/replit-2024-12-27-2024-12-27-e5c636ef|replit-2024-12-27-2024-12-27-e5c636ef]]'
 source_type: replit_changelog
-theme: collaboration
+theme: mobile-desktop
 title: Replit Teams updates
 type: change
 ---
@@ -65,7 +66,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # Replit Teams updates
 
-**Replit** · 2024-12-27 · [[Themes/collaboration|Collaboration]] · Launch · [Official source](https://docs.replit.com/updates/2024/12/27/changelog) · from [[Releases/Replit/replit-2024-12-27-2024-12-27-e5c636ef|Replit updates — 2024-12-27]]
+**Replit** · 2024-12-27 · [[Themes/mobile-desktop|Mobile and Desktop]] · Launch · [Official source](https://docs.replit.com/updates/2024/12/27/changelog) · from [[Releases/Replit/replit-2024-12-27-2024-12-27-e5c636ef|Replit updates — 2024-12-27]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -85,7 +88,7 @@ type: change
 <!-- chronolog:begin region="context" -->
 ## Also in this release
 
-- [[Changes/Replit/2024-12-27-build-notifications|Build notifications]] · Voice and Audio
+- [[Changes/Replit/2024-12-27-build-notifications|Build notifications]] · Interface Experience
 - [[Changes/Replit/2024-12-27-integrations|Integrations]] · Apps and Integrations
 - [[Changes/Replit/2024-12-27-agent-improvements|Agent improvements]] · Agent Mode
 - [[Changes/Replit/2024-12-27-database-polish|Database polish]] · Agent Mode
@@ -94,16 +97,16 @@ type: change
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Collaboration
+## Nearby in Mobile and Desktop
 
-- Earlier: 2024-12-27 · Open WebUI · [[Changes/Open WebUI/2024-12-27-typing-indicators-in-channels-know-exactly-who-s-typing-in-real-time-within-your|🖊️ Typing Indicators in Channels]]
-- Later: 2025-01-03 · Replit · [[Changes/Replit/2025-01-03-the-team-took-some-time-to-recharge-but-updates-keep-coming|The team took some time to recharge, but updates keep coming]]
+- Earlier: 2024-12-26 · Aider · [[Changes/Aider/2024-12-26-improved-environment-variable-setup-messages-on-windows|Improved environment variable setup messages on Windows]]
+- Later: 2025-01-05 · Open WebUI · [[Changes/Open WebUI/2025-01-05-native-notifications-for-channel-messages-stay-informed-with-integrated-desktop|📣 Native Notifications for Channel Messages]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: ce9547c4dc32dac64df1151f3c4a45ed493d2b760f917c63ca2be471605530ea
+machine_hash: 3455b89f324d99b7b4168757733a9eca7ad3eb8a9667552402a0302ecd7b683c
 product: codex-cli
 product_name: Codex CLI
 record:
@@ -51,12 +51,12 @@ record:
   title: 5 Interface Experience changes in rust-v0.36.0
   type: change
 related_changes:
-- "[[Changes/Open WebUI/2025-09-09-follow-up-tooltip-duplication-is-removed-streamlining-the-user-interface-and-pre|\U0001F4AC
-  Follow-up tooltip duplication is removed, streamlining the user interface…]]"
 - '[[Changes/Cline/2025-09-11-2-interface-experience-changes-in-v3-28-0|2 Interface
   Experience changes in v3.28.0]]'
 - '[[Changes/Cursor/2025-09-12-1-6-27-native-menu-notification-badge|1.6.27: Native
   menu notification badge]]'
+- '[[Changes/Devin/2025-09-12-enterprise-settings-reorganization|Enterprise Settings
+  reorganization]]'
 source_release: '[[Releases/Codex CLI/codex-cli-2025-09-15-rust-v0-36-0-github-247381260-0ebd05e2|codex-cli-2025-09-15-rust-v0-36-0-github-247381260-0ebd05e2]]'
 source_type: github_releases
 theme: interface-experience
@@ -68,6 +68,8 @@ type: change
 # 5 Interface Experience changes in rust-v0.36.0
 
 **Codex CLI** · 2025-09-15 · [[Themes/interface-experience|Interface Experience]] · Digest · [Official source](https://github.com/openai/codex/releases/tag/rust-v0.36.0) · from [[Releases/Codex CLI/codex-cli-2025-09-15-rust-v0-36-0-github-247381260-0ebd05e2|0.36.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -102,14 +104,14 @@ Source: https://github.com/openai/codex/releases/tag/rust-v0.36.0
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Interface Experience
 
-- Earlier: 2025-09-12 · Cursor · [[Changes/Cursor/2025-09-12-1-6-27-native-menu-notification-badge|1.6.27: Native menu notification badge]]
-- Later: 2025-09-15 · Raycast · [[Changes/Raycast/2025-09-15-ai-chat-window-can-now-be-made-full-screen-again|AI Chat: Window can now be made full-screen again]]
+- Earlier: 2025-09-12 · Devin · [[Changes/Devin/2025-09-12-enterprise-settings-reorganization|Enterprise Settings reorganization]]
+- Later: 2025-09-15 · Raycast · [[Changes/Raycast/2025-09-15-macos-tahoe-ready|macOS Tahoe Ready]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

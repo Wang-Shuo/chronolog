@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: change
-machine_hash: 233961e2726efa9411bebbe0d209d1858983a805b24b331a965651131416735c
+machine_hash: e03a7d1d546b56ad7f7c87687be4cc4d4dfa5cbc59c5cee285c553d71eceda7f
 product: opencode
 product_name: OpenCode
 record:
@@ -45,11 +45,12 @@ record:
     instead…
   type: change
 related_changes:
+- '[[Changes/Codex CLI/2026-06-18-5-agent-mode-changes-in-rust-v0-141-0|5 Agent Mode
+  changes in rust-v0.141.0]]'
+- '[[Changes/Gemini CLI/2026-06-18-2-agent-mode-changes-in-v0-47-0|2 Agent Mode changes
+  in v0.47.0]]'
 - '[[Changes/Claude Code/2026-06-19-improved-auto-mode-safety-destructive-git-commands-git-reset-hard-git-checkout-g|Improved
   auto mode safety]]'
-- '[[Changes/Replit/2026-06-19-agent|Agent]]'
-- '[[Changes/v0/2026-06-19-annotations-mode-lets-you-click-elements-in-the-preview-to-drop-numbered-comment|Annotations
-  mode lets you click elements in the preview to drop numbered comments…]]'
 source_release: '[[Releases/OpenCode/opencode-2026-06-21-v1-17-9-47e8ce83|opencode-2026-06-21-v1-17-9-47e8ce83]]'
 source_type: opencode_changelog
 theme: agent-mode
@@ -61,6 +62,8 @@ type: change
 # Core Honor configured agent step limits by forcing a final text response instead…
 
 **OpenCode** · 2026-06-21 · [[Themes/agent-mode|Agent Mode]] · [Official source](https://opencode.ai/changelog/v1.17.9) · from [[Releases/OpenCode/opencode-2026-06-21-v1-17-9-47e8ce83|v1.17.9]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -80,14 +83,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Agent Mode
 
-- Earlier: 2026-06-19 · v0 · [[Changes/v0/2026-06-19-annotations-mode-lets-you-click-elements-in-the-preview-to-drop-numbered-comment|Annotations mode lets you click elements in the preview to drop numbered comments…]]
+- Earlier: 2026-06-19 · Claude Code · [[Changes/Claude Code/2026-06-19-improved-auto-mode-safety-destructive-git-commands-git-reset-hard-git-checkout-g|Improved auto mode safety]]
 - Later: 2026-06-22 · Claude Code · [[Changes/Claude Code/2026-06-22-2-agent-mode-changes-in-v2-1-186|2 Agent Mode changes in v2.1.186]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 4397171ec0cea3a69bb48f088355b19b518784d545f8ad9818cb83e6b607ec83
+machine_hash: ca159a7ec91fecc716e18209640ef6250ae935b50a752b30719550a42a453650
 product: descript
 product_name: Descript
 record:
@@ -92,6 +92,8 @@ type: change
 # 13 New stock speakers
 
 **Descript** · 2025-04-22 · [[Themes/voice|Voice and Audio]] · Launch · [Official source](https://feedback.descript.com/changelog/release-version-113) · from [[Releases/Descript/descript-2025-04-22-6807d0a423215b94e2da912d-47f78e8b|Release Version 113]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -134,7 +136,7 @@ type: change
 - [[Changes/Descript/2025-04-22-the-new-screen-recorder-in-beta-this-week|The new Screen recorder—in Beta this week]] · Reliability and Performance
 - [[Changes/Descript/2025-04-22-import-from-youtube-is-back|Import from YouTube is back]] · Multimodal Input
 - [[Changes/Descript/2025-04-22-avatars|Avatars]] · Multimodal Input
-- [[Changes/Descript/2025-04-22-agent-underlord|Agent Underlord]] · Agent Mode
+- [[Changes/Descript/2025-04-22-agent-underlord|Agent Underlord]] · Editor Experience
 - [[Changes/Descript/2025-04-22-transcription-provider-selection|Transcription provider selection]] · Voice and Audio
 <!-- chronolog:end -->
 
@@ -148,7 +150,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

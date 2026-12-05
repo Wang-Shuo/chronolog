@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 1dbd60b18c20d3a52585dcf0739dcd17a263c5fabb8efcb4d779ab820114cfe4
+machine_hash: 83f766b2d27ed282d2a7c25f8f4ec61cfa3b75588851c1e8e9e3270f87af3a97
 product: cline
 product_name: Cline
 record:
@@ -58,6 +58,8 @@ type: change
 # Added `.github/copilot-instructions.md` for coding agents
 
 **Cline** · 2026-03-12 · [[Themes/agent-mode|Agent Mode]] · [Official source](https://github.com/cline/cline/releases/tag/v3.72.0) · from [[Releases/Cline/cline-2026-03-12-v3-72-0-github-295933113-abe1d1e7|v3.72.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -85,7 +87,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 457d45c04419f317023810c7b68678c96e369e9ac30991e17069ec1ee73edf99
+machine_hash: f083fc6b35bcf7fe77f6c8f6804d8dd3dfebbcf0cda72ebac7a59b805700edf7
 product: gemini
 product_name: Gemini
 record:
@@ -88,6 +88,8 @@ type: change
 # Priority access with Gemini Advanced: Upload your code repository
 
 **Gemini** · 2024-12-19 · [[Themes/context-window|Context Window]] · Launch · [Official source](https://gemini.google/us/release-notes/?hl=en) · from [[Releases/Gemini/gemini-2024-12-19-2024-12-19-a8e54125|Gemini updates — 2024-12-19]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -112,7 +114,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

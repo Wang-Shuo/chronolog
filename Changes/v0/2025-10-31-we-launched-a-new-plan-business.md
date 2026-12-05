@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: pricing
-machine_hash: 10445be927db6e1f9be70a201bbddd0e8eb30bc7b7a2d8ea85c8fd42bc7316d6
+machine_hash: 4be3cbb8d2e99b2f40921006a78dd052daf75bd661e17d1f1c63bc58cc50daa3
 product: v0
 product_name: v0
 record:
@@ -52,6 +52,12 @@ record:
     score: 50
     theme: pricing-model
   theme_resolution: manual-semantic-rule-v2
+  theme_review:
+    rationale: The archived excerpt supports this product/theme scope.
+    reviewed_on: '2026-11-10'
+    reviewer: Codex · archived-evidence semantic review
+    source_sha256: 1a856dd15babe42ea0393bb0c61e7ac074c35f591d910ceb28ebeecc0da4ad26
+    theme: pricing-model
   title: Business Plan
   type: change
 related_changes:
@@ -72,6 +78,8 @@ type: change
 # Business Plan
 
 **v0** · 2025-10-31 · [[Themes/pricing-model|Pricing Model]] · Pricing · [Official source](https://v0.app/changelog#2025-10-31-business-plan) · from [[Releases/v0/v0-2025-10-31-2025-10-31-business-plan-2ff6c914|Business Plan]]
+
+Theme classification reviewed: 2026-11-10 · Codex · archived-evidence semantic review. This is not a capability launch-date review.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -96,7 +104,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

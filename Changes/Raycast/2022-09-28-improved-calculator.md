@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 551604779471ba66c3042b8ca0933bdb79e65f16b4c561257d9c61f7ee6536a2
+machine_hash: 4382ec487f5de6cb62bcac591f70f8ffab49beb46fe153396cb875fec77fe3e0
 product: raycast
 product_name: Raycast
 record:
@@ -47,10 +47,10 @@ record:
   title: Improved Calculator
   type: change
 related_changes:
-- '[[Changes/Raycast/2022-05-18-various-optimizations-that-should-improve-the-app-s-cold-start-time-reduce-the-a|Various
-  optimizations that should improve the app’s cold start time, reduce…]]'
 - '[[Changes/Raycast/2022-06-29-you-can-now-opt-in-to-create-a-quicklink-even-faster-as-we-automatically-fill-th|Opt-in
   to create a Quicklink even faster as we automatically fill the form based…]]'
+- '[[Changes/Notion/2022-08-11-improved-reliability-of-sign-in-with-apple-on-ios|Improved
+  reliability of Sign in with Apple on iOS]]'
 - '[[Changes/Notion/2022-08-11-lots-of-performance-reliability-improvements-across-the-ios-android-apps|Lots
   of performance & reliability improvements across the iOS & Android apps]]'
 source_release: '[[Releases/Raycast/raycast-2022-09-28-macos-v1-1-40-0-22c8b088|raycast-2022-09-28-macos-v1-1-40-0-22c8b088]]'
@@ -64,6 +64,8 @@ type: change
 # Improved Calculator
 
 **Raycast** · 2022-09-28 · [[Themes/reliability-performance|Reliability and Performance]] · [Official source](https://www.raycast.com/changelog/macos-v1/1-40-0) · from [[Releases/Raycast/raycast-2022-09-28-macos-v1-1-40-0-22c8b088|Raycast macos-v1 1.40.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -76,7 +78,7 @@ type: change
 ## Also in this release
 
 - [[Changes/Raycast/2022-09-28-you-can-now-disable-the-show-events-in-menu-bar-preference-by-dragging-the-calen|Disable the Show events in menu bar preference by dragging the Calendar Events Menu…]] · Interface Experience
-- [[Changes/Raycast/2022-09-28-root-search-search-index-is-partially-rebuilt-after-each-triggered-search-result|Root Search : Search index is partially rebuilt after each triggered search result]] · Search and Browsing
+- [[Changes/Raycast/2022-09-28-root-search-search-index-is-partially-rebuilt-after-each-triggered-search-result|Root Search : Search index is partially rebuilt after each triggered search result]] · Interface Experience
 - [[Changes/Raycast/2022-09-28-lightsaber-we-have-temporarily-removed-the-lightsaber-command|Lightsaber: We have temporarily removed the Lightsaber command]] · Developer Workflow
 - [[Changes/Raycast/2022-09-28-2-apps-and-integrations-changes-in-raycast-macos-v1-1-40-0|2 Apps and Integrations changes in Raycast macos-v1 1.40.0]] · Apps and Integrations
 - [[Changes/Raycast/2022-09-28-8-other-changes-in-raycast-macos-v1-1-40-0|8 other changes in Raycast macos-v1 1.40.0]] · Other changes
@@ -92,7 +94,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

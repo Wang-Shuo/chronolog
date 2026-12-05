@@ -4,10 +4,10 @@ date: '2025-06-03'
 description: 'Suno · 2025-06-03 · Music Generation: Song Editor : you can reorder,
   rewrite, and remake your track section by section, directly from the waveform.'
 diffusion:
-  first_in_tracked: '[[Changes/Descript/2019-12-18-makes-it-easier-to-work-with-music-at-the-top-of-a-composition|Drag
-    pinned tracks into negative time -]]'
+  first_in_tracked: '[[Changes/Descript/2022-06-02-replace-script-track|Replace script
+    track]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 1994
+  lag_days: 1097
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 84eb761a60659f9cf5b16c7ed7aaac93cac2d2732d5dc0a9da755387254fe077
+machine_hash: 3b81fab5008c73bf6ab9d13d408e4319bb5795145144c709a5e3bc3ba4df23d6
 product: suno
 product_name: Suno
 record:
@@ -51,6 +51,12 @@ record:
     score: 50
     theme: editor-experience
   theme_resolution: manual-semantic-rule-v2
+  theme_review:
+    rationale: The song editor can rewrite and remake music sections.
+    reviewed_on: '2026-11-10'
+    reviewer: Codex · archived-evidence semantic review
+    source_sha256: 16c0bc8d6e05b299cd8bd082a6a91ac7cafcc361930605ef1ade1c46b8a48d9e
+    theme: music-generation
   title: 'Song Editor : you can reorder, rewrite, and remake your track section by
     section…'
   type: change
@@ -72,6 +78,8 @@ type: change
 # Song Editor : you can reorder, rewrite, and remake your track section by section…
 
 **Suno** · 2025-06-03 · [[Themes/music-generation|Music Generation]] · [Official source](https://suno.com/release-notes/a-whole-new-level-of-creative-control) · from [[Releases/Suno/suno-2025-06-03-e-a-whole-new-level-of-creative-control-81ee459b|🚨A whole new level of creative control.]]
+
+Theme classification reviewed: 2026-11-10 · Codex · archived-evidence semantic review. This is not a capability launch-date review.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -91,13 +99,13 @@ type: change
 ## Nearby in Music Generation
 
 - Earlier: 2025-05-01 · Suno · [[Changes/Suno/2025-05-01-greater-variety-and-accuracy-in-genres-more-music-styles-with-better-genre-quali|Greater variety and accuracy in genres — More music styles with better genre quality]]
-- Later: 2025-08-20 · Superwhisper · [[Changes/Superwhisper/2025-08-20-media-pause-super-mode-improvements|Media Pause & Super Mode Improvements]]
+- Later: 2025-09-22 · Suno · [[Changes/Suno/2025-09-22-introducing-hooks-a-new-way-to-bring-your-suno-songs-to-life-through-short-form|Introducing Hooks!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-12-18 · Descript · [[Changes/Descript/2019-12-18-makes-it-easier-to-work-with-music-at-the-top-of-a-composition|Drag pinned tracks into negative time -]]
+- Earliest classified record in the tracked set (unreviewed): 2022-06-02 · Descript · [[Changes/Descript/2022-06-02-replace-script-track|Replace script track]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

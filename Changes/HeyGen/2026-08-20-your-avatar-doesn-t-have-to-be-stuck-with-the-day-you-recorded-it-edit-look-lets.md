@@ -1,23 +1,24 @@
 ---
 card_id: heygen-2026-08-20-0f97ef
 date: '2026-08-20'
-description: 'HeyGen · 2026-08-20 · Editor Experience: Your avatar doesn''t have to
+description: 'HeyGen · 2026-08-20 · Video Generation: Your avatar doesn''t have to
   be stuck with the day you recorded it. Edit Look lets you smooth and refine your
   avatar''s…'
 diffusion:
-  first_in_tracked: '[[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]'
+  first_in_tracked: '[[Changes/Descript/2020-10-21-descript-now-supports-additional-video-editing-features-to-help-you-create-profe|Descript
+    now supports additional video editing features to help you create…]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 2839
+  lag_days: 2129
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
-  theme: editor-experience
+  theme: video-generation
   tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 7ce0f8a9aa90129ab3ab39d604bfd8e01ab0d6bc0dda4664fa875b33996e0206
+machine_hash: 10eb437bd36a5dadc6cfe9d7760bb2f5c6793e93bc10759617a0291f53f9b67c
 product: heygen
 product_name: HeyGen
 record:
@@ -40,20 +41,26 @@ record:
   slug: your-avatar-doesn-t-have-to-be-stuck-with-the-day-you-recorded-it-edit-look-lets
   source_release: heygen-2026-08-20-https-heygen-noticeable-news-publications-introducing-edit-look-354581f4
   source_type: heygen_changelog
-  theme: editor-experience
-  theme_matches: []
-  theme_resolution: manual-semantic-rule-v1
+  theme: video-generation
+  theme_resolution: evidence-bound-semantic-review-v1
+  theme_review:
+    rationale: The product allows editing an existing avatar's appearance.
+    reviewed_on: '2026-11-10'
+    reviewer: Codex · archived-evidence semantic review
+    source_sha256: 1f2f7a36be3f646a33443827c90ffe6c4caacfd44d874b468eb19e2800afa104
+    theme: video-generation
   title: Your avatar doesn't have to be stuck with the day you recorded it
   type: change
 related_changes:
-- '[[Changes/Devin/2026-08-19-ci-failure-shortcuts|CI Failure Shortcuts]]'
-- '[[Changes/Codex CLI/2026-08-20-5-editor-experience-changes-in-rust-v0-149-0|5 Editor
-  Experience changes in rust-v0.149.0]]'
-- '[[Changes/Google Antigravity/2026-08-20-hovering-over-a-file-s-comment-count-pill-now-previews-all-comments-on-that-file|Hovering
-  over a file''s comment count pill now previews all comments on that file…]]'
+- '[[Changes/HeyGen/2026-08-07-when-users-enable-generate-script-with-ai-they-can-now-specify-the-script-s-goal|When
+  users enable Generate Script with AI , they can now specify the script’s goal…]]'
+- '[[Changes/Recraft/2026-08-13-we-ve-added-seedance-2-5-for-video-generation-in-recraft-studio-generate-clips-u|Recraft
+  adds Seedance 2.5 for video generation in Recraft Studio]]'
+- '[[Changes/Runway/2026-08-13-xai-s-grok-imagine-1-5-is-now-available-in-runway-mcp-as-grok-imagine-1-5-suppor|Grok
+  Imagine 1.5 Video]]'
 source_release: '[[Releases/HeyGen/heygen-2026-08-20-https-heygen-noticeable-news-publications-introducing-edit-look-354581f4|heygen-2026-08-20-https-heygen-noticeable-news-publications-introducing-edit-look-354581f4]]'
 source_type: heygen_changelog
-theme: editor-experience
+theme: video-generation
 title: Your avatar doesn't have to be stuck with the day you recorded it
 type: change
 ---
@@ -61,7 +68,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # Your avatar doesn't have to be stuck with the day you recorded it
 
-**HeyGen** · 2026-08-20 · [[Themes/editor-experience|Editor Experience]] · [Official source](https://heygen.noticeable.news/publications/introducing-edit-look) · from [[Releases/HeyGen/heygen-2026-08-20-https-heygen-noticeable-news-publications-introducing-edit-look-354581f4|Introducing Edit Look]]
+**HeyGen** · 2026-08-20 · [[Themes/video-generation|Video Generation]] · [Official source](https://heygen.noticeable.news/publications/introducing-edit-look) · from [[Releases/HeyGen/heygen-2026-08-20-https-heygen-noticeable-news-publications-introducing-edit-look-354581f4|Introducing Edit Look]]
+
+Theme classification reviewed: 2026-11-10 · Codex · archived-evidence semantic review. This is not a capability launch-date review.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -78,16 +87,16 @@ type: change
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Editor Experience
+## Nearby in Video Generation
 
-- Earlier: 2026-08-20 · Google Antigravity · [[Changes/Google Antigravity/2026-08-20-hovering-over-a-file-s-comment-count-pill-now-previews-all-comments-on-that-file|Hovering over a file's comment count pill now previews all comments on that file…]]
-- Later: 2026-08-20 · Kimi Code · [[Changes/Kimi Code/2026-08-20-edit-and-write-now-require-reading-an-existing-file-before-modifying-it|Edit and Write now require reading an existing file before modifying it]]
+- Earlier: 2026-08-13 · Runway · [[Changes/Runway/2026-08-13-xai-s-grok-imagine-1-5-is-now-available-in-runway-mcp-as-grok-imagine-1-5-suppor|Grok Imagine 1.5 Video]]
+- Later: 2026-08-24 · Runway · [[Changes/Runway/2026-08-24-wan-3-0-is-now-available-in-runway-in-tool-mode-and-workflows-generate-near-stat|Wan 3.0]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2020-10-21 · Descript · [[Changes/Descript/2020-10-21-descript-now-supports-additional-video-editing-features-to-help-you-create-profe|Descript now supports additional video editing features to help you create…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

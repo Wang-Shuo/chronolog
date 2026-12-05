@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: c7a2335af8c031204613e0e0fef13c979b2682b8abc8ccae28cf3b34549c726b
+machine_hash: a93284ee9924e32ce7bcdee28ff8b8a055adbf628b7c6f8c8316d5ba2f66a286
 product: superwhisper
 product_name: Superwhisper
 record:
@@ -45,9 +45,9 @@ record:
   title: New settings layout and UI improvements
   type: change
 related_changes:
-- '[[Changes/Ollama/2023-08-02-more-seamless-updates-ollama-will-now-show-a-subtle-hint-that-an-update-is-ready|More
-  seamless updates]]'
 - '[[Changes/Notion/2023-08-08-little-fixes-big-improvements|Little fixes = big improvements]]'
+- '[[Changes/Raycast/2023-08-09-root-search-improved-app-running-indicator-to-properly-differentiate-between-app|Root
+  Search : Improved app running indicator to properly differentiate between apps…]]'
 - '[[Changes/Descript/2023-08-10-app-header-improvements|App header improvements]]'
 source_release: '[[Releases/Superwhisper/superwhisper-2023-08-12-macos-1-12-0-b7c8bd24|superwhisper-2023-08-12-macos-1-12-0-b7c8bd24]]'
 source_type: superwhisper_changelog
@@ -60,6 +60,8 @@ type: change
 # New settings layout and UI improvements
 
 **Superwhisper** · 2023-08-12 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://superwhisper.com/changelog?platform=macos) · from [[Releases/Superwhisper/superwhisper-2023-08-12-macos-1-12-0-b7c8bd24|Superwhisper macOS 1.12.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -84,7 +86,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

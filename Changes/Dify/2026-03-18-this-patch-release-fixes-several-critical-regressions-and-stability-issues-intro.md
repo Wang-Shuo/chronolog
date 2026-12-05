@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: b4f8436a62935b37e0041040b990f8b33d95b6e265a85b1fbd6bc07e97ffa5b8
+machine_hash: 6a1a5a08d75427c71b42f6e83d6e38b57919df24489db1356a6c63e826319db2
 product: dify
 product_name: Dify
 record:
@@ -59,6 +59,8 @@ type: change
 # This patch release fixes several critical regressions and stability issues…
 
 **Dify** · 2026-03-18 · [[Themes/reliability-performance|Reliability and Performance]] · [Official source](https://github.com/langgenius/dify/releases/tag/1.13.2) · from [[Releases/Dify/dify-2026-03-18-1-13-2-github-298465611-74009894|v1.13.2]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,7 +88,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

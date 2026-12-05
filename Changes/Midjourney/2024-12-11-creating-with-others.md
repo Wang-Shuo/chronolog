@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: f6abc41e2633d7d220a8d15371e8d979bb93a7518252603ba3bb8ea2761610c3
+machine_hash: abdef93355f87e0017e20fe29c62fbe09c46f7aa00e44ccf093b3ec9ce7cdb6d
 product: midjourney
 product_name: Midjourney
 record:
@@ -63,6 +63,8 @@ type: change
 # Creating with Others
 
 **Midjourney** · 2024-12-11 · [[Themes/editor-experience|Editor Experience]] · Launch · [Official source](https://updates.midjourney.com/patchwork-user-guide/) · from [[Releases/Midjourney/midjourney-2024-12-11-https-updates-midjourney-com-patchwork-user-guide-1dbd383a|Patchwork User Guide]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -88,7 +90,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

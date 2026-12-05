@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 04e7ec097ef625ce105c4e0390535299006dfc03a8faea8ef41c8fa47c74a873
+machine_hash: f8d6cce9ac140b79a4f4a15ce5320b0bef2699fce026730f00b9e6ba434c25e1
 product: runway
 product_name: Runway
 record:
@@ -43,10 +43,10 @@ record:
   title: Vertical videos in Act-One
   type: change
 related_changes:
-- '[[Changes/Runway/2024-09-13-video-to-video-represents-a-new-control-mechanism-for-precise-movement-expressiv|Video
-  to Video in Gen-3 Alpha]]'
-- '[[Changes/Runway/2024-09-20-vertical-video-generations-are-now-available-to-all-users-with-gen-3-alpha-turbo|Vertical
-  videos in Gen-3 Alpha Turbo]]'
+- '[[Changes/Synthesia/2024-09-26-record-your-screen-in-one-take-then-turn-it-into-a-polished-synthesia-video-with|Try
+  our new AI Screen Recorder]]'
+- '[[Changes/Runway/2024-09-27-edit-generations-by-trimming-reversing-and-adjusting-video-speed|Generative
+  Video time editing]]'
 - '[[Changes/Runway/2024-10-24-export-your-video-generations-as-gifs-from-the-gen-2-gen-3-alpha-and-gen-3-alpha|Generative
   Video GIF exports]]'
 source_release: '[[Releases/Runway/runway-2024-11-09-2024-11-09-vertical-videos-in-act-one-5e45e99e|runway-2024-11-09-2024-11-09-vertical-videos-in-act-one-5e45e99e]]'
@@ -60,6 +60,8 @@ type: change
 # Vertical videos in Act-One
 
 **Runway** · 2024-11-09 · [[Themes/video-generation|Video Generation]] · [Official source](https://runway.com/changelog) · from [[Releases/Runway/runway-2024-11-09-2024-11-09-vertical-videos-in-act-one-5e45e99e|Vertical videos in Act-One]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -82,7 +84,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-10-21 · Descript · [[Changes/Descript/2020-10-21-descript-now-supports-additional-video-editing-features-to-help-you-create-profe|Descript now supports additional video editing features to help you create…]]
+- Earliest classified record in the tracked set (unreviewed): 2020-10-21 · Descript · [[Changes/Descript/2020-10-21-descript-now-supports-additional-video-editing-features-to-help-you-create-profe|Descript now supports additional video editing features to help you create…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

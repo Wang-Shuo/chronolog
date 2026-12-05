@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 72d940b2d9bb7cd87521cec199583f152cad5e749c1ae0284da6a6bef2902521
+machine_hash: 46272588e7587cf82a746163388d8cad9ca023563524a8a70555264bd360b418
 product: lm-studio
 product_name: LM Studio
 record:
@@ -60,6 +60,8 @@ type: change
 # Added ability to edit chat name from chat tab dropdown, or double clicking chat tab
 
 **LM Studio** · 2025-08-28 · [[Themes/editor-experience|Editor Experience]] · [Official source](https://lmstudio.ai/changelog/lmstudio/lmstudio-v0.3.24) · from [[Releases/LM Studio/lm-studio-2025-08-28-0-3-24-eebb2358|LM Studio 0.3.24]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,7 +88,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

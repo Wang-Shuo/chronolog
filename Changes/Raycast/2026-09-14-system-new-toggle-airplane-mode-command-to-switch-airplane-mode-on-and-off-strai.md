@@ -1,23 +1,23 @@
 ---
 card_id: raycast-2026-09-14-4e6fcb
 date: '2026-09-14'
-description: 'Raycast · 2026-09-14 · Developer Workflow: System : New Toggle Airplane
+description: 'Raycast · 2026-09-14 · Interface Experience: System : New Toggle Airplane
   Mode command to switch airplane mode on and off straight from the root search'
 diffusion:
-  first_in_tracked: '[[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter
-    Colors]]'
+  first_in_tracked: '[[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed
+    Sidebar]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 2925
+  lag_days: 2710
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
-  theme: developer-workflow
+  theme: interface-experience
   tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: e1091924dbc7061db3cbd88638a4cd1ff1a9ec65b427afb78726905543dde07b
+machine_hash: 4273660a2d02c2a9077319a457187a68617987088cbff568e262a4a84d7064f6
 product: raycast
 product_name: Raycast
 record:
@@ -40,22 +40,21 @@ record:
   slug: system-new-toggle-airplane-mode-command-to-switch-airplane-mode-on-and-off-strai
   source_release: raycast-2026-09-14-windows-2-4-f4b95aa8
   source_type: raycast_changelog
-  theme: developer-workflow
-  theme_matches: []
-  theme_resolution: manual-semantic-rule-v1
+  theme: interface-experience
+  theme_resolution: semantic-boundary-review-v1
   title: 'System : New Toggle Airplane Mode command to switch airplane mode on and
     off…'
   type: change
 related_changes:
-- '[[Changes/OpenClaw/2026-09-11-18-developer-workflow-changes-in-v2026-9-4|18 Developer
-  Workflow changes in v2026.9.4]]'
-- '[[Changes/OpenClaw/2026-09-11-you-can-now-answer-your-claw-s-questions-and-enter-secrets-from-the-terminal-wit|Answer
-  your Claw’s questions and enter secrets from the terminal, with clearer…]]'
-- '[[Changes/Qoder/2026-09-12-file-review-reduced-cpu-usage-when-multiple-code-diffs-are-expanded-alongside-an|File
-  review: Reduced CPU usage when multiple code diffs are expanded alongside…]]'
+- '[[Changes/Qoder/2026-09-12-creative-achievements-your-profile-now-includes-credits-and-activity-stats-along|Creative
+  achievements: Your profile now includes Credits and activity stats, along…]]'
+- '[[Changes/Claude Code/2026-09-14-3-interface-experience-changes-in-v2-1-271|3 Interface
+  Experience changes in v2.1.271]]'
+- '[[Changes/Kimi Code/2026-09-14-delete-sessions-from-the-session-picker-press-ctrl-x-on-a-session-then-y-to-conf|Delete
+  sessions from the session picker: press Ctrl+X on a session, then y to confirm]]'
 source_release: '[[Releases/Raycast/raycast-2026-09-14-windows-2-4-f4b95aa8|raycast-2026-09-14-windows-2-4-f4b95aa8]]'
 source_type: raycast_changelog
-theme: developer-workflow
+theme: interface-experience
 title: 'System : New Toggle Airplane Mode command to switch airplane mode on and off…'
 type: change
 ---
@@ -63,7 +62,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # System : New Toggle Airplane Mode command to switch airplane mode on and off…
 
-**Raycast** · 2026-09-14 · [[Themes/developer-workflow|Developer Workflow]] · [Official source](https://www.raycast.com/changelog/windows/2-4) · from [[Releases/Raycast/raycast-2026-09-14-windows-2-4-f4b95aa8|Raycast windows 2.4]]
+**Raycast** · 2026-09-14 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://www.raycast.com/changelog/windows/2-4) · from [[Releases/Raycast/raycast-2026-09-14-windows-2-4-f4b95aa8|Raycast windows 2.4]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -80,16 +81,16 @@ type: change
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Developer Workflow
+## Nearby in Interface Experience
 
-- Earlier: 2026-09-12 · Qoder · [[Changes/Qoder/2026-09-12-file-review-reduced-cpu-usage-when-multiple-code-diffs-are-expanded-alongside-an|File review: Reduced CPU usage when multiple code diffs are expanded alongside…]]
-- Later: 2026-09-15 · Claude Code · [[Changes/Claude Code/2026-09-15-3-developer-workflow-changes-in-v2-1-273|3 Developer Workflow changes in v2.1.273]]
+- Earlier: 2026-09-14 · Kimi Code · [[Changes/Kimi Code/2026-09-14-delete-sessions-from-the-session-picker-press-ctrl-x-on-a-session-then-y-to-conf|Delete sessions from the session picker: press Ctrl+X on a session, then y to confirm]]
+- Later: 2026-09-14 · Raycast · [[Changes/Raycast/2026-09-14-macos-golden-gate-is-out-bringing-many-user-interface-changes-while-there-are-no|macOS Golden Gate is out, bringing many user interface changes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

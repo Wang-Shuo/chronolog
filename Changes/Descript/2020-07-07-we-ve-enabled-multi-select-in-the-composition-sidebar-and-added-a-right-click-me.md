@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: c4bd083a7860a514b5234e6c59f46d3fd7e9c95a8aa24ed7bde54b51b40f3bb2
+machine_hash: 6199b483abf2023c6583cde5d80ae7485d18fed50440532cf9836830989d5341
 product: descript
 product_name: Descript
 record:
@@ -59,6 +59,8 @@ type: change
 # Sidebar improvements
 
 **Descript** · 2020-07-07 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://feedback.descript.com/changelog/sidebar-improvements) · from [[Releases/Descript/descript-2020-07-07-5f004a7a48ee5765bbf81e4f-324d899b|Sidebar improvements]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -81,7 +83,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

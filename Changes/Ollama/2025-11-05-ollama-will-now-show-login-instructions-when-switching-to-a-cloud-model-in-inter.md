@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 216119028ef1c3fecf9e5b07eea2b9c0b963148083b29bb951cc41036bc3988e
+machine_hash: 440915baa21535d67200d25146c3b6417a8710badf5ccfc71ac954801dbb5acb
 product: ollama
 product_name: Ollama
 record:
@@ -55,12 +55,12 @@ record:
   title: Ollama will now show login instructions when switching to a cloud model…
   type: change
 related_changes:
-- '[[Changes/GitHub Copilot CLI/2025-11-03-support-for-copilot-github-token-environment-variable-for-authentication-takes-p|Support
-  for COPILOT_GITHUB_TOKEN environment variable for authentication…]]'
 - '[[Changes/Codex CLI/2025-11-04-6159-fix-typo-in-error-message-for-oauth-login-6159|♯6159
   Fix typo in error message for OAuth login (♯6159)]]'
 - '[[Changes/Gemini CLI/2025-11-04-disable-model-routing-for-oauth-users-by-mrcabbage972-in-https-github-com-google|Disable
   model routing for oauth users]]'
+- '[[Changes/Lovable/2025-11-05-workspace-only-publishing-business-enterprise-plans|Workspace-only
+  publishing (Business & Enterprise plans)]]'
 source_release: '[[Releases/Ollama/ollama-2025-11-05-v0-12-10-github-260054074-125e64f9|ollama-2025-11-05-v0-12-10-github-260054074-125e64f9]]'
 source_type: github_releases
 theme: account-access
@@ -72,6 +72,8 @@ type: change
 # Ollama will now show login instructions when switching to a cloud model…
 
 **Ollama** · 2025-11-05 · [[Themes/account-access|Account and Access]] · [Official source](https://github.com/ollama/ollama/releases/tag/v0.12.10) · from [[Releases/Ollama/ollama-2025-11-05-v0-12-10-github-260054074-125e64f9|v0.12.10]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -91,14 +93,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Account and Access
 
-- Earlier: 2025-11-04 · Gemini CLI · [[Changes/Gemini CLI/2025-11-04-disable-model-routing-for-oauth-users-by-mrcabbage972-in-https-github-com-google|Disable model routing for oauth users]]
+- Earlier: 2025-11-05 · Lovable · [[Changes/Lovable/2025-11-05-workspace-only-publishing-business-enterprise-plans|Workspace-only publishing (Business & Enterprise plans)]]
 - Later: 2025-11-06 · Open WebUI · [[Changes/Open WebUI/2025-11-06-oauth-group-parsing-now-supports-configurable-separators-via-the-oauth-groups-se|🔐 OAuth group parsing now supports configurable separators…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

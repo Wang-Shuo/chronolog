@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: e63ea727ca553824165a0e87ac9048fd3b6083f0c384d9e3aefe64306477613a
+machine_hash: f493e2304b43f35be9de7a72d82f3b91d15d0fa24dca41f88c2d2d78273adae9
 product: heygen
 product_name: HeyGen
 record:
@@ -61,6 +61,8 @@ type: change
 # Videos are posted right back into the thread and saved to your HeyGen workspace
 
 **HeyGen** · 2026-02-17 · [[Themes/collaboration|Collaboration]] · [Official source](https://heygen.noticeable.news/publications/heygen-is-now-in-slack) · from [[Releases/HeyGen/heygen-2026-02-17-https-heygen-noticeable-news-publications-heygen-is-now-in-slack-a984cef2|🔌 HeyGen is now in Slack]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -88,7 +90,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
+- Earliest classified record in the tracked set (unreviewed): 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

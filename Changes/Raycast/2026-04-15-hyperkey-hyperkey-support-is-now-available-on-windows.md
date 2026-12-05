@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: expansion
-machine_hash: e77ea801b216d583895455e4daf9b47f4541b57125b4dd7fe18a3fc4a16ecfbb
+machine_hash: 29da6ee63fadaf65a8a2e74b20b7b868214ca3e6d92792d7281a51dabf4935ac
 product: raycast
 product_name: Raycast
 record:
@@ -62,6 +62,8 @@ type: change
 # Hyperkey : Hyperkey support is now available on Windows
 
 **Raycast** · 2026-04-15 · [[Themes/mobile-desktop|Mobile and Desktop]] · Expansion · [Official source](https://www.raycast.com/changelog/windows/0-54) · from [[Releases/Raycast/raycast-2026-04-15-windows-0-54-6cd422a4|Raycast windows 0.54]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -90,7 +92,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

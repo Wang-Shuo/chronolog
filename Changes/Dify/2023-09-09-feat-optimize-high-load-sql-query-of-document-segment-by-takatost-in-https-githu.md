@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: d8607f2e135a3ebabd8b06573d05cbd825540bdc4659cd05fd4afd98f53cae92
+machine_hash: e93f84c56ff82ce45286971e87b5d6bf404a0a7025dbdd34fed31a497e1f2c32
 product: dify
 product_name: Dify
 record:
@@ -61,6 +61,8 @@ type: change
 # feat: optimize high load sql query of document segment
 
 **Dify** · 2023-09-09 · [[Themes/file-data|Files and Data]] · [Official source](https://github.com/langgenius/dify/releases/tag/0.3.20) · from [[Releases/Dify/dify-2023-09-09-0-3-20-github-120522598-0f1bc894|Version 0.3.20]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -81,13 +83,13 @@ type: change
 ## Nearby in Files and Data
 
 - Earlier: 2023-08-31 · Dify · [[Changes/Dify/2023-08-31-document-limit-by-johnjyong-in-https-github-com-langgenius-dify-pull-999|document limit]]
-- Later: 2023-10-11 · Dify · [[Changes/Dify/2023-10-11-document-segmentapi-add-get-update-delete-operate-by-charli117-in-https-github-c|document segmentApi Add get&update&delete operate]]
+- Later: 2023-09-18 · Descript · [[Changes/Descript/2023-09-18-new-add-layer-panel|New add layer panel]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-in-document-export-there-s-a-field-where-the-user-can-add-the-number-of-seconds|Timecode offset]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-in-document-export-there-s-a-field-where-the-user-can-add-the-number-of-seconds|Timecode offset]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

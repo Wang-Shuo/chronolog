@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: c14bc3dd1394635582e4241d1e103e42113327dedcdea9a1b36c3a2e56665905
+machine_hash: ba0d892175ca08c25518c43130a8d9e40646b1270d484dedf3939ce728708b7b
 product: gemini
 product_name: Gemini
 record:
@@ -64,6 +64,8 @@ type: change
 # Introducing Audio Overview, now in Gemini
 
 **Gemini** · 2025-03-18 · [[Themes/voice|Voice and Audio]] · Launch · [Official source](https://gemini.google/us/release-notes/?hl=en) · from [[Releases/Gemini/gemini-2025-03-18-2025-03-18-ed299ed0|Gemini updates — 2025-03-18]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -90,7 +92,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 6f03a0f829e129b140859812152864d6a5a1238b2f320015ac95d75913da16fb
+machine_hash: 29e8e77277d964984995f44a530dcc476f804ee7769e943c3370f443e6fbd140
 product: notion
 product_name: Notion
 record:
@@ -64,6 +64,8 @@ type: change
 # See when pages were last updated
 
 **Notion** · 2022-08-29 · [[Themes/collaboration|Collaboration]] · Launch · [Official source](https://www.notion.com/releases/2022-08-29) · from [[Releases/Notion/notion-2022-08-29-https-www-notion-com-releases-2022-08-29-2326b51c|Notion 2.18, now with teamspaces]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -94,7 +96,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
+- Earliest classified record in the tracked set (unreviewed): 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

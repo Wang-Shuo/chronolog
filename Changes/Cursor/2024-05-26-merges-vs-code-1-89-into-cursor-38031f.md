@@ -15,7 +15,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 64dbf7337c0672afe66de7bba9fa401c9e6f59fedbd54fc04b4e9ede43c3cb55
+machine_hash: eb2bcd62a0b0472849147e51f5b3be9287a877abf8484ef4e59abd3288bbf6c4
 product: cursor
 product_name: Cursor
 record:
@@ -59,6 +59,8 @@ type: change
 # Merges VS Code 1.89 into Cursor
 
 **Cursor** · 2024-05-26 · [[Themes/editor-experience|Editor Experience]] · [Official source](https://cursor.com/changelog/0-34-x) · from [[Releases/Cursor/cursor-2024-05-26-0-34-x-https-cursor-com-changelog-0-34-x-a468f0bc|VS Code 1.89, New Cursor Prediction UI, Gemini 1.5 Flash, Copilot++ partial completion]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,7 +89,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

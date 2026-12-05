@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: ee3d7b3b3e14d9e84ae7ee94608443f2e53813875e716cb44ec659efc89759a7
+machine_hash: 048e8f1df307c05ab15b64db0a0ffb98323d6da80cf64cb9c607d14ea5abb748
 product: midjourney
 product_name: Midjourney
 record:
@@ -40,8 +40,8 @@ record:
   title: Improved scroll anchoring and grid performance
   type: change
 related_changes:
-- '[[Changes/Z.ai API/2026-01-14-the-update-significantly-enhances-performance-in-knowledge-intensive-scenarios-w|The
-  update significantly enhances performance in knowledge-intensive scenarios…]]'
+- '[[Changes/Windsurf/2026-01-14-2-reliability-and-performance-changes-in-v1-13-8|2
+  Reliability and Performance changes in v1.13.8]]'
 - '[[Changes/Cursor/2026-01-16-faster-message-queueing-and-ux|Faster message queueing
   and UX]]'
 - '[[Changes/Ollama/2026-01-16-glm-4-7-flash-https-ollama-com-library-glm-4-7-flash-as-the-strongest-model-in-t|GLM-4.7-Flash((source
@@ -57,6 +57,8 @@ type: change
 # Improved scroll anchoring and grid performance
 
 **Midjourney** · 2026-01-20 · [[Themes/reliability-performance|Reliability and Performance]] · [Official source](https://updates.midjourney.com/web-updates-4/) · from [[Releases/Midjourney/midjourney-2026-01-20-https-updates-midjourney-com-web-updates-4-f093e0e7|Web Updates]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -81,7 +83,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

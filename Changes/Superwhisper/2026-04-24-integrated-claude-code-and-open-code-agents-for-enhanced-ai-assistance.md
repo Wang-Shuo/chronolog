@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 70a8f4508879976df08f65ae3d6a526de0afb533b69f2493d0fbb30650b7db17
+machine_hash: 4e7927ad45bc08a0eae6da87ce3b9a9a41f2abae2f0dd7ea8cf5f41305639980
 product: superwhisper
 product_name: Superwhisper
 record:
@@ -41,11 +41,12 @@ record:
   title: Integrated Claude Code and Open Code agents for enhanced AI assistance
   type: change
 related_changes:
-- '[[Changes/GitHub Copilot CLI/2026-04-24-custom-agents-skills-and-commands-from-claude-are-no-longer-loaded-by-the-copilo|Custom
-  agents, skills, and commands from ~/.claude/ are no longer loaded…]]'
-- '[[Changes/Replit/2026-04-24-agent|Agent]]'
 - '[[Changes/Replit/2026-04-24-cve-auto-protect-patches-critical-vulnerabilities-automatically|CVE
   Auto-Protect patches critical vulnerabilities automatically]]'
+- '[[Changes/Replit/2026-04-24-add-a-mobile-app-to-older-projects|Add a mobile app
+  to older projects]]'
+- '[[Changes/Replit/2026-04-24-preview-on-an-ios-simulator-or-android-emulator|Preview
+  on an iOS Simulator or Android Emulator]]'
 source_release: '[[Releases/Superwhisper/superwhisper-2026-04-24-macos-2-13-0-319a307c|superwhisper-2026-04-24-macos-2-13-0-319a307c]]'
 source_type: superwhisper_changelog
 theme: agent-mode
@@ -57,6 +58,8 @@ type: change
 # Integrated Claude Code and Open Code agents for enhanced AI assistance
 
 **Superwhisper** · 2026-04-24 · [[Themes/agent-mode|Agent Mode]] · [Official source](https://superwhisper.com/changelog?platform=macos) · from [[Releases/Superwhisper/superwhisper-2026-04-24-macos-2-13-0-319a307c|Superwhisper macOS 2.13.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -75,14 +78,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Agent Mode
 
-- Earlier: 2026-04-24 · Replit · [[Changes/Replit/2026-04-24-cve-auto-protect-patches-critical-vulnerabilities-automatically|CVE Auto-Protect patches critical vulnerabilities automatically]]
-- Later: 2026-04-26 · OpenCode · [[Changes/OpenCode/2026-04-26-core-sent-an-opencode-version-user-agent-header-with-http-requests|Core Sent an opencode/version User-Agent header with HTTP requests]]
+- Earlier: 2026-04-24 · Replit · [[Changes/Replit/2026-04-24-preview-on-an-ios-simulator-or-android-emulator|Preview on an iOS Simulator or Android Emulator]]
+- Later: 2026-04-27 · ElevenLabs · [[Changes/ElevenLabs/2026-04-27-swift-sdk|Swift SDK]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

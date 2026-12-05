@@ -2,8 +2,8 @@
 changes_count: 3
 date: '2026-09-14'
 description: 'Raycast release Raycast windows 2.4 on 2026-09-14: 3 tracked changes
-  across Apps and Integrations, Developer Workflow, Other changes'
-machine_hash: 1f4919f4f77fb864c8da34c02a5a9f4a410d6313397710657b92c97fa621272a
+  across Apps and Integrations, Interface Experience, Other changes'
+machine_hash: e9b32d5ee62edded3dae7f1e291738df875701332d7d6427e3af0e9f3429a7b0
 product: raycast
 product_name: Raycast
 record:
@@ -45,6 +45,6 @@ Tracked 3 cards from 18 candidate lines.
 ## Change Cards
 <!-- chronolog:begin region="cards" -->
 - [[Changes/Raycast/2026-09-14-store-added-update-details-showing-which-extensions-were-updated-skipped-removed|Store : Added update details showing which extensions were updated, skipped…]] · Apps and Integrations
-- [[Changes/Raycast/2026-09-14-system-new-toggle-airplane-mode-command-to-switch-airplane-mode-on-and-off-strai|System : New Toggle Airplane Mode command to switch airplane mode on and off…]] · Developer Workflow
+- [[Changes/Raycast/2026-09-14-system-new-toggle-airplane-mode-command-to-switch-airplane-mode-on-and-off-strai|System : New Toggle Airplane Mode command to switch airplane mode on and off…]] · Interface Experience
 - [[Changes/Raycast/2026-09-14-5-other-changes-in-raycast-windows-2-4|5 other changes in Raycast windows 2.4]] · Other changes · Digest
 <!-- chronolog:end -->

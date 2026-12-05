@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 9c8205a595d844d0216310847d4f06b9f1272ade63f7fcf04a0b67e5a710f158
+machine_hash: c7378507f1d4e4b82e2c63308b17d5ef92baa59c4a849eb55ca0bb78fb9e5ffb
 product: recraft
 product_name: Recraft
 record:
@@ -84,6 +84,8 @@ type: change
 # Recraft now supports the Model Context Protocol, letting you generate images…
 
 **Recraft** · 2025-07-09 · [[Themes/image-generation|Image Generation]] · [Official source](https://feedback.recraft.ai/changelog/recraft-joins-the-mcp-ecosystem) · from [[Releases/Recraft/recraft-2025-07-09-68af43afa6834477bd66abac-ecd2098c|Recraft joins the MCP ecosystem]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -110,7 +112,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-06-26 · Descript · [[Changes/Descript/2023-06-26-text-to-image-generation|Text-to-image generation]]
+- Earliest classified record in the tracked set (unreviewed): 2023-06-26 · Descript · [[Changes/Descript/2023-06-26-text-to-image-generation|Text-to-image generation]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

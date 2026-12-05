@@ -8,7 +8,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 680518de3b214496657137a60d0b28b4a25780e16cf0b7d817133945c471aa10
+machine_hash: 9de9b18e5c39398b22b6c52325d1e73a68b8a75fbc67fdebce20d9e708521f1d
 product: raycast
 product_name: Raycast
 record:
@@ -93,7 +93,7 @@ Source: https://www.raycast.com/changelog/macos-v1/1-23-0
 - [[Changes/Raycast/2021-09-10-2-automation-and-scheduling-changes-in-raycast-macos-v1-1-23-0|2 Automation and Scheduling changes in Raycast macos-v1 1.23.0]] · Automation and Scheduling
 - [[Changes/Raycast/2021-09-10-2-apps-and-integrations-changes-in-raycast-macos-v1-1-23-0|2 Apps and Integrations changes in Raycast macos-v1 1.23.0]] · Apps and Integrations
 - [[Changes/Raycast/2021-09-10-scripts-invalid-script-encoding-is-now-detected-by-raycast-letting-the-user-re-e|Scripts : Invalid script encoding is now detected by Raycast, letting the user…]] · Editor Experience
-- [[Changes/Raycast/2021-09-10-improved-performance-in-the-root-search|Improved performance in the root search]] · Reliability and Performance
+- [[Changes/Raycast/2021-09-10-improved-performance-in-the-root-search|Improved performance in the root search]] · Interface Experience
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->

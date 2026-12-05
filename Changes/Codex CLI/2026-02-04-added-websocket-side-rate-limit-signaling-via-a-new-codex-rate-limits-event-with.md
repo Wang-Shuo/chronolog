@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: policy
-machine_hash: 764f480cd7ef7c5ce31573b8d09dd6e51b07a897d48ec397bce78fa850cc860e
+machine_hash: 2521c4c10799dcd032d0c5b21ee1992c0587080c1a2000dd2830dd3809b2c485
 product: codex-cli
 product_name: Codex CLI
 record:
@@ -64,6 +64,8 @@ type: change
 # Added websocket-side rate limit signaling via a new `codex.rate_limits` event…
 
 **Codex CLI** · 2026-02-04 · [[Themes/model-support|Model Support]] · Policy · [Official source](https://github.com/openai/codex/releases/tag/rust-v0.96.0) · from [[Releases/Codex CLI/codex-cli-2026-02-04-rust-v0-96-0-github-283083942-f92045dd|0.96.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -90,7 +92,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

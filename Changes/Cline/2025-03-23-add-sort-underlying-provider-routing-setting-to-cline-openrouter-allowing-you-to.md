@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 01d0af1977205ec87bfa94580c93883a41dcbb9180b29f00bf0ae19ec010dc22
+machine_hash: 701b2988a3fc0133b7c1e070bf9dbf5d32d73276797839384e3340ca7b2224f1
 product: cline
 product_name: Cline
 record:
@@ -64,6 +64,8 @@ type: change
 # Add 'Sort underlying provider routing' setting to Cline/OpenRouter allowing you…
 
 **Cline** · 2025-03-23 · [[Themes/reliability-performance|Reliability and Performance]] · [Official source](https://github.com/cline/cline/releases/tag/v3.8.0) · from [[Releases/Cline/cline-2025-03-23-v3-8-0-github-207655603-f6979596|v3.8.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -93,7 +95,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

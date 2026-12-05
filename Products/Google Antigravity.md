@@ -14,7 +14,7 @@ coverage:
 created: '2025-11-18'
 date: '2026-11-03'
 description: 'Google Antigravity: 70 archived releases and 318 tracked changes.'
-machine_hash: d8ebc1431a4802e08cda8c6c4b2d70749460c4c1a8f82bee73e0ccdc62fd6e2b
+machine_hash: 33df3b79ee3268afb9c6815a96dc6e2fa7a3cc717a231405e0dbb50e6cc2c066
 modified: '2026-11-03'
 product: google-antigravity
 product_name: Google Antigravity
@@ -39,8 +39,8 @@ top_themes:
 - context-window
 - pricing-model
 - accessibility-localization
+- projects-workspaces
 - enterprise-admin
-- memory
 - search-browsing
 verbosity_baseline: 4.97
 ---
@@ -82,15 +82,15 @@ No reviewed eras assigned yet. The release archive below is chronological.
 
 ## Themes
 <!-- chronolog:begin region="themes" -->
-- [[Themes/interface-experience|Interface Experience]] · 45 cards · ████████████
-- [[Themes/agent-mode|Agent Mode]] · 37 cards · ██████████
+- [[Themes/interface-experience|Interface Experience]] · 46 cards · ████████████
+- [[Themes/agent-mode|Agent Mode]] · 35 cards · █████████
 - [[Themes/reliability-performance|Reliability and Performance]] · 30 cards · ████████
-- [[Themes/apps-integrations|Apps and Integrations]] · 26 cards · ███████
-- [[Themes/safety-privacy|Safety and Privacy]] · 23 cards · ██████
-- [[Themes/model-support|Model Support]] · 22 cards · ██████
-- [[Themes/developer-workflow|Developer Workflow]] · 17 cards · █████
+- [[Themes/apps-integrations|Apps and Integrations]] · 25 cards · ███████
+- [[Themes/safety-privacy|Safety and Privacy]] · 25 cards · ███████
+- [[Themes/model-support|Model Support]] · 20 cards · █████
+- [[Themes/developer-workflow|Developer Workflow]] · 17 cards · ████
 - [[Themes/editor-experience|Editor Experience]] · 16 cards · ████
-- Other changes · 47 cards
+- Other changes · 48 cards
 <!-- chronolog:end -->
 
 ## Recent releases
@@ -328,7 +328,7 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2026-09-15 · Agent Mode: [[Changes/Google Antigravity/2026-09-15-the-agent-s-temporary-scratch-files-are-no-longer-watched-synced-or-shown-in-the|The agent's temporary scratch files are no longer watched, synced, or shown…]]
 - 2026-09-15 · Interface Experience: [[Changes/Google Antigravity/2026-09-15-reorganized-the-conversation-menu-so-archive-and-delete-sit-together-at-the-bott|Reorganized the conversation menu so Archive and Delete sit together at the bottom…]]
 - 2026-09-15 · Reliability and Performance: [[Changes/Google Antigravity/2026-09-15-removed-a-redundant-scan-of-your-skills-rules-and-other-customization-files-that|Removed a redundant scan of your skills, rules, and other customization files…]]
-- 2026-09-15 · Memory and Personalization: [[Changes/Google Antigravity/2026-09-15-conversations-with-very-long-histories-now-load-faster-and-use-less-memory|Conversations with very long histories now load faster and use less memory]]
+- 2026-09-15 · Reliability and Performance: [[Changes/Google Antigravity/2026-09-15-conversations-with-very-long-histories-now-load-faster-and-use-less-memory|Conversations with very long histories now load faster and use less memory]]
 - 2026-09-15 · Enterprise and Administration: [[Changes/Google Antigravity/2026-09-15-enterprise-and-business-accounts-can-now-use-the-integrated-terminal-and-git-ver|Enterprise and Business accounts can now use the integrated terminal and Git version…]]
 - 2026-09-15 · Developer Workflow: [[Changes/Google Antigravity/2026-09-15-new-permissions-system-terminal-and-git-version-control-for-enterprise|New Permissions System & Terminal and Git version control for Enterprise]]
 - 2026-09-15 · Other changes: [[Changes/Google Antigravity/2026-09-15-3-other-changes-in-hub-v2-14-0-new-permissions-system|3 other changes in HUB v2.14.0 — New Permissions System…]]
@@ -398,7 +398,7 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2026-08-07 · Safety and Privacy: [[Changes/Google Antigravity/2026-08-07-steps-waiting-on-your-input-now-show-the-icon-for-the-tool-involved-including-in|Steps waiting on your input now show the icon for the tool involved, including…]]
 - 2026-08-07 · Agent Mode: [[Changes/Google Antigravity/2026-08-07-2-agent-mode-changes-in-hub-v2-6-0-faster-long-conversations|2 Agent Mode changes in HUB v2.6.0 — Faster long conversations…]]
 - 2026-08-07 · Interface Experience: [[Changes/Google Antigravity/2026-08-07-2-interface-experience-changes-in-hub-v2-6-0-faster-long-conversations|2 Interface Experience changes in HUB v2.6.0 — Faster long conversations…]]
-- 2026-08-07 · Apps and Integrations: [[Changes/Google Antigravity/2026-08-07-faster-long-conversations-more-reliable-hooks-and-subagents|Faster long conversations, more reliable hooks and subagents]]
+- 2026-08-07 · Other changes: [[Changes/Google Antigravity/2026-08-07-faster-long-conversations-more-reliable-hooks-and-subagents|Faster long conversations, more reliable hooks and subagents]]
 - 2026-08-07 · Editor Experience: [[Changes/Google Antigravity/2026-08-07-2-editor-experience-changes-in-hub-v2-6-0-faster-long-conversations|2 Editor Experience changes in HUB v2.6.0 — Faster long conversations…]]
 - 2026-08-07 · Automation and Scheduling: [[Changes/Google Antigravity/2026-08-07-conversations-started-by-background-automations-no-longer-disappear-from-the-sid|Conversations started by background automations no longer disappear from the sidebar list]]
 - 2026-08-07 · Apps and Integrations: [[Changes/Google Antigravity/2026-08-07-2-apps-and-integrations-changes-in-hub-v2-6-0-faster-long-conversations|2 Apps and Integrations changes in HUB v2.6.0 — Faster long conversations…]]
@@ -429,7 +429,7 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2026-07-16 · Reliability and Performance: [[Changes/Google Antigravity/2026-07-16-startup-stability-fix|Startup stability fix]]
 - 2026-07-13 · Other changes: [[Changes/Google Antigravity/2026-07-13-3-other-changes-in-hub-v2-3-0-queued-messages-plain|3 other changes in HUB v2.3.0 — Queued messages, plain…]]
 - 2026-07-13 · Interface Experience: [[Changes/Google Antigravity/2026-07-13-added-support-for-attaching-and-rendering-plain-text-txt-files-in-conversations|Added support for attaching and rendering plain text (.txt) files in conversations…]]
-- 2026-07-13 · Reliability and Performance: [[Changes/Google Antigravity/2026-07-13-queued-messages-plain-text-files-support-and-stability-improvements|Queued messages, plain text files support, and stability improvements]]
+- 2026-07-13 · Interface Experience: [[Changes/Google Antigravity/2026-07-13-queued-messages-plain-text-files-support-and-stability-improvements|Queued messages, plain text files support, and stability improvements]]
 - 2026-07-13 · Reliability and Performance: [[Changes/Google Antigravity/2026-07-13-streamlined-startup-performance-by-optimizing-file-watching-and-the-application|Streamlined startup performance by optimizing file watching and the application…]]
 - 2026-07-13 · Agent Mode: [[Changes/Google Antigravity/2026-07-13-2-agent-mode-changes-in-hub-v2-3-0-queued-messages-plain|2 Agent Mode changes in HUB v2.3.0 — Queued messages, plain…]]
 - 2026-07-13 · Safety and Privacy: [[Changes/Google Antigravity/2026-07-13-refined-command-permission-prompting-with-strict-literal-matching-relaxed-redire|Refined command permission prompting with strict literal matching, relaxed…]]
@@ -446,7 +446,7 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2026-06-25 · Safety and Privacy: [[Changes/Google Antigravity/2026-06-25-3-safety-and-privacy-changes-in-hub-v2-2-1-antigravity-guide-audio|3 Safety and Privacy changes in HUB v2.2.1 — Antigravity Guide, audio…]]
 - 2026-06-25 · Voice and Audio: [[Changes/Google Antigravity/2026-06-25-added-support-for-rendering-and-playing-audio-files-mp3-wav-ogg-m4a-within-the-s|Added support for rendering and playing audio files (.mp3, .wav, .ogg, .m4a) within…]]
 - 2026-06-22 · Safety and Privacy: [[Changes/Google Antigravity/2026-06-22-model-quota-screen-and-agent-security-fixes|Model quota screen and agent security fixes]]
-- 2026-06-22 · Agent Mode: [[Changes/Google Antigravity/2026-06-22-new-entries-in-the-sensitive-paths-list-vscode-and-cache-are-now-recognized-as-s|New entries in the sensitive paths list]]
+- 2026-06-22 · Safety and Privacy: [[Changes/Google Antigravity/2026-06-22-new-entries-in-the-sensitive-paths-list-vscode-and-cache-are-now-recognized-as-s|New entries in the sensitive paths list]]
 - 2026-06-22 · Pricing Model: [[Changes/Google Antigravity/2026-06-22-quota-screen-redesign-clearer-unambiguous-view-into-used-versus-remaining-credit|Quota screen redesign]]
 - 2026-06-22 · Safety and Privacy: [[Changes/Google Antigravity/2026-06-22-fixed-agent-permission-issue-fixed-the-bug-where-changes-to-the-agent-security-m|Fixed Agent Permission Issue]]
 - 2026-06-22 · Apps and Integrations: [[Changes/Google Antigravity/2026-06-22-2-apps-and-integrations-changes-in-ide-v2-1-1-model-quota-screen|2 Apps and Integrations changes in IDE v2.1.1 — Model quota screen…]]
@@ -466,7 +466,7 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2026-05-21 · Apps and Integrations: [[Changes/Google Antigravity/2026-05-21-added-a-migration-flow-that-allows-users-to-import-settings-extensions-and-keybi|Added a migration flow that allows users to import settings, extensions…]]
 - 2026-05-19 · Editor Experience: [[Changes/Google Antigravity/2026-05-19-first-release-of-the-antigravity-ide|First release of the Antigravity IDE]]
 - 2026-05-19 · Editor Experience: [[Changes/Google Antigravity/2026-05-19-first-release|First Release]]
-- 2026-04-07 · Agent Mode: [[Changes/Google Antigravity/2026-04-07-agent-permissions|Agent Permissions]]
+- 2026-04-07 · Safety and Privacy: [[Changes/Google Antigravity/2026-04-07-agent-permissions|Agent Permissions]]
 - 2026-04-07 · Agent Mode: [[Changes/Google Antigravity/2026-04-07-new-agent-permissions-system-accessible-in-settings|New agent permissions system accessible in settings]]
 - 2026-03-30 · Interface Experience: [[Changes/Google Antigravity/2026-03-30-onboarding-fix|Onboarding Fix]]
 - 2026-03-25 · Apps and Integrations: [[Changes/Google Antigravity/2026-03-25-linux-sandboxing-and-mcp-improvements|Linux Sandboxing and MCP Improvements]]
@@ -474,12 +474,12 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2026-03-25 · Interface Experience: [[Changes/Google Antigravity/2026-03-25-improved-sidebar-design|Improved sidebar design]]
 - 2026-03-25 · Account and Access: [[Changes/Google Antigravity/2026-03-25-improved-mcp-authentication|Improved MCP authentication]]
 - 2026-03-25 · Agent Mode: [[Changes/Google Antigravity/2026-03-25-various-layout-and-ux-improvements-in-the-agent-manager|Various layout and UX improvements in the agent manager]]
-- 2026-03-25 · Model Support: [[Changes/Google Antigravity/2026-03-25-added-support-for-reading-rules-from-agents-md-in-addition-to-gemini-md|Added support for reading rules from AGENTS.md in addition to GEMINI.md]]
+- 2026-03-25 · Projects and Workspaces: [[Changes/Google Antigravity/2026-03-25-added-support-for-reading-rules-from-agents-md-in-addition-to-gemini-md|Added support for reading rules from AGENTS.md in addition to GEMINI.md]]
 - 2026-03-09 · Other changes: [[Changes/Google Antigravity/2026-03-09-improved-conversation-load-times-especially-for-long-conversations|Improved conversation load times, especially for long conversations]]
 - 2026-03-09 · Reliability and Performance: [[Changes/Google Antigravity/2026-03-09-stability-and-ui-improvements|Stability and UI improvements]]
 - 2026-03-09 · Other changes: [[Changes/Google Antigravity/2026-03-09-deprecated-the-auto-continue-setting-which-is-now-enabled-by-default|Deprecated the Auto-continue setting, which is now enabled by default]]
 - 2026-03-09 · Developer Workflow: [[Changes/Google Antigravity/2026-03-09-removed-command-support|Removed Command support]]
-- 2026-03-09 · Model Support: [[Changes/Google Antigravity/2026-03-09-added-support-for-reading-rules-from-agents-md-in-addition-to-gemini-md|Added support for reading rules from AGENTS.md in addition to GEMINI.md]]
+- 2026-03-09 · Projects and Workspaces: [[Changes/Google Antigravity/2026-03-09-added-support-for-reading-rules-from-agents-md-in-addition-to-gemini-md|Added support for reading rules from AGENTS.md in addition to GEMINI.md]]
 - 2026-02-26 · Other changes: [[Changes/Google Antigravity/2026-02-26-account-remediation-ui-for-suspended-users|Account remediation UI for suspended users]]
 - 2026-02-26 · Reliability and Performance: [[Changes/Google Antigravity/2026-02-26-browser-fix|Browser Fix]]
 - 2026-02-25 · Reliability and Performance: [[Changes/Google Antigravity/2026-02-25-stability-and-ui-improvements|Stability and UI Improvements]]

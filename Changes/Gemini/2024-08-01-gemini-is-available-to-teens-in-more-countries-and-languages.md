@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: policy
-machine_hash: 7be36c4ae92d766538776f38673e2a9411c72c7a0383acb469202906ca236c4b
+machine_hash: 68dfc9cb0481ef21a52d0768c875a9056a62ff42b1b10d41699f62059b52f883
 product: gemini
 product_name: Gemini
 record:
@@ -71,6 +71,8 @@ type: change
 # Gemini is available to teens in more countries and languages
 
 **Gemini** · 2024-08-01 · [[Themes/interface-experience|Interface Experience]] · Policy · [Official source](https://gemini.google/us/release-notes/?hl=en) · from [[Releases/Gemini/gemini-2024-08-01-2024-08-01-4e1db6f4|Gemini updates — 2024-08-01]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -95,7 +97,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

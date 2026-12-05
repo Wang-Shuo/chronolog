@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: ec5763abd894a288ebe0eab25c859f668e0a984c1e577402e83357a91d2fec4c
+machine_hash: efd755f42d5ceec7003752c2f16bf748f285d5cc15d2ee896ff14541364ec058
 product: raycast
 product_name: Raycast
 record:
@@ -67,6 +67,8 @@ type: change
 # Placeholders in AI Commands
 
 **Raycast** · 2023-06-07 · [[Themes/context-window|Context Window]] · Launch · [Official source](https://www.raycast.com/changelog/macos-v1/1-53-0) · from [[Releases/Raycast/raycast-2023-06-07-macos-v1-1-53-0-b8698bc9|Raycast macos-v1 1.53.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -95,7 +97,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

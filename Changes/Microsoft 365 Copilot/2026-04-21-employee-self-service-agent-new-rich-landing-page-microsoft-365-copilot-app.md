@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: launch
-machine_hash: 1990e73882a6165be7936c44b217d8bdd5542904076f0603b9d5058a2e11acd6
+machine_hash: b6efc0b0b97f0d29d8e7c00a5c7bcbdde4514ab66f218ee754b5c86576fd97c1
 product: microsoft-365-copilot
 product_name: Microsoft 365 Copilot
 record:
@@ -49,11 +49,11 @@ record:
     app)'
   type: change
 related_changes:
-- '[[Changes/Codex CLI/2026-04-20-10-agent-mode-changes-in-rust-v0-122-0|10 Agent
-  Mode changes in rust-v0.122.0]]'
 - '[[Changes/ElevenLabs/2026-04-20-elevenagents|ElevenAgents]]'
 - '[[Changes/GitHub Copilot CLI/2026-04-20-2-agent-mode-changes-in-v1-0-33|2 Agent
   Mode changes in v1.0.33]]'
+- '[[Changes/Granola/2026-04-21-granola-chat-is-rebuilt-to-be-agentic-faster-across-your-notes-team-space-and-wh|Granola
+  Chat just got smarter]]'
 source_release: '[[Releases/Microsoft 365 Copilot/microsoft-365-copilot-2026-04-21-2026-04-21-ee8b8ec6|microsoft-365-copilot-2026-04-21-2026-04-21-ee8b8ec6]]'
 source_type: m365_copilot_changelog
 theme: agent-mode
@@ -66,6 +66,8 @@ type: change
 # Employee Self-Service agent: New rich landing page (Microsoft 365 Copilot app)
 
 **Microsoft 365 Copilot** · 2026-04-21 · [[Themes/agent-mode|Agent Mode]] · Launch · [Official source](https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes#april-21-2026) · from [[Releases/Microsoft 365 Copilot/microsoft-365-copilot-2026-04-21-2026-04-21-ee8b8ec6|Microsoft 365 Copilot updates — 2026-04-21]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -85,14 +87,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Agent Mode
 
-- Earlier: 2026-04-20 · GitHub Copilot CLI · [[Changes/GitHub Copilot CLI/2026-04-20-2-agent-mode-changes-in-v1-0-33|2 Agent Mode changes in v1.0.33]]
+- Earlier: 2026-04-21 · Granola · [[Changes/Granola/2026-04-21-granola-chat-is-rebuilt-to-be-agentic-faster-across-your-notes-team-space-and-wh|Granola Chat just got smarter]]
 - Later: 2026-04-21 · OpenCode · [[Changes/OpenCode/2026-04-21-desktop-added-a-setting-to-hide-the-session-progress-bar-while-the-agent-is-work|Desktop Added a setting to hide the session progress bar while the agent is working]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

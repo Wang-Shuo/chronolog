@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 9b8f0350a3d1aae50c036fff79bdc04d37056db3a83724d2ef6949ca55f9611e
+machine_hash: 8e478357c79a3c9b934e79b092ace7aab9a350e69cd0c4ebee2ef8b46f240e16
 product: lovable
 product_name: Lovable
 record:
@@ -44,8 +44,8 @@ record:
   title: Request access to private projects**
   type: change
 related_changes:
+- '[[Changes/Cursor/2025-10-29-shareable-team-commands|Shareable Team Commands]]'
 - '[[Changes/Cursor/2025-10-29-audit-log|Audit Log]]'
-- '[[Changes/Cursor/2025-10-29-team-commands|Team Commands]]'
 - '[[Changes/Gemini CLI/2025-10-29-refactor-logging-centralize-all-console-messaging-to-a-shared-logger-part-1-by-a|refactor(logging):
   Centralize all console messaging to a shared logger (part 1)]]'
 source_release: '[[Releases/Lovable/lovable-2025-11-05-2025-11-05-d6fd95df|lovable-2025-11-05-2025-11-05-d6fd95df]]'
@@ -59,6 +59,8 @@ type: change
 # Request access to private projects**
 
 **Lovable** · 2025-11-05 · [[Themes/collaboration|Collaboration]] · Launch · [Official source](https://docs.lovable.dev/changelog) · from [[Releases/Lovable/lovable-2025-11-05-2025-11-05-d6fd95df|Lovable updates — 2025-11-05]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -72,7 +74,7 @@ type: change
 
 - [[Changes/Lovable/2025-11-05-always-have-enough-cloud-ai-funds|Always have enough Cloud & AI funds]] · Pricing Model
 - [[Changes/Lovable/2025-11-05-show-the-agent-what-you-mean|Show the agent what you mean]] · Agent Mode
-- [[Changes/Lovable/2025-11-05-workspace-only-publishing-business-enterprise-plans|Workspace-only publishing (Business & Enterprise plans)]] · Enterprise and Administration
+- [[Changes/Lovable/2025-11-05-workspace-only-publishing-business-enterprise-plans|Workspace-only publishing (Business & Enterprise plans)]] · Account and Access
 - [[Changes/Lovable/2025-11-05-desktop-notifications|Desktop notifications]] · Mobile and Desktop
 - [[Changes/Lovable/2025-11-05-lovable-shopify-integration|Lovable × Shopify Integration]] · Apps and Integrations
 - [[Changes/Lovable/2025-11-05-3-other-changes-in-lovable-updates-2025-11-05|3 other changes in Lovable updates — 2025-11-05]] · Other changes
@@ -82,13 +84,13 @@ type: change
 ## Nearby in Collaboration
 
 - Earlier: 2025-10-29 · Gemini CLI · [[Changes/Gemini CLI/2025-10-29-refactor-logging-centralize-all-console-messaging-to-a-shared-logger-part-1-by-a|refactor(logging): Centralize all console messaging to a shared logger (part 1)]]
-- Later: 2025-11-07 · Cline · [[Changes/Cline/2025-11-07-share-provider-information-by-barreirot-in-https-github-com-cline-cline-pull-733|Share provider information]]
+- Later: 2025-11-14 · Notion · [[Changes/Notion/2025-11-14-catch-up-on-comments|Catch up on comments]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
+- Earliest classified record in the tracked set (unreviewed): 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

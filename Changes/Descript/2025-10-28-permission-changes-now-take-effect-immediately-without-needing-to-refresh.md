@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: af5611be5fed3852dc71b5d084e659c5eb861924b4262950e191527e2659d730
+machine_hash: 60a58885beb4d11be0d3f0f2c4c2575d3ddb4c9b0c55fd3dc34a749dc129af9c
 product: descript
 product_name: Descript
 record:
@@ -60,6 +60,8 @@ type: change
 # Permission changes now take effect immediately without needing to refresh
 
 **Descript** · 2025-10-28 · [[Themes/safety-privacy|Safety and Privacy]] · [Official source](https://feedback.descript.com/changelog/newbrand-studio-updates-and-sora-2) · from [[Releases/Descript/descript-2025-10-28-69011cafb870a7b6c53a3ff5-5b47667d|New—Brand studio updates and Sora 2]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -88,7 +90,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

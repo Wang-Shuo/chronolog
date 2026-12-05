@@ -1,0 +1,78 @@
+{"stage": "native-reference", "completed": 1, "total": 6}
+{"stage": "native-reference", "completed": 2, "total": 6}
+{"stage": "native-reference", "completed": 3, "total": 6}
+{"stage": "native-reference", "completed": 4, "total": 6}
+{"stage": "native-reference", "completed": 5, "total": 6}
+{"stage": "native-reference", "completed": 6, "total": 6}
+{"stage": "layerwise-embedding", "inputs": 6, "prefix_tokens": 2889, "suffix_tokens": 1044, "active_gib": 0.041402457281947136}
+{"stage": "layerwise-suffixes", "layer": 1, "completed": 6, "total": 6}
+{"stage": "layerwise-layer", "completed": 1, "total": 32, "elapsed_s": 1.445, "active_gib": 0.036605844274163246, "peak_gib": 0.26594642736017704}
+{"stage": "layerwise-suffixes", "layer": 2, "completed": 6, "total": 6}
+{"stage": "layerwise-layer", "completed": 2, "total": 32, "elapsed_s": 1.248, "active_gib": 0.036605844274163246, "peak_gib": 0.2725147809833288}
+{"stage": "layerwise-suffixes", "layer": 3, "completed": 6, "total": 6}
+{"stage": "layerwise-layer", "completed": 3, "total": 32, "elapsed_s": 1.256, "active_gib": 0.036605844274163246, "peak_gib": 0.2725147809833288}
+{"stage": "layerwise-suffixes", "layer": 4, "completed": 6, "total": 6}
+{"stage": "layerwise-layer", "completed": 4, "total": 32, "elapsed_s": 1.355, "active_gib": 0.036605844274163246, "peak_gib": 0.4152204040437937}
+{"stage": "layerwise-suffixes", "layer": 5, "completed": 6, "total": 6}
+{"stage": "layerwise-layer", "completed": 5, "total": 32, "elapsed_s": 1.272, "active_gib": 0.036605844274163246, "peak_gib": 0.4152204040437937}
+{"stage": "layerwise-suffixes", "layer": 6, "completed": 6, "total": 6}
+{"stage": "layerwise-layer", "completed": 6, "total": 32, "elapsed_s": 1.262, "active_gib": 0.036605844274163246, "peak_gib": 0.4152204040437937}
+{"stage": "layerwise-suffixes", "layer": 7, "completed": 6, "total": 6}
+{"stage": "layerwise-layer", "completed": 7, "total": 32, "elapsed_s": 1.258, "active_gib": 0.036605844274163246, "peak_gib": 0.4152204040437937}
+{"stage": "layerwise-suffixes", "layer": 8, "completed": 6, "total": 6}
+{"stage": "layerwise-layer", "completed": 8, "total": 32, "elapsed_s": 1.385, "active_gib": 0.036605844274163246, "peak_gib": 0.4152204040437937}
+{"stage": "layerwise-suffixes", "layer": 9, "completed": 6, "total": 6}
+{"stage": "layerwise-layer", "completed": 9, "total": 32, "elapsed_s": 1.252, "active_gib": 0.036605844274163246, "peak_gib": 0.4152204040437937}
+{"stage": "layerwise-suffixes", "layer": 10, "completed": 6, "total": 6}
+{"stage": "layerwise-layer", "completed": 10, "total": 32, "elapsed_s": 1.426, "active_gib": 0.036605844274163246, "peak_gib": 0.4152204040437937}
+{"stage": "layerwise-suffixes", "layer": 11, "completed": 6, "total": 6}
+{"stage": "layerwise-layer", "completed": 11, "total": 32, "elapsed_s": 1.27, "active_gib": 0.036605844274163246, "peak_gib": 0.4152204040437937}
+{"stage": "layerwise-suffixes", "layer": 12, "completed": 6, "total": 6}
+{"stage": "layerwise-layer", "completed": 12, "total": 32, "elapsed_s": 1.349, "active_gib": 0.036605844274163246, "peak_gib": 0.4152204040437937}
+{"stage": "layerwise-suffixes", "layer": 13, "completed": 6, "total": 6}
+{"stage": "layerwise-layer", "completed": 13, "total": 32, "elapsed_s": 1.278, "active_gib": 0.036605844274163246, "peak_gib": 0.4152204040437937}
+{"stage": "layerwise-suffixes", "layer": 14, "completed": 6, "total": 6}
+{"stage": "layerwise-layer", "completed": 14, "total": 32, "elapsed_s": 1.25, "active_gib": 0.036605844274163246, "peak_gib": 0.4152204040437937}
+{"stage": "layerwise-suffixes", "layer": 15, "completed": 6, "total": 6}
+{"stage": "layerwise-layer", "completed": 15, "total": 32, "elapsed_s": 1.262, "active_gib": 0.036605844274163246, "peak_gib": 0.4152204040437937}
+{"stage": "layerwise-suffixes", "layer": 16, "completed": 6, "total": 6}
+{"stage": "layerwise-layer", "completed": 16, "total": 32, "elapsed_s": 1.334, "active_gib": 0.036605844274163246, "peak_gib": 0.4152213577181101}
+{"stage": "layerwise-suffixes", "layer": 17, "completed": 6, "total": 6}
+{"stage": "layerwise-layer", "completed": 17, "total": 32, "elapsed_s": 1.263, "active_gib": 0.036605844274163246, "peak_gib": 0.4152213577181101}
+{"stage": "layerwise-suffixes", "layer": 18, "completed": 6, "total": 6}
+{"stage": "layerwise-layer", "completed": 18, "total": 32, "elapsed_s": 1.254, "active_gib": 0.036605844274163246, "peak_gib": 0.4152213577181101}
+{"stage": "layerwise-suffixes", "layer": 19, "completed": 6, "total": 6}
+{"stage": "layerwise-layer", "completed": 19, "total": 32, "elapsed_s": 1.254, "active_gib": 0.036605844274163246, "peak_gib": 0.4152213577181101}
+{"stage": "layerwise-suffixes", "layer": 20, "completed": 6, "total": 6}
+{"stage": "layerwise-layer", "completed": 20, "total": 32, "elapsed_s": 1.341, "active_gib": 0.036605844274163246, "peak_gib": 0.4152213577181101}
+{"stage": "layerwise-suffixes", "layer": 21, "completed": 6, "total": 6}
+{"stage": "layerwise-layer", "completed": 21, "total": 32, "elapsed_s": 1.261, "active_gib": 0.036605844274163246, "peak_gib": 0.4152213577181101}
+{"stage": "layerwise-suffixes", "layer": 22, "completed": 6, "total": 6}
+{"stage": "layerwise-layer", "completed": 22, "total": 32, "elapsed_s": 1.323, "active_gib": 0.036605844274163246, "peak_gib": 0.4152213577181101}
+{"stage": "layerwise-suffixes", "layer": 23, "completed": 6, "total": 6}
+{"stage": "layerwise-layer", "completed": 23, "total": 32, "elapsed_s": 1.316, "active_gib": 0.036605844274163246, "peak_gib": 0.4152213577181101}
+{"stage": "layerwise-suffixes", "layer": 24, "completed": 6, "total": 6}
+{"stage": "layerwise-layer", "completed": 24, "total": 32, "elapsed_s": 1.375, "active_gib": 0.036605844274163246, "peak_gib": 0.4152213577181101}
+{"stage": "layerwise-suffixes", "layer": 25, "completed": 6, "total": 6}
+{"stage": "layerwise-layer", "completed": 25, "total": 32, "elapsed_s": 1.314, "active_gib": 0.036605844274163246, "peak_gib": 0.4152213577181101}
+{"stage": "layerwise-suffixes", "layer": 26, "completed": 6, "total": 6}
+{"stage": "layerwise-layer", "completed": 26, "total": 32, "elapsed_s": 1.307, "active_gib": 0.036605844274163246, "peak_gib": 0.4152213577181101}
+{"stage": "layerwise-suffixes", "layer": 27, "completed": 6, "total": 6}
+{"stage": "layerwise-layer", "completed": 27, "total": 32, "elapsed_s": 1.54, "active_gib": 0.036605844274163246, "peak_gib": 0.4152213577181101}
+{"stage": "layerwise-suffixes", "layer": 28, "completed": 6, "total": 6}
+{"stage": "layerwise-layer", "completed": 28, "total": 32, "elapsed_s": 1.457, "active_gib": 0.036605844274163246, "peak_gib": 0.4152223113924265}
+{"stage": "layerwise-suffixes", "layer": 29, "completed": 6, "total": 6}
+{"stage": "layerwise-layer", "completed": 29, "total": 32, "elapsed_s": 1.291, "active_gib": 0.036605844274163246, "peak_gib": 0.4152223113924265}
+{"stage": "layerwise-suffixes", "layer": 30, "completed": 6, "total": 6}
+{"stage": "layerwise-layer", "completed": 30, "total": 32, "elapsed_s": 1.274, "active_gib": 0.036605844274163246, "peak_gib": 0.4152223113924265}
+{"stage": "layerwise-suffixes", "layer": 31, "completed": 6, "total": 6}
+{"stage": "layerwise-layer", "completed": 31, "total": 32, "elapsed_s": 1.262, "active_gib": 0.036605844274163246, "peak_gib": 0.4152223113924265}
+{"stage": "layerwise-suffixes", "layer": 32, "completed": 6, "total": 6}
+{"stage": "layerwise-layer", "completed": 32, "total": 32, "elapsed_s": 1.25, "active_gib": 0.036605844274163246, "peak_gib": 0.4152223113924265}
+{"complete": true, "quality_evaluated": false, "expected_labels_used": false, "model": "original Qwen3.5-9B 4bit, native BF16", "native_chunk_tokens": 32, "layerwise_chunk_tokens": 32, "microbatch_size": 8, "right_padding_only": true, "all_scores_exact": false, "all_selected_labels_equal": true, "native_seconds": 24.101922458001354, "native_peak_gpu_gib": 5.250964703038335, "limitation": "Six old development inputs verify implementation equivalence, not classification quality or independent acceptance."}
+Traceback (most recent call last):
+  File "/Users/wangshuo/SideProjects/chronolog/_pipeline/semantic-lab/verify_batched_layerwise_v1.py", line 108, in <module>
+    assert result['all_scores_exact'] and result['all_selected_labels_equal']
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError
+{"exit_code": 1, "watchdog_stop": null, "elapsed_s": 76.477}

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: launch
-machine_hash: 1e952e04f8c9c1ad0f192d94ed2e3696a578c8b31c54e783eb558c3f118b7670
+machine_hash: 8a5f15c7cafb3a389f6c7ea932decb151d1c94f89139d9a872756cc6983941a8
 product: gamma
 product_name: Gamma
 record:
@@ -72,6 +72,8 @@ type: change
 # Gamma Agent: Your AI design partner that does it all
 
 **Gamma** · 2025-09-16 · [[Themes/agent-mode|Agent Mode]] · Launch · [Official source](https://ideas.gamma.app/changelog/gamma-30-is-here-the-visual-storytelling-platform) · from [[Releases/Gamma/gamma-2025-09-16-690151ce8eb4dca3dafc78f1-22ee04a7|Gamma 3.0 is here: The visual storytelling platform]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -108,7 +110,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

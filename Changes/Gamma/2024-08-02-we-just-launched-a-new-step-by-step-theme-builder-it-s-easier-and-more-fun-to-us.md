@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 28ce7f5dbb9d61c737c50eb1d8c99c22c26f8a7c8ee566d006d5e9133b01e576
+machine_hash: dd3b1c40022a1df2eeda57c1b828fa2ca2aa617516d789b09786b4c4aa8936e5
 product: gamma
 product_name: Gamma
 record:
@@ -63,6 +63,8 @@ type: change
 # We just launched a new **step-by-step theme builder**!
 
 **Gamma** · 2024-08-02 · [[Themes/editor-experience|Editor Experience]] · [Official source](https://ideas.gamma.app/changelog/new-theme-builder) · from [[Releases/Gamma/gamma-2024-08-02-66ad047713b6bf3b0340415e-9a2b55ac|New theme builder]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -89,7 +91,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -1,24 +1,24 @@
 ---
 card_id: opencode-2026-10-29-da528c
 date: '2026-10-29'
-description: 'OpenCode · 2026-10-29 · Mobile and Desktop: Run /goal <objective> in
-  the TUI or Desktop to let the session continue until a reviewer confirms the objective
-  is…'
+description: 'OpenCode · 2026-10-29 · Agent Mode: Run /goal <objective> in the TUI
+  or Desktop to let the session continue until a reviewer confirms the objective is
+  met. Use…'
 diffusion:
-  first_in_tracked: '[[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command
-    + R to insert a speaker label (ctrl + R on Windows)]]'
+  first_in_tracked: '[[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents,
+    new docs]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 2909
+  lag_days: 1211
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
-  theme: mobile-desktop
+  theme: agent-mode
   tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 624a7602d15e8f74bfdd3d0d497bfe1e24a0c6d43fee09c82d22d2a2aeae283c
+machine_hash: 7ef10d44df9170c73ef73bd11165b5910796800e216920ec284a22cf4343a6e9
 product: opencode
 product_name: OpenCode
 record:
@@ -41,19 +41,26 @@ record:
   slug: keep-working-toward-a-goal
   source_release: opencode-2026-10-29-v2-2-1-8378da57
   source_type: opencode_changelog
-  theme: mobile-desktop
+  theme: agent-mode
+  theme_resolution: evidence-bound-semantic-review-v1
+  theme_review:
+    rationale: Goal-directed continuation is agent execution; TUI/Desktop are surfaces.
+    reviewed_on: '2026-11-10'
+    reviewer: Codex · archived-evidence semantic review
+    source_sha256: 06f9147d67d7a3236b47e70920ebed99e9e7c64ae2bce887aed518c26faae1ab
+    theme: agent-mode
   title: Keep Working Toward a Goal
   type: change
 related_changes:
-- '[[Changes/Codex CLI/2026-10-29-57503-fix-macos-standalone-release-pruning-etraut-openai|♯57503
-  Fix macOS standalone release pruning @etraut-openai]]'
-- '[[Changes/OpenCode/2026-10-29-10-mobile-and-desktop-changes-in-v2-2-2|10 Mobile
-  and Desktop changes in v2.2.2]]'
-- '[[Changes/OpenCode/2026-10-29-9-mobile-and-desktop-changes-in-v2-2-1|9 Mobile and
-  Desktop changes in v2.2.1]]'
+- "[[Changes/Open WebUI/2026-10-29-photos-for-sub-agents-models-can-now-hand-a-photo-attached-in-the-chat-to-a-sub|\U0001F916
+  Photos for sub-agents. Models can now hand a photo attached in the chat…]]"
+- '[[Changes/OpenClaw/2026-10-29-2-agent-mode-changes-in-v2026-10-9|2 Agent Mode changes
+  in v2026.10.9]]'
+- '[[Changes/OpenCode/2026-10-29-core-add-opt-in-scheduled-prompts-through-schedule-agent-tools-and-experimental|Core
+  Add opt-in scheduled prompts through /schedule , agent tools…]]'
 source_release: '[[Releases/OpenCode/opencode-2026-10-29-v2-2-1-8378da57|opencode-2026-10-29-v2-2-1-8378da57]]'
 source_type: opencode_changelog
-theme: mobile-desktop
+theme: agent-mode
 title: Keep Working Toward a Goal
 type: change
 ---
@@ -61,7 +68,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # Keep Working Toward a Goal
 
-**OpenCode** · 2026-10-29 · [[Themes/mobile-desktop|Mobile and Desktop]] · Launch · [Official source](https://opencode.ai/changelog/v2.2.1) · from [[Releases/OpenCode/opencode-2026-10-29-v2-2-1-8378da57|v2.2.1]]
+**OpenCode** · 2026-10-29 · [[Themes/agent-mode|Agent Mode]] · Launch · [Official source](https://opencode.ai/changelog/v2.2.1) · from [[Releases/OpenCode/opencode-2026-10-29-v2-2-1-8378da57|v2.2.1]]
+
+Theme classification reviewed: 2026-11-10 · Codex · archived-evidence semantic review. This is not a capability launch-date review.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -93,16 +102,16 @@ type: change
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Mobile and Desktop
+## Nearby in Agent Mode
 
-- Earlier: 2026-10-29 · OpenCode · [[Changes/OpenCode/2026-10-29-10-mobile-and-desktop-changes-in-v2-2-2|10 Mobile and Desktop changes in v2.2.2]]
-- Later: 2026-10-29 · Superwhisper · [[Changes/Superwhisper/2026-10-29-s1-mini-tone-slider-updated-to-match-macos|S1-mini tone slider updated to match macOS]]
+- Earlier: 2026-10-29 · OpenClaw · [[Changes/OpenClaw/2026-10-29-2-agent-mode-changes-in-v2026-10-9|2 Agent Mode changes in v2026.10.9]]
+- Later: 2026-10-30 · Claude Code · [[Changes/Claude Code/2026-10-30-3-agent-mode-changes-in-v2-1-314|3 Agent Mode changes in v2.1.314]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

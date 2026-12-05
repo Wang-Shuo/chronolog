@@ -1,13 +1,23 @@
 ---
 card_id: opencode-2026-04-15-ddca31
 date: '2026-04-15'
-description: 'OpenCode · 2026-04-15 · Other changes: Core Fixed OTEL header parsing
-  when a header value contains = .'
+description: 'OpenCode · 2026-04-15 · Reliability and Performance: Core Fixed OTEL
+  header parsing when a header value contains = .'
+diffusion:
+  first_in_tracked: '[[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening
+    Projects is now much faster]]'
+  inference: No adoption, equivalence, or causation claim.
+  lag_days: 2704
+  relation: same-theme-chronology
+  role: later-observed
+  scope: tracked-products-only
+  theme: reliability-performance
+  tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: a3f223d2658aba29a03f74e6e0a23c32a2c4dff9037ae8a5d05f7abf9b93a792
+machine_hash: f2660734c3ab2940b670417c4417fee6f31c8b4d3e3fd055eff4c7dbffa638cc
 product: opencode
 product_name: OpenCode
 record:
@@ -27,15 +37,26 @@ record:
   slug: core-fixed-otel-header-parsing-when-a-header-value-contains
   source_release: opencode-2026-04-15-v1-4-6-fcea31d1
   source_type: opencode_changelog
-  theme: uncategorized
-  theme_matches: []
-  theme_review_reason: no_match
-  theme_suggestion: core-fixed-otel
+  theme: reliability-performance
+  theme_resolution: evidence-bound-semantic-review-v1
+  theme_review:
+    rationale: OTEL header parsing is a runtime reliability fix.
+    reviewed_on: '2026-11-10'
+    reviewer: Codex · archived-evidence semantic review
+    source_sha256: 3b0d66ec13a44e553ae07c09ca185d0a85507c2dd50afacabe7dced5a7a30b3e
+    theme: reliability-performance
   title: Core Fixed OTEL header parsing when a header value contains =
   type: change
+related_changes:
+- '[[Changes/Codex CLI/2026-04-15-17640-fix-stability-exec-server-jif-oai|♯17640 fix:
+  stability exec server @jif-oai]]'
+- '[[Changes/Devin/2026-04-15-faster-sidebar-session-loading|Faster Sidebar Session
+  Loading]]'
+- '[[Changes/Devin/2026-04-15-this-release-also-includes-a-range-of-smaller-fixes-and-polish-including-a-prope|This
+  release also includes a range of smaller fixes and polish, including a proper…]]'
 source_release: '[[Releases/OpenCode/opencode-2026-04-15-v1-4-6-fcea31d1|opencode-2026-04-15-v1-4-6-fcea31d1]]'
 source_type: opencode_changelog
-theme: uncategorized
+theme: reliability-performance
 title: Core Fixed OTEL header parsing when a header value contains =
 type: change
 ---
@@ -43,7 +64,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # Core Fixed OTEL header parsing when a header value contains =
 
-**OpenCode** · 2026-04-15 · Other changes · [Official source](https://opencode.ai/changelog/v1.4.6) · from [[Releases/OpenCode/opencode-2026-04-15-v1-4-6-fcea31d1|v1.4.6]]
+**OpenCode** · 2026-04-15 · [[Themes/reliability-performance|Reliability and Performance]] · [Official source](https://opencode.ai/changelog/v1.4.6) · from [[Releases/OpenCode/opencode-2026-04-15-v1-4-6-fcea31d1|v1.4.6]]
+
+Theme classification reviewed: 2026-11-10 · Codex · archived-evidence semantic review. This is not a capability launch-date review.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -59,11 +82,16 @@ type: change
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
+## Nearby in Reliability and Performance
 
+- Earlier: 2026-04-15 · Devin · [[Changes/Devin/2026-04-15-this-release-also-includes-a-range-of-smaller-fixes-and-polish-including-a-prope|This release also includes a range of smaller fixes and polish, including a proper…]]
+- Later: 2026-04-16 · Descript · [[Changes/Descript/2026-04-16-new-transitions|New Transitions]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
+## Related
 
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

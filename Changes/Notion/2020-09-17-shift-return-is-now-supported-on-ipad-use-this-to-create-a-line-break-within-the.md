@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: eb25383f2cd163519c76c1da48d06a05c306b19fbe0e4fa3e1a817f63a13b42b
+machine_hash: 7956e318239aa94ab35597ffaa1d0c4032be801e1e8d58fd72ff2af60d4fa5d9
 product: notion
 product_name: Notion
 record:
@@ -59,6 +59,8 @@ type: change
 # **Shift + return is now supported on iPad!
 
 **Notion** · 2020-09-17 · [[Themes/mobile-desktop|Mobile and Desktop]] · [Official source](https://www.notion.com/releases/2020-09-17) · from [[Releases/Notion/notion-2020-09-17-https-www-notion-com-releases-2020-09-17-cea09a97|Notion 2.9, now with backlinks to connect your thoughts 💭]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -83,7 +85,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

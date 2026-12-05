@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 36d0e719a689b8ffbefc6c3c9f28b6d1e6585bbbf35307054397bf2dcd26739b
+machine_hash: 492ef16350ace540a9b1037160b5f825868614c9df2f6c35c17226fc6aaa60aa
 product: raycast
 product_name: Raycast
 record:
@@ -43,11 +43,12 @@ record:
   title: 'UI : Updated all user interfaces to support macOS Golden Gate'
   type: change
 related_changes:
+- '[[Changes/Raycast/2026-09-11-ui-ensured-macos-text-replacements-work-across-all-editing-surfaces|UI
+  : Ensured macOS text replacements work across all editing surfaces]]'
 - '[[Changes/Qoder/2026-09-12-file-openin-choose-whether-to-open-each-file-type-in-the-desktop-app-or-its-asso|File
   openin: Choose whether to open each file type in the desktop app…]]'
 - '[[Changes/Claude Code/2026-09-14-improved-mobile-to-show-a-single-qr-code-for-claude-ai-mobile-which-opens-the-ri|Improved
   /mobile to show a single QR code for claude.ai/mobile, which opens…]]'
-- '[[Changes/ElevenLabs/2026-09-14-ios-sdk|iOS SDK]]'
 source_release: '[[Releases/Raycast/raycast-2026-09-14-macos-2-4-2c7ef37f|raycast-2026-09-14-macos-2-4-2c7ef37f]]'
 source_type: raycast_changelog
 theme: mobile-desktop
@@ -59,6 +60,8 @@ type: change
 # UI : Updated all user interfaces to support macOS Golden Gate
 
 **Raycast** · 2026-09-14 · [[Themes/mobile-desktop|Mobile and Desktop]] · [Official source](https://www.raycast.com/changelog/macos/2-4) · from [[Releases/Raycast/raycast-2026-09-14-macos-2-4-2c7ef37f|Raycast macos 2.4]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -79,14 +82,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Mobile and Desktop
 
-- Earlier: 2026-09-14 · ElevenLabs · [[Changes/ElevenLabs/2026-09-14-ios-sdk|iOS SDK]]
+- Earlier: 2026-09-14 · Claude Code · [[Changes/Claude Code/2026-09-14-improved-mobile-to-show-a-single-qr-code-for-claude-ai-mobile-which-opens-the-ri|Improved /mobile to show a single QR code for claude.ai/mobile, which opens…]]
 - Later: 2026-09-15 · Claude Code · [[Changes/Claude Code/2026-09-15-claude-code-on-the-web-removed-the-full-page-desktop-app-download-screen-that-ne|Claude Code on the web Removed the full-page desktop-app download screen that new…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

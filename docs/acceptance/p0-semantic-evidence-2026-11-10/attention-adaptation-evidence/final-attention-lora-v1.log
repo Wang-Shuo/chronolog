@@ -1,0 +1,9 @@
+{"train": 597, "validation": 133, "baseline": {"correct": 79, "count": 133, "nll": 1.8519307374954224}}
+Traceback (most recent call last):
+  File "/Users/wangshuo/SideProjects/chronolog/_pipeline/semantic-lab/train_final_attention_lora.py", line 120, in <module>
+    results['configurations'].extend(fit(train,lr,max(config['epochs']),True))
+                                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/wangshuo/SideProjects/chronolog/_pipeline/semantic-lab/train_final_attention_lora.py", line 104, in fit
+    loss,grads=fn(probe,*inputs(int(i)),Y[int(i):int(i)+1]);mx.eval(loss,grads)
+                                                            ^^^^^^^^^^^^^^^^^^^
+RuntimeError: [scaled_dot_product_attention] the vector kernels do not produce a logsumexp; the VJP path requires the full-attention kernel.

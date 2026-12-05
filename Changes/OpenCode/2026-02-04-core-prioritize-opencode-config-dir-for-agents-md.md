@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: ccd14a6a8ec71497cc0f53adc9d5d71dc164e96384f3a24958b1d64fde2c5cc1
+machine_hash: 1ff7ace29be77f68ebaeacbe227938386708e86e9b1397118476e6bbbcf1f4bd
 product: opencode
 product_name: OpenCode
 record:
@@ -57,6 +57,8 @@ type: change
 # Core Prioritize OPENCODE_CONFIG_DIR for AGENTS.md
 
 **OpenCode** · 2026-02-04 · [[Themes/agent-mode|Agent Mode]] · [Official source](https://opencode.ai/changelog/v1.1.51) · from [[Releases/OpenCode/opencode-2026-02-04-v1-1-51-372aa0a3|v1.1.51]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -69,7 +71,6 @@ type: change
 ## Also in this release
 
 - [[Changes/OpenCode/2026-02-04-desktop-tighten-up-session-padding-top-for-mobile|Desktop Tighten up session padding-top for mobile]] · Mobile and Desktop
-- [[Changes/OpenCode/2026-02-04-document-the-built-in-agents|Document the built-in agents]] · Agent Mode
 - [[Changes/OpenCode/2026-02-04-terminal-restore-direct-osc52-support|Terminal Restore direct OSC52 support]] · Developer Workflow
 - [[Changes/OpenCode/2026-02-04-core-prevent-double-prefixing-of-bedrock-cross-region-inference-models|Core Prevent double-prefixing of Bedrock cross-region inference models]] · Model Support
 - [[Changes/OpenCode/2026-02-04-core-revert-change-that-caused-headers-to-be-double-merged-if-provider-was-authe|Core Revert change that caused headers to be double merged if provider…]] · Other changes
@@ -85,7 +86,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 5c1ae5943bd52233fc035609f0ffac113e258c3edd92a74a6f5ec737dcb9744b
+machine_hash: ded25e26feab397b01804c39654475b104bf942ce9f3cf8f2b1807ba5ed1db10
 product: cline
 product_name: Cline
 record:
@@ -57,10 +57,10 @@ record:
     editor, you…
   type: change
 related_changes:
+- '[[Changes/Devin/2025-03-19-easily-tag-file-name-to-reference-files-in-devin-s-input-box-so-devin-can-quickl|Easily
+  tag @file_name to reference files in Devin''s input box so Devin can quickly…]]'
 - '[[Changes/Raycast/2025-03-19-focus-added-a-toggle-in-the-extension-setting-to-allow-all-websites-in-allow-mod|Focus:
   Added a toggle in the extension setting to allow all websites in Allow mode…]]'
-- '[[Changes/Aider/2025-03-21-added-commands-to-switch-between-model-types-editor-model-for-editor-model-and-w|Added
-  commands to switch between model types]]'
 - '[[Changes/Replit/2025-03-21-visual-editor|Visual Editor]]'
 source_release: '[[Releases/Cline/cline-2025-03-23-v3-8-0-github-207655603-f6979596|cline-2025-03-23-v3-8-0-github-207655603-f6979596]]'
 source_type: github_releases
@@ -74,6 +74,8 @@ type: change
 # Add `Fix with Cline` code action - when you see a lightbulb icon in your editor, you…
 
 **Cline** · 2025-03-23 · [[Themes/editor-experience|Editor Experience]] · [Official source](https://github.com/cline/cline/releases/tag/v3.8.0) · from [[Releases/Cline/cline-2025-03-23-v3-8-0-github-207655603-f6979596|v3.8.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -103,7 +105,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

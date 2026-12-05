@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: eed3f3a30e6331db0739efa381ee4a8a064867e43cf70dc29545ebc1ce418508
+machine_hash: a317ba1106f671a0511002217ddefd06f5b4dc02955f0cfbd3fd72e2caa76f8d
 product: openhands
 product_name: OpenHands
 record:
@@ -66,6 +66,8 @@ type: change
 # 4 Agent Mode changes in v1.27.0
 
 **OpenHands** · 2026-10-12 · [[Themes/agent-mode|Agent Mode]] · Digest · [Official source](https://github.com/OpenHands/OpenHands/releases/tag/v1.27.0) · from [[Releases/OpenHands/openhands-2026-10-12-v1-27-0-github-410728945-cac9a43e|v1.27.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -103,7 +105,7 @@ Source: https://github.com/OpenHands/OpenHands/releases/tag/v1.27.0
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 5b7ce54a16a18c113450a577b8a176aa8bf6d4cb656b68bb6539c83fd5d3f298
+machine_hash: 131abf74950787b926bd4eb7e9a64f4fa9d1c10e8ba24dca635448a2a6204f64
 product: notion
 product_name: Notion
 record:
@@ -41,8 +41,8 @@ record:
   title: Connect and create Notion docs
   type: change
 related_changes:
-- '[[Changes/Ollama/2023-11-30-set-the-context-size-to-16k-set-parameter-num-ctx-16384|Set
-  the context size to 16K: /set parameter num_ctx 16384]]'
+- '[[Changes/Cursor/2023-11-30-better-context-chat-in-particular-followups-are-now-smarter|Better
+  context chat: in particular, followups are now smarter!]]'
 - '[[Changes/Notion/2023-12-20-properties-now-with-descriptions|Properties, now with
   descriptions]]'
 - '[[Changes/Ollama/2024-01-08-increasing-context-size-with-num-ctx-will-now-work-up-to-a-model-s-supported-con|Increasing
@@ -58,6 +58,8 @@ type: change
 # Connect and create Notion docs
 
 **Notion** · 2024-01-17 · [[Themes/context-window|Context Window]] · Launch · [Official source](https://www.notion.com/releases/2024-01-17) · from [[Releases/Notion/notion-2024-01-17-https-www-notion-com-releases-2024-01-17-1839a699|Notion 2.37: Notion Calendar]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -82,7 +84,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -1,23 +1,23 @@
 ---
 card_id: descript-2021-11-16-4ee9ea
 date: '2021-11-16'
-description: 'Descript · 2021-11-16 · Mobile and Desktop: macOS users can now pause
+description: 'Descript · 2021-11-16 · Multimodal Input: macOS users can now pause
   & resume [screen and camera…'
 diffusion:
-  first_in_tracked: '[[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command
-    + R to insert a speaker label (ctrl + R on Windows)]]'
+  first_in_tracked: '[[Changes/Descript/2018-11-16-descript-now-supports-video|Video
+    Playback]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 1101
+  lag_days: 1096
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
-  theme: mobile-desktop
+  theme: multimodal
   tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 579b8bf425e53cb79b23b22376cbdf169bb0787bc23f745695410ec3729d7ceb
+machine_hash: 245520143c820cfd635b948b58e4ef2a08168cc4b4f3c1b5d095a9c3c8623ccf
 product: descript
 product_name: Descript
 record:
@@ -39,18 +39,19 @@ record:
   slug: pause-screen-recordings-on-macos
   source_release: descript-2021-11-16-6390c9d74a4a0d64fa56487c-1a65b669
   source_type: canny_changelog
-  theme: mobile-desktop
+  theme: multimodal
+  theme_resolution: semantic-boundary-review-v1
   title: Pause screen recordings on macOS
   type: change
 related_changes:
-- '[[Changes/Notion/2021-10-12-notion-is-now-available-in-japanese|Notion is now available
-  in Japanese]]'
-- '[[Changes/Notion/2021-10-12-the-ios-android-apps-now-include-pinch-to-zoom-support-for-images|The
-  iOS & Android apps now include pinch-to-zoom support for images]]'
-- '[[Changes/Notion/2021-10-19-better-comments-on-mobile|Better comments on mobile]]'
+- '[[Changes/Descript/2021-08-24-when-a-video-is-embedded-the-descript-logo-now-directs-back-to-the-share-descrip|When
+  a video is embedded, the Descript logo now directs back…]]'
+- '[[Changes/Descript/2021-09-21-custom-video-thumbnails|Custom video thumbnails]]'
+- '[[Changes/Synthesia/2021-09-23-you-can-now-preview-the-video-before-clicking-generate|Video
+  previews]]'
 source_release: '[[Releases/Descript/descript-2021-11-16-6390c9d74a4a0d64fa56487c-1a65b669|descript-2021-11-16-6390c9d74a4a0d64fa56487c-1a65b669]]'
 source_type: canny_changelog
-theme: mobile-desktop
+theme: multimodal
 title: Pause screen recordings on macOS
 type: change
 ---
@@ -58,7 +59,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # Pause screen recordings on macOS
 
-**Descript** · 2021-11-16 · [[Themes/mobile-desktop|Mobile and Desktop]] · Launch · [Official source](https://feedback.descript.com/changelog/version-27-release) · from [[Releases/Descript/descript-2021-11-16-6390c9d74a4a0d64fa56487c-1a65b669|Version 27 Release]]
+**Descript** · 2021-11-16 · [[Themes/multimodal|Multimodal Input]] · Launch · [Official source](https://feedback.descript.com/changelog/version-27-release) · from [[Releases/Descript/descript-2021-11-16-6390c9d74a4a0d64fa56487c-1a65b669|Version 27 Release]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -76,16 +79,16 @@ type: change
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Mobile and Desktop
+## Nearby in Multimodal Input
 
-- Earlier: 2021-10-19 · Notion · [[Changes/Notion/2021-10-19-better-comments-on-mobile|Better comments on mobile]]
-- Later: 2021-11-30 · Raycast · [[Changes/Raycast/2021-11-30-window-management-added-previous-desktop-next-desktop-and-reasonable-size-comman|Window Management: Added "Previous Desktop", "Next Desktop" and "Reasonable Size" commands]]
+- Earlier: 2021-09-23 · Synthesia · [[Changes/Synthesia/2021-09-23-you-can-now-preview-the-video-before-clicking-generate|Video previews]]
+- Later: 2021-12-07 · Descript · [[Changes/Descript/2021-12-07-users-experiencing-unexpected-performance-issues-high-cpu-usage-or-spinning-fans|Users experiencing unexpected performance issues, high CPU usage, or spinning fans…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

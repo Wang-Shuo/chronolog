@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 93d363f92bc77ab3bb391a604b25da67ce43b302dfc190c57f61fc1fe9a7e80c
+machine_hash: a2fe1436f937b16221df1ea9be764edd43ec711ee1eb93456e415a546f7255ac
 product: heygen
 product_name: HeyGen
 record:
@@ -63,6 +63,8 @@ type: change
 # Why it matters: The old process had too much friction
 
 **HeyGen** · 2026-01-14 · [[Themes/video-generation|Video Generation]] · [Official source](https://heygen.noticeable.news/publications/create-your-avatar-in-15-seconds) · from [[Releases/HeyGen/heygen-2026-01-14-https-heygen-noticeable-news-publications-create-your-avatar-in-145d667d|Create your Avatar in 15 seconds]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,7 +89,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-10-21 · Descript · [[Changes/Descript/2020-10-21-descript-now-supports-additional-video-editing-features-to-help-you-create-profe|Descript now supports additional video editing features to help you create…]]
+- Earliest classified record in the tracked set (unreviewed): 2020-10-21 · Descript · [[Changes/Descript/2020-10-21-descript-now-supports-additional-video-editing-features-to-help-you-create-profe|Descript now supports additional video editing features to help you create…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

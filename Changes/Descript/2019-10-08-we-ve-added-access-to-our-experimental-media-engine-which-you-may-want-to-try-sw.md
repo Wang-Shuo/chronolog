@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: ce2ac2492c05aba2fdb24d68dce8d4acfb96941f5c9e3002d2a92277503bfcd8
+machine_hash: 8e3c50a4b92da011962ac996e7b1ced064a24de547f33f39caf1ce9ca510862a
 product: descript
 product_name: Descript
 record:
@@ -64,6 +64,8 @@ type: change
 # Descript adds access to our Experimental Media Engine, which you may want to try…
 
 **Descript** · 2019-10-08 · [[Themes/reliability-performance|Reliability and Performance]] · [Official source](https://feedback.descript.com/changelog/new-experimental-media-engine) · from [[Releases/Descript/descript-2019-10-08-5d9bcf18fac223456081223a-e243c639|New Experimental Media Engine]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -88,7 +90,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 97ec2a451a02f2a4075cdcfb138e14a2f3860b9e00ff2efc97c52a6b95844d03
+machine_hash: afd27e99a8306059329b680ea5e5aaa9de47be299cd56fd43673666c3bbe6a08
 product: chatgpt
 product_name: ChatGPT
 record:
@@ -64,10 +64,10 @@ record:
   title: If you have the Google Drive plugin connected, you can now see and browse…
   type: change
 related_changes:
-- '[[Changes/Codex CLI/2026-08-07-3-search-and-browsing-changes-in-rust-v0-147-0|3
-  Search and Browsing changes in rust-v0.147.0]]'
 - '[[Changes/GitHub Copilot CLI/2026-08-10-improve-teleported-subagent-tasks-navigation-with-nested-tree-browsing-current-a|Improve
   teleported subagent /tasks navigation with nested tree browsing, current/all…]]'
+- '[[Changes/Microsoft 365 Copilot/2026-08-11-sharepoint-authoritative-sites-windows-web-microsoft-365-sharepoint|SharePoint:
+  Authoritative Sites Windows, Web (Microsoft 365 SharePoint)]]'
 - '[[Changes/AnythingLLM/2026-08-13-feat-agents-add-you-com-as-web-search-provider-by-souravrajvi0-in-https-github-c|feat(agents):
   add You.com as web search provider]]'
 source_release: '[[Releases/ChatGPT/chatgpt-2026-08-13-google-drive-is-now-in-library-bbf66648|chatgpt-2026-08-13-google-drive-is-now-in-library-bbf66648]]'
@@ -81,6 +81,8 @@ type: change
 # If you have the Google Drive plugin connected, you can now see and browse…
 
 **ChatGPT** · 2026-08-13 · [[Themes/search-browsing|Search and Browsing]] · [Official source](https://help.openai.com/en/articles/6825453-chatgpt-release-notes#google-drive-is-now-in-library) · from [[Releases/ChatGPT/chatgpt-2026-08-13-google-drive-is-now-in-library-bbf66648|Google Drive is now in Library]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -107,7 +109,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-05-28 · Descript · [[Changes/Descript/2020-05-28-added-ability-to-batch-delete-ignore-search-results|Added ability to batch delete/ignore search results]]
+- Earliest classified record in the tracked set (unreviewed): 2020-05-28 · Descript · [[Changes/Descript/2020-05-28-added-ability-to-batch-delete-ignore-search-results|Added ability to batch delete/ignore search results]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

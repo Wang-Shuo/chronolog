@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 822190d67fd8b35c719f5d1c5275e74c80e943afcc0511412030ab6f336046c2
+machine_hash: 61a94f0ee209115ab913989e9dd4b177aabe649d0a04e0a81478fcc303bc5d88
 product: devin
 product_name: Devin
 record:
@@ -41,8 +41,8 @@ record:
   title: Replace Secret Values in Place
   type: change
 related_changes:
-- '[[Changes/Lovable/2026-08-16-set-member-credit-limits-in-bulk-with-a-csv|Set member
-  credit limits in bulk with a CSV]]'
+- '[[Changes/Lovable/2026-08-17-improved-validation-for-attachment-uploads|Improved
+  validation for attachment uploads]]'
 - '[[Changes/Lovable/2026-08-17-trust-center-is-now-disabled-by-default|Trust center
   is now disabled by default]]'
 - '[[Changes/Claude Code/2026-08-18-remote-control-claude-rc-now-applies-the-same-enterprise-gateway-availability-ch|Remote
@@ -58,6 +58,8 @@ type: change
 # Replace Secret Values in Place
 
 **Devin** · 2026-08-21 · [[Themes/enterprise-admin|Enterprise and Administration]] · Launch · [Official source](https://docs.devin.ai/release-notes/2026) · from [[Releases/Devin/devin-2026-08-21-2026-08-21-07917b7e|Devin updates — 2026-08-21]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -94,7 +96,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
+- Earliest classified record in the tracked set (unreviewed): 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

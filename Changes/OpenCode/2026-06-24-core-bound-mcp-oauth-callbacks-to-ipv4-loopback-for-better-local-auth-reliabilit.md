@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 790f344e1816d54bb37509ad7df4981e8b06f211739745f463c0ed57b0382ad2
+machine_hash: 6d969b9e7a5ce4a79d05a7d048cdf8a80b73dd2982a29dd7968236eb3d2dadc6
 product: opencode
 product_name: OpenCode
 record:
@@ -69,6 +69,8 @@ type: change
 # Core Bound MCP OAuth callbacks to IPv4 loopback for better local auth reliability
 
 **OpenCode** · 2026-06-24 · [[Themes/account-access|Account and Access]] · [Official source](https://opencode.ai/changelog/v1.17.10) · from [[Releases/OpenCode/opencode-2026-06-24-v1-17-10-f309a338|v1.17.10]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -101,7 +103,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

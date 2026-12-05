@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 131f9473d52480111cdb5d08fb2165e6c2b14e632ff26d71e0ce6e5023d26a7f
+machine_hash: b26a3e30bf022793c8e67f24cb525918d5c14c5d66cbd5e71b02958435a7846a
 product: krea
 product_name: Krea
 record:
@@ -88,6 +88,8 @@ type: change
 # Krea 3 API in early access
 
 **Krea** · 2026-10-15 · [[Themes/image-generation|Image Generation]] · Launch · [Official source](https://www.krea.ai/docs/changelog) · from [[Releases/Krea/krea-2026-10-15-2026-10-15-krea-3-api-in-early-access-with-zero-data-retention-a-30f7359e|Krea 3 API in early access, with Zero Data Retention and renamed thinking modes]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -122,7 +124,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-06-26 · Descript · [[Changes/Descript/2023-06-26-text-to-image-generation|Text-to-image generation]]
+- Earliest classified record in the tracked set (unreviewed): 2023-06-26 · Descript · [[Changes/Descript/2023-06-26-text-to-image-generation|Text-to-image generation]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

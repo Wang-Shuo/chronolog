@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 3a5ac6490eb0343faf48d8660770f73c4ed0374307c7a9f42cd76882b2a8d3ac
+machine_hash: 429353c6a16dd4053c78eafbb09a5e81c7813c29cba483928725f17bde9bd42f
 product: recraft
 product_name: Recraft
 record:
@@ -63,6 +63,8 @@ type: change
 # How to edit with Nano Banana
 
 **Recraft** · 2025-08-28 · [[Themes/model-support|Model Support]] · Launch · [Official source](https://feedback.recraft.ai/changelog/new-external-model-nano-banana) · from [[Releases/Recraft/recraft-2025-08-28-68b016b77913c0437a9e41e3-14dc6332|New external model: Nano Banana]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -91,7 +93,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

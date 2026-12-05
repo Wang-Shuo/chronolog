@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 4d97c49858b11d66b15c37625bfed99ddcb7fd849414770a07892bda571f3244
+machine_hash: 3fa1fa265f0a4c27a0699288c28514cbfe0f8220fc805bd0a3726da275facab9
 product: synthesia
 product_name: Synthesia
 record:
@@ -64,6 +64,8 @@ type: change
 # Seven New Avatars: Fresh Faces & Updated Classics
 
 **Synthesia** · 2024-02-15 · [[Themes/video-generation|Video Generation]] · Launch · [Official source](https://www.synthesia.io/updates/seven-new-avatars-fresh-faces-and-updated-classics) · from [[Releases/Synthesia/synthesia-2024-02-15-https-www-synthesia-io-updates-seven-new-avatars-fresh-faces-and-d57203e0|Seven New Avatars: Fresh Faces & Updated Classics]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,7 +88,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-10-21 · Descript · [[Changes/Descript/2020-10-21-descript-now-supports-additional-video-editing-features-to-help-you-create-profe|Descript now supports additional video editing features to help you create…]]
+- Earliest classified record in the tracked set (unreviewed): 2020-10-21 · Descript · [[Changes/Descript/2020-10-21-descript-now-supports-additional-video-editing-features-to-help-you-create-profe|Descript now supports additional video editing features to help you create…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

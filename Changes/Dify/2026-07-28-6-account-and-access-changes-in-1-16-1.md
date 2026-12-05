@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: d4b8719f404e707bb10be86d80ae501f93a99639c3fabf590a7402bd310e99f5
+machine_hash: 69010e26348fa73b438121bf540ec0f0ce97cfbfd9fd937b7a4ae7142457723f
 product: dify
 product_name: Dify
 record:
@@ -58,8 +58,8 @@ record:
   title: 6 Account and Access changes in 1.16.1
   type: change
 related_changes:
-- '[[Changes/Lovable/2026-07-24-report-abuse-and-submit-appeals-with-guided-forms|Report
-  abuse and submit appeals with guided forms]]'
+- '[[Changes/Lovable/2026-07-27-pick-your-shopify-store-from-a-list|Pick your Shopify
+  store from a list]]'
 - '[[Changes/Open WebUI/2026-07-27-15-account-and-access-changes-in-v0-11-0|15 Account
   and Access changes in v0.11.0]]'
 - '[[Changes/OpenCode/2026-07-27-desktop-fixed-provider-lists-not-refreshing-after-connecting-a-provider-or-finis|Desktop
@@ -75,6 +75,8 @@ type: change
 # 6 Account and Access changes in 1.16.1
 
 **Dify** · 2026-07-28 · [[Themes/account-access|Account and Access]] · Digest · [Official source](https://github.com/langgenius/dify/releases/tag/1.16.1) · from [[Releases/Dify/dify-2026-07-28-1-16-1-github-360820489-855a9365|v1.16.1 - Bug Fixes and Security Enhancements]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -128,7 +130,7 @@ Source: https://github.com/langgenius/dify/releases/tag/1.16.1
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

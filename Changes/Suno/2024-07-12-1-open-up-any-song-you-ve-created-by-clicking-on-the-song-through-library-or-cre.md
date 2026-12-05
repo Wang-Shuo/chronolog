@@ -4,10 +4,10 @@ date: '2024-07-12'
 description: 'Suno · 2024-07-12 · Music Generation: 1 - Open up any song you’ve created
   (by clicking on the Song through Library or Create)'
 diffusion:
-  first_in_tracked: '[[Changes/Descript/2019-12-18-makes-it-easier-to-work-with-music-at-the-top-of-a-composition|Drag
-    pinned tracks into negative time -]]'
+  first_in_tracked: '[[Changes/Descript/2022-06-02-replace-script-track|Replace script
+    track]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 1668
+  lag_days: 771
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: bca2945daaaa85aa0c459c5602f2f0a136e2911f827e4d62302782cfedfb5e4f
+machine_hash: a9febf20a309e20db232758ae7e235ca15ae7497157c953a44fe7f81a09ff1b8
 product: suno
 product_name: Suno
 record:
@@ -73,6 +73,8 @@ type: change
 # Edit Lyrics are available from within the Song Page
 
 **Suno** · 2024-07-12 · [[Themes/music-generation|Music Generation]] · [Official source](https://suno.com/release-notes/edit-lyrics-are-available-from-within-the-song-page) · from [[Releases/Suno/suno-2024-07-12-e-edit-lyrics-are-available-from-within-the-song-page-a606b352|Edit Lyrics are available from within the Song Page]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -103,7 +105,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-12-18 · Descript · [[Changes/Descript/2019-12-18-makes-it-easier-to-work-with-music-at-the-top-of-a-composition|Drag pinned tracks into negative time -]]
+- Earliest classified record in the tracked set (unreviewed): 2022-06-02 · Descript · [[Changes/Descript/2022-06-02-replace-script-track|Replace script track]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

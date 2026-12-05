@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: launch
-machine_hash: e1274ebb20e7af0c3d5182cf4b53eb2dcb73e433abe5330ac38cb1ad29774a78
+machine_hash: a239e543b4e361d19ac4851d4e984ba87cb90244d15ec11df31ad0110423d297
 product: replit
 product_name: Replit
 record:
@@ -64,6 +64,8 @@ type: change
 # Agent improvements
 
 **Replit** · 2024-12-27 · [[Themes/agent-mode|Agent Mode]] · Launch · [Official source](https://docs.replit.com/updates/2024/12/27/changelog) · from [[Releases/Replit/replit-2024-12-27-2024-12-27-e5c636ef|Replit updates — 2024-12-27]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -77,9 +79,9 @@ type: change
 <!-- chronolog:begin region="context" -->
 ## Also in this release
 
-- [[Changes/Replit/2024-12-27-build-notifications|Build notifications]] · Voice and Audio
+- [[Changes/Replit/2024-12-27-build-notifications|Build notifications]] · Interface Experience
 - [[Changes/Replit/2024-12-27-integrations|Integrations]] · Apps and Integrations
-- [[Changes/Replit/2024-12-27-replit-teams-updates|Replit Teams updates]] · Collaboration
+- [[Changes/Replit/2024-12-27-replit-teams-updates|Replit Teams updates]] · Mobile and Desktop
 - [[Changes/Replit/2024-12-27-database-polish|Database polish]] · Agent Mode
 - [[Changes/Replit/2024-12-27-teams-and-enterprise|Teams and Enterprise]] · Enterprise and Administration
 - [[Changes/Replit/2024-12-27-happy-holidays|Happy Holidays!]] · Other changes
@@ -95,7 +97,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

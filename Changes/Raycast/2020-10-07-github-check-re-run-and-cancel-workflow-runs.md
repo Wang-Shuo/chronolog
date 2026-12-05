@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: e28df597d3425c9b0c006b2a6a1dc547e32d7e3b27cb6c1693ac7ebe41343482
+machine_hash: a51a50b7f274dd99da8f0fc795d71e09ab9ec3fa2a2cfc3c9092e33ba73de58e
 product: raycast
 product_name: Raycast
 record:
@@ -46,10 +46,10 @@ record:
   title: 'GitHub: Check, re-run and cancel workflow runs'
   type: change
 related_changes:
+- '[[Changes/Descript/2019-09-18-change-gain-with-volume-automation|Change gain, with
+  volume automation]]'
 - '[[Changes/Descript/2019-10-14-video-and-volume-automation-ui-improvements-and-bug-fixes|Video
   and volume automation UI improvements and bug fixes]]'
-- '[[Changes/Raycast/2020-09-08-calendar-check-your-schedule-and-join-conference-calls|Calendar:
-  Check your schedule and join conference calls]]'
 - '[[Changes/Raycast/2020-09-16-added-an-action-to-delete-events-and-event-series-in-the-my-schedule-command|Added
   an action to delete events and event series in the My Schedule command]]'
 source_release: '[[Releases/Raycast/raycast-2020-10-07-macos-v1-0-30-0-8fd0b0d1|raycast-2020-10-07-macos-v1-0-30-0-8fd0b0d1]]'
@@ -63,6 +63,8 @@ type: change
 # GitHub: Check, re-run and cancel workflow runs
 
 **Raycast** · 2020-10-07 · [[Themes/automation-scheduling|Automation and Scheduling]] · Launch · [Official source](https://www.raycast.com/changelog/macos-v1/0-30-0) · from [[Releases/Raycast/raycast-2020-10-07-macos-v1-0-30-0-8fd0b0d1|Raycast macos-v1 0.30.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -85,13 +87,13 @@ type: change
 ## Nearby in Automation and Scheduling
 
 - Earlier: 2020-09-16 · Raycast · [[Changes/Raycast/2020-09-16-added-an-action-to-delete-events-and-event-series-in-the-my-schedule-command|Added an action to delete events and event series in the My Schedule command]]
-- Later: 2020-10-16 · Raycast · [[Changes/Raycast/2020-10-16-dashboards|Dashboards]]
+- Later: 2020-10-27 · Raycast · [[Changes/Raycast/2020-10-27-zoom|Zoom]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-change-gain-with-volume-automation|Change gain, with volume automation]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-change-gain-with-volume-automation|Change gain, with volume automation]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: db9fbbdb37ff5b3129ef188f57eb7a033f5657c8d8e2830c0056dece24a1ac7c
+machine_hash: e7035199a7d83e4e81a00df0ffefe2482d1a18b496236a0dc075b74297a06bd0
 product: lm-studio
 product_name: LM Studio
 record:
@@ -45,6 +45,12 @@ record:
   theme: model-support
   theme_matches: []
   theme_resolution: manual-semantic-rule-v1
+  theme_review:
+    rationale: Response fields change compatibility with model-serving clients.
+    reviewed_on: '2026-11-10'
+    reviewer: Codex · archived-evidence semantic review
+    source_sha256: a1663f2ec040dee8caeaeddee02e63f1986850550848011848d147b7f4e71124
+    theme: model-support
   title: 'New default: "separate `reasoning_content` and `content` in API responses"
     is now…'
   type: change
@@ -67,6 +73,8 @@ type: change
 # New default: "separate `reasoning_content` and `content` in API responses" is now…
 
 **LM Studio** · 2026-03-18 · [[Themes/model-support|Model Support]] · [Official source](https://lmstudio.ai/changelog/lmstudio/lmstudio-v0.4.7) · from [[Releases/LM Studio/lm-studio-2026-03-18-0-4-7-c98dae8c|LM Studio 0.4.7]]
+
+Theme classification reviewed: 2026-11-10 · Codex · archived-evidence semantic review. This is not a capability launch-date review.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -92,7 +100,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

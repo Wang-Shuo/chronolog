@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 8c8edb09267c8781559d448bddb5d3267c3197fa3f93c0fd0fdeff3e17f7fd43
+machine_hash: 047e015ddabfe9aab6aad0362813254e94adb475c3728b2daba02fb31b6b3365
 product: replit
 product_name: Replit
 record:
@@ -50,10 +50,10 @@ record:
   title: Deployment privacy indicators
   type: change
 related_changes:
-- '[[Changes/Granola/2025-07-07-we-ve-shown-independent-auditors-that-our-security-practices-meet-soc2-type-2-st|Granola
-  is SOC2 compliant]]'
 - '[[Changes/Codex CLI/2025-07-08-adds-support-for-a-sandbox-flag-and-makes-some-breaking-changes-to-config-toml-a|Adds
   support for a --sandbox flag and makes some breaking changes to config.toml…]]'
+- '[[Changes/Notion/2025-07-10-search-gmail-with-enterprise-search|Search Gmail with
+  Enterprise Search]]'
 - '[[Changes/Gemini CLI/2025-07-11-update-terms-of-service-and-privacy-notice-for-clarity-by-jkcinouye-in-https-git|Update
   Terms of Service and Privacy Notice for clarity]]'
 source_release: '[[Releases/Replit/replit-2025-07-11-2025-07-11-7720b5c2|replit-2025-07-11-2025-07-11-7720b5c2]]'
@@ -67,6 +67,8 @@ type: change
 # Deployment privacy indicators
 
 **Replit** · 2025-07-11 · [[Themes/safety-privacy|Safety and Privacy]] · Launch · [Official source](https://docs.replit.com/updates/2025/07/11/changelog) · from [[Releases/Replit/replit-2025-07-11-2025-07-11-7720b5c2|Replit updates — 2025-07-11]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -92,7 +94,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

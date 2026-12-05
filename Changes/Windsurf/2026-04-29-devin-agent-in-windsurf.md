@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: launch
-machine_hash: ac55a0b9707d8543c1aa460a258bb6106aa52462631e1b19f7eb82002ddf5878
+machine_hash: 1395d43a37fc021a6f5135c6b22c3e3bb4ae64d5eef7ca30b175caed7572774b
 product: windsurf
 product_name: Windsurf
 record:
@@ -67,6 +67,8 @@ type: change
 # Devin Agent in Windsurf
 
 **Windsurf** · 2026-04-29 · [[Themes/agent-mode|Agent Mode]] · Launch · [Official source](https://docs.devin.ai/desktop/changelog#v2-1-29) · from [[Releases/Windsurf/windsurf-2026-04-29-v2-1-29-94aaef5d|v2.1.29]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,13 +89,13 @@ type: change
 ## Nearby in Agent Mode
 
 - Earlier: 2026-04-29 · Superwhisper · [[Changes/Superwhisper/2026-04-29-added-support-for-pi-coding-agent|Added support for Pi coding agent]]
-- Later: 2026-04-30 · Codex CLI · [[Changes/Codex CLI/2026-04-30-19-agent-mode-changes-in-rust-v0-128-0|19 Agent Mode changes in rust-v0.128.0]]
+- Later: 2026-05-01 · GitHub Copilot CLI · [[Changes/GitHub Copilot CLI/2026-05-01-3-agent-mode-changes-in-v1-0-40|3 Agent Mode changes in v1.0.40]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

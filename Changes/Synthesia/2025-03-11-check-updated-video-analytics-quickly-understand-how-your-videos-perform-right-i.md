@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 90c6d0f7ef5ad837ce5090bca7f2662c1d21adc37447d811503182e6338069bc
+machine_hash: 4980266dde376f00fbb99a153f2672a7d970173de93a16875430af336cf7ccfa
 product: synthesia
 product_name: Synthesia
 record:
@@ -61,6 +61,8 @@ type: change
 # New Video Analytics is here
 
 **Synthesia** · 2025-03-11 · [[Themes/multimodal|Multimodal Input]] · [Official source](https://www.synthesia.io/updates/new-video-analytics-is-here) · from [[Releases/Synthesia/synthesia-2025-03-11-https-www-synthesia-io-updates-new-video-analytics-is-here-656f0d00|New Video Analytics is here]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -83,7 +85,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

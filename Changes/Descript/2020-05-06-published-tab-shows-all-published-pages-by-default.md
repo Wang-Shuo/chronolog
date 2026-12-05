@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: be6f0f586fa7d037e0963fea81cb0175d80e6afa2ee2205c9e2fd470bd71467b
+machine_hash: e57f71862300ab085e671077c80c6c7bb157757b0760f4df537bb60d38c8dc10
 product: descript
 product_name: Descript
 record:
@@ -40,8 +40,8 @@ record:
   title: '"Published" tab shows all published pages by default'
   type: change
 related_changes:
-- '[[Changes/Descript/2019-11-10-now-you-ll-have-all-the-convenience-of-the-wordbar-when-working-in-sequences-mak|Words
-  now appear in transcribed Clips inside the Sequencer]]'
+- '[[Changes/Descript/2019-12-18-makes-it-easier-to-work-with-music-at-the-top-of-a-composition|Drag
+  pinned tracks into negative time -]]'
 - '[[Changes/Notion/2020-04-07-2-editor-experience-changes-in-better-ipad-app|2 Editor
   Experience changes in Better iPad app]]'
 - '[[Changes/Descript/2020-04-14-we-automatically-and-invisibly-add-5ms-fades-crossfades-between-clips-the-only-t|We
@@ -57,6 +57,8 @@ type: change
 # "Published" tab shows all published pages by default
 
 **Descript** · 2020-05-06 · [[Themes/editor-experience|Editor Experience]] · [Official source](https://feedback.descript.com/changelog/minor-fixes-improvements-in-35) · from [[Releases/Descript/descript-2020-05-06-5eb2edd4510617565527c5a8-1db19521|Minor fixes & improvements in 3.5]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -81,7 +83,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

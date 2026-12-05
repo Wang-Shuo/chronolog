@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: policy
-machine_hash: 7c8048b7e8c23e88f2c96dd89b7878e8a05246985b538bf625651e02ad5b43c5
+machine_hash: 8bd768e769c24b968fe0a66fc7c1060a7f09536deb1b13b80ae835bb5df40c3b
 product: cursor
 product_name: Cursor
 record:
@@ -41,6 +41,13 @@ record:
   theme: pricing-model
   theme_matches: []
   theme_resolution: manual-backfill-review-v1
+  theme_review:
+    rationale: 'Capability evidence also supports this primary theme: Allow Pro++
+      users to purchase additional fast requests after reaching their limit.'
+    reviewed_on: '2026-11-10'
+    reviewer: Codex · archived-evidence semantic review
+    source_sha256: d46f2b38060f48ba3e05e80d27a4b30cfb9aa8e74f663b12f7faeb3378956da7
+    theme: pricing-model
   title: 'Pro++ plan: if you hit your fast request limit and prefer to purchase more,
     you now can'
   type: change
@@ -63,6 +70,8 @@ type: change
 # Pro++ plan: if you hit your fast request limit and prefer to purchase more, you now can
 
 **Cursor** · 2023-11-03 · [[Themes/pricing-model|Pricing Model]] · Policy · [Official source](https://cursor.com/changelog/0-14-0) · from [[Releases/Cursor/cursor-2023-11-03-0-14-0-https-cursor-com-changelog-0-14-0-45a47acf|Pro++, Word-wrapping diffs, and more]]
+
+Theme classification reviewed: 2026-11-10 · Codex · archived-evidence semantic review. This is not a capability launch-date review.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -90,7 +99,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

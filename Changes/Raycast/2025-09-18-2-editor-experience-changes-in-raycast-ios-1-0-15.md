@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: fbc3d1bb5b756d98633d8021ef0bb59a2fa1f407968f000c11749e2b603b423e
+machine_hash: 49158d77bbc8e0f394710eca8e2d93d9acc8b961f246fb3b9c889b125eab0941
 product: raycast
 product_name: Raycast
 record:
@@ -58,6 +58,8 @@ type: change
 # 2 Editor Experience changes in Raycast ios 1.0.15
 
 **Raycast** · 2025-09-18 · [[Themes/editor-experience|Editor Experience]] · Digest · [Official source](https://www.raycast.com/changelog/ios/1-0-15) · from [[Releases/Raycast/raycast-2025-09-18-ios-1-0-15-b8cd78a4|Raycast ios 1.0.15]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,7 +89,7 @@ Source: https://www.raycast.com/changelog/ios/1-0-15
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

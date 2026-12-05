@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: e47c99d0b1b3e3c6816e5be82cd620fa19b376b6b0a0f744e27a34fce8e1cc19
+machine_hash: 5cdadf6de94712cd2d9d40ce2bf0dab404e573621489c55a5289085725158ea5
 product: chatgpt
 product_name: ChatGPT
 record:
@@ -82,6 +82,8 @@ type: change
 # Projects provide a new way to group files and chats for personal use, simplifying…
 
 **ChatGPT** · 2024-12-13 · [[Themes/model-support|Model Support]] · [Official source](https://help.openai.com/en/articles/6825453-chatgpt-release-notes#projects-in-chatgpt) · from [[Releases/ChatGPT/chatgpt-2024-12-13-projects-in-chatgpt-01b98e1c|Projects in ChatGPT]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -106,7 +108,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

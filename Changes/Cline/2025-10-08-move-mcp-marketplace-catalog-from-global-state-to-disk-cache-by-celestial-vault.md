@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 8d7c328ad831ecc82fff58800a909925045533918e4c314a25237fb6f2b93202
+machine_hash: 1040162d881c6433189ac5957d6f266068329f728172d6cc294a9fc3cd9cdae6
 product: cline
 product_name: Cline
 record:
@@ -39,6 +39,12 @@ record:
   source_release: cline-2025-10-08-v3-32-7-github-253184994-00247f69
   source_type: github_releases
   theme: apps-integrations
+  theme_review:
+    rationale: The MCP marketplace catalog cache supports the existing integration.
+    reviewed_on: '2026-11-10'
+    reviewer: Codex · archived-evidence semantic review
+    source_sha256: 6ceaadbbf87aa67b78835ae4af628278a30122c348b392d9e78f39cb637baae1
+    theme: apps-integrations
   title: Move MCP marketplace catalog from global state to disk cache
   type: change
 related_changes:
@@ -58,6 +64,8 @@ type: change
 # Move MCP marketplace catalog from global state to disk cache
 
 **Cline** · 2025-10-08 · [[Themes/apps-integrations|Apps and Integrations]] · [Official source](https://github.com/cline/cline/releases/tag/v3.32.7) · from [[Releases/Cline/cline-2025-10-08-v3-32-7-github-253184994-00247f69|v3.32.7]]
+
+Theme classification reviewed: 2026-11-10 · Codex · archived-evidence semantic review. This is not a capability launch-date review.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -84,7 +92,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

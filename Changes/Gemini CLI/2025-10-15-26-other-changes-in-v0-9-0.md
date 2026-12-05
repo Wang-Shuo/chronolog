@@ -7,7 +7,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 73695c38aba5b621ba7622f792f9e06d9b07d4b362b98ef96b32fc47a7baba70
+machine_hash: e8bacca25c909083bb9fd9d5a13e67293d13a14ffaf9bf1aa5d3f0b6859a6453
 product: gemini-cli
 product_name: Gemini CLI
 record:
@@ -167,12 +167,12 @@ Source: https://github.com/google-gemini/gemini-cli/releases/tag/v0.9.0
 <!-- chronolog:begin region="context" -->
 ## Also in this release
 
-- [[Changes/Gemini CLI/2025-10-15-3-model-support-changes-in-v0-9-0|3 Model Support changes in v0.9.0]] · Model Support
 - [[Changes/Gemini CLI/2025-10-15-3-developer-workflow-changes-in-v0-9-0|3 Developer Workflow changes in v0.9.0]] · Developer Workflow
 - [[Changes/Gemini CLI/2025-10-15-3-agent-mode-changes-in-v0-9-0|3 Agent Mode changes in v0.9.0]] · Agent Mode
 - [[Changes/Gemini CLI/2025-10-15-cleanup-useselectionlist-and-fix-infinite-loop-in-debug-mode-issues-by-jacob314|Cleanup useSelectionList and fix infinite loop in debug mode issues]] · Automation and Scheduling
 - [[Changes/Gemini CLI/2025-10-15-4-editor-experience-changes-in-v0-9-0|4 Editor Experience changes in v0.9.0]] · Editor Experience
 - [[Changes/Gemini CLI/2025-10-15-3-apps-and-integrations-changes-in-v0-9-0|3 Apps and Integrations changes in v0.9.0]] · Apps and Integrations
+- [[Changes/Gemini CLI/2025-10-15-3-model-support-changes-in-v0-9-0|3 other changes in v0.9.0]] · Other changes
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->

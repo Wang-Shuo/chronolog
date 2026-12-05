@@ -1,23 +1,13 @@
 ---
 card_id: elevenlabs-2025-07-07-06e02a
 date: '2025-07-07'
-description: 'ElevenLabs · 2025-07-07 · Agent Mode: [Client tool](https://elevenlabs.io/docs/eleven-agents/customization/tools/client-tools)
-  response timeout increased from…'
-diffusion:
-  first_in_tracked: '[[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents,
-    new docs]]'
-  inference: No adoption, equivalence, or causation claim.
-  lag_days: 732
-  relation: same-theme-chronology
-  role: later-observed
-  scope: tracked-products-only
-  theme: agent-mode
-  tracked_products_count: 45
+description: 'ElevenLabs · 2025-07-07 · Other changes: [Client tool](https://elevenlabs.io/docs/eleven-agents/customization/tools/client-tools)
+  response timeout increased…'
 evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 820a0fe9d14b91ac6b636c4b0f1eb0e15a1b796717bac3b6b877a928b3f7d1e0
+machine_hash: 56557fd49515350b3cbe60ac666622f370918df3ef1fcb0c783e23dc5f1e1983
 product: elevenlabs
 product_name: ElevenLabs
 record:
@@ -38,17 +28,14 @@ record:
   slug: tool-configuration
   source_release: elevenlabs-2025-07-07-2025-07-07-2ce7bb7f
   source_type: elevenlabs_changelog
-  theme: agent-mode
+  theme: uncategorized
+  theme_resolution: semantic-boundary-review-v1
+  theme_review_reason: semantic boundary requires source-context review
   title: Tool Configuration
   type: change
-related_changes:
-- '[[Changes/Cursor/2025-07-03-2-agent-mode-changes-in-1-2|2 Agent Mode changes in
-  1.2]]'
-- '[[Changes/Cursor/2025-07-03-background-agent-improvements|Background Agent improvements]]'
-- '[[Changes/Replit/2025-07-04-custom-agent-instructions|Custom Agent Instructions]]'
 source_release: '[[Releases/ElevenLabs/elevenlabs-2025-07-07-2025-07-07-2ce7bb7f|elevenlabs-2025-07-07-2025-07-07-2ce7bb7f]]'
 source_type: elevenlabs_changelog
-theme: agent-mode
+theme: uncategorized
 title: Tool Configuration
 type: change
 ---
@@ -56,7 +43,7 @@ type: change
 <!-- chronolog:begin region="header" -->
 # Tool Configuration
 
-**ElevenLabs** · 2025-07-07 · [[Themes/agent-mode|Agent Mode]] · Launch · [Official source](https://elevenlabs.io/docs/changelog/2025/7/7) · from [[Releases/ElevenLabs/elevenlabs-2025-07-07-2025-07-07-2ce7bb7f|ElevenLabs updates — 2025-07-07]]
+**ElevenLabs** · 2025-07-07 · Other changes · Launch · [Official source](https://elevenlabs.io/docs/changelog/2025/7/7) · from [[Releases/ElevenLabs/elevenlabs-2025-07-07-2025-07-07-2ce7bb7f|ElevenLabs updates — 2025-07-07]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -80,16 +67,11 @@ type: change
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Agent Mode
 
-- Earlier: 2025-07-04 · Replit · [[Changes/Replit/2025-07-04-custom-agent-instructions|Custom Agent Instructions]]
-- Later: 2025-07-09 · AnythingLLM · [[Changes/AnythingLLM/2025-07-09-3-agent-mode-changes-in-v1-8-3|3 Agent Mode changes in v1.8.3]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
-## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

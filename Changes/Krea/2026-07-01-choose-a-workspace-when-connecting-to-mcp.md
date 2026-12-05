@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: c706cf211d3d5f6a49c38ea8ddca396189fb74ccff9782ef418f0b9d0cc099b7
+machine_hash: e5aa4be6fc285779ca01904a8b6a9b40657179dd739b9bfa56c2af8ca663dafe
 product: krea
 product_name: Krea
 record:
@@ -72,6 +72,8 @@ type: change
 # Choose a workspace when connecting to MCP
 
 **Krea** · 2026-07-01 · [[Themes/apps-integrations|Apps and Integrations]] · Launch · [Official source](https://www.krea.ai/docs/changelog) · from [[Releases/Krea/krea-2026-07-01-2026-07-01-workspace-picker-and-presigned-uploads-for-mcp-8107866e|Workspace picker and presigned uploads for MCP]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -103,7 +105,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 5f592a26caa2939bfdef3a08deab875f04abeb20366ce518fb321c93121b66d8
+machine_hash: 98693b0526f40c6801d46a00a6ed86c90bda82be22f8b37ca2ef4cfd75ab364b
 product: github-copilot-cli
 product_name: GitHub Copilot CLI
 record:
@@ -43,8 +43,9 @@ record:
   title: Git commands no longer flash a console window on Windows
   type: change
 related_changes:
+- '[[Changes/Wispr Flow/2026-06-10-what-we-re-doing-about-it-desktop|What we''re doing
+  about it (Desktop)]]'
 - '[[Changes/Wispr Flow/2026-06-10-stay-updated-desktop|Stay updated (Desktop)]]'
-- '[[Changes/Wispr Flow/2026-06-10-what-went-wrong-desktop|What went wrong (Desktop)]]'
 - '[[Changes/Wispr Flow/2026-06-10-reliability-where-things-stand-desktop|Reliability:
   where things stand (Desktop)]]'
 source_release: '[[Releases/GitHub Copilot CLI/github-copilot-cli-2026-06-13-v1-0-62-github-339039020-f6ff7e5e|github-copilot-cli-2026-06-13-v1-0-62-github-339039020-f6ff7e5e]]'
@@ -58,6 +59,8 @@ type: change
 # Git commands no longer flash a console window on Windows
 
 **GitHub Copilot CLI** · 2026-06-13 · [[Themes/mobile-desktop|Mobile and Desktop]] · [Official source](https://github.com/github/copilot-cli/releases/tag/v1.0.62) · from [[Releases/GitHub Copilot CLI/github-copilot-cli-2026-06-13-v1-0-62-github-339039020-f6ff7e5e|1.0.62]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -96,7 +99,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

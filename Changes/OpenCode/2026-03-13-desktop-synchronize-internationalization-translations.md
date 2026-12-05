@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: b7ec188d823c875bdf492378318f0d9333236d1e9cc12c9e89977cd5c4c0a983
+machine_hash: ae31f2ee4a351ad8820fc5a6a155429362f8710e423b6adb3c6eb524a631f191
 product: opencode
 product_name: OpenCode
 record:
@@ -57,6 +57,8 @@ type: change
 # Desktop Synchronize internationalization translations
 
 **OpenCode** · 2026-03-13 · [[Themes/accessibility-localization|Accessibility and Localization]] · [Official source](https://opencode.ai/changelog/v1.2.26) · from [[Releases/OpenCode/opencode-2026-03-13-v1-2-26-936b97fb|v1.2.26]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,7 +89,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-11-19 · Raycast · [[Changes/Raycast/2020-11-19-improved-searching-for-localized-application-and-preference-names|Improved searching for localized application and preference names]]
+- Earliest classified record in the tracked set (unreviewed): 2020-11-19 · Raycast · [[Changes/Raycast/2020-11-19-improved-searching-for-localized-application-and-preference-names|Improved searching for localized application and preference names]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 05919038926849443b217dd7676f0205aedcf2cbaf46dc970ecd60f5a196d858
+machine_hash: 3ff741bdd3661a41e6a5f4ea5c53b1faa3c2e1918d450cd57a53ffd7459eaf7a
 product: ollama
 product_name: Ollama
 record:
@@ -45,8 +45,8 @@ record:
   title: Clef (27B) and Clef Flash (9B) are multimodal
   type: change
 related_changes:
-- '[[Changes/OpenClaw/2026-09-19-the-browser-sidebar-gains-a-download-file-button-for-the-image-video-or-document|The
-  Browser sidebar gains a Download file button for the image, video, or document…]]'
+- '[[Changes/OpenClaw/2026-09-19-you-can-now-ask-btw-side-questions-about-photos-attached-to-the-current-message|Ask
+  /btw side questions about photos attached to the current message when using…]]'
 - '[[Changes/Synthesia/2026-09-21-preview-an-avatar-s-animations-for-a-single-scene-from-the-editor-so-you-can-rev|Preview
   individual scenes with fully animated avatars]]'
 - '[[Changes/Microsoft 365 Copilot/2026-09-23-vision-in-microsoft-365-copilot-can-analyze-content-shared-on-desktop-screen-and|Vision
@@ -62,6 +62,8 @@ type: change
 # Clef (27B) and Clef Flash (9B) are multimodal
 
 **Ollama** · 2026-09-29 · [[Themes/multimodal|Multimodal Input]] · [Official source](https://github.com/ollama/ollama/releases/tag/v0.35.1) · from [[Releases/Ollama/ollama-2026-09-29-v0-35-1-github-399431834-a0bca098|v0.35.1]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -88,7 +90,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

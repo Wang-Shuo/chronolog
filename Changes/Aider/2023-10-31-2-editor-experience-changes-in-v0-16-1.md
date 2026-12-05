@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 8eee7ee5f1e6b165ce5269e5a4a0c59b3d1d380f6fa7d37502f6dc16962c2fd4
+machine_hash: 2f17705c72b66ae93ffa9e787e10dc2c4ae6cfdf63dfb202ee39362c258049fa
 product: aider
 product_name: Aider
 record:
@@ -62,6 +62,8 @@ type: change
 # 2 Editor Experience changes in v0.16.1
 
 **Aider** · 2023-10-31 · [[Themes/editor-experience|Editor Experience]] · Digest · [Official source](https://github.com/Aider-AI/aider/releases/tag/v0.16.1) · from [[Releases/Aider/aider-2023-10-31-v0-16-1-github-127439332-25a9853c|v0.16.1]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -84,13 +86,13 @@ Source: https://github.com/Aider-AI/aider/releases/tag/v0.16.1
 ## Nearby in Editor Experience
 
 - Earlier: 2023-10-29 · Aider · [[Changes/Aider/2023-10-29-2-editor-experience-changes-in-v0-16-0|2 Editor Experience changes in v0.16.0]]
-- Later: 2023-11-02 · Raycast · [[Changes/Raycast/2023-11-02-smarter-quick-ai|Smarter Quick AI]]
+- Later: 2023-11-03 · Cursor · [[Changes/Cursor/2023-11-03-cmd-k-diffs-these-now-obey-word-wrap-you-can-also-copy-from-the-red-text|Cmd-K diffs: these now obey word-wrap!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

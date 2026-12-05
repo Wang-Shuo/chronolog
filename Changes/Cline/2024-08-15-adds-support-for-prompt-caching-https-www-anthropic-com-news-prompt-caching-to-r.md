@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: e7554c13f959a59f1dffc401195ffc623678ec739ebc563e45990433f195b7da
+machine_hash: 2cf65de8ad915a3f60a582a1d94140ff9107f2e74d2a97299a59681b96653ff9
 product: cline
 product_name: Cline
 record:
@@ -74,6 +74,8 @@ type: change
 # Adds support for [Prompt Caching](https://www.anthropic.com/news/prompt-caching)…
 
 **Cline** · 2024-08-15 · [[Themes/model-support|Model Support]] · [Official source](https://github.com/cline/cline/releases/tag/v1.2.0) · from [[Releases/Cline/cline-2024-08-15-v1-2-0-github-170317303-920d4774|v1.2.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -96,7 +98,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

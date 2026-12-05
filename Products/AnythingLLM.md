@@ -13,8 +13,8 @@ coverage:
   url: https://api.github.com/repos/Mintplex-Labs/anything-llm/releases
 created: '2024-07-26'
 date: '2026-10-26'
-description: 'AnythingLLM: 39 archived releases and 284 tracked changes.'
-machine_hash: f8c337282bbf6a9b9f3942095abf8e7e92d828574715b343f41d48b6e480bb91
+description: 'AnythingLLM: 39 archived releases and 281 tracked changes.'
+machine_hash: c1f947c6abd60b20c4a718750e35d0eb90589122a6bb6167d07d164bfc858cc8
 modified: '2026-10-26'
 product: anythingllm
 product_name: AnythingLLM
@@ -25,27 +25,26 @@ title: AnythingLLM
 top_themes:
 - model-support
 - agent-mode
-- apps-integrations
 - interface-experience
+- apps-integrations
 - file-data
-- mobile-desktop
 - search-browsing
+- mobile-desktop
 - context-window
 - voice
-- reliability-performance
 - developer-workflow
+- reliability-performance
 - editor-experience
-- multimodal
 - account-access
 - safety-privacy
+- multimodal
 - automation-scheduling
 - image-generation
 - accessibility-localization
 - collaboration
 - memory
 - pricing-model
-- presentation-creation
-verbosity_baseline: 7.28
+verbosity_baseline: 7.21
 ---
 
 <!-- chronolog:begin region="header" -->
@@ -85,15 +84,15 @@ No reviewed eras assigned yet. The release archive below is chronological.
 
 ## Themes
 <!-- chronolog:begin region="themes" -->
-- [[Themes/agent-mode|Agent Mode]] · 31 cards · ████████████
 - [[Themes/model-support|Model Support]] · 31 cards · ████████████
-- [[Themes/apps-integrations|Apps and Integrations]] · 23 cards · █████████
-- [[Themes/interface-experience|Interface Experience]] · 23 cards · █████████
-- [[Themes/file-data|Files and Data]] · 21 cards · ████████
-- [[Themes/mobile-desktop|Mobile and Desktop]] · 17 cards · ███████
+- [[Themes/agent-mode|Agent Mode]] · 27 cards · ██████████
+- [[Themes/interface-experience|Interface Experience]] · 24 cards · █████████
+- [[Themes/apps-integrations|Apps and Integrations]] · 22 cards · █████████
+- [[Themes/file-data|Files and Data]] · 22 cards · █████████
 - [[Themes/search-browsing|Search and Browsing]] · 17 cards · ███████
-- [[Themes/context-window|Context Window]] · 15 cards · ██████
-- Other changes · 40 cards
+- [[Themes/mobile-desktop|Mobile and Desktop]] · 16 cards · ██████
+- [[Themes/context-window|Context Window]] · 14 cards · █████
+- Other changes · 44 cards
 <!-- chronolog:end -->
 
 ## Recent releases
@@ -104,7 +103,7 @@ No reviewed eras assigned yet. The release archive below is chronological.
 - 2026-09-22 · [[Releases/AnythingLLM/anythingllm-2026-09-22-v1-16-2-github-394031720-1ad70e48|AnythingLLM v1.16.2]] · 10 cards
 - 2026-08-27 · [[Releases/AnythingLLM/anythingllm-2026-08-27-v1-16-1-github-377971782-c1011544|AnythingLLM v1.16.1]] · 11 cards
 - 2026-08-13 · [[Releases/AnythingLLM/anythingllm-2026-08-13-v1-16-0-github-370225907-6c7378c0|AnythingLLM v1.16.0]] · 11 cards
-- 2026-06-25 · [[Releases/AnythingLLM/anythingllm-2026-06-25-v1-15-0-github-345036070-b23b8c38|AnythingLLM v1.15.0]] · 6 cards
+- 2026-06-25 · [[Releases/AnythingLLM/anythingllm-2026-06-25-v1-15-0-github-345036070-b23b8c38|AnythingLLM v1.15.0]] · 5 cards
 - 2026-06-22 · [[Releases/AnythingLLM/anythingllm-2026-06-22-v1-14-2-github-343154199-a2bde7e6|AnythingLLM 1.14.2]] · 4 cards
 - 2026-06-16 · [[Releases/AnythingLLM/anythingllm-2026-06-16-v1-14-1-github-340389709-179cde7c|AnythingLLM v1.14.1]] · 10 cards
 - 2026-06-09 · [[Releases/AnythingLLM/anythingllm-2026-06-09-v1-14-0-github-336352928-dfed7ccf|AnythingLLM v1.14.0]] · 10 cards
@@ -166,9 +165,9 @@ Acquisition details, how cards are made and known gaps: [[About]].
 
 <!-- chronolog:begin region="changes" -->
 <details class="disclosure">
-<summary>All tracked changes (284 cards)</summary>
+<summary>All tracked changes (281 cards)</summary>
 
-**2026** · 132 cards
+**2026** · 130 cards
 
 - 2026-10-26 · Files and Data: [[Changes/AnythingLLM/2026-10-26-2-files-and-data-changes-in-v1-19-0|2 Files and Data changes in v1.19.0]]
 - 2026-10-26 · Voice and Audio: [[Changes/AnythingLLM/2026-10-26-support-mov-files-for-transcription-by-shatfield4-in-https-github-com-mintplex-l|Support .mov files for transcription]]
@@ -176,7 +175,7 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2026-10-26 · Other changes: [[Changes/AnythingLLM/2026-10-26-15-other-changes-in-v1-19-0|15 other changes in v1.19.0]]
 - 2026-10-26 · Search and Browsing: [[Changes/AnythingLLM/2026-10-26-chore-drop-api-key-fragments-from-web-search-error-messages-by-u00dxk2-in-https|chore: drop API key fragments from web search error messages]]
 - 2026-10-26 · Model Support: [[Changes/AnythingLLM/2026-10-26-6-model-support-changes-in-v1-19-0|6 Model Support changes in v1.19.0]]
-- 2026-10-26 · Context Window: [[Changes/AnythingLLM/2026-10-26-2-context-window-changes-in-v1-19-0|2 Context Window changes in v1.19.0]]
+- 2026-10-26 · Other changes: [[Changes/AnythingLLM/2026-10-26-2-context-window-changes-in-v1-19-0|2 other changes in v1.19.0]]
 - 2026-10-13 · Other changes: [[Changes/AnythingLLM/2026-10-13-add-dismissal-comment-to-prevent-low-effort-research-claims-by-timothycarambat-i|add dismissal comment to prevent low-effort research claims]]
 - 2026-10-01 · Other changes: [[Changes/AnythingLLM/2026-10-01-2-other-changes-in-v1-17-0|2 other changes in v1.17.0]]
 - 2026-10-01 · Search and Browsing: [[Changes/AnythingLLM/2026-10-01-feat-add-firecrawl-agent-web-search-provider-by-juampihernandez-in-https-github|feat: add Firecrawl agent web-search provider]]
@@ -223,7 +222,6 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2026-06-25 · Agent Mode: [[Changes/AnythingLLM/2026-06-25-2-agent-mode-changes-in-v1-15-0|2 Agent Mode changes in v1.15.0]]
 - 2026-06-25 · Other changes: [[Changes/AnythingLLM/2026-06-25-9-other-changes-in-v1-15-0|9 other changes in v1.15.0]]
 - 2026-06-25 · Interface Experience: [[Changes/AnythingLLM/2026-06-25-2-interface-experience-changes-in-v1-15-0|2 Interface Experience changes in v1.15.0]]
-- 2026-06-25 · Multimodal Input: [[Changes/AnythingLLM/2026-06-25-3-multimodal-input-changes-in-v1-15-0|3 Multimodal Input changes in v1.15.0]]
 - 2026-06-25 · Editor Experience: [[Changes/AnythingLLM/2026-06-25-2-editor-experience-changes-in-v1-15-0|2 Editor Experience changes in v1.15.0]]
 - 2026-06-22 · Apps and Integrations: [[Changes/AnythingLLM/2026-06-22-migrate-aws-sdk-to-openai-by-timothycarambat-in-https-github-com-mintplex-labs-a|Migrate AWS Sdk to OpenAI]]
 - 2026-06-22 · Search and Browsing: [[Changes/AnythingLLM/2026-06-22-feat-add-fastcrw-web-search-provider-by-us-in-https-github-com-mintplex-labs-any|feat: add fastCRW web search provider]]
@@ -271,15 +269,15 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2026-04-02 · Context Window: [[Changes/AnythingLLM/2026-04-02-we-have-added-a-new-feature-called-intelligent-tool-selection-https-docs-anythin|AnythingLLM adds a new feature called Intelligent Tool…]]
 - 2026-04-02 · Apps and Integrations: [[Changes/AnythingLLM/2026-04-02-2-apps-and-integrations-changes-in-v1-12-0|2 Apps and Integrations changes in v1.12.0]]
 - 2026-04-02 · Mobile and Desktop: [[Changes/AnythingLLM/2026-04-02-anythingllm-docker-and-desktop-now-support-a-telegram-bot-https-docs-anythingllm|AnythingLLM Docker and Desktop now support a Telegram…]]
-- 2026-04-02 · Agent Mode: [[Changes/AnythingLLM/2026-04-02-8-agent-mode-changes-in-v1-12-0|8 Agent Mode changes in v1.12.0]]
+- 2026-04-02 · Other changes: [[Changes/AnythingLLM/2026-04-02-8-agent-mode-changes-in-v1-12-0|8 other changes in v1.12.0]]
 - 2026-04-02 · Other changes: [[Changes/AnythingLLM/2026-04-02-15-other-changes-in-v1-12-0|15 other changes in v1.12.0]]
-- 2026-04-02 · Presentation Creation: [[Changes/AnythingLLM/2026-04-02-we-have-added-a-new-built-in-agent-for-document-generation-https-docs-anythingll|AnythingLLM adds a new built-in agent for Document…]]
+- 2026-04-02 · Files and Data: [[Changes/AnythingLLM/2026-04-02-we-have-added-a-new-built-in-agent-for-document-generation-https-docs-anythingll|AnythingLLM adds a new built-in agent for Document…]]
 - 2026-04-02 · Model Support: [[Changes/AnythingLLM/2026-04-02-2-model-support-changes-in-v1-12-0|2 Model Support changes in v1.12.0]]
 - 2026-03-18 · Interface Experience: [[Changes/AnythingLLM/2026-03-18-3-interface-experience-changes-in-v1-11-2|3 Interface Experience changes in v1.11.2]]
 - 2026-03-18 · Files and Data: [[Changes/AnythingLLM/2026-03-18-feat-add-document-count-indicators-to-workspace-document-management-modal-by-ang|feat: Add document count indicators to workspace document management modal]]
 - 2026-03-18 · Model Support: [[Changes/AnythingLLM/2026-03-18-x-ability-to-select-the-provider-and-model-for-the-workspace-without-leaving-the|x Ability to select the provider and model for the workspace without leaving the page]]
 - 2026-03-18 · Other changes: [[Changes/AnythingLLM/2026-03-18-16-other-changes-in-v1-11-2|16 other changes in v1.11.2]]
-- 2026-03-18 · Agent Mode: [[Changes/AnythingLLM/2026-03-18-5-agent-mode-changes-in-v1-11-2|5 Agent Mode changes in v1.11.2]]
+- 2026-03-18 · Other changes: [[Changes/AnythingLLM/2026-03-18-5-agent-mode-changes-in-v1-11-2|5 other changes in v1.11.2]]
 - 2026-03-18 · Search and Browsing: [[Changes/AnythingLLM/2026-03-18-3-search-and-browsing-changes-in-v1-11-2|3 Search and Browsing changes in v1.11.2]]
 - 2026-03-02 · Model Support: [[Changes/AnythingLLM/2026-03-02-you-can-now-run-complex-multi-step-tool-calls-with-your-llm-provider-and-model|Run complex, multi-step tool calls with your LLM provider and model]]
 - 2026-03-02 · Interface Experience: [[Changes/AnythingLLM/2026-03-02-2-interface-experience-changes-in-v1-11-1|2 Interface Experience changes in v1.11.1]]
@@ -288,7 +286,6 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2026-03-02 · Model Support: [[Changes/AnythingLLM/2026-03-02-11-model-support-changes-in-v1-11-1|11 Model Support changes in v1.11.1]]
 - 2026-02-18 · Model Support: [[Changes/AnythingLLM/2026-02-18-4-model-support-changes-in-v1-11-0|4 Model Support changes in v1.11.0]]
 - 2026-02-18 · Other changes: [[Changes/AnythingLLM/2026-02-18-12-other-changes-in-v1-11-0|12 other changes in v1.11.0]]
-- 2026-02-18 · Mobile and Desktop: [[Changes/AnythingLLM/2026-02-18-this-is-a-free-desktop-specific-feature| this is a free & desktop specific feature!]]
 - 2026-02-18 · Context Window: [[Changes/AnythingLLM/2026-02-18-2-context-window-changes-in-v1-11-0|2 Context Window changes in v1.11.0]]
 - 2026-02-18 · Interface Experience: [[Changes/AnythingLLM/2026-02-18-2-interface-experience-changes-in-v1-11-0|2 Interface Experience changes in v1.11.0]]
 - 2026-02-18 · Agent Mode: [[Changes/AnythingLLM/2026-02-18-2-agent-mode-changes-in-v1-11-0|2 Agent Mode changes in v1.11.0]]
@@ -303,7 +300,7 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2026-01-22 · Apps and Integrations: [[Changes/AnythingLLM/2026-01-22-5-apps-and-integrations-changes-in-v1-10-0|5 Apps and Integrations changes in v1.10.0]]
 - 2026-01-22 · Safety and Privacy: [[Changes/AnythingLLM/2026-01-22-refactor-managed-services-in-data-handling-privacy-onboarding-step-to-use-their|Refactor Managed Services in "Data Handling & Privacy" Onboarding Step to Use…]]
 
-**2025** · 89 cards
+**2025** · 88 cards
 
 - 2025-12-09 · Multimodal Input: [[Changes/AnythingLLM/2025-12-09-2-multimodal-input-changes-in-v1-9-1|2 Multimodal Input changes in v1.9.1]]
 - 2025-12-09 · Apps and Integrations: [[Changes/AnythingLLM/2025-12-09-2-apps-and-integrations-changes-in-v1-9-1|2 Apps and Integrations changes in v1.9.1]]
@@ -317,9 +314,8 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2025-10-09 · Model Support: [[Changes/AnythingLLM/2025-10-09-7-model-support-changes-in-v1-9-0|7 Model Support changes in v1.9.0]]
 - 2025-10-09 · Account and Access: [[Changes/AnythingLLM/2025-10-09-add-support-for-simple-sso-no-login-redirect-config-setting-by-timothycarambat-i|Add support for SIMPLE_SSO_NO_LOGIN_REDIRECT config setting]]
 - 2025-10-09 · Apps and Integrations: [[Changes/AnythingLLM/2025-10-09-2-apps-and-integrations-changes-in-v1-9-0|2 Apps and Integrations changes in v1.9.0]]
-- 2025-10-09 · Agent Mode: [[Changes/AnythingLLM/2025-10-09-10-agent-mode-changes-in-v1-9-0|10 Agent Mode changes in v1.9.0]]
+- 2025-10-09 · Other changes: [[Changes/AnythingLLM/2025-10-09-10-agent-mode-changes-in-v1-9-0|10 other changes in v1.9.0]]
 - 2025-10-09 · Context Window: [[Changes/AnythingLLM/2025-10-09-agent-system-prompt-passthrough-user-context-awareness|Agent system prompt passthrough + user context awareness]]
-- 2025-10-09 · Multimodal Input: [[Changes/AnythingLLM/2025-10-09-video-src-https-github-com-user-attachments-assets-fbbfab37-e1b0-442b-b7d4-277aa|video…]]
 - 2025-10-09 · Other changes: [[Changes/AnythingLLM/2025-10-09-28-other-changes-in-v1-9-0|28 other changes in v1.9.0]]
 - 2025-10-09 · Files and Data: [[Changes/AnythingLLM/2025-10-09-2-files-and-data-changes-in-v1-9-0|2 Files and Data changes in v1.9.0]]
 - 2025-08-15 · Agent Mode: [[Changes/AnythingLLM/2025-08-15-2-agent-mode-changes-in-v1-8-5|2 Agent Mode changes in v1.8.5]]
@@ -372,7 +368,7 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2025-03-04 · Accessibility and Localization: [[Changes/AnythingLLM/2025-03-04-more-localization-and-language-support|More localization and language support]]
 - 2025-03-04 · Files and Data: [[Changes/AnythingLLM/2025-03-04-2-files-and-data-changes-in-v1-7-5|2 Files and Data changes in v1.7.5]]
 - 2025-03-04 · Voice and Audio: [[Changes/AnythingLLM/2025-03-04-speech-to-text-typo-correction-by-yashschandra-in-https-github-com-mintplex-labs|speech to text typo correction]]
-- 2025-03-04 · Agent Mode: [[Changes/AnythingLLM/2025-03-04-new-thinking-agent-animation-ui-by-shatfield4-in-https-github-com-mintplex-labs|New thinking/agent animation + UI]]
+- 2025-03-04 · Interface Experience: [[Changes/AnythingLLM/2025-03-04-new-thinking-agent-animation-ui-by-shatfield4-in-https-github-com-mintplex-labs|New thinking/agent animation + UI]]
 - 2025-03-04 · Model Support: [[Changes/AnythingLLM/2025-03-04-4-model-support-changes-in-v1-7-5|4 Model Support changes in v1.7.5]]
 - 2025-03-04 · Other changes: [[Changes/AnythingLLM/2025-03-04-14-other-changes-in-v1-7-5|14 other changes in v1.7.5]]
 - 2025-02-18 · Interface Experience: [[Changes/AnythingLLM/2025-02-18-chore-onboarding-language-translations-by-timothycarambat-in-https-github-com-mi|CHORE Onboarding language translations]]
@@ -393,7 +389,7 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2025-01-29 · Reliability and Performance: [[Changes/AnythingLLM/2025-01-29-2-reliability-and-performance-changes-in-v1-4-0|2 Reliability and Performance changes in v1.4.0]]
 - 2025-01-29 · Voice and Audio: [[Changes/AnythingLLM/2025-01-29-audio-file-validations-by-shatfield4-in-https-github-com-mintplex-labs-anything|Audio file validations]]
 - 2025-01-29 · Search and Browsing: [[Changes/AnythingLLM/2025-01-29-add-vector-search-api-endpoint-by-timothycarambat-in-https-github-com-mintplex-l|Add vector search API endpoint]]
-- 2025-01-29 · Apps and Integrations: [[Changes/AnythingLLM/2025-01-29-breakout-latex-plugin-for-delims-by-timothycarambat-in-https-github-com-mintplex|breakout latex plugin for delims]]
+- 2025-01-29 · Developer Workflow: [[Changes/AnythingLLM/2025-01-29-breakout-latex-plugin-for-delims-by-timothycarambat-in-https-github-com-mintplex|breakout latex plugin for delims]]
 
 **2024** · 63 cards
 

@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 0b7e249329bdd08cd7df28055140d700ab70802e5dc35bf527ccb532b0104550
+machine_hash: ee5cd58ebe4913117c6d3739996b59191d0d0175c7fca964f1300eef930c8f3d
 product: suno
 product_name: Suno
 record:
@@ -64,6 +64,8 @@ type: change
 # Audio effects: Dial in your mix with high-quality audio effects, including sidechain…
 
 **Suno** · 2026-08-13 · [[Themes/voice|Voice and Audio]] · [Official source](https://suno.com/release-notes/studio-2) · from [[Releases/Suno/suno-2026-08-13-e-studio-2-36efe33d|Studio 2.0 is here]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -92,7 +94,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

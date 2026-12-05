@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: ae89bda18ccfee69ccb6f13e0bbb50f77e3ad120e7abcbb6226420e98a035387
+machine_hash: 97f2349b748fb4258eae012a7dfd9ba87a3f9e6e3f169e1752f939b5b0e7703d
 product: descript
 product_name: Descript
 record:
@@ -63,6 +63,8 @@ type: change
 # Copy/paste selection as new track
 
 **Descript** · 2020-07-07 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://feedback.descript.com/changelog/copypaste-selection-as-new-track) · from [[Releases/Descript/descript-2020-07-07-5f00236debc7731f915f12c1-e08c49ac|Copy/paste selection as new track]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -85,7 +87,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 2b7e590b910c2ea845d98c362ac65cf7d3d1e664b263b2f1413f62e15d756907
+machine_hash: 78f84d0a053eacba5e0ed4845e04afd1f66dab9c793448e5fa931ccad6971c19
 product: raycast
 product_name: Raycast
 record:
@@ -59,6 +59,8 @@ type: change
 # AI Chat: Chats are now saved correctly after running an Ask AI command
 
 **Raycast** · 2023-07-06 · [[Themes/developer-workflow|Developer Workflow]] · [Official source](https://www.raycast.com/changelog/macos-v1/1-55-0) · from [[Releases/Raycast/raycast-2023-07-06-macos-v1-1-55-0-e602fe8d|Raycast macos-v1 1.55.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,7 +88,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
+- Earliest classified record in the tracked set (unreviewed): 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

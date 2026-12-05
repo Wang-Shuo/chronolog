@@ -7,7 +7,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 0f929404b09a4d37c8f590eb6c2040453fa4fd4383fb3dc979fb0fa5380f6962
+machine_hash: 794ff4e863962e97e7839bbb5b80dca4f02fd54638f74b0adc8eb381751db0a6
 product: descript
 product_name: Descript
 record:
@@ -77,7 +77,7 @@ Source: https://feedback.descript.com/changelog/release-roundupaugust-29th-2025
 - [[Changes/Descript/2025-08-29-export-menu-updates|Export menu updates]] · Interface Experience
 - [[Changes/Descript/2025-08-29-what-s-new|What’s new?]] · Editor Experience
 - [[Changes/Descript/2025-08-29-what-is-optimize-file-size|What is "Optimize File Size"?]] · Video Generation
-- [[Changes/Descript/2025-08-29-new-in-ai-speakers-eleven-labs-v3|New in AI Speakers—Eleven Labs V3]] · Model Support
+- [[Changes/Descript/2025-08-29-new-in-ai-speakers-eleven-labs-v3|New in AI Speakers—Eleven Labs V3]] · Voice and Audio
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->

@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: a444655a7e728ed7b0a252e3495eecf83150bc389bf6526cb54fe25ae2b009f7
+machine_hash: 7ffaa8e3464856b39a1f7a0b1a5594fa74a53c6a3ccfb4074a5ecaa7232f4933
 product: v0
 product_name: v0
 record:
@@ -63,6 +63,8 @@ type: change
 # 2 Agent Mode changes in Platform API v2, MCP chat tools…
 
 **v0** · 2026-06-26 · [[Themes/agent-mode|Agent Mode]] · Digest · [Official source](https://v0.app/changelog#2026-06-26) · from [[Releases/v0/v0-2026-06-26-2026-06-26-0ee85750|Platform API v2, MCP chat tools, and Office file attachments]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -98,7 +100,7 @@ Source: https://v0.app/changelog#2026-06-26
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: f9f581b0dfdceac7827fb4ce0288c359e7dd67762af0b4e3f707674e771c04ff
+machine_hash: 9aff7dc93fd5d0431e0e36ed6f64fb18ef47fc5e32f967b7888fac0f4b56a974
 product: raycast
 product_name: Raycast
 record:
@@ -65,10 +65,10 @@ record:
   title: We made several memory and performance improvements
   type: change
 related_changes:
-- '[[Changes/Claude Code/2026-10-05-2-reliability-and-performance-changes-in-v2-1-290|2
-  Reliability and Performance changes in v2.1.290]]'
 - '[[Changes/Raycast/2026-10-05-7-reliability-and-performance-changes-in-raycast-windows-2-6|7
   Reliability and Performance changes in Raycast windows 2.6]]'
+- '[[Changes/Raycast/2026-10-05-file-search-the-file-indexer-uses-about-60-less-memory-when-it-updates-its-index|File
+  Search : The file indexer uses about 60% less memory when it updates its index]]'
 - '[[Changes/Raycast/2026-10-05-10-reliability-and-performance-changes-in-raycast-macos-2-6|10
   Reliability and Performance changes in Raycast macos 2.6]]'
 source_release: '[[Releases/Raycast/raycast-2026-10-05-windows-2-6-d311ff25|raycast-2026-10-05-windows-2-6-d311ff25]]'
@@ -82,6 +82,8 @@ type: change
 # We made several memory and performance improvements
 
 **Raycast** · 2026-10-05 · [[Themes/reliability-performance|Reliability and Performance]] · [Official source](https://www.raycast.com/changelog/windows/2-6) · from [[Releases/Raycast/raycast-2026-10-05-windows-2-6-d311ff25|Raycast windows 2.6]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -100,7 +102,7 @@ type: change
 - [[Changes/Raycast/2026-10-05-extensions-clarified-how-uninstalling-an-extension-affects-its-settings-and-data|Extensions : Clarified how uninstalling an extension affects its settings and data…]] · Apps and Integrations
 - [[Changes/Raycast/2026-10-05-2-voice-and-audio-changes-in-raycast-windows-2-6|2 Voice and Audio changes in Raycast windows 2.6]] · Voice and Audio
 - [[Changes/Raycast/2026-10-05-ai-permissions-reduced-approval-interruptions-for-routine-git-and-github-workflo|AI Permissions : Reduced approval interruptions for routine Git and GitHub…]] · Developer Workflow
-- [[Changes/Raycast/2026-10-05-file-search-the-file-indexer-uses-about-60-less-memory-when-it-updates-its-index-ee1d12|File Search : The file indexer uses about 60% less memory when it updates its index]] · Memory and Personalization
+- [[Changes/Raycast/2026-10-05-file-search-the-file-indexer-uses-about-60-less-memory-when-it-updates-its-index-ee1d12|File Search : The file indexer uses about 60% less memory when it updates its index]] · Reliability and Performance
 - [[Changes/Raycast/2026-10-05-5-other-changes-in-raycast-windows-2-6|5 other changes in Raycast windows 2.6]] · Other changes
 <!-- chronolog:end -->
 
@@ -114,7 +116,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

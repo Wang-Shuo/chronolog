@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 299dc2e39dcfea6219fe071cfda865d35bb464f93c72e8e630366f482695dc92
+machine_hash: 93400af9ce1e9b2f8f51b81d780a8b9354c819db484de9d48d8f518f3d499108
 product: google-antigravity
 product_name: Google Antigravity
 record:
@@ -49,12 +49,12 @@ record:
   title: Built-in browser and attachments of any file type
   type: change
 related_changes:
-- '[[Changes/AnythingLLM/2026-10-26-2-files-and-data-changes-in-v1-19-0|2 Files and
-  Data changes in v1.19.0]]'
 - '[[Changes/Claude Code/2026-10-26-improved-the-artifact-tool-s-choice-between-a-page-and-a-document-explainers-and|Improved
   the Artifact tool''s choice between a page and a document]]'
 - '[[Changes/Gamma/2026-10-26-previews-that-match-your-format|Previews that match
   your format]]'
+- '[[Changes/Gamma/2026-10-26-exports-that-stay-closer-to-your-design|Exports that
+  stay closer to your design]]'
 source_release: '[[Releases/Google Antigravity/google-antigravity-2026-10-27-rel-hub-2-28-0-7ce90829|google-antigravity-2026-10-27-rel-hub-2-28-0-7ce90829]]'
 source_type: antigravity_changelog
 theme: file-data
@@ -66,6 +66,8 @@ type: change
 # Built-in browser and attachments of any file type
 
 **Google Antigravity** · 2026-10-27 · [[Themes/file-data|Files and Data]] · Launch · [Official source](https://antigravity.google/releases?tab=hub&version=2.28.0) · from [[Releases/Google Antigravity/google-antigravity-2026-10-27-rel-hub-2-28-0-7ce90829|HUB v2.28.0 — Built-in browser and attachments of any file type]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -92,14 +94,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Files and Data
 
-- Earlier: 2026-10-26 · Gamma · [[Changes/Gamma/2026-10-26-previews-that-match-your-format|Previews that match your format]]
+- Earlier: 2026-10-26 · Gamma · [[Changes/Gamma/2026-10-26-exports-that-stay-closer-to-your-design|Exports that stay closer to your design]]
 - Later: 2026-10-27 · OpenHands · [[Changes/OpenHands/2026-10-27-feat-canvas-per-conversation-docker-runtime-and-settings-runtime-page-by-vascosc|feat(canvas): per-conversation Docker runtime and Settings → Runtime page]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-in-document-export-there-s-a-field-where-the-user-can-add-the-number-of-seconds|Timecode offset]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-in-document-export-there-s-a-field-where-the-user-can-add-the-number-of-seconds|Timecode offset]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

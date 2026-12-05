@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: launch
-machine_hash: 3a4e382a5bf589bb27d5dd035a57c43bc6c4f6783287eb4eeed2a6eb482d54c9
+machine_hash: c48baf61c47784a29c8653af27237f9891dfde10d63c8d834c71db8110adee0e
 product: replit
 product_name: Replit
 record:
@@ -61,6 +61,8 @@ type: change
 # Agent v2 is now available
 
 **Replit** · 2025-03-28 · [[Themes/agent-mode|Agent Mode]] · Launch · [Official source](https://docs.replit.com/updates/2025/03/28/changelog) · from [[Releases/Replit/replit-2025-03-28-2025-03-28-e7e91c08|Replit updates — 2025-03-28]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -74,7 +76,6 @@ type: change
 <!-- chronolog:begin region="context" -->
 ## Also in this release
 
-- [[Changes/Replit/2025-03-28-deeplearningai-course-launch|DeepLearningAI course launch]] · Multimodal Input
 - [[Changes/Replit/2025-03-28-invoice-threshold-update|Invoice threshold update]] · Pricing Model
 <!-- chronolog:end -->
 
@@ -88,7 +89,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -1,24 +1,24 @@
 ---
 card_id: manus-2025-06-09-b56c6e
 date: '2025-06-09'
-description: 'Manus · 2025-06-09 · Voice and Audio: Manus isn''t just where you generate
+description: 'Manus · 2025-06-09 · Video Generation: Manus isn''t just where you generate
   videos — it''s where you craft cinematic experiences. Characters speak naturally
   with…'
 diffusion:
-  first_in_tracked: '[[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support
-    for Inline Notes]]'
+  first_in_tracked: '[[Changes/Descript/2020-10-21-descript-now-supports-additional-video-editing-features-to-help-you-create-profe|Descript
+    now supports additional video editing features to help you create…]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 2527
+  lag_days: 1692
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
-  theme: voice
+  theme: video-generation
   tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 381a2e4800ec84bf1f7ad8a5e1cdaf6513ac00fd197ab55011d47aae8f982504
+machine_hash: f59733e1b13636f7523929e8678c2b93f521f2bca818be7f6c2ce224675a18a1
 product: manus
 product_name: Manus
 record:
@@ -43,29 +43,27 @@ record:
   slug: manus-isn-t-just-where-you-generate-videos-it-s-where-you-craft-cinematic-experi
   source_release: manus-2025-06-09-jh99b3fm3swpe6kztqjckv-0cdd8e30
   source_type: manus_changelog
-  theme: voice
-  theme_matches:
-  - matched_terms:
-    - generate videos
-    score: 60
+  theme: video-generation
+  theme_resolution: evidence-bound-semantic-review-v1
+  theme_review:
+    rationale: The primary capability is generated cinematic video, including synchronized
+      speech.
+    reviewed_on: '2026-11-10'
+    reviewer: Codex · archived-evidence semantic review
+    source_sha256: b69c8692c643dffbd7d93cbd25ae682a154915f10e2a1251d9a9d0e0476d782c
     theme: video-generation
-  - matched_terms:
-    - audio
-    score: 50
-    theme: voice
-  theme_resolution: manual-semantic-rule-v1
   title: Manus isn't just where you generate videos — it's where you craft cinematic
     experiences
   type: change
 related_changes:
-- '[[Changes/Descript/2025-06-05-regenerate-video-beta|Regenerate video (beta)]]'
-- '[[Changes/ChatGPT/2025-06-07-we-re-upgrading-advanced-voice-in-chatgpt-for-paid-users-with-significant-enhanc-ad0b3e|We''re
-  upgrading Advanced Voice in ChatGPT for paid users with significant…]]'
-- '[[Changes/ChatGPT/2025-06-07-in-testing-we-ve-observed-that-this-update-may-occasionally-cause-minor-decrease-ca0630|In
-  testing, we''ve observed that this update may occasionally cause minor decreases…]]'
+- '[[Changes/Descript/2025-04-29-announcing-descript-season-9-which-is-all-about-avatars-https-www-descript-com-a|Announcing
+  Descript Season 9, which is all about…]]'
+- '[[Changes/Descript/2025-04-29-the-process-is-simple-write-your-script-select-an-avatar-from-our-gallery-or-cre|The
+  process is simple]]'
+- '[[Changes/Descript/2025-05-20-avatar-update|Avatar update]]'
 source_release: '[[Releases/Manus/manus-2025-06-09-jh99b3fm3swpe6kztqjckv-0cdd8e30|manus-2025-06-09-jh99b3fm3swpe6kztqjckv-0cdd8e30]]'
 source_type: manus_changelog
-theme: voice
+theme: video-generation
 title: Manus isn't just where you generate videos — it's where you craft cinematic
   experiences
 type: change
@@ -74,7 +72,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # Manus isn't just where you generate videos — it's where you craft cinematic experiences
 
-**Manus** · 2025-06-09 · [[Themes/voice|Voice and Audio]] · [Official source](https://www.manus.im/updates) · from [[Releases/Manus/manus-2025-06-09-jh99b3fm3swpe6kztqjckv-0cdd8e30|Today, Manus Integrates Veo3!]]
+**Manus** · 2025-06-09 · [[Themes/video-generation|Video Generation]] · [Official source](https://www.manus.im/updates) · from [[Releases/Manus/manus-2025-06-09-jh99b3fm3swpe6kztqjckv-0cdd8e30|Today, Manus Integrates Veo3!]]
+
+Theme classification reviewed: 2026-11-10 · Codex · archived-evidence semantic review. This is not a capability launch-date review.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -90,16 +90,16 @@ type: change
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Voice and Audio
+## Nearby in Video Generation
 
-- Earlier: 2025-06-07 · ChatGPT · [[Changes/ChatGPT/2025-06-07-in-testing-we-ve-observed-that-this-update-may-occasionally-cause-minor-decrease-ca0630|In testing, we've observed that this update may occasionally cause minor decreases…]]
-- Later: 2025-06-10 · Open WebUI · [[Changes/Open WebUI/2025-06-10-2-voice-and-audio-changes-in-v0-6-14|2 Voice and Audio changes in v0.6.14]]
+- Earlier: 2025-05-20 · Descript · [[Changes/Descript/2025-05-20-avatar-update|Avatar update]]
+- Later: 2025-06-18 · Midjourney · [[Changes/Midjourney/2025-06-18-today-s-video-workflow-will-be-called-image-to-video|Today’s Video workflow will be called “Image-to-Video”]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
+- Earliest classified record in the tracked set (unreviewed): 2020-10-21 · Descript · [[Changes/Descript/2020-10-21-descript-now-supports-additional-video-editing-features-to-help-you-create-profe|Descript now supports additional video editing features to help you create…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

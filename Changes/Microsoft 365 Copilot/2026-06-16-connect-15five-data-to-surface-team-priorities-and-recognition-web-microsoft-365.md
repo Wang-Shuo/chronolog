@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: a86e6274beeaeba45b6dcf28de0f3b279b2a771b0052fd580a69fac15c4fd5c4
+machine_hash: d080751b686fa60df26fde41b3e79673b46f9caa31f6f503621e0985d703ca4e
 product: microsoft-365-copilot
 product_name: Microsoft 365 Copilot
 record:
@@ -58,6 +58,8 @@ type: change
 # Connect 15Five data to surface team priorities and recognition…
 
 **Microsoft 365 Copilot** · 2026-06-16 · [[Themes/collaboration|Collaboration]] · Launch · [Official source](https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes#june-16-2026) · from [[Releases/Microsoft 365 Copilot/microsoft-365-copilot-2026-06-16-2026-06-16-4dd14eb5|Microsoft 365 Copilot updates — 2026-06-16]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,7 +89,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
+- Earliest classified record in the tracked set (unreviewed): 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: launch
-machine_hash: 7940ef9acbd6d8d8f456a73d230ebe30a7c95c26509aaae227c9a2f02105d090
+machine_hash: 6130e8d72439dbb320ef0dcbbf4ab9a75807faa3e25e03f2a0f66c40fd11f3ce
 product: heygen
 product_name: HeyGen
 record:
@@ -60,6 +60,8 @@ type: change
 # Edit specific scenes in Video Agent
 
 **HeyGen** · 2026-10-13 · [[Themes/agent-mode|Agent Mode]] · Launch · [Official source](https://heygen.noticeable.news/publications/october-2026-enterprise-api-releases) · from [[Releases/HeyGen/heygen-2026-10-13-https-heygen-noticeable-news-publications-october-2026-enterpris-cc77e6d1|October 2026 Enterprise API Releases]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -72,13 +74,13 @@ type: change
 ## Also in this release
 
 - [[Changes/HeyGen/2026-10-13-heygen-voice-professional-voice-clone|HeyGen Voice: Professional Voice Clone]] · Voice and Audio
-- [[Changes/HeyGen/2026-10-13-here-s-what-s-new-in-the-heygen-api-this-month-the-heygen-video-api-is-live-you|Here's what's new in the HeyGen API this month]] · Voice and Audio
 - [[Changes/HeyGen/2026-10-13-folders|Folders]] · Video Generation
 - [[Changes/HeyGen/2026-10-13-look-packs-over-the-api|Look Packs over the API]] · Enterprise and Administration
 - [[Changes/HeyGen/2026-10-13-create-templates-through-the-api|Create templates through the API]] · Multimodal Input
 - [[Changes/HeyGen/2026-10-13-elevenlabs-v4-for-speech|ElevenLabs v4 for speech]] · Model Support
 - [[Changes/HeyGen/2026-10-13-good-to-know|Good to know]] · Voice and Audio
 - [[Changes/HeyGen/2026-10-13-heygen-video-1-0-api|HeyGen Video 1.0 API]] · Video Generation
+- [[Changes/HeyGen/2026-10-13-here-s-what-s-new-in-the-heygen-api-this-month-the-heygen-video-api-is-live-you|Here's what's new in the HeyGen API this month]] · Other changes
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
@@ -91,7 +93,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

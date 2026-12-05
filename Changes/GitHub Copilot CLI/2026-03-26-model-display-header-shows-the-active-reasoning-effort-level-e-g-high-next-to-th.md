@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: b0ce39a946e2fd7c59c9b61ee906a84cd738f03935aeefd11a89386855353571
+machine_hash: ad092023ae8c0fe58284915c7607d159a65f524ea6b899c40516c82f9ba28c4f
 product: github-copilot-cli
 product_name: GitHub Copilot CLI
 record:
@@ -41,6 +41,12 @@ record:
   source_release: github-copilot-cli-2026-03-26-v1-0-12-github-302121824-04d76a7e
   source_type: github_releases
   theme: model-support
+  theme_review:
+    rationale: The archived excerpt supports this product/theme scope.
+    reviewed_on: '2026-11-10'
+    reviewer: Codex · archived-evidence semantic review
+    source_sha256: 16e56d5a87735565fb872e5a71c4059868f47c652d54ef2130c99464739d31d6
+    theme: model-support
   title: Model display header shows the active reasoning effort level (e.g. "(high)")
     next…
   type: change
@@ -63,6 +69,8 @@ type: change
 # Model display header shows the active reasoning effort level (e.g. "(high)") next…
 
 **GitHub Copilot CLI** · 2026-03-26 · [[Themes/model-support|Model Support]] · [Official source](https://github.com/github/copilot-cli/releases/tag/v1.0.12) · from [[Releases/GitHub Copilot CLI/github-copilot-cli-2026-03-26-v1-0-12-github-302121824-04d76a7e|1.0.12]]
+
+Theme classification reviewed: 2026-11-10 · Codex · archived-evidence semantic review. This is not a capability launch-date review.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -94,7 +102,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

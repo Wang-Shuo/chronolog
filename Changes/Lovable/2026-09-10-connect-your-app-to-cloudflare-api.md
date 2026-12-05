@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 3a1124d03227e8739f6c579e36e772993ee8bc07e6ea2c68265625b4fadbd0a5
+machine_hash: 1c59f540587b7e2bae77efd142f55f118066c1f69ccc3bc1c62e773b7b92e68d
 product: lovable
 product_name: Lovable
 record:
@@ -61,12 +61,12 @@ record:
   title: Connect your app to Cloudflare API
   type: change
 related_changes:
+- '[[Changes/Claude Code/2026-09-10-7-apps-and-integrations-changes-in-v2-1-268|7
+  Apps and Integrations changes in v2.1.268]]'
 - '[[Changes/Dify/2026-09-10-12-apps-and-integrations-changes-in-1-17-1|12 Apps and
   Integrations changes in 1.17.1]]'
 - '[[Changes/Lovable/2026-09-10-chat-connectors-canva-and-wispr-flow|Chat connectors:
   Canva and Wispr Flow]]'
-- '[[Changes/Lovable/2026-09-10-lovable-mcp-now-works-with-grok|Lovable MCP now works
-  with Grok]]'
 source_release: '[[Releases/Lovable/lovable-2026-09-10-2026-09-10-3c3f563a|lovable-2026-09-10-2026-09-10-3c3f563a]]'
 source_type: lovable_changelog
 theme: apps-integrations
@@ -78,6 +78,8 @@ type: change
 # Connect your app to Cloudflare API
 
 **Lovable** · 2026-09-10 · [[Themes/apps-integrations|Apps and Integrations]] · Launch · [Official source](https://docs.lovable.dev/changelog) · from [[Releases/Lovable/lovable-2026-09-10-2026-09-10-3c3f563a|Lovable updates — 2026-09-10]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -90,10 +92,10 @@ type: change
 ## Also in this release
 
 - [[Changes/Lovable/2026-09-10-chat-connectors-canva-and-wispr-flow|Chat connectors: Canva and Wispr Flow]] · Apps and Integrations
-- [[Changes/Lovable/2026-09-10-lovable-mcp-now-works-with-grok|Lovable MCP now works with Grok]] · Apps and Integrations
-- [[Changes/Lovable/2026-09-10-see-what-is-inside-a-zip-before-lovable-uses-it|See what is inside a ZIP before Lovable uses it]] · Context Window
+- [[Changes/Lovable/2026-09-10-lovable-mcp-now-works-with-grok|Lovable MCP now works with Grok]] · Account and Access
 - [[Changes/Lovable/2026-09-10-share-your-lovable-invite-link-from-your-phone|Share your Lovable invite link from your phone]] · Pricing Model
 - [[Changes/Lovable/2026-09-10-sync-your-project-with-bitbucket-cloud|Sync your project with Bitbucket Cloud]] · Editor Experience
+- [[Changes/Lovable/2026-09-10-see-what-is-inside-a-zip-before-lovable-uses-it|See what is inside a ZIP before Lovable uses it]] · Other changes
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
@@ -106,7 +108,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

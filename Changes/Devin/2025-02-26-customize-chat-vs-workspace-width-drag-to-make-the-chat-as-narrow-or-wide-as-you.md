@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 8b0856d023f0b5adc9627e608175f1f96f4649aa20cef54338943d5cf05f0442
+machine_hash: 96b1c217c91cfab1f5b5fe1d1a7fde69c0cfa74c9d11ec4494702064d9c36d0f
 product: devin
 product_name: Devin
 record:
@@ -59,6 +59,8 @@ type: change
 # **Customize chat vs workspace width**
 
 **Devin** · 2025-02-26 · [[Themes/editor-experience|Editor Experience]] · [Official source](https://docs.devin.ai/release-notes/2025) · from [[Releases/Devin/devin-2025-02-26-2025-02-26-8a0b1d67|Devin updates — 2025-02-26]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,7 +89,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

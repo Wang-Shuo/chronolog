@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: d0d4f2dfbc009a7dba99ae117013db953dfded0c24df04df6bf6f0c9cd08d10c
+machine_hash: f5c9f34d0091a276b2e36c60711cff064fad8ae767a25d12d82a8abca21dd499
 product: opencode
 product_name: OpenCode
 record:
@@ -43,10 +43,10 @@ record:
   title: Core Honor shared parallel tool-call and service-tier settings for Groq
   type: change
 related_changes:
+- '[[Changes/Windsurf/2026-10-26-ide-mode-now-offers-devin-cloud-whenever-your-account-has-cloud-access-the-same|IDE
+  mode now offers Devin Cloud whenever your account has Cloud access, the same…]]'
 - '[[Changes/Krea/2026-10-27-share-nodes-projects-with-your-organization|Share Nodes
   projects with your organization]]'
-- '[[Changes/Microsoft 365 Copilot/2026-10-27-use-copilot-chat-after-a-call-in-queues-app-windows-mac-teams|Use
-  Copilot Chat after a call in Queues app Windows, Mac (Teams)]]'
 - '[[Changes/OpenClaw/2026-10-27-malformed-microsoft-teams-message-html-no-longer-causes-the-parsing-stalls-that|Malformed
   Microsoft Teams message HTML no longer causes the parsing stalls…]]'
 source_release: '[[Releases/OpenCode/opencode-2026-10-27-v2-2-0-f60b51f1|opencode-2026-10-27-v2-2-0-f60b51f1]]'
@@ -60,6 +60,8 @@ type: change
 # Core Honor shared parallel tool-call and service-tier settings for Groq
 
 **OpenCode** · 2026-10-27 · [[Themes/collaboration|Collaboration]] · [Official source](https://opencode.ai/changelog/v2.2.0) · from [[Releases/OpenCode/opencode-2026-10-27-v2-2-0-f60b51f1|v2.2.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -108,7 +110,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
+- Earliest classified record in the tracked set (unreviewed): 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

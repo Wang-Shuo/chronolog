@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: pricing
-machine_hash: 02d97419cd2e806c3eeefd7db9d3920c2d22aabbb1444e92230728e8d5b48421
+machine_hash: f233f242c3592466fe90af9d27dcc248a792870b9af093c9f0f3c94a82a55ddd
 product: chatgpt
 product_name: ChatGPT
 record:
@@ -47,10 +47,10 @@ record:
   title: MoMo payments in Vietnam
   type: change
 related_changes:
-- '[[Changes/GitHub Copilot CLI/2026-10-19-complete-usage-reporting-no-longer-shows-partial-status-or-phantom-unattributed|Complete
-  usage reporting no longer shows partial status or phantom unattributed…]]'
 - '[[Changes/Notion/2026-10-19-your-credits-go-about-10-further|Your credits go about
   10× further]]'
+- '[[Changes/Notion/2026-10-19-connect-your-chatgpt-plus-pro-or-go-plan-to-your-personal-notion-agent|Connect
+  your ChatGPT Plus, Pro, or Go plan to your personal Notion Agent]]'
 - '[[Changes/Krea/2026-10-20-2-pricing-model-changes-in-flux-3-max-video-agent-api-agent|2
   Pricing Model changes in FLUX 3 Max video, Agent API, Agent…]]'
 source_release: '[[Releases/ChatGPT/chatgpt-2026-10-21-momo-payments-in-vietnam-cb7c2ee9|chatgpt-2026-10-21-momo-payments-in-vietnam-cb7c2ee9]]'
@@ -64,6 +64,8 @@ type: change
 # MoMo payments in Vietnam
 
 **ChatGPT** · 2026-10-21 · [[Themes/pricing-model|Pricing Model]] · Pricing · [Official source](https://help.openai.com/en/articles/6825453-chatgpt-release-notes#momo-payments-in-vietnam) · from [[Releases/ChatGPT/chatgpt-2026-10-21-momo-payments-in-vietnam-cb7c2ee9|MoMo payments in Vietnam]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,7 +88,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -19,7 +19,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 84fb18301afd72fba06e5ca2d56e2c2cf46b5c06bf116b4822ffc89b8dfe64f3
+machine_hash: c8fd583ccab997a58e6fa1b67473f01945a69a231c90248b39deaf00b6c11e02
 product: aider
 product_name: Aider
 record:
@@ -63,6 +63,8 @@ type: change
 # 2 Account and Access changes in v0.81.0
 
 **Aider** · 2025-04-04 · [[Themes/account-access|Account and Access]] · Digest · [Official source](https://github.com/Aider-AI/aider/releases/tag/v0.81.0) · from [[Releases/Aider/aider-2025-04-04-v0-81-0-github-210314163-f0912302|Aider v0.81.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -94,7 +96,7 @@ Source: https://github.com/Aider-AI/aider/releases/tag/v0.81.0
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

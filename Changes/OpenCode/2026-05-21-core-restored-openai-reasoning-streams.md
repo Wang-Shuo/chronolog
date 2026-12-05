@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: f201d2454c49f7f1104ca804d247a296d8961b91b2d3d7a5320ffb7a95d72271
+machine_hash: 76eb43d92608f57dfe10779e82c9a668d6efc8322767fdc7b910b2f92e61c7a8
 product: opencode
 product_name: OpenCode
 record:
@@ -59,6 +59,8 @@ type: change
 # Core Restored OpenAI reasoning streams
 
 **OpenCode** · 2026-05-21 · [[Themes/model-support|Model Support]] · [Official source](https://opencode.ai/changelog/v1.15.7) · from [[Releases/OpenCode/opencode-2026-05-21-v1-15-7-c97f7bbf|v1.15.7]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -89,7 +91,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

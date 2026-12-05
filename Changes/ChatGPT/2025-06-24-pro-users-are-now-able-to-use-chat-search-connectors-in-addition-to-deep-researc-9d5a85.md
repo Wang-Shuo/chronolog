@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: cffb64e494773b03f371e6f71db8bcf78bb1c55bb369b9d9e837f255ab047e0b
+machine_hash: 048a49e40f350885530e430a182649eaea99d87683d088e561ab8714fcb6c133
 product: chatgpt
 product_name: ChatGPT
 record:
@@ -59,12 +59,11 @@ record:
   title: Chat search connectors (Pro)
   type: change
 related_changes:
-- '[[Changes/OpenHands/2025-06-20-slack-integration-beta-with-cloud-openhands-malhotra5-in-https-github-com-all-ha|Slack
-  Integration (Beta) with Cloud OpenHands @malhotra5…]]'
 - '[[Changes/OpenHands/2025-06-20-2-apps-and-integrations-changes-in-0-45-0|2 Apps
   and Integrations changes in 0.45.0]]'
 - '[[Changes/Raycast/2025-06-20-extensions-we-have-added-a-load-of-new-extensions-including-linear-github-notion|Extensions:
   We have added a load of new extensions, including Linear, Github…]]'
+- '[[Changes/ElevenLabs/2025-06-23-tools-migration|Tools migration]]'
 source_release: '[[Releases/ChatGPT/chatgpt-2025-06-24-chat-search-connectors-pro-a20d1d1a|chatgpt-2025-06-24-chat-search-connectors-pro-a20d1d1a]]'
 source_type: chatgpt_changelog
 theme: apps-integrations
@@ -76,6 +75,8 @@ type: change
 # Chat search connectors (Pro)
 
 **ChatGPT** · 2025-06-24 · [[Themes/apps-integrations|Apps and Integrations]] · [Official source](https://help.openai.com/en/articles/6825453-chatgpt-release-notes#chat-search-connectors-pro) · from [[Releases/ChatGPT/chatgpt-2025-06-24-chat-search-connectors-pro-a20d1d1a|Chat search connectors (Pro)]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -91,14 +92,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Apps and Integrations
 
-- Earlier: 2025-06-20 · Raycast · [[Changes/Raycast/2025-06-20-extensions-we-have-added-a-load-of-new-extensions-including-linear-github-notion|Extensions: We have added a load of new extensions, including Linear, Github…]]
+- Earlier: 2025-06-23 · ElevenLabs · [[Changes/ElevenLabs/2025-06-23-tools-migration|Tools migration]]
 - Later: 2025-06-25 · Dify · [[Changes/Dify/2025-06-25-11-apps-and-integrations-changes-in-1-5-0|11 Apps and Integrations changes in 1.5.0]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

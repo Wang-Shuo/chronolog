@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: ac1f5b23ba9371d6895899b51bd22ae4eda3514950080c02961d19df32f0b9b7
+machine_hash: 81c44fdfab4c73810f84446c15efff0d741ff4eee2ef1e00e3468794ccab0c71
 product: v0
 product_name: v0
 record:
@@ -60,6 +60,8 @@ type: change
 # Improved integration card design with less prominent skip button
 
 **v0** · 2026-01-21 · [[Themes/apps-integrations|Apps and Integrations]] · [Official source](https://v0.app/changelog#2026-01-21) · from [[Releases/v0/v0-2026-01-21-2026-01-21-c1ba7b6f|Bug fixes and improvements for Jan 21st]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -84,7 +86,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

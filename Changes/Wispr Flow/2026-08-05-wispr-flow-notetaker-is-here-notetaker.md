@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 9ecfe358d11093cdebb81e80c5b3f13f1b3f87012ba17bf181802cefe245886e
+machine_hash: 777f80509d4c1b001870ff1593e088fcddc6e55f4a352614a46cb1627612f7b0
 product: wispr-flow
 product_name: Wispr Flow
 record:
@@ -111,6 +111,8 @@ type: change
 # Wispr Flow Notetaker is here (Notetaker)
 
 **Wispr Flow** · 2026-08-05 · [[Themes/voice|Voice and Audio]] · Launch · [Official source](https://wisprflow.ai/whats-new#august-5-2026-wispr-flow-notetaker-is-live) · from [[Releases/Wispr Flow/wispr-flow-2026-08-05-2026-08-05-c50437f6|Wispr Flow updates — 2026-08-05]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -163,7 +165,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

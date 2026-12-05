@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 1b3d0a9c11e72e21143d4831f5adc6f9835f23fa4868e96abefd470d8c186791
+machine_hash: 81a55ebcfe4dd57656225cf049984a50f5111611b2ff80ca704e746f9d20fddf
 product: raycast
 product_name: Raycast
 record:
@@ -60,6 +60,8 @@ type: change
 # My Schedule: Add action to list and copy information about specific attendees
 
 **Raycast** · 2024-03-20 · [[Themes/automation-scheduling|Automation and Scheduling]] · [Official source](https://www.raycast.com/changelog/macos-v1/1-70-0) · from [[Releases/Raycast/raycast-2024-03-20-macos-v1-1-70-0-31d6fd56|Raycast macos-v1 1.70.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,7 +89,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-change-gain-with-volume-automation|Change gain, with volume automation]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-change-gain-with-volume-automation|Change gain, with volume automation]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

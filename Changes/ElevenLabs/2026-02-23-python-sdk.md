@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: b899940df9b05a047825be7c8c98bfb9bb48dcc1997e07c9533493878be81437
+machine_hash: 728bf554682ea20f071f68266cbcc9686f42d4cdfa0681ddf6c854157ca8b273
 product: elevenlabs
 product_name: ElevenLabs
 record:
@@ -51,10 +51,10 @@ record:
   title: Python SDK
   type: change
 related_changes:
+- '[[Changes/Replit/2026-02-20-razorpay-mcp-integration|Razorpay MCP integration]]'
 - '[[Changes/Replit/2026-02-20-expanded-default-mcp-list|Expanded default MCP list]]'
 - '[[Changes/GitHub Copilot CLI/2026-02-21-explore-agent-can-now-use-github-mcp-tools-when-available|Explore
   agent can now use GitHub MCP tools when available]]'
-- '[[Changes/ElevenLabs/2026-02-23-sdk-releases|SDK Releases]]'
 source_release: '[[Releases/ElevenLabs/elevenlabs-2026-02-23-2026-02-23-19067983|elevenlabs-2026-02-23-2026-02-23-19067983]]'
 source_type: elevenlabs_changelog
 theme: apps-integrations
@@ -66,6 +66,8 @@ type: change
 # Python SDK
 
 **ElevenLabs** · 2026-02-23 · [[Themes/apps-integrations|Apps and Integrations]] · Launch · [Official source](https://elevenlabs.io/docs/changelog/2026/2/23) · from [[Releases/ElevenLabs/elevenlabs-2026-02-23-2026-02-23-19067983|ElevenLabs updates — 2026-02-23]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -81,13 +83,12 @@ type: change
 
 - [[Changes/ElevenLabs/2026-02-23-javascript-sdk|JavaScript SDK]] · Voice and Audio
 - [[Changes/ElevenLabs/2026-02-23-text-to-voice|Text to Voice]] · Voice and Audio
-- [[Changes/ElevenLabs/2026-02-23-sdk-releases|SDK Releases]] · Apps and Integrations
 - [[Changes/ElevenLabs/2026-02-23-workspaces|Workspaces]] · Safety and Privacy
 - [[Changes/ElevenLabs/2026-02-23-elevenagents|ElevenAgents]] · Agent Mode
 - [[Changes/ElevenLabs/2026-02-23-music|Music]] · Collaboration
 - [[Changes/ElevenLabs/2026-02-23-removed-endpoints|Removed Endpoints]] · Voice and Audio
 - [[Changes/ElevenLabs/2026-02-23-voices|Voices]] · Voice and Audio
-- [[Changes/ElevenLabs/2026-02-23-elevenagents-f6efef|ElevenAgents]] · Account and Access
+- [[Changes/ElevenLabs/2026-02-23-elevenagents-f6efef|ElevenAgents]] · Model Support
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
@@ -100,7 +101,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

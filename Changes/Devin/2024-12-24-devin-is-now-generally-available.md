@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: f2004a6bce4a1834a4aecfc5070197d4a7b1406eefa282b779941db7918031d5
+machine_hash: 7013f7b38c2b619d01f77a74eef497d25c23b74e139e9c6d6e3cc7aab46a8fdd
 product: devin
 product_name: Devin
 record:
@@ -70,6 +70,8 @@ type: change
 # Devin is now generally available!
 
 **Devin** · 2024-12-24 · [[Themes/pricing-model|Pricing Model]] · Launch · [Official source](https://docs.devin.ai/release-notes/2024) · from [[Releases/Devin/devin-2024-12-24-2024-12-24-6c21642d|Devin updates — 2024-12-24]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -102,7 +104,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

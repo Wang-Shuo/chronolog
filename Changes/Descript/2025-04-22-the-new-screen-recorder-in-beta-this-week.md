@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 94e491d08081aa73b377c6a512c630f93acb891b86484c1b1ee794eb6191a3b9
+machine_hash: e971c2363f2b26301fd24a5de72fe110b456001f73cade09cfdb208b39971e15
 product: descript
 product_name: Descript
 record:
@@ -82,6 +82,8 @@ type: change
 # The new Screen recorder—in Beta this week
 
 **Descript** · 2025-04-22 · [[Themes/reliability-performance|Reliability and Performance]] · Launch · [Official source](https://feedback.descript.com/changelog/release-version-113) · from [[Releases/Descript/descript-2025-04-22-6807d0a423215b94e2da912d-47f78e8b|Release Version 113]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -104,7 +106,7 @@ type: change
 - [[Changes/Descript/2025-04-22-import-from-youtube-is-back|Import from YouTube is back]] · Multimodal Input
 - [[Changes/Descript/2025-04-22-avatars|Avatars]] · Multimodal Input
 - [[Changes/Descript/2025-04-22-13-new-stock-speakers|13 New stock speakers]] · Voice and Audio
-- [[Changes/Descript/2025-04-22-agent-underlord|Agent Underlord]] · Agent Mode
+- [[Changes/Descript/2025-04-22-agent-underlord|Agent Underlord]] · Editor Experience
 - [[Changes/Descript/2025-04-22-transcription-provider-selection|Transcription provider selection]] · Voice and Audio
 <!-- chronolog:end -->
 
@@ -118,7 +120,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

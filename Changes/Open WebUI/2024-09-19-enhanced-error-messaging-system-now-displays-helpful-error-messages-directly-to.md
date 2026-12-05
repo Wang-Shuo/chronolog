@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: ce41987125af0e40cde5a7d2b5e70e19ffed8fcfc025a0a0b8dff59086cfe637
+machine_hash: eb18e85b144d613314442ea0cbb407a6cd0bcfc6d67586916ae44a7c797567ae
 product: open-webui
 product_name: Open WebUI
 record:
@@ -59,6 +59,8 @@ type: change
 # **🧠 Enhanced Error Messaging**
 
 **Open WebUI** · 2024-09-19 · [[Themes/editor-experience|Editor Experience]] · [Official source](https://github.com/open-webui/open-webui/releases/tag/v0.3.22) · from [[Releases/Open WebUI/open-webui-2024-09-19-v0-3-22-github-175998009-91af8aae|v0.3.22]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,13 +88,13 @@ type: change
 ## Nearby in Editor Experience
 
 - Earlier: 2024-09-17 · Gamma · [[Changes/Gamma/2024-09-17-we-ve-introduced-a-powerful-new-ai-feature-for-pro-subscribers-that-lets-you-edi|We've introduced a powerful new AI feature for Pro subscribers that lets you edit…]]
-- Later: 2024-09-25 · Descript · [[Changes/Descript/2024-09-25-additional-editor-updates|Additional editor updates]]
+- Later: 2024-09-25 · Notion · [[Changes/Notion/2024-09-25-generate-edit-docs-in-your-own-style|Generate & edit docs in your own style]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

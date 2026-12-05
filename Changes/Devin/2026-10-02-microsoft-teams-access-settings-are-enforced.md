@@ -1,23 +1,23 @@
 ---
 card_id: devin-2026-10-02-920518
 date: '2026-10-02'
-description: 'Devin · 2026-10-02 · Collaboration: Microsoft Teams access settings
+description: 'Devin · 2026-10-02 · Search and Browsing: Microsoft Teams access settings
   (allowed channels, group chats, direct messages) now take effect: Devin won''t start…'
 diffusion:
-  first_in_tracked: '[[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create
-    a team here: (source link)]]'
+  first_in_tracked: '[[Changes/Descript/2020-05-28-added-ability-to-batch-delete-ignore-search-results|Added
+    ability to batch delete/ignore search results]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 2821
+  lag_days: 2318
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
-  theme: collaboration
+  theme: search-browsing
   tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 8473fe57a67a5169a69dbc9c7319b7a0d9839bf9c06f9c1c3be7163ef03e3e6d
+machine_hash: 7c110631f0722d95bc18d55499d0d63bbacb47a61a20eb7b8ca619cdb49db0f6
 product: devin
 product_name: Devin
 record:
@@ -44,18 +44,20 @@ record:
   slug: microsoft-teams-access-settings-are-enforced
   source_release: devin-2026-10-02-2026-10-02-3eeb4015
   source_type: devin_changelog
-  theme: collaboration
+  theme: search-browsing
+  theme_resolution: semantic-boundary-review-v1
   title: Microsoft Teams Access Settings Are Enforced
   type: change
 related_changes:
-- '[[Changes/Codex CLI/2026-10-01-49130-move-content-filter-guidance-into-the-shared-responses-retry-handler-won-o|♯49130
-  Move content-filter guidance into the shared Responses retry handler @won-openai]]'
-- '[[Changes/Synthesia/2026-10-01-automatically-label-every-video-your-team-creates-as-ai-generated-so-you-can-mee|Label
-  every video with an AI content watermark]]'
-- '[[Changes/Devin/2026-10-02-microsoft-teams-polish|Microsoft Teams Polish]]'
+- '[[Changes/AnythingLLM/2026-10-01-feat-add-firecrawl-agent-web-search-provider-by-juampihernandez-in-https-github|feat:
+  add Firecrawl agent web-search provider]]'
+- '[[Changes/Claude Code/2026-10-01-improved-sdk-sessions-so-a-message-sent-with-priority-now-no-longer-cancels-a-ru|Improved
+  SDK sessions so a message sent with priority "now" no longer cancels…]]'
+- '[[Changes/Codex CLI/2026-10-01-browse-older-tasks-in-the-agent-command-center-with-a-keyboard-accessible-show-m|Browse
+  older tasks in the agent command center with a keyboard-accessible…]]'
 source_release: '[[Releases/Devin/devin-2026-10-02-2026-10-02-3eeb4015|devin-2026-10-02-2026-10-02-3eeb4015]]'
 source_type: devin_changelog
-theme: collaboration
+theme: search-browsing
 title: Microsoft Teams Access Settings Are Enforced
 type: change
 ---
@@ -63,7 +65,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # Microsoft Teams Access Settings Are Enforced
 
-**Devin** · 2026-10-02 · [[Themes/collaboration|Collaboration]] · Launch · [Official source](https://docs.devin.ai/release-notes/2026) · from [[Releases/Devin/devin-2026-10-02-2026-10-02-3eeb4015|Devin updates — 2026-10-02]]
+**Devin** · 2026-10-02 · [[Themes/search-browsing|Search and Browsing]] · Launch · [Official source](https://docs.devin.ai/release-notes/2026) · from [[Releases/Devin/devin-2026-10-02-2026-10-02-3eeb4015|Devin updates — 2026-10-02]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -81,7 +85,7 @@ type: change
 - [[Changes/Devin/2026-10-02-sidebar-search-and-filters|Sidebar Search and Filters]] · Interface Experience
 - [[Changes/Devin/2026-10-02-github-comments-that-start-sessions-get-an-reaction|GitHub Comments That Start Sessions Get an 👀 Reaction]] · Developer Workflow
 - [[Changes/Devin/2026-10-02-mcp-connect-card-in-sessions|MCP Connect Card in Sessions]] · Apps and Integrations
-- [[Changes/Devin/2026-10-02-microsoft-teams-polish|Microsoft Teams Polish]] · Collaboration
+- [[Changes/Devin/2026-10-02-microsoft-teams-polish|Microsoft Teams Polish]] · Apps and Integrations
 - [[Changes/Devin/2026-10-02-test-recording-viewer-fullscreen|Test Recording Viewer Fullscreen]] · Interface Experience
 - [[Changes/Devin/2026-10-02-select-all-findings-of-a-severity|Select All Findings of a Severity]] · Safety and Privacy
 - [[Changes/Devin/2026-10-02-bitbucket-data-center-oauth-apps|Bitbucket Data Center OAuth Apps]] · Account and Access
@@ -96,16 +100,16 @@ type: change
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Collaboration
+## Nearby in Search and Browsing
 
-- Earlier: 2026-10-01 · Synthesia · [[Changes/Synthesia/2026-10-01-automatically-label-every-video-your-team-creates-as-ai-generated-so-you-can-mee|Label every video with an AI content watermark]]
-- Later: 2026-10-05 · Devin · [[Changes/Devin/2026-10-05-microsoft-teams-improvements|Microsoft Teams Improvements]]
+- Earlier: 2026-10-01 · Codex CLI · [[Changes/Codex CLI/2026-10-01-browse-older-tasks-in-the-agent-command-center-with-a-keyboard-accessible-show-m|Browse older tasks in the agent command center with a keyboard-accessible…]]
+- Later: 2026-10-05 · Claude Code · [[Changes/Claude Code/2026-10-05-changed-the-interactive-session-s-websearch-budget-to-refill-over-time-100-calls|Changed the interactive session's WebSearch budget to refill over time (100 calls/hour]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
+- Earliest classified record in the tracked set (unreviewed): 2020-05-28 · Descript · [[Changes/Descript/2020-05-28-added-ability-to-batch-delete-ignore-search-results|Added ability to batch delete/ignore search results]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

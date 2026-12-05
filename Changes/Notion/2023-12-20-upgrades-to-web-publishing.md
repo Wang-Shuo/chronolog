@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: ac726cdcd6d0c106e90178d3ffa8c499705f63b34a2bf9586a25282b43f683e0
+machine_hash: d1489b43275250f73d8adac6ea2a1e2df4022e8dca55b3ffa326498939904323
 product: notion
 product_name: Notion
 record:
@@ -61,6 +61,8 @@ type: change
 # Upgrades to web publishing
 
 **Notion** · 2023-12-20 · [[Themes/editor-experience|Editor Experience]] · Launch · [Official source](https://www.notion.com/releases/2023-12-20) · from [[Releases/Notion/notion-2023-12-20-https-www-notion-com-releases-2023-12-20-24610a48|Notion 2.36: speed improvements, better search, and upgrades to web publishing]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,7 +89,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

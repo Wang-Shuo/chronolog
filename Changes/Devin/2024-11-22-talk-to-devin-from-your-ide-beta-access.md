@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: f4342e2d15a9ffd8526cbc6ec3dcc949a0392db5f0b807115de6efb38e23dd13
+machine_hash: b3124c03744997af34e2578f1c91b48f8828006d8f16a2b4dca75f2a333bf064
 product: devin
 product_name: Devin
 record:
@@ -69,6 +69,8 @@ type: change
 # Talk to Devin from your IDE (Beta Access)
 
 **Devin** · 2024-11-22 · [[Themes/editor-experience|Editor Experience]] · Launch · [Official source](https://docs.devin.ai/release-notes/2024) · from [[Releases/Devin/devin-2024-11-22-2024-11-22-acc63d9d|Devin updates — 2024-11-22]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -106,7 +108,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

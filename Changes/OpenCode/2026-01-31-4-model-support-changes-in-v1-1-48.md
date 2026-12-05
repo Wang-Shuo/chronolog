@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: f2131cc35d65feba746d87d49f7de11440dba7a00a52209141393ff59a2f42a4
+machine_hash: dd77367b61a25566c9223bc1d71e8dadb1223bf6c233b5d48d89c1649840d0d5
 product: opencode
 product_name: OpenCode
 record:
@@ -47,7 +47,8 @@ record:
   title: 4 Model Support changes in v1.1.48
   type: change
 related_changes:
-- '[[Changes/Windsurf/2026-01-30-arena-mode|Arena Mode]]'
+- '[[Changes/OpenCode/2026-01-30-desktop-free-model-layout-improvements-in-app|Desktop
+  Free model layout improvements in app]]'
 - '[[Changes/Windsurf/2026-01-30-wave-14-arena-mode|Wave 14: Arena Mode]]'
 - '[[Changes/Codex CLI/2026-01-31-10118-codex-cli-show-model-capacity-guidance-on-429-ccy-oai|♯10118
   CodexCLI Show model-capacity guidance on 429 @ccy-oai]]'
@@ -62,6 +63,8 @@ type: change
 # 4 Model Support changes in v1.1.48
 
 **OpenCode** · 2026-01-31 · [[Themes/model-support|Model Support]] · Digest · [Official source](https://opencode.ai/changelog/v1.1.48) · from [[Releases/OpenCode/opencode-2026-01-31-v1-1-48-694bafa3|v1.1.48]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -98,7 +101,7 @@ Source: https://opencode.ai/changelog/v1.1.48
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

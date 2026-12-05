@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: launch
-machine_hash: 5cf9b6dc7aa87165bda1da628e21a6deb8c74ad8c678402adcc7d8ffec5adc11
+machine_hash: f6aa83795b050395f48900f7eb55cc113cefb4580a5d55587ed7dba615505a78
 product: runway
 product_name: Runway
 record:
@@ -61,6 +61,8 @@ type: change
 # Runway Agent Skills
 
 **Runway** · 2026-07-02 · [[Themes/agent-mode|Agent Mode]] · Launch · [Official source](https://runway.com/changelog) · from [[Releases/Runway/runway-2026-07-02-2026-07-02-runway-agent-skills-6d83a438|Runway Agent Skills]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -83,7 +85,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

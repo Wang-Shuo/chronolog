@@ -1,31 +1,31 @@
 ---
 card_id: lm-studio-2025-03-27-89e2af
 date: '2025-03-27'
-description: 'LM Studio · 2025-03-27 · Memory and Personalization: 2 changes in LM
+description: 'LM Studio · 2025-03-27 · Reliability and Performance: 2 changes in LM
   Studio 0.3.14 — [Advanced GPU controls][CUDA] Improved stability of"Limit Model
-  Offload to…'
+  Offload…'
 diffusion:
-  first_in_tracked: '[[Changes/ChatGPT/2023-07-20-we-re-starting-to-roll-out-custom-instructions-giving-you-more-control-over-chat-37833c|Custom
-    instructions are rolling out in beta]]'
+  first_in_tracked: '[[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening
+    Projects is now much faster]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 616
+  lag_days: 2320
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
-  theme: memory
+  theme: reliability-performance
   tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 0756cb4d19d58c32738e31c19f5e68d0c098d8c76aa9fee7dc6b4925ac65e1fb
+machine_hash: 193e7949493779851f8927036abf82cd4861050faedc1341efa248a6d4358070
 product: lm-studio
 product_name: LM Studio
 record:
   card_id: lm-studio-2025-03-27-89e2af
   comparison: ''
   date: '2025-03-27'
-  description: 'LM Studio — LM Studio 0.3.14: 2 Memory and Personalization changes'
+  description: 'LM Studio — LM Studio 0.3.14: 2 Reliability and Performance changes'
   evidence:
   - quote: '[Advanced GPU controls][CUDA] Improved stability of"Limit Model Offload
       to Dedicated GPU memory" mode'
@@ -42,27 +42,29 @@ record:
   slug: 2-memory-and-personalization-changes-in-lm-studio-0-3-14
   source_release: lm-studio-2025-03-27-0-3-14-0a111a2d
   source_type: lmstudio_changelog
-  theme: memory
-  title: 2 Memory and Personalization changes in LM Studio 0.3.14
+  theme: reliability-performance
+  theme_resolution: semantic-boundary-review-v1
+  title: 2 Reliability and Performance changes in LM Studio 0.3.14
   type: change
 related_changes:
-- '[[Changes/OpenHands/2025-01-07-developer-mode-now-defaults-to-storing-data-on-the-filesystem-instead-of-in-memo|Developer
-  mode now defaults to storing data on the filesystem instead of in-memory…]]'
-- '[[Changes/Cursor/2025-02-19-0-46-9-memory-and-performances-fixes-composer-chat-remembers-your-last-mode-sele|0.46.9:
-  Memory and performances fixes, composer/chat remembers your last mode…]]'
-- '[[Changes/OpenHands/2025-02-24-enable-memory-condensation-from-settings-page-by-csmith49-in-https-github-com-al|Enable
-  memory condensation from settings page]]'
+- '[[Changes/Cursor/2025-03-23-faster-indexing|Faster indexing]]'
+- '[[Changes/Dify/2025-03-24-2-reliability-and-performance-changes-in-1-1-3|2 Reliability
+  and Performance changes in 1.1.3]]'
+- '[[Changes/Descript/2025-03-25-smart-transitions-and-wordless-media|Smart transitions,
+  and Wordless media]]'
 source_release: '[[Releases/LM Studio/lm-studio-2025-03-27-0-3-14-0a111a2d|lm-studio-2025-03-27-0-3-14-0a111a2d]]'
 source_type: lmstudio_changelog
-theme: memory
-title: 2 Memory and Personalization changes in LM Studio 0.3.14
+theme: reliability-performance
+title: 2 Reliability and Performance changes in LM Studio 0.3.14
 type: change
 ---
 
 <!-- chronolog:begin region="header" -->
-# 2 Memory and Personalization changes in LM Studio 0.3.14
+# 2 Reliability and Performance changes in LM Studio 0.3.14
 
-**LM Studio** · 2025-03-27 · [[Themes/memory|Memory and Personalization]] · Digest · [Official source](https://lmstudio.ai/changelog/lmstudio/lmstudio-v0.3.14) · from [[Releases/LM Studio/lm-studio-2025-03-27-0-3-14-0a111a2d|LM Studio 0.3.14]]
+**LM Studio** · 2025-03-27 · [[Themes/reliability-performance|Reliability and Performance]] · Digest · [Official source](https://lmstudio.ai/changelog/lmstudio/lmstudio-v0.3.14) · from [[Releases/LM Studio/lm-studio-2025-03-27-0-3-14-0a111a2d|LM Studio 0.3.14]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,16 +89,16 @@ Source: https://lmstudio.ai/changelog/lmstudio/lmstudio-v0.3.14
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Memory and Personalization
+## Nearby in Reliability and Performance
 
-- Earlier: 2025-02-24 · OpenHands · [[Changes/OpenHands/2025-02-24-enable-memory-condensation-from-settings-page-by-csmith49-in-https-github-com-al|Enable memory condensation from settings page]]
-- Later: 2025-03-31 · Midjourney · [[Changes/Midjourney/2025-03-31-we-re-now-in-round-3-of-the-v7-image-rating-party|We're now in ROUND 3 of the V7 image rating party]]
+- Earlier: 2025-03-25 · Descript · [[Changes/Descript/2025-03-25-smart-transitions-and-wordless-media|Smart transitions, and Wordless media]]
+- Later: 2025-04-01 · Open WebUI · [[Changes/Open WebUI/2025-04-01-3-reliability-and-performance-changes-in-v0-6-0|3 Reliability and Performance changes in v0.6.0]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-20 · ChatGPT · [[Changes/ChatGPT/2023-07-20-we-re-starting-to-roll-out-custom-instructions-giving-you-more-control-over-chat-37833c|Custom instructions are rolling out in beta]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

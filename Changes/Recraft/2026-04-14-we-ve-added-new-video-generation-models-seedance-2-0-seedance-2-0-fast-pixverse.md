@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 75d689d8cdf7facddc9ca45e97e94c10d3dcd141da12446cf65383ecc97b9383
+machine_hash: 4faef2d676867fe84e55e16a2efc555c17c731cb61c403f9221c1abca1b10e82
 product: recraft
 product_name: Recraft
 record:
@@ -72,6 +72,8 @@ type: change
 # Recraft adds new video generation models
 
 **Recraft** · 2026-04-14 · [[Themes/video-generation|Video Generation]] · [Official source](https://feedback.recraft.ai/changelog/new-video-models-seedance-20-pixverse-and-wan) · from [[Releases/Recraft/recraft-2026-04-14-69ee83a3fe8b4b7e36da10e6-46f2a885|New video models: Seedance 2.0, PixVerse, and Wan]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -96,7 +98,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-10-21 · Descript · [[Changes/Descript/2020-10-21-descript-now-supports-additional-video-editing-features-to-help-you-create-profe|Descript now supports additional video editing features to help you create…]]
+- Earliest classified record in the tracked set (unreviewed): 2020-10-21 · Descript · [[Changes/Descript/2020-10-21-descript-now-supports-additional-video-editing-features-to-help-you-create-profe|Descript now supports additional video editing features to help you create…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

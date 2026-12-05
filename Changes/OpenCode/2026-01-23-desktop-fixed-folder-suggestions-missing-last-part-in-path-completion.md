@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 487e9f1e0f43693c4aeeab2f18d1f5a68b70af5c360353a98404141249182300
+machine_hash: c7defe738f7bf9f7245bfbebb13c149c8a877557871ca6c697cfa29223c1ce95
 product: opencode
 product_name: OpenCode
 record:
@@ -57,6 +57,8 @@ type: change
 # Desktop Fixed folder suggestions missing last part in path completion
 
 **OpenCode** · 2026-01-23 · [[Themes/editor-experience|Editor Experience]] · [Official source](https://opencode.ai/changelog/v1.1.34) · from [[Releases/OpenCode/opencode-2026-01-23-v1-1-34-a2cc17c4|v1.1.34 + 1]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -84,7 +86,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

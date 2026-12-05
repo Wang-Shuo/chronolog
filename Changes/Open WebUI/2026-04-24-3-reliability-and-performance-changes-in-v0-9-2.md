@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 506b8f6416b08ba8e88c10b7f4d635a323d7bfff7f33730459eab9756a86835b
+machine_hash: e50cffa9aa72fc9c654bdaf4b371d1b36b9bb99a8fc16b06cea1edfc478e2e14
 product: open-webui
 product_name: Open WebUI
 record:
@@ -51,10 +51,10 @@ record:
   title: 3 Reliability and Performance changes in v0.9.2
   type: change
 related_changes:
-- '[[Changes/Gemini CLI/2026-04-23-2-reliability-and-performance-changes-in-v0-39-0|2
-  Reliability and Performance changes in v0.39.0]]'
 - '[[Changes/GitHub Copilot CLI/2026-04-23-improve-rendering-performance-when-displaying-large-amounts-of-text-in-the-timel|Improve
   rendering performance when displaying large amounts of text in the timeline]]'
+- '[[Changes/Ollama/2026-04-23-improved-reliability-of-the-openclaw-onboarding-flow-in-ollama-launch|Improved
+  reliability of the OpenClaw onboarding flow in ollama launch]]'
 - '[[Changes/Cline/2026-04-24-add-periodic-memory-usage-logging|add periodic memory
   usage logging]]'
 source_release: '[[Releases/Open WebUI/open-webui-2026-04-24-v0-9-2-github-313142735-f0842502|open-webui-2026-04-24-v0-9-2-github-313142735-f0842502]]'
@@ -68,6 +68,8 @@ type: change
 # 3 Reliability and Performance changes in v0.9.2
 
 **Open WebUI** · 2026-04-24 · [[Themes/reliability-performance|Reliability and Performance]] · Digest · [Official source](https://github.com/open-webui/open-webui/releases/tag/v0.9.2) · from [[Releases/Open WebUI/open-webui-2026-04-24-v0-9-2-github-313142735-f0842502|v0.9.2]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -100,13 +102,13 @@ Source: https://github.com/open-webui/open-webui/releases/tag/v0.9.2
 ## Nearby in Reliability and Performance
 
 - Earlier: 2026-04-24 · Cline · [[Changes/Cline/2026-04-24-add-periodic-memory-usage-logging|add periodic memory usage logging]]
-- Later: 2026-04-27 · Raycast · [[Changes/Raycast/2026-04-27-search-menu-bar-items-added-fuzzy-search-to-find-menu-items-faster|Search Menu Bar Items : Added fuzzy search to find menu items faster]]
+- Later: 2026-04-26 · OpenCode · [[Changes/OpenCode/2026-04-26-core-sent-an-opencode-version-user-agent-header-with-http-requests|Core Sent an opencode/version User-Agent header with HTTP requests]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

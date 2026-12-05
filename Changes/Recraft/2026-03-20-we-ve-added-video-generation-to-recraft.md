@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: c8d850a96e9114e5c163348b1ef7436e41721e75090f72e06879e5678edd3764
+machine_hash: 0d6d1608a082775a925a3b62e9151556097553cf15130a91db3167a4c5ca2b57
 product: recraft
 product_name: Recraft
 record:
@@ -66,6 +66,8 @@ type: change
 # Video generation now available
 
 **Recraft** · 2026-03-20 · [[Themes/video-generation|Video Generation]] · [Official source](https://feedback.recraft.ai/changelog/video-generation-now-available) · from [[Releases/Recraft/recraft-2026-03-20-69c56406b3454249e21e8eae-e303ff5b|Video generation now available]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -92,7 +94,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-10-21 · Descript · [[Changes/Descript/2020-10-21-descript-now-supports-additional-video-editing-features-to-help-you-create-profe|Descript now supports additional video editing features to help you create…]]
+- Earliest classified record in the tracked set (unreviewed): 2020-10-21 · Descript · [[Changes/Descript/2020-10-21-descript-now-supports-additional-video-editing-features-to-help-you-create-profe|Descript now supports additional video editing features to help you create…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

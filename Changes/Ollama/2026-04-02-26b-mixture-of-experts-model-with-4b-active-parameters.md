@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 55f6016e6e34639c52ef7c1005c71ecc34a81cf693a628fa542a056cf46a5d6f
+machine_hash: 0a3ccaef2b716d4cd2289a2c9ba298d85c7155e264150661cd8a1a32e0a88a74
 product: ollama
 product_name: Ollama
 record:
@@ -42,8 +42,8 @@ record:
   title: '**26B (Mixture of Experts model with 4B active parameters)**'
   type: change
 related_changes:
-- '[[Changes/Gemini CLI/2026-04-01-7-model-support-changes-in-v0-36-0|7 Model Support
-  changes in v0.36.0]]'
+- '[[Changes/Claude Code/2026-04-01-usage-now-hides-redundant-current-week-sonnet-only-bar-for-pro-and-enterprise-pl|/usage
+  now hides redundant "Current week (Sonnet only)" bar for Pro and Enterprise plans]]'
 - '[[Changes/GitHub Copilot CLI/2026-04-01-remove-support-for-gpt-5-1-codex-gpt-5-1-codex-mini-and-gpt-5-1-codex-max-models|Remove
   support for gpt-5.1-codex, gpt-5.1-codex-mini, and gpt-5.1-codex-max models]]'
 - '[[Changes/AnythingLLM/2026-04-02-2-model-support-changes-in-v1-12-0|2 Model Support
@@ -59,6 +59,8 @@ type: change
 # **26B (Mixture of Experts model with 4B active parameters)**
 
 **Ollama** · 2026-04-02 · [[Themes/model-support|Model Support]] · [Official source](https://github.com/ollama/ollama/releases/tag/v0.20.0) · from [[Releases/Ollama/ollama-2026-04-02-v0-20-0-github-304730147-314a4691|v0.20.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -83,7 +85,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

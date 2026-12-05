@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: expansion
-machine_hash: b19884cc737fbdd918a6df9088787007ec844f11e374a4f4703185d99e68aae9
+machine_hash: 54ae17a73257ebb1a2347170cb0579d901a87e4f4a6bb610ee5dcab129dde8f9
 product: microsoft-365-copilot
 product_name: Microsoft 365 Copilot
 record:
@@ -63,6 +63,8 @@ type: change
 # Anthropic's Claude now available in Microsoft 365 Copilot [Android, Windows, iOS…
 
 **Microsoft 365 Copilot** · 2026-06-16 · [[Themes/mobile-desktop|Mobile and Desktop]] · Expansion · [Official source](https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes#june-16-2026) · from [[Releases/Microsoft 365 Copilot/microsoft-365-copilot-2026-06-16-2026-06-16-4dd14eb5|Microsoft 365 Copilot updates — 2026-06-16]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -92,7 +94,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -1,23 +1,23 @@
 ---
 card_id: devin-2026-08-28-33003c
 date: '2026-08-28'
-description: 'Devin · 2026-08-28 · Safety and Privacy: Org admins can control who
-  can manage personal automations independently from who can manage system user automations…'
+description: 'Devin · 2026-08-28 · Enterprise and Administration: Org admins can control
+  who can manage personal automations independently from who can manage system user…'
 diffusion:
-  first_in_tracked: '[[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke
-    Application Access]]'
+  first_in_tracked: '[[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export
+    members as CSV (for Enterprise Plans) Quickly download a list of the people…]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 2222
+  lag_days: 2418
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
-  theme: safety-privacy
+  theme: enterprise-admin
   tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 67134afa1403cba5dd73c3b3743ea0ed98d1f20078954d42fd0657889d8e933b
+machine_hash: f83e5dc5e1a841e29b45cb51272cc2fad0a40264894939ff83f302831c684855
 product: devin
 product_name: Devin
 record:
@@ -42,21 +42,25 @@ record:
   slug: new-org-permission-manage-personal-automations
   source_release: devin-2026-08-28-2026-08-28-1fac4f32
   source_type: devin_changelog
-  theme: safety-privacy
-  theme_matches: []
-  theme_resolution: manual-semantic-rule-v2
+  theme: enterprise-admin
+  theme_resolution: evidence-bound-semantic-review-v1
+  theme_review:
+    rationale: Organization admins configure granular automation-management roles.
+    reviewed_on: '2026-11-10'
+    reviewer: Codex · archived-evidence semantic review
+    source_sha256: da5d5af26a2c1e85d4b4dc6e9b5e1e591f9a9637e3e1c55e85cf6c440461472a
+    theme: enterprise-admin
   title: 'New Org Permission: Manage Personal Automations'
   type: change
 related_changes:
-- '[[Changes/Lovable/2026-08-27-restrict-external-invites-to-verified-email-domains|Restrict
-  external invites to verified email domains]]'
-- '[[Changes/Qoder/2026-08-27-harness-for-complex-tasks-qoder-s-harness-keeps-planning-execution-verification|Harness
-  for complex tasks]]'
-- '[[Changes/Claude Code/2026-08-28-6-safety-and-privacy-changes-in-v2-1-251|6 Safety
-  and Privacy changes in v2.1.251]]'
+- '[[Changes/Lovable/2026-08-26-workspace-build-secrets-appear-in-your-project-s-secrets-list|Workspace
+  build secrets appear in your project''s secrets list]]'
+- '[[Changes/GitHub Copilot CLI/2026-08-27-2-enterprise-and-administration-changes-in-v1-0-81|2
+  Enterprise and Administration changes in v1.0.81]]'
+- '[[Changes/Krea/2026-08-27-workspace-usage-api|Workspace usage API]]'
 source_release: '[[Releases/Devin/devin-2026-08-28-2026-08-28-1fac4f32|devin-2026-08-28-2026-08-28-1fac4f32]]'
 source_type: devin_changelog
-theme: safety-privacy
+theme: enterprise-admin
 title: 'New Org Permission: Manage Personal Automations'
 type: change
 ---
@@ -64,7 +68,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # New Org Permission: Manage Personal Automations
 
-**Devin** · 2026-08-28 · [[Themes/safety-privacy|Safety and Privacy]] · Launch · [Official source](https://docs.devin.ai/release-notes/2026) · from [[Releases/Devin/devin-2026-08-28-2026-08-28-1fac4f32|Devin updates — 2026-08-28]]
+**Devin** · 2026-08-28 · [[Themes/enterprise-admin|Enterprise and Administration]] · Launch · [Official source](https://docs.devin.ai/release-notes/2026) · from [[Releases/Devin/devin-2026-08-28-2026-08-28-1fac4f32|Devin updates — 2026-08-28]]
+
+Theme classification reviewed: 2026-11-10 · Codex · archived-evidence semantic review. This is not a capability launch-date review.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,16 +92,16 @@ type: change
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Safety and Privacy
+## Nearby in Enterprise and Administration
 
-- Earlier: 2026-08-28 · Claude Code · [[Changes/Claude Code/2026-08-28-6-safety-and-privacy-changes-in-v2-1-251|6 Safety and Privacy changes in v2.1.251]]
-- Later: 2026-08-28 · Kimi Code · [[Changes/Kimi Code/2026-08-28-web-fix-switching-the-permission-mode-in-one-session-changing-it-for-every-sessi|web: Fix switching the permission mode in one session changing it for every session]]
+- Earlier: 2026-08-27 · Krea · [[Changes/Krea/2026-08-27-workspace-usage-api|Workspace usage API]]
+- Later: 2026-08-28 · Wispr Flow · [[Changes/Wispr Flow/2026-08-28-for-teams-enterprise-desktop|For Teams & Enterprise: (Desktop)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
+- Earliest classified record in the tracked set (unreviewed): 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

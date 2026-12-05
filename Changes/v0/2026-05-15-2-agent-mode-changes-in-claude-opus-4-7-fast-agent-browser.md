@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 63a6a719759a09dc812764ce6de9fd0deab28c49e4e1ab8428294ccc69df9954
+machine_hash: 53a6472c82bf2c7f0fe9925798c9c97839dfb759bf73b6b3c80f72f7073d37fa
 product: v0
 product_name: v0
 record:
@@ -45,9 +45,10 @@ record:
   title: 2 Agent Mode changes in Claude Opus 4.7 Fast, agent browser…
   type: change
 related_changes:
+- '[[Changes/Claude Code/2026-05-15-2-agent-mode-changes-in-v2-1-143|2 Agent Mode
+  changes in v2.1.143]]'
 - '[[Changes/OpenCode/2026-05-15-added-experimental-background-subagents-so-tasks-can-keep-running-while-you-cont|Added
   experimental background subagents so tasks can keep running while you continue…]]'
-- '[[Changes/Replit/2026-05-15-agent|Agent]]'
 - '[[Changes/Superwhisper/2026-05-15-restored-missing-questions-functionality-in-claude-agent|Restored
   missing questions functionality in Claude agent]]'
 source_release: '[[Releases/v0/v0-2026-05-15-2026-05-15-d142aa2e|v0-2026-05-15-2026-05-15-d142aa2e]]'
@@ -61,6 +62,8 @@ type: change
 # 2 Agent Mode changes in Claude Opus 4.7 Fast, agent browser…
 
 **v0** · 2026-05-15 · [[Themes/agent-mode|Agent Mode]] · Digest · [Official source](https://v0.app/changelog#2026-05-15) · from [[Releases/v0/v0-2026-05-15-2026-05-15-d142aa2e|Claude Opus 4.7 Fast, agent browser screenshots, and more]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -97,7 +100,7 @@ Source: https://v0.app/changelog#2026-05-15
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

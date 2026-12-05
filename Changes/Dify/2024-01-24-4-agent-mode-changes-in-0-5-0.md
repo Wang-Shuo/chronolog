@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 166d5bd21e7e97c96aa4569acc063e07aa9cee27fef4e87e6e624212ee2066eb
+machine_hash: 6c29aa42137de2ba2806d176ea7e8a6e4dab43281d308ae3bf368bca31cffb37
 product: dify
 product_name: Dify
 record:
@@ -56,8 +56,8 @@ record:
   title: 4 Agent Mode changes in 0.5.0
   type: change
 related_changes:
-- '[[Changes/Dify/2023-07-27-3-agent-mode-changes-in-0-3-11|3 Agent Mode changes in
-  0.3.11]]'
+- '[[Changes/Dify/2023-07-18-feat-hide-password-setting-and-invitation-link-in-cloud-version-by-jzongkvo-in-h|Feat:
+  hide password setting and invitation link in cloud version]]'
 - '[[Changes/Dify/2023-08-23-feat-optimize-error-record-in-agent-by-takatost-in-https-github-com-langgenius-d|feat:
   optimize error record in agent]]'
 - '[[Changes/Dify/2024-01-02-expanded-inference-support-xorbit-inference-now-includes-chat-mode-models-and-th|Expanded
@@ -73,6 +73,8 @@ type: change
 # 4 Agent Mode changes in 0.5.0
 
 **Dify** · 2024-01-24 · [[Themes/agent-mode|Agent Mode]] · Digest · [Official source](https://github.com/langgenius/dify/releases/tag/0.5.0) · from [[Releases/Dify/dify-2024-01-24-0-5-0-github-138266522-f37b973b|v0.5.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -110,7 +112,7 @@ Source: https://github.com/langgenius/dify/releases/tag/0.5.0
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

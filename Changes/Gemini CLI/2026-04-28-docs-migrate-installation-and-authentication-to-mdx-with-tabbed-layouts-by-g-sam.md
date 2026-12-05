@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 5b172dc2919d675f2de67bc1ab8abdddd768096fcc4b7a82234e88a872191a3f
+machine_hash: ef24f66096e4d8655d3b13b74370b01da9cdbeef5f011ac2585881a672579670
 product: gemini-cli
 product_name: Gemini CLI
 record:
@@ -43,8 +43,8 @@ record:
   title: 'docs: migrate installation and authentication to mdx with tabbed layouts'
   type: change
 related_changes:
-- '[[Changes/Open WebUI/2026-04-24-3-account-and-access-changes-in-v0-9-2|3 Account
-  and Access changes in v0.9.2]]'
+- '[[Changes/Wispr Flow/2026-04-24-reliability-improvements-desktop|Reliability improvements
+  (Desktop)]]'
 - '[[Changes/Raycast/2026-04-27-ai-models-are-now-refreshed-after-sign-in|AI: Models
   are now refreshed after sign-in]]'
 - '[[Changes/Claude Code/2026-04-28-clarified-the-mcp-message-shown-when-an-mcp-server-is-still-unauthorized-after-t|Clarified
@@ -60,6 +60,8 @@ type: change
 # docs: migrate installation and authentication to mdx with tabbed layouts
 
 **Gemini CLI** · 2026-04-28 · [[Themes/account-access|Account and Access]] · [Official source](https://github.com/google-gemini/gemini-cli/releases/tag/v0.40.0) · from [[Releases/Gemini CLI/gemini-cli-2026-04-28-v0-40-0-github-314816403-89c506a5|Release v0.40.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -91,7 +93,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

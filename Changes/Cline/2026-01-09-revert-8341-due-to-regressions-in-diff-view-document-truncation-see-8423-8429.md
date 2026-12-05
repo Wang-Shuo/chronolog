@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 72e29851cad7e8023a791f22b7dda483214def69d4265750d447101ea0ce48a1
+machine_hash: 0bd693f54e4521b288bfa57f536c16c1949789aa17d5001c42117665dda56afd
 product: cline
 product_name: Cline
 record:
@@ -45,10 +45,9 @@ record:
     #8429)'
   type: change
 related_changes:
+- '[[Changes/ElevenLabs/2025-12-15-new-endpoints|New Endpoints]]'
 - '[[Changes/Open WebUI/2025-12-21-6-files-and-data-changes-in-v0-6-42|6 Files and
   Data changes in v0.6.42]]'
-- '[[Changes/Z.ai API/2025-12-22-the-update-brings-open-source-sota-performance-on-major-coding-and-reasoning-ben|The
-  update brings open-source SOTA performance on major coding and reasoning…]]'
 - '[[Changes/Dify/2025-12-25-add-file-upload-enabled-check-and-new-i18n-message-by-halogen22-in-https-github|Add
   file upload enabled check and new i18n message]]'
 source_release: '[[Releases/Cline/cline-2026-01-09-v3-48-0-github-275594973-5b3ea2b9|cline-2026-01-09-v3-48-0-github-275594973-5b3ea2b9]]'
@@ -63,6 +62,8 @@ type: change
 # Revert #8341 due to regressions in diff view/document truncation (see #8423, #8429)
 
 **Cline** · 2026-01-09 · [[Themes/file-data|Files and Data]] · [Official source](https://github.com/cline/cline/releases/tag/v3.48.0) · from [[Releases/Cline/cline-2026-01-09-v3-48-0-github-275594973-5b3ea2b9|v3.48.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -89,7 +90,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-in-document-export-there-s-a-field-where-the-user-can-add-the-number-of-seconds|Timecode offset]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-in-document-export-there-s-a-field-where-the-user-can-add-the-number-of-seconds|Timecode offset]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

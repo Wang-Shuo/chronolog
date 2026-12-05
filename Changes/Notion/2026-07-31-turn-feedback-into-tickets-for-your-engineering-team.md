@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 7927ccb1854b41d415079fd6342ede35ccf3951b6d8145f0d893b06b5ce16e8b
+machine_hash: bb69b2bae09e1070a0feadd67bddb4fb496d2233f7ea32e10b857cadbcbe0fe8
 product: notion
 product_name: Notion
 record:
@@ -57,6 +57,8 @@ type: change
 # Turn feedback into tickets for your engineering team
 
 **Notion** · 2026-07-31 · [[Themes/collaboration|Collaboration]] · [Official source](https://www.notion.com/releases/2026-07-31) · from [[Releases/Notion/notion-2026-07-31-https-www-notion-com-releases-2026-07-31-964f451d|AI Meeting Notes can now trigger Custom Agents]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -81,7 +83,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
+- Earliest classified record in the tracked set (unreviewed): 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

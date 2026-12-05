@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: df947a28455156d0cf0a0618f7ec0ca0763cc97a7e3c510fab92d4c0be884134
+machine_hash: 6b4658c9c925518081552e9cdd06ef5c831a24bfd48f476ddf7d2ba0baf02e8f
 product: codex-cli
 product_name: Codex CLI
 record:
@@ -47,10 +47,11 @@ record:
   title: 4 Mobile and Desktop changes in rust-v0.66.0
   type: change
 related_changes:
+- '[[Changes/Codex CLI/2025-12-02-execution-gains-an-experimental-exp-model-unified-exec-pruning-to-limit-session|Execution
+  gains an experimental “exp” model, unified exec pruning to limit session…]]'
 - '[[Changes/Raycast/2025-12-05-misc-glassified-toast-message-to-match-ios-26|Misc:
   Glassified toast message to match iOS 26]]'
 - '[[Changes/ElevenLabs/2025-12-08-android-sdk|Android SDK]]'
-- '[[Changes/ElevenLabs/2025-12-08-ios-sdk|iOS SDK]]'
 source_release: '[[Releases/Codex CLI/codex-cli-2025-12-09-rust-v0-66-0-github-268559734-698ec8f9|codex-cli-2025-12-09-rust-v0-66-0-github-268559734-698ec8f9]]'
 source_type: github_releases
 theme: mobile-desktop
@@ -62,6 +63,8 @@ type: change
 # 4 Mobile and Desktop changes in rust-v0.66.0
 
 **Codex CLI** · 2025-12-09 · [[Themes/mobile-desktop|Mobile and Desktop]] · Digest · [Official source](https://github.com/openai/codex/releases/tag/rust-v0.66.0) · from [[Releases/Codex CLI/codex-cli-2025-12-09-rust-v0-66-0-github-268559734-698ec8f9|0.66.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -97,14 +100,14 @@ Source: https://github.com/openai/codex/releases/tag/rust-v0.66.0
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Mobile and Desktop
 
-- Earlier: 2025-12-08 · ElevenLabs · [[Changes/ElevenLabs/2025-12-08-ios-sdk|iOS SDK]]
+- Earlier: 2025-12-08 · ElevenLabs · [[Changes/ElevenLabs/2025-12-08-android-sdk|Android SDK]]
 - Later: 2025-12-10 · Lovable · [[Changes/Lovable/2025-12-10-chat-suggestions-on-mobile|Chat suggestions on mobile]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 769dcc2ad4e938217be196bce5d1c024c40b0007eed2c08027739f9df3907c48
+machine_hash: 2935a7729ec767171c31a6f83826f495db993075b5e85d26bfbe48f723da746d
 product: midjourney
 product_name: Midjourney
 record:
@@ -78,6 +78,8 @@ type: change
 # CREATE FEED
 
 **Midjourney** · 2026-09-24 · [[Themes/image-generation|Image Generation]] · Launch · [Official source](https://updates.midjourney.com/alpha-changelog-9-23-26/) · from [[Releases/Midjourney/midjourney-2026-09-24-https-updates-midjourney-com-alpha-changelog-9-23-26-13be90be|Alpha Changelog - 9/23/26]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -108,7 +110,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-06-26 · Descript · [[Changes/Descript/2023-06-26-text-to-image-generation|Text-to-image generation]]
+- Earliest classified record in the tracked set (unreviewed): 2023-06-26 · Descript · [[Changes/Descript/2023-06-26-text-to-image-generation|Text-to-image generation]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

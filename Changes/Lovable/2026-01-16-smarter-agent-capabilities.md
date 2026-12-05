@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: launch
-machine_hash: b8535002652bfe0de68bb4127132a58e3e6f59713572dfaf0bd4565c96ae2415
+machine_hash: 2a03d67fbe32059a452ade890638b41945be06996c2d36270b826259ca62b21a
 product: lovable
 product_name: Lovable
 record:
@@ -55,6 +55,13 @@ record:
   source_release: lovable-2026-01-16-2026-01-16-d287c407
   source_type: lovable_changelog
   theme: agent-mode
+  theme_review:
+    rationale: The feature expands the agent execution toolkit across generation,
+      cleanup and testing.
+    reviewed_on: '2026-11-10'
+    reviewer: Codex · archived-evidence semantic review
+    source_sha256: 35d773f1974a4c7a92accef8ea80945eb35623942916bdc2ec941dc836cbe582
+    theme: agent-mode
   title: Smarter agent capabilities
   type: change
 related_changes:
@@ -75,6 +82,8 @@ type: change
 # Smarter agent capabilities
 
 **Lovable** · 2026-01-16 · [[Themes/agent-mode|Agent Mode]] · Launch · [Official source](https://docs.lovable.dev/changelog) · from [[Releases/Lovable/lovable-2026-01-16-2026-01-16-d287c407|Lovable updates — 2026-01-16]]
+
+Theme classification reviewed: 2026-11-10 · Codex · archived-evidence semantic review. This is not a capability launch-date review.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -116,13 +125,13 @@ type: change
 ## Nearby in Agent Mode
 
 - Earlier: 2026-01-16 · GitHub Copilot CLI · [[Changes/GitHub Copilot CLI/2026-01-16-2-agent-mode-changes-in-v0-0-384|2 Agent Mode changes in v0.0.384]]
-- Later: 2026-01-16 · OpenCode · [[Changes/OpenCode/2026-01-16-3-agent-mode-changes-in-v1-1-24|3 Agent Mode changes in v1.1.24]]
+- Later: 2026-01-16 · Replit · [[Changes/Replit/2026-01-16-redesigned-tool-calls-ui-in-agent-chat|Redesigned tool calls UI in Agent chat]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

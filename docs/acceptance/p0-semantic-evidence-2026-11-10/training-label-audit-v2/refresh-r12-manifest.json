@@ -1,0 +1,545 @@
+{
+  "run_id": "p0-refresh-20261111-r12-training-review",
+  "started_at": "2026-11-11T06:06:32Z",
+  "today": "2026-11-10",
+  "timezone": "Asia/Shanghai",
+  "status": "published",
+  "reconcile": false,
+  "recovered_run": null,
+  "sources": [
+    {
+      "product": "suno",
+      "status": "success",
+      "count": 0,
+      "complete": false,
+      "coverage": "no-change",
+      "observed": false,
+      "collected_at": "2026-11-11T06:06:38Z"
+    },
+    {
+      "product": "runway",
+      "status": "success",
+      "count": 0,
+      "complete": false,
+      "coverage": "no-change",
+      "observed": false,
+      "collected_at": "2026-11-11T06:06:38Z"
+    },
+    {
+      "product": "midjourney",
+      "status": "success",
+      "count": 0,
+      "complete": false,
+      "coverage": "no-change",
+      "observed": false,
+      "collected_at": "2026-11-11T06:06:38Z"
+    },
+    {
+      "product": "gamma",
+      "status": "success",
+      "count": 0,
+      "complete": false,
+      "coverage": "no-change",
+      "observed": false,
+      "collected_at": "2026-11-11T06:06:38Z"
+    },
+    {
+      "product": "granola",
+      "status": "success",
+      "count": 0,
+      "complete": false,
+      "coverage": "no-change",
+      "observed": false,
+      "collected_at": "2026-11-11T06:06:38Z"
+    },
+    {
+      "product": "google-antigravity",
+      "status": "success",
+      "count": 0,
+      "complete": false,
+      "coverage": "no-change",
+      "observed": false,
+      "collected_at": "2026-11-11T06:06:38Z"
+    },
+    {
+      "product": "manus",
+      "status": "success",
+      "count": 0,
+      "complete": false,
+      "coverage": "no-change",
+      "observed": false,
+      "collected_at": "2026-11-11T06:06:38Z"
+    },
+    {
+      "product": "openclaw",
+      "status": "success",
+      "count": 0,
+      "complete": false,
+      "coverage": "no-change",
+      "observed": false,
+      "collected_at": "2026-11-11T06:06:38Z"
+    },
+    {
+      "product": "opencode",
+      "status": "success",
+      "count": 0,
+      "complete": false,
+      "coverage": "no-change",
+      "observed": false,
+      "collected_at": "2026-11-11T06:06:38Z"
+    },
+    {
+      "product": "chatgpt",
+      "status": "success",
+      "count": 0,
+      "complete": false,
+      "coverage": "no-change",
+      "observed": false,
+      "collected_at": "2026-11-11T06:06:38Z"
+    },
+    {
+      "product": "claude-code",
+      "status": "success",
+      "count": 0,
+      "complete": false,
+      "coverage": "no-change",
+      "observed": false,
+      "collected_at": "2026-11-11T06:06:38Z"
+    },
+    {
+      "product": "cursor",
+      "status": "success",
+      "count": 0,
+      "complete": false,
+      "coverage": "no-change",
+      "observed": false,
+      "collected_at": "2026-11-11T06:06:38Z"
+    },
+    {
+      "product": "aider",
+      "status": "success",
+      "count": 0,
+      "complete": false,
+      "coverage": "no-change",
+      "observed": false,
+      "collected_at": "2026-11-11T06:06:38Z"
+    },
+    {
+      "product": "openhands",
+      "status": "success",
+      "count": 0,
+      "complete": false,
+      "coverage": "no-change",
+      "observed": false,
+      "collected_at": "2026-11-11T06:06:38Z"
+    },
+    {
+      "product": "codex-cli",
+      "status": "success",
+      "count": 0,
+      "complete": false,
+      "coverage": "no-change",
+      "observed": false,
+      "collected_at": "2026-11-11T06:06:38Z"
+    },
+    {
+      "product": "gemini-cli",
+      "status": "success",
+      "count": 0,
+      "complete": false,
+      "coverage": "no-change",
+      "observed": false,
+      "collected_at": "2026-11-11T06:06:38Z"
+    },
+    {
+      "product": "github-copilot-cli",
+      "status": "success",
+      "count": 0,
+      "complete": false,
+      "coverage": "no-change",
+      "observed": false,
+      "collected_at": "2026-11-11T06:06:38Z"
+    },
+    {
+      "product": "cline",
+      "status": "success",
+      "count": 0,
+      "complete": false,
+      "coverage": "no-change",
+      "observed": false,
+      "collected_at": "2026-11-11T06:06:38Z"
+    },
+    {
+      "product": "windsurf",
+      "status": "success",
+      "count": 0,
+      "complete": false,
+      "coverage": "no-change",
+      "observed": false,
+      "collected_at": "2026-11-11T06:06:38Z"
+    },
+    {
+      "product": "claude",
+      "status": "success",
+      "count": 0,
+      "complete": false,
+      "coverage": "no-change",
+      "observed": false,
+      "collected_at": "2026-11-11T06:06:38Z"
+    },
+    {
+      "product": "gemini",
+      "status": "success",
+      "count": 0,
+      "complete": false,
+      "coverage": "no-change",
+      "observed": false,
+      "collected_at": "2026-11-11T06:06:38Z"
+    },
+    {
+      "product": "deepseek-api",
+      "status": "success",
+      "count": 0,
+      "complete": false,
+      "coverage": "no-change",
+      "observed": false,
+      "collected_at": "2026-11-11T06:06:38Z"
+    },
+    {
+      "product": "elevenlabs",
+      "status": "success",
+      "count": 0,
+      "complete": false,
+      "coverage": "no-change",
+      "observed": false,
+      "collected_at": "2026-11-11T06:06:38Z"
+    },
+    {
+      "product": "lovable",
+      "status": "success",
+      "count": 0,
+      "complete": false,
+      "coverage": "no-change",
+      "observed": false,
+      "collected_at": "2026-11-11T06:06:38Z"
+    },
+    {
+      "product": "v0",
+      "status": "success",
+      "count": 0,
+      "complete": false,
+      "coverage": "no-change",
+      "observed": false,
+      "collected_at": "2026-11-11T06:06:38Z"
+    },
+    {
+      "product": "replit",
+      "status": "success",
+      "count": 0,
+      "complete": false,
+      "coverage": "no-change",
+      "observed": false,
+      "collected_at": "2026-11-11T06:06:38Z"
+    },
+    {
+      "product": "ollama",
+      "status": "success",
+      "count": 0,
+      "complete": false,
+      "coverage": "no-change",
+      "observed": false,
+      "collected_at": "2026-11-11T06:06:38Z"
+    },
+    {
+      "product": "dify",
+      "status": "success",
+      "count": 0,
+      "complete": false,
+      "coverage": "no-change",
+      "observed": false,
+      "collected_at": "2026-11-11T06:06:38Z"
+    },
+    {
+      "product": "open-webui",
+      "status": "success",
+      "count": 0,
+      "complete": false,
+      "coverage": "no-change",
+      "observed": false,
+      "collected_at": "2026-11-11T06:06:38Z"
+    },
+    {
+      "product": "descript",
+      "status": "success",
+      "count": 0,
+      "complete": false,
+      "coverage": "no-change",
+      "observed": false,
+      "collected_at": "2026-11-11T06:06:38Z"
+    },
+    {
+      "product": "heygen",
+      "status": "success",
+      "count": 0,
+      "complete": false,
+      "coverage": "no-change",
+      "observed": false,
+      "collected_at": "2026-11-11T06:06:38Z"
+    },
+    {
+      "product": "synthesia",
+      "status": "success",
+      "count": 0,
+      "complete": false,
+      "coverage": "no-change",
+      "observed": false,
+      "collected_at": "2026-11-11T06:06:38Z"
+    },
+    {
+      "product": "qoder",
+      "status": "success",
+      "count": 0,
+      "complete": false,
+      "coverage": "no-change",
+      "observed": false,
+      "collected_at": "2026-11-11T06:06:38Z"
+    },
+    {
+      "product": "kimi-code",
+      "status": "success",
+      "count": 0,
+      "complete": false,
+      "coverage": "no-change",
+      "observed": false,
+      "collected_at": "2026-11-11T06:06:38Z"
+    },
+    {
+      "product": "microsoft-365-copilot",
+      "status": "success",
+      "count": 0,
+      "complete": false,
+      "coverage": "no-change",
+      "observed": false,
+      "collected_at": "2026-11-11T06:06:38Z"
+    },
+    {
+      "product": "notion",
+      "status": "success",
+      "count": 0,
+      "complete": false,
+      "coverage": "no-change",
+      "observed": false,
+      "collected_at": "2026-11-11T06:06:38Z"
+    },
+    {
+      "product": "zai-api",
+      "status": "success",
+      "count": 0,
+      "complete": false,
+      "coverage": "no-change",
+      "observed": false,
+      "collected_at": "2026-11-11T06:06:38Z"
+    },
+    {
+      "product": "krea",
+      "status": "success",
+      "count": 0,
+      "complete": false,
+      "coverage": "no-change",
+      "observed": false,
+      "collected_at": "2026-11-11T06:06:38Z"
+    },
+    {
+      "product": "recraft",
+      "status": "success",
+      "count": 0,
+      "complete": false,
+      "coverage": "no-change",
+      "observed": false,
+      "collected_at": "2026-11-11T06:06:38Z"
+    },
+    {
+      "product": "raycast",
+      "status": "success",
+      "count": 0,
+      "complete": false,
+      "coverage": "no-change",
+      "observed": false,
+      "collected_at": "2026-11-11T06:06:38Z"
+    },
+    {
+      "product": "devin",
+      "status": "success",
+      "count": 0,
+      "complete": false,
+      "coverage": "no-change",
+      "observed": false,
+      "collected_at": "2026-11-11T06:06:38Z"
+    },
+    {
+      "product": "lm-studio",
+      "status": "success",
+      "count": 0,
+      "complete": false,
+      "coverage": "no-change",
+      "observed": false,
+      "collected_at": "2026-11-11T06:06:38Z"
+    },
+    {
+      "product": "anythingllm",
+      "status": "success",
+      "count": 0,
+      "complete": false,
+      "coverage": "no-change",
+      "observed": false,
+      "collected_at": "2026-11-11T06:06:38Z"
+    },
+    {
+      "product": "superwhisper",
+      "status": "success",
+      "count": 0,
+      "complete": false,
+      "coverage": "no-change",
+      "observed": false,
+      "collected_at": "2026-11-11T06:06:38Z"
+    },
+    {
+      "product": "wispr-flow",
+      "status": "success",
+      "count": 0,
+      "complete": false,
+      "coverage": "no-change",
+      "observed": false,
+      "collected_at": "2026-11-11T06:06:38Z"
+    }
+  ],
+  "input_kind": "archive-refresh",
+  "mode": "incremental",
+  "collection_errors": [],
+  "phase": "complete",
+  "round1": {
+    "passed": 0,
+    "pending_theme_review": 0,
+    "failed": 0
+  },
+  "reviewed_theme_cards": 419,
+  "semantic_changes": [
+    {
+      "card_id": "synthesia-2023-04-19-5cb493",
+      "from": "voice",
+      "to": "editor-experience",
+      "reason": "evidence-bound editorial decision"
+    },
+    {
+      "card_id": "lovable-2025-01-28-4233ca",
+      "from": "account-access",
+      "to": "artifact-creation",
+      "reason": "evidence-bound editorial decision"
+    },
+    {
+      "card_id": "windsurf-2025-04-02-d47ae3",
+      "from": "apps-integrations",
+      "to": "uncategorized",
+      "reason": "evidence-bound editorial decision"
+    },
+    {
+      "card_id": "granola-2025-09-17-b15762",
+      "from": "collaboration",
+      "to": "interface-experience",
+      "reason": "evidence-bound editorial decision"
+    },
+    {
+      "card_id": "gamma-2025-11-03-7b92f1",
+      "from": "image-generation",
+      "to": "file-data",
+      "reason": "evidence-bound editorial decision"
+    },
+    {
+      "card_id": "raycast-2026-05-20-031f4b",
+      "from": "safety-privacy",
+      "to": "interface-experience",
+      "reason": "evidence-bound editorial decision"
+    },
+    {
+      "card_id": "runway-2026-06-29-cb03db",
+      "from": "music-generation",
+      "to": "model-support",
+      "reason": "evidence-bound editorial decision"
+    },
+    {
+      "card_id": "lovable-2026-07-09-8c39f2",
+      "from": "account-access",
+      "to": "enterprise-admin",
+      "reason": "evidence-bound editorial decision"
+    },
+    {
+      "card_id": "google-antigravity-2026-08-07-a5c81a",
+      "from": "reliability-performance",
+      "to": "uncategorized",
+      "reason": "evidence-bound editorial decision"
+    },
+    {
+      "card_id": "gamma-2026-10-26-ee0e9b",
+      "from": "presentation-creation",
+      "to": "file-data",
+      "reason": "evidence-bound editorial decision"
+    }
+  ],
+  "requested_products": [
+    "aider",
+    "anythingllm",
+    "chatgpt",
+    "claude",
+    "claude-code",
+    "cline",
+    "codex-cli",
+    "cursor",
+    "deepseek-api",
+    "descript",
+    "devin",
+    "dify",
+    "elevenlabs",
+    "gamma",
+    "gemini",
+    "gemini-cli",
+    "github-copilot-cli",
+    "google-antigravity",
+    "granola",
+    "heygen",
+    "kimi-code",
+    "krea",
+    "lm-studio",
+    "lovable",
+    "manus",
+    "microsoft-365-copilot",
+    "midjourney",
+    "notion",
+    "ollama",
+    "open-webui",
+    "openclaw",
+    "opencode",
+    "openhands",
+    "qoder",
+    "raycast",
+    "recraft",
+    "replit",
+    "runway",
+    "suno",
+    "superwhisper",
+    "synthesia",
+    "v0",
+    "windsurf",
+    "wispr-flow",
+    "zai-api"
+  ],
+  "retained_products": [],
+  "collection_health": "healthy",
+  "reconcile_products": [],
+  "merged_releases": 6008,
+  "merged_cards": 21587,
+  "pending_theme_review": 2834,
+  "editorial_warnings": [],
+  "writer_migration_pending": 0,
+  "changed_files": 155,
+  "completed_at": "2026-11-11T06:11:12Z"
+}

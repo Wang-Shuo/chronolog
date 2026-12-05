@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 3ebdacec150610dfa18b2d46779a4d4cc470e6086d0760ceb77d009469d77b70
+machine_hash: 5269d7726e3ab0996654ea74d7f5fa60ec00f24948bc586f10957949fc39f07d
 product: raycast
 product_name: Raycast
 record:
@@ -61,6 +61,8 @@ type: change
 # 2 Voice and Audio changes in Raycast macos 0.65
 
 **Raycast** · 2026-06-18 · [[Themes/voice|Voice and Audio]] · Digest · [Official source](https://www.raycast.com/changelog/macos/0-65) · from [[Releases/Raycast/raycast-2026-06-18-macos-0-65-41c69c73|Raycast macos 0.65]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -79,7 +81,7 @@ Source: https://www.raycast.com/changelog/macos/0-65
 - [[Changes/Raycast/2026-06-18-2-interface-experience-changes-in-raycast-macos-0-65|2 Interface Experience changes in Raycast macos 0.65]] · Interface Experience
 - [[Changes/Raycast/2026-06-18-apple-shortcuts-fixed-missing-apple-shortcuts-and-improve-fallback-when-shortcut|Apple Shortcuts : Fixed missing Apple Shortcuts and improve fallback when Shortcuts…]] · Safety and Privacy
 - [[Changes/Raycast/2026-06-18-introducing-in-place-behavior-for-custom-commands-in-raycast-choose-whether-to-o|Introducing in-place behavior for custom commands in Raycast]] · Reliability and Performance
-- [[Changes/Raycast/2026-06-18-root-search-improved-search-latency-when-contacts-are-included-in-root-search|Root Search : Improved search latency when Contacts are included in root search]] · Reliability and Performance
+- [[Changes/Raycast/2026-06-18-root-search-improved-search-latency-when-contacts-are-included-in-root-search|Root Search : Improved search latency when Contacts are included in root search]] · Interface Experience
 - [[Changes/Raycast/2026-06-18-ai-browser-extension-improvements-for-fetching-the-currently-active-tab-b8506d|AI : Browser extension improvements for fetching the currently active tab]] · Editor Experience
 - [[Changes/Raycast/2026-06-18-ai-all-ai-modes-now-show-their-details-in-model-switchers-and-models-not-availab|AI : All AI Modes now show their details in model switchers and models not available…]] · Model Support
 - [[Changes/Raycast/2026-06-18-16-other-changes-in-raycast-macos-0-65|16 other changes in Raycast macos 0.65]] · Other changes
@@ -95,7 +97,7 @@ Source: https://www.raycast.com/changelog/macos/0-65
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

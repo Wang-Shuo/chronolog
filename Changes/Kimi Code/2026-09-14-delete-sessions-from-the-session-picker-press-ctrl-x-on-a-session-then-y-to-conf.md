@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: cf84fac57cc4c5e5f6a7d10fefe32f2b69d8448f4035308e72ddcaf5db0d2333
+machine_hash: e0f40db3115a60bb150a0aa9a4760e2cc76f82e33076dd4af2e67a638a32ead7
 product: kimi-code
 product_name: Kimi Code
 record:
@@ -43,10 +43,10 @@ record:
     y to confirm'
   type: change
 related_changes:
-- '[[Changes/Raycast/2026-09-11-2-interface-experience-changes-in-raycast-windows-2-3|2
-  Interface Experience changes in Raycast windows 2.3]]'
 - '[[Changes/Raycast/2026-09-11-2-interface-experience-changes-in-raycast-macos-2-3|2
   Interface Experience changes in Raycast macos 2.3]]'
+- '[[Changes/Qoder/2026-09-12-creative-achievements-your-profile-now-includes-credits-and-activity-stats-along|Creative
+  achievements: Your profile now includes Credits and activity stats, along…]]'
 - '[[Changes/Claude Code/2026-09-14-3-interface-experience-changes-in-v2-1-271|3 Interface
   Experience changes in v2.1.271]]'
 source_release: '[[Releases/Kimi Code/kimi-code-2026-09-14-0-43-0-90f39217|kimi-code-2026-09-14-0-43-0-90f39217]]'
@@ -61,6 +61,8 @@ type: change
 # Delete sessions from the session picker: press Ctrl+X on a session, then y to confirm
 
 **Kimi Code** · 2026-09-14 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://github.com/MoonshotAI/kimi-code/blob/main/docs/en/release-notes/changelog.md) · from [[Releases/Kimi Code/kimi-code-2026-09-14-0-43-0-90f39217|Kimi Code 0.43.0 (2026-09-14)]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -81,13 +83,13 @@ type: change
 ## Nearby in Interface Experience
 
 - Earlier: 2026-09-14 · Claude Code · [[Changes/Claude Code/2026-09-14-3-interface-experience-changes-in-v2-1-271|3 Interface Experience changes in v2.1.271]]
-- Later: 2026-09-14 · Raycast · [[Changes/Raycast/2026-09-14-macos-golden-gate-is-out-bringing-many-user-interface-changes-while-there-are-no|macOS Golden Gate is out, bringing many user interface changes]]
+- Later: 2026-09-14 · Raycast · [[Changes/Raycast/2026-09-14-system-new-toggle-airplane-mode-command-to-switch-airplane-mode-on-and-off-strai|System : New Toggle Airplane Mode command to switch airplane mode on and off…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

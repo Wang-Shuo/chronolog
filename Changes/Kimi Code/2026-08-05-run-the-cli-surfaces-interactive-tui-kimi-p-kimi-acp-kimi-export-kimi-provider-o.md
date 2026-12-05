@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: change
-machine_hash: 0e22df4b43a395a6f7addad7309ee403281442da24ed0aa184b15da7fcf4250b
+machine_hash: 678dd7d2b0390ce5dae6eab3af47c110cf12a431c468071f099f4cea67159e18
 product: kimi-code
 product_name: Kimi Code
 record:
@@ -47,9 +47,8 @@ record:
   title: Run the CLI surfaces…
   type: change
 related_changes:
+- '[[Changes/ElevenLabs/2026-08-03-elevenagents|ElevenAgents]]'
 - '[[Changes/ElevenLabs/2026-08-03-packages|Packages]]'
-- '[[Changes/GitHub Copilot CLI/2026-08-03-a-run-whose-prompt-is-piped-over-stdin-now-treats-its-sessionend-hook-the-same-w|A
-  run whose prompt is piped over stdin now treats its sessionEnd hook the same way…]]'
 - '[[Changes/OpenHands/2026-08-03-3-agent-mode-changes-in-v1-9-0|3 Agent Mode changes
   in v1.9.0]]'
 source_release: '[[Releases/Kimi Code/kimi-code-2026-08-05-0-33-0-9d984292|kimi-code-2026-08-05-0-33-0-9d984292]]'
@@ -63,6 +62,8 @@ type: change
 # Run the CLI surfaces…
 
 **Kimi Code** · 2026-08-05 · [[Themes/agent-mode|Agent Mode]] · [Official source](https://github.com/MoonshotAI/kimi-code/blob/main/docs/en/release-notes/changelog.md) · from [[Releases/Kimi Code/kimi-code-2026-08-05-0-33-0-9d984292|Kimi Code 0.33.0 (2026-08-05)]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -90,7 +91,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

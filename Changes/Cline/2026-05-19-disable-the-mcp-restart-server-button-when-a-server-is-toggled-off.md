@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: fc4190f63339825b1b26106310f4b2ed5c591b0b8254d169b60b2f8e10637e49
+machine_hash: 332741928f7f1ee1b6be2859a284eee70b0aaab3c6bf8c1e5a756cfc7c500c48
 product: cline
 product_name: Cline
 record:
@@ -58,6 +58,8 @@ type: change
 # Disable the MCP "Restart Server" button when a server is toggled off
 
 **Cline** · 2026-05-19 · [[Themes/apps-integrations|Apps and Integrations]] · [Official source](https://github.com/cline/cline/releases/tag/v3.84.0) · from [[Releases/Cline/cline-2026-05-19-v3-84-0-github-325191933-76f45c64|v3.84.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -83,7 +85,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

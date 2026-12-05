@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: launch
-machine_hash: 74745d14898d61e2ccd4b47193c82bc629d2f4016c306bffede3703ea25b1ab0
+machine_hash: 76dbd784f8f857ce85d831a8bd04a9c127a19e9d5806ad63aca60a9b5951bb4f
 product: replit
 product_name: Replit
 record:
@@ -61,6 +61,8 @@ type: change
 # Database notifications
 
 **Replit** · 2024-12-20 · [[Themes/agent-mode|Agent Mode]] · Launch · [Official source](https://docs.replit.com/updates/2024/12/20/changelog) · from [[Releases/Replit/replit-2024-12-20-2024-12-20-d175030c|Replit updates — 2024-12-20]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -88,7 +90,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 0e1c1a54f662dbe5a87e24c7c00b925c6179d2b850b0acdf0ec1fd7d397a7553
+machine_hash: 4124b5daabe1f3847077d56137548430de7040feaffaaed964b6f62dc91d4a54
 product: opencode
 product_name: OpenCode
 record:
@@ -46,7 +46,8 @@ record:
   title: 4 Mobile and Desktop changes in v1.0.170
   type: change
 related_changes:
-- '[[Changes/ElevenLabs/2025-12-15-android-sdk|Android SDK]]'
+- '[[Changes/Codex CLI/2025-12-13-2-mobile-and-desktop-changes-in-rust-v0-72-0|2 Mobile
+  and Desktop changes in rust-v0.72.0]]'
 - '[[Changes/Codex CLI/2025-12-18-8084-chore-ci-drop-homebrew-origin-main-workaround-for-macos-runners|♯8084
   chore(ci): drop Homebrew origin/main workaround for macOS runners]]'
 - '[[Changes/Codex CLI/2025-12-19-4-mobile-and-desktop-changes-in-rust-v0-76-0|4 Mobile
@@ -62,6 +63,8 @@ type: change
 # 4 Mobile and Desktop changes in v1.0.170
 
 **OpenCode** · 2025-12-19 · [[Themes/mobile-desktop|Mobile and Desktop]] · Digest · [Official source](https://opencode.ai/changelog/v1.0.170) · from [[Releases/OpenCode/opencode-2025-12-19-v1-0-170-0dd16a5f|v1.0.170]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -95,7 +98,7 @@ Source: https://opencode.ai/changelog/v1.0.170
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

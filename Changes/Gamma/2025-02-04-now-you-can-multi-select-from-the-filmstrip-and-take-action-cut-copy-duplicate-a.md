@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: d0bd05b33a91d3cbce5417143a4031bdc2fbd434b244dad1d1803711564626f4
+machine_hash: b32b10efc7939ef776ce9a064f57fc9ebe730fa542bdc2614787d23410aaad66
 product: gamma
 product_name: Gamma
 record:
@@ -59,6 +59,8 @@ type: change
 # Updated Filmstrip Experience
 
 **Gamma** · 2025-02-04 · [[Themes/reliability-performance|Reliability and Performance]] · [Official source](https://ideas.gamma.app/changelog/updated-filmstrip-experience) · from [[Releases/Gamma/gamma-2025-02-04-67a28d02934c6b693068dc12-c125d2ec|Updated Filmstrip Experience]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -81,7 +83,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

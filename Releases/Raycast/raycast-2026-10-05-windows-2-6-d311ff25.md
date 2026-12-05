@@ -3,7 +3,7 @@ changes_count: 10
 date: '2026-10-05'
 description: 'Raycast release Raycast windows 2.6 on 2026-10-05: 10 tracked changes
   across Reliability and Performance, Apps and Integrations, Developer Workflow, Interface…'
-machine_hash: b9d32379ec406c9fc1c4a667ba7ed7549f39c602068a1ff54ea2022ab02e5088
+machine_hash: 8b65efc0cfdf79830bb4cefd2e8424cca16ed97b6da071773a49ce0ee4e7d799
 product: raycast
 product_name: Raycast
 record:
@@ -55,6 +55,6 @@ Tracked 10 cards from 47 candidate lines.
 - [[Changes/Raycast/2026-10-05-2-voice-and-audio-changes-in-raycast-windows-2-6|2 Voice and Audio changes in Raycast windows 2.6]] · Voice and Audio · Digest
 - [[Changes/Raycast/2026-10-05-we-made-several-memory-and-performance-improvements-raycast-s-host-process-now-u|We made several memory and performance improvements]] · Reliability and Performance
 - [[Changes/Raycast/2026-10-05-ai-permissions-reduced-approval-interruptions-for-routine-git-and-github-workflo|AI Permissions : Reduced approval interruptions for routine Git and GitHub…]] · Developer Workflow
-- [[Changes/Raycast/2026-10-05-file-search-the-file-indexer-uses-about-60-less-memory-when-it-updates-its-index-ee1d12|File Search : The file indexer uses about 60% less memory when it updates its index]] · Memory and Personalization
+- [[Changes/Raycast/2026-10-05-file-search-the-file-indexer-uses-about-60-less-memory-when-it-updates-its-index-ee1d12|File Search : The file indexer uses about 60% less memory when it updates its index]] · Reliability and Performance
 - [[Changes/Raycast/2026-10-05-5-other-changes-in-raycast-windows-2-6|5 other changes in Raycast windows 2.6]] · Other changes · Digest
 <!-- chronolog:end -->

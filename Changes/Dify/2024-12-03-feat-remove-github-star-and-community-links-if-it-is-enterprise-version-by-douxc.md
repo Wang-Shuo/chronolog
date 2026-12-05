@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: e1714f19d54c4c32fbdd9656ce746ce927c7a25a54ebfc7a24815bfa50ba1d95
+machine_hash: 6b743d3d2c7d58937afb9267b7f1e1c0489fac25aa5be71fe3d3c99b081d6d20
 product: dify
 product_name: Dify
 record:
@@ -58,6 +58,8 @@ type: change
 # Feat: remove github star and community links if it is enterprise version
 
 **Dify** · 2024-12-03 · [[Themes/enterprise-admin|Enterprise and Administration]] · [Official source](https://github.com/langgenius/dify/releases/tag/0.13.0) · from [[Releases/Dify/dify-2024-12-03-0-13-0-github-188658250-1aa233f6|v0.13.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -88,7 +90,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
+- Earliest classified record in the tracked set (unreviewed): 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

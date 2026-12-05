@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: b2a9acfb5efd935c1d6374a683a0376be579f200bc05db016dda21c080f48b79
+machine_hash: d2f6ab02e23f4bd21ae09cec7eb63c4a8d7557c3b6c74d8498b4ae85889c2a3f
 product: elevenlabs
 product_name: ElevenLabs
 record:
@@ -42,11 +42,12 @@ record:
   title: Agents Platform
   type: change
 related_changes:
+- '[[Changes/Cursor/2025-04-15-reviewing-agent-generated-code-is-now-easier-with-a-built-in-diff-view-at-the-en|Making
+  reviews easier]]'
 - '[[Changes/AnythingLLM/2025-04-18-3-agent-mode-changes-in-v1-8-0|3 Agent Mode changes
   in v1.8.0]]'
 - '[[Changes/Replit/2025-04-18-streamlined-agent-progress-ux|Streamlined Agent progress
   UX]]'
-- '[[Changes/ElevenLabs/2025-04-21-agents-platform|Agents Platform]]'
 source_release: '[[Releases/ElevenLabs/elevenlabs-2025-04-21-2025-04-21-267edd3b|elevenlabs-2025-04-21-2025-04-21-267edd3b]]'
 source_type: elevenlabs_changelog
 theme: agent-mode
@@ -58,6 +59,8 @@ type: change
 # Agents Platform
 
 **ElevenLabs** · 2025-04-21 · [[Themes/agent-mode|Agent Mode]] · Launch · [Official source](https://elevenlabs.io/docs/changelog/2025/4/21) · from [[Releases/ElevenLabs/elevenlabs-2025-04-21-2025-04-21-267edd3b|ElevenLabs updates — 2025-04-21]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -69,7 +72,7 @@ type: change
 <!-- chronolog:begin region="context" -->
 ## Also in this release
 
-- [[Changes/ElevenLabs/2025-04-21-agents-platform|Agents Platform]] · Agent Mode
+- [[Changes/ElevenLabs/2025-04-21-agents-platform|Agents Platform]] · Model Support
 - [[Changes/ElevenLabs/2025-04-21-speech-to-text|Speech to Text]] · Voice and Audio
 - [[Changes/ElevenLabs/2025-04-21-professional-voice-cloning-pvc|Professional Voice Cloning (PVC)]] · Voice and Audio
 - [[Changes/ElevenLabs/2025-04-21-speech-to-text-e79d25|Speech to Text]] · Voice and Audio
@@ -79,13 +82,13 @@ type: change
 ## Nearby in Agent Mode
 
 - Earlier: 2025-04-18 · Replit · [[Changes/Replit/2025-04-18-streamlined-agent-progress-ux|Streamlined Agent progress UX]]
-- Later: 2025-04-22 · Descript · [[Changes/Descript/2025-04-22-agent-underlord|Agent Underlord]]
+- Later: 2025-04-23 · Dify · [[Changes/Dify/2025-04-23-3-agent-mode-changes-in-1-3-0|3 Agent Mode changes in 1.3.0]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

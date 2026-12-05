@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 6ced977fe1c578148bf95d48906c89df16da1ba6057ce7a5ced02b987544a7f3
+machine_hash: ccf65d9afb097d7426f842c5bdd9d6114acbb90dc25cb38700aeb5f51071d3a5
 product: devin
 product_name: Devin
 record:
@@ -47,10 +47,10 @@ record:
   title: Start a New Session with This Prompt
   type: change
 related_changes:
-- '[[Changes/Lovable/2026-06-04-transfer-a-domain-out-to-another-registrar|Transfer
-  a domain out to another registrar]]'
 - '[[Changes/Raycast/2026-06-04-2-interface-experience-changes-in-raycast-macos-0-63|2
   Interface Experience changes in Raycast macos 0.63]]'
+- '[[Changes/Raycast/2026-06-04-root-search-improved-ranking-for-localized-apps-and-settings-when-using-the-non|Root
+  Search: Improved ranking for localized apps and settings when using…]]'
 - '[[Changes/Devin/2026-06-05-session-counts-on-collapsed-sidebar|Session Counts on
   Collapsed Sidebar]]'
 source_release: '[[Releases/Devin/devin-2026-06-05-2026-06-05-95c49499|devin-2026-06-05-2026-06-05-95c49499]]'
@@ -64,6 +64,8 @@ type: change
 # Start a New Session with This Prompt
 
 **Devin** · 2026-06-05 · [[Themes/interface-experience|Interface Experience]] · Launch · [Official source](https://docs.devin.ai/release-notes/2026) · from [[Releases/Devin/devin-2026-06-05-2026-06-05-95c49499|Devin updates — 2026-06-05]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -91,14 +93,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Interface Experience
 
-- Earlier: 2026-06-04 · Raycast · [[Changes/Raycast/2026-06-04-2-interface-experience-changes-in-raycast-macos-0-63|2 Interface Experience changes in Raycast macos 0.63]]
+- Earlier: 2026-06-04 · Raycast · [[Changes/Raycast/2026-06-04-root-search-improved-ranking-for-localized-apps-and-settings-when-using-the-non|Root Search: Improved ranking for localized apps and settings when using…]]
 - Later: 2026-06-05 · GitHub Copilot CLI · [[Changes/GitHub Copilot CLI/2026-06-05-6-interface-experience-changes-in-v1-0-60|6 Interface Experience changes in v1.0.60]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

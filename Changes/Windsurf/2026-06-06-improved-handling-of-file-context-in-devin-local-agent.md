@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: change
-machine_hash: e503f8f170335b9b37fc0d22049328b75815e7886c4215ee5fa2460284f353d4
+machine_hash: 7f4b2257c733f422bff3d63937feae713a3c1651afe0017167661fc099405e67
 product: windsurf
 product_name: Windsurf
 record:
@@ -70,6 +70,8 @@ type: change
 # Improved handling of file context in Devin Local agent
 
 **Windsurf** · 2026-06-06 · [[Themes/context-window|Context Window]] · [Official source](https://docs.devin.ai/desktop/changelog#v3-0-28) · from [[Releases/Windsurf/windsurf-2026-06-06-v3-0-28-9d5b371b|v3.0.28]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -96,7 +98,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

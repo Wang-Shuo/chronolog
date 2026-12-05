@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: ab59ace845b46095aa77829fb738b3d6a8c6449de2502c71cced2ab543e97b58
+machine_hash: 1bb31412fac8041cad7de82b0d36fa84403b4963b6f783a4af3c532d87e59404
 product: descript
 product_name: Descript
 record:
@@ -60,6 +60,8 @@ type: change
 # SOC 2 Type II Compliance
 
 **Descript** · 2021-08-10 · [[Themes/safety-privacy|Safety and Privacy]] · Launch · [Official source](https://feedback.descript.com/changelog/version-20-release) · from [[Releases/Descript/descript-2021-08-10-6390c9ba4a4a0d64fa5644ec-d10babc5|Version 20 Release]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -89,7 +91,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

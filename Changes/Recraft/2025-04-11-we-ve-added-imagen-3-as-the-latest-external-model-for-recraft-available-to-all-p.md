@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 2ee3daa4744d7503f71a935bd45071faeb4692ca21417d476e0ac9d32b10b12c
+machine_hash: 0174ef53bf430329e1845dd2f9220150f795983dd7dbdf3f7f2a466b73777688
 product: recraft
 product_name: Recraft
 record:
@@ -63,6 +63,8 @@ type: change
 # Recraft adds Imagen 3 as the latest external model for Recraft, available to all…
 
 **Recraft** · 2025-04-11 · [[Themes/model-support|Model Support]] · [Official source](https://feedback.recraft.ai/changelog/new-external-model-imagen-3) · from [[Releases/Recraft/recraft-2025-04-11-68af336f04f92f1e13fdb0ed-f4326cca|New external model: Imagen 3]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,7 +89,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

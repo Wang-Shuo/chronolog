@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 4993703346c570f18274d95838d98ad85f2fbd87d28e419ef05d0c38ae552971
+machine_hash: d2121d532ba4aa1a0fb2561a373747a588281ee22dcf2538f845f55dc1fafb29
 product: google-antigravity
 product_name: Google Antigravity
 record:
@@ -70,6 +70,8 @@ type: change
 # Added a setting to enable or disable terminal integration
 
 **Google Antigravity** · 2026-02-19 · [[Themes/apps-integrations|Apps and Integrations]] · [Official source](https://antigravity.google/releases?tab=ide&version=1.18.3) · from [[Releases/Google Antigravity/google-antigravity-2026-02-19-rel-ide-1-18-3-953db04c|IDE v1.18.3 — Settings, Artifacts, and Stability]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -98,7 +100,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

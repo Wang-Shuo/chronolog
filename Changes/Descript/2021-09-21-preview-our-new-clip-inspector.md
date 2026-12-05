@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: b2bd067529daaed11b017ff217af4d10095e54e9579715222085ae828b7daef8
+machine_hash: 49bcaec30786c361b1ce424b040fc5e6ffcaf082c465dc354c675265a57254eb
 product: descript
 product_name: Descript
 record:
@@ -48,12 +48,13 @@ record:
   title: Preview our new clip inspector
   type: change
 related_changes:
-- '[[Changes/Raycast/2021-08-25-3-interface-experience-changes-in-raycast-macos-v1-1-22-0|3
-  Interface Experience changes in Raycast macos-v1 1.22.0]]'
-- '[[Changes/Descript/2021-09-08-studio-sound-improvements|Studio Sound improvements]]'
+- '[[Changes/Notion/2021-09-08-on-ios-you-can-now-close-your-mobile-keyboard-by-swiping-it-down|On
+  iOS, you can now close your mobile keyboard by swiping it down]]'
 - '[[Changes/Notion/2021-09-08-now-it-s-much-easier-to-download-copy-share-images-from-ios-while-you-re-on-the|Now
   it''s much easier to download, copy & share images from iOS while you''re on the
   go]]'
+- '[[Changes/Raycast/2021-09-10-improved-performance-in-the-root-search|Improved performance
+  in the root search]]'
 source_release: '[[Releases/Descript/descript-2021-09-21-6390c9c94a4a0d64fa5646cc-3e2ec472|descript-2021-09-21-6390c9c94a4a0d64fa5646cc-3e2ec472]]'
 source_type: canny_changelog
 theme: interface-experience
@@ -65,6 +66,8 @@ type: change
 # Preview our new clip inspector
 
 **Descript** · 2021-09-21 · [[Themes/interface-experience|Interface Experience]] · Launch · [Official source](https://feedback.descript.com/changelog/version-23-release) · from [[Releases/Descript/descript-2021-09-21-6390c9c94a4a0d64fa5646cc-3e2ec472|Version 23 Release]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -85,14 +88,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Interface Experience
 
-- Earlier: 2021-09-08 · Notion · [[Changes/Notion/2021-09-08-now-it-s-much-easier-to-download-copy-share-images-from-ios-while-you-re-on-the|Now it's much easier to download, copy & share images from iOS while you're on the go]]
-- Later: 2021-10-13 · Raycast · [[Changes/Raycast/2021-10-13-command-1-9-shortcuts-now-work-as-expected-in-the-search-menu-items-command|Command + 1...9 shortcuts now work as expected in the Search Menu Items command]]
+- Earlier: 2021-09-10 · Raycast · [[Changes/Raycast/2021-09-10-improved-performance-in-the-root-search|Improved performance in the root search]]
+- Later: 2021-09-23 · Raycast · [[Changes/Raycast/2021-09-23-new-applications-now-appear-faster-in-the-root-search|New applications now appear faster in the root search]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

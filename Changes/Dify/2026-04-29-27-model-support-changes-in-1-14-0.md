@@ -1,30 +1,20 @@
 ---
 card_id: dify-2026-04-29-2896e3
 date: '2026-04-29'
-description: 'Dify · 2026-04-29 · Model Support: 27 changes in v1.14.0 — refactor:
+description: 'Dify · 2026-04-29 · Other changes: 27 changes in v1.14.0 — refactor:
   use EnumText for model_type and WorkflowNodeExecution.status by @tmimmanuel in…'
-diffusion:
-  first_in_tracked: '[[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We
-    made more improvements to the ChatGPT model!]]'
-  inference: No adoption, equivalence, or causation claim.
-  lag_days: 1206
-  relation: same-theme-chronology
-  role: later-observed
-  scope: tracked-products-only
-  theme: model-support
-  tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: b69f01283c5d3afb77085f9795d1de6af943ee7ec4497d540cfed686264d2a2a
+machine_hash: c0a4d2e7982834bdda21c01937a5a7f64a1ddd3797e30f0846b613b3ec62c5b0
 product: dify
 product_name: Dify
 record:
   card_id: dify-2026-04-29-2896e3
   comparison: ''
   date: '2026-04-29'
-  description: 'Dify — v1.14.0: 27 Model Support changes'
+  description: 'Dify — v1.14.0: 27 other changes'
   evidence:
   - quote: 'refactor: use EnumText for model_type and WorkflowNodeExecution.status
       by @tmimmanuel in https://github.com/langgenius/dify/pull/34093'
@@ -115,27 +105,22 @@ record:
   slug: 27-model-support-changes-in-1-14-0
   source_release: dify-2026-04-29-1-14-0-github-314986233-63073e86
   source_type: github_releases
-  theme: model-support
-  title: 27 Model Support changes in 1.14.0
+  theme: uncategorized
+  theme_resolution: semantic-boundary-review-v1
+  theme_review_reason: semantic boundary requires source-context review
+  title: 27 other changes in 1.14.0
   type: change
-related_changes:
-- '[[Changes/Ollama/2026-04-28-model-recommendations-are-now-updated-without-updating-ollama|Model
-  recommendations are now updated without updating Ollama]]'
-- '[[Changes/Ollama/2026-04-28-poolside-s-first-open-weight-coding-model-laguna-xs-2-https-ollama-com-library-l|Poolside''s
-  first open-weight coding model - Laguna…]]'
-- '[[Changes/OpenCode/2026-04-28-2-model-support-changes-in-v1-14-29|2 Model Support
-  changes in v1.14.29]]'
 source_release: '[[Releases/Dify/dify-2026-04-29-1-14-0-github-314986233-63073e86|dify-2026-04-29-1-14-0-github-314986233-63073e86]]'
 source_type: github_releases
-theme: model-support
-title: 27 Model Support changes in 1.14.0
+theme: uncategorized
+title: 27 other changes in 1.14.0
 type: change
 ---
 
 <!-- chronolog:begin region="header" -->
-# 27 Model Support changes in 1.14.0
+# 27 other changes in 1.14.0
 
-**Dify** · 2026-04-29 · [[Themes/model-support|Model Support]] · Digest · [Official source](https://github.com/langgenius/dify/releases/tag/1.14.0) · from [[Releases/Dify/dify-2026-04-29-1-14-0-github-314986233-63073e86|v1.14.0]]
+**Dify** · 2026-04-29 · Other changes · Digest · [Official source](https://github.com/langgenius/dify/releases/tag/1.14.0) · from [[Releases/Dify/dify-2026-04-29-1-14-0-github-314986233-63073e86|v1.14.0]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -220,16 +205,11 @@ Source: https://github.com/langgenius/dify/releases/tag/1.14.0
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Model Support
 
-- Earlier: 2026-04-28 · OpenCode · [[Changes/OpenCode/2026-04-28-2-model-support-changes-in-v1-14-29|2 Model Support changes in v1.14.29]]
-- Later: 2026-04-29 · OpenCode · [[Changes/OpenCode/2026-04-29-4-model-support-changes-in-v1-14-30|4 Model Support changes in v1.14.30]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
-## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

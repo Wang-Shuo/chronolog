@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: d037d5f27709697ff091b6fbcc53ba6703b125e3146009a31839f9a2ebd09095
+machine_hash: 17ae1812f1628e75a107f4b8ecc1a18e9a1e5ecd08458248b0b856698414e55a
 product: runway
 product_name: Runway
 record:
@@ -47,10 +47,9 @@ record:
   title: Default SSO for New Workspaces
   type: change
 related_changes:
+- '[[Changes/Windsurf/2026-08-21-devin-desktop|Devin Desktop]]'
 - '[[Changes/Wispr Flow/2026-08-21-for-teams-enterprise-desktop|For Teams & Enterprise
   (Desktop)]]'
-- '[[Changes/Lovable/2026-08-24-contact-enterprise-support-from-your-project|Contact
-  Enterprise support from your project]]'
 - '[[Changes/Runway/2026-08-24-org-admins-now-see-alerts-in-org-settings-when-workspaces-are-missing-sso-enforc|Org
   Config Alerts]]'
 source_release: '[[Releases/Runway/runway-2026-08-24-2026-08-24-default-sso-for-new-workspaces-e47270db|runway-2026-08-24-2026-08-24-default-sso-for-new-workspaces-e47270db]]'
@@ -64,6 +63,8 @@ type: change
 # Default SSO for New Workspaces
 
 **Runway** · 2026-08-24 · [[Themes/enterprise-admin|Enterprise and Administration]] · [Official source](https://runway.com/changelog) · from [[Releases/Runway/runway-2026-08-24-2026-08-24-default-sso-for-new-workspaces-e47270db|Default SSO for New Workspaces]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,7 +87,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
+- Earliest classified record in the tracked set (unreviewed): 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

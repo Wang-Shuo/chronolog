@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 038f8623597f0bddfcffa4147f627529e92ff1161e0cf774c690eca91cb2db09
+machine_hash: ea558370ceab7ba8d8d9c7f84f363cc8b280b00d2d2dbb2ec5e1265017d551d8
 product: cline
 product_name: Cline
 record:
@@ -61,6 +61,8 @@ type: change
 # feat: sap provider - show deployed models from the ai core service instance…
 
 **Cline** · 2025-08-21 · [[Themes/model-support|Model Support]] · [Official source](https://github.com/cline/cline/releases/tag/v3.26.1) · from [[Releases/Cline/cline-2025-08-21-v3-26-1-github-241364387-1ab48885|v3.26.1]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -90,7 +92,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

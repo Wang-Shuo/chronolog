@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 63ef7e76f9012244b8ee2813d89a9bd3494c98d8cffb28296eace0ad5f69af28
+machine_hash: a2552ad80d625b1a1c15abebe788c181093b9f094c68468635af674c748b2832
 product: openhands
 product_name: OpenHands
 record:
@@ -55,11 +55,11 @@ record:
     client
   type: change
 related_changes:
+- '[[Changes/Cline/2025-01-21-add-on-off-toggle-for-mcp-servers-to-disable-them-when-not-in-use-and-auto-appro|Add
+  on/off toggle for MCP servers to disable them when not in use, and auto-approve…]]'
 - '[[Changes/Replit/2025-01-24-assistant-workflows|Assistant + Workflows]]'
 - '[[Changes/Lovable/2025-01-28-support-for-resend-has-improved-with-the-transition-to-the-node-sdk|Support
   for Resend has improved with the transition to the Node SDK]]'
-- '[[Changes/AnythingLLM/2025-01-29-breakout-latex-plugin-for-delims-by-timothycarambat-in-https-github-com-mintplex|breakout
-  latex plugin for delims]]'
 source_release: '[[Releases/OpenHands/openhands-2025-01-29-0-22-0-github-197443017-47ca858b|openhands-2025-01-29-0-22-0-github-197443017-47ca858b]]'
 source_type: github_releases
 theme: apps-integrations
@@ -71,6 +71,8 @@ type: change
 # Improved performance of GitHub API integration by using modern async HTTP client
 
 **OpenHands** · 2025-01-29 · [[Themes/apps-integrations|Apps and Integrations]] · [Official source](https://github.com/OpenHands/OpenHands/releases/tag/0.22.0) · from [[Releases/OpenHands/openhands-2025-01-29-0-22-0-github-197443017-47ca858b|0.22.0 - 2025-01-29]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -88,14 +90,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Apps and Integrations
 
-- Earlier: 2025-01-29 · AnythingLLM · [[Changes/AnythingLLM/2025-01-29-breakout-latex-plugin-for-delims-by-timothycarambat-in-https-github-com-mintplex|breakout latex plugin for delims]]
+- Earlier: 2025-01-28 · Lovable · [[Changes/Lovable/2025-01-28-support-for-resend-has-improved-with-the-transition-to-the-node-sdk|Support for Resend has improved with the transition to the Node SDK]]
 - Later: 2025-01-30 · Cline · [[Changes/Cline/2025-01-30-add-advanced-settings-to-remove-mcp-prompts-from-requests-to-save-tokens-enable|Add Advanced Settings to remove MCP prompts from requests to save tokens…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

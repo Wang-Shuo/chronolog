@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 7e0965a56bdd39b2233f88246380726fedb62ec4829424676fbeda1a1d1e810f
+machine_hash: 1698452dda35397b6be6055383821965b5da8fb253877f1388fd36753fa64e53
 product: devin
 product_name: Devin
 record:
@@ -65,6 +65,8 @@ type: change
 # Enhanced Codebase Intelligence (DeepWiki Built-in)
 
 **Devin** · 2025-05-15 · [[Themes/editor-experience|Editor Experience]] · Launch · [Official source](https://docs.devin.ai/release-notes/2025) · from [[Releases/Devin/devin-2025-05-15-2025-05-15-7bde1a7e|Devin updates — 2025-05-15]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -95,7 +97,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

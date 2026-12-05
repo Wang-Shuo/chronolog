@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: b6fe0de65779dd6cde2df2ef77e015ddac71f1d98d8cee516d1168c5f5cf060b
+machine_hash: f7c5efe47e181b0871e2ef4e638872747c5d8c093a879cba0c3382463a1596ab
 product: openclaw
 product_name: OpenClaw
 record:
@@ -52,9 +52,10 @@ record:
   title: 3 Collaboration changes in v2026.9.4
   type: change
 related_changes:
+- '[[Changes/Dify/2026-09-10-3-collaboration-changes-in-1-17-1|3 Collaboration changes
+  in 1.17.1]]'
 - '[[Changes/v0/2026-09-10-new-chats-created-in-a-team-workspace-are-now-visible-to-the-team-by-default-mak|Team
   chats are easier to discover and collaborate on]]'
-- '[[Changes/Devin/2026-09-11-teams-parity-improvements|Teams Parity Improvements]]'
 - '[[Changes/Lovable/2026-09-11-clearer-sharing-settings-for-connections|Clearer sharing
   settings for connections]]'
 source_release: '[[Releases/OpenClaw/openclaw-2026-09-11-v2026-9-4-6cdeafb2|openclaw-2026-09-11-v2026-9-4-6cdeafb2]]'
@@ -68,6 +69,8 @@ type: change
 # 3 Collaboration changes in v2026.9.4
 
 **OpenClaw** · 2026-09-11 · [[Themes/collaboration|Collaboration]] · Digest · [Official source](https://docs.openclaw.ai/releases/2026.9.4) · from [[Releases/OpenClaw/openclaw-2026-09-11-v2026-9-4-6cdeafb2|v2026.9.4]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -124,7 +127,7 @@ Source: https://docs.openclaw.ai/releases/2026.9.4
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
+- Earliest classified record in the tracked set (unreviewed): 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

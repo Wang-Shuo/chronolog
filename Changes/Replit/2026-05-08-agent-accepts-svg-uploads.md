@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: launch
-machine_hash: cdc2b27664588533798e712730197c8d64bcf57a4465fb77734c6fa47b004982
+machine_hash: b118d25099a007174834f26f42d26ad2758821757502c3232ea56bcea4c9a854
 product: replit
 product_name: Replit
 record:
@@ -50,11 +50,12 @@ record:
   title: Agent accepts SVG uploads
   type: change
 related_changes:
+- '[[Changes/OpenCode/2026-05-07-terminal-fix-agent-create-to-use-the-agents-path|Terminal
+  Fix /agent create to use the /agents path]]'
 - '[[Changes/Raycast/2026-05-08-ai-in-addition-to-ai-extensions-ai-skills-can-be-loaded-automatically-depending|AI
   : In addition to AI Extensions, AI Skills can be loaded automatically depending…]]'
 - '[[Changes/Replit/2026-05-08-new-animated-icons-for-agent-modes|New animated icons
   for Agent modes]]'
-- '[[Changes/Replit/2026-05-08-agent|Agent]]'
 source_release: '[[Releases/Replit/replit-2026-05-08-2026-05-08-5ea341bc|replit-2026-05-08-2026-05-08-5ea341bc]]'
 source_type: replit_changelog
 theme: agent-mode
@@ -66,6 +67,8 @@ type: change
 # Agent accepts SVG uploads
 
 **Replit** · 2026-05-08 · [[Themes/agent-mode|Agent Mode]] · Launch · [Official source](https://docs.replit.com/updates/2026/05/08/changelog) · from [[Releases/Replit/replit-2026-05-08-2026-05-08-5ea341bc|Replit updates — 2026-05-08]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -80,7 +83,6 @@ type: change
 - [[Changes/Replit/2026-05-08-private-publishing-for-everyone|Private publishing for everyone]] · Account and Access
 - [[Changes/Replit/2026-05-08-new-animated-icons-for-agent-modes|New animated icons for Agent modes]] · Agent Mode
 - [[Changes/Replit/2026-05-08-external-access-tokens-for-private-deployments|External access tokens for Private Deployments]] · Context Window
-- [[Changes/Replit/2026-05-08-agent|Agent]] · Agent Mode
 - [[Changes/Replit/2026-05-08-workspace-security-center-2-0|Workspace Security Center 2.0]] · Safety and Privacy
 - [[Changes/Replit/2026-05-08-speaker-notes-and-presenter-view-in-slide-decks|Speaker notes and Presenter view in Slide Decks]] · Apps and Integrations
 <!-- chronolog:end -->
@@ -95,7 +97,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

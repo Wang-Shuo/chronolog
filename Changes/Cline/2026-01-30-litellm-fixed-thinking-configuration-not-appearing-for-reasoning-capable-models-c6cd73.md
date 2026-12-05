@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 1cc4a2e3e67518795ccabaa70e2e42f58d866539efc5e3448fe8bd26709cdb60
+machine_hash: 1beffda0513dfb5252bc7a4fa948af1383802df63c97ad8c4c708669fca98621
 product: cline
 product_name: Cline
 record:
@@ -61,6 +61,8 @@ type: change
 # __LiteLLM:__ Fixed thinking configuration not appearing for reasoning-capable models
 
 **Cline** · 2026-01-30 · [[Themes/model-support|Model Support]] · [Official source](https://github.com/cline/cline/releases/tag/v3.56.0) · from [[Releases/Cline/cline-2026-01-30-v3-56-0-github-281356951-bdf900e3|v3.56.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -88,7 +90,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

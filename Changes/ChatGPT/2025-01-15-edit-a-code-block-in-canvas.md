@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 8dc97d21f8ceef3d070f1b87eeac5530917d5fd7201067dd9d3a1b47ca685798
+machine_hash: c929f5c2281860919fedf54645c81e1345f8eaa9dc929503826815f89cb18fb5
 product: chatgpt
 product_name: ChatGPT
 record:
@@ -56,6 +56,8 @@ type: change
 # Edit a code block in Canvas
 
 **ChatGPT** · 2025-01-15 · [[Themes/file-data|Files and Data]] · [Official source](https://help.openai.com/en/articles/6825453-chatgpt-release-notes#import-from-chat-into-canvas) · from [[Releases/ChatGPT/chatgpt-2025-01-15-import-from-chat-into-canvas-e328bc82|Import from Chat into Canvas]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -80,7 +82,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-in-document-export-there-s-a-field-where-the-user-can-add-the-number-of-seconds|Timecode offset]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-in-document-export-there-s-a-field-where-the-user-can-add-the-number-of-seconds|Timecode offset]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

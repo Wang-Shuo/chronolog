@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 619638ef60dd4ba9f2210f280318b8b330d403a293155be36883ef0aac4f6c4f
+machine_hash: d9ac486d27e0806e39189b56e93968375eeb3864153643fe5619cf900dcdfae6
 product: descript
 product_name: Descript
 record:
@@ -56,6 +56,8 @@ type: change
 # **Publishing Integrations**: Enjoy quicker exports with one-click integrations…
 
 **Descript** · 2020-05-28 · [[Themes/apps-integrations|Apps and Integrations]] · [Official source](https://feedback.descript.com/changelog/now-available-in-descript-36) · from [[Releases/Descript/descript-2020-05-28-5ecffcd1bd4f8405636f7546-4dec550e|Now available in Descript 3.6]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -82,7 +84,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

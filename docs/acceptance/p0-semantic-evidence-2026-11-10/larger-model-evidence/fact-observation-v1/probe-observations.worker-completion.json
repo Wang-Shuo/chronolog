@@ -1,0 +1,10 @@
+{
+  "version": 1,
+  "complete": false,
+  "requested": 6,
+  "valid_observations": 4,
+  "stop": "invalid or missing observations",
+  "manifest_sha256": "0a5c8d27bbcb9dfaf94c130230fa03f5f073beda0bcc3ac23cf6eb486e533370",
+  "observations_sha256": "c2d522d61db29ca679752e58bae5432f721da33da65c20a80ab20ba4099b5725",
+  "peak_gpu_gib": 5.065459484234452
+}

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 838c6520afe3aba10a231f951721a4c1989060bb8be7adf9ec45253523997371
+machine_hash: b1221239473961830b566fec979686e0dde993117bf31ea5d95bfac61920a1e1
 product: cline
 product_name: Cline
 record:
@@ -53,8 +53,7 @@ record:
   title: 7 Model Support changes in v3.15.0
   type: change
 related_changes:
-- "[[Changes/Open WebUI/2025-05-06-automatic1111-image-model-setting-applied-properly-fixed-an-issue-where-switchin|\U0001F3A8
-  Automatic1111 Image Model Setting Applied Properly]]"
+- '[[Changes/Windsurf/2025-05-06-teams-analytics|Teams Analytics]]'
 - '[[Changes/Windsurf/2025-05-07-cascade-ux-improvements|Cascade UX Improvements]]'
 - '[[Changes/Aider/2025-05-09-12-model-support-changes-in-v0-83-0|12 Model Support
   changes in v0.83.0]]'
@@ -69,6 +68,8 @@ type: change
 # 7 Model Support changes in v3.15.0
 
 **Cline** · 2025-05-10 · [[Themes/model-support|Model Support]] · Digest · [Official source](https://github.com/cline/cline/releases/tag/v3.15.0) · from [[Releases/Cline/cline-2025-05-10-v3-15-0-github-217736982-d6f408d0|v3.15.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -109,7 +110,7 @@ Source: https://github.com/cline/cline/releases/tag/v3.15.0
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

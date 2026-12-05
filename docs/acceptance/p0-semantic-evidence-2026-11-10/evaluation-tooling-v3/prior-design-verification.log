@@ -1,0 +1,53 @@
+{
+  "verified": true,
+  "verifier_sha256": "49584609d37406a18ed6e9ad73fa81e7fa87eb2071c353ab6db635248233781e",
+  "protocol_sha256": "331b34078d8c782af90561af3a14a1be8afda0ed13ba304febd8586c03b5c763",
+  "allocation_sha256": "29482f11706e280207869dae2b5eadda39cdbf6cea946461a8ff8465330a0ab8",
+  "products": 45,
+  "strata": 90,
+  "planned_sample_size": 180,
+  "quota_histogram": {
+    "1": 2,
+    "2": 86,
+    "3": 2
+  },
+  "all_strata_have_sufficient_eligible_records": true,
+  "source_population_unchanged_from_v2": true,
+  "within_stratum_sampling_seed_unchanged": true,
+  "all_product_weights": "1/45",
+  "all_stratum_weights": "1/90",
+  "total_weight": "1",
+  "both90_percent_gates_verified_with_exact_rational_arithmetic": true,
+  "arithmetic_examples_only_not_model_results": {
+    "all_correct": {
+      "raw": "1",
+      "balanced": "1",
+      "correct": 180,
+      "pass": true
+    },
+    "all_incorrect": {
+      "raw": "0",
+      "balanced": "0",
+      "correct": 0,
+      "pass": false
+    },
+    "raw90_but_balanced_below90": {
+      "raw": "9/10",
+      "balanced": "8/9",
+      "correct": 162,
+      "pass": false
+    },
+    "balanced90_but_raw_below90": {
+      "raw": "8/9",
+      "balanced": "9/10",
+      "correct": 160,
+      "pass": false
+    }
+  },
+  "card_selection_hashes_computed": false,
+  "new_holdout_selected": false,
+  "selection_allowed_now": false,
+  "P0_accuracy_requirement_met": false,
+  "interpretation": "Preselection design feasibility only. No prediction, new sample, accuracy result or classifier acceptance."
+}
+

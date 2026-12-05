@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 9c40138bbee64c6a0014c6f2ab0b751addb1ef900273f4b2e7c0dffcd30f6e79
+machine_hash: 6afd03cc29b41879f3b0e563b9975cc836d96d7fa31ce0a47c3e8ee07c52910c
 product: elevenlabs
 product_name: ElevenLabs
 record:
@@ -48,6 +48,7 @@ related_changes:
   sessions: /mcp and /install-github-app now park…]]'
 source_release: '[[Releases/ElevenLabs/elevenlabs-2026-07-20-2026-07-20-b16c37ed|elevenlabs-2026-07-20-2026-07-20-b16c37ed]]'
 source_type: elevenlabs_changelog
+superseded: true
 theme: apps-integrations
 title: SDK Releases
 type: change

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: pricing
-machine_hash: 697a286b83817ee18eb8a38824da49bfbb5b998689cec425e36d65e7ee60a9fd
+machine_hash: 0b13d986fea0055a2e6ca52ac296ac82ad166f46289c057d1aa9c044f6fab849
 product: krea
 product_name: Krea
 record:
@@ -40,6 +40,12 @@ record:
   source_release: krea-2026-10-17-2026-10-17-wan-3-0-prime-for-video-cost-quotes-in-agent-and-mcp-5e288ebe
   source_type: krea_changelog
   theme: pricing-model
+  theme_review:
+    rationale: Documentation of API pricing is corrected; no price change is asserted.
+    reviewed_on: '2026-11-10'
+    reviewer: Codex · archived-evidence semantic review
+    source_sha256: 46ca0962a641f6298163b9d89997ccd30a370ee0838a291e1ae283ca86eea1d2
+    theme: pricing-model
   title: Corrected API pricing details
   type: change
 related_changes:
@@ -60,6 +66,8 @@ type: change
 # Corrected API pricing details
 
 **Krea** · 2026-10-17 · [[Themes/pricing-model|Pricing Model]] · Pricing · [Official source](https://www.krea.ai/docs/changelog) · from [[Releases/Krea/krea-2026-10-17-2026-10-17-wan-3-0-prime-for-video-cost-quotes-in-agent-and-mcp-5e288ebe|Wan 3.0 Prime for video, cost quotes in Agent and MCP, and Krea 3 fixes]]
+
+Theme classification reviewed: 2026-11-10 · Codex · archived-evidence semantic review. This is not a capability launch-date review.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -88,7 +96,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

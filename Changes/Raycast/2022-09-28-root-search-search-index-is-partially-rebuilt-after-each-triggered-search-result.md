@@ -1,23 +1,23 @@
 ---
 card_id: raycast-2022-09-28-aa032f
 date: '2022-09-28'
-description: 'Raycast · 2022-09-28 · Search and Browsing: Root Search : Search index
+description: 'Raycast · 2022-09-28 · Interface Experience: Root Search : Search index
   is partially rebuilt after each triggered search result.'
 diffusion:
-  first_in_tracked: '[[Changes/Descript/2020-05-28-added-ability-to-batch-delete-ignore-search-results|Added
-    ability to batch delete/ignore search results]]'
+  first_in_tracked: '[[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed
+    Sidebar]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 853
+  lag_days: 1263
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
-  theme: search-browsing
+  theme: interface-experience
   tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: d13d5af343b9995efff208e944f7f59a98ff7deed372257467bbc84c9966536a
+machine_hash: 8a8c6eb812da41a1b778b529c5a4a6887a7fe6278cb1dbe7d969c63d00c54b0f
 product: raycast
 product_name: Raycast
 record:
@@ -38,21 +38,21 @@ record:
   slug: root-search-search-index-is-partially-rebuilt-after-each-triggered-search-result
   source_release: raycast-2022-09-28-macos-v1-1-40-0-22c8b088
   source_type: raycast_changelog
-  theme: search-browsing
-  theme_matches: []
-  theme_resolution: manual-semantic-rule-v1
+  theme: interface-experience
+  theme_resolution: semantic-boundary-review-v1
   title: 'Root Search : Search index is partially rebuilt after each triggered search
     result'
   type: change
 related_changes:
-- '[[Changes/Raycast/2022-04-20-search-screenshots|Search Screenshots]]'
-- '[[Changes/Notion/2022-05-10-integrate-your-workspace-with-census-rootly-bardeen-ai|Integrate
-  your workspace with Census, Rootly & Bardeen.ai]]'
-- '[[Changes/Notion/2022-09-13-browse-through-a-page-s-images-from-one-place|Browse
-  through a page’s images from one place]]'
+- '[[Changes/Notion/2022-08-11-align-images-and-other-embedded-content|Align images
+  and other embedded content]]'
+- '[[Changes/Raycast/2022-08-18-2-interface-experience-changes-in-raycast-macos-v1-1-39-0|2
+  Interface Experience changes in Raycast macos-v1 1.39.0]]'
+- '[[Changes/Raycast/2022-09-28-you-can-now-disable-the-show-events-in-menu-bar-preference-by-dragging-the-calen|Disable
+  the Show events in menu bar preference by dragging the Calendar Events Menu…]]'
 source_release: '[[Releases/Raycast/raycast-2022-09-28-macos-v1-1-40-0-22c8b088|raycast-2022-09-28-macos-v1-1-40-0-22c8b088]]'
 source_type: raycast_changelog
-theme: search-browsing
+theme: interface-experience
 title: 'Root Search : Search index is partially rebuilt after each triggered search
   result'
 type: change
@@ -61,7 +61,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # Root Search : Search index is partially rebuilt after each triggered search result
 
-**Raycast** · 2022-09-28 · [[Themes/search-browsing|Search and Browsing]] · [Official source](https://www.raycast.com/changelog/macos-v1/1-40-0) · from [[Releases/Raycast/raycast-2022-09-28-macos-v1-1-40-0-22c8b088|Raycast macos-v1 1.40.0]]
+**Raycast** · 2022-09-28 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://www.raycast.com/changelog/macos-v1/1-40-0) · from [[Releases/Raycast/raycast-2022-09-28-macos-v1-1-40-0-22c8b088|Raycast macos-v1 1.40.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -81,16 +83,16 @@ type: change
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Search and Browsing
+## Nearby in Interface Experience
 
-- Earlier: 2022-09-13 · Notion · [[Changes/Notion/2022-09-13-browse-through-a-page-s-images-from-one-place|Browse through a page’s images from one place]]
-- Later: 2023-02-01 · Raycast · [[Changes/Raycast/2023-02-01-flight-tracker-don-t-show-it-when-the-flight-number-matches-aliases-quicklinks-n|Flight Tracker: Don’t show it when the flight number matches aliases, Quicklinks…]]
+- Earlier: 2022-08-18 · Raycast · [[Changes/Raycast/2022-08-18-2-interface-experience-changes-in-raycast-macos-v1-1-39-0|2 Interface Experience changes in Raycast macos-v1 1.39.0]]
+- Later: 2022-10-26 · Raycast · [[Changes/Raycast/2022-10-26-root-search-newly-installed-apps-and-extensions-are-up-ranked-and-get-suggested|Root Search: Newly installed apps and extensions are up-ranked and get suggested]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-05-28 · Descript · [[Changes/Descript/2020-05-28-added-ability-to-batch-delete-ignore-search-results|Added ability to batch delete/ignore search results]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

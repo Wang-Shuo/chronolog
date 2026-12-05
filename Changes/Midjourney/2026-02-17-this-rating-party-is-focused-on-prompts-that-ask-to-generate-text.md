@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 47f12460f06e0bcff0b35111ccf257329ce63a29bd9988ccc16563b06288639e
+machine_hash: 04473eb134768f03cbe45610364e1ce16f25ff5072b4b77e7a8fcad44e06bf4a
 product: midjourney
 product_name: Midjourney
 record:
@@ -60,6 +60,8 @@ type: change
 # This rating party is focused on prompts that ask to generate text
 
 **Midjourney** · 2026-02-17 · [[Themes/reliability-performance|Reliability and Performance]] · Launch · [Official source](https://updates.midjourney.com/v8-rating-party-round-2/) · from [[Releases/Midjourney/midjourney-2026-02-17-https-updates-midjourney-com-v8-rating-party-round-2-7386fd6b|V8 Rating Party! (Round 2)]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -85,7 +87,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

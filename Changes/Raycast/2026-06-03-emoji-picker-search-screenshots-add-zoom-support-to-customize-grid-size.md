@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: df7747a8acca4fb9cb0080630f2fecd52f40ae73e7a7ab8a579fc4daade7597d
+machine_hash: c02be106bf0d9fb9bfe059d7b0b5f5cce7412a50b1b3efbf0d2ae1a0e853aeb0
 product: raycast
 product_name: Raycast
 record:
@@ -44,12 +44,12 @@ record:
   title: 'Emoji Picker & Search Screenshots: Add zoom support to customize grid size'
   type: change
 related_changes:
-- '[[Changes/Devin/2026-06-03-persisted-orange-sidebar-indicator-for-quota-suspended-sessions-made-question-an|Persisted
-  orange sidebar indicator for quota-suspended sessions]]'
 - '[[Changes/Kimi Code/2026-06-03-2-interface-experience-changes-in-kimi-code-0-9-0|2
   Interface Experience changes in Kimi Code 0.9.0]]'
-- '[[Changes/Krea/2026-06-03-ideogram-v4-0-is-now-available-in-krea|Ideogram v4.0
-  is now available in Krea]]'
+- '[[Changes/Raycast/2026-06-03-file-search-added-open-in-file-explorer-command-when-entering-a-file-path-in-the|File
+  Search : Added “Open In File Explorer” command when entering a file path…]]'
+- '[[Changes/Raycast/2026-06-03-file-search-added-open-in-finder-command-when-entering-a-file-path-in-the-root-s|File
+  Search : Added “Open In Finder” command when entering a file path in the root search]]'
 source_release: '[[Releases/Raycast/raycast-2026-06-03-macos-0-62-96f02585|raycast-2026-06-03-macos-0-62-96f02585]]'
 source_type: raycast_changelog
 theme: interface-experience
@@ -61,6 +61,8 @@ type: change
 # Emoji Picker & Search Screenshots: Add zoom support to customize grid size
 
 **Raycast** · 2026-06-03 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://www.raycast.com/changelog/macos/0-62) · from [[Releases/Raycast/raycast-2026-06-03-macos-0-62-96f02585|Raycast macos 0.62]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -74,7 +76,7 @@ type: change
 
 - [[Changes/Raycast/2026-06-03-ai-settings-added-ability-to-globally-disable-ai-models-to-settings-ai-models|AI Settings : Added ability to globally disable AI models to Settings  AI  Models]] · Model Support
 - [[Changes/Raycast/2026-06-03-store-added-support-for-filtering-by-installed-extensions-5de3b0|Store : Added support for filtering by “Installed” extensions]] · Apps and Integrations
-- [[Changes/Raycast/2026-06-03-file-search-added-open-in-finder-command-when-entering-a-file-path-in-the-root-s|File Search : Added “Open In Finder” command when entering a file path in the root search]] · Developer Workflow
+- [[Changes/Raycast/2026-06-03-file-search-added-open-in-finder-command-when-entering-a-file-path-in-the-root-s|File Search : Added “Open In Finder” command when entering a file path in the root search]] · Interface Experience
 - [[Changes/Raycast/2026-06-03-contacts-improve-performance-when-loading-large-numbers-of-contacts|Contacts: Improve performance when loading large numbers of contacts]] · Reliability and Performance
 - [[Changes/Raycast/2026-06-03-dictation-the-hotkey-for-accepting-cancelling-dictation-can-now-be-configured-to|Dictation : The hotkey for accepting/cancelling dictation can now be configured…]] · Voice and Audio
 - [[Changes/Raycast/2026-06-03-18-other-changes-in-raycast-macos-0-62|18 other changes in Raycast macos 0.62]] · Other changes
@@ -83,14 +85,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Interface Experience
 
-- Earlier: 2026-06-03 · Krea · [[Changes/Krea/2026-06-03-ideogram-v4-0-is-now-available-in-krea|Ideogram v4.0 is now available in Krea]]
+- Earlier: 2026-06-03 · Raycast · [[Changes/Raycast/2026-06-03-file-search-added-open-in-file-explorer-command-when-entering-a-file-path-in-the|File Search : Added “Open In File Explorer” command when entering a file path…]]
 - Later: 2026-06-03 · Raycast · [[Changes/Raycast/2026-06-03-2-interface-experience-changes-in-raycast-windows-0-62|2 Interface Experience changes in Raycast windows 0.62]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 7441cf4fcf9957888abff46095397af244ecad19ff6780c444931aa37766f548
+machine_hash: f9d6bafbd2c22d24431f9a4e6c89892d917e175e3c306009d44540324e6fac96
 product: microsoft-365-copilot
 product_name: Microsoft 365 Copilot
 record:
@@ -47,10 +47,9 @@ record:
   title: Work IQ APIs – Unified REST Endpoint for Agents and Workflows [Developer…
   type: change
 related_changes:
+- '[[Changes/ElevenLabs/2026-08-24-procedures|Procedures]]'
 - '[[Changes/Claude Code/2026-08-25-improved-subagent-results-a-subagent-that-stops-at-its-maxturns-limit-now-return|Improved
   subagent results]]'
-- '[[Changes/Dify/2026-08-25-53-agent-mode-changes-in-1-17-0|53 Agent Mode changes
-  in 1.17.0]]'
 - '[[Changes/Gemini CLI/2026-08-25-8-agent-mode-changes-in-v0-57-0|8 Agent Mode changes
   in v0.57.0]]'
 source_release: '[[Releases/Microsoft 365 Copilot/microsoft-365-copilot-2026-08-25-2026-08-25-2f630735|microsoft-365-copilot-2026-08-25-2026-08-25-2f630735]]'
@@ -64,6 +63,8 @@ type: change
 # Work IQ APIs – Unified REST Endpoint for Agents and Workflows [Developer…
 
 **Microsoft 365 Copilot** · 2026-08-25 · [[Themes/agent-mode|Agent Mode]] · Launch · [Official source](https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes#august-25-2026) · from [[Releases/Microsoft 365 Copilot/microsoft-365-copilot-2026-08-25-2026-08-25-2f630735|Microsoft 365 Copilot updates — 2026-08-25]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -78,7 +79,7 @@ type: change
 - [[Changes/Microsoft 365 Copilot/2026-08-25-select-models-when-using-researcher-in-copilot-chat-windows-web-microsoft-365-co|Select models when using Researcher in Copilot Chat Windows…]] · Model Support
 - [[Changes/Microsoft 365 Copilot/2026-08-25-viva-engage-private-content-in-microsoft-365-copilot-web-microsoft-365-copilot|Viva Engage private content in Microsoft 365 Copilot Web (Microsoft 365 Copilot)]] · Editor Experience
 - [[Changes/Microsoft 365 Copilot/2026-08-25-reference-an-email-with-when-using-copilot-in-powerpoint-to-create-a-presentatio|Reference an email with when using Copilot in PowerPoint to create a presentation…]] · Presentation Creation
-- [[Changes/Microsoft 365 Copilot/2026-08-25-updated-copilot-notebooks-ux-web-microsoft-365-copilot|Updated Copilot Notebooks UX Web (Microsoft 365 Copilot)]] · Editor Experience
+- [[Changes/Microsoft 365 Copilot/2026-08-25-updated-copilot-notebooks-ux-web-microsoft-365-copilot|Updated Copilot Notebooks UX Web (Microsoft 365 Copilot)]] · Interface Experience
 - [[Changes/Microsoft 365 Copilot/2026-08-25-outlook-emails-in-copilot-notebooks-windows-web-microsoft-365-copilot|Outlook Emails in Copilot Notebooks Windows, Web (Microsoft 365 Copilot)]] · Context Window
 - [[Changes/Microsoft 365 Copilot/2026-08-25-page-steering-and-auto-triggering-of-pages-on-mobile-android-ios-microsoft-365-c|Page steering and auto-triggering of pages on mobile Android…]] · Mobile and Desktop
 - [[Changes/Microsoft 365 Copilot/2026-08-25-scheduling-with-copilot-chat-in-classic-outlook-for-windows-windows-outlook|Scheduling with Copilot chat in classic Outlook for Windows Windows (Outlook)]] · Automation and Scheduling
@@ -86,8 +87,8 @@ type: change
 - [[Changes/Microsoft 365 Copilot/2026-08-25-explain-slide-selection-during-powerpoint-live-with-microsoft-365-copilot-window|Explain slide selection during PowerPoint Live with Microsoft 365 Copilot…]] · Presentation Creation
 - [[Changes/Microsoft 365 Copilot/2026-08-25-use-voice-for-q-a-during-read-aloud-in-word-windows-word|Use voice for Q&A during Read Aloud in Word Windows (Word)]] · Voice and Audio
 - [[Changes/Microsoft 365 Copilot/2026-08-25-copilot-chat-available-when-using-copilot-search-windows-web-microsoft-365-copil|Copilot Chat available when using Copilot Search Windows, Web (Microsoft 365 Copilot)]] · Search and Browsing
-- [[Changes/Microsoft 365 Copilot/2026-08-25-generate-and-edit-images-in-copilot-cowork-android-windows-ios-mac-web-microsoft|Generate and edit images in Copilot Cowork Android, Windows, iOS, Mac…]] · Mobile and Desktop
-- [[Changes/Microsoft 365 Copilot/2026-08-25-open-outlook-emails-within-copilot-chat-windows-mac-web-microsoft-365-copilot|Open Outlook emails within Copilot Chat Windows, Mac, Web (Microsoft 365 Copilot)]] · Search and Browsing
+- [[Changes/Microsoft 365 Copilot/2026-08-25-generate-and-edit-images-in-copilot-cowork-android-windows-ios-mac-web-microsoft|Generate and edit images in Copilot Cowork Android, Windows, iOS, Mac…]] · Model Support
+- [[Changes/Microsoft 365 Copilot/2026-08-25-open-outlook-emails-within-copilot-chat-windows-mac-web-microsoft-365-copilot|Open Outlook emails within Copilot Chat Windows, Mac, Web (Microsoft 365 Copilot)]] · Apps and Integrations
 - [[Changes/Microsoft 365 Copilot/2026-08-25-enable-sonnet-5-in-models-menu-web-word|Enable Sonnet 5 in models menu Web (Word)]] · Model Support
 - [[Changes/Microsoft 365 Copilot/2026-08-25-teams-meetings-in-copilot-notebooks-android-windows-ios-web-onenote|Teams Meetings in Copilot Notebooks Android, Windows, iOS, Web (OneNote)]] · Mobile and Desktop
 - [[Changes/Microsoft 365 Copilot/2026-08-25-unified-web-and-work-chat-experience-with-dedicated-work-iq-button-windows-web-m|Unified web and work chat experience with dedicated Work IQ button Windows…]] · Editor Experience
@@ -104,7 +105,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

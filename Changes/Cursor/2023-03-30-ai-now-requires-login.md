@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 903a63f965852cdb9a2c0d1a772c65cc0122c943f7bce836399dbcf17d069c50
+machine_hash: 0b14cad3828de5dfb7f348e05076d3f27c5acb1ffea252735e90e8d31fc95476
 product: cursor
 product_name: Cursor
 record:
@@ -40,12 +40,11 @@ record:
   title: AI now requires login
   type: change
 related_changes:
+- '[[Changes/Descript/2021-03-08-descript-now-supports-google-sign-in|Google Auth]]'
 - '[[Changes/Raycast/2021-08-25-improve-on-login-start-performance|Improve on-login
   start performance]]'
 - '[[Changes/Notion/2022-06-29-synced-databases-now-in-open-beta|Synced Databases,
   now in open beta]]'
-- '[[Changes/Notion/2022-08-11-improved-reliability-of-sign-in-with-apple-on-ios|Improved
-  reliability of Sign in with Apple on iOS]]'
 source_release: '[[Releases/Cursor/cursor-2023-03-30-0-1-12-https-cursor-com-changelog-0-1-12-f3e1800c|cursor-2023-03-30-0-1-12-https-cursor-com-changelog-0-1-12-f3e1800c]]'
 source_type: cursor_changelog
 theme: account-access
@@ -57,6 +56,8 @@ type: change
 # AI now requires login
 
 **Cursor** · 2023-03-30 · [[Themes/account-access|Account and Access]] · [Official source](https://cursor.com/changelog/0-1-12) · from [[Releases/Cursor/cursor-2023-03-30-0-1-12-https-cursor-com-changelog-0-1-12-f3e1800c|v0.1.12 (2023-03-30)]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -75,14 +76,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Account and Access
 
-- Earlier: 2022-08-11 · Notion · [[Changes/Notion/2022-08-11-improved-reliability-of-sign-in-with-apple-on-ios|Improved reliability of Sign in with Apple on iOS]]
+- Earlier: 2022-06-29 · Notion · [[Changes/Notion/2022-06-29-synced-databases-now-in-open-beta|Synced Databases, now in open beta]]
 - Later: 2023-06-06 · Cursor · [[Changes/Cursor/2023-06-06-login-via-github-then-add-the-repo-you-wish-to-sync|Login via github, then add the repo you wish to sync!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

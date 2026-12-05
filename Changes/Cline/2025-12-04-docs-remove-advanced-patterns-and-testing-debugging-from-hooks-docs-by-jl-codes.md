@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 078aa01a089fe5ac97133a27013c0217f09f7ad2f0b55697cede15522353db7b
+machine_hash: 3da7253e4467a9eb69fd34ffea57abfedb8bce63b4367c4a2605531a18b13468
 product: cline
 product_name: Cline
 record:
@@ -42,8 +42,8 @@ record:
   title: 'docs: remove Advanced Patterns and Testing & Debugging from Hooks docs'
   type: change
 related_changes:
-- '[[Changes/Codex CLI/2025-12-02-4-developer-workflow-changes-in-rust-v0-64-0|4 Developer
-  Workflow changes in rust-v0.64.0]]'
+- '[[Changes/Gemini CLI/2025-12-02-improve-code-coverage-for-cli-src-ui-privacy-package-by-megha1188-in-https-githu|Improve
+  code coverage for cli/src/ui/privacy package]]'
 - '[[Changes/Gemini CLI/2025-12-02-4-developer-workflow-changes-in-v0-19-0|4 Developer
   Workflow changes in v0.19.0]]'
 - '[[Changes/Open WebUI/2025-12-02-13-developer-workflow-changes-in-v0-6-41|13 Developer
@@ -59,6 +59,8 @@ type: change
 # docs: remove Advanced Patterns and Testing & Debugging from Hooks docs
 
 **Cline** · 2025-12-04 · [[Themes/developer-workflow|Developer Workflow]] · [Official source](https://github.com/cline/cline/releases/tag/v3.40.0) · from [[Releases/Cline/cline-2025-12-04-v3-40-0-github-267309290-aef9a8dc|v3.40.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,7 +89,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
+- Earliest classified record in the tracked set (unreviewed): 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

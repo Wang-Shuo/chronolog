@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 6ba7279c497538893758f5cf4c919e9c95c236c2624fcebb86baf5014b6b01ce
+machine_hash: 891675782973f7333fa8a2e6124ed5e19f1891cf383994279f8fc4c40f9e4db0
 product: gemini
 product_name: Gemini
 record:
@@ -48,6 +48,12 @@ record:
   source_release: gemini-2024-10-06-2024-10-06-705c98d0
   source_type: gemini_changelog
   theme: apps-integrations
+  theme_review:
+    rationale: The archived excerpt supports this product/theme scope.
+    reviewed_on: '2026-11-10'
+    reviewer: Codex · archived-evidence semantic review
+    source_sha256: 7b57e7314a56240356be3300b245d11860170aac2491b5073cfdf41b63411a01
+    theme: apps-integrations
   title: Gemini can access helpful information from more apps and services
   type: change
 related_changes:
@@ -68,6 +74,8 @@ type: change
 # Gemini can access helpful information from more apps and services
 
 **Gemini** · 2024-10-06 · [[Themes/apps-integrations|Apps and Integrations]] · Launch · [Official source](https://gemini.google/us/release-notes/?hl=en) · from [[Releases/Gemini/gemini-2024-10-06-2024-10-06-705c98d0|Gemini updates — 2024-10-06]]
+
+Theme classification reviewed: 2026-11-10 · Codex · archived-evidence semantic review. This is not a capability launch-date review.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -92,7 +100,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

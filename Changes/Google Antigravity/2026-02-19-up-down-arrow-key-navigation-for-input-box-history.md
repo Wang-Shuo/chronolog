@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: e5e2a7a4f6feac5185fb29578c2c20644d4d5ed674eb9329c543eeb951369970
+machine_hash: 28d93c6512614adce10d4916b59f3d221ebd47affa4f956699066e76fa0539af
 product: google-antigravity
 product_name: Google Antigravity
 record:
@@ -58,6 +58,8 @@ type: change
 # Up/down arrow key navigation for input box history
 
 **Google Antigravity** · 2026-02-19 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://antigravity.google/releases?tab=ide&version=1.18.3) · from [[Releases/Google Antigravity/google-antigravity-2026-02-19-rel-ide-1-18-3-953db04c|IDE v1.18.3 — Settings, Artifacts, and Stability]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,7 +88,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 1d834e06a5cbc369f6499e7326f4ba80bc8813497bf257bb1abb80ffa6bf314d
+machine_hash: e93166a474c250e6222d64f6ba16bfc1c2609850330bec59af3f919837d00541
 product: midjourney
 product_name: Midjourney
 record:
@@ -63,6 +63,8 @@ type: change
 # You can hover over styles and press 'Try Style…
 
 **Midjourney** · 2025-09-04 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://updates.midjourney.com/style-explorer-v1/) · from [[Releases/Midjourney/midjourney-2025-09-04-https-updates-midjourney-com-style-explorer-v1-f748c499|Style Explorer V1]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,7 +89,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

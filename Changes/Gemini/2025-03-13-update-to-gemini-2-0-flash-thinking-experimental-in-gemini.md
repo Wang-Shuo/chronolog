@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 9d22c2cf6a2bc5d8df76ea69fc0bde29ea588f0b4fb95121e9d708645e3eaa31
+machine_hash: 5a248136206857fd369656eb4b87d47270bf07ee822975f211a1d19c40d3ff18
 product: gemini
 product_name: Gemini
 record:
@@ -79,6 +79,8 @@ type: change
 # Update to Gemini 2.0 Flash Thinking (experimental) in Gemini
 
 **Gemini** · 2025-03-13 · [[Themes/model-support|Model Support]] · [Official source](https://gemini.google/us/release-notes/?hl=en) · from [[Releases/Gemini/gemini-2025-03-13-2025-03-13-af613e5f|Gemini updates — 2025-03-13]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -109,7 +111,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

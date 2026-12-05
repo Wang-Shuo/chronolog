@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 86803ef90d4f950c9dab9286701bbb6138ca961fe88aa8905d3ce3b96bd7ff89
+machine_hash: c899e6f51a2ed0ba7c0780ef1314361791d709a3cb1a108e03b5ed04f7f8da2b
 product: google-antigravity
 product_name: Google Antigravity
 record:
@@ -64,6 +64,8 @@ type: change
 # Reliability, Performance Gains, and User Experience Polish
 
 **Google Antigravity** · 2026-08-11 · [[Themes/reliability-performance|Reliability and Performance]] · Launch · [Official source](https://antigravity.google/releases?tab=hub&version=2.7.1) · from [[Releases/Google Antigravity/google-antigravity-2026-08-11-rel-hub-2-7-1-5a73fafb|HUB v2.7.1 — Reliability, Performance Gains, and User Experience Polish]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -91,7 +93,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

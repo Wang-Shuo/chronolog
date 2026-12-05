@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 5a0659d5a31d8df6fc3d18ccfc63464c1a8bc0386fd357d539a74d1d654cbf2c
+machine_hash: dc159a00353f14562673d27382e2fca356cfb776c0e13c90280e43cacac769e8
 product: elevenlabs
 product_name: ElevenLabs
 record:
@@ -49,6 +49,7 @@ related_changes:
   Control is now disabled when ANTHROPIC_BASE_URL points at a non-Anthropic…]]'
 source_release: '[[Releases/ElevenLabs/elevenlabs-2026-06-29-2026-06-29-7be10e9c|elevenlabs-2026-06-29-2026-06-29-7be10e9c]]'
 source_type: elevenlabs_changelog
+superseded: true
 theme: apps-integrations
 title: SDK Releases
 type: change

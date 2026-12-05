@@ -8,7 +8,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 5f709fe4a9f5093d006e31e1e54d8da5802831808d209dad22d668a9dc7b8a93
+machine_hash: 4ed5bd835f646e5854012f65ed4dce359c718c3d81b64916a9145a4621d102f5
 product: raycast
 product_name: Raycast
 record:
@@ -96,7 +96,7 @@ Source: https://www.raycast.com/changelog/macos-v1/1-22-0
 
 - [[Changes/Raycast/2021-08-25-3-developer-workflow-changes-in-raycast-macos-v1-1-22-0|3 Developer Workflow changes in Raycast macos-v1 1.22.0]] · Developer Workflow
 - [[Changes/Raycast/2021-08-25-3-interface-experience-changes-in-raycast-macos-v1-1-22-0|3 Interface Experience changes in Raycast macos-v1 1.22.0]] · Interface Experience
-- [[Changes/Raycast/2021-08-25-the-configure-command-action-panel-item-on-the-root-search-will-now-always-take|The Configure Command action panel item ( ⌘ ⇧ , ) on the root search will now always…]] · Editor Experience
+- [[Changes/Raycast/2021-08-25-the-configure-command-action-panel-item-on-the-root-search-will-now-always-take|The Configure Command action panel item ( ⌘ ⇧ , ) on the root search will now always…]] · Interface Experience
 - [[Changes/Raycast/2021-08-25-contacts-added-name-to-the-action-panel-for-more-context|Contacts: Added name to the Action Panel for more context]] · Context Window
 - [[Changes/Raycast/2021-08-25-improve-on-login-start-performance|Improve on-login start performance]] · Account and Access
 - [[Changes/Raycast/2021-08-25-file-search-now-prompts-for-removable-volume-access-permission-if-required-this|File search: Now prompts for "Removable Volume" access permission if required]] · Safety and Privacy

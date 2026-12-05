@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 212b94d1a1485ccf0759396e4b938e3f940444a34c502c1d2ecb3610cf072744
+machine_hash: a7943b81ce0c60ac84e8d539afdb93a68e6bca051817053e16a9120ab9a8b9ab
 product: opencode
 product_name: OpenCode
 record:
@@ -42,8 +42,8 @@ record:
   title: Core Filter sessions at database level to improve session list loading performance
   type: change
 related_changes:
-- '[[Changes/Superwhisper/2026-02-13-whisper-model-stability-improvements|Whisper
-  model stability improvements]]'
+- '[[Changes/GitHub Copilot CLI/2026-02-14-reduced-memory-growth-in-long-sessions-by-evicting-transient-events-after-compac|Reduced
+  memory growth in long sessions by evicting transient events after compaction]]'
 - '[[Changes/GitHub Copilot CLI/2026-02-14-reduce-memory-usage-from-encoding-streaming-chunks|Reduce
   memory usage from encoding streaming chunks]]'
 - '[[Changes/Open WebUI/2026-02-14-2-reliability-and-performance-changes-in-v0-8-1|2
@@ -59,6 +59,8 @@ type: change
 # Core Filter sessions at database level to improve session list loading performance
 
 **OpenCode** · 2026-02-14 · [[Themes/reliability-performance|Reliability and Performance]] · [Official source](https://opencode.ai/changelog/v1.2.2) · from [[Releases/OpenCode/opencode-2026-02-14-v1-2-2-74a3d4b1|v1.2.2 + 1]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -83,7 +85,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

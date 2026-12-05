@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 8563aa24fcd8deb39a0834bcf60142d08657ab727a25f26499f24a1d85b9d0d3
+machine_hash: 2ff0b1deb6db92e7395dc6a2d7f15820a3993ab77f72a3c59fa026b792fa1adc
 product: notion
 product_name: Notion
 record:
@@ -71,6 +71,8 @@ type: change
 # Invite and manage members on mobile 🏃 Before, you had to be logged into Notion…
 
 **Notion** · 2020-07-02 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://www.notion.com/releases/2020-07-02) · from [[Releases/Notion/notion-2020-07-02-https-www-notion-com-releases-2020-07-02-becb4230|July 2, 2020]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -97,7 +99,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

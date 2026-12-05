@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: a4f14c63aa89c2ebaa4a0ec1ece4c2e14b183751fcac46ff14cf3b07a2c0028d
+machine_hash: 6166ff2787b181d944f262c12bd2276c96ce2f63e77ab557fc217e33b24052d3
 product: runway
 product_name: Runway
 record:
@@ -68,6 +68,8 @@ type: change
 # Video to Video in Gen-3 Alpha Turbo
 
 **Runway** · 2024-09-26 · [[Themes/multimodal|Multimodal Input]] · [Official source](https://runway.com/changelog) · from [[Releases/Runway/runway-2024-09-26-2024-09-26-video-to-video-in-gen-3-alpha-turbo-d9796ba4|Video to Video in Gen-3 Alpha Turbo]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -90,7 +92,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

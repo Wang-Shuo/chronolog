@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: launch
-machine_hash: ee8c7487ca4782f3e57dc4c8597bd5e9fd517f45867111681d168a913c4ce45e
+machine_hash: 2530a7a1fe2c90b66ced2d2ce51bde6ed1e4e6432f9e841bfbe9b4066c02c9a8
 product: elevenlabs
 product_name: ElevenLabs
 record:
@@ -121,8 +121,8 @@ record:
   title: ElevenAgents
   type: change
 related_changes:
-- '[[Changes/OpenCode/2026-04-26-core-sent-an-opencode-version-user-agent-header-with-http-requests|Core
-  Sent an opencode/version User-Agent header with HTTP requests]]'
+- '[[Changes/Superwhisper/2026-04-24-integrated-claude-code-and-open-code-agents-for-enhanced-ai-assistance|Integrated
+  Claude Code and Open Code agents for enhanced AI assistance]]'
 - '[[Changes/ElevenLabs/2026-04-27-swift-sdk|Swift SDK]]'
 - '[[Changes/ElevenLabs/2026-04-27-packages|Packages]]'
 source_release: '[[Releases/ElevenLabs/elevenlabs-2026-04-27-2026-04-27-7b6333fc|elevenlabs-2026-04-27-2026-04-27-7b6333fc]]'
@@ -136,6 +136,8 @@ type: change
 # ElevenAgents
 
 **ElevenLabs** · 2026-04-27 · [[Themes/agent-mode|Agent Mode]] · Launch · [Official source](https://elevenlabs.io/docs/changelog/2026/4/27) · from [[Releases/ElevenLabs/elevenlabs-2026-04-27-2026-04-27-7b6333fc|ElevenLabs updates — 2026-04-27]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -212,28 +214,27 @@ type: change
 ## Also in this release
 
 - [[Changes/ElevenLabs/2026-04-27-python-sdk|Python SDK]] · Voice and Audio
-- [[Changes/ElevenLabs/2026-04-27-sdk-releases|SDK Releases]] · Apps and Integrations
 - [[Changes/ElevenLabs/2026-04-27-audio-isolation|Audio Isolation]] · Voice and Audio
 - [[Changes/ElevenLabs/2026-04-27-other|Other]] · Collaboration
 - [[Changes/ElevenLabs/2026-04-27-swift-sdk|Swift SDK]] · Agent Mode
 - [[Changes/ElevenLabs/2026-04-27-new-endpoints|New Endpoints]] · Voice and Audio
 - [[Changes/ElevenLabs/2026-04-27-packages|Packages]] · Agent Mode
 - [[Changes/ElevenLabs/2026-04-27-elevenagents|ElevenAgents]] · Voice and Audio
-- [[Changes/ElevenLabs/2026-04-27-speech-to-text|Speech to Text]] · Voice and Audio
+- [[Changes/ElevenLabs/2026-04-27-speech-to-text|Speech to Text]] · Model Support
 - [[Changes/ElevenLabs/2026-04-27-javascript-sdk|JavaScript SDK]] · Voice and Audio
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Agent Mode
 
-- Earlier: 2026-04-26 · OpenCode · [[Changes/OpenCode/2026-04-26-core-sent-an-opencode-version-user-agent-header-with-http-requests|Core Sent an opencode/version User-Agent header with HTTP requests]]
+- Earlier: 2026-04-24 · Superwhisper · [[Changes/Superwhisper/2026-04-24-integrated-claude-code-and-open-code-agents-for-enhanced-ai-assistance|Integrated Claude Code and Open Code agents for enhanced AI assistance]]
 - Later: 2026-04-27 · OpenCode · [[Changes/OpenCode/2026-04-27-core-added-a-configurable-default-shell-for-terminals-and-agent-shell-commands-w|Core Added a configurable default shell for terminals and agent shell commands…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

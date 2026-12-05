@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 31c0e35f67d2c5263acbace3480170c25a4a80facbbd9d2191213acc4f2bbdb7
+machine_hash: 11d4f3759b1cae626a66a329d9857035d3d9d7de68f8212ae92e31df6834cb2f
 product: descript
 product_name: Descript
 record:
@@ -45,10 +45,10 @@ record:
     ones…
   type: change
 related_changes:
-- '[[Changes/Microsoft 365 Copilot/2026-11-04-ai-workflows-in-workflows-app-windows-mac-teams|AI
-  Workflows in Workflows app Windows, Mac (Teams)]]'
-- '[[Changes/OpenClaw/2026-11-05-allows-authorized-native-commands-to-restore-archived-source-sessions-and-report|Allows
-  authorized native commands to restore archived source sessions, and reports…]]'
+- '[[Changes/OpenHands/2026-11-03-2-collaboration-changes-in-v1-35-0|2 Collaboration
+  changes in v1.35.0]]'
+- '[[Changes/Dify/2026-11-04-4-collaboration-changes-in-1-19-0|4 Collaboration changes
+  in 1.19.0]]'
 - '[[Changes/Qoder/2026-11-05-2-collaboration-changes-in-qoder-0-5-5|2 Collaboration
   changes in Qoder 0.5.5]]'
 source_release: '[[Releases/Descript/descript-2026-11-06-6aee4d89b5b0a5f95c0b0cc2-f54c26f4|descript-2026-11-06-6aee4d89b5b0a5f95c0b0cc2-f54c26f4]]'
@@ -63,6 +63,8 @@ type: change
 # Import from other projects now shows every project in your drive, not just ones…
 
 **Descript** · 2026-11-06 · [[Themes/collaboration|Collaboration]] · [Official source](https://feedback.descript.com/changelog/release-roundupnovember-6-2026) · from [[Releases/Descript/descript-2026-11-06-6aee4d89b5b0a5f95c0b0cc2-f54c26f4|Release roundup—November 6, 2026]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -102,7 +104,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
+- Earliest classified record in the tracked set (unreviewed): 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

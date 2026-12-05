@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 9100f9c181452b6cb0f41d79d7166e636841331687f21371337fbd5db49fc075
+machine_hash: 66fe30e06b25151a8d3e7dfe4d17f179299a06e126ad99c0792c1d7c0d090928
 product: elevenlabs
 product_name: ElevenLabs
 record:
@@ -59,9 +59,10 @@ record:
   title: WhatsApp Integration
   type: change
 related_changes:
+- '[[Changes/Codex CLI/2025-12-13-2-apps-and-integrations-changes-in-rust-v0-72-0|2
+  Apps and Integrations changes in rust-v0.72.0]]'
 - '[[Changes/Codex CLI/2025-12-15-7962-docs-update-the-docs-for-openai-codex-shell-tool-mcp|♯7962
   docs: update the docs for @openai/codex-shell-tool-mcp]]'
-- '[[Changes/ElevenLabs/2025-12-15-sdk-releases|SDK Releases]]'
 - '[[Changes/ElevenLabs/2025-12-15-whatsapp-integration|WhatsApp Integration]]'
 source_release: '[[Releases/ElevenLabs/elevenlabs-2025-12-15-2025-12-15-32e7dec9|elevenlabs-2025-12-15-2025-12-15-32e7dec9]]'
 source_type: elevenlabs_changelog
@@ -74,6 +75,8 @@ type: change
 # WhatsApp Integration
 
 **ElevenLabs** · 2025-12-15 · [[Themes/apps-integrations|Apps and Integrations]] · Launch · [Official source](https://elevenlabs.io/docs/changelog/2025/12/15) · from [[Releases/ElevenLabs/elevenlabs-2025-12-15-2025-12-15-32e7dec9|ElevenLabs updates — 2025-12-15]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -92,16 +95,15 @@ type: change
 ## Also in this release
 
 - [[Changes/ElevenLabs/2025-12-15-javascript-sdk|JavaScript SDK]] · Voice and Audio
-- [[Changes/ElevenLabs/2025-12-15-android-sdk|Android SDK]] · Mobile and Desktop
+- [[Changes/ElevenLabs/2025-12-15-android-sdk|Android SDK]] · Agent Mode
 - [[Changes/ElevenLabs/2025-12-15-packages|Packages]] · Voice and Audio
 - [[Changes/ElevenLabs/2025-12-15-knowledge-base|Knowledge Base]] · Files and Data
-- [[Changes/ElevenLabs/2025-12-15-agents-platform|Agents Platform]] · Agent Mode
 - [[Changes/ElevenLabs/2025-12-15-python-sdk|Python SDK]] · Voice and Audio
 - [[Changes/ElevenLabs/2025-12-15-new-endpoints|New Endpoints]] · Files and Data
 - [[Changes/ElevenLabs/2025-12-15-text-to-speech|Text to Speech]] · Pricing Model
-- [[Changes/ElevenLabs/2025-12-15-sdk-releases|SDK Releases]] · Apps and Integrations
 - [[Changes/ElevenLabs/2025-12-15-agents-platform-ef857c|Agents Platform]] · Agent Mode
 - [[Changes/ElevenLabs/2025-12-15-whatsapp-integration|WhatsApp Integration]] · Apps and Integrations
+- [[Changes/ElevenLabs/2025-12-15-agents-platform|Agents Platform]] · Other changes
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
@@ -114,7 +116,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

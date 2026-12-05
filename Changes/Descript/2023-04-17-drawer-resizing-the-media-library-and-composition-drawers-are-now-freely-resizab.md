@@ -1,22 +1,13 @@
 ---
 card_id: descript-2023-04-17-4fb5dd
 date: '2023-04-17'
-description: 'Descript · 2023-04-17 · Editor Experience: **Drawer resizing**: The
-  Media Library and Composition Drawers are now freely [resizable and…'
-diffusion:
-  first_in_tracked: '[[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]'
-  inference: No adoption, equivalence, or causation claim.
-  lag_days: 1618
-  relation: same-theme-chronology
-  role: later-observed
-  scope: tracked-products-only
-  theme: editor-experience
-  tracked_products_count: 45
+description: 'Descript · 2023-04-17 · Other changes: **Drawer resizing**: The Media
+  Library and Composition Drawers are now freely [resizable and…'
 evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: dab2522ee11813b0b3229a0f8251088e9f63d8760d1563a8edd29001dbdaa5f6
+machine_hash: a556378d80a1aef54daef4c5b23712bd4eccf503a7e7c271657856754b58bf4c
 product: descript
 product_name: Descript
 record:
@@ -46,19 +37,14 @@ record:
   slug: drawer-resizing-the-media-library-and-composition-drawers-are-now-freely-resizab
   source_release: descript-2023-04-17-643dae58600c4309156766d8-73e550bd
   source_type: canny_changelog
-  theme: editor-experience
+  theme: uncategorized
+  theme_resolution: semantic-boundary-review-v1
+  theme_review_reason: semantic boundary requires source-context review
   title: '**Drawer resizing**: The Media Library and Composition Drawers are now freely…'
   type: change
-related_changes:
-- '[[Changes/Cursor/2023-04-06-transitioned-to-building-cursor-on-top-of-a-fork-of-vscodium|Transitioned
-  to building Cursor on top of a fork of VSCodium]]'
-- '[[Changes/Cursor/2023-04-14-hover-over-an-error-to-have-the-ai-explain-it-fix-it|Hover
-  over an error to have the AI explain it/fix it]]'
-- '[[Changes/Cursor/2023-04-16-nicer-edits-now-work-with-cmd-z|Nicer edits, now work
-  with cmd-Z]]'
 source_release: '[[Releases/Descript/descript-2023-04-17-643dae58600c4309156766d8-73e550bd|descript-2023-04-17-643dae58600c4309156766d8-73e550bd]]'
 source_type: canny_changelog
-theme: editor-experience
+theme: uncategorized
 title: 'Drawer resizing: The Media Library and Composition Drawers are now freely…'
 type: change
 ---
@@ -66,7 +52,7 @@ type: change
 <!-- chronolog:begin region="header" -->
 # **Drawer resizing**: The Media Library and Composition Drawers are now freely…
 
-**Descript** · 2023-04-17 · [[Themes/editor-experience|Editor Experience]] · [Official source](https://feedback.descript.com/changelog/version-62-release) · from [[Releases/Descript/descript-2023-04-17-643dae58600c4309156766d8-73e550bd|Version 62 Release]]
+**Descript** · 2023-04-17 · Other changes · [Official source](https://feedback.descript.com/changelog/version-62-release) · from [[Releases/Descript/descript-2023-04-17-643dae58600c4309156766d8-73e550bd|Version 62 Release]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -85,16 +71,11 @@ type: change
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Editor Experience
 
-- Earlier: 2023-04-16 · Cursor · [[Changes/Cursor/2023-04-16-nicer-edits-now-work-with-cmd-z|Nicer edits, now work with cmd-Z]]
-- Later: 2023-04-28 · Raycast · [[Changes/Raycast/2023-04-28-quick-ai-beta|Quick AI Beta]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
-## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 927ea10847a2e478e3385f5e2c9b047d3616bc60ebc78bc2d9b0287416e67ac5
+machine_hash: 68312e30a3b8968284425dc88c947e851fd465626b04c67d7d179da5141085ee
 product: runway
 product_name: Runway
 record:
@@ -46,8 +46,7 @@ record:
   title: Comments on Assets
   type: change
 related_changes:
-- '[[Changes/OpenHands/2026-08-05-chore-deps-bump-monaco-editor-from-0-55-1-to-0-56-0-in-the-monaco-group-across-1|chore(deps):
-  bump monaco-editor from 0.55.1 to 0.56.0 in the monaco group across 1…]]'
+- '[[Changes/Descript/2026-08-05-editor|Editor]]'
 - '[[Changes/Google Antigravity/2026-08-07-2-editor-experience-changes-in-hub-v2-6-0-faster-long-conversations|2
   Editor Experience changes in HUB v2.6.0 — Faster long conversations…]]'
 - '[[Changes/HeyGen/2026-08-07-proofread-version-clarity|Proofread version clarity]]'
@@ -62,6 +61,8 @@ type: change
 # Comments on Assets
 
 **Runway** · 2026-08-07 · [[Themes/editor-experience|Editor Experience]] · [Official source](https://runway.com/changelog) · from [[Releases/Runway/runway-2026-08-07-2026-08-07-comments-on-assets-66330d43|Comments on Assets]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -84,7 +85,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

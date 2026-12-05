@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: a520ff694e9e40be4f16610c1593682ef7cc64b8832309af968aa354e4e3f331
+machine_hash: 1ea1ac4599bc8e3dd41bf93d1557a98bf34771cd0a282f6c388c437eaf8c1af4
 product: open-webui
 product_name: Open WebUI
 record:
@@ -44,10 +44,10 @@ record:
   title: 2 Files and Data changes in v0.6.33
   type: change
 related_changes:
-- '[[Changes/Recraft/2025-09-23-we-ve-opened-a-waitlist-for-chat-mode-https-www-recraft-ai-chat-beta-utm-source|Get
-  early access to Chat mode]]'
 - "[[Changes/Open WebUI/2025-09-25-file-upload-handling-was-improved-to-properly-recognize-uploaded-files-even-when|\U0001F4CE
   File upload handling was improved to properly recognize uploaded files even…]]"
+- '[[Changes/Claude/2025-09-29-creating-and-editing-files-with-claude-for-pro-plans-and-mobile|Creating
+  and editing files with Claude for Pro plans and mobile]]'
 - '[[Changes/Gemini CLI/2025-10-07-2-files-and-data-changes-in-v0-8-0|2 Files and
   Data changes in v0.8.0]]'
 source_release: '[[Releases/Open WebUI/open-webui-2025-10-07-v0-6-33-github-252853067-e907999d|open-webui-2025-10-07-v0-6-33-github-252853067-e907999d]]'
@@ -61,6 +61,8 @@ type: change
 # 2 Files and Data changes in v0.6.33
 
 **Open WebUI** · 2025-10-07 · [[Themes/file-data|Files and Data]] · Digest · [Official source](https://github.com/open-webui/open-webui/releases/tag/v0.6.33) · from [[Releases/Open WebUI/open-webui-2025-10-07-v0-6-33-github-252853067-e907999d|v0.6.33]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -99,7 +101,7 @@ Source: https://github.com/open-webui/open-webui/releases/tag/v0.6.33
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-in-document-export-there-s-a-field-where-the-user-can-add-the-number-of-seconds|Timecode offset]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-in-document-export-there-s-a-field-where-the-user-can-add-the-number-of-seconds|Timecode offset]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

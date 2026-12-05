@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 8947b0b7af51b62831abfd693257e2bcda7362801f59f1995cd6fc317cb5519c
+machine_hash: 90b41b609a742075d8676bb001571bca33660f64ffdbac85ed79434c74195ded
 product: notion
 product_name: Notion
 record:
@@ -67,6 +67,8 @@ type: change
 # Interact with text in images on iOS
 
 **Notion** · 2022-10-12 · [[Themes/mobile-desktop|Mobile and Desktop]] · Launch · [Official source](https://www.notion.com/releases/2022-10-12) · from [[Releases/Notion/notion-2022-10-12-https-www-notion-com-releases-2022-10-12-e6fa59c9|Public pages that automatically expire and more]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -102,7 +104,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

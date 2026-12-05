@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 0297fc40dc201a2bc99280e422a70868606fc84add303fa924c5c1e40d66b720
+machine_hash: 86c86ea594230cce118b301951789e20d39d0b27a31475968f8e4d27a9c43bfd
 product: opencode
 product_name: OpenCode
 record:
@@ -63,6 +63,8 @@ type: change
 # Desktop Remove keyboard shortcut tooltips from new session and new workspace buttons…
 
 **OpenCode** · 2026-03-06 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://opencode.ai/changelog/v1.2.20) · from [[Releases/OpenCode/opencode-2026-03-06-v1-2-20-78c77e9c|v1.2.20 + 1]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -92,7 +94,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

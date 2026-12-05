@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 64cfd428f728fdd8abb1f9d631679db40112ad53105e41e0e1890c2d7193321e
+machine_hash: 93844d58dc3dd0f2c0f61a6440da9269b4cf0415d5b170a62944a443a91e036e
 product: lovable
 product_name: Lovable
 record:
@@ -79,6 +79,8 @@ type: change
 # A simpler Publish dialog
 
 **Lovable** · 2026-08-19 · [[Themes/safety-privacy|Safety and Privacy]] · Launch · [Official source](https://docs.lovable.dev/changelog) · from [[Releases/Lovable/lovable-2026-08-19-2026-08-19-776e1b54|Lovable updates — 2026-08-19]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -90,7 +92,7 @@ type: change
 <!-- chronolog:begin region="context" -->
 ## Also in this release
 
-- [[Changes/Lovable/2026-08-19-per-user-access-for-amazon-redshift|Per-user access for Amazon Redshift]] · Apps and Integrations
+- [[Changes/Lovable/2026-08-19-per-user-access-for-amazon-redshift|Per-user access for Amazon Redshift]] · Account and Access
 - [[Changes/Lovable/2026-08-19-faster-preview-loading|Faster preview loading]] · Reliability and Performance
 - [[Changes/Lovable/2026-08-19-lovable-can-use-your-connected-service-account-while-building|Lovable can use your connected service account while building]] · Apps and Integrations
 - [[Changes/Lovable/2026-08-19-design-systems-on-all-paid-plans|Design systems on all paid plans]] · Context Window
@@ -106,7 +108,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

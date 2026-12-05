@@ -7,7 +7,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 1045cd8bba3f348784a77635ac9da1536d4f4c49e282853ec055a431ff0f2fd6
+machine_hash: 3b068afda1674497c9dfeb1c3072471235dc09fece1c9dd567d6a576c8d933aa
 product: gemini-cli
 product_name: Gemini CLI
 record:
@@ -117,10 +117,10 @@ Source: https://github.com/google-gemini/gemini-cli/releases/tag/v0.43.0
 - [[Changes/Gemini CLI/2026-05-22-ci-implement-codebase-aware-effort-level-triage-by-cocosheng-g-in-https-github-c|ci: implement codebase-aware effort level triage]] · Editor Experience
 - [[Changes/Gemini CLI/2026-05-22-ci-release-build-and-attach-unsigned-macos-binaries-to-releases-by-ruomengz-in-h|ci(release): build and attach unsigned macOS binaries to releases]] · Mobile and Desktop
 - [[Changes/Gemini CLI/2026-05-22-2-model-support-changes-in-v0-43-0|2 Model Support changes in v0.43.0]] · Model Support
-- [[Changes/Gemini CLI/2026-05-22-3-context-window-changes-in-v0-43-0|3 Context Window changes in v0.43.0]] · Context Window
 - [[Changes/Gemini CLI/2026-05-22-feat-evals-add-shell-command-safety-evals-by-akh64bit-in-https-github-com-google|feat(evals): add shell command safety evals]] · Developer Workflow
 - [[Changes/Gemini CLI/2026-05-22-2-agent-mode-changes-in-v0-43-0|2 Agent Mode changes in v0.43.0]] · Agent Mode
 - [[Changes/Gemini CLI/2026-05-22-docs-extensions-refactor-releasing-guide-and-add-update-mechanisms-by-ruomengz-i|docs(extensions): refactor releasing guide and add update mechanisms]] · Apps and Integrations
+- [[Changes/Gemini CLI/2026-05-22-3-context-window-changes-in-v0-43-0|3 other changes in v0.43.0]] · Other changes
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->

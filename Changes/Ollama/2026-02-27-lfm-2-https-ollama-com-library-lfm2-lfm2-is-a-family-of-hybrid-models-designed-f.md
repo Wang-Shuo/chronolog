@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 55d40bb270e3dfb2a5e1df5b7ddd6bff6c3b3a51eee60c11ab61e4958433649e
+machine_hash: c9be3955c73db3ebe60bcfe3be8380eba816124efc32cca74cb01f81f1511a61
 product: ollama
 product_name: Ollama
 record:
@@ -51,10 +51,10 @@ record:
 related_changes:
 - '[[Changes/Cline/2026-02-27-4-model-support-changes-in-v3-68-0|4 Model Support changes
   in v3.68.0]]'
-- '[[Changes/Gemini CLI/2026-02-27-11-model-support-changes-in-v0-31-0|11 Model Support
-  changes in v0.31.0]]'
 - '[[Changes/LM Studio/2026-02-27-connect-to-remote-instances-of-lm-studio-load-your-models-and-use-them-as-if-the|Connect
   to remote instances of LM Studio, load your models, and use them as if they…]]'
+- '[[Changes/Ollama/2026-02-27-qwen-3-5-https-ollama-com-library-qwen3-5-a-family-of-open-source-multimodal-mod|Qwen
+  3.5((source link) a family of open-source multimodal…]]'
 source_release: '[[Releases/Ollama/ollama-2026-02-27-v0-17-4-github-291188052-d7cfa045|ollama-2026-02-27-v0-17-4-github-291188052-d7cfa045]]'
 source_type: github_releases
 theme: model-support
@@ -66,6 +66,8 @@ type: change
 # [LFM 2](https://ollama.com/library/lfm2): LFM2 is a family of hybrid models designed…
 
 **Ollama** · 2026-02-27 · [[Themes/model-support|Model Support]] · [Official source](https://github.com/ollama/ollama/releases/tag/v0.17.4) · from [[Releases/Ollama/ollama-2026-02-27-v0-17-4-github-291188052-d7cfa045|v0.17.4]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -77,7 +79,7 @@ type: change
 <!-- chronolog:begin region="context" -->
 ## Also in this release
 
-- [[Changes/Ollama/2026-02-27-qwen-3-5-https-ollama-com-library-qwen3-5-a-family-of-open-source-multimodal-mod|Qwen 3.5((source link) a family of open-source multimodal…]] · Multimodal Input
+- [[Changes/Ollama/2026-02-27-qwen-3-5-https-ollama-com-library-qwen3-5-a-family-of-open-source-multimodal-mod|Qwen 3.5((source link) a family of open-source multimodal…]] · Model Support
 - [[Changes/Ollama/2026-02-27-2-other-changes-in-v0-17-4|2 other changes in v0.17.4]] · Other changes
 <!-- chronolog:end -->
 
@@ -91,7 +93,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

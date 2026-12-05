@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: launch
-machine_hash: 550e01b549c91b908bcdf665882fc4c50a5c5ded68f8356c955426aa303b502b
+machine_hash: 906707b633de1027079b666d0fcb33fd44b7f6a708cf8bf273a62f22e317948e
 product: replit
 product_name: Replit
 record:
@@ -64,6 +64,8 @@ type: change
 # New MCP servers: Apollo and Black Forest Labs
 
 **Replit** · 2026-06-19 · [[Themes/apps-integrations|Apps and Integrations]] · Launch · [Official source](https://docs.replit.com/updates/2026/06/19/changelog) · from [[Releases/Replit/replit-2026-06-19-2026-06-19-ff036602|Replit updates — 2026-06-19]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -80,7 +82,6 @@ type: change
 - [[Changes/Replit/2026-06-19-integrations|Integrations]] · Apps and Integrations
 - [[Changes/Replit/2026-06-19-use-replit-from-claude|Use Replit from Claude]] · Apps and Integrations
 - [[Changes/Replit/2026-06-19-invite-external-guests-to-enterprise-workspaces|Invite external guests to Enterprise workspaces]] · Enterprise and Administration
-- [[Changes/Replit/2026-06-19-agent|Agent]] · Agent Mode
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
@@ -93,7 +94,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

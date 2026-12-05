@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 0b88a83ffe08f9ac84e13d29e31ddafd5d3005b18c531bdce75d6b3c889ba8e1
+machine_hash: 46f8e10acafa373d7cffb0b2f36b318e0b51dc908585a98c6349703412642dc0
 product: descript
 product_name: Descript
 record:
@@ -67,6 +67,8 @@ type: change
 # Updates to the sidebar
 
 **Descript** · 2025-07-23 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://feedback.descript.com/changelog/the-new-underlord-now-on-for-everyone-beta) · from [[Releases/Descript/descript-2025-07-23-68800d1d96f9ab50855f2e36-280ea402|The New Underlord: Now on for everyone (beta)]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -98,7 +100,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

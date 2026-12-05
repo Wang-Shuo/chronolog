@@ -1,24 +1,24 @@
 ---
 card_id: heygen-2026-07-23-bae252
 date: '2026-07-23'
-description: 'HeyGen · 2026-07-23 · Music Generation: Result: One prompt produces
+description: 'HeyGen · 2026-07-23 · Video Generation: Result: One prompt produces
   a complete video: presenter, B-roll, captions, music, and now fully custom motion
   graphics.'
 diffusion:
-  first_in_tracked: '[[Changes/Descript/2019-12-18-makes-it-easier-to-work-with-music-at-the-top-of-a-composition|Drag
-    pinned tracks into negative time -]]'
+  first_in_tracked: '[[Changes/Descript/2020-10-21-descript-now-supports-additional-video-editing-features-to-help-you-create-profe|Descript
+    now supports additional video editing features to help you create…]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 2409
+  lag_days: 2101
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
-  theme: music-generation
+  theme: video-generation
   tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 15dc0ac42e0d04be46057ec1c59a74cb53d1c2597f175566aa77ce8ce4856d15
+machine_hash: fce2ae7ccb867052003826f502e1420f65c1726c917f7347b88bc93137318725
 product: heygen
 product_name: HeyGen
 record:
@@ -40,20 +40,27 @@ record:
   slug: result-one-prompt-produces-a-complete-video-presenter-b-roll-captions-music-and
   source_release: heygen-2026-07-23-https-heygen-noticeable-news-publications-hyperframes-is-now-ins-73546d6b
   source_type: heygen_changelog
-  theme: music-generation
+  theme: video-generation
+  theme_resolution: evidence-bound-semantic-review-v1
+  theme_review:
+    rationale: One prompt produces a complete video; music is a constituent asset.
+    reviewed_on: '2026-11-10'
+    reviewer: Codex · archived-evidence semantic review
+    source_sha256: 33abbb08bb8578d90086b15b3f02d2b3939172cd13ad50af46c37fdb719c12af
+    theme: video-generation
   title: 'Result: One prompt produces a complete video: presenter, B-roll, captions,
     music…'
   type: change
 related_changes:
-- '[[Changes/Suno/2026-07-15-record-using-your-voice-or-type-in-your-song-lyrics-using-your-keyboard|Record
-  using your voice or type in your song lyrics using your keyboard]]'
-- '[[Changes/Suno/2026-07-15-suno-now-lives-in-your-imessage-keyboard-ios-users-can-create-and-send-songs-and|Suno
-  now lives in your iMessage keyboard. iOS users can create and send songs…]]'
-- '[[Changes/Suno/2026-07-20-drag-the-new-duration-slider-in-the-create-form-to-pick-your-song-length|Duration
-  Slider on Web]]'
+- '[[Changes/OpenClaw/2026-07-13-after-one-generated-video-clip-is-ready-a-different-next-clip-can-start-immediat|After
+  one generated video clip is ready, a different next clip can start immediately…]]'
+- '[[Changes/Runway/2026-07-22-runway-mcp-now-supports-seedance-2-0-video-generation-in-4k-resolution-just-expl|Seedance
+  2.0 4K]]'
+- '[[Changes/HeyGen/2026-07-23-the-agent-can-source-web-images-and-stock-or-generate-its-own-video-and-photos-a|The
+  agent can source web images and stock, or generate its own video and photos…]]'
 source_release: '[[Releases/HeyGen/heygen-2026-07-23-https-heygen-noticeable-news-publications-hyperframes-is-now-ins-73546d6b|heygen-2026-07-23-https-heygen-noticeable-news-publications-hyperframes-is-now-ins-73546d6b]]'
 source_type: heygen_changelog
-theme: music-generation
+theme: video-generation
 title: 'Result: One prompt produces a complete video: presenter, B-roll, captions,
   music…'
 type: change
@@ -62,7 +69,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # Result: One prompt produces a complete video: presenter, B-roll, captions, music…
 
-**HeyGen** · 2026-07-23 · [[Themes/music-generation|Music Generation]] · [Official source](https://heygen.noticeable.news/publications/hyperframes-is-now-inside-video-agent) · from [[Releases/HeyGen/heygen-2026-07-23-https-heygen-noticeable-news-publications-hyperframes-is-now-ins-73546d6b|HyperFrames is now inside Video Agent]]
+**HeyGen** · 2026-07-23 · [[Themes/video-generation|Video Generation]] · [Official source](https://heygen.noticeable.news/publications/hyperframes-is-now-inside-video-agent) · from [[Releases/HeyGen/heygen-2026-07-23-https-heygen-noticeable-news-publications-hyperframes-is-now-ins-73546d6b|HyperFrames is now inside Video Agent]]
+
+Theme classification reviewed: 2026-11-10 · Codex · archived-evidence semantic review. This is not a capability launch-date review.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -82,16 +91,16 @@ type: change
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Music Generation
+## Nearby in Video Generation
 
-- Earlier: 2026-07-20 · Suno · [[Changes/Suno/2026-07-20-drag-the-new-duration-slider-in-the-create-form-to-pick-your-song-length|Duration Slider on Web]]
-- Later: 2026-07-31 · Suno · [[Changes/Suno/2026-07-31-songs-that-look-as-good-as-they-sound|Songs that look as good as they sound]]
+- Earlier: 2026-07-22 · Runway · [[Changes/Runway/2026-07-22-runway-mcp-now-supports-seedance-2-0-video-generation-in-4k-resolution-just-expl|Seedance 2.0 4K]]
+- Later: 2026-08-05 · Runway · [[Changes/Runway/2026-08-05-minimax-hailuo-3-0-is-now-live-on-runway-dev-generate-video-from-text-image-or-v|MiniMax Hailuo 3.0]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-12-18 · Descript · [[Changes/Descript/2019-12-18-makes-it-easier-to-work-with-music-at-the-top-of-a-composition|Drag pinned tracks into negative time -]]
+- Earliest classified record in the tracked set (unreviewed): 2020-10-21 · Descript · [[Changes/Descript/2020-10-21-descript-now-supports-additional-video-editing-features-to-help-you-create-profe|Descript now supports additional video editing features to help you create…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

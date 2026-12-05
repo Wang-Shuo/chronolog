@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: b6853922aeac68c9ff202ee20e00e281e14e11aa297a17767285ec3311c363fe
+machine_hash: 9f51ef26b65ad900f0f7364de16b9274d6dea5691e3592fd90baff169c64f3d0
 product: raycast
 product_name: Raycast
 record:
@@ -63,6 +63,8 @@ type: change
 # My Schedule: Google Meet links will now open with the account associated with the event
 
 **Raycast** · 2022-02-09 · [[Themes/automation-scheduling|Automation and Scheduling]] · [Official source](https://www.raycast.com/changelog/macos-v1/1-28-0) · from [[Releases/Raycast/raycast-2022-02-09-macos-v1-1-28-0-f2fe8162|Raycast macos-v1 1.28.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -90,7 +92,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-change-gain-with-volume-automation|Change gain, with volume automation]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-change-gain-with-volume-automation|Change gain, with volume automation]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: b100d22ad946ed215f6fef2e86d364f8d75fa07bd47f0625de8644ac90d6fad6
+machine_hash: b6ddd5cacbf8ef581161b7bef8585bcf747a68cda28e370bf95bacfbcf15a15e
 product: lovable
 product_name: Lovable
 record:
@@ -53,8 +53,9 @@ record:
   title: 'App + chat connectors: beehiiv and Ramp'
   type: change
 related_changes:
+- '[[Changes/Devin/2026-10-05-fetch-a-single-code-scan-via-api-and-mcp|Fetch a Single
+  Code Scan via API and MCP]]'
 - '[[Changes/ElevenLabs/2026-10-05-swift-sdk|Swift SDK]]'
-- '[[Changes/ElevenLabs/2026-10-05-sdk-releases|SDK releases]]'
 - '[[Changes/GitHub Copilot CLI/2026-10-05-5-apps-and-integrations-changes-in-v1-0-92|5
   Apps and Integrations changes in v1.0.92]]'
 source_release: '[[Releases/Lovable/lovable-2026-10-05-2026-10-05-4039c076|lovable-2026-10-05-2026-10-05-4039c076]]'
@@ -68,6 +69,8 @@ type: change
 # App + chat connectors: beehiiv and Ramp
 
 **Lovable** · 2026-10-05 · [[Themes/apps-integrations|Apps and Integrations]] · Launch · [Official source](https://docs.lovable.dev/changelog) · from [[Releases/Lovable/lovable-2026-10-05-2026-10-05-4039c076|Lovable updates — 2026-10-05]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -97,7 +100,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

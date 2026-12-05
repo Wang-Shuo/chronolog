@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 15548a45d4c6a49855faf880fbd39444e9370640c27522b8b85e8a7ea4bf1a75
+machine_hash: c835c9399d5e64137cd8938f8c53b5dd5a1050179903628f112bea5894b15b49
 product: kimi-code
 product_name: Kimi Code
 record:
@@ -42,10 +42,9 @@ record:
   title: Plugins can contribute system prompt instructions through `systemPrompt`…
   type: change
 related_changes:
-- '[[Changes/Lovable/2026-07-29-app-chat-connectors-amazon-redshift-and-microsoft-fabric|App
-  + chat connectors: Amazon Redshift and Microsoft Fabric]]'
 - '[[Changes/Microsoft 365 Copilot/2026-07-29-admins-can-now-edit-user-mappings-and-query-filters-for-servicenow-connector-web|Admins
   can now edit user mappings and query filters for ServiceNow Connector…]]'
+- '[[Changes/Windsurf/2026-07-29-devin-desktop|Devin Desktop]]'
 - '[[Changes/GitHub Copilot CLI/2026-07-30-2-apps-and-integrations-changes-in-v1-0-76|2
   Apps and Integrations changes in v1.0.76]]'
 source_release: '[[Releases/Kimi Code/kimi-code-2026-07-30-0-31-0-8a1e748f|kimi-code-2026-07-30-0-31-0-8a1e748f]]'
@@ -59,6 +58,8 @@ type: change
 # Plugins can contribute system prompt instructions through `systemPrompt`…
 
 **Kimi Code** · 2026-07-30 · [[Themes/apps-integrations|Apps and Integrations]] · [Official source](https://github.com/MoonshotAI/kimi-code/blob/main/docs/en/release-notes/changelog.md) · from [[Releases/Kimi Code/kimi-code-2026-07-30-0-31-0-8a1e748f|Kimi Code 0.31.0 (2026-07-30)]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -85,7 +86,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

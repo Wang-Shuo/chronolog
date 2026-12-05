@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 3c276580529de3c9d875af5b1f6a0ae83eb22eb35ba5cef70f5c5cccb4fc9d1c
+machine_hash: ce2a858bb8f99b661131e0506683a7632bb9084f6f1c666827669878d31c60c2
 product: chatgpt
 product_name: ChatGPT
 record:
@@ -57,6 +57,8 @@ type: change
 # Advanced data analysis
 
 **ChatGPT** · 2024-12-13 · [[Themes/file-data|Files and Data]] · [Official source](https://help.openai.com/en/articles/6825453-chatgpt-release-notes#projects-in-chatgpt) · from [[Releases/ChatGPT/chatgpt-2024-12-13-projects-in-chatgpt-01b98e1c|Projects in ChatGPT]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -83,7 +85,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-in-document-export-there-s-a-field-where-the-user-can-add-the-number-of-seconds|Timecode offset]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-in-document-export-there-s-a-field-where-the-user-can-add-the-number-of-seconds|Timecode offset]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

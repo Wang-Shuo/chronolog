@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: af10afa39398ed7311ac44f1e35d3292ed4d6bad08c9cc3722102e4ca864f196
+machine_hash: 0fb05c9344dc9ed088156dc4612e9cb522ae86bc286baafc3441351c60aa24cf
 product: devin
 product_name: Devin
 record:
@@ -45,8 +45,8 @@ record:
   title: Enterprise API v3 Updates
   type: change
 related_changes:
-- '[[Changes/Devin/2025-11-27-enterprise-api-v3-git-permissions-bulk-create-improvements|Enterprise
-  API v3 Git Permissions Bulk Create Improvements]]'
+- '[[Changes/Open WebUI/2025-11-24-looking-for-an-enterprise-plan-https-docs-openwebui-com-enterprise-speak-with-ou|
+  Looking for an Enterprise Plan((source link)]]'
 - '[[Changes/Cline/2025-12-02-add-enterprise-to-readme-by-reneehuang1-in-https-github-com-cline-cline-pull-758|add
   enterprise to readme]]'
 - '[[Changes/Open WebUI/2025-12-02-2-enterprise-and-administration-changes-in-v0-6-41|2
@@ -62,6 +62,8 @@ type: change
 # Enterprise API v3 Updates
 
 **Devin** · 2025-12-05 · [[Themes/enterprise-admin|Enterprise and Administration]] · Launch · [Official source](https://docs.devin.ai/release-notes/2025) · from [[Releases/Devin/devin-2025-12-05-2025-12-05-a5f5ba3b|Devin updates — 2025-12-05]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -89,7 +91,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
+- Earliest classified record in the tracked set (unreviewed): 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

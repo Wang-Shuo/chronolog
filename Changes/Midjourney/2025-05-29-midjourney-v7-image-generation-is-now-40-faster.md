@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 8b7c3275b879acd217e1c0208b620a6257d5efb314481bf0f14cecd58bdb68ec
+machine_hash: 361741f28e84df5db51cd4f98704522a25d543bdd450bf957c8b21b0e5becb37
 product: midjourney
 product_name: Midjourney
 record:
@@ -78,6 +78,8 @@ type: change
 # Midjourney V7 image generation is now ~40% faster!
 
 **Midjourney** · 2025-05-29 · [[Themes/image-generation|Image Generation]] · Launch · [Official source](https://updates.midjourney.com/faster-v7-ideas-ranking-party-and-better-moderation/) · from [[Releases/Midjourney/midjourney-2025-05-29-https-updates-midjourney-com-faster-v7-ideas-ranking-party-and-b-f00e9838|Faster V7, ideas ranking party, and better moderation]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -110,7 +112,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-06-26 · Descript · [[Changes/Descript/2023-06-26-text-to-image-generation|Text-to-image generation]]
+- Earliest classified record in the tracked set (unreviewed): 2023-06-26 · Descript · [[Changes/Descript/2023-06-26-text-to-image-generation|Text-to-image generation]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

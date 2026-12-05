@@ -1,23 +1,24 @@
 ---
 card_id: microsoft-365-copilot-2026-07-01-4dfa78
 date: '2026-07-01'
-description: 'Microsoft 365 Copilot · 2026-07-01 · Editor Experience: Copilot Search
+description: 'Microsoft 365 Copilot · 2026-07-01 · Search and Browsing: Copilot Search
   can now match on a person''s department, and you can find/lookup all people in a
   given…'
 diffusion:
-  first_in_tracked: '[[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]'
+  first_in_tracked: '[[Changes/Descript/2020-05-28-added-ability-to-batch-delete-ignore-search-results|Added
+    ability to batch delete/ignore search results]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 2789
+  lag_days: 2225
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
-  theme: editor-experience
+  theme: search-browsing
   tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: dc4536460da847799aa131b00662a84df6250c032f7bebb1cc99fe8b10908146
+machine_hash: cf59c6f1b7d1c62efa42a284460df2c8a4004fcb7da3cf7f7d30193826dbdb3c
 product: microsoft-365-copilot
 product_name: Microsoft 365 Copilot
 record:
@@ -39,22 +40,21 @@ record:
   slug: copilot-search-matches-on-people-s-department-web-microsoft-365-copilot-app
   source_release: microsoft-365-copilot-2026-07-01-2026-07-01-070e4e1f
   source_type: m365_copilot_changelog
-  theme: editor-experience
-  theme_matches: []
-  theme_resolution: manual-semantic-rule-v1
+  theme: search-browsing
+  theme_resolution: semantic-boundary-review-v1
   title: Copilot Search Matches on People's Department [Web] (Microsoft 365 Copilot
     app)
   type: change
 related_changes:
-- '[[Changes/Microsoft 365 Copilot/2026-07-01-copilot-analytics-all-licensed-user-page-copilot-dashboard-web-viva-insights|Copilot
-  Analytics: "All"- licensed user page Copilot dashboard Web (Viva Insights)]]'
-- '[[Changes/Microsoft 365 Copilot/2026-07-01-mind-maps-in-copilot-notebooks-windows-web-microsoft-365-copilot-app|Mind
-  maps in Copilot Notebooks Windows, Web (Microsoft 365 Copilot app)]]'
-- '[[Changes/Microsoft 365 Copilot/2026-07-01-apply-brand-kit-and-style-to-visual-creations-in-copilot-chat-windows-mac-web-mi|Apply
-  brand kit and style to visual creations in Copilot chat Windows, Mac…]]'
+- '[[Changes/Open WebUI/2026-06-29-8-search-and-browsing-changes-in-v0-10-0|8 Search
+  and Browsing changes in v0.10.0]]'
+- '[[Changes/OpenClaw/2026-06-30-more-official-channel-provider-and-web-search-plugins-can-now-be-installed-or-re|More
+  official channel, provider, and web-search plugins can now be installed…]]'
+- '[[Changes/GitHub Copilot CLI/2026-07-01-browse-resume-and-switch-between-sessions-from-the-agents-screen|Browse,
+  resume, and switch between sessions from the agents screen]]'
 source_release: '[[Releases/Microsoft 365 Copilot/microsoft-365-copilot-2026-07-01-2026-07-01-070e4e1f|microsoft-365-copilot-2026-07-01-2026-07-01-070e4e1f]]'
 source_type: m365_copilot_changelog
-theme: editor-experience
+theme: search-browsing
 title: Copilot Search Matches on People's Department Web (Microsoft 365 Copilot app)
 type: change
 ---
@@ -62,7 +62,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # Copilot Search Matches on People's Department [Web] (Microsoft 365 Copilot app)
 
-**Microsoft 365 Copilot** · 2026-07-01 · [[Themes/editor-experience|Editor Experience]] · Launch · [Official source](https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes#july-01-2026) · from [[Releases/Microsoft 365 Copilot/microsoft-365-copilot-2026-07-01-2026-07-01-070e4e1f|Microsoft 365 Copilot updates — 2026-07-01]]
+**Microsoft 365 Copilot** · 2026-07-01 · [[Themes/search-browsing|Search and Browsing]] · Launch · [Official source](https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes#july-01-2026) · from [[Releases/Microsoft 365 Copilot/microsoft-365-copilot-2026-07-01-2026-07-01-070e4e1f|Microsoft 365 Copilot updates — 2026-07-01]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -90,7 +92,7 @@ type: change
 - [[Changes/Microsoft 365 Copilot/2026-07-01-copilot-notebook-in-onenote-for-iphone-and-ipad-ios-onenote|Copilot Notebook in OneNote for iPhone and iPad iOS (OneNote)]] · Mobile and Desktop
 - [[Changes/Microsoft 365 Copilot/2026-07-01-reference-a-teams-meeting-or-chat-when-creating-a-presentation-with-agent-mode-i|Reference a Teams meeting or chat when creating a presentation with Agent Mode…]] · Agent Mode
 - [[Changes/Microsoft 365 Copilot/2026-07-01-edit-capability-for-selecting-permission-reading-option-for-existing-servicenow|Edit capability for selecting permission reading option for existing ServiceNow…]] · Safety and Privacy
-- [[Changes/Microsoft 365 Copilot/2026-07-01-copilot-chat-in-outlook-expands-to-reason-over-inbox-calendar-and-enterprise-dat|Copilot Chat in Outlook expands to reason over inbox, calendar, and enterprise data…]] · Mobile and Desktop
+- [[Changes/Microsoft 365 Copilot/2026-07-01-copilot-chat-in-outlook-expands-to-reason-over-inbox-calendar-and-enterprise-dat|Copilot Chat in Outlook expands to reason over inbox, calendar, and enterprise data…]] · Enterprise and Administration
 - [[Changes/Microsoft 365 Copilot/2026-07-01-scheduled-prompts-for-agents-windows-mac-web-microsoft-365-copilot-app|Scheduled prompts for Agents Windows, Mac, Web (Microsoft 365 Copilot app)]] · Agent Mode
 - [[Changes/Microsoft 365 Copilot/2026-07-01-multimodal-capture-in-copilot-notebooks-iphone-ios-onenote|Multimodal capture in Copilot Notebooks (iPhone) iOS (OneNote)]] · Multimodal Input
 - [[Changes/Microsoft 365 Copilot/2026-07-01-create-word-documents-from-copilot-notebooks-windows-web-microsoft-365-copilot-a|Create Word documents from Copilot Notebooks Windows, Web (Microsoft 365 Copilot app)]] · Files and Data
@@ -103,16 +105,16 @@ type: change
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Editor Experience
+## Nearby in Search and Browsing
 
-- Earlier: 2026-07-01 · GitHub Copilot CLI · [[Changes/GitHub Copilot CLI/2026-07-01-2-editor-experience-changes-in-v1-0-68|2 Editor Experience changes in v1.0.68]]
-- Later: 2026-07-01 · Open WebUI · [[Changes/Open WebUI/2026-07-01-2-editor-experience-changes-in-v0-10-2|2 Editor Experience changes in v0.10.2]]
+- Earlier: 2026-07-01 · GitHub Copilot CLI · [[Changes/GitHub Copilot CLI/2026-07-01-browse-resume-and-switch-between-sessions-from-the-agents-screen|Browse, resume, and switch between sessions from the agents screen]]
+- Later: 2026-07-01 · Open WebUI · [[Changes/Open WebUI/2026-07-01-web-search-domain-filtering-domain-allow-and-block-rules-for-web-search-results|🔒 Web search domain filtering. Domain allow and block rules for web search…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2020-05-28 · Descript · [[Changes/Descript/2020-05-28-added-ability-to-batch-delete-ignore-search-results|Added ability to batch delete/ignore search results]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

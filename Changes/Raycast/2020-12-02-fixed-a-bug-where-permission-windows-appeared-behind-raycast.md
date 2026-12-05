@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: fix
-machine_hash: db48697645c8a6f78abc31cb57f6042010b7b195318070c02924f2cfda1a222f
+machine_hash: 3a3f90f33f3a02527027695860254be138ae50e7a661bca12d983ccbb86606aa
 product: raycast
 product_name: Raycast
 record:
@@ -59,6 +59,8 @@ type: change
 # Fixed a bug where permission windows appeared behind Raycast
 
 **Raycast** · 2020-12-02 · [[Themes/safety-privacy|Safety and Privacy]] · Fix · [Official source](https://www.raycast.com/changelog/macos-v1/1-3-0) · from [[Releases/Raycast/raycast-2020-12-02-macos-v1-1-3-0-454adfc9|Raycast macos-v1 1.3.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,7 +89,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

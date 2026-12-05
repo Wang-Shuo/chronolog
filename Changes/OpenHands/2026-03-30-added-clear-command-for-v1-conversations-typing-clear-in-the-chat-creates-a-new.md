@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 4eaf8c7b147b0ff841925348d19b7fa4ea4cb2c86a011422b33dcaf050e04f63
+machine_hash: 3c708efe679e63e30415fc899edd685840f729ddcdc740efc3cab2ada0042cc2
 product: openhands
 product_name: OpenHands
 record:
@@ -68,6 +68,8 @@ type: change
 # Added /clear command for V1 conversations
 
 **OpenHands** · 2026-03-30 · [[Themes/safety-privacy|Safety and Privacy]] · [Official source](https://github.com/OpenHands/OpenHands/releases/tag/1.6.0) · from [[Releases/OpenHands/openhands-2026-03-30-1-6-0-github-303268521-e953c7dd|1.6.0 - 2026-03-30]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -94,7 +96,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

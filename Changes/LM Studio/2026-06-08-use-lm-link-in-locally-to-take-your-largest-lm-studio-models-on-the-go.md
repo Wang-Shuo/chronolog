@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: b857be6a14beabb2c30501917f767b5837187ab1e288f974e333e5e9a7e11277
+machine_hash: 5ea06a872424c3e4a574976f33e7761c0b1abf883f4f06247c5f3a02f5a48b8f
 product: lm-studio
 product_name: LM Studio
 record:
@@ -55,6 +55,8 @@ type: change
 # Use LM Link in Locally to take your largest LM Studio models on the go
 
 **LM Studio** · 2026-06-08 · [[Themes/model-support|Model Support]] · [Official source](https://lmstudio.ai/changelog/lmstudio/lmstudio-v0.4.16) · from [[Releases/LM Studio/lm-studio-2026-06-08-0-4-16-1cb33f2a|LM Studio 0.4.16]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -82,7 +84,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

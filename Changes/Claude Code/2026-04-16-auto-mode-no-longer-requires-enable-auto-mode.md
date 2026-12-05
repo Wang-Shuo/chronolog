@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 767560d2dedbb08e815a7219aef8ebaba3403552b170c286991f2b82b6bf9ba2
+machine_hash: cd8eddbcf14c77cc95cb946da7efc041ef5a2082010a5ccce57c399e677f7939
 product: claude-code
 product_name: Claude Code
 record:
@@ -37,6 +37,13 @@ record:
   source_release: claude-code-2026-04-16-v2-1-111-github-309911692-a3025e78
   source_type: github_releases
   theme: agent-mode
+  theme_review:
+    rationale: 'Capability evidence also supports this primary theme: Remove the enable-auto-mode
+      flag requirement for Auto mode.'
+    reviewed_on: '2026-11-10'
+    reviewer: Codex · archived-evidence semantic review
+    source_sha256: 50e1fe8c3dd092a1dbcb31992ee6f746fb4fada9cc3897541e0eb5e58dafe347
+    theme: agent-mode
   title: Auto mode no longer requires `--enable-auto-mode`
   type: change
 related_changes:
@@ -55,6 +62,8 @@ type: change
 # Auto mode no longer requires `--enable-auto-mode`
 
 **Claude Code** · 2026-04-16 · [[Themes/agent-mode|Agent Mode]] · [Official source](https://github.com/anthropics/claude-code/releases/tag/v2.1.111) · from [[Releases/Claude Code/claude-code-2026-04-16-v2-1-111-github-309911692-a3025e78|v2.1.111]]
+
+Theme classification reviewed: 2026-11-10 · Codex · archived-evidence semantic review. This is not a capability launch-date review.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -89,7 +98,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

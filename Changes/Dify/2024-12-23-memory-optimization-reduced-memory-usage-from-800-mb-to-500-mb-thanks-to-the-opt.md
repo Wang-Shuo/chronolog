@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 43a440de056bf3ce50e0d983d2c75f7086181173996f54619938454dc5fcd478
+machine_hash: f22eba38b3609e98998e59a35ee6e217d8c692e833e15dff71e384c542e8f4d2
 product: dify
 product_name: Dify
 record:
@@ -61,6 +61,8 @@ type: change
 # **Memory Optimization**: Reduced memory usage from 800+ MB to 500+ MB, thanks…
 
 **Dify** · 2024-12-23 · [[Themes/reliability-performance|Reliability and Performance]] · [Official source](https://github.com/langgenius/dify/releases/tag/0.14.2) · from [[Releases/Dify/dify-2024-12-23-0-14-2-github-192090325-3f4a7c5b|v0.14.2]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,7 +89,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

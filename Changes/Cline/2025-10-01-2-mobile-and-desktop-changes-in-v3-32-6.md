@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: bde7f0d00b8d7e00b7a02abb5080b3a5217ee52786183414187f48c2b466fe33
+machine_hash: f86a9808e63c9742c5c671bebe741c1c79c564d22284907c794a18d0322dcbd0
 product: cline
 product_name: Cline
 record:
@@ -42,12 +42,12 @@ record:
   title: 2 Mobile and Desktop changes in v3.32.6
   type: change
 related_changes:
+- '[[Changes/Superwhisper/2025-09-15-tahoe-icon-claude-improvements|Tahoe Icon & Claude
+  Improvements]]'
+- '[[Changes/ChatGPT/2025-09-17-the-thinking-time-toggle-is-live-today-on-chatgpt-com-settings-you-choose-on-the|The
+  thinking-time toggle is live today on chatgpt.com]]'
 - '[[Changes/Raycast/2025-09-18-app-icons-updated-custom-app-icons-with-a-nested-concentric-border-to-align-with|App
   Icons : Updated custom app icons with a nested concentric border to align…]]'
-- '[[Changes/Superwhisper/2025-09-23-macos-26-design-ultra-translation-updates|macOS
-  26 Design & Ultra Translation Updates]]'
-- '[[Changes/Claude/2025-09-29-creating-and-editing-files-with-claude-for-pro-plans-and-mobile|Creating
-  and editing files with Claude for Pro plans and mobile]]'
 source_release: '[[Releases/Cline/cline-2025-10-01-v3-32-6-github-251594849-7d74d052|cline-2025-10-01-v3-32-6-github-251594849-7d74d052]]'
 source_type: github_releases
 theme: mobile-desktop
@@ -59,6 +59,8 @@ type: change
 # 2 Mobile and Desktop changes in v3.32.6
 
 **Cline** · 2025-10-01 · [[Themes/mobile-desktop|Mobile and Desktop]] · Digest · [Official source](https://github.com/cline/cline/releases/tag/v3.32.6) · from [[Releases/Cline/cline-2025-10-01-v3-32-6-github-251594849-7d74d052|Cline CLI v3.32.6]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -81,14 +83,14 @@ Source: https://github.com/cline/cline/releases/tag/v3.32.6
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Mobile and Desktop
 
-- Earlier: 2025-09-29 · Claude · [[Changes/Claude/2025-09-29-creating-and-editing-files-with-claude-for-pro-plans-and-mobile|Creating and editing files with Claude for Pro plans and mobile]]
+- Earlier: 2025-09-18 · Raycast · [[Changes/Raycast/2025-09-18-app-icons-updated-custom-app-icons-with-a-nested-concentric-border-to-align-with|App Icons : Updated custom app icons with a nested concentric border to align…]]
 - Later: 2025-10-03 · Codex CLI · [[Changes/Codex CLI/2025-10-03-experimental-reduce-repetitive-approval-for-read-only-commands-on-windows-4269|(experimental) Reduce repetitive approval for read-only commands on Windows (♯4269)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

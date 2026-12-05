@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 10eba65a15412717efea1edaceba75cc06c25d447dc304ec826e0683c377b6a1
+machine_hash: 1ae51b81192037ba7cf862bc8a537c107846a79b3038a4ccaff4406b9edc0888
 product: descript
 product_name: Descript
 record:
@@ -50,12 +50,12 @@ record:
   title: Instant speaker creation
   type: change
 related_changes:
-- '[[Changes/Descript/2023-09-28-this-tool-can-be-used-to-address-problems-with-audio-drift-in-an-audio-or-video|This
-  tool can be used to address problems with audio drift in an audio or video file…]]'
 - '[[Changes/Descript/2023-09-28-repair-audio-drift-added-a-new-file-repair-tool-https-help-descript-com-hc-en-us|
   Repair audio drift: Added a new file repair…]]'
 - '[[Changes/Superwhisper/2023-10-11-realtime-audio-soundwave-visualization|Realtime
   audio soundwave visualization]]'
+- '[[Changes/Descript/2023-10-17-a-major-advancement-in-speed-quality-of-ai-speech|A
+  major advancement in speed & quality of AI speech]]'
 source_release: '[[Releases/Descript/descript-2023-10-17-6529b7089d86ac6046817e11-eb5c0e53|descript-2023-10-17-6529b7089d86ac6046817e11-eb5c0e53]]'
 source_type: canny_changelog
 theme: voice
@@ -67,6 +67,8 @@ type: change
 # Instant speaker creation
 
 **Descript** · 2023-10-17 · [[Themes/voice|Voice and Audio]] · Launch · [Official source](https://feedback.descript.com/changelog/introducing-ai-speakers) · from [[Releases/Descript/descript-2023-10-17-6529b7089d86ac6046817e11-eb5c0e53|Introducing AI Speakers]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -84,7 +86,7 @@ type: change
 <!-- chronolog:begin region="context" -->
 ## Also in this release
 
-- [[Changes/Descript/2023-10-17-a-major-advancement-in-speed-quality-of-ai-speech|A major advancement in speed & quality of AI speech]] · Reliability and Performance
+- [[Changes/Descript/2023-10-17-a-major-advancement-in-speed-quality-of-ai-speech|A major advancement in speed & quality of AI speech]] · Voice and Audio
 - [[Changes/Descript/2023-10-17-overdub-generation-improvements|Overdub generation improvements]] · Voice and Audio
 - [[Changes/Descript/2023-10-17-speaker-label-dropdown-revamp|Speaker label dropdown revamp]] · Voice and Audio
 <!-- chronolog:end -->
@@ -99,7 +101,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 1a8435d983fcb1d9e909a1e07d46f39d810ef5548d49bba2868cd6c7fbc6fc60
+machine_hash: eaed6f35afa063425946e44e0a49a1304f339ae4dfbeb113b83ac25b811fcebe
 product: gemini
 product_name: Gemini
 record:
@@ -72,6 +72,8 @@ type: change
 # Ask Gemini to remember the things you care about
 
 **Gemini** · 2025-03-13 · [[Themes/editor-experience|Editor Experience]] · Launch · [Official source](https://gemini.google/us/release-notes/?hl=en) · from [[Releases/Gemini/gemini-2025-03-13-2025-03-13-af613e5f|Gemini updates — 2025-03-13]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -102,7 +104,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

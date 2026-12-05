@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 4bb051a84fef28b9c31bac7c951646ff4f3c502838d7afdea4a4943f815e8d44
+machine_hash: acf9abeedb2b22ccf9207533e445cabde29065446de15e50ff2994ee52f555a1
 product: cline
 product_name: Cline
 record:
@@ -42,8 +42,8 @@ record:
   title: 2 Context Window changes in v3.25.3
   type: change
 related_changes:
-- '[[Changes/Gemini CLI/2025-08-14-6-context-window-changes-in-v0-1-21|6 Context Window
-  changes in v0.1.21]]'
+- '[[Changes/OpenHands/2025-08-13-2-context-window-changes-in-0-52-0|2 Context Window
+  changes in 0.52.0]]'
 - '[[Changes/AnythingLLM/2025-08-15-3-context-window-changes-in-v1-8-5|3 Context Window
   changes in v1.8.5]]'
 - '[[Changes/Cline/2025-08-15-auto-compact-context-management-by-0xtoshii-in-https-github-com-cline-cline-pull|auto
@@ -59,6 +59,8 @@ type: change
 # 2 Context Window changes in v3.25.3
 
 **Cline** · 2025-08-16 · [[Themes/context-window|Context Window]] · Digest · [Official source](https://github.com/cline/cline/releases/tag/v3.25.3) · from [[Releases/Cline/cline-2025-08-16-v3-25-3-github-240406878-320ae97e|v3.25.3]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -90,7 +92,7 @@ Source: https://github.com/cline/cline/releases/tag/v3.25.3
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

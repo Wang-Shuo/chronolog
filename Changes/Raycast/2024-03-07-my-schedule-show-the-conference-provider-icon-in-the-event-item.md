@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: dfaa6c0459cc5516998e85597ce9a10297b320287005f6a487ebe4fd9fed4c2a
+machine_hash: e998686a2b1a46ddc585667e40bbcd4c777bdcf86baf2cb05f2c61a467361ccf
 product: raycast
 product_name: Raycast
 record:
@@ -60,6 +60,8 @@ type: change
 # My Schedule: Show the conference provider icon in the event item
 
 **Raycast** · 2024-03-07 · [[Themes/automation-scheduling|Automation and Scheduling]] · [Official source](https://www.raycast.com/changelog/macos-v1/1-69-0) · from [[Releases/Raycast/raycast-2024-03-07-macos-v1-1-69-0-1d13a5dc|Raycast macos-v1 1.69.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -88,7 +90,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-change-gain-with-volume-automation|Change gain, with volume automation]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-change-gain-with-volume-automation|Change gain, with volume automation]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

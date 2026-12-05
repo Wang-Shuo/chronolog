@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 375a9f2b0b739c1308c9c6c6eca345ad66e4d0c3e1e4e4f99ba8a86e9f92bcbc
+machine_hash: 7cd761792583bb7a548993beff13bac481b8a7e2112751d8475ab8aee4d523e2
 product: google-antigravity
 product_name: Google Antigravity
 record:
@@ -40,6 +40,12 @@ record:
   source_release: google-antigravity-2026-10-28-rel-hub-2-28-1-7097502c
   source_type: antigravity_changelog
   theme: apps-integrations
+  theme_review:
+    rationale: The archived excerpt supports this product/theme scope.
+    reviewed_on: '2026-11-10'
+    reviewer: Codex · archived-evidence semantic review
+    source_sha256: 91a810c7da8590c66c90004c1b57da4666665874fcc9fa56e0af23db7d5cf8d7
+    theme: apps-integrations
   title: A plugin's page now shows its developer and version, with links to its website…
   type: change
 related_changes:
@@ -60,6 +66,8 @@ type: change
 # A plugin's page now shows its developer and version, with links to its website…
 
 **Google Antigravity** · 2026-10-28 · [[Themes/apps-integrations|Apps and Integrations]] · [Official source](https://antigravity.google/releases?tab=hub&version=2.28.1) · from [[Releases/Google Antigravity/google-antigravity-2026-10-28-rel-hub-2-28-1-7097502c|HUB v2.28.1 — Conversation navigator and third party tools notice]]
+
+Theme classification reviewed: 2026-11-10 · Codex · archived-evidence semantic review. This is not a capability launch-date review.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,7 +94,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

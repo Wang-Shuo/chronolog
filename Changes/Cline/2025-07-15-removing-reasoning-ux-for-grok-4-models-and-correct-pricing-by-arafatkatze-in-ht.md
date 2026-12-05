@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: pricing
-machine_hash: 660a7e73ca9661583db0b477a6fbcfb3a9d285edd9fcc5ce48b10a7122eb49ce
+machine_hash: 67f9e787b946efe0a26a6ca45316062060852abed77dbdf50ac45374e80fb8a6
 product: cline
 product_name: Cline
 record:
@@ -51,6 +51,13 @@ record:
     score: 50
     theme: pricing-model
   theme_resolution: manual-semantic-rule-v1
+  theme_review:
+    rationale: The mixed item explicitly includes a pricing correction for the named
+      model.
+    reviewed_on: '2026-11-10'
+    reviewer: Codex · archived-evidence semantic review
+    source_sha256: 3552806893535d07abc72606b8a4cc4f71345982f9cb3bdf933e55881cb5ac5e
+    theme: pricing-model
   title: Removing reasoning UX for Grok 4 models and correct pricing
   type: change
 related_changes:
@@ -70,6 +77,8 @@ type: change
 # Removing reasoning UX for Grok 4 models and correct pricing
 
 **Cline** · 2025-07-15 · [[Themes/pricing-model|Pricing Model]] · Pricing · [Official source](https://github.com/cline/cline/releases/tag/v3.18.15) · from [[Releases/Cline/cline-2025-07-15-v3-18-15-github-232396752-aa5b28a8|v3.18.15]]
+
+Theme classification reviewed: 2026-11-10 · Codex · archived-evidence semantic review. This is not a capability launch-date review.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -97,7 +106,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

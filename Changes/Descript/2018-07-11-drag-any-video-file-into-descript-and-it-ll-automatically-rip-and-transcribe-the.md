@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: f33e5be2ee494c694156378716030b17d8611878e12d9e1f11d7502cbbe3bfa1
+machine_hash: aecd2ebfc4ddc1fce5869ab14634f1a1d2968a86b2d56a67a514c352f7c579d6
 product: descript
 product_name: Descript
 record:
@@ -57,6 +57,8 @@ type: change
 # Support for video file formats
 
 **Descript** · 2018-07-11 · [[Themes/voice|Voice and Audio]] · [Official source](https://feedback.descript.com/changelog/support-for-video-file-formats) · from [[Releases/Descript/descript-2018-07-11-5d2804d94a60f650a6153e84-d8ad15a8|Support for video file formats]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -79,7 +81,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -1,0 +1,31 @@
+{
+  "site": "_pipeline/p0-verification-20261110-r7/site",
+  "base_url": "http://127.0.0.1:8766",
+  "pages": [
+    {
+      "path": "Changes/Dify/2025-05-27-2-voice-and-audio-changes-in-1-4-1.html",
+      "title_and_theme": "Interface Experience",
+      "literal_video_audio_element_names_preserved": true,
+      "review_status_distinguishes_classification_from_capability_launch_date": true,
+      "screenshot": "browser-r7-dify.jpg"
+    },
+    {
+      "path": "Themes/memory.html",
+      "reviewed_classifications": 11,
+      "unreviewed_candidates": 318,
+      "capability_empty_state": "No capability evidence has been verified for this theme.",
+      "earliest_classified_index_folded": true,
+      "candidate_archive_folded": true
+    },
+    {
+      "path": "Themes/agent-mode.html",
+      "reviewed_classifications": 34,
+      "unreviewed_candidates": 1319,
+      "reviewed_earliest_row_present": true,
+      "unknown_products": "Not verified",
+      "earliest_classified_index_folded": true,
+      "candidate_archive_folded": true
+    }
+  ],
+  "scope": "Local desktop browser checks of title, evidence text and review boundaries. Not a fresh full UX, accessibility or mobile audit."
+}

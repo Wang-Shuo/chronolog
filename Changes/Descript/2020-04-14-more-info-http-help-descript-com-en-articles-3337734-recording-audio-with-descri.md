@@ -1,22 +1,12 @@
 ---
 card_id: descript-2020-04-14-4a5763
 date: '2020-04-14'
-description: 'Descript · 2020-04-14 · Voice and Audio: More info: http://help.descript.com/en/articles/3337734-recording-audio-with-descript'
-diffusion:
-  first_in_tracked: '[[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support
-    for Inline Notes]]'
-  inference: No adoption, equivalence, or causation claim.
-  lag_days: 645
-  relation: same-theme-chronology
-  role: later-observed
-  scope: tracked-products-only
-  theme: voice
-  tracked_products_count: 45
+description: 'Descript · 2020-04-14 · Other changes: More info: http://help.descript.com/en/articles/3337734-recording-audio-with-descript'
 evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 2d3f1d362b49eead072940dfbb7e722c8b61504a2c56e640959eccd5026322bc
+machine_hash: 26b464c89d5273492fb176c700c544785cf2113b0bfff1d5dc8ec77223cdf269
 product: descript
 product_name: Descript
 record:
@@ -35,19 +25,14 @@ record:
   slug: more-info-http-help-descript-com-en-articles-3337734-recording-audio-with-descri
   source_release: descript-2020-04-14-5e954ce522c96c06c8f3f1e4-b128a957
   source_type: canny_changelog
-  theme: voice
+  theme: uncategorized
+  theme_resolution: semantic-boundary-review-v1
+  theme_review_reason: semantic boundary requires source-context review
   title: 'More info: http://help.descript.com/en/articles/3337734-recording-audio-with-descript'
   type: change
-related_changes:
-- '[[Changes/Descript/2019-10-08-we-now-support-flac-files-or-free-lossless-audio-codec-file-which-is-an-open-sou|Added
-  support for FLAC files]]'
-- '[[Changes/Descript/2019-11-10-we-overhauled-our-audio-playback-engine-you-ll-notice-that-playback-is-much-snap|Performance
-  improvements on complex audio Projects]]'
-- '[[Changes/Descript/2019-12-18-now-you-can-add-add-track-level-effects-in-descript-use-our-compressor-to-smooth|Now
-  you can add add track-level effects in Descript]]'
 source_release: '[[Releases/Descript/descript-2020-04-14-5e954ce522c96c06c8f3f1e4-b128a957|descript-2020-04-14-5e954ce522c96c06c8f3f1e4-b128a957]]'
 source_type: canny_changelog
-theme: voice
+theme: uncategorized
 title: 'More info: (source link)'
 type: change
 ---
@@ -55,7 +40,7 @@ type: change
 <!-- chronolog:begin region="header" -->
 # More info: http://help.descript.com/en/articles/3337734-recording-audio-with-descript
 
-**Descript** · 2020-04-14 · [[Themes/voice|Voice and Audio]] · [Official source](https://feedback.descript.com/changelog/live-transcription) · from [[Releases/Descript/descript-2020-04-14-5e954ce522c96c06c8f3f1e4-b128a957|Live Transcription]]
+**Descript** · 2020-04-14 · Other changes · [Official source](https://feedback.descript.com/changelog/live-transcription) · from [[Releases/Descript/descript-2020-04-14-5e954ce522c96c06c8f3f1e4-b128a957|Live Transcription]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -71,16 +56,11 @@ type: change
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Voice and Audio
 
-- Earlier: 2019-12-18 · Descript · [[Changes/Descript/2019-12-18-now-you-can-add-add-track-level-effects-in-descript-use-our-compressor-to-smooth|Now you can add add track-level effects in Descript]]
-- Later: 2020-04-14 · Descript · [[Changes/Descript/2020-04-14-convert-overdub-to-normal-audio|Convert Overdub to normal audio]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
-## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

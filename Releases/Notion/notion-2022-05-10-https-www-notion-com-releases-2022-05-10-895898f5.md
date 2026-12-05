@@ -2,8 +2,8 @@
 changes_count: 3
 date: '2022-05-10'
 description: 'Notion release New API, integrations & link previews on 2022-05-10:
-  3 tracked changes across Presentation Creation, Search and Browsing, Other changes'
-machine_hash: 382e0bc3a535d8d995039a9f4946e7c6d986baa2b7f18f1360115a5f8ef7bdfb
+  3 tracked changes across Artifact Creation, Search and Browsing, Other changes'
+machine_hash: 23a3fe4be6aab4152421cc5b748be9d309be74b70f9ebda886ec4dee5bc2da44
 product: notion
 product_name: Notion
 record:
@@ -45,7 +45,7 @@ Tracked 3 cards from 21 candidate lines; 2 lines pending review.
 
 ## Change Cards
 <!-- chronolog:begin region="cards" -->
-- [[Changes/Notion/2022-05-10-bring-files-from-pitch-amplitude-grid-hex-into-notion|Bring files from Pitch, Amplitude, GRID & Hex into Notion]] · Presentation Creation · Launch
+- [[Changes/Notion/2022-05-10-bring-files-from-pitch-amplitude-grid-hex-into-notion|Bring files from Pitch, Amplitude, GRID & Hex into Notion]] · Artifact Creation · Launch
 - [[Changes/Notion/2022-05-10-integrate-your-workspace-with-census-rootly-bardeen-ai|Integrate your workspace with Census, Rootly & Bardeen.ai]] · Search and Browsing · Launch
 - [[Changes/Notion/2022-05-10-2-other-changes-in-new-api-integrations-link-previews|2 other changes in New API, integrations & link previews]] · Other changes · Digest
 <!-- chronolog:end -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: change
-machine_hash: 5a5f4c5a6649fa2c0e2eed508a77b7d226b17178cd7c65c5a4bf4f0c827ca15b
+machine_hash: 0cd5f96fb4fad04a5232cf8de29ec0a8d275b5a5894b9a119157c021c57cc172
 product: ollama
 product_name: Ollama
 record:
@@ -77,6 +77,8 @@ type: change
 # The interactive agent now receives the current working directory for better project…
 
 **Ollama** · 2026-07-16 · [[Themes/projects-workspaces|Projects and Workspaces]] · [Official source](https://github.com/ollama/ollama/releases/tag/v0.32.1) · from [[Releases/Ollama/ollama-2026-07-16-v0-32-1-github-354673173-8c5519c6|v0.32.1]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -103,7 +105,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2022-12-15 · ChatGPT · [[Changes/ChatGPT/2022-12-15-conversation-history-you-ll-soon-be-able-to-view-past-conversations-with-chatgpt|Conversation history: You’ll soon be able to view past conversations with ChatGPT…]]
+- Earliest classified record in the tracked set (unreviewed): 2022-12-15 · ChatGPT · [[Changes/ChatGPT/2022-12-15-conversation-history-you-ll-soon-be-able-to-view-past-conversations-with-chatgpt|Conversation history: You’ll soon be able to view past conversations with ChatGPT…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

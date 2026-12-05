@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: ae15deb034fae4c28f604f00e06293e9d9918bca51fde535fa6b3319232bec02
+machine_hash: 441f7698aa5bd0b4092862b002f7159214d742d7114f8c9576504addcde833e2
 product: v0
 product_name: v0
 record:
@@ -61,6 +61,8 @@ type: change
 # Project Settings in the Sidebar
 
 **v0** · 2025-12-02 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://v0.app/changelog#2025-12-02-project-settings-sidebar) · from [[Releases/v0/v0-2025-12-02-2025-12-02-project-settings-sidebar-c5eaca51|Project Settings in the Sidebar]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -85,7 +87,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

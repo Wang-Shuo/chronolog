@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: a78615f896fe0a2293848f4302bbd52ba1b1cb59158b28ad33b9397b331e9d5c
+machine_hash: c6122c2508d8d7989cb9fbcb6c77fc10b0b4d05717e4173eb7b43e985fce32f7
 product: descript
 product_name: Descript
 record:
@@ -62,6 +62,8 @@ type: change
 # **Font weights**: The font weight is now a separate section under [Text…
 
 **Descript** · 2023-05-31 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://feedback.descript.com/changelog/version-65-release) · from [[Releases/Descript/descript-2023-05-31-647676233b52ad094d8a2d93-3440a3c3|Version 65 Release]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,7 +89,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

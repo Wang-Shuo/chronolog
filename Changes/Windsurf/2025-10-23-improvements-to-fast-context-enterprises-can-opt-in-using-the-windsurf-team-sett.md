@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: d88dd5f40bcadba2b854f2e63532cac50b0e2dfd12f1bdea5ed8d104b26f6711
+machine_hash: 4e83a3d98a53f0a4c6bb5521d719d283e3e0856c051264d9e832351f84514c1c
 product: windsurf
 product_name: Windsurf
 record:
@@ -61,6 +61,8 @@ type: change
 # Improvements to Fast Context
 
 **Windsurf** · 2025-10-23 · [[Themes/context-window|Context Window]] · [Official source](https://docs.devin.ai/desktop/changelog#v1-12-25) · from [[Releases/Windsurf/windsurf-2025-10-23-v1-12-25-cb6cd022|v1.12.25]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,7 +89,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

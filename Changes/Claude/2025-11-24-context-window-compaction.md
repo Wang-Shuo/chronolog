@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 6d015cd0dea55183f108011607f8e68d2f1bf9c1d6be7b54be330d30957f6f5c
+machine_hash: 5c720d44b1e52fcaa8b9cea9f6815478867f7ba4cc4b45eccb87bb13a706755a
 product: claude
 product_name: Claude
 record:
@@ -49,10 +49,10 @@ record:
   title: Context window compaction
   type: change
 related_changes:
-- '[[Changes/Cursor/2025-11-21-rules-in-home-folder-cursor-rules-will-be-included-in-context|Rules
-  in home folder (~/.cursor/rules) will be included in context]]'
-- '[[Changes/ElevenLabs/2025-11-21-generate-single-use-token-https-elevenlabs-io-docs-api-reference-tokens-create|Generate
-  single-use token((source link)]]'
+- '[[Changes/Codex CLI/2025-11-19-6-context-window-changes-in-rust-v0-59-0|6 Context
+  Window changes in rust-v0.59.0]]'
+- '[[Changes/Codex CLI/2025-11-20-ux-fixes-corrected-reasoning-display-preserved-review-footer-context-after-revie|UX
+  fixes: corrected reasoning display, preserved review footer context after…]]'
 - '[[Changes/Windsurf/2025-11-21-fast-context|Fast Context]]'
 source_release: '[[Releases/Claude/claude-2025-11-24-2025-11-24-cdb8bf98|claude-2025-11-24-2025-11-24-cdb8bf98]]'
 source_type: claude_changelog
@@ -65,6 +65,8 @@ type: change
 # Context window compaction
 
 **Claude** · 2025-11-24 · [[Themes/context-window|Context Window]] · Launch · [Official source](https://support.claude.com/en/articles/12138966-release-notes#h_39421a1c59) · from [[Releases/Claude/claude-2025-11-24-2025-11-24-cdb8bf98|Claude updates — 2025-11-24]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -90,7 +92,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -1,24 +1,24 @@
 ---
 card_id: lovable-2026-06-23-5dbfeb
 date: '2026-06-23'
-description: 'Lovable · 2026-06-23 · Apps and Integrations: Lovable is now a verified
-  app in the Okta Integration Network. Workspace admins and owners can search for
-  Lovable…'
+description: 'Lovable · 2026-06-23 · Enterprise and Administration: Lovable is now
+  a verified app in the Okta Integration Network. Workspace admins and owners can
+  search for…'
 diffusion:
-  first_in_tracked: '[[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If
-    you have a recording with each speaker with a different microphone, or saved…]]'
+  first_in_tracked: '[[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export
+    members as CSV (for Enterprise Plans) Quickly download a list of the people…]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 2748
+  lag_days: 2352
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
-  theme: apps-integrations
+  theme: enterprise-admin
   tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: bd762f220a46f37303e92e97387b75f216df96300a46f6709a70d6329de94ec6
+machine_hash: 539edde75accac8603025e9981c027b61dd465007253263b60859dfe88e8df87
 product: lovable
 product_name: Lovable
 record:
@@ -49,29 +49,26 @@ record:
   slug: set-up-okta-sso-and-scim-from-the-okta-app-catalog
   source_release: lovable-2026-06-23-2026-06-23-478b64ef
   source_type: lovable_changelog
-  theme: apps-integrations
-  theme_matches:
-  - matched_terms:
-    - integration
-    score: 50
-    theme: apps-integrations
-  - matched_terms:
-    - admins
-    score: 50
+  theme: enterprise-admin
+  theme_resolution: evidence-bound-semantic-review-v1
+  theme_review:
+    rationale: Workspace admins provision organization SSO and SCIM through Okta.
+    reviewed_on: '2026-11-10'
+    reviewer: Codex · archived-evidence semantic review
+    source_sha256: 23f860ef0ac734550532394e8a8cadb27cf28191f119207d65394823099950f5
     theme: enterprise-admin
-  theme_resolution: manual-semantic-rule-v1
   title: Set up Okta SSO and SCIM from the Okta app catalog
   type: change
 related_changes:
-- '[[Changes/Claude/2026-06-23-delegate-work-to-claude-in-slack-with-claude-tag|Delegate
-  work to Claude in Slack with Claude Tag]]'
-- '[[Changes/Claude Code/2026-06-23-2-apps-and-integrations-changes-in-v2-1-187|2
-  Apps and Integrations changes in v2.1.187]]'
-- '[[Changes/GitHub Copilot CLI/2026-06-23-8-apps-and-integrations-changes-in-v1-0-64|8
-  Apps and Integrations changes in v1.0.64]]'
+- '[[Changes/Lovable/2026-06-22-filter-audit-logs-by-restricted-projects|Filter audit
+  logs by restricted projects]]'
+- '[[Changes/Lovable/2026-06-22-tanstack-start-is-now-the-default-for-enterprise-apps|TanStack
+  Start is now the default for Enterprise apps]]'
+- '[[Changes/Lovable/2026-06-23-workspace-insights-for-enterprise-governance|Workspace
+  insights for Enterprise governance]]'
 source_release: '[[Releases/Lovable/lovable-2026-06-23-2026-06-23-478b64ef|lovable-2026-06-23-2026-06-23-478b64ef]]'
 source_type: lovable_changelog
-theme: apps-integrations
+theme: enterprise-admin
 title: Set up Okta SSO and SCIM from the Okta app catalog
 type: change
 ---
@@ -79,7 +76,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # Set up Okta SSO and SCIM from the Okta app catalog
 
-**Lovable** · 2026-06-23 · [[Themes/apps-integrations|Apps and Integrations]] · Launch · [Official source](https://docs.lovable.dev/changelog) · from [[Releases/Lovable/lovable-2026-06-23-2026-06-23-478b64ef|Lovable updates — 2026-06-23]]
+**Lovable** · 2026-06-23 · [[Themes/enterprise-admin|Enterprise and Administration]] · Launch · [Official source](https://docs.lovable.dev/changelog) · from [[Releases/Lovable/lovable-2026-06-23-2026-06-23-478b64ef|Lovable updates — 2026-06-23]]
+
+Theme classification reviewed: 2026-11-10 · Codex · archived-evidence semantic review. This is not a capability launch-date review.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -97,16 +96,16 @@ type: change
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Apps and Integrations
+## Nearby in Enterprise and Administration
 
-- Earlier: 2026-06-23 · GitHub Copilot CLI · [[Changes/GitHub Copilot CLI/2026-06-23-8-apps-and-integrations-changes-in-v1-0-64|8 Apps and Integrations changes in v1.0.64]]
-- Later: 2026-06-24 · Claude Code · [[Changes/Claude Code/2026-06-24-2-apps-and-integrations-changes-in-v2-1-191|2 Apps and Integrations changes in v2.1.191]]
+- Earlier: 2026-06-22 · Lovable · [[Changes/Lovable/2026-06-22-tanstack-start-is-now-the-default-for-enterprise-apps|TanStack Start is now the default for Enterprise apps]]
+- Later: 2026-06-24 · Devin · [[Changes/Devin/2026-06-24-add-enterprise-members-when-sso-is-required|Add Enterprise Members When SSO Is Required]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

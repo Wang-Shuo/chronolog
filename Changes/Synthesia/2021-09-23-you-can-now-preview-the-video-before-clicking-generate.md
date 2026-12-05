@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: d3b05df6f91cd906d13249202824831ef283fe0147da8c99104b16c250a9a080
+machine_hash: 6cbea68bf1c81be7bfef1b771832e24cf9d2633059efbb19eec4a6e0d9ec3d46
 product: synthesia
 product_name: Synthesia
 record:
@@ -58,6 +58,8 @@ type: change
 # Video previews
 
 **Synthesia** · 2021-09-23 · [[Themes/multimodal|Multimodal Input]] · [Official source](https://www.synthesia.io/updates/video-previews) · from [[Releases/Synthesia/synthesia-2021-09-23-https-www-synthesia-io-updates-video-previews-246cd918|Video previews]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -74,13 +76,13 @@ type: change
 ## Nearby in Multimodal Input
 
 - Earlier: 2021-09-21 · Descript · [[Changes/Descript/2021-09-21-custom-video-thumbnails|Custom video thumbnails]]
-- Later: 2021-11-26 · Synthesia · [[Changes/Synthesia/2021-11-26-you-can-now-embed-synthesia-videos-directly-on-your-website-edits-in-studio-upda|Video embeds]]
+- Later: 2021-11-16 · Descript · [[Changes/Descript/2021-11-16-pause-screen-recordings-on-macos|Pause screen recordings on macOS]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

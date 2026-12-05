@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 61e4af7a5037d1d406ec0b4005ef79dca87d8615563cb5c4e029ca3ddd5c5380
+machine_hash: 791684d3f264a53efc02fa463667e08c61d7357c02669da0093652d12722f045
 product: notion
 product_name: Notion
 record:
@@ -48,8 +48,8 @@ record:
   title: and search across Linear
   type: change
 related_changes:
-- '[[Changes/Devin/2025-06-26-enterprise-connected-accounts-ui|Enterprise Connected
-  Accounts UI]]'
+- '[[Changes/Synthesia/2025-06-25-we-re-super-excited-to-introduce-interactivity-to-our-enterprise-customer-and-cr|Make
+  your videos interactive]]'
 - '[[Changes/Replit/2025-06-27-teams-and-enterprise|Teams and Enterprise]]'
 - '[[Changes/Replit/2025-07-04-teams-and-enterprise|Teams and Enterprise]]'
 source_release: '[[Releases/Notion/notion-2025-07-10-https-www-notion-com-releases-2025-07-10-ecf58afd|notion-2025-07-10-https-www-notion-com-releases-2025-07-10-ecf58afd]]'
@@ -63,6 +63,8 @@ type: change
 # and search across Linear
 
 **Notion** · 2025-07-10 · [[Themes/enterprise-admin|Enterprise and Administration]] · Launch · [Official source](https://www.notion.com/releases/2025-07-10) · from [[Releases/Notion/notion-2025-07-10-https-www-notion-com-releases-2025-07-10-ecf58afd|Notion 2.52: Everything is database]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -76,7 +78,7 @@ type: change
 
 - [[Changes/Notion/2025-07-10-databases-got-a-makeover|Databases got a makeover]] · Interface Experience
 - [[Changes/Notion/2025-07-10-lots-of-improvements|Lots of improvements!]] · Mobile and Desktop
-- [[Changes/Notion/2025-07-10-search-gmail-with-enterprise-search|Search Gmail with Enterprise Search]] · Enterprise and Administration
+- [[Changes/Notion/2025-07-10-search-gmail-with-enterprise-search|Search Gmail with Enterprise Search]] · Safety and Privacy
 - [[Changes/Notion/2025-07-10-build-with-replit-manage-with-notion|Build with Replit, manage with Notion]] · Apps and Integrations
 <!-- chronolog:end -->
 
@@ -90,7 +92,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
+- Earliest classified record in the tracked set (unreviewed): 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

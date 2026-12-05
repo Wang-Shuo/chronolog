@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 3c94a3b4ae3f9eabad23edd5b73b3b127dc9fb0b2e71667cbf04ac3efa14af0d
+machine_hash: d81a3a28b0d4bb25a986a561f59eedbc6bd4da9a14b85229ed20b7a5a59c6201
 product: granola
 product_name: Granola
 record:
@@ -61,6 +61,8 @@ type: change
 # Introducing Recipes, in the all-new Granola Chat
 
 **Granola** · 2025-09-30 · [[Themes/meeting-notes|Meeting Notes]] · Launch · [Official source](https://www.granola.ai/blog/say-hello-to-recipes) · from [[Releases/Granola/granola-2025-09-30-https-www-granola-ai-blog-say-hello-to-recipes-6bb985b8|Introducing Recipes, in the all-new Granola Chat]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -83,7 +85,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2021-06-29 · Notion · [[Changes/Notion/2021-06-29-embed-sketch-designs-excalidraw-drawings-framer-prototypes|Embed Sketch designs, Excalidraw drawings & Framer prototypes]]
+- Earliest classified record in the tracked set (unreviewed): 2021-06-29 · Notion · [[Changes/Notion/2021-06-29-embed-sketch-designs-excalidraw-drawings-framer-prototypes|Embed Sketch designs, Excalidraw drawings & Framer prototypes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 0bf6ec0c5b3e95260072ced112cad88eb9fb787bc84873b1ae531df9cee0b2b6
+machine_hash: 03c308886095e17c63ddb40b5374d5a95a6cce3f0d10a3f4790127b7a27f77fa
 product: ollama
 product_name: Ollama
 record:
@@ -46,12 +46,12 @@ record:
     adds…
   type: change
 related_changes:
-- '[[Changes/OpenClaw/2026-09-03-on-linux-managed-local-model-and-embedding-services-are-preferred-as-the-out-of|On
-  Linux, managed local model and embedding services are preferred…]]'
 - '[[Changes/Qoder/2026-09-03-faster-app-startup-and-smoother-streaming-in-long-sessions|Faster
   app startup and smoother streaming in long sessions]]'
 - '[[Changes/Claude Code/2026-09-04-improved-streaming-performance-already-rendered-blocks-are-no-longer-re-checked|Improved
   streaming performance]]'
+- '[[Changes/Superwhisper/2026-09-04-lower-memory-use-during-long-recordings|Lower
+  memory use during long recordings]]'
 source_release: '[[Releases/Ollama/ollama-2026-09-05-v0-34-0-github-383028723-ab16dad6|ollama-2026-09-05-v0-34-0-github-383028723-ab16dad6]]'
 source_type: github_releases
 theme: reliability-performance
@@ -64,6 +64,8 @@ type: change
 # This release also improves structured output performance on Apple Silicon, adds…
 
 **Ollama** · 2026-09-05 · [[Themes/reliability-performance|Reliability and Performance]] · [Official source](https://github.com/ollama/ollama/releases/tag/v0.34.0) · from [[Releases/Ollama/ollama-2026-09-05-v0-34-0-github-383028723-ab16dad6|v0.34.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -76,20 +78,19 @@ type: change
 ## Also in this release
 
 - [[Changes/Ollama/2026-09-05-ollama-models-can-now-be-used-directly-in-chatgpt-desktop-so-you-can-keep-your-e|Ollama models can now be used directly in ChatGPT Desktop, so you can keep…]] · Model Support
-- [[Changes/Ollama/2026-09-05-img-width-1374-height-1300-alt-cleanshot-2026-09-08-at-11-04-07-am-2x-src-https|img…]] · Other changes
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Reliability and Performance
 
-- Earlier: 2026-09-04 · Claude Code · [[Changes/Claude Code/2026-09-04-improved-streaming-performance-already-rendered-blocks-are-no-longer-re-checked|Improved streaming performance]]
+- Earlier: 2026-09-04 · Superwhisper · [[Changes/Superwhisper/2026-09-04-lower-memory-use-during-long-recordings|Lower memory use during long recordings]]
 - Later: 2026-09-05 · OpenClaw · [[Changes/OpenClaw/2026-09-05-3-reliability-and-performance-changes-in-v2026-9-2|3 Reliability and Performance changes in v2026.9.2]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

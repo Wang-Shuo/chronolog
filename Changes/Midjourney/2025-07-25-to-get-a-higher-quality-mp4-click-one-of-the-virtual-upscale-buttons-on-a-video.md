@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: e8c4e4d39070309868a95db87ce7be3041cdb1da1cf1b1362eeb71902033da1d
+machine_hash: 56c1e67a9d29be09d700272fef413e43933874a05458f31b71a76fce8dd55702
 product: midjourney
 product_name: Midjourney
 record:
@@ -46,8 +46,8 @@ record:
     a video
   type: change
 related_changes:
-- '[[Changes/Gemini CLI/2025-07-11-feature-commands-refactor-slash-command-vision-for-the-future-by-abhipatel12-in|feature(commands)
-  - Refactor Slash Command + Vision For the Future]]'
+- '[[Changes/Descript/2025-07-15-new-in-labs-upload-from-mobile|New in Labs—Upload
+  from Mobile]]'
 - '[[Changes/Cline/2025-07-16-add-vision-capability-to-moonshot-v1-by-saoudrizwan-in-https-github-com-cline-cl|Add
   vision capability to moonshot v1]]'
 - '[[Changes/Descript/2025-07-17-add-branding-to-video-pages-showcase-your-logo-and-drive-name-on-published-pages|Add
@@ -64,6 +64,8 @@ type: change
 # To get a higher-quality .mp4, click one of the virtual upscale buttons on a video
 
 **Midjourney** · 2025-07-25 · [[Themes/multimodal|Multimodal Input]] · [Official source](https://updates.midjourney.com/looping-and-end-frame-for-video-video-in-the-discord-bot/) · from [[Releases/Midjourney/midjourney-2025-07-25-https-updates-midjourney-com-looping-and-end-frame-for-video-vid-41d087fb|Looping and End Frame for Video + Video in the Discord Bot]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -91,7 +93,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

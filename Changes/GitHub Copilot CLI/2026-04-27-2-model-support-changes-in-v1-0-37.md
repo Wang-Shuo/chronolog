@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 0aff4937beb770cb1e2e91201144b1447852c21f9bf9e05defdf6cfdb891e8ac
+machine_hash: 7614bf8143722e5452737fb790d984665373009ac1341a00953d01cd93633fe6
 product: github-copilot-cli
 product_name: GitHub Copilot CLI
 record:
@@ -45,12 +45,11 @@ record:
   title: 2 Model Support changes in v1.0.37
   type: change
 related_changes:
-- '[[Changes/Replit/2026-04-24-security-agent-reviews-your-whole-codebase|Security
-  Agent reviews your whole codebase]]'
 - '[[Changes/OpenCode/2026-04-25-core-gpt-5-5-with-openai-oauth-now-uses-the-correct-context-limits-to-avoid-comp|Core
   GPT-5.5 with OpenAI OAuth now uses the correct context limits to avoid…]]'
 - '[[Changes/OpenCode/2026-04-26-core-fixed-openrouter-deepseek-reasoning-output-handling|Core
   Fixed OpenRouter DeepSeek reasoning output handling]]'
+- '[[Changes/ElevenLabs/2026-04-27-speech-to-text|Speech to Text]]'
 source_release: '[[Releases/GitHub Copilot CLI/github-copilot-cli-2026-04-27-v1-0-37-github-314304065-a4bb7d0c|github-copilot-cli-2026-04-27-v1-0-37-github-314304065-a4bb7d0c]]'
 source_type: github_releases
 theme: model-support
@@ -62,6 +61,8 @@ type: change
 # 2 Model Support changes in v1.0.37
 
 **GitHub Copilot CLI** · 2026-04-27 · [[Themes/model-support|Model Support]] · Digest · [Official source](https://github.com/github/copilot-cli/releases/tag/v1.0.37) · from [[Releases/GitHub Copilot CLI/github-copilot-cli-2026-04-27-v1-0-37-github-314304065-a4bb7d0c|1.0.37]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,14 +87,14 @@ Source: https://github.com/github/copilot-cli/releases/tag/v1.0.37
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Model Support
 
-- Earlier: 2026-04-26 · OpenCode · [[Changes/OpenCode/2026-04-26-core-fixed-openrouter-deepseek-reasoning-output-handling|Core Fixed OpenRouter DeepSeek reasoning output handling]]
+- Earlier: 2026-04-27 · ElevenLabs · [[Changes/ElevenLabs/2026-04-27-speech-to-text|Speech to Text]]
 - Later: 2026-04-27 · Midjourney · [[Changes/Midjourney/2026-04-27-we-re-preparing-some-major-aesthetic-updates-for-v8-1-8-2-and-we-want-your-help|We're preparing some major aesthetic updates for v8.1/8.2 and we want your help…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

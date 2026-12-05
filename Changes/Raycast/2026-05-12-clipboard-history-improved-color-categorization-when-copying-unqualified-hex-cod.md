@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 1c6da13427dc3994faaafc218f6525811db2732b4786a50a7930fa51a4569b07
+machine_hash: 8bc8619a593587e52866118761c4bda5f4bf3c70e3a085a29e0e8eab23d9b566
 product: raycast
 product_name: Raycast
 record:
@@ -61,6 +61,8 @@ type: change
 # Clipboard History : Improved color categorization when copying unqualified hex codes…
 
 **Raycast** · 2026-05-12 · [[Themes/apps-integrations|Apps and Integrations]] · [Official source](https://www.raycast.com/changelog/macos/0-58) · from [[Releases/Raycast/raycast-2026-05-12-macos-0-58-4818a535|Raycast macos 0.58]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -73,7 +75,7 @@ type: change
 ## Also in this release
 
 - [[Changes/Raycast/2026-05-12-clipboard-history-improved-rendering-performance-of-long-unbroken-strings-in-tex|Clipboard History : Improved rendering performance of long unbroken strings in text…]] · Reliability and Performance
-- [[Changes/Raycast/2026-05-12-root-search-simplified-file-browsing-ux-by-automatically-moving-into-file-search|Root Search : Simplified file browsing UX by automatically moving into File Search]] · Search and Browsing
+- [[Changes/Raycast/2026-05-12-root-search-simplified-file-browsing-ux-by-automatically-moving-into-file-search|Root Search : Simplified file browsing UX by automatically moving into File Search]] · Interface Experience
 - [[Changes/Raycast/2026-05-12-dictation-added-support-for-function-keys-and-single-tap-modifiers-as-hotkeys|Dictation : Added support for function keys and single-tap modifiers as hotkeys]] · Voice and Audio
 - [[Changes/Raycast/2026-05-12-2-other-changes-in-raycast-macos-0-58|2 other changes in Raycast macos 0.58]] · Other changes
 <!-- chronolog:end -->
@@ -88,7 +90,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

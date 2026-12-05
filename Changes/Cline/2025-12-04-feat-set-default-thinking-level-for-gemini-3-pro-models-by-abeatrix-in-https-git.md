@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 372967bc96f056162d4a78a0324047a718a5031b578a56b0e31110d1f6d8242e
+machine_hash: 0b931ad9ef9edafa7c07a5fc71e3cd186c1d2f8af0d91e8516e4031cdb84cd05
 product: cline
 product_name: Cline
 record:
@@ -61,6 +61,8 @@ type: change
 # feat: set default thinking level for Gemini 3 Pro models
 
 **Cline** · 2025-12-04 · [[Themes/model-support|Model Support]] · [Official source](https://github.com/cline/cline/releases/tag/v3.40.0) · from [[Releases/Cline/cline-2025-12-04-v3-40-0-github-267309290-aef9a8dc|v3.40.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -89,7 +91,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

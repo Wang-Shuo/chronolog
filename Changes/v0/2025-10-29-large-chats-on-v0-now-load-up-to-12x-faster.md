@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 48929190228540ad7c088ed814f209e82d3f4a99efa0b8cd071df7ed3957b630
+machine_hash: abb93af69e0aa0b7e710860ea670fe23ac21fa7c97ad0a2ec7ebebde6a9b0c0f
 product: v0
 product_name: v0
 record:
@@ -57,6 +57,8 @@ type: change
 # 12x Faster Chat Loading
 
 **v0** · 2025-10-29 · [[Themes/reliability-performance|Reliability and Performance]] · [Official source](https://v0.app/changelog#2025-10-29-faster-chat-loading) · from [[Releases/v0/v0-2025-10-29-2025-10-29-faster-chat-loading-1b8c237b|12x Faster Chat Loading]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -79,7 +81,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

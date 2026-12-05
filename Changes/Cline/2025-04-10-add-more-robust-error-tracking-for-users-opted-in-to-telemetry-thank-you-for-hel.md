@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 1ce9431f327bcf8efcdc4cec182b16a3f4b4679b68067b230603d3f2b5dfdfa9
+machine_hash: 9d5f9288a50c4e12079c68b8e133f231f2eea71c0c3036708cd164a677a50c3a
 product: cline
 product_name: Cline
 record:
@@ -61,6 +61,8 @@ type: change
 # Add more robust error tracking for users opted in to telemetry…
 
 **Cline** · 2025-04-10 · [[Themes/reliability-performance|Reliability and Performance]] · [Official source](https://github.com/cline/cline/releases/tag/v3.11.0) · from [[Releases/Cline/cline-2025-04-10-v3-11-0-github-211490526-e01be860|v3.11.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,7 +88,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

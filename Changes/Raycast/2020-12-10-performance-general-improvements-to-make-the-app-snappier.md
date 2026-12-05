@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: f39f97f48030b22dfcf86af5eb8cdf6b56dd5a4adf4d66d40df3aeebf5fbd567
+machine_hash: da4dc6266fcec7ec4d92ec20336be0aee64bb3fb2fd15d60f6c2f919ecd987d9
 product: raycast
 product_name: Raycast
 record:
@@ -41,8 +41,8 @@ record:
   title: 'Performance : General improvements to make the app snappier'
   type: change
 related_changes:
-- '[[Changes/Raycast/2020-10-16-improved-performance-of-the-root-search|Improved performance
-  of the root search]]'
+- '[[Changes/Raycast/2020-09-02-improved-the-scrolling-performance-in-jira-lists|Improved
+  the scrolling performance in Jira lists]]'
 - '[[Changes/Descript/2020-11-10-we-ve-now-increased-the-maximum-playback-speed-from-2x-to-3x|Increased
   playback speed]]'
 - '[[Changes/Notion/2020-12-08-the-api-is-now-in-private-beta-sign-up-for-access-to-the-public-beta-in-early-20|The
@@ -58,6 +58,8 @@ type: change
 # Performance : General improvements to make the app snappier
 
 **Raycast** · 2020-12-10 · [[Themes/reliability-performance|Reliability and Performance]] · [Official source](https://www.raycast.com/changelog/macos-v1/1-4-0) · from [[Releases/Raycast/raycast-2020-12-10-macos-v1-1-4-0-fd682369|Raycast macos-v1 1.4.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -70,7 +72,7 @@ type: change
 ## Also in this release
 
 - [[Changes/Raycast/2020-12-10-calendar-select-first-upcoming-meeting-in-my-schedule-command|Calendar: Select first upcoming meeting in My Schedule command]] · Automation and Scheduling
-- [[Changes/Raycast/2020-12-10-root-search-results-with-aliases-set-are-downranked-when-the-alias-is-not-matche|Root Search : Results with aliases set are downranked when the alias is not matched]] · Search and Browsing
+- [[Changes/Raycast/2020-12-10-root-search-results-with-aliases-set-are-downranked-when-the-alias-is-not-matche|Root Search : Results with aliases set are downranked when the alias is not matched]] · Interface Experience
 - [[Changes/Raycast/2020-12-10-shortcuts-you-can-now-assign-aliases-and-hotkeys-to-apps-and-system-preferences|Shortcuts: You can now assign aliases and hotkeys to apps and system preferences]] · Apps and Integrations
 - [[Changes/Raycast/2020-12-10-3-other-changes-in-raycast-macos-v1-1-4-0|3 other changes in Raycast macos-v1 1.4.0]] · Other changes
 <!-- chronolog:end -->
@@ -85,7 +87,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

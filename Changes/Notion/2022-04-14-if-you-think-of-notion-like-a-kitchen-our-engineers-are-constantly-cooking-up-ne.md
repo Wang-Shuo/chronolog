@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: e2192e198bc65899177f1c0479161da255ae69b65f87a3c654a66bdb95cb51f0
+machine_hash: e0b3ed15b723fe5fc8dd5266b4da52c197f05fb499ebefc4d1f3ed0e70c79b2b
 product: notion
 product_name: Notion
 record:
@@ -53,12 +53,12 @@ record:
     up new…
   type: change
 related_changes:
+- '[[Changes/Raycast/2022-02-23-store-extensions-now-load-faster-when-you-scroll|Store:
+  Extensions now load faster when you scroll]]'
 - '[[Changes/Notion/2022-03-15-deeply-nested-sub-pages-load-50-faster|Deeply nested
   sub-pages load 50% faster]]'
 - '[[Changes/Raycast/2022-03-24-memory-set-a-lower-cache-size-for-images-this-may-reduce-the-app-s-memory-footpr|Memory:
   Set a lower cache size for images]]'
-- '[[Changes/Raycast/2022-04-06-root-search-improved-the-performance-of-indexing-apps-and-preferences|Root
-  Search : Improved the performance of indexing apps and preferences]]'
 source_release: '[[Releases/Notion/notion-2022-04-14-https-www-notion-com-releases-2022-04-14-5dc68862|notion-2022-04-14-https-www-notion-com-releases-2022-04-14-5dc68862]]'
 source_type: notion_changelog
 theme: reliability-performance
@@ -71,6 +71,8 @@ type: change
 # If you think of Notion like a kitchen, our engineers are constantly cooking up new…
 
 **Notion** · 2022-04-14 · [[Themes/reliability-performance|Reliability and Performance]] · [Official source](https://www.notion.com/releases/2022-04-14) · from [[Releases/Notion/notion-2022-04-14-https-www-notion-com-releases-2022-04-14-5dc68862|Notion 2.16, now with faster databases]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -94,14 +96,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Reliability and Performance
 
-- Earlier: 2022-04-06 · Raycast · [[Changes/Raycast/2022-04-06-root-search-improved-the-performance-of-indexing-apps-and-preferences|Root Search : Improved the performance of indexing apps and preferences]]
-- Later: 2022-05-18 · Raycast · [[Changes/Raycast/2022-05-18-various-optimizations-that-should-improve-the-app-s-cold-start-time-reduce-the-a|Various optimizations that should improve the app’s cold start time, reduce…]]
+- Earlier: 2022-03-24 · Raycast · [[Changes/Raycast/2022-03-24-memory-set-a-lower-cache-size-for-images-this-may-reduce-the-app-s-memory-footpr|Memory: Set a lower cache size for images]]
+- Later: 2022-05-04 · Raycast · [[Changes/Raycast/2022-05-04-raycast-for-teams-beta|Raycast for Teams (Beta)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

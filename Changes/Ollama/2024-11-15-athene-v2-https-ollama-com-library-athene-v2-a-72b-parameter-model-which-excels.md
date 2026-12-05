@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 6f68bf204978035d05297a1bd68892c05d7c0e33a5f79164fafd65c9b8a9d342
+machine_hash: ae2355b5df623240deae938cb590e76b60ec4047f49f521842df502bf842b7ed
 product: ollama
 product_name: Ollama
 record:
@@ -72,6 +72,8 @@ type: change
 # [Athene V2](https://ollama.com/library/athene-v2): a 72B parameter model…
 
 **Ollama** · 2024-11-15 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://github.com/ollama/ollama/releases/tag/v0.4.2) · from [[Releases/Ollama/ollama-2024-11-15-v0-4-2-github-185537432-60f0f55c|v0.4.2]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -98,7 +100,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

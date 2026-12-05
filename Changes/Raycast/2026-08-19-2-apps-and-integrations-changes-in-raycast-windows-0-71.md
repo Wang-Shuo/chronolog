@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 9864b4108c041fadbd92c23585072924d41d52c44c3814da6cd37bee2f3187b2
+machine_hash: d0b28331b6f40894f32650c477a3e7fb0aaa3b4a79a036ce9a74de9211b5f1cf
 product: raycast
 product_name: Raycast
 record:
@@ -44,10 +44,9 @@ record:
   title: 2 Apps and Integrations changes in Raycast windows 0.71
   type: change
 related_changes:
-- '[[Changes/Kimi Code/2026-08-19-make-several-refinements-and-internal-improvements-see-the-changelog-on-github-h|Make
-  several refinements and internal improvements]]'
-- '[[Changes/Lovable/2026-08-19-per-user-access-for-amazon-redshift|Per-user access
-  for Amazon Redshift]]'
+- '[[Changes/Devin/2026-08-19-new-mcp-marketplace-entry|New MCP Marketplace Entry]]'
+- '[[Changes/Devin/2026-08-19-slack-mute-moves-the-session-to-the-webapp|Slack Mute
+  Moves the Session to the Webapp]]'
 - '[[Changes/Lovable/2026-08-19-lovable-can-use-your-connected-service-account-while-building|Lovable
   can use your connected service account while building]]'
 source_release: '[[Releases/Raycast/raycast-2026-08-19-windows-0-71-774d965e|raycast-2026-08-19-windows-0-71-774d965e]]'
@@ -61,6 +60,8 @@ type: change
 # 2 Apps and Integrations changes in Raycast windows 0.71
 
 **Raycast** · 2026-08-19 · [[Themes/apps-integrations|Apps and Integrations]] · Digest · [Official source](https://www.raycast.com/changelog/windows/0-71) · from [[Releases/Raycast/raycast-2026-08-19-windows-0-71-774d965e|Raycast windows 0.71]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -97,7 +98,7 @@ Source: https://www.raycast.com/changelog/windows/0-71
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

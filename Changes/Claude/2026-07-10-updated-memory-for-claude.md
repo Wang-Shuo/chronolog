@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: a13346edbc079e3d7cddbda2e0b32d695e93d672ac7368ee7baf1270b7f2a70c
+machine_hash: f52c579d8def4a2e80d4a86743ff812c3f138f1199c89c3fbe5b02e7fa2cee43
 product: claude
 product_name: Claude
 record:
@@ -64,6 +64,8 @@ type: change
 # Updated memory for Claude
 
 **Claude** · 2026-07-10 · [[Themes/memory|Memory and Personalization]] · [Official source](https://support.claude.com/en/articles/12138966-release-notes#h_85f9018be8) · from [[Releases/Claude/claude-2026-07-10-2026-07-10-b0b0aa18|Claude updates — 2026-07-10]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -80,13 +82,13 @@ type: change
 ## Nearby in Memory and Personalization
 
 - Earlier: 2026-07-09 · Claude · [[Changes/Claude/2026-07-09-a-new-way-to-reflect-with-claude|A new way to reflect with Claude]]
-- Later: 2026-07-13 · OpenClaw · [[Changes/OpenClaw/2026-07-13-136-memory-and-personalization-changes-in-v2026-7-1|136 Memory and Personalization changes in v2026.7.1]]
+- Later: 2026-07-14 · Claude Code · [[Changes/Claude Code/2026-07-14-memory-writes-that-leave-a-memory-md-index-over-its-read-limit-now-produce-an-ex|Memory writes that leave a MEMORY.md index over its read limit now produce…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-20 · ChatGPT · [[Changes/ChatGPT/2023-07-20-we-re-starting-to-roll-out-custom-instructions-giving-you-more-control-over-chat-37833c|Custom instructions are rolling out in beta]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-20 · ChatGPT · [[Changes/ChatGPT/2023-07-20-we-re-starting-to-roll-out-custom-instructions-giving-you-more-control-over-chat-37833c|Custom instructions are rolling out in beta]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 84d119503fe6b1cd5a7fadbb2bcf9654efdfd963347dfdbc0ba65005b8bbf2a2
+machine_hash: 807d4cf6474a2f7dba71141151261bbb813933313a06b992b8830eff47fe5edb
 product: gemini-cli
 product_name: Gemini CLI
 record:
@@ -43,8 +43,7 @@ record:
   title: ensure sandbox build script is cross-platform
   type: change
 related_changes:
-- '[[Changes/Dify/2025-08-11-3-safety-and-privacy-changes-in-1-7-2|3 Safety and Privacy
-  changes in 1.7.2]]'
+- '[[Changes/Lovable/2025-08-11-lovable-business-plan|Lovable Business plan]]'
 - '[[Changes/Devin/2025-08-12-vpc-repo-indexing|VPC Repo Indexing]]'
 - '[[Changes/Gemini CLI/2025-08-12-2-safety-and-privacy-changes-in-v0-1-19|2 Safety
   and Privacy changes in v0.1.19]]'
@@ -59,6 +58,8 @@ type: change
 # ensure sandbox build script is cross-platform
 
 **Gemini CLI** · 2025-08-13 · [[Themes/safety-privacy|Safety and Privacy]] · [Official source](https://github.com/google-gemini/gemini-cli/releases/tag/v0.1.20) · from [[Releases/Gemini CLI/gemini-cli-2025-08-13-v0-1-20-github-239538637-d79a0898|Release v0.1.20]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,7 +87,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

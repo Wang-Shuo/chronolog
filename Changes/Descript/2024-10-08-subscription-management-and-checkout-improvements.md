@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 08ee5b5912f5fdf45b3958c69eff2b618cc0e86bc7e9ebf84528e8ec538ab62f
+machine_hash: 867da386ad0f50356d7df081b95201bcccd5091e7f07343c95fb256d9e8f95ec
 product: descript
 product_name: Descript
 record:
@@ -58,12 +58,11 @@ record:
   title: Subscription management and checkout improvements
   type: change
 related_changes:
-- '[[Changes/Dify/2024-09-10-2-pricing-model-changes-in-0-8-0|2 Pricing Model changes
-  in 0.8.0]]'
 - '[[Changes/Cline/2024-09-12-openrouter-now-supports-prompt-caching-they-re-still-working-on-reporting-cache|OpenRouter
   now supports prompt caching!]]'
 - '[[Changes/Runway/2024-09-20-workspace-analytics-now-contains-graphs-that-provide-an-overview-of-credit-usage|Credit
   Analytics]]'
+- '[[Changes/Devin/2024-09-26-introducing-devin-for-teams|Introducing Devin for Teams]]'
 source_release: '[[Releases/Descript/descript-2024-10-08-670564dc958faa93e6166a33-dd601db4|descript-2024-10-08-670564dc958faa93e6166a33-dd601db4]]'
 source_type: canny_changelog
 theme: pricing-model
@@ -75,6 +74,8 @@ type: change
 # Subscription management and checkout improvements
 
 **Descript** · 2024-10-08 · [[Themes/pricing-model|Pricing Model]] · Launch · [Official source](https://feedback.descript.com/changelog/release-version-100) · from [[Releases/Descript/descript-2024-10-08-670564dc958faa93e6166a33-dd601db4|Release Version 100]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -95,7 +96,7 @@ type: change
 ## Also in this release
 
 - [[Changes/Descript/2024-10-08-data-sharing-is-disabled-for-enterprise-drives|Data sharing is disabled for Enterprise Drives]] · Collaboration
-- [[Changes/Descript/2024-10-08-editor-updates|Editor Updates]] · Editor Experience
+- [[Changes/Descript/2024-10-08-editor-updates|Editor Updates]] · Files and Data
 - [[Changes/Descript/2024-10-08-help-center-overhaul|Help center overhaul]] · Interface Experience
 - [[Changes/Descript/2024-10-08-default-ai-speaker-setting|Default AI Speaker setting]] · Voice and Audio
 <!-- chronolog:end -->
@@ -103,14 +104,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Pricing Model
 
-- Earlier: 2024-09-20 · Runway · [[Changes/Runway/2024-09-20-workspace-analytics-now-contains-graphs-that-provide-an-overview-of-credit-usage|Credit Analytics]]
+- Earlier: 2024-09-26 · Devin · [[Changes/Devin/2024-09-26-introducing-devin-for-teams|Introducing Devin for Teams]]
 - Later: 2024-10-21 · Gemini · [[Changes/Gemini/2024-10-21-access-to-imagen-3-now-available-for-google-workspace-customers|Access to Imagen 3 now available for Google Workspace customers]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

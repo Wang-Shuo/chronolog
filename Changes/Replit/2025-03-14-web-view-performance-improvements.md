@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 813455c16f8470a1cc0e880a34e03d4521339e874f2413d54b3f986d05f9d1e6
+machine_hash: bcbb1ac9461a93340afc8a2b748e9a76282f26777619dc11a02e3e63429989bc
 product: replit
 product_name: Replit
 record:
@@ -63,6 +63,8 @@ type: change
 # Web View performance improvements
 
 **Replit** · 2025-03-14 · [[Themes/reliability-performance|Reliability and Performance]] · Launch · [Official source](https://docs.replit.com/updates/2025/03/14/changelog) · from [[Releases/Replit/replit-2025-03-14-2025-03-14-667c20db|Replit updates — 2025-03-14]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -89,7 +91,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

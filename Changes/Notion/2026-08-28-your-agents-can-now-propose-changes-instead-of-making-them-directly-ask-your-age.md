@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: change
-machine_hash: 8610db92f7845859add50689c6f4d1b817c69901545f7c29b077f74156daf68e
+machine_hash: 144c2238c1ec642e101f22e1f6728b0f8d6f70dd78b7eb5f146ad6e348afda4c
 product: notion
 product_name: Notion
 record:
@@ -50,8 +50,8 @@ record:
   title: Ask your agent to suggest edits
   type: change
 related_changes:
-- '[[Changes/Qoder/2026-08-27-as-coding-becomes-a-universal-capability-a-coding-agent-gives-anyone-the-power-t|As
-  Coding becomes a universal capability, a coding agent gives anyone the power…]]'
+- '[[Changes/Qoder/2026-08-27-works-in-real-environments-with-browser-use-and-computer-use-qoder-can-operate-w|Works
+  in real environments]]'
 - '[[Changes/Qoder/2026-08-27-hello-world|Hello, World!]]'
 - '[[Changes/Claude Code/2026-08-28-4-agent-mode-changes-in-v2-1-251|4 Agent Mode
   changes in v2.1.251]]'
@@ -66,6 +66,8 @@ type: change
 # Ask your agent to suggest edits
 
 **Notion** · 2026-08-28 · [[Themes/agent-mode|Agent Mode]] · [Official source](https://www.notion.com/releases/2026-08-28) · from [[Releases/Notion/notion-2026-08-28-https-www-notion-com-releases-2026-08-28-bc61a08d|Ask your agent to suggest edits]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -90,7 +92,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -1,23 +1,23 @@
 ---
 card_id: gemini-cli-2026-04-23-9cfb80
 date: '2026-04-23'
-description: 'Gemini CLI · 2026-04-23 · Mobile and Desktop: use macos-latest-large
+description: 'Gemini CLI · 2026-04-23 · Developer Workflow: use macos-latest-large
   runner where applicable. by @scidomino in…'
 diffusion:
-  first_in_tracked: '[[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command
-    + R to insert a speaker label (ctrl + R on Windows)]]'
+  first_in_tracked: '[[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter
+    Colors]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 2720
+  lag_days: 2781
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
-  theme: mobile-desktop
+  theme: developer-workflow
   tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 0fce5a526985062cd989559716b568bf652fe882dbee8a634cd15f736470b49f
+machine_hash: 111eb3ed11c612896c0f89be0d31c7aaab72a0cd4a281906f9d9817f3fd5d467
 product: gemini-cli
 product_name: Gemini CLI
 record:
@@ -37,19 +37,27 @@ record:
   slug: use-macos-latest-large-runner-where-applicable-by-scidomino-in-https-github-com
   source_release: gemini-cli-2026-04-23-v0-39-0-github-312542426-bb57739c
   source_type: github_releases
-  theme: mobile-desktop
+  theme: developer-workflow
+  theme_resolution: evidence-bound-semantic-review-v1
+  theme_review:
+    rationale: A CI runner change is development infrastructure, not a desktop app
+      capability.
+    reviewed_on: '2026-11-10'
+    reviewer: Codex · archived-evidence semantic review
+    source_sha256: 870d03c89b51e3f08a994f266f23cb2add67cc9b70c28c2fac488e47fde7686d
+    theme: developer-workflow
   title: use macos-latest-large runner where applicable
   type: change
 related_changes:
-- '[[Changes/OpenCode/2026-04-21-3-mobile-and-desktop-changes-in-v1-14-20|3 Mobile
-  and Desktop changes in v1.14.20]]'
-- '[[Changes/AnythingLLM/2026-04-22-remove-illegal-chars-for-windows-on-files-by-timothycarambat-in-https-github-com|Remove
-  illegal chars for Windows on files]]'
-- '[[Changes/Ollama/2026-04-22-fixed-model-picker-showing-stale-model-after-switching-chats-in-the-macos-app|Fixed
-  model picker showing stale model after switching chats in the macOS app]]'
+- '[[Changes/Codex CLI/2026-04-23-2-developer-workflow-changes-in-rust-v0-124-0|2
+  Developer Workflow changes in rust-v0.124.0]]'
+- '[[Changes/Codex CLI/2026-04-23-11-developer-workflow-changes-in-rust-v0-123-0|11
+  Developer Workflow changes in rust-v0.123.0]]'
+- '[[Changes/Gemini CLI/2026-04-23-3-developer-workflow-changes-in-v0-39-0|3 Developer
+  Workflow changes in v0.39.0]]'
 source_release: '[[Releases/Gemini CLI/gemini-cli-2026-04-23-v0-39-0-github-312542426-bb57739c|gemini-cli-2026-04-23-v0-39-0-github-312542426-bb57739c]]'
 source_type: github_releases
-theme: mobile-desktop
+theme: developer-workflow
 title: use macos-latest-large runner where applicable
 type: change
 ---
@@ -57,7 +65,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # use macos-latest-large runner where applicable
 
-**Gemini CLI** · 2026-04-23 · [[Themes/mobile-desktop|Mobile and Desktop]] · [Official source](https://github.com/google-gemini/gemini-cli/releases/tag/v0.39.0) · from [[Releases/Gemini CLI/gemini-cli-2026-04-23-v0-39-0-github-312542426-bb57739c|Release v0.39.0]]
+**Gemini CLI** · 2026-04-23 · [[Themes/developer-workflow|Developer Workflow]] · [Official source](https://github.com/google-gemini/gemini-cli/releases/tag/v0.39.0) · from [[Releases/Gemini CLI/gemini-cli-2026-04-23-v0-39-0-github-312542426-bb57739c|Release v0.39.0]]
+
+Theme classification reviewed: 2026-11-10 · Codex · archived-evidence semantic review. This is not a capability launch-date review.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -84,16 +94,16 @@ type: change
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Mobile and Desktop
+## Nearby in Developer Workflow
 
-- Earlier: 2026-04-22 · Ollama · [[Changes/Ollama/2026-04-22-fixed-model-picker-showing-stale-model-after-switching-chats-in-the-macos-app|Fixed model picker showing stale model after switching chats in the macOS app]]
-- Later: 2026-04-23 · GitHub Copilot CLI · [[Changes/GitHub Copilot CLI/2026-04-23-tool-availability-detection-works-correctly-on-windows|Tool availability detection works correctly on Windows]]
+- Earlier: 2026-04-23 · Codex CLI · [[Changes/Codex CLI/2026-04-23-11-developer-workflow-changes-in-rust-v0-123-0|11 Developer Workflow changes in rust-v0.123.0]]
+- Later: 2026-04-23 · GitHub Copilot CLI · [[Changes/GitHub Copilot CLI/2026-04-23-4-developer-workflow-changes-in-v1-0-35|4 Developer Workflow changes in v1.0.35]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

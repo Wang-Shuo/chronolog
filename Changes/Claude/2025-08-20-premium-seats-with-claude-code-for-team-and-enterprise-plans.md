@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 162ff40f1110af0f2fd6a1b361d6d1d3670456b21943e57bf8fdc0278003d095
+machine_hash: be3cc1f9e2e39b4e04e14a618da32b7a1e37c867323a519632a7da1107ae4ae3
 product: claude
 product_name: Claude
 record:
@@ -58,9 +58,10 @@ record:
   title: Premium seats with Claude Code for Team and Enterprise plans
   type: change
 related_changes:
+- '[[Changes/Open WebUI/2025-08-09-3-enterprise-and-administration-changes-in-v0-6-19|3
+  Enterprise and Administration changes in v0.6.19]]'
 - '[[Changes/Devin/2025-08-12-enhanced-enterprise-consumption-dashboard|Enhanced Enterprise
   Consumption Dashboard]]'
-- '[[Changes/Devin/2025-08-12-enterprise-logout-access|Enterprise Logout Access]]'
 - '[[Changes/Notion/2025-08-19-download-pages-for-offline-use|Download pages for offline
   use]]'
 source_release: '[[Releases/Claude/claude-2025-08-20-2025-08-20-8e826e02|claude-2025-08-20-2025-08-20-8e826e02]]'
@@ -74,6 +75,8 @@ type: change
 # Premium seats with Claude Code for Team and Enterprise plans
 
 **Claude** · 2025-08-20 · [[Themes/enterprise-admin|Enterprise and Administration]] · Launch · [Official source](https://support.claude.com/en/articles/12138966-release-notes#h_ecf9770e2f) · from [[Releases/Claude/claude-2025-08-20-2025-08-20-8e826e02|Claude updates — 2025-08-20]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -102,7 +105,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
+- Earliest classified record in the tracked set (unreviewed): 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: ea418d5e672c6203d17e3975d195ed0f985555323d429173ec855ec941a78eaf
+machine_hash: f432688a541e879d30f75a2772dcf6d90f48aca36a52f694ae24d376b3345451
 product: midjourney
 product_name: Midjourney
 record:
@@ -75,6 +75,8 @@ type: change
 # Weird, tile, remix now supported for V7
 
 **Midjourney** · 2025-04-23 · [[Themes/developer-workflow|Developer Workflow]] · Launch · [Official source](https://updates.midjourney.com/editor-improvements-a/) · from [[Releases/Midjourney/midjourney-2025-04-23-https-updates-midjourney-com-editor-improvements-a-cbe424a2|Editor improvements and more]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -105,7 +107,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
+- Earliest classified record in the tracked set (unreviewed): 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

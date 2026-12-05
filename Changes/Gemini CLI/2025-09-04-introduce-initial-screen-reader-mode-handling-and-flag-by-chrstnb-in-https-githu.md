@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 11e7e97ad7df675b4c992ca92ba9f0ed7a1de3d9e7f493d509110d78d245545c
+machine_hash: c836e4a5cea726b134c8c7ce04592b471d78ab63c41e1a9bc6e1210b9bf28562
 product: gemini-cli
 product_name: Gemini CLI
 record:
@@ -38,6 +38,12 @@ record:
   source_release: gemini-cli-2025-09-04-v0-3-0-github-244870431-556b0abc
   source_type: github_releases
   theme: accessibility-localization
+  theme_review:
+    rationale: Screen reader mode and its flag improve accessibility.
+    reviewed_on: '2026-11-10'
+    reviewer: Codex · archived-evidence semantic review
+    source_sha256: b61c51ff3fb03abeaf1f55699ec08d3c6635eb4e473d7553f76a913d52f233dd
+    theme: accessibility-localization
   title: Introduce initial screen reader mode handling and flag
   type: change
 related_changes:
@@ -58,6 +64,8 @@ type: change
 # Introduce initial screen reader mode handling and flag
 
 **Gemini CLI** · 2025-09-04 · [[Themes/accessibility-localization|Accessibility and Localization]] · [Official source](https://github.com/google-gemini/gemini-cli/releases/tag/v0.3.0) · from [[Releases/Gemini CLI/gemini-cli-2025-09-04-v0-3-0-github-244870431-556b0abc|Release v0.3.0]]
+
+Theme classification reviewed: 2026-11-10 · Codex · archived-evidence semantic review. This is not a capability launch-date review.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -95,7 +103,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-11-19 · Raycast · [[Changes/Raycast/2020-11-19-improved-searching-for-localized-application-and-preference-names|Improved searching for localized application and preference names]]
+- Earliest classified record in the tracked set (unreviewed): 2020-11-19 · Raycast · [[Changes/Raycast/2020-11-19-improved-searching-for-localized-application-and-preference-names|Improved searching for localized application and preference names]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

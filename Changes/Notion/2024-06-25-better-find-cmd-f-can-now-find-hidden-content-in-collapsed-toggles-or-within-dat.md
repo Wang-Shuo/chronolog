@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: b572bb34d47af0ade7b2cc1adc63ad898f657b7e72a45f7141215bafcb57623e
+machine_hash: 35f3b28f6c7a77ea205066bfe946360e38fe93a2239564ebf0b7a447b60a2591
 product: notion
 product_name: Notion
 record:
@@ -67,6 +67,8 @@ type: change
 # Better “find”: Cmd+f can now find hidden content in collapsed toggles or within databases
 
 **Notion** · 2024-06-25 · [[Themes/editor-experience|Editor Experience]] · [Official source](https://www.notion.com/releases/2024-06-25) · from [[Releases/Notion/notion-2024-06-25-https-www-notion-com-releases-2024-06-25-41145f5e|Notion 2.42: Introducing Notion Sites]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -91,7 +93,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

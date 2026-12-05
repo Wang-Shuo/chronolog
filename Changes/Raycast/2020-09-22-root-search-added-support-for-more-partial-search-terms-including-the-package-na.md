@@ -1,24 +1,24 @@
 ---
 card_id: raycast-2020-09-22-ef3da6
 date: '2020-09-22'
-description: 'Raycast · 2020-09-22 · Apps and Integrations: Root Search: Added support
+description: 'Raycast · 2020-09-22 · Interface Experience: Root Search: Added support
   for more partial search terms including the package name (for instance, "create
   jira"…'
 diffusion:
-  first_in_tracked: '[[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If
-    you have a recording with each speaker with a different microphone, or saved…]]'
+  first_in_tracked: '[[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed
+    Sidebar]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 648
+  lag_days: 527
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
-  theme: apps-integrations
+  theme: interface-experience
   tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: d9f56f07b436ed8474b9c38c780d8e9a69f45b110cb6ff26a62d6e0725574b4e
+machine_hash: 52a54dd3c80c0ccfea529c0d181bdc66b2ddcec868bc6c74ac0d440443f1af86
 product: raycast
 product_name: Raycast
 record:
@@ -43,22 +43,20 @@ record:
   slug: root-search-added-support-for-more-partial-search-terms-including-the-package-na
   source_release: raycast-2020-09-22-macos-v1-0-28-1-c9e3e420
   source_type: raycast_changelog
-  theme: apps-integrations
-  theme_matches: []
-  theme_resolution: manual-semantic-rule-v1
+  theme: interface-experience
+  theme_resolution: semantic-boundary-review-v1
   title: 'Root Search: Added support for more partial search terms including the package
     name…'
   type: change
 related_changes:
-- '[[Changes/Raycast/2020-09-02-2-apps-and-integrations-changes-in-raycast-macos-v1-0-25-1|2
-  Apps and Integrations changes in Raycast macos-v1 0.25.1]]'
-- '[[Changes/Raycast/2020-09-08-3-apps-and-integrations-changes-in-raycast-macos-v1-0-26-3|3
-  Apps and Integrations changes in Raycast macos-v1 0.26.3]]'
-- '[[Changes/Raycast/2020-09-16-4-apps-and-integrations-changes-in-raycast-macos-v1-0-27-1|4
-  Apps and Integrations changes in Raycast macos-v1 0.27.1]]'
+- '[[Changes/Raycast/2020-09-08-drafts|Drafts]]'
+- '[[Changes/Raycast/2020-09-08-2-interface-experience-changes-in-raycast-macos-v1-0-26-3|2
+  Interface Experience changes in Raycast macos-v1 0.26.3]]'
+- '[[Changes/Raycast/2020-09-16-added-escape-as-a-quick-way-to-get-to-the-root-search-from-everywhere|Added
+  ⌘ Escape as a quick way to get to the root search from everywhere]]'
 source_release: '[[Releases/Raycast/raycast-2020-09-22-macos-v1-0-28-1-c9e3e420|raycast-2020-09-22-macos-v1-0-28-1-c9e3e420]]'
 source_type: raycast_changelog
-theme: apps-integrations
+theme: interface-experience
 title: 'Root Search: Added support for more partial search terms including the package
   name…'
 type: change
@@ -67,7 +65,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # Root Search: Added support for more partial search terms including the package name…
 
-**Raycast** · 2020-09-22 · [[Themes/apps-integrations|Apps and Integrations]] · [Official source](https://www.raycast.com/changelog/macos-v1/0-28-1) · from [[Releases/Raycast/raycast-2020-09-22-macos-v1-0-28-1-c9e3e420|Raycast macos-v1 0.28.1]]
+**Raycast** · 2020-09-22 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://www.raycast.com/changelog/macos-v1/0-28-1) · from [[Releases/Raycast/raycast-2020-09-22-macos-v1-0-28-1-c9e3e420|Raycast macos-v1 0.28.1]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,16 +86,16 @@ type: change
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Apps and Integrations
+## Nearby in Interface Experience
 
-- Earlier: 2020-09-16 · Raycast · [[Changes/Raycast/2020-09-16-4-apps-and-integrations-changes-in-raycast-macos-v1-0-27-1|4 Apps and Integrations changes in Raycast macos-v1 0.27.1]]
-- Later: 2020-10-07 · Raycast · [[Changes/Raycast/2020-10-07-jira-show-avatar-as-icon-for-the-assign-to-me-un-assign-from-me-action|Jira: Show avatar as icon for the assign to me / un-assign from me action]]
+- Earlier: 2020-09-16 · Raycast · [[Changes/Raycast/2020-09-16-added-escape-as-a-quick-way-to-get-to-the-root-search-from-everywhere|Added ⌘ Escape as a quick way to get to the root search from everywhere]]
+- Later: 2020-09-29 · Notion · [[Changes/Notion/2020-09-29-log-out-of-notion-from-all-your-devices-remotely|Log out of Notion from all your devices, remotely 📡]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

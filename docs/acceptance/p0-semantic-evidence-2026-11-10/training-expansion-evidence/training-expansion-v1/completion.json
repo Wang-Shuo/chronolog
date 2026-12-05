@@ -1,0 +1,7 @@
+{
+  "selected": 351,
+  "products": 45,
+  "review_packets_sha256": "6abf41fd69ed40e397b6bcb5f0e0ca06293e7c88240513636f2168c5732cb3b2",
+  "exclusions_after_sha256": "61759bdfcc1529437bacab0a3756931761e13199a1cbc9aa6cab7aab589fee93",
+  "final_holdout_selected": false
+}

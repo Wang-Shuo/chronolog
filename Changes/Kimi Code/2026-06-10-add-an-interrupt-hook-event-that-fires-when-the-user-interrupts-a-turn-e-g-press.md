@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: f73b98a57e3c2ac72c2d1806e0a9177bb20e8ef0530ed04ef3fb2ed47c2b1b35
+machine_hash: cb139b890eac5a59b2fffd4ae864dbba096f0fce1b37789a4e613d79dd78096d
 product: kimi-code
 product_name: Kimi Code
 record:
@@ -46,8 +46,8 @@ record:
   title: Add an `Interrupt` hook event that fires when the user interrupts a turn…
   type: change
 related_changes:
-- '[[Changes/Devin/2026-06-10-improved-slack-message-rendering|Improved Slack Message
-  Rendering]]'
+- '[[Changes/Devin/2026-06-10-sent-from-slack-teams-linear-indicator|"Sent from Slack/Teams/Linear"
+  Indicator]]'
 - '[[Changes/Devin/2026-06-10-echo-message-to-slack-toggle|Echo Message to Slack Toggle]]'
 - '[[Changes/Devin/2026-06-10-official-figma-mcp-integration|Official Figma MCP Integration]]'
 source_release: '[[Releases/Kimi Code/kimi-code-2026-06-10-0-14-0-3f5643a6|kimi-code-2026-06-10-0-14-0-3f5643a6]]'
@@ -61,6 +61,8 @@ type: change
 # Add an `Interrupt` hook event that fires when the user interrupts a turn…
 
 **Kimi Code** · 2026-06-10 · [[Themes/apps-integrations|Apps and Integrations]] · [Official source](https://github.com/MoonshotAI/kimi-code/blob/main/docs/en/release-notes/changelog.md) · from [[Releases/Kimi Code/kimi-code-2026-06-10-0-14-0-3f5643a6|Kimi Code 0.14.0 (2026-06-10)]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -85,7 +87,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

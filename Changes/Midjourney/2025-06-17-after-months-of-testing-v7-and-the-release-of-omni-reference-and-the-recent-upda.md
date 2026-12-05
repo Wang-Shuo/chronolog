@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 18a944e5b04da8a0b1726ad291d3f7996a1162482c3f95fd9d760c824dc2d7e7
+machine_hash: f75395e4e8a858b43605a7994fd5d25718b232a6318ce8bed285c1d775c5f459
 product: midjourney
 product_name: Midjourney
 record:
@@ -68,6 +68,8 @@ type: change
 # After months of testing V7 and the release of Omni-reference and the recent update…
 
 **Midjourney** · 2025-06-17 · [[Themes/model-support|Model Support]] · [Official source](https://updates.midjourney.com/v7-is-now-the-default-model/) · from [[Releases/Midjourney/midjourney-2025-06-17-https-updates-midjourney-com-v7-is-now-the-default-model-0e85202c|V7 is now the default model!]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -82,7 +84,6 @@ type: change
 ## Also in this release
 
 - [[Changes/Midjourney/2025-06-17-what-s-new-in-v7-vs-v6-1|What's new in V7 vs V6.1?]] · Model Support
-- [[Changes/Midjourney/2025-06-17-if-you-wanna-switch-back-to-v6-1-go-under-the-web-settings-on-your-prompt-bar-or|If you wanna switch back to V6.1 go under the web settings on your prompt bar…]] · Interface Experience
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
@@ -95,7 +96,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

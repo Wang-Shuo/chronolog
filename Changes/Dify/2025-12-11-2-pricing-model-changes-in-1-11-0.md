@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 29b6d6293ac92c722e5f48394447d6f266e44669e538fdeec78c92254b851ca7
+machine_hash: f7f4d615599102c5b793cc4552875ecaca97ac462d3a8f1902c8471eda3af750
 product: dify
 product_name: Dify
 record:
@@ -45,8 +45,8 @@ record:
   title: 2 Pricing Model changes in 1.11.0
   type: change
 related_changes:
-- '[[Changes/Codex CLI/2025-12-04-persisting-credits-if-new-snapshot-does-not-contain-credit-info-7490-zhao-oai|persisting
-  credits if new snapshot does not contain credit info ♯7490 @zhao-oai]]'
+- '[[Changes/Descript/2025-12-04-get-a-creative-plan-before-underlord-starts-editing|Get
+  a creative plan before Underlord starts editing]]'
 - '[[Changes/ElevenLabs/2025-12-08-billing|Billing]]'
 - '[[Changes/ElevenLabs/2025-12-08-billing-9b631f|Billing]]'
 source_release: '[[Releases/Dify/dify-2025-12-11-1-11-0-github-269442254-945416fa|dify-2025-12-11-1-11-0-github-269442254-945416fa]]'
@@ -60,6 +60,8 @@ type: change
 # 2 Pricing Model changes in 1.11.0
 
 **Dify** · 2025-12-11 · [[Themes/pricing-model|Pricing Model]] · Digest · [Official source](https://github.com/langgenius/dify/releases/tag/1.11.0) · from [[Releases/Dify/dify-2025-12-11-1-11-0-github-269442254-945416fa|v1.11.0 - Your knowledge base just went from mono to full HD]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -83,12 +85,12 @@ Source: https://github.com/langgenius/dify/releases/tag/1.11.0
 - [[Changes/Dify/2025-12-11-admin-api-keys-skip-csrf-automation-now-flows-smoother-than-espresso|Admin API Keys skip CSRF — automation now flows smoother than espresso]] · Automation and Scheduling
 - [[Changes/Dify/2025-12-11-3-reliability-and-performance-changes-in-1-11-0|3 Reliability and Performance changes in 1.11.0]] · Reliability and Performance
 - [[Changes/Dify/2025-12-11-3-interface-experience-changes-in-1-11-0|3 Interface Experience changes in 1.11.0]] · Interface Experience
-- [[Changes/Dify/2025-12-11-9-model-support-changes-in-1-11-0|9 Model Support changes in 1.11.0]] · Model Support
 - [[Changes/Dify/2025-12-11-2-safety-and-privacy-changes-in-1-11-0|2 Safety and Privacy changes in 1.11.0]] · Safety and Privacy
 - [[Changes/Dify/2025-12-11-11-multimodal-input-changes-in-1-11-0|11 Multimodal Input changes in 1.11.0]] · Multimodal Input
 - [[Changes/Dify/2025-12-11-2-context-window-changes-in-1-11-0|2 Context Window changes in 1.11.0]] · Context Window
 - [[Changes/Dify/2025-12-11-2-agent-mode-changes-in-1-11-0|2 Agent Mode changes in 1.11.0]] · Agent Mode
 - [[Changes/Dify/2025-12-11-186-other-changes-in-1-11-0|186 other changes in 1.11.0]] · Other changes
+- [[Changes/Dify/2025-12-11-9-model-support-changes-in-1-11-0|9 other changes in 1.11.0]] · Other changes
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
@@ -101,7 +103,7 @@ Source: https://github.com/langgenius/dify/releases/tag/1.11.0
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

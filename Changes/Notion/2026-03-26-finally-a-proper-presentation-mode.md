@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 7d6e8cf08616c0d26a1abd46907df30ee4ab48bcba65448adb8d31c052f569ac
+machine_hash: 44dde4e877eca901abaec764bfb9c2b5be16f12b7c5ace5f20571f29596adc11
 product: notion
 product_name: Notion
 record:
@@ -68,6 +68,8 @@ type: change
 # Finally, a proper presentation mode!
 
 **Notion** · 2026-03-26 · [[Themes/presentation-creation|Presentation Creation]] · Launch · [Official source](https://www.notion.com/releases/2026-03-26) · from [[Releases/Notion/notion-2026-03-26-https-www-notion-com-releases-2026-03-26-2057dcb3|Notion 3.4, part 1]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -92,13 +94,13 @@ type: change
 ## Nearby in Presentation Creation
 
 - Earlier: 2026-03-12 · OpenCode · [[Changes/OpenCode/2026-03-12-core-adjust-skill-presentation-to-reduce-token-usage|Core Adjust skill presentation to reduce token usage]]
-- Later: 2026-04-02 · AnythingLLM · [[Changes/AnythingLLM/2026-04-02-we-have-added-a-new-built-in-agent-for-document-generation-https-docs-anythingll|AnythingLLM adds a new built-in agent for Document…]]
+- Later: 2026-04-02 · HeyGen · [[Changes/HeyGen/2026-04-02-multi-character-support|Multi-character support]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2021-07-09 · Synthesia · [[Changes/Synthesia/2021-07-09-you-can-now-import-powerpoint-presentations-and-turn-them-into-engaging-videos|Import PowerPoint presentations]]
+- Earliest classified record in the tracked set (unreviewed): 2021-07-09 · Synthesia · [[Changes/Synthesia/2021-07-09-you-can-now-import-powerpoint-presentations-and-turn-them-into-engaging-videos|Import PowerPoint presentations]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

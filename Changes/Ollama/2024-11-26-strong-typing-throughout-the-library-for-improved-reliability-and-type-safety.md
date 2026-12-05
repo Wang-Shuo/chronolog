@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 0207f215c87cce805bea545239caccfdb511777de9047c2f46daaf4790dcccea
+machine_hash: 3fecd5fa6086f5c8efedc76a3a63f4bc30913f65d2738bd4d405c3fa13f8e93d
 product: ollama
 product_name: Ollama
 record:
@@ -59,6 +59,8 @@ type: change
 # Strong typing throughout the library for improved reliability and type safety
 
 **Ollama** · 2024-11-26 · [[Themes/safety-privacy|Safety and Privacy]] · [Official source](https://github.com/ollama/ollama/releases/tag/v0.4.5) · from [[Releases/Ollama/ollama-2024-11-26-v0-4-5-github-187434981-677fab63|v0.4.5]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -84,7 +86,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

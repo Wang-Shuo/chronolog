@@ -1,0 +1,28 @@
+{
+  "experiment_finished": true,
+  "probe_passed": true,
+  "full133_observation_stage_passed": false,
+  "requested": 133,
+  "valid_observations": 130,
+  "invalid_observations": [
+    {
+      "card_id": "cursor-2026-09-10-2aba56",
+      "reason": "ValueError: support index is not a valid source position"
+    },
+    {
+      "card_id": "suno-2024-12-06-0bc64a",
+      "reason": "ValueError: support index is not a valid source position"
+    },
+    {
+      "card_id": "heygen-2026-10-13-4e36a8",
+      "reason": "ValueError: support index is not a valid source position"
+    }
+  ],
+  "incomplete_observations_rejected_by_second_stage": true,
+  "full133_classification_executed": false,
+  "semantic_quality_evaluated": false,
+  "old90_executed": false,
+  "new_independent_samples_selected": false,
+  "candidate_installed": false,
+  "protocol_sha256": "477ae8ddbfbfdd4016f747780ac5b302362a52b763a088e75829abdf14ba228b"
+}

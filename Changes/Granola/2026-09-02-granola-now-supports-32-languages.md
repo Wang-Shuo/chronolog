@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 23da92c770c8755ec476ba750ba481fe3f173f39a8904ceba4559d77f4c9c0aa
+machine_hash: 3068b19d994626002f44337f7ffc1f842adf65d9b6d750f018de6d8e7e1f2902
 product: granola
 product_name: Granola
 record:
@@ -58,6 +58,8 @@ type: change
 # More languages are here!
 
 **Granola** · 2026-09-02 · [[Themes/accessibility-localization|Accessibility and Localization]] · [Official source](https://www.granola.ai/updates/granola-now-supports-32-languages) · from [[Releases/Granola/granola-2026-09-02-https-www-granola-ai-updates-granola-now-supports-32-languages-c1475f80|More languages are here!]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -80,7 +82,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-11-19 · Raycast · [[Changes/Raycast/2020-11-19-improved-searching-for-localized-application-and-preference-names|Improved searching for localized application and preference names]]
+- Earliest classified record in the tracked set (unreviewed): 2020-11-19 · Raycast · [[Changes/Raycast/2020-11-19-improved-searching-for-localized-application-and-preference-names|Improved searching for localized application and preference names]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: e212266b65a16ea216773e12714c774c80ee67f8cb49b266faa7fa629a742c2c
+machine_hash: 629340e2faec4fe974ebcb7f483a2b3569efad0c55ff30bc962d6020f94e65ae
 product: raycast
 product_name: Raycast
 record:
@@ -58,6 +58,8 @@ type: change
 # AI : Browser extension improvements for fetching the currently active tab
 
 **Raycast** · 2026-06-18 · [[Themes/editor-experience|Editor Experience]] · [Official source](https://www.raycast.com/changelog/macos/0-65) · from [[Releases/Raycast/raycast-2026-06-18-macos-0-65-41c69c73|Raycast macos 0.65]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -73,7 +75,7 @@ type: change
 - [[Changes/Raycast/2026-06-18-apple-shortcuts-fixed-missing-apple-shortcuts-and-improve-fallback-when-shortcut|Apple Shortcuts : Fixed missing Apple Shortcuts and improve fallback when Shortcuts…]] · Safety and Privacy
 - [[Changes/Raycast/2026-06-18-2-voice-and-audio-changes-in-raycast-macos-0-65|2 Voice and Audio changes in Raycast macos 0.65]] · Voice and Audio
 - [[Changes/Raycast/2026-06-18-introducing-in-place-behavior-for-custom-commands-in-raycast-choose-whether-to-o|Introducing in-place behavior for custom commands in Raycast]] · Reliability and Performance
-- [[Changes/Raycast/2026-06-18-root-search-improved-search-latency-when-contacts-are-included-in-root-search|Root Search : Improved search latency when Contacts are included in root search]] · Reliability and Performance
+- [[Changes/Raycast/2026-06-18-root-search-improved-search-latency-when-contacts-are-included-in-root-search|Root Search : Improved search latency when Contacts are included in root search]] · Interface Experience
 - [[Changes/Raycast/2026-06-18-ai-all-ai-modes-now-show-their-details-in-model-switchers-and-models-not-availab|AI : All AI Modes now show their details in model switchers and models not available…]] · Model Support
 - [[Changes/Raycast/2026-06-18-16-other-changes-in-raycast-macos-0-65|16 other changes in Raycast macos 0.65]] · Other changes
 <!-- chronolog:end -->
@@ -88,7 +90,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

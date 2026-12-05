@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: b4eaec9efcf69353b5ab355ed851040b6b7f16e1a80c8d08ff870b577d2528ba
+machine_hash: bc5a72cbb9555759ca5117dccc2ddcf687a0d81efe5ecaa537afc4e7c5eaf4b9
 product: granola
 product_name: Granola
 record:
@@ -43,10 +43,10 @@ record:
   title: Three new features to help you build better customer relationships
   type: change
 related_changes:
+- '[[Changes/Replit/2025-09-05-gcp-marketplace-integration|GCP Marketplace integration]]'
 - '[[Changes/Codex CLI/2025-09-08-4-apps-and-integrations-changes-in-rust-v0-31-0|4
   Apps and Integrations changes in rust-v0.31.0]]'
 - '[[Changes/ElevenLabs/2025-09-08-mcp-server|MCP Server]]'
-- '[[Changes/ElevenLabs/2025-09-08-sdk-releases|SDK Releases]]'
 source_release: '[[Releases/Granola/granola-2025-09-08-https-www-granola-ai-updates-three-new-features-customer-relatio-beb66213|granola-2025-09-08-https-www-granola-ai-updates-three-new-features-customer-relatio-beb66213]]'
 source_type: granola_changelog
 theme: apps-integrations
@@ -58,6 +58,8 @@ type: change
 # Three new features to help you build better customer relationships
 
 **Granola** · 2025-09-08 · [[Themes/apps-integrations|Apps and Integrations]] · [Official source](https://www.granola.ai/updates/three-new-features-customer-relationships) · from [[Releases/Granola/granola-2025-09-08-https-www-granola-ai-updates-three-new-features-customer-relatio-beb66213|Three new features to help you build better customer relationships]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -73,14 +75,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Apps and Integrations
 
-- Earlier: 2025-09-08 · ElevenLabs · [[Changes/ElevenLabs/2025-09-08-sdk-releases|SDK Releases]]
+- Earlier: 2025-09-08 · ElevenLabs · [[Changes/ElevenLabs/2025-09-08-mcp-server|MCP Server]]
 - Later: 2025-09-09 · Gemini CLI · [[Changes/Gemini CLI/2025-09-09-5-apps-and-integrations-changes-in-v0-4-0|5 Apps and Integrations changes in v0.4.0]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

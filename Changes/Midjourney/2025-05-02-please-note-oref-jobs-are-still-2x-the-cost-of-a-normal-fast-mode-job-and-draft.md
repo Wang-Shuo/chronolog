@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: pricing
-machine_hash: 0a778fab39e0556bff62f26a11415f28d0642e11d6916dba37afd3c98b9954d9
+machine_hash: 6fe26947499a889d1131b8ab71316ded7572498385c9477c534e60ccd84b227a
 product: midjourney
 product_name: Midjourney
 record:
@@ -60,6 +60,8 @@ type: change
 # Please Note: --oref jobs are still 2x the cost of a normal --fast mode job and draft…
 
 **Midjourney** · 2025-05-02 · [[Themes/pricing-model|Pricing Model]] · Pricing · [Official source](https://updates.midjourney.com/fast-mode-for-v7/) · from [[Releases/Midjourney/midjourney-2025-05-02-https-updates-midjourney-com-fast-mode-for-v7-23289fba|Fast mode for V7]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -84,7 +86,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

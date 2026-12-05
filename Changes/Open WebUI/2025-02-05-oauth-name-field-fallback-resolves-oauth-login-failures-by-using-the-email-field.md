@@ -19,7 +19,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: e1b391d6e9a93f25b2954519d9f37c4a4e5b5e212fa5d304e43d7ebbb3e68a4b
+machine_hash: fcad40fc8b3fd36224f4adb9d0d2b98cf7052da06ea3166eca8121cd5b1113b0
 product: open-webui
 product_name: Open WebUI
 record:
@@ -44,10 +44,9 @@ record:
   title: "**\U0001F504 OAuth Name Field Fallback**"
   type: change
 related_changes:
+- '[[Changes/Replit/2025-01-03-replit-teams-login|Replit Teams login]]'
 - '[[Changes/Devin/2025-01-08-use-devin-s-browser-when-setting-up-devin-s-workspace-i-e-machine-snapshot|Use
   Devin''s Browser when setting up Devin''s workspace (i.e. machine snapshot)]]'
-- '[[Changes/Lovable/2025-01-28-when-creating-signup-and-login-flows-lovable-builds-custom-authentication-uis-ta|When
-  creating signup and login flows, Lovable builds custom authentication UIs…]]'
 - '[[Changes/Replit/2025-01-31-x-login|X login]]'
 source_release: '[[Releases/Open WebUI/open-webui-2025-02-05-v0-5-8-github-198528853-726db0ce|open-webui-2025-02-05-v0-5-8-github-198528853-726db0ce]]'
 source_type: github_releases
@@ -60,6 +59,8 @@ type: change
 # **🔄 OAuth Name Field Fallback**
 
 **Open WebUI** · 2025-02-05 · [[Themes/account-access|Account and Access]] · [Official source](https://github.com/open-webui/open-webui/releases/tag/v0.5.8) · from [[Releases/Open WebUI/open-webui-2025-02-05-v0-5-8-github-198528853-726db0ce|v0.5.8]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -92,7 +93,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

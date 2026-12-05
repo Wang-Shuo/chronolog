@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 458377ceb28c307c6085aada2107c9bffc876fb9fb287477ccaf5d1aca9762a0
+machine_hash: a986b0738cdedffe316a780e46cf7ff26d46b00b3f59a450245a540b18609f31
 product: raycast
 product_name: Raycast
 record:
@@ -67,6 +67,8 @@ type: change
 # Separate Window
 
 **Raycast** · 2023-03-29 · [[Themes/apps-integrations|Apps and Integrations]] · Launch · [Official source](https://www.raycast.com/changelog/macos-v1/1-49-0) · from [[Releases/Raycast/raycast-2023-03-29-macos-v1-1-49-0-6ff154d8|Raycast macos-v1 1.49.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -82,7 +84,7 @@ type: change
 
 - [[Changes/Raycast/2023-03-29-history|History]] · Mobile and Desktop
 - [[Changes/Raycast/2023-03-29-quick-paste-insert|Quick Paste/Insert]] · Interface Experience
-- [[Changes/Raycast/2023-03-29-root-search-parallels-apps-are-now-automatically-discovered-and-can-be-opened-in|Root Search: Parallels apps are now automatically discovered and can be opened…]] · Apps and Integrations
+- [[Changes/Raycast/2023-03-29-root-search-parallels-apps-are-now-automatically-discovered-and-can-be-opened-in|Root Search: Parallels apps are now automatically discovered and can be opened…]] · Interface Experience
 - [[Changes/Raycast/2023-03-29-script-command-deeplinks-launch-any-script-command-from-outside-of-raycast-using|Script Command Deeplinks]] · Developer Workflow
 - [[Changes/Raycast/2023-03-29-9-other-changes-in-raycast-macos-v1-1-49-0|9 other changes in Raycast macos-v1 1.49.0]] · Other changes
 <!-- chronolog:end -->
@@ -97,7 +99,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: c271918efaf33fde5363afea82ebbd72d70c103a32c60b78133517c8037760aa
+machine_hash: a7b65948be96f1c97da3e8e31d6b02b38644d89a49ec43798649709003e089be
 product: raycast
 product_name: Raycast
 record:
@@ -61,6 +61,8 @@ type: change
 # We now prevent the app from silently being terminated by macOS under certain conditions
 
 **Raycast** · 2020-11-19 · [[Themes/mobile-desktop|Mobile and Desktop]] · [Official source](https://www.raycast.com/changelog/macos-v1/1-2-0) · from [[Releases/Raycast/raycast-2020-11-19-macos-v1-1-2-0-98d3e3c5|Raycast macos-v1 1.2.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -73,7 +75,7 @@ type: change
 ## Also in this release
 
 - [[Changes/Raycast/2020-11-19-improved-searching-for-localized-application-and-preference-names|Improved searching for localized application and preference names]] · Accessibility and Localization
-- [[Changes/Raycast/2020-11-19-feature-previews|Feature Previews]] · Editor Experience
+- [[Changes/Raycast/2020-11-19-feature-previews|Feature Previews]] · Interface Experience
 - [[Changes/Raycast/2020-11-19-github-repository-search|GitHub Repository Search]] · Developer Workflow
 - [[Changes/Raycast/2020-11-19-2-other-changes-in-raycast-macos-v1-1-2-0|2 other changes in Raycast macos-v1 1.2.0]] · Other changes
 <!-- chronolog:end -->
@@ -82,13 +84,13 @@ type: change
 ## Nearby in Mobile and Desktop
 
 - Earlier: 2020-10-21 · Raycast · [[Changes/Raycast/2020-10-21-file-search-added-more-actions-to-copy-files-and-file-names-show-info-in-the-fin|File Search: Added more actions to copy files and file names, show info…]]
-- Later: 2020-11-24 · Notion · [[Changes/Notion/2020-11-24-new-widgets-for-ios-14|New widgets for iOS 14 📌]]
+- Later: 2020-12-02 · Notion · [[Changes/Notion/2020-12-02-mac-app-for-apple-silicon|Mac App for Apple Silicon 💻]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 1521209032c2d9da941eb8f271caea0312a6c3d4e948a368504ef6d0a0e7cf7d
+machine_hash: 8f7dae707baf3252056efb7b8ce96760623ceb15f65a66d79d65e677bf140146
 product: devin
 product_name: Devin
 record:
@@ -78,6 +78,8 @@ type: change
 # "User Only" PR Author Enforcement
 
 **Devin** · 2026-06-19 · [[Themes/enterprise-admin|Enterprise and Administration]] · Launch · [Official source](https://docs.devin.ai/release-notes/2026) · from [[Releases/Devin/devin-2026-06-19-2026-06-19-ff036602|Devin updates — 2026-06-19]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -106,13 +108,13 @@ type: change
 ## Nearby in Enterprise and Administration
 
 - Earlier: 2026-06-18 · Lovable · [[Changes/Lovable/2026-06-18-publish-and-install-private-npm-packages|Publish and install private npm packages]]
-- Later: 2026-06-19 · Krea · [[Changes/Krea/2026-06-19-organizations-in-private-beta-for-enterprise|Organizations in private beta for enterprise]]
+- Later: 2026-06-19 · Replit · [[Changes/Replit/2026-06-19-teams-and-enterprise|Teams and Enterprise]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
+- Earliest classified record in the tracked set (unreviewed): 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

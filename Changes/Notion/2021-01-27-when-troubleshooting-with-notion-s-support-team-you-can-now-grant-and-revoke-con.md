@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 9345353a679bb0cbcd563266f86b9852a848c4f427339b3ab593dfcce53982d1
+machine_hash: f3baf4ef69a8cd93302fab1c134f5025a3d522cabfd07c454a381ba10d9357f6
 product: notion
 product_name: Notion
 record:
@@ -65,6 +65,8 @@ type: change
 # When troubleshooting with Notion's support team, you can now grant and revoke…
 
 **Notion** · 2021-01-27 · [[Themes/safety-privacy|Safety and Privacy]] · [Official source](https://www.notion.com/releases/2021-01-27) · from [[Releases/Notion/notion-2021-01-27-https-www-notion-com-releases-2021-01-27-a5e61124|Better dark mode settings 🌘]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -91,7 +93,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 95fae46dba72b7ab5dbb8b4d84ff5d0174c77734218fff264b7417955411c80b
+machine_hash: a7a08faad5a6bf3e64d2d981e6e4f2f2b68f3abbdffa5bd0096ddbee25a0efa2
 product: elevenlabs
 product_name: ElevenLabs
 record:
@@ -49,6 +49,7 @@ related_changes:
   docs: update the docs for @openai/codex-shell-tool-mcp]]'
 source_release: '[[Releases/ElevenLabs/elevenlabs-2025-12-15-2025-12-15-32e7dec9|elevenlabs-2025-12-15-2025-12-15-32e7dec9]]'
 source_type: elevenlabs_changelog
+superseded: true
 theme: apps-integrations
 title: SDK Releases
 type: change

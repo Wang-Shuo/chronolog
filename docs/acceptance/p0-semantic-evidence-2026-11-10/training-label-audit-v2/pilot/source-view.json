@@ -1,0 +1,1360 @@
+[
+  {
+    "index": 0,
+    "card_id": "krea-2026-05-13-a90991",
+    "date": "2026-05-13",
+    "input": {
+      "product": "Krea",
+      "title": "Recipients can generate using your moodboard, but not edit it",
+      "release_context": "Moodboard Sharing",
+      "evidence": [
+        "Recipients can generate using your moodboard, but not edit it"
+      ]
+    },
+    "input_sha256": "2761d829df4980925d22fc0b159ef632a429a5bc586cf3c80efd4e01ba531178",
+    "source_sha256": "d8f4798b035d9193e35505ad3c248308f83b0fade5ee7c50e2354a39e0abf96f"
+  },
+  {
+    "index": 1,
+    "card_id": "cline-2025-01-30-46ead2",
+    "date": "2025-01-30",
+    "input": {
+      "product": "Cline",
+      "title": "Add Advanced Settings to remove MCP prompts from requests to save tokens…",
+      "release_context": "v3.2.6",
+      "evidence": [
+        "Add Advanced Settings to remove MCP prompts from requests to save tokens, enable/disable checkpoints for users that don't use git (more coming soon!)"
+      ]
+    },
+    "input_sha256": "18c8188c202ed295466057669fd292e0a120b97b43eebc768d3859faf802e610",
+    "source_sha256": "7ff7e760f4c36a4d94062d24be1a1e07992ca764354b0104ebdff3ac5a604b7b"
+  },
+  {
+    "index": 2,
+    "card_id": "synthesia-2020-11-18-aad5bc",
+    "date": "2020-11-18",
+    "input": {
+      "product": "Synthesia",
+      "title": "Try video backgrounds!",
+      "release_context": "Try video backgrounds!",
+      "evidence": [
+        "Our first version of video backgrounds is now available for everyone."
+      ]
+    },
+    "input_sha256": "e5b7b54b1d5879d0d6c197c4465f8ee3daff0e9b2c0f4f5d0833c072318af880",
+    "source_sha256": "0c310ef6e93c4818631f58f181eb9842b9fee45ef4dee3ace3bdc6e99bbe0067"
+  },
+  {
+    "index": 3,
+    "card_id": "suno-2026-01-20-5067b7",
+    "date": "2026-01-20",
+    "input": {
+      "product": "Suno",
+      "title": "We just dropped two new features",
+      "release_context": "Meet our new Create features: Sample + Mashup",
+      "evidence": [
+        "We just dropped two new features: Mashup and Sample, which give you a ton of options when you want to take your songs to new places.",
+        "Mashup lets you combine any two songs, mash them together and come up with something totally unique. Try blending two similar tracks to make a new version that borrows elements from both. Or choose two totally different tracks to get happy accidents beyond your wildest imagination.",
+        "Sample lets you select a section of sound as the jumping off point for new ideas. Whether it’s a snippet from a Suno song, a melody in your voice memos or something you heard and loved out in the world… chop it up and drop it into the Sample feature."
+      ]
+    },
+    "input_sha256": "089764e6a4e1fdfa57727dd5cd3d50565c8c13522e8cac2e988ab8496731b5ac",
+    "source_sha256": "ae1c60feb37fe4b7bf8cb67b78be37e88a7ade4b78bd4555052510c3e44510ea"
+  },
+  {
+    "index": 4,
+    "card_id": "granola-2026-07-28-20d24f",
+    "date": "2026-07-28",
+    "input": {
+      "product": "Granola",
+      "title": "Granola for Apple Watch",
+      "release_context": "Granola for Apple Watch",
+      "evidence": [
+        "Today, we're launching a new version of Granola, built from the ground up for Apple Watch. It's built for meetings away from your laptop."
+      ]
+    },
+    "input_sha256": "e210efebf868bf634651e57a9d7fce0e6cbd46c76cc4b3e4ab04ce34c64d56f3",
+    "source_sha256": "13f2e12140f9ed30f4442fd356fbfb9acfab8bd32d189e69aa5a6818f0544745"
+  },
+  {
+    "index": 5,
+    "card_id": "recraft-2025-08-04-39d9f2",
+    "date": "2025-08-04",
+    "input": {
+      "product": "Recraft",
+      "title": "Cost per generation: 2 credits",
+      "release_context": "New external model: Qwen Image",
+      "evidence": [
+        "Cost per generation: 2 credits"
+      ]
+    },
+    "input_sha256": "24208108adbeb74b9a5d141d8e911369a75b755d5fba1361deb8470cd63a7959",
+    "source_sha256": "6b06942ce54bbec5089e2cff33cef66f8ade2ae369ea5c9d494d2eb11eb959d5"
+  },
+  {
+    "index": 6,
+    "card_id": "windsurf-2025-04-02-2e0d61",
+    "date": "2025-04-02",
+    "input": {
+      "product": "Windsurf",
+      "title": "Improvements to Memories",
+      "release_context": "v1.6.1",
+      "evidence": [
+        "New memories tab in Cascade",
+        "New ability to edit Cascade's generated memories, including the memory's title, content and tags",
+        "New ability to search Cascade's generated memories",
+        "User setting toggle for Auto-Generate Memories",
+        "When enabled, Cascade will autonomously generate memories to remember important context",
+        "When disabled, Cascade will only create memories when you explicitly ask in your prompt"
+      ]
+    },
+    "input_sha256": "130c30e1174f926da7dc4e57f83159f622657cab5587921ad8ae2ba804165962",
+    "source_sha256": "e209fa3eff8796eeae19f7c2155ff3b578a8b490341bc130e0685bbae1b8a184"
+  },
+  {
+    "index": 7,
+    "card_id": "granola-2025-12-04-10b7df",
+    "date": "2025-12-04",
+    "input": {
+      "product": "Granola",
+      "title": "Granola Crunched",
+      "release_context": "Granola Crunched",
+      "evidence": [
+        "A celebration of your year, as told by your meeting notes."
+      ]
+    },
+    "input_sha256": "ad9ea156d0d710e83bd5db596e78ff320ebbbb980931e604953ffae895cc359c",
+    "source_sha256": "600e5b2766d63aa07a80b9cdffc8f29782c19fa8babf1fe21e5bc07ff78201b2"
+  },
+  {
+    "index": 8,
+    "card_id": "claude-code-2026-08-21-5648ae",
+    "date": "2026-08-21",
+    "input": {
+      "product": "Claude Code",
+      "title": "Persistent retry mode (`CLAUDE_CODE_RETRY_WATCHDOG`) now fails immediately…",
+      "release_context": "v2.1.239",
+      "evidence": [
+        "Persistent retry mode (`CLAUDE_CODE_RETRY_WATCHDOG`) now fails immediately on organization spend-limit and out-of-credits errors instead of waiting indefinitely for a reset"
+      ]
+    },
+    "input_sha256": "e81b5610163f74c47bcd8e480c613b2fdb6e6d6d7923bb68a790735b5b915437",
+    "source_sha256": "4c6cd4e18733abaad92770a93b538987d9df54769efe35aedd4b35ba049ead16"
+  },
+  {
+    "index": 9,
+    "card_id": "google-antigravity-2026-09-03-2ef9eb",
+    "date": "2026-09-03",
+    "input": {
+      "product": "Google Antigravity",
+      "title": "Gemini 3.8 Flash using ADC in AGY Enterprise",
+      "release_context": "HUB v2.12.2 — Gemini 3.8 Flash using ADC in AGY Enterprise",
+      "evidence": [
+        "Enterprise users can now access Google's flagship Gemini 3.8 Flash reasoning models using ADC."
+      ]
+    },
+    "input_sha256": "e4832473ba677195234f1752c1f248f6a62beae645c525ced3d554baf6767cfa",
+    "source_sha256": "2b034efe5fa78e90a61b950d062a175d8fb734b18f448b164000ad4bf80b7697"
+  },
+  {
+    "index": 10,
+    "card_id": "lovable-2025-01-28-4233ca",
+    "date": "2025-01-28",
+    "input": {
+      "product": "Lovable",
+      "title": "When creating signup and login flows, Lovable builds custom authentication UIs…",
+      "release_context": "Lovable updates — 2025-01-28",
+      "evidence": [
+        "When creating signup and login flows, Lovable builds custom authentication UIs tailored to match your app."
+      ]
+    },
+    "input_sha256": "7836725fd45ef3e440416cd17725180beee2cd9850125f73dc13bf53811e1f69",
+    "source_sha256": "84bf4293deb6b5d979cb77b4b26a502cfecb3c11c433ae855b9b02c29d34f399"
+  },
+  {
+    "index": 11,
+    "card_id": "elevenlabs-2026-08-03-bafb0f",
+    "date": "2026-08-03",
+    "input": {
+      "product": "ElevenLabs",
+      "title": "SDK Releases",
+      "release_context": "ElevenLabs updates — 2026-08-03",
+      "evidence": [
+        "SDK Releases"
+      ]
+    },
+    "input_sha256": "d175597e762c6934f7dd216a4b527a5a653e745eea790d6d89944672059f414d",
+    "source_sha256": "770bbe7b3f825c23d9cdd8bd0a76be32ca598fa0ded07a5f1215347179af1ad3"
+  },
+  {
+    "index": 12,
+    "card_id": "devin-2026-10-19-310bf2",
+    "date": "2026-10-19",
+    "input": {
+      "product": "Devin",
+      "title": "Turn Off Nightly Memory Dreaming",
+      "release_context": "Devin updates — 2026-10-19",
+      "evidence": [
+        "You can now turn off nightly memory dreaming from the Memory tab while keeping personal memory on in your sessions."
+      ]
+    },
+    "input_sha256": "1e515a89dba84f257da6eff931f4ac4c009dd7dd6f51378aa5a7b0066014d5e7",
+    "source_sha256": "07630e230f233f75836dd7eb533633f727735f917bc2cea21fde751c796a1b31"
+  },
+  {
+    "index": 13,
+    "card_id": "zai-api-2026-08-26-314e26",
+    "date": "2026-08-26",
+    "input": {
+      "product": "Z.ai API",
+      "title": "Beyond coding: Supports office document and financial research workflows…",
+      "release_context": "GLM-5.3-Flash",
+      "evidence": [
+        "Beyond coding: Supports office document and financial research workflows, autonomously breaking down goals, using tools, and refining outputs. Learn more in our documentation.\\"
+      ]
+    },
+    "input_sha256": "163cf30cdbafce4a37e3c0fc120d1337c50cc31cbbb2c0eed05e12db4bdba846",
+    "source_sha256": "fd8991c84e9775c95334a62c6e6aef99915bd8f824214d02e17a16c78902f025"
+  },
+  {
+    "index": 14,
+    "card_id": "dify-2025-12-11-a0ccd3",
+    "date": "2025-12-11",
+    "input": {
+      "product": "Dify",
+      "title": "Admin API Keys skip CSRF — automation now flows smoother than espresso",
+      "release_context": "v1.11.0 - Your knowledge base just went from mono to full HD",
+      "evidence": [
+        "Admin API Keys skip CSRF — automation now flows smoother than espresso."
+      ]
+    },
+    "input_sha256": "ac44082c218509145ca4204961d73be52f9179d83f80b65086c4a77e8a8cd4ca",
+    "source_sha256": "fcbea587227f0de6b9dd82bcb7e7cad6c4351c36b55f5fc5a47fd81c866ac47e"
+  },
+  {
+    "index": 15,
+    "card_id": "manus-2025-06-13-cd0a0d",
+    "date": "2025-06-13",
+    "input": {
+      "product": "Manus",
+      "title": "Introducing Manus Scheduled Task",
+      "release_context": "Introducing Manus Scheduled Task",
+      "evidence": [
+        "Let Manus handle routine and repetitive work. Reclaim your time and elevate your productivity. Seamlessly automate daily market reports, morning news digests, weekly customer surveys, plus many other tasks!"
+      ]
+    },
+    "input_sha256": "5323bca09e18003c87bc3bbfddf31fb97ec6786e8f757971b6f6f5bcf6c6c070",
+    "source_sha256": "89ea06c8de247d261e76beccc88979a55d35b52afb0da68a3dc6ad4a4facfd8f"
+  },
+  {
+    "index": 16,
+    "card_id": "cursor-2024-09-17-3c075c",
+    "date": "2024-09-17",
+    "input": {
+      "product": "Cursor",
+      "title": "Composer Notepads (previously called Projects) can now include tagged files…",
+      "release_context": "Cursor Tab Python Auto Import, Composer Improvements, Remote SSH to Mac Support",
+      "evidence": [
+        "Composer Notepads (previously called Projects) can now include tagged files and be referenced in chat, as well as composer."
+      ]
+    },
+    "input_sha256": "6a816e5499e4a75de951b1fb0fab19569e728f61fed3133380fc187586fe2d4d",
+    "source_sha256": "2fee5a4a55ae7f12aba31702184e041a61980f778a7d3c5faedcfa1f217715fe"
+  },
+  {
+    "index": 17,
+    "card_id": "codex-cli-2026-09-03-81d694",
+    "date": "2026-09-03",
+    "input": {
+      "product": "Codex CLI",
+      "title": "#41944 Emit turn cost telemetry…",
+      "release_context": "0.153.0",
+      "evidence": [
+        "#41944 Emit turn cost telemetry for ChatGPT sessions"
+      ]
+    },
+    "input_sha256": "91b35569ec0d3c5da28b8fd1438ae623a9208c9e637db39fab3314ff15488be0",
+    "source_sha256": "9de76c262f4007fb323d12ed3049d425ff3b2f2a13dd947bce7c37b8538e7092"
+  },
+  {
+    "index": 18,
+    "card_id": "claude-2026-06-09-9675b6",
+    "date": "2026-06-09",
+    "input": {
+      "product": "Claude",
+      "title": "Claude Fable 5 launch",
+      "release_context": "Claude updates — 2026-06-09",
+      "evidence": [
+        "We launched Claude Fable 5, a Mythos-class model that we’ve made safe for general use. For more information, see our blog post: Claude Fable 5 and Claude Mythos 5 ."
+      ]
+    },
+    "input_sha256": "7af13594d4922aeb2bb8fb15f497b7f7d0417b5776d89f81fdc9aad7cd8673ff",
+    "source_sha256": "d466b7050f19718bc0c2d4a601a677343ad421dfd9b79e29cc724a7854b212ae"
+  },
+  {
+    "index": 19,
+    "card_id": "google-antigravity-2026-06-25-cf0b95",
+    "date": "2026-06-25",
+    "input": {
+      "product": "Google Antigravity",
+      "title": "Improved accessibility and usability of the artifact review dialog, including…",
+      "release_context": "HUB v2.2.1 — Antigravity Guide, audio support, search improvements, and performance fixes",
+      "evidence": [
+        "Improved accessibility and usability of the artifact review dialog, including contrast, tooltips, and error messaging."
+      ]
+    },
+    "input_sha256": "a63eede8ba561ce872cc503308d898358b9585b29ad4d06dbe27a270723a85d2",
+    "source_sha256": "36a89a177c0e995e7ac1305ebe38450c01ebba30d1b0a66b24aca76c6c40c53d"
+  },
+  {
+    "index": 20,
+    "card_id": "qoder-2026-09-18-608bc0",
+    "date": "2026-09-18",
+    "input": {
+      "product": "Qoder",
+      "title": "Response annotations: Enable this feature in Settings-Experimental Features…",
+      "release_context": "Qoder 0.3.3",
+      "evidence": [
+        "Response annotations: Enable this feature in Settings-Experimental Features to select text in an Agent response, add it to the chat input box with an optional comment, and reference the annotation in subsequent replies."
+      ]
+    },
+    "input_sha256": "45e4d809be656a74346c89d57be6d5c589ce6b2489da71e43c69b5faec40ec50",
+    "source_sha256": "ea12924e1f59f23d8421248aa9cdc81db61cbda320d52c05b427e1d9c408843b"
+  },
+  {
+    "index": 21,
+    "card_id": "wispr-flow-2026-10-02-05ac94",
+    "date": "2026-10-02",
+    "input": {
+      "product": "Wispr Flow",
+      "title": "For Teams & Enterprise: (All platforms)",
+      "release_context": "Wispr Flow updates — 2026-10-02",
+      "evidence": [
+        "Model training stays off for Growth and Enterprise plans: If your organization is on a Growth or Enterprise plan, model training is now off for every member. It’s tied to your plan rather than an individual setting, so members can’t turn it back on, and sensitive fields are removed from members’ history uploads on our servers. You don’t need to do anything. Find it: Settings → Privacy in the desktop app shows this choice as controlled by your organization.",
+        "Audit Logs capture more membership and domain changes: Enterprise admins can now see role changes, invitations, revoked invitations, and domain additions and removals in Audit Logs. Member added and removed events are also recorded across more ways people join or leave, including SCIM provisioning, auto-add, invite links, join requests and disbanded organizations."
+      ]
+    },
+    "input_sha256": "d9b6e8abf1d69d958b7ad0d5a9ae863cfa8cc9ba8323e9a7a073569fbb9cc9d2",
+    "source_sha256": "de047f1a0b73eb150cb86837d0393d00f360a1a254ca8ffa823a15dc3cd2a2cd"
+  },
+  {
+    "index": 22,
+    "card_id": "openclaw-2026-09-11-33d323",
+    "date": "2026-09-11",
+    "input": {
+      "product": "OpenClaw",
+      "title": "The bundled video-frames skill and its helper script have been removed",
+      "release_context": "v2026.9.4",
+      "evidence": [
+        "The bundled video-frames skill and its helper script have been removed. If you use them to save still images from videos, switch to ffmpeg directly or install a separate frame-extraction skill. OpenClaw's video understanding can analyze a video, but does not produce those image files for you, and existing workflows are not converted automatically."
+      ]
+    },
+    "input_sha256": "0d9175eecdf82f7e6edec01654cc32ec81696bada676485f337e6b0501db5ee1",
+    "source_sha256": "620d8e8fca057cdcfffab5b2a9baea73db0f24d56c24036f52665834a716b7a4"
+  },
+  {
+    "index": 23,
+    "card_id": "raycast-2026-05-20-031f4b",
+    "date": "2026-05-20",
+    "input": {
+      "product": "Raycast",
+      "title": "Permissions: Fixed an issue where Raycast would not open System Settings…",
+      "release_context": "Raycast macos 0.61",
+      "evidence": [
+        "Permissions: Fixed an issue where Raycast would not open System Settings when requesting access for a denied permission"
+      ]
+    },
+    "input_sha256": "ab1f36df238894cb848be7b5b1ee2e2c42a3a2b1e6f02b281123efdf04e05446",
+    "source_sha256": "1112fb92252b673b2b1b5693e8644460ee77947b0ef4fe4e784305a4a3aa8c91"
+  },
+  {
+    "index": 24,
+    "card_id": "open-webui-2024-04-04-deb729",
+    "date": "2024-04-04",
+    "input": {
+      "product": "Open WebUI",
+      "title": "🗨️ Local Chat Sharing: Share chat links seamlessly between users",
+      "release_context": "v0.1.117",
+      "evidence": [
+        "🗨️ Local Chat Sharing: Share chat links seamlessly between users."
+      ]
+    },
+    "input_sha256": "321e3d44042226edf5d6f1afeb5b1e80afa5102f8ddd49eae6c04e899465426e",
+    "source_sha256": "d56dd8aad286df851c257c77a30112369d4c8ab14ed401ece160959aef850024"
+  },
+  {
+    "index": 25,
+    "card_id": "lovable-2026-07-09-8c39f2",
+    "date": "2026-07-09",
+    "input": {
+      "product": "Lovable",
+      "title": "Workspace invitations expire after 30 days",
+      "release_context": "Lovable updates — 2026-07-09",
+      "evidence": [
+        "Unaccepted workspace invitations now expire 30 days after they are sent. An expired invitation disappears from the People tab and can no longer be used to join the workspace on any path, including the invitation email, invite links, domain auto-join, and SSO sign-in. Invitation emails now state the expiry date.",
+        "To bring someone in after their invitation expires, invite them again: a new invitation starts a fresh 30-day window. This also applies to invitations that were already pending, so any invitation sent more than 30 days ago has expired."
+      ]
+    },
+    "input_sha256": "fdaab7bd488d2fc51e6f335edcda1f77fa74969a8106101abe311127da5a4fe5",
+    "source_sha256": "fdac886500462b4000ce9f159130097204e43db87137888f83c66e19a2ff6e71"
+  },
+  {
+    "index": 26,
+    "card_id": "runway-2026-06-29-cb03db",
+    "date": "2026-06-29",
+    "input": {
+      "product": "Runway",
+      "title": "Seed Audio 1.0",
+      "release_context": "Seed Audio 1.0",
+      "evidence": [
+        "Generate up to 120 seconds of dynamic speech, sound design and music with simple text prompts."
+      ]
+    },
+    "input_sha256": "9160e5e07541ddd17d205a72bdaac454fc7271013c5385a1d8faba497d72efbf",
+    "source_sha256": "489979ad87698d4ab7af280170c7c1462b66c1c409bb5f32beea479c24ce5433"
+  },
+  {
+    "index": 27,
+    "card_id": "midjourney-2025-11-20-f6bf85",
+    "date": "2025-11-20",
+    "input": {
+      "product": "Midjourney",
+      "title": "The mobile editor doesn’t glitch",
+      "release_context": "Web Updates",
+      "evidence": [
+        "The mobile editor doesn’t glitch"
+      ]
+    },
+    "input_sha256": "0df8a1ea80acff509b120b863557f08a0b0171ae1f0bfb2c8429ecf0a7a4f2bf",
+    "source_sha256": "964380316a992d39114d2f34a65605f900483e300627caf9b73f5b4176c83ee5"
+  },
+  {
+    "index": 28,
+    "card_id": "qoder-2026-10-14-7ebb56",
+    "date": "2026-10-14",
+    "input": {
+      "product": "Qoder",
+      "title": "Interactive visualizations: Agent responses in local tasks can now display…",
+      "release_context": "Qoder 0.4.7",
+      "evidence": [
+        "Interactive visualizations: Agent responses in local tasks can now display interactive charts, diagrams, and interface prototypes that you can view and explore without leaving the conversation."
+      ]
+    },
+    "input_sha256": "87b925b65f76f78ca8a02093767b180ce1e07661c5479295f758b697736e75a6",
+    "source_sha256": "75599186a409a1af3a622e2502b219099b319e0269c32e950434659d47779c96"
+  },
+  {
+    "index": 29,
+    "card_id": "cursor-2025-12-10-f9f3e9",
+    "date": "2025-12-10",
+    "input": {
+      "product": "Cursor",
+      "title": "Agent plans are now files that can be edited with normal tools",
+      "release_context": "Debug Mode, Plan Mode Improvements, Multi-Agent Judging, and Pinned Chats",
+      "evidence": [
+        "Agent plans are now files that can be edited with normal tools."
+      ]
+    },
+    "input_sha256": "85a5566c8071e359fc514346b2b20d282528f907b6146ae48554384690e87fd4",
+    "source_sha256": "4f766e34ab423cdf00d7b8f2b46878d116c3323c7b2ec555a45a439235f96e98"
+  },
+  {
+    "index": 30,
+    "card_id": "windsurf-2025-04-02-d47ae3",
+    "date": "2025-04-02",
+    "input": {
+      "product": "Windsurf",
+      "title": "Misc",
+      "release_context": "v1.6.1",
+      "evidence": [
+        "Cascade new conversation screen now has a new toolbar for tools like MCP, Preview and Deployments.",
+        "Cascade now supports SSE MCP servers in the JSON configuration",
+        "Cascade input is persisted across new conversation screen and an active conversation",
+        "Refreshed terminal UI in Cascade, with increased visibility for the \"Open terminal\" button, which opens Cascade's terminal instance directly",
+        "Underlined links are now clickable in Cascade and user messages",
+        "New user setting to enable sound when Cascade is done running (beta)",
+        "Merged changes from VS Code 1.97.0"
+      ]
+    },
+    "input_sha256": "c95ec0e4dfe9be406051c36f2ba63f673ebce8966bf07f4ddb2283261f0945b9",
+    "source_sha256": "81a6a1e67342a2a903712aa9437cac1f0742a6c2e559cf86cb6f350ccf7203b0"
+  },
+  {
+    "index": 31,
+    "card_id": "manus-2025-05-29-419010",
+    "date": "2025-05-29",
+    "input": {
+      "product": "Manus",
+      "title": "Introducing Manus slides",
+      "release_context": "Introducing Manus slides",
+      "evidence": [
+        "Manus creates stunning, structured presentations—instantly. With a single prompt, Manus generates entire slide decks tailored to your needs. Whether you're presenting in a boardroom, a classroom, or online, Manus ensures your message lands. Want edits? Just click and adjust. Once you are done, export or share it with colleagues and peers."
+      ]
+    },
+    "input_sha256": "169d700b3bf783a42584dba4c2dc67ebc64c1a5bdd78a0790fe58db5c70cd322",
+    "source_sha256": "07660ec3bdc496d8557b4121b8b1977ff41d17e0d1758081a6d0cf0e9689364b"
+  },
+  {
+    "index": 32,
+    "card_id": "wispr-flow-2026-10-09-0c8938",
+    "date": "2026-10-09",
+    "input": {
+      "product": "Wispr Flow",
+      "title": "Mention people in your meeting notes (Notetaker)",
+      "release_context": "Wispr Flow updates — 2026-10-09",
+      "evidence": [
+        "Type @ in My Thoughts or Summary to open a people picker. It lists the people in the meeting first, then your contacts, and gives you the option to add a new contact, so you can also mention someone who wasn't in the meeting. A mention stays in that meeting's notes: it doesn't notify the person, share anything with them or add them as an attendee. Hover a mention to see that person's contact card, and click it if you need to point the mention at a different contact."
+      ]
+    },
+    "input_sha256": "f846e9d1bdc2a0b717806149d5348fe2c024dff9f1cbfa87facd8d68d89619e5",
+    "source_sha256": "c3eeebf8a4ee00da573a75d52bea223ae1b87ab52ffbe4948907beec66bac785"
+  },
+  {
+    "index": 33,
+    "card_id": "gemini-cli-2025-09-17-dcbe00",
+    "date": "2025-09-17",
+    "input": {
+      "product": "Gemini CLI",
+      "title": "feat(core): Only summarize long tool output for shell command",
+      "release_context": "Release v0.5.3",
+      "evidence": [
+        "feat(core): Only summarize long tool output for shell command"
+      ]
+    },
+    "input_sha256": "7fa5832eaa01c94e9004109ed94f55991f8c26bff55ab8f05da47743b7651a80",
+    "source_sha256": "0b2cbc98d26fb183b60b78939620ca492690e1a320577527c9598329d478cbfa"
+  },
+  {
+    "index": 34,
+    "card_id": "descript-2025-01-07-2c99ee",
+    "date": "2025-01-07",
+    "input": {
+      "product": "Descript",
+      "title": "Editor updates",
+      "release_context": "Release Version 105",
+      "evidence": [
+        "Audio sliders are now represented by a percentage (%) value rather than a dB (decibel) value by default. This should be clearer for users without a background in audio production. r → View → Show volume as decibels.",
+        "For users who prefer a decibel meter, you can toggle that on under the in-project app menu in the upper left corner.",
+        "The forward and back buttons in the playback control panel will now navigate between scenes, rather than skipping between Markers.",
+        "The option to Apply properties to all scenes has been removed from the 3 dot menu on the layer and scene panel in favor of the more obvious top bar Current Scene / All Scenes button on both the canvas and layer panel."
+      ]
+    },
+    "input_sha256": "1d0c8596b3ced700bb5e203f33061a965f16ee92e1f1ac4956059f7a5f711b64",
+    "source_sha256": "0e69d8026331bf7b574122763f7d4b42b47ea3467da94e33b0ecf8afae9add5d"
+  },
+  {
+    "index": 35,
+    "card_id": "suno-2025-02-06-50d12b",
+    "date": "2025-02-06",
+    "input": {
+      "product": "Suno",
+      "title": "🚨 Extend is live on iOS!",
+      "release_context": "🚨 Extend is live on iOS!",
+      "evidence": [
+        "Expand your favorite track moments and make your sound hit even harder—Covers & Personas coming soon.",
+        "Android users stay tuned, we won’t leave you hanging..."
+      ]
+    },
+    "input_sha256": "3e536538346bc9e22527da4ee92ead2257609912d9e841a8881cffa60501f2c3",
+    "source_sha256": "03da9143d165b8d6f245a54ea16b2beec37e92ca4e5331325d4bc516692b82fe"
+  },
+  {
+    "index": 36,
+    "card_id": "lovable-2026-07-10-8e7f2a",
+    "date": "2026-07-10",
+    "input": {
+      "product": "Lovable",
+      "title": "See project status in your browser tab",
+      "release_context": "Lovable updates — 2026-07-10",
+      "evidence": [
+        "The browser tab for a project now shows a status badge on its icon, so you can tell what Lovable is doing without switching back to it. The badge appears while Lovable is building, changes when Lovable needs you to approve an action, and clears when the work is done."
+      ]
+    },
+    "input_sha256": "5340ca700b0ffc8b81527d4de880ead7611c3bb5203c271bbbae75d6fc0ae795",
+    "source_sha256": "5d25f64cb75451c15d9c1db35436df783228aa3863811618a2e73d7b69ccc134"
+  },
+  {
+    "index": 37,
+    "card_id": "synthesia-2023-04-19-5cb493",
+    "date": "2023-04-19",
+    "input": {
+      "product": "Synthesia",
+      "title": "AUDIO controls are here!",
+      "release_context": "AUDIO controls are here!",
+      "evidence": [
+        "You can now control the volume of music and videos files in STUDIO."
+      ]
+    },
+    "input_sha256": "1c1960036ccee40c4424c77fb143e939709b099d7ef13f37002bbcad1bbf2dd4",
+    "source_sha256": "6758a79f7935b381acc2d13d882e4ebe6847502297f91a8637f290051e2b5c72"
+  },
+  {
+    "index": 38,
+    "card_id": "chatgpt-2024-04-01-9d75a2",
+    "date": "2024-04-01",
+    "input": {
+      "product": "ChatGPT",
+      "title": "Start using ChatGPT instantly",
+      "release_context": "Start using ChatGPT instantly",
+      "evidence": [
+        "We’re making it easier for people to experience the benefits of AI without needing to sign up. Starting today, you can use ChatGPT instantly, without needing to sign-up. We're rolling this out gradually, with the aim to make AI accessible to anyone curious about its capabilities."
+      ]
+    },
+    "input_sha256": "5bd7d2bc50a19b442ec92a24a097541cddf9a1aca7b6678f6d87aab449179276",
+    "source_sha256": "64b413d415a6c25fe63f819a6009f6dd3e75379bc1a368db4f6b44abaaac8324"
+  },
+  {
+    "index": 39,
+    "card_id": "wispr-flow-2026-04-24-ddc9b4",
+    "date": "2026-04-24",
+    "input": {
+      "product": "Wispr Flow",
+      "title": "Share an invite link to grow your team (Desktop)",
+      "release_context": "Wispr Flow updates — 2026-04-24",
+      "evidence": [
+        "Team admins can now generate a shareable link that lets new members join instantly, no manual approval needed. Find it on the Team page in Settings or the Admin Portal. Learn more."
+      ]
+    },
+    "input_sha256": "829a9448efecb9050148b81cb666f3c8802034a76bd8b786f234cf16755d99b3",
+    "source_sha256": "8e77bef9ba956932a518da5e0d8bc1407c45b1c9d8e5ea96665e054754ca5988"
+  },
+  {
+    "index": 40,
+    "card_id": "google-antigravity-2026-08-24-47d684",
+    "date": "2026-08-24",
+    "input": {
+      "product": "Google Antigravity",
+      "title": "Embedded Terminals, Git Version Control, and Audio Attachments",
+      "release_context": "HUB v2.10.0 — Embedded Terminals, Git Version Control, and Audio Attachments",
+      "evidence": [
+        "An embedded terminal and Git-native version control now live directly in the sidebar. This release also adds audio file attachments, interactive image commenting, richer previews for MCP tool execution, and core performance work."
+      ]
+    },
+    "input_sha256": "58881b30246724bf541b32e3e9f1f302b7c24997c807d37a0ba8cf044df15d8f",
+    "source_sha256": "6f2648dcbff98816431a73f19686ecd7dfd39b860bfb047fc0835f4ff2c048de"
+  },
+  {
+    "index": 41,
+    "card_id": "gemini-cli-2025-10-01-e0897a",
+    "date": "2025-10-01",
+    "input": {
+      "product": "Gemini CLI",
+      "title": "Support rendering function calls and responses when sharing chat to markdown",
+      "release_context": "Release v0.7.0",
+      "evidence": [
+        "Support rendering function calls and responses when sharing chat to markdown"
+      ]
+    },
+    "input_sha256": "f87ba434c7fd8c9412b994d75520bc1d536870b585fef981ceadd90e389b4c93",
+    "source_sha256": "a5d6005958a21282623bb6b119e13c781b2fbb98d47f2717b63c428eb9e18771"
+  },
+  {
+    "index": 42,
+    "card_id": "wispr-flow-2026-09-28-808450",
+    "date": "2026-09-28",
+    "input": {
+      "product": "Wispr Flow",
+      "title": "Scratchpad sync works independently of dictation storage (Desktop)",
+      "release_context": "Wispr Flow updates — 2026-09-28",
+      "evidence": [
+        "Turning off dictation Cloud Storage no longer stops your Scratchpad notes from syncing across devices. Notes written while syncing was blocked will upload on your next sync. Your organization’s Scratchpad restrictions still apply."
+      ]
+    },
+    "input_sha256": "1286b94ecde406f4014f7096516013cb81558cab52654cd918a25e8fffa95bcc",
+    "source_sha256": "0681de98bc78438a6219140bc9f5075a4abdc1db2d566c7dc9c49865889af08e"
+  },
+  {
+    "index": 43,
+    "card_id": "gemini-2024-04-30-0233b6",
+    "date": "2024-04-30",
+    "input": {
+      "product": "Gemini",
+      "title": "The Gemini mobile app is available in more languages",
+      "release_context": "Gemini updates — 2024-04-30",
+      "evidence": [
+        "What: The Gemini app is available in languages like Japanese, Korean, Spanish, Portuguese, and more. Chat to get help with writing, planning, learning and more in a variety of supported languages. Learn more about language, country, and device availability in the Help Center .",
+        "Why: We believe AI should be easier to access in your language, on the device you use the most."
+      ]
+    },
+    "input_sha256": "2978cdde88a3526b5868be9ded3acd6def098ea3a49bdebd66e95e8a200aaa5f",
+    "source_sha256": "22453089b9a508886bed558d5669e25369a101e8388e6c629add9f5635cdea29"
+  },
+  {
+    "index": 44,
+    "card_id": "replit-2026-04-10-d03213",
+    "date": "2026-04-10",
+    "input": {
+      "product": "Replit",
+      "title": "Razorpay payments for India",
+      "release_context": "Replit updates — 2026-04-10",
+      "evidence": [
+        "Builders in India can now pay with UPI and cards through Razorpay. This includes e-mandate support for recurring subscriptions, as required by the Reserve Bank of India. If you are an existing subscriber in India, you will soon be able to switch from Stripe to Razorpay from your billing page."
+      ]
+    },
+    "input_sha256": "0344d7aa2a9543e3adf95ef396bd4abf12de1ca36f26016e17906e7313c0a3c4",
+    "source_sha256": "756e686f1985689dd9f52605cdc3fd5aa001c88d32e2ca42503df8031a3bf4de"
+  },
+  {
+    "index": 45,
+    "card_id": "open-webui-2025-06-10-feb4aa",
+    "date": "2025-06-10",
+    "input": {
+      "product": "Open WebUI",
+      "title": "📝 Dedicated User Role Edit Modal",
+      "release_context": "v0.6.14",
+      "evidence": [
+        "📝 Dedicated User Role Edit Modal: Updating user roles now reliably opens a dedicated edit user modal instead of cycling through roles—making it safer and more clear to manage team permissions."
+      ]
+    },
+    "input_sha256": "365bfc72c107d6135fa14fc28d2d043a5c5a9c709f7d5ea0cc17e84b882f586e",
+    "source_sha256": "36dd58e34419f0c7eeff24c28fbfa57df6befc56ed0beb1ecdc5bc93e9e02724"
+  },
+  {
+    "index": 46,
+    "card_id": "synthesia-2026-09-25-7bb8a7",
+    "date": "2026-09-25",
+    "input": {
+      "product": "Synthesia",
+      "title": "Improved resolution options for generated B-roll",
+      "release_context": "Improved resolution options for generated B-roll",
+      "evidence": [
+        "Pick 720p, 1080p, or 4K when generating B-roll, so you can iterate faster, control quality, and manage credits more predictably."
+      ]
+    },
+    "input_sha256": "38f6a4e832f9b6ca6cdb5d84bc260bc2e00f067973cf11adbd8b1adb2636ed5e",
+    "source_sha256": "c51fe960126f02edb32e3b278bb09357d7e4fdef52252bed8c300fe768743c4e"
+  },
+  {
+    "index": 47,
+    "card_id": "openclaw-2026-10-08-29bd30",
+    "date": "2026-10-08",
+    "input": {
+      "product": "OpenClaw",
+      "title": "Windows MXC sandbox",
+      "release_context": "v2026.9.9",
+      "evidence": [
+        "Windows MXC sandbox. The optional MXC sandbox can start and run tools on compatible Windows computers without the old Windows service. If you chose your own MXC executable, update it to the documented requirements or switch back to the bundled copy, then restart the Gateway. A successful start can still warn that isolation is reduced. Keep secrets out of command arguments and environment values because people allowed to inspect processes on the host can read them. #158303 , thanks to ."
+      ]
+    },
+    "input_sha256": "da22ba76b5ba9c21f673bcc943e2043f341fb1893865ca5566e7f4650e667a8e",
+    "source_sha256": "a3f2202fa1d76772abc88dbdbab88b978130447a0331e507f40a6a588c9d0a65"
+  },
+  {
+    "index": 48,
+    "card_id": "google-antigravity-2026-08-07-a5c81a",
+    "date": "2026-08-07",
+    "input": {
+      "product": "Google Antigravity",
+      "title": "Faster long conversations, more reliable hooks and subagents",
+      "release_context": "HUB v2.6.0 — Faster long conversations, more reliable hooks and subagents",
+      "evidence": [
+        "Conversations with long histories now open faster, improved custom hooks and subagents behavior, and administrator policies for connected tool servers are applied correctly — plus a broad set of fixes across chat, comments and the file viewer."
+      ]
+    },
+    "input_sha256": "06d92f425bdcbc558c1118b4dab4a7c2d23c43dd2c832ecdb91385bad0ed48da",
+    "source_sha256": "750731c4ffda4550250e0fcca3bbbfa810a6d5c3063e1c046819f574521354bb"
+  },
+  {
+    "index": 49,
+    "card_id": "descript-2023-10-17-11835a",
+    "date": "2023-10-17",
+    "input": {
+      "product": "Descript",
+      "title": "A major advancement in speed & quality of AI speech",
+      "release_context": "Introducing AI Speakers",
+      "evidence": [
+        "With our new Al voice model, training AI speakers only requires a few seconds of audio. Plus, our enhanced text-to-speech and Overdub generation make your Al speech sound more natural and convincing than ever.",
+        "Along with a fresh, user-friendly interface, the reimagined Al Speakers marks a new era of simplified speaker label management, an easier write mode experience, along with other exciting changes.",
+        "Dive into our comprehensive transition guide to swiftly master what's new and enhanced.",
+        "AI Speakers also marks the first release in a series of upcoming AI feature drops over the coming weeks. Stay tuned for more!"
+      ]
+    },
+    "input_sha256": "01e78d32a925b30451ef331d88d811613286393de841e0f8a14b167b1716f04b",
+    "source_sha256": "db39d88910a3f5d4f4fe5b9f61616134a70795b9fad7a271565934579f5f1049"
+  },
+  {
+    "index": 50,
+    "card_id": "granola-2025-09-17-b15762",
+    "date": "2025-09-17",
+    "input": {
+      "product": "Granola",
+      "title": "Shared with me: a new way to keep up-to-date with important conversations",
+      "release_context": "Shared with me: a new way to keep up-to-date with important conversations",
+      "evidence": [
+        "Now there's an easier way to stay in the loop with your team's conversations. Whenever someone shares a note with you in Granola, it'll show up in a new view: Shared with me."
+      ]
+    },
+    "input_sha256": "d45899bab2e2a760ea19a4f91bbc9b0fae97e2310bd98dac8b77ede70608ff7a",
+    "source_sha256": "16804adab6cde589893b8a1f523c59bbe83dc680f25c68e28989655d286f7207"
+  },
+  {
+    "index": 51,
+    "card_id": "devin-2026-10-09-f0c527",
+    "date": "2026-10-09",
+    "input": {
+      "product": "Devin",
+      "title": "User preferences sync across apps and devices",
+      "release_context": "Devin updates — 2026-10-09",
+      "evidence": [
+        "Most user preferences (dismissed banners, Review scope, sidebar and wiki toggles, last repository selection, and more) are now stored on the server, so they follow your account across the web app, Devin Desktop, and devices instead of being saved per browser."
+      ]
+    },
+    "input_sha256": "29bfc21917e14bfefb6e3b7374cd4f5f00b9e1bb7dba34967b8cfc1dc59d05d7",
+    "source_sha256": "d26b033ebfe60fdd487f93925a6c71ecc9980dab7ec20fa3ad788b106402e078"
+  },
+  {
+    "index": 52,
+    "card_id": "codex-cli-2025-07-19-1db886",
+    "date": "2025-07-19",
+    "input": {
+      "product": "Codex CLI",
+      "title": "As a heads up, changes the organization…",
+      "release_context": "0.8.0",
+      "evidence": [
+        "As a heads up, changes the organization of the `~/.codex/sessions` folder so it has `YYYY/MM/DD` subfolders. This should make it easier to find recent sessions and avoid degrading filesystem performance because previously `~/.codex/sessions` could end up with an unbounded number of entries"
+      ]
+    },
+    "input_sha256": "32cac3e43554c7681a107605a51778802d8ec75453f1dd99f269a502597db8cf",
+    "source_sha256": "93dd480d2a5a45c5cba4636ccb044ab94ec365e59bdefbf6981e4e668b1bb189"
+  },
+  {
+    "index": 53,
+    "card_id": "gemini-2025-05-20-e3c38a",
+    "date": "2025-05-20",
+    "input": {
+      "product": "Gemini",
+      "title": "Create with Canvas",
+      "release_context": "Gemini updates — 2025-05-20",
+      "evidence": [
+        "What: Discover new ways to create in Canvas! Starting today, the new Create menu lets you transform text into a variety of dynamic content, custom web pages, visual infographics, engaging quizzes, and immersive Audio Overviews. Or describe anything that you want to create and watch Gemini generate code to build a working prototype. Then collaborate with Gemini to customize it to your needs. Vibe coding apps in Canvas just got better too! With just a few prompts, you can now build fully functional personalized apps in Canvas that can use Gemini-powered features, save data between sessions, and share data between multiple users. You can even save a shortcut to your apps on your phone home screen for easy access. Lastly if there are errors in the app, Canvas will automatically try to resolve them for you.",
+        "Why: Whether you’re writing, visualizing information, or vibe coding personal apps, Canvas helps you transform a blank slate into a share-worthy creation in minutes. Focus on your vision to create something awesome and leave the heavy lifting of generating, editing, and fixing things to Gemini."
+      ]
+    },
+    "input_sha256": "51ca25f69860146efe1e4af8784b2e3541574bfa93f7369b371fcae9190a7a32",
+    "source_sha256": "bdad8ecf0846bed3db523e87036af7ef21bd39da0ce4ef0002a7fc7e1dbfe16d"
+  },
+  {
+    "index": 54,
+    "card_id": "recraft-2026-03-19-c13922",
+    "date": "2026-03-19",
+    "input": {
+      "product": "Recraft",
+      "title": "Beta: Node-based workflows",
+      "release_context": "Beta: Node-based workflows",
+      "evidence": [
+        "We’ve added node-based workflows in beta. Each step is a node. Connect nodes to define how your image is generated, edited, and iterated in a single flow.",
+        "You can run the entire workflow at once, reuse it with new inputs, or start from templates. This works well for product photoshoots, brand kits, mockups, and other repeatable tasks.",
+        "Switch to Workflows mode in the top left corner of the canvas."
+      ]
+    },
+    "input_sha256": "b012bfb3165de3113ad53d520ed05748db8a20fb3fabaa1a952e7f65626fab58",
+    "source_sha256": "acbce5ae4a1680c2220af913a491a73b8fd84fb61fc3d82d310ee7b62a517e89"
+  },
+  {
+    "index": 55,
+    "card_id": "recraft-2025-04-30-7b522f",
+    "date": "2025-04-30",
+    "input": {
+      "product": "Recraft",
+      "title": "Generate and edit with GPT-4o (available for paid subscribers) inside Recraft",
+      "release_context": "New external model: GPT-4o",
+      "evidence": [
+        "You can now generate and edit with GPT-4o (available for paid subscribers) inside Recraft."
+      ]
+    },
+    "input_sha256": "56b729c7764803ff063a9bf7cf07cd1324eca4bb2281610c444d7350942e86c4",
+    "source_sha256": "f5759f69f669ccc296300d9deb6dc8fbc7139ab7ee001183d8d3dd50c74c45a0"
+  },
+  {
+    "index": 56,
+    "card_id": "deepseek-api-2026-10-17-d1f36a",
+    "date": "2026-10-17",
+    "input": {
+      "product": "DeepSeek API",
+      "title": "Opening up the in-house search API",
+      "release_context": "DeepSeek API updates — 2026-10-17",
+      "evidence": [
+        "DeepSeek's web and API search capabilities are powered by our in-house DeepSeek search engine, which reliably handles hundreds of millions of search requests from around the world every day. DeepSeek Search is an AI-native general-purpose search engine that indexes hundreds of billions of web pages, supports multilingual search, and returns highly relevant, authoritative, and timely results in real time. It filters SEO spam, GEO manipulation, and low-quality AIGC through strict detection mechanisms, ensuring authoritative and trustworthy information for users and LLMs. For usage details, see the Search & Fetch guide ."
+      ]
+    },
+    "input_sha256": "3c3aeda01d8637670ee67d3f91b76afbd33852594bab992519c24f38a2d3769f",
+    "source_sha256": "3d5d218297638bc46e639c190ae6f73dc9d48e6d3cf6d7134a62c20d7fb0000d"
+  },
+  {
+    "index": 57,
+    "card_id": "cursor-2023-09-10-c91c4b",
+    "date": "2023-09-10",
+    "input": {
+      "product": "Cursor",
+      "title": "Quick question and in cmd+k",
+      "release_context": "Quick question and in cmd+k",
+      "evidence": [
+        "Ask a question about an edit that the model with option+enter, or bring in context from the chat with ! An early preview, so please let us know what you think."
+      ]
+    },
+    "input_sha256": "e931c1e02afd73729d06ea744371f4756f60bbfabe63df0b0a6ff6c7fe85674b",
+    "source_sha256": "c9882d75d5c96d53baff1f602e71bf7f0b7e9022391e795fe8d7abd663b8407c"
+  },
+  {
+    "index": 58,
+    "card_id": "gamma-2024-03-14-cb1261",
+    "date": "2024-03-14",
+    "input": {
+      "product": "Gamma",
+      "title": "Card notes and Presenter View",
+      "release_context": "Card notes and Presenter View",
+      "evidence": [
+        "We've gotten a lot of requests for speakers notes, and today they're here! Access card notes via a new button in the top right corner of every card.",
+        "When it's time to share, use the new Presenter view option in the Present dropdown:"
+      ]
+    },
+    "input_sha256": "50a015d9c254dedda815907ba77e8cd4023819d131a92523d33580bddc89c2c2",
+    "source_sha256": "a4959bdb7e0bd017fbf7a3cbea4cdda794254d484259338d4ccc69a10af2ddae"
+  },
+  {
+    "index": 59,
+    "card_id": "open-webui-2025-09-09-3849b9",
+    "date": "2025-09-09",
+    "input": {
+      "product": "Open WebUI",
+      "title": "📁 Unicode filename support is improved for external document loaders by properly…",
+      "release_context": "v0.6.27",
+      "evidence": [
+        "📁 Unicode filename support is improved for external document loaders by properly URL-encoding filenames in HTTP headers. #17013, #17000"
+      ]
+    },
+    "input_sha256": "0006c0aefd8369fa363f3dc817e297c6700de5c9a62a46a03ab9bcc77422cdf7",
+    "source_sha256": "3d535fa26cf0385792913ae3d1d0e87db20ad40767bf0124fd1d4aac8abbf625"
+  },
+  {
+    "index": 60,
+    "card_id": "manus-2025-05-16-b7c9f9",
+    "date": "2025-05-16",
+    "input": {
+      "product": "Manus",
+      "title": "Manus image generation",
+      "release_context": "Manus image generation",
+      "evidence": [
+        "Manus doesn’t just generate images. It understands your intent, plans a solution, and knows how to effectively use image generation along with other tools to accomplish your task."
+      ]
+    },
+    "input_sha256": "f2d2d03c52cc1853040cdc635ca27204bf14493c364178780933cc45a32778b6",
+    "source_sha256": "36f10e5c55e66ceb9366ee82a8c9a645362b912283f547fc483b460a0a3dad65"
+  },
+  {
+    "index": 61,
+    "card_id": "cline-2026-01-09-96cc82",
+    "date": "2026-01-09",
+    "input": {
+      "product": "Cline",
+      "title": "Add new websearch tooling in Cline provider",
+      "release_context": "v3.48.0",
+      "evidence": [
+        "Add new websearch tooling in Cline provider"
+      ]
+    },
+    "input_sha256": "c2c477614fc2f67bfbae6275fdaf78a568904964fcee96f02077c0c95baa4411",
+    "source_sha256": "44b19c8a838323b2f624f7478fc5f9f3600f930c79ce774dad25810cc0db0f88"
+  },
+  {
+    "index": 62,
+    "card_id": "gamma-2026-10-26-ee0e9b",
+    "date": "2026-10-26",
+    "input": {
+      "product": "Gamma",
+      "title": "Exports that stay closer to your design",
+      "release_context": "What’s new in Gamma | September–October 2026",
+      "evidence": [
+        "PowerPoint exports better preserve custom fonts in multilingual text, equations, and table emoji and layouts. Tall charts in classic Gammas also fit PowerPoint and Google Slides more reliably when Scale to fit is enabled. Explore export options."
+      ]
+    },
+    "input_sha256": "dc4515d66b8f13b720a12c18a94f30ff0a1c818555a5d218a8a617bf970db64a",
+    "source_sha256": "8f91547488b30d14ab1373f374b38ec6513705230c871bb9035027fd7d97e1b2"
+  },
+  {
+    "index": 63,
+    "card_id": "claude-code-2026-06-10-78521c",
+    "date": "2026-06-10",
+    "input": {
+      "product": "Claude Code",
+      "title": "Sub-agents can now spawn their own sub-agents (up to 5 levels deep)",
+      "release_context": "v2.1.172",
+      "evidence": [
+        "Sub-agents can now spawn their own sub-agents (up to 5 levels deep)"
+      ]
+    },
+    "input_sha256": "833f9cae8e625ad74c8f143d483260a46e7464f43c2e36dddf39c17a24d1525d",
+    "source_sha256": "a49926467bc3bcb381994fd2de5c7162371669147823193fdc1a131a6c433d4e"
+  },
+  {
+    "index": 64,
+    "card_id": "ollama-2025-06-27-f8b8cd",
+    "date": "2025-06-27",
+    "input": {
+      "product": "Ollama",
+      "title": "A new version of Ollama's macOS and Windows applications are now available",
+      "release_context": "v0.9.4",
+      "evidence": [
+        "A new version of Ollama's macOS and Windows applications are now available. New improvements to the apps will be introduced over the coming releases:"
+      ]
+    },
+    "input_sha256": "cc6c47c3f31eda57e0ecf50b3543f00efda15462de6ffdb9563aa3f82e64e631",
+    "source_sha256": "5eda7a7d136fc6b41b15c303fabb4fe23abd68e7e8e6e495b95b955f264baa5b"
+  },
+  {
+    "index": 65,
+    "card_id": "windsurf-2026-02-12-f57795",
+    "date": "2026-02-12",
+    "input": {
+      "product": "Windsurf",
+      "title": "Improved RTL language rendering in todo lists",
+      "release_context": "v1.9552.21",
+      "evidence": [
+        "Improved RTL language rendering in todo lists"
+      ]
+    },
+    "input_sha256": "35afd7e0f98a13468e101b82323dd1f82216d69d97322820d6b6bca4c9aee302",
+    "source_sha256": "6682d5e9f8436b4a6e860a3fea7f240d84474bc6a3a209327ff5a14e1ef37760"
+  },
+  {
+    "index": 66,
+    "card_id": "wispr-flow-2026-06-24-b18eb7",
+    "date": "2026-06-24",
+    "input": {
+      "product": "Wispr Flow",
+      "title": "Let Flow pick the right microphone automatically (Desktop)",
+      "release_context": "Wispr Flow updates — 2026-06-24",
+      "evidence": [
+        "Rank your microphones once and Flow uses your top available one without you switching manually. Plug in a headset and Flow picks it up; unplug it mid-dictation and Flow falls back to your next-ranked mic without interrupting you. Find it: Settings > General > Microphone"
+      ]
+    },
+    "input_sha256": "bd1d19e8d63577d68ac1d14ab7fe4241057f8283c2a1ce86e04a84cc6f386a4b",
+    "source_sha256": "ce57aea30fece433196de7c001e9c0f659ed141c81552350829c524fd4dcc44b"
+  },
+  {
+    "index": 67,
+    "card_id": "recraft-2026-07-29-7c2bbe",
+    "date": "2026-07-29",
+    "input": {
+      "product": "Recraft",
+      "title": "Recraft Design Agent",
+      "release_context": "Recraft Design Agent",
+      "evidence": [
+        "Meet the Design Agent in Recraft Studio.",
+        "Describe your product in a prompt, and it will create a consistent set of design assets, including a logo, color palette, typography, icons, and more. The result is saved as a reusable Design Kit, so you can continue creating assets in the same style."
+      ]
+    },
+    "input_sha256": "8e3fca2069457842741784f36143df03ba05759c5b4dad34e9416a55c31332e3",
+    "source_sha256": "6d864a5606ac8bb090d11d20314308f3416f3a0d14452a1303ffe761b7846efb"
+  },
+  {
+    "index": 68,
+    "card_id": "microsoft-365-copilot-2026-10-06-16c162",
+    "date": "2026-10-06",
+    "input": {
+      "product": "Microsoft 365 Copilot",
+      "title": "Seamless Search and Chat Integration [Windows, Web] (Microsoft 365 Copilot)",
+      "release_context": "Microsoft 365 Copilot updates — 2026-10-06",
+      "evidence": [
+        "Microsoft 365 Chat brings the power of conversational AI directly into Microsoft 365 Copilot Search, enabling users to move effortlessly from finding information to acting on it. Search results become the foundation for contextual chat, allowing you to ask follow-up questions, synthesize insights, and generate content—all in one unified experience. This integration reduces workflow fragmentation, accelerates decision-making, and delivers a more intuitive way to interact with your organization’s knowledge."
+      ]
+    },
+    "input_sha256": "c9ebb78d1a4dca8eb812c917a6b34c6bf515e3e43b24e4547aef8ec9c50f9025",
+    "source_sha256": "66c77d972c38bda4fa9fcaf9c25fb705f5dad1ef47bf35090aae679865eadc8a"
+  },
+  {
+    "index": 69,
+    "card_id": "elevenlabs-2026-05-18-ddcb34",
+    "date": "2026-05-18",
+    "input": {
+      "product": "ElevenLabs",
+      "title": "ElevenAgents",
+      "release_context": "ElevenLabs updates — 2026-05-18",
+      "evidence": [
+        "Agent version metadata: Added an API endpoint to retrieve metadata for a specific agent version. The response includes the version ID, agent ID, branch ID, description, sequence number, commit timestamp, parents and access information.",
+        "Conversation filtering: Added a `text_only` filter to conversation list and message text search endpoints so developers can narrow results to text-only conversations.",
+        "Procedure loading: Added `load_procedure` as a system tool configuration with `ProcedureAtVersion`, and added `skills` to `ProcedureCompilerMode`. `ProcedureSettings.compiler_mode` now defaults to `skills`.",
+        "Agent configuration updates: Added `gemini-3.1-flash-lite` and `qwen35-397b-a17b` as LLM options, added `genesys_bot_connector` as a conversation initiation source, added `auto_resolve_after_inactive_minutes` to alerting settings, and added `attributes_to_headers` to SIP trunk configuration.",
+        "Custom LLM temperature: Agent prompt temperature can now be set to `null` to omit the temperature field from downstream LLM requests."
+      ]
+    },
+    "input_sha256": "91c84c95fcdc3932a1e0e8257286ea75c697be841a48d90337a41ad9b90d7257",
+    "source_sha256": "95bff1f24c7e9f21a3710311a8d40269a535c727e26387ac5373f0e6182d6493"
+  },
+  {
+    "index": 70,
+    "card_id": "gamma-2025-08-08-341c79",
+    "date": "2025-08-08",
+    "input": {
+      "product": "Gamma",
+      "title": "Creating presentations manually for every project or client can be time-consuming…",
+      "release_context": "New Generate API for Pro Users (in beta)",
+      "evidence": [
+        "Creating presentations manually for every project or client can be time-consuming, especially when you need to generate similar content at scale."
+      ]
+    },
+    "input_sha256": "00f1fb75149c1763507fc1ea38e6fc56f3cbfd8e426cb55a9ce9bdd992326a34",
+    "source_sha256": "131794175ebb56c4ef7a14c7bb7494ea7920fd1b4a9f83cbad6ca173188b6584"
+  },
+  {
+    "index": 71,
+    "card_id": "microsoft-365-copilot-2026-04-07-f4b7ff",
+    "date": "2026-04-07",
+    "input": {
+      "product": "Microsoft 365 Copilot",
+      "title": "Edit scheduled prompts for Copilot [Windows, Mac, Web] (Microsoft 365 Copilot chat)",
+      "release_context": "Microsoft 365 Copilot updates — 2026-04-07",
+      "evidence": [
+        "Users can now edit the schedule of their Copilot prompts, giving them more flexibility and control."
+      ]
+    },
+    "input_sha256": "33d0547843d6928fd51adee243c700b86c43839fbfd4fe601820eab75aebd3dd",
+    "source_sha256": "9e1fe15317e6588c18551d46d939e542f49a86e9034aebedd63257c198dd2a85"
+  },
+  {
+    "index": 72,
+    "card_id": "gamma-2025-11-03-7b92f1",
+    "date": "2025-11-03",
+    "input": {
+      "product": "Gamma",
+      "title": "Now when you edit an AI-generated image with Agent, those changes are automatically…",
+      "release_context": "✨ Agent-edited images now saved in your media library",
+      "evidence": [
+        "Now when you edit an AI-generated image with Agent, those changes are automatically saved to your media drawer and AI Images dashboard.",
+        "Available now for all users.",
+        "Your edited images live right alongside your generated ones, so you can find and reuse them anytime."
+      ]
+    },
+    "input_sha256": "90dcd6418f3170019ba533200d11f57d0886499ff1102a5eee2673cbab8543a6",
+    "source_sha256": "2d61fab476c644b30588e2e913cff3fcf87f8690eec6725073ac302247181d60"
+  },
+  {
+    "index": 73,
+    "card_id": "aider-2024-06-04-cc59f0",
+    "date": "2024-06-04",
+    "input": {
+      "product": "Aider",
+      "title": "Repo map is now optimized based on text of chat history as well as files added to chat",
+      "release_context": "v0.37.0",
+      "evidence": [
+        "Repo map is now optimized based on text of chat history as well as files added to chat."
+      ]
+    },
+    "input_sha256": "ce04fc59ddf06b64689875e2474ce2ee163250b33706dea814da9b0e69bea3dc",
+    "source_sha256": "0f54e6a4b873f9d818ef0986986ec2c3633a6e18464000f41cba92d6a3f6be04"
+  },
+  {
+    "index": 74,
+    "card_id": "microsoft-365-copilot-2026-08-25-503291",
+    "date": "2026-08-25",
+    "input": {
+      "product": "Microsoft 365 Copilot",
+      "title": "Updated Copilot Notebooks UX [Web] (Microsoft 365 Copilot)",
+      "release_context": "Microsoft 365 Copilot updates — 2026-08-25",
+      "evidence": [
+        "Users will find an updated, streamlined UX flow within Copilot Notebooks."
+      ]
+    },
+    "input_sha256": "b263c5b244def51611d61bcc118ed93845b7b0e6b6242f0807ca7e1694483714",
+    "source_sha256": "30a92288fadb4400647978dee382b7e457b4da0d287d02fbeac1d36425766a07"
+  },
+  {
+    "index": 75,
+    "card_id": "synthesia-2025-06-04-de079b",
+    "date": "2025-06-04",
+    "input": {
+      "product": "Synthesia",
+      "title": "Enterprise Update: Avatar Sharing, Bulk Actions & JIT Provisioning",
+      "release_context": "Enterprise Update: Avatar Sharing, Bulk Actions & JIT Provisioning",
+      "evidence": [
+        "Today we're excited to roll out three enterprise-grade upgrades that help you work faster, stay secure, and collaborate with less friction."
+      ]
+    },
+    "input_sha256": "86aec1db3089813851aa88eeb6074e845be13dba923ac0e9d9a26c41f15c7eb7",
+    "source_sha256": "7668481d14fb7d36369001c6d5c3ad96da1ad916f3b04881c458fdbecd26bae1"
+  },
+  {
+    "index": 76,
+    "card_id": "qoder-2026-09-18-f58762",
+    "date": "2026-09-18",
+    "input": {
+      "product": "Qoder",
+      "title": "Remote Control: Automatically sync local conversation history updated within…",
+      "release_context": "Qoder 0.3.3",
+      "evidence": [
+        "Remote Control: Automatically sync local conversation history updated within the last 7 days, with improved incremental syncing to reduce duplicate transfers."
+      ]
+    },
+    "input_sha256": "f14c26bb2caaafbda055b33f7ff68b1ff5ff25ca7c409e1b96e0970491923340",
+    "source_sha256": "08193a343f9fdbbff291f1e44e6aeff48d82771248382b5e9df07c56ee363273"
+  },
+  {
+    "index": 77,
+    "card_id": "synthesia-2024-06-14-ea5e89",
+    "date": "2024-06-14",
+    "input": {
+      "product": "Synthesia",
+      "title": "Create videos from PowerPoint with AI Video Assistant",
+      "release_context": "Create videos from PowerPoint with AI Video Assistant",
+      "evidence": [
+        "Upload a .pptx to AI Video Assistant to generate a draft script and video, complete with key images and stock visuals—available on Starter, Creator, and Enterprise plans."
+      ]
+    },
+    "input_sha256": "53c36b44441daf1e4f756420d92ffd668318079da3f2e4ee5fe5680a2b7c5934",
+    "source_sha256": "d19da42b7abb40e4a004b99a1cec493e926eb3bc12d85daafe2bf4f877cf9b6d"
+  },
+  {
+    "index": 78,
+    "card_id": "claude-code-2026-03-27-dcb91e",
+    "date": "2026-03-27",
+    "input": {
+      "product": "Claude Code",
+      "title": "Reduced startup event-loop stalls when many claude.ai MCP connectors are configured…",
+      "release_context": "v2.1.86",
+      "evidence": [
+        "Reduced startup event-loop stalls when many claude.ai MCP connectors are configured (macOS keychain cache extended from 5s to 30s)"
+      ]
+    },
+    "input_sha256": "9c636e247dc0754d79a0900290e80599186389abc38124c5d5ab127239c932dc",
+    "source_sha256": "86e9ffb875204eb56d18d22e4dd6ab8b18ca0ac710464da5cf6e1dd54bbc9aa5"
+  },
+  {
+    "index": 79,
+    "card_id": "claude-2026-02-05-adbd06",
+    "date": "2026-02-05",
+    "input": {
+      "product": "Claude",
+      "title": "Claude for Excel improvements",
+      "release_context": "Claude updates — 2026-02-05",
+      "evidence": [
+        "We’ve updated Claude for Excel so it uses Opus 4.6 and supports native Excel operations such as pivot table editing and conditional formatting. See our updated article for more information: Using Claude for Excel ."
+      ]
+    },
+    "input_sha256": "d513a59c1cf7691ab86d999d1a9846049f00350d68bfe38006d53448a2236fcb",
+    "source_sha256": "4abc8a890b82f2fab28767910ce27fad0dc0d17bb75b1bf6f39049a22efbbff9"
+  },
+  {
+    "index": 80,
+    "card_id": "microsoft-365-copilot-2026-04-07-27fb22",
+    "date": "2026-04-07",
+    "input": {
+      "product": "Microsoft 365 Copilot",
+      "title": "Smarter answers with embedded image understanding…",
+      "release_context": "Microsoft 365 Copilot updates — 2026-04-07",
+      "evidence": [
+        "Declarative Agents can now interpret and ground responses using embedded images in Word, PowerPoint, and PDF files. This enhancement enables Copilot to extract insights from charts, diagrams, and screenshots, improving the accuracy and completeness of answers."
+      ]
+    },
+    "input_sha256": "87e0d1d2b32ce68ecea13f2a439dda785c7565c29f16eaf8e60205b3157c67e8",
+    "source_sha256": "583c6c66e79b0f8e237ff537139ddee82901ea7bf0788b598e454b2b78bd8b05"
+  },
+  {
+    "index": 81,
+    "card_id": "heygen-2025-11-30-27ad37",
+    "date": "2025-11-30",
+    "input": {
+      "product": "HeyGen",
+      "title": "For course creators, coaches, and anyone who needs to move fast, the Android app…",
+      "release_context": "HeyGen now on Android",
+      "evidence": [
+        "For course creators, coaches, and anyone who needs to move fast, the Android app puts full video creation in your pocket. Capture ideas on the go, make quick edits between meetings, or publish content without ever opening your laptop"
+      ]
+    },
+    "input_sha256": "07f7f4da237ce3caf0e41f56e56895103fa81753be45f44de21ca3192c6a0b76",
+    "source_sha256": "28021eaf8e889654c2194e843db71dee8dedcd8382a3653cb60814397b1cfeea"
+  },
+  {
+    "index": 82,
+    "card_id": "devin-2025-10-17-3bef9e",
+    "date": "2025-10-17",
+    "input": {
+      "product": "Devin",
+      "title": "Slack Enterprise Grid Support",
+      "release_context": "Devin updates — 2025-10-17",
+      "evidence": [
+        "Full support for Slack Enterprise Grid deployments, enabling larger enterprises to use Devin with their Slack infrastructure."
+      ]
+    },
+    "input_sha256": "7b0be94ba258c678363c710f871f8998951aca8808a84060b0eac52d1f98512e",
+    "source_sha256": "a51049b09e0f2797f0c109e6a6ced30a87052fa3ac58768e7122d1f17c9989a0"
+  },
+  {
+    "index": 83,
+    "card_id": "lovable-2025-10-06-38963b",
+    "date": "2025-10-06",
+    "input": {
+      "product": "Lovable",
+      "title": "Turn your files into apps",
+      "release_context": "Lovable updates — 2025-10-06",
+      "evidence": [
+        "Drop any file type into Lovable to turn it into an app.",
+        "For example:",
+        "Sheets → interactive dashboards",
+        "Resumes → portfolios",
+        "Slide decks → custom presentations"
+      ]
+    },
+    "input_sha256": "85bd6e6a55900961e6c0193bd7750e88a621e89d855e5d3220076a419c1d30ca",
+    "source_sha256": "00b2697b79b62f0cb1971fea6cc3835b62205010ac62b3dca9a902d91008cb3d"
+  },
+  {
+    "index": 84,
+    "card_id": "aider-2023-07-24-7dc825",
+    "date": "2023-07-24",
+    "input": {
+      "product": "Aider",
+      "title": "Added `/git` command to run git from inside aider chats",
+      "release_context": "v0.10.1",
+      "evidence": [
+        "Added `/git` command to run git from inside aider chats."
+      ]
+    },
+    "input_sha256": "f4f6ee0302703046cd4fff98c62c96f2548c184f11bbf58086b95d94a95abe35",
+    "source_sha256": "442f240809a5a5ab8d8a0ab0087637ea4454e1d50c1fcd6f8cf3cc37d817d8cc"
+  },
+  {
+    "index": 85,
+    "card_id": "microsoft-365-copilot-2026-01-27-7f65a4",
+    "date": "2026-01-27",
+    "input": {
+      "product": "Microsoft 365 Copilot",
+      "title": "Advanced understanding for comments and attachments in SNOW KB and Azure DevOps…",
+      "release_context": "Microsoft 365 Copilot updates — 2026-01-27",
+      "evidence": [
+        "Copilot now understands content within comments and attachments for ServiceNow KB and Azure DevOps work item connectors."
+      ]
+    },
+    "input_sha256": "df1e47955ac692d9c6a5bb34d1c33238f53a8f68679e1fddfa7954f48207d52b",
+    "source_sha256": "7b63620de26da7ff2ad56334123f34d11ada300725cb5dfd078ed2bd8443ba4b"
+  },
+  {
+    "index": 86,
+    "card_id": "gamma-2026-10-26-bd95c9",
+    "date": "2026-10-26",
+    "input": {
+      "product": "Gamma",
+      "title": "Clearer credit balances",
+      "release_context": "What’s new in Gamma | September–October 2026",
+      "evidence": [
+        "Check your balance more easily from your home screen and Billing settings, with clearer credit information and an out-of-credits state. Learn how credits work."
+      ]
+    },
+    "input_sha256": "8bfa33c5d7b25653ca6be81cb5a36a3a337718379005b6968a1fcbd2f10cdf80",
+    "source_sha256": "e0dc067826eef40c8c6e46569950a30bdcbc5e4d59909fe9889e08b6fcf65367"
+  },
+  {
+    "index": 87,
+    "card_id": "replit-2026-04-10-6b4c8f",
+    "date": "2026-04-10",
+    "input": {
+      "product": "Replit",
+      "title": "Agent",
+      "release_context": "Replit updates — 2026-04-10",
+      "evidence": [
+        "Agent"
+      ]
+    },
+    "input_sha256": "fffdf3fd2b7ec5a811c96166e636d16409524f0ba5dbe7f9b71ae575322a1cde",
+    "source_sha256": "c6be226c70830431ed0b845ca649cbf3d07d0d8bce0eb0d48e27b1070eb244a5"
+  }
+]

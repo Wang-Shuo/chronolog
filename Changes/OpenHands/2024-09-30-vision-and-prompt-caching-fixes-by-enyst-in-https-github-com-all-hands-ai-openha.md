@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: ae8c866f04d2d29773433bdbcf34408d5151720fb87749fdef7cb683bdabbb79
+machine_hash: 614fcd784b5a3ca819f74abf2a351893fe46febeeac9851decce68e9e787b32f
 product: openhands
 product_name: OpenHands
 record:
@@ -58,6 +58,8 @@ type: change
 # Vision and prompt caching fixes
 
 **OpenHands** · 2024-09-30 · [[Themes/multimodal|Multimodal Input]] · [Official source](https://github.com/OpenHands/OpenHands/releases/tag/0.9.7) · from [[Releases/OpenHands/openhands-2024-09-30-0-9-7-github-177640625-2411194e|0.9.7 - 2024-09-30]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -82,7 +84,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

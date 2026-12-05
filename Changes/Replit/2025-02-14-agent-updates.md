@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: launch
-machine_hash: 3f56425130532eb1ea2cd178e9d8d130742c049df44842011e470ec154704abb
+machine_hash: 070bddd99a5ea4bdf601bb9c1b60c2a90b86a471c382d57d60207cfb6cec171e
 product: replit
 product_name: Replit
 record:
@@ -61,6 +61,8 @@ type: change
 # Agent updates
 
 **Replit** · 2025-02-14 · [[Themes/agent-mode|Agent Mode]] · Launch · [Official source](https://docs.replit.com/updates/2025/02/14/changelog) · from [[Releases/Replit/replit-2025-02-14-2025-02-14-179ef4c1|Replit updates — 2025-02-14]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -74,7 +76,7 @@ type: change
 <!-- chronolog:begin region="context" -->
 ## Also in this release
 
-- [[Changes/Replit/2025-02-14-mobile-development|Mobile development]] · Mobile and Desktop
+- [[Changes/Replit/2025-02-14-mobile-development|Mobile development]] · Developer Workflow
 - [[Changes/Replit/2025-02-14-object-storage|Object Storage]] · Reliability and Performance
 - [[Changes/Replit/2025-02-14-social-coding-challenges|Social coding challenges]] · Pricing Model
 <!-- chronolog:end -->
@@ -89,7 +91,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

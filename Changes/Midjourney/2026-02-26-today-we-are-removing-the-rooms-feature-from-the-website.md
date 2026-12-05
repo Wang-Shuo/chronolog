@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: c6659b3996fe70c981cbb1b3340be9a8532f0ce3464d19447557f440e96abb03
+machine_hash: 478092c5e6f7e939f8c556d6227f33a3ee99eb6fb6cdadabf268a84570ec9ca0
 product: midjourney
 product_name: Midjourney
 record:
@@ -80,6 +80,8 @@ type: change
 # An update on Rooms
 
 **Midjourney** · 2026-02-26 · [[Themes/collaboration|Collaboration]] · [Official source](https://updates.midjourney.com/an-update-on-rooms/) · from [[Releases/Midjourney/midjourney-2026-02-26-https-updates-midjourney-com-an-update-on-rooms-7ce32156|An update on Rooms]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -116,7 +118,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
+- Earliest classified record in the tracked set (unreviewed): 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

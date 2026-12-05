@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 635d7e7e491492aa8f56d67cfcbe703fc5874e74d72e8f5e1c8724ee892e93fc
+machine_hash: 51c23e9a2170527b929162c0e0c82ba62fdba30a26137b5674aeb2436eb10bff
 product: claude-code
 product_name: Claude Code
 record:
@@ -38,6 +38,13 @@ record:
   source_release: claude-code-2026-06-10-v2-1-172-github-337412034-dc68562c
   source_type: github_releases
   theme: agent-mode
+  theme_review:
+    rationale: 'Capability evidence also supports this primary theme: Allow subagents
+      to spawn further subagents up to five levels deep.'
+    reviewed_on: '2026-11-10'
+    reviewer: Codex · archived-evidence semantic review
+    source_sha256: a49926467bc3bcb381994fd2de5c7162371669147823193fdc1a131a6c433d4e
+    theme: agent-mode
   title: Sub-agents can now spawn their own sub-agents (up to 5 levels deep)
   type: change
 related_changes:
@@ -57,6 +64,8 @@ type: change
 # Sub-agents can now spawn their own sub-agents (up to 5 levels deep)
 
 **Claude Code** · 2026-06-10 · [[Themes/agent-mode|Agent Mode]] · [Official source](https://github.com/anthropics/claude-code/releases/tag/v2.1.172) · from [[Releases/Claude Code/claude-code-2026-06-10-v2-1-172-github-337412034-dc68562c|v2.1.172]]
+
+Theme classification reviewed: 2026-11-10 · Codex · archived-evidence semantic review. This is not a capability launch-date review.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -88,7 +97,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

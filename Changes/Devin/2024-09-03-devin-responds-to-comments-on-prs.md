@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: d388090ab303f5b1d0e93e389b1c824c97cef54a0532b8f804a3cc2f69c79653
+machine_hash: c703bd8e29aa3ebdf5537269470e873c50e4e27b4670d6a4952844cb8b2b5b1c
 product: devin
 product_name: Devin
 record:
@@ -61,6 +61,8 @@ type: change
 # Devin responds to comments on PRs
 
 **Devin** · 2024-09-03 · [[Themes/mobile-desktop|Mobile and Desktop]] · Launch · [Official source](https://docs.devin.ai/release-notes/2024) · from [[Releases/Devin/devin-2024-09-03-2024-09-03-cf528823|Devin updates — 2024-09-03]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -73,7 +75,7 @@ type: change
 ## Also in this release
 
 - [[Changes/Devin/2024-09-03-send-devin-code-reviews-in-product|Send Devin code reviews in product]] · Editor Experience
-- [[Changes/Devin/2024-09-03-enterprise-vpc-deployment|Enterprise VPC Deployment]] · Enterprise and Administration
+- [[Changes/Devin/2024-09-03-enterprise-vpc-deployment|Enterprise VPC Deployment]] · Safety and Privacy
 - [[Changes/Devin/2024-09-03-let-devin-create-devins-with-multidevin|Let Devin create Devins with MultiDevin]] · Collaboration
 <!-- chronolog:end -->
 
@@ -87,7 +89,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

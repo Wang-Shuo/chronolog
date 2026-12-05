@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: d58ea1fd074e94a3a325bcc2f60339ef9ce0c1dcc35fe209668db71cebd5e7c5
+machine_hash: 991a37e866129bee62fcd649bbff8cc77a8bb503c5cacdd708e797e586298f28
 product: cline
 product_name: Cline
 record:
@@ -61,6 +61,8 @@ type: change
 # Standalone Terminal Manager & remove other vscode-impls (now covered by host bridge)
 
 **Cline** · 2025-07-18 · [[Themes/developer-workflow|Developer Workflow]] · [Official source](https://github.com/cline/cline/releases/tag/v3.19.7) · from [[Releases/Cline/cline-2025-07-18-v3-19-7-github-233359099-b0dd502e|v3.19.7]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,7 +88,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
+- Earliest classified record in the tracked set (unreviewed): 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

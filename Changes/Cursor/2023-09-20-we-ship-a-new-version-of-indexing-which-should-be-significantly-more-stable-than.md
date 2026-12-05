@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 5c7bac5a6c938ada54c5ed1d07ff2948b427ab64f1194d137d22f6538343aad5
+machine_hash: 882c00eab1cfb9cf32e2d8e357717cea9caf4abb76e25d35e47a62fdbf0e0456
 product: cursor
 product_name: Cursor
 record:
@@ -46,12 +46,12 @@ record:
   title: More Stable Codebase Indexing
   type: change
 related_changes:
-- '[[Changes/Cursor/2023-09-08-following-this-update-future-updates-should-come-as-staged-rollouts-this-will-me|Staged
-  Rollouts]]'
 - '[[Changes/Superwhisper/2023-09-15-resolve-performance-regression|Resolve performance
   regression]]'
 - '[[Changes/Superwhisper/2023-09-15-massive-performance-improvement-use-gpu-metal-for-processing|Massive
   performance improvement, use GPU/Metal for processing]]'
+- '[[Changes/Gemini/2023-09-19-bard-can-now-access-helpful-information-from-google-apps-and-services|Bard
+  can now access helpful information from Google apps and services]]'
 source_release: '[[Releases/Cursor/cursor-2023-09-20-0-11-2-nightly-https-cursor-com-changelog-0-11-2-nightly-cc7b11c4|cursor-2023-09-20-0-11-2-nightly-https-cursor-com-changelog-0-11-2-nightly-cc7b11c4]]'
 source_type: cursor_changelog
 theme: reliability-performance
@@ -63,6 +63,8 @@ type: change
 # More Stable Codebase Indexing
 
 **Cursor** · 2023-09-20 · [[Themes/reliability-performance|Reliability and Performance]] · [Official source](https://cursor.com/changelog/0-11-2-nightly) · from [[Releases/Cursor/cursor-2023-09-20-0-11-2-nightly-https-cursor-com-changelog-0-11-2-nightly-cc7b11c4|More Stable Codebase Indexing]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -78,14 +80,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Reliability and Performance
 
-- Earlier: 2023-09-15 · Superwhisper · [[Changes/Superwhisper/2023-09-15-massive-performance-improvement-use-gpu-metal-for-processing|Massive performance improvement, use GPU/Metal for processing]]
+- Earlier: 2023-09-19 · Gemini · [[Changes/Gemini/2023-09-19-bard-can-now-access-helpful-information-from-google-apps-and-services|Bard can now access helpful information from Google apps and services]]
 - Later: 2023-09-22 · Cursor · [[Changes/Cursor/2023-09-22-stable-version-of-indexing-this-should-be-much-more-stable-than-previous-version|Stable Indexing v0.1]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

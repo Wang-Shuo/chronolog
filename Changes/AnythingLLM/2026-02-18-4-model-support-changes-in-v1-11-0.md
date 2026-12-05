@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 501d00db89db03681bf8d607b8dc9229d79f8778338cc1b8e30f03c467dbfc19
+machine_hash: ad22bcd1e6acf58a120a20155abfcf3adbf7ac50d76cf6172817099ac981a343
 product: anythingllm
 product_name: AnythingLLM
 record:
@@ -64,6 +64,8 @@ type: change
 # 4 Model Support changes in v1.11.0
 
 **AnythingLLM** · 2026-02-18 · [[Themes/model-support|Model Support]] · Digest · [Official source](https://github.com/Mintplex-Labs/anything-llm/releases/tag/v1.11.0) · from [[Releases/AnythingLLM/anythingllm-2026-02-18-v1-11-0-github-287769284-f143c253|AnythingLLM v1.11.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -88,7 +90,6 @@ Source: https://github.com/Mintplex-Labs/anything-llm/releases/tag/v1.11.0
 - [[Changes/AnythingLLM/2026-02-18-2-agent-mode-changes-in-v1-11-0|2 Agent Mode changes in v1.11.0]] · Agent Mode
 - [[Changes/AnythingLLM/2026-02-18-2-interface-experience-changes-in-v1-11-0|2 Interface Experience changes in v1.11.0]] · Interface Experience
 - [[Changes/AnythingLLM/2026-02-18-2-context-window-changes-in-v1-11-0|2 Context Window changes in v1.11.0]] · Context Window
-- [[Changes/AnythingLLM/2026-02-18-this-is-a-free-desktop-specific-feature| this is a free & desktop specific feature!]] · Mobile and Desktop
 - [[Changes/AnythingLLM/2026-02-18-12-other-changes-in-v1-11-0|12 other changes in v1.11.0]] · Other changes
 <!-- chronolog:end -->
 
@@ -102,7 +103,7 @@ Source: https://github.com/Mintplex-Labs/anything-llm/releases/tag/v1.11.0
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

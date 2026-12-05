@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 58a5bdc00927a66fe8cee730b9c8c776fe247f3792e7b97beccd80dc4d7ac12b
+machine_hash: 0438295a8c8a6136f205c705d59a528eb389731802853a657a4da9bb3dbe8da5
 product: descript
 product_name: Descript
 record:
@@ -41,7 +41,8 @@ record:
   title: Color rendering issues
   type: change
 related_changes:
-- '[[Changes/Cursor/2024-03-01-ai-notes-enabled-by-default-hold-shift-on-any-symbol-better-in-editor-chat-auto|Polish]]'
+- '[[Changes/Suno/2024-03-05-multi-select-actions-you-can-select-multiple-songs-and-add-them-to-a-playlist-or|Multi-select
+  actions - You can select multiple songs and add them to a playlist…]]'
 - '[[Changes/Raycast/2024-03-07-ai-chat-new-sidebar-to-switch-between-chats-and-search-chats-via-their-content|AI
   Chat: New sidebar to switch between chats, and search chats via their content]]'
 - '[[Changes/Descript/2024-03-12-we-ve-made-backend-changes-to-how-exports-and-publishes-are-processed-these-chan|Descript
@@ -57,6 +58,8 @@ type: change
 # Color rendering issues
 
 **Descript** · 2024-03-12 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://feedback.descript.com/changelog/more-reliable-exports) · from [[Releases/Descript/descript-2024-03-12-65f0ac54061325f26b26a687-8250fa50|More Reliable Exports]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -81,7 +84,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

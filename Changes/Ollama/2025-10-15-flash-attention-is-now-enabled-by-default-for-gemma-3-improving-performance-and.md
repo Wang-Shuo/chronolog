@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 928193e46fafc655b7f920d6fe3b504d134a2fd0c48b9bc5939386ffba8c3d13
+machine_hash: 4a4f2cdea6ffe9d4cffe270525cb9d57875ada6ed4383da30cfdd0b133481be9
 product: ollama
 product_name: Ollama
 record:
@@ -67,6 +67,8 @@ type: change
 # Flash attention is now enabled by default for Gemma 3, improving performance…
 
 **Ollama** · 2025-10-15 · [[Themes/reliability-performance|Reliability and Performance]] · [Official source](https://github.com/ollama/ollama/releases/tag/v0.12.6) · from [[Releases/Ollama/ollama-2025-10-15-v0-12-6-github-254837655-c69558b6|v0.12.6]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -92,7 +94,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

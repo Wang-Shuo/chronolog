@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: e84ed8cb284a7ea7ac07ed3dbafbb0d3558d5c625442c7b6137ae2786451d16d
+machine_hash: 69a23aef6c6b9eb9feb24cac7a909dfae915d434684790a0c0e9ca8598e79d65
 product: raycast
 product_name: Raycast
 record:
@@ -60,6 +60,8 @@ type: change
 # The email field in the Send Feedback Command is being pre-populated
 
 **Raycast** · 2025-03-14 · [[Themes/developer-workflow|Developer Workflow]] · [Official source](https://www.raycast.com/changelog/windows/0-19) · from [[Releases/Raycast/raycast-2025-03-14-windows-0-19-02e5b95a|Raycast windows 0.19]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,7 +88,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
+- Earliest classified record in the tracked set (unreviewed): 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

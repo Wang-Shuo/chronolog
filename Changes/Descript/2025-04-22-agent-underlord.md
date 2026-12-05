@@ -1,24 +1,23 @@
 ---
 card_id: descript-2025-04-22-83b82c
 date: '2025-04-22'
-description: 'Descript · 2025-04-22 · Agent Mode: We''re building a new way to use
-  AI to edit your videos in Descript. If you want to help us break it and build it
-  better…'
+description: 'Descript · 2025-04-22 · Editor Experience: We''re building a new way
+  to use AI to edit your videos in Descript. If you want to help us break it and build
+  it…'
 diffusion:
-  first_in_tracked: '[[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents,
-    new docs]]'
+  first_in_tracked: '[[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 656
+  lag_days: 2354
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
-  theme: agent-mode
+  theme: editor-experience
   tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: launch
-machine_hash: f1867847f1bb24aadac48d6af2cc8fc4a08c9375f745e23de97f8543bcc0d922
+machine_hash: 10a0b8e91fc1fc5877d2e91776370fc64f4f625cd765a6bfbc8656fc6e6fc9b3
 product: descript
 product_name: Descript
 record:
@@ -43,17 +42,19 @@ record:
   slug: agent-underlord
   source_release: descript-2025-04-22-6807d0a423215b94e2da912d-47f78e8b
   source_type: canny_changelog
-  theme: agent-mode
+  theme: editor-experience
+  theme_resolution: semantic-boundary-review-v1
   title: Agent Underlord**
   type: change
 related_changes:
-- '[[Changes/Replit/2025-04-18-streamlined-agent-progress-ux|Streamlined Agent progress
-  UX]]'
-- '[[Changes/ElevenLabs/2025-04-21-agents-platform|Agents Platform]]'
-- '[[Changes/ElevenLabs/2025-04-21-agents-platform-acb364|Agents Platform]]'
+- '[[Changes/Devin/2025-04-17-devin-knows-your-codebase-and-will-comment-on-each-ticket-in-minutes-with-a-summ|Devin
+  knows your codebase and will comment on each ticket in minutes with a summary…]]'
+- '[[Changes/Replit/2025-04-18-dev-preview-url-education|Dev preview URL education]]'
+- '[[Changes/Cline/2025-04-19-add-ability-to-edit-past-messages-with-options-to-restore-your-workspace-back-to|Add
+  ability to edit past messages, with options to restore your workspace back…]]'
 source_release: '[[Releases/Descript/descript-2025-04-22-6807d0a423215b94e2da912d-47f78e8b|descript-2025-04-22-6807d0a423215b94e2da912d-47f78e8b]]'
 source_type: canny_changelog
-theme: agent-mode
+theme: editor-experience
 title: Agent Underlord
 type: change
 ---
@@ -61,7 +62,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # Agent Underlord**
 
-**Descript** · 2025-04-22 · [[Themes/agent-mode|Agent Mode]] · Launch · [Official source](https://feedback.descript.com/changelog/release-version-113) · from [[Releases/Descript/descript-2025-04-22-6807d0a423215b94e2da912d-47f78e8b|Release Version 113]]
+**Descript** · 2025-04-22 · [[Themes/editor-experience|Editor Experience]] · Launch · [Official source](https://feedback.descript.com/changelog/release-version-113) · from [[Releases/Descript/descript-2025-04-22-6807d0a423215b94e2da912d-47f78e8b|Release Version 113]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -81,16 +84,16 @@ type: change
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Agent Mode
+## Nearby in Editor Experience
 
-- Earlier: 2025-04-21 · ElevenLabs · [[Changes/ElevenLabs/2025-04-21-agents-platform-acb364|Agents Platform]]
-- Later: 2025-04-23 · Dify · [[Changes/Dify/2025-04-23-3-agent-mode-changes-in-1-3-0|3 Agent Mode changes in 1.3.0]]
+- Earlier: 2025-04-19 · Cline · [[Changes/Cline/2025-04-19-add-ability-to-edit-past-messages-with-options-to-restore-your-workspace-back-to|Add ability to edit past messages, with options to restore your workspace back…]]
+- Later: 2025-04-23 · Dify · [[Changes/Dify/2025-04-23-2-editor-experience-changes-in-1-3-0|2 Editor Experience changes in 1.3.0]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

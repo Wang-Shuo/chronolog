@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: e94d92fceb635a91da974852754b9ddb0ed6ff82714f39f1065624a22f929cfe
+machine_hash: 671e130b15c24adf298a4fc03591c9fc96372ab6c91670756d5fcb2c5361a900
 product: devin
 product_name: Devin
 record:
@@ -50,10 +50,10 @@ record:
   title: Playbooks Library
   type: change
 related_changes:
-- '[[Changes/Suno/2024-04-12-5-click-save-you-can-now-share-your-suno-creations-with-the-world-more-easily|5️⃣
-  Click Save]]'
 - "[[Changes/Open WebUI/2024-04-21-share-link-copy-button-fixed-bug-where-the-copy-button-wasn-t-copying-links-in-s|\U0001F517
   Share Link Copy Button]]"
+- '[[Changes/Midjourney/2024-04-27-a-few-cool-features-in-rooms|A few cool features
+  in rooms]]'
 - "[[Changes/Open WebUI/2024-05-19-shared-chat-update-shared-chat-now-includes-creator-user-information|\U0001F464
   Shared Chat Update: Shared chat now includes creator user information]]"
 source_release: '[[Releases/Devin/devin-2024-05-29-2024-05-29-47366590|devin-2024-05-29-2024-05-29-47366590]]'
@@ -67,6 +67,8 @@ type: change
 # Playbooks Library
 
 **Devin** · 2024-05-29 · [[Themes/collaboration|Collaboration]] · Launch · [Official source](https://docs.devin.ai/release-notes/2024) · from [[Releases/Devin/devin-2024-05-29-2024-05-29-47366590|Devin updates — 2024-05-29]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -97,7 +99,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
+- Earliest classified record in the tracked set (unreviewed): 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

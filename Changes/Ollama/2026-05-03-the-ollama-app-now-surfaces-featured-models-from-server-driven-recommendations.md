@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: f5553efa29277158e1c980447983ceadb603b18188825b9107b9ae3d8e109a0f
+machine_hash: c5905ea4e031ce659f1ebf0495465f10cc2f5840543270317d0cee9e63b1d16d
 product: ollama
 product_name: Ollama
 record:
@@ -58,6 +58,8 @@ type: change
 # The Ollama app now surfaces featured models from server-driven recommendations
 
 **Ollama** · 2026-05-03 · [[Themes/model-support|Model Support]] · [Official source](https://github.com/ollama/ollama/releases/tag/v0.23.0) · from [[Releases/Ollama/ollama-2026-05-03-v0-23-0-github-316795929-a73ed73c|v0.23.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -85,7 +87,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

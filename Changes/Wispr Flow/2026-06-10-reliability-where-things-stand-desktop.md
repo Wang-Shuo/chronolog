@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 99decc75d2cc9021571b4a1f3396d350b8aa3a9f1b1a5f7d67f3dd78131d3705
+machine_hash: 519abebc77dde59e5dc9c01a3eaf643a69c0e8ef4a11b3b7459134dc6a1cbe86
 product: wispr-flow
 product_name: Wispr Flow
 record:
@@ -44,10 +44,11 @@ record:
   title: 'Reliability: where things stand (Desktop)'
   type: change
 related_changes:
+- '[[Changes/Wispr Flow/2026-06-10-see-the-flow-hub-in-four-new-languages-desktop|See
+  the Flow Hub in four new languages (Desktop)]]'
 - '[[Changes/Wispr Flow/2026-06-10-what-we-re-doing-about-it-desktop|What we''re doing
   about it (Desktop)]]'
 - '[[Changes/Wispr Flow/2026-06-10-stay-updated-desktop|Stay updated (Desktop)]]'
-- '[[Changes/Wispr Flow/2026-06-10-what-went-wrong-desktop|What went wrong (Desktop)]]'
 source_release: '[[Releases/Wispr Flow/wispr-flow-2026-06-10-2026-06-10-11cd5a10|wispr-flow-2026-06-10-2026-06-10-11cd5a10]]'
 source_type: wispr_flow_changelog
 theme: mobile-desktop
@@ -59,6 +60,8 @@ type: change
 # Reliability: where things stand (Desktop)
 
 **Wispr Flow** · 2026-06-10 · [[Themes/mobile-desktop|Mobile and Desktop]] · Launch · [Official source](https://wisprflow.ai/whats-new#june-10-2026-reliability-and-localization) · from [[Releases/Wispr Flow/wispr-flow-2026-06-10-2026-06-10-11cd5a10|Wispr Flow updates — 2026-06-10]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -73,7 +76,7 @@ type: change
 - [[Changes/Wispr Flow/2026-06-10-see-the-flow-hub-in-four-new-languages-desktop|See the Flow Hub in four new languages (Desktop)]] · Mobile and Desktop
 - [[Changes/Wispr Flow/2026-06-10-what-we-re-doing-about-it-desktop|What we're doing about it (Desktop)]] · Mobile and Desktop
 - [[Changes/Wispr Flow/2026-06-10-stay-updated-desktop|Stay updated (Desktop)]] · Mobile and Desktop
-- [[Changes/Wispr Flow/2026-06-10-what-went-wrong-desktop|What went wrong (Desktop)]] · Mobile and Desktop
+- [[Changes/Wispr Flow/2026-06-10-what-went-wrong-desktop|What went wrong (Desktop)]] · Voice and Audio
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
@@ -86,7 +89,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 376ed6d59def2d100060d4873a65b70a589b8c0538535e4cd5a30d4a185e2b20
+machine_hash: a914f0ea842d2766106275cb8525caeed1c422341dadd604fdbd81755850d3d1
 product: suno
 product_name: Suno
 record:
@@ -63,6 +63,8 @@ type: change
 # Audio Input is now available to everyone, including those with free accounts!
 
 **Suno** · 2024-06-28 · [[Themes/voice|Voice and Audio]] · Launch · [Official source](https://suno.com/release-notes/audio-inputs-for-everyone) · from [[Releases/Suno/suno-2024-06-28-e-audio-inputs-for-everyone-03475cf6|Audio Inputs for Everyone]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -91,7 +93,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

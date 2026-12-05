@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 17a51d51c7dedfb21dc1ec0ca5aef95921bcb55f06005a1aef596aed024af853
+machine_hash: 5300e8895b9295af8da108194e7f11739a0c73cd6453a93cef0ca7294816bb99
 product: opencode
 product_name: OpenCode
 record:
@@ -41,12 +41,12 @@ record:
   title: Preserve original line endings in edit tool
   type: change
 related_changes:
+- '[[Changes/Cline/2026-03-06-hooks-added-a-notification-hook-for-attention-and-completion-boundaries|Hooks:
+  Added a Notification hook for attention and completion boundaries]]'
 - '[[Changes/GitHub Copilot CLI/2026-03-06-to-commemorate-github-copilot-cli-reaching-general-availability-last-week-we-re|To
   commemorate GitHub Copilot CLI reaching general availability last week, we''re…]]'
 - '[[Changes/OpenCode/2026-03-06-desktop-load-tab-when-opening-file|Desktop Load tab
   when opening file]]'
-- '[[Changes/Devin/2026-03-07-session-status-in-browser-tab|Session Status in Browser
-  Tab]]'
 source_release: '[[Releases/OpenCode/opencode-2026-03-07-v1-2-21-72375855|opencode-2026-03-07-v1-2-21-72375855]]'
 source_type: opencode_changelog
 theme: editor-experience
@@ -58,6 +58,8 @@ type: change
 # Preserve original line endings in edit tool
 
 **OpenCode** · 2026-03-07 · [[Themes/editor-experience|Editor Experience]] · Launch · [Official source](https://opencode.ai/changelog/v1.2.21) · from [[Releases/OpenCode/opencode-2026-03-07-v1-2-21-72375855|v1.2.21]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -82,14 +84,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Editor Experience
 
-- Earlier: 2026-03-07 · Devin · [[Changes/Devin/2026-03-07-session-status-in-browser-tab|Session Status in Browser Tab]]
+- Earlier: 2026-03-06 · OpenCode · [[Changes/OpenCode/2026-03-06-desktop-load-tab-when-opening-file|Desktop Load tab when opening file]]
 - Later: 2026-03-08 · Open WebUI · [[Changes/Open WebUI/2026-03-08-open-terminal-html-editing-users-can-now-edit-html-source-files-in-open-terminal|✏️ Open Terminal HTML editing. Users can now edit HTML source files in Open…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

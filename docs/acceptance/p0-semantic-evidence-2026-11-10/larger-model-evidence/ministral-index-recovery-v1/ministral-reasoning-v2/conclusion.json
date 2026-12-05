@@ -1,0 +1,33 @@
+{
+  "experiment_finished": true,
+  "resource_probe_gate_passed": false,
+  "sample_size": 6,
+  "valid_final_outputs": 4,
+  "model_eos_completions": 6,
+  "native_thinking_completions": 0,
+  "failure": "Two completions added explanatory prose instead of one category code. Four returned a single code; none emitted native reasoning markers.",
+  "elapsed_s": 83.904,
+  "peak_gpu_gib": 8.374714113771915,
+  "production_packaging_rejected": true,
+  "packaging_rejection": "failed model output cannot be installed",
+  "validation133_run": false,
+  "old90_run": false,
+  "quality_score_not_computed": true,
+  "outputs_repaired_or_replaced": false,
+  "candidate_installed": false,
+  "new_independent_samples_selected": false,
+  "old_labels_changed": false,
+  "best_old_development_unchanged": {
+    "correct": 74,
+    "total": 90
+  },
+  "best_grouped_development_unchanged": {
+    "correct": 96,
+    "total": 133
+  },
+  "original_frozen_result_unchanged": {
+    "correct": 28,
+    "total": 90
+  },
+  "decision": "Do not expand this method. Keep every generated token and failed receipt. A separately frozen experiment may test a prompt-supplied native reasoning opener; it must not repair these outputs."
+}

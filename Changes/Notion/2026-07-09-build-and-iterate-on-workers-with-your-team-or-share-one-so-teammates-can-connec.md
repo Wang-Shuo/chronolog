@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: a666597ae94f4d0ea0fabc2a2de5909230fb413da33dac7f296f222341b82bcf
+machine_hash: d427cb53ac23cea1d826a69474b99c593927b2c97383ba1516bdd56eba085f30
 product: notion
 product_name: Notion
 record:
@@ -69,6 +69,8 @@ type: change
 # Build and iterate on Workers with your team
 
 **Notion** · 2026-07-09 · [[Themes/agent-mode|Agent Mode]] · [Official source](https://www.notion.com/releases/2026-07-09) · from [[Releases/Notion/notion-2026-07-09-https-www-notion-com-releases-2026-07-09-3550a6e9|Share Notion Workers across your team]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -97,7 +99,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: ce3136e3ec5e6e2426c91220e857151bc5e1a21eb8589ee178a6aa8264feb1cc
+machine_hash: b7d68873f5c2b0ef4d58292e8854847caa18a3ca97030dc7867166cc9a55bc0d
 product: dify
 product_name: Dify
 record:
@@ -60,6 +60,8 @@ type: change
 # 2 Voice and Audio changes in 1.7.0
 
 **Dify** · 2025-07-23 · [[Themes/voice|Voice and Audio]] · Digest · [Official source](https://github.com/langgenius/dify/releases/tag/1.7.0) · from [[Releases/Dify/dify-2025-07-23-1-7-0-github-234517527-27158f09|v1.7.0 - Tool OAuth & Plugin Auto-Upgrade Enhanced]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -83,8 +85,8 @@ Source: https://github.com/langgenius/dify/releases/tag/1.7.0
 - [[Changes/Dify/2025-07-23-2-agent-mode-changes-in-1-7-0|2 Agent Mode changes in 1.7.0]] · Agent Mode
 - [[Changes/Dify/2025-07-23-minor-typo-fix-remove-debug-code-and-fix-typo-by-neatguycoding-in-https-github-c|minor typo fix: remove debug code and fix typo]] · Developer Workflow
 - [[Changes/Dify/2025-07-23-3-interface-experience-changes-in-1-7-0|3 Interface Experience changes in 1.7.0]] · Interface Experience
-- [[Changes/Dify/2025-07-23-2-model-support-changes-in-1-7-0|2 Model Support changes in 1.7.0]] · Model Support
 - [[Changes/Dify/2025-07-23-refactor-centralize-email-internationalization-handling-by-laipz8200-in-https-gi|refactor: centralize email internationalization handling]] · Accessibility and Localization
+- [[Changes/Dify/2025-07-23-2-model-support-changes-in-1-7-0|2 other changes in 1.7.0]] · Other changes
 - [[Changes/Dify/2025-07-23-90-other-changes-in-1-7-0|90 other changes in 1.7.0]] · Other changes
 <!-- chronolog:end -->
 
@@ -98,7 +100,7 @@ Source: https://github.com/langgenius/dify/releases/tag/1.7.0
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

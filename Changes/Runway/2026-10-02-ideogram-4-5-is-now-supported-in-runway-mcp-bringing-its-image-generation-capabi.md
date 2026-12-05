@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 983ae1d15380d14fa3b1a689af5d5ecd546104a73037d92a426227bbcf17046a
+machine_hash: 4de822b748cabe41b30381e84b75ac5715eb524024bd00e56f784e875bf05026
 product: runway
 product_name: Runway
 record:
@@ -67,6 +67,8 @@ type: change
 # Ideogram 4.5
 
 **Runway** · 2026-10-02 · [[Themes/image-generation|Image Generation]] · [Official source](https://runway.com/changelog) · from [[Releases/Runway/runway-2026-10-02-2026-10-02-ideogram-4-5-9a725b41|Ideogram 4.5]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -89,7 +91,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-06-26 · Descript · [[Changes/Descript/2023-06-26-text-to-image-generation|Text-to-image generation]]
+- Earliest classified record in the tracked set (unreviewed): 2023-06-26 · Descript · [[Changes/Descript/2023-06-26-text-to-image-generation|Text-to-image generation]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

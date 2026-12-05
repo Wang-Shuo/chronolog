@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 75164379ac4d39af105770732a673c380df57a27466f09a63a3468733741125d
+machine_hash: 51142fa3a21b99d5ebf3e5d3360f6ec36cc7bac8eca90ad297d46e49dc371de1
 product: notion
 product_name: Notion
 record:
@@ -75,6 +75,8 @@ type: change
 # 5 Collaboration changes in Working from home 🏡
 
 **Notion** · 2020-03-18 · [[Themes/collaboration|Collaboration]] · Digest · [Official source](https://www.notion.com/releases/2020-03-18) · from [[Releases/Notion/notion-2020-03-18-https-www-notion-com-releases-2020-03-18-4ce78918|Working from home 🏡]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -110,7 +112,7 @@ Source: https://www.notion.com/releases/2020-03-18
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
+- Earliest classified record in the tracked set (unreviewed): 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

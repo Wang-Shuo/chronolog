@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 7f9428ae29f03cded384406e2ebc3ae4f095d360f61e29b96bdc6fa436d7888a
+machine_hash: 05507b860ca80a160d872df75d0a378691f88a7c7bc46c91b9513850fd2b5ceb
 product: ollama
 product_name: Ollama
 record:
@@ -71,6 +71,8 @@ type: change
 # [StableLM2 12B](https://ollama.com/library/stablelm2:12b): A new 12B version…
 
 **Ollama** · 2024-05-07 · [[Themes/reliability-performance|Reliability and Performance]] · [Official source](https://github.com/ollama/ollama/releases/tag/v0.1.34) · from [[Releases/Ollama/ollama-2024-05-07-v0-1-34-github-154486514-cffce01f|v0.1.34]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -96,7 +98,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

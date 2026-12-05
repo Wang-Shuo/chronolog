@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 5fea6a6031238247e121679bc547e1429aaec9f829493f1c765bbaba4b48f6ec
+machine_hash: fd9d6ab4c400e7519b52b5a5e9f0071a655fc94f774d666b6a4133587f2cf61d
 product: google-antigravity
 product_name: Google Antigravity
 record:
@@ -74,6 +74,8 @@ type: change
 # The Conversations palette (Cmd+P on macOS, Ctrl+P on Windows and Linux) now includes…
 
 **Google Antigravity** · 2026-10-22 · [[Themes/automation-scheduling|Automation and Scheduling]] · [Official source](https://antigravity.google/releases?tab=hub&version=2.26.0) · from [[Releases/Google Antigravity/google-antigravity-2026-10-22-rel-hub-2-26-0-335d6d26|HUB v2.26.0 — Notifications settings, docked question prompts, and conversation palette filters]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -103,7 +105,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-change-gain-with-volume-automation|Change gain, with volume automation]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-change-gain-with-volume-automation|Change gain, with volume automation]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 8344ad87ab4f84a1c97711d5204c9fbcedd313b725d31bf66db66bea34e66ba2
+machine_hash: 3700a888d795a689d7cbbd19e6d6029f49fd20a68f7ab0c32fd3e7f54a405b32
 product: suno
 product_name: Suno
 record:
@@ -65,6 +65,8 @@ type: change
 # Copy and duplicate plugins
 
 **Suno** · 2026-09-02 · [[Themes/apps-integrations|Apps and Integrations]] · Launch · [Official source](https://suno.com/release-notes/studio-updates-sept26) · from [[Releases/Suno/suno-2026-09-02-e-studio-updates-sept26-eab89043|Updates to Suno Studio]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -92,7 +94,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

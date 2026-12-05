@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: b0fbea72bbcf979119e98e92bfda2b38051722b96fa3e0133abe9a7619d348e4
+machine_hash: 897c96b9fc807afe7b9c620b460cb2c24a2db8ad1dd98bf87046244cc2625b08
 product: notion
 product_name: Notion
 record:
@@ -64,10 +64,9 @@ record:
   title: Integrate your workspace with Census, Rootly & Bardeen.ai
   type: change
 related_changes:
-- '[[Changes/Raycast/2021-06-16-file-search-results-are-more-accurate-and-relevant-we-also-suppress-results-from|File
-  search: Results are more accurate and relevant]]'
-- '[[Changes/Raycast/2021-07-29-2-search-and-browsing-changes-in-raycast-macos-v1-1-21-0|2
-  Search and Browsing changes in Raycast macos-v1 1.21.0]]'
+- '[[Changes/Notion/2021-09-21-find-your-notion-pages-in-search-on-iphone-ipad|Find
+  your Notion pages in Search on iPhone & iPad]]'
+- '[[Changes/Raycast/2021-09-23-macos-shortcuts|macOS Shortcuts]]'
 - '[[Changes/Raycast/2022-04-20-search-screenshots|Search Screenshots]]'
 source_release: '[[Releases/Notion/notion-2022-05-10-https-www-notion-com-releases-2022-05-10-895898f5|notion-2022-05-10-https-www-notion-com-releases-2022-05-10-895898f5]]'
 source_type: notion_changelog
@@ -80,6 +79,8 @@ type: change
 # Integrate your workspace with Census, Rootly & Bardeen.ai
 
 **Notion** · 2022-05-10 · [[Themes/search-browsing|Search and Browsing]] · Launch · [Official source](https://www.notion.com/releases/2022-05-10) · from [[Releases/Notion/notion-2022-05-10-https-www-notion-com-releases-2022-05-10-895898f5|New API, integrations & link previews]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -97,7 +98,7 @@ type: change
 <!-- chronolog:begin region="context" -->
 ## Also in this release
 
-- [[Changes/Notion/2022-05-10-bring-files-from-pitch-amplitude-grid-hex-into-notion|Bring files from Pitch, Amplitude, GRID & Hex into Notion]] · Presentation Creation
+- [[Changes/Notion/2022-05-10-bring-files-from-pitch-amplitude-grid-hex-into-notion|Bring files from Pitch, Amplitude, GRID & Hex into Notion]] · Artifact Creation
 - [[Changes/Notion/2022-05-10-2-other-changes-in-new-api-integrations-link-previews|2 other changes in New API, integrations & link previews]] · Other changes
 <!-- chronolog:end -->
 
@@ -111,7 +112,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-05-28 · Descript · [[Changes/Descript/2020-05-28-added-ability-to-batch-delete-ignore-search-results|Added ability to batch delete/ignore search results]]
+- Earliest classified record in the tracked set (unreviewed): 2020-05-28 · Descript · [[Changes/Descript/2020-05-28-added-ability-to-batch-delete-ignore-search-results|Added ability to batch delete/ignore search results]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

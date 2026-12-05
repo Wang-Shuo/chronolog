@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 6b855ce12e9ea6ca6befd936baf7db66229201ee9b94d6ebd357cd0f7adac032
+machine_hash: 8ad400a459c2c2ce18628a806d49615e24404188fa1a62c33200f7e9e79ff8b8
 product: cline
 product_name: Cline
 record:
@@ -42,8 +42,8 @@ record:
   title: Adding Anthropic opus 4.1
   type: change
 related_changes:
-- '[[Changes/Gemini CLI/2025-08-02-20-model-support-changes-in-v0-1-16|20 Model Support
-  changes in v0.1.16]]'
+- '[[Changes/Gemini/2025-08-01-solve-your-most-complex-problems-with-gemini-2-5-deep-think|Solve
+  your most complex problems with Gemini 2.5 Deep Think]]'
 - '[[Changes/Recraft/2025-08-04-we-ve-added-qwen-image-as-a-new-external-model-in-recraft|Recraft
   adds Qwen Image as a new external model]]'
 - '[[Changes/Claude/2025-08-05-claude-opus-4-1|Claude Opus 4.1]]'
@@ -58,6 +58,8 @@ type: change
 # Adding Anthropic opus 4.1
 
 **Cline** · 2025-08-05 · [[Themes/model-support|Model Support]] · [Official source](https://github.com/cline/cline/releases/tag/v3.20.9) · from [[Releases/Cline/cline-2025-08-05-v3-20-9-github-237738774-2aa14d1a|v3.20.9]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -84,7 +86,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

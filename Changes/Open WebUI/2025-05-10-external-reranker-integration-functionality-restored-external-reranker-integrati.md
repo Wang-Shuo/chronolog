@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 9c6f17f69aa3f5b3a2d8d1daa0037884bfadf6c2beacca2b8b0f4990f8f0857f
+machine_hash: d690657c1071e5e1e8038f63b6f3c6dbad00db0bd9fc2b93044d7e011550db84
 product: open-webui
 product_name: Open WebUI
 record:
@@ -56,6 +56,12 @@ record:
     - search results
     score: 60
     theme: search-browsing
+  theme_review:
+    rationale: External reranker integration functionality is restored.
+    reviewed_on: '2026-11-10'
+    reviewer: Codex · archived-evidence semantic review
+    source_sha256: 4367ea13bc22ff19cfdf1ee1de5fb7505274f6e15818827f1ff5cd9020354f31
+    theme: apps-integrations
   title: "\U0001F916 **External Reranker Integration Functionality Restored**"
   type: change
 related_changes:
@@ -74,6 +80,8 @@ type: change
 # 🤖 **External Reranker Integration Functionality Restored**
 
 **Open WebUI** · 2025-05-10 · [[Themes/apps-integrations|Apps and Integrations]] · [Official source](https://github.com/open-webui/open-webui/releases/tag/v0.6.9) · from [[Releases/Open WebUI/open-webui-2025-05-10-v0-6-9-github-217796273-0ef5ec63|v0.6.9]]
+
+Theme classification reviewed: 2026-11-10 · Codex · archived-evidence semantic review. This is not a capability launch-date review.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -101,7 +109,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

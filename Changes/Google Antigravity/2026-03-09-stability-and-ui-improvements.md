@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: b6692dfab21e3dbee33c854486d2cc3cabb38baee778b0a1f5d330bda7963c48
+machine_hash: e6a76e58ac8d68d89ac935e89337f7daae48778fbab37217488ffcbafdcb45bb
 product: google-antigravity
 product_name: Google Antigravity
 record:
@@ -41,9 +41,9 @@ record:
   title: Stability and UI improvements
   type: change
 related_changes:
-- '[[Changes/Devin/2026-03-07-various-bug-fixes-performance-improvements-and-visual-polish-across-the-platform|Various
-  bug fixes, performance improvements, and visual polish across the platform]]'
 - '[[Changes/OpenCode/2026-03-07-core-speed-up-share-loads|Core Speed up share loads]]'
+- "[[Changes/Open WebUI/2026-03-08-system-metrics-via-opentelemetry-administrators-can-now-monitor-python-runtime-a|\U0001F4E1
+  System metrics via OpenTelemetry. Administrators can now monitor Python…]]"
 - '[[Changes/Open WebUI/2026-03-08-13-reliability-and-performance-changes-in-v0-8-9|13
   Reliability and Performance changes in v0.8.9]]'
 source_release: '[[Releases/Google Antigravity/google-antigravity-2026-03-09-rel-ide-1-20-5-5e14c087|google-antigravity-2026-03-09-rel-ide-1-20-5-5e14c087]]'
@@ -57,6 +57,8 @@ type: change
 # Stability and UI improvements
 
 **Google Antigravity** · 2026-03-09 · [[Themes/reliability-performance|Reliability and Performance]] · Launch · [Official source](https://antigravity.google/releases?tab=ide&version=1.20.5) · from [[Releases/Google Antigravity/google-antigravity-2026-03-09-rel-ide-1-20-5-5e14c087|IDE v1.20.5 — Stability and UI improvements]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -68,7 +70,7 @@ type: change
 <!-- chronolog:begin region="context" -->
 ## Also in this release
 
-- [[Changes/Google Antigravity/2026-03-09-added-support-for-reading-rules-from-agents-md-in-addition-to-gemini-md|Added support for reading rules from AGENTS.md in addition to GEMINI.md]] · Model Support
+- [[Changes/Google Antigravity/2026-03-09-added-support-for-reading-rules-from-agents-md-in-addition-to-gemini-md|Added support for reading rules from AGENTS.md in addition to GEMINI.md]] · Projects and Workspaces
 - [[Changes/Google Antigravity/2026-03-09-removed-command-support|Removed Command support]] · Developer Workflow
 - [[Changes/Google Antigravity/2026-03-09-deprecated-the-auto-continue-setting-which-is-now-enabled-by-default|Deprecated the Auto-continue setting, which is now enabled by default]] · Other changes
 - [[Changes/Google Antigravity/2026-03-09-improved-conversation-load-times-especially-for-long-conversations|Improved conversation load times, especially for long conversations]] · Other changes
@@ -84,7 +86,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

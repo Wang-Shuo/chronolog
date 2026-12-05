@@ -1,23 +1,24 @@
 ---
 card_id: google-antigravity-2026-06-22-acc846
 date: '2026-06-22'
-description: 'Google Antigravity · 2026-06-22 · Agent Mode: New entries in the sensitive
-  paths list: .vscode and .cache are now recognized as sensitive paths that require…'
+description: 'Google Antigravity · 2026-06-22 · Safety and Privacy: New entries in
+  the sensitive paths list: .vscode and .cache are now recognized as sensitive paths
+  that…'
 diffusion:
-  first_in_tracked: '[[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents,
-    new docs]]'
+  first_in_tracked: '[[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke
+    Application Access]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 1082
+  lag_days: 2155
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
-  theme: agent-mode
+  theme: safety-privacy
   tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: change
-machine_hash: d62ca74425e44865123cf94f0afd1495056ce98e556882a2044831741aa4ea4b
+machine_hash: cd196c223c6aecb9b68c6fae9fb7db98d2d3bfd081a203ecc680cf71b3fe83c5
 product: google-antigravity
 product_name: Google Antigravity
 record:
@@ -43,16 +44,27 @@ record:
   slug: new-entries-in-the-sensitive-paths-list-vscode-and-cache-are-now-recognized-as-s
   source_release: google-antigravity-2026-06-22-rel-ide-2-1-1-6777845b
   source_type: antigravity_changelog
-  theme: agent-mode
+  theme: safety-privacy
+  theme_resolution: evidence-bound-semantic-review-v1
+  theme_review:
+    rationale: Sensitive paths require explicit confirmation; this changes an access
+      boundary.
+    reviewed_on: '2026-11-10'
+    reviewer: Codex · archived-evidence semantic review
+    source_sha256: e6d00fdd9ddb918238d055300f884f71fd8f87fc26b847931897a595e5982e45
+    theme: safety-privacy
   title: New entries in the sensitive paths list
   type: change
 related_changes:
-- '[[Changes/ElevenLabs/2026-06-22-elevenagents|ElevenAgents]]'
-- '[[Changes/ElevenLabs/2026-06-22-elevenagents-c51c4d|ElevenAgents]]'
-- '[[Changes/ElevenLabs/2026-06-22-elevenagents-ee09f3|ElevenAgents]]'
+- '[[Changes/Claude Code/2026-06-22-2-safety-and-privacy-changes-in-v2-1-186|2 Safety
+  and Privacy changes in v2.1.186]]'
+- '[[Changes/Codex CLI/2026-06-22-12-safety-and-privacy-changes-in-rust-v0-142-0|12
+  Safety and Privacy changes in rust-v0.142.0]]'
+- '[[Changes/Google Antigravity/2026-06-22-fixed-agent-permission-issue-fixed-the-bug-where-changes-to-the-agent-security-m|Fixed
+  Agent Permission Issue]]'
 source_release: '[[Releases/Google Antigravity/google-antigravity-2026-06-22-rel-ide-2-1-1-6777845b|google-antigravity-2026-06-22-rel-ide-2-1-1-6777845b]]'
 source_type: antigravity_changelog
-theme: agent-mode
+theme: safety-privacy
 title: New entries in the sensitive paths list
 type: change
 ---
@@ -60,7 +72,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # New entries in the sensitive paths list
 
-**Google Antigravity** · 2026-06-22 · [[Themes/agent-mode|Agent Mode]] · [Official source](https://antigravity.google/releases?tab=ide&version=2.1.1) · from [[Releases/Google Antigravity/google-antigravity-2026-06-22-rel-ide-2-1-1-6777845b|IDE v2.1.1 — Model quota screen and agent security fixes]]
+**Google Antigravity** · 2026-06-22 · [[Themes/safety-privacy|Safety and Privacy]] · [Official source](https://antigravity.google/releases?tab=ide&version=2.1.1) · from [[Releases/Google Antigravity/google-antigravity-2026-06-22-rel-ide-2-1-1-6777845b|IDE v2.1.1 — Model quota screen and agent security fixes]]
+
+Theme classification reviewed: 2026-11-10 · Codex · archived-evidence semantic review. This is not a capability launch-date review.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -79,16 +93,16 @@ type: change
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Agent Mode
+## Nearby in Safety and Privacy
 
-- Earlier: 2026-06-22 · ElevenLabs · [[Changes/ElevenLabs/2026-06-22-elevenagents-ee09f3|ElevenAgents]]
-- Later: 2026-06-22 · Kimi Code · [[Changes/Kimi Code/2026-06-22-allow-long-running-foreground-commands-and-subagents-to-be-moved-into-background|Allow long-running foreground commands and subagents to be moved into background…]]
+- Earlier: 2026-06-22 · Codex CLI · [[Changes/Codex CLI/2026-06-22-12-safety-and-privacy-changes-in-rust-v0-142-0|12 Safety and Privacy changes in rust-v0.142.0]]
+- Later: 2026-06-23 · Claude Code · [[Changes/Claude Code/2026-06-23-2-safety-and-privacy-changes-in-v2-1-187|2 Safety and Privacy changes in v2.1.187]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

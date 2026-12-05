@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 4fdb7dde6cf2e289c5aa94086827934561d3ea3933b6e5b4e931bdd29bc58981
+machine_hash: 4d2f8ce5561194c42f72db9e93f37b155fbdbc6db5c29bced081b5fb2bfb2cda
 product: notion
 product_name: Notion
 record:
@@ -66,6 +66,8 @@ type: change
 # Use your favorite AI tools with Notion’s MCP
 
 **Notion** · 2025-08-19 · [[Themes/apps-integrations|Apps and Integrations]] · Launch · [Official source](https://www.notion.com/releases/2025-08-19) · from [[Releases/Notion/notion-2025-08-19-https-www-notion-com-releases-2025-08-19-87113ed0|Notion 2.53: Offline mode]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -93,7 +95,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

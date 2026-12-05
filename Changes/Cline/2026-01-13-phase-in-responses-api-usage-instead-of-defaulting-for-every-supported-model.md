@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: d60287cff36c955d88fc6bb4e72ec08decf6bd17fefde01bf6ed3764c7fc7b12
+machine_hash: ca59f0aa2fa05eb07330808749f8d33056c977735c0e7c084593e72925f8b4c5
 product: cline
 product_name: Cline
 record:
@@ -44,9 +44,8 @@ record:
   title: Phase in Responses API usage instead of defaulting for every supported model
   type: change
 related_changes:
-- '[[Changes/OpenCode/2026-01-11-core-exclude-none-variant-for-gpt-5-2-codex|Core
-  Exclude ''none'' variant for gpt-5.2-codex]]'
 - '[[Changes/ElevenLabs/2026-01-12-scribe-v2|Scribe v2]]'
+- '[[Changes/ElevenLabs/2026-01-12-mcp-server|MCP Server]]'
 - '[[Changes/OpenCode/2026-01-12-core-fix-model-selection-in-title-generation-to-use-user-s-model-instead-of-assi|Core
   Fix model selection in title generation to use user''s model instead of assistant''s]]'
 source_release: '[[Releases/Cline/cline-2026-01-13-v3-49-1-github-276551231-dff83073|cline-2026-01-13-v3-49-1-github-276551231-dff83073]]'
@@ -60,6 +59,8 @@ type: change
 # Phase in Responses API usage instead of defaulting for every supported model
 
 **Cline** · 2026-01-13 · [[Themes/model-support|Model Support]] · [Official source](https://github.com/cline/cline/releases/tag/v3.49.1) · from [[Releases/Cline/cline-2026-01-13-v3-49-1-github-276551231-dff83073|v3.49.1]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -84,7 +85,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

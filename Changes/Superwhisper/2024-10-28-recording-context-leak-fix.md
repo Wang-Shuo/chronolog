@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 55a2302d44b7e001f8a81125e135d1a3fc1df544cb52c05c233edaafa1ef66ca
+machine_hash: 495d26390effc7f7002f7ab749c8a761ff9deefdee41bc66bd423f2524bfd888
 product: superwhisper
 product_name: Superwhisper
 record:
@@ -55,6 +55,8 @@ type: change
 # Recording context leak fix
 
 **Superwhisper** · 2024-10-28 · [[Themes/context-window|Context Window]] · [Official source](https://superwhisper.com/changelog?platform=macos) · from [[Releases/Superwhisper/superwhisper-2024-10-28-macos-1-40-7-b9fe043e|Superwhisper macOS 1.40.7]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -79,7 +81,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

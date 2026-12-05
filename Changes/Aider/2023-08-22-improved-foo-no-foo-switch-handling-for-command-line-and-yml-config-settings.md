@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 13aa1199d3dab61dbf1ed17c09bb84972e1ce3351a1eca888052e5f38aa58d3c
+machine_hash: fb939633e6087058e1d9a288858edb5d4fb189c8fa3ce52c90acebafa500af01
 product: aider
 product_name: Aider
 record:
@@ -61,6 +61,8 @@ type: change
 # Improved --foo/--no-foo switch handling for command line and yml config settings
 
 **Aider** · 2023-08-22 · [[Themes/developer-workflow|Developer Workflow]] · [Official source](https://github.com/Aider-AI/aider/releases/tag/v0.13.0) · from [[Releases/Aider/aider-2023-08-22-v0-13-0-github-118225054-d6d92e9a|v0.13.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,7 +89,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
+- Earliest classified record in the tracked set (unreviewed): 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

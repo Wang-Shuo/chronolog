@@ -1,0 +1,48 @@
+{
+  "frozen_at": "2026-11-11T02:26:53.042842+00:00",
+  "purpose": "Test file-backed native weights with an explicitly bounded alignment-copy subset after strict zero-copy correctly rejected a misaligned uint32 tensor. No classification or quality claims.",
+  "method": "Use documented mx.from_dlpack(copy=False) for818 aligned text tensors; explicitly copy only109 uint32 tensors (2742026240 bytes) whose second-shard storage starts2 bytes off uint32 alignment. Preserve native strict model loading. All927 native parameters must retain their verified pointers and original raw-byte SHA256; reject any extra copy or precision change.",
+  "limitations": "Private mappings preserve the checkpoint; no writes are performed. File-backed pages may still create memory pressure during GPU execution. Successful loading alone does not prove sustained generation or classification quality.",
+  "resources": {
+    "max_gpu_peak_bytes": 10737418240,
+    "minimum_disk_reserve_bytes": 5368709120,
+    "heartbeat_seconds": 120,
+    "probe_total_seconds": 600
+  },
+  "runtime_versions": {
+    "mlx": "0.32.4",
+    "mlx-lm": "0.32.2",
+    "numpy": "2.4.6"
+  },
+  "artifacts_sha256": {
+    "_pipeline/semantic-lab/verify_ministral_mapped_v2.py": "f11c586ae160113cf0e7120c57d52c983aca4a94af02e7c490478a4ae2e96c3c",
+    "_pipeline/semantic-lab/ministral_mmap_loader_v2.py": "6f6e421bccd781b968b809f039c00f3d9d097eece69c843113a523da6ab0b07c",
+    "_pipeline/semantic-lab/ministral_mmap_loader_v1.py": "b70531968cbc3a282af1ac1f9c2b7379877995a1b0bd04de2afbf7eb0f9c499f",
+    "_pipeline/semantic-lab/verify_ministral_mapped_v1.py": "a1a3d1d93eef6166ce4b99ef230b03569ddf576add4eeba78c9d1c8aa14615ac",
+    "_pipeline/semantic-lab/ministral-mapped-verification-v1/completion.json": "8b5d115bc94462f0f847b9b37780531e406e6cb1357a27bb0d07e32d4c19bea0",
+    "_pipeline/semantic-lab/ministral-mapped-verification-v1/run.log": "e72fc04ae17a1b330f7b5a22e4afef588064a69923f889e9225f17499c899b47",
+    "_pipeline/semantic-lab/verify_mlx_mmap_capability_v1.py": "be04283ab97f90b57ad98194f7d204e1fc341642edb2b72ec09cad505c4faa79",
+    "_pipeline/semantic-lab/ministral-mmap-preflight-v1/protocol.json": "5e089cb270b282a44fc86a991dcc11a6cb32463f97c11c23bdedc0071b2c1627",
+    "_pipeline/semantic-lab/ministral-mmap-preflight-v1/completion.json": "25c4a0db16eb5aa2fdc841a32e6258a828d13cbaa9384127b880d99ef0b4999d",
+    "_pipeline/semantic-lab/verify_ministral_uncached_v2.py": "66983da9fbf884aa0b8ecd321c0e9a6cd598be7c1076bfd064e697e06ccdbf3e",
+    "_pipeline/semantic-lab/ministral-uncached-verification-v2/completion.json": "5e0df2a1d06e9a1bd9bc1eeddea70a0d09ef4a13308949a5f060e9a7b0fe99ec",
+    "_pipeline/semantic-lab/ministral-uncached-verification-v2/run.log": "a970a55b0060e97c91493c2c3d169f22e4613336155027cf19e21591b8891930",
+    "_pipeline/semantic-lab/verify_ministral_uncached_v1.py": "c8c5f96d6705fb55aca7ba873e32dd51d8e52907303bd2eb1d2a00068fbba6d9",
+    "_pipeline/semantic-lab/ministral-uncached-verification-v1/completion.json": "7b51c872b0a12ace1163a1752d0d344f7859280b190f436e051aaae3f1d050a1",
+    "_pipeline/semantic-lab/ministral-uncached-verification-v1/run.log": "4d3c7b3cab05f820f1d98df6d49ff8c3fed9606e532751c7e908e012899643b5",
+    "_pipeline/semantic-lab/ministral_uncached_loader_v1.py": "e8508df53871ed09096a23603465ff565b3bba409648ffd3c37c1c7b18bb04d6",
+    "_pipeline/semantic-lab/ministral_reasoning_v4.py": "581bb6598f1722c037ac1302b3685f6bfdf13b24cce54466b4fa8002c108e87f",
+    "_pipeline/semantic-lab/ministral-checkpoint-verification-v1/completion.json": "4b4cd009f14f2b7c6168040a6f8affc5ee7f210a6810410a2d9efe6f44b423f9",
+    "_pipeline/semantic-lab/ministral-checkpoint-verification-v1/tensor-verification.json": "5f60e3e6973977f4f3efc8f0c9278bb3e81b4f8b5d65c1ea11e681fb7d0bcc63",
+    "_pipeline/semantic-lab/model-discovery-v3/download-plan.json": "c74213f0342da22dcde6323b7d4fc6d6a88ffe8408157710cf705f91a3382850",
+    "_pipeline/semantic-lab/ministral-reasoning-v3/archive-conclusion-v1.json": "9ca90c423de5a74db332fd76e39a0179d18d3a8f8c004e88cb87cfa0de6aee32",
+    "_pipeline/semantic-lab/ministral-reasoning-v4/archive-conclusion-v1.json": "02e1b4d1ae5f654d0a23dc25c829518b9fd3a13607c2b76bf4ca2fe88eafd08e",
+    "_pipeline/semantic-lab/venv/lib/python3.11/site-packages/mlx_lm/utils.py": "2803ff8d2298b0854797d78b16387c394801d16c57bfb30cf42ac4efbdee2873",
+    "_pipeline/semantic-lab/venv/lib/python3.11/site-packages/mlx_lm/models/mistral3.py": "ae71c853faa77152f90f335fefe7cf5849db065a276b5b9ad11c428be5856f59",
+    "_pipeline/semantic-lab/venv/lib/python3.11/site-packages/mlx_lm/models/ministral3.py": "9276418fafc1eb753f824d8c1bb0789c154b1514960fcf7a5ec5d1e71e631ac3"
+  },
+  "model_files_modified": false,
+  "old_failed_runs_preserved": true,
+  "prior_attempt": "Uncached-copy v1 failed before weight reads due to sandbox Metal unavailability; v2 loaded at least832 tensors then crossed5GiB disk reserve. Both failures are preserved. Synthetic4MiB checks passed. Full mapped v1 failed its pointer assertion on the first unaligned U32 tensor in the second shard, with no disk watchdog stop; preserve that failure.",
+  "original_native_forward_preserved": true
+}

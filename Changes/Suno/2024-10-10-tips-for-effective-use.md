@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 20ec4b25e83fdc19d9b8d4582c1b1e8b63fd52f614c1f3d5a59486fc775c6055
+machine_hash: 8ad000b356c0b6ec98d449683d482ab0a8e7ec0120dd4e6e389ac4f3dd991b87
 product: suno
 product_name: Suno
 record:
@@ -60,6 +60,8 @@ type: change
 # Tips for Effective Use
 
 **Suno** · 2024-10-10 · [[Themes/multimodal|Multimodal Input]] · [Official source](https://suno.com/release-notes/replace-section) · from [[Releases/Suno/suno-2024-10-10-e-replace-section-9e9811a6|Replace Section]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -93,7 +95,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

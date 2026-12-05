@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: c50066824448954dfdd472b3f68d9060edfd49b1666fe08817a4371a00cbd462
+machine_hash: 0e57752d4a01fb43c48f33b7d2fe3b2ed0166bc736317651e9fea82400fc1134
 product: kimi-code
 product_name: Kimi Code
 record:
@@ -42,12 +42,11 @@ record:
   title: Edit and Write now require reading an existing file before modifying it
   type: change
 related_changes:
+- '[[Changes/Devin/2026-08-19-ci-failure-shortcuts|CI Failure Shortcuts]]'
 - '[[Changes/Codex CLI/2026-08-20-5-editor-experience-changes-in-rust-v0-149-0|5 Editor
   Experience changes in rust-v0.149.0]]'
 - '[[Changes/Google Antigravity/2026-08-20-hovering-over-a-file-s-comment-count-pill-now-previews-all-comments-on-that-file|Hovering
   over a file''s comment count pill now previews all comments on that file…]]'
-- '[[Changes/HeyGen/2026-08-20-your-avatar-doesn-t-have-to-be-stuck-with-the-day-you-recorded-it-edit-look-lets|Your
-  avatar doesn''t have to be stuck with the day you recorded it]]'
 source_release: '[[Releases/Kimi Code/kimi-code-2026-08-20-0-38-0-d318521b|kimi-code-2026-08-20-0-38-0-d318521b]]'
 source_type: kimi_code_changelog
 theme: editor-experience
@@ -59,6 +58,8 @@ type: change
 # Edit and Write now require reading an existing file before modifying it
 
 **Kimi Code** · 2026-08-20 · [[Themes/editor-experience|Editor Experience]] · [Official source](https://github.com/MoonshotAI/kimi-code/blob/main/docs/en/release-notes/changelog.md) · from [[Releases/Kimi Code/kimi-code-2026-08-20-0-38-0-d318521b|Kimi Code 0.38.0 (2026-08-20)]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -79,14 +80,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Editor Experience
 
-- Earlier: 2026-08-20 · HeyGen · [[Changes/HeyGen/2026-08-20-your-avatar-doesn-t-have-to-be-stuck-with-the-day-you-recorded-it-edit-look-lets|Your avatar doesn't have to be stuck with the day you recorded it]]
+- Earlier: 2026-08-20 · Google Antigravity · [[Changes/Google Antigravity/2026-08-20-hovering-over-a-file-s-comment-count-pill-now-previews-all-comments-on-that-file|Hovering over a file's comment count pill now previews all comments on that file…]]
 - Later: 2026-08-20 · Runway · [[Changes/Runway/2026-08-20-agents-can-now-list-workflows-in-your-workspace-open-one-in-the-web-app-editor-t|Workflow Support in Runway MCP]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

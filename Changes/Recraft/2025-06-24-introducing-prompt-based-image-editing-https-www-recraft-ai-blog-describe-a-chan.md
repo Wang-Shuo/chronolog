@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 97c3f1fbd6cc74f44065a55047df00eb3ba85132428d39057e493129826074c8
+machine_hash: 6350bb72427b2c433ba22e055fca9cf75e0b3d05f3970664dda7dfc25ace4170
 product: recraft
 product_name: Recraft
 record:
@@ -69,6 +69,8 @@ type: change
 # Introducing [prompt-based image editing](https://www.recraft.ai/blog)
 
 **Recraft** · 2025-06-24 · [[Themes/model-support|Model Support]] · Launch · [Official source](https://feedback.recraft.ai/changelog/prompt-based-image-editing) · from [[Releases/Recraft/recraft-2025-06-24-68b01b42c8d78ec5e2676702-a72ce226|Prompt-based image editing]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -93,7 +95,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

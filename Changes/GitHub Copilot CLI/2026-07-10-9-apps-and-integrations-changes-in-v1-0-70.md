@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: c2408b92f7fa93126c7d11d7ceda21cdf315489381ed02f9b01e27d36715686b
+machine_hash: 054262b6d2c64e9db02b5f43b94ad70a509a456b3b77ba638aa48b597875bc32
 product: github-copilot-cli
 product_name: GitHub Copilot CLI
 record:
@@ -59,12 +59,12 @@ record:
   title: 9 Apps and Integrations changes in v1.0.70
   type: change
 related_changes:
+- '[[Changes/Lovable/2026-07-09-approve-connector-actions-before-they-run|Approve
+  connector actions before they run]]'
 - '[[Changes/Lovable/2026-07-09-connect-bigquery-with-your-google-account|Connect
   BigQuery with your Google account]]'
 - '[[Changes/OpenHands/2026-07-09-chore-bump-sdk-packages-to-v1-34-0-by-all-hands-bot-in-https-github-com-openhand|chore:
   bump SDK packages to v1.34.0]]'
-- '[[Changes/Raycast/2026-07-09-applications-app-search-scopes-now-discover-shortcut-files-lnk-so-apps-reference|Applications
-  : App search scopes now discover shortcut files (.lnk), so apps…]]'
 source_release: '[[Releases/GitHub Copilot CLI/github-copilot-cli-2026-07-10-v1-0-70-github-351853788-0192ae35|github-copilot-cli-2026-07-10-v1-0-70-github-351853788-0192ae35]]'
 source_type: github_releases
 theme: apps-integrations
@@ -76,6 +76,8 @@ type: change
 # 9 Apps and Integrations changes in v1.0.70
 
 **GitHub Copilot CLI** · 2026-07-10 · [[Themes/apps-integrations|Apps and Integrations]] · Digest · [Official source](https://github.com/github/copilot-cli/releases/tag/v1.0.70) · from [[Releases/GitHub Copilot CLI/github-copilot-cli-2026-07-10-v1-0-70-github-351853788-0192ae35|1.0.70]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -120,14 +122,14 @@ Source: https://github.com/github/copilot-cli/releases/tag/v1.0.70
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Apps and Integrations
 
-- Earlier: 2026-07-09 · Raycast · [[Changes/Raycast/2026-07-09-applications-app-search-scopes-now-discover-shortcut-files-lnk-so-apps-reference|Applications : App search scopes now discover shortcut files (.lnk), so apps…]]
+- Earlier: 2026-07-09 · OpenHands · [[Changes/OpenHands/2026-07-09-chore-bump-sdk-packages-to-v1-34-0-by-all-hands-bot-in-https-github-com-openhand|chore: bump SDK packages to v1.34.0]]
 - Later: 2026-07-10 · Replit · [[Changes/Replit/2026-07-10-integrations|Integrations]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 356795296f13ea3670c33e7d2771f66d254cf5b168b855c9a1f2222fe74a5be5
+machine_hash: 9074138bc5846ea02e46f9fd3db607fc97ca36f94116b2d4d78dc5a2316b86fc
 product: aider
 product_name: Aider
 record:
@@ -60,6 +60,8 @@ type: change
 # Switch to `tree-sitter-language-pack` for tree sitter support
 
 **Aider** · 2025-03-10 · [[Themes/accessibility-localization|Accessibility and Localization]] · [Official source](https://github.com/Aider-AI/aider/releases/tag/v0.76.0) · from [[Releases/Aider/aider-2025-03-10-v0-76-0-github-204781393-e828f532|Aider v0.76.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,7 +89,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-11-19 · Raycast · [[Changes/Raycast/2020-11-19-improved-searching-for-localized-application-and-preference-names|Improved searching for localized application and preference names]]
+- Earliest classified record in the tracked set (unreviewed): 2020-11-19 · Raycast · [[Changes/Raycast/2020-11-19-improved-searching-for-localized-application-and-preference-names|Improved searching for localized application and preference names]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

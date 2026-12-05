@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: pricing
-machine_hash: 6ac839c7e50ffae0e435fdcdd8fc6c5ffb32dba49e410a929137571bb6418742
+machine_hash: 1ddf44c546f66132d71339768159e951e3b7ce832de8a5ed3f44cc9868b526be
 product: aider
 product_name: Aider
 record:
@@ -49,6 +49,12 @@ record:
     score: 50
     theme: pricing-model
   theme_resolution: manual-semantic-rule-v1
+  theme_review:
+    rationale: The archived excerpt supports this product/theme scope.
+    reviewed_on: '2026-11-10'
+    reviewer: Codex · archived-evidence semantic review
+    source_sha256: 60dc72dd1d64c12d1b65803ac0fafdf72cca8921efbe82346fdb5d4c747b5b1e
+    theme: pricing-model
   title: Updated all OpenAI model names, pricing info
   type: change
 related_changes:
@@ -69,6 +75,8 @@ type: change
 # Updated all OpenAI model names, pricing info
 
 **Aider** · 2024-02-10 · [[Themes/pricing-model|Pricing Model]] · Pricing · [Official source](https://github.com/Aider-AI/aider/releases/tag/v0.24.0) · from [[Releases/Aider/aider-2024-02-10-v0-24-0-github-141383144-b580d44c|v0.24.0]]
+
+Theme classification reviewed: 2026-11-10 · Codex · archived-evidence semantic review. This is not a capability launch-date review.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -94,7 +102,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

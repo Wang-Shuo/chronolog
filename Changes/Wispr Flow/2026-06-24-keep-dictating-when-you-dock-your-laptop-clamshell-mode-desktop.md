@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 200a292437ca00c4404fefa5273696c4230e57ea854765666500adba10df3c7c
+machine_hash: 21cf0991eed0a4d44292726c709e85b15cc90850ca839a5f8102dc84134dbb42
 product: wispr-flow
 product_name: Wispr Flow
 record:
@@ -64,6 +64,8 @@ type: change
 # Keep dictating when you dock your laptop (clamshell mode) (Desktop)
 
 **Wispr Flow** · 2026-06-24 · [[Themes/mobile-desktop|Mobile and Desktop]] · Launch · [Official source](https://wisprflow.ai/whats-new#june-24-2026) · from [[Releases/Wispr Flow/wispr-flow-2026-06-24-2026-06-24-3a83c77f|Wispr Flow updates — 2026-06-24]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -75,7 +77,7 @@ type: change
 <!-- chronolog:begin region="context" -->
 ## Also in this release
 
-- [[Changes/Wispr Flow/2026-06-24-let-flow-pick-the-right-microphone-automatically-desktop|Let Flow pick the right microphone automatically (Desktop)]] · Mobile and Desktop
+- [[Changes/Wispr Flow/2026-06-24-let-flow-pick-the-right-microphone-automatically-desktop|Let Flow pick the right microphone automatically (Desktop)]] · Voice and Audio
 - [[Changes/Wispr Flow/2026-06-24-more-consistent-and-accurate-formatting-all-platforms|More consistent and accurate formatting (All platforms)]] · Model Support
 <!-- chronolog:end -->
 
@@ -89,7 +91,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

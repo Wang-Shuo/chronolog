@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 332fc4073838ced87d10aa0b2430d96d28d735e5c73102f279eca82ee1e5c686
+machine_hash: 6d2b7740c7ca96cfc6302069ed7a688b0bb265d7325107d442d9f13071fcd6a7
 product: gemini
 product_name: Gemini
 record:
@@ -92,6 +92,8 @@ type: change
 # Let skills in Gemini tackle your most repetitive tasks
 
 **Gemini** · 2026-09-30 · [[Themes/voice|Voice and Audio]] · Launch · [Official source](https://gemini.google/us/release-notes/?hl=en) · from [[Releases/Gemini/gemini-2026-09-30-2026-09-30-863545c9|Gemini updates — 2026-09-30]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -118,7 +120,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

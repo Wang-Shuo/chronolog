@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 2a0e82cf80a5e231ee95fde53a33d16675039783ac3b61c7e796eee6547bd66c
+machine_hash: 90b451e3fe3bed1c542b0de540597df54ae4c7599237139b6b44f93072faf413
 product: qoder
 product_name: Qoder
 record:
@@ -70,6 +70,8 @@ type: change
 # Added original and discounted usage multipliers to the model menu
 
 **Qoder** · 2026-08-27 · [[Themes/model-support|Model Support]] · [Official source](https://changelog.qoder.com/app#0.1.1) · from [[Releases/Qoder/qoder-2026-08-27-0-1-1-3497a8d1|Qoder 0.1.1]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -97,7 +99,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

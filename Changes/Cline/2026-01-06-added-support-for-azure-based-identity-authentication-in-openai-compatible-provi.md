@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 63a50d9c218fbfa5fae8fb7f817ccbd21331a0324ef168048b147a86e37ec8e8
+machine_hash: c19fc11cf10553ef17bdbeefc514be45854fa45b5df24da41bc89f75b965936f
 product: cline
 product_name: Cline
 record:
@@ -64,6 +64,8 @@ type: change
 # Added support for Azure based identity authentication in OpenAI Compatible provider…
 
 **Cline** · 2026-01-06 · [[Themes/account-access|Account and Access]] · [Official source](https://github.com/cline/cline/releases/tag/v3.47.0) · from [[Releases/Cline/cline-2026-01-06-v3-47-0-github-274645512-af25fb1a|v3.47.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -92,7 +94,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

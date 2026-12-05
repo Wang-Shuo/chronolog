@@ -7,7 +7,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: b787982c3d714fff1bef84d56add7b14a268dfb314baacf3b5a8b697c1ebdd01
+machine_hash: c965da760c57c2e55bcc37a0ca88d1f10be8f5f59c2e2f3cd88e4c055ac60823
 product: notion
 product_name: Notion
 record:
@@ -55,10 +55,10 @@ type: change
 <!-- chronolog:begin region="context" -->
 ## Also in this release
 
-- [[Changes/Notion/2022-12-15-tabs-in-your-desktop-app|Tabs in your desktop app]] · Mobile and Desktop
+- [[Changes/Notion/2022-12-15-tabs-in-your-desktop-app|Tabs in your desktop app]] · Editor Experience
 - [[Changes/Notion/2022-12-15-easier-edits-for-databases-in-list-view|Easier edits for databases in List view]] · Editor Experience
 - [[Changes/Notion/2022-12-15-dependencies|Dependencies]] · Editor Experience
-- [[Changes/Notion/2022-12-15-always-open-links-in-your-desktop-app|Always open links in your desktop app]] · Mobile and Desktop
+- [[Changes/Notion/2022-12-15-always-open-links-in-your-desktop-app|Always open links in your desktop app]] · Reliability and Performance
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->

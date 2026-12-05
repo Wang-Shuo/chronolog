@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 9eb5b20505d2d61395db50c242c989e2d36796c88a8ecd6c2c198ccc6285cde0
+machine_hash: 431d24b8c677e1547b90ddf4946ae70127af9aa9a49d6cefda56841de3da42cc
 product: microsoft-365-copilot
 product_name: Microsoft 365 Copilot
 record:
@@ -60,6 +60,8 @@ type: change
 # Template-based knowledge ingestion for ServiceNow Knowledge Connector…
 
 **Microsoft 365 Copilot** · 2026-01-13 · [[Themes/apps-integrations|Apps and Integrations]] · Launch · [Official source](https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes#january-13-2026) · from [[Releases/Microsoft 365 Copilot/microsoft-365-copilot-2026-01-13-2026-01-13-8b630154|Microsoft 365 Copilot updates — 2026-01-13]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -77,7 +79,7 @@ type: change
 - [[Changes/Microsoft 365 Copilot/2026-01-13-search-for-meetings-by-organizer-using-copilot-chat-windows-microsoft-365-copilo|Search for meetings by organizer using Copilot Chat Windows (Microsoft 365 Copilot Chat)]] · Editor Experience
 - [[Changes/Microsoft 365 Copilot/2026-01-13-admin-control-to-customize-ai-disclaimers-in-copilot-chat-windows-web-microsoft|Admin control to customize AI disclaimers in Copilot Chat Windows…]] · Enterprise and Administration
 - [[Changes/Microsoft 365 Copilot/2026-01-13-connect-dropbox-for-smarter-copilot-file-access-web-microsoft-365-copilot-extens|Connect Dropbox for smarter Copilot file access…]] · Editor Experience
-- [[Changes/Microsoft 365 Copilot/2026-01-13-access-all-your-copilot-generated-content-in-one-library-android-windows-ios-mac|Access all your Copilot-generated content in one library Android, Windows, iOS…]] · Mobile and Desktop
+- [[Changes/Microsoft 365 Copilot/2026-01-13-access-all-your-copilot-generated-content-in-one-library-android-windows-ios-mac|Access all your Copilot-generated content in one library Android, Windows, iOS…]] · Files and Data
 - [[Changes/Microsoft 365 Copilot/2026-01-13-simplified-servicenow-tickets-setup-with-per-table-acl-rules-web-microsoft-365-c|Simplified ServiceNow tickets setup with per-table ACL rules…]] · Safety and Privacy
 - [[Changes/Microsoft 365 Copilot/2026-01-13-smart-document-management-with-google-drive-integration-web-microsoft-365-copilo|Smart document management with Google Drive integration…]] · Apps and Integrations
 - [[Changes/Microsoft 365 Copilot/2026-01-13-expand-copilot-agents-with-mail-people-and-meeting-insights-windows-web-microsof|Expand Copilot Agents with Mail, People, and Meeting Insights Windows…]] · Agent Mode
@@ -93,7 +95,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: c6b7c9e8672028374fdad1ced233c6e928398cc465a50295b309507f824428b4
+machine_hash: 0cddcc3512c7ffcc18f8fcc75305a773d606127c790208a9e4c8c6db6c7661ab
 product: cline
 product_name: Cline
 record:
@@ -71,6 +71,8 @@ type: change
 # accessibility: screen reader support for slash and context menus
 
 **Cline** · 2025-12-12 · [[Themes/accessibility-localization|Accessibility and Localization]] · [Official source](https://github.com/cline/cline/releases/tag/v3.42.0) · from [[Releases/Cline/cline-2025-12-12-v3-42-0-github-270042562-021fbb79|v3.42.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -96,7 +98,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-11-19 · Raycast · [[Changes/Raycast/2020-11-19-improved-searching-for-localized-application-and-preference-names|Improved searching for localized application and preference names]]
+- Earliest classified record in the tracked set (unreviewed): 2020-11-19 · Raycast · [[Changes/Raycast/2020-11-19-improved-searching-for-localized-application-and-preference-names|Improved searching for localized application and preference names]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

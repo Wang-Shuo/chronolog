@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 39c916e793fda375a445a56dc5fbefccbd4a7847f0f07958dfee196cbd50bf92
+machine_hash: 38a44fddb4c01e0098edcfd153bdd6664ecb9f40e3e8d453313216a1adfe6321
 product: midjourney
 product_name: Midjourney
 record:
@@ -88,6 +88,8 @@ type: change
 # Today we’re gonna start letting everyone test our first V8.2 image edit model!
 
 **Midjourney** · 2026-08-27 · [[Themes/model-support|Model Support]] · [Official source](https://updates.midjourney.com/edit-model-for-v8/) · from [[Releases/Midjourney/midjourney-2026-08-27-https-updates-midjourney-com-edit-model-for-v8-d8d62f6e|Edit Model for V8]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -135,7 +137,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

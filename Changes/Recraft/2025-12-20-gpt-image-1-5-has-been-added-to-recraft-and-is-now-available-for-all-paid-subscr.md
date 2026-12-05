@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 24326ce498e918cb0cdf18d8ccf0d19691d0384984466dd4a569eafb0012c1da
+machine_hash: 29118a4b21b2e5adb9c6da667fbb509cf51c94802a466947a5777dca900be192
 product: recraft
 product_name: Recraft
 record:
@@ -59,6 +59,8 @@ type: change
 # GPT Image 1.5 has been added to Recraft and is now available for all paid subscribers
 
 **Recraft** · 2025-12-20 · [[Themes/image-generation|Image Generation]] · Launch · [Official source](https://feedback.recraft.ai/changelog/new-external-model-gpt-image-15) · from [[Releases/Recraft/recraft-2025-12-20-6946fa11887d66ee0b74a06f-6d5c089c|New external model: GPT Image 1.5]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -83,7 +85,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-06-26 · Descript · [[Changes/Descript/2023-06-26-text-to-image-generation|Text-to-image generation]]
+- Earliest classified record in the tracked set (unreviewed): 2023-06-26 · Descript · [[Changes/Descript/2023-06-26-text-to-image-generation|Text-to-image generation]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

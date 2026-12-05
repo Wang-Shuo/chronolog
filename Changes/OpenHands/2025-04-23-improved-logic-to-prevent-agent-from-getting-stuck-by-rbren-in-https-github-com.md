@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: change
-machine_hash: 86971b3d64051427a886a1bc1406aa2da522ac1650823dfd733c9a8f27d0e219
+machine_hash: c67e264f8ee8f85283e78fe556ab7a5c82ca827a56fd1b5db980b9f0c0be4cc1
 product: openhands
 product_name: OpenHands
 record:
@@ -43,8 +43,9 @@ record:
   title: Improved logic to prevent agent from getting stuck
   type: change
 related_changes:
+- '[[Changes/Replit/2025-04-18-streamlined-agent-progress-ux|Streamlined Agent progress
+  UX]]'
 - '[[Changes/ElevenLabs/2025-04-21-agents-platform-acb364|Agents Platform]]'
-- '[[Changes/Descript/2025-04-22-agent-underlord|Agent Underlord]]'
 - '[[Changes/Dify/2025-04-23-3-agent-mode-changes-in-1-3-0|3 Agent Mode changes in
   1.3.0]]'
 source_release: '[[Releases/OpenHands/openhands-2025-04-23-0-34-0-github-214259369-f2d174a1|openhands-2025-04-23-0-34-0-github-214259369-f2d174a1]]'
@@ -58,6 +59,8 @@ type: change
 # Improved logic to prevent agent from getting stuck
 
 **OpenHands** · 2025-04-23 · [[Themes/agent-mode|Agent Mode]] · [Official source](https://github.com/OpenHands/OpenHands/releases/tag/0.34.0) · from [[Releases/OpenHands/openhands-2025-04-23-0-34-0-github-214259369-f2d174a1|0.34.0 - 2025-04-23]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,7 +89,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

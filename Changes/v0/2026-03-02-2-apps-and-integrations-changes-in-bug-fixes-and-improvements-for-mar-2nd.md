@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 08c20059d33eb3f48f5f86d219608182c48a67b2c40132acf6ca4100f0fc3d01
+machine_hash: 06df65e874a70cc4a4a74e224a2139f7190d20a21c54e6b6464a3d9f61f8d8de
 product: v0
 product_name: v0
 record:
@@ -43,9 +43,10 @@ record:
   title: 2 Apps and Integrations changes in Bug fixes and improvements for Mar 2nd
   type: change
 related_changes:
+- '[[Changes/Codex CLI/2026-03-02-3-apps-and-integrations-changes-in-rust-v0-107-0|3
+  Apps and Integrations changes in rust-v0.107.0]]'
 - '[[Changes/ElevenLabs/2026-03-02-javascript-sdk|JavaScript SDK]]'
 - '[[Changes/ElevenLabs/2026-03-02-python-sdk|Python SDK]]'
-- '[[Changes/ElevenLabs/2026-03-02-sdk-releases|SDK Releases]]'
 source_release: '[[Releases/v0/v0-2026-03-02-2026-03-02-97fa6f5d|v0-2026-03-02-2026-03-02-97fa6f5d]]'
 source_type: v0_changelog
 theme: apps-integrations
@@ -57,6 +58,8 @@ type: change
 # 2 Apps and Integrations changes in Bug fixes and improvements for Mar 2nd
 
 **v0** · 2026-03-02 · [[Themes/apps-integrations|Apps and Integrations]] · Digest · [Official source](https://v0.app/changelog#2026-03-02) · from [[Releases/v0/v0-2026-03-02-2026-03-02-97fa6f5d|Bug fixes and improvements for Mar 2nd]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -79,14 +82,14 @@ Source: https://v0.app/changelog#2026-03-02
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Apps and Integrations
 
-- Earlier: 2026-03-02 · ElevenLabs · [[Changes/ElevenLabs/2026-03-02-sdk-releases|SDK Releases]]
+- Earlier: 2026-03-02 · ElevenLabs · [[Changes/ElevenLabs/2026-03-02-python-sdk|Python SDK]]
 - Later: 2026-03-03 · Cline · [[Changes/Cline/2026-03-03-3-apps-and-integrations-changes-in-v3-69-0|3 Apps and Integrations changes in v3.69.0]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: c24dfa338092a0d06dc77888d9126fa6914d5b621479c96f8c3d056833a3168f
+machine_hash: 356c77687bc6d4ccce9e895ddd08dac6280b9d335d1ace72a2a1d046d3626192
 product: openhands
 product_name: OpenHands
 record:
@@ -42,8 +42,7 @@ record:
   title: Added self-hosted gitlab or enterprise github host settings for local installation
   type: change
 related_changes:
-- "[[Changes/Open WebUI/2025-05-06-custom-azure-tts-api-url-support-added-you-can-now-define-a-custom-azure-text-to|\U0001F310
-  Custom Azure TTS API URL Support Added]]"
+- '[[Changes/Windsurf/2025-05-06-teams-deploys|Teams Deploys]]'
 - '[[Changes/Replit/2025-05-09-teams-and-enterprise|Teams and Enterprise]]'
 - "[[Changes/Open WebUI/2025-05-10-temporary-chat-admin-controls-session-cleanliness-admins-are-now-able-to-properl|\U0001F4AC
   Temporary Chat Admin Controls & Session Cleanliness]]"
@@ -58,6 +57,8 @@ type: change
 # Added self-hosted gitlab or enterprise github host settings for local installation
 
 **OpenHands** · 2025-05-12 · [[Themes/enterprise-admin|Enterprise and Administration]] · [Official source](https://github.com/OpenHands/OpenHands/releases/tag/0.38.0) · from [[Releases/OpenHands/openhands-2025-05-12-0-38-0-github-218087330-c64d64fd|0.38.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,7 +87,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
+- Earliest classified record in the tracked set (unreviewed): 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: cf73760c5a8ef3e095466b497808e18ea584572fa7cb57e658eec0827db7dddd
+machine_hash: 8196769045a7b36ff9aba583aad3428671c6532e0ccab605c2ed92208a85a678
 product: anythingllm
 product_name: AnythingLLM
 record:
@@ -68,6 +68,8 @@ type: change
 # Speech to text hotkey
 
 **AnythingLLM** · 2024-08-08 · [[Themes/voice|Voice and Audio]] · [Official source](https://github.com/Mintplex-Labs/anything-llm/releases/tag/v1.2.0) · from [[Releases/AnythingLLM/anythingllm-2024-08-08-v1-2-0-github-169221082-6f224418|AnythingLLM v1.2.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -94,7 +96,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

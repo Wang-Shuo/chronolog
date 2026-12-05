@@ -2,8 +2,8 @@
 changes_count: 1
 date: '2025-06-26'
 description: 'Manus release Introducing Agent preference on 2025-06-26: 1 tracked
-  change across Reliability and Performance'
-machine_hash: 76a7afc86f1cfc9377184452db6b449772e3a33bd3588a9c1951ca5a368d21e8
+  change across Agent Mode'
+machine_hash: 7200f31ffa61584b215f0547e37d5955844715a2e34b24c12fa873394c69b7f9
 product: manus
 product_name: Manus
 record:
@@ -45,5 +45,5 @@ Tracked 1 card from 1 candidate line.
 
 ## Change Cards
 <!-- chronolog:begin region="cards" -->
-- [[Changes/Manus/2025-06-26-we-now-offer-two-specialized-modes-for-all-manus-paid-subscribers-choose-between|Introducing Agent preference]] · Reliability and Performance · Launch
+- [[Changes/Manus/2025-06-26-we-now-offer-two-specialized-modes-for-all-manus-paid-subscribers-choose-between|Introducing Agent preference]] · Agent Mode · Launch
 <!-- chronolog:end -->

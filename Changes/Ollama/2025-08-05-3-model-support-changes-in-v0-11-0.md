@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 1cdc3e7da316139e076cc32d06761cc65cdbe455f7ed2b1e32d08b36d8ab3316
+machine_hash: df79b2af9196ae0b82ec3deef12f57fbb197670c773d26a2c59ed781589903c8
 product: ollama
 product_name: Ollama
 record:
@@ -49,10 +49,10 @@ record:
   title: 3 Model Support changes in v0.11.0
   type: change
 related_changes:
+- '[[Changes/Cline/2025-08-05-adding-anthropic-opus-4-1-by-arafatkatze-in-https-github-com-cline-cline-pull-53|Adding
+  Anthropic opus 4.1]]'
 - '[[Changes/Codex CLI/2025-08-05-introduces-the-oss-flag-so-codex-cli-can-be-used-with-the-new-open-weight-models|Introduces
   the --oss flag so Codex CLI can be used with the new open-weight models…]]'
-- '[[Changes/Gemini CLI/2025-08-05-20-model-support-changes-in-v0-1-17|20 Model Support
-  changes in v0.1.17]]'
 - '[[Changes/LM Studio/2025-08-05-by-default-filter-staff-picks-to-models-that-can-fit-on-your-device|By
   default, filter Staff Picks to models that can fit on your device]]'
 source_release: '[[Releases/Ollama/ollama-2025-08-05-v0-11-0-github-237715736-1e21e755|ollama-2025-08-05-v0-11-0-github-237715736-1e21e755]]'
@@ -66,6 +66,8 @@ type: change
 # 3 Model Support changes in v0.11.0
 
 **Ollama** · 2025-08-05 · [[Themes/model-support|Model Support]] · Digest · [Official source](https://github.com/ollama/ollama/releases/tag/v0.11.0) · from [[Releases/Ollama/ollama-2025-08-05-v0-11-0-github-237715736-1e21e755|v0.11.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -99,7 +101,7 @@ Source: https://github.com/ollama/ollama/releases/tag/v0.11.0
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 20febc2e04f760fafb9f9d3b8e4528f18da8e5bf05d1922fab574dcb3adfd45b
+machine_hash: cd7b625a9589b342c1866c9c8bd87f24c92540f50dbc9db947ec3e70edc2a107
 product: cursor
 product_name: Cursor
 record:
@@ -48,8 +48,8 @@ record:
   title: 3 Interface Experience changes in 3.4
   type: change
 related_changes:
-- '[[Changes/Raycast/2026-05-12-extensions-improved-affordance-of-tag-picker-component|Extensions
-  : Improved affordance of tag picker component]]'
+- '[[Changes/Raycast/2026-05-12-root-search-simplified-file-browsing-ux-by-automatically-moving-into-file-search|Root
+  Search : Simplified file browsing UX by automatically moving into File Search]]'
 - '[[Changes/Claude Code/2026-05-13-2-interface-experience-changes-in-v2-1-141|2 Interface
   Experience changes in v2.1.141]]'
 - '[[Changes/Cline/2026-05-13-show-a-clear-searching-state-in-the-mention-file-picker|Show
@@ -65,6 +65,8 @@ type: change
 # 3 Interface Experience changes in 3.4
 
 **Cursor** · 2026-05-13 · [[Themes/interface-experience|Interface Experience]] · Digest · [Official source](https://cursor.com/changelog/3-4) · from [[Releases/Cursor/cursor-2026-05-13-3-4-https-cursor-com-changelog-3-4-7fe50a9d|Full-screen Tabs and Compact Chats]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -101,7 +103,7 @@ Source: https://cursor.com/changelog/3-4
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

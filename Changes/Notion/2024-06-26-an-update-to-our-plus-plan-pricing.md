@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: pricing
-machine_hash: b7979b2b46dcb7cb9c998f0b610e7117bbb8b88e5402eeddbad8f2ee1dd9de4b
+machine_hash: b46f1586114c9696a34eda6b0c7637a7e8dd18bb899f965d0dd03bee61092f74
 product: notion
 product_name: Notion
 record:
@@ -88,6 +88,8 @@ type: change
 # An update to our Plus plan pricing
 
 **Notion** · 2024-06-26 · [[Themes/pricing-model|Pricing Model]] · Pricing · [Official source](https://www.notion.com/releases/2024-06-26) · from [[Releases/Notion/notion-2024-06-26-https-www-notion-com-releases-2024-06-26-8fee5f63|Upcoming changes coming to our Plus plan]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -126,7 +128,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

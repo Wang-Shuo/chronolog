@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 9983ece525a0b05d46fdeac045c25a81df41042e9e8406ef28347aa851b1363f
+machine_hash: 37cbc65fd78a3ca7363db36c9405bf4868b6453aa32144c6ab269ce953cace7d
 product: opencode
 product_name: OpenCode
 record:
@@ -57,6 +57,8 @@ type: change
 # Desktop Fix context usage alignment in desktop application
 
 **OpenCode** · 2025-12-29 · [[Themes/context-window|Context Window]] · [Official source](https://opencode.ai/changelog/v1.0.208) · from [[Releases/OpenCode/opencode-2025-12-29-v1-0-208-e49fc323|v1.0.208]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,7 +88,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

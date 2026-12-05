@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: ef05587973bb639f3caf625eedcaff9d9405e501914c458b3042bb1f3213da83
+machine_hash: 06d1c4b6ee118df237cc0ddb87582ecaf90a963b451e461b067c6f3038b10268
 product: lm-studio
 product_name: LM Studio
 record:
@@ -58,6 +58,8 @@ type: change
 # Improved PDF rendering quality for tool requests and responses
 
 **LM Studio** · 2026-01-28 · [[Themes/file-data|Files and Data]] · [Official source](https://lmstudio.ai/changelog/lmstudio/lmstudio-v0.4.0) · from [[Releases/LM Studio/lm-studio-2026-01-28-0-4-0-75d802d3|LM Studio 0.4.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -70,17 +72,17 @@ type: change
 ## Also in this release
 
 - [[Changes/LM Studio/2026-01-28-allow-creating-permission-tokens-without-allowed-mcp-permissions|Allow creating permission tokens without allowed MCP permissions]] · Safety and Privacy
-- [[Changes/LM Studio/2026-01-28-bring-back-context-fullness-indicator-and-current-input-token-counter|Bring back context fullness indicator and current input token counter]] · Context Window
+- [[Changes/LM Studio/2026-01-28-bring-back-context-fullness-indicator-and-current-input-token-counter|Bring back context fullness indicator and current input token counter]] · Interface Experience
 - [[Changes/LM Studio/2026-01-28-4-developer-workflow-changes-in-lm-studio-0-4-0|4 Developer Workflow changes in LM Studio 0.4.0]] · Developer Workflow
 - [[Changes/LM Studio/2026-01-28-updated-style-for-integrations-panel-and-select|Updated style for Integrations panel and select]] · Apps and Integrations
 - [[Changes/LM Studio/2026-01-28-show-release-notes-in-a-dedicated-tab-after-app-updates|Show release notes in a dedicated tab after app updates]] · Editor Experience
 - [[Changes/LM Studio/2026-01-28-2-reliability-and-performance-changes-in-lm-studio-0-4-0|2 Reliability and Performance changes in LM Studio 0.4.0]] · Reliability and Performance
 - [[Changes/LM Studio/2026-01-28-adds-download-copy-and-reveal-in-working-directory-buttons-to-generated-images-i|Adds download, copy, and reveal in working directory buttons to generated images in chat]] · Image Generation
 - [[Changes/LM Studio/2026-01-28-7-interface-experience-changes-in-lm-studio-0-4-0|7 Interface Experience changes in LM Studio 0.4.0]] · Interface Experience
+- [[Changes/LM Studio/2026-01-28-introducing-developer-mode-a-simplification-of-the-previous-developer-power-user|Introducing 🔧 Developer Mode]] · Interface Experience
 - [[Changes/LM Studio/2026-01-28-19-model-support-changes-in-lm-studio-0-4-0|19 Model Support changes in LM Studio 0.4.0]] · Model Support
 - [[Changes/LM Studio/2026-01-28-41-other-changes-in-lm-studio-0-4-0|41 other changes in LM Studio 0.4.0]] · Other changes
 - [[Changes/LM Studio/2026-01-28-introducing-split-view-in-chat-view-two-chats-side-by-side|Introducing Split View in Chat: view two chats side by side]] · Other changes
-- [[Changes/LM Studio/2026-01-28-introducing-developer-mode-a-simplification-of-the-previous-developer-power-user|Introducing 🔧 Developer Mode]] · Other changes
 - [[Changes/LM Studio/2026-01-28-introducing-llmster-the-lm-studio-daemon|Introducing 'llmster': the LM Studio Daemon!]] · Other changes
 <!-- chronolog:end -->
 
@@ -94,7 +96,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-in-document-export-there-s-a-field-where-the-user-can-add-the-number-of-seconds|Timecode offset]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-in-document-export-there-s-a-field-where-the-user-can-add-the-number-of-seconds|Timecode offset]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

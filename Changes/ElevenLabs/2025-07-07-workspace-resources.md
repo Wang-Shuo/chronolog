@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: launch
-machine_hash: d8599a3f140526400ff600bc27e91bdae46e2ab77fe91851ebc9a0b9ff6d7d11
+machine_hash: d651bb4d56e3fed9438a7d36d4f70566cae374b1bd08183e1f30d37702acc9cd
 product: elevenlabs
 product_name: ElevenLabs
 record:
@@ -43,9 +43,10 @@ record:
   title: Workspace Resources
   type: change
 related_changes:
+- '[[Changes/Cursor/2025-07-03-2-agent-mode-changes-in-1-2|2 Agent Mode changes in
+  1.2]]'
 - '[[Changes/Cursor/2025-07-03-background-agent-improvements|Background Agent improvements]]'
 - '[[Changes/Replit/2025-07-04-custom-agent-instructions|Custom Agent Instructions]]'
-- '[[Changes/ElevenLabs/2025-07-07-tool-configuration|Tool Configuration]]'
 source_release: '[[Releases/ElevenLabs/elevenlabs-2025-07-07-2025-07-07-2ce7bb7f|elevenlabs-2025-07-07-2025-07-07-2ce7bb7f]]'
 source_type: elevenlabs_changelog
 theme: agent-mode
@@ -57,6 +58,8 @@ type: change
 # Workspace Resources
 
 **ElevenLabs** · 2025-07-07 · [[Themes/agent-mode|Agent Mode]] · Launch · [Official source](https://elevenlabs.io/docs/changelog/2025/7/7) · from [[Releases/ElevenLabs/elevenlabs-2025-07-07-2025-07-07-2ce7bb7f|ElevenLabs updates — 2025-07-07]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -68,7 +71,6 @@ type: change
 <!-- chronolog:begin region="context" -->
 ## Also in this release
 
-- [[Changes/ElevenLabs/2025-07-07-tool-configuration|Tool Configuration]] · Agent Mode
 - [[Changes/ElevenLabs/2025-07-07-speech-to-text|Speech to Text]] · Voice and Audio
 - [[Changes/ElevenLabs/2025-07-07-conversation-enhancements|Conversation Enhancements]] · Apps and Integrations
 - [[Changes/ElevenLabs/2025-07-07-widget-improvements|Widget Improvements]] · Agent Mode
@@ -77,6 +79,7 @@ type: change
 - [[Changes/ElevenLabs/2025-07-07-agent-transfers|Agent Transfers]] · Agent Mode
 - [[Changes/ElevenLabs/2025-07-07-speech-to-text-f4ffa0|Speech to Text]] · Voice and Audio
 - [[Changes/ElevenLabs/2025-07-07-sdks|SDKs]] · Agent Mode
+- [[Changes/ElevenLabs/2025-07-07-tool-configuration|Tool Configuration]] · Other changes
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
@@ -89,7 +92,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

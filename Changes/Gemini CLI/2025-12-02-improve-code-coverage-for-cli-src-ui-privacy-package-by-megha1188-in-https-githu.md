@@ -1,23 +1,23 @@
 ---
 card_id: gemini-cli-2025-12-02-47487a
 date: '2025-12-02'
-description: 'Gemini CLI · 2025-12-02 · Safety and Privacy: Improve code coverage
+description: 'Gemini CLI · 2025-12-02 · Developer Workflow: Improve code coverage
   for cli/src/ui/privacy package by @megha1188 in…'
 diffusion:
-  first_in_tracked: '[[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke
-    Application Access]]'
+  first_in_tracked: '[[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter
+    Colors]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 1953
+  lag_days: 2639
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
-  theme: safety-privacy
+  theme: developer-workflow
   tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 3e66e3749ff218b3feafdf3f13f8b16311a39129a8e3118567c42a1936b09cf1
+machine_hash: f2fb9408dc3026d2c2b39ce4276b37a58eeb93eac28ac15ec59aa00b34baebcb
 product: gemini-cli
 product_name: Gemini CLI
 record:
@@ -37,21 +37,25 @@ record:
   slug: improve-code-coverage-for-cli-src-ui-privacy-package-by-megha1188-in-https-githu
   source_release: gemini-cli-2025-12-02-v0-19-0-github-266913113-a3199048
   source_type: github_releases
-  theme: safety-privacy
-  theme_matches: []
-  theme_resolution: manual-semantic-rule-v2
+  theme: developer-workflow
+  theme_resolution: evidence-bound-semantic-review-v1
+  theme_review:
+    rationale: Test coverage for an internal package does not change its privacy policy.
+    reviewed_on: '2026-11-10'
+    reviewer: Codex · archived-evidence semantic review
+    source_sha256: e7254dd13d813fdd15a9454dd62515ec1873e81c08baba7c4ddf309555e80a14
+    theme: developer-workflow
   title: Improve code coverage for cli/src/ui/privacy package
   type: change
 related_changes:
-- '[[Changes/Lovable/2025-11-26-private-projects-for-everyone|Private projects for
-  everyone]]'
-- '[[Changes/Cline/2025-11-27-maint-npm-audit-fix-for-glob-package-vulnerability-by-canvrno-in-https-github-co|maint:
-  npm audit fix for glob package vulnerability]]'
-- '[[Changes/Codex CLI/2025-12-02-9-safety-and-privacy-changes-in-rust-v0-64-0|9 Safety
-  and Privacy changes in rust-v0.64.0]]'
+- '[[Changes/Raycast/2025-11-27-confetti|Confetti]]'
+- '[[Changes/Cline/2025-12-02-2-developer-workflow-changes-in-v3-39-0|2 Developer
+  Workflow changes in v3.39.0]]'
+- '[[Changes/Codex CLI/2025-12-02-4-developer-workflow-changes-in-rust-v0-64-0|4 Developer
+  Workflow changes in rust-v0.64.0]]'
 source_release: '[[Releases/Gemini CLI/gemini-cli-2025-12-02-v0-19-0-github-266913113-a3199048|gemini-cli-2025-12-02-v0-19-0-github-266913113-a3199048]]'
 source_type: github_releases
-theme: safety-privacy
+theme: developer-workflow
 title: Improve code coverage for cli/src/ui/privacy package
 type: change
 ---
@@ -59,7 +63,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # Improve code coverage for cli/src/ui/privacy package
 
-**Gemini CLI** · 2025-12-02 · [[Themes/safety-privacy|Safety and Privacy]] · [Official source](https://github.com/google-gemini/gemini-cli/releases/tag/v0.19.0) · from [[Releases/Gemini CLI/gemini-cli-2025-12-02-v0-19-0-github-266913113-a3199048|Release v0.19.0]]
+**Gemini CLI** · 2025-12-02 · [[Themes/developer-workflow|Developer Workflow]] · [Official source](https://github.com/google-gemini/gemini-cli/releases/tag/v0.19.0) · from [[Releases/Gemini CLI/gemini-cli-2025-12-02-v0-19-0-github-266913113-a3199048|Release v0.19.0]]
+
+Theme classification reviewed: 2026-11-10 · Codex · archived-evidence semantic review. This is not a capability launch-date review.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -79,16 +85,16 @@ type: change
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Safety and Privacy
+## Nearby in Developer Workflow
 
-- Earlier: 2025-12-02 · Codex CLI · [[Changes/Codex CLI/2025-12-02-9-safety-and-privacy-changes-in-rust-v0-64-0|9 Safety and Privacy changes in rust-v0.64.0]]
-- Later: 2025-12-02 · Open WebUI · [[Changes/Open WebUI/2025-12-02-2-safety-and-privacy-changes-in-v0-6-41|2 Safety and Privacy changes in v0.6.41]]
+- Earlier: 2025-12-02 · Codex CLI · [[Changes/Codex CLI/2025-12-02-4-developer-workflow-changes-in-rust-v0-64-0|4 Developer Workflow changes in rust-v0.64.0]]
+- Later: 2025-12-02 · Open WebUI · [[Changes/Open WebUI/2025-12-02-13-developer-workflow-changes-in-v0-6-41|13 Developer Workflow changes in v0.6.41]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
+- Earliest classified record in the tracked set (unreviewed): 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

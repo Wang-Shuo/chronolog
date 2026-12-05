@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 4ad863743944afe81c4b3d6f7cb31db53cd61446770bea26024324c2bb4704f4
+machine_hash: 1191afaf8c880d5379fa00ca5fe227580140e6e63a887bc89157dc3d4ae1b7c3
 product: descript
 product_name: Descript
 record:
@@ -56,11 +56,11 @@ record:
   title: New View Options in Drive View
   type: change
 related_changes:
-- '[[Changes/Dify/2023-09-19-mermaid-front-end-rendering-by-charli117-in-https-github-com-langgenius-dify-pul|Mermaid
-  front end rendering]]'
 - '[[Changes/Raycast/2023-09-21-sonoma-ready|Sonoma ready]]'
 - '[[Changes/Raycast/2023-09-21-dynamic-placeholders-automatically-set-the-selection-in-the-right-place-when-ins|Dynamic
   Placeholders : Automatically set the selection in the right place…]]'
+- '[[Changes/Raycast/2023-09-21-root-search-support-searching-apps-by-english-names-when-using-a-non-english-lan|Root
+  Search: Support searching apps by English names when using a non-English language]]'
 source_release: '[[Releases/Descript/descript-2023-10-02-651af1e2879b48093bb6f63c-fca4417e|descript-2023-10-02-651af1e2879b48093bb6f63c-fca4417e]]'
 source_type: canny_changelog
 theme: interface-experience
@@ -72,6 +72,8 @@ type: change
 # New View Options in Drive View
 
 **Descript** · 2023-10-02 · [[Themes/interface-experience|Interface Experience]] · Launch · [Official source](https://feedback.descript.com/changelog/release-version-74) · from [[Releases/Descript/descript-2023-10-02-651af1e2879b48093bb6f63c-fca4417e|Release Version 74]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -91,14 +93,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Interface Experience
 
-- Earlier: 2023-09-21 · Raycast · [[Changes/Raycast/2023-09-21-dynamic-placeholders-automatically-set-the-selection-in-the-right-place-when-ins|Dynamic Placeholders : Automatically set the selection in the right place…]]
+- Earlier: 2023-09-21 · Raycast · [[Changes/Raycast/2023-09-21-root-search-support-searching-apps-by-english-names-when-using-a-non-english-lan|Root Search: Support searching apps by English names when using a non-English language]]
 - Later: 2023-10-16 · Descript · [[Changes/Descript/2023-10-16-docked-panels-are-now-remembered|Docked panels are now remembered]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

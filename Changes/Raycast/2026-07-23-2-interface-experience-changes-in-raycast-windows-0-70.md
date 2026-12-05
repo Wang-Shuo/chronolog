@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: c89eb4706868020a89348d655dcc0b42033725005e04d16693b2bfe3a1d1b5da
+machine_hash: 928ae9e56d6b69466caafe8abdb0f2ddd655a0f18ad8bb889c234c890529bd1f
 product: raycast
 product_name: Raycast
 record:
@@ -44,8 +44,8 @@ record:
   title: 2 Interface Experience changes in Raycast windows 0.70
   type: change
 related_changes:
-- '[[Changes/v0/2026-07-21-2-interface-experience-changes-in-slash-commands-the-shopify|2
-  Interface Experience changes in Slash commands, the Shopify…]]'
+- '[[Changes/v0/2026-07-21-typed-prompts-survive-clarifying-questions-permission-approvals-and-queued-submi|Typed
+  prompts survive clarifying questions, permission approvals, and queued…]]'
 - '[[Changes/GitHub Copilot CLI/2026-07-23-add-model-plan-or-model-plan-to-pick-a-model-used-while-in-plan-mode-pass-a-mode|Add
   /model plan (or /model --plan) to pick a model used while in plan mode]]'
 - '[[Changes/Raycast/2026-07-23-2-interface-experience-changes-in-raycast-macos-0-70|2
@@ -61,6 +61,8 @@ type: change
 # 2 Interface Experience changes in Raycast windows 0.70
 
 **Raycast** · 2026-07-23 · [[Themes/interface-experience|Interface Experience]] · Digest · [Official source](https://www.raycast.com/changelog/windows/0-70) · from [[Releases/Raycast/raycast-2026-07-23-windows-0-70-a1c03cc9|Raycast windows 0.70]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -93,7 +95,7 @@ Source: https://www.raycast.com/changelog/windows/0-70
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

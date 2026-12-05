@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 08dbe3aa9524d75234c6ad6c93cd304fb05eabf431e15c849d2bce1eb079c96f
+machine_hash: f1578c149ba877a5513223cdbfa32be5a32c12439072ef254d7cced85cc6d990
 product: ollama
 product_name: Ollama
 record:
@@ -56,7 +56,8 @@ record:
     source
   type: change
 related_changes:
-- '[[Changes/ElevenLabs/2025-10-14-sdk-releases|SDK Releases]]'
+- '[[Changes/GitHub Copilot CLI/2025-10-13-3-apps-and-integrations-changes-in-v0-0-340|3
+  Apps and Integrations changes in v0.0.340]]'
 - '[[Changes/Runway/2025-10-14-apps-are-an-ever-growing-collection-of-use-case-specific-workflows-that-make-it|Apps]]'
 - '[[Changes/Gemini CLI/2025-10-15-3-apps-and-integrations-changes-in-v0-9-0|3 Apps
   and Integrations changes in v0.9.0]]'
@@ -72,6 +73,8 @@ type: change
 # Experimental support for Vulkan is now available when you build locally from source
 
 **Ollama** · 2025-10-15 · [[Themes/apps-integrations|Apps and Integrations]] · Launch · [Official source](https://github.com/ollama/ollama/releases/tag/v0.12.6) · from [[Releases/Ollama/ollama-2025-10-15-v0-12-6-github-254837655-c69558b6|v0.12.6]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -97,7 +100,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

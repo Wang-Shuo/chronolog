@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 8be5f7b84fdc2cc7650e48c85dc95c02f5484b41266915d24946156e7bf46bc9
+machine_hash: ab1642e2c2608713dfc9d79b4a76b62263eb98bd51c683c87b533249aad33355
 product: notion
 product_name: Notion
 record:
@@ -66,6 +66,8 @@ type: change
 # Embed content from 2,000 apps like Mixpanel and Twitch
 
 **Notion** · 2023-03-23 · [[Themes/apps-integrations|Apps and Integrations]] · Launch · [Official source](https://www.notion.com/releases/2023-03-23) · from [[Releases/Notion/notion-2023-03-23-https-www-notion-com-releases-2023-03-23-2385aca7|Notion 2.22: Buttons to automate manual tasks]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -93,7 +95,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -1,24 +1,24 @@
 ---
 card_id: claude-code-2026-09-19-0ddc26
 date: '2026-09-19'
-description: 'Claude Code · 2026-09-19 · Pricing Model: Changed auto mode for Claude
+description: 'Claude Code · 2026-09-19 · Agent Mode: Changed auto mode for Claude
   API and Enterprise users, and on Bedrock, Vertex, Foundry and gateways, to default
-  to…'
+  to the…'
 diffusion:
-  first_in_tracked: '[[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer
-    Invoices]]'
+  first_in_tracked: '[[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents,
+    new docs]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 2992
+  lag_days: 1171
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
-  theme: pricing-model
+  theme: agent-mode
   tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
-kind: pricing
-machine_hash: 1e708d88811c09d8787e9ff46b67ef6c6ba67deb6ff232b210d0cca6909b599a
+kind: change
+machine_hash: a266608233ddebb0629f7a801defdd500dc544c3345634d20c6c9294d19e48ba
 product: claude-code
 product_name: Claude Code
 record:
@@ -39,35 +39,26 @@ record:
     source_release: https://github.com/anthropics/claude-code/releases/tag/v2.1.278
   extractor_version: fallback-v5
   impact: incremental
-  kind: pricing
+  kind: change
   product: claude-code
   product_name: Claude Code
   slug: changed-auto-mode-for-claude-api-and-enterprise-users-and-on-bedrock-vertex-foun
   source_release: claude-code-2026-09-19-v2-1-278-github-391877760-2958ad0a
   source_type: github_releases
-  theme: pricing-model
-  theme_matches:
-  - matched_terms:
-    - auto mode
-    score: 60
-    theme: agent-mode
-  - matched_terms:
-    - billing
-    score: 50
-    theme: pricing-model
-  theme_resolution: manual-semantic-rule-v1
+  theme: agent-mode
+  theme_resolution: semantic-boundary-review-v1
   title: Changed auto mode for Claude API and Enterprise users, and on Bedrock, Vertex…
   type: change
 related_changes:
-- '[[Changes/Descript/2026-09-17-checkout-speaks-your-currency|Checkout speaks your
-  currency]]'
-- '[[Changes/Claude Code/2026-09-18-vscode-added-the-session-s-cost-and-token-usage-to-the-account-usage-dialog-and|VSCode
-  Added the session''s cost and token usage to the Account & usage dialog…]]'
-- '[[Changes/Lovable/2026-09-18-use-firecrawl-without-a-firecrawl-account|Use Firecrawl
-  without a Firecrawl account]]'
+- '[[Changes/Google Antigravity/2026-09-18-3-agent-mode-changes-in-hub-v2-15-0-custom-agent-controls|3
+  Agent Mode changes in HUB v2.15.0 — Custom agent controls…]]'
+- '[[Changes/Qoder/2026-09-18-response-annotations-enable-this-feature-in-settings-experimental-features-to-se|Response
+  annotations: Enable this feature in Settings-Experimental Features…]]'
+- '[[Changes/Replit/2026-09-18-connect-custom-apis-to-agent|Connect custom APIs to
+  Agent]]'
 source_release: '[[Releases/Claude Code/claude-code-2026-09-19-v2-1-278-github-391877760-2958ad0a|claude-code-2026-09-19-v2-1-278-github-391877760-2958ad0a]]'
 source_type: github_releases
-theme: pricing-model
+theme: agent-mode
 title: Changed auto mode for Claude API and Enterprise users, and on Bedrock, Vertex…
 type: change
 ---
@@ -75,7 +66,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # Changed auto mode for Claude API and Enterprise users, and on Bedrock, Vertex…
 
-**Claude Code** · 2026-09-19 · [[Themes/pricing-model|Pricing Model]] · Pricing · [Official source](https://github.com/anthropics/claude-code/releases/tag/v2.1.278) · from [[Releases/Claude Code/claude-code-2026-09-19-v2-1-278-github-391877760-2958ad0a|v2.1.278]]
+**Claude Code** · 2026-09-19 · [[Themes/agent-mode|Agent Mode]] · [Official source](https://github.com/anthropics/claude-code/releases/tag/v2.1.278) · from [[Releases/Claude Code/claude-code-2026-09-19-v2-1-278-github-391877760-2958ad0a|v2.1.278]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -91,16 +84,16 @@ type: change
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Pricing Model
+## Nearby in Agent Mode
 
-- Earlier: 2026-09-18 · Lovable · [[Changes/Lovable/2026-09-18-use-firecrawl-without-a-firecrawl-account|Use Firecrawl without a Firecrawl account]]
-- Later: 2026-09-19 · OpenClaw · [[Changes/OpenClaw/2026-09-19-6-pricing-model-changes-in-v2026-9-5|6 Pricing Model changes in v2026.9.5]]
+- Earlier: 2026-09-18 · Replit · [[Changes/Replit/2026-09-18-connect-custom-apis-to-agent|Connect custom APIs to Agent]]
+- Later: 2026-09-19 · Kimi Code · [[Changes/Kimi Code/2026-09-19-the-agent-no-longer-assumes-the-current-working-directory-is-the-project-root|The agent no longer assumes the current working directory is the project root]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

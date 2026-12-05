@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: df76bfeec8eab33db66943fa1c708b4173fab8ae6228811d3cad19eb17d1eeab
+machine_hash: bcb62eca80240e3ce65653ebc62f8bc9c82e2f6c2e689829bb3ea1adcb197120
 product: elevenlabs
 product_name: ElevenLabs
 record:
@@ -83,6 +83,8 @@ type: change
 # JavaScript SDK
 
 **ElevenLabs** · 2026-08-10 · [[Themes/voice|Voice and Audio]] · Launch · [Official source](https://elevenlabs.io/docs/changelog/2026/8/10) · from [[Releases/ElevenLabs/elevenlabs-2026-08-10-2026-08-10-3c63678b|ElevenLabs updates — 2026-08-10]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -99,11 +101,10 @@ type: change
 ## Also in this release
 
 - [[Changes/ElevenLabs/2026-08-10-python-sdk|Python SDK]] · Voice and Audio
-- [[Changes/ElevenLabs/2026-08-10-sdk-releases|SDK Releases]] · Apps and Integrations
 - [[Changes/ElevenLabs/2026-08-10-dubbing-v2-api|Dubbing v2 API]] · Voice and Audio
-- [[Changes/ElevenLabs/2026-08-10-android-sdk|Android SDK]] · Mobile and Desktop
+- [[Changes/ElevenLabs/2026-08-10-android-sdk|Android SDK]] · Voice and Audio
 - [[Changes/ElevenLabs/2026-08-10-voices|Voices]] · Voice and Audio
-- [[Changes/ElevenLabs/2026-08-10-mcp-server|MCP Server]] · Apps and Integrations
+- [[Changes/ElevenLabs/2026-08-10-mcp-server|MCP Server]] · Other changes
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
@@ -116,7 +117,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

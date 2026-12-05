@@ -1,24 +1,24 @@
 ---
 card_id: chatgpt-2026-07-29-10393b
 date: '2026-07-29'
-description: 'ChatGPT · 2026-07-29 · Apps and Integrations: We’re beginning to roll
-  out Sign in with ChatGPT across select plugins and partner sites, starting with
-  Airtable…'
+description: 'ChatGPT · 2026-07-29 · Account and Access: We’re beginning to roll out
+  Sign in with ChatGPT across select plugins and partner sites, starting with Airtable…'
 diffusion:
-  first_in_tracked: '[[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If
-    you have a recording with each speaker with a different microphone, or saved…]]'
+  first_in_tracked: "[[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign
+    into Notion with your Apple ID \U0001F5DD️ The perfect combination of speedy and
+    secure]]"
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 2784
+  lag_days: 2192
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
-  theme: apps-integrations
+  theme: account-access
   tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 367ca6a8bafcba0a9862c00cdb113fb006e12535ec3b8bd86f70ed118ee32f09
+machine_hash: 0ef4939ed217d49c915151738f117b19f5aa6bbafbb6bfd0354a702d8240cff0
 product: chatgpt
 product_name: ChatGPT
 record:
@@ -55,29 +55,20 @@ record:
   slug: we-re-beginning-to-roll-out-sign-in-with-chatgpt-across-select-plugins-and-partn
   source_release: chatgpt-2026-07-29-sign-in-with-chatgpt-d166182a
   source_type: chatgpt_changelog
-  theme: apps-integrations
-  theme_matches:
-  - matched_terms:
-    - plugin
-    - plugins
-    score: 100
-    theme: apps-integrations
-  - matched_terms:
-    - sign in
-    score: 60
-    theme: account-access
+  theme: account-access
+  theme_resolution: semantic-boundary-review-v1
   title: Sign in with ChatGPT
   type: change
 related_changes:
-- '[[Changes/Lovable/2026-07-28-connect-pipedrive-in-one-click|Connect Pipedrive in
-  one click]]'
-- '[[Changes/OpenCode/2026-07-28-2-apps-and-integrations-changes-in-v1-18-8|2 Apps
-  and Integrations changes in v1.18.8]]'
-- '[[Changes/OpenCode/2026-07-28-core-restored-compatibility-with-legacy-mcp-sdk-clients|Core
-  Restored compatibility with legacy MCP SDK clients]]'
+- '[[Changes/Google Antigravity/2026-07-28-improved-authentication-error-messages-to-show-the-specific-failure-reason|Improved
+  authentication error messages to show the specific failure reason]]'
+- '[[Changes/OpenCode/2026-07-28-improved-compatibility-with-newer-mcp-servers-and-oauth-flows|Improved
+  compatibility with newer MCP servers and OAuth flows]]'
+- '[[Changes/OpenCode/2026-07-28-core-honors-configured-mcp-oauth-callback-ports-in-mcp-debug|Core
+  Honors configured MCP OAuth callback ports in mcp debug]]'
 source_release: '[[Releases/ChatGPT/chatgpt-2026-07-29-sign-in-with-chatgpt-d166182a|chatgpt-2026-07-29-sign-in-with-chatgpt-d166182a]]'
 source_type: chatgpt_changelog
-theme: apps-integrations
+theme: account-access
 title: Sign in with ChatGPT
 type: change
 ---
@@ -85,7 +76,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # Sign in with ChatGPT
 
-**ChatGPT** · 2026-07-29 · [[Themes/apps-integrations|Apps and Integrations]] · [Official source](https://help.openai.com/en/articles/6825453-chatgpt-release-notes#sign-in-with-chatgpt) · from [[Releases/ChatGPT/chatgpt-2026-07-29-sign-in-with-chatgpt-d166182a|Sign in with ChatGPT]]
+**ChatGPT** · 2026-07-29 · [[Themes/account-access|Account and Access]] · [Official source](https://help.openai.com/en/articles/6825453-chatgpt-release-notes#sign-in-with-chatgpt) · from [[Releases/ChatGPT/chatgpt-2026-07-29-sign-in-with-chatgpt-d166182a|Sign in with ChatGPT]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -99,16 +92,16 @@ type: change
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Apps and Integrations
+## Nearby in Account and Access
 
-- Earlier: 2026-07-28 · OpenCode · [[Changes/OpenCode/2026-07-28-core-restored-compatibility-with-legacy-mcp-sdk-clients|Core Restored compatibility with legacy MCP SDK clients]]
-- Later: 2026-07-29 · Codex CLI · [[Changes/Codex CLI/2026-07-29-47-apps-and-integrations-changes-in-rust-v0-146-0|47 Apps and Integrations changes in rust-v0.146.0]]
+- Earlier: 2026-07-28 · OpenCode · [[Changes/OpenCode/2026-07-28-core-honors-configured-mcp-oauth-callback-ports-in-mcp-debug|Core Honors configured MCP OAuth callback ports in mcp debug]]
+- Later: 2026-07-29 · ChatGPT · [[Changes/ChatGPT/2026-07-29-research-rarely-happens-alone-chatgpt-for-academic-researchers-gives-faculty-and|ChatGPT for Academic Researchers]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

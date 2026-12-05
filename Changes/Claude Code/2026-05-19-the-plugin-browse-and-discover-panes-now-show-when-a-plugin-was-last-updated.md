@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 2c434f68efe72fe9b3fe0e5f48e9dcca7cebd18221a715ca9a34ac028dd885cf
+machine_hash: dfc2c15e4fba0c7a11b817ec268ab991852cb63233e81452204f6adf7dcecf4e
 product: claude-code
 product_name: Claude Code
 record:
@@ -52,8 +52,8 @@ record:
   title: The `/plugin` browse and discover panes now show when a plugin was last updated
   type: change
 related_changes:
-- '[[Changes/Raycast/2026-05-12-root-search-simplified-file-browsing-ux-by-automatically-moving-into-file-search|Root
-  Search : Simplified file browsing UX by automatically moving into File Search]]'
+- '[[Changes/Raycast/2026-05-12-2-search-and-browsing-changes-in-raycast-windows-0-58|2
+  Search and Browsing changes in Raycast windows 0.58]]'
 - '[[Changes/Suno/2026-05-13-browse-your-library|Browse your library]]'
 - '[[Changes/Krea/2026-05-14-a-new-gallery-feed|A new gallery feed]]'
 source_release: '[[Releases/Claude Code/claude-code-2026-05-19-v2-1-144-github-324524751-1469637a|claude-code-2026-05-19-v2-1-144-github-324524751-1469637a]]'
@@ -67,6 +67,8 @@ type: change
 # The `/plugin` browse and discover panes now show when a plugin was last updated
 
 **Claude Code** · 2026-05-19 · [[Themes/search-browsing|Search and Browsing]] · [Official source](https://github.com/anthropics/claude-code/releases/tag/v2.1.144) · from [[Releases/Claude Code/claude-code-2026-05-19-v2-1-144-github-324524751-1469637a|v2.1.144]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -101,7 +103,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-05-28 · Descript · [[Changes/Descript/2020-05-28-added-ability-to-batch-delete-ignore-search-results|Added ability to batch delete/ignore search results]]
+- Earliest classified record in the tracked set (unreviewed): 2020-05-28 · Descript · [[Changes/Descript/2020-05-28-added-ability-to-batch-delete-ignore-search-results|Added ability to batch delete/ignore search results]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

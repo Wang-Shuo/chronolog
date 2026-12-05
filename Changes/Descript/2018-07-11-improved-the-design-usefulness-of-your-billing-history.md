@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: pricing
-machine_hash: 5ee624e179dfb7a50143d60c9412e0df5e2bf598e1fbe933376c2df91713a3b4
+machine_hash: a450d2d89907034acb4579ff26713605c2961b16bffbfaf275ff7e6742f80cb1
 product: descript
 product_name: Descript
 record:
@@ -51,6 +51,8 @@ type: change
 # Nicer Invoices
 
 **Descript** · 2018-07-11 · [[Themes/pricing-model|Pricing Model]] · Pricing · [Official source](https://feedback.descript.com/changelog/nicer-invoices) · from [[Releases/Descript/descript-2018-07-11-5d2804f09e586c7465ceed65-56c252f3|Nicer Invoices]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -72,7 +74,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry among the 45 tracked products.
+- Earliest classified record among the 45 tracked products (unreviewed; not a capability launch date).
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

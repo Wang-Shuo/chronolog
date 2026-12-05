@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: pricing
-machine_hash: e44f4cf195efd86fc13602afab569aafe1ec5d3b496f4cb081b53c143780a26c
+machine_hash: d8910f2bd935046c9abd52a8e3e46ab021928449e21e1eb9ecf905d3c37a699c
 product: elevenlabs
 product_name: ElevenLabs
 record:
@@ -57,6 +57,8 @@ type: change
 # Workspaces
 
 **ElevenLabs** · 2025-11-27 · [[Themes/pricing-model|Pricing Model]] · Pricing · [Official source](https://elevenlabs.io/docs/changelog/2025/11/27) · from [[Releases/ElevenLabs/elevenlabs-2025-11-27-2025-11-27-698fd842|ElevenLabs updates — 2025-11-27]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -93,7 +95,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

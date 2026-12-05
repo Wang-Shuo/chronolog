@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: change
-machine_hash: 3edf13e8b9536ab553a2075e7021e1181b5d49d0fc210a999b9e29dd1704499b
+machine_hash: 85ad32c4cc075b2b9f547a4d802e6c760331ec1004dd0c2ae5335b0b6dd880a1
 product: opencode
 product_name: OpenCode
 record:
@@ -60,6 +60,8 @@ type: change
 # Core Added skill discovery and file-based agent loading
 
 **OpenCode** · 2026-06-05 · [[Themes/agent-mode|Agent Mode]] · [Official source](https://opencode.ai/changelog/v1.16.0) · from [[Releases/OpenCode/opencode-2026-06-05-v1-16-0-b08173b2|v1.16.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -91,7 +93,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

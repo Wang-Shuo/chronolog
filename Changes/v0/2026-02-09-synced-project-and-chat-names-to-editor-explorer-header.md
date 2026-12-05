@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: d38970ee81ed25e9f3e7eaa4803112dbfc7e33f91b4da42d57651901ef62613d
+machine_hash: 9332dcbeb0dc3f83b5501929aa6e00e127707227e1060f67bd0383cedf008e52
 product: v0
 product_name: v0
 record:
@@ -57,6 +57,8 @@ type: change
 # Synced project and chat names to editor explorer header
 
 **v0** · 2026-02-09 · [[Themes/editor-experience|Editor Experience]] · [Official source](https://v0.app/changelog#2026-02-09) · from [[Releases/v0/v0-2026-02-09-2026-02-09-4b81b7a2|Bug fixes and improvements for Feb 9th]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -82,7 +84,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

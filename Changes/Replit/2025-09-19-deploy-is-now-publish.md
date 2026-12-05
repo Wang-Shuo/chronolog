@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 2efdafd89089d9e33670d36c40ab7b4744445fe3a0c8023c8bfcd0b54f93ae8f
+machine_hash: 5740ed263db23541551c1e94547759565f5a36d2afa9d2020a58df75982e029a
 product: replit
 product_name: Replit
 record:
@@ -47,8 +47,8 @@ record:
   title: '''Deploy'' is now ''Publish'''
   type: change
 related_changes:
-- '[[Changes/Granola/2025-09-17-now-there-s-an-easier-way-to-stay-in-the-loop-with-your-team-s-conversations-whe|Shared
-  with me: a new way to keep up-to-date with important conversations]]'
+- '[[Changes/Gamma/2025-09-16-gamma-for-teams-effortlessly-on-brand|Gamma for teams:
+  Effortlessly on-brand]]'
 - "[[Changes/Open WebUI/2025-09-17-channel-message-input-now-supports-direct-paste-functionality-for-images-and-fil|\U0001F4CE
   Channel message input now supports direct paste functionality for images and files…]]"
 - '[[Changes/Replit/2025-09-19-email-copying-from-members-page|Email copying from
@@ -64,6 +64,8 @@ type: change
 # 'Deploy' is now 'Publish'
 
 **Replit** · 2025-09-19 · [[Themes/collaboration|Collaboration]] · Launch · [Official source](https://docs.replit.com/updates/2025/09/19/changelog) · from [[Releases/Replit/replit-2025-09-19-2025-09-19-b0d6c042|Replit updates — 2025-09-19]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -95,7 +97,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
+- Earliest classified record in the tracked set (unreviewed): 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

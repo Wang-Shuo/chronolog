@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: bf1ab2ac6bc05f433810fc2eeed28504987338db14139a27789c632068855195
+machine_hash: f24d82b40ad581387375f7d40ec378d98ead2ac0e0b39eba26453618d6f03a10
 product: raycast
 product_name: Raycast
 record:
@@ -65,6 +65,8 @@ type: change
 # GitHub Repository Search
 
 **Raycast** · 2020-11-19 · [[Themes/developer-workflow|Developer Workflow]] · Launch · [Official source](https://www.raycast.com/changelog/macos-v1/1-2-0) · from [[Releases/Raycast/raycast-2020-11-19-macos-v1-1-2-0-98d3e3c5|Raycast macos-v1 1.2.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -78,7 +80,7 @@ type: change
 
 - [[Changes/Raycast/2020-11-19-improved-searching-for-localized-application-and-preference-names|Improved searching for localized application and preference names]] · Accessibility and Localization
 - [[Changes/Raycast/2020-11-19-we-now-prevent-the-app-from-silently-being-terminated-by-macos-under-certain-con|We now prevent the app from silently being terminated by macOS under certain conditions]] · Mobile and Desktop
-- [[Changes/Raycast/2020-11-19-feature-previews|Feature Previews]] · Editor Experience
+- [[Changes/Raycast/2020-11-19-feature-previews|Feature Previews]] · Interface Experience
 - [[Changes/Raycast/2020-11-19-2-other-changes-in-raycast-macos-v1-1-2-0|2 other changes in Raycast macos-v1 1.2.0]] · Other changes
 <!-- chronolog:end -->
 
@@ -92,7 +94,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
+- Earliest classified record in the tracked set (unreviewed): 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 3d8a9812c79c2cb9438a502af36fb711b4e3cb2eefd662af718d7b47ec338cc6
+machine_hash: acface858b2695a9e42adb6a1720d2b42309146082f5f265c8a4324843274e9c
 product: cursor
 product_name: Cursor
 record:
@@ -56,6 +56,8 @@ type: change
 # Cmd-K will no longer output backticks if you do @file
 
 **Cursor** · 2023-09-05 · [[Themes/editor-experience|Editor Experience]] · [Official source](https://cursor.com/changelog/0-9-4) · from [[Releases/Cursor/cursor-2023-09-05-0-9-4-https-cursor-com-changelog-0-9-4-58bfb2f3|Hotfix Cmd-K unexpectedly outputting backticks]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -78,7 +80,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

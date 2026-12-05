@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: a57c36dce2fd6198cfb9956aca634fc37881b19260337f4343f466ebf68009cf
+machine_hash: 0cf29753b565d08e1caa49103ce15bc3ad10c24223e25224a4faab217ea06ebe
 product: ollama
 product_name: Ollama
 record:
@@ -69,6 +69,8 @@ type: change
 # `/api/show` will now include model capabilities such as `vision`
 
 **Ollama** · 2025-04-02 · [[Themes/model-support|Model Support]] · [Official source](https://github.com/ollama/ollama/releases/tag/v0.6.4) · from [[Releases/Ollama/ollama-2025-04-02-v0-6-4-github-209962628-976dbcea|v0.6.4]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -93,7 +95,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

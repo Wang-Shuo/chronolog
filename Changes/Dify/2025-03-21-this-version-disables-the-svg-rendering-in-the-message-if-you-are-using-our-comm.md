@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 40b1921e09aed8eac2d5ebc765aa7d7d13f4547809ab8bd224215d8b80b52170
+machine_hash: f4591eabb8bdc599f0945db67efedc45f53fa9807699fd6cab8b9d8123ed1097
 product: dify
 product_name: Dify
 record:
@@ -64,6 +64,8 @@ type: change
 # > This version disables the SVG rendering in the message
 
 **Dify** · 2025-03-21 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://github.com/langgenius/dify/releases/tag/1.1.2) · from [[Releases/Dify/dify-2025-03-21-1-1-2-github-207382802-6a01a92e|v1.1.2]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -91,7 +93,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

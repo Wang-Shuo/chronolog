@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: pricing
-machine_hash: 12c34dc5478e19d903b9a9c9efd4cdadc29685ca5f347b29203e6ecc9977fc6d
+machine_hash: 348634db62572feaa47a9a957c71805a293ed94d9f64f68f3c3b70224177effd
 product: v0
 product_name: v0
 record:
@@ -60,6 +60,8 @@ type: change
 # Updated the Usage page to show all token cost types in tooltips
 
 **v0** · 2026-03-09 · [[Themes/pricing-model|Pricing Model]] · Pricing · [Official source](https://v0.app/changelog#2026-03-09) · from [[Releases/v0/v0-2026-03-09-2026-03-09-ae721d55|Bug fixes and improvements for Mar 9th]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -85,7 +87,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

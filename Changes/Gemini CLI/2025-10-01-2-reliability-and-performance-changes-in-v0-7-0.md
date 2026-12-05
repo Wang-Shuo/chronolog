@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: bd4daf690f704e4a025cb4a2d0ab3a2e614e8b14884b225e9542353fbe398f1d
+machine_hash: 62b858344e01a55ecc2d009eaacc4377839c7b84d5ba0a3746401bc8694303c4
 product: gemini-cli
 product_name: Gemini CLI
 record:
@@ -42,12 +42,12 @@ record:
   title: 2 Reliability and Performance changes in v0.7.0
   type: change
 related_changes:
+- '[[Changes/Cursor/2025-09-29-8-reliability-and-performance-changes-in-1-7|8 Reliability
+  and Performance changes in 1.7]]'
 - '[[Changes/Dify/2025-09-29-3-reliability-and-performance-changes-in-1-9-1|3 Reliability
   and Performance changes in 1.9.1]]'
 - '[[Changes/Windsurf/2025-09-29-devin-features-in-windsurf-stability-improvements-and-a-brand-new-ui|Devin
   features in Windsurf, stability improvements, and a brand new UI]]'
-- '[[Changes/Z.ai API/2025-09-30-we-ve-launched-glm-4-6-the-flagship-coding-model-showcasing-enhanced-performance|We’ve
-  launched GLM-4.6, the flagship coding model, showcasing enhanced performance…]]'
 source_release: '[[Releases/Gemini CLI/gemini-cli-2025-10-01-v0-7-0-github-251548156-78585420|gemini-cli-2025-10-01-v0-7-0-github-251548156-78585420]]'
 source_type: github_releases
 theme: reliability-performance
@@ -59,6 +59,8 @@ type: change
 # 2 Reliability and Performance changes in v0.7.0
 
 **Gemini CLI** · 2025-10-01 · [[Themes/reliability-performance|Reliability and Performance]] · Digest · [Official source](https://github.com/google-gemini/gemini-cli/releases/tag/v0.7.0) · from [[Releases/Gemini CLI/gemini-cli-2025-10-01-v0-7-0-github-251548156-78585420|Release v0.7.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,14 +89,14 @@ Source: https://github.com/google-gemini/gemini-cli/releases/tag/v0.7.0
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Reliability and Performance
 
-- Earlier: 2025-09-30 · Z.ai API · [[Changes/Z.ai API/2025-09-30-we-ve-launched-glm-4-6-the-flagship-coding-model-showcasing-enhanced-performance|We’ve launched GLM-4.6, the flagship coding model, showcasing enhanced performance…]]
+- Earlier: 2025-09-29 · Windsurf · [[Changes/Windsurf/2025-09-29-devin-features-in-windsurf-stability-improvements-and-a-brand-new-ui|Devin features in Windsurf, stability improvements, and a brand new UI]]
 - Later: 2025-10-03 · Devin · [[Changes/Devin/2025-10-03-ongoing-stability-improvements-and-bug-fixes|Ongoing stability improvements and bug fixes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

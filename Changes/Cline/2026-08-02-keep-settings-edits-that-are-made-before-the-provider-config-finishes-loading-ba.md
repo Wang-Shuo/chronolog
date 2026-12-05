@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: f42d571de8c3d45701a94fd55fb914f020a8e9afd76b7285e9734f6eb4f9b17e
+machine_hash: e143c40c249513d754fd5debafbaed081f9f3465183c8bc9501ef73348d747af
 product: cline
 product_name: Cline
 record:
@@ -61,6 +61,8 @@ type: change
 # Keep settings edits that are made before the provider config finishes loading
 
 **Cline** · 2026-08-02 · [[Themes/editor-experience|Editor Experience]] · [Official source](https://github.com/cline/cline/releases/tag/v4.1.3) · from [[Releases/Cline/cline-2026-08-02-v4-1-3-github-363709138-84b1555e|v4.1.3]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -88,7 +90,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

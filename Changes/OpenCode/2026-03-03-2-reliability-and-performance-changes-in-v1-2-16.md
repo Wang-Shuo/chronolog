@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 3748511825a5005d4cd8761e5c5daf874d1d62461f4a6db426d10c120c5d3942
+machine_hash: 7b5fd0615f9068a4b8f32d3ef71206ab68226c41a3b43829b905b6c75f1c0145
 product: opencode
 product_name: OpenCode
 record:
@@ -42,10 +42,10 @@ record:
   title: 2 Reliability and Performance changes in v1.2.16
   type: change
 related_changes:
-- "[[Changes/Open WebUI/2026-03-02-chatcontrols-memory-leak-the-chatcontrols-panel-no-longer-leaks-event-listeners|\U0001F9E0
-  ChatControls memory leak. The ChatControls panel no longer leaks event…]]"
 - "[[Changes/Open WebUI/2026-03-02-general-improvements-various-improvements-were-implemented-across-the-applicatio|\U0001F504
   General improvements. Various improvements were implemented across…]]"
+- '[[Changes/Cline/2026-03-03-add-user-agent-header-to-requests-sent-to-the-cline-backend|Add
+  User-Agent header to requests sent to the Cline backend]]'
 - '[[Changes/Cursor/2026-03-03-modals-load-faster|Modals load faster]]'
 source_release: '[[Releases/OpenCode/opencode-2026-03-03-v1-2-16-182a5a26|opencode-2026-03-03-v1-2-16-182a5a26]]'
 source_type: opencode_changelog
@@ -58,6 +58,8 @@ type: change
 # 2 Reliability and Performance changes in v1.2.16
 
 **OpenCode** · 2026-03-03 · [[Themes/reliability-performance|Reliability and Performance]] · Digest · [Official source](https://opencode.ai/changelog/v1.2.16) · from [[Releases/OpenCode/opencode-2026-03-03-v1-2-16-182a5a26|v1.2.16]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -96,7 +98,7 @@ Source: https://opencode.ai/changelog/v1.2.16
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

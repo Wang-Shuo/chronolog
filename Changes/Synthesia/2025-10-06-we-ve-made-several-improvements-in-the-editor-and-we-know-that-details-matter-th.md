@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: bbec8bc38cbbebefa82e18545c87850f7baff74cb55128dd4e890aeca909e178
+machine_hash: 2f38fb1a4eb396b75e569fd6dfbfedcd398449b64f062cd52e54fbd1c977064f
 product: synthesia
 product_name: Synthesia
 record:
@@ -58,6 +58,8 @@ type: change
 # 8 nice improvements and fixes in the Editor
 
 **Synthesia** · 2025-10-06 · [[Themes/editor-experience|Editor Experience]] · [Official source](https://www.synthesia.io/updates/8-nice-improvements-and-fixes-in-the-editor) · from [[Releases/Synthesia/synthesia-2025-10-06-https-www-synthesia-io-updates-8-nice-improvements-and-fixes-in-3f5cddf8|8 nice improvements and fixes in the Editor]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -80,7 +82,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

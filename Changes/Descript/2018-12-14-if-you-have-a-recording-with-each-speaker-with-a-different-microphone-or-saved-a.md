@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 1faba3cd3b959ccabae52b99c04339cef2e6d2f254c3c51c0a95e775c5ca6954
+machine_hash: d9a5d5b2c2e8b433f5582c8865d17b4a1a8b800635549bd844fd57c70c22bdaf
 product: descript
 product_name: Descript
 record:
@@ -59,6 +59,8 @@ type: change
 # If you have a recording with each speaker with a different microphone, or saved…
 
 **Descript** · 2018-12-14 · [[Themes/apps-integrations|Apps and Integrations]] · [Official source](https://feedback.descript.com/changelog/multitrack-transcription-w-automatic-speaker-labels) · from [[Releases/Descript/descript-2018-12-14-5d2802d910d495516607236f-f9a8211c|Multitrack Transcription w/ Automatic Speaker Labels]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -82,7 +84,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry among the 45 tracked products.
+- Earliest classified record among the 45 tracked products (unreviewed; not a capability launch date).
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

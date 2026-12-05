@@ -7,7 +7,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 9efb15ae3d191cc5c978b466dd42f1004cb9c4d24231510bd80e724ea083bc12
+machine_hash: c930946317b402897c2fd6acd39250b259e0b92ba8d8f35ce484291eaa6681fc
 product: superwhisper
 product_name: Superwhisper
 record:
@@ -55,7 +55,7 @@ type: change
 <!-- chronolog:begin region="context" -->
 ## Also in this release
 
-- [[Changes/Superwhisper/2026-04-15-tweaks-to-model-library-filtering-interface|Tweaks to model library filtering interface]] · Model Support
+- [[Changes/Superwhisper/2026-04-15-tweaks-to-model-library-filtering-interface|Tweaks to model library filtering interface]] · Interface Experience
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->

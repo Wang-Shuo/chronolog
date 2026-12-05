@@ -1,23 +1,23 @@
 ---
 card_id: windsurf-2026-09-24-2bb39a
 date: '2026-09-24'
-description: 'Windsurf · 2026-09-24 · Mobile and Desktop: Devin Desktop no longer
+description: 'Windsurf · 2026-09-24 · Apps and Integrations: Devin Desktop no longer
   crashes at startup on Apple Macs using M6 chips'
 diffusion:
-  first_in_tracked: '[[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command
-    + R to insert a speaker label (ctrl + R on Windows)]]'
+  first_in_tracked: '[[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If
+    you have a recording with each speaker with a different microphone, or saved…]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 2874
+  lag_days: 2841
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
-  theme: mobile-desktop
+  theme: apps-integrations
   tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 9a33123d07336c2b8a8f990e6d74a677768c4fd445d024850902557a98c88d28
+machine_hash: dfe39c099759cf30497acbb006db232dad7925f57bcf872994521ed06a3690d9
 product: windsurf
 product_name: Windsurf
 record:
@@ -44,19 +44,20 @@ record:
   slug: devin-desktop
   source_release: windsurf-2026-09-24-v3-10-35-b81729e4
   source_type: windsurf_changelog
-  theme: mobile-desktop
+  theme: apps-integrations
+  theme_resolution: semantic-boundary-review-v1
   title: Devin Desktop
   type: change
 related_changes:
-- '[[Changes/OpenClaw/2026-09-23-16-mobile-and-desktop-changes-in-v2026-9-6|16 Mobile
-  and Desktop changes in v2026.9.6]]'
-- '[[Changes/OpenHands/2026-09-23-feat-desktop-universal-macos-dmg-with-per-arch-bundled-runtimes-by-harsh-batheja|feat(desktop):
-  universal macOS DMG with per-arch bundled runtimes]]'
-- '[[Changes/Claude Code/2026-09-24-improved-the-error-shown-on-windows-when-a-session-can-t-be-resumed-because-its|Improved
-  the error shown on Windows when a session can''t be resumed because…]]'
+- '[[Changes/Qoder/2026-09-23-mcp-configuration-added-a-custom-timeout-setting-so-you-can-adjust-the-wait-time|MCP
+  configuration: Added a custom timeout setting so you can adjust the wait…]]'
+- '[[Changes/Runway/2026-09-23-runway-mcp-is-now-available-on-cursor-s-marketplace-making-it-easy-to-bring-runw|Runway
+  MCP on Cursor]]'
+- '[[Changes/Claude Code/2026-09-24-8-apps-and-integrations-changes-in-v2-1-282|8
+  Apps and Integrations changes in v2.1.282]]'
 source_release: '[[Releases/Windsurf/windsurf-2026-09-24-v3-10-35-b81729e4|windsurf-2026-09-24-v3-10-35-b81729e4]]'
 source_type: windsurf_changelog
-theme: mobile-desktop
+theme: apps-integrations
 title: Devin Desktop
 type: change
 ---
@@ -64,7 +65,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # Devin Desktop
 
-**Windsurf** · 2026-09-24 · [[Themes/mobile-desktop|Mobile and Desktop]] · Launch · [Official source](https://docs.devin.ai/desktop/changelog#v3-10-35) · from [[Releases/Windsurf/windsurf-2026-09-24-v3-10-35-b81729e4|v3.10.35]]
+**Windsurf** · 2026-09-24 · [[Themes/apps-integrations|Apps and Integrations]] · Launch · [Official source](https://docs.devin.ai/desktop/changelog#v3-10-35) · from [[Releases/Windsurf/windsurf-2026-09-24-v3-10-35-b81729e4|v3.10.35]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -82,16 +85,16 @@ type: change
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Mobile and Desktop
+## Nearby in Apps and Integrations
 
-- Earlier: 2026-09-24 · Claude Code · [[Changes/Claude Code/2026-09-24-improved-the-error-shown-on-windows-when-a-session-can-t-be-resumed-because-its|Improved the error shown on Windows when a session can't be resumed because…]]
-- Later: 2026-09-28 · Codex CLI · [[Changes/Codex CLI/2026-09-28-3-mobile-and-desktop-changes-in-rust-v0-158-0|3 Mobile and Desktop changes in rust-v0.158.0]]
+- Earlier: 2026-09-24 · Claude Code · [[Changes/Claude Code/2026-09-24-8-apps-and-integrations-changes-in-v2-1-282|8 Apps and Integrations changes in v2.1.282]]
+- Later: 2026-09-25 · Claude · [[Changes/Claude/2026-09-25-build-plugins-for-claude|Build plugins for Claude]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

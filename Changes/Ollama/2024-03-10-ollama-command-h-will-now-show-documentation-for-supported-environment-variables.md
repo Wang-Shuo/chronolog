@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 00ca16ecda636ea74a5893acf96c1fc9105b6276029cd9dd0649f7e02d6233f2
+machine_hash: d97b729b40222e62017bb9b8b5d92697f38d2b4aac63c442775965c147832acc
 product: ollama
 product_name: Ollama
 record:
@@ -62,6 +62,8 @@ type: change
 # `ollama <command> -h` will now show documentation for supported environment variables
 
 **Ollama** · 2024-03-10 · [[Themes/developer-workflow|Developer Workflow]] · [Official source](https://github.com/ollama/ollama/releases/tag/v0.1.29) · from [[Releases/Ollama/ollama-2024-03-10-v0-1-29-github-145649608-bc5ebf86|v0.1.29]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -88,7 +90,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
+- Earliest classified record in the tracked set (unreviewed): 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

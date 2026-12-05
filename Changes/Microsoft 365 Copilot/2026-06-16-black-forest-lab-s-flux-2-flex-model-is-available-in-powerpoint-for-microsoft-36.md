@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 5db4080521ae806a3aaed00bb72f0462b0133e06aeb10d61240c8a571de99399
+machine_hash: 574571e12981ba9152be7e08c0ea57ef9eaa15f50dcc1573dcd72e553be99061
 product: microsoft-365-copilot
 product_name: Microsoft 365 Copilot
 record:
@@ -78,6 +78,8 @@ type: change
 # Black Forest Lab's FLUX.2 Flex model is available in PowerPoint for Microsoft 365…
 
 **Microsoft 365 Copilot** · 2026-06-16 · [[Themes/image-generation|Image Generation]] · Launch · [Official source](https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes#june-16-2026) · from [[Releases/Microsoft 365 Copilot/microsoft-365-copilot-2026-06-16-2026-06-16-4dd14eb5|Microsoft 365 Copilot updates — 2026-06-16]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -107,7 +109,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-06-26 · Descript · [[Changes/Descript/2023-06-26-text-to-image-generation|Text-to-image generation]]
+- Earliest classified record in the tracked set (unreviewed): 2023-06-26 · Descript · [[Changes/Descript/2023-06-26-text-to-image-generation|Text-to-image generation]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

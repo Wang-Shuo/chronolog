@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: e781de91a560623e51066bc5fe1c41670ef04b6a018caf66a08ee6858f36489a
+machine_hash: dd099528cb6104b267edaa315feae508ba70c3fe0693e19976b34c6da7b58635
 product: descript
 product_name: Descript
 record:
@@ -60,6 +60,8 @@ type: change
 # Word Gap Removal (Shorten Silence)
 
 **Descript** · 2020-06-16 · [[Themes/voice|Voice and Audio]] · [Official source](https://feedback.descript.com/changelog/word-gap-removal-shorten-silence) · from [[Releases/Descript/descript-2020-06-16-5ee93f7b94e4354dd64e4be7-9277a6ef|Word Gap Removal (Shorten Silence)]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -82,7 +84,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

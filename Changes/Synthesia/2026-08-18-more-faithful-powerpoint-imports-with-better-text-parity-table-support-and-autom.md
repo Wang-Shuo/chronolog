@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 28babc966691f1cad1c333c24813125fb074e6d1d2dbafd318b28c460fb8ce42
+machine_hash: a1a52d62393faec8d7e998bb060454252e13d7ebee9f9a2c5e1591fc672115f3
 product: synthesia
 product_name: Synthesia
 record:
@@ -62,6 +62,8 @@ type: change
 # Import PowerPoint improvements
 
 **Synthesia** · 2026-08-18 · [[Themes/presentation-creation|Presentation Creation]] · [Official source](https://www.synthesia.io/updates/import-powerpoint-improvements) · from [[Releases/Synthesia/synthesia-2026-08-18-https-www-synthesia-io-updates-import-powerpoint-improvements-7d98bc94|Import PowerPoint improvements]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -84,7 +86,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2021-07-09 · Synthesia · [[Changes/Synthesia/2021-07-09-you-can-now-import-powerpoint-presentations-and-turn-them-into-engaging-videos|Import PowerPoint presentations]]
+- Earliest classified record in the tracked set (unreviewed): 2021-07-09 · Synthesia · [[Changes/Synthesia/2021-07-09-you-can-now-import-powerpoint-presentations-and-turn-them-into-engaging-videos|Import PowerPoint presentations]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

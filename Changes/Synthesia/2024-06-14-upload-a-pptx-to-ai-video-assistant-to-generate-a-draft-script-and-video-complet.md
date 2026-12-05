@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: c4a53ba4e35beed983a963bb3fee2b20fcb0a4a33635a466d52b5f5b9b2a5550
+machine_hash: bc4fc3c7d6b1cf4cf211ea2cef36f9847fa8e4b2a9a2c3c78981bc997262e8ca
 product: synthesia
 product_name: Synthesia
 record:
@@ -44,6 +44,12 @@ record:
   theme: video-generation
   theme_matches: []
   theme_resolution: manual-semantic-rule-v2
+  theme_review:
+    rationale: The archived excerpt supports this product/theme scope.
+    reviewed_on: '2026-11-10'
+    reviewer: Codex · archived-evidence semantic review
+    source_sha256: d19da42b7abb40e4a004b99a1cec493e926eb3bc12d85daafe2bf4f877cf9b6d
+    theme: video-generation
   title: Create videos from PowerPoint with AI Video Assistant
   type: change
 related_changes:
@@ -64,6 +70,8 @@ type: change
 # Create videos from PowerPoint with AI Video Assistant
 
 **Synthesia** · 2024-06-14 · [[Themes/video-generation|Video Generation]] · [Official source](https://www.synthesia.io/updates/create-videos-from-powerpoint-with-ai-video-assistant) · from [[Releases/Synthesia/synthesia-2024-06-14-https-www-synthesia-io-updates-create-videos-from-powerpoint-wit-54530cfe|Create videos from PowerPoint with AI Video Assistant]]
+
+Theme classification reviewed: 2026-11-10 · Codex · archived-evidence semantic review. This is not a capability launch-date review.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,7 +94,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-10-21 · Descript · [[Changes/Descript/2020-10-21-descript-now-supports-additional-video-editing-features-to-help-you-create-profe|Descript now supports additional video editing features to help you create…]]
+- Earliest classified record in the tracked set (unreviewed): 2020-10-21 · Descript · [[Changes/Descript/2020-10-21-descript-now-supports-additional-video-editing-features-to-help-you-create-profe|Descript now supports additional video editing features to help you create…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

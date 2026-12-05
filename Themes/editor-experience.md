@@ -3,7 +3,7 @@ created: '2018-11-11'
 date: '2026-11-06'
 description: Cross-product timeline of Editor Experience changes in Aider, AnythingLLM,
   ChatGPT, Claude Code, Cline, Codex CLI, Cursor, Descript, Devin, Dify, ElevenLabs…
-machine_hash: 8dd7445007466f855bc99fe5106104f4ef25222597223c2f9e61a17c62cc22cb
+machine_hash: d49d752fc630cee9e5903c6457c2979699eb013e8b2d1121222222c4dfee77cf
 modified: '2026-11-06'
 products_involved:
 - Aider
@@ -57,7 +57,9 @@ title: Editor Experience
 <!-- chronolog:begin region="header" -->
 # Editor Experience
 
-1,276 tracked changes across Aider, AnythingLLM, ChatGPT, Claude Code, Cline, Codex CLI, Cursor, Descript, Devin, Dify, ElevenLabs, Gamma, Gemini, Gemini CLI, GitHub Copilot CLI, Google Antigravity, HeyGen, Kimi Code, Krea, LM Studio, Lovable, Microsoft 365 Copilot, Midjourney, Notion, Ollama, Open WebUI, OpenClaw, OpenCode, OpenHands, Qoder, Raycast, Recraft, Replit, Runway, Suno, Superwhisper, Synthesia, Windsurf and v0 · 2018-11-11 → 2026-11-06 · OpenClaw averages 18.4 cards per release, Microsoft 365 Copilot 11.2, ElevenLabs 8.1, Codex CLI 8.0, Open WebUI 7.6, Gemini CLI 7.5, Devin 7.5, AnythingLLM 7.3, Dify 7.2, Claude Code 7.0, GitHub Copilot CLI 6.3, OpenCode 6.0, HeyGen 5.3, Raycast 5.2, Google Antigravity 5.0, Replit 4.9, Kimi Code 4.5, Qoder 4.2, Cursor 4.0, Lovable 3.9, OpenHands 3.8, Aider 3.7, Notion 3.6, LM Studio 3.3, Cline 3.0, Krea 3.0, Ollama 3.0, Descript 2.9, v0 2.9, Midjourney 2.7, Windsurf 2.6, Suno 2.1, Superwhisper 2.1, Recraft 1.8, Gamma 1.8, ChatGPT 1.7, Gemini 1.5, Runway 1.0, Synthesia 1.0
+1,258 tracked changes across Aider, AnythingLLM, ChatGPT, Claude Code, Cline, Codex CLI, Cursor, Descript, Devin, Dify, ElevenLabs, Gamma, Gemini, Gemini CLI, GitHub Copilot CLI, Google Antigravity, HeyGen, Kimi Code, Krea, LM Studio, Lovable, Microsoft 365 Copilot, Midjourney, Notion, Ollama, Open WebUI, OpenClaw, OpenCode, OpenHands, Qoder, Raycast, Recraft, Replit, Runway, Suno, Superwhisper, Synthesia, Windsurf and v0 · 2018-11-11 → 2026-11-06 · OpenClaw averages 18.4 cards per release, Microsoft 365 Copilot 11.2, Codex CLI 8.0, Open WebUI 7.6, Gemini CLI 7.5, ElevenLabs 7.5, Devin 7.5, AnythingLLM 7.2, Dify 7.1, Claude Code 7.0, GitHub Copilot CLI 6.3, OpenCode 6.0, Raycast 5.2, HeyGen 5.2, Google Antigravity 5.0, Replit 4.7, Kimi Code 4.5, Qoder 4.1, Cursor 4.0, Lovable 3.9, OpenHands 3.8, Aider 3.7, Notion 3.6, LM Studio 3.3, Krea 3.0, Cline 3.0, Descript 2.9, Ollama 2.9, v0 2.9, Midjourney 2.7, Windsurf 2.6, Suno 2.1, Superwhisper 2.1, Recraft 1.8, Gamma 1.7, ChatGPT 1.7, Gemini 1.5, Runway 1.0, Synthesia 1.0
+
+Theme classification: **11 reviewed** · **1,247 unreviewed candidates**. Classification review does not establish first availability or equivalent capabilities.
 <!-- chronolog:end -->
 
 ## Research summary
@@ -67,23 +69,54 @@ Explore the dated evidence below.
 
 ## Key moments
 <!-- chronolog:begin region="moments" -->
-Selected automatically from launches and standalone announcements.
+No capability evidence has been verified for this theme. Use the timeline to inspect unreviewed archive records.
 
-| Quarter | Aider | AnythingLLM | ChatGPT | Claude Code | Cline | Codex CLI | Cursor | Descript | Devin | Dify | ElevenLabs | Gamma | Gemini | Gemini CLI | GitHub Copilot CLI | Google Antigravity | HeyGen | Kimi Code | Krea | LM Studio | Lovable | Microsoft 365 Copilot | Midjourney | Notion | Ollama | Open WebUI | OpenClaw | OpenCode | OpenHands | Qoder | Raycast | Recraft | Replit | Runway | Suno | Superwhisper | Synthesia | Windsurf | v0 |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| **First in archive** | <time datetime="2023-06-25">2023-06-25</time> [[Changes/Aider/2023-06-25-2-editor-experience-changes-in-v0-7-0\|2 Editor Experience changes in v0.7.0]] | <time datetime="2024-07-26">2024-07-26</time> [[Changes/AnythingLLM/2024-07-26-4-editor-experience-changes-in-v1-0-0\|4 Editor Experience changes in v1.0.0]] | <time datetime="2025-12-17">2025-12-17</time> [[Changes/ChatGPT/2025-12-17-edit-and-review-tasks-in-pulse-anytime-after-you-create-them-please-note-that-pu\|Edit and review tasks in Pulse anytime after you create them]] | <time datetime="2025-12-19">2025-12-19</time> [[Changes/Claude Code/2025-12-19-vscode-added-tab-icon-badges-showing-pending-permissions-blue-and-unread-complet\|VSCode Added tab icon badges showing pending permissions (blue) and unread…]] | <time datetime="2024-07-28">2024-07-28</time> [[Changes/Cline/2024-07-28-updated-view-id-for-tab-panels-for-better-internal-caching\|Updated view ID for tab panels for better internal caching]] | <time datetime="2025-07-09">2025-07-09</time> [[Changes/Codex CLI/2025-07-09-add-a-completion-subcommand-to-the-cli-in-https-github-com-openai-codex-pull-149\|Add a completion subcommand to the CLI…]] | <time datetime="2023-03-14">2023-03-14</time> [[Changes/Cursor/2023-03-14-3-editor-experience-changes-in-0-0-37\|3 Editor Experience changes in 0.0.37]] | <time datetime="2018-11-11">2018-11-11</time> [[Changes/Descript/2018-11-11-tab-to-play-pause\|TAB to play/pause]] | <time datetime="2024-05-29">2024-05-29</time> [[Changes/Devin/2024-05-29-view-code-updates\|View Code Updates]] | <time datetime="2023-06-21">2023-06-21</time> [[Changes/Dify/2023-06-21-dataset-supports-multi-file-uploads\|📁 dataset supports multi-file uploads]] | <time datetime="2025-01-27">2025-01-27</time> [[Changes/ElevenLabs/2025-01-27-api\|API]] | <time datetime="2024-02-14">2024-02-14</time> [[Changes/Gamma/2024-02-14-contributor-block-edit-the-contributors-displayed-by-simply-toggling-on-off-indi\|Contributor Block]] | <time datetime="2024-11-19">2024-11-19</time> [[Changes/Gemini/2024-11-19-priority-access-with-gemini-advanced-ask-gemini-to-remember-the-things-you-care\|Priority access with Gemini Advanced]] | <time datetime="2025-07-01">2025-07-01</time> [[Changes/Gemini CLI/2025-07-01-2-editor-experience-changes-in-v0-1-8\|2 Editor Experience changes in v0.1.8]] | <time datetime="2025-09-26">2025-09-26</time> [[Changes/GitHub Copilot CLI/2025-09-26-2-editor-experience-changes-in-v0-0-328\|2 Editor Experience changes in v0.0.328]] | <time datetime="2025-12-17">2025-12-17</time> [[Changes/Google Antigravity/2025-12-17-performance-improvements-for-agent-manager-and-for-long-conversations-in-editor\|Performance improvements for Agent Manager and for long conversations in editor windows]] | <time datetime="2025-11-30">2025-11-30</time> [[Changes/HeyGen/2025-11-30-media-tab-removal\|Media Tab removal]] | <time datetime="2026-05-26">2026-05-26</time> [[Changes/Kimi Code/2026-05-26-avoid-overly-small-local-completion-caps-that-can-truncate-reasoning-before-summ\|Avoid overly small local completion caps that can truncate reasoning before…]] | <time datetime="2026-05-13">2026-05-13</time> [[Changes/Krea/2026-05-13-recipients-can-generate-using-your-moodboard-but-not-edit-it\|Recipients can generate using your moodboard, but not edit it]] | <time datetime="2025-01-20">2025-01-20</time> [[Changes/LM Studio/2025-01-20-new-hardware-tab-in-mission-control-open-with-cmd-ctrl-shift-h\|New: Hardware tab in Mission Control]] | <time datetime="2025-01-06">2025-01-06</time> [[Changes/Lovable/2025-01-06-edit-with-lovable-badge-enabled-for-all-users\|“Edit with Lovable” Badge enabled for all users]] | <time datetime="2026-01-13">2026-01-13</time> [[Changes/Microsoft 365 Copilot/2026-01-13-search-for-meetings-by-organizer-using-copilot-chat-windows-microsoft-365-copilo\|Search for meetings by organizer using Copilot Chat Windows (Microsoft 365 Copilot Chat)]] | <time datetime="2024-05-24">2024-05-24</time> [[Changes/Midjourney/2024-05-24-how-does-it-work\|How does it work?]] | <time datetime="2020-04-07">2020-04-07</time> [[Changes/Notion/2020-04-07-2-editor-experience-changes-in-better-ipad-app\|2 Editor Experience changes in Better iPad app]] | <time datetime="2025-11-12">2025-11-12</time> [[Changes/Ollama/2025-11-12-autocomplete\|Autocomplete]] | <time datetime="2024-03-10">2024-03-10</time> [[Changes/Open WebUI/2024-03-10-misalignment-issue-corrected-misalignment-of-edit-and-delete-icons-when-chat-tit\|🔧 Misalignment Issue]] | <time datetime="2026-06-30">2026-06-30</time> [[Changes/OpenClaw/2026-06-30-7-editor-experience-changes-in-v2026-6-11\|7 Editor Experience changes in v2026.6.11]] | <time datetime="2025-12-30">2025-12-30</time> [[Changes/OpenCode/2025-12-30-core-upgrade-opentui-to-v0-1-67-fixing-split-diff-alignment-and-markdown-jitter\|Core Upgrade OpenTUI to v0.1.67, fixing split diff alignment and markdown jitter]] | <time datetime="2024-06-29">2024-06-29</time> [[Changes/OpenHands/2024-06-29-3-editor-experience-changes-in-0-7-0\|3 Editor Experience changes in 0.7.0]] | <time datetime="2026-10-22">2026-10-22</time> [[Changes/Qoder/2026-10-22-incremental-conversation-import-detect-source-updates-to-previously-imported-tas\|Incremental conversation import]] | <time datetime="2020-11-11">2020-11-11</time> [[Changes/Raycast/2020-11-11-preferences-we-ve-added-a-new-shiny-about-tab\|Preferences: We’ve added a new shiny About tab]] | <time datetime="2025-08-20">2025-08-20</time> [[Changes/Recraft/2025-08-20-edit-and-variate\|Edit and variate]] | <time datetime="2024-12-13">2024-12-13</time> [[Changes/Replit/2024-12-13-assistant-features\|Assistant Features]] | <time datetime="2026-08-07">2026-08-07</time> [[Changes/Runway/2026-08-07-leave-feedback-directly-on-an-image-or-video-with-the-new-comments-tab-pin-comme\|Comments on Assets]] | <time datetime="2024-04-12">2024-04-12</time> [[Changes/Suno/2024-04-12-2-click-edit-profile\|2️⃣ Click Edit Profile]] | <time datetime="2023-12-26">2023-12-26</time> [[Changes/Superwhisper/2023-12-26-enabled-cmd-v-paste-shortcut-into-prompt-editor\|Enabled cmd + v paste shortcut into prompt editor]] | <time datetime="2022-12-14">2022-12-14</time> [[Changes/Synthesia/2022-12-14-the-rich-text-editor-is-now-available-for-all-accounts-simplifies-adding-pauses\|Rich Text Editor]] | <time datetime="2025-04-02">2025-04-02</time> [[Changes/Windsurf/2025-04-02-improvements-to-windsurf-tab\|Improvements to Windsurf Tab]] | <time datetime="2025-10-21">2025-10-21</time> [[Changes/v0/2025-10-21-you-can-now-preview-markdown-and-svgs-inside-v0-s-editor\|Markdown and SVG Preview]] |
-| 2026 Q4 | · | · | · | · | · | · | · | <time datetime="2026-11-06">2026-11-06</time> [[Changes/Descript/2026-11-06-teach-underlord-your-workflow\|Teach Underlord your workflow]] | <time datetime="2026-11-02">2026-11-02</time> [[Changes/Devin/2026-11-02-findings-improvements\|Findings Improvements]]<br><time datetime="2026-10-30">2026-10-30</time> [[Changes/Devin/2026-10-30-rendered-previews-for-markdown-and-patch-files-from-devin-s-machine\|Rendered Previews for Markdown and Patch Files from Devin's Machine]] | · | · | · | · | · | · | <time datetime="2026-10-26">2026-10-26</time> [[Changes/Google Antigravity/2026-10-26-markdown-previews-and-overview-sections-in-new-side-panel-tabs\|Markdown previews and overview sections in new side panel tabs]] | <time datetime="2026-10-13">2026-10-13</time> [[Changes/HeyGen/2026-10-13-chapters-in-the-submit-step\|Chapters in the Submit step]] | · | <time datetime="2026-10-24">2026-10-24</time> [[Changes/Krea/2026-10-24-bounding-boxes-and-regional-edits-work-with-krea-3-ultra\|Bounding boxes and regional edits work with Krea 3 Ultra]] | · | <time datetime="2026-11-02">2026-11-02</time> [[Changes/Lovable/2026-11-02-project-monitoring-catches-errors-in-your-visitors-browsers\|Project monitoring catches errors in your visitors' browsers]]<br><time datetime="2026-10-29">2026-10-29</time> [[Changes/Lovable/2026-10-29-save-files-to-favorites\|Save files to Favorites]] | <time datetime="2026-11-04">2026-11-04</time> [[Changes/Microsoft 365 Copilot/2026-11-04-authoritative-content-management-for-microsoft-365-copilot-search-web-microsoft\|Authoritative content management for Microsoft 365 Copilot Search…]]<br><time datetime="2026-10-27">2026-10-27</time> [[Changes/Microsoft 365 Copilot/2026-10-27-web-link-as-a-reference-in-copilot-notebooks-web-microsoft-365-copilot-app\|Web Link as a Reference in Copilot Notebooks Web (Microsoft 365 Copilot app)]] | <time datetime="2026-10-08">2026-10-08</time> [[Changes/Midjourney/2026-10-08-thinking-mode\|THINKING MODE]] | · | · | · | · | <time datetime="2026-10-29">2026-10-29</time> [[Changes/OpenCode/2026-10-29-unified-quotes-and-annotations\|Unified Quotes and Annotations]] | · | · | · | · | · | · | · | · | · | · | · |
-| 2026 Q3 | · | · | <time datetime="2026-09-28">2026-09-28</time> [[Changes/ChatGPT/2026-09-28-you-can-now-select-a-chart-metric-or-record-in-the-health-tab-to-get-personalize\|Explore your health data with personalized summaries]] | · | · | · | <time datetime="2026-08-27">2026-08-27</time> [[Changes/Cursor/2026-08-27-once-the-agent-s-build-is-to-your-liking-click-the-create-repo-button-to-save-yo\|Turn it into a real repo, whenever you want]] | · | · | · | <time datetime="2026-08-24">2026-08-24</time> [[Changes/ElevenLabs/2026-08-24-elevenlabs-cli\|ElevenLabs CLI]] | <time datetime="2026-08-28">2026-08-28</time> [[Changes/Gamma/2026-08-28-keep-charts-synced-with-google-sheets\|Keep charts synced with Google Sheets]] | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | archive begins <time datetime="2026-08-27">2026-08-27</time> | · | <time datetime="2026-07-23">2026-07-23</time> [[Changes/Recraft/2026-07-23-you-can-now-edit-vectors-directly-in-recraft-studio-without-exporting-them-to-an\|Edit vectors directly in Recraft Studio, without exporting them to another tool]] | · | <time datetime="2026-09-23">2026-09-23</time> [[Changes/Runway/2026-09-23-runway-is-now-available-directly-inside-davinci-resolve-bring-runway-s-tools-int\|DaVinci Resolve Plugin]] | · | · | · | <time datetime="2026-07-04">2026-07-04</time> [[Changes/Windsurf/2026-07-04-devin-local\|Devin Local]] | · |
-| 2026 Q2 | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | archive begins <time datetime="2026-05-26">2026-05-26</time> | archive begins <time datetime="2026-04-14">2026-04-14</time> | · | · | · | · | <time datetime="2026-05-13">2026-05-13</time> [[Changes/Notion/2026-05-13-manage-all-connections-from-one-tab\|Manage all connections from one tab]] | · | · | archive begins <time datetime="2026-06-30">2026-06-30</time> | · | · | <span class="not-archived">not archived</span> | · | · | <time datetime="2026-05-22">2026-05-22</time> [[Changes/Replit/2026-05-22-layout-controls-in-the-visual-editor\|Layout controls in the Visual Editor]] | · | · | · | · | · | · |
-| 2026 Q1 | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | · | · | archive begins <time datetime="2026-01-13">2026-01-13</time> | · | · | · | · | <span class="not-archived">not archived</span> | · | · | <span class="not-archived">not archived</span> | · | · | · | · | · | · | · | · | <time datetime="2026-01-28">2026-01-28</time> [[Changes/v0/2026-01-28-you-can-now-import-any-github-repo-into-v0-and-work-on-your-actual-codebase\|Import any GitHub repo into v0]] |
-| 2025 Q4 | · | · | · | archive begins <time datetime="2025-12-19">2025-12-19</time> | · | · | · | · | · | · | · | · | · | · | <time datetime="2025-10-22">2025-10-22</time> [[Changes/GitHub Copilot CLI/2025-10-22-added-quit-as-an-alias-of-exit-fixes-https-github-com-github-copilot-cli-issues\|Added /quit as an alias of /exit…]] | archive begins <time datetime="2025-11-18">2025-11-18</time> | archive begins <time datetime="2025-11-29">2025-11-29</time> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | · | · | <span class="not-archived">not archived</span> | · | · | · | · | <span class="not-archived">not archived</span> | archive begins <time datetime="2025-12-19">2025-12-19</time> | · | <span class="not-archived">not archived</span> | · | · | · | · | · | <time datetime="2025-10-01">2025-10-01</time> [[Changes/Superwhisper/2025-10-01-mode-edit-fix\|Mode edit fix]] | · | · | archive begins <time datetime="2025-10-01">2025-10-01</time> |
-| 2025 Q3 | · | · | · | <span class="not-archived">not archived</span> | · | · | · | · | · | <time datetime="2025-08-11">2025-08-11</time> [[Changes/Dify/2025-08-11-you-can-now-easily-find-nodes-in-the-workflow-editor-using-the-new-search-featur\|Easily find nodes in the workflow editor using the new search feature by @croatialu…]] | · | · | · | · | archive begins <time datetime="2025-09-26">2025-09-26</time> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | · | · | <span class="not-archived">not archived</span> | · | · | · | · | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | · | <span class="not-archived">not archived</span> | · | · | · | · | · | · | · | · | <span class="not-archived">not archived</span> |
-| 2025 Q2 | · | · | · | <span class="not-archived">not archived</span> | · | archive begins <time datetime="2025-06-30">2025-06-30</time> | · | · | · | · | · | · | · | archive begins <time datetime="2025-06-28">2025-06-28</time> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | · | · | <span class="not-archived">not archived</span> | · | · | · | · | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | · | <span class="not-archived">not archived</span> | <time datetime="2025-06-20">2025-06-20</time> [[Changes/Raycast/2025-06-20-quick-ai\|Quick AI]] | · | · | · | · | · | · | archive begins <time datetime="2025-04-02">2025-04-02</time> | <span class="not-archived">not archived</span> |
-| 2025 Q1 | <time datetime="2025-03-25">2025-03-25</time> [[Changes/Aider/2025-03-25-added-edit-as-an-alias-for-the-editor-command\|Added /edit as an alias for the /editor command]] | · | · | <span class="not-archived">not archived</span> | · | <span class="not-archived">not archived</span> | · | · | · | · | · | · | <time datetime="2025-03-13">2025-03-13</time> [[Changes/Gemini/2025-03-13-ask-gemini-to-remember-the-things-you-care-about-now-rolling-out-to-more-users-a\|Ask Gemini to remember the things you care about]] | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <time datetime="2025-01-20">2025-01-20</time> [[Changes/LM Studio/2025-01-20-new-hardware-tab-in-mission-control-open-with-cmd-ctrl-shift-h\|New: Hardware tab in Mission Control]] | · | <span class="not-archived">not archived</span> | · | · | · | · | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | · | <span class="not-archived">not archived</span> | · | archive begins <time datetime="2025-01-10">2025-01-10</time> | · | · | · | · | · | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> |
-| 2023 Q1 → 2024 Q4 | archive begins <time datetime="2023-06-07">2023-06-07</time> | archive begins <time datetime="2024-07-26">2024-07-26</time> | · | <span class="not-archived">not archived</span> | archive begins <time datetime="2024-07-28">2024-07-28</time> | <span class="not-archived">not archived</span> | archive begins <time datetime="2023-03-14">2023-03-14</time> | · | archive begins <time datetime="2024-05-13">2024-05-13</time> | archive begins <time datetime="2023-05-15">2023-05-15</time> | archive begins <time datetime="2024-10-13">2024-10-13</time> | archive begins <time datetime="2024-02-14">2024-02-14</time> | archive begins <time datetime="2023-04-10">2023-04-10</time> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | archive begins <time datetime="2024-10-22">2024-10-22</time> | archive begins <time datetime="2024-12-03">2024-12-03</time> | <span class="not-archived">not archived</span> | archive begins <time datetime="2024-03-07">2024-03-07</time> | · | archive begins <time datetime="2023-07-08">2023-07-08</time> | archive begins <time datetime="2024-02-23">2024-02-23</time> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | archive begins <time datetime="2024-06-04">2024-06-04</time> | <span class="not-archived">not archived</span> | · | <span class="not-archived">not archived</span> | archive begins <time datetime="2024-12-13">2024-12-13</time> | archive begins <time datetime="2024-01-08">2024-01-08</time> | archive begins <time datetime="2023-12-23">2023-12-23</time> | archive begins <time datetime="2023-08-03">2023-08-03</time> | · | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> |
-| 2022 Q4 | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | archive begins <time datetime="2022-12-15">2022-12-15</time> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | · | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | · | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | · | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <time datetime="2022-12-14">2022-12-14</time> [[Changes/Synthesia/2022-12-14-the-rich-text-editor-is-now-available-for-all-accounts-simplifies-adding-pauses\|Rich Text Editor]] | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> |
+<details class="disclosure">
+<summary>Earliest classified records (unreviewed archive index)</summary>
 
-First in archive: each product's earliest tracked change in this theme. "·" marks a quarter without a key moment, and "not archived" a quarter before the product's archive begins. Archives begin: Aider 2023-06-07 · AnythingLLM 2024-07-26 · ChatGPT 2022-12-15 · Claude Code 2025-12-19 · Cline 2024-07-28 · Codex CLI 2025-06-30 · Cursor 2023-03-14 · Descript 2018-07-07 · Devin 2024-05-13 · Dify 2023-05-15 · ElevenLabs 2024-10-13 · Gamma 2024-02-14 · Gemini 2023-04-10 · Gemini CLI 2025-06-28 · GitHub Copilot CLI 2025-09-26 · Google Antigravity 2025-11-18 · HeyGen 2025-11-29 · Kimi Code 2026-05-26 · Krea 2026-04-14 · LM Studio 2024-10-22 · Lovable 2024-12-03 · Microsoft 365 Copilot 2026-01-13 · Midjourney 2024-03-07 · Notion 2020-01-09 · Ollama 2023-07-08 · Open WebUI 2024-02-23 · OpenClaw 2026-06-30 · OpenCode 2025-12-19 · OpenHands 2024-06-04 · Qoder 2026-08-27 · Raycast 2020-08-03 · Recraft 2025-01-10 · Replit 2024-12-13 · Runway 2024-01-08 · Suno 2023-12-23 · Superwhisper 2023-08-03 · Synthesia 2020-10-13 · Windsurf 2025-04-02 · v0 2025-10-01.
+These are the earliest records assigned to this theme, including fixes and digests. Classification alone does not verify a capability or its first availability.
+
+- Aider: 2023-06-25 · [[Changes/Aider/2023-06-25-2-editor-experience-changes-in-v0-7-0|2 Editor Experience changes in v0.7.0]]
+- AnythingLLM: 2024-07-26 · [[Changes/AnythingLLM/2024-07-26-4-editor-experience-changes-in-v1-0-0|4 Editor Experience changes in v1.0.0]]
+- ChatGPT: 2025-12-17 · [[Changes/ChatGPT/2025-12-17-edit-and-review-tasks-in-pulse-anytime-after-you-create-them-please-note-that-pu|Edit and review tasks in Pulse anytime after you create them]]
+- Claude Code: 2025-12-19 · [[Changes/Claude Code/2025-12-19-vscode-added-tab-icon-badges-showing-pending-permissions-blue-and-unread-complet|VSCode Added tab icon badges showing pending permissions (blue) and unread…]]
+- Cline: 2024-07-28 · [[Changes/Cline/2024-07-28-updated-view-id-for-tab-panels-for-better-internal-caching|Updated view ID for tab panels for better internal caching]]
+- Codex CLI: 2025-07-09 · [[Changes/Codex CLI/2025-07-09-add-a-completion-subcommand-to-the-cli-in-https-github-com-openai-codex-pull-149|Add a completion subcommand to the CLI…]]
+- Cursor: 2023-03-14 · [[Changes/Cursor/2023-03-14-3-editor-experience-changes-in-0-0-37|3 Editor Experience changes in 0.0.37]]
+- Descript: 2018-11-11 · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Devin: 2024-05-29 · [[Changes/Devin/2024-05-29-view-code-updates|View Code Updates]]
+- Dify: 2023-06-21 · [[Changes/Dify/2023-06-21-dataset-supports-multi-file-uploads|📁 dataset supports multi-file uploads]]
+- ElevenLabs: 2025-01-27 · [[Changes/ElevenLabs/2025-01-27-api|API]]
+- Gamma: 2024-02-14 · [[Changes/Gamma/2024-02-14-contributor-block-edit-the-contributors-displayed-by-simply-toggling-on-off-indi|Contributor Block]]
+- Gemini: 2024-11-19 · [[Changes/Gemini/2024-11-19-priority-access-with-gemini-advanced-ask-gemini-to-remember-the-things-you-care|Priority access with Gemini Advanced]]
+- Gemini CLI: 2025-07-01 · [[Changes/Gemini CLI/2025-07-01-2-editor-experience-changes-in-v0-1-8|2 Editor Experience changes in v0.1.8]]
+- GitHub Copilot CLI: 2025-09-26 · [[Changes/GitHub Copilot CLI/2025-09-26-2-editor-experience-changes-in-v0-0-328|2 Editor Experience changes in v0.0.328]]
+- Google Antigravity: 2025-12-17 · [[Changes/Google Antigravity/2025-12-17-performance-improvements-for-agent-manager-and-for-long-conversations-in-editor|Performance improvements for Agent Manager and for long conversations in editor windows]]
+- HeyGen: 2025-11-30 · [[Changes/HeyGen/2025-11-30-media-tab-removal|Media Tab removal]]
+- Kimi Code: 2026-05-26 · [[Changes/Kimi Code/2026-05-26-avoid-overly-small-local-completion-caps-that-can-truncate-reasoning-before-summ|Avoid overly small local completion caps that can truncate reasoning before…]]
+- Krea: 2026-10-16 · [[Changes/Krea/2026-10-16-try-tools-before-you-log-in|Try tools before you log in]]
+- LM Studio: 2025-01-20 · [[Changes/LM Studio/2025-01-20-new-hardware-tab-in-mission-control-open-with-cmd-ctrl-shift-h|New: Hardware tab in Mission Control]]
+- Lovable: 2025-01-06 · [[Changes/Lovable/2025-01-06-edit-with-lovable-badge-enabled-for-all-users|“Edit with Lovable” Badge enabled for all users]]
+- Microsoft 365 Copilot: 2026-01-13 · [[Changes/Microsoft 365 Copilot/2026-01-13-search-for-meetings-by-organizer-using-copilot-chat-windows-microsoft-365-copilo|Search for meetings by organizer using Copilot Chat Windows (Microsoft 365 Copilot Chat)]]
+- Midjourney: 2024-05-24 · [[Changes/Midjourney/2024-05-24-how-does-it-work|How does it work?]]
+- Notion: 2020-04-07 · [[Changes/Notion/2020-04-07-2-editor-experience-changes-in-better-ipad-app|2 Editor Experience changes in Better iPad app]]
+- Ollama: 2025-11-12 · [[Changes/Ollama/2025-11-12-autocomplete|Autocomplete]]
+- Open WebUI: 2024-03-10 · [[Changes/Open WebUI/2024-03-10-misalignment-issue-corrected-misalignment-of-edit-and-delete-icons-when-chat-tit|🔧 Misalignment Issue]]
+- OpenClaw: 2026-06-30 · [[Changes/OpenClaw/2026-06-30-7-editor-experience-changes-in-v2026-6-11|7 Editor Experience changes in v2026.6.11]]
+- OpenCode: 2025-12-30 · [[Changes/OpenCode/2025-12-30-core-upgrade-opentui-to-v0-1-67-fixing-split-diff-alignment-and-markdown-jitter|Core Upgrade OpenTUI to v0.1.67, fixing split diff alignment and markdown jitter]]
+- OpenHands: 2024-06-29 · [[Changes/OpenHands/2024-06-29-3-editor-experience-changes-in-0-7-0|3 Editor Experience changes in 0.7.0]]
+- Qoder: 2026-10-22 · [[Changes/Qoder/2026-10-22-incremental-conversation-import-detect-source-updates-to-previously-imported-tas|Incremental conversation import]]
+- Raycast: 2020-11-11 · [[Changes/Raycast/2020-11-11-preferences-we-ve-added-a-new-shiny-about-tab|Preferences: We’ve added a new shiny About tab]]
+- Recraft: 2025-08-20 · [[Changes/Recraft/2025-08-20-edit-and-variate|Edit and variate]]
+- Replit: 2024-12-13 · [[Changes/Replit/2024-12-13-assistant-features|Assistant Features]]
+- Runway: 2026-08-07 · [[Changes/Runway/2026-08-07-leave-feedback-directly-on-an-image-or-video-with-the-new-comments-tab-pin-comme|Comments on Assets]]
+- Suno: 2024-04-12 · [[Changes/Suno/2024-04-12-2-click-edit-profile|2️⃣ Click Edit Profile]]
+- Superwhisper: 2023-12-26 · [[Changes/Superwhisper/2023-12-26-enabled-cmd-v-paste-shortcut-into-prompt-editor|Enabled cmd + v paste shortcut into prompt editor]]
+- Synthesia: 2022-12-14 · [[Changes/Synthesia/2022-12-14-the-rich-text-editor-is-now-available-for-all-accounts-simplifies-adding-pauses|Rich Text Editor]]
+- Windsurf: 2025-04-02 · [[Changes/Windsurf/2025-04-02-improvements-to-windsurf-tab|Improvements to Windsurf Tab]]
+- v0: 2025-10-21 · [[Changes/v0/2025-10-21-you-can-now-preview-markdown-and-svgs-inside-v0-s-editor|Markdown and SVG Preview]]
+
+</details>
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="scope" -->
@@ -97,10 +130,6 @@ Scope: tracked-products-only. Entries show same-theme chronology; they do not es
 
 ## Timeline
 <!-- chronolog:begin region="timeline" -->
-<div class="timeline">
-
-Launches, expansions, pricing and policy changes and standalone announcements come first in each year; fixes, digests and other changes are folded beneath them.
-
 <fieldset class="timeline-filter">
 <legend>Show</legend>
 <label><input type="radio" name="timeline-product" id="tl-only-all" checked> All</label>
@@ -145,14 +174,107 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 <label><input type="radio" name="timeline-product" id="tl-only-39"> v0</label>
 </fieldset>
 
+### Reviewed classifications
+
+<div class="timeline">
+
+Launches, expansions, pricing and policy changes and standalone announcements come first in each year; fixes, digests and other changes are folded beneath them.
+
+<details class="disclosure" open>
+<summary>2026 · 3 entries (Suno 1 · Windsurf 1 · v0 1)</summary>
+
+**2026-07**
+
+- 2026-07-09 · <span class="tl-product tl-p35">**Suno**</span> · [[Changes/Suno/2026-07-09-nothing-gets-lost|Nothing gets lost]] · Launch
+
 <details class="disclosure">
-<summary>2026 · 713 entries (AnythingLLM 4 · ChatGPT 7 · Claude Code 66 · Cline 16 · Codex CLI 43 · Cursor 20 · Descript 22 · Devin 76 · Dify 14 · ElevenLabs 7 · Gamma 5 · Gemini CLI 15 · GitHub Copilot CLI 80 · Google Antigravity 15 · HeyGen 13 · Kimi Code 24 · Krea 5 · LM Studio 1 · Lovable 28 · Microsoft 365 Copilot 47 · Midjourney 10 · Notion 4 · Ollama 5 · Open WebUI 26 · OpenClaw 20 · OpenCode 56 · OpenHands 9 · Qoder 1 · Raycast 28 · Recraft 4 · Replit 1 · Runway 4 · Suno 2 · Superwhisper 2 · Synthesia 3 · Windsurf 7 · v0 23)</summary>
+<summary>Fixes, digests and other changes · 2 (Windsurf 1 · v0 1)</summary>
+
+**2026-06**
+
+- 2026-06-10 · <span class="tl-product tl-p38">**Windsurf**</span> · [[Changes/Windsurf/2026-06-10-the-3-1-series-builds-on-the-devin-desktop-rebrand-with-a-smoother-agent-editor|The 3.1 series builds on the Devin Desktop rebrand with a smoother Agent/Editor…]] · Change
+
+**2026-02**
+
+- 2026-02-10 · <span class="tl-product tl-p39">**v0**</span> · [[Changes/v0/2026-02-10-improved-file-diff-view-to-show-lines-changed|Improved file diff view to show lines changed]] · Change
+
+</details>
+
+</details>
+
+<details class="disclosure" open>
+<summary>2025 · 4 entries (Descript 2 · Gemini CLI 1 · Midjourney 1)</summary>
+
+**2025-10**
+
+- 2025-10-23 · <span class="tl-product tl-p8">**Descript**</span> · [[Changes/Descript/2025-10-23-new-in-editor-save-keyframes-from-your-timeline|New in Editor—Save keyframes from your timeline]] · Launch
+
+**2025-01**
+
+- 2025-01-07 · <span class="tl-product tl-p8">**Descript**</span> · [[Changes/Descript/2025-01-07-editor-updates|Editor updates]] · Launch
+
+<details class="disclosure">
+<summary>Fixes, digests and other changes · 2 (Gemini CLI 1 · Midjourney 1)</summary>
+
+**2025-11**
+
+- 2025-11-26 · <span class="tl-product tl-p14">**Gemini CLI**</span> · [[Changes/Gemini CLI/2025-11-26-restore-keyboard-mode-when-exiting-the-editor-by-scidomino-in-https-github-com-g|Restore keyboard mode when exiting the editor]] · Change
+- 2025-11-20 · <span class="tl-product tl-p23">**Midjourney**</span> · [[Changes/Midjourney/2025-11-20-the-mobile-editor-doesn-t-glitch|The mobile editor doesn’t glitch]] · Change
+
+</details>
+
+</details>
+
+<details class="disclosure" open>
+<summary>2024 · 1 entry (Cursor 1)</summary>
+
+**2024-02**
+
+- 2024-02-09 · <span class="tl-product tl-p7">**Cursor**</span> · [[Changes/Cursor/2024-02-09-copilot-quality-of-life-improvements-show-ghost-text-more-often-toggle-on-off-on|Copilot++ quality of life improvements…]] · Change
+
+</details>
+
+<details class="disclosure" open>
+<summary>2023 · 2 entries (Descript 1 · Synthesia 1)</summary>
+
+**2023-12**
+
+- 2023-12-05 · <span class="tl-product tl-p8">**Descript**</span> · [[Changes/Descript/2023-12-05-general-updates|General Updates]] · Launch
+
+**2023-04**
+
+- 2023-04-19 · <span class="tl-product tl-p37">**Synthesia**</span> · [[Changes/Synthesia/2023-04-19-you-can-now-control-the-volume-of-music-and-videos-files-in-studio|AUDIO controls are here!]] · Change
+
+</details>
+
+<details class="disclosure" open>
+<summary>2019 · 1 entry (Descript 1)</summary>
+
+**2019-12**
+
+- 2019-12-18 · <span class="tl-product tl-p8">**Descript**</span> · [[Changes/Descript/2019-12-18-makes-it-easier-to-work-with-music-at-the-top-of-a-composition|Drag pinned tracks into negative time -]] · Change
+
+</details>
+
+</div>
+
+<details class="disclosure">
+
+<summary>Unreviewed archive candidates · 1,247</summary>
+
+These automatic theme suggestions may be incorrect. Use their official excerpts to assess relevance; they are excluded from the reviewed timeline and capability comparison.
+
+<div class="timeline">
+
+Launches, expansions, pricing and policy changes and standalone announcements come first in each year; fixes, digests and other changes are folded beneath them.
+
+<details class="disclosure">
+<summary>2026 · 698 entries (AnythingLLM 4 · ChatGPT 7 · Claude Code 66 · Cline 16 · Codex CLI 43 · Cursor 20 · Descript 20 · Devin 75 · Dify 14 · ElevenLabs 7 · Gamma 5 · Gemini CLI 15 · GitHub Copilot CLI 79 · Google Antigravity 15 · HeyGen 12 · Kimi Code 23 · Krea 4 · LM Studio 1 · Lovable 30 · Microsoft 365 Copilot 43 · Midjourney 10 · Notion 4 · Ollama 5 · Open WebUI 26 · OpenClaw 19 · OpenCode 56 · OpenHands 8 · Qoder 1 · Raycast 26 · Recraft 4 · Replit 1 · Runway 4 · Suno 2 · Superwhisper 2 · Synthesia 3 · Windsurf 6 · v0 22)</summary>
 
 **2026-11**
 
 - 2026-11-06 · <span class="tl-product tl-p8">**Descript**</span> · [[Changes/Descript/2026-11-06-teach-underlord-your-workflow|Teach Underlord your workflow]] · Launch
 - 2026-11-06 · <span class="tl-product tl-p8">**Descript**</span> · [[Changes/Descript/2026-11-06-upload-to-descript-from-chatgpt|Upload to Descript from ChatGPT]] · Launch
-- 2026-11-04 · <span class="tl-product tl-p22">**Microsoft 365 Copilot**</span> · [[Changes/Microsoft 365 Copilot/2026-11-04-authoritative-content-management-for-microsoft-365-copilot-search-web-microsoft|Authoritative content management for Microsoft 365 Copilot Search…]] · Launch
 - 2026-11-04 · <span class="tl-product tl-p22">**Microsoft 365 Copilot**</span> · [[Changes/Microsoft 365 Copilot/2026-11-04-copilot-cowork-supports-local-microsoft-edge-browser-use-web-microsoft-365-copil|Copilot Cowork supports local Microsoft Edge browser use Web (Microsoft 365 Copilot)]] · Launch
 - 2026-11-04 · <span class="tl-product tl-p22">**Microsoft 365 Copilot**</span> · [[Changes/Microsoft 365 Copilot/2026-11-04-copilot-new-tab-page-in-microsoft-edge-web-microsoft-365-copilot|Copilot New Tab Page in Microsoft Edge Web (Microsoft 365 Copilot)]] · Launch
 - 2026-11-04 · <span class="tl-product tl-p22">**Microsoft 365 Copilot**</span> · [[Changes/Microsoft 365 Copilot/2026-11-04-navigate-to-your-workbook-changes-directly-from-the-copilot-chat-pane-response-w|Navigate to your workbook changes directly from the Copilot chat pane response…]] · Launch
@@ -166,6 +288,7 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 - 2026-10-29 · <span class="tl-product tl-p21">**Lovable**</span> · [[Changes/Lovable/2026-10-29-save-files-to-favorites|Save files to Favorites]] · Launch
 - 2026-10-29 · <span class="tl-product tl-p28">**OpenCode**</span> · [[Changes/OpenCode/2026-10-29-unified-quotes-and-annotations|Unified Quotes and Annotations]] · Launch
 - 2026-10-28 · <span class="tl-product tl-p9">**Devin**</span> · [[Changes/Devin/2026-10-28-progress-tab-shows-your-tasks-live|Progress Tab Shows Your Tasks Live]] · Launch
+- 2026-10-27 · <span class="tl-product tl-p22">**Microsoft 365 Copilot**</span> · [[Changes/Microsoft 365 Copilot/2026-10-27-use-copilot-chat-after-a-call-in-queues-app-windows-mac-teams|Use Copilot Chat after a call in Queues app Windows, Mac (Teams)]] · Launch
 - 2026-10-27 · <span class="tl-product tl-p22">**Microsoft 365 Copilot**</span> · [[Changes/Microsoft 365 Copilot/2026-10-27-web-link-as-a-reference-in-copilot-notebooks-web-microsoft-365-copilot-app|Web Link as a Reference in Copilot Notebooks Web (Microsoft 365 Copilot app)]] · Launch
 - 2026-10-27 · <span class="tl-product tl-p22">**Microsoft 365 Copilot**</span> · [[Changes/Microsoft 365 Copilot/2026-10-27-rich-entity-representation-for-connectors-in-search-results-web-microsoft-365-co|Rich entity representation for connectors in Search results…]] · Launch
 - 2026-10-26 · <span class="tl-product tl-p9">**Devin**</span> · [[Changes/Devin/2026-10-26-new-activity-tab-replaces-progress-and-shell|New Activity Tab Replaces Progress and Shell]] · Launch
@@ -222,7 +345,6 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 - 2026-09-23 · <span class="tl-product tl-p22">**Microsoft 365 Copilot**</span> · [[Changes/Microsoft 365 Copilot/2026-09-23-copilot-usage-snapshot-pbi-at-day-level-with-fresh-data-web-viva-insights|Copilot usage snapshot PBI at day level with fresh data Web (Viva Insights)]] · Launch
 - 2026-09-23 · <span class="tl-product tl-p22">**Microsoft 365 Copilot**</span> · [[Changes/Microsoft 365 Copilot/2026-09-23-copilot-chat-pane-available-in-microsoft-forms-web-microsoft-365-copilot-chat|Copilot chat pane available in Microsoft Forms Web (Microsoft 365 Copilot Chat)]] · Launch
 - 2026-09-23 · <span class="tl-product tl-p22">**Microsoft 365 Copilot**</span> · [[Changes/Microsoft 365 Copilot/2026-09-23-see-copilot-usage-in-show-changes-pane-windows-mac-web-excel|See Copilot usage in show changes pane Windows, Mac, Web (Excel)]] · Launch
-- 2026-09-23 · <span class="tl-product tl-p22">**Microsoft 365 Copilot**</span> · [[Changes/Microsoft 365 Copilot/2026-09-23-sort-by-filter-for-outlook-mail-in-copilot-search-windows-web-microsoft-365-copi|"Sort by" filter for Outlook Mail in Copilot search Windows, Web (Microsoft 365 Copilot)]] · Launch
 - 2026-09-23 · <span class="tl-product tl-p34">**Runway**</span> · [[Changes/Runway/2026-09-23-runway-is-now-available-directly-inside-davinci-resolve-bring-runway-s-tools-int|DaVinci Resolve Plugin]] · Launch
 - 2026-09-21 · <span class="tl-product tl-p9">**Devin**</span> · [[Changes/Devin/2026-09-21-npx-devin-review-cli-retired|npx devin-review CLI Retired]] · Policy
 - 2026-09-21 · <span class="tl-product tl-p9">**Devin**</span> · [[Changes/Devin/2026-09-21-file-tree-smart-diffs-and-open-in-editor-in-the-pr-tab|File Tree, Smart Diffs, and Open in Editor in the PR Tab]] · Launch
@@ -237,6 +359,7 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 - 2026-09-10 · <span class="tl-product tl-p21">**Lovable**</span> · [[Changes/Lovable/2026-09-10-sync-your-project-with-bitbucket-cloud|Sync your project with Bitbucket Cloud]] · Launch
 - 2026-09-09 · <span class="tl-product tl-p9">**Devin**</span> · [[Changes/Devin/2026-09-09-open-changes-and-pr-files-as-diffs|Open Changes and PR Files as Diffs]] · Launch
 - 2026-09-09 · <span class="tl-product tl-p9">**Devin**</span> · [[Changes/Devin/2026-09-09-desktop-tab-on-touch-devices|Desktop Tab on Touch Devices]] · Launch
+- 2026-09-09 · <span class="tl-product tl-p21">**Lovable**</span> · [[Changes/Lovable/2026-09-09-compare-and-restore-earlier-versions-of-a-plan|Compare and restore earlier versions of a plan]] · Launch
 - 2026-09-09 · <span class="tl-product tl-p21">**Lovable**</span> · [[Changes/Lovable/2026-09-09-explore-changes-with-drafts|Explore changes with drafts]] · Launch
 - 2026-09-08 · <span class="tl-product tl-p21">**Lovable**</span> · [[Changes/Lovable/2026-09-08-project-files-no-longer-copy-automatically-during-a-remix|Project files no longer copy automatically during a remix]] · Launch
 - 2026-09-08 · <span class="tl-product tl-p34">**Runway**</span> · [[Changes/Runway/2026-09-08-runway-is-now-available-directly-inside-premiere-pro-and-after-effects-bring-the|Runway Adobe Plugins]] · Launch
@@ -264,7 +387,6 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 - 2026-08-14 · <span class="tl-product tl-p21">**Lovable**</span> · [[Changes/Lovable/2026-08-14-download-your-codebase-from-git-settings|Download your codebase from Git settings]] · Launch
 - 2026-08-13 · <span class="tl-product tl-p21">**Lovable**</span> · [[Changes/Lovable/2026-08-13-open-projects-from-links-in-the-command-palette|Open projects from links in the command palette]] · Launch
 - 2026-08-11 · <span class="tl-product tl-p22">**Microsoft 365 Copilot**</span> · [[Changes/Microsoft 365 Copilot/2026-08-11-parallel-content-and-identity-crawl-improves-content-freshness-web-microsoft-365|Parallel content and identity crawl improves content freshness…]] · Launch
-- 2026-08-11 · <span class="tl-product tl-p22">**Microsoft 365 Copilot**</span> · [[Changes/Microsoft 365 Copilot/2026-08-11-sharepoint-authoritative-sites-windows-web-microsoft-365-sharepoint|SharePoint: Authoritative Sites Windows, Web (Microsoft 365 SharePoint)]] · Launch
 - 2026-08-07 · <span class="tl-product tl-p17">**HeyGen**</span> · [[Changes/HeyGen/2026-08-07-proofread-version-clarity|Proofread version clarity]] · Launch
 - 2026-08-05 · <span class="tl-product tl-p8">**Descript**</span> · [[Changes/Descript/2026-08-05-editor|Editor]] · Launch
 
@@ -278,13 +400,14 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 - 2026-07-29 · <span class="tl-product tl-p22">**Microsoft 365 Copilot**</span> · [[Changes/Microsoft 365 Copilot/2026-07-29-surface-rich-images-inline-within-responses-windows-web-microsoft-365-copilot|Surface rich images inline within responses Windows, Web (Microsoft 365 Copilot)]] · Launch
 - 2026-07-29 · <span class="tl-product tl-p22">**Microsoft 365 Copilot**</span> · [[Changes/Microsoft 365 Copilot/2026-07-29-plan-and-build-solutions-on-sharepoint-with-copilot-in-sharepoint-web-microsoft|Plan and build solutions on SharePoint with Copilot in SharePoint…]] · Launch
 - 2026-07-29 · <span class="tl-product tl-p22">**Microsoft 365 Copilot**</span> · [[Changes/Microsoft 365 Copilot/2026-07-29-floating-copilot-icon-in-file-previewer-for-onedrive-web-microsoft-365-sharepoin|Floating Copilot icon in File Previewer for OneDrive Web (Microsoft 365 SharePoint)]] · Launch
+- 2026-07-24 · <span class="tl-product tl-p21">**Lovable**</span> · [[Changes/Lovable/2026-07-24-open-projects-in-background-tabs-on-desktop|Open projects in background tabs on desktop]] · Launch
 - 2026-07-23 · <span class="tl-product tl-p32">**Recraft**</span> · [[Changes/Recraft/2026-07-23-you-can-now-edit-vectors-directly-in-recraft-studio-without-exporting-them-to-an|Edit vectors directly in Recraft Studio, without exporting them to another tool]] · Change
 - 2026-07-22 · <span class="tl-product tl-p9">**Devin**</span> · [[Changes/Devin/2026-07-22-code-scan-profile-filters|Code Scan Profile Filters]] · Launch
+- 2026-07-22 · <span class="tl-product tl-p21">**Lovable**</span> · [[Changes/Lovable/2026-07-22-bulk-edit-your-shopify-catalog-in-one-approval|Bulk-edit your Shopify catalog in one approval]] · Launch
 - 2026-07-17 · <span class="tl-product tl-p9">**Devin**</span> · [[Changes/Devin/2026-07-17-tasks-tab-in-the-workspace|Tasks Tab in the Workspace]] · Launch
 - 2026-07-15 · <span class="tl-product tl-p22">**Microsoft 365 Copilot**</span> · [[Changes/Microsoft 365 Copilot/2026-07-15-microsoft-edge-v-149-modern-unified-and-updated-look-and-feel-web-microsoft-365|Microsoft Edge: v.149 - Modern, unified, and updated Look and Feel…]] · Launch
 - 2026-07-15 · <span class="tl-product tl-p22">**Microsoft 365 Copilot**</span> · [[Changes/Microsoft 365 Copilot/2026-07-15-copilot-prompt-gallery-company-wide-prompt-publishing-windows-web-microsoft-365|Copilot Prompt Gallery - Company-wide prompt publishing Windows…]] · Launch
 - 2026-07-15 · <span class="tl-product tl-p28">**OpenCode**</span> · [[Changes/OpenCode/2026-07-15-added-mod-n-as-another-shortcut-for-opening-a-new-tab|Added Mod+N as another shortcut for opening a new tab]] · Launch
-- 2026-07-10 · <span class="tl-product tl-p21">**Lovable**</span> · [[Changes/Lovable/2026-07-10-see-project-status-in-your-browser-tab|See project status in your browser tab]] · Launch
 - 2026-07-08 · <span class="tl-product tl-p21">**Lovable**</span> · [[Changes/Lovable/2026-07-08-pause-a-lovable-cloud-project|Pause a Lovable Cloud project]] · Launch
 - 2026-07-04 · <span class="tl-product tl-p38">**Windsurf**</span> · [[Changes/Windsurf/2026-07-04-devin-local|Devin Local]] · Launch
 - 2026-07-03 · <span class="tl-product tl-p9">**Devin**</span> · [[Changes/Devin/2026-07-03-diff-line-permalinks|Diff Line Permalinks]] · Launch
@@ -294,7 +417,6 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 - 2026-07-01 · <span class="tl-product tl-p22">**Microsoft 365 Copilot**</span> · [[Changes/Microsoft 365 Copilot/2026-07-01-copilot-analytics-all-licensed-user-page-copilot-dashboard-web-viva-insights|Copilot Analytics: "All"- licensed user page Copilot dashboard Web (Viva Insights)]] · Launch
 - 2026-07-01 · <span class="tl-product tl-p22">**Microsoft 365 Copilot**</span> · [[Changes/Microsoft 365 Copilot/2026-07-01-mind-maps-in-copilot-notebooks-windows-web-microsoft-365-copilot-app|Mind maps in Copilot Notebooks Windows, Web (Microsoft 365 Copilot app)]] · Launch
 - 2026-07-01 · <span class="tl-product tl-p22">**Microsoft 365 Copilot**</span> · [[Changes/Microsoft 365 Copilot/2026-07-01-apply-brand-kit-and-style-to-visual-creations-in-copilot-chat-windows-mac-web-mi|Apply brand kit and style to visual creations in Copilot chat Windows, Mac…]] · Launch
-- 2026-07-01 · <span class="tl-product tl-p22">**Microsoft 365 Copilot**</span> · [[Changes/Microsoft 365 Copilot/2026-07-01-copilot-search-matches-on-people-s-department-web-microsoft-365-copilot-app|Copilot Search Matches on People's Department Web (Microsoft 365 Copilot app)]] · Launch
 - 2026-07-01 · <span class="tl-product tl-p22">**Microsoft 365 Copilot**</span> · [[Changes/Microsoft 365 Copilot/2026-07-01-onenote-copilot-notebooks-available-in-onenote-on-web-web-onenote|OneNote: Copilot Notebooks available in OneNote on Web Web (OneNote)]] · Launch
 
 **2026-06**
@@ -367,7 +489,6 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 - 2026-03-10 · <span class="tl-product tl-p22">**Microsoft 365 Copilot**</span> · [[Changes/Microsoft 365 Copilot/2026-03-10-expanded-ai-skill-inferencing-for-e3-and-e5-users-windows-web-microsoft-365-copi|Expanded AI skill inferencing for E3 and E5 users Windows…]] · Launch
 - 2026-03-10 · <span class="tl-product tl-p22">**Microsoft 365 Copilot**</span> · [[Changes/Microsoft 365 Copilot/2026-03-10-edit-images-in-powerpoint-with-designer-editor-windows-web-mac-powerpoint|Edit images in PowerPoint with Designer Editor Windows, Web, Mac (PowerPoint)]] · Launch
 - 2026-03-09 · <span class="tl-product tl-p11">**ElevenLabs**</span> · [[Changes/ElevenLabs/2026-03-09-elevencreative-studio-cd704d|ElevenCreative Studio]] · Launch
-- 2026-03-07 · <span class="tl-product tl-p9">**Devin**</span> · [[Changes/Devin/2026-03-07-session-status-in-browser-tab|Session Status in Browser Tab]] · Launch
 - 2026-03-07 · <span class="tl-product tl-p28">**OpenCode**</span> · [[Changes/OpenCode/2026-03-07-preserve-original-line-endings-in-edit-tool|Preserve original line endings in edit tool]] · Launch
 - 2026-03-02 · <span class="tl-product tl-p8">**Descript**</span> · [[Changes/Descript/2026-03-02-more-predictable-layout-behavior|More predictable layout behavior]] · Launch
 - 2026-03-02 · <span class="tl-product tl-p8">**Descript**</span> · [[Changes/Descript/2026-03-02-editor|Editor]] · Launch
@@ -394,7 +515,7 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 - 2026-01-08 · <span class="tl-product tl-p7">**Cursor**</span> · [[Changes/Cursor/2026-01-08-added-rules-to-create-new-rules-and-edit-existing-rules|Added /rules to create new rules and edit existing rules]] · Change
 
 <details class="disclosure">
-<summary>Fixes, digests and other changes · 501 (AnythingLLM 4 · ChatGPT 6 · Claude Code 65 · Cline 16 · Codex CLI 43 · Cursor 10 · Descript 6 · Devin 4 · Dify 14 · ElevenLabs 2 · Gemini CLI 15 · GitHub Copilot CLI 79 · Google Antigravity 12 · HeyGen 8 · Kimi Code 24 · Krea 2 · LM Studio 1 · Lovable 4 · Microsoft 365 Copilot 1 · Midjourney 5 · Notion 3 · Ollama 5 · Open WebUI 26 · OpenClaw 20 · OpenCode 49 · OpenHands 9 · Qoder 1 · Raycast 28 · Recraft 3 · Runway 2 · Suno 2 · Superwhisper 2 · Synthesia 3 · Windsurf 5 · v0 22)</summary>
+<summary>Fixes, digests and other changes · 488 (AnythingLLM 4 · ChatGPT 6 · Claude Code 65 · Cline 16 · Codex CLI 43 · Cursor 10 · Descript 4 · Devin 4 · Dify 14 · ElevenLabs 2 · Gemini CLI 15 · GitHub Copilot CLI 78 · Google Antigravity 12 · HeyGen 7 · Kimi Code 23 · Krea 1 · LM Studio 1 · Lovable 4 · Midjourney 5 · Notion 3 · Ollama 5 · Open WebUI 26 · OpenClaw 19 · OpenCode 49 · OpenHands 8 · Qoder 1 · Raycast 26 · Recraft 3 · Runway 2 · Suno 2 · Superwhisper 2 · Synthesia 3 · Windsurf 4 · v0 21)</summary>
 
 **2026-11**
 
@@ -454,7 +575,6 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 - 2026-10-16 · <span class="tl-product tl-p3">**ChatGPT**</span> · [[Changes/ChatGPT/2026-10-16-create-and-refine-edit-text-images-shapes-and-charts-directly-or-ask-chatgpt-to|Create and refine]] · Change
 - 2026-10-16 · <span class="tl-product tl-p3">**ChatGPT**</span> · [[Changes/ChatGPT/2026-10-16-work-together-invite-teammates-to-edit-the-same-deck-in-real-time-and-leave-shar|Work together]] · Change
 - 2026-10-16 · <span class="tl-product tl-p26">**Open WebUI**</span> · [[Changes/Open WebUI/2026-10-16-2-editor-experience-changes-in-v0-12-3|2 Editor Experience changes in v0.12.3]] · Digest
-- 2026-10-16 · <span class="tl-product tl-p27">**OpenClaw**</span> · [[Changes/OpenClaw/2026-10-16-chat-refresh-after-updates-chats-stuck-on-server-updated-can-refresh-back-to-the|Chat refresh after updates]] · Change
 - 2026-10-16 · <span class="tl-product tl-p39">**v0**</span> · [[Changes/v0/2026-10-16-large-files-that-cannot-be-previewed-can-be-downloaded-from-the-code-tab-which-s|Large files that cannot be previewed can be downloaded from the Code tab…]] · Change
 - 2026-10-15 · <span class="tl-product tl-p6">**Codex CLI**</span> · [[Changes/Codex CLI/2026-10-15-4-editor-experience-changes-in-rust-v0-163-0|4 Editor Experience changes in rust-v0.163.0]] · Digest
 - 2026-10-14 · <span class="tl-product tl-p4">**Claude Code**</span> · [[Changes/Claude Code/2026-10-14-3-editor-experience-changes-in-v2-1-300|3 Editor Experience changes in v2.1.300]] · Digest
@@ -495,7 +615,6 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 - 2026-09-23 · <span class="tl-product tl-p27">**OpenClaw**</span> · [[Changes/OpenClaw/2026-09-23-15-editor-experience-changes-in-v2026-9-6|15 Editor Experience changes in v2026.9.6]] · Digest
 - 2026-09-22 · <span class="tl-product tl-p4">**Claude Code**</span> · [[Changes/Claude Code/2026-09-22-vscode-changed-open-in-new-tab-to-open-claude-beside-the-editor-group-you-are-wo|VSCode Changed "Open in New Tab" to open Claude beside the editor group you…]] · Change
 - 2026-09-22 · <span class="tl-product tl-p6">**Codex CLI**</span> · [[Changes/Codex CLI/2026-09-22-6-editor-experience-changes-in-rust-v0-156-0|6 Editor Experience changes in rust-v0.156.0]] · Digest
-- 2026-09-22 · <span class="tl-product tl-p15">**GitHub Copilot CLI**</span> · [[Changes/GitHub Copilot CLI/2026-09-22-in-the-sessions-tab-rows-you-can-dismiss-now-take-x-then-x-again-to-confirm-a-lo|In the Sessions tab, rows you can dismiss now take x then x again to confirm]] · Change
 - 2026-09-22 · <span class="tl-product tl-p16">**Google Antigravity**</span> · [[Changes/Google Antigravity/2026-09-22-prompt-actions-in-interactive-widgets-and-html-artifacts-now-fill-in-and-focus-t|Prompt actions in interactive widgets and HTML artifacts now fill in and focus…]] · Change
 - 2026-09-21 · <span class="tl-product tl-p26">**Open WebUI**</span> · [[Changes/Open WebUI/2026-09-21-21-editor-experience-changes-in-v0-11-4|21 Editor Experience changes in v0.11.4]] · Digest
 - 2026-09-19 · <span class="tl-product tl-p27">**OpenClaw**</span> · [[Changes/OpenClaw/2026-09-19-21-editor-experience-changes-in-v2026-9-5|21 Editor Experience changes in v2026.9.5]] · Digest
@@ -530,8 +649,6 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 - 2026-09-01 · <span class="tl-product tl-p4">**Claude Code**</span> · [[Changes/Claude Code/2026-09-01-2-editor-experience-changes-in-v2-1-257|2 Editor Experience changes in v2.1.257]] · Digest
 - 2026-09-01 · <span class="tl-product tl-p27">**OpenClaw**</span> · [[Changes/OpenClaw/2026-09-01-5-editor-experience-changes-in-v2026-8-2|5 Editor Experience changes in v2026.8.2]] · Digest
 - 2026-09-01 · <span class="tl-product tl-p28">**OpenCode**</span> · [[Changes/OpenCode/2026-09-01-desktop-session-renames-now-save-reliably-from-the-title-editor-and-tab-context|Desktop Session renames now save reliably from the title editor and tab context menu]] · Change
-- 2026-09-01 · <span class="tl-product tl-p31">**Raycast**</span> · [[Changes/Raycast/2026-09-01-root-search-tab-now-performs-primary-action-if-ai-or-tab-to-quick-ai-is-disabled|Root Search : Tab now performs primary action if AI or Tab to Quick AI is disabled]] · Change
-- 2026-09-01 · <span class="tl-product tl-p31">**Raycast**</span> · [[Changes/Raycast/2026-09-01-root-search-tab-now-performs-primary-action-if-ai-or-tab-to-quick-ai-is-disabled-2c4967|Root Search : Tab now performs primary action if AI or Tab to Quick AI is disabled]] · Change
 - 2026-09-01 · <span class="tl-product tl-p39">**v0**</span> · [[Changes/v0/2026-09-01-review-the-code-diff-against-the-base-branch|Review the code diff against the base branch]] · Change
 
 **2026-08**
@@ -547,14 +664,12 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 - 2026-08-27 · <span class="tl-product tl-p23">**Midjourney**</span> · [[Changes/Midjourney/2026-08-27-click-the-edit-tab-on-the-left-and-upload-an-image|Click the ‘edit’ tab on the left and upload an image]] · Change
 - 2026-08-25 · <span class="tl-product tl-p4">**Claude Code**</span> · [[Changes/Claude Code/2026-08-25-added-the-turn-s-completion-time-to-the-end-of-turn-duration-line-e-g-saut-ed-fo|Added the turn's completion time to the end-of-turn duration line…]] · Change
 - 2026-08-25 · <span class="tl-product tl-p10">**Dify**</span> · [[Changes/Dify/2026-08-25-4-editor-experience-changes-in-1-17-0|4 Editor Experience changes in 1.17.0]] · Digest
-- 2026-08-25 · <span class="tl-product tl-p22">**Microsoft 365 Copilot**</span> · [[Changes/Microsoft 365 Copilot/2026-08-25-updated-copilot-notebooks-ux-web-microsoft-365-copilot|Updated Copilot Notebooks UX Web (Microsoft 365 Copilot)]] · Change
 - 2026-08-25 · <span class="tl-product tl-p26">**Open WebUI**</span> · [[Changes/Open WebUI/2026-08-25-12-editor-experience-changes-in-v0-11-1|12 Editor Experience changes in v0.11.1]] · Digest
 - 2026-08-23 · <span class="tl-product tl-p5">**Cline**</span> · [[Changes/Cline/2026-08-23-restore-task-completion-telemetry-for-interactive-sessions-a-share-of-interactiv|Restore task completion telemetry for interactive sessions]] · Change
 - 2026-08-21 · <span class="tl-product tl-p4">**Claude Code**</span> · [[Changes/Claude Code/2026-08-21-claude-in-chrome-clear-now-closes-the-session-s-chrome-tab-group-and-empty-group|Claude in Chrome]] · Change
 - 2026-08-21 · <span class="tl-product tl-p5">**Cline**</span> · [[Changes/Cline/2026-08-21-show-the-diff-edit-view-for-multi-line-edits-in-files-with-crlf-line-endings|Show the diff edit view for multi-line edits in files with CRLF line endings]] · Change
 - 2026-08-20 · <span class="tl-product tl-p6">**Codex CLI**</span> · [[Changes/Codex CLI/2026-08-20-5-editor-experience-changes-in-rust-v0-149-0|5 Editor Experience changes in rust-v0.149.0]] · Digest
 - 2026-08-20 · <span class="tl-product tl-p16">**Google Antigravity**</span> · [[Changes/Google Antigravity/2026-08-20-hovering-over-a-file-s-comment-count-pill-now-previews-all-comments-on-that-file|Hovering over a file's comment count pill now previews all comments on that file…]] · Change
-- 2026-08-20 · <span class="tl-product tl-p17">**HeyGen**</span> · [[Changes/HeyGen/2026-08-20-your-avatar-doesn-t-have-to-be-stuck-with-the-day-you-recorded-it-edit-look-lets|Your avatar doesn't have to be stuck with the day you recorded it]] · Change
 - 2026-08-20 · <span class="tl-product tl-p18">**Kimi Code**</span> · [[Changes/Kimi Code/2026-08-20-edit-and-write-now-require-reading-an-existing-file-before-modifying-it|Edit and Write now require reading an existing file before modifying it]] · Change
 - 2026-08-20 · <span class="tl-product tl-p34">**Runway**</span> · [[Changes/Runway/2026-08-20-agents-can-now-list-workflows-in-your-workspace-open-one-in-the-web-app-editor-t|Workflow Support in Runway MCP]] · Change
 - 2026-08-19 · <span class="tl-product tl-p9">**Devin**</span> · [[Changes/Devin/2026-08-19-faster-pr-tab|Faster PR Tab]] · Change
@@ -569,7 +684,6 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 - 2026-08-09 · <span class="tl-product tl-p5">**Cline**</span> · [[Changes/Cline/2026-08-09-restore-the-view-changes-button-on-completion-rows-backed-by-sdk-checkpoints-so|Restore the "View Changes" button on completion rows, backed by SDK checkpoints…]] · Change
 - 2026-08-07 · <span class="tl-product tl-p16">**Google Antigravity**</span> · [[Changes/Google Antigravity/2026-08-07-2-editor-experience-changes-in-hub-v2-6-0-faster-long-conversations|2 Editor Experience changes in HUB v2.6.0 — Faster long conversations…]] · Digest
 - 2026-08-07 · <span class="tl-product tl-p34">**Runway**</span> · [[Changes/Runway/2026-08-07-leave-feedback-directly-on-an-image-or-video-with-the-new-comments-tab-pin-comme|Comments on Assets]] · Change
-- 2026-08-05 · <span class="tl-product tl-p29">**OpenHands**</span> · [[Changes/OpenHands/2026-08-05-chore-deps-bump-monaco-editor-from-0-55-1-to-0-56-0-in-the-monaco-group-across-1|chore(deps): bump monaco-editor from 0.55.1 to 0.56.0 in the monaco group across 1…]] · Change
 - 2026-08-04 · <span class="tl-product tl-p4">**Claude Code**</span> · [[Changes/Claude Code/2026-08-04-changed-emoji-autocomplete-to-accept-common-alternate-shortcodes-like-thumbsup-t|Changed emoji autocomplete to accept common alternate shortcodes like :thumbsup:…]] · Change
 - 2026-08-04 · <span class="tl-product tl-p25">**Ollama**</span> · [[Changes/Ollama/2026-08-04-tui-fixes-pipe-delimited-prose-no-longer-renders-as-a-table-enter-accepts-the-hi|TUI fixes: pipe-delimited prose no longer renders as a table, Enter accepts…]] · Change
 - 2026-08-03 · <span class="tl-product tl-p15">**GitHub Copilot CLI**</span> · [[Changes/GitHub Copilot CLI/2026-08-03-2-editor-experience-changes-in-v1-0-78|2 Editor Experience changes in v1.0.78]] · Digest
@@ -662,7 +776,6 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 - 2026-06-12 · <span class="tl-product tl-p37">**Synthesia**</span> · [[Changes/Synthesia/2026-06-12-a-set-of-small-but-satisfying-editor-improvements-to-resizing-trimming-stock-sea|10 improvements to your Editor experience]] · Change
 - 2026-06-10 · <span class="tl-product tl-p18">**Kimi Code**</span> · [[Changes/Kimi Code/2026-06-10-tighten-file-tool-guidance-to-route-incremental-edits-through-edit|Tighten file tool guidance to route incremental edits through Edit]] · Change
 - 2026-06-10 · <span class="tl-product tl-p29">**OpenHands**</span> · [[Changes/OpenHands/2026-06-10-removed-app-tab-from-conversation-by-neubig-in-https-github-com-openhands-openha|Removed App tab from conversation]] · Change
-- 2026-06-10 · <span class="tl-product tl-p38">**Windsurf**</span> · [[Changes/Windsurf/2026-06-10-the-3-1-series-builds-on-the-devin-desktop-rebrand-with-a-smoother-agent-editor|The 3.1 series builds on the Devin Desktop rebrand with a smoother Agent/Editor…]] · Change
 - 2026-06-09 · <span class="tl-product tl-p6">**Codex CLI**</span> · [[Changes/Codex CLI/2026-06-09-4-editor-experience-changes-in-rust-v0-139-0|4 Editor Experience changes in rust-v0.139.0]] · Digest
 - 2026-06-09 · <span class="tl-product tl-p15">**GitHub Copilot CLI**</span> · [[Changes/GitHub Copilot CLI/2026-06-09-4-editor-experience-changes-in-v1-0-61|4 Editor Experience changes in v1.0.61]] · Digest
 - 2026-06-09 · <span class="tl-product tl-p18">**Kimi Code**</span> · [[Changes/Kimi Code/2026-06-09-rework-file-reference-completion-in-the-tui|Rework file reference completion in the TUI]] · Change
@@ -670,7 +783,6 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 - 2026-06-08 · <span class="tl-product tl-p6">**Codex CLI**</span> · [[Changes/Codex CLI/2026-06-08-3-editor-experience-changes-in-rust-v0-138-0|3 Editor Experience changes in rust-v0.138.0]] · Digest
 - 2026-06-08 · <span class="tl-product tl-p39">**v0**</span> · [[Changes/v0/2026-06-08-v0-can-now-write-sql-for-you-in-db-studio-describe-the-query-you-want-and-v0-dra|v0 can now write SQL for you in DB Studio]] · Change
 - 2026-06-05 · <span class="tl-product tl-p15">**GitHub Copilot CLI**</span> · [[Changes/GitHub Copilot CLI/2026-06-05-3-editor-experience-changes-in-v1-0-60|3 Editor Experience changes in v1.0.60]] · Digest
-- 2026-06-05 · <span class="tl-product tl-p18">**Kimi Code**</span> · [[Changes/Kimi Code/2026-06-05-support-multiline-edits-when-managing-upcoming-goals|Support multiline edits when managing upcoming goals]] · Change
 - 2026-06-05 · <span class="tl-product tl-p28">**OpenCode**</span> · [[Changes/OpenCode/2026-06-05-3-editor-experience-changes-in-v1-16-2|3 Editor Experience changes in v1.16.2]] · Digest
 - 2026-06-05 · <span class="tl-product tl-p28">**OpenCode**</span> · [[Changes/OpenCode/2026-06-05-2-editor-experience-changes-in-v1-16-0|2 Editor Experience changes in v1.16.0]] · Digest
 - 2026-06-04 · <span class="tl-product tl-p18">**Kimi Code**</span> · [[Changes/Kimi Code/2026-06-04-2-editor-experience-changes-in-kimi-code-0-10-0|2 Editor Experience changes in Kimi Code 0.10.0]] · Digest
@@ -711,7 +823,6 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 - 2026-05-15 · <span class="tl-product tl-p39">**v0**</span> · [[Changes/v0/2026-05-15-reloading-the-preview-iframe-in-safari-shows-the-open-preview-in-new-tab-message|Reloading the preview iframe in Safari shows the "Open preview in new tab" message…]] · Change
 - 2026-05-14 · <span class="tl-product tl-p8">**Descript**</span> · [[Changes/Descript/2026-05-14-improved-edit-reviews|Improved edit reviews]] · Change
 - 2026-05-13 · <span class="tl-product tl-p7">**Cursor**</span> · [[Changes/Cursor/2026-05-13-improved-pr-tabs-by-adding-clearer-review-states-better-reviewer-thread-visibili|Improved PR tabs by adding clearer review states, better reviewer/thread visibility…]] · Change
-- 2026-05-13 · <span class="tl-product tl-p19">**Krea**</span> · [[Changes/Krea/2026-05-13-recipients-can-generate-using-your-moodboard-but-not-edit-it|Recipients can generate using your moodboard, but not edit it]] · Change
 - 2026-05-13 · <span class="tl-product tl-p28">**OpenCode**</span> · [[Changes/OpenCode/2026-05-13-core-autocomplete-configured-mentions-in-prompts|Core Autocomplete configured @mentions in prompts]] · Change
 - 2026-05-12 · <span class="tl-product tl-p10">**Dify**</span> · [[Changes/Dify/2026-05-12-2-editor-experience-changes-in-1-14-1|2 Editor Experience changes in 1.14.1]] · Digest
 - 2026-05-12 · <span class="tl-product tl-p15">**GitHub Copilot CLI**</span> · [[Changes/GitHub Copilot CLI/2026-05-12-read-only-gh-cli-commands-list-view-status-diff-etc-are-auto-approved-without-pr|Read-only gh CLI commands (list, view, status, diff, etc.) are auto-approved without…]] · Change
@@ -756,7 +867,6 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 - 2026-04-17 · <span class="tl-product tl-p24">**Notion**</span> · [[Changes/Notion/2026-04-17-connect-your-calendar-and-inbox-from-a-new-dedicated-tab-in-your-settings-after|Mail & Calendar, now in your settings]] · Change
 - 2026-04-17 · <span class="tl-product tl-p32">**Recraft**</span> · [[Changes/Recraft/2026-04-17-edit-images-with-ai-directly-in-your-browser-from-any-webpage-generate-visuals-r|Edit images with AI directly in your browser, from any webpage]] · Change
 - 2026-04-16 · <span class="tl-product tl-p4">**Claude Code**</span> · [[Changes/Claude Code/2026-04-16-transcript-view-footer-now-shows-dump-to-scrollback-and-v-open-in-editor-shortcu|Transcript view footer now shows  (dump to scrollback) and v (open in editor)…]] · Change
-- 2026-04-16 · <span class="tl-product tl-p8">**Descript**</span> · [[Changes/Descript/2026-04-16-underlord-https-help-descript-com-hc-en-us-articles-36803785502221-underlord-bet|Underlord…]] · Change
 - 2026-04-16 · <span class="tl-product tl-p15">**GitHub Copilot CLI**</span> · [[Changes/GitHub Copilot CLI/2026-04-16-a-clear-error-message-is-displayed-when-the-configured-editor-cannot-be-launched|A clear error message is displayed when the configured editor cannot be launched]] · Change
 - 2026-04-16 · <span class="tl-product tl-p25">**Ollama**</span> · [[Changes/Ollama/2026-04-16-hermes-and-github-copilot-cli-in-ollama-launch-added-both-integrations-which-can|Hermes and GitHub Copilot CLI in ollama launch. Added both integrations…]] · Change
 - 2026-04-16 · <span class="tl-product tl-p28">**OpenCode**</span> · [[Changes/OpenCode/2026-04-16-core-fixed-github-copilot-overbilling-issue|Core Fixed Github Copilot overbilling issue]] · Change
@@ -802,7 +912,6 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 - 2026-03-19 · <span class="tl-product tl-p4">**Claude Code**</span> · [[Changes/Claude Code/2026-03-19-improved-permissions-tab-and-arrow-keys-now-switch-tabs-from-within-a-list|Improved /permissions — Tab and arrow keys now switch tabs from within a list]] · Change
 - 2026-03-18 · <span class="tl-product tl-p15">**GitHub Copilot CLI**</span> · [[Changes/GitHub Copilot CLI/2026-03-18-mouse-scroll-works-correctly-in-tmux-after-returning-from-an-external-editor|Mouse scroll works correctly in tmux after returning from an external editor]] · Change
 - 2026-03-17 · <span class="tl-product tl-p4">**Claude Code**</span> · [[Changes/Claude Code/2026-03-17-vscode-improved-plan-preview-tab-titles-to-use-the-plan-s-heading-instead-of-cla|VSCode Improved plan preview tab titles to use the plan's heading instead…]] · Change
-- 2026-03-17 · <span class="tl-product tl-p8">**Descript**</span> · [[Changes/Descript/2026-03-17-improved-contrast-in-dark-mode|Improved contrast in Dark mode]] · Change
 - 2026-03-17 · <span class="tl-product tl-p10">**Dify**</span> · [[Changes/Dify/2026-03-17-8-editor-experience-changes-in-1-13-1|8 Editor Experience changes in 1.13.1]] · Digest
 - 2026-03-17 · <span class="tl-product tl-p14">**Gemini CLI**</span> · [[Changes/Gemini CLI/2026-03-17-feat-core-improve-file-autocomplete-to-prioritize-filenames-by-sehoon38-in-https|feat(core): improve @file autocomplete to prioritize filenames]] · Change
 - 2026-03-17 · <span class="tl-product tl-p15">**GitHub Copilot CLI**</span> · [[Changes/GitHub Copilot CLI/2026-03-17-tab-bar-selected-tab-uses-compact-label-style-with-cleaner-spacing|Tab bar selected tab uses compact label style with cleaner spacing]] · Change
@@ -869,7 +978,6 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 - 2026-02-11 · <span class="tl-product tl-p17">**HeyGen**</span> · [[Changes/HeyGen/2026-02-11-if-you-ve-been-exporting-to-capcut-or-another-editor-just-to-add-captions-and-ef|If you've been exporting to CapCut or another editor just to add captions…]] · Change
 - 2026-02-10 · <span class="tl-product tl-p14">**Gemini CLI**</span> · [[Changes/Gemini CLI/2026-02-10-3-editor-experience-changes-in-v0-28-0|3 Editor Experience changes in v0.28.0]] · Digest
 - 2026-02-10 · <span class="tl-product tl-p28">**OpenCode**</span> · [[Changes/OpenCode/2026-02-10-4-editor-experience-changes-in-v1-1-54|4 Editor Experience changes in v1.1.54]] · Digest
-- 2026-02-10 · <span class="tl-product tl-p39">**v0**</span> · [[Changes/v0/2026-02-10-improved-file-diff-view-to-show-lines-changed|Improved file diff view to show lines changed]] · Change
 - 2026-02-10 · <span class="tl-product tl-p39">**v0**</span> · [[Changes/v0/2026-02-10-improved-vs-code-editor-layout-with-activity-bar-at-top-by-default|Improved VS Code editor layout with activity bar at top by default]] · Change
 - 2026-02-09 · <span class="tl-product tl-p39">**v0**</span> · [[Changes/v0/2026-02-09-synced-project-and-chat-names-to-editor-explorer-header|Synced project and chat names to editor explorer header]] · Change
 - 2026-02-05 · <span class="tl-product tl-p6">**Codex CLI**</span> · [[Changes/Codex CLI/2026-02-05-steer-mode-is-now-stable-and-enabled-by-default-so-enter-sends-immediately-durin|Steer mode is now stable and enabled by default, so Enter sends immediately during…]] · Change
@@ -935,7 +1043,7 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 </details>
 
 <details class="disclosure">
-<summary>2025 · 287 entries (Aider 6 · ChatGPT 1 · Claude Code 1 · Cline 24 · Codex CLI 13 · Cursor 14 · Descript 34 · Devin 15 · Dify 16 · ElevenLabs 1 · Gamma 2 · Gemini 1 · Gemini CLI 27 · GitHub Copilot CLI 27 · Google Antigravity 1 · HeyGen 4 · LM Studio 6 · Lovable 17 · Midjourney 5 · Notion 1 · Ollama 1 · Open WebUI 17 · OpenCode 2 · OpenHands 11 · Raycast 8 · Recraft 1 · Replit 10 · Suno 1 · Superwhisper 1 · Synthesia 2 · Windsurf 12 · v0 5)</summary>
+<summary>2025 · 281 entries (Aider 4 · ChatGPT 1 · Claude Code 1 · Cline 24 · Codex CLI 13 · Cursor 14 · Descript 33 · Devin 15 · Dify 16 · ElevenLabs 1 · Gamma 2 · Gemini 1 · Gemini CLI 26 · GitHub Copilot CLI 27 · Google Antigravity 1 · HeyGen 4 · LM Studio 6 · Lovable 17 · Midjourney 4 · Ollama 1 · Open WebUI 17 · OpenCode 2 · OpenHands 11 · Raycast 8 · Recraft 1 · Replit 10 · Suno 1 · Superwhisper 1 · Synthesia 2 · Windsurf 12 · v0 5)</summary>
 
 **2025-12**
 
@@ -965,7 +1073,6 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 **2025-10**
 
 - 2025-10-30 · <span class="tl-product tl-p39">**v0**</span> · [[Changes/v0/2025-10-30-you-can-now-edit-images-using-nano-banana-in-v0-turn-on-design-mode-select-an-im|Image Editing with Nano Banana]] · Change
-- 2025-10-23 · <span class="tl-product tl-p8">**Descript**</span> · [[Changes/Descript/2025-10-23-new-in-editor-save-keyframes-from-your-timeline|New in Editor—Save keyframes from your timeline]] · Launch
 - 2025-10-23 · <span class="tl-product tl-p8">**Descript**</span> · [[Changes/Descript/2025-10-23-edit-image-and-video-from-the-media-library|Edit image and video from the media library]] · Launch
 - 2025-10-22 · <span class="tl-product tl-p15">**GitHub Copilot CLI**</span> · [[Changes/GitHub Copilot CLI/2025-10-22-added-quit-as-an-alias-of-exit-fixes-https-github-com-github-copilot-cli-issues|Added /quit as an alias of /exit…]] · Change
 - 2025-10-21 · <span class="tl-product tl-p39">**v0**</span> · [[Changes/v0/2025-10-21-you-can-now-preview-markdown-and-svgs-inside-v0-s-editor|Markdown and SVG Preview]] · Change
@@ -1024,6 +1131,7 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 **2025-04**
 
 - 2025-04-23 · <span class="tl-product tl-p23">**Midjourney**</span> · [[Changes/Midjourney/2025-04-23-lots-of-editor-improvements|Lots of editor improvements]] · Launch
+- 2025-04-22 · <span class="tl-product tl-p8">**Descript**</span> · [[Changes/Descript/2025-04-22-agent-underlord|Agent Underlord]] · Launch
 - 2025-04-18 · <span class="tl-product tl-p33">**Replit**</span> · [[Changes/Replit/2025-04-18-dev-preview-url-education|Dev preview URL education]] · Launch
 - 2025-04-08 · <span class="tl-product tl-p8">**Descript**</span> · [[Changes/Descript/2025-04-08-editor-updates|Editor updates]] · Launch
 - 2025-04-08 · <span class="tl-product tl-p8">**Descript**</span> · [[Changes/Descript/2025-04-08-a-new-look-for-the-editor-recorder|A new look for the Editor recorder]] · Launch
@@ -1050,12 +1158,11 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 - 2025-01-27 · <span class="tl-product tl-p11">**ElevenLabs**</span> · [[Changes/ElevenLabs/2025-01-27-api|API]] · Launch
 - 2025-01-20 · <span class="tl-product tl-p20">**LM Studio**</span> · [[Changes/LM Studio/2025-01-20-new-hardware-tab-in-mission-control-open-with-cmd-ctrl-shift-h|New: Hardware tab in Mission Control]] · Change
 - 2025-01-10 · <span class="tl-product tl-p33">**Replit**</span> · [[Changes/Replit/2025-01-10-shell-bash-completion|Shell bash completion]] · Launch
-- 2025-01-07 · <span class="tl-product tl-p8">**Descript**</span> · [[Changes/Descript/2025-01-07-editor-updates|Editor updates]] · Launch
 - 2025-01-07 · <span class="tl-product tl-p8">**Descript**</span> · [[Changes/Descript/2025-01-07-batch-exports-now-available-for-translations|Batch exports now available for Translations]] · Launch
 - 2025-01-07 · <span class="tl-product tl-p8">**Descript**</span> · [[Changes/Descript/2025-01-07-with-our-first-update-back-from-the-holidays-we-re-adding-a-new-way-to-export-yo|With our first update back from the holidays, we’re adding a new way to export…]] · Policy
 
 <details class="disclosure">
-<summary>Fixes, digests and other changes · 206 (Aider 5 · ChatGPT 1 · Claude Code 1 · Cline 24 · Codex CLI 13 · Cursor 9 · Descript 5 · Devin 8 · Dify 15 · Gamma 2 · Gemini CLI 27 · GitHub Copilot CLI 26 · Google Antigravity 1 · HeyGen 1 · LM Studio 5 · Lovable 11 · Midjourney 3 · Notion 1 · Ollama 1 · Open WebUI 17 · OpenCode 2 · OpenHands 11 · Raycast 7 · Suno 1 · Synthesia 2 · Windsurf 5 · v0 2)</summary>
+<summary>Fixes, digests and other changes · 201 (Aider 3 · ChatGPT 1 · Claude Code 1 · Cline 24 · Codex CLI 13 · Cursor 9 · Descript 5 · Devin 8 · Dify 15 · Gamma 2 · Gemini CLI 26 · GitHub Copilot CLI 26 · Google Antigravity 1 · HeyGen 1 · LM Studio 5 · Lovable 11 · Midjourney 2 · Ollama 1 · Open WebUI 17 · OpenCode 2 · OpenHands 11 · Raycast 7 · Suno 1 · Synthesia 2 · Windsurf 5 · v0 2)</summary>
 
 **2025-12**
 
@@ -1094,12 +1201,9 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 
 - 2025-11-27 · <span class="tl-product tl-p5">**Cline**</span> · [[Changes/Cline/2025-11-27-2-editor-experience-changes-in-v3-38-3|2 Editor Experience changes in v3.38.3]] · Digest
 - 2025-11-26 · <span class="tl-product tl-p10">**Dify**</span> · [[Changes/Dify/2025-11-26-introduced-a-broad-set-of-workflow-editor-improvements-including-ui-refinement-s|Introduced a broad set of workflow-editor improvements, including UI refinement…]] · Change
-- 2025-11-26 · <span class="tl-product tl-p14">**Gemini CLI**</span> · [[Changes/Gemini CLI/2025-11-26-restore-keyboard-mode-when-exiting-the-editor-by-scidomino-in-https-github-com-g|Restore keyboard mode when exiting the editor]] · Change
 - 2025-11-21 · <span class="tl-product tl-p7">**Cursor**</span> · [[Changes/Cursor/2025-11-21-4-editor-experience-changes-in-2-1|4 Editor Experience changes in 2.1]] · Digest
 - 2025-11-20 · <span class="tl-product tl-p23">**Midjourney**</span> · [[Changes/Midjourney/2025-11-20-the-hide-filter-has-changed-to-trash-now-when-you-trash-a-creation-it-won-t-be-v|The “Hide” filter has changed to “Trash”]] · Change
-- 2025-11-20 · <span class="tl-product tl-p23">**Midjourney**</span> · [[Changes/Midjourney/2025-11-20-the-mobile-editor-doesn-t-glitch|The mobile editor doesn’t glitch]] · Change
 - 2025-11-19 · <span class="tl-product tl-p6">**Codex CLI**</span> · [[Changes/Codex CLI/2025-11-19-use-shared-network-gating-helper-in-chat-completion-tests-6461-aibrahim|Use shared network gating helper in chat completion tests (♯6461) — @aibrahim]] · Change
-- 2025-11-17 · <span class="tl-product tl-p24">**Notion**</span> · [[Changes/Notion/2025-11-17-create-a-two-way-sync-with-notion-calendar-and-your-databases-now-you-can-edit-t|Create a two-way sync with Notion Calendar and your databases!]] · Change
 - 2025-11-14 · <span class="tl-product tl-p14">**Gemini CLI**</span> · [[Changes/Gemini CLI/2025-11-14-add-expected-replacements-to-smart-edit-tool-by-scidomino-in-https-github-com-go|Add expected_replacements to smart-edit tool]] · Change
 - 2025-11-13 · <span class="tl-product tl-p10">**Dify**</span> · [[Changes/Dify/2025-11-13-refactor-web-reuse-the-same-edit-custom-collection-modal-component-and-fix-the-p|refactor(web): reuse the same edit-custom-collection-modal component, and fix…]] · Change
 - 2025-11-12 · <span class="tl-product tl-p15">**GitHub Copilot CLI**</span> · [[Changes/GitHub Copilot CLI/2025-11-12-3-editor-experience-changes-in-v0-0-355|3 Editor Experience changes in v0.0.355]] · Digest
@@ -1217,7 +1321,6 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 
 **2025-06**
 
-- 2025-06-27 · <span class="tl-product tl-p1">**Aider**</span> · [[Changes/Aider/2025-06-27-improved-github-copilot-token-handling-with-better-validation-and-error-messages|Improved GitHub Copilot token handling with better validation and error messages…]] · Change
 - 2025-06-26 · <span class="tl-product tl-p8">**Descript**</span> · [[Changes/Descript/2025-06-26-there-s-also-a-new-dropdown-view-menu-in-the-upper-lefthand-side-of-the-screen-r|There’s also a new dropdown View menu in the upper lefthand side of the screen…]] · Change
 - 2025-06-25 · <span class="tl-product tl-p20">**LM Studio**</span> · [[Changes/LM Studio/2025-06-25-cmd-shift-e-on-mac-or-ctrl-shift-e-on-pc-always-opens-the-system-prompt-editor-f|Cmd + Shift + E on Mac or Ctrl + Shift + E on PC always opens the system prompt…]] · Change
 - 2025-06-17 · <span class="tl-product tl-p31">**Raycast**</span> · [[Changes/Raycast/2025-06-17-2-editor-experience-changes-in-raycast-ios-1-0-5|2 Editor Experience changes in Raycast ios 1.0.5]] · Digest
@@ -1267,7 +1370,6 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 - 2025-03-28 · <span class="tl-product tl-p21">**Lovable**</span> · [[Changes/Lovable/2025-03-28-supabase-functions-now-get-deployed-when-updated-in-code-editor-also-supabase-fu|Supabase functions now get deployed when updated in code editor]] · Change
 - 2025-03-23 · <span class="tl-product tl-p5">**Cline**</span> · [[Changes/Cline/2025-03-23-add-fix-with-cline-code-action-when-you-see-a-lightbulb-icon-in-your-editor-you|Add Fix with Cline code action - when you see a lightbulb icon in your editor, you…]] · Change
 - 2025-03-23 · <span class="tl-product tl-p7">**Cursor**</span> · [[Changes/Cursor/2025-03-23-0-48-2-allows-users-to-accept-reject-file-edited-in-another-chat-tab|0.48.2 - Allows users to accept/reject file edited in another chat tab]] · Change
-- 2025-03-21 · <span class="tl-product tl-p1">**Aider**</span> · [[Changes/Aider/2025-03-21-added-commands-to-switch-between-model-types-editor-model-for-editor-model-and-w|Added commands to switch between model types]] · Change
 - 2025-03-19 · <span class="tl-product tl-p9">**Devin**</span> · [[Changes/Devin/2025-03-19-tag-sessions-with-custom-tags-that-you-can-filter-by-in-the-session-manager-clic|Tag sessions with custom tags that you can filter by in the Session Manager]] · Change
 - 2025-03-19 · <span class="tl-product tl-p9">**Devin**</span> · [[Changes/Devin/2025-03-19-easily-tag-file-name-to-reference-files-in-devin-s-input-box-so-devin-can-quickl|Easily tag @file_name to reference files in Devin's input box so Devin can quickly…]] · Change
 - 2025-03-19 · <span class="tl-product tl-p31">**Raycast**</span> · [[Changes/Raycast/2025-03-19-focus-added-a-toggle-in-the-extension-setting-to-allow-all-websites-in-allow-mod|Focus: Added a toggle in the extension setting to allow all websites in Allow mode…]] · Change
@@ -1304,7 +1406,7 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 </details>
 
 <details class="disclosure">
-<summary>2024 · 141 entries (Aider 18 · AnythingLLM 3 · Cline 7 · Cursor 20 · Descript 23 · Devin 9 · Dify 13 · Gamma 7 · Gemini 1 · Midjourney 6 · Notion 5 · Open WebUI 14 · OpenHands 3 · Raycast 4 · Replit 3 · Suno 2 · Superwhisper 3)</summary>
+<summary>2024 · 137 entries (Aider 18 · AnythingLLM 3 · Cline 7 · Cursor 19 · Descript 21 · Devin 9 · Dify 13 · Gamma 7 · Gemini 1 · Midjourney 6 · Notion 5 · Open WebUI 14 · OpenHands 3 · Raycast 4 · Replit 3 · Suno 2 · Superwhisper 2)</summary>
 
 **2024-12**
 
@@ -1327,11 +1429,9 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 
 - 2024-10-23 · <span class="tl-product tl-p8">**Descript**</span> · [[Changes/Descript/2024-10-23-editor-updates|Editor updates]] · Launch
 - 2024-10-23 · <span class="tl-product tl-p23">**Midjourney**</span> · [[Changes/Midjourney/2024-10-23-the-image-editor|The image editor]] · Launch
-- 2024-10-08 · <span class="tl-product tl-p8">**Descript**</span> · [[Changes/Descript/2024-10-08-editor-updates|Editor Updates]] · Launch
 
 **2024-09**
 
-- 2024-09-25 · <span class="tl-product tl-p8">**Descript**</span> · [[Changes/Descript/2024-09-25-additional-editor-updates|Additional editor updates]] · Launch
 - 2024-09-25 · <span class="tl-product tl-p24">**Notion**</span> · [[Changes/Notion/2024-09-25-generate-edit-docs-in-your-own-style|Generate & edit docs in your own style]] · Launch
 - 2024-09-10 · <span class="tl-product tl-p8">**Descript**</span> · [[Changes/Descript/2024-09-10-editor-updates|Editor updates]] · Launch
 - 2024-09-10 · <span class="tl-product tl-p8">**Descript**</span> · [[Changes/Descript/2024-09-10-edit-for-clarity-w-ai-speech|Edit for clarity w/ AI speech]] · Launch
@@ -1383,7 +1483,7 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 - 2024-01-16 · <span class="tl-product tl-p8">**Descript**</span> · [[Changes/Descript/2024-01-16-introducing-our-newest-ai-action-edit-for-clarity-https-help-descript-com-hc-en|Introducing our newest AI Action, Edit…]] · Launch
 
 <details class="disclosure">
-<summary>Fixes, digests and other changes · 98 (Aider 18 · AnythingLLM 3 · Cline 7 · Cursor 20 · Descript 2 · Dify 13 · Gamma 6 · Midjourney 2 · Notion 2 · Open WebUI 13 · OpenHands 3 · Raycast 3 · Replit 1 · Suno 2 · Superwhisper 3)</summary>
+<summary>Fixes, digests and other changes · 96 (Aider 18 · AnythingLLM 3 · Cline 7 · Cursor 19 · Descript 2 · Dify 13 · Gamma 6 · Midjourney 2 · Notion 2 · Open WebUI 13 · OpenHands 3 · Raycast 3 · Replit 1 · Suno 2 · Superwhisper 2)</summary>
 
 **2024-12**
 
@@ -1480,7 +1580,6 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 - 2024-04-25 · <span class="tl-product tl-p10">**Dify**</span> · [[Changes/Dify/2024-04-25-feat-prompt-editor-support-auto-height-by-content-height-and-fix-some-bugs-by-ia|feat: prompt editor support auto height by content height and fix some bugs]] · Change
 - 2024-04-24 · <span class="tl-product tl-p1">**Aider**</span> · [[Changes/Aider/2024-04-24-allow-repo-map-for-whole-edit-format|Allow repo map for "whole" edit format]] · Change
 - 2024-04-24 · <span class="tl-product tl-p26">**Open WebUI**</span> · [[Changes/Open WebUI/2024-04-24-filereader-optimization-implemented-filereader-initialization-per-image-in-multi|📜 FileReader Optimization]] · Change
-- 2024-04-19 · <span class="tl-product tl-p36">**Superwhisper**</span> · [[Changes/Superwhisper/2024-04-19-rename-speakers-tab-to-segments|Rename speakers tab to Segments]] · Change
 - 2024-04-16 · <span class="tl-product tl-p10">**Dify**</span> · [[Changes/Dify/2024-04-16-3-editor-experience-changes-in-0-6-3|3 Editor Experience changes in 0.6.3]] · Digest
 - 2024-04-12 · <span class="tl-product tl-p7">**Cursor**</span> · [[Changes/Cursor/2024-04-12-copilot-ux-suggestion-previews-now-have-syntax-highlighting-which-we-find-makes|Copilot++ UX: Suggestion previews now have syntax highlighting, which we find makes…]] · Change
 - 2024-04-12 · <span class="tl-product tl-p35">**Suno**</span> · [[Changes/Suno/2024-04-12-2-click-edit-profile|2️⃣ Click Edit Profile]] · Change
@@ -1500,7 +1599,6 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 
 - 2024-02-23 · <span class="tl-product tl-p7">**Cursor**</span> · [[Changes/Cursor/2024-02-23-cursor-is-now-based-on-vs-code-1-86-2-among-other-things-this-adds-sticky-scroll|VS Code 1.86.2]] · Change
 - 2024-02-14 · <span class="tl-product tl-p12">**Gamma**</span> · [[Changes/Gamma/2024-02-14-contributor-block-edit-the-contributors-displayed-by-simply-toggling-on-off-indi|Contributor Block]] · Change
-- 2024-02-09 · <span class="tl-product tl-p7">**Cursor**</span> · [[Changes/Cursor/2024-02-09-copilot-quality-of-life-improvements-show-ghost-text-more-often-toggle-on-off-on|Copilot++ quality of life improvements…]] · Change
 - 2024-02-09 · <span class="tl-product tl-p7">**Cursor**</span> · [[Changes/Cursor/2024-02-09-ai-previews-this-is-an-experimental-new-code-reading-feature-after-enabling-in-t|AI Previews: this is an experimental new code reading feature]] · Change
 - 2024-02-02 · <span class="tl-product tl-p7">**Cursor**</span> · [[Changes/Cursor/2024-02-02-hold-down-cmd-i-over-a-selection-to-heal-the-code-with-gpt-4-useful-for-writing|Cmd-I to Heal]] · Change
 - 2024-02-01 · <span class="tl-product tl-p10">**Dify**</span> · [[Changes/Dify/2024-02-01-feat-prompt-ide-support-change-height-by-iamjoel-in-https-github-com-langgenius|feat: prompt IDE support change height]] · Change
@@ -1524,7 +1622,7 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 </details>
 
 <details class="disclosure">
-<summary>2023 · 71 entries (Aider 8 · Cursor 43 · Descript 6 · Dify 6 · Notion 2 · Raycast 4 · Superwhisper 1 · Synthesia 1)</summary>
+<summary>2023 · 69 entries (Aider 8 · Cursor 43 · Descript 5 · Dify 6 · Notion 2 · Raycast 3 · Superwhisper 1 · Synthesia 1)</summary>
 
 **2023-12**
 
@@ -1535,7 +1633,6 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 **2023-11**
 
 - 2023-11-15 · <span class="tl-product tl-p8">**Descript**</span> · [[Changes/Descript/2023-11-15-ai-script-rewriter|AI Script Rewriter]] · Launch
-- 2023-11-02 · <span class="tl-product tl-p31">**Raycast**</span> · [[Changes/Raycast/2023-11-02-smarter-quick-ai|Smarter Quick AI]] · Launch
 
 **2023-09**
 
@@ -1561,7 +1658,7 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 - 2023-02-21 · <span class="tl-product tl-p8">**Descript**</span> · [[Changes/Descript/2023-02-21-you-can-now-download-your-published-video-directly-from-the-editor-in-the-publis|Download your published video directly from the Editor in the Publish modal]] · Change
 
 <details class="disclosure">
-<summary>Fixes, digests and other changes · 58 (Aider 8 · Cursor 37 · Descript 2 · Dify 6 · Notion 1 · Raycast 2 · Superwhisper 1 · Synthesia 1)</summary>
+<summary>Fixes, digests and other changes · 57 (Aider 8 · Cursor 37 · Descript 1 · Dify 6 · Notion 1 · Raycast 2 · Superwhisper 1 · Synthesia 1)</summary>
 
 **2023-12**
 
@@ -1636,7 +1733,6 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 **2023-04**
 
 - 2023-04-29 · <span class="tl-product tl-p7">**Cursor**</span> · [[Changes/Cursor/2023-04-29-experimental-support-for-multi-file-diffs|Experimental support for multi-file diffs]] · Change
-- 2023-04-17 · <span class="tl-product tl-p8">**Descript**</span> · [[Changes/Descript/2023-04-17-drawer-resizing-the-media-library-and-composition-drawers-are-now-freely-resizab|Drawer resizing: The Media Library and Composition Drawers are now freely…]] · Change
 - 2023-04-16 · <span class="tl-product tl-p7">**Cursor**</span> · [[Changes/Cursor/2023-04-16-nicer-edits-now-work-with-cmd-z|Nicer edits, now work with cmd-Z]] · Change
 - 2023-04-14 · <span class="tl-product tl-p7">**Cursor**</span> · [[Changes/Cursor/2023-04-14-hover-over-an-error-to-have-the-ai-explain-it-fix-it|Hover over an error to have the AI explain it/fix it]] · Change
 - 2023-04-06 · <span class="tl-product tl-p7">**Cursor**</span> · [[Changes/Cursor/2023-04-06-we-ve-transitioned-to-building-cursor-on-top-of-a-fork-of-vscodium-moving-away-f-1497a9|We've transitioned to building Cursor on top of a fork of VSCodium, moving away…]] · Change
@@ -1662,10 +1758,11 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 </details>
 
 <details class="disclosure">
-<summary>2022 · 23 entries (Descript 4 · Notion 14 · Raycast 4 · Synthesia 1)</summary>
+<summary>2022 · 23 entries (Descript 4 · Notion 15 · Raycast 3 · Synthesia 1)</summary>
 
 **2022-12**
 
+- 2022-12-15 · <span class="tl-product tl-p24">**Notion**</span> · [[Changes/Notion/2022-12-15-tabs-in-your-desktop-app|Tabs in your desktop app]] · Launch
 - 2022-12-15 · <span class="tl-product tl-p24">**Notion**</span> · [[Changes/Notion/2022-12-15-easier-edits-for-databases-in-list-view|Easier edits for databases in List view]] · Launch
 - 2022-12-15 · <span class="tl-product tl-p24">**Notion**</span> · [[Changes/Notion/2022-12-15-dependencies|Dependencies]] · Launch
 - 2022-12-14 · <span class="tl-product tl-p37">**Synthesia**</span> · [[Changes/Synthesia/2022-12-14-the-rich-text-editor-is-now-available-for-all-accounts-simplifies-adding-pauses|Rich Text Editor]] · Launch
@@ -1696,7 +1793,7 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 - 2022-01-19 · <span class="tl-product tl-p24">**Notion**</span> · [[Changes/Notion/2022-01-19-select-text-across-multiple-blocks|Select text across multiple blocks]] · Launch
 
 <details class="disclosure">
-<summary>Fixes, digests and other changes · 10 (Descript 3 · Notion 3 · Raycast 4)</summary>
+<summary>Fixes, digests and other changes · 9 (Descript 3 · Notion 3 · Raycast 3)</summary>
 
 **2022-12**
 
@@ -1704,7 +1801,6 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 
 **2022-11**
 
-- 2022-11-23 · <span class="tl-product tl-p31">**Raycast**</span> · [[Changes/Raycast/2022-11-23-export-settings-data-you-can-now-edit-and-view-the-export-password-in-the-comman|Export Settings & Data]] · Change
 - 2022-11-17 · <span class="tl-product tl-p24">**Notion**</span> · [[Changes/Notion/2022-11-17-made-it-easier-to-edit-links-whether-you-re-linking-to-a-notion-page-or-a-url-we|Made it easier to edit links, whether you’re linking to a Notion page or a URL]] · Change
 - 2022-11-15 · <span class="tl-product tl-p8">**Descript**</span> · [[Changes/Descript/2022-11-15-multitrack-screen-recording-https-help-descript-com-hc-en-us-articles-1016588157|Multitrack screen…]] · Change
 
@@ -1734,7 +1830,7 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 </details>
 
 <details class="disclosure">
-<summary>2021 · 23 entries (Descript 10 · Notion 5 · Raycast 8)</summary>
+<summary>2021 · 22 entries (Descript 10 · Notion 5 · Raycast 7)</summary>
 
 **2021-10**
 
@@ -1763,7 +1859,7 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 - 2021-03-08 · <span class="tl-product tl-p31">**Raycast**</span> · [[Changes/Raycast/2021-03-08-new-extensions-preferences|New Extensions Preferences]] · Launch
 
 <details class="disclosure">
-<summary>Fixes, digests and other changes · 15 (Descript 5 · Notion 4 · Raycast 6)</summary>
+<summary>Fixes, digests and other changes · 14 (Descript 5 · Notion 4 · Raycast 5)</summary>
 
 **2021-12**
 
@@ -1776,7 +1872,6 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 
 **2021-08**
 
-- 2021-08-25 · <span class="tl-product tl-p31">**Raycast**</span> · [[Changes/Raycast/2021-08-25-the-configure-command-action-panel-item-on-the-root-search-will-now-always-take|The Configure Command action panel item ( ⌘ ⇧ , ) on the root search will now always…]] · Change
 - 2021-08-10 · <span class="tl-product tl-p8">**Descript**</span> · [[Changes/Descript/2021-08-10-tab-and-shift-tab-now-work-to-cycle-through-fields-in-the-inspector|TAB and Shift-TAB now work to cycle through fields in the inspector]] · Change
 - 2021-08-10 · <span class="tl-product tl-p24">**Notion**</span> · [[Changes/Notion/2021-08-10-buttons-across-the-notion-interface-can-now-be-highlighted-with-the-tab-key-and|Buttons across the Notion interface can now be highlighted with the tab key…]] · Change
 
@@ -1812,14 +1907,7 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 </details>
 
 <details class="disclosure">
-<summary>2020 · 9 entries (Descript 5 · Notion 1 · Raycast 3)</summary>
-
-**2020-11**
-
-- 2020-11-19 · <span class="tl-product tl-p31">**Raycast**</span> · [[Changes/Raycast/2020-11-19-feature-previews|Feature Previews]] · Launch
-
-<details class="disclosure">
-<summary>Fixes, digests and other changes · 8 (Descript 5 · Notion 1 · Raycast 2)</summary>
+<summary>2020 · 8 entries (Descript 5 · Notion 1 · Raycast 2)</summary>
 
 **2020-12**
 
@@ -1840,8 +1928,6 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 
 - 2020-04-14 · <span class="tl-product tl-p8">**Descript**</span> · [[Changes/Descript/2020-04-14-we-automatically-and-invisibly-add-5ms-fades-crossfades-between-clips-the-only-t|We automatically (and invisibly) add 5ms fades/crossfades between clips]] · Change
 - 2020-04-07 · <span class="tl-product tl-p24">**Notion**</span> · [[Changes/Notion/2020-04-07-2-editor-experience-changes-in-better-ipad-app|2 Editor Experience changes in Better iPad app]] · Digest
-
-</details>
 
 </details>
 
@@ -1891,4 +1977,6 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 </details>
 
 </div>
+
+</details>
 <!-- chronolog:end -->

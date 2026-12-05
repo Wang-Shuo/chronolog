@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: policy
-machine_hash: 934c529a6b38dffc8823a7b16b623e0d4401ae04b3936fd480a2387c65e6da26
+machine_hash: f1ce5fd9132fc928d8734e1c1d6eda95b341c25b2284858c1f08a335847990f2
 product: cursor
 product_name: Cursor
 record:
@@ -41,6 +41,13 @@ record:
   theme: pricing-model
   theme_matches: []
   theme_resolution: manual-backfill-review-v1
+  theme_review:
+    rationale: 'Capability evidence also supports this primary theme: Offer an optional
+      paid plan to avoid server-capacity rate limits.'
+    reviewed_on: '2026-11-10'
+    reviewer: Codex · archived-evidence semantic review
+    source_sha256: 5562ffa96232ad74dddf0d4bdab3cf03e2109be5d75903ceb4baa7b5d759ea0e
+    theme: pricing-model
   title: Adds an optional paid plan if you'd like to avoid the server capacity rate
     limits
   type: change
@@ -63,6 +70,8 @@ type: change
 # Adds an optional paid plan if you'd like to avoid the server capacity rate limits
 
 **Cursor** · 2023-03-27 · [[Themes/pricing-model|Pricing Model]] · Policy · [Official source](https://cursor.com/changelog/0-1-9) · from [[Releases/Cursor/cursor-2023-03-27-0-1-9-https-cursor-com-changelog-0-1-9-431f2ddc|v0.1.9 (2023-03-27)]]
+
+Theme classification reviewed: 2026-11-10 · Codex · archived-evidence semantic review. This is not a capability launch-date review.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -88,7 +97,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

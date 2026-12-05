@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: cf4a3c2fbd826b247c521bc74e0959d4fc9f0e98f5477b8c9076d1d5f0236bfc
+machine_hash: 5a48faa16a07886bba8e098a0e02ca88d616d22b4c2cde3f91a4431ab524e31e
 product: replit
 product_name: Replit
 record:
@@ -65,6 +65,8 @@ type: change
 # Chat and asset sharing
 
 **Replit** · 2026-10-23 · [[Themes/collaboration|Collaboration]] · Launch · [Official source](https://docs.replit.com/updates/2026/10/23/changelog) · from [[Releases/Replit/replit-2026-10-23-2026-10-23-22527b8b|Replit updates — 2026-10-23]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -80,7 +82,7 @@ type: change
 
 - [[Changes/Replit/2026-10-23-stripe-atlas-on-replit|Stripe Atlas on Replit]] · Agent Mode
 - [[Changes/Replit/2026-10-23-monitoring-agent|Monitoring Agent]] · Agent Mode
-- [[Changes/Replit/2026-10-23-keep-your-apps-running-when-credits-run-out|Keep your apps running when credits run out]] · Apps and Integrations
+- [[Changes/Replit/2026-10-23-keep-your-apps-running-when-credits-run-out|Keep your apps running when credits run out]] · Pricing Model
 - [[Changes/Replit/2026-10-23-create-and-update-skills-with-agent|Create and update skills with Agent]] · Agent Mode
 <!-- chronolog:end -->
 
@@ -94,7 +96,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
+- Earliest classified record in the tracked set (unreviewed): 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

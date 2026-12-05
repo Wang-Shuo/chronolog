@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: e64ea55b453221fbd1a989bdd50aae77bfdf204d3afc625fec130150ee85dad9
+machine_hash: 6a2fdb9fd77e428cfd82d77f2b11d0803a9d660d2c9264e67711ac204c092c5e
 product: heygen
 product_name: HeyGen
 record:
@@ -46,8 +46,8 @@ record:
   title: 'Why it matters: The best video ideas happen mid-conversation'
   type: change
 related_changes:
-- '[[Changes/HeyGen/2026-02-11-how-it-works-open-any-video-tap-edit-styles-pick-a-template-post|How
-  it works: Open any video → tap Edit Styles → pick a template → post]]'
+- '[[Changes/HeyGen/2026-02-11-pick-from-12-templates-that-automatically-add-visual-hooks-pulled-from-your-scri|Pick
+  from 12 templates that automatically add visual hooks pulled from your script…]]'
 - '[[Changes/HeyGen/2026-02-13-we-ve-launched-heygen-as-a-native-app-inside-chatgpt-s-new-app-store-powered-by|We''ve
   launched HeyGen as a native app inside ChatGPT''s new App Store]]'
 - "[[Changes/HeyGen/2026-02-17-emoji-react-add-a-reaction-to-any-message-to-turn-it-into-a-video-that-winning-c|\U0001F3A5
@@ -63,6 +63,8 @@ type: change
 # Why it matters: The best video ideas happen mid-conversation
 
 **HeyGen** · 2026-02-17 · [[Themes/multimodal|Multimodal Input]] · [Official source](https://heygen.noticeable.news/publications/heygen-is-now-in-slack) · from [[Releases/HeyGen/heygen-2026-02-17-https-heygen-noticeable-news-publications-heygen-is-now-in-slack-a984cef2|🔌 HeyGen is now in Slack]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -90,7 +92,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

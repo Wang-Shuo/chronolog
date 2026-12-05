@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 6ae5f1f8770c618cb39c3a86de4b2b451bca47dd749fdc49e652cb169c60585f
+machine_hash: 02ce98abde95880af11cb008c132d48e56c470122a421e2af1f67da231ac24b6
 product: heygen
 product_name: HeyGen
 record:
@@ -64,6 +64,8 @@ type: change
 # The result is a clean, continuous video from footage you already have, with no…
 
 **HeyGen** · 2026-06-08 · [[Themes/multimodal|Multimodal Input]] · [Official source](https://heygen.noticeable.news/publications/introducing-speech-cleanup) · from [[Releases/HeyGen/heygen-2026-06-08-https-heygen-noticeable-news-publications-introducing-speech-cle-f2468f36|Introducing Speech Cleanup]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -90,7 +92,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

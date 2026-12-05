@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 025f7b2298b16faa4a56ef95085d11dbbe6d5d6143aeeb55ab3ad435cf15b157
+machine_hash: f5213a7b615bd4a91dd7dbf4e01cb9d505de21fa8c80d99d6a5e3475ae72e589
 product: cursor
 product_name: Cursor
 record:
@@ -45,8 +45,8 @@ record:
     provider…
   type: change
 related_changes:
-- '[[Changes/Lovable/2026-08-26-add-your-app-to-slack-as-an-agent|Add your app to
-  Slack as an agent]]'
+- '[[Changes/Google Antigravity/2026-08-26-3-agent-mode-changes-in-hub-v2-11-0-generative-ui-and-ui|3
+  Agent Mode changes in HUB v2.11.0 — Generative UI and UI…]]'
 - '[[Changes/AnythingLLM/2026-08-27-2-agent-mode-changes-in-v1-16-1|2 Agent Mode changes
   in v1.16.1]]'
 - '[[Changes/Claude Code/2026-08-27-3-agent-mode-changes-in-v2-1-248|3 Agent Mode
@@ -63,6 +63,8 @@ type: change
 # Cloud Agents no longer require a connected GitHub or other third-party SCM provider…
 
 **Cursor** · 2026-08-27 · [[Themes/agent-mode|Agent Mode]] · [Official source](https://cursor.com/changelog/start-from-scratch) · from [[Releases/Cursor/cursor-2026-08-27-start-from-scratch-without-a-repo-https-cursor-com-changelog-sta-d75d62ae|Start from scratch, without a repo]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -88,7 +90,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

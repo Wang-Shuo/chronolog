@@ -1,23 +1,24 @@
 ---
 card_id: replit-2026-05-01-c3fe5e
 date: '2026-05-01'
-description: 'Replit · 2026-05-01 · Apps and Integrations: You can now turn on **App
-  monitoring** for any published Replit App and get a real-time uptime check, a colored…'
+description: 'Replit · 2026-05-01 · Agent Mode: You can now turn on **App monitoring**
+  for any published Replit App and get a real-time uptime check, a colored uptime
+  bar in…'
 diffusion:
-  first_in_tracked: '[[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If
-    you have a recording with each speaker with a different microphone, or saved…]]'
+  first_in_tracked: '[[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents,
+    new docs]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 2695
+  lag_days: 1030
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
-  theme: apps-integrations
+  theme: agent-mode
   tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: launch
-machine_hash: 4e412b7e1fce27b6a7cd64df7c3a7bd8908baa62062795b97e12c920f1152ba5
+machine_hash: 91e2cae6cd31a6ba74ada08f666bd5cba3b26e38bcb067a582b2b0a5425ae6ea
 product: replit
 product_name: Replit
 record:
@@ -50,19 +51,19 @@ record:
   slug: replit-app-monitoring-keeps-an-eye-on-your-published-apps
   source_release: replit-2026-05-01-2026-05-01-1a235a49
   source_type: replit_changelog
-  theme: apps-integrations
+  theme: agent-mode
+  theme_resolution: semantic-boundary-review-v1
   title: Replit App Monitoring keeps an eye on your published apps
   type: change
 related_changes:
-- '[[Changes/Notion/2026-05-01-custom-agents-can-now-read-and-reply-in-private-slack-channels-get-started-from|Add
-  Custom Agents to private Slack channels]]'
-- '[[Changes/OpenCode/2026-05-01-core-invalid-remote-mcp-urls-now-fail-with-a-clear-error-instead-of-breaking-set|Core
-  Invalid remote MCP URLs now fail with a clear error instead of breaking setup]]'
-- '[[Changes/OpenHands/2026-05-01-2-apps-and-integrations-changes-in-1-7-0|2 Apps
-  and Integrations changes in 1.7.0]]'
+- '[[Changes/Windsurf/2026-04-29-devin-agent-in-windsurf|Devin Agent in Windsurf]]'
+- '[[Changes/GitHub Copilot CLI/2026-05-01-3-agent-mode-changes-in-v1-0-40|3 Agent
+  Mode changes in v1.0.40]]'
+- '[[Changes/Replit/2026-05-01-create-full-slide-decks-with-agent|Create full Slide
+  Decks with Agent]]'
 source_release: '[[Releases/Replit/replit-2026-05-01-2026-05-01-1a235a49|replit-2026-05-01-2026-05-01-1a235a49]]'
 source_type: replit_changelog
-theme: apps-integrations
+theme: agent-mode
 title: Replit App Monitoring keeps an eye on your published apps
 type: change
 ---
@@ -70,7 +71,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # Replit App Monitoring keeps an eye on your published apps
 
-**Replit** · 2026-05-01 · [[Themes/apps-integrations|Apps and Integrations]] · Launch · [Official source](https://docs.replit.com/updates/2026/05/01/changelog) · from [[Releases/Replit/replit-2026-05-01-2026-05-01-1a235a49|Replit updates — 2026-05-01]]
+**Replit** · 2026-05-01 · [[Themes/agent-mode|Agent Mode]] · Launch · [Official source](https://docs.replit.com/updates/2026/05/01/changelog) · from [[Releases/Replit/replit-2026-05-01-2026-05-01-1a235a49|Replit updates — 2026-05-01]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -83,20 +86,19 @@ type: change
 ## Also in this release
 
 - [[Changes/Replit/2026-05-01-create-full-slide-decks-with-agent|Create full Slide Decks with Agent]] · Agent Mode
-- [[Changes/Replit/2026-05-01-agent|Agent]] · Agent Mode
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Apps and Integrations
+## Nearby in Agent Mode
 
-- Earlier: 2026-05-01 · OpenHands · [[Changes/OpenHands/2026-05-01-2-apps-and-integrations-changes-in-1-7-0|2 Apps and Integrations changes in 1.7.0]]
-- Later: 2026-05-04 · Claude Code · [[Changes/Claude Code/2026-05-04-6-apps-and-integrations-changes-in-v2-1-128|6 Apps and Integrations changes in v2.1.128]]
+- Earlier: 2026-05-01 · GitHub Copilot CLI · [[Changes/GitHub Copilot CLI/2026-05-01-3-agent-mode-changes-in-v1-0-40|3 Agent Mode changes in v1.0.40]]
+- Later: 2026-05-04 · Claude Code · [[Changes/Claude Code/2026-05-04-auto-mode-when-the-classifier-can-t-evaluate-an-action-the-error-now-includes-a|Auto mode: when the classifier can't evaluate an action, the error now includes…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

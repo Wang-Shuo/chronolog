@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 615ddf6c6ede75d1793ae64e81c551dc5557f16af00e02caf99081314b61e18b
+machine_hash: 99a6fd5207ff24c75837a37f4a8a3033b2a014ce94f2b87e0e8d16dd9a699c64
 product: lovable
 product_name: Lovable
 record:
@@ -75,6 +75,8 @@ type: change
 # Try the Lovable API in Postman
 
 **Lovable** · 2026-09-18 · [[Themes/search-browsing|Search and Browsing]] · Launch · [Official source](https://docs.lovable.dev/changelog) · from [[Releases/Lovable/lovable-2026-09-18-2026-09-18-bb95ac6d|Lovable updates — 2026-09-18]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -101,7 +103,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-05-28 · Descript · [[Changes/Descript/2020-05-28-added-ability-to-batch-delete-ignore-search-results|Added ability to batch delete/ignore search results]]
+- Earliest classified record in the tracked set (unreviewed): 2020-05-28 · Descript · [[Changes/Descript/2020-05-28-added-ability-to-batch-delete-ignore-search-results|Added ability to batch delete/ignore search results]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

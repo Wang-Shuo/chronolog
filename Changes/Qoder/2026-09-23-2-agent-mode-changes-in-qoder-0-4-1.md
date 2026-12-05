@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 9e7d84184d7901f123d03c3db6459b3da4e155e15625b7d112bed8698720bfd2
+machine_hash: 213043a768eb04055a9eb6f79a54b5538bd3968b3470f992eae9eb9680f92804
 product: qoder
 product_name: Qoder
 record:
@@ -62,6 +62,8 @@ type: change
 # 2 Agent Mode changes in Qoder 0.4.1
 
 **Qoder** · 2026-09-23 · [[Themes/agent-mode|Agent Mode]] · Digest · [Official source](https://changelog.qoder.com/app#0.4.1) · from [[Releases/Qoder/qoder-2026-09-23-0-4-1-cd1ea33d|Qoder 0.4.1]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -94,7 +96,7 @@ Source: https://changelog.qoder.com/app#0.4.1
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

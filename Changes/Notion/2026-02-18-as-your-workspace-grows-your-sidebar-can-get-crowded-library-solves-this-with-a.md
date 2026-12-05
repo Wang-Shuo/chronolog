@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: fb6346b87c12cb50c49a34029b04f88bb77e189faeff869549f12ab7e66bcbcc
+machine_hash: 8d4f2d3fb9201f4e3b4ef448c047ba60f0d3de13d5a7d40e5f8cf0a48d82d148
 product: notion
 product_name: Notion
 record:
@@ -76,6 +76,8 @@ type: change
 # A home for everything in Library
 
 **Notion** · 2026-02-18 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://www.notion.com/releases/2026-02-18) · from [[Releases/Notion/notion-2026-02-18-https-www-notion-com-releases-2026-02-18-dbffbd1e|A home for everything in Library]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -100,7 +102,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

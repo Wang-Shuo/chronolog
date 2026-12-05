@@ -1,23 +1,23 @@
 ---
 card_id: descript-2025-08-29-f9f9cf
 date: '2025-08-29'
-description: 'Descript · 2025-08-29 · Model Support: While we’re on the topic of new
-  AI models, we’ve also added Eleven Labs V3 as an option for [AI speech…'
+description: 'Descript · 2025-08-29 · Voice and Audio: While we’re on the topic of
+  new AI models, we’ve also added Eleven Labs V3 as an option for [AI speech…'
 diffusion:
-  first_in_tracked: '[[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We
-    made more improvements to the ChatGPT model!]]'
+  first_in_tracked: '[[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support
+    for Inline Notes]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 963
+  lag_days: 2608
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
-  theme: model-support
+  theme: voice
   tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 131118108019c8d576a09a66c24047726d7dd7d6e9bbbd3483b30664919bc7ff
+machine_hash: 6b6d65dfe52923a2dda5ff5a741c22ff04dc362f4118ff0e8746199b9bd050d7
 product: descript
 product_name: Descript
 record:
@@ -46,19 +46,19 @@ record:
   slug: new-in-ai-speakers-eleven-labs-v3
   source_release: descript-2025-08-29-68b1e395b74af4d306806f9e-cb74db75
   source_type: canny_changelog
-  theme: model-support
+  theme: voice
+  theme_resolution: semantic-boundary-review-v1
   title: New in AI Speakers—Eleven Labs V3
   type: change
 related_changes:
-- '[[Changes/Recraft/2025-08-28-we-ve-added-a-new-external-model-nano-banana-available-to-paid-subscribers-only|Recraft
-  adds a new external model — Nano Banana]]'
-- '[[Changes/Recraft/2025-08-28-how-to-edit-with-nano-banana|How to edit with Nano
-  Banana]]'
-- '[[Changes/Descript/2025-08-29-how-to-access-eleven-labs-v3|How to access Eleven
-  Labs V3]]'
+- '[[Changes/Runway/2025-08-20-change-the-voice-of-your-performances-directly-from-within-the-act-two-interface|Voices]]'
+- '[[Changes/Superwhisper/2025-08-20-media-pause-super-mode-improvements|Media Pause
+  & Super Mode Improvements]]'
+- '[[Changes/Open WebUI/2025-08-21-2-voice-and-audio-changes-in-v0-6-23|2 Voice and
+  Audio changes in v0.6.23]]'
 source_release: '[[Releases/Descript/descript-2025-08-29-68b1e395b74af4d306806f9e-cb74db75|descript-2025-08-29-68b1e395b74af4d306806f9e-cb74db75]]'
 source_type: canny_changelog
-theme: model-support
+theme: voice
 title: New in AI Speakers—Eleven Labs V3
 type: change
 ---
@@ -66,7 +66,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # New in AI Speakers—Eleven Labs V3
 
-**Descript** · 2025-08-29 · [[Themes/model-support|Model Support]] · Launch · [Official source](https://feedback.descript.com/changelog/release-roundupaugust-29th-2025) · from [[Releases/Descript/descript-2025-08-29-68b1e395b74af4d306806f9e-cb74db75|Release roundup—August 29th, 2025]]
+**Descript** · 2025-08-29 · [[Themes/voice|Voice and Audio]] · Launch · [Official source](https://feedback.descript.com/changelog/release-roundupaugust-29th-2025) · from [[Releases/Descript/descript-2025-08-29-68b1e395b74af4d306806f9e-cb74db75|Release roundup—August 29th, 2025]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -91,16 +93,16 @@ type: change
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Model Support
+## Nearby in Voice and Audio
 
-- Earlier: 2025-08-28 · Recraft · [[Changes/Recraft/2025-08-28-how-to-edit-with-nano-banana|How to edit with Nano Banana]]
-- Later: 2025-09-02 · Codex CLI · [[Changes/Codex CLI/2025-09-02-2-model-support-changes-in-rust-v0-28-0|2 Model Support changes in rust-v0.28.0]]
+- Earlier: 2025-08-21 · Open WebUI · [[Changes/Open WebUI/2025-08-21-2-voice-and-audio-changes-in-v0-6-23|2 Voice and Audio changes in v0.6.23]]
+- Later: 2025-09-01 · ElevenLabs · [[Changes/ElevenLabs/2025-09-01-convai-packages|ConvAI packages]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

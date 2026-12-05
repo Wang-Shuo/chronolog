@@ -1,0 +1,46 @@
+
+Apply these decision checks in order before selecting the single category. They
+clarify the definitions above; they do not add categories or authorize guessing.
+
+1. Evaluate the entry's own evidence. A release title can identify the topic but
+cannot turn a marketing encouragement, tutorial step, or documentation edit into
+an announced change. An entry that only explains how to use an existing feature
+is Non-event. A change to documentation about a model is not model availability.
+
+2. Identify the thing whose behavior actually changes, and the before/after action.
+Do not classify from a product's usual purpose, a commit-scope word, a platform,
+or the release's broader topic. When the record announces several independent
+changes with no principal one, select Other changes even if all use the same API.
+An unexplained new tool or a substantive feature outside the taxonomy also goes
+to Other changes; placing a new feature in a sidebar does not make it UI polish.
+
+3. For repairs, keep the specific capability when it is the changed object. A web
+retrieval result repair remains Search and Browsing. A model's compatibility,
+new supported model variant, or model-specific reasoning behavior remains Model
+Support. An external API's interoperability repair remains Apps and Integrations.
+Use Reliability and Performance for cross-cutting runtime, resource, networking,
+crash, or operational changes, not simply because a sentence says fixed or faster.
+
+4. Separate a control from the capability it presents. Changing a menu, layout,
+picker, onboarding screen, displayed status, or a flag that merely selects an
+already available mode is Interface Experience. It does not itself change a
+context limit, the underlying model, agent autonomy, or an administrator policy.
+Controls that edit authored text or timeline content belong to Editor Experience.
+Terminal operation, shell scripting, repository tools, development dependencies,
+builds and CI belong to Developer Workflow when those workflows actually change.
+
+5. Treat integrations and API names as context when a more specific mechanism
+changes: account credentials/login persistence => Account and Access; scheduled
+or incident-triggered execution => Automation and Scheduling; newly delegated
+work or autonomous tool execution => Agent Mode. Mere connectivity to another
+service or exposure through a public API/SDK belongs to Apps and Integrations.
+Do not assume autonomy from a name or assume a new capability from UI access.
+
+6. A named model launch remains Model Support even if supporting paragraphs
+describe video, vision, speed, prices or output quality. A feature implemented
+using a named model keeps its own theme if model availability or compatibility
+did not change. Personalization requires saved user preferences or personal facts;
+saved task templates alone do not establish personalization. Use only announced
+behavior to resolve a boundary and preserve Other changes when it is unresolved.
+
+Return exactly the one case-sensitive letter for the best primary category.

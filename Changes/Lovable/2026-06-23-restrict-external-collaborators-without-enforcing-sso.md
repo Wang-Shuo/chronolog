@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 36386b973d4ce7a2e205a9af0e360234ea6517fc43ffda4c8cf7983bb570ec73
+machine_hash: c0c5c7c8cdc3a09b9b02cc7fb972b5c6090b725ecb370cf80645a13e8aff6ea9
 product: lovable
 product_name: Lovable
 record:
@@ -80,6 +80,8 @@ type: change
 # Restrict external collaborators without enforcing SSO
 
 **Lovable** · 2026-06-23 · [[Themes/safety-privacy|Safety and Privacy]] · Launch · [Official source](https://docs.lovable.dev/changelog) · from [[Releases/Lovable/lovable-2026-06-23-2026-06-23-478b64ef|Lovable updates — 2026-06-23]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -94,7 +96,7 @@ type: change
 ## Also in this release
 
 - [[Changes/Lovable/2026-06-23-workspace-insights-for-enterprise-governance|Workspace insights for Enterprise governance]] · Enterprise and Administration
-- [[Changes/Lovable/2026-06-23-set-up-okta-sso-and-scim-from-the-okta-app-catalog|Set up Okta SSO and SCIM from the Okta app catalog]] · Apps and Integrations
+- [[Changes/Lovable/2026-06-23-set-up-okta-sso-and-scim-from-the-okta-app-catalog|Set up Okta SSO and SCIM from the Okta app catalog]] · Enterprise and Administration
 - [[Changes/Lovable/2026-06-23-a-more-compact-show-toolbar-button|A more compact Show toolbar button]] · Collaboration
 <!-- chronolog:end -->
 
@@ -108,7 +110,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

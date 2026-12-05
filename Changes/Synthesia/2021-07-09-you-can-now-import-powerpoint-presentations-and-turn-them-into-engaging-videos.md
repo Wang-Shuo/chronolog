@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 318d9a363374ec32f537d93d344abe7e402afb3f3154b2a1cdf5b21547bb46ad
+machine_hash: fd7d81c4a35007c02fe5f7803a6171eb362078fd9ecad86cc7d8b0fbd57c1462
 product: synthesia
 product_name: Synthesia
 record:
@@ -52,6 +52,8 @@ type: change
 # Import PowerPoint presentations
 
 **Synthesia** · 2021-07-09 · [[Themes/presentation-creation|Presentation Creation]] · [Official source](https://www.synthesia.io/updates/import-powerpoint-presentations) · from [[Releases/Synthesia/synthesia-2021-07-09-https-www-synthesia-io-updates-import-powerpoint-presentations-291b9804|Import PowerPoint presentations]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -67,13 +69,13 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Presentation Creation
 
-- Later: 2022-05-10 · Notion · [[Changes/Notion/2022-05-10-bring-files-from-pitch-amplitude-grid-hex-into-notion|Bring files from Pitch, Amplitude, GRID & Hex into Notion]]
+- Later: 2022-11-15 · Descript · [[Changes/Descript/2022-11-15-new-properties-panel-https-help-descript-com-hc-en-us-articles-10327905838349-pr|New properties…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry among the 45 tracked products.
+- Earliest classified record among the 45 tracked products (unreviewed; not a capability launch date).
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

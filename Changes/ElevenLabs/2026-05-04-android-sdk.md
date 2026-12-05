@@ -1,23 +1,23 @@
 ---
 card_id: elevenlabs-2026-05-04-4b35ba
 date: '2026-05-04'
-description: 'ElevenLabs · 2026-05-04 · Mobile and Desktop: [v0.9.0](https://github.com/elevenlabs/elevenlabs-android/releases/tag/v0.9.0)
+description: 'ElevenLabs · 2026-05-04 · Voice and Audio: [v0.9.0](https://github.com/elevenlabs/elevenlabs-android/releases/tag/v0.9.0)
   - Added support for detecting user…'
 diffusion:
-  first_in_tracked: '[[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command
-    + R to insert a speaker label (ctrl + R on Windows)]]'
+  first_in_tracked: '[[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support
+    for Inline Notes]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 2731
+  lag_days: 2856
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
-  theme: mobile-desktop
+  theme: voice
   tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 330dbd6dceb1824d1b9d8bbdae14c3fd20af500e13dae052ff73fb423468cc2e
+machine_hash: d5bb93a7099c3b6c8ac41618bb80f3f379fc10976deace4886f763508beb233e
 product: elevenlabs
 product_name: ElevenLabs
 record:
@@ -40,19 +40,19 @@ record:
   slug: android-sdk
   source_release: elevenlabs-2026-05-04-2026-05-04-9c04c503
   source_type: elevenlabs_changelog
-  theme: mobile-desktop
+  theme: voice
+  theme_resolution: semantic-boundary-review-v1
   title: Android SDK
   type: change
 related_changes:
-- '[[Changes/Wispr Flow/2026-05-01-scratchpad-a-notepad-that-lives-on-top-of-everything-beta-desktop|Scratchpad:
-  A notepad that lives on top of everything (Beta) (Desktop)]]'
-- '[[Changes/Wispr Flow/2026-05-01-transforms-rewrite-any-text-with-ai-beta-desktop|Transforms:
-  Rewrite any text with AI (Beta) (Desktop)]]'
-- '[[Changes/Ollama/2026-05-03-3-mobile-and-desktop-changes-in-v0-23-0|3 Mobile and
-  Desktop changes in v0.23.0]]'
+- '[[Changes/Claude Code/2026-04-28-vscode-voice-dictation-now-respects-the-accessibility-voice-speechlanguage-setti|VSCode
+  Voice dictation now respects the accessibility.voice.speechLanguage…]]'
+- '[[Changes/Claude Code/2026-04-28-voice-mode-keybindings-bound-to-caps-lock-now-show-an-error-since-terminals-don|Voice
+  mode: keybindings bound to Caps Lock now show an error since terminals don''t…]]'
+- '[[Changes/ElevenLabs/2026-05-04-packages|Packages]]'
 source_release: '[[Releases/ElevenLabs/elevenlabs-2026-05-04-2026-05-04-9c04c503|elevenlabs-2026-05-04-2026-05-04-9c04c503]]'
 source_type: elevenlabs_changelog
-theme: mobile-desktop
+theme: voice
 title: Android SDK
 type: change
 ---
@@ -60,7 +60,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # Android SDK
 
-**ElevenLabs** · 2026-05-04 · [[Themes/mobile-desktop|Mobile and Desktop]] · Launch · [Official source](https://elevenlabs.io/docs/changelog/2026/5/4) · from [[Releases/ElevenLabs/elevenlabs-2026-05-04-2026-05-04-9c04c503|ElevenLabs updates — 2026-05-04]]
+**ElevenLabs** · 2026-05-04 · [[Themes/voice|Voice and Audio]] · Launch · [Official source](https://elevenlabs.io/docs/changelog/2026/5/4) · from [[Releases/ElevenLabs/elevenlabs-2026-05-04-2026-05-04-9c04c503|ElevenLabs updates — 2026-05-04]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -73,23 +75,22 @@ type: change
 ## Also in this release
 
 - [[Changes/ElevenLabs/2026-05-04-packages|Packages]] · Voice and Audio
-- [[Changes/ElevenLabs/2026-05-04-sdk-releases|SDK Releases]] · Apps and Integrations
 - [[Changes/ElevenLabs/2026-05-04-python-sdk|Python SDK]] · Apps and Integrations
 - [[Changes/ElevenLabs/2026-05-04-javascript-sdk|JavaScript SDK]] · Apps and Integrations
 - [[Changes/ElevenLabs/2026-05-04-workspaces|Workspaces]] · Pricing Model
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Mobile and Desktop
+## Nearby in Voice and Audio
 
-- Earlier: 2026-05-03 · Ollama · [[Changes/Ollama/2026-05-03-3-mobile-and-desktop-changes-in-v0-23-0|3 Mobile and Desktop changes in v0.23.0]]
-- Later: 2026-05-04 · OpenCode · [[Changes/OpenCode/2026-05-04-2-mobile-and-desktop-changes-in-v1-14-34|2 Mobile and Desktop changes in v1.14.34]]
+- Earlier: 2026-04-28 · Claude Code · [[Changes/Claude Code/2026-04-28-voice-mode-keybindings-bound-to-caps-lock-now-show-an-error-since-terminals-don|Voice mode: keybindings bound to Caps Lock now show an error since terminals don't…]]
+- Later: 2026-05-05 · Gemini CLI · [[Changes/Gemini CLI/2026-05-05-feat-voice-implement-real-time-voice-mode-with-cloud-and-local-backends-by-abhij|feat(voice): implement real-time voice mode with cloud and local backends]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

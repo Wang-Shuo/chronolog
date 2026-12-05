@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: launch
-machine_hash: 6deb339194df6bd00474a6c17710ab2b7df0555dfcdbd6d1e937524836cfcbe2
+machine_hash: f71f342c6491670f430f974b7e7f9b17dcb80385abcf334e1054997fdeda5d07
 product: gemini
 product_name: Gemini
 record:
@@ -65,6 +65,8 @@ type: change
 # Responses in Gemini became faster
 
 **Gemini** · 2024-08-30 · [[Themes/reliability-performance|Reliability and Performance]] · Launch · [Official source](https://gemini.google/us/release-notes/?hl=en) · from [[Releases/Gemini/gemini-2024-08-30-2024-08-30-c9421bf1|Gemini updates — 2024-08-30]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -89,7 +91,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

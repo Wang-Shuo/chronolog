@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: a6c8911447b58ec573338979ad05a454209686f2f9d62a683800be06ea585b41
+machine_hash: a814e177d6a235359610b8347e50a8ab8e412a51dc14495d13a8bd94b622bffd
 product: notion
 product_name: Notion
 record:
@@ -64,6 +64,8 @@ type: change
 # Embed Sketch designs, Excalidraw drawings & Framer prototypes
 
 **Notion** · 2021-06-29 · [[Themes/meeting-notes|Meeting Notes]] · Launch · [Official source](https://www.notion.com/releases/2021-06-29) · from [[Releases/Notion/notion-2021-06-29-https-www-notion-com-releases-2021-06-29-e080ed59|Notion 2.11, now with Synced Blocks 🔄]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -94,7 +96,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry among the 45 tracked products.
+- Earliest classified record among the 45 tracked products (unreviewed; not a capability launch date).
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

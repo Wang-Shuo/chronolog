@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 4355a3076723f9d50794cd18a40f3de95758e7fdc56d778565edd506e82dbcf9
+machine_hash: 497f6b881a994fbc1d42d6b1113cbfedd6bba50c0beb096ad6c5e51eb3204663
 product: dify
 product_name: Dify
 record:
@@ -75,11 +75,11 @@ record:
   title: 12 Apps and Integrations changes in 1.9.2
   type: change
 related_changes:
+- '[[Changes/Replit/2025-10-17-clickup-integration|ClickUp integration]]'
 - '[[Changes/Windsurf/2025-10-17-improved-diagnostics-for-third-party-extensions|Improved
   diagnostics for third party extensions]]'
 - '[[Changes/GitHub Copilot CLI/2025-10-18-enabled-github-mcp-server-in-prompt-mode|Enabled
   GitHub MCP server in prompt mode]]'
-- '[[Changes/ElevenLabs/2025-10-20-sdk-releases|SDK Releases]]'
 source_release: '[[Releases/Dify/dify-2025-10-22-1-9-2-github-255984243-4bd350a7|dify-2025-10-22-1-9-2-github-255984243-4bd350a7]]'
 source_type: github_releases
 theme: apps-integrations
@@ -91,6 +91,8 @@ type: change
 # 12 Apps and Integrations changes in 1.9.2
 
 **Dify** · 2025-10-22 · [[Themes/apps-integrations|Apps and Integrations]] · Digest · [Official source](https://github.com/langgenius/dify/releases/tag/1.9.2) · from [[Releases/Dify/dify-2025-10-22-1-9-2-github-255984243-4bd350a7|v1.9.2 - Sharper, Faster, and More Reliable]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -143,14 +145,14 @@ Source: https://github.com/langgenius/dify/releases/tag/1.9.2
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Apps and Integrations
 
-- Earlier: 2025-10-20 · ElevenLabs · [[Changes/ElevenLabs/2025-10-20-sdk-releases|SDK Releases]]
+- Earlier: 2025-10-18 · GitHub Copilot CLI · [[Changes/GitHub Copilot CLI/2025-10-18-enabled-github-mcp-server-in-prompt-mode|Enabled GitHub MCP server in prompt mode]]
 - Later: 2025-10-22 · Gemini CLI · [[Changes/Gemini CLI/2025-10-22-7-apps-and-integrations-changes-in-v0-10-0|7 Apps and Integrations changes in v0.10.0]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

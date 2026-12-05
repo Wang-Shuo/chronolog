@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: c06b171e10acd9f150f8e5eb68544f8c47bc2f6613333858796b003bc6961d3a
+machine_hash: bb03a2479bde148fc7e768f9fe07ed1aec4d2944a073fdfd93d3d13c18857f87
 product: gemini-cli
 product_name: Gemini CLI
 record:
@@ -44,7 +44,8 @@ record:
   title: 'feat(sandbox): resolve custom seatbelt profiles from $HOME/.gemini first'
   type: change
 related_changes:
-- '[[Changes/Lovable/2026-04-24-security-updates|Security updates]]'
+- '[[Changes/Wispr Flow/2026-04-24-control-how-your-transcripts-are-stored-desktop|Control
+  how your transcripts are stored (Desktop)]]'
 - '[[Changes/OpenCode/2026-04-25-core-lsp-permission-prompts-now-include-request-details-like-the-operation-file|Core
   LSP permission prompts now include request details like the operation, file…]]'
 - '[[Changes/GitHub Copilot CLI/2026-04-27-location-based-permission-persistence-is-now-enabled-by-default-so-approvals-car|Location-based
@@ -60,6 +61,8 @@ type: change
 # feat(sandbox): resolve custom seatbelt profiles from $HOME/.gemini first
 
 **Gemini CLI** · 2026-04-28 · [[Themes/safety-privacy|Safety and Privacy]] · [Official source](https://github.com/google-gemini/gemini-cli/releases/tag/v0.40.0) · from [[Releases/Gemini CLI/gemini-cli-2026-04-28-v0-40-0-github-314816403-89c506a5|Release v0.40.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -91,7 +94,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

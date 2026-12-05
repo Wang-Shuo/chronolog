@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: policy
-machine_hash: e14d0708f06142a7974226fb98f903ddefbf3ac75f5459f20d5222712ae72535
+machine_hash: 2fd06942f8a97c36f3265136990f9f299869eb5cedb245ee623b7a2e74bf8fc1
 product: dify
 product_name: Dify
 record:
@@ -60,6 +60,8 @@ type: change
 # As per the planned schedule, these deprecated envs are being removed
 
 **Dify** · 2024-01-19 · [[Themes/automation-scheduling|Automation and Scheduling]] · Policy · [Official source](https://github.com/langgenius/dify/releases/tag/0.4.9) · from [[Releases/Dify/dify-2024-01-19-0-4-9-github-137727555-7bb624b0|v0.4.9]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,7 +89,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-change-gain-with-volume-automation|Change gain, with volume automation]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-change-gain-with-volume-automation|Change gain, with volume automation]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -1,23 +1,24 @@
 ---
 card_id: lovable-2026-09-29-23de88
 date: '2026-09-29'
-description: 'Lovable · 2026-09-29 · Apps and Integrations: The [Lovable MCP server](https://docs.lovable.dev/integrations/lovable-mcp-server.md)
-  now works with Muse by…'
+description: 'Lovable · 2026-09-29 · Account and Access: The [Lovable MCP server](https://docs.lovable.dev/integrations/lovable-mcp-server.md)
+  now works with Muse by Meta…'
 diffusion:
-  first_in_tracked: '[[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If
-    you have a recording with each speaker with a different microphone, or saved…]]'
+  first_in_tracked: "[[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign
+    into Notion with your Apple ID \U0001F5DD️ The perfect combination of speedy and
+    secure]]"
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 2846
+  lag_days: 2254
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
-  theme: apps-integrations
+  theme: account-access
   tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 708b010967e83b7521dca316672ae4c82320b9701bd62d66a9b522fef9ffd01d
+machine_hash: a7971008048f72eb9c009746c63cb1045da8c818e354343266026b6fb70e3fab
 product: lovable
 product_name: Lovable
 record:
@@ -42,19 +43,20 @@ record:
   slug: lovable-mcp-now-works-with-muse-by-meta
   source_release: lovable-2026-09-29-2026-09-29-d2cb0868
   source_type: lovable_changelog
-  theme: apps-integrations
+  theme: account-access
+  theme_resolution: semantic-boundary-review-v1
   title: Lovable MCP now works with Muse by Meta
   type: change
 related_changes:
-- '[[Changes/Claude Code/2026-09-29-14-apps-and-integrations-changes-in-v2-1-285|14
-  Apps and Integrations changes in v2.1.285]]'
-- '[[Changes/Codex CLI/2026-09-29-8-apps-and-integrations-changes-in-rust-v0-159-0|8
-  Apps and Integrations changes in rust-v0.159.0]]'
-- '[[Changes/Gemini CLI/2026-09-29-2-apps-and-integrations-changes-in-v0-62-0|2 Apps
-  and Integrations changes in v0.62.0]]'
+- '[[Changes/GitHub Copilot CLI/2026-09-28-2-account-and-access-changes-in-v1-0-89|2
+  Account and Access changes in v1.0.89]]'
+- '[[Changes/Claude Code/2026-09-29-changed-team-and-enterprise-sessions-and-sessions-whose-sign-in-plan-claude-code|Changed
+  Team and Enterprise sessions, and sessions whose sign-in plan Claude Code…]]'
+- '[[Changes/Codex CLI/2026-09-29-3-account-and-access-changes-in-rust-v0-159-0|3
+  Account and Access changes in rust-v0.159.0]]'
 source_release: '[[Releases/Lovable/lovable-2026-09-29-2026-09-29-d2cb0868|lovable-2026-09-29-2026-09-29-d2cb0868]]'
 source_type: lovable_changelog
-theme: apps-integrations
+theme: account-access
 title: Lovable MCP now works with Muse by Meta
 type: change
 ---
@@ -62,7 +64,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # Lovable MCP now works with Muse by Meta
 
-**Lovable** · 2026-09-29 · [[Themes/apps-integrations|Apps and Integrations]] · Launch · [Official source](https://docs.lovable.dev/changelog) · from [[Releases/Lovable/lovable-2026-09-29-2026-09-29-d2cb0868|Lovable updates — 2026-09-29]]
+**Lovable** · 2026-09-29 · [[Themes/account-access|Account and Access]] · Launch · [Official source](https://docs.lovable.dev/changelog) · from [[Releases/Lovable/lovable-2026-09-29-2026-09-29-d2cb0868|Lovable updates — 2026-09-29]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -76,16 +80,16 @@ type: change
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Apps and Integrations
+## Nearby in Account and Access
 
-- Earlier: 2026-09-29 · Gemini CLI · [[Changes/Gemini CLI/2026-09-29-2-apps-and-integrations-changes-in-v0-62-0|2 Apps and Integrations changes in v0.62.0]]
-- Later: 2026-09-30 · Claude Code · [[Changes/Claude Code/2026-09-30-11-apps-and-integrations-changes-in-v2-1-286|11 Apps and Integrations changes in v2.1.286]]
+- Earlier: 2026-09-29 · Codex CLI · [[Changes/Codex CLI/2026-09-29-3-account-and-access-changes-in-rust-v0-159-0|3 Account and Access changes in rust-v0.159.0]]
+- Later: 2026-09-29 · Windsurf · [[Changes/Windsurf/2026-09-29-sign-in-with-chatgpt|Sign in with ChatGPT]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

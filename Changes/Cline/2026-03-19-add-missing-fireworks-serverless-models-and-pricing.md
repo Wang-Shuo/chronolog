@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: pricing
-machine_hash: c81bb352e1039bffcdb5dde2aaa1ad47b334f7fd0c328cc4e6cf38177344c413
+machine_hash: 0b406f54c6a7649cf726c2988c90e3556a681a0ec3b0a8b2535f10fc58feb550
 product: cline
 product_name: Cline
 record:
@@ -68,6 +68,8 @@ type: change
 # Add missing Fireworks serverless models and pricing
 
 **Cline** · 2026-03-19 · [[Themes/pricing-model|Pricing Model]] · Pricing · [Official source](https://github.com/cline/cline/releases/tag/v3.74.0) · from [[Releases/Cline/cline-2026-03-19-v3-74-0-github-298757168-70068641|v3.74.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -95,7 +97,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

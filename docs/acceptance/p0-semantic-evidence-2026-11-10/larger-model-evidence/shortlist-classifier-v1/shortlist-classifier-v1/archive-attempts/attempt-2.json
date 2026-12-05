@@ -1,0 +1,8 @@
+{
+  "stage": "archive-import",
+  "complete": false,
+  "error": "ModuleNotFoundError: No module named frontmatter",
+  "cause": "The archive snapshot module also imports production-only content dependencies; run both existing snapshot helpers in the production environment",
+  "experiment_outputs_changed": false,
+  "production_files_changed": false
+}

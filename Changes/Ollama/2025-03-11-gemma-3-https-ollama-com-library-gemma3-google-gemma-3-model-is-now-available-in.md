@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 21b8302fcdb3b867b329dc484cbd5b90ebc612a135c02ad85c696283aa8919a1
+machine_hash: e7df3b9b24642644c3921d103e358f221037bba018b492073765fdcbf3ddf972
 product: ollama
 product_name: Ollama
 record:
@@ -62,6 +62,8 @@ type: change
 # [Gemma 3](https://ollama.com/library/gemma3): Google Gemma 3 model is now available…
 
 **Ollama** · 2025-03-11 · [[Themes/model-support|Model Support]] · Launch · [Official source](https://github.com/ollama/ollama/releases/tag/v0.6.0) · from [[Releases/Ollama/ollama-2025-03-11-v0-6-0-github-205159307-f5d4ad01|v0.6.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -71,9 +73,7 @@ type: change
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="context" -->
-## Also in this release
 
-- [[Changes/Ollama/2025-03-11-gemma-3-with-ollama-https-github-com-user-attachments-assets-3b0f6a6e-86b7-4bf9|!Gemma 3…]] · Other changes
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
@@ -86,7 +86,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

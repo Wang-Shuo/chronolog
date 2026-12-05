@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 9dc174cdd99b6ba4bcb470ba3798bb3df3b4c7b4753dd2a05f72c000fb99805a
+machine_hash: 811526d2847ec0c756b532f13140b528a81deb5cfb69a5d0b087079cc0e9e8e6
 product: gemini
 product_name: Gemini
 record:
@@ -56,8 +56,8 @@ record:
   title: Introducing Bard’s most capable model yet
   type: change
 related_changes:
-- '[[Changes/Raycast/2023-09-06-ai-chat-now-inherits-model-and-creativity-when-opening-a-command-in-ai-chat|AI:
-  Chat now inherits model and creativity when opening a command in AI Chat]]'
+- '[[Changes/Cursor/2023-09-10-ask-a-question-about-an-edit-that-the-model-with-option-enter-or-bring-in-contex|Quick
+  question and @chat in cmd+k]]'
 - '[[Changes/Ollama/2023-09-11-ability-to-import-and-use-gguf-file-type-models|Ability
   to import and use GGUF file type models]]'
 - '[[Changes/Dify/2023-09-19-3-model-support-changes-in-0-3-23|3 Model Support changes
@@ -73,6 +73,8 @@ type: change
 # Introducing Bard’s most capable model yet
 
 **Gemini** · 2023-09-19 · [[Themes/model-support|Model Support]] · Launch · [Official source](https://gemini.google/us/release-notes/?hl=en) · from [[Releases/Gemini/gemini-2023-09-19-2023-09-19-09db1083|Gemini updates — 2023-09-19]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,7 +88,7 @@ type: change
 <!-- chronolog:begin region="context" -->
 ## Also in this release
 
-- [[Changes/Gemini/2023-09-19-bard-can-now-access-helpful-information-from-google-apps-and-services|Bard can now access helpful information from Google apps and services]] · Apps and Integrations
+- [[Changes/Gemini/2023-09-19-bard-can-now-access-helpful-information-from-google-apps-and-services|Bard can now access helpful information from Google apps and services]] · Reliability and Performance
 - [[Changes/Gemini/2023-09-19-collaborate-with-bard-on-your-content-in-gmail-docs-drive|Collaborate with Bard on your content in Gmail, Docs & Drive]] · Model Support
 - [[Changes/Gemini/2023-09-19-build-off-of-conversations-shared-with-you|Build off of conversations shared with you]] · Collaboration
 <!-- chronolog:end -->
@@ -101,7 +103,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

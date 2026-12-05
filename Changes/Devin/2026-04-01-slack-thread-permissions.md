@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 9a56a5db093b993a29207fb638626b09ac00fc470998250f3d1b56a6b4084760
+machine_hash: a2fdcff7f4dab22be510b3c49b9b05b9f5a2a98be22beb6dadb473b6282fcce1
 product: devin
 product_name: Devin
 record:
@@ -44,12 +44,11 @@ record:
   title: Slack Thread Permissions
   type: change
 related_changes:
-- '[[Changes/OpenCode/2026-03-31-4-apps-and-integrations-changes-in-v1-3-12-2|4 Apps
-  and Integrations changes in v1.3.12 + 2]]'
 - '[[Changes/Claude Code/2026-04-01-3-apps-and-integrations-changes-in-v2-1-89|3 Apps
   and Integrations changes in v2.1.89]]'
 - '[[Changes/Claude Code/2026-04-01-2-apps-and-integrations-changes-in-v2-1-90|2 Apps
   and Integrations changes in v2.1.90]]'
+- '[[Changes/Devin/2026-04-01-add-or-create-team|Add or Create Team]]'
 source_release: '[[Releases/Devin/devin-2026-04-01-2026-04-01-d4336c3f|devin-2026-04-01-2026-04-01-d4336c3f]]'
 source_type: devin_changelog
 theme: apps-integrations
@@ -61,6 +60,8 @@ type: change
 # Slack Thread Permissions
 
 **Devin** · 2026-04-01 · [[Themes/apps-integrations|Apps and Integrations]] · Launch · [Official source](https://docs.devin.ai/release-notes/2026) · from [[Releases/Devin/devin-2026-04-01-2026-04-01-d4336c3f|Devin updates — 2026-04-01]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -72,7 +73,7 @@ type: change
 <!-- chronolog:begin region="context" -->
 ## Also in this release
 
-- [[Changes/Devin/2026-04-01-add-or-create-team|Add or Create Team]] · Collaboration
+- [[Changes/Devin/2026-04-01-add-or-create-team|Add or Create Team]] · Apps and Integrations
 - [[Changes/Devin/2026-04-01-devin-review-improvements|Devin Review Improvements]] · Reliability and Performance
 - [[Changes/Devin/2026-04-01-pr-resuming|PR Resuming]] · Developer Workflow
 - [[Changes/Devin/2026-04-01-ghes-improvements|GHES Improvements]] · Enterprise and Administration
@@ -94,7 +95,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

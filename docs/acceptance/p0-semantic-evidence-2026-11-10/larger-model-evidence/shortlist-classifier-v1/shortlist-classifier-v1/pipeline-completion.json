@@ -1,0 +1,18 @@
+{
+  "experiment_finished": true,
+  "pipeline_complete": true,
+  "candidate_installed": false,
+  "new_independent_samples_selected": false,
+  "archive_content_uploaded": false,
+  "old_labels_changed": false,
+  "validation": {
+    "complete": true,
+    "sample_size": 133,
+    "valid_predictions": 133,
+    "correct": 93,
+    "predeclared_expansion_gate_passed": false
+  },
+  "old90_run": false,
+  "decision": "Do not expand or install: original133 did not strictly exceed96 correct.",
+  "protocol_sha256": "6fa2a1a104efc506932b52f508d4ca3d6861cb48e0068b315da657b05e4f2312"
+}

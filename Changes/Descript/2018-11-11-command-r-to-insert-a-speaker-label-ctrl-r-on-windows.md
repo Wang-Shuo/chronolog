@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: d607a13a92b32a2d72c56fc4e773fcb93f6c957f08b257fecf41f937ae331bbb
+machine_hash: 5bd3ef6501a13828b9a0621c3e9a8502d008848435aab584b5d59438c4967218
 product: descript
 product_name: Descript
 record:
@@ -53,6 +53,8 @@ type: change
 # command + R to insert a speaker label (ctrl + R on Windows)
 
 **Descript** · 2018-11-11 · [[Themes/mobile-desktop|Mobile and Desktop]] · [Official source](https://feedback.descript.com/changelog/new-keyboard-shortcuts) · from [[Releases/Descript/descript-2018-11-11-5d2804344a60f650a6153e19-1a3de455|New keyboard shortcuts]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -77,7 +79,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry among the 45 tracked products.
+- Earliest classified record among the 45 tracked products (unreviewed; not a capability launch date).
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

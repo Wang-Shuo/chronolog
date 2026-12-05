@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: pricing
-machine_hash: 9247a35a32713008f2bda6aa8aaaaf0ebf99d5eb025ddcb4c8488e3303613909
+machine_hash: fa901779d79b1bcf68525bab659d46afbd611b96137b68916012be4cb0283690
 product: windsurf
 product_name: Windsurf
 record:
@@ -58,9 +58,10 @@ record:
   title: Devin Review & Quick Review
   type: change
 related_changes:
-- '[[Changes/Lovable/2026-04-24-add-payments-to-your-app|Add payments to your app]]'
 - '[[Changes/Dify/2026-04-29-7-pricing-model-changes-in-1-14-0|7 Pricing Model changes
   in 1.14.0]]'
+- '[[Changes/Wispr Flow/2026-05-01-transforms-rewrite-any-text-with-ai-beta-desktop|Transforms:
+  Rewrite any text with AI (Beta) (Desktop)]]'
 - '[[Changes/ElevenLabs/2026-05-04-workspaces|Workspaces]]'
 source_release: '[[Releases/Windsurf/windsurf-2026-05-06-v2-2-17-cdf424d7|windsurf-2026-05-06-v2-2-17-cdf424d7]]'
 source_type: windsurf_changelog
@@ -73,6 +74,8 @@ type: change
 # Devin Review & Quick Review
 
 **Windsurf** · 2026-05-06 · [[Themes/pricing-model|Pricing Model]] · Pricing · [Official source](https://docs.devin.ai/desktop/changelog#v2-2-17) · from [[Releases/Windsurf/windsurf-2026-05-06-v2-2-17-cdf424d7|v2.2.17]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -88,7 +91,7 @@ type: change
 <!-- chronolog:begin region="context" -->
 ## Also in this release
 
-- [[Changes/Windsurf/2026-05-06-improved-reliability-of-devin-local-agent|Improved reliability of Devin Local agent]] · Agent Mode
+- [[Changes/Windsurf/2026-05-06-improved-reliability-of-devin-local-agent|Improved reliability of Devin Local agent]] · Reliability and Performance
 - [[Changes/Windsurf/2026-05-06-agent-command-center|Agent Command Center]] · Agent Mode
 - [[Changes/Windsurf/2026-05-06-windows-updates|Windows updates]] · Mobile and Desktop
 <!-- chronolog:end -->
@@ -103,7 +106,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

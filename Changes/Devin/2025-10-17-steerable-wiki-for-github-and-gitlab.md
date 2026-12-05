@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 8dc49d8c1f37f4d5891cec5574908c5533aa4986d25d532362331e5b6e77ba30
+machine_hash: 69d63578ce25ff237378f2fa97e3aa2345ed8b82e15ccf1d3eb84d75e56f96f7
 product: devin
 product_name: Devin
 record:
@@ -44,9 +44,9 @@ record:
   title: Steerable Wiki for GitHub and Gitlab
   type: change
 related_changes:
+- '[[Changes/GitHub Copilot CLI/2025-10-07-significantly-reduced-token-consumption-round-trips-per-problem-and-time-to-resu|Significantly
+  reduced token consumption, round trips per problem, and time to result]]'
 - '[[Changes/Devin/2025-10-10-knowledge-sharing-by-default|Knowledge Sharing by Default]]'
-- '[[Changes/Replit/2025-10-10-support-seat-access-for-teams|Support seat access for
-  teams]]'
 - '[[Changes/Descript/2025-10-14-join-ceo-laura-and-the-team-for-a-live-demonstration-of-descript-s-generative-vi|Join
   CEO Laura and the team for a live demonstration of Descript''s generative video…]]'
 source_release: '[[Releases/Devin/devin-2025-10-17-2025-10-17-32d063da|devin-2025-10-17-2025-10-17-32d063da]]'
@@ -60,6 +60,8 @@ type: change
 # Steerable Wiki for GitHub and Gitlab
 
 **Devin** · 2025-10-17 · [[Themes/collaboration|Collaboration]] · Launch · [Official source](https://docs.devin.ai/release-notes/2025) · from [[Releases/Devin/devin-2025-10-17-2025-10-17-32d063da|Devin updates — 2025-10-17]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -72,7 +74,7 @@ type: change
 ## Also in this release
 
 - [[Changes/Devin/2025-10-17-gitlab-ci-cd-integration|GitLab CI/CD Integration]] · Apps and Integrations
-- [[Changes/Devin/2025-10-17-slack-enterprise-grid-support|Slack Enterprise Grid Support]] · Enterprise and Administration
+- [[Changes/Devin/2025-10-17-slack-enterprise-grid-support|Slack Enterprise Grid Support]] · Apps and Integrations
 - [[Changes/Devin/2025-10-17-enterprise-playbooks-api-v2|Enterprise Playbooks API v2]] · Enterprise and Administration
 - [[Changes/Devin/2025-10-17-3-other-changes-in-devin-updates-2025-10-17|3 other changes in Devin updates — 2025-10-17]] · Other changes
 <!-- chronolog:end -->
@@ -87,7 +89,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
+- Earliest classified record in the tracked set (unreviewed): 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

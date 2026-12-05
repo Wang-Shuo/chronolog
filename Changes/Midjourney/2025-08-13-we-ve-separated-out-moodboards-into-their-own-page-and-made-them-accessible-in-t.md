@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: d097c504c7376853e5ddd3338b8823f58e35e1225568dc218ffabec682e1994c
+machine_hash: fbd508234a99b97819dad4a6a2e422ef5fab96c55a91022483d2c1446d95118c
 product: midjourney
 product_name: Midjourney
 record:
@@ -61,6 +61,8 @@ type: change
 # We've separated out Moodboards into their own page and made them accessible…
 
 **Midjourney** · 2025-08-13 · [[Themes/interface-experience|Interface Experience]] · Launch · [Official source](https://updates.midjourney.com/new-video-options-and-a-home-for-moodboards/) · from [[Releases/Midjourney/midjourney-2025-08-13-https-updates-midjourney-com-new-video-options-and-a-home-for-mo-6507ae11|New video options and a home for moodboards]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -92,7 +94,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

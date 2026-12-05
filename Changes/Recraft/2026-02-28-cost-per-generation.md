@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: pricing
-machine_hash: a5b0410878910564440293607ef34508b68416d87552344e47132c83aa394703
+machine_hash: 8bf238553281bdf6d81df7ed9f9656cd5bb0ce707e44cf34ee04bc11260ae5bb
 product: recraft
 product_name: Recraft
 record:
@@ -44,6 +44,12 @@ record:
   theme: pricing-model
   theme_matches: []
   theme_resolution: manual-semantic-rule-v1
+  theme_review:
+    rationale: The quoted figures specify credits per generated image.
+    reviewed_on: '2026-11-10'
+    reviewer: Codex · archived-evidence semantic review
+    source_sha256: 54b16f730f13e7b5f0b37adf5eb0e225ee8c2701acc0c95c34bbf7027198c727
+    theme: pricing-model
   title: Cost per generation
   type: change
 related_changes:
@@ -63,6 +69,8 @@ type: change
 # Cost per generation
 
 **Recraft** · 2026-02-28 · [[Themes/pricing-model|Pricing Model]] · Pricing · [Official source](https://feedback.recraft.ai/changelog/new-image-generation-models) · from [[Releases/Recraft/recraft-2026-02-28-69d931ce668b80f4cc19e403-6454b0b3|New image generation models]]
+
+Theme classification reviewed: 2026-11-10 · Codex · archived-evidence semantic review. This is not a capability launch-date review.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -91,7 +99,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

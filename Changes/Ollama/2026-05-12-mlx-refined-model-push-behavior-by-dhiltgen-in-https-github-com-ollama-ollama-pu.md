@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 8aa6dd77bc0f9817f64aee459d1819575d98adc64c98674d2f29c32414bfd0d2
+machine_hash: 27bd1535645ffbdf05746b961c45156eb31928ed531b20779b6f98a1ad6e57d3
 product: ollama
 product_name: Ollama
 record:
@@ -43,8 +43,8 @@ record:
   title: 'mlx: refined model push behavior'
   type: change
 related_changes:
-- '[[Changes/Gemini CLI/2026-05-12-5-model-support-changes-in-v0-42-0|5 Model Support
-  changes in v0.42.0]]'
+- '[[Changes/Dify/2026-05-12-2-model-support-changes-in-1-14-1|2 Model Support changes
+  in 1.14.1]]'
 - '[[Changes/GitHub Copilot CLI/2026-05-12-display-a-warning-when-the-cli-version-is-deprecated-and-premium-model-access-ma|Display
   a warning when the CLI version is deprecated and premium model access may be lost]]'
 - '[[Changes/Krea/2026-05-12-krea-2-is-here|Krea 2 is here]]'
@@ -59,6 +59,8 @@ type: change
 # mlx: refined model push behavior
 
 **Ollama** · 2026-05-12 · [[Themes/model-support|Model Support]] · [Official source](https://github.com/ollama/ollama/releases/tag/v0.23.3) · from [[Releases/Ollama/ollama-2026-05-12-v0-23-3-github-320784974-5cc13ed3|v0.23.3]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -84,7 +86,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

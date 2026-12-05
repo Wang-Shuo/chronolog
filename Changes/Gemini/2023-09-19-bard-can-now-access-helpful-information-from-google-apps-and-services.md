@@ -1,24 +1,24 @@
 ---
 card_id: gemini-2023-09-19-05f4d8
 date: '2023-09-19'
-description: 'Gemini · 2023-09-19 · Apps and Integrations: What: Starting in English,
-  Bard can now retrieve and help you work with real time info from Maps, YouTube,
-  Hotels…'
+description: 'Gemini · 2023-09-19 · Reliability and Performance: What: Starting in
+  English, Bard can now retrieve and help you work with real time info from Maps,
+  YouTube…'
 diffusion:
-  first_in_tracked: '[[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If
-    you have a recording with each speaker with a different microphone, or saved…]]'
+  first_in_tracked: '[[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening
+    Projects is now much faster]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 1740
+  lag_days: 1765
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
-  theme: apps-integrations
+  theme: reliability-performance
   tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: fec460259f96ff459ea327843566e95576e83b06d9f2f755d2d712cbeb0c4908
+machine_hash: d456dd000a2387cb6515ac0586ebf58a1677f5a98e799e1346f1b01b90ef0b9b
 product: gemini
 product_name: Gemini
 record:
@@ -49,19 +49,20 @@ record:
   slug: bard-can-now-access-helpful-information-from-google-apps-and-services
   source_release: gemini-2023-09-19-2023-09-19-09db1083
   source_type: gemini_changelog
-  theme: apps-integrations
+  theme: reliability-performance
+  theme_resolution: semantic-boundary-review-v1
   title: Bard can now access helpful information from Google apps and services
   type: change
 related_changes:
-- '[[Changes/Dify/2023-09-09-chore-handle-workspace-apps-scrollbar-by-iamjoel-in-https-github-com-langgenius|chore:
-  handle workspace apps scrollbar]]'
-- '[[Changes/Cursor/2023-09-11-we-serve-extensions-now-using-cursor-s-extension-marketplace|Cursor
-  Marketplace]]'
-- '[[Changes/Cursor/2023-09-17-we-point-to-a-different-marketplace-for-downloading-extensions-and-use-a-fork-of|Cursor
-  Python and Cursor Marketplace]]'
+- '[[Changes/Cursor/2023-09-08-following-this-update-future-updates-should-come-as-staged-rollouts-this-will-me|Staged
+  Rollouts]]'
+- '[[Changes/Superwhisper/2023-09-15-resolve-performance-regression|Resolve performance
+  regression]]'
+- '[[Changes/Superwhisper/2023-09-15-massive-performance-improvement-use-gpu-metal-for-processing|Massive
+  performance improvement, use GPU/Metal for processing]]'
 source_release: '[[Releases/Gemini/gemini-2023-09-19-2023-09-19-09db1083|gemini-2023-09-19-2023-09-19-09db1083]]'
 source_type: gemini_changelog
-theme: apps-integrations
+theme: reliability-performance
 title: Bard can now access helpful information from Google apps and services
 type: change
 ---
@@ -69,7 +70,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # Bard can now access helpful information from Google apps and services
 
-**Gemini** · 2023-09-19 · [[Themes/apps-integrations|Apps and Integrations]] · Launch · [Official source](https://gemini.google/us/release-notes/?hl=en) · from [[Releases/Gemini/gemini-2023-09-19-2023-09-19-09db1083|Gemini updates — 2023-09-19]]
+**Gemini** · 2023-09-19 · [[Themes/reliability-performance|Reliability and Performance]] · Launch · [Official source](https://gemini.google/us/release-notes/?hl=en) · from [[Releases/Gemini/gemini-2023-09-19-2023-09-19-09db1083|Gemini updates — 2023-09-19]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -89,16 +92,16 @@ type: change
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Apps and Integrations
+## Nearby in Reliability and Performance
 
-- Earlier: 2023-09-17 · Cursor · [[Changes/Cursor/2023-09-17-we-point-to-a-different-marketplace-for-downloading-extensions-and-use-a-fork-of|Cursor Python and Cursor Marketplace]]
-- Later: 2023-09-21 · Raycast · [[Changes/Raycast/2023-09-21-root-search-support-searching-apps-by-english-names-when-using-a-non-english-lan|Root Search: Support searching apps by English names when using a non-English language]]
+- Earlier: 2023-09-15 · Superwhisper · [[Changes/Superwhisper/2023-09-15-massive-performance-improvement-use-gpu-metal-for-processing|Massive performance improvement, use GPU/Metal for processing]]
+- Later: 2023-09-20 · Cursor · [[Changes/Cursor/2023-09-20-we-ship-a-new-version-of-indexing-which-should-be-significantly-more-stable-than|More Stable Codebase Indexing]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

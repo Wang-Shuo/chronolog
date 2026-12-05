@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: policy
-machine_hash: 9dc67057a5051d3fb49fc4a70fb012ac807fc27c5bdd0b698a4e2793d0633e81
+machine_hash: 770bd42ab9f25449c539a37c4e6e536325d399219634d621bfbf563440b0f767
 product: chatgpt
 product_name: ChatGPT
 record:
@@ -66,10 +66,10 @@ record:
   title: Planned custom GPT retirement and migration to plugins
   type: change
 related_changes:
+- '[[Changes/Dify/2026-09-10-12-apps-and-integrations-changes-in-1-17-1|12 Apps and
+  Integrations changes in 1.17.1]]'
 - '[[Changes/Lovable/2026-09-10-chat-connectors-canva-and-wispr-flow|Chat connectors:
   Canva and Wispr Flow]]'
-- '[[Changes/Lovable/2026-09-10-lovable-mcp-now-works-with-grok|Lovable MCP now works
-  with Grok]]'
 - '[[Changes/Lovable/2026-09-10-connect-your-app-to-cloudflare-api|Connect your app
   to Cloudflare API]]'
 source_release: '[[Releases/ChatGPT/chatgpt-2026-09-11-planned-custom-gpt-retirement-and-migration-to-plugins-05b21afb|chatgpt-2026-09-11-planned-custom-gpt-retirement-and-migration-to-plugins-05b21afb]]'
@@ -83,6 +83,8 @@ type: change
 # Planned custom GPT retirement and migration to plugins
 
 **ChatGPT** · 2026-09-11 · [[Themes/apps-integrations|Apps and Integrations]] · Policy · [Official source](https://help.openai.com/en/articles/6825453-chatgpt-release-notes#planned-custom-gpt-retirement-and-migration-to-plugins) · from [[Releases/ChatGPT/chatgpt-2026-09-11-planned-custom-gpt-retirement-and-migration-to-plugins-05b21afb|Planned custom GPT retirement and migration to plugins]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -105,7 +107,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

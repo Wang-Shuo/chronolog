@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 9242cdf78c8060a2bf13e99a52c8d0277cdc5ba7fc58f195aa0c90ae277d7d56
+machine_hash: 5e344e3ef18983f06e9a97d7a5dd30d07f5d4698ed0be991f94717ceceb29e28
 product: devin
 product_name: Devin
 record:
@@ -40,10 +40,10 @@ record:
   title: Redesigned Findings Tab
   type: change
 related_changes:
-- '[[Changes/Raycast/2026-09-01-root-search-tab-now-performs-primary-action-if-ai-or-tab-to-quick-ai-is-disabled|Root
-  Search : Tab now performs primary action if AI or Tab to Quick AI is disabled]]'
-- '[[Changes/Raycast/2026-09-01-root-search-tab-now-performs-primary-action-if-ai-or-tab-to-quick-ai-is-disabled-2c4967|Root
-  Search : Tab now performs primary action if AI or Tab to Quick AI is disabled]]'
+- '[[Changes/OpenClaw/2026-09-01-5-editor-experience-changes-in-v2026-8-2|5 Editor
+  Experience changes in v2026.8.2]]'
+- '[[Changes/OpenCode/2026-09-01-desktop-session-renames-now-save-reliably-from-the-title-editor-and-tab-context|Desktop
+  Session renames now save reliably from the title editor and tab context menu]]'
 - '[[Changes/v0/2026-09-01-review-the-code-diff-against-the-base-branch|Review the
   code diff against the base branch]]'
 source_release: '[[Releases/Devin/devin-2026-09-02-2026-09-02-ff26ed0f|devin-2026-09-02-2026-09-02-ff26ed0f]]'
@@ -57,6 +57,8 @@ type: change
 # Redesigned Findings Tab
 
 **Devin** · 2026-09-02 · [[Themes/editor-experience|Editor Experience]] · Launch · [Official source](https://docs.devin.ai/release-notes/2026) · from [[Releases/Devin/devin-2026-09-02-2026-09-02-ff26ed0f|Devin updates — 2026-09-02]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -85,7 +87,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

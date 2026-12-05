@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 67c6641f102cca0015e9e1070878a30f0d80fb9b61a7b34247253e05cac995d5
+machine_hash: 063b8a3e1d5efafac830cf17b0ce95676c747f019599ad5f3b78c4675dc7829d
 product: descript
 product_name: Descript
 record:
@@ -60,6 +60,8 @@ type: change
 # **VU meter**: Now turns yellow or red as your audio approaches or begins to clip
 
 **Descript** · 2023-04-03 · [[Themes/voice|Voice and Audio]] · [Official source](https://feedback.descript.com/changelog/version-61-release) · from [[Releases/Descript/descript-2023-04-03-642b4b58d4e427111084d8d3-b4b64d98|Version 61 Release]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -85,7 +87,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

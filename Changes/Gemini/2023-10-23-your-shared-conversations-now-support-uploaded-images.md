@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: ff46b3b2b5481d82c43f0d205352ff94a2d12c7b34190d3b9f72db7bfb96bac6
+machine_hash: 0da111624cf82bde4239f165d16af25bf46d069af664aaf824172f18463b1812
 product: gemini
 product_name: Gemini
 record:
@@ -68,6 +68,8 @@ type: change
 # Your shared conversations now support uploaded images
 
 **Gemini** · 2023-10-23 · [[Themes/collaboration|Collaboration]] · Launch · [Official source](https://gemini.google/us/release-notes/?hl=en) · from [[Releases/Gemini/gemini-2023-10-23-2023-10-23-b67f846d|Gemini updates — 2023-10-23]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -92,7 +94,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
+- Earliest classified record in the tracked set (unreviewed): 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: d193ec05cf74dd61d069ce72e18be8f4b97b12b1c821ed785415f9e218a906e9
+machine_hash: a6724f5d2545fa1688a481b3b091fbd6735d50414c588832c6cf10c974d83a30
 product: raycast
 product_name: Raycast
 record:
@@ -68,6 +68,8 @@ type: change
 # AI Chat: Performance improvements when loading the chat actions menu
 
 **Raycast** · 2023-07-06 · [[Themes/reliability-performance|Reliability and Performance]] · [Official source](https://www.raycast.com/changelog/macos-v1/1-55-0) · from [[Releases/Raycast/raycast-2023-07-06-macos-v1-1-55-0-e602fe8d|Raycast macos-v1 1.55.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -95,7 +97,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

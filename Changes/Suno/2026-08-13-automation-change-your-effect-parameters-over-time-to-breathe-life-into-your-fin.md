@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 59b79ff027c2f9033d35694741dd33c8c658cc97df4bc6ff8e685ba9a65c24ad
+machine_hash: 364764a99e6f5127a29d63dd7615ea0b275d5da507dbadf2f113d4470dadf732
 product: suno
 product_name: Suno
 record:
@@ -61,6 +61,8 @@ type: change
 # Automation: Change your effect parameters over time to breathe life into your final mix
 
 **Suno** · 2026-08-13 · [[Themes/automation-scheduling|Automation and Scheduling]] · [Official source](https://suno.com/release-notes/studio-2) · from [[Releases/Suno/suno-2026-08-13-e-studio-2-36efe33d|Studio 2.0 is here]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -83,13 +85,13 @@ type: change
 ## Nearby in Automation and Scheduling
 
 - Earlier: 2026-08-13 · OpenHands · [[Changes/OpenHands/2026-08-13-chore-bump-sdk-deps-software-agent-sdk-1-42-1-automation-1-7-1-typescript-client|chore: bump SDK deps…]]
-- Later: 2026-08-14 · Cline · [[Changes/Cline/2026-08-14-stop-two-cline-installations-on-different-builds-from-shutting-each-other-s-hub|Stop two Cline installations on different builds from shutting each other's Hub…]]
+- Later: 2026-08-13 · Windsurf · [[Changes/Windsurf/2026-08-13-devin-desktop|Devin Desktop]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-change-gain-with-volume-automation|Change gain, with volume automation]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-change-gain-with-volume-automation|Change gain, with volume automation]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

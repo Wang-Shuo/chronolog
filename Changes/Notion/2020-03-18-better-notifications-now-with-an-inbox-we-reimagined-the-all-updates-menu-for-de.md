@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: f0854c27b9a7b05597756b2f82dff6925a9f111093db24a93d390f3664b57853
+machine_hash: a3a44a9fb60d210b89029735f31d210ad556ea39ba0e8e93b7abb5d17a3383f3
 product: notion
 product_name: Notion
 record:
@@ -64,6 +64,8 @@ type: change
 # Better notifications — now with an inbox 📬 We reimagined the All Updates menu…
 
 **Notion** · 2020-03-18 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://www.notion.com/releases/2020-03-18) · from [[Releases/Notion/notion-2020-03-18-https-www-notion-com-releases-2020-03-18-4ce78918|Working from home 🏡]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -89,7 +91,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

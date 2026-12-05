@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 502873a4a2e99f3acb8bf33843f0becc46c166d825b52a8792881c02d0e10409
+machine_hash: b8c688a749c4a418f578a3fa0075aee4dcd0b5b67bc41ae3abbaa4de1ec2f5d0
 product: chatgpt
 product_name: ChatGPT
 record:
@@ -63,8 +63,7 @@ record:
   title: Easier model selection in ChatGPT
   type: change
 related_changes:
-- '[[Changes/OpenCode/2026-04-26-core-fixed-openrouter-deepseek-reasoning-output-handling|Core
-  Fixed OpenRouter DeepSeek reasoning output handling]]'
+- '[[Changes/ElevenLabs/2026-04-27-speech-to-text|Speech to Text]]'
 - '[[Changes/GitHub Copilot CLI/2026-04-27-2-model-support-changes-in-v1-0-37|2 Model
   Support changes in v1.0.37]]'
 - '[[Changes/Midjourney/2026-04-27-we-re-preparing-some-major-aesthetic-updates-for-v8-1-8-2-and-we-want-your-help|We''re
@@ -80,6 +79,8 @@ type: change
 # Easier model selection in ChatGPT
 
 **ChatGPT** · 2026-04-28 · [[Themes/model-support|Model Support]] · [Official source](https://help.openai.com/en/articles/6825453-chatgpt-release-notes#easier-model-selection-in-chatgpt) · from [[Releases/ChatGPT/chatgpt-2026-04-28-easier-model-selection-in-chatgpt-f4badb6d|Easier model selection in ChatGPT]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -102,7 +103,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

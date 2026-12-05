@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: d0fb58f7182a4486b6d04e36249d729f5b601eb4bc492c11ff5f1322f5d8b572
+machine_hash: 1f6a2c8ee40014b73d9eaf437ef4790c377867c222ae2dfdc17ebe8e00d545d2
 product: cline
 product_name: Cline
 record:
@@ -65,6 +65,8 @@ type: change
 # Make the auto-approve menu the single source of truth for unattended runs and remove…
 
 **Cline** · 2026-08-11 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://github.com/cline/cline/releases/tag/v4.1.8) · from [[Releases/Cline/cline-2026-08-11-v4-1-8-github-368323449-3edb942e|v4.1.8]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -93,7 +95,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

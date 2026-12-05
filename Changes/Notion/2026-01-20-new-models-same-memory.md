@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 2f27b9cea20208c647d9592b55ac6941da14204f176469b94e7323e1b757092d
+machine_hash: f213bdfd716611b4613f5328be7c9739daaf1ff0e37596128c5cef06d9018b0a
 product: notion
 product_name: Notion
 record:
@@ -76,6 +76,8 @@ type: change
 # New models, same memory
 
 **Notion** · 2026-01-20 · [[Themes/memory|Memory and Personalization]] · Launch · [Official source](https://www.notion.com/releases/2026-01-20) · from [[Releases/Notion/notion-2026-01-20-https-www-notion-com-releases-2026-01-20-e5d5e3a0|Notion 3.2: Mobile AI, new models, people directory]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -105,7 +107,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-20 · ChatGPT · [[Changes/ChatGPT/2023-07-20-we-re-starting-to-roll-out-custom-instructions-giving-you-more-control-over-chat-37833c|Custom instructions are rolling out in beta]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-20 · ChatGPT · [[Changes/ChatGPT/2023-07-20-we-re-starting-to-roll-out-custom-instructions-giving-you-more-control-over-chat-37833c|Custom instructions are rolling out in beta]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

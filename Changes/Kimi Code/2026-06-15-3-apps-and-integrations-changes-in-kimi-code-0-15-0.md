@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 271443e2687a8c26837267f8ed8c0501bccefc546bb5474a1594c9b64f534b29
+machine_hash: a40888b030244426d8f3ddc2f7b404a4fc7652e61a3e27b4bb8ec6939f32fe09
 product: kimi-code
 product_name: Kimi Code
 record:
@@ -48,9 +48,10 @@ record:
   title: 3 Apps and Integrations changes in Kimi Code 0.15.0
   type: change
 related_changes:
+- '[[Changes/Claude Code/2026-06-15-2-apps-and-integrations-changes-in-v2-1-178|2
+  Apps and Integrations changes in v2.1.178]]'
 - '[[Changes/Codex CLI/2026-06-15-35-apps-and-integrations-changes-in-rust-v0-140-0|35
   Apps and Integrations changes in rust-v0.140.0]]'
-- '[[Changes/ElevenLabs/2026-06-15-sdk-releases|SDK Releases]]'
 - '[[Changes/ElevenLabs/2026-06-15-packages|Packages]]'
 source_release: '[[Releases/Kimi Code/kimi-code-2026-06-15-0-15-0-dcbef64e|kimi-code-2026-06-15-0-15-0-dcbef64e]]'
 source_type: kimi_code_changelog
@@ -63,6 +64,8 @@ type: change
 # 3 Apps and Integrations changes in Kimi Code 0.15.0
 
 **Kimi Code** · 2026-06-15 · [[Themes/apps-integrations|Apps and Integrations]] · Digest · [Official source](https://github.com/MoonshotAI/kimi-code/blob/main/docs/en/release-notes/changelog.md) · from [[Releases/Kimi Code/kimi-code-2026-06-15-0-15-0-dcbef64e|Kimi Code 0.15.0 (2026-06-15)]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -100,7 +103,7 @@ Source: https://github.com/MoonshotAI/kimi-code/blob/main/docs/en/release-notes/
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

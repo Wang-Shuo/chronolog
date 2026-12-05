@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 14cceae9ff66da32a963bdeeaf0db1cca408c7db459b30a3f471008096d73279
+machine_hash: d6cd060cf367072bdf341e4e051505814638684bf57dd1ded39604047353245a
 product: raycast
 product_name: Raycast
 record:
@@ -62,6 +62,8 @@ type: change
 # 2 Model Support changes in Raycast macos 2.7
 
 **Raycast** · 2026-10-09 · [[Themes/model-support|Model Support]] · Digest · [Official source](https://www.raycast.com/changelog/macos/2-7) · from [[Releases/Raycast/raycast-2026-10-09-macos-2-7-72853197|Raycast macos 2.7]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -79,17 +81,17 @@ Source: https://www.raycast.com/changelog/macos/2-7
 
 - [[Changes/Raycast/2026-10-09-2-voice-and-audio-changes-in-raycast-macos-2-7|2 Voice and Audio changes in Raycast macos 2.7]] · Voice and Audio
 - [[Changes/Raycast/2026-10-09-2-apps-and-integrations-changes-in-raycast-macos-2-7|2 Apps and Integrations changes in Raycast macos 2.7]] · Apps and Integrations
-- [[Changes/Raycast/2026-10-09-we-made-more-memory-and-performance-improvements-ai-chat-notes-and-settings-now|We made more memory and performance improvements]] · Memory and Personalization
-- [[Changes/Raycast/2026-10-09-root-search-localized-application-names-should-now-correctly-be-searchable|Root Search : Localized application names should now correctly be searchable]] · Accessibility and Localization
+- [[Changes/Raycast/2026-10-09-we-made-more-memory-and-performance-improvements-ai-chat-notes-and-settings-now|We made more memory and performance improvements]] · Interface Experience
+- [[Changes/Raycast/2026-10-09-root-search-localized-application-names-should-now-correctly-be-searchable|Root Search : Localized application names should now correctly be searchable]] · Interface Experience
 - [[Changes/Raycast/2026-10-09-clipboard-history-added-an-option-to-save-universal-clipboard-items-from-your-ip|Clipboard History : Added an option to save Universal Clipboard items…]] · Mobile and Desktop
 - [[Changes/Raycast/2026-10-09-2-automation-and-scheduling-changes-in-raycast-macos-2-7|2 Automation and Scheduling changes in Raycast macos 2.7]] · Automation and Scheduling
-- [[Changes/Raycast/2026-10-09-2-memory-and-personalization-changes-in-raycast-macos-2-7|2 Memory and Personalization changes in Raycast macos 2.7]] · Memory and Personalization
 - [[Changes/Raycast/2026-10-09-custom-ai-providers-you-can-now-give-custom-provider-models-raycast-s-web-search-a80f41|Custom AI Providers]] · Search and Browsing
 - [[Changes/Raycast/2026-10-09-ai-made-ai-requests-smaller-so-local-models-reply-to-a-simple-message-much-faste-aebf65|AI : Made AI requests smaller, so local models reply to a simple message much faster…]] · Pricing Model
 - [[Changes/Raycast/2026-10-09-4-interface-experience-changes-in-raycast-macos-2-7|4 Interface Experience changes in Raycast macos 2.7]] · Interface Experience
 - [[Changes/Raycast/2026-10-09-send-context-to-ai|Send Context to AI]] · Context Window
 - [[Changes/Raycast/2026-10-09-3-reliability-and-performance-changes-in-raycast-macos-2-7|3 Reliability and Performance changes in Raycast macos 2.7]] · Reliability and Performance
 - [[Changes/Raycast/2026-10-09-12-other-changes-in-raycast-macos-2-7|12 other changes in Raycast macos 2.7]] · Other changes
+- [[Changes/Raycast/2026-10-09-2-memory-and-personalization-changes-in-raycast-macos-2-7|2 other changes in Raycast macos 2.7]] · Other changes
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
@@ -102,7 +104,7 @@ Source: https://www.raycast.com/changelog/macos/2-7
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

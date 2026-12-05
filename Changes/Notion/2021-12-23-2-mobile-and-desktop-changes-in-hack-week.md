@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 474e35e0cde760b1588d4dbe5ab41e489cd52fdb3d41ac969f5a32a3ded2d3fd
+machine_hash: 6e39c75bd9b5bd8a6e9e38493e9da4e098622e2de6c119978bb50295c61df55c
 product: notion
 product_name: Notion
 record:
@@ -62,6 +62,8 @@ type: change
 # 2 Mobile and Desktop changes in Hack week 👩🏼💻👨🏿💻🧑🏽💻
 
 **Notion** · 2021-12-23 · [[Themes/mobile-desktop|Mobile and Desktop]] · Digest · [Official source](https://www.notion.com/releases/2021-12-23) · from [[Releases/Notion/notion-2021-12-23-https-www-notion-com-releases-2021-12-23-326bf15d|Hack week 👩🏼💻👨🏿💻🧑🏽💻]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -99,7 +101,7 @@ Source: https://www.notion.com/releases/2021-12-23
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

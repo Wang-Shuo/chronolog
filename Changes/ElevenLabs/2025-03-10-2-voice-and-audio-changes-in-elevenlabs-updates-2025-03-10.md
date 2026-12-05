@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: e484c217d3dedf35c3296b88d4223611cc75830543f08ddd490be5006f18d052
+machine_hash: 4f97652fd97e624be85163aca3eb0e01983443d31157827f1727e341f73d19f7
 product: elevenlabs
 product_name: ElevenLabs
 record:
@@ -60,6 +60,8 @@ type: change
 # 2 Voice and Audio changes in ElevenLabs updates — 2025-03-10
 
 **ElevenLabs** · 2025-03-10 · [[Themes/voice|Voice and Audio]] · Digest · [Official source](https://elevenlabs.io/docs/changelog/2025/3/10) · from [[Releases/ElevenLabs/elevenlabs-2025-03-10-2025-03-10-fbc82651|ElevenLabs updates — 2025-03-10]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -93,7 +95,7 @@ Source: https://elevenlabs.io/docs/changelog/2025/3/10
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

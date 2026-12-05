@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: launch
-machine_hash: 807d7146f8702e6b7bcc136d18fded08f6d3a51094a24637966cb1e4fb62037c
+machine_hash: 7210e409123417f35efde544242f00556c37b2af948c5ace4499e2da40618a0d
 product: elevenlabs
 product_name: ElevenLabs
 record:
@@ -70,7 +70,7 @@ related_changes:
   plans are now files that can be edited with normal tools]]'
 - '[[Changes/Dify/2025-12-11-2-agent-mode-changes-in-1-11-0|2 Agent Mode changes in
   1.11.0]]'
-- '[[Changes/ElevenLabs/2025-12-15-agents-platform|Agents Platform]]'
+- '[[Changes/ElevenLabs/2025-12-15-android-sdk|Android SDK]]'
 source_release: '[[Releases/ElevenLabs/elevenlabs-2025-12-15-2025-12-15-32e7dec9|elevenlabs-2025-12-15-2025-12-15-32e7dec9]]'
 source_type: elevenlabs_changelog
 theme: agent-mode
@@ -82,6 +82,8 @@ type: change
 # Agents Platform
 
 **ElevenLabs** · 2025-12-15 · [[Themes/agent-mode|Agent Mode]] · Launch · [Official source](https://elevenlabs.io/docs/changelog/2025/12/15) · from [[Releases/ElevenLabs/elevenlabs-2025-12-15-2025-12-15-32e7dec9|ElevenLabs updates — 2025-12-15]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -104,16 +106,15 @@ type: change
 ## Also in this release
 
 - [[Changes/ElevenLabs/2025-12-15-javascript-sdk|JavaScript SDK]] · Voice and Audio
-- [[Changes/ElevenLabs/2025-12-15-android-sdk|Android SDK]] · Mobile and Desktop
+- [[Changes/ElevenLabs/2025-12-15-android-sdk|Android SDK]] · Agent Mode
 - [[Changes/ElevenLabs/2025-12-15-packages|Packages]] · Voice and Audio
 - [[Changes/ElevenLabs/2025-12-15-knowledge-base|Knowledge Base]] · Files and Data
-- [[Changes/ElevenLabs/2025-12-15-agents-platform|Agents Platform]] · Agent Mode
 - [[Changes/ElevenLabs/2025-12-15-python-sdk|Python SDK]] · Voice and Audio
 - [[Changes/ElevenLabs/2025-12-15-new-endpoints|New Endpoints]] · Files and Data
 - [[Changes/ElevenLabs/2025-12-15-text-to-speech|Text to Speech]] · Pricing Model
-- [[Changes/ElevenLabs/2025-12-15-sdk-releases|SDK Releases]] · Apps and Integrations
 - [[Changes/ElevenLabs/2025-12-15-whatsapp-integration|WhatsApp Integration]] · Apps and Integrations
 - [[Changes/ElevenLabs/2025-12-15-whatsapp-integration-fdcc9d|WhatsApp Integration]] · Apps and Integrations
+- [[Changes/ElevenLabs/2025-12-15-agents-platform|Agents Platform]] · Other changes
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
@@ -126,7 +127,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

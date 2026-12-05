@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: fc7df1e2201e33ab385107d791b62bd6fe3d878442eadbe6c32759a6d2e035a9
+machine_hash: 0423f8d02b51209b7749a0d40be33ed82d20df6e3cbc3e9d26ccf8b37dd9679c
 product: suno
 product_name: Suno
 record:
@@ -62,6 +62,8 @@ type: change
 # MIDI: Import, record and edit MIDI directly on the timeline, play using a MIDI…
 
 **Suno** · 2026-08-13 · [[Themes/editor-experience|Editor Experience]] · [Official source](https://suno.com/release-notes/studio-2) · from [[Releases/Suno/suno-2026-08-13-e-studio-2-36efe33d|Studio 2.0 is here]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -90,7 +92,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

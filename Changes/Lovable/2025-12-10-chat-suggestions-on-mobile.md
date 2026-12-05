@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: f4cb7f4b4a2b3fbf001a9764787998678b9935e49d0b0a4a80a7f74a6a8c638f
+machine_hash: ef32f2ed5190b3a3249b38a7f0708f6c27cf234d236144e906c02bd6138096dc
 product: lovable
 product_name: Lovable
 record:
@@ -42,8 +42,9 @@ record:
   title: Chat suggestions on mobile**
   type: change
 related_changes:
+- '[[Changes/Raycast/2025-12-05-misc-glassified-toast-message-to-match-ios-26|Misc:
+  Glassified toast message to match iOS 26]]'
 - '[[Changes/ElevenLabs/2025-12-08-android-sdk|Android SDK]]'
-- '[[Changes/ElevenLabs/2025-12-08-ios-sdk|iOS SDK]]'
 - '[[Changes/Codex CLI/2025-12-09-4-mobile-and-desktop-changes-in-rust-v0-66-0|4 Mobile
   and Desktop changes in rust-v0.66.0]]'
 source_release: '[[Releases/Lovable/lovable-2025-12-10-2025-12-10-5566d63c|lovable-2025-12-10-2025-12-10-5566d63c]]'
@@ -57,6 +58,8 @@ type: change
 # Chat suggestions on mobile**
 
 **Lovable** · 2025-12-10 · [[Themes/mobile-desktop|Mobile and Desktop]] · Launch · [Official source](https://docs.lovable.dev/changelog) · from [[Releases/Lovable/lovable-2025-12-10-2025-12-10-5566d63c|Lovable updates — 2025-12-10]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -90,7 +93,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 0b6a09820246cf48d6d558f13d690c48da868a99b802fa8ffb1402d1aee7f902
+machine_hash: 83111978f21212c97687ea569159be4d23d7121f796962ed1e3c379dbb989811
 product: ollama
 product_name: Ollama
 record:
@@ -42,11 +42,12 @@ record:
   title: '`laguna-xs.2` is not yet supported on Windows/Linux'
   type: change
 related_changes:
+- '[[Changes/GitHub Copilot CLI/2026-05-11-fall-back-to-windows-powershell-powershell-exe-when-powershell-7-pwsh-is-not-ava|Fall
+  back to Windows PowerShell (powershell.exe) when PowerShell 7+ (pwsh) is not…]]'
 - '[[Changes/ChatGPT/2026-05-12-free-users-in-chatgpt-will-now-see-more-inline-images-from-the-web-to-help-make|More
   images in answers for Free users]]'
 - '[[Changes/Devin/2026-05-13-devin-review-mobile-improvements|Devin Review Mobile
   Improvements]]'
-- '[[Changes/Devin/2026-05-13-share-session-on-mobile|Share Session on Mobile]]'
 source_release: '[[Releases/Ollama/ollama-2026-05-13-v0-30-0-github-318756375-d8b4dd12|ollama-2026-05-13-v0-30-0-github-318756375-d8b4dd12]]'
 source_type: github_releases
 theme: mobile-desktop
@@ -58,6 +59,8 @@ type: change
 # `laguna-xs.2` is not yet supported on Windows/Linux
 
 **Ollama** · 2026-05-13 · [[Themes/mobile-desktop|Mobile and Desktop]] · [Official source](https://github.com/ollama/ollama/releases/tag/v0.30.0) · from [[Releases/Ollama/ollama-2026-05-13-v0-30-0-github-318756375-d8b4dd12|v0.30.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -77,14 +80,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Mobile and Desktop
 
-- Earlier: 2026-05-13 · Devin · [[Changes/Devin/2026-05-13-share-session-on-mobile|Share Session on Mobile]]
+- Earlier: 2026-05-13 · Devin · [[Changes/Devin/2026-05-13-devin-review-mobile-improvements|Devin Review Mobile Improvements]]
 - Later: 2026-05-13 · OpenCode · [[Changes/OpenCode/2026-05-13-6-mobile-and-desktop-changes-in-v1-14-49|6 Mobile and Desktop changes in v1.14.49]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 34f7c3b6617316d4aa1047ba3a7d298b39a6717f0d5f47d3620ef2b49b6f9f90
+machine_hash: 82d794a2ebf43c6ff08c4f492ec5f76294fdf2654900c1fde1595e8af2aa94f7
 product: dify
 product_name: Dify
 record:
@@ -43,9 +43,10 @@ record:
   title: 'chore(deps): bump word-wrap from 1.2.3 to 1.2.5 in /web'
   type: change
 related_changes:
+- '[[Changes/Aider/2023-10-29-2-editor-experience-changes-in-v0-16-0|2 Editor Experience
+  changes in v0.16.0]]'
 - '[[Changes/Aider/2023-10-31-2-editor-experience-changes-in-v0-16-1|2 Editor Experience
   changes in v0.16.1]]'
-- '[[Changes/Raycast/2023-11-02-smarter-quick-ai|Smarter Quick AI]]'
 - '[[Changes/Cursor/2023-11-03-cmd-k-diffs-these-now-obey-word-wrap-you-can-also-copy-from-the-red-text|Cmd-K
   diffs: these now obey word-wrap!]]'
 source_release: '[[Releases/Dify/dify-2023-11-06-0-3-29-github-128131785-01fb4204|dify-2023-11-06-0-3-29-github-128131785-01fb4204]]'
@@ -59,6 +60,8 @@ type: change
 # chore(deps): bump word-wrap from 1.2.3 to 1.2.5 in /web
 
 **Dify** · 2023-11-06 · [[Themes/editor-experience|Editor Experience]] · [Official source](https://github.com/langgenius/dify/releases/tag/0.3.29) · from [[Releases/Dify/dify-2023-11-06-0-3-29-github-128131785-01fb4204|v0.3.29]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,7 +89,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

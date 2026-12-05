@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 2177c36c48cfe79b11898f91eb689da34f0dd6fd94cdce96c8ef9e879252bb94
+machine_hash: f18214fe88217db89943ae9e37998009742715c66ae1242881b15a3947bfe16e
 product: lovable
 product_name: Lovable
 record:
@@ -54,11 +54,11 @@ record:
   title: Image editing with OpenAI models for your app's AI features
   type: change
 related_changes:
+- '[[Changes/OpenCode/2026-08-12-3-model-support-changes-in-v1-18-17|3 Model Support
+  changes in v1.18.17]]'
 - '[[Changes/AnythingLLM/2026-08-13-5-model-support-changes-in-v1-16-0|5 Model Support
   changes in v1.16.0]]'
 - '[[Changes/DeepSeek API/2026-08-13-deepseek-v4-pro-update|DeepSeek-V4-Pro Update]]'
-- '[[Changes/Kimi Code/2026-08-13-set-kimi-code-experimental-secondary-model-1-or-the-master-flag-kimi-code-experi|Set
-  KIMI_CODE_EXPERIMENTAL_SECONDARY_MODEL=1…]]'
 source_release: '[[Releases/Lovable/lovable-2026-08-13-2026-08-13-bf09d366|lovable-2026-08-13-2026-08-13-bf09d366]]'
 source_type: lovable_changelog
 theme: model-support
@@ -70,6 +70,8 @@ type: change
 # Image editing with OpenAI models for your app's AI features
 
 **Lovable** · 2026-08-13 · [[Themes/model-support|Model Support]] · Launch · [Official source](https://docs.lovable.dev/changelog) · from [[Releases/Lovable/lovable-2026-08-13-2026-08-13-bf09d366|Lovable updates — 2026-08-13]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -82,21 +84,21 @@ type: change
 ## Also in this release
 
 - [[Changes/Lovable/2026-08-13-microsoft-sign-in-for-your-app|Microsoft sign-in for your app]] · Account and Access
-- [[Changes/Lovable/2026-08-13-build-dashboards-from-your-snowflake-semantic-views|Build dashboards from your Snowflake semantic views]] · Apps and Integrations
+- [[Changes/Lovable/2026-08-13-build-dashboards-from-your-snowflake-semantic-views|Build dashboards from your Snowflake semantic views]] · Collaboration
 - [[Changes/Lovable/2026-08-13-open-projects-from-links-in-the-command-palette|Open projects from links in the command palette]] · Editor Experience
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Model Support
 
-- Earlier: 2026-08-13 · Kimi Code · [[Changes/Kimi Code/2026-08-13-set-kimi-code-experimental-secondary-model-1-or-the-master-flag-kimi-code-experi|Set KIMI_CODE_EXPERIMENTAL_SECONDARY_MODEL=1…]]
+- Earlier: 2026-08-13 · DeepSeek API · [[Changes/DeepSeek API/2026-08-13-deepseek-v4-pro-update|DeepSeek-V4-Pro Update]]
 - Later: 2026-08-13 · OpenCode · [[Changes/OpenCode/2026-08-13-core-fix-xhigh-reasoning-effort-for-xai-models|Core Fix xhigh reasoning effort for xai models]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

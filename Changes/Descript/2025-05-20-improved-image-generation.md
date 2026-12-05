@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: c0de4efe0cc9673d612631c3e2c022d08e65be9d894e7d998e7ab4acdac478ee
+machine_hash: 27f54168d0c2068385c05ffa78d918d126c85f36e1753d5d1a26f93926e2c138
 product: descript
 product_name: Descript
 record:
@@ -69,6 +69,8 @@ type: change
 # Improved image generation
 
 **Descript** · 2025-05-20 · [[Themes/image-generation|Image Generation]] · [Official source](https://feedback.descript.com/changelog/release-version-115) · from [[Releases/Descript/descript-2025-05-20-682cac4b8d31e9e45a3c1a02-872bcfa7|Release Version 115]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -81,9 +83,9 @@ type: change
 ## Also in this release
 
 - [[Changes/Descript/2025-05-20-ai-video-maker-updates|AI video maker updates]] · Multimodal Input
-- [[Changes/Descript/2025-05-20-drive-invite-links|Drive invite links]] · Collaboration
 - [[Changes/Descript/2025-05-20-new-in-labs-a-new-timeline-experience|New in Labs—a new Timeline experience]] · Interface Experience
 - [[Changes/Descript/2025-05-20-avatar-update|Avatar update]] · Video Generation
+- [[Changes/Descript/2025-05-20-drive-invite-links|Drive invite links]] · Other changes
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
@@ -96,7 +98,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-06-26 · Descript · [[Changes/Descript/2023-06-26-text-to-image-generation|Text-to-image generation]]
+- Earliest classified record in the tracked set (unreviewed): 2023-06-26 · Descript · [[Changes/Descript/2023-06-26-text-to-image-generation|Text-to-image generation]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

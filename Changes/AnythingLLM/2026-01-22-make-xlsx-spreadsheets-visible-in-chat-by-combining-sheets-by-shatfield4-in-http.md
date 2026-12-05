@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 73a59cbfe84e6371d4c85fa177985cbc583c29d3ece9a96aa8a1eb3be83b7e7f
+machine_hash: 64f4e6728010bedce9ba47ea6686ca4feef717858f590ce93decd8f882247c9c
 product: anythingllm
 product_name: AnythingLLM
 record:
@@ -42,8 +42,8 @@ record:
   title: Make XLSX spreadsheets visible in chat by combining sheets
   type: change
 related_changes:
-- '[[Changes/Microsoft 365 Copilot/2026-01-13-generate-office-documents-from-agents-in-copilot-studio-lite-windows-web-microso|Generate
-  Office documents from agents in Copilot Studio lite Windows…]]'
+- '[[Changes/Microsoft 365 Copilot/2026-01-13-access-all-your-copilot-generated-content-in-one-library-android-windows-ios-mac|Access
+  all your Copilot-generated content in one library Android, Windows, iOS…]]'
 - '[[Changes/Codex CLI/2026-01-14-9020-fix-tui-document-paste-burst-state-machine-joshka-oai|♯9020
   fix(tui): document paste-burst state machine @joshka-oai]]'
 - '[[Changes/ElevenLabs/2026-01-19-knowledge-base|Knowledge Base]]'
@@ -58,6 +58,8 @@ type: change
 # Make XLSX spreadsheets visible in chat by combining sheets
 
 **AnythingLLM** · 2026-01-22 · [[Themes/file-data|Files and Data]] · [Official source](https://github.com/Mintplex-Labs/anything-llm/releases/tag/v1.10.0) · from [[Releases/AnythingLLM/anythingllm-2026-01-22-v1-10-0-github-278828738-4cce5b78|AnythingLLM v1.10.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -88,7 +90,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-in-document-export-there-s-a-field-where-the-user-can-add-the-number-of-seconds|Timecode offset]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-in-document-export-there-s-a-field-where-the-user-can-add-the-number-of-seconds|Timecode offset]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

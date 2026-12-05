@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: edb869672299120af0c00bf26eea5a3af30434ab972332187dc4be4a22ac168d
+machine_hash: 1d55dedee85724bf676f240c995d7a119b90d938b3e499adf8c42e428aa079b6
 product: notion
 product_name: Notion
 record:
@@ -64,6 +64,8 @@ type: change
 # Add captions to code blocks 💾
 
 **Notion** · 2020-11-19 · [[Themes/developer-workflow|Developer Workflow]] · Launch · [Official source](https://www.notion.com/releases/2020-11-19) · from [[Releases/Notion/notion-2020-11-19-https-www-notion-com-releases-2020-11-19-b4b1ddbb|SCIM + Bug Bash 🐛]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -92,7 +94,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
+- Earliest classified record in the tracked set (unreviewed): 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

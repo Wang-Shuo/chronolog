@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 946a033411c2a494f286986b230926624050822e979f316fa6e9bf8afdd860ee
+machine_hash: fb8a7f4a341e1f7959dd6660617cc7009e738257e3f30be37c1e2ab79b99de63
 product: raycast
 product_name: Raycast
 record:
@@ -41,8 +41,8 @@ record:
   title: Improved date picker to match more autocompletions and show time in hint
   type: change
 related_changes:
-- '[[Changes/Raycast/2020-09-08-2-interface-experience-changes-in-raycast-macos-v1-0-26-3|2
-  Interface Experience changes in Raycast macos-v1 0.26.3]]'
+- '[[Changes/Raycast/2020-09-22-root-search-added-support-for-more-partial-search-terms-including-the-package-na|Root
+  Search: Added support for more partial search terms including the package name…]]'
 - '[[Changes/Raycast/2020-09-22-jira-added-support-for-new-date-picker-and-date-time-picker-fields-when-creating|Jira:
   Added support for new date picker and date-time picker fields when creating issues]]'
 - "[[Changes/Notion/2020-09-29-log-out-of-notion-from-all-your-devices-remotely|Log
@@ -58,6 +58,8 @@ type: change
 # Improved date picker to match more autocompletions and show time in hint
 
 **Raycast** · 2020-09-30 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://www.raycast.com/changelog/macos-v1/0-29-0) · from [[Releases/Raycast/raycast-2020-09-30-macos-v1-0-29-0-77a0232b|Raycast macos-v1 0.29.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -83,7 +85,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

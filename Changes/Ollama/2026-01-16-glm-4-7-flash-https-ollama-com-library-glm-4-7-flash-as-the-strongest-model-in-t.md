@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: a676a17c6950b533f842dfd2534b76712a6f9812b38dab4d105b1423e9be2851
+machine_hash: 1b5f73a99274613d4729d650fa0468a0f0d03145083562369fd6bfb4f7eac27c
 product: ollama
 product_name: Ollama
 record:
@@ -57,10 +57,10 @@ record:
     model…'
   type: change
 related_changes:
+- '[[Changes/v0/2026-01-14-improved-front-end-performance-across-the-application|Improved
+  front-end performance across the application]]'
 - '[[Changes/Windsurf/2026-01-14-2-reliability-and-performance-changes-in-v1-13-8|2
   Reliability and Performance changes in v1.13.8]]'
-- '[[Changes/Z.ai API/2026-01-14-the-update-significantly-enhances-performance-in-knowledge-intensive-scenarios-w|The
-  update significantly enhances performance in knowledge-intensive scenarios…]]'
 - '[[Changes/Cursor/2026-01-16-faster-message-queueing-and-ux|Faster message queueing
   and UX]]'
 source_release: '[[Releases/Ollama/ollama-2026-01-16-v0-14-3-github-277461374-7553d9fc|ollama-2026-01-16-v0-14-3-github-277461374-7553d9fc]]'
@@ -74,6 +74,8 @@ type: change
 # [GLM-4.7-Flash](https://ollama.com/library/glm-4.7-flash): As the strongest model…
 
 **Ollama** · 2026-01-16 · [[Themes/reliability-performance|Reliability and Performance]] · [Official source](https://github.com/ollama/ollama/releases/tag/v0.14.3) · from [[Releases/Ollama/ollama-2026-01-16-v0-14-3-github-277461374-7553d9fc|v0.14.3]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,7 +89,6 @@ type: change
 
 - [[Changes/Ollama/2026-01-16-2-model-support-changes-in-v0-14-3|2 Model Support changes in v0.14.3]] · Model Support
 - [[Changes/Ollama/2026-01-16-2-image-generation-changes-in-v0-14-3|2 Image Generation changes in v0.14.3]] · Image Generation
-- [[Changes/Ollama/2026-01-16-img-width-2904-height-1420-alt-ollama-screenshot-2026-01-20-at-23-41-54-2x-src-h|img…]] · Other changes
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
@@ -100,7 +101,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

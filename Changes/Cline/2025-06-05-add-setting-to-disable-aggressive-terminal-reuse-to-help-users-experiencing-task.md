@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 392df62139a67cc1ae37dc743101c0850f2ab58833233b79b0a16029dac229ff
+machine_hash: 88ad89978a16e3ecc49bba4f96ea316bae2e91865d6fc331c78e4c5bbac564dc
 product: cline
 product_name: Cline
 record:
@@ -61,6 +61,8 @@ type: change
 # Add setting to disable aggressive terminal reuse to help users experiencing task…
 
 **Cline** · 2025-06-05 · [[Themes/developer-workflow|Developer Workflow]] · [Official source](https://github.com/cline/cline/releases/tag/v3.17.10) · from [[Releases/Cline/cline-2025-06-05-v3-17-10-github-223262208-3f37821b|v3.17.10]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,7 +89,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
+- Earliest classified record in the tracked set (unreviewed): 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

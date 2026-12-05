@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 48bb09e7dcbc21e9f2a5eecc1861bbfae40c68674e0052d5c1d015411bbd4b7b
+machine_hash: 1923369ddd296adc8222b5c821838817835014ff26f0ec4d364922bd7c2e8eb7
 product: heygen
 product_name: HeyGen
 record:
@@ -43,10 +43,10 @@ record:
   title: 'Supported file types: PPT, PPTX, PDF (max 50MB)'
   type: change
 related_changes:
-- '[[Changes/Open WebUI/2026-03-25-2-files-and-data-changes-in-v0-8-11|2 Files and
-  Data changes in v0.8.11]]'
 - '[[Changes/Dify/2026-03-27-4-files-and-data-changes-in-1-13-3|4 Files and Data changes
   in 1.13.3]]'
+- '[[Changes/AnythingLLM/2026-04-02-we-have-added-a-new-built-in-agent-for-document-generation-https-docs-anythingll|AnythingLLM
+  adds a new built-in agent for Document…]]'
 - '[[Changes/AnythingLLM/2026-04-02-feat-auto-select-newly-uploaded-docs-urls-in-my-documents-list-by-nehaaprasad-in|feat
   : auto-select newly uploaded docs/URLs in my documents list]]'
 source_release: '[[Releases/HeyGen/heygen-2026-04-02-https-heygen-noticeable-news-publications-new-heygen-x-gamma-int-28b99281|heygen-2026-04-02-https-heygen-noticeable-news-publications-new-heygen-x-gamma-int-28b99281]]'
@@ -60,6 +60,8 @@ type: change
 # Supported file types: PPT, PPTX, PDF (max 50MB)
 
 **HeyGen** · 2026-04-02 · [[Themes/file-data|Files and Data]] · [Official source](https://heygen.noticeable.news/publications/new-heygen-x-gamma-integration) · from [[Releases/HeyGen/heygen-2026-04-02-https-heygen-noticeable-news-publications-new-heygen-x-gamma-int-28b99281|New HeyGen x Gamma integration]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -85,7 +87,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-in-document-export-there-s-a-field-where-the-user-can-add-the-number-of-seconds|Timecode offset]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-in-document-export-there-s-a-field-where-the-user-can-add-the-number-of-seconds|Timecode offset]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: launch
-machine_hash: 3ff4cd52ec397748d41f9da206f0f38a773cd5e9cc36edefb087a6b4b213f13d
+machine_hash: 4b8f42eb4ce65159b33a0fae92239e99a262a3c234115fcda1aaab82daa9933c
 product: heygen
 product_name: HeyGen
 record:
@@ -46,8 +46,8 @@ record:
   title: Video Agent
   type: change
 related_changes:
-- '[[Changes/AnythingLLM/2026-03-18-5-agent-mode-changes-in-v1-11-2|5 Agent Mode changes
-  in v1.11.2]]'
+- '[[Changes/Ollama/2026-03-17-you-can-ask-your-openclaw-to-run-tasks-using-claude-with-subagents|You
+  can ask your OpenClaw to run tasks using claude with subagents]]'
 - '[[Changes/GitHub Copilot CLI/2026-03-18-2-agent-mode-changes-in-v1-0-8|2 Agent
   Mode changes in v1.0.8]]'
 - '[[Changes/Codex CLI/2026-03-19-5-agent-mode-changes-in-rust-v0-116-0|5 Agent Mode
@@ -63,6 +63,8 @@ type: change
 # Video Agent
 
 **HeyGen** · 2026-03-19 · [[Themes/agent-mode|Agent Mode]] · Launch · [Official source](https://heygen.noticeable.news/publications/introducing-brand-systems) · from [[Releases/HeyGen/heygen-2026-03-19-https-heygen-noticeable-news-publications-introducing-brand-syst-5d466237|Introducing Brand Systems]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,7 +89,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

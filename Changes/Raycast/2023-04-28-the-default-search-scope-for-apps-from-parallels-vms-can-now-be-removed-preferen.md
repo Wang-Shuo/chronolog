@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 90361cef536f98f80b2047c6de125d759785a7f0d2456ff41c772de36eb373b5
+machine_hash: 729837d1e97e32ad09447cce26917030e3a4884bdab21b517d877f176b8a9cbe
 product: raycast
 product_name: Raycast
 record:
@@ -43,8 +43,7 @@ record:
   title: The default search scope for apps from Parallels VMs can now be removed…
   type: change
 related_changes:
-- '[[Changes/Raycast/2023-03-29-root-search-parallels-apps-are-now-automatically-discovered-and-can-be-opened-in|Root
-  Search: Parallels apps are now automatically discovered and can be opened…]]'
+- '[[Changes/Raycast/2023-03-29-separate-window|Separate Window]]'
 - '[[Changes/Descript/2023-04-17-edit-in-descript-projects-created-via-edit-in-descript-integrations-https-help-d|Edit
   in Descript]]'
 - '[[Changes/Notion/2023-04-27-slack-integration-2-0-save-messages-and-configure-notifications|Slack
@@ -60,6 +59,8 @@ type: change
 # The default search scope for apps from Parallels VMs can now be removed…
 
 **Raycast** · 2023-04-28 · [[Themes/apps-integrations|Apps and Integrations]] · [Official source](https://www.raycast.com/changelog/macos-v1/1-50-0) · from [[Releases/Raycast/raycast-2023-04-28-macos-v1-1-50-0-9a5172d9|Raycast macos-v1 1.50.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,7 +88,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

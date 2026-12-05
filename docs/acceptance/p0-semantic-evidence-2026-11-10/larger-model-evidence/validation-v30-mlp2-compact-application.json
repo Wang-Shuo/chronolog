@@ -1,0 +1,36 @@
+{
+  "purpose": "Development application fidelity only; not independent semantic quality acceptance",
+  "mode": "production shared application helper; no full-vault transaction or publication",
+  "selected_inputs": 133,
+  "exact_output_replay": true,
+  "source_fingerprints_preserved": true,
+  "editorial_reviews_supplied": 0,
+  "production_bundle_installed": false,
+  "application_report": {
+    "bundle_predictions": 133,
+    "applied": 133,
+    "retired": 1,
+    "reviewed_overrides": 0,
+    "uncovered_ordinary_cards": 0,
+    "policy_sha256": "b1f5834be52c47872a786e22c33c8456a1cdbba700111a67a0d2780086728f38",
+    "model": {
+      "name": "Qwen3.5-27B existing MLP2/attention3 with runtime exact-row compaction",
+      "revision": "73b59b3b35e3534528de955178142b708898fd74960e77c999703255199a75f3",
+      "runtime": "mlx-lm 0.32.2; mlx 0.32.4; existing MLP2 and other3 matrices with exact vocabulary row selection; explicit original-to-compact token mapping; native BF16 arithmetic and standard KV, FP32 recurrent state; one losslessly restored prefix cache per input; zero-copy read-only page touches",
+      "decoding": {
+        "thinking": false,
+        "temperature": 0,
+        "decision": "maximum logit among 31 allowed single-token labels"
+      }
+    },
+    "unused_predictions": 0
+  },
+  "bundle_sha256": "2894f24c8a4663b37d781d5e7acc991702aa331cfa9568bfdd2529b55840b675",
+  "artifacts_sha256": {
+    "_pipeline/p0-20261110/before-cards.json": "e41f698504af9df38ac8796c8fe906513aefa847ea9fdb14083fbc80702594d6",
+    "_pipeline/p0-refresh-20261110-r5-media/03-merged/releases.json": "42443ca4db13030c30cac3ca59967102023111a754aab79e53114076bb04653a",
+    "_pipeline/semantic-lab/validation-v30-mlp2-compact.manifest.json": "7d4d9a5401a1b932e491cc3a98f2c4e49cd016e107fcd97b930e250fd2cb6472",
+    "_pipeline/semantic-lab/validation-v30-mlp2-compact.jsonl": "9bf5825a0be2c0a268fc54e424c384ef98cd07c79894689286f896caa3ae6371",
+    "_pipeline/semantic-lab/replay_frozen_candidates.py": "b1d0d04e863d2fa9ce17774ff445006b4b120fca5e439a1b9459cc544627beda"
+  }
+}

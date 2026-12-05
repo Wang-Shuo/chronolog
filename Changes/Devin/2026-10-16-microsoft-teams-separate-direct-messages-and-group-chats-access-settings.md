@@ -1,23 +1,23 @@
 ---
 card_id: devin-2026-10-16-1aa4e7
 date: '2026-10-16'
-description: 'Devin · 2026-10-16 · Collaboration: Teams Default Access now has separate
-  "Direct messages" and "Group chats" settings, so admins can control them…'
+description: 'Devin · 2026-10-16 · Enterprise and Administration: Teams Default Access
+  now has separate "Direct messages" and "Group chats" settings, so admins can control…'
 diffusion:
-  first_in_tracked: '[[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create
-    a team here: (source link)]]'
+  first_in_tracked: '[[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export
+    members as CSV (for Enterprise Plans) Quickly download a list of the people…]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 2835
+  lag_days: 2467
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
-  theme: collaboration
+  theme: enterprise-admin
   tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 6977e1601979b9c74b6baf733b2c7e4acde7504959b93971cc641bfdcd535547
+machine_hash: 007f9be055c63ba9228931c4936adb217699327f3c352ba225bd7e8a97764990
 product: devin
 product_name: Devin
 record:
@@ -39,19 +39,20 @@ record:
   slug: microsoft-teams-separate-direct-messages-and-group-chats-access-settings
   source_release: devin-2026-10-16-2026-10-16-3443a38d
   source_type: devin_changelog
-  theme: collaboration
+  theme: enterprise-admin
+  theme_resolution: semantic-boundary-review-v1
   title: 'Microsoft Teams: Separate Direct Messages and Group Chats Access Settings'
   type: change
 related_changes:
-- '[[Changes/Codex CLI/2026-10-15-4-collaboration-changes-in-rust-v0-163-0|4 Collaboration
-  changes in rust-v0.163.0]]'
-- '[[Changes/OpenCode/2026-10-15-session-sharing-has-been-discontinued|Session sharing
-  has been discontinued]]'
-- '[[Changes/ChatGPT/2026-10-16-chatgpt-slides-lets-you-create-presentations-and-keep-working-on-them-with-your|ChatGPT
-  Slides lets you create presentations and keep working on them with your team…]]'
+- '[[Changes/ChatGPT/2026-10-15-applications-are-now-open-to-labs-at-u-s-universities-if-you-re-a-principal-inve|Applications
+  are now open to labs at U.S. universities]]'
+- '[[Changes/Krea/2026-10-15-zero-data-retention-for-krea-3|Zero Data Retention for
+  Krea 3]]'
+- '[[Changes/Lovable/2026-10-15-export-audit-logs-to-your-siem-or-cloud-storage|Export
+  audit logs to your SIEM or cloud storage]]'
 source_release: '[[Releases/Devin/devin-2026-10-16-2026-10-16-3443a38d|devin-2026-10-16-2026-10-16-3443a38d]]'
 source_type: devin_changelog
-theme: collaboration
+theme: enterprise-admin
 title: 'Microsoft Teams: Separate Direct Messages and Group Chats Access Settings'
 type: change
 ---
@@ -59,7 +60,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # Microsoft Teams: Separate Direct Messages and Group Chats Access Settings
 
-**Devin** · 2026-10-16 · [[Themes/collaboration|Collaboration]] · Launch · [Official source](https://docs.devin.ai/release-notes/2026) · from [[Releases/Devin/devin-2026-10-16-2026-10-16-3443a38d|Devin updates — 2026-10-16]]
+**Devin** · 2026-10-16 · [[Themes/enterprise-admin|Enterprise and Administration]] · Launch · [Official source](https://docs.devin.ai/release-notes/2026) · from [[Releases/Devin/devin-2026-10-16-2026-10-16-3443a38d|Devin updates — 2026-10-16]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -85,16 +88,16 @@ type: change
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Collaboration
+## Nearby in Enterprise and Administration
 
-- Earlier: 2026-10-16 · ChatGPT · [[Changes/ChatGPT/2026-10-16-chatgpt-slides-lets-you-create-presentations-and-keep-working-on-them-with-your|ChatGPT Slides lets you create presentations and keep working on them with your team…]]
-- Later: 2026-10-16 · Open WebUI · [[Changes/Open WebUI/2026-10-16-2-collaboration-changes-in-v0-12-3|2 Collaboration changes in v0.12.3]]
+- Earlier: 2026-10-15 · Lovable · [[Changes/Lovable/2026-10-15-export-audit-logs-to-your-siem-or-cloud-storage|Export audit logs to your SIEM or cloud storage]]
+- Later: 2026-10-16 · Open WebUI · [[Changes/Open WebUI/2026-10-16-2-enterprise-and-administration-changes-in-v0-12-3|2 Enterprise and Administration changes in v0.12.3]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
+- Earliest classified record in the tracked set (unreviewed): 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

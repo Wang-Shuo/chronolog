@@ -7,7 +7,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 41d46a63f940846bde6c3b32efffaeff1db441571a75131d64099088ffd241a4
+machine_hash: a76019162815ba9e7f91ead18ee727084148db31ab2fbce291fbdfb3da97af50
 product: raycast
 product_name: Raycast
 record:
@@ -57,7 +57,7 @@ Source: https://www.raycast.com/changelog/macos-v1/1-103-0
 <!-- chronolog:begin region="context" -->
 ## Also in this release
 
-- [[Changes/Raycast/2025-09-15-macos-tahoe-ready|macOS Tahoe Ready]] · Mobile and Desktop
+- [[Changes/Raycast/2025-09-15-macos-tahoe-ready|macOS Tahoe Ready]] · Interface Experience
 - [[Changes/Raycast/2025-09-15-ai-chat-window-can-now-be-made-full-screen-again|AI Chat: Window can now be made full-screen again]] · Interface Experience
 <!-- chronolog:end -->
 

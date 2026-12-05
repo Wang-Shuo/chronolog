@@ -1,23 +1,23 @@
 ---
 card_id: wispr-flow-2026-09-28-3009f1
 date: '2026-09-28'
-description: 'Wispr Flow · 2026-09-28 · Mobile and Desktop: When Flow detects dictation
+description: 'Wispr Flow · 2026-09-28 · Voice and Audio: When Flow detects dictation
   in a language outside your selected languages, you’ll now see a “Speaking a different…'
 diffusion:
-  first_in_tracked: '[[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command
-    + R to insert a speaker label (ctrl + R on Windows)]]'
+  first_in_tracked: '[[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support
+    for Inline Notes]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 2878
+  lag_days: 3003
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
-  theme: mobile-desktop
+  theme: voice
   tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 14cb2c9da4e9b3e79c4c7bdbe1a2be23be99b970eea61d8777aaf56e59402266
+machine_hash: 1502306d8c09952645d69f0f799aa8597b140609a2dc7a4385ee9b59f25b6e5d
 product: wispr-flow
 product_name: Wispr Flow
 record:
@@ -42,18 +42,19 @@ record:
   slug: a-reminder-to-add-the-languages-you-speak-desktop
   source_release: wispr-flow-2026-09-28-2026-09-28-7fc35a6b
   source_type: wispr_flow_changelog
-  theme: mobile-desktop
+  theme: voice
+  theme_resolution: semantic-boundary-review-v1
   title: A reminder to add the languages you speak (Desktop)
   type: change
 related_changes:
-- '[[Changes/Windsurf/2026-09-24-devin-desktop|Devin Desktop]]'
-- '[[Changes/Codex CLI/2026-09-28-3-mobile-and-desktop-changes-in-rust-v0-158-0|3
-  Mobile and Desktop changes in rust-v0.158.0]]'
-- '[[Changes/Google Antigravity/2026-09-28-press-option-command-p-on-macos-or-alt-shift-p-on-windows-and-linux-to-pin-or-un|Press
-  Option+Command+P on macOS or Alt+Shift+P on Windows and Linux to pin or unpin…]]'
+- '[[Changes/ElevenLabs/2026-09-28-speech-to-text-d0afb0|Speech to Text]]'
+- '[[Changes/Raycast/2026-09-28-ai-chat-dictation-with-ctrl-m-in-the-ai-chat-and-quick-ai-composers-now-uses-the|AI
+  Chat : Dictation with Ctrl + M in the AI Chat and Quick AI composers now uses…]]'
+- '[[Changes/Raycast/2026-09-28-ai-chat-dictation-with-ctrl-m-in-the-ai-chat-and-quick-ai-composers-now-uses-the-d03715|AI
+  Chat : Dictation with Ctrl + M in the AI Chat and Quick AI composers now uses…]]'
 source_release: '[[Releases/Wispr Flow/wispr-flow-2026-09-28-2026-09-28-7fc35a6b|wispr-flow-2026-09-28-2026-09-28-7fc35a6b]]'
 source_type: wispr_flow_changelog
-theme: mobile-desktop
+theme: voice
 title: A reminder to add the languages you speak (Desktop)
 type: change
 ---
@@ -61,7 +62,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # A reminder to add the languages you speak (Desktop)
 
-**Wispr Flow** · 2026-09-28 · [[Themes/mobile-desktop|Mobile and Desktop]] · Launch · [Official source](https://wisprflow.ai/whats-new#sept-28-changes) · from [[Releases/Wispr Flow/wispr-flow-2026-09-28-2026-09-28-7fc35a6b|Wispr Flow updates — 2026-09-28]]
+**Wispr Flow** · 2026-09-28 · [[Themes/voice|Voice and Audio]] · Launch · [Official source](https://wisprflow.ai/whats-new#sept-28-changes) · from [[Releases/Wispr Flow/wispr-flow-2026-09-28-2026-09-28-7fc35a6b|Wispr Flow updates — 2026-09-28]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -77,16 +80,16 @@ type: change
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Mobile and Desktop
+## Nearby in Voice and Audio
 
-- Earlier: 2026-09-28 · Google Antigravity · [[Changes/Google Antigravity/2026-09-28-press-option-command-p-on-macos-or-alt-shift-p-on-windows-and-linux-to-pin-or-un|Press Option+Command+P on macOS or Alt+Shift+P on Windows and Linux to pin or unpin…]]
-- Later: 2026-09-29 · ChatGPT · [[Changes/ChatGPT/2026-09-29-site-owners-and-editors-on-plus-and-pro-can-select-edit-site-from-a-published-si|Site owners and editors on Plus and Pro can select Edit site from a published Site…]]
+- Earlier: 2026-09-28 · Raycast · [[Changes/Raycast/2026-09-28-ai-chat-dictation-with-ctrl-m-in-the-ai-chat-and-quick-ai-composers-now-uses-the-d03715|AI Chat : Dictation with Ctrl + M in the AI Chat and Quick AI composers now uses…]]
+- Later: 2026-09-29 · ChatGPT · [[Changes/ChatGPT/2026-09-29-audio-is-deleted-once-your-notes-are-ready-and-can-t-be-accessed-or-replayed-ava|Audio is deleted once your notes are ready and can’t be accessed or replayed]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

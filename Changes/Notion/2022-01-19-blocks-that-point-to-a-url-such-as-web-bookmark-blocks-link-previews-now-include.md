@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: f68682743e833c0ff7fa11adcaf1096471eed537978dd5933f99aea20f77a2ea
+machine_hash: 0ccf57f3b4ac75f2d9b1788f05f8435788c333ec664b3d4447ede71cfb6e8bc4
 product: notion
 product_name: Notion
 record:
@@ -63,6 +63,8 @@ type: change
 # Blocks that point to a URL, such as web bookmark blocks & link previews, now include…
 
 **Notion** · 2022-01-19 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://www.notion.com/releases/2022-01-19) · from [[Releases/Notion/notion-2022-01-19-https-www-notion-com-releases-2022-01-19-18740d1a|Better text editing & copy/paste ⌨️]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -90,7 +92,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

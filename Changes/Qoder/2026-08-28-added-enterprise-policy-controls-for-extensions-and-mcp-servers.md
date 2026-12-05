@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 4e1c359e7627afb11b6992af1cdc0cdad311e5587af3eddd49ae988c50a8f5ad
+machine_hash: 802638a6a8a39fb517543784fafa3b1593e6abedd23cfb8f659d26191ae1da94
 product: qoder
 product_name: Qoder
 record:
@@ -58,6 +58,8 @@ type: change
 # Added enterprise policy controls for extensions and MCP servers
 
 **Qoder** · 2026-08-28 · [[Themes/apps-integrations|Apps and Integrations]] · [Official source](https://changelog.qoder.com/app#0.1.2) · from [[Releases/Qoder/qoder-2026-08-28-0-1-2-b31087bb|Qoder 0.1.2]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -84,7 +86,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

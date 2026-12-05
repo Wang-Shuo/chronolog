@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 5ac69b2140f0a194c5bae7ce8b75484e785f92b36360d98fd4ec18a8cb39ad2b
+machine_hash: 8992505df0dd2c063ea92fa905798f2336c98444549eae42872dda1e8cf0b7fd
 product: wispr-flow
 product_name: Wispr Flow
 record:
@@ -46,11 +46,12 @@ record:
   title: Scratchpad sync works independently of dictation storage (Desktop)
   type: change
 related_changes:
-- '[[Changes/ElevenLabs/2026-09-28-speech-to-text-d0afb0|Speech to Text]]'
 - '[[Changes/Raycast/2026-09-28-ai-chat-dictation-with-ctrl-m-in-the-ai-chat-and-quick-ai-composers-now-uses-the|AI
   Chat : Dictation with Ctrl + M in the AI Chat and Quick AI composers now uses…]]'
 - '[[Changes/Raycast/2026-09-28-ai-chat-dictation-with-ctrl-m-in-the-ai-chat-and-quick-ai-composers-now-uses-the-d03715|AI
   Chat : Dictation with Ctrl + M in the AI Chat and Quick AI composers now uses…]]'
+- '[[Changes/Wispr Flow/2026-09-28-a-reminder-to-add-the-languages-you-speak-desktop|A
+  reminder to add the languages you speak (Desktop)]]'
 source_release: '[[Releases/Wispr Flow/wispr-flow-2026-09-28-2026-09-28-7fc35a6b|wispr-flow-2026-09-28-2026-09-28-7fc35a6b]]'
 source_type: wispr_flow_changelog
 theme: voice
@@ -62,6 +63,8 @@ type: change
 # Scratchpad sync works independently of dictation storage (Desktop)
 
 **Wispr Flow** · 2026-09-28 · [[Themes/voice|Voice and Audio]] · Launch · [Official source](https://wisprflow.ai/whats-new#sept-28-changes) · from [[Releases/Wispr Flow/wispr-flow-2026-09-28-2026-09-28-7fc35a6b|Wispr Flow updates — 2026-09-28]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -73,7 +76,7 @@ type: change
 <!-- chronolog:begin region="context" -->
 ## Also in this release
 
-- [[Changes/Wispr Flow/2026-09-28-a-reminder-to-add-the-languages-you-speak-desktop|A reminder to add the languages you speak (Desktop)]] · Mobile and Desktop
+- [[Changes/Wispr Flow/2026-09-28-a-reminder-to-add-the-languages-you-speak-desktop|A reminder to add the languages you speak (Desktop)]] · Voice and Audio
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
@@ -86,7 +89,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

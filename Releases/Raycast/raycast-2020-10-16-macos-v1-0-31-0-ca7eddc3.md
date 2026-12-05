@@ -2,8 +2,8 @@
 changes_count: 7
 date: '2020-10-16'
 description: 'Raycast release Raycast macos-v1 0.31.0 on 2020-10-16: 7 tracked changes
-  across Apps and Integrations, Automation and Scheduling, Developer Workflow…'
-machine_hash: ae1130396deb4644a1af56973e6dd0cb4b5bfa81d0155722cee50a314828246b
+  across Interface Experience, Apps and Integrations, Safety and Privacy, Other changes'
+machine_hash: ef69d893413ac6cc2ca03477ced7532db3082af3ba1409d7c05d6b631574b8b3
 product: raycast
 product_name: Raycast
 record:
@@ -47,11 +47,11 @@ Tracked 7 cards from 13 candidate lines.
 
 ## Change Cards
 <!-- chronolog:begin region="cards" -->
-- [[Changes/Raycast/2020-10-16-command-w-now-also-pops-to-the-root-search-in-addition-to-closing-the-raycast-wi|Command W now also pops to the root search in addition to closing the Raycast window]] · Developer Workflow
-- [[Changes/Raycast/2020-10-16-favorites|Favorites]] · Apps and Integrations · Launch
+- [[Changes/Raycast/2020-10-16-command-w-now-also-pops-to-the-root-search-in-addition-to-closing-the-raycast-wi|Command W now also pops to the root search in addition to closing the Raycast window]] · Interface Experience
+- [[Changes/Raycast/2020-10-16-favorites|Favorites]] · Interface Experience · Launch
 - [[Changes/Raycast/2020-10-16-jira-projects-and-filters-are-now-searchable-and-not-limited-to-a-fixed-number-o|Jira : Projects and filters are now searchable and not limited to a fixed number…]] · Apps and Integrations
-- [[Changes/Raycast/2020-10-16-improved-performance-of-the-root-search|Improved performance of the root search]] · Reliability and Performance
+- [[Changes/Raycast/2020-10-16-improved-performance-of-the-root-search|Improved performance of the root search]] · Interface Experience
 - [[Changes/Raycast/2020-10-16-important-we-changed-permission-scopes-required-to-use-github-so-you-will-be-ask|⚠️ Important: We changed permission scopes required to use GitHub so you will…]] · Safety and Privacy
-- [[Changes/Raycast/2020-10-16-dashboards|Dashboards]] · Automation and Scheduling · Launch
+- [[Changes/Raycast/2020-10-16-dashboards|Dashboards]] · Interface Experience · Launch
 - [[Changes/Raycast/2020-10-16-2-other-changes-in-raycast-macos-v1-0-31-0|2 other changes in Raycast macos-v1 0.31.0]] · Other changes · Digest
 <!-- chronolog:end -->

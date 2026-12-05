@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 9c6e192e6176f87a82763ba0c7297e29c37bf781df74ee4d60e4db6e1538a075
+machine_hash: 313e4e04ee6abf85fac88f9d8c2739b292c9f75a1b7028559667cb227ab3663b
 product: cursor
 product_name: Cursor
 record:
@@ -59,6 +59,8 @@ type: change
 # Adds context pills to chat messages, so you can see what will be/was used
 
 **Cursor** · 2024-06-08 · [[Themes/context-window|Context Window]] · [Official source](https://cursor.com/changelog/0-35-x) · from [[Releases/Cursor/cursor-2024-06-08-0-35-x-https-cursor-com-changelog-0-35-x-b4216e90|Default-on Cursor Prediction, Remote Tunnels & More Robust SSH]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,7 +89,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

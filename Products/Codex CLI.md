@@ -14,7 +14,7 @@ created: '2025-06-30'
 date: '2026-11-06'
 description: OpenAI's terminal coding agent, tracked through stable Codex CLI releases
   in the official openai/codex repository.
-machine_hash: f92e4c36f44f88ce8a0f84a57238b0dc60452fd5d1172a4498d059003f237589
+machine_hash: 0d4e979246938a7e0be07e82de967f0ebe23d6cdc8855fe1d6e70c80cf858eb6
 modified: '2026-11-06'
 product: codex-cli
 product_name: Codex CLI
@@ -27,9 +27,9 @@ top_themes:
 - apps-integrations
 - developer-workflow
 - safety-privacy
-- agent-mode
 - context-window
 - interface-experience
+- agent-mode
 - account-access
 - mobile-desktop
 - editor-experience
@@ -86,15 +86,15 @@ No reviewed eras assigned yet. The release archive below is chronological.
 
 ## Themes
 <!-- chronolog:begin region="themes" -->
-- [[Themes/model-support|Model Support]] · 128 cards · ████████████
+- [[Themes/model-support|Model Support]] · 127 cards · ████████████
 - [[Themes/apps-integrations|Apps and Integrations]] · 114 cards · ███████████
-- [[Themes/developer-workflow|Developer Workflow]] · 110 cards · ██████████
+- [[Themes/developer-workflow|Developer Workflow]] · 111 cards · ██████████
 - [[Themes/safety-privacy|Safety and Privacy]] · 105 cards · ██████████
-- [[Themes/agent-mode|Agent Mode]] · 90 cards · ████████
-- [[Themes/context-window|Context Window]] · 88 cards · ████████
+- [[Themes/context-window|Context Window]] · 86 cards · ████████
 - [[Themes/interface-experience|Interface Experience]] · 83 cards · ████████
+- [[Themes/agent-mode|Agent Mode]] · 82 cards · ████████
 - [[Themes/account-access|Account and Access]] · 76 cards · ███████
-- Other changes · 159 cards
+- Other changes · 171 cards
 <!-- chronolog:end -->
 
 ## Recent releases
@@ -327,7 +327,7 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2026-11-06 · Memory and Personalization: [[Changes/Codex CLI/2026-11-06-2-memory-and-personalization-changes-in-rust-v0-167-0|2 Memory and Personalization changes in rust-v0.167.0]]
 - 2026-10-29 · Context Window: [[Changes/Codex CLI/2026-10-29-13-context-window-changes-in-rust-v0-166-0|13 Context Window changes in rust-v0.166.0]]
 - 2026-10-29 · Agent Mode: [[Changes/Codex CLI/2026-10-29-7-agent-mode-changes-in-rust-v0-166-0|7 Agent Mode changes in rust-v0.166.0]]
-- 2026-10-29 · Pricing Model: [[Changes/Codex CLI/2026-10-29-56495-add-paginated-channel-subscription-queries-to-the-local-message-board-feli|♯56495 Add paginated channel subscription queries to the local message board @felixxia-oai]]
+- 2026-10-29 · Other changes: [[Changes/Codex CLI/2026-10-29-56495-add-paginated-channel-subscription-queries-to-the-local-message-board-feli|♯56495 Add paginated channel subscription queries to the local message board @felixxia-oai]]
 - 2026-10-29 · Memory and Personalization: [[Changes/Codex CLI/2026-10-29-2-memory-and-personalization-changes-in-rust-v0-166-0|2 Memory and Personalization changes in rust-v0.166.0]]
 - 2026-10-29 · Account and Access: [[Changes/Codex CLI/2026-10-29-8-account-and-access-changes-in-rust-v0-166-0|8 Account and Access changes in rust-v0.166.0]]
 - 2026-10-29 · Collaboration: [[Changes/Codex CLI/2026-10-29-57226-allow-nfs-database-migration-with-shared-file-permissions-dkovalenko-oai|♯57226 Allow NFS database migration with shared file permissions @dkovalenko-oai]]
@@ -369,7 +369,7 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2026-10-23 · Reliability and Performance: [[Changes/Codex CLI/2026-10-23-2-reliability-and-performance-changes-in-rust-v0-164-0|2 Reliability and Performance changes in rust-v0.164.0]]
 - 2026-10-23 · Account and Access: [[Changes/Codex CLI/2026-10-23-24-account-and-access-changes-in-rust-v0-164-0|24 Account and Access changes in rust-v0.164.0]]
 - 2026-10-15 · Account and Access: [[Changes/Codex CLI/2026-10-15-53389-use-cached-login-credentials-for-guardian-decisions-swastik-oai|♯53389 Use cached login credentials for Guardian decisions @swastik-oai]]
-- 2026-10-15 · Agent Mode: [[Changes/Codex CLI/2026-10-15-14-agent-mode-changes-in-rust-v0-163-0|14 Agent Mode changes in rust-v0.163.0]]
+- 2026-10-15 · Other changes: [[Changes/Codex CLI/2026-10-15-14-agent-mode-changes-in-rust-v0-163-0|14 other changes in rust-v0.163.0]]
 - 2026-10-15 · Interface Experience: [[Changes/Codex CLI/2026-10-15-8-interface-experience-changes-in-rust-v0-163-0|8 Interface Experience changes in rust-v0.163.0]]
 - 2026-10-15 · Context Window: [[Changes/Codex CLI/2026-10-15-16-context-window-changes-in-rust-v0-163-0|16 Context Window changes in rust-v0.163.0]]
 - 2026-10-15 · Editor Experience: [[Changes/Codex CLI/2026-10-15-4-editor-experience-changes-in-rust-v0-163-0|4 Editor Experience changes in rust-v0.163.0]]
@@ -488,10 +488,10 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2026-09-22 · Memory and Personalization: [[Changes/Codex CLI/2026-09-22-6-memory-and-personalization-changes-in-rust-v0-156-0|6 Memory and Personalization changes in rust-v0.156.0]]
 - 2026-09-22 · Collaboration: [[Changes/Codex CLI/2026-09-22-9-collaboration-changes-in-rust-v0-156-0|9 Collaboration changes in rust-v0.156.0]]
 - 2026-09-22 · Accessibility and Localization: [[Changes/Codex CLI/2026-09-22-46040-default-tui-animations-off-when-a-screen-reader-is-detected-etraut-openai|♯46040 Default TUI animations off when a screen reader is detected @etraut-openai]]
-- 2026-09-22 · Agent Mode: [[Changes/Codex CLI/2026-09-22-34-agent-mode-changes-in-rust-v0-156-0|34 Agent Mode changes in rust-v0.156.0]]
+- 2026-09-22 · Other changes: [[Changes/Codex CLI/2026-09-22-34-agent-mode-changes-in-rust-v0-156-0|34 other changes in rust-v0.156.0]]
 - 2026-09-22 · Mobile and Desktop: [[Changes/Codex CLI/2026-09-22-11-mobile-and-desktop-changes-in-rust-v0-156-0|11 Mobile and Desktop changes in rust-v0.156.0]]
 - 2026-09-22 · Automation and Scheduling: [[Changes/Codex CLI/2026-09-22-45849-preserve-the-app-server-shutdown-signal-future-across-loop-iterations-jger|♯45849 Preserve the app-server shutdown signal future across loop iterations @jgershen-oai]]
-- 2026-09-22 · Context Window: [[Changes/Codex CLI/2026-09-22-17-context-window-changes-in-rust-v0-156-0|17 Context Window changes in rust-v0.156.0]]
+- 2026-09-22 · Other changes: [[Changes/Codex CLI/2026-09-22-17-context-window-changes-in-rust-v0-156-0|17 other changes in rust-v0.156.0]]
 - 2026-09-22 · Other changes: [[Changes/Codex CLI/2026-09-22-248-other-changes-in-rust-v0-156-0|248 other changes in rust-v0.156.0]]
 - 2026-09-22 · Image Generation: [[Changes/Codex CLI/2026-09-22-45544-discourage-logging-full-image-generation-results-gan-tu|♯45544 Discourage logging full image generation results @Gan-Tu]]
 - 2026-09-22 · Apps and Integrations: [[Changes/Codex CLI/2026-09-22-42-apps-and-integrations-changes-in-rust-v0-156-0|42 Apps and Integrations changes in rust-v0.156.0]]
@@ -504,7 +504,7 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2026-09-17 · Account and Access: [[Changes/Codex CLI/2026-09-17-6-account-and-access-changes-in-rust-v0-155-0|6 Account and Access changes in rust-v0.155.0]]
 - 2026-09-17 · Agent Mode: [[Changes/Codex CLI/2026-09-17-9-agent-mode-changes-in-rust-v0-155-0|9 Agent Mode changes in rust-v0.155.0]]
 - 2026-09-17 · Collaboration: [[Changes/Codex CLI/2026-09-17-44354-extract-shared-footer-hint-wrapping-in-the-tui-copyberry|♯44354 Extract shared footer hint wrapping in the TUI @copyberry]]
-- 2026-09-17 · Context Window: [[Changes/Codex CLI/2026-09-17-20-context-window-changes-in-rust-v0-155-0|20 Context Window changes in rust-v0.155.0]]
+- 2026-09-17 · Other changes: [[Changes/Codex CLI/2026-09-17-20-context-window-changes-in-rust-v0-155-0|20 other changes in rust-v0.155.0]]
 - 2026-09-17 · Mobile and Desktop: [[Changes/Codex CLI/2026-09-17-2-mobile-and-desktop-changes-in-rust-v0-155-0|2 Mobile and Desktop changes in rust-v0.155.0]]
 - 2026-09-17 · Voice and Audio: [[Changes/Codex CLI/2026-09-17-20-voice-and-audio-changes-in-rust-v0-155-0|20 Voice and Audio changes in rust-v0.155.0]]
 - 2026-09-17 · Developer Workflow: [[Changes/Codex CLI/2026-09-17-15-developer-workflow-changes-in-rust-v0-155-0|15 Developer Workflow changes in rust-v0.155.0]]
@@ -606,7 +606,7 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2026-08-20 · Reliability and Performance: [[Changes/Codex CLI/2026-08-20-2-reliability-and-performance-changes-in-rust-v0-149-0|2 Reliability and Performance changes in rust-v0.149.0]]
 - 2026-08-18 · Collaboration: [[Changes/Codex CLI/2026-08-18-5-collaboration-changes-in-rust-v0-148-0|5 Collaboration changes in rust-v0.148.0]]
 - 2026-08-18 · Image Generation: [[Changes/Codex CLI/2026-08-18-38024-expose-image-generation-usage-limit-failures-copyberry|♯38024 Expose image generation usage-limit failures @copyberry]]
-- 2026-08-18 · Agent Mode: [[Changes/Codex CLI/2026-08-18-12-agent-mode-changes-in-rust-v0-148-0|12 Agent Mode changes in rust-v0.148.0]]
+- 2026-08-18 · Other changes: [[Changes/Codex CLI/2026-08-18-12-agent-mode-changes-in-rust-v0-148-0|12 other changes in rust-v0.148.0]]
 - 2026-08-18 · Context Window: [[Changes/Codex CLI/2026-08-18-13-context-window-changes-in-rust-v0-148-0|13 Context Window changes in rust-v0.148.0]]
 - 2026-08-18 · Account and Access: [[Changes/Codex CLI/2026-08-18-16-account-and-access-changes-in-rust-v0-148-0|16 Account and Access changes in rust-v0.148.0]]
 - 2026-08-18 · Safety and Privacy: [[Changes/Codex CLI/2026-08-18-17-safety-and-privacy-changes-in-rust-v0-148-0|17 Safety and Privacy changes in rust-v0.148.0]]
@@ -640,7 +640,7 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2026-07-29 · Enterprise and Administration: [[Changes/Codex CLI/2026-07-29-2-enterprise-and-administration-changes-in-rust-v0-146-0|2 Enterprise and Administration changes in rust-v0.146.0]]
 - 2026-07-29 · Safety and Privacy: [[Changes/Codex CLI/2026-07-29-6-safety-and-privacy-changes-in-rust-v0-146-0|6 Safety and Privacy changes in rust-v0.146.0]]
 - 2026-07-29 · Editor Experience: [[Changes/Codex CLI/2026-07-29-3-editor-experience-changes-in-rust-v0-146-0|3 Editor Experience changes in rust-v0.146.0]]
-- 2026-07-29 · Agent Mode: [[Changes/Codex CLI/2026-07-29-11-agent-mode-changes-in-rust-v0-146-0|11 Agent Mode changes in rust-v0.146.0]]
+- 2026-07-29 · Other changes: [[Changes/Codex CLI/2026-07-29-11-agent-mode-changes-in-rust-v0-146-0|11 other changes in rust-v0.146.0]]
 - 2026-07-29 · Developer Workflow: [[Changes/Codex CLI/2026-07-29-12-developer-workflow-changes-in-rust-v0-146-0|12 Developer Workflow changes in rust-v0.146.0]]
 - 2026-07-29 · Interface Experience: [[Changes/Codex CLI/2026-07-29-8-interface-experience-changes-in-rust-v0-146-0|8 Interface Experience changes in rust-v0.146.0]]
 - 2026-07-29 · Account and Access: [[Changes/Codex CLI/2026-07-29-34643-migrate-login-http-construction-to-httpclient-copyberry|♯34643 Migrate login HTTP construction to HttpClient @copyberry]]
@@ -856,7 +856,7 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2026-05-20 · Account and Access: [[Changes/Codex CLI/2026-05-20-2-account-and-access-changes-in-rust-v0-132-0|2 Account and Access changes in rust-v0.132.0]]
 - 2026-05-20 · Apps and Integrations: [[Changes/Codex CLI/2026-05-20-9-apps-and-integrations-changes-in-rust-v0-132-0|9 Apps and Integrations changes in rust-v0.132.0]]
 - 2026-05-20 · Reliability and Performance: [[Changes/Codex CLI/2026-05-20-windows-installs-are-more-robust-codex-doctor-now-detects-npm-managed-installs-c|Windows installs are more robust]]
-- 2026-05-20 · Model Support: [[Changes/Codex CLI/2026-05-20-23069-multiagent-trim-model-visible-description-cap-to-5-models-sayan-oai|♯23069 multiagent: trim model-visible description, cap to 5 models @sayan-oai]]
+- 2026-05-20 · Other changes: [[Changes/Codex CLI/2026-05-20-23069-multiagent-trim-model-visible-description-cap-to-5-models-sayan-oai|♯23069 multiagent: trim model-visible description, cap to 5 models @sayan-oai]]
 - 2026-05-20 · Automation and Scheduling: [[Changes/Codex CLI/2026-05-20-codex-exec-resume-now-accepts-output-schema-so-resumed-automations-can-keep-sess|codex exec resume now accepts --output-schema, so resumed automations can keep…]]
 - 2026-05-20 · Safety and Privacy: [[Changes/Codex CLI/2026-05-20-5-safety-and-privacy-changes-in-rust-v0-132-0|5 Safety and Privacy changes in rust-v0.132.0]]
 - 2026-05-20 · Interface Experience: [[Changes/Codex CLI/2026-05-20-3-interface-experience-changes-in-rust-v0-132-0|3 Interface Experience changes in rust-v0.132.0]]
@@ -908,7 +908,7 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2026-04-30 · Apps and Integrations: [[Changes/Codex CLI/2026-04-30-37-apps-and-integrations-changes-in-rust-v0-128-0|37 Apps and Integrations changes in rust-v0.128.0]]
 - 2026-04-30 · Developer Workflow: [[Changes/Codex CLI/2026-04-30-14-developer-workflow-changes-in-rust-v0-128-0|14 Developer Workflow changes in rust-v0.128.0]]
 - 2026-04-30 · Collaboration: [[Changes/Codex CLI/2026-04-30-20149-reduce-the-surface-of-collaboration-modes-pakrym-oai|♯20149 Reduce the surface of collaboration modes @pakrym-oai]]
-- 2026-04-30 · Agent Mode: [[Changes/Codex CLI/2026-04-30-19-agent-mode-changes-in-rust-v0-128-0|19 Agent Mode changes in rust-v0.128.0]]
+- 2026-04-30 · Other changes: [[Changes/Codex CLI/2026-04-30-19-agent-mode-changes-in-rust-v0-128-0|19 other changes in rust-v0.128.0]]
 - 2026-04-30 · Memory and Personalization: [[Changes/Codex CLI/2026-04-30-12-memory-and-personalization-changes-in-rust-v0-128-0|12 Memory and Personalization changes in rust-v0.128.0]]
 - 2026-04-30 · Mobile and Desktop: [[Changes/Codex CLI/2026-04-30-3-mobile-and-desktop-changes-in-rust-v0-128-0|3 Mobile and Desktop changes in rust-v0.128.0]]
 - 2026-04-30 · Other changes: [[Changes/Codex CLI/2026-04-30-145-other-changes-in-rust-v0-128-0|145 other changes in rust-v0.128.0]]
@@ -918,7 +918,7 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2026-04-24 · Model Support: [[Changes/Codex CLI/2026-04-24-5-model-support-changes-in-rust-v0-125-0|5 Model Support changes in rust-v0.125.0]]
 - 2026-04-24 · Other changes: [[Changes/Codex CLI/2026-04-24-32-other-changes-in-rust-v0-125-0|32 other changes in rust-v0.125.0]]
 - 2026-04-24 · Developer Workflow: [[Changes/Codex CLI/2026-04-24-2-developer-workflow-changes-in-rust-v0-125-0|2 Developer Workflow changes in rust-v0.125.0]]
-- 2026-04-24 · Collaboration: [[Changes/Codex CLI/2026-04-24-windows-bazel-ci-now-uses-a-stable-path-and-shared-query-startup-path-for-better|Windows Bazel CI now uses a stable PATH and shared query startup path for better…]]
+- 2026-04-24 · Developer Workflow: [[Changes/Codex CLI/2026-04-24-windows-bazel-ci-now-uses-a-stable-path-and-shared-query-startup-path-for-better|Windows Bazel CI now uses a stable PATH and shared query startup path for better…]]
 - 2026-04-24 · Mobile and Desktop: [[Changes/Codex CLI/2026-04-24-19167-ci-add-macos-keychain-entitlements-euroelessar|♯19167 ci: add macOS keychain entitlements @euroelessar]]
 - 2026-04-24 · Context Window: [[Changes/Codex CLI/2026-04-24-2-context-window-changes-in-rust-v0-125-0|2 Context Window changes in rust-v0.125.0]]
 - 2026-04-24 · Safety and Privacy: [[Changes/Codex CLI/2026-04-24-9-safety-and-privacy-changes-in-rust-v0-125-0|9 Safety and Privacy changes in rust-v0.125.0]]
@@ -1377,7 +1377,7 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2025-12-18 · Other changes: [[Changes/Codex CLI/2025-12-18-48-other-changes-in-rust-v0-74-0|48 other changes in rust-v0.74.0]]
 - 2025-12-18 · Editor Experience: [[Changes/Codex CLI/2025-12-18-7931-chore-persist-comments-in-edit|♯7931 chore: persist comments in edit]]
 - 2025-12-18 · Interface Experience: [[Changes/Codex CLI/2025-12-18-6-interface-experience-changes-in-rust-v0-74-0|6 Interface Experience changes in rust-v0.74.0]]
-- 2025-12-18 · Agent Mode: [[Changes/Codex CLI/2025-12-18-3-agent-mode-changes-in-rust-v0-74-0|3 Agent Mode changes in rust-v0.74.0]]
+- 2025-12-18 · Other changes: [[Changes/Codex CLI/2025-12-18-3-agent-mode-changes-in-rust-v0-74-0|3 other changes in rust-v0.74.0]]
 - 2025-12-18 · Model Support: [[Changes/Codex CLI/2025-12-18-6-model-support-changes-in-rust-v0-74-0|6 Model Support changes in rust-v0.74.0]]
 - 2025-12-18 · Apps and Integrations: [[Changes/Codex CLI/2025-12-18-2-apps-and-integrations-changes-in-rust-v0-74-0|2 Apps and Integrations changes in rust-v0.74.0]]
 - 2025-12-18 · Automation and Scheduling: [[Changes/Codex CLI/2025-12-18-7961-refactor-tui-event-loop-to-enable-dropping-recreating-crossterm-event-strea|♯7961 refactor TUI event loop to enable dropping + recreating crossterm event stream]]
@@ -1584,7 +1584,7 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2025-09-10 · Model Support: [[Changes/Codex CLI/2025-09-10-2799-persist-model-reasoning-changes-2799|♯2799 Persist model & reasoning changes (♯2799)]]
 - 2025-09-10 · Other changes: [[Changes/Codex CLI/2025-09-10-10-other-changes-in-rust-v0-33-0|10 other changes in rust-v0.33.0]]
 - 2025-09-10 · Safety and Privacy: [[Changes/Codex CLI/2025-09-10-ci-build-faster-tests-with-nextest-add-shear-minor-macos-permission-adjustment|CI/Build: faster tests with nextest, add shear; minor macOS permission adjustment]]
-- 2025-09-10 · Agent Mode: [[Changes/Codex CLI/2025-09-10-3436-make-user-agent-optional-3436|♯3436 Make user_agent optional (♯3436)]]
+- 2025-09-10 · Other changes: [[Changes/Codex CLI/2025-09-10-3436-make-user-agent-optional-3436|♯3436 Make user_agent optional (♯3436)]]
 - 2025-09-10 · Apps and Integrations: [[Changes/Codex CLI/2025-09-10-3395-set-a-user-agent-suffix-when-used-as-a-mcp-server-3395|♯3395 Set a user agent suffix when used as a mcp server (♯3395)]]
 - 2025-09-10 · Other changes: [[Changes/Codex CLI/2025-09-10-15-other-changes-in-rust-v0-32-0|15 other changes in rust-v0.32.0]]
 - 2025-09-10 · Model Support: [[Changes/Codex CLI/2025-09-10-2-model-support-changes-in-rust-v0-32-0|2 Model Support changes in rust-v0.32.0]]
@@ -1610,7 +1610,7 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2025-09-03 · Mobile and Desktop: [[Changes/Codex CLI/2025-09-03-2-mobile-and-desktop-changes-in-rust-v0-29-0|2 Mobile and Desktop changes in rust-v0.29.0]]
 - 2025-09-03 · Search and Browsing: [[Changes/Codex CLI/2025-09-03-3061-show-loading-state-when-search-results-are-pending|♯3061 Show loading state when @ search results are pending]]
 - 2025-09-03 · Other changes: [[Changes/Codex CLI/2025-09-03-19-other-changes-in-rust-v0-29-0|19 other changes in rust-v0.29.0]]
-- 2025-09-03 · Agent Mode: [[Changes/Codex CLI/2025-09-03-3089-docs-update-link-to-https-agents-md|♯3089 Docs: update link to (source link)]]
+- 2025-09-03 · Other changes: [[Changes/Codex CLI/2025-09-03-3089-docs-update-link-to-https-agents-md|♯3089 Docs: update link to (source link)]]
 - 2025-09-03 · Model Support: [[Changes/Codex CLI/2025-09-03-3071-use-experimental-reasoning-summary|♯3071 Use experimental reasoning summary]]
 - 2025-09-02 · Agent Mode: [[Changes/Codex CLI/2025-09-02-4-agent-mode-changes-in-rust-v0-28-0|4 Agent Mode changes in rust-v0.28.0]]
 - 2025-09-02 · Reliability and Performance: [[Changes/Codex CLI/2025-09-02-2-reliability-and-performance-changes-in-rust-v0-28-0|2 Reliability and Performance changes in rust-v0.28.0]]

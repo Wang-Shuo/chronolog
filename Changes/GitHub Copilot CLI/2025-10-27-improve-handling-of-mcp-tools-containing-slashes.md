@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: f1f1cf7ad465cf676f981e7ef3a513c97d599124736c40226e1540ab7fa932f6
+machine_hash: fb60821e3694b0d0a56c598e67f5d9a223beebbc28682f5268319e089ea25234
 product: github-copilot-cli
 product_name: GitHub Copilot CLI
 record:
@@ -41,7 +41,7 @@ record:
   title: Improve handling of MCP tools containing slashes
   type: change
 related_changes:
-- '[[Changes/ElevenLabs/2025-10-27-sdk-releases|SDK Releases]]'
+- '[[Changes/ElevenLabs/2025-10-27-mcp-servers|MCP Servers]]'
 - '[[Changes/ElevenLabs/2025-10-27-python-sdk|Python SDK]]'
 - '[[Changes/ElevenLabs/2025-10-27-javascript-sdk|JavaScript SDK]]'
 source_release: '[[Releases/GitHub Copilot CLI/github-copilot-cli-2025-10-27-v0-0-352-github-257631659-752a36ea|github-copilot-cli-2025-10-27-v0-0-352-github-257631659-752a36ea]]'
@@ -55,6 +55,8 @@ type: change
 # Improve handling of MCP tools containing slashes
 
 **GitHub Copilot CLI** · 2025-10-27 · [[Themes/apps-integrations|Apps and Integrations]] · [Official source](https://github.com/github/copilot-cli/releases/tag/v0.0.352) · from [[Releases/GitHub Copilot CLI/github-copilot-cli-2025-10-27-v0-0-352-github-257631659-752a36ea|0.0.352]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -79,7 +81,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

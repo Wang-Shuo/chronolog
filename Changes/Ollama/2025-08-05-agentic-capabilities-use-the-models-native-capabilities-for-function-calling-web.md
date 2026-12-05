@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: ad5c0a4de04a04af471b41eb094a376c71e2c50a10c464b39e8547221e5852c3
+machine_hash: bac61863c9b4a2b371ef7087783ddcfc4f51cb52f95d31b71484dbd2569cb9c5
 product: ollama
 product_name: Ollama
 record:
@@ -82,6 +82,8 @@ type: change
 # **Agentic capabilities:** Use the models’ native capabilities for function calling…
 
 **Ollama** · 2025-08-05 · [[Themes/search-browsing|Search and Browsing]] · [Official source](https://github.com/ollama/ollama/releases/tag/v0.11.0) · from [[Releases/Ollama/ollama-2025-08-05-v0-11-0-github-237715736-1e21e755|v0.11.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -109,7 +111,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-05-28 · Descript · [[Changes/Descript/2020-05-28-added-ability-to-batch-delete-ignore-search-results|Added ability to batch delete/ignore search results]]
+- Earliest classified record in the tracked set (unreviewed): 2020-05-28 · Descript · [[Changes/Descript/2020-05-28-added-ability-to-batch-delete-ignore-search-results|Added ability to batch delete/ignore search results]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

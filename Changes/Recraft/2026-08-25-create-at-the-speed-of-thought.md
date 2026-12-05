@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: d045b6b73a241fced805d075bfaea6097a08313f137546cfc72d132c07196806
+machine_hash: 3e7521dcdcd5af762ba365a7b6fd142b00ab14cdbef9b84bc4bb987c39f371a2
 product: recraft
 product_name: Recraft
 record:
@@ -57,6 +57,8 @@ type: change
 # Create at the speed of thought!
 
 **Recraft** · 2026-08-25 · [[Themes/reliability-performance|Reliability and Performance]] · [Official source](https://feedback.recraft.ai/changelog/voice-input) · from [[Releases/Recraft/recraft-2026-08-25-6a9adcf7a2814679902add91-8f272a53|Voice Input]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -81,7 +83,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: pricing
-machine_hash: 6a7d52893ef8c4a8de88da3181278c3a7f93458c6863f72ac771afe97b49aae1
+machine_hash: cbc2a7b1c42d6c842c88f61b6dfd959b5986c7adcb610b77afab03aa92e7058c
 product: raycast
 product_name: Raycast
 record:
@@ -44,8 +44,8 @@ record:
   title: Bring Your Own Key
   type: change
 related_changes:
-- '[[Changes/Dify/2026-04-29-7-pricing-model-changes-in-1-14-0|7 Pricing Model changes
-  in 1.14.0]]'
+- '[[Changes/Wispr Flow/2026-05-01-transforms-rewrite-any-text-with-ai-beta-desktop|Transforms:
+  Rewrite any text with AI (Beta) (Desktop)]]'
 - '[[Changes/ElevenLabs/2026-05-04-workspaces|Workspaces]]'
 - '[[Changes/Windsurf/2026-05-06-devin-review-quick-review|Devin Review & Quick Review]]'
 source_release: '[[Releases/Raycast/raycast-2026-05-08-macos-0-57-0bde5a1b|raycast-2026-05-08-macos-0-57-0bde5a1b]]'
@@ -59,6 +59,8 @@ type: change
 # Bring Your Own Key
 
 **Raycast** · 2026-05-08 · [[Themes/pricing-model|Pricing Model]] · Pricing · [Official source](https://www.raycast.com/changelog/macos/0-57) · from [[Releases/Raycast/raycast-2026-05-08-macos-0-57-0bde5a1b|Raycast macos 0.57]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -91,7 +93,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

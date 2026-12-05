@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: fd5de06fe0dcb2dc3712df6267b18f6ca6e8e314a5d7fe8d30716b6f07af5e9d
+machine_hash: d16da65a004f8b7d5f5a72287f9239212a52f5a32a986e9084023797f5c474da
 product: descript
 product_name: Descript
 record:
@@ -74,6 +74,8 @@ type: change
 # New in Labs—the new Underlord
 
 **Descript** · 2025-05-28 · [[Themes/editor-experience|Editor Experience]] · [Official source](https://feedback.descript.com/changelog/new-in-labsthe-new-underlord) · from [[Releases/Descript/descript-2025-05-28-6837249b6b061d204b7079f3-4a01a1ca|New in Labs—the new Underlord]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -100,7 +102,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

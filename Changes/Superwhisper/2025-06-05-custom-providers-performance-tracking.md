@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 45996904cbb42f78dce35a43630f91414564c68f08219624a532ac6cf8180c2d
+machine_hash: a7018d5e9cca669d3c708fc531c818cb1021e70091b66ffa0e26dbb0da306aba
 product: superwhisper
 product_name: Superwhisper
 record:
@@ -45,10 +45,9 @@ record:
   title: Custom Providers & Performance Tracking
   type: change
 related_changes:
+- '[[Changes/Replit/2025-05-30-ai-latency-improvements|AI latency improvements]]'
 - '[[Changes/Cursor/2025-06-04-faster-responses-with-parallel-tool-calls|Faster responses
   with parallel tool calls]]'
-- '[[Changes/Synthesia/2025-06-04-today-we-re-excited-to-roll-out-three-enterprise-grade-upgrades-that-help-you-wo|Enterprise
-  Update: Avatar Sharing, Bulk Actions & JIT Provisioning]]'
 - '[[Changes/Descript/2025-06-05-a-note-on-releases|A note on releases]]'
 source_release: '[[Releases/Superwhisper/superwhisper-2025-06-05-macos-1-46-3-61885e7d|superwhisper-2025-06-05-macos-1-46-3-61885e7d]]'
 source_type: superwhisper_changelog
@@ -61,6 +60,8 @@ type: change
 # Custom Providers & Performance Tracking
 
 **Superwhisper** · 2025-06-05 · [[Themes/reliability-performance|Reliability and Performance]] · Launch · [Official source](https://superwhisper.com/changelog?platform=macos) · from [[Releases/Superwhisper/superwhisper-2025-06-05-macos-1-46-3-61885e7d|Superwhisper macOS 1.46.3]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,7 +88,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: a9ac0fb812698e56045e200fc8642284d4e3dc1b9034e4de7ba30560ae29bbf0
+machine_hash: 2356da94cbbd923c1a5427f7dd37ca335704c368ea96cd67424e10667e35f118
 product: elevenlabs
 product_name: ElevenLabs
 record:
@@ -63,6 +63,8 @@ type: change
 # Python SDK
 
 **ElevenLabs** · 2025-09-01 · [[Themes/automation-scheduling|Automation and Scheduling]] · Launch · [Official source](https://elevenlabs.io/docs/changelog/2025/9/1) · from [[Releases/ElevenLabs/elevenlabs-2025-09-01-2025-09-01-b1665f28|ElevenLabs updates — 2025-09-01]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -76,7 +78,6 @@ type: change
 
 - [[Changes/ElevenLabs/2025-09-01-javascript-sdk|JavaScript SDK]] · Automation and Scheduling
 - [[Changes/ElevenLabs/2025-09-01-convai-packages|ConvAI packages]] · Voice and Audio
-- [[Changes/ElevenLabs/2025-09-01-sdk-releases|SDK Releases]] · Apps and Integrations
 - [[Changes/ElevenLabs/2025-09-01-mcp-server|MCP Server]] · Apps and Integrations
 - [[Changes/ElevenLabs/2025-09-01-sound-effects|Sound Effects]] · Automation and Scheduling
 - [[Changes/ElevenLabs/2025-09-01-agents-platform|Agents Platform]] · Agent Mode
@@ -94,7 +95,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-change-gain-with-volume-automation|Change gain, with volume automation]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-change-gain-with-volume-automation|Change gain, with volume automation]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

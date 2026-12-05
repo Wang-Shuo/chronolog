@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 4813c10668727c8071222432a49eb9e1f7fcf3e569b3eb19fa1cad82788dacb1
+machine_hash: b57e4812da06dc7c7014a58da828c680d648eb7577899b65af80f24a96781f39
 product: qoder
 product_name: Qoder
 record:
@@ -62,6 +62,8 @@ type: change
 # 2 Model Support changes in Qoder 0.4.11
 
 **Qoder** · 2026-10-23 · [[Themes/model-support|Model Support]] · Digest · [Official source](https://changelog.qoder.com/app#0.4.11) · from [[Releases/Qoder/qoder-2026-10-23-0-4-11-1d362213|Qoder 0.4.11]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -88,7 +90,7 @@ Source: https://changelog.qoder.com/app#0.4.11
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: change
-machine_hash: aba5591b79af0ab46fa1a77ac9bc30c1cce821d0caab54b574c14a67948a6a51
+machine_hash: 6f52d7660b9deb371cc943abf317954d1089734e3a6785d9b9d464c5449ce2aa
 product: claude-code
 product_name: Claude Code
 record:
@@ -45,8 +45,8 @@ record:
     showed…
   type: change
 related_changes:
-- '[[Changes/Ollama/2026-08-14-this-release-adds-the-support-of-qwen-3-8-27b-https-ollama-com-library-qwen3-8-q|Ollama
-  adds the support of Qwen 3.8 27B((source link)]]'
+- '[[Changes/Ollama/2026-08-14-2-agent-mode-changes-in-v0-32-11|2 Agent Mode changes
+  in v0.32.11]]'
 - '[[Changes/Replit/2026-08-14-ask-for-inline-charts|Ask for inline charts]]'
 - '[[Changes/v0/2026-08-14-the-paused-agent-timeout-card-shows-resuming-and-resumed-states|The
   paused-agent timeout card shows Resuming and Resumed states]]'
@@ -62,6 +62,8 @@ type: change
 # Removed the redundant "Allowed by auto mode classifier" line that auto mode showed…
 
 **Claude Code** · 2026-08-17 · [[Themes/agent-mode|Agent Mode]] · [Official source](https://github.com/anthropics/claude-code/releases/tag/v2.1.234) · from [[Releases/Claude Code/claude-code-2026-08-17-v2-1-234-github-371864218-2ca32673|v2.1.234]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -94,7 +96,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

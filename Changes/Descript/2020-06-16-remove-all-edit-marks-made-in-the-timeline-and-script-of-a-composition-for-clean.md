@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 0c2ee26728397073195c84ea761079f4821ea7121103d8a590e5ef246c7fe136
+machine_hash: cf936dc1f31e83be6b878723e1350ce65e1d6adf0a24144355f887e807e414e5
 product: descript
 product_name: Descript
 record:
@@ -59,6 +59,8 @@ type: change
 # Flatten Composition
 
 **Descript** · 2020-06-16 · [[Themes/collaboration|Collaboration]] · [Official source](https://feedback.descript.com/changelog/flatten-composition) · from [[Releases/Descript/descript-2020-06-16-5ee953a81bc3be268533cdde-01fcf94c|Flatten Composition]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -81,7 +83,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
+- Earliest classified record in the tracked set (unreviewed): 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

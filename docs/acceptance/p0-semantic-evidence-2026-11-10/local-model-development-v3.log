@@ -1,0 +1,18 @@
+{"loaded_model": "mlx-community/Qwen3.5-9B-4bit", "shared_policy_tokens": 3408, "batches": 18}
+{"ids": [0, 1, 2, 3, 4], "elapsed_s": 6.98, "generation_tokens": 117, "generation_tps": 33.27125542684091, "peak_memory": 5.952929456}
+{"ids": [5, 6, 7, 8, 9], "elapsed_s": 7.08, "generation_tokens": 144, "generation_tps": 33.52537279950707, "peak_memory": 6.054338118}
+{"ids": [10, 11, 12, 13, 14], "elapsed_s": 6.54, "generation_tokens": 150, "generation_tps": 33.60304789108653, "peak_memory": 6.054338118}
+{"ids": [15, 16, 17, 18, 19], "elapsed_s": 11.55, "generation_tokens": 167, "generation_tps": 33.15033406032289, "peak_memory": 6.078777728}
+{"ids": [20, 21, 22, 23, 24], "elapsed_s": 7.88, "generation_tokens": 142, "generation_tps": 33.21456462298432, "peak_memory": 6.078777728}
+{"ids": [25, 26, 27, 28, 29], "elapsed_s": 8.62, "generation_tokens": 149, "generation_tps": 33.4469003379818, "peak_memory": 6.078777728}
+{"ids": [30, 31, 32, 33, 34], "elapsed_s": 6.93, "generation_tokens": 151, "generation_tps": 33.45927401857769, "peak_memory": 6.078777728}
+{"ids": [35, 36, 37, 38, 39], "elapsed_s": 6.84, "generation_tokens": 152, "generation_tps": 33.31953726201122, "peak_memory": 6.078777728}
+{"ids": [40, 41, 42, 43, 44], "elapsed_s": 6.42, "generation_tokens": 137, "generation_tps": 33.441427385331856, "peak_memory": 6.078777728}
+{"ids": [45, 46, 47, 48, 49], "elapsed_s": 7.52, "generation_tokens": 150, "generation_tps": 33.24490865089768, "peak_memory": 6.078777728}
+{"ids": [50, 51, 52, 53, 54], "elapsed_s": 9.46, "generation_tokens": 158, "generation_tps": 32.94905312842587, "peak_memory": 6.078777728}
+{"ids": [55, 56, 57, 58, 59], "elapsed_s": 6.55, "generation_tokens": 136, "generation_tps": 32.971732224802686, "peak_memory": 6.078777728}
+{"ids": [60, 61, 62, 63, 64], "elapsed_s": 6.91, "generation_tokens": 143, "generation_tps": 32.71789248628207, "peak_memory": 6.078777728}
+{"ids": [65, 66, 67, 68, 69], "elapsed_s": 7.15, "generation_tokens": 149, "generation_tps": 32.758935267558584, "peak_memory": 6.078777728}
+{"ids": [70, 71, 72, 73, 74], "elapsed_s": 7.31, "generation_tokens": 149, "generation_tps": 32.888376713910446, "peak_memory": 6.078777728}
+{"ids": [75, 76, 77, 78, 79], "elapsed_s": 6.44, "generation_tokens": 139, "generation_tps": 32.00070846898853, "peak_memory": 6.078777728}
+{"stopped": "invalid model output", "invalid_batches": 1}

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 65d0b233b5c7138acb55009bbe72b5ed7b939cec65d161c2945fe10576bc4412
+machine_hash: 958b8a3d0cc8ed6e5164dc39b5887f21b5c4e6cc278a441562ad71ebe3f767c7
 product: recraft
 product_name: Recraft
 record:
@@ -62,6 +62,8 @@ type: change
 # Edit images with AI directly in your browser, from any webpage
 
 **Recraft** · 2026-04-17 · [[Themes/editor-experience|Editor Experience]] · [Official source](https://feedback.recraft.ai/changelog/recraft-plugins) · from [[Releases/Recraft/recraft-2026-04-17-69ee8513e5a8c990192a4d03-4335e6de|Recraft Plugins ]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -88,7 +90,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

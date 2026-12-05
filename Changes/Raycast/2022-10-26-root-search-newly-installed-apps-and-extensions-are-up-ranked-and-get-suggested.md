@@ -1,23 +1,23 @@
 ---
 card_id: raycast-2022-10-26-154e27
 date: '2022-10-26'
-description: 'Raycast · 2022-10-26 · Apps and Integrations: Root Search: Newly installed
+description: 'Raycast · 2022-10-26 · Interface Experience: Root Search: Newly installed
   apps and extensions are up-ranked and get suggested'
 diffusion:
-  first_in_tracked: '[[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If
-    you have a recording with each speaker with a different microphone, or saved…]]'
+  first_in_tracked: '[[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed
+    Sidebar]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 1412
+  lag_days: 1291
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
-  theme: apps-integrations
+  theme: interface-experience
   tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: ba835a7618fa02f0f2002867f34c4a33043fb8eed684c4a8b7760585188bbd8b
+machine_hash: b9f803f4cec9d2d433fb72e683d58867df0b4e194b8c8a69e056133ded0abf3c
 product: raycast
 product_name: Raycast
 record:
@@ -38,19 +38,20 @@ record:
   slug: root-search-newly-installed-apps-and-extensions-are-up-ranked-and-get-suggested
   source_release: raycast-2022-10-26-macos-v1-1-42-0-ef85727b
   source_type: raycast_changelog
-  theme: apps-integrations
+  theme: interface-experience
+  theme_resolution: semantic-boundary-review-v1
   title: 'Root Search: Newly installed apps and extensions are up-ranked and get suggested'
   type: change
 related_changes:
-- '[[Changes/Notion/2022-08-25-improvements-to-synced-databases-with-jira-and-github|Improvements
-  to Synced Databases with Jira and GitHub]]'
-- '[[Changes/Raycast/2022-09-28-2-apps-and-integrations-changes-in-raycast-macos-v1-1-40-0|2
-  Apps and Integrations changes in Raycast macos-v1 1.40.0]]'
-- '[[Changes/Raycast/2022-10-12-search-finder-aliases-are-now-followed-when-indexing-apps|Search
-  : Finder aliases are now followed when indexing apps]]'
+- '[[Changes/Raycast/2022-08-18-2-interface-experience-changes-in-raycast-macos-v1-1-39-0|2
+  Interface Experience changes in Raycast macos-v1 1.39.0]]'
+- '[[Changes/Raycast/2022-09-28-you-can-now-disable-the-show-events-in-menu-bar-preference-by-dragging-the-calen|Disable
+  the Show events in menu bar preference by dragging the Calendar Events Menu…]]'
+- '[[Changes/Raycast/2022-09-28-root-search-search-index-is-partially-rebuilt-after-each-triggered-search-result|Root
+  Search : Search index is partially rebuilt after each triggered search result]]'
 source_release: '[[Releases/Raycast/raycast-2022-10-26-macos-v1-1-42-0-ef85727b|raycast-2022-10-26-macos-v1-1-42-0-ef85727b]]'
 source_type: raycast_changelog
-theme: apps-integrations
+theme: interface-experience
 title: 'Root Search: Newly installed apps and extensions are up-ranked and get suggested'
 type: change
 ---
@@ -58,7 +59,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # Root Search: Newly installed apps and extensions are up-ranked and get suggested
 
-**Raycast** · 2022-10-26 · [[Themes/apps-integrations|Apps and Integrations]] · [Official source](https://www.raycast.com/changelog/macos-v1/1-42-0) · from [[Releases/Raycast/raycast-2022-10-26-macos-v1-1-42-0-ef85727b|Raycast macos-v1 1.42.0]]
+**Raycast** · 2022-10-26 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://www.raycast.com/changelog/macos-v1/1-42-0) · from [[Releases/Raycast/raycast-2022-10-26-macos-v1-1-42-0-ef85727b|Raycast macos-v1 1.42.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -76,16 +79,16 @@ type: change
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Apps and Integrations
+## Nearby in Interface Experience
 
-- Earlier: 2022-10-12 · Raycast · [[Changes/Raycast/2022-10-12-search-finder-aliases-are-now-followed-when-indexing-apps|Search : Finder aliases are now followed when indexing apps]]
-- Later: 2022-11-08 · Notion · [[Changes/Notion/2022-11-08-connect-notion-s-people-property-in-synced-databases-for-github-and-jira|Connect Notion’s “People” property in Synced Databases for GitHub and Jira]]
+- Earlier: 2022-09-28 · Raycast · [[Changes/Raycast/2022-09-28-root-search-search-index-is-partially-rebuilt-after-each-triggered-search-result|Root Search : Search index is partially rebuilt after each triggered search result]]
+- Later: 2022-11-09 · Raycast · [[Changes/Raycast/2022-11-09-root-search-application-names-should-be-correctly-localized-even-if-spotlight-in|Root Search: Application names should be correctly localized even if Spotlight…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

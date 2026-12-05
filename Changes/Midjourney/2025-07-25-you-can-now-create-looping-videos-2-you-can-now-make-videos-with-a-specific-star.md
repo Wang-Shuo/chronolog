@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 87cd9f80263f18e60b4f4ced2346fdb4e7e34957a779a84e6f171c0f4cbb536e
+machine_hash: 0237c71b5cc945675f467ffb2712b5b47589a32b91e2dd5963c45937ed0fa201
 product: midjourney
 product_name: Midjourney
 record:
@@ -48,9 +48,9 @@ record:
     end…
   type: change
 related_changes:
-- '[[Changes/Descript/2025-04-29-the-process-is-simple-write-your-script-select-an-avatar-from-our-gallery-or-cre|The
-  process is simple]]'
 - '[[Changes/Descript/2025-05-20-avatar-update|Avatar update]]'
+- '[[Changes/Manus/2025-06-09-manus-isn-t-just-where-you-generate-videos-it-s-where-you-craft-cinematic-experi|Manus
+  isn''t just where you generate videos — it''s where you craft cinematic experiences]]'
 - '[[Changes/Midjourney/2025-06-18-today-s-video-workflow-will-be-called-image-to-video|Today’s
   Video workflow will be called “Image-to-Video”]]'
 source_release: '[[Releases/Midjourney/midjourney-2025-07-25-https-updates-midjourney-com-looping-and-end-frame-for-video-vid-41d087fb|midjourney-2025-07-25-https-updates-midjourney-com-looping-and-end-frame-for-video-vid-41d087fb]]'
@@ -65,6 +65,8 @@ type: change
 # Create looping videos 2) You can now make videos with a specific start and end…
 
 **Midjourney** · 2025-07-25 · [[Themes/video-generation|Video Generation]] · Launch · [Official source](https://updates.midjourney.com/looping-and-end-frame-for-video-video-in-the-discord-bot/) · from [[Releases/Midjourney/midjourney-2025-07-25-https-updates-midjourney-com-looping-and-end-frame-for-video-vid-41d087fb|Looping and End Frame for Video + Video in the Discord Bot]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -92,7 +94,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-10-21 · Descript · [[Changes/Descript/2020-10-21-descript-now-supports-additional-video-editing-features-to-help-you-create-profe|Descript now supports additional video editing features to help you create…]]
+- Earliest classified record in the tracked set (unreviewed): 2020-10-21 · Descript · [[Changes/Descript/2020-10-21-descript-now-supports-additional-video-editing-features-to-help-you-create-profe|Descript now supports additional video editing features to help you create…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

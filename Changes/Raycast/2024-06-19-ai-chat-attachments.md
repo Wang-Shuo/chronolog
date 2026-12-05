@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: ae71f90f136bd3bea2f0eb20061e7796d0b6ebcb64f3bf1bf7cc844cd288e324
+machine_hash: fb0c8418e8585971852670faaab08eb3da10c238b8834d0df6b52a07ea78e719
 product: raycast
 product_name: Raycast
 record:
@@ -72,6 +72,8 @@ type: change
 # AI Chat Attachments
 
 **Raycast** · 2024-06-19 · [[Themes/collaboration|Collaboration]] · Launch · [Official source](https://www.raycast.com/changelog/macos-v1/1-77-0) · from [[Releases/Raycast/raycast-2024-06-19-macos-v1-1-77-0-b1271bee|Raycast macos-v1 1.77.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -100,7 +102,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
+- Earliest classified record in the tracked set (unreviewed): 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

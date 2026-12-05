@@ -1,0 +1,42 @@
+{"stage": "uncached-public-file-hash", "file": "README.md"}
+{"stage": "uncached-public-file-hash", "file": "chat_template.jinja"}
+{"stage": "uncached-public-file-hash", "file": "config.json"}
+{"stage": "uncached-public-file-hash", "file": "generation_config.json"}
+{"stage": "uncached-public-file-hash", "file": "model-00001-of-00002.safetensors"}
+{"stage": "uncached-public-file-hash", "file": "model-00002-of-00002.safetensors"}
+{"stage": "uncached-public-file-hash", "file": "model.safetensors.index.json"}
+{"stage": "uncached-public-file-hash", "file": "params.json"}
+{"stage": "uncached-public-file-hash", "file": "processor_config.json"}
+{"stage": "uncached-public-file-hash", "file": "special_tokens_map.json"}
+{"stage": "uncached-public-file-hash", "file": "tekken.json"}
+{"stage": "uncached-public-file-hash", "file": "tokenizer.json"}
+{"stage": "uncached-public-file-hash", "file": "tokenizer_config.json"}
+{"stage": "before-model-load", "process_peak_rss_bytes": 39321600, "mlx_active_bytes": 0, "mlx_peak_bytes": 0, "mlx_cache_bytes": 0}
+{"stage": "file-backed-text-tensors-mapped", "count": 64, "text_bytes": 381153280, "process_peak_rss_bytes": 623443968, "mlx_active_bytes": 382205960, "mlx_peak_bytes": 382205960, "mlx_cache_bytes": 0}
+{"stage": "file-backed-text-tensors-mapped", "count": 128, "text_bytes": 814561280, "process_peak_rss_bytes": 1040596992, "mlx_active_bytes": 816660488, "mlx_peak_bytes": 816660488, "mlx_cache_bytes": 0}
+{"stage": "file-backed-text-tensors-mapped", "count": 192, "text_bytes": 1196677120, "process_peak_rss_bytes": 1418067968, "mlx_active_bytes": 1199833096, "mlx_peak_bytes": 1199833096, "mlx_cache_bytes": 0}
+{"stage": "file-backed-text-tensors-mapped", "count": 256, "text_bytes": 1645516800, "process_peak_rss_bytes": 1865793536, "mlx_active_bytes": 1649704968, "mlx_peak_bytes": 1649704968, "mlx_cache_bytes": 0}
+{"stage": "file-backed-text-tensors-mapped", "count": 320, "text_bytes": 2458869760, "process_peak_rss_bytes": 2679799808, "mlx_active_bytes": 2464120840, "mlx_peak_bytes": 2464120840, "mlx_cache_bytes": 0}
+{"stage": "file-backed-text-tensors-mapped", "count": 384, "text_bytes": 3377080320, "process_peak_rss_bytes": 3469508608, "mlx_active_bytes": 3383377928, "mlx_peak_bytes": 3383377928, "mlx_cache_bytes": 0}
+{"stage": "file-backed-text-tensors-mapped", "count": 448, "text_bytes": 3801640960, "process_peak_rss_bytes": 3552509952, "mlx_active_bytes": 3808985096, "mlx_peak_bytes": 3808985096, "mlx_cache_bytes": 0}
+{"stage": "file-backed-text-tensors-mapped", "count": 512, "text_bytes": 4196372480, "process_peak_rss_bytes": 3712106496, "mlx_active_bytes": 4204773384, "mlx_peak_bytes": 4204773384, "mlx_cache_bytes": 0}
+Traceback (most recent call last):
+  File "/Users/wangshuo/SideProjects/chronolog/_pipeline/semantic-lab/verify_ministral_mapped_v1.py", line 124, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "/Users/wangshuo/SideProjects/chronolog/_pipeline/semantic-lab/verify_ministral_mapped_v1.py", line 75, in main
+    worker()
+  File "/Users/wangshuo/SideProjects/chronolog/_pipeline/semantic-lab/verify_ministral_mapped_v1.py", line 48, in worker
+    model, config, report, mapping_owner = load_native_mapped(emit=emit,
+                                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/wangshuo/SideProjects/chronolog/_pipeline/semantic-lab/ministral_mmap_loader_v1.py", line 121, in load_native_mapped
+    model, config = load_model(MODEL, lazy=False, strict=True)
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/wangshuo/SideProjects/chronolog/_pipeline/semantic-lab/venv/lib/python3.11/site-packages/mlx_lm/utils.py", line 456, in load_model
+    weights.update(mx.load(wf))
+                   ^^^^^^^^^^^
+  File "/Users/wangshuo/SideProjects/chronolog/_pipeline/semantic-lab/ministral_mmap_loader_v1.py", line 72, in __call__
+    assert converted.__array_interface__['data'][0] == base_pointer + delta, key
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: language_model.model.layers.39.mlp.up_proj.weight
+{"complete": false, "exit_code": 1, "watchdog_stop": null, "elapsed_s": 32.164, "free_disk_bytes": 8824086528}

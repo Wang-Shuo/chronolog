@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 48e978b73de13d093c8b93b7a2c6839be6d0809d0bd60446b0ce1901b905891e
+machine_hash: 890210428092c5e96b4bea6b3b13171235303f3cd9c30f0b92ec88c28e2a7dac
 product: raycast
 product_name: Raycast
 record:
@@ -42,11 +42,10 @@ record:
   title: 'Translator : Added voice pack installation prompt when needed…'
   type: change
 related_changes:
-- '[[Changes/Claude Code/2026-03-14-improved-voice-to-show-your-dictation-language-on-enable-and-warn-when-your-lang|Improved
-  /voice to show your dictation language on enable and warn…]]'
 - '[[Changes/Codex CLI/2026-03-16-4-voice-and-audio-changes-in-rust-v0-115-0|4 Voice
   and Audio changes in rust-v0.115.0]]'
 - '[[Changes/ElevenLabs/2026-03-16-packages|Packages]]'
+- '[[Changes/ElevenLabs/2026-03-16-ios-sdk|iOS SDK]]'
 source_release: '[[Releases/Raycast/raycast-2026-03-16-windows-0-49-39251789|raycast-2026-03-16-windows-0-49-39251789]]'
 source_type: raycast_changelog
 theme: voice
@@ -58,6 +57,8 @@ type: change
 # Translator : Added voice pack installation prompt when needed…
 
 **Raycast** · 2026-03-16 · [[Themes/voice|Voice and Audio]] · [Official source](https://www.raycast.com/changelog/windows/0-49) · from [[Releases/Raycast/raycast-2026-03-16-windows-0-49-39251789|Raycast windows 0.49]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -76,14 +77,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Voice and Audio
 
-- Earlier: 2026-03-16 · ElevenLabs · [[Changes/ElevenLabs/2026-03-16-packages|Packages]]
+- Earlier: 2026-03-16 · ElevenLabs · [[Changes/ElevenLabs/2026-03-16-ios-sdk|iOS SDK]]
 - Later: 2026-03-17 · Descript · [[Changes/Descript/2026-03-17-media-library-files-now-transcribe-automatically|Media Library files now transcribe automatically]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

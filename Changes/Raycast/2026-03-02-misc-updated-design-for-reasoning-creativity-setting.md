@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 72d2cbca7ad3ab0ee6d441bc295f31777339cc16f619ad2d4e334e8a5abc666a
+machine_hash: bbd0a8f172b69f03e8859358322ed627a728131ed8acbf1470686795bb2f61c5
 product: raycast
 product_name: Raycast
 record:
@@ -60,6 +60,8 @@ type: change
 # Misc : Updated design for reasoning / creativity setting
 
 **Raycast** · 2026-03-02 · [[Themes/model-support|Model Support]] · [Official source](https://www.raycast.com/changelog/ios/1-2-7) · from [[Releases/Raycast/raycast-2026-03-02-ios-1-2-7-c16fd4a2|Raycast ios 1.2.7]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -84,7 +86,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 432cf1ad0315c2e66eebdde56a6e23e432086399aecb1c4ac104b97902523e30
+machine_hash: 5564719c593fe678b1e35a877db8f0bbdbd6526ce871229dc1d1a61c259c1191
 product: cline
 product_name: Cline
 record:
@@ -60,6 +60,8 @@ type: change
 # **`@problems`:** Add workspace errors and warnings for Claude to fix, no more…
 
 **Cline** · 2024-09-19 · [[Themes/developer-workflow|Developer Workflow]] · [Official source](https://github.com/cline/cline/releases/tag/v1.8.0) · from [[Releases/Cline/cline-2024-09-19-v1-8-0-github-175998860-1ce361a1|v1.8.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,7 +88,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
+- Earliest classified record in the tracked set (unreviewed): 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

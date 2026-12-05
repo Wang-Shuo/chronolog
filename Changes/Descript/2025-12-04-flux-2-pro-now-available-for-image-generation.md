@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 75a0d1d104531820dd6b5222776ded421e811d2ee57ead83b26768e28998513a
+machine_hash: a4127063d561cd83519ec2451b96fbb8a41a70eb68e7bfd8aa7350d28b7d2724
 product: descript
 product_name: Descript
 record:
@@ -67,6 +67,8 @@ type: change
 # Flux 2 Pro now available for image generation
 
 **Descript** · 2025-12-04 · [[Themes/image-generation|Image Generation]] · Launch · [Official source](https://feedback.descript.com/changelog/release-roundupdecember-4th-2025) · from [[Releases/Descript/descript-2025-12-04-6930e3d143084a3405d0352d-695ede77|Release roundup—December 4th, 2025]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -82,7 +84,7 @@ type: change
 
 - [[Changes/Descript/2025-12-04-new-generative-video-and-image-models|New generative video and image models]] · Model Support
 - [[Changes/Descript/2025-12-04-advanced-video-generation-from-learn-descript|Advanced video generation from Learn Descript]] · Video Generation
-- [[Changes/Descript/2025-12-04-get-a-creative-plan-before-underlord-starts-editing|Get a creative plan before Underlord starts editing]] · Reliability and Performance
+- [[Changes/Descript/2025-12-04-get-a-creative-plan-before-underlord-starts-editing|Get a creative plan before Underlord starts editing]] · Pricing Model
 - [[Changes/Descript/2025-12-04-editor|Editor]] · Editor Experience
 - [[Changes/Descript/2025-12-04-kling-01-for-video-generation|Kling 01 for video generation]] · Video Generation
 - [[Changes/Descript/2025-12-04-editor-desktop|Editor - Desktop]] · Editor Experience
@@ -99,7 +101,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-06-26 · Descript · [[Changes/Descript/2023-06-26-text-to-image-generation|Text-to-image generation]]
+- Earliest classified record in the tracked set (unreviewed): 2023-06-26 · Descript · [[Changes/Descript/2023-06-26-text-to-image-generation|Text-to-image generation]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

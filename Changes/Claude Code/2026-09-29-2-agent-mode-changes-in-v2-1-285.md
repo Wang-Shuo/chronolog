@@ -1,31 +1,20 @@
 ---
 card_id: claude-code-2026-09-29-d708e7
 date: '2026-09-29'
-description: 'Claude Code · 2026-09-29 · Agent Mode: 2 changes in v2.1.285 — Improved
-  subagents in auto mode: a subagent''s run now ends as soon as it hands its report
-  back…'
-diffusion:
-  first_in_tracked: '[[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents,
-    new docs]]'
-  inference: No adoption, equivalence, or causation claim.
-  lag_days: 1181
-  relation: same-theme-chronology
-  role: later-observed
-  scope: tracked-products-only
-  theme: agent-mode
-  tracked_products_count: 45
+description: 'Claude Code · 2026-09-29 · Other changes: 2 changes in v2.1.285 — Improved
+  subagents in auto mode: a subagent''s run now ends as soon as it hands its report…'
 evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 27880202e091e299fab27321b7324d92629bc5602d6cbeb35542b3c2915251dd
+machine_hash: d4588554a26f2c7eb568ad058704f30844b2ac889193080075653c82ec5bd165
 product: claude-code
 product_name: Claude Code
 record:
   card_id: claude-code-2026-09-29-d708e7
   comparison: ''
   date: '2026-09-29'
-  description: 'Claude Code — v2.1.285: 2 Agent Mode changes'
+  description: 'Claude Code — v2.1.285: 2 other changes'
   evidence:
   - quote: 'Improved subagents in auto mode: a subagent''s run now ends as soon as
       it hands its report back to its caller, instead of taking extra turns that reach
@@ -42,27 +31,22 @@ record:
   slug: 2-agent-mode-changes-in-v2-1-285
   source_release: claude-code-2026-09-29-v2-1-285-github-399375132-96b3ffbc
   source_type: github_releases
-  theme: agent-mode
-  title: 2 Agent Mode changes in v2.1.285
+  theme: uncategorized
+  theme_resolution: semantic-boundary-review-v1
+  theme_review_reason: semantic boundary requires source-context review
+  title: 2 other changes in v2.1.285
   type: change
-related_changes:
-- '[[Changes/GitHub Copilot CLI/2026-09-28-queue-exit-commands-while-an-agent-response-is-still-running|Queue
-  exit commands while an agent response is still running]]'
-- '[[Changes/Google Antigravity/2026-09-28-2-agent-mode-changes-in-hub-v2-18-1-manage-install-plugins|2
-  Agent Mode changes in HUB v2.18.1 — Manage & Install plugins…]]'
-- '[[Changes/ChatGPT/2026-09-29-we-re-introducing-dots-always-on-agents-in-chatgpt-that-can-take-on-ongoing-work-24bef5|ChatGPT
-  introduces dots]]'
 source_release: '[[Releases/Claude Code/claude-code-2026-09-29-v2-1-285-github-399375132-96b3ffbc|claude-code-2026-09-29-v2-1-285-github-399375132-96b3ffbc]]'
 source_type: github_releases
-theme: agent-mode
-title: 2 Agent Mode changes in v2.1.285
+theme: uncategorized
+title: 2 other changes in v2.1.285
 type: change
 ---
 
 <!-- chronolog:begin region="header" -->
-# 2 Agent Mode changes in v2.1.285
+# 2 other changes in v2.1.285
 
-**Claude Code** · 2026-09-29 · [[Themes/agent-mode|Agent Mode]] · Digest · [Official source](https://github.com/anthropics/claude-code/releases/tag/v2.1.285) · from [[Releases/Claude Code/claude-code-2026-09-29-v2-1-285-github-399375132-96b3ffbc|v2.1.285]]
+**Claude Code** · 2026-09-29 · Other changes · Digest · [Official source](https://github.com/anthropics/claude-code/releases/tag/v2.1.285) · from [[Releases/Claude Code/claude-code-2026-09-29-v2-1-285-github-399375132-96b3ffbc|v2.1.285]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -94,16 +78,11 @@ Source: https://github.com/anthropics/claude-code/releases/tag/v2.1.285
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Agent Mode
 
-- Earlier: 2026-09-29 · ChatGPT · [[Changes/ChatGPT/2026-09-29-we-re-introducing-dots-always-on-agents-in-chatgpt-that-can-take-on-ongoing-work-24bef5|ChatGPT introduces dots]]
-- Later: 2026-09-29 · Codex CLI · [[Changes/Codex CLI/2026-09-29-48190-bound-agent-message-board-sse-frames-before-parsing-jif-oai|♯48190 Bound agent message board SSE frames before parsing @jif-oai]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
-## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

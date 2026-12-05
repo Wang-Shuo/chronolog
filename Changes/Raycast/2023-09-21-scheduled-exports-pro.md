@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 894d80907885791ee902c5ad222170a5ca8f2c6f10679a7c6729e9ebe2f8867e
+machine_hash: 93c9528f5eb6cfd760666cffcf66b8ef8f4bd54109859c57868ff58857037d33
 product: raycast
 product_name: Raycast
 record:
@@ -72,6 +72,8 @@ type: change
 # Scheduled Exports (Pro)
 
 **Raycast** · 2023-09-21 · [[Themes/automation-scheduling|Automation and Scheduling]] · Launch · [Official source](https://www.raycast.com/changelog/macos-v1/1-59-0) · from [[Releases/Raycast/raycast-2023-09-21-macos-v1-1-59-0-9c8e24fb|Raycast macos-v1 1.59.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,7 +89,7 @@ type: change
 
 - [[Changes/Raycast/2023-09-21-sonoma-ready|Sonoma ready]] · Interface Experience
 - [[Changes/Raycast/2023-09-21-dynamic-placeholders-automatically-set-the-selection-in-the-right-place-when-ins|Dynamic Placeholders : Automatically set the selection in the right place…]] · Interface Experience
-- [[Changes/Raycast/2023-09-21-root-search-support-searching-apps-by-english-names-when-using-a-non-english-lan|Root Search: Support searching apps by English names when using a non-English language]] · Apps and Integrations
+- [[Changes/Raycast/2023-09-21-root-search-support-searching-apps-by-english-names-when-using-a-non-english-lan|Root Search: Support searching apps by English names when using a non-English language]] · Interface Experience
 - [[Changes/Raycast/2023-09-21-my-schedule-icon-is-now-dynamically-showing-the-current-date|My Schedule: Icon is now dynamically showing the current date]] · Automation and Scheduling
 - [[Changes/Raycast/2023-09-21-3-other-changes-in-raycast-macos-v1-1-59-0|3 other changes in Raycast macos-v1 1.59.0]] · Other changes
 <!-- chronolog:end -->
@@ -102,7 +104,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-change-gain-with-volume-automation|Change gain, with volume automation]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-change-gain-with-volume-automation|Change gain, with volume automation]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

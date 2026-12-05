@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: bf972c6d8b8fca78ad7885ba24143346a49074cab01bc484d876ca9fa07d4eda
+machine_hash: 5b79360e6a548e03706d633bccc9bde44aa45708afa652126625963f4f713ff0
 product: synthesia
 product_name: Synthesia
 record:
@@ -61,6 +61,8 @@ type: change
 # Correct dubbing transcripts seamlessly
 
 **Synthesia** · 2026-05-06 · [[Themes/editor-experience|Editor Experience]] · [Official source](https://www.synthesia.io/updates/correct-dubbing-transcripts-seamlessly) · from [[Releases/Synthesia/synthesia-2026-05-06-https-www-synthesia-io-updates-correct-dubbing-transcripts-seaml-c00cdabd|Correct dubbing transcripts seamlessly]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -83,7 +85,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

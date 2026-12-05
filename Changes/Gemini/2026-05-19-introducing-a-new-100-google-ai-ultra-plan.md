@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: fd955ae2f63b040277087ca24804238232ccd9a2d9727d76abed6c467d5af444
+machine_hash: 1760da0fef2b10b736ac164689c83297186169739eaab091acbb7f063a9254f0
 product: gemini
 product_name: Gemini
 record:
@@ -56,6 +56,12 @@ record:
   theme: pricing-model
   theme_matches: []
   theme_resolution: manual-semantic-rule-v2
+  theme_review:
+    rationale: The archived excerpt supports this product/theme scope.
+    reviewed_on: '2026-11-10'
+    reviewer: Codex · archived-evidence semantic review
+    source_sha256: bed159f69702d6d9fdf51d61b7c4e288ba99e0279eb563150f08d2e113f06695
+    theme: pricing-model
   title: Introducing a new $100 Google AI Ultra plan
   type: change
 related_changes:
@@ -76,6 +82,8 @@ type: change
 # Introducing a new $100 Google AI Ultra plan
 
 **Gemini** · 2026-05-19 · [[Themes/pricing-model|Pricing Model]] · Launch · [Official source](https://gemini.google/us/release-notes/?hl=en) · from [[Releases/Gemini/gemini-2026-05-19-2026-05-19-16a11edf|Gemini updates — 2026-05-19]]
+
+Theme classification reviewed: 2026-11-10 · Codex · archived-evidence semantic review. This is not a capability launch-date review.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -108,7 +116,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

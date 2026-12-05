@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 1caa03271edfc9eee643b5b5a9789eefdcd317b3a58113078fac9332ac921ca8
+machine_hash: 4d55658e38705a62c391878fe4e28cd5a6db17b57c73fa98c7fc8e7eaf94c105
 product: google-antigravity
 product_name: Google Antigravity
 record:
@@ -44,8 +44,8 @@ record:
   title: Added preview (temporary) tabs to the auxiliary pane, allowing files to open…
   type: change
 related_changes:
-- '[[Changes/Devin/2026-07-24-this-release-also-includes-many-smaller-fixes-and-improvements-including-faster|This
-  release also includes many smaller fixes and improvements, including faster…]]'
+- '[[Changes/Lovable/2026-07-24-open-projects-in-background-tabs-on-desktop|Open projects
+  in background tabs on desktop]]'
 - '[[Changes/Open WebUI/2026-07-27-7-editor-experience-changes-in-v0-11-0|7 Editor
   Experience changes in v0.11.0]]'
 - '[[Changes/Dify/2026-07-28-feat-web-locate-workflow-nodes-by-node-id-in-the-workflow-editor-by-ruanimal-in|feat(web):
@@ -61,6 +61,8 @@ type: change
 # Added preview (temporary) tabs to the auxiliary pane, allowing files to open…
 
 **Google Antigravity** · 2026-07-28 · [[Themes/editor-experience|Editor Experience]] · [Official source](https://antigravity.google/releases?tab=hub&version=2.4.3) · from [[Releases/Google Antigravity/google-antigravity-2026-07-28-rel-hub-2-4-3-0a1c9e19|HUB v2.4.3 — Preview tabs, MCP timeouts, file attachments, and performance fixes]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -93,7 +95,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

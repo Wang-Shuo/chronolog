@@ -1,23 +1,23 @@
 ---
 card_id: lm-studio-2026-10-29-afa47d
 date: '2026-10-29'
-description: 'LM Studio · 2026-10-29 · Memory and Personalization: [Mac] Added maximum-memory
+description: 'LM Studio · 2026-10-29 · Reliability and Performance: [Mac] Added maximum-memory
   and Neural Engine Prefill controls for Splash models.'
 diffusion:
-  first_in_tracked: '[[Changes/ChatGPT/2023-07-20-we-re-starting-to-roll-out-custom-instructions-giving-you-more-control-over-chat-37833c|Custom
-    instructions are rolling out in beta]]'
+  first_in_tracked: '[[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening
+    Projects is now much faster]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 1197
+  lag_days: 2901
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
-  theme: memory
+  theme: reliability-performance
   tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: d94af0f5da3772e948cc8e2bb086f91cd351f538e41ec90866f885b99c6205fc
+machine_hash: 10e035beec47fb93075d298a7e8786d7b9613435c4bfddfac0bdfa36f1f05008
 product: lm-studio
 product_name: LM Studio
 record:
@@ -38,29 +38,28 @@ record:
   slug: mac-added-maximum-memory-and-neural-engine-prefill-controls-for-splash-models
   source_release: lm-studio-2026-10-29-0-4-27-72c1c1a7
   source_type: lmstudio_changelog
-  theme: memory
-  theme_matches:
-  - matched_terms:
-    - memory
-    score: 110
-    theme: memory
-  - matched_terms:
-    - models
-    score: 50
-    theme: model-support
+  theme: reliability-performance
+  theme_resolution: semantic-boundary-review-v1
+  theme_review:
+    rationale: Maximum-memory controls configure runtime resources, not persistent
+      memory.
+    reviewed_on: '2026-11-10'
+    reviewer: Codex · archived-evidence semantic review
+    source_sha256: daace05ac0c212a216524dd2630b2d9c0f2b375be74f62cebe80325b8e19154d
+    theme: reliability-performance
   title: '[Mac] Added maximum-memory and Neural Engine Prefill controls for Splash
     models'
   type: change
 related_changes:
-- '[[Changes/Raycast/2026-10-28-ai-chat-long-chats-now-open-scroll-and-stream-replies-faster-while-using-less-me|AI
-  Chat : Long chats now open, scroll, and stream replies faster while using less memory]]'
+- '[[Changes/Raycast/2026-10-28-2-reliability-and-performance-changes-in-raycast-windows-2-10|2
+  Reliability and Performance changes in Raycast windows 2.10]]'
+- '[[Changes/Raycast/2026-10-28-search-improved-performance-of-translation-queries|Search
+  : Improved performance of translation queries]]'
 - '[[Changes/Raycast/2026-10-28-ai-chat-long-chats-now-open-scroll-and-stream-replies-faster-while-using-less-me-e1c669|AI
   Chat : Long chats now open, scroll, and stream replies faster while using less memory]]'
-- '[[Changes/Codex CLI/2026-10-29-2-memory-and-personalization-changes-in-rust-v0-166-0|2
-  Memory and Personalization changes in rust-v0.166.0]]'
 source_release: '[[Releases/LM Studio/lm-studio-2026-10-29-0-4-27-72c1c1a7|lm-studio-2026-10-29-0-4-27-72c1c1a7]]'
 source_type: lmstudio_changelog
-theme: memory
+theme: reliability-performance
 title: Mac Added maximum-memory and Neural Engine Prefill controls for Splash models
 type: change
 ---
@@ -68,7 +67,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # [Mac] Added maximum-memory and Neural Engine Prefill controls for Splash models
 
-**LM Studio** · 2026-10-29 · [[Themes/memory|Memory and Personalization]] · [Official source](https://lmstudio.ai/changelog/lmstudio/lmstudio-v0.4.27) · from [[Releases/LM Studio/lm-studio-2026-10-29-0-4-27-72c1c1a7|LM Studio 0.4.27]]
+**LM Studio** · 2026-10-29 · [[Themes/reliability-performance|Reliability and Performance]] · [Official source](https://lmstudio.ai/changelog/lmstudio/lmstudio-v0.4.27) · from [[Releases/LM Studio/lm-studio-2026-10-29-0-4-27-72c1c1a7|LM Studio 0.4.27]]
+
+Theme classification reviewed: 2026-11-10 · Codex · archived-evidence semantic review. This is not a capability launch-date review.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -84,16 +85,16 @@ type: change
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Memory and Personalization
+## Nearby in Reliability and Performance
 
-- Earlier: 2026-10-29 · Codex CLI · [[Changes/Codex CLI/2026-10-29-2-memory-and-personalization-changes-in-rust-v0-166-0|2 Memory and Personalization changes in rust-v0.166.0]]
-- Later: 2026-10-29 · Open WebUI · [[Changes/Open WebUI/2026-10-29-2-memory-and-personalization-changes-in-v0-12-5|2 Memory and Personalization changes in v0.12.5]]
+- Earlier: 2026-10-28 · Raycast · [[Changes/Raycast/2026-10-28-ai-chat-long-chats-now-open-scroll-and-stream-replies-faster-while-using-less-me-e1c669|AI Chat : Long chats now open, scroll, and stream replies faster while using less memory]]
+- Later: 2026-10-29 · Open WebUI · [[Changes/Open WebUI/2026-10-29-2-reliability-and-performance-changes-in-v0-12-5|2 Reliability and Performance changes in v0.12.5]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-20 · ChatGPT · [[Changes/ChatGPT/2023-07-20-we-re-starting-to-roll-out-custom-instructions-giving-you-more-control-over-chat-37833c|Custom instructions are rolling out in beta]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

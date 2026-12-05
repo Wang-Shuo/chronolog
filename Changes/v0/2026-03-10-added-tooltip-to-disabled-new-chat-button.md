@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: dd8b8f4a834e77126811370924fbae8140a8e1cad1605da464339db35232d574
+machine_hash: 2f9907e4a7181bca9423ce74bcf513457e4eb984d551b9dfe53df202a5d52641
 product: v0
 product_name: v0
 record:
@@ -62,6 +62,8 @@ type: change
 # Added tooltip to disabled New Chat button
 
 **v0** · 2026-03-10 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://v0.app/changelog#2026-03-10) · from [[Releases/v0/v0-2026-03-10-2026-03-10-6ec3223f|Bug fixes and improvements for Mar 10th]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,7 +88,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

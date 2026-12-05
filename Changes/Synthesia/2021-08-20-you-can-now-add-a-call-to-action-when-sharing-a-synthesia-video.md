@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: c6ed365f2c3fbf372042a4b13c6e6a0d8cb8654236e2b4f787806a7915a3bd77
+machine_hash: 1df3199f68d90f2492859a4b828fc1765f239cacba134e983cca50a2359221ca
 product: synthesia
 product_name: Synthesia
 record:
@@ -57,6 +57,8 @@ type: change
 # Call to action
 
 **Synthesia** · 2021-08-20 · [[Themes/collaboration|Collaboration]] · [Official source](https://www.synthesia.io/updates/call-to-action) · from [[Releases/Synthesia/synthesia-2021-08-20-https-www-synthesia-io-updates-call-to-action-0347ea21|Call to action]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -79,7 +81,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
+- Earliest classified record in the tracked set (unreviewed): 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 2fc9b1112a7ad92f0b56c05901cdc78c6f7163f2822bf784c5d6c1aeee665461
+machine_hash: b1d4dba78cb6059621fa046f1839a94b7212360d5b3b2d8a344cef361d097210
 product: cline
 product_name: Cline
 record:
@@ -58,6 +58,8 @@ type: change
 # log discovered heap snapshots on abnormal exits for easier OOM debugging
 
 **Cline** · 2026-04-24 · [[Themes/developer-workflow|Developer Workflow]] · [Official source](https://github.com/cline/cline/releases/tag/v3.81.0) · from [[Releases/Cline/cline-2026-04-24-v3-81-0-github-313292081-20889ce3|v3.81.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -79,13 +81,13 @@ type: change
 ## Nearby in Developer Workflow
 
 - Earlier: 2026-04-23 · OpenCode · [[Changes/OpenCode/2026-04-23-4-developer-workflow-changes-in-v1-14-22-1|4 Developer Workflow changes in v1.14.22 + 1]]
-- Later: 2026-04-24 · Codex CLI · [[Changes/Codex CLI/2026-04-24-2-developer-workflow-changes-in-rust-v0-125-0|2 Developer Workflow changes in rust-v0.125.0]]
+- Later: 2026-04-24 · Codex CLI · [[Changes/Codex CLI/2026-04-24-windows-bazel-ci-now-uses-a-stable-path-and-shared-query-startup-path-for-better|Windows Bazel CI now uses a stable PATH and shared query startup path for better…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
+- Earliest classified record in the tracked set (unreviewed): 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

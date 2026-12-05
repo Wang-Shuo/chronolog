@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: pricing
-machine_hash: 000f6a166a3321c65e6015e2b6d67ef8e5973a4370c92bdfe31dd35594f266bf
+machine_hash: 86d45cb111c02376cdc2aa8f03114111838ef104077a44b60594e513a5625185
 product: devin
 product_name: Devin
 record:
@@ -73,6 +73,8 @@ type: change
 # Devin updates — 2025-04-03
 
 **Devin** · 2025-04-03 · [[Themes/pricing-model|Pricing Model]] · Pricing · [Official source](https://docs.devin.ai/release-notes/2025) · from [[Releases/Devin/devin-2025-04-03-2025-04-03-e851d073|Devin updates — 2025-04-03]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -97,7 +99,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

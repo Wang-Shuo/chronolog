@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 8b5890eea9eb8ca25575a4ddccacef1ded92f64ba06de6c26b840a799c6b26ff
+machine_hash: fe2a89f1a356b03e824d92687990f0dc814dd41021fa11e1ea22676ee0d6d888
 product: opencode
 product_name: OpenCode
 record:
@@ -73,6 +73,8 @@ type: change
 # 5 Mobile and Desktop changes in v1.3.0
 
 **OpenCode** · 2026-03-22 · [[Themes/mobile-desktop|Mobile and Desktop]] · Digest · [Official source](https://opencode.ai/changelog/v1.3.0) · from [[Releases/OpenCode/opencode-2026-03-22-v1-3-0-00955596|v1.3.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -111,13 +113,13 @@ Source: https://opencode.ai/changelog/v1.3.0
 ## Nearby in Mobile and Desktop
 
 - Earlier: 2026-03-20 · Replit · [[Changes/Replit/2026-03-20-replit-pwa-on-microsoft-app-store|Replit PWA on Microsoft App Store]]
-- Later: 2026-03-23 · ElevenLabs · [[Changes/ElevenLabs/2026-03-23-ios-sdk|iOS SDK]]
+- Later: 2026-03-23 · Raycast · [[Changes/Raycast/2026-03-23-raycast-on-windows-now-supports-quick-look|Raycast on Windows now supports Quick Look!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

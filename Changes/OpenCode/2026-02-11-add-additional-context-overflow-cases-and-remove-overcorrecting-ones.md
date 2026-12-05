@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 31f40471b4dd0b3943d12fd2f1ed459c105220522bb2e56a492b91459a4fc5a7
+machine_hash: bffb562039e328393a5c92c57d50b7f8e0007a1907cde417ec01a6cd771e683d
 product: opencode
 product_name: OpenCode
 record:
@@ -41,10 +41,10 @@ record:
   title: Add additional context overflow cases and remove overcorrecting ones
   type: change
 related_changes:
+- '[[Changes/OpenCode/2026-02-10-desktop-fix-stale-context-in-prompt-input|Desktop
+  Fix stale context in prompt input]]'
 - '[[Changes/Codex CLI/2026-02-11-6-context-window-changes-in-rust-v0-99-0|6 Context
   Window changes in rust-v0.99.0]]'
-- '[[Changes/GitHub Copilot CLI/2026-02-11-expose-session-context-in-session-list-sdk-response|Expose
-  session context in session.list SDK response]]'
 - '[[Changes/OpenCode/2026-02-11-core-ensure-compaction-is-more-reliable-by-adding-reserve-token-buffer-to-provid|Core
   Ensure compaction is more reliable by adding reserve token buffer to provide…]]'
 source_release: '[[Releases/OpenCode/opencode-2026-02-11-v1-1-57-af3f4391|opencode-2026-02-11-v1-1-57-af3f4391]]'
@@ -58,6 +58,8 @@ type: change
 # Add additional context overflow cases and remove overcorrecting ones
 
 **OpenCode** · 2026-02-11 · [[Themes/context-window|Context Window]] · Launch · [Official source](https://opencode.ai/changelog/v1.1.57) · from [[Releases/OpenCode/opencode-2026-02-11-v1-1-57-af3f4391|v1.1.57]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -80,14 +82,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Context Window
 
-- Earlier: 2026-02-11 · GitHub Copilot CLI · [[Changes/GitHub Copilot CLI/2026-02-11-expose-session-context-in-session-list-sdk-response|Expose session context in session.list SDK response]]
+- Earlier: 2026-02-11 · Codex CLI · [[Changes/Codex CLI/2026-02-11-6-context-window-changes-in-rust-v0-99-0|6 Context Window changes in rust-v0.99.0]]
 - Later: 2026-02-11 · OpenCode · [[Changes/OpenCode/2026-02-11-terminal-add-mode-specific-input-placeholders-to-improve-context-aware-prompts|Terminal Add mode-specific input placeholders to improve context-aware prompts]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

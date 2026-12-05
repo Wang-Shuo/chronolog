@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: c769fb7e410a74c5c95510f729c2b5cbb72a6b5798353d1659240c6e63802900
+machine_hash: 8249cdfceb30bc5ac6a37be99fb36e072105a202e2dd9042857fa704f2954d8b
 product: open-webui
 product_name: Open WebUI
 record:
@@ -54,11 +54,10 @@ record:
   title: "\U0001F50A **Reliable Read Aloud (Text-to-Speech)**"
   type: change
 related_changes:
+- '[[Changes/ElevenLabs/2025-05-26-audio-native|Audio Native]]'
 - '[[Changes/ElevenLabs/2025-05-26-text-to-speech|Text to Speech]]'
 - '[[Changes/Open WebUI/2025-05-26-2-voice-and-audio-changes-in-v0-6-11|2 Voice and
   Audio changes in v0.6.11]]'
-- '[[Changes/Dify/2025-05-27-2-voice-and-audio-changes-in-1-4-1|2 Voice and Audio
-  changes in 1.4.1]]'
 source_release: '[[Releases/Open WebUI/open-webui-2025-05-28-v0-6-12-github-221697885-59bcc8c1|open-webui-2025-05-28-v0-6-12-github-221697885-59bcc8c1]]'
 source_type: github_releases
 theme: voice
@@ -70,6 +69,8 @@ type: change
 # 🔊 **Reliable Read Aloud (Text-to-Speech)**
 
 **Open WebUI** · 2025-05-28 · [[Themes/voice|Voice and Audio]] · [Official source](https://github.com/open-webui/open-webui/releases/tag/v0.6.12) · from [[Releases/Open WebUI/open-webui-2025-05-28-v0-6-12-github-221697885-59bcc8c1|v0.6.12]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -93,14 +94,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Voice and Audio
 
-- Earlier: 2025-05-27 · Dify · [[Changes/Dify/2025-05-27-2-voice-and-audio-changes-in-1-4-1|2 Voice and Audio changes in 1.4.1]]
-- Later: 2025-06-01 · ElevenLabs · [[Changes/ElevenLabs/2025-06-01-speech-to-text|Speech to Text]]
+- Earlier: 2025-05-26 · Open WebUI · [[Changes/Open WebUI/2025-05-26-2-voice-and-audio-changes-in-v0-6-11|2 Voice and Audio changes in v0.6.11]]
+- Later: 2025-06-05 · Descript · [[Changes/Descript/2025-06-05-regenerate-video-beta|Regenerate video (beta)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

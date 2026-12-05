@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 4c03d663c8e8606f2bc5849a2aaa801d95ab5d88801a8ee613e85d1fa106a544
+machine_hash: dad24f9e154a820fa438cc2caf8bdb05ec44f6b2a791c12ecfec9d5bd0da6e4b
 product: devin
 product_name: Devin
 record:
@@ -43,10 +43,10 @@ record:
   title: Test Recording Viewer
   type: change
 related_changes:
-- '[[Changes/OpenCode/2026-03-26-bypass-local-sse-event-streaming-in-worker-for-improved-performance|Bypass
-  local SSE event streaming in worker for improved performance]]'
 - '[[Changes/Superwhisper/2026-03-26-4-reliability-and-performance-changes-in-superwhisper-windows-1-3-4|4
   Reliability and Performance changes in Superwhisper Windows 1.3.4]]'
+- '[[Changes/Claude Code/2026-03-27-reduced-startup-event-loop-stalls-when-many-claude-ai-mcp-connectors-are-configu|Reduced
+  startup event-loop stalls when many claude.ai MCP connectors are configured…]]'
 - '[[Changes/Devin/2026-03-27-various-bug-fixes-and-performance-improvements-across-the-platform|Various
   bug fixes and performance improvements across the platform]]'
 source_release: '[[Releases/Devin/devin-2026-03-27-2026-03-27-94673ef3|devin-2026-03-27-2026-03-27-94673ef3]]'
@@ -60,6 +60,8 @@ type: change
 # Test Recording Viewer
 
 **Devin** · 2026-03-27 · [[Themes/reliability-performance|Reliability and Performance]] · Launch · [Official source](https://docs.devin.ai/release-notes/2026) · from [[Releases/Devin/devin-2026-03-27-2026-03-27-94673ef3|Devin updates — 2026-03-27]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -82,14 +84,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Reliability and Performance
 
-- Earlier: 2026-03-26 · Superwhisper · [[Changes/Superwhisper/2026-03-26-4-reliability-and-performance-changes-in-superwhisper-windows-1-3-4|4 Reliability and Performance changes in Superwhisper Windows 1.3.4]]
+- Earlier: 2026-03-27 · Claude Code · [[Changes/Claude Code/2026-03-27-reduced-startup-event-loop-stalls-when-many-claude-ai-mcp-connectors-are-configu|Reduced startup event-loop stalls when many claude.ai MCP connectors are configured…]]
 - Later: 2026-03-27 · Dify · [[Changes/Dify/2026-03-27-2-reliability-and-performance-changes-in-1-13-3|2 Reliability and Performance changes in 1.13.3]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

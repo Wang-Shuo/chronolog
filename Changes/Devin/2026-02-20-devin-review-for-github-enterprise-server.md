@@ -1,23 +1,23 @@
 ---
 card_id: devin-2026-02-20-b51087
 date: '2026-02-20'
-description: 'Devin · 2026-02-20 · Enterprise and Administration: Devin Review now
-  supports GitHub Enterprise Server (GHES) repositories. You can view PR diffs, run…'
+description: 'Devin · 2026-02-20 · Agent Mode: Devin Review now supports GitHub Enterprise
+  Server (GHES) repositories. You can view PR diffs, run analysis, and use the Devin…'
 diffusion:
-  first_in_tracked: '[[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export
-    members as CSV (for Enterprise Plans) Quickly download a list of the people…]]'
+  first_in_tracked: '[[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents,
+    new docs]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 2229
+  lag_days: 960
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
-  theme: enterprise-admin
+  theme: agent-mode
   tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: launch
-machine_hash: 4e363a4115ca7f1b3afbca467dba70e715fbfb69e268d73697aaa31fdbfb1760
+machine_hash: e34b441bc338417f5eb9f8a69556c9ce0a8cd52eb1270ebe71ecfd9122559c39
 product: devin
 product_name: Devin
 record:
@@ -45,17 +45,20 @@ record:
   slug: devin-review-for-github-enterprise-server
   source_release: devin-2026-02-20-2026-02-20-4b4b553e
   source_type: devin_changelog
-  theme: enterprise-admin
+  theme: agent-mode
+  theme_resolution: semantic-boundary-review-v1
   title: Devin Review for GitHub Enterprise Server
   type: change
 related_changes:
-- '[[Changes/Claude/2026-02-13-analytics-api-for-enterprise-plans|Analytics API for
-  Enterprise plans]]'
-- '[[Changes/Replit/2026-02-13-teams-and-enterprise|Teams and Enterprise]]'
-- '[[Changes/Replit/2026-02-13-user-group-level-budgets|User/group level budgets]]'
+- '[[Changes/GitHub Copilot CLI/2026-02-19-3-agent-mode-changes-in-v0-0-412|3 Agent
+  Mode changes in v0.0.412]]'
+- '[[Changes/OpenCode/2026-02-19-core-migrate-agent-ts-from-bun-file-to-filesystem-module|Core
+  Migrate agent.ts from Bun.file() to Filesystem module]]'
+- '[[Changes/Claude Code/2026-02-20-2-agent-mode-changes-in-v2-1-50|2 Agent Mode changes
+  in v2.1.50]]'
 source_release: '[[Releases/Devin/devin-2026-02-20-2026-02-20-4b4b553e|devin-2026-02-20-2026-02-20-4b4b553e]]'
 source_type: devin_changelog
-theme: enterprise-admin
+theme: agent-mode
 title: Devin Review for GitHub Enterprise Server
 type: change
 ---
@@ -63,7 +66,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # Devin Review for GitHub Enterprise Server
 
-**Devin** · 2026-02-20 · [[Themes/enterprise-admin|Enterprise and Administration]] · Launch · [Official source](https://docs.devin.ai/release-notes/2026) · from [[Releases/Devin/devin-2026-02-20-2026-02-20-4b4b553e|Devin updates — 2026-02-20]]
+**Devin** · 2026-02-20 · [[Themes/agent-mode|Agent Mode]] · Launch · [Official source](https://docs.devin.ai/release-notes/2026) · from [[Releases/Devin/devin-2026-02-20-2026-02-20-4b4b553e|Devin updates — 2026-02-20]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -79,16 +84,16 @@ type: change
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Enterprise and Administration
+## Nearby in Agent Mode
 
-- Earlier: 2026-02-13 · Replit · [[Changes/Replit/2026-02-13-user-group-level-budgets|User/group level budgets]]
-- Later: 2026-02-20 · Replit · [[Changes/Replit/2026-02-20-deployment-visibility-settings|Deployment visibility settings]]
+- Earlier: 2026-02-20 · Claude Code · [[Changes/Claude Code/2026-02-20-2-agent-mode-changes-in-v2-1-50|2 Agent Mode changes in v2.1.50]]
+- Later: 2026-02-20 · Replit · [[Changes/Replit/2026-02-20-production-deployment-logs-access|Production deployment logs access]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

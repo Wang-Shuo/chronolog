@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 4c99ce11822ddcf06cbed97c301ca965467d40a6ac6a6dcb0b943b4e39ab4dd3
+machine_hash: 48771af984232611b65bbe2dbf5cdc898be3b9dc08c5f7625fb39f30e2d62ca7
 product: codex-cli
 product_name: Codex CLI
 record:
@@ -63,6 +63,8 @@ type: change
 # 4 Collaboration changes in rust-v0.118.0
 
 **Codex CLI** · 2026-03-31 · [[Themes/collaboration|Collaboration]] · Digest · [Official source](https://github.com/openai/codex/releases/tag/rust-v0.118.0) · from [[Releases/Codex CLI/codex-cli-2026-03-31-rust-v0-118-0-github-303805427-02df59b6|0.118.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -101,13 +103,13 @@ Source: https://github.com/openai/codex/releases/tag/rust-v0.118.0
 ## Nearby in Collaboration
 
 - Earlier: 2026-03-27 · Raycast · [[Changes/Raycast/2026-03-27-teams-create-and-manage-webhook-commands|Teams : Create and Manage Webhook Commands]]
-- Later: 2026-04-01 · Devin · [[Changes/Devin/2026-04-01-add-or-create-team|Add or Create Team]]
+- Later: 2026-04-01 · ElevenLabs · [[Changes/ElevenLabs/2026-04-01-voices|Voices]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
+- Earliest classified record in the tracked set (unreviewed): 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

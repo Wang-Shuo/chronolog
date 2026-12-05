@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 3f73972b722de862bca98e4334d054c800467e8046375dabab09e6d4268d98b3
+machine_hash: 4269bc6c6d143b7c3e2a392887a669ec30a2a76d7f652330dc7c537617019b12
 product: descript
 product_name: Descript
 record:
@@ -72,6 +72,8 @@ type: change
 # **VU meter**: You can now show a VU meter in the editor to see audio levels live…
 
 **Descript** · 2023-03-21 · [[Themes/voice|Voice and Audio]] · [Official source](https://feedback.descript.com/changelog/version-60-release) · from [[Releases/Descript/descript-2023-03-21-641a25539d4fc80c9104c927-e92be208|Version 60 Release]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -98,7 +100,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

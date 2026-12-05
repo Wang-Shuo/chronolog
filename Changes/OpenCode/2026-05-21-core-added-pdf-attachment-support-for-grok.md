@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 74e8fc5e95d8992d335f36759d835826c5113485d255d8b4247f859525dc09e4
+machine_hash: c41591a294122b5ac183bb9b9c3d4379d1d17989536e022d7f2bbaf59cc87624
 product: opencode
 product_name: OpenCode
 record:
@@ -61,6 +61,8 @@ type: change
 # Core Added PDF attachment support for Grok
 
 **OpenCode** · 2026-05-21 · [[Themes/file-data|Files and Data]] · [Official source](https://opencode.ai/changelog/v1.15.7) · from [[Releases/OpenCode/opencode-2026-05-21-v1-15-7-c97f7bbf|v1.15.7]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -91,7 +93,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-in-document-export-there-s-a-field-where-the-user-can-add-the-number-of-seconds|Timecode offset]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-in-document-export-there-s-a-field-where-the-user-can-add-the-number-of-seconds|Timecode offset]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

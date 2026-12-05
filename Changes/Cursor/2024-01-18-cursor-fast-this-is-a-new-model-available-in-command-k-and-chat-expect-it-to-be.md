@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 618eff31c63c4c327410eee71c85f5deeb6b19d1896a1a691d1b96a4352b9074
+machine_hash: 381c2d9fe8e4fb8b1b9bed3746662b3007c218b4bef1b4a174e3f5558c2d631e
 product: cursor
 product_name: Cursor
 record:
@@ -63,6 +63,8 @@ type: change
 # "cursor-fast": This is a new model available in command-k and chat
 
 **Cursor** · 2024-01-18 · [[Themes/model-support|Model Support]] · [Official source](https://cursor.com/changelog/0-23-x) · from [[Releases/Cursor/cursor-2024-01-18-0-23-x-https-cursor-com-changelog-0-23-x-c0ec65fe|New Model, Apply Button v2]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -89,7 +91,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

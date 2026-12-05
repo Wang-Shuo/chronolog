@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: policy
-machine_hash: 6c31a25439cbd8f486886b8b63247f784abe8c2c5b28e6d4c2b6cf836237fd31
+machine_hash: 0f5088bd7801a19494387a8ce96a3ce28ca746e836cfd9a064741f248362af44
 product: krea
 product_name: Krea
 record:
@@ -72,6 +72,8 @@ type: change
 # Kling 1.0 through 2.1 retired
 
 **Krea** · 2026-09-09 · [[Themes/model-support|Model Support]] · Policy · [Official source](https://www.krea.ai/docs/changelog) · from [[Releases/Krea/krea-2026-09-09-2026-09-09-elements-in-seedance-studio-gpt-image-2-5-models-mini-abc5ae0d|Elements in Seedance Studio, GPT Image 2.5 models, MiniMax H3 Max Turbo with native 1080p, postpaid invoicing, and Kling retirements]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -104,7 +106,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

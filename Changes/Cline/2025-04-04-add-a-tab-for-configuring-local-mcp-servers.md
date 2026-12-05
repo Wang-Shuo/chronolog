@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 4256487cdaf08d401a91096b7e06ceadc1ecbe8d4bc31909115efbdbb19e675e
+machine_hash: 0d5d12287da139056cdd12bd7886f7a13ca7400c1a053207fa52612bd37a47f2
 product: cline
 product_name: Cline
 record:
@@ -50,11 +50,12 @@ record:
   title: Add a tab for configuring local MCP Servers
   type: change
 related_changes:
+- '[[Changes/LM Studio/2025-03-27-3-apps-and-integrations-changes-in-lm-studio-0-3-14|3
+  Apps and Integrations changes in LM Studio 0.3.14]]'
 - '[[Changes/Cline/2025-04-01-3-apps-and-integrations-changes-in-v3-8-5|3 Apps and
   Integrations changes in v3.8.5]]'
 - '[[Changes/Open WebUI/2025-04-01-2-apps-and-integrations-changes-in-v0-6-0|2 Apps
   and Integrations changes in v0.6.0]]'
-- '[[Changes/Windsurf/2025-04-02-misc|Misc]]'
 source_release: '[[Releases/Cline/cline-2025-04-04-v3-9-0-github-210280360-2274954f|cline-2025-04-04-v3-9-0-github-210280360-2274954f]]'
 source_type: github_releases
 theme: apps-integrations
@@ -66,6 +67,8 @@ type: change
 # Add a tab for configuring local MCP Servers
 
 **Cline** · 2025-04-04 · [[Themes/apps-integrations|Apps and Integrations]] · [Official source](https://github.com/cline/cline/releases/tag/v3.9.0) · from [[Releases/Cline/cline-2025-04-04-v3-9-0-github-210280360-2274954f|v3.9.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -83,14 +86,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Apps and Integrations
 
-- Earlier: 2025-04-02 · Windsurf · [[Changes/Windsurf/2025-04-02-misc|Misc]]
+- Earlier: 2025-04-01 · Open WebUI · [[Changes/Open WebUI/2025-04-01-2-apps-and-integrations-changes-in-v0-6-0|2 Apps and Integrations changes in v0.6.0]]
 - Later: 2025-04-04 · Lovable · [[Changes/Lovable/2025-04-04-upgraded-the-stripe-integration-https-docs-lovable-dev-integrations-stripe-md|Upgraded the Stripe integration((source link)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

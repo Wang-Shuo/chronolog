@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 9fb2bc703c5d8a7add81b8f8d3f7cfe31c7941a8e2f2f40c37731ca0d13f02fa
+machine_hash: 08f2c285379c92d553a1e18b9879fec6cc01573d4d01c2a372e8be21e7ece29b
 product: codex-cli
 product_name: Codex CLI
 record:
@@ -43,7 +43,8 @@ record:
     Responses…'
   type: change
 related_changes:
-- '[[Changes/ElevenLabs/2026-01-05-sdk-releases|SDK Releases]]'
+- '[[Changes/OpenCode/2026-01-04-18-apps-and-integrations-changes-in-v1-1-1|18 Apps
+  and Integrations changes in v1.1.1]]'
 - '[[Changes/OpenCode/2026-01-05-terminal-add-description-for-mcp-command-in-documentation|Terminal
   Add description for MCP command in documentation]]'
 - '[[Changes/Cline/2026-01-06-exclude-binary-files-without-extensions-from-diffs|Exclude
@@ -59,6 +60,8 @@ type: change
 # #8694 [MCP] Sanitize MCP tool names to ensure they are compatible with the Responses…
 
 **Codex CLI** · 2026-01-06 · [[Themes/apps-integrations|Apps and Integrations]] · [Official source](https://github.com/openai/codex/releases/tag/rust-v0.78.0) · from [[Releases/Codex CLI/codex-cli-2026-01-06-rust-v0-78-0-github-274610568-c3df153a|0.78.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -92,7 +95,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

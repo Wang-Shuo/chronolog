@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: a34e5b4d318b2c43b4c316ae3f8343311c52d34326f91f5caef16b2b8b6780d2
+machine_hash: cdb0c8ea60222508fdfb284275d01f0190afe880a9cef63c479c0444ad671839
 product: elevenlabs
 product_name: ElevenLabs
 record:
@@ -62,6 +62,8 @@ type: change
 # **Core app signup**: Added signup endpoints for the new Core mobile app
 
 **ElevenLabs** · 2025-03-24 · [[Themes/mobile-desktop|Mobile and Desktop]] · Mobile · [Official source](https://elevenlabs.io/docs/changelog/2025/3/24) · from [[Releases/ElevenLabs/elevenlabs-2025-03-24-2025-03-24-f58d02b9|ElevenLabs updates — 2025-03-24]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -92,7 +94,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

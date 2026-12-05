@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 9df50729199dac69a27257a1c0ed993ed201cf110c2bb984f6bbcf7b414e44c0
+machine_hash: 8dd5fe831a4737ae1263afe34191b42b590bd34477a4d6afd5a738ce4dab7c09
 product: cline
 product_name: Cline
 record:
@@ -60,6 +60,8 @@ type: change
 # Adds keyboard shortcut (CMD + Shift + A) to easily switch between Plan/Act mode
 
 **Cline** · 2025-02-09 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://github.com/cline/cline/releases/tag/v3.3.0) · from [[Releases/Cline/cline-2025-02-09-v3-3-0-github-199221780-3903ef76|v3.3.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -85,7 +87,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

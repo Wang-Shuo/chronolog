@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 3c06a5538a0e8faf082be885a49c8bb85730dcebddbb03a6ba47e5bf77039074
+machine_hash: 40982edf2c0386118c191b2ec0246b2fb20d14edd33c857e4e2a7f2ce051fa01
 product: descript
 product_name: Descript
 record:
@@ -64,6 +64,8 @@ type: change
 # Performance improvements and miscellaneous bug fixes
 
 **Descript** · 2019-10-08 · [[Themes/reliability-performance|Reliability and Performance]] · [Official source](https://feedback.descript.com/changelog/performance-improvements-and-miscellaneous-bug-fixes) · from [[Releases/Descript/descript-2019-10-08-5d9bcfd127ae884a171224dd-44e19257|Performance improvements and miscellaneous bug fixes]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -92,7 +94,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: f13b23639d5eabc95dce3e7b9e77393f29e8edf169b3756cf99331811cd7425c
+machine_hash: e4b6d3ad1d9ea7e8851c247af1acc46b3cf9c8ff994b9e3d02d331f3a35aacb4
 product: notion
 product_name: Notion
 record:
@@ -58,10 +58,9 @@ record:
   title: Opus 4.7, now in Notion
   type: change
 related_changes:
-- '[[Changes/Claude Code/2026-04-16-auto-mode-is-now-available-for-max-subscribers-when-using-opus-4-7|Auto
-  mode is now available for Max subscribers when using Opus 4.7]]'
 - '[[Changes/Cline/2026-04-16-add-claude-opus-4-7-model-support|Add Claude Opus 4.7
   model support]]'
+- '[[Changes/Descript/2026-04-16-underlord-https-help-descript-com-hc-en-us-articles-36803785502221-underlord-bet|Underlord…]]'
 - '[[Changes/GitHub Copilot CLI/2026-04-16-add-support-for-claude-opus-4-7|Add support
   for Claude Opus 4.7]]'
 source_release: '[[Releases/Notion/notion-2026-04-16-https-www-notion-com-releases-2026-04-16-9bb56a5c|notion-2026-04-16-https-www-notion-com-releases-2026-04-16-9bb56a5c]]'
@@ -75,6 +74,8 @@ type: change
 # Opus 4.7, now in Notion
 
 **Notion** · 2026-04-16 · [[Themes/model-support|Model Support]] · [Official source](https://www.notion.com/releases/2026-04-16) · from [[Releases/Notion/notion-2026-04-16-https-www-notion-com-releases-2026-04-16-9bb56a5c|Opus 4.7, now in Notion]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -97,7 +98,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

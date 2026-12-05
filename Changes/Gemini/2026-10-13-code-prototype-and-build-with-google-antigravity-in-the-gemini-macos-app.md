@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: launch
-machine_hash: ef9801aee3602d1b8e104f33362e7ec6009951b8436f44247c362b40c3cc99e5
+machine_hash: 1b08aa71653ada14d83ba81dd362f5a077c19b287dfa2091d2e04be3ed0568e7
 product: gemini
 product_name: Gemini
 record:
@@ -64,11 +64,12 @@ record:
   title: Code, prototype, and build with Google Antigravity in the Gemini macOS app
   type: change
 related_changes:
+- '[[Changes/OpenClaw/2026-10-10-15-mobile-and-desktop-changes-in-v2026-10-1|15 Mobile
+  and Desktop changes in v2026.10.1]]'
 - '[[Changes/Google Antigravity/2026-10-12-2-mobile-and-desktop-changes-in-hub-v2-23-0-permissions-picker|2
   Mobile and Desktop changes in HUB v2.23.0 — Permissions picker…]]'
 - '[[Changes/OpenClaw/2026-10-12-2-mobile-and-desktop-changes-in-v2026-10-2|2 Mobile
   and Desktop changes in v2026.10.2]]'
-- '[[Changes/Windsurf/2026-10-12-devin-desktop|Devin Desktop]]'
 source_release: '[[Releases/Gemini/gemini-2026-10-13-2026-10-13-315d8911|gemini-2026-10-13-2026-10-13-315d8911]]'
 source_type: gemini_changelog
 theme: mobile-desktop
@@ -80,6 +81,8 @@ type: change
 # Code, prototype, and build with Google Antigravity in the Gemini macOS app
 
 **Gemini** · 2026-10-13 · [[Themes/mobile-desktop|Mobile and Desktop]] · Launch · [Official source](https://gemini.google/us/release-notes/?hl=en) · from [[Releases/Gemini/gemini-2026-10-13-2026-10-13-315d8911|Gemini updates — 2026-10-13]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -100,14 +103,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Mobile and Desktop
 
-- Earlier: 2026-10-12 · Windsurf · [[Changes/Windsurf/2026-10-12-devin-desktop|Devin Desktop]]
+- Earlier: 2026-10-12 · OpenClaw · [[Changes/OpenClaw/2026-10-12-2-mobile-and-desktop-changes-in-v2026-10-2|2 Mobile and Desktop changes in v2026.10.2]]
 - Later: 2026-10-13 · LM Studio · [[Changes/LM Studio/2026-10-13-added-cuda-13-support-on-windows-arm|Added CUDA 13 support on Windows ARM]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

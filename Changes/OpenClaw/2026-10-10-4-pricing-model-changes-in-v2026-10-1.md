@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 000778747cbd557f747cbb2066d20eceed629c34a6194c6e4d9198d1923844eb
+machine_hash: 74e88e408b43598b193d77e64a14650b5e83e85ecfd55287fd8df7316144e5ba
 product: openclaw
 product_name: OpenClaw
 record:
@@ -58,8 +58,8 @@ record:
   title: 4 Pricing Model changes in v2026.10.1
   type: change
 related_changes:
-- '[[Changes/Lovable/2026-10-09-get-a-warning-before-your-credits-run-out|Get a warning
-  before your credits run out]]'
+- '[[Changes/Lovable/2026-10-09-enterprise-credit-balances-now-appear-as-numbers|Enterprise
+  credit balances now appear as numbers]]'
 - '[[Changes/Raycast/2026-10-09-ai-made-ai-requests-smaller-so-local-models-reply-to-a-simple-message-much-faste|AI
   : Made AI requests smaller, so local models reply to a simple message much faster…]]'
 - '[[Changes/Raycast/2026-10-09-ai-made-ai-requests-smaller-so-local-models-reply-to-a-simple-message-much-faste-aebf65|AI
@@ -75,6 +75,8 @@ type: change
 # 4 Pricing Model changes in v2026.10.1
 
 **OpenClaw** · 2026-10-10 · [[Themes/pricing-model|Pricing Model]] · Digest · [Official source](https://docs.openclaw.ai/releases/2026.10.1) · from [[Releases/OpenClaw/openclaw-2026-10-10-v2026-10-1-d64e4e93|v2026.10.1]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -129,7 +131,7 @@ Source: https://docs.openclaw.ai/releases/2026.10.1
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

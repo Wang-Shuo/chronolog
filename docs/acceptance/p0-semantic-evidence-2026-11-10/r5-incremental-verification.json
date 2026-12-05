@@ -1,0 +1,16 @@
+{
+  "active_card_sources_identical_to_verified_r4": true,
+  "active_cards": 21587,
+  "semantic_reviews": 442,
+  "active_reviewed": 419,
+  "review_registry_applied": true,
+  "validation": {
+    "files_checked": 29235,
+    "links_checked": 456743,
+    "errors": [],
+    "expected_release_count": 6008,
+    "active_release_count": 6008,
+    "expected_card_count": 21587,
+    "active_card_count": 21587
+  }
+}

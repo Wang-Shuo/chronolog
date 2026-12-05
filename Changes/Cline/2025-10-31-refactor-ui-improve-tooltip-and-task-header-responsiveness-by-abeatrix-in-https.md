@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 59c2a85a21700a365e9e1bbcf4249709e207d037a890af8488da689e02a8f74e
+machine_hash: ce211e6ae7ec60b42685b39dd22fe39ccc22d65b53c3d80debdf9c3fc22e4fb3
 product: cline
 product_name: Cline
 record:
@@ -59,6 +59,8 @@ type: change
 # refactor(ui): improve tooltip and task header responsiveness
 
 **Cline** · 2025-10-31 · [[Themes/reliability-performance|Reliability and Performance]] · [Official source](https://github.com/cline/cline/releases/tag/v3.35.0) · from [[Releases/Cline/cline-2025-10-31-v3-35-0-github-258670330-1bba90ed|v3.35.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,7 +89,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: change
-machine_hash: a057ce3ad18ea7eebe72ad8b77ede4bd699ea2f2cec8d0fcc95c321145a3d4cf
+machine_hash: eb23b46c0393ac0f8e59f4531c963f13365a422ef074f9170835139a7f439694
 product: heygen
 product_name: HeyGen
 record:
@@ -65,6 +65,8 @@ type: change
 # Select a Style before generating a video in Video Agent, giving you control over…
 
 **HeyGen** · 2026-03-13 · [[Themes/agent-mode|Agent Mode]] · [Official source](https://heygen.noticeable.news/publications/introducing-styles-for-video-agent) · from [[Releases/HeyGen/heygen-2026-03-13-https-heygen-noticeable-news-publications-introducing-styles-for-f8b6cc82|Introducing Styles for Video Agent]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -83,13 +85,13 @@ type: change
 ## Nearby in Agent Mode
 
 - Earlier: 2026-03-13 · GitHub Copilot CLI · [[Changes/GitHub Copilot CLI/2026-03-13-send-follow-up-messages-to-background-agents-with-the-write-agent-tool-for-multi|Send follow-up messages to background agents with the write_agent tool…]]
-- Later: 2026-03-13 · Replit · [[Changes/Replit/2026-03-13-agent|Agent]]
+- Later: 2026-03-13 · Replit · [[Changes/Replit/2026-03-13-introducing-replit-agent-4|Introducing Replit Agent 4]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

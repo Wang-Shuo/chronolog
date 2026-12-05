@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 1cb3f2e344930cae47ed6f9dbcc455a6e86c12ab5672ba6107edfa007f38b9d0
+machine_hash: 0ff3f4272ab0c7ade7f0daaff6a6d0a87210a4ee44d2d2ce9acab52e9d2ce4fa
 product: cline
 product_name: Cline
 record:
@@ -42,9 +42,10 @@ record:
   title: Exclude binary files without extensions from diffs
   type: change
 related_changes:
+- '[[Changes/GitHub Copilot CLI/2026-01-02-mcp-server-type-help-text-displays-correct-options|MCP
+  server type help text displays correct options]]'
 - '[[Changes/OpenCode/2026-01-04-18-apps-and-integrations-changes-in-v1-1-1|18 Apps
   and Integrations changes in v1.1.1]]'
-- '[[Changes/ElevenLabs/2026-01-05-sdk-releases|SDK Releases]]'
 - '[[Changes/OpenCode/2026-01-05-terminal-add-description-for-mcp-command-in-documentation|Terminal
   Add description for MCP command in documentation]]'
 source_release: '[[Releases/Cline/cline-2026-01-06-v3-47-0-github-274645512-af25fb1a|cline-2026-01-06-v3-47-0-github-274645512-af25fb1a]]'
@@ -58,6 +59,8 @@ type: change
 # Exclude binary files without extensions from diffs
 
 **Cline** · 2026-01-06 · [[Themes/apps-integrations|Apps and Integrations]] · [Official source](https://github.com/cline/cline/releases/tag/v3.47.0) · from [[Releases/Cline/cline-2026-01-06-v3-47-0-github-274645512-af25fb1a|v3.47.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,7 +89,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

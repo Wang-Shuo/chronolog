@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: d24ee0c88d1a9641ed007c9621884cd27c8c024c064dbbf915b6f75de1535205
+machine_hash: cd5ccbc0f5001d3fdf06843955722706262f1cb9f702c6a4adfaec13b32c83ce
 product: replit
 product_name: Replit
 record:
@@ -65,6 +65,8 @@ type: change
 # Export Canvas frames as PNGs
 
 **Replit** · 2026-05-15 · [[Themes/file-data|Files and Data]] · Launch · [Official source](https://docs.replit.com/updates/2026/05/15/changelog) · from [[Releases/Replit/replit-2026-05-15-2026-05-15-d142aa2e|Replit updates — 2026-05-15]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -76,13 +78,12 @@ type: change
 <!-- chronolog:begin region="context" -->
 ## Also in this release
 
-- [[Changes/Replit/2026-05-15-buy-enterprise-online-with-automated-sso-setup|Buy Enterprise online with automated SSO setup]] · Enterprise and Administration
+- [[Changes/Replit/2026-05-15-buy-enterprise-online-with-automated-sso-setup|Buy Enterprise online with automated SSO setup]] · Pricing Model
 - [[Changes/Replit/2026-05-15-per-user-spend-limits-for-enterprise-workspaces|Per-user spend limits for Enterprise workspaces]] · Enterprise and Administration
 - [[Changes/Replit/2026-05-15-teams-and-enterprise|Teams and Enterprise]] · Enterprise and Administration
 - [[Changes/Replit/2026-05-15-integrations|Integrations]] · Apps and Integrations
 - [[Changes/Replit/2026-05-15-nine-new-connectors-ready-to-use-out-of-the-box|Nine new connectors ready to use out of the box]] · Apps and Integrations
 - [[Changes/Replit/2026-05-15-four-new-mcp-servers-in-the-directory|Four new MCP servers in the directory]] · Apps and Integrations
-- [[Changes/Replit/2026-05-15-agent|Agent]] · Agent Mode
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
@@ -95,7 +96,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-in-document-export-there-s-a-field-where-the-user-can-add-the-number-of-seconds|Timecode offset]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-in-document-export-there-s-a-field-where-the-user-can-add-the-number-of-seconds|Timecode offset]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

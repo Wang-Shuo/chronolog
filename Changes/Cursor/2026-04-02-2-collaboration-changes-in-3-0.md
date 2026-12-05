@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: bed71375f2e463a071a82019bf72aa107762f1e8ea1221d0c740862bd2007ca7
+machine_hash: 4237a8bb9a6be05fd883b76a00c36eed2ac6df538b291b10010897ddcb292ab0
 product: cursor
 product_name: Cursor
 record:
@@ -47,7 +47,7 @@ related_changes:
   and Manage Webhook Commands]]'
 - '[[Changes/Codex CLI/2026-03-31-4-collaboration-changes-in-rust-v0-118-0|4 Collaboration
   changes in rust-v0.118.0]]'
-- '[[Changes/Devin/2026-04-01-add-or-create-team|Add or Create Team]]'
+- '[[Changes/ElevenLabs/2026-04-01-voices|Voices]]'
 source_release: '[[Releases/Cursor/cursor-2026-04-02-3-0-https-cursor-com-changelog-3-0-c58cd2ad|cursor-2026-04-02-3-0-https-cursor-com-changelog-3-0-c58cd2ad]]'
 source_type: cursor_changelog
 theme: collaboration
@@ -59,6 +59,8 @@ type: change
 # 2 Collaboration changes in 3.0
 
 **Cursor** · 2026-04-02 · [[Themes/collaboration|Collaboration]] · Digest · [Official source](https://cursor.com/changelog/3-0) · from [[Releases/Cursor/cursor-2026-04-02-3-0-https-cursor-com-changelog-3-0-c58cd2ad|New Cursor Interface]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -92,14 +94,14 @@ Source: https://cursor.com/changelog/3-0
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Collaboration
 
-- Earlier: 2026-04-01 · Devin · [[Changes/Devin/2026-04-01-add-or-create-team|Add or Create Team]]
+- Earlier: 2026-04-01 · ElevenLabs · [[Changes/ElevenLabs/2026-04-01-voices|Voices]]
 - Later: 2026-04-03 · Devin · [[Changes/Devin/2026-04-03-organization-terminology|Organization Terminology]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
+- Earliest classified record in the tracked set (unreviewed): 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

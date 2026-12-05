@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: af6d57382b1e857509a85e0177d10454f048afe0592e89f9487f99da7285b003
+machine_hash: 165c250e791409cbbadbc6ac39762af3b697da74c3e622e1ad23bd93959837b6
 product: recraft
 product_name: Recraft
 record:
@@ -61,6 +61,8 @@ type: change
 # Cost per generation
 
 **Recraft** · 2025-12-20 · [[Themes/image-generation|Image Generation]] · Launch · [Official source](https://feedback.recraft.ai/changelog/new-external-model-gpt-image-15) · from [[Releases/Recraft/recraft-2025-12-20-6946fa11887d66ee0b74a06f-6d5c089c|New external model: GPT Image 1.5]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -89,7 +91,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-06-26 · Descript · [[Changes/Descript/2023-06-26-text-to-image-generation|Text-to-image generation]]
+- Earliest classified record in the tracked set (unreviewed): 2023-06-26 · Descript · [[Changes/Descript/2023-06-26-text-to-image-generation|Text-to-image generation]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

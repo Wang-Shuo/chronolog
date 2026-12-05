@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: fa5856116fd6f8329fc50d98bc7512a20271f22913ba9009eb54eb2112a21c38
+machine_hash: 8a9e217d9d8c3f96504038b3883f759bda074ec1b58a7af5a5863aceb4724b51
 product: github-copilot-cli
 product_name: GitHub Copilot CLI
 record:
@@ -47,9 +47,9 @@ record:
     carry…
   type: change
 related_changes:
-- '[[Changes/Codex CLI/2026-04-24-9-safety-and-privacy-changes-in-rust-v0-125-0|9
-  Safety and Privacy changes in rust-v0.125.0]]'
 - '[[Changes/Lovable/2026-04-24-security-updates|Security updates]]'
+- '[[Changes/Wispr Flow/2026-04-24-control-how-your-transcripts-are-stored-desktop|Control
+  how your transcripts are stored (Desktop)]]'
 - '[[Changes/OpenCode/2026-04-25-core-lsp-permission-prompts-now-include-request-details-like-the-operation-file|Core
   LSP permission prompts now include request details like the operation, file…]]'
 source_release: '[[Releases/GitHub Copilot CLI/github-copilot-cli-2026-04-27-v1-0-37-github-314304065-a4bb7d0c|github-copilot-cli-2026-04-27-v1-0-37-github-314304065-a4bb7d0c]]'
@@ -64,6 +64,8 @@ type: change
 # Location-based permission persistence is now enabled by default, so approvals carry…
 
 **GitHub Copilot CLI** · 2026-04-27 · [[Themes/safety-privacy|Safety and Privacy]] · [Official source](https://github.com/github/copilot-cli/releases/tag/v1.0.37) · from [[Releases/GitHub Copilot CLI/github-copilot-cli-2026-04-27-v1-0-37-github-314304065-a4bb7d0c|1.0.37]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -91,7 +93,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

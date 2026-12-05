@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 72aa8b2e504198199256be2c6caf15de1d9ba8485c435a961da4b396fc48d683
+machine_hash: 6dff426c5a1c264691f35f7a10fb277dc6ec1b03ae3b91c4ba163118ea66bd54
 product: gamma
 product_name: Gamma
 record:
@@ -80,6 +80,8 @@ type: change
 # AI outlines for Plus and Pro users
 
 **Gamma** · 2025-03-05 · [[Themes/context-window|Context Window]] · [Official source](https://ideas.gamma.app/changelog/ai-outlines-for-plus-and-pro-users) · from [[Releases/Gamma/gamma-2025-03-05-67c8defacd391f941e5c34d0-243480b1|AI outlines for Plus and Pro users]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -102,7 +104,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

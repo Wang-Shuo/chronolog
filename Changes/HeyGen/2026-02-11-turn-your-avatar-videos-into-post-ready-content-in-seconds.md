@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 1cdd4c46579eb1aaea24b6144811018308ff92108e2aeb0fa1b2158b78f124b5
+machine_hash: ebc4a24b876bf3931bee546377b30218cbbbd5f1e9218d28589c854bee72a801
 product: heygen
 product_name: HeyGen
 record:
@@ -59,6 +59,8 @@ type: change
 # Turn your avatar videos into post-ready content in seconds
 
 **HeyGen** · 2026-02-11 · [[Themes/video-generation|Video Generation]] · [Official source](https://heygen.noticeable.news/publications/introducing-edit-styles-for-heygen-mobile) · from [[Releases/HeyGen/heygen-2026-02-11-https-heygen-noticeable-news-publications-introducing-edit-style-f7692b2c|Introducing Edit Styles for HeyGen Mobile]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -72,7 +74,6 @@ type: change
 
 - [[Changes/HeyGen/2026-02-11-pick-from-12-templates-that-automatically-add-visual-hooks-pulled-from-your-scri|Pick from 12 templates that automatically add visual hooks pulled from your script…]] · Multimodal Input
 - [[Changes/HeyGen/2026-02-11-if-you-ve-been-exporting-to-capcut-or-another-editor-just-to-add-captions-and-ef|If you've been exporting to CapCut or another editor just to add captions…]] · Editor Experience
-- [[Changes/HeyGen/2026-02-11-how-it-works-open-any-video-tap-edit-styles-pick-a-template-post|How it works: Open any video → tap Edit Styles → pick a template → post]] · Multimodal Input
 - [[Changes/HeyGen/2026-02-11-what-s-new-12-templates-4-visual-hooks-8-caption-styles-automatic-hook-extractio|What's new: → 12 templates (4 visual hooks + 8 caption styles) → Automatic hook…]] · Video Generation
 <!-- chronolog:end -->
 
@@ -86,7 +87,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-10-21 · Descript · [[Changes/Descript/2020-10-21-descript-now-supports-additional-video-editing-features-to-help-you-create-profe|Descript now supports additional video editing features to help you create…]]
+- Earliest classified record in the tracked set (unreviewed): 2020-10-21 · Descript · [[Changes/Descript/2020-10-21-descript-now-supports-additional-video-editing-features-to-help-you-create-profe|Descript now supports additional video editing features to help you create…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

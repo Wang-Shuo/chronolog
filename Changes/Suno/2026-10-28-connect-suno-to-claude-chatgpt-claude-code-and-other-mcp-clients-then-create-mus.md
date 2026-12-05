@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 370c474a811c5ecb93c7d4f1b93e384826a20020f46d0aeeb8cbef148c5fa7d5
+machine_hash: e4948a920f04261d3188a503d398021aa0feba1f12c4163ea7118f431dc62c70
 product: suno
 product_name: Suno
 record:
@@ -80,6 +80,8 @@ type: change
 # Connect Suno to Claude, ChatGPT, Claude Code and other MCP clients, then create…
 
 **Suno** · 2026-10-28 · [[Themes/apps-integrations|Apps and Integrations]] · [Official source](https://suno.com/release-notes/suno-mcp-beta) · from [[Releases/Suno/suno-2026-10-28-e-suno-mcp-beta-860ffd96|Suno MCP (beta)]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -102,13 +104,13 @@ type: change
 ## Nearby in Apps and Integrations
 
 - Earlier: 2026-10-28 · Kimi Code · [[Changes/Kimi Code/2026-10-28-reconnect-workspace-mcp-servers-automatically-with-backoff-when-the-initial-conn|Reconnect workspace MCP servers automatically with backoff when the initial…]]
-- Later: 2026-10-29 · Codex CLI · [[Changes/Codex CLI/2026-10-29-22-apps-and-integrations-changes-in-rust-v0-166-0|22 Apps and Integrations changes in rust-v0.166.0]]
+- Later: 2026-10-28 · Superwhisper · [[Changes/Superwhisper/2026-10-28-muffle-now-works-alongside-finetune-and-soundsource-and-steps-aside-for-backgrou|Muffle now works alongside FineTune and SoundSource, and steps aside for Background Music]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: a0fc62d86dff1564a8c2aa569da2eead8044205d59da3dfa278aabf316ffe4d6
+machine_hash: 34469fee0070783b31cde63e6795c9e2cd9630444bf8c081d2887a398afa3427
 product: replit
 product_name: Replit
 record:
@@ -65,6 +65,8 @@ type: change
 # Claude Opus 4.5 support
 
 **Replit** · 2026-02-13 · [[Themes/model-support|Model Support]] · Launch · [Official source](https://docs.replit.com/updates/2026/02/13/changelog) · from [[Releases/Replit/replit-2026-02-13-2026-02-13-6a679506|Replit updates — 2026-02-13]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -94,7 +96,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

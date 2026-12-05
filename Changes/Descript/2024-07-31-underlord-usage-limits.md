@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: policy
-machine_hash: 7fb94b230c6927ca3642c524f2fbf69dea55497e114770f83ea998deb781a0fb
+machine_hash: 92144d2093cdc6b2b466a1b7ed3a4056d89c4ae329330aedea4e3e9d0bf4227f
 product: descript
 product_name: Descript
 record:
@@ -76,6 +76,8 @@ type: change
 # Underlord usage limits
 
 **Descript** · 2024-07-31 · [[Themes/pricing-model|Pricing Model]] · Policy · [Official source](https://feedback.descript.com/changelog/release-version-95) · from [[Releases/Descript/descript-2024-07-31-66a9024dc946150601c712a1-ebef7dcf|Release Version 95]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -106,7 +108,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

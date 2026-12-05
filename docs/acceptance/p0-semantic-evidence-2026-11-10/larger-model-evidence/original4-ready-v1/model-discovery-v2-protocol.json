@@ -1,0 +1,15 @@
+{
+  "frozen_at": "2026-11-10T21:19:10.552089+00:00",
+  "purpose": "Same 27B architecture at original community 4bit precision using resource-feasible layerwise execution; no independent acceptance",
+  "model": "mlx-community/Qwen3.5-27B-4bit",
+  "revision": "45797d2985a12c55e6473686e9ea91b95e959553",
+  "weight_bytes": 16054546159,
+  "download_runner_sha256": "b3662698c695c27d486b77fa01bb5da0c3b22ed3de25c6f63a894c91967bb6e0",
+  "model_info_sha256": "45648138dc3a65dfb20398f6b42103073712fcc5b4ad783660fdd270e0f5b586",
+  "data": "Same existing133 grouped validation and old90 only; unchanged full evidence, policy and labels. No new180 selection.",
+  "quality_expansion": "Only all133 valid and >92 exact matches, exceeding original3 layerwise validation, permits old90. Resource bounds must be frozen and passed first.",
+  "external_inference": false,
+  "upload_product_content": false,
+  "preserve_previous_models": true,
+  "new_independent_sample_selected": false
+}

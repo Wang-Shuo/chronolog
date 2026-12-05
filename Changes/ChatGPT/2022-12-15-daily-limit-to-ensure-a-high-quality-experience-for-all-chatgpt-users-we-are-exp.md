@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: policy
-machine_hash: 2b24da60e3fab0de558fa22bb727cd591941756bb49fc32b931b7ed8f2504a62
+machine_hash: 2a128245e553225a9d4eb76f67f016d19da2f70f32a6d13d2c022927d973d06f
 product: chatgpt
 product_name: ChatGPT
 record:
@@ -46,6 +46,13 @@ record:
   theme: pricing-model
   theme_matches: []
   theme_resolution: manual-backfill-review-v1
+  theme_review:
+    rationale: 'Capability evidence also supports this primary theme: Experiment with
+      a daily message cap and feedback-based access extension.'
+    reviewed_on: '2026-11-10'
+    reviewer: Codex · archived-evidence semantic review
+    source_sha256: 86984fe387ad4c77c24078861b5eef0d75eec9cd1f0907817285c6d67a092d6f
+    theme: pricing-model
   title: 'Daily limit: To ensure a high-quality experience for all ChatGPT users,
     we…'
   type: change
@@ -67,6 +74,8 @@ type: change
 # Daily limit: To ensure a high-quality experience for all ChatGPT users, we…
 
 **ChatGPT** · 2022-12-15 · [[Themes/pricing-model|Pricing Model]] · Policy · [Official source](https://help.openai.com/en/articles/6825453-chatgpt-release-notes#performance-updates-to-chatgpt) · from [[Releases/ChatGPT/chatgpt-2022-12-15-performance-updates-to-chatgpt-d9abf59d|Performance updates to ChatGPT]]
+
+Theme classification reviewed: 2026-11-10 · Codex · archived-evidence semantic review. This is not a capability launch-date review.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -92,7 +101,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

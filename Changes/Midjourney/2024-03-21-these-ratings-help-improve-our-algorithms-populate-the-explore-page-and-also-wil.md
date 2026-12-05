@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: a709587b5b6859e6c7ce1c1c4e807c1283f60f3d2cfe09edaa9dd34ff5fab54b
+machine_hash: 0a318d157e48e28443dce9e1815dfb7638710282d7045985083edf903e5e0fca
 product: midjourney
 product_name: Midjourney
 record:
@@ -75,6 +75,8 @@ type: change
 # These ratings help improve our algorithms, populate the explore page, and also will…
 
 **Midjourney** · 2024-03-21 · [[Themes/memory|Memory and Personalization]] · [Official source](https://updates.midjourney.com/new-style-refs-and/) · from [[Releases/Midjourney/midjourney-2024-03-21-https-updates-midjourney-com-new-style-refs-and-5c98cf33|New Style Refs and the return of free GPU hours]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -101,7 +103,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-20 · ChatGPT · [[Changes/ChatGPT/2023-07-20-we-re-starting-to-roll-out-custom-instructions-giving-you-more-control-over-chat-37833c|Custom instructions are rolling out in beta]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-20 · ChatGPT · [[Changes/ChatGPT/2023-07-20-we-re-starting-to-roll-out-custom-instructions-giving-you-more-control-over-chat-37833c|Custom instructions are rolling out in beta]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

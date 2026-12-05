@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: change
-machine_hash: ade3aa001230ecbc9f91553010c5d1ad8678b32013c61775419a0650d6d62662
+machine_hash: 20808f999b070c0083d6433b74255477e38feb2a55cff6ff20a115cd3f17ea32
 product: synthesia
 product_name: Synthesia
 record:
@@ -65,6 +65,8 @@ type: change
 # Keep XLIFF imports in sync with edits
 
 **Synthesia** · 2026-08-13 · [[Themes/multimodal|Multimodal Input]] · [Official source](https://www.synthesia.io/updates/keep-xliff-imports-in-sync-with-edits) · from [[Releases/Synthesia/synthesia-2026-08-13-https-www-synthesia-io-updates-keep-xliff-imports-in-sync-with-e-d2a271e5|Keep XLIFF imports in sync with edits]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,7 +89,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

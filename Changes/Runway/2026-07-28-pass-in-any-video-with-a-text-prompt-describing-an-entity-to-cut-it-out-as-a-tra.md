@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 6f982cb1d421d08263f74113ba23af561ba3f8c41658df73d345c78e223a27d8
+machine_hash: 0bb216ba3bed1ea905a940058ba0778cbe2b6ebe42b34dc718fcfd78669a3ad3
 product: runway
 product_name: Runway
 record:
@@ -63,6 +63,8 @@ type: change
 # SAM3 Video Segmentation
 
 **Runway** · 2026-07-28 · [[Themes/multimodal|Multimodal Input]] · [Official source](https://runway.com/changelog) · from [[Releases/Runway/runway-2026-07-28-2026-07-28-sam3-video-segmentation-cd4b89d0|SAM3 Video Segmentation]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -85,7 +87,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

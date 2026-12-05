@@ -19,7 +19,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 7bbb372b3feb5dc1190203f43b5ee2a4ec33b4553173ab943d0ce70992aa5c94
+machine_hash: a0d064081dc060396dc03fc7f6479bf5e1d532245c41c5691fd8e84429564b57
 product: ollama
 product_name: Ollama
 record:
@@ -75,6 +75,8 @@ type: change
 # Added first-run setup when running `ollama`, with options to sign in or continue locally
 
 **Ollama** · 2026-09-15 · [[Themes/account-access|Account and Access]] · [Official source](https://github.com/ollama/ollama/releases/tag/v0.34.2) · from [[Releases/Ollama/ollama-2026-09-15-v0-34-2-github-389486962-b5ccbcf4|v0.34.2]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -100,7 +102,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

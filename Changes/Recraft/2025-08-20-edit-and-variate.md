@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: caf3bb3557264e116868e5d6ef16ee4cf1cfc5675bcde8245d9a20213fd24b60
+machine_hash: 138530a54956c9da03a81d265c7071e35f7b9a47ee2c2c03fa86d41aac321e3e
 product: recraft
 product_name: Recraft
 record:
@@ -62,6 +62,8 @@ type: change
 # Edit and variate
 
 **Recraft** · 2025-08-20 · [[Themes/editor-experience|Editor Experience]] · Launch · [Official source](https://feedback.recraft.ai/changelog/recraft-now-understands-you-better) · from [[Releases/Recraft/recraft-2025-08-20-68b01c7d0528da2e7b5e09b8-dcaed601|Recraft now understands you better]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,7 +88,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

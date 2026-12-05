@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 5fdd8d0bb82ff4a1adc278ca388c1850f6d74c8f8647a16d34f77c72917a4580
+machine_hash: 3c510d5404bfd7a887cf9c8e431e1ebc60e5c8c90f3e1d5e8971fab9b14193c7
 product: descript
 product_name: Descript
 record:
@@ -61,11 +61,11 @@ record:
   title: Regenerate video (beta)
   type: change
 related_changes:
-- '[[Changes/Dify/2025-05-27-2-voice-and-audio-changes-in-1-4-1|2 Voice and Audio
-  changes in 1.4.1]]'
+- '[[Changes/ElevenLabs/2025-05-26-text-to-speech|Text to Speech]]'
+- '[[Changes/Open WebUI/2025-05-26-2-voice-and-audio-changes-in-v0-6-11|2 Voice and
+  Audio changes in v0.6.11]]'
 - "[[Changes/Open WebUI/2025-05-28-reliable-read-aloud-text-to-speech-read-aloud-now-works-seamlessly-across-messag|\U0001F50A
   Reliable Read Aloud (Text-to-Speech)]]"
-- '[[Changes/ElevenLabs/2025-06-01-speech-to-text|Speech to Text]]'
 source_release: '[[Releases/Descript/descript-2025-06-05-6841ee1b9657d2b26e00c125-386b248a|descript-2025-06-05-6841ee1b9657d2b26e00c125-386b248a]]'
 source_type: canny_changelog
 theme: voice
@@ -77,6 +77,8 @@ type: change
 # Regenerate video (beta)
 
 **Descript** · 2025-06-05 · [[Themes/voice|Voice and Audio]] · Launch · [Official source](https://feedback.descript.com/changelog/release-roundupjune-5th-2025) · from [[Releases/Descript/descript-2025-06-05-6841ee1b9657d2b26e00c125-386b248a|Release roundup—June 5th, 2025]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -103,14 +105,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Voice and Audio
 
-- Earlier: 2025-06-01 · ElevenLabs · [[Changes/ElevenLabs/2025-06-01-speech-to-text|Speech to Text]]
+- Earlier: 2025-05-28 · Open WebUI · [[Changes/Open WebUI/2025-05-28-reliable-read-aloud-text-to-speech-read-aloud-now-works-seamlessly-across-messag|🔊 Reliable Read Aloud (Text-to-Speech)]]
 - Later: 2025-06-07 · ChatGPT · [[Changes/ChatGPT/2025-06-07-we-re-upgrading-advanced-voice-in-chatgpt-for-paid-users-with-significant-enhanc-ad0b3e|We're upgrading Advanced Voice in ChatGPT for paid users with significant…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: b03c2eed1b81907f59d18a72026b7dd28e4110725429b873e669ebb740acc7c1
+machine_hash: e3ffda23c43e46d71ded5934d185ce421c02dfcd26d79ae24c0b392e41b934c2
 product: lovable
 product_name: Lovable
 record:
@@ -60,9 +60,10 @@ record:
   title: Connect your app to Loops
   type: change
 related_changes:
+- '[[Changes/OpenClaw/2026-10-10-96-apps-and-integrations-changes-in-v2026-10-1|96
+  Apps and Integrations changes in v2026.10.1]]'
 - '[[Changes/Ollama/2026-10-11-ollama-launch-claude-no-longer-shows-a-warning-about-claude-connectors-by-hoyyev|ollama
   launch claude no longer shows a warning about Claude connectors]]'
-- '[[Changes/ElevenLabs/2026-10-12-sdk-releases|SDK releases]]'
 - '[[Changes/Google Antigravity/2026-10-12-3-apps-and-integrations-changes-in-hub-v2-23-0-permissions-picker|3
   Apps and Integrations changes in HUB v2.23.0 — Permissions picker…]]'
 source_release: '[[Releases/Lovable/lovable-2026-10-12-2026-10-12-16e5a6a0|lovable-2026-10-12-2026-10-12-16e5a6a0]]'
@@ -76,6 +77,8 @@ type: change
 # Connect your app to Loops
 
 **Lovable** · 2026-10-12 · [[Themes/apps-integrations|Apps and Integrations]] · Launch · [Official source](https://docs.lovable.dev/changelog) · from [[Releases/Lovable/lovable-2026-10-12-2026-10-12-16e5a6a0|Lovable updates — 2026-10-12]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -101,7 +104,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

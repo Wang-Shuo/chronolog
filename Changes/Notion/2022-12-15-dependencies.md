@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 180056e786181934525312a262f50e51ccf08a4ed80fc2d98b4bb15ddd7bfbb3
+machine_hash: 6e450a47fbe6b987c8ac3f3e1a4209d3d0941fe72f75c1623aef803706074486
 product: notion
 product_name: Notion
 record:
@@ -47,10 +47,9 @@ record:
   title: Dependencies
   type: change
 related_changes:
-- '[[Changes/Raycast/2022-11-23-export-settings-data-you-can-now-edit-and-view-the-export-password-in-the-comman|Export
-  Settings & Data]]'
 - '[[Changes/Synthesia/2022-12-14-the-rich-text-editor-is-now-available-for-all-accounts-simplifies-adding-pauses|Rich
   Text Editor]]'
+- '[[Changes/Notion/2022-12-15-tabs-in-your-desktop-app|Tabs in your desktop app]]'
 - '[[Changes/Notion/2022-12-15-easier-edits-for-databases-in-list-view|Easier edits
   for databases in List view]]'
 source_release: '[[Releases/Notion/notion-2022-12-15-https-www-notion-com-releases-2022-12-15-5b2f522b|notion-2022-12-15-https-www-notion-com-releases-2022-12-15-5b2f522b]]'
@@ -64,6 +63,8 @@ type: change
 # Dependencies
 
 **Notion** · 2022-12-15 · [[Themes/editor-experience|Editor Experience]] · Launch · [Official source](https://www.notion.com/releases/2022-12-15) · from [[Releases/Notion/notion-2022-12-15-https-www-notion-com-releases-2022-12-15-5b2f522b|Notion 2.19, now with subtasks & dependencies]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -77,9 +78,9 @@ type: change
 <!-- chronolog:begin region="context" -->
 ## Also in this release
 
-- [[Changes/Notion/2022-12-15-tabs-in-your-desktop-app|Tabs in your desktop app]] · Mobile and Desktop
+- [[Changes/Notion/2022-12-15-tabs-in-your-desktop-app|Tabs in your desktop app]] · Editor Experience
 - [[Changes/Notion/2022-12-15-easier-edits-for-databases-in-list-view|Easier edits for databases in List view]] · Editor Experience
-- [[Changes/Notion/2022-12-15-always-open-links-in-your-desktop-app|Always open links in your desktop app]] · Mobile and Desktop
+- [[Changes/Notion/2022-12-15-always-open-links-in-your-desktop-app|Always open links in your desktop app]] · Reliability and Performance
 - [[Changes/Notion/2022-12-15-google-sso-google-scim-gusto-scim-are-now-supported|Google SSO, Google SCIM & Gusto SCIM are now supported]] · Other changes
 <!-- chronolog:end -->
 
@@ -93,7 +94,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

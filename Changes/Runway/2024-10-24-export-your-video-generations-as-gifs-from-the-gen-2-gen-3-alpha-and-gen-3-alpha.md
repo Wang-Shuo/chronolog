@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: c5e026556b103ec88e612be74394a82fc69edc0277e612ed47b57123ca093aa1
+machine_hash: 67c5a0adfa3f79c7449905ede06a5c952c0405986f9adf37912e8c0af6877d0b
 product: runway
 product_name: Runway
 record:
@@ -44,12 +44,12 @@ record:
   title: Generative Video GIF exports
   type: change
 related_changes:
-- '[[Changes/Runway/2024-09-04-gen-3-alpha-videos-can-be-extended-an-additional-5-or-10-seconds-to-create-up-to|Extensions
-  in Gen-3 Alpha]]'
-- '[[Changes/Runway/2024-09-13-video-to-video-represents-a-new-control-mechanism-for-precise-movement-expressiv|Video
-  to Video in Gen-3 Alpha]]'
 - '[[Changes/Runway/2024-09-20-vertical-video-generations-are-now-available-to-all-users-with-gen-3-alpha-turbo|Vertical
   videos in Gen-3 Alpha Turbo]]'
+- '[[Changes/Synthesia/2024-09-26-record-your-screen-in-one-take-then-turn-it-into-a-polished-synthesia-video-with|Try
+  our new AI Screen Recorder]]'
+- '[[Changes/Runway/2024-09-27-edit-generations-by-trimming-reversing-and-adjusting-video-speed|Generative
+  Video time editing]]'
 source_release: '[[Releases/Runway/runway-2024-10-24-2024-10-24-generative-video-gif-exports-13f06c64|runway-2024-10-24-2024-10-24-generative-video-gif-exports-13f06c64]]'
 source_type: runway_changelog
 theme: video-generation
@@ -61,6 +61,8 @@ type: change
 # Generative Video GIF exports
 
 **Runway** · 2024-10-24 · [[Themes/video-generation|Video Generation]] · [Official source](https://runway.com/changelog) · from [[Releases/Runway/runway-2024-10-24-2024-10-24-generative-video-gif-exports-13f06c64|Generative Video GIF exports]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -76,14 +78,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Video Generation
 
-- Earlier: 2024-09-20 · Runway · [[Changes/Runway/2024-09-20-vertical-video-generations-are-now-available-to-all-users-with-gen-3-alpha-turbo|Vertical videos in Gen-3 Alpha Turbo]]
+- Earlier: 2024-09-27 · Runway · [[Changes/Runway/2024-09-27-edit-generations-by-trimming-reversing-and-adjusting-video-speed|Generative Video time editing]]
 - Later: 2024-11-09 · Runway · [[Changes/Runway/2024-11-09-generate-vertical-videos-using-act-one-with-gen-3-alpha|Vertical videos in Act-One]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-10-21 · Descript · [[Changes/Descript/2020-10-21-descript-now-supports-additional-video-editing-features-to-help-you-create-profe|Descript now supports additional video editing features to help you create…]]
+- Earliest classified record in the tracked set (unreviewed): 2020-10-21 · Descript · [[Changes/Descript/2020-10-21-descript-now-supports-additional-video-editing-features-to-help-you-create-profe|Descript now supports additional video editing features to help you create…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

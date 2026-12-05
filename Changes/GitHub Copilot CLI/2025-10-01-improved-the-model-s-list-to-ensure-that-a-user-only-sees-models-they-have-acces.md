@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 680a6720bd48da319b8da27ff634c103734c7f6b922191203df5d94f61a5c21b
+machine_hash: 6033efd2d9b422e165a42971a5759329ee647ce4402d26b3a92df2288d96dddd
 product: github-copilot-cli
 product_name: GitHub Copilot CLI
 record:
@@ -55,9 +55,10 @@ record:
     access…
   type: change
 related_changes:
-- '[[Changes/Windsurf/2025-09-29-claude-sonnet-4-5|Claude Sonnet 4.5]]'
 - '[[Changes/Cline/2025-09-30-docs-update-documentation-for-claude-sonnet-4-5-release-by-nickbaumann98-in-http|docs:
   update documentation for Claude Sonnet 4.5 release]]'
+- '[[Changes/Z.ai API/2025-09-30-we-ve-launched-glm-4-6-the-flagship-coding-model-showcasing-enhanced-performance|We’ve
+  launched GLM-4.6, the flagship coding model, showcasing enhanced performance…]]'
 - '[[Changes/Gemini CLI/2025-10-01-4-model-support-changes-in-v0-7-0|4 Model Support
   changes in v0.7.0]]'
 source_release: '[[Releases/GitHub Copilot CLI/github-copilot-cli-2025-10-01-v0-0-331-github-251406886-aee6dc09|github-copilot-cli-2025-10-01-v0-0-331-github-251406886-aee6dc09]]'
@@ -72,6 +73,8 @@ type: change
 # Improved the `/model`s list to ensure that a user only sees models they have access…
 
 **GitHub Copilot CLI** · 2025-10-01 · [[Themes/model-support|Model Support]] · [Official source](https://github.com/github/copilot-cli/releases/tag/v0.0.331) · from [[Releases/GitHub Copilot CLI/github-copilot-cli-2025-10-01-v0-0-331-github-251406886-aee6dc09|0.0.331]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -98,7 +101,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

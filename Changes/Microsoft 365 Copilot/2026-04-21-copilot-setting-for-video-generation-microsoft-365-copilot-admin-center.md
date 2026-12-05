@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 915fd57f9d67ef9a064431e3ef3accd57f239c236d61471b48ba9b7043c21d54
+machine_hash: 7074ff850890967e7fefba696161ca939f51318d898f76956d09a44cd3ba5c04
 product: microsoft-365-copilot
 product_name: Microsoft 365 Copilot
 record:
@@ -63,6 +63,8 @@ type: change
 # Copilot setting for video generation (Microsoft 365 Copilot admin center)
 
 **Microsoft 365 Copilot** · 2026-04-21 · [[Themes/video-generation|Video Generation]] · Launch · [Official source](https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes#april-21-2026) · from [[Releases/Microsoft 365 Copilot/microsoft-365-copilot-2026-04-21-2026-04-21-ee8b8ec6|Microsoft 365 Copilot updates — 2026-04-21]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -89,7 +91,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-10-21 · Descript · [[Changes/Descript/2020-10-21-descript-now-supports-additional-video-editing-features-to-help-you-create-profe|Descript now supports additional video editing features to help you create…]]
+- Earliest classified record in the tracked set (unreviewed): 2020-10-21 · Descript · [[Changes/Descript/2020-10-21-descript-now-supports-additional-video-editing-features-to-help-you-create-profe|Descript now supports additional video editing features to help you create…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

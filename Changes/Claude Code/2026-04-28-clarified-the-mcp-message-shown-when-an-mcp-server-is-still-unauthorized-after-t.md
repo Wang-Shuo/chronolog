@@ -19,7 +19,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: d9a77ba476d437a40a27562338f01019de73b2cd03732a3ab63e418a1997b0a3
+machine_hash: bd96239a15df203aac38d826938acee684cdd53cd4ab26e1a5f3003bf629a37c
 product: claude-code
 product_name: Claude Code
 record:
@@ -55,10 +55,10 @@ record:
     after…
   type: change
 related_changes:
-- '[[Changes/GitHub Copilot CLI/2026-04-23-2-account-and-access-changes-in-v1-0-35|2
-  Account and Access changes in v1.0.35]]'
 - '[[Changes/Open WebUI/2026-04-24-3-account-and-access-changes-in-v0-9-2|3 Account
   and Access changes in v0.9.2]]'
+- '[[Changes/Wispr Flow/2026-04-24-reliability-improvements-desktop|Reliability improvements
+  (Desktop)]]'
 - '[[Changes/Raycast/2026-04-27-ai-models-are-now-refreshed-after-sign-in|AI: Models
   are now refreshed after sign-in]]'
 source_release: '[[Releases/Claude Code/claude-code-2026-04-28-v2-1-122-github-314740479-0cc42196|claude-code-2026-04-28-v2-1-122-github-314740479-0cc42196]]'
@@ -72,6 +72,8 @@ type: change
 # Clarified the `/mcp` message shown when an MCP server is still unauthorized after…
 
 **Claude Code** · 2026-04-28 · [[Themes/account-access|Account and Access]] · [Official source](https://github.com/anthropics/claude-code/releases/tag/v2.1.122) · from [[Releases/Claude Code/claude-code-2026-04-28-v2-1-122-github-314740479-0cc42196|v2.1.122]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -99,7 +101,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

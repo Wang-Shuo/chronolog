@@ -1,24 +1,24 @@
 ---
 card_id: claude-code-2026-08-04-c4013a
 date: '2026-08-04'
-description: 'Claude Code · 2026-08-04 · Model Support: Improved the refusal when
-  Claude tries to invoke a skill with `disable-model-invocation`: Claude is now told
-  to ask…'
+description: 'Claude Code · 2026-08-04 · Safety and Privacy: Improved the refusal
+  when Claude tries to invoke a skill with `disable-model-invocation`: Claude is now
+  told to…'
 diffusion:
-  first_in_tracked: '[[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We
-    made more improvements to the ChatGPT model!]]'
+  first_in_tracked: '[[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke
+    Application Access]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 1303
+  lag_days: 2198
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
-  theme: model-support
+  theme: safety-privacy
   tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 78093e102fddeed5a83ef3867b301b11a7e4d8a8bdeb7956150b5f4ae7c897f2
+machine_hash: ac5c9df68b4bde01bdd59224e8c7702dca85f0d4c54887843f357394282a184b
 product: claude-code
 product_name: Claude Code
 record:
@@ -42,19 +42,27 @@ record:
   slug: improved-the-refusal-when-claude-tries-to-invoke-a-skill-with-disable-model-invo
   source_release: claude-code-2026-08-04-v2-1-222-github-365137491-9ea4d4a2
   source_type: github_releases
-  theme: model-support
+  theme: safety-privacy
+  theme_resolution: evidence-bound-semantic-review-v1
+  theme_review:
+    rationale: The skill invocation restriction and refusal are an execution permission
+      boundary.
+    reviewed_on: '2026-11-10'
+    reviewer: Codex · archived-evidence semantic review
+    source_sha256: ba5be0dfb5ad7716cb06e22189a7a1c2ac6e59a5aed9e3baf5e3cbc6c363016c
+    theme: safety-privacy
   title: Improved the refusal when Claude tries to invoke a skill with `disable-model-invocation`
   type: change
 related_changes:
-- '[[Changes/GitHub Copilot CLI/2026-08-03-the-allow-all-auto-safety-judge-model-is-no-longer-user-configurable-the-judge-m|The
-  /allow-all auto safety-judge model is no longer user-configurable]]'
-- '[[Changes/Runway/2026-08-03-every-live-routed-request-is-now-recorded-so-you-can-see-which-model-your-model|Model
-  Router Routing History]]'
-- '[[Changes/Claude Code/2026-08-04-3-model-support-changes-in-v2-1-221|3 Model Support
-  changes in v2.1.221]]'
+- '[[Changes/Kimi Code/2026-07-31-web-order-permission-modes-from-safest-to-most-permissive-across-settings-surfac|web:
+  Order permission modes from safest to most permissive across settings surfaces…]]'
+- '[[Changes/GitHub Copilot CLI/2026-08-03-3-safety-and-privacy-changes-in-v1-0-78|3
+  Safety and Privacy changes in v1.0.78]]'
+- '[[Changes/Claude Code/2026-08-04-improved-auto-mode-safety-messages-sent-to-other-agent-sessions-via-sendmessage|Improved
+  auto mode safety]]'
 source_release: '[[Releases/Claude Code/claude-code-2026-08-04-v2-1-222-github-365137491-9ea4d4a2|claude-code-2026-08-04-v2-1-222-github-365137491-9ea4d4a2]]'
 source_type: github_releases
-theme: model-support
+theme: safety-privacy
 title: Improved the refusal when Claude tries to invoke a skill with disable-model-invocation
 type: change
 ---
@@ -62,7 +70,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # Improved the refusal when Claude tries to invoke a skill with `disable-model-invocation`
 
-**Claude Code** · 2026-08-04 · [[Themes/model-support|Model Support]] · [Official source](https://github.com/anthropics/claude-code/releases/tag/v2.1.222) · from [[Releases/Claude Code/claude-code-2026-08-04-v2-1-222-github-365137491-9ea4d4a2|v2.1.222]]
+**Claude Code** · 2026-08-04 · [[Themes/safety-privacy|Safety and Privacy]] · [Official source](https://github.com/anthropics/claude-code/releases/tag/v2.1.222) · from [[Releases/Claude Code/claude-code-2026-08-04-v2-1-222-github-365137491-9ea4d4a2|v2.1.222]]
+
+Theme classification reviewed: 2026-11-10 · Codex · archived-evidence semantic review. This is not a capability launch-date review.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -80,16 +90,16 @@ type: change
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Model Support
+## Nearby in Safety and Privacy
 
-- Earlier: 2026-08-04 · Claude Code · [[Changes/Claude Code/2026-08-04-3-model-support-changes-in-v2-1-221|3 Model Support changes in v2.1.221]]
-- Later: 2026-08-04 · Kimi Code · [[Changes/Kimi Code/2026-08-04-fall-back-to-the-built-in-models-dev-catalog-snapshot-when-the-public-catalog-is|Fall back to the built-in models.dev catalog snapshot when the public catalog…]]
+- Earlier: 2026-08-03 · GitHub Copilot CLI · [[Changes/GitHub Copilot CLI/2026-08-03-3-safety-and-privacy-changes-in-v1-0-78|3 Safety and Privacy changes in v1.0.78]]
+- Later: 2026-08-04 · Claude Code · [[Changes/Claude Code/2026-08-04-7-safety-and-privacy-changes-in-v2-1-221|7 Safety and Privacy changes in v2.1.221]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

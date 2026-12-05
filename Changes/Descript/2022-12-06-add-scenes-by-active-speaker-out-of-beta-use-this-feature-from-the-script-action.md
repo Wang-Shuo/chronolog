@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 081422122ecb3d051a8b8ce90e41fd29bc4f3bb5767fce21613ff60955f1a00b
+machine_hash: adffc531992eee5f7824f3e037eccf3331dbd5b649994e5cf8907b3114fe10d4
 product: descript
 product_name: Descript
 record:
@@ -46,12 +46,11 @@ record:
   title: '**Add scenes by active speaker out of beta**'
   type: change
 related_changes:
-- '[[Changes/Raycast/2022-08-18-2-interface-experience-changes-in-raycast-macos-v1-1-39-0|2
-  Interface Experience changes in Raycast macos-v1 1.39.0]]'
-- '[[Changes/Raycast/2022-09-28-you-can-now-disable-the-show-events-in-menu-bar-preference-by-dragging-the-calen|Disable
-  the Show events in menu bar preference by dragging the Calendar Events Menu…]]'
 - '[[Changes/Raycast/2022-11-23-preferences-you-can-now-edit-the-alias-or-hotkey-of-next-previous-display-window|Preferences
   : You can now edit the alias or hotkey of “Next/Previous Display” window…]]'
+- '[[Changes/Raycast/2022-11-23-export-settings-data-you-can-now-edit-and-view-the-export-password-in-the-comman|Export
+  Settings & Data]]'
+- '[[Changes/Raycast/2022-11-23-macos-shortcuts-improvements|macOS Shortcuts Improvements]]'
 source_release: '[[Releases/Descript/descript-2022-12-06-6390ca284a4a0d64fa565273-4848d9c2|descript-2022-12-06-6390ca284a4a0d64fa565273-4848d9c2]]'
 source_type: canny_changelog
 theme: interface-experience
@@ -63,6 +62,8 @@ type: change
 # **Add scenes by active speaker out of beta**
 
 **Descript** · 2022-12-06 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://feedback.descript.com/changelog/version-53-release) · from [[Releases/Descript/descript-2022-12-06-6390ca284a4a0d64fa565273-4848d9c2|Version 53 Release]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -81,14 +82,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Interface Experience
 
-- Earlier: 2022-11-23 · Raycast · [[Changes/Raycast/2022-11-23-preferences-you-can-now-edit-the-alias-or-hotkey-of-next-previous-display-window|Preferences : You can now edit the alias or hotkey of “Next/Previous Display” window…]]
+- Earlier: 2022-11-23 · Raycast · [[Changes/Raycast/2022-11-23-macos-shortcuts-improvements|macOS Shortcuts Improvements]]
 - Later: 2022-12-15 · Raycast · [[Changes/Raycast/2022-12-15-proxy-and-certificates-preferences-under-raycast-advanced-preferences-you-ll-fin|Proxy and Certificates Preferences]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

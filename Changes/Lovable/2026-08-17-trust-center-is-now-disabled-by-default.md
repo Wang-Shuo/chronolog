@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 01ec8c539c3d69c3ab9f23c02480439bd51e24f81a564d178bcf9be1c4cb4d82
+machine_hash: 4c047309501cb31b4b6038d200f353edbdf3ebc455cedd58c98777f7936fa57a
 product: lovable
 product_name: Lovable
 record:
@@ -50,11 +50,11 @@ record:
   title: Trust center is now disabled by default
   type: change
 related_changes:
-- '[[Changes/Replit/2026-08-14-share-and-manage-workspace-skills|Share and manage
-  workspace skills]]'
 - '[[Changes/Replit/2026-08-14-teams-and-enterprise|Teams and Enterprise]]'
 - '[[Changes/Lovable/2026-08-16-set-member-credit-limits-in-bulk-with-a-csv|Set member
   credit limits in bulk with a CSV]]'
+- '[[Changes/Lovable/2026-08-17-improved-validation-for-attachment-uploads|Improved
+  validation for attachment uploads]]'
 source_release: '[[Releases/Lovable/lovable-2026-08-17-2026-08-17-6196d42b|lovable-2026-08-17-2026-08-17-6196d42b]]'
 source_type: lovable_changelog
 theme: enterprise-admin
@@ -66,6 +66,8 @@ type: change
 # Trust center is now disabled by default
 
 **Lovable** · 2026-08-17 · [[Themes/enterprise-admin|Enterprise and Administration]] · Launch · [Official source](https://docs.lovable.dev/changelog) · from [[Releases/Lovable/lovable-2026-08-17-2026-08-17-6196d42b|Lovable updates — 2026-08-17]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -77,12 +79,12 @@ type: change
 <!-- chronolog:begin region="context" -->
 ## Also in this release
 
-- [[Changes/Lovable/2026-08-17-improved-validation-for-attachment-uploads|Improved validation for attachment uploads]] · Context Window
+- [[Changes/Lovable/2026-08-17-improved-validation-for-attachment-uploads|Improved validation for attachment uploads]] · Enterprise and Administration
 - [[Changes/Lovable/2026-08-17-workspace-insights-is-now-security-insights|Workspace insights is now Security insights]] · Safety and Privacy
-- [[Changes/Lovable/2026-08-17-improved-image-viewer|Improved image viewer]] · Context Window
 - [[Changes/Lovable/2026-08-17-credit-check-ins-for-long-running-messages-beta|Credit check-ins for long-running messages (beta)]] · Pricing Model
-- [[Changes/Lovable/2026-08-17-copy-a-project-link-in-the-mobile-and-desktop-apps|Copy a project link in the mobile and desktop apps]] · Mobile and Desktop
+- [[Changes/Lovable/2026-08-17-copy-a-project-link-in-the-mobile-and-desktop-apps|Copy a project link in the mobile and desktop apps]] · Interface Experience
 - [[Changes/Lovable/2026-08-17-gemini-3-7-flash-for-your-app-s-ai-features|Gemini 3.7 Flash for your app's AI features]] · Model Support
+- [[Changes/Lovable/2026-08-17-improved-image-viewer|Improved image viewer]] · Other changes
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
@@ -95,7 +97,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
+- Earliest classified record in the tracked set (unreviewed): 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

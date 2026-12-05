@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: ac1ed2bdd8ae48cc3ee15f08ea89bfcba2b46bb4d7adb95a1b67a2af05468d41
+machine_hash: 2e11b623366eacc1b14edccda2834f9d7725d2d4f1c702a9289636c4d7927974
 product: descript
 product_name: Descript
 record:
@@ -52,10 +52,10 @@ record:
   title: AI Usage dashboard admin view
   type: change
 related_changes:
+- "[[Changes/Open WebUI/2024-05-02-super-admin-assignment-the-first-signup-is-automatically-assigned-a-super-admin|\U0001F451
+  Super Admin Assignment]]"
 - '[[Changes/Descript/2024-05-07-new-security-tools-for-enterprise-admins|New Security
   Tools for Enterprise Admins]]'
-- '[[Changes/Gemini/2024-05-23-enterprise-grade-data-protections-for-workspace-for-education-customers-is-now-a|Enterprise-grade
-  data protections for Workspace for Education customers is now…]]'
 - '[[Changes/Dify/2024-08-14-update-enterprise-inquiry-link-to-point-to-chatflow-by-guchenhe-in-https-github|update
   enterprise inquiry link to point to chatflow]]'
 source_release: '[[Releases/Descript/descript-2024-08-27-66cdf5a851f2c1fb7962ec40-174db0e1|descript-2024-08-27-66cdf5a851f2c1fb7962ec40-174db0e1]]'
@@ -69,6 +69,8 @@ type: change
 # AI Usage dashboard admin view
 
 **Descript** · 2024-08-27 · [[Themes/enterprise-admin|Enterprise and Administration]] · Launch · [Official source](https://feedback.descript.com/changelog/release-version-97) · from [[Releases/Descript/descript-2024-08-27-66cdf5a851f2c1fb7962ec40-174db0e1|Release Version 97]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -99,7 +101,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
+- Earliest classified record in the tracked set (unreviewed): 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

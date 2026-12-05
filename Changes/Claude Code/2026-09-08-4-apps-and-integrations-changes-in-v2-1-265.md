@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 3ba40fa7f5451c4f412ae0ceb1224a8a800c9da3c048158e0975b9cabf9f5e8b
+machine_hash: de7b8d074e7a033c9ea0f3005a8cb86dbfd62101a70b212e373b5ac98aa2d5fd
 product: claude-code
 product_name: Claude Code
 record:
@@ -54,7 +54,8 @@ record:
   title: 4 Apps and Integrations changes in v2.1.265
   type: change
 related_changes:
-- '[[Changes/ElevenLabs/2026-09-07-sdk-releases|SDK releases]]'
+- '[[Changes/OpenClaw/2026-09-05-35-apps-and-integrations-changes-in-v2026-9-2|35
+  Apps and Integrations changes in v2026.9.2]]'
 - '[[Changes/Lovable/2026-09-07-connect-your-app-to-gong|Connect your app to Gong]]'
 - '[[Changes/Lovable/2026-09-07-connector-forms-are-split-into-collapsible-sections|Connector
   forms are split into collapsible sections]]'
@@ -69,6 +70,8 @@ type: change
 # 4 Apps and Integrations changes in v2.1.265
 
 **Claude Code** · 2026-09-08 · [[Themes/apps-integrations|Apps and Integrations]] · Digest · [Official source](https://github.com/anthropics/claude-code/releases/tag/v2.1.265) · from [[Releases/Claude Code/claude-code-2026-09-08-v2-1-265-github-384990084-dc34b405|v2.1.265]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -105,7 +108,7 @@ Source: https://github.com/anthropics/claude-code/releases/tag/v2.1.265
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

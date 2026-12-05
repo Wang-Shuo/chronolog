@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 54b6132116cf3aa42d6f1e2c555cc12cc065b719787a29d15eb201ff7c5800ab
+machine_hash: a14297a868797104e4fcd9e694920c7a446c4e89a0f2a7ebd64e8dbdc5442318
 product: ollama
 product_name: Ollama
 record:
@@ -42,10 +42,10 @@ record:
   title: Command A and North family models now run on Apple Silicon with the MLX engine
   type: change
 related_changes:
-- '[[Changes/Kimi Code/2026-06-15-2-model-support-changes-in-kimi-code-0-15-0|2 Model
-  Support changes in Kimi Code 0.15.0]]'
 - '[[Changes/Midjourney/2026-06-16-use-preview-to-test-new-features|Use --preview
   to test new features]]'
+- '[[Changes/Z.ai API/2026-06-16-achieves-open-source-sota-performance-on-coding-and-long-horizon-task-benchmarks|Achieves
+  open-source SOTA performance on coding and long-horizon task benchmarks…]]'
 - '[[Changes/Kimi Code/2026-06-17-group-the-default-model-dropdown-in-web-settings-by-provider|Group
   the default model dropdown in web settings by provider]]'
 source_release: '[[Releases/Ollama/ollama-2026-06-17-v0-30-10-github-340587039-e18d776f|ollama-2026-06-17-v0-30-10-github-340587039-e18d776f]]'
@@ -59,6 +59,8 @@ type: change
 # Command A and North family models now run on Apple Silicon with the MLX engine
 
 **Ollama** · 2026-06-17 · [[Themes/model-support|Model Support]] · [Official source](https://github.com/ollama/ollama/releases/tag/v0.30.10) · from [[Releases/Ollama/ollama-2026-06-17-v0-30-10-github-340587039-e18d776f|v0.30.10]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -83,7 +85,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

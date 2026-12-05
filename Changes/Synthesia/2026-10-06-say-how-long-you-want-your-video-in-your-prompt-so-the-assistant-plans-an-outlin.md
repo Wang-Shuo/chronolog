@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 460ae418ce9d9259787cf13d0d14e8af02451b6974f8e0d36bdd80a72b36170e
+machine_hash: a9be12e43f6acc0bd7d1f22a312a10ee80442fd069bb06d54f4909f0f17e41fa
 product: synthesia
 product_name: Synthesia
 record:
@@ -63,6 +63,8 @@ type: change
 # Match video length to your prompt
 
 **Synthesia** · 2026-10-06 · [[Themes/multimodal|Multimodal Input]] · [Official source](https://www.synthesia.io/updates/match-video-length-to-your-prompt) · from [[Releases/Synthesia/synthesia-2026-10-06-https-www-synthesia-io-updates-match-video-length-to-your-prompt-006d3f0c|Match video length to your prompt]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -85,7 +87,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

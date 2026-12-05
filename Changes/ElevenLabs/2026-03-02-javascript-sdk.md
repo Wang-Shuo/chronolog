@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: fe6c918205ae8fa659a160496ded56571cdd958bcbd8c2941475c02f92920df8
+machine_hash: 0f354596c81b1e637ddcb3421cb971bf3f29b000949d202b72354278c36da549
 product: elevenlabs
 product_name: ElevenLabs
 record:
@@ -65,6 +65,8 @@ type: change
 # JavaScript SDK
 
 **ElevenLabs** · 2026-03-02 · [[Themes/apps-integrations|Apps and Integrations]] · Launch · [Official source](https://elevenlabs.io/docs/changelog/2026/3/2) · from [[Releases/ElevenLabs/elevenlabs-2026-03-02-2026-03-02-97fa6f5d|ElevenLabs updates — 2026-03-02]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -81,7 +83,6 @@ type: change
 - [[Changes/ElevenLabs/2026-03-02-python-sdk|Python SDK]] · Apps and Integrations
 - [[Changes/ElevenLabs/2026-03-02-audio-native|Audio Native]] · Voice and Audio
 - [[Changes/ElevenLabs/2026-03-02-new-schemas|New Schemas]] · Agent Mode
-- [[Changes/ElevenLabs/2026-03-02-sdk-releases|SDK Releases]] · Apps and Integrations
 - [[Changes/ElevenLabs/2026-03-02-elevenagents-bb56b9|ElevenAgents]] · Agent Mode
 - [[Changes/ElevenLabs/2026-03-02-voices-cb334d|Voices]] · Voice and Audio
 - [[Changes/ElevenLabs/2026-03-02-music|Music]] · Voice and Audio
@@ -97,7 +98,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

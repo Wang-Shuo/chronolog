@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 27cfe8cb9db169e65573c39e5d93db24f6ea7121a3dee776dfeddb1752cb6c52
+machine_hash: 5e86d0748e23241e51694466e27d28efdaf741a21b47c808e18d0be754af87dc
 product: descript
 product_name: Descript
 record:
@@ -88,6 +88,8 @@ type: change
 # Quick Recorder upgrades now on Windows
 
 **Descript** · 2024-06-19 · [[Themes/mobile-desktop|Mobile and Desktop]] · Launch · [Official source](https://feedback.descript.com/changelog/release-version-92) · from [[Releases/Descript/descript-2024-06-19-6671af6f5b470b8e96fbd57a-b29901ec|Release Version 92]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -128,7 +130,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

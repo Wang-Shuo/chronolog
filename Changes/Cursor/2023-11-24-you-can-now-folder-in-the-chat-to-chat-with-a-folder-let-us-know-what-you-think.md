@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 57cb0b5eb7cea7e14a4bb629058ea715e06d897813079f426e0c714059c885d6
+machine_hash: e7b90ecd0abf5d0f121dca632e63cd6f96c96e6ddcbff63ef849f187ab59f796
 product: cursor
 product_name: Cursor
 record:
@@ -61,6 +61,8 @@ type: change
 # @folder
 
 **Cursor** · 2023-11-24 · [[Themes/context-window|Context Window]] · [Official source](https://cursor.com/changelog/0-16-4-nightly) · from [[Releases/Cursor/cursor-2023-11-24-0-16-4-nightly-https-cursor-com-changelog-0-16-4-nightly-ff622b45|@folder]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -83,7 +85,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

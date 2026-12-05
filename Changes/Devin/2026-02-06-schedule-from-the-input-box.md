@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 1a90c8dcb29869b2889cda34a14296f3d54f294b6cd560637a401dd0ed3bdc80
+machine_hash: 56fed980bdb5907f502f3a91a2a9dc6388335bade7261300641ad778072ae33c
 product: devin
 product_name: Devin
 record:
@@ -77,6 +77,8 @@ type: change
 # Schedule from the Input Box
 
 **Devin** · 2026-02-06 · [[Themes/automation-scheduling|Automation and Scheduling]] · Launch · [Official source](https://docs.devin.ai/release-notes/2026) · from [[Releases/Devin/devin-2026-02-06-2026-02-06-b4b1f73a|Devin updates — 2026-02-06]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -92,7 +94,7 @@ type: change
 - [[Changes/Devin/2026-02-06-devin-review-auto-review-settings|Devin Review: Auto-Review Settings]] · Reliability and Performance
 - [[Changes/Devin/2026-02-06-devin-review-hide-comment-highlights|Devin Review: Hide Comment Highlights]] · Editor Experience
 - [[Changes/Devin/2026-02-06-various-bug-fixes-and-performance-improvements-across-the-platform|Various bug fixes and performance improvements across the platform]] · Reliability and Performance
-- [[Changes/Devin/2026-02-06-enterprise-organization-selection|Enterprise Organization Selection]] · Enterprise and Administration
+- [[Changes/Devin/2026-02-06-enterprise-organization-selection|Enterprise Organization Selection]] · Interface Experience
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
@@ -105,7 +107,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-change-gain-with-volume-automation|Change gain, with volume automation]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-change-gain-with-volume-automation|Change gain, with volume automation]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

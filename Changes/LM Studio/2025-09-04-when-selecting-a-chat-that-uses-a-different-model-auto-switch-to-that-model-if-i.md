@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: a708394b08b8836e842f1c836649372eaa0bb477981a96eb4b12e31e79dff83a
+machine_hash: b7523ce85b0e0947d837ebc374de6b86902d2b7c0e685f680b46cbb5f8f6f07d
 product: lm-studio
 product_name: LM Studio
 record:
@@ -63,6 +63,8 @@ type: change
 # When selecting a chat that uses a different model, auto switch to that model if it's…
 
 **LM Studio** · 2025-09-04 · [[Themes/model-support|Model Support]] · [Official source](https://lmstudio.ai/changelog/lmstudio/lmstudio-v0.3.25) · from [[Releases/LM Studio/lm-studio-2025-09-04-0-3-25-7678b43e|LM Studio 0.3.25]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,7 +89,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

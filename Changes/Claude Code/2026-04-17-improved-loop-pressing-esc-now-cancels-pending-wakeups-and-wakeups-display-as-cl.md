@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 29537add978c7aa954213686bdee8ce62f0f5a9d700c79bf3a614845b2c5887e
+machine_hash: 9352fbdeca50810b52fed278829483caa03328aa2854e4339f32df76ffaf3d34
 product: claude-code
 product_name: Claude Code
 record:
@@ -46,8 +46,8 @@ record:
     display…'
   type: change
 related_changes:
-- '[[Changes/Z.ai API/2026-04-07-designed-for-long-horizon-tasks-glm-5-1-can-work-independently-for-up-to-8-hours|Designed
-  for long-horizon tasks, GLM-5.1 can work independently for up to 8 hours…]]'
+- '[[Changes/Microsoft 365 Copilot/2026-04-07-edit-scheduled-prompts-for-copilot-windows-mac-web-microsoft-365-copilot-chat|Edit
+  scheduled prompts for Copilot Windows, Mac, Web (Microsoft 365 Copilot chat)]]'
 - '[[Changes/Claude Code/2026-04-13-proactive-is-now-an-alias-for-loop|/proactive
   is now an alias for /loop]]'
 - '[[Changes/Claude Code/2026-04-15-resume-continue-now-resurrects-unexpired-scheduled-tasks|--resume/--continue
@@ -63,6 +63,8 @@ type: change
 # Improved `/loop`: pressing Esc now cancels pending wakeups, and wakeups display…
 
 **Claude Code** · 2026-04-17 · [[Themes/automation-scheduling|Automation and Scheduling]] · [Official source](https://github.com/anthropics/claude-code/releases/tag/v2.1.113) · from [[Releases/Claude Code/claude-code-2026-04-17-v2-1-113-github-310525785-1b5293ba|v2.1.113]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -93,7 +95,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-change-gain-with-volume-automation|Change gain, with volume automation]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-change-gain-with-volume-automation|Change gain, with volume automation]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

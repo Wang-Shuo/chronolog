@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: bd2f21886f7af635aa797486f4c42c65edf49d25fa2f598e5d3b0e6606a6806c
+machine_hash: e271b57c1e9469745fd1eaad056a79efe99c4eb54e3b0be70c36d97ffd49b373
 product: runway
 product_name: Runway
 record:
@@ -44,8 +44,8 @@ record:
   title: 20s Video to Video generations
   type: change
 related_changes:
-- '[[Changes/Runway/2024-09-20-vertical-video-generations-are-now-available-to-all-users-with-gen-3-alpha-turbo|Vertical
-  videos in Gen-3 Alpha Turbo]]'
+- '[[Changes/Runway/2024-09-27-edit-generations-by-trimming-reversing-and-adjusting-video-speed|Generative
+  Video time editing]]'
 - '[[Changes/Runway/2024-10-24-export-your-video-generations-as-gifs-from-the-gen-2-gen-3-alpha-and-gen-3-alpha|Generative
   Video GIF exports]]'
 - '[[Changes/Runway/2024-11-09-generate-vertical-videos-using-act-one-with-gen-3-alpha|Vertical
@@ -61,6 +61,8 @@ type: change
 # 20s Video to Video generations
 
 **Runway** · 2024-11-15 · [[Themes/video-generation|Video Generation]] · [Official source](https://runway.com/changelog) · from [[Releases/Runway/runway-2024-11-15-2024-11-15-20s-video-to-video-generations-240ae82c|20s Video to Video generations]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -83,7 +85,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-10-21 · Descript · [[Changes/Descript/2020-10-21-descript-now-supports-additional-video-editing-features-to-help-you-create-profe|Descript now supports additional video editing features to help you create…]]
+- Earliest classified record in the tracked set (unreviewed): 2020-10-21 · Descript · [[Changes/Descript/2020-10-21-descript-now-supports-additional-video-editing-features-to-help-you-create-profe|Descript now supports additional video editing features to help you create…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

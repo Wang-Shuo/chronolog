@@ -1,0 +1,33 @@
+{
+  "experiment_finished": true,
+  "passed": false,
+  "reason": "Exact quotation protocol rejected apostrophe transcription; no expansion.",
+  "source_files_sha256": {
+    "_pipeline/semantic-lab/fact-observation-v1/probe-observations.worker-completion.json": "947f886a9ba0494982d0e160c72075c95d2686736173bdf4a68c830a1445bb8a",
+    "_pipeline/semantic-lab/fact-observation-v1/probe-observations.completion.json": "58235fc1f5ac8de825badb9c44a5320618a70aab77478663c82a7f517714b329",
+    "_pipeline/semantic-lab/fact-observation-v1/probe-extraction.log": "9da52f1777c2e6992d2083033178861b5fa42f3308246524f631cc67a74296f8",
+    "_pipeline/semantic-lab/fact-observation-v1/probe-observations.manifest.json": "6ff90d87c2f621f481843b080f963e4de8e01ef59b0e1a036d666f8bcd30758a",
+    "_pipeline/semantic-lab/fact-observation-v1/observation-validator-checks.json": "7363a285978cdaea2d0862d9d1f66a071a64fd9ed98bf4f20e1e3a6874a82ace",
+    "_pipeline/semantic-lab/fact-observation-v1/probe-observations.supervisor.json": "07cdca887d399e07b4a836e7ef6b9c76074fcdd0bf985c680f8ac2027ab106c5",
+    "_pipeline/semantic-lab/fact-observation-v1/protocol.json": "b2c2103e0fc5587d2abb759299607d6f7c8891ad226c006a3904b6609b292369",
+    "_pipeline/semantic-lab/fact-observation-v1/probe-inputs.json": "e00c657b7f1d9732fdbc804d4a933db3de373deca70c2dec841a559bfc68a37b",
+    "_pipeline/semantic-lab/fact-observation-v1/probe-observations.jsonl": "72a831eceb2b66da8a326b28bcd13bc6ec74baf976c68984b515e1499dd32e03",
+    "_pipeline/semantic-lab/fact-observation-v1/validation-inputs.json": "12244dddcff5694cbf9ceecde49355b2ca4982c6cd4d890122018e81cb5459fa",
+    "_pipeline/semantic-lab/fact-observation-v1/conclusion.json": "f23847130defd20c073c0f445f335d426b38819d3965a366c7dc37ba479b64ad",
+    "_pipeline/semantic-lab/fact_observation_v1.py": "599cc74e31412ca69dae47bb94abe635f30fc931ab63695435bfe85fba065bc4"
+  },
+  "archive_files_sha256": {
+    "probe-observations.worker-completion.json": "947f886a9ba0494982d0e160c72075c95d2686736173bdf4a68c830a1445bb8a",
+    "probe-observations.completion.json": "58235fc1f5ac8de825badb9c44a5320618a70aab77478663c82a7f517714b329",
+    "probe-extraction.log": "9da52f1777c2e6992d2083033178861b5fa42f3308246524f631cc67a74296f8",
+    "probe-observations.manifest.json": "6ff90d87c2f621f481843b080f963e4de8e01ef59b0e1a036d666f8bcd30758a",
+    "observation-validator-checks.json": "7363a285978cdaea2d0862d9d1f66a071a64fd9ed98bf4f20e1e3a6874a82ace",
+    "probe-observations.supervisor.json": "07cdca887d399e07b4a836e7ef6b9c76074fcdd0bf985c680f8ac2027ab106c5",
+    "protocol.json": "b2c2103e0fc5587d2abb759299607d6f7c8891ad226c006a3904b6609b292369",
+    "probe-inputs.json": "e00c657b7f1d9732fdbc804d4a933db3de373deca70c2dec841a559bfc68a37b",
+    "probe-observations.jsonl": "72a831eceb2b66da8a326b28bcd13bc6ec74baf976c68984b515e1499dd32e03",
+    "validation-inputs.json": "12244dddcff5694cbf9ceecde49355b2ca4982c6cd4d890122018e81cb5459fa",
+    "conclusion.json": "f23847130defd20c073c0f445f335d426b38819d3965a366c7dc37ba479b64ad",
+    "fact_observation_v1.py": "599cc74e31412ca69dae47bb94abe635f30fc931ab63695435bfe85fba065bc4"
+  }
+}

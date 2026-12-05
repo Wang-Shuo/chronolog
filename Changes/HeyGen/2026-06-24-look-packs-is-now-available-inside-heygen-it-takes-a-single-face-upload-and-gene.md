@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 9f51a48d7f9653256e2a7f3b0ec847f8db6fd63aaf948785475d9dea35e0dd8f
+machine_hash: 1e109e5514a8b74037fb0f8150583d996ca6b6f9d5fca8675ffac174f271240f
 product: heygen
 product_name: HeyGen
 record:
@@ -77,6 +77,8 @@ type: change
 # Look Packs is now available inside HeyGen
 
 **HeyGen** · 2026-06-24 · [[Themes/video-generation|Video Generation]] · Launch · [Official source](https://heygen.noticeable.news/publications/introducing-look-packs) · from [[Releases/HeyGen/heygen-2026-06-24-https-heygen-noticeable-news-publications-introducing-look-packs-0a62ec65|Introducing Look Packs]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -107,7 +109,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-10-21 · Descript · [[Changes/Descript/2020-10-21-descript-now-supports-additional-video-editing-features-to-help-you-create-profe|Descript now supports additional video editing features to help you create…]]
+- Earliest classified record in the tracked set (unreviewed): 2020-10-21 · Descript · [[Changes/Descript/2020-10-21-descript-now-supports-additional-video-editing-features-to-help-you-create-profe|Descript now supports additional video editing features to help you create…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: da71d73e1facdc754537d5f2aa9b668dec90bfd282004505f0dbaadfe287d9f0
+machine_hash: 33e3e309a270d74e211d6fd3cd6f8eca5213d59ebad61a75d31162835103ce8e
 product: cline
 product_name: Cline
 record:
@@ -59,6 +59,8 @@ type: change
 # Add Gemini 2.5 Pro Preview 03-25 to Google Provider
 
 **Cline** · 2025-04-04 · [[Themes/model-support|Model Support]] · [Official source](https://github.com/cline/cline/releases/tag/v3.9.1) · from [[Releases/Cline/cline-2025-04-04-v3-9-1-github-210439777-cd986695|v3.9.1]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -81,7 +83,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

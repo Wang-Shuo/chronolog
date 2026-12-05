@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 089e809467de0ebea9cd1f8e4794209b13e595a68d12df2dd749fe7c7afa739a
+machine_hash: 1e0b9a1d83589e065f1b709e5ba9f55046282357768733706ad613bc563d6727
 product: cline
 product_name: Cline
 record:
@@ -63,6 +63,8 @@ type: change
 # 4 Editor Experience changes in v3.24.0
 
 **Cline** · 2025-08-13 · [[Themes/editor-experience|Editor Experience]] · Digest · [Official source](https://github.com/cline/cline/releases/tag/v3.24.0) · from [[Releases/Cline/cline-2025-08-13-v3-24-0-github-239802341-38ee512f|v3.24.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -100,7 +102,7 @@ Source: https://github.com/cline/cline/releases/tag/v3.24.0
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

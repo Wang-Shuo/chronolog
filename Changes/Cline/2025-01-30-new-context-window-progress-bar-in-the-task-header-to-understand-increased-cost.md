@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: e0d7c1a48d2288209585fce5791e7ad099864a29fb54c9ca9230e50bd1b41352
+machine_hash: 2850974c13ae5558cda84e47e6fc33f6dfe020b7f581ae9398356bcf198aca54
 product: cline
 product_name: Cline
 record:
@@ -65,6 +65,8 @@ type: change
 # New Context Window progress bar in the task header to understand increased…
 
 **Cline** · 2025-01-30 · [[Themes/context-window|Context Window]] · [Official source](https://github.com/cline/cline/releases/tag/v3.2.6) · from [[Releases/Cline/cline-2025-01-30-v3-2-6-github-197481129-124c52a1|v3.2.6]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -90,7 +92,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

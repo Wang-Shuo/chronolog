@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 6e62d3a86ee00aea646b094abf838d7e1bb8135de81965a3e8c3da4131093d4e
+machine_hash: e62960877846cc3a6a824b07caaead9078eb500cc0a1c4417616418ea28ce907
 product: raycast
 product_name: Raycast
 record:
@@ -66,6 +66,8 @@ type: change
 # Raycast introduces Raycast Pro , a paid plan that unlocks a new level of productivity
 
 **Raycast** · 2023-05-10 · [[Themes/pricing-model|Pricing Model]] · Launch · [Official source](https://www.raycast.com/changelog/macos-v1/1-51-0) · from [[Releases/Raycast/raycast-2023-05-10-macos-v1-1-51-0-e2202db7|Raycast macos-v1 1.51.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -92,7 +94,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 7c90db868558dcd1d0928e3d2c542f363293b2fb1de6247442e68f385ba867e9
+machine_hash: 1506870a7b9809dda6db7eb7aa30b7505281562e109d1b69b7cce2737614eb49
 product: gamma
 product_name: Gamma
 record:
@@ -66,6 +66,8 @@ type: change
 # AI image style keywords are now editable in the theme editor
 
 **Gamma** · 2024-06-18 · [[Themes/editor-experience|Editor Experience]] · [Official source](https://ideas.gamma.app/changelog/ai-image-style-keywords-are-now-editable-in-the-theme-editor) · from [[Releases/Gamma/gamma-2024-06-18-66720f722c8a242124c0f679-dd41437c|AI image style keywords are now editable in the theme editor]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -88,7 +90,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

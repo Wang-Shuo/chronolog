@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: pricing
-machine_hash: 55261ed6e0fb25ce31c14f1121cb4408e9e0411f285e3a142ba3400b1c7bddd1
+machine_hash: 8d69d18f16cc0bf7ef315f67d9ba9af3f8b819743ae32aec14d1f24545370618
 product: aider
 product_name: Aider
 record:
@@ -61,6 +61,8 @@ type: change
 # Warn at startup if `--stream` and `--cache-prompts` are used together, as cost…
 
 **Aider** · 2025-03-31 · [[Themes/pricing-model|Pricing Model]] · Pricing · [Official source](https://github.com/Aider-AI/aider/releases/tag/v0.80.0) · from [[Releases/Aider/aider-2025-03-31-v0-80-0-github-209238246-56764716|Aider v0.80.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -89,7 +91,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

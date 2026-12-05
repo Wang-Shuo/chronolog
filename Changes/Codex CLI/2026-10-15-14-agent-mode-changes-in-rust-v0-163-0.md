@@ -1,30 +1,20 @@
 ---
 card_id: codex-cli-2026-10-15-dcb0b0
 date: '2026-10-15'
-description: 'Codex CLI · 2026-10-15 · Agent Mode: 14 changes in 0.163.0 — #51652
+description: 'Codex CLI · 2026-10-15 · Other changes: 14 changes in 0.163.0 — #51652
   Record telemetry for AGENTS.md changes made by apply_patch @jif-oai'
-diffusion:
-  first_in_tracked: '[[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents,
-    new docs]]'
-  inference: No adoption, equivalence, or causation claim.
-  lag_days: 1197
-  relation: same-theme-chronology
-  role: later-observed
-  scope: tracked-products-only
-  theme: agent-mode
-  tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 786809d2e67d30a211e2a0a831c6a1d4e56dad8ffb43a36b3bfe04587435e9a3
+machine_hash: 1fb9b6ff8a9fd0532251a391150f220425b986eaa5ee685cfe3983d8d9ebf6a3
 product: codex-cli
 product_name: Codex CLI
 record:
   card_id: codex-cli-2026-10-15-dcb0b0
   comparison: ''
   date: '2026-10-15'
-  description: 'Codex CLI — 0.163.0: 14 Agent Mode changes'
+  description: 'Codex CLI — 0.163.0: 14 other changes'
   evidence:
   - quote: '#51652 Record telemetry for AGENTS.md changes made by apply_patch @jif-oai'
     source_release: https://github.com/openai/codex/releases/tag/rust-v0.163.0
@@ -66,27 +56,22 @@ record:
   slug: 14-agent-mode-changes-in-rust-v0-163-0
   source_release: codex-cli-2026-10-15-rust-v0-163-0-github-414286110-97016fe6
   source_type: github_releases
-  theme: agent-mode
-  title: 14 Agent Mode changes in rust-v0.163.0
+  theme: uncategorized
+  theme_resolution: semantic-boundary-review-v1
+  theme_review_reason: semantic boundary requires source-context review
+  title: 14 other changes in rust-v0.163.0
   type: change
-related_changes:
-- '[[Changes/Ollama/2026-10-14-a-compact-sibling-nemotron-3-5-bolt-https-ollama-com-library-nemotron-3-5-bolt-d|A
-  compact sibling, Nemotron 3.5…]]'
-- '[[Changes/Qoder/2026-10-14-interactive-visualizations-agent-responses-in-local-tasks-can-now-display-intera|Interactive
-  visualizations: Agent responses in local tasks can now display…]]'
-- '[[Changes/Qoder/2026-10-14-agent-teams-now-available-in-the-personal-edition-create-your-own-agent-team-wit|Agent
-  Teams: Now available in the personal edition]]'
 source_release: '[[Releases/Codex CLI/codex-cli-2026-10-15-rust-v0-163-0-github-414286110-97016fe6|codex-cli-2026-10-15-rust-v0-163-0-github-414286110-97016fe6]]'
 source_type: github_releases
-theme: agent-mode
-title: 14 Agent Mode changes in rust-v0.163.0
+theme: uncategorized
+title: 14 other changes in rust-v0.163.0
 type: change
 ---
 
 <!-- chronolog:begin region="header" -->
-# 14 Agent Mode changes in rust-v0.163.0
+# 14 other changes in rust-v0.163.0
 
-**Codex CLI** · 2026-10-15 · [[Themes/agent-mode|Agent Mode]] · Digest · [Official source](https://github.com/openai/codex/releases/tag/rust-v0.163.0) · from [[Releases/Codex CLI/codex-cli-2026-10-15-rust-v0-163-0-github-414286110-97016fe6|0.163.0]]
+**Codex CLI** · 2026-10-15 · Other changes · Digest · [Official source](https://github.com/openai/codex/releases/tag/rust-v0.163.0) · from [[Releases/Codex CLI/codex-cli-2026-10-15-rust-v0-163-0-github-414286110-97016fe6|0.163.0]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -142,16 +127,11 @@ Source: https://github.com/openai/codex/releases/tag/rust-v0.163.0
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Agent Mode
 
-- Earlier: 2026-10-14 · Qoder · [[Changes/Qoder/2026-10-14-agent-teams-now-available-in-the-personal-edition-create-your-own-agent-team-wit|Agent Teams: Now available in the personal edition]]
-- Later: 2026-10-15 · Google Antigravity · [[Changes/Google Antigravity/2026-10-15-you-can-now-type-compact-to-summarize-a-long-conversation-so-far-and-free-up-roo|Type /compact to summarize a long conversation so far and free up room for the agent…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
-## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: f6b3ed71cc63aba3c81d5fae3d270decf58f3b98b066acfad302131c789322b1
+machine_hash: bad7999e75bc098d3fccb3003428c89d150a3e533dfc96105b9c31ee1442b014
 product: ollama
 product_name: Ollama
 record:
@@ -49,9 +49,9 @@ record:
   title: 3 Context Window changes in v0.1.8
   type: change
 related_changes:
+- '[[Changes/Cursor/2023-08-30-for-with-codebase-chats-you-can-now-see-the-codebase-context-that-cursor-shows-g|For
+  "with codebase" chats, you can now see the codebase context that Cursor shows GPT-4]]'
 - '[[Changes/Cursor/2023-09-08-long-files-in-chat|Long files in chat]]'
-- '[[Changes/Cursor/2023-09-10-ask-a-question-about-an-edit-that-the-model-with-option-enter-or-bring-in-contex|Quick
-  question and @chat in cmd+k]]'
 - '[[Changes/Dify/2023-09-28-feat-support-binding-context-var-by-garfielddai-in-https-github-com-langgenius-d|feat:
   support binding context var]]'
 source_release: '[[Releases/Ollama/ollama-2023-11-04-v0-1-8-github-127767805-9874ffa1|ollama-2023-11-04-v0-1-8-github-127767805-9874ffa1]]'
@@ -65,6 +65,8 @@ type: change
 # 3 Context Window changes in v0.1.8
 
 **Ollama** · 2023-11-04 · [[Themes/context-window|Context Window]] · Digest · [Official source](https://github.com/ollama/ollama/releases/tag/v0.1.8) · from [[Releases/Ollama/ollama-2023-11-04-v0-1-8-github-127767805-9874ffa1|v0.1.8]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -96,7 +98,7 @@ Source: https://github.com/ollama/ollama/releases/tag/v0.1.8
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

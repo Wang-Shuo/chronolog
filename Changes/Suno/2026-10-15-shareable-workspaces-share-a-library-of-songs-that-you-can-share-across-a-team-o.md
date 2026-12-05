@@ -5,10 +5,10 @@ description: 'Suno · 2026-10-15 · Music Generation: Shareable Workspaces Share
   of songs that you can share across a team. Only the people you invite can access
   a…'
 diffusion:
-  first_in_tracked: '[[Changes/Descript/2019-12-18-makes-it-easier-to-work-with-music-at-the-top-of-a-composition|Drag
-    pinned tracks into negative time -]]'
+  first_in_tracked: '[[Changes/Descript/2022-06-02-replace-script-track|Replace script
+    track]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 2493
+  lag_days: 1596
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: c68d88ba48ba429a6ca8237aa7642191b1f1694b7d0834bb1b1c30b8bc011a47
+machine_hash: 814d181e48676ecbc02a78b111bde0554627df331fef76bc4ed997c1b9e8714d
 product: suno
 product_name: Suno
 record:
@@ -48,12 +48,12 @@ record:
     team
   type: change
 related_changes:
+- '[[Changes/Descript/2026-09-17-we-got-a-bit-behind-in-posting-on-the-changelog-this-summer-well-one-of-us-did-b|We
+  got a bit behind in posting on the changelog this summer (well, one of us did)]]'
 - '[[Changes/Suno/2026-09-17-we-ve-made-improvements-to-studio-s-midi-performance-and-now-working-with-midi-i|Suno
   Studio: Improved MIDI and more]]'
 - '[[Changes/OpenClaw/2026-09-19-video-generation-preserves-repeated-reference-positions-so-the-same-image-can-se|Video
   generation preserves repeated reference positions, so the same image can serve…]]'
-- '[[Changes/OpenClaw/2026-09-23-background-image-video-and-music-generation-can-complete-independently-of-the-re|Background
-  image, video, and music generation can complete independently…]]'
 source_release: '[[Releases/Suno/suno-2026-10-15-e-collaboration-on-suno-74fcaa8f|suno-2026-10-15-e-collaboration-on-suno-74fcaa8f]]'
 source_type: suno_changelog
 theme: music-generation
@@ -65,6 +65,8 @@ type: change
 # Shareable Workspaces Share a library of songs that you can share across a team
 
 **Suno** · 2026-10-15 · [[Themes/music-generation|Music Generation]] · [Official source](https://suno.com/release-notes/collaboration-on-suno) · from [[Releases/Suno/suno-2026-10-15-e-collaboration-on-suno-74fcaa8f|Collaboration on Suno]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -82,14 +84,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Music Generation
 
-- Earlier: 2026-09-23 · OpenClaw · [[Changes/OpenClaw/2026-09-23-background-image-video-and-music-generation-can-complete-independently-of-the-re|Background image, video, and music generation can complete independently…]]
-- Later: 2026-10-21 · Synthesia · [[Changes/Synthesia/2026-10-21-preview-three-creative-directions-in-syren-before-generating-a-video-so-you-can|Choose a creative direction with Moodboards]]
+- Earlier: 2026-09-19 · OpenClaw · [[Changes/OpenClaw/2026-09-19-video-generation-preserves-repeated-reference-positions-so-the-same-image-can-se|Video generation preserves repeated reference positions, so the same image can serve…]]
+- Later: 2026-10-23 · Suno · [[Changes/Suno/2026-10-23-iphone-duo-support-new-phone-same-suno-the-app-is-now-built-to-fit-the-iphone-du|Updates for Suno on iOS]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-12-18 · Descript · [[Changes/Descript/2019-12-18-makes-it-easier-to-work-with-music-at-the-top-of-a-composition|Drag pinned tracks into negative time -]]
+- Earliest classified record in the tracked set (unreviewed): 2022-06-02 · Descript · [[Changes/Descript/2022-06-02-replace-script-track|Replace script track]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 06d5d025db970c65407c50972708e8b35528076a486407343540db2db47c4618
+machine_hash: e28ab80ac5b1380362914659717bdb0dfcace10b626a8413fe96f1e9a0dfff63
 product: cursor
 product_name: Cursor
 record:
@@ -69,6 +69,8 @@ type: change
 # The average review time for Bugbot is now ~90 seconds, down from ~5 minutes
 
 **Cursor** · 2026-06-10 · [[Themes/reliability-performance|Reliability and Performance]] · [Official source](https://cursor.com/changelog/bugbot-updates-june-2026) · from [[Releases/Cursor/cursor-2026-06-10-bugbot-is-now-over-3x-faster-22-cheaper-and-finds-10-more-bugs-h-c1721c78|Bugbot is now over 3x faster, 22% cheaper, and finds 10% more bugs]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -95,7 +97,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 8afed024c2229186227b1e64afc495dd104d6ef501ec1a53a4266d83b38d1951
+machine_hash: 36048699f3771c5fcded0f3549b5b6470f888f97d4b70d59fa4c87730996820b
 product: raycast
 product_name: Raycast
 record:
@@ -60,6 +60,8 @@ type: change
 # Quick AI: When changing the AI model, models are grouped by brand
 
 **Raycast** · 2025-09-03 · [[Themes/model-support|Model Support]] · [Official source](https://www.raycast.com/changelog/windows/0-30) · from [[Releases/Raycast/raycast-2025-09-03-windows-0-30-4897c3f3|Raycast windows 0.30]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,7 +88,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

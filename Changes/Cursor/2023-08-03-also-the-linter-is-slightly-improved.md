@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 9c0af39bae17abdf0ca45297bb4173147202cbd3e8c700af2e58543683e9dfa3
+machine_hash: b82187cb767407e887f0484a41222ed4724b1d5f388eb6f4a50ce3a7d3bcb007
 product: cursor
 product_name: Cursor
 record:
@@ -55,6 +55,8 @@ type: change
 # In-editor chat is back!
 
 **Cursor** · 2023-08-03 · [[Themes/developer-workflow|Developer Workflow]] · [Official source](https://cursor.com/changelog/0-6-3-nightly-0-6-4-nightly) · from [[Releases/Cursor/cursor-2023-08-03-0-6-3-nightly-0-6-4-nightly-https-cursor-com-changelog-0-6-3-nig-364dcb5e|In-editor chat is back!]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -77,7 +79,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
+- Earliest classified record in the tracked set (unreviewed): 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

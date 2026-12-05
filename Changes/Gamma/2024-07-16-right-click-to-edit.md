@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: f9bdba1ef599a5bc39040b3d7bfec9186e4facc814777cf0a2dfa8af0b9c765a
+machine_hash: 6943d9c50d0097dec316003d80084b2be66a94316ef482636b765226855729c4
 product: gamma
 product_name: Gamma
 record:
@@ -58,6 +58,8 @@ type: change
 # Right-click to edit
 
 **Gamma** · 2024-07-16 · [[Themes/editor-experience|Editor Experience]] · Launch · [Official source](https://ideas.gamma.app/changelog/spotlight-and-edit-in-present-mode) · from [[Releases/Gamma/gamma-2024-07-16-6695b52506341d26ee59eab7-321dfb31|Spotlight and edit in present mode]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -82,7 +84,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

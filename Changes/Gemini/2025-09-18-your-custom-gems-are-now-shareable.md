@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 5c350bf7516a1d0f907b1346c35b0611df9221cee2a9f29ae980ed6707ec3e8e
+machine_hash: 054254d5bd20b80648dff12cac33259d8d5eed3ebc778b4c8b751bbea91634b4
 product: gemini
 product_name: Gemini
 record:
@@ -90,6 +90,8 @@ type: change
 # Your Custom Gems are Now Shareable
 
 **Gemini** · 2025-09-18 · [[Themes/context-window|Context Window]] · Launch · [Official source](https://gemini.google/us/release-notes/?hl=en) · from [[Releases/Gemini/gemini-2025-09-18-2025-09-18-0b265ee7|Gemini updates — 2025-09-18]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -114,7 +116,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

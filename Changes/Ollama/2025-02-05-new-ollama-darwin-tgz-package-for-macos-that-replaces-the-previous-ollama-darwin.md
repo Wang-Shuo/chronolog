@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 0b66776bc8000c68310cbee069044655299d2c0b2ac8f8caebdb2ccdc4be6623
+machine_hash: f06127867fa2bfae9e49dde3fadae920c58112860cb81641fe88a7b458336e86
 product: ollama
 product_name: Ollama
 record:
@@ -61,6 +61,8 @@ type: change
 # New `ollama-darwin.tgz` package for macOS that replaces the previous `ollama-darwin`…
 
 **Ollama** · 2025-02-05 · [[Themes/mobile-desktop|Mobile and Desktop]] · [Official source](https://github.com/ollama/ollama/releases/tag/v0.5.8) · from [[Releases/Ollama/ollama-2025-02-05-v0-5-8-github-198400593-916a9e77|v0.5.8]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -85,7 +87,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

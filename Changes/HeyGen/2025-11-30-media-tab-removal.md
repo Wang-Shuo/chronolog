@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: cb39d7d91945d93fa78ef557c66ac3309397692dad3dc25c13a39163492ac2ca
+machine_hash: 3e5d8647b8806dd3f385b6a3eb12ea875630b47b4e11524b121ba08514c870bd
 product: heygen
 product_name: HeyGen
 record:
@@ -58,6 +58,8 @@ type: change
 # Media Tab removal
 
 **HeyGen** · 2025-11-30 · [[Themes/editor-experience|Editor Experience]] · Launch · [Official source](https://heygen.noticeable.news/publications/whats-leaving) · from [[Releases/HeyGen/heygen-2025-11-30-https-heygen-noticeable-news-publications-whats-leaving-7f5aa837|What's leaving]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -82,7 +84,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

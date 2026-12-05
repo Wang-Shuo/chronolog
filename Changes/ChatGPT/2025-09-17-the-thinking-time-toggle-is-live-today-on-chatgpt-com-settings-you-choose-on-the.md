@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 19558e2d408cb2f8d1c3cb49ad1760589997d009f8b275ddb4ea64ad082ccec5
+machine_hash: 33a75a1048b814de819eabe5a5bc1342a3f1fba0f497d6743f475f1ddddb6e5e
 product: chatgpt
 product_name: ChatGPT
 record:
@@ -57,9 +57,10 @@ record:
   title: The thinking-time toggle is live today on chatgpt.com
   type: change
 related_changes:
+- '[[Changes/Raycast/2025-09-12-you-can-now-use-raycast-with-new-liquid-glass-design-on-ios-26|Use
+  Raycast with new Liquid Glass design on iOS 26]]'
 - '[[Changes/Raycast/2025-09-12-misc-updated-design-and-support-for-ios-26|Misc: Updated
   design and support for iOS 26]]'
-- '[[Changes/Raycast/2025-09-15-macos-tahoe-ready|macOS Tahoe Ready]]'
 - '[[Changes/Superwhisper/2025-09-15-tahoe-icon-claude-improvements|Tahoe Icon & Claude
   Improvements]]'
 source_release: '[[Releases/ChatGPT/chatgpt-2025-09-17-toggle-thinking-time-in-the-message-composer-66cafc9c|chatgpt-2025-09-17-toggle-thinking-time-in-the-message-composer-66cafc9c]]'
@@ -73,6 +74,8 @@ type: change
 # The thinking-time toggle is live today on chatgpt.com
 
 **ChatGPT** · 2025-09-17 · [[Themes/mobile-desktop|Mobile and Desktop]] · [Official source](https://help.openai.com/en/articles/6825453-chatgpt-release-notes#toggle-thinking-time-in-the-message-composer) · from [[Releases/ChatGPT/chatgpt-2025-09-17-toggle-thinking-time-in-the-message-composer-66cafc9c|Toggle thinking time in the message composer]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -99,7 +102,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

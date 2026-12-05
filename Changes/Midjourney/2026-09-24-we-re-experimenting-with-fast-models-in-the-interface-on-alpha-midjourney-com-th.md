@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: af7bd96a17c19e6e8bf316f12670880b53197e0c8d5dfac5da13e76c37b35194
+machine_hash: 3c790f191306d67a24941b1118441bc87ac9645d00d44190f287a8fd8dd1dc79
 product: midjourney
 product_name: Midjourney
 record:
@@ -84,6 +84,8 @@ type: change
 # We're experimenting with fast models in the interface on alpha.midjourney.com
 
 **Midjourney** · 2026-09-24 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://updates.midjourney.com/edit-updates-thumbnail-previews-and-more/) · from [[Releases/Midjourney/midjourney-2026-09-24-https-updates-midjourney-com-edit-updates-thumbnail-previews-and-1be82b98|Edit updates, thumbnail previews, and more]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -114,7 +116,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

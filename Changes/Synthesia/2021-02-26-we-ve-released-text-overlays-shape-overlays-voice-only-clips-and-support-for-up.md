@@ -1,23 +1,23 @@
 ---
 card_id: synthesia-2021-02-26-3d22cd
 date: '2021-02-26'
-description: 'Synthesia · 2021-02-26 · Voice and Audio: We''ve released text overlays,
+description: 'Synthesia · 2021-02-26 · Video Generation: We''ve released text overlays,
   shape overlays, voice-only clips, and support for up to 50 slides per video.'
 diffusion:
-  first_in_tracked: '[[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support
-    for Inline Notes]]'
+  first_in_tracked: '[[Changes/Descript/2020-10-21-descript-now-supports-additional-video-editing-features-to-help-you-create-profe|Descript
+    now supports additional video editing features to help you create…]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 963
+  lag_days: 128
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
-  theme: voice
+  theme: video-generation
   tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: b09acaa78ec7558e2a8b7421d0d47a014dfb0a0b14dfb1596874305411a31a01
+machine_hash: e2576f0bbac36f9ca5abfb69e35312d9db5d13f43f0464401edfccb698e1cd52
 product: synthesia
 product_name: Synthesia
 record:
@@ -41,19 +41,24 @@ record:
   slug: we-ve-released-text-overlays-shape-overlays-voice-only-clips-and-support-for-up
   source_release: synthesia-2021-02-26-https-www-synthesia-io-updates-add-text-shape-overlays-and-voice-55973c59
   source_type: synthesia_changelog
-  theme: voice
+  theme: video-generation
+  theme_resolution: evidence-bound-semantic-review-v1
+  theme_review:
+    rationale: Overlays, clips and slide capacity extend video creation.
+    reviewed_on: '2026-11-10'
+    reviewer: Codex · archived-evidence semantic review
+    source_sha256: 7bda3e54a58b6b2cc309bb7d6c45768b9bb1be803d7127011db6683594e82141
+    theme: video-generation
   title: Add Text/Shape Overlays and Voice-only Clips!
   type: change
 related_changes:
-- '[[Changes/Descript/2020-11-17-descript-is-rolling-out-the-ability-to-add-free-members-to-your-drive-free-membe|New
-  Role: Free Drive Member]]'
-- '[[Changes/Descript/2020-12-17-descript-now-allows-you-to-add-uncommon-technical-or-commonly-misspelled-words-t|Transcription
-  Glossary]]'
-- '[[Changes/Descript/2021-01-28-descript-now-officially-supports-the-transcription-glossary-when-submitting-live|Transcription
-  Glossary Support for Live Transcription]]'
+- '[[Changes/Descript/2020-10-21-descript-now-supports-additional-video-editing-features-to-help-you-create-profe|Descript
+  now supports additional video editing features to help you create…]]'
+- '[[Changes/Synthesia/2020-12-15-video-generation-just-got-50-faster-also-we-ve-added-some-new-voices-and-improve|Video
+  generation just got 50% faster!]]'
 source_release: '[[Releases/Synthesia/synthesia-2021-02-26-https-www-synthesia-io-updates-add-text-shape-overlays-and-voice-55973c59|synthesia-2021-02-26-https-www-synthesia-io-updates-add-text-shape-overlays-and-voice-55973c59]]'
 source_type: synthesia_changelog
-theme: voice
+theme: video-generation
 title: Add Text/Shape Overlays and Voice-only Clips!
 type: change
 ---
@@ -61,7 +66,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # Add Text/Shape Overlays and Voice-only Clips!
 
-**Synthesia** · 2021-02-26 · [[Themes/voice|Voice and Audio]] · [Official source](https://www.synthesia.io/updates/add-text-shape-overlays-and-voice-only-clips) · from [[Releases/Synthesia/synthesia-2021-02-26-https-www-synthesia-io-updates-add-text-shape-overlays-and-voice-55973c59|Add Text/Shape Overlays and Voice-only Clips!]]
+**Synthesia** · 2021-02-26 · [[Themes/video-generation|Video Generation]] · [Official source](https://www.synthesia.io/updates/add-text-shape-overlays-and-voice-only-clips) · from [[Releases/Synthesia/synthesia-2021-02-26-https-www-synthesia-io-updates-add-text-shape-overlays-and-voice-55973c59|Add Text/Shape Overlays and Voice-only Clips!]]
+
+Theme classification reviewed: 2026-11-10 · Codex · archived-evidence semantic review. This is not a capability launch-date review.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -75,16 +82,16 @@ type: change
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Voice and Audio
+## Nearby in Video Generation
 
-- Earlier: 2021-01-28 · Descript · [[Changes/Descript/2021-01-28-descript-now-officially-supports-the-transcription-glossary-when-submitting-live|Transcription Glossary Support for Live Transcription]]
-- Later: 2021-03-08 · Descript · [[Changes/Descript/2021-03-08-descript-now-allows-you-to-replace-filler-words-in-your-audio-and-video-with-a-g|Replace Filler Word with Gap Clip]]
+- Earlier: 2020-12-15 · Synthesia · [[Changes/Synthesia/2020-12-15-video-generation-just-got-50-faster-also-we-ve-added-some-new-voices-and-improve|Video generation just got 50% faster!]]
+- Later: 2021-04-08 · Descript · [[Changes/Descript/2021-04-08-descript-now-preserves-original-timecode-values-when-importing-video-media-as-we|Original Timecode in Video]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
+- Earliest classified record in the tracked set (unreviewed): 2020-10-21 · Descript · [[Changes/Descript/2020-10-21-descript-now-supports-additional-video-editing-features-to-help-you-create-profe|Descript now supports additional video editing features to help you create…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

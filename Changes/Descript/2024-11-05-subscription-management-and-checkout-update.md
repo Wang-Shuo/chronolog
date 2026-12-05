@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: pricing
-machine_hash: ede3fa39683fb8cbdd1ca353e0591958320a4d04426a745627ef3979766cd90c
+machine_hash: 21296f5e4824320b252f9ccbdab7634a53c4c3640dc0197128130852b03036f7
 product: descript
 product_name: Descript
 record:
@@ -76,6 +76,8 @@ type: change
 # Subscription management and checkout update
 
 **Descript** · 2024-11-05 · [[Themes/pricing-model|Pricing Model]] · Pricing · [Official source](https://feedback.descript.com/changelog/release-version-102) · from [[Releases/Descript/descript-2024-11-05-672a4fac68acbe93f698bb4b-eff3b53e|Release Version 102]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -107,7 +109,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

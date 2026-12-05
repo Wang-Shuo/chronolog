@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: c937bdfbfe00d9fd93ff20fdb4802fdecf9b1547296d288aba24f02673001c35
+machine_hash: 033fd22c14cc43a13fc618dec172557c3dc38382350b4a5bac08ce114a31901e
 product: dify
 product_name: Dify
 record:
@@ -40,8 +40,8 @@ record:
   title: Ci/deploy enterprise
   type: change
 related_changes:
-- '[[Changes/Descript/2025-02-11-exclusive-to-business-and-enterprise-users-improved-custom-ai-speakers|Exclusive
-  to Business and Enterprise users — improved custom AI speakers]]'
+- "[[Changes/Open WebUI/2025-01-22-chat-controls-permissions-admins-can-now-disable-chat-controls-access-for-users|\U0001F512
+  Chat Controls Permissions]]"
 - '[[Changes/Descript/2025-02-11-translated-dubbing-and-captions-support-for-chinese-japanese-and-korean|Translated
   dubbing and captions support for Chinese, Japanese and Korean]]'
 - '[[Changes/ElevenLabs/2025-03-17-elevencreative-studio|ElevenCreative Studio]]'
@@ -56,6 +56,8 @@ type: change
 # Ci/deploy enterprise
 
 **Dify** · 2025-03-18 · [[Themes/enterprise-admin|Enterprise and Administration]] · [Official source](https://github.com/langgenius/dify/releases/tag/1.1.0) · from [[Releases/Dify/dify-2025-03-18-1-1-0-github-206514946-497d593d|v1.1.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,7 +88,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
+- Earliest classified record in the tracked set (unreviewed): 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

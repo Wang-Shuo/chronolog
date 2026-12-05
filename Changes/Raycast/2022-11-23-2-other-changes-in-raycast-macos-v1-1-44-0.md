@@ -8,7 +8,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 59d9cfeca7bb109e2b5310e2be04852987d1b604296aee4dbe2d12728b8c752c
+machine_hash: b6d52cddc0e388c1c66c229dd7c2b984ce109c1a7a3b74a053bbda5389fed24d
 product: raycast
 product_name: Raycast
 record:
@@ -61,8 +61,8 @@ Source: https://www.raycast.com/changelog/macos-v1/1-44-0
 ## Also in this release
 
 - [[Changes/Raycast/2022-11-23-preferences-you-can-now-edit-the-alias-or-hotkey-of-next-previous-display-window|Preferences : You can now edit the alias or hotkey of “Next/Previous Display” window…]] · Interface Experience
-- [[Changes/Raycast/2022-11-23-export-settings-data-you-can-now-edit-and-view-the-export-password-in-the-comman|Export Settings & Data]] · Editor Experience
-- [[Changes/Raycast/2022-11-23-macos-shortcuts-improvements|macOS Shortcuts Improvements]] · Mobile and Desktop
+- [[Changes/Raycast/2022-11-23-export-settings-data-you-can-now-edit-and-view-the-export-password-in-the-comman|Export Settings & Data]] · Interface Experience
+- [[Changes/Raycast/2022-11-23-macos-shortcuts-improvements|macOS Shortcuts Improvements]] · Interface Experience
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->

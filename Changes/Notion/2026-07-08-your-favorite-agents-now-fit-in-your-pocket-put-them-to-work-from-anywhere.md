@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 28963d478b14a8c246321679f969030d4377e2ca164dbb8ae19c57dec3ded9ae
+machine_hash: 674a3e34770133d44cb95dba8e557c26eacbe681fcd44ee4a53955963f5e8f8c
 product: notion
 product_name: Notion
 record:
@@ -67,6 +67,8 @@ type: change
 # Meet the Notion Agents iOS app
 
 **Notion** · 2026-07-08 · [[Themes/agent-mode|Agent Mode]] · Launch · [Official source](https://www.notion.com/releases/2026-07-08) · from [[Releases/Notion/notion-2026-07-08-https-www-notion-com-releases-2026-07-08-e5826786|Meet the Notion Agents iOS app]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -95,7 +97,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

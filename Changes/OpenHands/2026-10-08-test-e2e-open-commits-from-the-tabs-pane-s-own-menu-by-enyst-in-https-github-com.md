@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 0c31e2be1cd942b95ee4b66cedc99d0ff3d45c88a2fd3cf65b69c1c9f83c90d7
+machine_hash: e0bf3272933ca00fc27e311c503c0e4818e5749ff64d1ec2a5cff9b860b7594c
 product: openhands
 product_name: OpenHands
 record:
@@ -41,10 +41,9 @@ record:
   title: 'test(e2e): open Commits from the tabs pane''s own menu'
   type: change
 related_changes:
-- '[[Changes/Google Antigravity/2026-10-08-sidebar-drag-and-drop-ui-extensions-and-localized-conversation-timestamps|Sidebar
-  drag-and-drop, UI Extensions, and localized conversation timestamps]]'
 - '[[Changes/Google Antigravity/2026-10-08-you-can-now-drag-and-drop-conversations-between-sections-in-the-sidebar-to-organ|Drag
   and drop conversations between sections in the sidebar to organize your projects]]'
+- '[[Changes/Midjourney/2026-10-08-polish-bugs|POLISH & BUGS]]'
 - '[[Changes/OpenClaw/2026-10-08-4-interface-experience-changes-in-v2026-9-9|4 Interface
   Experience changes in v2026.9.9]]'
 source_release: '[[Releases/OpenHands/openhands-2026-10-08-v1-26-0-github-407241649-7e646875|openhands-2026-10-08-v1-26-0-github-407241649-7e646875]]'
@@ -58,6 +57,8 @@ type: change
 # test(e2e): open Commits from the tabs pane's own menu
 
 **OpenHands** · 2026-10-08 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://github.com/OpenHands/OpenHands/releases/tag/v1.26.0) · from [[Releases/OpenHands/openhands-2026-10-08-v1-26-0-github-407241649-7e646875|v1.26.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,7 +88,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

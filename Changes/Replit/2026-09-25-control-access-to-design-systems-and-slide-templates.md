@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: e18f67a909e620a5212619e9e3d5a2c5221db88efad8ddc059b6d158c948a0d5
+machine_hash: c658611e66c4e7043b0dec20ca5aabb5101d45a9a5b858627838f6e5e14e331d
 product: replit
 product_name: Replit
 record:
@@ -49,8 +49,8 @@ record:
   title: Control access to design systems and slide templates
   type: change
 related_changes:
-- '[[Changes/Devin/2026-09-25-runtime-validation-evidence-in-scan-reports|Runtime-Validation
-  Evidence in Scan Reports]]'
+- '[[Changes/Devin/2026-09-25-microsoft-teams-approve-network-access-from-the-card|Microsoft
+  Teams: Approve Network Access from the Card]]'
 - '[[Changes/Lovable/2026-09-25-account-settings-have-moved-to-their-own-dialog|Account
   settings have moved to their own dialog]]'
 - '[[Changes/OpenHands/2026-09-25-fix-mcp-keep-oauth-credentials-on-cloud-saves-and-skip-consent-when-tokens-still|fix(mcp):
@@ -66,6 +66,8 @@ type: change
 # Control access to design systems and slide templates
 
 **Replit** · 2026-09-25 · [[Themes/safety-privacy|Safety and Privacy]] · Launch · [Official source](https://docs.replit.com/updates/2026/09/25/changelog) · from [[Releases/Replit/replit-2026-09-25-2026-09-25-5a45f4f9|Replit updates — 2026-09-25]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -80,7 +82,7 @@ type: change
 - [[Changes/Replit/2026-09-25-build-with-new-openai-and-anthropic-models|Build with new OpenAI and Anthropic models]] · Model Support
 - [[Changes/Replit/2026-09-25-build-and-test-airwallex-integrations|Build and test Airwallex integrations]] · Apps and Integrations
 - [[Changes/Replit/2026-09-25-create-replit-apps-through-muse|Create Replit apps through Muse]] · Apps and Integrations
-- [[Changes/Replit/2026-09-25-build-apps-for-meta-devices|Build apps for Meta devices]] · Apps and Integrations
+- [[Changes/Replit/2026-09-25-build-apps-for-meta-devices|Build apps for Meta devices]] · Agent Mode
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
@@ -93,7 +95,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

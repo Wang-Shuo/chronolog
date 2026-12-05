@@ -1,23 +1,13 @@
 ---
 card_id: codex-cli-2026-10-29-ee4345
 date: '2026-10-29'
-description: 'Codex CLI · 2026-10-29 · Pricing Model: #56495 Add paginated channel
+description: 'Codex CLI · 2026-10-29 · Other changes: #56495 Add paginated channel
   subscription queries to the local message board @felixxia-oai'
-diffusion:
-  first_in_tracked: '[[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer
-    Invoices]]'
-  inference: No adoption, equivalence, or causation claim.
-  lag_days: 3032
-  relation: same-theme-chronology
-  role: later-observed
-  scope: tracked-products-only
-  theme: pricing-model
-  tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
-kind: pricing
-machine_hash: 3f96ef4fe4f7791660595a61e1fe3d7d02ea92408c3f4c3f2b6aa855a38a2875
+kind: change
+machine_hash: d8aa1b606adfe4fc2b9449c1bca2e19baa96da5cd68f75275fda353dc7918c45
 product: codex-cli
 product_name: Codex CLI
 record:
@@ -32,26 +22,27 @@ record:
     source_release: https://github.com/openai/codex/releases/tag/rust-v0.166.0
   extractor_version: fallback-v5
   impact: incremental
-  kind: pricing
+  kind: change
   product: codex-cli
   product_name: Codex CLI
   slug: 56495-add-paginated-channel-subscription-queries-to-the-local-message-board-feli
   source_release: codex-cli-2026-10-29-rust-v0-166-0-github-428320524-44f8c24a
   source_type: github_releases
-  theme: pricing-model
+  theme: uncategorized
+  theme_resolution: semantic-boundary-review-v1
+  theme_review:
+    rationale: Message-channel subscription queries are not a paid plan.
+    reviewed_on: '2026-11-10'
+    reviewer: Codex · archived-evidence semantic review
+    source_sha256: 831c27b0999eca1f52eb47858d3e2e80dc80034b7023eb214fb174b1ca5f08b1
+    theme: uncategorized
+  theme_review_reason: semantic boundary requires source-context review
   title: '#56495 Add paginated channel subscription queries to the local message board
     @felixxia-oai'
   type: change
-related_changes:
-- '[[Changes/OpenCode/2026-10-27-core-preserve-literal-0-and-arguments-text-in-custom-command-input|Core
-  Preserve literal $0 and $ARGUMENTS text in custom command input]]'
-- '[[Changes/ChatGPT/2026-10-28-eligible-chatgpt-pro-and-business-subscribers-can-activate-promotional-api-credi|API
-  credits for eligible ChatGPT Pro and Business plans]]'
-- '[[Changes/Lovable/2026-10-28-get-an-email-before-your-credits-run-out|Get an email
-  before your credits run out]]'
 source_release: '[[Releases/Codex CLI/codex-cli-2026-10-29-rust-v0-166-0-github-428320524-44f8c24a|codex-cli-2026-10-29-rust-v0-166-0-github-428320524-44f8c24a]]'
 source_type: github_releases
-theme: pricing-model
+theme: uncategorized
 title: ♯56495 Add paginated channel subscription queries to the local message board
   @felixxia-oai
 type: change
@@ -60,7 +51,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # #56495 Add paginated channel subscription queries to the local message board @felixxia-oai
 
-**Codex CLI** · 2026-10-29 · [[Themes/pricing-model|Pricing Model]] · Pricing · [Official source](https://github.com/openai/codex/releases/tag/rust-v0.166.0) · from [[Releases/Codex CLI/codex-cli-2026-10-29-rust-v0-166-0-github-428320524-44f8c24a|0.166.0]]
+**Codex CLI** · 2026-10-29 · Other changes · [Official source](https://github.com/openai/codex/releases/tag/rust-v0.166.0) · from [[Releases/Codex CLI/codex-cli-2026-10-29-rust-v0-166-0-github-428320524-44f8c24a|0.166.0]]
+
+Theme classification reviewed: 2026-11-10 · Codex · archived-evidence semantic review. This is not a capability launch-date review.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -91,16 +84,11 @@ type: change
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Pricing Model
 
-- Earlier: 2026-10-28 · Lovable · [[Changes/Lovable/2026-10-28-get-an-email-before-your-credits-run-out|Get an email before your credits run out]]
-- Later: 2026-11-02 · ElevenLabs · [[Changes/ElevenLabs/2026-11-02-3-pricing-model-changes-in-elevenlabs-updates-2026-11-02|3 Pricing Model changes in ElevenLabs updates — 2026-11-02]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
-## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 028944f3455e05d7a0381dd18e07ca9a84a863c6e3640f33a25615116e8c92e3
+machine_hash: 4d129edc82c73b630c4b93897c5905e5a46955fcec6ca7d7458ea4d705c28019
 product: ollama
 product_name: Ollama
 record:
@@ -66,6 +66,8 @@ type: change
 # 3 Model Support changes in v0.18.0
 
 **Ollama** · 2026-03-14 · [[Themes/model-support|Model Support]] · Digest · [Official source](https://github.com/ollama/ollama/releases/tag/v0.18.0) · from [[Releases/Ollama/ollama-2026-03-14-v0-18-0-github-296861801-d01e9dff|v0.18.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -85,7 +87,6 @@ Source: https://github.com/ollama/ollama/releases/tag/v0.18.0
 
 - [[Changes/Ollama/2026-03-14-ollama-will-now-ensure-context-compaction-occurs-at-the-correct-context-length-f|Ollama will now ensure context compaction occurs at the correct context length…]] · Context Window
 - [[Changes/Ollama/2026-03-14-ollama-can-now-be-selected-as-an-authentication-and-model-provider-during-opencl|Ollama can now be selected as an authentication and model provider during OpenClaw…]] · Account and Access
-- [[Changes/Ollama/2026-03-14-or-using-openclaw-s-onboarding|Or using OpenClaw’s onboarding]] · Interface Experience
 - [[Changes/Ollama/2026-03-14-4-reliability-and-performance-changes-in-v0-18-0|4 Reliability and Performance changes in v0.18.0]] · Reliability and Performance
 - [[Changes/Ollama/2026-03-14-7-other-changes-in-v0-18-0|7 other changes in v0.18.0]] · Other changes
 <!-- chronolog:end -->
@@ -100,7 +101,7 @@ Source: https://github.com/ollama/ollama/releases/tag/v0.18.0
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

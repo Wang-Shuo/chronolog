@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 49cffa3b7a67033e8c7ec60542443243fd181f820ce525561e74e21e507d9b9b
+machine_hash: 91e1563201ac466d054c665d86ac2b7a225d71b9ecee4943465325c4df67a184
 product: elevenlabs
 product_name: ElevenLabs
 record:
@@ -56,8 +56,8 @@ record:
   title: JavaScript SDK
   type: change
 related_changes:
+- '[[Changes/Cursor/2026-06-22-plugin-canvases|Plugin canvases]]'
 - '[[Changes/ElevenLabs/2026-06-22-python-sdk|Python SDK]]'
-- '[[Changes/ElevenLabs/2026-06-22-sdk-releases|SDK Releases]]'
 - '[[Changes/ElevenLabs/2026-06-22-mcp-server|MCP Server]]'
 source_release: '[[Releases/ElevenLabs/elevenlabs-2026-06-22-2026-06-22-645b32b5|elevenlabs-2026-06-22-2026-06-22-645b32b5]]'
 source_type: elevenlabs_changelog
@@ -70,6 +70,8 @@ type: change
 # JavaScript SDK
 
 **ElevenLabs** · 2026-06-22 · [[Themes/apps-integrations|Apps and Integrations]] · Launch · [Official source](https://elevenlabs.io/docs/changelog/2026/6/22) · from [[Releases/ElevenLabs/elevenlabs-2026-06-22-2026-06-22-645b32b5|ElevenLabs updates — 2026-06-22]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,7 +89,6 @@ type: change
 - [[Changes/ElevenLabs/2026-06-22-elevenagents|ElevenAgents]] · Agent Mode
 - [[Changes/ElevenLabs/2026-06-22-workspaces|Workspaces]] · Model Support
 - [[Changes/ElevenLabs/2026-06-22-music|Music]] · Model Support
-- [[Changes/ElevenLabs/2026-06-22-sdk-releases|SDK Releases]] · Apps and Integrations
 - [[Changes/ElevenLabs/2026-06-22-mcp-server|MCP Server]] · Apps and Integrations
 - [[Changes/ElevenLabs/2026-06-22-dubbing|Dubbing]] · Model Support
 - [[Changes/ElevenLabs/2026-06-22-elevenagents-c51c4d|ElevenAgents]] · Agent Mode
@@ -104,7 +105,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

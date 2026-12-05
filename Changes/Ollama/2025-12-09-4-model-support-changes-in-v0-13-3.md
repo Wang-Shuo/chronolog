@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: a97ffc45a5ada6dd5072f72652ccfbf3e9421cabb430ea9dc28341868738af26
+machine_hash: 92bfa30ff8a2c6aab58b646289068458779b75eb874face8014fc06559a14f83
 product: ollama
 product_name: Ollama
 record:
@@ -52,10 +52,10 @@ record:
   title: 4 Model Support changes in v0.13.3
   type: change
 related_changes:
+- '[[Changes/AnythingLLM/2025-12-09-6-model-support-changes-in-v1-9-1|6 Model Support
+  changes in v1.9.1]]'
 - '[[Changes/Codex CLI/2025-12-09-8-model-support-changes-in-rust-v0-66-0|8 Model
   Support changes in rust-v0.66.0]]'
-- '[[Changes/Gemini CLI/2025-12-09-7-model-support-changes-in-v0-20-0|7 Model Support
-  changes in v0.20.0]]'
 - '[[Changes/LM Studio/2025-12-09-support-for-essentialai-s-rnj-1-model|Support for
   EssentialAI''s rnj-1 model]]'
 source_release: '[[Releases/Ollama/ollama-2025-12-09-v0-13-3-github-268545199-3fa98a85|ollama-2025-12-09-v0-13-3-github-268545199-3fa98a85]]'
@@ -69,6 +69,8 @@ type: change
 # 4 Model Support changes in v0.13.3
 
 **Ollama** · 2025-12-09 · [[Themes/model-support|Model Support]] · Digest · [Official source](https://github.com/ollama/ollama/releases/tag/v0.13.3) · from [[Releases/Ollama/ollama-2025-12-09-v0-13-3-github-268545199-3fa98a85|v0.13.3]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -101,7 +103,7 @@ Source: https://github.com/ollama/ollama/releases/tag/v0.13.3
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

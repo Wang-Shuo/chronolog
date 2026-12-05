@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: pricing
-machine_hash: 79666b2cbc713b1ac50dd701c910779b8d60b2116ee054343ac07182c994ef2b
+machine_hash: 51cf62973884189f88032967fe81fa37f1016745927797a298d68cf779da2e19
 product: elevenlabs
 product_name: ElevenLabs
 record:
@@ -70,6 +70,8 @@ type: change
 # Workspaces
 
 **ElevenLabs** · 2026-04-20 · [[Themes/pricing-model|Pricing Model]] · Pricing · [Official source](https://elevenlabs.io/docs/changelog/2026/4/20) · from [[Releases/ElevenLabs/elevenlabs-2026-04-20-2026-04-20-9278926e|ElevenLabs updates — 2026-04-20]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -83,7 +85,6 @@ type: change
 
 - [[Changes/ElevenLabs/2026-04-20-speech-to-text|Speech to Text]] · Voice and Audio
 - [[Changes/ElevenLabs/2026-04-20-text-to-dialogue|Text to Dialogue]] · Files and Data
-- [[Changes/ElevenLabs/2026-04-20-sdk-releases|SDK Releases]] · Apps and Integrations
 - [[Changes/ElevenLabs/2026-04-20-elevenagents|ElevenAgents]] · Agent Mode
 - [[Changes/ElevenLabs/2026-04-20-speech-to-text-c85018|Speech to Text]] · Voice and Audio
 - [[Changes/ElevenLabs/2026-04-20-elevenagents-d2ebb2|ElevenAgents]] · Memory and Personalization
@@ -100,7 +101,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

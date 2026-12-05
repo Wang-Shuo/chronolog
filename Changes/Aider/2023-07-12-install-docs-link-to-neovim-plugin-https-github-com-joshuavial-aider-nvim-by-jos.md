@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 6cf4199d74f44c911abd345c53b845fc0be033cdc0405575315750f0e715ca30
+machine_hash: 4b59d3590a9e271b548bfbdd102cd960531927541f68e6d3ddf82fd9ab3bc79d
 product: aider
 product_name: Aider
 record:
@@ -42,8 +42,8 @@ record:
   title: Install docs link to [NeoVim plugin](https://github.com/joshuavial/aider.nvim)…
   type: change
 related_changes:
-- '[[Changes/Cursor/2023-07-07-improved-the-add-new-doc-experience|Improved the "@Add
-  new doc" experience]]'
+- '[[Changes/Cursor/2023-07-03-also-cursor-s-ai-will-now-use-popular-documentation-to-improve-the-answers-to-yo|Also,
+  Cursor''s AI will now use popular documentation to improve the answers…]]'
 - '[[Changes/Cursor/2023-07-07-makes-it-clearer-which-docs-are-being-looked-at-by-the-ai-c07254|Makes
   it clearer which docs are being looked at by the AI]]'
 - '[[Changes/Cursor/2023-07-07-importing-vs-code-extensions-now-takes-into-account-enabled-disabled|Importing
@@ -59,6 +59,8 @@ type: change
 # Install docs link to [NeoVim plugin](https://github.com/joshuavial/aider.nvim)…
 
 **Aider** · 2023-07-12 · [[Themes/apps-integrations|Apps and Integrations]] · [Official source](https://github.com/Aider-AI/aider/releases/tag/v0.8.3) · from [[Releases/Aider/aider-2023-07-12-v0-8-3-github-111880787-1670b688|v0.8.3]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,7 +89,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

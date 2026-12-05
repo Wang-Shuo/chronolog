@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: ffe6bf8d7a07652dc2eee45b07626b156fd9097642952dbfa066432a32302bdc
+machine_hash: 6f90832732b37c02fef81a47eb23301ea648a30ce8201de5b2f15099188fc5df
 product: descript
 product_name: Descript
 record:
@@ -45,9 +45,10 @@ record:
   title: Edit Page names on the page
   type: change
 related_changes:
+- '[[Changes/Descript/2020-11-10-we-ve-made-it-so-that-you-can-now-single-click-to-edit-a-file-name-in-the-media|Single-click
+  to edit filenames]]'
 - '[[Changes/Raycast/2020-11-11-preferences-we-ve-added-a-new-shiny-about-tab|Preferences:
   We’ve added a new shiny About tab]]'
-- '[[Changes/Raycast/2020-11-19-feature-previews|Feature Previews]]'
 - '[[Changes/Descript/2020-12-17-previously-descript-only-corrected-capitalization-and-punctuation-while-making-e|Auto-correct
   capitalization and punctuation while editing]]'
 source_release: '[[Releases/Descript/descript-2020-12-17-5fdb6a7f751aa3699b220713-d737c0e6|descript-2020-12-17-5fdb6a7f751aa3699b220713-d737c0e6]]'
@@ -61,6 +62,8 @@ type: change
 # Edit Page names on the page
 
 **Descript** · 2020-12-17 · [[Themes/editor-experience|Editor Experience]] · [Official source](https://feedback.descript.com/changelog/edit-page-names-on-the-page) · from [[Releases/Descript/descript-2020-12-17-5fdb6a7f751aa3699b220713-d737c0e6|Edit Page names on the page]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -83,7 +86,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: cb32c658a7465713d203db0cec834c551a5e44e52b182d15d76dc75487c0d444
+machine_hash: f7ecfbb59189220aa7874c9e8e3eb30d33c37ba7a92a9808cd5d57112e24939b
 product: opencode
 product_name: OpenCode
 record:
@@ -57,6 +57,8 @@ type: change
 # Desktop Aligned context token counts with usage totals
 
 **OpenCode** · 2026-07-13 · [[Themes/context-window|Context Window]] · [Official source](https://opencode.ai/changelog/v1.17.20) · from [[Releases/OpenCode/opencode-2026-07-13-v1-17-20-71b89dbf|v1.17.20 + 1]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,7 +89,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

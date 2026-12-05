@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: launch
-machine_hash: 83a2e7c43f946258780ff0f4ae7f6a601b056b37ecbd8fed48cb661f734e7bd8
+machine_hash: 0c180fc7f58e661e5d8d6b53daa342bff0719103c997f115773a7dc0962dc6a3
 product: microsoft-365-copilot
 product_name: Microsoft 365 Copilot
 record:
@@ -74,6 +74,8 @@ type: change
 # Build smarter agents with GPT-5 in Agent Builder [Android, Windows, iOS, Mac…
 
 **Microsoft 365 Copilot** · 2026-01-13 · [[Themes/model-support|Model Support]] · Launch · [Official source](https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes#january-13-2026) · from [[Releases/Microsoft 365 Copilot/microsoft-365-copilot-2026-01-13-2026-01-13-8b630154|Microsoft 365 Copilot updates — 2026-01-13]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -91,7 +93,7 @@ type: change
 - [[Changes/Microsoft 365 Copilot/2026-01-13-admin-control-to-customize-ai-disclaimers-in-copilot-chat-windows-web-microsoft|Admin control to customize AI disclaimers in Copilot Chat Windows…]] · Enterprise and Administration
 - [[Changes/Microsoft 365 Copilot/2026-01-13-connect-dropbox-for-smarter-copilot-file-access-web-microsoft-365-copilot-extens|Connect Dropbox for smarter Copilot file access…]] · Editor Experience
 - [[Changes/Microsoft 365 Copilot/2026-01-13-template-based-knowledge-ingestion-for-servicenow-knowledge-connector-web-micros|Template-based knowledge ingestion for ServiceNow Knowledge Connector…]] · Apps and Integrations
-- [[Changes/Microsoft 365 Copilot/2026-01-13-access-all-your-copilot-generated-content-in-one-library-android-windows-ios-mac|Access all your Copilot-generated content in one library Android, Windows, iOS…]] · Mobile and Desktop
+- [[Changes/Microsoft 365 Copilot/2026-01-13-access-all-your-copilot-generated-content-in-one-library-android-windows-ios-mac|Access all your Copilot-generated content in one library Android, Windows, iOS…]] · Files and Data
 - [[Changes/Microsoft 365 Copilot/2026-01-13-simplified-servicenow-tickets-setup-with-per-table-acl-rules-web-microsoft-365-c|Simplified ServiceNow tickets setup with per-table ACL rules…]] · Safety and Privacy
 - [[Changes/Microsoft 365 Copilot/2026-01-13-smart-document-management-with-google-drive-integration-web-microsoft-365-copilo|Smart document management with Google Drive integration…]] · Apps and Integrations
 - [[Changes/Microsoft 365 Copilot/2026-01-13-expand-copilot-agents-with-mail-people-and-meeting-insights-windows-web-microsof|Expand Copilot Agents with Mail, People, and Meeting Insights Windows…]] · Agent Mode
@@ -107,7 +109,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

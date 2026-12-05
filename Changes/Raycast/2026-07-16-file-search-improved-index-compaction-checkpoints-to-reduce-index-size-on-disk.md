@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 51b68dae948bab4d3e8d1a400e862a27a445c1883ecaba7549a6db72024379b2
+machine_hash: 865ffc6ce176cd77dd9dcf83f0f635ecff6af567a3cc19d75e341312a244e3f2
 product: raycast
 product_name: Raycast
 record:
@@ -63,6 +63,8 @@ type: change
 # File Search: Improved index compaction checkpoints to reduce index size on disk
 
 **Raycast** · 2026-07-16 · [[Themes/context-window|Context Window]] · [Official source](https://www.raycast.com/changelog/windows/0-69) · from [[Releases/Raycast/raycast-2026-07-16-windows-0-69-2a500e61|Raycast windows 0.69]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -94,7 +96,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

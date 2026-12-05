@@ -13,8 +13,8 @@ coverage:
   url: https://changelog.qoder.com/app
 created: '2026-08-27'
 date: '2026-11-06'
-description: 'Qoder: 26 archived releases and 92 tracked changes.'
-machine_hash: e12b43b4fbd82eb03069448c3566f04ccc6ca78162cbe78b4a293cbe6fe26934
+description: 'Qoder: 26 archived releases and 91 tracked changes.'
+machine_hash: 2a40d959f0bd9616e5b47e8dc14519cad47ff64bbd67a4d378934aba4f0076c2
 modified: '2026-11-06'
 product: qoder
 product_name: Qoder
@@ -23,27 +23,28 @@ tags:
 - product
 title: Qoder
 top_themes:
-- mobile-desktop
 - agent-mode
 - reliability-performance
 - apps-integrations
+- mobile-desktop
 - model-support
 - collaboration
-- account-access
+- developer-workflow
 - safety-privacy
 - automation-scheduling
 - voice
-- developer-workflow
-- pricing-model
-- enterprise-admin
+- account-access
 - interface-experience
 - presentation-creation
+- enterprise-admin
+- pricing-model
 - file-data
 - memory
+- artifact-creation
 - editor-experience
 - video-generation
 - search-browsing
-verbosity_baseline: 4.18
+verbosity_baseline: 4.14
 ---
 
 <!-- chronolog:begin region="header" -->
@@ -83,14 +84,14 @@ No reviewed eras assigned yet. The release archive below is chronological.
 
 ## Themes
 <!-- chronolog:begin region="themes" -->
-- [[Themes/mobile-desktop|Mobile and Desktop]] · 9 cards · ████████████
-- [[Themes/agent-mode|Agent Mode]] · 8 cards · ███████████
-- [[Themes/apps-integrations|Apps and Integrations]] · 8 cards · ███████████
-- [[Themes/reliability-performance|Reliability and Performance]] · 8 cards · ███████████
-- [[Themes/collaboration|Collaboration]] · 5 cards · ███████
-- [[Themes/model-support|Model Support]] · 5 cards · ███████
-- [[Themes/account-access|Account and Access]] · 4 cards · █████
-- [[Themes/automation-scheduling|Automation and Scheduling]] · 3 cards · ████
+- [[Themes/agent-mode|Agent Mode]] · 8 cards · ████████████
+- [[Themes/apps-integrations|Apps and Integrations]] · 8 cards · ████████████
+- [[Themes/mobile-desktop|Mobile and Desktop]] · 8 cards · ████████████
+- [[Themes/reliability-performance|Reliability and Performance]] · 8 cards · ████████████
+- [[Themes/collaboration|Collaboration]] · 5 cards · ████████
+- [[Themes/model-support|Model Support]] · 5 cards · ████████
+- [[Themes/developer-workflow|Developer Workflow]] · 4 cards · ██████
+- [[Themes/account-access|Account and Access]] · 3 cards · █████
 - Other changes · 17 cards
 <!-- chronolog:end -->
 
@@ -151,9 +152,9 @@ Acquisition details, how cards are made and known gaps: [[About]].
 
 <!-- chronolog:begin region="changes" -->
 <details class="disclosure">
-<summary>All tracked changes (92 cards)</summary>
+<summary>All tracked changes (91 cards)</summary>
 
-**2026** · 92 cards
+**2026** · 91 cards
 
 - 2026-11-06 · Account and Access: [[Changes/Qoder/2026-11-06-website-sign-in-continuity-supported-website-pages-opened-from-a-signed-in-qoder|Website sign-in continuity]]
 - 2026-11-06 · Mobile and Desktop: [[Changes/Qoder/2026-11-06-remote-control-syncs-task-wide-pin-and-unpin-actions-in-both-directions-between|Remote Control: Syncs task-wide pin and unpin actions in both directions between…]]
@@ -167,7 +168,7 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2026-11-05 · Pricing Model: [[Changes/Qoder/2026-11-05-model-selection-new-tasks-can-default-to-an-available-free-official-model-when-t|Model selection: New tasks can default to an available free official model…]]
 - 2026-11-05 · Enterprise and Administration: [[Changes/Qoder/2026-11-05-enterprise-approval-controls-enterprise-policies-can-restrict-full-access-and-au|Enterprise approval controls]]
 - 2026-11-05 · Automation and Scheduling: [[Changes/Qoder/2026-11-05-cross-device-automations-use-the-slash-menu-in-a-connected-device-conversation-t|Cross-device automations: Use the slash menu in a connected-device conversation…]]
-- 2026-11-05 · Account and Access: [[Changes/Qoder/2026-11-05-ssh-and-wsl-improves-connection-management-and-workspace-creation-including-dire|SSH and WSL: Improves connection management and workspace creation, including…]]
+- 2026-11-05 · Developer Workflow: [[Changes/Qoder/2026-11-05-ssh-and-wsl-improves-connection-management-and-workspace-creation-including-dire|SSH and WSL: Improves connection management and workspace creation, including…]]
 - 2026-11-05 · Safety and Privacy: [[Changes/Qoder/2026-11-05-local-extension-installation-install-plugins-and-skills-by-dragging-or-pasting-f|Local extension installation: Install plugins and Skills by dragging or pasting files]]
 - 2026-10-30 · Apps and Integrations: [[Changes/Qoder/2026-10-30-3-apps-and-integrations-changes-in-qoder-0-5-1|3 Apps and Integrations changes in Qoder 0.5.1]]
 - 2026-10-30 · Agent Mode: [[Changes/Qoder/2026-10-30-2-agent-mode-changes-in-qoder-0-5-1|2 Agent Mode changes in Qoder 0.5.1]]
@@ -186,8 +187,8 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2026-10-14 · Agent Mode: [[Changes/Qoder/2026-10-14-agent-teams-now-available-in-the-personal-edition-create-your-own-agent-team-wit|Agent Teams: Now available in the personal edition]]
 - 2026-10-14 · Collaboration: [[Changes/Qoder/2026-10-14-collaboration-through-conversation-accounts-with-collaboration-access-can-query|Collaboration through conversation]]
 - 2026-10-14 · Other changes: [[Changes/Qoder/2026-10-14-skill-evolution-suggestions-improved-readability-in-the-suggestions-popover-with|Skill evolution suggestions]]
-- 2026-10-14 · Enterprise and Administration: [[Changes/Qoder/2026-10-14-locked-use-beta-on-macos-14-4-or-later-enable-locked-use-in-settings-computer-us|Locked use (Beta)]]
-- 2026-10-14 · Agent Mode: [[Changes/Qoder/2026-10-14-interactive-visualizations-agent-responses-in-local-tasks-can-now-display-intera|Interactive visualizations: Agent responses in local tasks can now display…]]
+- 2026-10-14 · Agent Mode: [[Changes/Qoder/2026-10-14-locked-use-beta-on-macos-14-4-or-later-enable-locked-use-in-settings-computer-us|Locked use (Beta)]]
+- 2026-10-14 · Artifact Creation: [[Changes/Qoder/2026-10-14-interactive-visualizations-agent-responses-in-local-tasks-can-now-display-intera|Interactive visualizations: Agent responses in local tasks can now display…]]
 - 2026-10-14 · Memory and Personalization: [[Changes/Qoder/2026-10-14-remote-ssh-select-git-branches-in-remote-sessions-and-import-qoder-ide-task-hist|Remote SSH: Select Git branches in remote sessions and import Qoder IDE task…]]
 - 2026-10-14 · Apps and Integrations: [[Changes/Qoder/2026-10-14-3-apps-and-integrations-changes-in-qoder-0-4-7|3 Apps and Integrations changes in Qoder 0.4.7]]
 - 2026-10-10 · Reliability and Performance: [[Changes/Qoder/2026-10-10-fast-models-faster-responses-less-waiting|Fast Models: Faster Responses, Less Waiting]]
@@ -208,7 +209,7 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2026-09-18 · Presentation Creation: [[Changes/Qoder/2026-09-18-presentation-creation-and-editing-open-pptx-files-from-your-workspace-to-edit-an|Presentation creation and editing]]
 - 2026-09-18 · Mobile and Desktop: [[Changes/Qoder/2026-09-18-sites-choose-a-template-and-build-a-website-through-conversation-preview-publish|Sites: Choose a template and build a website through conversation]]
 - 2026-09-12 · Voice and Audio: [[Changes/Qoder/2026-09-12-real-time-voice-improved-connection-stability-reducing-the-likelihood-of-unexpec|Real-time voice: Improved connection stability, reducing the likelihood…]]
-- 2026-09-12 · Pricing Model: [[Changes/Qoder/2026-09-12-creative-achievements-your-profile-now-includes-credits-and-activity-stats-along|Creative achievements: Your profile now includes Credits and activity stats, along…]]
+- 2026-09-12 · Interface Experience: [[Changes/Qoder/2026-09-12-creative-achievements-your-profile-now-includes-credits-and-activity-stats-along|Creative achievements: Your profile now includes Credits and activity stats, along…]]
 - 2026-09-12 · Mobile and Desktop: [[Changes/Qoder/2026-09-12-file-openin-choose-whether-to-open-each-file-type-in-the-desktop-app-or-its-asso|File openin: Choose whether to open each file type in the desktop app…]]
 - 2026-09-12 · Developer Workflow: [[Changes/Qoder/2026-09-12-file-review-reduced-cpu-usage-when-multiple-code-diffs-are-expanded-alongside-an|File review: Reduced CPU usage when multiple code diffs are expanded alongside…]]
 - 2026-09-10 · Other changes: [[Changes/Qoder/2026-09-10-2-other-changes-in-qoder-0-2-3|2 other changes in Qoder 0.2.3]]
@@ -243,9 +244,8 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2026-08-27 · Reliability and Performance: [[Changes/Qoder/2026-08-27-improved-app-startup-performance-and-reliability|Improved app startup performance and reliability]]
 - 2026-08-27 · Collaboration: [[Changes/Qoder/2026-08-27-an-ecosystem-that-connects-with-70-plugins-20-000-skills-and-40-connectors-qoder|An ecosystem that connects]]
 - 2026-08-27 · Safety and Privacy: [[Changes/Qoder/2026-08-27-harness-for-complex-tasks-qoder-s-harness-keeps-planning-execution-verification|Harness for complex tasks]]
-- 2026-08-27 · Mobile and Desktop: [[Changes/Qoder/2026-08-27-works-in-real-environments-with-browser-use-and-computer-use-qoder-can-operate-w|Works in real environments]]
+- 2026-08-27 · Agent Mode: [[Changes/Qoder/2026-08-27-works-in-real-environments-with-browser-use-and-computer-use-qoder-can-operate-w|Works in real environments]]
 - 2026-08-27 · Model Support: [[Changes/Qoder/2026-08-27-added-original-and-discounted-usage-multipliers-to-the-model-menu|Added original and discounted usage multipliers to the model menu]]
-- 2026-08-27 · Agent Mode: [[Changes/Qoder/2026-08-27-as-coding-becomes-a-universal-capability-a-coding-agent-gives-anyone-the-power-t|As Coding becomes a universal capability, a coding agent gives anyone the power…]]
 - 2026-08-27 · Other changes: [[Changes/Qoder/2026-08-27-2-other-changes-in-qoder-0-1-1|2 other changes in Qoder 0.1.1]]
 
 </details>

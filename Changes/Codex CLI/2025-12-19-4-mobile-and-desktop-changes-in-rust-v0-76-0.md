@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 111c143ae635ca5a8cdeeebec0b67fb6a96da1ded9089b1db547cf71a2260336
+machine_hash: 1b43a05cdd9fe5a13a75f2e35aae374326dc5a5db41444a068e8bc89a02ecff0
 product: codex-cli
 product_name: Codex CLI
 record:
@@ -46,9 +46,9 @@ record:
   title: 4 Mobile and Desktop changes in rust-v0.76.0
   type: change
 related_changes:
+- '[[Changes/Lovable/2025-12-10-chat-suggestions-on-mobile|Chat suggestions on mobile]]'
 - '[[Changes/Codex CLI/2025-12-13-2-mobile-and-desktop-changes-in-rust-v0-72-0|2 Mobile
   and Desktop changes in rust-v0.72.0]]'
-- '[[Changes/ElevenLabs/2025-12-15-android-sdk|Android SDK]]'
 - '[[Changes/Codex CLI/2025-12-18-8084-chore-ci-drop-homebrew-origin-main-workaround-for-macos-runners|♯8084
   chore(ci): drop Homebrew origin/main workaround for macOS runners]]'
 source_release: '[[Releases/Codex CLI/codex-cli-2025-12-19-rust-v0-76-0-github-271840565-59329797|codex-cli-2025-12-19-rust-v0-76-0-github-271840565-59329797]]'
@@ -62,6 +62,8 @@ type: change
 # 4 Mobile and Desktop changes in rust-v0.76.0
 
 **Codex CLI** · 2025-12-19 · [[Themes/mobile-desktop|Mobile and Desktop]] · Digest · [Official source](https://github.com/openai/codex/releases/tag/rust-v0.76.0) · from [[Releases/Codex CLI/codex-cli-2025-12-19-rust-v0-76-0-github-271840565-59329797|0.76.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -98,7 +100,7 @@ Source: https://github.com/openai/codex/releases/tag/rust-v0.76.0
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

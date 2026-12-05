@@ -1,30 +1,20 @@
 ---
 card_id: gemini-cli-2025-08-02-c2a1d3
 date: '2025-08-02'
-description: 'Gemini CLI · 2025-08-02 · Model Support: 20 changes in Release v0.1.16
+description: 'Gemini CLI · 2025-08-02 · Other changes: 20 changes in Release v0.1.16
   — Set port dynamically in VSCode extension and read from it in gemini-cli and send…'
-diffusion:
-  first_in_tracked: '[[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We
-    made more improvements to the ChatGPT model!]]'
-  inference: No adoption, equivalence, or causation claim.
-  lag_days: 936
-  relation: same-theme-chronology
-  role: later-observed
-  scope: tracked-products-only
-  theme: model-support
-  tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 9deef8207f9b7505a2247202c7da6a07fbf749550377560a6c695402417cc91e
+machine_hash: 778a7be4f5385db58a033bd2737263da9c426859c1ad91ba82986928d84e96ce
 product: gemini-cli
 product_name: Gemini CLI
 record:
   card_id: gemini-cli-2025-08-02-c2a1d3
   comparison: ''
   date: '2025-08-02'
-  description: 'Gemini CLI — Release v0.1.16: 20 Model Support changes'
+  description: 'Gemini CLI — Release v0.1.16: 20 other changes'
   evidence:
   - quote: Set port dynamically in VSCode extension and read from it in gemini-cli
       and send initial notification by @chrstnb in https://github.com/google-gemini/gemini-cli/pull/4255
@@ -86,27 +76,22 @@ record:
   slug: 20-model-support-changes-in-v0-1-16
   source_release: gemini-cli-2025-08-02-v0-1-16-github-237037864-b4f734b7
   source_type: github_releases
-  theme: model-support
-  title: 20 Model Support changes in v0.1.16
+  theme: uncategorized
+  theme_resolution: semantic-boundary-review-v1
+  theme_review_reason: semantic boundary requires source-context review
+  title: 20 other changes in v0.1.16
   type: change
-related_changes:
-- '[[Changes/Cline/2025-07-31-4-model-support-changes-in-v3-20-3|4 Model Support changes
-  in v3.20.3]]'
-- '[[Changes/Cline/2025-08-01-update-cerebras-models-by-arafatkatze-in-https-github-com-cline-cline-pull-5282|Update
-  Cerebras models]]'
-- '[[Changes/Gemini/2025-08-01-solve-your-most-complex-problems-with-gemini-2-5-deep-think|Solve
-  your most complex problems with Gemini 2.5 Deep Think]]'
 source_release: '[[Releases/Gemini CLI/gemini-cli-2025-08-02-v0-1-16-github-237037864-b4f734b7|gemini-cli-2025-08-02-v0-1-16-github-237037864-b4f734b7]]'
 source_type: github_releases
-theme: model-support
-title: 20 Model Support changes in v0.1.16
+theme: uncategorized
+title: 20 other changes in v0.1.16
 type: change
 ---
 
 <!-- chronolog:begin region="header" -->
-# 20 Model Support changes in v0.1.16
+# 20 other changes in v0.1.16
 
-**Gemini CLI** · 2025-08-02 · [[Themes/model-support|Model Support]] · Digest · [Official source](https://github.com/google-gemini/gemini-cli/releases/tag/v0.1.16) · from [[Releases/Gemini CLI/gemini-cli-2025-08-02-v0-1-16-github-237037864-b4f734b7|Release v0.1.16]]
+**Gemini CLI** · 2025-08-02 · Other changes · Digest · [Official source](https://github.com/google-gemini/gemini-cli/releases/tag/v0.1.16) · from [[Releases/Gemini CLI/gemini-cli-2025-08-02-v0-1-16-github-237037864-b4f734b7|Release v0.1.16]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -163,7 +148,6 @@ Source: https://github.com/google-gemini/gemini-cli/releases/tag/v0.1.16
 - [[Changes/Gemini CLI/2025-08-02-5-automation-and-scheduling-changes-in-v0-1-16|5 Automation and Scheduling changes in v0.1.16]] · Automation and Scheduling
 - [[Changes/Gemini CLI/2025-08-02-26-developer-workflow-changes-in-v0-1-16|26 Developer Workflow changes in v0.1.16]] · Developer Workflow
 - [[Changes/Gemini CLI/2025-08-02-23-editor-experience-changes-in-v0-1-16|23 Editor Experience changes in v0.1.16]] · Editor Experience
-- [[Changes/Gemini CLI/2025-08-02-3-context-window-changes-in-v0-1-16|3 Context Window changes in v0.1.16]] · Context Window
 - [[Changes/Gemini CLI/2025-08-02-6-agent-mode-changes-in-v0-1-16|6 Agent Mode changes in v0.1.16]] · Agent Mode
 - [[Changes/Gemini CLI/2025-08-02-2-interface-experience-changes-in-v0-1-16|2 Interface Experience changes in v0.1.16]] · Interface Experience
 - [[Changes/Gemini CLI/2025-08-02-4-safety-and-privacy-changes-in-v0-1-16|4 Safety and Privacy changes in v0.1.16]] · Safety and Privacy
@@ -171,19 +155,15 @@ Source: https://github.com/google-gemini/gemini-cli/releases/tag/v0.1.16
 - [[Changes/Gemini CLI/2025-08-02-2-memory-and-personalization-changes-in-v0-1-16|2 Memory and Personalization changes in v0.1.16]] · Memory and Personalization
 - [[Changes/Gemini CLI/2025-08-02-2-mobile-and-desktop-changes-in-v0-1-16|2 Mobile and Desktop changes in v0.1.16]] · Mobile and Desktop
 - [[Changes/Gemini CLI/2025-08-02-96-other-changes-in-v0-1-16|96 other changes in v0.1.16]] · Other changes
+- [[Changes/Gemini CLI/2025-08-02-3-context-window-changes-in-v0-1-16|3 other changes in v0.1.16]] · Other changes
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Model Support
 
-- Earlier: 2025-08-01 · Gemini · [[Changes/Gemini/2025-08-01-solve-your-most-complex-problems-with-gemini-2-5-deep-think|Solve your most complex problems with Gemini 2.5 Deep Think]]
-- Later: 2025-08-04 · Recraft · [[Changes/Recraft/2025-08-04-we-ve-added-qwen-image-as-a-new-external-model-in-recraft|Recraft adds Qwen Image as a new external model]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
-## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

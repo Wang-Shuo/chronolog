@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: e94786fa88bc384d4cc712a4ee1c7f749d48b18a6451c4a6ab2a7b14d30ab0b0
+machine_hash: 3e0531f5e011edfdb729a8a878ae011959f5559e22cb1c73bfe0cc968cd954bc
 product: descript
 product_name: Descript
 record:
@@ -60,6 +60,8 @@ type: change
 # Copy file to blank Composition
 
 **Descript** · 2018-11-17 · [[Themes/voice|Voice and Audio]] · [Official source](https://feedback.descript.com/changelog/copy-file-to-blank-composition) · from [[Releases/Descript/descript-2018-11-17-5d280399029960517bc7807f-27b5a1fa|Copy file to blank Composition]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -82,7 +84,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

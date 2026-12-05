@@ -1,23 +1,13 @@
 ---
 card_id: cursor-2025-08-06-e9e64b
 date: '2025-08-06'
-description: 'Cursor · 2025-08-06 · Context Window: Admin API for blocklists: Block
+description: 'Cursor · 2025-08-06 · Other changes: Admin API for blocklists: Block
   specific files or directories from being indexed or used in context.'
-diffusion:
-  first_in_tracked: '[[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click
-    to select a range]]'
-  inference: No adoption, equivalence, or causation claim.
-  lag_days: 2149
-  relation: same-theme-chronology
-  role: later-observed
-  scope: tracked-products-only
-  theme: context-window
-  tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 9ded09c1cba23bb0605843cf7a1eabdadc1c5f2d319611e423571237a14e8b94
+machine_hash: 0a00f6fda8b43fbe5237424164373a85f232d18f5f11112e092dcf18c21a8b9d
 product: cursor
 product_name: Cursor
 record:
@@ -39,19 +29,14 @@ record:
   slug: admin-api-for-blocklists-block-specific-files-or-directories-from-being-indexed
   source_release: cursor-2025-08-06-1-4-https-cursor-com-changelog-1-4-5a085889
   source_type: cursor_changelog
-  theme: context-window
+  theme: uncategorized
+  theme_resolution: semantic-boundary-review-v1
+  theme_review_reason: semantic boundary requires source-context review
   title: Admin API for blocklists
   type: change
-related_changes:
-- '[[Changes/Gemini CLI/2025-07-30-2-context-window-changes-in-v0-1-15|2 Context Window
-  changes in v0.1.15]]'
-- '[[Changes/Gemini CLI/2025-08-02-3-context-window-changes-in-v0-1-16|3 Context Window
-  changes in v0.1.16]]'
-- '[[Changes/Gemini CLI/2025-08-05-3-context-window-changes-in-v0-1-17|3 Context Window
-  changes in v0.1.17]]'
 source_release: '[[Releases/Cursor/cursor-2025-08-06-1-4-https-cursor-com-changelog-1-4-5a085889|cursor-2025-08-06-1-4-https-cursor-com-changelog-1-4-5a085889]]'
 source_type: cursor_changelog
-theme: context-window
+theme: uncategorized
 title: Admin API for blocklists
 type: change
 ---
@@ -59,7 +44,7 @@ type: change
 <!-- chronolog:begin region="header" -->
 # Admin API for blocklists
 
-**Cursor** · 2025-08-06 · [[Themes/context-window|Context Window]] · [Official source](https://cursor.com/changelog/1-4) · from [[Releases/Cursor/cursor-2025-08-06-1-4-https-cursor-com-changelog-1-4-5a085889|Improved Agent tools, steerability, and usage visibility]]
+**Cursor** · 2025-08-06 · Other changes · [Official source](https://cursor.com/changelog/1-4) · from [[Releases/Cursor/cursor-2025-08-06-1-4-https-cursor-com-changelog-1-4-5a085889|Improved Agent tools, steerability, and usage visibility]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -84,16 +69,11 @@ type: change
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Context Window
 
-- Earlier: 2025-08-05 · Gemini CLI · [[Changes/Gemini CLI/2025-08-05-3-context-window-changes-in-v0-1-17|3 Context Window changes in v0.1.17]]
-- Later: 2025-08-06 · Devin · [[Changes/Devin/2025-08-06-linear-org-auto-switch|Linear Org Auto-Switch]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
-## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 3e6f7a741c847ca07b0334a370115fa1cbaf1a0670cf5f55494f74203908bc55
+machine_hash: 691ee716d43ab885fac622dbf127e50b7e8fc1e90b0ee42717fa571c027a0259
 product: raycast
 product_name: Raycast
 record:
@@ -65,6 +65,8 @@ type: change
 # GitHub: Clear your notifications
 
 **Raycast** · 2020-10-21 · [[Themes/collaboration|Collaboration]] · Launch · [Official source](https://www.raycast.com/changelog/macos-v1/0-32-2) · from [[Releases/Raycast/raycast-2020-10-21-macos-v1-0-32-2-720de949|Raycast macos-v1 0.32.2]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -78,7 +80,7 @@ type: change
 
 - [[Changes/Raycast/2020-10-21-2-developer-workflow-changes-in-raycast-macos-v1-0-32-2|2 Developer Workflow changes in Raycast macos-v1 0.32.2]] · Developer Workflow
 - [[Changes/Raycast/2020-10-21-root-search-added-initial-command-suggestions-based-on-the-onboarding-selections|Root Search : Added initial command suggestions based on the onboarding selections]] · Interface Experience
-- [[Changes/Raycast/2020-10-21-root-search-installed-chrome-apps-can-now-also-be-found-and-launched-via-root-se|Root Search : Installed Chrome apps can now also be found and launched via root search]] · Apps and Integrations
+- [[Changes/Raycast/2020-10-21-root-search-installed-chrome-apps-can-now-also-be-found-and-launched-via-root-se|Root Search : Installed Chrome apps can now also be found and launched via root search]] · Interface Experience
 - [[Changes/Raycast/2020-10-21-file-search-added-more-actions-to-copy-files-and-file-names-show-info-in-the-fin|File Search: Added more actions to copy files and file names, show info…]] · Mobile and Desktop
 - [[Changes/Raycast/2020-10-21-3-other-changes-in-raycast-macos-v1-0-32-2|3 other changes in Raycast macos-v1 0.32.2]] · Other changes
 <!-- chronolog:end -->
@@ -93,7 +95,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
+- Earliest classified record in the tracked set (unreviewed): 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

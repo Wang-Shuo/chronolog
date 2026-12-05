@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 9db89261adf1a6735bc7512fa1d29735fb5f0a29c193330314e79d2279918794
+machine_hash: 73d9ad1d0be93a3be1a749f16c8a7efa920026a9b98cc0b0d06b76e69cabd03b
 product: opencode
 product_name: OpenCode
 record:
@@ -42,8 +42,8 @@ record:
   title: 2 Developer Workflow changes in v1.3.9 + 1
   type: change
 related_changes:
-- '[[Changes/Raycast/2026-03-27-keep-your-workspace-tidy-with-custom-window-management-commands-to-resize-and-po|Keep
-  your workspace tidy with custom window management commands to resize…]]'
+- '[[Changes/Raycast/2026-03-27-3-developer-workflow-changes-in-raycast-macos-0-51|3
+  Developer Workflow changes in Raycast macos 0.51]]'
 - '[[Changes/OpenCode/2026-03-29-10-developer-workflow-changes-in-v1-3-6-2|10 Developer
   Workflow changes in v1.3.6 + 2]]'
 - '[[Changes/GitHub Copilot CLI/2026-03-30-2-developer-workflow-changes-in-v1-0-13|2
@@ -59,6 +59,8 @@ type: change
 # 2 Developer Workflow changes in v1.3.9 + 1
 
 **OpenCode** · 2026-03-30 · [[Themes/developer-workflow|Developer Workflow]] · Digest · [Official source](https://opencode.ai/changelog/v1.3.9) · from [[Releases/OpenCode/opencode-2026-03-30-v1-3-9-a2dab829|v1.3.9 + 1]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -89,7 +91,7 @@ Source: https://opencode.ai/changelog/v1.3.9
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
+- Earliest classified record in the tracked set (unreviewed): 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

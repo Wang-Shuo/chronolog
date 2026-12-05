@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 068d8240a4288daddc930f8ebbe06e3e9d2d7b7d1915605a677a28241f387d42
+machine_hash: f5e637e67c9a58cc50816a586ace26c4b44242319d15bfa5415f7674d047bf4d
 product: opencode
 product_name: OpenCode
 record:
@@ -44,9 +44,10 @@ record:
   title: 2 Apps and Integrations changes in v1.14.20
   type: change
 related_changes:
+- '[[Changes/Claude Code/2026-04-20-2-apps-and-integrations-changes-in-v2-1-116|2
+  Apps and Integrations changes in v2.1.116]]'
 - '[[Changes/Codex CLI/2026-04-20-28-apps-and-integrations-changes-in-rust-v0-122-0|28
   Apps and Integrations changes in rust-v0.122.0]]'
-- '[[Changes/ElevenLabs/2026-04-20-sdk-releases|SDK Releases]]'
 - '[[Changes/Open WebUI/2026-04-21-4-apps-and-integrations-changes-in-v0-9-0|4 Apps
   and Integrations changes in v0.9.0]]'
 source_release: '[[Releases/OpenCode/opencode-2026-04-21-v1-14-20-914ccdfd|opencode-2026-04-21-v1-14-20-914ccdfd]]'
@@ -60,6 +61,8 @@ type: change
 # 2 Apps and Integrations changes in v1.14.20
 
 **OpenCode** · 2026-04-21 · [[Themes/apps-integrations|Apps and Integrations]] · Digest · [Official source](https://opencode.ai/changelog/v1.14.20) · from [[Releases/OpenCode/opencode-2026-04-21-v1-14-20-914ccdfd|v1.14.20]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -92,7 +95,7 @@ Source: https://opencode.ai/changelog/v1.14.20
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

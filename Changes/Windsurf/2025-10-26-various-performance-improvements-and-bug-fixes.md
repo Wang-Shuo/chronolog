@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 0886778d95804a3abaf384c817998a0d5f3b578805867d5c5e0510f4cfeef4f8
+machine_hash: 881d388f74785829c12b0428ac1f1a215e1c26b7f29bd7a140965859488daa9d
 product: windsurf
 product_name: Windsurf
 record:
@@ -56,6 +56,8 @@ type: change
 # Various performance improvements and bug fixes
 
 **Windsurf** · 2025-10-26 · [[Themes/reliability-performance|Reliability and Performance]] · [Official source](https://docs.devin.ai/desktop/changelog#v1-12-27) · from [[Releases/Windsurf/windsurf-2025-10-26-v1-12-27-8261ea06|v1.12.27]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -80,7 +82,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: a64bd2c01afa0f403b18f68ac37afef0961f0b189508c24450ec8fb5d2896afc
+machine_hash: d62f4d88f8d845cbb5e4ee3e4cb3c756fb1a2c2cf825bc705efec67de77beab2
 product: lm-studio
 product_name: LM Studio
 record:
@@ -70,6 +70,8 @@ type: change
 # [DGX Spark] Enable Direct I/O to improve model load latency
 
 **LM Studio** · 2026-02-27 · [[Themes/reliability-performance|Reliability and Performance]] · [Official source](https://lmstudio.ai/changelog/lmstudio/lmstudio-v0.4.6) · from [[Releases/LM Studio/lm-studio-2026-02-27-0-4-6-a437be2d|LM Studio 0.4.6]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -95,7 +97,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

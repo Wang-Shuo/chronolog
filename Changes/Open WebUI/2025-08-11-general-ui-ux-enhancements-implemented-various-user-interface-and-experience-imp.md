@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: c2503383a8c0b67b8fa7feda6c68a4f99294a98cc0e0d25ff7e8cbf0f4ccdd71
+machine_hash: 4d9511a31d5140d939fbf1f8f11bf8c51f184bdc2091cc559866e7ed3f0d3bf8
 product: open-webui
 product_name: Open WebUI
 record:
@@ -63,6 +63,8 @@ type: change
 # ✨ **General UI/UX Enhancements**
 
 **Open WebUI** · 2025-08-11 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://github.com/open-webui/open-webui/releases/tag/v0.6.22) · from [[Releases/Open WebUI/open-webui-2025-08-11-v0-6-22-github-239023479-3620fecf|v0.6.22]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -83,13 +85,13 @@ type: change
 ## Nearby in Interface Experience
 
 - Earlier: 2025-08-11 · Dify · [[Changes/Dify/2025-08-11-4-interface-experience-changes-in-1-7-2|4 Interface Experience changes in 1.7.2]]
-- Later: 2025-08-12 · Gemini CLI · [[Changes/Gemini CLI/2025-08-12-5356-minor-fix-remove-duplicate-binding-and-add-complete-navigation-command-by-l|♯5356 Minor fix: Remove duplicate binding and add complete navigation command]]
+- Later: 2025-08-12 · Devin · [[Changes/Devin/2025-08-12-enterprise-logout-access|Enterprise Logout Access]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

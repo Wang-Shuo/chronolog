@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: pricing
-machine_hash: 6b3ea06f8012ab6464c68e2315d23e2dc793a0a635fd9a718d330ce9b5638008
+machine_hash: d9ce49c655fcf2d404fa2558d1c3cfc03d7d52fe174b9ae544645cdf76f98cae
 product: recraft
 product_name: Recraft
 record:
@@ -63,6 +63,8 @@ type: change
 # Cost per generation
 
 **Recraft** · 2025-04-03 · [[Themes/pricing-model|Pricing Model]] · Pricing · [Official source](https://feedback.recraft.ai/changelog/new-external-model-flux) · from [[Releases/Recraft/recraft-2025-04-03-68af2f7a7d0624740ff5cf13-60478b5a|New external model: FLUX ]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -93,7 +95,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

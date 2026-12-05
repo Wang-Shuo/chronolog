@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 6da5e6939072c511df475c04c04c467349fd191385ec6725fde2daffdeca0ea6
+machine_hash: 7d8683f567066c5508754686335e0b5321051a853e4c3136b91aa121cad9bbc9
 product: gamma
 product_name: Gamma
 record:
@@ -59,6 +59,8 @@ type: change
 # 💬 Add a Comment for feedback or collaboration
 
 **Gamma** · 2025-03-05 · [[Themes/collaboration|Collaboration]] · [Official source](https://ideas.gamma.app/changelog/right-click-menu-for-images) · from [[Releases/Gamma/gamma-2025-03-05-67bcf7507957f25a122606e2-47744809|Right-click menu for images]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -85,7 +87,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
+- Earliest classified record in the tracked set (unreviewed): 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 6bd1d768fed2f75081db6585b3d1facbef12dd5baa89a5f5a88aea3e72a7bbdd
+machine_hash: 44516e67022f4bfb2a49783d61ed841d4e6b307293b8c64c21290d9d9620d98c
 product: descript
 product_name: Descript
 record:
@@ -55,6 +55,8 @@ type: change
 # Timeline Editor (beta)
 
 **Descript** · 2018-11-14 · [[Themes/editor-experience|Editor Experience]] · Launch · [Official source](https://feedback.descript.com/changelog/timeline-editor-beta) · from [[Releases/Descript/descript-2018-11-14-5d2803dba6ab2250cb699cec-f84103a1|Timeline Editor (beta)]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -77,7 +79,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

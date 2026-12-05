@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 95781f1a4667102f430fcba7ffcd1bfee6da67cfaff23fdd7e9075286609c3ad
+machine_hash: 786df92752cff7f22838b17f1fb64b7fdc7f38794d05633c1b0ad6d498322964
 product: codex-cli
 product_name: Codex CLI
 record:
@@ -62,6 +62,8 @@ type: change
 # Introducing gpt-5.2 our latest frontier model with improvements across knowledge…
 
 **Codex CLI** · 2025-12-11 · [[Themes/model-support|Model Support]] · Launch · [Official source](https://github.com/openai/codex/releases/tag/rust-v0.71.0) · from [[Releases/Codex CLI/codex-cli-2025-12-11-rust-v0-71-0-github-269633518-da793d69|0.71.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -78,13 +80,13 @@ type: change
 ## Nearby in Model Support
 
 - Earlier: 2025-12-11 · Cline · [[Changes/Cline/2025-12-11-11-model-support-changes-in-v3-41-0|11 Model Support changes in v3.41.0]]
-- Later: 2025-12-11 · Dify · [[Changes/Dify/2025-12-11-9-model-support-changes-in-1-11-0|9 Model Support changes in 1.11.0]]
+- Later: 2025-12-11 · GitHub Copilot CLI · [[Changes/GitHub Copilot CLI/2025-12-11-add-support-for-gpt-5-2|Add support for GPT-5.2]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

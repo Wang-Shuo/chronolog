@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 0f092f7082bec74c261c94019eb34e2937bb03aa3d0ca627a4d99d27fa205aef
+machine_hash: e71173a6fba1299bfc0ba2b30b36c040cda5388db23ad7665257b0ec369ab0a6
 product: midjourney
 product_name: Midjourney
 record:
@@ -60,6 +60,8 @@ type: change
 # When saving an video to share, please right click your video and press…
 
 **Midjourney** · 2025-06-19 · [[Themes/interface-experience|Interface Experience]] · Launch · [Official source](https://updates.midjourney.com/save-for-social-media/) · from [[Releases/Midjourney/midjourney-2025-06-19-https-updates-midjourney-com-save-for-social-media-6b0131f6|Save for Social Media]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,7 +88,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

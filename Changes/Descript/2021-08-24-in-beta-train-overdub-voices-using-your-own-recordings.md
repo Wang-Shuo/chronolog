@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: aca06412efb7c91c23a866a195e1c3689be93fc8702429956e24336ac28cd5dc
+machine_hash: 1ff9143be4a7a4707275b79c260da0c34195d2f23702e1461ad921b3b7953ab3
 product: descript
 product_name: Descript
 record:
@@ -62,6 +62,8 @@ type: change
 # In Beta: Train Overdub Voices using your own recordings
 
 **Descript** · 2021-08-24 · [[Themes/voice|Voice and Audio]] · Launch · [Official source](https://feedback.descript.com/changelog/version-21-release) · from [[Releases/Descript/descript-2021-08-24-6390c9bd4a4a0d64fa56454c-6699b120|Version 21 Release]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -90,7 +92,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

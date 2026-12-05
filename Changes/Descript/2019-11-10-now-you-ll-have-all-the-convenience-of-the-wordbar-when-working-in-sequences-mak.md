@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 87303e43c0420d7495dd8a6a7eab80af41c2fbc079090a9e18907ab9dddb6ae8
+machine_hash: 75805e94f2e5104e416428df0d6a1d81c82da5e487f42ca3f79b641fb16bdaea
 product: descript
 product_name: Descript
 record:
@@ -61,6 +61,8 @@ type: change
 # Words now appear in transcribed Clips inside the Sequencer
 
 **Descript** · 2019-11-10 · [[Themes/editor-experience|Editor Experience]] · [Official source](https://feedback.descript.com/changelog/words-now-appear-in-transcribed-clips-inside-the-sequencer) · from [[Releases/Descript/descript-2019-11-10-5dc1cfe2a9c3105ff1ad4998-04e24a27|Words now appear in transcribed Clips inside the Sequencer]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -77,13 +79,13 @@ type: change
 ## Nearby in Editor Experience
 
 - Earlier: 2019-10-14 · Descript · [[Changes/Descript/2019-10-14-to-edit-the-speaker-label-on-a-single-paragraph-hold-shift-and-press-enter-or-sh|Hold Shift to add Speaker Label to just one paragraph]]
-- Later: 2020-04-07 · Notion · [[Changes/Notion/2020-04-07-2-editor-experience-changes-in-better-ipad-app|2 Editor Experience changes in Better iPad app]]
+- Later: 2019-12-18 · Descript · [[Changes/Descript/2019-12-18-makes-it-easier-to-work-with-music-at-the-top-of-a-composition|Drag pinned tracks into negative time -]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

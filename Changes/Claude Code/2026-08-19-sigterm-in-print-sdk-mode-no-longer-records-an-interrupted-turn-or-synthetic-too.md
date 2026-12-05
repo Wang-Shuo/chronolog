@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: a0d507dab6eb7e4cb04f61f2f6478e4e326215ba7dca5f2ecae75813868bebab
+machine_hash: 5cd70ea18d78dd36351ca757a121c3ad41415818b7ae35d669766bb468f8545c
 product: claude-code
 product_name: Claude Code
 record:
@@ -47,8 +47,9 @@ record:
     tool…
   type: change
 related_changes:
+- '[[Changes/Cursor/2026-08-17-app-extensions-for-cursor-repos|App extensions for
+  Cursor repos]]'
 - '[[Changes/Cursor/2026-08-17-settings|Settings]]'
-- '[[Changes/ElevenLabs/2026-08-17-sdk-releases|SDK Releases]]'
 - '[[Changes/Codex CLI/2026-08-18-57-apps-and-integrations-changes-in-rust-v0-148-0|57
   Apps and Integrations changes in rust-v0.148.0]]'
 source_release: '[[Releases/Claude Code/claude-code-2026-08-19-v2-1-236-github-373272539-bbbacf79|claude-code-2026-08-19-v2-1-236-github-373272539-bbbacf79]]'
@@ -63,6 +64,8 @@ type: change
 # SIGTERM in print/SDK mode no longer records an interrupted turn or synthetic tool…
 
 **Claude Code** · 2026-08-19 · [[Themes/apps-integrations|Apps and Integrations]] · [Official source](https://github.com/anthropics/claude-code/releases/tag/v2.1.236) · from [[Releases/Claude Code/claude-code-2026-08-19-v2-1-236-github-373272539-bbbacf79|v2.1.236]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -95,7 +98,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

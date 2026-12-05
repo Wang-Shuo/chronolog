@@ -2,8 +2,8 @@
 changes_count: 1
 date: '2021-11-26'
 description: 'Synthesia release Video embeds on 2021-11-26: 1 tracked change across
-  Multimodal Input'
-machine_hash: 5f310cf7b735dc6ae0118012aeea3388ddbb3d469f92c1f387cbe1ac345aeef1
+  Apps and Integrations'
+machine_hash: fd0e9e73b4b37663615a5d17c8a3ac111b0494e3b8b2067d7fd5d011a2b70077
 product: synthesia
 product_name: Synthesia
 record:
@@ -44,5 +44,5 @@ Tracked 1 card from 1 candidate line.
 
 ## Change Cards
 <!-- chronolog:begin region="cards" -->
-- [[Changes/Synthesia/2021-11-26-you-can-now-embed-synthesia-videos-directly-on-your-website-edits-in-studio-upda|Video embeds]] · Multimodal Input
+- [[Changes/Synthesia/2021-11-26-you-can-now-embed-synthesia-videos-directly-on-your-website-edits-in-studio-upda|Video embeds]] · Apps and Integrations
 <!-- chronolog:end -->

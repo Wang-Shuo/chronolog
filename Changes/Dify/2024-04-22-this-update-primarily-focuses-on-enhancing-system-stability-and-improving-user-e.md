@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: e671da623f221e5d22f1b2c0fade1e5a5c88c744116b2b3cde6b50eb00e65bfd
+machine_hash: 887e0447f8de20d71ca7367921a9a9759b196db6c489f5908f9fd532d4c271df
 product: dify
 product_name: Dify
 record:
@@ -62,6 +62,8 @@ type: change
 # This update primarily focuses on enhancing system stability and improving user experience
 
 **Dify** · 2024-04-22 · [[Themes/reliability-performance|Reliability and Performance]] · [Official source](https://github.com/langgenius/dify/releases/tag/0.6.4) · from [[Releases/Dify/dify-2024-04-22-0-6-4-github-152123987-3926aab5|v0.6.4]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -92,7 +94,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

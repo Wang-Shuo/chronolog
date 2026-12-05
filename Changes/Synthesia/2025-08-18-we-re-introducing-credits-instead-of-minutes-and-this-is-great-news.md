@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: b0bf42b1c4bde57f919bf7f5c76c9c4c8873f79f7a275ccabe6da3bae81326aa
+machine_hash: 23a3649b8a0196fe532f2b960eb583f230dbb394dfedc26e5e2c33f979bba6ba
 product: synthesia
 product_name: Synthesia
 record:
@@ -60,6 +60,8 @@ type: change
 # Introducing credits instead of minutes
 
 **Synthesia** · 2025-08-18 · [[Themes/pricing-model|Pricing Model]] · Launch · [Official source](https://www.synthesia.io/updates/introducing-credits-instead-of-minutes) · from [[Releases/Synthesia/synthesia-2025-08-18-https-www-synthesia-io-updates-introducing-credits-instead-of-mi-533ffecf|Introducing credits instead of minutes]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -82,7 +84,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

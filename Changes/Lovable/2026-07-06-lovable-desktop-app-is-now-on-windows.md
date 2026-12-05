@@ -1,23 +1,23 @@
 ---
 card_id: lovable-2026-07-06-7c1976
 date: '2026-07-06'
-description: 'Lovable · 2026-07-06 · Mobile and Desktop: The [Lovable desktop app](https://docs.lovable.dev/integrations/desktop-app.md)
+description: 'Lovable · 2026-07-06 · Apps and Integrations: The [Lovable desktop app](https://docs.lovable.dev/integrations/desktop-app.md)
   is now available on Windows…'
 diffusion:
-  first_in_tracked: '[[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command
-    + R to insert a speaker label (ctrl + R on Windows)]]'
+  first_in_tracked: '[[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If
+    you have a recording with each speaker with a different microphone, or saved…]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 2794
+  lag_days: 2761
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
-  theme: mobile-desktop
+  theme: apps-integrations
   tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: expansion
-machine_hash: a9eeb495f1fd9d522fda072f575d47694cb97fa7641aa20c41932934cbc13ba1
+machine_hash: e48f12d79bfa9b8b25360d9d0369c51d107817584cd6f6620255d0de709cbd55
 product: lovable
 product_name: Lovable
 record:
@@ -44,18 +44,18 @@ record:
   slug: lovable-desktop-app-is-now-on-windows
   source_release: lovable-2026-07-06-2026-07-06-2f81327c
   source_type: lovable_changelog
-  theme: mobile-desktop
+  theme: apps-integrations
+  theme_resolution: semantic-boundary-review-v1
   title: Lovable Desktop app is now on Windows
   type: change
 related_changes:
-- '[[Changes/Replit/2026-07-03-the-redesigned-replit-desktop-app|The redesigned Replit
-  Desktop App]]'
-- '[[Changes/Windsurf/2026-07-04-devin-desktop|Devin Desktop]]'
-- '[[Changes/Kimi Code/2026-07-06-3-mobile-and-desktop-changes-in-kimi-code-0-23-0|3
-  Mobile and Desktop changes in Kimi Code 0.23.0]]'
+- '[[Changes/Replit/2026-07-03-integrations|Integrations]]'
+- '[[Changes/Claude Code/2026-07-06-improved-mcp-error-messages-clearer-error-when-a-server-config-has-url-but-no-ty|Improved
+  MCP error messages]]'
+- '[[Changes/ElevenLabs/2026-07-06-elevenagents|ElevenAgents]]'
 source_release: '[[Releases/Lovable/lovable-2026-07-06-2026-07-06-2f81327c|lovable-2026-07-06-2026-07-06-2f81327c]]'
 source_type: lovable_changelog
-theme: mobile-desktop
+theme: apps-integrations
 title: Lovable Desktop app is now on Windows
 type: change
 ---
@@ -63,7 +63,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # Lovable Desktop app is now on Windows
 
-**Lovable** · 2026-07-06 · [[Themes/mobile-desktop|Mobile and Desktop]] · Expansion · [Official source](https://docs.lovable.dev/changelog) · from [[Releases/Lovable/lovable-2026-07-06-2026-07-06-2f81327c|Lovable updates — 2026-07-06]]
+**Lovable** · 2026-07-06 · [[Themes/apps-integrations|Apps and Integrations]] · Expansion · [Official source](https://docs.lovable.dev/changelog) · from [[Releases/Lovable/lovable-2026-07-06-2026-07-06-2f81327c|Lovable updates — 2026-07-06]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -79,16 +81,16 @@ type: change
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Mobile and Desktop
+## Nearby in Apps and Integrations
 
-- Earlier: 2026-07-06 · Kimi Code · [[Changes/Kimi Code/2026-07-06-3-mobile-and-desktop-changes-in-kimi-code-0-23-0|3 Mobile and Desktop changes in Kimi Code 0.23.0]]
-- Later: 2026-07-06 · OpenCode · [[Changes/OpenCode/2026-07-06-14-mobile-and-desktop-changes-in-v1-17-14|14 Mobile and Desktop changes in v1.17.14]]
+- Earlier: 2026-07-06 · ElevenLabs · [[Changes/ElevenLabs/2026-07-06-elevenagents|ElevenAgents]]
+- Later: 2026-07-06 · OpenCode · [[Changes/OpenCode/2026-07-06-core-fixed-paginated-mcp-tool-catalogs-losing-tool-metadata-and-output-schema-va|Core Fixed paginated MCP tool catalogs losing tool metadata and output schema validation]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

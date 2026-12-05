@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 7d21fda0ffcf7fe3cffdcfd4a9f14da852ada137e1265f433ecc092fc6657f96
+machine_hash: a0829bf5d6a2a0cd004bfbecc2f5ef383673cd5d6940ae1d096e4b8af67ab9fe
 product: midjourney
 product_name: Midjourney
 record:
@@ -53,9 +53,9 @@ record:
   title: Lots of editor improvements
   type: change
 related_changes:
-- '[[Changes/Replit/2025-04-18-dev-preview-url-education|Dev preview URL education]]'
 - '[[Changes/Cline/2025-04-19-add-ability-to-edit-past-messages-with-options-to-restore-your-workspace-back-to|Add
   ability to edit past messages, with options to restore your workspace back…]]'
+- '[[Changes/Descript/2025-04-22-agent-underlord|Agent Underlord]]'
 - '[[Changes/Dify/2025-04-23-2-editor-experience-changes-in-1-3-0|2 Editor Experience
   changes in 1.3.0]]'
 source_release: '[[Releases/Midjourney/midjourney-2025-04-23-https-updates-midjourney-com-editor-improvements-a-cbe424a2|midjourney-2025-04-23-https-updates-midjourney-com-editor-improvements-a-cbe424a2]]'
@@ -69,6 +69,8 @@ type: change
 # Lots of editor improvements
 
 **Midjourney** · 2025-04-23 · [[Themes/editor-experience|Editor Experience]] · Launch · [Official source](https://updates.midjourney.com/editor-improvements-a/) · from [[Releases/Midjourney/midjourney-2025-04-23-https-updates-midjourney-com-editor-improvements-a-cbe424a2|Editor improvements and more]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -105,7 +107,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

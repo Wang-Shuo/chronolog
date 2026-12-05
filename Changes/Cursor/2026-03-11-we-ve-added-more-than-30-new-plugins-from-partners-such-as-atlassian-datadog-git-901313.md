@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 11c8d92735093dc6dfacb3340a9255b87ef6028ba768ad9af19b33088c318e91
+machine_hash: 20f49437cb59209ec24ec2e1b88577d8c2a451a2166286f1857ac1f30f51b8f8
 product: cursor
 product_name: Cursor
 record:
@@ -71,6 +71,8 @@ type: change
 # New Plugins on the Cursor Marketplace
 
 **Cursor** · 2026-03-11 · [[Themes/apps-integrations|Apps and Integrations]] · [Official source](https://cursor.com/changelog/03-11-26) · from [[Releases/Cursor/cursor-2026-03-11-new-plugins-on-the-cursor-marketplace-https-cursor-com-changelog-f5d077c3|New Plugins on the Cursor Marketplace]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -97,7 +99,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

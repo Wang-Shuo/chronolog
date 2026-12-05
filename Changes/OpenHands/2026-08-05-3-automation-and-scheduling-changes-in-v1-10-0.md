@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 1d0da8a21d5eaeb8b287d6d700c45d8a8190d4d0ba3f02047bf6c8c6199c7ae1
+machine_hash: bedf21aeb1e30ee90d21a2a767cd3c3f5efb91f1e5537de1a103da6476e3f21b
 product: openhands
 product_name: OpenHands
 record:
@@ -61,6 +61,8 @@ type: change
 # 3 Automation and Scheduling changes in v1.10.0
 
 **OpenHands** · 2026-08-05 · [[Themes/automation-scheduling|Automation and Scheduling]] · Digest · [Official source](https://github.com/OpenHands/OpenHands/releases/tag/v1.10.0) · from [[Releases/OpenHands/openhands-2026-08-05-v1-10-0-github-365644892-3a7bd834|v1.10.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -81,7 +83,7 @@ Source: https://github.com/OpenHands/OpenHands/releases/tag/v1.10.0
 - [[Changes/OpenHands/2026-08-05-ci-require-frontend-screenshot-video-and-checked-human-tested-box-by-all-hands-b|ci: require frontend screenshot/video and checked human-tested box]] · Multimodal Input
 - [[Changes/OpenHands/2026-08-05-chore-bump-openhands-extensions-to-0-16-0-by-hieptl-in-https-github-com-openhand|chore: bump @openhands/extensions to 0.16.0]] · Apps and Integrations
 - [[Changes/OpenHands/2026-08-05-feat-set-canvas-default-model-to-glm-5-2-by-juanmichelini-in-https-github-com-op|feat: set Canvas default model to GLM 5.2]] · Files and Data
-- [[Changes/OpenHands/2026-08-05-chore-deps-bump-monaco-editor-from-0-55-1-to-0-56-0-in-the-monaco-group-across-1|chore(deps): bump monaco-editor from 0.55.1 to 0.56.0 in the monaco group across 1…]] · Editor Experience
+- [[Changes/OpenHands/2026-08-05-chore-deps-bump-monaco-editor-from-0-55-1-to-0-56-0-in-the-monaco-group-across-1|chore(deps): bump monaco-editor from 0.55.1 to 0.56.0 in the monaco group across 1…]] · Developer Workflow
 - [[Changes/OpenHands/2026-08-05-11-other-changes-in-v1-10-0|11 other changes in v1.10.0]] · Other changes
 <!-- chronolog:end -->
 
@@ -95,7 +97,7 @@ Source: https://github.com/OpenHands/OpenHands/releases/tag/v1.10.0
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-change-gain-with-volume-automation|Change gain, with volume automation]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-change-gain-with-volume-automation|Change gain, with volume automation]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

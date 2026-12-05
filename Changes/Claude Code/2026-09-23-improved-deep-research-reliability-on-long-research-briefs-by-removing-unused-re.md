@@ -1,24 +1,23 @@
 ---
 card_id: claude-code-2026-09-23-b4f28b
 date: '2026-09-23'
-description: 'Claude Code · 2026-09-23 · Search and Browsing: Improved `/deep-research`
-  reliability on long research briefs by removing unused required fields from the
-  scope…'
+description: 'Claude Code · 2026-09-23 · Reliability and Performance: Improved `/deep-research`
+  reliability on long research briefs by removing unused required fields from…'
 diffusion:
-  first_in_tracked: '[[Changes/Descript/2020-05-28-added-ability-to-batch-delete-ignore-search-results|Added
-    ability to batch delete/ignore search results]]'
+  first_in_tracked: '[[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening
+    Projects is now much faster]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 2309
+  lag_days: 2865
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
-  theme: search-browsing
+  theme: reliability-performance
   tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 2afa33b4a6c3d63ec5b77f7df01be780cbec8dab57ae9c9c3f2d7755695e3f7d
+machine_hash: 7e26f122e6845c6b389e3744592c1d3888e7dcb10a415cf2ec0d353ca4a7f5e9
 product: claude-code
 product_name: Claude Code
 record:
@@ -39,20 +38,28 @@ record:
   slug: improved-deep-research-reliability-on-long-research-briefs-by-removing-unused-re
   source_release: claude-code-2026-09-23-v2-1-281-github-394877414-9173ae95
   source_type: github_releases
-  theme: search-browsing
+  theme: reliability-performance
+  theme_resolution: evidence-bound-semantic-review-v1
+  theme_review:
+    rationale: The change improves deep-research reliability; research is the affected
+      workflow.
+    reviewed_on: '2026-11-10'
+    reviewer: Codex · archived-evidence semantic review
+    source_sha256: 5fcc3836c962c031e6ce93dcedcfccbc61a8f7080ee309d7053905b7a0a3aa28
+    theme: reliability-performance
   title: Improved `/deep-research` reliability on long research briefs by removing
     unused…
   type: change
 related_changes:
-- '[[Changes/AnythingLLM/2026-09-22-7-search-and-browsing-changes-in-v1-16-2|7 Search
-  and Browsing changes in v1.16.2]]'
-- '[[Changes/AnythingLLM/2026-09-22-x-web-browsing-is-now-enabled-by-default-for-agents|x
-  Web browsing is now enabled by default for agents]]'
-- '[[Changes/Codex CLI/2026-09-22-2-search-and-browsing-changes-in-rust-v0-156-0|2
-  Search and Browsing changes in rust-v0.156.0]]'
+- '[[Changes/AnythingLLM/2026-09-22-x-mistral-embeddings-are-now-batched-making-large-document-embedding-significant|x
+  Mistral embeddings are now batched, making large document embedding…]]'
+- '[[Changes/Codex CLI/2026-09-22-45960-tag-memory-usage-telemetry-with-the-memory-version-jif-oai|♯45960
+  Tag memory usage telemetry with the memory version @jif-oai]]'
+- '[[Changes/Google Antigravity/2026-09-22-discovering-skills-and-other-customizations-is-now-dramatically-faster-on-large|Discovering
+  skills and other customizations is now dramatically faster on large…]]'
 source_release: '[[Releases/Claude Code/claude-code-2026-09-23-v2-1-281-github-394877414-9173ae95|claude-code-2026-09-23-v2-1-281-github-394877414-9173ae95]]'
 source_type: github_releases
-theme: search-browsing
+theme: reliability-performance
 title: Improved /deep-research reliability on long research briefs by removing unused…
 type: change
 ---
@@ -60,7 +67,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # Improved `/deep-research` reliability on long research briefs by removing unused…
 
-**Claude Code** · 2026-09-23 · [[Themes/search-browsing|Search and Browsing]] · [Official source](https://github.com/anthropics/claude-code/releases/tag/v2.1.281) · from [[Releases/Claude Code/claude-code-2026-09-23-v2-1-281-github-394877414-9173ae95|v2.1.281]]
+**Claude Code** · 2026-09-23 · [[Themes/reliability-performance|Reliability and Performance]] · [Official source](https://github.com/anthropics/claude-code/releases/tag/v2.1.281) · from [[Releases/Claude Code/claude-code-2026-09-23-v2-1-281-github-394877414-9173ae95|v2.1.281]]
+
+Theme classification reviewed: 2026-11-10 · Codex · archived-evidence semantic review. This is not a capability launch-date review.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,16 +95,16 @@ type: change
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Search and Browsing
+## Nearby in Reliability and Performance
 
-- Earlier: 2026-09-22 · Codex CLI · [[Changes/Codex CLI/2026-09-22-2-search-and-browsing-changes-in-rust-v0-156-0|2 Search and Browsing changes in rust-v0.156.0]]
-- Later: 2026-09-23 · Microsoft 365 Copilot · [[Changes/Microsoft 365 Copilot/2026-09-23-see-email-attachments-as-pills-in-copilot-search-results-windows-web-microsoft-3|See email attachments as pills in Copilot search results Windows…]]
+- Earlier: 2026-09-22 · Google Antigravity · [[Changes/Google Antigravity/2026-09-22-discovering-skills-and-other-customizations-is-now-dramatically-faster-on-large|Discovering skills and other customizations is now dramatically faster on large…]]
+- Later: 2026-09-23 · Cursor · [[Changes/Cursor/2026-09-23-deploy-tracking|Deploy tracking]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-05-28 · Descript · [[Changes/Descript/2020-05-28-added-ability-to-batch-delete-ignore-search-results|Added ability to batch delete/ignore search results]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

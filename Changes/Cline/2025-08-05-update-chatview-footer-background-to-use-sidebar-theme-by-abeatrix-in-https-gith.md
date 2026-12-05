@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: e58780caa064f64617a442067500cbfa4ca42a9f0436dc0f39ffa5777facd052
+machine_hash: 144e13a1fd9194def5d75dc5b67860469299b0a7ea7a958a103bb644e017300e
 product: cline
 product_name: Cline
 record:
@@ -59,6 +59,8 @@ type: change
 # Update ChatView footer background to use sidebar theme
 
 **Cline** · 2025-08-05 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://github.com/cline/cline/releases/tag/v3.20.9) · from [[Releases/Cline/cline-2025-08-05-v3-20-9-github-237738774-2aa14d1a|v3.20.9]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -85,7 +87,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: cd13e7ef7cb4d6267c16fb92f59adcd1b894bcb3c8b9ca167b912571d91a3446
+machine_hash: 7f99e84dd381568f8e18965e0488153f94bcf41e15eb19c8a2d669f8e12f85ca
 product: ollama
 product_name: Ollama
 record:
@@ -61,6 +61,8 @@ type: change
 # Hermes Desktop is now available via `ollama launch hermes-desktop` with native…
 
 **Ollama** · 2026-06-07 · [[Themes/mobile-desktop|Mobile and Desktop]] · Launch · [Official source](https://github.com/ollama/ollama/releases/tag/v0.30.7) · from [[Releases/Ollama/ollama-2026-06-07-v0-30-7-github-335267984-96c79b41|v0.30.7]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,7 +89,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

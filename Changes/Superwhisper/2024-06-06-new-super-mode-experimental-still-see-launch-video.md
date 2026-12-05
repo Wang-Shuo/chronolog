@@ -1,23 +1,13 @@
 ---
 card_id: superwhisper-2024-06-06-668b81
 date: '2024-06-06'
-description: 'Superwhisper · 2024-06-06 · Multimodal Input: New Super mode (experimental
+description: 'Superwhisper · 2024-06-06 · Other changes: New Super mode (experimental
   still - see launch video)'
-diffusion:
-  first_in_tracked: '[[Changes/Descript/2018-11-16-descript-now-supports-video|Video
-    Playback]]'
-  inference: No adoption, equivalence, or causation claim.
-  lag_days: 2029
-  relation: same-theme-chronology
-  role: later-observed
-  scope: tracked-products-only
-  theme: multimodal
-  tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 993800e600af04adec0aca6e19204f5c64430cca7768b014373cccddbfedc0f5
+machine_hash: 2a33ea76bdd512bdf5c9a8e903af916a882d2657fa02075f85b9d064b9461047
 product: superwhisper
 product_name: Superwhisper
 record:
@@ -39,20 +29,20 @@ record:
   slug: new-super-mode-experimental-still-see-launch-video
   source_release: superwhisper-2024-06-06-macos-1-36-1-8ebb04b7
   source_type: superwhisper_changelog
-  theme: multimodal
-  theme_matches: []
-  theme_resolution: manual-semantic-rule-v1
+  theme: uncategorized
+  theme_resolution: evidence-bound-semantic-review-v1
+  theme_review:
+    rationale: Super mode is an unexplained feature name with no capability evidence
+      in this excerpt.
+    reviewed_on: '2026-11-10'
+    reviewer: Codex · archived-evidence semantic review
+    source_sha256: a56440d37f003cc574a114b4a38a4b326e18ae5b1c0eaac7da34d42a306f690b
+    theme: uncategorized
   title: New Super mode (experimental still - see launch video)
   type: change
-related_changes:
-- '[[Changes/Raycast/2024-05-08-open-camera-added-a-setting-to-exclude-wallpaper-from-the-photo|Open
-  Camera: Added a setting to exclude wallpaper from the photo]]'
-- '[[Changes/Descript/2024-06-04-import-media-from-a-youtube-and-giphy|Import media
-  from a YouTube and GIPHY]]'
-- '[[Changes/Descript/2024-06-04-media|Media]]'
 source_release: '[[Releases/Superwhisper/superwhisper-2024-06-06-macos-1-36-1-8ebb04b7|superwhisper-2024-06-06-macos-1-36-1-8ebb04b7]]'
 source_type: superwhisper_changelog
-theme: multimodal
+theme: uncategorized
 title: New Super mode (experimental still - see launch video)
 type: change
 ---
@@ -60,7 +50,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # New Super mode (experimental still - see launch video)
 
-**Superwhisper** · 2024-06-06 · [[Themes/multimodal|Multimodal Input]] · [Official source](https://superwhisper.com/changelog?platform=macos) · from [[Releases/Superwhisper/superwhisper-2024-06-06-macos-1-36-1-8ebb04b7|Superwhisper macOS 1.36.1]]
+**Superwhisper** · 2024-06-06 · Other changes · [Official source](https://superwhisper.com/changelog?platform=macos) · from [[Releases/Superwhisper/superwhisper-2024-06-06-macos-1-36-1-8ebb04b7|Superwhisper macOS 1.36.1]]
+
+Theme classification reviewed: 2026-11-10 · Codex · archived-evidence semantic review. This is not a capability launch-date review.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -78,16 +70,11 @@ type: change
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Multimodal Input
 
-- Earlier: 2024-06-04 · Descript · [[Changes/Descript/2024-06-04-media|Media]]
-- Later: 2024-06-19 · Raycast · [[Changes/Raycast/2024-06-19-calendar-you-can-now-join-facetime-and-chorus-ai-video-meetings-right-from-rayca|Calendar: You can now join FaceTime and chorus.ai video meetings right from Raycast]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
-## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

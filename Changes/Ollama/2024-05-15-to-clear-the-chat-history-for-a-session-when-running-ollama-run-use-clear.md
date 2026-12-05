@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: eddd00ae944782db7756bd27bae4eaf1c98bcad92ffe3980f44687b022ba9543
+machine_hash: f7d93f516190f599e88b809110dafee81cc0e9b2f4933f342c82a36669128844
 product: ollama
 product_name: Ollama
 record:
@@ -60,6 +60,8 @@ type: change
 # To clear the chat history for a session when running `ollama run`, use `/clear`
 
 **Ollama** · 2024-05-15 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://github.com/ollama/ollama/releases/tag/v0.1.38) · from [[Releases/Ollama/ollama-2024-05-15-v0-1-38-github-155764609-cc812676|v0.1.38]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,7 +88,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

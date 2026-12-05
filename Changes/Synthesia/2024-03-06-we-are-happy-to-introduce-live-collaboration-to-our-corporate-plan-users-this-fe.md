@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: b2a978ff57e8c6c8137c998d3d81ef626d6da2b8c86401a6522f9c8f33b188cf
+machine_hash: ff1c25fd56e3a1b9ae61afb42697b5c28d554c3ec389a08cfd458893d8e8853a
 product: synthesia
 product_name: Synthesia
 record:
@@ -63,6 +63,8 @@ type: change
 # Live Collaboration: co-edit, comment, share
 
 **Synthesia** · 2024-03-06 · [[Themes/video-generation|Video Generation]] · Launch · [Official source](https://www.synthesia.io/updates/live-collaboration-co-edit-comment-share) · from [[Releases/Synthesia/synthesia-2024-03-06-https-www-synthesia-io-updates-live-collaboration-co-edit-commen-ae6d31fb|Live Collaboration: co-edit, comment, share]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -85,7 +87,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-10-21 · Descript · [[Changes/Descript/2020-10-21-descript-now-supports-additional-video-editing-features-to-help-you-create-profe|Descript now supports additional video editing features to help you create…]]
+- Earliest classified record in the tracked set (unreviewed): 2020-10-21 · Descript · [[Changes/Descript/2020-10-21-descript-now-supports-additional-video-editing-features-to-help-you-create-profe|Descript now supports additional video editing features to help you create…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

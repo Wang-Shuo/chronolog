@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 31e732a5b2475e10de0094ed95fb9fa5c88ea14c1caecacbef3fce4960ea509a
+machine_hash: 49d178a5e32a4c380c360a4d3391f0833f42068fb3fcf1507329c316e1ee0c5d
 product: lovable
 product_name: Lovable
 record:
@@ -53,8 +53,8 @@ record:
   title: Restrict workspace access by SSO group
   type: change
 related_changes:
-- '[[Changes/Lovable/2026-07-01-restrict-who-can-download-project-code|Restrict who
-  can download project code]]'
+- '[[Changes/Microsoft 365 Copilot/2026-07-01-copilot-chat-in-outlook-expands-to-reason-over-inbox-calendar-and-enterprise-dat|Copilot
+  Chat in Outlook expands to reason over inbox, calendar, and enterprise data…]]'
 - '[[Changes/Lovable/2026-07-03-workspace-admins-and-owners-can-transfer-projects-again|Workspace
   admins and owners can transfer projects again]]'
 - '[[Changes/OpenHands/2026-07-06-3-enterprise-and-administration-changes-in-1-9-0|3
@@ -70,6 +70,8 @@ type: change
 # Restrict workspace access by SSO group
 
 **Lovable** · 2026-07-07 · [[Themes/enterprise-admin|Enterprise and Administration]] · Launch · [Official source](https://docs.lovable.dev/changelog) · from [[Releases/Lovable/lovable-2026-07-07-2026-07-07-3495f67b|Lovable updates — 2026-07-07]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -103,7 +105,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
+- Earliest classified record in the tracked set (unreviewed): 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

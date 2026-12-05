@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: b76b716e89b55a1b57a5c0624ab4251bddf3657c9094b92455d3921a0d08254c
+machine_hash: de79ebe6938ab643ba43dd765b1d90b683cf5c6ec4cd98a04e3bbc5d0fd60e8c
 product: gemini
 product_name: Gemini
 record:
@@ -85,6 +85,8 @@ type: change
 # Reimagine your photos with a prompt
 
 **Gemini** · 2025-08-26 · [[Themes/image-generation|Image Generation]] · Launch · [Official source](https://gemini.google/us/release-notes/?hl=en) · from [[Releases/Gemini/gemini-2025-08-26-2025-08-26-2cc5c676|Gemini updates — 2025-08-26]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -109,7 +111,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-06-26 · Descript · [[Changes/Descript/2023-06-26-text-to-image-generation|Text-to-image generation]]
+- Earliest classified record in the tracked set (unreviewed): 2023-06-26 · Descript · [[Changes/Descript/2023-06-26-text-to-image-generation|Text-to-image generation]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

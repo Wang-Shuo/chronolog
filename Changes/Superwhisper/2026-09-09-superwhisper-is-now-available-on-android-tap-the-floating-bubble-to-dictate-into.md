@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: expansion
-machine_hash: 0359a8d8e2637a71b52103808e491b2ee91e0f1822defad11c89c977ed20fa8c
+machine_hash: bcd0e966d0d4e479285da5c23a55a87246a6736d1287e531868bb8105ca4eaa1
 product: superwhisper
 product_name: Superwhisper
 record:
@@ -60,6 +60,8 @@ type: change
 # Superwhisper is now available on Android
 
 **Superwhisper** · 2026-09-09 · [[Themes/mobile-desktop|Mobile and Desktop]] · Expansion · [Official source](https://superwhisper.com/changelog?platform=android) · from [[Releases/Superwhisper/superwhisper-2026-09-09-android-0-4-1-e0f534d7|Superwhisper Android 0.4.1]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -82,7 +84,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

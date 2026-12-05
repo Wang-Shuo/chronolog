@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 35715bee760f0c2fde1ee52afcafbe218f0f5ca3dc4abfdd74863880967997fb
+machine_hash: 221526a3ad64b8667f34a862cc5f5a2dd94b43778eb82fd5f141e7167893f3c3
 product: gemini-cli
 product_name: Gemini CLI
 record:
@@ -49,8 +49,8 @@ record:
   title: 5 Apps and Integrations changes in v0.6.0
   type: change
 related_changes:
+- '[[Changes/ElevenLabs/2025-09-22-python-sdk|Python SDK]]'
 - '[[Changes/ElevenLabs/2025-09-22-new-endpoints|New Endpoints]]'
-- '[[Changes/ElevenLabs/2025-09-22-sdk-releases|SDK Releases]]'
 - '[[Changes/Codex CLI/2025-09-23-2-apps-and-integrations-changes-in-rust-v0-40-0|2
   Apps and Integrations changes in rust-v0.40.0]]'
 source_release: '[[Releases/Gemini CLI/gemini-cli-2025-09-24-v0-6-0-github-249519586-83671b5c|gemini-cli-2025-09-24-v0-6-0-github-249519586-83671b5c]]'
@@ -64,6 +64,8 @@ type: change
 # 5 Apps and Integrations changes in v0.6.0
 
 **Gemini CLI** · 2025-09-24 · [[Themes/apps-integrations|Apps and Integrations]] · Digest · [Official source](https://github.com/google-gemini/gemini-cli/releases/tag/v0.6.0) · from [[Releases/Gemini CLI/gemini-cli-2025-09-24-v0-6-0-github-249519586-83671b5c|Release v0.6.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -105,7 +107,7 @@ Source: https://github.com/google-gemini/gemini-cli/releases/tag/v0.6.0
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

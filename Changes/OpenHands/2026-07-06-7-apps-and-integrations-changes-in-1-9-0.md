@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: b908b9a6fb96b007c3902118261cfc15c3014c1ba71a7c78c688c94716a2a0bd
+machine_hash: b1308539f5780b72fb35a81b1a562115f250fcb8fc962c5cc5f0a22c71b0dea3
 product: openhands
 product_name: OpenHands
 record:
@@ -56,7 +56,8 @@ record:
   title: 7 Apps and Integrations changes in 1.9.0
   type: change
 related_changes:
-- '[[Changes/ElevenLabs/2026-07-06-elevenagents|ElevenAgents]]'
+- '[[Changes/Lovable/2026-07-06-lovable-desktop-app-is-now-on-windows|Lovable Desktop
+  app is now on Windows]]'
 - '[[Changes/OpenCode/2026-07-06-core-fixed-paginated-mcp-tool-catalogs-losing-tool-metadata-and-output-schema-va|Core
   Fixed paginated MCP tool catalogs losing tool metadata and output schema validation]]'
 - '[[Changes/OpenCode/2026-07-06-added-a-code-mode-mcp-adapter-for-running-confined-orchestration-scripts-against|Added
@@ -72,6 +73,8 @@ type: change
 # 7 Apps and Integrations changes in 1.9.0
 
 **OpenHands** · 2026-07-06 · [[Themes/apps-integrations|Apps and Integrations]] · Digest · [Official source](https://github.com/OpenHands/OpenHands/releases/tag/1.9.0) · from [[Releases/OpenHands/openhands-2026-07-06-1-9-0-github-349633843-8010776a|1.9.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -121,7 +124,7 @@ Source: https://github.com/OpenHands/OpenHands/releases/tag/1.9.0
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

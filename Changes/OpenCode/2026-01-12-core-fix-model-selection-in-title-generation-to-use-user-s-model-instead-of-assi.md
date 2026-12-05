@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 87d574c072ee98143f9d2f4d2d584add4ef85408eecbba26f1d4c69a24b2840a
+machine_hash: 64de3a0b310e61233692498cd7bd251a9fb7cf33eb5d3c4a9676a4d29393ee1e
 product: opencode
 product_name: OpenCode
 record:
@@ -45,11 +45,10 @@ record:
     of assistant's
   type: change
 related_changes:
-- '[[Changes/OpenCode/2026-01-10-ensure-gpt-5-2-codex-has-variants|Ensure GPT-5.2-codex
-  has variants]]'
 - '[[Changes/OpenCode/2026-01-11-core-exclude-none-variant-for-gpt-5-2-codex|Core
   Exclude ''none'' variant for gpt-5.2-codex]]'
 - '[[Changes/ElevenLabs/2026-01-12-scribe-v2|Scribe v2]]'
+- '[[Changes/ElevenLabs/2026-01-12-mcp-server|MCP Server]]'
 source_release: '[[Releases/OpenCode/opencode-2026-01-12-v1-1-15-8b4beb72|opencode-2026-01-12-v1-1-15-8b4beb72]]'
 source_type: opencode_changelog
 theme: model-support
@@ -62,6 +61,8 @@ type: change
 # Core Fix model selection in title generation to use user's model instead of assistant's
 
 **OpenCode** · 2026-01-12 · [[Themes/model-support|Model Support]] · [Official source](https://opencode.ai/changelog/v1.1.15) · from [[Releases/OpenCode/opencode-2026-01-12-v1-1-15-8b4beb72|v1.1.15]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -85,14 +86,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Model Support
 
-- Earlier: 2026-01-12 · ElevenLabs · [[Changes/ElevenLabs/2026-01-12-scribe-v2|Scribe v2]]
+- Earlier: 2026-01-12 · ElevenLabs · [[Changes/ElevenLabs/2026-01-12-mcp-server|MCP Server]]
 - Later: 2026-01-13 · Cline · [[Changes/Cline/2026-01-13-phase-in-responses-api-usage-instead-of-defaulting-for-every-supported-model|Phase in Responses API usage instead of defaulting for every supported model]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

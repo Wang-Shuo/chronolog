@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: pricing
-machine_hash: be440b5b43f026faf63cbbd739af5da1a7f3e1ac3e03b8c0f95066e9dc5d3181
+machine_hash: dca985856eb65813856a7795c9f7fef635dad67868ecf1ae844daeb110bb2e5b
 product: openclaw
 product_name: OpenClaw
 record:
@@ -65,11 +65,12 @@ record:
     Claude CLI
   type: change
 related_changes:
+- '[[Changes/Claude/2026-10-07-monthly-api-credits-for-max-and-team-plans|Monthly
+  API credits for Max and Team plans]]'
 - '[[Changes/Lovable/2026-10-07-set-credit-usage-limits-and-alerts-for-your-workspace|Set
   credit usage limits and alerts for your workspace]]'
 - '[[Changes/Krea/2026-10-08-let-krea-know-which-workspace-reports-open-source-usage|Let
   Krea know which workspace reports open-source usage]]'
-- '[[Changes/Midjourney/2026-10-08-polish-bugs|POLISH & BUGS]]'
 source_release: '[[Releases/OpenClaw/openclaw-2026-10-08-v2026-9-9-933614cc|openclaw-2026-10-08-v2026-9-9-933614cc]]'
 source_type: openclaw_changelog
 theme: pricing-model
@@ -82,6 +83,8 @@ type: change
 # Claude Haiku 5.5. You can select Haiku 5.5 through the Anthropic API and Claude CLI
 
 **OpenClaw** · 2026-10-08 · [[Themes/pricing-model|Pricing Model]] · Pricing · [Official source](https://docs.openclaw.ai/releases/2026.9.9) · from [[Releases/OpenClaw/openclaw-2026-10-08-v2026-9-9-933614cc|v2026.9.9]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -114,14 +117,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Pricing Model
 
-- Earlier: 2026-10-08 · Midjourney · [[Changes/Midjourney/2026-10-08-polish-bugs|POLISH & BUGS]]
+- Earlier: 2026-10-08 · Krea · [[Changes/Krea/2026-10-08-let-krea-know-which-workspace-reports-open-source-usage|Let Krea know which workspace reports open-source usage]]
 - Later: 2026-10-09 · Claude Code · [[Changes/Claude Code/2026-10-09-updated-cost-the-status-line-max-budget-usd-and-the-sdk-s-cost-figures-to-price|Updated /cost, the status line, --max-budget-usd and the SDK's cost figures…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

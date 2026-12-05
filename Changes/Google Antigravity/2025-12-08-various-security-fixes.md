@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: c26dc511d5a5cdda7798f909501c2618fc6b3ab7b0d4e0adc5db6b100ed20b1d
+machine_hash: a904d84ca138f5ce0d5448ce75286b4d1176948450414d083c1af22018e95697
 product: google-antigravity
 product_name: Google Antigravity
 record:
@@ -41,10 +41,10 @@ record:
   title: Various security fixes
   type: change
 related_changes:
+- '[[Changes/Devin/2025-11-27-enterprise-api-v3-git-permissions-bulk-create-improvements|Enterprise
+  API v3 Git Permissions Bulk Create Improvements]]'
 - '[[Changes/Codex CLI/2025-12-02-9-safety-and-privacy-changes-in-rust-v0-64-0|9 Safety
   and Privacy changes in rust-v0.64.0]]'
-- '[[Changes/Gemini CLI/2025-12-02-improve-code-coverage-for-cli-src-ui-privacy-package-by-megha1188-in-https-githu|Improve
-  code coverage for cli/src/ui/privacy package]]'
 - '[[Changes/Open WebUI/2025-12-02-2-safety-and-privacy-changes-in-v0-6-41|2 Safety
   and Privacy changes in v0.6.41]]'
 source_release: '[[Releases/Google Antigravity/google-antigravity-2025-12-08-rel-ide-1-11-17-cb636781|google-antigravity-2025-12-08-rel-ide-1-11-17-cb636781]]'
@@ -58,6 +58,8 @@ type: change
 # Various security fixes
 
 **Google Antigravity** · 2025-12-08 · [[Themes/safety-privacy|Safety and Privacy]] · [Official source](https://antigravity.google/releases?tab=ide&version=1.11.17) · from [[Releases/Google Antigravity/google-antigravity-2025-12-08-rel-ide-1-11-17-cb636781|IDE v1.11.17 — Secure Mode and Security Fixes]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -83,7 +85,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

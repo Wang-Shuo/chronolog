@@ -4,10 +4,10 @@ date: '2024-05-22'
 description: 'Suno · 2024-05-22 · Music Generation: We''re excited to announce that
   you can search for any public song on Suno. You can search for:'
 diffusion:
-  first_in_tracked: '[[Changes/Descript/2019-12-18-makes-it-easier-to-work-with-music-at-the-top-of-a-composition|Drag
-    pinned tracks into negative time -]]'
+  first_in_tracked: '[[Changes/Descript/2022-06-02-replace-script-track|Replace script
+    track]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 1617
+  lag_days: 720
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 0f1d6b618e961f470e7db9452891a402868e97cdd6d8d87c5fc179a86a615789
+machine_hash: 7384b4e1a69f0a5020d1f90a447b5c82977af7f884454a6030f823000a829e56
 product: suno
 product_name: Suno
 record:
@@ -73,6 +73,8 @@ type: change
 # You can search for any public song on Suno
 
 **Suno** · 2024-05-22 · [[Themes/music-generation|Music Generation]] · Launch · [Official source](https://suno.com/release-notes/public-song-search) · from [[Releases/Suno/suno-2024-05-22-e-public-song-search-e5e00a03|🔎 Public Song Search]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -103,7 +105,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-12-18 · Descript · [[Changes/Descript/2019-12-18-makes-it-easier-to-work-with-music-at-the-top-of-a-composition|Drag pinned tracks into negative time -]]
+- Earliest classified record in the tracked set (unreviewed): 2022-06-02 · Descript · [[Changes/Descript/2022-06-02-replace-script-track|Replace script track]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

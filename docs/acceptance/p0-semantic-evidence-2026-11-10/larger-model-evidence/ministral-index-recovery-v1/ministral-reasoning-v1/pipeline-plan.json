@@ -1,0 +1,29 @@
+{
+  "frozen_at": "2026-11-11T01:14:20.866959+00:00",
+  "purpose": "Follow already-running public download and predeclared local development experiment; no new download, deployment, installation, or independent sample selection",
+  "steps": [
+    "wait existing final download receipt",
+    "verify and freeze method",
+    "six resource samples",
+    "production replay and resource verification",
+    "original133 development run and score",
+    "production replay and verification",
+    "only if more than96 correct: same-method old90 and production scoring/replay"
+  ],
+  "download_wait_maximum_seconds": 5400,
+  "new_independent_samples_selected": false,
+  "candidate_installed": false,
+  "artifacts_sha256": {
+    "_pipeline/semantic-lab/follow_ministral_experiment_v1.py": "62c57d981f096e383fa78b5b72ef4055c433ec391ff28856fce658e0e34627b2",
+    "_pipeline/semantic-lab/ministral_reasoning_v1.py": "a75163f7e7ec14ca98564bf91eaa70146973417f04ece7045cf1e5dc8b3e36f4",
+    "_pipeline/semantic-lab/ministral-reasoning-v1/tokenizer-inspection-v3.json": "cfd62ebe66c68e87dd990c7b9feb490c406859be83ffe0fc91ceaa3cb12279fd",
+    "_pipeline/semantic-lab/ministral-reasoning-v1/native-tokenizer-verification.json": "dd28fde6ed75d88b9734a9841bb2e95bb86abcfb8fbfea9f8f11768430ac78a7",
+    "_pipeline/semantic-lab/ministral-reasoning-v1/parser-verification-final.json": "47274ec7bc69a4b9e42a7f4f470350ae706e5a297ab4fac764ca85ec3f7ffc89",
+    "_pipeline/semantic-lab/model-discovery-v3/download-plan.json": "c74213f0342da22dcde6323b7d4fc6d6a88ffe8408157710cf705f91a3382850",
+    "_pipeline/semantic-lab/replay_frozen_candidates.py": "11933deb1ef15db9792617cdd6e37cd93a1e321aecc986e5cde243de9753ed2f",
+    "_scripts/score_semantic_classification.py": "1510e48fceab40a86081af184294d1c5f083f305cc549a562a66250d7d32f56f",
+    "docs/acceptance/p0-semantic-evidence-2026-11-10/confirmatory-sample.json": "6a702e1787e1b72fea42d199a56c8e9cd7f877c603a66e9ad3b89e4befbe47f5",
+    "docs/acceptance/p0-semantic-evidence-2026-11-10/confirmatory-labels.json": "79aa0ea3b8518f71103f587bb0ea73cda006733820ac11358a7bb9e85ab0956b",
+    "docs/acceptance/p0-semantic-evidence-2026-11-10/evaluation-protocol-v2.json": "4bab3ef14e715ff0bffb5ba40262f91e4b2c99f48b8a70cdfcbbf39e54970f5f"
+  }
+}

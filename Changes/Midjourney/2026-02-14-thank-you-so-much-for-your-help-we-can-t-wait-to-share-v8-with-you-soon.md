@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: cc3cd2d04e29ec02a6d9171b6c5af1edb2eccc69d9875a87392ee8e632fc82d0
+machine_hash: 036e5b2fd517ce033a247ef4e010fbeef777a6ef8fc586c80c2569b128093370
 product: midjourney
 product_name: Midjourney
 record:
@@ -44,7 +44,8 @@ record:
   title: Thank you so much for your help!
   type: change
 related_changes:
-- '[[Changes/Windsurf/2026-02-12-enterprise-team-improvements|Enterprise & Team Improvements]]'
+- '[[Changes/Open WebUI/2026-02-12-2-collaboration-changes-in-v0-8-0|2 Collaboration
+  changes in v0.8.0]]'
 - '[[Changes/ChatGPT/2026-02-13-cleaner-select-all-behavior-cmd-a-cmd-a-now-selects-only-the-conversation-conten|Cleaner
   “Select All” behavior (Cmd+A)]]'
 - '[[Changes/Devin/2026-02-13-skills-support|Skills Support]]'
@@ -59,6 +60,8 @@ type: change
 # Thank you so much for your help!
 
 **Midjourney** · 2026-02-14 · [[Themes/collaboration|Collaboration]] · Launch · [Official source](https://updates.midjourney.com/v8-rating-party/) · from [[Releases/Midjourney/midjourney-2026-02-14-https-updates-midjourney-com-v8-rating-party-4b343b86|V8 Rating Party!]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -83,7 +86,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
+- Earliest classified record in the tracked set (unreviewed): 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

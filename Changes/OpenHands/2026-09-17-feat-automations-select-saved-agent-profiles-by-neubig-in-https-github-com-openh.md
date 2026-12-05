@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: change
-machine_hash: a93c69f71cca129ff7438fbe2a730a7658837b517ae30aabfd7521ea0667ba79
+machine_hash: 7c44401032d4f11a4d9b319f40e961f3ed38f3451dec95a7fd2a4ad175c5a38c
 product: openhands
 product_name: OpenHands
 record:
@@ -69,6 +69,8 @@ type: change
 # feat(automations): select saved agent profiles
 
 **OpenHands** · 2026-09-17 · [[Themes/automation-scheduling|Automation and Scheduling]] · [Official source](https://github.com/OpenHands/OpenHands/releases/tag/v1.20.0) · from [[Releases/OpenHands/openhands-2026-09-17-v1-20-0-github-390502317-9763b11e|v1.20.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -95,7 +97,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-change-gain-with-volume-automation|Change gain, with volume automation]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-change-gain-with-volume-automation|Change gain, with volume automation]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

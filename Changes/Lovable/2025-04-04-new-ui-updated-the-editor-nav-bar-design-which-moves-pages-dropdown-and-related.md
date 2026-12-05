@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: f53c403f2496697158d32e121fadc51953c52575cb21f82d18786d0c6f093e1b
+machine_hash: 8b58600fcc49d2ac9dc5e00b1d9768680e9e0639b38cb53554100748319a3a76
 product: lovable
 product_name: Lovable
 record:
@@ -61,6 +61,8 @@ type: change
 # **New UI:** Updated the editor nav bar design, which moves pages dropdown…
 
 **Lovable** · 2025-04-04 · [[Themes/editor-experience|Editor Experience]] · [Official source](https://docs.lovable.dev/changelog) · from [[Releases/Lovable/lovable-2025-04-04-2025-04-04-fa12a476|Lovable updates — 2025-04-04]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,7 +89,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

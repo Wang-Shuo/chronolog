@@ -1,23 +1,23 @@
 ---
 card_id: devin-2026-10-09-f0c527
 date: '2026-10-09'
-description: 'Devin · 2026-10-09 · Apps and Integrations: Most user preferences (dismissed
-  banners, Review scope, sidebar and wiki toggles, last repository selection, and…'
+description: 'Devin · 2026-10-09 · Memory and Personalization: Most user preferences
+  (dismissed banners, Review scope, sidebar and wiki toggles, last repository selection…'
 diffusion:
-  first_in_tracked: '[[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If
-    you have a recording with each speaker with a different microphone, or saved…]]'
+  first_in_tracked: '[[Changes/ChatGPT/2023-07-20-we-re-starting-to-roll-out-custom-instructions-giving-you-more-control-over-chat-37833c|Custom
+    instructions are rolling out in beta]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 2856
+  lag_days: 1177
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
-  theme: apps-integrations
+  theme: memory
   tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: b8304fb18599fd5fd47643a9b7049498e5d5ef578fe37a19c3eb9cbe69098a09
+machine_hash: 0455c3a7a689c18955ad1f86f36c359c16381a766fbeaca114bd4d503f820ca0
 product: devin
 product_name: Devin
 record:
@@ -42,17 +42,25 @@ record:
   slug: user-preferences-sync-across-apps-and-devices
   source_release: devin-2026-10-09-2026-10-09-58884c93
   source_type: devin_changelog
-  theme: apps-integrations
+  theme: memory
+  theme_resolution: semantic-boundary-review-v1
+  theme_review:
+    rationale: User preferences persist and synchronize across sessions/devices; no
+      external integration is introduced.
+    reviewed_on: '2026-11-10'
+    reviewer: Codex · archived-evidence semantic review
+    source_sha256: d26b033ebfe60fdd487f93925a6c71ecc9980dab7ec20fa3ad788b106402e078
+    theme: memory
   title: User preferences sync across apps and devices
   type: change
 related_changes:
-- '[[Changes/Claude Code/2026-10-09-3-apps-and-integrations-changes-in-v2-1-296|3
-  Apps and Integrations changes in v2.1.296]]'
-- '[[Changes/Devin/2026-10-09-microsoft-365-mcp|Microsoft 365 MCP]]'
-- '[[Changes/Devin/2026-10-09-atlassian-mcp-v2-endpoint|Atlassian MCP v2 endpoint]]'
+- '[[Changes/Midjourney/2026-10-08-organization-improvements|ORGANIZATION IMPROVEMENTS]]'
+- '[[Changes/OpenClaw/2026-10-08-2-memory-and-personalization-changes-in-v2026-9-9|2
+  Memory and Personalization changes in v2026.9.9]]'
+- '[[Changes/Devin/2026-10-09-memory-and-dreaming|Memory and dreaming]]'
 source_release: '[[Releases/Devin/devin-2026-10-09-2026-10-09-58884c93|devin-2026-10-09-2026-10-09-58884c93]]'
 source_type: devin_changelog
-theme: apps-integrations
+theme: memory
 title: User preferences sync across apps and devices
 type: change
 ---
@@ -60,7 +68,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # User preferences sync across apps and devices
 
-**Devin** · 2026-10-09 · [[Themes/apps-integrations|Apps and Integrations]] · Launch · [Official source](https://docs.devin.ai/release-notes/2026) · from [[Releases/Devin/devin-2026-10-09-2026-10-09-58884c93|Devin updates — 2026-10-09]]
+**Devin** · 2026-10-09 · [[Themes/memory|Memory and Personalization]] · Launch · [Official source](https://docs.devin.ai/release-notes/2026) · from [[Releases/Devin/devin-2026-10-09-2026-10-09-58884c93|Devin updates — 2026-10-09]]
+
+Theme classification reviewed: 2026-11-10 · Codex · archived-evidence semantic review. This is not a capability launch-date review.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -90,20 +100,20 @@ type: change
 - [[Changes/Devin/2026-10-09-transcript-diff-cards-for-large-edits|Transcript diff cards for large edits]] · Editor Experience
 - [[Changes/Devin/2026-10-09-devin-wiki-in-thai|Devin Wiki in Thai]] · Enterprise and Administration
 - [[Changes/Devin/2026-10-09-failure-notification-backoff|Failure notification backoff]] · Automation and Scheduling
-- [[Changes/Devin/2026-10-09-microsoft-teams|Microsoft Teams]] · Collaboration
+- [[Changes/Devin/2026-10-09-microsoft-teams|Microsoft Teams]] · Enterprise and Administration
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Apps and Integrations
+## Nearby in Memory and Personalization
 
-- Earlier: 2026-10-09 · Claude Code · [[Changes/Claude Code/2026-10-09-3-apps-and-integrations-changes-in-v2-1-296|3 Apps and Integrations changes in v2.1.296]]
-- Later: 2026-10-09 · GitHub Copilot CLI · [[Changes/GitHub Copilot CLI/2026-10-09-managed-plugin-setup-retries-hourly-or-after-policy-changes-instead-of-on-every|Managed plugin setup retries hourly or after policy changes instead of on every…]]
+- Earlier: 2026-10-08 · OpenClaw · [[Changes/OpenClaw/2026-10-08-2-memory-and-personalization-changes-in-v2026-9-9|2 Memory and Personalization changes in v2026.9.9]]
+- Later: 2026-10-10 · Open WebUI · [[Changes/Open WebUI/2026-10-10-2-memory-and-personalization-changes-in-v0-12-0|2 Memory and Personalization changes in v0.12.0]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-20 · ChatGPT · [[Changes/ChatGPT/2023-07-20-we-re-starting-to-roll-out-custom-instructions-giving-you-more-control-over-chat-37833c|Custom instructions are rolling out in beta]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

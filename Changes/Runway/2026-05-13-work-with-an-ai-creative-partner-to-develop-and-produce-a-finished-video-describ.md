@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 993d9f8b722a9e5c26a931cccc26b4f82211f7c92f71e210f73fb04b2231d729
+machine_hash: 4cd90cddd6138d5a69dd84030c952df90e0267a13f9c1601cf492cb2cdc80642
 product: runway
 product_name: Runway
 record:
@@ -63,6 +63,8 @@ type: change
 # Runway Agent
 
 **Runway** · 2026-05-13 · [[Themes/multimodal|Multimodal Input]] · [Official source](https://runway.com/changelog) · from [[Releases/Runway/runway-2026-05-13-2026-05-13-runway-agent-c6b137b0|Runway Agent]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -85,7 +87,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

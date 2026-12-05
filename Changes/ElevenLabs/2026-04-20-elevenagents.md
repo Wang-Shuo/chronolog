@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: launch
-machine_hash: 863620581dceb39e99e6fe8d583f52e6131e40a65f0c0a2c8f3ebd32749d7197
+machine_hash: 5e483eeaf8a3dffbca2090d8ee5007e62c2ee952de58bbac07849e0d41416054
 product: elevenlabs
 product_name: ElevenLabs
 record:
@@ -109,6 +109,8 @@ type: change
 # ElevenAgents
 
 **ElevenLabs** · 2026-04-20 · [[Themes/agent-mode|Agent Mode]] · Launch · [Official source](https://elevenlabs.io/docs/changelog/2026/4/20) · from [[Releases/ElevenLabs/elevenlabs-2026-04-20-2026-04-20-9278926e|ElevenLabs updates — 2026-04-20]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -162,7 +164,6 @@ type: change
 
 - [[Changes/ElevenLabs/2026-04-20-speech-to-text|Speech to Text]] · Voice and Audio
 - [[Changes/ElevenLabs/2026-04-20-text-to-dialogue|Text to Dialogue]] · Files and Data
-- [[Changes/ElevenLabs/2026-04-20-sdk-releases|SDK Releases]] · Apps and Integrations
 - [[Changes/ElevenLabs/2026-04-20-workspaces|Workspaces]] · Pricing Model
 - [[Changes/ElevenLabs/2026-04-20-speech-to-text-c85018|Speech to Text]] · Voice and Audio
 - [[Changes/ElevenLabs/2026-04-20-elevenagents-d2ebb2|ElevenAgents]] · Memory and Personalization
@@ -179,7 +180,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 8b9448fb045ad9059ee108b04d49c603de9cf0e6bc569b93e5986491339de40e
+machine_hash: 49e6147db35a9aa429ec63286c6fa24c70b168dc8cea2b2fca7cb874efb0b1c8
 product: cline
 product_name: Cline
 record:
@@ -63,6 +63,8 @@ type: change
 # Reclaim idle plugin sandbox processes instead of leaving them running for the life…
 
 **Cline** · 2026-08-14 · [[Themes/safety-privacy|Safety and Privacy]] · [Official source](https://github.com/cline/cline/releases/tag/v4.1.10) · from [[Releases/Cline/cline-2026-08-14-v4-1-10-github-370718211-daf3638f|v4.1.10]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -90,7 +92,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ coverage:
 created: '2026-01-13'
 date: '2026-11-04'
 description: 'Microsoft 365 Copilot: 21 archived releases and 235 tracked changes.'
-machine_hash: f5d54a3e77fe713969aa01f5c84c8424cb04bd2c10a298b44e075ed70ca13336
+machine_hash: 97b8e82700470edd3a6b43a660922edfb7e707f161fb7f45c11642fcd6f1af24
 modified: '2026-11-04'
 product: microsoft-365-copilot
 product_name: Microsoft 365 Copilot
@@ -27,24 +27,24 @@ tags:
 title: Microsoft 365 Copilot
 top_themes:
 - editor-experience
-- agent-mode
 - apps-integrations
+- agent-mode
 - presentation-creation
 - mobile-desktop
 - model-support
 - enterprise-admin
-- collaboration
+- search-browsing
 - file-data
 - context-window
-- search-browsing
+- collaboration
 - pricing-model
-- safety-privacy
-- reliability-performance
-- automation-scheduling
 - multimodal
-- account-access
+- automation-scheduling
+- safety-privacy
 - interface-experience
+- reliability-performance
 - voice
+- account-access
 - memory
 - video-generation
 - image-generation
@@ -88,14 +88,14 @@ No reviewed eras assigned yet. The release archive below is chronological.
 
 ## Themes
 <!-- chronolog:begin region="themes" -->
-- [[Themes/editor-experience|Editor Experience]] · 47 cards · ████████████
-- [[Themes/agent-mode|Agent Mode]] · 36 cards · █████████
-- [[Themes/apps-integrations|Apps and Integrations]] · 35 cards · █████████
+- [[Themes/editor-experience|Editor Experience]] · 43 cards · ████████████
+- [[Themes/apps-integrations|Apps and Integrations]] · 37 cards · ██████████
+- [[Themes/agent-mode|Agent Mode]] · 36 cards · ██████████
 - [[Themes/presentation-creation|Presentation Creation]] · 22 cards · ██████
-- [[Themes/mobile-desktop|Mobile and Desktop]] · 21 cards · █████
+- [[Themes/mobile-desktop|Mobile and Desktop]] · 15 cards · ████
+- [[Themes/model-support|Model Support]] · 11 cards · ███
 - [[Themes/enterprise-admin|Enterprise and Administration]] · 10 cards · ███
-- [[Themes/model-support|Model Support]] · 10 cards · ███
-- [[Themes/collaboration|Collaboration]] · 8 cards · ██
+- [[Themes/search-browsing|Search and Browsing]] · 10 cards · ███
 <!-- chronolog:end -->
 
 ## Recent releases
@@ -157,11 +157,11 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2026-11-04 · Editor Experience: [[Changes/Microsoft 365 Copilot/2026-11-04-navigate-to-your-workbook-changes-directly-from-the-copilot-chat-pane-response-w|Navigate to your workbook changes directly from the Copilot chat pane response…]]
 - 2026-11-04 · Agent Mode: [[Changes/Microsoft 365 Copilot/2026-11-04-agents-usage-report-web-microsoft-365-admin-center|Agents usage report Web (Microsoft 365 admin center)]]
 - 2026-11-04 · Agent Mode: [[Changes/Microsoft 365 Copilot/2026-11-04-sharepoint-list-agent-web-microsoft-365-copilot|SharePoint list agent Web (Microsoft 365 Copilot)]]
-- 2026-11-04 · Collaboration: [[Changes/Microsoft 365 Copilot/2026-11-04-ai-workflows-in-workflows-app-windows-mac-teams|AI Workflows in Workflows app Windows, Mac (Teams)]]
+- 2026-11-04 · Automation and Scheduling: [[Changes/Microsoft 365 Copilot/2026-11-04-ai-workflows-in-workflows-app-windows-mac-teams|AI Workflows in Workflows app Windows, Mac (Teams)]]
 - 2026-11-04 · Editor Experience: [[Changes/Microsoft 365 Copilot/2026-11-04-copilot-new-tab-page-in-microsoft-edge-web-microsoft-365-copilot|Copilot New Tab Page in Microsoft Edge Web (Microsoft 365 Copilot)]]
 - 2026-11-04 · Editor Experience: [[Changes/Microsoft 365 Copilot/2026-11-04-copilot-cowork-supports-local-microsoft-edge-browser-use-web-microsoft-365-copil|Copilot Cowork supports local Microsoft Edge browser use Web (Microsoft 365 Copilot)]]
 - 2026-11-04 · Context Window: [[Changes/Microsoft 365 Copilot/2026-11-04-account-selector-in-outlook-copilot-side-pane-web-outlook|Account Selector in Outlook Copilot Side Pane Web (Outlook)]]
-- 2026-11-04 · Editor Experience: [[Changes/Microsoft 365 Copilot/2026-11-04-authoritative-content-management-for-microsoft-365-copilot-search-web-microsoft|Authoritative content management for Microsoft 365 Copilot Search…]]
+- 2026-11-04 · Search and Browsing: [[Changes/Microsoft 365 Copilot/2026-11-04-authoritative-content-management-for-microsoft-365-copilot-search-web-microsoft|Authoritative content management for Microsoft 365 Copilot Search…]]
 - 2026-11-04 · Presentation Creation: [[Changes/Microsoft 365 Copilot/2026-11-04-reference-an-attached-powerpoint-deck-s-style-when-creating-a-new-presentation-i|Reference an attached PowerPoint deck’s style when creating a new presentation…]]
 - 2026-11-04 · Apps and Integrations: [[Changes/Microsoft 365 Copilot/2026-11-04-user-can-use-hubspot-connector-in-researcher-web-microsoft-365-copilot-extensibi|User can use HubSpot Connector in Researcher Web (Microsoft 365 Copilot extensibility)]]
 - 2026-10-27 · Mobile and Desktop: [[Changes/Microsoft 365 Copilot/2026-10-27-copilot-settings-in-classic-outlook-for-windows-windows-outlook|Copilot Settings in classic Outlook for Windows Windows (Outlook)]]
@@ -171,8 +171,8 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2026-10-27 · Multimodal Input: [[Changes/Microsoft 365 Copilot/2026-10-27-multimodal-capture-in-copilot-notebooks-android-onenote|Multimodal capture in Copilot Notebooks Android (OneNote)]]
 - 2026-10-27 · Apps and Integrations: [[Changes/Microsoft 365 Copilot/2026-10-27-admins-can-create-and-deploy-custom-model-context-protocol-mcp-connectors-across|Admins can create and deploy custom Model Context Protocol (MCP) connectors across…]]
 - 2026-10-27 · Agent Mode: [[Changes/Microsoft 365 Copilot/2026-10-27-work-iq-apis-endpoints-declarative-agent-access-web-microsoft-365-copilot-extens|Work IQ APIs - Endpoints]]
-- 2026-10-27 · Collaboration: [[Changes/Microsoft 365 Copilot/2026-10-27-use-copilot-chat-after-a-call-in-queues-app-windows-mac-teams|Use Copilot Chat after a call in Queues app Windows, Mac (Teams)]]
-- 2026-10-27 · Mobile and Desktop: [[Changes/Microsoft 365 Copilot/2026-10-27-new-copilot-notebooks-design-in-the-microsoft-copilot-app-ios-ios-microsoft-365|New Copilot Notebooks design in the Microsoft Copilot App (iOS)…]]
+- 2026-10-27 · Editor Experience: [[Changes/Microsoft 365 Copilot/2026-10-27-use-copilot-chat-after-a-call-in-queues-app-windows-mac-teams|Use Copilot Chat after a call in Queues app Windows, Mac (Teams)]]
+- 2026-10-27 · Context Window: [[Changes/Microsoft 365 Copilot/2026-10-27-new-copilot-notebooks-design-in-the-microsoft-copilot-app-ios-ios-microsoft-365|New Copilot Notebooks design in the Microsoft Copilot App (iOS)…]]
 - 2026-10-27 · Pricing Model: [[Changes/Microsoft 365 Copilot/2026-10-27-work-iq-apis-usage-based-billing-windows-linux-mac-web-microsoft-365-copilot-ext|Work IQ APIs: Usage-based billing Windows, Linux, Mac…]]
 - 2026-10-27 · Presentation Creation: [[Changes/Microsoft 365 Copilot/2026-10-27-reference-an-attached-powerpoint-deck-s-style-when-creating-a-new-presentation-i|Reference an attached PowerPoint deck’s style when creating a new presentation…]]
 - 2026-10-27 · Presentation Creation: [[Changes/Microsoft 365 Copilot/2026-10-27-attach-and-reference-an-image-when-creating-a-presentation-with-copilot-in-power|Attach and reference an image when creating a presentation with Copilot…]]
@@ -183,22 +183,22 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2026-10-06 · Enterprise and Administration: [[Changes/Microsoft 365 Copilot/2026-10-06-admin-center-detailed-report-on-everyone-except-external-user-permissions-web-mi|Admin Center - detailed report on Everyone except external user permissions…]]
 - 2026-10-06 · Presentation Creation: [[Changes/Microsoft 365 Copilot/2026-10-06-create-custom-skills-in-copilot-in-powerpoint-windows-powerpoint|Create custom skills in Copilot in PowerPoint Windows (PowerPoint)]]
 - 2026-10-06 · Model Support: [[Changes/Microsoft 365 Copilot/2026-10-06-regenerate-response-for-alternative-answers-web-microsoft-365-copilot|Regenerate response for alternative answers Web (Microsoft 365 Copilot)]]
-- 2026-10-06 · Apps and Integrations: [[Changes/Microsoft 365 Copilot/2026-10-06-seamless-search-and-chat-integration-windows-web-microsoft-365-copilot|Seamless Search and Chat Integration Windows, Web (Microsoft 365 Copilot)]]
+- 2026-10-06 · Search and Browsing: [[Changes/Microsoft 365 Copilot/2026-10-06-seamless-search-and-chat-integration-windows-web-microsoft-365-copilot|Seamless Search and Chat Integration Windows, Web (Microsoft 365 Copilot)]]
 - 2026-10-06 · Presentation Creation: [[Changes/Microsoft 365 Copilot/2026-10-06-reference-files-saved-in-sharepoint-libraries-and-onedrive-folders-when-creating|Reference files saved in SharePoint libraries and OneDrive folders when creating…]]
 - 2026-09-23 · Apps and Integrations: [[Changes/Microsoft 365 Copilot/2026-09-23-pre-setup-guides-editability-actionable-errors-alerting-support-available-for-co|Pre-setup guides, editability, actionable errors & alerting support available…]]
 - 2026-09-23 · Multimodal Input: [[Changes/Microsoft 365 Copilot/2026-09-23-vision-in-microsoft-365-copilot-can-analyze-content-shared-on-desktop-screen-and|Vision in Microsoft 365 Copilot can analyze content shared on desktop screen…]]
 - 2026-09-23 · Mobile and Desktop: [[Changes/Microsoft 365 Copilot/2026-09-23-carplay-support-for-the-microsoft-copilot-app-ios-microsoft-365-copilot-app|CarPlay support for the Microsoft Copilot app iOS (Microsoft 365 Copilot app)]]
-- 2026-09-23 · Editor Experience: [[Changes/Microsoft 365 Copilot/2026-09-23-sort-by-filter-for-outlook-mail-in-copilot-search-windows-web-microsoft-365-copi|"Sort by" filter for Outlook Mail in Copilot search Windows, Web (Microsoft 365 Copilot)]]
+- 2026-09-23 · Search and Browsing: [[Changes/Microsoft 365 Copilot/2026-09-23-sort-by-filter-for-outlook-mail-in-copilot-search-windows-web-microsoft-365-copi|"Sort by" filter for Outlook Mail in Copilot search Windows, Web (Microsoft 365 Copilot)]]
 - 2026-09-23 · Agent Mode: [[Changes/Microsoft 365 Copilot/2026-09-23-integrated-extensibility-experience-capability-for-declarative-agents-for-micros|Integrated extensibility experience capability for declarative agents for Microsoft…]]
 - 2026-09-23 · Enterprise and Administration: [[Changes/Microsoft 365 Copilot/2026-09-23-unlocking-deeper-copilot-insights-with-enhanced-power-bi-filtering-web-microsoft|Unlocking Deeper Copilot Insights with Enhanced Power BI Filtering…]]
 - 2026-09-23 · Editor Experience: [[Changes/Microsoft 365 Copilot/2026-09-23-see-copilot-usage-in-show-changes-pane-windows-mac-web-excel|See Copilot usage in show changes pane Windows, Mac, Web (Excel)]]
 - 2026-09-23 · Editor Experience: [[Changes/Microsoft 365 Copilot/2026-09-23-copilot-chat-pane-available-in-microsoft-forms-web-microsoft-365-copilot-chat|Copilot chat pane available in Microsoft Forms Web (Microsoft 365 Copilot Chat)]]
-- 2026-09-23 · Mobile and Desktop: [[Changes/Microsoft 365 Copilot/2026-09-23-delegate-complex-work-with-copilot-cowork-android-windows-ios-mac-web-microsoft|Delegate complex work with Copilot Cowork Android, Windows, iOS, Mac…]]
+- 2026-09-23 · Context Window: [[Changes/Microsoft 365 Copilot/2026-09-23-delegate-complex-work-with-copilot-cowork-android-windows-ios-mac-web-microsoft|Delegate complex work with Copilot Cowork Android, Windows, iOS, Mac…]]
 - 2026-09-23 · Editor Experience: [[Changes/Microsoft 365 Copilot/2026-09-23-copilot-usage-snapshot-pbi-at-day-level-with-fresh-data-web-viva-insights|Copilot usage snapshot PBI at day level with fresh data Web (Viva Insights)]]
 - 2026-09-23 · Agent Mode: [[Changes/Microsoft 365 Copilot/2026-09-23-planner-agent-chat-windows-web-microsoft-365-copilot|Planner Agent chat Windows, Web (Microsoft 365 Copilot)]]
 - 2026-09-23 · Editor Experience: [[Changes/Microsoft 365 Copilot/2026-09-23-navigate-to-your-workbook-changes-directly-from-the-copilot-chat-pane-response-w|Navigate to your workbook changes directly from the Copilot chat pane response…]]
 - 2026-09-23 · Search and Browsing: [[Changes/Microsoft 365 Copilot/2026-09-23-see-email-attachments-as-pills-in-copilot-search-results-windows-web-microsoft-3|See email attachments as pills in Copilot search results Windows…]]
-- 2026-09-23 · Mobile and Desktop: [[Changes/Microsoft 365 Copilot/2026-09-23-find-meetings-based-on-topics-and-keywords-android-windows-ios-mac-microsoft-365|Find meetings based on topics and keywords Android, Windows, iOS…]]
+- 2026-09-23 · Voice and Audio: [[Changes/Microsoft 365 Copilot/2026-09-23-find-meetings-based-on-topics-and-keywords-android-windows-ios-mac-microsoft-365|Find meetings based on topics and keywords Android, Windows, iOS…]]
 - 2026-09-23 · Editor Experience: [[Changes/Microsoft 365 Copilot/2026-09-23-add-references-to-your-copilot-notebooks-from-the-quick-access-section-in-search|Add references to your Copilot Notebooks from the Quick Access section in Search…]]
 - 2026-09-23 · Mobile and Desktop: [[Changes/Microsoft 365 Copilot/2026-09-23-additional-outlook-triage-actions-in-copilot-android-windows-ios-mac-web-microso|Additional Outlook triage actions in Copilot Android, Windows, iOS, Mac…]]
 - 2026-09-23 · Presentation Creation: [[Changes/Microsoft 365 Copilot/2026-09-23-create-user-defined-custom-skills-in-copilot-in-powerpoint-web-powerpoint|Create user-defined custom skills in Copilot in PowerPoint Web (PowerPoint)]]
@@ -215,8 +215,8 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2026-08-25 · Editor Experience: [[Changes/Microsoft 365 Copilot/2026-08-25-unified-web-and-work-chat-experience-with-dedicated-work-iq-button-windows-web-m|Unified web and work chat experience with dedicated Work IQ button Windows…]]
 - 2026-08-25 · Mobile and Desktop: [[Changes/Microsoft 365 Copilot/2026-08-25-teams-meetings-in-copilot-notebooks-android-windows-ios-web-onenote|Teams Meetings in Copilot Notebooks Android, Windows, iOS, Web (OneNote)]]
 - 2026-08-25 · Model Support: [[Changes/Microsoft 365 Copilot/2026-08-25-enable-sonnet-5-in-models-menu-web-word|Enable Sonnet 5 in models menu Web (Word)]]
-- 2026-08-25 · Search and Browsing: [[Changes/Microsoft 365 Copilot/2026-08-25-open-outlook-emails-within-copilot-chat-windows-mac-web-microsoft-365-copilot|Open Outlook emails within Copilot Chat Windows, Mac, Web (Microsoft 365 Copilot)]]
-- 2026-08-25 · Mobile and Desktop: [[Changes/Microsoft 365 Copilot/2026-08-25-generate-and-edit-images-in-copilot-cowork-android-windows-ios-mac-web-microsoft|Generate and edit images in Copilot Cowork Android, Windows, iOS, Mac…]]
+- 2026-08-25 · Apps and Integrations: [[Changes/Microsoft 365 Copilot/2026-08-25-open-outlook-emails-within-copilot-chat-windows-mac-web-microsoft-365-copilot|Open Outlook emails within Copilot Chat Windows, Mac, Web (Microsoft 365 Copilot)]]
+- 2026-08-25 · Model Support: [[Changes/Microsoft 365 Copilot/2026-08-25-generate-and-edit-images-in-copilot-cowork-android-windows-ios-mac-web-microsoft|Generate and edit images in Copilot Cowork Android, Windows, iOS, Mac…]]
 - 2026-08-25 · Search and Browsing: [[Changes/Microsoft 365 Copilot/2026-08-25-copilot-chat-available-when-using-copilot-search-windows-web-microsoft-365-copil|Copilot Chat available when using Copilot Search Windows, Web (Microsoft 365 Copilot)]]
 - 2026-08-25 · Voice and Audio: [[Changes/Microsoft 365 Copilot/2026-08-25-use-voice-for-q-a-during-read-aloud-in-word-windows-word|Use voice for Q&A during Read Aloud in Word Windows (Word)]]
 - 2026-08-25 · Presentation Creation: [[Changes/Microsoft 365 Copilot/2026-08-25-explain-slide-selection-during-powerpoint-live-with-microsoft-365-copilot-window|Explain slide selection during PowerPoint Live with Microsoft 365 Copilot…]]
@@ -224,7 +224,7 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2026-08-25 · Automation and Scheduling: [[Changes/Microsoft 365 Copilot/2026-08-25-scheduling-with-copilot-chat-in-classic-outlook-for-windows-windows-outlook|Scheduling with Copilot chat in classic Outlook for Windows Windows (Outlook)]]
 - 2026-08-25 · Mobile and Desktop: [[Changes/Microsoft 365 Copilot/2026-08-25-page-steering-and-auto-triggering-of-pages-on-mobile-android-ios-microsoft-365-c|Page steering and auto-triggering of pages on mobile Android…]]
 - 2026-08-25 · Context Window: [[Changes/Microsoft 365 Copilot/2026-08-25-outlook-emails-in-copilot-notebooks-windows-web-microsoft-365-copilot|Outlook Emails in Copilot Notebooks Windows, Web (Microsoft 365 Copilot)]]
-- 2026-08-25 · Editor Experience: [[Changes/Microsoft 365 Copilot/2026-08-25-updated-copilot-notebooks-ux-web-microsoft-365-copilot|Updated Copilot Notebooks UX Web (Microsoft 365 Copilot)]]
+- 2026-08-25 · Interface Experience: [[Changes/Microsoft 365 Copilot/2026-08-25-updated-copilot-notebooks-ux-web-microsoft-365-copilot|Updated Copilot Notebooks UX Web (Microsoft 365 Copilot)]]
 - 2026-08-25 · Presentation Creation: [[Changes/Microsoft 365 Copilot/2026-08-25-reference-an-email-with-when-using-copilot-in-powerpoint-to-create-a-presentatio|Reference an email with when using Copilot in PowerPoint to create a presentation…]]
 - 2026-08-25 · Editor Experience: [[Changes/Microsoft 365 Copilot/2026-08-25-viva-engage-private-content-in-microsoft-365-copilot-web-microsoft-365-copilot|Viva Engage private content in Microsoft 365 Copilot Web (Microsoft 365 Copilot)]]
 - 2026-08-25 · Model Support: [[Changes/Microsoft 365 Copilot/2026-08-25-select-models-when-using-researcher-in-copilot-chat-windows-web-microsoft-365-co|Select models when using Researcher in Copilot Chat Windows…]]
@@ -232,7 +232,7 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2026-08-11 · Model Support: [[Changes/Microsoft 365 Copilot/2026-08-11-choose-anthropic-models-when-editing-with-copilot-in-word-web-word|Choose Anthropic models when editing with Copilot in Word Web (Word)]]
 - 2026-08-11 · Presentation Creation: [[Changes/Microsoft 365 Copilot/2026-08-11-create-a-presentation-with-copilot-in-powerpoint-directly-from-the-powerpoint-we|Create a presentation with Copilot in PowerPoint directly from the PowerPoint Web…]]
 - 2026-08-11 · Presentation Creation: [[Changes/Microsoft 365 Copilot/2026-08-11-reference-web-sources-when-creating-a-presentation-with-copilot-in-powerpoint-we|Reference web sources when creating a presentation with Copilot in PowerPoint Web…]]
-- 2026-08-11 · Editor Experience: [[Changes/Microsoft 365 Copilot/2026-08-11-sharepoint-authoritative-sites-windows-web-microsoft-365-sharepoint|SharePoint: Authoritative Sites Windows, Web (Microsoft 365 SharePoint)]]
+- 2026-08-11 · Search and Browsing: [[Changes/Microsoft 365 Copilot/2026-08-11-sharepoint-authoritative-sites-windows-web-microsoft-365-sharepoint|SharePoint: Authoritative Sites Windows, Web (Microsoft 365 SharePoint)]]
 - 2026-08-11 · Presentation Creation: [[Changes/Microsoft 365 Copilot/2026-08-11-copilot-uses-enterprise-assets-hosted-on-adobe-experience-manager-when-creating-b17716|Copilot uses enterprise assets hosted on Adobe Experience Manager when creating…]]
 - 2026-08-11 · Apps and Integrations: [[Changes/Microsoft 365 Copilot/2026-08-11-servicenow-connectors-support-role-based-permissions-web-microsoft-365-copilot-e|ServiceNow connectors support role-based permissions…]]
 - 2026-08-11 · Agent Mode: [[Changes/Microsoft 365 Copilot/2026-08-11-planner-agent-in-group-based-basic-plans-windows-mac-web-microsoft-365-copilot|Planner Agent in group-based basic plans Windows, Mac, Web (Microsoft 365 Copilot)]]
@@ -267,7 +267,7 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2026-07-01 · Files and Data: [[Changes/Microsoft 365 Copilot/2026-07-01-create-word-documents-from-copilot-notebooks-windows-web-microsoft-365-copilot-a|Create Word documents from Copilot Notebooks Windows, Web (Microsoft 365 Copilot app)]]
 - 2026-07-01 · Multimodal Input: [[Changes/Microsoft 365 Copilot/2026-07-01-multimodal-capture-in-copilot-notebooks-iphone-ios-onenote|Multimodal capture in Copilot Notebooks (iPhone) iOS (OneNote)]]
 - 2026-07-01 · Agent Mode: [[Changes/Microsoft 365 Copilot/2026-07-01-scheduled-prompts-for-agents-windows-mac-web-microsoft-365-copilot-app|Scheduled prompts for Agents Windows, Mac, Web (Microsoft 365 Copilot app)]]
-- 2026-07-01 · Mobile and Desktop: [[Changes/Microsoft 365 Copilot/2026-07-01-copilot-chat-in-outlook-expands-to-reason-over-inbox-calendar-and-enterprise-dat|Copilot Chat in Outlook expands to reason over inbox, calendar, and enterprise data…]]
+- 2026-07-01 · Enterprise and Administration: [[Changes/Microsoft 365 Copilot/2026-07-01-copilot-chat-in-outlook-expands-to-reason-over-inbox-calendar-and-enterprise-dat|Copilot Chat in Outlook expands to reason over inbox, calendar, and enterprise data…]]
 - 2026-07-01 · Safety and Privacy: [[Changes/Microsoft 365 Copilot/2026-07-01-edit-capability-for-selecting-permission-reading-option-for-existing-servicenow|Edit capability for selecting permission reading option for existing ServiceNow…]]
 - 2026-07-01 · Agent Mode: [[Changes/Microsoft 365 Copilot/2026-07-01-reference-a-teams-meeting-or-chat-when-creating-a-presentation-with-agent-mode-i|Reference a Teams meeting or chat when creating a presentation with Agent Mode…]]
 - 2026-07-01 · Mobile and Desktop: [[Changes/Microsoft 365 Copilot/2026-07-01-copilot-notebook-in-onenote-for-iphone-and-ipad-ios-onenote|Copilot Notebook in OneNote for iPhone and iPad iOS (OneNote)]]
@@ -276,7 +276,7 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2026-07-01 · Presentation Creation: [[Changes/Microsoft 365 Copilot/2026-07-01-open-word-excel-and-powerpoint-and-pdf-files-in-copilot-chat-windows-mac-web-mic|Open Word, Excel, and PowerPoint, and PDF files in Copilot Chat Windows, Mac…]]
 - 2026-07-01 · Presentation Creation: [[Changes/Microsoft 365 Copilot/2026-07-01-reuse-content-and-style-from-existing-powerpoint-presentations-with-copilot-in-p|Reuse content and style from existing PowerPoint presentations with Copilot…]]
 - 2026-07-01 · Agent Mode: [[Changes/Microsoft 365 Copilot/2026-07-01-share-agents-to-teams-web-microsoft-365-copilot-studio|Share agents to Teams Web (Microsoft 365 Copilot Studio)]]
-- 2026-07-01 · Editor Experience: [[Changes/Microsoft 365 Copilot/2026-07-01-copilot-search-matches-on-people-s-department-web-microsoft-365-copilot-app|Copilot Search Matches on People's Department Web (Microsoft 365 Copilot app)]]
+- 2026-07-01 · Search and Browsing: [[Changes/Microsoft 365 Copilot/2026-07-01-copilot-search-matches-on-people-s-department-web-microsoft-365-copilot-app|Copilot Search Matches on People's Department Web (Microsoft 365 Copilot app)]]
 - 2026-07-01 · Editor Experience: [[Changes/Microsoft 365 Copilot/2026-07-01-apply-brand-kit-and-style-to-visual-creations-in-copilot-chat-windows-mac-web-mi|Apply brand kit and style to visual creations in Copilot chat Windows, Mac…]]
 - 2026-07-01 · Mobile and Desktop: [[Changes/Microsoft 365 Copilot/2026-07-01-quickly-launch-the-microsoft-365-copilot-app-on-your-ios-device-ios-microsoft-36|Quickly launch the Microsoft 365 Copilot app on your iOS device…]]
 - 2026-07-01 · Editor Experience: [[Changes/Microsoft 365 Copilot/2026-07-01-mind-maps-in-copilot-notebooks-windows-web-microsoft-365-copilot-app|Mind maps in Copilot Notebooks Windows, Web (Microsoft 365 Copilot app)]]
@@ -317,13 +317,13 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2026-04-21 · Agent Mode: [[Changes/Microsoft 365 Copilot/2026-04-21-employee-self-service-agent-new-rich-landing-page-microsoft-365-copilot-app|Employee Self-Service agent: New rich landing page (Microsoft 365 Copilot app)]]
 - 2026-04-21 · Video Generation: [[Changes/Microsoft 365 Copilot/2026-04-21-copilot-setting-for-video-generation-microsoft-365-copilot-admin-center|Copilot setting for video generation (Microsoft 365 Copilot admin center)]]
 - 2026-04-21 · Editor Experience: [[Changes/Microsoft 365 Copilot/2026-04-21-rich-bing-web-answer-cards-in-copilot-chat-windows-web-microsoft-365-copilot-cha|Rich Bing web answer cards in Copilot Chat Windows, Web (Microsoft 365 Copilot chat)]]
-- 2026-04-07 · Collaboration: [[Changes/Microsoft 365 Copilot/2026-04-07-microsoft-365-copilot-chat-available-in-teams-chats-channels-and-meetings-window|Microsoft 365 Copilot Chat available in Teams chats, channels, and meetings…]]
+- 2026-04-07 · Apps and Integrations: [[Changes/Microsoft 365 Copilot/2026-04-07-microsoft-365-copilot-chat-available-in-teams-chats-channels-and-meetings-window|Microsoft 365 Copilot Chat available in Teams chats, channels, and meetings…]]
 - 2026-04-07 · Automation and Scheduling: [[Changes/Microsoft 365 Copilot/2026-04-07-edit-scheduled-prompts-for-copilot-windows-mac-web-microsoft-365-copilot-chat|Edit scheduled prompts for Copilot Windows, Mac, Web (Microsoft 365 Copilot chat)]]
 - 2026-04-07 · Safety and Privacy: [[Changes/Microsoft 365 Copilot/2026-04-07-fewer-confirmation-prompts-for-copilot-actions-web-microsoft-365-copilot-extensi|Fewer confirmation prompts for Copilot actions Web (Microsoft 365 Copilot extensibility)]]
 - 2026-04-07 · Collaboration: [[Changes/Microsoft 365 Copilot/2026-04-07-share-onedrive-files-with-a-copilot-generated-summary-in-windows-windows-onedriv|Share OneDrive files with a Copilot-generated summary in Windows Windows (OneDrive)]]
 - 2026-04-07 · Editor Experience: [[Changes/Microsoft 365 Copilot/2026-04-07-copilot-adoption-report-updated-with-streamlined-ux-and-power-user-insights-web|Copilot adoption report updated with streamlined UX and power user insights…]]
 - 2026-04-07 · Search and Browsing: [[Changes/Microsoft 365 Copilot/2026-04-07-code-interpreter-now-works-on-files-found-via-chat-search-microsoft-365-copilot|Code interpreter now works on files found via Chat search…]]
-- 2026-04-07 · Files and Data: [[Changes/Microsoft 365 Copilot/2026-04-07-smarter-answers-with-embedded-image-understanding-windows-microsoft-365-copilot|Smarter answers with embedded image understanding…]]
+- 2026-04-07 · Multimodal Input: [[Changes/Microsoft 365 Copilot/2026-04-07-smarter-answers-with-embedded-image-understanding-windows-microsoft-365-copilot|Smarter answers with embedded image understanding…]]
 - 2026-03-24 · Reliability and Performance: [[Changes/Microsoft 365 Copilot/2026-03-24-summarize-and-explain-actions-in-pdf-reader-web-microsoft-365-copilot-chat|Summarize and Explain actions in PDF reader Web (Microsoft 365 Copilot Chat)]]
 - 2026-03-24 · Apps and Integrations: [[Changes/Microsoft 365 Copilot/2026-03-24-connect-copilot-to-smartsheet-for-project-and-task-management-web-microsoft-365|Connect Copilot to Smartsheet for project and task management…]]
 - 2026-03-24 · Mobile and Desktop: [[Changes/Microsoft 365 Copilot/2026-03-24-delegate-calendar-search-in-microsoft-365-copilot-android-windows-ios-mac-web-mi|Delegate calendar search in Microsoft 365 Copilot Android, Windows, iOS, Mac…]]
@@ -346,14 +346,14 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2026-03-10 · Files and Data: [[Changes/Microsoft 365 Copilot/2026-03-10-summarize-and-explain-pdfs-with-copilot-in-microsoft-edge-web-microsoft-365-copi|Summarize and explain PDFs with Copilot in Microsoft Edge…]]
 - 2026-03-10 · Agent Mode: [[Changes/Microsoft 365 Copilot/2026-03-10-edit-with-copilot-in-excel-to-enhance-your-productivity-formerly-agent-mode-wind|Edit with Copilot in Excel to enhance your productivity (formerly Agent Mode)…]]
 - 2026-03-10 · Editor Experience: [[Changes/Microsoft 365 Copilot/2026-03-10-expanded-ai-skill-inferencing-for-e3-and-e5-users-windows-web-microsoft-365-copi|Expanded AI skill inferencing for E3 and E5 users Windows…]]
-- 2026-03-10 · Context Window: [[Changes/Microsoft 365 Copilot/2026-03-10-scope-copilot-chat-prompts-to-teams-channels-with-context-iq-web-microsoft-365-c|Scope Copilot Chat prompts to Teams channels with Context IQ…]]
+- 2026-03-10 · Collaboration: [[Changes/Microsoft 365 Copilot/2026-03-10-scope-copilot-chat-prompts-to-teams-channels-with-context-iq-web-microsoft-365-c|Scope Copilot Chat prompts to Teams channels with Context IQ…]]
 - 2026-03-10 · Editor Experience: [[Changes/Microsoft 365 Copilot/2026-03-10-ask-copilot-directly-from-the-microsoft-edge-address-bar-web-microsoft-365-copil|Ask Copilot directly from the Microsoft Edge address bar…]]
 - 2026-02-24 · Apps and Integrations: [[Changes/Microsoft 365 Copilot/2026-02-24-connect-copilot-with-azure-file-share-web-microsoft-365-copilot-extensibility|Connect Copilot with Azure File Share Web (Microsoft 365 Copilot extensibility)]]
-- 2026-02-24 · Collaboration: [[Changes/Microsoft 365 Copilot/2026-02-24-connect-copilot-with-monday-com-to-track-work-and-team-progress-web-microsoft-36|Connect Copilot with Monday.com to track work and team progress…]]
+- 2026-02-24 · Apps and Integrations: [[Changes/Microsoft 365 Copilot/2026-02-24-connect-copilot-with-monday-com-to-track-work-and-team-progress-web-microsoft-36|Connect Copilot with Monday.com to track work and team progress…]]
 - 2026-02-24 · Apps and Integrations: [[Changes/Microsoft 365 Copilot/2026-02-24-connect-copilot-with-jira-data-center-to-manage-engineering-tasks-web-microsoft|Connect Copilot with Jira Data Center to manage engineering tasks…]]
 - 2026-02-24 · Presentation Creation: [[Changes/Microsoft 365 Copilot/2026-02-24-use-copilot-to-get-a-detailed-and-contextual-explanation-web-windows-mac-powerpo|Use Copilot to get a detailed and contextual explanation Web, Windows, Mac (PowerPoint)]]
 - 2026-02-24 · Agent Mode: [[Changes/Microsoft 365 Copilot/2026-02-24-scope-grounding-for-declarative-agents-to-specific-data-sources-windows-web-micr|Scope grounding for declarative agents to specific data sources Windows…]]
-- 2026-02-24 · Enterprise and Administration: [[Changes/Microsoft 365 Copilot/2026-02-24-out-of-box-filter-support-for-data-sources-in-copilot-search-web-microsoft-365-c|Out-of-box filter support for data sources in Copilot Search…]]
+- 2026-02-24 · Search and Browsing: [[Changes/Microsoft 365 Copilot/2026-02-24-out-of-box-filter-support-for-data-sources-in-copilot-search-web-microsoft-365-c|Out-of-box filter support for data sources in Copilot Search…]]
 - 2026-02-24 · Model Support: [[Changes/Microsoft 365 Copilot/2026-02-24-declarative-agents-upgraded-to-gpt-5-1-microsoft-365-copilot-extensibility|Declarative agents upgraded to GPT-5.1 (Microsoft 365 Copilot extensibility)]]
 - 2026-02-24 · Agent Mode: [[Changes/Microsoft 365 Copilot/2026-02-24-embedded-knowledge-support-for-declarative-agents-web-microsoft-365-copilot-exte|Embedded knowledge support for declarative agents…]]
 - 2026-02-24 · Agent Mode: [[Changes/Microsoft 365 Copilot/2026-02-24-copilot-studio-agent-report-enhancements-web-windows-mac-viva-insights|Copilot Studio agent report enhancements Web, Windows, Mac (Viva Insights)]]
@@ -381,7 +381,7 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2026-01-13 · Agent Mode: [[Changes/Microsoft 365 Copilot/2026-01-13-expand-copilot-agents-with-mail-people-and-meeting-insights-windows-web-microsof|Expand Copilot Agents with Mail, People, and Meeting Insights Windows…]]
 - 2026-01-13 · Apps and Integrations: [[Changes/Microsoft 365 Copilot/2026-01-13-smart-document-management-with-google-drive-integration-web-microsoft-365-copilo|Smart document management with Google Drive integration…]]
 - 2026-01-13 · Safety and Privacy: [[Changes/Microsoft 365 Copilot/2026-01-13-simplified-servicenow-tickets-setup-with-per-table-acl-rules-web-microsoft-365-c|Simplified ServiceNow tickets setup with per-table ACL rules…]]
-- 2026-01-13 · Mobile and Desktop: [[Changes/Microsoft 365 Copilot/2026-01-13-access-all-your-copilot-generated-content-in-one-library-android-windows-ios-mac|Access all your Copilot-generated content in one library Android, Windows, iOS…]]
+- 2026-01-13 · Files and Data: [[Changes/Microsoft 365 Copilot/2026-01-13-access-all-your-copilot-generated-content-in-one-library-android-windows-ios-mac|Access all your Copilot-generated content in one library Android, Windows, iOS…]]
 - 2026-01-13 · Apps and Integrations: [[Changes/Microsoft 365 Copilot/2026-01-13-template-based-knowledge-ingestion-for-servicenow-knowledge-connector-web-micros|Template-based knowledge ingestion for ServiceNow Knowledge Connector…]]
 - 2026-01-13 · Editor Experience: [[Changes/Microsoft 365 Copilot/2026-01-13-connect-dropbox-for-smarter-copilot-file-access-web-microsoft-365-copilot-extens|Connect Dropbox for smarter Copilot file access…]]
 - 2026-01-13 · Enterprise and Administration: [[Changes/Microsoft 365 Copilot/2026-01-13-admin-control-to-customize-ai-disclaimers-in-copilot-chat-windows-web-microsoft|Admin control to customize AI disclaimers in Copilot Chat Windows…]]

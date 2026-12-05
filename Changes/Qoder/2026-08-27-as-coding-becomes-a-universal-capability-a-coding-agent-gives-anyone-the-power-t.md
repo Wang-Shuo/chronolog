@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: change
-machine_hash: 07ad2532fb895dd4624f2a0976bc6b427dbb80e6ded04817c1f1fbacf3229bab
+machine_hash: 53a18d2bf95fa0355f0b2282749ceedcbe8b794590bf4b1589b3d0357a96cf2f
 product: qoder
 product_name: Qoder
 record:
@@ -53,6 +53,7 @@ related_changes:
   in v1.16.0]]'
 source_release: '[[Releases/Qoder/qoder-2026-08-27-0-1-0-908a5947|qoder-2026-08-27-0-1-0-908a5947]]'
 source_type: qoder_changelog
+superseded: true
 theme: agent-mode
 title: As Coding becomes a universal capability, a coding agent gives anyone the power…
 type: change
@@ -73,7 +74,7 @@ type: change
 <!-- chronolog:begin region="context" -->
 ## Also in this release
 
-- [[Changes/Qoder/2026-08-27-works-in-real-environments-with-browser-use-and-computer-use-qoder-can-operate-w|Works in real environments]] · Mobile and Desktop
+- [[Changes/Qoder/2026-08-27-works-in-real-environments-with-browser-use-and-computer-use-qoder-can-operate-w|Works in real environments]] · Agent Mode
 - [[Changes/Qoder/2026-08-27-harness-for-complex-tasks-qoder-s-harness-keeps-planning-execution-verification|Harness for complex tasks]] · Safety and Privacy
 - [[Changes/Qoder/2026-08-27-an-ecosystem-that-connects-with-70-plugins-20-000-skills-and-40-connectors-qoder|An ecosystem that connects]] · Collaboration
 - [[Changes/Qoder/2026-08-27-hello-world|Hello, World!]] · Agent Mode

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 89a0d7e0109417977e56b9fd941916697df2e516b93d47e8901850c57f13eb02
+machine_hash: 4a8352a4a79b146908505f6bf7044a34ecc55298f663a3a8720dd70f100528a5
 product: windsurf
 product_name: Windsurf
 record:
@@ -46,6 +46,12 @@ record:
   theme: apps-integrations
   theme_matches: []
   theme_resolution: manual-semantic-rule-v1
+  theme_review:
+    rationale: The archived excerpt supports this product/theme scope.
+    reviewed_on: '2026-11-10'
+    reviewer: Codex · archived-evidence semantic review
+    source_sha256: effe374a67a687f330609aa70e960b75c77da3de4533de49f6d10356b6cd5db6
+    theme: apps-integrations
   title: Cascade Hooks
   type: change
 related_changes:
@@ -66,6 +72,8 @@ type: change
 # Cascade Hooks
 
 **Windsurf** · 2025-11-13 · [[Themes/apps-integrations|Apps and Integrations]] · Launch · [Official source](https://docs.devin.ai/desktop/changelog#v1-12-31) · from [[Releases/Windsurf/windsurf-2025-11-13-v1-12-31-173d695f|v1.12.31]]
+
+Theme classification reviewed: 2026-11-10 · Codex · archived-evidence semantic review. This is not a capability launch-date review.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -95,7 +103,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 33283d68451c04109f617fb99af98d027fa8748e71857fad42c9959400d42333
+machine_hash: b9ef2904ea096c262f321450718ef1471379f87deb79bca6f598bc094644efef
 product: dify
 product_name: Dify
 record:
@@ -53,8 +53,8 @@ record:
   title: 4 Apps and Integrations changes in 1.13.2
   type: change
 related_changes:
-- '[[Changes/GitHub Copilot CLI/2026-03-17-add-experimental-sdk-session-apis-to-list-and-manage-skills-mcp-servers-and-plug|Add
-  experimental SDK session APIs to list and manage skills, MCP servers…]]'
+- '[[Changes/GitHub Copilot CLI/2026-03-17-add-subagentstart-hook-that-fires-when-a-subagent-is-spawned-with-support-for-in|Add
+  subagentStart hook that fires when a subagent is spawned, with support…]]'
 - '[[Changes/Ollama/2026-03-17-docker-containers-spin-up-an-integration-as-a-pipeline-step-to-run-evals-test-pr|Docker/containers:
   spin up an integration as a pipeline step to run evals, test…]]'
 - '[[Changes/Claude Code/2026-03-18-2-apps-and-integrations-changes-in-v2-1-79|2 Apps
@@ -70,6 +70,8 @@ type: change
 # 4 Apps and Integrations changes in 1.13.2
 
 **Dify** · 2026-03-18 · [[Themes/apps-integrations|Apps and Integrations]] · Digest · [Official source](https://github.com/langgenius/dify/releases/tag/1.13.2) · from [[Releases/Dify/dify-2026-03-18-1-13-2-github-298465611-74009894|v1.13.2]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -105,7 +107,7 @@ Source: https://github.com/langgenius/dify/releases/tag/1.13.2
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

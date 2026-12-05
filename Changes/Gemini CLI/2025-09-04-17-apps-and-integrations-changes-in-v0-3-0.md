@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 252fd638c0d2a5b4a049fda2224b4f5a8963d3a4c015242b4c231eee4553dacb
+machine_hash: b0c012ba10bdaea738fabbf6274a7777a0c7892df886cfd06a54016fca505d0a
 product: gemini-cli
 product_name: Gemini CLI
 record:
@@ -78,7 +78,7 @@ record:
   title: 17 Apps and Integrations changes in v0.3.0
   type: change
 related_changes:
-- '[[Changes/Lovable/2025-09-01-smarter-seo-for-new-apps|Smarter SEO for new apps]]'
+- '[[Changes/ElevenLabs/2025-09-01-mcp-server|MCP Server]]'
 - '[[Changes/Dify/2025-09-03-4-apps-and-integrations-changes-in-1-8-1|4 Apps and Integrations
   changes in 1.8.1]]'
 - '[[Changes/Raycast/2025-09-03-2-apps-and-integrations-changes-in-raycast-windows-0-30|2
@@ -94,6 +94,8 @@ type: change
 # 17 Apps and Integrations changes in v0.3.0
 
 **Gemini CLI** · 2025-09-04 · [[Themes/apps-integrations|Apps and Integrations]] · Digest · [Official source](https://github.com/google-gemini/gemini-cli/releases/tag/v0.3.0) · from [[Releases/Gemini CLI/gemini-cli-2025-09-04-v0-3-0-github-244870431-556b0abc|Release v0.3.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -165,7 +167,7 @@ Source: https://github.com/google-gemini/gemini-cli/releases/tag/v0.3.0
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: d4d4f65f3d6325fdf6635657eca6cf13b3b3d94503b5574c69aa9a0afdf34b12
+machine_hash: 35fd32041f1c284bf2f1c0dab06b63fd76ba156952cd171245921c65d9720d5d
 product: notion
 product_name: Notion
 record:
@@ -70,6 +70,8 @@ type: change
 # Admins in Enterprise workspaces can now use the Export members as CSV button even if…
 
 **Notion** · 2020-09-02 · [[Themes/enterprise-admin|Enterprise and Administration]] · [Official source](https://www.notion.com/releases/2020-09-02) · from [[Releases/Notion/notion-2020-09-02-https-www-notion-com-releases-2020-09-02-e355590b|Bug bash 🐞]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -98,7 +100,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
+- Earliest classified record in the tracked set (unreviewed): 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

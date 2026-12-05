@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 9a44ad9bd57b15dba819f11ddde9d975fdb758e2c26d757fcc172edac8278b6b
+machine_hash: 147bbede9505f6b0e202b8b18e286113e5732b588a5cf2fb3e8e8679d6c8a95e
 product: windsurf
 product_name: Windsurf
 record:
@@ -59,6 +59,8 @@ type: change
 # Improvements to import behavior during onboarding
 
 **Windsurf** · 2025-06-03 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://docs.devin.ai/desktop/changelog#v1-9-4) · from [[Releases/Windsurf/windsurf-2025-06-03-v1-9-4-9614b1e4|v1.9.4]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -83,7 +85,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 047aec2b28608f25454974363ee21f386760f3ddfd9d49b06230b0bbdd6c0d90
+machine_hash: e231452c933d79fb608df39976b75c42a4a05d59592f2c43677157e4aff2bdf4
 product: claude
 product_name: Claude
 record:
@@ -52,8 +52,7 @@ related_changes:
   MCP on Cursor]]'
 - '[[Changes/Claude Code/2026-09-24-8-apps-and-integrations-changes-in-v2-1-282|8
   Apps and Integrations changes in v2.1.282]]'
-- '[[Changes/Lovable/2026-09-24-create-update-and-publish-storyblok-content-from-your-app|Create,
-  update, and publish Storyblok content from your app]]'
+- '[[Changes/Windsurf/2026-09-24-devin-desktop|Devin Desktop]]'
 source_release: '[[Releases/Claude/claude-2026-09-25-2026-09-25-5a45f4f9|claude-2026-09-25-2026-09-25-5a45f4f9]]'
 source_type: claude_changelog
 theme: apps-integrations
@@ -65,6 +64,8 @@ type: change
 # Build plugins for Claude
 
 **Claude** · 2026-09-25 · [[Themes/apps-integrations|Apps and Integrations]] · Launch · [Official source](https://support.claude.com/en/articles/12138966-release-notes#h_83e7e1a987) · from [[Releases/Claude/claude-2026-09-25-2026-09-25-5a45f4f9|Claude updates — 2026-09-25]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -80,14 +81,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Apps and Integrations
 
-- Earlier: 2026-09-24 · Lovable · [[Changes/Lovable/2026-09-24-create-update-and-publish-storyblok-content-from-your-app|Create, update, and publish Storyblok content from your app]]
+- Earlier: 2026-09-24 · Windsurf · [[Changes/Windsurf/2026-09-24-devin-desktop|Devin Desktop]]
 - Later: 2026-09-25 · Claude Code · [[Changes/Claude Code/2026-09-25-14-apps-and-integrations-changes-in-v2-1-283|14 Apps and Integrations changes in v2.1.283]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

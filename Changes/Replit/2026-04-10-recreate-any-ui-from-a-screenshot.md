@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: launch
-machine_hash: 2fde1fae02c2e7cc14c2f93c01e4cda1cbb3db922bca0f8e2f9270f250241a9d
+machine_hash: 3c22fa26b223107577aea10dc67db7b1d4df209ab3b5f3b26f2c39fc6f8b5b18
 product: replit
 product_name: Replit
 record:
@@ -47,14 +47,21 @@ record:
   source_release: replit-2026-04-10-2026-04-10-5fcce17c
   source_type: replit_changelog
   theme: agent-mode
+  theme_review:
+    rationale: An agent accepts a screenshot and builds an app or deck in one pass.
+    reviewed_on: '2026-11-10'
+    reviewer: Codex · archived-evidence semantic review
+    source_sha256: dbfe9f4982b59c021794646b614a245b909115919e43156587233460d2d8cbe6
+    theme: agent-mode
   title: Recreate any UI from a screenshot
   type: change
 related_changes:
+- '[[Changes/Codex CLI/2026-04-10-13-agent-mode-changes-in-rust-v0-119-0|13 Agent
+  Mode changes in rust-v0.119.0]]'
 - '[[Changes/Devin/2026-04-10-richer-acp-methods-and-mentions|Richer ACP Methods and
   @-Mentions]]'
 - '[[Changes/GitHub Copilot CLI/2026-04-10-add-mode-autopilot-and-plan-flags-to-start-the-cli-directly-in-a-specific-agent|Add
   --mode, --autopilot, and --plan flags to start the CLI directly in a specific…]]'
-- '[[Changes/Replit/2026-04-10-agent|Agent]]'
 source_release: '[[Releases/Replit/replit-2026-04-10-2026-04-10-5fcce17c|replit-2026-04-10-2026-04-10-5fcce17c]]'
 source_type: replit_changelog
 theme: agent-mode
@@ -66,6 +73,8 @@ type: change
 # Recreate any UI from a screenshot
 
 **Replit** · 2026-04-10 · [[Themes/agent-mode|Agent Mode]] · Launch · [Official source](https://docs.replit.com/updates/2026/04/10/changelog) · from [[Releases/Replit/replit-2026-04-10-2026-04-10-5fcce17c|Replit updates — 2026-04-10]]
+
+Theme classification reviewed: 2026-11-10 · Codex · archived-evidence semantic review. This is not a capability launch-date review.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -80,7 +89,6 @@ type: change
 - [[Changes/Replit/2026-04-10-past-invoices-in-usage-page|Past invoices in usage page]] · Pricing Model
 - [[Changes/Replit/2026-04-10-revenuecat-app-store-connect-sync|RevenueCat App Store Connect sync]] · Apps and Integrations
 - [[Changes/Replit/2026-04-10-choose-where-your-app-runs-with-publishing-geography|Choose where your app runs with publishing geography]] · Reliability and Performance
-- [[Changes/Replit/2026-04-10-agent|Agent]] · Agent Mode
 - [[Changes/Replit/2026-04-10-connectors-available-on-all-paid-plans|Connectors available on all paid plans]] · Apps and Integrations
 - [[Changes/Replit/2026-04-10-databricks-apps-integration|Databricks Apps integration]] · Apps and Integrations
 - [[Changes/Replit/2026-04-10-razorpay-payments-for-india|Razorpay payments for India]] · Pricing Model
@@ -97,7 +105,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

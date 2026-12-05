@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 4958dca4b04273b6d1421757844b1df4413b37300b36d67a1b6e30eb3ab3755f
+machine_hash: 74ef635554675fafbe3425bdcf013ef67142f6b012368bb9c21820fc16d1ebc3
 product: superwhisper
 product_name: Superwhisper
 record:
@@ -41,10 +41,10 @@ record:
   title: Show clipboard context update in realtime
   type: change
 related_changes:
+- '[[Changes/Ollama/2024-06-15-2-context-window-changes-in-v0-1-45|2 Context Window
+  changes in v0.1.45]]'
 - '[[Changes/Aider/2024-06-17-2-context-window-changes-in-v0-38-0|2 Context Window
   changes in v0.38.0]]'
-- '[[Changes/Gemini/2024-06-18-gemini-advanced-features-available-in-india|Gemini
-  Advanced features available in India]]'
 - '[[Changes/Aider/2024-06-24-improved-error-info-for-token-limit-errors|Improved
   error info for token limit errors]]'
 source_release: '[[Releases/Superwhisper/superwhisper-2024-07-12-macos-1-38-2-661f39e9|superwhisper-2024-07-12-macos-1-38-2-661f39e9]]'
@@ -58,6 +58,8 @@ type: change
 # Show clipboard context update in realtime
 
 **Superwhisper** · 2024-07-12 · [[Themes/context-window|Context Window]] · [Official source](https://superwhisper.com/changelog?platform=macos) · from [[Releases/Superwhisper/superwhisper-2024-07-12-macos-1-38-2-661f39e9|Superwhisper macOS 1.38.2]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -80,7 +82,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

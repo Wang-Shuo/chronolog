@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: policy
-machine_hash: e75beebf413b2bc2a011bf6aa235014760a438bab7d311bfb8f9c86f26f35502
+machine_hash: 153dacf71dedc3c9fa8b8090288a08358303d63dc0d902e1468afe30b40565f6
 product: gemini
 product_name: Gemini
 record:
@@ -71,6 +71,8 @@ type: change
 # Launching Gemini to Google Workspace for Education teen students
 
 **Gemini** · 2024-11-12 · [[Themes/safety-privacy|Safety and Privacy]] · Policy · [Official source](https://gemini.google/us/release-notes/?hl=en) · from [[Releases/Gemini/gemini-2024-11-12-2024-11-12-5a3a95e6|Gemini updates — 2024-11-12]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -95,7 +97,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

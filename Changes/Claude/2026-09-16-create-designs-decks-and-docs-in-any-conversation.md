@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 8436a95706ca15169e55796862db1bf8a5ebfb9e4148aa90580809c50f8a9565
+machine_hash: d29abf8b7d4598a4fc9e5599c33d640faa62091aeaf831174058c4476e332f27
 product: claude
 product_name: Claude
 record:
@@ -88,6 +88,8 @@ type: change
 # Create designs, decks, and docs in any conversation
 
 **Claude** · 2026-09-16 · [[Themes/file-data|Files and Data]] · Launch · [Official source](https://support.claude.com/en/articles/12138966-release-notes#h_92ef318884) · from [[Releases/Claude/claude-2026-09-16-2026-09-16-cc8072e1|Claude updates — 2026-09-16]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -106,13 +108,13 @@ type: change
 ## Nearby in Files and Data
 
 - Earlier: 2026-09-15 · Claude Code · [[Changes/Claude Code/2026-09-15-improved-artifact-database-writes-an-update-can-now-remove-a-single-field-instea|Improved artifact database writes]]
-- Later: 2026-09-16 · Devin · [[Changes/Devin/2026-09-16-copied-messages-keep-their-formatting|Copied Messages Keep Their Formatting]]
+- Later: 2026-09-16 · OpenHands · [[Changes/OpenHands/2026-09-16-feat-track-authenticated-canvas-arrivals-by-neubig-in-https-github-com-openhands|feat: track authenticated Canvas arrivals]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-in-document-export-there-s-a-field-where-the-user-can-add-the-number-of-seconds|Timecode offset]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-in-document-export-there-s-a-field-where-the-user-can-add-the-number-of-seconds|Timecode offset]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -2,8 +2,8 @@
 changes_count: 4
 date: '2024-06-06'
 description: 'Superwhisper release Superwhisper macOS 1.36.1 on 2024-06-06: 4 tracked
-  changes across Interface Experience, Model Support, Multimodal Input'
-machine_hash: 105344c92856ef4027872de1805662c07257abcc586e7dd683ba83ffe60bec31
+  changes across Interface Experience, Model Support, Other changes'
+machine_hash: fbe041afad7f72e6fe5b6956228ef16ceac184fbf308870c3d7afdc89e63ea46
 product: superwhisper
 product_name: Superwhisper
 record:
@@ -44,7 +44,7 @@ Tracked 4 cards from 6 candidate lines; 2 lines pending review.
 ## Change Cards
 <!-- chronolog:begin region="cards" -->
 - [[Changes/Superwhisper/2024-06-06-vocabulary-support-for-all-models-whisperkit-deepgram|Vocabulary support for all models (whisperkit/deepgram)]] · Model Support
-- [[Changes/Superwhisper/2024-06-06-new-super-mode-experimental-still-see-launch-video|New Super mode (experimental still - see launch video)]] · Multimodal Input
 - [[Changes/Superwhisper/2024-06-06-use-system-preferred-language-in-onboarding|Use system preferred language in onboarding]] · Interface Experience
 - [[Changes/Superwhisper/2024-06-06-simplify-onboarding-steps|Simplify onboarding steps]] · Interface Experience
+- [[Changes/Superwhisper/2024-06-06-new-super-mode-experimental-still-see-launch-video|New Super mode (experimental still - see launch video)]] · Other changes
 <!-- chronolog:end -->

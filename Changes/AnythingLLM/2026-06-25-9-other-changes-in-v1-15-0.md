@@ -7,7 +7,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 3ee8f97402e74055908804bf90e9a60171826d6a93204217c05fb86768bf21df
+machine_hash: 87389e42d706433520ac1838a5d295cc25075bab2a8d144c441a77a0331a3e5b
 product: anythingllm
 product_name: AnythingLLM
 record:
@@ -93,7 +93,6 @@ Source: https://github.com/Mintplex-Labs/anything-llm/releases/tag/v1.15.0
 ## Also in this release
 
 - [[Changes/AnythingLLM/2026-06-25-2-editor-experience-changes-in-v1-15-0|2 Editor Experience changes in v1.15.0]] · Editor Experience
-- [[Changes/AnythingLLM/2026-06-25-3-multimodal-input-changes-in-v1-15-0|3 Multimodal Input changes in v1.15.0]] · Multimodal Input
 - [[Changes/AnythingLLM/2026-06-25-2-interface-experience-changes-in-v1-15-0|2 Interface Experience changes in v1.15.0]] · Interface Experience
 - [[Changes/AnythingLLM/2026-06-25-2-agent-mode-changes-in-v1-15-0|2 Agent Mode changes in v1.15.0]] · Agent Mode
 - [[Changes/AnythingLLM/2026-06-25-3-voice-and-audio-changes-in-v1-15-0|3 Voice and Audio changes in v1.15.0]] · Voice and Audio

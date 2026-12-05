@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: ce5aa8511ed057b58181ca6a9b93d9867003516f3da83631ebd6c1725ce85407
+machine_hash: 64455b6b4d0e4e0b6d62e1e3b185dbdb2a27bdfd8f7680b6a109234a9edb1880
 product: raycast
 product_name: Raycast
 record:
@@ -60,6 +60,8 @@ type: change
 # My Schedule: Improved performance by fetching only events of the next month instead…
 
 **Raycast** · 2021-06-16 · [[Themes/reliability-performance|Reliability and Performance]] · [Official source](https://www.raycast.com/changelog/macos-v1/1-18-0) · from [[Releases/Raycast/raycast-2021-06-16-macos-v1-1-18-0-742e43a1|Raycast macos-v1 1.18.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -82,13 +84,13 @@ type: change
 ## Nearby in Reliability and Performance
 
 - Earlier: 2021-04-21 · Notion · [[Changes/Notion/2021-04-21-pages-load-50-faster|Pages load 50% faster 🥕]]
-- Later: 2021-07-16 · Synthesia · [[Changes/Synthesia/2021-07-16-automatically-speed-up-or-slow-down-the-background-video-so-that-it-s-duration-m|Match to script]]
+- Later: 2021-07-14 · Notion · [[Changes/Notion/2021-07-14-brand-new-formatting-toolbar-on-ios-android|Brand new formatting toolbar on iOS & Android]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

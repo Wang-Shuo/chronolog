@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 8e685fc8d72113dbfb464c5f637f4e668e6b9abe09abd2f1511816c38ada6277
+machine_hash: b5d6632ce774d5eaee5cd4940de10bbf7179d23c776346167b71a7e4ef7b97a4
 product: github-copilot-cli
 product_name: GitHub Copilot CLI
 record:
@@ -43,8 +43,9 @@ record:
   title: 2 Apps and Integrations changes in v1.0.21
   type: change
 related_changes:
+- '[[Changes/Claude Code/2026-04-07-5-apps-and-integrations-changes-in-v2-1-94|5 Apps
+  and Integrations changes in v2.1.94]]'
 - '[[Changes/ElevenLabs/2026-04-07-python-sdk|Python SDK]]'
-- '[[Changes/ElevenLabs/2026-04-07-sdk-releases|SDK Releases]]'
 - '[[Changes/ElevenLabs/2026-04-07-javascript-sdk|JavaScript SDK]]'
 source_release: '[[Releases/GitHub Copilot CLI/github-copilot-cli-2026-04-07-v1-0-21-github-306305696-a61f8576|github-copilot-cli-2026-04-07-v1-0-21-github-306305696-a61f8576]]'
 source_type: github_releases
@@ -57,6 +58,8 @@ type: change
 # 2 Apps and Integrations changes in v1.0.21
 
 **GitHub Copilot CLI** · 2026-04-07 · [[Themes/apps-integrations|Apps and Integrations]] · Digest · [Official source](https://github.com/github/copilot-cli/releases/tag/v1.0.21) · from [[Releases/GitHub Copilot CLI/github-copilot-cli-2026-04-07-v1-0-21-github-306305696-a61f8576|1.0.21]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -90,7 +93,7 @@ Source: https://github.com/github/copilot-cli/releases/tag/v1.0.21
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

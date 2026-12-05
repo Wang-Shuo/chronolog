@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 3445d1b960718f0850b87484d50e0093ec811f13f084afca29facf6d5e11a7b4
+machine_hash: 734c86c3721162f0f22654e0bc83e3aec63913f6afc6589c3108f68460584e00
 product: cline
 product_name: Cline
 record:
@@ -55,10 +55,10 @@ record:
     and it no…
   type: change
 related_changes:
+- '[[Changes/OpenClaw/2026-10-24-4-context-window-changes-in-v2026-10-7|4 Context
+  Window changes in v2026.10.7]]'
 - '[[Changes/Open WebUI/2026-10-25-4-context-window-changes-in-v0-12-4|4 Context Window
   changes in v0.12.4]]'
-- '[[Changes/AnythingLLM/2026-10-26-2-context-window-changes-in-v1-19-0|2 Context
-  Window changes in v1.19.0]]'
 - '[[Changes/Claude Code/2026-10-26-2-context-window-changes-in-v2-1-311|2 Context
   Window changes in v2.1.311]]'
 source_release: '[[Releases/Cline/cline-2026-10-26-v4-1-26-github-424033561-1dc8e551|cline-2026-10-26-v4-1-26-github-424033561-1dc8e551]]'
@@ -73,6 +73,8 @@ type: change
 # Auto-compaction no longer runs for models with an unknown context limit, and it no…
 
 **Cline** · 2026-10-26 · [[Themes/context-window|Context Window]] · [Official source](https://github.com/cline/cline/releases/tag/v4.1.26) · from [[Releases/Cline/cline-2026-10-26-v4-1-26-github-424033561-1dc8e551|v4.1.26]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -84,7 +86,7 @@ type: change
 <!-- chronolog:begin region="context" -->
 ## Also in this release
 
-- [[Changes/Cline/2026-10-26-starting-or-resuming-a-cloud-sandbox-shows-a-progress-card-with-the-repo-branch|Starting or resuming a cloud sandbox shows a progress card with the repo, branch…]] · Safety and Privacy
+- [[Changes/Cline/2026-10-26-starting-or-resuming-a-cloud-sandbox-shows-a-progress-card-with-the-repo-branch|Starting or resuming a cloud sandbox shows a progress card with the repo, branch…]] · Interface Experience
 - [[Changes/Cline/2026-10-26-starting-a-command-no-longer-moves-keyboard-focus-into-the-terminal-so-text-you|Starting a command no longer moves keyboard focus into the terminal, so text you're…]] · Developer Workflow
 - [[Changes/Cline/2026-10-26-10-model-support-changes-in-v4-1-26|10 Model Support changes in v4.1.26]] · Model Support
 - [[Changes/Cline/2026-10-26-5-other-changes-in-v4-1-26|5 other changes in v4.1.26]] · Other changes
@@ -100,7 +102,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

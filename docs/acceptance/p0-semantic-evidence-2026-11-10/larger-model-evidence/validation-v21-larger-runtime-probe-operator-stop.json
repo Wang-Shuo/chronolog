@@ -1,0 +1,9 @@
+{
+  "operator_stopped": true,
+  "reason": "More than seven minutes in shared prompt prefill without any per-record prediction; observed global swap usage 16373.75 MiB. The process was stopped as an operationally impractical 16GB-host run, not because of its unknown labels.",
+  "global_swap_is_not_attributed_entirely_to_this_process": true,
+  "elapsed_seconds_at_stop": 611.6,
+  "predictions_completed": 0,
+  "new_holdout_selected": false,
+  "original_model_files_retained": true
+}

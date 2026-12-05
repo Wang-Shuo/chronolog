@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 78c373ed2ce9583c4c27cc1f573db991200563aae6910a73d8f216d76368ba5f
+machine_hash: 25f49afb4124209e926eb08079f672557474468367ed12ab0d88b770f1351591
 product: devin
 product_name: Devin
 record:
@@ -42,9 +42,10 @@ record:
   title: Talk to Devin in Slack - Devin can now respond to audio messages
   type: change
 related_changes:
+- '[[Changes/Synthesia/2024-12-17-ten-small-ui-updates-that-make-everyday-editing-smoother-from-a-more-precise-col|10
+  improvements and fixes based on your feedback]]'
 - "[[Changes/Open WebUI/2024-12-27-text-to-speech-error-fixed-the-missing-argument-in-eleven-labs-get-available-voi|\U0001F399️
   Text-to-Speech Error]]"
-- '[[Changes/Replit/2024-12-27-build-notifications|Build notifications]]'
 - "[[Changes/Open WebUI/2025-01-05-audio-input-echo-cancellation-audio-input-now-features-echo-cancellation-enabled|\U0001F3A4
   Audio Input Echo Cancellation]]"
 source_release: '[[Releases/Devin/devin-2025-01-08-2025-01-08-d55c9284|devin-2025-01-08-2025-01-08-d55c9284]]'
@@ -58,6 +59,8 @@ type: change
 # Talk to Devin in Slack - Devin can now respond to audio messages
 
 **Devin** · 2025-01-08 · [[Themes/voice|Voice and Audio]] · Launch · [Official source](https://docs.devin.ai/release-notes/2025) · from [[Releases/Devin/devin-2025-01-08-2025-01-08-d55c9284|Devin updates — 2025-01-08]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -82,7 +85,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

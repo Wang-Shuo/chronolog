@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: launch
-machine_hash: 438a1a35dad5e28b4a8dc52baba92648c38ce1992e61ac4346a7a5a4c5aa7354
+machine_hash: 3737246066a4a43a4d15619e74a698a1ab6ed99f3377bc34f19121cbf490af9b
 product: replit
 product_name: Replit
 record:
@@ -46,7 +46,8 @@ record:
   title: GPT-6.1 Terra in the model selector
   type: change
 related_changes:
-- '[[Changes/Devin/2026-10-30-typed-finding-tags|Typed Finding Tags]]'
+- '[[Changes/Claude Code/2026-10-30-2-model-support-changes-in-v2-1-314|2 Model Support
+  changes in v2.1.314]]'
 - '[[Changes/OpenCode/2026-10-30-2-model-support-changes-in-v2-2-3|2 Model Support
   changes in v2.2.3]]'
 - '[[Changes/OpenCode/2026-10-30-core-reasoning-is-no-longer-turned-into-plain-text-when-you-switch-models-or-res|Core
@@ -62,6 +63,8 @@ type: change
 # GPT-6.1 Terra in the model selector
 
 **Replit** · 2026-10-30 · [[Themes/model-support|Model Support]] · Launch · [Official source](https://docs.replit.com/updates/2026/10/30/changelog) · from [[Releases/Replit/replit-2026-10-30-2026-10-30-8c94fa6c|Replit updates — 2026-10-30]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,7 +90,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

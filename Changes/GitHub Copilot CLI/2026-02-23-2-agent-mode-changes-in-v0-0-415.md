@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: b472ca5a4e442965e144e80b08a5eff0a84633f0a18e61a652986abc5eb51300
+machine_hash: bf109cf008f0b02db5faa8422300d328afecab4d91d96ada48961cd8fbb796e5
 product: github-copilot-cli
 product_name: GitHub Copilot CLI
 record:
@@ -44,8 +44,8 @@ record:
   title: 2 Agent Mode changes in v0.0.415
   type: change
 related_changes:
-- '[[Changes/OpenCode/2026-02-20-core-remove-user-agent-header-assertion-from-llm-test-to-fix-failing-test|Core
-  Remove User-Agent header assertion from LLM test to fix failing test]]'
+- '[[Changes/Devin/2026-02-20-devin-review-for-github-enterprise-server|Devin Review
+  for GitHub Enterprise Server]]'
 - '[[Changes/Replit/2026-02-20-production-deployment-logs-access|Production deployment
   logs access]]'
 - '[[Changes/ElevenLabs/2026-02-23-elevenagents|ElevenAgents]]'
@@ -60,6 +60,8 @@ type: change
 # 2 Agent Mode changes in v0.0.415
 
 **GitHub Copilot CLI** · 2026-02-23 · [[Themes/agent-mode|Agent Mode]] · Digest · [Official source](https://github.com/github/copilot-cli/releases/tag/v0.0.415) · from [[Releases/GitHub Copilot CLI/github-copilot-cli-2026-02-23-v0-0-415-github-289607575-3b8d8d7c|0.0.415]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -91,7 +93,7 @@ Source: https://github.com/github/copilot-cli/releases/tag/v0.0.415
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

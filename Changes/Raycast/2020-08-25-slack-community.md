@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: c7088560401edee6820dc2f065d8a5946eb195801a188f686890cce937165beb
+machine_hash: e482cde05169cacd00b3271986e8721c8a291f1504c8349467a5a0c79c0c42f4
 product: raycast
 product_name: Raycast
 record:
@@ -48,9 +48,9 @@ record:
   title: Slack community
   type: change
 related_changes:
-- '[[Changes/Raycast/2020-08-03-preferences|Preferences]]'
 - '[[Changes/Raycast/2020-08-17-improved-tooltip-with-shortcuts-each-key-is-now-separated-to-make-it-easy-to-lea|Improved
   tooltip with shortcuts]]'
+- '[[Changes/Raycast/2020-08-17-smarter-root-search|Smarter Root Search]]'
 - "[[Changes/Notion/2020-08-18-switch-between-your-work-account-personal-account-use-notion-with-multiple-email|Switch
   between your work account & personal account \U0001F504 Use Notion with multiple
   emails?]]"
@@ -65,6 +65,8 @@ type: change
 # Slack community
 
 **Raycast** · 2020-08-25 · [[Themes/interface-experience|Interface Experience]] · Launch · [Official source](https://www.raycast.com/changelog/macos-v1/0-24-3) · from [[Releases/Raycast/raycast-2020-08-25-macos-v1-0-24-3-a3f89acc|Raycast macos-v1 0.24.3]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -76,7 +78,7 @@ type: change
 <!-- chronolog:begin region="context" -->
 ## Also in this release
 
-- [[Changes/Raycast/2020-08-25-fallback-search-suggestions|Fallback search suggestions]] · Developer Workflow
+- [[Changes/Raycast/2020-08-25-fallback-search-suggestions|Fallback search suggestions]] · Interface Experience
 - [[Changes/Raycast/2020-08-25-3-apps-and-integrations-changes-in-raycast-macos-v1-0-24-3|3 Apps and Integrations changes in Raycast macos-v1 0.24.3]] · Apps and Integrations
 - [[Changes/Raycast/2020-08-25-improved-visual-feedback-for-copy-actions-now-you-see-what-you-copied|Improved visual feedback for copy actions; now you see what you copied]] · Other changes
 <!-- chronolog:end -->
@@ -91,7 +93,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: a566bd24606a12da5112400cc3e5db02cab8c6cb1b99e79feef0953171edc78c
+machine_hash: fb9c94485069851b73db1fbb67677af3eaa9ac1a9909080127d06be6d6e6c708
 product: cursor
 product_name: Cursor
 record:
@@ -62,6 +62,8 @@ type: change
 # SSH and WSL fixes
 
 **Cursor** · 2023-07-21 · [[Themes/projects-workspaces|Projects and Workspaces]] · [Official source](https://cursor.com/changelog/0-3-0) · from [[Releases/Cursor/cursor-2023-07-21-0-3-0-https-cursor-com-changelog-0-3-0-30999c26|SSH and WSL fixes]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -84,7 +86,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2022-12-15 · ChatGPT · [[Changes/ChatGPT/2022-12-15-conversation-history-you-ll-soon-be-able-to-view-past-conversations-with-chatgpt|Conversation history: You’ll soon be able to view past conversations with ChatGPT…]]
+- Earliest classified record in the tracked set (unreviewed): 2022-12-15 · ChatGPT · [[Changes/ChatGPT/2022-12-15-conversation-history-you-ll-soon-be-able-to-view-past-conversations-with-chatgpt|Conversation history: You’ll soon be able to view past conversations with ChatGPT…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

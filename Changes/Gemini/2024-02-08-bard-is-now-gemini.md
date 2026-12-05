@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 22eeaa53cb9dceef5be6f15f0ed8502e3ef13f1afee7d412a88cbda00ee5b739
+machine_hash: c5312e872a3250ae2b4682f228296a075203f45d3f64607db655667dce7bf3d3
 product: gemini
 product_name: Gemini
 record:
@@ -53,8 +53,8 @@ record:
   title: Bard is now Gemini
   type: change
 related_changes:
-- '[[Changes/Dify/2024-01-24-for-ease-of-use-tools-has-been-relocated-to-the-main-product-menu-centralizing-c|For
-  ease of use, "Tools" has been relocated to the main product menu, centralizing…]]'
+- '[[Changes/Raycast/2024-01-24-another-new-action-this-time-to-disable-commands-from-the-root-search-search-for|Another
+  new action, this time to disable commands from the root search]]'
 - '[[Changes/Cursor/2024-02-02-you-can-now-drag-images-into-the-command-k-prompt-bar|Drag
   images into the Command-K prompt bar!]]'
 - '[[Changes/Raycast/2024-02-07-application-hotkey-improved-the-behavior-for-minimized-applications|Application
@@ -70,6 +70,8 @@ type: change
 # Bard is now Gemini
 
 **Gemini** · 2024-02-08 · [[Themes/interface-experience|Interface Experience]] · Launch · [Official source](https://gemini.google/us/release-notes/?hl=en) · from [[Releases/Gemini/gemini-2024-02-08-2024-02-08-d9ed44d5|Gemini updates — 2024-02-08]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -97,7 +99,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

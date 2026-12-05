@@ -14,8 +14,8 @@ coverage:
   url: https://elevenlabs.io/docs/changelog
 created: '2024-10-13'
 date: '2026-11-02'
-description: 'ElevenLabs: 103 archived releases and 814 tracked changes.'
-machine_hash: ef37b5aa1e6ef47a843d5a0e1f59d6290d801cb748db09736a096c796a41f1fc
+description: 'ElevenLabs: 103 archived releases and 758 tracked changes.'
+machine_hash: 8a10a2644f79666f57dd5ade6c622fb6cb89c1844b7640f6b2643a01aebeb0b5
 modified: '2026-11-02'
 product: elevenlabs
 product_name: ElevenLabs
@@ -29,22 +29,22 @@ top_themes:
 - apps-integrations
 - model-support
 - pricing-model
-- mobile-desktop
 - multimodal
 - file-data
 - safety-privacy
-- account-access
+- mobile-desktop
+- collaboration
 - editor-experience
 - reliability-performance
-- collaboration
+- account-access
 - enterprise-admin
 - automation-scheduling
 - interface-experience
-- context-window
 - developer-workflow
 - image-generation
+- context-window
 - memory
-verbosity_baseline: 8.06
+verbosity_baseline: 7.5
 ---
 
 <!-- chronolog:begin region="header" -->
@@ -84,28 +84,28 @@ No reviewed eras assigned yet. The release archive below is chronological.
 
 ## Themes
 <!-- chronolog:begin region="themes" -->
-- [[Themes/voice|Voice and Audio]] · 261 cards · ████████████
-- [[Themes/agent-mode|Agent Mode]] · 210 cards · ██████████
-- [[Themes/apps-integrations|Apps and Integrations]] · 127 cards · ██████
-- [[Themes/model-support|Model Support]] · 56 cards · ███
+- [[Themes/voice|Voice and Audio]] · 265 cards · ████████████
+- [[Themes/agent-mode|Agent Mode]] · 209 cards · █████████
+- [[Themes/apps-integrations|Apps and Integrations]] · 72 cards · ███
+- [[Themes/model-support|Model Support]] · 59 cards · ███
 - [[Themes/pricing-model|Pricing Model]] · 28 cards · █
-- [[Themes/mobile-desktop|Mobile and Desktop]] · 24 cards · █
 - [[Themes/multimodal|Multimodal Input]] · 19 cards · █
 - [[Themes/file-data|Files and Data]] · 13 cards · █
-- Other changes · 7 cards
+- [[Themes/safety-privacy|Safety and Privacy]] · 12 cards · █
+- Other changes · 16 cards
 <!-- chronolog:end -->
 
 ## Recent releases
 <!-- chronolog:begin region="recent" -->
 - 2026-11-02 · [[Releases/ElevenLabs/elevenlabs-2026-11-02-2026-11-02-7efe9660|ElevenLabs updates — 2026-11-02]] · 28 cards
 - 2026-10-26 · [[Releases/ElevenLabs/elevenlabs-2026-10-26-2026-10-26-ca7c552d|ElevenLabs updates — 2026-10-26]] · 23 cards
-- 2026-10-19 · [[Releases/ElevenLabs/elevenlabs-2026-10-19-2026-10-19-dd219c14|ElevenLabs updates — 2026-10-19]] · 14 cards
-- 2026-10-12 · [[Releases/ElevenLabs/elevenlabs-2026-10-12-2026-10-12-16e5a6a0|ElevenLabs updates — 2026-10-12]] · 15 cards
-- 2026-10-05 · [[Releases/ElevenLabs/elevenlabs-2026-10-05-2026-10-05-4039c076|ElevenLabs updates — 2026-10-05]] · 8 cards
-- 2026-09-28 · [[Releases/ElevenLabs/elevenlabs-2026-09-28-2026-09-28-7fc35a6b|ElevenLabs updates — 2026-09-28]] · 13 cards
+- 2026-10-19 · [[Releases/ElevenLabs/elevenlabs-2026-10-19-2026-10-19-dd219c14|ElevenLabs updates — 2026-10-19]] · 13 cards
+- 2026-10-12 · [[Releases/ElevenLabs/elevenlabs-2026-10-12-2026-10-12-16e5a6a0|ElevenLabs updates — 2026-10-12]] · 14 cards
+- 2026-10-05 · [[Releases/ElevenLabs/elevenlabs-2026-10-05-2026-10-05-4039c076|ElevenLabs updates — 2026-10-05]] · 7 cards
+- 2026-09-28 · [[Releases/ElevenLabs/elevenlabs-2026-09-28-2026-09-28-7fc35a6b|ElevenLabs updates — 2026-09-28]] · 12 cards
 - 2026-09-23 · [[Releases/ElevenLabs/elevenlabs-2026-09-23-2026-09-23-6719e501|ElevenLabs updates — 2026-09-23]] · 1 card
-- 2026-09-21 · [[Releases/ElevenLabs/elevenlabs-2026-09-21-2026-09-21-6d2d4d80|ElevenLabs updates — 2026-09-21]] · 10 cards
-- 2026-09-14 · [[Releases/ElevenLabs/elevenlabs-2026-09-14-2026-09-14-583c2a71|ElevenLabs updates — 2026-09-14]] · 10 cards
+- 2026-09-21 · [[Releases/ElevenLabs/elevenlabs-2026-09-21-2026-09-21-6d2d4d80|ElevenLabs updates — 2026-09-21]] · 9 cards
+- 2026-09-14 · [[Releases/ElevenLabs/elevenlabs-2026-09-14-2026-09-14-583c2a71|ElevenLabs updates — 2026-09-14]] · 9 cards
 - 2026-09-11 · [[Releases/ElevenLabs/elevenlabs-2026-09-11-2026-09-11-fe1ab3d8|ElevenLabs updates — 2026-09-11]] · 1 card
 <!-- chronolog:end -->
 
@@ -229,9 +229,9 @@ Acquisition details, how cards are made and known gaps: [[About]].
 
 <!-- chronolog:begin region="changes" -->
 <details class="disclosure">
-<summary>All tracked changes (814 cards)</summary>
+<summary>All tracked changes (758 cards)</summary>
 
-**2026** · 469 cards
+**2026** · 427 cards
 
 - 2026-11-02 · Voice and Audio: [[Changes/ElevenLabs/2026-11-02-realtime-entity-redaction|Realtime entity redaction]]
 - 2026-11-02 · Voice and Audio: [[Changes/ElevenLabs/2026-11-02-professional-voice-clones-on-eleven-v4|Professional Voice Clones on Eleven v4]]
@@ -246,7 +246,7 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2026-11-02 · Voice and Audio: [[Changes/ElevenLabs/2026-11-02-noisy-environment-detection-in-the-api|Noisy environment detection in the API]]
 - 2026-11-02 · Voice and Audio: [[Changes/ElevenLabs/2026-11-02-eleven-realtime-for-every-workspace|Eleven Realtime for every workspace]]
 - 2026-11-02 · Other changes: [[Changes/ElevenLabs/2026-11-02-7-other-changes-in-elevenlabs-updates-2026-11-02|7 other changes in ElevenLabs updates — 2026-11-02]]
-- 2026-11-02 · Mobile and Desktop: [[Changes/ElevenLabs/2026-11-02-android-sdk|Android SDK]]
+- 2026-11-02 · Voice and Audio: [[Changes/ElevenLabs/2026-11-02-android-sdk|Android SDK]]
 - 2026-11-02 · Files and Data: [[Changes/ElevenLabs/2026-11-02-2-files-and-data-changes-in-elevenlabs-updates-2026-11-02|2 Files and Data changes in ElevenLabs updates — 2026-11-02]]
 - 2026-11-02 · Agent Mode: [[Changes/ElevenLabs/2026-11-02-workspaces|Workspaces]]
 - 2026-11-02 · Voice and Audio: [[Changes/ElevenLabs/2026-11-02-packages|Packages]]
@@ -278,10 +278,10 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2026-10-26 · Multimodal Input: [[Changes/ElevenLabs/2026-10-26-video-to-music-studio-s-video-to-music-workflow-uses-music-v2-5-by-default|Video to music: Studio's video to music workflow uses Music v2.5 by default]]
 - 2026-10-26 · Interface Experience: [[Changes/ElevenLabs/2026-10-26-transcript-downloads-the-dubbing-project-menu-can-download-target-language-trans|Transcript downloads: The dubbing project menu can download target language…]]
 - 2026-10-26 · Pricing Model: [[Changes/ElevenLabs/2026-10-26-2-pricing-model-changes-in-elevenlabs-updates-2026-10-26|2 Pricing Model changes in ElevenLabs updates — 2026-10-26]]
-- 2026-10-26 · Mobile and Desktop: [[Changes/ElevenLabs/2026-10-26-android-sdk|Android SDK]]
+- 2026-10-26 · Agent Mode: [[Changes/ElevenLabs/2026-10-26-android-sdk|Android SDK]]
 - 2026-10-26 · Voice and Audio: [[Changes/ElevenLabs/2026-10-26-clone-strength-for-v4-voices|Clone strength for v4 voices]]
 - 2026-10-26 · Agent Mode: [[Changes/ElevenLabs/2026-10-26-elevenagents|ElevenAgents]]
-- 2026-10-26 · Agent Mode: [[Changes/ElevenLabs/2026-10-26-knowledge-base-crawl-exclusions|Knowledge base crawl exclusions]]
+- 2026-10-26 · Other changes: [[Changes/ElevenLabs/2026-10-26-knowledge-base-crawl-exclusions|Knowledge base crawl exclusions]]
 - 2026-10-26 · Voice and Audio: [[Changes/ElevenLabs/2026-10-26-python-sdk|Python SDK]]
 - 2026-10-26 · Apps and Integrations: [[Changes/ElevenLabs/2026-10-26-2-apps-and-integrations-changes-in-elevenlabs-updates-2026-10-26|2 Apps and Integrations changes in ElevenLabs updates — 2026-10-26]]
 - 2026-10-19 · Voice and Audio: [[Changes/ElevenLabs/2026-10-19-voices-f9aa8c|Voices]]
@@ -296,8 +296,7 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2026-10-19 · Voice and Audio: [[Changes/ElevenLabs/2026-10-19-elevenagents|ElevenAgents]]
 - 2026-10-19 · Voice and Audio: [[Changes/ElevenLabs/2026-10-19-eleven-realtime|Eleven Realtime]]
 - 2026-10-19 · Enterprise and Administration: [[Changes/ElevenLabs/2026-10-19-music-and-sound-effects|Music and Sound Effects]]
-- 2026-10-19 · Apps and Integrations: [[Changes/ElevenLabs/2026-10-19-sdk-releases|SDK releases]]
-- 2026-10-19 · Voice and Audio: [[Changes/ElevenLabs/2026-10-19-speech-to-text|Speech to Text]]
+- 2026-10-19 · Other changes: [[Changes/ElevenLabs/2026-10-19-speech-to-text|Speech to Text]]
 - 2026-10-12 · Voice and Audio: [[Changes/ElevenLabs/2026-10-12-speech-to-text-f7d11e|Speech to Text]]
 - 2026-10-12 · Voice and Audio: [[Changes/ElevenLabs/2026-10-12-voices-e71bd5|Voices]]
 - 2026-10-12 · Voice and Audio: [[Changes/ElevenLabs/2026-10-12-audio-effects|Audio effects]]
@@ -309,12 +308,10 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2026-10-12 · Voice and Audio: [[Changes/ElevenLabs/2026-10-12-packages|Packages]]
 - 2026-10-12 · Voice and Audio: [[Changes/ElevenLabs/2026-10-12-speech-to-text|Speech to Text]]
 - 2026-10-12 · Agent Mode: [[Changes/ElevenLabs/2026-10-12-elevenagents-545be2|ElevenAgents]]
-- 2026-10-12 · Apps and Integrations: [[Changes/ElevenLabs/2026-10-12-sdk-releases|SDK releases]]
 - 2026-10-12 · Voice and Audio: [[Changes/ElevenLabs/2026-10-12-text-to-speech|Text to Speech]]
 - 2026-10-12 · Voice and Audio: [[Changes/ElevenLabs/2026-10-12-javascript-sdk|JavaScript SDK]]
 - 2026-10-12 · Agent Mode: [[Changes/ElevenLabs/2026-10-12-elevenagents|ElevenAgents]]
 - 2026-10-05 · Agent Mode: [[Changes/ElevenLabs/2026-10-05-elevenagents-ceeb34|ElevenAgents]]
-- 2026-10-05 · Apps and Integrations: [[Changes/ElevenLabs/2026-10-05-sdk-releases|SDK releases]]
 - 2026-10-05 · Model Support: [[Changes/ElevenLabs/2026-10-05-javascript-sdk|JavaScript SDK]]
 - 2026-10-05 · Model Support: [[Changes/ElevenLabs/2026-10-05-python-sdk|Python SDK]]
 - 2026-10-05 · Agent Mode: [[Changes/ElevenLabs/2026-10-05-elevenagents-5bf5b0|ElevenAgents]]
@@ -331,7 +328,6 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2026-09-28 · Voice and Audio: [[Changes/ElevenLabs/2026-09-28-speech-to-text|Speech to Text]]
 - 2026-09-28 · Model Support: [[Changes/ElevenLabs/2026-09-28-models|Models]]
 - 2026-09-28 · Model Support: [[Changes/ElevenLabs/2026-09-28-elevenagents-4d99c8|ElevenAgents]]
-- 2026-09-28 · Apps and Integrations: [[Changes/ElevenLabs/2026-09-28-sdk-releases|SDK releases]]
 - 2026-09-28 · Agent Mode: [[Changes/ElevenLabs/2026-09-28-elevenagents|ElevenAgents]]
 - 2026-09-28 · Pricing Model: [[Changes/ElevenLabs/2026-09-28-python-sdk|Python SDK]]
 - 2026-09-23 · Model Support: [[Changes/ElevenLabs/2026-09-23-image-video|Image & Video]]
@@ -342,7 +338,6 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2026-09-21 · Agent Mode: [[Changes/ElevenLabs/2026-09-21-elevenagents|ElevenAgents]]
 - 2026-09-21 · Model Support: [[Changes/ElevenLabs/2026-09-21-javascript-sdk|JavaScript SDK]]
 - 2026-09-21 · Model Support: [[Changes/ElevenLabs/2026-09-21-text-to-speech-576ca6|Text to Speech]]
-- 2026-09-21 · Apps and Integrations: [[Changes/ElevenLabs/2026-09-21-sdk-releases|SDK releases]]
 - 2026-09-21 · Voice and Audio: [[Changes/ElevenLabs/2026-09-21-text-to-speech|Text to Speech]]
 - 2026-09-21 · Image Generation: [[Changes/ElevenLabs/2026-09-21-image-and-video|Image and video]]
 - 2026-09-14 · Voice and Audio: [[Changes/ElevenLabs/2026-09-14-elevenagents-dab1d0|ElevenAgents]]
@@ -351,23 +346,20 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2026-09-14 · Voice and Audio: [[Changes/ElevenLabs/2026-09-14-elevenagents-bdb11f|ElevenAgents]]
 - 2026-09-14 · Model Support: [[Changes/ElevenLabs/2026-09-14-python-sdk|Python SDK]]
 - 2026-09-14 · Model Support: [[Changes/ElevenLabs/2026-09-14-javascript-sdk|JavaScript SDK]]
-- 2026-09-14 · Mobile and Desktop: [[Changes/ElevenLabs/2026-09-14-ios-sdk|iOS SDK]]
+- 2026-09-14 · Agent Mode: [[Changes/ElevenLabs/2026-09-14-ios-sdk|iOS SDK]]
 - 2026-09-14 · Agent Mode: [[Changes/ElevenLabs/2026-09-14-elevenagents|ElevenAgents]]
 - 2026-09-14 · Voice and Audio: [[Changes/ElevenLabs/2026-09-14-packages|Packages]]
-- 2026-09-14 · Apps and Integrations: [[Changes/ElevenLabs/2026-09-14-sdk-releases|SDK releases]]
 - 2026-09-11 · Model Support: [[Changes/ElevenLabs/2026-09-11-scribe-v2-medical|Scribe v2 Medical]]
 - 2026-09-07 · Agent Mode: [[Changes/ElevenLabs/2026-09-07-python-sdk|Python SDK]]
 - 2026-09-07 · Voice and Audio: [[Changes/ElevenLabs/2026-09-07-workspaces|Workspaces]]
 - 2026-09-07 · Developer Workflow: [[Changes/ElevenLabs/2026-09-07-elevenlabs-cli|ElevenLabs CLI]]
 - 2026-09-07 · Agent Mode: [[Changes/ElevenLabs/2026-09-07-elevenagents|ElevenAgents]]
 - 2026-09-07 · Agent Mode: [[Changes/ElevenLabs/2026-09-07-javascript-sdk|JavaScript SDK]]
-- 2026-09-07 · Apps and Integrations: [[Changes/ElevenLabs/2026-09-07-sdk-releases|SDK releases]]
 - 2026-08-31 · Multimodal Input: [[Changes/ElevenLabs/2026-08-31-elevenagents-ca07b9|ElevenAgents]]
-- 2026-08-31 · Mobile and Desktop: [[Changes/ElevenLabs/2026-08-31-android-sdk|Android SDK]]
+- 2026-08-31 · Apps and Integrations: [[Changes/ElevenLabs/2026-08-31-android-sdk|Android SDK]]
 - 2026-08-31 · Apps and Integrations: [[Changes/ElevenLabs/2026-08-31-javascript-sdk|JavaScript SDK]]
 - 2026-08-31 · Multimodal Input: [[Changes/ElevenLabs/2026-08-31-python-sdk|Python SDK]]
 - 2026-08-31 · Agent Mode: [[Changes/ElevenLabs/2026-08-31-elevenagents|ElevenAgents]]
-- 2026-08-31 · Apps and Integrations: [[Changes/ElevenLabs/2026-08-31-sdk-releases|SDK releases]]
 - 2026-08-31 · Agent Mode: [[Changes/ElevenLabs/2026-08-31-elevenlabs-cli|ElevenLabs CLI]]
 - 2026-08-31 · Files and Data: [[Changes/ElevenLabs/2026-08-31-dubbing|Dubbing]]
 - 2026-08-24 · Voice and Audio: [[Changes/ElevenLabs/2026-08-24-python-sdk|Python SDK]]
@@ -378,41 +370,35 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2026-08-24 · Agent Mode: [[Changes/ElevenLabs/2026-08-24-elevenagents|ElevenAgents]]
 - 2026-08-24 · Apps and Integrations: [[Changes/ElevenLabs/2026-08-24-javascript-sdk|JavaScript SDK]]
 - 2026-08-24 · Pricing Model: [[Changes/ElevenLabs/2026-08-24-swift-sdk|Swift SDK]]
-- 2026-08-24 · Apps and Integrations: [[Changes/ElevenLabs/2026-08-24-sdk-releases|SDK Releases]]
 - 2026-08-22 · Apps and Integrations: [[Changes/ElevenLabs/2026-08-22-mcp-server|MCP server]]
 - 2026-08-17 · Agent Mode: [[Changes/ElevenLabs/2026-08-17-elevenagents-fdc84e|ElevenAgents]]
 - 2026-08-17 · Multimodal Input: [[Changes/ElevenLabs/2026-08-17-elevencreative-fd6a14|ElevenCreative]]
 - 2026-08-17 · Multimodal Input: [[Changes/ElevenLabs/2026-08-17-javascript-sdk|JavaScript SDK]]
 - 2026-08-17 · Agent Mode: [[Changes/ElevenLabs/2026-08-17-elevenagents|ElevenAgents]]
-- 2026-08-17 · Apps and Integrations: [[Changes/ElevenLabs/2026-08-17-sdk-releases|SDK Releases]]
 - 2026-08-17 · Voice and Audio: [[Changes/ElevenLabs/2026-08-17-packages|Packages]]
 - 2026-08-17 · Editor Experience: [[Changes/ElevenLabs/2026-08-17-elevencreative|ElevenCreative]]
 - 2026-08-17 · Multimodal Input: [[Changes/ElevenLabs/2026-08-17-python-sdk|Python SDK]]
-- 2026-08-10 · Apps and Integrations: [[Changes/ElevenLabs/2026-08-10-mcp-server|MCP Server]]
+- 2026-08-10 · Other changes: [[Changes/ElevenLabs/2026-08-10-mcp-server|MCP Server]]
 - 2026-08-10 · Voice and Audio: [[Changes/ElevenLabs/2026-08-10-voices|Voices]]
-- 2026-08-10 · Mobile and Desktop: [[Changes/ElevenLabs/2026-08-10-android-sdk|Android SDK]]
+- 2026-08-10 · Voice and Audio: [[Changes/ElevenLabs/2026-08-10-android-sdk|Android SDK]]
 - 2026-08-10 · Voice and Audio: [[Changes/ElevenLabs/2026-08-10-javascript-sdk|JavaScript SDK]]
 - 2026-08-10 · Voice and Audio: [[Changes/ElevenLabs/2026-08-10-dubbing-v2-api|Dubbing v2 API]]
-- 2026-08-10 · Apps and Integrations: [[Changes/ElevenLabs/2026-08-10-sdk-releases|SDK Releases]]
 - 2026-08-10 · Voice and Audio: [[Changes/ElevenLabs/2026-08-10-python-sdk|Python SDK]]
 - 2026-08-03 · Agent Mode: [[Changes/ElevenLabs/2026-08-03-packages|Packages]]
-- 2026-08-03 · Apps and Integrations: [[Changes/ElevenLabs/2026-08-03-sdk-releases|SDK Releases]]
 - 2026-08-03 · Voice and Audio: [[Changes/ElevenLabs/2026-08-03-text-to-speech|Text to Speech]]
 - 2026-08-03 · Voice and Audio: [[Changes/ElevenLabs/2026-08-03-voices-78649b|Voices]]
 - 2026-08-03 · Voice and Audio: [[Changes/ElevenLabs/2026-08-03-voices-73a8c6|Voices]]
 - 2026-08-03 · Voice and Audio: [[Changes/ElevenLabs/2026-08-03-voices|Voices]]
-- 2026-08-03 · Apps and Integrations: [[Changes/ElevenLabs/2026-08-03-mcp-server|MCP Server]]
-- 2026-08-03 · Voice and Audio: [[Changes/ElevenLabs/2026-08-03-speech-to-text|Speech to Text]]
+- 2026-08-03 · Voice and Audio: [[Changes/ElevenLabs/2026-08-03-mcp-server|MCP Server]]
+- 2026-08-03 · Other changes: [[Changes/ElevenLabs/2026-08-03-speech-to-text|Speech to Text]]
 - 2026-08-03 · Agent Mode: [[Changes/ElevenLabs/2026-08-03-elevenagents|ElevenAgents]]
 - 2026-07-27 · Voice and Audio: [[Changes/ElevenLabs/2026-07-27-voices|Voices]]
 - 2026-07-27 · Voice and Audio: [[Changes/ElevenLabs/2026-07-27-javascript-sdk|JavaScript SDK]]
 - 2026-07-27 · Voice and Audio: [[Changes/ElevenLabs/2026-07-27-python-sdk|Python SDK]]
-- 2026-07-27 · Apps and Integrations: [[Changes/ElevenLabs/2026-07-27-sdk-releases|SDK Releases]]
 - 2026-07-27 · Agent Mode: [[Changes/ElevenLabs/2026-07-27-elevenagents-9c1cea|ElevenAgents]]
 - 2026-07-27 · Collaboration: [[Changes/ElevenLabs/2026-07-27-studio|Studio]]
 - 2026-07-27 · Agent Mode: [[Changes/ElevenLabs/2026-07-27-elevenagents|ElevenAgents]]
 - 2026-07-27 · Voice and Audio: [[Changes/ElevenLabs/2026-07-27-packages|Packages]]
-- 2026-07-20 · Apps and Integrations: [[Changes/ElevenLabs/2026-07-20-sdk-releases|SDK Releases]]
 - 2026-07-20 · Voice and Audio: [[Changes/ElevenLabs/2026-07-20-javascript-sdk|JavaScript SDK]]
 - 2026-07-20 · Voice and Audio: [[Changes/ElevenLabs/2026-07-20-packages|Packages]]
 - 2026-07-20 · Agent Mode: [[Changes/ElevenLabs/2026-07-20-elevenagents|ElevenAgents]]
@@ -424,7 +410,6 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2026-07-20 · Voice and Audio: [[Changes/ElevenLabs/2026-07-20-speech-to-text|Speech to Text]]
 - 2026-07-20 · Mobile and Desktop: [[Changes/ElevenLabs/2026-07-20-android-sdk|Android SDK]]
 - 2026-07-13 · Agent Mode: [[Changes/ElevenLabs/2026-07-13-javascript-sdk|JavaScript SDK]]
-- 2026-07-13 · Apps and Integrations: [[Changes/ElevenLabs/2026-07-13-sdk-releases|SDK Releases]]
 - 2026-07-13 · Agent Mode: [[Changes/ElevenLabs/2026-07-13-elevenagents|ElevenAgents]]
 - 2026-07-13 · Reliability and Performance: [[Changes/ElevenLabs/2026-07-13-packages|Packages]]
 - 2026-07-13 · Collaboration: [[Changes/ElevenLabs/2026-07-13-workspaces|Workspaces]]
@@ -438,7 +423,6 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2026-07-06 · Voice and Audio: [[Changes/ElevenLabs/2026-07-06-workspaces-9376f0|Workspaces]]
 - 2026-07-06 · Pricing Model: [[Changes/ElevenLabs/2026-07-06-workspaces|Workspaces]]
 - 2026-07-06 · Apps and Integrations: [[Changes/ElevenLabs/2026-07-06-elevenagents|ElevenAgents]]
-- 2026-07-06 · Apps and Integrations: [[Changes/ElevenLabs/2026-07-06-sdk-releases|SDK Releases]]
 - 2026-07-06 · Account and Access: [[Changes/ElevenLabs/2026-07-06-speech-engine|Speech Engine]]
 - 2026-07-06 · Voice and Audio: [[Changes/ElevenLabs/2026-07-06-music|Music]]
 - 2026-07-06 · Model Support: [[Changes/ElevenLabs/2026-07-06-elevencreative-studio|ElevenCreative Studio]]
@@ -448,9 +432,8 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2026-06-29 · Voice and Audio: [[Changes/ElevenLabs/2026-06-29-speech-to-text-b8f62a|Speech to Text]]
 - 2026-06-29 · Agent Mode: [[Changes/ElevenLabs/2026-06-29-elevenagents-a80e26|ElevenAgents]]
 - 2026-06-29 · Voice and Audio: [[Changes/ElevenLabs/2026-06-29-python-sdk|Python SDK]]
-- 2026-06-29 · Mobile and Desktop: [[Changes/ElevenLabs/2026-06-29-android-sdk|Android SDK]]
+- 2026-06-29 · Voice and Audio: [[Changes/ElevenLabs/2026-06-29-android-sdk|Android SDK]]
 - 2026-06-29 · Voice and Audio: [[Changes/ElevenLabs/2026-06-29-javascript-sdk|JavaScript SDK]]
-- 2026-06-29 · Apps and Integrations: [[Changes/ElevenLabs/2026-06-29-sdk-releases|SDK Releases]]
 - 2026-06-29 · Mobile and Desktop: [[Changes/ElevenLabs/2026-06-29-ios-sdk|iOS SDK]]
 - 2026-06-29 · Model Support: [[Changes/ElevenLabs/2026-06-29-workspaces|Workspaces]]
 - 2026-06-29 · Agent Mode: [[Changes/ElevenLabs/2026-06-29-elevenagents|ElevenAgents]]
@@ -460,7 +443,6 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2026-06-22 · Apps and Integrations: [[Changes/ElevenLabs/2026-06-22-javascript-sdk|JavaScript SDK]]
 - 2026-06-22 · Model Support: [[Changes/ElevenLabs/2026-06-22-dubbing|Dubbing]]
 - 2026-06-22 · Apps and Integrations: [[Changes/ElevenLabs/2026-06-22-mcp-server|MCP Server]]
-- 2026-06-22 · Apps and Integrations: [[Changes/ElevenLabs/2026-06-22-sdk-releases|SDK Releases]]
 - 2026-06-22 · Model Support: [[Changes/ElevenLabs/2026-06-22-music|Music]]
 - 2026-06-22 · Model Support: [[Changes/ElevenLabs/2026-06-22-workspaces|Workspaces]]
 - 2026-06-22 · Agent Mode: [[Changes/ElevenLabs/2026-06-22-elevenagents|ElevenAgents]]
@@ -477,27 +459,23 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2026-06-15 · Agent Mode: [[Changes/ElevenLabs/2026-06-15-elevenagents|ElevenAgents]]
 - 2026-06-15 · Voice and Audio: [[Changes/ElevenLabs/2026-06-15-javascript-sdk|JavaScript SDK]]
 - 2026-06-15 · Voice and Audio: [[Changes/ElevenLabs/2026-06-15-voices-364b13|Voices]]
-- 2026-06-15 · Apps and Integrations: [[Changes/ElevenLabs/2026-06-15-sdk-releases|SDK Releases]]
 - 2026-06-15 · Voice and Audio: [[Changes/ElevenLabs/2026-06-15-voices|Voices]]
 - 2026-06-08 · Voice and Audio: [[Changes/ElevenLabs/2026-06-08-packages|Packages]]
 - 2026-06-08 · Model Support: [[Changes/ElevenLabs/2026-06-08-javascript-sdk|JavaScript SDK]]
 - 2026-06-08 · Model Support: [[Changes/ElevenLabs/2026-06-08-text-to-speech|Text to Speech]]
 - 2026-06-08 · Enterprise and Administration: [[Changes/ElevenLabs/2026-06-08-text-to-dialogue|Text to Dialogue]]
 - 2026-06-08 · Model Support: [[Changes/ElevenLabs/2026-06-08-python-sdk|Python SDK]]
-- 2026-06-08 · Apps and Integrations: [[Changes/ElevenLabs/2026-06-08-sdk-releases|SDK Releases]]
 - 2026-06-08 · Voice and Audio: [[Changes/ElevenLabs/2026-06-08-speech-to-text|Speech to Text]]
 - 2026-06-08 · Agent Mode: [[Changes/ElevenLabs/2026-06-08-elevenagents|ElevenAgents]]
 - 2026-06-01 · Voice and Audio: [[Changes/ElevenLabs/2026-06-01-dubbing-fad5c5|Dubbing]]
 - 2026-06-01 · Apps and Integrations: [[Changes/ElevenLabs/2026-06-01-elevenagents|ElevenAgents]]
 - 2026-06-01 · Voice and Audio: [[Changes/ElevenLabs/2026-06-01-speech-to-text-9a648b|Speech to Text]]
 - 2026-06-01 · Voice and Audio: [[Changes/ElevenLabs/2026-06-01-speech-to-text|Speech to Text]]
-- 2026-06-01 · Apps and Integrations: [[Changes/ElevenLabs/2026-06-01-sdk-releases|SDK Releases]]
 - 2026-06-01 · Voice and Audio: [[Changes/ElevenLabs/2026-06-01-dubbing|Dubbing]]
 - 2026-06-01 · Model Support: [[Changes/ElevenLabs/2026-06-01-workspaces|Workspaces]]
 - 2026-05-25 · Agent Mode: [[Changes/ElevenLabs/2026-05-25-elevenagents|ElevenAgents]]
 - 2026-05-25 · Voice and Audio: [[Changes/ElevenLabs/2026-05-25-introducing-speech-engine|Introducing Speech Engine]]
 - 2026-05-25 · Voice and Audio: [[Changes/ElevenLabs/2026-05-25-packages|Packages]]
-- 2026-05-25 · Apps and Integrations: [[Changes/ElevenLabs/2026-05-25-sdk-releases|SDK Releases]]
 - 2026-05-25 · Apps and Integrations: [[Changes/ElevenLabs/2026-05-25-javascript-sdk|JavaScript SDK]]
 - 2026-05-25 · Multimodal Input: [[Changes/ElevenLabs/2026-05-25-music-5f1ccf|Music]]
 - 2026-05-25 · Automation and Scheduling: [[Changes/ElevenLabs/2026-05-25-music|Music]]
@@ -505,16 +483,14 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2026-05-25 · Apps and Integrations: [[Changes/ElevenLabs/2026-05-25-python-sdk|Python SDK]]
 - 2026-05-25 · Voice and Audio: [[Changes/ElevenLabs/2026-05-25-elevencreative-studio|ElevenCreative Studio]]
 - 2026-05-18 · Voice and Audio: [[Changes/ElevenLabs/2026-05-18-voice-isolator-f9327f|Voice Isolator]]
-- 2026-05-18 · Apps and Integrations: [[Changes/ElevenLabs/2026-05-18-sdk-releases|SDK Releases]]
 - 2026-05-18 · Voice and Audio: [[Changes/ElevenLabs/2026-05-18-python-sdk|Python SDK]]
 - 2026-05-18 · Agent Mode: [[Changes/ElevenLabs/2026-05-18-elevenagents-ddcb34|ElevenAgents]]
 - 2026-05-18 · Voice and Audio: [[Changes/ElevenLabs/2026-05-18-voice-isolator|Voice Isolator]]
 - 2026-05-18 · Voice and Audio: [[Changes/ElevenLabs/2026-05-18-javascript-sdk|JavaScript SDK]]
-- 2026-05-18 · Mobile and Desktop: [[Changes/ElevenLabs/2026-05-18-ios-sdk|iOS SDK]]
+- 2026-05-18 · Voice and Audio: [[Changes/ElevenLabs/2026-05-18-ios-sdk|iOS SDK]]
 - 2026-05-18 · Agent Mode: [[Changes/ElevenLabs/2026-05-18-elevenagents|ElevenAgents]]
 - 2026-05-13 · Editor Experience: [[Changes/ElevenLabs/2026-05-13-workspaces|Workspaces]]
 - 2026-05-13 · Voice and Audio: [[Changes/ElevenLabs/2026-05-13-voice-changer-cdfc87|Voice Changer]]
-- 2026-05-13 · Apps and Integrations: [[Changes/ElevenLabs/2026-05-13-sdk-releases|SDK Releases]]
 - 2026-05-13 · Voice and Audio: [[Changes/ElevenLabs/2026-05-13-voice-design-b2b3bd|Voice Design]]
 - 2026-05-13 · Agent Mode: [[Changes/ElevenLabs/2026-05-13-packages|Packages]]
 - 2026-05-13 · Files and Data: [[Changes/ElevenLabs/2026-05-13-elevenagents-6f8d80|ElevenAgents]]
@@ -526,29 +502,25 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2026-05-04 · Pricing Model: [[Changes/ElevenLabs/2026-05-04-workspaces|Workspaces]]
 - 2026-05-04 · Apps and Integrations: [[Changes/ElevenLabs/2026-05-04-javascript-sdk|JavaScript SDK]]
 - 2026-05-04 · Apps and Integrations: [[Changes/ElevenLabs/2026-05-04-python-sdk|Python SDK]]
-- 2026-05-04 · Apps and Integrations: [[Changes/ElevenLabs/2026-05-04-sdk-releases|SDK Releases]]
-- 2026-05-04 · Mobile and Desktop: [[Changes/ElevenLabs/2026-05-04-android-sdk|Android SDK]]
+- 2026-05-04 · Voice and Audio: [[Changes/ElevenLabs/2026-05-04-android-sdk|Android SDK]]
 - 2026-05-04 · Voice and Audio: [[Changes/ElevenLabs/2026-05-04-packages|Packages]]
 - 2026-04-27 · Voice and Audio: [[Changes/ElevenLabs/2026-04-27-javascript-sdk|JavaScript SDK]]
 - 2026-04-27 · Agent Mode: [[Changes/ElevenLabs/2026-04-27-elevenagents-e7cc6e|ElevenAgents]]
-- 2026-04-27 · Voice and Audio: [[Changes/ElevenLabs/2026-04-27-speech-to-text|Speech to Text]]
+- 2026-04-27 · Model Support: [[Changes/ElevenLabs/2026-04-27-speech-to-text|Speech to Text]]
 - 2026-04-27 · Voice and Audio: [[Changes/ElevenLabs/2026-04-27-elevenagents|ElevenAgents]]
 - 2026-04-27 · Agent Mode: [[Changes/ElevenLabs/2026-04-27-packages|Packages]]
 - 2026-04-27 · Voice and Audio: [[Changes/ElevenLabs/2026-04-27-new-endpoints|New Endpoints]]
 - 2026-04-27 · Agent Mode: [[Changes/ElevenLabs/2026-04-27-swift-sdk|Swift SDK]]
 - 2026-04-27 · Collaboration: [[Changes/ElevenLabs/2026-04-27-other|Other]]
 - 2026-04-27 · Voice and Audio: [[Changes/ElevenLabs/2026-04-27-audio-isolation|Audio Isolation]]
-- 2026-04-27 · Apps and Integrations: [[Changes/ElevenLabs/2026-04-27-sdk-releases|SDK Releases]]
 - 2026-04-27 · Voice and Audio: [[Changes/ElevenLabs/2026-04-27-python-sdk|Python SDK]]
 - 2026-04-20 · Voice and Audio: [[Changes/ElevenLabs/2026-04-20-other|Other]]
 - 2026-04-20 · Memory and Personalization: [[Changes/ElevenLabs/2026-04-20-elevenagents-d2ebb2|ElevenAgents]]
 - 2026-04-20 · Voice and Audio: [[Changes/ElevenLabs/2026-04-20-speech-to-text-c85018|Speech to Text]]
 - 2026-04-20 · Agent Mode: [[Changes/ElevenLabs/2026-04-20-elevenagents|ElevenAgents]]
 - 2026-04-20 · Pricing Model: [[Changes/ElevenLabs/2026-04-20-workspaces|Workspaces]]
-- 2026-04-20 · Apps and Integrations: [[Changes/ElevenLabs/2026-04-20-sdk-releases|SDK Releases]]
 - 2026-04-20 · Files and Data: [[Changes/ElevenLabs/2026-04-20-text-to-dialogue|Text to Dialogue]]
 - 2026-04-20 · Voice and Audio: [[Changes/ElevenLabs/2026-04-20-speech-to-text|Speech to Text]]
-- 2026-04-13 · Apps and Integrations: [[Changes/ElevenLabs/2026-04-13-sdk-releases|SDK Releases]]
 - 2026-04-13 · Agent Mode: [[Changes/ElevenLabs/2026-04-13-elevenagents|ElevenAgents]]
 - 2026-04-13 · Voice and Audio: [[Changes/ElevenLabs/2026-04-13-swift-sdk|Swift SDK]]
 - 2026-04-13 · Model Support: [[Changes/ElevenLabs/2026-04-13-javascript-sdk|JavaScript SDK]]
@@ -562,18 +534,16 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2026-04-07 · Apps and Integrations: [[Changes/ElevenLabs/2026-04-07-javascript-sdk|JavaScript SDK]]
 - 2026-04-07 · Agent Mode: [[Changes/ElevenLabs/2026-04-07-elevenagents|ElevenAgents]]
 - 2026-04-07 · Voice and Audio: [[Changes/ElevenLabs/2026-04-07-voices-5fda10|Voices]]
-- 2026-04-07 · Apps and Integrations: [[Changes/ElevenLabs/2026-04-07-sdk-releases|SDK Releases]]
 - 2026-04-07 · Voice and Audio: [[Changes/ElevenLabs/2026-04-07-voices|Voices]]
 - 2026-04-07 · Apps and Integrations: [[Changes/ElevenLabs/2026-04-07-python-sdk|Python SDK]]
 - 2026-04-07 · Agent Mode: [[Changes/ElevenLabs/2026-04-07-new-endpoints|New Endpoints]]
 - 2026-04-07 · Voice and Audio: [[Changes/ElevenLabs/2026-04-07-speech-to-text|Speech to Text]]
-- 2026-04-01 · Apps and Integrations: [[Changes/ElevenLabs/2026-04-01-sdk-releases|SDK Releases]]
 - 2026-04-01 · Multimodal Input: [[Changes/ElevenLabs/2026-04-01-music|Music]]
 - 2026-04-01 · Agent Mode: [[Changes/ElevenLabs/2026-04-01-new-endpoints|New Endpoints]]
 - 2026-04-01 · Voice and Audio: [[Changes/ElevenLabs/2026-04-01-speech-to-text-8868d1|Speech to Text]]
 - 2026-04-01 · Voice and Audio: [[Changes/ElevenLabs/2026-04-01-voices-7b77ff|Voices]]
-- 2026-04-01 · Voice and Audio: [[Changes/ElevenLabs/2026-04-01-voices|Voices]]
-- 2026-04-01 · Agent Mode: [[Changes/ElevenLabs/2026-04-01-packages|Packages]]
+- 2026-04-01 · Collaboration: [[Changes/ElevenLabs/2026-04-01-voices|Voices]]
+- 2026-04-01 · Apps and Integrations: [[Changes/ElevenLabs/2026-04-01-packages|Packages]]
 - 2026-04-01 · Multimodal Input: [[Changes/ElevenLabs/2026-04-01-javascript-sdk|JavaScript SDK]]
 - 2026-04-01 · Apps and Integrations: [[Changes/ElevenLabs/2026-04-01-elevenagents-2b20f8|ElevenAgents]]
 - 2026-04-01 · Agent Mode: [[Changes/ElevenLabs/2026-04-01-elevenagents|ElevenAgents]]
@@ -582,19 +552,17 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2026-03-25 · Enterprise and Administration: [[Changes/ElevenLabs/2026-03-25-workspace|Workspace]]
 - 2026-03-23 · Agent Mode: [[Changes/ElevenLabs/2026-03-23-python-sdk|Python SDK]]
 - 2026-03-23 · Multimodal Input: [[Changes/ElevenLabs/2026-03-23-javascript-sdk|JavaScript SDK]]
-- 2026-03-23 · Apps and Integrations: [[Changes/ElevenLabs/2026-03-23-sdk-releases|SDK Releases]]
 - 2026-03-23 · Agent Mode: [[Changes/ElevenLabs/2026-03-23-elevenagents|ElevenAgents]]
 - 2026-03-23 · Reliability and Performance: [[Changes/ElevenLabs/2026-03-23-packages-v1-0-0-release-candidate|Packages v1.0.0 Release Candidate]]
 - 2026-03-23 · Model Support: [[Changes/ElevenLabs/2026-03-23-new-schemas|New Schemas]]
 - 2026-03-23 · Apps and Integrations: [[Changes/ElevenLabs/2026-03-23-workspaces|Workspaces]]
-- 2026-03-23 · Mobile and Desktop: [[Changes/ElevenLabs/2026-03-23-ios-sdk|iOS SDK]]
+- 2026-03-23 · Agent Mode: [[Changes/ElevenLabs/2026-03-23-ios-sdk|iOS SDK]]
 - 2026-03-23 · Multimodal Input: [[Changes/ElevenLabs/2026-03-23-packages|Packages]]
 - 2026-03-23 · Voice and Audio: [[Changes/ElevenLabs/2026-03-23-speech-to-text|Speech to Text]]
 - 2026-03-16 · Model Support: [[Changes/ElevenLabs/2026-03-16-elevencreative-studio|ElevenCreative Studio]]
 - 2026-03-16 · Agent Mode: [[Changes/ElevenLabs/2026-03-16-elevenagents|ElevenAgents]]
-- 2026-03-16 · Mobile and Desktop: [[Changes/ElevenLabs/2026-03-16-ios-sdk|iOS SDK]]
+- 2026-03-16 · Voice and Audio: [[Changes/ElevenLabs/2026-03-16-ios-sdk|iOS SDK]]
 - 2026-03-16 · Model Support: [[Changes/ElevenLabs/2026-03-16-music|Music]]
-- 2026-03-16 · Apps and Integrations: [[Changes/ElevenLabs/2026-03-16-sdk-releases|SDK Releases]]
 - 2026-03-16 · Multimodal Input: [[Changes/ElevenLabs/2026-03-16-python-sdk|Python SDK]]
 - 2026-03-16 · Apps and Integrations: [[Changes/ElevenLabs/2026-03-16-javascript-sdk|JavaScript SDK]]
 - 2026-03-16 · Voice and Audio: [[Changes/ElevenLabs/2026-03-16-packages|Packages]]
@@ -606,7 +574,6 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2026-03-09 · Safety and Privacy: [[Changes/ElevenLabs/2026-03-09-packages|Packages]]
 - 2026-03-09 · Agent Mode: [[Changes/ElevenLabs/2026-03-09-elevencreative-studio|ElevenCreative Studio]]
 - 2026-03-09 · Account and Access: [[Changes/ElevenLabs/2026-03-09-saml-sso-for-ios-and-android-enterprise-customers-using-saml-based-identity-prov|SAML SSO for iOS and Android]]
-- 2026-03-09 · Apps and Integrations: [[Changes/ElevenLabs/2026-03-09-sdk-releases|SDK Releases]]
 - 2026-03-09 · Agent Mode: [[Changes/ElevenLabs/2026-03-09-elevenagents-63860d|ElevenAgents]]
 - 2026-03-09 · Voice and Audio: [[Changes/ElevenLabs/2026-03-09-speech-to-text|Speech to Text]]
 - 2026-03-09 · Voice and Audio: [[Changes/ElevenLabs/2026-03-09-voices|Voices]]
@@ -615,24 +582,21 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2026-03-02 · Voice and Audio: [[Changes/ElevenLabs/2026-03-02-music|Music]]
 - 2026-03-02 · Voice and Audio: [[Changes/ElevenLabs/2026-03-02-voices-cb334d|Voices]]
 - 2026-03-02 · Agent Mode: [[Changes/ElevenLabs/2026-03-02-elevenagents-bb56b9|ElevenAgents]]
-- 2026-03-02 · Apps and Integrations: [[Changes/ElevenLabs/2026-03-02-sdk-releases|SDK Releases]]
 - 2026-03-02 · Agent Mode: [[Changes/ElevenLabs/2026-03-02-new-schemas|New Schemas]]
 - 2026-03-02 · Voice and Audio: [[Changes/ElevenLabs/2026-03-02-audio-native|Audio Native]]
 - 2026-03-02 · Apps and Integrations: [[Changes/ElevenLabs/2026-03-02-python-sdk|Python SDK]]
 - 2026-03-02 · Apps and Integrations: [[Changes/ElevenLabs/2026-03-02-javascript-sdk|JavaScript SDK]]
 - 2026-03-02 · Voice and Audio: [[Changes/ElevenLabs/2026-03-02-voices|Voices]]
 - 2026-03-02 · Interface Experience: [[Changes/ElevenLabs/2026-03-02-elevenagents|ElevenAgents]]
-- 2026-02-23 · Account and Access: [[Changes/ElevenLabs/2026-02-23-elevenagents-f6efef|ElevenAgents]]
+- 2026-02-23 · Model Support: [[Changes/ElevenLabs/2026-02-23-elevenagents-f6efef|ElevenAgents]]
 - 2026-02-23 · Voice and Audio: [[Changes/ElevenLabs/2026-02-23-voices|Voices]]
 - 2026-02-23 · Voice and Audio: [[Changes/ElevenLabs/2026-02-23-removed-endpoints|Removed Endpoints]]
 - 2026-02-23 · Collaboration: [[Changes/ElevenLabs/2026-02-23-music|Music]]
 - 2026-02-23 · Agent Mode: [[Changes/ElevenLabs/2026-02-23-elevenagents|ElevenAgents]]
 - 2026-02-23 · Apps and Integrations: [[Changes/ElevenLabs/2026-02-23-python-sdk|Python SDK]]
 - 2026-02-23 · Safety and Privacy: [[Changes/ElevenLabs/2026-02-23-workspaces|Workspaces]]
-- 2026-02-23 · Apps and Integrations: [[Changes/ElevenLabs/2026-02-23-sdk-releases|SDK Releases]]
 - 2026-02-23 · Voice and Audio: [[Changes/ElevenLabs/2026-02-23-text-to-voice|Text to Voice]]
 - 2026-02-23 · Voice and Audio: [[Changes/ElevenLabs/2026-02-23-javascript-sdk|JavaScript SDK]]
-- 2026-02-16 · Apps and Integrations: [[Changes/ElevenLabs/2026-02-16-sdk-releases|SDK Releases]]
 - 2026-02-16 · Files and Data: [[Changes/ElevenLabs/2026-02-16-knowledge-base-d4f24c|Knowledge Base]]
 - 2026-02-16 · Agent Mode: [[Changes/ElevenLabs/2026-02-16-new-endpoints|New Endpoints]]
 - 2026-02-16 · Apps and Integrations: [[Changes/ElevenLabs/2026-02-16-python-sdk|Python SDK]]
@@ -647,7 +611,6 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2026-02-09 · Model Support: [[Changes/ElevenLabs/2026-02-09-javascript-sdk|JavaScript SDK]]
 - 2026-02-09 · Agent Mode: [[Changes/ElevenLabs/2026-02-09-agents-platform-7f0c0d|Agents Platform]]
 - 2026-02-09 · Mobile and Desktop: [[Changes/ElevenLabs/2026-02-09-new-endpoints|New Endpoints]]
-- 2026-02-09 · Apps and Integrations: [[Changes/ElevenLabs/2026-02-09-sdk-releases|SDK Releases]]
 - 2026-02-09 · Agent Mode: [[Changes/ElevenLabs/2026-02-09-agents-platform|Agents Platform]]
 - 2026-02-09 · Interface Experience: [[Changes/ElevenLabs/2026-02-09-user-interface|User Interface]]
 - 2026-02-02 · Agent Mode: [[Changes/ElevenLabs/2026-02-02-agents-platform-fb792c|Agents Platform]]
@@ -658,11 +621,9 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2026-02-02 · Voice and Audio: [[Changes/ElevenLabs/2026-02-02-widget-packages|Widget Packages]]
 - 2026-02-02 · Model Support: [[Changes/ElevenLabs/2026-02-02-text-to-dialogue|Text-to-Dialogue]]
 - 2026-02-02 · Reliability and Performance: [[Changes/ElevenLabs/2026-02-02-eleven-v3|Eleven v3]]
-- 2026-02-02 · Apps and Integrations: [[Changes/ElevenLabs/2026-02-02-sdk-releases|SDK Releases]]
 - 2026-02-02 · Agent Mode: [[Changes/ElevenLabs/2026-02-02-python-sdk|Python SDK]]
 - 2026-02-02 · Voice and Audio: [[Changes/ElevenLabs/2026-02-02-new-schemas|New Schemas]]
 - 2026-02-02 · Safety and Privacy: [[Changes/ElevenLabs/2026-02-02-workspaces|Workspaces]]
-- 2026-01-26 · Apps and Integrations: [[Changes/ElevenLabs/2026-01-26-sdk-releases|SDK Releases]]
 - 2026-01-26 · Agent Mode: [[Changes/ElevenLabs/2026-01-26-new-schemas|New Schemas]]
 - 2026-01-26 · Model Support: [[Changes/ElevenLabs/2026-01-26-elevencreative-studio|ElevenCreative Studio]]
 - 2026-01-26 · Voice and Audio: [[Changes/ElevenLabs/2026-01-26-music|Music]]
@@ -673,7 +634,6 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2026-01-26 · Agent Mode: [[Changes/ElevenLabs/2026-01-26-agents-platform|Agents Platform]]
 - 2026-01-26 · Safety and Privacy: [[Changes/ElevenLabs/2026-01-26-workspaces|Workspaces]]
 - 2026-01-26 · Agent Mode: [[Changes/ElevenLabs/2026-01-26-python-sdk|Python SDK]]
-- 2026-01-19 · Apps and Integrations: [[Changes/ElevenLabs/2026-01-19-sdk-releases|SDK Releases]]
 - 2026-01-19 · Voice and Audio: [[Changes/ElevenLabs/2026-01-19-javascript-sdk|JavaScript SDK]]
 - 2026-01-19 · Voice and Audio: [[Changes/ElevenLabs/2026-01-19-audio-generation|Audio Generation]]
 - 2026-01-19 · Voice and Audio: [[Changes/ElevenLabs/2026-01-19-speech-to-text|Speech to Text]]
@@ -689,8 +649,7 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2026-01-12 · Agent Mode: [[Changes/ElevenLabs/2026-01-12-agents-platform-dbe011|Agents Platform]]
 - 2026-01-12 · Voice and Audio: [[Changes/ElevenLabs/2026-01-12-javascript-sdk|JavaScript SDK]]
 - 2026-01-12 · Voice and Audio: [[Changes/ElevenLabs/2026-01-12-python-sdk|Python SDK]]
-- 2026-01-12 · Apps and Integrations: [[Changes/ElevenLabs/2026-01-12-sdk-releases|SDK Releases]]
-- 2026-01-12 · Apps and Integrations: [[Changes/ElevenLabs/2026-01-12-mcp-server|MCP Server]]
+- 2026-01-12 · Model Support: [[Changes/ElevenLabs/2026-01-12-mcp-server|MCP Server]]
 - 2026-01-12 · Voice and Audio: [[Changes/ElevenLabs/2026-01-12-speech-to-text-995b34|Speech to Text]]
 - 2026-01-12 · Voice and Audio: [[Changes/ElevenLabs/2026-01-12-speech-to-text|Speech to Text]]
 - 2026-01-12 · Agent Mode: [[Changes/ElevenLabs/2026-01-12-agents-platform|Agents Platform]]
@@ -699,30 +658,27 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2026-01-05 · Voice and Audio: [[Changes/ElevenLabs/2026-01-05-voices|Voices]]
 - 2026-01-05 · Agent Mode: [[Changes/ElevenLabs/2026-01-05-agents-platform-bdcd71|Agents Platform]]
 - 2026-01-05 · Agent Mode: [[Changes/ElevenLabs/2026-01-05-agents-platform|Agents Platform]]
-- 2026-01-05 · Apps and Integrations: [[Changes/ElevenLabs/2026-01-05-sdk-releases|SDK Releases]]
 - 2026-01-05 · Voice and Audio: [[Changes/ElevenLabs/2026-01-05-javascript-sdk|JavaScript SDK]]
 - 2026-01-05 · Voice and Audio: [[Changes/ElevenLabs/2026-01-05-python-sdk|Python SDK]]
 
-**2025** · 335 cards
+**2025** · 321 cards
 
 - 2025-12-15 · Apps and Integrations: [[Changes/ElevenLabs/2025-12-15-whatsapp-integration-fdcc9d|WhatsApp Integration]]
 - 2025-12-15 · Apps and Integrations: [[Changes/ElevenLabs/2025-12-15-whatsapp-integration|WhatsApp Integration]]
 - 2025-12-15 · Agent Mode: [[Changes/ElevenLabs/2025-12-15-agents-platform-ef857c|Agents Platform]]
-- 2025-12-15 · Apps and Integrations: [[Changes/ElevenLabs/2025-12-15-sdk-releases|SDK Releases]]
 - 2025-12-15 · Pricing Model: [[Changes/ElevenLabs/2025-12-15-text-to-speech|Text to Speech]]
 - 2025-12-15 · Files and Data: [[Changes/ElevenLabs/2025-12-15-new-endpoints|New Endpoints]]
 - 2025-12-15 · Voice and Audio: [[Changes/ElevenLabs/2025-12-15-python-sdk|Python SDK]]
-- 2025-12-15 · Agent Mode: [[Changes/ElevenLabs/2025-12-15-agents-platform|Agents Platform]]
+- 2025-12-15 · Other changes: [[Changes/ElevenLabs/2025-12-15-agents-platform|Agents Platform]]
 - 2025-12-15 · Files and Data: [[Changes/ElevenLabs/2025-12-15-knowledge-base|Knowledge Base]]
 - 2025-12-15 · Voice and Audio: [[Changes/ElevenLabs/2025-12-15-packages|Packages]]
-- 2025-12-15 · Mobile and Desktop: [[Changes/ElevenLabs/2025-12-15-android-sdk|Android SDK]]
+- 2025-12-15 · Agent Mode: [[Changes/ElevenLabs/2025-12-15-android-sdk|Android SDK]]
 - 2025-12-15 · Voice and Audio: [[Changes/ElevenLabs/2025-12-15-javascript-sdk|JavaScript SDK]]
 - 2025-12-08 · Agent Mode: [[Changes/ElevenLabs/2025-12-08-lists-and-sorting|Lists and Sorting]]
 - 2025-12-08 · Apps and Integrations: [[Changes/ElevenLabs/2025-12-08-python-sdk|Python SDK]]
 - 2025-12-08 · Apps and Integrations: [[Changes/ElevenLabs/2025-12-08-javascript-sdk|JavaScript SDK]]
-- 2025-12-08 · Apps and Integrations: [[Changes/ElevenLabs/2025-12-08-sdk-releases|SDK Releases]]
 - 2025-12-08 · Agent Mode: [[Changes/ElevenLabs/2025-12-08-agents-platform-d0503f|Agents Platform]]
-- 2025-12-08 · Mobile and Desktop: [[Changes/ElevenLabs/2025-12-08-ios-sdk|iOS SDK]]
+- 2025-12-08 · Agent Mode: [[Changes/ElevenLabs/2025-12-08-ios-sdk|iOS SDK]]
 - 2025-12-08 · Voice and Audio: [[Changes/ElevenLabs/2025-12-08-elevencreative-studio|ElevenCreative Studio]]
 - 2025-12-08 · Agent Mode: [[Changes/ElevenLabs/2025-12-08-new-endpoints|New Endpoints]]
 - 2025-12-08 · Account and Access: [[Changes/ElevenLabs/2025-12-08-webhook-tools|Webhook Tools]]
@@ -749,7 +705,6 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2025-11-21 · Pricing Model: [[Changes/ElevenLabs/2025-11-21-get-user-subscription-https-elevenlabs-io-docs-api-reference-user-subscription-g|Get user subscription((source link)]]
 - 2025-11-21 · Agent Mode: [[Changes/ElevenLabs/2025-11-21-agents-platform-bffd62|Agents Platform]]
 - 2025-11-21 · Voice and Audio: [[Changes/ElevenLabs/2025-11-21-4-voice-and-audio-changes-in-elevenlabs-updates-2025-11-21|4 Voice and Audio changes in ElevenLabs updates — 2025-11-21]]
-- 2025-11-21 · Apps and Integrations: [[Changes/ElevenLabs/2025-11-21-sdk-releases|SDK Releases]]
 - 2025-11-21 · Apps and Integrations: [[Changes/ElevenLabs/2025-11-21-packages|Packages]]
 - 2025-11-21 · Model Support: [[Changes/ElevenLabs/2025-11-21-javascript-sdk|JavaScript SDK]]
 - 2025-11-21 · Voice and Audio: [[Changes/ElevenLabs/2025-11-21-elevencreative-studio|ElevenCreative Studio]]
@@ -758,7 +713,7 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2025-11-21 · Voice and Audio: [[Changes/ElevenLabs/2025-11-21-voice-management|Voice Management]]
 - 2025-11-21 · Voice and Audio: [[Changes/ElevenLabs/2025-11-21-text-to-speech|Text to Speech]]
 - 2025-11-21 · Model Support: [[Changes/ElevenLabs/2025-11-21-python-sdk|Python SDK]]
-- 2025-11-21 · Context Window: [[Changes/ElevenLabs/2025-11-21-generate-single-use-token-https-elevenlabs-io-docs-api-reference-tokens-create|Generate single-use token((source link)]]
+- 2025-11-21 · Other changes: [[Changes/ElevenLabs/2025-11-21-generate-single-use-token-https-elevenlabs-io-docs-api-reference-tokens-create|Generate single-use token((source link)]]
 - 2025-11-12 · Agent Mode: [[Changes/ElevenLabs/2025-11-12-agents-packages|Agents Packages]]
 - 2025-11-12 · Voice and Audio: [[Changes/ElevenLabs/2025-11-12-python-sdk|Python SDK]]
 - 2025-11-12 · Model Support: [[Changes/ElevenLabs/2025-11-12-language-presets|Language Presets]]
@@ -768,12 +723,11 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2025-11-12 · Voice and Audio: [[Changes/ElevenLabs/2025-11-12-elevencreative-studio|ElevenCreative Studio]]
 - 2025-11-12 · Agent Mode: [[Changes/ElevenLabs/2025-11-12-agent-configuration|Agent Configuration]]
 - 2025-11-12 · Voice and Audio: [[Changes/ElevenLabs/2025-11-12-music-api|Music API]]
-- 2025-11-12 · Apps and Integrations: [[Changes/ElevenLabs/2025-11-12-sdk-releases|SDK Releases]]
 - 2025-11-12 · Voice and Audio: [[Changes/ElevenLabs/2025-11-12-professional-voice-cloning-pvc|Professional Voice Cloning (PVC)]]
 - 2025-11-12 · Model Support: [[Changes/ElevenLabs/2025-11-12-scribe-v2-realtime|Scribe v2 Realtime]]
 - 2025-11-12 · Agent Mode: [[Changes/ElevenLabs/2025-11-12-turn-and-conversation-configuration|Turn and Conversation Configuration]]
 - 2025-11-12 · Pricing Model: [[Changes/ElevenLabs/2025-11-12-billing-47b5b4|Billing]]
-- 2025-11-12 · Mobile and Desktop: [[Changes/ElevenLabs/2025-11-12-android-sdk|Android SDK]]
+- 2025-11-12 · Voice and Audio: [[Changes/ElevenLabs/2025-11-12-android-sdk|Android SDK]]
 - 2025-11-12 · Apps and Integrations: [[Changes/ElevenLabs/2025-11-12-api-integration-triggers|API Integration Triggers]]
 - 2025-11-12 · Pricing Model: [[Changes/ElevenLabs/2025-11-12-billing|Billing]]
 - 2025-11-12 · Voice and Audio: [[Changes/ElevenLabs/2025-11-12-speech-to-text|Speech to Text]]
@@ -784,12 +738,11 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2025-11-05 · Apps and Integrations: [[Changes/ElevenLabs/2025-11-05-javascript-sdk|JavaScript SDK]]
 - 2025-11-05 · Agent Mode: [[Changes/ElevenLabs/2025-11-05-agents-packages|Agents Packages]]
 - 2025-11-05 · Agent Mode: [[Changes/ElevenLabs/2025-11-05-agents-platform-acf28a|Agents Platform]]
-- 2025-11-05 · Apps and Integrations: [[Changes/ElevenLabs/2025-11-05-sdk-releases|SDK Releases]]
 - 2025-11-05 · Voice and Audio: [[Changes/ElevenLabs/2025-11-05-text-to-dialogue-7d0842|Text to Dialogue]]
 - 2025-11-05 · Apps and Integrations: [[Changes/ElevenLabs/2025-11-05-mcp-servers|MCP Servers]]
-- 2025-11-05 · Mobile and Desktop: [[Changes/ElevenLabs/2025-11-05-ios-sdk|iOS SDK]]
+- 2025-11-05 · Agent Mode: [[Changes/ElevenLabs/2025-11-05-ios-sdk|iOS SDK]]
 - 2025-11-05 · Context Window: [[Changes/ElevenLabs/2025-11-05-tokens|Tokens]]
-- 2025-11-05 · Mobile and Desktop: [[Changes/ElevenLabs/2025-11-05-android-sdk|Android SDK]]
+- 2025-11-05 · Apps and Integrations: [[Changes/ElevenLabs/2025-11-05-android-sdk|Android SDK]]
 - 2025-11-05 · Pricing Model: [[Changes/ElevenLabs/2025-11-05-billing|Billing]]
 - 2025-11-05 · Apps and Integrations: [[Changes/ElevenLabs/2025-11-05-python-sdk|Python SDK]]
 - 2025-11-05 · Agent Mode: [[Changes/ElevenLabs/2025-11-05-agents|Agents]]
@@ -805,31 +758,26 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2025-10-27 · Agent Mode: [[Changes/ElevenLabs/2025-10-27-agents-platform|Agents Platform]]
 - 2025-10-27 · Apps and Integrations: [[Changes/ElevenLabs/2025-10-27-python-sdk|Python SDK]]
 - 2025-10-27 · Model Support: [[Changes/ElevenLabs/2025-10-27-supported-llm-models|Supported LLM Models]]
-- 2025-10-27 · Apps and Integrations: [[Changes/ElevenLabs/2025-10-27-sdk-releases|SDK Releases]]
 - 2025-10-27 · Apps and Integrations: [[Changes/ElevenLabs/2025-10-27-mcp-servers|MCP Servers]]
 - 2025-10-20 · Safety and Privacy: [[Changes/ElevenLabs/2025-10-20-elevencreative-studio|ElevenCreative Studio]]
 - 2025-10-20 · Agent Mode: [[Changes/ElevenLabs/2025-10-20-python-sdk|Python SDK]]
 - 2025-10-20 · Agent Mode: [[Changes/ElevenLabs/2025-10-20-javascript-sdk|JavaScript SDK]]
 - 2025-10-20 · Agent Mode: [[Changes/ElevenLabs/2025-10-20-agents-platform|Agents Platform]]
 - 2025-10-20 · Agent Mode: [[Changes/ElevenLabs/2025-10-20-agents-cli|Agents CLI]]
-- 2025-10-20 · Apps and Integrations: [[Changes/ElevenLabs/2025-10-20-sdk-releases|SDK Releases]]
 - 2025-10-14 · Agent Mode: [[Changes/ElevenLabs/2025-10-14-python-sdk|Python SDK]]
 - 2025-10-14 · Agent Mode: [[Changes/ElevenLabs/2025-10-14-agents-platform|Agents Platform]]
 - 2025-10-14 · Agent Mode: [[Changes/ElevenLabs/2025-10-14-javascript-sdk|JavaScript SDK]]
 - 2025-10-14 · Agent Mode: [[Changes/ElevenLabs/2025-10-14-client-packages|Client Packages]]
-- 2025-10-14 · Apps and Integrations: [[Changes/ElevenLabs/2025-10-14-sdk-releases|SDK Releases]]
 - 2025-10-07 · Apps and Integrations: [[Changes/ElevenLabs/2025-10-07-mcp-server|MCP Server]]
 - 2025-10-07 · Agent Mode: [[Changes/ElevenLabs/2025-10-07-websocket-events|WebSocket Events]]
 - 2025-10-07 · Agent Mode: [[Changes/ElevenLabs/2025-10-07-agents-platform-f78196|Agents Platform]]
 - 2025-10-07 · Voice and Audio: [[Changes/ElevenLabs/2025-10-07-voice-management-a4407c|Voice Management]]
-- 2025-10-07 · Apps and Integrations: [[Changes/ElevenLabs/2025-10-07-sdk-releases|SDK Releases]]
 - 2025-10-07 · Model Support: [[Changes/ElevenLabs/2025-10-07-new-llm-models|New LLM Models]]
 - 2025-10-07 · Agent Mode: [[Changes/ElevenLabs/2025-10-07-agents-platform-821aa5|Agents Platform]]
 - 2025-10-07 · Apps and Integrations: [[Changes/ElevenLabs/2025-10-07-python-sdk|Python SDK]]
 - 2025-10-07 · Voice and Audio: [[Changes/ElevenLabs/2025-10-07-voice-management|Voice Management]]
 - 2025-10-07 · Apps and Integrations: [[Changes/ElevenLabs/2025-10-07-javascript-sdk|JavaScript SDK]]
 - 2025-10-07 · Agent Mode: [[Changes/ElevenLabs/2025-10-07-agents-platform|Agents Platform]]
-- 2025-09-29 · Apps and Integrations: [[Changes/ElevenLabs/2025-09-29-sdk-releases|SDK Releases]]
 - 2025-09-29 · Voice and Audio: [[Changes/ElevenLabs/2025-09-29-speech-to-text-ac08d0|Speech to Text]]
 - 2025-09-29 · Voice and Audio: [[Changes/ElevenLabs/2025-09-29-text-to-speech|Text to Speech]]
 - 2025-09-29 · Voice and Audio: [[Changes/ElevenLabs/2025-09-29-voice-management|Voice Management]]
@@ -839,7 +787,6 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2025-09-29 · Agent Mode: [[Changes/ElevenLabs/2025-09-29-agents-platform|Agents Platform]]
 - 2025-09-29 · Voice and Audio: [[Changes/ElevenLabs/2025-09-29-speech-to-text|Speech to Text]]
 - 2025-09-29 · Apps and Integrations: [[Changes/ElevenLabs/2025-09-29-javascript-sdk|JavaScript SDK]]
-- 2025-09-22 · Apps and Integrations: [[Changes/ElevenLabs/2025-09-22-sdk-releases|SDK Releases]]
 - 2025-09-22 · Apps and Integrations: [[Changes/ElevenLabs/2025-09-22-new-endpoints|New Endpoints]]
 - 2025-09-22 · Apps and Integrations: [[Changes/ElevenLabs/2025-09-22-python-sdk|Python SDK]]
 - 2025-09-22 · Agent Mode: [[Changes/ElevenLabs/2025-09-22-package-updates|Package Updates]]
@@ -847,14 +794,12 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2025-09-22 · Apps and Integrations: [[Changes/ElevenLabs/2025-09-22-javascript-sdk|JavaScript SDK]]
 - 2025-09-22 · Apps and Integrations: [[Changes/ElevenLabs/2025-09-22-deprecated-endpoints|Deprecated Endpoints]]
 - 2025-09-15 · Account and Access: [[Changes/ElevenLabs/2025-09-15-python-sdk|Python SDK]]
-- 2025-09-15 · Apps and Integrations: [[Changes/ElevenLabs/2025-09-15-sdk-releases|SDK Releases]]
 - 2025-09-15 · Voice and Audio: [[Changes/ElevenLabs/2025-09-15-text-to-speech|Text to Speech]]
 - 2025-09-15 · Apps and Integrations: [[Changes/ElevenLabs/2025-09-15-mcp-server|MCP Server]]
 - 2025-09-15 · Voice and Audio: [[Changes/ElevenLabs/2025-09-15-new-endpoints|New Endpoints]]
 - 2025-09-15 · Voice and Audio: [[Changes/ElevenLabs/2025-09-15-javascript-sdk|JavaScript SDK]]
 - 2025-09-15 · Apps and Integrations: [[Changes/ElevenLabs/2025-09-15-packages|Packages]]
 - 2025-09-15 · Agent Mode: [[Changes/ElevenLabs/2025-09-15-agents-platform|Agents Platform]]
-- 2025-09-08 · Apps and Integrations: [[Changes/ElevenLabs/2025-09-08-sdk-releases|SDK Releases]]
 - 2025-09-08 · Agent Mode: [[Changes/ElevenLabs/2025-09-08-agents-platform|Agents Platform]]
 - 2025-09-08 · Voice and Audio: [[Changes/ElevenLabs/2025-09-08-new-endpoints|New Endpoints]]
 - 2025-09-08 · Collaboration: [[Changes/ElevenLabs/2025-09-08-backward-compatible-changes|Backward Compatible Changes]]
@@ -867,7 +812,6 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2025-09-01 · Agent Mode: [[Changes/ElevenLabs/2025-09-01-agents-platform|Agents Platform]]
 - 2025-09-01 · Automation and Scheduling: [[Changes/ElevenLabs/2025-09-01-sound-effects|Sound Effects]]
 - 2025-09-01 · Apps and Integrations: [[Changes/ElevenLabs/2025-09-01-mcp-server|MCP Server]]
-- 2025-09-01 · Apps and Integrations: [[Changes/ElevenLabs/2025-09-01-sdk-releases|SDK Releases]]
 - 2025-09-01 · Voice and Audio: [[Changes/ElevenLabs/2025-09-01-convai-packages|ConvAI packages]]
 - 2025-09-01 · Automation and Scheduling: [[Changes/ElevenLabs/2025-09-01-javascript-sdk|JavaScript SDK]]
 - 2025-09-01 · Automation and Scheduling: [[Changes/ElevenLabs/2025-09-01-python-sdk|Python SDK]]
@@ -915,7 +859,7 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2025-07-07 · Apps and Integrations: [[Changes/ElevenLabs/2025-07-07-conversation-enhancements|Conversation Enhancements]]
 - 2025-07-07 · Voice and Audio: [[Changes/ElevenLabs/2025-07-07-speech-to-text|Speech to Text]]
 - 2025-07-07 · Agent Mode: [[Changes/ElevenLabs/2025-07-07-workspace-resources|Workspace Resources]]
-- 2025-07-07 · Agent Mode: [[Changes/ElevenLabs/2025-07-07-tool-configuration|Tool Configuration]]
+- 2025-07-07 · Other changes: [[Changes/ElevenLabs/2025-07-07-tool-configuration|Tool Configuration]]
 - 2025-06-30 · Voice and Audio: [[Changes/ElevenLabs/2025-06-30-text-to-voice|Text to Voice]]
 - 2025-06-30 · Voice and Audio: [[Changes/ElevenLabs/2025-06-30-professional-voice-cloning|Professional Voice Cloning]]
 - 2025-06-30 · Voice and Audio: [[Changes/ElevenLabs/2025-06-30-voice-management|Voice Management]]
@@ -930,7 +874,7 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2025-06-23 · Agent Mode: [[Changes/ElevenLabs/2025-06-23-agents-platform-8fab02|Agents Platform]]
 - 2025-06-23 · Safety and Privacy: [[Changes/ElevenLabs/2025-06-23-sip-trunking|SIP Trunking]]
 - 2025-06-23 · Agent Mode: [[Changes/ElevenLabs/2025-06-23-sdks|SDKs]]
-- 2025-06-23 · Agent Mode: [[Changes/ElevenLabs/2025-06-23-tools-migration|Tools migration]]
+- 2025-06-23 · Apps and Integrations: [[Changes/ElevenLabs/2025-06-23-tools-migration|Tools migration]]
 - 2025-06-23 · Voice and Audio: [[Changes/ElevenLabs/2025-06-23-voice-library|Voice Library]]
 - 2025-06-23 · Agent Mode: [[Changes/ElevenLabs/2025-06-23-agents-platform|Agents Platform]]
 - 2025-06-17 · Apps and Integrations: [[Changes/ElevenLabs/2025-06-17-agents-platform-mcp-servers|Agents Platform - MCP Servers]]
@@ -941,11 +885,11 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2025-06-17 · Apps and Integrations: [[Changes/ElevenLabs/2025-06-17-workspaces|Workspaces]]
 - 2025-06-08 · Agent Mode: [[Changes/ElevenLabs/2025-06-08-agents-platform-ce4a03|Agents Platform]]
 - 2025-06-08 · Apps and Integrations: [[Changes/ElevenLabs/2025-06-08-sdks|SDKs]]
-- 2025-06-08 · Agent Mode: [[Changes/ElevenLabs/2025-06-08-agents-platform-5c0653|Agents Platform]]
+- 2025-06-08 · Other changes: [[Changes/ElevenLabs/2025-06-08-agents-platform-5c0653|Agents Platform]]
 - 2025-06-08 · Model Support: [[Changes/ElevenLabs/2025-06-08-text-to-speech|Text to Speech]]
 - 2025-06-08 · Agent Mode: [[Changes/ElevenLabs/2025-06-08-agents-platform|Agents Platform]]
 - 2025-06-01 · Agent Mode: [[Changes/ElevenLabs/2025-06-01-agents-platform-dedb85|Agents Platform]]
-- 2025-06-01 · Voice and Audio: [[Changes/ElevenLabs/2025-06-01-speech-to-text|Speech to Text]]
+- 2025-06-01 · Other changes: [[Changes/ElevenLabs/2025-06-01-speech-to-text|Speech to Text]]
 - 2025-06-01 · Agent Mode: [[Changes/ElevenLabs/2025-06-01-agents-platform|Agents Platform]]
 - 2025-05-26 · Voice and Audio: [[Changes/ElevenLabs/2025-05-26-text-to-speech|Text to Speech]]
 - 2025-05-26 · Agent Mode: [[Changes/ElevenLabs/2025-05-26-agents-platform-bec9ee|Agents Platform]]
@@ -972,7 +916,7 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2025-04-21 · Agent Mode: [[Changes/ElevenLabs/2025-04-21-agents-platform-acb364|Agents Platform]]
 - 2025-04-21 · Voice and Audio: [[Changes/ElevenLabs/2025-04-21-professional-voice-cloning-pvc|Professional Voice Cloning (PVC)]]
 - 2025-04-21 · Voice and Audio: [[Changes/ElevenLabs/2025-04-21-speech-to-text|Speech to Text]]
-- 2025-04-21 · Agent Mode: [[Changes/ElevenLabs/2025-04-21-agents-platform|Agents Platform]]
+- 2025-04-21 · Model Support: [[Changes/ElevenLabs/2025-04-21-agents-platform|Agents Platform]]
 - 2025-04-14 · Voice and Audio: [[Changes/ElevenLabs/2025-04-14-speech-to-text|Speech to Text]]
 - 2025-04-14 · Voice and Audio: [[Changes/ElevenLabs/2025-04-14-speech-to-speech|Speech to Speech]]
 - 2025-04-14 · Safety and Privacy: [[Changes/ElevenLabs/2025-04-14-pronunciation-dictionaries|Pronunciation Dictionaries]]
@@ -991,7 +935,7 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2025-04-07 · Files and Data: [[Changes/ElevenLabs/2025-04-07-knowledge-base|Knowledge Base]]
 - 2025-04-07 · Agent Mode: [[Changes/ElevenLabs/2025-04-07-agents-platform|Agents Platform]]
 - 2025-04-07 · Voice and Audio: [[Changes/ElevenLabs/2025-04-07-new-endpoints|New Endpoints]]
-- 2025-03-31 · Model Support: [[Changes/ElevenLabs/2025-03-31-text-to-speech|Text to speech]]
+- 2025-03-31 · Voice and Audio: [[Changes/ElevenLabs/2025-03-31-text-to-speech|Text to speech]]
 - 2025-03-31 · Voice and Audio: [[Changes/ElevenLabs/2025-03-31-voices-937176|Voices]]
 - 2025-03-31 · Voice and Audio: [[Changes/ElevenLabs/2025-03-31-voices|Voices]]
 - 2025-03-31 · Voice and Audio: [[Changes/ElevenLabs/2025-03-31-elevencreative-studio|ElevenCreative Studio]]

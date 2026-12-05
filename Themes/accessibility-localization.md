@@ -3,7 +3,7 @@ created: '2020-11-19'
 date: '2026-11-06'
 description: Cross-product timeline of Accessibility and Localization changes in Aider,
   AnythingLLM, ChatGPT, Claude Code, Cline, Codex CLI, Devin, Dify, Gemini CLI, GitHub…
-machine_hash: 058da5a02247894feb87774a33005cb54f1223d420f602498ce3f0beccc006da
+machine_hash: a09a40b89ad7622def271067074fdad6a61f739d04b9cf9b1142bfafdfa97683
 modified: '2026-11-06'
 products_involved:
 - Aider
@@ -40,7 +40,9 @@ title: Accessibility and Localization
 <!-- chronolog:begin region="header" -->
 # Accessibility and Localization
 
-171 tracked changes across Aider, AnythingLLM, ChatGPT, Claude Code, Cline, Codex CLI, Devin, Dify, Gemini CLI, GitHub Copilot CLI, Google Antigravity, Granola, LM Studio, Lovable, Notion, Open WebUI, OpenClaw, OpenCode, Raycast, Suno, Superwhisper and Synthesia · 2020-11-19 → 2026-11-06 · OpenClaw averages 18.4 cards per release, Codex CLI 8.0, Open WebUI 7.6, Gemini CLI 7.5, Devin 7.5, AnythingLLM 7.3, Dify 7.2, Claude Code 7.0, GitHub Copilot CLI 6.3, OpenCode 6.0, Raycast 5.2, Google Antigravity 5.0, Lovable 3.9, Aider 3.7, Notion 3.6, LM Studio 3.3, Cline 3.0, Suno 2.1, Superwhisper 2.1, ChatGPT 1.7, Granola 1.0, Synthesia 1.0
+167 tracked changes across Aider, AnythingLLM, ChatGPT, Claude Code, Cline, Codex CLI, Devin, Dify, Gemini CLI, GitHub Copilot CLI, Google Antigravity, Granola, LM Studio, Lovable, Notion, Open WebUI, OpenClaw, OpenCode, Raycast, Suno, Superwhisper and Synthesia · 2020-11-19 → 2026-11-06 · OpenClaw averages 18.4 cards per release, Codex CLI 8.0, Open WebUI 7.6, Gemini CLI 7.5, Devin 7.5, AnythingLLM 7.2, Dify 7.1, Claude Code 7.0, GitHub Copilot CLI 6.3, OpenCode 6.0, Raycast 5.2, Google Antigravity 5.0, Lovable 3.9, Aider 3.7, Notion 3.6, LM Studio 3.3, Cline 3.0, Suno 2.1, Superwhisper 2.1, ChatGPT 1.7, Granola 1.0, Synthesia 1.0
+
+Theme classification: **2 reviewed** · **165 unreviewed candidates**. Classification review does not establish first availability or equivalent capabilities.
 <!-- chronolog:end -->
 
 ## Research summary
@@ -50,22 +52,37 @@ Explore the dated evidence below.
 
 ## Key moments
 <!-- chronolog:begin region="moments" -->
-Selected automatically from launches and standalone announcements.
+No capability evidence has been verified for this theme. Use the timeline to inspect unreviewed archive records.
 
-| Quarter | Aider | AnythingLLM | ChatGPT | Claude Code | Cline | Codex CLI | Devin | Dify | Gemini CLI | GitHub Copilot CLI | Google Antigravity | Granola | LM Studio | Lovable | Notion | Open WebUI | OpenClaw | OpenCode | Raycast | Suno | Superwhisper | Synthesia |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| **First in archive** | <time datetime="2025-03-04">2025-03-04</time> [[Changes/Aider/2025-03-04-added-support-for-tree-sitter-language-pack\|Added support for tree-sitter language pack]] | <time datetime="2024-07-26">2024-07-26</time> [[Changes/AnythingLLM/2024-07-26-2-accessibility-and-localization-changes-in-v1-0-0\|2 Accessibility and Localization changes in v1.0.0]] | <time datetime="2023-09-11">2023-09-11</time> [[Changes/ChatGPT/2023-09-11-chatgpt-now-supports-a-limited-selection-of-languages-in-the-interface\|ChatGPT now supports a limited selection of languages in the interface]] | <time datetime="2026-01-28">2026-01-28</time> [[Changes/Claude Code/2026-01-28-added-support-for-full-width-zenkaku-number-input-from-japanese-ime-in-option-se\|Added support for full-width (zenkaku) number input from Japanese IME in option…]] | <time datetime="2025-06-20">2025-06-20</time> [[Changes/Cline/2025-06-20-2-accessibility-and-localization-changes-in-v3-17-15\|2 Accessibility and Localization changes in v3.17.15]] | <time datetime="2026-02-17">2026-02-17</time> [[Changes/Codex CLI/2026-02-17-11860-fixed-screen-reader-regression-in-cli-etraut-openai\|♯11860 Fixed screen reader regression in CLI @etraut-openai]] | <time datetime="2026-04-08">2026-04-08</time> [[Changes/Devin/2026-04-08-japanese-localization-refresh\|Japanese Localization Refresh]] | <time datetime="2024-04-25">2024-04-25</time> [[Changes/Dify/2024-04-25-localize-links-to-localized-readmes-by-carsonkahn-external-in-https-github-com-l\|Localize links to localized READMEs]] | <time datetime="2025-09-04">2025-09-04</time> [[Changes/Gemini CLI/2025-09-04-introduce-initial-screen-reader-mode-handling-and-flag-by-chrstnb-in-https-githu\|Introduce initial screen reader mode handling and flag]] | <time datetime="2025-10-02">2025-10-02</time> [[Changes/GitHub Copilot CLI/2025-10-02-improved-screen-reader-mode-by-replacing-icons-in-the-timeline-with-informative\|Improved --screen-reader mode by replacing icons in the timeline with informative labels]] | <time datetime="2026-06-25">2026-06-25</time> [[Changes/Google Antigravity/2026-06-25-improved-accessibility-and-usability-of-the-artifact-review-dialog-including-con\|Improved accessibility and usability of the artifact review dialog, including…]] | <time datetime="2026-09-02">2026-09-02</time> [[Changes/Granola/2026-09-02-granola-now-supports-32-languages\|More languages are here!]] | <time datetime="2024-10-22">2024-10-22</time> [[Changes/LM Studio/2024-10-22-2-accessibility-and-localization-changes-in-lm-studio-0-3-5\|2 Accessibility and Localization changes in LM Studio 0.3.5]] | <time datetime="2026-05-18">2026-05-18</time> [[Changes/Lovable/2026-05-18-workspace-skills\|Workspace skills]] | <time datetime="2025-07-22">2025-07-22</time> [[Changes/Notion/2025-07-22-here-s-how-you-can-set-your-language\|Here’s how you can set your language]] | <time datetime="2024-03-18">2024-03-18</time> [[Changes/Open WebUI/2024-03-18-localization-you-can-now-change-the-ui-language-in-settings-general-we-support-u\|🌍 Localization: You can now change the UI language in Settings  General]] | <time datetime="2026-07-13">2026-07-13</time> [[Changes/OpenClaw/2026-07-13-10-accessibility-and-localization-changes-in-v2026-7-1\|10 Accessibility and Localization changes in v2026.7.1]] | <time datetime="2026-01-21">2026-01-21</time> [[Changes/OpenCode/2026-01-21-5-accessibility-and-localization-changes-in-v1-1-29\|5 Accessibility and Localization changes in v1.1.29]] | <time datetime="2020-11-19">2020-11-19</time> [[Changes/Raycast/2020-11-19-improved-searching-for-localized-application-and-preference-names\|Improved searching for localized application and preference names]] | <time datetime="2024-03-05">2024-03-05</time> [[Changes/Suno/2024-03-05-miscellaneous-accessibility-fixes\|Miscellaneous accessibility fixes]] | <time datetime="2023-08-17">2023-08-17</time> [[Changes/Superwhisper/2023-08-17-new-accessibility-installation-dialog-and-confirmation-flow\|New accessibility installation dialog and confirmation flow]] | <time datetime="2024-09-12">2024-09-12</time> [[Changes/Synthesia/2024-09-12-give-every-viewer-the-right-language-version-with-easy-switching-localized-capti\|Watch videos in any language with Multilingual Player]] |
-| 2026 Q4 | · | · | · | · | · | · | <time datetime="2026-10-28">2026-10-28</time> [[Changes/Devin/2026-10-28-transcript-and-composer-refinements\|Transcript and Composer Refinements]]<br><time datetime="2026-10-14">2026-10-14</time> [[Changes/Devin/2026-10-14-chat-width-preference\|Chat Width Preference]] | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · |
-| 2026 Q3 | · | · | · | · | · | · | <time datetime="2026-08-26">2026-08-26</time> [[Changes/Devin/2026-08-26-accessibility-improvements\|Accessibility Improvements]]<br><time datetime="2026-08-14">2026-08-14</time> [[Changes/Devin/2026-08-14-high-contrast-mode-system-option\|High Contrast Mode: System Option]]<br><time datetime="2026-08-07">2026-08-07</time> [[Changes/Devin/2026-08-07-accessibility-improvements\|Accessibility Improvements]] | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · |
-| 2026 Q2 | · | · | · | · | · | · | <time datetime="2026-04-08">2026-04-08</time> [[Changes/Devin/2026-04-08-japanese-localization-refresh\|Japanese Localization Refresh]] | · | · | · | · | · | · | <time datetime="2026-05-18">2026-05-18</time> [[Changes/Lovable/2026-05-18-workspace-skills\|Workspace skills]] | · | · | archive begins <time datetime="2026-06-30">2026-06-30</time> | · | · | · | · | · |
-| 2026 Q1 | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | <span class="not-archived">not archived</span> | · | · | · | · | · |
-| 2025 Q4 | · | · | · | archive begins <time datetime="2025-12-19">2025-12-19</time> | · | · | · | · | · | · | archive begins <time datetime="2025-11-18">2025-11-18</time> | · | · | · | · | <time datetime="2025-11-24">2025-11-24</time> [[Changes/Open WebUI/2025-11-24-prompt-autocompletion-is-now-available-independently-of-the-rich-text-input-sett\|✍️ Prompt autocompletion is now available independently of the rich text input…]] | <span class="not-archived">not archived</span> | archive begins <time datetime="2025-12-19">2025-12-19</time> | · | · | · | · |
-| 2025 Q1 → 2025 Q3 | · | · | · | <span class="not-archived">not archived</span> | · | archive begins <time datetime="2025-06-30">2025-06-30</time> | · | · | archive begins <time datetime="2025-06-28">2025-06-28</time> | archive begins <time datetime="2025-09-26">2025-09-26</time> | <span class="not-archived">not archived</span> | · | · | · | · | · | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | · | · | · | · |
-| 2024 Q4 | · | · | · | <span class="not-archived">not archived</span> | · | <span class="not-archived">not archived</span> | · | · | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | · | archive begins <time datetime="2024-10-22">2024-10-22</time> | archive begins <time datetime="2024-12-03">2024-12-03</time> | · | <time datetime="2024-12-25">2024-12-25</time> [[Changes/Open WebUI/2024-12-25-offline-swagger-documentation-developer-friendly-swagger-api-docs-are-now-availa\|📜 Offline Swagger Documentation]] | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | · | · | · | · |
-| 2024 Q2 → 2024 Q3 | · | archive begins <time datetime="2024-07-26">2024-07-26</time> | · | <span class="not-archived">not archived</span> | archive begins <time datetime="2024-07-28">2024-07-28</time> | <span class="not-archived">not archived</span> | archive begins <time datetime="2024-05-13">2024-05-13</time> | · | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | archive begins <time datetime="2024-05-22">2024-05-22</time> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | · | · | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | · | · | · | · |
-| 2024 Q1 | · | <span class="not-archived">not archived</span> | · | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | · | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | · | <time datetime="2024-03-31">2024-03-31</time> [[Changes/Open WebUI/2024-03-31-localization-korean-translation-i18n-now-available\|🌐 Localization: Korean translation (I18n) now available]] | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | · | · | · | · |
+<details class="disclosure">
+<summary>Earliest classified records (unreviewed archive index)</summary>
 
-First in archive: each product's earliest tracked change in this theme. "·" marks a quarter without a key moment, and "not archived" a quarter before the product's archive begins. Archives begin: Aider 2023-06-07 · AnythingLLM 2024-07-26 · ChatGPT 2022-12-15 · Claude Code 2025-12-19 · Cline 2024-07-28 · Codex CLI 2025-06-30 · Devin 2024-05-13 · Dify 2023-05-15 · Gemini CLI 2025-06-28 · GitHub Copilot CLI 2025-09-26 · Google Antigravity 2025-11-18 · Granola 2024-05-22 · LM Studio 2024-10-22 · Lovable 2024-12-03 · Notion 2020-01-09 · Open WebUI 2024-02-23 · OpenClaw 2026-06-30 · OpenCode 2025-12-19 · Raycast 2020-08-03 · Suno 2023-12-23 · Superwhisper 2023-08-03 · Synthesia 2020-10-13.
+These are the earliest records assigned to this theme, including fixes and digests. Classification alone does not verify a capability or its first availability.
+
+- Aider: 2025-03-04 · [[Changes/Aider/2025-03-04-added-support-for-tree-sitter-language-pack|Added support for tree-sitter language pack]]
+- AnythingLLM: 2024-07-26 · [[Changes/AnythingLLM/2024-07-26-2-accessibility-and-localization-changes-in-v1-0-0|2 Accessibility and Localization changes in v1.0.0]]
+- ChatGPT: 2023-09-11 · [[Changes/ChatGPT/2023-09-11-chatgpt-now-supports-a-limited-selection-of-languages-in-the-interface|ChatGPT now supports a limited selection of languages in the interface]]
+- Claude Code: 2026-01-28 · [[Changes/Claude Code/2026-01-28-added-support-for-full-width-zenkaku-number-input-from-japanese-ime-in-option-se|Added support for full-width (zenkaku) number input from Japanese IME in option…]]
+- Cline: 2025-06-20 · [[Changes/Cline/2025-06-20-2-accessibility-and-localization-changes-in-v3-17-15|2 Accessibility and Localization changes in v3.17.15]]
+- Codex CLI: 2026-02-17 · [[Changes/Codex CLI/2026-02-17-11860-fixed-screen-reader-regression-in-cli-etraut-openai|♯11860 Fixed screen reader regression in CLI @etraut-openai]]
+- Devin: 2026-04-08 · [[Changes/Devin/2026-04-08-japanese-localization-refresh|Japanese Localization Refresh]]
+- Dify: 2024-04-25 · [[Changes/Dify/2024-04-25-localize-links-to-localized-readmes-by-carsonkahn-external-in-https-github-com-l|Localize links to localized READMEs]]
+- Gemini CLI: 2025-09-04 · [[Changes/Gemini CLI/2025-09-04-introduce-initial-screen-reader-mode-handling-and-flag-by-chrstnb-in-https-githu|Introduce initial screen reader mode handling and flag]]
+- GitHub Copilot CLI: 2025-10-02 · [[Changes/GitHub Copilot CLI/2025-10-02-improved-screen-reader-mode-by-replacing-icons-in-the-timeline-with-informative|Improved --screen-reader mode by replacing icons in the timeline with informative labels]]
+- Google Antigravity: 2026-06-25 · [[Changes/Google Antigravity/2026-06-25-improved-accessibility-and-usability-of-the-artifact-review-dialog-including-con|Improved accessibility and usability of the artifact review dialog, including…]]
+- Granola: 2026-09-02 · [[Changes/Granola/2026-09-02-granola-now-supports-32-languages|More languages are here!]]
+- LM Studio: 2024-10-22 · [[Changes/LM Studio/2024-10-22-2-accessibility-and-localization-changes-in-lm-studio-0-3-5|2 Accessibility and Localization changes in LM Studio 0.3.5]]
+- Lovable: 2026-05-18 · [[Changes/Lovable/2026-05-18-workspace-skills|Workspace skills]]
+- Notion: 2025-07-22 · [[Changes/Notion/2025-07-22-here-s-how-you-can-set-your-language|Here’s how you can set your language]]
+- Open WebUI: 2024-03-18 · [[Changes/Open WebUI/2024-03-18-localization-you-can-now-change-the-ui-language-in-settings-general-we-support-u|🌍 Localization: You can now change the UI language in Settings  General]]
+- OpenClaw: 2026-07-13 · [[Changes/OpenClaw/2026-07-13-10-accessibility-and-localization-changes-in-v2026-7-1|10 Accessibility and Localization changes in v2026.7.1]]
+- OpenCode: 2026-01-21 · [[Changes/OpenCode/2026-01-21-5-accessibility-and-localization-changes-in-v1-1-29|5 Accessibility and Localization changes in v1.1.29]]
+- Raycast: 2020-11-19 · [[Changes/Raycast/2020-11-19-improved-searching-for-localized-application-and-preference-names|Improved searching for localized application and preference names]]
+- Suno: 2024-03-05 · [[Changes/Suno/2024-03-05-miscellaneous-accessibility-fixes|Miscellaneous accessibility fixes]]
+- Superwhisper: 2023-08-17 · [[Changes/Superwhisper/2023-08-17-new-accessibility-installation-dialog-and-confirmation-flow|New accessibility installation dialog and confirmation flow]]
+- Synthesia: 2024-09-12 · [[Changes/Synthesia/2024-09-12-give-every-viewer-the-right-language-version-with-easy-switching-localized-capti|Watch videos in any language with Multilingual Player]]
+
+</details>
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="scope" -->
@@ -79,10 +96,6 @@ Scope: tracked-products-only. Entries show same-theme chronology; they do not es
 
 ## Timeline
 <!-- chronolog:begin region="timeline" -->
-<div class="timeline">
-
-Launches, expansions, pricing and policy changes and standalone announcements come first in each year; fixes, digests and other changes are folded beneath them.
-
 <fieldset class="timeline-filter">
 <legend>Show</legend>
 <label><input type="radio" name="timeline-product" id="tl-only-all" checked> All</label>
@@ -110,8 +123,44 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 <label><input type="radio" name="timeline-product" id="tl-only-22"> Synthesia</label>
 </fieldset>
 
+### Reviewed classifications
+
+<div class="timeline">
+
+Launches, expansions, pricing and policy changes and standalone announcements come first in each year; fixes, digests and other changes are folded beneath them.
+
+<details class="disclosure" open>
+<summary>2025 · 1 entry (Gemini CLI 1)</summary>
+
+**2025-09**
+
+- 2025-09-04 · <span class="tl-product tl-p9">**Gemini CLI**</span> · [[Changes/Gemini CLI/2025-09-04-introduce-initial-screen-reader-mode-handling-and-flag-by-chrstnb-in-https-githu|Introduce initial screen reader mode handling and flag]] · Change
+
+</details>
+
+<details class="disclosure" open>
+<summary>2024 · 1 entry (Dify 1)</summary>
+
+**2024-09**
+
+- 2024-09-30 · <span class="tl-product tl-p8">**Dify**</span> · [[Changes/Dify/2024-09-30-added-english-versions-for-customizable-model-scale-documentation-to-broaden-acc|Added English versions for customizable model scale documentation to broaden…]] · Change
+
+</details>
+
+</div>
+
 <details class="disclosure">
-<summary>2026 · 79 entries (Claude Code 16 · Codex CLI 4 · Devin 6 · Dify 12 · GitHub Copilot CLI 6 · Google Antigravity 3 · Granola 1 · Lovable 1 · Notion 2 · Open WebUI 8 · OpenClaw 6 · OpenCode 8 · Raycast 4 · Synthesia 2)</summary>
+
+<summary>Unreviewed archive candidates · 165</summary>
+
+These automatic theme suggestions may be incorrect. Use their official excerpts to assess relevance; they are excluded from the reviewed timeline and capability comparison.
+
+<div class="timeline">
+
+Launches, expansions, pricing and policy changes and standalone announcements come first in each year; fixes, digests and other changes are folded beneath them.
+
+<details class="disclosure">
+<summary>2026 · 76 entries (Claude Code 16 · Codex CLI 4 · Devin 6 · Dify 11 · GitHub Copilot CLI 6 · Google Antigravity 3 · Granola 1 · Lovable 1 · Notion 2 · Open WebUI 8 · OpenClaw 6 · OpenCode 8 · Raycast 2 · Synthesia 2)</summary>
 
 **2026-10**
 
@@ -137,12 +186,11 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 - 2026-04-08 · <span class="tl-product tl-p7">**Devin**</span> · [[Changes/Devin/2026-04-08-japanese-localization-refresh|Japanese Localization Refresh]] · Launch
 
 <details class="disclosure">
-<summary>Fixes, digests and other changes · 71 (Claude Code 16 · Codex CLI 4 · Dify 12 · GitHub Copilot CLI 6 · Google Antigravity 3 · Granola 1 · Notion 2 · Open WebUI 8 · OpenClaw 5 · OpenCode 8 · Raycast 4 · Synthesia 2)</summary>
+<summary>Fixes, digests and other changes · 68 (Claude Code 16 · Codex CLI 4 · Dify 11 · GitHub Copilot CLI 6 · Google Antigravity 3 · Granola 1 · Notion 2 · Open WebUI 8 · OpenClaw 5 · OpenCode 8 · Raycast 2 · Synthesia 2)</summary>
 
 **2026-11**
 
 - 2026-11-06 · <span class="tl-product tl-p10">**GitHub Copilot CLI**</span> · [[Changes/GitHub Copilot CLI/2026-11-06-8-accessibility-and-localization-changes-in-v1-0-106|8 Accessibility and Localization changes in v1.0.106]] · Digest
-- 2026-11-04 · <span class="tl-product tl-p8">**Dify**</span> · [[Changes/Dify/2026-11-04-summary-strong-improvements-editing-accessibility-performance-and-operations-str|summarystrongImprovements · editing, accessibility, performance…]] · Change
 - 2026-11-03 · <span class="tl-product tl-p16">**Open WebUI**</span> · [[Changes/Open WebUI/2026-11-03-accessibility-improvements-screen-reader-users-now-hear-a-name-for-every-window|♿ Accessibility improvements. Screen reader users now hear a name for every…]] · Change
 
 **2026-10**
@@ -154,9 +202,7 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 - 2026-10-21 · <span class="tl-product tl-p4">**Claude Code**</span> · [[Changes/Claude Code/2026-10-21-changed-the-axscreenreader-setting-and-claude-ax-screen-reader-in-a-settings-env|Changed the axScreenReader setting and CLAUDE_AX_SCREEN_READER in a settings…]] · Change
 - 2026-10-20 · <span class="tl-product tl-p4">**Claude Code**</span> · [[Changes/Claude Code/2026-10-20-vscode-added-a-running-start-up-hooks-spinner-status-with-a-screen-reader-announ|VSCode Added a "Running start-up hooks" spinner status, with a screen reader…]] · Change
 - 2026-10-10 · <span class="tl-product tl-p17">**OpenClaw**</span> · [[Changes/OpenClaw/2026-10-10-2-accessibility-and-localization-changes-in-v2026-10-1|2 Accessibility and Localization changes in v2026.10.1]] · Digest
-- 2026-10-09 · <span class="tl-product tl-p19">**Raycast**</span> · [[Changes/Raycast/2026-10-09-root-search-localized-application-names-should-now-correctly-be-searchable|Root Search : Localized application names should now correctly be searchable]] · Change
 - 2026-10-05 · <span class="tl-product tl-p4">**Claude Code**</span> · [[Changes/Claude Code/2026-10-05-vscode-added-a-screen-reader-announcement-message-queued-when-you-send-a-message|VSCode Added a screen reader announcement, "Message queued.", when you send…]] · Change
-- 2026-10-05 · <span class="tl-product tl-p19">**Raycast**</span> · [[Changes/Raycast/2026-10-05-root-search-added-direct-search-results-for-more-settings-including-accessibilit|Root Search : Added direct search results for more settings, including Accessibility…]] · Change
 - 2026-10-02 · <span class="tl-product tl-p4">**Claude Code**</span> · [[Changes/Claude Code/2026-10-02-2-accessibility-and-localization-changes-in-v2-1-288|2 Accessibility and Localization changes in v2.1.288]] · Digest
 - 2026-10-01 · <span class="tl-product tl-p4">**Claude Code**</span> · [[Changes/Claude Code/2026-10-01-changed-screen-reader-mode-to-write-new-or-changed-lines-without-first-pausing-w|Changed screen reader mode to write new or changed lines without first pausing…]] · Change
 
@@ -248,7 +294,7 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 </details>
 
 <details class="disclosure">
-<summary>2025 · 54 entries (Aider 3 · AnythingLLM 1 · Cline 3 · Dify 8 · Gemini CLI 7 · GitHub Copilot CLI 3 · Notion 1 · Open WebUI 27 · Raycast 1)</summary>
+<summary>2025 · 53 entries (Aider 3 · AnythingLLM 1 · Cline 3 · Dify 8 · Gemini CLI 6 · GitHub Copilot CLI 3 · Notion 1 · Open WebUI 27 · Raycast 1)</summary>
 
 **2025-11**
 
@@ -256,7 +302,7 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 - 2025-11-24 · <span class="tl-product tl-p16">**Open WebUI**</span> · [[Changes/Open WebUI/2025-11-24-ui-scale-adjustment-is-now-available-in-interface-settings-allowing-users-to-inc|🎨 UI scale adjustment is now available in interface settings, allowing users…]] · Launch
 
 <details class="disclosure">
-<summary>Fixes, digests and other changes · 52 (Aider 3 · AnythingLLM 1 · Cline 3 · Dify 8 · Gemini CLI 7 · GitHub Copilot CLI 3 · Notion 1 · Open WebUI 25 · Raycast 1)</summary>
+<summary>Fixes, digests and other changes · 51 (Aider 3 · AnythingLLM 1 · Cline 3 · Dify 8 · Gemini CLI 6 · GitHub Copilot CLI 3 · Notion 1 · Open WebUI 25 · Raycast 1)</summary>
 
 **2025-12**
 
@@ -286,7 +332,6 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 - 2025-09-17 · <span class="tl-product tl-p5">**Cline**</span> · [[Changes/Cline/2025-09-17-accessibility-improvements-to-screen-readers-in-mcp-cline-rules-workflows-and-hi|Accessibility: Improvements to screen readers in MCP, Cline Rules, workflows…]] · Change
 - 2025-09-17 · <span class="tl-product tl-p16">**Open WebUI**</span> · [[Changes/Open WebUI/2025-09-17-3-accessibility-and-localization-changes-in-v0-6-29|3 Accessibility and Localization changes in v0.6.29]] · Digest
 - 2025-09-09 · <span class="tl-product tl-p9">**Gemini CLI**</span> · [[Changes/Gemini CLI/2025-09-09-screen-reader-updates-by-chrstnb-in-https-github-com-google-gemini-gemini-cli-pu|Screen reader updates]] · Change
-- 2025-09-04 · <span class="tl-product tl-p9">**Gemini CLI**</span> · [[Changes/Gemini CLI/2025-09-04-introduce-initial-screen-reader-mode-handling-and-flag-by-chrstnb-in-https-githu|Introduce initial screen reader mode handling and flag]] · Change
 
 **2025-08**
 
@@ -351,7 +396,7 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 </details>
 
 <details class="disclosure">
-<summary>2024 · 31 entries (AnythingLLM 1 · Dify 6 · LM Studio 1 · Open WebUI 20 · Raycast 1 · Suno 1 · Synthesia 1)</summary>
+<summary>2024 · 30 entries (AnythingLLM 1 · Dify 5 · LM Studio 1 · Open WebUI 20 · Raycast 1 · Suno 1 · Synthesia 1)</summary>
 
 **2024-12**
 
@@ -362,7 +407,7 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 - 2024-03-31 · <span class="tl-product tl-p16">**Open WebUI**</span> · [[Changes/Open WebUI/2024-03-31-localization-korean-translation-i18n-now-available|🌐 Localization: Korean translation (I18n) now available]] · Change
 
 <details class="disclosure">
-<summary>Fixes, digests and other changes · 29 (AnythingLLM 1 · Dify 6 · LM Studio 1 · Open WebUI 18 · Raycast 1 · Suno 1 · Synthesia 1)</summary>
+<summary>Fixes, digests and other changes · 28 (AnythingLLM 1 · Dify 5 · LM Studio 1 · Open WebUI 18 · Raycast 1 · Suno 1 · Synthesia 1)</summary>
 
 **2024-12**
 
@@ -383,7 +428,6 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 
 **2024-09**
 
-- 2024-09-30 · <span class="tl-product tl-p8">**Dify**</span> · [[Changes/Dify/2024-09-30-added-english-versions-for-customizable-model-scale-documentation-to-broaden-acc|Added English versions for customizable model scale documentation to broaden…]] · Change
 - 2024-09-19 · <span class="tl-product tl-p16">**Open WebUI**</span> · [[Changes/Open WebUI/2024-09-19-i18n-updates-enhanced-translations-for-chinese-ukrainian-russian-and-french-fost|🌍 i18n Updates]] · Change
 - 2024-09-12 · <span class="tl-product tl-p8">**Dify**</span> · [[Changes/Dify/2024-09-12-2-accessibility-and-localization-changes-in-0-8-1|2 Accessibility and Localization changes in 0.8.1]] · Digest
 - 2024-09-12 · <span class="tl-product tl-p22">**Synthesia**</span> · [[Changes/Synthesia/2024-09-12-give-every-viewer-the-right-language-version-with-easy-switching-localized-capti|Watch videos in any language with Multilingual Player]] · Change
@@ -448,11 +492,7 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 </details>
 
 <details class="disclosure" open>
-<summary>2022 · 3 entries (Raycast 3)</summary>
-
-**2022-11**
-
-- 2022-11-09 · <span class="tl-product tl-p19">**Raycast**</span> · [[Changes/Raycast/2022-11-09-root-search-application-names-should-be-correctly-localized-even-if-spotlight-in|Root Search: Application names should be correctly localized even if Spotlight…]] · Change
+<summary>2022 · 2 entries (Raycast 2)</summary>
 
 **2022-10**
 
@@ -474,4 +514,6 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 </details>
 
 </div>
+
+</details>
 <!-- chronolog:end -->

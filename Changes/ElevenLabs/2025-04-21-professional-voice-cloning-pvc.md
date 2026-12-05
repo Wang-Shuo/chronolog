@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: eee44d57a37a5b99375ce37e424dfe2ba5f339515ba7c7fc9df693507c606df0
+machine_hash: 61b082e28b55c1ab1b45711c675f07d6c606965366cd8e32d4807af2d051c7fd
 product: elevenlabs
 product_name: ElevenLabs
 record:
@@ -67,6 +67,8 @@ type: change
 # Professional Voice Cloning (PVC)
 
 **ElevenLabs** · 2025-04-21 · [[Themes/voice|Voice and Audio]] · Launch · [Official source](https://elevenlabs.io/docs/changelog/2025/4/21) · from [[Releases/ElevenLabs/elevenlabs-2025-04-21-2025-04-21-267edd3b|ElevenLabs updates — 2025-04-21]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -78,7 +80,7 @@ type: change
 <!-- chronolog:begin region="context" -->
 ## Also in this release
 
-- [[Changes/ElevenLabs/2025-04-21-agents-platform|Agents Platform]] · Agent Mode
+- [[Changes/ElevenLabs/2025-04-21-agents-platform|Agents Platform]] · Model Support
 - [[Changes/ElevenLabs/2025-04-21-speech-to-text|Speech to Text]] · Voice and Audio
 - [[Changes/ElevenLabs/2025-04-21-agents-platform-acb364|Agents Platform]] · Agent Mode
 - [[Changes/ElevenLabs/2025-04-21-speech-to-text-e79d25|Speech to Text]] · Voice and Audio
@@ -94,7 +96,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

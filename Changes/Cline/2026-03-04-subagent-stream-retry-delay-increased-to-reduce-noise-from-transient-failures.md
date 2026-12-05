@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: ae47b64eb8d066c04aaa3ee57662553031549aa377356fba5890a2d32fe8910c
+machine_hash: ace1de6976a1f2daaaa9903e885cabc25650056dfa39b4a163b789925659d795
 product: cline
 product_name: Cline
 record:
@@ -58,6 +58,8 @@ type: change
 # Subagent stream retry delay increased to reduce noise from transient failures
 
 **Cline** · 2026-03-04 · [[Themes/agent-mode|Agent Mode]] · [Official source](https://github.com/cline/cline/releases/tag/v3.70.0) · from [[Releases/Cline/cline-2026-03-04-v3-70-0-github-293184978-91bc11b0|v3.70.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,7 +88,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

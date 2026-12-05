@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: fa09508a7f01e73268d18d79ad963f57da5f02cd1e125f913bec323837b3f9e6
+machine_hash: 1ba783903af0436adea0444ec870ae2694efee356b03e5170010619074b96e9b
 product: notion
 product_name: Notion
 record:
@@ -55,11 +55,11 @@ record:
     with multiple emails?"
   type: change
 related_changes:
-- '[[Changes/Notion/2020-07-28-streamlined-onboarding-for-users-joining-a-workspace-via-invite-link|Streamlined
-  onboarding for users joining a workspace via invite link]]'
-- '[[Changes/Raycast/2020-08-03-preferences|Preferences]]'
+- '[[Changes/Raycast/2020-08-03-improvement-better-performance-and-indexing-of-the-root-search-including-a-smart|Improvement:
+  Better performance and indexing of the root search, including a smarter…]]'
 - '[[Changes/Raycast/2020-08-17-improved-tooltip-with-shortcuts-each-key-is-now-separated-to-make-it-easy-to-lea|Improved
   tooltip with shortcuts]]'
+- '[[Changes/Raycast/2020-08-17-smarter-root-search|Smarter Root Search]]'
 source_release: '[[Releases/Notion/notion-2020-08-18-https-www-notion-com-releases-2020-08-18-59695cea|notion-2020-08-18-https-www-notion-com-releases-2020-08-18-59695cea]]'
 source_type: notion_changelog
 theme: interface-experience
@@ -72,6 +72,8 @@ type: change
 # Switch between your work account & personal account 🔄 Use Notion with multiple emails?
 
 **Notion** · 2020-08-18 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://www.notion.com/releases/2020-08-18) · from [[Releases/Notion/notion-2020-08-18-https-www-notion-com-releases-2020-08-18-59695cea|Multi-account login 🏠 🏢]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -89,14 +91,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Interface Experience
 
-- Earlier: 2020-08-17 · Raycast · [[Changes/Raycast/2020-08-17-improved-tooltip-with-shortcuts-each-key-is-now-separated-to-make-it-easy-to-lea|Improved tooltip with shortcuts]]
+- Earlier: 2020-08-17 · Raycast · [[Changes/Raycast/2020-08-17-smarter-root-search|Smarter Root Search]]
 - Later: 2020-08-25 · Raycast · [[Changes/Raycast/2020-08-25-slack-community|Slack community]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

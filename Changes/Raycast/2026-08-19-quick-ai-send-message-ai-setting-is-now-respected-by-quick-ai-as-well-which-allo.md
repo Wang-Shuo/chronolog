@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: c606513774330209439b1abff6209792530f6f2e91c223049c0f9708e229d923
+machine_hash: 0cf1834909108c03c6feec27bfb4625b2a26daf4f9628d6d33e751ffdd09b592
 product: raycast
 product_name: Raycast
 record:
@@ -46,8 +46,8 @@ record:
   title: 'Quick AI : “Send Message” AI setting is now respected by Quick AI as well…'
   type: change
 related_changes:
-- '[[Changes/Z.ai API/2026-08-18-stronger-coding-capabilities-glm-5-3-delivers-a-significant-improvement-in-codin|Stronger
-  Coding Capabilities]]'
+- '[[Changes/Codex CLI/2026-08-18-5-developer-workflow-changes-in-rust-v0-148-0|5
+  Developer Workflow changes in rust-v0.148.0]]'
 - '[[Changes/Claude Code/2026-08-19-2-developer-workflow-changes-in-v2-1-236|2 Developer
   Workflow changes in v2.1.236]]'
 - '[[Changes/Devin/2026-08-19-git-provider-connection-details|Git Provider Connection
@@ -63,6 +63,8 @@ type: change
 # Quick AI : “Send Message” AI setting is now respected by Quick AI as well…
 
 **Raycast** · 2026-08-19 · [[Themes/developer-workflow|Developer Workflow]] · [Official source](https://www.raycast.com/changelog/macos/0-71) · from [[Releases/Raycast/raycast-2026-08-19-macos-0-71-666f2816|Raycast macos 0.71]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -96,7 +98,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
+- Earliest classified record in the tracked set (unreviewed): 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

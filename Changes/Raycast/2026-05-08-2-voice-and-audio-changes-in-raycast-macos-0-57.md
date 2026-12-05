@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 3a0e1223c8849832e49eb36456d811c067ebe7d8af523335d8685e00bf7285c4
+machine_hash: c61e666b6d3fc1dc8be972d0c83f9b409c9c9c56fcb66626cdc3b5f2bd4b82a2
 product: raycast
 product_name: Raycast
 record:
@@ -45,7 +45,7 @@ record:
   title: 2 Voice and Audio changes in Raycast macos 0.57
   type: change
 related_changes:
-- '[[Changes/ElevenLabs/2026-05-04-packages|Packages]]'
+- '[[Changes/ElevenLabs/2026-05-04-android-sdk|Android SDK]]'
 - '[[Changes/Gemini CLI/2026-05-05-feat-voice-implement-real-time-voice-mode-with-cloud-and-local-backends-by-abhij|feat(voice):
   implement real-time voice mode with cloud and local backends]]'
 - '[[Changes/Raycast/2026-05-08-dictation-brings-fast-accurate-voice-to-text-to-raycast-on-mac-press-your-hotkey|Dictation
@@ -61,6 +61,8 @@ type: change
 # 2 Voice and Audio changes in Raycast macos 0.57
 
 **Raycast** · 2026-05-08 · [[Themes/voice|Voice and Audio]] · Digest · [Official source](https://www.raycast.com/changelog/macos/0-57) · from [[Releases/Raycast/raycast-2026-05-08-macos-0-57-0bde5a1b|Raycast macos 0.57]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -97,7 +99,7 @@ Source: https://www.raycast.com/changelog/macos/0-57
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

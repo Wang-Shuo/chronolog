@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 0135e837de011b685cfb2815711cec29861fa37b220584af9679c57b583a49e2
+machine_hash: 1430ba2f63963c20992f0e8f93a06102e0fea35e56e452856c22ce43724d7cd0
 product: notion
 product_name: Notion
 record:
@@ -67,6 +67,8 @@ type: change
 # Notion Academy videos and certification programs are now live in 6 new languages…
 
 **Notion** · 2026-03-19 · [[Themes/accessibility-localization|Accessibility and Localization]] · [Official source](https://www.notion.com/releases/2026-03-19) · from [[Releases/Notion/notion-2026-03-19-https-www-notion-com-releases-2026-03-19-9ebbddde|Notion Academy & certifications, in 6 new languages]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -91,7 +93,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-11-19 · Raycast · [[Changes/Raycast/2020-11-19-improved-searching-for-localized-application-and-preference-names|Improved searching for localized application and preference names]]
+- Earliest classified record in the tracked set (unreviewed): 2020-11-19 · Raycast · [[Changes/Raycast/2020-11-19-improved-searching-for-localized-application-and-preference-names|Improved searching for localized application and preference names]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

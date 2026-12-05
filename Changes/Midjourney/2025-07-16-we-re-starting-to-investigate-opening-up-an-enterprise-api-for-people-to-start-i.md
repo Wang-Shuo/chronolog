@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: c74d532d58c6151f5dafce658c2c81284589154867c33f3388d667d70de971f6
+machine_hash: 63c87c78b7c38e0af1fe27a5abc3ead4a06b32e8032b4044fe0d5221fa7b6030
 product: midjourney
 product_name: Midjourney
 record:
@@ -46,9 +46,8 @@ record:
   title: Enterprise API Survey
   type: change
 related_changes:
+- '[[Changes/Replit/2025-07-04-teams-and-enterprise|Teams and Enterprise]]'
 - '[[Changes/Notion/2025-07-10-and-search-across-linear|and search across Linear]]'
-- '[[Changes/Notion/2025-07-10-search-gmail-with-enterprise-search|Search Gmail with
-  Enterprise Search]]'
 - '[[Changes/Open WebUI/2025-07-14-looking-for-an-enterprise-plan-https-docs-openwebui-com-enterprise-speak-with-ou|
   Looking for an Enterprise Plan((source link)]]'
 source_release: '[[Releases/Midjourney/midjourney-2025-07-16-https-updates-midjourney-com-enterprise-api-survey-f331446a|midjourney-2025-07-16-https-updates-midjourney-com-enterprise-api-survey-f331446a]]'
@@ -62,6 +61,8 @@ type: change
 # Enterprise API Survey
 
 **Midjourney** · 2025-07-16 · [[Themes/enterprise-admin|Enterprise and Administration]] · [Official source](https://updates.midjourney.com/enterprise-api-survey/) · from [[Releases/Midjourney/midjourney-2025-07-16-https-updates-midjourney-com-enterprise-api-survey-f331446a|Enterprise API Survey]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,7 +87,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
+- Earliest classified record in the tracked set (unreviewed): 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

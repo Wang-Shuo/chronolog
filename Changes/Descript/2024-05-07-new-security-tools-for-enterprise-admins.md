@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: f857e106c119cb1c9f2b0ce6813a4171fb57f952486292ecb913ade619a80a38
+machine_hash: 89eff320f1ac6765b3d3e8a467748de6ab9ab2e903a2da5dd8bd69e3b642e7db
 product: descript
 product_name: Descript
 record:
@@ -77,6 +77,8 @@ type: change
 # New Security Tools for Enterprise Admins
 
 **Descript** · 2024-05-07 · [[Themes/enterprise-admin|Enterprise and Administration]] · Launch · [Official source](https://feedback.descript.com/changelog/release-version-89) · from [[Releases/Descript/descript-2024-05-07-6639688fc538719941900dd8-db121035|Release Version 89]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -98,13 +100,13 @@ type: change
 ## Nearby in Enterprise and Administration
 
 - Earlier: 2024-05-02 · Open WebUI · [[Changes/Open WebUI/2024-05-02-super-admin-assignment-the-first-signup-is-automatically-assigned-a-super-admin|👑 Super Admin Assignment]]
-- Later: 2024-05-23 · Gemini · [[Changes/Gemini/2024-05-23-enterprise-grade-data-protections-for-workspace-for-education-customers-is-now-a|Enterprise-grade data protections for Workspace for Education customers is now…]]
+- Later: 2024-08-14 · Dify · [[Changes/Dify/2024-08-14-update-enterprise-inquiry-link-to-point-to-chatflow-by-guchenhe-in-https-github|update enterprise inquiry link to point to chatflow]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
+- Earliest classified record in the tracked set (unreviewed): 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

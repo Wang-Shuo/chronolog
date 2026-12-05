@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 111e7b30de865fd7b631e2d1efdc583b0825ade7a08d4bff9b2d326422591b8a
+machine_hash: b530bc5b0ecdcae6fd9dcb1fca7a362853235705022e13d29c035ffa4a841aec
 product: anythingllm
 product_name: AnythingLLM
 record:
@@ -59,6 +59,8 @@ type: change
 # 2 Context Window changes in v1.11.0
 
 **AnythingLLM** · 2026-02-18 · [[Themes/context-window|Context Window]] · Digest · [Official source](https://github.com/Mintplex-Labs/anything-llm/releases/tag/v1.11.0) · from [[Releases/AnythingLLM/anythingllm-2026-02-18-v1-11-0-github-287769284-f143c253|AnythingLLM v1.11.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -78,7 +80,6 @@ Source: https://github.com/Mintplex-Labs/anything-llm/releases/tag/v1.11.0
 - [[Changes/AnythingLLM/2026-02-18-new-login-page-ui-by-shatfield4-in-https-github-com-mintplex-labs-anything-llm-p|New login page UI]] · Account and Access
 - [[Changes/AnythingLLM/2026-02-18-2-agent-mode-changes-in-v1-11-0|2 Agent Mode changes in v1.11.0]] · Agent Mode
 - [[Changes/AnythingLLM/2026-02-18-2-interface-experience-changes-in-v1-11-0|2 Interface Experience changes in v1.11.0]] · Interface Experience
-- [[Changes/AnythingLLM/2026-02-18-this-is-a-free-desktop-specific-feature| this is a free & desktop specific feature!]] · Mobile and Desktop
 - [[Changes/AnythingLLM/2026-02-18-4-model-support-changes-in-v1-11-0|4 Model Support changes in v1.11.0]] · Model Support
 - [[Changes/AnythingLLM/2026-02-18-12-other-changes-in-v1-11-0|12 other changes in v1.11.0]] · Other changes
 <!-- chronolog:end -->
@@ -93,7 +94,7 @@ Source: https://github.com/Mintplex-Labs/anything-llm/releases/tag/v1.11.0
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

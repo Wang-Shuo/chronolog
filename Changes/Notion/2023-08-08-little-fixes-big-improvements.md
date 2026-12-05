@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: fc137228cb81918a9e80fd2380472eaa170d2f3399e39e7a7fa25e0b86472354
+machine_hash: 0ff4cb580ce814f44ebe8933f4d8f9c46f34c2af6b41ac72903939bd9bba9af9
 product: notion
 product_name: Notion
 record:
@@ -65,6 +65,8 @@ type: change
 # Little fixes = big improvements
 
 **Notion** · 2023-08-08 · [[Themes/interface-experience|Interface Experience]] · Launch · [Official source](https://www.notion.com/releases/2023-08-08) · from [[Releases/Notion/notion-2023-08-08-https-www-notion-com-releases-2023-08-08-9256faff|Notion 2.32: new features for project management, AI, and more]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -89,13 +91,13 @@ type: change
 ## Nearby in Interface Experience
 
 - Earlier: 2023-08-02 · Ollama · [[Changes/Ollama/2023-08-02-more-seamless-updates-ollama-will-now-show-a-subtle-hint-that-an-update-is-ready|More seamless updates]]
-- Later: 2023-08-10 · Descript · [[Changes/Descript/2023-08-10-app-header-improvements|App header improvements]]
+- Later: 2023-08-09 · Raycast · [[Changes/Raycast/2023-08-09-root-search-improved-app-running-indicator-to-properly-differentiate-between-app|Root Search : Improved app running indicator to properly differentiate between apps…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

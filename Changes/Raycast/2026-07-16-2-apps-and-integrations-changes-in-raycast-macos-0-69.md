@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 90679e1ac5ebcb6e1d1c2756a97919f9eae8b27bc0d4da2f3c541c84c04348e7
+machine_hash: 4e7524befbf513a7710b4bb9df555e755f0e50e72c7e8a24ad1ad0c2ff3e5c38
 product: raycast
 product_name: Raycast
 record:
@@ -45,10 +45,10 @@ record:
   title: 2 Apps and Integrations changes in Raycast macos 0.69
   type: change
 related_changes:
+- '[[Changes/Suno/2026-07-15-tap-the-icon-and-find-suno-in-your-imessage-app-extensions|Tap
+  the + icon and find Suno in your iMessage app extensions]]'
 - '[[Changes/GitHub Copilot CLI/2026-07-16-16-apps-and-integrations-changes-in-v1-0-71|16
   Apps and Integrations changes in v1.0.71]]'
-- '[[Changes/Lovable/2026-07-16-reuse-your-workspace-identity-in-the-apps-you-build|Reuse
-  your workspace identity in the apps you build]]'
 - '[[Changes/Lovable/2026-07-16-connect-your-app-to-apollo-io|Connect your app to
   Apollo.io]]'
 source_release: '[[Releases/Raycast/raycast-2026-07-16-macos-0-69-aa9bbacf|raycast-2026-07-16-macos-0-69-aa9bbacf]]'
@@ -62,6 +62,8 @@ type: change
 # 2 Apps and Integrations changes in Raycast macos 0.69
 
 **Raycast** · 2026-07-16 · [[Themes/apps-integrations|Apps and Integrations]] · Digest · [Official source](https://www.raycast.com/changelog/macos/0-69) · from [[Releases/Raycast/raycast-2026-07-16-macos-0-69-aa9bbacf|Raycast macos 0.69]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -97,7 +99,7 @@ Source: https://www.raycast.com/changelog/macos/0-69
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

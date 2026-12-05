@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 48ce1df27e9a1c30a7d34c09e88120c63e00887fd0101ea506f4ed819a3bb186
+machine_hash: 1e93ea340efccb4e1c8a12853f6dbd1ef09d118f7370eb2b28338db417b1f4e9
 product: v0
 product_name: v0
 record:
@@ -63,6 +63,8 @@ type: change
 # Improved the error message when an Enterprise user adds an integration they don't…
 
 **v0** · 2026-01-08 · [[Themes/apps-integrations|Apps and Integrations]] · [Official source](https://v0.app/changelog#2026-01-08-bug-fixes) · from [[Releases/v0/v0-2026-01-08-2026-01-08-bug-fixes-965907a3|Bug fixes and improvements for Jan 8th]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -89,7 +91,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 276cb2c816f3969b0c74943ab3c5f1b10502b9b44a4e25660451f96857d4739b
+machine_hash: dc23ca688c506eefefae665b9198a1ceed8e922ffd489996b46994124cf17093
 product: notion
 product_name: Notion
 record:
@@ -62,6 +62,8 @@ type: change
 # Improved slash command support for Japanese keyboards
 
 **Notion** · 2021-03-10 · [[Themes/developer-workflow|Developer Workflow]] · [Official source](https://www.notion.com/releases/2021-03-10) · from [[Releases/Notion/notion-2021-03-10-https-www-notion-com-releases-2021-03-10-8743b25a|Organize your shared pages 🧹]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -89,7 +91,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
+- Earliest classified record in the tracked set (unreviewed): 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: b1862c0dfebc77e20c2d2e7342e38cb6eb01e3ecef6873d49f2adbf7b3f99229
+machine_hash: f816cce1eba8533d022733e5c741f9f4862d3be77ad40aa5877f8ce32adc2e3c
 product: github-copilot-cli
 product_name: GitHub Copilot CLI
 record:
@@ -40,6 +40,12 @@ record:
   source_release: github-copilot-cli-2025-10-01-v0-0-331-github-251406886-aee6dc09
   source_type: github_releases
   theme: interface-experience
+  theme_review:
+    rationale: Scrollbar and picker size are interface behavior.
+    reviewed_on: '2026-11-10'
+    reviewer: Codex · archived-evidence semantic review
+    source_sha256: 6b36f8677e50a157d24ddecc7246784151be7bf96125b7eb89305005df6e323e
+    theme: interface-experience
   title: Added a scrollbar to the `@` file mentioning picker and increased the size…
   type: change
 related_changes:
@@ -60,6 +66,8 @@ type: change
 # Added a scrollbar to the `@` file mentioning picker and increased the size…
 
 **GitHub Copilot CLI** · 2025-10-01 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://github.com/github/copilot-cli/releases/tag/v0.0.331) · from [[Releases/GitHub Copilot CLI/github-copilot-cli-2025-10-01-v0-0-331-github-251406886-aee6dc09|0.0.331]]
+
+Theme classification reviewed: 2026-11-10 · Codex · archived-evidence semantic review. This is not a capability launch-date review.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,7 +94,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: pricing
-machine_hash: a16596f2450db08ef4017d4c04f7a1c44ab5956f1fccd89a8ac7ddd7fa86669a
+machine_hash: d8bf751564aee3678f1d1be9bf01012b36e8af16bab8ae73573a7a1da8de29db
 product: cline
 product_name: Cline
 record:
@@ -60,6 +60,8 @@ type: change
 # Add cost calculation support for LiteLLM provider
 
 **Cline** · 2025-03-28 · [[Themes/pricing-model|Pricing Model]] · Pricing · [Official source](https://github.com/cline/cline/releases/tag/v3.8.4) · from [[Releases/Cline/cline-2025-03-28-v3-8-4-github-208891017-f7e703a0|v3.8.4]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -84,7 +86,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

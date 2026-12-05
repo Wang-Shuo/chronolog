@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: fe2ca79957e4cdf097c52b918d900530bfc60936f98d06cf57d09a4a500cc13e
+machine_hash: c5f0cfa07462ba2c00f72146631a629b0bec2d0fbda02e310722dacd31b238d5
 product: heygen
 product_name: HeyGen
 record:
@@ -61,6 +61,8 @@ type: change
 # Avatar Shot lets you place your Digital Twin in any cinematic scene
 
 **HeyGen** · 2026-04-02 · [[Themes/multimodal|Multimodal Input]] · [Official source](https://heygen.noticeable.news/publications/heygen-x-seedance-2-0-is-here) · from [[Releases/HeyGen/heygen-2026-04-02-https-heygen-noticeable-news-publications-heygen-x-seedance-2-0-c0a2dc4e|HeyGen x Seedance 2.0 is here]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,7 +88,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

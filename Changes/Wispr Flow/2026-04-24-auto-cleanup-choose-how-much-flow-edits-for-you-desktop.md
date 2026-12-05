@@ -1,23 +1,24 @@
 ---
 card_id: wispr-flow-2026-04-24-ea15b6
 date: '2026-04-24'
-description: 'Wispr Flow · 2026-04-24 · Mobile and Desktop: If you used Smart Formatting
-  before, this its replacement in a new place with more control. Auto Cleanup now…'
+description: 'Wispr Flow · 2026-04-24 · Voice and Audio: If you used Smart Formatting
+  before, this its replacement in a new place with more control. Auto Cleanup now
+  lives…'
 diffusion:
-  first_in_tracked: '[[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command
-    + R to insert a speaker label (ctrl + R on Windows)]]'
+  first_in_tracked: '[[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support
+    for Inline Notes]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 2721
+  lag_days: 2846
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
-  theme: mobile-desktop
+  theme: voice
   tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 76f804474f5e8579c2c4538c37838ac0cdf4219426e91dd86c64999e7e4c70b7
+machine_hash: f4403ab780b54cc7a4e86f2888ef442639c3e5057512d94ae2185ea931dbdecc
 product: wispr-flow
 product_name: Wispr Flow
 record:
@@ -63,19 +64,20 @@ record:
   slug: auto-cleanup-choose-how-much-flow-edits-for-you-desktop
   source_release: wispr-flow-2026-04-24-2026-04-24-4062672c
   source_type: wispr_flow_changelog
-  theme: mobile-desktop
+  theme: voice
+  theme_resolution: semantic-boundary-review-v1
   title: 'Auto Cleanup: choose how much Flow edits for you (Desktop)'
   type: change
 related_changes:
-- '[[Changes/Wispr Flow/2026-04-24-cleaner-notification-tray-android|Cleaner notification
-  tray (Android)]]'
-- '[[Changes/Wispr Flow/2026-04-24-adjustable-bubble-opacity-android|Adjustable bubble
-  opacity (Android)]]'
+- '[[Changes/Wispr Flow/2026-04-24-quick-dictation-to-notes-shortcut-ios|Quick Dictation
+  to Notes shortcut (iOS)]]'
+- '[[Changes/Wispr Flow/2026-04-24-copy-button-after-dictation-android|Copy button
+  after dictation (Android)]]'
 - '[[Changes/Wispr Flow/2026-04-24-insights-see-how-you-use-flow-desktop|Insights:
   see how you use Flow (Desktop)]]'
 source_release: '[[Releases/Wispr Flow/wispr-flow-2026-04-24-2026-04-24-4062672c|wispr-flow-2026-04-24-2026-04-24-4062672c]]'
 source_type: wispr_flow_changelog
-theme: mobile-desktop
+theme: voice
 title: 'Auto Cleanup: choose how much Flow edits for you (Desktop)'
 type: change
 ---
@@ -83,7 +85,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # Auto Cleanup: choose how much Flow edits for you (Desktop)
 
-**Wispr Flow** · 2026-04-24 · [[Themes/mobile-desktop|Mobile and Desktop]] · Launch · [Official source](https://wisprflow.ai/whats-new#april-2026) · from [[Releases/Wispr Flow/wispr-flow-2026-04-24-2026-04-24-4062672c|Wispr Flow updates — 2026-04-24]]
+**Wispr Flow** · 2026-04-24 · [[Themes/voice|Voice and Audio]] · Launch · [Official source](https://wisprflow.ai/whats-new#april-2026) · from [[Releases/Wispr Flow/wispr-flow-2026-04-24-2026-04-24-4062672c|Wispr Flow updates — 2026-04-24]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -114,26 +118,26 @@ type: change
 - [[Changes/Wispr Flow/2026-04-24-less-bubble-more-screen-android|Less bubble, more screen (Android)]] · Mobile and Desktop
 - [[Changes/Wispr Flow/2026-04-24-reliability-improvements-android|Reliability improvements (Android)]] · Mobile and Desktop
 - [[Changes/Wispr Flow/2026-04-24-quick-dictation-to-notes-shortcut-ios|Quick Dictation to Notes shortcut (iOS)]] · Voice and Audio
-- [[Changes/Wispr Flow/2026-04-24-reliability-improvements-desktop|Reliability improvements (Desktop)]] · Mobile and Desktop
-- [[Changes/Wispr Flow/2026-04-24-control-how-your-transcripts-are-stored-desktop|Control how your transcripts are stored (Desktop)]] · Mobile and Desktop
+- [[Changes/Wispr Flow/2026-04-24-reliability-improvements-desktop|Reliability improvements (Desktop)]] · Account and Access
+- [[Changes/Wispr Flow/2026-04-24-control-how-your-transcripts-are-stored-desktop|Control how your transcripts are stored (Desktop)]] · Safety and Privacy
 - [[Changes/Wispr Flow/2026-04-24-cleaner-notification-tray-android|Cleaner notification tray (Android)]] · Mobile and Desktop
 - [[Changes/Wispr Flow/2026-04-24-copy-button-after-dictation-android|Copy button after dictation (Android)]] · Voice and Audio
 - [[Changes/Wispr Flow/2026-04-24-adjustable-bubble-opacity-android|Adjustable bubble opacity (Android)]] · Mobile and Desktop
 - [[Changes/Wispr Flow/2026-04-24-share-an-invite-link-to-grow-your-team-desktop|Share an invite link to grow your team (Desktop)]] · Enterprise and Administration
-- [[Changes/Wispr Flow/2026-04-24-insights-see-how-you-use-flow-desktop|Insights: see how you use Flow (Desktop)]] · Mobile and Desktop
+- [[Changes/Wispr Flow/2026-04-24-insights-see-how-you-use-flow-desktop|Insights: see how you use Flow (Desktop)]] · Voice and Audio
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Mobile and Desktop
+## Nearby in Voice and Audio
 
-- Earlier: 2026-04-24 · Replit · [[Changes/Replit/2026-04-24-preview-on-an-ios-simulator-or-android-emulator|Preview on an iOS Simulator or Android Emulator]]
-- Later: 2026-04-28 · OpenCode · [[Changes/OpenCode/2026-04-28-desktop-per-workspace-icon-overrides-now-stay-applied-for-subdirectories-in-the|Desktop Per-workspace icon overrides now stay applied for subdirectories in the same repo]]
+- Earlier: 2026-04-22 · Superwhisper · [[Changes/Superwhisper/2026-04-22-progress-indicator-for-file-decoding-and-transcription-progress-applies-to-whisp|Progress indicator for file decoding and transcription progress…]]
+- Later: 2026-04-27 · ElevenLabs · [[Changes/ElevenLabs/2026-04-27-python-sdk|Python SDK]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

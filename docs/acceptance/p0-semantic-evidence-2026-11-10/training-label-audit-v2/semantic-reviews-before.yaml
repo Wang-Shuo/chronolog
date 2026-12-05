@@ -1,0 +1,2696 @@
+version: 1
+basis: Individual archived excerpts and source titles. These are explicit editorial decisions, not an
+  estimate of unseen classifier accuracy.
+decisions:
+  aider-2023-07-24-7dc825:
+    theme: developer-workflow
+    source_sha256: 442f240809a5a5ab8d8a0ab0087637ea4454e1d50c1fcd6f8cf3cc37d817d8cc
+    rationale: The archived excerpt supports this product/theme scope.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  aider-2025-06-27-1947c6:
+    theme: account-access
+    source_sha256: 93ec7d30b5c99474c2eea5f1f7f4bc0bc07c15928f09d5b383e4bb97f1a12cec
+    rationale: Authentication token validation, not code completion.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  anythingllm-2024-10-03-81e95b:
+    theme: file-data
+    source_sha256: 9f30c04c2ebbdeec3f362d82650897c55747e82806fe9f6e5e5ed33bfe4d23de
+    rationale: The archived excerpt supports this product/theme scope.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  anythingllm-2025-12-09-9b1c42:
+    theme: developer-workflow
+    source_sha256: cde2d58e93f3cc2197f8c395817844cc90a73225d4c37c1e37fc045610456771
+    rationale: The archived excerpt supports this product/theme scope.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  chatgpt-2023-05-12-2955f7:
+    theme: context-window
+    source_sha256: 6c17e9ebd866aa8ba82ceca21eb3c7433104d13413f642f943ffbeba6fe9a450
+    rationale: The archived excerpt supports this product/theme scope.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  chatgpt-2026-06-18-55d7b8:
+    theme: interface-experience
+    source_sha256: 7bfdafec75b20dd9f1ea9edfd6c435fefd18b616aec80cbdfb6d7d5aeaef4655
+    rationale: The archived excerpt supports this product/theme scope.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  claude-2025-08-01-df6c9a:
+    theme: collaboration
+    source_sha256: 42cd18f2d4fcc40e4475b2c47c07b3343302e8e5f83688b63ae8b63ecbf1e6fe
+    rationale: The archived excerpt supports this product/theme scope.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  claude-2026-03-17-904c20:
+    theme: agent-mode
+    source_sha256: ad88a10ab799d25e9123496ed0c7f3a2af264209e7aef13b9a1d43594519b1f3
+    rationale: The archived excerpt supports this product/theme scope.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  claude-code-2026-03-27-dcb91e:
+    theme: reliability-performance
+    source_sha256: 86e9ffb875204eb56d18d22e4dd6ab8b18ca0ac710464da5cf6e1dd54bbc9aa5
+    rationale: Startup event-loop stalls are the behavior being improved.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  claude-code-2026-09-18-46460f:
+    theme: developer-workflow
+    source_sha256: a4e0502cc4e95b704463508cfe8b37cfb7ee01884c46c9975c5f82c37371d049
+    rationale: Repository base-branch/shared-history requirements belong to code review, not collaboration.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  cline-2025-08-20-3ab5b9:
+    theme: developer-workflow
+    source_sha256: ca9030035c1c817a7d7c2560dee07d7d869176245ea8c1d7e62bd330a21c19ff
+    rationale: The archived excerpt supports this product/theme scope.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  cline-2025-11-27-7510a4:
+    theme: skip
+    source_sha256: 25e3e5dcbdc68de2c6db8097caafcd402ac47e7a116352d5c0e05113661da8e9
+    rationale: Internal documentation refactor provides no standalone capability evidence.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  codex-cli-2026-02-11-2d97cc:
+    theme: enterprise-admin
+    source_sha256: dfd26a2d2627035b741770438d36c66f537230aef4d042a1e8b141c77d687a04
+    rationale: The archived excerpt supports this product/theme scope.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  codex-cli-2026-04-24-8d2e66:
+    theme: developer-workflow
+    source_sha256: 341c07152f444cc8a17553d7840c823e81c0c365b3f1a6d8d1f86f94824d52a6
+    rationale: Bazel CI PATH and cache reuse are technical build changes, not shared work.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  cursor-2024-02-09-342460:
+    theme: editor-experience
+    source_sha256: 2388cc33ee424b140d895f36de09f69a47e95b9482c9ac3cbc045d0412a29431
+    rationale: The archived excerpt supports this product/theme scope.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  cursor-2025-12-10-f9f3e9:
+    theme: agent-mode
+    source_sha256: 4f766e34ab423cdf00d7b8f2b46878d116c3323c7b2ec555a45a439235f96e98
+    rationale: The archived excerpt supports this product/theme scope.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  deepseek-api-2024-07-24-eb6924:
+    theme: model-support
+    source_sha256: 371bb5d020091beeabce28c4d3d103a9d47d886b9637db783c50cd51520a8ecb
+    rationale: The archived excerpt supports this product/theme scope.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  deepseek-api-2026-10-17-d1f36a:
+    theme: search-browsing
+    source_sha256: 3d5d218297638bc46e639c190ae6f73dc9d48e6d3cf6d7134a62c20d7fb0000d
+    rationale: The archived excerpt supports this product/theme scope.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  descript-2019-12-18-b18dbc:
+    theme: editor-experience
+    source_sha256: f933199e7c5d4b535f22b9e44d9117cb7e8a3c48be7bf9f3b133a4ff4cba8dc8
+    rationale: Moving an existing music track on a timeline does not generate music.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  descript-2025-10-23-aca2c8:
+    theme: editor-experience
+    source_sha256: ac458f940c5e6f105868c4babc3dacf25add7ae590d50a0d204e05e5a9ef6579
+    rationale: The archived excerpt supports this product/theme scope.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  devin-2026-04-22-cf227f:
+    theme: safety-privacy
+    source_sha256: 45b780fda38240ac41a9d6fc96a255aee6fb55f2b00d96221b593591cc11a596
+    rationale: The archived excerpt supports this product/theme scope.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  devin-2026-10-09-f0c527:
+    theme: memory
+    source_sha256: d26b033ebfe60fdd487f93925a6c71ecc9980dab7ec20fa3ad788b106402e078
+    rationale: User preferences persist and synchronize across sessions/devices; no external integration
+      is introduced.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  dify-2023-08-23-7e26e9:
+    theme: agent-mode
+    source_sha256: 4fecc104ce1e4db879fc7556a34c37f29f92182e47b60da9065ea596e4736c23
+    rationale: The archived excerpt supports this product/theme scope.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  dify-2025-12-25-d16af4:
+    theme: file-data
+    source_sha256: 45e0999aa8388cedd5a90d77c79f7512d1f301669498052c785bbd1b62ad5568
+    rationale: The archived excerpt supports this product/theme scope.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  elevenlabs-2025-03-31-2e7945:
+    theme: agent-mode
+    source_sha256: d5df4703b12247f7ec2ac26da615972cfd371d30e2f5907779ddbe721b87a1b7
+    rationale: The archived excerpt supports this product/theme scope.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  elevenlabs-2026-08-24-3d1765:
+    theme: agent-mode
+    source_sha256: b6723404e750d9f3f3cf0394901bd3ef719bbb3bc9f65843fea55bd371041e12
+    rationale: The archived excerpt supports this product/theme scope.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  gamma-2024-04-26-48281c:
+    theme: file-data
+    source_sha256: 21e10f8e70ed231cd121d166bebeec510164960ebe00a1ff8a7a497e658fc804
+    rationale: The archived excerpt supports this product/theme scope.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  gamma-2026-10-26-ee0e9b:
+    theme: presentation-creation
+    source_sha256: 8f91547488b30d14ab1373f374b38ec6513705230c871bb9035027fd7d97e1b2
+    rationale: The archived excerpt supports this product/theme scope.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  gemini-2024-10-06-f4e1c5:
+    theme: apps-integrations
+    source_sha256: 7b57e7314a56240356be3300b245d11860170aac2491b5073cfdf41b63411a01
+    rationale: The archived excerpt supports this product/theme scope.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  gemini-2026-05-19-8210be:
+    theme: pricing-model
+    source_sha256: bed159f69702d6d9fdf51d61b7c4e288ba99e0279eb563150f08d2e113f06695
+    rationale: The archived excerpt supports this product/theme scope.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  gemini-cli-2025-09-04-eaa511:
+    theme: reliability-performance
+    source_sha256: e484eaf7084eff86c104f02aa005af168e4a475d62d9784eaa8552e23a2942d0
+    rationale: The archived excerpt supports this product/theme scope.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  gemini-cli-2026-06-03-75931d:
+    theme: uncategorized
+    source_sha256: 2790aad72b798719923aeab65453e9b863e20063e18bfeca6268bd0ce142b7cd
+    rationale: A context component label and unspecified simplification do not establish a context-window
+      change.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  github-copilot-cli-2026-03-26-56f458:
+    theme: model-support
+    source_sha256: 16e56d5a87735565fb872e5a71c4059868f47c652d54ef2130c99464739d31d6
+    rationale: The archived excerpt supports this product/theme scope.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  github-copilot-cli-2026-09-04-ac022d:
+    theme: collaboration
+    source_sha256: abac1b007c85d47e58a5ab76d607266f8bf261ed756ad0dcb4bd3687b48f5e06
+    rationale: The archived excerpt supports this product/theme scope.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  google-antigravity-2026-08-07-a5c81a:
+    theme: reliability-performance
+    source_sha256: 750731c4ffda4550250e0fcca3bbbfa810a6d5c3063e1c046819f574521354bb
+    rationale: The lead change is long-conversation performance; ancillary fixes are bundled.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  google-antigravity-2026-10-29-bceb8e:
+    theme: interface-experience
+    source_sha256: b350b7001d5620b5b7d43feea49b6e29cde4f531c889bcd0a95e402564e93d59
+    rationale: The archived excerpt supports this product/theme scope.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  granola-2025-09-17-b15762:
+    theme: collaboration
+    source_sha256: 16804adab6cde589893b8a1f523c59bbe83dc680f25c68e28989655d286f7207
+    rationale: The archived excerpt supports this product/theme scope.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  granola-2026-07-01-c97dd6:
+    theme: mobile-desktop
+    source_sha256: 0d4b521187530e2b3a3cc744e14fbec8f8169f5f96a38d99c80832e5a66d6f12
+    rationale: The archived excerpt supports this product/theme scope.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  heygen-2025-11-30-d050d4:
+    theme: voice
+    source_sha256: d51fcaa906a7643eb065767af903b19446a4f2d2da57eeeb3ba8abea4c0061ad
+    rationale: The archived excerpt supports this product/theme scope.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  heygen-2026-10-13-21fe91:
+    theme: voice
+    source_sha256: d1e45752edbd1d94233c633aca2d6417a9acf66ad785619558a0a18bbaa276ed
+    rationale: The archived excerpt supports this product/theme scope.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  kimi-code-2026-06-05-c14d26:
+    theme: interface-experience
+    source_sha256: 0456ff98d994c7f44fad47c60d3bc131bcf3aab8a2469be611a1be906aff5aa4
+    rationale: Editing upcoming goals is input UI, not code editing.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  kimi-code-2026-10-26-cfa6dc:
+    theme: model-support
+    source_sha256: 1f75ce6b81aeae29734cedb317775c63e92abaa820596f18b9ba38236f75f2ae
+    rationale: The archived excerpt supports this product/theme scope.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  krea-2026-08-27-7a079d:
+    theme: model-support
+    source_sha256: b91a3db2537ef01eb84f6c3763a288213d2acbddba9c6cf1216287bd56814081
+    rationale: The archived excerpt supports this product/theme scope.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  krea-2026-10-20-6bfd09:
+    theme: account-access
+    source_sha256: 6e597ee5faa10dfa4a89e97322fd59613449be15d7b6d78dd57cc4a5877726da
+    rationale: The archived excerpt supports this product/theme scope.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  lm-studio-2025-02-18-0beb95:
+    theme: interface-experience
+    source_sha256: e9a39e934004990d11e627ad6ed1d85d39790d98a32ee780677d9a186ae781a5
+    rationale: A new runtime page UI is a navigation surface.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  lm-studio-2026-01-28-2f13c9:
+    theme: interface-experience
+    source_sha256: 135b5734e1eefe95fc826227b606c43b2dbcd76fc19170d376044ba6699ad2b3
+    rationale: Restores a context-fullness indicator and input token counter; it does not change context capacity, retention, or selection.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-11'
+  lovable-2026-04-24-e304ae:
+    theme: enterprise-admin
+    source_sha256: a2e6e6ae0357a0f9e87da2de55a84463d9021de61064dfe38ee8caeeb46a3194
+    rationale: The archived excerpt supports this product/theme scope.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  lovable-2026-07-10-8e7f2a:
+    theme: interface-experience
+    source_sha256: 5d25f64cb75451c15d9c1db35436df783228aa3863811618a2e73d7b69ccc134
+    rationale: Browser-tab status badges are UI, not an editor capability.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  manus-2025-06-09-fccd0f:
+    theme: model-support
+    source_sha256: a84a3a39e36d5b869462fe6e111d9b9708c7f38fb5143347dcc4111fea040ce3
+    rationale: The archived excerpt supports this product/theme scope.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  manus-2025-09-12-1b58e0:
+    theme: collaboration
+    source_sha256: 73fb4a1c4aeff26d1f6a252d440625e100d84e845c16cf5c8d7e4c8b6eb27282
+    rationale: The archived excerpt supports this product/theme scope.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  microsoft-365-copilot-2026-02-10-d98c35:
+    theme: agent-mode
+    source_sha256: 83948a8212f0f5babaffe9b44ff4b80a76516a306b43139bf4b0f2a01648f932
+    rationale: The archived excerpt supports this product/theme scope.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  microsoft-365-copilot-2026-11-04-59ae91:
+    theme: search-browsing
+    source_sha256: 21318660dbebee6cae5395c7aff6a3337e9a1bf84c4cf4ed306946ebfdaf98c1
+    rationale: Authoritative sites change search relevance and ranking.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  midjourney-2025-05-07-9dbf73:
+    theme: skip
+    source_sha256: 4629cc8c9abb1baaaa207a8e582e26b52d456c3ab6d6f1b36991862050cd4b47
+    rationale: An upcoming community survey is not a shipped collaboration feature.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  midjourney-2025-11-20-f6bf85:
+    theme: editor-experience
+    source_sha256: 964380316a992d39114d2f34a65605f900483e300627caf9b73f5b4176c83ee5
+    rationale: The archived excerpt supports this product/theme scope.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  notion-2021-09-08-228e3b:
+    theme: interface-experience
+    source_sha256: 82287597b8eedf1632f8bc149d12c630a75cc3f20a1c8c2d62c9dde0e674f5dc
+    rationale: Adds a swipe gesture for dismissing the keyboard; iOS is the location of this interface change, not a new platform launch.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-11'
+  notion-2026-05-13-48ee35:
+    theme: agent-mode
+    source_sha256: 0b3c9e8fc8f52c244bf30562fe43fef87a7d4bf225eeff1dbb5e4dfd91f64362
+    rationale: The archived excerpt supports this product/theme scope.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  ollama-2025-06-27-f8b8cd:
+    theme: mobile-desktop
+    source_sha256: 5eda7a7d136fc6b41b15c303fabb4fe23abd68e7e8e6e495b95b955f264baa5b
+    rationale: The archived excerpt supports this product/theme scope.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  ollama-2026-03-14-b97073:
+    theme: skip
+    source_sha256: 213486cfb07b32c799b1d1af83bffdab69e4f9305ff9dc5195168865f3801871
+    rationale: This is an instruction fragment, not an event.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  open-webui-2025-02-27-56ae0f:
+    theme: model-support
+    source_sha256: 6a525eae071a250349317ee4637ce31ba8b129b155ec4076ef5491bf2ac8afee
+    rationale: The archived excerpt supports this product/theme scope.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  open-webui-2025-05-19-0b7bed:
+    theme: developer-workflow
+    source_sha256: e56f3ee2c963738dc617225e0fbe7d24f2f5e45482c8149528d001149ca311ae
+    rationale: The archived excerpt supports this product/theme scope.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  openclaw-2026-09-11-33d323:
+    theme: multimodal
+    source_sha256: 620d8e8fca057cdcfffab5b2a9baea73db0f24d56c24036f52665834a716b7a4
+    rationale: The archived excerpt supports this product/theme scope.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  openclaw-2026-10-13-75bafa:
+    theme: model-support
+    source_sha256: 42aac3189cc020aa6fa521d21e039f5a6fc73cd6304a53525a25b26ffbfe93dd
+    rationale: Adds selection of the named Muse Wonder model; its text/image inputs and thinking levels describe the model being added.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-11'
+  opencode-2025-12-29-9fb7e7:
+    theme: account-access
+    source_sha256: 6b3c5f79ffd4b546e4c7179a0774a849351c59ace63920cfabaaae492ac0debf
+    rationale: The archived excerpt supports this product/theme scope.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  opencode-2026-05-30-f72621:
+    theme: model-support
+    source_sha256: 72b6c947777394244b30d28ae7c66f3362be4eb660eb6655c4a9f5208c3f77f9
+    rationale: The archived excerpt supports this product/theme scope.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  openhands-2024-10-31-868284:
+    theme: developer-workflow
+    source_sha256: 8548e0624078dde4c78a2e7502e1e16595a0db770172e8198707873ceca08a12
+    rationale: The archived excerpt supports this product/theme scope.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  openhands-2026-09-25-5c50ca:
+    theme: safety-privacy
+    source_sha256: 5ffcc9f26cd329b3b84fb1224d0d1a943d2de89c8fbd2cb20637fe02edc59e6b
+    rationale: The archived excerpt supports this product/theme scope.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  qoder-2026-08-27-42cc70:
+    theme: reliability-performance
+    source_sha256: 5def37e9a19598f6aeb4875903bc1516eb618d31102d535509c57826849858a0
+    rationale: The archived excerpt supports this product/theme scope.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  qoder-2026-10-14-7ebb56:
+    theme: artifact-creation
+    source_sha256: 75599186a409a1af3a622e2502b219099b319e0269c32e950434659d47779c96
+    rationale: Interactive charts and prototypes are the newly produced artifacts; agents are their context.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  raycast-2020-08-17-a30ce7:
+    theme: interface-experience
+    source_sha256: b67b02cd2078c1e16e09337fd841c468802dea2c5b14d655d92e9537a6c1b38f
+    rationale: Command suggestions and fuzzy matching change launcher navigation; no integration is added.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  raycast-2026-06-24-c811ee:
+    theme: model-support
+    source_sha256: 4bb7f582c55598666cd6b669469096d05f924b9069307906f264e53720ad1bc0
+    rationale: The archived excerpt supports this product/theme scope.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  recraft-2025-08-04-39d9f2:
+    theme: pricing-model
+    source_sha256: 6b06942ce54bbec5089e2cff33cef66f8ade2ae369ea5c9d494d2eb11eb959d5
+    rationale: The archived excerpt supports this product/theme scope.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  recraft-2026-08-24-bcb5bd:
+    theme: model-support
+    source_sha256: fc534e77ffa02896920fd9f90d2146ed31fecea586234cd104ae9455503ac5c3
+    rationale: The archived excerpt supports this product/theme scope.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  replit-2025-03-28-14659c:
+    theme: skip
+    source_sha256: 8df2c3c8927ca6ad69e163be8dc6a3b64ebb3187e51ad60a100faf78062f1479
+    rationale: An embedded course player and external course promotion are not multimodal input capabilities.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  replit-2026-04-10-d03213:
+    theme: pricing-model
+    source_sha256: 756e686f1985689dd9f52605cdc3fd5aa001c88d32e2ca42503df8031a3bf4de
+    rationale: The archived excerpt supports this product/theme scope.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  runway-2025-03-06-a2cf3d:
+    theme: video-generation
+    source_sha256: fd9fc32c69926f053f82ed0f096e54d06da202b98ae067334d0c0bcd2007af29
+    rationale: The archived excerpt supports this product/theme scope.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  runway-2026-08-24-98a8f6:
+    theme: video-generation
+    source_sha256: 6ee0f59feb602f266890e9350789b3bbb81c98b5f95b20d8b2896ff5bcf45b19
+    rationale: The archived excerpt supports this product/theme scope.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  suno-2023-12-23-5ea88e:
+    theme: pricing-model
+    source_sha256: 0fe3567048fbf77b4980f7cf359846708671138e2885b584892465cf722229c5
+    rationale: The archived excerpt supports this product/theme scope.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  suno-2026-03-26-460f18:
+    theme: model-support
+    source_sha256: cc51cd348802ed4186a07cebfd5d453b81122bd937e868da21401378335910eb
+    rationale: The archived excerpt supports this product/theme scope.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  superwhisper-2025-04-29-09c495:
+    theme: model-support
+    source_sha256: 92fd48bf8d2202896524b37eca5790c7e289f7222038ba9a842cd0bb98e4fb75
+    rationale: The archived excerpt supports this product/theme scope.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  superwhisper-2026-11-06-40894c:
+    theme: voice
+    source_sha256: 4f27b9ab4f24036a8bbee230aac8bc10e5c63b4cc1c92ecaa345cff1affebf23
+    rationale: The archived excerpt supports this product/theme scope.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  synthesia-2024-09-26-51a6bc:
+    theme: video-generation
+    source_sha256: f16033be3a6dc5211e2833d4b420dd3a2ade6923d84429fb6ea4a5cd109597bc
+    rationale: The primary capability is screen recording and automatic video editing.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  synthesia-2025-06-04-de079b:
+    theme: enterprise-admin
+    source_sha256: 7668481d14fb7d36369001c6d5c3ad96da1ad916f3b04881c458fdbecd26bae1
+    rationale: The source title names enterprise sharing, bulk actions and provisioning; faster is generic
+      marketing context.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  v0-2025-11-18-1e7a55:
+    theme: model-support
+    source_sha256: c1bb96eaa44d7d5a8ccee9e2731d80ed308ee6adc0f15bc2aaa01d815db22cd2
+    rationale: The archived excerpt supports this product/theme scope.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  v0-2026-07-21-750fe5:
+    theme: interface-experience
+    source_sha256: 0c4f10540a862f3a7e291eeaa0056cb04b7c993173eb437780ed77671e1a11a8
+    rationale: Typed prompt preservation changes UI state, not the permissions policy.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  windsurf-2025-11-13-6e79d7:
+    theme: apps-integrations
+    source_sha256: effe374a67a687f330609aa70e960b75c77da3de4533de49f6d10356b6cd5db6
+    rationale: The archived excerpt supports this product/theme scope.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  windsurf-2026-06-10-1e0d1a:
+    theme: editor-experience
+    source_sha256: ea2efd2911248478810e8bf77660a59292cdec216451f324793a8a354c6f9261
+    rationale: The archived excerpt supports this product/theme scope.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  wispr-flow-2026-03-31-9c7697:
+    theme: interface-experience
+    source_sha256: 5fcc049b522fc1612d73cffc00538311b0356343f3e8a71661c8ad39b6bbe7d9
+    rationale: The archived excerpt supports this product/theme scope.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  wispr-flow-2026-10-09-0c8938:
+    theme: meeting-notes
+    source_sha256: c3eeebf8a4ee00da573a75d52bea223ae1b87ab52ffbe4948907beec66bac785
+    rationale: The archived excerpt supports this product/theme scope.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  zai-api-2025-09-30-e9293e:
+    theme: context-window
+    source_sha256: f049f5f08f8f3cc50dc1e716490efc95058e1661ef84a8a963b7f811179090bf
+    rationale: The archived excerpt supports this product/theme scope.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  zai-api-2026-04-07-de3f85:
+    theme: agent-mode
+    source_sha256: 129d52db9e98f9fc77f69bbe0398218d12ea37945db98500b29c74b75ffd47cd
+    rationale: Independent eight-hour task execution is autonomy, not scheduled/recurring execution.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  aider-2024-12-26-f7be5b:
+    theme: mobile-desktop
+    source_sha256: 35a1b0a8bbc38593e4f91a0f7fcc89b5b604ba3c907d11bae792792e5fb95ed2
+    rationale: The archived excerpt supports this product/theme scope.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  anythingllm-2026-02-18-db5fe4:
+    theme: skip
+    source_sha256: d700fa44b15ff8875de84162cebc895480e83426adadb0985511405915df657f
+    rationale: A free/desktop availability fragment does not identify a capability.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  chatgpt-2026-08-28-b4c5da:
+    theme: apps-integrations
+    source_sha256: 21f510e22faf1eb7bf9459637647ac708bef646ba8564b72b78ad15b30108e94
+    rationale: The archived excerpt supports this product/theme scope.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  claude-2025-09-29-f3f888:
+    theme: model-support
+    source_sha256: d2c28fdd2c32bee1d0cc79b776641175b7e7325a2c11deeb667b37308c53f6f8
+    rationale: The archived excerpt supports this product/theme scope.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  claude-code-2026-03-26-a40ae1:
+    theme: reliability-performance
+    source_sha256: 5ee1f0dd940e3446308cded4839e99483509ad5e068f4cd16ca22eda5a192bbd
+    rationale: UI stutter is runtime responsiveness; compaction is the trigger.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  cline-2026-02-24-1852b9:
+    theme: apps-integrations
+    source_sha256: 1dce4ea9efb98fecb03f25b58d93421194102696bba26b9fddc8b897bd1a82a4
+    rationale: The archived excerpt supports this product/theme scope.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  codex-cli-2026-09-04-adc698:
+    theme: interface-experience
+    source_sha256: 721af83fffa96e7cd110f3c7fd43ab57173791f6c1190fc21963cbb84a05f511
+    rationale: The archived excerpt supports this product/theme scope.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  cursor-2026-05-20-cd58e1:
+    theme: automation-scheduling
+    source_sha256: bae39c431d18eb2d3fa5190625fe39859d17b2afc5fd4360680e26e6cd6c45aa
+    rationale: The archived excerpt supports this product/theme scope.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  deepseek-api-2024-06-28-14717d:
+    theme: model-support
+    source_sha256: 80ebeeacee405266e5e6d01ce108ab7ef32ba4f12144ac8736290e755e057640
+    rationale: The archived excerpt supports this product/theme scope.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  descript-2025-10-14-a48255:
+    theme: video-generation
+    source_sha256: 65c3940c09f61a8377efc9aa8d3d908500c54f8c4cb2aaf874317b9ce999df3f
+    rationale: The archived excerpt supports this product/theme scope.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  devin-2025-10-17-3bef9e:
+    theme: apps-integrations
+    source_sha256: a51049b09e0f2797f0c109e6a6ced30a87052fa3ac58768e7122d1f17c9989a0
+    rationale: Slack Enterprise Grid is the integrated platform, not an administrative control.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  dify-2024-07-23-96dd87:
+    theme: file-data
+    source_sha256: af5b91982deb6828c3a7de7e8b030ca3370457e98191978ef0132f10c2d4f60d
+    rationale: The archived excerpt supports this product/theme scope.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  elevenlabs-2025-03-31-290a1f:
+    theme: voice
+    source_sha256: 262f8c8b1c780a5c4344f8a3576276323ccd6b9281529e2e2b6a9d5f3ebeaa8a
+    rationale: The archived excerpt supports this product/theme scope.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  gamma-2026-05-15-78de63:
+    theme: presentation-creation
+    source_sha256: 25272d68b42cd2fc53acb7e72618afddbe5a83f6f488c0c23c9fafec0976275d
+    rationale: The archived excerpt supports this product/theme scope.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  gemini-2025-03-18-cd4c15:
+    theme: file-data
+    source_sha256: 7b2b72a486fc42d977af2597d63475f366a075c06773a171b5eb73295123bb98
+    rationale: The archived excerpt supports this product/theme scope.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  gemini-cli-2025-12-09-5d2dcc:
+    theme: safety-privacy
+    source_sha256: b93c0be60cba22d7defe5d35e817c9dada7cf852ef89ea1b966962188c81762a
+    rationale: The archived excerpt supports this product/theme scope.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  github-copilot-cli-2026-02-21-fec56e:
+    theme: safety-privacy
+    source_sha256: cb9b86e058f350be1811bfdb9b1a63be7c3a6a5eed4eb6a464752dcd2cc2ec1b
+    rationale: The archived excerpt supports this product/theme scope.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  google-antigravity-2026-09-03-2ef9eb:
+    theme: model-support
+    source_sha256: 2b034efe5fa78e90a61b950d062a175d8fb734b18f448b164000ad4bf80b7697
+    rationale: The archived excerpt supports this product/theme scope.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  granola-2025-12-04-10b7df:
+    theme: meeting-notes
+    source_sha256: 600e5b2766d63aa07a80b9cdffc8f29782c19fa8babf1fe21e5bc07ff78201b2
+    rationale: The archived excerpt supports this product/theme scope.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  heygen-2025-11-30-27ad37:
+    theme: mobile-desktop
+    source_sha256: 28021eaf8e889654c2194e843db71dee8dedcd8382a3653cb60814397b1cfeea
+    rationale: The archived excerpt supports this product/theme scope.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  kimi-code-2026-05-26-efcfae:
+    theme: interface-experience
+    source_sha256: f7950fe8464be64c8de93d1b13a34c9cdd66cd02add539f66e39cab75f5f8b5e
+    rationale: The archived excerpt supports this product/theme scope.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  krea-2026-10-16-d30d7d:
+    theme: pricing-model
+    source_sha256: cd3d522299d391dd9554819e4af881d5c47af72fcd7e315622cd5520ea42c353
+    rationale: The archived excerpt supports this product/theme scope.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  lm-studio-2025-02-18-d46549:
+    theme: reliability-performance
+    source_sha256: 834228903836146a617ae13f8591dff1cb6998bff6ec0be8c37afd1b91ab4594
+    rationale: The archived excerpt supports this product/theme scope.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  lovable-2026-07-09-8c39f2:
+    theme: account-access
+    source_sha256: fdac886500462b4000ce9f159130097204e43db87137888f83c66e19a2ff6e71
+    rationale: The archived excerpt supports this product/theme scope.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  manus-2025-12-15-534895:
+    theme: agent-mode
+    source_sha256: 1629c480edd5885bd48e245e774d504576b40cb78797d30547859d0184d28362
+    rationale: The archived excerpt supports this product/theme scope.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  microsoft-365-copilot-2026-08-25-503291:
+    theme: interface-experience
+    source_sha256: 30a92288fadb4400647978dee382b7e457b4da0d287d02fbeac1d36425766a07
+    rationale: Streamlined notebook UX is an interface change.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  midjourney-2026-10-02-d08ea4:
+    theme: interface-experience
+    source_sha256: 673880439199428c4db4e33069ac2cb912032798d3de571218938a6e70afee4c
+    rationale: The archived excerpt supports this product/theme scope.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  notion-2025-11-17-59f4ba:
+    theme: apps-integrations
+    source_sha256: 60c5ae65cd66048f1b70f1069112d01c64375a163b1b1e95ba18e8e1df0fc053
+    rationale: Two-way Calendar/database sync is the announced integration.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  ollama-2024-03-10-0ca61c:
+    theme: model-support
+    source_sha256: 2c3c0fb8ff1079fc274d1d38c604af933c08bf5a84bd92fa4959d399b929701a
+    rationale: The archived excerpt supports this product/theme scope.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  open-webui-2024-04-16-6bd123:
+    theme: reliability-performance
+    source_sha256: d560f7aec0d0493feb14d2b8aa20d50811150db5a3192a6b487b50d9234961a9
+    rationale: The archived excerpt supports this product/theme scope.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  openclaw-2026-10-16-f05e5f:
+    theme: interface-experience
+    source_sha256: a7dc34f322f1b2a26139d4ebfdccbfb7e1dca3a8b12767853f457b404fca0744
+    rationale: Refresh behavior preserves a conversation URL; browser tab is not a code editor.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  opencode-2026-02-12-867fbf:
+    theme: model-support
+    source_sha256: a5fc7132d14d5b154938689a269e56b413b1b8ab58ba0a1a79b233c3a0fc3fcf
+    rationale: The archived excerpt supports this product/theme scope.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  openhands-2026-10-27-8e1484:
+    theme: uncategorized
+    source_sha256: 27d133606f1f95ad7a6656e9775519bfbf5cf48a11d2643da647249655fef5ba
+    rationale: A refactor of model-profile theme aliases does not establish a model capability.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  qoder-2026-10-14-829ee0:
+    theme: agent-mode
+    source_sha256: 44eeab67f4a38e70b664c45ecbb2053a26b660222ac2a28205ece33b6bd94eac
+    rationale: Continuing computer use while locked is delegated execution; administrator authorization
+      is a condition.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  raycast-2021-04-28-a7bb24:
+    theme: interface-experience
+    source_sha256: 0d966ea7b6ab2f45862bb49c0233e91d7e9a490e465787c55762f84125e81027
+    rationale: Hiding launcher apps changes search preferences.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  recraft-2026-06-12-168c2c:
+    theme: pricing-model
+    source_sha256: ad049307b922ef013547f8da8367e9da1ead21917a042ae09e88a5a4cc9cb011
+    rationale: The archived excerpt supports this product/theme scope.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  replit-2026-05-15-ec2ed0:
+    theme: skip
+    source_sha256: 03032d36e3d38a853a1c16b02adc3bb49bc4fb786c14cd4556a397af7c5bfc55
+    rationale: Bare Agent heading is not a change.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  runway-2026-09-15-ced538:
+    theme: agent-mode
+    source_sha256: 462668b927693e478e3a09d0f698323c22e0c0a31e5d4212174bf80d6abcd62b
+    rationale: Agent invocation inside asset comments is the feature; in context does not mean context-window
+      capacity.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  suno-2024-05-30-3ec955:
+    theme: music-generation
+    source_sha256: 0e2188f5c82a7adecc000b0f24e64dafd1968e92a3020e5a3e062c58d65ab177
+    rationale: The archived excerpt supports this product/theme scope.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  superwhisper-2024-04-19-df74ae:
+    theme: interface-experience
+    source_sha256: 2d416e4fd7f680210785f08f287f3906b3790344b6657945c511a3a5856840e3
+    rationale: Renaming a speakers tab changes navigation.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  synthesia-2023-04-19-5cb493:
+    theme: voice
+    source_sha256: 6758a79f7935b381acc2d13d882e4ebe6847502297f91a8637f290051e2b5c72
+    rationale: Audio volume controls do not generate music.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  v0-2026-10-16-5676a9:
+    theme: interface-experience
+    source_sha256: e8540e60749c963da3a5a480386b21a8bd1eae345275a82a3c3ee3d5893f1d36
+    rationale: Avatar cache refresh in a switcher is UI behavior, not shared work.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  windsurf-2025-04-02-d47ae3:
+    theme: apps-integrations
+    source_sha256: 81a6a1e67342a2a903712aa9437cac1f0742a6c2e559cf86cb6f350ccf7203b0
+    rationale: The archived excerpt supports this product/theme scope.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  wispr-flow-2026-03-31-8364f7:
+    theme: voice
+    source_sha256: 11ceefebcf150510d52d171693c7610ff771069b03c6918ca5f6f9af2a4ed64a
+    rationale: Dictation duration is the capability; desktop is the surface.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  zai-api-2025-09-30-07fc6a:
+    theme: model-support
+    source_sha256: 025950faec75579e2c141d4005a9430fba6ca416bc5ea7d1865a64b88f6c7a13
+    rationale: A named coding model is launched; benchmark performance is not runtime latency.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  aider-2024-02-10-7b8f04:
+    theme: pricing-model
+    source_sha256: 60dc72dd1d64c12d1b65803ac0fafdf72cca8921efbe82346fdb5d4c747b5b1e
+    rationale: The archived excerpt supports this product/theme scope.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  anythingllm-2026-04-02-0993a8:
+    theme: file-data
+    source_sha256: 5768cc42dc0f07f1e22b0046bb7a5de3b8ba02d104aa7fc79f36fe9ec4763ce1
+    rationale: The agent creates several document formats; PowerPoint is just one listed output.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  chatgpt-2025-10-30-44be9d:
+    theme: pricing-model
+    source_sha256: b234266937425f9e71c2de8172a8d88955606a20a9a6050a3ad822aa1459d4f3
+    rationale: The archived excerpt supports this product/theme scope.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  claude-2026-04-16-d5838a:
+    theme: model-support
+    source_sha256: ccb95f489f26b46c4811e434d30a67e1f86a7e138d31134cbb46480289522925
+    rationale: The archived excerpt supports this product/theme scope.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  claude-code-2026-05-28-fe5ca3:
+    theme: developer-workflow
+    source_sha256: baead7c0b82ce6e76eecbe1108ee8ca32e3fb0c949e36bb8316b2847189e9a67
+    rationale: The archived excerpt supports this product/theme scope.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  cline-2025-01-30-64f4ee:
+    theme: model-support
+    source_sha256: f20433b126d1f8bfc24f1c6b5c19fb44a104342e1864978e2b7e70aaeb12f63f
+    rationale: The archived excerpt supports this product/theme scope.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  codex-cli-2025-11-04-f61178:
+    theme: context-window
+    source_sha256: a9e4384b1cd177e0e7560d810cc933ec5dbc76f89ba71a879873b9e624d2c6b3
+    rationale: The archived excerpt supports this product/theme scope.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  cursor-2024-11-24-02fed3:
+    theme: reliability-performance
+    source_sha256: d96af4c23d18c6aa1918adfb7476a222e5f65b16aa2749c28e17b20f1da7e1f4
+    rationale: The archived excerpt supports this product/theme scope.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  deepseek-api-2024-06-14-4b6551:
+    theme: model-support
+    source_sha256: 4c377df89a581e7d2073e83d7b563fc245eba72a58fb203e25ebde28291ddc2a
+    rationale: The archived excerpt supports this product/theme scope.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  descript-2023-10-17-11835a:
+    theme: voice
+    source_sha256: db39d88910a3f5d4f4fe5b9f61616134a70795b9fad7a271565934579f5f1049
+    rationale: Voice-model training and natural speech are the actual capabilities.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  devin-2026-09-16-bc59b8:
+    theme: interface-experience
+    source_sha256: 78206ca5156cd25d8410e57f895e6b26922616338148ac132f33521ef804c0e6
+    rationale: Copy/paste formatting is message UI behavior, not document generation.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  dify-2024-01-02-0e68e6:
+    theme: pricing-model
+    source_sha256: ac2f794408567a79a44bc588fe903ef058373660995cead8f8657bdc7cf33cd7
+    rationale: The archived excerpt supports this product/theme scope.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  elevenlabs-2026-08-03-bafb0f:
+    theme: skip
+    source_sha256: 770bbe7b3f825c23d9cdd8bd0a76be32ca598fa0ded07a5f1215347179af1ad3
+    rationale: SDK Releases is a heading without an event.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  gamma-2024-02-14-ab2c13:
+    theme: reliability-performance
+    source_sha256: 00fa9a1f3ffe21f28e6ffdbd0e9c0b13fb421b36d1479098a9ffa57bd0ee6e3d
+    rationale: The archived excerpt supports this product/theme scope.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  gemini-2023-06-07-88ade5:
+    theme: file-data
+    source_sha256: 1c16d228a3f89499ab54cc054f39e9b0fb2ba8083bd33c5306ecbdde0e1fb38d
+    rationale: The archived excerpt supports this product/theme scope.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  gemini-cli-2025-11-26-651086:
+    theme: editor-experience
+    source_sha256: c942f95436354e9a078f8f422db986d5522cc63ff2146334eedda6206b3ced69
+    rationale: The archived excerpt supports this product/theme scope.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  github-copilot-cli-2026-02-11-06152f:
+    theme: developer-workflow
+    source_sha256: b67f131e674f0d825e0bfc157ef450b22ecbdb9a59f0dc86481d782e2187c0a5
+    rationale: An SDK response field exposes session metadata; it does not change the context window.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  google-antigravity-2026-10-08-f57310:
+    theme: interface-experience
+    source_sha256: 59cc1f9989a19893309cef43f67c5b019a5b903343c4a0e7141ee87df4b120e2
+    rationale: The archived excerpt supports this product/theme scope.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  granola-2025-07-07-cc6eb5:
+    theme: safety-privacy
+    source_sha256: 3371aec057f72817a16f78ba7f774a3d685df0930d0b9a19a9b16e45830e2049
+    rationale: The archived excerpt supports this product/theme scope.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  heygen-2026-09-04-2315c5:
+    theme: interface-experience
+    source_sha256: 9f3b4f773cbcf99863fa3099ff73c7d9d41e5e5995fc030f8fc0a4f1ff17a6cf
+    rationale: The archived excerpt supports this product/theme scope.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  kimi-code-2026-05-28-80607f:
+    theme: automation-scheduling
+    source_sha256: f5e0f1f027ea01aab9627cda81639ea246a45af8f02ff93b67ff8179e8400edb
+    rationale: The archived excerpt supports this product/theme scope.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  krea-2026-05-13-a90991:
+    theme: collaboration
+    source_sha256: d8f4798b035d9193e35505ad3c248308f83b0fade5ee7c50e2354a39e0abf96f
+    rationale: Recipient editing rights define sharing permissions.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  lm-studio-2026-08-12-3c14a3:
+    theme: enterprise-admin
+    source_sha256: 1725a2ae7a341f960de5f9d3cf032642fb39439801feb9148af4f5437e8bc471
+    rationale: The archived excerpt supports this product/theme scope.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  lovable-2025-01-28-4233ca:
+    theme: account-access
+    source_sha256: 84bf4293deb6b5d979cb77b4b26a502cfecb3c11c433ae855b9b02c29d34f399
+    rationale: The archived excerpt supports this product/theme scope.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  manus-2025-06-26-01d330:
+    theme: agent-mode
+    source_sha256: 5bdf54461350e6a876ee73169d20702a4f00ddabfe74013358bef76eb7fcc8a2
+    rationale: Agent mode selection controls execution tradeoffs.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  microsoft-365-copilot-2026-04-07-27fb22:
+    theme: multimodal
+    source_sha256: 583c6c66e79b0f8e237ff537139ddee82901ea7bf0788b598e454b2b78bd8b05
+    rationale: Understanding embedded images is the capability; file types are its context.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  midjourney-2026-10-08-b6641d:
+    theme: interface-experience
+    source_sha256: 0dce2366c4533d8f4c3926f4db7f733be9fd5298e5cb8c370c086a8d9dec332b
+    rationale: Tooltips, links and controls are UI repairs; billing is only a link destination.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  notion-2020-01-14-3b31c0:
+    theme: collaboration
+    source_sha256: 687a3ab1240b83a54270d7f704aef5bad8171bab9d0f5072979dfed1f11d48d5
+    rationale: The archived excerpt supports this product/theme scope.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  ollama-2026-11-03-03398c:
+    theme: search-browsing
+    source_sha256: 479ae26679eb191afbc6f4aff2dcabef09fbd685d534497ceeebe4f159ddf0a1
+    rationale: The archived excerpt supports this product/theme scope.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  open-webui-2025-02-13-dbb420:
+    theme: file-data
+    source_sha256: 84018dd0cda46ff0a330098f5b924261c966be6455da4e4cc633ee3c2c37b585
+    rationale: The archived excerpt supports this product/theme scope.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  openclaw-2026-09-23-8afa54:
+    theme: apps-integrations
+    source_sha256: 67865ed09ba8328c60f2895fab8dca6480059a8cae15e75d18a1b5c3a0791fe9
+    rationale: Plugin startup callbacks and promise behavior are the change.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  opencode-2026-10-29-da528c:
+    theme: agent-mode
+    source_sha256: 06f9147d67d7a3236b47e70920ebed99e9e7c64ae2bce887aed518c26faae1ab
+    rationale: Goal-directed continuation is agent execution; TUI/Desktop are surfaces.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  openhands-2025-04-16-86e165:
+    theme: developer-workflow
+    source_sha256: 6e4fe06665cfbb9f0049b5a2de36af26940dbf672343e6348f42f00cdfe39699
+    rationale: The archived excerpt supports this product/theme scope.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  qoder-2026-08-27-3419e7:
+    theme: agent-mode
+    source_sha256: f78c06491225df04f4a76e796f9e19a4f77f38afc72d8d1a8a3fe3ee82aa6c49
+    rationale: Operating websites and desktop apps is computer-use execution.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  raycast-2026-08-25-9d780d:
+    theme: pricing-model
+    source_sha256: 72714be0b0e06c2dcaf5aa07d91d97165df5b450864fc97ed56b97c4473ff478
+    rationale: Previously free capabilities become Pro entitlements with a trial.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  recraft-2026-07-01-959501:
+    theme: image-generation
+    source_sha256: 0eee3529f6b9d12f9aef040bd717ff0fe4b78fdaa5f956fd6cf2c6854621e018
+    rationale: The archived excerpt supports this product/theme scope.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  replit-2026-08-28-e0835e:
+    theme: skip
+    source_sha256: e194481e71a2ebfaf6f1dc2beccb0017b67a2017f20ff72441f47a9232861a12
+    rationale: Bare Agent heading is not a change.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  runway-2024-12-19-07e8bd:
+    theme: video-generation
+    source_sha256: b3d36448dfd84dcf32f6ddc8b819917d4017fd56d7cfb780220a7b1b17b1c69f
+    rationale: The archived excerpt supports this product/theme scope.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  suno-2024-08-12-797d45:
+    theme: pricing-model
+    source_sha256: 4fcc7cc8cf34e16efe66024bc40adbbfe406b3f1b4a221965171666b7851cb7a
+    rationale: The archived excerpt supports this product/theme scope.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  superwhisper-2026-04-15-443a28:
+    theme: interface-experience
+    source_sha256: 36ecbd778592ef94e288a8d41c2f1597149b3162776969a4791fd03c33566e15
+    rationale: Tweaks the model-library filtering interface without announcing any model availability or capability change.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-11'
+  synthesia-2024-06-14-ea5e89:
+    theme: video-generation
+    source_sha256: d19da42b7abb40e4a004b99a1cec493e926eb3bc12d85daafe2bf4f877cf9b6d
+    rationale: The archived excerpt supports this product/theme scope.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  v0-2026-02-10-af093e:
+    theme: editor-experience
+    source_sha256: b8554166f27fe43913065fa4958655ea3dd6ab42fcbd98db09136b8977a7536e
+    rationale: The archived excerpt supports this product/theme scope.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  windsurf-2026-01-30-751515:
+    theme: enterprise-admin
+    source_sha256: edfcf4e5df2f86dec4242320f1d12c43ee95d3d00d1bc2a078463bcc7c4831aa
+    rationale: An administrator sets an organization-wide model default.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  wispr-flow-2026-03-31-3ae46d:
+    theme: reliability-performance
+    source_sha256: 970530b3956d0ad3a9d19ab84d4f7cf50eb68ff027d3003d500a153e80703c71
+    rationale: The archived excerpt supports this product/theme scope.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  zai-api-2025-12-22-d06c76:
+    theme: uncategorized
+    source_sha256: 29df7b05b6cc38fc01fefc430405247e6074c90be78fbffae161faaaae26f763
+    rationale: A broad model-quality summary combines coding and documents without establishing a single
+      primary capability.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  aider-2025-03-21-bc6ff7:
+    theme: model-support
+    source_sha256: 9d5f8664838ad00cfa66199aff633f0018e095fada551dac2b2424de61a67c95
+    rationale: Commands select model types; editor-model is a model role, not an editor feature.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  anythingllm-2025-12-09-01727c:
+    theme: file-data
+    source_sha256: 2e9a17d70a70b058993b1de4eb0af1cd45c63f64bbb11741f45d96ac65df5455
+    rationale: The archived excerpt supports this product/theme scope.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  chatgpt-2024-04-01-9d75a2:
+    theme: account-access
+    source_sha256: 64b413d415a6c25fe63f819a6009f6dd3e75379bc1a368db4f6b44abaaac8324
+    rationale: The archived excerpt supports this product/theme scope.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  claude-2026-06-09-9675b6:
+    theme: model-support
+    source_sha256: d466b7050f19718bc0c2d4a601a677343ad421dfd9b79e29cc724a7854b212ae
+    rationale: The archived excerpt supports this product/theme scope.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  claude-code-2026-08-04-c4013a:
+    theme: safety-privacy
+    source_sha256: ba5be0dfb5ad7716cb06e22189a7a1c2ac6e59a5aed9e3baf5e3cbc6c363016c
+    rationale: The skill invocation restriction and refusal are an execution permission boundary.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  cline-2026-10-26-3b664d:
+    theme: interface-experience
+    source_sha256: 4ebc2600dcf1468c9c68452987f9d5d195485ee6d645c6a8ca3b6d8a891e69bb
+    rationale: A progress card changes feedback UI; sandbox is the environment.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  codex-cli-2025-11-09-01dec3:
+    theme: interface-experience
+    source_sha256: aecdeeab590b9ce5f8d320ff313003bf146aba6cfa74fe0fd631af0c25e366dc
+    rationale: The archived excerpt supports this product/theme scope.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  cursor-2023-07-07-bf8ca4:
+    theme: file-data
+    source_sha256: 1389b853dcdab4f107367452e6d9af497b560593a16ce9087887297348538df6
+    rationale: Adding a document is the content operation; the quote does not establish an integration.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  deepseek-api-2025-12-01-b16593:
+    theme: model-support
+    source_sha256: 2923fb0e3af209b5fd6270990c8324796a828b17021849f6a8ee5f5ee6033cd7
+    rationale: Temporary availability of a named model endpoint is the change; its price is explicitly
+      unchanged.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  descript-2023-12-05-8215dd:
+    theme: editor-experience
+    source_sha256: ff1ebe6e86d1960dcd5f2cb9c8467564614fe5117c3e67b58652cb87601ca93e
+    rationale: Correct-all editing and insertion/transcription are editor operations, not runtime performance.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  devin-2026-10-09-2ad641:
+    theme: enterprise-admin
+    source_sha256: b8f7d307527c8f9b431006e1874fd68bae58c6e50063402baf9a007e9fe4a3d9
+    rationale: The archived excerpt supports this product/theme scope.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  dify-2024-05-27-4a0082:
+    theme: context-window
+    source_sha256: 41f573ff7ab9ff29a1c6ecde3310b3939980c39b9c4741f4adbd51cd339e6b38
+    rationale: The archived excerpt supports this product/theme scope.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  elevenlabs-2024-10-20-301530:
+    theme: voice
+    source_sha256: ffbfb40c996a423d9fef0063769038cc98118606543833036c92dda8c4410879
+    rationale: The archived excerpt supports this product/theme scope.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  gamma-2025-11-03-7b92f1:
+    theme: image-generation
+    source_sha256: 2d61fab476c644b30588e2e913cff3fcf87f8690eec6725073ac302247181d60
+    rationale: Persisting edited generated images is the capability; Agent is the route used.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  gemini-2026-05-19-76ec50:
+    theme: apps-integrations
+    source_sha256: c078286cfbcab712cf7664dc4720384d1947e6b9571d24b4520f632130bc9822
+    rationale: The archived excerpt supports this product/theme scope.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  gemini-cli-2026-04-23-9cfb80:
+    theme: developer-workflow
+    source_sha256: 870d03c89b51e3f08a994f266f23cb2add67cc9b70c28c2fac488e47fde7686d
+    rationale: A CI runner change is development infrastructure, not a desktop app capability.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  github-copilot-cli-2026-04-14-a61533:
+    theme: safety-privacy
+    source_sha256: 009994d2053f7ff090e3e9d66f599219f849be6ac60c46d04952132077663e4c
+    rationale: The archived excerpt supports this product/theme scope.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  google-antigravity-2026-10-28-135db7:
+    theme: apps-integrations
+    source_sha256: 91a810c7da8590c66c90004c1b57da4666665874fcc9fa56e0af23db7d5cf8d7
+    rationale: The archived excerpt supports this product/theme scope.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  granola-2026-01-15-04b5db:
+    theme: account-access
+    source_sha256: 74c911fc4b8487e6900592cf484908f8ab0d18637716d73789eb3a4d10ce6413
+    rationale: The official title explicitly announces Microsoft sign-in; Teams and Outlook identify its
+      audience.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  heygen-2026-10-13-4e36a8:
+    theme: uncategorized
+    source_sha256: a7dcf134a53e9f2c318cafeca067b5ec2f9b6a5647cdc0272a163abd1e43fdfc
+    rationale: A bundled API summary spans video, templates, voice and editing; no single primary capability
+      is justified.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  kimi-code-2026-10-26-7c5a6e:
+    theme: interface-experience
+    source_sha256: 8f8e167a5c2b3fe4f9e305324ee8bc95cda512dad769ed55f83fe8a4e8044987
+    rationale: Deduplicating notice sentences changes copy, not permission policy.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  krea-2026-08-28-664157:
+    theme: model-support
+    source_sha256: a0affa0a08bd9a2d891a6f26318fa1c16be0fde45ba9bcff68c0818fa98690a1
+    rationale: The archived excerpt supports this product/theme scope.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  lm-studio-2026-05-29-2a4b43:
+    theme: safety-privacy
+    source_sha256: 74658e78c9fcca6305197ca8378324bb1b325fb923c1d0dacb1c3de8961cc4ea
+    rationale: The archived excerpt supports this product/theme scope.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  lovable-2026-09-22-e83757:
+    theme: apps-integrations
+    source_sha256: 2a7bd208f4934c6695ce9b587b241e100986adfc13831e0065d145abe0125c38
+    rationale: The archived excerpt supports this product/theme scope.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  manus-2025-05-29-419010:
+    theme: presentation-creation
+    source_sha256: 07660ec3bdc496d8557b4121b8b1977ff41d17e0d1758081a6d0cf0e9689364b
+    rationale: The archived excerpt supports this product/theme scope.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  microsoft-365-copilot-2026-03-10-720406:
+    theme: file-data
+    source_sha256: 975ede06990571914c157fce89e97dc5069c57d49e7583c030c88063a78ad65f
+    rationale: The archived excerpt supports this product/theme scope.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  midjourney-2025-06-16-0b8a87:
+    theme: skip
+    source_sha256: 0fd39dbaff1b0987d54d1214a69ee68a3a1fc5160fcfc0d5462445510a9c8dfc
+    rationale: This is an instruction to rate videos, not multimodal input support.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  notion-2021-03-10-55a5e6:
+    theme: interface-experience
+    source_sha256: bef04c2f0939c69fc28c73d5fadd9f710624e99c1ce1f965124add1ee9d5e687
+    rationale: The archived excerpt supports this product/theme scope.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  ollama-2026-09-05-7e7f5e:
+    theme: model-support
+    source_sha256: 2a5f52079191c408f91cfd0ac550b94ff267a29dd82bc4d0ecd903bf71fb875f
+    rationale: The archived excerpt supports this product/theme scope.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  open-webui-2026-10-29-169cd7:
+    theme: agent-mode
+    source_sha256: 1496dd27b02e3f39007247cf88234a04aef9f437780c401610887d8909ce4f4e
+    rationale: The archived excerpt supports this product/theme scope.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  openclaw-2026-10-16-441521:
+    theme: voice
+    source_sha256: 656f0c978f8887d6de7b84d056d309269a6574da72ba84788913af8ce7510047
+    rationale: The archived excerpt supports this product/theme scope.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  opencode-2026-05-18-ef8b13:
+    theme: apps-integrations
+    source_sha256: 1a879bb2dd41f090fa38fb6f7d7fdb50f24175a8d5a368bbbb16fb486a98f3ea
+    rationale: The archived excerpt supports this product/theme scope.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  openhands-2025-07-02-b3395b:
+    theme: apps-integrations
+    source_sha256: a35aa57b96b750eb1487403082e9bf1d5d84c760a7c68b7b61d0dc5f618d87ed
+    rationale: The archived excerpt supports this product/theme scope.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  qoder-2026-09-03-f88ada:
+    theme: developer-workflow
+    source_sha256: 8093a04605d95ef92b304e0d487f66a2fde657c285bae8ddf3a05446c86d8ce6
+    rationale: The archived excerpt supports this product/theme scope.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  raycast-2026-05-20-031f4b:
+    theme: safety-privacy
+    source_sha256: 1112fb92252b673b2b1b5693e8644460ee77947b0ef4fe4e784305a4a3aa8c91
+    rationale: The archived excerpt supports this product/theme scope.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  recraft-2026-06-12-071644:
+    theme: pricing-model
+    source_sha256: 520b598b0acc77a0d2a533803064ef1ade673a6db9c0080b2267dfc6dbf2807e
+    rationale: The archived excerpt supports this product/theme scope.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  replit-2026-04-10-6b4c8f:
+    theme: skip
+    source_sha256: c6be226c70830431ed0b845ca649cbf3d07d0d8bce0eb0d48e27b1070eb244a5
+    rationale: Bare Agent heading is not a change.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  runway-2026-09-08-37986b:
+    theme: apps-integrations
+    source_sha256: c6914423bcfe6434012f35119d5d370b5359786079303f7ae2dd3e8914d4a6e7
+    rationale: Running inside Adobe panels is the announced integration; generation capabilities already
+      exist.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  suno-2026-01-20-5067b7:
+    theme: music-generation
+    source_sha256: ae1c60feb37fe4b7bf8cb67b78be37e88a7ade4b78bd4555052510c3e44510ea
+    rationale: The archived excerpt supports this product/theme scope.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  superwhisper-2024-12-12-1d18fe:
+    theme: model-support
+    source_sha256: 69deb560dec7b6b262cdc9bcf18f3f91d8e9a93478d33bc223cabd4a8b6a7308
+    rationale: The archived excerpt supports this product/theme scope.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  synthesia-2021-11-26-496b18:
+    theme: apps-integrations
+    source_sha256: c37d3e2e8e9c954ccc727411789d2dc2fbef273e8d8a8b5b2c9195f5781e4493
+    rationale: Embedding videos on websites is distribution/integration, not multimodal input.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  v0-2025-10-31-1b2226:
+    theme: pricing-model
+    source_sha256: 1a856dd15babe42ea0393bb0c61e7ac074c35f591d910ceb28ebeecc0da4ad26
+    rationale: The archived excerpt supports this product/theme scope.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  windsurf-2025-04-02-2e0d61:
+    theme: memory
+    source_sha256: e209fa3eff8796eeae19f7c2155ff3b578a8b490341bc130e0685bbae1b8a184
+    rationale: The archived excerpt supports this product/theme scope.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  wispr-flow-2026-08-21-d2595c:
+    theme: interface-experience
+    source_sha256: e1f946ac81fe82056a12eb05caa5ba7253a5984b238731c64a9452076d43af50
+    rationale: Shortcut controls and completion feedback are UI changes; Desktop is the surface.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  zai-api-2026-01-14-cef537:
+    theme: image-generation
+    source_sha256: 3cfd8781eb725fe4218bd23a93f92e53837c2c0dac23d4393c5f944f1d703cc4
+    rationale: Text rendering inside generated images is image output quality, not runtime performance.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  aider-2023-08-02-0cc9fc:
+    theme: context-window
+    source_sha256: fe9b533679ba5e7f1971b7ad264e79259dbf64b106ed9992e4ba6948367a9d3b
+    rationale: Summarization prevents exhaustion of the context window.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  anythingllm-2025-06-10-1b7322:
+    theme: context-window
+    source_sha256: b3356683a341376e8e69dff8ac736d52f496e8a9c315c28e33c368038fa7fbe1
+    rationale: The change detects context-window capacity.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  chatgpt-2026-07-23-b62f3b:
+    theme: file-data
+    source_sha256: 9bb8831aee88332bff3a964928cd1f93ea1c3ca2d8b912653a5a89364efd3a62
+    rationale: The main capability brings health records and data into the assistant.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  claude-2025-12-18-67c40a:
+    theme: apps-integrations
+    source_sha256: 046c563d582267041cbe0fd0f91bd0272e04b1e6c6f5e657f42dbfeef795368f
+    rationale: This extends skill distribution, deployment and interoperability rather than announcing
+      execution autonomy.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  claude-code-2026-09-17-a922c8:
+    theme: interface-experience
+    source_sha256: 1b113d7fac5f6f83c7ae34c7c87d12af478acc34f456b8d5b085fc6da4920709
+    rationale: The send-now key and queued-message colors change input interaction.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  cline-2025-10-08-283efa:
+    theme: apps-integrations
+    source_sha256: 6ceaadbbf87aa67b78835ae4af628278a30122c348b392d9e78f39cb637baae1
+    rationale: The MCP marketplace catalog cache supports the existing integration.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  codex-cli-2026-10-27-4a08f0:
+    theme: interface-experience
+    source_sha256: 1c86ea9b98ab3e75e589c6dffea8ad0f9ee65ad08953c34c1fec02511237a1e4
+    rationale: Repository filters and directory groups change the session picker.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  cursor-2025-04-15-493a9c:
+    theme: model-support
+    source_sha256: 8fe0ce14a5b732c9947c7e2699ef72e54fa8d36e7b5d4e51d1fa6cbce1be19e6
+    rationale: The excerpt explicitly announces additional selectable models.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  deepseek-api-2026-07-31-e75da7:
+    theme: model-support
+    source_sha256: 569b7048bb840024a2f86fe4e2b8956b0f1b9040f0c6d4b04aaca2071c2be9ef
+    rationale: A named model API becomes available; benchmarks describe that model.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  descript-2025-01-07-2c99ee:
+    theme: editor-experience
+    source_sha256: 0e69d8026331bf7b574122763f7d4b42b47ea3467da94e33b0ecf8afae9add5d
+    rationale: Audio sliders, scene navigation and property controls change the editor.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  devin-2026-09-11-220737:
+    theme: automation-scheduling
+    source_sha256: 06b4d94866cfed9aa87573fb5de5131fcc49e2b740b724da3962c864a39594df
+    rationale: Incident events trigger scheduled/automated responder workflows.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  dify-2024-09-30-1730be:
+    theme: accessibility-localization
+    source_sha256: 97d6de885c51687ee979b7eaed71d9bc69c98c1f99ed84478f829fc2c64d6095
+    rationale: English documentation expands language availability.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  elevenlabs-2025-06-23-5686e6:
+    theme: apps-integrations
+    source_sha256: fdf9599910a57ea6ec99fef808b205c953b7d739efae9baee5e4cd433b281f5d
+    rationale: The announcement migrates the agent tool interface and links a migration guide.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  gamma-2026-10-26-bd95c9:
+    theme: pricing-model
+    source_sha256: e0dc067826eef40c8c6e46569950a30bdcbc5e4d59909fe9889e08b6fcf65367
+    rationale: The change clarifies credit balances and exhaustion state, not a price change.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  gemini-2024-06-18-2579df:
+    theme: uncategorized
+    source_sha256: 82cfc2d047d6bd6553876ac37ea850cbd9726e23e6519572d1818b57cb886fb2
+    rationale: The regional rollout bundles models, files and context capacity without a single primary
+      capability.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  gemini-cli-2025-12-02-47487a:
+    theme: developer-workflow
+    source_sha256: e7254dd13d813fdd15a9454dd62515ec1873e81c08baba7c4ddf309555e80a14
+    rationale: Test coverage for an internal package does not change its privacy policy.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  github-copilot-cli-2025-10-01-b49906:
+    theme: interface-experience
+    source_sha256: 6b36f8677e50a157d24ddecc7246784151be7bf96125b7eb89305005df6e323e
+    rationale: Scrollbar and picker size are interface behavior.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  google-antigravity-2026-06-22-acc846:
+    theme: safety-privacy
+    source_sha256: e6d00fdd9ddb918238d055300f884f71fd8f87fc26b847931897a595e5982e45
+    rationale: Sensitive paths require explicit confirmation; this changes an access boundary.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  granola-2025-05-14-993bda:
+    theme: collaboration
+    source_sha256: 73bb63242a3a71cb479229334daa66ca0c10faec7ba87c12040569689694fcb0
+    rationale: Shared team conversations are the main subject.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  heygen-2026-02-11-98d6de:
+    theme: skip
+    source_sha256: 6788b26e5a2c019ee85afd5477ac6093f1bf7156303b1dec65a59b8ddde7edef
+    rationale: An isolated How it works instruction is not an independent change.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  kimi-code-2026-08-13-b4ed33:
+    theme: skip
+    source_sha256: 7bb0b48473eb9302813f1e609fe488d851db74462cbdf02d7814364885954886
+    rationale: The environment-variable instruction does not identify the capability referred to as it.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  krea-2026-06-03-ab7a97:
+    theme: model-support
+    source_sha256: 5234bdbfe01e9ccc4fb7fa514d70476cd048ac6741a5801b94982147a6a05dcf
+    rationale: The named Ideogram model becomes available.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  lm-studio-2026-01-13-9f17ef:
+    theme: reliability-performance
+    source_sha256: 2ccef68555c1d187f371a7f1b87bb8f066f687c9ac0db08b3bf66cf5b5ce561a
+    rationale: Engine selection fixes crashes and improves runtime performance.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  lovable-2026-01-16-03af7d:
+    theme: agent-mode
+    source_sha256: 35d773f1974a4c7a92accef8ea80945eb35623942916bdc2ec941dc836cbe582
+    rationale: The feature expands the agent execution toolkit across generation, cleanup and testing.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  manus-2025-05-11-91b8e3:
+    theme: pricing-model
+    source_sha256: ced8f07b90d046e33fe23f3271808ddf6e121ce5424ebdf48556edc8e596f92b
+    rationale: One free task and 300 credits define an entitlement.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  microsoft-365-copilot-2026-01-13-96909b:
+    theme: file-data
+    source_sha256: 81801b97c39bcba9c7800c0cfb98b9ae920985fb63673263e9328a841c7b4103
+    rationale: The new library organizes generated images and pages; device names are availability context.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  midjourney-2024-04-27-86010d:
+    theme: collaboration
+    source_sha256: 2065df18410a1e75af2f377fa4161f11b0438654b3855d4fef8a2e4e7b282329
+    rationale: Rooms enable people to chat and make images together.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  notion-2021-05-13-dff8db:
+    theme: apps-integrations
+    source_sha256: c56a4d7aba58c0cd41f8647918b5ac7723bfe85e51a64f8f199bcb3305e82e34
+    rationale: Typeform responses populate Notion databases through an integration.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  ollama-2026-08-14-64947b:
+    theme: model-support
+    source_sha256: 565b6acf82445d99b5231c3fab55af80423f750d2dd08d86f61c4eaca1077c87
+    rationale: A named Qwen model is added; agentic tasks are its benchmark context.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  open-webui-2025-09-09-3849b9:
+    theme: file-data
+    source_sha256: 3d535fa26cf0385792913ae3d1d0e87db20ad40767bf0124fd1d4aac8abbf625
+    rationale: Filename encoding changes external document loading.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  openclaw-2026-11-05-d8b733:
+    theme: projects-workspaces
+    source_sha256: 69ec417e0fde84e26d635b0ebd31d1eb16e388c13e501fdf933599f8b3365bab
+    rationale: Commands restore archived sessions; sharing failure reporting is related session behavior.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  opencode-2026-01-14-a55487:
+    theme: agent-mode
+    source_sha256: a99eab5ab87058f753641412cf5ef7788a808ce215b9aeb4101bcd9f617772ef
+    rationale: The restriction changes what questions an agent may ask during execution.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  openhands-2025-05-12-054f17:
+    theme: model-support
+    source_sha256: 4fcbb5ce4519d77bd254a985675ef4f273ffb1da56b823adcd4bdd600bf5aa92
+    rationale: The change enables caching compatibility for a specific model and provider.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  qoder-2026-11-05-2c9cc7:
+    theme: developer-workflow
+    source_sha256: 8e7075561ff2b2d87de5ef50a13738388605768d519a32e510eca5603f380f3a
+    rationale: SSH/WSL connection and workspace lifecycle are the main subject, with authentication as
+      one option.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  raycast-2026-04-07-cd8052:
+    theme: uncategorized
+    source_sha256: e88650158b47b38cc620db466843c6ce4cbac70b0baebe07fe3f91df400f159c
+    rationale: A calculator launcher command is outside the current theme vocabulary.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  recraft-2026-02-27-601c53:
+    theme: pricing-model
+    source_sha256: 25baf04f6c1b34084dcc6d2fc7819ef0528712f93cd06010bac838572ef62e08
+    rationale: The quoted numbers are credits charged per generation.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  replit-2026-08-21-c863f5:
+    theme: enterprise-admin
+    source_sha256: d28c7c84ff11322fdfe6c4b8f8ba93ca3673535eba367b2b32356f53109d6158
+    rationale: Organization admins control model availability across workspaces.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  runway-2026-07-21-b49513:
+    theme: model-support
+    source_sha256: 0a1af9bddcb17848975207cbf52a665b0ee1bc6fc92ed1cb4eed3723bd17f872
+    rationale: Two named model tiers become available; video is their output modality.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  suno-2026-10-29-870a1c:
+    theme: interface-experience
+    source_sha256: 1ec6dc4312d4fa5c253a8c415fb9c90c2cdf4c5e33008d0dfcead11f9b6d0f93
+    rationale: Clip controls and information move into clearer panels.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  superwhisper-2026-07-27-ee79f0:
+    theme: model-support
+    source_sha256: 2d1e6d9047ab5450603064f7a1d82b598e772c65105efb6c6bd5e7a0078092f6
+    rationale: The change announces a new selectable on-device transcription model.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  synthesia-2026-05-05-5e6d41:
+    theme: collaboration
+    source_sha256: f6edde23292b2ce3c0cbf32b35ec7531f80b93314a69aebe642151ff0a80a0ca
+    rationale: Avatar assets can be shared with teammates or a workspace.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  v0-2026-10-16-655a98:
+    theme: pricing-model
+    source_sha256: 8f08f396ad2b6b039cf3c53f6efcf877b31ba57f314c6f090bf7eddf8d3f4874
+    rationale: Paid access is preserved through a subscription migration.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  windsurf-2026-05-06-2d8d58:
+    theme: reliability-performance
+    source_sha256: c2018d59f39b6098936b1a06ab7de52e3ee769aa41a6904a89d0c17f446aedc2
+    rationale: Only improved reliability is announced; agent identifies the affected component.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  wispr-flow-2026-06-24-b18eb7:
+    theme: voice
+    source_sha256: ce57aea30fece433196de7c001e9c0f659ed141c81552350829c524fd4dcc44b
+    rationale: Microphone priority and fallback preserve dictation.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  zai-api-2026-08-18-ec41dc:
+    theme: model-support
+    source_sha256: a40925b20cee85186dd3637b4e228bf50673ab6be95d060e9ed0cac0961ba51d
+    rationale: The source reports a named model version and its claimed benchmark performance.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  gemini-cli-2026-01-21-0d7d88:
+    theme: memory
+    source_sha256: 4f3b3246c3c5aa9e31e11c586a832d1f313237bb492103f7c14740d96aa05e2e
+    rationale: An explicit /memory command is a product memory interface.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  devin-2026-10-19-310bf2:
+    theme: memory
+    source_sha256: 07630e230f233f75836dd7eb533633f727735f917bc2cea21fde751c796a1b31
+    rationale: Users can disable background memory maintenance while retaining personal memory.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  midjourney-2024-12-16-127117:
+    theme: memory
+    source_sha256: 0b8df49661c48cccbc507bfc1aef725cbfdd01b0d9193407737a1123d951c50c
+    rationale: Multiple personalization profiles and moodboards customize later generation.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  codex-cli-2026-06-09-c9ba58:
+    theme: memory
+    source_sha256: d5b273d3aca87db5c8964b1db9fd760435265409278c426430a32992d7be1baa
+    rationale: The change controls what is stored as memories.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  gemini-cli-2025-10-22-a38ffd:
+    theme: reliability-performance
+    source_sha256: be824a298c20d23250977dc2e6bee4eff028822b8a3824dcecd3048259572c4e
+    rationale: Telemetry monitors process memory, not remembered user facts.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  open-webui-2026-10-14-eda298:
+    theme: memory
+    source_sha256: bc59c3bee7a4d26fb05f59ed4edc69b1c8d2b2c989cae39cfe6d57e801fe231b
+    rationale: Automations gain access to memory tools according to user settings.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  claude-code-2026-02-05-b2014f:
+    theme: memory
+    source_sha256: d7bc168253d5d22bf9f812608a24ebdb44224ad692c3dc07172b442c2506a7c7
+    rationale: The product explicitly records and recalls memories.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  open-webui-2026-03-08-ba0d6d:
+    theme: reliability-performance
+    source_sha256: 05864386a18117bdc8e6a7809e9b6ef626e245c68a89e60239b2971b61b3f6c1
+    rationale: CPU, memory, garbage collection and threads are runtime metrics.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  heygen-2026-08-07-8c3018:
+    theme: video-generation
+    source_sha256: d585df4b3495739e53ea8f1dbd04b387286cf785fe6ace084fa0439be2409405
+    rationale: Custom instructions are one-time inputs to generating a video script, not persistent personalization.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  midjourney-2026-08-27-4a280e:
+    theme: memory
+    source_sha256: fb01eea69b23f23aa777a4b3be400fb44e81424f02cb813ae0c650980e0925f3
+    rationale: Personalization profiles and references apply to generated output.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  notion-2026-10-19-f379ab:
+    theme: pricing-model
+    source_sha256: f718decb3745ce674a613ab2014ab0d9f64d10f059404e96c7bf87fbc41aec5c
+    rationale: The excerpt introduces a unified AI credit system alongside plan/key connection options.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  github-copilot-cli-2026-05-11-4e1102:
+    theme: apps-integrations
+    source_sha256: 11b0aa6702ca1c63bf55b954dcac2b7dd984d16e5448da8fc9d3761c62212aff
+    rationale: A hook event firing is integration behavior, not new autonomy.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  devin-2026-04-15-7fd3f7:
+    theme: apps-integrations
+    source_sha256: e825432f5d0047281cb5b20c92eca224704173606add44c86a90c39b303ae2aa
+    rationale: An Agent Client Protocol method exposes session summaries programmatically.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  devin-2026-09-21-4798bb:
+    theme: developer-workflow
+    source_sha256: f325a6ca0e1e75e0fd2648d0782ae23d39dc34166c0dcf40484081fbd1c1f6cc
+    rationale: The worklog reports shell-command duration.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  google-antigravity-2026-04-07-c57070:
+    theme: safety-privacy
+    source_sha256: be7b8513c5a2faf80b7945202d89ff62479335a81761624466b25491de2ccbc4
+    rationale: A unified permission system controls agent actions.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  anythingllm-2025-03-04-22ef24:
+    theme: interface-experience
+    source_sha256: f5fe9363bbe9b4c2c5fde472db64a4f0f7ea426a6bf62a200f6c0d559bbd4d2b
+    rationale: The change is a thinking/agent animation and UI.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  v0-2026-06-19-0ef27f:
+    theme: interface-experience
+    source_sha256: 4117ff5ede60ad67020c99ce823e3013d0f51b3b3df59f02eea5568e27c1a30a
+    rationale: Preview annotations collect numbered comments for agent feedback.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  elevenlabs-2025-06-08-5c0653:
+    theme: uncategorized
+    source_sha256: 89aa6666ac2d4eda2a01aa1734becb91dd59415fb27e57763e4143de74c75e97
+    rationale: A generic platform heading bundles unrelated calling and knowledge-base endpoint changes.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  replit-2026-04-10-d03e91:
+    theme: agent-mode
+    source_sha256: dbfe9f4982b59c021794646b614a245b909115919e43156587233460d2d8cbe6
+    rationale: An agent accepts a screenshot and builds an app or deck in one pass.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  opencode-2026-02-04-5eb485:
+    theme: skip
+    source_sha256: ef8541d8b627a0b45dd29fbc2f0d405390d849bdaa64f86ec4ea365c818f7268
+    rationale: Documenting existing built-in agents is not a capability announcement.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  krea-2026-10-17-306f57:
+    theme: pricing-model
+    source_sha256: 46ca0962a641f6298163b9d89997ccd30a370ee0838a291e1ae283ca86eea1d2
+    rationale: Documentation of API pricing is corrected; no price change is asserted.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  aider-2023-06-25-5b5365:
+    theme: pricing-model
+    source_sha256: ae6356cb9cc1e52265273aa834bc739021267745dddd6d8da247e08dc8531fb0
+    rationale: The client displays cost estimates using advertised prices.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  recraft-2026-02-28-a74bc3:
+    theme: pricing-model
+    source_sha256: 54b16f730f13e7b5f0b37adf5eb0e225ee8c2701acc0c95c34bbf7027198c727
+    rationale: The quoted figures specify credits per generated image.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  qoder-2026-09-12-e1794a:
+    theme: interface-experience
+    source_sha256: 07d1219f24fc77a0ab478d18a39e3be04c489e9a2afc4064a387417d689767e3
+    rationale: Profile statistics and achievement stickers are display features; Credits alone does not
+      establish a billing change.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  github-copilot-cli-2026-06-05-24292f:
+    theme: pricing-model
+    source_sha256: 3a9840559a15287cadb0492275cbe433ae3b84996f4a64dbc11aecafbeb1f5e3
+    rationale: The help topic explains billed credits; this is documentation, not a new plan.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  chatgpt-2025-10-28-0fda81:
+    theme: pricing-model
+    source_sha256: 74d506d9f35719c6d827a1f48187ebb1f538c7d3bbb83d6a4cbf2c7144462da4
+    rationale: A paid plan is launched in an additional country.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  raycast-2026-09-11-4c6d50:
+    theme: pricing-model
+    source_sha256: 77e3a6bfeff0437c583b2e7db5cc14dd9303343c9e7da2fe6704d8dd5f97810c
+    rationale: Plans change to usage-based charging and add Max; existing prices remain unchanged.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  aider-2024-08-20-39887c:
+    theme: pricing-model
+    source_sha256: 48957e4dffc3add312b670ff2efde88fe939802c42d002b5b1b14a3c04ddbb1f
+    rationale: The client adjusts cost estimates; this does not establish a provider price change.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  cline-2025-07-15-efa6a4:
+    theme: pricing-model
+    source_sha256: 3552806893535d07abc72606b8a4cc4f71345982f9cb3bdf933e55881cb5ac5e
+    rationale: The mixed item explicitly includes a pricing correction for the named model.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  notion-2021-04-21-d0ae9e:
+    theme: pricing-model
+    source_sha256: 907c65a838f33d667721385dcd0f46451cc12b09a35b3ceabac223a8589d08e7
+    rationale: Apple Pay and Google Pay become subscription payment methods.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  krea-2026-10-20-c70b51:
+    theme: model-support
+    source_sha256: bd1d26d6b7dc4a36ae70c8c4adb98b3a66651bedca8c95d0e426e1e45f65a882
+    rationale: A named model becomes selectable.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  claude-code-2026-09-09-dfdb1b:
+    theme: model-support
+    source_sha256: ecec48e2c1c7dd0b5d51325ab257db9b8c2fa8d41e5777c3e1df555261d7d407
+    rationale: A setting caps model inference effort across providers.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  lovable-2026-08-06-ef21b8:
+    theme: interface-experience
+    source_sha256: 103915dd81e40fbed4e76a41b7b3a917a867aadba0e3c186cde361a076ae7a1c
+    rationale: A progress/thinking summary changes the app display without changing model availability.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  google-antigravity-2026-03-25-6ab61a:
+    theme: projects-workspaces
+    source_sha256: 879bbe954aa5a026599c94ca456c64ce4ae967641a332ff72b0399cd1aaf816b
+    rationale: Repository instruction files are loaded; GEMINI.md is not a model announcement.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  claude-code-2026-08-07-ee8e08:
+    theme: developer-workflow
+    source_sha256: 1cd6d6d7463c72025b8c48f2cc65150355cced41cf634567aed7064aadb23081
+    rationale: The Bash tool description clarifies output delivery; model is the recipient.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  ollama-2025-07-02-1783f9:
+    theme: model-support
+    source_sha256: ed34ae9ffc0a78d860c7825e55e7b2d8b08e4961a9aa42d800d73442dfffd71b
+    rationale: Local model storage locations can be configured.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  gemini-cli-2026-11-04-c759df:
+    theme: model-support
+    source_sha256: c8921521dad048d4536bedb6bc8e5198a726307960bc3e83dafa10a39ec6e0cf
+    rationale: Commands and flags expose model discovery.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  lm-studio-2026-03-18-cfcffe:
+    theme: model-support
+    source_sha256: a1663f2ec040dee8caeaeddee02e63f1986850550848011848d147b7f4e71124
+    rationale: Response fields change compatibility with model-serving clients.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  github-copilot-cli-2025-10-24-6c9ede:
+    theme: model-support
+    source_sha256: 255bc9ffb308fd24b1c6711f5c0788963287e83506c7a38b9df1b355c5b5a7cb
+    rationale: Prompting for a named model changes its behavior.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  ollama-2026-10-23-3c9354:
+    theme: model-support
+    source_sha256: 722520ae52927695b6d738a769ad59cfb92facbfa60517c6af15409df842d053
+    rationale: Speculative decoding is a model execution capability.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  descript-2024-06-04-47c66f:
+    theme: file-data
+    source_sha256: 238e1fe660b906e03bbb98b04f76008c4ee508678d25ac6b96c099306002ad69
+    rationale: A library of stock sound effects is asset access, not music generation.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  superwhisper-2026-10-28-6ae7f4:
+    theme: apps-integrations
+    source_sha256: 6bde15efc7a73f54f092d81f01fb70f1fa25d98ec169ba5d9f9ad3561144813f
+    rationale: Background Music is another application with which Muffle interoperates.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  suno-2024-03-05-0aa532:
+    theme: interface-experience
+    source_sha256: 8bc17af129abeee030eed2246e7b81cf540227d35c512e345f9b4892d64aed53
+    rationale: Multi-select, playlist and trash operations manage existing songs.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  suno-2026-07-09-683358:
+    theme: editor-experience
+    source_sha256: a88ba6ff7fbc9869e67ee40d10475f02d983185bc0b39fcae8aeb8559f60663a
+    rationale: Autosave preserves authored lyrics; it does not generate music.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  descript-2022-11-15-53239e:
+    theme: file-data
+    source_sha256: c83cf78ffb6cbe8baad0d1b4bed3501d07b4a7e365223db8407565a3fa41d2d2
+    rationale: Stock videos, images and audio are a media library.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  openclaw-2026-06-30-f0a06f:
+    theme: reliability-performance
+    source_sha256: ce9f2d602375534af3874073540447f94712a63015ef38ad64e2e008dd763e43
+    rationale: Background result routing is repaired across several output modalities.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  openclaw-2026-09-23-ae886a:
+    theme: reliability-performance
+    source_sha256: e6676f3b053046fb10e3126ffc95205a6cd850ff4ded23bc3d1f694afd8e9c1c
+    rationale: Independent completion avoids a wait cycle; music is one output type.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  superwhisper-2025-08-20-4330c9:
+    theme: voice
+    source_sha256: 9a522dd54abf76d695711440ae4ff293659e196ad80a8343889d506bb01e88ff
+    rationale: Playback is paused during recording, unrelated to creating songs.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  runway-2026-06-29-cb03db:
+    theme: music-generation
+    source_sha256: 489979ad87698d4ab7af280170c7c1462b66c1c409bb5f32beea479c24ce5433
+    rationale: The excerpt explicitly generates music and audio from text.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  heygen-2026-07-23-bae252:
+    theme: video-generation
+    source_sha256: 33abbb08bb8578d90086b15b3f02d2b3939172cd13ad50af46c37fdb719c12af
+    rationale: One prompt produces a complete video; music is a constituent asset.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  aider-2023-06-07-5011c5:
+    theme: model-support
+    source_sha256: 4ffe480bd5425b702929e526c08a88438cd4544bd874837eb6cf7e5ec7d350e3
+    rationale: Named AI models become supported.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  aider-2024-11-13-2eba8a:
+    theme: search-browsing
+    source_sha256: da34a5af11d6456014c8e90704dcbbeb840c791fd4e2faf6a76b09557a318467
+    rationale: The web command adds a page to the chat; LLM is only the response recipient.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  anythingllm-2025-01-29-0cd35d:
+    theme: developer-workflow
+    source_sha256: 514e5617a7b75d882a2f2ce584d044f5ace663af8ea5a7a25578cdf71a1d6004
+    rationale: The terse plugin breakout is an internal rendering-code refactor, not a new integration.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  anythingllm-2025-10-09-6df6a5:
+    theme: skip
+    source_sha256: 489374d01fbc8c932716076391a8c72c3013f862a984cd2ef7755065ee386538
+    rationale: A standalone embedded video element is not a change event.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  chatgpt-2025-03-27-800de1:
+    theme: model-support
+    source_sha256: 234f17455fb24d1df08e23a83fb7fce1659f40d624c30512548a4c4fdd94d672
+    rationale: A named ChatGPT model snapshot gains behavior improvements.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  chatgpt-2026-03-17-acdeda:
+    theme: model-support
+    source_sha256: 88e13c1abfb42e885a6322d5845d22c64029faf2f06c20b73718f10fc1f031d5
+    rationale: Thinking describes reasoning behavior of the model.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  claude-2025-09-29-0bd39b:
+    theme: file-data
+    source_sha256: a4e44b589570837a58f98db5a63c7ed0465c51049cbfa905fd0b864cd050318d
+    rationale: File creation and editing are the capability; plans and platforms specify eligibility.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  claude-2026-07-07-ef39fb:
+    theme: agent-mode
+    source_sha256: d4fae72eb5829c568ec784cac0d03a91dc3fbb04d36b15318629f893fb49423e
+    rationale: Remote Cowork sessions continue independently of the device; scheduling is one part of
+      execution.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  claude-code-2026-04-04-a16052:
+    theme: account-access
+    source_sha256: f176002b873830f8f9948c754599574bfa68ea100b852433716ff8f3036a2df0
+    rationale: The setup wizard configures provider authentication and credentials.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  claude-code-2026-09-23-b4f28b:
+    theme: reliability-performance
+    source_sha256: 5fcc3836c962c031e6ce93dcedcfccbc61a8f7080ee309d7053905b7a0a3aa28
+    rationale: The change improves deep-research reliability; research is the affected workflow.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  cline-2024-08-11-6921d8:
+    theme: memory
+    source_sha256: 8b650e1a1d7c3617ae4648f245ba60c5b6f9a06c574cbf1b89c1f097e1335106
+    rationale: Saved system-prompt custom instructions personalize the assistant.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  cline-2025-11-07-2f67c4:
+    theme: uncategorized
+    source_sha256: 98e4590493ebe2b38a060f2006cb821305f1c620f55bb74b1a61e9b3c3092604
+    rationale: Share provider information does not specify a user-facing collaboration capability.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  codex-cli-2026-01-16-07217c:
+    theme: apps-integrations
+    source_sha256: 4bda0b6980c0108780a7584b37478e155b5674e0f2fa45d20588d1b197c8ac47
+    rationale: An MCP protocol response payload is an integration compatibility change.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  codex-cli-2026-05-20-78b5f5:
+    theme: uncategorized
+    source_sha256: eef63bdc5503b273be60279e7ccc464b4dfdf40ee293de3dfbfbb4efcc0d6038
+    rationale: The implementation note does not establish which model or multiagent capability changed.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  cursor-2025-07-03-4a34b1:
+    theme: interface-experience
+    source_sha256: a2f021334504aec600e0c093cd25997394b8d87ef2a9ae9e00f242043b48c7fb
+    rationale: Queueing and reordering follow-up messages changes task input controls.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  cursor-2026-01-22-4b8c32:
+    theme: interface-experience
+    source_sha256: 3bd1733aabe4293d156c22374af1a10e36e0c0c38681c1afce98c8da08e01b86
+    rationale: Accept/reject notification buttons change interaction, not supported operating systems.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  deepseek-api-2024-09-05-4a7ffc:
+    theme: model-support
+    source_sha256: f629f5a34693070993a9650d25fc0983d641d46c48386f47bd3a764f1d3ab672
+    rationale: A new model merges and replaces earlier model families.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  deepseek-api-2026-09-10-efa903:
+    theme: model-support
+    source_sha256: 4aa228605ebed1d0d83f4bda6acd73a38930ff773ec73808db1e60bf0a69b717
+    rationale: A named model version is released; modalities and benchmarks describe its capabilities.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  descript-2023-01-23-6e8d43:
+    theme: interface-experience
+    source_sha256: 3551c81b619385023f15bb1e8290a66c2ffb0602bfa5fece6ebe1b61ad1b3b54
+    rationale: Recording controls move to Settings; this changes how an existing recording option is accessed.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  descript-2025-08-14-a54d70:
+    theme: video-generation
+    source_sha256: eede3798ae8b199d9a4f15113d19c570b8e7453ae7dc5607b7aa968daf5ca940
+    rationale: Users create and customize AI avatars from images for the product's avatar workflow.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  devin-2026-04-17-cfd06c:
+    theme: interface-experience
+    source_sha256: bee9175e9c80a754988243d8fdb89ccfd9c155fe02b14eed66bd15abe7fd2466
+    rationale: The bundled fixes all concern visible state, controls, layout and copy.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  devin-2026-08-28-33003c:
+    theme: enterprise-admin
+    source_sha256: da5d5af26a2c1e85d4b4dc6e9b5e1e591f9a9637e3e1c55e85cf6c440461472a
+    rationale: Organization admins configure granular automation-management roles.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  dify-2024-10-23-a9bd9e:
+    theme: safety-privacy
+    source_sha256: 76788a20fb93f038a80aa8279871c3ec97c81ce45101dd0e5d65ebdb3ee9d275
+    rationale: An explicit security issue is fixed by dependency updates.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  dify-2024-12-03-2b68bd:
+    theme: apps-integrations
+    source_sha256: d652ad458af1a77223a36b1fc4a6e2fb4778791f6d78982e4d4fb4d82c042089
+    rationale: GitHub URLs become directly usable as integration inputs.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  elevenlabs-2025-12-15-9526fd:
+    theme: uncategorized
+    source_sha256: 96bd2bc1c61d946354de79d77fc59c2361e939af7e5991ae4046e653d23064a0
+    rationale: A generic Agent Platform heading combines configuration, widgets, calling and token metadata.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  elevenlabs-2026-08-31-bde500:
+    theme: apps-integrations
+    source_sha256: e898d0c9b5fc515b11740cdc6afd2aaa7435613fb33fdc6e3b29e32f7ca622a9
+    rationale: An Android SDK callback and automatic error-response lifecycle are repaired.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  gamma-2025-04-22-b3459e:
+    theme: skip
+    source_sha256: c6b45cae15ac05a7ddb5cdd9478bce41481669e0ac7a21013f2af1c11d69ec79
+    rationale: This is an isolated right-click usage instruction, not a standalone announcement.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  gamma-2026-05-29-f53fdf:
+    theme: apps-integrations
+    source_sha256: 37d0d691cd97b93b0079037552550a56f6f39abf333f0d1da86991e61eeede1c
+    rationale: Existing Claude and ChatGPT connectors gain instruction reliability and plan checks.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  gemini-2024-08-28-d16cf0:
+    theme: memory
+    source_sha256: d1caacd09687044bc6bb4de781510fd98220297bdfeaad039e53d2729f6fc66a
+    rationale: Gems store reusable instructions, workflows and preferred styles.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  gemini-2025-08-06-fb7659:
+    theme: learning-tools
+    source_sha256: e503e577253aa9515933f4fd954b26ea6e36d407f6a83859bb3ba0ad458706ee
+    rationale: Explanatory visuals improve the learning experience.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  gemini-cli-2025-09-04-93a7c5:
+    theme: accessibility-localization
+    source_sha256: b61c51ff3fb03abeaf1f55699ec08d3c6635eb4e473d7553f76a913d52f233dd
+    rationale: Screen reader mode and its flag improve accessibility.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  gemini-cli-2026-05-27-bee581:
+    theme: developer-workflow
+    source_sha256: adf4d646c82b0961dc0ecd0316f2292d3643668dd8d4e4758545f8e4e6a75b9d
+    rationale: An internal model configuration refactor does not establish a change to model support.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  github-copilot-cli-2026-03-05-295cec:
+    theme: developer-workflow
+    source_sha256: ffade2fa6a2f8bb4fbed97bc16619748916541641065868c5afb99d386f35fa8
+    rationale: Session metrics persisted to a log are developer observability, not context capacity.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  github-copilot-cli-2026-09-22-39fcd9:
+    theme: interface-experience
+    source_sha256: 171c3f12640355817465978ab47e457520f66c2f10962e0abdf514a128adc1e7
+    rationale: Dismiss keys, confirmation and footer descriptions change the session UI.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  google-antigravity-2026-07-13-a12e75:
+    theme: interface-experience
+    source_sha256: 891947e9d385c555ef4ae572fb8eb0b8813e5e6642b670105bcf23ddb3d35f39
+    rationale: Queued-message controls dominate the bundled change; attachments and fixes are secondary.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  google-antigravity-2026-10-22-0422e9:
+    theme: interface-experience
+    source_sha256: 051c0d46e625fdab884de70211f47a39832f9332713aca8ec37825041b564a15
+    rationale: Pin and Archive commands are added to a conversation menu.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  granola-2025-07-28-6e39cd:
+    theme: apps-integrations
+    source_sha256: a1f50e87117ac324ad1b5bf098c8a73f73531a077cc700f4ed11625f992ebaa2
+    rationale: Zapier connects notes to other apps; automation is the integration use case.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  granola-2026-04-21-85a040:
+    theme: agent-mode
+    source_sha256: e391ef713b6faaaece991d4bf123364a056b6f176a9091e4f2345abcfb3212c1
+    rationale: The source explicitly announces an agentic rebuild of the notes assistant.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  heygen-2026-06-02-54f0b3:
+    theme: skip
+    source_sha256: 9c66225f6977b81699376fec10d6a52a60d6e2a4fd2f2f7def2b9ca03bfa00c6
+    rationale: Workspace controls is a bare heading without a described change.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  heygen-2026-08-20-0f97ef:
+    theme: video-generation
+    source_sha256: 1f2f7a36be3f646a33443827c90ffe6c4caacfd44d874b468eb19e2800afa104
+    rationale: The product allows editing an existing avatar's appearance.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  kimi-code-2026-06-18-023248:
+    theme: interface-experience
+    source_sha256: 270b41e9bdc04bef2146c814c8906dd3c77c464ad63ca37ab542af5ea3437f8e
+    rationale: The OAuth dialog layout is redesigned; authentication access itself is unchanged.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  kimi-code-2026-08-27-79c7d9:
+    theme: interface-experience
+    source_sha256: 984e6cdd656fe9b22cc21a8779caaecf2b0d35cb134fca6eb3e4d7ab2db9f313
+    rationale: Mobile UI styling is an interface change, not a new platform.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  krea-2026-06-04-531b29:
+    theme: model-support
+    source_sha256: e0847b55d0261a4418f8dff9e3028b748cffaf9194aae05043626ef8ba08a307
+    rationale: A named image model variant is introduced; speed is one attribute.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  krea-2026-10-24-58a559:
+    theme: reliability-performance
+    source_sha256: 46bf3efdc5d0071013a6902356e0ec17095386460a2a7ad40ed95d16a997ad15
+    rationale: Video jobs resume after reload and selection survives sign-in; these are reliability improvements.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  lm-studio-2025-04-24-135323:
+    theme: interface-experience
+    source_sha256: a30454b18bb51f325c7ea952a0ad3e5827645b6f9368b49452bdf0c127074616
+    rationale: Sidebar width is a visual interface change.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  lm-studio-2026-01-28-b2cdc8:
+    theme: interface-experience
+    source_sha256: 02825cb8fd41fca91890d56d798bee1107e230a92aab86f1456b082a7eeaef2f
+    rationale: A three-mode selector is simplified; no developer tool capability is described.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  lovable-2026-06-23-5dbfeb:
+    theme: enterprise-admin
+    source_sha256: 23f860ef0ac734550532394e8a8cadb27cf28191f119207d65394823099950f5
+    rationale: Workspace admins provision organization SSO and SCIM through Okta.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  lovable-2026-08-17-af59fe:
+    theme: interface-experience
+    source_sha256: 081a63c9ca6071ea4707fb12f5ba489376bd753cedf6eca6def1f498917a8ced
+    rationale: Copy project link is an interface action; mobile and desktop are surfaces.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  manus-2025-06-09-b56c6e:
+    theme: video-generation
+    source_sha256: b69c8692c643dffbd7d93cbd25ae682a154915f10e2a1251d9a9d0e0476d782c
+    rationale: The primary capability is generated cinematic video, including synchronized speech.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  manus-2025-12-29-dfc79e:
+    theme: uncategorized
+    source_sha256: 46daae5960bf2fc9ea8649312fb74402eef3b8f27767fbbcebcc9221aa539f59
+    rationale: A company acquisition does not announce an agent execution capability.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  microsoft-365-copilot-2026-02-24-c0a794:
+    theme: apps-integrations
+    source_sha256: ec785716d51ea400dd5417e61aae4887e0c5a9cce6adda0e738791ee2eede102
+    rationale: The feature explicitly connects Jira Data Center.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  microsoft-365-copilot-2026-08-25-c8833b:
+    theme: apps-integrations
+    source_sha256: a493bf7f8ba95b448ef96f809282c6a063c862284eaa9c594328f72450f55867
+    rationale: Outlook email access is an integration within Copilot.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  midjourney-2025-06-17-b054ba:
+    theme: skip
+    source_sha256: feebf1700859b34b350054b33bf389aff649f0477e322ed51a439b8400ca61e1
+    rationale: An instruction to select a previously available model is not a change announcement.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  midjourney-2026-07-23-1c6725:
+    theme: uncategorized
+    source_sha256: 72ad25a8f107bc9080ae047408b8fd4157db802b3e6a99a4c39d8291139bb8e4
+    rationale: The acquisition narrative does not establish a collaboration product feature.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  notion-2022-02-15-67da30:
+    theme: interface-experience
+    source_sha256: a1916e129ad3c3b54ecd1ca5c507c0887e8ecc7836d38a2aa4a8d5050d1905ef
+    rationale: Batch copying page/block links changes an interface action.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  notion-2026-07-01-3fdd2f:
+    theme: model-support
+    source_sha256: 9376ec98276a45ba48d3fc3fb20b56998c95f6cd7a64fe72f6af7759b2770674
+    rationale: Users can choose newly available named models.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  ollama-2023-11-30-6911ab:
+    theme: skip
+    source_sha256: e6d704faa9aed69399f73bfbbab6ae8ae1dba40cfd7b02ec7b27726e04cf8c14
+    rationale: A parameter-setting instruction is not an independent release event.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  ollama-2026-06-25-21c644:
+    theme: skip
+    source_sha256: fc7c56a97734802eecfb199c8f531cca76dca972492fdff992560f0f150e4b01
+    rationale: A docs-only contribution describes an existing think-level parameter.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  open-webui-2024-12-25-da625a:
+    theme: multimodal
+    source_sha256: 14547e90452f17eecfa0f2340c483263d03d85b7e242a14aa80fccdf619b5e11
+    rationale: Screen capture enables visual input from the message composer.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  open-webui-2025-05-10-cc8db0:
+    theme: apps-integrations
+    source_sha256: 4367ea13bc22ff19cfdf1ee1de5fb7505274f6e15818827f1ff5cd9020354f31
+    rationale: External reranker integration functionality is restored.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  openclaw-2026-09-19-89025e:
+    theme: multimodal
+    source_sha256: 7678269d0e83a66330c27baf4e551a2422be374231a1c9408357db55f8f49f91
+    rationale: Images can now be included in side questions; providers identify supported routes.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  openclaw-2026-10-16-c08e5c:
+    theme: reliability-performance
+    source_sha256: 26387379f29854b111bd112ac8eee632d7ce2af0c8a2ee194b1ac0f493c936a5
+    rationale: False maintenance and upgrade warnings are corrected.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  opencode-2026-04-15-ddca31:
+    theme: reliability-performance
+    source_sha256: 3b0d66ec13a44e553ae07c09ca185d0a85507c2dd50afacabe7dced5a7a30b3e
+    rationale: OTEL header parsing is a runtime reliability fix.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  opencode-2026-10-15-958448:
+    theme: collaboration
+    source_sha256: 9f022356ebd769a0d5f2e0a412e1e419a80c1a5bcd56139b87b9d805c1094205
+    rationale: Session-sharing links, commands and imports are discontinued.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  openhands-2025-09-09-0ece91:
+    theme: agent-mode
+    source_sha256: 501ecb022bddf3852918eed14c060c70317fae01f50546e6163b71515886baca
+    rationale: Microagent management is an agent feature.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  openhands-2026-08-05-c0fa43:
+    theme: developer-workflow
+    source_sha256: 1c1f400d9018839d8138bf08b52a343142e315a37f6e8d3f4b646878c38657b6
+    rationale: An editor dependency version bump does not by itself describe editor functionality.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  qoder-2026-08-27-088d53:
+    theme: skip
+    source_sha256: 88adca4ccad22fc9301d541326d729df5f4eccf168bfd4b27cbe0f498331b6b2
+    rationale: The promotional sentence does not identify a concrete product change.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  qoder-2026-11-06-06d0fc:
+    theme: pricing-model
+    source_sha256: c08d4287607c53b41164ae1687c22fad5f41234d6a212a28d65473298ead230f
+    rationale: The continuation dialog explicitly authorizes billed credit usage.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  raycast-2022-11-23-a2524d:
+    theme: interface-experience
+    source_sha256: 82ff83e443bdbee82b09271ff97ff28a16a25f6f2917f6e0909f6f344db08d55
+    rationale: Export password controls become editable and visible in preferences.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  raycast-2026-08-25-ea772d:
+    theme: pricing-model
+    source_sha256: bcd294230a122d9a9db4546842b143825a99590c46bb8fe4023081f92d419225
+    rationale: Previously free beta features become paid Pro entitlements.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  recraft-2025-04-15-caf42f:
+    theme: pricing-model
+    source_sha256: a89779c3a617400781da6068b63f2381699c609913f92c91fd197527a5692bdf
+    rationale: Monthly credits and service rights define subscription benefits.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  recraft-2026-11-05-88c261:
+    theme: image-generation
+    source_sha256: 3eb93206356dcc2726694294bbefd047046fd21b707b91165f4e3874c077b36d
+    rationale: Image generation and transformation are the main workflow; plan/model settings are secondary.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  replit-2025-05-16-1c507c:
+    theme: collaboration
+    source_sha256: 258025d306ad615c79cac24482b32bf23ae1c4863d8774654d9c29d9d1bb7448
+    rationale: Viewer seats provide read-only collaboration rights.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  replit-2026-05-29-2ef8a2:
+    theme: skip
+    source_sha256: e6689ef989c77173308320fe759e88b38184d2af6cbab2d8bddca56ac8ff2f1e
+    rationale: Teams and Enterprise is a bare audience heading.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  runway-2024-09-27-61e158:
+    theme: video-generation
+    source_sha256: ecfcdfb22a11e6adb69544f9f70d4deb5af214912e91591b156e021c3eeeaa70
+    rationale: Trimming, reversing and speed adjustment edit generated video.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  runway-2026-08-03-daa095:
+    theme: model-support
+    source_sha256: b5f0330bc8133585de3b0ac89a006e0e7d42c0b285886f4ef73428460e1ea2ff
+    rationale: Routing history explains model selection and exposes the record in UI and API.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  suno-2024-04-12-b94ffb:
+    theme: skip
+    source_sha256: 81e1b13886b5244b67ab0c44bb03936a8e88e80541e5f77e617173c023415812
+    rationale: Click Save is an isolated usage instruction.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  suno-2025-06-03-ff0fea:
+    theme: music-generation
+    source_sha256: 16c0bc8d6e05b299cd8bd082a6a91ac7cafcc361930605ef1ade1c46b8a48d9e
+    rationale: The song editor can rewrite and remake music sections.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  superwhisper-2024-06-06-668b81:
+    theme: uncategorized
+    source_sha256: a56440d37f003cc574a114b4a38a4b326e18ae5b1c0eaac7da34d42a306f690b
+    rationale: Super mode is an unexplained feature name with no capability evidence in this excerpt.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  superwhisper-2026-07-06-8224d8:
+    theme: interface-experience
+    source_sha256: 622667fc5327a2dc0dba9b02113dc2e220b0a1085730a36a938d692b4eb77a3e
+    rationale: Escape/Enter shortcut focus handling is UI behavior.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  synthesia-2021-02-26-3d22cd:
+    theme: video-generation
+    source_sha256: 7bda3e54a58b6b2cc309bb7d6c45768b9bb1be803d7127011db6683594e82141
+    rationale: Overlays, clips and slide capacity extend video creation.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  synthesia-2025-09-15-ee833f:
+    theme: video-generation
+    source_sha256: 55d30b5f2eb71041bb7f92b19c78b3c1cc5e446c5edad2737f351e78e4136952
+    rationale: Express-2 avatars become available; unchanged price is a rollout qualification.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  v0-2025-12-09-d104f1:
+    theme: safety-privacy
+    source_sha256: dfc0160bddf0af6799f98ca53ae7e1aebc61633263d65da46daae0efe26353ea
+    rationale: Vulnerable projects are patched and future vulnerability fixes are recommended.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  v0-2026-03-11-c96efa:
+    theme: apps-integrations
+    source_sha256: 5f08165ee40bab533ced00f69735e2b64593092615d76f853ffa000ca2ff8f48
+    rationale: Marketplace integration installation is expanded to the iOS client.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  windsurf-2025-10-16-b1e28b:
+    theme: context-window
+    source_sha256: 2bdc4a6f7f07ad37f8eb866048771765b668de48afe5dc632c658500f7506c16
+    rationale: The subagent retrieves code context; throughput is an implementation performance claim.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  windsurf-2026-04-06-4d4c74:
+    theme: pricing-model
+    source_sha256: 1b9bde0bac91102ea936f689b9344ebac140e2cf62098aacb1fb6106d4f5bf59
+    rationale: The UI exposes billed token rates and cost-related usage counters.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  wispr-flow-2026-03-31-c78128:
+    theme: voice
+    source_sha256: 51791410be847d67cb333f3a047ceef668ad00d394fb71e9c39c5cfe8b2c67a2
+    rationale: Dictionary priorities and duplicate handling improve transcription.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  wispr-flow-2026-06-17-e1d46c:
+    theme: interface-experience
+    source_sha256: d9054934f5a218eb30038f117a3b63cc1325bf4ccd2e44cbe58d368a0ce5e1c7
+    rationale: A timer and live activity indicate dictation state; capture behavior is unchanged.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  zai-api-2026-02-12-9ed0d7:
+    theme: model-support
+    source_sha256: 9d476ee57ff1c4bf30a68c4d812f3a298feb5f583387db4300a4a947315102d7
+    rationale: The excerpt describes the capabilities of a named model version.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  zai-api-2026-06-16-e1a347:
+    theme: model-support
+    source_sha256: 8d6bd5649ec41bdb6bbb0a4e907c1e596aefd79d87e7ea520ef6859c4b949877
+    rationale: The model release reports claimed coding benchmark performance, not service latency.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  chatgpt-2022-12-15-6d306d:
+    theme: pricing-model
+    source_sha256: 86984fe387ad4c77c24078861b5eef0d75eec9cd1f0907817285c6d67a092d6f
+    rationale: 'Capability evidence also supports this primary theme: Experiment with a daily message
+      cap and feedback-based access extension.'
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  chatgpt-2023-02-13-d327ff:
+    theme: pricing-model
+    source_sha256: b5bdf35caf2d661a264c7cacdd89fccb8ef2995760d99516ee7d39a972bbb699
+    rationale: 'Capability evidence also supports this primary theme: Expand international purchasing
+      of ChatGPT Plus.'
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  chatgpt-2025-08-18-e5f740:
+    theme: pricing-model
+    source_sha256: 13c9cbb029fc6d83396ce90570890e614913978bda6fb020f8f1712f230f9ccf
+    rationale: 'Capability evidence also supports this primary theme: Introduce ChatGPT Go at ₹399 per
+      month including GST.'
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  chatgpt-2026-04-09-441673:
+    theme: pricing-model
+    source_sha256: bfbfbbe0b013e40c09acf74ecd10dfa1b4f2871ef3a1422065e90467987bd7e6
+    rationale: 'Capability evidence also supports this primary theme: Introduce a $100 monthly Pro option
+      and change Codex usage across Plus and Pro.'
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  chatgpt-2026-09-29-e04989:
+    theme: pricing-model
+    source_sha256: d9e07d65d9b247ff2ad7c98a71f2badaad1219ec08b3366e3d479f46fa0eefb5
+    rationale: 'Capability evidence also supports this primary theme: Introduce Pro 500 at $500 monthly
+      with Astra Ultrafast eligibility and allowance-then-credit usage.'
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  claude-code-2026-08-27-1c826e:
+    theme: pricing-model
+    source_sha256: 335fa97ff5330ae0389308d07178a2ef2809f1ae6a64c852aaf559d67f7340e2
+    rationale: 'Capability evidence also supports this primary theme: Let specified Enterprise members
+      request a higher usage limit through /usage-credits.'
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  claude-code-2026-10-09-9252d3:
+    theme: pricing-model
+    source_sha256: b30a68193fb7006ddaa3b87fa152fd6c401456d474b0c084b38761da59b395c4
+    rationale: 'Capability evidence also supports this primary theme: Update displayed Sonnet 5.5 cache-read
+      estimates from $0.20 to $0.10 per million tokens.'
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  cursor-2023-03-27-65c59e:
+    theme: pricing-model
+    source_sha256: 5562ffa96232ad74dddf0d4bdab3cf03e2109be5d75903ceb4baa7b5d759ea0e
+    rationale: 'Capability evidence also supports this primary theme: Offer an optional paid plan to avoid
+      server-capacity rate limits.'
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  cursor-2023-11-03-268faa:
+    theme: pricing-model
+    source_sha256: d46f2b38060f48ba3e05e80d27a4b30cfb9aa8e74f663b12f7faeb3378956da7
+    rationale: 'Capability evidence also supports this primary theme: Allow Pro++ users to purchase additional
+      fast requests after reaching their limit.'
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  cursor-2025-05-15-6a915c:
+    theme: pricing-model
+    source_sha256: 94c1851b2e1079797b1a442c9dae3bdb56a327bbdf0a09cd73b0612d5d7345dd
+    rationale: 'Capability evidence also supports this primary theme: Unify ordinary usage into request-based
+      pricing while Max mode uses token-based pricing.'
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  cursor-2026-03-19-425e73:
+    theme: pricing-model
+    source_sha256: 4dbec925ad089e7a769392ceda6074efd4f718fed68bc1ac0a00d65d80c0f100
+    rationale: 'Capability evidence also supports this primary theme: Announce Fast Composer 2 rates of
+      $1.50 per million input tokens and $7.50 per million output tokens.'
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  cursor-2026-07-28-50e16f:
+    theme: pricing-model
+    source_sha256: 7c03402efaeec0a17a9a1265997d52721692bf68079b00fd97f22aa870c3a65d
+    rationale: 'Capability evidence also supports this primary theme: Introduce Cursor Start at ₹649 monthly
+      with local pricing and UPI.'
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  chatgpt-2025-09-29-8cbf19:
+    theme: agent-mode
+    source_sha256: 159833b0ecb27e450e620fc8c7789a61429c1436875013a6e669700cf04bde25
+    rationale: 'Capability evidence also supports this primary theme: Buy from participating merchants
+      directly in chat through Instant Checkout.'
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  chatgpt-2026-07-09-ad1325:
+    theme: agent-mode
+    source_sha256: a7e9afd938716424af4f5293ed2358f3bd3ab66d8fd439037e982cb990873771
+    rationale: 'Capability evidence also supports this primary theme: Delegate longer research and artifact-creation
+      tasks across connected apps and files to ChatGPT Work.'
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  chatgpt-2026-09-29-24bef5:
+    theme: agent-mode
+    source_sha256: ff17dbd60297b71f90fe93d61e44ad3a69d3e4422852389cda11674fe893b022
+    rationale: 'Capability evidence also supports this primary theme: Give an always-on dot ongoing goals
+      on its own cloud computer between conversations.'
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  claude-code-2026-04-16-fccb21:
+    theme: agent-mode
+    source_sha256: 50e1fe8c3dd092a1dbcb31992ee6f746fb4fada9cc3897541e0eb5e58dafe347
+    rationale: 'Capability evidence also supports this primary theme: Remove the enable-auto-mode flag
+      requirement for Auto mode.'
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  claude-code-2026-05-28-dfaf75:
+    theme: agent-mode
+    source_sha256: f0c591000c7f4010cb7cc30a79e0b1801547882b76702148d952799e25fb7aa4
+    rationale: 'Capability evidence also supports this primary theme: Orchestrate background dynamic workflows
+      across tens to hundreds of agents.'
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  claude-code-2026-06-10-78521c:
+    theme: agent-mode
+    source_sha256: a49926467bc3bcb381994fd2de5c7162371669147823193fdc1a131a6c433d4e
+    rationale: 'Capability evidence also supports this primary theme: Allow subagents to spawn further
+      subagents up to five levels deep.'
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  claude-code-2026-07-11-7ba039:
+    theme: agent-mode
+    source_sha256: 5a583de092a57347d1bd8ce37f4df10daa9473bfec51aef5153f2146118062a2
+    rationale: 'Capability evidence also supports this primary theme: Remove Auto mode opt-in on Bedrock,
+      Vertex AI and Foundry.'
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  cursor-2025-02-19-a82ae4:
+    theme: agent-mode
+    source_sha256: 14359cdebf72547d8db42a50be603c807c4c2fdba3a7e099af8a371dd85a0d3a
+    rationale: 'Capability evidence also supports this primary theme: Make Agent the default mode in the
+      unified Chat, Composer and Agent interface.'
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  cursor-2025-05-15-b63aab:
+    theme: agent-mode
+    source_sha256: d28315db1cfb5666c2bdb75b8f354be0524d2885709dc3c918710e5a54d082ad
+    rationale: 'Capability evidence also supports this primary theme: Run multiple background coding agents
+      in independent remote environments.'
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  cursor-2025-06-04-8b35dc:
+    theme: agent-mode
+    source_sha256: fd296a8911b396b63185689121d586876fb00be91f6966f18d2dcab1dfebf8df
+    rationale: 'Capability evidence also supports this primary theme: Expand access to the existing remote
+      Background Agent.'
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  cursor-2025-10-29-bb4f56:
+    theme: agent-mode
+    source_sha256: 3e90525f89d89b3df331f0e6d4c3105f74cbdbdaa5ee47c74b1d64f09b753d15
+    rationale: 'Capability evidence also supports this primary theme: Run up to eight agents in parallel
+      on one prompt with isolated codebase copies.'
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  cursor-2026-01-22-66b299:
+    theme: agent-mode
+    source_sha256: a698598c76cab93e05b5ef29ef5acf7cbb491225b71bb13e9317c26d93627b29
+    rationale: 'Capability evidence also supports this primary theme: Delegate discrete tasks to parallel
+      subagents with separate context, prompts, tools and models.'
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  cursor-2026-09-10-2aba56:
+    theme: agent-mode
+    source_sha256: 6b5be6f15d6ddede5a5361a8aa84bec44f84078ec6d25d13ed7c9dfc1d549fd2
+    rationale: 'Capability evidence also supports this primary theme: Keep Projects running on a cloud
+      computer and dispatch local testing to a local agent when needed.'
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  lm-studio-2026-10-29-afa47d:
+    theme: reliability-performance
+    source_sha256: daace05ac0c212a216524dd2630b2d9c0f2b375be74f62cebe80325b8e19154d
+    rationale: Maximum-memory controls configure runtime resources, not persistent memory.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  open-webui-2024-09-04-99748d:
+    theme: reliability-performance
+    source_sha256: 82ac048dd1b14c56dd68bb53cd410c4935deb68b86a818d69e56309aaeb09105
+    rationale: The User Agent is an HTTP header for ComfyUI network access.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  codex-cli-2026-10-29-ee4345:
+    theme: uncategorized
+    source_sha256: 831c27b0999eca1f52eb47858d3e2e80dc80034b7023eb214fb174b1ca5f08b1
+    rationale: Message-channel subscription queries are not a paid plan.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  chatgpt-2026-10-30-496520:
+    theme: account-access
+    source_sha256: 5ec9aa5571de04ec58a5b26e93c14ca4ee3486c38e0cde2e3c314b6ececbdefd
+    rationale: Account switching is the feature; separate memories describe account isolation.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  dify-2026-11-04-dcc9ec:
+    theme: skip
+    source_sha256: 88c87b970f4c2a484b1efe658b8f82fc615142a6398b7b57cfb342bd7c96549d
+    rationale: The source contains only an HTML disclosure label.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  synthesia-2026-10-21-e3b3b6:
+    theme: video-generation
+    source_sha256: c1f058c3dd5401a80d3f40adf90e7cf63f316d0698e41d8bda7229684d1d4af0
+    rationale: Moodboards choose a video creative direction; music is one asset.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'
+  dify-2025-05-27-72e01b:
+    theme: interface-experience
+    source_sha256: 351f58b462cdd5bfbc09c6ec73a009dd1f5a56c961bbf9ce9f05f8ed08a4f915
+    rationale: Both excerpts describe rendering HTML video and audio elements with src attributes in the web interface, not a new speech capability. Literal element names describe the change and must not be treated as embedded player markup.
+    reviewer: Codex · archived-evidence semantic review
+    reviewed_on: '2026-11-10'

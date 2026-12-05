@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 8583c16ec7dda2dddb5bd14d21bd997b2b8011f7cadfcc2e8650870dc3c9f6b4
+machine_hash: 074088ed4c847b4f74dc0b7978d8aaa75783c968b630484aff0623fb72e6126d
 product: github-copilot-cli
 product_name: GitHub Copilot CLI
 record:
@@ -59,6 +59,8 @@ type: change
 # Run `npm install -g @github/copilot@latest` to update!
 
 **GitHub Copilot CLI** · 2025-10-10 · [[Themes/editor-experience|Editor Experience]] · [Official source](https://github.com/github/copilot-cli/releases/tag/v0.0.339) · from [[Releases/GitHub Copilot CLI/github-copilot-cli-2025-10-10-v0-0-339-github-253741849-b9e06a2b|0.0.339]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -84,7 +86,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

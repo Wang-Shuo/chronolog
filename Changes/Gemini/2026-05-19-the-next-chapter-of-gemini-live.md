@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 043faf31a1d9047671c88900dcf0c315a01affa8673f81330cca1e3d371a6835
+machine_hash: c9e30243091658e7eda547b6c9b8f460ff363d9a4e116213a092da9e401bec52
 product: gemini
 product_name: Gemini
 record:
@@ -68,8 +68,10 @@ record:
   title: The next chapter of Gemini Live
   type: change
 related_changes:
-- '[[Changes/ElevenLabs/2026-05-18-ios-sdk|iOS SDK]]'
-- '[[Changes/Lovable/2026-05-18-lovable-mobile-app|Lovable mobile app]]'
+- '[[Changes/v0/2026-05-15-3-mobile-and-desktop-changes-in-claude-opus-4-7-fast-agent-browser|3
+  Mobile and Desktop changes in Claude Opus 4.7 Fast, agent browser…]]'
+- '[[Changes/Codex CLI/2026-05-18-10-mobile-and-desktop-changes-in-rust-v0-131-0|10
+  Mobile and Desktop changes in rust-v0.131.0]]'
 - '[[Changes/OpenCode/2026-05-18-6-mobile-and-desktop-changes-in-v1-15-5|6 Mobile
   and Desktop changes in v1.15.5]]'
 source_release: '[[Releases/Gemini/gemini-2026-05-19-2026-05-19-16a11edf|gemini-2026-05-19-2026-05-19-16a11edf]]'
@@ -83,6 +85,8 @@ type: change
 # The next chapter of Gemini Live
 
 **Gemini** · 2026-05-19 · [[Themes/mobile-desktop|Mobile and Desktop]] · Launch · [Official source](https://gemini.google/us/release-notes/?hl=en) · from [[Releases/Gemini/gemini-2026-05-19-2026-05-19-16a11edf|Gemini updates — 2026-05-19]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -115,7 +119,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

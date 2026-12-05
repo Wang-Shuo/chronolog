@@ -1,0 +1,37 @@
+{
+  "purpose": "Development application fidelity only; not independent semantic quality acceptance",
+  "mode": "production shared application helper; no full-vault transaction or publication",
+  "selected_inputs": 133,
+  "exact_output_replay": true,
+  "source_fingerprints_preserved": true,
+  "editorial_reviews_supplied": 0,
+  "production_bundle_installed": false,
+  "application_report": {
+    "bundle_predictions": 133,
+    "applied": 133,
+    "retired": 4,
+    "reviewed_overrides": 0,
+    "uncovered_ordinary_cards": 0,
+    "policy_sha256": "b1f5834be52c47872a786e22c33c8456a1cdbba700111a67a0d2780086728f38",
+    "model": {
+      "name": "Fixed equal-probability mixture of native Qwen3.5-27B original3 and original4",
+      "revision": "3d778674c84c3938774362b4d1e88ddff0720af0f1dfdc503ff976324ebc8dcd",
+      "runtime": "Two verified complete native component runs; deterministic float64 probability combination; no editorial corrections",
+      "decoding": {
+        "thinking": false,
+        "temperature": 0,
+        "decision": "argmax of equal-weight conditional-category probability mean",
+        "original4_weight": 0.5
+      }
+    },
+    "unused_predictions": 0
+  },
+  "bundle_sha256": "40490a3296124712b3fc408c968971dacc05f06ee65a9281d3c73f1b0d583e2f",
+  "artifacts_sha256": {
+    "_pipeline/p0-20261110/before-cards.json": "e41f698504af9df38ac8796c8fe906513aefa847ea9fdb14083fbc80702594d6",
+    "_pipeline/p0-refresh-20261110-r5-media/03-merged/releases.json": "42443ca4db13030c30cac3ca59967102023111a754aab79e53114076bb04653a",
+    "_pipeline/semantic-lab/precision-ensemble-v1/validation.manifest.json": "5e8b7f2f958ad0e5d6931c8d235bd8d1db5c66fb645eac53771eb2c9797a246f",
+    "_pipeline/semantic-lab/precision-ensemble-v1/validation.jsonl": "9a85ffcad7fbd68cc8ea497688e858284e44955626500b151a323ce1e5b3a61e",
+    "_pipeline/semantic-lab/replay_frozen_candidates.py": "11933deb1ef15db9792617cdd6e37cd93a1e321aecc986e5cde243de9753ed2f"
+  }
+}

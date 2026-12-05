@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 96c299758bee963b4762506bb0965c54e0511075f216d3cc3889f2d0b6728543
+machine_hash: e95ba66701741f4896620b7b6202e1894c1dfebe2de6730dfba9b0e81e8c72df
 product: replit
 product_name: Replit
 record:
@@ -47,12 +47,12 @@ record:
   title: App idea generator for logged-out visitors
   type: change
 related_changes:
+- '[[Changes/Devin/2025-04-08-our-native-linear-integration-is-now-available-turn-tickets-into-prs-by-launchin|Our
+  native Linear integration is now available!]]'
 - '[[Changes/Dify/2025-04-09-6-apps-and-integrations-changes-in-1-2-0|6 Apps and Integrations
   changes in 1.2.0]]'
 - '[[Changes/Raycast/2025-04-09-quit-all-apps-except-frontmost-improved-handling-when-finder-or-raycast-are-fron|Quit
   All Apps Except Frontmost]]'
-- '[[Changes/Raycast/2025-04-10-following-snippets-we-re-now-releasing-the-first-iteration-of-quicklinks-a-power|Following
-  snippets, we’re now releasing the first iteration of Quicklinks]]'
 source_release: '[[Releases/Replit/replit-2025-04-11-2025-04-11-8b7eac10|replit-2025-04-11-2025-04-11-8b7eac10]]'
 source_type: replit_changelog
 theme: apps-integrations
@@ -64,6 +64,8 @@ type: change
 # App idea generator for logged-out visitors
 
 **Replit** · 2025-04-11 · [[Themes/apps-integrations|Apps and Integrations]] · Launch · [Official source](https://docs.replit.com/updates/2025/04/11/changelog) · from [[Releases/Replit/replit-2025-04-11-2025-04-11-8b7eac10|Replit updates — 2025-04-11]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -79,14 +81,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Apps and Integrations
 
-- Earlier: 2025-04-10 · Raycast · [[Changes/Raycast/2025-04-10-following-snippets-we-re-now-releasing-the-first-iteration-of-quicklinks-a-power|Following snippets, we’re now releasing the first iteration of Quicklinks]]
+- Earlier: 2025-04-09 · Raycast · [[Changes/Raycast/2025-04-09-quit-all-apps-except-frontmost-improved-handling-when-finder-or-raycast-are-fron|Quit All Apps Except Frontmost]]
 - Later: 2025-04-12 · Cline · [[Changes/Cline/2025-04-12-add-settings-button-to-mcp-popover-to-easily-modify-installed-servers|Add settings button to MCP popover to easily modify installed servers]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

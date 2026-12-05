@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: e8c5adc30946b0bd1b1aad62b6ac792a3d1012b0ce787a1d58e9885bc09800d3
+machine_hash: f09e8ef303421624f1b2e601e09c46e3464f7944bdaa6a0a1ca0d71e1ed2bbcc
 product: raycast
 product_name: Raycast
 record:
@@ -45,10 +45,10 @@ record:
     to open…'
   type: change
 related_changes:
+- '[[Changes/v0/2026-07-21-4-collaboration-changes-in-slash-commands-the-shopify|4
+  Collaboration changes in Slash commands, the Shopify…]]'
 - '[[Changes/Cursor/2026-07-22-admin-controls-per-team-and-per-group-enablement-mode-restrictions-default-mode|Admin
   controls: per-team and per-group enablement, mode restrictions, default mode…]]'
-- '[[Changes/Midjourney/2026-07-23-as-a-kid-all-i-wanted-was-a-cool-place-to-work-on-cool-projects-with-cool-people|Midjourney’s
-  First Acquisition]]'
 - '[[Changes/Raycast/2026-07-23-2-collaboration-changes-in-raycast-macos-0-70|2 Collaboration
   changes in Raycast macos 0.70]]'
 source_release: '[[Releases/Raycast/raycast-2026-07-23-windows-0-70-a1c03cc9|raycast-2026-07-23-windows-0-70-a1c03cc9]]'
@@ -63,6 +63,8 @@ type: change
 # AI Chat : Added right-click actions for links and files, making it easier to open…
 
 **Raycast** · 2026-07-23 · [[Themes/collaboration|Collaboration]] · [Official source](https://www.raycast.com/changelog/windows/0-70) · from [[Releases/Raycast/raycast-2026-07-23-windows-0-70-a1c03cc9|Raycast windows 0.70]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -91,7 +93,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
+- Earliest classified record in the tracked set (unreviewed): 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

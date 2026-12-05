@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: cd7466fb164052244317d4e5cbcf16ab036853e6cd82de3e5bc04080f23306c1
+machine_hash: 9651230802ab15684c1dbe07956732e360e4925a44b03bbf46ad882c34ed64d5
 product: claude
 product_name: Claude
 record:
@@ -66,6 +66,8 @@ type: change
 # Scheduled tasks in Cowork
 
 **Claude** · 2026-02-25 · [[Themes/automation-scheduling|Automation and Scheduling]] · Launch · [Official source](https://support.claude.com/en/articles/12138966-release-notes#h_964c1d788c) · from [[Releases/Claude/claude-2026-02-25-2026-02-25-02405fc8|Claude updates — 2026-02-25]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -88,7 +90,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-change-gain-with-volume-automation|Change gain, with volume automation]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-change-gain-with-volume-automation|Change gain, with volume automation]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

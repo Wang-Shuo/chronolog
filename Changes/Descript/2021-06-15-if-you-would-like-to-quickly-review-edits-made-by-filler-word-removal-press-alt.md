@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: e305d1ebca5cd773a34daa611f1e65919ee2ae8a925f2a2173786bf665fe7514
+machine_hash: 84398958f287927bfa41e7c2b0108f1c3851d424b97a57e7fff12c2684f9b597
 product: descript
 product_name: Descript
 record:
@@ -66,6 +66,8 @@ type: change
 # Review and Restore Edit Boundaries
 
 **Descript** · 2021-06-15 · [[Themes/voice|Voice and Audio]] · [Official source](https://feedback.descript.com/changelog/review-and-restore-edit-boundaries) · from [[Releases/Descript/descript-2021-06-15-6390c9a94a4a0d64fa5642dc-6181617c|Review and Restore Edit Boundaries]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -88,7 +90,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 25f750beb727a61c456f4b7d5f1082f0e2cde00ebe36f69d446099f8fc995915
+machine_hash: 69047efc909debab50378a0efd1858585c00a5e68725d137cbac04ec3b1cbe2a
 product: open-webui
 product_name: Open WebUI
 record:
@@ -59,10 +59,9 @@ record:
   title: 4 Files and Data changes in v0.6.8
   type: change
 related_changes:
-- '[[Changes/Open WebUI/2025-05-05-2-files-and-data-changes-in-v0-6-6|2 Files and
-  Data changes in v0.6.6]]'
 - '[[Changes/AnythingLLM/2025-05-06-add-support-for-v1-document-upload-endpoints-to-support-auto-add-to-workspace-by|Add
   support for /v1/document/upload endpoints to support auto-add to workspace]]'
+- '[[Changes/Descript/2025-05-06-new-in-home-ai-video-maker|New in Home—AI video maker]]'
 - "[[Changes/Open WebUI/2025-05-06-tika-loader-image-extraction-problem-resolved-ensured-tikaloader-now-processes-e|\U0001F5BC️
   Tika Loader Image Extraction Problem Resolved]]"
 source_release: '[[Releases/Open WebUI/open-webui-2025-05-10-v0-6-8-github-217786259-d3493a31|open-webui-2025-05-10-v0-6-8-github-217786259-d3493a31]]'
@@ -76,6 +75,8 @@ type: change
 # 4 Files and Data changes in v0.6.8
 
 **Open WebUI** · 2025-05-10 · [[Themes/file-data|Files and Data]] · Digest · [Official source](https://github.com/open-webui/open-webui/releases/tag/v0.6.8) · from [[Releases/Open WebUI/open-webui-2025-05-10-v0-6-8-github-217786259-d3493a31|v0.6.8]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -115,7 +116,7 @@ Source: https://github.com/open-webui/open-webui/releases/tag/v0.6.8
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-in-document-export-there-s-a-field-where-the-user-can-add-the-number-of-seconds|Timecode offset]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-in-document-export-there-s-a-field-where-the-user-can-add-the-number-of-seconds|Timecode offset]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

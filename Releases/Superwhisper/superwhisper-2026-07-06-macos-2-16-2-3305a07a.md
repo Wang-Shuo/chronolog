@@ -2,9 +2,8 @@
 changes_count: 5
 date: '2026-07-06'
 description: 'Superwhisper release Superwhisper macOS 2.16.2 on 2026-07-06: 5 tracked
-  changes across Agent Mode, Mobile and Desktop, Reliability and Performance, Voice
-  and…'
-machine_hash: b0eafa91752a51b31602b72bdea92263c73cd153d7ca18a6ee3f2cc53d8bcfdb
+  changes across Interface Experience, Mobile and Desktop, Reliability and Performance…'
+machine_hash: c130cc2499e0db727f652be216b2e34ef8cf904966f70de406b3bd672b687cb1
 product: superwhisper
 product_name: Superwhisper
 record:
@@ -45,7 +44,7 @@ Tracked 5 cards from 13 candidate lines.
 ## Change Cards
 <!-- chronolog:begin region="cards" -->
 - [[Changes/Superwhisper/2026-07-06-now-requires-macos-14-or-later|Now requires macOS 14 or later]] · Mobile and Desktop
-- [[Changes/Superwhisper/2026-07-06-agent-escape-enter-shortcuts-now-respond-only-when-the-relevant-window-is-focuse|Agent Escape/Enter shortcuts now respond only when the relevant window is focused]] · Agent Mode
+- [[Changes/Superwhisper/2026-07-06-agent-escape-enter-shortcuts-now-respond-only-when-the-relevant-window-is-focuse|Agent Escape/Enter shortcuts now respond only when the relevant window is focused]] · Interface Experience
 - [[Changes/Superwhisper/2026-07-06-improved-transcription-accuracy-with-enhanced-vocabulary-support-and-forced-alig|Improved transcription accuracy with enhanced vocabulary support and forced…]] · Voice and Audio
 - [[Changes/Superwhisper/2026-07-06-faster-pasting-time-to-paste-latency-reduced-by-300ms|Faster pasting — time to paste latency reduced by 300ms]] · Reliability and Performance
 - [[Changes/Superwhisper/2026-07-06-4-other-changes-in-superwhisper-macos-2-16-2|4 other changes in Superwhisper macOS 2.16.2]] · Other changes · Digest

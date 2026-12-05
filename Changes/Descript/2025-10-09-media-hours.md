@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: pricing
-machine_hash: 0fd1fbaf2312d5d5ade5b396e5f669d14f150f39419e3c1ffd0d14e68e9c0e54
+machine_hash: 505c065f71a09d9c43316250686efdb48c6b8768357e569235ea5c78c6a280a9
 product: descript
 product_name: Descript
 record:
@@ -60,6 +60,8 @@ type: change
 # Media Hours
 
 **Descript** · 2025-10-09 · [[Themes/pricing-model|Pricing Model]] · Pricing · [Official source](https://feedback.descript.com/changelog/release-roundupoctober-9th-2025) · from [[Releases/Descript/descript-2025-10-09-68e7d9ed49008132ccb9626b-3840242a|Release roundup—October 9th, 2025]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -93,7 +95,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

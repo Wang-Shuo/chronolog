@@ -1,22 +1,23 @@
 ---
 card_id: raycast-2026-09-01-1f799a
 date: '2026-09-01'
-description: 'Raycast · 2026-09-01 · Editor Experience: Root Search : Tab now performs
+description: 'Raycast · 2026-09-01 · Interface Experience: Root Search : Tab now performs
   primary action if AI or Tab to Quick AI is disabled'
 diffusion:
-  first_in_tracked: '[[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]'
+  first_in_tracked: '[[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed
+    Sidebar]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 2851
+  lag_days: 2697
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
-  theme: editor-experience
+  theme: interface-experience
   tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: cd70bbff1300461d30984cef33aac0c035b847da329e6e5bee2c2f6cd8c70f7c
+machine_hash: 24086bccaaf670a71cabd67dba37a60101f33eb1c677f0dc7b24996991ef20b7
 product: raycast
 product_name: Raycast
 record:
@@ -37,20 +38,21 @@ record:
   slug: root-search-tab-now-performs-primary-action-if-ai-or-tab-to-quick-ai-is-disabled
   source_release: raycast-2026-09-01-windows-2-1-62e6c367
   source_type: raycast_changelog
-  theme: editor-experience
+  theme: interface-experience
+  theme_resolution: semantic-boundary-review-v1
   title: 'Root Search : Tab now performs primary action if AI or Tab to Quick AI is
     disabled'
   type: change
 related_changes:
-- '[[Changes/Claude Code/2026-09-01-2-editor-experience-changes-in-v2-1-257|2 Editor
-  Experience changes in v2.1.257]]'
-- '[[Changes/OpenClaw/2026-09-01-5-editor-experience-changes-in-v2026-8-2|5 Editor
+- '[[Changes/Krea/2026-09-01-open-docs-pages-in-chatgpt-claude-or-perplexity|Open
+  docs pages in ChatGPT, Claude, or Perplexity]]'
+- '[[Changes/Lovable/2026-09-01-empty-project-groups-no-longer-show-in-the-sidebar|Empty
+  project groups no longer show in the sidebar]]'
+- '[[Changes/OpenClaw/2026-09-01-3-interface-experience-changes-in-v2026-8-2|3 Interface
   Experience changes in v2026.8.2]]'
-- '[[Changes/OpenCode/2026-09-01-desktop-session-renames-now-save-reliably-from-the-title-editor-and-tab-context|Desktop
-  Session renames now save reliably from the title editor and tab context menu]]'
 source_release: '[[Releases/Raycast/raycast-2026-09-01-windows-2-1-62e6c367|raycast-2026-09-01-windows-2-1-62e6c367]]'
 source_type: raycast_changelog
-theme: editor-experience
+theme: interface-experience
 title: 'Root Search : Tab now performs primary action if AI or Tab to Quick AI is
   disabled'
 type: change
@@ -59,7 +61,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # Root Search : Tab now performs primary action if AI or Tab to Quick AI is disabled
 
-**Raycast** · 2026-09-01 · [[Themes/editor-experience|Editor Experience]] · [Official source](https://www.raycast.com/changelog/windows/2-1) · from [[Releases/Raycast/raycast-2026-09-01-windows-2-1-62e6c367|Raycast windows 2.1]]
+**Raycast** · 2026-09-01 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://www.raycast.com/changelog/windows/2-1) · from [[Releases/Raycast/raycast-2026-09-01-windows-2-1-62e6c367|Raycast windows 2.1]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -78,16 +82,16 @@ type: change
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Editor Experience
+## Nearby in Interface Experience
 
-- Earlier: 2026-09-01 · OpenCode · [[Changes/OpenCode/2026-09-01-desktop-session-renames-now-save-reliably-from-the-title-editor-and-tab-context|Desktop Session renames now save reliably from the title editor and tab context menu]]
+- Earlier: 2026-09-01 · OpenClaw · [[Changes/OpenClaw/2026-09-01-3-interface-experience-changes-in-v2026-8-2|3 Interface Experience changes in v2026.8.2]]
 - Later: 2026-09-01 · Raycast · [[Changes/Raycast/2026-09-01-root-search-tab-now-performs-primary-action-if-ai-or-tab-to-quick-ai-is-disabled-2c4967|Root Search : Tab now performs primary action if AI or Tab to Quick AI is disabled]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

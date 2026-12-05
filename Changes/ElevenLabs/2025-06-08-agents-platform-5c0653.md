@@ -1,22 +1,12 @@
 ---
 card_id: elevenlabs-2025-06-08-5c0653
 date: '2025-06-08'
-description: 'ElevenLabs · 2025-06-08 · Agent Mode: **Batch Calling**:'
-diffusion:
-  first_in_tracked: '[[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents,
-    new docs]]'
-  inference: No adoption, equivalence, or causation claim.
-  lag_days: 703
-  relation: same-theme-chronology
-  role: later-observed
-  scope: tracked-products-only
-  theme: agent-mode
-  tracked_products_count: 45
+description: 'ElevenLabs · 2025-06-08 · Other changes: **Batch Calling**:'
 evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 86653f975b6cbd5bd34f939fb10a62a1c99a2c3164a760af3aa4e8eb9fc900c0
+machine_hash: 8119498dcf65df704f6512507e865391b2870c5d870b052b4b2310ee315795ea
 product: elevenlabs
 product_name: ElevenLabs
 record:
@@ -52,18 +42,20 @@ record:
   slug: agents-platform
   source_release: elevenlabs-2025-06-08-2025-06-08-c2ca0bb8
   source_type: elevenlabs_changelog
-  theme: agent-mode
+  theme: uncategorized
+  theme_resolution: evidence-bound-semantic-review-v1
+  theme_review:
+    rationale: A generic platform heading bundles unrelated calling and knowledge-base
+      endpoint changes.
+    reviewed_on: '2026-11-10'
+    reviewer: Codex · archived-evidence semantic review
+    source_sha256: 89aa6666ac2d4eda2a01aa1734becb91dd59415fb27e57763e4143de74c75e97
+    theme: uncategorized
   title: Agents Platform
   type: change
-related_changes:
-- '[[Changes/Cursor/2025-06-04-this-release-brings-bugbot-for-code-review-a-first-look-at-memories-one-click-mc|Cursor
-  brings Bugbot for code review, a first look at memories, one-click MCP setup…]]'
-- '[[Changes/Replit/2025-06-06-new-agent-entrypoints-in-workspace|New Agent entrypoints
-  in workspace]]'
-- '[[Changes/ElevenLabs/2025-06-08-agents-platform|Agents Platform]]'
 source_release: '[[Releases/ElevenLabs/elevenlabs-2025-06-08-2025-06-08-c2ca0bb8|elevenlabs-2025-06-08-2025-06-08-c2ca0bb8]]'
 source_type: elevenlabs_changelog
-theme: agent-mode
+theme: uncategorized
 title: Agents Platform
 type: change
 ---
@@ -71,7 +63,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # Agents Platform
 
-**ElevenLabs** · 2025-06-08 · [[Themes/agent-mode|Agent Mode]] · Launch · [Official source](https://elevenlabs.io/docs/changelog/2025/6/8) · from [[Releases/ElevenLabs/elevenlabs-2025-06-08-2025-06-08-c2ca0bb8|ElevenLabs updates — 2025-06-08]]
+**ElevenLabs** · 2025-06-08 · Other changes · Launch · [Official source](https://elevenlabs.io/docs/changelog/2025/6/8) · from [[Releases/ElevenLabs/elevenlabs-2025-06-08-2025-06-08-c2ca0bb8|ElevenLabs updates — 2025-06-08]]
+
+Theme classification reviewed: 2026-11-10 · Codex · archived-evidence semantic review. This is not a capability launch-date review.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -102,16 +96,11 @@ type: change
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Agent Mode
 
-- Earlier: 2025-06-06 · Replit · [[Changes/Replit/2025-06-06-new-agent-entrypoints-in-workspace|New Agent entrypoints in workspace]]
-- Later: 2025-06-10 · AnythingLLM · [[Changes/AnythingLLM/2025-06-10-4-agent-mode-changes-in-v1-8-2|4 Agent Mode changes in v1.8.2]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
-## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

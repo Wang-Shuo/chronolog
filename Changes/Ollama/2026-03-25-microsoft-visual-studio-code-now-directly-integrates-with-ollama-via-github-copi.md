@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 4e8b876ad6cea747d49201fce8eee7622d25bd59a03b6e47f4a51c7ebdba0eae
+machine_hash: 9deb69d9ecebf4c57b2a52e03456c3aec906d2811c0b26123f184b40492be4da
 product: ollama
 product_name: Ollama
 record:
@@ -62,6 +62,8 @@ type: change
 # Microsoft Visual Studio Code now directly integrates with Ollama via GitHub Copilot
 
 **Ollama** · 2026-03-25 · [[Themes/editor-experience|Editor Experience]] · [Official source](https://github.com/ollama/ollama/releases/tag/v0.18.3) · from [[Releases/Ollama/ollama-2026-03-25-v0-18-3-github-300946692-78775bca|v0.18.3]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -88,7 +90,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

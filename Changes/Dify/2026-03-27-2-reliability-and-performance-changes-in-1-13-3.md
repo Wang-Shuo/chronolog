@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 6f7b135e8d401cf4e03dbc41e32d2811aec26ea0ef88c867d104c9d71cfae0fe
+machine_hash: 57cce1e31c93d9c6524a31ceb620c1cbc28800a3aa68e04d3f218427d5fe0264
 product: dify
 product_name: Dify
 record:
@@ -47,8 +47,8 @@ record:
   title: 2 Reliability and Performance changes in 1.13.3
   type: change
 related_changes:
-- '[[Changes/Superwhisper/2026-03-26-4-reliability-and-performance-changes-in-superwhisper-windows-1-3-4|4
-  Reliability and Performance changes in Superwhisper Windows 1.3.4]]'
+- '[[Changes/Claude Code/2026-03-27-reduced-startup-event-loop-stalls-when-many-claude-ai-mcp-connectors-are-configu|Reduced
+  startup event-loop stalls when many claude.ai MCP connectors are configured…]]'
 - '[[Changes/Devin/2026-03-27-various-bug-fixes-and-performance-improvements-across-the-platform|Various
   bug fixes and performance improvements across the platform]]'
 - '[[Changes/Devin/2026-03-27-test-recording-viewer|Test Recording Viewer]]'
@@ -63,6 +63,8 @@ type: change
 # 2 Reliability and Performance changes in 1.13.3
 
 **Dify** · 2026-03-27 · [[Themes/reliability-performance|Reliability and Performance]] · Digest · [Official source](https://github.com/langgenius/dify/releases/tag/1.13.3) · from [[Releases/Dify/dify-2026-03-27-1-13-3-github-302258183-3ff73e84|v1.13.3]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -103,7 +105,7 @@ Source: https://github.com/langgenius/dify/releases/tag/1.13.3
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

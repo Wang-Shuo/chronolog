@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: a37194648a64f9f5e32edf924a7b86f0fdfe7d08be43516b111b18049c029d59
+machine_hash: 21c2d13ae3ecd5300565fc6cf511e351596157ed555fdecab6a8e71982d58cd9
 product: ollama
 product_name: Ollama
 record:
@@ -60,6 +60,8 @@ type: change
 # `OLLAMA_FLASH_ATTENTION=1` will also enable flash attention for pure-CPU models
 
 **Ollama** · 2025-08-15 · [[Themes/model-support|Model Support]] · [Official source](https://github.com/ollama/ollama/releases/tag/v0.11.5) · from [[Releases/Ollama/ollama-2025-08-15-v0-11-5-github-240119297-f3d0a0be|v0.11.5]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,7 +89,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

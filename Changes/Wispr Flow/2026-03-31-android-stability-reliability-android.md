@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: fa676b43c3e130aae9175dd9860b6b9d0a59e84ea40d6bb53218acefa5856a91
+machine_hash: 57e368b7be95d940344d2eb7d966411998b5c1a20a82922fd7566448b59a12f1
 product: wispr-flow
 product_name: Wispr Flow
 record:
@@ -70,6 +70,8 @@ type: change
 # Android Stability & Reliability (Android)
 
 **Wispr Flow** · 2026-03-31 · [[Themes/reliability-performance|Reliability and Performance]] · Launch · [Official source](https://wisprflow.ai/whats-new#march-2026) · from [[Releases/Wispr Flow/wispr-flow-2026-03-31-2026-03-31-924f7741|Wispr Flow updates — 2026-03-31]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -83,20 +85,20 @@ type: change
 <!-- chronolog:begin region="context" -->
 ## Also in this release
 
-- [[Changes/Wispr Flow/2026-03-31-shortcuts-controls-desktop|Shortcuts & Controls (Desktop)]] · Mobile and Desktop
-- [[Changes/Wispr Flow/2026-03-31-quality-of-life-improvements-android|Quality-of-Life Improvements (Android)]] · Mobile and Desktop
+- [[Changes/Wispr Flow/2026-03-31-shortcuts-controls-desktop|Shortcuts & Controls (Desktop)]] · Voice and Audio
+- [[Changes/Wispr Flow/2026-03-31-quality-of-life-improvements-android|Quality-of-Life Improvements (Android)]] · Voice and Audio
 - [[Changes/Wispr Flow/2026-03-31-desktop-stability-reliability-desktop|Desktop Stability & Reliability (Desktop)]] · Reliability and Performance
-- [[Changes/Wispr Flow/2026-03-31-secure-sign-out-android|Secure Sign-Out (Android)]] · Mobile and Desktop
-- [[Changes/Wispr Flow/2026-03-31-20-minute-dictations-desktop|20-Minute Dictations (Desktop)]] · Mobile and Desktop
-- [[Changes/Wispr Flow/2026-03-31-custom-dictionary-android|Custom Dictionary (Android)]] · Mobile and Desktop
+- [[Changes/Wispr Flow/2026-03-31-secure-sign-out-android|Secure Sign-Out (Android)]] · Account and Access
+- [[Changes/Wispr Flow/2026-03-31-20-minute-dictations-desktop|20-Minute Dictations (Desktop)]] · Voice and Audio
+- [[Changes/Wispr Flow/2026-03-31-custom-dictionary-android|Custom Dictionary (Android)]] · Voice and Audio
 - [[Changes/Wispr Flow/2026-03-31-security-privacy-desktop|Security & Privacy (Desktop)]] · Safety and Privacy
 - [[Changes/Wispr Flow/2026-03-31-language-picker-in-the-flow-bar-desktop|Language Picker in the Flow Bar (Desktop)]] · Interface Experience
-- [[Changes/Wispr Flow/2026-03-31-adapting-to-ios-26-4-ios|Adapting to iOS 26.4 (iOS)]] · Mobile and Desktop
-- [[Changes/Wispr Flow/2026-03-31-mouse-flow-dictate-with-your-mouse-desktop|Mouse Flow: Dictate With Your Mouse (Desktop)]] · Mobile and Desktop
-- [[Changes/Wispr Flow/2026-03-31-dictionary-upgrades-desktop|Dictionary Upgrades (Desktop)]] · Mobile and Desktop
+- [[Changes/Wispr Flow/2026-03-31-adapting-to-ios-26-4-ios|Adapting to iOS 26.4 (iOS)]] · Voice and Audio
+- [[Changes/Wispr Flow/2026-03-31-mouse-flow-dictate-with-your-mouse-desktop|Mouse Flow: Dictate With Your Mouse (Desktop)]] · Voice and Audio
+- [[Changes/Wispr Flow/2026-03-31-dictionary-upgrades-desktop|Dictionary Upgrades (Desktop)]] · Voice and Audio
 - [[Changes/Wispr Flow/2026-03-31-context-aware-dictation-android|Context-Aware Dictation (Android)]] · Voice and Audio
 - [[Changes/Wispr Flow/2026-03-31-banking-app-privacy-protection-50-apps-globally-android|Banking App Privacy Protection (50+ Apps Globally) (Android)]] · Safety and Privacy
-- [[Changes/Wispr Flow/2026-03-31-more-desktop-updates-desktop|More Desktop Updates (Desktop)]] · Mobile and Desktop
+- [[Changes/Wispr Flow/2026-03-31-more-desktop-updates-desktop|More Desktop Updates (Desktop)]] · Account and Access
 - [[Changes/Wispr Flow/2026-03-31-smarter-notifications-desktop|Smarter Notifications (Desktop)]] · Mobile and Desktop
 <!-- chronolog:end -->
 
@@ -110,7 +112,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

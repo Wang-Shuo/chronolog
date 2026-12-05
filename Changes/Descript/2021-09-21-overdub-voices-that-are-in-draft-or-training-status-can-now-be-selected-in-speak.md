@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 15d20be590ad2ffecb330f98faed2bca53c752fa421e566d0ea2e4350aa3df72
+machine_hash: 4fc9382cbcb48120a1bcc5cec81d35ff04cb6e7f717e52ecce79d032092e005f
 product: descript
 product_name: Descript
 record:
@@ -62,6 +62,8 @@ type: change
 # Overdub Voices that are in Draft or Training status can now be selected in Speaker…
 
 **Descript** · 2021-09-21 · [[Themes/voice|Voice and Audio]] · [Official source](https://feedback.descript.com/changelog/version-23-release) · from [[Releases/Descript/descript-2021-09-21-6390c9c94a4a0d64fa5646cc-3e2ec472|Version 23 Release]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -89,7 +91,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

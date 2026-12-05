@@ -1,0 +1,77 @@
+{
+  "purpose": "Assess whether official source additions could support a future separately predeclared population; never replace the original v2 population silently.",
+  "frozen_at": "2026-11-11T05:08:22.263955+00:00",
+  "products": [
+    {
+      "name": "granola",
+      "display_name": "Granola",
+      "feed_type": "granola_changelog",
+      "url": "https://www.granola.ai/updates",
+      "backfill": "full",
+      "max_staleness_days": 2,
+      "known_gaps": "Dated announcement summaries on the official updates index, including launch and company announcements listed there. Full blog article text and unlisted maintenance changes are outside this source's scope.",
+      "themes": [
+        "meeting-notes",
+        "voice",
+        "apps-integrations",
+        "collaboration",
+        "mobile-desktop",
+        "accessibility-localization"
+      ],
+      "track_silence": true,
+      "silence_window": "month",
+      "silence_periods": 2,
+      "silence_baseline_factor": 0.5,
+      "language": "en"
+    },
+    {
+      "name": "deepseek-api",
+      "display_name": "DeepSeek API",
+      "feed_type": "deepseek_changelog",
+      "url": "https://api-docs.deepseek.com/updates/",
+      "backfill": "full",
+      "max_staleness_days": 2,
+      "known_gaps": "The official DeepSeek API change log, including model availability, API behavior and pricing. Web and mobile changes appear only when explicitly included in the API announcement; this is not a complete consumer-app history. Benchmark tables and code examples are excluded.",
+      "themes": [
+        "model-support",
+        "context-window",
+        "search-browsing",
+        "pricing-model",
+        "reliability-performance"
+      ],
+      "track_silence": true,
+      "silence_window": "month",
+      "silence_periods": 2,
+      "silence_baseline_factor": 0.5,
+      "language": "en"
+    }
+  ],
+  "http": {
+    "method": "GET",
+    "timeout_seconds": 45,
+    "max_response_bytes": 8388608,
+    "credentials": "none",
+    "archive_content_uploaded": false
+  },
+  "comparison": "Compare stable release IDs, count newly appearing dated releases and ordinary cards from the existing extractor. Emit no release/card IDs, titles, quotations or themes.",
+  "scope_limit": "This is a source availability check, not a classification trial, new sampling design, eligibility proof, sample selection, archive refresh or acquisition timestamp update.",
+  "model_input": "No model is invoked and no source text is displayed to the model.",
+  "input_artifacts_sha256": {
+    "_pipeline/semantic-lab/official_source_readiness_v2.py": "858654c28875cd7065a47bd6ac0f19412c915c3201f6ef1029d5d9eaaffb508d",
+    "_scripts/sources.yaml": "4d4c05e0f76125c8559f68efc8b962322b8a1447aed02e41ae3d70e4e25ab9bd",
+    "_pipeline/p0-refresh-20261110-r5-media/03-merged/releases.json": "42443ca4db13030c30cac3ca59967102023111a754aab79e53114076bb04653a",
+    "_pipeline/p0-20261110/before-cards.json": "e41f698504af9df38ac8796c8fe906513aefa847ea9fdb14083fbc80702594d6",
+    "_scripts/collect.py": "5193608b1f317f55320260e8393781ddb6265ada7e659c0faf28ad24e66afb96",
+    "_scripts/common.py": "0069b3a76958a271da0962524a2a17b0949e21a213e362069eaa0a4bce78b3d6",
+    "_scripts/product_feeds.py": "48a21c417ee244258501b4397bb0e7bd04a252bea8f9ac224a964c8b31d8d1fa",
+    "_scripts/trending_feeds.py": "10bfa77602b26d014f50307eb416fd7a8ede06bd5d238c153e2a7a891f825406",
+    "_scripts/extract.py": "4b413a74b9ba4252c0db7f624f9db8ac3fc76875531a37699a198748099bb7ae",
+    "_scripts/themes.yaml": "21784a9361225f82c610eee05f3bb80641e86cf65745c715c1e01da924b88877",
+    "_scripts/semantic_text.py": "9dd324c463c455e6ed92fe00e42ec56fbb681469fa2fde57e37ec888d04aa411",
+    "docs/acceptance/p0-semantic-evidence-2026-11-10/evaluation-protocol-v2.json": "4bab3ef14e715ff0bffb5ba40262f91e4b2c99f48b8a70cdfcbbf39e54970f5f",
+    "docs/acceptance/p0-semantic-evidence-2026-11-10/development-exclusions-v2.json": "1639e6f5618d8004a9b92baa69eddcca448193f685d458ac8aa595b509a30740",
+    "_pipeline/semantic-lab/official_source_readiness_v1.py": "9b72c9f2706501be0fbbd3d6ddbab34f69408c0dba72e4202181452b45d9cacb",
+    "_pipeline/semantic-lab/official-source-readiness-v1/protocol.json": "97a9b681b1b41c4489cd20cb16368429a7ec51bd5e902f6a19dbcc379dbaf7e4",
+    "_pipeline/semantic-lab/official-source-readiness-v1/result.json": "c78f04febd8664ce2ae6d6beeeb7b047294e0b0cf4fe146dd27b5daba861564a"
+  }
+}

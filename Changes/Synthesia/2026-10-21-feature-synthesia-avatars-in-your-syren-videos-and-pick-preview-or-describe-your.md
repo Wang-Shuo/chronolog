@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: a357d12aa13bf8e19876d0009a9856d8ee135ebf6e8d8bfae158318d801a97de
+machine_hash: bfc090686236a08b1de73a9cb565719899212fb831cfe90979ab401d757c2b93
 product: synthesia
 product_name: Synthesia
 record:
@@ -46,8 +46,8 @@ record:
   title: Choose Synthesia Avatars for your Syren videos
   type: change
 related_changes:
-- '[[Changes/OpenClaw/2026-10-13-muse-wonder-meta-users-can-select-muse-wonder-with-text-and-image-input-and-max|Muse
-  Wonder. Meta users can select Muse Wonder with text and image input and max thinking]]'
+- '[[Changes/HeyGen/2026-10-13-here-s-what-s-new-in-heygen-this-month-admins-can-now-set-usage-limits-for-each|Here''s
+  what''s new in HeyGen this month]]'
 - '[[Changes/ElevenLabs/2026-10-19-video-to-music|Video to Music]]'
 - '[[Changes/ElevenLabs/2026-10-19-music|Music]]'
 source_release: '[[Releases/Synthesia/synthesia-2026-10-21-https-www-synthesia-io-updates-choose-synthesia-avatars-for-your-c9379ff4|synthesia-2026-10-21-https-www-synthesia-io-updates-choose-synthesia-avatars-for-your-c9379ff4]]'
@@ -61,6 +61,8 @@ type: change
 # Choose Synthesia Avatars for your Syren videos
 
 **Synthesia** · 2026-10-21 · [[Themes/multimodal|Multimodal Input]] · [Official source](https://www.synthesia.io/updates/choose-synthesia-avatars-for-your-syren-videos) · from [[Releases/Synthesia/synthesia-2026-10-21-https-www-synthesia-io-updates-choose-synthesia-avatars-for-your-c9379ff4|Choose Synthesia Avatars for your Syren videos]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -83,7 +85,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

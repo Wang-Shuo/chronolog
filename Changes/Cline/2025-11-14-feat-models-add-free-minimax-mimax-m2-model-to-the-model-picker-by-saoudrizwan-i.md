@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 587b504d4c488843c091a64f19c22b0a518ef4994f907d5428aead910b1d94ce
+machine_hash: a063d9766e0a200a4ede49c7b09df5397dabdea46054d67be689680c81594a7d
 product: cline
 product_name: Cline
 record:
@@ -54,8 +54,8 @@ record:
   title: 'feat(models): Add free minimax/mimax-m2 model to the model picker'
   type: change
 related_changes:
-- '[[Changes/Dify/2025-11-13-5-model-support-changes-in-1-10-0|5 Model Support changes
-  in 1.10.0]]'
+- '[[Changes/Codex CLI/2025-11-13-11-model-support-changes-in-rust-v0-58-0|11 Model
+  Support changes in rust-v0.58.0]]'
 - '[[Changes/GitHub Copilot CLI/2025-11-13-gpt-5-1-gpt-5-1-codex-and-gpt-5-1-codex-mini-are-now-available-in-github-copilot|GPT-5.1,
   GPT-5.1-Codex, and GPT-5.1-Codex-Mini are now available in GitHub Copilot CLI]]'
 - '[[Changes/Windsurf/2025-11-13-gpt-5-1-and-gpt-5-1-codex|GPT-5.1 and GPT-5.1-Codex]]'
@@ -70,6 +70,8 @@ type: change
 # feat(models): Add free minimax/mimax-m2 model to the model picker
 
 **Cline** · 2025-11-14 · [[Themes/model-support|Model Support]] · [Official source](https://github.com/cline/cline/releases/tag/v3.37.1) · from [[Releases/Cline/cline-2025-11-14-v3-37-1-github-262296929-a0676f84|v3.37.1]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -94,7 +96,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

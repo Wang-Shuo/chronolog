@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 10bbc8664c37afec4d8ef4820bbb6bf00bffe908e17192697429db39e9173e38
+machine_hash: d7b9bb7d0cb98ca6aa47c1043d82daa70dcfe7eef987bc3a025ff8c6d56eed80
 product: raycast
 product_name: Raycast
 record:
@@ -44,12 +44,11 @@ record:
   title: 'Flight Tracker: Don’t show it when the flight number matches aliases, Quicklinks…'
   type: change
 related_changes:
+- '[[Changes/Raycast/2022-04-20-search-screenshots|Search Screenshots]]'
 - '[[Changes/Notion/2022-05-10-integrate-your-workspace-with-census-rootly-bardeen-ai|Integrate
   your workspace with Census, Rootly & Bardeen.ai]]'
 - '[[Changes/Notion/2022-09-13-browse-through-a-page-s-images-from-one-place|Browse
   through a page’s images from one place]]'
-- '[[Changes/Raycast/2022-09-28-root-search-search-index-is-partially-rebuilt-after-each-triggered-search-result|Root
-  Search : Search index is partially rebuilt after each triggered search result]]'
 source_release: '[[Releases/Raycast/raycast-2023-02-01-macos-v1-1-47-0-2d2d6708|raycast-2023-02-01-macos-v1-1-47-0-2d2d6708]]'
 source_type: raycast_changelog
 theme: search-browsing
@@ -61,6 +60,8 @@ type: change
 # Flight Tracker: Don’t show it when the flight number matches aliases, Quicklinks…
 
 **Raycast** · 2023-02-01 · [[Themes/search-browsing|Search and Browsing]] · [Official source](https://www.raycast.com/changelog/macos-v1/1-47-0) · from [[Releases/Raycast/raycast-2023-02-01-macos-v1-1-47-0-2d2d6708|Raycast macos-v1 1.47.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -80,14 +81,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Search and Browsing
 
-- Earlier: 2022-09-28 · Raycast · [[Changes/Raycast/2022-09-28-root-search-search-index-is-partially-rebuilt-after-each-triggered-search-result|Root Search : Search index is partially rebuilt after each triggered search result]]
+- Earlier: 2022-09-13 · Notion · [[Changes/Notion/2022-09-13-browse-through-a-page-s-images-from-one-place|Browse through a page’s images from one place]]
 - Later: 2023-03-23 · ChatGPT · [[Changes/ChatGPT/2023-03-23-browsing-an-experimental-model-that-knows-when-and-how-to-browse-the-internet|Browsing: An experimental model that knows when and how to browse the internet]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-05-28 · Descript · [[Changes/Descript/2020-05-28-added-ability-to-batch-delete-ignore-search-results|Added ability to batch delete/ignore search results]]
+- Earliest classified record in the tracked set (unreviewed): 2020-05-28 · Descript · [[Changes/Descript/2020-05-28-added-ability-to-batch-delete-ignore-search-results|Added ability to batch delete/ignore search results]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

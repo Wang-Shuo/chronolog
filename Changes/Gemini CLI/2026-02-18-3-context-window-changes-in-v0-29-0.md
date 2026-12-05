@@ -1,31 +1,21 @@
 ---
 card_id: gemini-cli-2026-02-18-076fc9
 date: '2026-02-18'
-description: 'Gemini CLI · 2026-02-18 · Context Window: 3 changes in Release v0.29.0
+description: 'Gemini CLI · 2026-02-18 · Other changes: 3 changes in Release v0.29.0
   — feat(context): implement observation masking for tool outputs by @abhipatel12
   in…'
-diffusion:
-  first_in_tracked: '[[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click
-    to select a range]]'
-  inference: No adoption, equivalence, or causation claim.
-  lag_days: 2345
-  relation: same-theme-chronology
-  role: later-observed
-  scope: tracked-products-only
-  theme: context-window
-  tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 003a59003ba983c9dd6f8bc2a1d12e4f839c07d2fe0f13ecff682c752bf99b7a
+machine_hash: 69d225fbe1bfb796fc278a31cfd415562b5f71c234707804bcbf171a1eaa8dab
 product: gemini-cli
 product_name: Gemini CLI
 record:
   card_id: gemini-cli-2026-02-18-076fc9
   comparison: ''
   date: '2026-02-18'
-  description: 'Gemini CLI — Release v0.29.0: 3 Context Window changes'
+  description: 'Gemini CLI — Release v0.29.0: 3 other changes'
   evidence:
   - quote: 'feat(context): implement observation masking for tool outputs by @abhipatel12
       in https://github.com/google-gemini/gemini-cli/pull/18389'
@@ -44,27 +34,22 @@ record:
   slug: 3-context-window-changes-in-v0-29-0
   source_release: gemini-cli-2026-02-18-v0-29-0-github-287470100-0bac8990
   source_type: github_releases
-  theme: context-window
-  title: 3 Context Window changes in v0.29.0
+  theme: uncategorized
+  theme_resolution: semantic-boundary-review-v1
+  theme_review_reason: semantic boundary requires source-context review
+  title: 3 other changes in v0.29.0
   type: change
-related_changes:
-- '[[Changes/AnythingLLM/2026-02-18-2-context-window-changes-in-v1-11-0|2 Context
-  Window changes in v1.11.0]]'
-- '[[Changes/Codex CLI/2026-02-18-2-context-window-changes-in-rust-v0-104-0|2 Context
-  Window changes in rust-v0.104.0]]'
-- '[[Changes/Cursor/2026-02-18-cli-now-stores-conversation-transcripts-that-the-agent-can-use-as-context|CLI
-  now stores conversation transcripts that the agent can use as context]]'
 source_release: '[[Releases/Gemini CLI/gemini-cli-2026-02-18-v0-29-0-github-287470100-0bac8990|gemini-cli-2026-02-18-v0-29-0-github-287470100-0bac8990]]'
 source_type: github_releases
-theme: context-window
-title: 3 Context Window changes in v0.29.0
+theme: uncategorized
+title: 3 other changes in v0.29.0
 type: change
 ---
 
 <!-- chronolog:begin region="header" -->
-# 3 Context Window changes in v0.29.0
+# 3 other changes in v0.29.0
 
-**Gemini CLI** · 2026-02-18 · [[Themes/context-window|Context Window]] · Digest · [Official source](https://github.com/google-gemini/gemini-cli/releases/tag/v0.29.0) · from [[Releases/Gemini CLI/gemini-cli-2026-02-18-v0-29-0-github-287470100-0bac8990|Release v0.29.0]]
+**Gemini CLI** · 2026-02-18 · Other changes · Digest · [Official source](https://github.com/google-gemini/gemini-cli/releases/tag/v0.29.0) · from [[Releases/Gemini CLI/gemini-cli-2026-02-18-v0-29-0-github-287470100-0bac8990|Release v0.29.0]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -91,21 +76,16 @@ Source: https://github.com/google-gemini/gemini-cli/releases/tag/v0.29.0
 - [[Changes/Gemini CLI/2026-02-18-2-memory-and-personalization-changes-in-v0-29-0|2 Memory and Personalization changes in v0.29.0]] · Memory and Personalization
 - [[Changes/Gemini CLI/2026-02-18-8-agent-mode-changes-in-v0-29-0|8 Agent Mode changes in v0.29.0]] · Agent Mode
 - [[Changes/Gemini CLI/2026-02-18-feat-plan-add-positive-test-case-and-update-eval-stability-policy-by-jerop-in-ht|feat(plan): add positive test case and update eval stability policy]] · Reliability and Performance
-- [[Changes/Gemini CLI/2026-02-18-11-model-support-changes-in-v0-29-0|11 Model Support changes in v0.29.0]] · Model Support
 - [[Changes/Gemini CLI/2026-02-18-65-other-changes-in-v0-29-0|65 other changes in v0.29.0]] · Other changes
+- [[Changes/Gemini CLI/2026-02-18-11-model-support-changes-in-v0-29-0|11 other changes in v0.29.0]] · Other changes
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Context Window
 
-- Earlier: 2026-02-18 · Cursor · [[Changes/Cursor/2026-02-18-cli-now-stores-conversation-transcripts-that-the-agent-can-use-as-context|CLI now stores conversation transcripts that the agent can use as context]]
-- Later: 2026-02-19 · OpenCode · [[Changes/OpenCode/2026-02-19-core-emit-prompt-too-large-error-when-github-context-overflows|Core Emit PROMPT_TOO_LARGE error when GitHub context overflows]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
-## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

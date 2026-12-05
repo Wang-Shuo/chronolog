@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: pricing
-machine_hash: 0de46460acada794f05ad5a1663f6b44232afe88a13f800ab0a42afcd0b02fc7
+machine_hash: 57e820f0b7dfae3a7234b022993f4b2f6cdb6df2a7031b2d0489e4f6dd8f7a46
 product: recraft
 product_name: Recraft
 record:
@@ -58,6 +58,8 @@ type: change
 # **Cost per generation**: 2 credits
 
 **Recraft** · 2025-04-11 · [[Themes/pricing-model|Pricing Model]] · Pricing · [Official source](https://feedback.recraft.ai/changelog/new-external-model-imagen-3) · from [[Releases/Recraft/recraft-2025-04-11-68af336f04f92f1e13fdb0ed-f4326cca|New external model: Imagen 3]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -82,7 +84,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 060036cdd7c22153b406b1a893368cd2d21baac2c1d7d13663afe7f54870c358
+machine_hash: a306651dd9b9fca3ec2134c4c89f52a61e411066f6a020a2cfb77f06ee726e68
 product: ollama
 product_name: Ollama
 record:
@@ -43,12 +43,12 @@ record:
   title: 2 Image Generation changes in v0.14.3
   type: change
 related_changes:
-- '[[Changes/Ollama/2026-01-10-new-experimental-support-for-image-generation-models-powered-by-mlx|New
-  experimental support for image generation models, powered by MLX]]'
 - '[[Changes/Ollama/2026-01-14-experimental-image-generation-models-are-available-for-macos-and-linux-cuda-in-o|Experimental
   image generation models are available for macOS and Linux…]]'
 - '[[Changes/Z.ai API/2026-01-14-we-ve-launched-glm-image-a-state-of-the-art-image-generation-model-built-on-a-mu|We’ve
   launched GLM-Image, a state-of-the-art image generation model built…]]'
+- '[[Changes/Z.ai API/2026-01-14-the-update-significantly-enhances-performance-in-knowledge-intensive-scenarios-w|The
+  update significantly enhances performance in knowledge-intensive scenarios…]]'
 source_release: '[[Releases/Ollama/ollama-2026-01-16-v0-14-3-github-277461374-7553d9fc|ollama-2026-01-16-v0-14-3-github-277461374-7553d9fc]]'
 source_type: github_releases
 theme: image-generation
@@ -60,6 +60,8 @@ type: change
 # 2 Image Generation changes in v0.14.3
 
 **Ollama** · 2026-01-16 · [[Themes/image-generation|Image Generation]] · Digest · [Official source](https://github.com/ollama/ollama/releases/tag/v0.14.3) · from [[Releases/Ollama/ollama-2026-01-16-v0-14-3-github-277461374-7553d9fc|v0.14.3]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -77,20 +79,19 @@ Source: https://github.com/ollama/ollama/releases/tag/v0.14.3
 
 - [[Changes/Ollama/2026-01-16-2-model-support-changes-in-v0-14-3|2 Model Support changes in v0.14.3]] · Model Support
 - [[Changes/Ollama/2026-01-16-glm-4-7-flash-https-ollama-com-library-glm-4-7-flash-as-the-strongest-model-in-t|GLM-4.7-Flash((source link) As the strongest model…]] · Reliability and Performance
-- [[Changes/Ollama/2026-01-16-img-width-2904-height-1420-alt-ollama-screenshot-2026-01-20-at-23-41-54-2x-src-h|img…]] · Other changes
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Image Generation
 
-- Earlier: 2026-01-14 · Z.ai API · [[Changes/Z.ai API/2026-01-14-we-ve-launched-glm-image-a-state-of-the-art-image-generation-model-built-on-a-mu|We’ve launched GLM-Image, a state-of-the-art image generation model built…]]
+- Earlier: 2026-01-14 · Z.ai API · [[Changes/Z.ai API/2026-01-14-the-update-significantly-enhances-performance-in-knowledge-intensive-scenarios-w|The update significantly enhances performance in knowledge-intensive scenarios…]]
 - Later: 2026-01-22 · Cursor · [[Changes/Cursor/2026-01-22-image-generation|Image generation]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-06-26 · Descript · [[Changes/Descript/2023-06-26-text-to-image-generation|Text-to-image generation]]
+- Earliest classified record in the tracked set (unreviewed): 2023-06-26 · Descript · [[Changes/Descript/2023-06-26-text-to-image-generation|Text-to-image generation]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

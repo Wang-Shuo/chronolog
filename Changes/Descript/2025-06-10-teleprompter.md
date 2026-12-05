@@ -15,7 +15,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 3d495fb702f43d5fffc969777b60c8e0fff05b7ccba49ac41ac42a2789c3a2dc
+machine_hash: 7e3fdb96d8998ff31c48d42e904061377f66482e6eaf85e4c635aadb05c39f54
 product: descript
 product_name: Descript
 record:
@@ -93,6 +93,8 @@ type: change
 # Teleprompter
 
 **Descript** · 2025-06-10 · [[Themes/editor-experience|Editor Experience]] · Launch · [Official source](https://feedback.descript.com/changelog/release-roundupjune-10th-2025) · from [[Releases/Descript/descript-2025-06-10-6848be0d00a0835d070d7935-0982dfd9|Release roundup—June 10th, 2025]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -135,7 +137,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

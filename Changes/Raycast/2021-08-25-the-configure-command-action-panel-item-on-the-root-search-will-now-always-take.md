@@ -1,23 +1,23 @@
 ---
 card_id: raycast-2021-08-25-485125
 date: '2021-08-25'
-description: 'Raycast · 2021-08-25 · Editor Experience: The Configure Command action
-  panel item ( ⌘ ⇧ , ) on the root search will now always take you to the exact command
-  in…'
+description: 'Raycast · 2021-08-25 · Interface Experience: The Configure Command action
+  panel item ( ⌘ ⇧ , ) on the root search will now always take you to the exact command…'
 diffusion:
-  first_in_tracked: '[[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]'
+  first_in_tracked: '[[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed
+    Sidebar]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 1018
+  lag_days: 864
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
-  theme: editor-experience
+  theme: interface-experience
   tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 38f4852d25f9c64cdb5327c4b5614b6cf0ac06a9bc0a9e34d53d640796c08c42
+machine_hash: 1ef24cb5ae297058f98c4fea1e3eb9af9573b7aa08f3fef70239e968f22e0c91
 product: raycast
 product_name: Raycast
 record:
@@ -40,20 +40,21 @@ record:
   slug: the-configure-command-action-panel-item-on-the-root-search-will-now-always-take
   source_release: raycast-2021-08-25-macos-v1-1-22-0-74bc9705
   source_type: raycast_changelog
-  theme: editor-experience
+  theme: interface-experience
+  theme_resolution: semantic-boundary-review-v1
   title: The Configure Command action panel item ( ⌘ ⇧ , ) on the root search will
     now always…
   type: change
 related_changes:
-- '[[Changes/Notion/2021-07-27-write-run-code-in-notion-with-the-replit-embed|Write
-  & run code in Notion with the Replit embed]]'
-- '[[Changes/Descript/2021-08-10-tab-and-shift-tab-now-work-to-cycle-through-fields-in-the-inspector|TAB
-  and Shift-TAB now work to cycle through fields in the inspector]]'
-- '[[Changes/Notion/2021-08-10-buttons-across-the-notion-interface-can-now-be-highlighted-with-the-tab-key-and|Buttons
-  across the Notion interface can now be highlighted with the tab key…]]'
+- '[[Changes/Raycast/2021-07-29-2-interface-experience-changes-in-raycast-macos-v1-1-21-0|2
+  Interface Experience changes in Raycast macos-v1 1.21.0]]'
+- '[[Changes/Raycast/2021-07-29-root-search-add-support-for-detecting-apps-or-preferences-via-symlinked-folders|Root
+  Search : Add support for detecting apps or preferences via symlinked folders]]'
+- '[[Changes/Raycast/2021-08-25-3-interface-experience-changes-in-raycast-macos-v1-1-22-0|3
+  Interface Experience changes in Raycast macos-v1 1.22.0]]'
 source_release: '[[Releases/Raycast/raycast-2021-08-25-macos-v1-1-22-0-74bc9705|raycast-2021-08-25-macos-v1-1-22-0-74bc9705]]'
 source_type: raycast_changelog
-theme: editor-experience
+theme: interface-experience
 title: The Configure Command action panel item ( ⌘ ⇧ , ) on the root search will now
   always…
 type: change
@@ -62,7 +63,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # The Configure Command action panel item ( ⌘ ⇧ , ) on the root search will now always…
 
-**Raycast** · 2021-08-25 · [[Themes/editor-experience|Editor Experience]] · [Official source](https://www.raycast.com/changelog/macos-v1/1-22-0) · from [[Releases/Raycast/raycast-2021-08-25-macos-v1-1-22-0-74bc9705|Raycast macos-v1 1.22.0]]
+**Raycast** · 2021-08-25 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://www.raycast.com/changelog/macos-v1/1-22-0) · from [[Releases/Raycast/raycast-2021-08-25-macos-v1-1-22-0-74bc9705|Raycast macos-v1 1.22.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -84,16 +87,16 @@ type: change
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Editor Experience
+## Nearby in Interface Experience
 
-- Earlier: 2021-08-10 · Notion · [[Changes/Notion/2021-08-10-buttons-across-the-notion-interface-can-now-be-highlighted-with-the-tab-key-and|Buttons across the Notion interface can now be highlighted with the tab key…]]
-- Later: 2021-09-08 · Notion · [[Changes/Notion/2021-09-08-better-url-properties-in-databases|Better URL properties in databases]]
+- Earlier: 2021-07-29 · Raycast · [[Changes/Raycast/2021-07-29-root-search-add-support-for-detecting-apps-or-preferences-via-symlinked-folders|Root Search : Add support for detecting apps or preferences via symlinked folders]]
+- Later: 2021-09-08 · Descript · [[Changes/Descript/2021-09-08-studio-sound-improvements|Studio Sound improvements]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

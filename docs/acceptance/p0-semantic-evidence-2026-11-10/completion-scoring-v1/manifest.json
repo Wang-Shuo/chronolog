@@ -1,0 +1,14 @@
+{
+  "complete": true,
+  "full_tests": 762,
+  "targeted_tests": 62,
+  "artifacts_sha256": {
+    "completion-scoring-targeted-tests-v1.log": "11faa74f37c6979a4babdaf89d899b5cfc4ed030afdf2b05c1ca13d5fbdce52c",
+    "test_semantic_model.py": "306694537a0e6236e992845302d44cb0bb7e1194f97c208fa52b4f8fc904fc40",
+    "completion-scoring-full-tests-v1.log": "76dd0bd6af8880f3b8b7780f404bbb76de5d170077d5f295a71c6371cdd28d4f",
+    "score_semantic_classification.py": "1510e48fceab40a86081af184294d1c5f083f305cc549a562a66250d7d32f56f",
+    "manifest.json": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "semantic_candidates.py": "4cfc2d67451e976de78f7a36ea4260bb670856d70bf3967b5d592406f9c2b711",
+    "verification.json": "062da39609f1856c5e0fd16672ec7854d2f771e67c4c8531dd3b6a9532693334"
+  }
+}

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 66174da764576fee1e2c357bad7ab022a95f09adb26230cbc1f9b87e41c631b7
+machine_hash: 085063dcd675a8636e9a9f1449147267fbccc76ee259fb8c6603c02e4ed0df5d
 product: ollama
 product_name: Ollama
 record:
@@ -42,10 +42,10 @@ record:
   title: The macOS app is now a native application and starts much faster while requiring…
   type: change
 related_changes:
+- '[[Changes/Cline/2025-06-26-optimized-cline-to-work-with-the-claude-4-family-of-models-resulting-in-improved|Optimized
+  Cline to work with the Claude 4 family of models, resulting in improved…]]'
 - '[[Changes/Descript/2025-06-26-the-new-timeline-turned-on-for-all-users-if-you-need-extra-time-to-get-up-to-spe|The
   new timeline turned on for all users]]'
-- '[[Changes/Manus/2025-06-26-we-now-offer-two-specialized-modes-for-all-manus-paid-subscribers-choose-between|Introducing
-  Agent preference]]'
 - '[[Changes/Aider/2025-06-27-3-reliability-and-performance-changes-in-v0-85-0|3 Reliability
   and Performance changes in v0.85.0]]'
 source_release: '[[Releases/Ollama/ollama-2025-06-27-v0-9-4-github-228091794-9150f1fe|ollama-2025-06-27-v0-9-4-github-228091794-9150f1fe]]'
@@ -59,6 +59,8 @@ type: change
 # The macOS app is now a native application and starts much faster while requiring…
 
 **Ollama** · 2025-06-27 · [[Themes/reliability-performance|Reliability and Performance]] · [Official source](https://github.com/ollama/ollama/releases/tag/v0.9.4) · from [[Releases/Ollama/ollama-2025-06-27-v0-9-4-github-228091794-9150f1fe|v0.9.4]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,7 +88,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

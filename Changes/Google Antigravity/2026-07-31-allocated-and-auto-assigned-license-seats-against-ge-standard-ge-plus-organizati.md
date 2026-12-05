@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: pricing
-machine_hash: 30d0d344e2942607b3c3127ce7f63cfc8f3e23d3198e3e5f068072a4ebc15aac
+machine_hash: d54e306d021cb4d16f09f56a1ef3b756ea65a0c619b8bbdeccdbb1924fa324fb
 product: google-antigravity
 product_name: Google Antigravity
 record:
@@ -43,8 +43,8 @@ record:
   title: Allocated and auto-assigned license seats against GE-Standard & GE-Plus organization…
   type: change
 related_changes:
-- '[[Changes/ChatGPT/2026-07-29-research-rarely-happens-alone-chatgpt-for-academic-researchers-gives-faculty-and|ChatGPT
-  for Academic Researchers]]'
+- '[[Changes/Dify/2026-07-28-2-pricing-model-changes-in-1-16-1|2 Pricing Model changes
+  in 1.16.1]]'
 - '[[Changes/Runway/2026-07-30-api-responses-now-include-the-credit-cost-of-each-task-both-while-running-as-an|Task
   Cost API]]'
 - '[[Changes/Devin/2026-07-31-primary-billing-organization-attribution|Primary Billing
@@ -60,6 +60,8 @@ type: change
 # Allocated and auto-assigned license seats against GE-Standard & GE-Plus organization…
 
 **Google Antigravity** · 2026-07-31 · [[Themes/pricing-model|Pricing Model]] · Pricing · [Official source](https://antigravity.google/releases?tab=hub&version=2.5.0) · from [[Releases/Google Antigravity/google-antigravity-2026-07-31-rel-hub-2-5-0-d3956b02|HUB v2.5.0 — Enterprise sign-in: Gemini Enterprise accounts and Workforce Identity Federation]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -94,7 +96,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

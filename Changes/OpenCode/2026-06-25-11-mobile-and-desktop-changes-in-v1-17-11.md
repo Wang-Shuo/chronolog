@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: fd64f155054400c8ccd4f01e49046bec6b3cd8f3ac2f94e1b39c31f66afc5e2d
+machine_hash: 2bc1ec1a7cc7f9c770b344988bacbaec3f180a857591c0be6f18553ba095247d
 product: opencode
 product_name: OpenCode
 record:
@@ -62,8 +62,8 @@ record:
   title: 11 Mobile and Desktop changes in v1.17.11
   type: change
 related_changes:
-- '[[Changes/Wispr Flow/2026-06-24-let-flow-pick-the-right-microphone-automatically-desktop|Let
-  Flow pick the right microphone automatically (Desktop)]]'
+- '[[Changes/Wispr Flow/2026-06-24-keep-dictating-when-you-dock-your-laptop-clamshell-mode-desktop|Keep
+  dictating when you dock your laptop (clamshell mode) (Desktop)]]'
 - '[[Changes/Codex CLI/2026-06-25-26709-pac-4-add-macos-system-proxy-resolver-canvrno-oai|♯26709
   PAC 4 - Add macOS system proxy resolver @canvrno-oai]]'
 - '[[Changes/Dify/2026-06-25-install-it-on-any-platform-macos-linux-windows-with-a-single-command-and-no-acce|Install
@@ -79,6 +79,8 @@ type: change
 # 11 Mobile and Desktop changes in v1.17.11
 
 **OpenCode** · 2026-06-25 · [[Themes/mobile-desktop|Mobile and Desktop]] · Digest · [Official source](https://opencode.ai/changelog/v1.17.11) · from [[Releases/OpenCode/opencode-2026-06-25-v1-17-11-7c4dccff|v1.17.11]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -126,7 +128,7 @@ Source: https://opencode.ai/changelog/v1.17.11
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

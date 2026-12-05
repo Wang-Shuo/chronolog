@@ -7,7 +7,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 2e0262a31a5fe10e296d17f4208124d56da7b2f27b626e0168adb8fe002e2c78
+machine_hash: 54ebd12100e066d5a6dd50b50fc5374da6d17f1d1f81581d39c09ceb6ea37566
 product: raycast
 product_name: Raycast
 record:
@@ -60,7 +60,7 @@ type: change
 - [[Changes/Raycast/2021-10-13-command-1-9-shortcuts-now-work-as-expected-in-the-search-menu-items-command|Command + 1...9 shortcuts now work as expected in the Search Menu Items command]] · Interface Experience
 - [[Changes/Raycast/2021-10-13-extensions-api-store-beta|Extensions API & Store Beta]] · Apps and Integrations
 - [[Changes/Raycast/2021-10-13-you-can-now-use-search-browser-bookmark-as-a-fallback-command|Use Search Browser Bookmark as a Fallback Command]] · Developer Workflow
-- [[Changes/Raycast/2021-10-13-you-can-now-navigate-to-any-extension-in-preferences-directly-from-the-root-sear|Navigate to any extension in Preferences directly from the root search using the new…]] · Other changes
+- [[Changes/Raycast/2021-10-13-you-can-now-navigate-to-any-extension-in-preferences-directly-from-the-root-sear|Navigate to any extension in Preferences directly from the root search using the new…]] · Interface Experience
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->

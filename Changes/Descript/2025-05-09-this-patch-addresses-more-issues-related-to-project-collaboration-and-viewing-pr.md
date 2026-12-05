@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 63efa863270b22dea205edaf1988e1c0024302c22fa4fad161e4d1a3421a0906
+machine_hash: 932567ed0484cbcb6d7bf58b1fa798a7384555867ffc5924f3338061d1f1edd6
 product: descript
 product_name: Descript
 record:
@@ -43,10 +43,10 @@ record:
     projects
   type: change
 related_changes:
+- '[[Changes/Recraft/2025-05-06-step-3-reuse-and-share-styles|Step 3: Reuse and share
+  styles]]'
 - '[[Changes/Windsurf/2025-05-06-teams-features|Teams Features]]'
 - '[[Changes/Windsurf/2025-05-06-teams-conversation-sharing|Teams: Conversation Sharing]]'
-- '[[Changes/Midjourney/2025-05-07-we-re-preparing-to-do-a-new-community-idea-ranking-activity-later-this-week-befo|Share
-  your ideas!]]'
 source_release: '[[Releases/Descript/descript-2025-05-09-681e1f97306b2b7e48ddef53-56aa8267|descript-2025-05-09-681e1f97306b2b7e48ddef53-56aa8267]]'
 source_type: canny_changelog
 theme: collaboration
@@ -59,6 +59,8 @@ type: change
 # This patch addresses more issues related to project collaboration and viewing projects
 
 **Descript** · 2025-05-09 · [[Themes/collaboration|Collaboration]] · [Official source](https://feedback.descript.com/changelog/patch-release-11403) · from [[Releases/Descript/descript-2025-05-09-681e1f97306b2b7e48ddef53-56aa8267|Patch Release 114.0.3]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -74,14 +76,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Collaboration
 
-- Earlier: 2025-05-07 · Midjourney · [[Changes/Midjourney/2025-05-07-we-re-preparing-to-do-a-new-community-idea-ranking-activity-later-this-week-befo|Share your ideas!]]
+- Earlier: 2025-05-06 · Windsurf · [[Changes/Windsurf/2025-05-06-teams-conversation-sharing|Teams: Conversation Sharing]]
 - Later: 2025-05-09 · Lovable · [[Changes/Lovable/2025-05-09-project-visibility-settings-have-returned-to-team-workspaces-but-will-be-disable|Project visibility settings have returned to team workspaces, but will be disabled for now]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
+- Earliest classified record in the tracked set (unreviewed): 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

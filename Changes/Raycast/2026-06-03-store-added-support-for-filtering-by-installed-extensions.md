@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: f2e5d8465c19f41af503dd4454afff2b6bfa99cd31513e95594aff956b3ed0dd
+machine_hash: b04562cc32e96d745aa44f499a500f31df3736ee52b61a637eedf6b0d5452a4a
 product: raycast
 product_name: Raycast
 record:
@@ -61,6 +61,8 @@ type: change
 # Store : Added support for filtering by “Installed” extensions
 
 **Raycast** · 2026-06-03 · [[Themes/apps-integrations|Apps and Integrations]] · [Official source](https://www.raycast.com/changelog/windows/0-62) · from [[Releases/Raycast/raycast-2026-06-03-windows-0-62-00226600|Raycast windows 0.62]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -72,7 +74,7 @@ type: change
 <!-- chronolog:begin region="context" -->
 ## Also in this release
 
-- [[Changes/Raycast/2026-06-03-file-search-added-open-in-file-explorer-command-when-entering-a-file-path-in-the|File Search : Added “Open In File Explorer” command when entering a file path…]] · Developer Workflow
+- [[Changes/Raycast/2026-06-03-file-search-added-open-in-file-explorer-command-when-entering-a-file-path-in-the|File Search : Added “Open In File Explorer” command when entering a file path…]] · Interface Experience
 - [[Changes/Raycast/2026-06-03-2-interface-experience-changes-in-raycast-windows-0-62|2 Interface Experience changes in Raycast windows 0.62]] · Interface Experience
 - [[Changes/Raycast/2026-06-03-11-other-changes-in-raycast-windows-0-62|11 other changes in Raycast windows 0.62]] · Other changes
 <!-- chronolog:end -->
@@ -87,7 +89,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

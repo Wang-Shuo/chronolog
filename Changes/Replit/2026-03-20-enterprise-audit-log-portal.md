@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: expansion
-machine_hash: 568882a62449374b1e14b338609527b7d6cb0c28ef5059fb9720894239d22f1b
+machine_hash: 1efdba01c7e4d515f02fc135767ad786a724f83aef978fa79f9a21542d13782e
 product: replit
 product_name: Replit
 record:
@@ -63,6 +63,8 @@ type: change
 # Enterprise Audit Log Portal
 
 **Replit** · 2026-03-20 · [[Themes/enterprise-admin|Enterprise and Administration]] · Expansion · [Official source](https://docs.replit.com/updates/2026/03/20/changelog) · from [[Releases/Replit/replit-2026-03-20-2026-03-20-d0928006|Replit updates — 2026-03-20]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -89,7 +91,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
+- Earliest classified record in the tracked set (unreviewed): 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

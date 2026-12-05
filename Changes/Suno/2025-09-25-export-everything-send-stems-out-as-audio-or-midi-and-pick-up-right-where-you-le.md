@@ -4,10 +4,10 @@ date: '2025-09-25'
 description: 'Suno · 2025-09-25 · Music Generation: Export everything → Send stems
   out as audio or MIDI and pick up right where you left off in your DAW.'
 diffusion:
-  first_in_tracked: '[[Changes/Descript/2019-12-18-makes-it-easier-to-work-with-music-at-the-top-of-a-composition|Drag
-    pinned tracks into negative time -]]'
+  first_in_tracked: '[[Changes/Descript/2022-06-02-replace-script-track|Replace script
+    track]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 2108
+  lag_days: 1211
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: f21bea67c3ecb6a5831ef4f05ad8ba7d96fe896384cc9532f7f163fc710652a4
+machine_hash: 88eb00b311903df5511310103fc97b96eb051bd154a25f00837f322169d38797
 product: suno
 product_name: Suno
 record:
@@ -53,8 +53,8 @@ record:
     you left…
   type: change
 related_changes:
-- '[[Changes/Superwhisper/2025-08-20-media-pause-super-mode-improvements|Media Pause
-  & Super Mode Improvements]]'
+- '[[Changes/Suno/2025-06-03-song-editor-you-can-reorder-rewrite-and-remake-your-track-section-by-section-dir|Song
+  Editor : you can reorder, rewrite, and remake your track section by section…]]'
 - '[[Changes/Suno/2025-09-22-introducing-hooks-a-new-way-to-bring-your-suno-songs-to-life-through-short-form|Introducing
   Hooks!]]'
 - '[[Changes/Suno/2025-09-23-here-s-what-s-better|Here’s what’s better]]'
@@ -70,6 +70,8 @@ type: change
 # Export everything → Send stems out as audio or MIDI and pick up right where you left…
 
 **Suno** · 2025-09-25 · [[Themes/music-generation|Music Generation]] · [Official source](https://suno.com/release-notes/introducing-suno-studio) · from [[Releases/Suno/suno-2025-09-25-e-introducing-suno-studio-8fa9ba67|Introducing Suno Studio]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -96,7 +98,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-12-18 · Descript · [[Changes/Descript/2019-12-18-makes-it-easier-to-work-with-music-at-the-top-of-a-composition|Drag pinned tracks into negative time -]]
+- Earliest classified record in the tracked set (unreviewed): 2022-06-02 · Descript · [[Changes/Descript/2022-06-02-replace-script-track|Replace script track]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

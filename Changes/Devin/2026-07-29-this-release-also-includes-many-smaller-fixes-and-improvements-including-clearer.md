@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 3beb1197602946f9bc58e9ca971793bbaec0c04e121c51fa418f7fd182eceb01
+machine_hash: 1b12e4ec6c24ebef6174d3d7ade64899cd8fc2a036a7e5154c260199df0054e9
 product: devin
 product_name: Devin
 record:
@@ -57,10 +57,10 @@ record:
     clearer…
   type: change
 related_changes:
+- '[[Changes/OpenCode/2026-07-28-2-apps-and-integrations-changes-in-v1-18-8|2 Apps
+  and Integrations changes in v1.18.8]]'
 - '[[Changes/OpenCode/2026-07-28-core-restored-compatibility-with-legacy-mcp-sdk-clients|Core
   Restored compatibility with legacy MCP SDK clients]]'
-- '[[Changes/ChatGPT/2026-07-29-we-re-beginning-to-roll-out-sign-in-with-chatgpt-across-select-plugins-and-partn|Sign
-  in with ChatGPT]]'
 - '[[Changes/Codex CLI/2026-07-29-47-apps-and-integrations-changes-in-rust-v0-146-0|47
   Apps and Integrations changes in rust-v0.146.0]]'
 source_release: '[[Releases/Devin/devin-2026-07-29-2026-07-29-599fab6b|devin-2026-07-29-2026-07-29-599fab6b]]'
@@ -74,6 +74,8 @@ type: change
 # This release also includes many smaller fixes and improvements, including clearer…
 
 **Devin** · 2026-07-29 · [[Themes/apps-integrations|Apps and Integrations]] · [Official source](https://docs.devin.ai/release-notes/2026) · from [[Releases/Devin/devin-2026-07-29-2026-07-29-599fab6b|Devin updates — 2026-07-29]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -105,7 +107,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

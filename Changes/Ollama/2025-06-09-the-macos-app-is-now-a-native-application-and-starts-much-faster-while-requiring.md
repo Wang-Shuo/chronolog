@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 2e5853d9c083c5af3551615cb50c183fc639e109a0b519174f2fcd7ad1e603d8
+machine_hash: 6b6a9e5f30fe186da433dc3c7b9d94f6013d7f1bb79235e1e2bc23cf355c380d
 product: ollama
 product_name: Ollama
 record:
@@ -42,8 +42,8 @@ record:
   title: The macOS app is now a native application and starts much faster while requiring…
   type: change
 related_changes:
-- '[[Changes/Synthesia/2025-06-04-today-we-re-excited-to-roll-out-three-enterprise-grade-upgrades-that-help-you-wo|Enterprise
-  Update: Avatar Sharing, Bulk Actions & JIT Provisioning]]'
+- '[[Changes/Cursor/2025-06-04-faster-responses-with-parallel-tool-calls|Faster responses
+  with parallel tool calls]]'
 - '[[Changes/Descript/2025-06-05-a-note-on-releases|A note on releases]]'
 - '[[Changes/Superwhisper/2025-06-05-custom-providers-performance-tracking|Custom
   Providers & Performance Tracking]]'
@@ -58,6 +58,8 @@ type: change
 # The macOS app is now a native application and starts much faster while requiring…
 
 **Ollama** · 2025-06-09 · [[Themes/reliability-performance|Reliability and Performance]] · [Official source](https://github.com/ollama/ollama/releases/tag/v0.9.1) · from [[Releases/Ollama/ollama-2025-06-09-v0-9-1-github-224087817-76ffb3c8|v0.9.1]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -85,7 +87,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

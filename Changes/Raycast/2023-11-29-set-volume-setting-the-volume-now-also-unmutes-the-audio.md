@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: af307c2bbd520e86317d85d9fe284adcb977eed0adca23025bf39216716af7b1
+machine_hash: 95d5d3da6663271b0321b539d406c681a7adb584ecb02d5bf8061fb68cf2849f
 product: raycast
 product_name: Raycast
 record:
@@ -57,6 +57,8 @@ type: change
 # Set Volume: Setting the volume now also unmutes the audio
 
 **Raycast** · 2023-11-29 · [[Themes/voice|Voice and Audio]] · [Official source](https://www.raycast.com/changelog/macos-v1/1-63-0) · from [[Releases/Raycast/raycast-2023-11-29-macos-v1-1-63-0-8782129a|Raycast macos-v1 1.63.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -85,7 +87,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

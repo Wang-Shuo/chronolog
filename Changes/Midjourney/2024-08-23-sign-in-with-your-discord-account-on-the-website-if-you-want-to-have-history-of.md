@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 951eeac88868834be42bde269b61f027d98642cd470de87c0df5d6a2828672d9
+machine_hash: e94bae2c80d278e58c1a11a292c21ef5e82c40cf3f4988c4b6d09d311d915912
 product: midjourney
 product_name: Midjourney
 record:
@@ -60,6 +60,8 @@ type: change
 # Sign in with your discord account on the website if you want to have history…
 
 **Midjourney** · 2024-08-23 · [[Themes/account-access|Account and Access]] · [Official source](https://updates.midjourney.com/the-web-is-open-to-all/) · from [[Releases/Midjourney/midjourney-2024-08-23-https-updates-midjourney-com-the-web-is-open-to-all-0e7eba04|The web is open to all!]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -82,7 +84,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

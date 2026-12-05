@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: launch
-machine_hash: f99ed0a0d1ac453e70a9cdc20d62a23c76bb80c120fd4bfbd0b894a4b52a6617
+machine_hash: b7a9f565af340fff34121e3888a8e808f7b073a4f45f9a3cb625cdc270173dff
 product: elevenlabs
 product_name: ElevenLabs
 record:
@@ -116,6 +116,8 @@ type: change
 # ElevenAgents
 
 **ElevenLabs** · 2026-03-02 · [[Themes/agent-mode|Agent Mode]] · Launch · [Official source](https://elevenlabs.io/docs/changelog/2026/3/2) · from [[Releases/ElevenLabs/elevenlabs-2026-03-02-2026-03-02-97fa6f5d|ElevenLabs updates — 2026-03-02]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -173,7 +175,6 @@ type: change
 - [[Changes/ElevenLabs/2026-03-02-python-sdk|Python SDK]] · Apps and Integrations
 - [[Changes/ElevenLabs/2026-03-02-audio-native|Audio Native]] · Voice and Audio
 - [[Changes/ElevenLabs/2026-03-02-new-schemas|New Schemas]] · Agent Mode
-- [[Changes/ElevenLabs/2026-03-02-sdk-releases|SDK Releases]] · Apps and Integrations
 - [[Changes/ElevenLabs/2026-03-02-voices-cb334d|Voices]] · Voice and Audio
 - [[Changes/ElevenLabs/2026-03-02-music|Music]] · Voice and Audio
 <!-- chronolog:end -->
@@ -182,13 +183,13 @@ type: change
 ## Nearby in Agent Mode
 
 - Earlier: 2026-03-02 · Codex CLI · [[Changes/Codex CLI/2026-03-02-2-agent-mode-changes-in-rust-v0-107-0|2 Agent Mode changes in rust-v0.107.0]]
-- Later: 2026-03-03 · Cline · [[Changes/Cline/2026-03-03-add-user-agent-header-to-requests-sent-to-the-cline-backend|Add User-Agent header to requests sent to the Cline backend]]
+- Later: 2026-03-03 · Cursor · [[Changes/Cursor/2026-03-03-improved-reliability-for-longer-running-agent-sessions|Improved reliability for longer-running agent sessions]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

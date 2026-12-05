@@ -1,26 +1,41 @@
 themes:
   - slug: agent-mode
     display_name: Agent Mode
+    definition: Software agents that plan or execute tasks, use tools, or delegate work with user-defined oversight.
+    excludes: HTTP User-Agent headers, human support agents, and incidental agent names in URLs or author handles.
+    exclude_patterns: ['\buser[-_ ]agents?\b', '\b(?:customer[- ]service|support|sales|real[- ]estate) agents?\b']
     aliases: [agent, agents, agentic, autonomous-agent, shell-command, subagent, subagents, auto-mode, background-agent, cloud-agent]
     category: paradigm
     status: official
   - slug: context-window
     display_name: Context Window
+    definition: Capacity, selection, compaction, retention, or provision of input context for an AI interaction.
+    excludes: Token billing, arbitrary code variables, and generic background information.
+    exclude_patterns: ['\b(?:feat|fix|refactor|chore)\(context\):', '\b(?:right )?in context\b']
     aliases: [context, long-context, context-length, context-expansion, tokens]
     category: capability
     status: official
   - slug: pricing-model
     display_name: Pricing Model
-    aliases: [pricing, billing, subscription, usage-based]
+    definition: Product prices, paid plans, billed usage, billing visibility, credits, and paid or free usage entitlements. Client cost estimates are distinct from billed prices.
+    excludes: Message-channel or event subscriptions, shopping prices, and the word model in a pricing model is not model support.
+    exclude_patterns: ['\b(?:channel|event|message|topic|notification|websocket|pubsub)[-_ ]subscriptions?(?=$|[^a-z])', '\bsubscriptions?[-_ ](?:queries|listeners|callbacks|events)\b']
+    aliases: [pricing, billing, subscription, subscriptions, paid-plan, invoice, usage-based]
     category: business
     status: official
   - slug: model-support
     display_name: Model Support
+    definition: Availability, selection, compatibility, or behavior of AI models in the tracked product.
+    excludes: Data schemas, ORM models, business or pricing models, and model names present only in links or author attribution.
+    primary_boundary: A named model launch remains Model Support when its benefits include speed, vision, voice, video, or agents. An incidental model name in another capability's change is only context. Provider connectivity without a model change is Apps and Integrations.
+    exclude_patterns: ['\b(?:data|database|domain|business|pricing|billing|subscription|permission|threat|mental|view|pydantic|sqlalchemy|orm)[-_ ]models?(?=$|[^a-z])', '\bmodel[- ]view[- ]controller\b', '\b(?:GEMINI|CLAUDE|AGENTS)\.md\b']
     aliases: [model, models, gemini, llm, gpt-4, gpt-4o, gpt-4.1, gpt-4.5, gpt-5, gpt-5.1, gpt-5.2, claude-3, claude-opus, claude-sonnet, sonnet, opus]
     category: capability
     status: official
   - slug: editor-experience
     display_name: Editor Experience
+    definition: Editing authored content, including completions, inline edits, diffs, cursor movements, and text, script, or timeline editing tools.
+    excludes: General tabs, menus, animations, and notifications; generative media transformations belong to the relevant generation theme.
     aliases: [editor, autocomplete, completion, ide, tab, inline-edit, code-edit, cmd-k, copilot-plus-plus, cursor-prediction]
     category: workflow
     status: official
@@ -29,128 +44,177 @@ themes:
   # "rolling out to Plus and Team users on iOS" does not decide the theme.
   - slug: collaboration
     display_name: Collaboration
+    definition: People sharing work, inviting collaborators, assigning sharing permissions, or editing together.
+    excludes: Internal shared state, code reuse, and a paid plan merely named Team.
+    exclude_patterns: ['\bshared (?:history|query|startup|cache|auth|controller|response|rag|domain|entity|entities|library|libraries|code)\b']
     aliases: [collaboration, sharing, multiplayer, shared-folders]
     context_aliases: [team, teams]
     category: workflow
     status: official
   - slug: multimodal
     display_name: Multimodal Input
+    definition: Providing or understanding images, screens, camera feeds, and mixed media as model input.
+    excludes: Generating images or video, embedded demonstration media, and interface controls without a new input capability.
     aliases: [multimodal, vision, image-input, screen-sharing, screen-share, camera]
     category: capability
     status: official
   - slug: voice
     display_name: Voice and Audio
-    aliases: [voice, audio, dictation, speech-to-text, transcription, spoken]
+    definition: Speech and audio recording, playback, dictation, transcription, speech generation, and spoken conversation behavior.
+    excludes: New named model launches, interface-only controls, and audio used as one component of video production.
+    aliases: [voice, audio, dictation, dictations, speech-to-text, transcription, spoken]
     category: capability
     status: official
   - slug: memory
     display_name: Memory and Personalization
+    definition: Saved user preferences, instructions, or facts that personalize later interactions, including explicit product memory tools.
+    excludes: RAM, GPU memory, heap allocation, cache footprints, one-off instructions, developer project rule-file loading, and account isolation statements that do not change memory behavior.
     aliases: [memory, memories, personalization, custom-instructions, personality]
     # In these developer tools' changelogs a bare "memory" is RAM; the theme needs a
     # product-memory context (memories, auto-memory, /memory, memory files, …).
-    resource_sense_products: [claude-code, cursor, ollama]
+    resource_sense_products: [claude-code, cursor, ollama, lm-studio]
     category: capability
     status: official
   - slug: image-generation
     display_name: Image Generation
+    definition: Creating, editing, transforming, upscaling, or vectorizing images and visual artwork.
+    excludes: Image input understanding, image library management, and newly launched named models.
     aliases: [image-generation, generate-images, generated-images, dall-e, gpt-image, image-library]
     category: capability
     status: official
   - slug: video-generation
     display_name: Video Generation
+    definition: Creating, editing, transforming, or composing videos, avatars, scenes, motion, and video production assets.
+    excludes: Standalone player controls, generic interface polish, and newly launched named models.
     aliases: [video-generation, generate-videos, generated-video, text-to-video, image-to-video, video-to-video, video-editing, motion-brush, camera-control]
     category: capability
     status: official
   - slug: music-generation
     display_name: Music Generation
+    definition: Creating or transforming music, songs, lyrics, or stems as the primary announced capability.
+    excludes: Stock media, playback and recording controls, library management, and music mentioned as one asset in a video or other output workflow.
     aliases: [music-generation, generate-music, song-generation, songwriting, song-editor, stem-extraction, stem-separation, remix-song, song, songs, music, lyrics, stems, remaster]
     category: capability
     status: official
   - slug: presentation-creation
     display_name: Presentation Creation
+    definition: Creating or transforming slide decks and presentations.
+    excludes: Integration with presentation software and generic application controls.
     aliases: [presentation, presentations, slide-deck, powerpoint, google-slides]
     category: capability
     status: official
   - slug: meeting-notes
     display_name: Meeting Notes
+    definition: Capturing, summarizing, or organizing meeting-specific notes, transcripts, and meeting follow-up.
+    excludes: Connecting meeting notes to external services and general dictation outside meetings.
     aliases: [meeting-notes, meeting-note, meeting-transcript, meeting-summary, meeting-summaries, meeting-brief, meeting-briefs]
     category: workflow
     status: official
   - slug: search-browsing
     display_name: Search and Browsing
+    definition: Searching, fetching, or browsing external information and web pages, including deep research and retrieval results.
+    excludes: Searching the application's own navigation or settings.
     aliases: [web-search, browsing, browse, deep-research, search-results, shopping-research, search-api, search-engine]
     category: capability
     status: official
   - slug: apps-integrations
     display_name: Apps and Integrations
+    definition: APIs, SDKs, plugins, MCP, external providers and services, webhooks, connector interoperability, and embedding the product elsewhere.
+    excludes: Internal dependencies, refactoring, tests, and CI. An API that newly enables autonomous execution can instead belong to Agent Mode when agency is the primary change.
     aliases: [app-directory, connectors, connector, plugins, plugin, integration, integrations, mcp]
     context_aliases: [apps]
     category: ecosystem
     status: official
   - slug: safety-privacy
     display_name: Safety and Privacy
+    definition: Vulnerabilities, sandbox or consent boundaries, dangerous action permissions, data protection, moderation, and abuse controls.
+    excludes: Account authentication flows, organization role or provisioning policy, and interface-only presentation of permission prompts.
     aliases: [safety, privacy, security, vulnerability, lockdown, parental-controls, age-prediction, data-protection]
     category: trust
     status: official
   - slug: enterprise-admin
     display_name: Enterprise and Administration
+    definition: Organization administration, SSO or SCIM provisioning, seat and member policy, audit and compliance controls, central defaults, and organizational deployment.
+    excludes: An audience merely named Enterprise and personal account authentication.
     aliases: [administrator, admins, admin-controls, workspace-controls]
     context_aliases: [enterprise, business-plan, education-plan]
     category: business
     status: official
   - slug: mobile-desktop
     display_name: Mobile and Desktop
+    definition: Native client launch, availability, installation, and operating-system or device compatibility.
+    excludes: Specific feature changes that happen on a platform, and interface styling or controls.
     aliases: [windows-desktop, whatsapp, carplay]
     context_aliases: [mobile, desktop, ios, android, macos, ipad, iphone, apple-watch]
     category: platform
     status: official
   - slug: interface-experience
     display_name: Interface Experience
+    definition: General navigation, tabs, menus, dialogs, buttons, pickers, notifications, layout, animations, keyboard actions, and status presentation.
+    primary_boundary: Interface polish stays here. A control introducing a substantive new capability can belong to that capability; controls that manipulate authored content belong to Editor Experience.
     aliases: [user-interface, sidebar, navigation, keyboard-shortcut, keybinding, picker, menu, composer-ui, hotkey, full-screen, fullscreen, status-line, prompt-footer]
     category: workflow
     status: official
   - slug: developer-workflow
     display_name: Developer Workflow
+    definition: Git, terminals, repositories, debugging, tests, CI, build tooling, internal refactoring and dependencies, developer telemetry, and development environments.
+    excludes: Consumer-facing SDK or API interoperability, documentation-only instructions, and filenames or contributor metadata without a described change.
     aliases: [terminal, language-server, lsp, pull-request, code-review, code-intelligence, developer-tools, worktree, dev-container, remote-ssh, wsl, linter, debugging]
     category: workflow
     status: official
   - slug: file-data
     display_name: Files and Data
+    definition: Import, export, upload, storage, management, analysis, or generation of files, documents, tables, datasets, and asset libraries.
+    excludes: Documentation-only edits, arbitrary code paths, and media generation covered by a more specific theme.
     aliases: [file-upload, file-library, data-analysis, spreadsheets, documents, pdf-export, canvas]
     category: capability
     status: official
   - slug: account-access
     display_name: Account and Access
-    aliases: [login, sign-in, authentication, oauth, account-security, account-controls]
+    definition: Personal account login, logout, switching, authentication tokens, credentials, identity, and access lifecycle.
+    excludes: Data merely saved to an account and organizational SSO provisioning.
+    aliases: [login, sign-in, authentication, oauth, account-security, account-controls, account-switching, switch-accounts]
     category: platform
     status: official
   - slug: reliability-performance
     display_name: Reliability and Performance
+    definition: Runtime speed, latency, resource or RAM use, crashes, availability, networking, recovery, and general operational correctness.
+    primary_boundary: Cross-cutting runtime and reliability changes belong here. A fix to a specific capability usually retains that capability. Benefits claimed for a newly launched model do not override Model Support.
     aliases: [performance, latency, faster, speed, responsiveness, stability]
     category: quality
     status: official
   - slug: automation-scheduling
     display_name: Automation and Scheduling
+    definition: Trigger-based workflows, recurring or scheduled tasks, cron, and automation orchestration.
+    excludes: Agent autonomy without a schedule or trigger change, and connecting to an automation service when interoperability is the primary change.
     aliases: [automation, automations, scheduled-task, scheduled-tasks, recurring-prompt, cron, scheduler, automate]
     category: workflow
     status: official
   - slug: projects-workspaces
     display_name: Projects and Workspaces
+    definition: Persistent project, conversation, or session organization, branches, reusable project context and rules, workspaces, and session restoration.
+    excludes: General chat interface controls and user-wide personalization.
     aliases: [project-workspace, chat-project, conversation-branch, session-history, project-context]
     category: workflow
     status: official
   - slug: accessibility-localization
     display_name: Accessibility and Localization
+    definition: Assistive technology, keyboard and screen-reader accessibility, interface translation, locales, and language availability.
+    excludes: Multilingual quality of a newly released model and language-specific speech generation when audio behavior is the main change.
     aliases: [accessibility, localization, screen-reader, language-pack, japanese-ime, internationalization]
     category: quality
     status: official
   - slug: learning-tools
     display_name: Learning Tools
+    definition: Guided learning, study activities, quizzes, tutoring, and educational explanations as a product experience.
+    excludes: Marketing courses and general developer documentation.
     aliases: [study-mode, learning-experience, socratic]
     category: capability
     status: official
   - slug: artifact-creation
     display_name: Artifact Creation
+    definition: Generating interactive websites, apps, prototypes, charts, and runnable artifacts.
+    excludes: File export and pure slides, images, or videos covered by their specific themes.
     aliases: [interactive-website, site-builder, create-sites, generated-artifacts]
     category: capability
     status: official
@@ -158,6 +222,7 @@ themes:
   # "Other changes" digest. No aliases, no theme page, never a review decision target.
   - slug: uncategorized
     display_name: Other changes
+    definition: A real announced change with insufficient evidence for one primary theme, an event outside the taxonomy, or unrelated substantive changes with no primary one.
     aliases: []
     category: other
     status: holding

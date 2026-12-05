@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: d969e91eb337b1339cc12ec5197c2b8df2213c6322efef1660149c7c5de4737f
+machine_hash: 47bdeac1bc07629c38e3cb74b4cc01d10ccd2fa5ddfbe0e4a1f690ac24eda549
 product: cline
 product_name: Cline
 record:
@@ -51,8 +51,8 @@ record:
   title: 2 Context Window changes in v4.1.20
   type: change
 related_changes:
-- '[[Changes/OpenClaw/2026-09-19-20-context-window-changes-in-v2026-9-5|20 Context
-  Window changes in v2026.9.5]]'
+- '[[Changes/Lovable/2026-09-18-type-or-to-add-context-and-skills-where-you-type|Type
+  @ or / to add context and skills where you type]]'
 - '[[Changes/Devin/2026-09-21-rotate-bitbucket-data-center-tokens|Rotate Bitbucket
   Data Center Tokens]]'
 - '[[Changes/Open WebUI/2026-09-21-3-context-window-changes-in-v0-11-4|3 Context Window
@@ -68,6 +68,8 @@ type: change
 # 2 Context Window changes in v4.1.20
 
 **Cline** · 2026-09-22 · [[Themes/context-window|Context Window]] · Digest · [Official source](https://github.com/cline/cline/releases/tag/v4.1.20) · from [[Releases/Cline/cline-2026-09-22-v4-1-20-github-394105689-95df91cb|v4.1.20]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -95,13 +97,13 @@ Source: https://github.com/cline/cline/releases/tag/v4.1.20
 ## Nearby in Context Window
 
 - Earlier: 2026-09-21 · Open WebUI · [[Changes/Open WebUI/2026-09-21-3-context-window-changes-in-v0-11-4|3 Context Window changes in v0.11.4]]
-- Later: 2026-09-22 · Codex CLI · [[Changes/Codex CLI/2026-09-22-17-context-window-changes-in-rust-v0-156-0|17 Context Window changes in rust-v0.156.0]]
+- Later: 2026-09-23 · Devin · [[Changes/Devin/2026-09-23-microsoft-teams-commands-context-and-dm-cards|Microsoft Teams: Commands, Context and DM Cards]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

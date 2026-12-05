@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: e38e5dfbeeeca6f2aa9e74ed9e046200d85e2a957f5143a1854b5ab4ef0ff722
+machine_hash: c746b6e9accfbfce673b27b918c2685bd0644fbf45166748c67d343873de429e
 product: cline
 product_name: Cline
 record:
@@ -60,6 +60,8 @@ type: change
 # Add VS Code LM API provider to run models provided by other VS Code extensions…
 
 **Cline** · 2025-01-21 · [[Themes/model-support|Model Support]] · [Official source](https://github.com/cline/cline/releases/tag/v3.2.0) · from [[Releases/Cline/cline-2025-01-21-v3-2-0-github-195907436-b610f726|v3.2.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -85,7 +87,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

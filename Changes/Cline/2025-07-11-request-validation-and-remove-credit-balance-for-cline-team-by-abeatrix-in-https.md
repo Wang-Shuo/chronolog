@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: a8c93d4897a48e9646f15c96619a26aae0441dbd704d20c23a6d5b097f30773f
+machine_hash: bc060338d21bb682eaa31485f26512592605eb3ad5c02cf4d8be1f8c4312ade9
 product: cline
 product_name: Cline
 record:
@@ -57,6 +57,8 @@ type: change
 # Request validation and remove credit balance for cline team
 
 **Cline** · 2025-07-11 · [[Themes/collaboration|Collaboration]] · [Official source](https://github.com/cline/cline/releases/tag/v3.18.12) · from [[Releases/Cline/cline-2025-07-11-v3-18-12-github-231654662-57423044|v3.18.12]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -82,7 +84,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
+- Earliest classified record in the tracked set (unreviewed): 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

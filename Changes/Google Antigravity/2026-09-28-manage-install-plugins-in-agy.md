@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: f31551722289d53306650ba5922449c21f56f5c40d0c8c37767a7108d7687f91
+machine_hash: 1e0098f502d1e48431facc083381c7a692cd952d815cf30bf82261707284f840
 product: google-antigravity
 product_name: Google Antigravity
 record:
@@ -44,9 +44,10 @@ record:
   title: Manage & Install plugins in AGY
   type: change
 related_changes:
+- '[[Changes/Claude Code/2026-09-28-8-apps-and-integrations-changes-in-v2-1-284|8
+  Apps and Integrations changes in v2.1.284]]'
 - '[[Changes/Codex CLI/2026-09-28-13-apps-and-integrations-changes-in-rust-v0-158-0|13
   Apps and Integrations changes in rust-v0.158.0]]'
-- '[[Changes/ElevenLabs/2026-09-28-sdk-releases|SDK releases]]'
 - '[[Changes/GitHub Copilot CLI/2026-09-28-4-apps-and-integrations-changes-in-v1-0-89|4
   Apps and Integrations changes in v1.0.89]]'
 source_release: '[[Releases/Google Antigravity/google-antigravity-2026-09-28-rel-hub-2-18-1-a2b7b3a3|google-antigravity-2026-09-28-rel-hub-2-18-1-a2b7b3a3]]'
@@ -60,6 +61,8 @@ type: change
 # Manage & Install plugins in AGY
 
 **Google Antigravity** · 2026-09-28 · [[Themes/apps-integrations|Apps and Integrations]] · Launch · [Official source](https://antigravity.google/releases?tab=hub&version=2.18.1) · from [[Releases/Google Antigravity/google-antigravity-2026-09-28-rel-hub-2-18-1-a2b7b3a3|HUB v2.18.1 — Manage & Install plugins in AGY]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -93,7 +96,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

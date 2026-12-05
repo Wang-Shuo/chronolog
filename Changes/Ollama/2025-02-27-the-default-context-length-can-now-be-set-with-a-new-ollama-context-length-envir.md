@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 3f3c125d582cffbb9743193e635c310ca3e8c9bd5e7aa518a704f7cfc41f0e3a
+machine_hash: d146e28b48f2aa36ce8f8a4ca6dfbe84aa2e00287209389c6ef6bd4850a77186
 product: ollama
 product_name: Ollama
 record:
@@ -63,6 +63,8 @@ type: change
 # The default context length can now be set with a new `OLLAMA_CONTEXT_LENGTH`…
 
 **Ollama** · 2025-02-27 · [[Themes/context-window|Context Window]] · [Official source](https://github.com/ollama/ollama/releases/tag/v0.5.13) · from [[Releases/Ollama/ollama-2025-02-27-v0-5-13-github-202859377-86cdb825|v0.5.13]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -90,7 +92,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

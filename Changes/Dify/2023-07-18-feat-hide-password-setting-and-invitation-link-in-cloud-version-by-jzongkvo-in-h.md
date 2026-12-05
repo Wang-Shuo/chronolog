@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: b3f7fe6aff2dc3edba3f4c7c874baa8d359161ec1161c4b73fa8c1f72366b71d
+machine_hash: 9f93114e3cfdb3b3dc6899183f6ab90ab39b0bfe84e42694aa9170f4556f1a76
 product: dify
 product_name: Dify
 record:
@@ -61,6 +61,8 @@ type: change
 # Feat: hide password setting and invitation link in cloud version
 
 **Dify** · 2023-07-18 · [[Themes/agent-mode|Agent Mode]] · [Official source](https://github.com/langgenius/dify/releases/tag/0.3.10) · from [[Releases/Dify/dify-2023-07-18-0-3-10-github-112637329-b61295aa|Version 0.3.10]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -82,13 +84,13 @@ type: change
 ## Nearby in Agent Mode
 
 - Earlier: 2023-07-10 · Cursor · [[Changes/Cursor/2023-07-10-the-goal-you-write-an-interface-specification-and-an-agent-writes-both-the-tests|The goal: you write an interface specification, and an agent writes both the tests…]]
-- Later: 2023-07-27 · Dify · [[Changes/Dify/2023-07-27-3-agent-mode-changes-in-0-3-11|3 Agent Mode changes in 0.3.11]]
+- Later: 2023-08-23 · Dify · [[Changes/Dify/2023-08-23-feat-optimize-error-record-in-agent-by-takatost-in-https-github-com-langgenius-d|feat: optimize error record in agent]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: change
-machine_hash: 3d6cade5cd16052a3e3508f71f3b52b86f7bbad2b0598cb05dc6ae3df8c3dc65
+machine_hash: 5dba181015c3e7fb35d26e4f4c5df6b5d82dc91aa0c5371a4f984fbc0968fb93
 product: replit
 product_name: Replit
 record:
@@ -60,9 +60,8 @@ record:
   title: Improved filesystem search
   type: change
 related_changes:
+- '[[Changes/Devin/2025-08-06-linear-org-auto-switch|Linear Org Auto-Switch]]'
 - '[[Changes/Devin/2025-08-06-idp-groups-settings-page|IdP Groups Settings Page]]'
-- '[[Changes/Gemini CLI/2025-08-06-3-context-window-changes-in-v0-1-18|3 Context Window
-  changes in v0.1.18]]'
 - '[[Changes/LM Studio/2025-08-06-gpt-oss-openai-compat-api-remove-structural-tokens-etc-from-v1-chat-completions|gpt-oss
   OpenAI-compat API Remove structural tokens (, , etc...)…]]'
 source_release: '[[Releases/Replit/replit-2025-08-08-2025-08-08-cb053c3d|replit-2025-08-08-2025-08-08-cb053c3d]]'
@@ -76,6 +75,8 @@ type: change
 # Improved filesystem search
 
 **Replit** · 2025-08-08 · [[Themes/context-window|Context Window]] · [Official source](https://docs.replit.com/updates/2025/08/08/changelog) · from [[Releases/Replit/replit-2025-08-08-2025-08-08-cb053c3d|Replit updates — 2025-08-08]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -89,7 +90,7 @@ type: change
 
 - [[Changes/Replit/2025-08-08-object-storage-agent-integration|Object Storage Agent integration]] · Account and Access
 - [[Changes/Replit/2025-08-08-image-generation-full-rollout|Image generation full rollout]] · Image Generation
-- [[Changes/Replit/2025-08-08-streamline-your-team-management-with-enhanced-scim-https-docs-replit-com-teams-i|Streamline your team management with enhanced…]] · Collaboration
+- [[Changes/Replit/2025-08-08-streamline-your-team-management-with-enhanced-scim-https-docs-replit-com-teams-i|Streamline your team management with enhanced…]] · Enterprise and Administration
 - [[Changes/Replit/2025-08-08-enterprise|Enterprise]] · Enterprise and Administration
 - [[Changes/Replit/2025-08-08-replit-app-to-organization-transfer|Replit App to Organization transfer]] · Collaboration
 - [[Changes/Replit/2025-08-08-live-activities-on-ios|Live activities on iOS]] · Mobile and Desktop
@@ -107,7 +108,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

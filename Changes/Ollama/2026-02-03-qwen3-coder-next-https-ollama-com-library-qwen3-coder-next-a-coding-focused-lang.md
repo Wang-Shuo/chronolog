@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 4f23e90ffb3626dd6dfc7d012f38e0044dde3a98320e820d5ddd297dfe59268d
+machine_hash: 466ea5db758c51fbc43640525f0c6f007c816fd8326b224f102922b6aab7201d
 product: ollama
 product_name: Ollama
 record:
@@ -56,12 +56,11 @@ record:
   title: '[Qwen3-Coder-Next](https://ollama.com/library/qwen3-coder-next): a coding-focused…'
   type: change
 related_changes:
+- '[[Changes/Devin/2026-01-22-sessions-api-enhancements|Sessions API Enhancements]]'
 - '[[Changes/Codex CLI/2026-01-25-5-collaboration-changes-in-rust-v0-90-0|5 Collaboration
   changes in rust-v0.90.0]]'
 - '[[Changes/Codex CLI/2026-01-27-2-collaboration-changes-in-rust-v0-92-0|2 Collaboration
   changes in rust-v0.92.0]]'
-- '[[Changes/Windsurf/2026-01-30-admins-can-now-set-a-default-model-that-applies-to-all-team-members-when-they-fi|Admins
-  can now set a default model that applies to all team members when they first…]]'
 source_release: '[[Releases/Ollama/ollama-2026-02-03-v0-15-5-github-282367253-12a5b812|ollama-2026-02-03-v0-15-5-github-282367253-12a5b812]]'
 source_type: github_releases
 theme: collaboration
@@ -73,6 +72,8 @@ type: change
 # [Qwen3-Coder-Next](https://ollama.com/library/qwen3-coder-next): a coding-focused…
 
 **Ollama** · 2026-02-03 · [[Themes/collaboration|Collaboration]] · [Official source](https://github.com/ollama/ollama/releases/tag/v0.15.5) · from [[Releases/Ollama/ollama-2026-02-03-v0-15-5-github-282367253-12a5b812|v0.15.5]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -94,14 +95,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Collaboration
 
-- Earlier: 2026-01-30 · Windsurf · [[Changes/Windsurf/2026-01-30-admins-can-now-set-a-default-model-that-applies-to-all-team-members-when-they-fi|Admins can now set a default model that applies to all team members when they first…]]
+- Earlier: 2026-01-27 · Codex CLI · [[Changes/Codex CLI/2026-01-27-2-collaboration-changes-in-rust-v0-92-0|2 Collaboration changes in rust-v0.92.0]]
 - Later: 2026-02-04 · Codex CLI · [[Changes/Codex CLI/2026-02-04-10404-cleanup-collaboration-mode-variants-charley-oai|♯10404 Cleanup collaboration mode variants @charley-oai]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
+- Earliest classified record in the tracked set (unreviewed): 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

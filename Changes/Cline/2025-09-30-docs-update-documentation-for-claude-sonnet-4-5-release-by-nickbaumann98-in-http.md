@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: efc2574b5e5550b1a810dfb21c83ad824855ace94b14dc85f98846276993bbb2
+machine_hash: 1b3de0bfe1582485e08715564ea0366ff695b9993ff8e2c8bde236af09c4928b
 product: cline
 product_name: Cline
 record:
@@ -60,6 +60,8 @@ type: change
 # docs: update documentation for Claude Sonnet 4.5 release
 
 **Cline** · 2025-09-30 · [[Themes/model-support|Model Support]] · [Official source](https://github.com/cline/cline/releases/tag/v3.32.5) · from [[Releases/Cline/cline-2025-09-30-v3-32-5-github-250971159-c4279197|v3.32.5]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -78,13 +80,13 @@ type: change
 ## Nearby in Model Support
 
 - Earlier: 2025-09-29 · Windsurf · [[Changes/Windsurf/2025-09-29-claude-sonnet-4-5|Claude Sonnet 4.5]]
-- Later: 2025-10-01 · Gemini CLI · [[Changes/Gemini CLI/2025-10-01-4-model-support-changes-in-v0-7-0|4 Model Support changes in v0.7.0]]
+- Later: 2025-09-30 · Z.ai API · [[Changes/Z.ai API/2025-09-30-we-ve-launched-glm-4-6-the-flagship-coding-model-showcasing-enhanced-performance|We’ve launched GLM-4.6, the flagship coding model, showcasing enhanced performance…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

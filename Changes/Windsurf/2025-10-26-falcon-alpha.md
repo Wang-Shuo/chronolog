@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 796ae6f6eca1ad82a0083b0372e7c008f7d5d5837d3d6dcd197c9fa75fd1d74f
+machine_hash: 7277392fc94e58c21a670917cf1a121a99c88052a5c136399729a02ea1af4bed
 product: windsurf
 product_name: Windsurf
 record:
@@ -77,6 +77,8 @@ type: change
 # Falcon Alpha
 
 **Windsurf** · 2025-10-26 · [[Themes/reliability-performance|Reliability and Performance]] · Launch · [Official source](https://docs.devin.ai/desktop/changelog#v1-12-27) · from [[Releases/Windsurf/windsurf-2025-10-26-v1-12-27-8261ea06|v1.12.27]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -101,7 +103,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

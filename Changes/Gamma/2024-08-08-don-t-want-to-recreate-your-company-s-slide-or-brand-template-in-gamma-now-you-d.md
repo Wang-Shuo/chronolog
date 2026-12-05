@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: c889f031a2547fb18400b2c4acc82091c0daaa75ea488e6856d861d1ce354072
+machine_hash: d901e84ef9c22373f572471f2358cf0b7909734feea215e1bd859e906c39a2cb
 product: gamma
 product_name: Gamma
 record:
@@ -65,6 +65,8 @@ type: change
 # Don’t want to recreate your company’s slide or brand template in Gamma?
 
 **Gamma** · 2024-08-08 · [[Themes/presentation-creation|Presentation Creation]] · Launch · [Official source](https://ideas.gamma.app/changelog/theme-import-now-in-beta) · from [[Releases/Gamma/gamma-2024-08-08-66b51258a7c34428de7b00b2-0a702dfd|Theme import now in beta!]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -91,7 +93,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2021-07-09 · Synthesia · [[Changes/Synthesia/2021-07-09-you-can-now-import-powerpoint-presentations-and-turn-them-into-engaging-videos|Import PowerPoint presentations]]
+- Earliest classified record in the tracked set (unreviewed): 2021-07-09 · Synthesia · [[Changes/Synthesia/2021-07-09-you-can-now-import-powerpoint-presentations-and-turn-them-into-engaging-videos|Import PowerPoint presentations]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

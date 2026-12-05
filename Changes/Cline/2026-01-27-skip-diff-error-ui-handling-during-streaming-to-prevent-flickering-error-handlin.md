@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 5af9ee0c102b00957aae54e28b592bab4f838fae5f3fbefd00cbf6d89f008321
+machine_hash: d86bc341920f278cb43a807c54db5abfe346a6682f5517d6c07594cf98cba131
 product: cline
 product_name: Cline
 record:
@@ -60,6 +60,8 @@ type: change
 # Skip diff error UI handling during streaming to prevent flickering
 
 **Cline** · 2026-01-27 · [[Themes/editor-experience|Editor Experience]] · [Official source](https://github.com/cline/cline/releases/tag/v3.54.0) · from [[Releases/Cline/cline-2026-01-27-v3-54-0-github-280361451-f31b8c09|v3.54.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,7 +89,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

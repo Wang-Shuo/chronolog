@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: c7008769fb44e41b2429b5e2aa1db4967b0dc05f931371fb2a48a33c4e70c0ad
+machine_hash: cec143ca62d0e5dae9059e5a5bba4a1e66f4e65ac32f634e87fa0f663f365733
 product: raycast
 product_name: Raycast
 record:
@@ -63,12 +63,12 @@ record:
   title: 10 Reliability and Performance changes in Raycast macos 2.6
   type: change
 related_changes:
-- '[[Changes/Superwhisper/2026-10-02-faster-microphone-start-when-beginning-recording-across-all-input-devices|Faster
-  microphone start when beginning recording across all input devices]]'
 - '[[Changes/Claude Code/2026-10-05-2-reliability-and-performance-changes-in-v2-1-290|2
   Reliability and Performance changes in v2.1.290]]'
 - '[[Changes/Raycast/2026-10-05-7-reliability-and-performance-changes-in-raycast-windows-2-6|7
   Reliability and Performance changes in Raycast windows 2.6]]'
+- '[[Changes/Raycast/2026-10-05-file-search-the-file-indexer-uses-about-60-less-memory-when-it-updates-its-index|File
+  Search : The file indexer uses about 60% less memory when it updates its index]]'
 source_release: '[[Releases/Raycast/raycast-2026-10-05-macos-2-6-9acb3bc3|raycast-2026-10-05-macos-2-6-9acb3bc3]]'
 source_type: raycast_changelog
 theme: reliability-performance
@@ -80,6 +80,8 @@ type: change
 # 10 Reliability and Performance changes in Raycast macos 2.6
 
 **Raycast** · 2026-10-05 · [[Themes/reliability-performance|Reliability and Performance]] · Digest · [Official source](https://www.raycast.com/changelog/macos/2-6) · from [[Releases/Raycast/raycast-2026-10-05-macos-2-6-9acb3bc3|Raycast macos 2.6]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -111,9 +113,9 @@ Source: https://www.raycast.com/changelog/macos/2-6
 <!-- chronolog:begin region="context" -->
 ## Also in this release
 
-- [[Changes/Raycast/2026-10-05-file-search-the-file-indexer-uses-about-60-less-memory-when-it-updates-its-index|File Search : The file indexer uses about 60% less memory when it updates its index]] · Memory and Personalization
+- [[Changes/Raycast/2026-10-05-file-search-the-file-indexer-uses-about-60-less-memory-when-it-updates-its-index|File Search : The file indexer uses about 60% less memory when it updates its index]] · Reliability and Performance
 - [[Changes/Raycast/2026-10-05-2-pricing-model-changes-in-raycast-macos-2-6|2 Pricing Model changes in Raycast macos 2.6]] · Pricing Model
-- [[Changes/Raycast/2026-10-05-root-search-added-direct-search-results-for-more-settings-including-accessibilit|Root Search : Added direct search results for more settings, including Accessibility…]] · Accessibility and Localization
+- [[Changes/Raycast/2026-10-05-root-search-added-direct-search-results-for-more-settings-including-accessibilit|Root Search : Added direct search results for more settings, including Accessibility…]] · Interface Experience
 - [[Changes/Raycast/2026-10-05-auto-model|Auto Model]] · Model Support
 - [[Changes/Raycast/2026-10-05-2-developer-workflow-changes-in-raycast-macos-2-6|2 Developer Workflow changes in Raycast macos 2.6]] · Developer Workflow
 - [[Changes/Raycast/2026-10-05-extensions-clarified-how-uninstalling-an-extension-affects-its-settings-and-data-af387a|Extensions : Clarified how uninstalling an extension affects its settings and data…]] · Apps and Integrations
@@ -132,7 +134,7 @@ Source: https://www.raycast.com/changelog/macos/2-6
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

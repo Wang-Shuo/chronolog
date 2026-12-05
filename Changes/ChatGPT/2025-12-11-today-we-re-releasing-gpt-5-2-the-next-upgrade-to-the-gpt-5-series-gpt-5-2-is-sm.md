@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: launch
-machine_hash: 21cdc819092add44fc6a7e53150757a6e13a565008952cd71c53ee19f5bfb284
+machine_hash: b9bb06dbc4e14215c25887b0e95ec9604e9f2e385b331f9499e33329ce7958fd
 product: chatgpt
 product_name: ChatGPT
 record:
@@ -145,6 +145,8 @@ type: change
 # Today, we’re releasing GPT-5.2, the next upgrade to the GPT-5 series
 
 **ChatGPT** · 2025-12-11 · [[Themes/model-support|Model Support]] · Launch · [Official source](https://help.openai.com/en/articles/6825453-chatgpt-release-notes) · from [[Releases/ChatGPT/chatgpt-2025-12-11-today-we-re-releasing-gpt-5-2-the-next-upgrade-to-the-gpt-5-seri-2d708645|Today, we’re releasing GPT-5.2, the next upgrade to the GPT-5 series.]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -167,7 +169,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

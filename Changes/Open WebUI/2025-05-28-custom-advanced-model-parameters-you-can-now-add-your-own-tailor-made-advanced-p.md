@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 178141bec14fc48cddb90893fee1c00e19684053d69ae2c9faf2ec9aa66606bb
+machine_hash: d194beda033d84ab8400e7ace36f7164525aa506042270978b68cd020dbe059e
 product: open-webui
 product_name: Open WebUI
 record:
@@ -49,8 +49,8 @@ record:
   title: "\U0001F9E9 **Custom Advanced Model Parameters**"
   type: change
 related_changes:
-- '[[Changes/Dify/2025-05-27-3-model-support-changes-in-1-4-1|3 Model Support changes
-  in 1.4.1]]'
+- '[[Changes/Open WebUI/2025-05-26-3-model-support-changes-in-v0-6-11|3 Model Support
+  changes in v0.6.11]]'
 - '[[Changes/Cline/2025-05-28-2-model-support-changes-in-v3-17-6|2 Model Support changes
   in v3.17.6]]'
 - '[[Changes/DeepSeek API/2025-05-28-deepseek-reasoner|deepseek-reasoner]]'
@@ -65,6 +65,8 @@ type: change
 # 🧩 **Custom Advanced Model Parameters**
 
 **Open WebUI** · 2025-05-28 · [[Themes/model-support|Model Support]] · [Official source](https://github.com/open-webui/open-webui/releases/tag/v0.6.12) · from [[Releases/Open WebUI/open-webui-2025-05-28-v0-6-12-github-221697885-59bcc8c1|v0.6.12]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -95,7 +97,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 68151283e5c33babee69834727589ddca436c6bcb1a3a1438f9fea31d094227c
+machine_hash: 6df919b1874d76a0fd0b91f41c4a0012ecdcc1217d0143186ea67068699f729e
 product: windsurf
 product_name: Windsurf
 record:
@@ -59,6 +59,8 @@ type: change
 # New menu to open previous conversations to quickly switch conversations
 
 **Windsurf** · 2025-06-10 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://docs.devin.ai/desktop/changelog#v1-10-1) · from [[Releases/Windsurf/windsurf-2025-06-10-v1-10-1-98f62653|v1.10.1]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,7 +88,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

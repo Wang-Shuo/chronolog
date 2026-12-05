@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 8d54999c24f8e0367522a3708aa801b0d2b75f8d739fe92d5d750b208601e0bf
+machine_hash: 6c8af15c5e3bd12e8a5cb15875da7031944b9251442fcff88473291cc1f7ac8e
 product: descript
 product_name: Descript
 record:
@@ -61,6 +61,8 @@ type: change
 # Thanks for reporting any issues you find to the team and keep em coming!
 
 **Descript** · 2020-12-17 · [[Themes/collaboration|Collaboration]] · [Official source](https://feedback.descript.com/changelog/improvements-for-long-compositions) · from [[Releases/Descript/descript-2020-12-17-5fdb6c85751aa3699b222ab8-76e6bd04|Improvements for long compositions]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -89,7 +91,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
+- Earliest classified record in the tracked set (unreviewed): 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

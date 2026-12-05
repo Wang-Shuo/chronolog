@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: ddc9b681e4c8b8fb35872ee635691faad2504d7e0c5407649ed0f74fc83f5b51
+machine_hash: 2adc5e94bbec7538cd47b0045d0dd01fb2cbe6d7afb9085f7256eeb7dcc4b3c4
 product: kimi-code
 product_name: Kimi Code
 record:
@@ -42,8 +42,8 @@ record:
   title: 'web: Add a code wrap toggle to the diff panel and streamline its header'
   type: change
 related_changes:
-- '[[Changes/Raycast/2026-09-01-root-search-tab-now-performs-primary-action-if-ai-or-tab-to-quick-ai-is-disabled-2c4967|Root
-  Search : Tab now performs primary action if AI or Tab to Quick AI is disabled]]'
+- '[[Changes/OpenCode/2026-09-01-desktop-session-renames-now-save-reliably-from-the-title-editor-and-tab-context|Desktop
+  Session renames now save reliably from the title editor and tab context menu]]'
 - '[[Changes/v0/2026-09-01-review-the-code-diff-against-the-base-branch|Review the
   code diff against the base branch]]'
 - '[[Changes/Devin/2026-09-02-redesigned-findings-tab|Redesigned Findings Tab]]'
@@ -58,6 +58,8 @@ type: change
 # web: Add a code wrap toggle to the diff panel and streamline its header
 
 **Kimi Code** · 2026-09-02 · [[Themes/editor-experience|Editor Experience]] · [Official source](https://github.com/MoonshotAI/kimi-code/blob/main/docs/en/release-notes/changelog.md) · from [[Releases/Kimi Code/kimi-code-2026-09-02-0-40-0-d3ae6ef8|Kimi Code 0.40.0 (2026-09-02)]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,7 +88,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

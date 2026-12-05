@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: ebc5f53be4cf8e4252c655f1d5a8ae5dcfcc57c886329234cef577c5b0b84197
+machine_hash: 78abb7fae1befd1e1f0587da7ec85d5505834dca23bdc3c6533c7ae1f4a6c66a
 product: runway
 product_name: Runway
 record:
@@ -75,6 +75,8 @@ type: change
 # Nano Banana 2 Lite
 
 **Runway** · 2026-07-21 · [[Themes/pricing-model|Pricing Model]] · Launch · [Official source](https://runway.com/changelog) · from [[Releases/Runway/runway-2026-07-21-2026-07-21-nano-banana-2-lite-e848cc62|Nano Banana 2 Lite]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -97,7 +99,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

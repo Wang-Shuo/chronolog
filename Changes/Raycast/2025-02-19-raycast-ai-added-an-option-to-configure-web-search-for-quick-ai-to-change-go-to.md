@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 9e40cd973a1dda3e9cd7d1cebdb90fb2d20a49f0c2b6b3cb6433ed12d8eec68f
+machine_hash: fa290206fd9287cec5869f0182a37889bd5b63c8dce7ee34d7ee4499306c632e
 product: raycast
 product_name: Raycast
 record:
@@ -73,6 +73,8 @@ type: change
 # Raycast AI: Added an option to configure web search for Quick AI
 
 **Raycast** · 2025-02-19 · [[Themes/search-browsing|Search and Browsing]] · [Official source](https://www.raycast.com/changelog/macos-v1/1-92-0) · from [[Releases/Raycast/raycast-2025-02-19-macos-v1-1-92-0-b35ed32e|Raycast macos-v1 1.92.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -101,7 +103,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-05-28 · Descript · [[Changes/Descript/2020-05-28-added-ability-to-batch-delete-ignore-search-results|Added ability to batch delete/ignore search results]]
+- Earliest classified record in the tracked set (unreviewed): 2020-05-28 · Descript · [[Changes/Descript/2020-05-28-added-ability-to-batch-delete-ignore-search-results|Added ability to batch delete/ignore search results]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -1,24 +1,25 @@
 ---
 card_id: lovable-2026-06-01-b81e41
 date: '2026-06-01'
-description: 'Lovable · 2026-06-01 · Safety and Privacy: **App login methods moved
+description: 'Lovable · 2026-06-01 · Account and Access: **App login methods moved
   to *Privacy & security***. Workspace admins and owners on Business and Enterprise
   plans…'
 diffusion:
-  first_in_tracked: '[[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke
-    Application Access]]'
+  first_in_tracked: "[[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign
+    into Notion with your Apple ID \U0001F5DD️ The perfect combination of speedy and
+    secure]]"
   inference: No adoption, equivalence, or causation claim.
   lag_days: 2134
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
-  theme: safety-privacy
+  theme: account-access
   tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: decd31e246abefca307df3c8ef242921af7d5fc5c44f1dc4c209656ea86c588c
+machine_hash: f2e648cd05995c0dc75e0a1b46164510e2294402d45769c6d236900dc48a0b06
 product: lovable
 product_name: Lovable
 record:
@@ -54,36 +55,21 @@ record:
   slug: improvements-and-bug-fixes
   source_release: lovable-2026-06-01-2026-06-01-63e7e167
   source_type: lovable_changelog
-  theme: safety-privacy
-  theme_matches:
-  - matched_terms:
-    - login
-    - sign in
-    score: 110
-    theme: account-access
-  - matched_terms:
-    - admins
-    - enterprise
-    score: 100
-    theme: enterprise-admin
-  - matched_terms:
-    - privacy
-    - security
-    score: 100
-    theme: safety-privacy
-  theme_resolution: manual-semantic-rule-v2
+  theme: account-access
+  theme_resolution: semantic-boundary-review-v1
   title: Improvements and bug fixes
   type: change
 related_changes:
-- '[[Changes/Synthesia/2026-05-29-members-on-free-and-restricted-licenses-can-now-edit-scripts-and-add-screen-reco|Let
-  free workspace members help you edit]]'
-- '[[Changes/Codex CLI/2026-06-01-11-safety-and-privacy-changes-in-rust-v0-136-0|11
-  Safety and Privacy changes in rust-v0.136.0]]'
-- '[[Changes/Lovable/2026-06-01-automatic-fixes-for-basic-scan-findings|Automatic
-  fixes for Basic scan findings]]'
+- '[[Changes/Kimi Code/2026-05-26-4-account-and-access-changes-in-kimi-code-0-2-0|4
+  Account and Access changes in Kimi Code 0.2.0]]'
+- '[[Changes/OpenCode/2026-05-27-core-digitalocean-inference-now-uses-your-oauth-token-directly-instead-of-creati|Core
+  DigitalOcean inference now uses your OAuth token directly instead of creating a
+  MAK]]'
+- '[[Changes/GitHub Copilot CLI/2026-06-01-surface-the-underlying-reason-e-g-github-api-rate-limit-when-sdk-auth-token-vali|Surface
+  the underlying reason (e.g. GitHub API rate limit) when SDK auth-token…]]'
 source_release: '[[Releases/Lovable/lovable-2026-06-01-2026-06-01-63e7e167|lovable-2026-06-01-2026-06-01-63e7e167]]'
 source_type: lovable_changelog
-theme: safety-privacy
+theme: account-access
 title: Improvements and bug fixes
 type: change
 ---
@@ -91,7 +77,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # Improvements and bug fixes
 
-**Lovable** · 2026-06-01 · [[Themes/safety-privacy|Safety and Privacy]] · [Official source](https://docs.lovable.dev/changelog) · from [[Releases/Lovable/lovable-2026-06-01-2026-06-01-63e7e167|Lovable updates — 2026-06-01]]
+**Lovable** · 2026-06-01 · [[Themes/account-access|Account and Access]] · [Official source](https://docs.lovable.dev/changelog) · from [[Releases/Lovable/lovable-2026-06-01-2026-06-01-63e7e167|Lovable updates — 2026-06-01]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -114,16 +102,16 @@ type: change
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Safety and Privacy
+## Nearby in Account and Access
 
-- Earlier: 2026-06-01 · Codex CLI · [[Changes/Codex CLI/2026-06-01-11-safety-and-privacy-changes-in-rust-v0-136-0|11 Safety and Privacy changes in rust-v0.136.0]]
-- Later: 2026-06-01 · Open WebUI · [[Changes/Open WebUI/2026-06-01-7-safety-and-privacy-changes-in-v0-9-6|7 Safety and Privacy changes in v0.9.6]]
+- Earlier: 2026-06-01 · GitHub Copilot CLI · [[Changes/GitHub Copilot CLI/2026-06-01-surface-the-underlying-reason-e-g-github-api-rate-limit-when-sdk-auth-token-vali|Surface the underlying reason (e.g. GitHub API rate limit) when SDK auth-token…]]
+- Later: 2026-06-01 · Open WebUI · [[Changes/Open WebUI/2026-06-01-6-account-and-access-changes-in-v0-9-6|6 Account and Access changes in v0.9.6]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

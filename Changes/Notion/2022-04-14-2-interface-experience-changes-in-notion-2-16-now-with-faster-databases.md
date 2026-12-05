@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: da796a59680c14984a7038e917be6124a97892629c57175e1f81306607106b15
+machine_hash: e7601a0c7de9cb08968c46c2bcce84d6799bb509cee70ea181f344967d3fce01
 product: notion
 product_name: Notion
 record:
@@ -47,10 +47,10 @@ record:
   title: 2 Interface Experience changes in Notion 2.16, now with faster databases
   type: change
 related_changes:
-- '[[Changes/Notion/2022-03-03-better-databases-with-quick-filters-the-redesigned-teams-sidebar-and-synced-data|Better
-  Databases with quick filters, the redesigned Teams sidebar, and Synced…]]'
-- '[[Changes/Raycast/2022-03-24-2-interface-experience-changes-in-raycast-macos-v1-1-31-0|2
-  Interface Experience changes in Raycast macos-v1 1.31.0]]'
+- '[[Changes/Raycast/2022-03-24-root-search-running-app-activity-indicator-now-respects-dock-s-show-indicator-fo|Root
+  Search: Running app activity indicator now respects Dock’s…]]'
+- '[[Changes/Raycast/2022-04-06-root-search-improved-the-performance-of-indexing-apps-and-preferences|Root
+  Search : Improved the performance of indexing apps and preferences]]'
 - '[[Changes/Raycast/2022-04-06-upcoming-calendar-events-in-the-menu-bar|Upcoming
   calendar events in the menu bar]]'
 source_release: '[[Releases/Notion/notion-2022-04-14-https-www-notion-com-releases-2022-04-14-5dc68862|notion-2022-04-14-https-www-notion-com-releases-2022-04-14-5dc68862]]'
@@ -64,6 +64,8 @@ type: change
 # 2 Interface Experience changes in Notion 2.16, now with faster databases
 
 **Notion** · 2022-04-14 · [[Themes/interface-experience|Interface Experience]] · Digest · [Official source](https://www.notion.com/releases/2022-04-14) · from [[Releases/Notion/notion-2022-04-14-https-www-notion-com-releases-2022-04-14-5dc68862|Notion 2.16, now with faster databases]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -98,7 +100,7 @@ Source: https://www.notion.com/releases/2022-04-14
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

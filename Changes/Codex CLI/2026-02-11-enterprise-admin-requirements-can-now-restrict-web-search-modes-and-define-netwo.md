@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 66138a00d41fa9ef2e6491e60b797538ed589c6a71ceb3152f3dc0c538eb0a2f
+machine_hash: e6c7eb85bcb235b3eabe5f664a08532db3d08f6a9cce186642f8a38fbcae9f37
 product: codex-cli
 product_name: Codex CLI
 record:
@@ -50,16 +50,22 @@ record:
     - web search
     score: 60
     theme: search-browsing
+  theme_review:
+    rationale: The archived excerpt supports this product/theme scope.
+    reviewed_on: '2026-11-10'
+    reviewer: Codex · archived-evidence semantic review
+    source_sha256: dfd26a2d2627035b741770438d36c66f537230aef4d042a1e8b141c77d687a04
+    theme: enterprise-admin
   title: Enterprise/admin requirements can now restrict web search modes and define
     network…
   type: change
 related_changes:
+- '[[Changes/Windsurf/2026-01-30-admins-can-now-set-a-default-model-that-applies-to-all-team-members-when-they-fi|Admins
+  can now set a default model that applies to all team members when they first…]]'
 - '[[Changes/Dify/2026-02-03-2-enterprise-and-administration-changes-in-1-12-0|2 Enterprise
   and Administration changes in 1.12.0]]'
 - '[[Changes/Lovable/2026-02-05-default-design-templates-business-and-enterprise|Default
   design templates (Business and Enterprise)]]'
-- '[[Changes/Devin/2026-02-06-enterprise-organization-selection|Enterprise Organization
-  Selection]]'
 source_release: '[[Releases/Codex CLI/codex-cli-2026-02-11-rust-v0-99-0-github-285424682-f7f48016|codex-cli-2026-02-11-rust-v0-99-0-github-285424682-f7f48016]]'
 source_type: github_releases
 theme: enterprise-admin
@@ -72,6 +78,8 @@ type: change
 # Enterprise/admin requirements can now restrict web search modes and define network…
 
 **Codex CLI** · 2026-02-11 · [[Themes/enterprise-admin|Enterprise and Administration]] · [Official source](https://github.com/openai/codex/releases/tag/rust-v0.99.0) · from [[Releases/Codex CLI/codex-cli-2026-02-11-rust-v0-99-0-github-285424682-f7f48016|0.99.0]]
+
+Theme classification reviewed: 2026-11-10 · Codex · archived-evidence semantic review. This is not a capability launch-date review.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -103,14 +111,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Enterprise and Administration
 
-- Earlier: 2026-02-06 · Devin · [[Changes/Devin/2026-02-06-enterprise-organization-selection|Enterprise Organization Selection]]
+- Earlier: 2026-02-05 · Lovable · [[Changes/Lovable/2026-02-05-default-design-templates-business-and-enterprise|Default design templates (Business and Enterprise)]]
 - Later: 2026-02-12 · Claude · [[Changes/Claude/2026-02-12-self-serve-enterprise-plans|Self-serve Enterprise plans]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
+- Earliest classified record in the tracked set (unreviewed): 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

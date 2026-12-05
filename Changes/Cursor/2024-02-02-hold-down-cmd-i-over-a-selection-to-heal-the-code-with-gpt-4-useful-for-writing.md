@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 015ee66f9e91b087371d736e1ad760b08280d89c1bfcdc8d2c814193522383ff
+machine_hash: 5484e9f605e4425bd7b0c4df41ba26c348dcfa87ef8ad3f78f26185236de59ae
 product: cursor
 product_name: Cursor
 record:
@@ -61,6 +61,8 @@ type: change
 # Cmd-I to Heal
 
 **Cursor** · 2024-02-02 · [[Themes/editor-experience|Editor Experience]] · [Official source](https://cursor.com/changelog/0-25-0-nightly) · from [[Releases/Cursor/cursor-2024-02-02-0-25-0-nightly-https-cursor-com-changelog-0-25-0-nightly-8ca356c1|Cmd-I to Heal]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -83,7 +85,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: be3673ca175a104eb52bca80a9f52f8b18bf3728bfc207f1421559f7a1023952
+machine_hash: 0c0bcd7632f98fdf0ef3ef293074bd246c30b2d452338df966d2d0e4f9403697
 product: descript
 product_name: Descript
 record:
@@ -61,6 +61,8 @@ type: change
 # Everyone can manually control this setting in the Labs section the Settings menu
 
 **Descript** · 2025-08-29 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://feedback.descript.com/changelog/release-roundupaugust-29th-2025) · from [[Releases/Descript/descript-2025-08-29-68b1e395b74af4d306806f9e-cb74db75|Release roundup—August 29th, 2025]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -78,7 +80,7 @@ type: change
 - [[Changes/Descript/2025-08-29-export-menu-updates|Export menu updates]] · Interface Experience
 - [[Changes/Descript/2025-08-29-what-s-new|What’s new?]] · Editor Experience
 - [[Changes/Descript/2025-08-29-what-is-optimize-file-size|What is "Optimize File Size"?]] · Video Generation
-- [[Changes/Descript/2025-08-29-new-in-ai-speakers-eleven-labs-v3|New in AI Speakers—Eleven Labs V3]] · Model Support
+- [[Changes/Descript/2025-08-29-new-in-ai-speakers-eleven-labs-v3|New in AI Speakers—Eleven Labs V3]] · Voice and Audio
 - [[Changes/Descript/2025-08-29-5-other-changes-in-release-roundup-august-29th-2025|5 other changes in Release roundup—August 29th, 2025]] · Other changes
 <!-- chronolog:end -->
 
@@ -92,7 +94,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

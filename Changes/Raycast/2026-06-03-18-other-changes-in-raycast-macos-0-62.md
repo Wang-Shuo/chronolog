@@ -8,7 +8,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: fc84737a1bdb995dc7fa40728ec29155e7df07bfbf33a303ca8616058eab583b
+machine_hash: 95cc19daa4682e7e90941149b99a06bcff674fcf095bff02377f84adb7a92e13
 product: raycast
 product_name: Raycast
 record:
@@ -129,7 +129,7 @@ Source: https://www.raycast.com/changelog/macos/0-62
 
 - [[Changes/Raycast/2026-06-03-ai-settings-added-ability-to-globally-disable-ai-models-to-settings-ai-models|AI Settings : Added ability to globally disable AI models to Settings  AI  Models]] · Model Support
 - [[Changes/Raycast/2026-06-03-store-added-support-for-filtering-by-installed-extensions-5de3b0|Store : Added support for filtering by “Installed” extensions]] · Apps and Integrations
-- [[Changes/Raycast/2026-06-03-file-search-added-open-in-finder-command-when-entering-a-file-path-in-the-root-s|File Search : Added “Open In Finder” command when entering a file path in the root search]] · Developer Workflow
+- [[Changes/Raycast/2026-06-03-file-search-added-open-in-finder-command-when-entering-a-file-path-in-the-root-s|File Search : Added “Open In Finder” command when entering a file path in the root search]] · Interface Experience
 - [[Changes/Raycast/2026-06-03-contacts-improve-performance-when-loading-large-numbers-of-contacts|Contacts: Improve performance when loading large numbers of contacts]] · Reliability and Performance
 - [[Changes/Raycast/2026-06-03-dictation-the-hotkey-for-accepting-cancelling-dictation-can-now-be-configured-to|Dictation : The hotkey for accepting/cancelling dictation can now be configured…]] · Voice and Audio
 - [[Changes/Raycast/2026-06-03-emoji-picker-search-screenshots-add-zoom-support-to-customize-grid-size|Emoji Picker & Search Screenshots: Add zoom support to customize grid size]] · Interface Experience

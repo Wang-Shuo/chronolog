@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: pricing
-machine_hash: 7d13997e0fa1674d11db1744976cdde81e5d76133b6ebfbc35c6c6e9c31329e6
+machine_hash: 2c8b1781614dbc88600d368a15bcc3ccb16f1c6189d2273c8923bd643fbf90d7
 product: krea
 product_name: Krea
 record:
@@ -71,6 +71,8 @@ type: change
 # MCP billing now follows your auth method
 
 **Krea** · 2026-06-13 · [[Themes/pricing-model|Pricing Model]] · Pricing · [Official source](https://www.krea.ai/docs/changelog) · from [[Releases/Krea/krea-2026-06-13-2026-06-13-oauth-sign-in-for-mcp-ab37fc56|OAuth sign-in for MCP]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -99,7 +101,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

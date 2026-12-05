@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 7fd452d37fdbb87bcc83f8faba9414d54151759fb1305aefda27d65e2f6e6970
+machine_hash: 6e53b4f21979b2b32cef5c270cf99cc4ba77505743341742aca5ab17793a0fbc
 product: notion
 product_name: Notion
 record:
@@ -58,6 +58,8 @@ type: change
 # Improved the speed of displaying page history versions with a lot of content
 
 **Notion** · 2021-04-21 · [[Themes/reliability-performance|Reliability and Performance]] · [Official source](https://www.notion.com/releases/2021-04-21) · from [[Releases/Notion/notion-2021-04-21-https-www-notion-com-releases-2021-04-21-ceb95a15|Notion is faster and more reliable 🐇]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -84,7 +86,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

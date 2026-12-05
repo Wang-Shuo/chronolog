@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 2526a8f277964b2ea0131869eb781874996065bc675f9bafca85f9c068b79505
+machine_hash: d38b3683909f2d12861244c63e3e0ea9979a64542a321b0459f70f894bb9e1dd
 product: raycast
 product_name: Raycast
 record:
@@ -67,6 +67,8 @@ type: change
 # AI Chat : You can now set the default settings to use when creating a new chat
 
 **Raycast** · 2024-05-08 · [[Themes/model-support|Model Support]] · [Official source](https://www.raycast.com/changelog/macos-v1/1-73-0) · from [[Releases/Raycast/raycast-2024-05-08-macos-v1-1-73-0-1ded2b01|Raycast macos-v1 1.73.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -96,7 +98,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

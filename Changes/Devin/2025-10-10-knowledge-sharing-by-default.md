@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: a056ab54ac4463c52c6772986e8d394b34db2d7cd1639c63a97848e2e520dbc9
+machine_hash: 57ba67c2a167db6f3b8ec40df10ed16e6b2a3a96bdd980e873f6a5771745003e
 product: devin
 product_name: Devin
 record:
@@ -58,6 +58,8 @@ type: change
 # Knowledge Sharing by Default
 
 **Devin** · 2025-10-10 · [[Themes/collaboration|Collaboration]] · Launch · [Official source](https://docs.devin.ai/release-notes/2025) · from [[Releases/Devin/devin-2025-10-10-2025-10-10-6e646996|Devin updates — 2025-10-10]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -70,7 +72,7 @@ type: change
 ## Also in this release
 
 - [[Changes/Devin/2025-10-10-various-bug-fixes-including-improvements-to-steerable-deepwiki-configuration-rep|Various bug fixes including improvements to steerable DeepWiki configuration…]] · Reliability and Performance
-- [[Changes/Devin/2025-10-10-enterprise-knowledge-management|Enterprise Knowledge Management]] · Enterprise and Administration
+- [[Changes/Devin/2025-10-10-enterprise-knowledge-management|Enterprise Knowledge Management]] · Context Window
 - [[Changes/Devin/2025-10-10-enterprise-playbooks|Enterprise Playbooks]] · Enterprise and Administration
 <!-- chronolog:end -->
 
@@ -78,13 +80,13 @@ type: change
 ## Nearby in Collaboration
 
 - Earlier: 2025-10-07 · GitHub Copilot CLI · [[Changes/GitHub Copilot CLI/2025-10-07-significantly-reduced-token-consumption-round-trips-per-problem-and-time-to-resu|Significantly reduced token consumption, round trips per problem, and time to result]]
-- Later: 2025-10-10 · Replit · [[Changes/Replit/2025-10-10-support-seat-access-for-teams|Support seat access for teams]]
+- Later: 2025-10-14 · Descript · [[Changes/Descript/2025-10-14-join-ceo-laura-and-the-team-for-a-live-demonstration-of-descript-s-generative-vi|Join CEO Laura and the team for a live demonstration of Descript's generative video…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
+- Earliest classified record in the tracked set (unreviewed): 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: fe495c0da71529466d71452352c97f575a10d48916ade3a6d7810a6aa089273c
+machine_hash: 227ce7c9c68d08302fa8402cab475884482824223b9e6876a86dd1ce431d04d2
 product: raycast
 product_name: Raycast
 record:
@@ -58,6 +58,8 @@ type: change
 # System : Improved app launch times, up to 10× faster on lower-end systems
 
 **Raycast** · 2026-03-09 · [[Themes/reliability-performance|Reliability and Performance]] · [Official source](https://www.raycast.com/changelog/windows/0-48) · from [[Releases/Raycast/raycast-2026-03-09-windows-0-48-6135196d|Raycast windows 0.48]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -85,7 +87,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

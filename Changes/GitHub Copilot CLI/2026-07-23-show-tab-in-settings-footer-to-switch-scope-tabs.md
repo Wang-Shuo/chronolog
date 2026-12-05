@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 1d0481dfba9ec5abbb765a5c28f66b31a81436d06c346b71678a0b3ba43b7832
+machine_hash: 43278d3cf977b4adfb4831c53f6ca647ffe5b7565b65142533bcb2a88c46c188
 product: github-copilot-cli
 product_name: GitHub Copilot CLI
 record:
@@ -40,11 +40,11 @@ record:
   title: Show Tab in /settings footer to switch scope tabs
   type: change
 related_changes:
-- '[[Changes/Claude Code/2026-07-21-added-emoji-shortcode-autocomplete-in-the-prompt-input-type-heart-to-insert-or-h|Added
-  emoji shortcode autocomplete in the prompt input]]'
 - '[[Changes/Codex CLI/2026-07-21-4-editor-experience-changes-in-rust-v0-145-0|4 Editor
   Experience changes in rust-v0.145.0]]'
 - '[[Changes/Devin/2026-07-22-code-scan-profile-filters|Code Scan Profile Filters]]'
+- '[[Changes/Lovable/2026-07-22-bulk-edit-your-shopify-catalog-in-one-approval|Bulk-edit
+  your Shopify catalog in one approval]]'
 source_release: '[[Releases/GitHub Copilot CLI/github-copilot-cli-2026-07-23-v1-0-74-github-358979195-44813cc5|github-copilot-cli-2026-07-23-v1-0-74-github-358979195-44813cc5]]'
 source_type: github_releases
 theme: editor-experience
@@ -56,6 +56,8 @@ type: change
 # Show Tab in /settings footer to switch scope tabs
 
 **GitHub Copilot CLI** · 2026-07-23 · [[Themes/editor-experience|Editor Experience]] · [Official source](https://github.com/github/copilot-cli/releases/tag/v1.0.74) · from [[Releases/GitHub Copilot CLI/github-copilot-cli-2026-07-23-v1-0-74-github-358979195-44813cc5|1.0.74]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -79,14 +81,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Editor Experience
 
-- Earlier: 2026-07-22 · Devin · [[Changes/Devin/2026-07-22-code-scan-profile-filters|Code Scan Profile Filters]]
+- Earlier: 2026-07-22 · Lovable · [[Changes/Lovable/2026-07-22-bulk-edit-your-shopify-catalog-in-one-approval|Bulk-edit your Shopify catalog in one approval]]
 - Later: 2026-07-23 · Recraft · [[Changes/Recraft/2026-07-23-you-can-now-edit-vectors-directly-in-recraft-studio-without-exporting-them-to-an|Edit vectors directly in Recraft Studio, without exporting them to another tool]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

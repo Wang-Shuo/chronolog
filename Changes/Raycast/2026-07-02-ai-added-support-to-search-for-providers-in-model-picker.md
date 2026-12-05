@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: c076deefe520bbb842619f7a747e80be2acc1ac7278e7b35bba2723c543bb87a
+machine_hash: 02c73629c16017d797aa987727ee6752aa7acec1fb458e55fb3793a6f0d558d6
 product: raycast
 product_name: Raycast
 record:
@@ -70,6 +70,8 @@ type: change
 # AI: Added support to search for providers in model picker
 
 **Raycast** · 2026-07-02 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://www.raycast.com/changelog/ios/1-3-1) · from [[Releases/Raycast/raycast-2026-07-02-ios-1-3-1-1fd5db44|Raycast ios 1.3.1]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -97,7 +99,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

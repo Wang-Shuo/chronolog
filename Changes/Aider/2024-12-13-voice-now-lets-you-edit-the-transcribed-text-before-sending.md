@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 24d535a6be4185bf095f5ca95134bb5b0ddd57946cae77229fca7b7b45c4988c
+machine_hash: 890e8a4382c378487a50f1b9da4d20913ce73adefc1b76d5c54d105b3c447132
 product: aider
 product_name: Aider
 record:
@@ -58,6 +58,8 @@ type: change
 # `/voice` now lets you edit the transcribed text before sending
 
 **Aider** · 2024-12-13 · [[Themes/voice|Voice and Audio]] · [Official source](https://github.com/Aider-AI/aider/releases/tag/v0.69.0) · from [[Releases/Aider/aider-2024-12-13-v0-69-0-github-190706820-c74597ab|Aider v0.69.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -85,7 +87,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

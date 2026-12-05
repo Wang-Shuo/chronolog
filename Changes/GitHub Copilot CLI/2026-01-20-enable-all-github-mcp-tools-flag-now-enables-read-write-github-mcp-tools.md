@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: bac4f0515d5498ce3e43da5196624ee4170ec1285ebd66b8b31da5e3c2de4e66
+machine_hash: 7b9e001548bc34863f1e732ad25a534850ad48d97ecfdaecb09f6f7f7d63cd72
 product: github-copilot-cli
 product_name: GitHub Copilot CLI
 record:
@@ -42,7 +42,7 @@ record:
   title: '`--enable-all-github-mcp-tools` flag now enables read-write GitHub MCP tools'
   type: change
 related_changes:
-- '[[Changes/ElevenLabs/2026-01-19-sdk-releases|SDK Releases]]'
+- '[[Changes/ElevenLabs/2026-01-19-modified-schemas|Modified Schemas]]'
 - '[[Changes/OpenCode/2026-01-19-extensions-add-use-github-token-to-example|Extensions
   Add use_github_token to example]]'
 - '[[Changes/Claude Code/2026-01-20-2-apps-and-integrations-changes-in-v2-1-14|2 Apps
@@ -58,6 +58,8 @@ type: change
 # `--enable-all-github-mcp-tools` flag now enables read-write GitHub MCP tools
 
 **GitHub Copilot CLI** · 2026-01-20 · [[Themes/apps-integrations|Apps and Integrations]] · [Official source](https://github.com/github/copilot-cli/releases/tag/v0.0.388) · from [[Releases/GitHub Copilot CLI/github-copilot-cli-2026-01-20-v0-0-388-github-278408057-d1caf6ed|0.0.388]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -84,7 +86,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

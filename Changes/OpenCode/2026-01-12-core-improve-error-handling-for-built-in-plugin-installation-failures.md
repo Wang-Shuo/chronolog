@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 8a4812fe823f070d853bd7548403f4ea8846f9a2e18cfa0a6abfd9f146f9facb
+machine_hash: 0880732a7d9c2a6dbf5c1ad55e8b50d571820990e8d8cb6a5ead8c09b8434c93
 product: opencode
 product_name: OpenCode
 record:
@@ -41,8 +41,10 @@ record:
   title: Core Improve error handling for built-in plugin installation failures
   type: change
 related_changes:
-- '[[Changes/ElevenLabs/2026-01-12-mcp-server|MCP Server]]'
-- '[[Changes/ElevenLabs/2026-01-12-sdk-releases|SDK Releases]]'
+- '[[Changes/OpenCode/2026-01-11-ensure-codex-built-in-plugin-is-always-available|Ensure
+  Codex built-in plugin is always available]]'
+- '[[Changes/Claude/2026-01-12-cowork-research-preview-on-claude-desktop-macos-only-for-max-plans|Cowork
+  research preview on Claude Desktop (macOS only) for Max plans]]'
 - '[[Changes/OpenCode/2026-01-12-core-bump-copilot-plugin-version|Core Bump Copilot
   plugin version]]'
 source_release: '[[Releases/OpenCode/opencode-2026-01-12-v1-1-15-8b4beb72|opencode-2026-01-12-v1-1-15-8b4beb72]]'
@@ -56,6 +58,8 @@ type: change
 # Core Improve error handling for built-in plugin installation failures
 
 **OpenCode** · 2026-01-12 · [[Themes/apps-integrations|Apps and Integrations]] · [Official source](https://opencode.ai/changelog/v1.1.15) · from [[Releases/OpenCode/opencode-2026-01-12-v1-1-15-8b4beb72|v1.1.15]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,7 +90,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

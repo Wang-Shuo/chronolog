@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: launch
-machine_hash: cb6a529f0adc065ac511b83538e71f655ccd9f874db204d9018c8122b0d97727
+machine_hash: 06c44285d5e6d36c438365ad5733a8dece207a7932b53e2467a56c5ad54a675b
 product: heygen
 product_name: HeyGen
 record:
@@ -58,6 +58,8 @@ type: change
 # The new and improved Video Agent
 
 **HeyGen** · 2026-01-26 · [[Themes/agent-mode|Agent Mode]] · Launch · [Official source](https://heygen.noticeable.news/publications/introducing-our-new-video-agent) · from [[Releases/HeyGen/heygen-2026-01-26-https-heygen-noticeable-news-publications-introducing-our-new-vi-0688891b|Introducing our new Video Agent]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -85,7 +87,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

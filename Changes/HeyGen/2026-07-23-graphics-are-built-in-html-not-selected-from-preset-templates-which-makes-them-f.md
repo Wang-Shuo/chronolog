@@ -7,7 +7,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 33cd1f3eaf8c810edde785b3fb0aa2da6827ce137a3ebb982c0c1283e8b62304
+machine_hash: e8d7a3de74281bc4ebd8282ce5bad3389ca94cc11672cf2cfb933c9a3293de1b
 product: heygen
 product_name: HeyGen
 record:
@@ -62,7 +62,7 @@ type: change
 - [[Changes/HeyGen/2026-07-23-2-agent-mode-changes-in-hyperframes-is-now-inside-video-agent|2 Agent Mode changes in HyperFrames is now inside Video Agent]] · Agent Mode
 - [[Changes/HeyGen/2026-07-23-the-agent-can-source-web-images-and-stock-or-generate-its-own-video-and-photos-a|The agent can source web images and stock, or generate its own video and photos…]] · Video Generation
 - [[Changes/HeyGen/2026-07-23-your-avatar-still-delivers-the-script-in-your-face-and-voice-no-camera-required|Your avatar still delivers the script in your face and voice, no camera required]] · Voice and Audio
-- [[Changes/HeyGen/2026-07-23-result-one-prompt-produces-a-complete-video-presenter-b-roll-captions-music-and|Result: One prompt produces a complete video: presenter, B-roll, captions, music…]] · Music Generation
+- [[Changes/HeyGen/2026-07-23-result-one-prompt-produces-a-complete-video-presenter-b-roll-captions-music-and|Result: One prompt produces a complete video: presenter, B-roll, captions, music…]] · Video Generation
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->

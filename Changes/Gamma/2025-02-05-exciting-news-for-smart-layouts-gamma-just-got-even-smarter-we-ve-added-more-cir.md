@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 0a5995a7d2099582cf871392c5c3e06bdd98bad1b01ad6742b61ac88f350dbd2
+machine_hash: 4c6d18444adb28a4273b3ddd68510cb7e871a426620f096ade0d05692e3049e2
 product: gamma
 product_name: Gamma
 record:
@@ -64,6 +64,8 @@ type: change
 # Circle Smart Layouts Have Arrived
 
 **Gamma** · 2025-02-05 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://ideas.gamma.app/changelog/circle-smart-layouts-have-arrived) · from [[Releases/Gamma/gamma-2025-02-05-67a2b95c599398df82ad547f-b9eaa0f2|Circle Smart Layouts Have Arrived]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,7 +88,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

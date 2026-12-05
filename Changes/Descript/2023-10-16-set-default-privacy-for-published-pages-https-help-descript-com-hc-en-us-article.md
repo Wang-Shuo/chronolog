@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 4fb4f4deaabe16761080218198ac818f6d439d2c6e5ab43ee61884cd2654a078
+machine_hash: 63a0efe3357d71b78a39e78c8470f5b5d0f06b4f1da605d27505055b306b46c3
 product: descript
 product_name: Descript
 record:
@@ -76,6 +76,8 @@ type: change
 # Set Default Privacy for [Published…
 
 **Descript** · 2023-10-16 · [[Themes/safety-privacy|Safety and Privacy]] · [Official source](https://feedback.descript.com/changelog/release-version-75) · from [[Releases/Descript/descript-2023-10-16-65243a48ec2dd97343eccd6b-ff9e32b2|Release Version 75]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -103,7 +105,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

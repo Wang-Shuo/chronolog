@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 9f956603ff200720b18d448925762b904d68c65b439cc4d4e77535e6f6fa3dde
+machine_hash: 03c7cf2196fc02731d3052e092c1bb5331ffd852877344714a50049de5b0a925
 product: descript
 product_name: Descript
 record:
@@ -51,6 +51,8 @@ type: change
 # Create a team here: https://web.descript.com/drive/new/teams
 
 **Descript** · 2019-01-11 · [[Themes/collaboration|Collaboration]] · [Official source](https://feedback.descript.com/changelog/teams) · from [[Releases/Descript/descript-2019-01-11-5d2802749e586c7465ceebe1-7f6b5e52|Teams]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -74,7 +76,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry among the 45 tracked products.
+- Earliest classified record among the 45 tracked products (unreviewed; not a capability launch date).
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

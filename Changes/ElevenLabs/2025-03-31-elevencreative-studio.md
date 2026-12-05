@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 06c61aabd4bd1b8a2d25e32f4649237898cabcc7d04c04de9593a2097e4806a5
+machine_hash: 6ee1fc2476cdab7b23deba863fc59eee736388f124a4a83a43fca009599be6d6
 product: elevenlabs
 product_name: ElevenLabs
 record:
@@ -64,6 +64,8 @@ type: change
 # ElevenCreative Studio
 
 **ElevenLabs** · 2025-03-31 · [[Themes/voice|Voice and Audio]] · Launch · [Official source](https://elevenlabs.io/docs/changelog/2025/3/31) · from [[Releases/ElevenLabs/elevenlabs-2025-03-31-2025-03-31-b6761e84|ElevenLabs updates — 2025-03-31]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -82,7 +84,7 @@ type: change
 - [[Changes/ElevenLabs/2025-03-31-agents-platform-3fb293|Agents Platform]] · Agent Mode
 - [[Changes/ElevenLabs/2025-03-31-voices|Voices]] · Voice and Audio
 - [[Changes/ElevenLabs/2025-03-31-voices-937176|Voices]] · Voice and Audio
-- [[Changes/ElevenLabs/2025-03-31-text-to-speech|Text to speech]] · Model Support
+- [[Changes/ElevenLabs/2025-03-31-text-to-speech|Text to speech]] · Voice and Audio
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
@@ -95,7 +97,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

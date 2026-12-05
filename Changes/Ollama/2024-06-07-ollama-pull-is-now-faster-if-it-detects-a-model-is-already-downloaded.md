@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 52f1403aa85a0b2c98de98ec06ede0e65c48f9d9c50063111a6f6bc53639c81d
+machine_hash: 3176dfece058b1fcb7de84346bf14077bec3b77500cafc90894605975d0b5631
 product: ollama
 product_name: Ollama
 record:
@@ -70,6 +70,8 @@ type: change
 # `ollama pull` is now faster if it detects a model is already downloaded
 
 **Ollama** · 2024-06-07 · [[Themes/reliability-performance|Reliability and Performance]] · [Official source](https://github.com/ollama/ollama/releases/tag/v0.1.42) · from [[Releases/Ollama/ollama-2024-06-07-v0-1-42-github-159315151-bc8bbbed|v0.1.42]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -96,7 +98,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

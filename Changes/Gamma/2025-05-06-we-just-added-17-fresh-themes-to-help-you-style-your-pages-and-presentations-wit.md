@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: ea28a4a2b6a0969b09ffadb84e78d9652793a56428412e502b0ba5ae29c86ca5
+machine_hash: 2a9de1074ad958df2e2666848ef8902c1b0ae4d67f34351769f4179f01d335d9
 product: gamma
 product_name: Gamma
 record:
@@ -67,6 +67,8 @@ type: change
 # 🎨 17 New Themes, Endless Vibes
 
 **Gamma** · 2025-05-06 · [[Themes/presentation-creation|Presentation Creation]] · [Official source](https://ideas.gamma.app/changelog/17-new-themes-endless-vibes) · from [[Releases/Gamma/gamma-2025-05-06-681a9e1f6aea8d449e490e39-66d08948|🎨 17 New Themes, Endless Vibes]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -89,7 +91,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2021-07-09 · Synthesia · [[Changes/Synthesia/2021-07-09-you-can-now-import-powerpoint-presentations-and-turn-them-into-engaging-videos|Import PowerPoint presentations]]
+- Earliest classified record in the tracked set (unreviewed): 2021-07-09 · Synthesia · [[Changes/Synthesia/2021-07-09-you-can-now-import-powerpoint-presentations-and-turn-them-into-engaging-videos|Import PowerPoint presentations]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

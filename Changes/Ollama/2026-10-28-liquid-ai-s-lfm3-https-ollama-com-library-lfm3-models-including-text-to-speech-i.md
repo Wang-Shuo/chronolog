@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 1cc7438ef81d7359ca6feb135f5fb3e038571c77adbbfd176e475882a203e4fb
+machine_hash: 30b4f1d0d30dcab7426355c2fc76f3955af76bac28847a95245b3d2e1e38c278
 product: ollama
 product_name: Ollama
 record:
@@ -71,6 +71,8 @@ type: change
 # Liquid AI's [LFM3](https://ollama.com/library/lfm3) models, including text-to-speech…
 
 **Ollama** · 2026-10-28 · [[Themes/voice|Voice and Audio]] · [Official source](https://github.com/ollama/ollama/releases/tag/v0.40.13) · from [[Releases/Ollama/ollama-2026-10-28-v0-40-13-github-427123529-993de358|v0.40.13]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -93,7 +95,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

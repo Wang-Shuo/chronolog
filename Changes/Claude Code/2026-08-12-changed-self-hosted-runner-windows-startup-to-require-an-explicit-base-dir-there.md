@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 2e25aa527b9d7cc8114be2129022533d6bd615bf1738d9ada9629f3cb18efb33
+machine_hash: b4dd934bb68d46b8d3f530ea1f34990cf1aaf5a9cd7c84508957fba00122ad13
 product: claude-code
 product_name: Claude Code
 record:
@@ -45,7 +45,8 @@ record:
   title: Changed self-hosted runner Windows startup to require an explicit `--base-dir`
   type: change
 related_changes:
-- '[[Changes/Windsurf/2026-08-10-devin-desktop|Devin Desktop]]'
+- '[[Changes/OpenCode/2026-08-10-2-mobile-and-desktop-changes-in-v1-18-16|2 Mobile
+  and Desktop changes in v1.18.16]]'
 - '[[Changes/Microsoft 365 Copilot/2026-08-11-outlook-copilot-provides-coaching-feedback-in-chat-as-you-draft-edit-and-format|Outlook:
   Copilot provides coaching feedback in chat as you draft, edit, and format…]]'
 - '[[Changes/Microsoft 365 Copilot/2026-08-11-outlook-prepare-for-meetings-with-copilot-in-classic-outlook-for-windows-windows|Outlook:
@@ -61,6 +62,8 @@ type: change
 # Changed self-hosted runner Windows startup to require an explicit `--base-dir`
 
 **Claude Code** · 2026-08-12 · [[Themes/mobile-desktop|Mobile and Desktop]] · [Official source](https://github.com/anthropics/claude-code/releases/tag/v2.1.229) · from [[Releases/Claude Code/claude-code-2026-08-12-v2-1-229-github-369475532-b063933d|v2.1.229]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -92,7 +95,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

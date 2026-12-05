@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 09009593b7c4f3fb18edaa4bbf4dd7d020807a08b8bee3803313ef69eaef2de2
+machine_hash: e274d68a10a1ae680fe2e8d96a5d3e819a4b0042f17cb2ab1b6ca273526117a4
 product: gemini
 product_name: Gemini
 record:
@@ -65,12 +65,12 @@ record:
   title: Document upload is now available to all Gemini users
   type: change
 related_changes:
+- '[[Changes/Dify/2025-02-07-feat-add-completion-mode-and-context-size-options-for-llm-configuration-by-laipz|feat:
+  add completion mode and context size options for LLM configuration]]'
 - '[[Changes/LM Studio/2025-02-18-use-the-new-visualize-accepted-draft-tokens-feature-to-watch-speculative-decodin|Use
   the new "Visualize accepted draft tokens" feature to watch speculative decoding…]]'
 - '[[Changes/Cline/2025-02-19-new-advanced-setting-to-disable-the-browser-tool-improved-support-for-aws-bedroc|New
   advanced setting to disable the browser tool, improved support for AWS Bedrock…]]'
-- '[[Changes/Cursor/2025-02-19-ui-refresh-phase-one-of-a-fresh-coat-of-paint-with-new-default-cursor-themes-des|UI
-  refresh: Phase one of a fresh coat of paint with new default Cursor themes…]]'
 source_release: '[[Releases/Gemini/gemini-2025-02-20-2025-02-20-6c438a0e|gemini-2025-02-20-2025-02-20-6c438a0e]]'
 source_type: gemini_changelog
 theme: context-window
@@ -82,6 +82,8 @@ type: change
 # Document upload is now available to all Gemini users
 
 **Gemini** · 2025-02-20 · [[Themes/context-window|Context Window]] · Launch · [Official source](https://gemini.google/us/release-notes/?hl=en) · from [[Releases/Gemini/gemini-2025-02-20-2025-02-20-6c438a0e|Gemini updates — 2025-02-20]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -99,14 +101,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Context Window
 
-- Earlier: 2025-02-19 · Cursor · [[Changes/Cursor/2025-02-19-ui-refresh-phase-one-of-a-fresh-coat-of-paint-with-new-default-cursor-themes-des|UI refresh: Phase one of a fresh coat of paint with new default Cursor themes…]]
+- Earlier: 2025-02-19 · Cline · [[Changes/Cline/2025-02-19-new-advanced-setting-to-disable-the-browser-tool-improved-support-for-aws-bedroc|New advanced setting to disable the browser tool, improved support for AWS Bedrock…]]
 - Later: 2025-02-20 · Open WebUI · [[Changes/Open WebUI/2025-02-20-full-context-mode-for-local-document-search-rag-toggle-full-context-mode-from-ad|📄 Full Context Mode for Local Document Search (RAG)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

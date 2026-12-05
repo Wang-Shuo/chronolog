@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 351d3c471ec29c16d52efd861077c592c7a6c27516e2290867469e7c16850b3c
+machine_hash: cf39a43b17f82c40e3ea99013c1e85cd101e3947d199c6e15cb9ace63fa7f345
 product: opencode
 product_name: OpenCode
 record:
@@ -45,10 +45,9 @@ record:
     data
   type: change
 related_changes:
+- '[[Changes/ElevenLabs/2026-02-23-music|Music]]'
 - '[[Changes/Lovable/2026-02-23-external-collaborator-visibility|External collaborator
   visibility]]'
-- '[[Changes/Microsoft 365 Copilot/2026-02-24-connect-copilot-with-monday-com-to-track-work-and-team-progress-web-microsoft-36|Connect
-  Copilot with Monday.com to track work and team progress…]]'
 - '[[Changes/Notion/2026-02-24-second-they-re-designed-for-teams-create-and-share-them-together-control-all-the|Second,
   they’re designed for teams]]'
 source_release: '[[Releases/OpenCode/opencode-2026-02-24-v1-2-11-50dfe84c|opencode-2026-02-24-v1-2-11-50dfe84c]]'
@@ -63,6 +62,8 @@ type: change
 # Core ACP both live and load share synthetic pending status preceding actual data
 
 **OpenCode** · 2026-02-24 · [[Themes/collaboration|Collaboration]] · [Official source](https://opencode.ai/changelog/v1.2.11) · from [[Releases/OpenCode/opencode-2026-02-24-v1-2-11-50dfe84c|v1.2.11]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -94,7 +95,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
+- Earliest classified record in the tracked set (unreviewed): 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

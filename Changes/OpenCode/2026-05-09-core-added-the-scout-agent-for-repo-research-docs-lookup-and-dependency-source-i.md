@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: change
-machine_hash: 426e8880d39b7d0ecccadf67382df96bccd034f95e18fd65c219ba075a85ca1d
+machine_hash: db449cf2a138e803a7382d0990351d9c5fdd2b7471eaca68d6d739c8fb9e5e7f
 product: opencode
 product_name: OpenCode
 record:
@@ -44,9 +44,10 @@ record:
   title: Core Added the Scout agent for repo research, docs lookup, and dependency-source…
   type: change
 related_changes:
+- '[[Changes/Raycast/2026-05-08-ai-in-addition-to-ai-extensions-ai-skills-can-be-loaded-automatically-depending|AI
+  : In addition to AI Extensions, AI Skills can be loaded automatically depending…]]'
 - '[[Changes/Replit/2026-05-08-new-animated-icons-for-agent-modes|New animated icons
   for Agent modes]]'
-- '[[Changes/Replit/2026-05-08-agent|Agent]]'
 - '[[Changes/Replit/2026-05-08-agent-accepts-svg-uploads|Agent accepts SVG uploads]]'
 source_release: '[[Releases/OpenCode/opencode-2026-05-09-v1-14-44-6cb8a034|opencode-2026-05-09-v1-14-44-6cb8a034]]'
 source_type: opencode_changelog
@@ -59,6 +60,8 @@ type: change
 # Core Added the Scout agent for repo research, docs lookup, and dependency-source…
 
 **OpenCode** · 2026-05-09 · [[Themes/agent-mode|Agent Mode]] · [Official source](https://opencode.ai/changelog/v1.14.44) · from [[Releases/OpenCode/opencode-2026-05-09-v1-14-44-6cb8a034|v1.14.44 + 2]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -91,7 +94,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

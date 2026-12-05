@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 985eb8f2780a9a94bc155d09e34649ca87ce78021766f6e159517fbdb6e9db8b
+machine_hash: d93e6217e788bfe6d1ab010e460ad5c2b676900a8b6c54debb9b209092fdd897
 product: dify
 product_name: Dify
 record:
@@ -54,8 +54,8 @@ record:
   title: 3 Model Support changes in 1.14.2
   type: change
 related_changes:
-- '[[Changes/Lovable/2026-05-18-lovable-ai-models-for-app-features|Lovable AI models
-  for app features]]'
+- '[[Changes/Lovable/2026-05-18-tanstack-start-is-now-the-default-for-new-apps|TanStack
+  Start is now the default for new apps]]'
 - '[[Changes/Claude Code/2026-05-19-resumed-sessions-now-keep-the-model-they-were-using-instead-of-picking-up-anothe|Resumed
   sessions now keep the model they were using instead of picking up another…]]'
 - '[[Changes/Cline/2026-05-19-add-sap-ai-core-support-for-additional-hosted-models|Add
@@ -71,6 +71,8 @@ type: change
 # 3 Model Support changes in 1.14.2
 
 **Dify** · 2026-05-19 · [[Themes/model-support|Model Support]] · Digest · [Official source](https://github.com/langgenius/dify/releases/tag/1.14.2) · from [[Releases/Dify/dify-2026-05-19-1-14-2-github-324730496-11d48ace|v1.14.2 - Security fixes, agent groundwork, workflow reliability, and deployment updates]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -109,7 +111,7 @@ Source: https://github.com/langgenius/dify/releases/tag/1.14.2
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

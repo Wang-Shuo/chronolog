@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: c6d72f41d4f3f7adfdef2f43759d38562e6ed2853f814f75f698900ea1932fd8
+machine_hash: 6abf9fc4a601ada1c79f8c4a4eb95fbf813542001aa158dc0ffdc4e167c4548e
 product: descript
 product_name: Descript
 record:
@@ -76,6 +76,8 @@ type: change
 # Advanced video generation from Learn Descript
 
 **Descript** · 2025-12-04 · [[Themes/video-generation|Video Generation]] · Launch · [Official source](https://feedback.descript.com/changelog/release-roundupdecember-4th-2025) · from [[Releases/Descript/descript-2025-12-04-6930e3d143084a3405d0352d-695ede77|Release roundup—December 4th, 2025]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -96,7 +98,7 @@ type: change
 ## Also in this release
 
 - [[Changes/Descript/2025-12-04-new-generative-video-and-image-models|New generative video and image models]] · Model Support
-- [[Changes/Descript/2025-12-04-get-a-creative-plan-before-underlord-starts-editing|Get a creative plan before Underlord starts editing]] · Reliability and Performance
+- [[Changes/Descript/2025-12-04-get-a-creative-plan-before-underlord-starts-editing|Get a creative plan before Underlord starts editing]] · Pricing Model
 - [[Changes/Descript/2025-12-04-editor|Editor]] · Editor Experience
 - [[Changes/Descript/2025-12-04-kling-01-for-video-generation|Kling 01 for video generation]] · Video Generation
 - [[Changes/Descript/2025-12-04-editor-desktop|Editor - Desktop]] · Editor Experience
@@ -114,7 +116,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-10-21 · Descript · [[Changes/Descript/2020-10-21-descript-now-supports-additional-video-editing-features-to-help-you-create-profe|Descript now supports additional video editing features to help you create…]]
+- Earliest classified record in the tracked set (unreviewed): 2020-10-21 · Descript · [[Changes/Descript/2020-10-21-descript-now-supports-additional-video-editing-features-to-help-you-create-profe|Descript now supports additional video editing features to help you create…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: ff7227be3ec8bdb355d5475bac221346c53465b8e48e96dcadf16911ec800dfc
+machine_hash: 149e946d8f6934336e853e89d1395ccb20a6e290e290919906f1453af1fc01b3
 product: descript
 product_name: Descript
 record:
@@ -49,6 +49,8 @@ related_changes:
   now supports additional video editing features to help you create…]]'
 - '[[Changes/Synthesia/2020-12-15-video-generation-just-got-50-faster-also-we-ve-added-some-new-voices-and-improve|Video
   generation just got 50% faster!]]'
+- '[[Changes/Synthesia/2021-02-26-we-ve-released-text-overlays-shape-overlays-voice-only-clips-and-support-for-up|Add
+  Text/Shape Overlays and Voice-only Clips!]]'
 source_release: '[[Releases/Descript/descript-2021-04-08-6390c9934a4a0d64fa56400c-af694300|descript-2021-04-08-6390c9934a4a0d64fa56400c-af694300]]'
 source_type: canny_changelog
 theme: video-generation
@@ -60,6 +62,8 @@ type: change
 # Original Timecode in Video
 
 **Descript** · 2021-04-08 · [[Themes/video-generation|Video Generation]] · [Official source](https://feedback.descript.com/changelog/original-timecode-in-video) · from [[Releases/Descript/descript-2021-04-08-6390c9934a4a0d64fa56400c-af694300|Original Timecode in Video]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -75,14 +79,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Video Generation
 
-- Earlier: 2020-12-15 · Synthesia · [[Changes/Synthesia/2020-12-15-video-generation-just-got-50-faster-also-we-ve-added-some-new-voices-and-improve|Video generation just got 50% faster!]]
+- Earlier: 2021-02-26 · Synthesia · [[Changes/Synthesia/2021-02-26-we-ve-released-text-overlays-shape-overlays-voice-only-clips-and-support-for-up|Add Text/Shape Overlays and Voice-only Clips!]]
 - Later: 2021-08-03 · Synthesia · [[Changes/Synthesia/2021-08-03-you-can-now-redo-undo-any-action-in-studio-by-using-shortcuts-or-the-controls-ne|Undo/Redo]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-10-21 · Descript · [[Changes/Descript/2020-10-21-descript-now-supports-additional-video-editing-features-to-help-you-create-profe|Descript now supports additional video editing features to help you create…]]
+- Earliest classified record in the tracked set (unreviewed): 2020-10-21 · Descript · [[Changes/Descript/2020-10-21-descript-now-supports-additional-video-editing-features-to-help-you-create-profe|Descript now supports additional video editing features to help you create…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

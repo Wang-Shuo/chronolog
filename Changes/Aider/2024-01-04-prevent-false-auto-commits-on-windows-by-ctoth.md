@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 6af66f8bb2640ef04f1ace8fb309b00e78b410307c24d9e77635d8380a57bcdd
+machine_hash: c62750ca5f76cd80ea663e444ef8529f82c6f3aecee0aa4e8c5ba01722ea689d
 product: aider
 product_name: Aider
 record:
@@ -59,6 +59,8 @@ type: change
 # Prevent false auto-commits on Windows, by @ctoth
 
 **Aider** · 2024-01-04 · [[Themes/mobile-desktop|Mobile and Desktop]] · [Official source](https://github.com/Aider-AI/aider/releases/tag/v0.20.0) · from [[Releases/Aider/aider-2024-01-04-v0-20-0-github-135845423-1a95dda2|v0.20.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -78,13 +80,13 @@ type: change
 ## Nearby in Mobile and Desktop
 
 - Earlier: 2023-12-14 · Superwhisper · [[Changes/Superwhisper/2023-12-14-minimum-system-version-is-now-macos-13|Minimum system version is now macOS 13]]
-- Later: 2024-02-05 · Descript · [[Changes/Descript/2024-02-05-quick-recorder-gets-a-major-upgrade-on-macos|Quick Recorder gets a major upgrade on MacOS]]
+- Later: 2024-02-14 · Ollama · [[Changes/Ollama/2024-02-14-ollama-on-windows-is-now-available-in-preview|Ollama on Windows is now available in preview]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

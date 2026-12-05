@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 75e49008288965ff4f67002a323a69a9a93f8538bfb61dca464e0277069d8c72
+machine_hash: f4b63132eb84c5e9e9db160609bf260546626f1fd33dce4c82603a916c47a582
 product: v0
 product_name: v0
 record:
@@ -44,8 +44,8 @@ record:
     author…
   type: change
 related_changes:
-- '[[Changes/Qoder/2026-08-27-works-in-real-environments-with-browser-use-and-computer-use-qoder-can-operate-w|Works
-  in real environments]]'
+- '[[Changes/OpenHands/2026-08-27-feat-add-linux-desktop-installer-build-ci-deb-maintainer-fix-by-georgeglarson-in|feat:
+  add linux desktop installer build (CI + deb maintainer fix)]]'
 - '[[Changes/Gamma/2026-08-28-gamma-is-now-on-ios-and-android|Gamma is now on iOS
   and Android]]'
 - '[[Changes/OpenCode/2026-08-28-desktop-archived-sessions-disappear-from-the-home-list-immediately|Desktop
@@ -61,6 +61,8 @@ type: change
 # The native mobile app gained message queuing, tappable links, shared-chat author…
 
 **v0** · 2026-08-28 · [[Themes/mobile-desktop|Mobile and Desktop]] · [Official source](https://v0.app/changelog#2026-08-28) · from [[Releases/v0/v0-2026-08-28-2026-08-28-1fac4f32|GPT-5.6 Sol, sign-in inside previews, and zero-config AI Gateway for generated apps]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -95,7 +97,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

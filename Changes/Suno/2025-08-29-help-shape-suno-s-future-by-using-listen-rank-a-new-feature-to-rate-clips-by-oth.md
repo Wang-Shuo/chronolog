@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: pricing
-machine_hash: ec756aa1da57b32cf78025e8bb86ce9a661a9e1df66ac575e2667f155df960fa
+machine_hash: a22aeaa6f88ad9faf9d8d173146c12b206186378655ce88e69f12f2a02e67758
 product: suno
 product_name: Suno
 record:
@@ -82,6 +82,8 @@ type: change
 # Listen and Rank, Earn Free Credits!
 
 **Suno** · 2025-08-29 · [[Themes/pricing-model|Pricing Model]] · Pricing · [Official source](https://suno.com/release-notes/listen-and-rank-earn-free-credits) · from [[Releases/Suno/suno-2025-08-29-e-listen-and-rank-earn-free-credits-f4e90e7d|Listen and Rank, Earn Free Credits! 🎵]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -104,7 +106,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

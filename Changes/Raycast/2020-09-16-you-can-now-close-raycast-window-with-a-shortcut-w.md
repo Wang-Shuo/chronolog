@@ -7,7 +7,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: ff0029dfbe196540bfd3c01196123bb25dcef1d5a140421ab864ce41bbef6a2a
+machine_hash: 02b6ef344363a83f9f415a70f574bf30c287f9dba2217b22a096c784827d2afa
 product: raycast
 product_name: Raycast
 record:
@@ -56,10 +56,10 @@ type: change
 ## Also in this release
 
 - [[Changes/Raycast/2020-09-16-4-apps-and-integrations-changes-in-raycast-macos-v1-0-27-1|4 Apps and Integrations changes in Raycast macos-v1 0.27.1]] · Apps and Integrations
+- [[Changes/Raycast/2020-09-16-added-escape-as-a-quick-way-to-get-to-the-root-search-from-everywhere|Added ⌘ Escape as a quick way to get to the root search from everywhere]] · Interface Experience
 - [[Changes/Raycast/2020-09-16-added-an-action-to-delete-events-and-event-series-in-the-my-schedule-command|Added an action to delete events and event series in the My Schedule command]] · Automation and Scheduling
 - [[Changes/Raycast/2020-09-16-github-my-pull-requests|GitHub: My Pull Requests]] · Developer Workflow
 - [[Changes/Raycast/2020-09-16-3-developer-workflow-changes-in-raycast-macos-v1-0-27-1|3 Developer Workflow changes in Raycast macos-v1 0.27.1]] · Developer Workflow
-- [[Changes/Raycast/2020-09-16-added-escape-as-a-quick-way-to-get-to-the-root-search-from-everywhere|Added ⌘ Escape as a quick way to get to the root search from everywhere]] · Other changes
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->

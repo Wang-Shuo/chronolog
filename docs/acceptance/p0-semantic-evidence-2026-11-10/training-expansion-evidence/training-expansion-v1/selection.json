@@ -1,0 +1,2742 @@
+{
+  "strata": [
+    {
+      "product": "aider",
+      "period": "earlier",
+      "original": 79,
+      "eligible": 73,
+      "selected": 4
+    },
+    {
+      "product": "aider",
+      "period": "later",
+      "original": 79,
+      "eligible": 74,
+      "selected": 4
+    },
+    {
+      "product": "anythingllm",
+      "period": "earlier",
+      "original": 62,
+      "eligible": 54,
+      "selected": 4
+    },
+    {
+      "product": "anythingllm",
+      "period": "later",
+      "original": 62,
+      "eligible": 55,
+      "selected": 4
+    },
+    {
+      "product": "chatgpt",
+      "period": "earlier",
+      "original": 251,
+      "eligible": 199,
+      "selected": 4
+    },
+    {
+      "product": "chatgpt",
+      "period": "later",
+      "original": 252,
+      "eligible": 221,
+      "selected": 4
+    },
+    {
+      "product": "claude",
+      "period": "earlier",
+      "original": 37,
+      "eligible": 30,
+      "selected": 4
+    },
+    {
+      "product": "claude",
+      "period": "later",
+      "original": 38,
+      "eligible": 29,
+      "selected": 4
+    },
+    {
+      "product": "claude-code",
+      "period": "earlier",
+      "original": 393,
+      "eligible": 361,
+      "selected": 4
+    },
+    {
+      "product": "claude-code",
+      "period": "later",
+      "original": 394,
+      "eligible": 365,
+      "selected": 4
+    },
+    {
+      "product": "cline",
+      "period": "earlier",
+      "original": 239,
+      "eligible": 231,
+      "selected": 4
+    },
+    {
+      "product": "cline",
+      "period": "later",
+      "original": 240,
+      "eligible": 232,
+      "selected": 4
+    },
+    {
+      "product": "codex-cli",
+      "period": "earlier",
+      "original": 219,
+      "eligible": 209,
+      "selected": 4
+    },
+    {
+      "product": "codex-cli",
+      "period": "later",
+      "original": 219,
+      "eligible": 197,
+      "selected": 4
+    },
+    {
+      "product": "cursor",
+      "period": "earlier",
+      "original": 352,
+      "eligible": 316,
+      "selected": 4
+    },
+    {
+      "product": "cursor",
+      "period": "later",
+      "original": 353,
+      "eligible": 330,
+      "selected": 4
+    },
+    {
+      "product": "deepseek-api",
+      "period": "earlier",
+      "original": 9,
+      "eligible": 5,
+      "selected": 3
+    },
+    {
+      "product": "deepseek-api",
+      "period": "later",
+      "original": 10,
+      "eligible": 6,
+      "selected": 4
+    },
+    {
+      "product": "descript",
+      "period": "earlier",
+      "original": 379,
+      "eligible": 367,
+      "selected": 4
+    },
+    {
+      "product": "descript",
+      "period": "later",
+      "original": 379,
+      "eligible": 372,
+      "selected": 4
+    },
+    {
+      "product": "devin",
+      "period": "earlier",
+      "original": 473,
+      "eligible": 463,
+      "selected": 4
+    },
+    {
+      "product": "devin",
+      "period": "later",
+      "original": 474,
+      "eligible": 458,
+      "selected": 4
+    },
+    {
+      "product": "dify",
+      "period": "earlier",
+      "original": 213,
+      "eligible": 199,
+      "selected": 4
+    },
+    {
+      "product": "dify",
+      "period": "later",
+      "original": 213,
+      "eligible": 197,
+      "selected": 4
+    },
+    {
+      "product": "elevenlabs",
+      "period": "earlier",
+      "original": 395,
+      "eligible": 377,
+      "selected": 4
+    },
+    {
+      "product": "elevenlabs",
+      "period": "later",
+      "original": 395,
+      "eligible": 384,
+      "selected": 4
+    },
+    {
+      "product": "gamma",
+      "period": "earlier",
+      "original": 45,
+      "eligible": 42,
+      "selected": 4
+    },
+    {
+      "product": "gamma",
+      "period": "later",
+      "original": 46,
+      "eligible": 38,
+      "selected": 4
+    },
+    {
+      "product": "gemini",
+      "period": "earlier",
+      "original": 63,
+      "eligible": 59,
+      "selected": 4
+    },
+    {
+      "product": "gemini",
+      "period": "later",
+      "original": 63,
+      "eligible": 56,
+      "selected": 4
+    },
+    {
+      "product": "gemini-cli",
+      "period": "earlier",
+      "original": 115,
+      "eligible": 101,
+      "selected": 4
+    },
+    {
+      "product": "gemini-cli",
+      "period": "later",
+      "original": 116,
+      "eligible": 99,
+      "selected": 4
+    },
+    {
+      "product": "github-copilot-cli",
+      "period": "earlier",
+      "original": 310,
+      "eligible": 290,
+      "selected": 4
+    },
+    {
+      "product": "github-copilot-cli",
+      "period": "later",
+      "original": 310,
+      "eligible": 288,
+      "selected": 4
+    },
+    {
+      "product": "google-antigravity",
+      "period": "earlier",
+      "original": 112,
+      "eligible": 104,
+      "selected": 4
+    },
+    {
+      "product": "google-antigravity",
+      "period": "later",
+      "original": 113,
+      "eligible": 103,
+      "selected": 4
+    },
+    {
+      "product": "granola",
+      "period": "earlier",
+      "original": 9,
+      "eligible": 5,
+      "selected": 3
+    },
+    {
+      "product": "granola",
+      "period": "later",
+      "original": 9,
+      "eligible": 5,
+      "selected": 3
+    },
+    {
+      "product": "heygen",
+      "period": "earlier",
+      "original": 115,
+      "eligible": 98,
+      "selected": 4
+    },
+    {
+      "product": "heygen",
+      "period": "later",
+      "original": 115,
+      "eligible": 108,
+      "selected": 4
+    },
+    {
+      "product": "kimi-code",
+      "period": "earlier",
+      "original": 114,
+      "eligible": 107,
+      "selected": 4
+    },
+    {
+      "product": "kimi-code",
+      "period": "later",
+      "original": 115,
+      "eligible": 106,
+      "selected": 4
+    },
+    {
+      "product": "krea",
+      "period": "earlier",
+      "original": 57,
+      "eligible": 52,
+      "selected": 4
+    },
+    {
+      "product": "krea",
+      "period": "later",
+      "original": 57,
+      "eligible": 43,
+      "selected": 4
+    },
+    {
+      "product": "lm-studio",
+      "period": "earlier",
+      "original": 65,
+      "eligible": 58,
+      "selected": 4
+    },
+    {
+      "product": "lm-studio",
+      "period": "later",
+      "original": 65,
+      "eligible": 51,
+      "selected": 4
+    },
+    {
+      "product": "lovable",
+      "period": "earlier",
+      "original": 290,
+      "eligible": 282,
+      "selected": 4
+    },
+    {
+      "product": "lovable",
+      "period": "later",
+      "original": 290,
+      "eligible": 277,
+      "selected": 4
+    },
+    {
+      "product": "manus",
+      "period": "earlier",
+      "original": 10,
+      "eligible": 6,
+      "selected": 4
+    },
+    {
+      "product": "manus",
+      "period": "later",
+      "original": 11,
+      "eligible": 7,
+      "selected": 4
+    },
+    {
+      "product": "microsoft-365-copilot",
+      "period": "earlier",
+      "original": 117,
+      "eligible": 100,
+      "selected": 4
+    },
+    {
+      "product": "microsoft-365-copilot",
+      "period": "later",
+      "original": 118,
+      "eligible": 99,
+      "selected": 4
+    },
+    {
+      "product": "midjourney",
+      "period": "earlier",
+      "original": 105,
+      "eligible": 84,
+      "selected": 4
+    },
+    {
+      "product": "midjourney",
+      "period": "later",
+      "original": 106,
+      "eligible": 88,
+      "selected": 4
+    },
+    {
+      "product": "notion",
+      "period": "earlier",
+      "original": 234,
+      "eligible": 228,
+      "selected": 4
+    },
+    {
+      "product": "notion",
+      "period": "later",
+      "original": 235,
+      "eligible": 218,
+      "selected": 4
+    },
+    {
+      "product": "ollama",
+      "period": "earlier",
+      "original": 205,
+      "eligible": 200,
+      "selected": 4
+    },
+    {
+      "product": "ollama",
+      "period": "later",
+      "original": 205,
+      "eligible": 196,
+      "selected": 4
+    },
+    {
+      "product": "open-webui",
+      "period": "earlier",
+      "original": 297,
+      "eligible": 282,
+      "selected": 4
+    },
+    {
+      "product": "open-webui",
+      "period": "later",
+      "original": 298,
+      "eligible": 280,
+      "selected": 4
+    },
+    {
+      "product": "openclaw",
+      "period": "earlier",
+      "original": 60,
+      "eligible": 47,
+      "selected": 4
+    },
+    {
+      "product": "openclaw",
+      "period": "later",
+      "original": 60,
+      "eligible": 48,
+      "selected": 4
+    },
+    {
+      "product": "opencode",
+      "period": "earlier",
+      "original": 315,
+      "eligible": 307,
+      "selected": 4
+    },
+    {
+      "product": "opencode",
+      "period": "later",
+      "original": 316,
+      "eligible": 311,
+      "selected": 4
+    },
+    {
+      "product": "openhands",
+      "period": "earlier",
+      "original": 141,
+      "eligible": 131,
+      "selected": 4
+    },
+    {
+      "product": "openhands",
+      "period": "later",
+      "original": 141,
+      "eligible": 134,
+      "selected": 4
+    },
+    {
+      "product": "qoder",
+      "period": "earlier",
+      "original": 34,
+      "eligible": 24,
+      "selected": 4
+    },
+    {
+      "product": "qoder",
+      "period": "later",
+      "original": 35,
+      "eligible": 27,
+      "selected": 4
+    },
+    {
+      "product": "raycast",
+      "period": "earlier",
+      "original": 436,
+      "eligible": 431,
+      "selected": 4
+    },
+    {
+      "product": "raycast",
+      "period": "later",
+      "original": 437,
+      "eligible": 419,
+      "selected": 4
+    },
+    {
+      "product": "recraft",
+      "period": "earlier",
+      "original": 53,
+      "eligible": 49,
+      "selected": 4
+    },
+    {
+      "product": "recraft",
+      "period": "later",
+      "original": 54,
+      "eligible": 46,
+      "selected": 4
+    },
+    {
+      "product": "replit",
+      "period": "earlier",
+      "original": 236,
+      "eligible": 225,
+      "selected": 4
+    },
+    {
+      "product": "replit",
+      "period": "later",
+      "original": 237,
+      "eligible": 222,
+      "selected": 4
+    },
+    {
+      "product": "runway",
+      "period": "earlier",
+      "original": 57,
+      "eligible": 54,
+      "selected": 4
+    },
+    {
+      "product": "runway",
+      "period": "later",
+      "original": 58,
+      "eligible": 52,
+      "selected": 4
+    },
+    {
+      "product": "suno",
+      "period": "earlier",
+      "original": 75,
+      "eligible": 67,
+      "selected": 4
+    },
+    {
+      "product": "suno",
+      "period": "later",
+      "original": 76,
+      "eligible": 69,
+      "selected": 4
+    },
+    {
+      "product": "superwhisper",
+      "period": "earlier",
+      "original": 169,
+      "eligible": 161,
+      "selected": 4
+    },
+    {
+      "product": "superwhisper",
+      "period": "later",
+      "original": 169,
+      "eligible": 160,
+      "selected": 4
+    },
+    {
+      "product": "synthesia",
+      "period": "earlier",
+      "original": 50,
+      "eligible": 45,
+      "selected": 4
+    },
+    {
+      "product": "synthesia",
+      "period": "later",
+      "original": 51,
+      "eligible": 47,
+      "selected": 4
+    },
+    {
+      "product": "v0",
+      "period": "earlier",
+      "original": 87,
+      "eligible": 82,
+      "selected": 4
+    },
+    {
+      "product": "v0",
+      "period": "later",
+      "original": 88,
+      "eligible": 76,
+      "selected": 4
+    },
+    {
+      "product": "windsurf",
+      "period": "earlier",
+      "original": 110,
+      "eligible": 104,
+      "selected": 4
+    },
+    {
+      "product": "windsurf",
+      "period": "later",
+      "original": 111,
+      "eligible": 100,
+      "selected": 4
+    },
+    {
+      "product": "wispr-flow",
+      "period": "earlier",
+      "original": 39,
+      "eligible": 19,
+      "selected": 4
+    },
+    {
+      "product": "wispr-flow",
+      "period": "later",
+      "original": 40,
+      "eligible": 35,
+      "selected": 4
+    },
+    {
+      "product": "zai-api",
+      "period": "earlier",
+      "original": 8,
+      "eligible": 2,
+      "selected": 0
+    },
+    {
+      "product": "zai-api",
+      "period": "later",
+      "original": 9,
+      "eligible": 4,
+      "selected": 2
+    }
+  ],
+  "records": [
+    {
+      "card_id": "aider-2023-06-26-0f001f",
+      "product": "aider",
+      "period": "earlier",
+      "source_release": "aider-2023-06-26-v0-7-2-github-109946498-ae0f95eb"
+    },
+    {
+      "card_id": "aider-2024-06-04-cc59f0",
+      "product": "aider",
+      "period": "earlier",
+      "source_release": "aider-2024-06-04-v0-37-0-github-158850149-b4830675"
+    },
+    {
+      "card_id": "aider-2023-08-11-22907f",
+      "product": "aider",
+      "period": "earlier",
+      "source_release": "aider-2023-08-11-v0-12-0-github-116058625-6861e6b4"
+    },
+    {
+      "card_id": "aider-2023-07-12-afb2ad",
+      "product": "aider",
+      "period": "earlier",
+      "source_release": "aider-2023-07-12-v0-8-3-github-111880787-1670b688"
+    },
+    {
+      "card_id": "aider-2024-08-10-5891dc",
+      "product": "aider",
+      "period": "later",
+      "source_release": "aider-2024-08-10-v0-49-0-github-169642017-dab576d9"
+    },
+    {
+      "card_id": "aider-2025-01-31-630bc6",
+      "product": "aider",
+      "period": "later",
+      "source_release": "aider-2025-01-31-v0-73-0-github-197873362-8d9f245d"
+    },
+    {
+      "card_id": "aider-2024-08-13-986f6f",
+      "product": "aider",
+      "period": "later",
+      "source_release": "aider-2024-08-13-v0-50-0-github-170044522-4391dc3d"
+    },
+    {
+      "card_id": "aider-2025-04-14-73d859",
+      "product": "aider",
+      "period": "later",
+      "source_release": "aider-2025-04-14-v0-82-0-github-212339053-266589e6"
+    },
+    {
+      "card_id": "anythingllm-2025-05-06-7d994a",
+      "product": "anythingllm",
+      "period": "earlier",
+      "source_release": "anythingllm-2025-05-06-v1-8-1-github-216829085-b7a4214a"
+    },
+    {
+      "card_id": "anythingllm-2025-06-10-51c1ae",
+      "product": "anythingllm",
+      "period": "earlier",
+      "source_release": "anythingllm-2025-06-10-v1-8-2-github-224464415-cf4d148c"
+    },
+    {
+      "card_id": "anythingllm-2024-11-26-b8544b",
+      "product": "anythingllm",
+      "period": "earlier",
+      "source_release": "anythingllm-2024-11-26-v1-3-0-github-187632039-78d2a6b9"
+    },
+    {
+      "card_id": "anythingllm-2025-03-27-df9ec1",
+      "product": "anythingllm",
+      "period": "earlier",
+      "source_release": "anythingllm-2025-03-27-v1-7-8-github-208793104-bed838b8"
+    },
+    {
+      "card_id": "anythingllm-2026-03-18-bd8f68",
+      "product": "anythingllm",
+      "period": "later",
+      "source_release": "anythingllm-2026-03-18-v1-11-2-github-298198229-73b3335a"
+    },
+    {
+      "card_id": "anythingllm-2026-06-09-28ecf8",
+      "product": "anythingllm",
+      "period": "later",
+      "source_release": "anythingllm-2026-06-09-v1-14-0-github-336352928-dfed7ccf"
+    },
+    {
+      "card_id": "anythingllm-2026-09-22-fbc67c",
+      "product": "anythingllm",
+      "period": "later",
+      "source_release": "anythingllm-2026-09-22-v1-16-2-github-394031720-1ad70e48"
+    },
+    {
+      "card_id": "anythingllm-2026-02-18-8ce4a0",
+      "product": "anythingllm",
+      "period": "later",
+      "source_release": "anythingllm-2026-02-18-v1-11-0-github-287769284-f143c253"
+    },
+    {
+      "card_id": "chatgpt-2025-08-12-9ea6d6",
+      "product": "chatgpt",
+      "period": "earlier",
+      "source_release": "chatgpt-2025-08-12-gmail-google-calendar-and-google-contacts-connectors-in-chatgpt-db727e12"
+    },
+    {
+      "card_id": "chatgpt-2025-05-12-c5147c",
+      "product": "chatgpt",
+      "period": "earlier",
+      "source_release": "chatgpt-2025-05-12-microsoft-sharepoint-and-onedrive-connector-for-deep-research-fo-f616305b"
+    },
+    {
+      "card_id": "chatgpt-2024-01-10-c68432",
+      "product": "chatgpt",
+      "period": "earlier",
+      "source_release": "chatgpt-2024-01-10-introducing-the-gpt-store-and-chatgpt-team-plan-7f1ed4cd"
+    },
+    {
+      "card_id": "chatgpt-2025-07-17-ce1159",
+      "product": "chatgpt",
+      "period": "earlier",
+      "source_release": "chatgpt-2025-07-17-updates-to-advanced-voice-mode-for-free-tier-users-eeba7562"
+    },
+    {
+      "card_id": "chatgpt-2026-08-21-f1d36c",
+      "product": "chatgpt",
+      "period": "later",
+      "source_release": "chatgpt-2026-08-21-updates-to-chatgpt-on-android-8e3bdeee"
+    },
+    {
+      "card_id": "chatgpt-2026-06-18-8da850",
+      "product": "chatgpt",
+      "period": "later",
+      "source_release": "chatgpt-2026-06-18-chatgpt-app-experience-updates-d15f55c5"
+    },
+    {
+      "card_id": "chatgpt-2026-07-14-4d2327",
+      "product": "chatgpt",
+      "period": "later",
+      "source_release": "chatgpt-2026-07-14-search-across-chats-projects-and-files-is-now-supercharged-90a28571"
+    },
+    {
+      "card_id": "chatgpt-2026-09-09-848954",
+      "product": "chatgpt",
+      "period": "later",
+      "source_release": "chatgpt-2026-09-09-updated-models-and-usage-limits-in-chatgpt-voice-03e6b03f"
+    },
+    {
+      "card_id": "claude-2025-11-24-97e771",
+      "product": "claude",
+      "period": "earlier",
+      "source_release": "claude-2025-11-24-2025-11-24-cdb8bf98"
+    },
+    {
+      "card_id": "claude-2026-02-05-adbd06",
+      "product": "claude",
+      "period": "earlier",
+      "source_release": "claude-2026-02-05-2026-02-05-46bfa67d"
+    },
+    {
+      "card_id": "claude-2026-01-12-951020",
+      "product": "claude",
+      "period": "earlier",
+      "source_release": "claude-2026-01-12-2026-01-12-102f5bca"
+    },
+    {
+      "card_id": "claude-2026-01-16-6665a2",
+      "product": "claude",
+      "period": "earlier",
+      "source_release": "claude-2026-01-16-2026-01-16-d287c407"
+    },
+    {
+      "card_id": "claude-2026-06-23-b66b78",
+      "product": "claude",
+      "period": "later",
+      "source_release": "claude-2026-06-23-2026-06-23-478b64ef"
+    },
+    {
+      "card_id": "claude-2026-10-21-b79244",
+      "product": "claude",
+      "period": "later",
+      "source_release": "claude-2026-10-21-2026-10-21-0cb42267"
+    },
+    {
+      "card_id": "claude-2026-06-12-9963f1",
+      "product": "claude",
+      "period": "later",
+      "source_release": "claude-2026-06-12-2026-06-12-d92f034f"
+    },
+    {
+      "card_id": "claude-2026-10-07-7358c8",
+      "product": "claude",
+      "period": "later",
+      "source_release": "claude-2026-10-07-2026-10-07-b6b5dd50"
+    },
+    {
+      "card_id": "claude-code-2026-02-28-506d57",
+      "product": "claude-code",
+      "period": "earlier",
+      "source_release": "claude-code-2026-02-28-v2-1-63-github-291579549-8767ab9c"
+    },
+    {
+      "card_id": "claude-code-2026-05-21-b0bdbe",
+      "product": "claude-code",
+      "period": "earlier",
+      "source_release": "claude-code-2026-05-21-v2-1-147-github-327133263-73928fcd"
+    },
+    {
+      "card_id": "claude-code-2026-04-02-76e8e8",
+      "product": "claude-code",
+      "period": "earlier",
+      "source_release": "claude-code-2026-04-02-v2-1-91-github-304899951-a56266fc"
+    },
+    {
+      "card_id": "claude-code-2026-03-11-d3bd0b",
+      "product": "claude-code",
+      "period": "earlier",
+      "source_release": "claude-code-2026-03-11-v2-1-73-github-295814700-0abb054f"
+    },
+    {
+      "card_id": "claude-code-2026-08-19-8fb87a",
+      "product": "claude-code",
+      "period": "later",
+      "source_release": "claude-code-2026-08-19-v2-1-236-github-373272539-bbbacf79"
+    },
+    {
+      "card_id": "claude-code-2026-10-09-b5acd5",
+      "product": "claude-code",
+      "period": "later",
+      "source_release": "claude-code-2026-10-09-v2-1-296-github-408141042-fd950e7a"
+    },
+    {
+      "card_id": "claude-code-2026-08-21-5648ae",
+      "product": "claude-code",
+      "period": "later",
+      "source_release": "claude-code-2026-08-21-v2-1-239-github-374556322-5f6b8918"
+    },
+    {
+      "card_id": "claude-code-2026-10-16-73b472",
+      "product": "claude-code",
+      "period": "later",
+      "source_release": "claude-code-2026-10-16-v2-1-302-github-415177347-763faf43"
+    },
+    {
+      "card_id": "cline-2025-01-30-46ead2",
+      "product": "cline",
+      "period": "earlier",
+      "source_release": "cline-2025-01-30-v3-2-6-github-197481129-124c52a1"
+    },
+    {
+      "card_id": "cline-2025-02-09-4d110c",
+      "product": "cline",
+      "period": "earlier",
+      "source_release": "cline-2025-02-09-v3-3-0-github-199221780-3903ef76"
+    },
+    {
+      "card_id": "cline-2025-06-10-d5cf44",
+      "product": "cline",
+      "period": "earlier",
+      "source_release": "cline-2025-06-10-v3-17-12-github-224397391-8b81633a"
+    },
+    {
+      "card_id": "cline-2025-07-08-8e61b4",
+      "product": "cline",
+      "period": "earlier",
+      "source_release": "cline-2025-07-08-v3-18-5-github-230641133-4832c382"
+    },
+    {
+      "card_id": "cline-2026-02-05-8fcb57",
+      "product": "cline",
+      "period": "later",
+      "source_release": "cline-2026-02-05-v3-57-0-github-283519671-3f414ec4"
+    },
+    {
+      "card_id": "cline-2026-01-09-96cc82",
+      "product": "cline",
+      "period": "later",
+      "source_release": "cline-2026-01-09-v3-48-0-github-275594973-5b3ea2b9"
+    },
+    {
+      "card_id": "cline-2026-01-30-4f2168",
+      "product": "cline",
+      "period": "later",
+      "source_release": "cline-2026-01-30-v3-56-2-github-281701833-bf79a861"
+    },
+    {
+      "card_id": "cline-2026-08-09-862835",
+      "product": "cline",
+      "period": "later",
+      "source_release": "cline-2026-08-09-v4-1-7-github-367373350-886ff444"
+    },
+    {
+      "card_id": "codex-cli-2025-08-12-5d9459",
+      "product": "codex-cli",
+      "period": "earlier",
+      "source_release": "codex-cli-2025-08-12-rust-v0-21-0-github-239240731-76e29b83"
+    },
+    {
+      "card_id": "codex-cli-2026-02-05-c43428",
+      "product": "codex-cli",
+      "period": "earlier",
+      "source_release": "codex-cli-2026-02-05-rust-v0-97-0-github-283219180-522ab2d0"
+    },
+    {
+      "card_id": "codex-cli-2025-07-19-1db886",
+      "product": "codex-cli",
+      "period": "earlier",
+      "source_release": "codex-cli-2025-07-19-rust-v0-8-0-github-233643033-2038cb65"
+    },
+    {
+      "card_id": "codex-cli-2026-01-06-156461",
+      "product": "codex-cli",
+      "period": "earlier",
+      "source_release": "codex-cli-2026-01-06-rust-v0-78-0-github-274610568-c3df153a"
+    },
+    {
+      "card_id": "codex-cli-2026-10-01-f6f90b",
+      "product": "codex-cli",
+      "period": "later",
+      "source_release": "codex-cli-2026-10-01-rust-v0-160-0-github-401312540-620e0269"
+    },
+    {
+      "card_id": "codex-cli-2026-04-30-9ff2a7",
+      "product": "codex-cli",
+      "period": "later",
+      "source_release": "codex-cli-2026-04-30-rust-v0-128-0-github-315916672-1708ab89"
+    },
+    {
+      "card_id": "codex-cli-2026-09-03-81d694",
+      "product": "codex-cli",
+      "period": "later",
+      "source_release": "codex-cli-2026-09-03-rust-v0-153-0-github-381669913-72d3437f"
+    },
+    {
+      "card_id": "codex-cli-2026-04-10-c05d80",
+      "product": "codex-cli",
+      "period": "later",
+      "source_release": "codex-cli-2026-04-10-rust-v0-119-0-github-307754801-19f169d1"
+    },
+    {
+      "card_id": "cursor-2024-09-17-3c075c",
+      "product": "cursor",
+      "period": "earlier",
+      "source_release": "cursor-2024-09-17-0-41-x-https-cursor-com-changelog-0-41-x-a8b13ea8"
+    },
+    {
+      "card_id": "cursor-2023-09-10-c91c4b",
+      "product": "cursor",
+      "period": "earlier",
+      "source_release": "cursor-2023-09-10-0-10-4-nightly-https-cursor-com-changelog-0-10-4-nightly-5b4d809f"
+    },
+    {
+      "card_id": "cursor-2024-02-02-35dabe",
+      "product": "cursor",
+      "period": "earlier",
+      "source_release": "cursor-2024-02-02-0-25-x-https-cursor-com-changelog-0-25-x-29976ab7"
+    },
+    {
+      "card_id": "cursor-2025-01-23-eed3a4",
+      "product": "cursor",
+      "period": "earlier",
+      "source_release": "cursor-2025-01-23-0-45-x-https-cursor-com-changelog-0-45-x-c162d228"
+    },
+    {
+      "card_id": "cursor-2026-01-16-7f3bfa",
+      "product": "cursor",
+      "period": "later",
+      "source_release": "cursor-2026-01-16-cli-agent-modes-and-cloud-handoff-https-cursor-com-changelog-cli-becd78b5"
+    },
+    {
+      "card_id": "cursor-2026-02-17-2c7b7a",
+      "product": "cursor",
+      "period": "later",
+      "source_release": "cursor-2026-02-17-2-5-https-cursor-com-changelog-2-5-82892320"
+    },
+    {
+      "card_id": "cursor-2026-03-03-281c12",
+      "product": "cursor",
+      "period": "later",
+      "source_release": "cursor-2026-03-03-2-6-https-cursor-com-changelog-2-6-0fa7f1a3"
+    },
+    {
+      "card_id": "cursor-2026-07-17-72d9cd",
+      "product": "cursor",
+      "period": "later",
+      "source_release": "cursor-2026-07-17-improvements-to-cursor-in-slack-https-cursor-com-changelog-slack-f233f9c6"
+    },
+    {
+      "card_id": "deepseek-api-2024-12-10-7e955c",
+      "product": "deepseek-api",
+      "period": "earlier",
+      "source_release": "deepseek-api-2024-12-10-2024-12-10-9434db4a"
+    },
+    {
+      "card_id": "deepseek-api-2025-01-20-db283b",
+      "product": "deepseek-api",
+      "period": "earlier",
+      "source_release": "deepseek-api-2025-01-20-2025-01-20-be284629"
+    },
+    {
+      "card_id": "deepseek-api-2024-12-26-9c93fb",
+      "product": "deepseek-api",
+      "period": "earlier",
+      "source_release": "deepseek-api-2024-12-26-2024-12-26-dda99199"
+    },
+    {
+      "card_id": "deepseek-api-2025-05-28-dd400d",
+      "product": "deepseek-api",
+      "period": "later",
+      "source_release": "deepseek-api-2025-05-28-2025-05-28-b06886c5"
+    },
+    {
+      "card_id": "deepseek-api-2026-08-13-16bf63",
+      "product": "deepseek-api",
+      "period": "later",
+      "source_release": "deepseek-api-2026-08-13-2026-08-13-bf09d366"
+    },
+    {
+      "card_id": "deepseek-api-2025-03-24-c8b3ef",
+      "product": "deepseek-api",
+      "period": "later",
+      "source_release": "deepseek-api-2025-03-24-2025-03-24-f58d02b9"
+    },
+    {
+      "card_id": "deepseek-api-2026-04-24-271531",
+      "product": "deepseek-api",
+      "period": "later",
+      "source_release": "deepseek-api-2026-04-24-2026-04-24-4062672c"
+    },
+    {
+      "card_id": "descript-2020-09-29-0a30ae",
+      "product": "descript",
+      "period": "earlier",
+      "source_release": "descript-2020-09-29-5f57a6fab63726427362d74a-47389893"
+    },
+    {
+      "card_id": "descript-2024-06-04-97d177",
+      "product": "descript",
+      "period": "earlier",
+      "source_release": "descript-2024-06-04-665e365f94fa1d97d3fc73dc-63f9523b"
+    },
+    {
+      "card_id": "descript-2023-05-31-95c7c1",
+      "product": "descript",
+      "period": "earlier",
+      "source_release": "descript-2023-05-31-647676233b52ad094d8a2d93-3440a3c3"
+    },
+    {
+      "card_id": "descript-2023-03-06-92d2f0",
+      "product": "descript",
+      "period": "earlier",
+      "source_release": "descript-2023-03-06-64064357b78c0a451541c0be-6a0feeb9"
+    },
+    {
+      "card_id": "descript-2024-12-10-296d80",
+      "product": "descript",
+      "period": "later",
+      "source_release": "descript-2024-12-10-67587babd7b29e4528d4ed4a-3e643447"
+    },
+    {
+      "card_id": "descript-2025-07-31-112f87",
+      "product": "descript",
+      "period": "later",
+      "source_release": "descript-2025-07-31-688bbf021a0bafe843472e0e-c36eb6f1"
+    },
+    {
+      "card_id": "descript-2026-02-10-aa152c",
+      "product": "descript",
+      "period": "later",
+      "source_release": "descript-2026-02-10-698b53cfff8de99c84c132f7-0801d6da"
+    },
+    {
+      "card_id": "descript-2026-03-17-ccbf7e",
+      "product": "descript",
+      "period": "later",
+      "source_release": "descript-2026-03-17-69b3257b60b225e10f6a3a28-246aeffc"
+    },
+    {
+      "card_id": "devin-2026-05-06-84c68a",
+      "product": "devin",
+      "period": "earlier",
+      "source_release": "devin-2026-05-06-2026-05-06-51826985"
+    },
+    {
+      "card_id": "devin-2026-06-24-65247f",
+      "product": "devin",
+      "period": "earlier",
+      "source_release": "devin-2026-06-24-2026-06-24-3a83c77f"
+    },
+    {
+      "card_id": "devin-2026-05-08-6e0ee0",
+      "product": "devin",
+      "period": "earlier",
+      "source_release": "devin-2026-05-08-2026-05-08-5ea341bc"
+    },
+    {
+      "card_id": "devin-2025-12-05-43613f",
+      "product": "devin",
+      "period": "earlier",
+      "source_release": "devin-2025-12-05-2025-12-05-a5f5ba3b"
+    },
+    {
+      "card_id": "devin-2026-09-23-afcb68",
+      "product": "devin",
+      "period": "later",
+      "source_release": "devin-2026-09-23-2026-09-23-6719e501"
+    },
+    {
+      "card_id": "devin-2026-10-21-638e41",
+      "product": "devin",
+      "period": "later",
+      "source_release": "devin-2026-10-21-2026-10-21-0cb42267"
+    },
+    {
+      "card_id": "devin-2026-07-10-4bcbd6",
+      "product": "devin",
+      "period": "later",
+      "source_release": "devin-2026-07-10-2026-07-10-b0b0aa18"
+    },
+    {
+      "card_id": "devin-2026-07-17-52a3bc",
+      "product": "devin",
+      "period": "later",
+      "source_release": "devin-2026-07-17-2026-07-17-97de1494"
+    },
+    {
+      "card_id": "dify-2023-12-19-a9f371",
+      "product": "dify",
+      "period": "earlier",
+      "source_release": "dify-2023-12-19-0-3-34-github-134420185-925cc49c"
+    },
+    {
+      "card_id": "dify-2023-07-18-d3d307",
+      "product": "dify",
+      "period": "earlier",
+      "source_release": "dify-2023-07-18-0-3-10-github-112637329-b61295aa"
+    },
+    {
+      "card_id": "dify-2024-02-01-f0c695",
+      "product": "dify",
+      "period": "earlier",
+      "source_release": "dify-2024-02-01-0-5-3-github-139471716-c501b05b"
+    },
+    {
+      "card_id": "dify-2024-06-28-d34bff",
+      "product": "dify",
+      "period": "earlier",
+      "source_release": "dify-2024-06-28-0-6-12-github-163007249-ac67daf7"
+    },
+    {
+      "card_id": "dify-2025-08-11-3adb62",
+      "product": "dify",
+      "period": "later",
+      "source_release": "dify-2025-08-11-1-7-2-github-238903756-6cc5a2a0"
+    },
+    {
+      "card_id": "dify-2025-04-28-ab09e8",
+      "product": "dify",
+      "period": "later",
+      "source_release": "dify-2025-04-28-1-3-1-github-215107765-c53ec02a"
+    },
+    {
+      "card_id": "dify-2025-06-25-9dbbc6",
+      "product": "dify",
+      "period": "later",
+      "source_release": "dify-2025-06-25-1-5-0-github-227620290-133307f4"
+    },
+    {
+      "card_id": "dify-2025-12-11-a0ccd3",
+      "product": "dify",
+      "period": "later",
+      "source_release": "dify-2025-12-11-1-11-0-github-269442254-945416fa"
+    },
+    {
+      "card_id": "elevenlabs-2026-02-02-a7f95b",
+      "product": "elevenlabs",
+      "period": "earlier",
+      "source_release": "elevenlabs-2026-02-02-2026-02-02-2180766f"
+    },
+    {
+      "card_id": "elevenlabs-2026-01-19-8846fd",
+      "product": "elevenlabs",
+      "period": "earlier",
+      "source_release": "elevenlabs-2026-01-19-2026-01-19-0e264fd7"
+    },
+    {
+      "card_id": "elevenlabs-2025-09-29-a5e3b4",
+      "product": "elevenlabs",
+      "period": "earlier",
+      "source_release": "elevenlabs-2025-09-29-2025-09-29-3f5c7c91"
+    },
+    {
+      "card_id": "elevenlabs-2025-09-22-77c811",
+      "product": "elevenlabs",
+      "period": "earlier",
+      "source_release": "elevenlabs-2025-09-22-2025-09-22-3e42db14"
+    },
+    {
+      "card_id": "elevenlabs-2026-07-06-932d4a",
+      "product": "elevenlabs",
+      "period": "later",
+      "source_release": "elevenlabs-2026-07-06-2026-07-06-2f81327c"
+    },
+    {
+      "card_id": "elevenlabs-2026-07-20-e38b6b",
+      "product": "elevenlabs",
+      "period": "later",
+      "source_release": "elevenlabs-2026-07-20-2026-07-20-b16c37ed"
+    },
+    {
+      "card_id": "elevenlabs-2026-04-07-a4663e",
+      "product": "elevenlabs",
+      "period": "later",
+      "source_release": "elevenlabs-2026-04-07-2026-04-07-1ced55b5"
+    },
+    {
+      "card_id": "elevenlabs-2026-05-18-ddcb34",
+      "product": "elevenlabs",
+      "period": "later",
+      "source_release": "elevenlabs-2026-05-18-2026-05-18-640aaf83"
+    },
+    {
+      "card_id": "gamma-2024-03-14-cb1261",
+      "product": "gamma",
+      "period": "earlier",
+      "source_release": "gamma-2024-03-14-65ef8eb1d159285eaf89f479-e3d4e484"
+    },
+    {
+      "card_id": "gamma-2025-04-16-e6cb5f",
+      "product": "gamma",
+      "period": "earlier",
+      "source_release": "gamma-2025-04-16-67f6ac04e794198f0f9b0893-c9980f64"
+    },
+    {
+      "card_id": "gamma-2024-02-14-5538f2",
+      "product": "gamma",
+      "period": "earlier",
+      "source_release": "gamma-2024-02-14-662b065a9b9bde1ebac303fc-ce90e090"
+    },
+    {
+      "card_id": "gamma-2024-08-24-286cbd",
+      "product": "gamma",
+      "period": "earlier",
+      "source_release": "gamma-2024-08-24-66c8f84a6e2b7d475b2e65c3-a3380678"
+    },
+    {
+      "card_id": "gamma-2025-12-17-829e89",
+      "product": "gamma",
+      "period": "later",
+      "source_release": "gamma-2025-12-17-694320f324488379ae62f7aa-7c5b2aeb"
+    },
+    {
+      "card_id": "gamma-2025-09-16-5d3b4d",
+      "product": "gamma",
+      "period": "later",
+      "source_release": "gamma-2025-09-16-690151ce8eb4dca3dafc78f1-22ee04a7"
+    },
+    {
+      "card_id": "gamma-2025-08-08-341c79",
+      "product": "gamma",
+      "period": "later",
+      "source_release": "gamma-2025-08-08-6896713ce0acab0ed6a73bed-f04c3299"
+    },
+    {
+      "card_id": "gamma-2026-05-15-1fde70",
+      "product": "gamma",
+      "period": "later",
+      "source_release": "gamma-2026-05-15-6a07a2d3b4c145e648b34b1b-8b82c948"
+    },
+    {
+      "card_id": "gemini-2024-06-18-eb3725",
+      "product": "gemini",
+      "period": "earlier",
+      "source_release": "gemini-2024-06-18-2024-06-18-33742b91"
+    },
+    {
+      "card_id": "gemini-2024-05-23-6acdd0",
+      "product": "gemini",
+      "period": "earlier",
+      "source_release": "gemini-2024-05-23-2024-05-23-e7c92409"
+    },
+    {
+      "card_id": "gemini-2024-04-30-0233b6",
+      "product": "gemini",
+      "period": "earlier",
+      "source_release": "gemini-2024-04-30-2024-04-30-782fdae3"
+    },
+    {
+      "card_id": "gemini-2024-02-08-c25986",
+      "product": "gemini",
+      "period": "earlier",
+      "source_release": "gemini-2024-02-08-2024-02-08-d9ed44d5"
+    },
+    {
+      "card_id": "gemini-2026-05-19-300957",
+      "product": "gemini",
+      "period": "later",
+      "source_release": "gemini-2026-05-19-2026-05-19-16a11edf"
+    },
+    {
+      "card_id": "gemini-2026-10-13-1fbe89",
+      "product": "gemini",
+      "period": "later",
+      "source_release": "gemini-2026-10-13-2026-10-13-315d8911"
+    },
+    {
+      "card_id": "gemini-2026-09-30-f09912",
+      "product": "gemini",
+      "period": "later",
+      "source_release": "gemini-2026-09-30-2026-09-30-863545c9"
+    },
+    {
+      "card_id": "gemini-2025-05-20-e3c38a",
+      "product": "gemini",
+      "period": "later",
+      "source_release": "gemini-2025-05-20-2025-05-20-3970ada9"
+    },
+    {
+      "card_id": "gemini-cli-2025-10-01-e0897a",
+      "product": "gemini-cli",
+      "period": "earlier",
+      "source_release": "gemini-cli-2025-10-01-v0-7-0-github-251548156-78585420"
+    },
+    {
+      "card_id": "gemini-cli-2025-07-19-daea29",
+      "product": "gemini-cli",
+      "period": "earlier",
+      "source_release": "gemini-cli-2025-07-19-v0-1-13-github-233708271-319aa8dd"
+    },
+    {
+      "card_id": "gemini-cli-2025-09-17-dcbe00",
+      "product": "gemini-cli",
+      "period": "earlier",
+      "source_release": "gemini-cli-2025-09-17-v0-5-3-github-248106224-41cde85c"
+    },
+    {
+      "card_id": "gemini-cli-2025-11-20-6d3cfe",
+      "product": "gemini-cli",
+      "period": "earlier",
+      "source_release": "gemini-cli-2025-11-20-v0-17-0-github-264144730-908dc66b"
+    },
+    {
+      "card_id": "gemini-cli-2026-05-05-42946d",
+      "product": "gemini-cli",
+      "period": "later",
+      "source_release": "gemini-cli-2026-05-05-v0-41-0-github-318058458-3befafe6"
+    },
+    {
+      "card_id": "gemini-cli-2026-02-25-c2a8c4",
+      "product": "gemini-cli",
+      "period": "later",
+      "source_release": "gemini-cli-2026-02-25-v0-30-0-github-290144121-620926b3"
+    },
+    {
+      "card_id": "gemini-cli-2026-03-17-98d238",
+      "product": "gemini-cli",
+      "period": "later",
+      "source_release": "gemini-cli-2026-03-17-v0-34-0-github-298158994-68230a41"
+    },
+    {
+      "card_id": "gemini-cli-2026-07-22-d64cfa",
+      "product": "gemini-cli",
+      "period": "later",
+      "source_release": "gemini-cli-2026-07-22-v0-52-0-github-358318142-b2659718"
+    },
+    {
+      "card_id": "github-copilot-cli-2026-01-28-45456d",
+      "product": "github-copilot-cli",
+      "period": "earlier",
+      "source_release": "github-copilot-cli-2026-01-28-v0-0-398-github-280857644-ba11c354"
+    },
+    {
+      "card_id": "github-copilot-cli-2025-10-01-41c1b5",
+      "product": "github-copilot-cli",
+      "period": "earlier",
+      "source_release": "github-copilot-cli-2025-10-01-v0-0-332-github-251578896-6e8ac1df"
+    },
+    {
+      "card_id": "github-copilot-cli-2026-03-17-232176",
+      "product": "github-copilot-cli",
+      "period": "earlier",
+      "source_release": "github-copilot-cli-2026-03-17-v1-0-7-github-298086450-3846932e"
+    },
+    {
+      "card_id": "github-copilot-cli-2026-01-20-f3fa1a",
+      "product": "github-copilot-cli",
+      "period": "earlier",
+      "source_release": "github-copilot-cli-2026-01-20-v0-0-387-github-278087928-6a4c7c68"
+    },
+    {
+      "card_id": "github-copilot-cli-2026-10-09-339e5f",
+      "product": "github-copilot-cli",
+      "period": "later",
+      "source_release": "github-copilot-cli-2026-10-09-v1-0-95-github-408085682-4bdfce3d"
+    },
+    {
+      "card_id": "github-copilot-cli-2026-04-10-8698fd",
+      "product": "github-copilot-cli",
+      "period": "later",
+      "source_release": "github-copilot-cli-2026-04-10-v1-0-23-github-307566282-7106e30b"
+    },
+    {
+      "card_id": "github-copilot-cli-2026-10-07-97375f",
+      "product": "github-copilot-cli",
+      "period": "later",
+      "source_release": "github-copilot-cli-2026-10-07-v1-0-93-github-405830978-790ea062"
+    },
+    {
+      "card_id": "github-copilot-cli-2026-05-14-2c8093",
+      "product": "github-copilot-cli",
+      "period": "later",
+      "source_release": "github-copilot-cli-2026-05-14-v1-0-48-github-322570462-ca4cae52"
+    },
+    {
+      "card_id": "google-antigravity-2026-08-13-c593bc",
+      "product": "google-antigravity",
+      "period": "earlier",
+      "source_release": "google-antigravity-2026-08-13-rel-ide-2-5-5-7171bb1c"
+    },
+    {
+      "card_id": "google-antigravity-2026-06-25-cf0b95",
+      "product": "google-antigravity",
+      "period": "earlier",
+      "source_release": "google-antigravity-2026-06-25-rel-hub-2-2-1-521749ad"
+    },
+    {
+      "card_id": "google-antigravity-2026-08-07-2ed652",
+      "product": "google-antigravity",
+      "period": "earlier",
+      "source_release": "google-antigravity-2026-08-07-rel-hub-2-6-0-1cc55d28"
+    },
+    {
+      "card_id": "google-antigravity-2026-08-24-47d684",
+      "product": "google-antigravity",
+      "period": "earlier",
+      "source_release": "google-antigravity-2026-08-24-rel-hub-2-10-0-bac68ed9"
+    },
+    {
+      "card_id": "google-antigravity-2026-09-22-31929b",
+      "product": "google-antigravity",
+      "period": "later",
+      "source_release": "google-antigravity-2026-09-22-rel-hub-2-16-0-5fa56be3"
+    },
+    {
+      "card_id": "google-antigravity-2026-10-28-547ffe",
+      "product": "google-antigravity",
+      "period": "later",
+      "source_release": "google-antigravity-2026-10-28-rel-hub-2-28-1-7097502c"
+    },
+    {
+      "card_id": "google-antigravity-2026-09-28-dc786c",
+      "product": "google-antigravity",
+      "period": "later",
+      "source_release": "google-antigravity-2026-09-28-rel-hub-2-18-1-a2b7b3a3"
+    },
+    {
+      "card_id": "google-antigravity-2026-10-12-801eaa",
+      "product": "google-antigravity",
+      "period": "later",
+      "source_release": "google-antigravity-2026-10-12-rel-hub-2-23-0-8df7d9dc"
+    },
+    {
+      "card_id": "granola-2025-09-30-7e2576",
+      "product": "granola",
+      "period": "earlier",
+      "source_release": "granola-2025-09-30-https-www-granola-ai-blog-say-hello-to-recipes-6bb985b8"
+    },
+    {
+      "card_id": "granola-2025-09-08-3614e9",
+      "product": "granola",
+      "period": "earlier",
+      "source_release": "granola-2025-09-08-https-www-granola-ai-updates-three-new-features-customer-relatio-beb66213"
+    },
+    {
+      "card_id": "granola-2025-07-24-6ce749",
+      "product": "granola",
+      "period": "earlier",
+      "source_release": "granola-2025-07-24-https-www-granola-ai-updates-edit-notes-just-by-asking-4ff5fa98"
+    },
+    {
+      "card_id": "granola-2026-01-16-5b4bf9",
+      "product": "granola",
+      "period": "later",
+      "source_release": "granola-2026-01-16-https-www-granola-ai-updates-whats-new-2026-01-16-0dc40c84"
+    },
+    {
+      "card_id": "granola-2026-07-28-20d24f",
+      "product": "granola",
+      "period": "later",
+      "source_release": "granola-2026-07-28-https-www-granola-ai-blog-granola-for-apple-watch-33722624"
+    },
+    {
+      "card_id": "granola-2026-02-04-dc0261",
+      "product": "granola",
+      "period": "later",
+      "source_release": "granola-2026-02-04-https-www-granola-ai-blog-granola-mcp-0d8b3ba3"
+    },
+    {
+      "card_id": "heygen-2026-03-31-c9ade8",
+      "product": "heygen",
+      "period": "earlier",
+      "source_release": "heygen-2026-03-31-https-heygen-noticeable-news-publications-enhance-any-video-to-4-4a4556c2"
+    },
+    {
+      "card_id": "heygen-2026-04-02-658e0c",
+      "product": "heygen",
+      "period": "earlier",
+      "source_release": "heygen-2026-04-02-https-heygen-noticeable-news-publications-heygen-x-seedance-2-0-c0a2dc4e"
+    },
+    {
+      "card_id": "heygen-2026-05-19-00919f",
+      "product": "heygen",
+      "period": "earlier",
+      "source_release": "heygen-2026-05-19-https-heygen-noticeable-news-publications-avatar-v-is-now-availa-f3941b43"
+    },
+    {
+      "card_id": "heygen-2026-03-25-3e67c4",
+      "product": "heygen",
+      "period": "earlier",
+      "source_release": "heygen-2026-03-25-https-heygen-noticeable-news-publications-new-admin-controls-for-9d316a4b"
+    },
+    {
+      "card_id": "heygen-2026-10-13-f9874b",
+      "product": "heygen",
+      "period": "later",
+      "source_release": "heygen-2026-10-13-https-heygen-noticeable-news-publications-october-2026-enterpris-4784ae14"
+    },
+    {
+      "card_id": "heygen-2026-10-14-e809e6",
+      "product": "heygen",
+      "period": "later",
+      "source_release": "heygen-2026-10-14-https-heygen-noticeable-news-publications-introducing-heygen-voi-45e0f458"
+    },
+    {
+      "card_id": "heygen-2026-08-07-c18403",
+      "product": "heygen",
+      "period": "later",
+      "source_release": "heygen-2026-08-07-https-heygen-noticeable-news-publications-august-2026-enterprise-ee1eb69b"
+    },
+    {
+      "card_id": "heygen-2026-07-23-3d6dd6",
+      "product": "heygen",
+      "period": "later",
+      "source_release": "heygen-2026-07-23-https-heygen-noticeable-news-publications-hyperframes-is-now-ins-73546d6b"
+    },
+    {
+      "card_id": "kimi-code-2026-07-03-258775",
+      "product": "kimi-code",
+      "period": "earlier",
+      "source_release": "kimi-code-2026-07-03-0-22-2-40f69b2e"
+    },
+    {
+      "card_id": "kimi-code-2026-06-09-95d567",
+      "product": "kimi-code",
+      "period": "earlier",
+      "source_release": "kimi-code-2026-06-09-0-12-0-fb6901e1"
+    },
+    {
+      "card_id": "kimi-code-2026-07-02-d602f0",
+      "product": "kimi-code",
+      "period": "earlier",
+      "source_release": "kimi-code-2026-07-02-0-22-1-079b87c2"
+    },
+    {
+      "card_id": "kimi-code-2026-06-12-2df52c",
+      "product": "kimi-code",
+      "period": "earlier",
+      "source_release": "kimi-code-2026-06-12-0-14-2-343a7a7f"
+    },
+    {
+      "card_id": "kimi-code-2026-07-14-3248b4",
+      "product": "kimi-code",
+      "period": "later",
+      "source_release": "kimi-code-2026-07-14-0-24-0-eaa79501"
+    },
+    {
+      "card_id": "kimi-code-2026-09-09-e7db5c",
+      "product": "kimi-code",
+      "period": "later",
+      "source_release": "kimi-code-2026-09-09-0-42-0-7a811972"
+    },
+    {
+      "card_id": "kimi-code-2026-07-20-69f343",
+      "product": "kimi-code",
+      "period": "later",
+      "source_release": "kimi-code-2026-07-20-0-28-0-752957d1"
+    },
+    {
+      "card_id": "kimi-code-2026-09-23-e98b1d",
+      "product": "kimi-code",
+      "period": "later",
+      "source_release": "kimi-code-2026-09-23-2-1-0-1c8bbd91"
+    },
+    {
+      "card_id": "krea-2026-07-01-9554b5",
+      "product": "krea",
+      "period": "earlier",
+      "source_release": "krea-2026-07-01-2026-07-01-workspace-picker-and-presigned-uploads-for-mcp-8107866e"
+    },
+    {
+      "card_id": "krea-2026-09-07-62c665",
+      "product": "krea",
+      "period": "earlier",
+      "source_release": "krea-2026-09-07-2026-09-07-realtime-director-soft-launch-upfront-compute-estimat-91ee6ead"
+    },
+    {
+      "card_id": "krea-2026-06-13-e762e3",
+      "product": "krea",
+      "period": "earlier",
+      "source_release": "krea-2026-06-13-2026-06-13-oauth-sign-in-for-mcp-ab37fc56"
+    },
+    {
+      "card_id": "krea-2026-09-01-e7c627",
+      "product": "krea",
+      "period": "earlier",
+      "source_release": "krea-2026-09-01-2026-09-01-krea-in-chatgpt-reference-to-video-for-minimax-h3-max-453759ff"
+    },
+    {
+      "card_id": "krea-2026-10-20-cd49c1",
+      "product": "krea",
+      "period": "later",
+      "source_release": "krea-2026-10-20-2026-10-20-flux-3-max-video-agent-api-agent-in-blender-krea-cli-cf6b657c"
+    },
+    {
+      "card_id": "krea-2026-10-26-5c41bd",
+      "product": "krea",
+      "period": "later",
+      "source_release": "krea-2026-10-26-2026-10-26-kling-4-0-for-video-krea-for-touchdesigner-more-agent-17704a61"
+    },
+    {
+      "card_id": "krea-2026-10-27-3e0820",
+      "product": "krea",
+      "period": "later",
+      "source_release": "krea-2026-10-27-2026-10-27-agent-builds-custom-nodes-gpt-6-1-terra-in-agent-node-195cc82a"
+    },
+    {
+      "card_id": "krea-2026-10-17-5c92c8",
+      "product": "krea",
+      "period": "later",
+      "source_release": "krea-2026-10-17-2026-10-17-wan-3-0-prime-for-video-cost-quotes-in-agent-and-mcp-5e288ebe"
+    },
+    {
+      "card_id": "lm-studio-2025-01-06-c91d57",
+      "product": "lm-studio",
+      "period": "earlier",
+      "source_release": "lm-studio-2025-01-06-0-3-6-d7e261dd"
+    },
+    {
+      "card_id": "lm-studio-2025-01-30-e1fbc9",
+      "product": "lm-studio",
+      "period": "earlier",
+      "source_release": "lm-studio-2025-01-30-0-3-9-82c1097f"
+    },
+    {
+      "card_id": "lm-studio-2025-02-18-005727",
+      "product": "lm-studio",
+      "period": "earlier",
+      "source_release": "lm-studio-2025-02-18-0-3-10-4e03c834"
+    },
+    {
+      "card_id": "lm-studio-2025-07-22-b978a2",
+      "product": "lm-studio",
+      "period": "earlier",
+      "source_release": "lm-studio-2025-07-22-0-3-19-abfc2ca4"
+    },
+    {
+      "card_id": "lm-studio-2026-06-27-260470",
+      "product": "lm-studio",
+      "period": "later",
+      "source_release": "lm-studio-2026-06-27-0-4-18-5a75d6b7"
+    },
+    {
+      "card_id": "lm-studio-2025-12-12-a66e88",
+      "product": "lm-studio",
+      "period": "later",
+      "source_release": "lm-studio-2025-12-12-0-3-35-206f2829"
+    },
+    {
+      "card_id": "lm-studio-2026-06-08-d2088a",
+      "product": "lm-studio",
+      "period": "later",
+      "source_release": "lm-studio-2026-06-08-0-4-16-1cb33f2a"
+    },
+    {
+      "card_id": "lm-studio-2026-01-16-52b6df",
+      "product": "lm-studio",
+      "period": "later",
+      "source_release": "lm-studio-2026-01-16-0-3-39-da9bfe0f"
+    },
+    {
+      "card_id": "lovable-2025-10-06-38963b",
+      "product": "lovable",
+      "period": "earlier",
+      "source_release": "lovable-2025-10-06-2025-10-06-d7db7508"
+    },
+    {
+      "card_id": "lovable-2025-11-26-be3be1",
+      "product": "lovable",
+      "period": "earlier",
+      "source_release": "lovable-2025-11-26-2025-11-26-b469983e"
+    },
+    {
+      "card_id": "lovable-2025-05-09-2db366",
+      "product": "lovable",
+      "period": "earlier",
+      "source_release": "lovable-2025-05-09-2025-05-09-48bfa2be"
+    },
+    {
+      "card_id": "lovable-2026-05-18-0322dd",
+      "product": "lovable",
+      "period": "earlier",
+      "source_release": "lovable-2026-05-18-2026-05-18-640aaf83"
+    },
+    {
+      "card_id": "lovable-2026-08-10-506800",
+      "product": "lovable",
+      "period": "later",
+      "source_release": "lovable-2026-08-10-2026-08-10-3c63678b"
+    },
+    {
+      "card_id": "lovable-2026-09-01-865726",
+      "product": "lovable",
+      "period": "later",
+      "source_release": "lovable-2026-09-01-2026-09-01-13cb07e2"
+    },
+    {
+      "card_id": "lovable-2026-09-30-e81df9",
+      "product": "lovable",
+      "period": "later",
+      "source_release": "lovable-2026-09-30-2026-09-30-863545c9"
+    },
+    {
+      "card_id": "lovable-2026-07-24-e80d19",
+      "product": "lovable",
+      "period": "later",
+      "source_release": "lovable-2026-07-24-2026-07-24-b0f18b89"
+    },
+    {
+      "card_id": "manus-2025-05-16-b7c9f9",
+      "product": "manus",
+      "period": "earlier",
+      "source_release": "manus-2025-05-16-h6jee7rvtzce7nk5rhbypz-5b0b1993"
+    },
+    {
+      "card_id": "manus-2025-05-11-e5b510",
+      "product": "manus",
+      "period": "earlier",
+      "source_release": "manus-2025-05-11-vyg8gncichygagygbwqajc-c152fe75"
+    },
+    {
+      "card_id": "manus-2025-06-11-065ef6",
+      "product": "manus",
+      "period": "earlier",
+      "source_release": "manus-2025-06-11-zxydx6e6op76tfbaijpiyz-a2779a54"
+    },
+    {
+      "card_id": "manus-2025-06-13-cd0a0d",
+      "product": "manus",
+      "period": "earlier",
+      "source_release": "manus-2025-06-13-sdkvt2ursc45vplxxdrmwk-5d4ecb8a"
+    },
+    {
+      "card_id": "manus-2026-09-28-5730aa",
+      "product": "manus",
+      "period": "later",
+      "source_release": "manus-2026-09-28-g8j8nphvwgqyv5g4jyap9l-6132644e"
+    },
+    {
+      "card_id": "manus-2025-06-20-92e236",
+      "product": "manus",
+      "period": "later",
+      "source_release": "manus-2025-06-20-sbzep8qbtsbg2zdm2qzv6l-c22fa3c3"
+    },
+    {
+      "card_id": "manus-2025-10-16-9d90ab",
+      "product": "manus",
+      "period": "later",
+      "source_release": "manus-2025-10-16-aytj5b9fcyykmylcp45k9t-78cf6c2c"
+    },
+    {
+      "card_id": "manus-2025-12-04-c27ecb",
+      "product": "manus",
+      "period": "later",
+      "source_release": "manus-2025-12-04-k5rifvnanwrirxt7qfdmf7-6eeed531"
+    },
+    {
+      "card_id": "microsoft-365-copilot-2026-01-27-7f65a4",
+      "product": "microsoft-365-copilot",
+      "period": "earlier",
+      "source_release": "microsoft-365-copilot-2026-01-27-2026-01-27-d9e1a54f"
+    },
+    {
+      "card_id": "microsoft-365-copilot-2026-04-21-aba89d",
+      "product": "microsoft-365-copilot",
+      "period": "earlier",
+      "source_release": "microsoft-365-copilot-2026-04-21-2026-04-21-ee8b8ec6"
+    },
+    {
+      "card_id": "microsoft-365-copilot-2026-04-07-f4b7ff",
+      "product": "microsoft-365-copilot",
+      "period": "earlier",
+      "source_release": "microsoft-365-copilot-2026-04-07-2026-04-07-1ced55b5"
+    },
+    {
+      "card_id": "microsoft-365-copilot-2026-03-24-c439b6",
+      "product": "microsoft-365-copilot",
+      "period": "earlier",
+      "source_release": "microsoft-365-copilot-2026-03-24-2026-03-24-bbda4f48"
+    },
+    {
+      "card_id": "microsoft-365-copilot-2026-08-11-b87a75",
+      "product": "microsoft-365-copilot",
+      "period": "later",
+      "source_release": "microsoft-365-copilot-2026-08-11-2026-08-11-f4ffa740"
+    },
+    {
+      "card_id": "microsoft-365-copilot-2026-10-06-16c162",
+      "product": "microsoft-365-copilot",
+      "period": "later",
+      "source_release": "microsoft-365-copilot-2026-10-06-2026-10-06-b5a5d383"
+    },
+    {
+      "card_id": "microsoft-365-copilot-2026-09-23-83a227",
+      "product": "microsoft-365-copilot",
+      "period": "later",
+      "source_release": "microsoft-365-copilot-2026-09-23-2026-09-23-6719e501"
+    },
+    {
+      "card_id": "microsoft-365-copilot-2026-10-27-f17dfb",
+      "product": "microsoft-365-copilot",
+      "period": "later",
+      "source_release": "microsoft-365-copilot-2026-10-27-2026-10-27-6c2f097b"
+    },
+    {
+      "card_id": "midjourney-2024-10-23-dd109e",
+      "product": "midjourney",
+      "period": "earlier",
+      "source_release": "midjourney-2024-10-23-https-updates-midjourney-com-external-image-editor-08e65064"
+    },
+    {
+      "card_id": "midjourney-2025-03-30-beb11a",
+      "product": "midjourney",
+      "period": "earlier",
+      "source_release": "midjourney-2025-03-30-https-updates-midjourney-com-v7-rating-party-f7d39a13"
+    },
+    {
+      "card_id": "midjourney-2024-08-16-75e10b",
+      "product": "midjourney",
+      "period": "earlier",
+      "source_release": "midjourney-2024-08-16-https-updates-midjourney-com-image-editor-86125a58"
+    },
+    {
+      "card_id": "midjourney-2024-03-21-d31ba8",
+      "product": "midjourney",
+      "period": "earlier",
+      "source_release": "midjourney-2024-03-21-https-updates-midjourney-com-new-style-refs-and-5c98cf33"
+    },
+    {
+      "card_id": "midjourney-2025-11-20-4aec34",
+      "product": "midjourney",
+      "period": "later",
+      "source_release": "midjourney-2025-11-20-https-updates-midjourney-com-web-updates-3-d5daff6c"
+    },
+    {
+      "card_id": "midjourney-2025-08-13-e18be3",
+      "product": "midjourney",
+      "period": "later",
+      "source_release": "midjourney-2025-08-13-https-updates-midjourney-com-new-video-options-and-a-home-for-mo-6507ae11"
+    },
+    {
+      "card_id": "midjourney-2026-10-08-f793a0",
+      "product": "midjourney",
+      "period": "later",
+      "source_release": "midjourney-2026-10-08-https-updates-midjourney-com-testing-thinking-mode-b4049203"
+    },
+    {
+      "card_id": "midjourney-2026-08-27-a0f07a",
+      "product": "midjourney",
+      "period": "later",
+      "source_release": "midjourney-2026-08-27-https-updates-midjourney-com-edit-model-for-v8-d8d62f6e"
+    },
+    {
+      "card_id": "notion-2020-02-13-e0339b",
+      "product": "notion",
+      "period": "earlier",
+      "source_release": "notion-2020-02-13-https-www-notion-com-releases-2020-02-13-8e2f2161"
+    },
+    {
+      "card_id": "notion-2020-07-28-cf5088",
+      "product": "notion",
+      "period": "earlier",
+      "source_release": "notion-2020-07-28-https-www-notion-com-releases-2020-07-28-3450c910"
+    },
+    {
+      "card_id": "notion-2023-02-09-1beed8",
+      "product": "notion",
+      "period": "earlier",
+      "source_release": "notion-2023-02-09-https-www-notion-com-releases-2023-02-09-cab04881"
+    },
+    {
+      "card_id": "notion-2020-09-02-68c164",
+      "product": "notion",
+      "period": "earlier",
+      "source_release": "notion-2020-09-02-https-www-notion-com-releases-2020-09-02-e355590b"
+    },
+    {
+      "card_id": "notion-2026-05-26-0b15dd",
+      "product": "notion",
+      "period": "later",
+      "source_release": "notion-2026-05-26-https-www-notion-com-releases-2026-05-26-22d88215"
+    },
+    {
+      "card_id": "notion-2026-03-18-f1c4c3",
+      "product": "notion",
+      "period": "later",
+      "source_release": "notion-2026-03-18-https-www-notion-com-releases-2026-03-18-663fa816"
+    },
+    {
+      "card_id": "notion-2026-05-13-ce62ad",
+      "product": "notion",
+      "period": "later",
+      "source_release": "notion-2026-05-13-https-www-notion-com-releases-2026-05-13-4c4a40f5"
+    },
+    {
+      "card_id": "notion-2025-09-18-38136c",
+      "product": "notion",
+      "period": "later",
+      "source_release": "notion-2025-09-18-https-www-notion-com-releases-2025-09-18-c029ddc5"
+    },
+    {
+      "card_id": "ollama-2023-07-26-829977",
+      "product": "ollama",
+      "period": "earlier",
+      "source_release": "ollama-2023-07-26-v0-0-12-github-113688357-4cf79b14"
+    },
+    {
+      "card_id": "ollama-2025-08-05-ddb149",
+      "product": "ollama",
+      "period": "earlier",
+      "source_release": "ollama-2025-08-05-v0-11-0-github-237715736-1e21e755"
+    },
+    {
+      "card_id": "ollama-2024-06-27-59413c",
+      "product": "ollama",
+      "period": "earlier",
+      "source_release": "ollama-2024-06-27-v0-1-47-github-162695424-8a7142b7"
+    },
+    {
+      "card_id": "ollama-2025-02-27-dbaf1c",
+      "product": "ollama",
+      "period": "earlier",
+      "source_release": "ollama-2025-02-27-v0-5-13-github-202859377-86cdb825"
+    },
+    {
+      "card_id": "ollama-2026-09-05-29bb65",
+      "product": "ollama",
+      "period": "later",
+      "source_release": "ollama-2026-09-05-v0-34-0-github-383028723-ab16dad6"
+    },
+    {
+      "card_id": "ollama-2026-10-27-279a06",
+      "product": "ollama",
+      "period": "later",
+      "source_release": "ollama-2026-10-27-v0-40-12-github-424898500-14e64d40"
+    },
+    {
+      "card_id": "ollama-2026-08-04-56105f",
+      "product": "ollama",
+      "period": "later",
+      "source_release": "ollama-2026-08-04-v0-32-6-github-365064807-43cc54ab"
+    },
+    {
+      "card_id": "ollama-2026-01-16-cef6a3",
+      "product": "ollama",
+      "period": "later",
+      "source_release": "ollama-2026-01-16-v0-14-3-github-277461374-7553d9fc"
+    },
+    {
+      "card_id": "open-webui-2024-09-04-a94f84",
+      "product": "open-webui",
+      "period": "earlier",
+      "source_release": "open-webui-2024-09-04-v0-3-17-github-173470375-c2cf3822"
+    },
+    {
+      "card_id": "open-webui-2024-09-05-368091",
+      "product": "open-webui",
+      "period": "earlier",
+      "source_release": "open-webui-2024-09-05-v0-3-19-github-173711928-d00b03d8"
+    },
+    {
+      "card_id": "open-webui-2024-10-24-6660e0",
+      "product": "open-webui",
+      "period": "earlier",
+      "source_release": "open-webui-2024-10-24-v0-3-33-github-181813159-9e2c88f7"
+    },
+    {
+      "card_id": "open-webui-2024-04-04-deb729",
+      "product": "open-webui",
+      "period": "earlier",
+      "source_release": "open-webui-2024-04-04-v0-1-117-github-149699471-c32be5ac"
+    },
+    {
+      "card_id": "open-webui-2026-02-23-a4200f",
+      "product": "open-webui",
+      "period": "later",
+      "source_release": "open-webui-2026-02-23-v0-8-4-github-289302856-177fc54c"
+    },
+    {
+      "card_id": "open-webui-2025-06-10-feb4aa",
+      "product": "open-webui",
+      "period": "later",
+      "source_release": "open-webui-2025-06-10-v0-6-14-github-224342009-f98351e5"
+    },
+    {
+      "card_id": "open-webui-2025-08-21-70f4c1",
+      "product": "open-webui",
+      "period": "later",
+      "source_release": "open-webui-2025-08-21-v0-6-23-github-241603918-5e4a7f46"
+    },
+    {
+      "card_id": "open-webui-2025-11-25-f25ace",
+      "product": "open-webui",
+      "period": "later",
+      "source_release": "open-webui-2025-11-25-v0-6-40-github-265090686-1e059a1a"
+    },
+    {
+      "card_id": "openclaw-2026-08-31-7c4e65",
+      "product": "openclaw",
+      "period": "earlier",
+      "source_release": "openclaw-2026-08-31-v2026-8-1-8b97785d"
+    },
+    {
+      "card_id": "openclaw-2026-10-08-29bd30",
+      "product": "openclaw",
+      "period": "earlier",
+      "source_release": "openclaw-2026-10-08-v2026-9-9-933614cc"
+    },
+    {
+      "card_id": "openclaw-2026-10-10-6ef0dc",
+      "product": "openclaw",
+      "period": "earlier",
+      "source_release": "openclaw-2026-10-10-v2026-10-1-d64e4e93"
+    },
+    {
+      "card_id": "openclaw-2026-09-11-137b34",
+      "product": "openclaw",
+      "period": "earlier",
+      "source_release": "openclaw-2026-09-11-v2026-9-4-6cdeafb2"
+    },
+    {
+      "card_id": "openclaw-2026-10-12-3f8a24",
+      "product": "openclaw",
+      "period": "later",
+      "source_release": "openclaw-2026-10-12-v2026-10-2-9abf70fc"
+    },
+    {
+      "card_id": "openclaw-2026-11-03-372a10",
+      "product": "openclaw",
+      "period": "later",
+      "source_release": "openclaw-2026-11-03-v2026-10-10-c26ff355"
+    },
+    {
+      "card_id": "openclaw-2026-10-29-62e5ff",
+      "product": "openclaw",
+      "period": "later",
+      "source_release": "openclaw-2026-10-29-v2026-10-9-69976f84"
+    },
+    {
+      "card_id": "openclaw-2026-10-27-fb30fa",
+      "product": "openclaw",
+      "period": "later",
+      "source_release": "openclaw-2026-10-27-v2026-10-8-9d674f40"
+    },
+    {
+      "card_id": "opencode-2026-04-19-9807e8",
+      "product": "opencode",
+      "period": "earlier",
+      "source_release": "opencode-2026-04-19-v1-14-18-ba7bad5b"
+    },
+    {
+      "card_id": "opencode-2026-02-20-f3c228",
+      "product": "opencode",
+      "period": "earlier",
+      "source_release": "opencode-2026-02-20-v1-2-10-a71ccd57"
+    },
+    {
+      "card_id": "opencode-2026-01-05-b74485",
+      "product": "opencode",
+      "period": "earlier",
+      "source_release": "opencode-2026-01-05-v1-1-3-53212bb5"
+    },
+    {
+      "card_id": "opencode-2026-01-14-93537c",
+      "product": "opencode",
+      "period": "earlier",
+      "source_release": "opencode-2026-01-14-v1-1-19-fb9c869d"
+    },
+    {
+      "card_id": "opencode-2026-10-30-a0012d",
+      "product": "opencode",
+      "period": "later",
+      "source_release": "opencode-2026-10-30-v2-2-5-7ac090eb"
+    },
+    {
+      "card_id": "opencode-2026-05-18-f3024c",
+      "product": "opencode",
+      "period": "later",
+      "source_release": "opencode-2026-05-18-v1-15-5-b07958f1"
+    },
+    {
+      "card_id": "opencode-2026-06-21-ecedb5",
+      "product": "opencode",
+      "period": "later",
+      "source_release": "opencode-2026-06-21-v1-17-9-47e8ce83"
+    },
+    {
+      "card_id": "opencode-2026-09-28-c645db",
+      "product": "opencode",
+      "period": "later",
+      "source_release": "opencode-2026-09-28-v1-18-33-4205a70a"
+    },
+    {
+      "card_id": "openhands-2024-09-30-d60017",
+      "product": "openhands",
+      "period": "earlier",
+      "source_release": "openhands-2024-09-30-0-9-7-github-177640625-2411194e"
+    },
+    {
+      "card_id": "openhands-2024-10-17-e9bbd5",
+      "product": "openhands",
+      "period": "earlier",
+      "source_release": "openhands-2024-10-17-0-10-0-github-180549988-5d32de10"
+    },
+    {
+      "card_id": "openhands-2025-09-02-201a46",
+      "product": "openhands",
+      "period": "earlier",
+      "source_release": "openhands-2025-09-02-0-55-0-github-244207227-058913b0"
+    },
+    {
+      "card_id": "openhands-2025-04-29-db57a0",
+      "product": "openhands",
+      "period": "earlier",
+      "source_release": "openhands-2025-04-29-0-35-0-github-215602170-7c692640"
+    },
+    {
+      "card_id": "openhands-2026-10-08-54aef3",
+      "product": "openhands",
+      "period": "later",
+      "source_release": "openhands-2026-10-08-v1-26-0-github-407241649-7e646875"
+    },
+    {
+      "card_id": "openhands-2026-08-27-03a61a",
+      "product": "openhands",
+      "period": "later",
+      "source_release": "openhands-2026-08-27-v1-16-0-github-378032404-772fe69a"
+    },
+    {
+      "card_id": "openhands-2026-09-25-3bbc2a",
+      "product": "openhands",
+      "period": "later",
+      "source_release": "openhands-2026-09-25-v1-24-0-github-396708686-384650c4"
+    },
+    {
+      "card_id": "openhands-2025-11-05-f31376",
+      "product": "openhands",
+      "period": "later",
+      "source_release": "openhands-2025-11-05-0-61-0-github-260040608-a8779d3b"
+    },
+    {
+      "card_id": "qoder-2026-09-03-c6ae1f",
+      "product": "qoder",
+      "period": "earlier",
+      "source_release": "qoder-2026-09-03-0-1-6-2e6fa241"
+    },
+    {
+      "card_id": "qoder-2026-08-27-32caa9",
+      "product": "qoder",
+      "period": "earlier",
+      "source_release": "qoder-2026-08-27-0-1-1-3497a8d1"
+    },
+    {
+      "card_id": "qoder-2026-09-18-608bc0",
+      "product": "qoder",
+      "period": "earlier",
+      "source_release": "qoder-2026-09-18-0-3-3-82ff3ac1"
+    },
+    {
+      "card_id": "qoder-2026-08-28-6e1951",
+      "product": "qoder",
+      "period": "earlier",
+      "source_release": "qoder-2026-08-28-0-1-2-b31087bb"
+    },
+    {
+      "card_id": "qoder-2026-10-14-fa9377",
+      "product": "qoder",
+      "period": "later",
+      "source_release": "qoder-2026-10-14-0-4-7-c98dae8c"
+    },
+    {
+      "card_id": "qoder-2026-09-18-f58762",
+      "product": "qoder",
+      "period": "later",
+      "source_release": "qoder-2026-09-18-0-3-3-82ff3ac1"
+    },
+    {
+      "card_id": "qoder-2026-10-10-f90d95",
+      "product": "qoder",
+      "period": "later",
+      "source_release": "qoder-2026-10-10-0-4-4-8f99fc4a"
+    },
+    {
+      "card_id": "qoder-2026-11-05-54a26a",
+      "product": "qoder",
+      "period": "later",
+      "source_release": "qoder-2026-11-05-0-5-5-119bdeb6"
+    },
+    {
+      "card_id": "raycast-2020-09-08-33d33b",
+      "product": "raycast",
+      "period": "earlier",
+      "source_release": "raycast-2020-09-08-macos-v1-0-26-3-fc47ec06"
+    },
+    {
+      "card_id": "raycast-2022-12-15-3aa51b",
+      "product": "raycast",
+      "period": "earlier",
+      "source_release": "raycast-2022-12-15-macos-v1-1-45-0-229e49d5"
+    },
+    {
+      "card_id": "raycast-2024-03-07-632a39",
+      "product": "raycast",
+      "period": "earlier",
+      "source_release": "raycast-2024-03-07-macos-v1-1-69-0-1d13a5dc"
+    },
+    {
+      "card_id": "raycast-2025-10-14-ffb0e3",
+      "product": "raycast",
+      "period": "earlier",
+      "source_release": "raycast-2025-10-14-ios-1-1-0-11f462f5"
+    },
+    {
+      "card_id": "raycast-2026-04-30-601a75",
+      "product": "raycast",
+      "period": "later",
+      "source_release": "raycast-2026-04-30-ios-1-2-11-2ba2c83d"
+    },
+    {
+      "card_id": "raycast-2026-07-14-b8c1a9",
+      "product": "raycast",
+      "period": "later",
+      "source_release": "raycast-2026-07-14-ios-1-3-2-0bc24ac5"
+    },
+    {
+      "card_id": "raycast-2026-06-24-c00169",
+      "product": "raycast",
+      "period": "later",
+      "source_release": "raycast-2026-06-24-windows-0-66-30683fde"
+    },
+    {
+      "card_id": "raycast-2026-09-28-6998eb",
+      "product": "raycast",
+      "period": "later",
+      "source_release": "raycast-2026-09-28-windows-2-5-f19ed335"
+    },
+    {
+      "card_id": "recraft-2025-05-22-8f9701",
+      "product": "recraft",
+      "period": "earlier",
+      "source_release": "recraft-2025-05-22-68af3b9ba7b915972d10e177-0fe76fce"
+    },
+    {
+      "card_id": "recraft-2025-04-30-7b522f",
+      "product": "recraft",
+      "period": "earlier",
+      "source_release": "recraft-2025-04-30-68af37926a41a3344f94f442-72a15848"
+    },
+    {
+      "card_id": "recraft-2025-12-12-105d24",
+      "product": "recraft",
+      "period": "earlier",
+      "source_release": "recraft-2025-12-12-693c815169808c244b38e4dc-a4d86d1d"
+    },
+    {
+      "card_id": "recraft-2025-05-06-fb8e1d",
+      "product": "recraft",
+      "period": "earlier",
+      "source_release": "recraft-2025-05-06-68af3864822d531e8dfad6e5-86a38eb3"
+    },
+    {
+      "card_id": "recraft-2026-03-19-c13922",
+      "product": "recraft",
+      "period": "later",
+      "source_release": "recraft-2026-03-19-69c56143f83e5e84ffbda2cd-b4ac4861"
+    },
+    {
+      "card_id": "recraft-2026-07-29-7c2bbe",
+      "product": "recraft",
+      "period": "later",
+      "source_release": "recraft-2026-07-29-6a6cfc03804e101f90e2f253-dde167ce"
+    },
+    {
+      "card_id": "recraft-2026-06-20-208d54",
+      "product": "recraft",
+      "period": "later",
+      "source_release": "recraft-2026-06-20-6a6cf82480f7892d81673e86-688f48be"
+    },
+    {
+      "card_id": "recraft-2026-04-24-1fcb07",
+      "product": "recraft",
+      "period": "later",
+      "source_release": "recraft-2026-04-24-69ee86cdfe8b4b7e36db7f38-6d6bf0c2"
+    },
+    {
+      "card_id": "replit-2025-08-01-e0e005",
+      "product": "replit",
+      "period": "earlier",
+      "source_release": "replit-2025-08-01-2025-08-01-3bbceb1a"
+    },
+    {
+      "card_id": "replit-2025-01-24-71a22d",
+      "product": "replit",
+      "period": "earlier",
+      "source_release": "replit-2025-01-24-2025-01-24-6966ab48"
+    },
+    {
+      "card_id": "replit-2025-05-30-855756",
+      "product": "replit",
+      "period": "earlier",
+      "source_release": "replit-2025-05-30-2025-05-30-a19846cf"
+    },
+    {
+      "card_id": "replit-2025-06-13-ab786f",
+      "product": "replit",
+      "period": "earlier",
+      "source_release": "replit-2025-06-13-2025-06-13-6b3d531f"
+    },
+    {
+      "card_id": "replit-2026-09-25-906147",
+      "product": "replit",
+      "period": "later",
+      "source_release": "replit-2026-09-25-2026-09-25-5a45f4f9"
+    },
+    {
+      "card_id": "replit-2026-02-20-dcfa23",
+      "product": "replit",
+      "period": "later",
+      "source_release": "replit-2026-02-20-2026-02-20-4b4b553e"
+    },
+    {
+      "card_id": "replit-2026-04-17-7a3aeb",
+      "product": "replit",
+      "period": "later",
+      "source_release": "replit-2026-04-17-2026-04-17-97599a7a"
+    },
+    {
+      "card_id": "replit-2026-08-14-1c371d",
+      "product": "replit",
+      "period": "later",
+      "source_release": "replit-2026-08-14-2026-08-14-e5550355"
+    },
+    {
+      "card_id": "runway-2024-08-14-1c3591",
+      "product": "runway",
+      "period": "earlier",
+      "source_release": "runway-2024-08-14-2024-08-14-gen-3-alpha-turbo-8c93a718"
+    },
+    {
+      "card_id": "runway-2024-09-13-cd732a",
+      "product": "runway",
+      "period": "earlier",
+      "source_release": "runway-2024-09-13-2024-09-13-video-to-video-in-gen-3-alpha-ba2dc539"
+    },
+    {
+      "card_id": "runway-2024-01-26-180c9a",
+      "product": "runway",
+      "period": "earlier",
+      "source_release": "runway-2024-01-26-2024-01-26-share-custom-voices-with-workspace-6f059877"
+    },
+    {
+      "card_id": "runway-2024-11-22-9d70b5",
+      "product": "runway",
+      "period": "earlier",
+      "source_release": "runway-2024-11-22-2024-11-22-expand-video-in-gen-3-alpha-turbo-df5fc1f5"
+    },
+    {
+      "card_id": "runway-2026-07-10-f2c841",
+      "product": "runway",
+      "period": "later",
+      "source_release": "runway-2026-07-10-2026-07-10-nano-banana-2-lite-21580758"
+    },
+    {
+      "card_id": "runway-2026-07-22-b5ef8c",
+      "product": "runway",
+      "period": "later",
+      "source_release": "runway-2026-07-22-2026-07-22-seedance-2-0-4k-a80ed8dc"
+    },
+    {
+      "card_id": "runway-2026-09-23-a99400",
+      "product": "runway",
+      "period": "later",
+      "source_release": "runway-2026-09-23-2026-09-23-runway-mcp-on-cursor-3f3e509b"
+    },
+    {
+      "card_id": "runway-2026-09-08-cfd68b",
+      "product": "runway",
+      "period": "later",
+      "source_release": "runway-2026-09-08-2026-09-08-runway-adobe-plugins-89f7e532"
+    },
+    {
+      "card_id": "suno-2024-06-07-56e3fb",
+      "product": "suno",
+      "period": "earlier",
+      "source_release": "suno-2024-06-07-e-song-radio-8ac0e070"
+    },
+    {
+      "card_id": "suno-2024-05-30-8c6c31",
+      "product": "suno",
+      "period": "earlier",
+      "source_release": "suno-2024-05-30-e-v3-5-is-available-to-everyone-dd89fd7b"
+    },
+    {
+      "card_id": "suno-2024-12-06-0bc64a",
+      "product": "suno",
+      "period": "earlier",
+      "source_release": "suno-2024-12-06-e-suno-is-now-available-on-android-f3391984"
+    },
+    {
+      "card_id": "suno-2024-10-10-2d0d28",
+      "product": "suno",
+      "period": "earlier",
+      "source_release": "suno-2024-10-10-e-replace-section-9e9811a6"
+    },
+    {
+      "card_id": "suno-2025-09-25-5593b5",
+      "product": "suno",
+      "period": "later",
+      "source_release": "suno-2025-09-25-e-introducing-suno-studio-8fa9ba67"
+    },
+    {
+      "card_id": "suno-2026-05-13-0d4496",
+      "product": "suno",
+      "period": "later",
+      "source_release": "suno-2026-05-13-e-android-auto-and-carplay-integration-d4563416"
+    },
+    {
+      "card_id": "suno-2025-02-06-50d12b",
+      "product": "suno",
+      "period": "later",
+      "source_release": "suno-2025-02-06-e-extend-is-live-on-ios-7c0544b7"
+    },
+    {
+      "card_id": "suno-2025-05-01-9fe936",
+      "product": "suno",
+      "period": "later",
+      "source_release": "suno-2025-05-01-e-v4-5-levels-up-creativity-c1350db5"
+    },
+    {
+      "card_id": "superwhisper-2024-08-12-88ce96",
+      "product": "superwhisper",
+      "period": "earlier",
+      "source_release": "superwhisper-2024-08-12-macos-1-38-7-fc73139c"
+    },
+    {
+      "card_id": "superwhisper-2023-09-15-789ea8",
+      "product": "superwhisper",
+      "period": "earlier",
+      "source_release": "superwhisper-2023-09-15-macos-1-14-4-49a34561"
+    },
+    {
+      "card_id": "superwhisper-2023-10-11-4afaf8",
+      "product": "superwhisper",
+      "period": "earlier",
+      "source_release": "superwhisper-2023-10-11-macos-1-15-0-13a512fb"
+    },
+    {
+      "card_id": "superwhisper-2024-03-22-d12f7e",
+      "product": "superwhisper",
+      "period": "earlier",
+      "source_release": "superwhisper-2024-03-22-macos-1-31-0-ab72048b"
+    },
+    {
+      "card_id": "superwhisper-2026-10-26-426797",
+      "product": "superwhisper",
+      "period": "later",
+      "source_release": "superwhisper-2026-10-26-android-0-6-e3f1c744"
+    },
+    {
+      "card_id": "superwhisper-2026-05-15-bdc495",
+      "product": "superwhisper",
+      "period": "later",
+      "source_release": "superwhisper-2026-05-15-macos-2-14-0-753e12c4"
+    },
+    {
+      "card_id": "superwhisper-2025-11-26-79cdbf",
+      "product": "superwhisper",
+      "period": "later",
+      "source_release": "superwhisper-2025-11-26-macos-2-7-0-79e4c2ac"
+    },
+    {
+      "card_id": "superwhisper-2026-10-28-a163b1",
+      "product": "superwhisper",
+      "period": "later",
+      "source_release": "superwhisper-2026-10-28-macos-3-1-0-4b2a6727"
+    },
+    {
+      "card_id": "synthesia-2021-08-03-3c8c9c",
+      "product": "synthesia",
+      "period": "earlier",
+      "source_release": "synthesia-2021-08-03-https-www-synthesia-io-updates-undo-redo-885bcdcf"
+    },
+    {
+      "card_id": "synthesia-2021-08-26-a69cc5",
+      "product": "synthesia",
+      "period": "earlier",
+      "source_release": "synthesia-2021-08-26-https-www-synthesia-io-updates-duplicate-videos-across-accounts-a79fd925"
+    },
+    {
+      "card_id": "synthesia-2020-11-18-aad5bc",
+      "product": "synthesia",
+      "period": "earlier",
+      "source_release": "synthesia-2020-11-18-https-www-synthesia-io-updates-try-video-backgrounds-3a6cdb11"
+    },
+    {
+      "card_id": "synthesia-2022-07-04-0b962b",
+      "product": "synthesia",
+      "period": "earlier",
+      "source_release": "synthesia-2022-07-04-https-www-synthesia-io-updates-script-context-menu-7455a4db"
+    },
+    {
+      "card_id": "synthesia-2026-06-30-922684",
+      "product": "synthesia",
+      "period": "later",
+      "source_release": "synthesia-2026-06-30-https-www-synthesia-io-updates-gemini-omni-in-public-preview-a0f6eee9"
+    },
+    {
+      "card_id": "synthesia-2026-01-20-7f21f9",
+      "product": "synthesia",
+      "period": "later",
+      "source_release": "synthesia-2026-01-20-https-www-synthesia-io-updates-control-access-with-folder-sharin-e592b497"
+    },
+    {
+      "card_id": "synthesia-2025-06-25-d51633",
+      "product": "synthesia",
+      "period": "later",
+      "source_release": "synthesia-2025-06-25-https-www-synthesia-io-updates-make-your-videos-interactive-f171c57e"
+    },
+    {
+      "card_id": "synthesia-2026-09-25-7bb8a7",
+      "product": "synthesia",
+      "period": "later",
+      "source_release": "synthesia-2026-09-25-https-www-synthesia-io-updates-improved-resolution-options-for-g-4c400467"
+    },
+    {
+      "card_id": "v0-2025-11-05-72b55e",
+      "product": "v0",
+      "period": "earlier",
+      "source_release": "v0-2025-11-05-2025-11-05-daily-credits-76e74764"
+    },
+    {
+      "card_id": "v0-2026-01-28-88cc30",
+      "product": "v0",
+      "period": "earlier",
+      "source_release": "v0-2026-01-28-2026-01-28-github-import-84bd738b"
+    },
+    {
+      "card_id": "v0-2026-03-05-c6bbd9",
+      "product": "v0",
+      "period": "earlier",
+      "source_release": "v0-2026-03-05-2026-03-05-b2f44e37"
+    },
+    {
+      "card_id": "v0-2026-01-28-6677d1",
+      "product": "v0",
+      "period": "earlier",
+      "source_release": "v0-2026-01-28-2026-01-28-27ea870c"
+    },
+    {
+      "card_id": "v0-2026-03-16-864df8",
+      "product": "v0",
+      "period": "later",
+      "source_release": "v0-2026-03-16-2026-03-16-c52d3abb"
+    },
+    {
+      "card_id": "v0-2026-05-15-26c20b",
+      "product": "v0",
+      "period": "later",
+      "source_release": "v0-2026-05-15-2026-05-15-d142aa2e"
+    },
+    {
+      "card_id": "v0-2026-09-29-f3fcaa",
+      "product": "v0",
+      "period": "later",
+      "source_release": "v0-2026-09-29-2026-09-29-chatgpt-subscription-674fbcd7"
+    },
+    {
+      "card_id": "v0-2026-06-19-302743",
+      "product": "v0",
+      "period": "later",
+      "source_release": "v0-2026-06-19-2026-06-19-ff036602"
+    },
+    {
+      "card_id": "windsurf-2025-12-27-0dc010",
+      "product": "windsurf",
+      "period": "earlier",
+      "source_release": "windsurf-2025-12-27-v1-13-5-7fb4dd9f"
+    },
+    {
+      "card_id": "windsurf-2025-12-10-b02a0e",
+      "product": "windsurf",
+      "period": "earlier",
+      "source_release": "windsurf-2025-12-10-v1-12-41-fc64d619"
+    },
+    {
+      "card_id": "windsurf-2025-11-21-918eb5",
+      "product": "windsurf",
+      "period": "earlier",
+      "source_release": "windsurf-2025-11-21-v1-12-35-8e2bec15"
+    },
+    {
+      "card_id": "windsurf-2025-12-24-bbef75",
+      "product": "windsurf",
+      "period": "earlier",
+      "source_release": "windsurf-2025-12-24-v1-13-3-cac9d5c1"
+    },
+    {
+      "card_id": "windsurf-2026-02-12-f57795",
+      "product": "windsurf",
+      "period": "later",
+      "source_release": "windsurf-2026-02-12-v1-9552-21-a7b8c5ab"
+    },
+    {
+      "card_id": "windsurf-2026-06-16-52c02a",
+      "product": "windsurf",
+      "period": "later",
+      "source_release": "windsurf-2026-06-16-v3-2-16-684ac1d4"
+    },
+    {
+      "card_id": "windsurf-2026-03-19-fbffb2",
+      "product": "windsurf",
+      "period": "later",
+      "source_release": "windsurf-2026-03-19-v1-9577-42-0c6883f3"
+    },
+    {
+      "card_id": "windsurf-2026-07-29-9e1a9d",
+      "product": "windsurf",
+      "period": "later",
+      "source_release": "windsurf-2026-07-29-v3-6-21-93635c87"
+    },
+    {
+      "card_id": "wispr-flow-2026-06-10-8e90c3",
+      "product": "wispr-flow",
+      "period": "earlier",
+      "source_release": "wispr-flow-2026-06-10-2026-06-10-11cd5a10"
+    },
+    {
+      "card_id": "wispr-flow-2026-04-24-ddc9b4",
+      "product": "wispr-flow",
+      "period": "earlier",
+      "source_release": "wispr-flow-2026-04-24-2026-04-24-4062672c"
+    },
+    {
+      "card_id": "wispr-flow-2026-05-01-b2ad65",
+      "product": "wispr-flow",
+      "period": "earlier",
+      "source_release": "wispr-flow-2026-05-01-2026-05-01-1a235a49"
+    },
+    {
+      "card_id": "wispr-flow-2026-06-04-2f4498",
+      "product": "wispr-flow",
+      "period": "earlier",
+      "source_release": "wispr-flow-2026-06-04-2026-06-04-cefaa3ef"
+    },
+    {
+      "card_id": "wispr-flow-2026-09-28-808450",
+      "product": "wispr-flow",
+      "period": "later",
+      "source_release": "wispr-flow-2026-09-28-2026-09-28-7fc35a6b"
+    },
+    {
+      "card_id": "wispr-flow-2026-10-09-91d524",
+      "product": "wispr-flow",
+      "period": "later",
+      "source_release": "wispr-flow-2026-10-09-2026-10-09-58884c93"
+    },
+    {
+      "card_id": "wispr-flow-2026-10-02-05ac94",
+      "product": "wispr-flow",
+      "period": "later",
+      "source_release": "wispr-flow-2026-10-02-2026-10-02-3eeb4015"
+    },
+    {
+      "card_id": "wispr-flow-2026-06-24-de28c5",
+      "product": "wispr-flow",
+      "period": "later",
+      "source_release": "wispr-flow-2026-06-24-2026-06-24-3a83c77f"
+    },
+    {
+      "card_id": "zai-api-2026-08-26-314e26",
+      "product": "zai-api",
+      "period": "later",
+      "source_release": "zai-api-2026-08-26-2026-08-26-glm-5-3-flash-fee37760"
+    },
+    {
+      "card_id": "zai-api-2026-08-18-8893c7",
+      "product": "zai-api",
+      "period": "later",
+      "source_release": "zai-api-2026-08-18-2026-08-18-glm-5-3-941e60d2"
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{"stage": "verifying_model_files", "split": "validation", "requested": 133}
+{"stage": "loaded", "elapsed_s": 8.124, "active_gib": 8.128325946629047, "memory_limit_bytes": 10200547328}
+{"stage": "shared-prefix", "tokens_done": 128, "tokens_total": 2889, "chunk_s": 8.661, "stage_s": 8.661, "peak_gib": 8.746942354366183}
+{"stage": "shared-prefix", "tokens_done": 256, "tokens_total": 2889, "chunk_s": 3.377, "stage_s": 12.038, "peak_gib": 8.752379201352596}
+{"stage": "shared-prefix", "tokens_done": 384, "tokens_total": 2889, "chunk_s": 3.11, "stage_s": 15.149, "peak_gib": 8.773097785189748}
+{"stage": "shared-prefix", "tokens_done": 512, "tokens_total": 2889, "chunk_s": 2.285, "stage_s": 17.434, "peak_gib": 8.773097785189748}
+{"stage": "shared-prefix", "tokens_done": 640, "tokens_total": 2889, "chunk_s": 1.673, "stage_s": 19.107, "peak_gib": 8.796933921054006}
+{"stage": "shared-prefix", "tokens_done": 768, "tokens_total": 2889, "chunk_s": 1.689, "stage_s": 20.796, "peak_gib": 8.796933921054006}
+{"stage": "shared-prefix", "tokens_done": 896, "tokens_total": 2889, "chunk_s": 1.848, "stage_s": 22.644, "peak_gib": 8.818176062777638}
+{"stage": "shared-prefix", "tokens_done": 1024, "tokens_total": 2889, "chunk_s": 1.68, "stage_s": 24.324, "peak_gib": 8.818176062777638}
+{"stage": "shared-prefix", "tokens_done": 1152, "tokens_total": 2889, "chunk_s": 1.686, "stage_s": 26.01, "peak_gib": 8.839723380282521}
+{"stage": "shared-prefix", "tokens_done": 1280, "tokens_total": 2889, "chunk_s": 1.816, "stage_s": 27.826, "peak_gib": 8.839723380282521}
+{"stage": "shared-prefix", "tokens_done": 1408, "tokens_total": 2889, "chunk_s": 2.273, "stage_s": 30.099, "peak_gib": 8.861270697787404}
+{"stage": "shared-prefix", "tokens_done": 1536, "tokens_total": 2889, "chunk_s": 2.21, "stage_s": 32.309, "peak_gib": 8.861270697787404}
+{"stage": "shared-prefix", "tokens_done": 1664, "tokens_total": 2889, "chunk_s": 1.941, "stage_s": 34.25, "peak_gib": 8.881815241649747}
+{"stage": "shared-prefix", "tokens_done": 1792, "tokens_total": 2889, "chunk_s": 2.008, "stage_s": 36.258, "peak_gib": 8.881815241649747}
+{"stage": "shared-prefix", "tokens_done": 1920, "tokens_total": 2889, "chunk_s": 2.411, "stage_s": 38.669, "peak_gib": 8.904857920482755}
+{"stage": "shared-prefix", "tokens_done": 2048, "tokens_total": 2889, "chunk_s": 2.802, "stage_s": 41.471, "peak_gib": 8.904857920482755}
+{"stage": "shared-prefix", "tokens_done": 2176, "tokens_total": 2889, "chunk_s": 2.063, "stage_s": 43.535, "peak_gib": 8.927900599315763}
+{"stage": "shared-prefix", "tokens_done": 2304, "tokens_total": 2889, "chunk_s": 2.241, "stage_s": 45.776, "peak_gib": 8.927900599315763}
+{"stage": "shared-prefix", "tokens_done": 2432, "tokens_total": 2889, "chunk_s": 2.292, "stage_s": 48.067, "peak_gib": 8.95094327814877}
+{"stage": "shared-prefix", "tokens_done": 2560, "tokens_total": 2889, "chunk_s": 3.751, "stage_s": 51.818, "peak_gib": 8.95094327814877}
+{"stage": "shared-prefix", "tokens_done": 2688, "tokens_total": 2889, "chunk_s": 2.174, "stage_s": 53.993, "peak_gib": 8.973985956981778}
+{"stage": "shared-prefix", "tokens_done": 2816, "tokens_total": 2889, "chunk_s": 3.291, "stage_s": 57.285, "peak_gib": 8.973985956981778}
+{"stage": "shared-prefix", "tokens_done": 2889, "tokens_total": 2889, "chunk_s": 1.345, "stage_s": 58.63, "peak_gib": 8.973985956981778}
+{"stage": "input-0", "tokens_done": 109, "tokens_total": 109, "chunk_s": 2.05, "stage_s": 2.054, "peak_gib": 9.202432444319129}
+{"stage": "prediction", "completed": 1, "total": 133, "elapsed_s": 4.888}
+{"stage": "input-1", "tokens_done": 87, "tokens_total": 87, "chunk_s": 2.698, "stage_s": 2.698, "peak_gib": 9.202432444319129}
+{"stage": "prediction", "completed": 2, "total": 133, "elapsed_s": 2.909}
+{"stage": "input-2", "tokens_done": 85, "tokens_total": 85, "chunk_s": 9.308, "stage_s": 9.308, "peak_gib": 9.202432444319129}
+{"stage": "prediction", "completed": 3, "total": 133, "elapsed_s": 11.084}
+{"stage": "input-3", "tokens_done": 128, "tokens_total": 284, "chunk_s": 29.237, "stage_s": 29.239, "peak_gib": 9.245556658133864}
+{"stage": "input-3", "tokens_done": 256, "tokens_total": 284, "chunk_s": 39.705, "stage_s": 68.947, "peak_gib": 9.324514558538795}
+{"stage": "input-3", "tokens_done": 284, "tokens_total": 284, "chunk_s": 23.169, "stage_s": 92.116, "peak_gib": 9.324514558538795}
+{"stage": "prediction", "completed": 4, "total": 133, "elapsed_s": 94.509}
+{"stage": "input-4", "tokens_done": 87, "tokens_total": 87, "chunk_s": 34.866, "stage_s": 34.867, "peak_gib": 9.324514558538795}
+{"stage": "prediction", "completed": 5, "total": 133, "elapsed_s": 36.704}
+{"stage": "input-5", "tokens_done": 128, "tokens_total": 144, "chunk_s": 34.266, "stage_s": 34.266, "peak_gib": 9.324514558538795}
+{"stage": "input-5", "tokens_done": 144, "tokens_total": 144, "chunk_s": 27.548, "stage_s": 61.814, "peak_gib": 9.324514558538795}
+{"stage": "prediction", "completed": 6, "total": 133, "elapsed_s": 63.593}
+{"exit_code": -15, "watchdog_stop": null, "elapsed_s": 299.905}

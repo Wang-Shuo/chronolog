@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 59d3562c7ea6325fbf7fd7191226b30db36de50f51280bf55fa85b8073d37d13
+machine_hash: 7248a00766781e20cf0401a5c9be53ac3f644945f4dc09043f58e9a06dffef7d
 product: recraft
 product_name: Recraft
 record:
@@ -71,6 +71,8 @@ type: change
 # Automatic bird’s-eye view for projects
 
 **Recraft** · 2025-07-26 · [[Themes/file-data|Files and Data]] · [Official source](https://feedback.recraft.ai/changelog/automatic-birds-eye-view-for-projects) · from [[Releases/Recraft/recraft-2025-07-26-68af4faf5a99a52f9a417aca-c4aa83d1|Automatic bird’s-eye view for projects]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -93,7 +95,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-in-document-export-there-s-a-field-where-the-user-can-add-the-number-of-seconds|Timecode offset]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-in-document-export-there-s-a-field-where-the-user-can-add-the-number-of-seconds|Timecode offset]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

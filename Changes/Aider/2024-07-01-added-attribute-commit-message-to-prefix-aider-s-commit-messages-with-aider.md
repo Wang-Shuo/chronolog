@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 3c051cf84e63e47cc12dd19da3ccae2d0b3cd9a3605c57163b67531a91294d66
+machine_hash: 47218a4839756a6704dce49f7ff65b8fe0faee3a4a758bcfd8995b80c6bb6fd4
 product: aider
 product_name: Aider
 record:
@@ -62,6 +62,8 @@ type: change
 # Added `--attribute-commit-message` to prefix aider's commit messages with "aider:"
 
 **Aider** · 2024-07-01 · [[Themes/developer-workflow|Developer Workflow]] · [Official source](https://github.com/Aider-AI/aider/releases/tag/v0.41.0) · from [[Releases/Aider/aider-2024-07-01-v0-41-0-github-163414941-a6b791d1|Aider v0.41.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,7 +89,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
+- Earliest classified record in the tracked set (unreviewed): 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

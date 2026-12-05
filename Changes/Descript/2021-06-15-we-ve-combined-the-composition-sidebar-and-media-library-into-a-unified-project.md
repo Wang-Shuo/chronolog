@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 23201537e4ca733721c951150ad095740c9e98d1821459f4918a76d76da39fbd
+machine_hash: 6b23a48200e02f4ed3b783eee4c09be007622fadb403c3b0fc74053bcb7be9ec
 product: descript
 product_name: Descript
 record:
@@ -42,8 +42,7 @@ record:
   title: We've combined the Composition Sidebar and Media Library into a unified [Project…
   type: change
 related_changes:
-- '[[Changes/Raycast/2021-05-12-hotkey-recorder-it-s-now-possible-to-use-hotkeys-previously-reported-as-used-by|Hotkey
-  Recorder : It''s now possible to use hotkeys previously reported as used…]]'
+- '[[Changes/Raycast/2021-05-12-quicklinks|Quicklinks]]'
 - '[[Changes/Notion/2021-05-13-you-can-now-set-the-language-of-a-code-block-without-leaving-your-keyboard-by-us|You
   can now set the language of a code block without leaving your keyboard, by using…]]'
 - '[[Changes/Raycast/2021-05-26-root-search-configure-any-command-or-app-by-pressing-it-opens-the-preferences-wi|Root
@@ -59,6 +58,8 @@ type: change
 # We've combined the Composition Sidebar and Media Library into a unified [Project…
 
 **Descript** · 2021-06-15 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://feedback.descript.com/changelog/new-project-sidebar) · from [[Releases/Descript/descript-2021-06-15-6390c9ac4a4a0d64fa56433c-2ae9474e|New Project Sidebar]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -81,7 +82,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

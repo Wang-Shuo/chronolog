@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 7d1b14fb5c0ecbcb7dc1b11569748dd9edb4f27fbf24a43651fa5b86e3c0e844
+machine_hash: 23feddefda3dea9ecd04eb6d3b7fbb52df38cfad151747de08860276fc8c6aed
 product: open-webui
 product_name: Open WebUI
 record:
@@ -47,12 +47,12 @@ record:
   title: 2 Reliability and Performance changes in v0.3.13
   type: change
 related_changes:
-- '[[Changes/Superwhisper/2024-08-12-faster-history-window-load-time|Faster history
-  window load time]]'
 - '[[Changes/Aider/2024-08-13-web-scraper-is-more-robust-if-page-never-idles|Web scraper
   is more robust if page never idles]]'
 - '[[Changes/Ollama/2024-08-13-ollama-will-now-import-gguf-files-faster-by-minimizing-file-copies|Ollama
   will now import GGUF files faster by minimizing file copies]]'
+- '[[Changes/Descript/2024-08-14-flatten-tracks-on-web-and-desktop-preview|Flatten
+  Tracks on Web and Desktop preview]]'
 source_release: '[[Releases/Open WebUI/open-webui-2024-08-14-v0-3-13-github-170247356-9f5f681e|open-webui-2024-08-14-v0-3-13-github-170247356-9f5f681e]]'
 source_type: github_releases
 theme: reliability-performance
@@ -64,6 +64,8 @@ type: change
 # 2 Reliability and Performance changes in v0.3.13
 
 **Open WebUI** · 2024-08-14 · [[Themes/reliability-performance|Reliability and Performance]] · Digest · [Official source](https://github.com/open-webui/open-webui/releases/tag/v0.3.13) · from [[Releases/Open WebUI/open-webui-2024-08-14-v0-3-13-github-170247356-9f5f681e|v0.3.13]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -91,14 +93,14 @@ Source: https://github.com/open-webui/open-webui/releases/tag/v0.3.13
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Reliability and Performance
 
-- Earlier: 2024-08-13 · Ollama · [[Changes/Ollama/2024-08-13-ollama-will-now-import-gguf-files-faster-by-minimizing-file-copies|Ollama will now import GGUF files faster by minimizing file copies]]
+- Earlier: 2024-08-14 · Descript · [[Changes/Descript/2024-08-14-flatten-tracks-on-web-and-desktop-preview|Flatten Tracks on Web and Desktop preview]]
 - Later: 2024-08-14 · Runway · [[Changes/Runway/2024-08-14-generate-7x-faster-for-half-the-price-of-the-original-gen-3-alpha-while-still-ma|Gen-3 Alpha Turbo]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

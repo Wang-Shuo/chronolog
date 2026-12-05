@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 295527d429ddf9e3a1dc7da055becf1037b1b822c0675fa8c4488463a79dc6d2
+machine_hash: 48814d1bd4996b18ab4fad057c2f47da5f88bd68ebde6507785f5598a3090ca0
 product: cline
 product_name: Cline
 record:
@@ -60,6 +60,8 @@ type: change
 # Auto Compact and its strategy setting sit together again in Feature settings
 
 **Cline** · 2026-10-16 · [[Themes/context-window|Context Window]] · [Official source](https://github.com/cline/cline/releases/tag/v4.1.25) · from [[Releases/Cline/cline-2026-10-16-v4-1-25-github-414630227-91f6e52e|v4.1.25]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,7 +88,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

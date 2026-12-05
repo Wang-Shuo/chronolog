@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 73f4b6987335e58ff3545bc4738bea9e1d16ba1439f6892212b5fc0e85bf67ea
+machine_hash: 2d366245a796ebc3a7eb438435b021c7afd56be4a91de2c23fff956d23eff1de
 product: devin
 product_name: Devin
 record:
@@ -43,12 +43,12 @@ record:
   title: Session Counts on Collapsed Sidebar
   type: change
 related_changes:
-- '[[Changes/Cursor/2026-06-04-shared-canvases-can-now-be-opened-full-screen-in-the-browser-making-them-easier|Shared
-  canvases can now be opened full-screen in the browser, making them easier…]]'
 - '[[Changes/Lovable/2026-06-04-transfer-a-domain-out-to-another-registrar|Transfer
   a domain out to another registrar]]'
 - '[[Changes/Raycast/2026-06-04-2-interface-experience-changes-in-raycast-macos-0-63|2
   Interface Experience changes in Raycast macos 0.63]]'
+- '[[Changes/Raycast/2026-06-04-root-search-improved-ranking-for-localized-apps-and-settings-when-using-the-non|Root
+  Search: Improved ranking for localized apps and settings when using…]]'
 source_release: '[[Releases/Devin/devin-2026-06-05-2026-06-05-95c49499|devin-2026-06-05-2026-06-05-95c49499]]'
 source_type: devin_changelog
 theme: interface-experience
@@ -60,6 +60,8 @@ type: change
 # Session Counts on Collapsed Sidebar
 
 **Devin** · 2026-06-05 · [[Themes/interface-experience|Interface Experience]] · Launch · [Official source](https://docs.devin.ai/release-notes/2026) · from [[Releases/Devin/devin-2026-06-05-2026-06-05-95c49499|Devin updates — 2026-06-05]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,14 +89,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Interface Experience
 
-- Earlier: 2026-06-04 · Raycast · [[Changes/Raycast/2026-06-04-2-interface-experience-changes-in-raycast-macos-0-63|2 Interface Experience changes in Raycast macos 0.63]]
+- Earlier: 2026-06-04 · Raycast · [[Changes/Raycast/2026-06-04-root-search-improved-ranking-for-localized-apps-and-settings-when-using-the-non|Root Search: Improved ranking for localized apps and settings when using…]]
 - Later: 2026-06-05 · GitHub Copilot CLI · [[Changes/GitHub Copilot CLI/2026-06-05-6-interface-experience-changes-in-v1-0-60|6 Interface Experience changes in v1.0.60]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

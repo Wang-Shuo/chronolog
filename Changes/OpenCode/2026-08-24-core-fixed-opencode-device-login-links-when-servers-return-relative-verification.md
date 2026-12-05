@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 3d4a31a4f08cbfb4a638d6a42bea91234c614d3667edf733bed6547246a03c4f
+machine_hash: befdd1dd948a3c7e039c0dc45c6627d48c7d28084dbd363643142493650e13df
 product: opencode
 product_name: OpenCode
 record:
@@ -43,10 +43,10 @@ record:
   title: Core Fixed OpenCode device login links when servers return relative verification…
   type: change
 related_changes:
-- '[[Changes/Codex CLI/2026-08-20-8-account-and-access-changes-in-rust-v0-149-0|8
-  Account and Access changes in rust-v0.149.0]]'
-- '[[Changes/Kimi Code/2026-08-20-support-two-oauth-login-methods-kimi-ai-and-kimi-com|Support
-  two OAuth login methods — kimi.ai and kimi.com]]'
+- '[[Changes/Wispr Flow/2026-08-21-quality-of-life-improvements-desktop|Quality-of-Life
+  Improvements (Desktop)]]'
+- '[[Changes/Wispr Flow/2026-08-21-a-smoother-windows-experience-desktop|A Smoother
+  Windows Experience (Desktop)]]'
 - '[[Changes/Wispr Flow/2026-08-21-a-sign-in-flow-that-actually-works-android|A Sign-In
   Flow That Actually Works (Android)]]'
 source_release: '[[Releases/OpenCode/opencode-2026-08-24-v1-18-22-241bae74|opencode-2026-08-24-v1-18-22-241bae74]]'
@@ -60,6 +60,8 @@ type: change
 # Core Fixed OpenCode device login links when servers return relative verification…
 
 **OpenCode** · 2026-08-24 · [[Themes/account-access|Account and Access]] · [Official source](https://opencode.ai/changelog/v1.18.22) · from [[Releases/OpenCode/opencode-2026-08-24-v1-18-22-241bae74|v1.18.22]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,7 +88,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

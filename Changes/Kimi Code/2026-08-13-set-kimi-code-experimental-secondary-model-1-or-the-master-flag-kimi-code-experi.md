@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 6260879d44876c6ad6fd905cadfc6ff7508f03fb7e323af0db0b34671ff1fc3e
+machine_hash: f856d59cc65e79423ae0c18939d147dd3d1ef62cb91b7da542bfe3fff5ef2c1f
 product: kimi-code
 product_name: Kimi Code
 record:
@@ -52,6 +52,7 @@ related_changes:
 - '[[Changes/DeepSeek API/2026-08-13-deepseek-v4-pro-update|DeepSeek-V4-Pro Update]]'
 source_release: '[[Releases/Kimi Code/kimi-code-2026-08-13-0-36-0-b841eb68|kimi-code-2026-08-13-0-36-0-b841eb68]]'
 source_type: kimi_code_changelog
+superseded: true
 theme: model-support
 title: Set KIMI_CODE_EXPERIMENTAL_SECONDARY_MODEL=1…
 type: change

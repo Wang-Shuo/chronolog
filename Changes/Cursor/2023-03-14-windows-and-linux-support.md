@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 33109ba067ec7b8510d56ea71c704087fc9a05afcaa17c9a6e317d9c999ee078
+machine_hash: 965778854bd9b5b5aab52ee8712c3dbc7cfda771a56796c0b11550069d84121a
 product: cursor
 product_name: Cursor
 record:
@@ -44,8 +44,8 @@ record:
   title: "Windows and Linux support \U0001F973"
   type: change
 related_changes:
-- '[[Changes/Notion/2022-12-15-always-open-links-in-your-desktop-app|Always open links
-  in your desktop app]]'
+- '[[Changes/Notion/2022-11-17-jump-to-your-recently-viewed-pages-on-mobile|Jump to
+  your recently viewed pages on mobile]]'
 - '[[Changes/Notion/2023-02-09-take-quick-notes-on-android|Take quick notes on Android]]'
 - '[[Changes/Notion/2023-02-09-made-updates-to-the-mobile-search-experience-that-improved-load-times|Made
   updates to the mobile search experience that improved load times]]'
@@ -60,6 +60,8 @@ type: change
 # Windows and Linux support 🥳
 
 **Cursor** · 2023-03-14 · [[Themes/mobile-desktop|Mobile and Desktop]] · [Official source](https://cursor.com/changelog/0-0-37) · from [[Releases/Cursor/cursor-2023-03-14-0-0-37-https-cursor-com-changelog-0-0-37-236c8006|v0.0.37 (2023-03-14)]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -84,7 +86,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

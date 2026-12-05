@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: a92852e35a566e7c4f949ffb11431111dd2e07ababacaaded65a688bbf442819
+machine_hash: 1be608c2b6c878c730c79ecc40c01a161038bc40933f4b94f4fd32241b769480
 product: replit
 product_name: Replit
 record:
@@ -49,10 +49,10 @@ record:
   title: Teams and Enterprise
   type: change
 related_changes:
+- '[[Changes/Claude Code/2026-05-13-added-anthropic-workspace-id-environment-variable-for-workload-identity-federati|Added
+  ANTHROPIC_WORKSPACE_ID environment variable for workload identity federation]]'
 - '[[Changes/Devin/2026-05-13-enterprise-member-invite-acknowledgement|Enterprise
   Member Invite Acknowledgement]]'
-- '[[Changes/Replit/2026-05-15-buy-enterprise-online-with-automated-sso-setup|Buy
-  Enterprise online with automated SSO setup]]'
 - '[[Changes/Replit/2026-05-15-per-user-spend-limits-for-enterprise-workspaces|Per-user
   spend limits for Enterprise workspaces]]'
 source_release: '[[Releases/Replit/replit-2026-05-15-2026-05-15-d142aa2e|replit-2026-05-15-2026-05-15-d142aa2e]]'
@@ -66,6 +66,8 @@ type: change
 # Teams and Enterprise
 
 **Replit** · 2026-05-15 · [[Themes/enterprise-admin|Enterprise and Administration]] · Launch · [Official source](https://docs.replit.com/updates/2026/05/15/changelog) · from [[Releases/Replit/replit-2026-05-15-2026-05-15-d142aa2e|Replit updates — 2026-05-15]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -77,13 +79,12 @@ type: change
 <!-- chronolog:begin region="context" -->
 ## Also in this release
 
-- [[Changes/Replit/2026-05-15-buy-enterprise-online-with-automated-sso-setup|Buy Enterprise online with automated SSO setup]] · Enterprise and Administration
+- [[Changes/Replit/2026-05-15-buy-enterprise-online-with-automated-sso-setup|Buy Enterprise online with automated SSO setup]] · Pricing Model
 - [[Changes/Replit/2026-05-15-export-canvas-frames-as-pngs|Export Canvas frames as PNGs]] · Files and Data
 - [[Changes/Replit/2026-05-15-per-user-spend-limits-for-enterprise-workspaces|Per-user spend limits for Enterprise workspaces]] · Enterprise and Administration
 - [[Changes/Replit/2026-05-15-integrations|Integrations]] · Apps and Integrations
 - [[Changes/Replit/2026-05-15-nine-new-connectors-ready-to-use-out-of-the-box|Nine new connectors ready to use out of the box]] · Apps and Integrations
 - [[Changes/Replit/2026-05-15-four-new-mcp-servers-in-the-directory|Four new MCP servers in the directory]] · Apps and Integrations
-- [[Changes/Replit/2026-05-15-agent|Agent]] · Agent Mode
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
@@ -96,7 +97,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
+- Earliest classified record in the tracked set (unreviewed): 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

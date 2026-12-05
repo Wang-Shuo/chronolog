@@ -1,0 +1,807 @@
+{
+  "complete": true,
+  "sample_size": 88,
+  "clear_disagreements": 12,
+  "needs_independent_adjudication": 9,
+  "expand_full_training_audit": true,
+  "protocol_sha256": "6ffced4eca1566bd36297bf8e04c6c3e2568f1d8cf1e95e43b8e859fc4b0e18d",
+  "source_view_sha256": "3bde24c9073a5ab9a6bf6877ec45d83159c3113ca292f4402b0b12cc75b98845",
+  "source_only_labels_sha256": "9414814605ce4c0561a17f16dc07e93b9047a30f972cc7d56d2e75a51de9242d",
+  "cases": [
+    {
+      "index": 0,
+      "proposed_theme": "collaboration",
+      "status": "clear",
+      "reason": "The announced behavior is recipients sharing and using a moodboard with limited edit permissions.",
+      "card_id": "krea-2026-05-13-a90991",
+      "old_theme": "collaboration",
+      "disagrees": false
+    },
+    {
+      "index": 1,
+      "proposed_theme": "uncategorized",
+      "status": "clear",
+      "reason": "The excerpt bundles prompt-context removal and git checkpoint controls with no single dominant capability.",
+      "card_id": "cline-2025-01-30-46ead2",
+      "old_theme": "uncategorized",
+      "disagrees": false
+    },
+    {
+      "index": 2,
+      "proposed_theme": "video-generation",
+      "status": "clear",
+      "reason": "Video backgrounds are a newly available video-production asset.",
+      "card_id": "synthesia-2020-11-18-aad5bc",
+      "old_theme": "video-generation",
+      "disagrees": false
+    },
+    {
+      "index": 3,
+      "proposed_theme": "music-generation",
+      "status": "clear",
+      "reason": "Both features create new music by combining songs or starting from an audio sample.",
+      "card_id": "suno-2026-01-20-5067b7",
+      "old_theme": "music-generation",
+      "disagrees": false
+    },
+    {
+      "index": 4,
+      "proposed_theme": "mobile-desktop",
+      "status": "clear",
+      "reason": "The primary event is launch of a native Apple Watch client.",
+      "card_id": "granola-2026-07-28-20d24f",
+      "old_theme": "mobile-desktop",
+      "disagrees": false
+    },
+    {
+      "index": 5,
+      "proposed_theme": "pricing-model",
+      "status": "clear",
+      "reason": "The entire quoted change specifies the per-generation credit charge; the named model is context.",
+      "card_id": "recraft-2025-08-04-39d9f2",
+      "old_theme": "pricing-model",
+      "disagrees": false
+    },
+    {
+      "index": 6,
+      "proposed_theme": "memory",
+      "status": "clear",
+      "reason": "Generated persistent memories, their content and automatic creation behavior all change.",
+      "card_id": "windsurf-2025-04-02-2e0d61",
+      "old_theme": "memory",
+      "disagrees": false
+    },
+    {
+      "index": 7,
+      "proposed_theme": "uncategorized",
+      "status": "needs-independent-adjudication",
+      "reason": "The annual-celebration sentence suggests a meeting-note recap but does not specify a concrete delivered behavior; insufficient evidence versus a meeting-notes feature needs adjudication.",
+      "card_id": "granola-2025-12-04-10b7df",
+      "old_theme": "meeting-notes",
+      "disagrees": true
+    },
+    {
+      "index": 8,
+      "proposed_theme": "reliability-performance",
+      "status": "clear",
+      "reason": "Retry recovery now terminates instead of waiting indefinitely; spend-limit errors are the trigger, not a billing change.",
+      "card_id": "claude-code-2026-08-21-5648ae",
+      "old_theme": "reliability-performance",
+      "disagrees": false
+    },
+    {
+      "index": 9,
+      "proposed_theme": "model-support",
+      "status": "clear",
+      "reason": "Enterprise users gain access to a named reasoning model; ADC is the access mechanism.",
+      "card_id": "google-antigravity-2026-09-03-2ef9eb",
+      "old_theme": "model-support",
+      "disagrees": false
+    },
+    {
+      "index": 10,
+      "proposed_theme": "artifact-creation",
+      "status": "clear",
+      "reason": "The builder generates authentication interfaces in the created app; this is not the tracked products own login flow.",
+      "card_id": "lovable-2025-01-28-4233ca",
+      "old_theme": "account-access",
+      "disagrees": true
+    },
+    {
+      "index": 11,
+      "proposed_theme": "skip",
+      "status": "clear",
+      "reason": "The entire record is a section heading without an announced SDK change.",
+      "card_id": "elevenlabs-2026-08-03-bafb0f",
+      "old_theme": "skip",
+      "disagrees": false
+    },
+    {
+      "index": 12,
+      "proposed_theme": "memory",
+      "status": "clear",
+      "reason": "Users can disable background memory consolidation while retaining personal memory; persistent memory behavior is the changed capability.",
+      "card_id": "devin-2026-10-19-310bf2",
+      "old_theme": "memory",
+      "disagrees": false
+    },
+    {
+      "index": 13,
+      "proposed_theme": "model-support",
+      "status": "clear",
+      "reason": "The named-model release describes its workflow and tool-use capabilities as benefits of that model, matching the named-model boundary.",
+      "card_id": "zai-api-2026-08-26-314e26",
+      "old_theme": "agent-mode",
+      "disagrees": true
+    },
+    {
+      "index": 14,
+      "proposed_theme": "safety-privacy",
+      "status": "clear",
+      "reason": "The explicit behavioral change exempts admin API key requests from the anti-CSRF check, changing a request-protection boundary.",
+      "card_id": "dify-2025-12-11-a0ccd3",
+      "old_theme": "safety-privacy",
+      "disagrees": false
+    },
+    {
+      "index": 15,
+      "proposed_theme": "automation-scheduling",
+      "status": "clear",
+      "reason": "The new scheduled-task feature automates work on daily and weekly recurring triggers.",
+      "card_id": "manus-2025-06-13-cd0a0d",
+      "old_theme": "automation-scheduling",
+      "disagrees": false
+    },
+    {
+      "index": 16,
+      "proposed_theme": "projects-workspaces",
+      "status": "clear",
+      "reason": "Reusable project/notepad context gains tagged files and reuse across chat and Composer.",
+      "card_id": "cursor-2024-09-17-3c075c",
+      "old_theme": "projects-workspaces",
+      "disagrees": false
+    },
+    {
+      "index": 17,
+      "proposed_theme": "developer-workflow",
+      "status": "clear",
+      "reason": "The change emits developer telemetry; it does not announce a price, charge or user billing display.",
+      "card_id": "codex-cli-2026-09-03-81d694",
+      "old_theme": "developer-workflow",
+      "disagrees": false
+    },
+    {
+      "index": 18,
+      "proposed_theme": "model-support",
+      "status": "clear",
+      "reason": "This is explicitly launch of the named Claude Fable 5 model; safety is a model attribute.",
+      "card_id": "claude-2026-06-09-9675b6",
+      "old_theme": "model-support",
+      "disagrees": false
+    },
+    {
+      "index": 19,
+      "proposed_theme": "accessibility-localization",
+      "status": "clear",
+      "reason": "The stated accessibility change includes contrast in the review dialog, rather than introducing artifact generation.",
+      "card_id": "google-antigravity-2026-06-25-cf0b95",
+      "old_theme": "accessibility-localization",
+      "disagrees": false
+    },
+    {
+      "index": 20,
+      "proposed_theme": "context-window",
+      "status": "clear",
+      "reason": "Selecting response passages with comments provides targeted referenced context for subsequent model replies.",
+      "card_id": "qoder-2026-09-18-608bc0",
+      "old_theme": "context-window",
+      "disagrees": false
+    },
+    {
+      "index": 21,
+      "proposed_theme": "enterprise-admin",
+      "status": "clear",
+      "reason": "Both excerpts change organization-controlled privacy defaults or administrative membership/domain audit logging.",
+      "card_id": "wispr-flow-2026-10-02-05ac94",
+      "old_theme": "enterprise-admin",
+      "disagrees": false
+    },
+    {
+      "index": 22,
+      "proposed_theme": "file-data",
+      "status": "needs-independent-adjudication",
+      "reason": "The removed tool saves extracted still-image files, not video understanding; the boundary between file export, media transformation and tool integration is not decisive in the current rubric.",
+      "card_id": "openclaw-2026-09-11-33d323",
+      "old_theme": "multimodal",
+      "disagrees": true
+    },
+    {
+      "index": 23,
+      "proposed_theme": "interface-experience",
+      "status": "clear",
+      "reason": "The fix opens System Settings from a permission request; it changes the permission interface, not the permission or security rule.",
+      "card_id": "raycast-2026-05-20-031f4b",
+      "old_theme": "safety-privacy",
+      "disagrees": true
+    },
+    {
+      "index": 24,
+      "proposed_theme": "collaboration",
+      "status": "clear",
+      "reason": "Users can share conversation links with other users.",
+      "card_id": "open-webui-2024-04-04-deb729",
+      "old_theme": "collaboration",
+      "disagrees": false
+    },
+    {
+      "index": 25,
+      "proposed_theme": "enterprise-admin",
+      "status": "clear",
+      "reason": "A workspace membership policy now expires invitations across email, domain joining and SSO entry paths.",
+      "card_id": "lovable-2026-07-09-8c39f2",
+      "old_theme": "account-access",
+      "disagrees": true
+    },
+    {
+      "index": 26,
+      "proposed_theme": "model-support",
+      "status": "clear",
+      "reason": "The named Seed Audio 1.0 release is characterized by its generation capabilities; audio and music are benefits of the named-model launch.",
+      "card_id": "runway-2026-06-29-cb03db",
+      "old_theme": "music-generation",
+      "disagrees": true
+    },
+    {
+      "index": 27,
+      "proposed_theme": "editor-experience",
+      "status": "needs-independent-adjudication",
+      "reason": "The excerpt says only that a mobile editor no longer glitches; the exact editing behavior versus generic interface/runtime failure is underspecified.",
+      "card_id": "midjourney-2025-11-20-f6bf85",
+      "old_theme": "editor-experience",
+      "disagrees": false
+    },
+    {
+      "index": 28,
+      "proposed_theme": "artifact-creation",
+      "status": "clear",
+      "reason": "Agent outputs gain interactive charts, diagrams and runnable interface prototypes as in-conversation artifacts.",
+      "card_id": "qoder-2026-10-14-7ebb56",
+      "old_theme": "artifact-creation",
+      "disagrees": false
+    },
+    {
+      "index": 29,
+      "proposed_theme": "agent-mode",
+      "status": "needs-independent-adjudication",
+      "reason": "Editable agent plans suggest planning oversight, but the sole explicit change is their representation as ordinary files; the primary boundary with file handling needs adjudication.",
+      "card_id": "cursor-2025-12-10-f9f3e9",
+      "old_theme": "agent-mode",
+      "disagrees": false
+    },
+    {
+      "index": 30,
+      "proposed_theme": "uncategorized",
+      "status": "clear",
+      "reason": "The miscellaneous bundle mixes general interface controls, MCP transport support and a dependency update without one primary event.",
+      "card_id": "windsurf-2025-04-02-d47ae3",
+      "old_theme": "apps-integrations",
+      "disagrees": true
+    },
+    {
+      "index": 31,
+      "proposed_theme": "presentation-creation",
+      "status": "clear",
+      "reason": "The feature creates entire slide decks from prompts; editing and exporting support that primary capability.",
+      "card_id": "manus-2025-05-29-419010",
+      "old_theme": "presentation-creation",
+      "disagrees": false
+    },
+    {
+      "index": 32,
+      "proposed_theme": "meeting-notes",
+      "status": "clear",
+      "reason": "Structured person mentions organize a meetings notes and contact references; the excerpt explicitly excludes sharing, notifications and attendee changes.",
+      "card_id": "wispr-flow-2026-10-09-0c8938",
+      "old_theme": "meeting-notes",
+      "disagrees": false
+    },
+    {
+      "index": 33,
+      "proposed_theme": "context-window",
+      "status": "clear",
+      "reason": "The change restricts which long tool outputs are summarized, affecting retained input context.",
+      "card_id": "gemini-cli-2025-09-17-dcbe00",
+      "old_theme": "context-window",
+      "disagrees": false
+    },
+    {
+      "index": 34,
+      "proposed_theme": "editor-experience",
+      "status": "clear",
+      "reason": "The changes concern volume controls, scene navigation and applying properties to authored scenes.",
+      "card_id": "descript-2025-01-07-2c99ee",
+      "old_theme": "editor-experience",
+      "disagrees": false
+    },
+    {
+      "index": 35,
+      "proposed_theme": "music-generation",
+      "status": "clear",
+      "reason": "Extending musical tracks becomes available on iOS; the platform is rollout context, not a native-client launch.",
+      "card_id": "suno-2025-02-06-50d12b",
+      "old_theme": "music-generation",
+      "disagrees": false
+    },
+    {
+      "index": 36,
+      "proposed_theme": "interface-experience",
+      "status": "clear",
+      "reason": "The browser-tab badge displays build and approval status without changing either capability.",
+      "card_id": "lovable-2026-07-10-8e7f2a",
+      "old_theme": "interface-experience",
+      "disagrees": false
+    },
+    {
+      "index": 37,
+      "proposed_theme": "editor-experience",
+      "status": "clear",
+      "reason": "Volume controls manipulate authored media assets in Studio; they do not introduce a new audio-generation or video-generation capability.",
+      "card_id": "synthesia-2023-04-19-5cb493",
+      "old_theme": "voice",
+      "disagrees": true
+    },
+    {
+      "index": 38,
+      "proposed_theme": "account-access",
+      "status": "clear",
+      "reason": "Users can access the product without creating an account.",
+      "card_id": "chatgpt-2024-04-01-9d75a2",
+      "old_theme": "account-access",
+      "disagrees": false
+    },
+    {
+      "index": 39,
+      "proposed_theme": "collaboration",
+      "status": "needs-independent-adjudication",
+      "reason": "A shareable invitation link enables teammate joining, but immediate joining without approval also overlaps organizational member policy; the current definitions overlap here.",
+      "card_id": "wispr-flow-2026-04-24-ddc9b4",
+      "old_theme": "enterprise-admin",
+      "disagrees": true
+    },
+    {
+      "index": 40,
+      "proposed_theme": "uncategorized",
+      "status": "clear",
+      "reason": "The release summary combines terminal/git tools, audio input, image annotations, MCP previews and performance without a single primary event.",
+      "card_id": "google-antigravity-2026-08-24-47d684",
+      "old_theme": "developer-workflow",
+      "disagrees": true
+    },
+    {
+      "index": 41,
+      "proposed_theme": "file-data",
+      "status": "clear",
+      "reason": "Markdown conversation export now includes function calls and results; no person-to-person access or permission behavior is stated.",
+      "card_id": "gemini-cli-2025-10-01-e0897a",
+      "old_theme": "file-data",
+      "disagrees": false
+    },
+    {
+      "index": 42,
+      "proposed_theme": "file-data",
+      "status": "clear",
+      "reason": "Scratchpad note synchronization and catch-up upload are restored independently of dictation storage settings.",
+      "card_id": "wispr-flow-2026-09-28-808450",
+      "old_theme": "file-data",
+      "disagrees": false
+    },
+    {
+      "index": 43,
+      "proposed_theme": "accessibility-localization",
+      "status": "clear",
+      "reason": "The product adds supported app languages; mobile distribution is context.",
+      "card_id": "gemini-2024-04-30-0233b6",
+      "old_theme": "accessibility-localization",
+      "disagrees": false
+    },
+    {
+      "index": 44,
+      "proposed_theme": "pricing-model",
+      "status": "clear",
+      "reason": "The product adds local payment methods and recurring-subscription billing through Razorpay.",
+      "card_id": "replit-2026-04-10-d03213",
+      "old_theme": "pricing-model",
+      "disagrees": false
+    },
+    {
+      "index": 45,
+      "proposed_theme": "interface-experience",
+      "status": "clear",
+      "reason": "Role editing opens a dedicated modal instead of cycling roles; permission policy itself is unchanged.",
+      "card_id": "open-webui-2025-06-10-feb4aa",
+      "old_theme": "interface-experience",
+      "disagrees": false
+    },
+    {
+      "index": 46,
+      "proposed_theme": "video-generation",
+      "status": "clear",
+      "reason": "Generated B-roll gains selectable output resolutions; speed and credit management are benefits.",
+      "card_id": "synthesia-2026-09-25-7bb8a7",
+      "old_theme": "video-generation",
+      "disagrees": false
+    },
+    {
+      "index": 47,
+      "proposed_theme": "safety-privacy",
+      "status": "clear",
+      "reason": "The changed feature is the tool-execution sandbox and its isolation/runtime requirements; Windows is compatibility context.",
+      "card_id": "openclaw-2026-10-08-29bd30",
+      "old_theme": "safety-privacy",
+      "disagrees": false
+    },
+    {
+      "index": 48,
+      "proposed_theme": "uncategorized",
+      "status": "clear",
+      "reason": "The summary combines conversation loading, hooks/subagents, administrator policy enforcement and several interface fixes without one primary event.",
+      "card_id": "google-antigravity-2026-08-07-a5c81a",
+      "old_theme": "reliability-performance",
+      "disagrees": true
+    },
+    {
+      "index": 49,
+      "proposed_theme": "voice",
+      "status": "clear",
+      "reason": "The new AI Speakers feature changes voice training and speech generation quality; no specific named AI model launch is identified.",
+      "card_id": "descript-2023-10-17-11835a",
+      "old_theme": "voice",
+      "disagrees": false
+    },
+    {
+      "index": 50,
+      "proposed_theme": "interface-experience",
+      "status": "clear",
+      "reason": "Already-shared notes gain a dedicated navigation view; the excerpt does not change sharing capability or permissions.",
+      "card_id": "granola-2025-09-17-b15762",
+      "old_theme": "collaboration",
+      "disagrees": true
+    },
+    {
+      "index": 51,
+      "proposed_theme": "interface-experience",
+      "status": "needs-independent-adjudication",
+      "reason": "UI and repository-selection preferences now sync between clients; whether general application preferences count as Memory and Personalization is not explicit enough in the current boundary.",
+      "card_id": "devin-2026-10-09-f0c527",
+      "old_theme": "memory",
+      "disagrees": true
+    },
+    {
+      "index": 52,
+      "proposed_theme": "projects-workspaces",
+      "status": "clear",
+      "reason": "Persistent conversation sessions gain date-organized storage to make sessions easier to find; filesystem performance is a supporting benefit.",
+      "card_id": "codex-cli-2025-07-19-1db886",
+      "old_theme": "projects-workspaces",
+      "disagrees": false
+    },
+    {
+      "index": 53,
+      "proposed_theme": "artifact-creation",
+      "status": "clear",
+      "reason": "Canvas gains interactive web pages and working apps with persistence and shared data; these are generated runnable artifacts.",
+      "card_id": "gemini-2025-05-20-e3c38a",
+      "old_theme": "artifact-creation",
+      "disagrees": false
+    },
+    {
+      "index": 54,
+      "proposed_theme": "automation-scheduling",
+      "status": "clear",
+      "reason": "Reusable node workflows orchestrate existing image steps and run them together; the new capability is multi-step workflow orchestration.",
+      "card_id": "recraft-2026-03-19-c13922",
+      "old_theme": "automation-scheduling",
+      "disagrees": false
+    },
+    {
+      "index": 55,
+      "proposed_theme": "model-support",
+      "status": "clear",
+      "reason": "The tracked product gains generation/editing with the named GPT-4o model; paid access is a rollout condition.",
+      "card_id": "recraft-2025-04-30-7b522f",
+      "old_theme": "model-support",
+      "disagrees": false
+    },
+    {
+      "index": 56,
+      "proposed_theme": "search-browsing",
+      "status": "clear",
+      "reason": "The feature exposes a web search engine and real-time retrieval; API delivery is secondary to the search capability.",
+      "card_id": "deepseek-api-2026-10-17-d1f36a",
+      "old_theme": "search-browsing",
+      "disagrees": false
+    },
+    {
+      "index": 57,
+      "proposed_theme": "editor-experience",
+      "status": "clear",
+      "reason": "The inline-edit workflow gains questions about edits and reuse of chat context while editing.",
+      "card_id": "cursor-2023-09-10-c91c4b",
+      "old_theme": "editor-experience",
+      "disagrees": false
+    },
+    {
+      "index": 58,
+      "proposed_theme": "presentation-creation",
+      "status": "clear",
+      "reason": "Speaker notes add authored content to presentation cards, supported by a presenter view for delivery.",
+      "card_id": "gamma-2024-03-14-cb1261",
+      "old_theme": "presentation-creation",
+      "disagrees": false
+    },
+    {
+      "index": 59,
+      "proposed_theme": "file-data",
+      "status": "clear",
+      "reason": "Document loaders can handle Unicode filenames correctly through URL encoding; this fixes document import rather than translating the interface.",
+      "card_id": "open-webui-2025-09-09-3849b9",
+      "old_theme": "file-data",
+      "disagrees": false
+    },
+    {
+      "index": 60,
+      "proposed_theme": "image-generation",
+      "status": "clear",
+      "reason": "The announced feature is image generation integrated with the existing agent task workflow.",
+      "card_id": "manus-2025-05-16-b7c9f9",
+      "old_theme": "image-generation",
+      "disagrees": false
+    },
+    {
+      "index": 61,
+      "proposed_theme": "search-browsing",
+      "status": "clear",
+      "reason": "A provider gains explicit web-search tooling.",
+      "card_id": "cline-2026-01-09-96cc82",
+      "old_theme": "search-browsing",
+      "disagrees": false
+    },
+    {
+      "index": 62,
+      "proposed_theme": "file-data",
+      "status": "clear",
+      "reason": "Export fidelity to PowerPoint and Slides improves; the change is file conversion/output rather than new slide creation.",
+      "card_id": "gamma-2026-10-26-ee0e9b",
+      "old_theme": "presentation-creation",
+      "disagrees": true
+    },
+    {
+      "index": 63,
+      "proposed_theme": "agent-mode",
+      "status": "clear",
+      "reason": "Subagents gain recursive delegation up to five levels.",
+      "card_id": "claude-code-2026-06-10-78521c",
+      "old_theme": "agent-mode",
+      "disagrees": false
+    },
+    {
+      "index": 64,
+      "proposed_theme": "mobile-desktop",
+      "status": "needs-independent-adjudication",
+      "reason": "The source announces availability of a new native-app version but no functional or platform expansion; counting a generic version notice versus a non-event needs adjudication.",
+      "card_id": "ollama-2025-06-27-f8b8cd",
+      "old_theme": "mobile-desktop",
+      "disagrees": false
+    },
+    {
+      "index": 65,
+      "proposed_theme": "accessibility-localization",
+      "status": "clear",
+      "reason": "Right-to-left language rendering is improved.",
+      "card_id": "windsurf-2026-02-12-f57795",
+      "old_theme": "accessibility-localization",
+      "disagrees": false
+    },
+    {
+      "index": 66,
+      "proposed_theme": "voice",
+      "status": "clear",
+      "reason": "The dictation audio input automatically selects and switches microphones without interrupting recording.",
+      "card_id": "wispr-flow-2026-06-24-b18eb7",
+      "old_theme": "voice",
+      "disagrees": false
+    },
+    {
+      "index": 67,
+      "proposed_theme": "image-generation",
+      "status": "clear",
+      "reason": "The feature generates a coordinated set of visual design assets; its Agent name does not itself establish new autonomous planning or tool execution.",
+      "card_id": "recraft-2026-07-29-7c2bbe",
+      "old_theme": "image-generation",
+      "disagrees": false
+    },
+    {
+      "index": 68,
+      "proposed_theme": "search-browsing",
+      "status": "clear",
+      "reason": "Search gains conversational follow-up and synthesis grounded in retrieved organizational information.",
+      "card_id": "microsoft-365-copilot-2026-10-06-16c162",
+      "old_theme": "search-browsing",
+      "disagrees": false
+    },
+    {
+      "index": 69,
+      "proposed_theme": "uncategorized",
+      "status": "clear",
+      "reason": "The bundle spans metadata/filter APIs, procedure tooling, model choices, connectors, alerting and temperature controls without one primary event.",
+      "card_id": "elevenlabs-2026-05-18-ddcb34",
+      "old_theme": "uncategorized",
+      "disagrees": false
+    },
+    {
+      "index": 70,
+      "proposed_theme": "skip",
+      "status": "clear",
+      "reason": "The quoted sentence is a general motivation about manual presentation work, not an announced product change; the release title cannot turn it into evidence of a specific API capability.",
+      "card_id": "gamma-2025-08-08-341c79",
+      "old_theme": "skip",
+      "disagrees": false
+    },
+    {
+      "index": 71,
+      "proposed_theme": "automation-scheduling",
+      "status": "clear",
+      "reason": "Users can edit the schedules of recurring prompts.",
+      "card_id": "microsoft-365-copilot-2026-04-07-f4b7ff",
+      "old_theme": "automation-scheduling",
+      "disagrees": false
+    },
+    {
+      "index": 72,
+      "proposed_theme": "file-data",
+      "status": "clear",
+      "reason": "Already-edited images are automatically saved and organized for reuse in the media library; image editing itself is unchanged.",
+      "card_id": "gamma-2025-11-03-7b92f1",
+      "old_theme": "image-generation",
+      "disagrees": true
+    },
+    {
+      "index": 73,
+      "proposed_theme": "context-window",
+      "status": "clear",
+      "reason": "Repository context selection now uses chat history and selected files to optimize the map provided to the model.",
+      "card_id": "aider-2024-06-04-cc59f0",
+      "old_theme": "context-window",
+      "disagrees": false
+    },
+    {
+      "index": 74,
+      "proposed_theme": "interface-experience",
+      "status": "clear",
+      "reason": "The only announced change is a streamlined notebook interface flow.",
+      "card_id": "microsoft-365-copilot-2026-08-25-503291",
+      "old_theme": "interface-experience",
+      "disagrees": false
+    },
+    {
+      "index": 75,
+      "proposed_theme": "uncategorized",
+      "status": "needs-independent-adjudication",
+      "reason": "The title lists sharing, bulk actions and provisioning while the quote only promises three upgrades; mixed-event classification versus a non-event introduction is underdetermined.",
+      "card_id": "synthesia-2025-06-04-de079b",
+      "old_theme": "enterprise-admin",
+      "disagrees": true
+    },
+    {
+      "index": 76,
+      "proposed_theme": "projects-workspaces",
+      "status": "clear",
+      "reason": "The change synchronizes persistent conversation history with incremental transfers, a session-continuity behavior.",
+      "card_id": "qoder-2026-09-18-f58762",
+      "old_theme": "projects-workspaces",
+      "disagrees": false
+    },
+    {
+      "index": 77,
+      "proposed_theme": "video-generation",
+      "status": "clear",
+      "reason": "The product creates scripts and videos from uploaded slide decks; the output capability is video generation.",
+      "card_id": "synthesia-2024-06-14-ea5e89",
+      "old_theme": "video-generation",
+      "disagrees": false
+    },
+    {
+      "index": 78,
+      "proposed_theme": "reliability-performance",
+      "status": "clear",
+      "reason": "The fix reduces startup event-loop stalls by changing a cache duration; connector configuration is the triggering condition.",
+      "card_id": "claude-code-2026-03-27-dcb91e",
+      "old_theme": "reliability-performance",
+      "disagrees": false
+    },
+    {
+      "index": 79,
+      "proposed_theme": "uncategorized",
+      "status": "needs-independent-adjudication",
+      "reason": "The excerpt combines an Opus model upgrade and new native spreadsheet operations; deciding whether one dominates requires an explicit mixed-feature boundary.",
+      "card_id": "claude-2026-02-05-adbd06",
+      "old_theme": "uncategorized",
+      "disagrees": false
+    },
+    {
+      "index": 80,
+      "proposed_theme": "multimodal",
+      "status": "clear",
+      "reason": "Agents newly understand embedded images in documents to ground responses; the primary capability is image input understanding.",
+      "card_id": "microsoft-365-copilot-2026-04-07-27fb22",
+      "old_theme": "multimodal",
+      "disagrees": false
+    },
+    {
+      "index": 81,
+      "proposed_theme": "mobile-desktop",
+      "status": "clear",
+      "reason": "The release launches the existing video-creation product on Android; editing and publishing describe the clients use.",
+      "card_id": "heygen-2025-11-30-27ad37",
+      "old_theme": "mobile-desktop",
+      "disagrees": false
+    },
+    {
+      "index": 82,
+      "proposed_theme": "apps-integrations",
+      "status": "clear",
+      "reason": "The product gains interoperability with Slack Enterprise Grid; enterprise size is the supported environment.",
+      "card_id": "devin-2025-10-17-3bef9e",
+      "old_theme": "apps-integrations",
+      "disagrees": false
+    },
+    {
+      "index": 83,
+      "proposed_theme": "artifact-creation",
+      "status": "clear",
+      "reason": "Files become inputs for generating interactive dashboards, portfolios and apps; file upload supports artifact creation.",
+      "card_id": "lovable-2025-10-06-38963b",
+      "old_theme": "artifact-creation",
+      "disagrees": false
+    },
+    {
+      "index": 84,
+      "proposed_theme": "developer-workflow",
+      "status": "clear",
+      "reason": "A user command runs git inside the development chat environment.",
+      "card_id": "aider-2023-07-24-7dc825",
+      "old_theme": "developer-workflow",
+      "disagrees": false
+    },
+    {
+      "index": 85,
+      "proposed_theme": "apps-integrations",
+      "status": "clear",
+      "reason": "Existing ServiceNow and Azure DevOps connectors expand supported source content to comments and attachments.",
+      "card_id": "microsoft-365-copilot-2026-01-27-7f65a4",
+      "old_theme": "apps-integrations",
+      "disagrees": false
+    },
+    {
+      "index": 86,
+      "proposed_theme": "pricing-model",
+      "status": "clear",
+      "reason": "The feature improves visibility of billing credit balances and out-of-credits state, explicitly within the pricing rubric.",
+      "card_id": "gamma-2026-10-26-bd95c9",
+      "old_theme": "pricing-model",
+      "disagrees": false
+    },
+    {
+      "index": 87,
+      "proposed_theme": "skip",
+      "status": "clear",
+      "reason": "The entire record is a bare section heading with no announced change.",
+      "card_id": "replit-2026-04-10-6b4c8f",
+      "old_theme": "skip",
+      "disagrees": false
+    }
+  ],
+  "original_training_or_validation_labels_changed": false,
+  "new_holdout_selected": false,
+  "scope": "Agent-assisted training-label disagreement diagnostic, not accepted corrected labels, model accuracy, or independent evaluation."
+}

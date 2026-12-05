@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 281405ecf6ae55c755988ea6913bf7531e0f332459a8fe87bffa413f33b825e6
+machine_hash: 05f3282557da00bdd6182e8590e4e2163828e7fd827685c65cac1c1599761312
 product: lovable
 product_name: Lovable
 record:
@@ -59,6 +59,8 @@ type: change
 # 2 Interface Experience changes in Lovable updates — 2024-12-03
 
 **Lovable** · 2024-12-03 · [[Themes/interface-experience|Interface Experience]] · Digest · [Official source](https://docs.lovable.dev/changelog) · from [[Releases/Lovable/lovable-2024-12-03-2024-12-03-ac3aafd9|Lovable updates — 2024-12-03]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -90,7 +92,7 @@ Source: https://docs.lovable.dev/changelog
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

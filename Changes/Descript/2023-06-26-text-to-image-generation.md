@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 434e65b79cdecbe90d5a446c19e671fecd2c1d21a133280ba8c9ec2ab6956b9e
+machine_hash: 40cd5ba035966469354e50bcb2960520b40584732cd40a007921f8809c56b1da
 product: descript
 product_name: Descript
 record:
@@ -57,6 +57,8 @@ type: change
 # Text-to-image generation
 
 **Descript** · 2023-06-26 · [[Themes/image-generation|Image Generation]] · Launch · [Official source](https://feedback.descript.com/changelog/version-67-release) · from [[Releases/Descript/descript-2023-06-26-649a060b4540744f0210fcd8-5874dabe|Version 67 Release]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -81,7 +83,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry among the 45 tracked products.
+- Earliest classified record among the 45 tracked products (unreviewed; not a capability launch date).
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

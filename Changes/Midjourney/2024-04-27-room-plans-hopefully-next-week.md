@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: b04ccc5c74adc30afe1539e0dbe2756d0889edcafd90e4371b20be0b45b8cefb
+machine_hash: d586cd322144ee49ffc72afa66636ee191490ee2fbc9ae4745e54b07efa3866c
 product: midjourney
 product_name: Midjourney
 record:
@@ -45,12 +45,12 @@ record:
   title: Room plans (hopefully next week)
   type: change
 related_changes:
+- '[[Changes/Superwhisper/2024-03-31-add-ultra-cloud-model-to-voice-models|Add Ultra
+  Cloud model to Voice models]]'
 - '[[Changes/Runway/2024-04-16-use-lip-sync-audio-to-video-directly-from-within-the-gen-2-tool|Lip
   Sync in Gen-2]]'
 - '[[Changes/Dify/2024-04-25-2-voice-and-audio-changes-in-0-6-5|2 Voice and Audio
   changes in 0.6.5]]'
-- '[[Changes/Midjourney/2024-04-27-a-few-cool-features-in-rooms|A few cool features
-  in rooms]]'
 source_release: '[[Releases/Midjourney/midjourney-2024-04-27-https-updates-midjourney-com-rooms-are-open-to-the-1k-club-708025df|midjourney-2024-04-27-https-updates-midjourney-com-rooms-are-open-to-the-1k-club-708025df]]'
 source_type: midjourney_changelog
 theme: voice
@@ -62,6 +62,8 @@ type: change
 # Room plans (hopefully next week)
 
 **Midjourney** · 2024-04-27 · [[Themes/voice|Voice and Audio]] · Launch · [Official source](https://updates.midjourney.com/rooms-are-open-to-the-1k-club/) · from [[Releases/Midjourney/midjourney-2024-04-27-https-updates-midjourney-com-rooms-are-open-to-the-1k-club-708025df|Rooms Are Open to the 1K Club]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -73,7 +75,7 @@ type: change
 <!-- chronolog:begin region="context" -->
 ## Also in this release
 
-- [[Changes/Midjourney/2024-04-27-a-few-cool-features-in-rooms|A few cool features in rooms]] · Voice and Audio
+- [[Changes/Midjourney/2024-04-27-a-few-cool-features-in-rooms|A few cool features in rooms]] · Collaboration
 - [[Changes/Midjourney/2024-04-27-some-high-level-plans-right-now-around-rooms-as-context|Some high level plans right now around rooms as context]] · Context Window
 <!-- chronolog:end -->
 
@@ -87,7 +89,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: dc68bd58b5a41204aa8f95ae68b04b7284a72fa5adae40e2ebf0e974c7720b2f
+machine_hash: 22424d757274f6f08308faecbc5251e8206e85ff020cbe9ac12636712994bf17
 product: anythingllm
 product_name: AnythingLLM
 record:
@@ -47,7 +47,8 @@ record:
   title: 3 Apps and Integrations changes in v1.12.1
   type: change
 related_changes:
-- '[[Changes/ElevenLabs/2026-04-20-sdk-releases|SDK Releases]]'
+- '[[Changes/Codex CLI/2026-04-20-28-apps-and-integrations-changes-in-rust-v0-122-0|28
+  Apps and Integrations changes in rust-v0.122.0]]'
 - '[[Changes/Open WebUI/2026-04-21-4-apps-and-integrations-changes-in-v0-9-0|4 Apps
   and Integrations changes in v0.9.0]]'
 - '[[Changes/OpenCode/2026-04-21-2-apps-and-integrations-changes-in-v1-14-20|2 Apps
@@ -63,6 +64,8 @@ type: change
 # 3 Apps and Integrations changes in v1.12.1
 
 **AnythingLLM** · 2026-04-22 · [[Themes/apps-integrations|Apps and Integrations]] · Digest · [Official source](https://github.com/Mintplex-Labs/anything-llm/releases/tag/v1.12.1) · from [[Releases/AnythingLLM/anythingllm-2026-04-22-v1-12-1-github-312470230-b458415c|AnythingLLM v1.12.1]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -98,7 +101,7 @@ Source: https://github.com/Mintplex-Labs/anything-llm/releases/tag/v1.12.1
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

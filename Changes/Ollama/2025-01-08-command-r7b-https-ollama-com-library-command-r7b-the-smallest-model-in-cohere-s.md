@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 0a21afefd789b2ce565561ae0bf197eb3fa790694011a97d0cacff13861cb86b
+machine_hash: 74a7c2f18b8adc4c7b1c8cac54dc4f7b11a0331361e612e6f7785b9d9563061b
 product: ollama
 product_name: Ollama
 record:
@@ -73,6 +73,8 @@ type: change
 # [Command R7B](https://ollama.com/library/command-r7b): the smallest model…
 
 **Ollama** · 2025-01-08 · [[Themes/developer-workflow|Developer Workflow]] · [Official source](https://github.com/ollama/ollama/releases/tag/v0.5.5) · from [[Releases/Ollama/ollama-2025-01-08-v0-5-5-github-193800987-48cb1ade|v0.5.5]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -100,7 +102,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
+- Earliest classified record in the tracked set (unreviewed): 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

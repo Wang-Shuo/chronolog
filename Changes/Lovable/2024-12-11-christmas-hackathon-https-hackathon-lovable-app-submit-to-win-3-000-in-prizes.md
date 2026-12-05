@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: pricing
-machine_hash: 0a5701094b3ec91a0904865b0b3cc67c78bac7fa65bac11380733344befc87b1
+machine_hash: 105fa80fb0fa79e2f7dbd2ffa9e3a595964b13f1679c730fe79fef0049f6fa83
 product: lovable
 product_name: Lovable
 record:
@@ -61,6 +61,8 @@ type: change
 # [Christmas Hackathon](https://hackathon.lovable.app/submit) to win \$3,000+ in prizes
 
 **Lovable** · 2024-12-11 · [[Themes/pricing-model|Pricing Model]] · Pricing · [Official source](https://docs.lovable.dev/changelog) · from [[Releases/Lovable/lovable-2024-12-11-2024-12-11-83a5f0fa|Lovable updates — 2024-12-11]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -83,7 +85,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

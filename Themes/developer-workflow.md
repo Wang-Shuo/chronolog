@@ -3,7 +3,7 @@ created: '2018-09-11'
 date: '2026-11-06'
 description: Cross-product timeline of Developer Workflow changes in Aider, AnythingLLM,
   ChatGPT, Claude Code, Cline, Codex CLI, Cursor, Descript, Devin, Dify, ElevenLabs…
-machine_hash: 1bd73d529366fe72edca19ae1622c0f2c4bf496b42ef58927463b96f9c58c44f
+machine_hash: 393fe097cfba302ee94ec154b98d8fb84ca4a9aa5556198ebb5ebcd7791b704e
 modified: '2026-11-06'
 products_involved:
 - Aider
@@ -35,7 +35,6 @@ products_involved:
 - Raycast
 - Replit
 - Windsurf
-- Z.ai API
 - v0
 publication: active
 status: official
@@ -49,7 +48,9 @@ title: Developer Workflow
 <!-- chronolog:begin region="header" -->
 # Developer Workflow
 
-1,316 tracked changes across Aider, AnythingLLM, ChatGPT, Claude Code, Cline, Codex CLI, Cursor, Descript, Devin, Dify, ElevenLabs, Gamma, Gemini CLI, GitHub Copilot CLI, Google Antigravity, Kimi Code, Krea, LM Studio, Midjourney, Notion, Ollama, Open WebUI, OpenClaw, OpenCode, OpenHands, Qoder, Raycast, Replit, Windsurf, Z.ai API and v0 · 2018-09-11 → 2026-11-06 · OpenClaw averages 18.4 cards per release, ElevenLabs 8.1, Codex CLI 8.0, Open WebUI 7.6, Gemini CLI 7.5, Devin 7.5, AnythingLLM 7.3, Dify 7.2, Claude Code 7.0, GitHub Copilot CLI 6.3, OpenCode 6.0, Raycast 5.2, Google Antigravity 5.0, Replit 4.9, Kimi Code 4.5, Qoder 4.2, Cursor 4.0, OpenHands 3.8, Aider 3.7, Notion 3.6, LM Studio 3.3, Cline 3.0, Krea 3.0, Ollama 3.0, Descript 2.9, v0 2.9, Midjourney 2.7, Windsurf 2.6, Z.ai API 2.1, Gamma 1.8, ChatGPT 1.7
+1,317 tracked changes across Aider, AnythingLLM, ChatGPT, Claude Code, Cline, Codex CLI, Cursor, Descript, Devin, Dify, ElevenLabs, Gamma, Gemini CLI, GitHub Copilot CLI, Google Antigravity, Kimi Code, Krea, LM Studio, Midjourney, Notion, Ollama, Open WebUI, OpenClaw, OpenCode, OpenHands, Qoder, Raycast, Replit, Windsurf and v0 · 2018-09-11 → 2026-11-06 · OpenClaw averages 18.4 cards per release, Codex CLI 8.0, Open WebUI 7.6, Gemini CLI 7.5, ElevenLabs 7.5, Devin 7.5, AnythingLLM 7.2, Dify 7.1, Claude Code 7.0, GitHub Copilot CLI 6.3, OpenCode 6.0, Raycast 5.2, Google Antigravity 5.0, Replit 4.7, Kimi Code 4.5, Qoder 4.1, Cursor 4.0, OpenHands 3.8, Aider 3.7, Notion 3.6, LM Studio 3.3, Krea 3.0, Cline 3.0, Descript 2.9, Ollama 2.9, v0 2.9, Midjourney 2.7, Windsurf 2.6, Gamma 1.7, ChatGPT 1.7
+
+Theme classification: **20 reviewed** · **1,297 unreviewed candidates**. Classification review does not establish first availability or equivalent capabilities.
 <!-- chronolog:end -->
 
 ## Research summary
@@ -59,22 +60,45 @@ Explore the dated evidence below.
 
 ## Key moments
 <!-- chronolog:begin region="moments" -->
-Selected automatically from launches and standalone announcements.
+No capability evidence has been verified for this theme. Use the timeline to inspect unreviewed archive records.
 
-| Quarter | Aider | AnythingLLM | ChatGPT | Claude Code | Cline | Codex CLI | Cursor | Descript | Devin | Dify | ElevenLabs | Gamma | Gemini CLI | GitHub Copilot CLI | Google Antigravity | Kimi Code | Krea | LM Studio | Midjourney | Notion | Ollama | Open WebUI | OpenClaw | OpenCode | OpenHands | Qoder | Raycast | Replit | Windsurf | Z.ai API | v0 |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| **First in archive** | <time datetime="2023-06-07">2023-06-07</time> [[Changes/Aider/2023-06-07-added-in-chat-command-clear-to-clear-the-conversation-history\|Added in-chat command /clear to clear the conversation history]] | <time datetime="2024-07-26">2024-07-26</time> [[Changes/AnythingLLM/2024-07-26-6-developer-workflow-changes-in-v1-0-0\|6 Developer Workflow changes in v1.0.0]] | <time datetime="2026-02-19">2026-02-19</time> [[Changes/ChatGPT/2026-02-19-review-code-in-split-screen-views\|Review code in split-screen views]] | <time datetime="2025-12-19">2025-12-19</time> [[Changes/Claude Code/2025-12-19-added-terminal-setup-support-for-kitty-alacritty-zed-and-warp-terminals\|Added /terminal-setup support for Kitty, Alacritty, Zed, and Warp terminals]] | <time datetime="2024-07-28">2024-07-28</time> [[Changes/Cline/2024-07-28-provide-feedback-to-tool-use-like-terminal-commands-and-file-edits\|Provide feedback to tool use like terminal commands and file edits]] | <time datetime="2025-07-12">2025-07-12</time> [[Changes/Codex CLI/2025-07-12-experimental-codex-apply-command-to-interact-with-codex-web-https-github-com-ope\|Experimental codex apply command to interact with Codex Web]] | <time datetime="2023-03-18">2023-03-18</time> [[Changes/Cursor/2023-03-18-built-in-terminal\|Built-in terminal]] | <time datetime="2018-09-11">2018-09-11</time> [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript\|Highlighter Colors]] | <time datetime="2024-05-13">2024-05-13</time> [[Changes/Devin/2024-05-13-command-history\|Command History]] | <time datetime="2023-06-09">2023-06-09</time> [[Changes/Dify/2023-06-09-delete-segment-not-commit-by-johnjyong-in-https-github-com-langgenius-dify-pull\|delete segment not commit]] | <time datetime="2026-05-13">2026-05-13</time> [[Changes/ElevenLabs/2026-05-13-elevenagents\|ElevenAgents]] | <time datetime="2025-04-22">2025-04-22</time> [[Changes/Gamma/2025-04-22-moving-ideas-around-just-got-way-easier-you-can-now-copy-one-or-many-cards-from\|Moving ideas around just got way easier]] | <time datetime="2025-07-01">2025-07-01</time> [[Changes/Gemini CLI/2025-07-01-6-developer-workflow-changes-in-v0-1-8\|6 Developer Workflow changes in v0.1.8]] | <time datetime="2025-09-26">2025-09-26</time> [[Changes/GitHub Copilot CLI/2025-09-26-improved-powershell-parsing-of-foreach-object-and-detection-of-command-name-expr\|Improved PowerShell parsing of ForEach-Object and detection of command name…]] | <time datetime="2026-01-23">2026-01-23</time> [[Changes/Google Antigravity/2026-01-23-terminal-sandboxing\|Terminal Sandboxing]] | <time datetime="2026-05-26">2026-05-26</time> [[Changes/Kimi Code/2026-05-26-persist-model-selections-from-the-terminal-ui-to-the-default-configuration-and-h\|Persist model selections from the terminal UI to the default configuration…]] | <time datetime="2026-10-27">2026-10-27</time> [[Changes/Krea/2026-10-27-api-errors-and-concurrency-limits\|API errors and concurrency limits]] | <time datetime="2024-10-22">2024-10-22</time> [[Changes/LM Studio/2024-10-22-2-developer-workflow-changes-in-lm-studio-0-3-5\|2 Developer Workflow changes in LM Studio 0.3.5]] | <time datetime="2025-04-23">2025-04-23</time> [[Changes/Midjourney/2025-04-23-weird-tile-remix-now-supported-for-v7\|Weird, tile, remix now supported for V7]] | <time datetime="2020-06-23">2020-06-23</time> [[Changes/Notion/2020-06-23-improved-keyboard-and-slash-command-support-for-inline-math\|Improved keyboard and slash command support for inline math]] | <time datetime="2023-08-10">2023-08-10</time> [[Changes/Ollama/2023-08-10-ollama-pull-can-now-be-run-in-different-terminal-windows-for-the-same-model-conc\|ollama pull can now be run in different terminal windows for the same model concurrently]] | <time datetime="2024-06-10">2024-06-10</time> [[Changes/Open WebUI/2024-06-10-backend-task-management-tasks-like-title-generation-and-search-query-generation\|🔧 Backend Task Management]] | <time datetime="2026-06-30">2026-06-30</time> [[Changes/OpenClaw/2026-06-30-9-developer-workflow-changes-in-v2026-6-11\|9 Developer Workflow changes in v2026.6.11]] | <time datetime="2025-12-19">2025-12-19</time> [[Changes/OpenCode/2025-12-19-2-developer-workflow-changes-in-v1-0-170\|2 Developer Workflow changes in v1.0.170]] | <time datetime="2024-06-04">2024-06-04</time> [[Changes/OpenHands/2024-06-04-windows-doc-extended-with-more-wsl-hints-by-tobitege-in-https-github-com-opendev\|Windows doc extended with more WSL hints]] | <time datetime="2026-09-03">2026-09-03</time> [[Changes/Qoder/2026-09-03-clickable-terminal-links-http-https-links-in-the-terminal-now-open-directly\|Clickable terminal links: HTTP/HTTPS links in the terminal now open directly]] | <time datetime="2020-08-03">2020-08-03</time> [[Changes/Raycast/2020-08-03-new-store-your-email-address-in-the-send-feedback-command-less-typing-for-you-mo\|New: Store your email address in the Send Feedback command]] | <time datetime="2024-12-20">2024-12-20</time> [[Changes/Replit/2024-12-20-workflows\|Workflows]] | <time datetime="2025-04-02">2025-04-02</time> [[Changes/Windsurf/2025-04-02-commit-message-generation-beta\|Commit Message Generation (Beta)]] | <time datetime="2026-08-18">2026-08-18</time> [[Changes/Z.ai API/2026-08-18-stronger-coding-capabilities-glm-5-3-delivers-a-significant-improvement-in-codin\|Stronger Coding Capabilities]] | <time datetime="2025-12-11">2025-12-11</time> [[Changes/v0/2025-12-11-the-command-palette-now-searches-across-all-your-accessible-workspaces-not-just\|Search across all your scopes]] |
-| 2026 Q4 | · | · | · | · | · | · | · | · | <time datetime="2026-10-30">2026-10-30</time> [[Changes/Devin/2026-10-30-github-file-anchors-open-the-review-at-that-file\|GitHub File Anchors Open the Review at That File]]<br><time datetime="2026-10-28">2026-10-28</time> [[Changes/Devin/2026-10-28-azure-devops-and-bitbucket\|Azure DevOps and Bitbucket]] | · | · | · | · | · | <time datetime="2026-10-15">2026-10-15</time> [[Changes/Google Antigravity/2026-10-15-mark-all-as-read-is-now-available-from-the-command-palette-whenever-you-have-unr\|Mark All as Read is now available from the command palette whenever you have unread…]] | · | <time datetime="2026-10-27">2026-10-27</time> [[Changes/Krea/2026-10-27-api-errors-and-concurrency-limits\|API errors and concurrency limits]] | · | · | · | · | · | · | <time datetime="2026-11-06">2026-11-06</time> [[Changes/OpenCode/2026-11-06-scripted-runs-in-worktrees\|Scripted Runs in Worktrees]]<br><time datetime="2026-10-30">2026-10-30</time> [[Changes/OpenCode/2026-10-30-choose-a-base-branch-quickly\|Choose a Base Branch Quickly]] | · | · | · | · | · | · | · |
-| 2026 Q3 | · | · | <time datetime="2026-08-25">2026-08-25</time> [[Changes/ChatGPT/2026-08-25-plus-and-pro-users-can-ask-work-on-web-ios-and-android-to-respond-when-a-new-gma\|Create webhook-triggered tasks]] | · | · | · | <time datetime="2026-09-23">2026-09-23</time> [[Changes/Cursor/2026-09-23-rollouts\|Rollouts]]<br><time datetime="2026-08-13">2026-08-13</time> [[Changes/Cursor/2026-08-13-build-history-and-debugging\|Build history and debugging]] | · | · | · | <time datetime="2026-09-28">2026-09-28</time> [[Changes/ElevenLabs/2026-09-28-flows-ffc074\|Flows]]<br><time datetime="2026-09-07">2026-09-07</time> [[Changes/ElevenLabs/2026-09-07-elevenlabs-cli\|ElevenLabs CLI]] | · | · | · | <time datetime="2026-09-15">2026-09-15</time> [[Changes/Google Antigravity/2026-09-15-new-permissions-system-terminal-and-git-version-control-for-enterprise\|New Permissions System & Terminal and Git version control for Enterprise]] | · | · | · | · | · | · | · | <time datetime="2026-09-11">2026-09-11</time> [[Changes/OpenClaw/2026-09-11-you-can-now-answer-your-claw-s-questions-and-enter-secrets-from-the-terminal-wit\|Answer your Claw’s questions and enter secrets from the terminal, with clearer…]]<br><time datetime="2026-09-05">2026-09-05</time> [[Changes/OpenClaw/2026-09-05-you-can-now-put-the-part-of-a-task-you-are-working-on-in-the-main-view-and-keep\|Put the part of a task you are working on in the main view and keep the conversation…]] | · | · | archive begins <time datetime="2026-08-27">2026-08-27</time> | · | · | · | · | · |
-| 2026 Q2 | · | · | · | <time datetime="2026-05-27">2026-05-27</time> [[Changes/Claude Code/2026-05-27-added-reload-skills-command-to-re-scan-skill-directories-without-restarting-the\|Added /reload-skills command to re-scan skill directories without restarting the session]]<br><time datetime="2026-04-16">2026-04-16</time> [[Changes/Claude Code/2026-04-16-added-ultrareview-for-running-comprehensive-code-review-in-the-cloud-using-paral\|Added /ultrareview for running comprehensive code review in the cloud using…]] | · | · | · | <time datetime="2026-04-16">2026-04-16</time> [[Changes/Descript/2026-04-16-descript-api-in-open-beta\|Descript API in open beta]] | · | · | · | · | · | · | · | archive begins <time datetime="2026-05-26">2026-05-26</time> | archive begins <time datetime="2026-04-14">2026-04-14</time> | · | · | <time datetime="2026-04-14">2026-04-14</time> [[Changes/Notion/2026-04-14-your-notion-agent-has-new-skills-integrations-and-you-can-talk-to-it\|Your Notion Agent has new Skills, integrations … and you can talk to it!]] | · | · | archive begins <time datetime="2026-06-30">2026-06-30</time> | · | · | <span class="not-archived">not archived</span> | · | · | <time datetime="2026-06-23">2026-06-23</time> [[Changes/Windsurf/2026-06-23-cli-and-devin-local\|CLI and Devin Local]]<br><time datetime="2026-04-29">2026-04-29</time> [[Changes/Windsurf/2026-04-29-devin-for-terminal\|Devin for Terminal]] | · | · |
-| 2026 Q1 | · | · | · | · | · | · | · | · | · | · | · | · | · | <time datetime="2026-03-18">2026-03-18</time> [[Changes/GitHub Copilot CLI/2026-03-18-alternate-screen-buffer-is-now-enabled-by-default-for-a-cleaner-terminal-experie\|Alternate screen buffer is now enabled by default for a cleaner terminal experience]]<br><time datetime="2026-02-17">2026-02-17</time> [[Changes/GitHub Copilot CLI/2026-02-17-autopilot-mode-and-fleet-command-now-available-to-all-users\|Autopilot mode and /fleet command now available to all users]] | · | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | · | · | · | · | · | <span class="not-archived">not archived</span> | · | · | <span class="not-archived">not archived</span> | · | · | · | · | · |
-| 2025 Q4 | · | · | · | archive begins <time datetime="2025-12-19">2025-12-19</time> | · | · | · | · | · | · | · | · | · | · | archive begins <time datetime="2025-11-18">2025-11-18</time> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | · | · | · | · | <time datetime="2025-11-24">2025-11-24</time> [[Changes/Open WebUI/2025-11-24-websocket-and-redis-configuration-options-are-now-available-including-debug-logg\|🔧 WebSocket and Redis configuration options are now available including debug…]] | <span class="not-archived">not archived</span> | archive begins <time datetime="2025-12-19">2025-12-19</time> | · | <span class="not-archived">not archived</span> | <time datetime="2025-11-27">2025-11-27</time> [[Changes/Raycast/2025-11-27-confetti\|Confetti]] | <time datetime="2025-11-16">2025-11-16</time> [[Changes/Replit/2025-11-16-gitlab-and-bitbucket-support\|GitLab and Bitbucket support]] | · | · | archive begins <time datetime="2025-10-01">2025-10-01</time> |
-| 2025 Q3 | · | · | · | <span class="not-archived">not archived</span> | · | · | · | · | · | · | · | · | · | archive begins <time datetime="2025-09-26">2025-09-26</time> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | · | · | · | · | · | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | · | <span class="not-archived">not archived</span> | · | · | · | archive begins <time datetime="2025-09-30">2025-09-30</time> | <span class="not-archived">not archived</span> |
-| 2025 Q2 | <time datetime="2025-06-27">2025-06-27</time> [[Changes/Aider/2025-06-27-co-authored-by-attribution-is-now-enabled-by-default-for-commit-messages\|Co-authored-by attribution is now enabled by default for commit messages]] | · | · | <span class="not-archived">not archived</span> | · | archive begins <time datetime="2025-06-30">2025-06-30</time> | · | · | · | · | · | · | archive begins <time datetime="2025-06-28">2025-06-28</time> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | · | <time datetime="2025-04-23">2025-04-23</time> [[Changes/Midjourney/2025-04-23-weird-tile-remix-now-supported-for-v7\|Weird, tile, remix now supported for V7]] | · | · | · | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | · | <span class="not-archived">not archived</span> | · | <time datetime="2025-04-18">2025-04-18</time> [[Changes/Replit/2025-04-18-clearer-checkpoint-titles\|Clearer checkpoint titles]] | archive begins <time datetime="2025-04-02">2025-04-02</time> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> |
-| 2024 Q4 → 2025 Q1 | · | · | · | <span class="not-archived">not archived</span> | · | <span class="not-archived">not archived</span> | · | · | · | · | archive begins <time datetime="2024-10-13">2024-10-13</time> | · | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | archive begins <time datetime="2024-10-22">2024-10-22</time> | · | · | · | · | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | · | <span class="not-archived">not archived</span> | · | archive begins <time datetime="2024-12-13">2024-12-13</time> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> |
-| 2024 Q3 | <time datetime="2024-08-27">2024-08-27</time> [[Changes/Aider/2024-08-27-you-can-now-bulk-accept-reject-a-series-of-add-url-and-run-shell-confirmations\|Bulk accept/reject a series of add url and run shell confirmations]] | archive begins <time datetime="2024-07-26">2024-07-26</time> | · | <span class="not-archived">not archived</span> | archive begins <time datetime="2024-07-28">2024-07-28</time> | <span class="not-archived">not archived</span> | · | · | · | · | <span class="not-archived">not archived</span> | · | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | · | · | · | · | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | · | <span class="not-archived">not archived</span> | <time datetime="2024-07-03">2024-07-03</time> [[Changes/Raycast/2024-07-03-window-layouts\|Window Layouts]] | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> | <span class="not-archived">not archived</span> |
+<details class="disclosure">
+<summary>Earliest classified records (unreviewed archive index)</summary>
 
-First in archive: each product's earliest tracked change in this theme. "·" marks a quarter without a key moment, and "not archived" a quarter before the product's archive begins. Archives begin: Aider 2023-06-07 · AnythingLLM 2024-07-26 · ChatGPT 2022-12-15 · Claude Code 2025-12-19 · Cline 2024-07-28 · Codex CLI 2025-06-30 · Cursor 2023-03-14 · Descript 2018-07-07 · Devin 2024-05-13 · Dify 2023-05-15 · ElevenLabs 2024-10-13 · Gamma 2024-02-14 · Gemini CLI 2025-06-28 · GitHub Copilot CLI 2025-09-26 · Google Antigravity 2025-11-18 · Kimi Code 2026-05-26 · Krea 2026-04-14 · LM Studio 2024-10-22 · Midjourney 2024-03-07 · Notion 2020-01-09 · Ollama 2023-07-08 · Open WebUI 2024-02-23 · OpenClaw 2026-06-30 · OpenCode 2025-12-19 · OpenHands 2024-06-04 · Qoder 2026-08-27 · Raycast 2020-08-03 · Replit 2024-12-13 · Windsurf 2025-04-02 · Z.ai API 2025-09-30 · v0 2025-10-01.
+These are the earliest records assigned to this theme, including fixes and digests. Classification alone does not verify a capability or its first availability.
+
+- Aider: 2023-06-07 · [[Changes/Aider/2023-06-07-added-in-chat-command-clear-to-clear-the-conversation-history|Added in-chat command /clear to clear the conversation history]]
+- AnythingLLM: 2024-07-26 · [[Changes/AnythingLLM/2024-07-26-6-developer-workflow-changes-in-v1-0-0|6 Developer Workflow changes in v1.0.0]]
+- ChatGPT: 2026-02-19 · [[Changes/ChatGPT/2026-02-19-review-code-in-split-screen-views|Review code in split-screen views]]
+- Claude Code: 2025-12-19 · [[Changes/Claude Code/2025-12-19-added-terminal-setup-support-for-kitty-alacritty-zed-and-warp-terminals|Added /terminal-setup support for Kitty, Alacritty, Zed, and Warp terminals]]
+- Cline: 2024-07-28 · [[Changes/Cline/2024-07-28-provide-feedback-to-tool-use-like-terminal-commands-and-file-edits|Provide feedback to tool use like terminal commands and file edits]]
+- Codex CLI: 2025-07-12 · [[Changes/Codex CLI/2025-07-12-experimental-codex-apply-command-to-interact-with-codex-web-https-github-com-ope|Experimental codex apply command to interact with Codex Web]]
+- Cursor: 2023-03-18 · [[Changes/Cursor/2023-03-18-built-in-terminal|Built-in terminal]]
+- Descript: 2018-09-11 · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
+- Devin: 2024-05-13 · [[Changes/Devin/2024-05-13-command-history|Command History]]
+- Dify: 2023-06-09 · [[Changes/Dify/2023-06-09-delete-segment-not-commit-by-johnjyong-in-https-github-com-langgenius-dify-pull|delete segment not commit]]
+- ElevenLabs: 2026-05-13 · [[Changes/ElevenLabs/2026-05-13-elevenagents|ElevenAgents]]
+- Gamma: 2025-04-22 · [[Changes/Gamma/2025-04-22-moving-ideas-around-just-got-way-easier-you-can-now-copy-one-or-many-cards-from|Moving ideas around just got way easier]]
+- Gemini CLI: 2025-07-01 · [[Changes/Gemini CLI/2025-07-01-6-developer-workflow-changes-in-v0-1-8|6 Developer Workflow changes in v0.1.8]]
+- GitHub Copilot CLI: 2025-09-26 · [[Changes/GitHub Copilot CLI/2025-09-26-improved-powershell-parsing-of-foreach-object-and-detection-of-command-name-expr|Improved PowerShell parsing of ForEach-Object and detection of command name…]]
+- Google Antigravity: 2026-01-23 · [[Changes/Google Antigravity/2026-01-23-terminal-sandboxing|Terminal Sandboxing]]
+- Kimi Code: 2026-05-26 · [[Changes/Kimi Code/2026-05-26-persist-model-selections-from-the-terminal-ui-to-the-default-configuration-and-h|Persist model selections from the terminal UI to the default configuration…]]
+- Krea: 2026-10-27 · [[Changes/Krea/2026-10-27-api-errors-and-concurrency-limits|API errors and concurrency limits]]
+- LM Studio: 2024-10-22 · [[Changes/LM Studio/2024-10-22-2-developer-workflow-changes-in-lm-studio-0-3-5|2 Developer Workflow changes in LM Studio 0.3.5]]
+- Midjourney: 2025-04-23 · [[Changes/Midjourney/2025-04-23-weird-tile-remix-now-supported-for-v7|Weird, tile, remix now supported for V7]]
+- Notion: 2020-06-23 · [[Changes/Notion/2020-06-23-improved-keyboard-and-slash-command-support-for-inline-math|Improved keyboard and slash command support for inline math]]
+- Ollama: 2023-08-10 · [[Changes/Ollama/2023-08-10-ollama-pull-can-now-be-run-in-different-terminal-windows-for-the-same-model-conc|ollama pull can now be run in different terminal windows for the same model concurrently]]
+- Open WebUI: 2024-06-10 · [[Changes/Open WebUI/2024-06-10-backend-task-management-tasks-like-title-generation-and-search-query-generation|🔧 Backend Task Management]]
+- OpenClaw: 2026-06-30 · [[Changes/OpenClaw/2026-06-30-9-developer-workflow-changes-in-v2026-6-11|9 Developer Workflow changes in v2026.6.11]]
+- OpenCode: 2025-12-19 · [[Changes/OpenCode/2025-12-19-2-developer-workflow-changes-in-v1-0-170|2 Developer Workflow changes in v1.0.170]]
+- OpenHands: 2024-06-04 · [[Changes/OpenHands/2024-06-04-windows-doc-extended-with-more-wsl-hints-by-tobitege-in-https-github-com-opendev|Windows doc extended with more WSL hints]]
+- Qoder: 2026-09-03 · [[Changes/Qoder/2026-09-03-clickable-terminal-links-http-https-links-in-the-terminal-now-open-directly|Clickable terminal links: HTTP/HTTPS links in the terminal now open directly]]
+- Raycast: 2020-08-03 · [[Changes/Raycast/2020-08-03-new-store-your-email-address-in-the-send-feedback-command-less-typing-for-you-mo|New: Store your email address in the Send Feedback command]]
+- Replit: 2024-12-20 · [[Changes/Replit/2024-12-20-workflows|Workflows]]
+- Windsurf: 2025-04-02 · [[Changes/Windsurf/2025-04-02-commit-message-generation-beta|Commit Message Generation (Beta)]]
+- v0: 2025-12-11 · [[Changes/v0/2025-12-11-the-command-palette-now-searches-across-all-your-accessible-workspaces-not-just|Search across all your scopes]]
+
+</details>
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="scope" -->
@@ -88,10 +112,6 @@ Scope: tracked-products-only. Entries show same-theme chronology; they do not es
 
 ## Timeline
 <!-- chronolog:begin region="timeline" -->
-<div class="timeline">
-
-Launches, expansions, pricing and policy changes and standalone announcements come first in each year; fixes, digests and other changes are folded beneath them.
-
 <fieldset class="timeline-filter">
 <legend>Show</legend>
 <label><input type="radio" name="timeline-product" id="tl-only-all" checked> All</label>
@@ -124,12 +144,119 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 <label><input type="radio" name="timeline-product" id="tl-only-27"> Raycast</label>
 <label><input type="radio" name="timeline-product" id="tl-only-28"> Replit</label>
 <label><input type="radio" name="timeline-product" id="tl-only-29"> Windsurf</label>
-<label><input type="radio" name="timeline-product" id="tl-only-30"> Z.ai API</label>
-<label><input type="radio" name="timeline-product" id="tl-only-31"> v0</label>
+<label><input type="radio" name="timeline-product" id="tl-only-30"> v0</label>
 </fieldset>
 
+### Reviewed classifications
+
+<div class="timeline">
+
+Launches, expansions, pricing and policy changes and standalone announcements come first in each year; fixes, digests and other changes are folded beneath them.
+
 <details class="disclosure">
-<summary>2026 · 804 entries (ChatGPT 2 · Claude Code 136 · Cline 21 · Codex CLI 76 · Cursor 25 · Descript 1 · Devin 64 · Dify 14 · ElevenLabs 3 · Gemini CLI 26 · GitHub Copilot CLI 102 · Google Antigravity 17 · Kimi Code 33 · Krea 1 · LM Studio 1 · Notion 1 · Ollama 7 · Open WebUI 31 · OpenClaw 24 · OpenCode 145 · OpenHands 5 · Qoder 3 · Raycast 40 · Windsurf 8 · Z.ai API 1 · v0 17)</summary>
+<summary>2026 · 12 entries (Claude Code 3 · Codex CLI 1 · Devin 1 · Gemini CLI 2 · GitHub Copilot CLI 2 · OpenHands 1 · Qoder 2)</summary>
+
+**2026-09**
+
+- 2026-09-21 · <span class="tl-product tl-p9">**Devin**</span> · [[Changes/Devin/2026-09-21-shell-command-durations-in-the-worklog|Shell Command Durations in the Worklog]] · Launch
+
+<details class="disclosure">
+<summary>Fixes, digests and other changes · 11 (Claude Code 3 · Codex CLI 1 · Gemini CLI 2 · GitHub Copilot CLI 2 · OpenHands 1 · Qoder 2)</summary>
+
+**2026-11**
+
+- 2026-11-05 · <span class="tl-product tl-p26">**Qoder**</span> · [[Changes/Qoder/2026-11-05-ssh-and-wsl-improves-connection-management-and-workspace-creation-including-dire|SSH and WSL: Improves connection management and workspace creation, including…]] · Change
+
+**2026-09**
+
+- 2026-09-18 · <span class="tl-product tl-p4">**Claude Code**</span> · [[Changes/Claude Code/2026-09-18-changed-ultrareview-in-non-interactive-sessions-to-refuse-when-the-repository-ha|Changed /ultrareview in non-interactive sessions to refuse when the repository has…]] · Change
+- 2026-09-03 · <span class="tl-product tl-p26">**Qoder**</span> · [[Changes/Qoder/2026-09-03-clickable-terminal-links-http-https-links-in-the-terminal-now-open-directly|Clickable terminal links: HTTP/HTTPS links in the terminal now open directly]] · Change
+
+**2026-08**
+
+- 2026-08-07 · <span class="tl-product tl-p4">**Claude Code**</span> · [[Changes/Claude Code/2026-08-07-changed-the-bash-tool-description-to-always-note-that-command-output-is-displaye|Changed the Bash tool description to always note that command output is displayed…]] · Change
+- 2026-08-05 · <span class="tl-product tl-p25">**OpenHands**</span> · [[Changes/OpenHands/2026-08-05-chore-deps-bump-monaco-editor-from-0-55-1-to-0-56-0-in-the-monaco-group-across-1|chore(deps): bump monaco-editor from 0.55.1 to 0.56.0 in the monaco group across 1…]] · Change
+
+**2026-05**
+
+- 2026-05-28 · <span class="tl-product tl-p4">**Claude Code**</span> · [[Changes/Claude Code/2026-05-28-status-line-commands-now-receive-columns-and-lines-environment-variables-so-scri|Status line commands now receive COLUMNS and LINES environment variables…]] · Change
+- 2026-05-27 · <span class="tl-product tl-p13">**Gemini CLI**</span> · [[Changes/Gemini CLI/2026-05-27-refactor-decouple-auto-model-description-and-configuration-from-releasechannel-b|refactor: decouple auto model description and configuration from releaseChannel]] · Change
+
+**2026-04**
+
+- 2026-04-24 · <span class="tl-product tl-p6">**Codex CLI**</span> · [[Changes/Codex CLI/2026-04-24-windows-bazel-ci-now-uses-a-stable-path-and-shared-query-startup-path-for-better|Windows Bazel CI now uses a stable PATH and shared query startup path for better…]] · Change
+- 2026-04-23 · <span class="tl-product tl-p13">**Gemini CLI**</span> · [[Changes/Gemini CLI/2026-04-23-use-macos-latest-large-runner-where-applicable-by-scidomino-in-https-github-com|use macos-latest-large runner where applicable]] · Change
+
+**2026-03**
+
+- 2026-03-05 · <span class="tl-product tl-p14">**GitHub Copilot CLI**</span> · [[Changes/GitHub Copilot CLI/2026-03-05-session-usage-metrics-requests-tokens-code-changes-are-now-persisted-to-events-j|Session usage metrics (requests, tokens, code changes) are now persisted…]] · Change
+
+**2026-02**
+
+- 2026-02-11 · <span class="tl-product tl-p14">**GitHub Copilot CLI**</span> · [[Changes/GitHub Copilot CLI/2026-02-11-expose-session-context-in-session-list-sdk-response|Expose session context in session.list SDK response]] · Change
+
+</details>
+
+</details>
+
+<details class="disclosure">
+<summary>2025 · 6 entries (AnythingLLM 2 · Cline 1 · Gemini CLI 1 · Open WebUI 1 · OpenHands 1)</summary>
+
+**2025-12**
+
+- 2025-12-09 · <span class="tl-product tl-p2">**AnythingLLM**</span> · [[Changes/AnythingLLM/2025-12-09-disable-prisma-cli-telemetry-in-entrypoint-shell-script-by-angelplusultra-in-htt|Disable Prisma CLI Telemetry in Entrypoint Shell Script]] · Change
+- 2025-12-02 · <span class="tl-product tl-p13">**Gemini CLI**</span> · [[Changes/Gemini CLI/2025-12-02-improve-code-coverage-for-cli-src-ui-privacy-package-by-megha1188-in-https-githu|Improve code coverage for cli/src/ui/privacy package]] · Change
+
+**2025-08**
+
+- 2025-08-20 · <span class="tl-product tl-p5">**Cline**</span> · [[Changes/Cline/2025-08-20-remove-unused-code-from-the-commit-message-generator-by-sjf-in-https-github-com|Remove unused code from the commit-message-generator]] · Change
+
+**2025-05**
+
+- 2025-05-19 · <span class="tl-product tl-p22">**Open WebUI**</span> · [[Changes/Open WebUI/2025-05-19-preview-button-for-code-artifacts-instantly-jump-from-an-html-code-block-to-its|📝 Preview Button for Code Artifacts]] · Change
+
+**2025-04**
+
+- 2025-04-16 · <span class="tl-product tl-p25">**OpenHands**</span> · [[Changes/OpenHands/2025-04-16-converted-the-terminal-panel-from-a-fixed-bottom-panel-to-a-tab-by-rbren-in-http|Converted the Terminal panel from a fixed bottom panel to a tab]] · Change
+
+**2025-01**
+
+- 2025-01-29 · <span class="tl-product tl-p2">**AnythingLLM**</span> · [[Changes/AnythingLLM/2025-01-29-breakout-latex-plugin-for-delims-by-timothycarambat-in-https-github-com-mintplex|breakout latex plugin for delims]] · Change
+
+</details>
+
+<details class="disclosure" open>
+<summary>2024 · 1 entry (OpenHands 1)</summary>
+
+**2024-10**
+
+- 2024-10-31 · <span class="tl-product tl-p25">**OpenHands**</span> · [[Changes/OpenHands/2024-10-31-split-bash-commands-by-the-new-line-character-by-tofarr-in-https-github-com-all|Split bash commands by the new line character]] · Change
+
+</details>
+
+<details class="disclosure" open>
+<summary>2023 · 1 entry (Aider 1)</summary>
+
+**2023-07**
+
+- 2023-07-24 · <span class="tl-product tl-p1">**Aider**</span> · [[Changes/Aider/2023-07-24-added-git-command-to-run-git-from-inside-aider-chats|Added /git command to run git from inside aider chats]] · Change
+
+</details>
+
+</div>
+
+<details class="disclosure">
+
+<summary>Unreviewed archive candidates · 1,297</summary>
+
+These automatic theme suggestions may be incorrect. Use their official excerpts to assess relevance; they are excluded from the reviewed timeline and capability comparison.
+
+<div class="timeline">
+
+Launches, expansions, pricing and policy changes and standalone announcements come first in each year; fixes, digests and other changes are folded beneath them.
+
+<details class="disclosure">
+<summary>2026 · 796 entries (ChatGPT 2 · Claude Code 135 · Cline 21 · Codex CLI 76 · Cursor 25 · Descript 1 · Devin 65 · Dify 14 · ElevenLabs 3 · Gemini CLI 26 · GitHub Copilot CLI 102 · Google Antigravity 17 · Kimi Code 33 · Krea 1 · LM Studio 1 · Notion 1 · Ollama 7 · Open WebUI 31 · OpenClaw 24 · OpenCode 145 · OpenHands 5 · Qoder 2 · Raycast 33 · Windsurf 9 · v0 17)</summary>
 
 **2026-11**
 
@@ -175,6 +302,7 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 - 2026-09-21 · <span class="tl-product tl-p9">**Devin**</span> · [[Changes/Devin/2026-09-21-devin-review-for-bitbucket-data-center|Devin Review for Bitbucket Data Center]] · Launch
 - 2026-09-21 · <span class="tl-product tl-p9">**Devin**</span> · [[Changes/Devin/2026-09-21-azure-devops-improvements|Azure DevOps Improvements]] · Launch
 - 2026-09-18 · <span class="tl-product tl-p9">**Devin**</span> · [[Changes/Devin/2026-09-18-perforce-workspace-follows-connection-changes|Perforce: Workspace Follows Connection Changes]] · Launch
+- 2026-09-16 · <span class="tl-product tl-p9">**Devin**</span> · [[Changes/Devin/2026-09-16-teams-improvements|Teams Improvements]] · Launch
 - 2026-09-16 · <span class="tl-product tl-p9">**Devin**</span> · [[Changes/Devin/2026-09-16-blueprint-source-in-the-v3-api|Blueprint Source in the v3 API]] · Launch
 - 2026-09-15 · <span class="tl-product tl-p15">**Google Antigravity**</span> · [[Changes/Google Antigravity/2026-09-15-new-permissions-system-terminal-and-git-version-control-for-enterprise|New Permissions System & Terminal and Git version control for Enterprise]] · Launch
 - 2026-09-11 · <span class="tl-product tl-p9">**Devin**</span> · [[Changes/Devin/2026-09-11-azure-devops-citations|Azure DevOps Citations]] · Launch
@@ -192,6 +320,7 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 - 2026-08-14 · <span class="tl-product tl-p9">**Devin**</span> · [[Changes/Devin/2026-08-14-command-palette-improvements|Command Palette Improvements]] · Launch
 - 2026-08-13 · <span class="tl-product tl-p7">**Cursor**</span> · [[Changes/Cursor/2026-08-13-build-history-and-debugging|Build history and debugging]] · Launch
 - 2026-08-12 · <span class="tl-product tl-p9">**Devin**</span> · [[Changes/Devin/2026-08-12-command-palette-session-search-pagination|Command Palette Session Search Pagination]] · Launch
+- 2026-08-10 · <span class="tl-product tl-p29">**Windsurf**</span> · [[Changes/Windsurf/2026-08-10-devin-desktop|Devin Desktop]] · Launch
 
 **2026-07**
 
@@ -278,7 +407,7 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 - 2026-01-21 · <span class="tl-product tl-p4">**Claude Code**</span> · [[Changes/Claude Code/2026-01-21-added-deprecation-notification-for-npm-installations-run-claude-install-or-see-h|Added deprecation notification for npm installations - run claude install or see…]] · Policy
 
 <details class="disclosure">
-<summary>Fixes, digests and other changes · 691 (ChatGPT 1 · Claude Code 130 · Cline 21 · Codex CLI 76 · Cursor 14 · Devin 1 · Dify 14 · Gemini CLI 26 · GitHub Copilot CLI 100 · Google Antigravity 13 · Kimi Code 33 · LM Studio 1 · Ollama 7 · Open WebUI 31 · OpenClaw 22 · OpenCode 131 · OpenHands 5 · Qoder 3 · Raycast 39 · Windsurf 5 · Z.ai API 1 · v0 17)</summary>
+<summary>Fixes, digests and other changes · 681 (ChatGPT 1 · Claude Code 129 · Cline 21 · Codex CLI 76 · Cursor 14 · Devin 1 · Dify 14 · Gemini CLI 26 · GitHub Copilot CLI 100 · Google Antigravity 13 · Kimi Code 33 · LM Studio 1 · Ollama 7 · Open WebUI 31 · OpenClaw 22 · OpenCode 131 · OpenHands 5 · Qoder 2 · Raycast 32 · Windsurf 5 · v0 17)</summary>
 
 **2026-11**
 
@@ -407,7 +536,6 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 - 2026-09-15 · <span class="tl-product tl-p4">**Claude Code**</span> · [[Changes/Claude Code/2026-09-15-3-developer-workflow-changes-in-v2-1-273|3 Developer Workflow changes in v2.1.273]] · Digest
 - 2026-09-15 · <span class="tl-product tl-p15">**Google Antigravity**</span> · [[Changes/Google Antigravity/2026-09-15-the-command-palette-now-opens-over-a-dimmed-backdrop-with-enter-and-exit-animati|The command palette now opens over a dimmed backdrop with enter and exit animations…]] · Change
 - 2026-09-15 · <span class="tl-product tl-p16">**Kimi Code**</span> · [[Changes/Kimi Code/2026-09-15-add-native-clipboard-support-on-linux-x11-so-copying-from-the-tui-no-longer-depe|Add native clipboard support on Linux X11, so copying from the TUI no longer depends…]] · Change
-- 2026-09-14 · <span class="tl-product tl-p27">**Raycast**</span> · [[Changes/Raycast/2026-09-14-system-new-toggle-airplane-mode-command-to-switch-airplane-mode-on-and-off-strai|System : New Toggle Airplane Mode command to switch airplane mode on and off…]] · Change
 - 2026-09-12 · <span class="tl-product tl-p26">**Qoder**</span> · [[Changes/Qoder/2026-09-12-file-review-reduced-cpu-usage-when-multiple-code-diffs-are-expanded-alongside-an|File review: Reduced CPU usage when multiple code diffs are expanded alongside…]] · Change
 - 2026-09-11 · <span class="tl-product tl-p4">**Claude Code**</span> · [[Changes/Claude Code/2026-09-11-added-otel-metrics-include-repository-to-tag-opentelemetry-metrics-and-events-wi|Added OTEL_METRICS_INCLUDE_REPOSITORY to tag OpenTelemetry metrics and events…]] · Change
 - 2026-09-11 · <span class="tl-product tl-p23">**OpenClaw**</span> · [[Changes/OpenClaw/2026-09-11-18-developer-workflow-changes-in-v2026-9-4|18 Developer Workflow changes in v2026.9.4]] · Digest
@@ -427,16 +555,15 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 - 2026-09-03 · <span class="tl-product tl-p4">**Claude Code**</span> · [[Changes/Claude Code/2026-09-03-improved-deleting-a-background-session-whose-worktree-has-unpushed-commits-the-m|Improved deleting a background session whose worktree has unpushed commits]] · Change
 - 2026-09-03 · <span class="tl-product tl-p6">**Codex CLI**</span> · [[Changes/Codex CLI/2026-09-03-5-developer-workflow-changes-in-rust-v0-153-0|5 Developer Workflow changes in rust-v0.153.0]] · Digest
 - 2026-09-03 · <span class="tl-product tl-p23">**OpenClaw**</span> · [[Changes/OpenClaw/2026-09-03-11-developer-workflow-changes-in-v2026-9-1|11 Developer Workflow changes in v2026.9.1]] · Digest
-- 2026-09-03 · <span class="tl-product tl-p26">**Qoder**</span> · [[Changes/Qoder/2026-09-03-clickable-terminal-links-http-https-links-in-the-terminal-now-open-directly|Clickable terminal links: HTTP/HTTPS links in the terminal now open directly]] · Change
 - 2026-09-02 · <span class="tl-product tl-p4">**Claude Code**</span> · [[Changes/Claude Code/2026-09-02-improved-terminal-resize-and-first-render-performance-for-long-responses-by-reus|Improved terminal resize and first-render performance for long responses by reusing…]] · Change
 - 2026-09-02 · <span class="tl-product tl-p5">**Cline**</span> · [[Changes/Cline/2026-09-02-global-rules-are-now-also-read-from-cline-rules-which-is-where-the-rules-tab-wri|Global rules are now also read from ~/Cline/Rules, which is where the Rules tab…]] · Change
 - 2026-09-02 · <span class="tl-product tl-p15">**Google Antigravity**</span> · [[Changes/Google Antigravity/2026-09-02-terminal-split-layouts-are-now-preserved-across-window-reloads|Terminal split layouts are now preserved across window reloads]] · Change
 - 2026-09-02 · <span class="tl-product tl-p16">**Kimi Code**</span> · [[Changes/Kimi Code/2026-09-02-2-developer-workflow-changes-in-kimi-code-0-40-0|2 Developer Workflow changes in Kimi Code 0.40.0]] · Digest
 - 2026-09-01 · <span class="tl-product tl-p4">**Claude Code**</span> · [[Changes/Claude Code/2026-09-01-3-developer-workflow-changes-in-v2-1-257|3 Developer Workflow changes in v2.1.257]] · Digest
 - 2026-09-01 · <span class="tl-product tl-p6">**Codex CLI**</span> · [[Changes/Codex CLI/2026-09-01-6-developer-workflow-changes-in-rust-v0-152-0|6 Developer Workflow changes in rust-v0.152.0]] · Digest
-- 2026-09-01 · <span class="tl-product tl-p31">**v0**</span> · [[Changes/v0/2026-09-01-github-backed-projects-now-have-a-unified-branch-and-publish-flow-in-v0|GitHub-backed projects now have a unified branch-and-Publish flow in v0]] · Change
-- 2026-09-01 · <span class="tl-product tl-p31">**v0**</span> · [[Changes/v0/2026-09-01-create-open-or-merge-a-pull-request|Create, open, or merge a pull request]] · Change
-- 2026-09-01 · <span class="tl-product tl-p31">**v0**</span> · [[Changes/v0/2026-09-01-your-repository-remains-the-source-of-truth-required-checks-reviews-merge-restri|Your repository remains the source of truth]] · Change
+- 2026-09-01 · <span class="tl-product tl-p30">**v0**</span> · [[Changes/v0/2026-09-01-github-backed-projects-now-have-a-unified-branch-and-publish-flow-in-v0|GitHub-backed projects now have a unified branch-and-Publish flow in v0]] · Change
+- 2026-09-01 · <span class="tl-product tl-p30">**v0**</span> · [[Changes/v0/2026-09-01-create-open-or-merge-a-pull-request|Create, open, or merge a pull request]] · Change
+- 2026-09-01 · <span class="tl-product tl-p30">**v0**</span> · [[Changes/v0/2026-09-01-your-repository-remains-the-source-of-truth-required-checks-reviews-merge-restri|Your repository remains the source of truth]] · Change
 
 **2026-08**
 
@@ -445,7 +572,7 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 - 2026-08-31 · <span class="tl-product tl-p23">**OpenClaw**</span> · [[Changes/OpenClaw/2026-08-31-each-area-below-has-its-own-page-keeping-the-user-facing-description-and-the-com|Each area below has its own page, keeping the user-facing description…]] · Change
 - 2026-08-29 · <span class="tl-product tl-p14">**GitHub Copilot CLI**</span> · [[Changes/GitHub Copilot CLI/2026-08-29-a-message-typed-while-worktree-or-move-is-preparing-the-worktree-no-longer-break|A message typed while /worktree or /move is preparing the worktree no longer breaks…]] · Change
 - 2026-08-28 · <span class="tl-product tl-p4">**Claude Code**</span> · [[Changes/Claude Code/2026-08-28-3-developer-workflow-changes-in-v2-1-251|3 Developer Workflow changes in v2.1.251]] · Digest
-- 2026-08-28 · <span class="tl-product tl-p31">**v0**</span> · [[Changes/v0/2026-08-28-2-developer-workflow-changes-in-gpt-5-6-sol-sign-in-inside-previews|2 Developer Workflow changes in GPT-5.6 Sol, sign-in inside previews…]] · Digest
+- 2026-08-28 · <span class="tl-product tl-p30">**v0**</span> · [[Changes/v0/2026-08-28-2-developer-workflow-changes-in-gpt-5-6-sol-sign-in-inside-previews|2 Developer Workflow changes in GPT-5.6 Sol, sign-in inside previews…]] · Digest
 - 2026-08-27 · <span class="tl-product tl-p4">**Claude Code**</span> · [[Changes/Claude Code/2026-08-27-changed-anthropic-telemetry-export-failures-to-log-at-debug-level-as-anthropic-t|Changed Anthropic telemetry export failures to log at debug level…]] · Change
 - 2026-08-27 · <span class="tl-product tl-p14">**GitHub Copilot CLI**</span> · [[Changes/GitHub Copilot CLI/2026-08-27-5-developer-workflow-changes-in-v1-0-81|5 Developer Workflow changes in v1.0.81]] · Digest
 - 2026-08-26 · <span class="tl-product tl-p4">**Claude Code**</span> · [[Changes/Claude Code/2026-08-26-changed-terminal-hyperlinks-in-rendered-markdown-link-targets-that-point-at-a-ne|Changed terminal hyperlinks in rendered markdown]] · Change
@@ -464,10 +591,9 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 - 2026-08-19 · <span class="tl-product tl-p4">**Claude Code**</span> · [[Changes/Claude Code/2026-08-19-2-developer-workflow-changes-in-v2-1-236|2 Developer Workflow changes in v2.1.236]] · Digest
 - 2026-08-19 · <span class="tl-product tl-p27">**Raycast**</span> · [[Changes/Raycast/2026-08-19-quick-ai-send-message-ai-setting-is-now-respected-by-quick-ai-as-well-which-allo|Quick AI : “Send Message” AI setting is now respected by Quick AI as well…]] · Change
 - 2026-08-18 · <span class="tl-product tl-p6">**Codex CLI**</span> · [[Changes/Codex CLI/2026-08-18-5-developer-workflow-changes-in-rust-v0-148-0|5 Developer Workflow changes in rust-v0.148.0]] · Digest
-- 2026-08-18 · <span class="tl-product tl-p30">**Z.ai API**</span> · [[Changes/Z.ai API/2026-08-18-stronger-coding-capabilities-glm-5-3-delivers-a-significant-improvement-in-codin|Stronger Coding Capabilities]] · Change
 - 2026-08-17 · <span class="tl-product tl-p4">**Claude Code**</span> · [[Changes/Claude Code/2026-08-17-remote-control-effort-picks-made-on-a-phone-or-on-claude-ai-code-now-apply-to-te|Remote Control: effort picks made on a phone or on claude.ai/code now apply…]] · Change
 - 2026-08-14 · <span class="tl-product tl-p4">**Claude Code**</span> · [[Changes/Claude Code/2026-08-14-added-gitlab-merge-request-url-support-to-the-worktree-flag-and-the-claude-agent|Added GitLab merge request URL support to the --worktree flag…]] · Change
-- 2026-08-14 · <span class="tl-product tl-p31">**v0**</span> · [[Changes/v0/2026-08-14-4-developer-workflow-changes-in-a-redesigned-sidebar-a-richer|4 Developer Workflow changes in A redesigned sidebar, a richer…]] · Digest
+- 2026-08-14 · <span class="tl-product tl-p30">**v0**</span> · [[Changes/v0/2026-08-14-4-developer-workflow-changes-in-a-redesigned-sidebar-a-richer|4 Developer Workflow changes in A redesigned sidebar, a richer…]] · Digest
 - 2026-08-13 · <span class="tl-product tl-p4">**Claude Code**</span> · [[Changes/Claude Code/2026-08-13-remote-control-the-terminal-now-says-whether-a-session-was-taken-over-by-another|Remote Control: the terminal now says whether a session was taken over by another…]] · Change
 - 2026-08-12 · <span class="tl-product tl-p4">**Claude Code**</span> · [[Changes/Claude Code/2026-08-12-changed-commit-push-pr-so-git-gh-commands-with-dangerous-flags-force-amend-no-ve|Changed /commit-push-pr so git/gh commands with dangerous flags…]] · Change
 - 2026-08-11 · <span class="tl-product tl-p13">**Gemini CLI**</span> · [[Changes/Gemini CLI/2026-08-11-4-developer-workflow-changes-in-v0-55-1|4 Developer Workflow changes in v0.55.1]] · Digest
@@ -487,7 +613,7 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 **2026-07**
 
 - 2026-07-31 · <span class="tl-product tl-p15">**Google Antigravity**</span> · [[Changes/Google Antigravity/2026-07-31-2-developer-workflow-changes-in-hub-v2-5-0-enterprise-sign-in-gemini|2 Developer Workflow changes in HUB v2.5.0 — Enterprise sign-in: Gemini…]] · Digest
-- 2026-07-31 · <span class="tl-product tl-p31">**v0**</span> · [[Changes/v0/2026-07-31-duplicating-a-git-backed-chat-produces-a-working-copy-instead-of-one-that-fails|Duplicating a Git-backed chat produces a working copy instead of one that fails to render]] · Change
+- 2026-07-31 · <span class="tl-product tl-p30">**v0**</span> · [[Changes/v0/2026-07-31-duplicating-a-git-backed-chat-produces-a-working-copy-instead-of-one-that-fails|Duplicating a Git-backed chat produces a working copy instead of one that fails to render]] · Change
 - 2026-07-30 · <span class="tl-product tl-p14">**GitHub Copilot CLI**</span> · [[Changes/GitHub Copilot CLI/2026-07-30-2-developer-workflow-changes-in-v1-0-76|2 Developer Workflow changes in v1.0.76]] · Digest
 - 2026-07-30 · <span class="tl-product tl-p16">**Kimi Code**</span> · [[Changes/Kimi Code/2026-07-30-add-the-secondary-model-slash-command-to-configure-the-secondary-model-used-by-s|Add the /secondary_model slash command to configure the secondary model used…]] · Change
 - 2026-07-29 · <span class="tl-product tl-p6">**Codex CLI**</span> · [[Changes/Codex CLI/2026-07-29-12-developer-workflow-changes-in-rust-v0-146-0|12 Developer Workflow changes in rust-v0.146.0]] · Digest
@@ -499,7 +625,7 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 - 2026-07-22 · <span class="tl-product tl-p4">**Claude Code**</span> · [[Changes/Claude Code/2026-07-22-changed-code-review-to-run-as-a-background-subagent-so-review-work-no-longer-fil|Changed /code-review to run as a background subagent, so review work no longer…]] · Change
 - 2026-07-21 · <span class="tl-product tl-p4">**Claude Code**</span> · [[Changes/Claude Code/2026-07-21-improved-footer-pr-badge-links-to-be-clickable-hyperlinks-even-when-terminal-sup|Improved footer PR badge links to be clickable hyperlinks even when terminal support…]] · Change
 - 2026-07-21 · <span class="tl-product tl-p6">**Codex CLI**</span> · [[Changes/Codex CLI/2026-07-21-12-developer-workflow-changes-in-rust-v0-145-0|12 Developer Workflow changes in rust-v0.145.0]] · Digest
-- 2026-07-21 · <span class="tl-product tl-p31">**v0**</span> · [[Changes/v0/2026-07-21-2-developer-workflow-changes-in-slash-commands-the-shopify|2 Developer Workflow changes in Slash commands, the Shopify…]] · Digest
+- 2026-07-21 · <span class="tl-product tl-p30">**v0**</span> · [[Changes/v0/2026-07-21-2-developer-workflow-changes-in-slash-commands-the-shopify|2 Developer Workflow changes in Slash commands, the Shopify…]] · Digest
 - 2026-07-20 · <span class="tl-product tl-p4">**Claude Code**</span> · [[Changes/Claude Code/2026-07-20-2-developer-workflow-changes-in-v2-1-216|2 Developer Workflow changes in v2.1.216]] · Digest
 - 2026-07-20 · <span class="tl-product tl-p14">**GitHub Copilot CLI**</span> · [[Changes/GitHub Copilot CLI/2026-07-20-8-developer-workflow-changes-in-v1-0-72|8 Developer Workflow changes in v1.0.72]] · Digest
 - 2026-07-20 · <span class="tl-product tl-p16">**Kimi Code**</span> · [[Changes/Kimi Code/2026-07-20-2-developer-workflow-changes-in-kimi-code-0-28-0|2 Developer Workflow changes in Kimi Code 0.28.0]] · Digest
@@ -565,7 +691,6 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 - 2026-06-21 · <span class="tl-product tl-p24">**OpenCode**</span> · [[Changes/OpenCode/2026-06-21-terminal-only-show-the-background-subagent-shortcut-when-the-server-supports-it|Terminal Only show the background subagent shortcut when the server supports it]] · Change
 - 2026-06-19 · <span class="tl-product tl-p4">**Claude Code**</span> · [[Changes/Claude Code/2026-06-19-removed-the-startup-setup-issues-line-under-the-logo-run-doctor-to-see-configura|Removed the startup "setup issues" line under the logo]] · Change
 - 2026-06-18 · <span class="tl-product tl-p6">**Codex CLI**</span> · [[Changes/Codex CLI/2026-06-18-7-developer-workflow-changes-in-rust-v0-141-0|7 Developer Workflow changes in rust-v0.141.0]] · Digest
-- 2026-06-18 · <span class="tl-product tl-p27">**Raycast**</span> · [[Changes/Raycast/2026-06-18-ai-extensions-use-built-in-ai-extensions-like-file-explorer-selected-text-termin|AI Extensions : Use built-in AI extensions like @file-explorer , @selected-text…]] · Change
 - 2026-06-17 · <span class="tl-product tl-p16">**Kimi Code**</span> · [[Changes/Kimi Code/2026-06-17-skip-debug-tps-when-the-output-stream-is-too-short-to-measure-reliably|Skip debug TPS when the output stream is too short to measure reliably]] · Change
 - 2026-06-16 · <span class="tl-product tl-p14">**GitHub Copilot CLI**</span> · [[Changes/GitHub Copilot CLI/2026-06-16-3-developer-workflow-changes-in-v1-0-63|3 Developer Workflow changes in v1.0.63]] · Digest
 - 2026-06-16 · <span class="tl-product tl-p16">**Kimi Code**</span> · [[Changes/Kimi Code/2026-06-16-3-developer-workflow-changes-in-kimi-code-0-16-0|3 Developer Workflow changes in Kimi Code 0.16.0]] · Digest
@@ -588,7 +713,7 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 - 2026-06-09 · <span class="tl-product tl-p16">**Kimi Code**</span> · [[Changes/Kimi Code/2026-06-09-wrap-long-single-line-shell-commands-in-approval-prompts-so-the-full-command-rem|Wrap long single-line shell commands in approval prompts so the full command remains…]] · Change
 - 2026-06-08 · <span class="tl-product tl-p4">**Claude Code**</span> · [[Changes/Claude Code/2026-06-08-background-sessions-are-now-told-that-shared-checkout-edits-are-blocked-until-th|Background sessions are now told that shared-checkout edits are blocked until they…]] · Change
 - 2026-06-08 · <span class="tl-product tl-p6">**Codex CLI**</span> · [[Changes/Codex CLI/2026-06-08-7-developer-workflow-changes-in-rust-v0-138-0|7 Developer Workflow changes in rust-v0.138.0]] · Digest
-- 2026-06-08 · <span class="tl-product tl-p31">**v0**</span> · [[Changes/v0/2026-06-08-pull-requests-opened-from-a-new-branch-chat-are-no-longer-titled-initialize-proj|Pull requests opened from a new-branch chat are no longer titled…]] · Change
+- 2026-06-08 · <span class="tl-product tl-p30">**v0**</span> · [[Changes/v0/2026-06-08-pull-requests-opened-from-a-new-branch-chat-are-no-longer-titled-initialize-proj|Pull requests opened from a new-branch chat are no longer titled…]] · Change
 - 2026-06-07 · <span class="tl-product tl-p5">**Cline**</span> · [[Changes/Cline/2026-06-07-add-a-debug-section-in-settings-for-cline-testers|Add a debug section in settings for Cline testers]] · Change
 - 2026-06-05 · <span class="tl-product tl-p14">**GitHub Copilot CLI**</span> · [[Changes/GitHub Copilot CLI/2026-06-05-11-developer-workflow-changes-in-v1-0-60|11 Developer Workflow changes in v1.0.60]] · Digest
 - 2026-06-05 · <span class="tl-product tl-p16">**Kimi Code**</span> · [[Changes/Kimi Code/2026-06-05-show-unknown-command-instead-of-too-many-arguments-when-an-invalid-subcommand-is|Show "unknown command" instead of "too many arguments" when an invalid subcommand…]] · Change
@@ -598,8 +723,6 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 - 2026-06-04 · <span class="tl-product tl-p6">**Codex CLI**</span> · [[Changes/Codex CLI/2026-06-04-6-developer-workflow-changes-in-rust-v0-137-0|6 Developer Workflow changes in rust-v0.137.0]] · Digest
 - 2026-06-04 · <span class="tl-product tl-p16">**Kimi Code**</span> · [[Changes/Kimi Code/2026-06-04-3-developer-workflow-changes-in-kimi-code-0-10-0|3 Developer Workflow changes in Kimi Code 0.10.0]] · Digest
 - 2026-06-03 · <span class="tl-product tl-p4">**Claude Code**</span> · [[Changes/Claude Code/2026-06-03-tools-explicitly-listing-grep-glob-now-provides-the-dedicated-search-tools-on-na|--tools: explicitly listing Grep/Glob now provides the dedicated search tools…]] · Change
-- 2026-06-03 · <span class="tl-product tl-p27">**Raycast**</span> · [[Changes/Raycast/2026-06-03-file-search-added-open-in-file-explorer-command-when-entering-a-file-path-in-the|File Search : Added “Open In File Explorer” command when entering a file path…]] · Change
-- 2026-06-03 · <span class="tl-product tl-p27">**Raycast**</span> · [[Changes/Raycast/2026-06-03-file-search-added-open-in-finder-command-when-entering-a-file-path-in-the-root-s|File Search : Added “Open In Finder” command when entering a file path in the root search]] · Change
 - 2026-06-02 · <span class="tl-product tl-p4">**Claude Code**</span> · [[Changes/Claude Code/2026-06-02-2-developer-workflow-changes-in-v2-1-160|2 Developer Workflow changes in v2.1.160]] · Digest
 - 2026-06-02 · <span class="tl-product tl-p4">**Claude Code**</span> · [[Changes/Claude Code/2026-06-02-2-developer-workflow-changes-in-v2-1-161|2 Developer Workflow changes in v2.1.161]] · Digest
 - 2026-06-02 · <span class="tl-product tl-p14">**GitHub Copilot CLI**</span> · [[Changes/GitHub Copilot CLI/2026-06-02-experimental-new-ui-with-easy-access-to-issues-pull-requests-and-gists|/experimental new UI with easy access to issues, pull requests, and gists]] · Change
@@ -615,7 +738,6 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 - 2026-05-29 · <span class="tl-product tl-p14">**GitHub Copilot CLI**</span> · [[Changes/GitHub Copilot CLI/2026-05-29-4-developer-workflow-changes-in-v1-0-56|4 Developer Workflow changes in v1.0.56]] · Digest
 - 2026-05-29 · <span class="tl-product tl-p16">**Kimi Code**</span> · [[Changes/Kimi Code/2026-05-29-support-querying-sessions-by-sessionid-or-workdir-in-listsessions-and-show-a-hel|Support querying sessions by sessionId or workDir in listSessions, and show…]] · Change
 - 2026-05-28 · <span class="tl-product tl-p4">**Claude Code**</span> · [[Changes/Claude Code/2026-05-28-simplify-now-runs-a-cleanup-only-review-reuse-simplification-efficiency-altitude|/simplify now runs a cleanup-only review…]] · Change
-- 2026-05-28 · <span class="tl-product tl-p4">**Claude Code**</span> · [[Changes/Claude Code/2026-05-28-status-line-commands-now-receive-columns-and-lines-environment-variables-so-scri|Status line commands now receive COLUMNS and LINES environment variables…]] · Change
 - 2026-05-28 · <span class="tl-product tl-p6">**Codex CLI**</span> · [[Changes/Codex CLI/2026-05-28-codex-doctor-now-reports-richer-environment-git-terminal-app-server-and-thread-i|codex doctor now reports richer environment, Git, terminal, app-server, and thread…]] · Change
 - 2026-05-28 · <span class="tl-product tl-p14">**GitHub Copilot CLI**</span> · [[Changes/GitHub Copilot CLI/2026-05-28-3-developer-workflow-changes-in-v1-0-55|3 Developer Workflow changes in v1.0.55]] · Digest
 - 2026-05-28 · <span class="tl-product tl-p16">**Kimi Code**</span> · [[Changes/Kimi Code/2026-05-28-2-developer-workflow-changes-in-kimi-code-0-5-0|2 Developer Workflow changes in Kimi Code 0.5.0]] · Digest
@@ -648,7 +770,7 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 - 2026-05-16 · <span class="tl-product tl-p29">**Windsurf**</span> · [[Changes/Windsurf/2026-05-16-2-developer-workflow-changes-in-v2-3-9|2 Developer Workflow changes in v2.3.9]] · Digest
 - 2026-05-15 · <span class="tl-product tl-p4">**Claude Code**</span> · [[Changes/Claude Code/2026-05-15-2-developer-workflow-changes-in-v2-1-143|2 Developer Workflow changes in v2.1.143]] · Digest
 - 2026-05-15 · <span class="tl-product tl-p24">**OpenCode**</span> · [[Changes/OpenCode/2026-05-15-3-developer-workflow-changes-in-v1-14-51|3 Developer Workflow changes in v1.14.51]] · Digest
-- 2026-05-15 · <span class="tl-product tl-p31">**v0**</span> · [[Changes/v0/2026-05-15-bash-terminal-output-no-longer-flashes-empty-rows-while-commands-are-running|Bash terminal output no longer flashes empty rows while commands are running]] · Change
+- 2026-05-15 · <span class="tl-product tl-p30">**v0**</span> · [[Changes/v0/2026-05-15-bash-terminal-output-no-longer-flashes-empty-rows-while-commands-are-running|Bash terminal output no longer flashes empty rows while commands are running]] · Change
 - 2026-05-14 · <span class="tl-product tl-p14">**GitHub Copilot CLI**</span> · [[Changes/GitHub Copilot CLI/2026-05-14-terminal-cursor-positions-correctly-on-the-input-field-instead-of-on-decorative|Terminal cursor positions correctly on the input field instead of on decorative…]] · Change
 - 2026-05-14 · <span class="tl-product tl-p21">**Ollama**</span> · [[Changes/Ollama/2026-05-14-ollama-0-24-includes-support-for-the-codex-app-openai-s-desktop-experience-for-w|Ollama 0.24 includes support for the Codex App, OpenAI's desktop experience…]] · Change
 - 2026-05-14 · <span class="tl-product tl-p24">**OpenCode**</span> · [[Changes/OpenCode/2026-05-14-core-returned-proper-busy-errors-when-a-session-is-already-running-prompt-or-she|Core Returned proper busy errors when a session is already running prompt or shell work]] · Change
@@ -744,13 +866,11 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 - 2026-04-10 · <span class="tl-product tl-p14">**GitHub Copilot CLI**</span> · [[Changes/GitHub Copilot CLI/2026-04-10-terminal-state-alt-screen-cursor-raw-mode-is-restored-correctly-after-cli-crashe|Terminal state (alt screen, cursor, raw mode) is restored correctly after CLI…]] · Change
 - 2026-04-10 · <span class="tl-product tl-p14">**GitHub Copilot CLI**</span> · [[Changes/GitHub Copilot CLI/2026-04-10-2-developer-workflow-changes-in-v1-0-23|2 Developer Workflow changes in v1.0.23]] · Digest
 - 2026-04-10 · <span class="tl-product tl-p24">**OpenCode**</span> · [[Changes/OpenCode/2026-04-10-2-developer-workflow-changes-in-v1-4-3|2 Developer Workflow changes in v1.4.3]] · Digest
-- 2026-04-10 · <span class="tl-product tl-p27">**Raycast**</span> · [[Changes/Raycast/2026-04-10-what-s-new-added-a-setting-to-the-changelog-command-to-disable-what-s-new-items|What’s New : Added a setting to the Changelog command to disable “What’s new?” items…]] · Change
 - 2026-04-09 · <span class="tl-product tl-p4">**Claude Code**</span> · [[Changes/Claude Code/2026-04-09-6-developer-workflow-changes-in-v2-1-98|6 Developer Workflow changes in v2.1.98]] · Digest
 - 2026-04-09 · <span class="tl-product tl-p24">**OpenCode**</span> · [[Changes/OpenCode/2026-04-09-4-developer-workflow-changes-in-v1-4-2-1|4 Developer Workflow changes in v1.4.2 + 1]] · Digest
 - 2026-04-08 · <span class="tl-product tl-p4">**Claude Code**</span> · [[Changes/Claude Code/2026-04-08-3-developer-workflow-changes-in-v2-1-97|3 Developer Workflow changes in v2.1.97]] · Digest
 - 2026-04-08 · <span class="tl-product tl-p13">**Gemini CLI**</span> · [[Changes/Gemini CLI/2026-04-08-3-developer-workflow-changes-in-v0-37-0|3 Developer Workflow changes in v0.37.0]] · Digest
 - 2026-04-08 · <span class="tl-product tl-p24">**OpenCode**</span> · [[Changes/OpenCode/2026-04-08-terminal-added-pdf-drag-and-drop-for-attachments|Terminal Added PDF drag and drop for attachments]] · Change
-- 2026-04-07 · <span class="tl-product tl-p27">**Raycast**</span> · [[Changes/Raycast/2026-04-07-calculator-new-calculator-command|Calculator : New Calculator command]] · Change
 - 2026-04-06 · <span class="tl-product tl-p24">**OpenCode**</span> · [[Changes/OpenCode/2026-04-06-5-developer-workflow-changes-in-v1-3-17-1|5 Developer Workflow changes in v1.3.17 + 1]] · Digest
 - 2026-04-04 · <span class="tl-product tl-p4">**Claude Code**</span> · [[Changes/Claude Code/2026-04-04-removed-tag-command|Removed /tag command]] · Change
 - 2026-04-04 · <span class="tl-product tl-p24">**OpenCode**</span> · [[Changes/OpenCode/2026-04-04-5-developer-workflow-changes-in-v1-3-15-1|5 Developer Workflow changes in v1.3.15 + 1]] · Digest
@@ -770,7 +890,6 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 - 2026-03-27 · <span class="tl-product tl-p4">**Claude Code**</span> · [[Changes/Claude Code/2026-03-27-added-x-claude-code-session-id-header-to-api-requests-so-proxies-can-aggregate-r|Added X-Claude-Code-Session-Id header to API requests so proxies can aggregate…]] · Change
 - 2026-03-27 · <span class="tl-product tl-p22">**Open WebUI**</span> · [[Changes/Open WebUI/2026-03-27-5-developer-workflow-changes-in-v0-8-12|5 Developer Workflow changes in v0.8.12]] · Digest
 - 2026-03-27 · <span class="tl-product tl-p27">**Raycast**</span> · [[Changes/Raycast/2026-03-27-3-developer-workflow-changes-in-raycast-macos-0-51|3 Developer Workflow changes in Raycast macos 0.51]] · Digest
-- 2026-03-27 · <span class="tl-product tl-p27">**Raycast**</span> · [[Changes/Raycast/2026-03-27-keep-your-workspace-tidy-with-custom-window-management-commands-to-resize-and-po|Keep your workspace tidy with custom window management commands to resize…]] · Change
 - 2026-03-26 · <span class="tl-product tl-p4">**Claude Code**</span> · [[Changes/Claude Code/2026-03-26-5-developer-workflow-changes-in-v2-1-84|5 Developer Workflow changes in v2.1.84]] · Digest
 - 2026-03-26 · <span class="tl-product tl-p4">**Claude Code**</span> · [[Changes/Claude Code/2026-03-26-improved-powershell-dangerous-command-detection|Improved PowerShell dangerous command detection]] · Change
 - 2026-03-26 · <span class="tl-product tl-p6">**Codex CLI**</span> · [[Changes/Codex CLI/2026-03-26-19-developer-workflow-changes-in-rust-v0-117-0|19 Developer Workflow changes in rust-v0.117.0]] · Digest
@@ -795,7 +914,7 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 - 2026-03-16 · <span class="tl-product tl-p6">**Codex CLI**</span> · [[Changes/Codex CLI/2026-03-16-2-developer-workflow-changes-in-rust-v0-115-0|2 Developer Workflow changes in rust-v0.115.0]] · Digest
 - 2026-03-16 · <span class="tl-product tl-p14">**GitHub Copilot CLI**</span> · [[Changes/GitHub Copilot CLI/2026-03-16-4-developer-workflow-changes-in-v1-0-6|4 Developer Workflow changes in v1.0.6]] · Digest
 - 2026-03-16 · <span class="tl-product tl-p27">**Raycast**</span> · [[Changes/Raycast/2026-03-16-2-developer-workflow-changes-in-raycast-windows-0-49|2 Developer Workflow changes in Raycast windows 0.49]] · Digest
-- 2026-03-16 · <span class="tl-product tl-p31">**v0**</span> · [[Changes/v0/2026-03-16-added-v0-label-to-pull-requests-created-by-v0|Added "v0" label to pull requests created by v0]] · Change
+- 2026-03-16 · <span class="tl-product tl-p30">**v0**</span> · [[Changes/v0/2026-03-16-added-v0-label-to-pull-requests-created-by-v0|Added "v0" label to pull requests created by v0]] · Change
 - 2026-03-14 · <span class="tl-product tl-p4">**Claude Code**</span> · [[Changes/Claude Code/2026-03-14-4-developer-workflow-changes-in-v2-1-76|4 Developer Workflow changes in v2.1.76]] · Digest
 - 2026-03-13 · <span class="tl-product tl-p14">**GitHub Copilot CLI**</span> · [[Changes/GitHub Copilot CLI/2026-03-13-3-developer-workflow-changes-in-v1-0-5|3 Developer Workflow changes in v1.0.5]] · Digest
 - 2026-03-13 · <span class="tl-product tl-p24">**OpenCode**</span> · [[Changes/OpenCode/2026-03-13-4-developer-workflow-changes-in-v1-2-26|4 Developer Workflow changes in v1.2.26]] · Digest
@@ -829,7 +948,7 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 - 2026-03-03 · <span class="tl-product tl-p13">**Gemini CLI**</span> · [[Changes/Gemini CLI/2026-03-03-2-developer-workflow-changes-in-v0-32-0|2 Developer Workflow changes in v0.32.0]] · Digest
 - 2026-03-03 · <span class="tl-product tl-p14">**GitHub Copilot CLI**</span> · [[Changes/GitHub Copilot CLI/2026-03-03-4-developer-workflow-changes-in-v0-0-421|4 Developer Workflow changes in v0.0.421]] · Digest
 - 2026-03-03 · <span class="tl-product tl-p24">**OpenCode**</span> · [[Changes/OpenCode/2026-03-03-6-developer-workflow-changes-in-v1-2-16|6 Developer Workflow changes in v1.2.16]] · Digest
-- 2026-03-03 · <span class="tl-product tl-p31">**v0**</span> · [[Changes/v0/2026-03-03-added-git-support-for-version-control-in-projects|Added Git support for version control in projects]] · Change
+- 2026-03-03 · <span class="tl-product tl-p30">**v0**</span> · [[Changes/v0/2026-03-03-added-git-support-for-version-control-in-projects|Added Git support for version control in projects]] · Change
 - 2026-03-02 · <span class="tl-product tl-p6">**Codex CLI**</span> · [[Changes/Codex CLI/2026-03-02-3-developer-workflow-changes-in-rust-v0-107-0|3 Developer Workflow changes in rust-v0.107.0]] · Digest
 - 2026-03-02 · <span class="tl-product tl-p22">**Open WebUI**</span> · [[Changes/Open WebUI/2026-03-02-faster-artifact-content-updates-artifact-content-extraction-during-streaming-is|⚡ Faster artifact content updates. Artifact content extraction during streaming…]] · Change
 - 2026-03-02 · <span class="tl-product tl-p22">**Open WebUI**</span> · [[Changes/Open WebUI/2026-03-02-6-developer-workflow-changes-in-v0-8-8|6 Developer Workflow changes in v0.8.8]] · Digest
@@ -850,7 +969,7 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 - 2026-02-25 · <span class="tl-product tl-p6">**Codex CLI**</span> · [[Changes/Codex CLI/2026-02-25-15-developer-workflow-changes-in-rust-v0-105-0|15 Developer Workflow changes in rust-v0.105.0]] · Digest
 - 2026-02-25 · <span class="tl-product tl-p13">**Gemini CLI**</span> · [[Changes/Gemini CLI/2026-02-25-3-developer-workflow-changes-in-v0-30-0|3 Developer Workflow changes in v0.30.0]] · Digest
 - 2026-02-25 · <span class="tl-product tl-p24">**OpenCode**</span> · [[Changes/OpenCode/2026-02-25-3-developer-workflow-changes-in-v1-2-14-1|3 Developer Workflow changes in v1.2.14 + 1]] · Digest
-- 2026-02-25 · <span class="tl-product tl-p31">**v0**</span> · [[Changes/v0/2026-02-25-added-repository-information-to-first-message-in-git-connected-chats|Added repository information to first message in git-connected chats]] · Change
+- 2026-02-25 · <span class="tl-product tl-p30">**v0**</span> · [[Changes/v0/2026-02-25-added-repository-information-to-first-message-in-git-connected-chats|Added repository information to first message in git-connected chats]] · Change
 - 2026-02-24 · <span class="tl-product tl-p4">**Claude Code**</span> · [[Changes/Claude Code/2026-02-24-bashtool-now-skips-login-shell-l-flag-by-default-when-a-shell-snapshot-is-availa|BashTool now skips login shell (-l flag) by default when a shell snapshot…]] · Change
 - 2026-02-24 · <span class="tl-product tl-p5">**Cline**</span> · [[Changes/Cline/2026-02-24-add-q-command-to-quit-cli|Add /q command to quit CLI]] · Change
 - 2026-02-24 · <span class="tl-product tl-p14">**GitHub Copilot CLI**</span> · [[Changes/GitHub Copilot CLI/2026-02-24-status-line-automatically-switches-to-a-two-line-layout-on-narrow-terminals-keep|Status line automatically switches to a two-line layout on narrow terminals, keeping…]] · Change
@@ -893,7 +1012,7 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 - 2026-02-10 · <span class="tl-product tl-p13">**Gemini CLI**</span> · [[Changes/Gemini CLI/2026-02-10-6-developer-workflow-changes-in-v0-28-0|6 Developer Workflow changes in v0.28.0]] · Digest
 - 2026-02-10 · <span class="tl-product tl-p24">**OpenCode**</span> · [[Changes/OpenCode/2026-02-10-13-developer-workflow-changes-in-v1-1-54|13 Developer Workflow changes in v1.1.54]] · Digest
 - 2026-02-10 · <span class="tl-product tl-p24">**OpenCode**</span> · [[Changes/OpenCode/2026-02-10-desktop-disable-terminal-transparency|Desktop Disable terminal transparency]] · Change
-- 2026-02-10 · <span class="tl-product tl-p31">**v0**</span> · [[Changes/v0/2026-02-10-added-support-for-nuxt-and-additional-frameworks-in-git-imports|Added support for Nuxt and additional frameworks in Git imports]] · Change
+- 2026-02-10 · <span class="tl-product tl-p30">**v0**</span> · [[Changes/v0/2026-02-10-added-support-for-nuxt-and-additional-frameworks-in-git-imports|Added support for Nuxt and additional frameworks in Git imports]] · Change
 - 2026-02-07 · <span class="tl-product tl-p14">**GitHub Copilot CLI**</span> · [[Changes/GitHub Copilot CLI/2026-02-07-add-changelog-command-to-view-release-notes|Add /changelog command to view release notes]] · Change
 - 2026-02-06 · <span class="tl-product tl-p27">**Raycast**</span> · [[Changes/Raycast/2026-02-06-run-updated-command-icons-with-a-fresh-design|Run : Updated command icons with a fresh design]] · Change
 - 2026-02-05 · <span class="tl-product tl-p6">**Codex CLI**</span> · [[Changes/Codex CLI/2026-02-05-2-developer-workflow-changes-in-rust-v0-97-0|2 Developer Workflow changes in rust-v0.97.0]] · Digest
@@ -921,7 +1040,7 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 - 2026-01-29 · <span class="tl-product tl-p4">**Claude Code**</span> · [[Changes/Claude Code/2026-01-29-changed-bash-commands-to-show-timeout-duration-alongside-elapsed-time|Changed Bash commands to show timeout duration alongside elapsed time]] · Change
 - 2026-01-29 · <span class="tl-product tl-p14">**GitHub Copilot CLI**</span> · [[Changes/GitHub Copilot CLI/2026-01-29-add-lsp-language-server-protocol-tool-for-code-intelligence-requires-staff-flag|Add LSP (Language Server Protocol) tool for code intelligence (requires staff flag)]] · Change
 - 2026-01-29 · <span class="tl-product tl-p24">**OpenCode**</span> · [[Changes/OpenCode/2026-01-29-3-developer-workflow-changes-in-v1-1-42|3 Developer Workflow changes in v1.1.42]] · Digest
-- 2026-01-29 · <span class="tl-product tl-p31">**v0**</span> · [[Changes/v0/2026-01-29-added-server-logs-for-better-debugging|Added server logs for better debugging]] · Change
+- 2026-01-29 · <span class="tl-product tl-p30">**v0**</span> · [[Changes/v0/2026-01-29-added-server-logs-for-better-debugging|Added server logs for better debugging]] · Change
 - 2026-01-28 · <span class="tl-product tl-p4">**Claude Code**</span> · [[Changes/Claude Code/2026-01-28-vscode-added-automatic-python-virtual-environment-activation-ensuring-python-and|VSCode Added automatic Python virtual environment activation, ensuring python…]] · Change
 - 2026-01-28 · <span class="tl-product tl-p13">**Gemini CLI**</span> · [[Changes/Gemini CLI/2026-01-28-8-developer-workflow-changes-in-v0-26-0|8 Developer Workflow changes in v0.26.0]] · Digest
 - 2026-01-28 · <span class="tl-product tl-p14">**GitHub Copilot CLI**</span> · [[Changes/GitHub Copilot CLI/2026-01-28-skills-from-parent-directories-are-now-invocable-and-work-in-non-git-directories|Skills from parent directories are now invocable and work in non-git directories]] · Change
@@ -929,12 +1048,12 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 - 2026-01-28 · <span class="tl-product tl-p18">**LM Studio**</span> · [[Changes/LM Studio/2026-01-28-4-developer-workflow-changes-in-lm-studio-0-4-0|4 Developer Workflow changes in LM Studio 0.4.0]] · Digest
 - 2026-01-28 · <span class="tl-product tl-p24">**OpenCode**</span> · [[Changes/OpenCode/2026-01-28-terminal-add-streaming-prop-to-markdown-element|Terminal Add streaming prop to markdown element]] · Change
 - 2026-01-28 · <span class="tl-product tl-p24">**OpenCode**</span> · [[Changes/OpenCode/2026-01-28-9-developer-workflow-changes-in-v1-1-37|9 Developer Workflow changes in v1.1.37]] · Digest
-- 2026-01-28 · <span class="tl-product tl-p31">**v0**</span> · [[Changes/v0/2026-01-28-added-toast-notification-when-pull-requests-are-merged|Added toast notification when pull requests are merged]] · Change
+- 2026-01-28 · <span class="tl-product tl-p30">**v0**</span> · [[Changes/v0/2026-01-28-added-toast-notification-when-pull-requests-are-merged|Added toast notification when pull requests are merged]] · Change
 - 2026-01-27 · <span class="tl-product tl-p4">**Claude Code**</span> · [[Changes/Claude Code/2026-01-27-3-developer-workflow-changes-in-v2-1-20|3 Developer Workflow changes in v2.1.20]] · Digest
 - 2026-01-27 · <span class="tl-product tl-p6">**Codex CLI**</span> · [[Changes/Codex CLI/2026-01-27-2-developer-workflow-changes-in-rust-v0-92-0|2 Developer Workflow changes in rust-v0.92.0]] · Digest
 - 2026-01-27 · <span class="tl-product tl-p14">**GitHub Copilot CLI**</span> · [[Changes/GitHub Copilot CLI/2026-01-27-2-developer-workflow-changes-in-v0-0-396|2 Developer Workflow changes in v0.0.396]] · Digest
 - 2026-01-27 · <span class="tl-product tl-p27">**Raycast**</span> · [[Changes/Raycast/2026-01-27-2-developer-workflow-changes-in-raycast-windows-0-43|2 Developer Workflow changes in Raycast windows 0.43]] · Digest
-- 2026-01-27 · <span class="tl-product tl-p31">**v0**</span> · [[Changes/v0/2026-01-27-projects-connected-to-your-actual-app-with-code-environment-variables-deployment|Projects : connected to your actual app, with code, environment variables…]] · Change
+- 2026-01-27 · <span class="tl-product tl-p30">**v0**</span> · [[Changes/v0/2026-01-27-projects-connected-to-your-actual-app-with-code-environment-variables-deployment|Projects : connected to your actual app, with code, environment variables…]] · Change
 - 2026-01-26 · <span class="tl-product tl-p14">**GitHub Copilot CLI**</span> · [[Changes/GitHub Copilot CLI/2026-01-26-2-developer-workflow-changes-in-v0-0-395|2 Developer Workflow changes in v0.0.395]] · Digest
 - 2026-01-25 · <span class="tl-product tl-p6">**Codex CLI**</span> · [[Changes/Codex CLI/2026-01-25-2-developer-workflow-changes-in-rust-v0-90-0|2 Developer Workflow changes in rust-v0.90.0]] · Digest
 - 2026-01-25 · <span class="tl-product tl-p24">**OpenCode**</span> · [[Changes/OpenCode/2026-01-25-terminal-prevent-crash-when-theme-search-returns-no-results|Terminal Prevent crash when theme search returns no results]] · Change
@@ -962,7 +1081,7 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 - 2026-01-19 · <span class="tl-product tl-p14">**GitHub Copilot CLI**</span> · [[Changes/GitHub Copilot CLI/2026-01-19-2-developer-workflow-changes-in-v0-0-385|2 Developer Workflow changes in v0.0.385]] · Digest
 - 2026-01-19 · <span class="tl-product tl-p14">**GitHub Copilot CLI**</span> · [[Changes/GitHub Copilot CLI/2026-01-19-add-resume-command-to-switch-sessions|Add /resume command to switch sessions]] · Change
 - 2026-01-19 · <span class="tl-product tl-p24">**OpenCode**</span> · [[Changes/OpenCode/2026-01-19-16-developer-workflow-changes-in-v1-1-26|16 Developer Workflow changes in v1.1.26]] · Digest
-- 2026-01-19 · <span class="tl-product tl-p31">**v0**</span> · [[Changes/v0/2026-01-19-improved-pull-request-creation-with-option-to-push-latest-changes|Improved pull request creation with option to push latest changes]] · Change
+- 2026-01-19 · <span class="tl-product tl-p30">**v0**</span> · [[Changes/v0/2026-01-19-improved-pull-request-creation-with-option-to-push-latest-changes|Improved pull request creation with option to push latest changes]] · Change
 - 2026-01-16 · <span class="tl-product tl-p4">**Claude Code**</span> · [[Changes/Claude Code/2026-01-16-added-session-url-attribution-to-commits-and-prs-created-from-web-sessions|Added session URL attribution to commits and PRs created from web sessions]] · Change
 - 2026-01-16 · <span class="tl-product tl-p6">**Codex CLI**</span> · [[Changes/Codex CLI/2026-01-16-input-prompt-placeholder-styling-is-back-to-non-italic-to-avoid-terminal-renderi|Input prompt placeholder styling is back to non-italic to avoid terminal rendering…]] · Change
 - 2026-01-16 · <span class="tl-product tl-p6">**Codex CLI**</span> · [[Changes/Codex CLI/2026-01-16-user-shell-commands-now-run-under-the-user-snapshot-so-aliases-and-shell-config|User shell commands now run under the user snapshot so aliases and shell config…]] · Change
@@ -1009,7 +1128,7 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 </details>
 
 <details class="disclosure">
-<summary>2025 · 269 entries (Aider 7 · AnythingLLM 5 · Claude Code 2 · Cline 33 · Codex CLI 34 · Cursor 13 · Devin 5 · Dify 29 · Gamma 1 · Gemini CLI 32 · GitHub Copilot CLI 18 · LM Studio 7 · Midjourney 2 · Ollama 4 · Open WebUI 21 · OpenCode 8 · OpenHands 19 · Raycast 16 · Replit 3 · Windsurf 9 · v0 1)</summary>
+<summary>2025 · 266 entries (Aider 7 · AnythingLLM 4 · Claude Code 2 · Cline 32 · Codex CLI 34 · Cursor 13 · Devin 5 · Dify 29 · Gamma 1 · Gemini CLI 32 · GitHub Copilot CLI 18 · LM Studio 7 · Midjourney 2 · Notion 1 · Ollama 4 · Open WebUI 20 · OpenCode 8 · OpenHands 18 · Raycast 15 · Replit 4 · Windsurf 9 · v0 1)</summary>
 
 **2025-12**
 
@@ -1043,18 +1162,26 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 - 2025-06-10 · <span class="tl-product tl-p29">**Windsurf**</span> · [[Changes/Windsurf/2025-06-10-terminal-improvements|Terminal Improvements]] · Launch
 - 2025-06-04 · <span class="tl-product tl-p7">**Cursor**</span> · [[Changes/Cursor/2025-06-04-automatic-code-review-with-bugbot-19b552|Automatic code review with Bugbot]] · Launch
 
+**2025-05**
+
+- 2025-05-13 · <span class="tl-product tl-p20">**Notion**</span> · [[Changes/Notion/2025-05-13-top-teams-love-notion-ai|Top teams love Notion AI]] · Launch
+
 **2025-04**
 
 - 2025-04-23 · <span class="tl-product tl-p19">**Midjourney**</span> · [[Changes/Midjourney/2025-04-23-weird-tile-remix-now-supported-for-v7|Weird, tile, remix now supported for V7]] · Launch
 - 2025-04-18 · <span class="tl-product tl-p28">**Replit**</span> · [[Changes/Replit/2025-04-18-clearer-checkpoint-titles|Clearer checkpoint titles]] · Launch
 - 2025-04-02 · <span class="tl-product tl-p29">**Windsurf**</span> · [[Changes/Windsurf/2025-04-02-commit-message-generation-beta|Commit Message Generation (Beta)]] · Launch
 
+**2025-02**
+
+- 2025-02-14 · <span class="tl-product tl-p28">**Replit**</span> · [[Changes/Replit/2025-02-14-mobile-development|Mobile development]] · Launch
+
 **2025-01**
 
 - 2025-01-17 · <span class="tl-product tl-p28">**Replit**</span> · [[Changes/Replit/2025-01-17-assistant-inline-shell-commands|Assistant inline shell commands]] · Launch
 
 <details class="disclosure">
-<summary>Fixes, digests and other changes · 248 (Aider 6 · AnythingLLM 5 · Claude Code 1 · Cline 33 · Codex CLI 34 · Cursor 10 · Devin 2 · Dify 29 · Gamma 1 · Gemini CLI 32 · GitHub Copilot CLI 17 · LM Studio 7 · Midjourney 1 · Ollama 4 · Open WebUI 20 · OpenCode 8 · OpenHands 19 · Raycast 15 · Windsurf 3 · v0 1)</summary>
+<summary>Fixes, digests and other changes · 243 (Aider 6 · AnythingLLM 4 · Claude Code 1 · Cline 32 · Codex CLI 34 · Cursor 10 · Devin 2 · Dify 29 · Gamma 1 · Gemini CLI 32 · GitHub Copilot CLI 17 · LM Studio 7 · Midjourney 1 · Ollama 4 · Open WebUI 19 · OpenCode 8 · OpenHands 18 · Raycast 14 · Windsurf 3 · v0 1)</summary>
 
 **2025-12**
 
@@ -1083,10 +1210,9 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 - 2025-12-12 · <span class="tl-product tl-p10">**Dify**</span> · [[Changes/Dify/2025-12-12-please-use-the-following-command-instead-for-details-please-read-this-https-gith| Please use the following command instead]] · Change
 - 2025-12-11 · <span class="tl-product tl-p5">**Cline**</span> · [[Changes/Cline/2025-12-11-6-developer-workflow-changes-in-v3-41-0|6 Developer Workflow changes in v3.41.0]] · Digest
 - 2025-12-11 · <span class="tl-product tl-p10">**Dify**</span> · [[Changes/Dify/2025-12-11-2-developer-workflow-changes-in-1-11-0|2 Developer Workflow changes in 1.11.0]] · Digest
-- 2025-12-11 · <span class="tl-product tl-p31">**v0**</span> · [[Changes/v0/2025-12-11-the-command-palette-now-searches-across-all-your-accessible-workspaces-not-just|Search across all your scopes]] · Change
+- 2025-12-11 · <span class="tl-product tl-p30">**v0**</span> · [[Changes/v0/2025-12-11-the-command-palette-now-searches-across-all-your-accessible-workspaces-not-just|Search across all your scopes]] · Change
 - 2025-12-10 · <span class="tl-product tl-p6">**Codex CLI**</span> · [[Changes/Codex CLI/2025-12-10-3-developer-workflow-changes-in-rust-v0-69-0|3 Developer Workflow changes in rust-v0.69.0]] · Digest
 - 2025-12-10 · <span class="tl-product tl-p7">**Cursor**</span> · [[Changes/Cursor/2025-12-10-ask-mode-can-use-a-read-only-terminal-to-get-better-answers-like-checking-git-co|Ask Mode can use a read-only terminal to get better answers, like checking git commits]] · Change
-- 2025-12-09 · <span class="tl-product tl-p2">**AnythingLLM**</span> · [[Changes/AnythingLLM/2025-12-09-disable-prisma-cli-telemetry-in-entrypoint-shell-script-by-angelplusultra-in-htt|Disable Prisma CLI Telemetry in Entrypoint Shell Script]] · Change
 - 2025-12-09 · <span class="tl-product tl-p6">**Codex CLI**</span> · [[Changes/Codex CLI/2025-12-09-2-developer-workflow-changes-in-rust-v0-66-0|2 Developer Workflow changes in rust-v0.66.0]] · Digest
 - 2025-12-09 · <span class="tl-product tl-p13">**Gemini CLI**</span> · [[Changes/Gemini CLI/2025-12-09-feat-core-add-configurable-inactivity-timeout-for-shell-commands-by-galz10-in-ht|feat(core): Add configurable inactivity timeout for shell commands]] · Change
 - 2025-12-05 · <span class="tl-product tl-p27">**Raycast**</span> · [[Changes/Raycast/2025-12-05-2-developer-workflow-changes-in-raycast-ios-1-2-0|2 Developer Workflow changes in Raycast ios 1.2.0]] · Digest
@@ -1203,7 +1329,6 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 - 2025-08-21 · <span class="tl-product tl-p5">**Cline**</span> · [[Changes/Cline/2025-08-21-when-packaging-cline-core-for-debug-builds-include-map-files-by-sjf-in-https-git|When packaging cline-core for debug builds include map files]] · Change
 - 2025-08-21 · <span class="tl-product tl-p7">**Cursor**</span> · [[Changes/Cursor/2025-08-21-the-terminal-now-opens-on-the-left-with-a-clear-backdrop-and-border-animation-to|Improved review flow in Agent terminal]] · Change
 - 2025-08-21 · <span class="tl-product tl-p22">**Open WebUI**</span> · [[Changes/Open WebUI/2025-08-21-resolved-code-block-input-issue-with-shift-enter-fixed-a-bug-where-typing-three|📝 Resolved Code Block Input Issue with Shift+Enter]] · Change
-- 2025-08-20 · <span class="tl-product tl-p5">**Cline**</span> · [[Changes/Cline/2025-08-20-remove-unused-code-from-the-commit-message-generator-by-sjf-in-https-github-com|Remove unused code from the commit-message-generator]] · Change
 - 2025-08-20 · <span class="tl-product tl-p6">**Codex CLI**</span> · [[Changes/Codex CLI/2025-08-20-2474-https-github-com-openai-codex-pull-2474-add-a-slash-command-to-control-perm|♯2474((source link) Add a slash command to control…]] · Change
 - 2025-08-18 · <span class="tl-product tl-p13">**Gemini CLI**</span> · [[Changes/Gemini CLI/2025-08-18-4-developer-workflow-changes-in-v0-1-22|4 Developer Workflow changes in v0.1.22]] · Digest
 - 2025-08-16 · <span class="tl-product tl-p5">**Cline**</span> · [[Changes/Cline/2025-08-16-feat-improved-git-branch-analysis-workflow-by-canvrno-in-https-github-com-cline|Feat: Improved git branch analysis workflow]] · Change
@@ -1279,7 +1404,6 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 - 2025-05-27 · <span class="tl-product tl-p10">**Dify**</span> · [[Changes/Dify/2025-05-27-2-developer-workflow-changes-in-1-4-1|2 Developer Workflow changes in 1.4.1]] · Digest
 - 2025-05-23 · <span class="tl-product tl-p18">**LM Studio**</span> · [[Changes/LM Studio/2025-05-23-add-lms-chat-command-to-the-cli-to-chat-with-a-model-in-the-terminal-thanks-mayf|Add lms chat command to the CLI to chat with a model in the terminal (Thanks @mayfer!)]] · Change
 - 2025-05-23 · <span class="tl-product tl-p18">**LM Studio**</span> · [[Changes/LM Studio/2025-05-23-add-lms-chat-command-to-the-cli-to-chat-with-a-model-in-the-terminal-thanks-mayf-55f0b8|Add lms chat command to the CLI to chat with a model in the terminal…]] · Change
-- 2025-05-19 · <span class="tl-product tl-p22">**Open WebUI**</span> · [[Changes/Open WebUI/2025-05-19-preview-button-for-code-artifacts-instantly-jump-from-an-html-code-block-to-its|📝 Preview Button for Code Artifacts]] · Change
 - 2025-05-10 · <span class="tl-product tl-p5">**Cline**</span> · [[Changes/Cline/2025-05-10-add-ability-to-generate-commit-message-via-cline-thanks-zapp88|Add ability to generate commit message via cline (Thanks zapp88!)]] · Change
 - 2025-05-09 · <span class="tl-product tl-p1">**Aider**</span> · [[Changes/Aider/2025-05-09-5-developer-workflow-changes-in-v0-83-0|5 Developer Workflow changes in v0.83.0]] · Digest
 - 2025-05-03 · <span class="tl-product tl-p5">**Cline**</span> · [[Changes/Cline/2025-05-03-2-developer-workflow-changes-in-v3-14-0|2 Developer Workflow changes in v3.14.0]] · Digest
@@ -1295,7 +1419,6 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 - 2025-04-22 · <span class="tl-product tl-p12">**Gamma**</span> · [[Changes/Gamma/2025-04-22-moving-ideas-around-just-got-way-easier-you-can-now-copy-one-or-many-cards-from|Moving ideas around just got way easier]] · Change
 - 2025-04-19 · <span class="tl-product tl-p5">**Cline**</span> · [[Changes/Cline/2025-04-19-2-developer-workflow-changes-in-v3-13-0|2 Developer Workflow changes in v3.13.0]] · Digest
 - 2025-04-18 · <span class="tl-product tl-p2">**AnythingLLM**</span> · [[Changes/AnythingLLM/2025-04-18-apply-git-logic-handler-for-repo-urls-by-timothycarambat-in-https-github-com-min|Apply .git logic handler for repo URLs]] · Change
-- 2025-04-16 · <span class="tl-product tl-p25">**OpenHands**</span> · [[Changes/OpenHands/2025-04-16-converted-the-terminal-panel-from-a-fixed-bottom-panel-to-a-tab-by-rbren-in-http|Converted the Terminal panel from a fixed bottom panel to a tab]] · Change
 - 2025-04-16 · <span class="tl-product tl-p27">**Raycast**</span> · [[Changes/Raycast/2025-04-16-the-send-feedback-command-now-opens-a-separate-window-and-accepts-file-uploads|The “Send Feedback” command now opens a separate window and accepts file uploads]] · Change
 - 2025-04-15 · <span class="tl-product tl-p7">**Cursor**</span> · [[Changes/Cursor/2025-04-15-improved-agent-terminal-control|Improved agent terminal control]] · Change
 - 2025-04-09 · <span class="tl-product tl-p10">**Dify**</span> · [[Changes/Dify/2025-04-09-2-developer-workflow-changes-in-1-2-0|2 Developer Workflow changes in 1.2.0]] · Digest
@@ -1306,7 +1429,6 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 
 - 2025-03-31 · <span class="tl-product tl-p1">**Aider**</span> · [[Changes/Aider/2025-03-31-2-developer-workflow-changes-in-v0-80-0|2 Developer Workflow changes in v0.80.0]] · Digest
 - 2025-03-27 · <span class="tl-product tl-p2">**AnythingLLM**</span> · [[Changes/AnythingLLM/2025-03-27-protected-slash-command-check-by-shatfield4-in-https-github-com-mintplex-labs-an|Protected slash command check]] · Change
-- 2025-03-27 · <span class="tl-product tl-p27">**Raycast**</span> · [[Changes/Raycast/2025-03-27-there-is-now-a-new-quick-open-command-that-opens-any-url-passed-to-root-search|There is now a new Quick Open command that opens any URL passed to root search]] · Change
 - 2025-03-25 · <span class="tl-product tl-p25">**OpenHands**</span> · [[Changes/OpenHands/2025-03-25-reduce-bash-soft-timeout-from-30-to-10-seconds-by-xingyaoww-in-https-github-com|Reduce bash SOFT timeout from 30 to 10 seconds]] · Change
 - 2025-03-24 · <span class="tl-product tl-p10">**Dify**</span> · [[Changes/Dify/2025-03-24-stop-the-service-command-please-execute-in-the-docker-directory|Stop the service, Command, please execute in the docker directory]] · Change
 - 2025-03-21 · <span class="tl-product tl-p10">**Dify**</span> · [[Changes/Dify/2025-03-21-stop-the-service-command-please-execute-in-the-docker-directory|Stop the service, Command, please execute in the docker directory]] · Change
@@ -1345,7 +1467,7 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 </details>
 
 <details class="disclosure">
-<summary>2024 · 125 entries (Aider 28 · AnythingLLM 2 · Cline 5 · Cursor 11 · Devin 3 · Dify 43 · LM Studio 1 · Ollama 5 · Open WebUI 3 · OpenHands 11 · Raycast 12 · Replit 1)</summary>
+<summary>2024 · 123 entries (Aider 28 · AnythingLLM 2 · Cline 5 · Cursor 11 · Devin 3 · Dify 43 · LM Studio 1 · Ollama 5 · Open WebUI 3 · OpenHands 10 · Raycast 11 · Replit 1)</summary>
 
 **2024-12**
 
@@ -1367,7 +1489,7 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 - 2024-05-08 · <span class="tl-product tl-p27">**Raycast**</span> · [[Changes/Raycast/2024-05-08-typing-practice|Typing Practice]] · Launch
 
 <details class="disclosure">
-<summary>Fixes, digests and other changes · 118 (Aider 27 · AnythingLLM 2 · Cline 5 · Cursor 11 · Dify 43 · LM Studio 1 · Ollama 5 · Open WebUI 3 · OpenHands 11 · Raycast 10)</summary>
+<summary>Fixes, digests and other changes · 116 (Aider 27 · AnythingLLM 2 · Cline 5 · Cursor 11 · Dify 43 · LM Studio 1 · Ollama 5 · Open WebUI 3 · OpenHands 10 · Raycast 9)</summary>
 
 **2024-12**
 
@@ -1397,7 +1519,6 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 
 **2024-10**
 
-- 2024-10-31 · <span class="tl-product tl-p25">**OpenHands**</span> · [[Changes/OpenHands/2024-10-31-split-bash-commands-by-the-new-line-character-by-tofarr-in-https-github-com-all|Split bash commands by the new line character]] · Change
 - 2024-10-28 · <span class="tl-product tl-p10">**Dify**</span> · [[Changes/Dify/2024-10-28-stop-the-service-command-please-execute-in-the-docker-directory|Stop the service，Command, please execute in the docker directory]] · Change
 - 2024-10-23 · <span class="tl-product tl-p10">**Dify**</span> · [[Changes/Dify/2024-10-23-2-developer-workflow-changes-in-0-10-1|2 Developer Workflow changes in 0.10.1]] · Digest
 - 2024-10-22 · <span class="tl-product tl-p18">**LM Studio**</span> · [[Changes/LM Studio/2024-10-22-2-developer-workflow-changes-in-lm-studio-0-3-5|2 Developer Workflow changes in LM Studio 0.3.5]] · Digest
@@ -1513,7 +1634,6 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 
 **2024-01**
 
-- 2024-01-24 · <span class="tl-product tl-p27">**Raycast**</span> · [[Changes/Raycast/2024-01-24-another-new-action-this-time-to-disable-commands-from-the-root-search-search-for|Another new action, this time to disable commands from the root search]] · Change
 - 2024-01-20 · <span class="tl-product tl-p21">**Ollama**</span> · [[Changes/Ollama/2024-01-20-2-developer-workflow-changes-in-v0-1-21|2 Developer Workflow changes in v0.1.21]] · Digest
 - 2024-01-15 · <span class="tl-product tl-p7">**Cursor**</span> · [[Changes/Cursor/2024-01-15-working-wsl-codebase-search|Working WSL codebase search]] · Change
 - 2024-01-11 · <span class="tl-product tl-p10">**Dify**</span> · [[Changes/Dify/2024-01-11-improvement-introduce-super-linter-actions-to-check-style-for-shell-script-docke|improvement: introduce Super-Linter actions to check style for shell script…]] · Change
@@ -1528,12 +1648,11 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 </details>
 
 <details class="disclosure">
-<summary>2023 · 60 entries (Aider 12 · Cursor 25 · Dify 8 · Ollama 4 · Raycast 11)</summary>
+<summary>2023 · 59 entries (Aider 11 · Cursor 25 · Dify 8 · Ollama 4 · Raycast 11)</summary>
 
 **2023-07**
 
 - 2023-07-28 · <span class="tl-product tl-p7">**Cursor**</span> · [[Changes/Cursor/2023-07-28-ai-linter|AI linter]] · Launch
-- 2023-07-24 · <span class="tl-product tl-p1">**Aider**</span> · [[Changes/Aider/2023-07-24-added-git-command-to-run-git-from-inside-aider-chats|Added /git command to run git from inside aider chats]] · Change
 - 2023-07-22 · <span class="tl-product tl-p1">**Aider**</span> · [[Changes/Aider/2023-07-22-added-git-command-to-run-git-from-inside-aider-chats|Added /git command to run git from inside aider chats]] · Change
 - 2023-07-06 · <span class="tl-product tl-p27">**Raycast**</span> · [[Changes/Raycast/2023-07-06-highlighting-of-changes|Highlighting of Changes]] · Launch
 
@@ -1706,7 +1825,7 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 </details>
 
 <details class="disclosure">
-<summary>2021 · 18 entries (Notion 2 · Raycast 16)</summary>
+<summary>2021 · 17 entries (Notion 2 · Raycast 15)</summary>
 
 **2021-12**
 
@@ -1719,7 +1838,6 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 **2021-05**
 
 - 2021-05-19 · <span class="tl-product tl-p27">**Raycast**</span> · [[Changes/Raycast/2021-05-19-you-can-now-paste-any-link-into-the-raycast-search-bar-and-one-of-the-results-wi|Paste any link into the Raycast search bar and one of the results will…]] · Change
-- 2021-05-12 · <span class="tl-product tl-p27">**Raycast**</span> · [[Changes/Raycast/2021-05-12-quicklinks|Quicklinks]] · Launch
 
 <details class="disclosure">
 <summary>Fixes, digests and other changes · 14 (Notion 1 · Raycast 13)</summary>
@@ -1770,7 +1888,7 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 </details>
 
 <details class="disclosure">
-<summary>2020 · 25 entries (Descript 1 · Notion 4 · Raycast 20)</summary>
+<summary>2020 · 21 entries (Descript 1 · Notion 4 · Raycast 16)</summary>
 
 **2020-11**
 
@@ -1785,21 +1903,18 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 
 - 2020-09-22 · <span class="tl-product tl-p27">**Raycast**</span> · [[Changes/Raycast/2020-09-22-reminders|Reminders]] · Launch
 - 2020-09-16 · <span class="tl-product tl-p27">**Raycast**</span> · [[Changes/Raycast/2020-09-16-github-my-pull-requests|GitHub: My Pull Requests]] · Launch
-- 2020-09-08 · <span class="tl-product tl-p27">**Raycast**</span> · [[Changes/Raycast/2020-09-08-drafts|Drafts]] · Launch
 
 **2020-08**
 
-- 2020-08-25 · <span class="tl-product tl-p27">**Raycast**</span> · [[Changes/Raycast/2020-08-25-fallback-search-suggestions|Fallback search suggestions]] · Launch
 - 2020-08-03 · <span class="tl-product tl-p27">**Raycast**</span> · [[Changes/Raycast/2020-08-03-new-store-your-email-address-in-the-send-feedback-command-less-typing-for-you-mo|New: Store your email address in the Send Feedback command]] · Change
 - 2020-08-03 · <span class="tl-product tl-p27">**Raycast**</span> · [[Changes/Raycast/2020-08-03-clipboard-history|Clipboard History]] · Launch
-- 2020-08-03 · <span class="tl-product tl-p27">**Raycast**</span> · [[Changes/Raycast/2020-08-03-new-the-update-flow-got-nicely-integrated-in-raycast-new-updates-show-up-on-the|New: The update flow got nicely integrated in Raycast]] · Change
 
 **2020-07**
 
 - 2020-07-02 · <span class="tl-product tl-p20">**Notion**</span> · [[Changes/Notion/2020-07-02-added-grey-as-an-alternative-spelling-for-the-slash-command-gray|Added /grey as an alternative spelling for the slash command /gray]] · Change
 
 <details class="disclosure">
-<summary>Fixes, digests and other changes · 14 (Descript 1 · Notion 2 · Raycast 11)</summary>
+<summary>Fixes, digests and other changes · 13 (Descript 1 · Notion 2 · Raycast 10)</summary>
 
 **2020-12**
 
@@ -1814,7 +1929,6 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 
 - 2020-10-27 · <span class="tl-product tl-p27">**Raycast**</span> · [[Changes/Raycast/2020-10-27-3-developer-workflow-changes-in-raycast-macos-v1-0-33-3|3 Developer Workflow changes in Raycast macos-v1 0.33.3]] · Digest
 - 2020-10-21 · <span class="tl-product tl-p27">**Raycast**</span> · [[Changes/Raycast/2020-10-21-2-developer-workflow-changes-in-raycast-macos-v1-0-32-2|2 Developer Workflow changes in Raycast macos-v1 0.32.2]] · Digest
-- 2020-10-16 · <span class="tl-product tl-p27">**Raycast**</span> · [[Changes/Raycast/2020-10-16-command-w-now-also-pops-to-the-root-search-in-addition-to-closing-the-raycast-wi|Command W now also pops to the root search in addition to closing the Raycast window]] · Change
 - 2020-10-07 · <span class="tl-product tl-p27">**Raycast**</span> · [[Changes/Raycast/2020-10-07-3-developer-workflow-changes-in-raycast-macos-v1-0-30-0|3 Developer Workflow changes in Raycast macos-v1 0.30.0]] · Digest
 
 **2020-09**
@@ -1844,4 +1958,6 @@ Launches, expansions, pricing and policy changes and standalone announcements co
 </details>
 
 </div>
+
+</details>
 <!-- chronolog:end -->

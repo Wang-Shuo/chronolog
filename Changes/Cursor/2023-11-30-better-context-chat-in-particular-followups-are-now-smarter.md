@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 9e9d39f9c72ba574091fa43e89244497d47e486ec9be2594aec8e42c61bf03bd
+machine_hash: e897fb9453f035a27c7b8192d5c375e58ad70c41ed1bae1e7a590649e53b0a7a
 product: cursor
 product_name: Cursor
 record:
@@ -57,6 +57,8 @@ type: change
 # Better context chat: in particular, followups are now smarter!
 
 **Cursor** · 2023-11-30 · [[Themes/context-window|Context Window]] · [Official source](https://cursor.com/changelog/0-18-0) · from [[Releases/Cursor/cursor-2023-11-30-0-18-0-https-cursor-com-changelog-0-18-0-f0874043|Better Context Chat, Faster Copilot++]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -76,13 +78,13 @@ type: change
 ## Nearby in Context Window
 
 - Earlier: 2023-11-27 · Cursor · [[Changes/Cursor/2023-11-27-folders-you-can-now-use-the-symbol-to-reference-specific-folders-we-ll-try-to-pi|@ folders: You can now use the @ symbol to reference specific folders!]]
-- Later: 2023-11-30 · Ollama · [[Changes/Ollama/2023-11-30-set-the-context-size-to-16k-set-parameter-num-ctx-16384|Set the context size to 16K: /set parameter num_ctx 16384]]
+- Later: 2023-12-20 · Notion · [[Changes/Notion/2023-12-20-properties-now-with-descriptions|Properties, now with descriptions]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

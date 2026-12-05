@@ -1,24 +1,24 @@
 ---
 card_id: gemini-2024-08-28-d16cf0
 date: '2024-08-28'
-description: 'Gemini · 2024-08-28 · Automation and Scheduling: What: Gems are a simple
+description: 'Gemini · 2024-08-28 · Memory and Personalization: What: Gems are a simple
   way to customize Gemini towards your specific goals. In a few steps, you can create
   a…'
 diffusion:
-  first_in_tracked: '[[Changes/Descript/2019-09-18-change-gain-with-volume-automation|Change
-    gain, with volume automation]]'
+  first_in_tracked: '[[Changes/ChatGPT/2023-07-20-we-re-starting-to-roll-out-custom-instructions-giving-you-more-control-over-chat-37833c|Custom
+    instructions are rolling out in beta]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 1806
+  lag_days: 405
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
-  theme: automation-scheduling
+  theme: memory
   tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 6ee49bc7c1f4856af0e97f147bae8652f1c2eee3410fe4e286889acee885dcde
+machine_hash: 90ac40ac288fe87662f39cf2e29e196ce7396a4cee432e9ed6e47d37c02c3bc9
 product: gemini
 product_name: Gemini
 record:
@@ -55,19 +55,26 @@ record:
   slug: gemini-advanced-and-gemini-for-google-workspace-add-on-priority-access-introduci
   source_release: gemini-2024-08-28-2024-08-28-caa99c78
   source_type: gemini_changelog
-  theme: automation-scheduling
+  theme: memory
+  theme_resolution: evidence-bound-semantic-review-v1
+  theme_review:
+    rationale: Gems store reusable instructions, workflows and preferred styles.
+    reviewed_on: '2026-11-10'
+    reviewer: Codex · archived-evidence semantic review
+    source_sha256: d1caacd09687044bc6bb4de781510fd98220297bdfeaad039e53d2729f6fc66a
+    theme: memory
   title: Gemini Advanced and Gemini for Google Workspace add-on priority access
   type: change
 related_changes:
-- '[[Changes/Notion/2024-08-13-smarter-more-flexible-automations|Smarter, more flexible
-  automations]]'
-- '[[Changes/Dify/2024-08-14-docs-remove-all-meeting-schedule-links-by-guchenhe-in-https-github-com-langgeniu|Docs/remove
-  all meeting schedule links]]'
-- '[[Changes/Raycast/2024-08-14-my-schedule-updated-the-logo-for-webex|My Schedule
-  : updated the logo for Webex]]'
+- '[[Changes/Cline/2024-07-28-quality-of-life-improvements-like-markdown-rendering-memory-optimizations-better|Quality
+  of life improvements like markdown rendering, memory optimizations, better…]]'
+- '[[Changes/Cline/2024-08-11-adds-option-to-add-custom-instructions-to-the-end-of-the-system-prompt|Adds
+  option to add custom instructions to the end of the system prompt]]'
+- '[[Changes/Dify/2024-08-14-enhancing-llm-memory-with-conversation-variables-and-variable-assigners-https-di|Enhancing
+  LLM Memory with Conversation Variables and Variable…]]'
 source_release: '[[Releases/Gemini/gemini-2024-08-28-2024-08-28-caa99c78|gemini-2024-08-28-2024-08-28-caa99c78]]'
 source_type: gemini_changelog
-theme: automation-scheduling
+theme: memory
 title: Gemini Advanced and Gemini for Google Workspace add-on priority access
 type: change
 ---
@@ -75,7 +82,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # Gemini Advanced and Gemini for Google Workspace add-on priority access
 
-**Gemini** · 2024-08-28 · [[Themes/automation-scheduling|Automation and Scheduling]] · Launch · [Official source](https://gemini.google/us/release-notes/?hl=en) · from [[Releases/Gemini/gemini-2024-08-28-2024-08-28-caa99c78|Gemini updates — 2024-08-28]]
+**Gemini** · 2024-08-28 · [[Themes/memory|Memory and Personalization]] · Launch · [Official source](https://gemini.google/us/release-notes/?hl=en) · from [[Releases/Gemini/gemini-2024-08-28-2024-08-28-caa99c78|Gemini updates — 2024-08-28]]
+
+Theme classification reviewed: 2026-11-10 · Codex · archived-evidence semantic review. This is not a capability launch-date review.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -91,16 +100,16 @@ type: change
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Automation and Scheduling
+## Nearby in Memory and Personalization
 
-- Earlier: 2024-08-14 · Raycast · [[Changes/Raycast/2024-08-14-my-schedule-updated-the-logo-for-webex|My Schedule : updated the logo for Webex]]
-- Later: 2024-09-04 · OpenHands · [[Changes/OpenHands/2024-09-04-better-syntax-error-loop-detection-by-tobitege-in-https-github-com-all-hands-ai|Better syntax error loop detection]]
+- Earlier: 2024-08-14 · Dify · [[Changes/Dify/2024-08-14-enhancing-llm-memory-with-conversation-variables-and-variable-assigners-https-di|Enhancing LLM Memory with Conversation Variables and Variable…]]
+- Later: 2024-09-06 · Midjourney · [[Changes/Midjourney/2024-09-06-personalization-for-the-niji-anime-model-is-available-today|Personalization for Niji]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-change-gain-with-volume-automation|Change gain, with volume automation]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-20 · ChatGPT · [[Changes/ChatGPT/2023-07-20-we-re-starting-to-roll-out-custom-instructions-giving-you-more-control-over-chat-37833c|Custom instructions are rolling out in beta]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

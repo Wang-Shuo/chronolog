@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 2cce0da9e913b84eb5cef812562806ee21591aa744e06b0c37c8fc4d639253e5
+machine_hash: 47e3fa621cd8b2b86c78a54366f79abefba5acc4533430bfd11a9a004e716445
 product: notion
 product_name: Notion
 record:
@@ -59,12 +59,12 @@ record:
   title: Visualize progress with dashboard views
   type: change
 related_changes:
+- '[[Changes/Open WebUI/2026-03-08-2-context-window-changes-in-v0-8-9|2 Context Window
+  changes in v0.8.9]]'
 - '[[Changes/OpenCode/2026-03-09-core-send-context-1m-2025-08-07-beta-header-to-gitlab-to-enable-1m-context-windo|Core
   Send context-1m-2025-08-07 beta header to GitLab to enable 1M context window]]'
 - '[[Changes/Codex CLI/2026-03-10-4-context-window-changes-in-rust-v0-113-0|4 Context
   Window changes in rust-v0.113.0]]'
-- '[[Changes/Microsoft 365 Copilot/2026-03-10-scope-copilot-chat-prompts-to-teams-channels-with-context-iq-web-microsoft-365-c|Scope
-  Copilot Chat prompts to Teams channels with Context IQ…]]'
 source_release: '[[Releases/Notion/notion-2026-03-10-https-www-notion-com-releases-2026-03-10-6867f608|notion-2026-03-10-https-www-notion-com-releases-2026-03-10-6867f608]]'
 source_type: notion_changelog
 theme: context-window
@@ -76,6 +76,8 @@ type: change
 # Visualize progress with dashboard views
 
 **Notion** · 2026-03-10 · [[Themes/context-window|Context Window]] · [Official source](https://www.notion.com/releases/2026-03-10) · from [[Releases/Notion/notion-2026-03-10-https-www-notion-com-releases-2026-03-10-6867f608|Visualize progress with dashboard views]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -91,14 +93,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Context Window
 
-- Earlier: 2026-03-10 · Microsoft 365 Copilot · [[Changes/Microsoft 365 Copilot/2026-03-10-scope-copilot-chat-prompts-to-teams-channels-with-context-iq-web-microsoft-365-c|Scope Copilot Chat prompts to Teams channels with Context IQ…]]
+- Earlier: 2026-03-10 · Codex CLI · [[Changes/Codex CLI/2026-03-10-4-context-window-changes-in-rust-v0-113-0|4 Context Window changes in rust-v0.113.0]]
 - Later: 2026-03-11 · Claude · [[Changes/Claude/2026-03-11-work-across-excel-and-powerpoint|Work across Excel and PowerPoint]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

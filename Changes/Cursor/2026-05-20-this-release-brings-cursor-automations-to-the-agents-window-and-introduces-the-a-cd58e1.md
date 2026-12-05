@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 25a58ec683efb2138c05ea0d94fb72d256054e15f9cfb839d21f3b07d593dc40
+machine_hash: ff7d0cd40b2d4a81be4f3dc1d5a95883783daa635e85f2cad14678a68d0665d3
 product: cursor
 product_name: Cursor
 record:
@@ -54,6 +54,12 @@ record:
     score: 50
     theme: automation-scheduling
   theme_resolution: manual-semantic-rule-v1
+  theme_review:
+    rationale: The archived excerpt supports this product/theme scope.
+    reviewed_on: '2026-11-10'
+    reviewer: Codex · archived-evidence semantic review
+    source_sha256: bae39c431d18eb2d3fa5190625fe39859d17b2afc5fd4360680e26e6cd6c45aa
+    theme: automation-scheduling
   title: Cursor brings Cursor Automations to the Agents Window and introduces the
     ability…
   type: change
@@ -74,6 +80,8 @@ type: change
 # Cursor brings Cursor Automations to the Agents Window and introduces the ability…
 
 **Cursor** · 2026-05-20 · [[Themes/automation-scheduling|Automation and Scheduling]] · Launch · [Official source](https://cursor.com/changelog/05-20-26) · from [[Releases/Cursor/cursor-2026-05-20-3-5-https-cursor-com-changelog-05-20-26-f6af79ab|Improvements to Cursor Automations]]
+
+Theme classification reviewed: 2026-11-10 · Codex · archived-evidence semantic review. This is not a capability launch-date review.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -102,7 +110,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-change-gain-with-volume-automation|Change gain, with volume automation]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-change-gain-with-volume-automation|Change gain, with volume automation]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 19270ab50f346c0236b891c9d8e006babb0c0a7f4d883b5f9a5a83b030f4ba43
+machine_hash: 036dae9e76e5de75ac201edce648095c22682add505d10fe8df1bd4740667667
 product: midjourney
 product_name: Midjourney
 record:
@@ -40,6 +40,12 @@ record:
   source_release: midjourney-2026-08-27-https-updates-midjourney-com-edit-model-for-v8-d8d62f6e
   source_type: midjourney_changelog
   theme: memory
+  theme_review:
+    rationale: Personalization profiles and references apply to generated output.
+    reviewed_on: '2026-11-10'
+    reviewer: Codex · archived-evidence semantic review
+    source_sha256: fb01eea69b23f23aa777a4b3be400fb44e81424f02cb813ae0c650980e0925f3
+    theme: memory
   title: Using personalization, moodboards and srefs…
   type: change
 related_changes:
@@ -60,6 +66,8 @@ type: change
 # Using personalization, moodboards and srefs…
 
 **Midjourney** · 2026-08-27 · [[Themes/memory|Memory and Personalization]] · [Official source](https://updates.midjourney.com/edit-model-for-v8/) · from [[Releases/Midjourney/midjourney-2026-08-27-https-updates-midjourney-com-edit-model-for-v8-d8d62f6e|Edit Model for V8]]
+
+Theme classification reviewed: 2026-11-10 · Codex · archived-evidence semantic review. This is not a capability launch-date review.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -89,7 +97,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-20 · ChatGPT · [[Changes/ChatGPT/2023-07-20-we-re-starting-to-roll-out-custom-instructions-giving-you-more-control-over-chat-37833c|Custom instructions are rolling out in beta]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-20 · ChatGPT · [[Changes/ChatGPT/2023-07-20-we-re-starting-to-roll-out-custom-instructions-giving-you-more-control-over-chat-37833c|Custom instructions are rolling out in beta]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

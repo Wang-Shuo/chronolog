@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: launch
-machine_hash: 084287d92d42eec98621469ce5607963969e9ea622d67b212546311fdaa303ee
+machine_hash: 6a2b85d39d5bc71d9c418d71ff5c0d94e09bf94a90afd97018fe9f3389e3c684
 product: replit
 product_name: Replit
 record:
@@ -67,6 +67,8 @@ type: change
 # Voice Mode
 
 **Replit** · 2026-06-19 · [[Themes/voice|Voice and Audio]] · Launch · [Official source](https://docs.replit.com/updates/2026/06/19/changelog) · from [[Releases/Replit/replit-2026-06-19-2026-06-19-ff036602|Replit updates — 2026-06-19]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -83,7 +85,6 @@ type: change
 - [[Changes/Replit/2026-06-19-new-mcp-servers-apollo-and-black-forest-labs|New MCP servers: Apollo and Black Forest Labs]] · Apps and Integrations
 - [[Changes/Replit/2026-06-19-use-replit-from-claude|Use Replit from Claude]] · Apps and Integrations
 - [[Changes/Replit/2026-06-19-invite-external-guests-to-enterprise-workspaces|Invite external guests to Enterprise workspaces]] · Enterprise and Administration
-- [[Changes/Replit/2026-06-19-agent|Agent]] · Agent Mode
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
@@ -96,7 +97,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

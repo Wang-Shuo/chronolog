@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: ecfa5b4cdb875b9e1d1efd15e54c29904ecfd309f8c69522b7cd7f6db61a68ba
+machine_hash: 1b2210450eb2a4625f8cadb8a7db3093c9df512369270841d32c6d3b2f5718c9
 product: raycast
 product_name: Raycast
 record:
@@ -69,6 +69,8 @@ type: change
 # AI Chat: Offer browser sign-in for MCP email links
 
 **Raycast** · 2026-10-29 · [[Themes/account-access|Account and Access]] · [Official source](https://www.raycast.com/changelog/ios/1-5-0) · from [[Releases/Raycast/raycast-2026-10-29-ios-1-5-0-079ff10a|Raycast ios 1.5.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -90,13 +92,13 @@ type: change
 ## Nearby in Account and Access
 
 - Earlier: 2026-10-29 · OpenClaw · [[Changes/OpenClaw/2026-10-29-google-sign-in-client-secrets-are-now-masked-in-console-and-log-tail-output-raw|Google sign-in client secrets are now masked in console and log-tail output]]
-- Later: 2026-10-30 · Claude Code · [[Changes/Claude Code/2026-10-30-improved-the-cloud-session-error-shown-while-a-request-refused-for-your-claude-a|Improved the cloud session error shown while a request refused for your claude.ai…]]
+- Later: 2026-10-30 · ChatGPT · [[Changes/ChatGPT/2026-10-30-account-switching-is-rolling-out-to-the-chatgpt-ios-and-android-apps-you-can-sta|Account switching on iOS and Android]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -1,24 +1,24 @@
 ---
 card_id: lovable-2026-07-09-29b478
 date: '2026-07-09'
-description: 'Lovable · 2026-07-09 · Enterprise and Administration: Public Lovable
-  profiles of Enterprise workspace members are now hidden by default. People outside
-  the…'
+description: 'Lovable · 2026-07-09 · Safety and Privacy: Public Lovable profiles of
+  Enterprise workspace members are now hidden by default. People outside the workspace
+  can…'
 diffusion:
-  first_in_tracked: '[[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export
-    members as CSV (for Enterprise Plans) Quickly download a list of the people…]]'
+  first_in_tracked: '[[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke
+    Application Access]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 2368
+  lag_days: 2172
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
-  theme: enterprise-admin
+  theme: safety-privacy
   tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 73bc05afdc8a93d3e939dd3478010f7aa567252704a98a184ca93b64f97e16ff
+machine_hash: aae5197bb8fd42447d2eb733b2c7f2ee3fc59ee9c047a724caafeb8993bef0d4
 product: lovable
 product_name: Lovable
 record:
@@ -49,19 +49,19 @@ record:
   slug: enterprise-member-profiles-are-now-private-by-default
   source_release: lovable-2026-07-09-2026-07-09-a1337b9a
   source_type: lovable_changelog
-  theme: enterprise-admin
+  theme: safety-privacy
+  theme_resolution: semantic-boundary-review-v1
   title: Enterprise member profiles are now private by default
   type: change
 related_changes:
-- '[[Changes/ChatGPT/2026-07-09-business-and-enterprise-customers-already-have-access-to-sites-starting-today-th|Business
-  and Enterprise customers already have access to Sites]]'
-- '[[Changes/ChatGPT/2026-07-09-on-web-and-mobile-enterprise-and-edu-workspaces-have-a-two-week-preview-period-w|On
-  web and mobile, Enterprise and Edu workspaces have a two-week preview period]]'
-- '[[Changes/ChatGPT/2026-07-09-in-enterprise-workspaces-public-publishing-is-off-by-default-and-must-be-enabled|In
-  Enterprise workspaces, public publishing is off by default and must be enabled…]]'
+- '[[Changes/HeyGen/2026-07-08-why-it-matters-d8b8a5|Why it matters]]'
+- '[[Changes/ChatGPT/2026-07-09-on-desktop-work-can-use-local-files-and-desktop-apps-with-your-permission-the-bu-1e4d11|On
+  desktop, Work can use local files and desktop apps with your permission]]'
+- '[[Changes/Codex CLI/2026-07-09-4-safety-and-privacy-changes-in-rust-v0-144-0|4
+  Safety and Privacy changes in rust-v0.144.0]]'
 source_release: '[[Releases/Lovable/lovable-2026-07-09-2026-07-09-a1337b9a|lovable-2026-07-09-2026-07-09-a1337b9a]]'
 source_type: lovable_changelog
-theme: enterprise-admin
+theme: safety-privacy
 title: Enterprise member profiles are now private by default
 type: change
 ---
@@ -69,7 +69,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # Enterprise member profiles are now private by default
 
-**Lovable** · 2026-07-09 · [[Themes/enterprise-admin|Enterprise and Administration]] · Launch · [Official source](https://docs.lovable.dev/changelog) · from [[Releases/Lovable/lovable-2026-07-09-2026-07-09-a1337b9a|Lovable updates — 2026-07-09]]
+**Lovable** · 2026-07-09 · [[Themes/safety-privacy|Safety and Privacy]] · Launch · [Official source](https://docs.lovable.dev/changelog) · from [[Releases/Lovable/lovable-2026-07-09-2026-07-09-a1337b9a|Lovable updates — 2026-07-09]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,21 +88,21 @@ type: change
 - [[Changes/Lovable/2026-07-09-app-connectors-dbt-semantic-layer-and-clickhouse|App connectors: dbt Semantic Layer and ClickHouse]] · Apps and Integrations
 - [[Changes/Lovable/2026-07-09-approve-connector-actions-before-they-run|Approve connector actions before they run]] · Apps and Integrations
 - [[Changes/Lovable/2026-07-09-connect-bigquery-with-your-google-account|Connect BigQuery with your Google account]] · Apps and Integrations
-- [[Changes/Lovable/2026-07-09-workspace-invitations-expire-after-30-days|Workspace invitations expire after 30 days]] · Account and Access
+- [[Changes/Lovable/2026-07-09-workspace-invitations-expire-after-30-days|Workspace invitations expire after 30 days]] · Enterprise and Administration
 - [[Changes/Lovable/2026-07-09-improved-image-gallery-in-the-files-tab|Improved image gallery in the Files tab]] · Editor Experience
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Enterprise and Administration
+## Nearby in Safety and Privacy
 
-- Earlier: 2026-07-09 · ChatGPT · [[Changes/ChatGPT/2026-07-09-in-enterprise-workspaces-public-publishing-is-off-by-default-and-must-be-enabled|In Enterprise workspaces, public publishing is off by default and must be enabled…]]
-- Later: 2026-07-10 · Devin · [[Changes/Devin/2026-07-10-this-release-also-includes-a-working-organization-filter-on-the-enterprise-sessi|This release also includes a working organization filter on the enterprise sessions…]]
+- Earlier: 2026-07-09 · Codex CLI · [[Changes/Codex CLI/2026-07-09-4-safety-and-privacy-changes-in-rust-v0-144-0|4 Safety and Privacy changes in rust-v0.144.0]]
+- Later: 2026-07-10 · Claude Code · [[Changes/Claude Code/2026-07-10-fixed-permission-prompt-tool-pointing-at-an-mcp-server-crashing-with-mcp-tool-no|Fixed --permission-prompt-tool pointing at an MCP server crashing…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

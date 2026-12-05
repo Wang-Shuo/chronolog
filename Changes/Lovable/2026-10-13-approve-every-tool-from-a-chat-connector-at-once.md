@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: fbaa01981ac8b27f95cb5a08419656773344b494bb09365d628a526a93a748c2
+machine_hash: e09b22c900b47c791585b88678680f8f67f361dc29029bd2c479b2cb87f245f9
 product: lovable
 product_name: Lovable
 record:
@@ -50,7 +50,8 @@ record:
   title: Approve every tool from a chat connector at once
   type: change
 related_changes:
-- '[[Changes/Cursor/2026-10-13-apps-for-your-stack|Apps for your stack]]'
+- '[[Changes/Cursor/2026-10-13-2-apps-and-integrations-changes-in-origin-app-marketplace|2
+  Apps and Integrations changes in Origin App Marketplace]]'
 - '[[Changes/Gemini/2026-10-13-an-easier-way-to-customize-how-gemini-works-for-you-and-more-connected-apps|An
   easier way to customize how Gemini works for you and more connected apps]]'
 - '[[Changes/GitHub Copilot CLI/2026-10-13-4-apps-and-integrations-changes-in-v1-0-97|4
@@ -66,6 +67,8 @@ type: change
 # Approve every tool from a chat connector at once
 
 **Lovable** · 2026-10-13 · [[Themes/apps-integrations|Apps and Integrations]] · Launch · [Official source](https://docs.lovable.dev/changelog) · from [[Releases/Lovable/lovable-2026-10-13-2026-10-13-315d8911|Lovable updates — 2026-10-13]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -93,7 +96,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

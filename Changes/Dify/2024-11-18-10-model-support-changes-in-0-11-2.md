@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 8db2a0ef670f216242265cf6c448e75b9f8cf297abf5c63eef10d97af661bc5e
+machine_hash: e82cf1656502d214c004e7ccd8c650b518f5333dd0833deaf62558c05f01618b
 product: dify
 product_name: Dify
 record:
@@ -62,8 +62,8 @@ record:
   title: 10 Model Support changes in 0.11.2
   type: change
 related_changes:
-- '[[Changes/Aider/2024-11-13-web-command-just-adds-the-page-to-the-chat-without-triggering-an-llm-response|/web
-  command just adds the page to the chat, without triggering an LLM response]]'
+- '[[Changes/Dify/2024-11-11-6-model-support-changes-in-0-11-1|6 Model Support changes
+  in 0.11.1]]'
 - '[[Changes/Ollama/2024-11-15-2-model-support-changes-in-v0-4-2|2 Model Support changes
   in v0.4.2]]'
 - '[[Changes/OpenHands/2024-11-15-add-a-general-utility-that-automatically-converts-function-calling-llm-requests|Add
@@ -79,6 +79,8 @@ type: change
 # 10 Model Support changes in 0.11.2
 
 **Dify** · 2024-11-18 · [[Themes/model-support|Model Support]] · Digest · [Official source](https://github.com/langgenius/dify/releases/tag/0.11.2) · from [[Releases/Dify/dify-2024-11-18-0-11-2-github-185892448-8c6602e8|v0.11.2]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -128,7 +130,7 @@ Source: https://github.com/langgenius/dify/releases/tag/0.11.2
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

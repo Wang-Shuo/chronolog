@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 81163c2a963c8ed7a90cd2fbd2ae2be5569374728f77c5f9851bb11c57b3f69d
+machine_hash: 9a9ade21fd90156569a5305a6da848dfeafe02e82561a9552fab321d905452a7
 product: suno
 product_name: Suno
 record:
@@ -64,6 +64,8 @@ type: change
 # Shareable custom models To share with your collaborators and riff on new ideas
 
 **Suno** · 2026-10-15 · [[Themes/model-support|Model Support]] · [Official source](https://suno.com/release-notes/collaboration-on-suno) · from [[Releases/Suno/suno-2026-10-15-e-collaboration-on-suno-74fcaa8f|Collaboration on Suno]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -88,7 +90,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

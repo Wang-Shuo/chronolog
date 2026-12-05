@@ -1,0 +1,12 @@
+{
+  "requested_bytes": 8388608,
+  "model": "mlx-community/Qwen3.5-27B-4bit",
+  "revision": "45797d2985a12c55e6473686e9ea91b95e959553",
+  "file": "model-00001-of-00003.safetensors",
+  "status": 206,
+  "received_bytes": 8388608,
+  "content_range": "bytes 0-8388607/5343270082",
+  "endpoint_host": "us.aws.cdn.hf.co",
+  "prefix_sha256": "7353c99b20feed5986a873bf97d55626a9621c498475af00a875ef7538e61037",
+  "elapsed_s": 14.579
+}

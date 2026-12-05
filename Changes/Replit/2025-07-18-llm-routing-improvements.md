@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 0939ad232df53da9059e3f897955373d2eaa6935d7aba6d3b036e474dedaf07b
+machine_hash: 83f010cfa153c456260f315164d427dea19da94b175365babb1459b1caaeb6f8
 product: replit
 product_name: Replit
 record:
@@ -60,6 +60,8 @@ type: change
 # LLM routing improvements
 
 **Replit** · 2025-07-18 · [[Themes/model-support|Model Support]] · Launch · [Official source](https://docs.replit.com/updates/2025/07/18/changelog) · from [[Releases/Replit/replit-2025-07-18-2025-07-18-829a891d|Replit updates — 2025-07-18]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -84,7 +86,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

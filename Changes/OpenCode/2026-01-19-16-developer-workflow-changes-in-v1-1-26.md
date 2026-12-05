@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 90f679fd2089bf1bd7cb8a3fe19793d2c9a8dddf8997bfd3508123cbc9858b7c
+machine_hash: 09d0f85ac87849988881183134c65a7f02dbaa09cf12c39fdccb10cd06d373c3
 product: opencode
 product_name: OpenCode
 record:
@@ -90,6 +90,8 @@ type: change
 # 16 Developer Workflow changes in v1.1.26
 
 **OpenCode** · 2026-01-19 · [[Themes/developer-workflow|Developer Workflow]] · Digest · [Official source](https://opencode.ai/changelog/v1.1.26) · from [[Releases/OpenCode/opencode-2026-01-19-v1-1-26-f8186a31|v1.1.26]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -134,7 +136,6 @@ Source: https://opencode.ai/changelog/v1.1.26
 ## Also in this release
 
 - [[Changes/OpenCode/2026-01-19-core-add-scheduler-and-cleanup-module|Core Add scheduler and cleanup module]] · Automation and Scheduling
-- [[Changes/OpenCode/2026-01-19-core-use-single-global-event-subscription-and-route-by-session-id-in-acp|Core Use single global event subscription and route by session ID in ACP]] · Pricing Model
 - [[Changes/OpenCode/2026-01-19-4-model-support-changes-in-v1-1-26|4 Model Support changes in v1.1.26]] · Model Support
 - [[Changes/OpenCode/2026-01-19-50-mobile-and-desktop-changes-in-v1-1-26|50 Mobile and Desktop changes in v1.1.26]] · Mobile and Desktop
 - [[Changes/OpenCode/2026-01-19-terminal-add-mouse-support-for-permission-buttons-in-tui|Terminal Add mouse support for permission buttons in TUI]] · Safety and Privacy
@@ -143,6 +144,7 @@ Source: https://opencode.ai/changelog/v1.1.26
 - [[Changes/OpenCode/2026-01-19-core-restore-persisted-model-and-agent-when-loading-acp-session|Core Restore persisted model and agent when loading ACP session]] · Agent Mode
 - [[Changes/OpenCode/2026-01-19-extensions-add-use-github-token-to-example|Extensions Add use_github_token to example]] · Apps and Integrations
 - [[Changes/OpenCode/2026-01-19-2-interface-experience-changes-in-v1-1-26|2 Interface Experience changes in v1.1.26]] · Interface Experience
+- [[Changes/OpenCode/2026-01-19-core-use-single-global-event-subscription-and-route-by-session-id-in-acp|Core Use single global event subscription and route by session ID in ACP]] · Other changes
 - [[Changes/OpenCode/2026-01-19-21-other-changes-in-v1-1-26|21 other changes in v1.1.26]] · Other changes
 <!-- chronolog:end -->
 
@@ -156,7 +158,7 @@ Source: https://opencode.ai/changelog/v1.1.26
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
+- Earliest classified record in the tracked set (unreviewed): 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

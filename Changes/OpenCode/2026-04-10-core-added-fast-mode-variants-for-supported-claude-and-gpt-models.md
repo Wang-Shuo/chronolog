@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 4068e45b44c7bf4c6ea75818166bcd05562cfd4f5c875978e9c166a2c859d8f0
+machine_hash: 2e9f7092dd5c291869d2e2208c217abfde1391d1a5781dc3c5a2e348ec2c9a4d
 product: opencode
 product_name: OpenCode
 record:
@@ -58,6 +58,8 @@ type: change
 # Core Added fast mode variants for supported Claude and GPT models
 
 **OpenCode** · 2026-04-10 · [[Themes/model-support|Model Support]] · [Official source](https://opencode.ai/changelog/v1.4.3) · from [[Releases/OpenCode/opencode-2026-04-10-v1-4-3-46044a32|v1.4.3]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -83,7 +85,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

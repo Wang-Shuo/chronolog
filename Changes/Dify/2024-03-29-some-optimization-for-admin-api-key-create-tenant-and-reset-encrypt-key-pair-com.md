@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 3c3db4808a664cdebdb2d67103de694e21e3186371504c144fc011239bf6fda6
+machine_hash: 5894867f5eb74b353c4974a13b10b4b6abff206523cfe49ac81e5db92ef1c415
 product: dify
 product_name: Dify
 record:
@@ -63,6 +63,8 @@ type: change
 # some optimization for admin api key, create tenant and reset-encrypt-key-pair command
 
 **Dify** · 2024-03-29 · [[Themes/developer-workflow|Developer Workflow]] · [Official source](https://github.com/langgenius/dify/releases/tag/0.5.11) · from [[Releases/Dify/dify-2024-03-29-0-5-11-github-149020454-9a9daff2|v0.5.11]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -90,7 +92,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
+- Earliest classified record in the tracked set (unreviewed): 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

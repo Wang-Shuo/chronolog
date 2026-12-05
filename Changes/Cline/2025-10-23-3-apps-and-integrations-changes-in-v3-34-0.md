@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 169dfc9970f00b3bad7dc72dd7bc54ee7ee67407f0b60b6e74ae2d89e2517e38
+machine_hash: dfc22c33e5fcfb091fdee9701674eef4538ce1aeec58acc17639a6778819ed5b
 product: cline
 product_name: Cline
 record:
@@ -44,7 +44,8 @@ record:
   title: 3 Apps and Integrations changes in v3.34.0
   type: change
 related_changes:
-- '[[Changes/ElevenLabs/2025-10-20-sdk-releases|SDK Releases]]'
+- '[[Changes/GitHub Copilot CLI/2025-10-18-enabled-github-mcp-server-in-prompt-mode|Enabled
+  GitHub MCP server in prompt mode]]'
 - '[[Changes/Dify/2025-10-22-12-apps-and-integrations-changes-in-1-9-2|12 Apps and
   Integrations changes in 1.9.2]]'
 - '[[Changes/Gemini CLI/2025-10-22-7-apps-and-integrations-changes-in-v0-10-0|7 Apps
@@ -60,6 +61,8 @@ type: change
 # 3 Apps and Integrations changes in v3.34.0
 
 **Cline** · 2025-10-23 · [[Themes/apps-integrations|Apps and Integrations]] · Digest · [Official source](https://github.com/cline/cline/releases/tag/v3.34.0) · from [[Releases/Cline/cline-2025-10-23-v3-34-0-github-256544591-4e449228|v3.34.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -94,7 +97,7 @@ Source: https://github.com/cline/cline/releases/tag/v3.34.0
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

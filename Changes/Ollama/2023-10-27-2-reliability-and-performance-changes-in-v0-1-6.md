@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 30be1f6858c0e0645510c30d39e5d52fce5bf4e9bb356f87992f3950b3a09d18
+machine_hash: ec1ff19579a4f9d72b3d87cc20666cc3b77a7ef419fe56b9dbfa4686b2182b08
 product: ollama
 product_name: Ollama
 record:
@@ -45,10 +45,10 @@ record:
   title: 2 Reliability and Performance changes in v0.1.6
   type: change
 related_changes:
+- '[[Changes/Ollama/2023-10-12-2-reliability-and-performance-changes-in-v0-1-2|2 Reliability
+  and Performance changes in v0.1.2]]'
 - '[[Changes/Ollama/2023-10-13-improved-gpu-allocation-for-older-gpus-to-fix-out-of-memory-errors|Improved
   GPU allocation for older GPUs to fix "out of memory" errors]]'
-- '[[Changes/Descript/2023-10-17-a-major-advancement-in-speed-quality-of-ai-speech|A
-  major advancement in speed & quality of AI speech]]'
 - '[[Changes/Ollama/2023-10-20-ollama-run-will-now-show-more-descriptive-errors-when-encountering-runtime-issue|ollama
   run will now show more descriptive errors when encountering runtime issues…]]'
 source_release: '[[Releases/Ollama/ollama-2023-10-27-v0-1-6-github-127004875-cc195255|ollama-2023-10-27-v0-1-6-github-127004875-cc195255]]'
@@ -62,6 +62,8 @@ type: change
 # 2 Reliability and Performance changes in v0.1.6
 
 **Ollama** · 2023-10-27 · [[Themes/reliability-performance|Reliability and Performance]] · Digest · [Official source](https://github.com/ollama/ollama/releases/tag/v0.1.6) · from [[Releases/Ollama/ollama-2023-10-27-v0-1-6-github-127004875-cc195255|v0.1.6]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -91,7 +93,7 @@ Source: https://github.com/ollama/ollama/releases/tag/v0.1.6
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 2870097e90c21145538f96d9c88be6069f504620faac57b593f141985b2ed9d5
+machine_hash: 24e57a8825da3694bbd074dd652e4aae1a6e90b798398df316657fdbc9bcd35c
 product: aider
 product_name: Aider
 record:
@@ -60,6 +60,8 @@ type: change
 # Encourage GPT to use language like "add files to the chat" to ask users…
 
 **Aider** · 2023-07-24 · [[Themes/safety-privacy|Safety and Privacy]] · [Official source](https://github.com/Aider-AI/aider/releases/tag/v0.10.1) · from [[Releases/Aider/aider-2023-07-24-v0-10-1-github-113366215-859a2687|v0.10.1]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -88,7 +90,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

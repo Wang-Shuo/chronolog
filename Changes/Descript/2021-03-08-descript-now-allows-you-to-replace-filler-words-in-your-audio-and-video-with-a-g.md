@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: a23271c5836a1ab4982f6f700692d4f797416592a4ae9ebe0131ae662c09b52c
+machine_hash: 2c65121154fe2cb91b9657d97b11c6c0d6964c45f97ae619ec12699b58bf721a
 product: descript
 product_name: Descript
 record:
@@ -47,12 +47,12 @@ record:
   title: Replace Filler Word with Gap Clip
   type: change
 related_changes:
+- '[[Changes/Descript/2020-11-17-descript-is-rolling-out-the-ability-to-add-free-members-to-your-drive-free-membe|New
+  Role: Free Drive Member]]'
 - '[[Changes/Descript/2020-12-17-descript-now-allows-you-to-add-uncommon-technical-or-commonly-misspelled-words-t|Transcription
   Glossary]]'
 - '[[Changes/Descript/2021-01-28-descript-now-officially-supports-the-transcription-glossary-when-submitting-live|Transcription
   Glossary Support for Live Transcription]]'
-- '[[Changes/Synthesia/2021-02-26-we-ve-released-text-overlays-shape-overlays-voice-only-clips-and-support-for-up|Add
-  Text/Shape Overlays and Voice-only Clips!]]'
 source_release: '[[Releases/Descript/descript-2021-03-08-60428bdd2d82b8399ebfbccc-9917c9ed|descript-2021-03-08-60428bdd2d82b8399ebfbccc-9917c9ed]]'
 source_type: canny_changelog
 theme: voice
@@ -64,6 +64,8 @@ type: change
 # Replace Filler Word with Gap Clip
 
 **Descript** · 2021-03-08 · [[Themes/voice|Voice and Audio]] · [Official source](https://feedback.descript.com/changelog/replace-filler-word-with-gap-clip) · from [[Releases/Descript/descript-2021-03-08-60428bdd2d82b8399ebfbccc-9917c9ed|Replace Filler Word with Gap Clip]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -79,14 +81,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Voice and Audio
 
-- Earlier: 2021-02-26 · Synthesia · [[Changes/Synthesia/2021-02-26-we-ve-released-text-overlays-shape-overlays-voice-only-clips-and-support-for-up|Add Text/Shape Overlays and Voice-only Clips!]]
+- Earlier: 2021-01-28 · Descript · [[Changes/Descript/2021-01-28-descript-now-officially-supports-the-transcription-glossary-when-submitting-live|Transcription Glossary Support for Live Transcription]]
 - Later: 2021-03-23 · Descript · [[Changes/Descript/2021-03-23-transcription-is-faster-than-ever-the-average-file-is-transcribed-about-30-faste|Faster Transcription Pipeline]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

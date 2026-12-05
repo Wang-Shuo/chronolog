@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 52b23fe6376d8208423f8c5ac4af317a9d0ae79ed26be43635c7557116335835
+machine_hash: 32eb5337bdcf3f38d99b61d0eb7477fe5e375157874aa6cf27aa027c0ac2ae05
 product: notion
 product_name: Notion
 record:
@@ -60,6 +60,8 @@ type: change
 # Take actions from mobile notifications
 
 **Notion** · 2024-02-26 · [[Themes/mobile-desktop|Mobile and Desktop]] · Launch · [Official source](https://www.notion.com/releases/2024-02-26) · from [[Releases/Notion/notion-2024-02-26-https-www-notion-com-releases-2024-02-26-e818fd56|Notion 2.38: Home]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -84,7 +86,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

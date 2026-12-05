@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: cbcb19280f75da409edd5e282ec62044fc7807adc2d2b2962a1f60a687543d23
+machine_hash: b63ffa737b24dbaccb8f7307c8f968311783ccdc452017e43b28b7f8845fb90e
 product: raycast
 product_name: Raycast
 record:
@@ -61,6 +61,8 @@ type: change
 # 2 Image Generation changes in Raycast macos-v1 1.76.0
 
 **Raycast** · 2024-06-06 · [[Themes/image-generation|Image Generation]] · Digest · [Official source](https://www.raycast.com/changelog/macos-v1/1-76-0) · from [[Releases/Raycast/raycast-2024-06-06-macos-v1-1-76-0-62bb1cf3|Raycast macos-v1 1.76.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -91,7 +93,7 @@ Source: https://www.raycast.com/changelog/macos-v1/1-76-0
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-06-26 · Descript · [[Changes/Descript/2023-06-26-text-to-image-generation|Text-to-image generation]]
+- Earliest classified record in the tracked set (unreviewed): 2023-06-26 · Descript · [[Changes/Descript/2023-06-26-text-to-image-generation|Text-to-image generation]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

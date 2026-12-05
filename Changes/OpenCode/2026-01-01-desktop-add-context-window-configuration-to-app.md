@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: e8021f2dbb10969ad1dd26e6c1c7da60ec2835c4a7d269fd4135fcb6d2eec5b7
+machine_hash: 777f0117cd2d2891cfe3fa4a10bccf2342b94e8b806abfa5e7ecc1ab78f15147
 product: opencode
 product_name: OpenCode
 record:
@@ -60,6 +60,8 @@ type: change
 # Desktop Add context window configuration to app
 
 **OpenCode** · 2026-01-01 · [[Themes/context-window|Context Window]] · [Official source](https://opencode.ai/changelog/v1.0.223) · from [[Releases/OpenCode/opencode-2026-01-01-v1-0-223-00deb836|v1.0.223 + 1]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,7 +89,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

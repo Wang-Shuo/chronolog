@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 95c31fa7e64b737f52a36f9fac2ebe5318411b85c340778963e89c93bd9af220
+machine_hash: 40ccc9aaa0a66b9cbdf082ad8cda44ba3accb1c79abdd817fddaa0f603d7ac28
 product: claude-code
 product_name: Claude Code
 record:
@@ -47,10 +47,10 @@ record:
     all tools)
   type: change
 related_changes:
+- '[[Changes/Ollama/2026-06-05-ollama-launch-omp-now-integrates-with-oh-my-pi-https-omp-sh-an-ai-coding-agent-w|ollama
+  launch omp now integrates with Oh My Pi((source link) an AI coding…]]'
 - '[[Changes/OpenCode/2026-06-05-2-apps-and-integrations-changes-in-v1-16-0|2 Apps
   and Integrations changes in v1.16.0]]'
-- '[[Changes/Replit/2026-06-05-build-data-apps-on-microsoft-fabric|Build data apps
-  on Microsoft Fabric]]'
 - '[[Changes/Replit/2026-06-05-integrations|Integrations]]'
 source_release: '[[Releases/Claude Code/claude-code-2026-06-06-v2-1-166-github-335118845-ef990727|claude-code-2026-06-06-v2-1-166-github-335118845-ef990727]]'
 source_type: github_releases
@@ -63,6 +63,8 @@ type: change
 # Added glob pattern support in deny rule tool-name position (`"*"` denies all tools)
 
 **Claude Code** · 2026-06-06 · [[Themes/apps-integrations|Apps and Integrations]] · [Official source](https://github.com/anthropics/claude-code/releases/tag/v2.1.166) · from [[Releases/Claude Code/claude-code-2026-06-06-v2-1-166-github-335118845-ef990727|v2.1.166]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -90,7 +92,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

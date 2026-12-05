@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 89e7259d705a9b73dbe3c304d8c21488489dbdc9e91d72ede9279c6d3110d7fe
+machine_hash: c759d94f4ebd3d4ecb28827765f4a9c37f6791530b222be290f0517e76690865
 product: recraft
 product_name: Recraft
 record:
@@ -61,6 +61,8 @@ type: change
 # **Sunburst** keeps edits consistent, so the details you didn't ask to change stay…
 
 **Recraft** · 2026-11-05 · [[Themes/editor-experience|Editor Experience]] · [Official source](https://feedback.recraft.ai/changelog/new-model-gpt-image-26) · from [[Releases/Recraft/recraft-2026-11-05-6aec9f24585bd295af54e6f0-4fab8898|New Model: GPT Image 2.6]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -73,7 +75,7 @@ type: change
 ## Also in this release
 
 - [[Changes/Recraft/2026-11-05-gpt-image-2-6-openai-s-newest-image-model-is-now-in-recraft-studio-in-two-versio|GPT Image 2.6, OpenAI's newest image model, is now in Recraft Studio in two versions]] · Model Support
-- [[Changes/Recraft/2026-11-05-generate-at-1k-or-2k-then-edit-upscale-or-vectorize-right-on-your-project-canvas|Generate at 1K or 2K, then edit, upscale, or vectorize right on your project canvas]] · Files and Data
+- [[Changes/Recraft/2026-11-05-generate-at-1k-or-2k-then-edit-upscale-or-vectorize-right-on-your-project-canvas|Generate at 1K or 2K, then edit, upscale, or vectorize right on your project canvas]] · Image Generation
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
@@ -86,7 +88,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

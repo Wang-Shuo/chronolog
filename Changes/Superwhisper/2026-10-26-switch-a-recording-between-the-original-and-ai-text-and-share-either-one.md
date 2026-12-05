@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 166b6c5961def4ab80a6f2bd34b6eb263bb3cb2dd5a45090343867de2884adbc
+machine_hash: a5d215441876a2e4ee2ca27aa73221b937390da494397dbdb0e550b1dfe6e400
 product: superwhisper
 product_name: Superwhisper
 record:
@@ -59,6 +59,8 @@ type: change
 # Switch a recording between the original and AI text, and share either one
 
 **Superwhisper** · 2026-10-26 · [[Themes/collaboration|Collaboration]] · [Official source](https://superwhisper.com/changelog?platform=android) · from [[Releases/Superwhisper/superwhisper-2026-10-26-android-0-6-e3f1c744|Superwhisper Android 0.6]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -85,7 +87,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
+- Earliest classified record in the tracked set (unreviewed): 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

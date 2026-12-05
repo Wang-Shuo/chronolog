@@ -1,9 +1,9 @@
 ---
-changes_count: 4
+changes_count: 3
 date: '2024-04-12'
-description: 'Suno release Profiles on 2024-04-12: 4 tracked changes across Account
-  and Access, Collaboration, Editor Experience, Music Generation'
-machine_hash: 3d5c3db7f8b6124ce2726783b926e4607e1ca6750c285d1fb35ce36507217e7c
+description: 'Suno release Profiles on 2024-04-12: 3 tracked changes across Account
+  and Access, Editor Experience, Music Generation'
+machine_hash: ec6812103b9440e0be6bd9aece5a5165e4415897a9567b26f21f8c23b2673bee
 product: suno
 product_name: Suno
 record:
@@ -41,7 +41,7 @@ version: '2024-04-12'
 <!-- chronolog:begin region="summary" -->
 We’re also excited to introduce Profiles, the new home for you and all of the songs you’ve created with Suno! Click the yellow banner at the top of https://suno.com/ or follow these steps to choose a display name and claim your handle:
 
-Tracked 4 cards from 6 candidate lines.
+Tracked 3 cards from 6 candidate lines.
 <!-- chronolog:end -->
 
 ## Change Cards
@@ -49,5 +49,4 @@ Tracked 4 cards from 6 candidate lines.
 - [[Changes/Suno/2024-04-12-we-re-also-excited-to-introduce-profiles-the-new-home-for-you-and-all-of-the-son|We’re also excited to introduce Profiles, the new home for you and all of the songs…]] · Music Generation
 - [[Changes/Suno/2024-04-12-2-click-edit-profile|2️⃣ Click Edit Profile]] · Editor Experience
 - [[Changes/Suno/2024-04-12-1-sign-in-and-click-your-avatar-in-the-bottom-left-on-desktop-or-the-menu-icon-i|1️⃣ Sign in, and click your avatar in the bottom left on desktop or the menu icon…]] · Account and Access
-- [[Changes/Suno/2024-04-12-5-click-save-you-can-now-share-your-suno-creations-with-the-world-more-easily|5️⃣ Click Save]] · Collaboration
 <!-- chronolog:end -->

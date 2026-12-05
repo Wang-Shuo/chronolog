@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: e81e9a4c5bd0029869460c7db2ac0518836d2240bb1ceecb93748f8f6da6b8d3
+machine_hash: ea778f25c51ec17b771a2cd843b40c589911407fb12525aeff214a00ea080ee6
 product: claude
 product_name: Claude
 record:
@@ -46,8 +46,8 @@ record:
   title: Enable Trusted Devices for Remote Control
   type: change
 related_changes:
-- '[[Changes/Lovable/2026-06-23-workspace-insights-for-enterprise-governance|Workspace
-  insights for Enterprise governance]]'
+- '[[Changes/Lovable/2026-06-23-set-up-okta-sso-and-scim-from-the-okta-app-catalog|Set
+  up Okta SSO and SCIM from the Okta app catalog]]'
 - '[[Changes/Devin/2026-06-24-add-enterprise-members-when-sso-is-required|Add Enterprise
   Members When SSO Is Required]]'
 - '[[Changes/Devin/2026-06-24-enterprise-wide-snapshot-build-schedule|Enterprise Wide
@@ -63,6 +63,8 @@ type: change
 # Enable Trusted Devices for Remote Control
 
 **Claude** · 2026-06-25 · [[Themes/enterprise-admin|Enterprise and Administration]] · Launch · [Official source](https://support.claude.com/en/articles/12138966-release-notes#h_d99d99e61a) · from [[Releases/Claude/claude-2026-06-25-2026-06-25-9cc4e699|Claude updates — 2026-06-25]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -85,7 +87,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
+- Earliest classified record in the tracked set (unreviewed): 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

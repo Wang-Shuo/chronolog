@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 7a24fe09fd567154cbac3acfd755eeb4be584e4972f56f6457d6a6d8f879c496
+machine_hash: be7264d859c092455afcae9ad3b0b39a4f46d3e2c9f5ea7cc06383e2806a8098
 product: heygen
 product_name: HeyGen
 record:
@@ -73,6 +73,8 @@ type: change
 # If you're building avatar agents, localization workflows, AI video tools, virtual…
 
 **HeyGen** · 2026-05-19 · [[Themes/multimodal|Multimodal Input]] · [Official source](https://heygen.noticeable.news/publications/avatar-v-is-now-available-via-api) · from [[Releases/HeyGen/heygen-2026-05-19-https-heygen-noticeable-news-publications-avatar-v-is-now-availa-f3941b43|Avatar V is now available via API]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -97,7 +99,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

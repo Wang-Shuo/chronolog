@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: b362c58c2a2511e2a3ca19e4a468b55fdbdbbf9198ea1014d3c604a57f02f851
+machine_hash: 8d464b4e1dae8bba1d7b23a8303991656ef26be5feacaf4f1a91c53a8f7f9ec2
 product: microsoft-365-copilot
 product_name: Microsoft 365 Copilot
 record:
@@ -74,6 +74,8 @@ type: change
 # AI-generated survey insights with Copilot Highlights [Web] (Viva Glint)
 
 **Microsoft 365 Copilot** · 2026-05-05 · [[Themes/reliability-performance|Reliability and Performance]] · Launch · [Official source](https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes#may-5-2026) · from [[Releases/Microsoft 365 Copilot/microsoft-365-copilot-2026-05-05-2026-05-05-1546c5f0|Microsoft 365 Copilot updates — 2026-05-05]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -100,7 +102,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: b4422785f5fb363409dcc3370d23568f79e520381d1c3e488ce47f41564a1287
+machine_hash: 009f567bb715d53c6012d714cee55f1455836e44be72818d6d056a12d9b49a97
 product: lovable
 product_name: Lovable
 record:
@@ -47,11 +47,12 @@ record:
   title: Connect MCP servers from a registry
   type: change
 related_changes:
-- '[[Changes/ElevenLabs/2026-08-10-mcp-server|MCP Server]]'
+- '[[Changes/Claude Code/2026-08-08-3-apps-and-integrations-changes-in-v2-1-225|3
+  Apps and Integrations changes in v2.1.225]]'
+- '[[Changes/Cline/2026-08-09-2-apps-and-integrations-changes-in-v4-1-7|2 Apps and
+  Integrations changes in v4.1.7]]'
 - '[[Changes/GitHub Copilot CLI/2026-08-10-3-apps-and-integrations-changes-in-v1-0-79|3
   Apps and Integrations changes in v1.0.79]]'
-- '[[Changes/Lovable/2026-08-10-agent-integrations-for-workspace-published-apps|Agent
-  integrations for workspace-published apps]]'
 source_release: '[[Releases/Lovable/lovable-2026-08-10-2026-08-10-3c63678b|lovable-2026-08-10-2026-08-10-3c63678b]]'
 source_type: lovable_changelog
 theme: apps-integrations
@@ -63,6 +64,8 @@ type: change
 # Connect MCP servers from a registry
 
 **Lovable** · 2026-08-10 · [[Themes/apps-integrations|Apps and Integrations]] · Launch · [Official source](https://docs.lovable.dev/changelog) · from [[Releases/Lovable/lovable-2026-08-10-2026-08-10-3c63678b|Lovable updates — 2026-08-10]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -75,7 +78,7 @@ type: change
 ## Also in this release
 
 - [[Changes/Lovable/2026-08-10-security-scan-setting-removed-from-workspace-settings|Security scan setting removed from workspace settings]] · Safety and Privacy
-- [[Changes/Lovable/2026-08-10-agent-integrations-for-workspace-published-apps|Agent integrations for workspace-published apps]] · Apps and Integrations
+- [[Changes/Lovable/2026-08-10-agent-integrations-for-workspace-published-apps|Agent integrations for workspace-published apps]] · Account and Access
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
@@ -88,7 +91,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

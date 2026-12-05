@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 0bf5e381634db49524a1bff24a7922b958dda1b5472ac35fb9a7774b73d9b5e7
+machine_hash: 9bd027b1900c9d8c6a774dda052ebbe43e0b87960b60c9378b99e28848065352
 product: ollama
 product_name: Ollama
 record:
@@ -61,6 +61,8 @@ type: change
 # Experimental image generation has been temporarily removed
 
 **Ollama** · 2026-08-04 · [[Themes/image-generation|Image Generation]] · [Official source](https://github.com/ollama/ollama/releases/tag/v0.32.6) · from [[Releases/Ollama/ollama-2026-08-04-v0-32-6-github-365064807-43cc54ab|v0.32.6]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -88,7 +90,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-06-26 · Descript · [[Changes/Descript/2023-06-26-text-to-image-generation|Text-to-image generation]]
+- Earliest classified record in the tracked set (unreviewed): 2023-06-26 · Descript · [[Changes/Descript/2023-06-26-text-to-image-generation|Text-to-image generation]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

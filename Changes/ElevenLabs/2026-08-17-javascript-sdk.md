@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: de63a90415f0202619e90efe45c0ba5e962d1c2ce7aaba7b8ba8b00deaec8de1
+machine_hash: a3c69d90f8f02b94cb27c50d8b65983d9c41f5adf3530f6f61abdd6e3f9c91f5
 product: elevenlabs
 product_name: ElevenLabs
 record:
@@ -66,6 +66,8 @@ type: change
 # JavaScript SDK
 
 **ElevenLabs** · 2026-08-17 · [[Themes/multimodal|Multimodal Input]] · Launch · [Official source](https://elevenlabs.io/docs/changelog/2026/8/17) · from [[Releases/ElevenLabs/elevenlabs-2026-08-17-2026-08-17-6196d42b|ElevenLabs updates — 2026-08-17]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -80,7 +82,6 @@ type: change
 - [[Changes/ElevenLabs/2026-08-17-python-sdk|Python SDK]] · Multimodal Input
 - [[Changes/ElevenLabs/2026-08-17-elevencreative|ElevenCreative]] · Editor Experience
 - [[Changes/ElevenLabs/2026-08-17-packages|Packages]] · Voice and Audio
-- [[Changes/ElevenLabs/2026-08-17-sdk-releases|SDK Releases]] · Apps and Integrations
 - [[Changes/ElevenLabs/2026-08-17-elevenagents|ElevenAgents]] · Agent Mode
 - [[Changes/ElevenLabs/2026-08-17-elevencreative-fd6a14|ElevenCreative]] · Multimodal Input
 - [[Changes/ElevenLabs/2026-08-17-elevenagents-fdc84e|ElevenAgents]] · Agent Mode
@@ -96,7 +97,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 20efbc2e3e2d459e2dac274e8329b96f14c60e86b387de007d26634ad5c1a54c
+machine_hash: 61eec141e9c1f4333847ed7cf726463c2d45645e5622ef0fe7723f8ea19ce9a5
 product: recraft
 product_name: Recraft
 record:
@@ -58,6 +58,8 @@ type: change
 # Refine paths directly on the canvas
 
 **Recraft** · 2026-07-23 · [[Themes/file-data|Files and Data]] · [Official source](https://feedback.recraft.ai/changelog/edit-vectors-directly-in-recraft-studio) · from [[Releases/Recraft/recraft-2026-07-23-6a6cfa3f2b7abb7347e58b76-0728cb37|Edit vectors directly in Recraft Studio]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -82,7 +84,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-in-document-export-there-s-a-field-where-the-user-can-add-the-number-of-seconds|Timecode offset]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-in-document-export-there-s-a-field-where-the-user-can-add-the-number-of-seconds|Timecode offset]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: b96ab92109b534a1706bfa7fee0a38780c5867b44f2904e98991e6be5eb5ec62
+machine_hash: 124071fc5fa17be56338a5f0aa7aff4095cf5c048343420a85c336bcd5253bce
 product: cline
 product_name: Cline
 record:
@@ -58,6 +58,8 @@ type: change
 # Add `/compact` command
 
 **Cline** · 2025-04-25 · [[Themes/developer-workflow|Developer Workflow]] · [Official source](https://github.com/cline/cline/releases/tag/v3.13.3) · from [[Releases/Cline/cline-2025-04-25-v3-13-3-github-214884660-e3a92d9b|v3.13.3]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -84,7 +86,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
+- Earliest classified record in the tracked set (unreviewed): 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

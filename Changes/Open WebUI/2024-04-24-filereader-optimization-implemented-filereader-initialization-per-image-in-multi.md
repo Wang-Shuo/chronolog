@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 732afe99312b7ea5b8eba5aa4e114c39a094e1fa62cc0796173da7b18466d6de
+machine_hash: 30656f6fec69946ef9d66f48965b781b1f4d3ad5f999352e8d67f7e434b2d812
 product: open-webui
 product_name: Open WebUI
 record:
@@ -44,10 +44,9 @@ record:
   title: "**\U0001F4DC FileReader Optimization**"
   type: change
 related_changes:
+- '[[Changes/Suno/2024-04-12-2-click-edit-profile|2️⃣ Click Edit Profile]]'
 - '[[Changes/Dify/2024-04-16-3-editor-experience-changes-in-0-6-3|3 Editor Experience
   changes in 0.6.3]]'
-- '[[Changes/Superwhisper/2024-04-19-rename-speakers-tab-to-segments|Rename speakers
-  tab to Segments]]'
 - '[[Changes/Aider/2024-04-24-allow-repo-map-for-whole-edit-format|Allow repo map
   for "whole" edit format]]'
 source_release: '[[Releases/Open WebUI/open-webui-2024-04-24-v0-1-121-github-152683529-10530e03|open-webui-2024-04-24-v0-1-121-github-152683529-10530e03]]'
@@ -61,6 +60,8 @@ type: change
 # **📜 FileReader Optimization**
 
 **Open WebUI** · 2024-04-24 · [[Themes/editor-experience|Editor Experience]] · [Official source](https://github.com/open-webui/open-webui/releases/tag/v0.1.121) · from [[Releases/Open WebUI/open-webui-2024-04-24-v0-1-121-github-152683529-10530e03|v0.1.121]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,7 +88,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

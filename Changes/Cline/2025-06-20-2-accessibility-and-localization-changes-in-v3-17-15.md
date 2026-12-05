@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 15b8d97bba3dedad235abcc539d873e4ac6fb3e3e4e98580da540b663e5bfc74
+machine_hash: 6d8bf11a5b6fdad5b64c87dd36a819e600fbcb9980dccce19e466df2aada72be
 product: cline
 product_name: Cline
 record:
@@ -61,6 +61,8 @@ type: change
 # 2 Accessibility and Localization changes in v3.17.15
 
 **Cline** · 2025-06-20 · [[Themes/accessibility-localization|Accessibility and Localization]] · Digest · [Official source](https://github.com/cline/cline/releases/tag/v3.17.15) · from [[Releases/Cline/cline-2025-06-20-v3-17-15-github-226774542-7d02d01d|v3.17.15]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -89,7 +91,7 @@ Source: https://github.com/cline/cline/releases/tag/v3.17.15
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-11-19 · Raycast · [[Changes/Raycast/2020-11-19-improved-searching-for-localized-application-and-preference-names|Improved searching for localized application and preference names]]
+- Earliest classified record in the tracked set (unreviewed): 2020-11-19 · Raycast · [[Changes/Raycast/2020-11-19-improved-searching-for-localized-application-and-preference-names|Improved searching for localized application and preference names]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

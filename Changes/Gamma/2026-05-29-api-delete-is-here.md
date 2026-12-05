@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: bc2a9902e6706a6c124c0d957c03964d15f82052aef0b8f78b2ab3177a1fcb0d
+machine_hash: a76ba2ee81e3eb2ab23ec9217570b2c535cf7be6b9f83eb964f583d47a1470c1
 product: gamma
 product_name: Gamma
 record:
@@ -59,6 +59,8 @@ type: change
 # API delete is here
 
 **Gamma** · 2026-05-29 · [[Themes/enterprise-admin|Enterprise and Administration]] · Launch · [Official source](https://ideas.gamma.app/changelog/whats-new-in-gamma-may-29) · from [[Releases/Gamma/gamma-2026-05-29-6a0c9b3c7fd2e7ae2339a213-8ddc732b|What's New in Gamma  /  May 29]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -78,13 +80,13 @@ type: change
 ## Nearby in Enterprise and Administration
 
 - Earlier: 2026-05-26 · Codex CLI · [[Changes/Codex CLI/2026-05-26-23736-add-new-enterprise-requirement-gate-adams-oai|♯23736 Add new enterprise requirement gate @adams-oai]]
-- Later: 2026-05-29 · Replit · [[Changes/Replit/2026-05-29-teams-and-enterprise|Teams and Enterprise]]
+- Later: 2026-05-29 · Replit · [[Changes/Replit/2026-05-29-upgrade-to-enterprise-without-leaving-replit|Upgrade to Enterprise without leaving Replit]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
+- Earliest classified record in the tracked set (unreviewed): 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

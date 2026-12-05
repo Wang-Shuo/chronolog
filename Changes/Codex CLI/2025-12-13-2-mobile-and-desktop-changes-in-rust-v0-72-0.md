@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: b64008fbeb6702015232a31544c3a8f18e70de0656ca0eb19cec1287c73e9de6
+machine_hash: 63a9e8f0ec30a34893aec54449e8c1c1d376229215f56196a3630785e7d2ee15
 product: codex-cli
 product_name: Codex CLI
 record:
@@ -43,7 +43,7 @@ record:
   title: 2 Mobile and Desktop changes in rust-v0.72.0
   type: change
 related_changes:
-- '[[Changes/ElevenLabs/2025-12-08-ios-sdk|iOS SDK]]'
+- '[[Changes/ElevenLabs/2025-12-08-android-sdk|Android SDK]]'
 - '[[Changes/Codex CLI/2025-12-09-4-mobile-and-desktop-changes-in-rust-v0-66-0|4 Mobile
   and Desktop changes in rust-v0.66.0]]'
 - '[[Changes/Lovable/2025-12-10-chat-suggestions-on-mobile|Chat suggestions on mobile]]'
@@ -58,6 +58,8 @@ type: change
 # 2 Mobile and Desktop changes in rust-v0.72.0
 
 **Codex CLI** · 2025-12-13 · [[Themes/mobile-desktop|Mobile and Desktop]] · Digest · [Official source](https://github.com/openai/codex/releases/tag/rust-v0.72.0) · from [[Releases/Codex CLI/codex-cli-2025-12-13-rust-v0-72-0-github-270052666-cf6fbee8|0.72.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -83,13 +85,13 @@ Source: https://github.com/openai/codex/releases/tag/rust-v0.72.0
 ## Nearby in Mobile and Desktop
 
 - Earlier: 2025-12-10 · Lovable · [[Changes/Lovable/2025-12-10-chat-suggestions-on-mobile|Chat suggestions on mobile]]
-- Later: 2025-12-15 · ElevenLabs · [[Changes/ElevenLabs/2025-12-15-android-sdk|Android SDK]]
+- Later: 2025-12-18 · Codex CLI · [[Changes/Codex CLI/2025-12-18-8084-chore-ci-drop-homebrew-origin-main-workaround-for-macos-runners|♯8084 chore(ci): drop Homebrew origin/main workaround for macOS runners]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

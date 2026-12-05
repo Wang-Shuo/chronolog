@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: c77e9e8853388419c9e847cdcb1b6407c6382facf5dbd420e8305092e1510d93
+machine_hash: 78dfeb41df8813ab175721e35bf2f8cc611fded8e5b9df0b07e21c1b840c57df
 product: midjourney
 product_name: Midjourney
 record:
@@ -42,6 +42,12 @@ record:
   source_release: midjourney-2024-12-16-https-updates-midjourney-com-profiles-and-moodboards-ababbfd3
   source_type: midjourney_changelog
   theme: memory
+  theme_review:
+    rationale: Multiple personalization profiles and moodboards customize later generation.
+    reviewed_on: '2026-11-10'
+    reviewer: Codex · archived-evidence semantic review
+    source_sha256: 0b8df49661c48cccbc507bfc1aef725cbfdd01b0d9193407737a1123d951c50c
+    theme: memory
   title: Flagship features
   type: change
 related_changes:
@@ -62,6 +68,8 @@ type: change
 # Flagship features
 
 **Midjourney** · 2024-12-16 · [[Themes/memory|Memory and Personalization]] · Launch · [Official source](https://updates.midjourney.com/profiles-and-moodboards/) · from [[Releases/Midjourney/midjourney-2024-12-16-https-updates-midjourney-com-profiles-and-moodboards-ababbfd3|Profiles and Moodboards]]
+
+Theme classification reviewed: 2026-11-10 · Codex · archived-evidence semantic review. This is not a capability launch-date review.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -91,7 +99,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-20 · ChatGPT · [[Changes/ChatGPT/2023-07-20-we-re-starting-to-roll-out-custom-instructions-giving-you-more-control-over-chat-37833c|Custom instructions are rolling out in beta]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-20 · ChatGPT · [[Changes/ChatGPT/2023-07-20-we-re-starting-to-roll-out-custom-instructions-giving-you-more-control-over-chat-37833c|Custom instructions are rolling out in beta]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: d4eb09bfed2bb8775ea3ba87cdd93d5bc0664bff464965018ab1e51d63ad4bbc
+machine_hash: 75e7185de3f6ee0ab3bb86544a8cf6be05612623a85a43720ee7db25690e6c27
 product: aider
 product_name: Aider
 record:
@@ -59,6 +59,8 @@ type: change
 # 2 Reliability and Performance changes in v0.71.0
 
 **Aider** · 2025-01-10 · [[Themes/reliability-performance|Reliability and Performance]] · Digest · [Official source](https://github.com/Aider-AI/aider/releases/tag/v0.71.0) · from [[Releases/Aider/aider-2025-01-10-v0-71-0-github-194204140-359c53f2|Aider v0.71.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -92,7 +94,7 @@ Source: https://github.com/Aider-AI/aider/releases/tag/v0.71.0
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

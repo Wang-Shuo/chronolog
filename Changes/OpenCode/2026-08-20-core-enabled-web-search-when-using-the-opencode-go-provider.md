@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: dc2587d4d240cc7f67168f92aa44948ed6f972d48b36b6fef86c2c811c0f561d
+machine_hash: 245a6d26738ab33f6a26bc0692b57cfacc0aa42e5a5c7a279fd664c2c83a3218
 product: opencode
 product_name: OpenCode
 record:
@@ -58,6 +58,8 @@ type: change
 # Core Enabled web search when using the OpenCode Go provider
 
 **OpenCode** · 2026-08-20 · [[Themes/search-browsing|Search and Browsing]] · [Official source](https://opencode.ai/changelog/v1.18.19) · from [[Releases/OpenCode/opencode-2026-08-20-v1-18-19-508fcbd5|v1.18.19]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -85,7 +87,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-05-28 · Descript · [[Changes/Descript/2020-05-28-added-ability-to-batch-delete-ignore-search-results|Added ability to batch delete/ignore search results]]
+- Earliest classified record in the tracked set (unreviewed): 2020-05-28 · Descript · [[Changes/Descript/2020-05-28-added-ability-to-batch-delete-ignore-search-results|Added ability to batch delete/ignore search results]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

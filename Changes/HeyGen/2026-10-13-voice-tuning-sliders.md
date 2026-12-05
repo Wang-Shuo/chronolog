@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: launch
-machine_hash: ff6e7b33a6fce2899eeceaf0b40c91844a699837145b38d17ca8e69375abcb1d
+machine_hash: f686870debbe1172ec54c7e5263ae8cf4f8b7555bbeb0637ae5c3e416cf3ee27
 product: heygen
 product_name: HeyGen
 record:
@@ -51,6 +51,12 @@ record:
   source_release: heygen-2026-10-13-https-heygen-noticeable-news-publications-october-2026-enterpris-4784ae14
   source_type: heygen_changelog
   theme: voice
+  theme_review:
+    rationale: The archived excerpt supports this product/theme scope.
+    reviewed_on: '2026-11-10'
+    reviewer: Codex · archived-evidence semantic review
+    source_sha256: d1e45752edbd1d94233c633aca2d6417a9acf66ad785619558a0a18bbaa276ed
+    theme: voice
   title: Voice-tuning sliders
   type: change
 related_changes:
@@ -71,6 +77,8 @@ type: change
 # Voice-tuning sliders
 
 **HeyGen** · 2026-10-13 · [[Themes/voice|Voice and Audio]] · Launch · [Official source](https://heygen.noticeable.news/publications/october-2026-enterprise-web-releases) · from [[Releases/HeyGen/heygen-2026-10-13-https-heygen-noticeable-news-publications-october-2026-enterpris-4784ae14|October 2026 Enterprise Web Releases]]
+
+Theme classification reviewed: 2026-11-10 · Codex · archived-evidence semantic review. This is not a capability launch-date review.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -118,7 +126,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 430eb4413f5a4b1188b9000bdd00096e0ea74367f831d8ae28086d61b95960f6
+machine_hash: 412b6be1477f7f69d08f53e63e70a66c4295d2bf58759b121571bd44d74dd95c
 product: microsoft-365-copilot
 product_name: Microsoft 365 Copilot
 record:
@@ -62,6 +62,8 @@ type: change
 # Contextual nudges in Edge offer quick page summaries in Copilot Chat…
 
 **Microsoft 365 Copilot** · 2026-05-05 · [[Themes/editor-experience|Editor Experience]] · Launch · [Official source](https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes#may-5-2026) · from [[Releases/Microsoft 365 Copilot/microsoft-365-copilot-2026-05-05-2026-05-05-1546c5f0|Microsoft 365 Copilot updates — 2026-05-05]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -88,7 +90,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

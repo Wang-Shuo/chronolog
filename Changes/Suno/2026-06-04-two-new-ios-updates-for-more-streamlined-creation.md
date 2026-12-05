@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 36ff5d76a3ac5913b1f082644dd0ffd0297f88ea5abf0caf893f263082cdd673
+machine_hash: 59276bda6d6dcf52f65e119737fc51422ba3712fde7845a19605de7c0aedb4f8
 product: suno
 product_name: Suno
 record:
@@ -60,6 +60,8 @@ type: change
 # Two new iOS updates for more streamlined creation
 
 **Suno** · 2026-06-04 · [[Themes/mobile-desktop|Mobile and Desktop]] · [Official source](https://suno.com/release-notes/share-from-ios-notes-and-voice-memos) · from [[Releases/Suno/suno-2026-06-04-e-share-from-ios-notes-and-voice-memos-341538e7|Share from iOS Notes and Voice Memos]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -85,7 +87,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

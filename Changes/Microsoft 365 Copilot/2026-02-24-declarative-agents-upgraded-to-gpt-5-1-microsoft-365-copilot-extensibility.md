@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 367b09fdd65a035aa422eb2dd99e9e6e570485eda80a2e65b873553bf8672c19
+machine_hash: 3c7ed3f5640f3251d95625d3b7387d43ca73eaa28c12bcd8039a216b921551e0
 product: microsoft-365-copilot
 product_name: Microsoft 365 Copilot
 record:
@@ -73,6 +73,8 @@ type: change
 # Declarative agents upgraded to GPT-5.1 (Microsoft 365 Copilot extensibility)
 
 **Microsoft 365 Copilot** · 2026-02-24 · [[Themes/model-support|Model Support]] · Launch · [Official source](https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes#february-24-2026) · from [[Releases/Microsoft 365 Copilot/microsoft-365-copilot-2026-02-24-2026-02-24-b56af4f2|Microsoft 365 Copilot updates — 2026-02-24]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -89,11 +91,11 @@ type: change
 - [[Changes/Microsoft 365 Copilot/2026-02-24-connect-copilot-with-veeva-web-microsoft-365-copilot-extensibility|Connect Copilot with Veeva Web (Microsoft 365 Copilot extensibility)]] · Apps and Integrations
 - [[Changes/Microsoft 365 Copilot/2026-02-24-copilot-studio-agent-report-enhancements-web-windows-mac-viva-insights|Copilot Studio agent report enhancements Web, Windows, Mac (Viva Insights)]] · Agent Mode
 - [[Changes/Microsoft 365 Copilot/2026-02-24-embedded-knowledge-support-for-declarative-agents-web-microsoft-365-copilot-exte|Embedded knowledge support for declarative agents…]] · Agent Mode
-- [[Changes/Microsoft 365 Copilot/2026-02-24-out-of-box-filter-support-for-data-sources-in-copilot-search-web-microsoft-365-c|Out-of-box filter support for data sources in Copilot Search…]] · Enterprise and Administration
+- [[Changes/Microsoft 365 Copilot/2026-02-24-out-of-box-filter-support-for-data-sources-in-copilot-search-web-microsoft-365-c|Out-of-box filter support for data sources in Copilot Search…]] · Search and Browsing
 - [[Changes/Microsoft 365 Copilot/2026-02-24-scope-grounding-for-declarative-agents-to-specific-data-sources-windows-web-micr|Scope grounding for declarative agents to specific data sources Windows…]] · Agent Mode
 - [[Changes/Microsoft 365 Copilot/2026-02-24-use-copilot-to-get-a-detailed-and-contextual-explanation-web-windows-mac-powerpo|Use Copilot to get a detailed and contextual explanation Web, Windows, Mac (PowerPoint)]] · Presentation Creation
 - [[Changes/Microsoft 365 Copilot/2026-02-24-connect-copilot-with-jira-data-center-to-manage-engineering-tasks-web-microsoft|Connect Copilot with Jira Data Center to manage engineering tasks…]] · Apps and Integrations
-- [[Changes/Microsoft 365 Copilot/2026-02-24-connect-copilot-with-monday-com-to-track-work-and-team-progress-web-microsoft-36|Connect Copilot with Monday.com to track work and team progress…]] · Collaboration
+- [[Changes/Microsoft 365 Copilot/2026-02-24-connect-copilot-with-monday-com-to-track-work-and-team-progress-web-microsoft-36|Connect Copilot with Monday.com to track work and team progress…]] · Apps and Integrations
 - [[Changes/Microsoft 365 Copilot/2026-02-24-connect-copilot-with-azure-file-share-web-microsoft-365-copilot-extensibility|Connect Copilot with Azure File Share Web (Microsoft 365 Copilot extensibility)]] · Apps and Integrations
 <!-- chronolog:end -->
 
@@ -107,7 +109,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

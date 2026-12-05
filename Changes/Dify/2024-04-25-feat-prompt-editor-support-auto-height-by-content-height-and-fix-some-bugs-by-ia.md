@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: d44beee5490143065147baace4f27def9f909982f00b519253381dbbc7bec4d3
+machine_hash: bd3b96f453f13bfa6379865bf2308bfde34178055234892af82ada991ed5abf4
 product: dify
 product_name: Dify
 record:
@@ -43,8 +43,8 @@ record:
   title: 'feat: prompt editor support auto height by content height and fix some bugs'
   type: change
 related_changes:
-- '[[Changes/Superwhisper/2024-04-19-rename-speakers-tab-to-segments|Rename speakers
-  tab to Segments]]'
+- '[[Changes/Dify/2024-04-16-3-editor-experience-changes-in-0-6-3|3 Editor Experience
+  changes in 0.6.3]]'
 - '[[Changes/Aider/2024-04-24-allow-repo-map-for-whole-edit-format|Allow repo map
   for "whole" edit format]]'
 - "[[Changes/Open WebUI/2024-04-24-filereader-optimization-implemented-filereader-initialization-per-image-in-multi|\U0001F4DC
@@ -60,6 +60,8 @@ type: change
 # feat: prompt editor support auto height by content height and fix some bugs
 
 **Dify** · 2024-04-25 · [[Themes/editor-experience|Editor Experience]] · [Official source](https://github.com/langgenius/dify/releases/tag/0.6.5) · from [[Releases/Dify/dify-2024-04-25-0-6-5-github-152778461-0e2655b1|v0.6.5]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -90,7 +92,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 88800300fa90eba62b0f03623bd04975b5aea1ec4b66b1cb1582b160f73fdb20
+machine_hash: 12d5707951e17f534ccb7f948876565fd32b987aa0ebfacb458e4c27e9ea952e
 product: descript
 product_name: Descript
 record:
@@ -58,6 +58,8 @@ type: change
 # 2 Interface Experience changes in Release roundup—November 6, 2026
 
 **Descript** · 2026-11-06 · [[Themes/interface-experience|Interface Experience]] · Digest · [Official source](https://feedback.descript.com/changelog/release-roundupnovember-6-2026) · from [[Releases/Descript/descript-2026-11-06-6aee4d89b5b0a5f95c0b0cc2-f54c26f4|Release roundup—November 6, 2026]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -101,7 +103,7 @@ Source: https://feedback.descript.com/changelog/release-roundupnovember-6-2026
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

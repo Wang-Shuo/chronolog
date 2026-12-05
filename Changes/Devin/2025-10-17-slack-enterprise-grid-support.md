@@ -1,24 +1,23 @@
 ---
 card_id: devin-2025-10-17-3bef9e
 date: '2025-10-17'
-description: 'Devin · 2025-10-17 · Enterprise and Administration: Full support for
-  Slack Enterprise Grid deployments, enabling larger enterprises to use Devin with
-  their…'
+description: 'Devin · 2025-10-17 · Apps and Integrations: Full support for Slack Enterprise
+  Grid deployments, enabling larger enterprises to use Devin with their Slack…'
 diffusion:
-  first_in_tracked: '[[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export
-    members as CSV (for Enterprise Plans) Quickly download a list of the people…]]'
+  first_in_tracked: '[[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If
+    you have a recording with each speaker with a different microphone, or saved…]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 2103
+  lag_days: 2499
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
-  theme: enterprise-admin
+  theme: apps-integrations
   tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 7054ee58c52f76277ff46a64c66e4496304b21fbfd37584db21419010d4fea64
+machine_hash: bc926c67838b7628eb4b147cb24bab7b27c9354a9dc61e5d9be409adc271ce48
 product: devin
 product_name: Devin
 record:
@@ -41,17 +40,26 @@ record:
   slug: slack-enterprise-grid-support
   source_release: devin-2025-10-17-2025-10-17-32d063da
   source_type: devin_changelog
-  theme: enterprise-admin
+  theme: apps-integrations
+  theme_resolution: semantic-boundary-review-v1
+  theme_review:
+    rationale: Slack Enterprise Grid is the integrated platform, not an administrative
+      control.
+    reviewed_on: '2026-11-10'
+    reviewer: Codex · archived-evidence semantic review
+    source_sha256: a51049b09e0f2797f0c109e6a6ced30a87052fa3ac58768e7122d1f17c9989a0
+    theme: apps-integrations
   title: Slack Enterprise Grid Support
   type: change
 related_changes:
-- '[[Changes/Devin/2025-10-10-enterprise-knowledge-management|Enterprise Knowledge
-  Management]]'
-- '[[Changes/Devin/2025-10-10-enterprise-playbooks|Enterprise Playbooks]]'
-- '[[Changes/Replit/2025-10-10-teams-and-enterprise|Teams and Enterprise]]'
+- '[[Changes/Cline/2025-10-16-9-apps-and-integrations-changes-in-v3-33-0|9 Apps and
+  Integrations changes in v3.33.0]]'
+- '[[Changes/Synthesia/2025-10-16-we-re-adding-more-and-more-tools-to-synthesia-to-help-you-create-the-best-conten|Sora
+  2 and Veo 3.1 in Synthesia: Prompt anything]]'
+- '[[Changes/Devin/2025-10-17-gitlab-ci-cd-integration|GitLab CI/CD Integration]]'
 source_release: '[[Releases/Devin/devin-2025-10-17-2025-10-17-32d063da|devin-2025-10-17-2025-10-17-32d063da]]'
 source_type: devin_changelog
-theme: enterprise-admin
+theme: apps-integrations
 title: Slack Enterprise Grid Support
 type: change
 ---
@@ -59,7 +67,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # Slack Enterprise Grid Support
 
-**Devin** · 2025-10-17 · [[Themes/enterprise-admin|Enterprise and Administration]] · Launch · [Official source](https://docs.devin.ai/release-notes/2025) · from [[Releases/Devin/devin-2025-10-17-2025-10-17-32d063da|Devin updates — 2025-10-17]]
+**Devin** · 2025-10-17 · [[Themes/apps-integrations|Apps and Integrations]] · Launch · [Official source](https://docs.devin.ai/release-notes/2025) · from [[Releases/Devin/devin-2025-10-17-2025-10-17-32d063da|Devin updates — 2025-10-17]]
+
+Theme classification reviewed: 2026-11-10 · Codex · archived-evidence semantic review. This is not a capability launch-date review.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -78,16 +88,16 @@ type: change
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Enterprise and Administration
+## Nearby in Apps and Integrations
 
-- Earlier: 2025-10-10 · Replit · [[Changes/Replit/2025-10-10-teams-and-enterprise|Teams and Enterprise]]
-- Later: 2025-10-17 · Replit · [[Changes/Replit/2025-10-17-teams-and-enterprise|Teams and Enterprise]]
+- Earlier: 2025-10-16 · Synthesia · [[Changes/Synthesia/2025-10-16-we-re-adding-more-and-more-tools-to-synthesia-to-help-you-create-the-best-conten|Sora 2 and Veo 3.1 in Synthesia: Prompt anything]]
+- Later: 2025-10-17 · Replit · [[Changes/Replit/2025-10-17-build-mode-redesign-for-react-apps|Build mode redesign for React apps]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 3d1e6727b5701e9f33676d83c84673d501354c61a2eb1a3a145a7f346898d607
+machine_hash: 863813d2adf11f8dac83b381056ecb8d9bae54e8765d21349c6868a23f3b3b82
 product: dify
 product_name: Dify
 record:
@@ -48,11 +48,12 @@ record:
   title: 3 Interface Experience changes in 1.7.1
   type: change
 related_changes:
-- '[[Changes/Descript/2025-07-23-updates-to-the-sidebar|Updates to the sidebar]]'
 - '[[Changes/Dify/2025-07-23-3-interface-experience-changes-in-1-7-0|3 Interface Experience
   changes in 1.7.0]]'
 - '[[Changes/Gemini CLI/2025-07-25-2-interface-experience-changes-in-v0-1-14|2 Interface
   Experience changes in v0.1.14]]'
+- '[[Changes/Raycast/2025-07-25-root-search-relaxed-auto-activating-of-aliased-commands-when-pressing-space-afte|Root
+  Search : Relaxed auto-activating of aliased commands when pressing…]]'
 source_release: '[[Releases/Dify/dify-2025-07-28-1-7-1-github-235626993-47ad2206|dify-2025-07-28-1-7-1-github-235626993-47ad2206]]'
 source_type: github_releases
 theme: interface-experience
@@ -64,6 +65,8 @@ type: change
 # 3 Interface Experience changes in 1.7.1
 
 **Dify** · 2025-07-28 · [[Themes/interface-experience|Interface Experience]] · Digest · [Official source](https://github.com/langgenius/dify/releases/tag/1.7.1) · from [[Releases/Dify/dify-2025-07-28-1-7-1-github-235626993-47ad2206|v1.7.1]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -94,14 +97,14 @@ Source: https://github.com/langgenius/dify/releases/tag/1.7.1
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Interface Experience
 
-- Earlier: 2025-07-25 · Gemini CLI · [[Changes/Gemini CLI/2025-07-25-2-interface-experience-changes-in-v0-1-14|2 Interface Experience changes in v0.1.14]]
+- Earlier: 2025-07-25 · Raycast · [[Changes/Raycast/2025-07-25-root-search-relaxed-auto-activating-of-aliased-commands-when-pressing-space-afte|Root Search : Relaxed auto-activating of aliased commands when pressing…]]
 - Later: 2025-07-30 · Gemini CLI · [[Changes/Gemini CLI/2025-07-30-2-interface-experience-changes-in-v0-1-15|2 Interface Experience changes in v0.1.15]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

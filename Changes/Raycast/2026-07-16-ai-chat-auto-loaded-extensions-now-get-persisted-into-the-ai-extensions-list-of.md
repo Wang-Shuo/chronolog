@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 36c6c57fbc37c48caee76300aacff420f1b0e8dcbcd3ff7945803bd9403dd82d
+machine_hash: 43aa346a4f66b4aa491770de0dd2321188137a6355e33f0197adad8146e42296
 product: raycast
 product_name: Raycast
 record:
@@ -47,8 +47,8 @@ record:
     list…'
   type: change
 related_changes:
-- '[[Changes/Lovable/2026-07-16-reuse-your-workspace-identity-in-the-apps-you-build|Reuse
-  your workspace identity in the apps you build]]'
+- '[[Changes/GitHub Copilot CLI/2026-07-16-16-apps-and-integrations-changes-in-v1-0-71|16
+  Apps and Integrations changes in v1.0.71]]'
 - '[[Changes/Lovable/2026-07-16-connect-your-app-to-apollo-io|Connect your app to
   Apollo.io]]'
 - '[[Changes/Raycast/2026-07-16-2-apps-and-integrations-changes-in-raycast-macos-0-69|2
@@ -65,6 +65,8 @@ type: change
 # AI Chat : Auto-loaded extensions now get persisted into the AI Extensions list…
 
 **Raycast** · 2026-07-16 · [[Themes/apps-integrations|Apps and Integrations]] · [Official source](https://www.raycast.com/changelog/windows/0-69) · from [[Releases/Raycast/raycast-2026-07-16-windows-0-69-2a500e61|Raycast windows 0.69]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -96,7 +98,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 16189e9c3ebfaede881241fabf8da9aa025fdddc384a4520c19f882d778ab75d
+machine_hash: 504ed16f70f0b06a2e7931d4825a933bf1f3ed81cc2a5dec9226454100c008df
 product: open-webui
 product_name: Open WebUI
 record:
@@ -45,11 +45,12 @@ record:
   title: "**\U0001F3A4 Audio Input Echo Cancellation**"
   type: change
 related_changes:
+- '[[Changes/Dify/2024-12-16-now-video-audio-and-pdf-file-previews-are-accessible-right-within-the-chat-simpl|Now,
+  video, audio, and PDF file previews are accessible right within the chat…]]'
 - '[[Changes/Synthesia/2024-12-17-ten-small-ui-updates-that-make-everyday-editing-smoother-from-a-more-precise-col|10
   improvements and fixes based on your feedback]]'
 - "[[Changes/Open WebUI/2024-12-27-text-to-speech-error-fixed-the-missing-argument-in-eleven-labs-get-available-voi|\U0001F399️
   Text-to-Speech Error]]"
-- '[[Changes/Replit/2024-12-27-build-notifications|Build notifications]]'
 source_release: '[[Releases/Open WebUI/open-webui-2025-01-05-v0-5-4-github-193199651-dce525c5|open-webui-2025-01-05-v0-5-4-github-193199651-dce525c5]]'
 source_type: github_releases
 theme: voice
@@ -61,6 +62,8 @@ type: change
 # **🎤 Audio Input Echo Cancellation**
 
 **Open WebUI** · 2025-01-05 · [[Themes/voice|Voice and Audio]] · [Official source](https://github.com/open-webui/open-webui/releases/tag/v0.5.4) · from [[Releases/Open WebUI/open-webui-2025-01-05-v0-5-4-github-193199651-dce525c5|v0.5.4]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -85,14 +88,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Voice and Audio
 
-- Earlier: 2024-12-27 · Replit · [[Changes/Replit/2024-12-27-build-notifications|Build notifications]]
+- Earlier: 2024-12-27 · Open WebUI · [[Changes/Open WebUI/2024-12-27-text-to-speech-error-fixed-the-missing-argument-in-eleven-labs-get-available-voi|🎙️ Text-to-Speech Error]]
 - Later: 2025-01-08 · Devin · [[Changes/Devin/2025-01-08-talk-to-devin-in-slack-devin-can-now-respond-to-audio-messages|Talk to Devin in Slack - Devin can now respond to audio messages]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 645ad1ffadcf1045300f08aa90d228b7d2c61559f4df2ed74e5cb9bf362f4143
+machine_hash: 7e87d0f18eb0475ef1091d718bc08cdfa62b4b859dbfb8730c0f6356a34317aa
 product: gemini
 product_name: Gemini
 record:
@@ -81,6 +81,8 @@ type: change
 # Chat to supercharge your ideas in the Gemini app
 
 **Gemini** · 2024-02-08 · [[Themes/voice|Voice and Audio]] · Launch · [Official source](https://gemini.google/us/release-notes/?hl=en) · from [[Releases/Gemini/gemini-2024-02-08-2024-02-08-d9ed44d5|Gemini updates — 2024-02-08]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -108,7 +110,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

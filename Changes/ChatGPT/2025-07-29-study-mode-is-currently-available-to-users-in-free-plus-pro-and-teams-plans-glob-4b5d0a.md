@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: e2fea0d5da8c48e9dbf33fb378a997ee4e8658a29d62b1accfc4af384c56f184
+machine_hash: 57b89c959915651fe9ad8433eec208ada367c9170230b970a4e92357f1bfcb35
 product: chatgpt
 product_name: ChatGPT
 record:
@@ -92,6 +92,8 @@ type: change
 # Study mode is currently available to users in Free, Plus, Pro, and Teams plans…
 
 **ChatGPT** · 2025-07-29 · [[Themes/learning-tools|Learning Tools]] · [Official source](https://help.openai.com/en/articles/6825453-chatgpt-release-notes#study-mode) · from [[Releases/ChatGPT/chatgpt-2025-07-29-study-mode-ffbfbea6|Study Mode]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -119,13 +121,13 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Learning Tools
 
-- Later: 2026-03-10 · ChatGPT · [[Changes/ChatGPT/2026-03-10-when-you-ask-chatgpt-about-certain-topics-it-can-now-present-an-interactive-visu|Interactive learning for math and science]]
+- Later: 2025-08-06 · Gemini · [[Changes/Gemini/2025-08-06-understand-complex-topics-faster-with-integrated-visuals-and-youtube-videos|Understand Complex Topics Faster with Integrated Visuals and YouTube videos]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry among the 45 tracked products.
+- Earliest classified record among the 45 tracked products (unreviewed; not a capability launch date).
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

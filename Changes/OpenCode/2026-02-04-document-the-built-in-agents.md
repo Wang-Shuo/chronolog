@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 677534f4da0bfe623ef40443e8cf4a5d5d25abdc3b5265371efa3bbf7a72d694
+machine_hash: e373698d27b3137204cd83255ac5b04972c715ee743539750471b073d9ded9ea
 product: opencode
 product_name: OpenCode
 record:
@@ -47,6 +47,7 @@ related_changes:
   Prioritize OPENCODE_CONFIG_DIR for AGENTS.md]]'
 source_release: '[[Releases/OpenCode/opencode-2026-02-04-v1-1-51-372aa0a3|opencode-2026-02-04-v1-1-51-372aa0a3]]'
 source_type: opencode_changelog
+superseded: true
 theme: agent-mode
 title: Document the built-in agents
 type: change

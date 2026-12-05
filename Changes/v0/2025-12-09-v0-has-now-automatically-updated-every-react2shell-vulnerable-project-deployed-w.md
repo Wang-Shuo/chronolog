@@ -1,23 +1,23 @@
 ---
 card_id: v0-2025-12-09-d104f1
 date: '2025-12-09'
-description: 'v0 · 2025-12-09 · Agent Mode: v0 has now automatically updated every
-  React2Shell-vulnerable project deployed with v0, covering more than 800,000 affected…'
+description: 'v0 · 2025-12-09 · Safety and Privacy: v0 has now automatically updated
+  every React2Shell-vulnerable project deployed with v0, covering more than 800,000…'
 diffusion:
-  first_in_tracked: '[[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents,
-    new docs]]'
+  first_in_tracked: '[[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke
+    Application Access]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 887
+  lag_days: 1960
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
-  theme: agent-mode
+  theme: safety-privacy
   tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 458e26bcc51dc336cc1126c12abc5f86cb213fc5d187aa118a0f5e8b886e8c43
+machine_hash: 44de6cfcc8e5769ccc880a23b06aca031b15b6d29488a9910cebdc7ac451a0a8
 product: v0
 product_name: v0
 record:
@@ -42,19 +42,27 @@ record:
   slug: v0-has-now-automatically-updated-every-react2shell-vulnerable-project-deployed-w
   source_release: v0-2025-12-09-2025-12-09-react2shell-patch-e2ad8066
   source_type: v0_changelog
-  theme: agent-mode
+  theme: safety-privacy
+  theme_resolution: evidence-bound-semantic-review-v1
+  theme_review:
+    rationale: Vulnerable projects are patched and future vulnerability fixes are
+      recommended.
+    reviewed_on: '2026-11-10'
+    reviewer: Codex · archived-evidence semantic review
+    source_sha256: dfc0160bddf0af6799f98ca53ae7e1aebc61633263d65da46daae0efe26353ea
+    theme: safety-privacy
   title: React2Shell Vulnerability Patch
   type: change
 related_changes:
-- '[[Changes/AnythingLLM/2025-12-09-5-agent-mode-changes-in-v1-9-1|5 Agent Mode changes
-  in v1.9.1]]'
-- '[[Changes/Codex CLI/2025-12-09-7729-feat-add-is-mutating-detection-for-shell-command-handler-jif-oai|♯7729
-  feat: add is-mutating detection for shell command handler @jif-oai]]'
-- '[[Changes/Gemini CLI/2025-12-09-feat-a2a-urgent-fix-process-modelinfo-agent-message-by-cocosheng-g-in-https-gith|feat(a2a):
-  Urgent fix - Process modelInfo agent message]]'
+- '[[Changes/Google Antigravity/2025-12-08-secure-mode-and-security-fixes|Secure Mode
+  and Security Fixes]]'
+- '[[Changes/Codex CLI/2025-12-09-3-safety-and-privacy-changes-in-rust-v0-66-0|3 Safety
+  and Privacy changes in rust-v0.66.0]]'
+- '[[Changes/Gemini CLI/2025-12-09-add-consent-flag-to-link-command-by-kevinjwang1-in-https-github-com-google-gemin|Add
+  consent flag to Link command]]'
 source_release: '[[Releases/v0/v0-2025-12-09-2025-12-09-react2shell-patch-e2ad8066|v0-2025-12-09-2025-12-09-react2shell-patch-e2ad8066]]'
 source_type: v0_changelog
-theme: agent-mode
+theme: safety-privacy
 title: React2Shell Vulnerability Patch
 type: change
 ---
@@ -62,7 +70,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # React2Shell Vulnerability Patch
 
-**v0** · 2025-12-09 · [[Themes/agent-mode|Agent Mode]] · [Official source](https://v0.app/changelog#2025-12-09-react2shell-patch) · from [[Releases/v0/v0-2025-12-09-2025-12-09-react2shell-patch-e2ad8066|React2Shell Vulnerability Patch]]
+**v0** · 2025-12-09 · [[Themes/safety-privacy|Safety and Privacy]] · [Official source](https://v0.app/changelog#2025-12-09-react2shell-patch) · from [[Releases/v0/v0-2025-12-09-2025-12-09-react2shell-patch-e2ad8066|React2Shell Vulnerability Patch]]
+
+Theme classification reviewed: 2026-11-10 · Codex · archived-evidence semantic review. This is not a capability launch-date review.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -78,16 +88,16 @@ type: change
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Agent Mode
+## Nearby in Safety and Privacy
 
-- Earlier: 2025-12-09 · Gemini CLI · [[Changes/Gemini CLI/2025-12-09-feat-a2a-urgent-fix-process-modelinfo-agent-message-by-cocosheng-g-in-https-gith|feat(a2a): Urgent fix - Process modelInfo agent message]]
-- Later: 2025-12-10 · Cursor · [[Changes/Cursor/2025-12-10-plan-mode-now-supports-inline-mermaid-diagrams-allowing-the-agent-to-automatical|Plan Mode improvements]]
+- Earlier: 2025-12-09 · Gemini CLI · [[Changes/Gemini CLI/2025-12-09-add-consent-flag-to-link-command-by-kevinjwang1-in-https-github-com-google-gemin|Add consent flag to Link command]]
+- Later: 2025-12-10 · Codex CLI · [[Changes/Codex CLI/2025-12-10-5-safety-and-privacy-changes-in-rust-v0-69-0|5 Safety and Privacy changes in rust-v0.69.0]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

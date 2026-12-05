@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 53e31460a19c9882073b690b506f2862b2f7462abf4dbba9ebbfe2e2d7711efe
+machine_hash: e174a5c4b4711904c3d35e4c87d6fe95972b2bfbba0f67332dcd14006fe8f433
 product: notion
 product_name: Notion
 record:
@@ -65,6 +65,8 @@ type: change
 # Plus a few more of your top requests.
 
 **Notion** · 2024-06-18 · [[Themes/reliability-performance|Reliability and Performance]] · Launch · [Official source](https://www.notion.com/releases/2024-06-18) · from [[Releases/Notion/notion-2024-06-18-https-www-notion-com-releases-2024-06-18-c96212a2|Notion 2.41: Notion AI now with Slack, GPT-4, and more!]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -95,7 +97,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

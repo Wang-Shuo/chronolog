@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: ac46879871bc8b47549b5f328384d2fa5154900aaf7f93d268a69c418088f399
+machine_hash: a86e51c8f02997c8023d7e59214137c729fdd99fe634cc71a50ff6093c621ebd
 product: claude
 product_name: Claude
 record:
@@ -63,6 +63,8 @@ type: change
 # Claude Fable 5.1 and Claude Mythos 5.1 launch
 
 **Claude** · 2026-09-01 · [[Themes/model-support|Model Support]] · Launch · [Official source](https://support.claude.com/en/articles/12138966-release-notes#h_5988563685) · from [[Releases/Claude/claude-2026-09-01-2026-09-01-13cb07e2|Claude updates — 2026-09-01]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -85,7 +87,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 9c2ec66d328578b284c97322bb9c284621a9b054f8003c3bdd7d0da138babdd2
+machine_hash: 87c15af4247638f246bf7bc955e7be632b1f1066b8a4b59e961e4d68e117e0e4
 product: cline
 product_name: Cline
 record:
@@ -60,6 +60,8 @@ type: change
 # Add keyboard shortcut (Cmd+') to quickly focus Cline from anywhere in VS Code
 
 **Cline** · 2025-05-21 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://github.com/cline/cline/releases/tag/v3.16.2) · from [[Releases/Cline/cline-2025-05-21-v3-16-2-github-219934047-f8709d18|v3.16.2]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -85,7 +87,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

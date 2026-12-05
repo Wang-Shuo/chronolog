@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: e67bede7cd941a27398bea2ee9aabc1eec60338a9513912037be2338e9e48563
+machine_hash: 8076e54ea3184d6dfbd2d9e5d371d45e6186ace4be8842c91b1ba050aed91e6b
 product: cline
 product_name: Cline
 record:
@@ -58,6 +58,8 @@ type: change
 # Improve cline-core memory diagnostics used by the extension runtime
 
 **Cline** · 2026-04-24 · [[Themes/memory|Memory and Personalization]] · [Official source](https://github.com/cline/cline/releases/tag/v3.81.0) · from [[Releases/Cline/cline-2026-04-24-v3-81-0-github-313292081-20889ce3|v3.81.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -85,7 +87,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-20 · ChatGPT · [[Changes/ChatGPT/2023-07-20-we-re-starting-to-roll-out-custom-instructions-giving-you-more-control-over-chat-37833c|Custom instructions are rolling out in beta]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-20 · ChatGPT · [[Changes/ChatGPT/2023-07-20-we-re-starting-to-roll-out-custom-instructions-giving-you-more-control-over-chat-37833c|Custom instructions are rolling out in beta]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

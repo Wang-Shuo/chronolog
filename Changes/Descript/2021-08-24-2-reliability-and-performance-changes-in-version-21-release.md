@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 32615aa85698c466b4ac3a02f158ea9f04af4b9b27e370a96b807854af5b1a5a
+machine_hash: a7063d70bfbbffac988b31f703ef49f000c94f11d6de9c39ca57a9aa07f78cd0
 product: descript
 product_name: Descript
 record:
@@ -42,8 +42,8 @@ record:
   title: 2 Reliability and Performance changes in Version 21 Release
   type: change
 related_changes:
-- '[[Changes/Raycast/2021-06-16-my-schedule-improved-performance-by-fetching-only-events-of-the-next-month-inste|My
-  Schedule: Improved performance by fetching only events of the next month instead…]]'
+- '[[Changes/Notion/2021-07-14-brand-new-formatting-toolbar-on-ios-android|Brand new
+  formatting toolbar on iOS & Android]]'
 - '[[Changes/Synthesia/2021-07-16-automatically-speed-up-or-slow-down-the-background-video-so-that-it-s-duration-m|Match
   to script]]'
 - '[[Changes/Raycast/2021-07-29-improve-cold-start-performance-enhance-in-app-updates|Improve
@@ -59,6 +59,8 @@ type: change
 # 2 Reliability and Performance changes in Version 21 Release
 
 **Descript** · 2021-08-24 · [[Themes/reliability-performance|Reliability and Performance]] · Digest · [Official source](https://feedback.descript.com/changelog/version-21-release) · from [[Releases/Descript/descript-2021-08-24-6390c9bd4a4a0d64fa56454c-6699b120|Version 21 Release]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -91,7 +93,7 @@ Source: https://feedback.descript.com/changelog/version-21-release
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

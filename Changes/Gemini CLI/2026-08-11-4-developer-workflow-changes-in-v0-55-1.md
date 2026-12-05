@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 1bf3885a6cfb5346467c784935398982a82c575b3a393b236929b18d1a19d83d
+machine_hash: be5e52ba5039316dcbc81c0d956a3546e20cfa2d26c4df860f1541b4a45608fa
 product: gemini-cli
 product_name: Gemini CLI
 record:
@@ -49,12 +49,11 @@ record:
   title: 4 Developer Workflow changes in v0.55.1
   type: change
 related_changes:
-- '[[Changes/Codex CLI/2026-08-07-15-developer-workflow-changes-in-rust-v0-147-0|15
-  Developer Workflow changes in rust-v0.147.0]]'
 - '[[Changes/Cline/2026-08-09-include-files-that-were-untracked-when-a-snapshot-was-taken-in-checkpoint-diffs|Include
   files that were untracked when a snapshot was taken in checkpoint diffs…]]'
 - '[[Changes/GitHub Copilot CLI/2026-08-10-4-developer-workflow-changes-in-v1-0-79|4
   Developer Workflow changes in v1.0.79]]'
+- '[[Changes/Windsurf/2026-08-10-devin-desktop|Devin Desktop]]'
 source_release: '[[Releases/Gemini CLI/gemini-cli-2026-08-11-v0-55-1-github-368860370-07bf49f0|gemini-cli-2026-08-11-v0-55-1-github-368860370-07bf49f0]]'
 source_type: github_releases
 theme: developer-workflow
@@ -66,6 +65,8 @@ type: change
 # 4 Developer Workflow changes in v0.55.1
 
 **Gemini CLI** · 2026-08-11 · [[Themes/developer-workflow|Developer Workflow]] · Digest · [Official source](https://github.com/google-gemini/gemini-cli/releases/tag/v0.55.1) · from [[Releases/Gemini CLI/gemini-cli-2026-08-11-v0-55-1-github-368860370-07bf49f0|Release v0.55.1]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -96,14 +97,14 @@ Source: https://github.com/google-gemini/gemini-cli/releases/tag/v0.55.1
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Developer Workflow
 
-- Earlier: 2026-08-10 · GitHub Copilot CLI · [[Changes/GitHub Copilot CLI/2026-08-10-4-developer-workflow-changes-in-v1-0-79|4 Developer Workflow changes in v1.0.79]]
+- Earlier: 2026-08-10 · Windsurf · [[Changes/Windsurf/2026-08-10-devin-desktop|Devin Desktop]]
 - Later: 2026-08-12 · Claude Code · [[Changes/Claude Code/2026-08-12-changed-commit-push-pr-so-git-gh-commands-with-dangerous-flags-force-amend-no-ve|Changed /commit-push-pr so git/gh commands with dangerous flags…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
+- Earliest classified record in the tracked set (unreviewed): 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

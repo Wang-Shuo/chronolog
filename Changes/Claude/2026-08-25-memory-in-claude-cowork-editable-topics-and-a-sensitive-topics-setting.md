@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 0e342f7e0037f05a4158c408687d3c7f25c76525dae3c38351d40b3422c1d2c1
+machine_hash: 23e703a66d6d5b39be47b5ef798bd684a24eef35dfefd478fce6e138006fa12c
 product: claude
 product_name: Claude
 record:
@@ -65,6 +65,8 @@ type: change
 # Memory in Claude Cowork, editable topics, and a sensitive topics setting
 
 **Claude** · 2026-08-25 · [[Themes/memory|Memory and Personalization]] · Launch · [Official source](https://support.claude.com/en/articles/12138966-release-notes#h_ecececdc99) · from [[Releases/Claude/claude-2026-08-25-2026-08-25-2f630735|Claude updates — 2026-08-25]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,7 +89,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-20 · ChatGPT · [[Changes/ChatGPT/2023-07-20-we-re-starting-to-roll-out-custom-instructions-giving-you-more-control-over-chat-37833c|Custom instructions are rolling out in beta]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-20 · ChatGPT · [[Changes/ChatGPT/2023-07-20-we-re-starting-to-roll-out-custom-instructions-giving-you-more-control-over-chat-37833c|Custom instructions are rolling out in beta]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

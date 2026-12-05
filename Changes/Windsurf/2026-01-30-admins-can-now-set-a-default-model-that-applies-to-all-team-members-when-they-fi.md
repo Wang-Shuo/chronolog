@@ -1,23 +1,23 @@
 ---
 card_id: windsurf-2026-01-30-751515
 date: '2026-01-30'
-description: 'Windsurf · 2026-01-30 · Collaboration: Admins can now set a default
-  model that applies to all team members when they first open Windsurf'
+description: 'Windsurf · 2026-01-30 · Enterprise and Administration: Admins can now
+  set a default model that applies to all team members when they first open Windsurf'
 diffusion:
-  first_in_tracked: '[[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create
-    a team here: (source link)]]'
+  first_in_tracked: '[[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export
+    members as CSV (for Enterprise Plans) Quickly download a list of the people…]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 2576
+  lag_days: 2208
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
-  theme: collaboration
+  theme: enterprise-admin
   tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: b6756b760ad723ae607059697d2c9503912933d9becf6e15e4c9fa5e62935eaf
+machine_hash: 8ad674ada6466563c548a1aef629933818bb7533dff42f88f1fec84acc67fc5f
 product: windsurf
 product_name: Windsurf
 record:
@@ -40,29 +40,27 @@ record:
   slug: admins-can-now-set-a-default-model-that-applies-to-all-team-members-when-they-fi
   source_release: windsurf-2026-01-30-v1-9544-24-02c78afb
   source_type: windsurf_changelog
-  theme: collaboration
-  theme_matches:
-  - matched_terms:
-    - admins
-    score: 50
+  theme: enterprise-admin
+  theme_resolution: semantic-boundary-review-v1
+  theme_review:
+    rationale: An administrator sets an organization-wide model default.
+    reviewed_on: '2026-11-10'
+    reviewer: Codex · archived-evidence semantic review
+    source_sha256: edfcf4e5df2f86dec4242320f1d12c43ee95d3d00d1bc2a078463bcc7c4831aa
     theme: enterprise-admin
-  - matched_terms:
-    - model
-    score: 50
-    theme: model-support
-  theme_resolution: manual-semantic-rule-v1
   title: Admins can now set a default model that applies to all team members when
     they first…
   type: change
 related_changes:
-- '[[Changes/Devin/2026-01-22-sessions-api-enhancements|Sessions API Enhancements]]'
-- '[[Changes/Codex CLI/2026-01-25-5-collaboration-changes-in-rust-v0-90-0|5 Collaboration
-  changes in rust-v0.90.0]]'
-- '[[Changes/Codex CLI/2026-01-27-2-collaboration-changes-in-rust-v0-92-0|2 Collaboration
-  changes in rust-v0.92.0]]'
+- '[[Changes/GitHub Copilot CLI/2026-01-24-add-support-for-github-enterprise-cloud-ghe-com-in-delegate-command|Add
+  support for GitHub Enterprise Cloud (\.ghe.com) in /delegate command]]'
+- '[[Changes/Microsoft 365 Copilot/2026-01-27-copilot-icon-visibility-in-microsoft-edge-web-microsoft-365-copilot-chat|Copilot
+  icon visibility in Microsoft Edge Web (Microsoft 365 Copilot Chat)]]'
+- '[[Changes/Gemini CLI/2026-01-28-feat-admin-implement-admin-controls-polling-and-restart-prompt-by-skeshive-in-ht|feat(admin):
+  implement admin controls polling and restart prompt]]'
 source_release: '[[Releases/Windsurf/windsurf-2026-01-30-v1-9544-24-02c78afb|windsurf-2026-01-30-v1-9544-24-02c78afb]]'
 source_type: windsurf_changelog
-theme: collaboration
+theme: enterprise-admin
 title: Admins can now set a default model that applies to all team members when they
   first…
 type: change
@@ -71,7 +69,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # Admins can now set a default model that applies to all team members when they first…
 
-**Windsurf** · 2026-01-30 · [[Themes/collaboration|Collaboration]] · [Official source](https://docs.devin.ai/desktop/changelog#v1-9544-24) · from [[Releases/Windsurf/windsurf-2026-01-30-v1-9544-24-02c78afb|v1.9544.24]]
+**Windsurf** · 2026-01-30 · [[Themes/enterprise-admin|Enterprise and Administration]] · [Official source](https://docs.devin.ai/desktop/changelog#v1-9544-24) · from [[Releases/Windsurf/windsurf-2026-01-30-v1-9544-24-02c78afb|v1.9544.24]]
+
+Theme classification reviewed: 2026-11-10 · Codex · archived-evidence semantic review. This is not a capability launch-date review.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -83,22 +83,22 @@ type: change
 <!-- chronolog:begin region="context" -->
 ## Also in this release
 
-- [[Changes/Windsurf/2026-01-30-arena-mode|Arena Mode]] · Model Support
+- [[Changes/Windsurf/2026-01-30-arena-mode|Arena Mode]] · Memory and Personalization
 - [[Changes/Windsurf/2026-01-30-wave-14-arena-mode|Wave 14: Arena Mode]] · Model Support
 - [[Changes/Windsurf/2026-01-30-various-bug-fixes-and-performance-improvements|Various bug fixes and performance improvements]] · Reliability and Performance
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Collaboration
+## Nearby in Enterprise and Administration
 
-- Earlier: 2026-01-27 · Codex CLI · [[Changes/Codex CLI/2026-01-27-2-collaboration-changes-in-rust-v0-92-0|2 Collaboration changes in rust-v0.92.0]]
-- Later: 2026-02-03 · Ollama · [[Changes/Ollama/2026-02-03-qwen3-coder-next-https-ollama-com-library-qwen3-coder-next-a-coding-focused-lang|Qwen3-Coder-Next((source link) a coding-focused…]]
+- Earlier: 2026-01-28 · Gemini CLI · [[Changes/Gemini CLI/2026-01-28-feat-admin-implement-admin-controls-polling-and-restart-prompt-by-skeshive-in-ht|feat(admin): implement admin controls polling and restart prompt]]
+- Later: 2026-02-03 · Dify · [[Changes/Dify/2026-02-03-2-enterprise-and-administration-changes-in-1-12-0|2 Enterprise and Administration changes in 1.12.0]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
+- Earliest classified record in the tracked set (unreviewed): 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

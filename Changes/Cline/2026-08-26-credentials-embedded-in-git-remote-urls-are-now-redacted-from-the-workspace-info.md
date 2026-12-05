@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 1f7ae89e29fa593572cfa6f9697f0f1b6eda9c35315b6e7d9de16ae0bc6b02d6
+machine_hash: 6665344a9f9810a254e24f6a0051ae3d30ec4671de96c5aa7cd1dc760ac26628
 product: cline
 product_name: Cline
 record:
@@ -63,6 +63,8 @@ type: change
 # Credentials embedded in git remote URLs are now redacted from the workspace…
 
 **Cline** · 2026-08-26 · [[Themes/model-support|Model Support]] · [Official source](https://github.com/cline/cline/releases/tag/v4.1.16) · from [[Releases/Cline/cline-2026-08-26-v4-1-16-github-376988707-45a7fae8|v4.1.16]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -89,7 +91,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

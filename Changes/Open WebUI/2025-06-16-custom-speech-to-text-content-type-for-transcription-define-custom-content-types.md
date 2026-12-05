@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 77fbcc165564c47d3633ec0392a14c19b167cd7404711b0f87c92b99db4584c9
+machine_hash: d0a62944f575e97d453f26e1e9cc8af4069a126add10fb34f9828168e3d575f1
 product: open-webui
 product_name: Open WebUI
 record:
@@ -46,8 +46,8 @@ record:
   title: "\U0001F3A4 **Custom Speech-to-Text Content-Type for Transcription**"
   type: change
 related_changes:
-- '[[Changes/Manus/2025-06-09-manus-isn-t-just-where-you-generate-videos-it-s-where-you-craft-cinematic-experi|Manus
-  isn''t just where you generate videos — it''s where you craft cinematic experiences]]'
+- '[[Changes/ChatGPT/2025-06-07-in-testing-we-ve-observed-that-this-update-may-occasionally-cause-minor-decrease-ca0630|In
+  testing, we''ve observed that this update may occasionally cause minor decreases…]]'
 - '[[Changes/Open WebUI/2025-06-10-2-voice-and-audio-changes-in-v0-6-14|2 Voice and
   Audio changes in v0.6.14]]'
 - '[[Changes/ChatGPT/2025-06-12-deep-research-and-voice-mode-support|Deep research
@@ -63,6 +63,8 @@ type: change
 # 🎤 **Custom Speech-to-Text Content-Type for Transcription**
 
 **Open WebUI** · 2025-06-16 · [[Themes/voice|Voice and Audio]] · [Official source](https://github.com/open-webui/open-webui/releases/tag/v0.6.15) · from [[Releases/Open WebUI/open-webui-2025-06-16-v0-6-15-github-225589258-f1066959|v0.6.15]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -98,7 +100,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -8,7 +8,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: d678c5f4218159ca915af44ecda9ba28fcd1c65019698edddbbf40c0ffb421ba
+machine_hash: bfa9346e47135cfaf4f5f21616e9d40779a1d29693e284d5cfb65c294073b4c6
 product: descript
 product_name: Descript
 record:
@@ -62,7 +62,7 @@ Source: https://feedback.descript.com/changelog/version-28-release
 ## Also in this release
 
 - [[Changes/Descript/2021-12-07-users-experiencing-unexpected-performance-issues-high-cpu-usage-or-spinning-fans|Users experiencing unexpected performance issues, high CPU usage, or spinning fans…]] · Multimodal Input
-- [[Changes/Descript/2021-12-07-create-your-own-santa-audiogram-with-his-voice|Create your own Santa Audiogram with his voice]] · Voice and Audio
+- [[Changes/Descript/2021-12-07-create-your-own-santa-audiogram-with-his-voice|Create your own Santa Audiogram with his voice]] · Other changes
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: launch
-machine_hash: e3ad736abae9b4f9f7ac4f91160ce51e848c81f6389352af18119db33f01e816
+machine_hash: 24be46b6cd65c049f5f9beb911c05508f32b47c09f0d6abf2f5e2c4264b7a8de
 product: replit
 product_name: Replit
 record:
@@ -86,6 +86,8 @@ type: change
 # replit.md documentation
 
 **Replit** · 2025-07-11 · [[Themes/projects-workspaces|Projects and Workspaces]] · Launch · [Official source](https://docs.replit.com/updates/2025/07/11/changelog) · from [[Releases/Replit/replit-2025-07-11-2025-07-11-7720b5c2|Replit updates — 2025-07-11]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -113,7 +115,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2022-12-15 · ChatGPT · [[Changes/ChatGPT/2022-12-15-conversation-history-you-ll-soon-be-able-to-view-past-conversations-with-chatgpt|Conversation history: You’ll soon be able to view past conversations with ChatGPT…]]
+- Earliest classified record in the tracked set (unreviewed): 2022-12-15 · ChatGPT · [[Changes/ChatGPT/2022-12-15-conversation-history-you-ll-soon-be-able-to-view-past-conversations-with-chatgpt|Conversation history: You’ll soon be able to view past conversations with ChatGPT…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

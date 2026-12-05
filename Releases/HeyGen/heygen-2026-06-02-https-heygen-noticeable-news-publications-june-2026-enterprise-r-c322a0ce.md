@@ -1,9 +1,9 @@
 ---
-changes_count: 17
+changes_count: 16
 date: '2026-06-02'
-description: 'HeyGen release June 2026 Enterprise Releases on 2026-06-02: 17 tracked
+description: 'HeyGen release June 2026 Enterprise Releases on 2026-06-02: 16 tracked
   changes across Enterprise and Administration, Editor Experience, Apps and Integrations…'
-machine_hash: eb00152c3afc0fe022bd0c82424e8b644f22166d55f37ef6133ee88ce92ebaf6
+machine_hash: fac9c71d1189f575c061bcd6d127265ae554eb7722cc917f139cb818697169f1
 product: heygen
 product_name: HeyGen
 record:
@@ -39,7 +39,7 @@ version: '2026-06-02'
 <!-- chronolog:begin region="summary" -->
 HeyGen has moved to a monthly release cadence for enterprise. Explore key upcoming features and deprecations for June 2026.
 
-Tracked 17 cards from 35 candidate lines; 7 lines pending review.
+Tracked 16 cards from 35 candidate lines; 7 lines pending review.
 <!-- chronolog:end -->
 
 ## Change Cards
@@ -48,7 +48,6 @@ Tracked 17 cards from 35 candidate lines; 7 lines pending review.
 - [[Changes/HeyGen/2026-06-02-new-brand-section|New Brand section]] · Enterprise and Administration · Launch
 - [[Changes/HeyGen/2026-06-02-7-enterprise-and-administration-changes-in-june-2026-enterprise-releases|7 Enterprise and Administration changes in June 2026 Enterprise Releases]] · Enterprise and Administration · Digest
 - [[Changes/HeyGen/2026-06-02-voices-tab-refresh|Voices tab refresh]] · Editor Experience · Launch
-- [[Changes/HeyGen/2026-06-02-workspace-controls|Workspace controls]] · Enterprise and Administration · Launch
 - [[Changes/HeyGen/2026-06-02-we-ve-redesigned-the-organization-experience-by-consolidating-the-previous-membe|We've redesigned the Organization experience by consolidating the previous Members…]] · Editor Experience
 - [[Changes/HeyGen/2026-06-02-ai-governance-provides-a-centralized-place-for-admins-to-manage-how-ai-powered-f|AI Governance – Provides a centralized place for admins to manage how AI-powered…]] · Model Support
 - [[Changes/HeyGen/2026-06-02-the-organization-tab-now-begins-with-a-team-overview-section-where-admins-can-vi|The Organization tab now begins with a Team Overview section, where admins can view…]] · Collaboration

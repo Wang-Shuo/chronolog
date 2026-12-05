@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 58aa1b54189377c957271ab4faa942858c331ab8fb6f8c5f66ce4c189f16371c
+machine_hash: 2269cdee6daf73341c4a0dce297dd1634589112e0a48c18ecbdc06c919c8e290
 product: dify
 product_name: Dify
 record:
@@ -61,6 +61,8 @@ type: change
 # The `query` parameter in the `POST /v1/completion-messages` endpoint of the App…
 
 **Dify** · 2023-09-10 · [[Themes/editor-experience|Editor Experience]] · [Official source](https://github.com/langgenius/dify/releases/tag/0.3.21) · from [[Releases/Dify/dify-2023-09-10-0-3-21-github-120538894-5afc54de|Version 0.3.21]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,7 +88,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

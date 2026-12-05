@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: aafdca3618865491f9a242e4431548d0c7130b59fc5450071da48e4512efeb11
+machine_hash: 491b8dec8877799d367913caa6f3368cc3885c6478eced91aa8c54af88af8740
 product: devin
 product_name: Devin
 record:
@@ -58,10 +58,10 @@ record:
   title: Chat Width Preference
   type: change
 related_changes:
-- '[[Changes/Raycast/2026-10-05-root-search-added-direct-search-results-for-more-settings-including-accessibilit|Root
-  Search : Added direct search results for more settings, including Accessibility…]]'
-- '[[Changes/Raycast/2026-10-09-root-search-localized-application-names-should-now-correctly-be-searchable|Root
-  Search : Localized application names should now correctly be searchable]]'
+- '[[Changes/Claude Code/2026-10-02-2-accessibility-and-localization-changes-in-v2-1-288|2
+  Accessibility and Localization changes in v2.1.288]]'
+- '[[Changes/Claude Code/2026-10-05-vscode-added-a-screen-reader-announcement-message-queued-when-you-send-a-message|VSCode
+  Added a screen reader announcement, "Message queued.", when you send…]]'
 - '[[Changes/OpenClaw/2026-10-10-2-accessibility-and-localization-changes-in-v2026-10-1|2
   Accessibility and Localization changes in v2026.10.1]]'
 source_release: '[[Releases/Devin/devin-2026-10-14-2026-10-14-aff165c6|devin-2026-10-14-2026-10-14-aff165c6]]'
@@ -75,6 +75,8 @@ type: change
 # Chat Width Preference
 
 **Devin** · 2026-10-14 · [[Themes/accessibility-localization|Accessibility and Localization]] · Launch · [Official source](https://docs.devin.ai/release-notes/2026) · from [[Releases/Devin/devin-2026-10-14-2026-10-14-aff165c6|Devin updates — 2026-10-14]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,7 +88,7 @@ type: change
 <!-- chronolog:begin region="context" -->
 ## Also in this release
 
-- [[Changes/Devin/2026-10-14-microsoft-teams|Microsoft Teams]] · Collaboration
+- [[Changes/Devin/2026-10-14-microsoft-teams|Microsoft Teams]] · Account and Access
 - [[Changes/Devin/2026-10-14-browser-previews-shared-to-slack|Browser Previews Shared to Slack]] · Apps and Integrations
 - [[Changes/Devin/2026-10-14-github-enterprise-server-app-permissions|GitHub Enterprise Server App Permissions]] · Enterprise and Administration
 - [[Changes/Devin/2026-10-14-new-observability-plugins|New Observability Plugins]] · Apps and Integrations
@@ -109,7 +111,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-11-19 · Raycast · [[Changes/Raycast/2020-11-19-improved-searching-for-localized-application-and-preference-names|Improved searching for localized application and preference names]]
+- Earliest classified record in the tracked set (unreviewed): 2020-11-19 · Raycast · [[Changes/Raycast/2020-11-19-improved-searching-for-localized-application-and-preference-names|Improved searching for localized application and preference names]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

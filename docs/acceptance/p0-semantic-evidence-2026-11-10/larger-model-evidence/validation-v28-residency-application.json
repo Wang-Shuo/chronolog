@@ -1,0 +1,36 @@
+{
+  "purpose": "Development application fidelity only; not independent semantic quality acceptance",
+  "mode": "production shared application helper; no full-vault transaction or publication",
+  "selected_inputs": 133,
+  "exact_output_replay": true,
+  "source_fingerprints_preserved": true,
+  "editorial_reviews_supplied": 0,
+  "production_bundle_installed": false,
+  "application_report": {
+    "bundle_predictions": 133,
+    "applied": 133,
+    "retired": 1,
+    "reviewed_overrides": 0,
+    "uncovered_ordinary_cards": 0,
+    "policy_sha256": "b1f5834be52c47872a786e22c33c8456a1cdbba700111a67a0d2780086728f38",
+    "model": {
+      "name": "Qwen3.5-27B local body2-embedding-head3 derivation",
+      "revision": "00382bd4a0e30a5f65c473341bb6faf253e915f1df1ad3a0281533f2833905f6",
+      "runtime": "mlx-lm 0.32.2; mlx 0.32.4; BF16 reconstruction of pinned 3bit body matrices followed by 2bit affine quantization; runtime BF16 parameters cast to FP16, FP32 state unchanged; shared standard KV caches converted to 8bit after full-precision prefix prefill; output head retains only the exact 31 label rows; batch always 1; read-only zero-copy CPU page touches after every evaluated chunk on macOS14",
+      "decoding": {
+        "thinking": false,
+        "temperature": 0,
+        "decision": "maximum logit among 31 allowed single-token labels"
+      }
+    },
+    "unused_predictions": 0
+  },
+  "bundle_sha256": "050ffc82a0f37f1c5b8fd95a88b4a59cb77f1d64d9b9bc267b83c538f55b7705",
+  "artifacts_sha256": {
+    "_pipeline/p0-20261110/before-cards.json": "e41f698504af9df38ac8796c8fe906513aefa847ea9fdb14083fbc80702594d6",
+    "_pipeline/p0-refresh-20261110-r5-media/03-merged/releases.json": "42443ca4db13030c30cac3ca59967102023111a754aab79e53114076bb04653a",
+    "_pipeline/semantic-lab/validation-v28-residency.manifest.json": "b13b774c973427ad4dca33da40653172b0a972ab6001b12b60eee53ef7d34832",
+    "_pipeline/semantic-lab/validation-v28-residency.jsonl": "c0587c00278613eea0112e80d8e5385ce32b0545bab3af69b51ebfc85384950d",
+    "_pipeline/semantic-lab/replay_frozen_candidates.py": "b1d0d04e863d2fa9ce17774ff445006b4b120fca5e439a1b9459cc544627beda"
+  }
+}

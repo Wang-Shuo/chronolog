@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: launch
-machine_hash: 6a2e9d074f665978f9d01b0c46f3dc5a9c98ad90852dfe1f2a5de834b78c226e
+machine_hash: 6699bfd119d97aec4da5caab8163c703f24f329cc51ded5566b13614c49538d8
 product: replit
 product_name: Replit
 record:
@@ -66,6 +66,8 @@ type: change
 # Streamlined Agent progress UX
 
 **Replit** · 2025-04-18 · [[Themes/agent-mode|Agent Mode]] · Launch · [Official source](https://docs.replit.com/updates/2025/04/18/changelog) · from [[Releases/Replit/replit-2025-04-18-2025-04-18-24c8e895|Replit updates — 2025-04-18]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -90,13 +92,13 @@ type: change
 ## Nearby in Agent Mode
 
 - Earlier: 2025-04-18 · AnythingLLM · [[Changes/AnythingLLM/2025-04-18-3-agent-mode-changes-in-v1-8-0|3 Agent Mode changes in v1.8.0]]
-- Later: 2025-04-21 · ElevenLabs · [[Changes/ElevenLabs/2025-04-21-agents-platform|Agents Platform]]
+- Later: 2025-04-21 · ElevenLabs · [[Changes/ElevenLabs/2025-04-21-agents-platform-acb364|Agents Platform]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

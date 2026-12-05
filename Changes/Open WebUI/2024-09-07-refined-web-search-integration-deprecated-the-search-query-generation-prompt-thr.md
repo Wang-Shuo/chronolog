@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: policy
-machine_hash: 88840d4e9a3bad6ba2f9427fb6fd3b84671bc2ed8a1b76eb5b2207b0bd21fa4e
+machine_hash: 8801506ea2b8f46cd22bcbc35e36933ca41f21548eb91cdf5018080a2bf3eeaf
 product: open-webui
 product_name: Open WebUI
 record:
@@ -74,6 +74,8 @@ type: change
 # **🌐 Refined Web Search Integration**
 
 **Open WebUI** · 2024-09-07 · [[Themes/search-browsing|Search and Browsing]] · Policy · [Official source](https://github.com/open-webui/open-webui/releases/tag/v0.3.20) · from [[Releases/Open WebUI/open-webui-2024-09-07-v0-3-20-github-173953368-dacaadce|v0.3.20]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -102,7 +104,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-05-28 · Descript · [[Changes/Descript/2020-05-28-added-ability-to-batch-delete-ignore-search-results|Added ability to batch delete/ignore search results]]
+- Earliest classified record in the tracked set (unreviewed): 2020-05-28 · Descript · [[Changes/Descript/2020-05-28-added-ability-to-batch-delete-ignore-search-results|Added ability to batch delete/ignore search results]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

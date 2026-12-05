@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: pricing
-machine_hash: 182493562223e6215c754ac19f9650cfa4e0c86f1df959c1140086fb08cc201a
+machine_hash: 04dfa0d414e8fc36232671f1677fe16bbfbb7aa137ced4cb0f7b684934acae9f
 product: replit
 product_name: Replit
 record:
@@ -67,6 +67,8 @@ type: change
 # Invoice threshold update
 
 **Replit** · 2025-03-28 · [[Themes/pricing-model|Pricing Model]] · Pricing · [Official source](https://docs.replit.com/updates/2025/03/28/changelog) · from [[Releases/Replit/replit-2025-03-28-2025-03-28-e7e91c08|Replit updates — 2025-03-28]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -78,7 +80,6 @@ type: change
 <!-- chronolog:begin region="context" -->
 ## Also in this release
 
-- [[Changes/Replit/2025-03-28-deeplearningai-course-launch|DeepLearningAI course launch]] · Multimodal Input
 - [[Changes/Replit/2025-03-28-agent-v2-is-now-available|Agent v2 is now available]] · Agent Mode
 <!-- chronolog:end -->
 
@@ -92,7 +93,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

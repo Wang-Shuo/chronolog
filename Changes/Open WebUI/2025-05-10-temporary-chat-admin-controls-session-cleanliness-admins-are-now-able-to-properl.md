@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 0e50a648cd68b6026ef6206a13bac3656dad18ff8e591d2ba27dead401b17bb3
+machine_hash: af71bf4646993ebe0a2544404bba233294174a80bfc99cdf7a538369cc291ed5
 product: open-webui
 product_name: Open WebUI
 record:
@@ -48,10 +48,8 @@ record:
   title: "\U0001F4AC **Temporary Chat Admin Controls & Session Cleanliness**"
   type: change
 related_changes:
-- '[[Changes/Open WebUI/2025-05-05-looking-for-an-enterprise-plan-https-docs-openwebui-com-enterprise-speak-with-ou|
-  Looking for an Enterprise Plan((source link)]]'
-- "[[Changes/Open WebUI/2025-05-06-custom-azure-tts-api-url-support-added-you-can-now-define-a-custom-azure-text-to|\U0001F310
-  Custom Azure TTS API URL Support Added]]"
+- '[[Changes/Windsurf/2025-05-06-teams-knowledge|Teams: Knowledge]]'
+- '[[Changes/Windsurf/2025-05-06-teams-deploys|Teams Deploys]]'
 - '[[Changes/Replit/2025-05-09-teams-and-enterprise|Teams and Enterprise]]'
 source_release: '[[Releases/Open WebUI/open-webui-2025-05-10-v0-6-9-github-217796273-0ef5ec63|open-webui-2025-05-10-v0-6-9-github-217796273-0ef5ec63]]'
 source_type: github_releases
@@ -64,6 +62,8 @@ type: change
 # 💬 **Temporary Chat Admin Controls & Session Cleanliness**
 
 **Open WebUI** · 2025-05-10 · [[Themes/enterprise-admin|Enterprise and Administration]] · [Official source](https://github.com/open-webui/open-webui/releases/tag/v0.6.9) · from [[Releases/Open WebUI/open-webui-2025-05-10-v0-6-9-github-217796273-0ef5ec63|v0.6.9]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -91,7 +91,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
+- Earliest classified record in the tracked set (unreviewed): 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

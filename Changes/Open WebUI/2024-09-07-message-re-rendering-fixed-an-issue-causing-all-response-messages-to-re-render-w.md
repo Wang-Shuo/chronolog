@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 080a7bdc3420355a6341837dbdd2dd3d7d0071e6b68e865a5a73007ca769c90b
+machine_hash: 5b3167de21570965e97c7d8b0bad95b7f9dc116bab4a46db3395a9ab255bb4ac
 product: open-webui
 product_name: Open WebUI
 record:
@@ -46,10 +46,10 @@ record:
   title: "**\U0001F504 Message Re-rendering**"
   type: change
 related_changes:
-- '[[Changes/Gemini/2024-08-30-responses-in-gemini-became-faster|Responses in Gemini
-  became faster]]'
 - "[[Changes/Open WebUI/2024-09-04-websocket-connection-prioritization-modified-socket-io-configuration-to-prefer-w|\U0001F517
   Websocket Connection Prioritization]]"
+- "[[Changes/Open WebUI/2024-09-04-user-agent-in-comfyui-added-default-headers-in-comfyui-to-fix-access-issues-impr|\U0001F6E0️
+  User Agent in ComfyUI]]"
 - '[[Changes/Ollama/2024-09-06-2-reliability-and-performance-changes-in-v0-3-10|2
   Reliability and Performance changes in v0.3.10]]'
 source_release: '[[Releases/Open WebUI/open-webui-2024-09-07-v0-3-20-github-173953368-dacaadce|open-webui-2024-09-07-v0-3-20-github-173953368-dacaadce]]'
@@ -63,6 +63,8 @@ type: change
 # **🔄 Message Re-rendering**
 
 **Open WebUI** · 2024-09-07 · [[Themes/reliability-performance|Reliability and Performance]] · [Official source](https://github.com/open-webui/open-webui/releases/tag/v0.3.20) · from [[Releases/Open WebUI/open-webui-2024-09-07-v0-3-20-github-173953368-dacaadce|v0.3.20]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -91,7 +93,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

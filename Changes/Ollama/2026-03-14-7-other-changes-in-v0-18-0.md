@@ -7,7 +7,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 00182cf1cb6c41d05c5768e6940045a392d1443f9758983e4c3afb92cdb1f19b
+machine_hash: 1c7cf17eafe2aa5d36bb52ae29ea8f30afdf7e90511a9e99679f86db6ef3dd4c
 product: ollama
 product_name: Ollama
 record:
@@ -84,7 +84,6 @@ Source: https://github.com/ollama/ollama/releases/tag/v0.18.0
 - [[Changes/Ollama/2026-03-14-3-model-support-changes-in-v0-18-0|3 Model Support changes in v0.18.0]] · Model Support
 - [[Changes/Ollama/2026-03-14-ollama-will-now-ensure-context-compaction-occurs-at-the-correct-context-length-f|Ollama will now ensure context compaction occurs at the correct context length…]] · Context Window
 - [[Changes/Ollama/2026-03-14-ollama-can-now-be-selected-as-an-authentication-and-model-provider-during-opencl|Ollama can now be selected as an authentication and model provider during OpenClaw…]] · Account and Access
-- [[Changes/Ollama/2026-03-14-or-using-openclaw-s-onboarding|Or using OpenClaw’s onboarding]] · Interface Experience
 - [[Changes/Ollama/2026-03-14-4-reliability-and-performance-changes-in-v0-18-0|4 Reliability and Performance changes in v0.18.0]] · Reliability and Performance
 <!-- chronolog:end -->
 

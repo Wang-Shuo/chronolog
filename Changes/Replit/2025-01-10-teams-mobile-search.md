@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 537ef9a77d17ae34a56572a06a8958f0d8697706efb91c8f504602f7fe4d402d
+machine_hash: 089c6c62ec8582283aa63f71f1a7ca2ff9f8682fa534b6b6d04dd01129534af6
 product: replit
 product_name: Replit
 record:
@@ -55,8 +55,7 @@ record:
   title: Teams mobile search
   type: change
 related_changes:
-- '[[Changes/Aider/2024-12-26-improved-environment-variable-setup-messages-on-windows|Improved
-  environment variable setup messages on Windows]]'
+- '[[Changes/Replit/2024-12-27-replit-teams-updates|Replit Teams updates]]'
 - "[[Changes/Open WebUI/2025-01-05-native-notifications-for-channel-messages-stay-informed-with-integrated-desktop|\U0001F4E3
   Native Notifications for Channel Messages]]"
 - '[[Changes/LM Studio/2025-01-06-new-and-improved-installer|New and improved installer]]'
@@ -71,6 +70,8 @@ type: change
 # Teams mobile search
 
 **Replit** · 2025-01-10 · [[Themes/mobile-desktop|Mobile and Desktop]] · Launch · [Official source](https://docs.replit.com/updates/2025/01/10/changelog) · from [[Releases/Replit/replit-2025-01-10-2025-01-10-f947321a|Replit updates — 2025-01-10]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -99,7 +100,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

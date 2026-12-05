@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 548e518fb6d8149e0048ef3919d0768cbbc08f931b603c27372f541e512b84bd
+machine_hash: 89e0c2b8ad5ba7780a25d7f25a31026b421236e0888b6b2a6ac7c1d749a98c51
 product: lovable
 product_name: Lovable
 record:
@@ -56,8 +56,8 @@ record:
   title: Sign in to Lovable from your identity provider's portal
   type: change
 related_changes:
-- '[[Changes/Lovable/2026-07-09-workspace-invitations-expire-after-30-days|Workspace
-  invitations expire after 30 days]]'
+- '[[Changes/Codex CLI/2026-07-09-5-account-and-access-changes-in-rust-v0-144-0|5
+  Account and Access changes in rust-v0.144.0]]'
 - '[[Changes/Claude Code/2026-07-10-gateway-login-now-supports-anthropic-operated-public-gateway-endpoints|Gateway:
   /login now supports Anthropic-operated public gateway endpoints]]'
 - '[[Changes/GitHub Copilot CLI/2026-07-10-2-account-and-access-changes-in-v1-0-70|2
@@ -73,6 +73,8 @@ type: change
 # Sign in to Lovable from your identity provider's portal
 
 **Lovable** · 2026-07-10 · [[Themes/account-access|Account and Access]] · Launch · [Official source](https://docs.lovable.dev/changelog) · from [[Releases/Lovable/lovable-2026-07-10-2026-07-10-b0b0aa18|Lovable updates — 2026-07-10]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -88,7 +90,7 @@ type: change
 <!-- chronolog:begin region="context" -->
 ## Also in this release
 
-- [[Changes/Lovable/2026-07-10-see-project-status-in-your-browser-tab|See project status in your browser tab]] · Editor Experience
+- [[Changes/Lovable/2026-07-10-see-project-status-in-your-browser-tab|See project status in your browser tab]] · Interface Experience
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
@@ -101,7 +103,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

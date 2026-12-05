@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 7ea6f2ac63ac7dc17dd89c9b71bc491561f6d7d6f9b859cc3a2c1e7f0948c56e
+machine_hash: 18abaefceca79d5a411e195486e32d780bd8a054cc48a57555c9fdafe35f2531
 product: claude-code
 product_name: Claude Code
 record:
@@ -45,12 +45,12 @@ record:
     key=value`
   type: change
 related_changes:
-- '[[Changes/Kimi Code/2026-06-18-2-interface-experience-changes-in-kimi-code-0-18-0|2
-  Interface Experience changes in Kimi Code 0.18.0]]'
 - '[[Changes/Raycast/2026-06-18-2-interface-experience-changes-in-raycast-macos-0-65|2
   Interface Experience changes in Raycast macos 0.65]]'
 - '[[Changes/Raycast/2026-06-18-hud-windows-no-longer-appear-in-alt-tab-menu-selection|HUD
   : windows no longer appear in Alt+Tab menu selection]]'
+- '[[Changes/Raycast/2026-06-18-root-search-improved-search-latency-when-contacts-are-included-in-root-search|Root
+  Search : Improved search latency when Contacts are included in root search]]'
 source_release: '[[Releases/Claude Code/claude-code-2026-06-19-v2-1-183-github-341696059-98586912|claude-code-2026-06-19-v2-1-183-github-341696059-98586912]]'
 source_type: github_releases
 theme: interface-experience
@@ -62,6 +62,8 @@ type: change
 # Added `/config --help` to list all available shorthand keys for `/config key=value`
 
 **Claude Code** · 2026-06-19 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://github.com/anthropics/claude-code/releases/tag/v2.1.183) · from [[Releases/Claude Code/claude-code-2026-06-19-v2-1-183-github-341696059-98586912|v2.1.183]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -83,14 +85,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Interface Experience
 
-- Earlier: 2026-06-18 · Raycast · [[Changes/Raycast/2026-06-18-hud-windows-no-longer-appear-in-alt-tab-menu-selection|HUD : windows no longer appear in Alt+Tab menu selection]]
+- Earlier: 2026-06-18 · Raycast · [[Changes/Raycast/2026-06-18-root-search-improved-search-latency-when-contacts-are-included-in-root-search|Root Search : Improved search latency when Contacts are included in root search]]
 - Later: 2026-06-19 · Devin · [[Changes/Devin/2026-06-19-public-repos-shown-as-disabled-in-repo-picker|Public Repos Shown as Disabled in Repo Picker]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

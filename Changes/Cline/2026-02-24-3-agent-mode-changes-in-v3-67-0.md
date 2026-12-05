@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: a08c092db4ed0dccd9ab9e523b15f10ce2db19dd572b9a500cc689f92befda4d
+machine_hash: 9c9eaab53af1116b29ed30becfe6a910d423ff349e5c02a2d306b2db2edbe614
 product: cline
 product_name: Cline
 record:
@@ -61,6 +61,8 @@ type: change
 # 3 Agent Mode changes in v3.67.0
 
 **Cline** · 2026-02-24 · [[Themes/agent-mode|Agent Mode]] · Digest · [Official source](https://github.com/cline/cline/releases/tag/v3.67.0) · from [[Releases/Cline/cline-2026-02-24-v3-67-0-github-289672223-0705057f|v3.67.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -95,7 +97,7 @@ Source: https://github.com/cline/cline/releases/tag/v3.67.0
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

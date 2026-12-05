@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 2e0c8cacf3142d50d956189542743e6e7ce8ce4d64df9cac5e25a8180c1c0086
+machine_hash: c79fda027878667bf5523baa5e8e9bb3c9faed3ea649061304da130b50fb4fc5
 product: aider
 product_name: Aider
 record:
@@ -41,8 +41,8 @@ record:
   title: Improved editing performance on Jupyter Notebook `.ipynb` files
   type: change
 related_changes:
-- '[[Changes/Ollama/2024-08-13-ollama-will-now-import-gguf-files-faster-by-minimizing-file-copies|Ollama
-  will now import GGUF files faster by minimizing file copies]]'
+- '[[Changes/Descript/2024-08-14-flatten-tracks-on-web-and-desktop-preview|Flatten
+  Tracks on Web and Desktop preview]]'
 - '[[Changes/Open WebUI/2024-08-14-2-reliability-and-performance-changes-in-v0-3-13|2
   Reliability and Performance changes in v0.3.13]]'
 - '[[Changes/Runway/2024-08-14-generate-7x-faster-for-half-the-price-of-the-original-gen-3-alpha-while-still-ma|Gen-3
@@ -58,6 +58,8 @@ type: change
 # Improved editing performance on Jupyter Notebook `.ipynb` files
 
 **Aider** · 2024-08-20 · [[Themes/reliability-performance|Reliability and Performance]] · [Official source](https://github.com/Aider-AI/aider/releases/tag/v0.51.0) · from [[Releases/Aider/aider-2024-08-20-v0-51-0-github-171109140-6ace7052|Aider v0.51.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -84,7 +86,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

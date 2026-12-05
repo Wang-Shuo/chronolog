@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: c96a7f0a0c33b799a37c3d221cdda6c68b56a403e490462aeff329edf0306d8f
+machine_hash: 64b8db2d1364b08ce0dbe34ac1b12fc8e537cbf7b669be2c5af5a1659bfe1468
 product: lm-studio
 product_name: LM Studio
 record:
@@ -39,10 +39,11 @@ record:
   title: Turn on in chat sidebar
   type: change
 related_changes:
-- '[[Changes/Descript/2025-02-11-add-scene-in-script-toolbar|Add scene in Script toolbar]]'
 - '[[Changes/Descript/2025-02-11-smart-transitions|Smart Transitions]]'
 - '[[Changes/AnythingLLM/2025-02-18-chore-onboarding-language-translations-by-timothycarambat-in-https-github-com-mi|CHORE
   Onboarding language translations]]'
+- '[[Changes/LM Studio/2025-02-18-new-runtime-cmd-ctrl-shift-r-page-ui|New: Runtime
+  (cmd/ctrl + shift + R) page UI]]'
 source_release: '[[Releases/LM Studio/lm-studio-2025-02-18-0-3-10-4e03c834|lm-studio-2025-02-18-0-3-10-4e03c834]]'
 source_type: lmstudio_changelog
 theme: interface-experience
@@ -54,6 +55,8 @@ type: change
 # Turn on in chat sidebar
 
 **LM Studio** · 2025-02-18 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://lmstudio.ai/changelog/lmstudio/lmstudio-v0.3.10) · from [[Releases/LM Studio/lm-studio-2025-02-18-0-3-10-4e03c834|LM Studio 0.3.10]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -66,10 +69,10 @@ type: change
 ## Also in this release
 
 - [[Changes/LM Studio/2025-02-18-new-speculative-decoding-for-llama-cpp-and-mlx-models|New: 🔮 Speculative Decoding!]] · Model Support
+- [[Changes/LM Studio/2025-02-18-new-runtime-cmd-ctrl-shift-r-page-ui|New: Runtime (cmd/ctrl + shift + R) page UI]] · Interface Experience
 - [[Changes/LM Studio/2025-02-18-use-the-new-visualize-accepted-draft-tokens-feature-to-watch-speculative-decodin|Use the new "Visualize accepted draft tokens" feature to watch speculative decoding…]] · Context Window
 - [[Changes/LM Studio/2025-02-18-speculative-decoding-is-a-technique-that-can-speed-up-token-generation-by-up-to|Speculative Decoding is a technique that can speed up token generation by up…]] · Reliability and Performance
 - [[Changes/LM Studio/2025-02-18-6-model-support-changes-in-lm-studio-0-3-10|6 Model Support changes in LM Studio 0.3.10]] · Model Support
-- [[Changes/LM Studio/2025-02-18-new-runtime-cmd-ctrl-shift-r-page-ui|New: Runtime (cmd/ctrl + shift + R) page UI]] · Other changes
 - [[Changes/LM Studio/2025-02-18-10-other-changes-in-lm-studio-0-3-10|10 other changes in LM Studio 0.3.10]] · Other changes
 - [[Changes/LM Studio/2025-02-18-new-chat-appearance-expand-chat-container-to-window-width-option|New: Chat Appearance  "Expand chat container to window width" option]] · Other changes
 <!-- chronolog:end -->
@@ -84,7 +87,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

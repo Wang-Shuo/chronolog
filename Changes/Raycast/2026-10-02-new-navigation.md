@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 8eae22d584369b5cdbc3644406ea12f174eb94aa49cea3d3cd3a917a2c83d650
+machine_hash: afbb4cbacde8fbe4547d48fac5a9fa7b4a6780f142bac2d4d5a8bf52db3b4b0a
 product: raycast
 product_name: Raycast
 record:
@@ -64,6 +64,8 @@ type: change
 # New Navigation
 
 **Raycast** · 2026-10-02 · [[Themes/interface-experience|Interface Experience]] · Launch · [Official source](https://www.raycast.com/changelog/ios/1-3-8) · from [[Releases/Raycast/raycast-2026-10-02-ios-1-3-8-6fb225d6|Raycast ios 1.3.8]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -94,7 +96,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

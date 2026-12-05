@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: d33d6ff9c71bb20961c032d764cf47f7441874ed328acac283abae9c3bbb3aa6
+machine_hash: 45eec89f198bde1ab5c5c9d14c70e2212039122e86f1670a8e8ef2c2ff7705fb
 product: midjourney
 product_name: Midjourney
 record:
@@ -77,6 +77,8 @@ type: change
 # Hey @everyone @here we need to halt our free-gpu rewards for image-ranking until…
 
 **Midjourney** · 2024-03-13 · [[Themes/automation-scheduling|Automation and Scheduling]] · [Official source](https://updates.midjourney.com/halting-free-gpu-rewards/) · from [[Releases/Midjourney/midjourney-2024-03-13-https-updates-midjourney-com-halting-free-gpu-rewards-1ae59e99|Halting free-gpu rewards]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -109,7 +111,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-change-gain-with-volume-automation|Change gain, with volume automation]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-change-gain-with-volume-automation|Change gain, with volume automation]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

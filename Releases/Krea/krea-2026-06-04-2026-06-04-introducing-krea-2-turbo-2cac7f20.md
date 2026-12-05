@@ -2,8 +2,8 @@
 changes_count: 1
 date: '2026-06-04'
 description: 'Krea release Introducing Krea 2 Turbo on 2026-06-04: 1 tracked change
-  across Reliability and Performance'
-machine_hash: d9bd8a6134c0d4b351861a15ef12627185cba16fbbbcf434763a4afd2b18dd7f
+  across Model Support'
+machine_hash: 90b528051cdb671515316fa51f3e95c7953b741cf028004be4d80738472f7d68
 product: krea
 product_name: Krea
 record:
@@ -45,5 +45,5 @@ Tracked 1 card from 1 candidate line.
 
 ## Change Cards
 <!-- chronolog:begin region="cards" -->
-- [[Changes/Krea/2026-06-04-introducing-krea-2-turbo|Introducing Krea 2 Turbo]] · Reliability and Performance · Launch
+- [[Changes/Krea/2026-06-04-introducing-krea-2-turbo|Introducing Krea 2 Turbo]] · Model Support · Launch
 <!-- chronolog:end -->

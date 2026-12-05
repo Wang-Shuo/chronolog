@@ -1,23 +1,23 @@
 ---
 card_id: devin-2025-06-26-913f6f
 date: '2025-06-26'
-description: 'Devin · 2025-06-26 · Enterprise and Administration: We’ve redesigned
-  the Enterprise Connected Accounts UI to make it cleaner and more focused. Connecting…'
+description: 'Devin · 2025-06-26 · Interface Experience: We’ve redesigned the Enterprise
+  Connected Accounts UI to make it cleaner and more focused. Connecting accounts is…'
 diffusion:
-  first_in_tracked: '[[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export
-    members as CSV (for Enterprise Plans) Quickly download a list of the people…]]'
+  first_in_tracked: '[[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed
+    Sidebar]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 1990
+  lag_days: 2265
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
-  theme: enterprise-admin
+  theme: interface-experience
   tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: b20762f509c5f713098dea8764f8c1e9c85fe084aa1c5a13069c1b6ac8a18402
+machine_hash: c733aba9980e0f49ad37c2ecaa624cf871d6fdfb4d3306631bf99961a8376602
 product: devin
 product_name: Devin
 record:
@@ -40,18 +40,20 @@ record:
   slug: enterprise-connected-accounts-ui
   source_release: devin-2025-06-26-2025-06-26-16aa6e6c
   source_type: devin_changelog
-  theme: enterprise-admin
+  theme: interface-experience
+  theme_resolution: semantic-boundary-review-v1
   title: Enterprise Connected Accounts UI
   type: change
 related_changes:
-- '[[Changes/Replit/2025-06-13-teams-and-enterprise|Teams and Enterprise]]'
-- '[[Changes/Open WebUI/2025-06-16-looking-for-an-enterprise-plan-https-docs-openwebui-com-enterprise-speak-with-ou|
-  Looking for an Enterprise Plan((source link)]]'
-- '[[Changes/Synthesia/2025-06-25-we-re-super-excited-to-introduce-interactivity-to-our-enterprise-customer-and-cr|Make
-  your videos interactive]]'
+- '[[Changes/Descript/2025-06-26-panels-quick-access-for-panels-on-the-sidebar-like-project-and-elements|Panels
+  - Quick access for panels on the sidebar like Project, and Elements]]'
+- '[[Changes/Descript/2025-06-26-storyboard-view-get-a-visual-overview-of-every-scene-in-your-composition-and-qui|Storyboard
+  view: Get a visual overview of every scene in your composition…]]'
+- '[[Changes/Descript/2025-06-26-improved-timeline-tools-access-tools-from-the-toolbar-by-toggling-on-advanced-ti|Improved
+  timeline tools: Access tools from the toolbar by toggling on Advanced…]]'
 source_release: '[[Releases/Devin/devin-2025-06-26-2025-06-26-16aa6e6c|devin-2025-06-26-2025-06-26-16aa6e6c]]'
 source_type: devin_changelog
-theme: enterprise-admin
+theme: interface-experience
 title: Enterprise Connected Accounts UI
 type: change
 ---
@@ -59,7 +61,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # Enterprise Connected Accounts UI
 
-**Devin** · 2025-06-26 · [[Themes/enterprise-admin|Enterprise and Administration]] · Launch · [Official source](https://docs.devin.ai/release-notes/2025) · from [[Releases/Devin/devin-2025-06-26-2025-06-26-16aa6e6c|Devin updates — 2025-06-26]]
+**Devin** · 2025-06-26 · [[Themes/interface-experience|Interface Experience]] · Launch · [Official source](https://docs.devin.ai/release-notes/2025) · from [[Releases/Devin/devin-2025-06-26-2025-06-26-16aa6e6c|Devin updates — 2025-06-26]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -75,16 +79,16 @@ type: change
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Enterprise and Administration
+## Nearby in Interface Experience
 
-- Earlier: 2025-06-25 · Synthesia · [[Changes/Synthesia/2025-06-25-we-re-super-excited-to-introduce-interactivity-to-our-enterprise-customer-and-cr|Make your videos interactive]]
-- Later: 2025-06-27 · Replit · [[Changes/Replit/2025-06-27-teams-and-enterprise|Teams and Enterprise]]
+- Earlier: 2025-06-26 · Descript · [[Changes/Descript/2025-06-26-improved-timeline-tools-access-tools-from-the-toolbar-by-toggling-on-advanced-ti|Improved timeline tools: Access tools from the toolbar by toggling on Advanced…]]
+- Later: 2025-06-26 · Raycast · [[Changes/Raycast/2025-06-26-2-interface-experience-changes-in-raycast-windows-0-25|2 Interface Experience changes in Raycast windows 0.25]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

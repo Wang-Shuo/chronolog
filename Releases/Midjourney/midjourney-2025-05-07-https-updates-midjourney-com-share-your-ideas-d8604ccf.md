@@ -1,9 +1,8 @@
 ---
-changes_count: 1
+changes_count: 0
 date: '2025-05-07'
-description: 'Midjourney release Share your ideas! on 2025-05-07: 1 tracked change
-  across Collaboration'
-machine_hash: 4942c9c3ad3bb61161fdd076c43593aea182f3d0a0f9df96bc39d24fd792cfff
+description: 'Midjourney release Share your ideas! on 2025-05-07: no tracked changes'
+machine_hash: 3b62becde2b5fc1bdf5216df4f22a8da28273abd57f07324c4e56fc7853c88de
 product: midjourney
 product_name: Midjourney
 record:
@@ -40,10 +39,10 @@ version: '2025-05-07'
 <!-- chronolog:begin region="summary" -->
 We're preparing to do a new community idea-ranking activity later this week. Before we put it up, we want to give everyone an opportunity to share ideas for what we should work on. These ideas may be included in the voting.
 
-Tracked 1 card from 2 candidate lines.
+Tracked 0 cards from 2 candidate lines.
 <!-- chronolog:end -->
 
 ## Change Cards
 <!-- chronolog:begin region="cards" -->
-- [[Changes/Midjourney/2025-05-07-we-re-preparing-to-do-a-new-community-idea-ranking-activity-later-this-week-befo|Share your ideas!]] · Collaboration
+No change cards extracted.
 <!-- chronolog:end -->

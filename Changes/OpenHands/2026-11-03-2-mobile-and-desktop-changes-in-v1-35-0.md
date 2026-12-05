@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 1ecb3cca8c73ac5ce91d4302b0019af795d71771740b9f86524d64a1c68c5e6b
+machine_hash: 126d76416c70ac3a822f5d5e20fb8be6ad3ec31de02574138f00b623a595f171
 product: openhands
 product_name: OpenHands
 record:
@@ -45,7 +45,8 @@ record:
   title: 2 Mobile and Desktop changes in v1.35.0
   type: change
 related_changes:
-- '[[Changes/ElevenLabs/2026-11-02-android-sdk|Android SDK]]'
+- '[[Changes/Superwhisper/2026-10-30-optimized-for-iphone-duo|Optimized for iPhone
+  Duo!]]'
 - "[[Changes/Open WebUI/2026-11-03-image-drops-from-photo-apps-images-dropped-into-chats-and-channels-are-now-recog|\U0001F5BC️
   Image drops from photo apps. Images dropped into chats and channels are now…]]"
 - '[[Changes/OpenClaw/2026-11-03-4-mobile-and-desktop-changes-in-v2026-10-10|4 Mobile
@@ -61,6 +62,8 @@ type: change
 # 2 Mobile and Desktop changes in v1.35.0
 
 **OpenHands** · 2026-11-03 · [[Themes/mobile-desktop|Mobile and Desktop]] · Digest · [Official source](https://github.com/OpenHands/OpenHands/releases/tag/v1.35.0) · from [[Releases/OpenHands/openhands-2026-11-03-v1-35-0-github-433088800-6c59b2b0|v1.35.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -97,7 +100,7 @@ Source: https://github.com/OpenHands/OpenHands/releases/tag/v1.35.0
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

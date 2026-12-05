@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 65307c45e472c5b5dbccc6d7bc3dd58fe711e276e88d4d59601fb51e20bdcd71
+machine_hash: acaf073c23485d57ecaa4217aa9e0ea5d9e522b40842f159bde2a3bda14b1622
 product: cline
 product_name: Cline
 record:
@@ -51,7 +51,7 @@ record:
   title: Rename MCP tab 'Installed' to 'Configure'
   type: change
 related_changes:
-- '[[Changes/ElevenLabs/2025-09-22-sdk-releases|SDK Releases]]'
+- '[[Changes/ElevenLabs/2025-09-22-new-endpoints|New Endpoints]]'
 - '[[Changes/Codex CLI/2025-09-23-2-apps-and-integrations-changes-in-rust-v0-40-0|2
   Apps and Integrations changes in rust-v0.40.0]]'
 - '[[Changes/Gemini CLI/2025-09-24-5-apps-and-integrations-changes-in-v0-6-0|5 Apps
@@ -67,6 +67,8 @@ type: change
 # Rename MCP tab 'Installed' to 'Configure'
 
 **Cline** · 2025-09-25 · [[Themes/apps-integrations|Apps and Integrations]] · [Official source](https://github.com/cline/cline/releases/tag/v3.31.1) · from [[Releases/Cline/cline-2025-09-25-v3-31-1-github-249892175-cb59bf82|v3.31.1]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -91,7 +93,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 3e0f5d08f516927253577213a2621c457f95645d5bdc89655b8a1d84268a0564
+machine_hash: caae3271c49edaf2d18523c0daca69682280673799c849d1c1564ab6eeadc998
 product: suno
 product_name: Suno
 record:
@@ -61,6 +61,8 @@ type: change
 # 🚨 Extend is live on iOS!
 
 **Suno** · 2025-02-06 · [[Themes/mobile-desktop|Mobile and Desktop]] · [Official source](https://suno.com/release-notes/extend-is-live-on-ios) · from [[Releases/Suno/suno-2025-02-06-e-extend-is-live-on-ios-7c0544b7|🚨 Extend is live on iOS!]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -85,7 +87,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

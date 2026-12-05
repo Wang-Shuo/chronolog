@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 18f1a63b9ddce4b95b7082e91e4a1cf1bc8308df3c7412a1b95a8470f2a76ede
+machine_hash: 6fd07646926ee62a10a7161b7395425e55419b30d2b3be03b3cb78f19d21079c
 product: descript
 product_name: Descript
 record:
@@ -52,6 +52,8 @@ type: change
 # Updated Quick Insert menu
 
 **Descript** · 2019-09-18 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://feedback.descript.com/changelog/updated-quick-insert-menu) · from [[Releases/Descript/descript-2019-09-18-5d81cec5c0b2ab1de78e41cb-56eb3d95|Updated Quick Insert menu]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -74,7 +76,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

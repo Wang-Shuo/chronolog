@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 66a637b951b45138d08703c37c4023778b9c2136915f4097d8dcd9376f02391e
+machine_hash: 7b89e6d6e9c6f1826fd66850cc1b4961a81e11cc417dc6fd03c5272a35887e70
 product: ollama
 product_name: Ollama
 record:
@@ -45,8 +45,8 @@ record:
   title: 2 Reliability and Performance changes in v0.21.1
   type: change
 related_changes:
-- '[[Changes/Open WebUI/2026-04-21-24-reliability-and-performance-changes-in-v0-9-0|24
-  Reliability and Performance changes in v0.9.0]]'
+- '[[Changes/Windsurf/2026-04-21-improved-reliability-of-devin-cloud-connections-in-windsurf|Improved
+  reliability of Devin Cloud connections in Windsurf]]'
 - '[[Changes/Claude Code/2026-04-22-2-reliability-and-performance-changes-in-v2-1-117|2
   Reliability and Performance changes in v2.1.117]]'
 - '[[Changes/Devin/2026-04-22-merge-time-reduction-in-review|Merge Time Reduction
@@ -62,6 +62,8 @@ type: change
 # 2 Reliability and Performance changes in v0.21.1
 
 **Ollama** · 2026-04-22 · [[Themes/reliability-performance|Reliability and Performance]] · Digest · [Official source](https://github.com/ollama/ollama/releases/tag/v0.21.1) · from [[Releases/Ollama/ollama-2026-04-22-v0-21-1-github-311489814-9e26ae27|v0.21.1]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -95,7 +97,7 @@ Source: https://github.com/ollama/ollama/releases/tag/v0.21.1
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

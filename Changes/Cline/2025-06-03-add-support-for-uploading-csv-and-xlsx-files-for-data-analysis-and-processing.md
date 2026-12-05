@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 38df85e6cc2cc2d21ed15313f0ac1cd1a9da0d967944009e90782721dfde6a23
+machine_hash: 30084de1eba8dd3c0246cfab91e0c455af70ce91237b3b4145a6010e723ce616
 product: cline
 product_name: Cline
 record:
@@ -60,6 +60,8 @@ type: change
 # Add support for uploading CSV and XLSX files for data analysis and processing
 
 **Cline** · 2025-06-03 · [[Themes/file-data|Files and Data]] · [Official source](https://github.com/cline/cline/releases/tag/v3.17.9) · from [[Releases/Cline/cline-2025-06-03-v3-17-9-github-222580795-63fc22f6|v3.17.9]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -85,7 +87,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-in-document-export-there-s-a-field-where-the-user-can-add-the-number-of-seconds|Timecode offset]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-in-document-export-there-s-a-field-where-the-user-can-add-the-number-of-seconds|Timecode offset]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

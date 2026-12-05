@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 39ecbd351bc92251702981fbc739bcb3e2a3390724983a6fb6a008d098e4bb7f
+machine_hash: 176647505103b7d75d1629a0bf885a31bf7e5076f67e32f11558261fd10e9258
 product: synthesia
 product_name: Synthesia
 record:
@@ -43,9 +43,10 @@ record:
   title: Create video assets with Veo 3
   type: change
 related_changes:
-- '[[Changes/Devin/2025-08-06-enterprise-members-overhaul|Enterprise Members Overhaul]]'
 - '[[Changes/Devin/2025-08-08-enhanced-enterprise-members-management|Enhanced Enterprise
   Members Management]]'
+- '[[Changes/Replit/2025-08-08-streamline-your-team-management-with-enhanced-scim-https-docs-replit-com-teams-i|Streamline
+  your team management with enhanced…]]'
 - '[[Changes/Replit/2025-08-08-enterprise|Enterprise]]'
 source_release: '[[Releases/Synthesia/synthesia-2025-08-08-https-www-synthesia-io-updates-create-video-assets-with-veo-3-2f8b5910|synthesia-2025-08-08-https-www-synthesia-io-updates-create-video-assets-with-veo-3-2f8b5910]]'
 source_type: synthesia_changelog
@@ -58,6 +59,8 @@ type: change
 # Create video assets with Veo 3
 
 **Synthesia** · 2025-08-08 · [[Themes/enterprise-admin|Enterprise and Administration]] · [Official source](https://www.synthesia.io/updates/create-video-assets-with-veo-3) · from [[Releases/Synthesia/synthesia-2025-08-08-https-www-synthesia-io-updates-create-video-assets-with-veo-3-2f8b5910|Create video assets with Veo 3]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -80,7 +83,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
+- Earliest classified record in the tracked set (unreviewed): 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

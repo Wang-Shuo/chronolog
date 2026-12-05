@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: d79fa9acf25e513505a8d70bbbaf654d7a0d05926ff57dd9e1427875632fc6c2
+machine_hash: 10600196d4c971b4bede24a1a00af72c82c885f81d0a152bde7025a5cce190a4
 product: lovable
 product_name: Lovable
 record:
@@ -57,11 +57,12 @@ record:
   title: Security scan profiles
   type: change
 related_changes:
+- '[[Changes/Synthesia/2026-05-29-members-on-free-and-restricted-licenses-can-now-edit-scripts-and-add-screen-reco|Let
+  free workspace members help you edit]]'
 - '[[Changes/Codex CLI/2026-06-01-11-safety-and-privacy-changes-in-rust-v0-136-0|11
   Safety and Privacy changes in rust-v0.136.0]]'
 - '[[Changes/Lovable/2026-06-01-automatic-fixes-for-basic-scan-findings|Automatic
   fixes for Basic scan findings]]'
-- '[[Changes/Lovable/2026-06-01-improvements-and-bug-fixes|Improvements and bug fixes]]'
 source_release: '[[Releases/Lovable/lovable-2026-06-01-2026-06-01-63e7e167|lovable-2026-06-01-2026-06-01-63e7e167]]'
 source_type: lovable_changelog
 theme: safety-privacy
@@ -73,6 +74,8 @@ type: change
 # Security scan profiles
 
 **Lovable** · 2026-06-01 · [[Themes/safety-privacy|Safety and Privacy]] · Launch · [Official source](https://docs.lovable.dev/changelog) · from [[Releases/Lovable/lovable-2026-06-01-2026-06-01-63e7e167|Lovable updates — 2026-06-01]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -92,7 +95,7 @@ type: change
 
 - [[Changes/Lovable/2026-06-01-app-connector-salesforce|App connector: Salesforce]] · Apps and Integrations
 - [[Changes/Lovable/2026-06-01-automatic-fixes-for-basic-scan-findings|Automatic fixes for Basic scan findings]] · Safety and Privacy
-- [[Changes/Lovable/2026-06-01-improvements-and-bug-fixes|Improvements and bug fixes]] · Safety and Privacy
+- [[Changes/Lovable/2026-06-01-improvements-and-bug-fixes|Improvements and bug fixes]] · Account and Access
 - [[Changes/Lovable/2026-06-01-scheduled-security-scans-enterprise|Scheduled security scans (Enterprise)]] · Safety and Privacy
 <!-- chronolog:end -->
 
@@ -106,7 +109,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

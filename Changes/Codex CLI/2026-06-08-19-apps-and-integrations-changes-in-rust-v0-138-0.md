@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 05af26bc9bc9f595fd70bee1d4b5ccb8b4a431171136f0a4ffbaffd8f060b25d
+machine_hash: c935472a80963f5344abc544efd130a9e0bd4cdc8b84a93076520bdef2dbf59f
 product: codex-cli
 product_name: Codex CLI
 record:
@@ -97,6 +97,8 @@ type: change
 # 19 Apps and Integrations changes in rust-v0.138.0
 
 **Codex CLI** · 2026-06-08 · [[Themes/apps-integrations|Apps and Integrations]] · Digest · [Official source](https://github.com/openai/codex/releases/tag/rust-v0.138.0) · from [[Releases/Codex CLI/codex-cli-2026-06-08-rust-v0-138-0-github-336275797-115d015a|0.138.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -162,13 +164,13 @@ Source: https://github.com/openai/codex/releases/tag/rust-v0.138.0
 ## Nearby in Apps and Integrations
 
 - Earlier: 2026-06-07 · Ollama · [[Changes/Ollama/2026-06-07-ollama-launch-now-supports-hermes-desktop-a-native-desktop-interface-for-the-her|Ollama Launch now supports Hermes Desktop, a native desktop interface for the Hermes agent]]
-- Later: 2026-06-08 · ElevenLabs · [[Changes/ElevenLabs/2026-06-08-sdk-releases|SDK Releases]]
+- Later: 2026-06-08 · v0 · [[Changes/v0/2026-06-08-4-apps-and-integrations-changes-in-changelog-update|4 Apps and Integrations changes in Changelog update]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

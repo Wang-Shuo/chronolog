@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 36e3824974c76ba32986ec6ec0df92bfe7dd33b60a20105f3b1f641dcb0e1fd2
+machine_hash: 5a68e1f5f30577ed1e2df6124ce44d92be0166702c4bf4cd19b79bb7cad5a2c0
 product: v0
 product_name: v0
 record:
@@ -59,6 +59,8 @@ type: change
 # Added SAML-specific re-authentication link in repository connection dialog
 
 **v0** · 2026-03-13 · [[Themes/account-access|Account and Access]] · [Official source](https://v0.app/changelog#2026-03-13) · from [[Releases/v0/v0-2026-03-13-2026-03-13-934442d3|Bug fixes and improvements for Mar 13th]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -81,7 +83,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Notion · [[Changes/Notion/2020-07-28-sign-into-notion-with-your-apple-id-the-perfect-combination-of-speedy-and-secure|Sign into Notion with your Apple ID 🗝️ The perfect combination of speedy and secure]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

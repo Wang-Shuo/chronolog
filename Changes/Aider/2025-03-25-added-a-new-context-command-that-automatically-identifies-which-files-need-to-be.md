@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: dc7e4a85e14d6fc656dde0375d417201ba32e52fc82c95727a190b102068fe97
+machine_hash: cc3da1cf599ab3f4c558fceb48969f2449c3976f5d700fc444e7ee170ab9bd7b
 product: aider
 product_name: Aider
 record:
@@ -62,6 +62,8 @@ type: change
 # Added a new `/context` command that automatically identifies which files need…
 
 **Aider** · 2025-03-25 · [[Themes/context-window|Context Window]] · [Official source](https://github.com/Aider-AI/aider/releases/tag/v0.79.0) · from [[Releases/Aider/aider-2025-03-25-v0-79-0-github-208244032-7b6bcea7|Aider v0.79.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -88,7 +90,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

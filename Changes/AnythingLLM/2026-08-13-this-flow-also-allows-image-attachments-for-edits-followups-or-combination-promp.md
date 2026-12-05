@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 6abdeefe1b27df2500b6353c1a0dcedee86135e66ff94c107120ba3ef794d190
+machine_hash: 3c67ba005b46391085836b7ce7f5b65e8e6d0c24c0bd6d690ba15932ce6b16d9
 product: anythingllm
 product_name: AnythingLLM
 record:
@@ -45,12 +45,12 @@ record:
     prompts…
   type: change
 related_changes:
+- '[[Changes/GitHub Copilot CLI/2026-08-10-2-editor-experience-changes-in-v1-0-79|2
+  Editor Experience changes in v1.0.79]]'
 - '[[Changes/Cline/2026-08-11-remove-the-stale-double-check-completion-feature-tip|Remove
   the stale "Double-Check Completion" feature tip]]'
 - '[[Changes/Microsoft 365 Copilot/2026-08-11-parallel-content-and-identity-crawl-improves-content-freshness-web-microsoft-365|Parallel
   content and identity crawl improves content freshness…]]'
-- '[[Changes/Microsoft 365 Copilot/2026-08-11-sharepoint-authoritative-sites-windows-web-microsoft-365-sharepoint|SharePoint:
-  Authoritative Sites Windows, Web (Microsoft 365 SharePoint)]]'
 source_release: '[[Releases/AnythingLLM/anythingllm-2026-08-13-v1-16-0-github-370225907-6c7378c0|anythingllm-2026-08-13-v1-16-0-github-370225907-6c7378c0]]'
 source_type: github_releases
 theme: editor-experience
@@ -63,6 +63,8 @@ type: change
 # This flow also allows image attachments for edits, followups, or combination prompts…
 
 **AnythingLLM** · 2026-08-13 · [[Themes/editor-experience|Editor Experience]] · [Official source](https://github.com/Mintplex-Labs/anything-llm/releases/tag/v1.16.0) · from [[Releases/AnythingLLM/anythingllm-2026-08-13-v1-16-0-github-370225907-6c7378c0|AnythingLLM v1.16.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -89,14 +91,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Editor Experience
 
-- Earlier: 2026-08-11 · Microsoft 365 Copilot · [[Changes/Microsoft 365 Copilot/2026-08-11-sharepoint-authoritative-sites-windows-web-microsoft-365-sharepoint|SharePoint: Authoritative Sites Windows, Web (Microsoft 365 SharePoint)]]
+- Earlier: 2026-08-11 · Microsoft 365 Copilot · [[Changes/Microsoft 365 Copilot/2026-08-11-parallel-content-and-identity-crawl-improves-content-freshness-web-microsoft-365|Parallel content and identity crawl improves content freshness…]]
 - Later: 2026-08-13 · Cline · [[Changes/Cline/2026-08-13-use-the-editor-s-foreground-color-for-diff-block-text-so-diffs-stay-legible-in-t|Use the editor's foreground color for diff block text, so diffs stay legible…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

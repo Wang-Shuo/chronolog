@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 5476b374f9f5630963f3ebd7e084d3104cd2a191bc80a624f940ec351fe74f3a
+machine_hash: 685273c262c3ac6e4db1a95c8c103369249264a5016bde97d791d1c83699e2f0
 product: opencode
 product_name: OpenCode
 record:
@@ -43,11 +43,12 @@ record:
   title: 2 Model Support changes in v2.2.3
   type: change
 related_changes:
+- '[[Changes/OpenCode/2026-10-29-desktop-preserved-pending-model-labels-only-when-a-queued-prompt-actually-change|Desktop
+  Preserved pending model labels only when a queued prompt actually changes models]]'
 - '[[Changes/Superwhisper/2026-10-29-3-model-support-changes-in-superwhisper-windows-1-6-11|3
   Model Support changes in Superwhisper Windows 1.6.11]]'
 - '[[Changes/Claude Code/2026-10-30-2-model-support-changes-in-v2-1-314|2 Model Support
   changes in v2.1.314]]'
-- '[[Changes/Devin/2026-10-30-typed-finding-tags|Typed Finding Tags]]'
 source_release: '[[Releases/OpenCode/opencode-2026-10-30-v2-2-3-0c0c59eb|opencode-2026-10-30-v2-2-3-0c0c59eb]]'
 source_type: opencode_changelog
 theme: model-support
@@ -59,6 +60,8 @@ type: change
 # 2 Model Support changes in v2.2.3
 
 **OpenCode** · 2026-10-30 · [[Themes/model-support|Model Support]] · Digest · [Official source](https://opencode.ai/changelog/v2.2.3) · from [[Releases/OpenCode/opencode-2026-10-30-v2-2-3-0c0c59eb|v2.2.3]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -92,14 +95,14 @@ Source: https://opencode.ai/changelog/v2.2.3
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Model Support
 
-- Earlier: 2026-10-30 · Devin · [[Changes/Devin/2026-10-30-typed-finding-tags|Typed Finding Tags]]
+- Earlier: 2026-10-30 · Claude Code · [[Changes/Claude Code/2026-10-30-2-model-support-changes-in-v2-1-314|2 Model Support changes in v2.1.314]]
 - Later: 2026-10-30 · OpenCode · [[Changes/OpenCode/2026-10-30-core-reasoning-is-no-longer-turned-into-plain-text-when-you-switch-models-or-res|Core Reasoning is no longer turned into plain text when you switch models or resume…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

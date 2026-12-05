@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 4345e934fde39e7dbecdbd1c54cf7021ebb21587c14cee4361faacc1f888a3d4
+machine_hash: f97ea2e19e8e2efcac196eeb2366d2bcd2552098def722ef18682927a3e212a5
 product: aider
 product_name: Aider
 record:
@@ -43,12 +43,12 @@ record:
   title: New `--voice-format` switch to send voice audio as wav/mp3/webm, by @mbailey
   type: change
 related_changes:
+- "[[Changes/Open WebUI/2024-09-19-customizable-playback-speed-playback-speed-control-is-now-available-in-call-mode|\U0001F39A️
+  Customizable Playback Speed]]"
 - "[[Changes/Open WebUI/2024-09-24-enhanced-audio-support-now-includes-support-for-audio-x-m4a-files-broadening-com|\U0001F3B5
   Enhanced Audio Support]]"
 - "[[Changes/Open WebUI/2024-09-25-call-url-parameter-fix-corrected-functionality-for-call-url-search-parameter-ens|\U0001F4DE
   'Call' URL Parameter Fix]]"
-- '[[Changes/Synthesia/2024-09-26-record-your-screen-in-one-take-then-turn-it-into-a-polished-synthesia-video-with|Try
-  our new AI Screen Recorder]]'
 source_release: '[[Releases/Aider/aider-2024-09-29-v0-58-0-github-177475417-38cf7d0f|aider-2024-09-29-v0-58-0-github-177475417-38cf7d0f]]'
 source_type: github_releases
 theme: voice
@@ -60,6 +60,8 @@ type: change
 # New `--voice-format` switch to send voice audio as wav/mp3/webm, by @mbailey
 
 **Aider** · 2024-09-29 · [[Themes/voice|Voice and Audio]] · [Official source](https://github.com/Aider-AI/aider/releases/tag/v0.58.0) · from [[Releases/Aider/aider-2024-09-29-v0-58-0-github-177475417-38cf7d0f|Aider v0.58.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -80,14 +82,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Voice and Audio
 
-- Earlier: 2024-09-26 · Synthesia · [[Changes/Synthesia/2024-09-26-record-your-screen-in-one-take-then-turn-it-into-a-polished-synthesia-video-with|Try our new AI Screen Recorder]]
+- Earlier: 2024-09-25 · Open WebUI · [[Changes/Open WebUI/2024-09-25-call-url-parameter-fix-corrected-functionality-for-call-url-search-parameter-ens|📞 'Call' URL Parameter Fix]]
 - Later: 2024-10-07 · Open WebUI · [[Changes/Open WebUI/2024-10-07-2-voice-and-audio-changes-in-v0-3-31|2 Voice and Audio changes in v0.3.31]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

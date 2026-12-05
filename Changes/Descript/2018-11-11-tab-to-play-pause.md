@@ -15,7 +15,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: c09b9c52efe18b04136807f2e8574a6cfa0dabac392bda9fbb7b53ba5c85f8d8
+machine_hash: 6fe86106c6bb0fc4307d5664f99f55762078d2d3e978ebef0d469022409a0fd6
 product: descript
 product_name: Descript
 record:
@@ -48,6 +48,8 @@ type: change
 # TAB to play/pause
 
 **Descript** · 2018-11-11 · [[Themes/editor-experience|Editor Experience]] · [Official source](https://feedback.descript.com/changelog/new-keyboard-shortcuts) · from [[Releases/Descript/descript-2018-11-11-5d2804344a60f650a6153e19-1a3de455|New keyboard shortcuts]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -72,7 +74,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry among the 45 tracked products.
+- Earliest classified record among the 45 tracked products (unreviewed; not a capability launch date).
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

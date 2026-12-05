@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: c6ef7bab532e77e15ea7cc0c8dc160937568f6b99548d6758a7edec1e8f7a245
+machine_hash: 666df6ac64b1049bc967148fcfe332d16cb40f6eabeaf80528f85b1825baffc9
 product: cline
 product_name: Cline
 record:
@@ -69,6 +69,8 @@ type: change
 # Remove vestigial MCP server-key machinery from McpHub
 
 **Cline** · 2026-07-31 · [[Themes/memory|Memory and Personalization]] · [Official source](https://github.com/cline/cline/releases/tag/v4.1.1) · from [[Releases/Cline/cline-2026-07-31-v4-1-1-github-362850649-65f0da66|v4.1.1]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -91,7 +93,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-20 · ChatGPT · [[Changes/ChatGPT/2023-07-20-we-re-starting-to-roll-out-custom-instructions-giving-you-more-control-over-chat-37833c|Custom instructions are rolling out in beta]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-20 · ChatGPT · [[Changes/ChatGPT/2023-07-20-we-re-starting-to-roll-out-custom-instructions-giving-you-more-control-over-chat-37833c|Custom instructions are rolling out in beta]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

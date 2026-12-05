@@ -1,23 +1,24 @@
 ---
 card_id: gamma-2025-11-03-7b92f1
 date: '2025-11-03'
-description: 'Gamma · 2025-11-03 · Agent Mode: Now when you edit an AI-generated image
-  with Agent, those changes are automatically saved to your media drawer and [AI Images…'
+description: 'Gamma · 2025-11-03 · Files and Data: Now when you edit an AI-generated
+  image with Agent, those changes are automatically saved to your media drawer and
+  [AI…'
 diffusion:
-  first_in_tracked: '[[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents,
-    new docs]]'
+  first_in_tracked: '[[Changes/Descript/2019-09-18-in-document-export-there-s-a-field-where-the-user-can-add-the-number-of-seconds|Timecode
+    offset]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 851
+  lag_days: 2238
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
-  theme: agent-mode
+  theme: file-data
   tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: change
-machine_hash: 47e0e32b9143a023520707e986f8450693cac070204fa74f751a17739b39189d
+machine_hash: ab6536c3674e5573289df629f1981d598f4886e161e9ccd73b20df9152e6d32d
 product: gamma
 product_name: Gamma
 record:
@@ -46,19 +47,27 @@ record:
   slug: now-when-you-edit-an-ai-generated-image-with-agent-those-changes-are-automatical
   source_release: gamma-2025-11-03-690557f8b2c5060248680b81-02210261
   source_type: gamma_changelog
-  theme: agent-mode
+  theme: file-data
+  theme_resolution: evidence-bound-semantic-review-v1
+  theme_review:
+    rationale: Already-edited images are automatically saved and organized for reuse
+      in the media library; image editing itself is unchanged.
+    reviewed_on: '2026-11-11'
+    reviewer: Codex · archived-evidence semantic review
+    source_sha256: 2d61fab476c644b30588e2e913cff3fcf87f8690eec6725073ac302247181d60
+    theme: file-data
   title: Now when you edit an AI-generated image with Agent, those changes are automatically…
   type: change
 related_changes:
-- '[[Changes/Gemini CLI/2025-10-29-chore-subagents-remove-legacy-subagent-code-by-abhipatel12-in-https-github-com-g|chore(subagents):
-  Remove legacy subagent code]]'
-- '[[Changes/Codex CLI/2025-10-30-3-agent-mode-changes-in-rust-v0-52-0|3 Agent Mode
-  changes in rust-v0.52.0]]'
-- '[[Changes/Devin/2025-10-31-unified-agent-selection-experience|Unified Agent Selection
-  Experience]]'
+- '[[Changes/Gemini CLI/2025-10-22-document-all-settings-with-showindialog-true-by-scidomino-in-https-github-com-go|document
+  all settings with showInDialog: true]]'
+- '[[Changes/Codex CLI/2025-10-23-docs-document-exec-json-events-by-tibo-openai-in-https-github-com-openai-codex-p|docs:
+  document exec json events]]'
+- '[[Changes/Gemini CLI/2025-10-29-feat-docs-add-initial-release-confidence-document-by-galz10-in-https-github-com|feat(docs):
+  add initial release confidence document]]'
 source_release: '[[Releases/Gamma/gamma-2025-11-03-690557f8b2c5060248680b81-02210261|gamma-2025-11-03-690557f8b2c5060248680b81-02210261]]'
 source_type: gamma_changelog
-theme: agent-mode
+theme: file-data
 title: Now when you edit an AI-generated image with Agent, those changes are automatically…
 type: change
 ---
@@ -66,7 +75,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # Now when you edit an AI-generated image with Agent, those changes are automatically…
 
-**Gamma** · 2025-11-03 · [[Themes/agent-mode|Agent Mode]] · [Official source](https://ideas.gamma.app/changelog/agent-edited-images-now-saved-in-your-media-library) · from [[Releases/Gamma/gamma-2025-11-03-690557f8b2c5060248680b81-02210261|✨ Agent-edited images now saved in your media library]]
+**Gamma** · 2025-11-03 · [[Themes/file-data|Files and Data]] · [Official source](https://ideas.gamma.app/changelog/agent-edited-images-now-saved-in-your-media-library) · from [[Releases/Gamma/gamma-2025-11-03-690557f8b2c5060248680b81-02210261|✨ Agent-edited images now saved in your media library]]
+
+Theme classification reviewed: 2026-11-11 · Codex · archived-evidence semantic review. This is not a capability launch-date review.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,16 +97,16 @@ type: change
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Agent Mode
+## Nearby in Files and Data
 
-- Earlier: 2025-10-31 · Devin · [[Changes/Devin/2025-10-31-unified-agent-selection-experience|Unified Agent Selection Experience]]
-- Later: 2025-11-03 · GitHub Copilot CLI · [[Changes/GitHub Copilot CLI/2025-11-03-custom-agents-with-special-characters-in-filenames-no-longer-fail|Custom agents with special characters in filenames no longer fail]]
+- Earlier: 2025-10-29 · Gemini CLI · [[Changes/Gemini CLI/2025-10-29-feat-docs-add-initial-release-confidence-document-by-galz10-in-https-github-com|feat(docs): add initial release confidence document]]
+- Later: 2025-11-04 · Gemini CLI · [[Changes/Gemini CLI/2025-11-04-document-todo-tool-by-scidomino-in-https-github-com-google-gemini-gemini-cli-pul|Document todo tool]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-in-document-export-there-s-a-field-where-the-user-can-add-the-number-of-seconds|Timecode offset]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

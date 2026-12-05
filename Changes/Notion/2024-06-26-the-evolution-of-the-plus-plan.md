@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: b4e34bdfc717f0ba4ce0b23662da4c70fdcfda94390584ecd1bb427a864eb67a
+machine_hash: 52edaa24fcbc398062cb4f99bd04e2137a9fdd83e9759c772d002f2034477c3c
 product: notion
 product_name: Notion
 record:
@@ -86,6 +86,8 @@ type: change
 # The evolution of the Plus plan
 
 **Notion** · 2024-06-26 · [[Themes/collaboration|Collaboration]] · Launch · [Official source](https://www.notion.com/releases/2024-06-26) · from [[Releases/Notion/notion-2024-06-26-https-www-notion-com-releases-2024-06-26-8fee5f63|Upcoming changes coming to our Plus plan]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -128,7 +130,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
+- Earliest classified record in the tracked set (unreviewed): 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

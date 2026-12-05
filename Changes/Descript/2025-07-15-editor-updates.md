@@ -15,7 +15,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: f31cfbabbc24a251af5c576491cf1d5a584b57119755f27c4f9e59d46822da3a
+machine_hash: 01552959571cc5df070a5d4954eb5a0e8d5a5eb9bcc49a46e660c90909636386
 product: descript
 product_name: Descript
 record:
@@ -55,6 +55,8 @@ type: change
 # Editor updates**
 
 **Descript** · 2025-07-15 · [[Themes/editor-experience|Editor Experience]] · Launch · [Official source](https://feedback.descript.com/changelog/release-roundupjuly-15th-2025) · from [[Releases/Descript/descript-2025-07-15-6876a4379c30e0e186778b10-1f0cb94b|Release Roundup—July 15th, 2025]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -66,7 +68,7 @@ type: change
 <!-- chronolog:begin region="context" -->
 ## Also in this release
 
-- [[Changes/Descript/2025-07-15-new-in-labs-upload-from-mobile|New in Labs—Upload from Mobile]] · Mobile and Desktop
+- [[Changes/Descript/2025-07-15-new-in-labs-upload-from-mobile|New in Labs—Upload from Mobile]] · Multimodal Input
 - [[Changes/Descript/2025-07-15-ducking-is-now-lower-audio-of-other-layers|Ducking is now “Lower audio of other layers”]] · Voice and Audio
 <!-- chronolog:end -->
 
@@ -80,7 +82,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

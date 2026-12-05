@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 061512aa697d59f9a3241c4f47d4d66052e7cfee3573e11207464ee08c398fe8
+machine_hash: aef62e2e7cd4f159a15853935b1cf8231c66e48995293c3f51c9391bf1ac330c
 product: cline
 product_name: Cline
 record:
@@ -41,12 +41,11 @@ record:
   title: Change the `CLAUDE_CODE_MAX_OUTPUT_TOKENS`
   type: change
 related_changes:
-- "[[Changes/Open WebUI/2025-07-19-chat-preview-in-search-when-searching-chats-instantly-preview-results-in-context|\U0001F50E
-  Chat Preview in Search]]"
+- '[[Changes/Windsurf/2025-07-17-mentioning-conversations|mentioning conversations]]'
+- '[[Changes/Ollama/2025-07-18-ollama-ps-will-now-show-the-context-length-of-loaded-models|ollama
+  ps will now show the context length of loaded models]]'
 - '[[Changes/Cline/2025-07-22-change-available-cerebras-models-modify-context-window-by-arafatkatze-in-https-g|Change
   available Cerebras models + modify context window]]'
-- '[[Changes/Gemini CLI/2025-07-25-2-context-window-changes-in-v0-1-14|2 Context Window
-  changes in v0.1.14]]'
 source_release: '[[Releases/Cline/cline-2025-07-26-v3-20-2-github-235353730-e73811c6|cline-2025-07-26-v3-20-2-github-235353730-e73811c6]]'
 source_type: github_releases
 theme: context-window
@@ -58,6 +57,8 @@ type: change
 # Change the `CLAUDE_CODE_MAX_OUTPUT_TOKENS`
 
 **Cline** · 2025-07-26 · [[Themes/context-window|Context Window]] · [Official source](https://github.com/cline/cline/releases/tag/v3.20.2) · from [[Releases/Cline/cline-2025-07-26-v3-20-2-github-235353730-e73811c6|v3.20.2]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -77,14 +78,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Context Window
 
-- Earlier: 2025-07-25 · Gemini CLI · [[Changes/Gemini CLI/2025-07-25-2-context-window-changes-in-v0-1-14|2 Context Window changes in v0.1.14]]
+- Earlier: 2025-07-22 · Cline · [[Changes/Cline/2025-07-22-change-available-cerebras-models-modify-context-window-by-arafatkatze-in-https-g|Change available Cerebras models + modify context window]]
 - Later: 2025-07-29 · Cursor · [[Changes/Cursor/2025-07-29-at-the-end-of-a-conversation-you-can-now-see-how-much-of-the-context-window-is-u|View context usage in Chat]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

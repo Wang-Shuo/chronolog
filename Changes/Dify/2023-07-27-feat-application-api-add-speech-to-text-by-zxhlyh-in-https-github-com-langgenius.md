@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 2031a3a2cf17609646a50e0db809d82e29cf157aa536c4441102f4e52b164286
+machine_hash: f679c4f915425997b292ff190c125ed84ae7dad6787d755e7081d3e4f3104f9b
 product: dify
 product_name: Dify
 record:
@@ -57,6 +57,8 @@ type: change
 # Feat/application api add speech to text
 
 **Dify** · 2023-07-27 · [[Themes/voice|Voice and Audio]] · [Official source](https://github.com/langgenius/dify/releases/tag/0.3.11) · from [[Releases/Dify/dify-2023-07-27-0-3-11-github-113840517-6494b531|Version 0.3.11]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -68,8 +70,8 @@ type: change
 <!-- chronolog:begin region="context" -->
 ## Also in this release
 
-- [[Changes/Dify/2023-07-27-3-agent-mode-changes-in-0-3-11|3 Agent Mode changes in 0.3.11]] · Agent Mode
 - [[Changes/Dify/2023-07-27-add-clean-unused-dataset-command-by-johnjyong-in-https-github-com-langgenius-dif|add clean unused dataset command]] · Developer Workflow
+- [[Changes/Dify/2023-07-27-3-agent-mode-changes-in-0-3-11|3 other changes in 0.3.11]] · Other changes
 - [[Changes/Dify/2023-07-27-12-other-changes-in-0-3-11|12 other changes in 0.3.11]] · Other changes
 <!-- chronolog:end -->
 
@@ -83,7 +85,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

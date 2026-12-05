@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 7317d7024f989270f53997e9bfb30523e88005fe1f482ab7dacddac2f1eccb81
+machine_hash: 7045d5cf898130f285324894dcf0ba409432ee796aafeff9a54d58b74c7178d8
 product: devin
 product_name: Devin
 record:
@@ -64,6 +64,8 @@ type: change
 # Let Devin create Devins with MultiDevin
 
 **Devin** · 2024-09-03 · [[Themes/collaboration|Collaboration]] · Launch · [Official source](https://docs.devin.ai/release-notes/2024) · from [[Releases/Devin/devin-2024-09-03-2024-09-03-cf528823|Devin updates — 2024-09-03]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -79,7 +81,7 @@ type: change
 
 - [[Changes/Devin/2024-09-03-devin-responds-to-comments-on-prs|Devin responds to comments on PRs]] · Mobile and Desktop
 - [[Changes/Devin/2024-09-03-send-devin-code-reviews-in-product|Send Devin code reviews in product]] · Editor Experience
-- [[Changes/Devin/2024-09-03-enterprise-vpc-deployment|Enterprise VPC Deployment]] · Enterprise and Administration
+- [[Changes/Devin/2024-09-03-enterprise-vpc-deployment|Enterprise VPC Deployment]] · Safety and Privacy
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
@@ -92,7 +94,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
+- Earliest classified record in the tracked set (unreviewed): 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

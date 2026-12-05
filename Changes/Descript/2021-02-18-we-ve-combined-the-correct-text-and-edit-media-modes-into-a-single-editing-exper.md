@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 142f19ae7f4c1f013aa267bb1fe1eaf176ead5a1ec415e7ae6d2d9d7f385e619
+machine_hash: 188417df8f071f474cd51823d4d9bfb133c74674c15c54007c91a4cf336632cd
 product: descript
 product_name: Descript
 record:
@@ -61,6 +61,8 @@ type: change
 # Correct Text and Edit Media modes have been combined
 
 **Descript** · 2021-02-18 · [[Themes/editor-experience|Editor Experience]] · [Official source](https://feedback.descript.com/changelog/correct-text-and-edit-media-modes-have-been-combined) · from [[Releases/Descript/descript-2021-02-18-602b937724ab490accd72284-b65c9fde|Correct Text and Edit Media modes have been combined]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -83,7 +85,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

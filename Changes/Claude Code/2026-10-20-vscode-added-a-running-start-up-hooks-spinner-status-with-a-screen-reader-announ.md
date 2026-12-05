@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 15e14732a90e2325ce575cde26c4a7706db75cbb7a4bdefaa5a898cc562f5877
+machine_hash: 219ef41f9707d2466ad10554c7fd65db6fdbc4dd7de47e851e828665eb96ded6
 product: claude-code
 product_name: Claude Code
 record:
@@ -45,8 +45,8 @@ record:
     reader…'
   type: change
 related_changes:
-- '[[Changes/Raycast/2026-10-09-root-search-localized-application-names-should-now-correctly-be-searchable|Root
-  Search : Localized application names should now correctly be searchable]]'
+- '[[Changes/Claude Code/2026-10-05-vscode-added-a-screen-reader-announcement-message-queued-when-you-send-a-message|VSCode
+  Added a screen reader announcement, "Message queued.", when you send…]]'
 - '[[Changes/OpenClaw/2026-10-10-2-accessibility-and-localization-changes-in-v2026-10-1|2
   Accessibility and Localization changes in v2026.10.1]]'
 - '[[Changes/Devin/2026-10-14-chat-width-preference|Chat Width Preference]]'
@@ -61,6 +61,8 @@ type: change
 # [VSCode] Added a "Running start-up hooks" spinner status, with a screen reader…
 
 **Claude Code** · 2026-10-20 · [[Themes/accessibility-localization|Accessibility and Localization]] · [Official source](https://github.com/anthropics/claude-code/releases/tag/v2.1.305) · from [[Releases/Claude Code/claude-code-2026-10-20-v2-1-305-github-418781864-90995baa|v2.1.305]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -91,7 +93,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-11-19 · Raycast · [[Changes/Raycast/2020-11-19-improved-searching-for-localized-application-and-preference-names|Improved searching for localized application and preference names]]
+- Earliest classified record in the tracked set (unreviewed): 2020-11-19 · Raycast · [[Changes/Raycast/2020-11-19-improved-searching-for-localized-application-and-preference-names|Improved searching for localized application and preference names]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

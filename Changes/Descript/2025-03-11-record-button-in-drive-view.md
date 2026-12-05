@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 8016850b539456e465fe62a7e167cd958127fa1645c05e21d0db0d1a8aedc80f
+machine_hash: 80b26e1ccc19f64c2688773ba512a7848cf936c2ad1d73537f758cbd1f77e5a3
 product: descript
 product_name: Descript
 record:
@@ -65,6 +65,8 @@ type: change
 # Record button in Drive view
 
 **Descript** · 2025-03-11 · [[Themes/reliability-performance|Reliability and Performance]] · Launch · [Official source](https://feedback.descript.com/changelog/release-version-110) · from [[Releases/Descript/descript-2025-03-11-67d055ccb3acc17d9eacc9d6-c217f0c7|Release Version 110]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -90,7 +92,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

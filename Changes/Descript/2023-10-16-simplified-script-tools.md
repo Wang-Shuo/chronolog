@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: f58cb5e91520ae54f344bb6de4da13ec9f21403557b756427ba6deedb091e97d
+machine_hash: bca2b6b62509d0a88f926fa8fd15d1b513bc7756845e29ce7cce2a9b53bfeedb
 product: descript
 product_name: Descript
 record:
@@ -56,9 +56,10 @@ record:
   title: Simplified Script tools
   type: change
 related_changes:
+- '[[Changes/ChatGPT/2023-07-25-chatgpt-for-android-is-now-available-for-download-in-the-united-states-india-ban-6b21e9|Introducing
+  the ChatGPT app for Android]]'
 - '[[Changes/Ollama/2023-09-06-note-cmake-is-required-to-build-dependencies-on-macos-it-can-be-installed-with-b|Note:
   cmake is required to build dependencies]]'
-- '[[Changes/Descript/2023-09-18-new-add-layer-panel|New add layer panel]]'
 - '[[Changes/Ollama/2023-10-13-ollama-for-macos-will-now-always-update-to-the-latest-version-even-if-earlier-up|Ollama
   for macOS will now always update to the latest version, even if earlier…]]'
 source_release: '[[Releases/Descript/descript-2023-10-16-65243a48ec2dd97343eccd6b-ff9e32b2|descript-2023-10-16-65243a48ec2dd97343eccd6b-ff9e32b2]]'
@@ -72,6 +73,8 @@ type: change
 # Simplified Script tools
 
 **Descript** · 2023-10-16 · [[Themes/mobile-desktop|Mobile and Desktop]] · Launch · [Official source](https://feedback.descript.com/changelog/release-version-75) · from [[Releases/Descript/descript-2023-10-16-65243a48ec2dd97343eccd6b-ff9e32b2|Release Version 75]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -101,7 +104,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 46ab468123dcafe9339d34003dfa20df5b383e068045d36c1f86af92b6c55208
+machine_hash: dd55a4867c69eaa98c0b2e04679c0c85d27a69b5c64fcf92f9de416256ab002f
 product: synthesia
 product_name: Synthesia
 record:
@@ -59,6 +59,8 @@ type: change
 # Add Quizzes to any Synthesia video
 
 **Synthesia** · 2025-11-03 · [[Themes/editor-experience|Editor Experience]] · [Official source](https://www.synthesia.io/updates/add-quizzes-to-any-synthesia-video) · from [[Releases/Synthesia/synthesia-2025-11-03-https-www-synthesia-io-updates-add-quizzes-to-any-synthesia-vide-53ae7506|Add Quizzes to any Synthesia video]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -81,7 +83,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

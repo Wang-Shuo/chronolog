@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 9910b344a6923530e75bf91ac263dd1504bc61381113b7701a2f9fe2f6884290
+machine_hash: c72df9a7d3fd1c3b81238ebb24df55b92d394e626da9e5c1005826840cb50f79
 product: heygen
 product_name: HeyGen
 record:
@@ -43,8 +43,8 @@ record:
   title: Typography
   type: change
 related_changes:
-- '[[Changes/Ollama/2026-02-27-qwen-3-5-https-ollama-com-library-qwen3-5-a-family-of-open-source-multimodal-mod|Qwen
-  3.5((source link) a family of open-source multimodal…]]'
+- "[[Changes/Open WebUI/2026-02-23-text-file-type-detection-fix-typescript-and-other-text-files-that-were-mis-detec|\U0001F4C4
+  Text file type detection fix. TypeScript and other text files…]]"
 - '[[Changes/Codex CLI/2026-03-02-2-multimodal-input-changes-in-rust-v0-107-0|2 Multimodal
   Input changes in rust-v0.107.0]]'
 - '[[Changes/Descript/2026-03-02-new-colors-in-the-app|New colors in the app]]'
@@ -59,6 +59,8 @@ type: change
 # Typography
 
 **HeyGen** · 2026-03-13 · [[Themes/multimodal|Multimodal Input]] · Launch · [Official source](https://heygen.noticeable.news/publications/introducing-styles-for-video-agent) · from [[Releases/HeyGen/heygen-2026-03-13-https-heygen-noticeable-news-publications-introducing-styles-for-f8b6cc82|Introducing Styles for Video Agent]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -83,7 +85,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

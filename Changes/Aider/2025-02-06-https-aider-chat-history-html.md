@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: e360adb0dcd88ceed5db67ff1a06fe690b8a3e5b64ec7a0255fc1f09f332d3e2
+machine_hash: 0834563318ec48452bfa5aba92504afdd9bac5d82a8636648fc71c8107bca4fd
 product: aider
 product_name: Aider
 record:
@@ -57,6 +57,8 @@ type: change
 # https://aider.chat/HISTORY.html
 
 **Aider** · 2025-02-06 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://github.com/Aider-AI/aider/releases/tag/v0.74.0) · from [[Releases/Aider/aider-2025-02-06-v0-74-0-github-198937852-317852a7|Aider v0.74.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -83,7 +85,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

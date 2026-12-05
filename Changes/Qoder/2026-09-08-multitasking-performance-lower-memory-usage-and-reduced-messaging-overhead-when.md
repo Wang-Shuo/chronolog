@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: f160341da095cd66cda7f98d4d7fc5c00482490ec0f29df3bc75a77161fef5cd
+machine_hash: 830938cb6fcf544d014c18a623a02c8b0eac5da8e275effeaab658ebe86ab291
 product: qoder
 product_name: Qoder
 record:
@@ -68,6 +68,8 @@ type: change
 # **Multitasking performance**: Lower memory usage and reduced messaging overhead…
 
 **Qoder** · 2026-09-08 · [[Themes/reliability-performance|Reliability and Performance]] · [Official source](https://changelog.qoder.com/app#0.2.1) · from [[Releases/Qoder/qoder-2026-09-08-0-2-1-e232686f|Qoder 0.2.1]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -94,7 +96,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

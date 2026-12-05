@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: a774a6916dc08dde3066b0ce146e60600677d1b1334980626b621655ff0fb835
+machine_hash: bf0d3e2542b79d618080634ec4c0fccd3f3f2825b623fe525107b479c06073e6
 product: ollama
 product_name: Ollama
 record:
@@ -59,6 +59,8 @@ type: change
 # New desktop onboarding flow on first launch
 
 **Ollama** · 2026-08-19 · [[Themes/mobile-desktop|Mobile and Desktop]] · [Official source](https://github.com/ollama/ollama/releases/tag/v0.32.15) · from [[Releases/Ollama/ollama-2026-08-19-v0-32-15-github-373215105-3ab1cb25|v0.32.15]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -84,7 +86,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: a8f13ee832a9f083601805bbc2130dae16bda2750b18a026221fc096a461b11f
+machine_hash: 3500e6d5f359a6bb6deecbddf1a8c50c4fbabf8895487630ec347fdcc92bbbfe
 product: aider
 product_name: Aider
 record:
@@ -58,6 +58,8 @@ type: change
 # Aider is better at offering to add files to the chat on Windows
 
 **Aider** · 2024-07-18 · [[Themes/mobile-desktop|Mobile and Desktop]] · [Official source](https://github.com/Aider-AI/aider/releases/tag/v0.45.0) · from [[Releases/Aider/aider-2024-07-18-v0-45-0-github-166117451-6702cfa2|Aider v0.45.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -83,7 +85,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

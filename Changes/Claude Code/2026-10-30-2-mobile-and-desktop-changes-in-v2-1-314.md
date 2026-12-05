@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 95fb32dde82fe1a74a825c79ed7c21ca0724bce2250f5b606c5102f3543938f3
+machine_hash: 35cf752dd4d517cd1447f4f6313ea381e0dc92630c81cab94e8184383a00a692
 product: claude-code
 product_name: Claude Code
 record:
@@ -46,8 +46,8 @@ record:
   title: 2 Mobile and Desktop changes in v2.1.314
   type: change
 related_changes:
-- '[[Changes/OpenCode/2026-10-29-keep-working-toward-a-goal|Keep Working Toward a
-  Goal]]'
+- '[[Changes/OpenCode/2026-10-29-9-mobile-and-desktop-changes-in-v2-2-1|9 Mobile and
+  Desktop changes in v2.2.1]]'
 - '[[Changes/OpenCode/2026-10-29-opencode-ai-provider-removals-and-renames|opencode/ai
   provider removals and renames]]'
 - '[[Changes/Superwhisper/2026-10-29-s1-mini-tone-slider-updated-to-match-macos|S1-mini
@@ -63,6 +63,8 @@ type: change
 # 2 Mobile and Desktop changes in v2.1.314
 
 **Claude Code** · 2026-10-30 · [[Themes/mobile-desktop|Mobile and Desktop]] · Digest · [Official source](https://github.com/anthropics/claude-code/releases/tag/v2.1.314) · from [[Releases/Claude Code/claude-code-2026-10-30-v2-1-314-github-428518421-b7ac83d7|v2.1.314]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -100,7 +102,7 @@ Source: https://github.com/anthropics/claude-code/releases/tag/v2.1.314
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

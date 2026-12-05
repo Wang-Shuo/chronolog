@@ -1,0 +1,9 @@
+{
+  "copied_files_verified": 19,
+  "existing_input_archives_verified": 4,
+  "acceptance_readme_local_links": 303,
+  "missing_links": 0,
+  "result": "failed feasibility gate, no expansion",
+  "no_new_independent_sample": true,
+  "no_candidate_installed": true
+}

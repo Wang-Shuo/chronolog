@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 7ee0762631ce7c7e40dec5a690b002440d6de3e8d0344b521466ddd03b06a292
+machine_hash: 72cd52e4463f6839188578610b044336e438bf605dc755e2aa2ae7e073af3b2f
 product: cline
 product_name: Cline
 record:
@@ -59,6 +59,8 @@ type: change
 # Throttle diff view updates during streaming to reduce UI flickering and improve…
 
 **Cline** · 2026-01-27 · [[Themes/reliability-performance|Reliability and Performance]] · [Official source](https://github.com/cline/cline/releases/tag/v3.54.0) · from [[Releases/Cline/cline-2026-01-27-v3-54-0-github-280361451-f31b8c09|v3.54.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,7 +88,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

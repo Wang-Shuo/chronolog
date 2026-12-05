@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 09d9e142d53b70dcea4d23e1170e9ce2f31b672ccc96510df98b0aaf112a65dd
+machine_hash: ade40f3f6363b325220cede1c52c11749ed256d78c4a9cc22bd33ddc423cb8fd
 product: midjourney
 product_name: Midjourney
 record:
@@ -68,6 +68,8 @@ type: change
 # Folders and organizing
 
 **Midjourney** · 2026-08-21 · [[Themes/interface-experience|Interface Experience]] · Launch · [Official source](https://updates.midjourney.com/changelog-8-20-26/) · from [[Releases/Midjourney/midjourney-2026-08-21-https-updates-midjourney-com-changelog-8-20-26-14cf073b|Changelog - 8/20/26]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -99,7 +101,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

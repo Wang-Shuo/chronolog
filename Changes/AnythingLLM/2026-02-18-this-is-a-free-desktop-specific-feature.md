@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: c54fc3719f1a7d108b5fbfd9ecfe77c32286cb014f002160a52af461f2da5a3d
+machine_hash: cf1a361ac7552a4e3f1a6c0a01469eb29602cddb0a51b6dcda7b63fbdd5d7655
 product: anythingllm
 product_name: AnythingLLM
 record:
@@ -49,6 +49,7 @@ related_changes:
   Mobile and Desktop changes in rust-v0.102.0]]'
 source_release: '[[Releases/AnythingLLM/anythingllm-2026-02-18-v1-11-0-github-287769284-f143c253|anythingllm-2026-02-18-v1-11-0-github-287769284-f143c253]]'
 source_type: github_releases
+superseded: true
 theme: mobile-desktop
 title: ' this is a free & desktop specific feature!'
 type: change

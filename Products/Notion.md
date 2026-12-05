@@ -15,7 +15,7 @@ coverage:
 created: '2020-01-09'
 date: '2026-10-19'
 description: 'Notion: 154 archived releases and 527 tracked changes.'
-machine_hash: c761a028161815170f833d0043a827569d26d10ea98ffa0977ee421e581ee272
+machine_hash: 271a0369709aeb8291c580eec67363bbc87f81e41c0858b15e1b56b927359162
 modified: '2026-10-19'
 product: notion
 product_name: Notion
@@ -24,28 +24,29 @@ tags:
 - product
 title: Notion
 top_themes:
-- agent-mode
 - interface-experience
+- agent-mode
 - collaboration
-- mobile-desktop
 - apps-integrations
-- editor-experience
+- mobile-desktop
 - reliability-performance
+- editor-experience
 - automation-scheduling
 - enterprise-admin
 - meeting-notes
 - model-support
 - pricing-model
-- context-window
 - developer-workflow
 - safety-privacy
+- context-window
+- search-browsing
 - file-data
 - account-access
-- search-browsing
 - memory
 - accessibility-localization
 - multimodal
 - voice
+- artifact-creation
 - presentation-creation
 - image-generation
 verbosity_baseline: 3.63
@@ -88,14 +89,14 @@ No reviewed eras assigned yet. The release archive below is chronological.
 
 ## Themes
 <!-- chronolog:begin region="themes" -->
-- [[Themes/agent-mode|Agent Mode]] · 62 cards · ████████████
-- [[Themes/interface-experience|Interface Experience]] · 59 cards · ███████████
-- [[Themes/collaboration|Collaboration]] · 52 cards · ██████████
-- [[Themes/mobile-desktop|Mobile and Desktop]] · 44 cards · █████████
-- [[Themes/apps-integrations|Apps and Integrations]] · 37 cards · ███████
+- [[Themes/interface-experience|Interface Experience]] · 61 cards · ████████████
+- [[Themes/agent-mode|Agent Mode]] · 60 cards · ████████████
+- [[Themes/collaboration|Collaboration]] · 49 cards · ██████████
+- [[Themes/apps-integrations|Apps and Integrations]] · 39 cards · ████████
+- [[Themes/mobile-desktop|Mobile and Desktop]] · 38 cards · ███████
 - [[Themes/editor-experience|Editor Experience]] · 32 cards · ██████
-- [[Themes/reliability-performance|Reliability and Performance]] · 29 cards · ██████
-- [[Themes/automation-scheduling|Automation and Scheduling]] · 23 cards · ████
+- [[Themes/reliability-performance|Reliability and Performance]] · 32 cards · ██████
+- [[Themes/automation-scheduling|Automation and Scheduling]] · 23 cards · █████
 - Other changes · 67 cards
 <!-- chronolog:end -->
 
@@ -288,7 +289,7 @@ Acquisition details, how cards are made and known gaps: [[About]].
 
 **2026** · 133 cards
 
-- 2026-10-19 · Agent Mode: [[Changes/Notion/2026-10-19-connect-your-chatgpt-plus-pro-or-go-plan-to-your-personal-notion-agent|Connect your ChatGPT Plus, Pro, or Go plan to your personal Notion Agent]]
+- 2026-10-19 · Pricing Model: [[Changes/Notion/2026-10-19-connect-your-chatgpt-plus-pro-or-go-plan-to-your-personal-notion-agent|Connect your ChatGPT Plus, Pro, or Go plan to your personal Notion Agent]]
 - 2026-10-19 · Agent Mode: [[Changes/Notion/2026-10-19-we-rebuilt-our-agent-harness-again|We rebuilt our agent harness]]
 - 2026-10-19 · Pricing Model: [[Changes/Notion/2026-10-19-your-credits-go-about-10-further|Your credits go about 10× further]]
 - 2026-10-19 · Reliability and Performance: [[Changes/Notion/2026-10-19-they-can-work-on-tasks-for-up-to-24-hours-and-chats-load-up-to-50-faster-on-mobi|They can work on tasks for up to 24 hours]]
@@ -307,12 +308,12 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2026-09-15 · Agent Mode: [[Changes/Notion/2026-09-15-on-the-go-use-the-notion-agents-ios-app|On the go?]]
 - 2026-09-15 · Agent Mode: [[Changes/Notion/2026-09-15-custom-agents-can-do-the-post-meeting-work-for-you|Custom Agents can do the post-meeting work for you]]
 - 2026-09-15 · Agent Mode: [[Changes/Notion/2026-09-15-and-a-few-more|And a few more…]]
-- 2026-09-15 · Collaboration: [[Changes/Notion/2026-09-15-take-your-team-s-skills-to-claude-code-codex-cursor-and-more|Take your team’s skills to Claude Code, Codex, Cursor, and more]]
+- 2026-09-15 · Model Support: [[Changes/Notion/2026-09-15-take-your-team-s-skills-to-claude-code-codex-cursor-and-more|Take your team’s skills to Claude Code, Codex, Cursor, and more]]
 - 2026-09-15 · Context Window: [[Changes/Notion/2026-09-15-run-a-skill-the-moment-you-need-it|Run a skill the moment you need it]]
 - 2026-09-15 · Agent Mode: [[Changes/Notion/2026-09-15-write-it-once-and-ai-runs-it-your-way|Write it once, and AI runs it your way]]
 - 2026-09-15 · Agent Mode: [[Changes/Notion/2026-09-15-have-your-custom-agent-call-sub-agents|Have your Custom Agent call sub-agents]]
 - 2026-09-15 · Agent Mode: [[Changes/Notion/2026-09-15-ask-your-agent-to-connect-github-amplitude-and-more|Ask your agent to connect GitHub, Amplitude, and more]]
-- 2026-09-15 · Collaboration: [[Changes/Notion/2026-09-15-every-ai-skill-your-team-needs-in-one-library|Every AI skill your team needs, in one library]]
+- 2026-09-15 · Search and Browsing: [[Changes/Notion/2026-09-15-every-ai-skill-your-team-needs-in-one-library|Every AI skill your team needs, in one library]]
 - 2026-09-15 · Model Support: [[Changes/Notion/2026-09-15-browse-every-model-and-see-which-is-best-for-the-job|Browse every model, and see which is best for the job]]
 - 2026-09-09 · Enterprise and Administration: [[Changes/Notion/2026-09-09-what-s-on-your-team-s-model-roster-that-s-up-to-you-with-model-controls-workspac|Control which AI models your agents can use]]
 - 2026-08-28 · Agent Mode: [[Changes/Notion/2026-08-28-your-agents-can-now-propose-changes-instead-of-making-them-directly-ask-your-age|Ask your agent to suggest edits]]
@@ -333,7 +334,7 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2026-07-01 · Agent Mode: [[Changes/Notion/2026-07-01-orchestrate-external-agents-claude-cursor-and-more-soon|Orchestrate External Agents (Claude, Cursor, and more soon)]]
 - 2026-07-01 · Collaboration: [[Changes/Notion/2026-07-01-your-agents-shouldn-t-be-stuck-in-one-off-chats-now-you-can-bring-multiple-agent|Your agents shouldn’t be stuck in one-off chats]]
 - 2026-07-01 · Agent Mode: [[Changes/Notion/2026-07-01-track-custom-agent-actions-in-the-audit-log|Track Custom Agent actions in the audit log]]
-- 2026-07-01 · Agent Mode: [[Changes/Notion/2026-07-01-and-a-few-more|And a few more …]]
+- 2026-07-01 · Apps and Integrations: [[Changes/Notion/2026-07-01-and-a-few-more|And a few more …]]
 - 2026-07-01 · Meeting Notes: [[Changes/Notion/2026-07-01-smarter-meeting-summaries-with-speaker-labels|Smarter meeting summaries with speaker labels]]
 - 2026-07-01 · Agent Mode: [[Changes/Notion/2026-07-01-your-notion-agents-now-speak-microsoft|Your Notion Agents now speak Microsoft]]
 - 2026-07-01 · Apps and Integrations: [[Changes/Notion/2026-07-01-five-new-mcp-connections-for-custom-agents|Five new MCP connections for Custom Agents]]
@@ -438,7 +439,7 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2025-11-17 · Meeting Notes: [[Changes/Notion/2025-11-17-get-the-full-context-from-meeting-summaries|Get the full context from meeting summaries]]
 - 2025-11-17 · Agent Mode: [[Changes/Notion/2025-11-17-stay-on-the-lookout-for-seasonal-agent-accessories-like-these-for-halloween|Stay on the lookout for seasonal Agent accessories— like these for Halloween!]]
 - 2025-11-17 · Agent Mode: [[Changes/Notion/2025-11-17-your-calendar-is-now-searchable|Your calendar is now searchable]]
-- 2025-11-17 · Editor Experience: [[Changes/Notion/2025-11-17-create-a-two-way-sync-with-notion-calendar-and-your-databases-now-you-can-edit-t|Create a two-way sync with Notion Calendar and your databases!]]
+- 2025-11-17 · Apps and Integrations: [[Changes/Notion/2025-11-17-create-a-two-way-sync-with-notion-calendar-and-your-databases-now-you-can-edit-t|Create a two-way sync with Notion Calendar and your databases!]]
 - 2025-11-17 · Meeting Notes: [[Changes/Notion/2025-11-17-meeting-notes-also-got-its-biggest-upgrade-including-a-new-home-in-your-sidebar|Meeting notes also got its biggest upgrade, including a new home in your sidebar]]
 - 2025-11-17 · Reliability and Performance: [[Changes/Notion/2025-11-17-finally-pages-are-loading-15-faster-it-s-a-strong-start-to-3-0|Finally, pages are loading 15% faster]]
 - 2025-11-14 · Collaboration: [[Changes/Notion/2025-11-14-catch-up-on-comments|Catch up on comments]]
@@ -461,7 +462,7 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2025-07-22 · Mobile and Desktop: [[Changes/Notion/2025-07-22-on-web-or-desktop-go-to-settings-preferences-language|On web or desktop, go to Settings → Preferences → Language]]
 - 2025-07-22 · Accessibility and Localization: [[Changes/Notion/2025-07-22-here-s-how-you-can-set-your-language|Here’s how you can set your language]]
 - 2025-07-10 · Apps and Integrations: [[Changes/Notion/2025-07-10-build-with-replit-manage-with-notion|Build with Replit, manage with Notion]]
-- 2025-07-10 · Enterprise and Administration: [[Changes/Notion/2025-07-10-search-gmail-with-enterprise-search|Search Gmail with Enterprise Search]]
+- 2025-07-10 · Safety and Privacy: [[Changes/Notion/2025-07-10-search-gmail-with-enterprise-search|Search Gmail with Enterprise Search]]
 - 2025-07-10 · Mobile and Desktop: [[Changes/Notion/2025-07-10-lots-of-improvements|Lots of improvements!]]
 - 2025-07-10 · Enterprise and Administration: [[Changes/Notion/2025-07-10-and-search-across-linear|and search across Linear]]
 - 2025-07-10 · Interface Experience: [[Changes/Notion/2025-07-10-databases-got-a-makeover|Databases got a makeover]]
@@ -470,7 +471,7 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2025-05-13 · Enterprise and Administration: [[Changes/Notion/2025-05-13-find-anything-with-enterprise-search|Find anything with enterprise search]]
 - 2025-05-13 · Apps and Integrations: [[Changes/Notion/2025-05-13-search-across-even-more-tools|Search across even more tools …]]
 - 2025-05-13 · Collaboration: [[Changes/Notion/2025-05-13-research-mode-drafts-detailed-docs-in-minutes|Research mode drafts detailed docs in minutes]]
-- 2025-05-13 · Collaboration: [[Changes/Notion/2025-05-13-top-teams-love-notion-ai|Top teams love Notion AI]]
+- 2025-05-13 · Developer Workflow: [[Changes/Notion/2025-05-13-top-teams-love-notion-ai|Top teams love Notion AI]]
 - 2025-05-13 · Model Support: [[Changes/Notion/2025-05-13-chat-directly-with-the-latest-ai-models|Chat directly with the latest AI models]]
 - 2025-05-13 · Meeting Notes: [[Changes/Notion/2025-05-13-leave-the-note-taking-to-us-with-ai-meeting-notes|Leave the note-taking to us, with AI meeting notes]]
 - 2025-04-15 · Automation and Scheduling: [[Changes/Notion/2025-04-15-schedule-meetings-instantly|Schedule meetings instantly]]
@@ -576,10 +577,10 @@ Acquisition details, how cards are made and known gaps: [[About]].
 
 **2022** · 90 cards
 
-- 2022-12-15 · Mobile and Desktop: [[Changes/Notion/2022-12-15-always-open-links-in-your-desktop-app|Always open links in your desktop app]]
+- 2022-12-15 · Reliability and Performance: [[Changes/Notion/2022-12-15-always-open-links-in-your-desktop-app|Always open links in your desktop app]]
 - 2022-12-15 · Editor Experience: [[Changes/Notion/2022-12-15-dependencies|Dependencies]]
 - 2022-12-15 · Editor Experience: [[Changes/Notion/2022-12-15-easier-edits-for-databases-in-list-view|Easier edits for databases in List view]]
-- 2022-12-15 · Mobile and Desktop: [[Changes/Notion/2022-12-15-tabs-in-your-desktop-app|Tabs in your desktop app]]
+- 2022-12-15 · Editor Experience: [[Changes/Notion/2022-12-15-tabs-in-your-desktop-app|Tabs in your desktop app]]
 - 2022-12-15 · Other changes: [[Changes/Notion/2022-12-15-google-sso-google-scim-gusto-scim-are-now-supported|Google SSO, Google SCIM & Gusto SCIM are now supported]]
 - 2022-12-13 · Other changes: [[Changes/Notion/2022-12-13-2-other-changes-in-notion-in-german|2 other changes in Notion in German]]
 - 2022-12-13 · Enterprise and Administration: [[Changes/Notion/2022-12-13-the-enterprise-plan-in-korea-is-now-called-instead-of-no-other-changes-to-price|The Enterprise Plan in Korea is now called 엔터프라이즈 요금제 instead of 기업 요금제]]
@@ -626,7 +627,7 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2022-08-11 · Editor Experience: [[Changes/Notion/2022-08-11-show-numbers-formulas-as-progress-bars|Show numbers & formulas as progress bars]]
 - 2022-08-11 · Interface Experience: [[Changes/Notion/2022-08-11-align-images-and-other-embedded-content|Align images and other embedded content]]
 - 2022-08-11 · Other changes: [[Changes/Notion/2022-08-11-6-other-changes-in-comment-reactions-progress-bars-more|6 other changes in Comment reactions, progress bars & more]]
-- 2022-08-11 · Account and Access: [[Changes/Notion/2022-08-11-improved-reliability-of-sign-in-with-apple-on-ios|Improved reliability of Sign in with Apple on iOS]]
+- 2022-08-11 · Reliability and Performance: [[Changes/Notion/2022-08-11-improved-reliability-of-sign-in-with-apple-on-ios|Improved reliability of Sign in with Apple on iOS]]
 - 2022-08-11 · Collaboration: [[Changes/Notion/2022-08-11-1-page-limit-for-database-relations|1-page limit for database relations]]
 - 2022-07-20 · Other changes: [[Changes/Notion/2022-07-20-3-other-changes-in-faster-mobile-apps-database-side-peek|3 other changes in Faster mobile apps, database side peek…]]
 - 2022-07-20 · Editor Experience: [[Changes/Notion/2022-07-20-native-home-tab-on-ios-android|Native home tab on iOS & Android]]
@@ -636,7 +637,7 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2022-06-29 · Safety and Privacy: [[Changes/Notion/2022-06-29-request-access-to-pages|Request access to pages]]
 - 2022-05-10 · Search and Browsing: [[Changes/Notion/2022-05-10-integrate-your-workspace-with-census-rootly-bardeen-ai|Integrate your workspace with Census, Rootly & Bardeen.ai]]
 - 2022-05-10 · Other changes: [[Changes/Notion/2022-05-10-2-other-changes-in-new-api-integrations-link-previews|2 other changes in New API, integrations & link previews]]
-- 2022-05-10 · Presentation Creation: [[Changes/Notion/2022-05-10-bring-files-from-pitch-amplitude-grid-hex-into-notion|Bring files from Pitch, Amplitude, GRID & Hex into Notion]]
+- 2022-05-10 · Artifact Creation: [[Changes/Notion/2022-05-10-bring-files-from-pitch-amplitude-grid-hex-into-notion|Bring files from Pitch, Amplitude, GRID & Hex into Notion]]
 - 2022-05-03 · Interface Experience: [[Changes/Notion/2022-05-03-one-property-default-add-items-from-database-b-to-database-a-without-creating-an|One property (default)]]
 - 2022-05-03 · Other changes: [[Changes/Notion/2022-05-03-2-other-changes-in-easier-relation-property-setup|2 other changes in Easier relation property setup]]
 - 2022-04-14 · Mobile and Desktop: [[Changes/Notion/2022-04-14-removed-the-icon-on-rollup-values-on-mobile-since-it-was-blocking-the-content-in|Removed the ✏️ icon on rollup values on mobile since it was blocking the content inside]]
@@ -691,7 +692,7 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2021-10-12 · Other changes: [[Changes/Notion/2021-10-12-2-other-changes-in-notion-in-japanese|2 other changes in Notion in Japanese 🇯🇵]]
 - 2021-10-12 · Mobile and Desktop: [[Changes/Notion/2021-10-12-notion-is-now-available-in-japanese|Notion is now available in Japanese]]
 - 2021-09-21 · Other changes: [[Changes/Notion/2021-09-21-you-can-now-include-the-dynamic-mention-me-within-database-templates|Include the dynamic mention @me within database templates]]
-- 2021-09-21 · Mobile and Desktop: [[Changes/Notion/2021-09-21-find-your-notion-pages-in-search-on-iphone-ipad|Find your Notion pages in Search on iPhone & iPad]]
+- 2021-09-21 · Search and Browsing: [[Changes/Notion/2021-09-21-find-your-notion-pages-in-search-on-iphone-ipad|Find your Notion pages in Search on iPhone & iPad]]
 - 2021-09-21 · Other changes: [[Changes/Notion/2021-09-21-3-other-changes-in-notion-2-12-now-with-better-comments|3 other changes in Notion 2.12, now with better comments 💬]]
 - 2021-09-21 · Collaboration: [[Changes/Notion/2021-09-21-better-comments|Better comments]]
 - 2021-09-21 · Mobile and Desktop: [[Changes/Notion/2021-09-21-create-siri-shortcuts-to-your-notion-pages|Create Siri Shortcuts to your Notion pages]]
@@ -703,7 +704,7 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2021-09-08 · Reliability and Performance: [[Changes/Notion/2021-09-08-pages-load-faster-on-android|Pages load faster on Android 📈]]
 - 2021-09-08 · Interface Experience: [[Changes/Notion/2021-09-08-now-it-s-much-easier-to-download-copy-share-images-from-ios-while-you-re-on-the|Now it's much easier to download, copy & share images from iOS while you're on the go]]
 - 2021-09-08 · Other changes: [[Changes/Notion/2021-09-08-text-blocks-containing-mentions-of-dates-and-people-now-automatically-populate-d|Text blocks containing @mentions of dates and people now automatically populate Date…]]
-- 2021-09-08 · Mobile and Desktop: [[Changes/Notion/2021-09-08-on-ios-you-can-now-close-your-mobile-keyboard-by-swiping-it-down|On iOS, you can now close your mobile keyboard by swiping it down]]
+- 2021-09-08 · Interface Experience: [[Changes/Notion/2021-09-08-on-ios-you-can-now-close-your-mobile-keyboard-by-swiping-it-down|On iOS, you can now close your mobile keyboard by swiping it down]]
 - 2021-08-24 · Apps and Integrations: [[Changes/Notion/2021-08-24-new-api-integration-with-tactiq|New API integration with Tactiq]]
 - 2021-08-10 · Editor Experience: [[Changes/Notion/2021-08-10-buttons-across-the-notion-interface-can-now-be-highlighted-with-the-tab-key-and|Buttons across the Notion interface can now be highlighted with the tab key…]]
 - 2021-08-10 · Other changes: [[Changes/Notion/2021-08-10-when-transforming-a-block-to-a-toggle-the-toggle-now-opens-automatically-after-t|When transforming a block to a toggle, the toggle now opens automatically after the change]]
@@ -718,7 +719,7 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2021-07-14 · Collaboration: [[Changes/Notion/2021-07-14-public-pages-are-now-hosted-at-yourdomain-notion-site|Public pages are now hosted at yourdomain.notion.site]]
 - 2021-07-14 · Other changes: [[Changes/Notion/2021-07-14-syntax-highlighting-for-julia-is-now-supported-in-code-blocks|Syntax highlighting for Julia is now supported in code blocks]]
 - 2021-07-14 · Interface Experience: [[Changes/Notion/2021-07-14-better-quote-blocks|Better quote blocks]]
-- 2021-07-14 · Mobile and Desktop: [[Changes/Notion/2021-07-14-brand-new-formatting-toolbar-on-ios-android|Brand new formatting toolbar on iOS & Android]]
+- 2021-07-14 · Reliability and Performance: [[Changes/Notion/2021-07-14-brand-new-formatting-toolbar-on-ios-android|Brand new formatting toolbar on iOS & Android]]
 - 2021-07-14 · Apps and Integrations: [[Changes/Notion/2021-07-14-new-api-integration-with-back|New API integration with Back]]
 - 2021-06-29 · Apps and Integrations: [[Changes/Notion/2021-06-29-new-api-integrations-with-ifttt-atspoke-more|New API integrations with IFTTT, atSpoke & more]]
 - 2021-06-29 · Meeting Notes: [[Changes/Notion/2021-06-29-embed-sketch-designs-excalidraw-drawings-framer-prototypes|Embed Sketch designs, Excalidraw drawings & Framer prototypes]]
@@ -756,7 +757,7 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2020-12-02 · Mobile and Desktop: [[Changes/Notion/2020-12-02-added-caption-support-for-code-blocks-on-mobile|Added caption support for code blocks on mobile]]
 - 2020-12-02 · Mobile and Desktop: [[Changes/Notion/2020-12-02-mac-app-for-apple-silicon|Mac App for Apple Silicon 💻]]
 - 2020-12-02 · Collaboration: [[Changes/Notion/2020-12-02-had-it-with-confluence-import-your-workspace-to-notion-in-minutes|Had it with Confluence?]]
-- 2020-11-24 · Mobile and Desktop: [[Changes/Notion/2020-11-24-new-widgets-for-ios-14|New widgets for iOS 14 📌]]
+- 2020-11-24 · Interface Experience: [[Changes/Notion/2020-11-24-new-widgets-for-ios-14|New widgets for iOS 14 📌]]
 - 2020-11-24 · Collaboration: [[Changes/Notion/2020-11-24-introducing-certified-notion-consultants|Introducing: Certified Notion Consultants ✔️]]
 - 2020-11-19 · Developer Workflow: [[Changes/Notion/2020-11-19-add-captions-to-code-blocks|Add captions to code blocks 💾]]
 - 2020-11-19 · Other changes: [[Changes/Notion/2020-11-19-3-other-changes-in-scim-bug-bash|3 other changes in SCIM + Bug Bash 🐛]]

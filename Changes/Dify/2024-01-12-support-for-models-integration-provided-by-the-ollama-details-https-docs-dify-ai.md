@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 62f7fe220a78ca02b84119ab25f00d89ee176381b3d15b694d655d0df82c0604
+machine_hash: 37ba7499784ff119f72c0b7379577b503837fd9a3d4364c5dd7dcff9a1da2126
 product: dify
 product_name: Dify
 record:
@@ -70,6 +70,8 @@ type: change
 # Support for Models Integration Provided by the `Ollama`, details
 
 **Dify** · 2024-01-12 · [[Themes/model-support|Model Support]] · [Official source](https://github.com/langgenius/dify/releases/tag/0.4.6) · from [[Releases/Dify/dify-2024-01-12-0-4-6-github-136769708-0106068b|v0.4.6]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -95,7 +97,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

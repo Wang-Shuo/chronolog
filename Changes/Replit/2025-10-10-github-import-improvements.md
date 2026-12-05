@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 117898b608d5928ae468034568cd198e607bbebc7aed5582fa214905be22e0d0
+machine_hash: ac26d900bcbabf93d061a83bdef74c6de0a607546a30c771268d79355e8c5ff0
 product: replit
 product_name: Replit
 record:
@@ -58,6 +58,8 @@ type: change
 # GitHub import improvements
 
 **Replit** · 2025-10-10 · [[Themes/reliability-performance|Reliability and Performance]] · Launch · [Official source](https://docs.replit.com/updates/2025/10/10/changelog) · from [[Releases/Replit/replit-2025-10-10-2025-10-10-6e646996|Replit updates — 2025-10-10]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -73,7 +75,7 @@ type: change
 - [[Changes/Replit/2025-10-10-webview-logging-experience|Webview logging experience]] · Agent Mode
 - [[Changes/Replit/2025-10-10-teams-and-enterprise|Teams and Enterprise]] · Enterprise and Administration
 - [[Changes/Replit/2025-10-10-agent-usage-cost-visibility|Agent usage cost visibility]] · Agent Mode
-- [[Changes/Replit/2025-10-10-support-seat-access-for-teams|Support seat access for teams]] · Collaboration
+- [[Changes/Replit/2025-10-10-support-seat-access-for-teams|Support seat access for teams]] · Safety and Privacy
 - [[Changes/Replit/2025-10-10-dependency-vulnerability-scanning|Dependency vulnerability scanning]] · Safety and Privacy
 - [[Changes/Replit/2025-10-10-faster-agent-stopping|Faster agent stopping]] · Reliability and Performance
 <!-- chronolog:end -->
@@ -88,7 +90,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

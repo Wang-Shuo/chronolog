@@ -8,7 +8,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 4adc5c2cc4ea6536446a42ffe5286d3224ea3d22f9bec7e2e0b136a45167ab81
+machine_hash: 7f5967e8ff9d31e3dd4b2162a8998fe66193bec0f48ce9bf04b0ce250c4e63b7
 product: raycast
 product_name: Raycast
 record:
@@ -114,9 +114,9 @@ Source: https://www.raycast.com/changelog/windows/0-67
 - [[Changes/Raycast/2026-07-03-store-added-ability-to-filter-by-extensions-which-have-ai-extensions|Store : Added ability to filter by extensions which have AI extensions]] · Apps and Integrations
 - [[Changes/Raycast/2026-07-03-windows-management-you-can-now-minimize-current-window-with-the-minimize-command|Windows Management : You can now minimize current window with the Minimize command]] · Developer Workflow
 - [[Changes/Raycast/2026-07-03-ui-aligned-date-picker-icon-indicator-treatment-with-other-selects|UI : Aligned date picker icon/indicator treatment with other selects]] · Interface Experience
-- [[Changes/Raycast/2026-07-03-file-search-can-now-help-you-find-files-by-their-text-contents-662015|File Search can now help you find files by their text contents]] · Files and Data
+- [[Changes/Raycast/2026-07-03-file-search-can-now-help-you-find-files-by-their-text-contents-662015|File Search can now help you find files by their text contents]] · Interface Experience
 - [[Changes/Raycast/2026-07-03-hotkeys-you-can-now-assign-copilot-key-as-hyper-key|Hotkeys : You can now assign Copilot key as Hyper key]] · Editor Experience
-- [[Changes/Raycast/2026-07-03-file-search-you-can-now-search-contents-of-text-documents-from-within-file-searc-8dbcea|File Search : You can now search contents of text documents from within File Search…]] · Files and Data
+- [[Changes/Raycast/2026-07-03-file-search-you-can-now-search-contents-of-text-documents-from-within-file-searc-8dbcea|File Search : You can now search contents of text documents from within File Search…]] · Interface Experience
 - [[Changes/Raycast/2026-07-03-dictation-push-to-talk-support|Dictation : Push-to-talk support]] · Voice and Audio
 - [[Changes/Raycast/2026-07-03-file-search-new-file-search-index-backend-which-should-improve-indexing-and-sear-f1c1fb|File Search : New File Search index backend, which should improve indexing…]] · Reliability and Performance
 <!-- chronolog:end -->

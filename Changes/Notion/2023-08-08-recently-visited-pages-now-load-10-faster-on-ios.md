@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 728494d1213d93c6b6579ef619249bfe82fe2c7e40819ddba4798bc40ed7f7a7
+machine_hash: d52ad812becc86115f9d2212d1af97cc3391e231b3884bf96fcfc90e864d7c7f
 product: notion
 product_name: Notion
 record:
@@ -58,6 +58,8 @@ type: change
 # Recently visited pages now load 10% faster on iOS
 
 **Notion** · 2023-08-08 · [[Themes/reliability-performance|Reliability and Performance]] · Launch · [Official source](https://www.notion.com/releases/2023-08-08) · from [[Releases/Notion/notion-2023-08-08-https-www-notion-com-releases-2023-08-08-9256faff|Notion 2.32: new features for project management, AI, and more]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -84,7 +86,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

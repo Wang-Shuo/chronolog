@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 9651ec364c855e69c433a64ced1852c5f2eb3d2ec92a434f0032095a69300d39
+machine_hash: 7de83a0ab4a91adcc3c015600d8038f322f1a9a2e78b6b34fb942c3fc262f2b8
 product: gamma
 product_name: Gamma
 record:
@@ -62,6 +62,8 @@ type: change
 # The editor got a reliability sweep
 
 **Gamma** · 2026-06-12 · [[Themes/editor-experience|Editor Experience]] · Launch · [Official source](https://ideas.gamma.app/changelog/whats-new-in-gamma-june-12) · from [[Releases/Gamma/gamma-2026-06-12-6a2c5b290b6832df92986227-3446f559|What's New in Gamma  /  June 12]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -89,7 +91,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

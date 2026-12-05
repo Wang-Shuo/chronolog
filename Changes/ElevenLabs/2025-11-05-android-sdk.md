@@ -1,23 +1,23 @@
 ---
 card_id: elevenlabs-2025-11-05-4a5847
 date: '2025-11-05'
-description: 'ElevenLabs · 2025-11-05 · Mobile and Desktop: [v0.4.0](https://github.com/elevenlabs/elevenlabs-android/releases/tag/v0.4.0)
+description: 'ElevenLabs · 2025-11-05 · Apps and Integrations: [v0.4.0](https://github.com/elevenlabs/elevenlabs-android/releases/tag/v0.4.0)
   - Improved type safety by using…'
 diffusion:
-  first_in_tracked: '[[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command
-    + R to insert a speaker label (ctrl + R on Windows)]]'
+  first_in_tracked: '[[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If
+    you have a recording with each speaker with a different microphone, or saved…]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 2551
+  lag_days: 2518
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
-  theme: mobile-desktop
+  theme: apps-integrations
   tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 516afcc8cef85234f23e421404957dd870f63db71abda488a5efc80f605aa081
+machine_hash: 5da2c2a7e81fa2b6b9424b3f4b6ef74591f2ed9b93e53c431d71c1a87112ea99
 product: elevenlabs
 product_name: ElevenLabs
 record:
@@ -44,19 +44,17 @@ record:
   slug: android-sdk
   source_release: elevenlabs-2025-11-05-2025-11-05-d6fd95df
   source_type: elevenlabs_changelog
-  theme: mobile-desktop
+  theme: apps-integrations
+  theme_resolution: semantic-boundary-review-v1
   title: Android SDK
   type: change
 related_changes:
-- '[[Changes/Gemini CLI/2025-11-04-2-mobile-and-desktop-changes-in-v0-12-0|2 Mobile
-  and Desktop changes in v0.12.0]]'
-- '[[Changes/LM Studio/2025-11-04-update-dependencies-to-support-macos-26|Update dependencies
-  to support macOS 26]]'
-- '[[Changes/LM Studio/2025-11-04-improved-macos-26-compatibility-and-support|Improved
-  macOS 26 compatibility and support]]'
+- '[[Changes/Windsurf/2025-11-04-mcp-enhancements|MCP Enhancements]]'
+- '[[Changes/ElevenLabs/2025-11-05-twilio-integration|Twilio Integration]]'
+- '[[Changes/ElevenLabs/2025-11-05-python-sdk|Python SDK]]'
 source_release: '[[Releases/ElevenLabs/elevenlabs-2025-11-05-2025-11-05-d6fd95df|elevenlabs-2025-11-05-2025-11-05-d6fd95df]]'
 source_type: elevenlabs_changelog
-theme: mobile-desktop
+theme: apps-integrations
 title: Android SDK
 type: change
 ---
@@ -64,7 +62,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # Android SDK
 
-**ElevenLabs** · 2025-11-05 · [[Themes/mobile-desktop|Mobile and Desktop]] · Launch · [Official source](https://elevenlabs.io/docs/changelog/2025/11/5) · from [[Releases/ElevenLabs/elevenlabs-2025-11-05-2025-11-05-d6fd95df|ElevenLabs updates — 2025-11-05]]
+**ElevenLabs** · 2025-11-05 · [[Themes/apps-integrations|Apps and Integrations]] · Launch · [Official source](https://elevenlabs.io/docs/changelog/2025/11/5) · from [[Releases/ElevenLabs/elevenlabs-2025-11-05-2025-11-05-d6fd95df|ElevenLabs updates — 2025-11-05]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -85,10 +85,9 @@ type: change
 - [[Changes/ElevenLabs/2025-11-05-python-sdk|Python SDK]] · Apps and Integrations
 - [[Changes/ElevenLabs/2025-11-05-billing|Billing]] · Pricing Model
 - [[Changes/ElevenLabs/2025-11-05-tokens|Tokens]] · Context Window
-- [[Changes/ElevenLabs/2025-11-05-ios-sdk|iOS SDK]] · Mobile and Desktop
+- [[Changes/ElevenLabs/2025-11-05-ios-sdk|iOS SDK]] · Agent Mode
 - [[Changes/ElevenLabs/2025-11-05-mcp-servers|MCP Servers]] · Apps and Integrations
 - [[Changes/ElevenLabs/2025-11-05-text-to-dialogue-7d0842|Text to Dialogue]] · Voice and Audio
-- [[Changes/ElevenLabs/2025-11-05-sdk-releases|SDK Releases]] · Apps and Integrations
 - [[Changes/ElevenLabs/2025-11-05-agents-platform-acf28a|Agents Platform]] · Agent Mode
 - [[Changes/ElevenLabs/2025-11-05-agents-packages|Agents Packages]] · Agent Mode
 - [[Changes/ElevenLabs/2025-11-05-javascript-sdk|JavaScript SDK]] · Apps and Integrations
@@ -97,16 +96,16 @@ type: change
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Mobile and Desktop
+## Nearby in Apps and Integrations
 
-- Earlier: 2025-11-04 · LM Studio · [[Changes/LM Studio/2025-11-04-improved-macos-26-compatibility-and-support|Improved macOS 26 compatibility and support]]
-- Later: 2025-11-05 · Lovable · [[Changes/Lovable/2025-11-05-desktop-notifications|Desktop notifications]]
+- Earlier: 2025-11-04 · Windsurf · [[Changes/Windsurf/2025-11-04-mcp-enhancements|MCP Enhancements]]
+- Later: 2025-11-05 · Gamma · [[Changes/Gamma/2025-11-05-official-make-com-integration-https-www-make-com-en-integrations-gamma-app-for-n|Official Make. com integration((source link)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

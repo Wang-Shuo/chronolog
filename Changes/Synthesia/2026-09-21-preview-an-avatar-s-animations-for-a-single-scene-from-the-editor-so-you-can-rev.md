@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: bd56051a13596c255b555aa93275389e22cb4dbc92170ea9512858e5d3703b91
+machine_hash: 1b4ec5c2266ac764ab8bbe907ee2cd54988053f9031807974ed3bef3abcab7b2
 product: synthesia
 product_name: Synthesia
 record:
@@ -55,11 +55,12 @@ record:
   title: Preview individual scenes with fully animated avatars
   type: change
 related_changes:
-- '[[Changes/Descript/2026-09-17-no-more-black-first-frame|No more black first frame]]'
 - '[[Changes/Runway/2026-09-17-convert-any-video-runway-made-or-not-to-25-30-48-60-120-or-59-94-fps-up-to-4k-an|Enhance
   Frame Rate]]'
 - '[[Changes/OpenClaw/2026-09-19-the-browser-sidebar-gains-a-download-file-button-for-the-image-video-or-document|The
   Browser sidebar gains a Download file button for the image, video, or document…]]'
+- '[[Changes/OpenClaw/2026-09-19-you-can-now-ask-btw-side-questions-about-photos-attached-to-the-current-message|Ask
+  /btw side questions about photos attached to the current message when using…]]'
 source_release: '[[Releases/Synthesia/synthesia-2026-09-21-https-www-synthesia-io-updates-preview-individual-scenes-with-fu-2b054d49|synthesia-2026-09-21-https-www-synthesia-io-updates-preview-individual-scenes-with-fu-2b054d49]]'
 source_type: synthesia_changelog
 theme: multimodal
@@ -71,6 +72,8 @@ type: change
 # Preview individual scenes with fully animated avatars
 
 **Synthesia** · 2026-09-21 · [[Themes/multimodal|Multimodal Input]] · [Official source](https://www.synthesia.io/updates/preview-individual-scenes-with-fully-animated-avatars) · from [[Releases/Synthesia/synthesia-2026-09-21-https-www-synthesia-io-updates-preview-individual-scenes-with-fu-2b054d49|Preview individual scenes with fully animated avatars]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,14 +89,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Multimodal Input
 
-- Earlier: 2026-09-19 · OpenClaw · [[Changes/OpenClaw/2026-09-19-the-browser-sidebar-gains-a-download-file-button-for-the-image-video-or-document|The Browser sidebar gains a Download file button for the image, video, or document…]]
+- Earlier: 2026-09-19 · OpenClaw · [[Changes/OpenClaw/2026-09-19-you-can-now-ask-btw-side-questions-about-photos-attached-to-the-current-message|Ask /btw side questions about photos attached to the current message when using…]]
 - Later: 2026-09-23 · Microsoft 365 Copilot · [[Changes/Microsoft 365 Copilot/2026-09-23-vision-in-microsoft-365-copilot-can-analyze-content-shared-on-desktop-screen-and|Vision in Microsoft 365 Copilot can analyze content shared on desktop screen…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

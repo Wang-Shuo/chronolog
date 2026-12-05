@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 4911533e7a15310ec150fc7dcba3845f17bd0b932fdd6f4239dfcd4195403c36
+machine_hash: b0f5507f1b33b9696e1772f973d2ab2a26f2454b4e6b2d0e941c3fd8bc6f3aa9
 product: windsurf
 product_name: Windsurf
 record:
@@ -67,6 +67,8 @@ type: change
 # GPT-5.1 Priority Mode
 
 **Windsurf** · 2025-11-14 · [[Themes/model-support|Model Support]] · Launch · [Official source](https://docs.devin.ai/desktop/changelog#v1-12-32) · from [[Releases/Windsurf/windsurf-2025-11-14-v1-12-32-e73d268f|v1.12.32]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -91,7 +93,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

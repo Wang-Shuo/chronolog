@@ -1,22 +1,23 @@
 ---
 card_id: krea-2026-05-13-a90991
 date: '2026-05-13'
-description: 'Krea · 2026-05-13 · Editor Experience: Recipients can generate using
-  your moodboard, but not edit it'
+description: 'Krea · 2026-05-13 · Collaboration: Recipients can generate using your
+  moodboard, but not edit it'
 diffusion:
-  first_in_tracked: '[[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]'
+  first_in_tracked: '[[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create
+    a team here: (source link)]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 2740
+  lag_days: 2679
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
-  theme: editor-experience
+  theme: collaboration
   tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 6dcf2aba49ffcc1700b9af0fa106b1e3266490dde0e5cbb610119e05005211e8
+machine_hash: 997b1eccdd09614ce114eab0aac06571d7a80f39409640a3782fa0aac17ee865
 product: krea
 product_name: Krea
 record:
@@ -36,20 +37,25 @@ record:
   slug: recipients-can-generate-using-your-moodboard-but-not-edit-it
   source_release: krea-2026-05-13-2026-05-13-moodboard-sharing-fb9711b5
   source_type: krea_changelog
-  theme: editor-experience
-  theme_matches: []
-  theme_resolution: manual-semantic-rule-v1
+  theme: collaboration
+  theme_resolution: semantic-boundary-review-v1
+  theme_review:
+    rationale: Recipient editing rights define sharing permissions.
+    reviewed_on: '2026-11-10'
+    reviewer: Codex · archived-evidence semantic review
+    source_sha256: d8f4798b035d9193e35505ad3c248308f83b0fade5ee7c50e2354a39e0abf96f
+    theme: collaboration
   title: Recipients can generate using your moodboard, but not edit it
   type: change
 related_changes:
-- '[[Changes/v0/2026-05-12-the-vs-code-editor-in-your-chats-autosaves-by-default-with-a-new-vercel-light-th|The
-  VS Code editor in your chats autosaves by default, with a new Vercel Light theme…]]'
-- '[[Changes/Cursor/2026-05-13-improved-pr-tabs-by-adding-clearer-review-states-better-reviewer-thread-visibili|Improved
-  PR tabs by adding clearer review states, better reviewer/thread visibility…]]'
-- '[[Changes/ElevenLabs/2026-05-13-workspaces|Workspaces]]'
+- '[[Changes/Cursor/2026-05-11-cursor-is-now-available-in-microsoft-teams|Cursor is
+  now available in Microsoft Teams]]'
+- '[[Changes/Krea/2026-05-13-a-link-sharing-toggle-lets-you-enable-disable-access-at-any-time-shows-the-date|A
+  Link sharing toggle lets you enable/disable access at any time (shows the date shared)]]'
+- '[[Changes/Krea/2026-05-13-moodboard-sharing|Moodboard Sharing]]'
 source_release: '[[Releases/Krea/krea-2026-05-13-2026-05-13-moodboard-sharing-fb9711b5|krea-2026-05-13-2026-05-13-moodboard-sharing-fb9711b5]]'
 source_type: krea_changelog
-theme: editor-experience
+theme: collaboration
 title: Recipients can generate using your moodboard, but not edit it
 type: change
 ---
@@ -57,7 +63,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # Recipients can generate using your moodboard, but not edit it
 
-**Krea** · 2026-05-13 · [[Themes/editor-experience|Editor Experience]] · [Official source](https://www.krea.ai/docs/changelog) · from [[Releases/Krea/krea-2026-05-13-2026-05-13-moodboard-sharing-fb9711b5|Moodboard Sharing]]
+**Krea** · 2026-05-13 · [[Themes/collaboration|Collaboration]] · [Official source](https://www.krea.ai/docs/changelog) · from [[Releases/Krea/krea-2026-05-13-2026-05-13-moodboard-sharing-fb9711b5|Moodboard Sharing]]
+
+Theme classification reviewed: 2026-11-10 · Codex · archived-evidence semantic review. This is not a capability launch-date review.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -75,16 +83,16 @@ type: change
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Editor Experience
+## Nearby in Collaboration
 
-- Earlier: 2026-05-13 · ElevenLabs · [[Changes/ElevenLabs/2026-05-13-workspaces|Workspaces]]
-- Later: 2026-05-13 · Notion · [[Changes/Notion/2026-05-13-manage-all-connections-from-one-tab|Manage all connections from one tab]]
+- Earlier: 2026-05-11 · Cursor · [[Changes/Cursor/2026-05-11-cursor-is-now-available-in-microsoft-teams|Cursor is now available in Microsoft Teams]]
+- Later: 2026-05-14 · Descript · [[Changes/Descript/2026-05-14-the-descript-telethon-kicks-off-today-may-14-at-10-00-am-pt-https-www-youtube-co|The Descript Telethon kicks off today, May 14 at 10:00 AM…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 9e543e6e66d7539e6fae375c8c35c5a05a6c4d593b0e5ccad65b0f24004631e9
+machine_hash: e423d623c610b953eb421aa982af7870dc2368e3cd523a03e48689624d618586
 product: descript
 product_name: Descript
 record:
@@ -63,6 +63,8 @@ type: change
 # Descript's February Round-up
 
 **Descript** · 2025-02-28 · [[Themes/multimodal|Multimodal Input]] · [Official source](https://feedback.descript.com/changelog/descripts-february-round-up) · from [[Releases/Descript/descript-2025-02-28-67c1fd7c24eccf3bb59895df-b8f98cab|Descript's February Round-up ]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -85,7 +87,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

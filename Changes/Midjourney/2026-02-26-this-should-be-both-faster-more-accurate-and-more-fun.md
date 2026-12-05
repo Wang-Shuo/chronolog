@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: aefdec08c5af9595e0f6ab2add53c2dfa86252295ad3726977449dfbbb1a3010
+machine_hash: 5b31dbaaaf5c5559646d69faa0102b8c2a2820fdaa48db56ffda69c1ceb2f08a
 product: midjourney
 product_name: Midjourney
 record:
@@ -57,6 +57,8 @@ type: change
 # This should be both faster, more accurate, and more fun
 
 **Midjourney** · 2026-02-26 · [[Themes/reliability-performance|Reliability and Performance]] · [Official source](https://updates.midjourney.com/personalization-and-web-updates/) · from [[Releases/Midjourney/midjourney-2026-02-26-https-updates-midjourney-com-personalization-and-web-updates-4b8b3430|Personalization and Web Updates]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -84,7 +86,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

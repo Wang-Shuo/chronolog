@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: bf4e1fc79181d093d118e5279a6f4f9f248d2fd74a38f0df7d2425cb5e591593
+machine_hash: 0852a727b0d3690831c90357c11846fe23f3b937cd783c44f30e894acd471631
 product: notion
 product_name: Notion
 record:
@@ -57,6 +57,8 @@ type: change
 # Re-order your "Favorites" section in the home tab on iOS
 
 **Notion** · 2022-08-29 · [[Themes/editor-experience|Editor Experience]] · [Official source](https://www.notion.com/releases/2022-08-29) · from [[Releases/Notion/notion-2022-08-29-https-www-notion-com-releases-2022-08-29-2326b51c|Notion 2.18, now with teamspaces]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -85,7 +87,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

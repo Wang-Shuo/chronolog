@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 0c46c7963e7b9c96b526728d1b275328846613a14cbb701d449d673e5ebfb708
+machine_hash: 488a57141a36870ad4200ea2bb7b6850ff7e2f56055619dc0f94abbeaff1f6d6
 product: gamma
 product_name: Gamma
 record:
@@ -75,6 +75,8 @@ type: change
 # AI Updates
 
 **Gamma** · 2024-04-25 · [[Themes/image-generation|Image Generation]] · [Official source](https://ideas.gamma.app/changelog/ai-updates) · from [[Releases/Gamma/gamma-2024-04-25-662b0461a69c3a638df5aa50-f6c8906b|AI Updates]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -97,7 +99,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-06-26 · Descript · [[Changes/Descript/2023-06-26-text-to-image-generation|Text-to-image generation]]
+- Earliest classified record in the tracked set (unreviewed): 2023-06-26 · Descript · [[Changes/Descript/2023-06-26-text-to-image-generation|Text-to-image generation]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -2,8 +2,8 @@
 changes_count: 1
 date: '2026-06-19'
 description: 'Krea release Organizations for enterprise on 2026-06-19: 1 tracked change
-  across Enterprise and Administration'
-machine_hash: d20d893133d421834bc22dc6cd505fd600d0bc64c70e3f3e171ef9a7f3ce5991
+  across Pricing Model'
+machine_hash: 28105a60e1c855c2479ddb44ed851f3f88202cce4ac32e788f49d14fa0a40aa3
 product: krea
 product_name: Krea
 record:
@@ -45,5 +45,5 @@ Tracked 1 card from 7 candidate lines.
 
 ## Change Cards
 <!-- chronolog:begin region="cards" -->
-- [[Changes/Krea/2026-06-19-organizations-in-private-beta-for-enterprise|Organizations in private beta for enterprise]] · Enterprise and Administration · Launch
+- [[Changes/Krea/2026-06-19-organizations-in-private-beta-for-enterprise|Organizations in private beta for enterprise]] · Pricing Model · Launch
 <!-- chronolog:end -->

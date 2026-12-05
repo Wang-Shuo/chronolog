@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 6f46262ada6f802d0212cabf8dee56ea2934d2d64ddb83bf871989ff0260d84e
+machine_hash: 02d93fdc9c1401d2fbd49f4e0742a07f6b99157637fa965eceb070a882118c49
 product: ollama
 product_name: Ollama
 record:
@@ -83,6 +83,8 @@ type: change
 # [Flint](https://ollama.com/library/flint) brings Recursive's coding model to Ollama
 
 **Ollama** · 2026-10-21 · [[Themes/context-window|Context Window]] · [Official source](https://github.com/ollama/ollama/releases/tag/v0.40.8) · from [[Releases/Ollama/ollama-2026-10-21-v0-40-8-github-419777982-6a81f0ff|v0.40.8]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -96,7 +98,6 @@ type: change
 
 - [[Changes/Ollama/2026-10-21-flint-is-an-apache-2-0-licensed-40b-parameter-mixture-of-experts-model-with-appr|Flint is an Apache 2.0-licensed, 40B-parameter mixture-of-experts model…]] · Developer Workflow
 - [[Changes/Ollama/2026-10-21-note-flint-is-supported-on-macos-other-gpu-support-will-be-enabled-in-a-subseque|Note: Flint is supported on MacOS]] · Mobile and Desktop
-- [[Changes/Ollama/2026-10-21-p-align-center-img-width-160-alt-flint-logo-src-https-github-com-user-attachment|p align="center"img…]] · Other changes
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
@@ -109,7 +110,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
+- Earliest classified record in the tracked set (unreviewed): 2019-09-18 · Descript · [[Changes/Descript/2019-09-18-double-click-to-select-a-range|Double-click to select a range]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

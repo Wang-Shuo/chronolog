@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 3296ef4c69fb28e6cd4af4b2026832b58985f935cb83df0aeae005b8ba14c20e
+machine_hash: 880ae11465c7786d62bebab7a631b896269bde1a7ec1b89e00ac1b01b75d9787
 product: raycast
 product_name: Raycast
 record:
@@ -72,6 +72,8 @@ type: change
 # AI Commands: Automate repetitive tasks and eliminate chores by creating AI Commands…
 
 **Raycast** · 2026-01-23 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://www.raycast.com/changelog/windows/0-42) · from [[Releases/Raycast/raycast-2026-01-23-windows-0-42-1aeeb024|Raycast windows 0.42]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -97,7 +99,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

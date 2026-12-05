@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 89f59943ca44585424063e51330f0d870b502f700e9c74c7d9a865817e1a0a84
+machine_hash: df9ce9b17cc936f5f68f7d930d5caa29de5c7c7eec8f3bc6fb736d986339b4f3
 product: dify
 product_name: Dify
 record:
@@ -55,6 +55,8 @@ type: change
 # The Dify Team 🛠️
 
 **Dify** · 2024-01-02 · [[Themes/collaboration|Collaboration]] · [Official source](https://github.com/langgenius/dify/releases/tag/0.4.0) · from [[Releases/Dify/dify-2024-01-02-0-4-0-github-135559615-949bf14a|v0.4.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -78,13 +80,13 @@ type: change
 ## Nearby in Collaboration
 
 - Earlier: 2023-11-15 · Raycast · [[Changes/Raycast/2023-11-15-referral-program|Referral Program]]
-- Later: 2024-01-10 · ChatGPT · [[Changes/ChatGPT/2024-01-10-we-re-launching-a-new-chatgpt-plan-for-teams-of-all-sizes-which-provides-a-secur-c68432|Use ChatGPT alongside your team]]
+- Later: 2024-01-10 · Raycast · [[Changes/Raycast/2024-01-10-changelog-added-an-action-to-copy-a-link-for-sharing-the-release-notes|Changelog: Added an action to copy a link for sharing the release notes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
+- Earliest classified record in the tracked set (unreviewed): 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

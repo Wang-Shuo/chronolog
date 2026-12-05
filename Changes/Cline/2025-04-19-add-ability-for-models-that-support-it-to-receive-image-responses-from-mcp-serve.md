@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: c1eaaee7b210a3213239fc095658be16651d5903e7fadfd5aa9694b45a32e2ef
+machine_hash: 200ae5b047783eb957eb03d939059e171a42b699dccab38e6520cd801787204f
 product: cline
 product_name: Cline
 record:
@@ -73,6 +73,8 @@ type: change
 # Add ability for models that support it to receive image responses from MCP servers…
 
 **Cline** · 2025-04-19 · [[Themes/apps-integrations|Apps and Integrations]] · [Official source](https://github.com/cline/cline/releases/tag/v3.13.0) · from [[Releases/Cline/cline-2025-04-19-v3-13-0-github-213455478-f5b1cb21|v3.13.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -101,7 +103,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

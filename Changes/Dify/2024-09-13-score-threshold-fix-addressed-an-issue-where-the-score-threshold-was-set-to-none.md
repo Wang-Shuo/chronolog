@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: cddf7153049ef1be8ed1ebd69f37906d3ddd5673be22f342324e22e77eb3ca2f
+machine_hash: e57d1e880a88aac864d3cfca441a073f74ae6e35a57db2426a1b744ab813db8a
 product: dify
 product_name: Dify
 record:
@@ -60,6 +60,8 @@ type: change
 # **Score Threshold Fix**
 
 **Dify** · 2024-09-13 · [[Themes/reliability-performance|Reliability and Performance]] · [Official source](https://github.com/langgenius/dify/releases/tag/0.8.2) · from [[Releases/Dify/dify-2024-09-13-0-8-2-github-174888917-656dae82|v0.8.2]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,7 +88,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 0498b0d151b0251a83a5f5b5309505bcf25525266a3a5056c7e70d52fe1c773c
+machine_hash: 6fb3614869e44500f8db41d35ac945e32d73c69c9f0b0a1f05d5b71c4bf00c79
 product: cline
 product_name: Cline
 record:
@@ -65,6 +65,8 @@ type: change
 # Adding Thinking Token Config to Gemini 2.5 pro model and adding gemini 2.5 flash preview
 
 **Cline** · 2025-07-10 · [[Themes/model-support|Model Support]] · [Official source](https://github.com/cline/cline/releases/tag/v3.18.10) · from [[Releases/Cline/cline-2025-07-10-v3-18-10-github-231359039-d6752759|v3.18.10]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -89,7 +91,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

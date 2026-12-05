@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 6bc6b115c50e5de7111b3df46141d803789ff49dc252b5496c4c1f9662f56a84
+machine_hash: 7a8ac24a52a5fdcb464b2d6c682ccefe541ed83c7eac55ff29cfecfc39b41291
 product: midjourney
 product_name: Midjourney
 record:
@@ -57,6 +57,8 @@ type: change
 # Ranking goes fastest if you use the 1/2 hotkeys on PC or use it on mobile
 
 **Midjourney** · 2024-03-21 · [[Themes/mobile-desktop|Mobile and Desktop]] · [Official source](https://updates.midjourney.com/new-style-refs-and/) · from [[Releases/Midjourney/midjourney-2024-03-21-https-updates-midjourney-com-new-style-refs-and-5c98cf33|New Style Refs and the return of free GPU hours]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -83,7 +85,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

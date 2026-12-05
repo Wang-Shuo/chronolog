@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: f6e1f3b207b56c615c0788acee0cc3c1d657fdd63264d372bd958ffcba1c7bc3
+machine_hash: 7683296406d22b20a509cb29f69dddc83334d42442aa49eb8da1a8af3e6f995e
 product: windsurf
 product_name: Windsurf
 record:
@@ -38,6 +38,7 @@ record:
   source_release: windsurf-2026-09-10-v3-10-23-4196ed90
   source_type: windsurf_changelog
   theme: mobile-desktop
+  theme_resolution: semantic-boundary-review-v1
   title: '[![Introducing Fusion in Devin Desktop and Devin…'
   type: change
 related_changes:
@@ -58,6 +59,8 @@ type: change
 # [![Introducing Fusion in Devin Desktop and Devin…
 
 **Windsurf** · 2026-09-10 · [[Themes/mobile-desktop|Mobile and Desktop]] · [Official source](https://docs.devin.ai/desktop/changelog#v3-10-23) · from [[Releases/Windsurf/windsurf-2026-09-10-v3-10-23-4196ed90|v3.10.23]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -70,7 +73,7 @@ type: change
 ## Also in this release
 
 - [[Changes/Windsurf/2026-09-10-devin-cloud|Devin Cloud]] · Safety and Privacy
-- [[Changes/Windsurf/2026-09-10-devin-desktop|Devin Desktop]] · Mobile and Desktop
+- [[Changes/Windsurf/2026-09-10-devin-desktop|Devin Desktop]] · Memory and Personalization
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
@@ -83,7 +86,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

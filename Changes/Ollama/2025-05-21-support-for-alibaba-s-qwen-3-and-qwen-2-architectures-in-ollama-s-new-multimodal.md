@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 19c01ac80f1085d8898f5320c4e2c1c2953cdebfa1a948ed58faabc4da505241
+machine_hash: c82405bfc76181032b542167d6bdf09f166da22e30fa96d240765e58d6c9e629
 product: ollama
 product_name: Ollama
 record:
@@ -69,6 +69,8 @@ type: change
 # Support for Alibaba's Qwen 3 and Qwen 2 architectures in Ollama's new [multimodal…
 
 **Ollama** · 2025-05-21 · [[Themes/multimodal|Multimodal Input]] · [Official source](https://github.com/ollama/ollama/releases/tag/v0.7.1) · from [[Releases/Ollama/ollama-2025-05-21-v0-7-1-github-220192658-4b7cc997|v0.7.1]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -94,7 +96,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

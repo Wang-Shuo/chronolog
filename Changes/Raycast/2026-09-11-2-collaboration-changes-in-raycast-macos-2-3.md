@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: f5c265ae68994bdf1514d1e6b06affa7c17454efaedf098770c6d33bbcf18f0f
+machine_hash: caa5a6088e7b8c52baf56b24a2d16a7520ae57d3cbb30eb27df765236b7f0830
 product: raycast
 product_name: Raycast
 record:
@@ -42,7 +42,8 @@ record:
   title: 2 Collaboration changes in Raycast macos 2.3
   type: change
 related_changes:
-- '[[Changes/Devin/2026-09-11-teams-parity-improvements|Teams Parity Improvements]]'
+- '[[Changes/v0/2026-09-10-new-chats-created-in-a-team-workspace-are-now-visible-to-the-team-by-default-mak|Team
+  chats are easier to discover and collaborate on]]'
 - '[[Changes/Lovable/2026-09-11-clearer-sharing-settings-for-connections|Clearer sharing
   settings for connections]]'
 - '[[Changes/OpenClaw/2026-09-11-3-collaboration-changes-in-v2026-9-4|3 Collaboration
@@ -58,6 +59,8 @@ type: change
 # 2 Collaboration changes in Raycast macos 2.3
 
 **Raycast** · 2026-09-11 · [[Themes/collaboration|Collaboration]] · Digest · [Official source](https://www.raycast.com/changelog/macos/2-3) · from [[Releases/Raycast/raycast-2026-09-11-macos-2-3-56ab676e|Raycast macos 2.3]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -93,13 +96,13 @@ Source: https://www.raycast.com/changelog/macos/2-3
 ## Nearby in Collaboration
 
 - Earlier: 2026-09-11 · OpenClaw · [[Changes/OpenClaw/2026-09-11-3-collaboration-changes-in-v2026-9-4|3 Collaboration changes in v2026.9.4]]
-- Later: 2026-09-15 · Notion · [[Changes/Notion/2026-09-15-every-ai-skill-your-team-needs-in-one-library|Every AI skill your team needs, in one library]]
+- Later: 2026-09-15 · Notion · [[Changes/Notion/2026-09-15-you-know-how-some-people-are-really-good-at-prompting-ai-or-they-ve-figured-out|You know how some people are really good at prompting AI?]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
+- Earliest classified record in the tracked set (unreviewed): 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 8c3c4f2f38aca52bb9a200a879fdae372a37fbdf4da60bfac84e0ca9ff36b8a8
+machine_hash: 2a1f1a6bb1ced49f4140970bc3b09139af6503611109d8e9e93731d9cc5494b9
 product: midjourney
 product_name: Midjourney
 record:
@@ -43,7 +43,8 @@ record:
   title: A few updates to share with you today
   type: change
 related_changes:
-- '[[Changes/Cursor/2026-09-23-team-rules|Team rules]]'
+- '[[Changes/Synthesia/2026-09-22-share-the-base-person-for-an-avatar-with-teammates-or-your-whole-workspace-so-th|Share
+  customizable avatars with your team]]'
 - '[[Changes/OpenClaw/2026-09-23-16-collaboration-changes-in-v2026-9-6|16 Collaboration
   changes in v2026.9.6]]'
 - '[[Changes/Qoder/2026-09-23-a-new-space-for-human-and-agent-collaboration|A New
@@ -59,6 +60,8 @@ type: change
 # A few updates to share with you today
 
 **Midjourney** · 2026-09-24 · [[Themes/collaboration|Collaboration]] · [Official source](https://updates.midjourney.com/edit-updates-thumbnail-previews-and-more/) · from [[Releases/Midjourney/midjourney-2026-09-24-https-updates-midjourney-com-edit-updates-thumbnail-previews-and-1be82b98|Edit updates, thumbnail previews, and more]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -83,7 +86,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
+- Earliest classified record in the tracked set (unreviewed): 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

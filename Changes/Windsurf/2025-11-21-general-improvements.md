@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 009c8796718ac19059e22806a76bf05978cf8d02a48afb1789dee3e4c9bb0d2c
+machine_hash: 19204f11491cb93aca7d90e1ba5541b099f53652465f36138dc7faaaebb116e3
 product: windsurf
 product_name: Windsurf
 record:
@@ -40,8 +40,8 @@ record:
   title: General Improvements
   type: change
 related_changes:
-- '[[Changes/Ollama/2025-11-19-3-reliability-and-performance-changes-in-v0-13-0|3
-  Reliability and Performance changes in v0.13.0]]'
+- '[[Changes/Devin/2025-11-21-enterprise-api-v2-pagination-limit-update|Enterprise
+  API v2 Pagination Limit Update]]'
 - '[[Changes/Devin/2025-11-21-various-bug-fixes-and-performance-improvements-across-the-platform|Various
   bug fixes and performance improvements across the platform]]'
 - '[[Changes/Replit/2025-11-21-fast-mode-now-available-to-everyone|Fast Mode now available
@@ -57,6 +57,8 @@ type: change
 # General Improvements
 
 **Windsurf** · 2025-11-21 · [[Themes/reliability-performance|Reliability and Performance]] · Launch · [Official source](https://docs.devin.ai/desktop/changelog#v1-12-35) · from [[Releases/Windsurf/windsurf-2025-11-21-v1-12-35-8e2bec15|v1.12.35]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,7 +89,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

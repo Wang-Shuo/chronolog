@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 90b87076e2e99263f762458db64a6d7a969d184d26412cde3602a215fc68b606
+machine_hash: 5aaacf7bcce1246962793fd865f379e72cfe184f321f265c77cc7ccd20374155
 product: cline
 product_name: Cline
 record:
@@ -61,6 +61,8 @@ type: change
 # Restore task completion telemetry for interactive sessions
 
 **Cline** · 2026-08-23 · [[Themes/editor-experience|Editor Experience]] · [Official source](https://github.com/cline/cline/releases/tag/v4.1.14) · from [[Releases/Cline/cline-2026-08-23-v4-1-14-github-375175985-b7635cc3|v4.1.14]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,7 +88,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

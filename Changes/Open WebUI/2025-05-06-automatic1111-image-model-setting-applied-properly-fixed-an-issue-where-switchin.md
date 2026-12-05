@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 79befdcb6a4f9e370957d9f58e26228b991a8516d77a1939b9967995c815daab
+machine_hash: 546724dd7ee172863bd4034aa42f4c18b4edd9cee51ea05a77ca281a347c2ea8
 product: open-webui
 product_name: Open WebUI
 record:
@@ -64,6 +64,8 @@ type: change
 # 🎨 **Automatic1111 Image Model Setting Applied Properly**
 
 **Open WebUI** · 2025-05-06 · [[Themes/model-support|Model Support]] · [Official source](https://github.com/open-webui/open-webui/releases/tag/v0.6.7) · from [[Releases/Open WebUI/open-webui-2025-05-06-v0-6-7-github-216889065-023e7527|v0.6.7]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -90,13 +92,13 @@ type: change
 ## Nearby in Model Support
 
 - Earlier: 2025-05-06 · Gemini · [[Changes/Gemini/2025-05-06-2-5-pro-experimental-got-a-major-upgrade-for-coding|2.5 Pro (experimental) got a major upgrade for coding]]
-- Later: 2025-05-07 · Windsurf · [[Changes/Windsurf/2025-05-07-cascade-ux-improvements|Cascade UX Improvements]]
+- Later: 2025-05-06 · Windsurf · [[Changes/Windsurf/2025-05-06-teams-analytics|Teams Analytics]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 94cdecea73dcf775bfb7ab881000e0c8a904f893d130fe348ec21d4577d6a80f
+machine_hash: f82dc6625a64635bdd3ddd02c1a36c3be1b960c22793c93df8daf04e270dc295
 product: midjourney
 product_name: Midjourney
 record:
@@ -62,6 +62,8 @@ type: change
 # --sv 3 A new version of sv1 with better performance and more 'vibey' than sv2
 
 **Midjourney** · 2024-03-21 · [[Themes/reliability-performance|Reliability and Performance]] · [Official source](https://updates.midjourney.com/new-style-refs-and/) · from [[Releases/Midjourney/midjourney-2024-03-21-https-updates-midjourney-com-new-style-refs-and-5c98cf33|New Style Refs and the return of free GPU hours]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -88,7 +90,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

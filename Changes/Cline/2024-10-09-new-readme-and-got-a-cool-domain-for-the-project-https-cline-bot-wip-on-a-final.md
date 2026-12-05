@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 9466737affd3d1525daaa5e86df7dad6fff5c220922d4694b71a74467506bc0d
+machine_hash: f2dd8c56eb41564ef24fe127d7b23693ffa894571d0ccd61eeacfba1ff0686b0
 product: cline
 product_name: Cline
 record:
@@ -51,7 +51,7 @@ record:
   title: New README and got a cool domain for the project https://cline.bot (wip)
   type: change
 related_changes:
-- '[[Changes/Devin/2024-09-26-introducing-devin-for-teams|Introducing Devin for Teams]]'
+- '[[Changes/Notion/2024-09-25-suggests-how-it-can-help|Suggests how it can help]]'
 - '[[Changes/Dify/2024-09-30-with-this-release-we-re-truly-showcasing-the-power-of-dify-we-appreciate-your-co|With
   this release, we’re truly showcasing the power of Dify!]]'
 - '[[Changes/Descript/2024-10-08-data-sharing-is-disabled-for-enterprise-drives|Data
@@ -67,6 +67,8 @@ type: change
 # New README and got a cool domain for the project https://cline.bot (wip)
 
 **Cline** · 2024-10-09 · [[Themes/collaboration|Collaboration]] · [Official source](https://github.com/cline/cline/releases/tag/v2.0.0) · from [[Releases/Cline/cline-2024-10-09-v2-0-0-github-179063623-cccde13e|v2.0.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -94,7 +96,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
+- Earliest classified record in the tracked set (unreviewed): 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

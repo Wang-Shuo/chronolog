@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: d336b34aa70d5ff95e494903d820b4bbf88fe44c2383b74b4435b65b78b50d8d
+machine_hash: 0006e38ea8aca50ea6700403c6817ccbc16b17a3aacd04fbd2f4fdb26ca829bd
 product: cline
 product_name: Cline
 record:
@@ -58,6 +58,8 @@ type: change
 # Enable Terminal Timeouts by defualt
 
 **Cline** · 2025-11-04 · [[Themes/developer-workflow|Developer Workflow]] · [Official source](https://github.com/cline/cline/releases/tag/v3.35.1) · from [[Releases/Cline/cline-2025-11-04-v3-35-1-github-259444613-fa15e807|v3.35.1]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -84,7 +86,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
+- Earliest classified record in the tracked set (unreviewed): 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

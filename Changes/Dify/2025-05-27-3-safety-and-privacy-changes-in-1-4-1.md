@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 8ceb102c963c6ae30a95df9d9eee9d7be68cef802f5bfd64fbc97429ae87f602
+machine_hash: baeab0ffd41bfce4aa413fbad4df58af064015febfe8c046b6fb17f56e65b67a
 product: dify
 product_name: Dify
 record:
@@ -63,6 +63,8 @@ type: change
 # 3 Safety and Privacy changes in 1.4.1
 
 **Dify** · 2025-05-27 · [[Themes/safety-privacy|Safety and Privacy]] · Digest · [Official source](https://github.com/langgenius/dify/releases/tag/1.4.1) · from [[Releases/Dify/dify-2025-05-27-1-4-1-github-221175130-8bd5e73e|v1.4.1]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -80,14 +82,14 @@ Source: https://github.com/langgenius/dify/releases/tag/1.4.1
 <!-- chronolog:begin region="context" -->
 ## Also in this release
 
-- [[Changes/Dify/2025-05-27-3-model-support-changes-in-1-4-1|3 Model Support changes in 1.4.1]] · Model Support
 - [[Changes/Dify/2025-05-27-performance-optimizations-improved-several-workflows-including-the-validation-lo|Performance Optimizations: Improved several workflows, including the validation…]] · Reliability and Performance
 - [[Changes/Dify/2025-05-27-2-developer-workflow-changes-in-1-4-1|2 Developer Workflow changes in 1.4.1]] · Developer Workflow
 - [[Changes/Dify/2025-05-27-feat-workflow-add-variable-node-jump-navigation-and-persist-node-dimensions-posi|feat(workflow): Add variable node jump navigation and persist node dimensions/position]] · Interface Experience
-- [[Changes/Dify/2025-05-27-2-voice-and-audio-changes-in-1-4-1|2 Voice and Audio changes in 1.4.1]] · Voice and Audio
+- [[Changes/Dify/2025-05-27-2-voice-and-audio-changes-in-1-4-1|2 Interface Experience changes in 1.4.1]] · Interface Experience
 - [[Changes/Dify/2025-05-27-refactor-consolidate-flask-login-authentication-logic-by-laipz8200-in-https-gith|refactor: Consolidate Flask-Login Authentication Logic]] · Account and Access
 - [[Changes/Dify/2025-05-27-3-files-and-data-changes-in-1-4-1|3 Files and Data changes in 1.4.1]] · Files and Data
 - [[Changes/Dify/2025-05-27-5-apps-and-integrations-changes-in-1-4-1|5 Apps and Integrations changes in 1.4.1]] · Apps and Integrations
+- [[Changes/Dify/2025-05-27-3-model-support-changes-in-1-4-1|3 other changes in 1.4.1]] · Other changes
 - [[Changes/Dify/2025-05-27-47-other-changes-in-1-4-1|47 other changes in 1.4.1]] · Other changes
 <!-- chronolog:end -->
 
@@ -101,7 +103,7 @@ Source: https://github.com/langgenius/dify/releases/tag/1.4.1
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

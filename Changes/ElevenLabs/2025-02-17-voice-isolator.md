@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 055a518fc8511a5a8eeb5e6e72cc5fff005f9bf1710a1521ac49945758f8035f
+machine_hash: deab17d1d79edb32c9d230c136b79199777cdb7c2b4ac4d6c9121ca04b10a88d
 product: elevenlabs
 product_name: ElevenLabs
 record:
@@ -42,8 +42,8 @@ record:
   title: Voice Isolator
   type: change
 related_changes:
-- '[[Changes/Descript/2025-02-04-you-can-hear-a-before-and-after-sample-below-this-voice-was-trained-first-on-our|You
-  can hear a before and after sample below]]'
+- '[[Changes/Descript/2025-02-11-exclusive-to-business-and-enterprise-users-improved-custom-ai-speakers|Exclusive
+  to Business and Enterprise users — improved custom AI speakers]]'
 - "[[Changes/Open WebUI/2025-02-13-kokoro-js-tts-support-a-new-on-device-high-quality-text-to-speech-engine-has-bee|\U0001F3A4
   Kokoro-JS TTS Support]]"
 - '[[Changes/ChatGPT/2025-02-14-whisper-chatgpt-s-voice-to-text-feature-now-shows-a-text-preview-of-dictated-tex|Whisper
@@ -59,6 +59,8 @@ type: change
 # Voice Isolator
 
 **ElevenLabs** · 2025-02-17 · [[Themes/voice|Voice and Audio]] · Launch · [Official source](https://elevenlabs.io/docs/changelog/2025/2/17) · from [[Releases/ElevenLabs/elevenlabs-2025-02-17-2025-02-17-f1b00eac|ElevenLabs updates — 2025-02-17]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -85,7 +87,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

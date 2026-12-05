@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 35fdbfb4d2615d9b0dfe46431569bd4bead7f2d29d930f77ff508f98949648ef
+machine_hash: b7ba1120ec5c36be951b7681c98fde3128de7e51fcc1502f43dfd8dd7a1de88e
 product: midjourney
 product_name: Midjourney
 record:
@@ -66,8 +66,7 @@ record:
   title: We are also letting you animate images uploaded from outside of Midjourney
   type: change
 related_changes:
-- '[[Changes/Midjourney/2025-06-17-if-you-wanna-switch-back-to-v6-1-go-under-the-web-settings-on-your-prompt-bar-or|If
-  you wanna switch back to V6.1 go under the web settings on your prompt bar…]]'
+- '[[Changes/Midjourney/2025-06-16-basic-instructions|Basic Instructions]]'
 - '[[Changes/Raycast/2025-06-17-notes-added-keyboard-shortcut-for-creating-a-link-l|Notes:
   Added keyboard shortcut for creating a link ⌘L]]'
 - '[[Changes/Recraft/2025-06-17-to-rename-an-existing-style-just-click-on-the-style-and-select-rename-style-in-t|Rename
@@ -83,6 +82,8 @@ type: change
 # We are also letting you animate images uploaded from outside of Midjourney
 
 **Midjourney** · 2025-06-18 · [[Themes/interface-experience|Interface Experience]] · Launch · [Official source](https://updates.midjourney.com/introducing-our-v1-video-model/) · from [[Releases/Midjourney/midjourney-2025-06-18-https-updates-midjourney-com-introducing-our-v1-video-model-3b25dd23|Introducing Our V1 Video Model]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -120,7 +121,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

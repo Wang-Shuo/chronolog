@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: b3fe46692d2d7f2550f23108ba8e7e80a47b40751949d8efea9dafec79fd4aef
+machine_hash: 972b4f89471274e506c340150511a03ec95fab67b2bcb340d25f2ee116bccbcb
 product: gamma
 product_name: Gamma
 record:
@@ -46,7 +46,7 @@ record:
   title: '[Official Make. com integration](https://www.make.com/en/integrations/gamma-app)…'
   type: change
 related_changes:
-- '[[Changes/ElevenLabs/2025-11-05-sdk-releases|SDK Releases]]'
+- '[[Changes/ElevenLabs/2025-11-05-mcp-servers|MCP Servers]]'
 - '[[Changes/ElevenLabs/2025-11-05-javascript-sdk|JavaScript SDK]]'
 - '[[Changes/ElevenLabs/2025-11-05-mcp-tool-configuration|MCP Tool Configuration]]'
 scope: 'Plus:'
@@ -61,6 +61,8 @@ type: change
 # [Official Make. com integration](https://www.make.com/en/integrations/gamma-app)…
 
 **Gamma** · 2025-11-05 · [[Themes/apps-integrations|Apps and Integrations]] · Plus: · [Official source](https://ideas.gamma.app/changelog/generate-api-now-generally-available) · from [[Releases/Gamma/gamma-2025-11-05-690bbffadf137a5a0b94ee51-b30fb029|🚀 Generate API now generally available]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -83,7 +85,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

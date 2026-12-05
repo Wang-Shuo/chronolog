@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: ba6723b1ceaef1dbd7c710347961a9242b9ab125d93f9fdbea1b65829dc07977
+machine_hash: 0b91ba804c71b92a7cd6e66333860baec4efef495a066c22edeb646494f2a483
 product: ollama
 product_name: Ollama
 record:
@@ -73,6 +73,8 @@ type: change
 # When making API requests, the new `keep_alive` parameter can be used to control how…
 
 **Ollama** · 2024-02-02 · [[Themes/reliability-performance|Reliability and Performance]] · [Official source](https://github.com/ollama/ollama/releases/tag/v0.1.23) · from [[Releases/Ollama/ollama-2024-02-02-v0-1-23-github-139618642-fffe661f|v0.1.23]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -100,7 +102,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 9561dd4613542cee402bdfac53a9db0a13706049038c77389b66993c630fbec3
+machine_hash: a6de863ec7920917ea4f8cda91c9b4295c673389818d824f6def55786b224bab
 product: cline
 product_name: Cline
 record:
@@ -63,6 +63,8 @@ type: change
 # **Generate Commit Message** now follows your `.clinerules`, so conventions like…
 
 **Cline** · 2026-10-07 · [[Themes/developer-workflow|Developer Workflow]] · [Official source](https://github.com/cline/cline/releases/tag/v4.1.23) · from [[Releases/Cline/cline-2026-10-07-v4-1-23-github-405494670-768378b9|v4.1.23]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -89,7 +91,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
+- Earliest classified record in the tracked set (unreviewed): 2018-09-11 · Descript · [[Changes/Descript/2018-09-11-highlight-text-in-many-colors-press-command-shift-h-to-quick-highlight-descript|Highlighter Colors]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

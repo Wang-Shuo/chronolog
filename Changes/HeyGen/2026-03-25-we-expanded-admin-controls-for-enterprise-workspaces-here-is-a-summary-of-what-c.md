@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: d9a9128fb8d4fbb5f02fe5fa558e754737c2ce28b0a3b9cce6cd91066d10602e
+machine_hash: 73109d6d7789b284b03e7705887ead862d88c4c8945a0769c8d624c722de8e48
 product: heygen
 product_name: HeyGen
 record:
@@ -68,6 +68,8 @@ type: change
 # We expanded admin controls for Enterprise workspaces
 
 **HeyGen** · 2026-03-25 · [[Themes/enterprise-admin|Enterprise and Administration]] · [Official source](https://heygen.noticeable.news/publications/new-admin-controls-for-enterprise) · from [[Releases/HeyGen/heygen-2026-03-25-https-heygen-noticeable-news-publications-new-admin-controls-for-9d316a4b|New admin controls for Enterprise]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -100,7 +102,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
+- Earliest classified record in the tracked set (unreviewed): 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: policy
-machine_hash: 1f54543429b9f6bd90c11ddc1df2f45e7e6e6d55be0bf012be8ba876ce550fa0
+machine_hash: eefc4d8e24be6f0cafe45ee9d50c60cfc4c03d49540f7e43258f602c372b6400
 product: synthesia
 product_name: Synthesia
 record:
@@ -53,8 +53,8 @@ record:
   title: Set per-user limits with Credit controls
   type: change
 related_changes:
-- '[[Changes/Notion/2026-10-19-your-credits-go-about-10-further|Your credits go about
-  10× further]]'
+- '[[Changes/Notion/2026-10-19-connect-your-chatgpt-plus-pro-or-go-plan-to-your-personal-notion-agent|Connect
+  your ChatGPT Plus, Pro, or Go plan to your personal Notion Agent]]'
 - '[[Changes/Krea/2026-10-20-2-pricing-model-changes-in-flux-3-max-video-agent-api-agent|2
   Pricing Model changes in FLUX 3 Max video, Agent API, Agent…]]'
 - '[[Changes/ChatGPT/2026-10-21-you-can-now-use-momo-to-pay-for-chatgpt-go-plus-and-pro-subscriptions-purchased|MoMo
@@ -70,6 +70,8 @@ type: change
 # Set per-user limits with Credit controls
 
 **Synthesia** · 2026-10-21 · [[Themes/pricing-model|Pricing Model]] · Policy · [Official source](https://www.synthesia.io/updates/set-per-user-limits-with-credit-controls) · from [[Releases/Synthesia/synthesia-2026-10-21-https-www-synthesia-io-updates-set-per-user-limits-with-credit-c-febb1d30|Set per-user limits with Credit controls]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,13 +88,13 @@ type: change
 ## Nearby in Pricing Model
 
 - Earlier: 2026-10-21 · ChatGPT · [[Changes/ChatGPT/2026-10-21-you-can-now-use-momo-to-pay-for-chatgpt-go-plus-and-pro-subscriptions-purchased|MoMo payments in Vietnam]]
-- Later: 2026-10-24 · Krea · [[Changes/Krea/2026-10-24-workspace-usage-by-member|Workspace usage by member]]
+- Later: 2026-10-23 · Replit · [[Changes/Replit/2026-10-23-keep-your-apps-running-when-credits-run-out|Keep your apps running when credits run out]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

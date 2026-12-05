@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 5f9964d9632b99b10a071d13de482db42b04650acd042b145d006984567bb369
+machine_hash: 99ae513073a30afe5484130f21a3b5ef96d27738fe616f6327700e5c08c7fc97
 product: lm-studio
 product_name: LM Studio
 record:
@@ -43,8 +43,8 @@ record:
   title: "\U0001F389 Support for OpenAI's `gpt-oss` models!"
   type: change
 related_changes:
-- '[[Changes/Gemini CLI/2025-08-06-20-model-support-changes-in-v0-1-18|20 Model Support
-  changes in v0.1.18]]'
+- '[[Changes/Gemini/2025-08-06-students-get-one-free-year-of-google-ai-pro-in-the-us-japan-indonesia-korea-and|Students
+  get one free year of Google AI Pro in the US, Japan, Indonesia, Korea, and Brazil]]'
 - '[[Changes/LM Studio/2025-08-06-there-are-2-models-gpt-oss-20b-and-gpt-oss-120b|There
   are 2 models: gpt-oss-20b and gpt-oss-120b]]'
 - '[[Changes/LM Studio/2025-08-06-we-partnered-with-openai-to-bring-their-open-source-models-to-lm-studio-on-launc|We
@@ -60,6 +60,8 @@ type: change
 # 🎉 Support for OpenAI's `gpt-oss` models!
 
 **LM Studio** · 2025-08-06 · [[Themes/model-support|Model Support]] · [Official source](https://lmstudio.ai/changelog/lmstudio/lmstudio-v0.3.22) · from [[Releases/LM Studio/lm-studio-2025-08-06-0-3-22-56288d72|LM Studio 0.3.22]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -80,14 +82,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Model Support
 
-- Earlier: 2025-08-06 · Gemini CLI · [[Changes/Gemini CLI/2025-08-06-20-model-support-changes-in-v0-1-18|20 Model Support changes in v0.1.18]]
+- Earlier: 2025-08-06 · Gemini · [[Changes/Gemini/2025-08-06-students-get-one-free-year-of-google-ai-pro-in-the-us-japan-indonesia-korea-and|Students get one free year of Google AI Pro in the US, Japan, Indonesia, Korea, and Brazil]]
 - Later: 2025-08-07 · ChatGPT · [[Changes/ChatGPT/2025-08-07-gpt-5-is-slowly-rolling-out-to-all-users-on-chatgpt-plus-pro-team-and-free-plans-64a08c|GPT-5]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

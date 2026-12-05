@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 290c3a7a2c4176e4b794b1d5637ec24b3d6f0d8fa5c18b26a507dfcced085226
+machine_hash: 3e6b72281b635dd77de99098d4844770487aa7fc9598abc9623dbc1c504daa04
 product: synthesia
 product_name: Synthesia
 record:
@@ -65,6 +65,8 @@ type: change
 # Sora 2 and Veo 3.1 in Synthesia: Prompt anything
 
 **Synthesia** · 2025-10-16 · [[Themes/apps-integrations|Apps and Integrations]] · [Official source](https://www.synthesia.io/updates/sora-2-and-veo-3-1-in-synthesia-prompt-anything) · from [[Releases/Synthesia/synthesia-2025-10-16-https-www-synthesia-io-updates-sora-2-and-veo-3-1-in-synthesia-p-cd885879|Sora 2 and Veo 3.1 in Synthesia: Prompt anything]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,7 +89,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -1,30 +1,20 @@
 ---
 card_id: openclaw-2026-09-05-6b7c4d
 date: '2026-09-05'
-description: 'OpenClaw · 2026-09-05 · Memory and Personalization: 21 changes in v2026.9.2
-  — The managed llama.cpp setup now recommends a model using the available memory…'
-diffusion:
-  first_in_tracked: '[[Changes/ChatGPT/2023-07-20-we-re-starting-to-roll-out-custom-instructions-giving-you-more-control-over-chat-37833c|Custom
-    instructions are rolling out in beta]]'
-  inference: No adoption, equivalence, or causation claim.
-  lag_days: 1143
-  relation: same-theme-chronology
-  role: later-observed
-  scope: tracked-products-only
-  theme: memory
-  tracked_products_count: 45
+description: 'OpenClaw · 2026-09-05 · Other changes: 21 changes in v2026.9.2 — The
+  managed llama.cpp setup now recommends a model using the available memory, supported…'
 evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 0343144af9d25e2c9e0dc3491a4c84783590aa7fb21470f25fa5f45b3a0d82e5
+machine_hash: ac3a908c9cc32248d72b319e42a316450990f413489ef62c20a7e90b436b1821
 product: openclaw
 product_name: OpenClaw
 record:
   card_id: openclaw-2026-09-05-6b7c4d
   comparison: ''
   date: '2026-09-05'
-  description: 'OpenClaw — v2026.9.2: 21 Memory and Personalization changes'
+  description: 'OpenClaw — v2026.9.2: 21 other changes'
   evidence:
   - quote: The managed llama.cpp setup now recommends a model using the available
       memory, supported graphics hardware, and disk space on the computer running
@@ -187,27 +177,22 @@ record:
   slug: 21-memory-and-personalization-changes-in-v2026-9-2
   source_release: openclaw-2026-09-05-v2026-9-2-377f6d77
   source_type: openclaw_changelog
-  theme: memory
-  title: 21 Memory and Personalization changes in v2026.9.2
+  theme: uncategorized
+  theme_resolution: semantic-boundary-review-v1
+  theme_review_reason: semantic boundary requires source-context review
+  title: 21 other changes in v2026.9.2
   type: change
-related_changes:
-- '[[Changes/OpenClaw/2026-09-03-19-memory-and-personalization-changes-in-v2026-9-1|19
-  Memory and Personalization changes in v2026.9.1]]'
-- '[[Changes/GitHub Copilot CLI/2026-09-04-long-running-sessions-on-linux-return-freed-memory-to-the-system-instead-of-hold|Long-running
-  sessions on Linux return freed memory to the system instead of holding…]]'
-- '[[Changes/Superwhisper/2026-09-04-lower-memory-use-during-long-recordings|Lower
-  memory use during long recordings]]'
 source_release: '[[Releases/OpenClaw/openclaw-2026-09-05-v2026-9-2-377f6d77|openclaw-2026-09-05-v2026-9-2-377f6d77]]'
 source_type: openclaw_changelog
-theme: memory
-title: 21 Memory and Personalization changes in v2026.9.2
+theme: uncategorized
+title: 21 other changes in v2026.9.2
 type: change
 ---
 
 <!-- chronolog:begin region="header" -->
-# 21 Memory and Personalization changes in v2026.9.2
+# 21 other changes in v2026.9.2
 
-**OpenClaw** · 2026-09-05 · [[Themes/memory|Memory and Personalization]] · Digest · [Official source](https://docs.openclaw.ai/releases/2026.9.2) · from [[Releases/OpenClaw/openclaw-2026-09-05-v2026-9-2-377f6d77|v2026.9.2]]
+**OpenClaw** · 2026-09-05 · Other changes · Digest · [Official source](https://docs.openclaw.ai/releases/2026.9.2) · from [[Releases/OpenClaw/openclaw-2026-09-05-v2026-9-2-377f6d77|v2026.9.2]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -287,16 +272,11 @@ Source: https://docs.openclaw.ai/releases/2026.9.2
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Memory and Personalization
 
-- Earlier: 2026-09-04 · Superwhisper · [[Changes/Superwhisper/2026-09-04-lower-memory-use-during-long-recordings|Lower memory use during long recordings]]
-- Later: 2026-09-08 · OpenClaw · [[Changes/OpenClaw/2026-09-08-10-memory-and-personalization-changes-in-v2026-9-3|10 Memory and Personalization changes in v2026.9.3]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
-## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-20 · ChatGPT · [[Changes/ChatGPT/2023-07-20-we-re-starting-to-roll-out-custom-instructions-giving-you-more-control-over-chat-37833c|Custom instructions are rolling out in beta]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

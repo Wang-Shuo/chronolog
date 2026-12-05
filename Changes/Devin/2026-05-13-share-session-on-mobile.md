@@ -1,23 +1,23 @@
 ---
 card_id: devin-2026-05-13-aa0c6d
 date: '2026-05-13'
-description: 'Devin · 2026-05-13 · Mobile and Desktop: A new "Share session" action
+description: 'Devin · 2026-05-13 · Interface Experience: A new "Share session" action
   is available in the sidebar session menu on mobile devices, making it easy to share…'
 diffusion:
-  first_in_tracked: '[[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command
-    + R to insert a speaker label (ctrl + R on Windows)]]'
+  first_in_tracked: '[[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed
+    Sidebar]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 2740
+  lag_days: 2586
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
-  theme: mobile-desktop
+  theme: interface-experience
   tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: 51e5bcad022e32b468902ed757e23dc7b1a55cab04c09117aa8a433eee63e403
+machine_hash: afbd963a5c41646dba08e9e50a217ace7e58b6c50493a098cba4b5e2a8b9ece5
 product: devin
 product_name: Devin
 record:
@@ -41,19 +41,17 @@ record:
   slug: share-session-on-mobile
   source_release: devin-2026-05-13-2026-05-13-1809b47f
   source_type: devin_changelog
-  theme: mobile-desktop
+  theme: interface-experience
+  theme_resolution: semantic-boundary-review-v1
   title: Share Session on Mobile
   type: change
 related_changes:
-- '[[Changes/GitHub Copilot CLI/2026-05-11-fall-back-to-windows-powershell-powershell-exe-when-powershell-7-pwsh-is-not-ava|Fall
-  back to Windows PowerShell (powershell.exe) when PowerShell 7+ (pwsh) is not…]]'
-- '[[Changes/ChatGPT/2026-05-12-free-users-in-chatgpt-will-now-see-more-inline-images-from-the-web-to-help-make|More
-  images in answers for Free users]]'
-- '[[Changes/Devin/2026-05-13-devin-review-mobile-improvements|Devin Review Mobile
-  Improvements]]'
+- '[[Changes/Cursor/2026-05-13-full-screen-tabs-faa5d2|Full-screen tabs]]'
+- '[[Changes/Devin/2026-05-13-snapshot-build-delete|Snapshot Build Delete]]'
+- '[[Changes/Devin/2026-05-13-sub-devin-sidebar-improvements|Sub-Devin Sidebar Improvements]]'
 source_release: '[[Releases/Devin/devin-2026-05-13-2026-05-13-1809b47f|devin-2026-05-13-2026-05-13-1809b47f]]'
 source_type: devin_changelog
-theme: mobile-desktop
+theme: interface-experience
 title: Share Session on Mobile
 type: change
 ---
@@ -61,7 +59,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # Share Session on Mobile
 
-**Devin** · 2026-05-13 · [[Themes/mobile-desktop|Mobile and Desktop]] · Launch · [Official source](https://docs.devin.ai/release-notes/2026) · from [[Releases/Devin/devin-2026-05-13-2026-05-13-1809b47f|Devin updates — 2026-05-13]]
+**Devin** · 2026-05-13 · [[Themes/interface-experience|Interface Experience]] · Launch · [Official source](https://docs.devin.ai/release-notes/2026) · from [[Releases/Devin/devin-2026-05-13-2026-05-13-1809b47f|Devin updates — 2026-05-13]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -84,16 +84,16 @@ type: change
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Mobile and Desktop
+## Nearby in Interface Experience
 
-- Earlier: 2026-05-12 · ChatGPT · [[Changes/ChatGPT/2026-05-12-free-users-in-chatgpt-will-now-see-more-inline-images-from-the-web-to-help-make|More images in answers for Free users]]
-- Later: 2026-05-13 · Ollama · [[Changes/Ollama/2026-05-13-laguna-xs-2-is-not-yet-supported-on-windows-linux|laguna-xs.2 is not yet supported on Windows/Linux]]
+- Earlier: 2026-05-13 · Cursor · [[Changes/Cursor/2026-05-13-full-screen-tabs-faa5d2|Full-screen tabs]]
+- Later: 2026-05-13 · GitHub Copilot CLI · [[Changes/GitHub Copilot CLI/2026-05-13-support-j-k-keys-for-up-down-navigation-in-the-diff-view|Support j/k keys for up/down navigation in the /diff view]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

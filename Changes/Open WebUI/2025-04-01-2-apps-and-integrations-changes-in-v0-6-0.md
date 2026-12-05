@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 496cad9a0cf7206a1b11aef6da90e903544c4d804ff7f7341f23cf261862248d
+machine_hash: 17b699c5a58eaa4cfb0d9c20bafae7fd75d75e5cc3e8275f403e2859fdd45572
 product: open-webui
 product_name: Open WebUI
 record:
@@ -64,6 +64,8 @@ type: change
 # 2 Apps and Integrations changes in v0.6.0
 
 **Open WebUI** · 2025-04-01 · [[Themes/apps-integrations|Apps and Integrations]] · Digest · [Official source](https://github.com/open-webui/open-webui/releases/tag/v0.6.0) · from [[Releases/Open WebUI/open-webui-2025-04-01-v0-6-0-github-209478336-af8a2de0|v0.6.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -96,13 +98,13 @@ Source: https://github.com/open-webui/open-webui/releases/tag/v0.6.0
 ## Nearby in Apps and Integrations
 
 - Earlier: 2025-04-01 · Cline · [[Changes/Cline/2025-04-01-3-apps-and-integrations-changes-in-v3-8-5|3 Apps and Integrations changes in v3.8.5]]
-- Later: 2025-04-02 · Windsurf · [[Changes/Windsurf/2025-04-02-misc|Misc]]
+- Later: 2025-04-04 · Cline · [[Changes/Cline/2025-04-04-add-a-tab-for-configuring-local-mcp-servers|Add a tab for configuring local MCP Servers]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

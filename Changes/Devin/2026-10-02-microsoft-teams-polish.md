@@ -1,23 +1,24 @@
 ---
 card_id: devin-2026-10-02-3b63fe
 date: '2026-10-02'
-description: 'Devin · 2026-10-02 · Collaboration: The Teams sync toggle shows which
-  channel a session posts to; Devin can read the group chat it was @mentioned in for…'
+description: 'Devin · 2026-10-02 · Apps and Integrations: The Teams sync toggle shows
+  which channel a session posts to; Devin can read the group chat it was @mentioned
+  in…'
 diffusion:
-  first_in_tracked: '[[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create
-    a team here: (source link)]]'
+  first_in_tracked: '[[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If
+    you have a recording with each speaker with a different microphone, or saved…]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 2821
+  lag_days: 2849
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
-  theme: collaboration
+  theme: apps-integrations
   tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 83229822d513643156393c13d896780d32e2ff96d9e4bfa9f9592b1517e11ce8
+machine_hash: 27d373c2787d8712666876b3ff6f9af7ee3054e7f5e94b7d6ecbe21ed4665b9a
 product: devin
 product_name: Devin
 record:
@@ -45,19 +46,18 @@ record:
   slug: microsoft-teams-polish
   source_release: devin-2026-10-02-2026-10-02-3eeb4015
   source_type: devin_changelog
-  theme: collaboration
+  theme: apps-integrations
+  theme_resolution: semantic-boundary-review-v1
   title: Microsoft Teams Polish
   type: change
 related_changes:
-- '[[Changes/OpenClaw/2026-09-30-10-collaboration-changes-in-v2026-9-7|10 Collaboration
-  changes in v2026.9.7]]'
-- '[[Changes/Codex CLI/2026-10-01-49130-move-content-filter-guidance-into-the-shared-responses-retry-handler-won-o|♯49130
-  Move content-filter guidance into the shared Responses retry handler @won-openai]]'
-- '[[Changes/Synthesia/2026-10-01-automatically-label-every-video-your-team-creates-as-ai-generated-so-you-can-mee|Label
-  every video with an AI content watermark]]'
+- '[[Changes/Devin/2026-10-02-azure-devops-bitbucket-gerrit-and-perforce|Azure DevOps,
+  Bitbucket, Gerrit and Perforce]]'
+- '[[Changes/Devin/2026-10-02-slack|Slack]]'
+- '[[Changes/Devin/2026-10-02-mcp-connect-card-in-sessions|MCP Connect Card in Sessions]]'
 source_release: '[[Releases/Devin/devin-2026-10-02-2026-10-02-3eeb4015|devin-2026-10-02-2026-10-02-3eeb4015]]'
 source_type: devin_changelog
-theme: collaboration
+theme: apps-integrations
 title: Microsoft Teams Polish
 type: change
 ---
@@ -65,7 +65,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # Microsoft Teams Polish
 
-**Devin** · 2026-10-02 · [[Themes/collaboration|Collaboration]] · Launch · [Official source](https://docs.devin.ai/release-notes/2026) · from [[Releases/Devin/devin-2026-10-02-2026-10-02-3eeb4015|Devin updates — 2026-10-02]]
+**Devin** · 2026-10-02 · [[Themes/apps-integrations|Apps and Integrations]] · Launch · [Official source](https://docs.devin.ai/release-notes/2026) · from [[Releases/Devin/devin-2026-10-02-2026-10-02-3eeb4015|Devin updates — 2026-10-02]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,7 +89,7 @@ type: change
 - [[Changes/Devin/2026-10-02-select-all-findings-of-a-severity|Select All Findings of a Severity]] · Safety and Privacy
 - [[Changes/Devin/2026-10-02-bitbucket-data-center-oauth-apps|Bitbucket Data Center OAuth Apps]] · Account and Access
 - [[Changes/Devin/2026-10-02-organization-and-enterprise-mcp-authentication-editors|Organization and Enterprise MCP Authentication Editors]] · Account and Access
-- [[Changes/Devin/2026-10-02-microsoft-teams-access-settings-are-enforced|Microsoft Teams Access Settings Are Enforced]] · Collaboration
+- [[Changes/Devin/2026-10-02-microsoft-teams-access-settings-are-enforced|Microsoft Teams Access Settings Are Enforced]] · Search and Browsing
 - [[Changes/Devin/2026-10-02-plugin-previews-before-install|Plugin Previews Before Install]] · Apps and Integrations
 - [[Changes/Devin/2026-10-02-outposts|Outposts]] · Editor Experience
 - [[Changes/Devin/2026-10-02-jira-invalid-webhook-connections-surface-immediately|Jira: Invalid Webhook Connections Surface Immediately]] · Apps and Integrations
@@ -98,16 +100,16 @@ type: change
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Collaboration
+## Nearby in Apps and Integrations
 
-- Earlier: 2026-10-01 · Synthesia · [[Changes/Synthesia/2026-10-01-automatically-label-every-video-your-team-creates-as-ai-generated-so-you-can-mee|Label every video with an AI content watermark]]
-- Later: 2026-10-05 · Devin · [[Changes/Devin/2026-10-05-microsoft-teams-improvements|Microsoft Teams Improvements]]
+- Earlier: 2026-10-02 · Claude Code · [[Changes/Claude Code/2026-10-02-5-apps-and-integrations-changes-in-v2-1-288|5 Apps and Integrations changes in v2.1.288]]
+- Later: 2026-10-02 · Replit · [[Changes/Replit/2026-10-02-jev-is-now-available-through-replit-ai-integrations|Jev is now available through Replit AI Integrations]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

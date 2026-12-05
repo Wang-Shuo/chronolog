@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: pricing
-machine_hash: 11377507b8010107b94c1d9255bfe99c201a53037d9330736ff97eb7fb3b9f20
+machine_hash: 5d544cf01cd139108f335bf66ac0bb2e7b53e26e69f91ce4d443723d62e8ad9d
 product: devin
 product_name: Devin
 record:
@@ -44,10 +44,10 @@ record:
   title: Primary Billing Organization Attribution
   type: change
 related_changes:
+- '[[Changes/Cursor/2026-07-28-we-re-introducing-cursor-start-a-new-649-monthly-plan-for-developers-in-india-ma|Cursor
+  introduces Cursor Start, a new ₹649 monthly plan for developers in India…]]'
 - '[[Changes/Dify/2026-07-28-2-pricing-model-changes-in-1-16-1|2 Pricing Model changes
   in 1.16.1]]'
-- '[[Changes/ChatGPT/2026-07-29-research-rarely-happens-alone-chatgpt-for-academic-researchers-gives-faculty-and|ChatGPT
-  for Academic Researchers]]'
 - '[[Changes/Runway/2026-07-30-api-responses-now-include-the-credit-cost-of-each-task-both-while-running-as-an|Task
   Cost API]]'
 source_release: '[[Releases/Devin/devin-2026-07-31-2026-07-31-9665255c|devin-2026-07-31-2026-07-31-9665255c]]'
@@ -61,6 +61,8 @@ type: change
 # Primary Billing Organization Attribution
 
 **Devin** · 2026-07-31 · [[Themes/pricing-model|Pricing Model]] · Pricing · [Official source](https://docs.devin.ai/release-notes/2026) · from [[Releases/Devin/devin-2026-07-31-2026-07-31-9665255c|Devin updates — 2026-07-31]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -94,7 +96,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-11 · Descript · [[Changes/Descript/2018-07-11-improved-the-design-usefulness-of-your-billing-history|Nicer Invoices]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

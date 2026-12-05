@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 33eb24225bf337581cd305fcc0f4a5b9a20a2c8b9a200ced5f424b5ab84429ef
+machine_hash: 32a48ba3c1a0b39ee432b39de11dc321d06ec3bf1f22ef3b0b077bd197559043
 product: gamma
 product_name: Gamma
 record:
@@ -67,6 +67,8 @@ type: change
 # We've introduced a powerful new AI feature for Pro subscribers that lets you edit…
 
 **Gamma** · 2024-09-17 · [[Themes/editor-experience|Editor Experience]] · [Official source](https://ideas.gamma.app/changelog/edit-all-cards-with-ai) · from [[Releases/Gamma/gamma-2024-09-17-66e8c2879671b770e4bd40aa-353b449d|Edit all cards with AI]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -91,7 +93,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-tab-to-play-pause|TAB to play/pause]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

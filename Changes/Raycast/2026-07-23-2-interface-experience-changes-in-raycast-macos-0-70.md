@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 9395fdd5e813c5b4261a659cac68c8c07c24bce2105b1d6ca64fee7f54a16a2b
+machine_hash: 8ac00f516b20e7eae9cab32ceb243f2ea7bc99532e82b9999cc119a7d6da5f8b
 product: raycast
 product_name: Raycast
 record:
@@ -45,10 +45,10 @@ record:
   title: 2 Interface Experience changes in Raycast macos 0.70
   type: change
 related_changes:
-- '[[Changes/Lovable/2026-07-21-invite-people-outside-your-workspace-to-an-internally-published-app|Invite
-  people outside your workspace to an internally published app]]'
 - '[[Changes/v0/2026-07-21-2-interface-experience-changes-in-slash-commands-the-shopify|2
   Interface Experience changes in Slash commands, the Shopify…]]'
+- '[[Changes/v0/2026-07-21-typed-prompts-survive-clarifying-questions-permission-approvals-and-queued-submi|Typed
+  prompts survive clarifying questions, permission approvals, and queued…]]'
 - '[[Changes/GitHub Copilot CLI/2026-07-23-add-model-plan-or-model-plan-to-pick-a-model-used-while-in-plan-mode-pass-a-mode|Add
   /model plan (or /model --plan) to pick a model used while in plan mode]]'
 source_release: '[[Releases/Raycast/raycast-2026-07-23-macos-0-70-1a30a124|raycast-2026-07-23-macos-0-70-1a30a124]]'
@@ -62,6 +62,8 @@ type: change
 # 2 Interface Experience changes in Raycast macos 0.70
 
 **Raycast** · 2026-07-23 · [[Themes/interface-experience|Interface Experience]] · Digest · [Official source](https://www.raycast.com/changelog/macos/0-70) · from [[Releases/Raycast/raycast-2026-07-23-macos-0-70-1a30a124|Raycast macos 0.70]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -95,7 +97,7 @@ Source: https://www.raycast.com/changelog/macos/0-70
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

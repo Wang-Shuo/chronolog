@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 61e16b8db2d988a3aa6bb1296327b50270f4ee9925c8ec821eae072cce8f5e0f
+machine_hash: 9bf35c7b718291bbd1edc04fd3ba668274fa8daf2a764981d227970219b079bc
 product: dify
 product_name: Dify
 record:
@@ -47,12 +47,11 @@ record:
   title: 4 Safety and Privacy changes in 0.7.3
   type: change
 related_changes:
-- '[[Changes/Dify/2024-08-26-feat-7134-use-dataset-api-create-a-dataset-with-permission-by-crazywoola-in-http|Feat/7134
-  use dataset api create a dataset with permission]]'
 - '[[Changes/Open WebUI/2024-08-27-2-safety-and-privacy-changes-in-v0-3-16|2 Safety
   and Privacy changes in v0.3.16]]'
 - '[[Changes/Gemini/2024-08-29-added-data-protection-for-google-workspace-for-education-users|Added
   data protection for Google Workspace for Education users]]'
+- '[[Changes/Devin/2024-09-03-enterprise-vpc-deployment|Enterprise VPC Deployment]]'
 source_release: '[[Releases/Dify/dify-2024-09-03-0-7-3-github-173123686-c526228f|dify-2024-09-03-0-7-3-github-173123686-c526228f]]'
 source_type: github_releases
 theme: safety-privacy
@@ -64,6 +63,8 @@ type: change
 # 4 Safety and Privacy changes in 0.7.3
 
 **Dify** · 2024-09-03 · [[Themes/safety-privacy|Safety and Privacy]] · Digest · [Official source](https://github.com/langgenius/dify/releases/tag/0.7.3) · from [[Releases/Dify/dify-2024-09-03-0-7-3-github-173123686-c526228f|v0.7.3]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -95,14 +96,14 @@ Source: https://github.com/langgenius/dify/releases/tag/0.7.3
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Safety and Privacy
 
-- Earlier: 2024-08-29 · Gemini · [[Changes/Gemini/2024-08-29-added-data-protection-for-google-workspace-for-education-users|Added data protection for Google Workspace for Education users]]
+- Earlier: 2024-09-03 · Devin · [[Changes/Devin/2024-09-03-enterprise-vpc-deployment|Enterprise VPC Deployment]]
 - Later: 2024-09-04 · Open WebUI · [[Changes/Open WebUI/2024-09-04-dependency-updates-updated-several-backend-dependencies-like-aiohttp-authlib-duc|🚧 Dependency Updates]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

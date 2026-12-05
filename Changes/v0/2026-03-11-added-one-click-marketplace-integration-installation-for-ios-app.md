@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 9315afb8c2b3a20ae09fd22374e4ab991c0c43e40c5965b8c6b3ed1471872fb0
+machine_hash: 7500fd3fbce8ae719283c3dd8a4cf9025684f9de8d51f40c7388a644733f4161
 product: v0
 product_name: v0
 record:
@@ -40,6 +40,12 @@ record:
   source_release: v0-2026-03-11-2026-03-11-7da43764
   source_type: v0_changelog
   theme: apps-integrations
+  theme_review:
+    rationale: Marketplace integration installation is expanded to the iOS client.
+    reviewed_on: '2026-11-10'
+    reviewer: Codex · archived-evidence semantic review
+    source_sha256: 5f08165ee40bab533ced00f69735e2b64593092615d76f853ffa000ca2ff8f48
+    theme: apps-integrations
   title: Added one-click marketplace integration installation for iOS app
   type: change
 related_changes:
@@ -60,6 +66,8 @@ type: change
 # Added one-click marketplace integration installation for iOS app
 
 **v0** · 2026-03-11 · [[Themes/apps-integrations|Apps and Integrations]] · [Official source](https://v0.app/changelog#2026-03-11) · from [[Releases/v0/v0-2026-03-11-2026-03-11-7da43764|Bug fixes and improvements for Mar 11th]]
+
+Theme classification reviewed: 2026-11-10 · Codex · archived-evidence semantic review. This is not a capability launch-date review.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,7 +94,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

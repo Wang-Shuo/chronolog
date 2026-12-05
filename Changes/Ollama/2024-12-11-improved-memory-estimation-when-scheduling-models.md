@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: ff44c534c7c5c76674b346a09b90f013474ae5cd63b8191b93d6b7def6acfc29
+machine_hash: f1a2c89430a58842d569030d04a056842d5bfd0aef42f2433289d0ed36c2cf71
 product: ollama
 product_name: Ollama
 record:
@@ -50,12 +50,11 @@ record:
   title: Improved memory estimation when scheduling models
   type: change
 related_changes:
-- "[[Changes/Open WebUI/2024-12-07-rich-text-reliability-improved-the-reliability-and-stability-of-rich-text-input|\U0001F4CB
-  Rich Text Reliability]]"
 - '[[Changes/Runway/2024-12-07-control-handheld-shake-and-speed-in-your-generations-using-the-edit-video-featur|Handheld
   camera shake in Gen-3 Alpha and Gen-3 Alpha Turbo]]'
 - '[[Changes/Dify/2024-12-09-improved-overall-code-quality-and-performance-by-removing-redundant-styles-in-co|Improved
   overall code quality and performance by removing redundant styles…]]'
+- '[[Changes/Descript/2024-12-10-new-desktop-experience|New Desktop experience]]'
 source_release: '[[Releases/Ollama/ollama-2024-12-11-v0-5-2-github-190265280-c1a9b970|ollama-2024-12-11-v0-5-2-github-190265280-c1a9b970]]'
 source_type: github_releases
 theme: reliability-performance
@@ -67,6 +66,8 @@ type: change
 # Improved memory estimation when scheduling models
 
 **Ollama** · 2024-12-11 · [[Themes/reliability-performance|Reliability and Performance]] · [Official source](https://github.com/ollama/ollama/releases/tag/v0.5.2) · from [[Releases/Ollama/ollama-2024-12-11-v0-5-2-github-190265280-c1a9b970|v0.5.2]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -85,14 +86,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Reliability and Performance
 
-- Earlier: 2024-12-09 · Dify · [[Changes/Dify/2024-12-09-improved-overall-code-quality-and-performance-by-removing-redundant-styles-in-co|Improved overall code quality and performance by removing redundant styles…]]
+- Earlier: 2024-12-10 · Descript · [[Changes/Descript/2024-12-10-new-desktop-experience|New Desktop experience]]
 - Later: 2024-12-16 · Dify · [[Changes/Dify/2024-12-16-this-enhancement-by-hjlarry-and-wangiii-found-in-11570-https-github-com-langgeni|This enhancement by @hjlarry and @wangiii, found…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

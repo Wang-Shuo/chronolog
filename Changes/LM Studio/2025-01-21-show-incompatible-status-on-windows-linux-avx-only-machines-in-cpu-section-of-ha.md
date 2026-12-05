@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 633241d0c2f2b1ad2966bbdaf57490238636a79e37ba4cb3f5d3881864f5310a
+machine_hash: 31531f03ac8a0e57af70892ce5fffbe780c283819a6bb51a442b536365b72d21
 product: lm-studio
 product_name: LM Studio
 record:
@@ -59,6 +59,8 @@ type: change
 # Show "Incompatible" status on Windows/Linux AVX-only machines in CPU section…
 
 **LM Studio** · 2025-01-21 · [[Themes/mobile-desktop|Mobile and Desktop]] · [Official source](https://lmstudio.ai/changelog/lmstudio/lmstudio-v0.3.8) · from [[Releases/LM Studio/lm-studio-2025-01-21-0-3-8-cd3735ae|LM Studio 0.3.8]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -84,7 +86,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

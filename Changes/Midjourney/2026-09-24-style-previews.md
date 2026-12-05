@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 80a8718f9dc7ea67b53721e7b5d0038dfcaa4bcee6c818dcf6012c5107c25ab6
+machine_hash: 1864f58170206d03a6f7d88624b401a788ed7d09137f5b3518cd427e7b84d03a
 product: midjourney
 product_name: Midjourney
 record:
@@ -62,8 +62,8 @@ record:
   title: STYLE PREVIEWS
   type: change
 related_changes:
-- '[[Changes/Microsoft 365 Copilot/2026-09-23-see-email-attachments-as-pills-in-copilot-search-results-windows-web-microsoft-3|See
-  email attachments as pills in Copilot search results Windows…]]'
+- '[[Changes/Microsoft 365 Copilot/2026-09-23-sort-by-filter-for-outlook-mail-in-copilot-search-windows-web-microsoft-365-copi|"Sort
+  by" filter for Outlook Mail in Copilot search Windows, Web (Microsoft 365 Copilot)]]'
 - '[[Changes/OpenClaw/2026-09-23-3-search-and-browsing-changes-in-v2026-9-6|3 Search
   and Browsing changes in v2026.9.6]]'
 - '[[Changes/Cline/2026-09-24-on-windows-mention-search-results-now-show-the-right-file-names-nested-files-suc|On
@@ -79,6 +79,8 @@ type: change
 # STYLE PREVIEWS
 
 **Midjourney** · 2026-09-24 · [[Themes/search-browsing|Search and Browsing]] · Launch · [Official source](https://updates.midjourney.com/alpha-changelog-9-23-26/) · from [[Releases/Midjourney/midjourney-2026-09-24-https-updates-midjourney-com-alpha-changelog-9-23-26-13be90be|Alpha Changelog - 9/23/26]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -109,7 +111,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-05-28 · Descript · [[Changes/Descript/2020-05-28-added-ability-to-batch-delete-ignore-search-results|Added ability to batch delete/ignore search results]]
+- Earliest classified record in the tracked set (unreviewed): 2020-05-28 · Descript · [[Changes/Descript/2020-05-28-added-ability-to-batch-delete-ignore-search-results|Added ability to batch delete/ignore search results]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

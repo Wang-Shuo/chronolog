@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: fe4300c8561f828775b0f390f91def31eb15029a8379183d80f69732eecb3756
+machine_hash: b21f32c27ab8103daf0c96fbbd5011c42b7352a9c0716f13df1d0ec125262580
 product: superwhisper
 product_name: Superwhisper
 record:
@@ -41,10 +41,10 @@ record:
   title: S1-mini tone slider updated to match macOS
   type: change
 related_changes:
+- '[[Changes/OpenCode/2026-10-29-10-mobile-and-desktop-changes-in-v2-2-2|10 Mobile
+  and Desktop changes in v2.2.2]]'
 - '[[Changes/OpenCode/2026-10-29-9-mobile-and-desktop-changes-in-v2-2-1|9 Mobile and
   Desktop changes in v2.2.1]]'
-- '[[Changes/OpenCode/2026-10-29-keep-working-toward-a-goal|Keep Working Toward a
-  Goal]]'
 - '[[Changes/OpenCode/2026-10-29-opencode-ai-provider-removals-and-renames|opencode/ai
   provider removals and renames]]'
 source_release: '[[Releases/Superwhisper/superwhisper-2026-10-29-windows-1-6-11-e14d8258|superwhisper-2026-10-29-windows-1-6-11-e14d8258]]'
@@ -58,6 +58,8 @@ type: change
 # S1-mini tone slider updated to match macOS
 
 **Superwhisper** · 2026-10-29 · [[Themes/mobile-desktop|Mobile and Desktop]] · [Official source](https://superwhisper.com/changelog?platform=windows) · from [[Releases/Superwhisper/superwhisper-2026-10-29-windows-1-6-11-e14d8258|Superwhisper Windows 1.6.11]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -84,7 +86,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

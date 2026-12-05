@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 38a7deb4f1c711db9f77168ec534af6e3501f4458bec66737e5a83376550109a
+machine_hash: 1676903a131e8b848d029a59f4725b1a49e07877a0b51af2da366eb8a7ac367b
 product: dify
 product_name: Dify
 record:
@@ -58,6 +58,8 @@ type: change
 # add video to cn readme
 
 **Dify** · 2023-09-19 · [[Themes/multimodal|Multimodal Input]] · [Official source](https://github.com/langgenius/dify/releases/tag/0.3.23) · from [[Releases/Dify/dify-2023-09-19-0-3-23-github-121733755-0e2f942d|Version 0.3.23]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -84,7 +86,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: ae012c938cea85dede638247b8d6b48e75203ab6d72899ced454811b58804a51
+machine_hash: 3cbd0046122bdf3a393a5b216ac52210f918ac244fd80a31776e54fc1fbf3d25
 product: google-antigravity
 product_name: Google Antigravity
 record:
@@ -40,6 +40,12 @@ record:
   source_release: google-antigravity-2026-10-08-rel-hub-2-22-0-880b260a
   source_type: antigravity_changelog
   theme: interface-experience
+  theme_review:
+    rationale: The archived excerpt supports this product/theme scope.
+    reviewed_on: '2026-11-10'
+    reviewer: Codex · archived-evidence semantic review
+    source_sha256: 59cc1f9989a19893309cef43f67c5b019a5b903343c4a0e7141ee87df4b120e2
+    theme: interface-experience
   title: Drag and drop conversations between sections in the sidebar to organize your
     projects
   type: change
@@ -62,6 +68,8 @@ type: change
 # Drag and drop conversations between sections in the sidebar to organize your projects
 
 **Google Antigravity** · 2026-10-08 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://antigravity.google/releases?tab=hub&version=2.22.0) · from [[Releases/Google Antigravity/google-antigravity-2026-10-08-rel-hub-2-22-0-880b260a|HUB v2.22.0 — Sidebar drag-and-drop, UI Extensions, and localized conversation timestamps]]
+
+Theme classification reviewed: 2026-11-10 · Codex · archived-evidence semantic review. This is not a capability launch-date review.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -82,13 +90,13 @@ type: change
 ## Nearby in Interface Experience
 
 - Earlier: 2026-10-08 · GitHub Copilot CLI · [[Changes/GitHub Copilot CLI/2026-10-08-clicking-a-sessions-sidebar-row-now-reliably-switches-sessions-during-split-view|Clicking a Sessions sidebar row now reliably switches sessions during split-view…]]
-- Later: 2026-10-08 · OpenClaw · [[Changes/OpenClaw/2026-10-08-4-interface-experience-changes-in-v2026-9-9|4 Interface Experience changes in v2026.9.9]]
+- Later: 2026-10-08 · Midjourney · [[Changes/Midjourney/2026-10-08-polish-bugs|POLISH & BUGS]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

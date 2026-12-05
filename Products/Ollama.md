@@ -12,8 +12,8 @@ coverage:
   url: https://api.github.com/repos/ollama/ollama/releases
 created: '2023-07-08'
 date: '2026-11-03'
-description: 'Ollama: 266 archived releases and 698 tracked changes.'
-machine_hash: f8f225507de617cbab1215f9577148558479d503e08130cb045816b6061cae42
+description: 'Ollama: 266 archived releases and 685 tracked changes.'
+machine_hash: ebf72dcd38ba4f1271d1bdefbf062a8489cb5b034cae86b30c27327a40c2585e
 modified: '2026-11-03'
 product: ollama
 product_name: Ollama
@@ -33,16 +33,16 @@ top_themes:
 - search-browsing
 - interface-experience
 - safety-privacy
-- file-data
 - account-access
 - editor-experience
 - image-generation
+- file-data
 - voice
 - collaboration
 - pricing-model
 - automation-scheduling
 - projects-workspaces
-verbosity_baseline: 2.96
+verbosity_baseline: 2.9
 ---
 
 <!-- chronolog:begin region="header" -->
@@ -82,15 +82,15 @@ No reviewed eras assigned yet. The release archive below is chronological.
 
 ## Themes
 <!-- chronolog:begin region="themes" -->
-- [[Themes/model-support|Model Support]] · 168 cards · ████████████
-- [[Themes/reliability-performance|Reliability and Performance]] · 105 cards · ████████
+- [[Themes/model-support|Model Support]] · 170 cards · ████████████
+- [[Themes/reliability-performance|Reliability and Performance]] · 106 cards · ███████
 - [[Themes/mobile-desktop|Mobile and Desktop]] · 41 cards · ███
-- [[Themes/context-window|Context Window]] · 40 cards · ███
+- [[Themes/context-window|Context Window]] · 39 cards · ███
 - [[Themes/apps-integrations|Apps and Integrations]] · 22 cards · ██
 - [[Themes/developer-workflow|Developer Workflow]] · 20 cards · █
-- [[Themes/agent-mode|Agent Mode]] · 16 cards · █
-- [[Themes/multimodal|Multimodal Input]] · 16 cards · █
-- Other changes · 206 cards
+- [[Themes/agent-mode|Agent Mode]] · 15 cards · █
+- [[Themes/multimodal|Multimodal Input]] · 15 cards · █
+- Other changes · 196 cards
 <!-- chronolog:end -->
 
 ## Recent releases
@@ -102,7 +102,7 @@ No reviewed eras assigned yet. The release archive below is chronological.
 - 2026-10-24 · [[Releases/Ollama/ollama-2026-10-24-v0-40-11-github-422414238-db17e15f|v0.40.11]] · 2 cards
 - 2026-10-23 · [[Releases/Ollama/ollama-2026-10-23-v0-40-10-github-421968618-3a4b8b84|v0.40.10]] · 3 cards
 - 2026-10-22 · [[Releases/Ollama/ollama-2026-10-22-v0-40-9-github-420047436-29cb7fef|v0.40.9]] · 4 cards
-- 2026-10-21 · [[Releases/Ollama/ollama-2026-10-21-v0-40-8-github-419777982-6a81f0ff|v0.40.8]] · 4 cards
+- 2026-10-21 · [[Releases/Ollama/ollama-2026-10-21-v0-40-8-github-419777982-6a81f0ff|v0.40.8]] · 3 cards
 - 2026-10-18 · [[Releases/Ollama/ollama-2026-10-18-v0-40-7-github-416126438-e146c3e4|v0.40.7]] · 3 cards
 - 2026-10-16 · [[Releases/Ollama/ollama-2026-10-16-v0-40-6-github-415399896-47a1fc97|v0.40.6]] · 1 card
 <!-- chronolog:end -->
@@ -390,9 +390,9 @@ Acquisition details, how cards are made and known gaps: [[About]].
 
 <!-- chronolog:begin region="changes" -->
 <details class="disclosure">
-<summary>All tracked changes (698 cards)</summary>
+<summary>All tracked changes (685 cards)</summary>
 
-**2026** · 303 cards
+**2026** · 296 cards
 
 - 2026-11-03 · Model Support: [[Changes/Ollama/2026-11-03-2-model-support-changes-in-v0-40-14|2 Model Support changes in v0.40.14]]
 - 2026-11-03 · Agent Mode: [[Changes/Ollama/2026-11-03-xiaomi-mimo-s-mimo-v2-6-https-ollama-com-library-mimo-v2-6-a-9b-model-built-for|Xiaomi MiMo's mimo-v2.6((source link) a 9B model built…]]
@@ -420,7 +420,6 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2026-10-22 · Context Window: [[Changes/Ollama/2026-10-22-ollama-launch-now-passes-cloud-models-context-lengths-and-capabilities-to-coding|ollama launch now passes cloud models' context lengths and capabilities to coding…]]
 - 2026-10-21 · Context Window: [[Changes/Ollama/2026-10-21-flint-https-ollama-com-library-flint-brings-recursive-s-coding-model-to-ollama-i|Flint((source link) brings Recursive's coding model to Ollama]]
 - 2026-10-21 · Mobile and Desktop: [[Changes/Ollama/2026-10-21-note-flint-is-supported-on-macos-other-gpu-support-will-be-enabled-in-a-subseque|Note: Flint is supported on MacOS]]
-- 2026-10-21 · Other changes: [[Changes/Ollama/2026-10-21-p-align-center-img-width-160-alt-flint-logo-src-https-github-com-user-attachment|p align="center"img…]]
 - 2026-10-21 · Developer Workflow: [[Changes/Ollama/2026-10-21-flint-is-an-apache-2-0-licensed-40b-parameter-mixture-of-experts-model-with-appr|Flint is an Apache 2.0-licensed, 40B-parameter mixture-of-experts model…]]
 - 2026-10-18 · Model Support: [[Changes/Ollama/2026-10-18-6-model-support-changes-in-v0-40-7|6 Model Support changes in v0.40.7]]
 - 2026-10-18 · Context Window: [[Changes/Ollama/2026-10-18-2-context-window-changes-in-v0-40-7|2 Context Window changes in v0.40.7]]
@@ -472,7 +471,6 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2026-09-14 · Model Support: [[Changes/Ollama/2026-09-14-2-model-support-changes-in-v0-34-1|2 Model Support changes in v0.34.1]]
 - 2026-09-05 · Reliability and Performance: [[Changes/Ollama/2026-09-05-this-release-also-improves-structured-output-performance-on-apple-silicon-adds-s|This release also improves structured output performance on Apple Silicon, adds…]]
 - 2026-09-05 · Model Support: [[Changes/Ollama/2026-09-05-ollama-models-can-now-be-used-directly-in-chatgpt-desktop-so-you-can-keep-your-e|Ollama models can now be used directly in ChatGPT Desktop, so you can keep…]]
-- 2026-09-05 · Other changes: [[Changes/Ollama/2026-09-05-img-width-1374-height-1300-alt-cleanshot-2026-09-08-at-11-04-07-am-2x-src-https|img…]]
 - 2026-09-02 · Model Support: [[Changes/Ollama/2026-09-02-honor-gguf-model-defined-default-parameters|Honor GGUF model defined default parameters]]
 - 2026-09-02 · Voice and Audio: [[Changes/Ollama/2026-09-02-gemma4-now-supports-images-and-audio-on-mlx-engine|gemma4 now supports images and audio on MLX engine]]
 - 2026-09-02 · Context Window: [[Changes/Ollama/2026-09-02-report-cached-prompt-tokens|Report cached prompt tokens]]
@@ -492,9 +490,8 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2026-08-15 · Other changes: [[Changes/Ollama/2026-08-15-renderers-qwen-tolerate-non-leading-system-messages|renderers/qwen: tolerate non-leading system messages]]
 - 2026-08-14 · Other changes: [[Changes/Ollama/2026-08-14-muse-glimmer-template-updates|Muse Glimmer template updates]]
 - 2026-08-14 · Reliability and Performance: [[Changes/Ollama/2026-08-14-for-apple-silicon-devices-ollama-has-in-particular-optimized-for-maximum-perform|For Apple Silicon devices, Ollama has in particular optimized for maximum…]]
-- 2026-08-14 · Agent Mode: [[Changes/Ollama/2026-08-14-this-release-adds-the-support-of-qwen-3-8-27b-https-ollama-com-library-qwen3-8-q|Ollama adds the support of Qwen 3.8 27B((source link)]]
+- 2026-08-14 · Model Support: [[Changes/Ollama/2026-08-14-this-release-adds-the-support-of-qwen-3-8-27b-https-ollama-com-library-qwen3-8-q|Ollama adds the support of Qwen 3.8 27B((source link)]]
 - 2026-08-14 · Search and Browsing: [[Changes/Ollama/2026-08-14-the-openai-compatible-responses-api-now-supports-web-search|The OpenAI-compatible Responses API now supports web search]]
-- 2026-08-14 · Other changes: [[Changes/Ollama/2026-08-14-img-width-600-alt-ollama-and-qwen-capybara-src-https-github-com-user-attachments|img…]]
 - 2026-08-14 · Other changes: [[Changes/Ollama/2026-08-14-qwen3-8-support-developer-instructions|qwen3.8: support developer instructions]]
 - 2026-08-14 · Agent Mode: [[Changes/Ollama/2026-08-14-2-agent-mode-changes-in-v0-32-11|2 Agent Mode changes in v0.32.11]]
 - 2026-08-11 · Other changes: [[Changes/Ollama/2026-08-11-2-other-changes-in-v0-32-9|2 other changes in v0.32.9]]
@@ -533,7 +530,6 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2026-06-25 · Other changes: [[Changes/Ollama/2026-06-25-10-other-changes-in-v0-30-11|10 other changes in v0.30.11]]
 - 2026-06-25 · Apps and Integrations: [[Changes/Ollama/2026-06-25-docs-redesign-docs-landing-and-integrations-overview-by-hoyyeva-in-https-github|docs: redesign docs landing and integrations overview]]
 - 2026-06-25 · Model Support: [[Changes/Ollama/2026-06-25-3-model-support-changes-in-v0-30-11|3 Model Support changes in v0.30.11]]
-- 2026-06-25 · Files and Data: [[Changes/Ollama/2026-06-25-docs-document-max-think-level-by-parthsareen-in-https-github-com-ollama-ollama-p|docs: document max think level]]
 - 2026-06-17 · Other changes: [[Changes/Ollama/2026-06-17-updated-the-underlying-llama-cpp-engine-to-build-9672|Updated the underlying llama.cpp engine to build 9672]]
 - 2026-06-17 · Model Support: [[Changes/Ollama/2026-06-17-command-a-and-north-family-models-now-run-on-apple-silicon-with-the-mlx-engine|Command A and North family models now run on Apple Silicon with the MLX engine]]
 - 2026-06-15 · Context Window: [[Changes/Ollama/2026-06-15-ollama-will-now-return-an-error-if-a-single-message-is-larger-than-the-current-c|Ollama will now return an error if a single message is larger than the current…]]
@@ -590,7 +586,7 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2026-04-28 · Model Support: [[Changes/Ollama/2026-04-28-poolside-s-first-open-weight-coding-model-laguna-xs-2-https-ollama-com-library-l|Poolside's first open-weight coding model - Laguna…]]
 - 2026-04-28 · Apps and Integrations: [[Changes/Ollama/2026-04-28-aligned-the-desktop-app-s-launch-page-with-ollama-launch-integrations|Aligned the desktop app's launch page with ollama launch integrations]]
 - 2026-04-28 · Model Support: [[Changes/Ollama/2026-04-28-model-recommendations-are-now-updated-without-updating-ollama|Model recommendations are now updated without updating Ollama]]
-- 2026-04-23 · Interface Experience: [[Changes/Ollama/2026-04-23-improved-reliability-of-the-openclaw-onboarding-flow-in-ollama-launch|Improved reliability of the OpenClaw onboarding flow in ollama launch]]
+- 2026-04-23 · Reliability and Performance: [[Changes/Ollama/2026-04-23-improved-reliability-of-the-openclaw-onboarding-flow-in-ollama-launch|Improved reliability of the OpenClaw onboarding flow in ollama launch]]
 - 2026-04-23 · Apps and Integrations: [[Changes/Ollama/2026-04-23-openclaw-integration-now-bundles-ollama-s-web-search-plugin-in-openclaw|OpenClaw integration now bundles Ollama's web search plugin in OpenClaw]]
 - 2026-04-23 · Model Support: [[Changes/Ollama/2026-04-23-recommended-models-in-ollama-launch-now-appear-in-a-fixed-canonical-order|Recommended models in ollama launch now appear in a fixed, canonical order]]
 - 2026-04-22 · Other changes: [[Changes/Ollama/2026-04-22-2-other-changes-in-v0-21-1|2 other changes in v0.21.1]]
@@ -636,7 +632,6 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2026-03-17 · Other changes: [[Changes/Ollama/2026-03-17-4-other-changes-in-v0-18-1|4 other changes in v0.18.1]]
 - 2026-03-17 · Apps and Integrations: [[Changes/Ollama/2026-03-17-docker-containers-spin-up-an-integration-as-a-pipeline-step-to-run-evals-test-pr|Docker/containers: spin up an integration as a pipeline step to run evals, test…]]
 - 2026-03-14 · Reliability and Performance: [[Changes/Ollama/2026-03-14-4-reliability-and-performance-changes-in-v0-18-0|4 Reliability and Performance changes in v0.18.0]]
-- 2026-03-14 · Interface Experience: [[Changes/Ollama/2026-03-14-or-using-openclaw-s-onboarding|Or using OpenClaw’s onboarding]]
 - 2026-03-14 · Account and Access: [[Changes/Ollama/2026-03-14-ollama-can-now-be-selected-as-an-authentication-and-model-provider-during-opencl|Ollama can now be selected as an authentication and model provider during OpenClaw…]]
 - 2026-03-14 · Context Window: [[Changes/Ollama/2026-03-14-ollama-will-now-ensure-context-compaction-occurs-at-the-correct-context-length-f|Ollama will now ensure context compaction occurs at the correct context length…]]
 - 2026-03-14 · Other changes: [[Changes/Ollama/2026-03-14-7-other-changes-in-v0-18-0|7 other changes in v0.18.0]]
@@ -646,7 +641,7 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2026-03-02 · Model Support: [[Changes/Ollama/2026-03-02-qwen3-5-https-ollama-com-library-qwen3-5-the-small-qwen-3-5-model-series-is-now|Qwen3.5((source link) the small Qwen 3.5 model series…]]
 - 2026-03-02 · Reliability and Performance: [[Changes/Ollama/2026-03-02-ollama-run-verbose-will-now-show-peak-memory-usage-when-using-ollama-s-mlx-engin|ollama run --verbose will now show peak memory usage when using Ollama's MLX engine]]
 - 2026-02-27 · Model Support: [[Changes/Ollama/2026-02-27-lfm-2-https-ollama-com-library-lfm2-lfm2-is-a-family-of-hybrid-models-designed-f|LFM 2((source link) LFM2 is a family of hybrid models designed…]]
-- 2026-02-27 · Multimodal Input: [[Changes/Ollama/2026-02-27-qwen-3-5-https-ollama-com-library-qwen3-5-a-family-of-open-source-multimodal-mod|Qwen 3.5((source link) a family of open-source multimodal…]]
+- 2026-02-27 · Model Support: [[Changes/Ollama/2026-02-27-qwen-3-5-https-ollama-com-library-qwen3-5-a-family-of-open-source-multimodal-mod|Qwen 3.5((source link) a family of open-source multimodal…]]
 - 2026-02-27 · Other changes: [[Changes/Ollama/2026-02-27-2-other-changes-in-v0-17-4|2 other changes in v0.17.4]]
 - 2026-02-24 · Model Support: [[Changes/Ollama/2026-02-24-2-model-support-changes-in-v0-17-1|2 Model Support changes in v0.17.1]]
 - 2026-02-24 · Search and Browsing: [[Changes/Ollama/2026-02-24-ollama-s-app-will-now-allow-models-that-support-tools-to-use-web-search-capabili|Ollama's app will now allow models that support tools to use web search capabilities]]
@@ -676,7 +671,6 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2026-02-01 · Model Support: [[Changes/Ollama/2026-02-01-improved-tool-calling-for-ministral-models|Improved tool calling for Ministral models]]
 - 2026-02-01 · Interface Experience: [[Changes/Ollama/2026-02-01-ollama-launch-openclaw-will-now-enter-the-standard-openclaw-onboarding-flow-if-t|ollama launch openclaw will now enter the standard OpenClaw onboarding flow if…]]
 - 2026-01-27 · Model Support: [[Changes/Ollama/2026-01-27-new-ollama-launch-clawdbot-command-for-launching-clawdbot-using-ollama-models|New ollama launch clawdbot command for launching Clawdbot using Ollama models]]
-- 2026-01-27 · Other changes: [[Changes/Ollama/2026-01-27-img-width-1916-height-976-alt-ollama-screenshot-2026-01-26-at-17-53-40-2x-1-src|img…]]
 - 2026-01-24 · Reliability and Performance: [[Changes/Ollama/2026-01-24-glm-4-7-flash-performance-and-correctness-improvements-fixing-repetitive-answers|GLM-4.7-Flash performance and correctness improvements, fixing repetitive answers…]]
 - 2026-01-21 · Reliability and Performance: [[Changes/Ollama/2026-01-21-reduced-memory-usage-for-glm-4-7-flash-models|Reduced memory usage for GLM-4.7-Flash models]]
 - 2026-01-21 · Model Support: [[Changes/Ollama/2026-01-21-a-new-ollama-launch-command-to-use-ollama-s-models-with-claude-code-codex-openco|A new ollama launch command to use Ollama's models with Claude Code, Codex…]]
@@ -685,7 +679,6 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2026-01-16 · Other changes: [[Changes/Ollama/2026-01-16-2-other-changes-in-v0-14-2|2 other changes in v0.14.2]]
 - 2026-01-16 · Model Support: [[Changes/Ollama/2026-01-16-translategemma-https-ollama-com-library-translategemma-a-new-collection-of-open|TranslateGemma((source link) A new collection…]]
 - 2026-01-16 · Reliability and Performance: [[Changes/Ollama/2026-01-16-glm-4-7-flash-https-ollama-com-library-glm-4-7-flash-as-the-strongest-model-in-t|GLM-4.7-Flash((source link) As the strongest model…]]
-- 2026-01-16 · Other changes: [[Changes/Ollama/2026-01-16-img-width-2904-height-1420-alt-ollama-screenshot-2026-01-20-at-23-41-54-2x-src-h|img…]]
 - 2026-01-16 · Image Generation: [[Changes/Ollama/2026-01-16-2-image-generation-changes-in-v0-14-3|2 Image Generation changes in v0.14.3]]
 - 2026-01-16 · Model Support: [[Changes/Ollama/2026-01-16-2-model-support-changes-in-v0-14-3|2 Model Support changes in v0.14.3]]
 - 2026-01-14 · Image Generation: [[Changes/Ollama/2026-01-14-experimental-image-generation-models-are-available-for-macos-and-linux-cuda-in-o|Experimental image generation models are available for macOS and Linux…]]
@@ -698,7 +691,7 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2026-01-10 · Model Support: [[Changes/Ollama/2026-01-10-a-new-requires-command-for-the-modelfile-allows-declaring-which-version-of-ollam|A new REQUIRES command for the Modelfile allows declaring which version…]]
 - 2026-01-10 · Reliability and Performance: [[Changes/Ollama/2026-01-10-for-older-models-ollama-will-avoid-an-integer-underflow-on-low-vram-systems-duri|For older models, Ollama will avoid an integer underflow on low VRAM systems during…]]
 
-**2025** · 149 cards
+**2025** · 148 cards
 
 - 2025-12-18 · Other changes: [[Changes/Ollama/2025-12-18-added-built-in-renderer-tool-parsing-capabilities-for-deepseek-v3-1|Added built-in renderer & tool parsing capabilities for DeepSeek-V3.1]]
 - 2025-12-18 · Model Support: [[Changes/Ollama/2025-12-18-2-model-support-changes-in-v0-13-5|2 Model Support changes in v0.13.5]]
@@ -829,7 +822,6 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2025-03-18 · Other changes: [[Changes/Ollama/2025-03-18-3-other-changes-in-v0-6-2|3 other changes in v0.6.2]]
 - 2025-03-14 · Other changes: [[Changes/Ollama/2025-03-14-2-other-changes-in-v0-6-1|2 other changes in v0.6.1]]
 - 2025-03-14 · Model Support: [[Changes/Ollama/2025-03-14-3-model-support-changes-in-v0-6-1|3 Model Support changes in v0.6.1]]
-- 2025-03-11 · Other changes: [[Changes/Ollama/2025-03-11-gemma-3-with-ollama-https-github-com-user-attachments-assets-3b0f6a6e-86b7-4bf9|!Gemma 3…]]
 - 2025-03-11 · Model Support: [[Changes/Ollama/2025-03-11-gemma-3-https-ollama-com-library-gemma3-google-gemma-3-model-is-now-available-in|Gemma 3((source link) Google Gemma 3 model is now available…]]
 - 2025-02-27 · Model Support: [[Changes/Ollama/2025-02-27-2-model-support-changes-in-v0-5-13|2 Model Support changes in v0.5.13]]
 - 2025-02-27 · Safety and Privacy: [[Changes/Ollama/2025-02-27-fixed-a-series-of-permission-denied-issues-when-installing-ollama-on-linux|Fixed a series of permission denied issues when installing Ollama on Linux]]
@@ -850,7 +842,7 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2025-01-08 · Other changes: [[Changes/Ollama/2025-01-08-2-other-changes-in-v0-5-5|2 other changes in v0.5.5]]
 - 2025-01-08 · Reliability and Performance: [[Changes/Ollama/2025-01-08-granite-3-1-dense-https-ollama-com-library-granite3-1-dense-2b-and-8b-text-only|Granite 3.1 Dense((source link)]]
 
-**2024** · 159 cards
+**2024** · 155 cards
 
 - 2024-12-17 · Model Support: [[Changes/Ollama/2024-12-17-falcon3-https-ollama-com-library-falcon3-a-family-of-efficient-ai-models-under-1|Falcon3((source link) A family of efficient AI models under…]]
 - 2024-12-11 · Other changes: [[Changes/Ollama/2024-12-11-2-other-changes-in-v0-5-2|2 other changes in v0.5.2]]
@@ -925,12 +917,9 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2024-07-02 · Model Support: [[Changes/Ollama/2024-07-02-6-model-support-changes-in-v0-2-0|6 Model Support changes in v0.2.0]]
 - 2024-07-02 · Other changes: [[Changes/Ollama/2024-07-02-7-other-changes-in-v0-2-0|7 other changes in v0.2.0]]
 - 2024-07-02 · Reliability and Performance: [[Changes/Ollama/2024-07-02-5-reliability-and-performance-changes-in-v0-2-0|5 Reliability and Performance changes in v0.2.0]]
-- 2024-06-29 · Other changes: [[Changes/Ollama/2024-06-29-gemma-2-https-github-com-ollama-ollama-assets-3325447-7fd14968-be5a-4b5b-9daa-5d|!gemma…]]
 - 2024-06-29 · Model Support: [[Changes/Ollama/2024-06-29-show-info-will-now-show-additional-model-information-in-ollama-run|/show info will now show additional model information in ollama run]]
 - 2024-06-27 · Model Support: [[Changes/Ollama/2024-06-27-added-support-for-google-gemma-2-models-9b-and-27b|Added support for Google Gemma 2 models (9B and 27B)]]
 - 2024-06-27 · Collaboration: [[Changes/Ollama/2024-06-27-a-special-thank-you-to-the-google-cloud-and-deepmind-team-members-for-gemma-2-su|A special thank you to the Google Cloud and DeepMind team members for Gemma 2 support]]
-- 2024-06-27 · Other changes: [[Changes/Ollama/2024-06-27-ollama-gemma-2-illustration-https-github-com-ollama-ollama-assets-3325447-3dc55e|!Ollama Gemma 2…]]
-- 2024-06-22 · Other changes: [[Changes/Ollama/2024-06-22-ollama-run-https-github-com-ollama-ollama-assets-3325447-29eb08bb-1494-46c0-baa9|!ollama…]]
 - 2024-06-22 · Reliability and Performance: [[Changes/Ollama/2024-06-22-3-reliability-and-performance-changes-in-v0-1-46|3 Reliability and Performance changes in v0.1.46]]
 - 2024-06-15 · Mobile and Desktop: [[Changes/Ollama/2024-06-15-model-loading-on-windows-with-cuda-gpus-is-now-faster|Model loading on Windows with CUDA GPUs is now faster]]
 - 2024-06-15 · Context Window: [[Changes/Ollama/2024-06-15-2-context-window-changes-in-v0-1-45|2 Context Window changes in v0.1.45]]
@@ -963,7 +952,6 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2024-04-28 · Other changes: [[Changes/Ollama/2024-04-28-2-other-changes-in-v0-1-33|2 other changes in v0.1.33]]
 - 2024-04-28 · Model Support: [[Changes/Ollama/2024-04-28-6-model-support-changes-in-v0-1-33|6 Model Support changes in v0.1.33]]
 - 2024-04-28 · Context Window: [[Changes/Ollama/2024-04-28-llama-3-gradient-1048k-https-ollama-com-library-llama3-gradient-a-llama-3-fine-t|Llama 3 Gradient 1048K((source link)]]
-- 2024-04-10 · Other changes: [[Changes/Ollama/2024-04-10-picture-of-ollama-levelling-up-https-github-com-ollama-ollama-assets-3325447-051|!picture of ollama levelling…]]
 - 2024-04-10 · Reliability and Performance: [[Changes/Ollama/2024-04-10-3-reliability-and-performance-changes-in-v0-1-32|3 Reliability and Performance changes in v0.1.32]]
 - 2024-04-10 · Model Support: [[Changes/Ollama/2024-04-10-6-model-support-changes-in-v0-1-32|6 Model Support changes in v0.1.32]]
 - 2024-04-05 · Other changes: [[Changes/Ollama/2024-04-05-2-other-changes-in-v0-1-31|2 other changes in v0.1.31]]
@@ -1012,7 +1000,7 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2024-01-03 · Developer Workflow: [[Changes/Ollama/2024-01-03-added-shortcuts-help-command-to-ollama-run-to-list-keyboard-shortcuts|Added /? shortcuts help command to ollama run to list keyboard shortcuts]]
 - 2024-01-03 · Reliability and Performance: [[Changes/Ollama/2024-01-03-improved-performance-when-sending-follow-up-messages-in-ollama-run-or-via-the-ap|Improved performance when sending follow up messages in ollama run or via the API]]
 
-**2023** · 87 cards
+**2023** · 86 cards
 
 - 2023-12-19 · Model Support: [[Changes/Ollama/2023-12-19-6-model-support-changes-in-v0-1-17|6 Model Support changes in v0.1.17]]
 - 2023-12-19 · Other changes: [[Changes/Ollama/2023-12-19-4-other-changes-in-v0-1-17|4 other changes in v0.1.17]]
@@ -1026,7 +1014,6 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2023-12-08 · Other changes: [[Changes/Ollama/2023-12-08-3-other-changes-in-v0-1-14|3 other changes in v0.1.14]]
 - 2023-11-30 · Model Support: [[Changes/Ollama/2023-11-30-3-model-support-changes-in-v0-1-13|3 Model Support changes in v0.1.13]]
 - 2023-11-30 · Reliability and Performance: [[Changes/Ollama/2023-11-30-improved-progress-bar-when-running-ollama-pull-with-a-simpler-design-that-displa|Improved progress bar when running ollama pull with a simpler design that displays…]]
-- 2023-11-30 · Context Window: [[Changes/Ollama/2023-11-30-set-the-context-size-to-16k-set-parameter-num-ctx-16384|Set the context size to 16K: /set parameter num_ctx 16384]]
 - 2023-11-30 · Other changes: [[Changes/Ollama/2023-11-30-4-other-changes-in-v0-1-13|4 other changes in v0.1.13]]
 - 2023-11-26 · Other changes: [[Changes/Ollama/2023-11-26-2-other-changes-in-v0-1-12|2 other changes in v0.1.12]]
 - 2023-11-26 · Model Support: [[Changes/Ollama/2023-11-26-yi-chat-https-ollama-ai-library-yi-the-chat-variant-of-the-popular-yi-34b-model|Yi Chat((source link) the chat variant of the popular Yi 34b…]]

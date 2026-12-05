@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 84fceb02bef4e11e90fb8aea3b16ff7bf097623c218907cc75b1c1bf62a961df
+machine_hash: 6be68d71c8bd612ddd4caac79ccb8bfb158ed561191b49b90b6a3e33dfd13797
 product: v0
 product_name: v0
 record:
@@ -57,6 +57,8 @@ type: change
 # Snowflake Integration
 
 **v0** · 2025-11-25 · [[Themes/apps-integrations|Apps and Integrations]] · [Official source](https://v0.app/changelog#2025-11-25-snowflake) · from [[Releases/v0/v0-2025-11-25-2025-11-25-snowflake-0eca52fd|Snowflake Integration]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -79,7 +81,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
+- Earliest classified record in the tracked set (unreviewed): 2018-12-14 · Descript · [[Changes/Descript/2018-12-14-if-you-have-a-recording-with-each-speaker-with-a-different-microphone-or-saved-a|If you have a recording with each speaker with a different microphone, or saved…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 7d3fa1b8a67943aab257d06c8156515b564fa45a711cf644afaf7792bc89d16d
+machine_hash: 6071810a2f606c332fdd4acef6bfe70877bc085643336fa6602f2cf211f0b6ee
 product: midjourney
 product_name: Midjourney
 record:
@@ -60,6 +60,8 @@ type: change
 # Heya everyone!
 
 **Midjourney** · 2025-06-19 · [[Themes/model-support|Model Support]] · [Official source](https://updates.midjourney.com/best-ways-to-create-more-videos/) · from [[Releases/Midjourney/midjourney-2025-06-19-https-updates-midjourney-com-best-ways-to-create-more-videos-c3811d2a|Best ways to create more videos]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -85,7 +87,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -16,7 +16,7 @@ created: '2024-06-04'
 date: '2026-11-05'
 description: Software development agent platform, tracked through stable application
   releases in the official OpenHands/OpenHands repository.
-machine_hash: c696d5d4a06f2392e920915e8e6ae4e5dd22c626640046d63c697caaf4f08b6a
+machine_hash: 5fc6ca1d880b9c3e4d16022d78caa6b1c1caecfc68bec3f776601c72a30f19cd
 modified: '2026-11-05'
 product: openhands
 product_name: OpenHands
@@ -85,13 +85,13 @@ No reviewed eras assigned yet. The release archive below is chronological.
 
 ## Themes
 <!-- chronolog:begin region="themes" -->
-- [[Themes/agent-mode|Agent Mode]] · 56 cards · ████████████
-- [[Themes/apps-integrations|Apps and Integrations]] · 49 cards · ███████████
-- [[Themes/model-support|Model Support]] · 49 cards · ███████████
-- [[Themes/developer-workflow|Developer Workflow]] · 35 cards · ████████
+- [[Themes/agent-mode|Agent Mode]] · 57 cards · ████████████
+- [[Themes/apps-integrations|Apps and Integrations]] · 49 cards · ██████████
+- [[Themes/model-support|Model Support]] · 48 cards · ██████████
+- [[Themes/developer-workflow|Developer Workflow]] · 36 cards · ████████
 - [[Themes/automation-scheduling|Automation and Scheduling]] · 33 cards · ███████
 - [[Themes/safety-privacy|Safety and Privacy]] · 30 cards · ██████
-- [[Themes/editor-experience|Editor Experience]] · 23 cards · █████
+- [[Themes/editor-experience|Editor Experience]] · 22 cards · █████
 - [[Themes/interface-experience|Interface Experience]] · 22 cards · █████
 - Other changes · 125 cards
 <!-- chronolog:end -->
@@ -287,7 +287,7 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2026-10-27 · Safety and Privacy: [[Changes/OpenHands/2026-10-27-feat-sidebar-start-a-new-conversation-in-the-row-s-sandbox-ohe-3689-by-hieptl-in|feat(sidebar): start a new conversation in the row's sandbox (OHE-3689)]]
 - 2026-10-27 · Automation and Scheduling: [[Changes/OpenHands/2026-10-27-6-automation-and-scheduling-changes-in-v1-34-0|6 Automation and Scheduling changes in v1.34.0]]
 - 2026-10-27 · Files and Data: [[Changes/OpenHands/2026-10-27-feat-canvas-per-conversation-docker-runtime-and-settings-runtime-page-by-vascosc|feat(canvas): per-conversation Docker runtime and Settings → Runtime page]]
-- 2026-10-27 · Model Support: [[Changes/OpenHands/2026-10-27-refactor-settings-use-existing-model-profile-theme-aliases-by-enyst-in-https-git|refactor(settings): use existing model-profile theme aliases]]
+- 2026-10-27 · Other changes: [[Changes/OpenHands/2026-10-27-refactor-settings-use-existing-model-profile-theme-aliases-by-enyst-in-https-git|refactor(settings): use existing model-profile theme aliases]]
 - 2026-10-27 · Other changes: [[Changes/OpenHands/2026-10-27-18-other-changes-in-v1-34-0|18 other changes in v1.34.0]]
 - 2026-10-27 · Agent Mode: [[Changes/OpenHands/2026-10-27-feat-verify-stand-in-for-digitalocean-so-managed-agents-can-be-verified-by-enyst|feat(verify): stand in for DigitalOcean so Managed Agents can be verified]]
 - 2026-10-27 · Mobile and Desktop: [[Changes/OpenHands/2026-10-27-the-app-isn-t-signed-with-an-apple-developer-id-yet-so-macos-may-call-a|The app isn't signed with an Apple Developer ID yet, so macOS may call a]]
@@ -440,7 +440,7 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2026-08-07 · Files and Data: [[Changes/OpenHands/2026-08-07-feat-settings-polish-agent-canvas-version-update-ui-by-fraterccclxiii-in-https-g|feat(settings): polish Agent Canvas version update UI]]
 - 2026-08-07 · Other changes: [[Changes/OpenHands/2026-08-07-this-pr-was-generated-with-release-please-https-github-com-googleapis-release-pl|This PR was generated with Release Please((source link)]]
 - 2026-08-05 · Other changes: [[Changes/OpenHands/2026-08-05-11-other-changes-in-v1-10-0|11 other changes in v1.10.0]]
-- 2026-08-05 · Editor Experience: [[Changes/OpenHands/2026-08-05-chore-deps-bump-monaco-editor-from-0-55-1-to-0-56-0-in-the-monaco-group-across-1|chore(deps): bump monaco-editor from 0.55.1 to 0.56.0 in the monaco group across 1…]]
+- 2026-08-05 · Developer Workflow: [[Changes/OpenHands/2026-08-05-chore-deps-bump-monaco-editor-from-0-55-1-to-0-56-0-in-the-monaco-group-across-1|chore(deps): bump monaco-editor from 0.55.1 to 0.56.0 in the monaco group across 1…]]
 - 2026-08-05 · Files and Data: [[Changes/OpenHands/2026-08-05-feat-set-canvas-default-model-to-glm-5-2-by-juanmichelini-in-https-github-com-op|feat: set Canvas default model to GLM 5.2]]
 - 2026-08-05 · Apps and Integrations: [[Changes/OpenHands/2026-08-05-chore-bump-openhands-extensions-to-0-16-0-by-hieptl-in-https-github-com-openhand|chore: bump @openhands/extensions to 0.16.0]]
 - 2026-08-05 · Multimodal Input: [[Changes/OpenHands/2026-08-05-ci-require-frontend-screenshot-video-and-checked-human-tested-box-by-all-hands-b|ci: require frontend screenshot/video and checked human-tested box]]
@@ -534,7 +534,7 @@ Acquisition details, how cards are made and known gaps: [[About]].
 - 2025-09-25 · Model Support: [[Changes/OpenHands/2025-09-25-set-claude-sonnet-output-token-limit|Set Claude Sonnet output token limit]]
 - 2025-09-19 · Other changes: [[Changes/OpenHands/2025-09-19-2-other-changes-in-0-57-0|2 other changes in 0.57.0]]
 - 2025-09-09 · Agent Mode: [[Changes/OpenHands/2025-09-09-2-agent-mode-changes-in-0-56-0|2 Agent Mode changes in 0.56.0]]
-- 2025-09-09 · Other changes: [[Changes/OpenHands/2025-09-09-added-new-microagent-management-feature-by-hieptl-in-https-github-com-all-hands|Added new microagent management feature]]
+- 2025-09-09 · Agent Mode: [[Changes/OpenHands/2025-09-09-added-new-microagent-management-feature-by-hieptl-in-https-github-com-all-hands|Added new microagent management feature]]
 - 2025-09-02 · Reliability and Performance: [[Changes/OpenHands/2025-09-02-improved-performance-and-user-experience-when-working-with-repositories-that-hav|Improved performance and user experience when working with repositories that have…]]
 - 2025-09-02 · Model Support: [[Changes/OpenHands/2025-09-02-added-llm-risk-analyzer-by-xingyaoww-in-https-github-com-all-hands-ai-openhands|Added LLM risk analyzer]]
 - 2025-09-02 · Other changes: [[Changes/OpenHands/2025-09-02-added-setting-for-condenser-max-history-size-by-enyst-in-https-github-com-all-ha|Added setting for condenser max history size]]

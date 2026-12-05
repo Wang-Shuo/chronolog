@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: f5993eb0e75f6af6efe6358d5cce994a89d8794c6b177036390e77721bd2cb60
+machine_hash: 669eb9d5b4f9a8b1a36958693cbe2e0ed8b296fe4bb7d77e0f5ddadb8ac673d5
 product: descript
 product_name: Descript
 record:
@@ -65,6 +65,8 @@ type: change
 # 2 Interface Experience changes in Version 17 Release
 
 **Descript** · 2021-06-30 · [[Themes/interface-experience|Interface Experience]] · Digest · [Official source](https://feedback.descript.com/changelog/version-17-release) · from [[Releases/Descript/descript-2021-06-30-6390c9b14a4a0d64fa5643cc-82f9a4de|Version 17 Release]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -95,7 +97,7 @@ Source: https://feedback.descript.com/changelog/version-17-release
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 23451dc96525f1e642a0488c7ea75e046c770046bdeaa6aa85fa54502d29b304
+machine_hash: 9161b1cac596a4c3918f8be363fa45d7c0362b40d9384119c53d147e3e7c5b5a
 product: descript
 product_name: Descript
 record:
@@ -61,6 +61,8 @@ type: change
 # **Mic Bleed Handling**
 
 **Descript** · 2020-05-28 · [[Themes/voice|Voice and Audio]] · [Official source](https://feedback.descript.com/changelog/now-available-in-descript-36) · from [[Releases/Descript/descript-2020-05-28-5ecffcd1bd4f8405636f7546-4dec550e|Now available in Descript 3.6]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,7 +89,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
+- Earliest classified record in the tracked set (unreviewed): 2018-07-09 · Descript · [[Changes/Descript/2018-07-09-type-in-parentheses-to-add-notes-to-your-script-that-don-t-affect-the-audio-text|Support for Inline Notes]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

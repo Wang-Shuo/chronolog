@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: launch
-machine_hash: f4b4b045916bebd591a0b25c7614972e66a6383fae9e1186d4e1c5c573f66e5e
+machine_hash: 405147160e3f5669e7ba30816f704362f488a076578627a156a9ff64b51c0226
 product: ollama
 product_name: Ollama
 record:
@@ -47,10 +47,11 @@ record:
   title: Muse Glimmer is now available on all platforms
   type: change
 related_changes:
+- '[[Changes/Google Antigravity/2026-08-07-2-agent-mode-changes-in-hub-v2-6-0-faster-long-conversations|2
+  Agent Mode changes in HUB v2.6.0 — Faster long conversations…]]'
 - '[[Changes/HeyGen/2026-08-07-hyperframes-in-video-agent|Hyperframes in Video Agent]]'
 - '[[Changes/OpenHands/2026-08-07-feat-add-a-typed-agent-action-for-launching-local-or-cloud-child-conversations-b|feat:
   add a typed agent action for launching local or Cloud child conversations]]'
-- '[[Changes/Replit/2026-08-07-agent|Agent]]'
 source_release: '[[Releases/Ollama/ollama-2026-08-10-v0-32-8-github-368253532-6ac96d92|ollama-2026-08-10-v0-32-8-github-368253532-6ac96d92]]'
 source_type: github_releases
 theme: agent-mode
@@ -62,6 +63,8 @@ type: change
 # Muse Glimmer is now available on all platforms
 
 **Ollama** · 2026-08-10 · [[Themes/agent-mode|Agent Mode]] · Launch · [Official source](https://github.com/ollama/ollama/releases/tag/v0.32.8) · from [[Releases/Ollama/ollama-2026-08-10-v0-32-8-github-368253532-6ac96d92|v0.32.8]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -81,14 +84,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Agent Mode
 
-- Earlier: 2026-08-07 · Replit · [[Changes/Replit/2026-08-07-agent|Agent]]
+- Earlier: 2026-08-07 · OpenHands · [[Changes/OpenHands/2026-08-07-feat-add-a-typed-agent-action-for-launching-local-or-cloud-child-conversations-b|feat: add a typed agent action for launching local or Cloud child conversations]]
 - Later: 2026-08-10 · Ollama · [[Changes/Ollama/2026-08-10-2-agent-mode-changes-in-v0-32-7|2 Agent Mode changes in v0.32.7]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

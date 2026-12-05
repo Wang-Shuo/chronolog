@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: b2482bcd118a1d88a191cae62b19779ddb68d140d0428bd32fdb3647f0a6d6a0
+machine_hash: af557b9ec7243d3cc3ce008d2d63579157d2b3f9adf7d6baafa89cef7d69490b
 product: opencode
 product_name: OpenCode
 record:
@@ -58,6 +58,8 @@ type: change
 # Desktop Fixed keyboard navigation for previous/next message
 
 **OpenCode** · 2026-02-26 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://opencode.ai/changelog/v1.2.15) · from [[Releases/OpenCode/opencode-2026-02-26-v1-2-15-ba2bcd35|v1.2.15]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -83,7 +85,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

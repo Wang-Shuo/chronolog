@@ -7,7 +7,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 3ed74219b525e1b04b460333c190d7d4b992ccd419fd745bbb862971d537e37f
+machine_hash: e98a91b2f30f56a3d4c487b778c2974e9aa3d21e51921c048bee775b4edf4940
 product: anythingllm
 product_name: AnythingLLM
 record:
@@ -108,7 +108,7 @@ Source: https://github.com/Mintplex-Labs/anything-llm/releases/tag/v1.7.5
 ## Also in this release
 
 - [[Changes/AnythingLLM/2025-03-04-4-model-support-changes-in-v1-7-5|4 Model Support changes in v1.7.5]] · Model Support
-- [[Changes/AnythingLLM/2025-03-04-new-thinking-agent-animation-ui-by-shatfield4-in-https-github-com-mintplex-labs|New thinking/agent animation + UI]] · Agent Mode
+- [[Changes/AnythingLLM/2025-03-04-new-thinking-agent-animation-ui-by-shatfield4-in-https-github-com-mintplex-labs|New thinking/agent animation + UI]] · Interface Experience
 - [[Changes/AnythingLLM/2025-03-04-speech-to-text-typo-correction-by-yashschandra-in-https-github-com-mintplex-labs|speech to text typo correction]] · Voice and Audio
 - [[Changes/AnythingLLM/2025-03-04-2-files-and-data-changes-in-v1-7-5|2 Files and Data changes in v1.7.5]] · Files and Data
 - [[Changes/AnythingLLM/2025-03-04-more-localization-and-language-support|More localization and language support]] · Accessibility and Localization

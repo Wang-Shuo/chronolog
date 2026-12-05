@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: paradigm-shift
 kind: change
-machine_hash: 63e47926f0f4504a28baa4fa74b371db9a456614360981d15c82e3258da04db3
+machine_hash: aefe5aee572b251562cef5eb20a52168c9f45e87b636760d262bb2054f6d9342
 product: openhands
 product_name: OpenHands
 record:
@@ -47,7 +47,7 @@ record:
   title: New OpenHands 1.0.0 using the [new…
   type: change
 related_changes:
-- '[[Changes/ElevenLabs/2025-12-15-agents-platform|Agents Platform]]'
+- '[[Changes/ElevenLabs/2025-12-15-android-sdk|Android SDK]]'
 - '[[Changes/ElevenLabs/2025-12-15-agents-platform-ef857c|Agents Platform]]'
 - '[[Changes/Manus/2025-12-15-we-ve-just-released-a-major-upgrade-with-a-new-flagship-agent-manus-1-6-max-plus|Welcome
   Manus 1.6]]'
@@ -62,6 +62,8 @@ type: change
 # New OpenHands 1.0.0 using the [new…
 
 **OpenHands** · 2025-12-16 · [[Themes/agent-mode|Agent Mode]] · [Official source](https://github.com/OpenHands/OpenHands/releases/tag/1.0.0) · from [[Releases/OpenHands/openhands-2025-12-16-1-0-0-github-270799113-83836508|1.0.0 - 2025-12-16]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -88,7 +90,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
+- Earliest classified record in the tracked set (unreviewed): 2023-07-06 · Cursor · [[Changes/Cursor/2023-07-06-welcome-to-the-first-nightly-release-it-comes-with-agents-which-we-aren-t-releas|Agents, new docs]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

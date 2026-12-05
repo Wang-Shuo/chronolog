@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: digest
-machine_hash: 89564bb5271367f6cee08377b965b14a8e4786f2a69b4f3a39a4eb3d1dbecc5d
+machine_hash: 0b32971cdf7e7408d8bd7aa95f3c1948179a611a7438cc5cb270fd32ebb2bb2e
 product: aider
 product_name: Aider
 record:
@@ -44,12 +44,12 @@ record:
   title: 2 Interface Experience changes in v0.80.0
   type: change
 related_changes:
-- '[[Changes/AnythingLLM/2025-03-27-persist-images-attached-in-api-requests-to-the-ui-for-rendering-by-timothycaramb|Persist
-  images attached in API requests to the UI for rendering]]'
 - '[[Changes/Raycast/2025-03-27-you-can-now-customise-the-emoji-picker-s-columns-primary-action-and-skin-tone-th|Customise
   the Emoji Picker’s columns, primary action, and skin tone through…]]'
 - '[[Changes/Raycast/2025-03-27-you-can-now-assign-a-hotkey-to-any-command-not-just-applications|Assign
   a hotkey to any command, not just applications]]'
+- '[[Changes/Raycast/2025-03-27-there-is-now-a-new-quick-open-command-that-opens-any-url-passed-to-root-search|There
+  is now a new Quick Open command that opens any URL passed to root search]]'
 source_release: '[[Releases/Aider/aider-2025-03-31-v0-80-0-github-209238246-56764716|aider-2025-03-31-v0-80-0-github-209238246-56764716]]'
 source_type: github_releases
 theme: interface-experience
@@ -61,6 +61,8 @@ type: change
 # 2 Interface Experience changes in v0.80.0
 
 **Aider** · 2025-03-31 · [[Themes/interface-experience|Interface Experience]] · Digest · [Official source](https://github.com/Aider-AI/aider/releases/tag/v0.80.0) · from [[Releases/Aider/aider-2025-03-31-v0-80-0-github-209238246-56764716|Aider v0.80.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,14 +88,14 @@ Source: https://github.com/Aider-AI/aider/releases/tag/v0.80.0
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Interface Experience
 
-- Earlier: 2025-03-27 · Raycast · [[Changes/Raycast/2025-03-27-you-can-now-assign-a-hotkey-to-any-command-not-just-applications|Assign a hotkey to any command, not just applications]]
+- Earlier: 2025-03-27 · Raycast · [[Changes/Raycast/2025-03-27-there-is-now-a-new-quick-open-command-that-opens-any-url-passed-to-root-search|There is now a new Quick Open command that opens any URL passed to root search]]
 - Later: 2025-04-01 · Open WebUI · [[Changes/Open WebUI/2025-04-01-3-interface-experience-changes-in-v0-6-0|3 Interface Experience changes in v0.6.0]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

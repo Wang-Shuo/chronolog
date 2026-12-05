@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 409ef7e75c60f6721033d3e81cf05e4102226e2a22fc5aae9cd67f81bc4ca754
+machine_hash: 21894c944c395917b46086e4cf2e9d563ff692cd21ba8699bea7e60d0fe5492c
 product: replit
 product_name: Replit
 record:
@@ -58,6 +58,8 @@ type: change
 # Object Storage
 
 **Replit** · 2025-02-14 · [[Themes/reliability-performance|Reliability and Performance]] · Launch · [Official source](https://docs.replit.com/updates/2025/02/14/changelog) · from [[Releases/Replit/replit-2025-02-14-2025-02-14-179ef4c1|Replit updates — 2025-02-14]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -69,7 +71,7 @@ type: change
 <!-- chronolog:begin region="context" -->
 ## Also in this release
 
-- [[Changes/Replit/2025-02-14-mobile-development|Mobile development]] · Mobile and Desktop
+- [[Changes/Replit/2025-02-14-mobile-development|Mobile development]] · Developer Workflow
 - [[Changes/Replit/2025-02-14-agent-updates|Agent updates]] · Agent Mode
 - [[Changes/Replit/2025-02-14-social-coding-challenges|Social coding challenges]] · Pricing Model
 <!-- chronolog:end -->
@@ -84,7 +86,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

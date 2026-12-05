@@ -1,24 +1,23 @@
 ---
 card_id: devin-2024-09-03-894054
 date: '2024-09-03'
-description: 'Devin · 2024-09-03 · Enterprise and Administration: Devin offers an
-  enterprise deployment option tailored for organizations with stringent security
-  and…'
+description: 'Devin · 2024-09-03 · Safety and Privacy: Devin offers an enterprise
+  deployment option tailored for organizations with stringent security and compliance…'
 diffusion:
-  first_in_tracked: '[[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export
-    members as CSV (for Enterprise Plans) Quickly download a list of the people…]]'
+  first_in_tracked: '[[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke
+    Application Access]]'
   inference: No adoption, equivalence, or causation claim.
-  lag_days: 1694
+  lag_days: 1498
   relation: same-theme-chronology
   role: later-observed
   scope: tracked-products-only
-  theme: enterprise-admin
+  theme: safety-privacy
   tracked_products_count: 45
 evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: bf51ff90b8ceefacf81b18f6f4128fcfa2d2b02674368d1dc9fd90807b89eade
+machine_hash: a5cea2ee7abe36633c114551504937fd48384722971a53c3dc6247a83cb122ec
 product: devin
 product_name: Devin
 record:
@@ -45,19 +44,20 @@ record:
   slug: enterprise-vpc-deployment
   source_release: devin-2024-09-03-2024-09-03-cf528823
   source_type: devin_changelog
-  theme: enterprise-admin
+  theme: safety-privacy
+  theme_resolution: semantic-boundary-review-v1
   title: Enterprise VPC Deployment
   type: change
 related_changes:
-- '[[Changes/Dify/2024-08-14-update-enterprise-inquiry-link-to-point-to-chatflow-by-guchenhe-in-https-github|update
-  enterprise inquiry link to point to chatflow]]'
-- '[[Changes/Descript/2024-08-27-ai-usage-dashboard-admin-view|AI Usage dashboard
-  admin view]]'
-- '[[Changes/Cline/2024-08-31-adds-support-for-reading-pdf-and-docx-files-try-turn-my-business-plan-docx-into|Adds
-  support for reading .pdf and .docx files…]]'
+- '[[Changes/Dify/2024-08-26-feat-7134-use-dataset-api-create-a-dataset-with-permission-by-crazywoola-in-http|Feat/7134
+  use dataset api create a dataset with permission]]'
+- '[[Changes/Open WebUI/2024-08-27-2-safety-and-privacy-changes-in-v0-3-16|2 Safety
+  and Privacy changes in v0.3.16]]'
+- '[[Changes/Gemini/2024-08-29-added-data-protection-for-google-workspace-for-education-users|Added
+  data protection for Google Workspace for Education users]]'
 source_release: '[[Releases/Devin/devin-2024-09-03-2024-09-03-cf528823|devin-2024-09-03-2024-09-03-cf528823]]'
 source_type: devin_changelog
-theme: enterprise-admin
+theme: safety-privacy
 title: Enterprise VPC Deployment
 type: change
 ---
@@ -65,7 +65,9 @@ type: change
 <!-- chronolog:begin region="header" -->
 # Enterprise VPC Deployment
 
-**Devin** · 2024-09-03 · [[Themes/enterprise-admin|Enterprise and Administration]] · Launch · [Official source](https://docs.devin.ai/release-notes/2024) · from [[Releases/Devin/devin-2024-09-03-2024-09-03-cf528823|Devin updates — 2024-09-03]]
+**Devin** · 2024-09-03 · [[Themes/safety-privacy|Safety and Privacy]] · Launch · [Official source](https://docs.devin.ai/release-notes/2024) · from [[Releases/Devin/devin-2024-09-03-2024-09-03-cf528823|Devin updates — 2024-09-03]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -83,16 +85,16 @@ type: change
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="nearby" -->
-## Nearby in Enterprise and Administration
+## Nearby in Safety and Privacy
 
-- Earlier: 2024-08-31 · Cline · [[Changes/Cline/2024-08-31-adds-support-for-reading-pdf-and-docx-files-try-turn-my-business-plan-docx-into|Adds support for reading .pdf and .docx files…]]
-- Later: 2024-09-25 · Descript · [[Changes/Descript/2024-09-25-new-powers-for-enterprise-drive-admins|New powers for Enterprise Drive admins]]
+- Earlier: 2024-08-29 · Gemini · [[Changes/Gemini/2024-08-29-added-data-protection-for-google-workspace-for-education-users|Added data protection for Google Workspace for Education users]]
+- Later: 2024-09-03 · Dify · [[Changes/Dify/2024-09-03-4-safety-and-privacy-changes-in-0-7-3|4 Safety and Privacy changes in 0.7.3]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
+- Earliest classified record in the tracked set (unreviewed): 2020-07-28 · Descript · [[Changes/Descript/2020-07-28-in-the-case-of-your-account-security-being-compromised-revoke-access-to-your-acc|Revoke Application Access]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

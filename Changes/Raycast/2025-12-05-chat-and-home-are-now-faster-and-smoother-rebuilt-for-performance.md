@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 079e326d3ae47d60d1cae9d9533b5277e798b3c57afd0086ad1fed1d3a016c24
+machine_hash: 738985a1a41ddb966502070ff11dc2f469b40c96d31c5735622709a205604d60
 product: raycast
 product_name: Raycast
 record:
@@ -41,8 +41,8 @@ record:
   title: Chat and Home are now faster and smoother, rebuilt for performance
   type: change
 related_changes:
-- '[[Changes/Descript/2025-12-04-get-a-creative-plan-before-underlord-starts-editing|Get
-  a creative plan before Underlord starts editing]]'
+- '[[Changes/Codex CLI/2025-12-04-2-reliability-and-performance-changes-in-rust-v0-65-0|2
+  Reliability and Performance changes in rust-v0.65.0]]'
 - '[[Changes/Ollama/2025-12-04-qwen3-next-https-ollama-com-library-qwen3-next-the-first-installment-in-the-qwen|Qwen3-Next((source
   link) The first installment…]]'
 - '[[Changes/Ollama/2025-12-04-flash-attention-is-now-enabled-by-default-for-vision-models-such-as-mistral-3-ge|Flash
@@ -58,6 +58,8 @@ type: change
 # Chat and Home are now faster and smoother, rebuilt for performance
 
 **Raycast** · 2025-12-05 · [[Themes/reliability-performance|Reliability and Performance]] · [Official source](https://www.raycast.com/changelog/ios/1-2-0) · from [[Releases/Raycast/raycast-2025-12-05-ios-1-2-0-e4453aa3|Raycast ios 1.2.0]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,7 +89,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

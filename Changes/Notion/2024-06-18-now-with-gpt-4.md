@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: launch
-machine_hash: b0fcc312dbf130080f696f9df8aebc4ed2cffb0da9ef4d8469232d187817e23f
+machine_hash: 9a3f009c17d663ecc73f5d6ca34bbad2b595b47628d02deeac41d4200d654a6f
 product: notion
 product_name: Notion
 record:
@@ -71,6 +71,8 @@ type: change
 # Now with GPT-4
 
 **Notion** · 2024-06-18 · [[Themes/model-support|Model Support]] · Launch · [Official source](https://www.notion.com/releases/2024-06-18) · from [[Releases/Notion/notion-2024-06-18-https-www-notion-com-releases-2024-06-18-c96212a2|Notion 2.41: Notion AI now with Slack, GPT-4, and more!]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -97,7 +99,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

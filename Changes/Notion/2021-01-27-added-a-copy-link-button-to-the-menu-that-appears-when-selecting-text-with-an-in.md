@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: c5b37179246f0cd56321bdd8d0c2b75013000db4d21c822ae94b26e59e5382f6
+machine_hash: 7a8e139422555a747b23d1f9d4c50803cfd513d67801ad32ced957e7faaed402
 product: notion
 product_name: Notion
 record:
@@ -61,6 +61,8 @@ type: change
 # Added a Copy link button to the menu that appears when selecting text with an inline…
 
 **Notion** · 2021-01-27 · [[Themes/interface-experience|Interface Experience]] · [Official source](https://www.notion.com/releases/2021-01-27) · from [[Releases/Notion/notion-2021-01-27-https-www-notion-com-releases-2021-01-27-a5e61124|Better dark mode settings 🌘]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -87,7 +89,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
+- Earliest classified record in the tracked set (unreviewed): 2019-04-14 · Descript · [[Changes/Descript/2019-04-14-descript-s-sidebar-now-has-an-economical-collapsed-state|Collapsed Sidebar]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

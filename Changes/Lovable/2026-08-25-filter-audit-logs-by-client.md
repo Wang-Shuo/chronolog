@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: b2a52eb66bd67a783771b29445bbda25801a3ca0f67f34640cd9687801efaf78
+machine_hash: eef23b59cca57e71dfb3a05719e44ee0514f523a08c4d728ca0a19edd500ead4
 product: lovable
 product_name: Lovable
 record:
@@ -60,8 +60,8 @@ record:
   title: Filter audit logs by client
   type: change
 related_changes:
-- '[[Changes/Wispr Flow/2026-08-21-reports-that-never-get-lost-android|Reports That
-  Never Get Lost (Android)]]'
+- '[[Changes/OpenCode/2026-08-21-desktop-register-the-archive-session-command-in-both-desktop-layouts|Desktop
+  Register the archive session command in both desktop layouts]]'
 - '[[Changes/OpenCode/2026-08-24-desktop-keep-model-provider-headers-visible-while-scrolling-the-model-picker|Desktop
   Keep model provider headers visible while scrolling the model picker]]'
 - '[[Changes/Claude Code/2026-08-25-windows-macos-fixed-headless-sessions-not-cleaning-up-stale-entries-in-claude-se|Windows/macOS:
@@ -77,6 +77,8 @@ type: change
 # Filter audit logs by client
 
 **Lovable** · 2026-08-25 · [[Themes/mobile-desktop|Mobile and Desktop]] · Launch · [Official source](https://docs.lovable.dev/changelog) · from [[Releases/Lovable/lovable-2026-08-25-2026-08-25-2f630735|Lovable updates — 2026-08-25]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -102,7 +104,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: c1fe9d29e8c5acae8e714d4bb95b4a08abe48fa002ee23dc5c024870ccd7ca9f
+machine_hash: cf0dc8ec7f32e8b5ad91d9ef15868564a83de8f8b1959eabb7b21439409fdf25
 product: cline
 product_name: Cline
 record:
@@ -59,6 +59,8 @@ type: change
 # Add new Kimi K2 model to Groq and Moonshot providers
 
 **Cline** · 2025-09-05 · [[Themes/model-support|Model Support]] · [Official source](https://github.com/cline/cline/releases/tag/v3.27.1) · from [[Releases/Cline/cline-2025-09-05-v3-27-1-github-244962693-0351a916|v3.27.1]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -81,7 +83,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
+- Earliest classified record in the tracked set (unreviewed): 2023-01-09 · ChatGPT · [[Changes/ChatGPT/2023-01-09-we-made-more-improvements-to-the-chatgpt-model-it-should-be-generally-better-acr|We made more improvements to the ChatGPT model!]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

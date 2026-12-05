@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: 8ceed4b20302c530fbc79b91bbdd1dc11eb3ef6f57bc971153b2f7d235ab5dc1
+machine_hash: 34430ceaacdb8cc5aa778f475e1de9866282b92002f862f146db409f9f4b8f2b
 product: replit
 product_name: Replit
 record:
@@ -61,6 +61,8 @@ type: change
 # Better Zips
 
 **Replit** · 2025-01-24 · [[Themes/reliability-performance|Reliability and Performance]] · [Official source](https://docs.replit.com/updates/2025/01/24/changelog) · from [[Releases/Replit/replit-2025-01-24-2025-01-24-6966ab48|Replit updates — 2025-01-24]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,7 +88,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-19 · Descript · [[Changes/Descript/2018-11-19-opening-projects-is-now-much-faster|Opening Projects is now much faster]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

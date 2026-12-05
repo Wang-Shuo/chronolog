@@ -18,7 +18,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: 9af1f96693ed9ae9a8e985ac1a29543c6779151b3753240d52810f8e4b731c24
+machine_hash: 7619263ef64c806e37afc918b5a74af2e12522c4e2301dd1ed7b2417358519de
 product: open-webui
 product_name: Open WebUI
 record:
@@ -46,12 +46,11 @@ record:
   title: "**\U0001F933 Haptic Feedback on Support Devices**"
   type: change
 related_changes:
+- '[[Changes/Notion/2024-07-29-notion-ai-global-shortcut|Notion AI global shortcut]]'
 - '[[Changes/Ollama/2024-07-30-ollama-on-windows-will-now-show-better-error-messages-if-required-files-are-miss|Ollama
   on Windows will now show better error messages if required files are missing]]'
 - '[[Changes/Descript/2024-07-31-file-upload-speed-boost-on-web|File upload speed
   boost on Web]]'
-- '[[Changes/Descript/2024-08-14-flatten-tracks-on-web-and-desktop-preview|Flatten
-  Tracks on Web and Desktop preview]]'
 source_release: '[[Releases/Open WebUI/open-webui-2024-08-14-v0-3-13-github-170247356-9f5f681e|open-webui-2024-08-14-v0-3-13-github-170247356-9f5f681e]]'
 source_type: github_releases
 theme: mobile-desktop
@@ -63,6 +62,8 @@ type: change
 # **🤳 Haptic Feedback on Support Devices**
 
 **Open WebUI** · 2024-08-14 · [[Themes/mobile-desktop|Mobile and Desktop]] · [Official source](https://github.com/open-webui/open-webui/releases/tag/v0.3.13) · from [[Releases/Open WebUI/open-webui-2024-08-14-v0-3-13-github-170247356-9f5f681e|v0.3.13]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,14 +87,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Mobile and Desktop
 
-- Earlier: 2024-08-14 · Descript · [[Changes/Descript/2024-08-14-flatten-tracks-on-web-and-desktop-preview|Flatten Tracks on Web and Desktop preview]]
+- Earlier: 2024-07-31 · Descript · [[Changes/Descript/2024-07-31-file-upload-speed-boost-on-web|File upload speed boost on Web]]
 - Later: 2024-08-14 · Raycast · [[Changes/Raycast/2024-08-14-send-screen-to-ai-chat-addressed-issue-where-the-attachment-would-not-load-in-ma|Send Screen to AI Chat : Addressed issue where the attachment would not load in macOS 14]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-11 · Descript · [[Changes/Descript/2018-11-11-command-r-to-insert-a-speaker-label-ctrl-r-on-windows|command + R to insert a speaker label (ctrl + R on Windows)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

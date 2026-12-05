@@ -16,7 +16,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: launch
-machine_hash: 1e9628a1a67a764a37ab4d513f2586549eb44216ea50f7c2f68db40a3719d9ab
+machine_hash: c0f56d4d32d2525e22bf1456d69f08f2713b070c2626c8ddb8891b2c172119f3
 product: replit
 product_name: Replit
 record:
@@ -49,12 +49,12 @@ record:
   title: Teams and Enterprise
   type: change
 related_changes:
+- '[[Changes/Devin/2026-06-24-enterprise-wide-snapshot-build-schedule|Enterprise Wide
+  Snapshot Build Schedule]]'
 - '[[Changes/Claude/2026-06-25-enable-trusted-devices-for-remote-control|Enable Trusted
   Devices for Remote Control]]'
 - '[[Changes/Lovable/2026-06-25-detach-a-design-system-from-a-project|Detach a design
   system from a project]]'
-- '[[Changes/Lovable/2026-06-26-8-hour-session-option-for-enforced-sso|8-hour session
-  option for enforced SSO]]'
 source_release: '[[Releases/Replit/replit-2026-06-26-2026-06-26-0ee85750|replit-2026-06-26-2026-06-26-0ee85750]]'
 source_type: replit_changelog
 theme: enterprise-admin
@@ -66,6 +66,8 @@ type: change
 # Teams and Enterprise
 
 **Replit** · 2026-06-26 · [[Themes/enterprise-admin|Enterprise and Administration]] · Launch · [Official source](https://docs.replit.com/updates/2026/06/26/changelog) · from [[Releases/Replit/replit-2026-06-26-2026-06-26-0ee85750|Replit updates — 2026-06-26]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -86,14 +88,14 @@ type: change
 <!-- chronolog:begin region="nearby" -->
 ## Nearby in Enterprise and Administration
 
-- Earlier: 2026-06-26 · Lovable · [[Changes/Lovable/2026-06-26-8-hour-session-option-for-enforced-sso|8-hour session option for enforced SSO]]
+- Earlier: 2026-06-25 · Lovable · [[Changes/Lovable/2026-06-25-detach-a-design-system-from-a-project|Detach a design system from a project]]
 - Later: 2026-06-29 · Open WebUI · [[Changes/Open WebUI/2026-06-29-scim-sync-can-t-demote-an-admin-a-scim-provisioning-sync-that-marks-a-user-inact|🛟 SCIM sync can't demote an admin. A SCIM provisioning sync that marks a user…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
+- Earliest classified record in the tracked set (unreviewed): 2020-01-14 · Notion · [[Changes/Notion/2020-01-14-export-members-as-csv-for-enterprise-plans-quickly-download-a-list-of-the-people|Export members as CSV (for Enterprise Plans) Quickly download a list of the people…]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

@@ -1,0 +1,115 @@
+{
+  "model": "mlx-community/Ministral-3-14B-Reasoning-2512-4bit",
+  "revision": "5f29dd2a57643b321229b4471029b678d4eab00f",
+  "destination": "/Users/wangshuo/SideProjects/chronolog/_pipeline/semantic-lab/models/ministral-3-14b-reasoning-4bit",
+  "files": [
+    {
+      "name": "README.md",
+      "size": 923,
+      "lfs": null,
+      "blobId": "836dc489cfc14b06b5080f764145392ca0497607"
+    },
+    {
+      "name": "chat_template.jinja",
+      "size": 6206,
+      "lfs": null,
+      "blobId": "beb4d612c75af9d10bb0865b20422c8778fa7ea4"
+    },
+    {
+      "name": "config.json",
+      "size": 1986,
+      "lfs": null,
+      "blobId": "3ddb62166c33c874496b1691e4b38b4dd61857a7"
+    },
+    {
+      "name": "generation_config.json",
+      "size": 131,
+      "lfs": null,
+      "blobId": "add11cbc06647495098ee6dd5c9cbc96841a445a"
+    },
+    {
+      "name": "model-00001-of-00002.safetensors",
+      "size": 5339418864,
+      "lfs": {
+        "sha256": "3edcd0f765273f098550088886cd6dce1cac732849f3c2099fff02d0a8f89119",
+        "size": 5339418864,
+        "pointerSize": 135
+      },
+      "blobId": "7beb8813378530d823d45c4c69c7102f3190fde4"
+    },
+    {
+      "name": "model-00002-of-00002.safetensors",
+      "size": 3085163974,
+      "lfs": {
+        "sha256": "eaf5b7b10b41c30688292850cd68eed2c50602a97c58e1ee84cf19956ac3c1d8",
+        "size": 3085163974,
+        "pointerSize": 135
+      },
+      "blobId": "e4f4336bb617090aaaaaa3a28ef393200d190527"
+    },
+    {
+      "name": "model.safetensors.index.json",
+      "size": 57944,
+      "lfs": null,
+      "blobId": "c2462f3d6e7b26b3789533706c1a3a8af1420fc7"
+    },
+    {
+      "name": "params.json",
+      "size": 1101,
+      "lfs": null,
+      "blobId": "3408ce9ba6df1736bc836bbf5b97886a9f0d0e37"
+    },
+    {
+      "name": "processor_config.json",
+      "size": 976,
+      "lfs": null,
+      "blobId": "a37d728b12fd27ac60a437894bd51de83449bf30"
+    },
+    {
+      "name": "special_tokens_map.json",
+      "size": 147085,
+      "lfs": null,
+      "blobId": "1a339be8e293fc04bace0e5ec4ca86c7990a618d"
+    },
+    {
+      "name": "tekken.json",
+      "size": 16753777,
+      "lfs": {
+        "sha256": "e29d19ea32eb7e26e6c0572d57cb7f9eca0f4420e0e0fe6ae1cf3be94da1c0d6",
+        "size": 16753777,
+        "pointerSize": 133
+      },
+      "blobId": "304dbfef609652f3dba52afcc0f4aca665178b39"
+    },
+    {
+      "name": "tokenizer.json",
+      "size": 17078110,
+      "lfs": {
+        "sha256": "577575622324b2e099e2648be26bdeb5e5815ffe66d7004e9e3ddbf421db6bf1",
+        "size": 17078110,
+        "pointerSize": 133
+      },
+      "blobId": "e6bf7dbf890c2968534bb2f900705272286dc115"
+    },
+    {
+      "name": "tokenizer_config.json",
+      "size": 42220,
+      "lfs": null,
+      "blobId": "88a7ef718868d9edc54065ef4400f824d3ab2acb"
+    }
+  ],
+  "minimum_disk_reserve_bytes": 5368709120,
+  "total_seconds": 5400,
+  "discovery_sha256": "9c8dd07ce1397fa2c55daa6f6e86ae13c817f17fac9259502ad072268b989c2e",
+  "downloader_sha256": "d455417cd09d8ee12df410614eab96eba5a13dd8cd91535a8dba9fea4ee7f9f8",
+  "selection_reason": "Different model family with reasoning support, existing local native backend, pinned indexed weights, and room to retain every existing artifact plus a fixed5GiB disk reserve. Other reviewed current indexed checkpoints exceed that disk budget. No benchmark result is assumed to predict archive classification quality.",
+  "known_local_backend": "mlx-lm0.32.2 mistral3/ministral3; not yet inference-tested",
+  "all_existing_models_and_archives_retained": true,
+  "no_additional_quantization": true,
+  "archive_content_uploaded": false,
+  "inference_started": false,
+  "sources": [
+    "https://huggingface.co/mistralai/Ministral-3-14B-Reasoning-2512",
+    "https://huggingface.co/mlx-community/Ministral-3-14B-Reasoning-2512-4bit"
+  ]
+}

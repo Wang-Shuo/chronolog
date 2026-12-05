@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: ce9ac5f495e5ad57dd623cbcccd62436ac98bc6d369d37c63212a82baf61fc34
+machine_hash: bda5c3a3a9a521f0559bf6dd8546cc6b4514f6eafdfe55da014e1abf647d7295
 product: descript
 product_name: Descript
 record:
@@ -59,6 +59,8 @@ type: change
 # Overdub Voice Sharing
 
 **Descript** · 2020-08-18 · [[Themes/collaboration|Collaboration]] · [Official source](https://feedback.descript.com/changelog/overdub-voice-sharing) · from [[Releases/Descript/descript-2020-08-18-5f3c078cee90052a344eb4fb-18fee4c1|Overdub Voice Sharing]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -81,7 +83,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
+- Earliest classified record in the tracked set (unreviewed): 2019-01-11 · Descript · [[Changes/Descript/2019-01-11-create-a-team-here-https-web-descript-com-drive-new-teams|Create a team here: (source link)]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

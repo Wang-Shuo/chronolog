@@ -17,7 +17,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: incremental
 kind: change
-machine_hash: cc178bf478af8141aaa71b976054a8269e9f51a384c16662b599804559ffa7c8
+machine_hash: c10dee001c7d5f26a09ec576ac45034f7f8f4bded31195cdd0dd16a3b14441b1
 product: descript
 product_name: Descript
 record:
@@ -59,6 +59,8 @@ type: change
 # Optimized video files for playback
 
 **Descript** · 2023-03-29 · [[Themes/multimodal|Multimodal Input]] · [Official source](https://feedback.descript.com/changelog/patch-release-6012) · from [[Releases/Descript/descript-2023-03-29-642382776174d209cbef84f7-f13ad4c4|Patch Release 60.1.2]]
+
+Suggested theme · **Unreviewed candidate**. Check the official excerpt before using this classification.
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="evidence" -->
@@ -81,7 +83,7 @@ type: change
 <!-- chronolog:begin region="relations" -->
 ## Related
 
-- Earliest same-theme entry in the tracked set: 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
+- Earliest classified record in the tracked set (unreviewed): 2018-11-16 · Descript · [[Changes/Descript/2018-11-16-descript-now-supports-video|Video Playback]]
 <!-- chronolog:end -->
 
 <!-- chronolog:begin region="footer" -->

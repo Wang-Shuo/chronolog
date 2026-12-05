@@ -6,7 +6,7 @@ evolves_from: []
 extractor_version: fallback-v5
 impact: significant
 kind: change
-machine_hash: e15d05b91933b9d7fe80593ba87b6c072b0865b0edba4acbd925dfae7773c282
+machine_hash: ad15ef8a8466c9b7628433b9cf373261350e901516895560e4c0064b38cc0794
 product: lm-studio
 product_name: LM Studio
 record:
@@ -57,7 +57,7 @@ type: change
 
 - [[Changes/LM Studio/2025-03-27-3-apps-and-integrations-changes-in-lm-studio-0-3-14|3 Apps and Integrations changes in LM Studio 0.3.14]] · Apps and Integrations
 - [[Changes/LM Studio/2025-03-27-2-context-window-changes-in-lm-studio-0-3-14|2 Context Window changes in LM Studio 0.3.14]] · Context Window
-- [[Changes/LM Studio/2025-03-27-2-memory-and-personalization-changes-in-lm-studio-0-3-14|2 Memory and Personalization changes in LM Studio 0.3.14]] · Memory and Personalization
+- [[Changes/LM Studio/2025-03-27-2-memory-and-personalization-changes-in-lm-studio-0-3-14|2 Reliability and Performance changes in LM Studio 0.3.14]] · Reliability and Performance
 - [[Changes/LM Studio/2025-03-27-7-model-support-changes-in-lm-studio-0-3-14|7 Model Support changes in LM Studio 0.3.14]] · Model Support
 - [[Changes/LM Studio/2025-03-27-new-gpu-controls|New: GPU Controls 🎛️]] · Other changes
 - [[Changes/LM Studio/2025-03-27-12-other-changes-in-lm-studio-0-3-14|12 other changes in LM Studio 0.3.14]] · Other changes
